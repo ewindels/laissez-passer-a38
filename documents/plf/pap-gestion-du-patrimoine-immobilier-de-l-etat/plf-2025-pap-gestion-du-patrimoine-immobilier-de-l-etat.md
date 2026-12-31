@@ -95,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Gestion du patrimoine immobilier de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -130,7 +129,6 @@ Le périmètre des dépenses imputables sur le CAS concerne les biens immobilier
 2° en dépenses :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 - des dépenses d’investissement et de fonctionnement liées à des opérations immobilières ou des dépenses d’entretien immobilier réalisées par l’État sur des biens immobiliers dont l’État est propriétaire ou, lorsqu’il n’en a pas la propriété, sur des biens immobiliers figurant à l’actif de son bilan, sous réserve que ces dépenses soient directement liées à des opérations concourant à une gestion performante du parc immobilier de l’État ;
 
@@ -143,7 +141,6 @@ Le périmètre des dépenses imputables sur le CAS concerne les biens immobilier
 - jusqu’au 31 décembre 2025, des dépenses d’investissement ou d’entretien du propriétaire réalisées par l’État sur les infrastructures opérationnelles de la défense nationale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique de la mission
 
@@ -170,7 +167,6 @@ L’effort observé depuis plusieurs années doit être maintenu et approfondi e
 Cet objectif fait l’objet d’un suivi renforcé dans le cadre de l’élaboration des schémas pluriannuels de stratégie immobilière (SPSI) des administrations centrales et des opérateurs, et des schémas directeurs immobiliers régionaux (SDIR), qui décloisonnent la gestion immobilière de l’État, en vue de mutualiser l’ensemble des opportunités. Cet indicateur figure également dans le document de politique transversale immobilière de l’État. Il est en outre décliné sur le périmètre de huit programmes du budget général.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 <!-- tableau id=p011-t145 pages=11 -->
 - **Titre** : Indicateur 1.1 : Rendement d'occupation des surfaces
@@ -205,7 +201,6 @@ Ainsi construit avec les m² de SUB en numérateur et le nombre de postes en dé
 La prévision et les objectifs sont baissiers, dans la logique de la politique de densification et d’optimisation des surfaces de la politique immobilière de l’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -228,7 +223,6 @@ La prévision et les objectifs sont baissiers, dans la logique de la politique d
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -259,12 +253,10 @@ Enfin, en 2023, 1 seul bien a été cédé à l’euro symbolique sur l’année
 S’agissant des redevances domaniales, la loi de finances pour 2024 prévoyait 110 M€ de produits rattachés au CAS immobilier. La prévision pour 2025 est identique. Depuis 2016, la DIE a entrepris une politique de dynamisation des redevances de manière à valoriser le Domaine de l’État. Cette dynamisation constitue un enjeu majeur pour assurer la préservation des intérêts financiers de l’État et la valorisation de son patrimoine immobilier. Le chantier d’accompagnement des gestionnaires du Domaine par la
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la collaboration de l’ensemble des acteurs intéressés, avec la DIE et le réseau des services locaux du Domaine.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -288,7 +280,6 @@ DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2024, 2025, 2026 ET 2027
 
@@ -314,7 +305,6 @@ DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2024
 
@@ -334,7 +324,6 @@ DIE et de mutualisation des bonnes pratiques a nécessité la mobilisation et la
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -349,7 +338,6 @@ Le Directeur de l’immobilier de l’État est responsable du présent programm
 Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -374,7 +362,6 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -400,7 +387,6 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ## Justification au premier euro
 
@@ -416,7 +402,6 @@ Il n’est donc pas retenu d’indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -458,12 +443,10 @@ Le montant des engagements non couverts par des paiements au 31/12/2024 est éga
 Il n’y a pas d’engagements non couverts par des paiements au 31/12/2024 pour les années 2025 à 2027 et au-delà de 2027.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 En l’absence d’autorisation d’engagement en 2025, aucun crédit de paiement n’est attendu les années 2026 et suivantes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -482,7 +465,6 @@ En l’absence d’autorisation d’engagement en 2025, aucun crédit de paiemen
 ##### MINISTRE CONCERNE : LAURENT SAINT-MARTIN, MINISTRE AUPRES DU PREMIER MINISTRE, CHARGE DU BUDGET ET DES COMPTES PUBLICS
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -509,7 +491,6 @@ S’agissant en particulier des dépenses d’entretien qui à la différence de
 - contribuer à la transition environnementale en finançant des opérations conduisant, entre autres choses, à une meilleure maîtrise de la consommation énergétique.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
@@ -528,7 +509,6 @@ Le CAS « Gestion du patrimoine immobilier de l’État » finance des projets i
 ##### INDICATEUR 1.1 : Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -559,7 +539,6 @@ Source des données : le module d’inventaire REFX, tenu par la direction de l�
 Mode de calcul : Calcul d’un taux entre le total de la valeur nette comptable des bureaux remis au Domaine depuis 36 mois et plus, et le total de la valeur nette comptable de bureaux remis au Domaine à la fin de l’exercice.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 Valeur nette comptable bureaux remis au Domaine depuis 36 mois x 100
 
@@ -580,7 +559,6 @@ En 2023, le résultat est de 32,65 %. La valeur nette comptable des bureaux remi
 Ce bon résultat en 2023 est ainsi, pour partie, la conséquence de l’augmentation du dénominateur de 12 %. Dans ces conditions, pour des raisons de prudence, l’objectif de 2024 est maintenu, et celui de 2025 diminue légèrement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -621,7 +599,6 @@ Ce bon résultat en 2023 est ainsi, pour partie, la conséquence de l’augmenta
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 <!-- tableau id=p033-t236 pages=33 lignes="LFI 2024|PLF 2025|Prévision indicative 2026|Prévision indicative 2027" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2024, 2025, 2026 ET 2027
@@ -662,7 +639,6 @@ Ce bon résultat en 2023 est ainsi, pour partie, la conséquence de l’augmenta
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ## Justification au premier euro
 
@@ -697,7 +673,6 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 Les prévisions de dépenses sur les actions 12, 13 et 14 reposent sur la priorisation de l’entretien des immeubles de bureau. Elles sont portées à 200 M€ en AE et en CP (et ce depuis 2024).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -737,14 +712,12 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31 déc
 L’évaluation des restes à payer 2024 est réalisée sur la base des restes à payer 2023 des BOP ministériels et régionaux au titre de leurs projets immobiliers et de leurs dépenses d’entretien immobilier.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 Les rythmes d’apurement des restes à payer sont différents selon que les dépenses sont réalisées au niveau ministériel ou déconcentré, et qu’elles concernent des opérations structurantes et de cessions ou des opérations d’entretien immobilier. Des clés d’écoulement des crédits de paiement ont été établies à titre indicatif à partir des données statistiques des années précédentes.
 
 Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur l’année 2023 des BOP du programme 723, les restes à payer au 31/12/2024 sont estimés à environ 290 M€. La prévision de dépenses 2024 du programme n° 723 s’élève à 340 M€ en CP, dont 140 € au titre des opérations structurantes et 200 M€ pour les dépenses d’entretien immobilier. La consommation en 2025 de CP se rapportant aux AE antérieures à 2025 est estimée à 163,2 M€. La consommation en 2025 de CP se rapportant aux AE nouvelles en 2025 s’élèverait à 176,8 €, soit 52 % du total des AE.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -785,7 +758,6 @@ En 2025, le programme 723 finance principalement des dépenses d’investissemen
 Les dépenses de fonctionnement (titre 3) sur l’action 11 accompagnent à titre accessoire la réalisation d’opérations d’investissement ou de cession. En 2025, il est prévu qu’elles représentent 14 % des dépenses de l’action 11. Elles concernent principalement :
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 - les dépenses non pérennes d’entretien courant, de consommation d’énergies et fluides, de loyers, lorsqu’elles sont nécessairement engagées dans le cadre d’opérations immobilières domaniales telles que cessions, restructurations, ou réhabilitations ;
 
@@ -821,7 +793,6 @@ Les audits, expertises et diagnostics peuvent être financés sur le programme d
 Les dépenses liées à l’action n° 12, qui concernent des contrats de prestations intellectuelles ou de service, relèvent très majoritairement des dépenses de fonctionnement (93 %) en raison de la part prépondérante des contrôles réglementaires. Toutefois, les dépenses d’audits, expertises et diagnostics peuvent relever du titre 5 si elles sont rattachées à des opérations immobilières. Pour l’année 2025, 4 % de l’enveloppe du programme sont consacrés à l’action n° 12.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### ACTION (14,1 %)
 
@@ -853,7 +824,6 @@ Les crédits de l’action n° 13 correspondent très majoritairement à des dé
 Quant à la maintenance corrective, elle peut aussi bien relever du titre 3 (travaux de peinture, de réparation ou de sécurisation par exemple) que du titre 5 (remplacement à fonction identique des équipements et matériels déficients, remise en état ou en fonction d’un composant ou d’un équipement suite à des défaillances ou détériorations constatées).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 #### ACTION (40,3 %)
 

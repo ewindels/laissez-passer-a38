@@ -29,7 +29,6 @@ errata: []
 ##### Rapport
 
 <!-- p. 3 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Avant-propos
 
@@ -44,7 +43,6 @@ Comme les rapports établis au titre des années 2020 et 2021, la structure du p
 Les données financières 2022 sont, sauf indications contraires, issues du système d’information budgétaire et comptable des ARS, sans retraitement.
 
 <!-- p. 4 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Sommaire
 
@@ -98,7 +96,6 @@ Les données financières 2022 sont, sauf indications contraires, issues du syst
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- sommaire -->
   - Télémédecine — p. 48
@@ -161,7 +158,6 @@ Les données financières 2022 sont, sauf indications contraires, issues du syst
 © Jeanne Accorsini
 
 <!-- p. 8 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Quelques éléments de référence relatifs au FIR
 
@@ -190,7 +186,6 @@ Depuis 2015 et l’article 56 de la LFSS, les missions du FIR sont articulées a
 Chaque mission comporte plusieurs dispositifs dont certains seront détaillés dans la seconde partie du présent rapport.
 
 <!-- p. 9 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Le cadre de gouvernance et de pilotage du FIR
 
@@ -201,7 +196,6 @@ Le Conseil national de pilotage (CNP) des ARS, instance de pilotage des ARS au n
 Les crédits du FIR sont réputés fongibles, ce qui signifie que les ARS ont la possibilité juridique de redéployer librement les crédits qui leur sont affectés au sein des différentes missions financées dans le cadre du FIR. Cette absence de « fléchage » impératif offre ainsi aux ARS la possibilité de s’écarter de l’utilisation historique des crédits pour les redéployer au profit de l’amplification du financement de dispositifs existant, de l’accompagnement d’initiatives ou innovations régionales, voire de réponses à des situations d’urgence. Cette fongibilité est limitée juridiquement par le mécanisme de protection des enveloppes de crédits « prévention » et « médico-social », parfois appelé « fongibilité asymétrique », et par la sanctuarisation par la loi de crédits dévolus à certains dispositifs. Elle est également limitée, à la marge, du fait du besoin de mobilisation du FIR au profit de dispositifs dont le niveau de financement est fixé au niveau national (par exemple dans le cas des appels à projets pilotés au niveau national). Enfin, elle est structurellement contrainte du fait de la nature des dispositifs financés par le FIR. Celle-ci génère des besoins de financement incompressibles ou fortement rigides. Des exceptions aux principes de fongibilité existent, notamment en ce qui concerne les enveloppes « prévention » et « médico-social » qui ne peuvent être utilisées pour le financement d’autres dispositifs. D’autres crédits pour le financement d’expérimentations nationales de télémédecine (programmes ETAPES) sont sanctuarisés par exception aux principes de fongibilité du FIR (pour plus d’informations sur ces dispositifs, se reporter à l’annexe 3).
 
 <!-- p. 10 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Les ressources du FIR
 
@@ -238,7 +232,6 @@ des éléments sur le poids des maladies chroniques.
 Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la péréquation, cette part du FIR a été réduite à 60 %. Ont ainsi été exclus du périmètre de la péréquation : les crédits « prévention » sur lesquels la péréquation appliquée en 2012 continue d’être mise en œuvre ainsi qu’un certain nombre d’autres crédits rattachés à des dispositifs devant prendre en compte d’autres impératifs, notamment la répartition territoriale de l’offre de soins (dispositifs relatifs à la permanence des soins et les mesures relatives au pacte territoire santé notamment). Ce mécanisme de péréquation s’est appliqué dès l’année 2015 en anticipant la carte territoriale des régions de 2016. Il a été mis en œuvre de manière progressive en encadrant l’évolution des dotations de chaque région de sorte que l’évolution annuelle de la dotation d’une région au titre de la péréquation ne puisse conduire une baisse supérieure à 1 % au titre de la péréquation. Ainsi, la péréquation génère une cible de réduction des dotations FIR de six ARS au profit de l’augmentation du FIR de six autres ARS, qui sera atteinte en 2025. Les DOM (ARS La Réunion, Mayotte, Guadeloupe, Guyane et Martinique) sont exclus du champ d’application de la péréquation, les trois critères retenus amenant à des perspectives d’évolution à la baisse trop significatives pour ces territoires. La Corse a été retirée du dispositif de péréquation en 2017 pour la même raison.
 
 <!-- p. 11 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p011-t091 pages=11 -->
 - **Unité** : En 2022, l’impact de la péréquation aura été le suivant :
@@ -259,7 +252,6 @@ Si une assiette de 80 % du FIR était initialement envisagée pour appliquer la 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Bilan général de la campagne 2022
 
@@ -272,7 +264,6 @@ Les recommandations formulées par la Cour des comptes dans son rapport sur la s
 Dans son rapport la Cour des comptes pointait avant tout la nécessaire simplification des financements par dotation aux établissements de santé. Il existe aujourd’hui 127 MIG qui recouvrent des thématiques très différentes ce qui peut engendrer une perte de lisibilité pour les acteurs. La Cour mentionne également une certaine contingence entre une partie des financements assurée via les MIGAC et des dépenses entrant dans le périmètre des budgets FIR des ARS. Elle recommande donc un resserrement de l’usage du vecteur de financement MIG aux missions ayant vocation à s’appliquer à l’ensemble du territoire et de transférer au FIR les missions relevant de l’initiative régionale dans un objectif de meilleure adéquation des ressources allouées aux besoins des territoires.
 
 <!-- p. 13 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p013-t068 pages=13 -->
 | MIG | Objectif |
@@ -297,7 +288,6 @@ Dans son rapport la Cour des comptes pointait avant tout la nécessaire simplifi
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Les priorités définies pour 2022
 
@@ -329,7 +319,6 @@ Les nouveaux dispositifs déployés par les ARS sur le territoire en 2022, notam
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Le premier arrêté interministériel 2022 de répartition des crédits FIR entre ARS, en date du 17 février 2022, a permis de déléguer 4 572,7 M€ aux ARS, dont :
 
@@ -364,7 +353,6 @@ L’arrêté du 27 février 2023 porte le montant délégué à 5 052,5 M€, so
 - Compléter l’aide exceptionnelle NAO (négociation annuelle obligatoire) au bénéfice des transporteurs sanitaires, portant le montant de cette aide de 65 M€ à 90 M€ pour 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p016-t102 pages=16 -->
 - **Titre** : Tableau de répartition annexé à l’arrêté du 27 février 2023 (pris au titre de l’année 2022) :
@@ -397,7 +385,6 @@ L’arrêté du 27 février 2023 porte le montant délégué à 5 052,5 M€, so
 (2) : crédits mentionnés au b) de l’article L1435-9 du code de la santé publique (3) :  A l’exception d’une liste réduite d’exceptions, l’ensemble des ressources du FIR est fongible, c’est-à-dire qu’il appartient à chaque directeur d’agence régionale de santé d’en décider des modalités d’usage (circulaire FIR du 16 février 2022) (4) : Crédits sanctuarisés : par exception aux principes généraux du fonds d’intervention régional, les crédits sanctuarisés ne peuvent être employés à d’autres usages que ceux au titre desquels ils ont été délégués
 
 <!-- p. 17 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p017-t102 pages=17 -->
 | Crédits sanctuarisés (4) › Niveau de dotation « sanctuarisé » | Dont enveloppe protégée « prévention » (1) | Dont enveloppe protégée « médico-social » (2) |
@@ -424,7 +411,6 @@ L’arrêté du 27 février 2023 porte le montant délégué à 5 052,5 M€, so
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Répartition des dotations du FIR en 2022*
 
@@ -443,7 +429,6 @@ Total enveloppe prévention : 14 %
 Enveloppe non protégée : 81 %
 
 <!-- p. 19 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p019-t131 pages=19 -->
 - **Titre** : Évolution des délégations de crédits aux ARS (en M€) (campagne 2021 et campagne 2022)
@@ -472,7 +457,6 @@ Enveloppe non protégée : 81 %
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Pour l’année 2022, l’objectif national de dépenses d’assurance maladie de l’ensemble des régimes obligatoires de base, tel que fixé par la loi de financement de la sécurité sociale pour 2022 était, pour le sous-objectif FIR, de 4,3 Mds€.
 
@@ -495,7 +479,6 @@ de gériatrie (116,3 M€) ; — Gestion des tensions estivales (42 M€) ;
 À elles seules, ces délégations représentent 487,25 M€ en 2022.
 
 <!-- p. 21 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p021-t091 pages=21 -->
 - **Titre** : Tableau de répartition entre les ARS des surcoûts liés à la gestion de la crise sanitaire en 2022 (en M€) :
@@ -522,7 +505,6 @@ de gériatrie (116,3 M€) ; — Gestion des tensions estivales (42 M€) ;
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### La ventilation des dépenses par mission
 
@@ -554,7 +536,6 @@ Répartition des dépenses du FIR en 2022
 33,5 % • Mission 2 Parcours de santé coordonnés, qualité et sécurité de l’offre sanitaire et médico-sociale 21,7 % • Mission 3 : Permanence des soins
 
 <!-- p. 23 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Évolution de la répartition des dépenses entre missons entre 2015 et 2022
 
@@ -583,7 +564,6 @@ La réduction des dépenses liées à la mission de prévention et de promotion 
 ©Laurent Chamussy
 
 <!-- p. 26 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # La mobilisation du FIR par les ARS dans le cadre de la gestion de la crise de la Covid-19
 
@@ -602,7 +582,6 @@ Les budgets FIR ont permis à chaque ARS de disposer d’un levier en appui de l
 ## « Le FIR a continué de prouver son agilité pour apporter des réponses réactives à la crise sanitaire. »
 
 <!-- p. 27 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p027-t084 pages=27 -->
 - **Titre** : Principaux postes de dépenses liées à la gestion de crise
@@ -632,7 +611,6 @@ La majorité des dispositifs engagés dans la lutte contre la Covid-19 ont été
 Mise en place dès 2020, la Stratégie « tester-alerter-protéger » (TAP) a pris fin progressivement à partir du début de l’année 2022, en effet, l’amélioration de la situation sanitaire et la vaccination de la population ont permis de réduire les équipes des médiateurs. Les dépenses afférentes au financement par les ARS de structures mobilisant des médiateurs LAC sont retracées dans la nomenclature FIR. Le montant total des crédits s’élevait à 65,3 M€ en 2021, il est de 21,2 M€ en 2022. Le nombre de médiateurs mobilisés dans ce cadre a évolué en fonction de la pression épidémique, mais également de la prise en compte des mouvements de population liés à la période estivale dans les zones touristiques (dépistages et actions de sensibilisation).
 
 <!-- p. 28 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Autres dispositifs financés par le FIR
 
@@ -665,7 +643,6 @@ Les ARS ont assuré le financement de l’indemnisation des libéraux à travers
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Transfert des crédits affectés à la gestion de la crise sanitaire à la gestion des tensions estivales
 
@@ -676,12 +653,10 @@ Cette enveloppe a permis de faire face aux tensions territoriales sur l’offre 
 ©Tristan Reynaud
 
 <!-- p. 30 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # MISSION 1 Promotion de la santé et prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie
 
 <!-- p. 31 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Le périmètre de la mission 1
 
@@ -710,7 +685,6 @@ Les MIG transférées dans le FIR en 2022 sont mentionnées en annexe 2 p100 du 
 Voir l’annexe n°2 détaillant tous les changements de nomenclature de la mission 1.
 
 <!-- p. 32 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p032-t084 pages=32 -->
 - **Titre** : Tableau des dépenses FIR 2020 – 2022 pour la mission 1 (en crédits de paiement – CP –, en M€) :
@@ -747,7 +721,6 @@ que des risques environnementaux
 18 % Dépistage et le diagnostic de maladies transmissibles
 
 <!-- p. 33 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Les principaux postes de dépenses
 
@@ -780,7 +753,6 @@ INSTRUCTION N°DGOS/R4/2022/217 du 10 octobre 2022 relative au nouveau cahier de
 Les consultations mémoire sont des consultations d’évaluation des troubles de la mémoire repérés par un médecin généraliste. Elles sont réalisées au sein d’un hôpital disposant de consultations mémoire ou auprès de neurologues libéraux. Des centres mémoire de ressources et de recherche (CMRR), au nombre de 28, exercent une fonction de recours pour des diagnostics complexes.
 
 <!-- p. 34 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Les consultations mémoire contribuent pleinement à la prévention de la perte d’autonomie des personnes âgées en participant à la structuration de la filière gériatrique et en travaillant en partenariat avec les établissements et services médico-sociaux qui prennent en charge les personnes âgées et les dispositifs d’appui à la coordination des parcours sur les territoires. Les ARS poursuivent leurs actions, d’une part, d’organisation des consultations mémoire sur les territoires, au travers d’une gradation des consultations afin de renforcer l’accès au diagnostic grâce à une meilleure orientation des personnes et de leurs aidants et, d’autre part, de répartition équitable des financements en tenant compte de leur activité répertoriée dans la Banque nationale Alzheimer.
 
@@ -811,7 +783,6 @@ Créé par la loi de financement de la sécurité sociale de 28 décembre 2018, 
 L’instruction susmentionnée, a rappelé le périmètre des actions à financer par les ARS au titre du fonds de lutte contre les addictions ainsi que les orientations annuelles de poursuite du dispositif de soutien par le Fonds.
 
 <!-- p. 35 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Les dispositifs nouvellement financés par le FIR ou ayant fait l’objet d’un renforcement en 2022
 
@@ -834,7 +805,6 @@ Pour faire suite aux annonces du Grenelle des violences conjugales, des centres 
 Montants 2022 (en CP) : 1,3 M€ contre 574,3 K€ en 2021 (imputation 1.2.36).
 
 <!-- p. 36 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Renforcement du financement des centres régionaux en antibiothérapie
 
@@ -857,7 +827,6 @@ Montants 2022 (en CP) : 500 K€.
 ©Tristan Reynaud
 
 <!-- p. 37 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Usages territoriaux du FIR
 
@@ -934,7 +903,6 @@ Programme d’accompagnement pour les populations souffrant du saturnisme
 Actions de prévention et promotion liée à l’obésité, les maladies métaboliques (HTA, Diabète...)
 
 <!-- p. 38 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS AUVERGNE-RHÔNE-ALPES
 
@@ -959,7 +927,6 @@ L’organisation de la première AGORA de la Santé sur la thématique de la « 
 Les thématiques abordées ont été les violences intrafamiliales, la prévention des violences en milieu scolaire et périscolaire, les violences et maltraitances institutionnelles, la santé mentale et les soins en psychiatrie (droits de patients, éthique et bientraitance). Cette Agora de la santé a ainsi permis de réunir sur l’ensemble du territoire de la Corse, l’ensemble des professionnels de santé, des professionnels des mondes de : l’Éducation nationale, de la Justice, de la Protection, du Social (services sociaux de l’État, de la Collectivité de Corse et associatifs), du monde associatif et des insulaires ; mais également les représentants de l’État et les élus. La confrontation des pratiques des professionnels et des bénévoles sur le terrain a permis de faire surgir de nouveaux projets et de nouvelles collaborations entre les acteurs. Des projets de formation se sont mis en place, par exemple les journées de sensibilisation de tous les professionnels de santé, du médicosocial, de la protection, de l’éducation et de la justice sur la prostitution des mineurs et des jeunes en Corse, etc.
 
 <!-- p. 39 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS GUYANE
 
@@ -990,7 +957,6 @@ Au 31/12/2022, 39 missions locales sur 43 disposent d’un point santé, qui a f
 La perspective pour les missions locales est de s’inscrire dans la réforme de France Travail, l’accompagnement global du jeune étant réaffirmé. Pour l’ARS, l’enjeu est de conforter la qualité et la quantité d’accompagnement en santé dans cette réforme ainsi qu’en renforçant le réseau d’acteurs de santé autour des jeunes les plus vulnérables (MDA, consultations jeunes consommateurs, CMPEA…)
 
 <!-- p. 40 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS OCCITANIE
 
@@ -1019,7 +985,6 @@ ACCOMPAGNEMENT DES JEUNES DANS LA SANTÉ ENVIRONNEMENTALE
 Dans le cadre de l’action «1000 premiers jours de l’enfant», l’ARS Bretagne et les Caisses d’allocation familiale d’Ille-et-Vilaine et du Morbihan ont lancé un appel à projets pour financer le développement de pratiques respectueuses de l’environnement et favorables à la santé des enfants au sein d’établissements accueillant de jeunes enfants. Alimentation et contenants - environnement intérieur et des espaces extérieurs - jeux et jouets plus sains - produits d’entretien... Ce sont quelques-unes des thématiques sur lesquelles les 11 établissements recevant de jeunes enfants retenus dans le cadre de l’appel à projets vont développer des pratiques respectueuses de l’environnement et favorables à la santé des enfants. Les partenaires mobilisent une enveloppe globale de 82 K€, dont 60 K€ sur le FIR. Le dispositif présente de nombreux atouts. Il consolide la prise en compte de la santé environnementale dans les établissements accueillant de jeunes enfants et sensibilise professionnels et parents à la thématique. Il crée aussi une dynamique collective permettant l’échange de bonnes pratiques. Une large diffusion des retours d’expériences est envisagée, à l’issue du bilan qui sera réalisé en fin d’année avec les partenaires. Cette action vient en prolongement de la dynamique en santé environnementale lancée en 2021 avec les maternités bretonnes.
 
 <!-- p. 41 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS CENTRE-VAL DE LOIRE
 
@@ -1056,7 +1021,6 @@ PROJET RÉSEAU PÉRINATAL DE CHAMPAGNE - ARDENNES (RPCA)
 Le RPCA organise un cycle de formations sur la santé sexuelle et l’éducation à la sexualité auprès des intervenants en milieu scolaire mais aussi auprès des professionnels de la protection judiciaire de la jeunesse (PJJ) ainsi que des professionnels de santé. Cette formation de deux jours est déployée sur les quatre départements de Champagne – Ardennes. La confrontation des deux expertises, personnels de l’Éducation Nationale et PJJ au contact des jeunes et professionnels de santé périnatalité formés à la santé sexuelle vise à apporter des réponses aux objectifs pédagogiques, mais aussi à former par département un groupe de personnes relais identifié comme ressource sur la santé sexuelle.
 
 <!-- p. 42 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Le projet prévoit également une évaluation sous forme d’enquête avec deux axes : un axe en direction des professionnels formés et un axe en direction des jeunes. Le projet du RPCA s’inscrit dans le cadre de la Stratégie Nationale de la santé sexuelle qui vise la promotion de la santé sexuelle par l’information, l’éducation, la communication et la formation à une santé sexuelle. Les publics visés par cette action sont les médecins et infirmiers scolaires, les enseignants de Sciences et Vie de la Terre (SVT) et d’Éducation physique, les Conseillers Principaux d’Éducation (CPE), les professeurs des écoles pour le 1er degré, les personnels de la Protection Judiciaire de la Jeunesse (PJJ). En 2022, quatre sessions de deux jours ont été organisées : 74 personnes ont été formées. En 2023, poursuite des formations organisées par le RPCA : ces formations sont en cours de déploiement en Lorraine auprès des professionnels de santé par le Réseau Périnatal Lorrain et portées par des collectivités territoriales en Alsace.
 
@@ -1075,7 +1039,6 @@ Les inégalités nutritionnelles en Martinique sont fortes. Par exemple, six fem
 - Un appel à projets ARS/État dans le cadre des 1000 premiers jours de l’enfant ; — Des projets pluriannuels en milieu scolaire en renforcement des compétences psychosociales ; — Un appel à projets interinstitutionnel nutrition-maladies chroniques ; — Un relai par les professionnels de santé (cf. CPOM ARS/URML ; CPTS ; etc.) ; — Un portage au sein des contrats locaux de santé et dans les collectivités ;
 
 <!-- p. 43 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Un renforcement de l’activité physique adaptée : référencement et publicité de l’offre, information des médecins sur sa prescription ; habilitation sur avis ARS/DRAJES de 10 maisons sport-santé maillant le territoire ; — Des actions de nutrition visant à prévenir la perte d’autonomie ; — Un renforcement de l’offre d’éducation thérapeutique du patient.
 
@@ -1102,14 +1065,12 @@ PROJET « BIEN VIVRE AVEC LES ÉCRANS »
 Ce projet partenarial à destination des jeunes, des parents et des professionnels est porté par la Communauté de Communes des Achard. Il répond parfaitement à un besoin clairement identifié sur ce territoire par les acteurs enfance-jeunesse : une problématique d’addiction chez les jeunes de 11 à 18 ans qui nécessite notamment une formation des professionnels pour leur permettre de comprendre les pratiques numériques actuelles et s’outiller pour accompagner les jeunes dans un usage responsable des écrans. Il conforte les actions amorcées depuis 2020 par le CLS. La délégation territoriale a choisi de soutenir ce projet structuré car il fédère l’ensemble des acteurs concernés et est une bonne opportunité pour un travail transversal CLS / services de la communauté de communes et initier une dynamique de territoire sur cette thématique avec les différents partenaires locaux.
 
 <!-- p. 44 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # MISSION 2
 
 Organisation et promotion de parcours de santé coordonnés et amélioration de la qualité et de la sécurité de l’offre sanitaire et médico -sociale
 
 <!-- p. 45 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Le périmètre de la mission 2
 
@@ -1138,7 +1099,6 @@ Voir l’annexe n°2 détaillant tous les changements de nomenclature de la miss
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Répartition des dépenses au sein de la Mission 2 7 % Développement des parcours
 
@@ -1171,7 +1131,6 @@ de l’offre sanitaire
 ©Shutterstock/Tommy Larey
 
 <!-- p. 47 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Les principaux postes de dépenses
 
@@ -1198,7 +1157,6 @@ Chaque DAC est composé d’une équipe pluriprofessionnelle (médecins, infirmi
 En 2022, les crédits employés pour des dispositifs d’appui à la coordination de parcours de santé complexes et aux dispositifs connexes représentent 239,7 M€ répartis comme suit :
 
 <!-- p. 48 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p048-t076 pages=48 -->
 |  |  |
@@ -1236,7 +1194,6 @@ Afin de soutenir le secteur des transports sanitaires dans le contexte de la ré
 - Une aide transitoire correspondant à une minoration de l’abattement appliquée sur les transports réalisés au titre de la garde ambulancière. Le versement de cette aide, commencé au second semestre 2019 s’est achevé au premier trimestre 2022, afin notamment d’inciter les acteurs à entrer activement dans la définition et la mise en œuvre de la réforme de la garde ambulancière dans les territoires ;
 
 <!-- p. 49 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Une aide exceptionnelle de compensation du manque à gagner pour les transporteurs sanitaires du fait du retard pris pour l’entrée en vigueur des revalorisations prévues par l’avenant 10 pour les transports urgents pré-hospitaliers. Le versement de cette aide, qui avait démarré au second semestre 2021, s’est achevé au premier trimestre 2022.
 
@@ -1269,7 +1226,6 @@ Prévu par le code général des collectivités territoriales, ce dispositif pr�
 Montants 2022 (en CP) : 53,5 M€ contre 39,3 M€ en 2021 (imputation 2.3.12).
 
 <!-- p. 50 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Télémédecine
 
@@ -1296,7 +1252,6 @@ Montants 2022 (en CP) : 38,2 M€ contre 32,2 M€ en 2021 (imputation 2.3.1).
 ©shutterstock/Ground Picture
 
 <!-- p. 51 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Centres périnataux de proximité
 
@@ -1317,7 +1272,6 @@ Le dispositif d’emploi accompagné a été créé par la loi du 8 août 2016 r
 Montants 2022 (en CP) : 26,2 M€ contre 21,8 M€ en 2021 (imputation 2.4.16).
 
 <!-- p. 52 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### FOCUS Les Assises de la santé mentale
 
@@ -1356,7 +1310,6 @@ Les Assises de la santé mentale sont imputées sur :
 Ces différents dispositifs sont présentés au sein du présent rapport dans la mission à laquelle ils sont rattachés.
 
 <!-- p. 53 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Les nouveaux dispositifs financés par les budgets FIR en 2022
 
@@ -1385,7 +1338,6 @@ Les budgets FIR des ARS ont pris en charge l’extension de la couverture des é
 Montants 2022 (en CP) : 1,1 M€ (imputation 2.2.20).
 
 <!-- p. 54 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Mise en place du soutien au développement des soins palliatifs et accompagnement de la fin de vie
 
@@ -1412,7 +1364,6 @@ INSTRUCTION N° DGOS/R4/DGCS/3B/2015/313 du 20 octobre 2015 relative à la mise 
 Montants 2022 (en CP) : 10,3 M€ contre (imputation 2.3.15).
 
 <!-- p. 55 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Usages territoriaux du FIR
 
@@ -1491,7 +1442,6 @@ Financement de la télémédecine et e-santé
 Adolescents (MDA)
 
 <!-- p. 56 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS BRETAGNE
 
@@ -1520,7 +1470,6 @@ LA LUTTE CONTRE L’IATROGÉNIE MÉDICAMENTEUSE CHEZ LE SUJET ÂGÉ
 Partant de ce constat, l’ARS a souhaité élaborer un appel à contribution sur l’optimisation médicamenteuse. L’objectif de ce dispositif est de réduire le risque iatrogène chez les personnes âgées polymédiquées par une meilleure coordination des soins entre la ville et l’hôpital grâce à un partage d’informations et la mise en place de réunions de concertations pluriprofessionnelles (RCP) entre les différents acteurs de soins. Le modèle organisationnel s’appuie sur le parcours IATROPREV, projet d’expérimentation nationale porté en Hauts-de-France, avec un repérage des patients selon deux portes d’entrée : ville et hospitalisation. Le projet a démarré en mars 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Le modèle financier FIR permet la rémunération des 12 établissements de santé et des professionnels de 1er recours. Il est basé sur un forfait partagé pour chaque patient bénéficiant d’une « optimisation médicamenteuse » en vue de réduire le nombre d’hospitalisations :
 
@@ -1551,7 +1500,6 @@ FATESAT
 En 2022, un plan de transformation des établissements et services d’aide par le travail (ESAT) a été présenté avec trois axes principaux liés aux droits et parcours d’emploi des travailleurs d’ESAT. Le Fonds d’Accompagnement de la Transformation des ESAT (FATESAT) a ainsi été déployé pour cofinancer des investissements nécessaires à la mise en œuvre du dernier axe : favoriser la montée en compétence et l’employabilité des travailleurs. L’ARS ARA a été dotée de deux enveloppes FIR d’un montant total de 1,9 M€. Cette somme a été répartie grâce à un appel à candidatures, sur la base du cahier des charges proposé dans la circulaire du 13 mai 2022. 90 dossiers de candidatures ont été réceptionnés fin juillet 2022. 64 dossiers remplissaient les critères d’éligibilité à la suite de l’instruction réalisée avec un avis des DDETS sur l’adéquation aux besoins des bassins d’emploi. Afin de financer l’ensemble de ces 64 projets éligibles, la direction de l’autonomie a mobilisé, en sus des enveloppes FIR, des crédits non reconductibles pour un montant de 762 K€. Il est envisagé à l’avenir un nouvel appel à projet.
 
 <!-- p. 58 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS BOURGOGNE FRANCHE-COMTÉ
 
@@ -1604,7 +1552,6 @@ mutualisés : démarches qualité, PAI, SI, permanence des soins, qualité de vi
 165 K€ alloués à la FHF pour trois ans (2022-2024) — Constitution d’une mission d’ingénierie ; — Diagnostic des coopérations existantes
 
 <!-- p. 59 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS GUYANE
 
@@ -1641,7 +1588,6 @@ EMPLOI ACCOMPAGNÉ
 - L’ARS soutient le déploiement de dispositifs d’emploi accompagné (DEA) au plan régional depuis 2017. Ces DEA comportent un accompagnement médico-social et un soutien à l’insertion professionnelle en vue de permettre à leurs bénéficiaires d’accéder et/ou de se maintenir dans l’emploi rémunéré sur le marché du travail. — La dotation nationale 2022 à hauteur de 1,9 M€ a permis de finaliser le fonctionnement de ces dispositifs dans le cadre de plateformes départementales intégrées associant en leur sein l’ensemble des acteurs médico sociaux et du service public de l’emploi en capacité d’accompagner vers et dans l’emploi une cohorte de personnes en situation de handicap.
 
 <!-- p. 60 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Les dispositifs sont, à l’heure actuelle, pleinement opérationnels et accompagnaient 936 personnes en région au 31 décembre 2022. Le nombre de personnes accompagnées par territoire est en totale cohérence avec la déclinaison régionale et infra départementale de la politique nationale sur cette thématique. — Ce dispositif est également en cohérence avec le niveau dans chaque territoire des demandeurs d’emploi fin de mois travailleurs handicapés (DEFMTH), des bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH) et du nombre de travailleurs d’ESAT.
 
@@ -1668,7 +1614,6 @@ des CPTS, au niveau régional et au niveau de chaque département.
 Le financement d’AgoraLib, d’un montant annuel maximal de 1 M€, a permis le recrutement d’un poste de chargé d’accompagnement dans chacun des 12 départements de la région. Au terme d’un an de fonctionnement, une méthodologie d’accompagnement au plus près des professionnels a été mise en place pour faire émerger des projets et les concrétiser. A ce jour 46 % de la population néo-aquitaine est couverte par une CPTS avec une augmentation annuelle de l’ordre de 30 %.
 
 <!-- p. 61 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS PROVENCE-ALPES-CÔTE D’AZUR
 
@@ -1695,12 +1640,10 @@ pour un total de 730,8 K€.
 La montée en charge des équipes est progressive avec toutefois des difficultés de recrutement dans certains territoires.
 
 <!-- p. 62 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # MISSION 3 Permanence des soins et amélioration de la répartition des professionnels et des structures de santé sur le territoire
 
 <!-- p. 63 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Le périmètre de la mission 3
 
@@ -1727,7 +1670,6 @@ Voir l’annexe n°2 détaillant tous les changements de nomenclature de la miss
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Répartition des dépenses au sein de la mission 3
 
@@ -1758,7 +1700,6 @@ médicales de garde
 ©Gwenn Dubourthoumieu
 
 <!-- p. 65 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Les principaux postes de dépenses
 
@@ -1787,7 +1728,6 @@ L’autre aspect de la PDSA est la mise en place de structures ad hoc, en partic
 Montants 2022 (en CP) : 17,7 M€ contre 15,5 M€ en 2021 (imputation 3.2.1).
 
 <!-- p. 66 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Renforcement de la mesure Ségur – accompagnements ouvertures temporaires de lits (à la demande)
 
@@ -1808,7 +1748,6 @@ Issue du Pacte de refondation des urgences (2019) puis réaffirmée dans le cadr
 Montants 2022 (en CP) : 35,3 M€ contre 10,1 M€ en 2021 (imputation 3.7).
 
 <!-- p. 67 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ##### Service d’accès aux soins (SAS) : quels bénéfices pour les patients ?
 
@@ -1833,7 +1772,6 @@ L’attractivité des MSP et des centres de santé les place au cœur de la stra
 Montant total (en CP) : 32 M€ en 2022 contre 26,3 M€ en 2021. Le budget FIR destiné aux maisons et aux centres de santé a permis : la formation de coordinateurs, un soutien financier pour la mise en opérationnalisation (région Hauts de France, cf. P67), le financement d’aides au démarrage et au fonctionnement (région Provence Alpes Côte d’Azur).
 
 <!-- p. 68 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Usages territoriaux du FIR
 
@@ -1916,7 +1854,6 @@ l’établissement des certificats décès aux
 heures de la PDSA
 
 <!-- p. 69 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS CENTRE-VAL DE LOIRE
 
@@ -1957,7 +1894,6 @@ L’organisation initiale des transports SMUR pédiatrique secondaires était ju
 - Organisation basée sur quatre SMUR pédiatriques AP- et un SMUR pédiatrique hors AP-HP, fonctionnant chacun de manière indépendante et sur des modèles distincts ; — Absence de coordination globale entre les différents SMUR pédiatriques, et suppléance en cas d’indisponibilité d’une équipe basée sur des règles successives de « bascule » d’une équipe vers une autre ;
 
 <!-- p. 70 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Régulation des appels d’Aide médicale Urgente (AMU) et des interventions primaires exercées différemment par les cinq SMUR pédiatriques ; — Régulation des transferts inter-hospitaliers organisée par secteurs territoriaux des différents SMUR, reposant d’abord sur le médecin transporteur du SMUR pédiatrique puis sur le principe d’une « bascule » en cas d’indisponibilité d’une équipe ; — Existence d’une fédération : « Inter-
 
@@ -2012,7 +1948,6 @@ des professionnels de santé ; — Promouvoir la politique départementale
 sur la présence médicale.
 
 <!-- p. 71 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 La traduction opérationnelle consiste en un accueil et accompagnement individuel personnalisé de chaque médecin généraliste ou interne. Le coût global du dispositif est de 417 K€ en 2022 permettant notamment le financement d’une équipe pluridisciplinaire dédiée à la mise en œuvre : sept agents mutualisés (pilotage, stratégie, animation de réseau, développement territorial, marketing, communication, data…)
 
@@ -2051,7 +1986,6 @@ Pour maintenir une offre de soins sur les territoires de permanence des soins, e
 35 % astreintes MMG, 26 % actes y compris delta MM et 8 % astreintes MM ;
 
 <!-- p. 72 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS BRETAGNE
 
@@ -2074,7 +2008,6 @@ Certains territoires sont caractérisés par une offre de soins insuffisante pou
 - S’installer dans une zone d’action complémentaire (ZAC) pour une durée minimale de cinq ans ; — Exercer une activité libérale conventionnée dans le secteur à honoraires opposables ; — Proposer une offre de soins de plus de huit demi-journées par semaine ; — Exercer en mode coordonné au moment de la demande ou au plus tard au terme du contrat ; — Participer au dispositif de permanence des soins ambulatoires.
 
 <!-- p. 73 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS GUADELOUPE
 
@@ -2113,7 +2046,6 @@ Permettre à tous les citoyens d’accéder à une offre de soins de proximité 
 - Favoriser l’articulation entre la médecine de ville et les établissements de santé : poursuivre le déploiement sur tous les territoires des structures d’exercice dans un souci de continuité de l’offre ; — L’évolution des pratiques : développer des nouvelles formes de prise en charge, des nouveaux métiers favorisant l’accès aux soins et la déclinaison des projets de soins (protocoles de coopérations, IPA, auxiliaires médicaux, usages de la e-santé…) ainsi que l’innovation technologique et organisationnelle afin de faciliter l’orientation des patients et la coordination de leurs parcours ;
 
 <!-- p. 74 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - La formation : adapter qualitativement et quantitativement l’offre de formation pour l’ensemble des professionnels et en particulier ceux souhaitant s’inscrire dans les nouveaux métiers de la santé et favoriser leur installation sur les territoires.
 
@@ -2134,12 +2066,10 @@ En 2022, l’ARS PACA a poursuivi ses actions visant à soutenir l’installatio
 En 2022, 140,8 K€ sont utilisés pour 19 contrats de début d’exercice signés en 2022 dont 15 pour accompagner la première installation de médecins généralistes et quatre pour des médecins spécialistes. En parallèle, l’ARS PACA a poursuivi ses actions visant à promouvoir l’exercice coordonné notamment en accompagnant l’émergence des structures d’exercice coordonné. Le soutien accordé après avis favorable rendu par la Commission de Coordination de l’Offre de Soins de Proximité départementale, se matérialise par une aide au démarrage versée à l’équipe porteuse du projet d’exercice coordonné (variable selon la nature de la structure) et une aide à l’accompagnement pour l’élaboration du projet de santé (variable selon la nature du projet d’exercice coordonné) versée directement à une structure d’appui labélisée. En 2022, la stratégie d’accompagnement a évolué. La labélisation des structures d’appui reconnues pour accompagner les porteurs de projets d’exercice coordonné, a été renouvelée et les conditions d’attribution des subventions ont été modifiées. En 2022, 204,5 K€ ont été attribués à ces structures pour accompagner l’élaboration des projets de santé. Focus sur des aides à l’ingénierie de projets territoriaux visant à soutenir l’offre de proximité : Dans le cadre du lancement du Plan Marseille en Grand, l’ARS PACA a missionné le CRES pour accompagner toute la dynamique de coordination des projets territoriaux spécifiques à hauteur de 65 K€ par an. Par ailleurs, d’autres actions sont également financées, par exemple: financement de Gynecobus à hauteur de 92 K€.
 
 <!-- p. 76 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # MISSION 4 Efficience des structures sanitaires et médico-sociales et amélioration des conditions de travail de leurs personnels
 
 <!-- p. 77 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Le périmètre de la mission 4
 
@@ -2154,7 +2084,6 @@ Voir l’annexe n°2 détaillant tous les changements de nomenclature de la miss
 ©Jeanne Accorsini
 
 <!-- p. 78 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p078-t103 pages=78 -->
 - **Titre** : Tableau des dépenses FIR 2021-2022 pour la mission 4 (en CP, en M€)
@@ -2179,7 +2108,6 @@ Voir l’annexe n°2 détaillant tous les changements de nomenclature de la miss
 Au sein de la mission 4, plus de 800 M€ sont consacrés aux opérations de modernisation, d’adaptation et de restructuration des établissements ou de leurs groupements.
 
 <!-- p. 79 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Répartition des dépenses au sein de la mission 4
 
@@ -2212,7 +2140,6 @@ sanitaires de la région
 2 % Efficience dans les structures sanitaires (hors RH)
 
 <!-- p. 80 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Les principaux postes de dépenses
 
@@ -2241,7 +2168,6 @@ Le Contrat d’Amélioration de la Qualité et de l’Efficience des Soins (CAQE
 Montants 2022 (en CP) : 14,05M€ contre 11,8M€ en 2021 (imputation 4.2.10).
 
 <!-- p. 81 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Contrats locaux d’amélioration des conditions de travail (CLACT)
 
@@ -2256,7 +2182,6 @@ Ces contrats locaux entre la direction d’un établissement et les représentan
 Montants 2022 (en CP) : 6,1M€ contre 7,3M€ en 2021 (imputation 4.4.1).
 
 <!-- p. 82 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Nouveaux dispositifs financés sur le FIR en 2022 et renforcement de dispositifs récents
 
@@ -2277,7 +2202,6 @@ Le Répertoire national de l’Offre et des Ressources en santé et accompagneme
 Montant 2022 en (CP) : 900 K€ (imputation 4.3.2).
 
 <!-- p. 83 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Usages territoriaux du FIR
 
@@ -2358,7 +2282,6 @@ courants du CHU de
 Martinique
 
 <!-- p. 84 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS BOURGOGNE FRANCHE-COMTÉ
 
@@ -2401,7 +2324,6 @@ Un plan d’attractivité a été développé avec plusieurs mesures, notamment 
 - Pour les contrats allocations étude : 2 AS, 61 IDE, 3 MEM et 1 MK. — Le développement de la pratique avancée L’ARS accompagne financièrement ceux qui s’engagent dans cette formation, en contrepartie d’un engagement d’exercer ensuite en région Centre-Val de Loire pendant un minimum de trois ans. En 2022, 52 IPA sont en formation. L’aide au financement de la formation est d’un montant de 60,5 K€ pour la totalité de la formation. L’ARS accompagne la montée en charge de cette formation en collaboration, ce qui se traduit par :
 
 <!-- p. 85 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - La création dès la rentrée de septembre 2022 de la mention pathologies chroniques et stabilisées, ce qui va contribuer à augmenter les effectifs en région ;
 
@@ -2442,7 +2364,6 @@ pause, fauteuil détente, casque de réalité virtuelle ; — L’appui aux solu
 logiciel de remplacement des agents.
 
 <!-- p. 86 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS GUYANE
 
@@ -2483,7 +2404,6 @@ ACCOMPAGNEMENT RH DES STRUCTURES MÉDICO-SOCIALES
 Pour l’accompagnement à l’amélioration des conditions de travail en faveur de la qualité de vie au travail, deux démarches ont été entreprises correspondant à deux enveloppes FIR :
 
 <!-- p. 87 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Un accompagnement et un soutien des directeurs des ESMS à la gestion de crise et aux suites à apporter notamment sur les ressources humaines. Pour cette action, 116 directeurs et directrices d’ESMS en ARA ont été accompagnés pendant deux ans. La démarche se poursuit jusqu’au 31 décembre 2023, soit la mobilisation de 500 K€ sur trois ans depuis 2020. Les financements ont été versés à l’OPCO Santé qui conduit l’action sous le pilotage de l’ARS et avec l’appui d’un prestataire. — Une formation-action a été mise en œuvre auprès de binômes de directeurs et de cadres dans les ESMS, avec pour objectif d’identifier des leviers managériaux, d’organisation et de conditions de travail pour favoriser l’attractivité et la qualité de vie au travail. 260 directeurs ont candidaté à l’AMI lancé en 2022. L’action est portée par l’OPCO et l’ARACT, sous le pilotage de l’ARS. Des diagnostics flash sont réalisés individuellement et des échanges collectifs de pratiques sont animés dans chaque département. Cette action mobilise des crédits à hauteur de 250 K€ pour l’ARACT et 350 K€ pour l’OPCO santé.
 
@@ -2504,7 +2424,6 @@ LE SOUTIEN À L’INVESTISSEMENT DANS LES ÉTABLISSEMENTS MÉDICO-SOCIAUX
 L’ARS Hauts-de-France a mobilisé en 2022 ses marges régionales du FIR à hauteur de 6,2 M€ pour soutenir l’investissement immobilier des établissements médico-sociaux. Ces financements ont été alloués afin de garantir la soutenabilité financière de certaines opérations immobilières de construction, restructuration, réhabilitation ou humanisation d’EHPAD, compte tenu de l’inflation constatée ces derniers mois dans les coûts de construction. Ce soutien via le FIR a également permis un démarrage rapide des travaux dans le but de bénéficier du refinancement par l’Europe du plan d’aide à l’investissement (PAI) Immobilier « personnes âgées » 2021-2024 de la CNSA doté de 26 M€ en 2022 pour la région. A ce titre, les 6,2 M€ qui ont été mobilisés sur le FIR en complément du PAI immobilier ont bénéficié à quatre EHPAD.
 
 <!-- p. 88 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS GUADELOUPE
 
@@ -2543,7 +2462,6 @@ L’ARS Nouvelle-Aquitaine porte des actions volontaristes en matière de déplo
 - Contenu du travail : atelier « gestion du stress post-traumatique » ;
 
 <!-- p. 89 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Contenu du travail : retour d’expérience de crise, atelier/formation à la réflexion éthique. Accompagnement de 113 structures pour 794 K€.
 
@@ -2586,12 +2504,10 @@ L’ARS a lancé un plan de mobilisation pour les ressources humaines en santé 
 Au titre de 2022, on peut noter la reconduction du partenariat avec l’ANFH pour participer au financement de la prise en charge des apprentis, l’augmentation de la valorisation de l’indemnisation des IDE qui s’inscrivent dans une formation IPA (enveloppe totale IPA de plus de 680 K€), la mise en place de dispositif innovant tel que le dispositif SASPAS en Vendée permettant à des internes de médecine générale d’assurer des consultations pour des patients sans médecin traitant.
 
 <!-- p. 90 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # MISSION 5 Développement de la démocratie sanitaire
 
 <!-- p. 91 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Le périmètre de la mission 5
 
@@ -2622,7 +2538,6 @@ Répartition des dépenses au sein de la mission 5
 47 % Recueil de la parole des usagers et citoyens
 
 <!-- p. 92 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 Cette mission correspond aux actions visant à renforcer l’exercice de la démocratie sanitaire dans le cadre notamment des thématiques suivantes : — La formation des représentants des usagers ;
 
@@ -2657,7 +2572,6 @@ le territoire accessible et de qualité ; — Mobiliser les leviers locaux d’a
 pour les métiers de la santé ; — Favoriser la prévention.
 
 <!-- p. 93 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # Usages territoriaux du FIR
 
@@ -2734,7 +2648,6 @@ Formation en lien avec l’EHESP
 ligne sur le dépistage, le diagnostic et l’annonce
 
 <!-- p. 94 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS AUVERGNE-RHÔNE-ALPES
 
@@ -2765,7 +2678,6 @@ témoignages d’usagers participant à des émissions radios et à des podcasts
 Le montant accordé par convention est de l’ordre de 14 K€ (maintenance du site internet, animation par un journaliste, gestion des invitations, prestations d’intervenants) versée à une association spécialisée dans l’accueil, la prise en charge et le suivi des personnes atteintes de troubles psychiques pour assurer le pilotage organisationnel du forum.
 
 <!-- p. 95 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ARS NORMANDIE
 
@@ -2796,7 +2708,6 @@ L’ARS a organisé la journée régionale des représentants des usagers. Le 15
 La matinée a été traitée en format assemblée avec un premier sujet sur le déploiement des Maisons Des Usagers en région Bretagne et un deuxième sujet sur les Conseils de la Vie Sociale. L’après-midi les participants ont pu échanger sur des sujets variés lors d’ateliers : « Ma mission de représentant des usagers : l’accompagnement et outils existants », « L’implication des représentants des usagers dans les Conseils Territoriaux de Santé : retour d’expérience », « L’usager, acteur de sa santé : l’exemple de l’éducation thérapeutique du patient » …
 
 <!-- p. 96 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 La satisfaction des participants sur ce type de journée est importante et conduira l’ARS Bretagne à renouveler l’organisation de ce type de journée en 2024.
 
@@ -2831,7 +2742,6 @@ CONSULTATION CITOYENNE EN LIGNE SUR LE DÉPISTAGE, LE DIAGNOSTIC ET L’ANNONCE
 Dans le cadre de la mise en œuvre de la feuille de route régionale cancer, l’ARS en collaboration avec le conseil territorial de santé a lancé en 2022 une consultation citoyenne en ligne sur le dépistage, le diagnostic et l’annonce. 654 personnes ont répondu à l’enquête en ligne diffusée via les réseaux sociaux, par emailing et lors du relais pour la vie du 19 octobre au 26 novembre 2022. Ce sondage a permis de recueillir la perception de la population quant au dépistage, au diagnostic et à l’annonce et a fait remonter le ressenti et les préoccupations des répondants avec des retours très négatifs.
 
 <!-- p. 97 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 L’objectif de cette consultation est de pouvoir faire le lien avec la feuille de route et d’adapter les actions notamment de communication et d’information à mettre en œuvre afin de répondre aux attentes de la population. À ce titre l’ARS a mobilisé 14,4 K€ sur le FIR en 2022.
 
@@ -2884,7 +2794,6 @@ ANNEXE N°6 Dépenses FIR 2022 par destination, en AE et en CP
 ©Tristan Reynaud
 
 <!-- p. 100 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Annexe n° 1
 
@@ -2909,7 +2818,6 @@ FIR : fonds d’intervention régional FLCA : Fonds de lutte contre les addictio
 GEM : groupe d’entraide mutuelle GHT : groupement hospitalier de territoire
 
 <!-- p. 101 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 # H
 
@@ -2940,7 +2848,6 @@ TAP : Tester, Alerter, Protéger U
 URPS : union régionale des professionnels de santé UNAASS : union nationale des associations agréées d’usagers du système de santé URAASS : union régionale des associations agréées d’usagers du système de santé
 
 <!-- p. 102 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Annexe n° 2
 
@@ -2975,7 +2882,6 @@ CHANGEMENTS AU SEIN DE LA MISSION 5 :
 La mission 5.2 du rapport FIR 2021 est supprimée et redirigée vers la nouvelle mission 5.99 du rapport 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Annexe n° 3
 
@@ -3004,7 +2910,6 @@ de la gestion du fonds ; — Arrête le bilan annuel du FIR.
 Le secrétariat général des ministères chargés des affaires sociales (SGMCAS) coordonne, en lien avec l’ensemble des directions du ministère et la Caisse nationale de solidarité et de l’autonomie (CNSA), le pilotage opérationnel du FIR. Cette action s’incarne notamment au travers de la préparation des grands rendez-vous budgétaires et de l’élaboration du rapport d’activité FIR remis au Parlement. Le SGMCAS assure également le pilotage du plan d’amélioration continue du FIR et le respect de ses principes spécifiques définis par le législateur, notamment en matière de non-fléchage des crédits. Il anime en outre, depuis 2019, l’exercice de dialogue de gestion annuel FIR avec l’ensemble des ARS. Au sein du SGMCAS, la direction des finances, des achats et des services (DFAS) assure le rôle de tutelle budgétaire des ARS, ce qui inclut l’approbation des budgets FIR.
 
 <!-- p. 104 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 AU NIVEAU RÉGIONAL Depuis le 1er janvier 2016, les ARS assurent la gestion budgétaire et comptable du FIR au travers d’un budget annexe qui permet de gérer les crédits de façon pluriannuelle pour plus de cohérence, d’efficience et de lisibilité. Dans ce cadre, elles assurent l’intégralité du circuit des dépenses au titre du FIR, à l’exception de dépenses que les caisses primaires d’assurance maladie (CPAM) payent directement auprès des professionnels de santé libéraux, et qui leur sont ensuite remboursées par le FIR. La gestion du FIR s’inscrit dans le cadre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (dit « décret GBCP »). Par ailleurs, le budget annexe FIR ainsi que le compte financier de chaque ARS sont soumis à l’approbation de leur conseil de surveillance respectif. Celui-ci est composé de 25 personnes ayant voix délibérative : 5 représentants de l’État, 9 représentants des partenaires sociaux de l’Assurance Maladie, 4 représentants des collectivités territoriales, 3 représentants des usagers, 4 personnalités qualifiées. Les ARS pilotent l’utilisation du FIR en application des orientations nationales adaptées en fonction des spécificités territoriales et en cohérence avec les projets régionaux de santé (PRS). Les modalités de pilotage du fonds d’intervention régional diffèrent selon les ARS, particulièrement en matière d’organisation interne. À titre d’illustration, les référents FIR des ARS, interlocuteurs du secrétariat général dans le cadre du pilotage national du FIR, peuvent occuper leurs fonctions au sein de direction des financements, de direction de la stratégie, des directions des affaires financières/agences comptables… Parmi les activités de pilotage du FIR régional peuvent être notamment mis en exergue :
 
@@ -3027,7 +2932,6 @@ En revanche, les ARS peuvent s’écarter du montant délégué au titre de ces 
 Les crédits « sanctuarisés » L’article 36 de la LFSS 2014 concernant le programme Expérimentations de télémédecine pour l’amélioration des parcours en santé (ÉTAPES), ainsi que l’article 92 de la loi du 26 janvier 2016 de modernisation de notre système de santé, pour l’accompagnement d’une série de projets, portent dérogation au principe de fongibilité : les crédits délégués au titre de ces dispositifs ne peuvent être affectés au financement d’autres activités.
 
 <!-- p. 105 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Annexe n° 4
 
@@ -3066,7 +2970,6 @@ Le décret n°2012-271 du 27 février 2012 relatif au fonds d’intervention ré
 Modifié par ordonnance n°2018-20 du 17 janvier 2018 – art. 10 Un fonds d’intervention régional finance, sur décision des agences régionales de santé, des actions, des expérimentations et, le cas échéant, des structures concourant :
 
 <!-- p. 106 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 1° À la promotion de la santé et à la prévention des maladies, des traumatismes, du handicap et de la perte d’autonomie ; 2° À l’organisation et à la promotion de parcours de santé coordonnés ainsi qu’à la qualité et à la sécurité de l’offre sanitaire et médico-sociale ; 3° À la permanence des soins et à la répartition des professionnels et des structures de santé sur le territoire ; 4° À l’efficience des structures sanitaires et médico-sociales et à l’amélioration des conditions de travail de leurs personnels ; 5° Au développement de la démocratie sanitaire.
 
@@ -3089,7 +2992,6 @@ Créé par loi n°2017-1836 du 30 décembre 2017 – art. 69 Par dérogation au 
 Modifié par loi n°2017-1836 du 30 décembre 2017 – art. 69 Les orientations nationales du fonds sont déterminées par le Conseil national de pilotage des agences régionales de santé.
 
 <!-- p. 107 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 La répartition régionale des crédits est fixée chaque année par arrêté des ministres chargés de la santé, du budget, de la sécurité sociale, des personnes âgées et des personnes handicapées, après avis du conseil national de pilotage des agences régionales de santé. Les crédits du fonds, délégués aux agences régionales de santé, sont gérés dans le cadre du budget annexe mentionné à l’article L. 1432-5. Le paiement des dépenses des budgets annexes des agences régionales de santé peut être confié, par arrêté des ministres chargés de la santé, du budget et de la sécurité sociale, à un organisme chargé de la gestion d’un régime obligatoire de l’assurance maladie lorsque les sommes sont directement versées aux professionnels de santé. Les crédits des budgets annexes non consommés en fin d’exercice peuvent être reportés sur l’exercice suivant, dans la limite d’un plafond fixé par arrêté des ministres chargés de la sécurité sociale et de la santé. Les sommes notifiées par les agences régionales de santé au titre d’un exercice pour des actions, expérimentations et structures financées par les crédits du fonds sont prescrites au 31 décembre du troisième exercice suivant celui de leur notification. Les crédits non consommés qui ne sont pas reportés sur l’exercice suivant et les crédits correspondant aux sommes notifiées prescrites sont pris en compte pour le calcul du montant des crédits attribués l’année suivante au titre du fonds d’intervention régional fixé par l’arrêté mentionné au deuxième alinéa du présent article. En vue d’assurer un suivi de l’utilisation des dotations affectées au fonds d’intervention régional, le ministre chargé de la santé est informé de l’exécution des budgets annexes, dans des conditions fixées par décret. Un bilan de l’exécution des budgets et des comptes de l’année précédente, élaboré sur la base des données transmises par chaque agence régionale de santé, est adressé au Parlement avant le 15 octobre de chaque année. Ce bilan contient notamment une analyse du bien-fondé du périmètre des actions mentionnées à l’article L. 1435-8, de l’évolution du montant des dotations régionales annuelles affectées au fonds ainsi qu’une explicitation des critères de répartition régionale.
 
@@ -3110,7 +3012,6 @@ Le I précise les principales actions relevant de la mission 1 du FIR : promotio
 Le II précise les principaux dispositifs et actions relevant de la mission 2 du FIR : organisation et promotion de parcours de santé coordonnés ainsi que la qualité et la sécurité de l’offre sanitaire et médico-sociale. II.-Au titre des missions mentionnées au 2° de l’article L. 1435-8, le fonds participe notamment au financement : 1° Du développement des parcours de santé coordonnés et des modes d’exercice dont l’objectif est d’expérimenter de nouvelles pratiques, organisations ou coopérations entre les structures sanitaires et médico-sociales et les professionnels de santé, en particulier grâce aux systèmes d’information de santé ;
 
 <!-- p. 108 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 2° Des réseaux de santé mentionnés à l’article L. 6321-1 ; 3° Des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre sanitaire ; 4° Des actions visant à améliorer la qualité et la sécurité des soins et des prises en charge de l’offre médico-sociale, particulièrement lorsque la complexité et l’urgence des situations le nécessitent ; 5° Des actions favorisant un exercice pluridisciplinaire et regroupé des professionnels de santé ; 6° Des actions des centres périnataux de proximité mentionnés à l’article R. 6123-50, en vue d’améliorer la qualité et la sécurité des soins.
 
@@ -3121,7 +3022,6 @@ Le IV précise les principaux dispositifs et actions relevant de la mission 4 du
 Le V précise que la mission 5 du FIR : développement de la démocratie sanitaire finance des actions répondant aux besoins des usagers et des formations effectuées par leurs représentants. V.-Au titre des missions mentionnées au 5° de l’article L. 1435-8, le fonds participe notamment au financement d’une part de toute action visant à améliorer la prise en compte des attentes et des besoins des usagers du système de santé et d’autre part des formations des représentants de ces derniers.
 
 <!-- p. 109 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Article R. 1435-17 relatif aux bénéficiaires du FIR : professionnels, collectivités publiques, organismes quel que soit leur statut et prestataires extérieurs dans le respect des contrats passés selon les règles de la commande publique
 
@@ -3146,7 +3046,6 @@ Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Chaque agence ré
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les ministres en charge de la santé et de la sécurité sociale, les agences régionales de santé et les organismes chargés de la gestion d’un régime obligatoire de l’assurance maladie chargés du paiement de certaines dépenses relevant des missions du fonds d’intervention régional pour le compte des agences régionales de santé en application de l’article L. 1435-10 échangent les informations comptables et financières nécessaires au suivi national et régional du fonds. Les ministres chargés de la santé et de la sécurité sociale élaborent les comptes du fonds d’intervention régional, qui se fondent sur une consolidation des comptes financiers des budgets annexes établis par les agences régionales de santé, et les transmettent au Conseil national de pilotage et aux directeurs généraux des agences régionales de santé avant le 30 avril de l’exercice suivant. Un arrêté des ministres chargés de la santé et de la sécurité sociale précise les modalités techniques d’application du présent article.
 
 <!-- p. 110 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Article R. 1435-28 du CSP relatif à l’élaboration annuelle du budget du FIR par chaque DGARS et à sa transmission pour information au CNP
 
@@ -3171,7 +3070,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Lorsque le bénéf
 Modifié par décret n°2015-1230 du 2 octobre 2015 – art. 2 Les organismes d’assurance maladie chargés par l’arrêté mentionné au troisième alinéa de l’article L. 1435-10 du paiement de certaines dépenses relevant des missions du fonds d’intervention régional versées directement aux professionnels de santé effectuent le paiement des sommes pour le compte des agences régionales de santé, qui en assurent l’ordonnancement, dans les conditions fixées par l’article 40 de la loi n° 2014-1545 du 20 décembre 2014 relative à la simplification de la vie des entreprises.
 
 <!-- p. 111 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 - Article R. 1435-33 du CSP relatif aux mesures pouvant être adoptées par les DGARS en cas d’inexécution des engagements pris par l’organisme bénéficiaire
 
@@ -3190,7 +3088,6 @@ Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le Conseil nationa
 Créé par décret n°2012-271 du 27 février 2012 – art. 1 Le fonds d’intervention régional est soumis au contrôle économique et financier de l’État dans les conditions fixées par le décret n° 55-733 du 26 mai 1955.
 
 <!-- p. 112 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Autres textes réglementaires relatifs au FIR
 
@@ -3226,7 +3123,6 @@ Arrêté du 27 février 2012 fixant la nature des charges relatives à la perman
 Arrêté du 27 février 2012 fixant la liste et les conditions de versement des aides individuelles, des prestations et des compléments de rémunération financés par le fonds d’intervention régional
 
 <!-- p. 113 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 #### Circulaires annuelles sur le FIR
 
@@ -3259,7 +3155,6 @@ CIRCULAIRE N° SG/Pôle Santé ARS/2021/54 du 12 février
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Annexe n°5
 
@@ -3292,7 +3187,6 @@ CIRCULAIRE N° SG/Pôle Santé ARS/2021/54 du 12 février
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- tableau id=p115-t248 pages=115 -->
 | Mission 3 › 2021 | 2022 | Mission 4 › 2021 | 2022 | Mission 5 › 2021 | 2022 |
@@ -3319,7 +3213,6 @@ CIRCULAIRE N° SG/Pôle Santé ARS/2021/54 du 12 février
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 ## Annexe n°6
 
@@ -3558,7 +3451,6 @@ CIRCULAIRE N° SG/Pôle Santé ARS/2021/54 du 12 février
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: FONDS D’INTERVENTION RÉGIONAL / Rapport d'activité 2022 -->
 
 <!-- p. 128 -->
 

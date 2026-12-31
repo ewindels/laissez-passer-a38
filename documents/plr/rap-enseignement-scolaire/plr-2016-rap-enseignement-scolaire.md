@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -117,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Enseignement scolaire
 
@@ -132,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -151,7 +148,6 @@ Par ailleurs, on mesure une amélioration notable de la fluidité des parcours �
 Les réformes entrées en vigueur à la rentrée 2016 poursuivent l'objectif de conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun. Elles donnent la priorité à la qualité des enseignements et à leur mise en cohérence avec les parcours adaptés au potentiel de chaque élève, quelles que soient ses origines ou les difficultés qu'il puisse rencontrer. Ainsi, la continuité pédagogique inter-cycles et inter-degrés, premier maillon de la mise en œuvre des réformes, est réalisée grâce à la réorganisation des cycles d’apprentissage et à la redéfinition du socle commun de connaissances, de compétences et de culture. Désormais, le cadre rénové de l'école est en place au travers de la nouvelle organisation des cycles, des nouveaux programmes et des nouvelles possibilités offertes dans l'organisation des enseignements favorables aux innovations pédagogiques. En effet, les contenus des programmes repensés à la lumière du socle commun de connaissances, de compétences et de culture défini par le décret n° 2015-372 du 31 mars 2015, la mise en cohérence des pratiques pédagogiques avec les avancées de la recherche, et l’actualisation des parcours de formation des maîtres, l'illustrent pleinement. La continuité pédagogique entre le collège et le lycée est renforcée pour consolider la maîtrise des compétences en langue française et en mathématiques, préalable à la poursuite d’études, et la nécessaire augmentation des niveaux de qualification.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 9 -->
 
 De l'école au lycée, la mise en place du parcours d'éducation artistique et culturelle (PEAC) accentue la dimension humaniste du curriculum scolaire et celle du « parcours  Avenir » renforce la continuité et la visibilité des parcours possibles pour l'élève.
 
@@ -166,7 +162,6 @@ Pour atteindre cet objectif, la réforme du collège, déployée de manière con
 Dans ce cadre renouvelé, la formation initiale et continue des enseignants devient un véritable levier innovant et adapté, au service de l'acte pédagogique, pour répondre aux besoins de chaque élève dans une société en mutation. 250 formateurs forment et accompagnent désormais les équipes en éducation prioritaire. La formation des enseignants répond par ailleurs aux enjeux éducatifs et sociétaux de notre pays. En attestent les priorités retenues dans le cadre du plan national de formation déployé de septembre 2016 à août 2017. Parmi celles-ci, figurent en effet l’école maternelle, la refondation de la scolarité obligatoire, l’éducation aux valeurs de la République, l’éducation aux médias et à l’information, l’école inclusive, le climat scolaire, l’école à l’ère du numérique, la liaison entre formation initiale et formation continue, la culture de l’encadrement. Ces priorités prolongent, en l’amplifiant, l’effort de formation engagé en 2015-2016 avec le déploiement d’un plan exceptionnel de formation à la réforme du collège et aux nouveaux programmes. Poursuivie tout au long de la vie, et inscrite dans les plans nationaux de formation (PNF), la formation bénéficie aux cadres pédagogiques et administratifs des ministères chargés de l’éducation nationale et de l’agriculture.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 Enfin, l’entrée effective de l’école dans l’ère du numérique doit empêcher la progression de la fracture numérique. En effet, elle permet de développer les compétences numériques des élèves et contribue à réduire les inégalités territoriales face à l'accès à la culture et aux innovations pédagogiques utilisant ces outils. Elle est effective car 1 817 écoles et 1 668 collèges sont, ou sont en passe d’être, connectés à la rentrée 2016. Élèves et enseignants expérimentent ainsi de nouvelles formes d’enseignement et d’apprentissage. C’est aussi grâce au programme « Écoles connectées », piloté par la mission « Très Haut Débit » en collaboration avec la direction du numérique pour l’éducation (DNE), qui nécessite une mobilisation forte et coordonnée de plusieurs services de l’État, dont le Commissariat général à l’investissement (CGI), le Commissariat général à l’égalité des territoires (CGET) et les préfectures, que ces avancées ont pu être obtenues.
 
@@ -181,7 +176,6 @@ Combattre les inégalités c'est aussi promouvoir la santé des élèves et cont
 La dimension d'une école inclusive est prise en compte au travers d’un ensemble complet de mesures. La circulaire n° 2016-117 du 8 août 2016 relative au parcours de formation des élèves en situation de handicap dans les établissements scolaires définit l'ensemble des réponses de droit commun et les modalités de saisine de la maison départementale des personnes handicapées (MDPH) lorsque la situation de l'élève le nécessite. De plus, le droit au parcours de formation et insertion professionnelle est réaffirmé pour les accompagnants, de même que la généralisation d'un module spécifique dans la formation initiale des personnels d'éducation. La professionnalisation des accompagnants qui bénéficient des mêmes formations (Éducation nationale / établissements et services sociaux et médico-sociaux -ESMS, / MDPH) permet à tous les acteurs de bénéficier d’une culture commune et consolide leur insertion professionnelle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 11 -->
 
 ### RÉUSSIR L’INSERTION PROFESSIONNELLE GRÂCE À L’OBTENTION DES DIPLÔMES CORRESPONDANT AUX FORMATIONS INITIALES ET À UNE ORIENTATION CHOISIE EN LIEN AVEC LE CONTEXTE ÉCONOMIQUE
 
@@ -194,7 +188,6 @@ L'atteinte de l'objectif profite aussi de la mise en œuvre de la réforme terri
 Le décret n° 2014-1100 du 29 septembre 2014, en créant le label « Campus des métiers et des qualifications », répond à ce constat. Chaque campus offre une gamme variée de formations professionnelles, technologiques et générales, secondaires et supérieures, toutes en lien avec un secteur d’activité déterminé porteur d’emplois, qui correspond à un enjeu économique national ou régional. Par ailleurs, leur offre de formation est sous tendue par la conception de parcours de formation contribuant à la lisibilité de l’orientation pour les élèves et leurs familles. Le territoire national compte aujourd’hui 77 campus des métiers et des qualifications. La réorganisation de l’offre de formation dans les académies, autour des lycées des métiers et des campus des métiers et des qualifications, renforce les coopérations entre le système éducatif et le monde économique au service de l’insertion professionnelle des jeunes diplômés. De plus, inscrite dans la feuille de route de la grande conférence sociale de juillet 2014, en œuvre depuis la rentrée 2014, la mobilisation collective en faveur de l’apprentissage permettra de former 500 000 apprentis d’ici à 2017. L’éducation nationale se mobilise particulièrement avec l’objectif de former un nombre accru d’apprentis dans les établissements publics locaux d’enseignement (EPLE), en ciblant les premiers niveaux de qualification et les métiers en tension. Les entrées en contrats d'apprentissage ont augmenté, passant à 5 972 en juin 2016 contre  5 238 l'année précédente, secteur public et privé confondus. Le ministère de l’éducation nationale prend également sa part en tant qu’employeur d’apprentis depuis septembre 2015 et propose une communication rénovée qui a pour objet de faire évoluer l’image de l’apprentissage auprès des jeunes et de leurs familles. De plus, l'alternance s'invite dans le recrutement des enseignants avec l'expérimentation, d’une première année du master "métier de l’enseignement, de l’éducation et de la formation" (Meef) en alternance qui a été menée dans les académies de Guyane et de Créteil et a été étendue aux académies qui peinent à couvrir leurs besoins en emplois (Amiens, Reims, Versailles). Enfin, la persévérance scolaire est un sujet prioritaire, un enjeu national de cohésion sociale, comme en témoigne la cible 2017 très volontariste portée à 7,5 % de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé pour la seule France métropolitaine). Même si la France a atteint la cible Europe 2020, avec une moyenne inférieure de deux points à celle des pays européens, la mobilisation dans la lutte contre le décrochage reste totale, car c'est ainsi, qu'année après année, le flux de décrocheurs s’amenuise considérablement puisqu’il avoisine 98 000 décrocheurs aujourd’hui, au lieu des 140 000 jeunes quittant le système de formation initiale sans avoir obtenu une qualification équivalente au baccalauréat ou un diplôme à finalité professionnelle, en 2010.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 Ces évolutions positives sont liées à l'instauration de la gouvernance dédiée au décrochage, au niveau national, avec la création d’un Comité interministériel de lutte contre le décrochage, et au niveau régional, avec la tenue de comités opérationnels dans les cadres existants. Les trois champs (prévention, intervention, remédiation) sont couverts et les différentes parties prenantes de la politique publique (ministères concernés, associations, etc.) sont mobilisées. Quand le décrochage a eu lieu, plusieurs mesures sont en place dont le droit au retour en formation, s’accompagnant de bourses de reprise d’études pour ces jeunes sans qualification. Le nombre de structures de retour à l’école (SRE) du type « micro lycées » hébergées en EPLE, est passé de douze en 2012 à trente-six aujourd’hui, ce qui permet le retour en formation d'un nombre croissant de jeunes. Afin de pérenniser ces résultats, la circulaire n° 2016-212 du 30 décembre 2016 relative à la mission de lutte contre le décrochage scolaire, redéfinit les missions et les compétences des personnels impliqués dans cette lutte, dans le cadre d’un nouveau référentiel national d’activités et de compétences. Les conditions d’exercice de ces personnels sont clarifiées et améliorées afin de mieux prendre en compte l’évolution de leurs missions ainsi que la diversité de leurs fonctions.
 
@@ -218,7 +211,6 @@ L’objectif 1 du programme 230 « Faire respecter l'école, améliorer le clima
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 13 -->
 
 ### Indicateur P140.1.2 : Proportion d'élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun
 
@@ -256,7 +248,6 @@ Source des données : MENESR – DEPP. Champ : enseignements public et privé, F
 - dénominateur : population répartie selon les mêmes tranches d’âge. Il s’agit d’un indicateur conjoncturel, qui mesure le taux d’accès d’une population théorique, et non le taux d’accès d’une génération réelle, lequel ne peut être calculé que lorsque celle-ci a atteint 18 ans. En particulier, si les taux de redoublement évoluent et si les taux de réussite se modifient fortement, ce taux conjoncturel est déformé par rapport au taux d’accès véritable d’une génération. La population par âge est issue des estimations publiées chaque année par l'INSEE. Les deux dernières années sont soumises à révision ainsi, en 2016, les taux des sessions 2014 et 2015 sont encore provisoires.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 <!-- tableau id=p014-t136 pages=14 -->
 - **Titre** : Indicateur MEC.2.2 : Taux d'accès au baccalauréat (champs public et privé) (du point de vue du citoyen)
@@ -298,7 +289,6 @@ Ce taux couvre l’ensemble des modes d’accès au baccalauréat (enseignement 
 Par ailleurs, à partir du PAP 2015, cet indicateur a intégré un sous-indicateur portant sur le taux d’accès au baccalauréat des enfants appartenant aux familles des professions et catégories sociales (PCS) défavorisées, également décliné, pour information, pour les 3 voies du baccalauréat. Ce sous-indicateur permet de mesurer, dans une optique de démocratisation de l’enseignement secondaire, la progression du niveau de formation des jeunes des milieux les moins favorisés. Ce nombre est obtenu en calculant, pour chaque âge et pour la catégorie socioprofessionnelle considérée, le rapport du nombre de lauréats à la population totale de cet âge et de cette catégorie socioprofessionnelle, puis en faisant la somme de ces taux par âge. On distingue les bacheliers par âge mais, afin de tenir compte des différences de parcours scolaires, les classes ou regroupements d’âge sont différents selon le type de baccalauréat (général, technologique ou professionnel). On somme ensuite, pour chaque PCS, le taux d’accès au baccalauréat.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Enseignement scolaire Mission 15 -->
 
 Les origines sociales sont définies à partir de la nomenclature des PCS de l’INSEE; la catégorie « défavorisée » comprend principalement les ouvriers, les retraités ouvriers, les employés, les chômeurs n’ayant jamais travaillé, les personnes sans activité professionnelle et les personnes de PCS inconnue. En outre, en l'absence de bases de données démographiques par PCS, les répartitions par PCS sont estimées sur les élèves entrés en 6 e à la rentrée précédant la session de baccalauréat (par exemple, rentrée 2015 pour le baccalauréat de la session 2016).
 
@@ -336,7 +326,6 @@ Néanmoins, le taux d’accès au diplôme national du DNB (public +privé) est 
 La valeur 2016 du taux d’accès au DNB sera définitive en 2018. Toutefois, on constate que l’accès à ce premier diplôme poursuit sa progression et dépasse la prévision actualisée en 2016 : la cible 2017 est, elle, manifestement plus volontariste. En effet, l’amélioration de la fluidité des parcours dans le 1 er degré et au collège s’accompagne d’une augmentation du taux d’accès à la 3e avec de surcroît la mise en œuvre de dispositifs favorables à la persévérance scolaire, ce qui contribue à l’augmentation du vivier de candidats en capacité d’accéder au DNB. Il n’en reste pas moins que 15,5 % d’une génération ne possède pas ce diplôme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 L'augmentation du niveau global des qualifications est mesurée au travers de l'obtention du baccalauréat qui est encore le premier grade universitaire en France. Aussi, en 2016, la part des bacheliers dans une génération est portée à 78,8 %, après la baisse enregistrée en 2015. En effet, Le taux d’accès au baccalauréat d’une génération varie légèrement d’une année à l’autre mais il est ici légèrement supérieur à la prévision actualisée au PAP 2016. Sachant que les valeurs 2014 et 2015 ne sont pas définitives, on constate à ce stade une augmentation de 1,6 point du taux d’accès au baccalauréat entre 2015 et 2016, après la baisse conjoncturelle de 1,1 point, l'année précédente.
 
@@ -349,7 +338,6 @@ Avec 15,5 % d'une génération qui n'obtient pas le DNB, on aborde le sujet de l
 La proportion de jeunes sans diplôme et qui ne poursuivent pas d'études est en baisse. En effet, les mesures effectuées avant et lors de la fixation de la cible 2017 correspondaient au seul champ de la France métropolitaine, ce qui n'est plus le cas aujourd’hui car les départements d'Outre-mer sont désormais inclus dans le périmètre de calcul. Aussi,la cible actualisée au PAP 2016 est devenue non pertinente. Néanmoins, dans le nouveau périmètre, l'objectif « Europe 2020 » d’abaisser le taux de décrochage scolaire à moins de 10 % est largement dépassé puisque ce taux est, en 2016, de 8,9 %. Malgré ces progrès, les risques sociaux encourus par les jeunes sans qualification sont tels que tout doit être mis en œuvre pour remédier à cette situation et faire que cet indicateur tendent vers une valeur de plus en plus faible, car l’école ne doit laisser personne au bord du chemin. C’est pourquoi, le plan de lutte contre le décrochage scolaire, avec pour objectif de ne pas dépasser 80 000 décrocheurs, est plus que jamais d’actualité même si le flux de décrocheurs diminue, avoisinant aujourd’hui 98 000 décrocheurs au lieu des 140 000 en 2010. Renforcé par le droit de retour en formation pour les jeunes ne possédant aucun diplôme ou sans qualification, ce plan doit permettre aux élèves qui en ont le potentiel d'obtenir un diplôme. Les élèves en incapacité d'obtenir la moindre qualification sont une population restreinte pour laquelle d'autres dispositifs d'insertion sont mobilisés en partenariat avec les collectivités territoriales.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Enseignement scolaire Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -408,7 +396,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -536,10 +523,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Enseignement scolaire Mission 21 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -631,10 +616,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Enseignement scolaire Mission 23 -->
 
 ## ANALYSE DES COÛTS
 
@@ -651,7 +634,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 ### COMPARAISON PAR ACTION DES DÉPENSES DIRECTES ET DES DÉPENSES COMPLÈTES
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### SYNTHÈSE DES RÉSULTATS
 
@@ -666,7 +648,6 @@ Cette baisse est essentiellement imputable au déversement des actions « Enseig
 - des missions « Gestion des finances publiques et des ressources humaines » et « Direction de l’action du gouvernement » qui redéploient les moyens consacrés à l’entretien lourd des bâtiments et des cités administratives. En ce qui concerne le programme 143 « Enseignement technique agricole », les dépenses directes 2016 s’élèvent à 1 370 M€. Le programme a bénéficié d’un déversement de 105 M€ en provenance du programme « Conduite et pilotage des politiques publiques de l’agriculture » correspondant aux moyens de personnel et de fonctionnement consacrés au programme. Ces moyens proviennent de l’administration centrale (51 M€), des services déconcentrés au niveau régional uniquement (17 M€) et des moyens communs du ministère (38 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Enseignement scolaire Mission 25 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -681,7 +662,6 @@ Le poids des déversements sur les actions de politique publique est identique e
 - la forte diminution du transfert vers la mission « Recherche et enseignement supérieur » du fait de l’écart entre prévision et exécution sur les actions « Enseignement post-baccalauréat en lycée » des programmes 139 « Enseignement privé du premier et du second degrés » et 141 « Enseignement scolaire public du second degré ». En ce qui concerne le programme 143 « Enseignement technique agricole », les écarts entre la LFI et les dépenses complètes ne sont pas significatifs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p026-t163 pages=26-27 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -754,7 +734,6 @@ Le poids des déversements sur les actions de politique publique est identique e
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Enseignement scolaire Mission 27 -->
 
 <!-- tableau id=p027-t486 pages=27 -->
 - **Unité** : (en milliers d’euros)
@@ -769,7 +748,6 @@ Le poids des déversements sur les actions de politique publique est identique e
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -817,7 +795,6 @@ Enfin, la provision constituée au titre des droits d’auteurs et de reprograph
 - d'une variation à la hausse des charges à payer pour 1,9 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Enseignement scolaire Mission 29 -->
 
 ### Programme 140 « Enseignement scolaire public du 1er degré »
 
@@ -864,7 +841,6 @@ Les provisions constituées par les services déconcentrés et afférentes aux s
 Les coûts directs enregistrent une variation à la hausse de 4 % par rapport à 2015, tandis que les dépenses directes sont relativement stables (+0,6 %) d’une année à l’autre. Compte tenu de ces évolutions contrastées, l’écart entre les coûts directs et les dépenses directes, qui demeure négatif en 2016, se réduit : une diminution de 33 % est observée.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire Mission ANALYSE DES COÛTS PLR 2016 -->
 
 #### L’analyse des écarts entre les coûts directs et les dépenses directes
 
@@ -903,7 +879,6 @@ L'écart entre les coûts directs et les dépenses directes, positif à hauteur 
 - de la variation du compte d’avances sur dispositifs d'intervention à hauteur de (+) 20 M€. Il s’agit là de constater la diminution des enveloppes de subventions restant à décaisser par les organismes intermédiaires au profit des bénéficiaires finaux.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 ANALYSE DES COÛTS Enseignement scolaire Mission 31 -->
 
 ### Programme 143 « Enseignement technique agricole »
 
@@ -920,7 +895,6 @@ Les charges à payer, dont le montant est en forte baisse (de 8,2 M€ en 2015 c
 Le règlement de la dette du ministère, résultant de la mise en place, par la loi Censi, du régime additionnel de retraite visant à compenser le différentiel en matière de retraite entre les enseignants de droit public exerçant dans le public et dans le privé, a permis de réduire le montant des charges à payer supplémentaires de 2,8 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PROGRAMME 140 -->
 
 # Enseignement scolaire public du premier degré
 
@@ -936,7 +910,6 @@ Le règlement de la dette du ministère, résultant de la mise en place, par la 
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -955,7 +928,6 @@ Cela suppose également un effort important en termes de moyens, à la fois de l
 De même, la priorité nationale donnée à l’école primaire et à la maîtrise des compétences de base dans le cadre de la refondation de l’école, est illustrée par le déploiement du dispositif « plus de maîtres que de classes » créé à la rentrée 2012. Il cible les réseaux de l’éducation prioritaire et les territoires fragilisés où il est maintenu et renforcé. C’est ainsi que, depuis 2013, 2 390 postes ont été déployés pour remédier aux difficultés d’apprentissage dans ce cadre qui offre l’opportunité aux enseignants, de mettre en place de nouvelles pratiques pédagogiques innovantes, pour aider ces élèves dans leurs apprentissages fondamentaux et prévenir la difficulté scolaire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré RAPPORT ANNUEL DE PERFORMANCES Programme n° 140 35 -->
 
 ### Rénover les contenus d’enseignement et les pratiques pédagogiques
 
@@ -980,7 +952,6 @@ La circulaire n° 2016-117 du 8-8-2016 relative au parcours de formation des él
 Lancé par le président de la République en mai 2015 à l’issue de la concertation nationale sur le numérique éducatif, le plan numérique pour l’éducation a pour but de permettre aux enseignants et aux élèves de bénéficier de toutes les opportunités offertes et ainsi d’éviter la fracture numérique. Sa mise en œuvre repose sur quatre piliers : la formation des enseignants, les nouveaux programmes dont ceux de l’école maternelle et élémentaire qui prévoient le renforcement des connaissances et compétences numériques, les ressources pédagogiques et l’équipement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 <!-- tableau id=p036-t194 pages=36 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -999,7 +970,6 @@ Lancé par le président de la République en mai 2015 à l’issue de la concer
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1031,7 +1001,6 @@ Cette évaluation se déclinait au niveau national sur quatre secteurs* : total,
 Cet indicateur est remplacé à compter du PAP 2017 par un nouvel indicateur d’évaluation de la maîtrise des compétences en cohérence avec la mise en œuvre du nouveau socle commun et la mise en place des nouveaux cycles. *REP+ et REP : réseaux de l’éducation prioritaire renforcés / réseaux de l’éducation prioritaire. *EP : éducation prioritaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 mission Proportion d'élèves maîtrisant, en fin de CM2, les compétences 1 et 3 du socle commun (palier 2)
 
@@ -1077,7 +1046,6 @@ Commentaires techniques
 Source des données : MENESR – DEPP. Champ : enseignement public, France métropolitaine + DOM hors Mayotte. Mode de calcul : Ces données sont extraites du système automatisé de gestion et d’information des élèves du premier degré : « Base élèves 1er degré » (BE1D).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 39 -->
 
 Numérateur : nombre d’élèves du secteur public à la rentrée N et venant du secteur public (rentrée N-1) scolarisés au même niveau aux rentrées N et N-1. Dénominateur : effectif de ce niveau scolarisé dans le secteur public à la rentrée N-1. La valeur du taux de redoublement en CM2 correspond à une estimation à partir de données partielles qui donnent un ordre de grandeur. Cette méthode appliquée aux calculs des autres taux de redoublement conduit à des écarts de l’ordre de 0,2 point.
 
@@ -1124,7 +1092,6 @@ Source des données : MENESR – DEPP – DGESCO. Champ : enseignement public, F
 - Taux de couverture des notifications d’affectation en ULIS écoles : Le taux de couverture des notifications d’affectation en unité localisée pour l’inclusion scolaire (ULIS école) des commissions des droits et de l’autonomie des personnes handicapées (CDAPH) rapporte le nombre d’élèves scolarisés en ULIS école au nombre total de notifications d’affectation dans ce dispositif. Il est exprimé en pourcentage (100 x nombre d’élèves en situation de handicap scolarisés en ULIS école / nombre de notifications d’affectation en ULIS école).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le nombre de notifications d’affectation en ULIS école est donné pour information, de manière à pouvoir interpréter l’évolution du taux de couverture. La proportion d’élèves en situation de handicap parmi les élèves des écoles du 1 er degré, qu’ils soient scolarisés à temps plein ou à temps partiel, reste donnée pour information. Cet indicateur est construit comme suit : 100 x nombre d’élèves en situation de handicap scolarisés  / nombre total d’élèves.
 
@@ -1141,7 +1108,6 @@ Il peut s'agir, du moins en partie, d’une conséquence liée à la redéfiniti
 L’augmentation du nombre d’élèves en situation de handicap est constante depuis la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Pour accompagner cette progression constante depuis 2005, le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche adapte les différents dispositifs de scolarisation aux besoins des élèves tout en promouvant, à chaque fois, leur caractère inclusif. En 2015-2016, 160 043  élèves ont été scolarisés dans les établissements scolaires publics du 1er degré. Le dispositif de scolarisation des élèves en situation de handicap dans les écoles est dénommé unité localisée pour l'inclusion scolaire (ULIS école) et est conçu comme un dispositif ouvert. L’inclusion des élèves en situation de handicap au sein des classes ordinaires est renforcée et les troubles des apprentissages (TSLA) sont mieux pris en compte. Depuis plusieurs années, l'augmentation continue des notifications ULIS école par les commissions des droits et de l’autonomie des personnes handicapées (CDAPH) tout au long de l’année complexifie l’anticipation des besoins réels au moment de la préparation de la carte scolaire. Cette année, l'augmentation du nombre de notifications n'est pas renseignée car les enquêtes sont encore en cours à ce stade. Il en est de même pour la réalisation 2016 du « taux de couverture des notifications d’affectation en ULIS école » sous indicateur de l'indicateur 1.5. Les données seront disponibles au PAP 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 41 -->
 
 La qualité de l'accompagnement repose sur la spécialisation des enseignants intervenant dans la scolarisation des élèves en situation de handicap. Le pourcentage de postes spécialisés en ULIS écoles occupés par des enseignants spécialisés ou en cours de spécialisation reste stable, toujours en deçà de la prévision actualisée au RAP 2016 et de la cible 2017. Le décret n° 2017-169 du 10 février 2017 relatif au certificat d'aptitude professionnelle aux pratiques de l'éducation inclusive et à la formation professionnelle spécialisée commune aux enseignants titulaires et contractuels, du premier degré et du second degré doit entrer en application. Outre le renforcement de l'homogénéisation des pratiques et la revalorisation des carrières, la certification unique permet de choisir des compléments de formation ce qui est favorable à une gestion mieux adaptée du vivier des enseignants spécialisés, pour améliorer la couverture de besoins parfois difficiles à prévoir.
 
@@ -1183,7 +1149,6 @@ Source des données : MENESR – DGESCO. Champ : enseignement public, France mé
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -1212,7 +1177,6 @@ Si l’amélioration des résultats scolaires des élèves les plus fragiles ne 
 L’écart du taux d’encadrement entre les REP+ (réseau d'éducation prioritaire) et le hors éducation prioritaire (EP) (-1,46) en 2016 ne s’améliore pas au regard des réalisations 2015 (-1,47)  ni de la prévision actualisée fixée au PAP 2016 (-1,7). Cependant, les moyens conséquents mobilisés par le dispositif « plus de maîtres que de classes », qui cible plus particulièrement l'éducation prioritaire, ne sont pas pris en compte dans le calcul du taux d’encadrement. Pour autant, il est constaté par le comité de suivi, installé le 31 janvier 2014, que dans un contexte d’enseignement « ordinaire », ce dispositif constitue incontestablement un outil de prévention et de lutte contre la difficulté scolaire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
 Concernant l’écart du taux d’encadrement entre les REP (réseau d'éducation prioritaire) et le hors EP, la réalisation 2016 (-1,17) reste en-deçà de la réalisation 2015 (-1,23) et de la prévision actualisée fixée au PAP 2016 (-1,4). Il est à noter que la dynamique démographique est plus forte en éducation prioritaire qu’ailleurs, ce qui a tendance à dégrader le résultat de cet indicateur.
 
@@ -1221,7 +1185,6 @@ Ces résultats peuvent s’expliquer par la profonde refondation de la politique
 Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire renseigne sur la stabilité des équipes dans ces réseaux qui, bien que nécessaire, se heurte au sentiment d'être confrontées à des difficultés d'enseignement trop importantes au regard de leur formation initiale. C'est pourquoi aux niveaux national et académique des mesures sont prises pour stabiliser ces équipes au travers de mesures de revalorisation des rémunérations et des carrières et d'adaptation de la formation à la spécificité des besoins.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1254,7 +1217,6 @@ Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 45 -->
 
 <!-- tableau id=p045-t256 pages=45 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1283,7 +1245,6 @@ Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1334,7 +1295,6 @@ Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1373,7 +1333,6 @@ Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1422,7 +1381,6 @@ Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du premier degré Programme n° 140 49 -->
 
 <!-- tableau id=p049-t150 pages=49 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -1467,7 +1425,6 @@ Par ailleurs, le sous indicateur mesurant la proportion d'enseignants avec 5 ans
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1522,7 +1479,6 @@ Hors dépenses de personnel, l’amendement n° 255 adopté par l’Assemblée n
 [^3]: 3 326 101
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 51 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1559,7 +1515,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - pour 45 633 € sur l’attribution de produits 06.2.2.00088 « Recettes provenant de la rémunération de prestations fournies par l’ensemble des services ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p052-t150 pages=52 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1601,7 +1556,6 @@ Plusieurs mouvements de fongibilité asymétrique pour un montant total 3 326 10
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 53 -->
 
 <!-- tableau id=p053-t126 pages=53 -->
 - **Unité** : (en ETPT)
@@ -1640,7 +1594,6 @@ Plusieurs mouvements de fongibilité asymétrique pour un montant total 3 326 10
 - La colonne 8 « corrections techniques » prend en compte les effets frictionnels mentionnés supra et les changements de périmètre dans les décomptes opérés par catégorie d’emplois entre 2015 et 2016. Ces changements de périmètre font l’objet, lorsqu’il s’agit d’un mouvement pérenne, de corrections techniques dans la LFI 2017. En 2016, une correction technique de +267 ETPT est effectuée sur les consommations de la catégorie « enseignant du 1er degré » au titre de la prise en charge des étudiants contractuels alternants recrutés dans le cadre du plan de relance de la formation par alternance au sein de la fonction publique. Elle est comprise dans les +97 ETPT figurant dans la colonne « Corrections techniques » pour la catégorie « enseignants du premier degré ». L'écart à la LFI est de –2 444 ETPT soit 0,7 % du plafond du programme. Il s’explique par une sous consommation frictionnelle des emplois d’enseignants sur les 8 premiers mois de l’année 2015, liée aux départs en cours d’année qui n’ont pas donné lieu à des recrutements de contractuels. Il s’explique par ailleurs, par des départs autres que les retraites (réintégrations, congés parentaux, disponibilité, flux de temps partiel, etc.), plus importants que prévu.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Cette déperdition est compensée pour partie sur les emplois d’enseignants stagiaires dont la consommation supérieure à la LFI, est le prolongement de l’effet des 1 400 recrutements exceptionnels de stagiaires sur les listes complémentaires des concours de professeurs des écoles 2015.
 
@@ -1669,7 +1622,6 @@ Les 13 777 entrées dans la catégorie « enseignants du 1er degré » correspon
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 55 -->
 
 Par convention, la rubrique « Services régionaux » a été complétée avec les effectifs des « services déconcentrés ».
 
@@ -1720,7 +1672,6 @@ PRESTATIONS SOCIALES EMPLOYEURS
 Le montant correspondant aux allocations pour perte d'emplois s’élève à 5,7 M€. Ce montant recouvre les dépenses relatives à l'aide au retour à l'emploi et l'aide à la création d'entreprise. Ces allocations concernent 428 bénéficiaires. Ce nombre correspond à la moyenne mensuelle du nombre de personnes physiques ayant bénéficié de cette prestation.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p056-t141 pages=56 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1762,7 +1713,6 @@ La ligne « Débasage de dépenses au profil atypique » correspond à la dépen
 L’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), prévue par le décret n° 2008-539 du 6 juin modifié, a été versée à 8 808 enseignants du premier degré pour un coût de 9,1 M€, cotisations au régime additionnel de la fonction publique (RAFP) comprises.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 57 -->
 
 <!-- tableau id=p057-t136 pages=57 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1808,7 +1758,6 @@ L’exécution 2016 révèle un taux de consommation très élevé : 99 % des cr
 Les dépenses pédagogiques recouvrent des activités complémentaires à l’enseignement et des partenariats dans les domaines artistique, littéraire, culturel et scientifique, l’enseignement des langues vivantes et le développement des technologies de l’information et de la communication pour l’enseignement (TICE) à l’école.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Ces dépenses concernent également des actions plus spécifiques comme l’éducation à la santé (hygiène, lutte contre l’obésité…), à la sécurité (premiers secours, sécurité domestique ou dans l’espace routier, risques majeurs…), à l’environnement (tri des déchets, écologie, développement durable…), ou encore la connaissance du patrimoine (monuments, jardins, archives diverses…).
 
@@ -1854,7 +1803,6 @@ Ces dépenses de fonctionnement ont permis le remboursement des frais de déplac
 Par ailleurs, 5 841 340 € ont été consommés sur l’action 04 au titre des déplacements relevant de la formation des enseignants du premier degré et des directeurs d’école.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 59 -->
 
 <!-- tableau id=p059-t161 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1890,14 +1838,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs notamment relatifs aux crédits pédagogiques et à la formation sont intervenus en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et en CP dont le volume n’est pas prévisible mais reste très marginal.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 61 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1943,7 +1889,6 @@ Frais de déplacement : 151 953 € (160 000 € prévus en LFI) (cf. autres co�
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Prévues en LFI à hauteur de 201 800 €, les dépenses d’intervention ont été réalisées pour un montant de 238 173 €. Elles concernent la réserve parlementaire pour un montant de 187 300 € ainsi que le versement de subventions à des collectivités territoriales (cf. autres coûts synthétiques : crédits pédagogiques)pour un montant de 24 934 € et à des associations dans le cadre de partenariats culturels pour un montant de 25 939 €.
 
@@ -1986,7 +1931,6 @@ Frais de déplacement : 2 043 263 € (1 850 000 € prévus en LFI) (cf. autres
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 63 -->
 
 Les crédits d’intervention prévus en LFI pour un montant de 7 489 731 € concernaient les droits de reprographie (6 686 634 €) et les droits d’auteur (265 597 €), les subventions aux associations (500 000 €) ainsi que la réserve parlementaire (37 500 €). Le montant exécuté s’élève à 11 408 176 € en CP.
 
@@ -2005,7 +1949,6 @@ Un protocole d’accord, pour la période 2016-2019, a été signé le 22 juille
 Le solde (865 484 €) correspond à des subventions accordées à des associations (560 005  € dont 37 500 € au titre de la réserve parlementaire) et à des organismes soutenant les politiques éducatives développées dans l’enseignement élémentaire, notamment l’Académie des sciences pour l’opération « La Main à la pâte », ainsi qu’à des partenariats pour le financement de voyages scolaires et de classes culturelles transplantées qui permettent la fréquentation notamment de lieux culturels (musées, sites et monuments historiques,…) (cf. coûts synthétiques : 305 479 € de crédits pédagogiques).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p064-t162 pages=64 -->
 - **Titre** : ACTION N° 03 Besoins éducatifs particuliers
@@ -2042,7 +1985,6 @@ Frais de déplacement : 3 095 882 €  (3 220 000 € prévus en LFI) (cf. autre
 Prévues en LFI à hauteur de 42 100 €, les dépenses d'intervention ont été réalisées pour un montant de 130 675 € en AE et CP. Elles concernent la réserve parlementaire pour un montant de 42 100 €, le versement de subventions à des associations au titre des crédits pédagogiques  (5 000 €), ainsi qu'à des collectivités territoriales ou autres collectivités intervenant dans le cadre du temps scolaire (83 575 €) cf. autres coûts synthétiques.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 65 -->
 
 <!-- tableau id=p065-t162 pages=65 -->
 - **Titre** : ACTION N° 04 Formation des personnels enseignants
@@ -2088,7 +2030,6 @@ Le nombre d’enseignants inscrits aux formations longues relevant du domaine de
 Les crédits consommés sur le titre 6 pour un montant de 304 614 € correspondent à la subvention versée à la Polynésie française (179 750 €) ainsi qu’à des dépenses d’organisation et de déplacement liées à la formation des enseignants du 1er degré (124 864 €).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p066-t175 pages=66 -->
 - **Titre** : ACTION N° 05 Remplacement
@@ -2134,7 +2075,6 @@ Il s’agit d’imputations erronées. Ces dépenses concernent des frais de dé
 Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » portent sur les frais de déplacement des personnels de direction et d’inspection et des conseillers pédagogiques (cf. autres coûts synthétiques). Prévues en LFI à hauteur de 6 370 000 €, les dépenses se sont élevées à 6 418 025 € en CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du premier degré JUSTIFICATION AU PREMIER EURO Programme n° 140 67 -->
 
 <!-- tableau id=p067-t150 pages=67 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2156,7 +2096,6 @@ Prévues en LFI à hauteur de 10 000 €, les dépenses d’intervention ont ét
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 141 -->
 
 # Enseignement scolaire public du second degré
 
@@ -2172,7 +2111,6 @@ Prévues en LFI à hauteur de 10 000 €, les dépenses d’intervention ont ét
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2193,7 +2131,6 @@ Par ailleurs, la qualité de l’orientation au collège est essentielle, en amo
 Au lycée, le système scolaire étant organisé en filières encore relativement cloisonnées, l’orientation est vécue comme un choix déterminant et définitif. Pour remédier à cet effet des filières, le lycée propose une spécialisation progressive de la 1re à la terminale et des passerelles entre les voies et les filières. Chaque année, près de 700 000 élèves sont scolarisés dans l’une des 600 spécialités de la voie professionnelle, dont une centaine débouche sur un baccalauréat professionnel. À partir de la rentrée 2016, une période d’accueil et d’intégration au lycée professionnel ainsi qu’une consolidation de l’orientation entre la rentrée et les vacances de la Toussaint permettent aux élèves de changer de spécialité ou de rejoindre la voie générale et technologique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Enseignement scolaire public du second degré Programme n° 141 71 -->
 
 L’ensemble de ces mesures ainsi que le choix d’orientation laissé à la famille en fin de 3 e, expérimenté par 21 académies depuis la rentrée scolaire 2013, doivent contribuer à lutter contre le décrochage scolaire quelle que soit l’appartenance sociale des élèves, en tendant vers un système d’orientation choisie plutôt que subie et en favorisant les passerelles et la réversibilité des parcours. C’est d’ailleurs dans cet esprit que certains établissements expérimentent la 2de professionnelle à orientation progressive pour repousser le choix de la spécialité à l’issue d’une période de découverte et de détermination pouvant aller de six semaines à un an selon les territoires.
 
@@ -2214,7 +2151,6 @@ L’importance des évolutions induites par la réforme du collège, tant en ter
 Dans ce contexte, l’effort spécifique en faveur des collèges de l’éducation prioritaire, par un allègement des effectifs des classes, un encouragement à la stabilité des enseignants dans ces secteurs, la formation d’enseignants formateurs en REP+ et un dispositif de pondération des heures d’enseignement reconnaissant le temps consacré au travail en équipe, doit s’accompagner d’une attention rigoureuse portée à l’utilisation des heures d’enseignement. À cet égard, les heures d’enseignement non assurées devront être réduites grâce aux sept mesures ministérielles en faveur du remplacement visant à en améliorer le potentiel et la gestion (meilleure information des parents, renforcement du potentiel de remplacement, amélioration de la gestion du remplacement).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2251,7 +2187,6 @@ INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 
 ### INDICATEUR 3.4 Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 73 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2281,7 +2216,6 @@ Source des données : MENESR – DEPP Champ : enseignement public, France métro
 Cet indicateur est remplacé à compter du PAP 2017 par un nouvel indicateur d’évaluation de la maîtrise des compétences en cohérence avec la mise en œuvre du nouveau socle commun et la mise en place des nouveaux cycles. *REP+ et REP : réseaux de l’éducation prioritaire renforcés et réseaux de l’éducation prioritaire. *EP : éducation prioritaire.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 Écart de taux de réussite au diplôme national du brevet (DNB) entre éducation prioritaire (EP) et hors EP
 
@@ -2324,7 +2258,6 @@ Commentaires techniques
 Source des données : MENESR – DEPP. Champ : enseignement public, France métropolitaine + DOM. Mode de calcul : Pour les sous-indicateurs 1 et 3, il s’agit du rapport entre le nombre de filles inscrites dans les classes terminales visées * 100, et les effectifs totaux de ces classes. Symétriquement, pour les sous-indicateurs 2 et 4, il s’agit du rapport entre le nombre de garçons inscrits dans les classes terminales visées * 100, et les effectifs totaux de ces classes.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 75 -->
 
 Les données du sous-indicateur qui mesure la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales ont été recalculées par la DEPP sur l’année 2014.
 
@@ -2357,7 +2290,6 @@ Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves
 Note : pour le « Taux d’accès au baccalauréat professionnel des élèves de seconde professionnelle – par la voie scolaire », le taux de 2015 qui figure au RAP 2015 (67,5 %) est modifié au RAP 2016 (65,6 %) pour corriger une erreur de saisie.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.5 Taux de redoublement
 
@@ -2413,7 +2345,6 @@ Il s’agit d’un indicateur créé au PAP 2012, par symétrie avec l’indicat
 *REP+ / REP : réseaux de l’éducation prioritaire renforcés / réseaux de l’éducation prioritaire. *EP : éducation prioritaire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 77 -->
 
 ### INDICATEUR 1.7 Scolarisation des élèves du second degré en situation de handicap
 
@@ -2447,7 +2378,6 @@ Des évaluations nationales sont réalisées et pilotées chaque année par la D
 Les sous-indicateurs permettant de mesurer la « proportion d’élèves maîtrisant en fin de troisième les compétences 1 et 3 du socle commun » (indicateur 1.1) montrent que la maîtrise de la langue (compétence 1) et des principaux éléments de mathématiques et de culture scientifique et technologique (compétence 3) a régressé entre 2013 et 2016. Les résultats des évaluations conduites en 2016 sur l'enseignement public sont inférieurs à ceux de 2013, tous types d'établissements confondus, qu'il s'agisse de la compétence 1 ou de la compétence 3. L'écart entre les résultats obtenus en 2013 et en 2016 atteint même 4,8 points sur la compétence 3. Les intervalles de confiance, relativement importants, encouragent à la prudence dans l'interprétation des résultats dans la mesure où les modalités d'évaluation sont différentes de celles de 2013. En effet, alors que ces évaluations étaient passées à l'écrit sur papier en 2013, elles ont été effectuées sous format numérique en 2016.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Sur la maîtrise de la langue française, le sous-indicateur baisse de 2,5 points par rapport à 2013 (76,2 % en 2016 contre 78,7 % en 2013). Cette baisse touche particulièrement les élèves des établissements hors éducation prioritaire (78,5 % en 2016 contre 80,6 % en 2013). En revanche, les résultats des élèves de l'éducation prioritaire progressent, tout particulièrement pour les élèves de REP+ : 70,4 % en 2016 contre 70,1 % en 2013 pour les REP ; et 64,3 % en 2016 contre 56,7 % en 2013 pour les REP+. Si les élèves scolarisés en REP n'atteignent pas les objectifs fixés au PAP 2016, ceux des REP+ y parviennent avec une augmentation notable de 7,6 points par rapport à 2013.
 
@@ -2464,7 +2394,6 @@ La refondation de l’éducation prioritaire a été mise en œuvre pleinement �
 La réussite de tous les élèves est également subordonnée à l’installation durable d’une culture de l’égalité entre les sexes et du respect mutuel qui garantit à chaque élève, fille ou garçon, un traitement égal et une même attention portée à ses compétences, son parcours scolaire, sa réussite et son bien-être. C’est le sens de l’article L.121-1 du code de l’éducation, modifié par la loi n° 2013-595 du 8 juillet 2013, qui dispose que les collèges et les lycées doivent contribuer à favoriser la mixité et l’égalité entre les hommes et les femmes, notamment en matière d’orientation.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 79 -->
 
 Cependant, la recherche d’égalité afin d’assurer une « mixité des filles et des garçons dans les formations technologiques et professionnelles » (indicateur 1.3) se heurte aux attitudes et aux rôles sociaux. Les réalisations 2016 des sous-indicateurs sont toutes supérieures aux résultats de 2015. Les deux sous-indicateurs concernant la proportion de filles en terminale STI2D (7,1 %) et en terminale professionnelle des spécialités de production (11,6 %) tendent à rejoindre les niveaux obtenus en 2014. La réalisation 2016 sur la proportion de garçons en terminale ST2S (11,2 %), et celle sur la proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales (7,7 %) ont augmenté de manière relativement notable (+0,7 point dans les deux cas). Néanmoins, aucun de ces indicateurs n'atteint les cibles actualisées pour 2016. Les enjeux de mixité des filières et des métiers ainsi que les enjeux d’insertion professionnelle des filles et des garçons imposent de renforcer le pilotage de la politique d’égalité au niveau académique et de consolider le travail en réseau des personnes chargées de mission à l’égalité. Ils imposent également de poursuivre l’effort engagé en matière de formation de l’ensemble des personnels et de prendre en compte l’égalité dans toutes les dimensions, dans tous les enseignements, dans les processus d’orientation et à tous les niveaux de la politique éducative.
 
@@ -2479,7 +2408,6 @@ L’amélioration de la fluidité des parcours est désormais fondée sur le dé
 La diminution très nette des taux de redoublement, conforme aux orientations ministérielles, conduit à la réduction progressive de la « proportion d’élèves entrant en troisième avec au moins un an de retard » (indicateur 1.6). Cet indicateur baisse véritablement s'agissant des entrées en 3 e avec un an de retard (-1,8 point au total) pour systématiquement atteindre voire dépasser les prévisions pour 2016. Cette baisse est particulièrement forte en REP (-2,2 points) où la réalisation atteint même la cible 2017. En revanche, concernant les entrées en 3 e avec au moins deux ans de retard, la baisse de l'indicateur est moins marquée (-0,2 au total, jusqu'à -0,6 en REP) et reste très inférieure aux prévisions 2016 qu'il s'agisse des REP+, des REP ou hors REP+ / REP.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Globalement, le retard à l'entrée en 3e est bien plus fréquent en éducation prioritaire que hors éducation prioritaire (écart de taux de 7,1 points entre les lignes total REP et total hors EP à 15,4 points entre les lignes total REP+ et total hors EP sur le total). Une étude conduite par la Direction de l'évaluation, de la prospective et de la performance sur un panel d'élèves entrés en 2007 a montré que les performances des élèves sont inégales selon leur environnement et leur parcours, que le collège ne parvient pas à atténuer les inégalités sociales et que les écarts se renforcent entre la 6e et la 3e en fonction de l'origine sociale et culturelle. L’évolution des modalités d’évaluation des élèves doit accompagner l’amélioration de la fluidité des parcours, afin que les élèves comprennent les attendus, souvent implicites, de ces évaluations. Ce point a été souligné par le rapport « Grande pauvreté et réussite scolaire » de l’inspection générale de l’éducation nationale en mai 2015.
 
@@ -2509,7 +2437,6 @@ Au PAP 2015, l’indicateur « pourcentage de postes spécialisés en ULIS occup
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 81 -->
 
 Commentaires techniques
 
@@ -2540,7 +2467,6 @@ La valeur de réalisation 2015 du taux de poursuite des garçons (80,6 %) diffè
 Rupture de série : Depuis 2015, les taux d'inscription des bacheliers professionnels en STS sont enrichis des données concernant l'apprentissage (source SIFA). Les données individuelles de cette source permettant de croiser le baccalauréat et la formation de l'enseignement supérieur suivie sont disponibles de 2008 à 2013. La valeur de réalisation 2015 (n) diffère légèrement de celle figurant au RAP 2015 et au PAP 2017 car elle a été stabilisée en juin 2016 (n+1). Réalisation 2015 : 27,1 % au RAP 2015 portée au RAP 2016 à 27,8 %.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.2 Écarts de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée (hors ceux qui poursuivent des études), selon le diplôme, et les 25-49 ans en situation d'emploi
 
@@ -2577,7 +2503,6 @@ Les modalités de collaboration de l’enseignement scolaire et de l’enseignem
 À la session du baccalauréat de juin 2016, avec 88,5 % d’admis en France entière, le taux de réussite global est légèrement plus élevé que celui de 2015 (87,8 %). Le taux de réussite au baccalauréat général, de 91,4 % est identique à celui de 2015. Celui du baccalauréat technologique, qui avait augmenté fortement de 2005 à 2014, est stable depuis, à 90,7 %. Celui du baccalauréat professionnel gagne 1,9 point en 2016 pour dépasser son niveau de 2014 avec 82,2 %. La part des bacheliers dans une génération augmente de 77,7 % en 2015 à 78,6 % en 2016.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 83 -->
 
 Le taux de poursuite d'études des bacheliers de 2015 dans l'enseignement supérieur en France atteint 80 %, y compris les bacheliers professionnels poursuivant des études en STS par la voie de l’apprentissage (indicateur 2.1). Cette proportion, qui dépasse les prévisions (78 %), est en hausse de 5,5 points par rapport à 2014 alors qu'elle avait baissé de 2,6 points en 2014 par rapport à 2013. Le taux de poursuite des filles augmente de 5,8 points quand celui des garçons progresse de 5 points. Ces résultats s'expliquent tout particulièrement par un plus grand nombre de candidats au baccalauréat dans la voie générale (+3,1 % en 2015, y compris la série L).
 
@@ -2588,7 +2513,6 @@ La proportion d'enfants de familles appartenant aux PCS défavorisées parmi les
 « L’écart de pourcentages entre les jeunes en situation d’emploi 7 mois après leur sortie du lycée selon le diplôme, et les 25-49 ans en situation d’emploi » (indicateur 2.2) confirme, comme dans la plupart des pays de l’OCDE, que « les taux d’emploi sont les plus élevés chez les individus hautement qualifiés » (Regards sur l’éducation, 2014). Les réalisations 2016 montrent toujours un écart significatif entre les titulaires d’un BTS (-17,1 points) et les non diplômés (-60,9 points). Le niveau d’études reste donc déterminant pour l’entrée dans le monde du travail, en particulier pour les jeunes dont le taux de chômage était de 25,1 % de la population active pour les 15-24 ans à la fin du 3 e trimestre 2016 (enquête INSEE). En 2016, tous les sous-indicateurs témoignent d'une réduction des écarts mesurés. Quatre des cinq sous-indicateurs obtiennent même des résultats meilleurs que la prévision 2016 et que la cible 2017. Seul l'écart de pourcentages qui concerne les jeunes titulaires d'un CAP ou BEP n'atteint pas le niveau de la prévision 2016 malgré une nette amélioration par rapport à 2015 (-52,9 en 2016 contre -53,8 en 2015).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le droit au retour en formation initiale, dont bénéficient désormais les jeunes âgés de 16 à 25 ans sortis du système éducatif sans aucun diplôme, qu’ils soient en voie générale, technologique, professionnelle ou en possession d’un baccalauréat général et ne pouvant donc faire valoir de qualification professionnelle reconnue, doit faciliter leur insertion professionnelle. Pour les jeunes ne possédant aucun diplôme, le retour en formation peut s’effectuer sous statut scolaire, sous contrat d’apprentissage ou de professionnalisation, ou encore sous statut de stagiaire de la formation professionnelle. L’objectif de la formation consiste à leur permettre d’acquérir un diplôme général, technologique ou professionnel. Pour les jeunes qui possèdent un baccalauréat général, le retour en formation dans le cadre scolaire est possible pour préparer soit un diplôme professionnel de l’enseignement secondaire (CAP, baccalauréat professionnel), soit un BTS, sous réserve des places disponibles.
 
@@ -2615,7 +2539,6 @@ Source des données : MENESR – DGESCO. Champ : enseignement public, France mé
 - les moins dotées (dotation théorique — dotation constatée > 2 % de la dotation théorique). Pour une plus grande équité entre les académies, l’objectif prioritaire est de ramener les écarts de dotation dans une fourchette de + ou -2 %.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 85 -->
 
 ### INDICATEUR 3.2 Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP
 
@@ -2665,7 +2588,6 @@ Les causes des heures d’enseignement non assurées sont également liées aux 
 - absences non remplacées d'enseignants absents pour des raisons individuelles : raisons médicales, congés statutaires (activités syndicales, congés d'adoption, autorisations d'absence). Ces deux dernières catégories de raisons sont regroupées dans le deuxième sous-indicateur « pour non remplacement d’enseignants absents ». La structure des répondants respecte la structure de l'échantillon.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 3.4 Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
@@ -2694,7 +2616,6 @@ Source des données : MENESR – DEPP. Champ : enseignement public, France métr
 « L' écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP » (indicateur 3.2) rend compte de l’effort spécifique en faveur des collèges de l’éducation prioritaire, avec l’allègement des effectifs des classes. En effet, même si l’adjonction de moyens supplémentaires ne suffit pas à améliorer les résultats des élèves les plus fragiles, ce qui suppose une transformation des pratiques pédagogiques, elle n’en demeure pas moins un facteur prépondérant. L’organisation des enseignements, principalement dans l’emploi du temps du collège, peut ainsi adapter la durée des séquences aux objectifs pédagogiques en tenant compte des besoins et des aspirations des élèves. Dans les différentes matières, le travail en groupe des élèves est organisé pour favoriser les confrontations des démarches intellectuelles. L’écart de taux d’encadrement (mesuré en nombre d’élèves par division, ce qui ne rend pas compte des dédoublements ou travaux en groupe), entre réseaux de l’éducation prioritaire et hors éducation prioritaire est quasiment stable depuis 2014 (-2,8 en 2016 contre -2,7 en 2014 et 2015) et légèrement en deçà de la prévision actualisée pour 2016 (-3). L’écart de taux d’encadrement entre les collèges REP+ (réseau de l’éducation prioritaire renforcé) et hors EP (-3,7) est identique à celui de 2015, avec une réalisation inférieure de 0,8 point à la prévision actualisée pour 2016 (-4,5). La refondation de la politique d’éducation prioritaire, généralisée à la rentrée 2015 (364 collèges en REP+, 731 collèges en REP), et les créations d'emplois à la rentrée 2016 contribueront à l’atteinte de la cible volontariste de 2017.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement scolaire public du second degré Programme n° 141 87 -->
 
 La « Proportion d'enseignants avec 5 ans et plus d'ancienneté dans un collège en éducation prioritaire » est un sous-indicateur ajouté au PLF 2016 en lieu et place de l'indicateur 2.2 du programme 214 « Stabilité des enseignants en établissement du réseau de l'éducation prioritaire ». Si ce taux est en baisse entre 2014 et 2015, les nouvelles mesures (indemnités revalorisées, travail en équipe renforcé, parcours valorisé, modalités d'affectation et de mutation améliorées) devraient produire des effets à partir de la rentrée scolaire 2016. Les résultats de cet indicateur pour 2016 devraient pouvoir figurer au PAP 2018.
 
@@ -2713,7 +2634,6 @@ Cette situation globale recouvre cependant des réalités différentes selon le 
 La poursuite de la baisse de cet indicateur sera limitée par la nécessité d’assurer la continuité pédagogique des enseignements obligatoires à faibles effectifs et non mutualisables en réseau avec d’autres EPLE et par la mise en place des enseignements pratiques interdisciplinaires.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2758,7 +2678,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 89 -->
 
 <!-- tableau id=p089-t256 pages=89 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -2799,7 +2718,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2839,7 +2757,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 91 -->
 
 <!-- tableau id=p091-t256 pages=91 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -2877,7 +2794,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p092-t237 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2918,7 +2834,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 93 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2963,7 +2878,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p094-t138 pages=94 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -3018,7 +2932,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 95 -->
 
 <!-- tableau id=p095-t138 pages=95 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3029,7 +2942,6 @@ La poursuite de la baisse de cet indicateur sera limitée par la nécessité d�
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -3059,17 +2971,14 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement scolaire public du second degré Programme n° 141 97 -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3122,7 +3031,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 497 000
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 99 -->
 
 <!-- tableau id=p099-t150 pages=99 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3159,7 +3067,6 @@ Le décret n° 2016-674 du 25 mai 2016 a transféré 501 867 € en provenance d
 Deux arrêtés du 25 mars 2016 portant report de crédits ont abondé les crédits à hauteur de 1 062 051 € en AE et 1 289 211 € en CP. Ces reports incluaient un montant de 516 970 € en AE et en CP au titre de fonds de concours non consommés. Le décret n° 2016-674 du 25 mai 2016 a transféré 991 667 € en AE et CP en provenance du programme 148 « Fonction publique » de la mission « Gestion des finances publiques et des ressources humaines » pour assurer le financement de l'apprentissage dans la fonction publique de l’État. Le décret n° 2016-1053 du 1er août 2016 a transféré 160 000 € en AE et CP au ministère de la défense pour financer la participation de la France à l’appel à contribution internationale formé par la Fondation Auschwitz-Birkenau. Le décret n° 2016-1298 du 30 septembre2016 a transféré 330 000 € en AE et CP au ministère de la culture et de la communication au titre de la participation du ministère chargé de l’éducation nationale au financement du surcoût de l'acheminement outre-mer des manuels scolaires dans le cadre de la réforme du collège.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le décret n° 2016-1300 du 3 octobre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé 14 700 000 € en AE et 7 300 000 € en CP. Le décret n° 2016-1543 du 16 novembre 2016 portant virement de crédits a transféré 1 000 000 € en AE et 8 800 000 € en CP vers le programme 230 « Vie de l'élève » pour le financement des mesures en faveur de la jeunesse, notamment au titre de l'aide à la recherche du premier emploi (ARPE). Le décret n° 2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé 5 410 216 € en AE et 5 237 376 € en CP dans le cadre de la fin de gestion. La loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 a ouvert un montant de 11 700 € au titre de la réserve parlementaire.
 
@@ -3198,7 +3105,6 @@ Sur le hors titre 2, la réserve de précaution s'est élevée à 20 565 135 €
 - le décret n° 2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé 5 410 216 € en AE et 5 237 376 € en CP.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 101 -->
 
 Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 1 497 000 €, ont été réalisés pour financer :
 
@@ -3240,7 +3146,6 @@ Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 1 49
 Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent l’effet en 2016 des mesures intervenues à la rentrée scolaire 2015 (2/3 d’année), l’effet des mesures intervenues à la rentrée scolaire 2016 (1/3 d’année) ainsi que l’impact des mesures intervenues en janvier 2016 en année pleine (transferts). Les consommations en ETPT traduisent au-delà de l'impact des schémas d'emplois, un effet frictionnel variable d'une année sur l'autre lié à des variations saisonnières (sous consommation en contractuels durant les vacances scolaires, pic de remplacement...).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Dans la colonne « Mesures de transfert », sont comptabilisés en ETPT les transferts réalisés en 2016. Les transferts qui visent à ajuster les plafonds d’emplois par catégorie en fonction des exécutions antérieures n’ont pas d’effet dans l’évolution des consommations. La colonne 8 « corrections techniques » prend donc en compte les effets frictionnels mentionnés supra et les changements de périmètre opérés dans les décomptes par catégories d'emplois entre 2015 et 2016. Ces changements de périmètre font l’objet, lorsqu’il s’agit d’un mouvement pérenne, de corrections techniques dans la LFI 2017. En 2016, une correction technique de +519 ETPT est effectuée sur les consommations de la catégorie « enseignants du second degré » au titre de la prise en charge des étudiants apprentis professeurs recrutés dans le cadre du plan de relance de la formation par alternance au sein de la fonction publique. Elle est comprise dans les +457 ETPT figurant dans la colonne « Corrections techniques » pour la catégorie « enseignants du second degré ». L'écart à la LFI est de -8 539 ETPT soit 1,9 % du plafond du programme. Il s’explique principalement par :
 
@@ -3282,7 +3187,6 @@ Ils sont répartis en six catégories d’emplois :
 - les personnels administratifs, techniques et de service,
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 103 -->
 
 - les personnels d’accompagnement et de suivi des élèves (conseillers d’orientation psychologues, les personnels de laboratoire qui relèvent depuis 2012 des corps techniques de recherche et de formation),
 
@@ -3307,7 +3211,6 @@ Les entrées dans les autres catégories d’emplois (personnels d’encadrement
 Au global, les entrées du programme sont inférieures de 2 955 ETP aux prévisions de la LFI soit 10,4 % des entrées prévues. Le solde des entrées-sorties sur ce programme s’établit à +2 382 ETP ce qui est inférieur au schéma d’emplois prévu (3 200 ETP). La perte en moyens d’enseignement devrait être couverte par le recours à des heures supplémentaires et des recrutements complémentaires de contractuels dans le courant de l’année scolaire pour faire face aux besoins de remplacement plus importants lors de la période hivernale.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3356,7 +3259,6 @@ Dans la rubrique « Autres » figurent les enseignants en réadaptation au centr
 Sur les 12 249 ETP sur l’action 10 « Formation des personnels enseignants et d’orientation », 11 194 ETPT font partie de la catégorie d’emplois « enseignants stagiaires » dont la rémunération s’impute sur cette action. Ils contribuent, selon leurs modalités de service, aux autres actions à hauteur de 5 597 ETP.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 105 -->
 
 <!-- tableau id=p105-t138 pages=105 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3422,7 +3324,6 @@ Le montant correspondant aux allocations pour perte d'emplois s’élève à 67,
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond à la dépense en 2015 liée au paiement de l’indemnité de garantie individuelle du pouvoir d’achat (GIPA) (-59,9 M€), aux retenues pour fait de grève (+18,9 M€), à diverses fongibilités (-0,6 M€) et aux rétablissements de crédits (+32,1 M€ hors CAS Pensions). La ligne « Rebasage de dépenses au profil atypique hors GIPA » correspond à la dépense en 2016 liée aux retenues pour fait de grève (-15,0 M€), et aux rétablissements de crédits (-32,1 M€ hors CAS Pensions). La ligne « Autres variations de dépenses de personnel » correspond principalement à l’augmentation des dépenses effectuées au titre des heures supplémentaires (+30,7 M€), à diverses indemnités dont l’indemnité compensatrice de Moselle (13,3 M€), à la suppression de la prime 3 HSA (-10,8 M€), à l’économie réalisée sur l’indemnité exceptionnelle CSG (-6,2 M€) et aux variations sur diverses dépenses (dépenses au titre du tutorat des stagiaires, des vacations, du capital décès…). Le GVT solde (hors CAS Pensions) s’élève 122,3 M€ et représente 0,59 %des dépenses de la masse salariale hors CAS Pensions. Le GVT négatif est de -186,2 M€ soit -0,89 %et le GVT  positif de +308,4 M€ soit 1,48 % des dépenses de masse salariale.
 
@@ -3444,7 +3345,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 Les coûts globaux sont calculés à partir du plafond d’emplois de chaque catégorie sur l’ensemble des dépenses constatées en 2016 hors prestations sociales et hors dispositif spécifique à l’apprentissage.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 107 -->
 
 <!-- tableau id=p107-t135 pages=107 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3469,7 +3369,6 @@ Les travaux des « groupes métiers » issus de la concertation lancée fin 2013
 Par ailleurs, pour mémoire, le coût lié à la mise en œuvre du protocole parcours carrière et rémunération (PPCR) pour les personnels relevant du type B et les personnels sociaux et de santé s'est élevé pour 2016 à 0,9 M€ chargés, hors CAS pensions.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### GRANDS PROJETS TRANSVERSAUX
 
@@ -3509,7 +3408,6 @@ Outre l’achat de manuels scolaires, les subventions versées aux EPLE permette
 Dans le cadre du plan numérique, le rattachement par voie de fonds de concours de crédits en provenance du programme d'investissements d'avenir a permis de financer les ressources numériques, à hauteur de 4 M€, dans les établissements sélectionnés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 109 -->
 
 ### Subvention pédagogique à la Polynésie française : 5,75 M€
 
@@ -3562,7 +3460,6 @@ Les frais de déplacement ont pour objet d’indemniser, notamment, les personne
 L’augmentation du nombre de services partagés, notamment en collège, a une incidence sur les consommations des actions 01, 02, 03 et 05 (11 440 051 € contre 7 218 511 € ouverts en LFI). Les dépenses imputées sur les actions 08 et 12 correspondent à des frais de déplacement de personnels exerçant des missions itinérantes (personnels d’orientation et d’inspection) et s’élèvent à 8 179 131 €. Les dépenses imputées sur les autres actions (04, 06, 07, 09 et 11), soit 444 574 €, concernent des missions ponctuelles qui ont fait l’objet de remboursement auprès des personnels.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p110-t165 pages=110 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -3601,7 +3498,6 @@ Par ailleurs, des subventions ont été versées à des opérateurs extérieurs 
 Ces versements, pour un total de 2 733K€, n’avaient pas fait l’objet d’une prévision dans le cadre de la LFI 2016 (PAP 2016). L'écart avec l'exécution s'explique par des erreurs d'imputation.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 111 -->
 
 <!-- tableau id=p111-t161 pages=111 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3637,14 +3533,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais reste marginal.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 113 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3689,7 +3583,6 @@ Au titre des subventions pour charges de service public, un montant de 2 546 661
 La consommation au titre des transferts aux ménages correspond à des dépenses pédagogiques, enregistrées à tort sur cette catégorie de dépenses.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les transferts aux collectivités territoriales correspondent à la subvention versée à la Polynésie française à hauteur de 2 317 828 € pour ce qui concerne les dépenses liées à l’enseignement au collège (cf. autres coûts synthétiques transversaux), aux transferts directs aux EPLE pour le financement des crédits pédagogiques à hauteur de 156 273 629 € et au versement de subventions aux communes et aux départements, à hauteur de 53 880 €. Ont été imputées sur cette action les dépenses relatives au plan numérique, décrites à la rubrique « Coûts transversaux ». Les transferts aux autres collectivités recouvrent les droits d’auteur à hauteur de 593 658 € (bien que concernant l’ensemble des enseignements du second degré, cette dernière dépense est imputée sur une seule action), l’opération « La main à la pâte » à hauteur de 163 300 €. Par ailleurs, des subventions ont été versées à hauteur de à 1 702 934 € à des associations, à des établissements publics et à des GIP qui apportent localement leur concours à des activités pédagogiques.
 
@@ -3729,7 +3622,6 @@ En outre, des subventions pour charges de service public ont été versées pour
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 115 -->
 
 Cette dépense correspond à l’acquisition de matériels techniques et informatiques.
 
@@ -3770,7 +3662,6 @@ Frais de déplacement : 967 107 € (cf. coûts synthétiques transversaux).
 Les autres dépenses de fonctionnement, soit 715 075 €, correspondent à des marchés et conventions d’études ainsi qu’à des achats de micro-ordinateurs, serveurs et matériels informatiques.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p116-t150 pages=116 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3811,7 +3702,6 @@ Frais de déplacement : 6 121 € (cf. coûts synthétiques transversaux).
 Les autres dépenses correspondent essentiellement à une subvention versée au Réseau CANOPE au titre du soutien au Centre national de ressources pour l'alternance en apprentissage.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 117 -->
 
 <!-- tableau id=p117-t150 pages=117 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3851,7 +3741,6 @@ Le CFA des métiers de la musique ayant été régionalisé au 1 er janvier 2015
 Les dépenses de fonctionnement correspondent à des dépenses pédagogiques.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p118-t150 pages=118 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3899,7 +3788,6 @@ Les autres dépenses de fonctionnement, soit 68 880 €, correspondent à divers
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 119 -->
 
 Cette action regroupe les crédits consacrés aux besoins éducatifs dans le cadre de la prévention et du traitement des difficultés scolaires (dispositifs relais, SEGPA et EREA), de l'intégration des primo arrivants, de la scolarisation des élèves malades ou handicapés et de l'enseignement à l’extérieur de l'EPLE. Concernant les dispositifs relais, les crédits imputés sur l’action 06 ont été versés aux EPLE et à des GIP à hauteur de 1 043 434 € (classes relais) et à des associations pour un montant de 1 245 390 € (ateliers relais). Au cours de l’année 2015-2016, près de 10 192 élèves ont fréquenté 490 dispositifs relais (355 classes et 135 ateliers). Les autres transferts, d’un montant de 51 857 €, correspondent à des actions pour l’intégration des élèves primo-arrivants, la scolarisation des élèves malades ou handicapés et l’enseignement extérieur à l’EPLE.
 
@@ -3940,7 +3828,6 @@ Les autres dépenses de fonctionnement, soit 52 604 €, correspondent à divers
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Mission de lutte contre le décrochage scolaire
 
@@ -3988,7 +3875,6 @@ Frais de déplacement : 1 492 309 € (cf. coûts synthétiques transversaux).
 Polynésie française : 20 000 € (cf. coûts synthétiques transversaux).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 121 -->
 
 <!-- tableau id=p121-t162 pages=121 -->
 - **Titre** : ACTION N° 09 Formation continue des adultes et validation des acquis de l'expérience
@@ -4039,7 +3925,6 @@ Les dépenses d'intervention se répartissent entre les dispositifs suivants :
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses de formation effectuées sur le hors titre 2 ont augmenté de près de 22 % par rapport à 2015.
 
@@ -4098,7 +3983,6 @@ Les dépenses de fonctionnement, qui intègrent les subventions pour charges de 
 Polynésie française : 278 416 € (cf. coûts synthétiques transversaux).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 Enseignement scolaire public du second degré JUSTIFICATION AU PREMIER EURO Programme n° 141 123 -->
 
 Les autres dépenses d’intervention (375 322 €) correspondent pour l’essentiel à des subventions versées aux EPLE au titre de la formation.
 
@@ -4146,7 +4030,6 @@ La correction effectuée concerne des frais de déplacement (rétablissement de 
 Frais de déplacement : 6 686 822 € (cf. coûts synthétiques transversaux).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p124-t150 pages=124 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4168,7 +4051,6 @@ Polynésie française : 7 000 € (cf. coûts synthétiques transversaux).
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PROGRAMME 230 -->
 
 # Vie de l'élève
 
@@ -4184,7 +4066,6 @@ Polynésie française : 7 000 € (cf. coûts synthétiques transversaux).
 <!-- /sommaire -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4203,7 +4084,6 @@ S’agissant des actes de violence grave signalés par les chefs d’établissem
 La généralisation des groupes académiques et départementaux pour améliorer le climat scolaire, la formation de leurs membres, les ressources pédagogiques mises en ligne, ainsi que les applications d'utilisation locale dont le déploiement est accompagné par la mission ministérielle chargée de la prévention et de la lutte contre les violences en milieu scolaire, permettent de soutenir les écoles et établissements qui s'engagent dans la démarche d'amélioration du climat scolaire et de prévention du harcèlement, dont le cyber-harcèlement. La journée nationale « Non au harcèlement » a lieu désormais chaque premier jeudi de novembre et la troisième édition du concours, qui comportait en 2016 un prix spécial sur le harcèlement sexiste et sexuel, a mobilisé 19 000 élèves, dans plus de 600 écoles et établissements.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 230 Vie de l'élève 127 -->
 
 Dans le cadre du renforcement de la sécurité des écoles et établissements, de nouvelles formations à la gestion de crise en milieu scolaire ont été mises en place, pour les recteurs et leurs équipes de direction et pour disposer d'un réseau de 80 formateurs permettant de former 500 chefs d'établissement et inspecteurs du premier degré. Les moyens des équipes mobiles de sécurité (EMS) ont également été renforcés.
 
@@ -4222,7 +4102,6 @@ La promotion de la santé à l’école vise la qualité de vie en milieu scolai
 La qualité de vie des 300 000 élèves en situation de handicap scolarisés dans les écoles et établissements scolaires publics et privés sous contrat à la rentrée 2016 dépend notamment des réponses apportées à leurs besoins en termes d’aide humaine et de matériel pédagogique adapté. Avec une hausse de 12 % des prescriptions d’aide humaine des commissions des droits et de l’autonomie des personnes handicapés (+9 % en 2015), pour une progression de 7,5 % du nombre d’élèves en situation de handicap scolarisés, l'augmentation des moyens humains alloués par l'institution scolaire (+11,2 %) a permis une hausse notable des élèves bénéficiant d'une aide humaine (+10,5 %). Le taux de couverture de ces prescriptions s'est cependant dégradé (92,6 % fin 2016 pour 93,9 % fin 2015), surtout pour l’aide humaine mutualisée, plus complexe à organiser. À l’occasion de la Conférence nationale du handicap du 19 mai 2016, le président de la République a annoncé la transformation sur cinq ans des 56 000 contrats aidés occupés par des personnels chargés de l’aide humaine en postes d’accompagnants des élèves en situation de handicap. Cette mesure exceptionnelle vient conforter l’action du gouvernement en faveur d’une école toujours plus inclusive. 8 588 personnes recrutées sous contrats aidé ont ainsi bénéficié du statut d’AESH au 2e semestre 2016,
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Vie de l'élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 La promotion d’une école plus inclusive contribue à la réduction des inégalités scolaires ; celles qui ont une origine sociale appellent notamment une mobilisation de la politique d’aide sociale des établissements au bénéfice des familles auxquelles elle est prioritairement destinée. L’augmentation des fonds sociaux des EPLE de 11 % par rapport à 2015 (dans le cadre d'une progression de 85 % entre 2012 et 2017) et la revalorisation de 10 % des bourses de lycées à la rentrée 2016 y contribuent, de même que l'harmonisation des bourses du secondaire et l'accès des familles à des simulateurs de droit. Le téléservice bourses, expérimenté en 2016 dans plusieurs académies, allège le travail des établissements et leur permet de mieux accompagner les familles : il doit être généralisé.
 
@@ -4247,7 +4126,6 @@ Le plan d'actions issu des recommandations du rapport Delahaye « grande pauvret
 ### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 129 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4297,7 +4175,6 @@ Il s’agit de moyennes dont le niveau et l’évolution doivent être interpré
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -4340,7 +4217,6 @@ Cet indicateur est établi à partir d’informations remontant directement des 
 Faire respecter l’école, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité est le premier objectif du programme « Vie de l’élève ». L’école est à la fois le lieu de la transmission des connaissances et celui de l’apprentissage de la citoyenneté et du partage des valeurs de la République. L’ensemble de la communauté éducative doit ainsi prévenir et traiter les problèmes d’absentéisme, de violence entre élèves et vis-à-vis des personnels et favoriser l’implication des élèves dans la vie de leur école ou de leur établissement, en particulier l’implication des lycéens dans les conseils de vie lycéenne.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 131 -->
 
 L’indicateur 1.1 mesure le manquement à l’obligation scolaire constitué à partir de quatre demi-journées d’absence non justifiées par mois. Les établissements doivent suivre toutes les absences des élèves et prendre contact avec les familles pour rétablir l’assiduité.
 
@@ -4369,7 +4245,6 @@ L’indicateur 1.3, relatif à la participation des lycéens aux élections des 
 Le taux de participation aux élections d’octobre 2016 est en légère hausse (40,9 % pour 40,7 % en 2015), mais moins que prévu, la participation étant en général plus forte les années où les instances de représentation des lycéens sont également renouvelées aux niveaux académique (CAVL) et national (CNVL). Cette évolution recouvre toutefois une situation différente entre les lycées d’enseignement général et technologique, où la participation est en légère baisse
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 (39,1 % pour 39,9 % en 2015) et les lycées professionnels, où la participation progresse à un niveau jamais atteint depuis 2010 (49,3 % pour 43,7 % en 2015), qui dépasse la prévision.
 
@@ -4407,7 +4282,6 @@ Cet indicateur, issu d’une enquête spécifique auprès des académies, était
 Les remontées de l'enquête pour l’année 2016, qui correspond à l’année scolaire 2015-2016, ne permettent pas de renseigner l'indicateur de façon satisfaisante.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 133 -->
 
 ### INDICATEUR 2.2 Qualité de vie perçue des élèves de troisième
 
@@ -4449,7 +4323,6 @@ Proportion d’élèves déclarant avoir été brimés au moins une fois au coll
 Les valeurs de réalisation de 2014 et 2015 correspondent aux valeurs de l’enquête HBSC et de l’enquête complémentaire réalisées au printemps 2014. Les valeurs de réalisation de 2016 sont issues de l’enquête spécifique « France » réalisée au printemps 2016.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Vie de l'élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.3 Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
@@ -4491,7 +4364,6 @@ Les réalisations de 2016, qui correspond à l’année scolaire 2016-2017, ne p
 La mission de promotion de la santé à l’école est réaffirmée par la loi d’orientation et de programmation pour la refondation de l’école de la République du 8 juillet 2013 ; la santé, dans ses dimensions physique, psychique, sociale et environnementale, constitue en effet un facteur important de la réussite éducative des enfants et des adolescents, et sa promotion en milieu scolaire est l’un des meilleurs leviers pour améliorer leur bien-être et réduire les inégalités.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l'élève 135 -->
 
 L’indicateur 2.1, qui retrace la proportion d’élèves qui ont bénéficié d'un « bilan de santé » (visite médicale et/ou dépistage infirmier), les élèves des écoles en REP+ constituant un public prioritaire , devra évoluer compte tenu de l'arrêté du 3 novembre 2015 fixant la périodicité et le contenu des visites médicales et de dépistage obligatoires au cours de la 6e et de la 12e année de l’enfant.
 
@@ -4516,7 +4388,6 @@ La couverture des prescriptions d’aide humaine est assurée par un nombre croi
 Le taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés, qui répondent aux besoins particuliers d’enfants déficients sensoriels ou moteurs scolarisés, ne peut être renseigné au présent rapport annuel de performances, du fait d'une clôture plus tardive de l'enquête auprès des enseignants référents.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4571,7 +4442,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 137 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4618,7 +4488,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p138-t237 pages=138 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4658,7 +4527,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 139 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4705,7 +4573,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie de l'élève Programme n° 230 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p140-t150 pages=140 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -4741,7 +4608,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 230 Vie de l'élève 141 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4774,7 +4640,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4831,7 +4696,6 @@ Hors dépenses de personnel, l'écart entre le PLF et la LFI, soit –25 326 695
 [^8]: 8 148 843
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 143 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4864,7 +4728,6 @@ Concernant le titre 2, un arrêté de rattachement de fonds de concours a abond�
 Concernant le hors titre 2, des arrêtés de rattachement de fonds de concours ont abondé les crédits hors titre 2 à hauteur de 560 865 € en AE et en CP au titre du fonds de concours 1-2-00275 « Participations diverses aux dépenses dans le domaine de l'éducation ». Ce montant correspond d’une part au financement de la formation civique et citoyenne des volontaires du service civique et d’autre part à diverses conventions passées par les académies.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p144-t150 pages=144 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4903,7 +4766,6 @@ Plusieurs mouvements de fongibilité asymétrique pour un montant total de 8 148
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 145 -->
 
 <!-- tableau id=p145-t126 pages=145 -->
 - **Unité** : (en ETPT)
@@ -4941,7 +4803,6 @@ L'exécution présente une surconsommation de 655 ETPT, soit 1,7 % du plafond d�
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -4978,7 +4839,6 @@ Au global, les entrées sont supérieures de 31 ETP aux prévisions de la LFI, c
 Le solde des entrées et des sorties sur ce programme s’élève à +682 ETP contre +450 ETP prévus en LFI 2016. Ces créations supplémentaires répondent a des besoins en personnels médico-sociaux dans un contexte de besoin de renforcement des équipes de « vie scolaire » chargées de l'encadrement des élèves notamment dans les établissements de l'éducation prioritaire.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 147 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5037,7 +4897,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 L’écart à la LFI correspond à un dépassement de 1,4 M€. Il résulte essentiellement de la hausse de la valeur du point d'indice intervenue en juillet 2016.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le montant correspondant aux allocations pour perte d'emplois de 14,1 M€ recouvre les dépenses d'aide au retour à l'emploi et l'aide à la création ou à la reprise d'entreprise. 1 752 bénéficiaires, ce nombre correspond à la moyenne mensuelle du nombre de personnes physiques ayant bénéficié de cette prestation.
 
@@ -5087,7 +4946,6 @@ La ligne « Autres variations des dépenses de personnel » correspond principal
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 457 agents du ministère pour un coût de 0,9 M€.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 149 -->
 
 Le montant des mesures bas salaires a été de 1,4 M€ pour 1 038 agents.
 
@@ -5127,7 +4985,6 @@ La réforme des obligations de service des enseignants introduite par les décre
 Le coût lié à la mise en œuvre du protocole parcours carrière et rémunération pour les personnels relevant du B type et personnels sociaux et de santé s'est élevé pour 2016 à 0,8 M€ chargés hors CAS pensions.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### GRANDS PROJETS TRANSVERSAUX
 
@@ -5176,7 +5033,6 @@ Ce dispositif est complété par une formation d’inspection professionnelle de
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 151 -->
 
 <!-- tableau id=p151-t165 pages=151 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -5193,7 +5049,6 @@ Les crédits transférés à l’Agence de services et de paiement (ASP) en 2016
 Les subventions pour charges de service public versées par le programme s’élèvent à 0,516 M€. Il s’agit d’une subvention attribuée à l’établissement public de la Comédie française (40 000 €). Le solde correspond à des erreurs d’imputation.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p152-t161 pages=152 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5229,14 +5084,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 153 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations sur ce programme s’effectue en AE=CP. Néanmoins des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP de faible volume. Les engagements non couverts par des paiements au 31/12/2016 incluent ce différentiel, ainsi qu’un montant de 1 652 518 € qui correspond à la couverture des engagements réalisés auprès des associations.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5271,7 +5124,6 @@ La prévision 2016 était estimée à 20 330 000 € ; la dépense a été réal
 - les cotisations : 5 071 086 € ont été payés à l’URSSAF pour assurer les élèves au titre des accidents du travail pendant le temps scolaire.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 155 -->
 
 ### Formation des contrats aidés (hors AVS) : 886 594 € (cf. coûts synthétiques transversaux)
 
@@ -5303,7 +5155,6 @@ Il s’agit de crédits de fonctionnement qui sont mobilisés directement par le
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Prévues en LFI 2016 pour un montant de 1 312 205 813 €, les dépenses d’intervention ont été réalisées à hauteur de 1 376 281 597 € en CP. Ces dépenses concernent essentiellement l’assistance éducative, soit 1 338 148 355 €, dont 56 691 232 € imputés à tort sur l’action 01 et relevant des dépenses de l’action 03 pour les AESH-co et les AESH-m. S’inscrivent également dans les dépenses d’intervention :
 
@@ -5342,7 +5193,6 @@ Formation des CUI : 5 006 586 € (cf. coûts synthétiques transversaux)
 Ces crédits ont été versés aux EPLE par les académies afin qu’ils organisent les actions de formation pour les contrats aidés, dont une somme de 2 584 065 €, prévue sur cette action en fonctionnement, a été exécutée en intervention.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 157 -->
 
 ### Subventions versées au titre des emplois d’avenir professeurs : 8 084 149 € (hors frais de gestion imputés en fonctionnement)
 
@@ -5371,7 +5221,6 @@ Les crédits ainsi affectés permettent de financer des actions d’information 
 Il s’agit de la participation de l’État à la rémunération des agents de la fonction publique territoriale exerçant des fonctions de surveillance dans les établissements publics territoriaux d’enseignement de la Polynésie française, conformément aux dispositions de la convention du 4 avril 2007.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p158-t162 pages=158 -->
 - **Titre** : ACTION N° 02 Santé scolaire
@@ -5405,7 +5254,6 @@ Les dépenses de fonctionnement concernent principalement les frais de déplacem
 Prévues à hauteur de 2 790 296 €, les dépenses d’intervention s’élèvent à 2 616 420 € ; elles concernent principalement les subventions attribuées aux villes autonomes. Le code de l’éducation (art. L. 541-1) fait obligation à l’institution scolaire d’assurer à tous les élèves au cours de leur sixième année, une visite de dépistage et de donner les suites nécessaires à ces visites, notamment en prenant les mesures appropriées pour que les familles soient aussitôt informées des constatations médicales. Conformément à la loi de finances du 23 février 1963, les participations départementales et communales des collectivités pour la couverture des frais d’examen médicaux des élèves sont supprimées. Elles sont à la charge exclusive de l’État. Lorsque les collectivités locales dites « à régime autonome » ou « semi-autonome » prennent en charge cette mission, l’État leur verse une subvention. En vertu de cette loi, l’État a institué le principe du versement annuel d’une subvention forfaitaire pour indemniser ces villes de leurs frais pour tout ce qui relève des dépenses obligatoires d’examens médicaux des élèves (frais de matériels techniques et dépenses de personnels). Cette subvention tient compte du nombre d’élèves scolarisés dans ces villes en grande section de maternelle et dans l’enseignement du premier degré public et privé. En 2016, 11 villes ont été destinataires de cette subvention versée par les académies concernées : Saint-Quentin (AMIENS), Bordeaux (BORDEAUX), Grenoble (GRENOBLE), Lyon, Villeurbanne (LYON), Nantes (NANTES), Antibes, Cannes, Nice (NICE), Paris (PARIS), Strasbourg (STRASBOURG).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 159 -->
 
 <!-- tableau id=p159-t175 pages=159 -->
 - **Titre** : ACTION N° 03 Inclusion scolaire des élèves en situation de handicap
@@ -5444,7 +5292,6 @@ Formation des auxiliaires de vie scolaire : 739 014 € portés à 2 543 841 €
 Les dépenses constatées en fonctionnement correspondent à des actions de formation réalisées directement par les académies. 1 083 079 € relèvent des crédits d’intervention, car ils ont été versés aux EPLE qui ont organisé les formations.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Frais de déplacement : 1 022 016 € portés à 1 287 856 € compte tenu notamment du montant de 265 519 € imputé sur le titre 6 (cf. coûts synthétiques transversaux).
 
@@ -5480,7 +5327,6 @@ La LFI 2016 prévoyait une dotation de 312 684 198 €. Au titre de l’année 2
 Les dépenses concernent principalement la prise en charge par le ministère d’une partie de la rémunération des personnels, correspondant à 4 468 € annuels par contrat, conjointement avec le ministère chargé de l’emploi. Une subvention de 307 431 598 € a été versée à l’ASP, en charge de la gestion financière des contributions servies aux EPLE employeurs pour le compte du ministère. En incluant les frais de gestion imputés en fonctionnement pour un montant de 3 689 179 €, la dépense totale s’élève à 311 120 777 €.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 161 -->
 
 Sur l’ensemble des 69 868 contrats mobilisés au 31 décembre 2016, 48 724 représentant 70 % des contrats étaient affectés à l’accompagnement des élèves en situation de handicap ; 13 470 (19 %) à l’assistance aux directeurs d’écoles et 7 674 (11 %) aux autres fonctions (documentation, soutien informatique…).
 
@@ -5516,7 +5362,6 @@ Frais de déplacement : 265 519 € (cf. coûts synthétiques transversaux). Act
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5558,7 +5403,6 @@ La dépense au titre des bourses s’est élevée à 567 844 525 €, à compare
 - la répartition dans les 6 échelons des boursiers de lycée du nouveau dispositif différente de celle prévue en budgétisation.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 163 -->
 
 Les bourses attribuées aux familles en 2016 se répartissent comme suit entre les différents niveaux d’enseignement :
 
@@ -5613,7 +5457,6 @@ L’exécution retracée ici correspond à des erreurs d’imputation.
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses d’intervention s’élèvent à 14 914 182 € et sont portées à 15 447 227 € compte tenu des erreurs d'imputation. Elles correspondent aux subventions versées pour le fonctionnement des établissements à la charge de l’État, les internats de la réussite et la prise en charge de la rémunération des personnels techniciens, ouvriers et de service (TOS) de Mayotte.
 
@@ -5660,7 +5503,6 @@ Les subventions allouées en 2016 correspondent à :
 Conformément aux dispositions de la convention du 14 novembre 2011, il est prévu de rembourser à la collectivité départementale de Mayotte la rémunération des 50 agents du département mis à disposition des lycées et collèges exerçant les fonctions de TOS. En 2016, cette dépense s’est élevée à 1 882 017 €.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 165 -->
 
 <!-- tableau id=p165-t162 pages=165 -->
 - **Titre** : ACTION N° 06 Actions éducatives complémentaires aux enseignements
@@ -5709,7 +5551,6 @@ Une somme de 163 391 € a été attribuée, sous forme de subventions, aux asso
 Les dépenses d’intervention, corrigées des erreurs d'imputation, atteignent 426 891 235 € en CP. Elles ont principalement permis de financer la prise en charge des aides du fonds de soutien au développement des activités périscolaires (FSDAP) pour un montant de 350 017 790 €, le dispositif « école ouverte » à hauteur de 7 507 909 €, les subventions versées aux EPLE au titre de l’accompagnement éducatif pour un montant de 1 649 214 €, divers crédits éducatifs à hauteur de 4 443 826 € et, enfin, les subventions aux associations mettant en œuvre des politiques éducatives pour un montant de 63 272 496 € en CP.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Fonds de soutien au développement des activités périscolaires : 350 017 790 € (hors frais de gestion imputés en fonctionnement)
 
@@ -5746,7 +5587,6 @@ Le dispositif « école ouverte » permet d’accueillir des enfants et des jeun
 Ce dispositif propose un programme d’activités éducatives dans les domaines scolaire, culturel, sportif et de loisirs. L’opération favorise l’intégration sociale et scolaire des élèves et contribue à la réussite scolaire et éducative de tous. Cette opération bénéficiait d’un abondement de crédits au titre d’un renforcement du dispositif dans le cadre du plan en faveur de l’éducation prioritaire.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l'élève 167 -->
 
 Le bilan annuel 2015 de l'opération « école ouverte » indique une participation de 534 établissements à l'opération, parmi lesquels 323 situés en éducation prioritaire. 86 % des établissements réalisateurs sont des collèges et 14 % des lycées. 86 593 jeunes ont bénéficié de l'opération dont 42 % en cycle 3. 69 % des participants sont des élèves boursiers. Les chiffres concernant l’année 2016 ne sont pas disponibles.
 
@@ -5785,7 +5625,6 @@ Cette enveloppe intègre les subventions attribuées aux associations sportives,
 La subvention attribuée à l’Union sportive de l’enseignement du premier degré (USEP) est intégrée à la CPO de la Ligue de l’enseignement.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie de l'élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p168-t114 pages=168 -->
 | ASSOCIATIONS | Montant total CPO | AE | CP |
@@ -5836,7 +5675,6 @@ La subvention attribuée à l’Union sportive de l’enseignement du premier de
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PROGRAMME 139 -->
 
 # Enseignement privé du premier et du second degrés
 
@@ -5852,7 +5690,6 @@ La subvention attribuée à l’Union sportive de l’enseignement du premier de
 <!-- /sommaire -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5865,7 +5702,6 @@ Le deuxième objectif du programme, « conduire le maximum de jeunes aux niveaux
 La réforme du collège se traduit par des cycles d’enseignement repensés, une nouvelle organisation des enseignements, un renouvellement des contenus et des programmes. Le nouveau socle commun de connaissances, de compétences et de culture implique une acquisition progressive et continue des connaissances et des compétences par l’élève, comme le rappelle l’intitulé des cycles d’enseignement de la scolarité obligatoire que le socle commun oriente. Dans ce cadre, la réforme du collège doit améliorer les conditions nécessaires à l’atteinte de l’objectif 2.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés RAPPORT ANNUEL DE PERFORMANCES Programme n° 139 171 -->
 
 Pour le moment, le constat peut être fait que les taux d’accès à un baccalauréat général ou technologique, à un CAP ou un baccalauréat professionnel (indicateur 2.3) continuent de progresser. De même, l’efficacité du second degré à faire réussir les élèves sans allongement de la durée de leur scolarité imputable à des redoublements ou à des réorientations s’améliore nettement (indicateurs 2.4 et 2.5). Cette amélioration de la fluidité des parcours dans les établissements du second degré d’enseignement privés sous contrat se vérifie à travers la diminution constante de la proportion d’élèves entrant en troisième avec au moins un an de retard et des taux de redoublement.
 
@@ -5878,7 +5714,6 @@ La loi de finances initiale pour 2016 avait prévu l’arrivée, à la rentrée 
 Par ailleurs, la loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a permis de développer la scolarisation en milieu ordinaire pour les élèves en situation de handicap qui sont inscrits dans une classe sous contrat. Le détail des données relatives à la réalisation 2016 du « taux de couverture des notifications d’affectation en ULIS écoles » et du « taux de couverture des notifications d’affectation en ULIS » (indicateur 4.1) n’est pas disponible, car l’enquête qui permet de les recenser n’est pas encore close. Ces données devraient être disponibles au PAP 2018.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 <!-- tableau id=p172-t194 pages=172 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5906,7 +5741,6 @@ Par ailleurs, la loi n° 2005-102 du 11 février 2005 pour l’égalité des dro
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 173 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5955,7 +5789,6 @@ Mode de calcul :
 Nombre d’élèves de l’échantillon qui maîtrisent les compétences de base / nombre total d’élèves de l’échantillon x 100. Il a été décidé, à compter du PAP 2014, que l’évaluation de chaque niveau scolaire (CE1, CM2, troisième, dans cet ordre) serait conduite tous les trois ans (comme pour PISA), ce qui permettra d’augmenter la taille de l’échantillon national et de réduire l’intervalle de confiance. L’indicateur 1.2 pour le CM2 a donc été renseigné au RAP 2015, tandis que les prévisions 2016, les cibles 2017 et les réalisations 2016 restent sans objet. Cette évaluation est par ailleurs limitée aux compétences 1 (« Maîtrise de la langue française ») et 3 (« Mathématiques, culture scientifique et technologique »).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.3 Taux de redoublement
 
@@ -6014,7 +5847,6 @@ Source des données : MENESR – DEPP Champ : enseignement privé sous contrat, 
 - Dénominateur : élèves venant d’une école privée, entrant en 6e hors SEGPA dans les établissements publics et privés. Cet indicateur apprécie globalement la « fluidité » des parcours scolaires en élémentaire dans les établissements privés sous contrat. Les données sont extraites des bases élèves établissements (BEE) qui alimentent les bases élèves académiques (BEA).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 175 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6054,7 +5886,6 @@ Les valeurs obtenues sont assorties d’intervalles de confiance, calculés au s
 Il a été décidé qu’à compter du PAP 2014, l’évaluation de chaque niveau scolaire actuel (CE1, CM2, troisième, dans cet ordre) serait conduite tous les trois ans (comme pour PISA), ce qui permettra d’augmenter la taille de l’échantillon national et de réduire l’intervalle de confiance. L’indicateur 2.1 est donc renseigné au RAP 2016. Cette évaluation est par ailleurs circonscrite aux compétences 1 (« Maîtrise de la langue française ») et 3 (« Mathématiques, culture scientifique et technologique »).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 2.2 Mixité des filles et des garçons dans les formations technologiques et professionnelles
 
@@ -6111,7 +5942,6 @@ Source des données : MENESR – DEPP
 Champ : établissements du second degré public et privé sous contrat dépendant du MENESR, France métropolitaine + DOM
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 177 -->
 
 Mode de calcul :
 
@@ -6160,7 +5990,6 @@ Source des données : MENESR – DEPP
 Champ :enseignement privé sous contrat, hors SEGPA (section d’enseignement général et professionnel adapté) pour le collège, France métropolitaine + DOM
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Mode de calcul : Indicateur construit à partir du nombre d’élèves en 3e dans les établissements privés sous contrat, dont l’âge est supérieur à l’âge « normal » (14 ans à l’entrée en troisième). Total : élèves de 3e dans le privé et ayant au moins un an de retard / entrants en 3e dans le privé. Un an de retard : élèves de 3e dans le privé et ayant un an de retard / élèves de 3e dans le privé. Deux ans de retard ou plus : élèves de 3e dans le privé et ayant deux ans de retard ou plus / élèves de 3e dans le privé.
 
@@ -6183,7 +6012,6 @@ Ces priorités pourront s’appuyer sur la mise en œuvre du « parcours Avenir 
 L’efficacité du second degré se mesure également à sa capacité à faire réussir les élèves sans allongement de la durée de leur scolarité imputable à des redoublements ou à des réorientations (indicateurs 2.4 et 2.5).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 179 -->
 
 Dans les établissements d’enseignement privés sous contrat, la fluidité des parcours s’accroît, comme en témoignent les taux de redoublement de la sixième à la seconde générale et technologique en baisse significative (indicateur 2.4). La proportion d’élèves entrant en troisième avec au moins un an de retard (indicateur 2.5) continue également à diminuer.
 
@@ -6225,7 +6053,6 @@ Biais possibles : Il s’agit des bacheliers inscrits dans un établissement d�
 La valeur de réalisation 2015 du taux de poursuite des garçons (80,6 %) diffère de celle indiquée au PAP 2017 (79,6 %) car elle a été stabilisée après la rédaction du PAP 2017.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - Proportion d’enfants de familles appartenant aux PCS défavorisées parmi les élèves de CPGE Source des données : MENESR – DEPP, SIES. Champ : privé sous contrat France métropolitaine + DOM, étudiants en première et seconde année de CPGE. Mode de calcul : il s’agit du rapport entre le nombre d’enfants de familles appartenant aux PCS défavorisées en CPGE privées sous contrat X 100 et le nombre total d’élèves de CPGE privées sous contrat.
 
@@ -6258,7 +6085,6 @@ Source des données : MENESR – DEPP et INSEE Mode de calcul : L’indicateur m
 1) Taux d’emploi des sortants de lycée : Champ : France métropolitaine + DOM. Sont interrogés, en février de l’année suivant leur sortie, tous les élèves sortant de formation professionnelle (BTS inclus) dans un établissement du 2nd degré public ou privé sous contrat (enquête IVA). Mode de collecte des données de base : les établissements scolaires interrogent par voie postale les élèves n’étant plus scolarisés dans un établissement du second degré de l’académie. Les élèves ont également accès au questionnaire sur Internet. Des relances sont effectuées par courrier ou téléphone (enquête IVA). Mode de calcul : nombre de sortants de lycée en emploi (aidé ou non) rapporté à l’ensemble des sortants de lycée (hors poursuite d’études et apprentissage), selon le plus haut diplôme obtenu (quelle que soit la dernière classe fréquentée), 7 mois après leur sortie du lycée. Ce taux d’emploi est redressé pour tenir compte des non-réponses.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 181 -->
 
 2) Taux d’emploi des 25-49 ans : Données d’une enquête auprès des ménages ordinaires de France Métropolitaine : l’enquête « Emploi en continu » (résultats du premier trimestre) de l’INSEE. Mode de collecte des données de base : un enquêteur interroge une ou différentes personnes du logement (ménage), en face à face ou par téléphone (enquête emploi). Mode de calcul : nombre de personnes âgées de 25 à 49 ans occupant un emploi rapporté au nombre total de personnes de ce groupe d’âges (emploi défini selon les normes du Bureau international du travail), au 1 er trimestre de l’année considérée.
 
@@ -6277,7 +6103,6 @@ La circulaire n° 2013-0012 du 18 juin 2013 a eu pour objet de présenter les mo
 Le niveau d’études reste donc déterminant pour l’entrée dans le monde du travail, en particulier pour les jeunes. Ainsi les jeunes âgés de 16 à 25 ans sortis du système éducatif sans aucun diplôme, qu’il soit général, technologique, professionnel ou en possession d’un baccalauréat général et ne pouvant donc pas faire valoir de qualification professionnelle reconnue, bénéficient désormais du droit au retour en formation initiale. Pour les jeunes qui possèdent un baccalauréat général, le retour en formation dans le cadre scolaire est possible pour préparer soit un diplôme professionnel de l’enseignement secondaire (CAP, baccalauréat professionnel) soit un BTS, sous réserve des places disponibles.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 4
 
@@ -6317,7 +6142,6 @@ Depuis l’année scolaire 2011-2012, les enquêtes en ligne DEPP - DGESCO sur l
 Sous-indicateurs 2 et 5 : le nombre de notifications d’affectation en ULIS école ou en ULIS est donné pour information, de manière à pouvoir interpréter l’évolution du taux de couverture ; il est disponible en janvier n+1 pour l’année scolaire n / n+1. Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de handicap parmi les élèves sont calculées ainsi : 100 x nombre d’élèves en situation de handicap / nombre total d’élèves. Ces proportions sont liées à la part de ces élèves dans la population globale ; elles sont donc données pour information et ne sauraient être assorties d’un ciblage.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement privé du premier et du second degrés Programme n° 139 183 -->
 
 ### INDICATEUR 4.2 Taux de remplacement (des congés maladie ou maternité)
 
@@ -6362,7 +6186,6 @@ La capacité des établissements de l’enseignement privé à remplacer les ma�
 Les moyens de l’enseignement privé demeurent répartis équitablement sur l’ensemble du territoire (indicateur 4.3) : 23 académies sur 30 se situent dans les limites préconisées pour garantir un taux d’encadrement comparable à la moyenne nationale du secteur. La réalisation se stabilise et a atteint la prévision actualisée.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6405,7 +6228,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 185 -->
 
 <!-- tableau id=p185-t256 pages=185 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -6444,7 +6266,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6482,7 +6303,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 187 -->
 
 <!-- tableau id=p187-t256 pages=187 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -6518,7 +6338,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p188-t237 pages=188 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6555,7 +6374,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement privé du premier et du second degrés Programme n° 139 189 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6603,7 +6421,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6658,7 +6475,6 @@ Les moyens de l’enseignement privé demeurent répartis équitablement sur l�
 Hors dépenses de personnel, l’écart entre le PLF et la LFI, soit +408 790 € en AE et en CP, s’explique par l’amendement n° 255 incluant une majoration des crédits au titre de la réserve parlementaire.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 191 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6695,7 +6511,6 @@ La réserve résiduelle, soit 9 323 899 €, a été restituée partiellement à
 En 2016, aucune mesure de fongibilité n’a été mise en œuvre sur le programme.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p192-t157 pages=192 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -6727,7 +6542,6 @@ Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent l
 - une sous-consommation d’origine frictionnelle qui s’explique principalement par la libération des postes occupés par des maîtres délégués durant les périodes de vacances scolaires et par le décalage entre le constat d’une vacance de poste et le recrutement effectif d’un agent non titulaire.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 193 -->
 
 <!-- tableau id=p193-t150 pages=193 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -6754,7 +6568,6 @@ Les 2 236 sorties figurant dans la catégorie « enseignants stagiaires » corre
 Les entrées de la catégorie d’emplois « enseignants du premier degré » (1 581 ETP) et celles de la catégorie d’emplois « enseignants du second degré » (2 722 ETP) correspondent en partie à la prise de fonction des lauréats  de la session 2015 ayant occupé des emplois d’enseignants stagiaires jusqu’en août 2016. Les entrées comprennent également les lauréats des concours 2016 bénéficiant d’une expérience significative dans l’enseignement ainsi que le recrutement de maîtres délégués destiné à pourvoir les postes vacants dans les classes. Les 2 190 entrées dans la catégorie d'emplois « enseignants stagiaires » correspondent aux lauréats de la session des concours 2016, elles sont inférieures de 789 ETP à la prévision de la LFI. Ces enseignants stagiaires, rémunérés sur la base d’un temps plein, partagent leur temps de service entre formation et enseignement en classe. Globalement, les entrées réalisées sont inférieures de 1 170 ETP aux prévisions de la LFI. Le solde des entrées-sorties sur ce programme est de +549 ETP, ce qui est conforme au schéma d'emplois de la LFI (+500 ETP).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6794,7 +6607,6 @@ Les enseignants affectés dans des établissements d’enseignement, qui ne cons
 Certains enseignants interviennent au titre de plusieurs actions. Les systèmes d’information ne permettent pas de prendre en compte ces situations dans la ventilation par actions. Par exemple, il est fréquent que des enseignants qui enseignent dans les sections de BTS interviennent à la fois en enseignement général et en enseignement post-baccalauréat. Les écarts par actions ne sont pas de ce fait significatifs. Sur les 2 705 ETP de l’action 10 « Formation initiale et continue des enseignants », 2 216 ETPT font partie de la catégorie d’emplois « enseignants stagiaires » dont la rémunération s’impute sur cette action. Ils contribuent, selon leurs modalités de service, aux autres actions à hauteur de 1 108 ETP.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 195 -->
 
 <!-- tableau id=p195-t138 pages=195 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6860,7 +6672,6 @@ Le montant de la contribution employeur au titre du compte d’affectation spéc
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La ligne « Débasage de dépenses au profil atypique » correspond à la dépense 2015 liée au versement de l’indemnité de garantie individuelle de pouvoir d’achat (GIPA) (-15,3 M€) et notamment aux retenues pour grèves (+0,4 M€) et aux rétablissements de crédits (+11,4 M€).
 
@@ -6895,7 +6706,6 @@ L’indemnité de garantie individuelle du pouvoir d’achat (GIPA), prévue par
 Les coûts globaux sont calculés, à partir de l’exécution des emplois de chaque catégorie, sur l’ensemble des crédits exécutés pour 2016 hors prestations sociales et hors régime temporaire de retraite pour les enseignants du privé (RETREP).
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 197 -->
 
 <!-- tableau id=p197-t135 pages=197 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -6922,7 +6732,6 @@ Les travaux des « groupes métiers » consacrés aux enseignants lors de la con
 Ces mesures sont complétées par le relèvement de l’ISAE des enseignants du premier degré de 400 à 1 200 € bruts pour la rentrée scolaire 2016. Il a été annoncé le 3 mai 2016 par le Premier ministre sur proposition de la ministre de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche lors de la clôture des journées de la Refondation de l’École. Le coût de cette mesure s'élève à 11,6 M€ en 2016.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p198-t161 pages=198 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6958,14 +6767,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 199 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’essentiel des consommations de ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion, ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais reste très marginal.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7012,7 +6819,6 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 L’exécution retracée ici correspond à une erreur d’imputation.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 201 -->
 
 <!-- tableau id=p201-t162 pages=201 -->
 - **Titre** : ACTION N° 03 Enseignement en collège
@@ -7058,7 +6864,6 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p202-t162 pages=202 -->
 - **Titre** : ACTION N° 06 Enseignement post-baccalauréat en lycée
@@ -7108,7 +6913,6 @@ L’exécution retracée ici correspond à une erreur d’imputation ; elle conc
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 203 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7152,7 +6956,6 @@ Fonds sociaux : 3 551727 € en AE et CP (4 275 517 € prévus en LFI) L’exé
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7191,7 +6994,6 @@ Le forfait d’externat, régi par l’article L. 442-9 du code de l’éducatio
 - Part « personnels » : 641 759 555 € en AE et 641 760 982 € en CP Les taux de la part « personnels » du forfait d’externat sont revalorisés tous les ans en fonction de la valeur du point fonction publique. L’évolution de la valeur du point de 2016 (+0,6 % au 1er juillet 2016) n’a pas été répercutée sur l’exécution 2016 dans la mesure où elle concernait le premier trimestre de l’année scolaire 2016-2017 payé à terme échu le 1er janvier 2017.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 205 -->
 
 Par ailleurs, ces taux sont réévalués annuellement pour tenir compte du coût moyen actualisé d’un élève externe de l’enseignement public, qui intègre les effets du GVT et l’évolution du taux d’encadrement. En 2016, 5 M€ ont été versés au titre du solde de la revalorisation des taux 2012-2015.
 
@@ -7236,7 +7038,6 @@ Droits de reproduction d’œuvres protégées dans le premier degré : 1 013 36
 La loi du 13 août 2004 prévoit que l’État prend en charge les droits de reproduction par reprographie à usage pédagogique d’œuvres protégées dans les écoles élémentaires et maternelles. Le montant de la redevance a été fixé par le contrat pour la période 2014-2016, signé le 2 juin 2014 avec le Centre français d’exploitation du droit de copie (CFC) et la Société des éditeurs et auteurs de musique (SEAM). La prise en charge de ces droits pour les établissements privés sous contrat du premier degré, en application de la règle de parité, s’est élevée à 1 013 366 € en AE et en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Subvention à l’Union générale sportive de l’enseignement libre (UGSEL) : 606 850 € en AE et CP
 
@@ -7275,7 +7076,6 @@ Dans le cadre de la convention n° HC 56-07 du 4 avril 2007 modifiée par avenan
 Un montant de 40 465 € est consacré aux fonds sociaux (cf. action 08), le reliquat de 10 143 €, attribué au centre de formation de la Polynésie française étant imputé sur l’action 10.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 207 -->
 
 <!-- tableau id=p207-t162 pages=207 -->
 - **Titre** : ACTION N° 10 Formation initiale et continue des enseignants
@@ -7318,7 +7118,6 @@ Conformément aux crédits inscrits en loi de finances, une subvention de 4 M€
 En dehors de cette mesure spécifique, les associations de formation des maîtres ont bénéficié d’une subvention de 32,4 M€ consacrée à des actions d’adaptation au poste liées à l’évolution des métiers (perfectionnement, exercice de responsabilités) et de développement ou d’acquisition de nouvelles qualifications (préparation d’un diplôme, bilan de compétences, reconversion). Cette subvention a permis d’assurer la formation de 143 028 maîtres. Elle a été versée à hauteur de 97 % à FORMIRIS, fédération des associations pour la formation et la promotion professionnelles dans l’enseignement catholique, qui, en 2015-2016, a assuré la formation de 137 693 stagiaires, à raison de 16 heures de formation en moyenne par stagiaire. Par ailleurs, 257 287 € ont été destinés au financement de la formation continue en Nouvelle-Calédonie.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p208-t162 pages=208 -->
 - **Titre** : ACTION N° 11 Remplacement
@@ -7367,7 +7166,6 @@ La dépense se décompose de la manière suivante :
 - frais de déplacement des stagiaires : 21 035 €.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2016 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 209 -->
 
 ### Action sociale : 578 275 € en AE et 577 065 € en CP
 
@@ -7389,7 +7187,6 @@ Les visites médicales obligatoires de contrôle, d’expertise et d’embauche 
 L’exécution retracée ici correspond à une erreur d’imputation.
 
 <!-- p. 211 -->
-<!-- entete-page: PROGRAMME 214 -->
 
 # Soutien de la politique de l'éducation nationale
 
@@ -7406,7 +7203,6 @@ L’exécution retracée ici correspond à une erreur d’imputation.
 <!-- /sommaire -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7439,7 +7235,6 @@ Les trois objectifs du programme 214 pour une plus grande efficience du système
 - optimiser les moyens des fonctions support.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Soutien de la politique de l'éducation nationale Programme n° 214 213 -->
 
 La déclinaison de ces objectifs répond directement aux grands enjeux du système éducatif, inscrits dans la loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République :
 
@@ -7464,7 +7259,6 @@ Le programme 214 est également fortement mobilisé au titre :
 Les résultats 2016 relatifs à cet objectif illustrent l’efficience du pilotage des services centraux et déconcentrés, et plus particulièrement leur mobilisation pour garantir le bon déroulement de la rentrée, qui conduit douze millions d’élèves à rejoindre les établissements scolaires, des examens des élèves et des concours d’enseignants. Deux tiers des sous indicateurs constitutifs du présent objectif ont atteint les prévisions et/ou enregistrent une amélioration par rapport à la réalisation 2015. Le nombre cumulé de postes vacants d’enseignants des premier et second degrés (3 539 ETP) à la rentrée scolaire 2016 (indicateur 1.1) est inférieur à celui enregistré en 2015 (3 801 ETP). La situation s’est améliorée pour le premier degré et reste stable pour le second degré. Les efforts déjà engagés et qui ont apporté de premiers résultats seront poursuivis en vue d’améliorer la gestion prévisionnelle de la démographie des élèves et des besoins enseignants, en lien avec une politique volontariste de recrutement. La politique d’augmentation du nombre de postes offerts aux concours externe enseignants se poursuit (+8,3 % dans le premier degré et 4,5 % dans le second degré). Cette augmentation de l’offre de recrutements, impérative pour reconstituer des viviers d’enseignants, a mécaniquement une incidence sur le coût de l’organisation des concours (indicateur 1.2).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 S’agissant de l’organisation des examens des élèves, les coûts par candidat présent sont constants du fait de différentes réformes pédagogiques (notamment pour la voie professionnelle) et de la poursuite des mesures de rationalisation tout en sécurisant le déroulement des épreuves.
 
@@ -7493,7 +7287,6 @@ Un nouveau cadre de gestion des agents contractuels a été élaboré qui concer
 nationale prévoit la création de ce nouveau corps à compter du 1er septembre 2017. Ce corps unique, en offrant deux spécialités, rassemble dorénavant les métiers de psychologue scolaire dans le premier degré et de conseiller d’orientation-psychologue et directeur de centre d’information et d’orientation dans le second degré.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Soutien de la politique de l'éducation nationale Programme n° 214 215 -->
 
 La rénovation des carrières, qui s’applique aux personnels enseignants et d’éducation, fonctionnaires dans l’enseignement public ou assimilés dans l’enseignement privé sous contrat, s’inscrit dans le cadre du protocole Parcours professionnels, carrières et rémunérations (PPCR) dans la fonction publique.
 
@@ -7530,7 +7323,6 @@ Les principales mesures conduites en 2016 sont les suivantes :
 - la généralisation progressive des services facturiers et des centres de services partagés dans le cadre du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique vise un objectif d’efficience de la chaîne de la dépense (visibilité accrue de la dépense publique, simplification, fluidité et sécurisation des processus de la dépense, professionnalisation des acteurs, etc.). Dix-huit académies (dont huit au 1er janvier 2016) et l’administration centrale ont rejoint cette nouvelle organisation financière partagée avec les directions régionales des finances publiques.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de l'éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7563,7 +7355,6 @@ Les principales mesures conduites en 2016 sont les suivantes :
 ### INDICATEUR 3.5 Efficience de la fonction achat
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 217 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7605,7 +7396,6 @@ Commentaires techniques
 Source des données : MENESR-DGESCO / SG-DGRH / SG-SAAM / SG-DEPP Champ : France métropolitaine, enseignements public et privé pour les examens, France métropolitaine + DOM + COM pour les concours enseignants des 1er et 2nd degrés, public et privé.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Mode de calcul : Les données relatives aux examens (diplôme national du brevet – DNB, certificat d’aptitude professionnelle / brevet d’études professionnelles – CAP / BEP, baccalauréat, brevet de technicien supérieur – BTS) de l’année N concernent la session N-1 et les données relatives aux concours d’enseignants portent sur l’année N. Les dépenses constitutives du coût des examens et des concours comprennent la rémunération des membres de jury, l’indemnisation des frais de déplacement let les frais d’organisation. Les ratios des examens des élèves sont estimés à partir de l’enquête SICEC (système d’information relatif aux coûts des examens et concours) auprès des académies. Cette enquête s’appuie sur les restitutions des applications :
 
@@ -7644,7 +7434,6 @@ Les objectifs fixés pour 2016 ont été atteints pour les sous-indicateurs conc
 - le recours, depuis la session 2014, à la visio-conférence/web-conférence pour la passation des épreuves orales obligatoires du baccalauréat et les réunions des jurys.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 219 -->
 
 Les résultats 2016 (session 2015) pour les examens des élèves font apparaître un coût par candidat présent quasi stable (moins de 1 %) par rapport à l’année précédente pour le certificat d’aptitude professionnelle / brevet d’études professionnelles – CAP/BEP (+0,1 €) et le baccalauréat (+0,7 €). Le ratio est légèrement supérieur pour le diplôme national du brevet – DNB (+0,2 €). Seul l’indicateur du coût du brevet de technicien supérieur (BTS) enregistre une baisse de 1,70 € (-2 %). L’analyse de ces ratios se présente comme suit :
 
@@ -7665,7 +7454,6 @@ Pour le premier degré, l’indicateur de coût 2016 (185€) connaît une hauss
 Pour le second degré, l’indicateur de coût 2016 (297€) connaît également une augmentation de 18 %, par rapport à la réalisation 2015 (250 €). Les raisons de cette hausse sont tout d’abord, à l’instar des concours de recrutement du premier degré, la hausse très importante (64 %) des coûts de fonctionnement académiques ; induite par la hausse des frais de locaux explicitée ci-dessus. Par ailleurs, la politique actuellement menée, visant à déplacer un nombre important d’épreuves d’admission hors de Paris intramuros, pour réduire les délais de promulgation des résultats, dans l’objectif d’écourter les délais d’affectation des stagiaires en académie, s’est traduite par une augmentation, de l’ordre de 12 %, des frais de déplacement de membres de jurys.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Enfin, l’augmentation du nombre de candidats présents de 4 % (83 552 en 2016 contre 80 313 en 2015) et de candidats admissibles de près de 6 % (33 789 en 2016 contre 31 997 en 2015), résultant du contingent de postes offerts en 2016 (18 889 postes contre 18 000 postes en 2015), participe également à l’évolution du coût individuel.
 
@@ -7706,7 +7494,6 @@ Commentaires techniques
 S  ource des données : MENESR- SG-SAAM /SG-DGRH / SG-DAF Champ : France métropolitaine + DOM + COM
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 221 -->
 
 Mode de calcul : Cet indicateur interministériel répond à la définition de la circulaire budgétaire n°DF-2PERF-15-3021 du 18 mars 2015 (guide méthodologique de la performance).
 
@@ -7760,7 +7547,6 @@ Les deux sous-indicateurs du premier degré mesurent l’efficacité et l’effi
 - Numérateur : nombre de demi-journées d’absence (tous motifs confondus) remplacées par les titulaires remplaçants et les contractuels chargés du remplacement pendant une année scolaire ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - Dénominateur : nombre de demi-journées potentielles de remplacement dues par les titulaires remplaçants et les contractuels chargés du remplacement pour tous types d’absences (tous motifs confondus) pendant une année scolaire. Les deux sous-indicateurs du second degré mesurent l’efficacité et l’efficience du remplacement des absences des personnels enseignants d’une durée de 15 jours et plus. Ils sont construits à partir de l’application de gestion des personnels du second degré (EPP) et de l’entrepôt de données du PIAD (pôle inter académique décisionnel). Taux de remplacement des enseignants - Numérateur : nombre de jours de remplacement ou de suppléance d’une durée supérieure ou égale à 15 jours assurés pendant une année scolaire par le potentiel de remplacement (titulaire sur zone de remplacement - TZR, maîtres auxiliaires garantis d’emploi - MAGE) et les contractuels (en CDI ou CDD) ;
 
@@ -7787,7 +7573,6 @@ Le ratio ministériel s’élève toujours à 0,7, soit 7 gestionnaires pour 1 0
 Pour l’année scolaire 2015-2016, les sureffectifs disciplinaires s’élèvent à 593 ETP (contre 767 pour l’année scolaire 2014-2015), soit une baisse de 23 %. La réalisation 2016 est meilleure que la prévision (inférieure à 850 ETP). Rapportés à l’ensemble de la population enseignante du second degré, ces sureffectifs disciplinaires représentent une part résiduelle de 0,16 % (contre 0,21 % en 2015). Les sureffectifs liés aux effets de la réforme de la filière STI (Sciences et Techniques Industrielles) déployée à la rentrée scolaire 2010 sont en nette baisse. Ainsi, 40 ETP, ne représentant plus que 7 % des sureffectifs (contre 98 ETP et 13 % en 2015), concernent les disciplines de reconversion SII (et plus particulièrement l’ensemble des disciplines de génie mécanique, génie électrique et électrotechnique). Reste un sureffectif frictionnel de 142 ETP, soit 24 % de l’ensemble des sureffectifs 2016, lié aux effets de la réforme de la voie professionnelle et à l’évolution des cartes de formations. Il diminue toutefois de 32 % entre 2015 et 2016. Les principales disciplines concernées sont les différentes spécialités de génie mécanique
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 223 -->
 
 (69 ETP, soit 45 ETP de sureffectifs de moins par rapport à l’an dernier), économie-gestion (62 ETP soit moins 22 ETP par rapport à 2015) et génie électrique (11 ETP soit le même chiffre qu’en 2014-2015). Sur les 411 ETP surnuméraires restant, 172 ETP concernent les langues, dont plus particulièrement celles à faible diffusion (arabe, italien, langue corse, portugais, occitan-langue d’oc, hébreu, russe, etc.).
 
@@ -7823,7 +7608,6 @@ Source des données : MENESR-SG-SAAM (données financières : source CHORUS – 
 - Le sous-indicateur « coût de fonctionnement courant par agent » se compose pour l’administration centrale et les services déconcentrés (services académiques et vice-rectorats d’outre-mer) des dépenses relatives au fonctionnement courant (abonnements, documentation générale et technique, fournitures de bureau, papier, travaux d’impression, frais postaux), à la téléphonie et à l’équipement informatique (postes de travail, copieurs, matériel informatique, consommables) rapportées aux effectifs suivants : personnes physiques émargeant sur le programme 214 et agents relevant d’autres programmes de la mission enseignement scolaire mais inducteurs de coûts de fonctionnement sur le programme 214 (inspecteurs, directeurs de centres d’information et d’orientation – CIO -, conseillers d’orientation psychologues et personnels administratifs, techniques et ouvriers en fonction dans les CIO d’État) ;
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - Le sous-indicateur « coût de fonctionnement immobilier par agent » se compose pour l’administration centrale et les services déconcentrés (services académiques et vice-rectorats d’outre-mer) des dépenses relatives au fonctionnement immobilier (fluides, charges locatives, gardiennage, nettoyage, collecte des déchets et diverses taxes) rapportées aux effectifs suivants : personnes physiques émargeant sur le programme 214 et agents relevant d’autres programmes de la mission enseignement scolaire mais inducteurs de coûts de fonctionnement sur le programme 214 (inspecteurs, directeurs de centres d’information et d’orientation – CIO -, conseillers d’orientation psychologues et personnels administratifs, techniques et ouvriers en fonction dans les CIO d’État),
 
@@ -7875,7 +7659,6 @@ Commentaires techniques
 Source des données : MENESR - SG-SAAM Champ : France métropolitaine + DOM + COM
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 225 -->
 
 Mode de calcul : Cet indicateur répond à la définition de la circulaire budgétaire n°DF-2PERF-15-3021 du 18 mars 2015 (guide méthodologique de la performance). A compter de 2016, le périmètre concerne l’immobilier de bureaux en domanial, en locatif et mis à disposition gratuitement, soit :
 
@@ -7917,7 +7700,6 @@ Source des données : MENESR : SG-DNE - SG-SAAM
 Mode de calcul : Cet indicateur a été calculé à partir de données chiffrées portant sur un panel de projets informatiques et immobiliers prioritaires dont le détail est présenté ci-après. Le taux d’écart budgétaire agrégé correspond à la part d’évolution du coût révisé rapporté au coût initial. Le taux d’écart calendaire agrégé correspond au différentiel de durée entre la prévision initiale et révisée, rapporté à la durée initiale. Cet indicateur répond à la définition de la circulaire budgétaire n° DF-2PERF-15-3021 du 18 mars 2015 (guide méthodologique de la performance) Il est à noter que les sous-indicateurs des grands projets informatiques n’intègrent les dépenses du titre 2 ainsi que les dépenses hors titre 2 au titre du maintien en condition opérationnelle (MCO) qu’à compter des prévisions 2017 inscrites au PAP 2017. Les montants indiqués correspondent donc au coût de la réalisation HT2.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p226-t138 pages=226 -->
 - **Titre** : Projets informatiques :
@@ -7956,7 +7738,6 @@ Dans les services déconcentrés, le regroupement sur un site unique du rectorat
 L’opération de regroupement des services du rectorat de la Martinique consiste à restructurer l’implantation principale du rectorat (site Terreville), afin de pouvoir regrouper sur ce site les agents installés dans deux autres implantations. Elle nécessite, entre autres, d’importants travaux portant sur la climatisation, le renouvellement d’air et les façades vitrées, ainsi que des travaux de densification du site.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 227 -->
 
 ### INDICATEUR 3.5 transversal Efficience de la fonction achat
 
@@ -8007,7 +7788,6 @@ Depuis 2016, les hypothèses d’économies achat ne s’appuient plus seulement
 En 2016, la DAE a mis à disposition des ministères un nouvel outil décisionnel axé sur les problématiques de l’achat (CHORUS ODA). Il permet d’affiner l’analyse et le suivi de la dépense avec une plus grande précision de la valorisation des économies achats et des économies budgétaires.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8044,7 +7824,6 @@ La composante « fonctionnement courant » est stable. Celle relative au bloc «
 - un renouvellement des postes de travail obsolètes et achats d’équipement et d’usage (ordinateurs portables, smartphones, tablettes) pour certains personnels d’encadrement.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 229 -->
 
 Il convient de préciser que les missions exercées par l’administration centrale conduisent à des dépenses pour le compte de l’ensemble du système éducatif, entraînant des écarts entre le ratio en administration centrale et celui en services déconcentrés.
 
@@ -8075,7 +7854,6 @@ Pour les services déconcentrés, le ratio « entretien lourd/SUB » s’élève
 - du fait du retard des opérations relatives à la restructuration du site Sarupt visant à regrouper l’ensemble des personnels du rectorat de Nancy-Metz, de la DSDEN de la Meurthe-et-Moselle, des services de CANOPE, de la DRONISEP et des circonscriptions IEN nancéiennes dans les locaux vacants de l’école des Mines à Nancy ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - d’une participation au financement de la construction de la citée administrative du Mans ;
 
@@ -8108,7 +7886,6 @@ Après expertise de ces hypothèses, le MENESR a décidé de poursuivre le progr
 Dans ce cadre, une phase de refondation du programme s’est déroulée tout au long de 2016 : elle a donné lieu à une redéfinition de la trajectoire de construction fonctionnelle établie de concert avec les maîtrises d’ouvrage et la maîtrise d’œuvre (DNE). À l'issue de cette refondation, le programme SIRHEN a été de nouveau soumis à la DINSIC, dans le cadre de la procédure de saisine définie à l'article 3 du décret n° 2014-879 du 1er août 2014 relatif au système d’information et de communication de l’État. La DINSIC a émis un avis favorable à la poursuite du programme, avec comme périmètre prioritaire les enseignants du premier degré et encourage le ministère à poursuivre les travaux engagés dans la lignée de la refondation du programme. La DINSIC a notamment réaffirmé le caractère stratégique du programme SIRHEN, lequel constitue un « levier fondamental de modernisation de la gestion des RH de plus d'un million d'agents de la fonction publique d’État ».
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 231 -->
 
 En 2017, le programme SIRHEN poursuit la mise en œuvre de la nouvelle trajectoire résultant de la phase de refondation.
 
@@ -8137,7 +7914,6 @@ L’année 2015 a été consacrée à l’étude d’opportunité qui a mis en �
 Le MENESR a mis à disposition des EPLE une solution progicielle, appelée « GOSPEL », en 2008. Cette application est destinée à produire la paie des contrats aidés, des assistants d’éducation, des contractuels et des intervenants rémunérés à la vacation. À ce jour, environ 140 000 contrats sont gérés dans 431 établissements ordonnateurs couvrant 4 275 établissements employeurs.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de l'éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 De nombreux dysfonctionnements fonctionnels, d’architecture et d’infrastructure, l’arrêt programmé de la maintenance éditeur de HR Access V5.2 et l’échéance du marché actuel avec l’intégrateur (marché de Tierce Maintenance Applicative) conduisent le ministère à repenser le SI Paie des EPLE.
 
@@ -8174,7 +7950,6 @@ En 2016, les travaux de restauration de l'hôtel de Rochechouart (mise aux norme
 En 2016, des travaux de désamiantage sur le bâtiment Foch ont été réalisés conformément au calendrier tandis que les travaux de remplacement et de mise aux normes du groupe froid du site ont démarré fin 2016 par une phase préalable de désamiantage. Par ailleurs, les études et différents appels d’offres ont été finalisés concernant notamment les travaux de reconstruction de la façade du bâtiment Langevin (appel d’offres notifié en 2016 pour un démarrage des travaux début 2017 pour 17 mois), la réhabilitation des installations électriques (appel d’offres finalisé fin 2016 pour un démarrage des travaux début 2017 pour 5 ans). Les indicateurs relatifs au projet de réhabilitation du site Descartes seront actualisés au PAP 2018.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien de la politique de l'éducation nationale Programme n° 214 233 -->
 
 #### 2- Services déconcentrés
 
@@ -8207,7 +7982,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 - la part des économies achat au prorata temporis 2016 des projets conduits (notifiés) en 2015. Le montant de ces économies achat participent ainsi, à hauteur de 9,22 M€, au résultat de 18,4 M€ comptabilisé en 2016.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8246,7 +8020,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 235 -->
 
 <!-- tableau id=p235-t256 pages=235 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -8281,7 +8054,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8315,7 +8087,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 237 -->
 
 <!-- tableau id=p237-t256 pages=237 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -8347,7 +8118,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p238-t237 pages=238 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8380,7 +8150,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 (*) y.c. FDC et ADP
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 239 -->
 
 <!-- tableau id=p239-t237 pages=239 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8393,7 +8162,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8437,7 +8205,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien de la politique de l'éducation nationale Programme n° 214 241 -->
 
 <!-- tableau id=p241-t138 pages=241 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -8496,7 +8263,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de l'éducation nationale Programme n° 214 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p242-t164 pages=242 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -8507,7 +8273,6 @@ L’estimation des économies au titre des gains d’achats s’élève à 18,4 
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 243 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8562,7 +8327,6 @@ S’agissant des dépenses de personnel (titre 2), l’écart entre le PLF et la
 - une minoration des crédits de –3 000 000 € visant à gager les mesures décidées en débat.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Hors dépenses de personnel, l’écart entre le PLF et la LFI s’explique par l’amendement n° 255 du 10-12-2015 adopté par l’Assemblée nationale, incluant une majoration des crédits de +110 500 € en AE et CP au titre de la réserve parlementaire.
 
@@ -8595,7 +8359,6 @@ Le décret n° 2016-1300 du 3 octobre 2016 portant ouverture et annulation de cr
 Par ailleurs, par décret n° 2016-1652 du 2 décembre 2016, les crédits initialement mis en réserve ont été annulés à hauteur de 5,7 M€ en AE et de 13,7 M€ en CP.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 245 -->
 
 Enfin, un arrêté du 1er mars 2016 et deux arrêtés du 25 mars 2016 portant report de crédits ont abondé les crédits HT2 du programme à hauteur de 59 393 609 € en AE et 24 441 499 € en CP. Les crédits reportés incluaient :
 
@@ -8646,7 +8409,6 @@ Sur le titre 2, le programme a bénéficié du dégel total de la réserve CAS (
 Sur le hors titre 2, le décret n° 2016-732 du 2 juin 2016 et le décret n° 2016-1300 du 3 octobre 2016 portant ouverture et annulation de crédits à titre d’avance ont chacun annulé 10 M€ en CP de la réserve de précaution, soit un montant total de 20 000 000 €.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Dans le cadre du schéma de fin de gestion, 37 223 085 € ont été annulés. Enfin, la réserve résiduelle (13 681 061 €) a été annulée par le décret n° 2016-1652 du 2 décembre 2016.
 
@@ -8690,7 +8452,6 @@ Dans le cadre du schéma de fin de gestion, 37 223 085 € ont été annulés. E
 Hors la sous-consommation des apprentis, le programme est à l'équilibre. La sous-consommation frictionnelle liée au rythme de recrutement des contractuels, relativement faible sur ce programme compte tenu des effectifs de non-titulaires, tend à diminuer en lien avec les mesures de déprécarisation mises en œuvre (concours réservés, cdisations…).
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 247 -->
 
 <!-- tableau id=p247-t162 pages=247 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -8737,7 +8498,6 @@ Le solde des entrées/sorties s’élève à +27 ETP alors qu’aucune évolutio
 Dans la rubrique "Autres" figurent les emplois de l'école supérieure de l'éducation nationale, de l’enseignement supérieur et de la recherche (ESENESR), service à compétence nationale, dont les personnels sont rémunérés par l'administration centrale.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p248-t136 pages=248 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -8781,7 +8541,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Le montant correspondant aux allocations pour perte d'emplois de 4 M€ recouvre les dépenses d'aide au retour à l'emploi et l'aide à la création ou à la reprise d'entreprise. Le nombre de bénéficiaires est de 414 agents, ce nombre correspond à la moyenne mensuelle du nombre de personnes physiques ayant bénéficié de cette prestation.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 249 -->
 
 <!-- tableau id=p249-t141 pages=249 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8831,7 +8590,6 @@ Le montant des mesures bas salaires a été de 0,5 M€ pour 523 agents.
 Le GVT solde hors CAS Pensions s'élève à 5,3 M€ et représente 0,49 % de la masse salariale hors CAS du programme, contre une prévision de 4,5 M€ en LFI 2016. Le GVT négatif est de -6 M€ soit -0,55 % et  le GVT positif est de +11,2 M€ soit 1,04 %.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p250-t136 pages=250 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -8882,7 +8640,6 @@ Par ailleurs, pour mémoire, le coût lié à la mise en œuvre du protocole par
 Le programme 214 « Soutien de la politique de l’éducation nationale » centralise l’ensemble des crédits d’action sociale du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 251 -->
 
 Les dépenses correspondent à des subventions à des associations ou mutuelles qui interviennent dans le domaine de l’action sociale, ainsi qu’à l’aide à la restauration en faveur des personnels de l’administration centrale et des services déconcentrés, à la réservation de logements sociaux et aux dépenses en faveur de la médecine de prévention (achat de fournitures médicales, conventions de prestation de service, matériels, équipement des personnels handicapés…).
 
@@ -8933,7 +8690,6 @@ Cf. « Action 8 : Dépenses de fonctionnement – 4/ Dépenses informatiques ».
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -8993,7 +8749,6 @@ Le coût a été actualisé en 2016 en s’appuyant sur la réalité des tarifs 
 Cf. « Action 8 : Dépenses de fonctionnement – 4/ Dépenses informatiques ».
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 253 -->
 
 <!-- tableau id=p253-t167 pages=253 -->
 - **Titre** : SIRHEN
@@ -9030,7 +8785,6 @@ La prévision actualisée intègre les dépenses de titre 2 (103 M€) ainsi que
 Le coût complet actualisé est donc comparé à un coût complet initial calculé sur un périmètre significativement moindre (dépenses de réalisation hors titre 2 uniquement). Les écarts en termes de coûts par rapport aux précédentes évaluations résultent de cet élargissement de périmètre, le coût de réalisation hors titre 2 étant lui stable par rapport à la précédente estimation (il est fixé à 323,3 M€ à comparer à une valorisation à hauteur de 321 M€ au PAP 2016).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p254-t166 pages=254 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -9059,7 +8813,6 @@ Le coût complet actualisé est donc comparé à un coût complet initial calcul
 Outre les subventions pour charges de service public mentionnées dans le tableau ci-dessus, des subventions ont été versées sur les actions 2, 5, 6 et 8 à des opérateurs extérieurs à la mission, principalement des établissements d’enseignement supérieur, pour diverses études et recherches ou pour des formations, ainsi qu’à des établissements n’entrant pas dans la catégorie des opérateurs, tels que des groupements d’intérêt public (GIP), dans le cadre notamment de l’accès aux ressources numériques.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 255 -->
 
 <!-- tableau id=p255-t161 pages=255 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -9095,7 +8848,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9106,7 +8858,6 @@ Au 31 décembre 2016, le montant des engagements non couverts par des paiements 
 - des CP nécessaires après 2017 pour financer principalement les baux immobiliers et charges locatives afférentes, les opérations immobilières relatives aux constructions scolaires et à la sphère informatique.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 257 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9152,7 +8903,6 @@ Les crédits inscrits en LFI correspondent à la réserve parlementaire. Ils ont
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9186,7 +8936,6 @@ En 2016, 10 enquêtes relatives à l’évaluation des acquis des élèves ont �
 Les engagements réalisés au titre du plan numérique, financés par des crédits du fonds de concours INEE n° 1-2-00 442  "Investissements d’avenir : innovation numérique pour l'excellence éducative" ont représenté 404 557 € en AE. Ils portent sur une commande passée à l'UGAP en décembre 2016 pour l'achat, le montage et la livraison dans les écoles de mallettes-tablettes destinées à la passation de certaines évaluations numériques. Cette commande sera payée en 2017.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 259 -->
 
 Les dépenses de fonctionnement du CNESCO s’élèvent à 232 934 €. Elles ont été imputées sur l’action 8.
 
@@ -9232,7 +8981,6 @@ Ces dépenses (231 917 €) concernent notamment le financement d’une conventi
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses effectuées sur cette action couvrent l’ensemble des opérations de communication et d’information des services centraux et académiques du ministère (enseignement scolaire). Elles s’élèvent à 4 605 351 € en titre 3 et sont réparties comme suit :
 
@@ -9266,7 +9014,6 @@ Deux éditions du salon européen de l’éducation ont eu lieu en 2016 :
 Les dépenses d’intervention réalisées sur l’action 03 correspondent à divers versements, dont notamment 10 000 € attribués au Groupe Agence éducation et formation (AEF) pour l’organisation du salon « Jeunes d’Avenir IDF » (24 novembre 2016) consacré à la remédiation au décrochage scolaire.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 261 -->
 
 <!-- tableau id=p261-t162 pages=261 -->
 - **Titre** : ACTION N° 04 Expertise juridique
@@ -9312,7 +9059,6 @@ Les dépenses d’intervention réalisées sur l’action 03 correspondent à di
 Les dépenses d’intervention correspondent aux versements effectués au fonds d’indemnisation des victimes de l’amiante (FIVA) pour le règlement de 15 dossiers.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p262-t162 pages=262 -->
 - **Titre** : ACTION N° 05 Action internationale
@@ -9357,7 +9103,6 @@ Les dépenses de titre 3 couvrent :
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 263 -->
 
 Cette action recouvre les subventions allouées à des associations et à des organismes pour des projets éducatifs à dimension européenne et internationale. Conformément à ses objectifs, le MENESR soutient des projets qui, politiquement et stratégiquement, défendent les intérêts de la France : il contribue ainsi à la qualité et à la promotion du système éducatif français à travers le monde. En 2016, 15 opérateurs différents dont 8 associations (68 projets incluant des projets académiques) ont sollicité la DREIC qui a poursuivi ses missions autour des axes suivants :
 
@@ -9398,7 +9143,6 @@ d) Coopération dans le domaine de l’enseignement professionnel, avec le Brés
 - appui aux actions d’ouverture internationale des établissements scolaires autour du thème « le développement inclusif et durable ».
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 4)   Promotion de la langue française et de la francophonie (172 000 €) :
 
@@ -9446,7 +9190,6 @@ Les dépenses relatives aux frais de changement de résidence, aux congés admin
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 265 -->
 
 L’exécution de cette dépense est en baisse de 13 % par rapport à 2015. Ceci s’explique principalement par :
 
@@ -9480,7 +9223,6 @@ Ce constat résulte de la politique volontariste de recrutement et de formation 
 L’augmentation des recrutements induit une hausse du coût de l'organisation des concours. Ainsi, la progression du nombre de candidats présents (+5 % hors CRPE de Créteil supplémentaire) aux concours des premier et second degrés répond à une offre de recrutement importante, soit 14 932 postes pour le premier degré (soit +50 % et +6 % respectivement par rapport à 2014 et 2015) et 21 619 postes pour le second degré (soit +16 % et -1 % respectivement par rapport à 2014 et 2015). Cela a généré une hausse de ces dépenses dont la principale composante HT2 relève des frais d’organisation des concours, essentiellement le coût de la location de salles qui a augmenté de 1 196 156 € par rapport à 2015.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La numérisation et la correction en ligne des concours initiées en 2016 ont induit un surcoût d’investissement initial de 0,2 M€ pour la mise en place de la solution organisationnelle et technique de dématérialisation des copies ainsi que pour la formation des responsables du suivi administratif. Ce nouveau dispositif concerne, pour la session 2016, tous les concours nationaux de recrutement des enseignants du 2nd degré et des personnels administratifs ainsi que les concours déconcentrés de recrutement de professeurs des écoles pour neuf académies. Cela vise à sécuriser le traitement des copies des candidats, tout en réduisant les coûts de transports et de frais de déplacement des jurys.
 
@@ -9528,7 +9270,6 @@ Les dépenses se répartissent comme suit :
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 267 -->
 
 En 2016, 38 272 journées-stagiaires ont été dispensées auprès de 10 360 stagiaires au titre de la formation initiale (personnels d’encadrement notamment), de la formation continue et des autres dispositifs de formation. L’augmentation du nombre de stagiaires et de journées stagiaires par rapport à 2015 résulte principalement de l’évolution du plan national de formation pour les personnels d’encadrement, les personnels de direction et d’inspection, dont la mise en place d’actions de formation des équipes académiques à la gestion de crise.
 
@@ -9565,7 +9306,6 @@ Les dépenses d’action sociale de l’ensemble des personnels de l’éducatio
 La dépense et le nombre total de bénéficiaires sont en légère diminution par rapport à 2015 (-0,1 % en dépense et -3,3 % en bénéficiaires).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### B/ Aides sociales relevant du hors titre 2 (20 854 334 € en AE et 20 549 606 € en CP sur les titres 3 et 6)
 
@@ -9601,7 +9341,6 @@ La dépense en CP, en légère augmentation de 1 % par rapport à 2015, est conf
 - diverses autres prestations d’action sociale et dépenses relatives à l’accueil, l’information et le conseil en faveur des personnels (0,54 M€).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 269 -->
 
 - 203 € ont été payés dans le cadre de report de charges 2015 en 2016 au titre de la réservation de logements sociaux en administration centrale. La campagne de prospection auprès des bailleurs au cours de l’année 2016 n’a pas donné lieu à signature de nouvelles conventions, en raison de l’absence d’adéquation entre les offres des bailleurs et les besoins des agents demandeurs.
 
@@ -9638,7 +9377,6 @@ Au total, 8 541 120 € ont été versés au CNOUS pour ces aides.
 L’écart à la prévision (3 M€ incluant les frais de gestion dépensés sur le titre 3) s’explique par la mise en extinction du dispositif « bourses de service public ». Depuis la rentrée 2015, seuls les étudiants titulaires d’un contrat d’EAP en 2014-2015 et sollicitant un renouvellement de ce dernier ont pu bénéficier du dispositif. Ce dernier est progressivement remplacé par des contrats d’apprentis professeurs à destination des étudiants qui s’engagent à se présenter aux concours de l’enseignement.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 2/ Autres transferts (1 302 728 € en AE et 1 324 466 € en CP)
 
@@ -9693,7 +9431,6 @@ Les versements effectués au titre des subventions pour charges de service publi
 - le financement de la contribution de l’ONISEP à la communication sur la réforme des collèges (+0,05 M€).
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 271 -->
 
 <!-- tableau id=p271-t175 pages=271 -->
 - **Titre** : ACTION N° 08 Logistique, système d'information, immobilier
@@ -9740,7 +9477,6 @@ La baisse des dépenses de déplacement des personnels de l’administration cen
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 2/ Dépenses de fonctionnement courant (35 639 435 € en AE et 32 524 484 € en CP)
 
@@ -9805,7 +9541,6 @@ Les dépenses d’immobilier imputées sur le titre 3 s’élèvent pour 2016 à
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 273 -->
 
 La dépense au titre des loyers est exécutée sur le titre 3 : elle s’élève à 25 881 887 € en AE et 37 891 606 € en CP (contre une dotation initiale de 24 100 000 € en AE et de 39 000 000 € en CP.
 
@@ -9854,7 +9589,6 @@ L’exécution 2016 agrège des situations contrastées :
 10 815 389 € en AE et 8 083 595 € en CP ont été exécutées sur le titre 3 dans le cadre d’opérations d’investissement immobilier (dont constructions scolaires). Ces dépenses sont retracées dans « Dépenses d’investissement ».
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 5/ Dépenses informatiques (120 472 543 € en AE et 97 517 444 € en CP)
 
@@ -9900,7 +9634,6 @@ Une opération de refondation du programme SIRHEN a été lancée en 2015, son o
 Par ailleurs, dans le cadre de la procédure au titre de l’article 3 du décret 2014-879 du 1 er août 2014 relatif au système d’information et de communication de l’État, la direction interministérielle du numérique et du système d’information et de communication de l’État a émis le 1er décembre 2016 un avis conforme sur le programme SIRHEN et notamment sur les priorités 2017 concernant le 1er degré.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 275 -->
 
 Conformément aux orientations prises lors de la refondation du programme SIRHEN, le ministère s’est engagé dans d’importants travaux de transformation de son programme SI RH. Les grands axes de transformation du programme sont les suivants :
 
@@ -9923,7 +9656,6 @@ OP@LE (ex-Refonte GFC) : ce projet porte sur la refonte du système d’informat
 OPER@ (Refonte SI PAIE EPLE) : la solution actuelle de gestion de la paie sur fonds propres en EPLE (GOSPEL) repose sur un progiciel de gestion intégré (progiciel HRACCESS) dont la version en production est devenue obsolète. OPER@, porteur de forts enjeux de transformation métier s’apparente à une montée de version majeure, intégrant un véritable projet de refonte avec de nouvelles fonctionnalités et de nouveaux services. L’année 2015 a été consacrée à la mise en place des marchés et à la rédaction du dossier de saisine de la DINSIC relatif à la procédure au titre de l’article 3 du décret du 1er août 2014 précité. En 2016, le marché de tierce maintenance applicative (TMA) et de réalisation du projet a été notifié et les travaux de conception générale ainsi que l’achat de la licence réalisés.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p276-t140 pages=276 -->
 - **Titre** : B)    Les autres projets pluriannuels
@@ -9960,7 +9692,6 @@ Dans le cadre du plan de lutte contre le décrochage et plus largement du « Pla
 - ·SI de pilotage et référentiels (2 947 844 €) : cette rubrique recense les projets relatifs aux enrichissements liés notamment à la mise en œuvre du répertoire national des identifiants des agents (RNIE), les créations de magasins de données (CIC titre 2, POLCA GVT, OREMS GVT, Chorus,…), le développement de la cellule d’assistance à la maîtrise d’ouvrage ; l’expérimentation et la généralisation des enquêtes locales de climat scolaire collège ; l’expérimentation et la généralisation de l’application « Faits Établissement » (remontées des faits graves en école et EPLE).
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 277 -->
 
 En ce qui concerne le domaine des mégadonnées (Big Data) dont le très grand volume requiert des outils d’analyse adaptés : poursuite des travaux d’expérimentation par élargissement et approfondissement des périmètres, définition d’une architecture cible de traitement de volumétrie au sein du pôle informatique d’aide à la décision (PIAD de Bordeaux). Dans le domaine des données ouvertes « Open Data »: enrichissement des jeux de données mis à disposition sur la plate-formewww.data.education.gouv.fr
 
@@ -10005,7 +9736,6 @@ Les dépenses liées aux activités récurrentes d’infrastructure et d’explo
 - Exploitation mutualisée (10 363 700 €) : l’écart de 2 863 700€ en CP entre les dépenses et la dotation prévue en LFI est lié d’une part, à la mise en œuvre d’une politique de centralisation des actifs logiciels (contrats de licence) et d’autre-part à la ré-internalisation accélérée de la plate-forme d’hébergement mutualisée du ministère (PHM). Sur le premier point, l’année 2016 a vu la mise en place d’un contrat (EES : Enrollment for Education Solutions) conduisant à un engagement de 0,92 M€ avec l’éditeur en couverture des besoins des services du MENESR. Cette mesure a participé à la consolidation des actifs logiciels. La redevance 2017 pour les droits d’utilisation des licences des logiciels d’informatique décisionnelle a également fait l’objet d’un engagement en 2016 à hauteur de 0,90 M€.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Sur le second point, le ministère a fait le choix d’un ré-internalisation de la PHM en s’alignant sur la stratégie TCI (Transformation des Centres Informatiques) préconisée par la DINSIC : la relocalisation de la PHM sur l’un des centres de données du MINEFI (centre informatique douanier situé à OSNY) a été engagée (2 M€) fin 2016.
 
@@ -10049,7 +9779,6 @@ Par ailleurs, l’offre de productions et de services pédagogiques numériques 
 - à la transformation numérique des opérateurs avec le versement d’une subvention de 1 500 000 € au CNED pour la mise en œuvre de sa plateforme de production et de diffusion e-learning, le versement d’une subvention à l’ONISEP pour la poursuite du développement du service « mon orientation augmentée » à destination des élèves et portant sur l’exploitation inédite des données sur les informations et les métiers (305 000 €) dans le cadre du projet FOLIOS ;
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 279 -->
 
 - aux actions de formations académiques mises en place par les délégués académiques au numérique (DAN) à hauteur de 560 000 € ;
 
@@ -10076,7 +9805,6 @@ Volet Développement de l’environnement d’accès aux ressources comprenant e
 Afin de proposer des ressources numériques couvrant les nouveaux programmes et intégrant des services innovants, une série de marchés publics a été engagée en 2016, composée de 14 lots, en français, mathématiques, langues vivantes (anglais, allemand, espagnol), histoire-géographie, sciences (Sciences et vie de la terre (SVT), sciences physique-chimie (SPC), technologie), pour une mise à disposition des ressources sur 3 ans à partir de la rentrée 2016. Les offres retenues proposent un bon équilibre entre contenus et services associés, facilité d’utilisation par les enseignants et les élèves, démarche pédagogique curriculaire (logique de cycles), possibilités de personnalisation de parcours et de suivi des élèves ou bien des groupes. Chaque offre concerne 2,4 millions d’élèves en cycle 3 ou 4 qui bénéficieront ainsi de ressources numériques gratuites. Enfin, le programme 214 a bénéficié en fin de gestion 2016 d’un rétablissement de crédits (ou atténuation de dépense) d’un montant de 82 500 000 € et d’un abondement en LFR de 56 500 000 € en vue d’un versement de 138,5 M€ à la Caisse des dépôts et consignations. Cette dernière assure la gestion administrative et financière de l’action « Innovation numérique pour l’excellence éducative » inscrite au programme d’investissement d’avenir (PIA).
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p280-t250 pages=280 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10114,7 +9842,6 @@ Les dépenses au titre des opérations immobilières s’élèvent à 79 477 863
 - Mayotte : dans le cadre de la départementalisation, par dérogation au régime de droit commun, l’État (MENESR) conserve l’exercice des compétences en matière d’investissement pour les établissements scolaires du second degré et doit donc assurer le financement des constructions de collèges et lycées ainsi que la rénovation, la maintenance et l’extension des établissements du second degré. En 2016, la dépense s’élève à 43 762 683 € en AE et 40 056 458 € en CP. Ces crédits ont permis, notamment, d’achever la construction du collège de Majicavo, de poursuivre la construction du collège de Kwalé, de poursuivre la construction du collège de Ouangani et du lycée de Mamoudzou nord, de notifier les marchés pour la construction du collège de Boueni, de réaliser des extensions dans les collèges de Bandrele, de Kani-Keli et de M’Gombani et de réaliser des travaux de réhabilitation/rénovation dans le collège de Tsimkoura et dans les lycées de Chirongui et Younoussa Bamana.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 281 -->
 
 De plus, ces crédits ont permis de financer dans différents établissements des opérations relatives à la sécurisation, à la maintenance, au premier équipement, à la rénovation des infirmeries, aux blocs sanitaires, aux plateaux sportifs, à la restauration et aux stations d’épuration.
 
@@ -10157,7 +9884,6 @@ Les principaux mandatements ont porté sur les opérations suivantes :
 - Contribution aux travaux de restructuration du site Paixhans au Mans : 0,62 M€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 2/ Dépenses informatiques (27 399 954 € en AE et 28 450 224 € en CP)
 
@@ -10209,7 +9935,6 @@ Cette action recense les dépenses afférentes aux examens des élèves.
 L’exécution en hors titre 2 s’élève à 28 974 008 € en CP en 2016. Elle est supérieure de 1 374 008 € à la prévision inscrite en LFI (27 600 000 €), compensée en grande partie par des attributions de produits pour un montant de 1 148 311 €. Ces derniers crédits ont été perçus au titre de prestations de service réalisées principalement par le service interacadémique des examens et concours (location de salles, prestations logistiques, reprographie, etc.).
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale JUSTIFICATION AU PREMIER EURO Programme n° 214 283 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -10248,7 +9973,6 @@ La hausse des dépenses 2016 qui s’élève à 741 172 € par rapport à 2015 
 Ces dépenses, budgétées en titre 3, correspondent à des subventions versées dans le cadre du remboursement des frais d’organisation d’examens pris en charge par des EPLE, des établissements privés ou des collectivités.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p284-t162 pages=284 -->
 - **Titre** : ACTION N° 10 Transports scolaires
@@ -10303,7 +10027,6 @@ S’agissant de Wallis-et-Futuna, le vice-rectorat prend en charge le transport 
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 285 -->
 
 ## OPÉRATEURS
 
@@ -10344,7 +10067,6 @@ En exécution 2016, des subventions ont également été versées à d’autres 
 - la contribution au financement de projets immobiliers pilotés par les établissements (+0,20 M€).
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p286-t161 pages=286 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
@@ -10394,7 +10116,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP -46 3
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 287 -->
 
 Avec un écart de -289 ETPT entre le plafond voté en loi de finances initiale et la réalisation, les établissements ont limité leurs recrutements pour assurer la soutenabilité budgétaire de leur masse salariale. Par ailleurs, l’impact du schéma d’emploi en ETPT est relativement proche des prévisions. L’écart entre les emplois présentés aux budgets initiaux 2015 (3 363 ETP) et 2016 (3 290 ETP), indique que les opérateurs de l’enseignement scolaire ont exécuté un schéma d’emplois de -73 ETP. Toutefois, le rattrapage de la vacance a amené les opérateurs à procéder au recrutement de 76 ETP. Au global, le schéma d’emplois présente donc un solde de 3 ETP.
 
@@ -10403,7 +10124,6 @@ La vacance constatée au 31 décembre 2016 (107 ETP) est inférieure à celle de
 Il a été procédé en gestion à un redéploiement de 2 ETPT entre le plafond d’emplois du CNED et celui du CIEP. Ainsi, ont été notifiés au CNED et au CIEP respectivement un plafond d’emplois de 1 065 ETPT et 231 ETPT.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10453,7 +10173,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 Les montants indiqués dans le tableau de financement de l’État ne comprennent que les subventions versées par les ministères de tutelle de l’établissement (ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche, et du ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social), d’où un total de subvention pour charges de service public inférieur à celui figurant au compte financier 2016.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 289 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -10516,7 +10235,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p290-t149 pages=290 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10574,7 +10292,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 168 1 020
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 291 -->
 
 <!-- tableau id=p291-t126 pages=291 -->
 - **Unité** : (en milliers d’euros)
@@ -10611,7 +10328,6 @@ La sous-exécution des ressources étant inférieure à la sous-exécution des d
 Au 31 décembre 2016, après un prélèvement de 0,69 M€, le fonds de roulement présente un montant de 6,71 M€. Celui-ci continuera à être mobilisé pour financer les grandes enquêtes pluriannuelles menées par l’établissement, dont l’enquête Génération.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p292-t148 pages=292 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10662,7 +10378,6 @@ Les études préalables nécessaires à la réalisation des travaux d’amélior
 Conformément à l’agenda d’accessibilité (Ad’AP) de l’établissement, la mise aux normes de deux ascenseurs pour l’accessibilité des locaux aux malvoyants a été réalisée.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 293 -->
 
 ### Rationalisation des fonctions support
 
@@ -10718,7 +10433,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p294-t130 pages=294 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10777,7 +10491,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 295 -->
 
 <!-- tableau id=p295-t125 pages=295 -->
 - **Unité** : (en milliers d’euros)
@@ -10839,7 +10552,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 4 442 796
 Le compte financier 2016 du CIEP fait apparaître un taux d’exécution des dépenses globales de 89 % par rapport au budget initial 2016.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 Le taux d’exécution de la masse salariale est de 96 %. Cette sous-exécution (-0,49 M€) s’explique essentiellement par le moindre recours aux interventions, expertises et vacations dans le cadre de projets de coopération en éducation du fait d’un niveau d’activité plus faible qu’escompté.
 
@@ -10878,7 +10590,6 @@ Au 31 décembre 2016, après un prélèvement de 1,44 M€, le fonds de roulemen
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 297 -->
 
 Le plafond d’emplois du CIEP a été majoré à 231 ETPT après redéploiement de +2 ETPT en provenance du plafond d’emplois du CNED. Avec un écart de 1 ETPT correspondant à de la vacance frictionnelle, la réalisation est globalement conforme aux prévisions d’emplois.
 
@@ -10926,7 +10637,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 - la contribution au financement des coûts de rémunération et de formation des apprentis pour l’exercice 2016 (+0,09 M€ sur le programme 214).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -10993,7 +10703,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 299 -->
 
 <!-- tableau id=p299-t162 pages=299 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11051,7 +10760,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 10 780 1 494
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p300-t126 pages=300 -->
 - **Unité** : (en milliers d’euros)
@@ -11090,7 +10798,6 @@ La sous-exécution des dépenses étant fortement supérieure à la sous-exécut
 Au 31 décembre 2016, après un prélèvement de 2,55 M€, le fonds de roulement s’élève à 34,61 M€. Ce fonds de roulement continuera à être mobilisé par un besoin en fonds de roulement structurellement élevé (18,09 M€ en 2016) et par la transformation numérique de l’établissement.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 301 -->
 
 <!-- tableau id=p301-t162 pages=301 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11135,7 +10842,6 @@ Depuis 2012, l’ONISEP s’est engagé dans une politique achat visant à déga
 En outre, la rationalisation des procédures de dépenses a été poursuivie avec le remplacement des 28 agents comptables secondaires par un service facturier placé auprès de l’agent comptable principal.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p302-t157 pages=302 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11185,7 +10891,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 303 -->
 
 <!-- tableau id=p303-t130 pages=303 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11244,7 +10949,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p304-t125 pages=304 -->
 - **Unité** : (en milliers d’euros)
@@ -11308,7 +11012,6 @@ Le compte financier 2016 de l’ONISEP fait apparaître un taux d’exécution d
 Le taux d’exécution des dépenses de personnel est de 97 %. Cette sous-exécution (-0,75 M€) s’explique par une surestimation des charges sociales sur les agents contractuels et par des postes vacants.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 305 -->
 
 Avec un taux d’exécution de 78 %, les dépenses de fonctionnement ont été plus faibles que prévues (-2,57 M€). Cet écart s’explique par la non réalisation de dépenses en raison de contrats non conclus avec les collectivités territoriales, par des économies en matière immobilière et d’impression et par le report en 2017 du décaissement de dépenses liées à des activités réalisées en 2016 (salons en région et commission de la régie publicitaire notamment).
 
@@ -11349,7 +11052,6 @@ En 2016, 462 ETPT ont été consommés sur les 484 ETPT sous plafond prévus au 
 Par ailleurs, l’établissement a eu recours à 11 ETPT sous plafond, conformément aux prévisions.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 ### Réseau Canopé
 
@@ -11396,7 +11098,6 @@ L’écart entre le montant des crédits inscrits en loi de finances initiale 20
 - la contribution de l’établissement au financement de l’opération immobilière de mutualisation avec les services du rectorat de Nantes, qui en assure la maîtrise d’ouvrage (-0,26 M€ sur le programme 214) ;
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 307 -->
 
 - la contribution du ministère au financement des travaux liés à l’installation de l’atelier de Clermont-Ferrand dans les locaux de l’ESPE de Chamalières (+0,15 M€ sur le programme 214) ;
 
@@ -11449,7 +11150,6 @@ Par ailleurs, 0,07 M€ ont été versés par la Caisse des dépôts et consigna
 Le tableau de financement du compte financier 2016 voté par le conseil d’administration intégrait des corrections comptables sur les exercices antérieurs, portant notamment sur le CERIMES. Le tableau intégré au RAP ne reprend que les variations de l’exercice.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11514,7 +11214,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 7 136 5 145
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2016 Soutien de la politique de l'éducation nationale OPÉRATEURS Programme n° 214 309 -->
 
 <!-- tableau id=p309-t150 pages=309 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11562,7 +11261,6 @@ Le compte financier 2016 du Réseau Canopé fait apparaître un taux d’exécut
 La subvention pour charges de service public présente une augmentation de 2 % (+1,89 M€) par rapport aux prévisions, qui s’explique essentiellement par la contribution du ministère au financement de projets dans le cadre de sa stratégie numérique.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de l'éducation nationale Programme n° 214 OPÉRATEURS PLR 2016 -->
 
 Les autres financements publics sont inférieurs de 52 % aux prévisions (intégrant les autres financements publics fléchés qui n’ont pas pu être isolés au compte financier). Cette sous-exécution (-6,0 M€) est due en partie au report en 2017 de l’encaissement des créances liées à l’activité 2016 (recettes à recouvrer, produits à recevoir, encaissements non exécutables faute de pièce justificative).
 
@@ -11595,7 +11293,6 @@ Le Réseau Canopé a consommé 1 414 ETPT sous plafond alors que 1 457 ETPT éta
 L’établissement a, par ailleurs, eu recours à 33 ETPT hors plafond alors que 42 étaient prévus.
 
 <!-- p. 311 -->
-<!-- entete-page: PROGRAMME 143 -->
 
 # Enseignement technique agricole
 
@@ -11611,7 +11308,6 @@ L’établissement a, par ailleurs, eu recours à 33 ETPT hors plafond alors que
 <!-- /sommaire -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11634,7 +11330,6 @@ L’enseignement technique agricole a contribué ces dernières années au proje
 L’innovation pédagogique reste une constante pour l’enseignement technique agricole, avec l’appui du comité national d’expertise de l’innovation pédagogique dans l’enseignement agricole prévu par la loi n° 2014-1170 du 13 octobre 2014 d’avenir pour l’agriculture, l’alimentation et la forêt. Les nouveaux référentiels du certificat d’aptitude professionnel agricole (CAPA) augmentent les marges d’autonomie pédagogique des établissements par des heures non affectées et la possibilité d’étendre le nombre de semaines de stage.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Enseignement technique agricole Programme n° 143 313 -->
 
 Le nouveau dispositif de formation initiale et continue des enseignants, cohérent avec celui du ministère de l’éducation nationale, a été mis en place comme prévu à compter de la rentrée scolaire 2015 et se développe. L’enseignement technique agricole a accueilli près de 100 stagiaires en formation dans le cadre du nouveau master des métiers de l'enseignement, de l’éducation et de la formation (« master MEEF »), délivré par un établissement d’enseignement supérieur agricole, l’ENSFEA de Toulouse.
 
@@ -11657,7 +11352,6 @@ Un dialogue social nourri a permis de redéfinir les critères d’allocation de
 ### INDICATEUR 2.2 Taux d'heures d'enseignement devant des groupes de 10 élèves ou moins (classes, sections, groupes de TP/TD)
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11705,7 +11399,6 @@ Commentaires techniques
 Les résultats de 2016 ne sont pas disponibles.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement technique agricole Programme n° 143 315 -->
 
 \1. Insertion à 7 mois
 
@@ -11728,7 +11421,6 @@ Le taux de réussite global aux examens continue sa progression en 2016 et s’a
 Faute d'éléments, les réalisations 2015 pour l'indicateur « taux d'insertion professionnelle » ont été reportées sur 2016.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -11770,7 +11462,6 @@ Source des données : système d’information GUEPARD de la direction général
 Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résultats seront présentés dans le projet annuel de performance 2018.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 317 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11821,7 +11512,6 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -11864,7 +11554,6 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 319 -->
 
 <!-- tableau id=p319-t237 pages=319 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11895,7 +11584,6 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 (*) y.c. FDC et ADP
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11936,7 +11624,6 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement technique agricole Programme n° 143 321 -->
 
 <!-- tableau id=p321-t138 pages=321 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -11955,7 +11642,6 @@ Faute d'éléments, la réalisation 2015 a été reportée sur 2016. Les résult
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Enseignement technique agricole Programme n° 143 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -11978,7 +11664,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 323 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12033,7 +11718,6 @@ L'écart entre le PLF et la LFI s'explique par :
 - l'amendement portant financement du protocole Parcours professionnels, carrières et rémunérations (PPCR) à hauteur de 240 000 € en AE et en CP.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -12078,7 +11762,6 @@ Des mouvements de fongibilité technique ont été opérés, abondant les crédi
 Les crédits de titre 2 n’ont pas fait l’objet d’opérations de surgel ou de dégel avant la mise en place du schéma de fin de gestion. Un dégel des crédits à hauteur de 560 473 € en AE et en CP a été opéré le 6 décembre 2016.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 325 -->
 
 <!-- tableau id=p325-t170 pages=325 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -12128,7 +11811,6 @@ La colonne « Corrections techniques » permet de prendre en compte les élémen
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -12174,7 +11856,6 @@ La ligne « Autres » correspond aux effectifs affectés dans les établissement
 Les agents rémunérés sur le programme 143 sont tous affectés dans des établissements d'enseignement technique agricole locaux publics ou privés.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 327 -->
 
 <!-- tableau id=p327-t138 pages=327 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -12238,7 +11919,6 @@ En ce qui concerne le titre 2, l'écart constaté entre l'exécution et la prév
 Le montant total des dépenses de personnel (hors CAS Pensions) est de 663,5 M€, soit une augmentation de 2,4 % par rapport à l'exécution 2015 retraitée.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La ligne « Autres » de la catégorie « Débasage de dépenses au profil atypique » correspond à des rétablissements de crédits.
 
@@ -12284,7 +11964,6 @@ Pour les catégories de personnel autres que les enseignants, les écarts consta
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 329 -->
 
 Le protocole Parcours professionnels, carrières et rémunérations (PPCR) se traduit notamment par une revalorisation des grilles indiciaires de tous les corps entre 2016 et 2020. Au titre de 2016, l'impact de la transformation de primes en points d'indice pour les agents de catégories B (6 points majorés) et pour les infirmiers(ières) de catégorie A (4 points majorés) représente 0,1 M€ (hors CAS Pensions) pour le programme 143.
 
@@ -12317,7 +11996,6 @@ Comme pour l'ensemble des programmes du ministère, l'action sociale du programm
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p330-t161 pages=330 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -12353,14 +12031,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 331 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Depuis 2013, les subventions allouées aux établissements prives ont été calibrées afin de couvrir les engagements et les paiements au titre de l’année civile, et non plus de l’année scolaire (passage a une gestion en AE=CP). Cette gestion en année civile explique le faible niveau des engagements non couverts par des CP fin 2015 et fin 2016. Au 31 décembre 2017, le montant des engagements non couverts par des paiements devrait être négligeable.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -12416,7 +12092,6 @@ Ces dépenses de fonctionnement auraient dû être imputées en partie en catég
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 333 -->
 
 TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES : AE =34 493 971 €     CP =34 533 660 €
 
@@ -12445,7 +12120,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS :  AE = CP = 3 188 082 €
 L’établissement est sous la tutelle du ministère chargé de l’agriculture, exercée par la direction générale de l’enseignement et de la recherche. Son activité est organisée au travers d’une convention annuelle relative à la mission nationale d’appui à l’enseignement agricole.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Pour mener à bien l’ensemble des missions qui lui sont dévolues, l’EPN a été doté en 2016 d’une subvention de fonctionnement de 0,79 M€. Des crédits supplémentaires ont également été versés pour réaliser des travaux de mise en sécurité et d'aménagement du site (cf. dépenses d’opérations financières). Investissement dans les lycées agricoles des Collectivités d’Outre-mer : AE = CP = 73 461 €
 
@@ -12490,7 +12164,6 @@ Le ministère chargé de l’agriculture rembourse aux caisses de la Mutualité 
 En application du règlement n° 2014-03 relatif au Plan comptable général, les dépenses d’investissement concernant des établissements publics nationaux sont imputées en tant que dotations en fonds propres. L’écart important entre LFI (0,13 M€) et réalisé (1,51 M€) trouve son origine dans des redéploiements, soit au niveau de l’action, soit au niveau du programme dans le cadre de la levée de la mise en réserve.
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 335 -->
 
 ### Moyens d’investissement pour l'Établissement Public National (EPN) de Rambouillet : AE = CP = 1 000 000 €
 
@@ -12544,7 +12217,6 @@ Ces dépenses de fonctionnement auraient dû être imputées en catégorie 64 «
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS                        AE = 363 433 202 €        CP = 363 442 678 €
 
@@ -12585,7 +12257,6 @@ L’article L. 813-4 du code rural et de la pêche maritime prévoit qu’une su
 Les modalités de calcul de la subvention sont déterminées par des conventions annuelles passées avec chaque fédération. Le montant alloué est déterminé de manière forfaitaire, en fonction du nombre d’élèves par fédération, du nombre d’établissements affiliés à la fédération et du nombre de postes notifiés aux établissements affiliés à chaque fédération. L’exécution est conforme aux crédits ouverts en loi de finances initiale.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 337 -->
 
 ### Subventions aux organismes de formation : AE = CP = 2 899 041 €
 
@@ -12635,7 +12306,6 @@ Ces dépenses de fonctionnement auraient dû être imputées en catégorie 61 «
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p338-t156 pages=338 -->
 - **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses d’intervention telle qu’elle aurait dû être réalisée :
@@ -12682,7 +12352,6 @@ Du fait de la réforme de l’attribution des bourses sur critères sociaux dans
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 339 -->
 
 <!-- tableau id=p339-t114 pages=339 -->
 | Enseignement secondaire | Nombre de bénéficiaires | Nombre moyen de parts par élève | Montant unitaire | Montant moyen par boursier | Total en euros | Attribuée aux élèves boursiers qui suivent la scolarité en 2 ans conduisant au CAPA, et aux élèves boursiers de seconde |
@@ -12728,7 +12397,6 @@ Cette ligne comporte deux volets :
 Les dépenses réalisées à ce titre se sont élevées à 0,26 M€ en 2016 et ont bénéficié à 1 502 élèves pour un montant moyen de 176 €. Ce montant moyen a été accordé aux familles les plus en difficulté afin de prendre en charge des frais inhérents à la scolarité (hébergement, restauration, frais de transport, etc.).
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 2) Un volet dédié à la compensation du handicap
 
@@ -12770,7 +12438,6 @@ La dépense relative à la compensation du handicap progresse de +15,3 % par rap
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 341 -->
 
 Ces dépenses de fonctionnement auraient dû être imputées en catégorie 61 « Transferts aux ménages » ou en catégorie 63 « Transferts aux collectivités territoriales ».
 
@@ -12824,7 +12491,6 @@ Les crédits 2016 ont assuré le financement des actions nationales et régional
 - les dispositifs capacitaires. L’écart entre la LFI (0,84 M€) et l’exécution (0,72 M€) s’explique principalement par un redéploiement interne au programme visant à financer des actions spécifiques (lutte contre le décrochage scolaire, les discriminations, animation, développement culturel, éducation au développement durable et éducation pour la santé, transition agroécologique, etc).
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Moyens affectés aux missions spécifiques de l’enseignement agricole (insertion, adaptation pédagogique, animation et développement rural) : AE : 2 037 937 € CP : 2 044 041 €
 
@@ -12873,7 +12539,6 @@ En 2016, ces crédits ont permis de financer :
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Enseignement technique agricole Programme n° 143 343 -->
 
 <!-- tableau id=p343-t152 pages=343 -->
 - **Titre** : Suite à des erreurs d’imputation, le tableau ci-dessous retrace l’exécution des dépenses de fonctionnement telle qu’elle aurait dû être réalisée :

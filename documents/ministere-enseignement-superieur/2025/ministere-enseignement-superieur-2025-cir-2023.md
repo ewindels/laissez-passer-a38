@@ -18,11 +18,10 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Le crédit d’impôt recherche (CIR) -->
 
 ### Source : MESRE-DGRI.
 
-# en 2023
+# Le crédit d’impôt recherche (CIR) en 2023
 
 # En 2023, le montant du crédit d’impôt recherche (CIR) s’élève à 7,8 Md€ pour les trois dispositifs, dont 93 % au titre de la recherche
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Engagements financiers de l'État
 
@@ -131,7 +129,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +151,6 @@ Le programme 338 « Augmentation de capital de la Banque européenne d’investi
 Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers structurés à risque » permet la désensibilisation des emprunts jugés toxiques que possèdent les collectivités locales, et d’évacuer ainsi les risques pesant sur ces contrats en les renégociant. Cette aide financière aux collectivités locales et à leurs établissements vise à apporter une solution à moindre coût pour ces dernières dans le cadre de l’assainissement de leur dette.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Engagements financiers de l'État Mission 9 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -189,7 +185,6 @@ Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -236,7 +231,6 @@ Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Engagements financiers de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -283,7 +277,6 @@ Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -330,7 +323,6 @@ Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 117 -->
 
 # Charge de la dette et trésorerie de l'État (crédits évaluatifs)
 
@@ -346,7 +338,6 @@ Le programme 344 « Fonds de soutien relatif aux prêt et contrats financiers st
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -369,7 +360,6 @@ Les possibilités de placement à court terme ont été limitées dans un contex
 Le taux d’information préalable par les correspondants du Trésor de leurs flux financiers reste conforme aux objectifs en 2018 (taux d’annonce de 99 % pour l’ensemble des collectivités territoriales et des établissements publics).
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) RAPPORT ANNUEL DE PERFORMANCES Programme n° 117 15 -->
 
 ### CONTRÔLE INTERNE ET FONCTIONS SUPPORT
 
@@ -400,7 +390,6 @@ La notation du système de contrôle, réalisée par un auditeur externe, reste 
 ### INDICATEUR 4.2 Incidents d’exécution des opérations de dette et de trésorerie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -450,7 +439,6 @@ Sur 49 adjudications de BTF en 2018, le taux de couverture moyen retrouve un niv
 Sur 32 adjudications d’OAT en 2018, le taux de couverture moyen s’établit à 207 %. Il est stable autour de 200 % depuis 4 années. Les taux de couverture les plus bas ont été enregistrés le 4 octobre pour une adjudication de titres à long terme (153 %), le 18 octobre pour une adjudication de titres à moyen terme (201 %) et le 19 juillet pour une adjudication de titres indexés (199 %).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 17 -->
 
 ### OBJECTIF N° 2
 
@@ -497,7 +485,6 @@ Concernant le solde du compte à la Banque de France, dans un contexte de liquid
 Concernant la rémunération des placements, l’abaissement de l’EONIA par rapport au taux plancher des prêts de l’AFT implique que les placements sont effectués à des taux plus proches de la référence interbancaire au jour le jour. En moyenne sur l’année 2018 le taux des placements s’est établi à EONIA moins 0,01 %, soit légèrement plus proche de l’EONIA que les deux années précédentes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -530,7 +517,6 @@ Historiquement, la qualité des annonces faites à l’AFT a bénéficié :
 (ii) de l’ajout en 2011 à l’application de tenue du compte à la Banque de France d’un module dit de « supervalidation », qui offre la possibilité de bloquer les virements supérieurs à un million d’euros initiés par les comptables publics et qui n’ont pas été annoncés la veille. Le dispositif de « supervalidation » concourt à l’amélioration des taux d’annonce : les auteurs de défauts d’annonce sont systématiquement rappelés à leurs obligations, et le report au jour suivant des opérations non annoncées dont l’exécution a été refusée par l’AFT constitue une incitation au respect de l’obligation d’annonce.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 19 -->
 
 ### OBJECTIF N° 4
 
@@ -595,7 +581,6 @@ Cette évaluation est retranscrite par une note allant de 1 à 4 :
 - note 4 le dispositif existant ne permet pas de couvrir les risques identifiés engendrés par les opérations de l’agence.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 4.2 Incidents d’exécution des opérations de dette et de trésorerie
 
@@ -622,7 +607,6 @@ Le nombre d’incidents observés, qu’ils dégradent ou pas le solde du compte
 Les « autres incidents » n’ont pas eu d’impact sur le solde du compte du Trésor. Ce sont, la plupart du temps des incidents informatiques ponctuels (24 sur 43), intervenus dans les systèmes de nos partenaires (Banque de France, Euroclear France), occasionnant des décalages dans le traitement des flux ou des prévisions de flux, et concernant la tenue du compte du Trésor et non les procédures liées aux adjudications de titres.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -661,7 +645,6 @@ Les « autres incidents » n’ont pas eu d’impact sur le solde du compte du T
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -692,7 +675,6 @@ Les « autres incidents » n’ont pas eu d’impact sur le solde du compte du T
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -711,7 +693,6 @@ Les « autres incidents » n’ont pas eu d’impact sur le solde du compte du T
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -732,7 +713,6 @@ Les « autres incidents » n’ont pas eu d’impact sur le solde du compte du T
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -773,7 +753,6 @@ La dépense du programme 117 « Charge de la dette et trésorerie de l’État �
 Le besoin de financement a été inférieur de 10,6 Md€ à celui projeté en LFI, essentiellement en raison d’un déficit budgétaire moins élevé que prévu. Les taux bas ont à nouveau occasionné la réception en trésorerie de primes à l’émission (voir explications complémentaires ci-dessous). Les autres ressources de trésorerie atteignent ainsi +11,8 Md€ en 2018. Ces ressources additionnelles ont contribué à diminuer l’endettement à court terme, à hauteur de –13,6 Md€ d’une fin d’année à l’autre. Enfin, les fonds déposés au Trésor par les correspondants ont augmenté de 9,9 Md€ par rapport à fin 2017. En conséquence de ces variations, les disponibilités du Trésor en fin d’année ont augmenté de 11,1 Md€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p026-t127 pages=26 -->
 | montants en milliards d’euros | Exécution 2016 | Exécution 2017 | 2018 LFI | 2018 LFR | Exécution 2018 (2) |
@@ -805,7 +784,6 @@ Le besoin de financement a été inférieur de 10,6 Md€ à celui projeté en L
 Les émissions de titres donnent lieu à l’encaissement de primes ou de décotes à l’émission lorsqu’il existe une différence entre le taux de coupon et le taux d’intérêt demandé par le marché à l’émission. Les primes et décotes compensent la différence, sur la durée de vie du titre, entre le montant des coupons versés et le taux de marché à l’émission. Si le coupon servi est supérieur au taux de marché à l’émission, les souscripteurs paient à l’émission un prix d’achat supérieur à la somme qui sera remboursée à échéance (la valeur faciale du titre ou « pair ») : une « prime à l’émission » est alors enregistrée en trésorerie. Dans le cas contraire, une « décote à l’émission » apparaît (l’État reçoit moins que la valeur faciale du titre). L’encaissement de primes et de décotes concerne à la fois les émissions de nouveaux titres et la réémission des titres créés antérieurement. Concernant les souches nouvellement créées, l’écart entre le taux de marché et le taux de coupon provient de deux effets. En premier lieu, les nouveaux titres sont créés avec un taux de coupon arrondi au quart de pourcent, soit tous les 0,25 % (les taux de coupons des titres indexés sur l'inflation est arrondi au dixième de pourcent, soit 0,1 %). Il existe donc généralement un écart entre le taux de coupon et celui qui est demandé par le marché. En second lieu, le taux de coupon est toujours positif ou nul. L’émission à un taux d’intérêt négatif entraîne donc l’encaissement de primes à l’émission. Concernant l’émission de titres sur des souches anciennes, l’écart provient du fait que le taux de marché au moment de la réémission correspond rarement au taux de coupon de cette souche. Celui-ci est en effet fixé lors de la création du titre pour toute sa durée de vie. Or, d’une part les taux d’intérêt varient, d’autre part la durée d’emprunt à la réémission est inférieure à la durée initiale du titre (les taux d’intérêt sont en général différents selon les maturités). En raison de la baisse tendancielle des taux d’intérêt au cours de ces dernières années, l’État a enregistré plus de primes que de décotes. Concernant les émissions sur de nouvelles souches, une partie de la courbe de taux française s’est inscrite en territoire négatif, générant mécaniquement des primes à l’émission. Concernant l’émission sur des souches anciennes, les taux à la réémission étaient en moyenne plus souvent inférieurs que supérieurs aux taux de coupon des titres. Les primes et décotes sont enregistrées au bilan de l’État en comptabilité générale. Elles constituent des recettes de trésorerie ou des dépenses de trésorerie dans le tableau de financement de l’État. La charge de la dette en comptabilité budgétaire reflète uniquement les coupons faciaux versés (les primes et décotes à l’émission sont sans effet). En revanche, en comptabilité générale de l’État et en comptabilité maastrichtienne, les primes et décotes à l’émission sont amorties de façon étalée sur toute la durée de vie du titre. De la sorte, la charge financière effective dans ces deux référentiels comptables correspond au taux d’intérêt demandé par le marché au moment de l’émission des titres, quel que soit le coupon des titres effectivement versé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 27 -->
 
 ### CONTEXTE FINANCIER
 
@@ -828,7 +806,6 @@ Taux à l’émission des BTF à 3 mois (moyenne annuelle) 2007 3,87 % 2008 3,59
 source : Banque de France ; Agence France Trésor
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Taux à moyen et long terme. Les taux à moyen et long terme ont été relativement stables en 2018. Le taux à 10 ans a évolué toute l’année dans une fourchette allant de 0,6 % à 0,9 %, l’écart avec l’Allemagne se maintenant aux alentours de 30 points de base. Cet écart s’est accru à 50 points de base en fin d’année, dans un contexte de recherche d’actifs sûrs consécutif à la chute des marchés actions, qui a plus que proportionnellement bénéficié à l’Allemagne, et de survenance de mouvements sociaux en France. Sur l’ensemble des émissions de moyen et long terme, le taux moyen s’est établi à 0,53 %, après 0,65 % en 2017.
 
@@ -851,7 +828,6 @@ source : Insee ; Agence France Trésor
 source : Insee ; Agence France Trésor
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 29 -->
 
 <!-- tableau id=p029-t149 pages=29 -->
 - **Titre** : RÉTROSPECTIVE DE LA CHARGE DE LA DETTE
@@ -891,7 +867,6 @@ En ce qui concerne la charge de la dette, ces deux comptabilités aboutissent à
 Le calcul des déficits publics en comptabilité nationale, ou comptabilité maastrichtienne, retient pour la charge de la dette le chiffrage établi conformément à la comptabilité générale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le tableau suivant compare les résultats selon les deux approches, depuis 2015, sur le champ de la dette négociable au sens strict (OAT et BTF), qui représente la majeure partie des crédits ouverts sur le programme. On y remarque l’impact sensible de l’étalement des primes et décotes à l’émission, qui contribue à alléger de 7 ,3 Md€ la charge maastrichtienne en 2018. Il était de 6,8 Md€ en 2017 et de 6,2 Md€ en 2016. Cet effet résulte de la baisse prolongée des taux, le stock de titres émis à un taux inférieur à leur taux facial ayant sensiblement augmenté ces dernières années.
 
@@ -924,7 +899,6 @@ Les crédits figurant au programme 117 « Charge de la dette et trésorerie de l
 Les crédits évaluatifs alloués au programme 117 « Charge de la dette et trésorerie de l’État » ont été révisés lors de la loi de finances rectificative de fin d’année.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 <!-- tableau id=p031-t114 pages=31 -->
 | montants en millions d’euros | LFI | révision LFR (1) | Total après révisions | Exécution |
@@ -948,7 +922,6 @@ Les révisions ont porté essentiellement sur la dette négociable, pour tenir c
 - du maintien à un niveau très bas des taux d’intérêt à court terme : la LFI était bâtie sur une hypothèse de relèvement progressif des taux courts, le taux à 3 mois se redressant de -0,50 % fin 2017 à -0,10 % fin 2018. Or en 2018 les taux des BTF se sont maintenus à très bas niveau (taux à l’émission de -0,60 % en moyenne sur 2018 après -0,62 % en 2017). Ceci se traduit par un allègement de la charge de 0,5 Md€ par rapport à la LFI, du fait des BTF. Par ailleurs, du fait de la stabilisation des taux courts, la dépense nette résultant des placements de trésorerie à taux négatifs a été plus élevée que prévu, à hauteur de +0,1 Md€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -984,7 +957,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1023,7 +995,6 @@ Au total, la charge de la dette négociable au sens strict (OAT et BTF) a diminu
 - un effet taux favorable (impact de -2,0 Md€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Charge de la dette négociable (OAT et BTF) évolution d’une année à l’autre et décomposition ( Md€)
 
@@ -1061,7 +1032,6 @@ En 2018 l’encours nominal de la dette négociable a progressé de 65,5 Md€, 
 Depuis 2013 les titres à moyen terme créés (échéances à 2 ans et à 5 ans) le sont sous forme d’OAT, et non plus de BTAN. Le dernier BTAN a été amorti en juillet 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 ### ACTION N° 03 Trésorerie
 
@@ -1086,7 +1056,6 @@ En 2018 les placements de trésorerie ont généré une charge nette, comme depu
 Enfin, la rémunération des fonds non consommables des investissements d’avenir est à son rythme de croisière depuis 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 114 -->
 
 # Appels en garantie de l'État (crédits évaluatifs)
 
@@ -1102,7 +1071,6 @@ Enfin, la rémunération des fonds non consommables des investissements d’aven
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1121,7 +1089,6 @@ Lorsqu’elle ne prend pas la forme d’une garantie de dette, la garantie de l�
 Les garanties de l’État portées par ce programme contribuent ainsi à la mise en œuvre de politiques figurant dans des programmes du ministère de l’économie et des finances (développement des entreprises, aide économique et financière au développement) ou d’autres ministères (par exemple politiques des transports au travers de la garantie des emprunts contractés par la Société du Grand Paris, du logement au travers de la garantie des prêts d’accession sociale à la propriété, de l’agriculture au travers de la garantie d’emprunts destinés à financer des compléments de primes à l’arrachage de vignes).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 39 -->
 
 Plusieurs considérations ont guidé la définition du dispositif de performance du programme :
 
@@ -1140,7 +1107,6 @@ Le coût pour l’État de la gestion des garanties publiques à l’exportation
 L’intégration des garanties publiques à l’export au sein du catalogue de procédures de Bpifrance a permis de simplifier la relation des entreprises avec l’écosystème du développement économique. Ce transfert conforte, par ailleurs, la mise en place d’un point d’entrée unique doté d’une palette d’interventions couvrant tous les stades du développement des entreprises. Le maillage territorial de Bpifrance contribue à la diffusion des garanties publiques à l’export auprès de nouveaux exportateurs et à la promotion de ces leviers.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Après le discours du Premier ministre à Roubaix, le 23 février, l’année 2018 a été marquée par la mise en œuvre d’un vaste plan de transformation des leviers de soutien financier public à l’internationalisation des entreprises.
 
@@ -1157,7 +1123,6 @@ Outre ces dispositifs de soutien au commerce extérieur, le programme 114 suppor
 La loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 (article 144) a attribué la garantie de l’État à la Banque de France au titre des prêts que celle-ci consent à partir de 2018 au compte « Facilité pour la réduction de la pauvreté et pour la croissance » du Fonds monétaire international. Cette garantie porte sur le principal et les intérêts, dans la limite d’un montant cumulé en principal de 2 milliards de droits de tirage spéciaux. Cette garantie couvre le non-respect de l’échéancier de remboursement de chaque tirage par le gestionnaire du compte.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 41 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1182,7 +1147,6 @@ OBJECTIF 4 Répondre aux besoins des entreprises en garanties du risque exportat
 ### INDICATEUR 4.1 Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1212,7 +1176,6 @@ L’indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit 
 L’indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit appliqué au stock aussi bien qu’au flux de prises en garantie de l’année 2018 confirme la tendance à une meilleure maîtrise du risque par rapport aux deux années précédentes, alors qu’une légère hausse avait été anticipée dans la prévision actualisée en PAP 2019. L’écart observé s’explique, d’une part par l’évolution des catégorisations de pays à encours notables par l’OCDE, et d’autre part par des opérations d’importance réalisées dans des pays de catégories peu risquées.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 43 -->
 
 #### Synthèse sur l’objectif
 
@@ -1256,7 +1219,6 @@ Source des données : Bpifrance AE. Mode de calcul : Nombre d’entreprises ayan
 L’indicateur de « position nette réévaluée » (PNR) mesure la performance des couvertures mises en place pour limiter le risque pris par l’État au titre de la procédure de garantie de change. En effet, afin de mettre en place une couverture contre les évolutions défavorables des taux de change, Bpifrance Assurance Export acquiert sur le marché, dans le cadre de la gestion de la garantie de change, des couvertures qui limitent les effets des variations indésirables du cours des devises qu’elle couvre. La PNR représente la valeur de marché du portefeuille de garanties de change (elle mesure l’écart entre les couvertures mises en place et les obligations de paiements contractées par Bpifrance Assurance Export pour le compte de l’État). L’objectif de moyen terme est de conserver chaque année une valeur positive à cet indicateur pour être en permanence potentiellement bénéficiaire dans le cadre de cette procédure.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 L’indicateur de « nombre d’entreprises bénéficiant d’une garantie de change » a pour but de refléter l’attrait de ce produit pour les exportateurs. Cet indicateur traduit l’objectif de réponse à la demande des entreprises en matière de couverture de change pour leurs opérations d’exportation. Il convient toutefois de noter que l’attractivité de la garantie de change dépend directement de l’évolution des cours des principales devises. L’indicateur de « nombre d’entreprises bénéficiant d’une garantie de change » peut donc être impacté négativement par une baisse de la demande affectant cette garantie liée au niveau des cours de change. Le nombre de petites et moyennes entreprises (PME) ayant recours à la garantie de change est également suivi car ce type d’entreprises est plus vulnérable aux effets des variations du cours des devises dans le cadre de leurs opérations d’exportation que les grands groupes, habitués à gérer ce type de problématique et disposant de plus de moyens pour y faire face. A ce titre, les PME constituent une cible importante pour cet instrument.
 
@@ -1297,7 +1259,6 @@ Commentaires techniques
 La méthode de calcul a été modifiée au 1er janvier 2017. Alors que l’ancienne méthode prenait en compte les reversements sur les dossiers arrivant en fin de période de garantie (période d’indemnisation), la nouvelle se fonde sur les dossiers terminés, en prenant en compte également les reversements réalisés au cours de la période d’amortissement. Ainsi, en 2017, a été substitué à l’ancien taux de retour en fin de période de garantie un taux de retour global
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 45 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1316,7 +1277,6 @@ L’assurance-prospection permet d’encourager les PME à prospecter les march�
 La poursuite d’une hausse du taux de retour témoigne des premiers effets des évolutions des conditions d’octroi décidées au début des années 2010.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 4
 
@@ -1358,7 +1318,6 @@ L’introduction en 2013 d’un objectif relatif aux procédures de garantie du 
 Afin d’évaluer ce risque, un indicateur portant sur la proportion de « bons risques » (entreprises notées BBB- ou mieux) et de « moins bons risques » (entreprises notées CCC ou moins) parmi les entreprises bénéficiaires de la garantie du risque exportateur a été introduit. Cet indicateur porte sur les exportateurs qui sollicitent la mise en place des cautions et des crédits de préfinancement et non sur les établissements bancaires qui octroient ces concours financiers et qui, à ce titre, sollicitent la garantie de Bpifrance Assurance Export agissant pour le compte et avec la garantie de l’État.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 En effet, la garantie du risque exportateur couvre le risque pris par les banques que les exportateurs ne remboursent pas les crédits de préfinancement ou les cautions si celles-ci sont appelées par l’acheteur. C’est donc sur les exportateurs – et non sur les banques bénéficiaires de la garantie – que porte le risque pris par l’État.
 
@@ -1375,7 +1334,6 @@ S’agissant de la garantie des préfinancements, on observe une hausse de la pa
 Au regard des éléments présentés ci-dessus, l’objectif d’une réponse aux besoins des entreprises exportatrices en matière de garanties de cautions et de préfinancements dans le respect de l’intervention des acteurs du marché privé et sous contrainte d’une limitation de l’exposition de l’État aux entreprises les moins bien notées continue d’être rempli, malgré une hausse des risques de contreparties composant l’encours, en particulier sur la garantie des préfinancements.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1409,7 +1367,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 <!-- tableau id=p049-t256 pages=49 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1439,7 +1396,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1466,7 +1422,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 51 -->
 
 <!-- tableau id=p051-t256 pages=51 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -1491,7 +1446,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1511,7 +1465,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 (*) y.c. FDC et ADP
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1556,7 +1509,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p054-t161 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1592,7 +1544,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 55 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1630,7 +1581,6 @@ La dépense constatée sur cette action s’est élevée à 55 507 € en 2018, 
 Le second dispositif actif concerne la garantie des emprunts destinés à financer des compléments de primes à l’arrachage des vignes. Les articles 120 et 121 de la loi n° 2005-1720 de finances rectificative pour 2005 ont accordé la garantie de l’État au Conseil interprofessionnel du vin de Bordeaux (CIVB) et à l’Interprofession du Beaujolais pour les emprunts destinés au financement de compléments de primes à l’arrachage des vignes. La garantie à l’Interprofession du Beaujolais n’a pas été mise en place car les viticulteurs de cette région n’ont finalement pas été intéressés par cette procédure. La garantie concernant le CIVB porte sur un total de tirages de 16,5 M€ en capital. Le montant de l’encours en capital restant dû est de 6,86 M€ au 31 décembre2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p056-t162 pages=56 -->
 - **Titre** : ACTION N° 02 Soutien au domaine social, logement, santé
@@ -1672,7 +1622,6 @@ La dépense budgétaire a été de 25 M€, inférieure au montant des crédits 
 Le coût du dispositif en 2018 (21,50 M€) est en baisse de 31 % par rapport à sa valeur en 2017 (31,15  M€). Cette forte baisse a une dimension conjoncturelle, qui s’explique principalement par des difficultés de fonctionnement pour les déclarations de sinistres chez le principal établissement de crédit (le Crédit Foncier de France) déclarant pendant l’année 2018.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 57 -->
 
 Les facteurs structurels suivants restent pour leur part  à l’origine des sinistres enregistrés :
 
@@ -1723,7 +1672,6 @@ Si la sinistralité augmente de manière dynamique depuis 2010 (en lien avec la 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Les garanties concernant les fonds d’épargne n’ont donné lieu à aucun appel en garantie en 2018
 
@@ -1758,7 +1706,6 @@ L'article 111 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectifica
 L’article 105 de la loi n° 2015-1786 du 29 décembre 2015 de finances rectificative pour 2015, l’État a renouvelé cette garantie pour les emprunts contractés au cours de l’exercice 2016, dans la limite de 5 Md€ en principal.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 59 -->
 
 L’article 122 de la loi n° 2016-1918 du 29 décembre 2016 de finances rectificative pour 2016 a accordé une garantie sur un encours maximum en principal de 5 Md€, auquel s’ajoutent les intérêts et frais afférents, pour les emprunts contractés au cours de l’exercice 2017.
 
@@ -1806,7 +1753,6 @@ Pour mémoire, l’appel de la garantie relative aux passifs environnementaux ac
 - en 2017, 2,78 M€
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Garantie du financement de la ligne ferroviaire à grande vitesse Sud Europe Atlantique (LGV SEA)
 
@@ -1840,7 +1786,6 @@ L’encours garanti évolue constamment en fonction des besoins des entités int
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 61 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1879,7 +1824,6 @@ Le programme 114 compense en année N, pour chacune des petites procédures, l�
 La dépense 2018 de 18,2 M€ correspond au déficit enregistré en 2017 au titre de l’avance prospection (la garantie de change et la garantie du risque exportateur ayant été bénéficiaires en 2017).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p062-t175 pages=62 -->
 - **Titre** : ACTION N° 05 Autres garanties
@@ -1907,7 +1851,6 @@ L’encours garanti par la France au titre des activités de prêt de la Banque 
 S’agissant des garanties apportées aux prêts de la BEI dans le cadre de son mandat ACP-Cotonou, la BEI n’a procédé en 2018 à aucun appel en garantie et a recouvré la somme de 3,3 M€ sur le prêt ICS III au Sénégal. Par ailleurs, la France dispose d’un tampon dit MSCA (Member States Call Account) : ce compte géré par la BEI dans le cadre de l’accord sur les garanties pour les conventions de Lomé et de Cotonou permet d’absorber les premiers appels de garantie. Son solde au 31 décembre 2018 s’élève à 11,2 M€.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 145 -->
 
 # Épargne
 
@@ -1923,7 +1866,6 @@ S’agissant des garanties apportées aux prêts de la BEI dans le cadre de son 
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Épargne Programme n° 145 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1948,7 +1890,6 @@ En matière d’épargne-logement, les produits concernés (comptes d’épargne
 Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme s’intéresse à la constitution, via l’assurance-vie, d’une épargne de long terme, source de stabilité pour le financement de l’économie et d’une possibilité de meilleurs rendements pour les souscripteurs, ainsi qu’à la contribution des encours de l’assurance-vie au financement des entreprises. Selon les données provisoires de la Fédération française de l’assurance (FFA), la collecte nette a été positive et s’établirait à 22,4 milliards d’euros en 2018, en augmentation par rapport à l’année 2017 (+8,3 milliards d’euros). Au total, les encours progresseraient de 1 % pour s’établir à 1 700 milliards d’euros à la fin de l’année 2018. Le niveau de collecte s’explique par un rendement de l’assurance-vie relativement attractif comparativement à celui des autres produits d’épargne, notamment réglementés, dans l’environnement actuel de taux bas et par un cadre fiscal demeuré dans l’ensemble favorable. Cette stabilité permet la mise en place par les assureurs d’une allocation d’actifs diversifiée, avec une part significative d’investissements finançant les entreprises (en actions et en obligations). L’année 2018 se caractérise enfin par un volume de souscription d’unités de compte (UC) historiquement élevé (39,5 milliards d’euros).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 145 Épargne 65 -->
 
 La stratégie du programme « Épargne » ne se limite pas aux dispositifs financés par les crédits inscrits au programme mais porte plus globalement sur la politique publique de l’épargne.
 
@@ -1981,7 +1922,6 @@ Le prélèvement forfaitaire unique (PFU), entré en vigueur  au 1 er janvier 20
 ### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2019,7 +1959,6 @@ Commentaires techniques
 Sources des données : les données sont issues du rapport annuel du Fonds d’épargne et de la DG Trésor Mode de calcul : il s’agit du rapport entre le prélèvement effectué par l’État sur le fonds d’épargne et l’encours de livrets réglementés garantis par l’État : le numérateur correspond au versement de la CDC à l’État au titre de la rémunération de la garantie du passif du fonds d’épargne ; le dénominateur représente le total des encours de livrets A et LDDS en fin d’année.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 67 -->
 
 ### INDICATEUR 1.3 Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement (en nombre)
 
@@ -2048,7 +1987,6 @@ Indicateur 1.2 La loi dispose que les livrets centralisés en tout ou partie au 
 Indicateur 1.3 La dépense budgétaire liée au paiement des primes d’épargne-logement dépend essentiellement de la manière dont les détenteurs de produits d’épargne-logement les utilisent et de la décision de mobiliser leur compte ou de clôturer leur plan. Le taux de transformation des dépôts d’épargne-logement en prêts d’épargne-logement permet de mesurer dans quelle proportion ces produits sont utilisés conformément à leur vocation initiale, c’est-à-dire pour financer principalement l’acquisition d’une résidence principale ou la réalisation de travaux, et de juger de l’impact de la réforme intervenue en 2002, qui a conditionné l’octroi de la prime à la souscription d’un prêt d’épargne-logement. Les primes PEL représentent la quasi-totalité des primes versées (soit 97 %).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Le taux de transformation de l’épargne-logement en prêt d’épargne-logement en 2018 (0,4 %) se stabilise par rapport à 2017 (0,4 %). Les conditions envisagées d’une remontée du taux de transformation dans le PAP 2018 (augmentation du nombre de transactions immobilières, remontée des taux d’intérêt et effets induits de la réforme intervenue en octobre 2014 des prêts immobiliers à taux zéro) ne se sont pas réalisées, la prévision ayant été réactualisée à 0,4 % dans le PAP 2019. Pour évaluer la performance de la dépense budgétaire proprement dite, on peut rapporter le nombre de prêts PEL de l’année au nombre de primes PEL versées dans l’année. Le taux de transformation ainsi obtenu fait apparaître un résultat de 7,7 % en 2018, similaire à 2017. Le résultat 2018 confirme que la très grande majorité des clôtures de plans se fait sans prêt, en particulier pour les générations de plans ante 2002 pour lesquelles aucune condition n’est fixée pour l’obtention de la prime. Au regard de cette faible efficacité de la prime pour inciter à l’acquisition d’un logement ou à la réalisation de travaux, l’article 28 de la loi de finances initiale pour 2018 a supprimé la prime pour les plans et comptes d’épargne-logement ouverts à compter du 1er janvier 2018.
 
@@ -2077,7 +2015,6 @@ L’indicateur porte sur les placements des assureurs mesurés en stock et non e
 Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus fin des placements des organismes d’assurance-vie (notamment du financement des seules sociétés non financières), en exploitant les données de la Banque de France qui seront disponibles au cours du premier semestre 2019. Entre 2016 et 2017, les assureurs ont accru la diversification de leur portefeuille d’actifs, notamment du fait du développement des unités de compte. La hausse des encours d’investissement en titres de capital s’est néanmoins portée principalement vers les sociétés financières. Entre 2017 et 2018, les assureurs-vie ont investi une part croissante de leurs actifs dans des parts d’organismes de placements collectifs, sans remise en cause structurellement la ventilation globale de leurs actifs entre secteurs public, financier et non-financier.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2116,7 +2053,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2147,7 +2083,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 71 -->
 
 <!-- tableau id=p071-t237 pages=71 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2167,7 +2102,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 (*) y.c. FDC et ADP
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2198,7 +2132,6 @@ Cet indicateur a été modifié dans le PAP 2016 afin de permettre un suivi plus
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 73 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2246,20 +2179,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 73 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 77 -->
 
 <!-- tableau id=p077-t160 pages=77 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2272,7 +2201,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2315,7 +2243,6 @@ Deux virements sortants du programme 145 ont été effectués en 2018 :
 - un virement de 1,5 M€ en AE=CP,par décret n° 2018-977 du 9 novembre 2018,au profit du programme 305 « Stratégie économique et fiscale ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 79 -->
 
 <!-- tableau id=p079-t151 pages=79 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2332,7 +2259,6 @@ Deux virements sortants du programme 145 ont été effectués en 2018 :
 La réserve de précaution en début de gestion s’élevait à 3 % des crédits ouverts en LFI (4,5 M€ en AE=CP). Ce montant a été augmenté de 6,57 M€ en AE=CP le 31 juillet 2018. La totalité de ces crédits ont été rendus disponibles en fin de gestion.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p080-t161 pages=80 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2368,7 +2294,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 81 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2379,7 +2304,6 @@ En termes d’exécution, la consommation de crédits disponibles 2018 (101,00 M
 Concernant les opérations du secteur aidé du Crédit foncier de France (CFF) gérées au sein de l’action 2 du programme 145, l’exécution 2018 se traduit par un montant de commissions de gestion et de bonifications d’intérêts au titre des prêts spéciaux de 0,88 M€, en baisse de 27 % par rapport à 2017 (1,21 M€).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2417,7 +2341,6 @@ Les dépenses de fonctionnement intègrent également les frais de gestion de la
 Cette augmentation, et le dépassement qui en résulte par rapport aux montants prévus en LFI, s’explique principalement par les développements informatiques réalisés pour le suivi statistique de l’épargne logement et par les missions d’inspection sur l’épargne-logement lancées en 2017, missions dont est désormais chargée la SGFGAS.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 83 -->
 
 <!-- tableau id=p083-t151 pages=83 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2457,7 +2380,6 @@ L’action 2 « Instruments de financement du logement » retrace l’interventi
 Cette action finance principalement des bonifications d’intérêts et des commissions de gestion de prêts à l’accession individuelle accordées dans le cadre de dispositifs aujourd’hui fermés, ainsi que des frais de gestion et de contrôle des prêts conventionnés qui dont l’objet d’une garantie de l’État (rattachée au programme 114 « Appels en garantie de l’État »).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2498,7 +2420,6 @@ Par ailleurs, les frais de gestion de la SGFGAS relatifs aux contrôles des prê
 La dépense au titre de 2018 s’élève à 0,56 M€, soit une baisse de 28 % par rapport à 2017 (0,78 M€) en raison de l’extinction du dispositif. Au même titre que les commissions de gestion, le décalage de six mois dans le règlement des bonifications d’intérêt explique que le calcul des bonifications repose sur un capital restant dû (CRD) intermédiaire distinct du CRD arrêté au 31 décembre 2018.
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 168 -->
 
 # Majoration de rentes
 
@@ -2513,7 +2434,6 @@ La dépense au titre de 2018 s’élève à 0,56 M€, soit une baisse de 28 % p
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Majoration de rentes Programme n° 168 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2544,7 +2464,6 @@ Il s’agissait des derniers paiements du programme 168, qui n’a, en toute log
 Ce programme budgétaire ne comportait pas d’objectif de performance, les marges de manœuvre en gestion ayant été réduites.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 87 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2579,7 +2498,6 @@ Ce programme budgétaire ne comportait pas d’objectif de performance, les marg
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2606,7 +2524,6 @@ Ce programme budgétaire ne comportait pas d’objectif de performance, les marg
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Majoration de rentes Programme n° 168 89 -->
 
 <!-- tableau id=p089-t237 pages=89 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2625,7 +2542,6 @@ Ce programme budgétaire ne comportait pas d’objectif de performance, les marg
 (*) y.c. FDC et ADP
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Majoration de rentes Programme n° 168 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2646,7 +2562,6 @@ Ce programme budgétaire ne comportait pas d’objectif de performance, les marg
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2689,7 +2604,6 @@ Ce programme budgétaire ne comportait pas d’objectif de performance, les marg
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Majoration de rentes Programme n° 168 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p092-t161 pages=92 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2725,7 +2639,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Majoration de rentes Programme n° 168 93 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2772,7 +2685,6 @@ Tous les paiements intervenus en 2018 sont relatifs aux charges dues au titre de
 - s’agissant des rentes servies par 10 mutuelles, la part des majorations à la charge de l’État s’est élevée à 8,9 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 336 -->
 
 # Dotation en capital du Mécanisme européen de stabilité
 
@@ -2787,7 +2699,6 @@ Tous les paiements intervenus en 2018 sont relatifs aux charges dues au titre de
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2824,7 +2735,6 @@ Les instruments d’assistance du MES disponibles sont :
 - un soutien sur le marché primaire, via des achats sur ce marché de titres émis par un État membre du MES, en vue d’optimiser le rapport coût-efficacité de l’assistance financière ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 97 -->
 
 - un soutien sur le marché secondaire, via des achats sur ce marché de titres de dette d’un État membre du MES, sur la base d’une analyse de la BCE reconnaissant l’existence de circonstances exceptionnelles sur les marchés financiers et de risques pour la stabilité financière ;
 
@@ -2851,7 +2761,6 @@ Conformément à l’avis d’Eurostat en date du 7 avril 2011, l’impact budg�
 Enfin, la dette du MES, compte tenu de son importante capitalisation, n’est pas imputée aux États membres qui en sont actionnaires (seul le capital appelé a un impact sur la dette au sens de Maastricht).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### INTERVENTIONS DU MES
 
@@ -2872,7 +2781,6 @@ Les conclusions de la cinquième mission de surveillance post-programme, qui s�
 Les données macroéconomiques confirment la dynamique de la croissance chypriote (+4,2 % en 2017 et +3,9 % en 2018 et 2,9 % en 2019 selon les dernières prévisions de la Commission européenne). Le taux de chômage a chuté en dessous de la moyenne de la zone euro (en-deçà des 10 %) et l'inflation devrait rester modérée. Toutefois, le déficit courant s'est creusé à 8,4 % en 2017, affichant une dégradation sur la période de prévision (-8,2 % en 2018, -9,3 % en 2019, et -9,5 % en 2020), du fait d’une nette augmentation des importations qui devrait persister. Concernant les NPL (non-performing loans, pour prêts non performants, soit 39 % de l’encours de prêt fin juin 2018) et l’endettement privé excessif (316,3 % du PIB fin 2017), la mission souligne des améliorations tout en notant que les niveaux restent élevés. En particulier, le rapport souligne que la vente de la CCB a permis de retirer environ un tiers des prêts non-performants (5,7 Md€) de l’économie chypriote, transférés vers une entité publique résiduelle, ce qui a permis un redressement de sa note souveraine. Enfin, les progrès réalisés en matière de réformes structurelles sont faibles. Les conclusions de la mission mettent en évidence la nécessité d’élargir leur champ d’application, en particulier s’agissant du soutien à la réduction des NPL et à la capacité de prêt des banques en soutien à l’économie ; la réforme du système de santé ; la réforme des administrations locales ; le renforcement du traitement des litiges en matière commerciale ; l’efficacité de la justice ainsi que la mise à l’agenda des privatisations envisagées dans les secteurs non compétitifs, par exemple la construction.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 Dotation en capital du Mécanisme européen de stabilité RAPPORT ANNUEL DE PERFORMANCES Programme n° 336 99 -->
 
 ### c) Assistance financière du MES à la Grèce
 
@@ -2883,7 +2791,6 @@ Le 22 juin 2018, l’Eurogroupe s’est engagé à suspendre la hausse de taux d
 La reprise de la croissance en Grèce se confirme : après +1,5 % de croissance en 2017 (qui avait fait suite à deux années de récession), la croissance aurait accélérée en 2018 à +2,0 % et devrait atteindre +2,2 % puis +2,3 % en 2019 puis 2020 (source : prévisions d’hiver de la Commission européenne). Cette accélération de l’activité, portée principalement par la demande extérieure en 2018, serait tirée les années suivantes par la consommation privée, sous l’effet notamment de la poursuite de la baisse du taux de chômage.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2918,7 +2825,6 @@ La reprise de la croissance en Grèce se confirme : après +1,5 % de croissance 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 101 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2945,7 +2851,6 @@ La reprise de la croissance en Grèce se confirme : après +1,5 % de croissance 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p102-t237 pages=102 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2965,7 +2870,6 @@ La reprise de la croissance en Grèce se confirme : après +1,5 % de croissance 
 (*) y.c. FDC et ADP
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation en capital du Mécanisme européen de stabilité Programme n° 336 103 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2986,7 +2890,6 @@ La reprise de la croissance en Grèce se confirme : après +1,5 % de croissance 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3017,7 +2920,6 @@ La reprise de la croissance en Grèce se confirme : après +1,5 % de croissance 
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 Dotation en capital du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 105 -->
 
 <!-- tableau id=p105-t161 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3053,7 +2955,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Dotation en capital du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3079,7 +2980,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Cette dépense a été effectuée au titre de la rétrocession des intérêts au Mécanisme Européen de stabilité (MES) perçus en 2018 par la Banque de France sur le capital placé par le MES auprès de cette institution, afin d’assurer la neutralité de ce placement sur le capital du MES. Ce versement d’un montant de 100 M€ a été effectué dans l’attente de la communication par la Banque de France du montant définitif des intérêts perçus.
 
 <!-- p. 107 -->
-<!-- entete-page: PROGRAMME 338 -->
 
 # Augmentation de capital de la Banque européenne d'investissement
 
@@ -3094,7 +2994,6 @@ Cette dépense a été effectuée au titre de la rétrocession des intérêts au
 <!-- /sommaire -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3107,7 +3006,6 @@ Cette augmentation a porté le capital souscrit de la BEI de 232,39 Md€ à 242
 Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n’a été effectuée au cours de l’exercice 2018, l’augmentation de capital de la BEI ayant été effectuée en 2013.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 109 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3140,7 +3038,6 @@ Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n�
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3165,7 +3062,6 @@ Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n�
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 338 111 -->
 
 <!-- tableau id=p111-t237 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3185,7 +3081,6 @@ Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n�
 (*) y.c. FDC et ADP
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3215,7 +3110,6 @@ Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3250,7 +3144,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3276,7 +3169,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n’a été effectuée au cours de l’exercice 2018, l’augmentation de capital de la Banque européenne d’investissement ayant été effectuée en 2013.
 
 <!-- p. 115 -->
-<!-- entete-page: PROGRAMME 344 -->
 
 # Fonds de soutien relatif aux prêts et contrats financiers structurés à risque
 
@@ -3292,7 +3184,6 @@ Ce programme n’a pas été doté de crédits en LFI 2018 et aucune dépense n�
 <!-- /sommaire -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3319,7 +3210,6 @@ Le fonds de soutien est devenu pleinement opérationnel fin novembre 2014 après
 - l’arrêté du 22 juillet 2015, qui différencie les barèmes selon la nature juridique du bénéficiaire ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque RAPPORT ANNUEL DE PERFORMANCES Programme n° 344 117 -->
 
 - l’arrêté du 2 juin 2017 modifiant l’arrêté du 22 juillet 2015, qui complète le cadre juridique, d’une part, en posant les conditions de renouvellement au-delà d’une durée initiale de trois ans du dispositif dérogatoire conformément aux décisions prises par le CNOS le 28 janvier et le 26 avril 2017 3, d’autre part, en ouvrant la possibilité pour le service en charge de la gestion du fonds de soutien de verser en une seule fois des aides dites de petit montant, dans la limite des crédits disponibles.
 
@@ -3348,7 +3238,6 @@ c) 138 prêts détenus par 89 entités relèvent du dispositif d’aide dérogat
 [^4]: 4 Créé par le décret 2014-810 du 16 juillet 2014.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 d) 115 entités ont refusé la proposition d’aide au titre de 166 prêts (soit 14 % des prêts), ou se sont vu opposer au final une décision de refus ou de forclusion par le service à compétence nationale de pilotage du dispositif de sortie des emprunts à risque (SPDSER), pour un montant global de proposition d’aide à hauteur de 124,77 M€.
 
@@ -3373,7 +3262,6 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 ### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 344 119 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3408,7 +3296,6 @@ Comme attendu dans les prévisions et conformément à l’objectif fixé à l�
 Cet indicateur permet ainsi d’attester de la qualité du service rendu aux entités bénéficiaires et de l’efficacité de la gestion.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3443,7 +3330,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 121 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3470,7 +3356,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p122-t237 pages=122 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3500,7 +3385,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 123 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3538,7 +3422,6 @@ Cet indicateur permet ainsi d’attester de la qualité du service rendu aux ent
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3581,7 +3464,6 @@ Au-delà des crédits de paiement votés en loi de finances initiale pour 2018 �
 5À noter que 11,5 M€ d'AE initialement non affectées ont été techniquement désengagées en 2018 pour permettre l’engagement de ces AE « fléchées » fonds de concours. L’opération est donc neutre budgétairement sur le montant total des AE dont a bénéficié le programme.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 125 -->
 
 L’avenant n° 4 à la convention n° 2200955109 relative au versement par l’Agence de Services et de Paiement des aides octroyées par le service en charge du fonds de soutien a matérialisé le retrait d’engagements décidé par le ministre à hauteur de 250 M€. Ce retrait est cependant sans conséquence sur le versement des aides aux collectivités locales puisqu’il correspondait à des d’autorisations d’engagement devenues sans objet.
 
@@ -3612,7 +3494,6 @@ Outre la réserve de précaution à hauteur de 5,517 M€, le programme 344 n’
 Suite à l’annulation des crédits mis en réserve en octobre 2018, la réserve disponible en fin de gestion était donc nulle.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p126-t161 pages=126 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3648,7 +3529,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 127 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3679,7 +3559,6 @@ c) 13 372,61 € ont été consommés au titre de la convention signée avec l�
 Au total, le montant d’engagements non couverts par des paiements au 31 décembre  2018 s’élève à 2 064,38 M€.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3721,7 +3600,6 @@ En matière de crédits de paiement (CP), la consommation de CP s’élève à 3
 Le règlement des frais de gestion de l'ASP au titre de 2018n’a en revanche pas été effectué car la facture définitive n’a pas été réceptionnée dans les délais impartis. Les frais de gestion dus au titre de l’année 2018 seront donc payés en2019.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 129 -->
 
 <!-- tableau id=p129-t151 pages=129 -->
 - **Titre** : DÉPENSES D’INTERVENTION

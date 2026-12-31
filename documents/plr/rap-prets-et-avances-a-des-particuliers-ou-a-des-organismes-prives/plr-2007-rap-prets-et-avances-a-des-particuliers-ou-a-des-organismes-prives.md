@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -95,7 +94,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -118,7 +116,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 La seconde section correspond aux « Prêts pour le développement économique et social » (ligne de recettes n° 06 et action n° 01 du programme n° 862), qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -155,7 +152,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -183,7 +179,6 @@ Les montants prévus pour 2007 ont été calculés en fonction des taux de recou
 Le montant de recettes constaté est un peu inférieur au montant prévu (9,7 M€ au lieu de 12 M€). Cet écart s’explique par les recettes résultant des actions contentieuses, par nature très aléatoires, et qui ont été nettement plus faibles qu’initialement évalué (1,462 M€ contre 4,7 M€ en prévision). En revanche, les recettes résultant des remboursements normaux des prêts ont été un légèrement plus élevées que prévu (8,318 M€ au lieu de 7,3 M€).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -205,7 +200,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -225,7 +219,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -247,7 +240,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -264,7 +256,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -283,7 +274,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 - INDICATEUR 1.1 : Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -324,7 +314,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -346,7 +335,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 19 -->
 
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -366,7 +354,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -388,7 +375,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -415,7 +401,6 @@ Action n°03 (0,00%)
 Action n°04 (90,97%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -434,7 +419,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances à des particuliers ou à des associations 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -468,7 +452,6 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 Le nombre des dossiers soumis à la formalité du passage en commission était de vingt-quatre en 2004 et sept en 2005. Le nombre de dossiers non soumis à la formalité du passage en commission était de quatorze en 2004 et douze en 2005. En 2007, vingt dossiers ont été soumis à la formalité du passage en commission interministérielle.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -493,7 +476,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -517,7 +499,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -560,7 +541,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
 <!-- tableau id=p027-t147 pages=27 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -586,7 +566,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 # PROGRAMME 862
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Prêts pour le développement économique et social Programme n° 862 29 -->
 
 ### PROGRAMME 862
 
@@ -603,7 +582,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -622,7 +600,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 - INDICATEUR 1.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social - INDICATEUR 1.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -655,7 +632,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -673,7 +649,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 (*) y.c. FDC et ADP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 862 Prêts pour le développement économique et social 33 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -687,7 +662,6 @@ Le nombre des dossiers soumis à la formalité du passage en commission était d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -702,7 +676,6 @@ Pilotage : Les actions de ce programme sont mises en œuvre par la Direction gé
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 35 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -737,7 +710,6 @@ Le ratio mesurant l’effet de levier ressort à 0,33 au titre de l’année 200
 L’indicateur mesurant la pérennité des entreprises soutenues s’établit à 63 %, soit un niveau inférieur à 2006 mais en ligne avec l’objectif. Les trois défaillances de paiements constatées concernent des entreprises qui ont bénéficié de prêts de la part de trois CODEFI, pour des montants relativement modestes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -758,7 +730,6 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 37 -->
 
 <!-- tableau id=p037-t173 pages=37 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -782,7 +753,6 @@ L’indicateur mesurant la pérennité des entreprises soutenues s’établit à
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 

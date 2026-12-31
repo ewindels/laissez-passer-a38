@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -106,7 +104,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLF 2020 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -161,7 +158,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 9 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -184,7 +180,6 @@ Le programme 743, « Pensions militaires d’invalidité et des victimes de gue
 ### Programme 741
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### Le programme 741, consacré aux régimes de retraite et d’invalidité des fonctionnaires de l’État, est alimenté essentiellement par des contributions et cotisations. Il comporte, en dépenses :
 
@@ -211,7 +206,6 @@ Le programme 741 reçoit également d’autres recettes : cotisations salariale
 Le programme 742 retrace le régime spécial de retraite des ouvriers d’État et les rentes d'accident du travail d'une partie des ouvriers d’État (RATOCEM). Il comporte, en dépenses, en vertu du décret n° 2004-1056 du 5 octobre 2004 relatif au régime des pensions des ouvriers des établissements industriels de l’État :
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 11 -->
 
 - les pensions versées aux ouvriers des établissements industriels de l’État ;
 
@@ -232,7 +226,6 @@ Au-delà, l’équilibre du FSPOEIE est assuré par une subvention du budget gé
 Le programme 743 retrace les pensions militaires d’invalidité et d’autres pensions dont l’État est directement redevable, financées par le budget général. Il présente la particularité de retracer des dépenses de pensions et allocations qui ne sont équilibrées par aucune cotisation, dans la mesure où il finance soit des régimes sans actifs (pensions des anciens agents du chemin de fer franco-éthiopien, avantages de pension des anciens agents de l'ORTF), soit des prestations ne donnant pas lieu à cotisation (traitements attachés à la Légion d’honneur et à la médaille militaire, pensions du régime concordataire des cultes d’Alsace-Moselle, pensions et rentes des sapeurs-pompiers volontaires victimes d’accident, allocations de reconnaissance des anciens supplétifs d'Algérie, retraites du combattant, pensions militaires d’invalidité et de victimes de guerre ou d’actes de terrorisme). Le financement de ces pensions et allocations provient exclusivement de versements des programmes du budget général concernés par ces dépenses. Ce sont, respectivement, dans l'ordre du paragraphe précédent, le programme 198 « Régimes sociaux et de retraite des transports terrestres », le programme 195 « Régime de retraite des mines, de la SEITA et divers », le programme 129 « Coordination du travail gouvernemental », le programme 216 « Conduite et pilotage des politiques de l'intérieur », le programme 161 « Sécurité civile » et, pour les 3 dernières dépenses citées, le programme 169 « Reconnaissance et réparation en faveur du monde combattant ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 En 2018, les pensions militaires d’invalidité et les retraites du combattant ont représenté 97,6  % de la dépense du programme.
 
@@ -249,7 +242,6 @@ L’obligation d’équilibre porte sur l’ensemble du compte. Toutefois, les d
 ### Graphique : Montant des dépenses du CAS « Pensions » depuis 2006 (M€ courants)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 13 -->
 
 Note : L'année 2006 a donné lieu à une dépense exceptionnelle de 3 Md€ liée à la comptabilisation d'un mois supplémentaire de dépenses de pension (celles de décembre 2005), en lien avec la réforme comptable de la LOLF.
 
@@ -274,7 +266,6 @@ Pour permettre un fonctionnement équilibré du programme 741 dans ce contexte 
 Source  : DGFIP \ Service des retraites de l’État ; Caisse des dépôts et consignations.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Note  : L’évolution des prix est mesurée à partir de l’indice des prix à la consommation des ménages hors tabac (France entière) de l’Insee. Les effectifs de pensionnés (droits directs et droits dérivés) comprennent les bénéficiaires de l’ATI. Les dépenses de pension et la pension moyenne sont présentées en euros courants. Les données détaillées sont présentées dans l’annexe statistique du « Jaune Pensions » annexé au PLF.
 
@@ -309,7 +300,6 @@ Concernant le programme 743, la spécificité de ses dépenses (pensions et allo
 Concernant l’équilibre du CAS Pensions, il correspond à un solde cumulé toujours positif. Le niveau de ce solde cumulé constaté en exécution peut être rendu différent de celui prévu en budgétisation par des aléas en dépenses comme en recettes. D’une part, la masse des prestations est sensible aux choix comportementaux des agents en matière de départ en retraite ainsi qu’aux variations de l’inflation. D’autre part, l’essentiel des recettes du CAS est constitué par des contributions des employeurs publics dont les assiettes ne peuvent pas être prévues avec une exactitude parfaite. Le CAS Pensions a donc besoin d’une réserve couvrant les aléas de prévisions, en plus de la nécessaire réserve qu’implique le décalage temporel entre les décaissements et les encaissements. Aussi, pour assurer le respect de l’obligation d’équilibre prévue par l’article 21-II de la LOLF, le CAS Pensions dispose d’une marge de trésorerie.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 15 -->
 
 La loi de finances initiale pour 2006 a doté le CAS Pensions, à sa création, de 1 Md€ de solde cumulé. Le solde cumulé du compte est prévu à 8,0 Md€ à fin 2019, après 6,6 Md€ constaté en fin d'exercice 2018. Le montant correspondant au niveau du solde cumulé ne traduit pas une immobilisation de trésorerie sur un compte de l’État et ne peut pas non plus être utilisé pour financer d’autres types de dépenses, dans la mesure où il n’ouvre pas droit à la consommation de crédits budgétaires supplémentaires mais permet seulement d’assurer à chaque instant que toutes les dépenses du CAS Pensions auront été financées par des recettes préalables en lien direct avec la dépense, comme requis par la LOLF (l’objet du CAS Pensions étant de retracer exclusivement les dépenses et les recettes concourant au financement du régime de retraite de la fonction publique d’État et assimilés).
 
@@ -324,7 +314,6 @@ La loi de finances initiale pour 2006 a doté le CAS Pensions, à sa création, 
 Le solde cumulé du CAS Pensions prévu en fin d'année 2019 permet ainsi d'assurer formellement le respect de l'obligation d'équilibre fixée par l'article 21-II de la LOLF, son niveau étant situé au-dessus du seuil minimal mentionné dans les recommandations de la Cour des comptes et des rapports parlementaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -348,7 +337,6 @@ Le solde cumulé du CAS Pensions prévu en fin d'année 2019 permet ainsi d'assu
 (+ : excédent ; - : charge)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 17 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -383,7 +371,6 @@ Le solde cumulé du CAS Pensions prévu en fin d'année 2019 permet ainsi d'assu
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 <!-- tableau id=p018-t119 pages=18-19 -->
 | Section / Ligne de recette | LFI 2019 | PLF 2020 |
@@ -439,7 +426,6 @@ Le solde cumulé du CAS Pensions prévu en fin d'année 2019 permet ainsi d'assu
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 19 -->
 
 ### Justification des recettes affectées à la section n° 1 (programme 741)
 
@@ -462,7 +448,6 @@ Dans un premier temps, l’article 42 de la loi n° 2010-1330 du 9 novembre 2
 Dans un second temps, le décret n°2012-847 du 2 juillet 2012 a élargi les droits au départ anticipé pour carrière longue et a organisé son financement par un relèvement supplémentaire du taux de cotisation de +0,25 point entre 2012 et 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 Enfin, dans le cadre de la réforme des retraites de 2014, une augmentation supplémentaire du taux de cotisation salariale des fonctionnaires de 0,30 point a été prévue entre 2014 et 2018 (+0,06 point au 1er janvier 2014, puis +0,08 point au 1er janvier 2015, 2016 et 2018).
 
@@ -501,7 +486,6 @@ Le montant global prévu pour 2020 est de 512 M€ après 636 M€ inscrit en L
 #### Cotisations salariales et contributions de l’employeur La Poste (lignes 12+32) :
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 21 -->
 
 La ligne 12 correspond aux cotisations salariales des fonctionnaires de La Poste et détachés à La Poste. La prévision 2020 est réalisée à partir de la progression du taux de cotisation (identique à celui du reste des fonctionnaires) et des prévisions des masses salariales soumises à cotisation de La Poste.
 
@@ -542,7 +526,6 @@ La validation des services auxiliaires (VSA) a été supprimée par l’article 
 À l’instar de ce qui a été établi pour le régime général, les années d’études accomplies dans l’enseignement supérieur (établissements d’enseignement supérieur, écoles techniques supérieures, grandes écoles et classes du second degré préparatoires à ces écoles), sous réserve de l’obtention du diplôme, peuvent être rachetées, dans la limite de
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 12 trimestres, pour créer des droits à pension (article L. 9 bis du code des pensions civiles et militaires de retraite). Le coût du rachat obéit au principe de neutralité actuarielle pour le régime.
 
@@ -583,7 +566,6 @@ L’article 42 du décret n° 2004-1056 du 5 octobre 2004 relatif au régime des
 En 2020, les cotisations salariales devraient s’élever à 79,4 M€, contre 86,5 M€ en LFI 2019 et 92,0 M€ en exécution 2018. Cette prévision intègre une baisse de l’effectif des cotisants entre 2017 et 2019, notamment liée, d’une part, aux effets du dispositif de départ en retraite anticipée pour longues carrières et, d’autre part, à l’intégration dans la fonction publique territoriale d’ouvriers des parcs et ateliers (OPA) des ponts et chaussées et des bases aériennes (635 intégrations au 1er janvier 2017 et 11 au 1er janvier 2018), sur la base du droit d’option ouvert par le décret n° 2014-455 du 6 mai 2014 relatif à la retraite des ouvriers des parcs et ateliers des ponts et chaussées et des bases aériennes.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Pensions Mission 23 -->
 
 L’effectif des cotisants devrait s’établir à 21 705 au 31 décembre 2019, soit une baisse de 10,2  % par rapport à 2018 (24 179 cotisants). Au 31 décembre 2020, le FSPOEIE devrait compter 19 218 cotisants (cette prévision ne retient pas de transferts supplémentaires d’OPA vers la fonction publique territoriale en 2020, le délai prévu par la loi n°  2009-1291 du 26 octobre 2009 relative au transfert aux départements des parcs de l'équipement et à l'évolution de la situation des ouvriers des parcs et ateliers ayant été épuisé).
 
@@ -620,7 +602,6 @@ Financement de la retraite du combattant et des pensions militaires d’invalidi
 Les recettes inscrites sur les lignes 83 et 85 correspondent à des versements inscrits en dépenses du programme du budget général n° 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement », au titre de la Légion d’honneur et de la médaille militaire. Il n’y a pas de recette inscrite sur la ligne 84 car cette ligne correspond à d’éventuels indus de pension qui ne proviendront pas de versements du budget général. Les montants attendus pour 2020 s’élèvent à 0,8 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2020 -->
 
 #### Financement des pensions des cultes d’Alsace-Moselle (lignes 89 à 90) :
 
@@ -643,7 +624,6 @@ La recette inscrite en ligne 93 correspond à un versement inscrit en dépenses 
 La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses du programme du budget général n° 195 « Régimes de retraite des mines, de la Seita et divers » de la mission « Régimes sociaux et de retraite ». Une recette de 0,12 M€ est attendue pour 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Pensions Mission 25 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -696,10 +676,8 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Pensions Mission 27 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -752,10 +730,8 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
@@ -773,7 +749,6 @@ La recette inscrite en ligne 94 correspond à un versement inscrit en dépenses 
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -802,7 +777,6 @@ Par ailleurs, la sécurisation des recettes est une condition nécessaire à l�
 Le service des retraites de l’État porte un effort continu pour informer les principaux acteurs, comptables publics et employeurs, sur les règles de calcul et de versement des cotisations au CAS Pensions. La documentation dématérialisée présente sur le portail retraitesdeletat.gouv.fr est régulièrement actualisée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION STRATÉGIQUE Programme n° 741 d'invalidité 31 -->
 
 Depuis la mise en place du CAS Pensions au 1er janvier 2006, une « contribution employeur » est inscrite dans les programmes du budget général et des budgets annexes qui portent la rémunération principale des agents de l’État relevant du code des pensions civiles et militaires de retraite. Cette contribution alimente, en recettes, la section « pensions civiles et militaires de retraite et allocations temporaires d’invalidité ». Elle correspond à une dépense de personnel (crédits de titre 2 et catégorie 22 « cotisations et contributions sociales ») pour les différents programmes ministériels.
 
@@ -825,7 +799,6 @@ La circulaire interministérielle du 20 août 2015 a acté le calendrier de ba
 Le prochain grand chantier concerne la mise en place d'un système universel des retraites pour lequel le Haut Commissaire à la réforme des Retraites a remis un rapport en juillet 2019. Ce dernier positionne le SRE en tant que futur gestionnaire délégué. Le SRE suivra avec attention l'évolution du projet afin d'adapter son organisation et son offre de services.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Le SRE assure l’information retraite de l’ensemble des fonctionnaires, tout au long de leur carrière. Chaque vague de campagne annuelle du droit à l’information retraite donne lieu à l’envoi largement dématérialisé d’un relevé de situation individuelle ou d’une estimation indicative du montant de leur future retraite pour les fonctionnaires âgés de plus de 55 ans. Le SRE propose également le service de l’entretien information retraite, créé par la réforme des retraites de 2010, et des simulations adaptées et personnalisées aux agents ayant une intention affirmée de départ à moins de deux ans de la date d’ouverture de leurs droits. Ce dernier service bénéficie de la certification qualité ISO 9001-2015.
 
@@ -850,7 +823,6 @@ Le programme 741 se décline en trois actions :
 Chaque action bénéficie d’un financement bien identifié grâce à un taux de contribution employeur spécifique. L’objectif est de faire porter sur les budgets des programmes ministériels les coûts réels liés aux charges de pensions. Cette structuration du programme permet un pilotage et une gestion des crédits conformes aux finalités assignées au programme : identification et transparence des flux budgétaires et financiers et sincérité dans la budgétisation des coûts de personnels.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION STRATÉGIQUE Programme n° 741 d'invalidité 33 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -865,7 +837,6 @@ Chaque action bénéficie d’un financement bien identifié grâce à un taux d
 ### INDICATEUR Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -904,7 +875,6 @@ Le résultat correspond au coût moyen complet d’un ressortissant du régime, 
 L'indicateur « coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés », introduit dans le PAP 2015, présente le coût de gestion pour 100 € de pensions payés. Cet indicateur est également décliné en deux sous-indicateurs.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 35 -->
 
 Le sous-indicateur « coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés » rapporte, pour une année considérée, le coût « DGFiP » de gestion du régime des PCMR au montant des PCMR (y compris les soldes de réserve) payées. Il consolide les données des services de la DGFiP : celles du SRE (chargé de l’enregistrement des droits, de leur contrôle, de leur liquidation et de la concession) avec celles relatives aux coûts supportés par les centres de gestion des retraites, chargés du paiement. Il est ainsi établi comme suit :
 
@@ -954,7 +924,6 @@ La valorisation des actes de gestion amont s’élève ainsi à 41,89 millions d
 En raison de l’indisponibilité des données des DPGECP pour l’année 2020, une hypothèse d'actualisation des coûts moyens des administrations employeurs concernées a été retenue pour déterminer la prévision 2020 du deuxième sous-indicateur, correspondant à une évolution globale des dépenses de rémunérations de + 1,2 % pour l’année 2020.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les données relatives au nombre de ressortissants portent sur les affiliés au régime au 31/12/N et les pensionnés au titre du code des pensions civiles et militaires de retraite hors doubles comptes de l’année N (c’est-à-dire pensionnés appartenant au régime PCMR et bénéficiant d’une pension de retraite ainsi que d’une pension de réversion), dont le nombre est estimé pour chaque année non échue.
 
@@ -992,7 +961,6 @@ Les données de coût du numérateur sont identiques aux montants retenus pour l
 A compter du PAP 2019, la part annuelle des effectifs et des coûts salariaux des agents du Service des retraites de l’Éducation nationale mis à la disposition du SRE sur la période 2016-2020, conformément aux transferts d’emplois arbitrés dans le cadre interministériel de la réforme de la gestion des pensions, est incluse dans le périmètre des dépenses complètes du SRE.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 37 -->
 
 En raison de la suppression de l’exercice de comptabilité d’analyse des coûts des Rapports Annuels de Performance (RAP) par modification du décret GBCP du 24/09/2018, les déversements externes du programme 218 « Conduite et pilotage des politiques économiques et financières » vers le programme 156 cessent à partir des résultats de l’année 2018. Afin de conserver une série historique homogène sur le plan méthodologique, il a été procédé à un rétro-calcul des résultats de l’année 2017 pour les deux sous-indicateurs, avec extourne du montant de ces déversements. Les résultats 2017 s’établissent ainsi respectivement à 0,13 € (inchangé) et 0,21 € au lieu de 0,22 €.
 
@@ -1027,7 +995,6 @@ Ce contexte implique donc une prévision fine de l’évolution tant des dépens
 L’indicateur rapporte à la dépense prévue, l’écart en valeur absolue entre la dépense constatée et la prévision de dépense de pensions au sens strict, c’est-à-dire hors dépenses de transferts inter-régimes et en particulier hors dépenses de compensations, inscrite au projet de loi de finances. Il est décliné en trois sous-indicateurs  : un sous-indicateur global, un sous-indicateur hors effet de la revalorisation des pensions, qui fait abstraction de l’erreur liée à ce paramètre et un sous-indicateur hors effet de la revalorisation des pensions et des changements de comportements de départs à la retraite par rapport à la prévision. On rappelle que les pensions sont revalorisées selon l’évolution de l’indice des prix à la consommation hors tabac, en application des dispositions des articles L. 341-6 et L. 161-23-1 du code de la sécurité sociale. A partir de 2019, cette revalorisation intervient le 1er janvier, hors les pensions d’invalidité, revalorisées au 1er avril.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 39 -->
 
 ### INDICATEUR Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
@@ -1052,7 +1019,6 @@ Source des données : direction du budget / DGFiP - Service des retraites de l'�
 L'observation des comportements de départ par le SRE est réalisée à travers d'études statistiques des pensions mises en paiement et de l'enquête biennale sur la motivation des départs à la retraite, réalisée conjointement avec la CNRACL. Il ne ressort pas de tendance susceptible de modifier les comportements de départ à la retraite à l'horizon de la prévision budgétaire du projet annuel de performance. L'indicateur de performance portant sur la qualité de prévision, décliné en trois sous-indicateurs, est reconduit avec des cibles identiques aux exercices précédents.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1081,7 +1047,6 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 41 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1108,7 +1073,6 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p042-t226 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1127,7 +1091,6 @@ L'observation des comportements de départ par le SRE est réalisée à travers 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1151,7 +1114,6 @@ Les cotisations et contributions sociales correspondent aux dépenses de compens
 Les prestations sociales correspondent aux dépenses de pension des fonctionnaires civils et des militaires ainsi qu'aux allocations temporaires d'invalidité.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1181,7 +1143,6 @@ Les prestations sociales correspondent aux dépenses de pension des fonctionnair
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1222,7 +1183,6 @@ Compte tenu de ces hypothèses, les dépenses de pensions civiles, y compris pen
 - extension en année pleine des dépenses de pensions entrées en paiement dans le courant de l’année 2019 : 820 M€, dont 726 M€ pour les pensions de droit direct et 94 M€ pour les pensions de droit dérivé ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - entrée de nouvelles pensions en 2020 : + 874 M€, dont 723 M€ au titre des pensions de droit direct, et 151 M€ au titre des pensions de droit dérivé ;
 
@@ -1267,7 +1227,6 @@ Les dépenses de compensations démographiques pour le personnel civil sont esti
 Les dépenses de transfert entre l’État et la Caisse nationale de retraites des agents des collectivités locales (CNRACL) au titre de l’article 108 de la loi du 13 août 2004, fixant le cadre du dispositif de neutralisation financière des effets de la décentralisation entre la CNRACL et le régime de la fonction publique d’État et correspondant au remboursement pour l’année 2020 des pensions et des dépenses de compensation démographique au titre des agents de l’État ayant opté pour le statut de fonctionnaire territorial sont prévues à 409 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 47 -->
 
 Les dépenses relatives aux affiliations rétroactives (AFR) aux régimes de droit commun des fonctionnaires civils radiés des cadres avant d’avoir accompli la durée de services minimale pour bénéficier d’une retraite de fonctionnaires, durée prévue aux articles L. 4 et R. 4-1 du code des pensions civiles et militaires de retraite, soit quinze années de services pour les fonctionnaires radiés des cadres jusqu’au 31 décembre 2010 et deux années de services pour les fonctionnaires radiés des cadres à compter du 1er janvier 2011. Ces dépenses correspondent au transfert du CAS Pensions vers les régimes de retraite d’accueil (CNAVTS pour la retraite de base, Ircantec pour la retraite complémentaire) des cotisations salariales et contributions employeurs correspondant aux périodes concernées. La dépense relative à ces affiliations rétroactives est estimée, pour 2020, à 14 M€.
 
@@ -1314,7 +1273,6 @@ Enfin, les autres dépenses (remboursements aux agents des cotisations salariale
 Les dépenses de pensions militaires sont estimées à 9 701 M€ pour 2019, contre une prévision de 9 686 M€ en LFI 2019. Pour 2020, la prévision de dépenses s’établit à 9 757 M€, en progression de 56 M€ par rapport à 2019 (+ 0,6 %). Cette augmentation s’explique par les éléments suivants :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - prise en compte sur l’année 2020 d’éléments de dépense intégrés pour partie en 2019 :
 
@@ -1361,7 +1319,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) au titre des milita
 Enfin, les autres dépenses (remboursements aux agents des cotisations salariales acquittées à tort, remboursements aux employeurs des contributions acquittées à tort, frais de justice et intérêts moratoires) sont prévues à 0,6 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1408,7 +1365,6 @@ La charge liée aux allocations temporaires d’invalidité (ATI) est estimée e
 - les autres dépenses (remboursements, frais de justice et intérêts moratoires) sont estimées à 0,05 M€.
 
 <!-- p. 51 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l'État
 
@@ -1426,7 +1382,6 @@ La charge liée aux allocations temporaires d’invalidité (ATI) est estimée e
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1473,7 +1428,6 @@ Ce programme est structuré en 4 actions (l’action 2 ayant été supprimée à
 Action n° 5 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Ouvriers des établissements industriels de l'État PRÉSENTATION STRATÉGIQUE Programme n° 742 53 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1492,7 +1446,6 @@ Action n° 5 : Rentes accidents du travail des ouvriers civils des établisseme
 ### INDICATEUR Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1535,7 +1488,6 @@ Le nombre des contrôles de liquidation est estimé à 5 100 en 2019 pour tenir
 Le nombre de dossiers à contrôler à horizon 2020 est supposé en diminution (5 100 en 2019 puis 4  720 en 2020) et repose à la fois sur la diminution continue du stock de pensions sous avance établi proche de 1  180 dossiers à fin 2019 et le contrôle des liquidations au titre des départs prévus dans l’année (estimation de 2 160 départs annuels).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 55 -->
 
 La variation du coût global du contrôle de liquidation entre 2019 et 2020 est liée à l’ajustement des moyens humains au vu des volumétries à traiter.
 
@@ -1580,7 +1532,6 @@ Un recouvrement efficace est un objectif de performance et un moyen de bonne ges
 - à long terme, elles peuvent faire l’objet de remises gracieuses ou d’admissions en non-valeur, inscrites comme charges au budget du régime, ce qui, mécaniquement, accroît également le besoin de subvention.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux de récupération des indus et trop-versés
 
@@ -1625,7 +1576,6 @@ Ce contexte implique donc une connaissance fine de l’évolution des dépenses 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 57 -->
 
 Précisions méthodologiques
 
@@ -1644,7 +1594,6 @@ A ce titre et pour 2018, l’écart de 7 M€ s’explique principalement (4,8 
 La chronique des dépenses de pension présentées sur la période 2017-2020 est en augmentation, malgré une baisse régulière des effectifs de pensionnés d’environ - 0,9 % par an, sous l’effet d’une part d’une hausse des pensions moyennes à la liquidation, et d’autre part du fait des revalorisations des pensions (0,8 % en 2017, 0 % en 2018, 0,3 % en 2019 et 1,2 % en 2020).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1675,7 +1624,6 @@ La chronique des dépenses de pension présentées sur la période 2017-2020 est
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 59 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1704,7 +1652,6 @@ La chronique des dépenses de pension présentées sur la période 2017-2020 est
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p060-t226 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1719,7 +1666,6 @@ La chronique des dépenses de pension présentées sur la période 2017-2020 est
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1736,7 +1682,6 @@ La chronique des dépenses de pension présentées sur la période 2017-2020 est
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1766,7 +1711,6 @@ La chronique des dépenses de pension présentées sur la période 2017-2020 est
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1815,7 +1759,6 @@ En 2019, le montant dévolu au règlement des pensions devrait être inférieur 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p064-t152 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1866,7 +1809,6 @@ Ces dépenses sont retracées dans le compte prévisionnel pour 2020 du FSPOEIE 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 65 -->
 
 Cette action retrace les dépenses de gestion administrative du FSPOEIE, c’est-à-dire les frais facturés par la Caisse des dépôts et consignations au titre de sa gestion du FSPOEIE. Les frais engagés sont évalués à partir des données prévisionnelles d’activité qui servent à déterminer les moyens nécessaires à la gestion les charges sont estimées sur la base d’hypothèses dont l’inflation (1 % sur 2017 et 1,1 % sur 2018 et les taux de contribution employeur au CAS Pensions, stables à 74,28 % pour la retraite et 0,32 % pour l’ATI).
 
@@ -1912,7 +1854,6 @@ Pour 2020, le montant total de la dépense est prévu à 53 508 944 €, dont 52
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p066-t208 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1927,7 +1868,6 @@ Pour 2020, le montant total de la dépense est prévu à 53 508 944 €, dont 52
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
@@ -1945,7 +1885,6 @@ Pour 2020, le montant total de la dépense est prévu à 53 508 944 €, dont 52
 <!-- /sommaire -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1986,7 +1925,6 @@ Ce programme se décline en sept actions, en fonction de la nature des différen
 ### action 1 – Reconnaissance de la Nation pour la retraite du combattant, la Légion d’honneur et la médaille militaire action 2 – Réparation pour les pensions militaires d’invalidité action 3 – Pensions d’Alsace-Moselle action 4 – Allocations de reconnaissance des anciens supplétifs action 5 – Pensions des anciens agents du chemin de fer franco-éthiopien action 6 – Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident action 7 – Pensions de l’ORTF
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION STRATÉGIQUE Programme n° 743 69 -->
 
 Chaque action bénéficie d’un financement identifié par le programme support. Cette structuration du programme assure la lisibilité et la transparence des flux budgétaires et financiers.
 
@@ -1995,12 +1933,10 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 71 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2037,7 +1973,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2072,7 +2007,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 73 -->
 
 <!-- tableau id=p073-t226 pages=73 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2089,7 +2023,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2109,7 +2042,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -2139,7 +2071,6 @@ Les deux premières actions représentent 98 % des crédits du programme. La d�
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2175,7 +2106,6 @@ De même, l’article R. 150 du code précité prévoit que la concession de la
 Le montant annuel du traitement d’un médaillé militaire est de 4,57 €.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
 Au 31 décembre 2018, 126 991 légionnaires et médaillés militaires percevaient un traitement sur 199 375 personnes susceptibles de le percevoir. Chaque année, environ 3 000 personnes sont distinguées de la Légion d’honneur, un tiers à titre militaire, deux tiers à titre civil. Il est à noter qu’un grand nombre d’ayants droit de la Légion d’honneur ne demandent pas leur traitement et, parmi ceux qui le font, nombreux sont ceux qui le reversent à la société d’entraide des membres de la Légion d’honneur.
 
@@ -2213,7 +2143,6 @@ L’essentiel des tâches de préparation et d’instruction administrative et m
 Au 31 décembre 2018, le nombre de pensions militaires d’invalidité en paiement s’élevait à 206 676. Le service des retraites de l’État a concédé 3 273 nouvelles pensions militaires d’invalidité et de victimes de guerre en 2018. Sur cette base, les dépenses 2020 sont estimées à 911,6 M€. La prévision suit une tendance baissière eu égard à la diminution du nombre de bénéficiaires (effet « volume ») et au fait que les effectifs sortants du dispositif (décès) sont majoritairement atteints des pathologies les plus lourdes et donc titulaires des pensions les plus élevées (effet « prix »).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le programme n° 169 « Reconnaissance et réparation en faveur du monde combattant » (mission « Anciens combattants, mémoire et liens avec la Nation »), à l’action « Administration de la dette viagère », intègre les crédits nécessaires au financement des pensions militaires d’invalidité et des victimes de la guerre.
 
@@ -2257,7 +2186,6 @@ Si ce régime, pour certains aspects de son fonctionnement, est proche de celui 
 - comme pour le régime des fonctionnaires, la rémunération servant de base au calcul est celle des six derniers mois d’activité ; les règles de réversion sont également les mêmes que pour les fonctionnaires.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
 Ce régime bénéficie, au 31 décembre 2018, à 891 personnes. Pour 2020, la prévision de dépense atteint 16 M€.
 
@@ -2301,7 +2229,6 @@ Ce dispositif est clos depuis le 20 décembre 2014 par l’article 52 de la loi 
 Au 30 juin 2019, 4 796 allocations de reconnaissance et 975 allocations viagères  étaient en paiement par l’Office national des anciens combattants (ONAC), contre, respectivement, 4 990 et 810 au 31 décembre 2018. Sur cette base, le montant des crédits prévisionnels pour le paiement des allocations en 2020 est estimé à 18,6 M€.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Depuis l’année 2014, le programme n° 169 « Reconnaissance et réparation en faveur du monde combattant », placé sous la responsabilité du ministre des armées, intègre les crédits nécessaires au financement de ces dépenses et depuis le 1er janvier 2015, l’ONAC prend à sa charge le paiement des allocations, pour le compte de l’État.
 
@@ -2343,7 +2270,6 @@ Afin de financer ces pensions (9 pensionnés au 31 décembre 2018, 8 en prévisi
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 81 -->
 
 ### ACTION n° 06 0,8%
 
@@ -2394,7 +2320,6 @@ Depuis le 1er janvier 2014, l’action 13 du programme n° 161 « Sécurité 
 - d’allocations sur-complémentaires de retraite : à la suite de la dissolution de l’office, les agents ont été affiliés au régime de retraite complémentaire ARRCO. Certains agents, âgés d’au moins 55 ans, ont été mis en position spéciale. À ce titre, l’arrêté du 26 juin 1980 a admis les anciens agents non-journalistes de l’ORTF placés en position spéciale au bénéfice des prestations viagères de retraite « sur-complémentaire » prévues par l’Institution paritaire de retraites interprofessionnelle des salariés (IPRIS) et ce à compter du 1 er janvier 1976. Ce même arrêté a prévu que ces prestations seraient liquidées et payées par l’association pour la prévoyance collective (APC). Une convention établie entre l’État et l’APC a fixé les tâches confiées à l’APC pour le compte de l’État, ainsi que les dispositions financières. Au 1 er juillet 2019, 58 allocataires bénéficiaient de ce dispositif contre 65 en date du 31 décembre 2018. La prévision de dépense pour 2020 s'élève à un peu moins de 100 000 €.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le financement de ces deux catégories de pensions s’effectue à partir de crédits inscrits à l’action 7 du programme n° 195 « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite ».
 

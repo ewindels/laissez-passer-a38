@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2015 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -122,12 +119,10 @@ Conformément à la loi de programmation des finances publiques citée plus haut
 A partir d’une concertation approfondie menée entre les mois de juin 2013 et mai 2014, deux documents ont été établis : - la « stratégie DILA 2014-2017 » qui définit un certain nombre d’axes stratégiques ; - le plan stratégique 2014-2017 qui présente les diverses actions à mettre en œuvre pour mener à bien cette stratégie. Parmi les principaux axes de la « stratégie DILA 2014-2017 » figure la modernisation du secteur de l’imprimerie avec l’annonce faite par le secrétaire général du Gouvernement, dans sa note du 6 février 2014, de l’arrêt programmé de la publication au format papier du Journal Officiel et des publications régaliennes au 1er janvier 2017. Ce plan vise également à améliorer l’efficience des autres missions traditionnelles de la DILA afin de mieux répondre aux nouvelles attentes de ses interlocuteurs par différentes évolutions telles que : - la modernisation du site Légifrance ; - l’amélioration de la performance du service d’appel 3939 ; - l’extension de l’offre multicanal de renseignement administratif ; - le développement de la transparence économique et financière ; - la transition numérique de l’éditeur La Documentation française ; - la réduction des coûts. En outre, la stratégie de la DILA poursuit l’objectif de devenir un opérateur-clé de l’administration numérique par une participation accrue à la modernisation de l’Etat : - en contribuant au développement des démarches en ligne ; - en affirmant son rôle de fournisseur de services informatiques ; - en développant le métier d’opérateur de données ; - en modernisant l’offre de services publics en ligne. Par ailleurs, la DILA s’est engagée dans un vaste programme immobilier sur la période 2015-2017 en y intégrant notamment : - la fermeture du site du quai Voltaire et la relocalisation des agents et de la librairie de la DILA ; - le déménagement des agents situés à la Tour Mirabeau et leur implantation sur le site de Ségur.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 9 -->
 
 Ce programme fait actuellement l’objet d’une étude dont les conclusions seront rendues au mois d’octobre prochain. Dans le cadre du projet de loi relatif à l’adaptation de la société au vieillissement, la caisse nationale de solidarité et d’autonomie (CNSA) a souhaité mettre en place un portail internet et un numéro unique d’appel national pour assurer l’information et l’orientation des personnes âgées et leurs proches. Dans ce but, la DILA, dont les compétences spécifiques nécessaires sont reconnues par la gestion du « 3939 – Allô Service Public », a été retenue. Des crédits, versés par fonds de concours en provenance de la CNSA, abondent à cette fin le budget annexe des publications officielles et information administrative. Enfin, la structure budgétaire du budget annexe a fait l’objet d’un remaniement profond à compter de 2015 pour tenir compte des modalités de gestion constatées depuis la fusion des anciennes direction des Journaux officiels et direction de la Documentation française intervenue en 2011 et permettre plus de visibilité et de souplesse notamment dans la gestion des crédits afférents aux dépenses de personnels, et une fongibilité accrue entre les crédits de fonctionnement et d’investissement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission TABLEAU D’ÉQUILIBRE PLF 2015 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -172,7 +167,6 @@ Ce programme fait actuellement l’objet d’une étude dont les conclusions ser
 [^2]: 2 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 11 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -217,7 +211,6 @@ Total recettes nettes du budget annexe 214 650 000 205 380 000 -9 270 000
 Total recettes nettes y.c. FDC et ADP 214 650 000 205 973 328 -8 676 672
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2015 -->
 
 <!-- tableau id=p012-t113 pages=12 -->
 |  | PLF 2013 | Exécuté 2013 | PLF 2014 | Prévisions 2014 (révisées) | PLF 2015 |
@@ -251,7 +244,6 @@ Total recettes nettes y.c. FDC et ADP 214 650 000 205 973 328 -8 676 672
 Comme les années précédentes, il convient de distinguer pour 2015 d’une part, les prévisions des recettes d’annonces, et d’autre part, les prévisions des autres recettes. Les recettes d’annonces, qui proviennent des redevances perçues pour la publication d’annonces légales telles que : - les annonces des associations ; - les annonces des marchés publics (BOAMP) ; - les annonces légales et obligatoires (BALO) ; - les annonces civiles et commerciales (BODACC) ; - les annonces du Journal Officiel-Lois et Décrets (JOLD)
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2015 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 13 -->
 
 Les prévisions de recettes d’annonces s’appuient largement pour 2015 sur l’analyse des résultats de 2013 comme le montre le tableau ci-dessus.
 
@@ -274,7 +266,6 @@ Les prévisions 2015 pour les autres recettes reposent également sur les résul
 En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -292,7 +283,6 @@ En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -317,7 +307,6 @@ En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -351,7 +340,6 @@ En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -381,7 +369,6 @@ En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -400,7 +387,6 @@ En conséquence, ces prévisions s’élèvent à 13,7 M€ pour 2015.
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Édition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -415,7 +401,6 @@ Jusqu’en 2014, le programme 623 « Édition et diffusion » du budget annexe �
 [^1]: 1 Nouvelle appellation à compter de 2015
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 623 Édition et diffusion 21 -->
 
 Le programme 623 développe et enrichit également le portail internet de l’administration française, Service-Public, qui facilite l’accès à tous les sites internet de la sphère publique et permet aux citoyens de connaître leurs droits et obligations et de faciliter leurs démarches administratives quotidiennes. Il assure en outre le service de renseignements téléphoniques Allo 39-39 et facilite l’accès à la vie publique et au débat public avec ses services et publications sur les questions politiques économiques et sociales. Par ailleurs, ce programme a pour vocation de moderniser la diffusion légale et de rechercher toujours plus d’efficacité dans la contribution à l’information administrative et la qualité de l’accès au débat public. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -438,7 +423,6 @@ Le programme 623 développe et enrichit également le portail internet de l’ad
 ### INDICATEUR 2.5 Contribution au développement de l’accès des PME à la commande publique
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -467,7 +451,6 @@ Mode de calcul : L’indicateur restitue la moyenne des résultats mensuels sur 
 Commentaires : La volonté du gouvernement d’élargir et d’améliorer l’accès des entreprises à la commande publique conduit la DILA à de nouveaux développements de ce site.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Édition et diffusion 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -498,7 +481,6 @@ Commentaires : L’enquête statistique auprès des usagers est menée tous les 
 Le taux de satisfaction des visiteurs pour la prévision 2014 est celui issu de l’enquête réalisée en 2012. La nouvelle enquête étant prévue pour la fin 2014, les prévisions de 2015 à 2017 reposent sur une éventuelle modification à la baisse du taux de satisfaction compte tenu des changements importants à venir qui risquent de perturber momentanément les repères habituels de navigation des usagers. En effet, dans le cadre du partenariat conclu avec le secrétariat général à la modernisation de l’action publique (SGMAP), un projet de repositionnement de « Service-Public.fr » est en cours, incluant une refonte du parcours proposé aux usagers dans l’accès aux informations et aux démarches administratives, ainsi que la mise en œuvre de nouveaux services en ligne, en lien avec d’autres administrations. En mettant en avant d’autres sites publics pour accomplir ces démarches, le projet pourrait avoir pour conséquence de ralentir le rythme de progression antérieure du nombre de visites. Même si ce travail de « refonte » vise à produire un site plus efficace pour l’usager à l’horizon 2015, il n’en reste pas moins que l’environnement numérique de ce site se construira sur une base plus étroite comprenant des usages et des accès nouveaux à l’information administrative et aux démarches en ligne. En effet, le développement de l’open data et du big data permettra une diversification du mode de transmission de l’information vers l’usager, ou des usagers et des entreprises vers l’administration, sans passer systématiquement par un site internet unique. Notamment, le programme « Dites-le nous une fois » permettrait de mutualiser entre collectivités publiques les données communiquées à l’une d’entre elles.  Les prévisions du nombre de visites de 2015 à 2017 tiennent compte des conséquences de cette évolution. Toutefois, l’utilité du site pour les usagers est confirmée et la notoriété du site reste importante.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### OBJECTIF n° 2 : Optimiser la production et la diffusion des données
 
@@ -528,7 +510,6 @@ Au dénominateur : nombre annuel de visites sur chaque site, mesuré via l’app
 1) Le coût unitaire de la visite sur « Légifrance » s’appuie sur un partage équilibré des charges de production des informations entre le site internet et le Journal officiel imprimé ; ce partage est stable depuis la modification de l’indicateur en 2010. En effet, le site Légifrance n’est plus un « produit dérivé » du JO papier, mais un produit internet à part entière. La répartition des coûts directs et indirects est ainsi plus équilibrée. Le coût unitaire de la visite sur Légifrance a été moins élevé que prévu en 2013 (0,20 €) grâce à la maîtrise des coûts (19,6 M€), à la modération des investissements informatiques et à la progression du nombre de visites (+17 %, à plus de 98 millions). Les prévisions pour 2014 (révisée), 2015 (initiale) et 2017 (nouvelle année cible) tiennent compte des résultats constatés, d’une part, et d’investissements supplémentaires en cours ou en projet pour ces 3 années. Plusieurs améliorations sont nécessaires, notamment en termes d’accessibilité, ainsi que des mises à niveau indispensables pour la sécurité du site. Le coût unitaire devrait cependant rester inférieur ou égal à 0,25 €, si la progression du nombre de visites (98,6 millions en 2013) se poursuit pendant ces 3 années, pour atteindre ou dépasser 120 millions de visites en 2017.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Édition et diffusion 25 -->
 
 2) Le coût unitaire de la visite sur « Service-Public » s’appuie sur les coûts complets (directs et indirects) du portail (cf. supra), y compris ceux des personnels qui contribuent à la conception, la production et la diffusion, soit environ 4,1 M€ en 2013. Le coût unitaire a diminué sensiblement en 2013 (2 centimes seulement) sous le double effet de la diminution des dépenses informatiques et de la forte progression des visites, qui ont dépassé le chiffre de 215 millions (contre 145 millions en 2012). Les investissements augmentent à nouveau en 2014 et devraient progresser en 2015 et 2016 avec des dépenses de support logistique à mon.service-public, de mise à niveau technique du site, d’amélioration des contenus et de modernisation des démarches en ligne, en partenariat avec le SGMAP. La DILA est partie prenante dans plusieurs orientations ministérielles en faveur de la simplification, tant pour les entreprises que pour les particuliers (« Dites-le nous une fois » ; « Mes démarches en ligne »). Malgré l’augmentation des dépenses (dont une part de dépenses de personnel, suite au transfert de 12 agents SGMAP), la prévision du coût unitaire est révisée à 3,5 centimes par visite pour 2014, grâce à la progression de la fréquentation enregistrée en 2013 et début 2014. La prévision pour 2015 est relevée à 4 centimes, du fait - principalement – d’un étalement des dépenses initialement prévues. La cible 2017 est fixée à 5 centimes par visite, mais le budget prévisionnel 2017 imputable au site Service-Public et aux démarches en ligne n’est pas encore arrêté. Des formules de mutualisation de la collecte des données personnelles avec d’autres collectivités publiques (et de mutualisation des coûts de gestion) sont étudiées actuellement, tandis que se développent de nouveaux usages.
 
@@ -555,7 +536,6 @@ Commentaires : Le renouvellement du marché avec un prestataire, sur le niveau 1
 Le coût unitaire a augmenté en 2013 à 5,20 euros sous le triple effet d’une hausse annuelle des tarifs du prestataire dans le cadre du marché de réponses de 1er niveau (renseignements standards), de dépenses supplémentaires supportées pour l’enrichissement et la maintenance de la base de connaissance et, au centre interministériel de Metz (niveau expert), pour la documentation juridique en ligne des téléconseillers, et enfin de la baisse du nombre d’appels traités. La prévision 2014 s’appuie sur une hypothèse de stabilisation du coût unitaire. A partir de 2015, les prévisions tiennent compte du renouvellement du marché qui pourrait engendrer une augmentation du coût des prestations et des frais de mise en service de la solution technique. Par ailleurs, l’objectif du service du renseignement téléphonique du 39-39 n’étant pas de chercher à accroître le nombre d’appels mais plutôt de privilégier la qualité du service rendu, des investissements pour le développement qualitatif sont à prévoir d’ici 2017, ce qui aurait pour conséquence de faire augmenter le coût unitaire. Enfin l’extension des appels transmis par les préfectures s’accompagnera de coûts supplémentaires pour la DILA.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 2.3 : Coût moyen de la page imprimée
 
@@ -602,7 +582,6 @@ Mode de calcul : L’indicateur comprend au numérateur le chiffre d’affaires 
 Commentaires : Les publications des autres administrations, dont la commercialité ne dépend pas de la DILA, ne sont pas prises en compte.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Édition et diffusion 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -633,7 +612,6 @@ Commentaires : Ce nouvel indicateur répond indirectement à la recommandation d
 Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de croître. La cible 2017, d’ouvrir 135 000 comptes d’entreprises sur le site du BOAMP.fr - qui reçoit chaque année plus de 200 000 annonces de marchés publics -, est en lien avec l’intérêt croissant des PME et TPE pour les appels d’offre. Cette cible correspondrait à un taux élevé de notoriété et d’utilisation du site par les entreprises.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -660,7 +638,6 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS Programme n° 623 Édition et diffusion 29 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -691,7 +668,6 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2015 -->
 
 ### ACTION n° 02 : Information administrative, édition publique et promotion (libellé modifié)
 
@@ -722,7 +698,6 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS Programme n° 623 Édition et diffusion 31 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -751,7 +726,6 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -766,7 +740,6 @@ Le nombre de comptes ouverts depuis 2012, soit 62 900 à fin 2013, ne cesse de c
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 623 Édition et diffusion 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -829,7 +802,6 @@ Totaux 64 069 015 29 571 975 16 741 755 13 022 362
 La majeure partie des engagements réalisés par la DILA concerne des engagements annuels. Cependant, l’année 2015 est marquée par une refonte de l’organisation budgétaire prévoyant notamment le regroupement de l’ensemble des dépenses de sous-traitance SACI-JO sur le programme 624, la répartition entre programme n’est pas homogène. Ainsi, sur le programme 623, qui supportera en 2015 l’essentiel des dépenses de fonctionnement courant et la totalité des dépenses d’investissement, 54 % des AE nouvelles en 2015 devraient être couvertes par des paiements en 2015. Par ailleurs, il faut signaler l’impact du transfert des crédits en AE et CP du programme 624 vers le programme 623. Ce transfert, estimé à 28 676 855 € en AE et 25 244 128 € en CP, est destiné à couvrir les besoins relatifs au regroupement des dépenses liées au coût de production (4 180 000 € en AE et CP), aux dépenses de fonctionnement informatiques (14 996 855 € en AE et 11 279 128 € en CP) et aux investissements (9 500 000 € en AE et 9 785 000 € en CP) sur le programme 623.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -863,7 +835,6 @@ L’action 1 « Diffusion légale » concentre les dépenses liées à la diffus
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 623 Édition et diffusion 35 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -872,12 +843,10 @@ L’action 1 « Diffusion légale » concentre les dépenses liées à la diffus
 L’action 2 « Information administrative, édition publique et promotion » concentre les activités de productions éditoriales et d’informations incluant le renseignement  téléphonique effectué dans le cadre totalement rénové du centre interministériel d’appels de Metz ainsi que les activités de gestion des ventes et de promotion. A ces activités s’ajoutent celles d’impression, de maintenance technique et de logistique immobilière ainsi que les dépenses informatiques. Le montant total des achats et services extérieurs de l’action 2 du programme 623 est de 58 513 504 € en AE et de 45 090 498 € en CP. Le renouvellement du marché de prestations d’opérateur de téléphonie pour le dispositif « 3939 Allo Service public » doit être réalisé en 2014. Le service interministériel « 3939 Allô service public », opéré par la DILA, est un service public unique, service à valeur ajoutée de renseignement administratif, d’orientation pour tous, de renseignement pour les questions généralistes des préfectures, d’envois de documents électroniques sur Smartphones et tablettes ainsi que d’opérations spéciales. Un nouveau marché sur la prestation d’appels du premier niveau débutera le 1er janvier 2015. Pour 2015, le coût de la prestation est estimé à 8 000 000 € en AE et 4 750 000 € en CP. De plus, dans le cadre de la convention liant à la DILA à la Caisse nationale (CNSA), la plateforme téléphonique sera également chargée de l’information des personnes âgées. Le coût est estimé à 351 000 € en AE et CP et sera remboursé par la CNSA à la DILA par voie de fonds de concours. Afin d’assurer une bonne qualité des prestations du centre d’appels, les coûts relatifs à la messagerie, à la formation des télé-conseillers et à la gestion des appels mystères sont de 427 000 € en AE et CP. Le secteur des impressions est caractérisé par 3 principaux postes de dépenses : les achats de papiers, la sous-traitance d’impression et les frais postaux. Les achats de papiers d’impression sont estimés à 2 000 000 € en AE et 1 500 000 € en CP auxquels s’ajoutent les emballages à 65 000 € en AE et CP. Par ailleurs, les travaux de sous-traitance d’impression sont prévus à hauteur de 1 200 000 € en AE et en CP et les prestations diverses à 150 000 € en AE et CP. Enfin, les frais postaux sont estimés à 1 600 000 € en AE et CP. Enfin, le coût des achats de plaques d’impression offset et de produits associés (encres, vernis, solvants…) est estimé à 494 000 € en AE et CP. Le budget alloué au département de la maintenance et travaux pour la réalisation de ses travaux est de 5 425 200 € en AE et 4 415 200 € en CP. Les principaux postes concernent la maintenance des matériels de production et les travaux d’entretien et de réparation pour 2 897 000 € en AE et 2 047 000 € CP, les dépenses de fluides (eau, d’air comprimé, d’électricité, de chauffage urbain et de gaz) pour 1 400 000 € en AE et en CP, la location de machine outil pour 510 000 € en AE et CP et la formation pour 100 000 € en AE et CP. Depuis 2014, la DILA participe, en collaboration avec les greffiers des tribunaux de commerce et la presse, à la création du groupement d’intérêt public « plateforme de publicité légale des entreprises » (PPLE) qui consiste en la réalisation d’un portail public donnant accès à l’ensemble des informations légales sur les entreprises (création, modification et vie des entreprises). En 2015, un budget de 114 000 € en AE et en CP est alloué. Il est également prévu 10 000 € de CP pour les charges de fonctionnement à financer dans le cadre de la convention avec le service interministériel des examens et concours (SIEC) qui héberge le centre informatique de la DILA. Concernant les dépenses informatiques, le budget se scinde principalement en 4 postes : - l’hébergement des sites pour 9 434 000 € en AE et 7 514 000 € en CP ; - la maintenance des applications pour 7 108 000 € en AE et 5 366 400 € en CP ; - la maintenance des infrastructures réseaux pour 800 000 € en AE et 430 000 € en CP ; - la maintenance du matériel d’exploitation pour 1 000 000 € en AE et 704 000 € en CP ; A ces dépenses, s’ajoutent celles relatives à la téléphonie et internet qui sont estimées à 657 000 € en AE et CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 De plus, de nouveaux projets concernant notamment la transparence économique, la chaine régalienne et l’information administrative, et  pour lesquels une assistance à maitrise d’ouvrage sera réalisée, sont prévus pour 1 000 000 € en AE et 220 000 € en CP. Il convient également de mentionner la poursuite du projet de simplification commune et opérationnelle des processus (SCOP) destiné à doter la DILA d’un outil de gestion budgétaire et comptable performant et dont la mise en place est reportée au 1er janvier 2016. Pour cela, un budget de 2 400 000 € en AE et 1 120 997 € en CP est prévu. Enfin, les autres dépenses informatiques concernent les études, les prestations de maitrise d’ouvrage ou encore la documentation pour un total 1 145 704 € en AE et 323 000 € en CP. La gestion des sites internet est assurée par le département des produits et services numériques qui dispose d’un budget de 2 709 700 € en AE et 1 502 700 € en CP. Ce budget regroupe essentiellement des prestations graphiques (680 000 € en AE et 230 000 € en CP), des prestations de mise aux normes (750 000 € en AE et 300 000 € en CP) ou les travaux de maintenance des applications ou des sites (620 000 € en AE et 243 000 € en CP). Il prévoit également le renouvellement du marché relatif à l’acquisition d’un service de plateforme de dématérialisation des marchés publics pour 330 000 € en AE et CP. Le coût relatif aux enquêtes de satisfaction des sites internet est de 100 000 € en AE et 60 000 € en CP. Le département des centres documentaires dispose d’un budget prévisionnel de 220 000 € en AE et CP pour les abonnements de l’ensemble de la DILA et de 35 000 € en AE et CP pour la promotion (Europe Direct pour 20 000 € et foires et expositions pour 15 000 €). De plus, la gestion du fonds documentaire devrait coûter 5 000 € en AE et 9 000 € en CP. Enfin, les autres dépenses concernent la maintenance du logiciel CADIC et du lecteur reproducteur et les frais de reliures d’ouvrages abîmés pour un coût total de 24 500 € en AE et CP. Le budget de fonctionnement alloué en 2015 au centre d’appel d’interministériel (CAI) de Metz est de 251 100 € en AE et CP. Le CAI dispose en effet d’un budget propre pour les dépenses de fluides (61 300 €), d’achats documentaires (104 000 €) ou encore le nettoyage des locaux (72 200 €). Les autres dépenses du département concentrent les fournitures diverses (4 500 €) les contrats d’entretien (1 800 €), les frais de mission réception (4 000 €), les carburants pour véhicules (1 500 €) et les frais postaux (1 800 €). Depuis 2012, l’activité de distribution est externalisée permettant à la DILA « éditeur » de se rapprocher du standard de  la profession et des modalités retenues par d’autres éditeurs publics de référence (Bibliothèque nationale de France, Centre des monuments nationaux, Musée du quai Branly…). La gestion matérielle de la vente par correspondance et une partie du service après-vente afférente a ainsi été confiée à la société STACI qui assure de ce fait des prestations logistiques relatives à la réception, à l’entreposage, au stockage, à la préparation de commandes, à l’expédition et à la livraison d’ouvrages de la DILA. Le coût des prestations est estimé à 1 000 000 € en AE et CP pour 2015. De plus, la vente des ouvrages dans le réseau des libraires est également externalisée puisque confiée à Flammarion dans le cadre d’un contrat de dépôt vente complété d’un contrat de mandat. Cependant, la DILA demeure à tout moment propriétaire des ouvrages livrés au distributeur et mis en dépôt chez ce dernier jusqu’à la vente définitive des ouvrages par ses revendeurs au client final. Le distributeur n’est donc jamais propriétaire des ouvrages. Les frais de distribution en librairie sont de 280 000 € en AE et en CP. Le coût des achats d’ouvrages destinés à la revente est de 113 500 € en AE et en CP dont 70 000 € destinés à la librairie du quai Voltaire. Les actions promotionnelles et campagnes publicitaires sont de 1 200 000 € en AE et 1 100 000 € en CP. Elles consistent essentiellement en prestations de conseils média, d’achats d’espaces publicitaires et de montages de partenariats médias pour les campagnes d’intérêt général ou d’informations gouvernementales. S’ajoute à ces actions, la sous-traitance de promotion et diffusion estimée à 290 000 € en AE et 160 000 € en CP. Elle prévoit diverses prestations telles que le routage d’e-mails ou la création de bannières internet et courriels HTML pour la mise en ligne sur les sites de DILA ou d’autres sites (partenaires ou insertions payantes) permettant d’assurer la promotion des produits de la DILA. Par ailleurs les frais de colloques et de séminaires sont de 20 000 € en AE et CP. Pour la librairie du quai Voltaire, les achats d’ouvrages destinés à la revente sont estimés à 150 500 € en AE et 130 000 € CP sur 2015. Enfin, depuis l’exercice 2013, certaines rémunérations des attachés commerciaux sont exécutées en fonctionnement. Ainsi, le montant alloué pour cette dépense en T3 en 2015 est de 170 000 € en AE et en CP. Le budget consacré aux études et recherches est de 100 000 € en AE et 60 000 € en CP. De plus, 50 000 € de CP sont prévus pour la plateforme de formation en ligne. Les autres services divers sont de 250 000 € en AE et 70 000 € en CP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 623 Édition et diffusion 37 -->
 
 ### IMPÔTS, TAXES ET VERSEMENTS ASSIMILÉS
 
@@ -894,7 +863,6 @@ D’un montant total de 4 075 700 € en AE et en 2 802 167 € en CP, ce poste 
 En 2015, dans le cadre de la refonte des programmes du BAPOIA, les dépenses d’investissement sont entièrement programmées sur l’action 2 du programme 623. Les opérations concernent principalement les projets immobiliers, d’amélioration de l’outil de production ou informatiques de la DILA. En matière de gestion immobilière, il est notamment prévu la poursuite de la restructuration du hall de l’accueil du site Desaix, la fiabilisation du courant électrique et la modernisation des ascenseurs. Les nouveaux projets concernent essentiellement le ravalement de façade et la modification de l’ex-librairie. En termes d’outil de production, les opérations consistent essentiellement l’acquisition de matériels ou en la réalisation de travaux destiné à améliorer la production. Par ailleurs, concernant les projets informatiques, des opérations portant sur la refonte des sites internet (service-public.fr, legifrance.gouv.fr, site JO) sont prévus. Ils sont destinés à moderniser et à améliorer ces sites en vue d’une utilisation plus optimale et plus simple des usagers. Les autres projets informatiques regroupent les opérations relatives à l’infrastructure ou aux évolutions des applications. Enfin, il convient de mentionner la poursuite du projet de simplification commune et opérationnelle des processus (SCOP) qui permettra à la DILA de se doter d’un outil de gestion intégré regroupant l’ensemble des processus des dépenses et des recettes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p038-t113 pages=38 -->
 | Libellé | AE | CP |
@@ -943,7 +911,6 @@ En 2015, dans le cadre de la refonte des programmes du BAPOIA, les dépenses d�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 623 Édition et diffusion 39 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -977,7 +944,6 @@ Le programme 624 constitue un programme de soutien au seul programme de politiqu
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 ANALYSE DES COÛTS PLF 2015 -->
 
 ### OBSERVATIONS
 
@@ -1000,7 +966,6 @@ Le schéma de déversement analytique du programme 623 de la mission « Publicat
 La répartition des crédits entre actions du programme 623 passe respectivement de 15 % pour l’action 01 et 85 % pour l’action 2 avant déversement à 25 % et 75 % après déversement. 9 % des crédits directs de l’action 02 sont déversés sur l’action 01 qui augmente de 51 %. L’action 01 ne comporte pas de coûts hors production, ces derniers étant affectés exclusivement à l’action 02 27 % des crédits indirects du programme 624 sont affectés à l’action 01 et 73 % à l’action 02. Cette ventilation représente 280 % des crédits directs pour l’action 01 et 132 % des crédits directs pour l’action 02. Cette tendance s’explique par les dépenses de l’action 04 du programme 624 (correspondant au paiement des prestations de production à la SACI JO) qui sont déversées pour 48 % sur l’action 01 et 52 % sur l’action 02, ces déversements représentant respectivement 150 % des crédits directs de l’action 01 et 28 % des crédits directs de l’action 02.
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1019,7 +984,6 @@ La répartition des crédits entre actions du programme 623 passe respectivement
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1034,7 +998,6 @@ A compter de 2015, le programme 624 « Pilotage et ressources humaines2 » prév
 [^2]: 2 Libellé modifié
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2015 PROJET ANNUEL DE PERFORMANCES Programme n° 624 Pilotage et ressources humaines 43 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1051,7 +1014,6 @@ A compter de 2015, le programme 624 « Pilotage et ressources humaines2 » prév
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1106,7 +1068,6 @@ Mode de calcul : Au numérateur, les effectifs gérants et au dénominateur les 
 Commentaires : Tandis que l’effectif gérant a diminué de 25,8 ETPT en 2012 à 24 ETPT en 2013, il est tenu compte de la moyenne du nombre de fiches de paie établi chaque mois pour l’effectif géré.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et ressources humaines 45 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1139,7 +1100,6 @@ La prévision du ratio 2015 (3,90 %) s’appuie sur le maintien de l’effectif 
 Cet objectif a été fixé par le secrétaire général du gouvernement en novembre 2008, avant la fusion des deux directions. Les principales étapes ont été : - l’ouverture du centre d’appel téléphonique à Metz à l’automne 2009, en remplacement des 9 centres interministériels de renseignement administratif installés en région ; - l’installation de 120 agents avenue de Ségur fin 2010 et la fermeture du site d’Aubervilliers en 2011 ; - les travaux immobiliers destinés à l’implantation de la nouvelle rotative rue Desaix en 2011 et 2012 ; - la rénovation progressive et la mise aux normes de surfaces importantes rue Desaix et la création d’une nouvelle salle informatique (ouverte fin 2012) ; - le redéploiement fonctionnel d’effectifs entre les sites en 2013 en préparation de la fermeture du site Ségur ; - l’installation à l’automne 2013 d’environ 80 personnes dans des locaux loués Tour Mirabeau, à proximité du site Desaix, pendant la durée des travaux sur le site ministériel Ségur.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2015 -->
 
 ### INDICATEUR 2.1 : Efficience de la gestion immobilière
 
@@ -1180,7 +1140,6 @@ Commentaires : Les coûts d’entretien ont progressé en 2013 en raison d’une
 Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées indiquées ci-dessus. Cependant, une augmentation des surfaces de bureau est prévue en 2015 (reconversion de l’ancienne salle informatique). La DILA compte 12 agents supplémentaires – transférés du SGMAP – depuis janvier 2014. Le ratio SUN par poste de travail devrait cependant augmenter légèrement d’ici la fin 2014 (à 11,14 m2), en raison de la baisse nette des effectifs (-6) travaillant dans des bureaux en fin d’année (environ 828 personnes, y compris les agents mis à disposition à Metz et des agents de la SACI-JO). Il augmenterait à 11,43 m2 en 2015 en raison des baisses d’effectif prévues (-18 agents) et de la reconversion en bureaux évoquée ci-dessus. La cible SUN bureaux de 11,25 m2 pour 2017 s’appuie sur une probable réduction de l’espace occupé par personne sur le nouveau site Ségur (selon l’étude préliminaire). Les travaux de rénovation de ce site sont pilotés par la direction des services administratifs et financiers (DSAF) pour l’ensemble des services du Premier ministre. La DILA devra y installer une part importante de ses services à l’issue des travaux, pour pouvoir regrouper ses effectifs sur 3  sites (au lieu de 4) ; ce qui permettrait la vente du site du quai Voltaire. Les ratios d’entretien courant et d’entretien lourd dépendront en 2014 et 2015 de la planification et de l’étalement des travaux prévus ; ils sont tendanciellement en baisse par rapport à 2013. L’installation d’une partie du personnel dans des locaux rénovés avenue de Ségur à l’horizon 2017 permet d’envisager cette année-là une diminution des ratios correspondants. Il n’y a pas de travaux structurants prévus – à charge de la DILA - dans les 3 prochaines années.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS Programme n° 624 Pilotage et ressources humaines 47 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1211,7 +1170,6 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2015 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -1246,7 +1204,6 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS Programme n° 624 Pilotage et ressources humaines 49 -->
 
 ### ACTION n° 02 : Promotion et distribution des publications
 
@@ -1264,7 +1221,6 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2015 -->
 
 ### ACTION n° 03 : Dépenses de personnel
 
@@ -1280,7 +1236,6 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2015 PRÉSENTATION DES CRÉDITS Programme n° 624 Pilotage et ressources humaines 51 -->
 
 ### ACTION n° 04 : Convention Etat - Société anonyme de composition et d’impression des journaux officiels (nouveau)
 
@@ -1296,7 +1251,6 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2015 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1327,7 +1281,6 @@ Les prévisions 2014 (révisées) s’appuient sur les surfaces stabilisées ind
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 624 Pilotage et ressources humaines 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1362,7 +1315,6 @@ Précisions méthodologiques
 Le plafond d’emplois pour 2015 de la direction de l’information légale et administrative est arrêté à 782 ETPT, il intègre l’effet d’un schéma d’emplois de -1 ETPT, une correction technique de -48 ETPT correspondant à un ajustement de cohérence entre effectifs réels et budgétaires et une mesure de périmètre de +2 ETPT en lien avec la mission relative à l’autonomie confiée par la CNSA.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p054-t137 pages=54 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1429,7 +1381,6 @@ Le schéma d’emploi est fixé à -1 ETP au titre de l’effort de restructurat
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 624 Pilotage et ressources humaines 55 -->
 
 Le montant des dépenses hors plafond est constitué du détail suivant : - les cotisations versées aux caisses de pension pour les personnels ex-DJO pour 11 147 000 € ; - les allocations et indemnités versées dans le cadre du plan CAAPAT pour 2 131 674 € ; - les indemnités de chômage pour 450 000 € ; - le coût des attachés commerciaux pour 110 000 € ; - les rémunérations versées aux collaborateurs extérieurs pour 50 000 € ; - les versements effectuées auprès des mutuelles et caisses de prévoyance pour 783 711 € ; - la participation de l’employeur à l’effort de construction pour 130 000 € ; - la provision pour indemnités de licenciement pour 150 000 € ; - les dépenses d’action sociale pour 50 000 € ; - la mise à disposition au CIRA de Metz 250 000 €; - les dépenses de tutorat pour 100 000 € ; - la rémunération des stagiaires pour 50 000 €. Le coût total de ces dépenses, auxquelles s’ajoutent les dépenses placées sous plafond d’emplois estimées à 59 369 571 €, atteignent 15 402 385 €. Le montant total des dépenses de personnel est de 74 771 956 €.
 
@@ -1452,7 +1403,6 @@ Le montant des dépenses hors plafond est constitué du détail suivant : - les 
 Les statuts représentés à la DILA (public et privé) s’accompagnent, à l’instar de ce qui est observé en matière de mesures générales, de dispositifs d’avancement mixtes, les uns liés aux dispositifs statutaires des diverses catégories de titulaires représentées (attachés, secrétaires administratifs …), d’autres à l’application des accords collectifs et conventions collectives de la presse (grilles d’avancement ou de qualifications, ancienneté …) La spécificité de la DILA est de combiner l’application des augmentations de la valeur du point indiciaire de la fonction publique, applicable à ses personnels titulaires et contractuels de droit public avec les augmentations prévues dans le cadre des conventions collectives de la presse quotidienne, dont relèvent les personnels contractuels de droit privé de l’ex-direction des Journaux Officiels. Pour 2015, sans information concernant des éventuelles mesures générales, 400 000 € ont été provisionnés sur ce programme.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p056-t135 pages=56 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1518,7 +1468,6 @@ Total
 [^631]: 631 890 Pour 2015, la participation de DILA aux frais de restauration des agents des sites de Mirabeau et du quai Voltaire s’élève à 235 000 €. Par ailleurs, sont subventionnées, pour leurs actions au sein de la DILA, les associations suivantes : - la commission de gestion des œuvres sociales (CGOS) pour 378 000 € ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 624 Pilotage et ressources humaines 57 -->
 
 - l’association sportive des Journaux officiels (ASJO) pour 11 890 € ;
 
@@ -1527,7 +1476,6 @@ Total
 - l’association pour la promotion des activités sportives et socioculturelles interministérielles pour 5 000 €.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p058-t170 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1562,7 +1510,6 @@ Total
 La majeure partie des engagements réalisés par la DILA concerne des engagements annuels. Comme mentionné en commentaire de l’échéancier du programme 623, compte tenu de la refonte de l’organisation budgétaire, la répartition entre programme n’est pas homogène. Sur le programme 624,98 % des AE nouvelles en 2015 devraient être couvertes par des paiements en 2015 puisque l’essentiel des dépenses concernent les coûts de la prestation réalisée par la SACI-JO. Ainsi, sur le total des engagements 2015 estimé à 49 347 879 €, les paiements sont estimés à 4 8544 194 €. Les engagements pluriannuels concernent les dépenses relevant du département des moyens généraux tels que le loyer de la tour Mirabeau, le nettoyage des locaux ou encore la restauration. Enfin, compte tenu du transfert de crédits du programme 624 vers le programme 623, le montant des engagements non couverts par des paiements au 31 décembre 2014 est peu élevé (6 119 581€). Ce transfert, estimé à 28 676 855 € en AE et 25 244 128 € en CP, est destiné à couvrir les besoins relatifs au regroupement des dépenses liées au coût de production (4 180 000 € en AE et CP), aux dépenses de fonctionnement informatiques (14 996 855 € en AE et 11 279 128 € en CP) et aux investissements (9 500 000 € en AE et 9 785 000 € en CP) sur le programme 623.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 624 Pilotage et ressources humaines 59 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1584,7 +1531,6 @@ La majeure partie des engagements réalisés par la DILA concerne des engagement
 L’action 1 « Pilotage, modernisation et activités numériques » retrace les charges liées aux activités de la direction, des services de support (administratifs, comptables, financiers et des moyens généraux). Pour 2014, les crédits demandés pour les achats et services extérieurs sont de 5 945 589€ en AE et 7 212 368€ en CP ; Les achats d’approvisionnements se scindent en deux types de dépenses : les achats stockés pour 513 500 en AE et en CP et les achats non stockés, estimés à 313 000 € en AE et 383 000 € en CP. Les achats stockés et autres approvisionnements concernent essentiellement les fournitures de bureau pour 330 000 €. Le reste étant constitué par les achats de fournitures d’entretien, le petit matériel pour le service intérieur, les fournitures pour le parc automobiles ou encore les petites fournitures diverses pour 183 000 € en AE et CP. Les achats non stockés incluent les carburants pour véhicules pour 27 000 € en AE et CP, le linge de travail pour 70 000 € en CP ou encore le mobilier de bureau ou de restauration pour 76 000 € en AE et en CP. Le montant total de ce poste de dépenses est ainsi de 826 500 € en AE et 893 500 € en CP ; La DILA loue toujours les bureaux de la tour Mirabeau et devra donc verser le loyer au titre de l’année 2015. Une prévision de consommation de CP est ainsi estimée à 1 100 000 €. De plus, la DILA paie également des loyers pour des emplacements de parking estimés à 52 000 € en AE et CP. Enfin, un budget relatif à la location d’outils, de matériels de transport et de matériels de bureau est prévu pour 2015 à hauteur de 197 000 € en AE et 137 000 € en CP ; Les dépenses de communication sont estimées à 304 000 € en AE et en CP. Elles concernent en grandes partie des dépenses spécifiques liées à l’événementiel. Les actions réalisées consistent chaque année en l’organisation de deux séminaires et deux à trois salons, la réalisation d’opérations de publicité, l’organisation des « mercredi de la DF » et la réalisation de films ; Bien que le budget relatif aux travaux soit géré sur le programme 623 au sein du département de la maintenance et des travaux, un budget de 168 000 € en AE et CP est alloué au département des moyens généraux, sur l’action 1 du programme 624 pour la réalisation de petits travaux et la maintenance du matériel de cuisine et de sécurité ; Au sein de la délégation à l’innovation, au développement et à la stratégie (DIDS), le pôle d’organisation des systèmes d’information (POSI), chargé du pilotage des systèmes d’information dispose d’un budget de 190 000 € en AE et 274 000 € en CP pour l’exercice de ses missions et le Pôle stratégie d’un budget de 201 000 € en AE et 213 000 € en CP pour la mise en œuvre d’études et d’opérations de veille stratégique. Enfin, le pôle développement durable, dispose d’un budget de 56 000 € en AE et 46 400 € en CP pour la réalisation d’actions diverses de sensibilisation au développement durable et de missions d’expertise et d’accompagnement;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 Les dépenses de formation, dont le budget est géré en totalité par le département des ressources humaines, est estimé à 1 400 000 € en AE et en CP. Il inclut la formation professionnelle, les frais de stage, le congé individuel de formation et le droit individuel à la formation ; Les crédits demandés pour couvrir les besoins relatifs aux frais de restauration sont chiffrés à 400 000 € en AE et 600 000 € en CP. Le renouvellement du marché en 2013 ayant fait l’objet d’un engagement pluriannuel pour la partie logistique, il convient d’engager en 2015 les frais relatifs à la fourniture de denrées alimentaires, boissons et consommables et des prestations de services pour le restaurant et la cafétéria de la DILA ; Les dépenses de sécurité relatives aux prestations de sécurité humaine et de télésurveillance des sites (Desaix, Quai Voltaire et Tour Mirabeau) sont estimées à 400 000 € en AE et 300 000 € en CP ; Le coût du nettoyage des locaux des sites Desaix, quai Voltaire et Mirabeau est estimé à 197 989€ en AE et 418 368€ en CP ; Les frais de manutention et de stockage sont prévus à hauteur de 150 000 € en AE et CP ; En 2015, est prévu le renouvellement du marché relatif aux prestations d’accueil physique et téléphonique des sites Desaix et quai Voltaire pour 400 000 € en AE et 150 000 € en CP ; Le budget alloué pour couvrir les besoins en frais postaux s’établit à 560 000 € en AE et en CP et les frais de télécommunication à 50 000 € en AE et CP ; Le budget global alloué aux frais de missions et réception est de 209 300 € en AE et CP ; Le coût du marché d’assistance à la rédaction des marchés publics est estimé à 40 000 € en AE et CP pour 2015 et celui du marché relatif à l’accompagnement au lancement de la démarche qualité-risques de la DILA pour 35 000 € en AE et CP. Les autres dépenses relatives aux rémunérations d’intermédiaires et d’honoraires pour 83 500 € en AE et CP, dont les frais d’huissiers pour 50 000 € et les contrôles médicaux pour 15 000 €. Les autres dépenses relatives aux services extérieurs concernent les frais financiers pour 10 000 € en AE et CP et les études et recherche pour 11 000 €.
 
@@ -1601,7 +1547,6 @@ Il s’agit du coût relatif aux pertes de change pour 200 € en AE et CP.
 Les charges exceptionnelles sont constituées par les intérêts moratoires pour 31 000 € en AE et en CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2015 JUSTIFICATION AU PREMIER EURO Programme n° 624 Pilotage et ressources humaines 61 -->
 
 ### ACTION n° 02 Promotion et distribution des publications
 
@@ -1646,7 +1591,6 @@ Crédits de paiement
 A compter de 2015, l’ensemble des dépenses relatives à la sous-traitance réalisée par la Société anonyme de composition et d’impression du Journal officiel (SACI-JO) sont intégralement regroupées sur l’action 4 du programme 624. Ces dépenses, d’un montant total de 42 734 000 € en AE et CP, concernent d’une part le financement des salaires et charges des personnels mutualisés et non mutualisés de la SACI-JO ainsi que du financement de la Caisse de pension pour 41 414 000 € en AE et CP et d’autre part la poursuite du plan CRAMPSIPS, initié en 2014, pour 1 320 000 € en AE et CP.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et ressources humaines Programme n° 624 ANALYSE DES COÛTS PLF 2015 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1680,7 +1624,6 @@ Sont reconstitués en comptabilité d’analyse des coûts (CAC) les crédits pr
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2015 ANALYSE DES COÛTS Programme n° 624 Pilotage et ressources humaines 63 -->
 
 ### OBSERVATIONS
 

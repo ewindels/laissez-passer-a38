@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -87,7 +86,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique française de l'immigration et de l'intégration
 
@@ -96,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 #### POLITIQUE FRANÇAISE DE L'IMMIGRATION ET DE L'INTÉGRATION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique française de l'immigration et de l'intégration DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -125,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 logement et insertion des personnes Directeur général de la cohésion sociale vulnérables
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -148,7 +144,6 @@ En matière d’intégration, le rapport d’Aurélien Taché « Pour une politi
 La politique d’intégration des personnes immigrées en situation régulière repose à titre principal sur l’apprentissage linguistique, la connaissance des valeurs et usages de notre société et l’accès à l’emploi. Elle vise également à l’intégration de publics spécifiques tels que les réfugiés, les femmes immigrées ou les personnes âgées immigrées. Un entretien d’accueil approfondi permet d’établir un diagnostic personnalisé. Celui-ci donne lieu à la prescription de formations obligatoires et à une orientation vers les services publics de proximité en fonction des besoins. Ce parcours a pour objectif d’accompagner les étrangers vers un niveau de langue supérieur (le niveau d’exigence linguistique a été relevé du niveau A1.1 au niveau A1 du cadre européen commun de référence pour les langues – CECRL) en articulant cette progression nécessaire à l’intégration avec la délivrance des titres de séjour. Un entretien de fin de contrat permettant un bilan et une orientation complémentaire va être mis en place.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La France a une tradition historique d’accueil des demandeurs d’asile. Le droit d’asile est à la fois une exigence constitutionnelle, un engagement international au titre de la convention de Genève et une obligation communautaire. Notre pays a su conforter un système d’asile qui garantit l’examen impartial de la demande par un établissement indépendant, l’Office français de protection des réfugiés et apatrides (OFPRA), sous le contrôle d’une juridiction administrative la Cour nationale du droit d’asile (CNDA) et assure aux demandeurs d’asile un droit au séjour (sauf exceptions limitativement énumérées), ainsi qu’un droit à l’hébergement et à une prise en charge sociale.
 
@@ -183,7 +178,6 @@ Le DPT permet de rassembler autour d’objectifs communs les ministères concern
 - l’adéquation avec la politique européenne.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 11 -->
 
 #### Un principe de lisibilité, de clarté et de transparence de la politique mise en œuvre
 
@@ -212,7 +206,6 @@ La politique française de l’immigration et de l’intégration s’inscrit da
 Leur mise en œuvre associe la Commission européenne et les différentes agences européennes compétentes (Frontex, EASO, Europol).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -229,7 +222,6 @@ Améliorer les conditions d'accueil des immigrants en situation régulière Offr
 Réduire les délais de traitement des demandes d'asile
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 13 -->
 
 #### ASSURER UNE GESTION ADAPTÉE ET ÉQUILIBRÉE DES FLUX MIGRATOIRES
 
@@ -250,7 +242,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs sont mis à contribution les programmes suivants : 101 – Accès au droit et à la justice, 111 – Amélioration de la qualité de l’emploi et des relations du travail, 150 – Formations supérieures et recherche universitaire, 151 – Français à l’étranger et affaires consulaires, 152 – Gendarmerie nationale, 155 – Conception, gestion et évaluation des politiques de l’emploi et du travail, 176 – Police nationale, 183 – Protection maladie, 216 – Conduite et pilotage des politiques de l’intérieur, 303 – Immigration et asile et 307 – Administration territoriale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -279,7 +270,6 @@ Mode de calcul : les indicateurs mesurés sur le réseau sont calculés en jours
 Le délai de délivrance des visas de court séjour s’établit à 4,3 jours en 2017, contre 4,2 jours en 2016. Dans un contexte de croissance de la demande de visas à effectifs constants (+6 % d’augmentation depuis le début de l’année 2018) et au regard des circonstances techniques actuelles (retours sur antécédents de plus en plus longs), l’objectif est de maintenir le délai de délivrance moyen en 2018 à 4 jours et de l’abaisser à 3,5 jours en 2019. En raison de contraintes réglementaires (consultation d’autres États membres pour certaines nationalités), il n’est pas prévu d’étendre le dispositif « visa en 48 h » à d’autres postes. Le déploiement de France-Visas (back office) à partir de 2020 aura un effet positif sur les délais d’instruction et devrait permettre de réduire ce délai.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 15 -->
 
 #### INDICATEUR 1.2 Nombre de visas délivrés par ETPT [Programme 151]
 
@@ -329,7 +319,6 @@ Limites et biais connus :
 Pour approcher la population des étudiants étrangers venus en France spécifiquement pour faire des études, on se limite aux seuls étudiants étrangers non titulaires d'un baccalauréat français.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p016-t130 pages=16 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -379,7 +368,6 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 17 -->
 
 <!-- tableau id=p017-t130 pages=17 -->
 - **Titre** : 2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
@@ -430,7 +418,6 @@ Mode de calcul : Moyenne des délais enregistrés dans les caisses primaires d�
 L’objectif de traitement des dossiers d’aide médicale de l’État (AME) est maintenu à 25 jours sur 2019, année durant laquelle débutera la centralisation de l’instruction des demandes d’AME dans trois caisses d’assurance maladie. Cette centralisation devrait ensuite permettre d’atteindre le délai cible de 20 jours en 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 2.2 Pourcentage des dossiers d'aide médicale de l'État (AME) contrôlés [Programme 183]
 
@@ -480,7 +467,6 @@ L’indicateur comptabilise les retours forcés exécutés et exclut les retours
 La part des retours hors Union européenne correspond au pourcentage des retours forcés en dehors de l’UE des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 19 -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -517,7 +503,6 @@ Les dispositifs de retours aidés sont en effet des outils qui s’inscrivent pl
 Les aides aux retours connaissent un fort dynamisme depuis 2016. Ces outils sont notamment mobilisés à l’occasion des opérations de démantèlements des camps de migrants. L’objectif est de maintenir l’augmentation des aides aux retours en 2020, dans la limite de la soutenabilité financière de cette démarche par l’Office français de l’Immigration et de l’Intégration (OFII).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 2.5 Lutte contre les filières [Programme 152]
 
@@ -574,7 +559,6 @@ Les procédures réalisées concernent les organisateurs, passeurs, logeurs, emp
 Mode de calcul Nombre total de procédures enregistrées à l’index 70 pour l’année N.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 21 -->
 
 Source des données La collecte des données statistiques est réalisée au niveau de chaque direction active de la police nationale (DCSP, DCPJ, DCPAF, PP) à chaque fois qu’est établie une procédure judiciaire dans laquelle est consigné un crime ou un délit.
 
@@ -610,7 +594,6 @@ Les orientations nationales prévoient une mobilisation constante sur le sujet p
 Une appropriation progressive des règles de ciblage devrait ainsi permettre de pouvoir concentrer l’action de contrôle vers les secteurs et entreprises gravement en infraction sur ce sujet et ainsi contribuer à une plus grande efficacité de l’action des services.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 2.8 Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement [Programme 111]
 
@@ -638,7 +621,6 @@ En outre les évolutions réglementaires envisagées ont pour objet de distingue
 La mise en œuvre d’opérations de ciblage devrait permettre d’orienter plus efficacement les actions de contrôle vers les entreprises gravement en infraction sur ce sujet et ainsi contribuer à une plus grande efficacité de l’action des services.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 23 -->
 
 #### RÉUSSIR L'INTÉGRATION DES PERSONNES IMMIGRÉES EN SITUATION RÉGULIÈRE
 
@@ -659,7 +641,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs sont à mis à contribution les programmes suivants : 104 – Intégration et accès à la nationalité française, 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative, 140 – Enseignement scolaire public du premier degré, 141 – Enseignement scolaire public du second degré, 147 – Politique de la ville, 216 – Conduite et pilotage des politiques de l’intérieur, 224 – Transmission des savoirs et démocratisation de la culture et 307 – Administration territoriale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -701,7 +682,6 @@ La cible 2020 est a réévalué à 85 % (contre 75 % en cible initial).
 Le coût moyen horaire de gestion de la formation linguistique a vocation à se maintenir du fait des économies d’échelle liées à l’intégration des formations de niveau A2 dans les marchés publics de l’OFII.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 25 -->
 
 #### OBJECTIF N° 4
 
@@ -735,7 +715,6 @@ Modalités d’interprétation : Ces indicateurs rendent compte du niveau de per
 Le déploiement des plateformes interdépartementales a contribué dans un premier temps à une augmentation des délais. Néanmoins, une amélioration de la cible est envisagée avec le renforcement du pilotage métier par le niveau central de ces plateformes, incluant notamment la réalisation de plans d’actions par les plateformes, en vue de process plus efficaces.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### OBJECTIF N° 5
 
@@ -778,7 +757,6 @@ La prévision a été actualisée à 50 % (contre 64 % en prévision initiale).
 Cette actualisation s’explique par la prise en compte du nombre prévisionnel de personnes qui se situent dans la période du délai de recours auprès de la CNDA (estimé à environ 12 000 personnes) dans le nombre de demandeurs d’asile en cours de procédure. Par ailleurs, le stock prévisionnel au 31 décembre de la CNDA a été revu à la hausse par rapport à la prévision initiale en raison des mouvements de grèves des rapporteurs et des avocats et de l’arrivée tardive des renforts obtenus par la CNDA en LFI 2018 (28 rapporteurs). Ces éléments contribuent à augmenter le nombre prévisionnel de demandeurs d’asile en cours de procédure à la fin 2018 et à diminuer le résultat prévisionnel de l’indicateur qui se situe désormais autour de 50 %.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 27 -->
 
 ##### Prévision 2019 :
 
@@ -815,7 +793,6 @@ Remarque : La « Réalisation 2017 » indiquée en RAP 2017 (89 %) a été retra
 Source des données :  DNA (Dispositif national d’accueil) géré par l’Office français de l’immigration et de l’intégration (OFII)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Mode de calcul : Le pourcentage est établi de la manière suivante : Numérateur : nombre de demandeurs d’asile en cours de procédure et autres personnes autorisées hébergés au 31 décembre (en CADA et en HUDA). Dénominateur : nombre total de places d’hébergement dédiées aux demandeurs d’asile occupées au 31 décembre (en CADA et en HUDA).
 
@@ -854,7 +831,6 @@ Source des données : MI / DLPAJ
 Mode de calcul : nombre de décisions gagnées / nombre de décisions notifiées
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 29 -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -869,7 +845,6 @@ Cet objectif, ambitieux, s’explique notamment par les actions menées par la D
 En outre, une réflexion sur l’optimisation de la fonction contentieuse en matière de droit des étrangers a été engagée en 2017. D’ores et déjà, des efforts particuliers ont été mis en place concernant le contentieux Dublin avec la création commune de pôles régionaux Dublin par la direction générale des étrangers en France (DGEF), la direction de la modernisation et de l’action territoriale (DMAT) et la direction des libertés publiques et des affaires juridiques (DLPAJ). Les données physico-financières recueillies par la DLPAJ, pour le contentieux des étrangers dans le cadre de la démarche de performance, ont permis de comparer différents scenarii de réorganisation de la fonction contentieuse en matière de droit des étrangers dans le cadre défini par la loi relative au droit des étrangers en France. L’objectif est de proposer une nouvelle organisation permettant la professionnalisation des agents, la mutualisation des ressources existantes, un moindre recours aux avocats et l’optimisation du recours aux réservistes en vue d’améliorer la défense de l’État pour un moindre coût.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### GARANTIR L'EXERCICE DU DROIT D'ASILE
 
@@ -892,7 +867,6 @@ Cet axe de politique publique recouvre deux objectifs :
 Pour remplir ces objectifs sont mis à contribution les programmes suivants : 101 – Accès au droit et à la justice, 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative, 165 – Conseil d’État et autres juridictions administratives, 216 – Conduite et pilotage des politiques de l’intérieur, 303 – Immigration et asile et 307 – Administration territoriale.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 31 -->
 
 #### OBJECTIF CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -930,7 +904,6 @@ Remarque : Le délai moyen d’instruction à l’OFPRA s’établit au premier 
 La prévision du délai moyen de traitement a été actualisée à 115 jours (contre 60 jours en prévision initiale). Compte tenu du délai moyen constaté en 2017 (185 jours) et à la fin du premier semestre 2018 (140 jours), l’OFPRA ne sera pas en mesure d’atteindre un délai moyen annuel de 60 jours en 2018. Elle devrait néanmoins s’approcher du délai des 60 jours entre la fin 2018 et le début 2019. Cette actualisation tient aussi compte du fait que les dispositions visant à amplifier la réduction des délais de traitement des demandes d’asile dans le cadre de la loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie n’entreront en vigueur qu’à partir de 2019.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ##### Prévision 2019 et cible 2020 :
 
@@ -974,7 +947,6 @@ Source des données : Pour la Cour nationale du droit d’asile, les données st
 Mode de calcul : Somme des délais de jugement des dossiers de l’année (y compris référés, procédures d’urgence, ordonnances et affaires dont le jugement est enserré dans des délais particulaires) en données nettes des séries / Nombre d’affaires de ce type réglées durant l’année en données nettes des séries.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique française de l'immigration et de l'intégration DPT 33 -->
 
 #### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1013,7 +985,6 @@ Le taux d’annulation par le Conseil d’État des décisions de la Cour nation
 Le taux d’annulation des décisions de la Cour nationale du droit d’asile devrait rester stable, mais l’augmentation considérable du nombre de décisions qui seront rendues dans les prochaines années (environ 48 000 en 2018, 75 000 en 2019 si les effectifs sont à nouveau renforcés) pourrait l’altérer, même si la Cour se mobilise pour accueillir et intégrer au mieux ses nouveaux collaborateurs, que sont les rapporteurs et les secrétaires d’audience.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 #### INDICATEUR 6.5 Nombre d'affaires réglées par agent de greffe à la Cour nationale du droit d'asile [Programme 165]
 
@@ -1066,7 +1037,6 @@ Nombre d’affaires réglées devant la Cour nationale du droit d’asile au cou
 Le taux de renvoi très élevé en 2018 (47 % fin juin) aura pour conséquence une forte dégradation du nombre d’affaires réglées par rapporteur. Toutefois, la cible 2020 déjà atteinte en 2016, devrait pouvoir être à nouveau réalisée en 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1131,10 +1101,8 @@ Le taux de renvoi très élevé en 2018 (47 % fin juin) aura pour conséquence u
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 37 -->
 
 #### PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1149,7 +1117,6 @@ Le taux de renvoi très élevé en 2018 (47 % fin juin) aura pour conséquence u
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1180,7 +1147,6 @@ L’enjeu majeur de cette action consiste en la mise en place de dispositifs vis
 Les dépenses de fonctionnement de la sous-direction des visas sont en partie transférées, depuis le 1 er janvier 2016, sur le programme 216 « conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 39 -->
 
 #### Action 02 : Garantie de l’exercice du droit d’asile
 
@@ -1201,7 +1167,6 @@ Pour répondre à la saturation des dispositifs d’hébergement des demandeurs 
 Cette action porte l’ensemble des missions menées dans le domaine de la lutte contre l’immigration irrégulière. Elle couvre les activités de maintien en zone d’attente, de rétention et d’éloignement, ainsi que celles destinées à garantir aux étrangers en instance d’éloignement l’exercice effectif de leurs droits, à savoir l’accompagnement social, juridique et sanitaire des personnes non admises sur le territoire, placées en rétention ou assignées à résidence.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Elle inclut notamment les opérations de réacheminement et d’éloignement du territoire des étrangers qui font l’objet d’une mesure de non admission, d’une obligation de quitter le territoire français, d’un arrêté préfectoral de reconduite à la frontière, d’un arrêté ministériel d’expulsion, ou d’une interdiction du territoire français. L’action ne couvre pas les mesures d’expulsion au titre de l’ordre public qui relèvent du programme 176 « police nationale » (expulsion et assignation à résidence).
 
@@ -1226,7 +1191,6 @@ SERVICES ET OPÉRATEURS PARTICIPANT À CES ACTIONS
 Le responsable du programme est le directeur général des étrangers en France. Les politiques portées par le programme 303 « immigration et asile » sont mises en œuvre par les services des préfectures et notamment les services de l’immigration et de l’intégration (SII), les directions régionales des entreprises, de la concurrence et de la consommation, du travail et de l’emploi (DIRECCTE), l’office français de protection des réfugiés et apatrides (OFPRA), l’office français de l’immigration et de l’intégration (OFII), ainsi que par le réseau des ambassades et consulats.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 41 -->
 
 <!-- tableau id=p041-t151 pages=41 -->
 - **Titre** : INTÉGRATION ET ACCÈS À LA NATIONALITÉ FRANÇAISE (104)
@@ -1258,7 +1222,6 @@ L’action 11 porte le financement de l’office français de l’immigration et
 - Concernant l’accueil et l’accompagnement des étrangers primo-arrivants, la loi du 7 mars 2016 relative au droit des étrangers en France a posé les principes de cette politique qui s’appuie sur la construction d’un parcours d’intégration républicaine destiné à créer les conditions d’une intégration réussie. Ce parcours a pour première étape le contrat d’intégration républicaine (CIR) dont la signature par l’étranger marque son engagement. Il comprend, outre un entretien d’orientation, des cours de langue française et une formation civique. Le comité interministériel à l’intégration du 5 juin 2018 a arrêté une série de mesures en faveur de l’intégration comprenant notamment le doublement des cours de langue et de formation civique ainsi que l’introduction d’une prestation d’orientation professionnelle dès le stade du CIR. La loi du 10 septembre 2018 pour une immigration maîtrisée, un droit d’asile effectif et une intégration réussie a pris acte de ces décisions en complétant le contenu du CIR par un accompagnement vers l’orientation professionnelle.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - L’OFII est chargé de la mise en œuvre des missions qui lui sont confiées en matière d’entrée et de séjour des étrangers en France au titre de l’immigration professionnelle et familiale, de la lutte contre l’immigration irrégulière avec l’intervention de médiateurs sociaux dans les centres de rétention administrative et l’aide au retour des étrangers en situation irrégulière et à leur réinsertion dans leur pays d’origine.
 
@@ -1287,7 +1250,6 @@ Plusieurs catégories d’usagers sont concernées par cette action dont notamme
 Au côté de la sous-direction de l’accès à la nationalité et des plateformes, la mise en œuvre de l’action mobilise les services préfectoraux, les consulats ainsi que le service d’état civil du ministère de l’Europe et des affaires étrangères.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 43 -->
 
 #### Action 15 : Accompagnement des réfugiés
 
@@ -1320,7 +1282,6 @@ Pour faciliter la transformation des foyers en résidences sociales et favoriser
 - d’équiper certains logements en mobilier adapté aux personnes âgées de plus de 60 ans.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ce plan a depuis son lancement permis de traiter 437 foyers sur les 687 recensés. 87 ont été vendus ou ont changé de fonction. 163 foyers restent aujourd’hui à transformer. Ces opérations sont une priorité eu égard à l’état du parc et au besoin d’accompagnement social des travailleurs immigrés vieillissants.
 
@@ -1352,7 +1313,6 @@ Les services d’administration centrale de la direction des Français à l'étr
 [^1]: 1 MEAE: ministère de l’Europe et des affaires étrangères
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : ADMINISTRATION TERRITORIALE (307)
@@ -1384,7 +1344,6 @@ Par ailleurs, les organisations mutualisées telles que les guichets uniques d'a
 Les services participant à l’action sont les SII mis en place dans 26 départements (préfectures chef-lieu de région et préfectures des départements à enjeu spécifique), les 38 guichets uniques d'accueil des demandeurs d'asile, les 40 plateformes de naturalisation ainsi que les services compétents des autres préfectures et des sous-préfectures.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p046-t164 pages=46 -->
 - **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR (216)
@@ -1425,7 +1384,6 @@ L'action n°08 « Immigration, asile et intégration » du programme 216 porte l
 Le responsable du programme est le secrétaire général du ministère de l'intérieur.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 47 -->
 
 <!-- tableau id=p047-t164 pages=47 -->
 - **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
@@ -1451,7 +1409,6 @@ L’école est un droit pour tous les enfants résidant sur le territoire nation
 Les unités pédagogiques pour élèves allophones arrivants (UPE2A) sont confiées à des enseignants formés à l’enseignement du français langue seconde ou langue de scolarisation, qui ont la possibilité de passer une certification complémentaire dans ce domaine.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p048-t138 pages=48 -->
 - **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le premier degré au cours des 5 dernières années:
@@ -1487,7 +1444,6 @@ La mise en œuvre de ce programme, placé sous la responsabilité du directeur g
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 49 -->
 
 Les crédits de l'enseignement scolaire consacrés à cette politique transversale correspondent aux moyens en masse salariale déployés par le ministère chargé de l'éducation nationale pour accueillir les élèves allophones nouvellement arrivés en France (EANA). Pour le second degré (P141), il s'agit des enseignants qui interviennent dans les unités pédagogiques pour élèves allophones arrivants (UPE2A) et du nombre d'ETP d'enseignement correspondant au volume de décharges d'horaires accordées pour assurer le soutien scolaire et l'accompagnement des élèves allophones nouvellement arrivés en France. Par ailleurs, les crédits de fonctionnement de ce programme, pour l'intégration des élèves allophones nouvellement arrivés en France, renforcent les moyens en enseignement.
 
@@ -1506,7 +1462,6 @@ Les unités pédagogiques pour élèves allophones arrivants (UPE2A) sont confi�
 Les élèves allophones nouvellement arrivés (EANA), non scolarisés antérieurement (NSA), ou très peu, dans leur pays d’origine, sont inscrits dans des unités pédagogiques pour élèves allophones arrivants non scolarisés antérieurement (UPE2A-NSA) pour acquérir dans un premier temps le français oral courant, puis des bases en lecture et écriture. Certains nouveaux arrivants âgés de 16 ans à 18 ans, avec un niveau scolaire trop faible pour suivre un cursus de lycée général ou professionnel, peuvent être accueillis dans le cadre de la mission de lutte contre le décrochage scolaire (MLDS) dans des dispositifs spécifiques visant l’apprentissage du français langue seconde et un parcours de pré-insertion professionnelle. En 2016-2017, 30 970 élèves allophones étaient scolarisés dans le second degré : 24 540 en collège et 6 430 en lycée d’enseignement général et technologique ou en lycée professionnel ; parallèlement, 1 800 EANA âgés de 16 à 18 ans et de tout petit niveau scolaire ont pu être pris en charge et suivis par la mission de lutte contre le décrochage scolaire (MLDS).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : Scolarisation des élèves allophones nouvellement arrivés (EANA) dans le second degré au cours des 5 dernières années :
@@ -1537,7 +1492,6 @@ Ce programme est placé sous la responsabilité du directeur général de l’en
 Les centres académiques pour la scolarisation des élèves allophones nouvellement arrivés et des enfants issus de familles itinérantes et de voyageurs (CASNAV) apportent, sous l’autorité des recteurs et des DASEN, leur expertise pédagogique aux établissements concernés, notamment les établissements publics locaux d’enseignement (EPLE) : collèges, lycées d'enseignement général et technologique (LEGT) et lycées d'enseignement professionnel (LP), les services de la mission de lutte contre le décrochage scolaire (MDLS), et le centre national d’enseignement à distance (CNED).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 51 -->
 
 <!-- tableau id=p051-t164 pages=51 -->
 - **Titre** : VIE DE L'ÉLÈVE (230)
@@ -1573,7 +1527,6 @@ Comme l’indique son intitulé, la politique financée par le programme 150 pou
 Depuis le PLF 2015, le programme est structuré en neuf actions (contre quinze auparavant). Les trois premières déclinent l’architecture Licence Master Doctorat des formations dans le cadre de la construction de l’espace européen de l’enseignement supérieur. L’action de la recherche universitaire, auparavant déclinée en six actions disciplinaires qui sont fusionnées depuis le PLF 2015, couvre l’ensemble des champs thématiques (Alliances) de la recherche. Deux actions spécifiques concernent les bibliothèques et la diffusion des savoirs. Une action transversale porte sur l’immobilier (constructions, équipement, maintenance, sécurisation, entretien et fonctionnement courant des bâtiments). Une action support regroupe le pilotage, l’animation du système universitaire et la coopération internationale. Une action regroupe, enfin, les subventions versées aux établissements d’enseignement supérieur privés.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### LA CONTRIBUTION DU PROGRAMME A LA POLITIQUE FRANÇAISE DE L’IMMIGRATION ET DE L’INTEGRATION
 
@@ -1598,7 +1551,6 @@ Le renforcement de l’attractivité de la France est un axe majeur de la politi
 Afin de renforcer la position de la France dans l’accueil des mobilités internationales de l’excellence, de la création et de la connaissance, le passeport « talents », titre de séjour valable jusqu’à quatre ans pour l’étranger et sa famille, constitue désormais le titre unique ouvert aux chercheurs étrangers (le VLS-TS reste possible pour des durées de séjour courtes).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 53 -->
 
 De plus, ce titre de séjour peut être délivré :
 
@@ -1631,7 +1583,6 @@ Le responsable du programme est la directrice générale de l’enseignement sup
 Au sein du ministère de l’enseignement supérieur, de la recherche et de l’innovation ((MESRI), la délégation aux affaires européennes et internationales (DAEI) est chargée de la définition et de la mise en œuvre de la politique européenne et internationale de la DGESIP et de la direction générale de la recherche et de l’innovation (DGRI).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les principaux opérateurs de ce programme sont les établissements publics à caractère scientifique, culturel et professionnel (EPSCP) et certains établissements publics administratifs, autonomes ou rattachés : les établissements universitaires, les écoles d’ingénieurs indépendantes sous tutelle du ministère de l’enseignement supérieur, de la recherche et de l’innovation et les instituts d'études politiques (IEP), ainsi que les écoles normales supérieures (ENS) et les écoles françaises à l’étranger.
 
@@ -1657,7 +1608,6 @@ Depuis le 1er janvier 2009 et le rattachement de la Cour nationale du droit d’
 En application de la loi du 29 juillet 2015 (article L. 732-1 modifié du code de l’entrée et du séjour des étrangers et du droit d’asile - CESEDA), elle est organisée en chambres, elles-mêmes regroupées en sections. Le regroupement des chambres en sections vise à mieux coordonner l’activité et le fonctionnement juridictionnel de la Cour. Par arrêté du 13 juillet 2018, le vice-président du Conseil d'État a fixé à dix-sept le nombre de chambres et à cinq le nombre de sections présidées par un président de section.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 55 -->
 
 Les décisions de la CNDA sont rendues par des formations de jugement composées d’un ou plusieurs juges de l’asile. Quand elle est collégiale, la formation de jugement comprend un président vacataire, membre du Conseil d'État, magistrat administratif, magistrat financier ou magistrat judiciaire (magistrats en activité ou honoraires), une personnalité qualifiée nommée par le haut commissaire des Nations unies pour les réfugiés sur avis conforme du vice-président du Conseil d'État et une personnalité qualifiée nommée par le vice-président du Conseil d'État, en raison de ses compétences dans les domaines juridiques ou géopolitiques. Certaines audiences sont par ailleurs présidées par des présidents permanents affectés à la Cour. Ils sont présidents de chambre ou présidents de section. Au cours de l'année 2016, la Cour a connu plusieurs changements dans son organisation, prévus par la loi du 29 juillet 2015 et son décret d'application du 16 octobre 2015, ou rendus nécessaires par la mise en œuvre de la réforme du droit d’asile.
 
@@ -1672,7 +1622,6 @@ Depuis, il existe quatre modalités de jugement différentes, avec ou sans audie
 - la décision rendue par ordonnance, sans audience, mais avec la possibilité pour le requérant de prendre connaissance des pièces du dossier, et après examen de ce dernier par un rapporteur, en application des dispositions du 5° de l'article R. 733-4 du CESEDA, si le recours ne présente « aucun élément sérieux susceptible de remettre en cause la décision de l’office français de protection des réfugiés et des apatrides ». La CNDA concentre la totalité du contentieux généré par les décisions de refus opposées par l’OFPRA aux demandeurs d’asile. Le taux de refus (d’environ 72 %), ainsi que le taux très élevé de recours, contre ces décisions (plus de 85 % en 2017), placent la juridiction dans la dépendance directe des fluctuations d’activité de l’OFPRA et, d’une façon plus générale, du nombre d’étrangers demandeurs d’asile. La CNDA ne dispose donc d’aucun pouvoir d’autorégulation de son activité juridictionnelle, celle-ci étant la conséquence presque mécanique du nombre de demandeurs d’asile qui se présentent en France. Or, ce nombre est fluctuant, puisqu’il est fonction des événements géopolitiques qui se produisent dans le monde. Depuis son rattachement au Conseil d’État, la CNDA est confrontée à un niveau soutenu du contentieux de l’asile : de 2008 à 2017 la progression du contentieux s’est élevée à près de 140 %, (+15 % en 2009, +9,6 % en 2010, +16,5 % en 2011, +13,7 % en 2012, -4,4 % en 2013, +7,5 % en 2014, +3,5 % en 2015, +3,4 % en 2016 et +34 % en 2017), soit près de 32 000 requêtes supplémentaires. L’augmentation de 34 % observée en 2017 tient à une hausse du nombre de décisions rendues par l’OFPRA (+27 %). Malgré la hausse régulière et importante des entrées, la CNDA a réussi à réduire de manière significative ses délais de jugements qui ont été ramenés à 5 mois et 6 jours en 2017 alors qu’ils avoisinaient les 13 mois en 2010. La Cour doit cependant désormais faire face, d’une part, à une nouvelle et importante augmentation des recours pour le premier semestre 2018 (+19 % par rapport au premier semestre 2017) et, d’autre part, à différents mouvements sociaux qui ont fortement affecté son activité. Afin de lui permettre de répondre au mieux à ces défis, le Conseil d’État a poursuivi le renforcement de cette juridiction, qui a bénéficié de 23 créations d'emplois en 2015, 24 en 2016, 40 en 2017, et 102 en 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La CNDA bénéficiera d’un nouveau renforcement de sa capacité de jugement en 2019, avec la création de cinq nouvelles chambres (ce qui porte leur total à 22) permise par une hausse de 23 % des emplois (+122, pour un total en 2019 de 648 ETPT) ; une nouvelle extension de ses surfaces et une mise à disposition de salles d’audiences hors la cour, le relogement de la juridiction sur un site unique étant prévu à l’horizon 2024 sont également programmées.
 
@@ -1721,7 +1670,6 @@ De manière générale, l’accès à la justice suppose que les personnes les p
 La situation des personnes étrangères au regard de l’aide juridictionnelle varie selon leur nationalité ou la nature du contentieux.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 57 -->
 
 1° Selon la nationalité :
 
@@ -1748,7 +1696,6 @@ Un grand nombre de maisons de justice et du droit (MJD) proposent des permanence
 Par ailleurs, les conseils départementaux de l’accès au droit (CDAD) ont mis en place des permanences en faveur des personnes étrangères ou immigrées dans de nombreux lieux d’accès au droit, notamment dans les points d'accès au droit (PAD). Ainsi, la plupart des 1 485 lieux d'accès au droit existant fin 2017 proposent un accueil, une écoute et une information en faveur des personnes étrangères et de leurs familles. Des consultations avec des professionnels du droit, généralement des avocats, sont proposées. Certaines permanences sont, par ailleurs, spécialement dédiées au droit des étrangers. Certains CDAD ont créé des PAD spécialisés (31 en 2017) à destination de la population étrangère et immigrée. Ces dispositifs apportent une aide à la constitution de dossiers, des renseignements aux usagers sur leurs droits et devoirs et une orientation vers les administrations et diverses structures compétentes. Ils répondent aux questions relatives à l'entrée et au séjour sur le territoire français, au regroupement familial et à l'acquisition de la nationalité. Les permanences sont en général tenues par des associations spécialisées, locales ou nationales.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### SERVICES PARTICIPANT À CES ACTIONS
 
@@ -1779,7 +1726,6 @@ Le directeur général de la police nationale, responsable du programme 176 sous
 Les actions menées dans ce domaine relèvent principalement de la PAF (hors Paris et la petite couronne), mais aussi des effectifs de la sécurité publique, de la police judiciaire (via notamment les groupes d’intervention régionaux et l’office central pour la répression de la traite des êtres humains), des CRS, de la direction de la sécurité de proximité de l'agglomération parisienne (DSPAP) et de la direction du renseignement de la préfecture de police (DRPP). Ces actions sont coordonnées par la direction centrale de la police aux frontières (DCPAF) au moyen de l’unité de coordination opérationnelle de lutte contre l’immigration irrégulière créée en 2005.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 59 -->
 
 Ces services procèdent à l’interpellation des personnes en situation irrégulière sur le territoire national et exécutent les mesures d’éloignement, notamment par l’organisation matérielle des reconduites aux frontières. Ainsi en 2017, 94 421 étrangers en situation irrégulière ont été interpellés par la PAF contre 92 478 en 2016. 86 086 non-admissions ont été prononcées aux frontières en 2017 contre 64 232 l’année précédente. La PAF assure également la responsabilité de la gestion des 23 centres de rétention administrative (par exception, les 3 unités du CRA de Vincennes sont gérées par la préfecture de police de Paris).
 
@@ -1808,7 +1754,6 @@ Dans l’agglomération parisienne, la préfecture de police de Paris mène éga
 En 2017, les actions de lutte contre l’immigration irrégulière menées ont conduit aux soumissions de 17 332 étrangers à l’autorité administrative (contre 7 117 en 2016) donnant lieu à 13 198 mesures d ‘éloignement dont 3 791 avec placement dans un centre de rétention.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Depuis le début de l’année 2017, la présence de mineurs isolés d’origine marocaine, âgés de 8 à 13 ans, a été constatée dans le nord de Paris. Des échanges de renseignements entre les autorités françaises et marocaines ont lieu afin d’endiguer ce phénomène qui ne semble pas lié à des réseaux de traite des êtres humains.
 
@@ -1829,7 +1774,6 @@ Outre le contrôle des mesures de sûreté mises en œuvre par les opérateurs p
 Les services de la police nationale portent une attention particulière aux départements et collectivités d’outre-mer, dont certains s’avèrent confrontés à des formes spécifiques de délinquance, liées aux réseaux d’immigration clandestine ainsi qu’aux trafics de stupéfiants et d’armes. La PAF est souvent le premier maillon de la chaîne des services en charge de combattre ces filières et ces trafics. Elle gère également 4 centres de rétention administrative (CRA) en Guadeloupe, en Guyane, à La Réunion et à Mayotte. En 2017, on dénombrait 1 031 individus interpellés pour des faits d’aide à l’entrée, à la circulation et au séjour irrégulier d’un étranger en outre-mer.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 61 -->
 
 Entre 2015 et 2017 les effectifs de la quasi-totalité des territoires d’outre-mer ont été renforcés, notamment à Mayotte (68 ETPT supplémentaires en 2017 par rapport à 2015) et en Guyane (+62 ETPT).
 
@@ -1852,7 +1796,6 @@ Sur le ressort de la préfecture de police de Paris, la DRPP reprend les mission
 Enfin, sur l’ensemble du territoire, le renseignement en matière de lutte contre l’immigration irrégulière est alimenté par le service central du renseignement territorial (SCRT). Ce dernier assure un suivi du phénomène migratoire par la production hebdomadaire de notes sur la façade maritime nord (Calais et hors Calais), la frontière sud-est, la localisation des campements de migrants et les réactions suscitées par les dispositifs d’hébergement de migrants.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p062-t164 pages=62 -->
 - **Titre** : GENDARMERIE NATIONALE (152)
@@ -1882,7 +1825,6 @@ L'obtention de ces résultats nécessite l'engagement des brigades territoriales
 Au niveau national, le plateau d’investigation de lutte contre la fraude à l’identité (PIFI) du pôle judiciaire de la gendarmerie nationale (PJGN) est susceptible d’appuyer les enquêteurs sur les affaires complexes de fraude à l’identité liées ou non avec l’immigration irrégulière.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 63 -->
 
 Au niveau local, des réseaux d’enquêteurs spécialisés sont capables d’animer, de former, et d’assurer le rôle de référent : enquêteurs immigration irrégulière (Eiir), enquêteurs en fraude documentaire (EFD), enquêteurs spécialisés travail illégal et fraudes (ETIF et ESTIF). Dans une cinquantaine de départements, ces derniers sont réunis au sein d'une cellule de lutte contre le travail illégal et les fraudes (CeLTIF), fonctionnant soit en unité constituée soit en réseau.
 
@@ -1901,7 +1843,6 @@ Les trafiquants de filières d’immigrations irrégulières n’organisent pas 
 De même, la conduite d'enquêtes relatives à la fraude au détachement intra-européen de travailleurs permet parfois la constatation de l'introduction sur le territoire national via un pays de la communauté européenne de personnes en provenance de pays tiers sans autorisation de travail. Ainsi, sous couvert de détachement intra-européen, l’emploi frauduleux de travailleurs venant de pays tiers, se développe au travers d’entreprises de travail temporaire de droit étranger en totale illégalité au regard de la législation en vigueur.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : PROTECTION MALADIE (183)
@@ -1939,7 +1880,6 @@ Compte tenu de ces flux migratoires, la loi a dévolu deux missions aux organism
 - la levée des clauses de résidence pour le bénéfice et l’ « exportation » de certaines prestations (prestations vieillesse notamment). En revanche, les prestations sociales non contributives relevant de la solidarité nationale, notamment le « minimum vieillesse », ne peuvent pas être servies hors du territoire national ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 65 -->
 
 - la prise en compte, pour l’ouverture du droit et le calcul de certaines prestations, des périodes d’assurance accomplies dans l’autre État (ces périodes sont dites « totalisées » avec les périodes accomplies en France). Ce dispositif est particulièrement utile, notamment, pour la liquidation des pensions de vieillesse.
 
@@ -1966,7 +1906,6 @@ Les organismes de sécurité sociale, notamment dans le cadre d’un renforcemen
 - lutter contre la fraude en bande organisée. Des cas de fraude en bande organisée notamment dans le cadre de trafic de médicaments ont pu être détectés dans le cadre d’investigations menées conjointement par les organismes de sécurité sociale et les services de police et de gendarmerie.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Un renforcement des contrôles de l’AME
 
@@ -2004,7 +1943,6 @@ L'action 2 « aide médicale de l'État » du programme 183 regroupe l'ensemble 
 [^2]: 2 IGF : inspection générale des finances IGAS : inspection générale des affaires sociales – service interministériel de contrôle, d’audit et d’évaluation des politiques sociales
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 67 -->
 
 PRÉSENTATION DU PROGRAMME ET DU LIEN AVEC LA POLITIQUE TRANSVERSALE
 
@@ -2039,7 +1977,6 @@ La responsable du programme 124 est la directrice des finances, des achats et de
 Précisions méthodologiques : Ces crédits correspondent aux moyens consacrés aux actions des contrats de ville rapportées au pourcentage de populations étrangères (18,6 %) vivant dans les quartiers prioritaires ainsi qu’aux actions de lutte contre les discriminations et d’accès aux droits conduites à l’échelle régionale ou nationale.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme 147 « politique de la ville » de la mission « cohésion des territoires » est chargé d’assurer l’égalité entre les territoires, réduire les écarts de développement entre les quartiers défavorisés et leurs unités urbaines et améliorer les conditions de vie de leurs habitants.
 
@@ -2074,7 +2011,6 @@ LA CONTRIBUTION DU PROGRAMME 147 A LA POLITIQUE FRANÇAISE DE L’IMMIGRATION ET
 La contribution du programme « politique de la ville » est aux franges de la politique d’intégration. Les actions territorialisées sont financées par le CGET dans le cadre des contrats de ville, pilotés par la DVCU. La population étrangère représente 18,6 % de la population totale des quartiers prioritaires de la politique de la ville (QPV), soit plus du double que dans le reste des unités urbaines. La population étrangère des QPV est plus jeune (21,2 % ont moins de 14 ans contre 16,7 % dans les unités urbaines environnantes), peu scolarisée entre 16 et 24 ans (à peine plus de 50,6 % contre 62,3 % dans les unités urbaines environnantes). Par ailleurs, 80,9 % de cette population n’aaucun diplôme ou un diplôme inférieur au Baccontre 68,4 % des unités urbaines environnantes et occupe deux fois plus souvent un emploi précaire : 24,3 % des étrangers des QPV en emploi ont un emploi précaire contre 14,0 % de la population française des agglomérations environnantes. Source : Insee, Estimations démographiques, RP 2010- Rapport de l’observatoire national de la politique de la ville 2015
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 69 -->
 
 Une partie de ces moyens contribue de manière indirecte à la politique d’intégration. Il est impossible d’isoler au sein de ces actions territorialisées dans les contrats de ville, celles qui sont dédiées à l’intégration parce qu’aucune ne l’est spécifiquement. En revanche ces actions contribuent au développement d’actions de lutte contre les discriminations et pour l’accès aux droits des populations étrangères ou immigrées. Conduites pour une partie d’entre elles sur l’ensemble du territoire national en partenariat avec des associations, elles prennent toute leur ampleur dans les stratégies locales au bénéfice des habitants des quartiers.
 
@@ -2102,7 +2038,6 @@ Le programme 155 « conception, gestion et évaluation des politiques de l'emplo
 Au sein des DIRECCTE, qui sont chargées de piloter et de mettre en œuvre les politiques du travail et de l’emploi au niveau local, les agents des services de la main d'œuvre étrangère (SMOE) instruisent et délivrent des autorisations de travail pour les ressortissants étrangers. De la même manière, que ce soit à la direction générale du travail (DGT) ou dans les DIRECCTE, une partie de l’activité des agents qui s’occupent de la lutte contre le travail illégal est consacrée aux employés étrangers sans titre de travail.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les crédits de rémunération et de fonctionnement de ces personnels sont inscrits :
 
@@ -2139,7 +2074,6 @@ Conformément aux dispositions des articles R.8121-13 et R.8121-14 du code du tr
 La lutte contre le travail illégal est une des priorités de la politique du travail et entre dans les missions de l’inspection du travail française dont le caractère généraliste implique une intervention sur l’ensemble des relations du travail.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 71 -->
 
 Le travail illégal est défini par l’article L.8211-1 du code du travail à travers cinq types d’infraction : le travail dissimulé, le marchandage, le prêt illicite de main d’œuvre, l’emploi d’étrangers sans titre de travail, les cumuls irréguliers d’emplois, la fraude ou la fausse déclaration en vue d’obtenir diverses aides individuelles.
 
@@ -2173,7 +2107,6 @@ La responsabilité du programme incombe au directeur général du travail. Il s�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique française de l'immigration et de l'intégration DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 LA CONTRIBUTION DU PROGRAMME 177 A LA POLITIQUE FRANÇAISE DE L’IMMIGRATION ET DE L’INTEGRATION
 
@@ -2206,7 +2139,6 @@ Le programme 177 a vocation à apporter des solutions aux personnes ou familles 
 Compte tenu du principe d’inconditionnalité de l’accueil des personnes en situation de détresse le dispositif d’hébergement généraliste peut être amené à prendre en charge des personnes à leur arrivée sur le territoire et dans l’attente de la prise en charge au titre du dispositif d’asile, le délai d’accès au dispositif spécialisé pouvant être plus ou moins long selon les territoires.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Politique française de l'immigration et de l'intégration PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES DPT 73 -->
 
 Ainsi, en attendant leur rendez-vous au guichet unique pour les demandeurs d’asile (GUDA) et une éventuelle prise en charge par le dispositif national d’accueil, les primo-arrivants en situation de détresse peuvent solliciter un hébergement d’urgence. Une récente enquête auprès des structures d’hébergement généraliste a comptabilisé 466 personnes hébergées en attente de leur rendez-vous au GUDA.
 
@@ -2239,7 +2171,6 @@ Opérateurs concernés :
 - Les opérateurs du secteur de l’hébergement d’urgence et d’insertion
 
 <!-- p. 75 -->
-<!-- entete-page: ANNEXES -->
 
 # Politique française de l'immigration et de l'intégration
 
@@ -2248,7 +2179,6 @@ Opérateurs concernés :
 #### POLITIQUE FRANÇAISE DE L'IMMIGRATION ET DE L'INTÉGRATION
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique française de l'immigration et de l'intégration DPT ANNEXES PLF 2019 -->
 
 #### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 

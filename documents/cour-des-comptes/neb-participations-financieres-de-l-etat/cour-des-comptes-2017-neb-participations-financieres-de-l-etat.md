@@ -34,7 +34,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Compte d’affectation spéciale « Participations
 
@@ -45,14 +44,12 @@ errata: []
 ###### Programme 732 – Désendettement de l’État et d’établissements publics de l’État
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 3 -->
 
 ## Synthèse
 
 #### Les principales données du CAS PFE
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 5 -->
 
 #### Les principales observations
 
@@ -73,7 +70,6 @@ L’APE considère que cette séparation entre opérations en capital et dividen
 Depuis la création du CAS, les prévisions de recettes et les crédits ouverts sur le CAS PFE en loi de finances initiale (LFI) sont fixés chaque année, de manière conventionnelle, à 5 Md€. Ce montant est indépendant du niveau et de la nature des opérations effectivement envisagées afin de ne pas donner de signal aux marchés financiers.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Dans le contexte de refondation de la filière nucléaire et d’augmentation de capital d’EDF, la LFI pour 2017 a porté les ouvertures de crédits sur ce compte à 6,5 Md€. La prévision de recettes étant restée identique à celle des années précédentes, le compte a donc été programmé, pour la première fois depuis sa création, en déficit annuel prévisionnel (- 1,5 Md€). Cette prévision n’affectait pas la soutenabilité globale du compte dont le solde cumulé à fin 2016, intégralement reporté sur 2017, s’élevait à 3,7 Md€.
 
@@ -98,7 +94,6 @@ Comme pour les années précédentes, la programmation du compte pour 2018 est c
 Deux éléments appellent en particulier l’attention de la Cour.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 7 -->
 
 D’une part, la création du Fonds pour l’innovation et l’industrie, doté de 10 Md€ en numéraire et en titres, devrait avoir un impact défavorable sur les dépenses budgétaires du programme 117 Charge de la dette et trésorerie de l'État (hausse des dépenses) et sur les recettes non fiscales (moindres recettes). Ce fonds s’écarte par ailleurs du principe d’universalité budgétaire : des recettes de cessions de titres et des dividendes devraient être directement affectés au financement d’actions en dehors du budget général alors que ces dépenses ont vocation à être assumées par des programmes budgétaires.
 
@@ -121,7 +116,6 @@ Cette opération, réalisée en 2016, n’a pas été reproduite en 2017.
 Recommandation n° 2 : distinguer, dans deux sections au sein du CAS PFE, en recettes comme en dépenses, les opérations patrimoniales relevant du périmètre de l’État actionnaire des autres interventions en capital ; réserver aux premières les ressources de cession des participations.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Cette recommandation n’a pas été mise en œuvre en 2017. Il est proposé de la reconduire. Elle pourrait être abordée dans le rapport que le Gouvernement doit remettre au Parlement avant le 30 juin 20181.
 
@@ -140,7 +134,6 @@ Recommandation n° 3 : remplacer à terme rapproché les indicateurs actuels par
 [^1]: 1 Sur « la politique de dividende de l’État actionnaire et sur l’opportunité de faire évoluer le statut de l’APE afin que celle-ci soit transformée en opérateur public doté de la personnalité morale » (article 178 de la LFI 2018).
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 9 -->
 
 ## Sommaire
 
@@ -167,7 +160,6 @@ Introduction ...................................................................
 ###### 5.1 Le suivi des recommandations formulées au titre de 2016... 47 5.2 Les recommandations formulées au titre de 2017 ................ 48
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -184,7 +176,6 @@ En 2017, les règles applicables à l’État actionnaire en général et à son
 [^2]: 2 Cour des comptes, L’État actionnaire, Janvier 2017, 271 p., disponible sur www.ccomptes.fr
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 11 -->
 
 # 1. Une programmation conventionnelle
 
@@ -205,7 +196,6 @@ La gestion du compte fait intervenir trois paramètres :
 -les ressources du CAS, qui se composent des recettes constatées sur la gestion, constituées des produits de cessions et des versements du budget général, auxquelles s’ajoute le report du solde cumulé des gestions précédentes ; - les dépenses du compte. La différence entre les recettes de l’année et les dépenses forme le solde annuel du compte, tandis que l’écart entre les ressources totales et les dépenses correspondent à son solde cumulé ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 -les crédits ouverts en lois de finances, qui doivent être compris comme une autorisation de dépenses mais ne donnent pas lieu à une mise à disposition de fonds sur le compte.
 
@@ -227,7 +217,6 @@ La mission, constituée par le volet dit « dépenses » du compte, est composé
 [^3]: 3 La jurisprudence constitutionnelle, précisément dégagée à l’occasion de l’examen du CAS PFE, dispose qu’une mission ne peut être constituée d’un seul programme. Le programme 732 du compte a ainsi été créé dans un second temps. 4 Les dépenses de ce programme 732 (faibles depuis 2010) sont soumises à un paradoxe : affectées au désendettement, elles constituent pourtant une dépense budgétaire, certes non-maastrichtienne. En effet, le remboursement d’une dette n’améliore pas la situation patrimoniale de l’entité concernée, elle vient simplement diminuer son passif (dette) à due concurrence de la diminution de son actif (baisse de la trésorerie utilisée pour rembourser la dette). Par conséquent, les dépenses du programme 732 ont un impact sur le solde budgétaire de l’État, même si elles n’ont pas d’impact sur le déficit public.
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 13 -->
 
 Les opérations en dépenses retracées sont de deux types.
 
@@ -240,7 +229,6 @@ Conformément à la jurisprudence du Conseil constitutionnel, les seuls frais de
 [^5]: 5 Dans les documents budgétaires, les participations financières de l’État sont définies comme « les droits qu’il détient sur d’autres entités, matérialisés ou non par des titres, qui créent un lien durable avec celles-ci et comportent une contrepartie figurant au bilan de l’État ». Une liste indicative de ces entités figure en annexe du décret n° 2004-963 du 9 septembre 2004, modifié par le décret n° 2017-1500 du 26 octobre 2017. 6 Les montants inscrits sur le programme 305 au titre des « marchés de prestations intellectuelles de l’APE » pour 2016 s’élèvent à 4,35 M€ en LFI 2016 et ont été exécutés à hauteur de 3,87 M€. Le montant inscrit en LFI 2017 s’élève à 4,25 M€. Dans la mesure où les recettes sont inscrites de façon conventionnelle sur le CAS, les crédits du programme 305 au profit de l’APE conservent, chaque année, le même ordre de grandeur.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Critères d’éligibilité au CAS PFE
 
@@ -259,7 +247,6 @@ Concernant les recettes, le cadre budgétaire des participations publiques disti
 [^7]: 7 En 2017, le compte retrace également, en prestations de services, une dépense de 16,4 M€ au profit de l’entreprise Bouygues, correspondant à la rémunération du prêt à l’État d’actions ALSTOM, enregistrée sur le compte de charges « Enquêtes générales ». Cette imputation, contestable au regard de la dépense en cause, est en lien avec le caractère très inhabituel de l’opération et à la difficulté pour l’APE de trouver une imputation alternative plus explicite. 8 Cette distinction est parfois délicate. Par exemple, le versement d’un dividende exceptionnel ou la réduction de capital ont des effets économiques proches, tant pour l’actionnaire que pour l’entité qui y procède.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 15 -->
 
 Enfin, l’article 21 de la LOLF précise que « sauf dérogation expresse prévue par une loi de finances, aucun versement au profit du budget général […] ne peut être effectué à partir d'un compte d'affectation spéciale ». Depuis la création du CAS PFE, il n’a été procédé à aucun abondement du budget général depuis ce compte. En revanche, en recettes, ce compte peut être alimenté par des versements du budget général. L’article 21 de la LOLF encadre ces versements : ils ne peuvent représenter plus de 10 % des crédits initiaux de chaque compte d’affectation spéciale. La LOLF prévoit cependant une dérogation à ce principe pour deux comptes, les comptes d’affectation spéciale Pensions et Participations financières de l’État9, pour lesquels ce plafond ne s’applique pas. Depuis sa création, le CAS a bénéficié d’importants versements du budget général, y compris en 2017 (cf. partie 2.1.2.).
 
@@ -278,7 +265,6 @@ S'agissant des opérations en capital, la dépense peut cependant être imputée
 [^9]: 9 La possibilité de versements du budget général au profit des CAS a été introduite par le Sénat en 1ère lecture de la proposition organique en 2001 (avec avis défavorable du Gouvernement). Le plafonnement de ces versements à 10 % des crédits initiaux avec dérogations pour les CAS pensions et PFE a été introduit par l’Assemblée nationale en deuxième lecture (amendement de la commission spéciale avec avis favorable du Gouvernement).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 1.1.2 Un périmètre distinct de celui de l’État actionnaire
 
@@ -295,7 +281,6 @@ En 2017, ces opérations ont concerné essentiellement des opérations attachée
 [^10]: 10 Décret n° 2004-963 du 9 septembre 2004. 11 Décret n° 2017 - 1500 du 26 octobre 2017 modifiant le décret n° 2004-963 du 9 septembre 2004. Grâce à cette actualisation, le périmètre de l’APE couvre désormais 93 entités (contre 56 auparavant), dont certaines génériques comme « les participations dans les entreprises dont l’État détient moins de 1% du capital ». Selon la méthodologie retenue dans le rapport de la Cour sur l’État actionnaire, l’APE communique sur un portefeuille de 81 entreprises.. 12 Dernière année disponible permettant de distinguer les dépenses détaillées relevant du champ de l’APE et celles ne relevant pas de ce champ.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 17 -->
 
 ###### Graphique n° 1 : Ventilation des dépenses du CAS PFE (en Md€)
 
@@ -306,7 +291,6 @@ Source : APE - retraitement et calculs Cour des comptes
 Afin d’améliorer la lisibilité du CAS et d’adapter le cadre budgétaire à l’exercice de la fonction d’État actionnaire, la Cour a recommandé dans son rapport relatif à l’État actionnaire de 2017 de distinguer, en recettes comme en dépenses dans deux sections distinctes du CAS PFE, les opérations patrimoniales de l’État actionnaire des autres interventions en capital, hors du champ de l’APE. Seules les premières pourraient être financées par les ressources issues de la cession des participations. Cette recommandation, présentée pour la première fois dans la note d’exécution budgétaire pour 2016, est également retenue pour 2017 (recommandation n° 1)13. Cette distinction n’exclut pas, si cela s’avère nécessaire et conformément à l’article 21 de la LOLF, un abondement du budget général à l’une ou l’autre des nouvelles sections du compte.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 1.1.3 Destiné à gérer activement le portefeuille, le recours aux holdings tend à contourner le cadre de gestion fixé par la LOLF
 
@@ -321,7 +305,6 @@ La holding CGMF est une coquille vide depuis 2015 ; elle ne détient plus que de
 [^13]: 13 La montée en charge du PIA 3 en 2018 renforcera la distinction au sein des dépenses du CAS entre celles qui relèvent du périmètre de l’APE et celles qui n’en relèvent pas. 14 Une holding est une société non financière qui détient des participations dans d’autres sociétés et dont la fonction est d’en assurer l’unité de direction. 15 À titre d’exemple, l’article 3 des statuts de Holding SP, adoptés fin 2015, précise que : « La Société a pour objet, tant en France qu’à l’étranger, pour elle-même ou en participation avec des tiers, la détention directe ou indirecte de participations dans toutes sociétés ainsi que l’animation et la gestion de telles sociétés […]. ». 16 Ancienne Société nationale maritime Corse – Méditerranée.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19 -->
 
 <!-- tableau id=p019-t205 pages=19 -->
 - **Titre** : Tableau n° 2 : Participation de l’État dans les holdings
@@ -343,7 +326,6 @@ Dans son rapport sur l’exécution du budget de l’État en 2014, la Cour a co
 [^17]: 17 Le communiqué de presse de l’APE indiquait que ce produit « servira à financer les investissements de l’État actionnaire » (27 mars 2017). 18 Le rapport mentionnait notamment le groupe PSA (p. 113). 19 « Les opérations de cession et d’acquisition de participation via Sogepa peuvent, en effet, être réalisées sans remontée vers le CAS, ce qu’illustrent deux opérations effectuées en 2014 : la cession de 1 % du capital d’Airbus Group (451 M€), sans remontée aucune de son produit, et l’acquisition d’actifs PSA Peugeot-Citroën, dont seuls 300 M€ (sur une dépense totale de 800 M€) ont été imputés au CAS, à l’occasion de l’augmentation de capital de Sogepa », Rapport sur l’exécution du budget de l’État en 2014, mai 2015, Cour des comptes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’une des justifications principales du recours à ces holdings est en effet de s’affranchir de la séparation entre les opérations en capital et les dividendes en permettant au détenteur de participations de maîtriser l’ensemble des flux financiers liés à ses actifs : cessions et acquisitions de titres, augmentation ou réduction de capital, dividendes versés en numéraire ou en actions.
 
@@ -360,7 +342,6 @@ Le recours aux holdings n’est pas formellement incompatible avec la LOLF, mêm
 [^20]: 20 À l’exception de la taxe sur les transactions financières.
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 21 -->
 
 Au cours des débats parlementaires sur le PLF pour 2018, le Parlement a sollicité un rapport d’information du Gouvernement avant le 30 juin 2018 relatif à « la politique de dividende de l’État actionnaire et sur l’opportunité de faire évoluer le statut de l’Agence des participations de l’État afin que celle-ci soit transformée en opérateur public doté de la personnalité morale »21.
 
@@ -383,7 +364,6 @@ Depuis la création du compte, les prévisions de recettes et les crédits ouver
 [^21]: 21 Sur un amendement du rapporteur spécial du CAS PFE à l’Assemblée nationale en 1ère lecture du PLF pour 2018, avec une position de « sagesse » du Gouvernement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Dans le contexte de refondation de la filière nucléaire et d’augmentation de capital d’EDF, la LFI pour 2017 a porté les ouvertures de crédits sur ce compte à 6,5 Md€. Les prévisions de recettes étant restées identiques à celles des années précédentes, soit 5 Md€, le compte a donc été programmé, pour la première fois en 2017 depuis sa création, en déficit annuel prévisionnel (-1,5 Md€).
 
@@ -398,7 +378,6 @@ En dépenses, les crédits votés en LFI pour 2017 (6,5 Md€) ont été intégr
 [^22]: 22 Hormis pour les LFI 2013 et 2014 : ont été ajoutés, en dépenses et en recettes, les versements en faveur du Mécanisme européen de stabilité (6,5 Md€) et de la Banque européenne d’investissement (1,6 Md€) pour 2013, et en faveur du Mécanisme européen de stabilité (3,3 Md€) et du Programme d’investissements d’avenir (1,8 Md€) pour 2014. 23 Lors des débats relatifs au PLF 2018, et plus que les années précédentes, le caractère notionnel de cette prévision de recettes a été déploré par plusieurs parlementaires en ce qu’il altère l’information du Parlement. 24 Il s’agit des retours sur investissement pour l’État de plusieurs fonds de capital-risque.
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 23 -->
 
 En gestion, compte-tenu, d’une part, des recettes effectives du compte25 et, d’autre part, des opérations déjà financées, la loi de finances rectificative de fin de gestion26 a majoré la programmation du CAS PFE de 2,7 Md€ en recettes et en dépenses, les portant respectivement à 7,7 Md€ et 9,2 Md€.
 
@@ -425,7 +404,6 @@ Les recettes du compte se sont finalement élevées en 2017 à 7,9 Md€ et ses 
 25 Cessions et versements du budget général, dont le versement de 1,5 Md€ faisant suite au décret d’avance n°2017-1182 du 20 juillet 2017 26 Loi de finances n° 2017-1775 du 28 décembre 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 \2. Une gestion active, une contribution marginale au désendettement
 
@@ -466,7 +444,6 @@ L’exécution 2017 a été particulièrement dynamique, en recettes comme en d�
 Afin de financer ces opérations, et en particulier la recapitalisation d’AREVA et l’augmentation du capital d’EDF, l’APE a adopté une politique dynamique de cessions de titres. Les produits de cessions, insuffisants pour couvrir les opérations prévues, ont été complétés par des abondements en provenance du budget général à hauteur de 1,5 Md€ à l’été par décret d’avance.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25 -->
 
 ###### Graphique n° 3 : Principales opérations du CAS en 2017 (Md€)
 
@@ -477,14 +454,12 @@ Source : données APE - retraitement Cour des comptes
 Le montant total des recettes s’est élevé à 7,9 Md€, supérieures de 58 % à la prévision initiale (5 Md€). Ces recettes résultent essentiellement de produits de cessions pour 5,9 Md€ (ce qui correspond au périmètre de l’APE) et de trois versements du budget général pour 1 500,8 M€. Enfin, 0,5 Md€ de remboursements de créances rattachées à des participations financières ou à d’autres investissements de nature patrimoniale viennent compléter les recettes du compte en 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Comme indiqué, les dividendes en numéraire issus des participations publiques sont affectés au budget général ; ils ne figurent donc pas dans le CAS. En 2017, l’État a perçu presque autant de dividendes en actions (1,3 Md€) qu’en numéraire (1,5 Md€)27. C’était déjà le cas en 2016, pour la première fois depuis la création du CAS. Les années précédentes, les dividendes en numéraire étaient sensiblement supérieurs : sur la période 2007-2017, ils étaient compris entre 3 et 5,6 Md€28. Les importantes cessions réalisées en 2017 devraient renforcer cette tendance à la baisse des versements de dividendes29.
 
 [^27]: 27 En avril 2016, l’État a décidé le principe d’un versement en actions pour EDF au titre des années 2016 et 2017. Cela correspondait à sa contribution d’actionnaire de long terme aux marges de manœuvre nécessaires de l’entreprise. Ainsi, le solde du dividende dû au titre de l’exercice 2016 (0,9 Md€) et l’acompte dû au titre de l’exercice 2017 (0,4 Md€) ont été perçus en actions en 2017. En 2018, le solde du dividende dû au titre de l’exercice 2017 devrait être perçu en titres tandis que l’acompte 2018 serait perçu en numéraire. À compter de 2019, l’intégralité des dividendes devrait être perçue en numéraire. 28 À titre d’exemple, entre 2010 et 2015, les dividendes versés par EDF à l’État se sont élevés à plus de 11 Md€. 29 Une analyse des dividendes versés à l’État en 2017 est présentée dans la NEB Recettes non fiscales de l’État, fonds de concours et attributions de produits.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 27 -->
 
 ###### Graphique n° 4 : Dividendes versés à l’État par les participations de
 
@@ -517,7 +492,6 @@ En 2017, le montant des seuls produits de cessions s’élève à 5,9 Md€, soi
 [^30]: 30 Les produits de cessions sont entendus en tant que produits de cessions par l’État de titres, parts ou droits de sociétés détenus directement ou reversements de produits sous toutes formes, résultant des cessions de titres, parts ou droits de sociétés détenus indirectement par l'État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : Produits de cessions du CAS PFE (Md€)
 
@@ -560,7 +534,6 @@ Portefeuille coté APE CAC 40
 Source : APE - retraitement et calculs Cour des comptes - champ constant.
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 29 -->
 
 La composition sectorielle des participations de l’État, avec une dominante sur le secteur de l’énergie, est, dans la conjoncture actuelle, globalement défavorable en termes de valeur.
 
@@ -601,7 +574,6 @@ Les 13 janvier, 8 septembre et 12 septembre 2017, respectivement 100 millions, 9
 En janvier 2017, l’État a cédé 4,1 % du capital pour une recette de 1 140 M€. Au terme de cette opération, l’État détenait 28,7 % du capital d’ENGIE et 32,6 % des droits de vote. Dans le cas d’ENGIE, la loi prévoit à la fois un seuil minimal de participation de l’État à hauteur d’un tiers, cette obligation étant remplie si le seuil est atteint en capital ou en droit de vote31. Cette première cession était explicitement destinée à financer les investissements au titre de la refondation de la filière nucléaire.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En septembre 2017, l’État a procédé à une double opération. D’une part, le 8 septembre, il a cédé 4,1 % du capital d’ENGIE pour une recette de 1 379 M€. D’autre part, il a cédé à ENGIE 0,46 % du capital pour une recette de 153 M€ dans le cadre d’une offre réservée aux salariés (ORS)32 Au terme de cette double opération, l’État détient 24,1 % du capital et 27,6 % des droits de vote d’ENGIE.
 
@@ -622,7 +594,6 @@ En 2015, l’État avait augmenté sa participation au capital de Renault de 15 
 [^32]: 32 Conformément aux dispositions de l’article 31-2 de l’ordonnance n°2014-948 du 20 août 2014.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 31 -->
 
 L’État a procédé à la cession de ce bloc d’actions le 2 novembre 2017, après un avis favorable de la commission des participations et des transferts. L’État reste le premier actionnaire de Renault avec 15,01 % de son capital. Cette opération a engendré 1,21 Md€ de ressources au CAS PFE, avec une plus-value, modeste, présentée par l’APE à hauteur de 55 M€, sur l’acquisition de ces 14 millions de titres. Cette plus-value intègre notamment les dividendes reçus sur ces titres et les produits financiers tirés de la souscription d’instruments de couverture pour l’opération. La plus-value résultant de la seule différence entre le prix d’achat (85,26 € par action) et le prix de cession (86 €), s’élève à environ 10 M€. La commission des participations et des transferts avait fixé un prix plancher à 83€.
 
@@ -641,7 +612,6 @@ En recettes, le CAS PFE a également bénéficié de plusieurs remboursements. P
 -les 2 janvier et 28 juillet 2017, Bpifrance Financement  a procédé, via deux versements d’un montant global de 300 M€, au remboursement intégral de l’avance d’actionnaire qu’avait consentie l’État en 2007 initialement à l’Agence de l’Innovation Industrielle (afin de renforcer le soutien à l’innovation au travers de programmes mobilisateurs pour l’innovation industrielle) transférée à OSEO Innovation, devenue OSEO SA puis OSEO Financement et enfin Bpifrance Financement. Si le remboursement de janvier a été réalisé à l’échéance prévue, le second prévu en 2020 et 2022 a été avancé en accord avec Bpifrance afin de limiter le besoin de trésorerie du CAS PFE mi 2017. - le 29 novembre 2017,  il a été procédé au remboursement à l’échéance prévue à hauteur de 180 M€ de la tranche 2 de l’avance d’actionnaire de 580 M€ consentie en 2004 par l’État à la société française de garantie des financements des petites et moyennes entreprises (SOFARIS) devenue OSEO puis Bpifrance Financement afin de financer les activités de garantie de développement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 *
 
@@ -656,7 +626,6 @@ Entre 2010 et 2017 (sauf en 2011), le CAS PFE a systématiquement bénéficié d
 [^33]: 33 Fonds de fonds technologique 3, Fonds national d’amorçage, Fonds public capital-risque 2000, fonds public capital risque.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 33 -->
 
 (1,6 Md€) ; PIA à partir de 2013, renforcement des fonds propres de l’AFD en 2016 (2,4 Md€).
 
@@ -722,7 +691,6 @@ Deux des trois versements du budget général n’appellent aucune remarque part
 Le troisième versement est substantiel. Non prévu en LFI, il s’élève à 1,5 Md€ et était destiné à financer à l’été l’augmentation de capital de New Areva Holding SA (cf. partie 2.2.1.). Les crédits ont été ouverts sur le budget général par le décret d’avance de juillet 201734 (programme 134 - Développement des entreprises) pour effectuer un versement sur le CAS.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Comme le relève la Cour dans son rapport sur les crédits du budget de l’État ouvert par décret d’avance en 201735, l’urgence de cette recapitalisation à l’été était « incontestable ». La Commission européenne avait approuvé en janvier 2017 cet apport en capital et le plan de restructuration de la filière nucléaire française dont il est l’une des composantes ; elle avait aussi autorisé des avances d’actionnaires à Areva SA et New Areva Holding36, remboursables dès que les clauses suspensives aux augmentations de capital seraient levées, ce qui fut le cas en juin et constaté par les instances de gouvernance mi-juillet ; les accords de recapitalisation avec les partenaires japonais prévoyaient que l’augmentation de capital soit effective 20 jours après la levée des clauses suspensives ; enfin, les commissaires aux comptes devaient certifier les comptes semestriels.
 
@@ -735,7 +703,6 @@ Au total, alors que le CAS était prévu en déficit de 1,5 Md€ en LFI pour 20
 [^34]: 34 Décret d’avance n° 2017-1182 du 20 juillet 2017. 35 Publié le 5 décembre 2017, à l’occasion de la ratification du décret d’avance. 36 L’avance d’actionnaire à New Areva Holding n’a finalement pas été mise en œuvre.
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 35 -->
 
 ###### Graphique n° 9 : Exécution et solde du CAS en 2017 (Md€)
 
@@ -750,7 +717,6 @@ Seules 5 % des dépenses exécutées sur le CAS en 2017 ne relèvent pas du pér
 [^37]: 37 Dans sa note d’exécution budgétaire pour 2016 sur le CAS PFE, la Cour avait identifié un besoin de financement « de plus de 8,5 Md€ » pour 2017.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 2.2.1 Programme 731
 
@@ -775,7 +741,6 @@ v. Laboratoire français du Fractionnement et de Biotechnologies (LFB)
 Afin de financer le développement du Laboratoire français du Fractionnement et de Biotechnologies (LFB), l’État a souscrit en octobre 38 Le montant exact est 1 999 999 998 €. 39 Le montant exact est 2 500 206 062,7 €.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 37 -->
 
 2015 à une augmentation de capital de 230 M€, dont le premier versement est intervenu lors de la souscription pour un montant de 60 M€. Le reliquat doit être progressivement versé de 2016 à 2018, dont 90 M€ l’ont été en 2017.
 
@@ -794,14 +759,12 @@ Un endettement du CEA vis à vis d’AREVA NC a été constitué au titre du tra
 D’une manière générale, l’exercice 2017 confirme la contribution limitée du CAS PFE au désendettement de l’État. Entre 2010 et 2017, le compte a contribué pour seulement 2,4 Md€ au désendettement de l’État ou de ses établissements publics, soit seulement 300 M€ par an en moyenne.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Part du désendettement dans les dépenses du CAS
 
 Source : Cour des comptes
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39 -->
 
 # 3. La démarche de performance
 
@@ -828,7 +791,6 @@ Concernant l’objectif 1- Veiller à l’augmentation de la valeur des particip
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le taux de rendement de l’actionnaire est négatif en 2016 et positif en 2017. Il reflète les évolutions précitées : valorisation en hausse de 16,18% et rendement des dividendes versés en numéraire de 2,07 %. Concernant l’objectif 2 - Assurer le succès des opérations de cession des participations financières - les indicateurs font apparaître un résultat négatif en 2016.
 
@@ -847,7 +809,6 @@ Cet indicateur reflète les conditions d’exécution des opérations ainsi que 
 La valorisation définitive de l’indicateur ne pourra être effectuée que le 7 mai 2018, soit 6 mois après la dernière cession de titres Renault intervenue le 7 novembre 2017.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 41 -->
 
 ### 3.2 La valeur du portefeuille de l’APE n’est pas suffisamment mesurée
 
@@ -868,7 +829,6 @@ Ces informations permettraient de reconstituer ce que seraient les résultats d�
 *
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # 4. La soutenabilité
 
@@ -887,7 +847,6 @@ Selon le ministère de l’économie et des finances41, la dotation du fonds dev
 Ces modalités de fonctionnement, qui ne sont à ce stade pas définitivement arrêtées, auraient un double impact sur la gestion 2018. D’une part, la mobilisation des 8,4 Md€ de titres pour la dotation du fonds réduirait les dividendes en numéraire qui devraient revenir au budget général sous forme de recettes non fiscales. D’autre part, la rémunération du numéraire placé sur un compte du Trésor constituerait une dépense budgétaire du programme 117 Charge de la dette et trésorerie de l’État. Le rendement global de ces deux éléments, et l’impact budgétaire 40 Article 1 de l’ordonnance n° 2005-722 du 29 juin 2005 relative à la Banque publique d'investissement 41 Communiqué du Ministère de l’économie et des finances n°297 du 15 janvier 2018 « Mise en place du fonds pour l’innovation doté de 10 Md€ »
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 43 -->
 
 correspondant, est estimé par le ministère de l’économie et des finances entre 200 M€ et 300 M€ par an42.
 
@@ -920,7 +879,6 @@ Afin de financer le développement du Laboratoire français du Fractionnement et
 [^42]: 42 Communiqué du ministère de l’économie et des finances n°297 du 15 janvier 2018 « Mise en place du fonds pour l’innovation doté de 10 Md€ »
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 vi. Prêt à la Société Le Nickel SLN.
 
@@ -939,7 +897,6 @@ La France a pris l’engagement en 2011 de contribuer aux recapitalisations de p
 -la Banque africaine de développement et la Banque ouest africaine de développement à hauteur d’un montant global de 14,7 M€ en 2018 (dont un dernier versement de 14,2 Md€ pour la Banque africaine de développement) ; - la Banque asiatique d’investissement dans les infrastructures (AIIB) à hauteur d’un montant estimé entre 120 M€ et 127 M€ en 2018 et 2019 ; - la Société interaméricaine d’investissement (SII) à hauteur d’un montant estimé à 2 M$ en 2018 puis 2 M$ en 2019, 1,3 M$ en 2020 et 0,4 M$ en 2021 et 2022 ; - la Banque de développement des États de l’Afrique centrale (BDEAC) à hauteur d’un montant estimé à 3,69 M€ (au titre de la dernière échéance due en 2018 et des échéances 2016 et 2017 non encore versées).
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 45 -->
 
 ii. Renforcement des fonds propres de l’Agence française de développement (AFD).
 
@@ -958,7 +915,6 @@ En revanche, la programmation initiale du compte ne fait aucune mention des dép
 [^43]: 43 Les programmes 421 « Soutien des progrès de l'enseignement et de la recherche », 422 « Valorisation de la recherche » et 423 « Accélération de la modernisation des entreprises » 44 Caisse des dépôts et consignations, Bpifrance, ADEME et ANR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Schéma n°1 : Circuit financier des dépenses du PIA 3 transitant par
 
@@ -973,7 +929,6 @@ Dans le cadre du PIA, le CAS PFE intervient en tant que support de prises de par
 La mise en œuvre du PIA 3 soulève également la question du suivi des retours financiers associés. Le caractère lacunaire de ce suivi pour les PIA 1 et 2 a été relevé à plusieurs reprises par la Cour. Il conviendra de s’assurer, en gestion 2018, de la consolidation du dispositif de suivi de ces retours en accompagnement du déploiement du PIA 3, sur la base d’une description précise et partagée du circuit financier associé.
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPÉCIALE PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 47 -->
 
 # 5. Les recommandations de la Cour
 
@@ -992,7 +947,6 @@ Recommandation n° 3 : Remplacer à terme rapproché les indicateurs actuels par
 Cette recommandation n’a pas été mise en œuvre en 2017. Elle demeure pertinente. Il est proposé de la reconduire. Elle pourrait également être abordée dans le rapport d’information susmentionné.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### 5.2 Les recommandations formulées au titre de 2017
 

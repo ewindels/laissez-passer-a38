@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DÉFENSE 3 -->
 
 # Mission Défense
 
@@ -47,7 +46,6 @@ errata: []
 Source : Cour des comptes à partir des données Chorus
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -62,7 +60,6 @@ Les dépenses liées à la crise sanitaire sont désormais très peu significati
 [^1]: 1 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 2 Décalage de 0,1 Md€ s’expliquant par une mesure pérenne de périmètre liée aux loyers budgétaires depuis 2020, sans conséquence sur le niveau des ressources de la mission. 3 AE disponibles : soit les AE ouvertes en LFI, les reports, les virements et transferts et les AE issues des attributions de produits et des fonds de concours. 4 Dépenses hors titre 2 5 Selon le ministère des armées, cette vacance s’explique aussi par la méthode de construction du plafond ministériel des emplois autorisés (PMEA). 6 Et un retard de 718 ETPE au regard de la cible du schéma d’emploi.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DÉFENSE 5 -->
 
 Pour autant, dans un contexte où l’année 2021 est la première année de mise en œuvre de la nouvelle politique de rémunération des militaires (NPRM), les crédits de masse salariale ont connu des tensions, résorbées pendant la gestion, ce qui a permis d’autofinancer les surcoûts des opérations extérieures et missions intérieures (OPEX-MISSINT) en matière de dépenses de personnel (38,1 M€ sur le titre 2).
 
@@ -75,7 +72,6 @@ La mission Défense a par ailleurs bénéficié des financements du programme 36
 Les programmes 144 et 146 n’ont, quant à eux, pas nécessité en 2021 de mesures de rebond, à la différence de 2020 mais ont bénéficié de l’apport de crédits (11 M€ en AE et CP répartis sur les exercices 2021 et 2022) du plan de relance dans le domaine du cloud souverain. Les engagements pris en 2020 au titre du plan de soutien aéronautique ont été respectés en 2021. Le programme 146 et le programme 178 ont par ailleurs bénéficié d’un 7 La conférence de répartition, en juillet 2021, avait estimé à 1 837 ETPT la vacance d’emploi sous plafond en fin d’année 2021. 8 Voir infra pour le détail.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 surcroît d’attribution de produits liés aux ventes de Rafale à la Grèce et à la Croatie (+134,2 M€ pour le P 178 et + 522 M€ pour le P 146).
 
@@ -84,7 +80,6 @@ S’agissant des études amont, le ministère se rapproche de l’objectif d’1
 Les grands programmes d’armement (Barracuda, Scorpion, Rafale, MRTT, etc.) ont poursuivi leur montée en puissance conformément à la LPM, à l’exception du programme SCAF qui a  nécessité des reports en 2022. Le niveau des autorisations d’engagement affectées non engagées (AEANE) du programme 146, conjugué à une montée en puissance de ses crédits de paiement, reste toutefois préoccupant, bien que le plafond des reports de charges soit formellement respecté au regard des crédits ouverts sur l’année mais pas au regard des crédits ouverts en LFI.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DÉFENSE 7 -->
 
 # RECOMMANDATIONS
 
@@ -103,7 +98,6 @@ Les grands programmes d’armement (Barracuda, Scorpion, Rafale, MRTT, etc.) ont
 \5. Retracer, dans les PAP et les RAP, le montant global des frais de gestion des fonds sans personnalité juridique rattachés au ministère des armées ainsi que les décaissements pour chacun de ces fonds et préciser le devenir du fonds Def’Fi (ex-SOFIRED, soit 45 M€ de dotation en capital). (recommandation complétée), (ministère des armées).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -138,7 +132,6 @@ Les grands programmes d’armement (Barracuda, Scorpion, Rafale, MRTT, etc.) ont
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DÉFENSE 9 -->
 
 # Introduction
 
@@ -147,7 +140,6 @@ Six programmes d’un montant total de 41,2 Mds€, hors compte d’affectation 
 La mission Défense demeure le principal destinataire des financements du ministère des armées dont elle représente, avec 39,2 Mds€ en loi de finances initiale (LFI) hors CAS Pensions (47,7 Mds€ CAS Pensions inclus), 95 % des crédits, contre 94 % en 2020. Cette proportion augmente légèrement en 2021 du fait de la progression de 4,54 % des crédits de cette mission, conjuguée à la baisse de 7,58 % des crédits de la mission Anciens combattants, mémoire et liens avec la nation par rapport à la LFI pour 2020 ainsi qu’à la perte de responsabilité par le ministère des armées de la gestion des crédits du programme 191. Ces derniers (154 M€ en 2020 et 150 M€ au titre de la recherche duale en 2021 via des subventions et dotations versées au Commissariat à l'énergie atomique et aux énergies alternatives ainsi qu’au Centre national d'études spatiales) relèvent, en effet, désormais d’un budget opérationnel de programme dont la Direction générale de l’armement (DGA) est certes responsable mais au sein du programme 363 placé sous la responsabilité de la Direction du budget.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : Répartition des crédits exécutés de la mission Défense par programme (2021)
 
@@ -166,7 +158,6 @@ Source : Cour des comptes, à partir de données du ministère des armées
 La répartition des quatre programmes de la mission Défense est restée stable par rapport à 2020. Le Programme 212, CAS Pensions inclus, représente toujours la majorité des crédits de la mission (45% contre 47% en 2020). Hors CAS Pensions, le poids du programme 178 s’accroît, quant à lui, puisqu’il regroupe désormais 27 % des crédits de la mission contre 22,6 % en 2020 ; le programme 146 reste, quant à lui, stable à 29 %. Enfin, hors titre 2 (HT2), les programmes 146 et 178 rassemblent près de 90 % des ressources budgétaires de la mission Défense, avec une part respective de 50 % et de 39 % des crédits.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DÉFENSE 11 -->
 
 ###### Graphique n° 3 : Dépenses de la mission Défense par titre (en Mds€ de CP, CAS Pensions inclus)
 
@@ -177,7 +168,6 @@ La répartition des crédits par titres est identique à celle des autres exerci
 [^9]: 9 Soit de tous les programmes du budget général, hors remboursements et dégrèvements (programmes 200 et 201), budgets annexes et comptes spéciaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 En matière d’exécution par rapport à la LFI, les crédits de fonctionnement (titre 3) présentent une surexécution importante sur le P 212 et le P 178 (116 % exécutés par rapport à la LFI) conséquence de la répartition encore incertaine lors de la construction budgétaire de certaines opérations OS Infra) entre le titre 3 et le titre 5. Les crédits d’intervention (titre 6), sont en hausse par rapport à la LFI pour tous les programmes, sauf pour le P 212. Le P 144 a doublé sa consommation de crédits d’intervention par rapport à la programmation initiale. Ce doublement s’explique par une tendance structurelle de fongibilité entre le titre 3 et le titre 6 au sein du P 144. Pour l’exercice 2021, l’écart constaté sur les crédits d’intervention s’explique essentiellement par le basculement en titre 6, en gestion, d’études de recherche académique et de captation de l’innovation, portées par le BOP DGA qui étaient initialement programmées sur des crédits de titre 3 (48 M€). En outre, 14,02 M€ de surexécution correspondent à un versement anticipé au budget de l’Institut franco-allemand de recherches de Saint-Louis (ISL).
 
@@ -190,7 +180,6 @@ En 2021, les activités spatiales sont, de surcroît, pour la première fois ide
 [^10]: 10 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 11 La sous-action 04-12 Activités spatiales regroupe 26,23 M€ d’AE et 25,72 M€ de CP en LFI 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DÉFENSE 13 -->
 
 # Chapitre I
 
@@ -211,7 +200,6 @@ Comme en 2020, la dotation OPEX-MISSINT en LFI 2021 s’élève à 1,1 Md€14, 
 Conformément à la loi de programmation militaire 2019-2025, la manœuvre de remontée des effectifs et de la masse salariale associée s’est poursuivie en 2021. Les crédits de titre 2 (T2), sur le périmètre hors CAS Pensions, hors OPEX-MISSINT, ont ainsi augmenté de 175,1 M€ par rapport à la LFI 2020, et respectent la trajectoire au schéma d’emploi prévue par l’article 6 de la LPM à + 300 équivalents temps pleins (ETP) dont l’impact budgétaire est estimé à 28,3 M€, soit 2 M€ de plus qu’en 2020. L’année 2021 est également la première année de mise en œuvre de la nouvelle politique de rémunération des militaires (NPRM), avec 12 CAS Pensions inclus les crédits 2021 s’élèvent à 47,694 Mds€ soit une augmentation de 1,62 Md€ par rapport aux crédits ouverts en 2020 (46,07 Mds€). 13 44 Mds€ prévus en 2023. 14 850 M€ hors titre 2 (HT2) et 250 M€ de T2.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 l’instauration de l’indemnité de mobilité géographique des militaires (IMGM), correspondant à une hausse de 38 M€ par rapport au socle de 36 M€ des indemnités auxquelles se substitue l’IMGM 15;
 
@@ -246,14 +234,12 @@ La hausse de la dotation de crédits de paiement entre la LFI 2020 et la LFI 202
 [^15]: 15 L’IMGM se substitue aux accessoires de l’indemnité pour charges militaires (ICM) : le complément d’ICM (COMICM) et le supplément d’ICM (SUPICM), qui indemnisaient respectivement la fréquence et le nombre de mutations. 16 Hors fonds de concours et attributions de produits. 17 Cet agrégat regroupe les opérations stratégiques suivies d’un astérisque et mentionnées dans le tableau n° 1.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DÉFENSE 15 -->
 
 Les programmes bénéficiaires de cette hausse sont :
 
 -le programme 144 – environnement et prospective de la politique de la défense (+ 9%) dont la hausse est principalement portée par le renseignement et les études amont. La programmation 2021 établie à 901 M€ en CP pour les études amont doit servir à investir dans des technologies de rupture, lancer des démonstrateurs innovants et préparer les futurs systèmes d’armes aux nouvelles menaces ; - le programme 146 – Équipement des forces (+ 8% par rapport à la LFI 2020) . Cette évolution est principalement portée par l’OS PEM (+ 11% en CP). L’année 2020 a été marquée par la crise sanitaire du COVID-19, entraînant le décalage de 2020 à 2021 du lancement en réalisation de certains programmes comme le système de combat aérien futur - SCAF, les appareils multi-rôle de transport et de ravitaillement (MRTT) standard 2 et la troisième génération de sous-marins nucléaires lanceurs d’engins (SNLE 3G). Inversement, dans le cadre du plan de soutien à l’aéronautique (603 M€, porté par le programme 146), des commandes ont été avancées à 2020 par rapport au calendrier de la LPM, notamment l’anticipation de l’achat des trois Airbus A 330 (un neuf et deux d’occasion) pour en faire des MRTT. Malgré ces événements, 2021 s’inscrit dans la trajectoire de la loi de programmation militaire 2019-2025 de remontée en puissance des capacités opérationnelles des armées. Elle est caractérisée par la livraison d’équipements emblématiques notamment issus des programmes MRTT, frégates multi-missions (FREMM) et de synergie du contact renforcée par la polyvalence et l’infovalorisation (Scorpion18)  ; - le programme 178 – Préparation et emploi des forces (+3%), afin de financer les mesures prévues dans la trajectoire LPM. L’année 2021 est marquée par le renouvellement des marchés pluriannuels dimensionnant (notamment de fluides) et d’un certain nombre de dépenses liées aux conditions de vie et de travail. Par ailleurs, les dépenses d’équipements d’accompagnement (EAC) augmentent de 9% pour permettre aux armées et services de soutien de mettre en œuvre leurs plans de transformation numérique afin d’optimiser la performance des organisations, en particulier la DIRISI. Les crédits d’EAC permettent également aux armées d’assurer le 18 Ce programme porte sur la fourniture à l’armée de terre de trois nouveaux types de véhicules blindés (Griffon, Jaguar et Serval), de chars Leclerc rénovés, du nouveau système d’information du combat scorpion (SICS) et d’un système de préparation opérationnelle.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 « recomplètement » des munitions tirées par les armées et le rehaussement des stocks de munitions en cohérence avec l’hypothèse d’un engagement majeur et de la satisfaction du besoin de préparation opérationnelle. Ce programme bénéficie également d’une mesure de périmètre à hauteur de 860 000 €19.
 
@@ -270,7 +256,6 @@ Conformément au second axe de la LPM20 visant à renouveler les capacités opé
 [^19]: 19 Surcoût de TVA lié à l’externalisation de certains sites de restauration. 20 In Rapport annexé à la LPM, ministère des armées, p. 32. 21 Ibid, p. 53. 22 La verticalisation des contrats de maintien en condition opérationnelle (MCO) consiste à confier la maîtrise d’œuvre d’ensemble du MCO d’équipements à un seul opérateur industriel, davantage responsabilisé ; à regrouper des contrats portant sur un
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DÉFENSE 17 -->
 
 - 1,4 Md€ de crédits pour le financement de l’opération stratégique Infrastructures (+ 9 %) ;
 
@@ -291,7 +276,6 @@ Les dépenses relatives aux OPEX et MISSINT, ayant par nature un caractère exce
 même ensemble d’équipements, en y incluant les équipements améliorant la disponibilité des avions concernés ; à allonger la durée des contrats (passage de 2 à 5 ans, à 6 à 10 ans).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 de financement. Comme en 2020, la provision au titre des OPEX-MISSINT s’élève en LFI 2021 à 1 100 M€ (dont 250 M€ sur le titre 2), auxquels s'ajoutent 100 M€ de crédits de masse salariale pour les MISSINT. Cette programmation est conforme à l’article 4 de la LPM et a atteint depuis 2020 son maximum.
 
@@ -308,7 +292,6 @@ De plus, le ministère a bénéficié d’une ouverture nette de crédits de 100
 [^23]: 23 Hors crédits de masse salariale inscrits en LFI au titre des MISSINT et nets des remboursements des organisations internationales. 24 Redéploiement de crédits au sein du programme 212-titre2 du ministère. 25 100 M€ au programme 146 ; 48,9 M€ au programme 212 ; 30,1 M€ au programme 144.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DÉFENSE 19 -->
 
 ###### Graphique n° 4 : Schéma de financement des besoins additionnels OPEX-MISSINT 2011-2021
 
@@ -345,7 +328,6 @@ Dans la NEB 2020, la Cour a reconduit sa recommandation visant à inclure le tit
 Si le ministère des armées a bénéficié cette année d’une ouverture nette de 100 M€ au titre des OPEX-MISSINT, la Cour ne peut qu’à nouveau souligner la vision assez extensive de la direction du budget de la clause de solidarité interministérielle. En effet, elle considère que la mobilisation de la réserve ministérielle est assimilable à un redéploiement de la solidarité interministérielle. Or, cette vision est peu compatible avec la manière dont le ministère des armées programme son budget, la programmation budgétaire initiale du ministère intégrant dès l’origine la levée des réserves pour tenir compte de l’ensemble de ses engagements hors surcoûts OPEX/MISSINT. De plus, cette manœuvre d’auto-assurance sur des crédits provenant de la réserve ministérielle conduit le ministère, pour la première fois depuis la mise en œuvre de la LPM, à ne pas respecter en 2021 son plafond de report de charges26 pour les autres dépenses.27 au regard des crédits ouverts en LFI, alors qu’il le respecte au regard des crédits ouverts sur l’année.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La Cour reformule en conséquence sa recommandation.
 
@@ -358,7 +340,6 @@ L’exécution de la mission Défense s’élève à 49,43 Mds€ CAS Pensions i
 [^26]: 26 Voir infra. 27 En l’état des données disponibles sur les reports de charges, si le ministère avait pu utiliser les 179 M€, le montant des reports de charges correspondait à 13,8% des crédits ouverts en LFI. 28 165 M€ en 2020.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DÉFENSE 21 -->
 
 ###### Graphique n° 5 : De la LFI à l’exécution (CP, en Mds €)
 
@@ -369,7 +350,6 @@ Hors CAS Pensions, la sous-exécution précitée se répartit majoritairement en
 [^29]: 29 Ensemble de moyens pour la protection des informations numériques, des réseaux et des emprises : rassemble l’ensemble des opérations de mise en sécurité de certaines emprises de la DGA. 30 Les dépenses liées à l’entretien programmé des flottes aéronautiques prévues en LFI 2021 sur l’OS Dissuasion, ont finalement été affectées en gestion sur l’OS Entretien programmé des matériels. 31 Voir infra.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Ces deux programmes ont par ailleurs bénéficié d’un surcroît d’attribution de produits liés aux ventes de Rafale à la Grèce et à la Croatie (+ 134,2 M€ pour le P 178 et + 522 M€ pour le P 146). Les prévisions de fonds de concours et attributions de produits de la LFI 2021 ont été dépassées de 640,9 M€ et ont plus que doublé par rapport à 2020 (728 M€ en 2020 et 1  544,6 M€ en 2021). Cette évolution s’explique également par des reports de prestations de 2020 sur 2021 (+ 52 M€), par des financements complémentaires obtenus en cours d’année (+ 70 M€) dont ceux du service de santé des armées (+ 57,4 M€), par des recettes supplémentaires provenant de la rémunération de certains services rendus par le ministère de la défense dans le cadre de ses missions en outre-mer et à l’étranger principalement (+ 20 M€).
 
@@ -378,7 +358,6 @@ Au sein de la mission Défense, le programme 146 a, de plus, fait l’objet en d
 [^32]: 32 Cf infra partie 2.2. à propos de la concertation interministérielle du 29 au 30 mars 2021 portant sur la commande de huit hélicoptères Caracal.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DÉFENSE 23 -->
 
 ###### Graphique n° 6 : LFI et exécution 2017-2021 (CP, Md€)
 
@@ -389,7 +368,6 @@ Par ailleurs, les conséquences de la crise sanitaire sur la mission Défense so
 Dans le détail, certaines opérations stratégiques concentrent les sous-exécutions par rapport à la loi de finances initiale. Il s’agit de l’OS Programmes à effet majeur pour 627,2 M€ (principalement du fait des programmes SCAF et Tigre Standard 3), de l’OS Infrastructures (- 100,9 M€) et, dans une moindre mesure, des OS Prospective et préparation de l’avenir (- 38,2 M€) .
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t193 pages=24 -->
 - **Titre** : Tableau n° 2 : Comparatif des dépenses avec la LFI 2021
@@ -421,7 +399,6 @@ La nouvelle architecture budgétaire (NAB), qui avait pour objectif d’amélior
 [^33]: 33 Article 4.1.4 du rapport annexé à la LPM. 34 Cf. décret n° 2021-830 du 28 juin 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DÉFENSE 25 -->
 
 Pour le P 146, la sous-exécution s’explique par des difficultés de réalisation de l’opération Empire, liées aux procédures de l’accord-cadre, ainsi que des programmes Scorpion et hélicoptères de nouvelle génération (HNG). Enfin, elle est due pour le P 178 au décalage à 2022 d’opérations initialement programmées en 2021 (maintenance lourde, opérations d’infrastructures relevant des bases de défense).
 
@@ -445,7 +422,6 @@ Le programme 212, et plus particulièrement l’OS Infrastructures de défense, 
 [^35]: 35 40 M€ au titre du contrat de performance énergétique (CPE) de Mourmelon et 40 M€ pour la prise en charge d’opérations de rénovation thermique inscrites au programme « Hébergement ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au global, hors opérateurs, ces différents appels à projets ont financé 138 M€ environ d’opérations relevant du périmètre budgétaire du P 212 en 202138.
 
@@ -458,7 +434,6 @@ Par ailleurs, le ministère des armées a pu également bénéficier de crédits
 [^36]: 36 50 M€ pour des surcouts constatés sur plusieurs opérations du programme « Hébergement », la construction du bâtiment des archives à Châtellerault (16 M€) et la partie contractuelle du CPE de Mourmelon (15 M€). 37 Lancé par la Direction de l’immobilier de l’État et la Direction de l’habitat, de l’urbanisme et des paysages après le Conseil de défense écologique du 12 février 2020. 38 54 M€ d’opérations de rénovation thermique supplémentaires ont pu être engagées. L’appel à projets TIGRE a également servi à financer 4,4 M€ d’opérations supplémentaires. 39 Concertation interministérielle des 29 et 30 mars 2021. 40 Le ministère des armées dispose également à fin 2021 d’un droit de tirage sur ce CAS de 300 M€, soit le plus élevé de tous les ministères, le ministère des armées n’étant pas astreint à la clause de retour paritaire.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DÉFENSE 27 -->
 
 -11 M€ répartis entre 2021 et 2022 en matière du projet de Cloud sécurisé et souverain ; - 5,1 M€ pour une vingtaine de projets s’inscrivant dans les objectifs de « sac à dos numérique de l’agent public » et « innovation et transformation numérique » ; - 2 M€ répartis entre 2021 et 2022 pour financer sept projets (« SHD handicap », « Majdc.fr »41, « valoriser les femmes dans le numérique et rechercher des talents féminins », « Pég@se », « SI pensions », « eurêka »42) et  financer le changement de licences de certains logiciels ; - 1,6 M€ pour trois projets relatifs à la cybersécurité.
 
@@ -471,7 +446,6 @@ La loi de finances rectificative a accordé 329 M€ en AE et CP au programme 17
 Au titre de la gestion 2021, sur l’ensemble de la mission Défense, 99,87 % des crédits de paiements disponibles ont été consommés. Seules 67 % des autorisations d’engagements (AE) disponibles ont été consommées43. Le ministère des armées calcule, quant à lui, le taux de consommation de la ressource ouverte en AE, hors autorisations d’engagement affectées non 41 Développement du site internet « ma journée défense et citoyenneté ». 42 Portail Eurêka, accessible depuis intradef ou internet, permettant aux soutenus d'accéder à de nombreuses démarches administratives. 43 70 % en intégrant le volume du CAS Pensions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 engagées (AEANE) et il s’établit à 91,4 % pour la mission Défense hors titre 2 en 2021, soit une augmentation de 0,4 % par rapport à 2020. Toutefois, une comparaison d’AE doit se faire sur des chiffres arrêtés et disponibles soit en LFI, soit en montant disponible global, après prise en compte de l’ensemble des reports. L’absence de prise en compte des AEANE, qui présentent le plus de difficultés à être engagées et donc les risques les plus importants, réduit donc la pertinence de cette comparaison.
 
@@ -486,7 +460,6 @@ Alors que ce phénomène était jusqu’à présent peu visible sur les taux de 
 De plus, le PIB s’est contracté de 5,7% en 202044. Du seul fait de cette baisse, l’effort de défense en 2020 a atteint l’objectif des 2% (2,01 % 44Taux de croissance nominale, c’est-à-dire inflation comprise.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DÉFENSE 29 -->
 
 exactement)45 alors que la cible pour 2020 était initialement estimée à 1,85 %. La forte progression du PIB en 2021 (+ 7%) pourrait toutefois momentanément ramener cet effort légèrement en deçà des 2% en 2021.
 
@@ -499,7 +472,6 @@ Le ministère des armées est en tout état de cause confronté à la nécessit�
 [^45]: 45 Initialement l’effort de défense était fixé à 2 % en 2025. 46 Chiffrage du ministère des armées correspondant à une annulation de 3 Mds€ au titre de la « marche » 2024-2025 et à une amputation d’1,3 Md€ pour la « marche » 2023-2024. 47 Loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t193 pages=30 -->
 - **Titre** : Tableau n° 4 : Effort de défense et répercussion sur les crédits du PIB
@@ -529,7 +501,6 @@ La trajectoire d’AE et de CP devra être réexaminée à la lumière des choix
 Source : Cour des comptes à partir des données Chorus
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DÉFENSE 31 -->
 
 Par ailleurs, le taux de consommation des AE s’élève à 105 % des AE ouvertes en LFI, mais uniquement à 70 % des AE disponibles sur la mission. En effet, le ministère des armées a bénéficié en début d’année 2021 d’importants reports d’AE liés à une sous-consommation en 2020. Les principaux programmes bénéficiaires ont été le programme 146 pour 14 079,5 M€ correspondant à des programmes d’armement (du fait notamment du report de 2020 à 2021, en raison de la crise sanitaire et de difficultés de négociations industrielles et commerciales, des programmes SCAF, MRTT standard 2 et SNLE 3G), et le programme 178 pour 1 789 M€ au titre des contrats de maintenance « verticalisés ».
 
@@ -550,7 +521,6 @@ Une des explications mise en avant par le ministère des armées tient égalemen
 [^48]: 48 Maritime Airborne Warfare System. 49 Main Ground Combat System. 50 Montant communiqué par la DGRIS lors d’un entretien avec la Cour.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ## IV - Perspectives associées à la trajectoire budgétaire
 
@@ -569,7 +539,6 @@ L’accroissement des restes à payer s’explique toutefois par deux phénomèn
 -Des acquisitions importantes de matériels, sur un rythme accéléré et une phase de passation des marchés publics liés à ces acquisitions. L’intégralité de leurs montants n’est toutefois pas forcément engagée d’emblée ; elle l’est le plus souvent par étape, ce qui renforce la rigidité de ces dépenses. 51 Les AEANE de la mission étaient passées de 14,5 Mds€ à 26 Mds€ de 2019 à 2020. 52 Cf. protocole du 9 décembre 2021 relatif à la mise en œuvre, par le ministère des armées, d’une expérimentation relative au renforcement de la fonction financière ministérielle et à l’évolution de l’exercice du contrôle budgétaire.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DÉFENSE 33 -->
 
 -L’impact du changement de stratégie de MCO, en particulier dans le domaine aéronautique ; la « verticalisation » de ces marchés de maintenance conduit à ce que les AE ne sont plus consommées année par année dans le cadre de tranches fonctionnelles ou opérationnelles. Désormais, les AE sont des engagements pluriannuels fermes sur 10 à 15 ans mais ce changement n’entraîne pas forcément de dépenses supplémentaires. Le programme 178 a représenté une part plus importante de ces dépenses en 2021 que le programme 146.
 
@@ -584,7 +553,6 @@ Le programme 146 reste pour autant le principal contributeur, ses restes à paye
 [^53]: 53 Indicateur exprimé en nombre d’années de ressources futures nécessaires pour couvrir les besoins de paiements, permettant d’apprécier la soutenabilité de l’évolution des restes à payer.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t193 pages=34 -->
 - **Titre** : Tableau n° 7 : Trajectoire des restes à payer P 146 actualisée en 2021
@@ -631,7 +599,6 @@ La soutenabilité de ces engagements devra être réexaminée à la lumière des
 [^5]: 5 0 000
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DÉFENSE 35 -->
 
 #### B - Reports de charges
 
@@ -646,7 +613,6 @@ Le programme 146 représente 74% de la dette fournisseurs (2 014 M€) et 32 % d
 [^54]: 54 La trajectoire est fixée à l’article 4.3 du rapport annexé à la LPM. 55 3 878 M€ alors que la prévision arrêtée en travaux de reprogrammation du deuxième compte-rendu de gestion (CRG2) de 2021 l’évaluait à 3 753 M€ (contre 3 663M€ lors du CRG1 et 3 518 M€ dans le document de programmation unique - DPU).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -655,7 +621,6 @@ Dans le cadre de la mise en œuvre du premier « budget vert », seules les dép
 S’agissant de ce premier axe, le ministère s’est engagé dans la réduction des consommations énergétiques des infrastructures et des mobilités non-opérationnelles. La consommation d’énergie du ministère a ainsi diminué de 22 % entre 2010 et 2020, hors carburants opérationnels. Dans le cadre de la stratégie ministérielle dédiée à la performance énergétique, signée fin mars 2020, 570 M€ seront investis d’ici 2025. Cet investissement permettra de remplacer, d’ici 2031, 10 % du parc de chaufferies au charbon et au fioul du parc (100 M€ dont 8 M€ en 2021, hors plan de relance de l’économie - PRE) et d’engager 12 contrats de performance énergétiques (470 M€ dont 73 M€ en 2021, hors PRE pour les sites de Castelsarrasin, Gap et Mourmelon). Ces investissements sont complétés par des travaux de rénovation énergétique inclus dans des opérations de construction et de réhabilitation (entre 8 et 15 % du coût des opérations) et 207 M€ de rénovation énergétique de bâtiments publics au titre du PRE. Le volet écologie du PRE (programme 362 « Écologie ») a d’ailleurs permis aux écoles rattachées au ministère de financer en 2021 plusieurs projets de rénovation thermique, à hauteur de 11,97 M€ pour l’Institut supérieur de l’aéronautique et de l’espace (ISAE), de 6,09 M€ pour l’École nationale supérieure des techniques avancées de Paris (ENSTA Paris) et de 5,18 M€ pour l’École polytechnique. Enfin, le recours aux énergies renouvelables sera accru avec la location à des entreprises, payant une redevance de 20 M€ par an au ministère, de 2.000 hectares de parcelles destinées à accueillir des installations photovoltaïques d’ici fin 2022, dans le cadre du plan « place au soleil ».
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DÉFENSE 37 -->
 
 En matière de protection de l’environnement, le ministère participe à des projets de recherche et développement via deux conventions de subvention : Micropac pour le suivi des populations de thons dans le Pacifique (0,15 M€) et Kivi Kuaka pour le suivi d’oiseaux migrateurs en lien avec les signes avant-coureurs de cyclones (0,4 M€). Le ministère concourt aussi à la protection de la biodiversité, dans le cadre d’une stratégie ministérielle ad hoc. 73 % des 274.000 hectares du domaine foncier du ministère sont ainsi classés en zone Natura 2000 et/ou inclus dans des zones naturelles d’intérêt faunistique et floristique, des parcs naturels régionaux ou des réserves naturelles nationales.
 
@@ -664,7 +629,6 @@ Enfin, les dépenses budgétaires du ministère des armées ont également un im
 La Direction des affaires financières (DAF) du ministère des armées a, pour sa part, mis en place un réseau ministériel des achats durables, doté d’un référent et animé par le réseau « achats » rattaché à cette direction. Ce réseau veille au développement et au respect des clauses relatives au développement durable dans les marchés publics passés par le ministère. L’indicateur qui permet de suivre ces achats responsables au sein du ministère des armées concerne cependant uniquement les marchés hors armement et MCO (soit environ 5 Mds€ par an). En 2020, 26 % des marchés notifiés dans ce périmètre restreint intégraient ainsi une disposition environnementale et 8 % une disposition sociale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Une extension et une publication de cet indicateur aux domaines de l’armement et du MCO serait souhaitable. L’impact sur le développement des circuits courts mériterait également d’être mesuré, eu égard notamment aux enjeux de recours préférentiel à des productions locales sensibles et de relocalisation de productions stratégiques pour les armées.
 
@@ -675,7 +639,6 @@ Recommandation n°2 (ministère des armées) Intégrer dans le projet et le rapp
 - aux achats durables et à la prise en compte des circuits courts dans les marchés publics de fournitures du ministère des armées, en lien avec le recours préférentiel à des productions locales sensibles et la relocalisation de productions stratégiques pour les armées.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DÉFENSE 39 -->
 
 # Chapitre II
 
@@ -692,7 +655,6 @@ Ce programme aux multiples facettes et intervenants représente 4,06 % des AE et
 [^56]: 56 In Projet annuel de performance (PAP) 2021 de la mission Défense, p. 20
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Exécution du P 144 par OS, en M€ de CP
 
@@ -735,7 +697,6 @@ Source : Cour des comptes d’après des données du ministère des armées
 Les crédits exécutés de l’OS « Renseignement », bénéficiant aussi d’1 M€ de fonds de concours au titre du projet franco-canadien « Monocle » et de 0,4 M€ d’attribution de produits, progressent de 13 % par rapport à l’exécution 2020 et de 18,4 % par rapport à la LFI 2021. Cette surexécution recoupe celle de 116 % des dépenses de titre 6 du programme. Celle-ci s’explique aussi par la méthode de programmation de la DGA qui prévoit des dépenses de l’Agence de l’innovation de défense (AID) en titre 3 mais les exécute finalement en titre 6. Les crédits exécutés en 2021 de l’OS « Prospective et préparation de l’avenir » sont, quant à eux, en hausse de 14,7 % par rapport à l’exécution 2020, bien que cette exécution soit inférieure de 5,1 % à la LFI 2021, du fait des crédits engagés par anticipation dans le cadre des mesures de rebond de 2020. Cette OS concerne les études amont précitées et les travaux pilotés par la DGRIS, au titre d’études, d’observatoires et d’accords internationaux.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DÉFENSE 41 -->
 
 Enfin, l’accroissement des dépenses de l’OS « Fonctionnement et activités spécifiques » du programme 144 (+ 5,2 % par rapport à la LFI et + 5,3 % par rapport à l’exécution 2020) contribue marginalement à sa montée en puissance ; elle s’explique principalement par une avance de subvention de 14,02 M€ réalisée en décembre 2021 au titre de 2022 pour l’Institut de recherche franco-allemand Saint-Louis (ISL). Cette OS  est, de plus, porteuse de deux risques budgétaires mineurs au titre de la contribution de la France à l’occupation de l’îlot du Héron à Djibouti (29,7 M€ d’AE et CP dont 3 M€ de taxes versés par les Français sur place) ainsi qu’à l’Agence européenne de défense (AED pour 6,8 M€ d’AE et CP). En effet, les autorités djiboutiennes souhaiteraient, dans le cadre de la renégociation de la convention d’occupation de l’îlot du héron en 2024, élever le montant de cette contribution à 70 M€ ; les dépenses de l’AED, initialement de 5 M€, sont quant à elles en augmentation constante.
 
@@ -744,7 +705,6 @@ Ces évolutions sont le produit de de la mise en œuvre de la LPM et de mouvemen
 Le programme 144 s’est, de plus, vu attribuer en début d’année 2021 des reports de crédits entrants à hauteur de 50,83 M€ en AE et 0,51 M€ en CP. La très grande majorité de ces AE (49,85 M€) a été affectée à des tranches fonctionnelles de la DGSE et les CP à un programme franco-canadien de jumelles de vision nocturne. Le programme 144 a ensuite bénéficié de deux décrets de transfert de crédits et d’un décret de virement, tous datés du 28 juin 2021. Un premier décret de transfert a porté sur un montant hors titre 2 de 114,9 M€ en AE du programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » vers le programme 144, soit le mouvement inverse du transfert de crédits réalisé en 2020 entre ces deux mêmes programmes. Il a permis de compléter le financement du régime d’appui pour l’innovation duale (Rapid) destiné aux petites et moyennes entreprises (PME) et aux entreprises de taille intermédiaire (ETI) de moins de 2 000 salariés. Un second décret, classifié, a transféré 76,4 M€ en AE et en CP du programme 129 « Coordination du travail gouvernemental » vers le programme 144 pour réaliser des investissements en systèmes d’information. Enfin, un décret de virement a affecté 50 M€ d’AE issues du programme 146 au programme 144 afin de financer des études préparatoires au Système de combat terrestre principal (Main Ground Combat System, MGCS). De surcroît, la LFR du 1er décembre 2021 a autorisé l’annulation de 30,1 M€ en AE et en CP sur le programme 144 pour gager les 179 M€ d’ouverture de crédits finançant partiellement les surcoûts OPEX-MISSINT de 2021. Ces annulations ont porté sur l’intégralité de la réserve de précaution des BOP de la DGRIS et de l’EMA, une partie de celle de la DGA pour des programmes de recherche franco-allemands et de la DGSE pour des achats de matériels. Le reliquat de crédits de la réserve de précaution du P 144 s’est élevé en fin d’année à 87,3 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Ces évolutions en gestion expliquent que 2,44 Mds€ d’AE et 1,74 Md€ de CP aient été exécutés en 2021, soit un niveau de consommation de CP identique aux crédits ouverts en fin d’année mais supérieur de 8,85 % aux crédits en LFI et de 12,6 % aux crédits exécutés en 2020. En revanche, les AE du programme 144 ont été sous-exécutées de 934,1 M€ (soit – 27,66 %) par rapport aux crédits disponibles fin 2021, du fait du report à 2022 de l’opération Fort neuf de Vincennes (pour 889 M€ d’AE), de deux projets de coopération européenne (17 M€ d’AE pour les projets Maritime Airborne Warfare System et Main Ground Combat System) et de la limite d’engagement annuel d’1 Md€ assignée à la DGA pour le programme 144.
 
@@ -755,7 +715,6 @@ Copiloté par le chef d’état-major des armées et le délégué général pou
 [^57]: 57 In PAP 2021 de la mission Défense, p. 312.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DÉFENSE 43 -->
 
 ###### Graphique n° 11 : Exécution du P 146 par OS, en M€ de CP
 
@@ -800,12 +759,10 @@ Source : Cour des comptes d’après des données du ministère des armées
 Ce programme est le plus gros consommateur d’AE (38,99 %) et de CP (34,71 %) exécutés de la mission Défense hors CAS Pensions. Il regroupe huit OS (dissuasion - DIS, environnement des programmes d’armement, programmes à effet majeur - PEM, autres opérations d’armement - AOA, activités opérationnelles, fonctionnement et activités stratégiques, infrastructures de défense, dépense hors dotation budgétaire) dont trois mobilisent 95,64 % de ses crédits. L’OS PEM en représente 48,84 %, l’OS DIS 34,29 % et l’OS AOA 12,51 %. En 2021, les PEM ont conduit à consommer des AE essentiellement pour les programmes d’hélicoptères interarmées légers (HIL, 3,02 Mds€), d’hélicoptères de combat Tigre (2,9 Mds€ avec toutefois un report en 2022 du premier versement de 127 M€ au titre du programme Tigre Standard 3 vers l’OCCAr, du fait d’un accord tardif de nos partenaires espagnols et d’hésitations de l’Allemagne à participer à ce programme) et d’avions de chasse Rafale (1,7 Md€). Ils ont contribué à la progression des crédits du P 146 avec une hausse de leurs crédits de paiement de 11 %, principalement pour les programmes Rafale (1,23 Md€), Barracuda (761 M€), Scorpion (750 M€) et des appareils multi-rôles de transport et de ravitaillement - MRTT (473 M€). Le ministère a également consacré 488,9 M€ d’AE et 616,9 M€ de CP au domaine spatial. En plus des projets IRIS, CELESTE, COMCEPT et OMEGA, ces crédits ont permis de mettre en service des systèmes spatiaux (satellite MUSIS et système CERES) et d’initier le programme Action et résilience spatiale (ARES). Le lancement du second incrément du segment sol du satellite Syracuse IV a cependant dû être reporté en 2022. De plus, le ministère des armées a, du fait de la crise sanitaire et de difficultés de négociations industrielles et commerciales, dû décaler en 2021 le lancement des programmes SCAF (engagé uniquement sur la phase de conception des démonstrateurs contrairement au PLF qui comportait la phase de conception et de réalisation, d’où un report d’1,1 Md€ d’AE et de 155,8 M€ de CP en 2022), MRTT Standard 2 et la troisième génération de sous-marins nucléaires lanceurs d’engins (SNLE 3G), mais aussi à avancer, dans le cadre du plan de soutien à l’aéronautique, des commandes en 2020 par rapport au calendrier de la LPM (601 M€ correspondant à l’achat de trois appareils A 330 pour en faire des MRTT ainsi qu’à des commandes effectives en 2021 pour huit hélicoptères Caracal et un avion léger de surveillance et de renseignement - ALSR58). Aucune autre mesure de rebond n’a été nécessaire en 2021 pour pallier les conséquences de la crise sanitaire mais le ministère des armées a bénéficié de crédits du plan de relance, gérés par la DGA, au titre d’un projet de « cloud sécurisé et souverain » via le programme 363 « Compétitivité » (4 M€ en AE et 1 M€ en CP en 2021, avec 7 M€ en AE et 10 M€ en CP prévus en 2022 pour compléter ce financement). L’ensemble des engagements relatifs au plan de soutien à l’industrie aéronautique de 2020 a, de plus, été réalisé fin 2021 (601 M€ en AE et 286 M€ en CP en 2020-2021 pour 601 M€ programmés de 2020 à 2026), comme l’illustre le tableau ci-après.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 [^58]: 58 Le financement de capacités additionnelles à l’ALSR a été reporté car les performances optroniques de cet appareil semblent inférieures aux attendus, ce qui pourrait renchérir le coût de ce programme.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DÉFENSE 45 -->
 
 <!-- tableau id=p045-t201 pages=45 -->
 - **Titre** : Tableau n° 8 :  Programme 146 – Engagements et paiements relatifs au plan de soutien à l’industrie aéronautique
@@ -827,7 +784,6 @@ Les principaux postes de dépenses relatifs à la dissuasion ont, quant à eux, 
 De nombreux mouvements de crédits intervenus en cours de gestion, et récapitulés ci-après pour les principaux d’entre eux, ont augmenté les ressources budgétaires du programme 146 qui comportait 21 Mds€ d’AE et 13,64 Mds€ de CP en LFI (+ 8 % par rapport à la LFI 2020). En début de gestion, le P 146 a bénéficié de reports de crédits entrants pour 25,55 Mds€ d’AE (dont 25,47 Mds€ de reports d’AE affectées sans être engagées sur des tranches dites fonctionnelles de programmes d’armement) et 3 M€ de CP. Ce programme a ensuite été concerné par trois des quatre virements du décret précité n° 2021-830 du 28 juin 2021. Un premier virement a permis, comme indiqué précédemment, d’abonder le programme 144, au titre du MGCS, à hauteur de 50 M€ d’AE issues du programme 146. A contrario, un deuxième virement a intégré au P 146 des crédits du P 178 (58,20 M€ en AE et 8,80 M€ en CP) pour financer la participation de l'EMA au projet Mentor de modernisation de la formation des pilotes de chasse. Enfin, un troisième virement de 17,50 M€ en AE et 1,7 M€ en CP du programme 178 vers le programme 146 a, dans le cadre du plan Brest Port 2025, financé les travaux d’aménagement nécessaires à l'accueil du programme d'armement « Système de lutte anti-mines futur » (SLAM-F). Quant aux fonds de concours abondant le programme, ils ont été nettement supérieurs aux prévisions en LFI (3,2 M€ en AE et CP) et atteint in fine 244,19 M€ d’AE et 62 M€ de CP en 2021 (contre 62,9 M€ d’AE et CP en 2020), notamment via des contributions de la partie allemande au financement du centre de formation de l'escadron C130J d’Évreux et de la Commission européenne au financement des actions et projets du programme. Les attributions de produits ont été aussi beaucoup plus élevées que prévu en LFI (69,6 M€ en AE et CP) avec un total de 616,99 M€ en AE et CP en fin d’année, provenant pour l’essentiel de cessions de biens mobiliers (525,5 M€). Elles ont en particulier permis de financer la commande des huit hélicoptères Caracal59 du plan de soutien à l’aéronautique et l’acquisition de Rafale supplémentaires pour compléter la flotte60, accélérer les paiements de l’OS PEM et libérer ainsi en 2022 les AE nécessaires à l’acquisition de compléments capacitaires de Rafale. Le programme 146 a également bénéficié de ressources exceptionnelles importantes en cours d’année à hauteur de 522 M€, soit 63,81 % des ressources exceptionnelles de la mission Défense. Ces recettes sont principalement issues du produit des cessions de 24 Rafale d’occasion à la Grèce et à la Croatie (122 M€ de recettes affectées dès 2021 au P 146 pour ce seul contrat de 528 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La loi de finances rectificative du 1er décembre 2021 a, quant à elle, autorisé, afin d’autofinancer partiellement les surcoûts OPEX-MISSINT, l’annulation de 179 M€, en AE et en CP dont l’essentiel (soit 100 M€ affectés pour l’essentiel aux programmes Tigre et A 400 M) a été prélevé sur la réserve de précaution du programme 146 (739,3 M€ d’AE et 445 M€ de CP restants en fin d’année, soit un niveau inédit depuis plusieurs années). À l’issue de ces différents mouvements, les crédits exécutés du programme 146 se sont élevés à 23,44 Mds€ d’AE (soit une sous-exécution de 50,47 %, moindre qu’en 2020 où elle atteignait 65,37 % des AE ouvertes) et à 14,21 Mds€ de CP, soit la quasi-totalité des crédits ouverts, comme en 2020.
 
@@ -836,7 +792,6 @@ Comme chaque année, les autorisations d’engagement affectées et non engagée
 59Le ministère a obtenu en contrepartie une ouverture de 150 M€ au titre du CAS Immobilier pour financer des projets relevant du P 212. 60 Pour compenser la vente de 12 Rafale d’occasion à la Grèce, la DGA a acheté à Dassault 12 Rafale neufs dont les paiements s’étaleront sur la période 2021-2025. En attendant la commande de 12 Rafale neufs annoncée pour 2023, la cession de 12 Rafale d’occasion à la Croatie sera compensée par des équipements de mission (radars à antenne active, pods) permettant de remettre en état des Rafale jusqu’alors utilisés pour le maintien en condition opérationnelle d’autres appareils.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DÉFENSE 47 -->
 
 représentent en 2021 un montant global de 23,32 Mds€ soit 98 % des AEANE de la mission défense. Elles sont néanmoins en baisse de 7,90 % par rapport à 2020, ce qui n’empêche pas le montant des restes à payer de progresser de 21,33 % par rapport à l’exercice précédent (soit 52,51 Mds€ contre 43,27 Mds€ en 2020). Ces AEANE portent principalement sur les programmes d’armement récapitulés dans le tableau ci-après.
 
@@ -864,7 +819,6 @@ Le niveau de ces AEANE, conjugué à celui des restes à payer, montre un écart
 [^61]: 61 Communications numériques tactiques et de théâtre, missiles Mica de nouvelle génération, systèmes de commandement et de conduite des opérations aérospatiales, camions équipés d’un système d’artillerie, systèmes de radiocommunication utilisant un satellite, avions de surveillance et d’intervention maritime et avions Falcon Albatros,,18 Mds€ pour la mise Sol air moyenne portée terrestre de nouvelle génération (système franco-italien de défense anti-aérienne dit « Mamba »), avions de transport tactique et stratégique A 400 M, frégates multi-missions, systèmes de dernier recours nouvelle génération, famille de missiles sol-air futurs, rénovation à mi-vie des missiles stratégiques air-sol moyenne portée améliorés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Ce phénomène de rupture de paiement a été amplifié par l’annulation d’une partie de la réserve de précaution au profit du financement des OPEX-MISSINT. Il nécessite une vigilance particulière pour éviter un dépassement du plafond des reports de charges, certes respecté au regard des crédits disponibles mais dépassé au regard des crédits ouverts en LFI.
 
@@ -875,7 +829,6 @@ Le programme 178 Préparation et emploi des forces (P 178) assure, sous la respo
 En 2021, le P 178 représente 34 % des AE et 27 % des CP exécutés de la mission64. Le programme s’est vu attribuer 864,9 M€ de crédits de paiement supplémentaires par rapport à ceux ouverts en LFI. Ces crédits proviennent principalement des recettes exceptionnelles de l’année (dont 62 À titre de comparaison, la différence entre les AE disponibles et les CP disponibles sur le P 146 (dont reports) s’élève en 2021 à 33,1 Mds€. 63 In article 8 du décret n° 2013-269 du 29 mars 2013 relatif à la lutte contre les retards de paiement dans les contrats de la commande publique, « recodifié » en 2018 et intégré au code de la commande publique sans changement de taux (article R2192-31 de la sous-section 4 intérêts moratoires, indemnités forfaitaire et complémentaire pour frais de recouvrement). 64 Hors CAS Pensions.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DÉFENSE 49 -->
 
 les produits de cessions des Rafale d’occasion à la Grèce et à la Croatie pour un montant de 134,2 M€, et les produits de remboursement de soins pour un montant proche de 209 M€). Le programme a également bénéficié de l’ouverture de 329 M€ de crédits en loi de finances rectificative destinés non seulement à couvrir le surcoût OPEX-MISSINT (279 M€) mais également le surcoût énergétique liés à l’augmentation des prix du baril de pétrole (50 M€).
 
@@ -888,7 +841,6 @@ Si la programmation des crédits du programme 178 augmente de 3 % en CP entre le
 [^65]: 65 Opérations d’infrastructures anciennement supervisées par le Service parisien de soutien de l’administration centrale (SPAC), supprimé en 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : Exécution du P 178 par OS, en M€ de CP
 
@@ -897,7 +849,6 @@ Source : Cour des comptes d’après des données du ministère des armées
 L’entretien programmé du matériel reste en 2021 le principal poste de dépenses du programme (Opération stratégique – Entretien programmé des matériels – OS EPM) et représente près de la moitié de ses dépenses (44 %). Cette opération stratégique correspond aux dépenses supportant les opérations de MCO, réalisées par des industriels ou en régie (Service industriel de l’aéronautique - SIAé) et contractualisées par les trois services de soutien (Service de soutien de la flotte - SSF, Structure intégrée du maintien en condition opérationnelle des matériels terrestres - SIMMT et Direction de la maintenance aéronautique - DMAé) ou par le Service interarmées des munitions (SIMu). Les marchés notifiés en 2021 au titre de la maintenance « verticalisée » représentent 75 % des dépenses de cette OS. Elle comprend aussi les achats de pièces de rechange.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DÉFENSE 51 -->
 
 Cette opération stratégique bénéficie d’une forte dynamique de consommation des crédits de paiement (+ 11% par rapport à l’exécution 2020) tout comme l’opération stratégique « Activité opérationnelle » (AOP) qui regroupe les dépenses directement liées aux activités opérationnelles et à l’entraînement des forces. En 2021, cette OS représente 13 % des dépenses du programme et sa consommation de CP est en hausse de 10 % par rapport à 2020, marquant un redressement dans la reprise de l’activité. Les dépenses « d’équipements d’accompagnement et de cohérence » (EAC), qui représentent 10 % des dépenses du programme, augmentent, quant à elles, de 9 % par rapport à l’exécution 2020 conformément à la LFI. Celle-ci prévoyait une augmentation similaire, pour permettre aux armées et services de soutien de mettre en œuvre leurs plans de transformation numérique66, et d’assurer le « complétement » des munitions.
 
@@ -908,7 +859,6 @@ L’année 2021, voit se concrétiser budgétairement le Commandement de l’esp
 [^66]: 66 En particulier DIRISI. 67 Ce commandement a été créé en novembre 2019, mais il ne disposait que de crédits provisoires en 2020 pour son installation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : AE ouvertes et AE consommées sur le P 178, 2015-2021, en M€
 
@@ -937,7 +887,6 @@ Dans le même temps, un travail important a été réalisé pour engager les AE 
 Si le P 178 n’est pas affecté par le plan de relance en gestion 2021, il a dû supporter encore cette année la majorité des dépenses liées à la crise sanitaire (70 % du total des dépenses). Celles-ci s’établissent à 45,9 M€ auxquels il faut ajouter le financement de la mission intérieure Résilience 68 À titre de comparaison, les AEANE du P146 s’élèvent à 23 464M€, soit une baisse limitée à 7,89 % par rapport à 2020.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DÉFENSE 53 -->
 
 (géré sur la provision OPEX-MISSINT) pour un coût de 4,8 M€ hors titre 2 (et 2,69 M€ sur le titre 2 relevant du P 212), sans commune mesure toutefois avec les dépenses de 2020 (263 M€).
 
@@ -965,7 +914,6 @@ La poursuite de l’opération Résilience a notamment été marquée par le dé
 [^69]: 69 Voir infra – BOP 212 pour les conséquences sur le titre 2, et le recours à la réserve opérationnelle. 70 Création d’antennes hospitalières des armées recentrées sur les besoins des militaires, réorganisation de la direction centrale du SSA, initiation d’un chantier numérique afin d’aboutir à un SI sécurisé en matière de données de santé, mise en œuvre d’une politique des équipements, développement d’une politique de ressources humaines (RH) spécifique.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ## IV - Programme n°212 – Soutien de la politique de défense
 
@@ -982,7 +930,6 @@ Après la prise en compte de l’ensemble de ces mouvements, les crédits dispon
 [^71]: 71 En 2020 : 1 276 M€ en CP et 1 321 M€ en AE.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DÉFENSE 55 -->
 
 ###### Graphique n° 14 : Exécution du P 212 hors T2 par OS, en M€ de CP
 
@@ -1011,7 +958,6 @@ Le principal poste de dépenses est constitué par l’opération stratégique �
 [^72]: 72 Institution de gestion sociale des armées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 L’opération stratégique « Infrastructures de défense » (OS-INFRA), qui représente 35 % des dépenses du programme en 2021, permet de financer la politique de logement familial, l’hébergement en enceinte militaire, les locaux de travail et les réseaux d’intérêt général. Cette OS a bénéficié indirectement des financements du plan de relance.
 
@@ -1030,7 +976,6 @@ La programmation des crédits de titre 2 a augmenté d’1,6 % entre les LFI 202
 [^73]: 73 Initialement prévu sur les crédits du CAS Immobilier. 74 Dépenses de maintenance (gros entretien renouvellement).
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION DÉFENSE 57 -->
 
 Les recettes se sont élevées en 2021 à 309,2 M€, en forte hausse par rapport à la prévision initiale, sous l’effet d’une augmentation des attributions de produits versées au SSA (+ 57,4 M€). Cette augmentation en cours de gestion résulte du maintien de la garantie de financement interministérielle, mise en œuvre en 2020 et reconduite en 2021, afin de pallier la forte baisse des activités hospitalières et de renforcer la trésorerie des hôpitaux publics affectés par la crise sanitaire. Ces recettes ont notamment concouru au financement des mesures du « Ségur de la santé » visant à revaloriser les métiers des soignants (poursuite de la mise en place du complément de traitement indiciaire au profit des personnels des hôpitaux d’instruction des armées, et revalorisation des gardes des internes civils). De plus, l’arrêté du 3 novembre 2021 portant répartition des crédits, en provenance du programme 551 « Provision relative aux rémunérations publiques », a permis l’ouverture sur le titre 2 du programme 212 de crédits d’un montant de 4,13 M€.
 
@@ -1041,7 +986,6 @@ Hors CAS Pensions, la gestion 2021 a été marquée par une forte tension sur le
 [^75]: 75 Instauration de l’indemnité de mobilité géographique (IMGM) correspondant à une hausse de 38 M€ par rapport au socle de 36 M€ des indemnités auxquelles l’IMGM se substitue (complément et supplément à l’indemnité pour charges militaires – COMICM et SUPICM). 76 Congés maladie et autres arrêts d’activité. 77 Les attributions de produits n’ayant été perçues qu’en cours d’année.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 + 5,8 M€). Des mesures de redressement ont dès lors été mises en œuvre après le premier suivi de gestion, à hauteur de 65 M€ 78. Elles ont consisté en :
 
@@ -1074,7 +1018,6 @@ Au final, les mesures de redressement ainsi que la moindre exécution conséquen
 [^78]: 78 65 M€ constitués de 35,2 M€ d’économies en dépenses et de 29,9 M€ de « ressources » supplémentaires (23 M€ d’attribution de produits et 6,9 M€ de rétablissements de crédits en atténuation des dépenses). 79 Perturbation des possibilités d’escales. 80 46 M€ en 2020.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION DÉFENSE 59 -->
 
 #### C - Les effectifs
 
@@ -1089,7 +1032,6 @@ Le ministère des armées estime que le volume global de recrutement en 2021 n�
 [^81]: 81 Il s’agit d’une régularisation ; le ministère des armées rémunérait déjà ces personnels sans remboursement du SGDSN depuis le 1er janvier 2020.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Il est à noter que le périmètre du plafond d’emplois ministériel inclut le SIAé alors que l’article 6 de la LPM l’exclut pour la trajectoire d’effectifs décrite. Le ministère des armées précise que la cible d’effectifs fixée pour 2025 par la LPM inclut les effectifs du SIAé, à l’exception de ses besoins en effectifs supplémentaires, couverts par une augmentation du schéma d’emploi du ministère des armées. Il justifie ce traitement spécifique par le mécanisme d’avance des rémunérations et charges sociales du SIAé, puis le remboursement de cette avance par le compte de commerce 90283. Or, afin de gagner en lisibilité et de disposer d’une vision globale de l’ensemble des effectifs affectés à la mission Défense, la Cour ne peut que recommander d’inclure l’ensemble des effectifs dont tous ceux affectés au SIAé dans la trajectoire de l’article 6 de la LPM et dans le schéma d’emploi ministériel. Cette inclusion serait d’autant plus opportune que les effectifs supplémentaires du SIAé sont rémunérés par des crédits issus de la mission Défense via les contrats obtenus par le SIAé auprès de son client principal (à hauteur de 90%) qu’est la DMAé (direction de la maintenance aéronautique).
 
@@ -1098,7 +1040,6 @@ Les mesures prises pour maitriser la masse salariale (décalage des recrutements
 [^82]: 82 Périmètre du plafond d’emplois ministériel (PMEA) : y compris SIAé et Présidence de la République, hors apprentis et volontaires du SMV. 83 Processus qui fait par ailleurs l’objet d’une recommandation de la NEB du compte de commerce 902. 84 Un transfert de 2 ETPT en cours de gestion a ramené le plafon d’emploi de 272 224 à 272 222 ETPT
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION DÉFENSE 61 -->
 
 ###### Graphique n° 15 : Plafond d’emplois voté et exécuté, Mission Défense, 2017-2021 (en ETPT)
 
@@ -1107,7 +1048,6 @@ Source : Cour des comptes à partir des données du ministère de la défense
 Comme l’année dernière, cette situation globale masque un déséquilibre entre catégories de personnels. À titre d’information l’écart est positif pour les personnels civils entre le plafond d’emplois prévu dans les documents budgétaires qui n’est qu’informatif85 (63 312 ETPT)86, et l’effectif moyen réalisé à fin décembre (63 981  ETPT)87. Toutefois, le plafond d’emploi par rapport à la cible établie par le ministère est négatif (cible de 64 153 ETPT88). Cette différence entre les cibles indicatives et les cibles fixées en cours de gestion par le ministère des armées traduit l’effort de recrutement porté principalement par les personnels de catégorie A et dans les directions ayant le plus de facilités à recruter des personnels civils, soit la DGA et la Direction générale de la sécurité extérieure (DGSE). Les directions ayant le plus de facilités à recruter des personnels civils sont autorisées à anticiper la réalisation de leur cible des années à venir. Ce système modifie en gestion la nature des recrutements ; la typologie des recrutements évolue sensiblement avec l’embauche accrue d’experts civils, au détriment d’autres catégories de personnels. Si ce mécanisme d’avance-retard a permis au ministère des armées une certaine souplesse en termes 85 Article V.A.3.1. du Recueil des règles de comptabilité budgétaire de l’Etat. 86 Chiffre issu du projet annuel de performance 2022 du P 212. 87 Chiffre issu de la SYMEFF de décembre 2021 – onglet stock. 88 Chiffre issu du SIG 2021 dont apprentis et SMV.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 de gestion, il doit toutefois, selon le ministère, prendre fin d’ici 2023 pour les avances consenties depuis le début de la LPM.
 
@@ -1120,7 +1060,6 @@ Ce phénomène de « repyramidage »90 doit toutefois rester compatible avec la 
 [^89]: 89 Combattants cyber, officiers subalternes plus qualifiés du programme Scorpion, etc. 90 Utilisation d’une ressource humaine d’expert plus coûteuse au détriment d’une autre moins coûteuse, par exemple des militaires du rang. 91 Moindre réalisation d’exercices et d’entraînements.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION DÉFENSE 63 -->
 
 # Chapitre III
 
@@ -1141,7 +1080,6 @@ La dépense fiscale n° 120144 « Exonération des indemnités versées aux mili
 [^92]: 92 23° bis de l’article 81 du code général des impôts : « [Sont affranchies de l’impôt] les indemnités versées aux militaires au titre de leur participation aux opérations visant à la défense de la souveraineté de la France et à la préservation de l'intégrité de son territoire, engagées ou renforcées à la suite des attentats commis sur le territoire national en 2015. »
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Tableau n° 10 : Nombre de bénéficiaires des indemnités pour service en campagne (en ETPE)
 
@@ -1152,7 +1090,6 @@ La dépense fiscale n° 120127 « exonération des indemnités versées aux rés
 [^93]: 93 Pour les bénéficiaires en-dessous des seuils d’impôt sur le revenu. 94 Selon le tome II Voies et moyens 2021, et selon le Projet annuel de performance de la mission Défense pour 2021.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION DÉFENSE 65 -->
 
 (+ 83 % entre 2014 et 2021), alors que la population intéressée95 n’augmente « que » de 48 % sur la période 2014-2020. Le nombre de bénéficiaires n’est toutefois pas communiqué par le ministère des armées pour l’année 2021.
 
@@ -1165,7 +1102,6 @@ En outre, le ministère des armées souligne que ces mesures, notamment la dépe
 [^95]: 95 Évolution des effectifs de réservistes sous engagement à servir dans la réserve (ESR) par catégorie sur 18 ans, www.data.gouv.fr. Le ministère des armées confirme en 2021 que le périmètre de la dépense fiscale est plus large que celui des indemnités des réservistes, et son montant corrélé au nombre de bénéficiaires et à la durée d’instruction. 96 La Cour recommandait que les ministres chargés de l’économie et du budget reviennent sur cette exonération non justifiée et réintègrent les rémunérations des réservistes dans le droit fiscal commun.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 La Cour maintient donc sa recommandation de 2020. Dans l’hypothèse où l’évaluation demandée par la Cour aboutisse à un maintien de la dépense fiscale n°120127, il serait nécessaire de procéder à un ajustement du code général des impôts, afin d’assurer une base juridique légale à cette indemnité.
 
@@ -1176,7 +1112,6 @@ Source : Cour des comptes à partir des données Chorus
 [^97]: 97 Article 300 du bulletin officiel des impôts, BOI-RSA-CHAMP-10-30-10, relatif aux traitements publics. 98 Réponse ministérielle Manguy, Journal officiel de la République française, n° 19576, 6 août 1966, p. 2748.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION DÉFENSE 67 -->
 
 Recommandation n°4 (ministère des armées, ministère de l’économie, des finances et de la relance) : Rattacher les dépenses fiscales n°s120127 et 120144 au programme 212 afin de les évaluer, conformément à l’encadrement fixé par les lois de programmation des finances publiques,  à partir des données transmises par le ministère de l’économie, des finances et de la relance. Si la prorogation de la dépense fiscale n°120127 est justifiée, saisir le ministère de l’économie, des finances et de la relance pour procéder à la modification de l’article 81 du code général des impôts afin de lui assurer une base légale.
 
@@ -1187,7 +1122,6 @@ Le périmètre des opérateurs du ministère des armées n’a pas évolué en 2
 Les dépenses exécutées de ces opérateurs sont, dans une moindre mesure qu’en 2020, surexécutées au regard de la LFI. Elles représentent 450,49 M€ en 2021 pour 441,87 M€ budgétés en LFI, soit une progression d’1,95 % (contre + 7,49 % en exécution 2020 par rapport à la LFI 2020). Ce niveau de dépenses est inférieur de 4,36 % à celui exécuté fin 2020. Cette progression des dépenses des opérateurs provient en 2021 de la hausse de leurs dotations en fonds propres (+ 34,98 %, soit + 7,87 M€ sur un total de 30,35 M€), dont le montant global se situe 1,5M€ en-deçà de celui de 2020. Leurs subventions et charges de service public restent en revanche quasi constantes en fin de gestion 2021 par rapport à la LFI (420,14 M€ pour 419,39 M€ votés) mais inférieures de 19 M€ à l’exécution de ces crédits en 2020. On notera que s’y ajoutent d’autres versements de subventions et charges de service public à des opérateurs ne relevant pas de la tutelle du ministère des armées : 100 M€ au profit du Centre national d’études spatiales (CNES) depuis le programme 146, 8,8 M€ au profit du Commissariat à l’énergie atomique et aux énergies alternatives (CEA), et 4,1 M€ à celui de l’Institut de radioprotection et de sûreté nucléaire (IRSN) depuis le programme 212.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : Exécution par opérateurs de la mission Défense, 2014-2021 (en M€ de CP)
 
@@ -1196,7 +1130,6 @@ Source : Cour des comptes d’après les données du ministère des armées
 Ces évolutions s’expliquent notamment par la crise sanitaire qui a entraîné des conséquences budgétaires plus limitées qu’en 2020 sur ces structures, à l’exception des trois musées précités. La baisse de leur fréquentation, liée à l’épidémie de Covid 19, a conduit à des pertes de recettes conséquentes et nécessité une augmentation de leurs ressources. Cette hausse est de + 46,29 % pour le musée de l’armée, + 40,64 % pour le musée de la marine et + 15,80 % pour le musée de l’air et de l’espace. Cette progression est cependant globalement moindre en valeur absolue que l’an passé (+ 12,77 M€ contre + 18 M€ en 2020). Elle s’explique principalement, excepté pour le musée de l’air et de l’espace (- 4,41 %), par un accroissement des dotations en fonds propres de 23,16 % pour le musée de l’armée et surtout de 79,82 % (soit + 8,11 M€) pour le musée de la marine. Dans ce dernier cas; cette évolution est aussi liée aux travaux du site du palais de Chaillot qui ont nécessité des travaux de désamiantage et une actualisation du cadencement des versements du musée à l’Opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), tout en empêchant l’accès au musée du public pendant plusieurs mois et réduisant d’autant ses recettes. Les subventions et charges de service public de ces opérateurs ont, quant à elles, connu des évolutions contrastées puisque celles du musée de l’armée (+ 49,26 %, soit + 3,71 M€) et celles du musée de l’air et de l’espace (+ 21,79 % soit + 1 M€) ont augmenté, tandis que celle du musée de la marine a diminué (- 2,26 %).
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION DÉFENSE 69 -->
 
 La crise sanitaire n’en a pas moins eu des conséquences sur l’activité d’autres opérateurs du ministère des armées. L’ONERA a ainsi bénéficié d’1,9 M€ de crédits du plan de relance (programme 362 « Écologie » 99), de 4,6 M€ du plan de soutien à l’aéronautique pour financer des investissements dans ces domaines et du dégel intégral de sa réserve de précaution. Il a mis en place une prime ponctuelle et non reconductible de 200 € bruts (soit 0,56 M€ de coût global et 0,4 % de la masse salariale de 2021), versée aux salariés pour compenser les sujétions individuelles liées à la crise sanitaire. Les écoles sous tutelle de la DGA (ENSTA Bretagne, ENSTA Paris, ISAE-Supaéro, école polytechnique, institut polytechnique de Paris) ont, quant à elles, réduit leurs dépenses de fonctionnement et vu leurs recettes propres liées aux loyers et à la restauration diminuer.
 
@@ -1205,7 +1138,6 @@ De plus, l’année 2021 a été marquée par la négociation et l’élaboratio
 Enfin, les effectifs sous plafond de ces opérateurs ont, comme en 2020, été sous-exécutés par rapport au plafond de la LFI (6 981 ETPT) avec une prévision d’exécution de 6 916,24 ETPT. Ils ont cependant augmenté de 1,26 % (soit + 86,2 ETPT) au regard de l’exécution de 2020. En revanche, comme en 2020 aussi, les effectifs hors plafond, financés sur des recettes propres aux opérateurs, ont été surexécutés de 14,5 % par rapport à la LFI 2021 et de 14,2 % au regard de ces effectifs réalisés en 2020 (soit + 122,3 ETPT). 99 L’ISAE-Supaéro, l’ENSTA Paris et l’École Polytechnique ont également bénéficié de crédits de ce programme, comme indiqué dans la partie 1-5 L’incidence des dépenses budgétaires sur l’environnement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : Effectifs sous plafond exécutés des opérateurs 2017-2021 (en ETPT)
 
@@ -1216,7 +1148,6 @@ L’essentiel de la sous-exécution des effectifs sous plafond s’explique par 
 Les surexécutions des effectifs hors plafond concernent, quant à elles, principalement des opérateurs rattachés au programme 144 (732 ETPT hors plafond en LFI 2021 pour 882 ETPT hors plafond réalisés et exclusivement financés sur des recettes propres). Elles s’expliquent surtout par la reprise économique rapide qui a eu des répercussions positives sur l’activité de recherche et s’est traduite par une augmentation des contrats de recherche. Ces recrutements supplémentaires concernent l’École polytechnique (+46 ETPT par rapport à la LFI), l’ISAE (+ 23 ETPT en exécution mais en conformité avec le budget initialement présenté en 2021), l’ENSTA Paris (32,8 ETPT supplémentaires au regard de la LFI, soit + 192,9 %) et l’ONERA (+ 43,2 ETPT par rapport à la LFI, soit + 31,1 %).
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION DÉFENSE 71 -->
 
 ## III - Les fonds sans personnalité juridique
 
@@ -1229,7 +1160,6 @@ L’enjeu budgétaire de ces FSPJ apparaît limité au regard de celui d’autre
 [^100]: 100 In Le budget de l’État en 2018 - Résultats et gestion, Cour des comptes, mai 2019, p. 157
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Le fonds de prévoyance de l’aéronautique et le fonds de prévoyance militaire sont gérés par l’établissement public des fonds de prévoyance militaire et de l’aéronautique (EPFP). Ces deux fonds ne perçoivent aucun crédit budgétaire. Ils ont versé à leurs bénéficiaires101 en 2021 respectivement 5,9 M€ et 26,1 M€ contre 5,6 M€ à 119 bénéficiaires (soit un montant moyen par personne de 47.058 €) et 26,19 M€ à 818 bénéficiaires (soit un montant moyen par personne de 32.017 €) en 2020. Les frais de gestion appliqués à ces fonds sont de 6,95 %102 en 2021 (contre 7,16 % en 2020) pour le fonds de prévoyance de l’aéronautique ainsi que de 3,66 % (contre 3,62 % en 2020) pour le fonds de prévoyance militaire.
 
@@ -1248,7 +1178,6 @@ En 2021, comme l’illustre le tableau ci-après, 53,3 M€ ont été versés au
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION DÉFENSE 73 -->
 
 Après une baisse de 3,09 % des versements du RATOCEM entre 2020 et 2019, leur stabilité entre 2020 et 2021 s’explique par la prédominance d’allocataires (75 % d’entre eux) recevant des rentes trimestrielles hors amiante. Le coût moyen de ces rentes est, en effet, moindre que celui des rentes versées au titre de l’amiante, aussi bien aux titulaires qu’à leurs ayants-droit. Or, ces versements de rentes liées à un « préjudice amiante » ont augmenté en 2021 de 0,8 M€ par rapport à 2020, ce qui explique l’impact limité de la baisse d’effectifs susmentionnée sur le montant total des rentes versées (- 0,1 M€ en 2021 par rapport à 2020). Enfin, les frais de gestion du RATOCEM apparaissent particulièrement faibles (1 %, soit 0,51 M€).
 
@@ -1259,7 +1188,6 @@ Depuis son lancement en 2017, le fonds d’investissement Definvest vise à pren
 [^103]: 103 Sous-action 07-03 Études amont, OS Prospective et préparation de l’avenir et domaine « recherche et captation de l’innovation », pour le fonds Definvest ; aucune sous-action n’est en revanche indiquée pour le Fonds innovation défense et pour le fonds Def’Fi dans le PAP de la mission Défense de 2021.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Le Fonds innovation défense, créé en septembre 2020 et dont la gestion est également assurée par Bpifrance, vise, quant à lui, au soutien d’entreprises développant des technologies d’intérêt défense, duales et transversales aux différents systèmes de défense. La dotation du FID atteint 200 M€ sur sept ans. Cette dotation n’a été consommé en 2021 qu’à hauteur de 66,66 % (soit 20 M€ exécutés pour 30 M€ en LFI) pour financer les projets de deux sociétés spécialisées dans le développement des technologies quantiques. Aucun autre projet n’a pu être financé, du fait de la production tardive d’une étude juridique clarifiant les liens entre Bpifrance et le ministère des armées et des retards pris par plusieurs entreprises à dépose, r leurs dossiers auprès du FID.
 
@@ -1270,12 +1198,10 @@ Il serait nécessaire que le ministère des armées précise dans le projet annu
 De plus, si le choix du ministère des armées de recourir à un opérateur expérimenté en matière de gestion d’actifs (Bpifrance en l’espèce) peut être acceptable en termes opérationnels, la transparence insuffisante relative aux versements effectués à ces fonds, non mentionnés dans les documents budgétaires communiqués au Parlement, doit être corrigée, comme y invitait la recommandation n°4 de la Cour figurant dans la note d’exécution budgétaire de la mission Défense de 2020. Les échanges avec le ministère des armées ont toutefois permis d’acter l’intégration de cette information dans le rapport annuel de performance (RAP) de 2021 et la Cour sera attentive au respect de cet engagement. Il apparaît, en revanche, finalement moins pertinent de publier des données sur les décaissements par opération ou les frais de gestion afférents aux opérations financées par ces fonds pour des raisons liées à la concurrence internationale dans ce domaine et à la nature défensive des fonds concernés. Il n’en demeure pas moins que le ministère des armées doit veiller à ce que les taux appliqués à ces frais par Bpifrance conservent un caractère raisonnable. De ce fait, la Cour, sous réserve de la mention effective dans le rapport annuel de performance de 2021 et les PAP et RAP des exercices suivants des versements à tous ces FSPJ, peut considérer une partie de sa recommandation de l’an passé comme prise en compte, tout en l’actualisant en conséquence. La Cour demande néanmoins au ministère des armées de lui communiquer l’accord de confidentialité le liant à Bpifrance pour la gestion des fonds précités ainsi que les montants de leurs frais de gestion soumis au secret des affaires et de ce fait non publiables dans la présente note d’exécution budgétaire.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION DÉFENSE 75 -->
 
 ##### Recommandation n°5 (ministère des armées) : Retracer, dans les PAP et les RAP, le montant global des frais de gestion des fonds sans personnalité juridique rattachés au ministère des armées ainsi que les décaissements pour chacun de ces fonds et préciser le devenir du fonds Def’Fi (ex-SOFIRED, 45 M€ de dotation en capital).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ## IV - La démarche de performance et la comptabilité analytique
 
@@ -1290,7 +1216,6 @@ La norme d’activités utilisée par le ministère des armées pour définir sa
 104Engins blindés de reconnaissance et de combat (EBRC), engins blindés multi-rôles (EBMR) et véhicules de l’avant blindés (VAB). 105 AMX10 RC et blindés Jaguar de nouvelle génération pour les EBRC, nouveaux véhicules Griffon et autres VAB pour les EBMR 106 Dépenses du programme 178, et dépenses de titre 2.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION DÉFENSE 77 -->
 
 dans la partie 3.1.1.2 du rapport annexé à la LPM 2019-2025. « Garantir un niveau de disponibilité des matériels des armées et d’activité opérationnelle compatible avec la préparation et la réalisation des missions ». Par exemple, pour l’armée de terre : journées de préparation opérationnelle (JPO) ; pour la marine ou l’armée de l’air : heures de vol par pilote de chasse), et repris dans les projets et rapports annuels de performance budgétaire (PAP et RAP). Fondés sur ces normes, pour certaines constantes depuis plusieurs décennies, ces objectifs ne transcrivent que des aspects quantitatifs mélangeant le plus souvent activité opérationnelle et entraînement. Le PAP du programme 178 précise pour l’objectif « assurer la préparation des forces dans les délais impartis pour permettre la montée en puissance maximale des capacités militaires prévues », les données de réalisation et de prévision de 2018 à 2021 au titre des indicateurs « niveau de réalisation des activités et de l’entraînement » et « disponibilité des matériels par rapport aux exigences des contrôles opérationnels » Le détail des résultats est présenté dans le tableau ci-après.
 
@@ -1301,7 +1226,6 @@ De plus, la norme d’activité guide la trajectoire de dépenses d’indemnité
 [^107]: 107 Indicateur 5.1 du PAP. 108 Certains objectifs remontent à la première LPM de 1977. 109 6 en 2019, la crise sanitaire ayant eu des conséquences en 2020 sur le niveau d’activité des armées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t202 pages=78 -->
 - **Titre** : Tableau n° 11 : Indicateurs concourant à la norme d’activité du ministère des armées
@@ -1359,7 +1283,6 @@ Conforme cible initiale et LPM Conforme cible initiale mais pas LPM Non conforme
 Source : Cour des comptes d’après les données issues des PAP et RAP
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION DÉFENSE 79 -->
 
 #### B - Un déploiement achevé de la comptabilité analytique au sein du ministère des armées
 
@@ -1372,14 +1295,12 @@ En revanche, ces modèles de comptabilité analytique mis en production en 2021 
 Cette comptabilité analytique répond ainsi avant tout à des objectifs opérationnels ; elle est utile aux décisions de gestion, sans être consacrée prioritairement à la recherche d’économies. À ce stade, il n’est pas envisagé de déployer de nouveaux modèles et aucun nouveau service n’a exprimé la volonté de s’inscrire dans la démarche ministérielle de déploiement de comptabilité analytique. Dans ces conditions, la Cour considère comme mise en œuvre sa recommandation n° 5 de l’an passé pour la mission Défense (« achever les travaux de déploiement de la comptabilité analytique »). Elle invite toutefois le ministère des armées à poursuivre l’effort de déploiement de modèles de comptabilité analytique dans les structures susceptibles de les utiliser en son sein, notamment pour répondre à des besoins nouveaux ou émergents, et à rester attentif aux éventuels nouveaux modèles de comptabilité analytique qu’il serait utile de déployer. 110MCO terrestre (SIMMT), Administration générale et soutien commun (SCA), « Médecine des Forces » (SSA), Journée Défense Citoyenneté (DSNJ), Service Militaire Volontaire (SMV/DSNJ), Direction Technique de la DGA, Service de l’Infrastructure de la défense, Organismes de formation, Direction Interarmées des Réseaux d'Infrastructure et des Systèmes d'Information de la Défense
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 # Annexes
 
 Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ........................81 Annexe n° 2 : : Suivi des recommandations formulées au titre de l’exécution budgétaire 2020 ...........................................................................82
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION DÉFENSE 81 -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

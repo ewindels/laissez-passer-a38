@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -104,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -153,7 +151,6 @@ Le compte retrace :
 - le produit des redevances domaniales ou des loyers perçus par l’État, provenant des concessions ou autorisations de toute nature de la compétence du représentant du ministre chargé du budget dans le département, des concessions de logement dont l’État est propriétaire ou locataire et des locations d'immeubles de son domaine privé, ainsi que les redevances et les loyers du domaine public et privé dont le ministre des armées est le gestionnaire.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 2° en dépenses :
 
@@ -170,7 +167,6 @@ Le compte retrace :
 Les données concernant l’évolution des surfaces de bureaux utilisées par les services de l’État sont compilées dans le cadre de la constitution du document de politique transversale (DPT) consacré à la politique immobilière de l’État.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -205,7 +201,6 @@ Toutefois, ainsi que l’indiquait le rapport annuel de performance de la missio
 Cet indicateur a d’ores et déjà été développé et figure dans le document de politique transversale immobilière de l'État.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Gestion du patrimoine immobilier de l'État Mission 11 -->
 
 Il est donc décliné sur le périmètre d’une douzaine de programmes du budget général.
 
@@ -252,7 +247,6 @@ Dans le cadre de la gestion domaniale, la notion de SUB constitue la donnée de 
 Pour l’inventaire immobilier, la SUB est également la donnée structurante. À la différence de la SUN, elle est la seule à être fiabilisée par les services du Domaine et les comptables publics. Elle entre dans la valorisation du parc immobilier au bilan de l'État, et constitue l’un des points d’audit de la Cour des comptes dans sa mission annuelle de certification des comptes de l'État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 Enfin, en matière de communication, la SUB est la notion de surface utilisée pour communiquer.
 
@@ -261,7 +255,6 @@ En second lieu, dans la perspective de l’évolution des modes de travail, la S
 La prévision actualisée pour 2021 et les objectifs 2022 et 2023 sont baissiers, dans la logique de la politique de densification et d’optimisation des surfaces de la politique immobilière de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -278,7 +271,6 @@ La prévision actualisée pour 2021 et les objectifs 2022 et 2023 sont baissiers
 (+ : excédent ; - : charge)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -311,7 +303,6 @@ Le taux annuel moyen de décote dépend fortement des caractéristiques des opé
 Pour chaque opération, la décote dépend, au cas par cas, du projet concret, dans les limites posées par les dispositions législatives et réglementaires qui encadrent le dispositif. Il est donc possible que deux opérations a priori similaires, par exemple la construction de logements PLAI (prêt locatif aidé d’intégration), donnent lieu à un taux de décote différent.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Gestion du patrimoine immobilier de l'État Mission 15 -->
 
 Un mécanisme de plafonnement de la décote a été introduit par le décret n° 2019-1460 du 26 décembre 2019. Ce dernier insère un nouvel article R3211-32-7 au code général de la propriété des personnes publiques (CG3P), qui a pour objet de fixer un plafond du taux de décote en fonction du coût moyen du logement social, lorsqu’une collectivité territoriale, un établissement public ou encore une société disposent de réserves foncières ou de bien susceptibles d’accueillir un programme de logement sociaux, pour une surface de plancher au moins égale à celle du programme prévu par le demandeur.
 
@@ -324,7 +315,6 @@ Le coût cumulé total depuis la mise en place du dispositif en 2009 s’élève
 S’agissant des redevances domaniales, la loi de finances pour 2020 revue par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 ainsi que la loi de finances pour 2021 prévoyaient 90 M€ de produits rattachés au CAS immobilier. Cette prévision est maintenue pour 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -340,7 +330,6 @@ S’agissant des redevances domaniales, la loi de finances pour 2020 revue par l
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Gestion du patrimoine immobilier de l'État Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -358,7 +347,6 @@ S’agissant des redevances domaniales, la loi de finances pour 2020 revue par l
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -389,7 +377,6 @@ S’agissant des redevances domaniales, la loi de finances pour 2020 revue par l
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -406,7 +393,6 @@ Aucune programmation de crédits n’est envisagée pour 2022.
 Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Contribution des cessions immobilières au désendettement de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 721 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -431,7 +417,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -460,7 +445,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Contribution des cessions immobilières au désendettement de l'État JUSTIFICATION AU PREMIER EURO Programme n° 721 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -476,7 +460,6 @@ Il n'est donc pas retenu d'indicateur de performance pour ce programme.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution des cessions immobilières au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -522,7 +505,6 @@ Il n’y a pas d’engagements non couverts par des paiements au 31/12/2021 pour
 En l'absence de programmation de crédits pour 2022, il n'y a pas de CP demandés sur les années 2023 et suivantes.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Contribution des cessions immobilières au désendettement de l'État JUSTIFICATION AU PREMIER EURO Programme n° 721 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -548,7 +530,6 @@ En l'absence de programmation de crédits pour 2022, il n'y a pas de CP demandé
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -579,7 +560,6 @@ S'agissant en particulier de l'entretien à la charge du propriétaire (qui à l
 Le responsable de programme recherche une sélectivité accrue dans ses choix. Il s'agit notamment des travaux lourds et de remise en état, pour lesquels, en dehors des ressources qui doivent rester allouées aux opérations d'entretien préventif, une plus grande concentration des dépenses sur un nombre restreint de projets exemplaires et structurants est recherchée.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État PRÉSENTATION STRATÉGIQUE Programme n° 723 29 -->
 
 La charte de gestion du CAS « Gestion du patrimoine immobilier de l’État » recense les règles de gestion et le rôle de chaque intervenant dans un souci de clarté et de lisibilité. Une équipe dédiée de la direction de l’immobilier de l’État est en contact régulier avec les responsables de BOP dans une logique interministérielle de dialogue de gestion et dans le cadre de la procédure budgétaire classique.
 
@@ -594,7 +574,6 @@ Les objectifs du programme 723 visent à rendre compte pour partie de la perform
 ### INDICATEUR 1.1 Surfaces de bureaux remis au Domaine, inoccupées depuis 36 mois ou plus
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -631,7 +610,6 @@ Mode de calcul : Calcul d’un taux entre le total de la valeur nette comptable 
 Valeur nette comptable bureaux remis au Domaine depuis 36 mois x     100 Valeur nette comptable bureaux remis au Domaine au 31/12/N
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 723 31 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -654,7 +632,6 @@ L’exégèse de cet indicateur comporte un écueil : l'évolution favorable de 
 De façon plus globale, l'herméneutique de l'indicateur implique de le recontextualiser : les immeubles de bureau les plus aisément réemployables ont été cédés ou réutilisés à d'autres fins, et la valeur des biens plus difficilement réemployables est en tendance haussière. Dès lors, les prévisions d'évolution de l'indicateur demeurent relativement prudentes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -685,7 +662,6 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 33 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -714,7 +690,6 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p034-t226 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -733,7 +708,6 @@ De façon plus globale, l'herméneutique de l'indicateur implique de le recontex
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -764,7 +738,6 @@ La décomposition par action permet de ventiler l’utilisation des crédits du 
 - les travaux lourds de gros entretien et de renouvellement des équipements, liés à la sécurité des biens et des personnes, à la remise aux normes réalisée au regard des objectifs de performance énergétique ou des impératifs de mise en accessibilité des bâtiments publics, sur l’action 14.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -800,7 +773,6 @@ Le solde prévisionnel des engagements non couverts par des paiements au 31 dé
 Cette évaluation est réalisée sur la base des restes à payer au 31/12/2020 des BOP ministériel et régionaux au titre de leurs projets immobiliers et de leurs dépenses d'entretien du propriétaire, soit au total 389,71 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 37 -->
 
 Les rythmes d’apurement des restes à payer sont différents selon que les dépenses soient réalisées au niveau ministériel ou déconcentré, et qu’elles concernent des opérations structurantes et de cessions ou des opérations d’entretien immobilier à la charge du propriétaire. Des clés d’écoulement des crédits de paiement ont été établies à titre indicatif à partir des données statistiques des années précédentes.
 
@@ -809,7 +781,6 @@ Sur cette base et compte tenu des prévisions de consommation en AE et en CP sur
 La prévision de dépenses 2022 du programme n° 723 s’élève à 420 M€ en CP, dont 260 M€ au titre des opérations structurantes et 160 M€ pour les dépenses d’entretien du propriétaire. En 2022 la consommation  de CP se rapportant aux AE antérieures à 2022 est estimée à 228 M€ et celle se rapportant aux AE nouvelles s’élèverait à 192 M€, soit 51,9 % du total des AE.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -847,7 +818,6 @@ Les projets immobiliers structurants étant financés en tout ou partie par les 
 Les principales opérations à financer en AE sur l'action 11 en 2022 sont notamment : le projet Quai d’Orsay XXI du ministère de l’Europe et des affaires étrangères (56,4 M€), les opérations immobilières de Saclay par le ministère de l’enseignement supérieur, de la recherche et de l’innovation (30 M€), le projet de Saint-Mandé mené par le ministère de la transition écologique (29,3 M€), la poursuite du projet de la cité du renseignement par le ministère de l’intérieur (16 M€) ainsi que les opérations de la Gendarmerie (11,5 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -880,7 +850,6 @@ Elles concernent principalement :
 Les dépenses d’opérations financières inscrites plus particulièrement sur la ligne « dotations en fonds propres » concernent le projet Paris-Saclay, pour 30 M€ en 2022, qui vise à regrouper des organismes de recherche, des grandes écoles, des universités et des entreprises privées afin de créer un pôle d'excellence scientifique et technique de dimension internationale. Dans ce cadre, le produit de cession des biens mis à disposition d'établissements publics exerçant des missions d'enseignement supérieur ou de recherche contribue au financement par l'administration de tutelle de projets immobiliers situés dans le périmètre de l'opération d'intérêt national d'aménagement du plateau de Saclay.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 5,9 %
 
@@ -914,7 +883,6 @@ Les audits, expertises et diagnostics peuvent être financés sur le programme d
 - de diagnostics préalables à des opérations lourdes devant permettre de juger de l’opportunité et de la faisabilité d’une opération donnée.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -962,7 +930,6 @@ Pour l’année 2022, 13 % de l'enveloppe totale du programme seront consacrés
 Le taux s'élève à 30 % de l’enveloppe dédiée à l'entretien du propriétaire (c'est-à-dire hors action n° 11).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérations immobilières et entretien des bâtiments de l'État Programme n° 723 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p042-t160 pages=42 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1004,7 +971,6 @@ Les travaux lourds à la charge du propriétaire, sont scindés en deux rubrique
 - des travaux de remise en état du bâti ou de ses équipements suite à une dégradation continue d’un bien. À la différence de la maintenance corrective, ces travaux n’interviennent pas suite à une défaillance ou à la constatation d’un dégât mais compte tenu de la nécessité de remettre le bien à niveau, c’est-à-dire dans un état satisfaisant de fonctionnement et d’utilisation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Opérations immobilières et entretien des bâtiments de l'État JUSTIFICATION AU PREMIER EURO Programme n° 723 43 -->
 
 Pour l’année 2022, 24 % de l'enveloppe totale du programme seront consacrés aux dépenses de gros entretien et de renouvellement. Le taux s'élève à 56 % de l’enveloppe dédiée à l'entretien lourd du propriétaire (c'est-à-dire hors action n° 11).
 

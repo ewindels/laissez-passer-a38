@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission Relations avec les collectivités territoriales
 
@@ -43,7 +42,6 @@ errata: []
 Source : Cour des comptes, à partir de données Chorus
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 3 -->
 
 # Synthèse
 
@@ -60,7 +58,6 @@ L’exécution des crédits de la mission s’est élevée à 4,64 Md€ en AE e
 ##### Graphique n° 2 : Exécution 2017-2021 (Md€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -85,7 +82,6 @@ Les mesures de soutien et de relance au bénéfice des collectivités territoria
 Créée en 2020 et dotée dès cette année de 950 M€ d’AE, la dotation de soutien à l’investissement (DSIL) exceptionnelle a vu sa consommation d’AE diminuer en 2021 (377 M€ après 571 M€ en 2020). Les dépenses de
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 5 -->
 
 CP associées se sont élevées à 158 M€ contre 9 M€ en 2020. L’impact budgétaire de cette mesure portera principalement sur les exercices à venir, avec un reste à payer de 781 M€ de CP à la fin 2021.
 
@@ -100,7 +96,6 @@ Enfin, la dotation générale de décentralisation relative aux bibliothèques a
 Le programme 119 comprend plusieurs dotations destinées à soutenir l’investissement public local. La nature même de ces dotations conduit à un décalage de consommation entre les AE et les CP, respectivement consommés au lancement des projets et à mesure de leur réalisation. Sur la période 2016-2021, les consommations cumulées d’AE et de CP se sont élevées à 11,2 Md€ et 7,5 Md€, conduisant à un reste à payer de 3,8 Md€.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Graphique n° 3 : Consommation de crédits des dotations à l’investissement sur la période 2016-2021 (AE et CP en Md€)
 
@@ -140,7 +135,6 @@ Les transferts financiers de l’État aux collectivités territoriales regroupe
 Ces transferts se sont élevés à 105,2 Md€ en 2021, soit une diminution de 8 % par rapport à 2020 (- 9,2 Md€), principalement sous l’effet de la suppression de la taxe d’habitation et des dégrèvements correspondants.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 7 -->
 
 ##### Graphique n° 4 : transferts de l’État aux collectivités territoriales entre 2015 et 2021 (CP, en Md€)
 
@@ -193,7 +187,6 @@ Ces évolutions offrent l’opportunité d’améliorer la présentation des tra
 L’ensemble des transferts financiers de l’État au bénéfice des collectivités territoriales pourrait être regroupé au sein d’une nouvelle mission budgétaire. A minima, une présentation consolidée exhaustive de ces transferts et de leur traduction budgétaire pourrait être proposée.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -210,7 +203,6 @@ L’ensemble des transferts financiers de l’État au bénéfice des collectivi
 \6. Regrouper les transferts financiers de l’État aux collectivités territoriales dans une mission budgétaire dédiée et proposer a minima une présentation consolidée exhaustive de ces transferts dans le cadre de l’élaboration de la loi de finances.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 9 -->
 
 ## Sommaire
 
@@ -246,7 +238,6 @@ L’ensemble des transferts financiers de l’État au bénéfice des collectivi
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - I - Une diminution des transferts financiers de l’État aux collectivités en 2021 — p. 41
@@ -259,7 +250,6 @@ L’ensemble des transferts financiers de l’État au bénéfice des collectivi
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 11 -->
 
 # Introduction
 
@@ -288,7 +278,6 @@ Programme 122 - Administration des relations avec les collectivités territorial
 Source : Cour des comptes – Données DGCL
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les dépenses de la mission Relations avec les collectivités territoriales se sont élevées à 4 644 M€ en AE et 4 188 M€ en CP en 2021, soit respectivement 5,3 % (+ 233 M€) et 15,8 % (+ 570 M€) de plus qu’en 2020.
 
@@ -301,7 +290,6 @@ La progression tendancielle des dotations d’investissement de droit commun par
 S’agissant du programme 122, la hausse d’AE en 2021 (+ 104 M€) est principalement la conséquence de la tempête Alex d’octobre 2020, qui a conduit l’État à soutenir les collectivités concernées à travers un abondement de la dotation de soutien aux collectivités locales dans le cadre d’événements climatiques (DSEC, + 86 M€ en AE) et la création d’un fonds de concours (+ 6 M€).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 13 -->
 
 # Chapitre I
 
@@ -332,7 +320,6 @@ Des crédits ont été ouverts au titre de la compensation du transfert du rése
 [^1]: 1 Article 9 de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 (4,1 M€). La dotation générale de décentralisation (DGD) a également été abondée à hauteur de 0,3 M€.
 
@@ -353,7 +340,6 @@ Les mesures nouvelles ne concernent que le programme 119, pour un montant de 409
 Au titre des mesures pérennes, de nouvelles dotations sont créées pour compenser les effets de la suppression de la taxe d’habitation et de la réforme des impôts de production. Une dotation de compensation est versée aux régions en substitution de la suppression des frais de gestion de la taxe d’habitation, d’un montant de 292,7 M€. Ceux-ci avaient été transférés au titre de la politique de formation professionnelle depuis 2014. Une dotation de compensation est également prévue au titre de la réduction des taxes additionnelles de cotisation foncière des entreprises (CFE) et de taxe foncière sur les propriétés bâties (TFPB) des établissements industriels2 (17 M€). Ces crédits sont gérés en AE=CP.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 15 -->
 
 Au titre des mesures non pérennes, 100 M€ de CP de DSIL exceptionnelle, créée durant la crise sanitaire par la troisième loi de finances rectificative pour 20203, sont venus abonder le programme à la suite de l’ouverture de 950 M€ d’AE en 2020 afin de pouvoir répondre aux premières demandes de paiement.
 
@@ -370,7 +356,6 @@ Selon la direction du budget, la prévision d’exécution de certains de ces di
 [^2]: 2 Compensation des contributions fiscalisées des syndicats intercommunaux, compensation de la taxe annuelle spéciale annuelle au profit de la région Ile-de-France et compensation de la taxe GEMAPI pour les communes et les EPCI. 3 Article 28 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. 4 Avis du 17 février 2021.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### Graphique n° 6 : de la LFI à l’exécution (CP, en Md€)
 
@@ -385,7 +370,6 @@ Pour déterminer le montant global de la réserve, le taux de 4 %5 a été appli
 [^5]: 5 Conformément à la circulaire DF-1BE-20-3927 du 10 novembre 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 17 -->
 
 <!-- tableau id=p017-t186 pages=17 -->
 - **Titre** : Tableau n° 2 :  Mise en réserve initiale
@@ -416,7 +400,6 @@ Sur le programme 122, le gel a été positionné sur toutes les lignes.
 La mise en réserve initiale a donc de nouveau porté sur des crédits correspondants à des transferts de compétences alors que l’article 72-2 de la Constitution impose une compensation intégrale de tout transfert de compétences aux collectivités locales et implique le dégel de ces crédits en fin d’année. La mise en réserve initiale ne présente donc pas un caractère « pleinement mobilisable ». Un dégel intégral de la réserve de précaution des programmes 119 et 122 était prévu dès la programmation initiale 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Dans les notes d’analyse budgétaire précédentes, la Cour a émis la recommandation d’appliquer la réserve de précaution à un périmètre pertinent au sein de la mission RCT pour ne pas avoir chaque année à décider son dégel sur les dotations juridiquement dues aux collectivités.
 
@@ -444,7 +427,6 @@ Les reports de crédits 2020 sur l’exercice 2021, en nette augmentation, se so
 Sur le programme 119, les reports, qui atteignent 516,4 M€ en AE et 98,4 M€ en CP 2020, concernent les mesures de soutien aux collectivités. Le montant le plus significatif porte sur la DSIL exceptionnelle, dont les crédits ont été ouverts en fin d’exercice 2020 (428 M€ d’AE). Le fonds de stabilisation des départements a fait l’objet d’un report de 85 M€ en AE et en CP, tandis que 12 M€ de CP ont été reportés au titre du concours exceptionnel pour l’acquisition de masques.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 19 -->
 
 Sur le programme 122, 98,9 M€ d’AE et de 32,5 M€ de CP ont été reportés. La dotation de soutien aux collectivités locales dans le cadre d’événements climatiques (DSEC) a fait l’objet d’un report de 91,7 M€ en AE et 25,2 M€ en CP. Par ailleurs, 7 M€ d’AE et de CP n’ont pas pu être consommés en 2020, au titre de et de la dotation de frais de garde des élus locaux.
 
@@ -474,7 +456,6 @@ Sur le programme 119, les ouvertures de crédits6 ont eu pour principal objet de
 [^6]: 6 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificatives pour 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En AE, les ouvertures en LFR2 s’élèvent à 42,9 M€. Elles concernent principalement le fonds de stabilisation des départements (FSD), pour 28,1 M€.
 
@@ -493,7 +474,6 @@ Ces crédits ont été utilisés pour le financement des mesures d’urgence. En
 [^7]: 7 Cf. note de bas de page n° 2. 8 Loi n°2021-953 du 19 juillet 2021 de finances rectificatives pour 2021. 9 Tamponné de dégel (daté du 15 novembre 2021).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 21 -->
 
 Le dégel a également permis de financer le paiement intégral de la DGD « SCHS », dotation constitutionnellement due, à hauteur du montant gelé, soit 74,4 M€ en AE et en CP.
 
@@ -512,7 +492,6 @@ Le programme 122 a fait l’objet d’une attribution de produit pour un montant
 Un transfert entrant de crédits en gestion a été réalisé depuis le programme 174 « Énergie, climat et après-mines » vers le programme 122 au titre des aides pour les communes en difficultés financières, concernant 10 Soutien à l’investissement des collectivités territoriales, en 2021 et 2022, pour la construction et la rénovation énergétique de leurs bibliothèques et pour l’extension de leurs horaires d’ouverture.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 les concessions de distribution de gaz pour des communes corses à hauteur de 1,4 M€ en AE et en CP.
 
@@ -544,7 +523,6 @@ La sous-consommation des AE, sur le programme 119, concerne principalement les d
 Les 134 M€ de sous-consommation de crédits de paiement concernent principalement le programme 122 : 69 M€ au titre des crédits spécifiques à la tempête Alex, 21 M€ sur la DSEC et dans une moindre mesure, sur la dotation frais de garde issue de la loi Engagement et proximité (6 M€). Une sous-consommation peut aussi être constatée sur le programme 119, plus particulièrement sur les dotations d’investissement classiques : 19 M€ sur DSID et 11 M€ sur DSIL classique.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 23 -->
 
 ## III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -563,7 +541,6 @@ Source : Cour des comptes
 Les hausses du programme 119 (+ 129 M€ en AE, + 578 M€ en CP) résultent principalement de la mise en œuvre de la réforme de la fiscalité locale, des mesures exceptionnelles de soutien et de la progression tendancielle des dotations de soutien à l’investissement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La réforme de la fiscalité locale s’est traduite par la création une dotation de compensation pour perte des frais de gestion de la taxe d’habitation pour un montant de 292,6 M€ en AE=CP (cf. partie 2.1.4). Dans une moindre mesure, la réforme des impôts de production a conduit à la création de trois dotations associées au « pacte productif » (19,2 M€ en AE=CP).
 
@@ -582,7 +559,6 @@ La progression des restes à payer se confirme en 2021 : 5,56 Md€ contre 5,11 
 Elle concerne les deux programmes : + 381 M€ sur le programme 119 et 75 M€ sur le programme 122.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 25 -->
 
 <!-- tableau id=p025-t186 pages=25 -->
 - **Titre** : Tableau n° 6 :  Restes à payer au 31 décembre 2021
@@ -621,7 +597,6 @@ Les reports de crédits demandés de 2021 à 2022 s’élèvent à 112 M€ en A
 Les reports demandés pour le programme 119 s’élèvent à 16,1 M€ en AE et 6,8 M€ en CP. Ce montant se situe sous le seuil des 3 % des crédits ouverts en LFI. Pour rappel, en 2021 les reports avaient été déplafonnés par l’article 102 de la LFI 2021, afin notamment de reporter les crédits du fonds de stabilisation des départements et de DSIL exceptionnelle qui n’avaient pas été engagés au cours de l’exercice 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En AE, 15 M€ concernent la DGD « bibliothèques - relance ». La demande de report est la conséquence directe du phasage des mouvements de crédits opérés au titre du plan de relance sur 2021 et 2022, pour une DGD gérée annuellement en AE=CP. 30 M€ en AE et 15 M€ en CP ont été transférés sur le programme 119 dans le cadre du décret de transfert du 28 janvier 2021. Ce mouvement a donc vocation à être complété en gestion 2022 par un second transfert à hauteur du solde de 15 M€ en CP.
 
@@ -640,7 +615,6 @@ Les crédits de la mission Relations avec les collectivités territoriales ont �
 [^11]: 11 En application de l’article 15-III de la loi organique relative aux lois de finances d’août 2001, les AE et CP rattachés par voie de fonds de concours et non consommés sont reportés de droit.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 27 -->
 
 Depuis 2020, la DGCL demande aux préfectures de signaler les opérations « vertes » pour la DETR et la DSIL, c’est-à-dire celles s’inscrivant, au sens large, dans un objectif de transition écologique. En outre, les préfectures sont amenées à renseigner la typologie des projets accompagnés financièrement, contenant, entre autres, l’axe « Environnement, transition énergétique et écologie ». De la même manière, pour la DSID, les préfectures sont invitées depuis 2020 à indiquer si les projets soutenus participent à la transition écologique, ainsi que la typologie des projets (contenant notamment une catégorie « rénovation thermique, transition énergétique, développement des énergies renouvelables »). La DGCL est en mesure d’évaluer le volume de projets et le volume de crédits concourant à la transition écologique ou ayant un impact environnemental positif.
 
@@ -651,7 +625,6 @@ Le rapport sur l’impact environnemental du budget d’État annexé au projet 
 Si la nature même des dotations de soutien à l’investissement fait obstacle à la cotation de ces actions au stade de la prévision, elles pourraient être cotées en exécution, comme les dépenses de fonctionnement des ministères, puisque la DGCL dispose du montant des crédits concourant à la transition écologique ou ayant un impact environnemental positif.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -681,7 +654,6 @@ Les dépenses discrétionnaires du programme 119 se limitent aux dotations d’i
 En 2020, les mesures exceptionnelles de soutien avaient conduit à augmenter provisoirement la part d’AE relatives aux dépenses discrétionnaires. En particulier, la DSIL exceptionnelle, dotée de 950 M€ en AE, avait été consommée à hauteur de 571 M€ en AE.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 29 -->
 
 En 2021 et s’agissant des AE, la part relative des dépenses discrétionnaires diminue en raison de la moindre consommation de DSIL exceptionnelle (377 M€ soit - 193 M€), à laquelle s’est ajoutée une moindre consommation des dotations de droit commun (- 50,9 Md€). À l’inverse, les dépenses de guichet ont augmenté, en particulier en raison de la réforme de la fiscalité locale (+ 293 M€ de compensation des frais de gestion de la taxe d’habitation) et de la majoration du fonds de stabilisation des départements (+ 85 M€).
 
@@ -696,7 +668,6 @@ La hausse des dépenses de guichet observée en 2021 est majoritairement pérenn
 La mission Relations avec les collectivités territoriales a donné lieu à la mise en place de mesures de soutien aux collectivités, en partie incluses dans le plan de relance. Toutes relèvent du programme 119.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t200 pages=30 -->
 - **Titre** : Tableau n° 9 :  Mesures de soutien et de relance de la mission Relations avec les collectivités territoriales
@@ -729,7 +700,6 @@ Conformément au profil de consommation des dotations de soutien à l’investis
 Précisée par une instruction du 6 mai 2020, la contribution de l’État aux achats de masques des collectivités a donné lieu à des consommations de crédits en 2020 et en 2021.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 31 -->
 
 En 2020, les deux premières lois de finances rectificatives, promulguées en mars et avril, ne prévoyaient pas de crédits spécifiques pour ce nouveau dispositif. Son financement été assuré par des mouvements internes et des dégels, ainsi que par l’ouverture de crédits en loi de finances rectificative n° 4, à hauteur de 134 M€ AE et 129 M€ de CP, occasionnant des reports de 1 M€ en AE et 6 M€ en CP.
 
@@ -759,7 +729,6 @@ En 2021, de même que les années précédentes, la loi de finances initiale ne 
 [^12]: 12 Loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t244 pages=32 -->
 - **Titre** : Tableau n° 11 :  Le financement du fonds de stabilisation des départements
@@ -789,7 +758,6 @@ Le programme 119 comprend plusieurs dotations destinées à soutenir l’investi
 Les dotations d’investissement relèvent de dépenses discrétionnaires en ce qui concerne les autorisations d’engagement, mais de dépenses de guichet pour la consommation des crédits de paiement 13 Il est à noter que la loi de finances pour 2021 a modifié l’article créant le fonds, qui ne fait plus référence au montant de 115 M€ de dotation annuelle et ne mentionne plus que l’exercice 2021. 14 Bien que la DPV soutienne des dépenses de fonctionnement et d’investissement, elle figure dans le budget opérationnel de programme « soutien à l’investissement ».
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 33 -->
 
 correspondants : une fois les dotations accordées, les CP sont dus à mesure de la réalisation des projets d’investissement soutenus, le gestionnaire ne disposant d’aucune marge de manœuvre pour ces paiements.
 
@@ -830,7 +798,6 @@ En 2021, la consommation d’AE relatives à ces dotations a diminué de 244 M�
 La nature même de ces dotations conduit à un décalage de consommation entre les AE et les CP, respectivement consommés au lancement des projets et à mesure de leur réalisation. Sur la période 2016-
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 2021, les consommations cumulées d’AE et de CP se sont respectivement élevées à 11,2 Md€ et 7,5 Md€, conduisant à un reste à payer de 3,8 Md€.
 
@@ -880,7 +847,6 @@ La DGCL fait valoir le travail de fiabilisation des échéanciers mené chaque a
 En 2021, comme en 2020, ces échéanciers ont été mis à jour au regard du rythme de consommation des CP. Pour les dotations les plus anciennes, comme la DPV, le nombre de millésimes connus permet de fiabiliser la prévision en ayant une meilleure estimation des minorations d'engagements attendus. En revanche, pour des dotations plus récentes, comme la DSIL et la DSID, les échéanciers doivent au moins en partie s'appuyer sur les modèles de décaissement des autres dotations. À ce sujet, la DGCL estime que l'expérience acquise permet d'ajuster et de consolider les prévisions au fur et à mesure des années.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 35 -->
 
 Si ces efforts sont à souligner et qu’il peut être considéré que la mise en œuvre de la recommandation est en cours, l’importance des restes à payer et leur accentuation par la DSIL exceptionnelle conduisent à recommander de nouveau une poursuite des efforts de prévision des besoins de crédit de paiement de ces dotations.
 
@@ -899,7 +865,6 @@ Une démarche d’amélioration des indicateurs associés a été engagée depui
 [^15]: 15 L’effet de levier est mesuré en rapportant le montant total des subventions accordées au montant total des investissements engagés par les bénéficiaires.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En 2020, le périmètre de l’analyse de la performance a été élargi à l’ensemble des dotations d’investissement avec l’ajout de deux indicateurs relatifs aux effets de levier de la DSIL et de la DPV. Leurs cibles respectives sont fixées à 22 % et 33 %, ces taux correspondants aux réalisations constatées en 2018.
 
@@ -918,7 +883,6 @@ Enfin, l’indicateur relatif au délai séparant la décision de subvention DET
 [^16]: 16 La nouvelle fourchette prend en compte les projets financés par la DETR dont le taux de subvention est compris entre 20 % et 50 %. L’analyse des années précédentes montre que les montants de subventions sont concentrés dans cette fourchette : en 2018, 84 % des projets étaient dans cette fourchette, en 2019, 85 % et en 2020, 86 %. La cible pour 2023 a été fixée à 85 %.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 37 -->
 
 Ce constat conduit à réitérer la recommandation visant à une meilleure évaluation de l’impact des projets aidés en termes de développement local.
 
@@ -937,7 +901,6 @@ Ainsi que développé dans la partie 3 de la présente note, l’incidence de ce
 [^17]: 17 Compensation des contributions fiscalisées des syndicats intercommunaux, compensation de la taxe annuelle spéciale annuelle au profit de la région Ile-de-France et compensation de la taxe GEMAPI pour les communes et les EPCI.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## II - Programme n°122 - Concours spécifiques et administration
 
@@ -967,7 +930,6 @@ En 2021, ces dépenses, stables en CP (- 11 M€), sont en augmentation de 94 M�
 [^18]: 18 DGF des provinces de Nouvelle-Calédonie (83 M€) et dotation globale de compensation des compétences transférées (54 M€). L’organisation des élections et des consultations est financée par la mission Administration générale et territoriale de l’État, les contrats de développement par la mission Outre-mer.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 39 -->
 
 #### B - Les conséquences de la tempête Alex
 
@@ -999,7 +961,6 @@ Des crédits ont également été ouverts au titre d’un fonds de reconstructio
 [^19]: 19 Les montants mentionnés au titre de la DSEC sont l’ensemble des crédits de cette dotation. 20 À cette fin, l’article 102 de la loi de finances pour 2021 a procédé au déplafonnement des crédits pouvant faire l’objet d’un report sur 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### C - Des crédits relevant du fonctionnement propre de la DGCL
 
@@ -1012,7 +973,6 @@ La mise en œuvre de cette recommandation est incomplète. Cette dernière est d
 ##### Recommandation n° 4 (réitérée) : Regrouper les crédits de fonctionnement et d’investissement propres de la direction générale des collectivités locales, y compris ceux du comité des finances locales et de l’observatoire des finances et de la gestion publique locales au programme 216 - Conduite et pilotage des politiques de l’intérieur. (DGCL-DB)
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 41 -->
 
 # Chapitre III
 
@@ -1035,7 +995,6 @@ En particulier, en l’absence de valeurs pour 2021, les montants retenus pour l
 Les transferts financiers de l’État aux collectivités territoriales regroupent une grande diversité de dispositifs de financement, dont une partie seulement relève de la mission Relations avec les collectivités territoriales.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### Graphique n° 9 : transferts de l’État aux collectivités territoriales - cadre budgétaire
 
@@ -1050,7 +1009,6 @@ Ce document classe les transferts de l’État aux collectivités territoriales 
 Les « concours financiers » de l’État aux collectivités (50 % des transferts financiers en 2021) regroupement les prélèvements sur recettes (83 % des concours), la mission Relation avec les collectivités territoriales, la part de TVA versée aux régions depuis 2018 en remplacement de la DGF et la part supplémentaire de TVA versée aux départements depuis 2021 (250 M€). Les concours rassemblent les contributions financières spécifiquement destinées aux collectivités et leurs groupements. Ils abondent leurs budgets de façon globale et sont libres d’emploi.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 43 -->
 
 Les transferts comprennent également les subventions des ministères autres que celles de la mission Relations avec les collectivités territoriales, les contreparties de dégrèvements législatifs, le produit des amendes de police de la circulation et des radars, les subventions pour travaux divers d’intérêt général.
 
@@ -1065,7 +1023,6 @@ Source : Cour des comptes, d’après des données de la direction du budget
 Pris dans leur globalité, les transferts financiers de l’État à destination des collectivités territoriales se sont élevés à 105,1 Md€ en 2021, soit une diminution de 8 % par rapport à 2020 (- 9,2 Md€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Graphique n° 10 : Transferts de l’État aux collectivités territoriales entre 2015 et 2021 (en Md€)
 
@@ -1124,7 +1081,6 @@ Entre 2018 et 2020, un premier dispositif, d’application progressive, a suppri
 La suppression de la taxe d’habitation se traduit donc par une diminution des transferts en 2021, à travers les contreparties de dégrèvements (- 14,8 Md€ entre 2020 et 2021) et le PSR de compensation d’exonération de fiscalité locale (- 1,9 Md€). La réforme a également entraîné la création, au sein de la mission Relations avec les collectivités territoriales, d’une dotation de compensation versée aux régions en substitution de la suppression des frais de gestion de la taxe d’habitation que celles-ci percevaient depuis 2014 (293 M€).
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 45 -->
 
 Si la réforme entraîne une diminution des transferts en 2021, elle représente bien une dépense supplémentaire pour l’État, puisque celui-ci compense les pertes de produits correspondantes pour les collectivités.
 
@@ -1147,7 +1103,6 @@ La CVAE et la TVA n’étant pas comptabilisées dans les transferts de l’Éta
 ##### Des mesures de soutien et de relance réparties sur plusieurs lignes budgétaires
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La crise sanitaire a conduit à l’adoption de plusieurs dispositifs de soutien et de relance en faveur des collectivités territoriales.
 
@@ -1170,7 +1125,6 @@ Hors réformes fiscales et mesures de soutien, les transferts de l’État aux c
 Plusieurs facteurs contribuent à cette progression tendancielle. Au titre des transferts de fiscalité, les droits de mutation augmentent de 3,4 Md€, principalement au bénéfice des départements, qui ont également obtenu une fraction supplémentaire de TVA de 250 M€. Les régions ont bénéficié d’une augmentation substantielle du montant de TVA leur étant affecté depuis 2018 en remplacement de la DGF (+ 558 M€ soit + 14 %). Les versements de FCTVA ont également augmenté en 2021 (+ 298 M€).
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 47 -->
 
 Ces hausses ont été atténuées par la forte diminution des produits des amendes de police (- 242 M€ soit - 37 %).
 
@@ -1187,7 +1141,6 @@ Ce déclassement contribuant à réduire la qualité de l’information aux parl
 ##### Recommandation n° 5 (réitérée) : Supprimer le taux réduit de 10 % de TVA applicable aux prestations de déneigement des voies publiques rattachées à un service public de voirie communale (DGFiP)
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## II - La nécessité d’une vision globale des modalités de financement des collectivités territoriales
 
@@ -1202,7 +1155,6 @@ La récente loi organique n° 2021-1836 du 28 décembre 2021 relative à la mode
 [^21]: 21 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance. La Documentation française, novembre 2020, 159 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES 49 -->
 
 Ces évolutions offrent l’opportunité d’améliorer la présentation des transferts financiers de l’État aux collectivités territoriales dans le sens d’une meilleure lisibilité et d’une réelle exhaustivité des flux financiers concernés.
 
@@ -1215,7 +1167,6 @@ La direction du budget indique que le regroupement des transferts en une mission
 ##### Recommandation n° 6 : Regrouper les transferts financiers de l’État aux collectivités territoriales dans une mission budgétaire dédiée et proposer a minima une présentation consolidée exhaustive de ces transferts dans le cadre de l’élaboration de la loi de finances.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ### Annexe n° 1 : : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

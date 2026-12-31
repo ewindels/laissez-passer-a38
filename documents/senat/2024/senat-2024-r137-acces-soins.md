@@ -40,7 +40,6 @@ Sénateur
 (1) Cette commission est composée de : M. Jean-François Longeot, président ; M. Philippe Tabarot, premier vice-président ; Mme Nicole Bonnefoy, MM. Cédric Chevalier, Guillaume Chevrollier, Mme Marta de Cidrac, MM. Ronan Dantec, Hervé Gillé, Mme Nadège Havet, MM. Rémy Pointereau, Jean-Yves Roux, Mme Marie-Claude Varaillas, vice-présidents ; M. Jean-Claude Anglars, Mme Audrey Bélim, MM. Pascal Martin, Cyril Pellevat, secrétaires ; Mme Jocelyne Antoine, MM. Jean Bacci, Alexandre Basquin, Jean-Pierre Corbisez, Stéphane Demilly, Gilbert-Luc Devinaz, Franck Dhersin, Alain Duffourg, Sébastien Fagnen, Jacques Fernique, Fabien Genet, Éric Gold, Daniel Gueret, Mme Christine Herzog, MM. Joshua Hochart, Olivier Jacquin, Didier Mandelli, Damien Michallet, Louis-Jean de Nicolaÿ, Saïd Omar Oili, Alexandre Ouizille, Clément Pernot, Mme Marie-Laure Phinera-Horth, M. Bernard Pillefer, Mme Kristina Pluchet, MM. Pierre Jean Rochette, Bruno Rojouan, Mme Denise Saint-Pé, MM. Simon Uzenat, Mme Sylvie Valente Le Hir, MM. Paul Vidal, Michaël Weber.
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -65,7 +64,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - II. UN CHANGEMENT DE PARADIGME EST NÉCESSAIRE AFIN D’ASSURER UN ACCÈS AUX SOINS ÉQUITABLE POUR LES FRANÇAIS — p. 93
@@ -88,7 +86,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - LISTE DES PROPOSITIONS ADOPTÉES PAR LA COMMISSION — p. 125
@@ -108,7 +105,6 @@ Sénateur
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # L’ESSENTIEL
 
@@ -121,7 +117,6 @@ Fort du diagnostic ainsi établi, la commission a fait siennes les 38 recommanda
 Le 13 novembre 2024, la commission de l’aménagement du territoire et du développement durable a adopté le rapport d’information et ses 38 recommandations.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## I. UNE LOGIQUE DES PETITS PAS INSUFFISANTE POUR RÉPONDRE AUX INÉGALITÉS TERRITORIALES D’ACCÈS AUX SOINS
 
@@ -132,7 +127,6 @@ Depuis deux ans, nous entrons progressivement dans la « décennie noire médi
 Source : Dress, mars 2021
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 B. ZONES SOUS-DOTÉES ET SOINS NON PROGRAMMÉS : DES MESURES TIMIDES ALORS QU’UNE THÉRAPIE DE CHOC EST NÉCESSAIRE
 
@@ -147,7 +141,6 @@ Les chirurgiens-dentistes ont accepté en 2023 de soumettre leur exercice au pri
 [^1]: 1 Les lois « Rist 2 » du 19 mai 2023, qui porte notamment sur l’accès direct aux professionnels de santé et « Valletoux » du 27 décembre 2023, qui revoit, entre autres mesures, certaines compétences des infirmiers, sont d’origine parlementaire.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 ## remise en cause de leur liberté totale d’installation fait encore figure de « tabou ».
 
@@ -166,7 +159,6 @@ Le déploiement des assistants médicaux – largement salué par les profession
 Les difficultés administratives liées à l’installation des médecins, notamment dans les zones sous-denses, ont été pour partie résolues avec la création de guichets uniques départementaux d’accompagnement à l’installation des professionnels de santé. Toutefois, l’offre locale fortement hétérogène d’un département à un autre se révèle parfois limitée, voire inexistante.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 L’exercice collectif, largement plébiscité par les soignants, poursuit son essor, grâce à l’ouverture de nombreuses maisons de santé (MSP) et centres de santé pluriprofessionnels (CSP). Le territoire national compte désormais près de 2 500 MSP, souvent dans des territoires peu denses. Les CSP sont en revanche davantage situés en milieu urbain, ne répondant que partiellement aux besoins des zones sous-dotés.
 
@@ -181,7 +173,6 @@ Enfin, les compétences des sages-femmes , désormais étendues (arrêt de trava
 Un mouvement d’ouverture de l’accès direct à certains soignants a par ailleurs été enclenché. Ainsi, tel est le cas des masseurs-kinésithérapeutes exerçant en établissements de santé, médico-sociaux et dans certaines structures d’exercice coordonné comme les MSP depuis la loi « Rist 2 ». Cette loi a également ouvert l’accès direct aux masseurs-kinésithérapeutes membres d’une communauté professionnelle territoriale de santé (CPTS), mais les textes d’application ne sont pas encore parus. Un tel accès direct « émietté » est cependant insatisfaisant, car illisible pour les patients, qui ignorent généralement ce qu’est une CPTS.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 D. ÉTUDIANTS EN SANTÉ : LE CHOC D’OFFRE N’A PAS EU LIEU
 
@@ -198,7 +189,6 @@ La hausse des effectifs est par ailleurs neutralisée par une hausse du nombre d
 Enfin, la territorialisation des études de santé est insuffisante. La formation des médecins est encore organisée autour des centres hospitalo-universitaires des métropoles. Cette concentration géographique et l’absence de stages effectués dans les zones sous-dotées, notamment rurales, accentuent en effet les disparités territoriales d’accès aux soins : les étudiants s’installent difficilement dans des territoires qu’ils n’ont jamais fréquentés.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 Tous les leviers existants pour attirer les élèves volontaires pour exercer en zone sous-dense n’ont pas encore été mobilisés. Ainsi la réforme du contrat d’engagement de service public (CESP) prévue par la loi « Valletoux » n’est toujours pas appliquée. Le législateur a en effet étendu le bénéfice du CESP, versé sous forme d’aide financière mensuelle accordée à un étudiant en échange d’un engagement à exercer en zone sous-dense à la fin de ses études, aux étudiants en médecine, odontologie, maïeutique et pharmacie dès la fin de la deuxième année du premier cycle.
 
@@ -213,7 +203,6 @@ Réguler l’installation des médecins dans les zones les mieux dotées et favo
 La définition des modalités pratiques d’une telle obligation, notamment son zonage, pourraient dans un premier temps être confiées à la profession elle-même. En cas d’inertie de la part de cette dernière, le législateur pourrait cependant s’y substituer pour définir lui-même ce cadre, sur le modèle du système allemand d’autogestion. En Allemagne, en effet, les associations fédérales de médecins conventionnés assurent l’application de la régulation au travers du dispositif de « planification des besoins ». Ce dernier repose sur l’étude des besoins de santé des territoires, qui permet de fixer le nombre de praticiens recherché par zone. Les médecins ne peuvent obtenir un agrément de l’assurance-maladie publique que s’ils
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## s’installent dans une zone où le nombre de professionnels de santé est insuffisant.
 
@@ -250,7 +239,6 @@ Mieux cibler les aides à l’installation et au fonctionnement des cabines de t
 Enfin, des mesures complémentaires doivent être prises en faveur de l’accès aux soins non programmés, en s’appuyant mieux sur les compétences des pharmaciens, qui peuvent effectuer certains tests de diagnostic rapide et en impliquant davantage les masseurs-kinésithérapeutes dans la permanence de soins : il serait opportun qu’ils puissent être consultés en accès direct pour certaines pathologies comme les entorses de la cheville.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Mieux impliquer l’ensemble des professions dans la permanence des soins (proposition n° 8)
 
@@ -270,7 +258,6 @@ Le rapporteur considère nécessaire d’assouplir les conditions de l’octroi 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Rationaliser le cadre d’exercice des sages-femmes en :
 
@@ -295,7 +282,6 @@ Il est indispensable de sortir de l’approche pointilliste des compétences des
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 D. MENER UN CHOC DE MASSIFICATION ET DE TERRITORIALISATION DES ÉTUDES DE SANTÉ
 
@@ -316,7 +302,6 @@ Les capacités des facultés de médecine sont saturées, les locaux surchargés
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 <!-- tableau id=p018-t547 pages=18 -->
 |  |
@@ -337,7 +322,6 @@ Les capacités des facultés de médecine sont saturées, les locaux surchargés
 # Manque de soignants
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Synthèse des recommandations de la mission d’information
 
@@ -384,21 +368,18 @@ Proposition n° 38 : Appliquer la loi en ce qui concerne les stages des internes
 La liste détaillée des recommandations figure ci-après.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 ## L’accès aux soins en France : une situation dégradée
 
 ## La proposition de régulation de l’installation des médecins
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## S’appuyer sur les compétences de chaque profession médicale
 
 ## Mener un choc de massification et de territorialisation des études de santé
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 # MISSION D’INFORMATION SUR LES DISPARITÉS
 
@@ -427,7 +408,6 @@ généralistes en France
 Deux ans après l’adoption par la commission du rapport d’information « Rétablir l’équité territoriale en matière d’accès aux soins : agir avant qu’il ne soit trop tard » du sénateur Bruno Rojouan, le constat alarmant qui avait été dressé sur l’offre de soins en France est toujours d’actualité.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Pire encore, l’offre a continué de se contracter avec, notamment, une baisse notable en proportion du nombre de médecins généralistes en exercice.
 
@@ -446,7 +426,6 @@ Au-delà de cet âpre constat statistique, le rapporteur a souhaité appeler l�
 [^1]: 1 Cnom, octobre 2024, « Atlas de la démographie médicale en France ».
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 Tout d’abord, force est de constater que l’augmentation de la file active des médecins généralistes, amène certains d’entre eux à refuser d’accueillir de nouveaux patients. Cette situation, aux effets particulièrement désastreux dans les zones sous-dotées conduit à raréfier un peu plus l’offre de soins. Une étude de la Dress, parue en 2023, relève que près de 65 % des médecins déclarent être amenés à refuser de nouveaux patients comme médecin traitant, contre 53 % d’entre eux en 20191.
 
@@ -471,7 +450,6 @@ Tout d’abord, et en procédant à une approche profession par profession, les 
 [^1]: 1 Dress, mai 2023, « Les deux tiers des généralistes déclarent être amenés à refuser de nouveaux patients comme médecin traitant ».
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 -Un rendez-vous avec à un dermatologue, le temps médian est quant à lui de 36 jours ;
 
@@ -494,7 +472,6 @@ Ces disparités entre le territoire métropolitain et les territoires d’outre-
 [^1]: 1 Fondation Jean Jaurès, avril 2024, « Cartes de France de l’accès aux soins. Soignants et patients face aux inégalités territoriales ».
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 La santé bucco-dentaire est pourtant un véritable enjeu de santé publique : la carie touche 45 % des enfants de 12 ans et plus de 75 % de la population adulte ; les maladies parodontales atteignent la majorité de la population dont jusqu’à 15 % sévèrement (entraînant des pertes dentaires précoces). Le rapporteur souhaite attirer l’attention sur ces chiffres particulièrement préoccupants.
 
@@ -513,7 +490,6 @@ Si les statistiques ne semblent pas révéler des difficultés démographiques p
 [^1]: 1 La Montagne, 27 novembre 2023, « Comptez un an à 18 mois pour obtenir un rendez-vous : il manque des orthophonistes presque partout en Auvergne » https://www.lamontagne.fr/clermont-ferrand-63 000/actualites/il-manque-des-orthophonistes-presqu e-partout-en-auvergne_14 407 347/
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 b) La situation devrait se dégrader dans les prochaines années, qui font figure
 
@@ -528,7 +504,6 @@ La transformation de la pyramide des âges est loin d’avoir des effets neutres
 [^1]: 1 Dress, « Démographie des infirmières et des aides-soignantes », juin 2024. 2 Insee, « Projections de la population à l’horizon 2070 ». 3 Drees, « Les maladies chroniques en France », rapport annuel 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 ## Évolution de la pyramide des âges
 
@@ -545,7 +520,6 @@ La démographie médicale en France connaît une évolution préoccupante, notam
 [^1]: 1 Rapport de M. Rojouan du 29 mars 2022, Rétablir l'équité territoriale en matière d'accès aux soins : agir avant qu'il ne soit trop tard.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 En considérant les projections de la Drees, en 2030, le renouvellement des médecins généralistes ne suffira pas à compenser les départs en retraite. La suppression du numerus clausus en 2020 et l’augmentation progressive des effectifs d’étudiants en médecine ne produiront leurs effets qu’à moyen terme. En attendant, une tension croissante est à prévoir.
 
@@ -560,7 +534,6 @@ En 2021, la Drees a procédé à une étude prospective, s’intéressant, par p
 [^1]: 1 Drees, « Quelle démographie récente et à venir pour les professions médicales et pharmaceutiques », mars 2021.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 c) Les territoires sous-denses médicalement : les disparités d’accès aux soins
 
@@ -581,7 +554,6 @@ Ainsi que le relevait un rapport de la commission des affaires sociales du Séna
 [^1]: 1 Rapport n° 157 (2022-2023) de Mme Annie Le Houerou au nom de la commission des affaires sociales du Sénat sur la proposition de loi visant à rétablir l’équité territoriale face aux déserts médicaux et à garantir l’accès à la santé pour tous, déposé le 30 novembre 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 ## Évolution de la pyramide des âges des médecins généralistes
 
@@ -598,7 +570,6 @@ Sans que la situation ne soit aujourd’hui véritablement inquiétante, la dém
 Des inégalités d’accès à ces praticiens commencent progressivement à se faire jour. Ainsi que le relève le Syndicat des infirmières et infirmiers libéraux (Snill) entendu par le rapporteur, « les densités d’infirmiers libéraux varient de 1 à 6 ». En effet, des zones comme l’Île-de-France, le Centre-Val de Loire et l’Auvergne présentent des déficits importants, avec une densité allant de 1,8 à 8,7 infirmiers libéraux pour 10 000 habitants. Le schéma ci-après, appréciant à l’échelle régionale la densité des infirmières libérales, montre de fortes disparités entre les zones géographiques. La zone Sud-Est et Sud-Centre, traditionnellement les plus fortement dotés en personnel médical ne font, dans le cas des infirmiers, pas exception.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## Densités régionales d’infirmières libérales en 2013 et 2021
 
@@ -621,7 +592,6 @@ Les zones d’intervention prioritaire (ZIC) et les zones d’actions complémen
 [^1]: 1 Arrêté du 13 novembre 2017 relatif à la méthodologie applicable à la profession de médecin pour la détermination des zones prévues au 1° de l’article L. 1434-4 du code de la santé publique.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 \2. Malgré l’adoption d’une multiplicité de mesures législatives issues des véhicules divers, les Gouvernements précédents ne sont pas encore parvenus à apporter de réponse cohérente et globale aux difficultés d’accès aux soins
 
@@ -640,7 +610,6 @@ La loi Rist du 19 mai 20231 a ainsi largement ouvert « l’accès direct » à 
 [^1]: 1 La loi n° 2023-379 du 19 mai 2023 portant amélioration de l’accès aux soins par la confiance aux professionnels de santé.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 La proposition de loi dite « Valletoux »1, largement modifiée par le Sénat par près de quatre-vingt cinq amendements adoptés entre la commission et la séance publique, a finalement été adoptée en décembre 2023. L’organisation territoriale des soins est ainsi renforcée notamment en ce qui concerne l’intégration de professionnels de santé au sein de communauté professionnelle territoriale de santé (CPTS). À cet égard également, les missions du guichet unique d’aide à l’installation des professionnels ont été étendues à l’ensemble des démarches administratives.
 
@@ -657,7 +626,6 @@ Si ces avancées sont heureuses pour l’accès aux soins et pour les zones méd
 [^1]: 1 Loi n° 2023-1268 du 27 décembre 2023 visant à améliorer l’accès aux soins par l’engagement territorial des professionnels. 2 Avenant 7 à la convention nationale des masseurs-kinésithérapeutes signée le 13 juillet 2023 entre l’Union nationale des caisses d’assurance maladie (Uncam), la Fédération Française des Masseurs-Kinésithérapeutes Réeducateurs (FFMKR) et le syndicat Alizé. 3 L’Union nationale des caisses d’assurance maladie (Uncam), l’Union nationale des organismes complémentaires d’assurance maladie (Unocam) et les 2 syndicats représentatifs des chirurgiens-dentistes libéraux – les Chirurgiens-dentistes de France (CDF) et la Fédération des syndicats dentaires libéraux (FSDL) – ont signé le 21 juillet 2023 la nouvelle convention nationale des chirurgiens-dentistes libéraux pour la période 2023-2028.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 ## 3. La publication au compte-gouttes des textes d’application des lois votées affaiblit la portée des mesures adoptées par le Parlement et en ralentit le déploiement opérationnel
 
@@ -680,7 +648,6 @@ Sans chercher à être exhaustif sur les manquements du pouvoir réglementaire d
 [^1]: 1 Avis n° 2024.0053/AC/SBP du 27 juin 2024 du collège de la Haute Autorité de santé portant sur le projet de décret relatif aux conditions de l’accès direct et de prescription initiale des infirmiers en pratique avancée. 2 Baromètre de l’application des lois de l’Assemblée nationale : https://www.assemblee-nationale.fr/dyn/taux-application-lois/DLR5L16N47 721
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 ## alerter le Gouvernement sur cette mauvaise pratique qui détourne la portée pratique des mesures entreprises par le législateur.
 
@@ -707,7 +674,6 @@ Les médecins libéraux bénéficient d’une liberté totale d’installation. 
 En revanche, compte tenu de leur inégale répartition sur le territoire, qui tend à s’accentuer (cf. supra), un régime complexe d’incitation à l’installation dans les zones les moins bien dotées a été mis en place.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 L’État, par le biais des ARS, la Cnam et les collectivités territoriales ont en effet mis en œuvre des dispositifs d’aide en leur faveur.
 
@@ -736,7 +702,6 @@ Parmi ces médecins en situation de cumul emploi-retraite, 43 % sont des génér
 [^1]: 1 Cour des comptes, 2024, L’Organisation territoriale des soins de premier recours.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Malheureusement, la répartition géographique de ces médecins singe quasiment à l’identique la carte des zones déjà médicalement sous-dotées.
 
@@ -753,7 +718,6 @@ Les représentants des médecins entendus par le rapporteur ont présenté un bi
 La Cnam reconnaît cependant « l’absence de bilan complet » des effets de ces aides, ce qui empêche de mesurer précisément leur efficacité. Le rapporteur avait pourtant appelé, dans la proposition n° 14 de son précédent rapport d’information, à réaliser ce bilan dans une logique d’efficience de la dépense publique. Il est donc particulièrement regrettable que cette étude n’ait toujours pas été menée. Par ailleurs, le fait que d’autres pays déploient également des dispositifs aux effets mal mesurés ne peut servir d’argument en faveur de leur pertinence.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Or, les principales études réalisées à l’échelle internationale soulignent précisément l’impact limité de ces aides, compte tenu du fait que le poids du facteur financier « apparaît secondaire par rapport aux autres conditions de l’épanouissement professionnel »1 dans le choix du lieu d’installation des professionnels de santé.
 
@@ -776,7 +740,6 @@ Ce plan vise à éviter les disparités territoriales d’accès aux soins en fa
 [^1]: 1 Remédier aux pénuries de médecins dans certaines zones géographiques. Les leçons de la littérature internationale, D. Polton, H. Chaput, M. Portela, les dossiers de la Drees n° 89, décembre 2021. 2 Cour des comptes, 2024, L’Organisation territoriale des soins de premier recours.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Le ratio de médecins par habitant recherché est celui qui était constaté en Allemagne de l’Ouest en 1990. Pour les médecins généralistes, il correspond à un praticien pour 1 617 habitants. D’autres facteurs comme l’âge des médecins, celui de la population et ses caractéristiques ont été progressivement pris en compte.
 
@@ -797,7 +760,6 @@ Ils bénéficient cependant historiquement d’une liberté totale d’installat
 -l’aide forfaitaire à l’installation a été doublée pour atteindre 50 000 euros pour 5 ans ; - l’aide au maintien d’activité a été portée de 3 000 à 4 000 euros par an ;
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 -la part de la population couverte par ces territoires est étendue à 30 % (contre 7 % aujourd’hui).
 
@@ -828,7 +790,6 @@ Les masseurs-kinésithérapeutes sont une profession historiquement mal réparti
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 ## Densité départementale de masseurs-kinésithérapeutes
 
@@ -839,7 +800,6 @@ Source : Conseil national de l’ordre des masseurs-kinésithérapeutes
 Dès 2017, l’avenant 5 à la convention entre les organisations représentatives de la profession et l’assurance-maladie a instauré le principe « une arrivée pour un départ » dans les zones surdotées. L’avenant 7, signé le 13 juillet 2023, a étendu le dispositif de régulation en vigueur. Il tend à :
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 -augmenter les aides à l’installation et au maintien de l’activité en zones sous-denses, et élargir les territoires concernés par ces dispositifs incitatifs (15 % de la population concernée) ;
 
@@ -860,7 +820,6 @@ Les premières données transmises au rapporteur par la Cnam montrent une certai
 La Fédération française des masseurs-kinésithérapeutes rééducateurs (FFMKR) a souligné ainsi auprès du rapporteur que « l’attractivité des territoires classés en zones “non prioritaires”, est telle que les kinésithérapeutes s’installent à la périphérie de ces zones régulées, en cercles excentriques — d’où l’extension, par avenants à la convention nationale, des zones régulées ».
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 La réforme des règles à destination des futurs professionnels devrait donc permettre de favoriser les installations dans les zones sous-dotées et très sous-dotées. Il n’est cependant pas encore possible d’évaluer les effets de ce dispositif, dont l’entrée en vigueur n’est pas encore intervenue.
 
@@ -885,7 +844,6 @@ Le rapporteur rappelle que l’efficacité et l’acceptabilité par les soignan
 [^1]: 1 Un tempérament au principe est prévu : l’installation est possible si une sage-femme libérale conventionnée cesse définitivement son activité dans la zone ou la réduit d’au moins 50 % par rapport à son activité des deux années précédentes. Cette possibilité a été supprimée en 2016.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 (5) Les infirmiers sont soumis à un cadre de régulation de l’installation qui
 
@@ -902,7 +860,6 @@ Une étude réalisée par des chercheurs de l’institut de recherche et de docu
 [^1]: 1 Fanny Duchaine, Guillaume Chevillard, Julien Mousquès (Irdes), 2022 « Inégalités territoriales de répartition des infirmières libérales : quel impact des restrictions à l’installation en zones sur-denses et des incitations financières en zones sous-denses ? », Questions d’économie de la Santé.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ## Évolution des densités d’infirmières libérales et des densités d’infirmières libérales de moins de 40 ans
 
@@ -917,7 +874,6 @@ Les pharmacies d’officine ont encore un maillage territorial dense et équitab
 Toutefois, la fermeture d’officines ne se concentre pas spécifiquement dans les petites communes, où leur rôle pour l’accès aux soins est particulièrement fort. Comme l’a indiqué l’Union des Syndicats de Pharmaciens d’Officine (USPO) au rapporteur, « l’immense majorité de la population peut avoir à accès à une officine à moins de 15 minutes de trajet routier. Plus du tiers des officines françaises constitue le cœur même de l’offre de soins de proximité car elles sont installées au sein de communes de moins de
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 5 000 habitants ». Elles jouent un rôle essentiel dans les zones médicalement sous-dotées, comme le souligne le Cnop : les pharmaciens « peuvent être une solution dans la prise en charge de soins de premiers recours, en particulier dans un contexte de difficultés d’accès aux soins, et participent au renforcement de l’accès aux soins ».
 
@@ -938,7 +894,6 @@ Dans ces territoires, le directeur général de l’ARS fixe par arrêté, aprè
 [^1]: 1 Drees, 2016, Portrait des professionnels de santé.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 L’application de cette disposition était gelée par l’absence de publication, pendant plus de 6 ans des textes d’application nécessaires par le pouvoir réglementaire.
 
@@ -961,7 +916,6 @@ Pour le rapporteur, ces structures d’organisation des soins sont à même d’
 Le Gouvernement alors en place s’était fixé un objectif de création de 1 000 CPTS en 2022. Depuis l’objectif a été corrigé. Il s’agit d’atteindre une couverture de 100 % du territoire. Selon les données transmises par la Cnam au rapporteur, en septembre 2024, 87,86 % du territoire est couvert par une CPTS. 619 ont signé un accord-cadre interprofessionnel (ACI), couvrant 74,15 % de la population.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 Les CPTS ont cependant des missions variées en fonction de leur taille, de leur maturité et de l’engagement des professionnels de santé dans leurs territoires. La DGOS et l’assurance-maladie ont lancé le plan 100 % CPTS, afin d’achever la couverture de l’ensemble du territoire en CPTS et de les accompagner dans la réalisation de leurs missions.
 
@@ -974,7 +928,6 @@ En outre, le fonctionnement des CPTS dépend de plusieurs facteurs locaux, si bi
 La maturité et le degré d’intégration des CPTS dépendent également de leur taille. Le CNOP a ainsi indiqué au rapporteur que « les CPTS couvrent des territoires de plus en plus grands, rassemblant des dizaines de professionnels de santé ne se connaissant pas et n’ayant pas l’habitude de travailler ensemble, ce qui est un frein à la coopération de proximité. En effet, même si les CPTS se développent sur l’ensemble du territoire, celles-ci ne sont pas nécessairement opérationnelles, en particulier pour la mise en œuvre des protocoles de coopération ». Ces CPTS parfois mal dimensionnées par rapport aux besoins de soins peuvent freiner l’intégration des professionnels de santé, qui considèrent que leur investissement peut être une perte de temps. Le syndicat Les CDF a ainsi indiqué au rapporteur que « dans la majorité des cas, les chirurgiens-dentistes estiment que leur participation aux CPTS est une perte de temps, particulièrement dans les zones où l’offre de soins dentaires est suffisante ». Une telle situation est également favorisée par « un manque d’adéquation entre l’organisation des CPTS et les spécificités des chirurgiens-dentistes dans de nombreuses régions ».
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Il est donc permis de s’interroger sur la pertinence d’un objectif comptable de couverture de la totalité du territoire national, qui pourrait favoriser la création de grandes CPTS, peu fonctionnelles et inadaptées aux besoins des territoires. Il partage les inquiétudes du CNOI, qui « ne peut, à ce jour, se positionner sur l’efficience des CPTS en raison d’un manque de visibilité sur l’impact réel de ces structures sur le système de santé ». En dépit de leur potentiel, la disparité des modèles dans les territoires rend en effet difficile l’évaluation de l’impact des CPTS sur l’amélioration de l’accès aux soins.
 
@@ -991,7 +944,6 @@ Certaines unités mobiles de soignants peuvent également pallier le manque de m
 Pour le rapporteur, ces dispositifs, dont il n’est pas encore possible de tirer de bilan, sont bienvenus afin de répondre aux difficultés d’accès aux soins les plus critiques dans les territoires ruraux. Dans son rapport de février 2022, il avait déjà recommandé de « développer une offre de soins itinérante dans les territoires ruraux, avec des bus équipés et financés par les agences régionales de santé et mis à disposition des professionnels ». Il note cependant que ces dispositifs méritent d’être déclinés en plus grand nombre au regard des besoins.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 d) L’essor rapide de la téléconsultation n’a pas profité aux publics les plus
 
@@ -1012,7 +964,6 @@ Source : Réponse de la Cnam au questionnaire du rapporteur
 Le profil des patients qui ont le plus recours à la téléconsultation ne correspond pas au public rencontrant le plus de difficultés d’accès aux soins. En effet, selon la Cnam, les patients ayant recours à la téléconsultation résident le plus souvent dans les communes densément peuplées (51,5 % contre 37 % parmi l’ensemble des patients ayant eu recours à la médecine générale) ainsi que dans les communes les plus favorisées (29 % contre 20 % vivent dans les communes dont l’indice de défavorisation FDep est dans le premier quintile de communes – c’est-à-dire les communes les plus favorisées). On observe cependant que les patients ayant eu recours à la téléconsultation via une plateforme résident davantage dans des communes avec une faible accessibilité aux médecins généralistes (29 % dans les communes dont l’APL est dans le 1er ou 2e quintile de communes — c’est-à-dire des communes avec une faible accessibilité aux médecins généralistes — contre 20 % pour l’ensemble des téléconsultants).
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Le rapporteur regrette cette évolution prévisible et rappelle qu’il avait recommandé que le déploiement des cabines de téléconsultation ait lieu prioritairement dans les zones sous-denses et soit doublé de mesures d’accompagnement à l’usage des outils numériques pour les patients fragiles1.
 
@@ -1031,7 +982,6 @@ La téléconsultation peut en outre représenter un risque pour le patient en ca
 [^1]: 1 Rétablir l’équité territoriale en matière d’accès aux soins : agir avant qu’il ne soit trop tard, proposition n° 9.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 Le rapporteur se félicite donc de ces mesures de régulation, en particulier de la création d’agrément pour les sociétés de téléconsultation par l’article 53 de la LFSS pour 20231, la moindre valorisation des tarifs des téléconsultations, la limitation des arrêts de travail prescrits dans le cadre d’une téléconsultation, la restriction de prise en charge des prescriptions réalisées seulement en téléconsultation et l’encadrement de l’installation de cabines.
 
@@ -1050,7 +1000,6 @@ Dans ce cadre, plus de 5 000 téléconsultations ont été effectuées depuis 20
 [^1]: 1 Les deux décrets définissant la procédure1 de certification des sociétés de téléconsultation et leur organisation ont été publiés plus d’un an après l’adoption de la LFSS pour 2023. Ces textes prévoient notamment l’interdiction de facturer des prestations à des tarifs supérieurs aux tarifs conventionnels. Un référentiel des bonnes pratiques publié par la Haute Autorité de santé a été publié afin d’accompagner les sociétés concernées dans le respect de leurs obligations. 2 HAS, Téléconsultation — Référentiel de bonnes pratiques professionnelles, applicable aux sociétés de téléconsultation.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 ## 2. Les mesures à destination des publics les plus fragiles ont des effets positifs, mais qui ne sont pas encore complètement satisfaisants
 
@@ -1069,7 +1018,6 @@ La « loi Rist 2 » du 19 mai 2023 a cependant introduit un principe de responsa
 [^1]: 1 L’Affection longue durée (ALD) concerne une maladie dont la gravité et/ou le caractère chronique nécessite un traitement prolongé. 2 Cette obligation est codifiée à l’article R. 4127-77 du Code de la santé publique. 3 Jusqu’en 2003, il était en effet prévu que « Dans le cadre de la permanence des soins, c’est un devoir pour tout médecin de participer aux services de garde de jour et de nuit. Le conseil départemental de l’ordre peut néanmoins accorder des exemptions, compte tenu de l’âge du médecin, de son état de santé, et, éventuellement, de ses conditions d’exercice ».
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 En application de l’article R. 6315-1 du code de la santé publique, la permanence des soins en médecine générale1 a pour objet de répondre aux besoins de soins non programmés tous les jours de 20 heures à 8 heures, les dimanches et jours fériés de 8 heures à 20 heures, et, en fonction des besoins de la population évalués à partir de l’activité médicale constatée et de l’offre de soins existante, le samedi à partir de midi, le lundi lorsqu’il précède un jour férié, le vendredi et le samedi lorsqu’ils suivent un jour férié.
 
@@ -1078,7 +1026,6 @@ Selon les données du Conseil national de l’ordre des médecins, en 2023, 39 %
 [^1]: 1 L’expression « permanence des soins ambulatoires » (PSDA) est fréquemment employée pour désigner la permanence des soins de médecine générale. 2 « Après une baisse de la participation observée à la suite du regain enregistré en 2020 durant la crise sanitaire, la participation des médecins à la PDSA a de nouveau augmenté en 2023, atteignant 39,34 %, contre 38,48 % en 2022. On a ainsi comptabilisé 26065 médecins volontaires parmi les 66257 médecins susceptibles de prendre une garde au cours de l’année 2023 » (CNOM, 2024, Enquête du Conseil national de l’ordre des médecins sur l’état des lieux de la permanence des soins ambulatoires en médecine générale au 31 décembre 2023).
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 ## Évolution du taux de participation à la PDSA des médecins généralistes
 
@@ -1099,7 +1046,6 @@ Le service d’accès aux soins a pour objet d’assurer une régulation médica
 [^1]: 1 Par comparaison, en 2022, la permanence des soins était assurée à 95 % par des médecins de la PDSA les week-ends e jours fériés, 95 % en soirées et 24 % en nuits profondes. 2 Un secteur de PDSA correspond à une ligne de garde.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Les SAS doivent ainsi éviter aux patients de recourir aux services d’urgences hospitaliers sans que ce soit nécessaire. En effet, bien que, selon MG France, « les soins non programmés constituent environ 40 % de l’activité des médecins traitants », environ 30 % des patients se rendent dans les services d’urgence hospitaliers faute de réponse médicale auprès de leur médecin traitant.
 
@@ -1114,7 +1060,6 @@ Les difficultés de la permanence de soins en médecine de ville a également de
 [^1]: 1 UFC - Que Choisir, avril 2023, Accès aux soins : La médecine hospitalière et de ville en état d’urgence vitale.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 À cet égard, le déploiement des SAS est une initiative bienvenue afin de lutter contre l’impossibilité pour les patients d’obtenir un rendez-vous rapidement avec un médecin. Cependant, le nombre de rendez-vous pris sur la plateforme nationale du SAS est encore largement en deçà des besoins de soins non programmés.
 
@@ -1129,7 +1074,6 @@ Il appartient également aux associations de médecins conventionnés de répart
 Le système de « planification des besoins » joue donc un rôle central dans la gestion de la permanence de soins : la possibilité d’accéder à un professionnel de santé hors des heures d’ouverture des cabinets médicaux s’inscrit en continuité de l’objectif général d’assurer une présence médicale suffisante dans tous les territoires.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 C. DES MESURES CERTES BIENVENUES, MAIS PARTIELLES ET INCOHÉRENTES, ONT ÉTÉ PRISES AFIN DE DÉGAGER DU TEMPS MÉDICAL UTILE ET S’APPUYER SUR L’ENSEMBLE DES PROFESSIONS DE SANTÉ POUR RÉPONDRE AUX BESOINS DE SOINS
 
@@ -1158,7 +1102,6 @@ La définition des tâches effectivement réalisées par les assistants médicau
 [^1]: 1 Arrêté du 14 août 2019 portant approbation de l’avenant n° 7 à la convention nationale organisant les rapports entre les médecins libéraux et l’assurance maladie signée le 25 août 2016.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Le Gouvernement alors en place avait défini un objectif ambitieux de 10 000 assistants médicaux déployés pour début 2025. Force est de constater, selon les dernières données communiquées par la Cnam au rapporteur que cette cible ne pourra pas être atteinte. En août 2024, 6 729 contrats d’assistants médicaux avaient été signés – dont 4 970 pour les généralistes et 1 759 pour les spécialistes – depuis l’entrée en vigueur de cette innovation, en 2019.
 
@@ -1175,7 +1118,6 @@ au rapporteur de la mission d’information
 [^1]: 1 Assurance maladie, « l’aide à l’emploi d’assistants médicaux dans les cabinets libéraux » : https://www.ameli.fr/medecin/exercice-liberal/vie-cabinet/aides-financieres/aide-emploi-assistants-m edicaux.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 La carte ci-dessus révèle des disparités fortes dans le recours aux assistants médicaux par les médecins. Le rapporteur invite les médecins à se saisir davantage du soutien qui leur est offert. Afin d’inciter plus fortement les professionnels, les aides à l’emploi ont été revalorisées en juin 20241 à hauteur de 5 %. Pour l’emploi d’un équivalent temps plein (ETP), le montant de l’aide pour la 1re année passe dès lors de 36 000 à 38 000 euros.
 
@@ -1196,7 +1138,6 @@ De nombreuses initiatives portées par les collectivités territoriales ont cher
 [^1]: 1 L’Union nationale des caisses d’assurance maladie (Uncam), l’Union nationale des organismes complémentaires d’assurance maladie (Unocam) et 5 des 6 syndicats représentatifs des médecins libéraux – MG France, Avenir-Spé Le Bloc, la CSMF, la FMF et le SML (1) – ont signé le 4 juin 2024 la nouvelle convention médicale pour la période 2024-2029. 2 Inspection générale des affaires sociales (Igas), « La formation des assistants médicaux », juillet 2023.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 En 2019, une enquête menée par le Conseil national de l’ordre des médecins (Cnom) sur l’installation des jeunes médecins a mis en lumière une demande forte en accompagnement ; qui est, pour eux, la clef d’un projet et d’une installation réussis1.
 
@@ -1209,7 +1150,6 @@ Ce sont les ARS qui assurent la mise à disposition de l’ensemble des informat
 [^1]: 1 Cnom, 11 avril 2019, « Enquête sur les déterminants de l’installation chez les internes, les remplaçants exclusifs et les installés ».
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Dans la pratique, certains territoires sont plus avancés que d’autres dans le déploiement des guichets ce qui crée des inégalités et de la concurrence entre les espaces territoriaux.
 
@@ -1224,7 +1164,6 @@ Si le rapporteur salue ces initiatives locales qui témoignent d’une prise de 
 [^1]: 1 https://bloiscapitale.com/ma-box-rempla-un-nouvel-atout-pour-attirer-des-medecins-en-loir-et-cher 2 Émission envoyé spécial, diffusée sur les chaînes de France Télévisions, le 17 octobre 2024, « Déserts médicaux : la voie roumaine », https://www.france.tv/france-2/envoye-special/6618 605-deserts-medicaux-la-voie-roumaine.html
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 c) Le soutien aux structures de santé d’exercice collectif et pluriprofessionnel
 
@@ -1247,7 +1186,6 @@ La répartition territoriale des MSP n’est pas parfaitement équilibrée, cert
 [^1]: 1 Arrêté du 24 juillet 2017 portant approbation de l’accord conventionnel interprofessionnel relatif aux structures de santé pluriprofessionnelles.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 ## Maisons de Santé Pluriprofessionnelles en fonctionnement au
 
@@ -1264,7 +1202,6 @@ Or, comme le met en avant la Drees dans une étude d’octobre 2022, il est poss
 [^1]: 1 Dress, études et résultats, octobre 2022, « Quatre médecins généralistes sur dix exercent dans un cabinet pluriprofessionnel en 2022 ».
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 ## Répartition des médecins généralistes libéraux en 2022,
 
@@ -1285,7 +1222,6 @@ centres de santé, qui n’ont pas pour vocation de remplacer le modèle d’exe
 L’exercice collectif n’est pas exclusivement libéral, les centres de santé permettent aujourd’hui le regroupement de professionnels exerçant en tant que salariés au sein d’une structure d’emploi. Ces centres ne sont toutefois pas forcément pluriprofessionnels, mais peuvent regrouper une seule et même profession, ainsi, par exemple, des centres de santé dentaires.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Ces structures ont été lancées en 20181, à la suite de l’adoption de loi du 26 janvier 2016 de modernisation de notre système de santé2. Elles peuvent être créées à l’initiative des autorités publiques, mais également, sous certaines conditions, par des personnes privées à but lucratif ou non. Elles sont gérées principalement par des organismes à but non lucratif, des collectivités territoriales, des EPCI, des établissements de santé3.
 
@@ -1302,7 +1238,6 @@ La réussite du développement des centres de santé tient probablement à son m
 [^1]: 1 L’ordonnance n° 2018-17 du 12 janvier 2018 relative aux conditions de création et de fonctionnement des centres de santé. 2 Loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé. 3 Article L. 6323-1-3 du code de la santé publique.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 En dépit de l’aspect vertueux pour le renforcement de l’offre de soins que représentent ces centres de santé, les personnes entendues par le rapporteur ont formulé plusieurs réserves quant à la généralisation de ce modèle.
 
@@ -1315,7 +1250,6 @@ Enfin, la forte concentration des centres de santé dans un même espace géogra
 Traditionnellement, les médecins – auparavant exclusivement libéraux - avaient pour habitude de réaliser des semaines de travail de 60 heures voire de 70 heures afin de répondre aux besoins des patients. Cet usage tend à disparaître, le passage au statut de salarié, qui permet aux praticiens de bénéficier de conditions de travail plus encadrées, conduit souvent à une réduction de leurs heures de consultation hebdomadaires, selon un schéma de 35 à 48 heures par semaine. Cette évolution, si elle répond aux aspirations légitimes de certains praticiens pour un meilleur équilibre entre vie professionnelle et personnelle, menace néanmoins d’accentuer les difficultés d’accès aux soins pour la population, notamment en zone rurale et dans les « déserts médicaux ». En effet, le modèle salarié tend à contraindre la flexibilité horaire des médecins, et limite leurs interventions hors des heures standardisées.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## 2. Un mouvement encore hétérogène et peu lisible d’extension des compétences et des modalités d’accès aux professionnels de santé a été amorcé
 
@@ -1338,7 +1272,6 @@ Enfin, l’insertion croissante des IPA dans le parcours de soins permet de rép
 En somme, l’émergence du statut d’infirmier en pratique avancée, par l’élargissement des compétences et des responsabilités, répond à une nécessité d’adaptation du système de santé aux enjeux de la démographie médicale et des pathologies chroniques. Toutefois, le développement de cette profession implique une clarification et une structuration des responsabilités entre IDE, IPA et médecins, afin de garantir une complémentarité optimale dans les équipes de soins.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 ## Les missions réalisées par un IPA dans le cadre
 
@@ -1355,7 +1288,6 @@ Comme précédemment indiqué, les transferts de compétences à destination des
 [^1]: 1 PwC France, avril 2024, « les IPA : une révolution pour nos parcours de santé ».
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 Les infirmiers peuvent également, à titre expérimental, signer des certificats de décès. Cette expérimentation, un temps limitée à six régions, a finalement été étendue toute la France. Cette mesure avait déclenché un mouvement de protestations de la part de certains médecins considérant que l’on allait « enterrer des vivants », jetant ainsi le discrédit sur toute la profession. Lors de ses auditions, le rapporteur a pu mesurer à quel point cette polémique avait pu être mal vécue par cette dernière.
 
@@ -1378,7 +1310,6 @@ L’Ordre avait également profité de ce moment pour rappeler qu’il était to
 [^1]: 1 Institut de recherche et documentation en économie de la santé (Irdes), juillet 2023, « Une analyse du déploiement des infirmières en pratique avancée exerçant en soins primaires sur le territoire francilien ». 2 Déclaration de politique générale de M. Michel Barnier, Premier ministre, sur la feuille de route gouvernementale en matière de niveau de vie, de logement, de sécurité et d’immigration, ainsi que sur la réduction des dettes budgétaire et écologique, à l’Assemblée nationale le 1er octobre 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 Ce projet de loi pourrait aller dans le sens d’une « réingénierie » du métier des infirmiers, sur laquelle le Syndicat national des infirmières et infirmiers libéraux (Sniil) entendu par le rapporteur de la mission d’information fonde beaucoup d’espérances.
 
@@ -1401,7 +1332,6 @@ Comme il l’a relevé pour d’autres professions médicales, le rapporteur reg
 -du renouvellement des prescriptions par le pharmacien d’officine pendant 3 mois pour prolonger un traitement chronique prévu à l’article L. 5125-23-1 du code de la santé publique ;
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 -de la possibilité de la substitution des dispositifs médicaux par le pharmacien d’officine prévue à l’article L. 5125-23-3 du code de la santé publique. « La généralisation de la substitution de ces médicaments permettra à l’Assurance maladie d’économiser en moyenne deux cents euros par an sur les six prochaines années », ainsi que le souligne l’Union de syndicats de pharmaciens d’officine (USPO). La reconnaissance d’un pouvoir de substitution peut être d’autant plus pertinente que depuis plusieurs années certains médicaments rencontrent des difficultés de production et donc d’approvisionnement en bout de chaîne. Cette reconnaissance viserait ainsi à limiter le phénomène de rupture de médicaments, préjudiciable à la santé publique et facteur d’inquiétudes pour les patients.
 
@@ -1422,7 +1352,6 @@ Ces praticiens sont volontaires. Ils aimeraient contribuer au renforcement de l�
 Le rapporteur appelle l’attention des pouvoirs publics sur une mesure qu’il lui paraît opportune d’explorer. Il pourrait être mis en place un
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 « biologiste référent » chargé du suivi de certaines maladies chroniques, avec implication de celui-ci dans la réalisation des bilans biologiques et la sensibilisation du patient.
 
@@ -1439,7 +1368,6 @@ Si les pouvoirs publics ont clairement identifié les sages-femmes comme un acte
 En outre, en France, aujourd’hui, près « d’une femme sur six n’a pas de suivi gynécologique régulier, [et] près d’un tiers des femmes ne connaissent pas les compétences des sages-femmes », ainsi que l’a indiqué le Conseil national de l’Ordre des sages-femmes (CNOSF). La méconnaissance des compétences des maïeuticiens demeure donc un frein majeur à l’exercice. La profession a l’impression d’être largement invisibilisée et d’être négligée, notamment à l’occasion des campagnes de santé publique.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 b) Les nouvelles modalités d’ouverture de l’accès direct à certains
 
@@ -1460,7 +1388,6 @@ Mais cette extension délicate est perçue comme une potentielle concurrence –
 En effet, les professionnels rencontrés par le rapporteur ont estimé que les mesures visant à étendre l’accès direct aux kinésithérapeutes étaient un trompe-l’œil.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 En l’état actuel de la réglementation, seuls les praticiens exerçant en établissements de santé, médico-sociaux et dans certaines structures d’exercice coordonné (ESP, CDS, MSP) ont la possibilité d’être sollicités en accès direct. En revanche, l’accès direct pour les masseurs-kinésithérapeutes en CPTS n’a pas encore trouvé sa traduction réglementaire, ce qui limite à seulement 5 % les professionnels pouvant bénéficier de cette extension. La loi « Rist » de mai 2023 a bien prévu l’expérimentation de l’accès direct aux kinésithérapeutes officiant en CPTS, mais l’arrêté d’application définissant et listant les départements concernés n’a pas été pris, ce qui paralyse la mesure. De surcroît, il est impossible pour un patient de savoir si un masseur-kinésithérapeute est membre d’une CPTS – en règle générale, un patient ne connaît même pas l’existence d’une telle structure. Cet accès direct « émietté » ne permet donc pas aux patients de réellement se l’approprier.
 
@@ -1485,7 +1412,6 @@ L’architecture des études de santé a été revue en 2020. Aujourd’hui, l�
 Le parcours d’accès spécifique santé (Pass) est une formation d’une année post-baccalauréat proposée uniquement par les universités comportant une unité de formation et de recherche (UFR) en santé. Après l’obtention de leur première année, les étudiants ont la faculté de se présenter à l’accès aux formations de maïeutique, médecine, odontologie, pharmacie et kinésithérapie. Ils peuvent également poursuivre en deuxième année de licence « accès santé » (LAS) et tenter ainsi une seconde fois d’accéder aux formations de santé, voire intégrer une deuxième année d’une autre licence. Un étudiant ne peut pas redoubler son année de Pass.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 La licence « accès santé » (LAS) est un parcours de formation universitaire conduisant à l’obtention d’une licence. La LAS s’articule autour d’une majeure hors santé (par exemple : économie, histoire, gestion, lettre, etc.) et d’une mineure santé. Un étudiant ayant validé sa première année de LAS peut présenter sa candidature aux épreuves de sélection pour accéder aux formations de maïeutique, médecine, odontologie, pharmacie et kinésithérapie. Il peut aussi décider de ne pas déposer sa candidature à l’issue de cette première année et privilégier un dépôt de dossier en 2e ou en 3e année de LAS.
 
@@ -1502,7 +1428,6 @@ Après une mise en œuvre décrite comme « très chaotique »1 par la commissio
 1Rapport d'information n° 590 (2021-2022), déposé le 29 mars 2022 : « Mise en œuvre de la réforme de l’accès aux études de santé, bilan après deux ans : des progrès, mais peut mieux faire ».
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 et des doyens de facultés. Plus généralement, la Conférence des doyens des facultés de pharmacie a souligné la persistance d’un « mode de sélection par la douleur qui est d’un autre temps ».
 
@@ -1521,7 +1446,6 @@ Au-delà de ces difficultés liées à la première année, la sélection pour e
 [^1]: 1 Contribution licence santé, avril 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 Plus généralement, les parcours de formation à l’étranger peuvent être perçus comme plus faciles et sont parfois plus courts qu’en France. C’est notamment le cas des études de masso-kinésithérapie. La FFMKR a souligné que « certains instituts donnent des cours en français pour s’adapter à cette nouvelle “clientèle”, ce qui est facilitant ». Les écoles de masso-kinésithérapie privées étant souvent très onéreuses, le différentiel de coût de formation ne joue pas en faveur des instituts français : si le cursus est plus court, il peut même être moins coûteux de s’expatrier pour ses études. Cette situation amène une hausse tendancielle des masso-kinésithérapeutes exerçant en France et formés à l’étranger. Selon les données transmises par les représentants de la profession au rapporteur, près de la moitié des nouveaux inscrits à l’Ordre sont titulaires d’un diplôme étranger1. Comme le met en avant la FFMKR, « en 2022, 28,3 % des inscrits au tableau de l’ordre étaient titulaires d’un diplôme étranger, alors qu’ils ne représentaient que 23,4 % en 2018 ».
 
@@ -1532,7 +1456,6 @@ Concernant les médecins, l’Intersyndicale nationale des internes (Isni) a ind
 [^1]: 1 Cependant, tous ne sont pas des étudiants français partis à l’étranger : certains sont des professionnels étrangers ou français qui résidaient déjà à l’étranger avant de commencer leurs études. 2 La DGOS n’a pas été en mesure de fournir une estimation de son ampleur au rapporteur.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 Ce phénomène peut engendrer deux difficultés distinctes.
 
@@ -1557,7 +1480,6 @@ Ce rapport met en évidence l’absence de travaux robustes sur les besoins de p
 [^1]: 1 Rapport du HCAAM, février 2024, « Une prospective des ressources humaines en santé pour assurer l’équité d’accès aux soins sur tous les territoires ».
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 pour évaluer les réels besoins en pharmaciens à court et moyen terme tant au niveau officinal, hospitalier que dans l’industrie ». Le CNOMK a également indiqué demander depuis une décennie que des études soient menées afin d’évaluer les besoins de soins futurs en kinésithérapie.
 
@@ -1578,7 +1500,6 @@ Plusieurs indicateurs montrent cependant une diminution tendancielle du nombre d
 On observe premièrement une diminution du nombre de jours travaillés par an. Le nombre de semaines de vacances prises par an par les médecins généralistes est passé de 5,3 à 5,7 par an entre 2010 et 2017. Ces données sont confirmées, sur une plus longue période, par les données transmises par la Cnam au rapporteur : « on peut observer une diminution du nombre moyen de jours travaillés par an pour les médecins installés après 2002 ; alors qu’il était de 225 pour la génération 2002-2011, il s’élève plutôt à 200 aujourd’hui ».
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Le temps travaillé par « semaine ordinaire » tend également à décroître. Une étude réalisée en 20171 indiquait que les médecins généralistes de moins de 50 ans travaillaient 3 heures 48 minutes de moins que leurs aînés.
 
@@ -1595,7 +1516,6 @@ La féminisation des métiers de santé a des effets contrastés sur le temps de
 [^1]: 1 Verger, Pierre., et al. « Le panel de médecins généralistes de ville : éclairages sur les enjeux de la médecine de premier recours d’aujourd’hui ». Revue française des affaires sociales, 2017/3, 2017. p.213-235. 2 Cet écart pourrait s’expliquer en partie par le fait que les femmes médecins sont plus jeunes que les hommes médecins : les effets de génération et de féminisation se combinent.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Ces constats s’observent également pour d’autres professions de santé. Selon la FFMKR, pour les masseurs-kinésithérapeutes, « cette dynamique s’observe dans les chiffres fournis par l’Assurance maladie (Chiffres Cnam, négociation conventionnelle avec les kinésithérapeutes, 2023). Le nombre de jours travaillés par kinésithérapeute libéral conventionné est passé de 232 en 2016 à 221 en 2021 ; la file active est, elle, passée de 190 patients en moyenne à 172 ; le nombre d’actes réalisés par professionnel baisse aussi, avec un passage de 4 341 actes en 2016 à 4 208 en 2021 ».
 
@@ -1612,7 +1532,6 @@ Or, compte tenu du fait que les jeunes médecins travaillent en moyenne un nombr
 Les interlocuteurs rencontrés par le rapporteur ont indiqué que les capacités de formation sont aujourd’hui saturées. Ainsi, selon l’Intersyndicale nationale autonome représentative des internes de médecine générale (ISNAR IMG), « les infrastructures des facultés sont déjà poussées à leur maximum ». De même, le nombre de professeurs de médecine et de maîtres de stage universitaires (MSU) est insuffisant pour permettre une hausse du nombre d’étudiants qui ne compromettrait pas la qualité de l’enseignement. L’ISNAR IMG a en particulier mis en avant le « sous-financement chronique » de la médecine générale : « le ratio enseignants/étudiants y est le plus faible de toutes les spécialités, ce qui réduit la qualité de l’encadrement pédagogique ».
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 c) Les études de chirurgien-dentiste ont également bénéficié du numerus
 
@@ -1637,7 +1556,6 @@ Dans son rapport de février 2022, le rapporteur s’inquiétait des grandes dis
 [^1]: 1 CE, 7 octobre 2022, n° 438 233, Fédération nationale des étudiants en kinésithérapie.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 e) Les études de pharmacie souffrent d’un manque d’attractivité engendré
 
@@ -1656,7 +1574,6 @@ vacantes, ce qui menace à long terme l’accessibilité aux soins assurée par 
 Le nombre d’étudiants admis en cursus de maïeutique diminue. Il est passé de 1 039 à 1 005 entre 2020 et 2024, soit une baisse d’environ 3,3 %. Les chiffres pour l’année 2022 sont particulièrement bas : seuls 878 étudiants ont été admis. Selon l’ANESF, cela s’explique par « le nombre de places vacantes à l’entrée dans les études [qui] reste élevé ». Il est donc clair que le numerus apertus et la réforme « Pass-LAS » sont un échec pour cette formation. Comme les cursus de pharmacie, les cursus de maïeutique sont sous-utilisés alors que les besoins de professionnels de santé sont élevés, comme le rappelait le rapporteur dans son rapport de février 2022, qui appelait à accroître les capacités de formation en maïeutique.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 g) En dépit d’une hausse du nombre d’inscrits en première année d’études
 
@@ -1671,7 +1588,6 @@ Depuis 2020, le nombre d’étudiants inscrits en première année d’études d
 Cette situation est particulièrement inquiétante, dans la mesure où ce taux d’abandon neutralise les effets des politiques publiques favorisant la hausse du nombre d’étudiants. Pour la FNSIE, cette situation s’explique par une contradiction entre l’augmentation du nombre de places et la stabilité des moyens des établissements de formation : « cette hausse n’est pas associée à une revalorisation des ressources, les places dans les salles des établissements manquent, l’offre de stage n’est pas suffisante ». Les infirmiers subissent une augmentation des effectifs lors des cours et des travaux pratiques, ce qui nuit à leur apprentissage. Il en résulte une dégradation de la qualité des formations : « sur la simulation pratique là où avant les étudiants avaient tous la possibilité de pratiquer, maintenant certains doivent se contenter de regarder les autres s’exercer sans même pouvoir s’entraîner avant le partiel de pratique ».
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ## 3. La territorialisation des études de santé est encore trop réduite
 
@@ -1694,7 +1610,6 @@ Les gouvernements successifs n’ont cependant pas encore engagé de travail d�
 [^2]: 2 Remédier aux pénuries de médecins dans certaines zones géographiques. Les leçons de la littérature internationale, D. Polton, H. Chaput, M. Portela, les dossiers de la Drees n° 89, décembre 2021.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 De surcroît, le pouvoir réglementaire ne publie pas les textes d’application des mesures pourtant déjà votées par le Parlement tendant à favoriser l’entrée dans les formations de santé des étudiants issus des territoires sous-denses et à encourager l’installation de jeunes professionnels dans ces zones à l’issue de leurs études.
 
@@ -1709,7 +1624,6 @@ Le Contrat d’engagement de service public (CESP)
 Créé par la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires (dite « HPST »), le contrat d’engagement de service public (CESP) est proposé aux étudiants et internes en médecine et en odontologie. Le signataire d’un CESP bénéficie d’une allocation (1 200 euros bruts par mois) pendant tout ou partie de la durée de ses études. En contrepartie, il s’engage à exercer son activité de soins dans un ou plusieurs lieux d’exercice spécifiques proposés par les agences régionales de santé (ARS) dans des zones où la continuité des soins fait défaut, pour une durée égale à celle pendant laquelle lui aura été versée l’allocation.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Une réforme du CESP a eu lieu en 2020, le restreignant aux seuls étudiants de 2e et 3e cycle et l’étendant aux praticiens à diplôme étranger hors Union européenne (PADHUE) autorisés à poursuivre un parcours de consolidation des compétences en médecine ou en odontologie (dans le cadre de la liste A et de la liste C) (après 2020).
 
@@ -1728,7 +1642,6 @@ Les centres hospitalo-universitaires (CHU) se concentrent dans les plus grandes 
 Ainsi, en moyenne, environ 7 médecins généralistes sur 10 s’installent dans la zone où ils ont effectué leur internat. Une augmentation d’un point de pourcentage de la proportion d’internes dans une université est causalement associée à une augmentation moyenne d’environ
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 0,4 point de pourcentage de la proportion de médecins généralistes en pratique privée, issus de ces cohortes, qui s’installent dans la zone universitaire1.
 
@@ -1755,7 +1668,6 @@ Le législateur a donc défini strictement les contours de ces stages, qui devro
 [^1]: 1 Silhol, J. (2024). Geographical Distribution of Interns in General Practice : A Tool for Regulating Place of Settlement ? Economie et Statistique / Economics and Statistics, 542, 17–36.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 En outre, l’accomplissement de stages dans les zones sous-dotées et en pratique ambulatoire ne peut pas se limiter à la quatrième année de troisième cycle. Il est en effet nécessaire que les étudiants découvrent ces territoires et ces pratiques tout au long de leur cursus. C’est pourquoi, dès février 2022, le rapporteur avait recommandé de procéder à la « barémisation » des indemnités de transport et de prévoir une revalorisation annuelle prenant en compte l’évolution du coût de la mobilité, pour un meilleur déploiement territorial des internes de médecine générale, en particulier dans les zones sous-denses, et d’organiser une concertation sur l’opportunité de verser les indemnités de transport aux étudiants en maïeutique, pharmacie et masso-kinésithérapie. Il avait également appelé à favoriser l’accueil des étudiants en santé dans tous les territoires, en concertation avec les collectivités territoriales, et expérimenter des internats ruraux dans les zones sous-denses.
 
@@ -1766,7 +1678,6 @@ Dans certaines filières, il n’existe pas d’indemnité de logement. Ainsi, s
 Pour le rapporteur, la persistance de ces difficultés financières et matérielles restreint la possibilité de réaliser des stages dans des zones éloignées des lieux de formation, ce qui en limite l’attractivité et participe de la méconnaissance de ces territoires par les futurs professionnels de santé. C’est donc un facteur aggravant des inégalités territoriales d’accès aux soins.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 ## II. UN CHANGEMENT DE PARADIGME EST NÉCESSAIRE AFIN
 
@@ -1793,7 +1704,6 @@ Pour le rapporteur, ces mesures doivent avoir des effets immédiats, afin de ré
 [^1]: 1 Ces mesures sont détaillées dans les sous-parties B, C et D infra.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 b) Face aux limites des mesures jusqu’alors déployées, il est nécessaire
 
@@ -1814,7 +1724,6 @@ Pour le rapporteur, ces arguments sont partiellement exacts. Un conventionnement
 Dans ces conditions, le calibrage et la définition du cadre de régulation de l’installation des médecins, et notamment des médecins généralistes, doivent prendre en compte leur démographie pour avoir une efficacité en faveur des zones les moins bien dotées. Comme le note la Cour des comptes dans son rapport consacré à l’Organisation territoriale des soins de premier recours, « l’objectif ici visé n’est pas de limiter les installations en zones bien dotées mais d’obtenir — ce qui est difficile à atteindre en période de baisse de la démographie médicale — qu’une part accrue de professionnels s’installe dans les zones sous-denses ou, au moins, y exerce une part de leur activité ».
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 (2) Une régulation de l’installation des médecins dans les zones surdotées
 
@@ -1835,7 +1744,6 @@ La profession disposerait d’un délai raisonnable pour proposer ce nouveau cad
 Faute de proposition, le législateur pourrait se substituer à la profession pour définir lui-même ce cadre.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Pour avoir des effets immédiats sur la situation des zones sous-denses, ce cadre de régulation devrait concerner l’ensemble des médecins en activité, et pas seulement les médecins nouvellement formés.
 
@@ -1858,7 +1766,6 @@ Proposition n° 2 : Évaluer systématiquement les effets des aides financières
 De même, tout encadrement de l’installation des professionnels des santé est acceptable uniquement si elle a un impact réel sur l’équité territoriale d’accès aux soins. Il est donc nécessaire d’étudier les effets des dispositifs de régulation de l’installation sur la répartition des soignants sur le territoire. En particulier, la pertinence des zonages utilisés doit être régulièrement analysée. Plusieurs professions d’ores et déjà soumises à de tels dispositifs ont en effet indiqué au rapporteur que les critères retenus par
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 ## la Cnam pour définir les zones sous-denses ne prenaient pas suffisamment en compte les spécificités de leur spécialité.
 
@@ -1877,7 +1784,6 @@ La qualité de la téléconsultation peut être accrue si un professionnel de sa
 [^1]: 1 Infirmier diplômé d’État.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 La téléconsultation pourrait aussi avoir lieu en pharmacie. Comme le souligne le Cnop, « l’accompagnement par un professionnel de santé constitue un atout qualitatif pour le patient car il peut l’aider à la réalisation de la téléconsultation en disposant d’une formation adéquate lui permettant d’interagir avec le professionnel. Suite à la téléconsultation, l’accompagnement par un pharmacien facilite la suite de la prise en charge ».
 
@@ -1896,7 +1802,6 @@ Proposition n° 4 : Mieux cibler le remboursement de la téléconsultation aux c
 Les cabines de téléconsultation dans les pharmacies doivent être développées en priorité dans les zones où le manque de professionnels de santé est le plus fort. Elles pourraient être utilisées en particulier pour des consultations avec des médecins spécialistes dans le cadre du parcours de soins. C’est pourquoi, pour le rapporteur, il serait pertinent de recentrer les aides à l’installation et au fonctionnement de cabines de téléconsultations dans les pharmacies uniquement dans ces territoires. Ces aides pourraient par ailleurs être rehaussées en contrepartie de cette diminution du nombre de pharmacies éligibles. Il est également nécessaire d’augmenter le plafond annuel de rémunération liée à la téléconsultation des pharmacies en zones sous-denses.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Proposition n° 5 : Mieux calibrer les aides à l’installation et au fonctionnement des cabines de téléconsultation en les limitant aux seules pharmacies situées dans des zones médicalement sous-dotées moyennant une revalorisation, en contrepartie.
 
@@ -1913,7 +1818,6 @@ Plusieurs organisations représentatives des professionnels de santé entendues 
 Proposition n° 7 : Inciter les collectivités territoriales à faciliter le déplacement des professionnels de santé par des mesures concrètes.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 ## 4. Afin d’assurer une réponse adaptée aux besoins de soins non programmés, il est nécessaire d’améliorer la qualité de la permanence de soins
 
@@ -1932,7 +1836,6 @@ Face au constat que certains territoires de PDSA sont trop étendus, notamment �
 [^1]: 1 Ces éléments sont développés dans la partie C « Pour répondre aux besoins de soins, il faut recourir plus intensément à l’ensemble des compétences des professions de santé ».
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Proposition n° 9 : Permettre à l’ARS de définir un tour de garde obligatoire pour les médecins afin d’assurer le bon fonctionnement de la PDSA.
 
@@ -1941,7 +1844,6 @@ Afin de garantir dans le même temps une prise en charge de qualité des patient
 Proposition n° 10 : Favoriser l’implantation dans les territoires les plus faiblement dotés des maisons de santé de garde (MSG) et maisons médicales de garde (MMG) afin d’avoir un accès en dernier recours à des soins non programmés.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 B. IL EST NÉCESSAIRE D’ACTIONNER TOUS LES LEVIERS DISPONIBLES
 
@@ -1960,7 +1862,6 @@ La clarification du rôle des différents acteurs – agences régionales de san
 En intégrant pleinement les collectivités au processus, ces guichets bénéficieraient d’une meilleure connaissance des dynamiques locales, des besoins spécifiques de la population et des opportunités d’implantation. Les collectivités, en collaboration étroite avec les agences régionales de santé (ARS) et les ordres professionnels, joueraient un rôle actif dans la promotion des dispositifs auprès des professionnels de santé et dans la mise à disposition de locaux adaptés, revendication forte des praticiens entendus par le rapporteur. Par leur proximité avec les habitants et leur maîtrise des enjeux locaux, les collectivités seraient également bien placées pour adapter les services proposés en fonction des spécificités géographiques et socio-économiques des territoires. Cette approche intégrée renforcerait ainsi la cohérence des actions engagées, améliorerait l’attractivité des territoires et faciliterait une répartition plus équilibrée des professionnels de santé sur l’ensemble du territoire national.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Proposition n° 11 : Accélérer le déploiement des guichets uniques départementaux d’accompagnement à l’installation des professionnels de santé et systématiser l’implication des collectivités territoriales dans leur fonctionnement.
 
@@ -1985,7 +1886,6 @@ Les maisons de santé pluriprofessionnelles ont tendance à mutualiser une parti
 Le rapporteur estime que les critères d’aides à l’embauche d’un AM doivent être modifiés en profondeur et assouplis afin de permettre aux MSP d’y avoir plus aisément recours. Cette position est notamment partagée par
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 AVECSanté entendu par la mission d’information qui représente « le mouvement des MSP ».
 
@@ -2012,7 +1912,6 @@ En structurant de manière durable le maillage territorial des MSP, cette propos
 Proposition n° 13 : Confier aux délégations départementales des ARS et aux conseils départementaux la mission d’élaborer une politique de planification de l’installation des MSP dans les territoires.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 ## 3. Les mesures tendant à réduire le temps administratif des professionnels de santé doivent être accentuées
 
@@ -2035,7 +1934,6 @@ b) Simplifier les outils de gestion du dossier médical des patients
 Tous les leviers pour réduire le temps administratif méritent d’être envisagés et éventuellement actionnés. Lors des auditions, plusieurs intervenants ont critiqué la complexité voire l’archaïsme du « Dossier médical partagé » (DMP).
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Source : ClikOblog1
 
@@ -2048,7 +1946,6 @@ Dans la gestion quotidienne du fichier, certains professionnels ont fait savoir 
 [^1]: 1 https://blog.clikodoc.com/
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Proposition n° 15 : Simplifier les dossiers médicaux partagés (DMP) en améliorant l’ergonomie des interfaces numériques pour faciliter leur prise en main pour le corps médical.
 
@@ -2069,7 +1966,6 @@ Plus fondamentalement, les sages-femmes appellent à ce que leur statut fasse l�
 Cet exercice pourrait être vertueux, en permettant à des sages-femmes exerçant en libérales de pratiquer en maternité et a contrario, à des sages-femmes hospitalières d’exercer notamment dans des zones identifiées comme étant sous-denses.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Le rapporteur de la mission d’information, sans aucun dogmatisme, estime que le recours croissant aux sages-femmes est un levier pertinent du renforcement de l’offre de soins et du parcours de soins.
 
@@ -2094,7 +1990,6 @@ Le rapporteur considère que les CPTS ne doivent pas devenir des superstructures
 En se concentrant sur des périmètres géographiques plus restreints, les petites CPTS favoriseraient une connaissance fine des problématiques locales et les besoins en suivi de la population âgée. Elles encourageraient une plus grande coopération et mutualisation des ressources entre professionnels, permettant des économies d’échelle et un meilleur partage des compétences, essentiel dans une situation de raréfaction de l’offre de soins en zone sous-dense.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Proposition n° 17 : Encourager le développement de communautés professionnelles territoriales de santé (CPTS) de petite taille pensées à l’échelle des besoins de soins.
 
@@ -2121,7 +2016,6 @@ Le rapporteur espère que ce texte sera bientôt examiné par le Parlement afin 
 Proposition n° 18 : Adopter le plus rapidement possible une « loi infirmiers » qui élargisse et clarifie le cadre de leurs compétences.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 (2) Les infirmiers en pratique avancée libéraux pourraient voir leur cadre
 
@@ -2144,7 +2038,6 @@ Le champ des prérogatives des IPA, notamment en matière de prescription médic
 [^2]: 2 Cour des comptes, audit flash, juillet 2023, « Les infirmiers en pratique avancée : une évolution nécessaire, des freins puissants à lever », p.19.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Le rapporteur est toutefois lucide sur les limites à apporter à cette redéfinition des médicaments pouvant être directement prescrits par un IPA. Il ne s’agit pas, par exemple, d’ouvrir la liste des prescriptions aux antibiotiques, aux psychotropes ou aux traitements nécessitant un suivi précis, qui doivent demeurer l’apanage des médecins.
 
@@ -2163,7 +2056,6 @@ Proposition n° 21 : Accélérer le déploiement des IPA en exercice.
 [^1]: 1 Cour des comptes, audit flash, juillet 2023, « Les infirmiers en pratique avancée : une évolution nécessaire, des freins puissants à lever », p.16.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 b) Les pharmaciens et les biologistes, dont le maillage territorial respectif est
 
@@ -2186,7 +2078,6 @@ Afin de regagner du temps médical, ces pistes gagneraient à être explorées. 
 [^1]: 1 L’expérimentation OSyS (Orientation dans le Système de Soins) a débuté en septembre 2021 en Bretagne, avec la formation des 37 premières pharmacies d’officines. 2 Initié par l’article 51 de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires, le dispositif des protocoles de coopération a été rénové par l’article 66 de la loi n° 2019-774 du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé. Les professionnels de santé travaillant en équipe peuvent s’engager, à leur initiative, dans une démarche de coopération pour mieux répondre aux besoins des patients. Par des protocoles de coopération, ils opèrent entre eux des transferts d’activités ou d’actes de soins ou de prévention ou réorganisent leurs modes d’intervention auprès du patient.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 La reconnaissance de ces nouvelles compétences permettrait de renforcer l’attractivité des officines situées dans les zones les moins bien dotées médicalement. Chaque mois, en effet, 25 pharmacies ferment en France, de sorte qu’entre 2013 et 2023 la France a perdu 2 028 officines1. Ce constat témoigne d’une dégradation de l’attractivité du métier d’infirmier ce qui, à terme, risque de déliter le dense maillage d’officines de pharmacie.
 
@@ -2209,7 +2100,6 @@ Proposition n° 23 : Élargir les compétences des biologistes pour ancrer leur 
 [^1]: 1 Conseil national de l’ordre des pharmaciens (CNOP), réponses au questionnaire du rapporteur. 2 Proposition de loi n° 355 (2023-2024) du 22 février 2024, Mmes Maryse Carrère et Guylène Pantel, « Accès aux pharmacies dans les communes rurales ».
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 c) Il est nécessaire de mieux faire connaître l’étendue des compétences des
 
@@ -2228,7 +2118,6 @@ Pourtant, les Français méconnaissent souvent l’étendue de ces compétences 
 Le rapporteur estime ainsi qu’une grande campagne d’information, destinée à sensibiliser le public aux compétences des sages-femmes pourrait être utile pour renforcer l’offre de soins. En familiarisant la population avec le rôle fondamental de ces professionnelles de santé, cette campagne de sensibilisation s’inscrirait dans une dynamique de modernisation et de renforcement de l’accès aux soins de premier recours, particulièrement bénéfique dans les territoires sous-dotés en gynécologues ou en médecins généralistes.
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Une stratégie de communication passant par des vecteurs les plus appropriés doit être établie avec les principales parties prenantes et notamment les syndicats et l’ordre des sages-femmes.
 
@@ -2247,7 +2136,6 @@ Aussi, l’accès direct pourrait être ouvert à l’ensemble des masseurs-kin�
 Cette mesure, dont la mise en œuvre peut être rapide, permettrait de libérer du temps médical, en déchargeant les généralistes de certaines blessures bénignes.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Proposition n° 25 : Ouvrir l’accès direct aux masseurs-kinésithérapeutes pour un certain nombre de pathologies ciblées et leur donner un droit à prescription d’imagerie médicale et de certains anti-inflammatoires.
 
@@ -2272,7 +2160,6 @@ Proposition n° 26 : Renforcer l’attractivité des carrières hospitalo-univer
 L’augmentation des capacités de formation ne peut cependant pas se dérouler sans objectivation précise des besoins futurs. Pour le rapporteur, il est en effet nécessaire de sortir d’une politique conçue à court terme, qui a mené à la réduction démesurée du nombre de professionnels de santé formés.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 Pour cela, il est indispensable de mener une étude sur les besoins futurs de chaque profession de santé, afin d’adapter à moyen et long terme, les capacités de formation aux besoins. C’est en particulier le cas pour les professions dont le champ de compétence et la fréquence de l’intervention est amenée à évoluer, à l’instar des masseurs-kinésithérapeutes. Le CNOMK souligne ainsi qu’il « faut ainsi mener, pour la première fois, une étude sur la nécessité des soins en kinésithérapie et le nombre de professionnels nécessaire pour assurer ces soins, en prenant en compte l’aspect thérapeutique et préventif ». Cette préoccupation est partagée par le Cnop, qui a indiqué au rapporteur qu’il « serait nécessaire que les autorités mènent des travaux d’ampleur pour évaluer réellement quel est le besoin en pharmaciens ».
 
@@ -2295,7 +2182,6 @@ Une telle réforme, si elle est mise en place, doit être étudiée avec attenti
 Les études de pharmacie pourraient bénéficier de l’ouverture d’une nouvelle voie en accès direct post-baccalauréat. Une telle mesure corrigerait le manque de visibilité de la filière consécutif à cette réforme. Comme le note la Conférence nationale des doyens des facultés de pharmacie, elle permettrait d’aboutir à un équilibre satisfaisant : « un accès post-bac direct pour les lycéens dont le projet est mûr tout en maintenant un accès plus tardif via les LAS pour les lycéens ayant besoin de davantage de temps pour construire leur projet d’études ».
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 La hausse du taux d’abandon constatée dans plusieurs filières de santé, notamment dans les études d’infirmier ne manque pas d’inquiéter la commission. Elle recommande donc une étude pour en cerner les causes, qui pourrait être confiée à l’Inspection générale des affaires sociales (Igas) et à l’Inspection générale de l’Éducation, du Sport et de la Recherche (IGÉSR).
 
@@ -2318,7 +2204,6 @@ Afin d’assurer à long terme une répartition plus équitable des soignants su
 Pour cela, il est proposé d’introduire, parmi les critères de sélection en première année de Pass ou de LAS, un nouveau critère, le lieu de résidence des étudiants. Les étudiants issus de zones médicales sous-denses, au même titre que les boursiers, seraient ainsi favorisés dans le processus de sélection pour entrer en première année d’études. Cette mesure prendrait la forme de quotas réservés : la proportion d’étudiants admis issus de lycées en zone sous-dense devrait être au moins égale à la proportion de candidats issus de ces lycées.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 Ils ne bénéficieraient en revanche pas d’avantages pour être admis en deuxième année.
 
@@ -2341,7 +2226,6 @@ moyenne à proximité immédiate des zones les moins denses
 La hausse du nombre d’étudiants dans les filières de santé n’aura de pertinence à long terme pour résorber les inégalités territoriales d’accès aux soins que si elle est territorialisée. Il est donc nécessaire d’augmenter les capacités de formation à proximité des zones médicales sous-denses, car les étudiants qui font leurs études dans un de ces territoires ont une probabilité plus élevée de s’y installer par la suite. Une telle réforme du maillage territorial des formations permettrait également d’attirer plus facilement des étudiants issus de ces territoires. Comme le souligne en effet le syndicat ReAGJIR, « si un étudiant issu d’un territoire rural réalise 10 ans d’études dans un grand pôle urbain, il risque de créer des attaches fortes dans ce pôle urbain et donc d’avoir du mal à retourner exercer dans son territoire d’origine sans se sentir déraciné. Il est donc important de réfléchir à pouvoir ancrer les étudiants issus de zones sous-dotés dans leur territoire, via le développement de terrains de stage, ainsi que la création d’antennes universitaires, dans une logique de déconcentration des pôles universitaires ».
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Sortir d’une approche « CHU-centrée » des formations est donc nécessaire. Des antennes de facultés de médecine et d’odontologie pourraient donc être ouvertes en s’appuyant sur l’ensemble des hôpitaux. Comme le met en avant la Conférence nationale des doyens des facultés d’odontologie, « l’augmentation du nombre de services d’odontologie dans les hôpitaux périphériques pouvant accueillir des externes en odontologie participerait également à la possibilité d’augmentation des places d’accueil et probablement également à une meilleure répartition des praticiens sur les territoires ».
 
@@ -2358,7 +2242,6 @@ Sortir d’une approche centrée uniquement autour des grands centres hospitalo-
 Une telle transformation nécessite de revoir l’écosystème d’accompagnement des étudiants. Comme le recommande la Conférence nationale des doyens des facultés de médecine, il serait pertinent de s’appuyer sur les groupements hospitaliers de territoire afin que les étudiants puissent effectuer des stages dans des territoires loin des CHU en cohérence avec le maillage d’antennes universitaires.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Selon la DGOS, le nouveau référentiel de formation à la maîtrise de stage universitaire publié par arrêté en date du 5 juillet 20241 s’inscrit dans une politique incitative des ministères chargés de la santé et de l’enseignement supérieur et de la recherche afin accroître le nombre de praticiens agréés maîtres de stage des universités. Ainsi en 2024, 13 908 praticiens agréés maîtres de stage des universités (PAMSU) de médecine générale ont accueilli des étudiants de 2e et 3e cycle. Cela correspond à une progression nette de 1 118 PAMSU par rapport à l’année dernière. Cette évolution, certes encourageante, reste encore insuffisante pour accueillir l’ensemble des étudiants de médecine au cours de leurs études.
 
@@ -2376,7 +2259,6 @@ Des mesures incitatives à l’obtention de ce statut et à l’accueil d’étu
 [^1]: 1 Arrêté du 5 juillet 2024 portant organisation de la formation à la maîtrise de stage universitaire.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 collectivités territoriales. Ainsi, en 2021, le département de la Vendée a signé une charte avec l’ISNAR IMG visant à faciliter l’accueil des futurs médecins dans le territoire, et a mis à disposition des logements pour les internes dans le département. Les ARS pourraient accompagner de façon plus volontariste les collectivités territoriales situées dans les zones sous-dotées dans cet effort, notamment en milieu rural. Alternativement à la mise à disposition de logement, il pourrait être intéressant de revaloriser les indemnités de logement des étudiants.
 
@@ -2391,7 +2273,6 @@ Proposition n° 37 : Étendre les missions des guichets uniques départementaux 
 À court terme, une attention spécifique doit être portée aux stages qu’effectueront les internes en 4e année de médecine générale. En effet, comme le rappelle l’Isni, « il est important de rappeler que nous restons des professionnels en formation, et que nous avons besoin d’une supervision de qualité pour acquérir les compétences nécessaires à une pratique autonome ». La Conférence nationale des doyens des facultés de médecine générale partage cette analyse : « un interne est un étudiant, il doit donc avoir un encadrement adapté et performant. (…) Si l’encadrement est de qualité en zone sous-denses alors les étudiants peuvent exercer dans ces zones ».
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Les ministères chargés de la santé et de l’enseignement supérieur pourraient mener un plan d’urgence commun pour assurer que les zones sous-denses comptent suffisamment de maîtres de stage pour assurer l’accueil des étudiants. Ce plan viserait en particulier à accroître le nombre de maîtres de stage dans les zones rurales. Il pourrait aussi prévoir un accompagnement matériel pour les médecins libéraux exerçant dans les zones sous-denses et qui s’engagent à accueillir des docteurs juniors, mais qui font face à des problèmes de locaux rendant cet accueil difficile. Compte tenu des délais contraints pour que ces mesures portent leur fruit, une politique ambitieuse « d’aller vers » ces médecins exerçant en zone sous-dense pourrait être déployée. Les services de l’État, et notamment les ARS, pourraient aller à la rencontre des professionnels de santé pour étudier, au cas par cas, comment elles pourraient lever les freins à l’accueil d’un stagiaire.
 
@@ -2412,7 +2293,6 @@ Les étudiants et professionnels de santé entendus ont fait part de leur craint
 Pour le rapporteur, cette représentation est déconnectée de la réalité de la plupart des zones médicalement sous-dotées. Elle montre la méconnaissance de ces zones par des personnes qui n’en sont pas originaires et auxquelles on n’a pas offert la chance d’y résider pendant leurs études. Certains étudiants ont ainsi déclaré qu’ils appréhendaient de vivre dans des territoires où leur conjoint ne pourrait pas trouver de travail. Pourtant, de nombreuses zones économiquement très dynamiques font figure par ailleurs de « déserts médicaux ». La Mayenne, par exemple, est une zone parmi les plus médicalement sous-dotées du territoire. Elle a pourtant un taux de chômage de 5 %, largement inférieur à la moyenne nationale et compte de nombreux bassins d’emploi très dynamiques.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Ces préjugés sur certains territoires sont particulièrement marqués à propos des territoires ruraux, qui sont pourtant fréquemment des lieux marqués par une vie locale dense. Ils bénéficient également de nombreux atouts insuffisamment mis en avant : proximité de la nature, coût de la vie, etc.
 
@@ -2421,7 +2301,6 @@ Le rapporteur appelle donc à bannir, l’expression « déserts médicaux » du
 Une meilleure territorialisation de la formation et des stages pourrait participer à dissiper ce grand malentendu installer à l’égard de ces territoires divers et dynamiques et les professionnels de santé.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 # LISTE DES PROPOSITIONS ADOPTÉES PAR LA COMMISSION
 
@@ -2454,7 +2333,6 @@ Proposition n° 10 : Favoriser l’implantation dans les territoires les plus fa
 Proposition n° 11 : Accélérer le déploiement des guichets uniques départementaux d’accompagnement à l’installation des professionnels de santé et systématiser l’implication des collectivités territoriales dans leur fonctionnement.
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Proposition n° 12 : Faire bénéficier les maisons de santé pluriprofessionnelles des aides prévues pour l’embauche d’assistants médicaux.
 
@@ -2489,7 +2367,6 @@ Proposition n° 25 : Ouvrir l’accès direct aux masseurs-kinésithérapeutes p
 Proposition n° 26 : Renforcer l’attractivité des carrières hospitalo-universitaires et d’enseignement et favoriser l’exercice mixte.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Proposition n° 27 : Charger la Drees d’une étude sur les besoins futurs de chaque profession de santé.
 
@@ -2516,7 +2393,6 @@ Proposition n° 37 : Étendre les missions des guichets uniques départementaux 
 Proposition n° 38 : Appliquer la loi en ce qui concerne les stages des internes en 4e année de médecine générale en lançant un plan d’urgence pour qu’ils aient lieu prioritairement en médecine de ville dans les zones sous-denses.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 # TRAVAUX EN COMMISSION
 
@@ -2537,7 +2413,6 @@ Il n’y a pas d’opposition ?
 Il en est ainsi décidé.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 ## Table ronde « L’équité territoriale en matière d’accès aux soins »
 
@@ -2556,7 +2431,6 @@ Les dernières lois de financement de la sécurité sociale et les lois dites Ri
 J’ai le sentiment que nous sommes restés au milieu du gué et que la puissance publique n’a pas épuisé les solutions pour répondre aux attentes des habitants. Quelles mesures prendre pour renforcer l’arsenal normatif afin de mieux distribuer l’offre de soins dans les territoires et de remédier à certains déséquilibres ?
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Je suis heureux d’accueillir Mme Julie Pougheon, conseillère spéciale de la directrice générale de la direction générale de l’offre de soins (DGOS), Mme Isabelle Dugelet, maire de La Gresle et membre du conseil d’administration de l’Association des maires ruraux de France (AMRF) chargée de la thématique de la désertification médicale, et M. Maxime Lebigot, co-président de l’Association de citoyens contre les déserts médicaux (ACCDM).
 
@@ -2571,7 +2445,6 @@ Pour cela, il me semble nécessaire que les différentes professions de santé p
 De nombreuses dispositions allant dans ce sens ont été adoptées par le législateur, notamment dans les lois Rist et Valletoux. Une possibilité d’accès direct à certains IPA, orthophonistes et masseurs-kinésithérapeutes a également été ouverte. Le législateur avance sans doute à trop petits pas – sans parler du pouvoir réglementaire, qui tarde bien trop fréquemment à appliquer les textes votés par le Parlement – et il pourrait en résulter des incohérences dans les délimitations des compétences propres à chaque catégorie de professionnels de santé. Une clarification et une véritable remise à plat des compétences de chacun des professionnels de santé pourraient-elles être envisagées ? Quelles pourraient en être les grandes lignes ?
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Pour faire gagner du temps aux médecins, il faut également les décharger des nombreuses tâches administratives, qui ne sont pas au centre de leurs compétences. Quel bilan tirer du plan de déploiement de 10 000 assistants médicaux d’ici à 2025 ? L’objectif sera-t-il tenu ? De nouvelles mesures pourraient-elles être envisagées ?
 
@@ -2588,7 +2461,6 @@ Une quatrième année de troisième cycle de médecine générale a été instit
 Il faut se détacher du corporatisme afin d’aborder la question des disparités territoriales dans l’accès aux soins sans aucun tabou. À cet égard, des mesures peut-être plus coercitives pourraient être envisagées en dernier recours. Une régulation globale de l’installation des professionnels de santé – qui existe déjà pour certaines professions – pourrait-elle être mise en œuvre ?
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Monsieur le président, vous avez soulevé ces interrogations par le passé, comme d’autres sénateurs avant moi. Chaque fois qu’un sénateur se déplace dans son territoire et rencontre un maire ou ses concitoyens, il est très rare que la question de l’accès aux soins ne soit pas abordée. C’est donc une priorité essentielle pour la Chambre des territoires.
 
@@ -2601,7 +2473,6 @@ Nous avons trois leviers d’action principaux, le premier étant le levier dém
 Il faut agir aussi sur la répartition géographique des professionnels de santé sur le territoire. On parle beaucoup des déserts médicaux, mais cette notion recouvre des réalités bien différentes selon les territoires. La tension est maximale dans certaines régions. Nous devons trouver des leviers pour y attirer les professionnels. Toutes les études internationales montrent que le levier financier ne saurait être employé seul. Il faut aussi agir de concert avec les territoires, qui luttent pour attirer des professionnels. Les initiatives existantes doivent être mieux coordonnées entre les collectivités, l’assurance maladie et les ARS pour mettre en œuvre des incitations à l’installation plus efficaces et mieux connues des étudiants. Nous devons y travailler ensemble, au plus près des territoires.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Le deuxième levier d’action, c’est le profil des étudiants en études de santé. Un biais de recrutement manifeste s’observe, notamment chez les médecins. Les étudiants en médecine sont majoritairement des enfants issus de familles de catégories socioprofessionnelles relativement aisées et plutôt des citadins de grande ville. Au moment de leur installation, ils se projettent donc plus difficilement dans des territoires qu’ils ne connaissent pas. Déplacer les formations au plus près des territoires et favoriser les stages dans les zones sous-denses contribuerait à créer des vocations pour des installations dans des territoires en difficulté.
 
@@ -2614,7 +2485,6 @@ Il faut également continuer à renforcer le lien entre la médecine de ville, l
 Il faut aussi continuer à consolider l’évolution des prises en charge. Les textes réglementaires à venir concrétiseront les dernières avancées législatives. Il faut libérer du temps médical et recentrer les médecins sur les actions médicales à forte valeur ajoutée, en mobilisant d’autres professionnels de santé ayant la compétence nécessaire pour les décharger ou pouvant l’acquérir. Les médecins doivent être aidés non seulement pour l’exécution de leurs tâches administratives, mais aussi pour leur activité quotidienne, notamment par des assistants médicaux. Plus de 6 000 assistants médicaux sont comptabilisés aujourd’hui. L’objectif de 10 000 assistants médicaux d’ici à 2025 est donc atteignable. Ces nouveaux métiers – assistants médicaux, IPA – interviennent en complémentarité de l’action du médecin pour faciliter les prises en charge et offrir des interlocuteurs de proximité aux patients, notamment aux patients souffrant d’une affection de longue durée (ALD), dont le nombre croît, pour un suivi régulier ne nécessitant pas systématiquement la mobilisation d’un médecin.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 Les nouvelles technologies peuvent aussi apporter des réponses, en particulier le développement de la télémédecine et des téléconsultations, à condition que cela se fasse dans des conditions satisfaisantes. La télésurveillance et la téléexpertise sont également des réponses utiles, notamment dans les territoires ruraux, pour les médecins généralistes qui se retrouvent seuls avec une patientèle qu’ils peuvent difficilement orienter vers des spécialistes.
 
@@ -2629,7 +2499,6 @@ L’AMRF a souhaité démontrer les conséquences de la désertification médica
 Nous avons mené une étude sur la répartition des médecins en France. Le monde rural représente 30 % de la population française, mais seulement 25 % des médecins généralistes. En ruralité, un médecin couvre 30 kilomètres carrés, contre seulement 5 kilomètres carrés en secteur urbain. Pas moins de deux bassins de vie ruraux sur trois manquent de médecins généralistes. La moyenne nationale en 2022 était de 0,83 médecin pour
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 1 000 habitants. Il manquerait plus de 6 000 médecins pour atteindre l’objectif, déjà peu ambitieux, d’un médecin pour 1 000 habitants.
 
@@ -2646,7 +2515,6 @@ Notre dernière étude porte sur les 250 jeunes Français qui, n’ayant pas ré
 Le secteur rural est en grande difficulté. Ma commune se trouve en zone d’intervention prioritaire (ZIP). La semaine dernière, un résident de l’établissement d’hébergement pour personnes âgées dépendantes (Ehpad) est décédé à 100 mètres de cette structure. En l’absence de médecin disponible pour constater le décès, le service d’aide médicale urgente (Samu) nous a dit qu’il fallait le ramener dans sa chambre et qu’un médecin de garde passerait le soir. C’est inacceptable ! Les gendarmes ayant refusé, ce brave homme est resté couché presque trois heures sur la route le temps qu’un médecin arrive et que les pompes funèbres l’emmènent. Voilà la réalité dans les territoires. La disposition de la loi Valletoux qui donne aux infirmières la possibilité d’établir un constat de décès n’est pas encore opérationnelle, car la formation des infirmières prend du temps. Il faudrait aller plus vite, car le temps est trop long.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Les textes se succèdent. Nous parlons toujours des mêmes sujets, sans que rien n’avance. J’ai en tête l’exemple d’un couple de personnes âgées de ma commune. Lui, souffrant de la maladie de Parkinson, a vu son médecin traitant partir en retraite sans qu’aucun remplaçant se présente. La neurologue de l’hôpital qui le suit, en congé maternité, n’est pas remplacée. Que peut-il faire, en pareil cas ? Et le maire que je suis n’a pas de solution à proposer.
 
@@ -2663,7 +2531,6 @@ La situation de la métropole lavalloise n’est pas isolée : notre association
 En 2023, selon les derniers chiffres, la France compte 230 000 médecins sur son territoire, tandis qu’un tiers des Français vit dans un désert médical. Dans votre rapport d’information, monsieur Rojouan, vous précisez que 9 millions de nos compatriotes, dont 720 000 personnes atteintes d’une ALD, n’ont pas de médecin traitant.
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 D’après les projections dont nous disposions en 2016, année au cours de laquelle j’ai fondé cette association, la courbe devait s’inverser à compter de 2025. Or on sait aujourd’hui que la situation continuera d’empirer pendant encore une bonne dizaine d’années. Il faut s’attendre à ce que de nombreux bassins de vie soient abandonnés dans les dix ans à venir : c’est une décennie noire, n’ayons pas peur des mots !
 
@@ -2682,7 +2549,6 @@ Je tiens aussi à souligner que nos services d’urgence sont surchargés. En ou
 Mon association en appelle au courage politique, le courage de réguler l’installation des médecins, ne serait-ce que temporairement, en les décourageant de s’implanter dans des zones suffisamment dotées. Nous devons mieux répartir nos médecins sur le territoire, comme c’est le cas d’autres professions. Si l’on prend l’exemple des pharmaciens, il faut admettre que ceux-ci sont bien mieux répartis sur le territoire national que les médecins, même s’ils souffrent aujourd’hui, comme nos concitoyens, de la disparition des cabinets médicaux.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Une politique garantissant aux Français un accès équitable aux soins et aux mesures de prévention commence par l’application d’un principe simple : un médecin pour chaque Français. Ayons le courage politique de faire passer certaines mesures, qui peuvent certes déplaire à 230 000 personnes, mais qui sont dans l’intérêt de 19 millions de Français.
 
@@ -2699,7 +2565,6 @@ Les gouvernements successifs ont toujours évité de retenir les solutions les p
 J’en viens à ma question : considérant que ce triste spectacle est essentiellement financé par de l’argent public, que ce soit par les impôts pour les études des futurs praticiens ou via les cotisations sociales pour le fonctionnement général du système de soins, ne pensez-vous pas qu’il est plus que temps d’avoir recours à des solutions coercitives, de lancer des états généraux et, au risque de jeter un pavé dans la mare, d’utiliser le levier du conventionnement des futurs praticiens, de sorte que le mot « égalité », inscrit sur le frontispice de chacune de nos mairies, s’applique de nouveau à l’accès aux soins ?
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 Mme Nicole Bonnefoy. – Je comprends parfaitement que ce misérabilisme ne plaise pas au nouveau ministre délégué chargé de la santé et de la prévention, mais force est de constater que la situation ne s’arrange pas, ce que chacun, ici, confirmera.
 
@@ -2714,7 +2579,6 @@ Madame Pougheon, en 2021, la délégation aux droits des femmes du Sénat a publ
 Par ailleurs, un récent rapport de l’Académie nationale de médecine plaide pour ce qu’elle nomme un réalisme fondé « non pas sur le maintien illusoire des petites structures, mais sur une réduction du nombre de maternités. » Ainsi, les maternités qui réalisent moins de 1 000 naissances devraient fermer au profit d’une réorganisation globale de l’offre de soins territoriale.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 Si ce dossier est sur la table du Gouvernement, il me semble indispensable de développer en amont, et avant la fermeture desdites petites structures, la mise en place de centres périnataux de proximité et d’hôtels hospitaliers proches des maternités pour les femmes en fin de grossesse.
 
@@ -2731,7 +2595,6 @@ Aujourd’hui, il existe plusieurs dispositifs permettant de répondre aux besoi
 Nous avons pris cette initiative après que plusieurs élus locaux, dont je fais partie, ont été informés d’un certain nombre d’expériences, souvent malheureuses, qui ont consisté pour certaines communes à aller chercher des médecins dans les villes voisines, des démarches qui ont évidemment contribué à renforcer la concurrence entre les collectivités. Cette solution, évidemment inadmissible, s’est de surcroît révélée inefficace, parce qu’en définitive les médecins se déplacent avec leur patientèle.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 Je pense aussi aux maisons de santé pluriprofessionnelles (MSP). Ce type de structure s’inscrit dans une logique concurrentielle rude, qui s’apparente à une foire d’empoigne. Dès lors qu’ils sont désirés, certains médecins deviennent des « mercenaires », qui font monter les enchères avant de s’installer chez le plus offrant ou dans la commune dont les conditions d’accueil sont les plus favorables.
 
@@ -2750,7 +2613,6 @@ J’entends et je mesure évidemment l’impatience des territoires confrontés 
 Vous l’avez dit, monsieur Barros, certains territoires en difficulté se livrent à une concurrence délétère : ils rivalisent d’inventivité pour tenter d’attirer des professionnels de santé. Il est essentiel que nous parvenions à coordonner cette action et à fixer, à l’échelle d’un territoire, des règles permettant d’attirer des professionnels, sans pour autant alimenter cette concurrence qui, en définitive, a des effets inverses de ceux qui sont escomptés.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 Madame Bonnefoy, il existe, comme vous l’avez rappelé, une démographie médicale tendue, avec des spécialités qui souffrent de déficits importants. Vous avez cité la gynécologie médicale. Les gynécologues médicaux sont en effet de moins en moins nombreux. C’est une profession qui n’attire plus, notamment parce qu’il s’agit de l’une des spécialités médicales les moins rémunératrices. Ce problème est bien identifié et l’assurance maladie réfléchit, en lien avec les médecins, au meilleur moyen de la revaloriser, tout comme elle le fait pour la pédiatrie.
 
@@ -2767,7 +2629,6 @@ Tels sont les axes de travail que nous explorons actuellement.
 S’agissant des maternités, madame Bonnefoy, il existe effectivement un problème propre aux petites maternités. Les difficultés ne datent d’ailleurs pas d’hier. À ce titre, nous avons déjà mis en place un dispositif « engagement maternité », dispositif d’hébergement temporaire qui permet à des femmes pour lesquelles la maternité de référence est située à plus de cinquante kilomètres de leur domicile d’être prises en charge dans un lieu se situant à proximité de ladite maternité, et ce à quelques jours du terme de leur grossesse.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Ce dispositif existe depuis au moins deux ou trois ans ; son succès dépendra notamment de la capacité des médecins de ville et des gynécologues de s’en emparer pour le proposer à leurs patientes. Certes, il ne remplacera pas la gynécologie de proximité, mais il s’agit tout de même d’une expérimentation intéressante.
 
@@ -2784,7 +2645,6 @@ M. Pierre Barros. – L’enjeu consiste à trouver la bonne formule pour encour
 M. Jean-François Longeot, président. – Je comprends les difficultés qu’il peut y avoir à prendre des mesures coercitives, mais le rapport d’information de Bruno Rojouan montre bien qu’il pourrait être intéressant d’opérer une sélection des futurs médecins appelés à exercer dans des territoires sous-dotés, en amont de la fin de leurs études. La mise en œuvre d’une telle mesure, loin d’être simple à mettre en place, me semble néanmoins intéressante.
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 M. Bruno Rojouan, rapporteur. – Je plaide pour la mise en place de quotas – j’ose le terme. On pratique bien la discrimination positive dans certaines grandes écoles : pourquoi ne pas assumer cette politique volontariste dans le domaine de la médecine ?
 
@@ -2803,7 +2663,6 @@ M. Fabien Genet. – How dare we ? Comment ose-t-on encore parler d’équité t
 La situation actuelle est indigne de notre pays, de ses valeurs, de ses principes, de son rang et de sa puissance économique, parce qu’il y va de notre bien le plus précieux, la santé, parce que la situation se dégrade depuis au moins quinze ans et que ce sont les plus fragiles, les plus vulnérables de nos concitoyens qui, peu à peu, ne réussissent plus à se faire soigner.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 Dans cet hémicycle, dans cette commission plus particulièrement, nous avons la volonté de trouver les solutions les plus efficaces possible et d’améliorer les dispositifs existants. Madame Pougheon, je me dois cependant de relayer la colère, la rage et le désespoir que ressentent les habitants d’un certain nombre de territoires. N’y voyez rien de personnel, mais nous en avons assez d’entendre des discours cliniques concluant à l’absence de solution magique et à la nécessité d’être patient… J’ai moi-même été maire avant d’être sénateur : cela fait quinze ans que j’entends ce type de discours ! Ma commune de Digoin, en Saône-et-Loire, a perdu la moitié de ses médecins en 2015. À l’époque, c’était déjà le discours que l’État tenait. Ce n’est plus possible !
 
@@ -2820,7 +2679,6 @@ Permettez-moi d’évoquer la cartographie des aides, matérialisée par les fam
 Madame Pougheon, vous avez parlé du numerus clausus, en rappelant qu’il fallait bien sûr prendre en considération les besoins, mais également les capacités de formation. Au regard de l’enjeu que cela représente, pouvez-vous fournir des chiffres précis sur l’augmentation du nombre de médecins formés ? En quoi les capacités de formation brident-elles aujourd’hui l’augmentation du nombre de médecins formés ? Le ministère envisage-t-il d’augmenter ces capacités de formation ?
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Mon département a eu les plus grandes difficultés pour accueillir les médecins étrangers qui ont souhaité s’y installer : il faut parfois plus d’un an pour que les commissions d’autorisation d’exercice rendent leurs décisions. Je sais que ces commissions sont débordées, mais je me demandais si le stock des dossiers en instance s’amenuisait réellement. Que fait le ministère pour améliorer les choses ?
 
@@ -2839,7 +2697,6 @@ Toutes les réponses que vous avez apportées ce matin, madame Pougheon, sont di
 Autre solution évoquée, les territoires de vie-santé. Là encore, il s’agit d’une disposition très technocratique, qui ne tient pas compte de la réalité, notamment du vieillissement d’une population qui n’est plus en mesure de se déplacer et au domicile de laquelle les médecins refusent désormais de se rendre, parce qu’ils n’en ont plus le temps. Le raisonnement tenu par le Gouvernement n’a aucun sens, ni pour les habitants ni pour les élus locaux. Sans compter qu’il y a un problème de remontée des données concernant la démographie des professionnels de santé présents sur les territoires : l’ARS ne dispose pas de chiffres exacts, alors que leurs statistiques servent de référence pour le zonage dont parlait à l’instant Fabien Genet.
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 Je tiens à aborder la question du recours par certaines communes à des chasseurs de têtes pour attirer des professionnels de santé : je parle de 10 000 à 15 000 euros pris sur le budget des communes pour tirer leur épingle du jeu et faire face à la concurrence effrénée entre collectivités. En définitive, c’est l’État qui pousse les collectivités locales à se livrer à une telle concurrence ; elles n’ont pas d’autre choix ! Et ce seront, en dernier lieu, les collectivités rurales les plus modestes qui seront pénalisées, faute de moyens suffisants.
 
@@ -2852,7 +2709,6 @@ Un mot également de la psychiatrie : c’est une bombe à retardement, qui a d�
 Certains ont parlé de formations délocalisées : oui, il faut aller plus loin en la matière. Dans le Morbihan, certaines initiatives semblent plutôt bien fonctionner. Je pense aux premières années d’études de médecine délocalisées à Lorient, à Vannes et à Pontivy, en lien avec l’université de Rennes. Il serait nécessaire de rehausser le nombre d’étudiants concernés, car cela pourrait les inciter à s’installer plus tard dans des territoires sous-dotés.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Certains de mes collègues ont souligné l’importance de réguler l’offre de soins : il faut l’assumer. Certes, les médecins généralistes ne sont pas des fonctionnaires, mais l’ensemble de leur parcours est financé grâce à de l’argent public, de la formation initiale jusqu’à l’exercice concret de leur métier. La puissance publique doit tenir un discours clair, d’autant que les conditions de travail ne sont certes pas faciles, mais qu’il ne s’agit pas de la profession qui gagne le moins d’argent en France… Chacun doit prendre ses responsabilités.
 
@@ -2871,7 +2727,6 @@ Madame Pougheon, disposez-vous de premiers éléments permettant d’évaluer l�
 Vous avez déclaré que les pouvoirs publics ne privilégiaient pas la coercition pour inciter les médecins à s’installer dans les zones tendues. C’est un choix que je respecte, mais je souhaiterais tout de même rappeler que nous avons voté ici même pour la mise en place de passerelles permettant à certains professionnels de santé de reprendre leurs études de médecine en troisième année. Il a aussi été question de médecins partant se former à l’étranger : ne pourrait-on pas favoriser la reprise des études de médecine et le retour des
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Français partis se former à l’étranger en contrepartie d’une incitation – je ne parle pas de coercition – à s’installer en zone rurale ?
 
@@ -2892,7 +2747,6 @@ Il existe également un certain nombre de difficultés au niveau de l’internat
 Dans les territoires ruraux, les médecins en activité vieillissent, partent à la retraite, parfois à un âge avancé, car ils ne parviennent pas à trouver de remplaçant. Les élus essaient la plupart du temps d’anticiper ces départs en incitant par exemple à la création de maisons de santé pluriprofessionnelles.
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 Les MSP représentent une charge financière non négligeable pour les collectivités, qui ne se révélera productive que si elles parviennent à trouver des médecins prêts à exercer dans ces locaux, ce qui n’est pas toujours facile.
 
@@ -2911,7 +2765,6 @@ Certes, les modes de vie et les souhaits des professionnels de santé ont chang�
 Par ailleurs, nous devons agir avec transversalité et cohérence. Avec le changement de critères des ZRR, des communes sont sorties du dispositif, ce qui les pénalise aussi pour l’accueil de nouveaux médecins – c’est un peu une double peine. Je crois vraiment que nous devons faire confiance aux élus pour l’aménagement du territoire.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Mme Marta de Cidrac. – Au-delà de tout ce qui a été dit et que je partage, je m’interroge sur la suradministration dans les hôpitaux publics, où 20 % du personnel soignant est détaché à plein temps sur des tâches administratives. Aujourd’hui, nos concitoyens sont davantage considérés comme des clients que comme des patients, ce qui pose un grave problème de considération vis-à-vis d’eux. Je suis issue d’un territoire qui n’est pas rural, mais qui est pourtant en désert médical. Comment redéployer le personnel soignant qui aujourd’hui consacre son temps à des tâches administratives ?
 
@@ -2926,7 +2779,6 @@ Je n’ai pas les chiffres des capacités de formation sous les yeux, mais je vo
 Naturellement, nous faisons des projections en anticipant les évolutions et nous réévaluons les choses périodiquement, parce que les pathologies comme les technologies changent. Mais nous ne pouvons pas tout anticiper et aucune anticipation n’est parfaite : ainsi, la crise du covid a créé une dette de santé publique que nous ne pouvions pas anticiper. Autre exemple, une fois que nous avons fixé le nombre d’internes par spécialité médicale et que les médecins sont formés, il est difficile de faire évoluer les choses. Pour autant, nous devons trouver de la souplesse.
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 Le sujet des médecins étrangers est évidemment sensible. Une phase de régularisation est en cours. Nous offrons des postes à la sortie de la phase de titularisation, ce qui permet de pourvoir des postes dans des établissements moins attractifs. Les ARS font remonter les informations à ce sujet.
 
@@ -2947,7 +2799,6 @@ M. Fabien Genet. – Pourrez-vous aussi nous communiquer le nombre des étudiant
 Mme Isabelle Dugelet. – Je vous ai écoutée avec beaucoup d’attention, madame Pougheon, et nous attendons le déploiement de toutes ces mesures avec une grande impatience. Aujourd’hui, la population renonce souvent aux soins et de nombreuses personnes sont découragées.
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 Je veux aussi saluer l’initiative intéressante prise par plusieurs médecins d’un cabinet de ma communauté de communes : ils ont ouvert un centre d’accès aux soins pour accueillir des gens sans médecin traitant qu’ils avaient vus pendant leurs gardes et qui avaient en fait des pathologies lourdes. Ils ont reçu des fonds de l’ARS pour monter ce projet, mais je signale que le conseil de l’ordre y était opposé !
 
@@ -2964,7 +2815,6 @@ Nous devons prendre conscience de l’urgence sanitaire – par exemple, 9 milli
 M. Jean-François Longeot, président. – Je vous remercie pour ces échanges. Il est clair que la situation est préoccupante, mais, quand on reçoit les représentants des professionnels de santé, on voit bien que la solution n’est pas évidente – ils mettent par exemple en avant la longueur de leurs études.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 ## Examen du rapport d’information
 
@@ -2987,7 +2837,6 @@ M. Bruno Rojouan, rapporteur. – Monsieur le président, mes chers collègues, 
 Pour commencer, je veux dire un mot de l’état d’esprit qui m’a guidé durant ces six derniers mois : comme lors de mon précédent rapport d’information, publié en février 2022, j’ai souhaité impliquer le plus grand nombre d’entre vous et associer tous les groupes politiques dans mon travail préparatoire, en organisant une réunion de travail avec les commissaires volontaires et en ouvrant l’ensemble des auditions à tous les commissaires. Je remercie tous ceux qui y ont pris part, notamment Jocelyne Antoine, Nicole Bonnefoy ainsi qu’Alain Duffourg et Simon Uzenat, qui m’ont tous deux accompagné en Allemagne. Je remercie également notre président d’avoir consacré une réunion plénière à la problématique de l’équité territoriale en matière d’accès aux soins le 27 mars dernier, ainsi que mon whip Philippe Tabarot, pour son appui.
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 Vous le savez, les positions de la commission des affaires sociales et de la nôtre n’ont pas toujours été rigoureusement alignées sur le sujet, mais je tiens à souligner que j’ai pu compter – c’est un changement important – sur l’oreille attentive du président de la commission des affaires sociales Philippe Mouiller, avec lequel j’ai régulièrement échangé sur l’avancée de nos travaux.
 
@@ -3002,7 +2851,6 @@ Ce manque de praticiens concerne aussi les spécialistes et les autres professio
 Cette inégalité dans l’accès aux soins est inacceptable. Elle favorise le phénomène de « renoncement aux soins », qui est un véritable fléau pour la santé publique. C’est aussi une rupture du pacte de confiance républicain et du principe d’égalité entre les territoires, auquel nous sommes tous ici profondément attachés.
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 Pour corriger cette situation, les gouvernements qui se sont succédé depuis 2022 ont pris des mesures – dans lesquelles, comme l’a dit M. le président, nos rapports ne sont pas pour rien – visant à : réduire les inégalités territoriales d’accès aux soins, en favorisant l’installation des professionnels de santé dans les zones sous-denses et en développant la télémédecine ; gagner du temps médical utile, en délestant les médecins de tâches administratives et en accélérant les transferts de compétences vers d’autres professions de santé ; former davantage de médecins et leur faire effectuer des stages dans les zones médicales sous-denses.
 
@@ -3019,7 +2867,6 @@ Afin de remédier à l’inégale répartition des professionnels de santé sur 
 Cependant, une irréductible profession résiste encore et toujours à la régulation : les médecins, pour lesquels la remise en cause de la liberté totale d’installation est un véritable tabou. Leur cadre d’exercice repose uniquement sur des incitations financières à exercer dans les zones sous-denses, mesures très coûteuses à l’efficacité non démontrée.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Vous en conviendrez, mes chers collègues, une telle exception est difficilement compréhensible. J’en tiens pour preuve la pratique de nos voisins allemands, pourtant peu suspects d’être moins attachés que nous à la liberté d’entreprendre… Lors de notre déplacement en Allemagne, nous avons pu observer leur système de « planification des besoins », dispositif reposant sur l’étude des besoins de santé des territoires, de manière à fixer le nombre de médecins recherché par zone. Ces derniers ne peuvent obtenir un agrément de l’assurance maladie publique que s’ils s’installent dans une zone où le nombre de professionnels de santé est insuffisant. Ce système est notamment mis en œuvre par les associations régionales de médecins conventionnés, qui régulent ainsi elles-mêmes l’installation de leurs confrères.
 
@@ -3034,7 +2881,6 @@ La télémédecine a souvent été présentée comme une solution pour venir en 
 Je recommande donc de revoir les modalités de fonctionnement de la télémédecine afin d’en limiter les abus et de recentrer son utilisation vers les publics qui en ont le plus besoin. Pour cela, son remboursement par l’Assurance maladie pourrait être mieux encadré : seules les téléconsultations assistées par un professionnel de santé seraient remboursées, et uniquement dans le cadre du parcours de soins. La seule exception concernerait les téléconsultations en urgence avec le médecin traitant, qui pourraient avoir lieu sans assistance. Il me semble également nécessaire de restreindre les aides à l’installation et au fonctionnement des cabines de téléconsultation aux seules pharmacies situées dans des zones médicalement sous-dotées et, en contrepartie, de les revaloriser financièrement. Au reste, les pharmacies de ces territoires ayant souvent de petits chiffres d’affaires, leur réserver le pouvoir de téléconsultation faciliterait leur reprise en cas de départ en retraite du pharmacien titulaire.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 J’en viens maintenant aux soins non programmés : 30 % des patients qui ont recours aux urgences hospitalières s’y rendent faute de réponse médicale auprès de leur médecin traitant. Le dispositif des services d’accès aux soins (SAS) a été lancé en 2021 afin de répondre à cette situation inadmissible : les patients qui appellent le 15 au lieu d’aller aux urgences sont mis en relation avec un médecin régulateur, qui doit leur permettre de trouver un rendez-vous médical sous 48 heures. Ce dispositif, encore embryonnaire, gagnerait à monter en puissance.
 
@@ -3045,7 +2891,6 @@ Quel bilan peut-on par ailleurs tirer des mesures tendant à faire gagner du tem
 Récemment, plusieurs mesures ont été déployées pour redonner aux patients du temps médical de qualité, en favorisant la délégation de certaines tâches, de manière que les médecins puissent se concentrer sur leur cœur de compétence. Le plan de déploiement de 10 000 assistants médicaux, présenté, en 2018, au sein du programme « Ma santé 2022 », répondait à cet objectif. Aujourd’hui, l’utilité des assistants médicaux est largement reconnue et ne souffre d’aucun débat, mais leur nombre reste insuffisant. Je recommande d’intensifier leur déploiement et de revoir à la hausse la cible d’assistants médicaux en activité. Je préconise également d’étendre l’éligibilité des aides à l’embauche d’un assistant médical aux maisons de santé pluriprofessionnelles, ce qui nécessite de revoir l’architecture des conditions de l’octroi.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 Les infirmiers, et tout spécialement les infirmiers en pratique avancée (IPA), ont conquis de nouveaux champs de compétences et ont gagné en autonomie dans le parcours de soins. Les IPA, infirmiers spécialisés titulaires d’un master, assurent un suivi, en coordination avec les médecins, des pathologies chroniques et stabilisées. Ils agissent comme un relais autonome entre le médecin et le patient, évitant par là même les allers-retours intempestifs entre ces derniers. Les infirmiers diplômés d’État (IDE) ont quant à eux bénéficié de la possibilité de signer des certificats de décès, déchargeant les médecins de cette tâche.
 
@@ -3056,7 +2901,6 @@ Il m’apparaît également nécessaire de renforcer les prérogatives dévolues
 Il convient donc d’aller vers une intensification des possibilités d’intervention des pharmaciens : comme il faut une « loi infirmiers », il faut une grande « loi pharmaciens ». Je recommande que leur soit reconnu un rôle d’orientation du patient, afin de prendre en charge tous les maux du quotidien qui ne nécessitent pas forcément le recours à un médecin – je pense, par exemple, à la conjonctivite ou aux plaies simples. Le renforcement de l’attractivité de cette profession est un impératif dans les zones sous-denses afin de conserver un maillage territorial en officines.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 La délégation de compétences à destination de plusieurs professions n’est pas le seul instrument qui a été mis en œuvre. L’ouverture de l’accès direct à certaines d’entre elles participe également de cette logique de rationalisation du temps de soins. Cependant, des dispositifs dont la complexité a, en pratique, limité l’effectivité ont parfois été choisis, au détriment de mesures simples et lisibles. C’est le cas notamment des masseurs-kinésithérapeutes, dont seulement 5 % sont concernés par l’accès direct, tel qu’il est aujourd’hui reconnu. La loi Rist 2 a également ouvert l’accès direct aux masseurs-kinésithérapeutes membres d’une communauté professionnelle territoriale de santé (CPTS), mais les textes d’application se font encore attendre. De toute façon, un patient n’a pas les moyens de savoir si un praticien est membre ou non d’une CPTS – encore faut-il qu’il sache ce que c’est !
 
@@ -3069,7 +2913,6 @@ Les facultés de médecine sont saturées, les locaux sont surchargés et le nom
 La réforme, en 2020, des parcours accès santé spécifique (Pass) et des licences accès santé (LAS), dite réforme « Pass-LAS », a plongé les lycéens, les étudiants et leurs familles dans une confusion certaine à cause de son manque de lisibilité et de sa complexité. Ce nouveau système a des effets particulièrement délétères pour la pharmacie et la maïeutique. Les effectifs dans ces disciplines ont paradoxalement diminué, alors que les besoins de recrutement croissent. En 2022, véritable année noire pour ces formations, le nombre d’admis a chuté de 15 % en maïeutique et de 20 % en pharmacie. Je propose donc de corriger les effets contre-productifs les plus marqués de la réforme « Pass-LAS », notamment pour les études de pharmacie et de maïeutique, en envisageant l’ouverture d’une voie directe post-baccalauréat pour les études de pharmacie.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 La hausse du nombre d’étudiants n’aura de pertinence à long terme pour résorber les inégalités territoriales d’accès aux soins que si elle est territorialisée. Or la formation des médecins est encore organisée autour des centres hospitaliers universitaires (CHU) des métropoles. Cette concentration géographique accentue les disparités territoriales d’accès aux soins : les étudiants peuvent difficilement s’installer dans des territoires qu’ils n’ont jamais fréquentés. Il est donc nécessaire de sortir d’une approche « CHU-centrée » des formations et de procéder à un choc de territorialisation. Je propose de lancer un plan d’ouverture d’urgence de facultés et d’antennes de facultés de médecine dans des villes de taille moyenne, à proximité des zones médicales sous-denses.
 
@@ -3084,7 +2927,6 @@ Afin d’assurer à long terme une répartition plus équitable des soignants su
 Actuellement, tous les leviers existants pour attirer les élèves souhaitant exercer en zone sous-dense n’ont pas encore été mobilisés. Ainsi, la réforme du contrat d’engagement de service public (CESP), prévue par la loi Valletoux, n’est toujours pas appliquée. Je rappelle que le législateur a étendu le bénéfice de ce contrat, qui consiste en une allocation financière mensuelle accordée à un étudiant en échange d’un engagement à exercer en zone sous-dense à la fin de ses études, aux étudiants en médecine, en odontologie, en maïeutique et en pharmacie dès la fin de la deuxième année du premier cycle.
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 Il faut cependant dépasser cette logique d’incitation financière. Pour cela, je propose d’introduire, parmi les critères de sélection en première année de Pass ou de LAS, un nouveau critère : le lieu de résidence des étudiants. Les étudiants issus de zones médicales sous-denses, au même titre que les boursiers, seraient ainsi favorisés dans le processus de sélection pour entrer en première année d’études. Cette mesure prendrait la forme de quotas réservés : pour les lycées des zones sous-denses, la proportion d’admis devrait être égale à la proportion de candidats.
 
@@ -3101,7 +2943,6 @@ M. Stéphane Demilly. – La désertification médicale concerne 87 % du territo
 Dans les Hauts-de-France, il est de plus en plus difficile de consulter des spécialistes. Selon l’agence régionale de santé (ARS), 70 % de la population se trouve dans une zone de désertification médicale, taux qui monte à 90 % dans le Pas-de-Calais. Certaines communes sont obligées de publier des annonces dans la presse ou sur les réseaux sociaux pour inciter des médecins libéraux à s’installer !
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Je voudrais parler du nomadisme fiscal de certains médecins : certains médecins installés en ville décident de déplacer leur cabinet quelques kilomètres plus loin, dans une zone rurale proche, simplement pour bénéficier d’exonérations fiscales. Parfois, ils demandent aux communes rurales de financer leur implantation. On a l’impression qu’ils veulent le beurre et l’argent du beurre.
 
@@ -3118,7 +2959,6 @@ Nous soutenons un grand nombre des recommandations formulées, comme celles qui 
 Toutefois, nous restons sur notre faim sur un certain nombre de recommandations. Notre rapporteur a évolué par rapport à la position qu’il exprimait dans son rapport de 2022, Rétablir l’équité territoriale en matière d’accès aux soins : agir avant qu’il ne soit trop tard. On observe ainsi un recul sur la question de la régulation de l’installation des médecins. Même si le sujet ne fait pas consensus, celle-ci est indispensable dans une période de pénurie. Elle est déjà en vigueur en Allemagne.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 Il faut soumettre toutes les aides à des conditionnalités strictes. Je pense notamment à celles qui sont allouées pendant la formation en contrepartie de l’engagement à exercer dans une zone sous-dense. L’exigence de remboursement si le contrat n’est pas respecté n’est pas suffisante, car les jeunes praticiens ont bien compris qu’ils pouvaient très vite rembourser s’ils s’installaient dans des zones où la patientèle dispose de hauts revenus. Dès lors, ils n’honorent pas souvent leur contrat.
 
@@ -3137,7 +2977,6 @@ Les communes s’efforcent de créer des maisons médicales. Certains médecins 
 Nous devrions faire preuve de plus d’interventionnisme à l’égard des jeunes médecins. Lorsqu’un médecin part en retraite, il faut souvent deux jeunes pour faire le travail qu’il réalisait, car ces derniers souhaitent exercer en libéral, tout en ayant des emplois du temps de fonctionnaire. C’est leur choix ; nous devons le respecter. Sans doute pourrions-nous fiscaliser les revenus d’un médecin qui s’installe en zone sous-dense sur le travail qu’il réalise jusqu’à 35 heures chaque semaine et défiscaliser les heures qu’il réalise au-delà, pendant une période de cinq ans. De la sorte, le médecin prendra l’habitude de travailler plus de 35 heures, s’installera sur place, fondera une famille et restera sur le territoire.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 M. Jacques Fernique. – Les 38 recommandations de ce rapport constituent une base opérationnelle intéressante pour répondre à l’insupportable inégalité d’accès aux soins qui met en cause notre pacte républicain. Les besoins de santé vont augmenter sous l’effet du vieillissement de la population. Le statu quo n’est pas viable.
 
@@ -3154,7 +2993,6 @@ Avez-vous songé à interroger les jeunes internes à cet égard ?
 Mme Marie-Claude Varaillas. – Je félicite notre collègue pour son travail fouillé et courageux.
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 Nous n’avons pas encore atteint le point dur en ce qui concerne l’évolution de la démographie médicale. Nous avons encore sept ou huit années difficiles devant nous avant de connaître les effets bénéfiques de la fin du numerus clausus. Il faut trouver les moyens de passer cette période.
 
@@ -3173,7 +3011,6 @@ Par ailleurs, il me semble que la recommandation n° 7, relative aux incitations
 Nous sommes tout de même d’accord à 90 % avec ce rapport, que nous voterons.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 M. Olivier Jacquin. – Je tiens à féliciter le rapporteur, ainsi que le procureur Stéphane Demilly : je voterais très volontiers sa proposition très ferme !
 
@@ -3194,7 +3031,6 @@ Cependant, je me dois d’être pragmatique : le numerus clausus a disparu, mais
 Dans l’intervalle, nous n’avons d’autre choix que de déléguer des compétences. Je dis bien « déléguer » et non pas « transférer », pour ne pas heurter les médecins, qui ont peur de se voir dépossédés. J’y insiste, le médecin reste bien l’autorité supérieure des soins, le sachant, mais il doit accepter de se faire seconder par ces deux professionnels incontournables que sont le pharmacien et l’infirmier diplômé d’État (IDE). Le pharmacien, notamment grâce à la téléconsultation, et l’IDE doivent pouvoir exercer plus de compétences. Puisque leurs ordres professionnels nous assurent qu’ils en sont capables, n’hésitons pas à l’inscrire dans la loi ou le règlement !
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Le ministère de la santé nous dit que 87 % du territoire est sous-doté, mais ce chiffre ne veut pas dire grand-chose, tant les situations sont contrastées. En gros, on peut répartir les territoires en trois catégories selon la gravité de la situation, mais il faut reconnaître que celle-ci est correcte dans certains territoires.
 
@@ -3213,7 +3049,6 @@ Plusieurs d’entre vous ont évoqué leurs expériences de « deal » avec des 
 Pour tout dire, j’aurais même souhaité proposer que les loyers soient les mêmes partout afin d’éviter cette surenchère dans les demandes d’avantages. Du reste, ne perdons pas de vue que ce type d’installations est en moyenne subventionné à 80 % par les collectivités, les 20 % restants étant couverts par l’emprunt du médecin – c’est en fait ce que couvre le loyer.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 Nous avons calqué la carte du vote pour les extrêmes, notamment pour l’extrême droite, aux scrutins de 2024 sur celle des déserts médicaux : elles correspondent parfaitement ! C’est pourquoi je suis persuadé que nous devons reprendre la main, via la régulation. Il s’agit d’un enjeu politique majeur. Nous aurons d’ailleurs un premier test de notre capacité à réguler en orientant l’installation lors de l’arrivée des 3 900 médecins juniors en 2026. Il ne faudra pas céder à la tentation des CHU de récupérer ces internes pour répondre à leurs propres difficultés.
 
@@ -3234,7 +3069,6 @@ Voter en faveur de ces travaux, ce n’est pas seulement reconnaître le travail
 C’est la vision de notre commission qui doit l’emporter au sein du Sénat. Il faut que nous puissions unir nos forces pour convaincre nos partenaires potentiels. Nous devons montrer que notre commission est celle qui a travaillé, qui a réfléchi, en associant l’ensemble de ses commissaires.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 À cet égard, un vote unanime servirait l’intérêt général. C’est ce qui doit primer ! C’est en considérant l’intérêt général que nous ferons avancer les choses.
 
@@ -3251,7 +3085,6 @@ Les recommandations sont adoptées.
 La commission adopte le rapport d’information et en autorise la publication.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 # LISTE DES PERSONNES ENTENDUES
 
@@ -3274,7 +3107,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - Table ronde des syndicats infirmiers libéraux (Onsil, syndicat d’infirmiers libéraux, Syndicat national des infirmières et infirmiers libéraux – Sniil, Infin’idels) : M. John PINTE, président national du Sniil, Mmes Diane BRACCAGNI-DÉSOBEAU, présidente d’Onsil, Laetitia CHILLAUD BÉVIER, co-responsable Onsil Île-de-France.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 - Caisse nationale de l’assurance maladie (Cnam) : M. Thomas FATÔME, directeur général, Mme Veronika LEVENDOF, directrice adjointe de la médiation et mission prévention des conflits d’intérêts, chargée des relations avec le Parlement, M. Imanuel LECLERCQ, élève directeur d’hôpital en stage au cabinet du directeur général.
 
@@ -3287,7 +3119,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - Table ronde Syndicats (Union nationale et syndicale des sages-femmes – UNSSF, Organisation nationale et syndicale des sages-femmes – ONSSF, Fédération française des masseurs-kinésithérapeutes rééducateurs – FMKR, Fédération des syndicats dentaires libéraux – FSDL, Syndicat national des masseurs-kinésithérapeutes rééducateurs – SNMKR, Alizé Kiné) : MM. Sébastien GUERARD, président de la FMKR, Vincent DAËL, délégué général de la FMKR, Mmes Fabienne ROBICHON, vice-présidente de la FSDL, Prisca WETZEL-DAVID, présidente de l’UNSSF, Laurence CASSÉ, membre du Conseil d’administration de l’UNSSF, Caroline COMBOT, présidente de l’ONSSF, Claire TESTART, membre du Conseil d’administration de l’ONSSF, M. Guillaume RALL, président du SNMKR, Mme Cécile AUBRY, vice-présidente du SNMKR, M. François RANDAZZO, président d’Alizé Kiné.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 ### Jeudi 19 septembre 2024
 
@@ -3310,7 +3141,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - Table ronde (Regroupement autonome des généralistes jeunes installés et remplaçants – ReAGJIR, Association nationale des étudiants en médecine de France – ANEMF, Intersyndicale nationale autonome représentative des internes de médecine générale - ISNAR-IMG, Intersyndicale nationale des internes – ISNI) : MM. Raphaël DACHICOURT, président du ReAGJIR, Bastien BAILLEUL, président de l’ISNAR-IMG, Mmes Fanny MORAGLIA, porte-parole de l’ISNAR-IMG, Dahlia LAKTIB, vice-présidente de l’ANEMF chargée des perspectives professionnelles, Clémence GUÉGAN, vice-présidente générale de l’ISNI, M. Thomas CITTI, vice-président chargé des politiques de santé de l’ISNI.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 - Table ronde biologie médicale (Les biologistes médicaux – LBM, Syndicat des biologistes – SDB, Syndicat national des médecins biologistes – SNMB, Syndicat des laboratoires de biologie clinique - SLBC) : M. Kim NGUYEN, membre du bureau national de LBM, Mme Stéphanie HAIM BOUKOBZA, membre du bureau national de LBM, MM. Nicolas ROQUIGNY, membre du bureau du SDB, Jean-Claude AZOULAY, président du SNMB, Michel SALA, vice-président du SNMB, Thierry BOUCHET, président du SLBC.
 
@@ -3335,7 +3165,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - E-Meuse Santé : MM. Julien DIDRY, vice-président numérique – projet innovants – participation citoyenne, Jean-Charles DRON, directeur opérationnel, Pascal BABINET, spécialiste du marketing territorial.
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 ### Vendredi 18 octobre 2024
 
@@ -3346,7 +3175,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - Ministère des affaires sociales, de la santé, de l'intégration et de la protection des consommateurs du Land de Brandebourg : Mme Ursula Nonnemacher, ministre.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 # LISTE DES CONTRIBUTIONS ÉCRITES
 
@@ -3355,7 +3183,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - NèreS
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 # DÉPLACEMENT EN ALLEMAGNE
 
@@ -3392,7 +3219,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 - Mme Katharina BACHMANN-BUX, porte-parole.
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 <!-- tableau id=p183-t150 pages=183 -->
 - **Titre** : TABLEAU DE MISE EN ŒUVRE ET DE SUIVI
@@ -3429,7 +3255,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 <!-- tableau id=p184-t100 pages=184 -->
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel › 2025 | Support |
@@ -3505,7 +3330,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 <!-- tableau id=p185-t100 pages=185 -->
 | N° de la proposition | Proposition | Acteurs concernés › Ministère | Calendrier prévisionnel › 2026 | Support |
@@ -3568,7 +3392,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 <!-- tableau id=p186-t100 pages=186 -->
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel › 2025 | Support |
@@ -3639,7 +3462,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 <!-- tableau id=p187-t100 pages=187 -->
 | N° de la proposition | Proposition | Acteurs concernés | Calendrier prévisionnel › Septembre 2025 | Support |
@@ -3718,7 +3540,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 <!-- tableau id=p188-t100 pages=188 -->
 | N° de la proposition | Proposition › Appliquer la loi en ce qui concerne les | Acteurs concernés | Calendrier prévisionnel › Septembre 2026 | Support |
@@ -3736,7 +3557,6 @@ La commission adopte le rapport d’information et en autorise la publication.
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 # ANNEXE – LÉGISLATION COMPARÉE – NOTE SUR L’INSTALLATION DES PROFESSIONNELS
 
@@ -3751,7 +3571,6 @@ du territoire et du développement durable.
 ET DES DÉLÉGATIONS
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 # L’INSTALLATION DES PROFESSIONNELS DE SANTÉ
 
@@ -3760,7 +3579,6 @@ ET DES DÉLÉGATIONS
 À la demande de la commission de l’aménagement du territoire et du développement durable, la Division de la Législation comparée du Sénat a effectué des recherches sur l’installation des professionnels de santé en Allemagne.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 ## 1. Le cadre général : l’organisation de la médecine de ville en Allemagne
 
@@ -3783,7 +3601,6 @@ Le financement du système de santé allemand s’appuie sur des régimes d’as
 [^1]: 1 Ministère fédéral de la Santé, Das deutsche Gesundheitssystem, janvier 2020. 2 Ibid. 3 Voir https://www.g-ba.de/downloads/17-98-5336/2022-09-30_G-BA-Infobroschuere_DE_bf.pdf
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 a) La gouvernance du système de santé
 
@@ -3800,7 +3617,6 @@ Le système de soins est fragmenté en plusieurs secteurs : santé publique, soi
 [^1]: 1 Minery Sarah et Or Zeynep, Comparaison des dépenses de santé en France et en Allemagne, Institut de recherche et de documentation en économie de la santé (IRDES), Rapport n° 590, mars 2024, p. 9. Laurent Paul, Santé : les 5 atouts (à copier) du système allemand, in Société Civile, n° 156, Fondation Ifrap, avril 2015. 2 Ibid., p. 10. 3 Ibid., p. 9.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 b) Répartition des compétences entre les acteurs institutionnels
 
@@ -3821,7 +3637,6 @@ La commission commune fédérale (GBA)6 constitue l’organe central d’autoges
 [^1]: 1 https://www.bundesgesundheitsministerium.de/ministerium/aufgaben-und-organisation/aufgaben.html 2 Grundgesetz für die Bundesrepublik Deutschland, article 74. 3 https://www.bundesgesundheitsministerium.de/themen/gesundheitswesen/staatliche-ordnung/bundeslaender 4 https://www.gmkonline.de/Die-GMK.html 5 Ministère fédéral de la Santé, Das deutsche Gesundheitssystem, janvier 2020, p. 44. 6 Voir supra. 7 Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung, article 91.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 La Fédération nationale des caisses d’assurance maladie (GKV – Spitzenverband) regroupe les caisses d’assurance maladie et conclut des conventions avec les associations de médecins, cliniques et pharmacies. Prévue et encadrée par l’article 217a du livre V du code social1, elle détermine les montants remboursés pour les différents traitements médicaux, assurant ainsi la coordination et la gestion financière des soins.
 
@@ -3840,7 +3655,6 @@ En Allemagne, les soins de ville sont majoritairement fournis par des médecins 
 [^1]: 1 https://www.gesetze-im-internet.de/sgb_5/__217a.html (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung, article 217a. 2 Minery Sarah et Or Zeynep, op. cit., p. 16. 3 Ibid. 4 Ibid.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 - le centre de soins ambulatoires pluridisciplinaires (Medizinische Versorgungszentren – MVZ) est un centre de santé pluridisciplinaire de proximité, souvent fondé sous la forme de sociétés à responsabilité limitée ou de sociétés de personnes, offrant des soins ambulatoires. En 2021, l’Allemagne comptait 4 179 MVZ, soit 4 % des cabinets et centres médicaux en ville. Les MVZ emploient en moyenne 6,2 médecins, ainsi que divers personnels médicaux et administratifs1.
 
@@ -3861,7 +3675,6 @@ La planification des besoins3 constitue l’outil de référence pour équilibre
 [^1]: 1 Ibid. 2 https://www.gesetze-im-internet.de/sgb_5/__99.html (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung, article 99. 3 Voir aussi https://www.kbv.de/media/sp/Instrumente_Bedarfsplanung_Broschuere.pdf
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 Les médecins doivent obtenir une autorisation spécifique assimilable à une licence (Arztsitz) pour exercer sous contrat avec les caisses d’assurance maladie. Cette autorisation, délivrée par les associations locales des médecins conventionnés, régule le nombre et la répartition des praticiens. Bien que le principe de liberté d’installation soit mentionné, en pratique, l’installation est strictement régulée pour éviter la surdensité dans certaines zones et pour combler les pénuries dans d’autres. Les licences sont délivrées en fonction des besoins territoriaux définis par le Bedarfsplan.
 
@@ -3872,7 +3685,6 @@ En 2019, des quotas maximaux et minimaux ont été introduits pour certaines sou
 [^1]: 1 Observatoire national de la démographie et professions de santé (ONDPS), Les conditions d’installation des médecins de ville en France et dans cinq pays européens (Volume 2), 2015, p. 24. 2 Ibid. 3 Minery Sarah et Or Zeynep, op. cit., p. 21. 4https://www.bgbl.de/xaver/bgbl/start.xav?startbk=Bundesanzeiger_BGBl&bk=Bundesanzeiger_BG Bl&start=//*%5B@attr_id=%27bgbl111s2983.pdf%27%5D" \l "__bgbl__%2F%2F*%5B%40attr_id%3D%27bgbl111s2983.pdf%27%5D__1717084545588 zur Verbesserung der Versorgungsstrukturen in der gesetzlichen Krankenversicherung (GKV-Versorgungsstrukturgesetz - GKV-VStG). 5 ONDPS, op. cit. p. 26.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 Pour attirer les médecins dans les zones rurales sous-dotées, des incitations financières et autres avantages sont souvent offerts. Cela inclut des primes pour les gardes effectuées dans ces zones et des subventions pour l’installation de cabinets secondaires. Certains Länder organisent même des campagnes de recrutement d’étudiants en médecine, en promettant des places en formation universitaire, en contrepartie d’un engagement à s’installer pendant dix ans dans ces régions. C’est le cas par exemple du Land de Bade-Wurtemberg, où une campagne de recrutement « The Ländarzt »2 a récemment fait l’objet de critiques pour son insuffisance à résoudre le problème à court terme. L’association régionale des médecins du Bade-Wurtemberg souligne que même dans des localités attractives comme le lac de Constance ou Stuttgart, il est difficile de trouver des candidats3.
 
@@ -3885,7 +3697,6 @@ Les médecins conventionnés sont rémunérés, selon un système qui combine r�
 [^1]: 1 Minery Sarah et Or Zeynep, op. cit., p. 22. 2 https://www.baden-wuerttemberg.de/de/service/presse/pressemitteilung/pid/neue-landarzt-kampagne-gestartet 3 https://www.swr.de/swraktuell/baden-wuerttemberg/landarztquote-bw-aerztemangel-kritik-100.html 4 Ibid., p. 23. 5 Ibid., p. 28. 6 Voir : https://www.bundesgesundheitsministerium.de/service/begriffe-von-a-z/e/einheitlicher-bewertungsmassstab-ebm
 
 <!-- p. 198 -->
-<!-- entete-page: - 198 - -->
 
 Les médecins conventionnés ne sont pas directement payés par les caisses d’assurance maladie. Ces caisses versent un budget prospectif aux associations régionales de médecins conventionnés (Kassenärztliche Vereinigungen – KV), qui répartissent ensuite ce budget global ajusté sur la morbidité (Morbiditätsbedingte Gesamtvergütung) entre les médecins. Ce budget fixe une limite maximale des dépenses de médecine en ville (enveloppe fermée). Le montant est négocié entre les KV et les caisses d’assurance maladie légale, basé sur les prix et volumes des services de l’année précédente. Ces volumes sont mesurés en points EBM multipliés par le prix effectif du point EBM. Les ajustements annuels prennent en compte l’évolution du nombre, de l’âge et de l’état de santé des assurés, ainsi que les coûts d’investissement et de fonctionnement. Cette procédure vise à maintenir les dépenses dans des limites raisonnables tout en encourageant un volume élevé de soins. Environ 70 % de la rémunération des médecins en 2019 était soumise à ce budget ajusté sur la morbidité, mais cette part diminue, se situant aujourd’hui autour de 60 %. Parallèlement, certains services médicaux ne sont pas soumis à des contraintes budgétaires et sont remboursés à des prix fixes, représentant environ 40 % de la rémunération globale des médecins1. Il s’agit notamment des interventions chirurgicales ambulatoires, de certains actes de prévention (examens de dépistage, vaccinations), des soins prénataux, ou encore de la psychothérapie2.
 
@@ -3898,7 +3709,6 @@ Chaque médecin dispose d’un budget indicatif maximum, basé sur le volume ré
 [^1]: 1 Minery Sarah et Or Zeynep, op. cit., p. 31. 2 Ibid., p. 33. 3 Voir aussi : https://www.aok.de/pp/lexikon/regelleistungsvolumina-arzt-und-praxisbezogen/
 
 <!-- p. 199 -->
-<!-- entete-page: - 199 - -->
 
 ## 3. Les obligations en matière de permanence de soins
 
@@ -3915,7 +3725,6 @@ Conformément à l’article 75 :
 [^1]: 1 https://www.gesetze-im-internet.de/sgb_5/__75.html (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung, article 77.
 
 <!-- p. 200 -->
-<!-- entete-page: - 200 - -->
 
 Il appartient donc aux 17 KV de répartir les responsabilités entre les médecins pour garantir que les patients aient accès à des soins médicaux en dehors des heures normales de travail. Grâce à la planification des besoins, ils veillent à ce qu’un nombre suffisant de médecins soient partout disponibles pour les soins ambulatoires, à ce qu’un service médical de garde soit également disponible pendant les heures où les médecins ne sont pas en consultation et à ce que la qualité des prestations soit correcte1.
 
@@ -3924,7 +3733,6 @@ Les médecins conventionnés sont légalement et contractuellement obligés de p
 [^1]: 1 https://www.kbv.de/html/432.php 2 Sozialgesetzbuch (SGB) Fünftes Buch (V) - Gesetzliche Krankenversicherung, article 81.
 
 <!-- p. 201 -->
-<!-- entete-page: - 201 - -->
 
 L’organisation du service médical de garde dans le Land de Berlin
 
@@ -3943,7 +3751,6 @@ Les frais de traitement sont pris en charge par les caisses d’assurance maladi
 [^1]: 1 https://www.kvberlin.de/fuer-praxen/aerztlicher-bereitschaftsdienst/teilnahme-und-abrechnung 2 https://www.kvberlin.de/fuer-patienten/anruf-116117 3 Ibid.
 
 <!-- p. 202 -->
-<!-- entete-page: - 202 - -->
 
 Le projet de loi sur le renforcement des soins de santé
 

@@ -37,7 +37,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -306,7 +305,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Recherche et enseignement supérieur
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -327,7 +325,6 @@ En conséquence, les crédits consommés par la mission « Recherche et Enseign
 La loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur poursuit trois ambitions principales : mieux financer et évaluer la recherche publique, améliorer l’attractivité des métiers de la recherche et replacer la science dans une relation ouverte avec toute la société. En particulier, elle fixe la cible ambitieuse d’une dépense intérieure de recherche publique atteignant 1 % du produit intérieur brut (PIB) au cours de la décennie suivante, fournissant l’effet de levier nécessaire pour porter l’effort national de recherche global des administrations et des entreprises à 3 % du PIB. En 2022, la deuxième « marche » de la LPR a été exécutée à hauteur de +472 M€ sur les programmes 150 et 172 (et +76 M€ sur le programme 193), comme prévu en loi de finances initiale.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 11 -->
 
 Cet effort inédit de réinvestissement dans la recherche, couplé à une simplification des démarches de financement pour les porteurs de projet, se traduit notamment par l’affirmation du rôle majeur de l’Agence nationale de la recherche (ANR) en matière de financement des projets dans le paysage institutionnel de la recherche. Conséquence de l’augmentation historique de son budget d’intervention, porté de 780 M€ en 2020 à 1 028 M€ en 2022, le taux de succès aux appels à projets, a atteint 24 % en 2022, à comparer aux 17 % de 2020. Le renforcement de la recherche partenariale entre les acteurs de la recherche publique et le secteur privé est également à noter.
 
@@ -362,7 +359,6 @@ Comme en 2021, les acteurs de la mission ont bénéficié de crédits issus de l
 - Campus Santé et numérique pour inventer la médecine du futur : 45 M€ (uniquement en 2021).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 En outre, le P362 a assuré le financement de nombreux projets de rénovation immobilière pour les établissements d’enseignement supérieur et de recherche, les organismes nationaux de recherche et les Crous avec une enveloppe de près d’1,3 Md€ en 2021-2022. S’agissant spécifiquement des établissements relevant du MESR, ce sont plus de 600 projets qui ont été financés, dont 594 pour le seul champ des établissements d’enseignement supérieur. Les projets retenus se caractérisent à la fois par un ancrage territorial fort et des objectifs ambitieux de rénovation énergétique. La rénovation du parc immobilier du réseau des œuvres universitaires et scolaires est notamment une des priorités.
 
@@ -395,7 +391,6 @@ Enfin, en matière immobilière, les travaux préparatoires à la dévolution du
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 13 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -446,7 +441,6 @@ Pour les diplômés de master, l’enquête a été réalisée à partir de déc
 Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre 2017 à avril 2018 auprès des 14 400 docteurs diplômés d’une école doctorale en 2014. La collecte est effectuée auprès de tous les établissements du supérieur co-accrédités pour une ou plusieurs écoles doctorales. Ils sont interrogés sur leur situation professionnelle au 1er décembre de l’année n, soit trois ans après l’obtention de leur doctorat. Le réalisé 2017 sera disponible en juin 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### Indicateur 1.2 : Pourcentage d'une classe d'âge obtenant un diplôme de l'enseignement supérieur en formation initiale (P150)
 
@@ -487,7 +481,6 @@ Depuis l’automne 2018, le doctorat est par ailleurs inscrit au registre natio
 ##### Plusieurs actions visent à renforcer le lien entre le monde académique et le monde socio-économique pour favoriser l’insertion professionnelle des étudiants diplômés. La loi du 5 septembre 2018 pour la liberté de choisir son avenir
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 15 -->
 
 professionnel renforce cette orientation. Citons en particulier la démarche en termes de compétences qui contribue à donner de l’information sur les aptitudes des diplômés à occuper un poste.
 
@@ -532,7 +525,6 @@ Source des données :  Base OST, Web of Science, calculs OST-HCERES (Observatoir
 Commentaires techniques
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 <!-- tableau id=p016-t119 pages=16 -->
 | Part mondiale | Unité | 2015 Réalisatio n | 2016 Réalisatio n | 2017 Réalisatio n | 2018 Réalisatio n | 2019 Réalisatio n | 2020 Réalisatio n (valeurs définitives) | 2021 Réalisation(val eurs quasi-définitive) | 2022 Prévision (PAP 2022) | 2022 Réalisatio n (valeurs estimées) | 2023 Prévision (PAP 2022) |
@@ -557,7 +549,6 @@ Commentaires techniques
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
 | Part dans l’espace France - Allemagne - Royaume-Uni | Unité | 2015 Réalisatio n | 2016 Réalisatio n | 2017 Réalisatio n | 2018 Réalisatio n | 2019 Réalisatio n | 2020 Réalisation (valeurs définitives) | 2021 Réalisation (valeurs quasi-définitives) | 2022 Prévision (PAP 2022) | 2022 Réalisatio n (valeurs estimées) | 2023 Prévision (PAP 2022) |
@@ -595,7 +586,6 @@ Sources des données : Base OST, Web of Science, calculs OST-HCERES. Les bases 
 Le positionnement international de la science française se mesure, en particulier, par la capacité des chercheurs et enseignants-chercheurs des organismes de recherche et établissements d’enseignement supérieur et de recherche français à publier dans les revues scientifiques internationales à comité de lecture les plus renommées. La recherche française s’exerce dans une large diversité de champs disciplinaires et thématiques.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 La Loi de programmation de la recherche pour les années 2021 à 2030 (promulguée le 24 décembre 2020), dite LPR, et son rapport annexé se sont attachés à répondre au constat d’une tendance à l’érosion continue de la visibilité de la recherche française dans le paysage mondial.
 
@@ -622,7 +612,6 @@ Entre 2002 et 2021, l’érosion de la part française au niveau international a
 Pour la production scientifique dans son ensemble, les indicateurs MRA 2.1 et MRA 2.2 montrent que l’effort de la communauté scientifique française a eu pour effet de contenir la tendance observée depuis le début des années 2000 d’une baisse notable de la part mondiale et européenne des publications scientifiques françaises. La défense de la place de la production scientifique française s’explique par l’impulsion, donnée au niveau national, à un soutien des travaux des équipes de recherche françaises (grands projets, plans nationaux, programmes prioritaires de recherche, etc.) ainsi qu’à l’échelle européenne par la participation aux projets soutenus par l’Union européenne (programmes-cadres Horizon 2020 et Horizon Europe), tandis que l’émergence de la puissance scientifique de pays jusque-là peu présents sur ces scènes se confirme sous l’effet de l’accélération de leurs efforts.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 19 -->
 
 En part mondiale, sur les cinq clusters renseignés, le cluster Santé présente des valeurs supérieures au poids de la France dans les publications scientifiques tous domaines (clusters) confondus.
 
@@ -658,7 +647,6 @@ Taux de coordination  : nombre de projets sélectionnés et financés par le PC
 [^1]: [1] Celle-ci n’est cependant pas complète dans la base, aussi la plupart des indicateurs du présent document sont calculés en moyenne triennale glissante décentrée ; au lieu des publications de l’année 2021, c’est la moyenne des publications 2019-2021 qui est prise en compte. Les fluctuations sont dès lors moindres mais les évolutions sont également amorties. Pour cet indicateur, la France reste en 9 e position à l’échelle mondiale, mais pas très loin du 10e pays (l’Espagne).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Source des données  : Base eCORDA des projets (Grants) et des réponses aux appels à propositions (Proposals) de la Commission européenne, calculs OST-HCERES. Les données introduites portent sur la version de début décembre 2022. Dans cette version, l’année 2022 reste probablement très incomplète. Cette version modifie en tout cas assez sensiblement les résultats fournis précédemment pour 2021, qui, rappelons-le, fut la première année de mise en œuvre du programme-cadre Horizon Europe.
 
@@ -689,7 +677,6 @@ Pour matérialiser cette stratégie, la recommandation du Conseil sur la coopér
 - Sur l’évaluation de la recherche et la mise en œuvre de la science ouverte, les conclusions abordent trois enjeux importants qui permettront de renforcer l’Espace européen de la recherche : la réforme des systèmes d’évaluation de la recherche ; le renforcement des capacités éditoriales de l’Union européenne ; et la promotion du multilinguisme comme vecteur de communication et de dissémination des résultats de la recherche scientifique.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 21 -->
 
 - Enfin, finalisant les travaux lancés lors de la conférence ministérielle de Marseille en mars 2022, nous avons fait adopter des conclusions du Conseil sur les valeurs et principes de la coopération internationale dans la recherche et l’innovation. Elles posent clairement ce sur quoi l’Union et ses États membres ne peuvent pas transiger dans leurs relations avec les partenaires des pays tiers, comme la liberté de la recherche scientifique, l’éthique et l’intégrité, la lutte contre toutes les discriminations et la protection des droits de propriété intellectuels et industriels. Une Déclaration du Conseil dédiée à l’impact de l’agression militaire menée par la Russie contre l’Ukraine sur la recherche et l’innovation est annexée à ces conclusions du Conseil.
 
@@ -706,7 +693,6 @@ Les résultats constatés depuis 2019 concernant les taux de participation et de
 Un plan d’action national d’amélioration de la participation française aux dispositifs européens de financement de la recherche et de l’innovation (PAPFE), approuvé en 2018 après consultation interministérielle conduite par le Secrétariat général aux affaires européennes (SGAE), a été bâti sur la base de recommandations d’un rapport très détaillé, avec trois annexes, réalisé par l’IGF, l’IGAENR et le CGE et rendu en février 2016. Ce rapport faisait état d’une érosion de la participation française aux PCRI mise en œuvre par la Commission européenne (CE). Si le taux de succès français au PCRI reste parmi les meilleurs de l’UE, les taux de participation et de coordination sont insuffisants, avec un impact négatif sur le retour financier pour la France.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 Placé sous pilotage de la DGRI du MESR, le PAPFE est un plan d’action ambitieux à fort engagement de résultat et appelle les communautés de l’ESRI français à mobiliser leur potentiel, motiver les chercheurs à s’investir, et accroître leur implication dans le PCRI et dans l’ensemble des dispositifs européens de financement de la recherche et de l’innovation. Pour sa mise en œuvre, une coordinatrice est placée auprès du DG en 2019, elle prépare une feuille de route définissant les principaux éléments du dispositif de coordination pour établir une compréhension partagée, une méthode de travail commune et une mise en œuvre cohérente et collective. Le PAPFE est organisé autour des trois axes – inciter, accompagner, influencer – regroupant 13 mesures. Le Comité de pilotage et de suivi, de haut niveau et à vocation stratégique, contribue à traduire le PAPFE dans l’ensemble des structures nationales concernées par la R&I, à entretenir la dynamique entre tous les acteurs impliqués, et à garantir le bon déroulé des opérations conformément à l’objectif général du PAPFE. Cette organisation a permis de mener à bien les travaux et après trois ans de mise en œuvre du PAPFE, toutes les mesures ont rendu les livrables attendus.
 
@@ -742,7 +728,6 @@ Sous-indicateur « Part de la dépense intérieure de R&D (DIRD) dans le produi
 Sous-indicateur « Part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD) » : enquêtes R&D auprès des administrations et des entreprises, MESR, SIES.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Recherche et enseignement supérieur Mission 23 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -759,7 +744,6 @@ La part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépen
 Là encore, la loi de programmation de la recherche et le plan France 2030 devraient contribuer à changer la donne dans les années à venir et leur impact sera pris en compte pour les prévisions qui seront affichées dans le cadre du prochain projet annuel de performance (PAP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -824,10 +808,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -939,10 +921,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche et enseignement supérieur Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -1036,7 +1016,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Recherche et enseignement supérieur Mission 29 -->
 
 <!-- p. 31 -->
 
@@ -1045,7 +1024,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 150 : Formations supérieures et recherche universitaire
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Formations supérieures et recherche universitaire Programme n° 150 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1078,7 +1056,6 @@ Plus de 16 M€ ont financé l’augmentation du nombre (+510 contrats par rap
 La politique en faveur de la réussite s’est également poursuivie, mais avec une approche plus qualitative, succédant à la priorité donnée entre 2017 et 2020 au financement de places supplémentaires pour faire face à la hausse du nombre d’étudiants résultant en particulier de la bosse démographique du début des années 2000. L’ensemble des actions conduites depuis plusieurs années dans le cadre notamment de la loi Orientation et réussite des étudiants (ORE) se traduit par une amélioration des taux de réussite (sous réserve des résultats exceptionnels de 2020 en licence, liés au contexte de la crise sanitaire).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Bilan stratégique Programme n° 150 33 -->
 
 Les moyens nouveaux alloués au titre de la démographie étudiante ont porté, pour l’essentiel, sur le financement des places supplémentaires créées à la rentrée universitaire de septembre 2021. Les établissements d’enseignement supérieur privés d’intérêt général (EESPIG), qui connaissent une démographie étudiante dynamique, ont bénéficié d’un abondement de leur dotation à hauteur d’1 M€ par rapport à 2021.
 
@@ -1103,7 +1080,6 @@ De façon plus générale, l’année 2022 a été marquée par une reprise de l
 Les rapprochements d’établissements se multiplient, sur le fondement notamment de l’ordonnance du  12 décembre 2018. 2 établissements publics expérimentaux supplémentaires ont été créés en 2022 (l’Université de Rennes et l’Université Toulouse Capitole), portant leur nombre à 15, dont 14 sous tutelle du ministère chargé de l’enseignement supérieur et 1 sous tutelle du ministre chargé des armées. L’École d’économie et de sciences sociales quantitatives de Toulouse (TSE) a acquis la personnalité morale en tant qu’établissement-composante de l’Université Toulouse
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 Bilan stratégique PLR 2022 -->
 
 Capitole. Paris Sciences et Lettres (PSL) a par ailleurs été pérennisé en devenant un grand établissement. Enfin, la ComuE « Université fédérale Toulouse Midi Pyrénées » a été transformée en ComUE expérimentale.
 
@@ -1160,7 +1136,6 @@ Enfin, en matière immobilière, les travaux préparatoires à la dévolution du
 ##### INDICATEUR 6.3 : Qualité de la gestion immobilière
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1205,7 +1180,6 @@ L’indicateur n’est pas un taux d’accès d’une population réelle, qui ne
 Commentaires :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 Lecture : si les comportements (atteinte du bac, poursuite d’études, réussite) se stabilisaient, 57  % de la classe d’âge des 17-33 ans serait in fine diplômée de l’enseignement supérieur en 2021.
 
@@ -1264,7 +1238,6 @@ Pour les titulaires du doctorat, l’enquête IPDOC est réalisée de décembre
 Livraison biennale, 1 année sur 2 (enquête à 3 ans) – 2021 réalisé : données disponibles en juin 2022.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 37 -->
 
 Limites et biais connus :
 
@@ -1327,7 +1300,6 @@ Le second sous-indicateur porte de manière plus restreinte sur les formations d
 Champ : France Métropolitaine + DROM + COM, universités, CNAM et écoles d’ingénieurs – (hors diplômes propres d’université).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 Toutes les données relatives aux diplômés de formation continue proviennent des services de formation continue des établissements via l’enquête relative au « Bilan des actions de formation continue par les établissements publics d’enseignement supérieur ».
 
@@ -1372,7 +1344,6 @@ Depuis plusieurs années, l’accroissement du nombre de bacheliers est pour l�
 La loi Orientation et Réussite des Étudiants (ORE) a donné aux recteurs les moyens de favoriser l’admission des lycéens dans les filières où ils ont le plus de chances de réussir : en BTS pour les bacheliers professionnels et en IUT pour les bacheliers technologiques. Ainsi, l’augmentation continue et régulière du taux de diplômés du supérieur se poursuit avec un résultat enregistré en 2021 de 57 %.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 39 -->
 
 Si le pourcentage de diplômés de l’enseignement supérieur dans une classe d’âge indique l’élévation globale des qualifications de la population qui entre en activité professionnelle, l’indicateur 1.2 caractérise la pertinence de ces formations dans le contexte économique global. Ainsi, dans un contexte de l’emploi tendu pour ceux qui ne poursuivent pas leurs études, l’insertion des diplômés de l’enseignement supérieur reste très favorable.
 
@@ -1405,7 +1376,6 @@ La formation continue (indicateur 1.3) contribue elle aussi significativement à
 Le sous-indicateur 1.3.1, qui mesure le volume d’heures dispensées aux stagiaires de la formation continue, a connu une forte baisse en 2020, de l’ordre de 30 %, en raison de la fermeture des établissements d’enseignement supérieur pendant les périodes de confinement. Le nombre de diplômés en formation continue (sous-indicateur 1.3.2) est resté à peu près stable, puisque les examens ont pu se dérouler quasi-normalement, les établissements ayant souvent basculé leurs modalités d’évaluation en distanciel. L’année 2021  s’inscrit dans cette tendance avec un ralentissement du flux de stagiaires de la formation continue formés dans les établissements, avant un retour progressif à la normale attendu en 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 A cette occasion, on devrait également mesurer les effets bénéfiques des incitations pour se former, dont bénéficient désormais les salariés dans le cadre issu de la loi pour la liberté de choisir son avenir professionnel réformant la formation professionnelle et ses financements.
 
@@ -1450,7 +1420,6 @@ Une autre limite importante tient à la faiblesse des échantillons qui restrein
 Historique des valeurs de l’indicateur :
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 41 -->
 
 <!-- tableau id=p041-t114 pages=41 -->
 |  | unité | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 |
@@ -1513,7 +1482,6 @@ Les résultats de la session de l’année n sont disponibles en janvier de l’
 La dernière session disponible pour le RAP 2022 est celle de l’année 2021. Ce qui permet d’établir l’indicateur pour la cohorte 2019.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 Lecture pour le réalisé 2021 : 72,1 % des étudiants inscrits pour la première fois en première année de DUT en 2019-2020 ont obtenu un diplôme de DUT à la session 2021 au bout des deux ans de formation (éventuellement dans une spécialité ou un établissement différent de ceux de la première année).
 
@@ -1568,7 +1536,6 @@ Pour 2020, l’université des Antilles est exclue du fait de données manquante
 Concernant le sous-indicateur relatif au taux de réussite en doctorat, la mesure propose une vision partielle de la réussite en doctorat puisqu’elle ne porte que sur les thèses soutenues et donc sur les doctorants ayant abouti sur le parcours en doctorat. Le sous-indicateur ne permet pas de statuer sur la réussite globale de l’ensemble des inscrits en doctorat puisque ne sont pas comptabilisés les doctorants n’ayant pas soutenu pour diverses raisons, qui ne sont d’ailleurs pas toujours significatives d’un échec dans le parcours de formation et peuvent relever par exemple d’une insertion professionnelle anticipée.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 Commentaire :
 
@@ -1621,7 +1588,6 @@ Limites et biais connus :
 Tout examen est susceptible d’être pris en compte, et pas seulement ceux de validation de diplôme, l’université définissant elle-même le contour des notes retenues pour renseigner cet indicateur dans la remontée SISE. Ce contour, qui peut être très large, est susceptible d’être différent selon les universités.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1658,7 +1624,6 @@ Le fil conducteur de la réforme est celui de la spécialisation progressive du 
 Le cycle licence intègre désormais pleinement les licences professionnelles (LP) dans l’offre de formation, faisant du parcours y conduisant une voie tout aussi naturelle que celles qui conduisent à une troisième année de licence générale (L3), selon le projet personnel et professionnel de l’étudiant. Les voies de spécialisation vers la L3 ou de professionnalisation vers la LP, dont l’arrêté du 6 décembre 2019 portant réforme de la licence professionnelle a redéfini le cadre, s’anticiperont maintenant d’égale manière, au moyen de parcours adaptés au sein des deuxièmes années de licence.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 Cette organisation participe aussi à la fluidité des parcours entre les différentes filières de formation (licence, licence professionnelle, LP-BUT, formations en santé, etc.). Elle est complétée par le renforcement des dispositifs permettant aux bacheliers professionnels de privilégier les voies de réussite dans l’enseignement supérieur  : expérimentation sur l’accès prioritaire en STS pour les bacheliers ayant un avis favorable du conseil de classe de l’établissement d’origine, confirmation des dispositifs de quota dans les formations de STS pour les bacheliers professionnels, et d’IUT pour les élèves issus de la voie technologique.
 
@@ -1679,7 +1644,6 @@ Par ailleurs, la réussite au niveau master (sous-indicateur 2.2.4) a connu une 
 S’agissant, enfin, de la réussite en doctorat (sous-indicateur 2.2.5) l’objectif de réduction de la durée moyenne de soutenance d’une thèse, lié notamment à l’harmonisation de l’enseignement supérieur en Europe, doit prendre en compte la diversité de situations matérielles et/ou scientifiques dans lesquelles les doctorants préparent leur thèse : travail salarié ou non, charge d’enseignement ou non, spécificité de la recherche inhérente à la discipline.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 La progression des taux de soutenance de thèses pour la part des doctorats obtenus en moins de 52 mois, qui s’établit à 75,2 % en 2020, marque un repli en 2021 avec 72 %. La crise sanitaire peut expliquer la baisse du nombre de soutenance de thèse car les centres de recherche et les universités ont fermé une partie de l’année 2020, entraînant beaucoup de docteurs à arrêter ou reporter leurs travaux en laboratoire ou leur terrain d’enquête.
 
@@ -1738,7 +1702,6 @@ On rappelle que, comme pour les autres années, l’indice calculé pour l’ann
 Les indicateurs bibliométriques fournis pour le RAP 2022 se basent sur l’actualisation de la base OST de 2022, la dernière année de publication prise en compte étant 2021 (complète à 95 %). Une seconde actualisation de la base OST sera faite en fin d’année 2023 et devrait permettre de consolider la valeur 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 Limites et biais connus :
 
@@ -1785,7 +1748,6 @@ S’agissant de la reconnaissance scientifique des opérateurs du programme (tro
 Pour le secteur des humanités et des sciences humaines et sociales, l’indice de citation n’est pas significatif de la production scientifique réelle et de son impact (notamment dans l’espace scientifique francophone).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le fléchissement global observé depuis 2016 semble se stabiliser à partir de 2020 (autour de 0,9), tout en restant en-dessous de l’impact moyen des publications mondiales.
 
@@ -1838,7 +1800,6 @@ ll n’y a pas de données disponibles pour 2022 car les enquêtes portant sur c
 Limites et biais connus :
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 Pour certains organismes, les redevances sur brevets et logiciels ne sont pas affectées aux ressources recherche.
 
@@ -1897,7 +1858,6 @@ Les ressources contractuelles des équipes liées par des conventions conclues a
 Les actions liées aux investissements d’avenir (IA) de façon générale, la mise en place des sociétés d’accélération du transfert de technologies (SATT), mais encore des Instituts Carnot en 2016, ont contribué au développement et à la consolidation de la culture de valorisation de la recherche au travers des relations avec les entreprises.  Les effets de France 2030 seront à prendre en considération dans les années à venir et ceci, dès la réalisation 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 5 – Renforcer l'ouverture européenne et internationale des établissements
 
@@ -1952,7 +1912,6 @@ Commentaires techniques
 Source des données :
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 MEN / MESR – SG / Direction générale des ressources humaines, Service des personnels enseignants de l’enseignement supérieur et de la recherche ; sous-direction des études de gestion prévisionnelle, statutaires et des affaires communes, département des études d’effectifs, d’analyse des ressources humaines (DGRH A1-1)
 
@@ -2016,7 +1975,6 @@ La « part des articles co-publiés avec un pays membre de l’Union européenn
 Une co-publication européenne est une co-publication entre les opérateurs du programme et les institutions de pays de l’UE27, excluant les co-publications comportant aussi des pays extra-européens (UE27).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications (la valeur en année n est la moyenne des nombres de publications constatés en n, n-1 et n-2).
 
@@ -2072,7 +2030,6 @@ Pour le programme Horizon Europe, Base eCORDA des projets (Grants) et des répon
 L’OST identifie les institutions françaises à partir des noms de participants présents dans la base.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 Les principaux opérateurs sont les établissements publics à caractère scientifique, culturel et professionnel (EPSCP) et certains établissements publics (établissements universitaires, écoles d’ingénieurs indépendantes sous tutelle du MESR, les IEP, les ENS, les EFE, les observatoires de Paris et Nice).
 
@@ -2121,7 +2078,6 @@ Un label « Bienvenue en France » a été mis en place. 145 établissements a
 Après une année 2021 marquant une réduction contenue des mobilités, principalement depuis l’Asie, en raison de la pandémie COVID, les réalisations 2022 marquent une reprise par rapport à 2021 (+0,9 point pour la licence, +0,2 point en master) avec une légère baisse néanmoins pour les doctorats (-1 point) pour une proportion d’internationaux qui reste cependant élevée (près de 40 %) par rapport à l’ensemble des doctorants.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’attractivité internationale des établissements d’enseignement supérieur et de recherche est également appréhendée à travers la proportion d’étrangers dans les recrutements d’enseignants-chercheurs (indicateur 5.2). Le taux de réalisation de 2022 est sensiblement supérieur à celui de 2021 (+2,2 points), poursuivant une tendance constatée entre 2020 et 2021 et témoignant des efforts d’attractivité vis-à-vis des candidats internationaux.
 
@@ -2154,7 +2110,6 @@ Par ailleurs, l’augmentation de la coordination de projets collaboratifs const
 - une incitation au renforcement de la participation au PCRI et au positionnement des entités en tant que coordinateur dans le cadre du dialogue contractuel ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 - un appel à projet dans le cadre de France 2030 pour accompagner la diversification des ressources des établissements (en particulier en professionnalisant et renforçant les fonctions supports responsables des affaires européennes).
 
@@ -2200,7 +2155,6 @@ Commentaire :
 Le resserrement de l’offre de formation des établissements au niveau licence doit contribuer à une meilleure lisibilité et se traduira par une mutualisation des mentions de licence à petits effectifs. Les accréditations prononcées dans le cadre des vagues contractuelles visent cet objectif, mais il peut être contrarié par des inflexions démographiques défavorables à son atteinte.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -2264,7 +2218,6 @@ Voir partie analyse
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 Commentaires techniques
 
@@ -2323,7 +2276,6 @@ Commentaires :
 - Concernant le premier sous-indicateur, les établissements présentent de nombreuses disparités qui résultent de leurs spécificités géographiques (implantations multiples), pédagogiques (utilisation de salles spécialisées pour les disciplines scientifiques) ou organisationnelles (stages conduisant à une présence non linéaire des étudiants au cours de l’année universitaire) et qui influent sur le taux d’occupation de leurs locaux. Certains établissements ont des taux d’occupation supérieurs à 100 %, notamment à Paris ou à Lyon.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Concernant le second sous-indicateur, il convient de rappeler que chaque établissement détermine sa propre politique en matière d’offre territoriale de formation, et que les habilitations qui sont accordées par l’État ne comportent pas la mention du site d’enseignement. C’est donc dans le cadre de la politique contractuelle que la direction générale de l’enseignement supérieur et de l’insertion professionnelle peut effectuer une évaluation sous cet angle de cette offre et encourager les établissements à rationaliser leurs implantations universitaires, de manière à permettre une réelle complémentarité entre les différents sites existants dans chaque région, ceci dans la perspective d’une stabilisation du maillage universitaire.
 
@@ -2348,7 +2300,6 @@ Les prévisions du PAP 2022 se fondaient sur l’hypothèse d’une fréquentati
 L’amorce de reprise observée sur le terrain à partir de janvier 2022, et particulièrement à partir de septembre 2022, est réelle mais ne permet pas encore de renouer avec les usages antérieurs : nous pouvons faire l’hypothèse que l’effet de la crise sanitaire modifie plus durablement qu’il n’était anticipé la constitution des habitudes de sociabilité étudiante. Les usages de l’offre de service à distance alternatifs se poursuivent et l’hybridation est entrée dans les  mœurs, ce qui peut expliquer en partie la reprise différée de la fréquentation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 Nous pouvons également faire l’hypothèse d’une modification des usages et des modes d’apprentissage des étudiants, notamment en L2, L3 et M1 qui ont connu une scolarité principalement dispensée à distance puis en mode hybride depuis l’année scolaire ou universitaire 2019-2020, suivant leur niveau d’études. Leur fréquentation et leur sociabilité en personne sur les campus peuvent être plus lentes à s’installer, alors qu’il s’agit d’étudiants constituant habituellement les principaux utilisateurs sur place des bibliothèques universitaires.
 
@@ -2375,7 +2326,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentaires sur l’indicateur, les données sont nécessairement fluctuantes et en cours de consolidation, mais il est attendu une vision plus proche de la réalité des consommations réelles des établissements, qui tend à montrer une consommation beaucoup plus importante que celle qui avait été recensée début 2022. Les actions mises en œuvre dans le cadre des plans de maîtrise des dépenses énergétiques devraient toutefois réduire les consommations.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2442,7 +2392,6 @@ Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentai
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2474,7 +2423,6 @@ Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentai
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p062-t136 pages=62 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -2533,7 +2481,6 @@ Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentai
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 <!-- tableau id=p063-t301 pages=63 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2568,7 +2515,6 @@ Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentai
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p064-t136 pages=64 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -2617,7 +2563,6 @@ Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentai
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 <!-- tableau id=p065-t136 pages=65 -->
 - **Titre** : DÉCRETS D'AVANCE
@@ -2667,7 +2612,6 @@ Concernant le sous-indicateur 6.3.3, comme indiqué plus haut dans les commentai
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2697,7 +2641,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 67 -->
 
 ## Justification au premier euro
 
@@ -2748,7 +2691,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Le montant de crédits inscrit au projet de loi de finances (PLF) pour le programme 150 était de 14 157,72 M€ en AE et 14 210,33 M€ en CP.
 
@@ -2781,7 +2723,6 @@ Quatre arrêtés de reports de crédits ont été publiés pour un montant total
 - l’arrêté du 25 mars 2022 portant report de crédits croisés avec le programme 357 « Fonds de solidarité pour les entreprises à la suite de la crise sanitaire » a ouvert 4 M€ en AE et CP sur le programme 150 pour le financement de la création d’une École nationale du tourisme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 69 -->
 
 ##### Décrets de transfert et de virement
 
@@ -2816,7 +2757,6 @@ Le décret n° 2022-934 du 27 juin 2022 a ouvert les crédits suivants depu
 - 0,04 M€ en AE et CP de crédits hors titre 2 vers le programme 214 « Soutien de la politique de l’éducation nationale » pour le financement des activités de la Chancellerie de Toulouse, dissoute, reprises par le rectorat ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 - 0,02 M€ en AE et CP de crédits hors titre 2 vers le programme 361 « Transmission des savoirs et démocratisation de la culture » pour le financement partiel du coût d’une étude de faisabilité pour la création d’un portail national de l’édition accessible et la production de documents adaptés ;
 
@@ -2851,7 +2791,6 @@ Le décret n° 2022-1517 du 5 décembre 2022 portant virement de crédits a
 Le montant des crédits rattachés sur les fonds de concours du programme 150 est de 18,44  M€ en AE et 26,12 M€ en CP. Ces crédits se répartissent comme suit :
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 71 -->
 
 ###### Fonds de concours immobiliers :
 
@@ -2896,7 +2835,6 @@ La réserve de précaution a été ramenée à 30,36 M€ en AE et 31,54 M€ 
 La totalité de la réserve de précaution a fait l’objet d’un dégel en fin de gestion pour le financement  de la prolongation des contrats doctoraux, post-doctoraux et d’ATER affectés par la crise sanitaire (23,2 M€ en AE et CP) ainsi qu’une partie du fonds exceptionnel de soutien des opérateurs qui se trouveraient en difficulté financière en 2022 ou 2023 en raison de la hausse des coûts de l’énergie pour un montant de 37,2 M€ en AE et 39,3 M€ en CP (200 M€ en AE=CP au total y compris crédits ouverts en LFR).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2944,7 +2882,6 @@ La fongibilité asymétrique de 40,94 M€ réalisée en 2022 correspond majorit
 - une seconde partie début décembre, à hauteur de 2 935 000 €, pour tenir compte des dissolutions opérées au 1er janvier 2022, dissolutions dont le caractère incertain n’avait pas permis la prise en compte dans le PLF. Ce sont ainsi 2,7 M€ et 48 ETPT qui ont été basculés sur le hors titre 2 à la suite des dissolutions de la chancellerie de Toulouse et de la COMUE Léonard de Vinci. Enfin, 0,2 M€ ont été basculés au titre des mesures reconventionnelles LPR de l’Université Gustave Eiffel.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 73 -->
 
 ##### Corrections techniques 2022 : -476 ETPT
 
@@ -3000,7 +2937,6 @@ Il se décompose ainsi :
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 La consommation du plafond d’emplois s’élève à 5212 ETPT en 2022, environ 100 ETPT sous le plafond LFI.
 
@@ -3058,7 +2994,6 @@ Ces apprentis correspondent à ceux rémunérés par l’administration centrale
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 75 -->
 
 L’exécution 2022 des crédits de titre 2 s’élève à 411 M€ (289 M€ hors CAS), en baisse de 10 M€ (-6 M€ hors CAS) environ par rapport à 2021. Cette baisse est particulièrement liée aux changements de périmètre, qui s’appliquent à hauteur de -22 M€ environ (-18 M€ hors CAS)..
 
@@ -3100,7 +3035,6 @@ L’exécution 2022 des crédits de titre 2 s’élève à 411 M€ (289 M€ 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Le socle d’exécution 2021 s’élève à 277,3 M€ une fois retraité des mesures de transfert et de périmètre (à hauteur de -17,6 M€). Les principales modifications correspondent au passage aux RCE de l’ENSMM Besançon au 1 er janvier 2022 (basculement sur le hors T2 de -5,8 M€ hors CAS) et à la transformation du HCERES en API à la même date (basculement sur le hors T2 de -9,6 M€ hors CAS). Ces deux mouvements ont été pris en compte dès le PLF 2022. Sont également à noter les dissolutions de la chancellerie de Toulouse et de la COMUE Léonard de Vinci pour un total de -2,0 M€, dont la prise en compte a dû attendre le PLF 2023.
 
@@ -3142,7 +3076,6 @@ Les plus fortes progressions concernent les enseignants chercheurs , avec le ver
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 77 -->
 
 ### Dépenses pluriannuelles
 
@@ -3193,7 +3126,6 @@ L’enveloppe contractualisée par le MESR au titre du volet enseignement supér
 Le taux d’exécution du volet enseignement supérieur de cette génération de CPER, à son échéance au 31  décembre 2020, a atteint 91 % en autorisations d’engagement (931,84 M€ d’AE mises à disposition entre 2015 et 2020 par le MESR au titre des opérations immobilières inscrites dans les CPER 2015-2020 sur les programmes 150 et 231), ce qui est un taux très favorable.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Pour le programme 150, le montant total des AE mises à disposition entre 2015 et 2020 pour cette génération de CPER est de 834,66 M€. Les CP mis en place entre 2015 et 2022 pour couvrir ces AE représentent un montant total de 628,92 M€ (dont 96,89 M€ consommés en 2022), soit un taux de couverture en CP des AE ouvertes de 75,4 %.
 
@@ -3228,7 +3160,6 @@ Pour le programme 150, le montant total des AE mises à disposition entre 2021 e
 Ces montants sont hors fonds de concours.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 79 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -3269,7 +3200,6 @@ Par ailleurs, une dotation en AE de 1,5 M€ sur le programme 150 a été mise 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Le contrat de partenariat « Laboratoire Magmas et Volcans - LMV » fait partie de l’Opération Campus Prometteur de Clermont-Ferrand. Il a été signé le 13 septembre 2013 avec le groupement GCC pour une durée d’exploitation de 25 ans.
 
@@ -3309,7 +3239,6 @@ Le coût global de l’investissement augmenté du dédit a été couvert en 201
 La mise à disposition des locaux a été échelonnée entre 2018 et 2019. Le versement des premières redevances est intervenu à partir de 2018.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 81 -->
 
 En 2022, la participation du MESR au financement du PPP a représenté un montant de 1,46  M€ en CP pour la part investissement et un montant de 1,30 M€ en AE et CP dont 0,41 M€ au titre du fonctionnement et 0,89 M€ pour les frais financiers.
 
@@ -3350,7 +3279,6 @@ En 2022, la participation du MESR au financement du PPP a représenté un montan
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Le contrat de partenariat « biologie-santé Brabois » fait partie de l’Opération Campus Lorrain financée sur crédits budgétaires. Il a été signé par l’université de Lorraine le 28 janvier 2016 avec le groupement EIFFAGE pour une durée de 27 ans et 4 mois (28 mois de travaux et 25 ans d’exploitation).
 
@@ -3382,7 +3310,6 @@ La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture
 Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 83 -->
 
 <!-- tableau id=p083-t150 pages=83 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / UNIVERSITÉ DE PARIS-DIDEROT (PARIS VII)
@@ -3423,7 +3350,6 @@ Le contrat de partenariat du campus numérique de l’université européenne de
 Le projet UEB C@mpus a permis la mise en commun, entre tous les établissements publics d’enseignement supérieur bretons, de ressources destinées à l’enseignement et à la recherche au moyen d’un ensemble d’équipements numériques installés pour partie sur des sites existants et pour partie dans quatre nouveaux bâtiments construits dans le cadre du contrat de partenariat.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 L’État a financé sur le programme 150 uniquement le volet immobilier du contrat pour un montant d’investissement de 36,06 M€. L’AE de 41,06 M€ ouverte en 2013 correspond à ce montant augmenté du dédit de 5 M€. Le MESR a couvert par ailleurs les frais de procédure et d’ingénierie pour un montant total de 2,14 M€.
 
@@ -3455,7 +3381,6 @@ La mise en service des locaux est effective depuis l’été 2017, date des prem
 En 2022, la participation du MESR au financement du PPP a représenté un montant de 1,36  M€ en CP pour la part investissement et un montant de 1,12 M€ en AE et CP dont 0,57 M€ au titre du fonctionnement et 0,55 M€ pour les frais financiers.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 85 -->
 
 <!-- tableau id=p085-t150 pages=85 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS GRAND LILLE "FORMATION-INNOVATION"
@@ -3498,7 +3423,6 @@ En 2022, la participation du MESR au financement du PPP a représenté un montan
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Le contrat de partenariat de Sorbonne université est un « PPP historique ». Il a été signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans (dont 25 ans d’exploitation).
 
@@ -3532,7 +3456,6 @@ L’AE de 202 M€, mise en place au moment de la signature du contrat, corresp
 Par ailleurs, le MESR a également versé à l’université des crédits d’ingénierie et de procédure (indemnités dues aux candidats non retenus) pour un montant de 4,97 M€ dont 0,3 M€ en 2020 en vue de la renégociation du financement du contrat de partenariat, qui a abouti en 2022.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 87 -->
 
 L’opération a été réalisée en plusieurs phases de travaux avec des mises en service qui se sont échelonnées de mars 2015 à fin 2016. Le paiement de redevances a débuté en 2015 avec la mise à disposition de la 1 re phase de travaux.
 
@@ -3562,7 +3485,6 @@ La livraison du bâtiment est intervenue fin juin 2012 impliquant le paiement d
 En 2022, la participation du MESR au financement du PPP a représenté un montant de 1,09  M€ en CP pour la part investissement et un montant de 1,97 M€ en AE et CP dont 1,48 M€ au titre du fonctionnement et 0,49 M€ pour les frais financiers.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p088-t150 pages=88 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / PRÉSENTATION GÉNÉRALE
@@ -3600,7 +3522,6 @@ En 2022, le coût de financement des 13 PPP signés dans le domaine de compéten
 - 29,92 M€ en AE et CP au titre des frais financiers et fonctionnement (dotations en titre 3 et en titre 6),
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 89 -->
 
 <!-- tableau id=p089-t150 pages=89 lignes=AE|CP -->
 - **Titre** : MARCHÉ DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
@@ -3626,7 +3547,6 @@ La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqu�
 En 2022, la participation du MESR au financement du PPP a représenté un montant de 0,66  M€ en CP pour la part investissement et un montant de 0,98 M€ en AE et CP dont 0,27 M€ au titre du fonctionnement et 0,71 M€ pour les frais financiers.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p090-t164 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3660,7 +3580,6 @@ En 2022, la participation du MESR au financement du PPP a représenté un montan
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 91 -->
 
 Le montant des restes à payer au 31/12/2022 est fixé à 942,06 M€. Ces restes à payer proviennent essentiellement de l’exécution de l’action 14 « immobilier » pour un montant de 936,49 M€ d’engagements non couverts par des crédits de paiement qui se décompose comme suit :
 
@@ -3675,7 +3594,6 @@ Le montant des restes à payer au 31/12/2022 est fixé à 942,06 M€. Ces rest
 - 19,37 M€ au titre d’opérations hors CPER dont l’exécution du contrat d’Avenir Pays de la Loire et la dépollution du site d’Arcueil.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -3719,7 +3637,6 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 0,1 M€ en AE et CP ont été engagés et payés par les rectorats pour l’organisation des examens et concours de niveau licence de l’enseignement supérieur relevant de leur compétence.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 93 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3750,7 +3667,6 @@ Par ailleurs, ils financement des actions nouvelles concernant :
 - l’accueil des étudiants ukrainiens (2,7 M€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 De façon détaillée, les crédits versés au titre des subventions pour charges de service public pour l’action  01 se décomposent en :
 
@@ -3795,7 +3711,6 @@ DÉPENSE D’INTERVENTION
 0,3 M€ ont été versés à l’École des hautes études en santé publique (EHESP) au titre notamment du soutien de la trajectoire financière de l’établissement et de diverses mesures salariales et 0,7 M€ ont été versés au GIP Bretagne suite au transfert de 12 emplois.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 95 -->
 
 <!-- tableau id=p095-t161 pages=95 -->
 - **Titre** : ACTION 02 – Formation initiale et continue de niveau master
@@ -3844,7 +3759,6 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 - -1,3 M€ en AE et -1,1 M€ en CP par le service interacadémique des examens et concours (SIEC) dans le cadre de l’organisation des examens et concours de l’enseignement supérieur de niveau master, correspondent à des rétablissements de crédits.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3889,7 +3803,6 @@ Ces crédits récurrents ont été ventilés par grande catégorie d’opérateu
 - 21,5 M€ (16,3 %) financent notamment le fonctionnement « des autres opérateurs d’enseignement supérieur et de recherche » dont 6,7 M€ pour les écoles normales supérieures (ENS), 6,6 M€ pour les instituts d’études politiques (IEP) et la fondation nationale des sciences politiques (FNSP), 3,9 M€ pour le conservatoire national des arts et métiers (CNAM) et 1,8 M€ pour l’institut national des langues et civilisations orientales (INALCO). Les 2,5 M€ restants participent au financement du fonctionnement des opérateurs suivants : Collège de France, école des hautes études en sciences sociales (EHESS), muséum national d’histoire naturelle (MNHN), école nationale des arts et techniques du théâtre (ENSATT), école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), école pratique des hautes études (EPHE), institut d’administration des entreprises de Paris (IAE) et Paris-Dauphine.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 97 -->
 
 - Crédits d’accompagnement (3 M€) : 2,9 M€ ont été consacrés au financement des concours d’entrée aux grandes écoles ainsi qu’au concours de l’agrégation et 0,2 M€ pour le financement de la coordination de la formation continue dans l’enseignement supérieur.
 
@@ -3933,7 +3846,6 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3982,7 +3894,6 @@ DÉPENSES D’INTERVENTION
 6 M€ ont été versés au titre de la participation financière 2022 de la France au fonctionnement de l’Institut universitaire européen de Florence (IUEF), 0,1 M€ à l’École des hautes études en santé publique (EHESP) et au réseau des affaires juridiques de l’enseignement supérieur et de le recherche (JURISUP).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 99 -->
 
 <!-- tableau id=p099-t180 pages=99 -->
 - **Titre** : ACTION 04 – Établissements d'enseignement privés
@@ -4026,7 +3937,6 @@ Les transferts aux autres collectivités correspondent aux subventions versées 
 - 4 associations qui assurent la formation des enseignants et la mise en place des masters destinés aux métiers de l’enseignement.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Les 64 EESPIG correspondent à :
 
@@ -4067,7 +3977,6 @@ Les crédits exécutés en 2022 (92,1 M€, soit +2 M€ par rapport à 2021) 
 - 15,1 M€ au bénéfice de 4 associations (FORMIRIS, ADAAE, ISLRF et Campus FSJU, ex NEHER) qui assurent la formation des enseignants et la mise en place des masters destinés aux métiers de l’enseignement. En application de l’article L. 914-1 du code de l’éducation, la formation des enseignants de l’enseignement privé est ainsi financée par l’État aux mêmes niveaux et dans les mêmes limites que celle des enseignants de l’enseignement public, dans le cadre de conventions passées avec les organismes de formation. Ces conventions ont été signées en 2014, le montant de la subvention étant fixé chaque année par voie d’avenant assorti d’une annexe financière. Dans ce cadre, sont pris en compte, au titre de la formation initiale, les effectifs étudiants inscrits dans les masters destinés aux métiers de l’enseignement. La subvention accordée à l’association FORMIRIS tient compte également de la rémunération des tuteurs et des stagiaires bénéficiant d’un contrat ou d’un agrément provisoire.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 101 -->
 
 L’année 2021 avait été marquée par une augmentation de 8,4 M€ des crédits alloués aux EESPIG qui avait permis de mettre en place un nouveau modèle de répartition visant à objectiver les subventions aux EESPIG avec une part fixe, principale, et une part complémentaire, variable. La part fixe, selon un critère quantitatif, est fondée sur l’évolution des effectifs étudiants, d’une année à l’autre. La part variable est établie sur des critères qualitatifs, correspondant aux priorités nationales de l’enseignement supérieur, telles que l’encadrement du corps enseignant, la recherche, la politique sociale et la participation de l’établissement à la politique de sites.
 
@@ -4105,7 +4014,6 @@ Les effectifs étudiants inscrits dans les formations sous le contrôle du MESR 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4142,7 +4050,6 @@ La politique nationale menée en faveur de la documentation et de l’informatio
 - 5,1 M€ au titre du soutien au réseau documentaire : un certain nombre d’établissements ont bénéficié d’une aide directe du ministère pour les soutenir sur des opérations ponctuelles autour de la valorisation des collections scientifiques des collections de recherche. Les aides de ce type (ponctuelles ou pluriannuelles) ont vocation à être prises en charge par le GIS CollEx-Persée et par Persée comme opérateur pour les publications scientifiques, qui est désormais mis en place et a vocation à devenir l’opérateur pour soutenir les politiques de développement et de valorisation des collections d’excellence, intéressant l’ensemble de la communauté de la recherche, pour mieux répondre aux enjeux en favorisant la mutualisation. C’est dans ce cadre que seront portés les soutiens au signalement des collections, les soutiens au développement des collections d’excellence (les anciens CADIST, centres d’acquisition et de diffusion de l’information scientifique et technique), le soutien au développement de services aux chercheurs, ainsi que les plans de conservation partagés des collections de périodiques et leur valorisation ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 103 -->
 
 - 1,9 M€ au titre du plan « bibliothèques ouvertes + » et Dimanche à Paris : dans le cadre du plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé en 2016 afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été recherché pour développer l’ouverture en semaine de 19 à 22 heures, le samedi et le dimanche après-midi, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant la recherche de synergies entre établissements ;
 
@@ -4165,7 +4072,6 @@ La politique nationale menée en faveur de la documentation et de l’informatio
 - 0,54 M€ pour le fonctionnement de l’Institut de France ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 - 0,40 M€ pour le fonctionnement du centre international d’enregistrement des publications en série (CIEPS) ;
 
@@ -4215,7 +4121,6 @@ La politique nationale menée en faveur de la documentation et de l’informatio
 Le tableau ci-dessus présente la réalisation de l’action 13 après correction des erreurs d’imputation dans le système d’information financière de l’État Chorus.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 105 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4272,7 +4177,6 @@ Les crédits de masse salariale, de fonctionnement récurrent et d’accompagnem
 - Des crédits de masse salariale (0,3 M€) pour le financement des moyens humains du MNHN.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 - L’établissement public du musée du quai Branly Jacques Chirac (EPMQBJC) : 22,2 M€
 
@@ -4303,7 +4207,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 Une dotation en fonds propres de 0,26 M€ a été versée à l’établissement public du musée du quai Branly Jacques Chirac (EPMQBJC) au titre des acquisitions 2022.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 107 -->
 
 <!-- tableau id=p107-t175 pages=107 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Immobilier
@@ -4354,7 +4257,6 @@ Une dotation en fonds propres de 0,26 M€ a été versée à l’établissemen
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Le tableau ci-dessus présente la réalisation de l’action 14 en prenant en compte les erreurs d’imputation détectées en gestion. Ainsi, les éléments suivants intègrent les données retraitées des erreurs d’imputation.
 
@@ -4392,7 +4294,6 @@ Les crédits de l’action « immobilier » sont répartis de la manière suiv
 Au cours de l’exécution de la dépense, des crédits peuvent également être imputés sur le titre  3 – catégorie 31 - dépenses de fonctionnement et sur le titre 6 - crédits d’intervention – catégories 62, 63 et 64.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 109 -->
 
 ###### I - CONSTRUCTIONS ET RESTRUCTURATIONS (183,40 M€ en AE et 244,02 M€ en CP)
 
@@ -4423,7 +4324,6 @@ Les crédits CPER, exécutés au niveau local sur des BOP académiques, ont ét�
 Les CP ont été consommés au titre du CCT de la Réunion, sur des opérations du CPER  2021-2027 mais surtout sur celles du CPER 2015-2020 dont la restructuration de bâtiments du campus du Saulcy à Metz dont la maîtrise d’ouvrage a été confiée à l’université de Lorraine ou la construction de l’UFR de STAPS et de locaux mutualisés à Reims pour l’URCA dont la maîtrise d’ouvrage a été confiée à la région Grand Est.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Par ailleurs, des crédits CPER ont également été consommés au niveau de l’UO locale du BOP « immobilier » de la Polynésie française en dépenses d’intervention (T6) à hauteur de 1,5 M€ en AE pour le financement d’une opération immobilière inscrite dans le contrat de projet État-Polynésie française (extension de la bibliothèque universitaire de l’université de Polynésie française).
 
@@ -4462,7 +4362,6 @@ Les crédits alloués pour les constructions hors CPER (hors PPP, campus budgét
 - des compléments de financement pour des opérations inscrites au CPER 2015-2020 réalisées sous maîtrise d’ouvrage collectivités ou établissement : rénovation de l’IUT du Mans, (0,41 M€ en AE et
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 111 -->
 
 CP), construction de locaux pour le CNAM sur le site du Landy à Saint-Denis (3  M€ en AE), reconstruction de l’IUT d’Orléans (0,57 M€ en AE), création d’un cluster de l’éducation à Grenoble (0,28 M€ en CP) ;
 
@@ -4505,7 +4404,6 @@ Les crédits pour les opérations immobilières ont été consommés à hauteur 
 Un montant de 0,12 M€ en AE et de 0,11 M€ en CP a été consommé en dépenses de fonctionnement pour des études pilotées par le MESR.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 ###### II - CRÉDITS DE MASSE SALARIALE (accession des universités aux RCE) (417,24 M€ en AE et CP)
 
@@ -4550,7 +4448,6 @@ L’établissement public d’aménagement universitaire de la région Île-de-F
 Hors Jussieu, l’EPAURIF est chargé de mettre en œuvre le schéma d’implantation immobilière universitaire en Île-de-France et d’assurer des missions de maîtrise d’ouvrage pour des établissements d’enseignement supérieur situés dans cette région. Il intervient en tant que maître d’ouvrage mandataire ou en tant que conducteur d’opérations. Il réalise tous types de missions : études générales, études de programmation, études de conception, travaux, garantie de parfait achèvement et prestations de transfert.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 113 -->
 
 En 2022, l’établissement a continué d’accompagner des opérations immobilières franciliens dont  la construction du volet enseignement supérieur du CHU Saint-Ouen Grand Paris Nord, la réhabilitation du site principal de l’université Paris- Dauphine ou le transfert de l’INSHEA à Saint-Germain-en-Laye.
 
@@ -4583,7 +4480,6 @@ Trois universités (Clermont 1, Poitiers et Toulouse 1) ont signé au cours de 
 Ces dotations ont été versées en 2022 en subventions pour charges de service public pour le montant total de 21,94 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p114-t188 pages=114 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 15 – Pilotage et support du programme
@@ -4631,7 +4527,6 @@ Ces dotations ont été versées en 2022 en subventions pour charges de service 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 115 -->
 
 Le tableau ci-dessus présente la réalisation de l’action 15 après correction des erreurs d’imputation dans le système d’information financière de l’État Chorus.
 
@@ -4684,7 +4579,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 23,5 M€ (14,2 %) financent le fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont 5,8 M€ sont versés au titre du fonctionnement des écoles normales supérieures (ENS), 5,1 M€ pour le conservatoire national des arts et métiers (CNAM), 1,7 M€ pour l’université Paris Dauphine-PSL, 1,4 M€ pour l’école des hautes études en sciences sociales (EHESS), 1,3 M€ pour le muséum national d’histoire naturelle (MNHN), 1,1 M€ pour l’institut national des langues et civilisations orientales (INALCO), 1 M€ pour les instituts d’études politiques (IEP), 1 M€ pour le collège de France, 0,9 M€ pour l’école pratique des hautes études (EPHE), 0,9 M€ pour l’école nationale des Chartes , 0,8 M€ pour la fondation maison des sciences de l’Homme (FMSH), 0,8 M€ pour les observatoires de Paris et de la Côte d’Azur et 0,8 M€ pour l’institut physique du globe de Paris (IPG). Les 0,9 M€ restants contribuent au financement des établissements suivants : l’institut d’administration des entreprise (IAE) de Paris, l’école nationale des arts et techniques du théâtre (ENSATT), l’institut national d’histoire de l’art (INHA), l’institut d’enseignement supérieur et de recherche pour l’éducation des jeunes handicapés et les enseignements adaptés (INSHEA), l’école nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB);
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 - 20,9 M€ (12,6 %) participent au fonctionnement des « opérateurs de soutien à l’enseignement supérieur et la recherche » dont 9,6 M€ pour le groupement d’intérêt public GIP AMUE, 5,5 M€ pour le groupement d’intérêt public GIP RENATER, 4,7 M€ pour le CINES, 0,2 M€ attribués à la chancellerie de Paris, 0,4 M€ pour le groupement d’intérêt public France université numérique chargé du pilotage de la plateforme de cours en lignes FUN-MOCC, 0,4 M€ pour le GIP ERASMUS et 0,1 M€ pour l’agence de développement universitaire Drôme-Ardèche (GIP ADUDA) ;
 
@@ -4725,7 +4619,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 0,4 M€ pour le financement du groupe logiciel.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 117 -->
 
 - Développer la dimension internationale de l’enseignement supérieur : 0,8 M€
 
@@ -4752,7 +4645,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 0,6 M€ ont été versés au titre du plan investissement de la loi ORE (0,3 M€) et du plan tourisme (0,3 M€ sur cette ligne, 3,7 M€ y étant par ailleurs consacrés en SCSP comptabilisées dans les actions 1,2,15 et 17).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p118-t161 pages=118 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 17 – Recherche
@@ -4794,7 +4686,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 Les crédits versés au titre des subventions pour charges de service public de l’action 17 « Recherche » s’élèvent à 3 885,8 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 119 -->
 
 Ils comprennent notamment :
 
@@ -4839,7 +4730,6 @@ Ces crédits ont été ventilés par grandes catégories d’opérateurs :
 - 8,7 M€ au titre des crédits scientifiques ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 - 0,1 M€ à l’École nationale supérieure des arts et métiers (ENSAM) Compiègne pour le financement du GIS S.mart ;
 
@@ -4856,7 +4746,6 @@ DÉPENSES D’INTERVENTION
 0,01 M€ ont été versés à l’EHESP.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 121 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4939,10 +4828,8 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 123 -->
 
 <!-- tableau id=p123-t114 pages=123 -->
 |  | Réalisation 2022 | Réalisation 2022 |
@@ -4989,7 +4876,6 @@ DÉPENSES D’INTERVENTION
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Les données figurant dans le premier tableau ci-dessus, « Récapitulation des crédits alloués aux opérateurs de l’État » proviennent du système d’information financier de l’État, Chorus, après regroupement automatisé des données individuelles de chaque établissement par catégorie d’opérateur en utilisant le numéro SIREN.
 
@@ -5042,7 +4928,6 @@ Les opérateurs rattachés à titre principal à d’autres programmes du budget
 - l’institut supérieur de l’aéronautique et de l’espace (ISAE) sur le programme 144 « Environnement et prospective de la politique de défense » pour 0,22 M€ ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 125 -->
 
 - les écoles nationales supérieures d’architecture (ENSA) sur le programme 224 « soutien aux politiques du ministère de la Culture » pour 0,11 M€.
 
@@ -5085,7 +4970,6 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 Justification au premier euro PLR 2022 -->
 
 Les données relatives aux emplois rémunérés par les opérateurs du programme, en prévision comme en réalisation, sont établies à partir des données DGFiP issues des remontées de paye à façon (OREMS concernant les établissements ayant accédé aux responsabilités et compétences élargies et INDIA LOLF concernant les établissements n’ayant pas accédé aux responsabilités et compétences élargies, ainsi que d’une enquête réalisée auprès des établissements non concernés par la paye à façon).
 
@@ -5126,7 +5010,6 @@ Le schéma d’emplois constaté (178 ETP au 31/12/2022 correspondant à 406 E
 Les consommations d’emplois sous plafond des opérateurs de l’État ont augmenté en 2022 de 561  ETPT et ont concerné en particulier les catégories d’opérateurs suivantes : universités et assimilés (+256 ETPT), écoles et formations d’ingénieurs (+195 ETPT).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Justification au premier euro Programme n° 150 127 -->
 
 Le solde des transferts T2/T3 (155 ETPT) correspond aux opérations relatives à :
 
@@ -5149,7 +5032,6 @@ Le solde des transferts T2/T3 (155 ETPT) correspond aux opérations relatives �
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -5242,10 +5124,8 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 129 -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 Précisions méthodologiques relatives au tableau des établissements RCE :
 
@@ -5447,7 +5327,6 @@ Il s’agit du total des plafonds d’emplois notifiés aux établissements RCE 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégories d’opérateurs en corrigeant les erreurs de regroupement.
 
@@ -5463,7 +5342,6 @@ Sur la base du suivi interne de la direction générale de l’enseignement sup�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 135 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -5515,7 +5393,6 @@ Au cours de l’année 2022, la catégorie Universités et assimilés présente�
 Les produits de fonctionnement s’établissent à 15 920 M€ (+0,3 % par rapport au budget initial 2022). Les principaux écarts constatés au regard des prévisions portent sur une augmentation de la SCSP (+491  M€) supérieure à la diminution des autres subventions (-442 M€).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 Le total des charges de fonctionnement s’établit à 15 756 M€. Le taux d’exécution est de 99,3 % au regard des budgets initiaux 2022, principalement porté par les dépenses de personnel 11 796 M€ (représentant 75 % des charges).
 
@@ -5553,7 +5430,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 4 378 M€
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 137 -->
 
 <!-- tableau id=p137-t130 pages=137 -->
 - **Unité** : (en milliers d'euros)
@@ -5624,7 +5500,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 4 378 M€
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p138-t434 pages=138 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5664,7 +5539,6 @@ Le total des emplois (dépenses d’investissement) s’établit à 4 378 M€
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 139 -->
 
 Le solde budgétaire des universités et assimilés est excédentaire de 109,8 M€. Les recettes s’élèvent à 16 031 M€, composées de 14 818 M€ de recettes globalisées (soit 92,4 % des recettes totales) et de 1 214 M€ de recettes fléchées (7,6 % des recettes), soit des recettes qui doivent faire l’objet d’une justification de l’utilisation des fonds (notamment pour les conventions ou contrats de recherche). La SCSP représente la recette majoritaire avec 11 884 M€ (soit 74,1 % des recettes). Les recettes propres (fléchées et non fléchées) représentent 1 716 M€ soit 10,7 %.
 
@@ -5701,7 +5575,6 @@ L’augmentation des consommations d’emplois sous plafond État dans les unive
 En 2022, la catégorie « Écoles et formations d’ingénieurs » a regroupé 33 établissements, dont 26 ayant accédé aux responsabilités et compétences élargies (RCE). 31 opérateurs sur 33 ont répondu à la contribution.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 ##### Précisions sur les données d’exécution 2022
 
@@ -5747,7 +5620,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 141 -->
 
 <!-- tableau id=p141-t149 pages=141-142 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5832,12 +5704,10 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 Les données présentées dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus regroupant de manière automatisée les données relatives à chaque catégories d’opérateurs en corrigeant les erreurs de regroupement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 143 -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de la recherche (DGESIP), les crédits versés par le P150 pour l’exercice 2022 s’élèvent pour la catégorie Universités et assimilés à 835  M€ en AE et en CP se répartissant de la manière suivante :
 
@@ -5894,7 +5764,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 Au titre de l’année 2022, la catégorie des Écoles d’ingénieurs affiche un résultat positif de 35,5  M€, une capacité d’autofinancement de 84 M€ et un apport au fonds de roulement de 29,6 M€.
 
@@ -5940,7 +5809,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 260,5 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 145 -->
 
 <!-- tableau id=p145-t143 pages=145 -->
 - **Unité** : (en milliers d'euros)
@@ -6011,7 +5879,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 260,5 
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p146-t522 pages=146 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6051,7 +5918,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 260,5 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 147 -->
 
 Le solde budgétaire pour les Écoles et formations d’ingénieurs est excédentaire de 35,5 M€.
 
@@ -6086,7 +5952,6 @@ Cette augmentation s’explique par la somme des opérations budgétaires (solde
 L’augmentation des consommations sous plafond État (+195 ETPT) et hors plafond (+187 ETPT) dans la catégorie des « Écoles et formations d’ingénieurs » résulte principalement de l’accession aux responsabilités et compétences élargies de l’École Nationale Supérieure de Mécanique et des Microtechniques (ENSMM) de Besançon au 1 er janvier 2022 (108 ETPT), et de la mise en œuvre des créations d’emplois au titre de la loi de programmation de la recherche.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -6122,7 +5987,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 149 -->
 
 <!-- tableau id=p149-t149 pages=149-152 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6262,7 +6126,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
@@ -6306,7 +6169,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 153 -->
 
 <!-- tableau id=p153-t141 pages=153 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6347,7 +6209,6 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 11
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p154-t144 pages=154 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6438,10 +6299,8 @@ Le total des dépenses d’investissement (total des emplois) s’établit à 11
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 155 -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p156-t162 pages=156 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6489,7 +6348,6 @@ Les dépenses s’élèvent à 1 332 M€ en crédits de paiement, composées 
 Le tableau de l’équilibre financier présente un abondement de trésorerie de 27,8 M€.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 157 -->
 
 <!-- tableau id=p157-t161 pages=157 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6528,7 +6386,6 @@ Les données d’exécution budgétaire et financière pour l’année 2022, qui
 Concernant les subventions notifiées aux établissements, il convient de se référer en priorité au tableau « Financement de l’État ».
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p158-t149 pages=158 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6577,7 +6434,6 @@ Concernant les subventions notifiées aux établissements, il convient de se ré
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 159 -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de la recherche (DGESIP), les crédits versés par le P150 pour l’exercice 2022 s’élèvent pour la catégorie « Opérateurs de soutien à l’enseignement supérieur et à la recherche » à 61,9 M€ en AE et en CP, se répartissant de la manière suivante :
 
@@ -6617,7 +6473,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p160-t141 pages=160 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6656,7 +6511,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 24,2 
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 161 -->
 
 <!-- tableau id=p161-t144 pages=161 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6721,7 +6575,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 24,2 
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p162-t187 pages=162 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6769,7 +6622,6 @@ Les dépenses s’élèvent à 485,8 M€ en crédit de paiement, composées de
 Le tableau de l’équilibre financier présente un abondement de la trésorerie de 52,1 M€.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 163 -->
 
 <!-- tableau id=p163-t136 pages=163 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6814,7 +6666,6 @@ En 2022, le volume important d’opérations immobilières en phase travaux a co
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -6869,7 +6720,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 165 -->
 
 <!-- tableau id=p165-t144 pages=165 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6930,7 +6780,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p166-t141 pages=166 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6989,7 +6838,6 @@ La variation de trésorerie de -27,4 M€ découle de l’effort réalisé par 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 167 -->
 
 Réalisation 2021
 
@@ -7032,7 +6880,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p168-t175 pages=168 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7080,7 +6927,6 @@ Concernant les subventions notifiées aux établissements RCE, il convient de se
 Les données dans le tableau ci-dessus sont issues d’une extraction du système d’information financière Chorus, qui regroupe de manière automatisée les données relatives à chaque catégorie d’opérateurs, en corrigeant les erreurs de regroupement.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 169 -->
 
 Sur la base du suivi interne de la direction générale de l’enseignement supérieur et de la recherche (DGESIP), les crédits versés par le P150 pour l’exercice 2022 s’élèvent pour la catégorie ComUE à 27,6 M€ en AE et en CP se répartissant de la manière suivante :
 
@@ -7120,7 +6966,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p170-t141 pages=170 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7159,7 +7004,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établit 
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 171 -->
 
 <!-- tableau id=p171-t144 pages=171 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7248,7 +7092,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établit 
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Formations supérieures et recherche universitaire Programme n° 150 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p172-t685 pages=172-173 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7270,7 +7113,6 @@ Le total des emplois, comprenant les dépenses d’investissement s’établit 
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Formations supérieures et recherche universitaire Opérateurs Programme n° 150 173 -->
 
 <!-- tableau id=p173-t223 pages=173 -->
 - **Unité** : (en milliers d'euros)
@@ -7321,7 +7163,6 @@ La baisse des consommations d’emplois sous plafond État dans la catégorie de
 # PROGRAMME 231 : Vie étudiante
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie étudiante Programme n° 231 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7350,7 +7191,6 @@ Le gel des loyers dans les résidences CROUS en vigueur pendant l’année unive
 ##### Par ailleurs, pour lutter contre la précarité menstruelle, en février 2021, l’annonce a été faite de l’installation de distributeurs de protections périodiques gratuites partir de la rentrée 2021 dans les résidences et restaurants
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 231 Vie étudiante 177 -->
 
 universitaires des CROUS, comme au sein des services de santé universitaires (SSU) 963 distributeurs ont été installés dans des lieux gérés par les CROUS en compléments de ceux déployés dans les établissements.
 
@@ -7371,7 +7211,6 @@ Par ailleurs, la CVEC a conduit très rapidement au développement d’une syner
 La CVEC se traduit donc par des moyens dédiés, une prise en compte de cette politique par tous les acteurs, une participation des étudiants accrue, une approche territoriale de la vie étudiante et de campus.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 Bilan stratégique PLR 2022 -->
 
 Au titre de l’année universitaire 2021-2022, 150 M€ ont été collectés. 127,5 M€ ont été affectés aux 369 établissements d’enseignement supérieur bénéficiaires (universités, autres établissements publics d’enseignement supérieur, établissements d’enseignement supérieur privés d’intérêt général, établissements consulaires). Par ailleurs, 22,5 M€ ont été alloués au réseau des œuvres universitaires afin de financer des actions au profit des étudiants inscrits dans des établissements ne recevant pas la CVEC.
 
@@ -7404,7 +7243,6 @@ Devant l’augmentation des besoins en santé mentale des étudiants, les SSU on
 Parmi ces dispositifs, il faut souligner la mise en place de premiers secours en santé mentale (36 établissements dont 30 universités engagées en 2022 pour 2039 étudiants formés en tant que secouristes en 2022).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 231 Vie étudiante 179 -->
 
 Une convention avec l’Assurance Maladie, le réseau des œuvres universitaires et scolaires, le ministère des solidarités et de la santé, celui de l’agriculture et de l’alimentation ainsi que les conférences d’établissements d’enseignement supérieur a pour objectif de coordonner les parcours de soins des étudiants, de lutter contre le non-recours aux soins et de coordonner les actions d’accès aux droits, notamment en faveur des étudiants étrangers. Cette convention connait des déclinaisons au niveau local dont 30 villes universitaires se sont saisies.
 
@@ -7429,7 +7267,6 @@ En outre, pour diffuser l’information aux établissements et aux étudiants, l
 Enfin, la DGESIP a mis en place en 2022 des groupes de travail thématiques pour accompagner les Crous dans les procédures de marchés de partenariat, pour étudier et renforcer leur capacité de construction, en maîtrise d’ouvrage directe avec des cofinancements au titre des CPER 2021-2027. Elle étudie aussi l’intérêt des acteurs pour la création de « sociétés universitaires locales immobilières » (SULI), nouvel outil créé par la loi « 3DS » du 21 février 2022 pour contribuer à la gestion et à la valorisation de son patrimoine immobilier.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie étudiante Programme n° 231 Bilan stratégique PLR 2022 -->
 
 ##### L’action culturelle et artistique
 
@@ -7462,7 +7299,6 @@ La plateforme Parcoursup participe de cette dynamique. En 2022, 2 463 candidats
 Fin 2022, le MESR a engagé une concertation avec tous les acteurs du monde sportif étudiant et les conférences d’établissement afin d’élaborer une stratégie de développement des pratiques sportives des étudiants autour de trois axes : améliorer l’écosystème de l’offre d’activités sportives dans l’enseignement supérieur, développer la pratique sportive chez les étudiants, et à ancrer un habitus « sport-santé » chez les étudiants les plus sédentaires.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 231 Vie étudiante 181 -->
 
 Consciente que la réussite des étudiantes et étudiants sportifs de haut niveau exige une personnalisation de leur parcours au plus près des besoins particuliers de chacun, la DGESIP a élaboré une circulaire facilitant l’organisation des études supérieures des sportifs et sportives de haut niveau.
 
@@ -7487,7 +7323,6 @@ La loi ORE garantit également à tous les lycéens en situation de handicap ou 
 L’organisation pour les étudiants de la rentrée est par ailleurs facilitée par la fiche de liaison permettant la prise en compte de leurs besoins spécifiques. Grâce à cette fiche les candidats peuvent faire connaître à leur futur établissement leur situation, les aménagements dont ils ont bénéficié pendant leur scolarité et leurs besoins pour la rentrée. En 2023, pour faciliter la transmission de la fiche de liaison au référent handicap de la formation que le jeune a choisie, il peut depuis son dossier Parcoursup demander à la plateforme de le faire automatiquement à sa place.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie étudiante Programme n° 231 Bilan stratégique PLR 2022 -->
 
 Ce bilan positif de la procédure 2022 a été partagé avec la commission Éducation du CNCPH qui réunit les associations de familles d’élèves en situation de handicap.
 
@@ -7514,7 +7349,6 @@ Depuis 2018, Parcoursup a intégré l’ensemble des formations reconnues par l�
 Pour l’année 2020-2021, le taux de passage des néo-bacheliers en 2e année de licence est de 48 % contre 41 % pour 2016-2017. Cette hausse est en partie liée à la loi ORE avec un changement de structure de la population en 1re année de licence et le bénéfice des accompagnements pédagogiques à l’égard des entrants à l’université.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 231 Vie étudiante 183 -->
 
 L’application de taux de boursiers prévus par la loi ORE du 8 mars 2018 permet d’augmenter le nombre de lycéens boursiers admis dans l’enseignement supérieur et de contribuer ainsi à la diversité sociale dans l’ensemble des formations disponibles, y compris les plus sélectives. Plus de 12 350 formations étaient concernées par l’application des taux de boursiers en 2022. Le nombre de lycéens boursiers pour lesquels les taux de boursiers ont été décisifs est estimé à près de 12 300. Pour la session 2022, 91.2 % des lycéens boursiers ont reçu au moins une proposition d’admission, soit 143 066 candidats. 117 207 d’entre eux ont accepté une proposition d’admission, soit 81,9 % d’entre eux. La part des lycéens boursiers qui ont reçu une proposition d’admission se stabilise ainsi au niveau atteint en 2020, soit plus de neuf sur 10.
 
@@ -7549,7 +7383,6 @@ Cette politique volontariste a été accentuée pour 2022 en lien avec les conf�
 ##### INDICATEUR 3.1 : Nombre moyen de consultation en SUMPPS par étudiant inscrit à l'université
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7608,7 +7441,6 @@ Mode de calcul  : Nombre d’étudiants dont le parent référent, déclaré pa
 Les étudiants pour lesquels les catégories socioprofessionnelles ne sont pas renseignées ne sont pas pris en compte (11  % en 2021-2022, 9 % en cursus licence, 14 % en cursus master et 16 % en cursus doctorat).
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 185 -->
 
 Le calcul s’effectue sur la France entière, incluant les collectivités d’outre-mer. Les résultats de l’année N (année scolaire N -1/N) sont ceux de l’année universitaire dont deux trimestres sur trois correspondent à l’année N.
 
@@ -7669,7 +7501,6 @@ Mode de calcul  : le calcul s’effectue sur la France métropolitaine et les d
 Les données affichées sont provisoires. Cet indicateur est établi à partir de l’enquête emploi de l’INSEE qui recalcule chaque mois de juin de nouvelles pondérations afin de les caler sur les résultats définitifs du recensement de la population alors disponible. Compte tenu du mode de recensement, l’enquête emploi 2017 n’a été définitive qu’en juin 2021 par exemple. Les révisions ont cependant toujours été négligeables pour le calcul de cet indicateur.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ces chiffres fournissent un instantané des différences sociologiques d’accès à l’enseignement supérieur et non une information sur une année universitaire déterminée (certains jeunes ont pu commencer l’enseignement supérieur 2 ou 3 ans plus tôt, et arrêter ensuite). L’entrée dans l’enseignement supérieur est mesurée à 20 et 21 ans, âges permettant un dénombrement assez complet des études entreprises dans la continuité du lycée.
 
@@ -7690,7 +7521,6 @@ Les différentes mesures déployées depuis 2018 contribuent à soutenir davanta
 La dynamique de la loi ORE a favorisé l’extension du périmètre des formations présentes sur Parcoursup de manière à offrir un choix toujours plus large de formations aux élèves et un accès simplifié  : plus de 6000 formations supplémentaires ont été ajoutées à la plateforme entre 2018 et 2021.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 187 -->
 
 Au-delà du périmètre traditionnel, depuis 2018, tous les ministères ont inscrit progressivement leurs formations post bac sur Parcoursup (Agriculture, Solidarités et Santé, Jeunesse et Sports, Culture, Transition écologique, Armées...) L’intégration de ces nouvelles formations permet, tant de proposer un catalogue des formations reconnues par l’État, complet et diversifié, que de simplifier les démarches des usagers, grâce à une procédure entièrement dématérialisée et un calendrier unique. Sont notamment accessibles les formations du champ social, paramédical, les formations aux métiers du sport et de la culture, des écoles d’art, des écoles de commerce et d’ingénieurs, mais aussi tous les instituts d’études politiques (IEP), les formations de l’université Paris Dauphine et depuis 2021 les écoles nationales vétérinaires. Au-delà, la mobilisation interministérielle pour le développement de l’apprentissage soutenue par le plan #1Jeune1solution s’est encore renforcée en 2021 afin de proposer plus de formations en apprentissage sur Parcoursup. Ainsi, ce sont plus de 6 000 formations en apprentissage qui sont disponibles, soit une progression de 131 % par rapport à 2018. L’attractivité de ce catalogue se confirme encore en 2021 avec plus de 202 000 candidats ayant formulé des vœux en apprentissage, soit une progression de 16,2 % par rapport à 2020.
 
@@ -7705,7 +7535,6 @@ Afin de développer la mobilité étudiante, entravée par des obstacles financi
 Malgré le contexte sanitaire rencontré en 2020, la mobilité géographique des étudiants s’est fortement accrue et a continué de progresser en 2021. 213 349 candidats ont accepté une proposition d’admission en dehors de leur académie de résidence, soit 9 600 candidats supplémentaires par rapport à 2020 et une progression de 4,7 %. Parmi eux, la part des lycéens ayant confirmé au moins un vœu hors de l’académie de résidence Parcoursup a également progressé et atteint 74 % en 2021, soit 5 points de plus qu’en 2020.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2022 -->
 
 Enfin, en 2021, l’aide à la mobilité Parcoursup pour les lycéens boursiers qui acceptent une formation en dehors de leur académie a été demandée par près de 19 000 lycéens boursiers poursuivant leurs études hors de leur académie d’origine, une proportion très proche de celle de 2020 (20 000), soit près de deux fois plus qu’en 2019 (10 000). D’un montant de 500 euros, elle est cumulable avec d’autres aides telles que la bourse sur critères sociaux ou l’aide au mérite.
 
@@ -7730,7 +7559,6 @@ La part de boursiers au sein des formations ouvrant droit aux bourses a, quant �
 Les contrastes existants s’accentuent depuis les dernières années. Les CPGE et les écoles de commerce, deux filières sélectives, ont vu leur part de boursiers diminuer respectivement de 2 points et 2,4 points depuis 2016-2017, alors que la part générale de boursiers est identique sur cette période. Les formations d’ingénieurs accueillent également des parts de boursiers moindres qu’il y a cinq ans. Si l’augmentation de l’apprentissage peut expliquer une partie de cette baisse en écoles de commerce et d’ingénieur, filières où les apprentis viennent de milieux plus modestes que les scolaires, ce n’est pas le cas pour les CPGE, où l’apprentissage n’est pas possible. À l’inverse, la part de boursiers augmente dans les DUT (en partie avec l’augmentation du nombre de bacheliers technologiques : +10 % depuis 2016-2017), les grands établissements de type universitaire et les établissements d’enseignement universitaire privés.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 189 -->
 
 Les enfants de cadres et professions intellectuelles supérieures représentent, à la rentrée 2021 plus de la moitié des étudiants français en classes préparatoires (53,1 %), tandis que les enfants d’ouvriers y représentent 6,8 % et les enfants dont les parents relèvent des professions intermédiaires 12,6 %.
 
@@ -7749,7 +7577,6 @@ En 2021, l’intense mobilisation de tous les acteurs de l’enseignement scolai
 Pour faciliter l’entrée dans l’enseignement supérieur des lycéens qui ont bénéficié du dispositif durant leur année de 1re ou de terminale, les établissements d’enseignement supérieur présents sur Parcoursup peuvent désormais prendre en compte cette caractéristique lors de l’examen et du classement des dossiers des candidats. Cette procédure renforce l’attractivité des Cordées de la réussite et contribue à réduire les inégalités.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, parmi les lycéens qui ont participé à une Cordée de la réussite durant leur scolarité au lycée et qui ont souhaité que cette caractéristique figure dans leur dossier, 95,5 % d’entre eux ont reçu une proposition et 86,9 % d’entre eux l’ont acceptée. On constate que les candidats dont le parcours dans les Cordées de la réussite a été mentionné, avec leur accord, dans le dossier disposent d’un taux de proposition d’admission sensiblement supérieur au reste de la population lycéenne de terminale. Dans le détail, ce gain est particulièrement important pour les lycéens issus de la voie professionnelle avec un écart positif de 6,7 points par rapport aux autres lycéens de cette voie n’ayant pas été inscrits en cordées ou n’ayant pas signalé cette caractéristique dans leur dossier. Ce gain est également notable pour les lycéens de la voie technologique avec +2,6 points ; il reste plus marginal concernant la voie générale (+1,3 point).
 
@@ -7784,7 +7611,6 @@ Mode de calcul : nombre de places * 100 / nombre de boursiers
 Cet indicateur permet d’apprécier la progression du taux de couverture des besoins en logement social géré par les Crous pour les étudiants boursiers. Le calcul résulte du rapport entre le nombre de places disponibles en 2022 et le nombre de boursiers sur critères sociaux de la même année universitaire comptabilisés par les Crous au 31 décembre 2022.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 191 -->
 
 #### INDICATEUR
 
@@ -7847,7 +7673,6 @@ Un changement de méthode de calcul intervient à compter du RAP 2021 et du PAP 
 - Prise en compte des dépenses liées au CAS Pensions : les dépenses liées au CAS Pensions des personnels fonctionnaires affectés aux métiers de la restauration et de l’hébergement n’étaient jusqu’à présent pas prises en compte dans le calcul du taux de couverture. L’impact de cette non prise en compte était limité mais est devenu significatif à partir de 2020 sous l’effet de l’augmentation substantielle du nombre de fonctionnaires au sein du réseau en raison de la mise en œuvre de la politique de fonctionnarisation ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Exclusion des opérations non budgétaires : les dotations et reprises sur amortissements et provisions, opérations non budgétaires, étaient jusqu’à présent prises en compte dans le calcul du taux de couverture. Ces opérations sont sans impact en trésorerie l’année de leur inscription comptable ; leur évolution est irrégulière et ne reflète pas nécessairement celle de l’activité. Leur exclusion permet de retenir un indicateur simple et opérationnel (dépenses d’exploitation / recettes d’exploitation), plus adapté aux objectifs de pilotage infra et pluriannuel, de comparaison entre Crous et de répartition des moyens budgétaires annuels.
 
@@ -7876,7 +7701,6 @@ L’enquête hébergement a, pour sa part, eu lieu en décembre 2022. La note at
 Ce résultat décevant n’est pas en phase avec le travail très conséquent conduit par le réseau des Crous visant à assurer la réhabilitation de son parc de logement. De fait, si le niveau de satisfaction est nettement plus élevé dans les résidences les plus récentes, cet effet retombe rapidement au bout de quelques années, et les étudiants expriment le souhait d’une amélioration à apporter quant à la qualité de l’accueil quotidien en résidence (horaires d’ouvertures, disponibilités) et quant à la rapidité des délais d’intervention. A contrario, lorsqu’une résidence n’a pas encore été réhabilitée à proximité d’autres qui le sont, le niveau d’insatisfaction des usagers devient naturellement encore plus élevé, ce qui conforte le réseau des Crous dans son objectif prioritaire de finaliser les rénovations de tous les logements anciens. Au niveau local, la baisse moyenne masque également des disparités, avec une forte progression du niveau d’insatisfaction s’agissant des Crous ultra-marins en particulier.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 193 -->
 
 ##### Indicateur 2-3 : Taux de couverture des dépenses d’hébergement et de restauration par les ressources propres
 
@@ -7903,7 +7727,6 @@ Le réseau des Crous a en effet connu une hausse massive de sa fréquentation. S
 Le repas à un euro pour les étudiants boursiers et en situation de précarité touche pleinement le public visé. Si le nombre total de repas à 1 € a légèrement diminué entre 2021 et 2022, c’est uniquement pour des raisons de périmètre, en raison de l’arrêt du dispositif en faveur des étudiants non boursiers à l’été 2021. Au total, en 2022, ce sont plus de 19,8 millions de repas à 1 € qui ont été servis, représentant une dépense directe (au titre des structures de restauration des Crous comme de celles qu’ils agréent) au titre de cette mesure de l’ordre de 45,5 M€, entièrement compensée par l’État.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie étudiante Programme n° 231 Objectifs et indicateurs de performance PLR 2022 -->
 
 Dans ce domaine, le chiffre d’affaires s’établit à 168 M€, ce qui représente une progression de 68,5 M€ par rapport à 2021 (soit +68,9 %).
 
@@ -7946,7 +7769,6 @@ Dénominateur : nombre d’étudiants inscrits à l’université qui ont rép
 (2) Étudiants inscrits en inscription principale à l’université hors télé-enseignement et hors conventions.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 231 Vie étudiante 195 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -7965,7 +7787,6 @@ Cet indicateur traduit également l’accroissement de la demande des étudiants
 En outre, 2022 a été marquée par les concertations préalables à la réforme des services de santé étudiante qui sera mise en œuvre en 2023 avec pour objectif de répondre à l’accroissement des besoins des étudiants de l’ensemble d’un territoire et de construire des stratégies de santé, dont en santé mentale et de renforcer les partenariats avec les acteurs de la prévention et du soin de leurs territoires.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8012,7 +7833,6 @@ En outre, 2022 a été marquée par les concertations préalables à la réforme
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 197 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8051,7 +7871,6 @@ En outre, 2022 a été marquée par les concertations préalables à la réforme
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p198-t222 pages=198 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8088,7 +7907,6 @@ En outre, 2022 a été marquée par les concertations préalables à la réforme
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 199 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8132,7 +7950,6 @@ En outre, 2022 a été marquée par les concertations préalables à la réforme
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p200-t136 pages=200 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -8183,7 +8000,6 @@ En outre, 2022 a été marquée par les concertations préalables à la réforme
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 201 -->
 
 <!-- tableau id=p201-t136 pages=201 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -8194,7 +8010,6 @@ En outre, 2022 a été marquée par les concertations préalables à la réforme
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie étudiante Programme n° 231 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8223,7 +8038,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 231 Vie étudiante 203 -->
 
 <!-- tableau id=p203-t149 pages=203 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -8237,7 +8051,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -8286,7 +8099,6 @@ Un premier arrêté (25 janvier 2022) a autorisé le report d’autorisations d�
 Un second arrêté portant report de crédits en date du 18 février 2022 a ouvert des crédits d’un montant de 10,81 M€ en
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 205 -->
 
 AE et 21,46 M€ en CP. Ces reports concernent notamment des crédits CPER demeurés disponibles, des crédits pour l’indemnité inflation de 100 € dont la totalité n’a pas pu être versé en 2021 ainsi que des crédits en AE au titre des cordées de la réussite dans le cadre du plan de relance.
 
@@ -8333,7 +8145,6 @@ Le programme 231 a fait l’objet de deux décrets de transfert et de deux décr
 - un transfert sortant d’un montant de 2,15 M€ au bénéfice des programmes 361 Transmission des savoirs et démocratisation de la culture, 144 Environnement et prospective de la politique de défense, 143 Enseignement technique agricole, 142 Enseignement supérieur et recherche agricoles, 192 Recherche et enseignement supérieur en matière économique et industrielle, 217 Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables, 205 Affaires maritimes et 159 Expertise, information géographique et météorologie pour le financement de l’aide financière exceptionnelle (décret n° 2022-1232 du 14 septembre 2022) de 100 € au bénéfice des boursiers relevant de ces programmes, auxquels s’ajoutent 50 € par enfant du bénéficiaire de l’aide ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 - un transfert entrant d’un montant de 1 M€ en provenance du programme 175 « Patrimoines » pour le financement des travaux de restauration et de transformation de l’ensemble immobilier des anciennes écuries Malaquais à Saint-Cloud.
 
@@ -8358,7 +8169,6 @@ La réserve de précaution a fait l’objet, au 23 novembre 2022, d’un dégel 
 Ce dégel a notamment permis d’assurer ou compléter les financements suivants en 2022 : les repas à 1 €, les revalorisations salariales, le gel des loyers, la mise en œuvre de la loi ÉGALIM et le paiement des aides spécifiques.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 207 -->
 
 ### Dépenses pluriannuelles
 
@@ -8399,7 +8209,6 @@ Pour le programme 231, le montant total des AE mises à disposition entre 2021 e
 Ces montants sont hors fonds de concours.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -8418,7 +8227,6 @@ Dans le cadre des contrats de convergence et de transformation des territoires d
 Les crédits, programmés par redéploiement en gestion des crédits prévus pour le CPER 2021-2027, n’ont pu être engagés sur l’exercice 2021, ni 2022 en raison de la maturité du projet.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 209 -->
 
 <!-- tableau id=p209-t164 pages=209 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8452,12 +8260,10 @@ Les crédits, programmés par redéploiement en gestion des crédits prévus pou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 Depuis 2008, seuls les contrats de projet État région sont inscrits pour des montants pour lesquels les autorisations d’engagement (AE) diffèrent des crédits de paiement (CP), selon un échéancier prévisionnel étalé sur trois années  : les AE sont couvertes pour 25 % par des CP de l’année n, pour 50 % par des CP n+1 et pour le solde par des CP n+2.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 211 -->
 
 ### Justification par action
 
@@ -8499,7 +8305,6 @@ Le montant inscrit au titre de la catégorie « dépenses de fonctionnement aut
 Les crédits de « subventions pour charges de service public » sont les crédits destinés au réseau des œuvres universitaires pour la couverture de la rémunération des personnels administratifs chargés de la gestion des aides directes dans les CROUS.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 La consommation des crédits excède de 1,56 M€ le montant inscrit en LFI. Cet écart correspond à :
 
@@ -8556,7 +8361,6 @@ Ces boursiers se répartissent entre les différents échelons comme suit :
 - échelon 7 : 58 725 boursiers (8,1 %)
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 213 -->
 
 Il ressort de cette ventilation que les échelons 5 à 7 concentrent à eux seuls environ 33 % de la population boursière.
 
@@ -8625,7 +8429,6 @@ Le nombre d’aides au mérite enregistrées a atteint 47 147 fin juillet 2022 
 Un montant de 42,8 M€ était inscrit en LFI 2022, pour un nombre prévisionnel de 47 000 bénéficiaires de cette aide au premier semestre et au dernier quadrimestre 2022.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 ##### Autres types d’aides : 151,15 M€
 
@@ -8666,7 +8469,6 @@ Pour la rentrée 2021-2022 l’aide à la mobilité Parcoursup a été attribué
 L’écart entre le montant correspondant au nombre d’aides attribuées et la consommation constatée a été financé par un reliquat de crédits de 2021.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 215 -->
 
 ##### L’aide à la mobilité master : 7,53 M€
 
@@ -8707,7 +8509,6 @@ En LFI 2022 le rattachement par voie d’attribution de produits d’un montant 
 Le montant total effectivement rattaché au programme au cours de l’année 2022 (0,5  M€), a été intégré à l’enveloppe des crédits pour les bourses sur critères sociaux.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p216-t161 pages=216 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Aides indirectes
@@ -8752,7 +8553,6 @@ La consommation des crédits excède de 13,44 M€ le montant inscrit en LFI. C
 - le financement de revalorisations salariales pour un montant de 9,05 M€ dont la hausse du point d’indice ;
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 217 -->
 
 - la réimputation de 2,60 M€ de subvention classées en dotation en fonds propres (Titre 7-opérations financières) en subvention pour charges de service public du CNOUS pour la réalisation d’opérations d’investissement relevant du CNOUS et des CROUS avec la même finalité mais qui ne peuvent être budgétairement et comptablement financées en titre 7 compte tenu de leur nature (fonds de concours et prestations intellectuelles informatiques) ;
 
@@ -8791,7 +8591,6 @@ La faible consommation dans la catégorie « Dépenses pour immobilisations cor
 Les transferts aux autres collectivités correspondent aux crédits mis en place pour la Cité Internationale Universitaire de Paris (CIUP) pour un montant de 5,60 M€ en AE et CP, dont un montant de 0,3 M€ au titre de la mise en accessibilité des locaux pour les personnes en situation de handicap et pour le fonctionnement de la Fondation de Santé des Étudiants de France (FSEF) (0,58 M€ en AE et CP).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -8834,7 +8633,6 @@ Des crédits de 2021 à hauteur de 1 M€ en AE en provenance du programme 364 
 L’ensemble des crédits a été consommé.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 219 -->
 
 <!-- tableau id=p219-t152 pages=219 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8882,7 +8680,6 @@ L’exécution s’élève à 2,47 M€ en AE et 2,45 M€ en CP. La dépense 
 - « Transferts aux autres collectivités » : 1,52 M€ en AE et 1,51 M€ en CP.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 ##### SUBVENTIONS POUR CHARGES DE SERVICES PUBLIC
 
@@ -8921,7 +8718,6 @@ La consommation des crédits pour les associations étudiantes (5,98 M€ en AE
 - conventions pluriannuelles d’objectifs signées entre le ministère et sept associations (0,93 M€) : ANIMAFAC, l’association de la fondation étudiante pour la ville (AFEV), ENACTUS France, 100 %Handinamique (ex FEDEEH), Societies, Droit au Savoir et la Fédération des Associations Générales Étudiantes (FAGE) pour un projet spécifique intitulé « Éradiquer la pauvreté, préserver l’environnement et favoriser le vivre ensemble ».
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 221 -->
 
 - soutien financier du ministère (0,55 M€) à des projets ponctuels d’associations comme ceux de IASTAR-Radio campus, du RESES (ex REFEDD), d’Avenir Santé France ou de l’International exchange Erasmus student network France (IxESN France).
 
@@ -8965,7 +8761,6 @@ L’écart de 2,54 M€ entre la consommation réelle et le montant des crédit
 - l’accueil de doctorants grâce aux Conventions de formation par la recherche en administration (COFRA) (14 000 €)
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 - la réserve de précaution appliquée sur la subvention pour charges de service public de l’opérateur ( -1,10 M€ en AE et CP)
 
@@ -8978,7 +8773,6 @@ Les crédits inscrits sont destinés à l’investissement du CNOUS en titre 7.
 L’écart constaté entre la prévision LFI et la consommation de -0,18 M€ correspond à la réserve de précaution (-0,10 M€) ainsi qu’un transfert du titre 7 vers le titre 3 (-0,08 M€) en AE et CP.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 223 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9056,7 +8850,6 @@ L’écart constaté entre la prévision LFI et la consommation de -0,18 M€ c
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Vie étudiante Programme n° 231 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -9076,7 +8869,6 @@ L’écart constaté entre la prévision LFI et la consommation de -0,18 M€ c
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 231 Vie étudiante 225 -->
 
 <!-- tableau id=p225-t164 pages=225 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9108,7 +8900,6 @@ La réalisation du schéma d’emploi 2022 (+149 ETP) procède du rattrapage de
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -9145,7 +8936,6 @@ Le réseau des Crous a ainsi servi des repas à 1 € à :
 - 438 555 boursiers au moins une fois au cours de l’année universitaire 2021-2022, contre 319 296 boursiers en 2020-2021, soit une hausse très significative, du fait de la fin des mesures sanitaires mais aussi signe de l’attractivité de la mesure auprès des étudiants boursiers. Le repas à tarif boursier dans les structures Crous a ainsi concerné 58,1 % des boursiers de l’année universitaire 2021-20221 ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 231 Vie étudiante 227 -->
 
 - 386 928 boursiers au moins une fois depuis la rentrée de l’année universitaire 2022-2023, soit 54 % des étudiants boursiers2. Là encore, ce chiffre est plus important qu’à la rentrée 2021-2022 (377 886 boursiers bénéficiaires du repas à 1 € entre septembre et décembre 2021) du fait de l’attractivité renforcée de la restauration des Crous et des effets de l’ouverture de nouvelles structures. Si le taux est à ce stade inférieur à celui de l’année 2021-2022, c’est d’une part, du fait que certains boursiers peuvent ne fréquenter les structures Crous qu’à partir du deuxième semestre de l’année et d’autre part, lié à la reconnaissance parfois tardive du statut de boursier (ouverture de droits semestrielles pour les boursiers des formations sanitaires et sociales, ouverture de droits à bourses nationales toujours possible au second semestre, etc.).
 
@@ -9162,7 +8952,6 @@ L’aide financière exceptionnelle (AFE)5 a été payée par les Crous aux étu
 Parallèlement à ces mesures de soutien à la situation sociale des étudiants, le réseau des Crous a poursuivi l’amélioration de la qualité de ses services aux usagers, avec un effort accru de modernisation des démarches. Lauréat d’un appel à projets de la DITP, le réseau des Crous a déployé un outil national omnicanal de réponse téléphonique à l’usager et engagé un vaste plan d’amélioration de la réponse aux étudiants. Enfin, le réseau des Crous a fait aboutir en 2022 plusieurs chantiers innovants au bénéfice des étudiants : mise en service de l’API boursier, automatisation accrue de l’exonération de CVEC pour les étudiants boursiers, etc.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 Enfin, les difficultés relatives à l’approvisionnement en énergie ont également eu un impact sur l’activité du Cnous et du réseau des Crous et ce à plusieurs titres :
 
@@ -9242,15 +9031,12 @@ A l’issue de travaux nationaux lancés en 2021, un séminaire national consacr
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 231 Vie étudiante 229 -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 [^9]: 9 Un deuxième AAP a été lancé fin 2022, les résultats en seront connus durant le premier trimestre 2023.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 231 Vie étudiante 229 -->
 
 Le montant total de subvention pour charge de service public versé au réseau des œuvres universitaires et scolaires a été de 431,3 M€, contre 410,3 M€ inscrits en loi de finance pour 2022. L’écart de 45,9 M€ correspond à des financements notifiés en cours de gestion, dont le détail est présenté ci-dessous :
 
@@ -9279,7 +9065,6 @@ Le montant total de subvention pour charge de service public versé au réseau d
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -9308,7 +9093,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 231 Vie étudiante 231 -->
 
 <!-- tableau id=p231-t141 pages=231 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9362,7 +9146,6 @@ Par rapport au montant notifié initialement, 385,4 M€, nets de réserve, les
 - Notification de 5,3 M€ par anticipation sur 2023 afin de financer pour 3 M€ les effets de la loi ÉGALIM, pour 2 M€ le maintien de la non indexation des loyers et pour 0,3 M€ la création du Crous de La Réunion et de Mayotte.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 ##### 2. La fiscalité affectée : 22,5 M€
 
@@ -9401,7 +9184,6 @@ Elles comprennent toutes les autres charges, y compris les charges calculées. E
 Le taux de couverture de la restauration s’élève à 35,8 %, ce qui constitue une augmentation sensible par rapport à celui de 2021 qui s’établissait à 25,6 % (à iso périmètre, un changement de méthode étant intervenu auparavant – cf. fiche indicateur 2.3) mais en grande partie liée au changement du périmètre du repas à 1 € entre 2021 et 2022. La progression constatée cette année résulte également de la reprise de l’activité même si cette dernière est structurellement déficitaire Un tiers des charges induites par l’activité restauration sont donc couvertes par les recettes générées par cette activité.. Le poids des charges fixes étant important, l’augmentation du chiffre d’affaire a permis d’augmenter ce ratio malgré la poursuite durant tout l’exercice du dispositif de repas social à 1  € (mesure attendue par les étudiants et correspond à un réel besoin).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 231 Vie étudiante 233 -->
 
 ##### Hébergement
 
@@ -9448,7 +9230,6 @@ La capacité d’autofinancement du réseau est de 47,6 M€ (78,1 M€ en 202
 Le montant des investissements réalisés est de 291,3 M€, soit une forte hausse par rapport à l’exercice 2021 (182,7 M€) caractérisée alors par les effets de la crise sanitaire, mais inférieur à la programmation sans doute très ambitieuse des budgets initiaux (424,3 M€). En effet, si l’année 2022 a été marquée par la signature de nombreux CPER, les projets financés à ce titre n’ont pas tous été lancés au cours de l’exercice et de nombreux décalages d’opérations à ce titre sont constatés.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 Enfin, le fonds de roulement comptable total du réseau, incluant le Cnous,s’établit à 321  M€ (contre 336 M€ à la fin de l’exercice 2021), en baisse du fait de l’ensemble des éléments ayant eu un impact sur l’activité des Crous et malgré le soutien de l’État. Sur les seuls Crous, il est par ailleurs passé de 313 à 290 entre 2021 et 2022. Par ailleurs, s ce montant n’est bien entendu pas intégralement mobilisable d’une part et le niveau de FDR est variable selon les Crous d’autre part. Ainsi les deux tiers de ce montant sont constitués de crédits déjà engagés et non libre d’emploi tels que les financements déjà perçus d’opérations d’investissement, de la quote-part allouée aux Crous de crédits de la contribution de vie étudiante et de campus, encaissés mais non encore utilisés, de crédits perçus au titre des aides en cours de redistribution au profit des étudiants ou encore de créances douteuses.
 
@@ -9480,7 +9261,6 @@ La trésorerie cumulée du réseau s’élève à 701 M€ et progresse par rap
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 231 Vie étudiante 235 -->
 
 <!-- tableau id=p235-t130 pages=235 -->
 - **Unité** : (en milliers d'euros)
@@ -9544,7 +9324,6 @@ La trésorerie cumulée du réseau s’élève à 701 M€ et progresse par rap
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Vie étudiante Programme n° 231 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p236-t140 pages=236 -->
 - **Unité** : (en milliers d'euros)
@@ -9600,7 +9379,6 @@ Par ailleurs, en 2022, les services sociaux ont de nouveau fait l’objet de ren
 # PROGRAMME 172 : Recherches scientifiques et technologiques pluridisciplinaires
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -9633,7 +9411,6 @@ La LPR porte des mesures fortes, tant en matière de valorisation des carrières
 Le premier objectif pour la recherche française reste celui de l’excellence scientifique, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement par le nombre, et surtout la qualité, des publications scientifiques, ainsi que par les prix internationaux et le taux de réussite aux appels à projets européens et internationaux.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Bilan stratégique Programme n° 172 239 -->
 
 Dans le cadre de l’Union européenne à 28 jusqu’en 2020, sur l’ensemble de la durée du programme-cadre de recherche et d’innovation « Horizon 2020 » (2014-2020), la France est le troisième État membre bénéficiaire en montant de subventions, avec au total 7,443 milliards d’euros (Md€), derrière l’Allemagne (1 er rang avec 9,851 Md€) et le Royaume-Uni (2e avec 7,782 Md€). L’Espagne et l’Italie se placent respectivement aux quatrième et cinquième rangs, avec des montants de subventions de respectivement 6,322 et 5,583 Md€. En 2022, le MESR a poursuivi la mise en œuvre de son plan de soutien au renforcement de la participation française aux programmes européens de recherche et d’innovation, structuré en trois axes : l’incitation des chercheurs du public et du privé à participer, l’accompagnement jusqu’à la réalisation des projets et enfin l’établissement d’une stratégie d’influence sur la préparation des textes européens.
 
@@ -9666,7 +9443,6 @@ Au niveau national, l’effort pour soutenir les recherches afférentes aux prio
 Le programme 172 a également comme objectif fondamental l’amélioration de la valorisation de la recherche publique et de sa contribution à l’innovation dans les entreprises, qu’il s’agisse d’accroître la valorisation et le transfert des résultats des laboratoires publics vers les partenaires économiques ou de favoriser directement la recherche et l’innovation au sein des entreprises. Cette volonté de contribuer à la compétitivité des entreprises et à la croissance est également le fil conducteur du programme d’investissements d’avenir (PIA) dont bénéficient les opérateurs du programme.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Bilan stratégique PLR 2022 -->
 
 Au plan international, la montée en puissance de la recherche dans les grands pays émergents scientifiquement comme la Chine ou le rattrapage scientifique de certains pays européens rendent plus difficiles, pour la France comme pour les autres puissances scientifiques analogues, le maintien de leur part relative dans les revues internationales de référence. La reconnaissance scientifique des travaux de nos chercheurs, mesurée par les citations à deux ans de leurs publications, et l’amélioration de notre position par rapport aux autres pays européens industrialisés comparables (Allemagne, Royaume-Uni) restent cependant des objectifs prioritaires.
 
@@ -9699,7 +9475,6 @@ Dans ce contexte de vive concurrence scientifique internationale et d’importan
 ##### INDICATEUR 4.2 : Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 241 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9745,7 +9520,6 @@ Chacun des opérateurs du programme identifie les articles produits par ses labo
 Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais, ici, seuls sont pris en compte les articles produits dans leurs laboratoires situés en France y compris dans les DROM-COM.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 Une fois ce repérage effectué avec l’ensemble des organismes, les doublons (articles écrits en collaboration par plusieurs opérateurs du programme) sont éliminés afin de déterminer le périmètre des articles des opérateurs du programme. L’OST calcule les indicateurs à partir de cette consolidation.
 
@@ -9794,7 +9568,6 @@ En 2021, la France est en 10e position des pays comparés. Selon les modalités 
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 243 -->
 
 Base OST, Web of Science, calculs OST (Hcéres). Tableau actualisé, en années individuelles (non lissées).
 
@@ -9813,7 +9586,6 @@ La LPR contribuera certainement à une augmentation de l’intensité de la rech
 Le redressement que permettra la LPR sera lui-même soutenu et renforcé par l’impact de la politique de site, qui invite les établissements d’enseignement supérieur et de recherche à coordonner leur politique de formation, de recherche et d’innovation sur tous les sites. Ainsi, la politique de site améliore fortement la visibilité et l’attractivité internationale des établissements d’enseignement supérieur et de recherche français.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 Part européenne …
 
@@ -9869,7 +9641,6 @@ Italie 0
 Pologne -13
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 245 -->
 
 <!-- tableau id=p245-t114 pages=245 -->
 |  |  |  |  |  |  |  |  |  |  |  |
@@ -9914,7 +9685,6 @@ Mode de calcul :
 [^1]: [1] Toutefois, pour corriger le fait que les données de publications de l’année 2021 sont complètes à 95 %, il est habituel de prendre en compte des moyennes triennales glissantes au lieu des années « simples ».
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 - pour le sous indicateur « Part des contrats de recherche passés avec des entreprises dans les ressources des opérateurs », le pourcentage est obtenu en divisant la recette nette réalisée (ou la prévision de recette, selon le cas) du fait de contrats de recherche passés avec une entreprise française ou étrangère, publique ou privée par la recette nette totale réalisée (ou la prévision de recette, selon le cas).
 
@@ -9961,7 +9731,6 @@ Limites et biais connus :
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 247 -->
 
 Commentaires techniques
 
@@ -10012,7 +9781,6 @@ Modalités d’interprétation  : l’indice de rotation des entreprises décla
 Limites et biais connus : les données CIR d’un millésime ’N’ ne sont stabilisées qu’en ’N+3’ voire ’N+4’, les entreprises ayant quatre années pour déposer leur Cerfa 2069-A-SD relatif à un millésime du CIR. Cet indicateur étant très sensible au rythme des dépôts des déclarations fiscales, il faut attendre quatre années pour obtenir un résultat significatif.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -10033,7 +9801,6 @@ Le renforcement en cours et à venir, comme suite à l’adoption de la LPR, des
 Les entreprises, de leur côté, sont symétriquement incitées à accroître leurs dépenses de R&D au profit de l’innovation. L’impact du CIR, principal instrument d’incitation à la dépense fiscale rattachée au programme 172, est mesuré par l’indicateur 2.2. Il est positif comme le démontrent les travaux d’évaluation du CIR menés par la Commission nationale d’évaluation des politiques d’innovation (CNEPI) publiés en 2019 et 2021. Le sous-indicateur « Indice de rotation des entreprises déclarant du CIR » peut être interprété comme un indicateur de la stabilité des structures privées bénéficiant du CIR (tous dispositifs confondus). Entre 2019 et 2020, l’indice de rotation global est de 19,5 %. Il est plus élevé pour le crédit d’impôt innovation (24 %) que pour le CIR-Recherche (18 %).
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 249 -->
 
 #### OBJECTIF 3 – Participer activement à la construction de l'Europe de la recherche
 
@@ -10079,7 +9846,6 @@ Sous indicateur « Taux de sélection des projets des équipes françaises »�
 Source des données  : Base eCORDA des projets (Grants) et des réponses aux appels à propositions (Proposals) de la Commission européenne, indicateurs OST du HCERES. Les données introduites pour H2020 portent sur la version de l’automne 2021. Dans cette version l’année 2020 est complète. Bien que la date de clôture de H2020 soit décembre 2020, un appel d’offre important en budget ne s’est achevé que fin janvier 2021. Pour 2021, les données sont issues de la base transmise début décembre 2022. Cette base reste probablement très lacunaire sur 2022.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 Observations méthodologiques  : les données fournies par les services de la Commission sont validées, enrichies, structurées et agrégées sans double compte par l’OST. Depuis 2015, les indicateurs de taux de participation et de coordination sont calculés avec la base des contrats de H2020, puis de Horizon Europe. Des indicateurs complémentaires (nombre et part, taux de sélection) sont fournis à partir de la base des propositions.
 
@@ -10133,7 +9899,6 @@ Commentaires techniques
 Le mode de calcul du sous-indicateur « Part des articles co-publiés avec un pays membre de l’Union européenne dans les articles des opérateurs du programme » a été modifié au PAP 2022 (passage de l’UE 28 à l’UE 27 pour tenir compte du Brexit). Les valeurs ne peuvent donc pas être rapprochées de celles figurant aux PAP et RAP 2021.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 251 -->
 
 Mode de calcul  : nombre de co-publications des opérateurs du programme avec uniquement des pays de l’UE 27, à l’exclusion de tout pays extra-européen, divisé par le nombre total de leurs publications. L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications : la valeur en année n est la moyenne des nombres de publications constatés en n, n-1 et n-2.
 
@@ -10162,7 +9927,6 @@ Indicateur 3.1 :
 Les premières tendances d’Horizon Europe confortent le déficit de participation française, principalement de la recherche académique, tandis que les start-up restent bien mobilisées. On observe également une baisse des coordinations françaises. Ces constats peuvent notamment s’expliquer par une forte sollicitation des équipes françaises dans le cadre des appels France 2030. Néanmoins, le taux de succès de la France aux appels à projets européens est bien supérieur à la moyenne européenne et il est en augmentation par rapport à celui de la fin d’Horizon 2020. Le dépassement de la cible 2022 (23,7 %) peut en partie s’expliquer par le statut du Royaume-Uni. Les Britanniques ont toujours la possibilité de répondre aux appels à projets mais tant que leur statut de pays (qui est toujours en négociation avec la Commission européenne) n’est pas reconnu, ils ne peuvent pas bénéficier des financements européens. De façon mécanique cela conduit à une redistribution au profit des autres pays et en particulier la France.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 Indicateur 3.2 :
 
@@ -10189,7 +9953,6 @@ Par ailleurs, l’augmentation de la coordination de projets collaboratifs const
 - un appel à projet dans le cadre du PIA 4 pour accompagner la diversification des ressources des établissements (en particulier en professionnalisant et renforçant les fonctions supports responsables des affaires européennes).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Objectifs et indicateurs de performance Programme n° 172 253 -->
 
 #### OBJECTIF 4 – Développer le rayonnement international de la recherche française
 
@@ -10246,7 +10009,6 @@ Cet indicateur permet de mesurer la part des publications des opérateurs du pro
 La liste des pays retenus est la liste des bénéficiaires de l’aide publique au développement (APD) définie par le Comité de l’aide au développement de l’OCDE (CAD).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -10261,7 +10023,6 @@ Pour l’indicateur 4.1, malgré l’impact de la crise sanitaire, le taux de ch
 La tendance générale de l’indicateur 4.2 concernant les réalisations avec les partenaires du Sud est globalement positive depuis 2014. Sur le long terme, la tendance traduit l’effort des opérateurs pour orienter leurs activités vers des travaux impliquant davantage les partenaires des pays du Sud, pour développer des programmes inter-établissements, soutenir des équipes des pays du Sud, prendre en compte la logique du carré de la connaissance formation-recherche-innovation-société civile et structurer leurs actions par des dispositifs de partenariat stabilisés dans la durée.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 255 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -10302,7 +10063,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p256-t178 pages=256 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -10339,7 +10099,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 257 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10375,7 +10134,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p258-t178 pages=258 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -10409,7 +10167,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 259 -->
 
 <!-- tableau id=p259-t222 pages=259 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10447,7 +10204,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10494,7 +10250,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Présentation des crédits et des dépenses fiscales Programme n° 172 261 -->
 
 <!-- tableau id=p261-t164 pages=261 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -10534,7 +10289,6 @@ La tendance générale de l’indicateur 4.2 concernant les réalisations avec l
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10562,7 +10316,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 263 -->
 
 ## Justification au premier euro
 
@@ -10605,7 +10358,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p264-t136 pages=264 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -10652,7 +10404,6 @@ Les crédits de loi de finances (LFI) pour 2022 pour le P172 s’élèvent à 7�
 - Le décret n° 2022-935 du 27 juin 2022 a procédé au virement de -1,65 M€ en AE et CP de l’action 1 du P172 vers le P150 au titre du financement du coût en gestion 2022 de la création d’une filière « Innovation » à l’Institut universitaire de France ;
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 265 -->
 
 - Le décret n° 2022-1517 du 5 décembre 2022 a procédé au virement de 2,35 M€ en AE et CP en provenance du P150 à destination du P172 au titre de la prime inflation (remboursement des organismes de recherche du versement de la « prime inflation » (100 €) versée début 2022).
 
@@ -10699,7 +10450,6 @@ Un taux de mise en réserve de 0,5 % a été appliqué sur les dispositifs suiv
 Au final, la réserve de précaution initiale du P172 s’est élevée à 147 164 110 € en AE et en 138 327 236 € en CP.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 ##### Évolution de la mise en réserve en cours de gestion :
 
@@ -10722,7 +10472,6 @@ En fin de gestion, la loi n° 2022-1499 du 1er décembre 2022 de finances rect
 Au total, environ la moitié de la réserve a été dégelée, le solde (69,90 M€ en AE et 61,06 M€ en CP) a été annulé par la loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 267 -->
 
 ### Dépenses pluriannuelles
 
@@ -10767,7 +10516,6 @@ Au total, environ la moitié de la réserve a été dégelée, le solde (69,90 
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Les tableaux ci-dessus présentent les crédits CPER portés par l’action 1 (y compris collectivités d’outre-mer pour 2  M€ et contrat de plan interrégional État-régions – CPIER - Vallée de la Seine pour 3 M€, impliquant la région Normandie et l’Île-de-France qui émargent sur cette ligne de crédits). La contribution au CPER apportée par les opérateurs du programme y figure également.
 
@@ -10792,7 +10540,6 @@ Les données d’exécution présentées pour les opérateurs sont issues d’un
 Le démarrage tardif du CPER 2021-2027 induit un niveau de contractualisation encore provisoire en 2022.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 269 -->
 
 <!-- tableau id=p269-t164 pages=269 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10826,14 +10573,12 @@ Le démarrage tardif du CPER 2021-2027 induit un niveau de contractualisation en
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Sur le programme 172, les restes à payer fin 2022 concernent principalement les versements en titre 6 à destination de l’Agence nationale de la recherche (ANR), les versements de la première vague d’opérations (2022-2024) de la mesure « LPR équipement » des IR* en titre 7 ainsi que les CPER et divers marchés pluriannuels (soutien logistique et immobilier, actions de communication et études).
 
 Concernant l’évaluation des CP à ouvrir en 2023 et au-delà pour la couverture d’AE engagées à fin 2022, le calcul s’appuie sur les décaissements prévus et estimés pour l’ANR et les dispositifs susmentionnés.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 271 -->
 
 ### Justification par action
 
@@ -10872,7 +10617,6 @@ Au global (i.e. tout titre confondu), l’exécution 2022 est conforme à la LFI
 S’agissant des écarts constatés par titres entre prévision et exécution, ils résultent des mouvements internes au sein de l’action 01 qui, de par la diversité des actions financées et des bénéficiaires, affectent différemment la catégorie de dépense (en AE : -30 % sur le T3, 0,3 % sur le T7 et +28 % sur le T6 ; en CP : -29 % sur le T3, -8 % sur le T7, +23 % sur le T6). Les financements réalisés au titre du CPER, notamment, bénéficient à une grande variété d’organismes, la prévision d’exécution par titres formulée à l’occasion du PLF est avant tout une hypothèse de travail.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Sur le T3 : la consommation au titre du dialogue contractuel initialement programmée sur l’action 1 a finalement été exécutée majoritairement par le BOP opérateur, sur d’autres actions ;
 
@@ -10917,7 +10661,6 @@ La dépense exécutée sur cette ligne s’élève à 1,11 M€ en AE et 2,27 
 Dans cette ligne, figurent également des études réalisées par l’Académie des technologies pour 0,4 M€.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 273 -->
 
 ##### SOUS-ACTION N° 2, ACTION EUROPÉENNE ET INTERNATIONALE : 9,81 M€ EN AE ET EN CP
 
@@ -10974,7 +10717,6 @@ Le financement des programmes incitatifs a notamment été consacré :
 - au profit de GENCI : le grand équipement national de calcul intensif (2,98 M€) ;
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 - au profit du CNRS : les chaires type « Choose France interdisciplinaire » (1 M€), e-infrastructures et données (3,67 M€) ;
 
@@ -11041,7 +10783,6 @@ On notera également que 6,5 M€ ont été exécutés sur cette sous-action en
 - une subvention à l’International Science Council (ISC) : 0,1 M€ ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 275 -->
 
 - la prise en charge des secrétariats internationaux des IPC/JPI (Initiatives de Programmation Conjointe) dans le cadre de la mise en place du programme cadre Horizon Europe 2021 – 2027 : 0,14 M€ ;
 
@@ -11088,7 +10829,6 @@ Les sujets sensibles et stratégiques mis au jour par la crise sanitaire perdure
 Ces dépenses ont ensuite permis d’assurer un nombre important d’évènements et de dispositifs d’information ou d’animation, liés à l’actualité politique : valorisation des réformes et mesures en cours (France relance et France 2030, Loi de programmation de la recherche, dispositifs d’accompagnement des étudiants…) et réaction à l’actualité.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Elles ont comme chaque année permis de couvrir les opérations d’ampleur nationale, événementielles et récurrentes (Fête de la science, prix Irène Joliot-Curie, Journées des arts et de la culture, prix le Goût des sciences, prix Pépite et concours d’Innovation, présence en salons) ou campagnes d’information.
 
@@ -11131,7 +10871,6 @@ Les opérations financées au titre de l’animation scientifique concernent qua
 3) Regroupés sur l’action 1 du programme depuis le PLF 2016, les crédits dédiés à couvrir la licence nationale négociée par l’Agence bibliographique de l’enseignement supérieur (ABES) avec l’éditeur académique Élsevier ont représenté 9,37 M€ en AE et CP. Cette dépense correspond à la part mutualisée de la licence, bénéficiant aux opérateurs de recherche.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 277 -->
 
 4) Les colloques :   cette dotation, destinée à financer des colloques et séminaires scientifiques sur des thématiques et des sujets de recherche soutenus par le MESRI, s’est élevée en 2022 à 0,11 M€ en AE et CP.
 
@@ -11170,7 +10909,6 @@ Pour rappel, une convention industrielle de formation par la recherche (CIFRE) a
 Le ou la doctorant(e) est recruté(e) en contrat à durée indéterminée ou en contrat à durée déterminée de 3 ans avec un salaire brut minimum annuel en 2022 de 23 484 € (1 957 €/mois). La structure employeuse reçoit une subvention de l’État de 14 000 € par an durant trois années. La gestion de ce dispositif est confiée, par convention de mandat, à une association, l’Association nationale de la recherche et de la technologie (ANRT).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 L’année 2022 a vu le renouvellement de la convention de gestion de mandat triennale entre le MESR et l’ANRT.
 
@@ -11209,7 +10947,6 @@ En complément, pour 1,43 M€, un programme d’actions nationales à fort ray
 - conception et diffusion d’une série d’émissions de vulgarisation scientifique en partenariat avec 14 opérateurs de recherche ;
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 279 -->
 
 - organisation du lancement national à la grande galerie de l’évolution du MNHN de Paris ;
 
@@ -11261,7 +10998,6 @@ Le montant des crédits votés en LFI 2022 au titre des dépenses d’interventi
 Les crédits versés à l’ANR en 2022 à ce titre s’élèvent à 987,05 M€ en AE et 816,31 M€ en CP. Le volet opérateur détaille leur utilisation.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 L’écart constaté avec la LFI correspond à la mise en réserve.
 
@@ -11301,7 +11037,6 @@ Les crédits versés aux opérateurs en 2022 au titre des dépenses de fonctionn
 - CEA : 21,99 M€.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 281 -->
 
 <!-- tableau id=p281-t178 pages=281 -->
 - **Titre** : ACTION 12 – Diffusion, valorisation et transfert des connaissances et des technologies
@@ -11353,7 +11088,6 @@ Le détail par opérateur est le suivant :
 - IRD : 29,35 M€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p282-t180 pages=282 -->
 - **Titre** : ACTION 13 – Grandes infrastructures de recherche
@@ -11399,7 +11133,6 @@ L’exécution est conforme à la LFI après prise en compte de la mise en rése
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 283 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -11422,7 +11155,6 @@ Le détail par opérateur est le suivant :
 Les dépenses exécutées en 2022 par les opérateurs pour les IR* de cette action sont indiquées ci-dessous :
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 285 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -11462,7 +11194,6 @@ Cette action concerne les moyens que les organismes de recherche doivent adminis
 Le montant des crédits votés en LFI 2022 sur l’action 14 du programme 172 était de 1 057,82 M€ en AE et en CP, intégralement positionnés sur du titre 3.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Les crédits finalement versés en 2022 au titre de cette action s’élèvent à 1 089,89 M€ en AE et CP, dont 1 085,99 M€ versés sur du titre 3 et 3,90 M€ versés sur du titre 7.
 
@@ -11519,7 +11250,6 @@ Les crédits versés aux opérateurs en 2022 au titre des dépenses de fonctionn
 - IFREMER : 36,41 M€ ;
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 287 -->
 
 - INED : 6,75 M€ ;
 
@@ -11569,7 +11299,6 @@ Les crédits finalement versés au titre de cette action s’élèvent à 1 245
 - 105,38 M€ positionnés en catégorie 64.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 L’exécution est conforme à la LFI après prise en compte de la mise en réserve et des ajustements intervenus en cours de gestion détaillés dans la section « Récapitulation des crédits alloués par le programme aux opérateurs », dont +0,3 M€ de mesure de fin de gestion financée par dégel au titre de la prolongation des contrats doctoraux et postdoctoraux pénalisés par le confinement 2020 (« doctorants covid ») à destination de l’Institut Pasteur de Paris.
 
@@ -11622,7 +11351,6 @@ Organisations internationales et assimilées :
 - HFSPO : 2,04 M€.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 289 -->
 
 <!-- tableau id=p289-t161 pages=289 -->
 - **Titre** : ACTION 16 – Recherches scientifiques et technologiques en sciences et techniques de l'information
@@ -11672,7 +11400,6 @@ Les crédits versés aux associations en 2022 s’élèvent à 0,60 M€ en AE 
 - Centre international de mathématiques pures et appliquées (CIMPA) : 0,24 M€.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p290-t161 pages=290 -->
 - **Titre** : ACTION 17 – Recherches scientifiques et technologiques dans le domaine de l'énergie
@@ -11717,7 +11444,6 @@ Les crédits versés aux opérateurs en 2022 au titre des dépenses de fonctionn
 - CIRAD : 3,86 M€ ;
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 291 -->
 
 - CNRS : 297,56 M€ ;
 
@@ -11769,7 +11495,6 @@ Cette action soutient les différentes disciplines qui coopèrent pour comprendr
 Le montant des crédits votés en PLF 2022 sur l’action 18 du programme 172 était de 1  153,50 M€ en AE et en CP, dont 1 092,63 M€ positionnés sur le titre 3, catégorie 32, et 61,37 M€ sur le titre 6, catégorie 64. Les amendements II1350 et II-1351 « Renforcement des moyens de l’IPEV » présentés par l’Assemblée nationale ont abondé de 500 000 € l’action 18 du P172 à destination de l’IPEV portant les crédits LFI à 1 154,00 M€.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Les crédits finalement versés au titre de cette action s’élèvent à 1 140,02 M€, dont 1 078,23 M€ positionnés sur le titre 3, catégorie 32, et 61,78 M€ sur le titre 6, catégorie 64.
 
@@ -11822,7 +11547,6 @@ Les crédits versés aux OSI et aux infrastructures de recherche* internationale
 - SKAO : 6,00 M€.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 293 -->
 
 Dans l’attente de la ratification par le Parlement de l’accord d’adhésion de la France à SKAO, la France contribue au budget de SKAO par l’intermédiaire du CNRS qui a conclu un accord de coopération avec SKAO en mars 2022.
 
@@ -11864,7 +11588,6 @@ L’exécution est conforme à la LFI après prise en compte de la mise en rése
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -11887,7 +11610,6 @@ Les crédits versés aux opérateurs en 2022 au titre des dépenses de fonctionn
 Les crédits versés au CEPREMAP en 2022 s’élèvent à 1,17 M€ en AE et en CP.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 295 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -11999,7 +11721,6 @@ Les crédits versés au CEPREMAP en 2022 s’élèvent à 1,17 M€ en AE et en
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 297 -->
 
 Le tableau ci-dessous récapitule les crédits de SCSP (T3) versés par chaque action du P172 à chacun des opérateurs du P172.
 
@@ -12038,7 +11759,6 @@ NB 1 : les versements en provenance de l’action 1 financent des dispositifs p
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 Les tableaux ci-dessous récapitulent les différents mouvements intervenus en gestion au niveau de la SCSP (T3) des opérateurs de recherche au niveau des actions 02 à 19 du P172.
 
@@ -12086,7 +11806,6 @@ Ces tableaux ne prennent pas en compte les 55 M€ de « fonds énergie » d�
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 299 -->
 
 Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’intervention) versés par chaque action du P172 aux organisations scientifiques internationales (OSI) et aux infrastructures de recherche (IR*) financées en T6.
 
@@ -12119,7 +11838,6 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -12183,7 +11901,6 @@ Le tableau ci-dessous récapitule les crédits en titre 6 (dépenses d’interve
 L’exécution 2022 est de 58 424 ETPT. Rappel : seuls les emplois du CEA civil (i.e. hors CEA/DAM) sont comptabilisés dans le périmètre du P172).
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Justification au premier euro Programme n° 172 301 -->
 
 Sur le périmètre des opérateurs du P172, hors CEA/DAM et après application des mesures de périmètre et autres retraitements (cf. ci-dessous), la variation de la consommation en ETPT est de -  27 ETPT sous plafond et +979 ETPT hors plafond, soit +952 au global.
 
@@ -12236,7 +11953,6 @@ L’augmentation de 979 ETPT hors plafond s’explique essentiellement par l’
 La réalisation du schéma d’emploi 2022 est de -27 ETP.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -12277,7 +11993,6 @@ Son expertise propre, sur des sujets techno-scientifiques complexes et controver
 L’Académie a décidé de mener de façon « coulée-continue » des études sur ces sujets et également : le nucléaire, la 5G, l’intelligence artificielle, l’éducation et particulièrement l’éducation scientifique et technique à tous les niveaux.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 303 -->
 
 ###### Quelques temps forts ont marqué cette année :
 
@@ -12323,7 +12038,6 @@ Poursuite des efforts de diversification thématique des profils (en direction d
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -12377,7 +12091,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 305 -->
 
 <!-- tableau id=p305-t144 pages=305 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12436,7 +12149,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p306-t141 pages=306 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12490,7 +12202,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 307 -->
 
 #### OPÉRATEUR ANR - Agence nationale de la recherche
 
@@ -12527,7 +12238,6 @@ Le contrat d’objectifs et de performances (COP) engageant l’Agence nationale
 Le COP 2021-2025 s’inscrit dans le contexte de la loi du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030 et portant diverses dispositions relatives à la recherche et à l’enseignement supérieur (LPR) pour les années 2021-2030, qui vient conforter les missions de l’ANR et renforcer de façon significative ses moyens, confirmant ainsi son rôle majeur dans le domaine du financement de la recherche sur projets en France «  pour contribuer à accroître l’apport de la recherche à l’ensemble des politiques publiques portées par l’État et les collectivités territoriales », comme le précise le rapport annexé de la loi.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 Les six axes du COP 2021-2025 sont :
 
@@ -12577,7 +12287,6 @@ Les six axes du COP 2021-2025 sont :
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 309 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -12632,7 +12341,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p310-t167 pages=310 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -12695,7 +12403,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 311 -->
 
 <!-- tableau id=p311-t162 pages=311 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12754,7 +12461,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR BRGM - Bureau de recherches géologiques et minières
 
@@ -12838,10 +12544,8 @@ En 2022, le BRGM a été retenu pour co-coordonner deux programmes et équipemen
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 313 -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 Les montants indiqués en réalisation 2022 sont indiqués réserve de précaution déduite (montants notifiés dans les dotations attributives de subvention).
 
@@ -12891,7 +12595,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 315 -->
 
 <!-- tableau id=p315-t141 pages=315 -->
 - **Titre** : TRÉSORERIE
@@ -12944,7 +12647,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR CEA - Commissariat à l'énergie atomique et aux énergies alternatives
 
@@ -12975,7 +12677,6 @@ CTAO est une société de droit allemand (GmbH) dont le CEA et le CNRS sont acti
 ESS. Le CEA réalise des contributions en nature pour la fabrication de l’accélérateur et de cinq grands instruments (diffractomètre et spectromètres) pour la source européenne de neutrons de spallation ESS en construction à Lund en Suède. Les trois premiers cryomodules haut bêta ont été assemblés à Saclay et six cryomodules medium bêta sur les neuf prévus ont déjà été livrés et testés en Suède. Coté instrumentation, 2022 a vu la finalisation de la cave instrumentale du diffractomètre DREAM et la conception des huit choppers du spectromètre à temps de vol CSPEC.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 317 -->
 
 Jouvence des expériences du LHC. Le CEA accompagne la montée en luminosité du LHC grâce à l’amélioration des détecteurs ATLAS et CMS et le soutien à la R&D accélérateurs et détecteurs au CERN. La prise de données (Run 3) a redémarré en juillet 2022 pour une durée de deux ans.
 
@@ -13000,7 +12701,6 @@ Dans le domaine des sciences et techniques de l’information, le CEA est prése
 Dans le domaine de la microélectronique, le CEA se positionne en soutien aux industriels français de la filière et en acteur majeur de R&D sur les concepts émergents. L’atteinte prochaine de la taille ultime de la gravure, l’explosion de la consommation électrique des centres de calcul et data-centers et les contraintes en matière de développement durable renforcent le besoin de recherche sur des procédés de fabrication, des architectures de calcul en rupture (empilement 3D, processeurs neuromorphiques, calcul quantique). Pionnier sur de nombreuses technologies microélectroniques (CMOS et mémoires notamment), le CEA prépare les futures briques technologiques matérielles et logicielles de ces nouveaux paradigmes de calcul. En 2022, le CEA a poursuivi son accompagnement et ses objectifs au service de ses partenaires industriels, avec en particulier le renouvellement des contrats-cadres avec STMicroelectronics et Soitec en décembre 2022.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 La recherche fondamentale concourt à la préparation des nouvelles technologiques de l’information et de l’électronique du futur, à travers la maîtrise des technologies quantiques, de la spintronique et de la nanophotonique. Ces avancées ouvrent des perspectives nouvelles pour les mémoires à haute densité ainsi que pour certaines applications exigeantes comme dans l’industrie automobile. Le CEA a également franchi une étape majeure en obtenant la première émission laser à température ambiante permettant ainsi de répondre à l’enjeu majeur pour la communication de données d’avoir une source fiable peu onéreuse de lumière en utilisant les technologies éprouvées du silicium.
 
@@ -13023,7 +12723,6 @@ Dans le domaine de la physique des noyaux et des particules, le redémarrage du 
 En astrophysique, le CEA joue un rôle majeur, d’une part, dans la conception, la réalisation et l’exploitation de grands équipements d’observation à différentes longueur d’ondes au sol et dans l’espace, et d’autre part, dans la compréhension des mécanismes et des structures complexes en jeu dans l’univers aux petites et aux grandes échelles. Ces recherches s’inscrivent pleinement dans les priorités du CNES et de l’ESA. L’évènement phare de 2022 est la recette sur le ciel de l’instrument MIRI du James Webb Space Telescope qui a été lancé le 25 décembre 2021. De premières images spectaculaires ont été publiées par la NASA, le 12 juillet, grâce aux instruments NIRCAM et MIRI, qui révèlent des niveaux de détails inédits de l’univers proche et lointain (système solaire, exoplanètes, galaxies, univers jeune).
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 319 -->
 
 Le CEA est un acteur reconnu au niveau international dans le domaine des accélérateurs et des cryotechnologies. Il mobilise des compétences pluridisciplinaires, des plateformes R&D et des moyens d’essais à Cadarache (mesures pour câbles supraconducteurs), à Grenoble (salles blanches, cryogénérateurs) et à Saclay (Synergium, salles blanches, cryogénie). En 2022, le premier cryomodule de l’accélérateur SARAF (Israël) a été construit et testé à Saclay. De plus le fonctionnement du cryogénérateur de conception innovante pour la mission spatiale LiteBIRD dédiée à l’étude du fond diffus cosmologique a été validé à Grenoble.
 
@@ -13044,7 +12743,6 @@ Le Laboratoire des sciences du climat et de l’environnement (CEA, CNRS, UVSQ) 
 En 2022, suite à la publication du 6e rapport du GIEC sur les éléments scientifiques attestant du changement climatique (groupe 1), des chercheurs du LSCE ont contribué à la promotion de ce rapport dans l’espace public, y compris auprès de décideurs politiques. Afin de préparer les futurs rapports, une plateforme spectroscopique de très haute précision pour les études des paléoclimats sur lesquels les modélisations sont testées, a été validée  ; deux des instruments vont être installés en Antarctique pour l’étude du cycle de l’eau.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p320-t149 pages=320-321 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13098,7 +12796,6 @@ En 2022, suite à la publication du 6e rapport du GIEC sur les éléments scient
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 321 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13127,7 +12824,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p322-t141 pages=322 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13194,7 +12890,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 323 -->
 
 <!-- tableau id=p323-t319 pages=323 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13232,7 +12927,6 @@ Cette évolution s’explique par :
 Issu de la fusion, réalisée en 1984, de neuf instituts de recherche agricole tropicale, le Centre de coopération internationale en recherche agronomique pour le développement (Cirad) est un établissement public national à caractère industriel et commercial placé sous la tutelle conjointe du ministre chargé de la recherche et du ministre chargé de la coopération et du développement.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### Missions
 
@@ -13263,7 +12957,6 @@ Dans le cadre du plan de sobriété énergétique, le Cirad a établi une cible 
 Concernant le schéma directeur numérique, le choix qui a été fait d’apporter un appui beaucoup plus marqué aux activités de recherche du Cirad ainsi qu’une ambition autour de la valorisation des données et de la gestion des connaissances s’est concrétisé en 2022. L’année 2022 a confirmé ce choix et plusieurs projets scientifiques ont désormais intégré dans leur démarche et leur réflexion la suite logicielle développée par le Cirad dans le domaine de la gestion de la connaissance. En 2022 également un module de datavisualisation a vu le jour permettant aux métiers scientifiques d’explorer plus facilement les données issues des projets de recherche.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 325 -->
 
 <!-- tableau id=p325-t175 pages=325 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13298,7 +12991,6 @@ Concernant le schéma directeur numérique, le choix qui a été fait d’apport
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13358,7 +13050,6 @@ Les produits, en hausse par rapport au BI (+11,5 M€, soit +5,5 %), représen
 - la dotation de l’État : 129,8 M€
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 327 -->
 
 - la variation de produits : -1,7 M€
 
@@ -13409,7 +13100,6 @@ Les charges de personnel, pour 139,4 M€, sont en hausse de 3,8 M€, soit 2,
 - Un niveau d’effectifs plus haut que prévu de 30 Étpt (-1 Étpt sous plafond et +31 Étpt hors plafond), soit un impact de 1,3 M€. Cette progression provient des effectifs hors plafond (+22 CDD, +7 AR et +2 VSC/VIA) dont le recrutement est fortement lié à la reprise de l’activité contractuelle. Ils comprennent notamment 15 Étpt de CDI de projet recrutés dans le cadre de France Relance. Le niveau des CDI est proche de la prévision de 1 608 Étpt pour un BI à 1611 Étpt. L’exercice 2022 intègre deux vagues de recrutements à hauteur de 100 postes en global. Il confirme donc une inflexion avec une politique ambitieuse en faveur de la reprise et du renforcement des capacités de l’établissement.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 - Une autorisation d’évolution de la masse salariale « rémunération moyenne des personnes en place » (RMPP) de 3,7 %, qui a permis une augmentation du point d’indice du Cirad de 2,15 % et qui a un impact financier de 2,8 M€ contre 0,3 % prévu au BI 2022.
 
@@ -13452,7 +13142,6 @@ Les emplois d’un montant de 9,2 M€, sont composés :
 Les investissements réalisés s’élèvent à 9,2 M€ contre 12 M€ au BI. Cette évolution s’explique principalement par un décalage des investissements relatifs à l’extension et réhabilitation du Pôle de Protection des Plantes (3P) à la Réunion, à des travaux retardés et des investissements de matériels reportés.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 329 -->
 
 <!-- tableau id=p329-t141 pages=329 -->
 - **Titre** : TRÉSORERIE
@@ -13507,7 +13196,6 @@ Les investissements réalisés s’élèvent à 9,2 M€ contre 12 M€ au BI.
 Le plafond d’emplois voté au BI, inférieur à celui inscrit au PLF, est supérieur à la réalisation pour 1 Étpt. Ceci provient notamment d’une baisse des CDI de 3 Étpt, des CDD sous plafond de 1 Étpt ainsi que d’une hausse de 3 Étpt des allocataires de recherche.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 Hors plafond, l’exécution est supérieure de 31 Étpt principalement due à la hausse des CDD (+22 Étpt) et des Allocataires de recherche (+7 Étpt) financés à 100 % sur conventions de recherche.
 
@@ -13538,7 +13226,6 @@ Les six mois de la présidence française du Conseil de l’Union européenne (P
 Au plan international, la Direction Europe de la recherche et coopération internationale (DERCI) a opéré la mise en œuvre de quatre « Centres Internationaux de Recherche » avec des institutions de recherche de tout premier plan au niveau mondial, notamment l’Université d’Arizona, l’Imperial College London, l’Université de Tokyo ainsi que l’Université de Chicago. Ces centres appuient la stratégie internationale du CNRS en renforçant ses partenariats stratégiques au niveau institutionnel.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 331 -->
 
 C’est également au cours de l’année 2022 qu’a été élaboré le plan pluriannuel de coopération du CNRS avec les pays africains. L’objectif est de repenser ces partenariats, en particulier pour renforcer ceux avec l’Afrique subsaharienne où la marge de progression en termes de coopérations est la plus importante. Des actions ont d’ores et déjà pu être déployées en fin d’année 2022 et seront pleinement opérationnelles mi-2023.
 
@@ -13667,7 +13354,6 @@ Enfin, des actions très médiatisées, comme les Assises des mathématiques, ou
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -13696,7 +13382,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 335 -->
 
 <!-- tableau id=p335-t141 pages=335 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13751,7 +13436,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p336-t130 pages=336 -->
 - **Unité** : (en milliers d'euros)
@@ -13805,7 +13489,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 337 -->
 
 <!-- tableau id=p337-t136 pages=337 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13851,7 +13534,6 @@ En plus des dispositifs d’émergence de startups efficaces depuis de nombreuse
 Un nouveau plan de développement immobilier pour Genopole 2030
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 La nouvelle direction du GIP en lien étroit avec la SEM, propriétaire de 41  000 m2 de foncier, et la communauté d’agglomération Grand Paris Sud, propriétaire de plusieurs hectares sur le territoire génopolitain, a élaboré un plan immobilier capable de répondre aux besoins futurs des acteurs économiques. Ce schéma relève plusieurs défis dans un temps contraint (horizon 2025) : assurer le maintien sur site des entreprises ; attirer de nouveaux groupes ; redonner de la visibilité au biocluster ; renforcer l’attractivité par des constructions de qualité et une offre de services à la hauteur des attentes ; et moderniser les cinq campus historiques aujourd’hui vieillissants.
 
@@ -13886,7 +13568,6 @@ Protopia, ouverture d’un FoodTech Lab dans le domaine des protéines alternati
 - Enfin, Genopole est membre du consortium (GENETHON, INSERM, AP-HP…) qui a répondu à l’AMI Biocluster.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 339 -->
 
 <!-- tableau id=p339-t177 pages=339 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13930,7 +13611,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p340-t141 pages=340 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13993,7 +13673,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 341 -->
 
 <!-- tableau id=p341-t161 pages=341 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14031,7 +13710,6 @@ L’institut est structuré autour des composantes suivantes :
 - le volet scientifique et technologique composé de la direction scientifique et de quatre départements qui rassemblent le personnel scientifique et technique : Département des Ressources Biologiques et Environnement, Département des Ressources physiques et Écosystèmes de fond de Mer, Département Océanographie et Dynamique des Écosystèmes et Département Infrastructures de Recherche et Systèmes d’Information.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 - le volet appui à la recherche composé de l’agence comptable et de directions fonctionnelles : Direction des Ressources Humaines, Direction Administrative Juridique et Financière, Direction de la Communication, Direction des Affaires Européennes et Internationales, Direction du Développement, de la Valorisation et des Partenariats Économiques.
 
@@ -14080,7 +13758,6 @@ Après deux années fortement impactées par la crise sanitaire liée à la Covi
 - la participation à plusieurs évènements internationaux marquants le monde des sciences océaniques et de la recherche marine : le One Ocean Summit à Brest en février, la Conférence des Nations unies sur les océans à Lisbonne en juin ou encore la COP 27 en Égypte en novembre.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 343 -->
 
 <!-- tableau id=p343-t149 pages=343 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14129,7 +13806,6 @@ Après deux années fortement impactées par la crise sanitaire liée à la Covi
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -14184,7 +13860,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 345 -->
 
 <!-- tableau id=p345-t144 pages=345 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14243,7 +13918,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p346-t141 pages=346 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14300,7 +13974,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 347 -->
 
 #### OPÉRATEUR IHEST - Institut des Hautes Etudes pour la Science et la Technologie
 
@@ -14327,7 +14000,6 @@ Ce cycle révisé se déroule sur une durée annuelle de 35 jours, soit 24 jours
 En matière de ressources humaines, l’IHEST a recruté une chargée de mission. Deux budgets rectificatifs ont été votés en juillet et novembre 2022 pour réajuster le montant des investissements et tenir compte de la hausse du point d’indice des agents de la fonction publique de 3,5 %, et mettre en place les conditions du cycle national 2023. Les recettes ont diminué du fait de l’absence de droits d’inscription au second semestre, suite au démarrage du nouveau cycle en janvier 2023 – ce déficit de recettes propres a été minoré par un important recouvrement des créances antérieures.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p348-t149 pages=348 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14366,7 +14038,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 349 -->
 
 <!-- tableau id=p349-t141 pages=349 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14411,7 +14082,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p350-t130 pages=350 -->
 - **Unité** : (en milliers d'euros)
@@ -14473,7 +14143,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 351 -->
 
 <!-- tableau id=p351-t127 pages=351 -->
 - **Unité** : (en milliers d'euros)
@@ -14521,7 +14190,6 @@ Depuis 1945, l’Institut national d’études démographique (Ined) entreprend,
 La recherche ayant pour objet l’étude des populations sous tous leurs aspects constitue la principale mission de l’Ined. Des travaux relatifs à l’étude de la conjoncture démographique nationale et internationale et de ses évolutions sont notamment conduits, dans une approche multidisciplinaire croisant les phénomènes démographiques proprement dits (nuptialité, fécondité, mortalité, migrations) et la démographie appliquée à la vie sociale, l’économie, la santé publique, la géographie humaine, l’histoire. Dans le cadre de sa mission de recherche scientifique, l’Institut a pour responsabilité d’assurer la collecte et la diffusion de l’information, tant française qu’internationale, relevant de son champ d’activité ainsi que d’apporter son concours à la formation à la recherche et par la recherche dans les domaines de sa compétence.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -14544,7 +14212,6 @@ Par ailleurs, à l’instar d’un certain nombre d’organismes de recherche qu
 Entretenant une relation privilégiée avec les organismes nationaux et internationaux de statistique, certaines de ces relations étant formalisées par des accords-cadres ou des conventions, l’Ined participe à plus de 150 projets ou réseaux de recherche à travers le monde, en partenariat avec des centres de recherche, des universités, des organisations intergouvernementales et des associations. Il participe ainsi, chaque année, aux travaux des Nations Unies et de ses agences ainsi qu’à ceux de l’Organisation mondiale de la Santé.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 353 -->
 
 Le développement de ses partenariats, européens et internationaux, se concrétise par l’intégration d’experts étrangers au sein de ses instances (conseil scientifique, commission d’évaluation) ainsi que d’un recrutement plus international de ses chercheurs. Le réseau d’accueil doctoral qui s’est mis en place dans le cadre du laboratoire d’excellence iPOPs « Individus, POPulations, sociétés » est aussi une marque de l’internationalisation et illustre -la politique d’ouverture de l’Ined. L’Institut est également co-porteur avec l’université Paris 1 Panthéon-Sorbonne de l’école des hautes études démographiques (HED), école universitaire de recherche (EUR) figure parmi les 29 lauréats du volet du programme d’investissements d’avenir dédié. L’Ined est également l’organisme de recherche partenaire de l’EUR « Sciences sociales du genre et de la sexualité » de l’École des hautes études en sciences sociales (EHESS), confirmant la position de référent de ces deux établissements partenaires sur le plan national et international sur les questions de genre et de sexualité.
 
@@ -14584,7 +14251,6 @@ En 2022, deux projets de recherche (Aurelia et Kappa) portés par des équipes d
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14613,7 +14279,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 355 -->
 
 <!-- tableau id=p355-t141 pages=355 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14668,7 +14333,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p356-t130 pages=356 -->
 - **Unité** : (en milliers d'euros)
@@ -14722,7 +14386,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 357 -->
 
 <!-- tableau id=p357-t136 pages=357 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14762,7 +14425,6 @@ Organisées en 10 méta-programmes, 14 départements scientifiques et 273 unité
 Fort de 12 000 collaborateurs, et de 1,1 milliard d’euros de budget, INRAE souhaite renforcer ses engagements en s’appuyant toujours plus sur une démarche de responsabilité sociale et environnementale (RSE). INRAE a obtenu le label « HR Excellence in Research » de la Commission européenne et a été le premier organisme de recherche à obtenir, en 2020, la double labellisation Égalité et Diversité de l’AFNOR.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 INRAE se mobilise fortement dans le champ de l’appui aux politiques publiques, sur des sujets majeurs comme les alternatives aux pesticides, le bien-être animal, les risques naturels, sanitaires et environnementaux, et plus globalement sur l’évolution vers des systèmes agricoles et alimentaires durables et adaptés aux attentes de la société. Une direction générale déléguée à l’expertise et à l’appui aux politiques publiques porte la politique de l’institut dans ce domaine.
 
@@ -14799,7 +14461,6 @@ Le budget 2022 d’INRAE était un budget ambitieux marqué par :
 - une campagne de recrutement sur concours préservée permettant la poursuite de la politique engagée en 2021 de maintien de l’emploi titulaire, à laquelle s’ajoute le financement par subvention pour charges de service public (SCSP) de recrutements supplémentaires d’emplois scientifiques contractuels (doctorants, chaires de professeur junior, contractuels ingénieurs et techniciens) ;
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 359 -->
 
 - une hausse sensible de +5 % de la dotation de base des unités de recherche ;
 
@@ -14892,7 +14553,6 @@ L’exercice 2022 a également été marqué par :
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 361 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -14938,7 +14598,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p362-t162 pages=362 -->
 - **Titre** : TRÉSORERIE
@@ -14990,7 +14649,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 363 -->
 
 <!-- tableau id=p363-t141 pages=363 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15049,7 +14707,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR INRIA - Institut national de recherche en informatique et en automatique
 
@@ -15078,7 +14735,6 @@ Dans le cadre d’une lettre-mission du Premier Ministre au PDG de l’institut,
 ##### L’activité d’INRIA suit une dynamique de croissance prévue par le COP 2019-2023 et soutenue par l’importance du numérique dans le Plan de relance et dans France 2030. Elle s’accompagne d’une forte progression de son budget. La soutenabilité budgétaire de cet engagement fait l’objet d’un suivi particulier réalisé par le comité des programmes mis en place en 2021 et composé des représentants des ministères et structures ayant confié à Inria la mise en place d’une politique publique.
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 365 -->
 
 Enfin, il est à noter qu’Inria a structuré son engagement en regard des stratégies d’accélération du Plan de relance par la mise en place de « Programmes » explicitement identifiés, avec un responsable de programme en charge du suivi du portefeuille d’actions dans lesquelles Inria est engagé.
 
@@ -15119,7 +14775,6 @@ Enfin, il est à noter qu’Inria a structuré son engagement en regard des stra
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -15174,7 +14829,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 367 -->
 
 <!-- tableau id=p367-t177 pages=367 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -15236,7 +14890,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p368-t127 pages=368 -->
 - **Unité** : (en milliers d'euros)
@@ -15288,7 +14941,6 @@ L’Inserm est entièrement dédié à la recherche biologique, médicale et à 
 La mission première de l’Inserm est ainsi de faciliter les échanges entre la recherche fondamentale, la recherche clinique, la recherche thérapeutique ou diagnostique et la recherche en santé publique.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 369 -->
 
 L’Inserm joue également un rôle stratégique dans le progrès des connaissances sur le vivant et les maladies ainsi que leur diffusion agissant de cette façon, pour et avec la société.
 
@@ -15313,7 +14965,6 @@ L’Inserm a par ailleurs diligenté, en 2022, une mission d’exploration relat
 Inauguré le 14 décembre 2021 en présence du Premier ministre, le lieu préfigurateur du PariSanté Campus a vu s’installer tout au long de l’année 2022 des équipes des partenaires publics (PSL, HDH, ANS, INRIA) et, pour l’Inserm, les équipes de l’ANRS-MIE et d’Inserm Transfert. Ce sont également 50 entreprises, start-up, PME, ETI ou grands groupes qui se sont associées au projet et qui, pour la plupart, ont pris place dans l’hôtel d’entreprises. Elles côtoient aussi sur ce site préfigurateur cinq instituts de recherche, dont l’Institut Physics for Medicine Paris qui porte l’ART Ultrasons de l’Inserm. 2022 a ainsi été la première année de gestion très riche pour le GIS PariSanté Campus, porté par l’Inserm, avec une montée en charge progressive de ses activités tout au long de l’année.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 L’Inserm a également été retenu pour coordonner quatre programmes et équipements prioritaires de recherche (PEPR) rattachés à des stratégies d’accélération : le PEPR « Maladies infectieuses (re)émergentes et Menaces NRBC » (confié à l’ANRS-MIE), « Biothérapies et bioproduction de thérapies innovantes » (avec le CEA), « Santé Numérique » (avec l’INRIA) et « Systèmes alimentaires, microbiome et santé » (avec l’INRAE). Ces PEPR ont été complétés d’un PEPR portant sur la « Santé des femmes, santé des couples », qui est en cours de finalisation. Concernant les PEPR exploratoires, le « Projet-Programme en Psychiatrie de précision – ProPsy » (avec le CNRS) a été lancé, et d’autres projets de PEPR sont en cours d’évaluation ou de lancement, avec notamment une proposition sur les maladies chroniques du métabolisme, et plus particulièrement le diabète de type 2, une proposition sur l’exposome, qui a été annoncée à l’occasion de la stratégie décennale de lutte contre le cancer.
 
@@ -15365,7 +15016,6 @@ L’Inserm a également été retenu pour coordonner quatre programmes et équip
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 371 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -15394,7 +15044,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p372-t164 pages=372 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15449,7 +15098,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 373 -->
 
 <!-- tableau id=p373-t130 pages=373 -->
 - **Unité** : (en milliers d'euros)
@@ -15505,7 +15153,6 @@ La subvention pour charges de service public versée en 2022 comprend aussi une 
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p374-t136 pages=374 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15549,7 +15196,6 @@ La mise en place d’une nouvelle direction de l’Institut composée d’un dir
 [^1]: [1] Le CEA a choisi de ne plus être membre du GIP en 2022 et ne participera aux CA à partir de 2023 qu’à titre d’observateur.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 375 -->
 
 <!-- tableau id=p375-t177 pages=375 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15592,7 +15238,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p376-t141 pages=376 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15639,7 +15284,6 @@ La capacité d’autofinancement, à 1 944 k€, structurellement liée au ré
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 377 -->
 
 <!-- tableau id=p377-t130 pages=377 -->
 - **Unité** : (en milliers d'euros)
@@ -15703,7 +15347,6 @@ La capacité d’autofinancement, à 1 944 k€, structurellement liée au ré
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p378-t127 pages=378 -->
 - **Unité** : (en milliers d'euros)
@@ -15749,7 +15392,6 @@ La capacité d’autofinancement, à 1 944 k€, structurellement liée au ré
 L’Institut de recherche pour le développement (IRD) est un établissement public à caractère scientifique et technologique placé sous la double tutelle des ministères de l’Enseignement supérieur, de la Recherche et de l’Innovation et de l’Europe et des Affaires étrangères. C’est un organisme pluridisciplinaire reconnu internationalement, travaillant principalement en partenariat avec les pays méditerranéens et intertropicaux. Il porte, par sa présence dans une cinquantaine de pays, une démarche originale de recherche, d’expertise, de formation et de partage des savoirs au bénéfice des territoires et pays qui font de la science et de l’innovation un des premiers leviers de leur développement.
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 379 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -15807,10 +15449,8 @@ L’année 2022 a été marquée par la signature du nouveau Contrat d’objecti
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 381 -->
 
 ##### AUTORISATIONS BUDGÉTAIRES DE L’EPST
 
@@ -15865,7 +15505,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p382-t144 pages=382 -->
 - **Titre** : DÉPENSES ET RECETTES DE L'EPST
@@ -15927,7 +15566,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2022 Recherches scientifiques et technologiques pluridisciplinaires Opérateurs Programme n° 172 383 -->
 
 <!-- tableau id=p383-t127 pages=383 -->
 - **Unité** : (en milliers d'euros)
@@ -15973,7 +15611,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 # PROGRAMME 193 : Recherche spatiale
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche spatiale Programme n° 193 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -15996,7 +15633,6 @@ La CMIN conclut avec succès plusieurs mois de préparation et planifie les prio
 Après le soixantième anniversaire du CNES en 2021, qui s’était accompagné de la nomination d’un nouveau président, 2022 a été l’année de la conclusion d’un nouveau Contrat d’Objectifs et de Performance « Nouveaux Espaces » pour la période 2022-2025, signé le 6 octobre par les ministres de tutelle. Le Contrat d’objectifs et de performance (COP) s’inscrit dans la dynamique d’évolution du secteur spatial et des orientations voulues par l’État  : une ambition renouvelée de la politique spatiale fixée par le Président de la République lors de son discours à Toulouse en février dernier, le renforcement de la politique industrielle, l’ouverture aux acteurs émergents ainsi qu’une programmation plus agile. L’État a apporté au CNES les moyens prévus par la loi de programmation de la recherche pour mener à bien ses missions. Ces orientations se traduisent par quatre piliers pour la conduite du CNES  : contribuer au développement du secteur spatial comme vecteur de croissance économique, en favorisant la compétitivité industrielle et l’émergence d’un nouvel écosystème ; maintenir et développer l’autonomie stratégique de la France et de l’Europe ; entretenir l’excellence scientifique du secteur spatial français et amplifier son rayonnement ; enfin rester à l’avant-garde du développement durable du spatial.
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Recherche spatiale Programme n° 193 387 -->
 
 Le CNES a été au cœur de la mise en œuvre de la politique spatiale en 2022, qu’il s’agisse du volet spatial de France Relance -91 projets ont été soutenus en moins de 18 mois, portés par 116 entreprises, dont plus de 70  % de PME et startups, pour un montant total de subvention de 365 M€ via le programme 363 « Compétitivité » sur la durée du plan de relance -, des premiers appels d’offres de France 2030, dont l’agence est opérateur pour les soutiens en commande publique, ou encore durant la présidence française du Conseil de l’UE pour apporter à l’État expertise et appui à la négociation, ainsi qu’en préparation de la CMIN afin de proposer les programmes prioritaires. En 2022, le CNES en lien avec ses tutelles a contribué à faire évoluer la loi relative aux opérations spatiales, pour, dans un premier temps, garantir la protection des intérêts de la défense nationale. Modifiés dans le cadre d’une ordonnance prise sur le fondement de la Loi de programmation de la recherche, les textes ont été publiés début 2022 pour une mise en application à partir du 1er janvier 2023. Dans le même temps, les services techniques du CNES ont entamé un processus de mise à jour de la réglementation technique.
 
@@ -16009,7 +15645,6 @@ Dans le domaine des télécommunications spatiales, l’industrie française a e
 Dans le domaine de l’observation de la Terre et de la coopération scientifique, le lancement de SWOT le 16 décembre dernier poursuit la coopération engagée avec les États-Unis depuis plus de 30 ans dans le domaine de l’altimétrie  : les données sont très attendues par la communauté scientifique dans les domaines de l’hydrologie et de l’océanographie car ce satellite emporte une rupture technologique majeure avec l’interféromètre à large fauchée, KaRin conçu par le JPL1 avec la contribution du CNES pour la chaîne radio-fréquence. C’est également en décembre que la capsule Orion a amerri après un voyage de 25 jours et plus de 2 millions de kilomètres parcourus dont 2 survols de la Lune avec le module de service européen (ESM). Toujours dans le domaine de l’exploration, le rover émirati Rachid a été lancé  vers la Lune en fin d’année avec à son bord les caméras françaises CASPEX et embarqué sur un module d’alunissage japonais. Enfin, après une mise en orbite parfaitement réussie par Ariane 5 fin 2021, le télescope James Webb, dont le CNES fournit un instrument de détection infrarouge, a délivré des premières images très utiles pour la recherche scientifique.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche spatiale Programme n° 193 Bilan stratégique PLR 2022 -->
 
 Remarque : les prévisions des indicateurs de performance pour l’année 2023 et suivantes présentées dans le volet performance ont été établies avant la crise ukrainienne et les sanctions envers la Russie qui impactent fortement la filière spatiale (arrêt des lancements Soyouz depuis Kourou, reports de missions comme Exomars, fournisseurs d’équipements satellitaires – ex. moteurs électriques - alternatifs à identifier...). Il conviendra donc d’analyser ces cibles avec prudence.
 
@@ -16042,7 +15677,6 @@ Remarque : les prévisions des indicateurs de performance pour l’année 2023 
 ##### INDICATEUR 5.1 : Taux de présence des projets européens dans les projets avec une participation financière française
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 389 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -16084,7 +15718,6 @@ Tous les indicateurs sont calculés en compte fractionnaire, c’est-à-dire en 
 Afin de lisser les variations liées à l’évolution des supports de publications référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2022 -->
 
 Limites et biais connus   : calculé sur un périmètre relativement étroit, comportant un nombre limité de publications et à partir d’un corpus reposant sur l’identification de missions spatiales, l’indicateur apparaît assez instable. Les évolutions d’une année à l’autre doivent donc être interprétées avec prudence. De même l’établissement de cibles est un exercice délicat. Par ailleurs, le sous-indicateur 1.1 est calculé sur la base d’une UE à 27, contrairement aux années précédentes. Le périmètre étant différent, la comparaison reste délicate pour cette année.
 
@@ -16125,7 +15758,6 @@ La bonne tenue de ces indicateurs liés à la production scientifique reste stab
 Le travail de fond sur la mise à disposition des données spatiales avec les pôles de données au sein de l’IR Data Terra, l’extension de la mission Venus (suivi de la végétation à haute résolution), l’exploitation des données de la mission Stratéole2 ou encore du James Webb Space Telescope devraient permettre de consolider la position enviable de la production scientifique française en 2023.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 391 -->
 
 Cette année encore, l’indicateur de « reconnaissance scientifique », qui est le reflet de la qualité des publications, se maintient à un très bon niveau. D’ailleurs, l’équipe scientifique GAIA, à laquelle le CNES contribue et qui a publié un 3 e catalogue stellaire, s’est vue décerner le prix Lancelot M. Berkeley − New York Community Trust Prize for Meritorious Work in Astronomy.
 
@@ -16164,7 +15796,6 @@ Mode de calcul  : le marché « ouvert » est celui accessible à Arianespace
 Limites et biais connus  : l’indicateur ne mesure pas les lancements vers les orbites basses, pour lesquelles les satellites lancés sont extrêmement variés. Sur ce marché, Ariane 5 est moins bien positionnée que Vega ou que les lanceurs de Space-X.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -16199,7 +15830,6 @@ Le coût moyen du kilogramme lancé (indicateur 2.2) est supérieur à celui de 
 La contribution française sur le programme Ariane 6 et les décaissements réalisés par année depuis 2015 sont retracés dans le tableau ci-dessous.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 393 -->
 
 NB : « ce » signifie « conditions économiques »
 
@@ -16238,7 +15868,6 @@ Délais : écart constaté entre prévisions et réalisations d’événements 
 Performances : moyenne des % de tenue de la performance (au sens technique : satisfaction du besoin, disponibilité). La tenue de performance est estimée par le responsable programmatique du CNES en fonction des éléments fournis par les équipes techniques et opérationnelles, ainsi que par les utilisateurs des données produites par les projets concernés qui ont fait l’objet de recettes en vol dans l’année considérée.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -16269,7 +15898,6 @@ Indicateur de performance des projets en exploitation
 Les 5 projets en exploitation pris en compte sont IASI sur METOP, CFOSAT, CSO, PLEIADES et les opérations au SISMOC (pour les projets martiens INSIGHT et SUPERCAM). La conduite des opérations en vol et les retours d’expérience des différentes missions en 2022 ont montré encore une fois l’excellent comportement de celles-ci d’un point de vue technique au niveau des matériels et de maîtrise des opérations. Ce fut par exemple encore le cas de l’instrument SEIS de la mission INSIGHT mais aussi de SUPERCAM sur le Rover américain Persévérance sur Mars. Les décisions d’extension de missions comme SMOS ou SARAL au-delà de leur durée de vie nominale en attestent également, tout comme celle du nanosatellite ANGELS pour 2 années de plus avec des opérations de tests en vol des logiciels durant l’année écoulée, qui vont permettre de rendre plus robuste la mise en œuvre de la future constellation de collecte de données KINEIS.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 395 -->
 
 La disponibilité des missions opérationnelles, dans le périmètre de responsabilité du CNES, reste encore une fois un motif de grande satisfaction exprimée par leurs utilisateurs tels qu’EUMETSAT ou encore l’EMA et la DGA pour la Défense française. On peut ainsi relever que l’appui du CNES à la montée en compétences opérationnelles du Commandement de l’Espace continue de permettre un excellent service en exploitation concernant les capacités de la Défense en orbite. La mise en service de stations sol plus petites, miniMUM, permet de compléter progressivement le réseau multi-missions MUM, en assurant un meilleur maillage et la montée en puissance du trafic opéré. En tant que « Émergency Call Officer », le CNES continue de contribuer à l’activation de la charte internationale « Espace et Catastrophes majeures ». L’établissement a également été renouvelé dans son rôle reconnu et apprécié relatif aux opérations « Search & Rescue » du programme Cospas/Sarsat, assurant la fourniture de ce service Galileo par délégation de la Commission européenne.
 
@@ -16305,7 +15933,6 @@ Le second sous-indicateur s’applique aux instruments embarqués : radars, sys
 Comme les années passées, la progression de cet indicateur continue de refléter l’évolution du marché des télécommunications, avec plus particulièrement la concrétisation de différentes constellations (indicateur hors nanosatellites et hors Galileo, dont les satellites opérationnels ne sont pas réalisés jusqu’à présent par l’industrie française, contrairement au segment sol). Après la prise en compte de constellations comme Globalstar au début de la décennie, puis les déploiements de celles d’Iridium-Next et d’O3B, également développées par Thalès Alenia Space, qui sont achevés et dont les premiers satellites lancés continuent d’être retirés du service opérationnel, l’indicateur mis à jour pour 2022 tire avantage des lancements massifs de lancements de satellites de la méga-constellation ONEWEB conçue par Airbus Defence & Space (ADS), suite à sa reprise par un consortium indo-britannique (groupe Bharti associé au gouvernement britannique) et rejoint depuis au capital par la société Eutelsat. Ce sont ainsi près de 500 satellites ONEWEB qui ont été lancés au total. Les générations suivantes (réflexions préliminaires d’une nouvelle génération ONEWEB du côté Airbus Defence & Space (ADS) et sélection de Thales Alenia Space (TAS) pour le développement de la constellation Lightspeed de TELESAT) tardent toutefois à se concrétiser au vu des importantes levées de fonds nécessaires.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2022 -->
 
 Pour autant, chacun de ces satellites de constellation LEO ne peut pas être comparé en termes de capacité de gestion de communications en volume, d’activité industrielle ni de coût avec un satellite géostationnaire classique (compté numériquement au même niveau dans cet indicateur). Ces deux segments de marché restent très différents et encore complémentaires en termes d’usages, avec des concepts faisant que les caractères globaux pertinents d’un point de vue applicatif autant qu’industriel sont atteints avec un grand nombre de ’petits’ satellites pour les constellations LEO ou avec quelques satellites géostationnaires surpuissants.
 
@@ -16322,7 +15949,6 @@ Même si ces systèmes dépassent souvent très largement leur durée de vie nom
 A quelques exceptions près, la demande institutionnelle reste encore le principal moteur du marché d’observation en Europe. Dans le domaine civil, cela se matérialise en particulier au travers du programme de météorologie d’EUMETSAT (programmes MTG et METOP-SG en développement) et du programme COPERNICUS de l’Union européenne dont les commandes de nouvelle génération de « sentinels », comme les missions CHIME, LSTM, CRISTAL, CO2M, impliquent l’industrie française…. La Défense Nationale a par ailleurs initié les activités d’avant-projet de programmes de nouvelle génération comme IRIS (ROIM) et CELESTE (ROEM). Pour sa part, le CNES poursuit le développement de programmes en coopération internationale comme MICROCARB ou MERLIN (missions de mesures des gaz à effet soutenues par les investissements d’avenir) ainsi que AOS (étude de l’atmosphère) ou TRISHNA (étude du cycle de l’eau), tout en se projetant sur l’amélioration de l’usage des données d’observation de la Terre (AI4GEO, pôle de données Gaia Data avec le soutien du PIA…). Hors Pléiades-Néo, les programmes commerciaux en réflexion en observation de la Terre sont encore le plus souvent à base de nanosatellites ou cubesats. Enfin, dans leur grande majorité, les nouveaux projets de commandes institutionnelles à l’export ont été encore reportés du fait des incertitudes économiques actuelles.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche spatiale Programme n° 193 397 -->
 
 #### OBJECTIF 5 – Parfaire l'intégration européenne de la recherche spatiale française
 
@@ -16361,12 +15987,10 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, qui consist
 Le second sous-indicateur est pour l’instant calculé sur 2021 et 2022, mais hors taux de retour pour les acteurs français sur les programmes GALILEO et EGNOS, faute de données d’ensemble fournies par la Commission Européenne. La performance sur ces 2 premières années est excellente, même si cet indicateur reste dépendant des appels d’offre émis jusqu’à présent et ne prendra tout son sens que sur l’ensemble du MFF 2021-2027. La France est ainsi le premier pays bénéficiaire du programme Horizon Europe, avec près de 27 %, devant l’Allemagne, l’Italie et l’Espagne alors que le taux de retour était de 20 % sur l’ensemble sur l’ensemble de la période 2014-2020 du programme cadre de recherche H2020. Concernant COPERNICUS, la performance sur les segments ’services’ et ’composante spatiale’ est à ce stade encore plus importante, avec près 32 % de taux de retour pour l’écosystème français. Enfin, dans le domaine de la navigation, environ 1 060 M€ de commandes ont été notifiés à l’industrie française par l’Union Européenne sur les sujets de GALILEO et EGNOS, avec de très beaux succès sur le segment sol Galileo pour TAS et sur l’exploitation d’EGNOS pour ESSP. A ces contrats dépassant le milliard d’euros, il convient de rajouter environ 30 % des 1,5 Md€, qui reviennent à ADS-F et TAS-F, s’agissant des 2 contrats de réalisation de satellites de 2e génération GALILEO signés avec ADS-GmbH et TAS-I en contractant principal.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche spatiale Programme n° 193 Objectifs et indicateurs de performance PLR 2022 -->
 
 La réalisation du troisième sous-indicateur, relatif à la part de financement du CNES dans les programmes en coopération européenne, s’infléchit légèrement par rapport à 2021, à 17 %. Le maintien de l’effort de contribution française à l’ESA entre 2021 et 2022 est à mettre en relief d’une augmentation significative du budget de l’ESA en 2022 à 7,15 Md€. Ceci s’accompagne d’une montée en puissance de l’Union européenne et d’autres États européens (Allemagne, Italie et Royaume-Uni) en termes de budgets spatiaux et de contributions à l’ESA comme le Conseil au niveau ministériel CMIN22 de Paris l’a encore montré. Cette évolution traduit des ambitions spatiales accrues des autres pays européens,s’appuyant sur une industrie de plus en plus mature.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Recherche spatiale Programme n° 193 399 -->
 
 ## Présentation des crédits
 
@@ -16425,7 +16049,6 @@ La réalisation du troisième sous-indicateur, relatif à la part de financement
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche spatiale Programme n° 193 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -16453,7 +16076,6 @@ La réalisation du troisième sous-indicateur, relatif à la part de financement
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Recherche spatiale Programme n° 193 401 -->
 
 <!-- tableau id=p401-t164 pages=401 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -16495,7 +16117,6 @@ La réalisation du troisième sous-indicateur, relatif à la part de financement
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche spatiale Programme n° 193 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -16536,7 +16157,6 @@ La réalisation du troisième sous-indicateur, relatif à la part de financement
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche spatiale Programme n° 193 403 -->
 
 ## Justification au premier euro
 
@@ -16583,7 +16203,6 @@ La réalisation du troisième sous-indicateur, relatif à la part de financement
 Lors des débats parlementaires, un amendement a gagé le programme 193 à hauteur de 20 M€ au profit du programme 172, au titre de la recherche sur les cancers pédiatriques, ce qui a porté les crédits votés en LFI à 1 642 M€.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p404-t161 pages=404 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -16624,7 +16243,6 @@ Plusieurs mouvements ont impacté la réserve de précaution du programme 193 en
 Enfin, sur les 16,4 M€ de réserve disponible avant la mise en place du schéma de fin de gestion, 4,4 M€ ont été dégelés pour le CNES et les 12 M€ de réserve restant ont été définitivement annulés par la LFR 2 n° 2022-1499 du 1er décembre 2022 et son décret n° 2022-1530 du 8 décembre 2022 portant répartition des crédits ouverts et annulés.
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche spatiale Programme n° 193 405 -->
 
 <!-- tableau id=p405-t164 pages=405 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -16658,7 +16276,6 @@ Enfin, sur les 16,4 M€ de réserve disponible avant la mise en place du sché
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -16696,7 +16313,6 @@ DÉPENSES D’INTERVENTION
 Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 109,24 M€ en LFI 2022. Sur l’action n° 01, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 156,93  M€ en AE et CP. Le montant des crédits de paiement versé est identique à celui de la programmation de la loi de finances initiale.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche spatiale Programme n° 193 407 -->
 
 <!-- tableau id=p407-t178 pages=407 -->
 - **Titre** : ACTION 02 – Développement de la technologie spatiale au service de l'observation de la terre
@@ -16734,7 +16350,6 @@ DÉPENSES D’INTERVENTION
 Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 109,24 M€ en LFI 2022. Sur l’action n° 02, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 156,93  M€ en AE et CP. Le montant des crédits de paiement versé est identique à celui de la programmation de la loi de finances initiale
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2022 -->
 
 #### ACTION
 
@@ -16774,7 +16389,6 @@ DÉPENSES D’INTERVENTION
 Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 109,24 M€ en LFI 2022. Sur l’action n° 03, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 112,24  M€ en AE et CP. Le montant des crédits de paiement versé est identique à celui de la programmation de la loi de finances initiale
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche spatiale Programme n° 193 409 -->
 
 <!-- tableau id=p409-t161 pages=409 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Maîtrise de l'accès à l'espace
@@ -16812,7 +16426,6 @@ DÉPENSES D’INTERVENTION
 Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 109,24 M€ en LFI 2022. Sur l’action n° 04, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 494,70  M€ en AE et CP. Le montant des crédits de paiement versé est identique à celui de la programmation de la loi de finances initiale
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p410-t161 pages=410 -->
 - **Titre** : ACTION 05 – Maîtrise des technologies orbitales et de l'innovation technologique
@@ -16856,7 +16469,6 @@ DÉPENSES DE FONCTIONNEMENT
 Subvention pour charges de service public au Centre national d’études spatiales (CNES) Le montant des crédits votés en LFI était de 96,34 M€ en AE et CP sur l’action n° 05, à destination exclusive du CNES. Les crédits finalement versés s’élèvent à 93,69 M€, après application de la réserve de précaution correspondant à l’action et conformément aux disponibilités de crédits résultant de la n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche spatiale Programme n° 193 411 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -16898,7 +16510,6 @@ DÉPENSES D’INTERVENTION
 Contribution française à l’agence spatiale européenne (ESA) La contribution française à l’ESA a été budgétée à hauteur de 1 109,24 M€ en LFI 2022. Sur l’action n° 04, le montant des crédits versés au CNES, représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci, s’élève à ce titre à 42,94 M€ en AE et CP. Le montant des crédits de paiement versé est identique à celui de la programmation de la loi de finances initiale
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche spatiale Programme n° 193 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p412-t161 pages=412 -->
 - **Titre** : ACTION 07 – Développement des satellites de météorologie
@@ -16944,7 +16555,6 @@ L’appel à contribution française a été couvert par un transfert de 65,15 
 - un prélèvement sur le fonds de roulement détenu par la France auprès d’EUMETSAT à hauteur de 1,46 M€.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche spatiale Programme n° 193 413 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -16996,7 +16606,6 @@ L’appel à contribution française a été couvert par un transfert de 65,15 
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche spatiale Programme n° 193 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -17027,7 +16636,6 @@ Le COP pour la période 2022-2025, signé le 6 octobre 2022, a été l’occasio
 L’excellence scientifique du CNES est reconnue, et son rôle dans les programmes de défense spatiale est amené à s’amplifier. Afin de recentrer le CNES sur les activités à plus forte valeur ajoutée, une évolution des modes d’interventions est nécessaire. Cette évolution répond à trois principes résultant de la revue des missions du CNES de l’été 2021 : subsidiarité, diversification et agilité.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2022 Opérateurs Recherche spatiale Programme n° 193 415 -->
 
 <!-- tableau id=p415-t149 pages=415 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -17059,7 +16667,6 @@ L’excellence scientifique du CNES est reconnue, et son rôle dans les programm
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche spatiale Programme n° 193 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -17114,7 +16721,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2022 Opérateurs Recherche spatiale Programme n° 193 417 -->
 
 <!-- tableau id=p417-t144 pages=417 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17183,7 +16789,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche spatiale Programme n° 193 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p418-t164 pages=418 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17248,7 +16853,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 # PROGRAMME 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -17271,7 +16875,6 @@ De manière transverse, l’IFPEN accompagne également l’essor de la filière
 Le CEA œuvre dans le domaine du photovoltaïque pour favoriser l’émergence d’une filière industrielle européenne grâce au développement de technologies plus performantes. Ses activités visent également à lever les verrous technologiques d’un système énergétique décarboné avec des travaux sur les batteries, le vecteur hydrogène (production, conversion et stockage) ou encore les réseaux. Enfin, le CEA explore des solutions énergétiques totalement neutres en carbone et économiquement soutenables à l’horizon 2050 dans une logique d’économie circulaire du carbone et des matières.L’année 2022 a également vu la poursuite des études et le dérisquage du projet de réacteur Jules-Horowitz.
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Bilan stratégique mobilité durables Programme n° 190 421 -->
 
 En matière de nucléaire civil, le CEA mène des programmes de recherche et d’innovation sur les aspects réacteur et cycle du combustible dans deux grands domaines : le soutien à l’industrie nucléaire française et le développement de systèmes nucléaires innovants allant des petits réacteurs modulaires (SMR) et des réacteurs modulaires avancés (AMR) jusqu’aux réacteurs de puissance de quatrième génération. Il poursuit par ailleurs des études sur la fusion thermonucléaire, en particulier via le projet international ITER. En appui de ses activités historiques dans le domaine nucléaire, le CEA a également développé une expertise en radiobiologie et toxicologie nucléaire.
 
@@ -17296,7 +16899,6 @@ En matière d’expertise, notons la poursuite de l’examen des dossiers relati
 L’implication et l’activité de l’IRSN en matière de recherche auront été tout aussi soutenues et témoignent de l’engagement de l’Institut au service des politiques publiques, qu’il s’agisse du projet européen de recherche PIANO FORTE, coordonné par l’IRSN et qui rassemble 58 partenaires issus de 25 États membres, marquant une nouvelle étape dans la construction d’une Europe de la radioprotection ou bien encore du lancement d’un programme de recherche sur les systèmes de sûreté dits « passifs » qui devraient être largement utilisés dans les nouveaux concepts de réacteurs nucléaires appelés à être déployés dans le cadre de la transition énergétique.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Bilan stratégique PLR 2022 -->
 
 Ces activités techniques, au cœur des missions de l’IRSN, ne sauraient faire oublier les engagements pris par l’Institut en matière de responsabilité sociétale et d’interaction avec les parties prenantes, avec respectivement le déploiement d’une nouvelle feuille de route pour la politique RSE et le lancement des travaux du comité de dialogue ODISCÉ visant à favoriser de nouvelles interactions sciences-société sur l’expertise des risques nucléaires et radiologiques.
 
@@ -17317,7 +16919,6 @@ L’action de soutien à la R&D aéronautique du plan de relance a été dotée 
 L’action de soutien à la R&D aéronautique du Plan de Relance, opérée par la DGAC, vise à mettre en œuvre la feuille de route que l’État a définie en concertation avec les industriels français dans le cadre du CORAC lors de la préparation du plan de soutien aéronautique. Cette feuille de route est structurée autour d’une vingtaine de grandes thématiques, qui couvrent l’intégralité des grands domaines d’excellence de la filière nationale. Elle présente une forte ambition tant du point de vue du calendrier que du niveau de rupture technologique visés.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Bilan stratégique mobilité durables Programme n° 190 423 -->
 
 Le volet R&D du plan de relance aéronautique a permis de soutenir près de 230 projets prioritaires, globalement cohérents sur le plan technique et calendaire, couvrant tous les domaines clés de la nouvelle feuille de route du conseil pour la recherche en aéronautique civile (CORAC), en particulier : l’avion de ligne ultra sobre (voilure à grand allongement, gestion optimisée de l’énergie, allègement des structures, ...), les nouveaux moteurs ultra efficaces (moteurs à très grand taux de dilution) et leur intégration à l’avion, l’hybridation électrique de la propulsion, l’avion à hydrogène (études préliminaires de configuration avion, d’architecture et de sécurité d’une chaîne de propulsion complète, étude de conception d’un réservoir à hydrogène cryogénique, ...), les hélicoptères ultra sobres et hybrides/électriques, la compatibilité des aéronefs avec 100 % de carburants d’aviation durables, ou encore l’optimisation des opérations aériennes pour réduire la consommation de carburant.
 
@@ -17358,7 +16959,6 @@ Au total, plus de 70 % des soutiens engagés contribuent directement à la tran
 ##### INDICATEUR 6.3 : Montant d’autofinancement des dépenses de R&T de la filière aéronautique civile
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -17424,7 +17024,6 @@ Limites et biais connus   :
 - Toutes les citations n’ont pas la même valeur ;
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 425 -->
 
 - Deux ans est un laps de temps très court pour mesurer l’utilité scientifique d’une publication. Seule une partie des citations est décomptée et l’indice d’impact est, en ce sens, une mesure indirecte de l’utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l’évolution de leurs performances au cours du temps ;
 
@@ -17476,7 +17075,6 @@ Numérateur : Produits totaux des contrats de recherche européens détenus par
 Pour 2022, le nombre de publications du CSTB est au-dessus de la cible. Entre 2015 et 2018 la capacité du CSTB avait été réduite à la suite d’une refonte de son modèle économique. Cette réorientation imposait aux chercheurs CSTB de valoriser davantage leurs résultats de recherche par la production d’expertises au service du secteur de la construction. Dans les premières années, cette reconversion s’est faite au détriment de la production de littérature scientifique. Un équilibre a été retrouvé avec une croissance depuis 2018 et une cible atteinte en 2022.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### IFP Énergies nouvelles (IFPEN)
 
@@ -17520,7 +17118,6 @@ L’indice de citation à deux ans des opérateurs du programme est resté stabl
 La part des contrats de recherche européens est en baisse en 2022 pour le CSTB, qui a candidaté à 14 appels à projet en 2022.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 427 -->
 
 ###### IFP Énergies nouvelles (IFPEN)
 
@@ -17549,7 +17146,6 @@ La courbe des recettes encaissées sur projets européens est en hausse constant
 L’Université dispose d’un portefeuille de 37 projets européens actifs financièrement pour atteindre les objectifs prévus.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -17596,7 +17192,6 @@ Sources des données : IFPEN
 Mode de calcul : Montant du financement des industriels dans le domaine des NTE divisé par la dotation budgétaire et les prestations réalisées dans ce domaine.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 429 -->
 
 #### INDICATEUR
 
@@ -17641,7 +17236,6 @@ L’IRSN déploie en matière de recherche une stratégie partenariale en recour
 L’année 2022 retrouve une dynamique d’activité plus stable, après une année 2020 fortement perturbée par le COVID-19 et l’intégration de l’IFSTTAR au sein de l’Université suivie d’une année 2021 de rattrapage des dossiers en retard. Le périmètre ex-IFSTTAR retrouve des montants similaires aux périodes antérieures. L’activité contractuelle autour de la recherche partenariale est restée stable suite à la fusion. Le suivi de ces activités à champ constant pourrait se complexifier puisqu’il devient maintenant difficile de rapporter l’activité financière strictement du périmètre ex-IFSTTAR.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### Sous-indicateurs 2.1.3 concernant le CEA dans le nucléaire
 
@@ -17685,7 +17279,6 @@ Mode de calcul  :
 L’indicateur 3.1 mesure l’écart entre les prévisions de coûts des grands projets d’investissement du CEA validés par le comité des engagements et l’actualisation de leurs coûts. On ne retient ici que les projets relevant du programme 190.
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 431 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -17729,7 +17322,6 @@ Mode de calcul  :
 - Sous-indicateur 4.1.4 : sur l’année écoulée, somme des produits de prestations et de recherche collaborative réalisés dans le domaine des NTE avec des industriels et des redevances sur procédés et logiciels dans le domaine des NTE reçues des industriels.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -17772,7 +17364,6 @@ Les ressources propres tirées par l’IFPEN de la valorisation de la recherche 
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 190 433 -->
 
 Commentaires techniques
 
@@ -17823,7 +17414,6 @@ Sources des données  : Nombre de brevets enregistrés auprès de l’INPI ou a
 Mode de calcul  : Les valeurs déclarées au titre de l’année n par les partenaires des projets soutenus sont sommées pour tous les projets en cours d’exécution cette même année (ces projets ont donc été conventionnés sur les années n, n -1, n-2, ...). Un brevet co-déposé par plusieurs bénéficiaires n’est comptabilisé qu’une seule fois.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -17858,7 +17448,6 @@ Avec 220 brevets déposés en 2022, l’indicateur a largement dépassé la cibl
 Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie (R&T) autofinancées par la filière ont nettement rebondi en 2021 (+67 %) sous l’effet de la montée en puissance des engagements du plan de relance aéronautique (plus de 1 Md€ en 2021 après 300 M€ en 2020), les activités de R&T soutenues étant cofinancées à hauteur de 50 % par les industriels. Selon les données récentes issues des plans moyen terme (PMT) des principaux industriels de la filière, cet effort d’autofinancement s’est intensifié en 2022 et va rester très important sur les 5 prochaines années, en cohérence avec le rétablissement progressif des capacités propres des industriels et les fortes ambitions de la filière sur la préparation technologique des prochaines générations d’aéronefs « bas carbone ». Compte tenu de cette dynamique plus forte que prévu, les cibles de l’indicateur pour les années 2022 et 2023 ont été significativement revues à la hausse, à hauteur de 1 250 M€ et 1 100 M€ respectivement contre 850 M€ prévus précédemment.
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 435 -->
 
 ## Présentation des crédits
 
@@ -17935,7 +17524,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p436-t437 pages=436-437 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -18008,10 +17596,8 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 437 -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -18063,7 +17649,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 439 -->
 
 <!-- tableau id=p439-t328 pages=439-440 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -18112,7 +17697,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p440-t522 pages=440 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -18138,7 +17722,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 190 441 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -18181,7 +17764,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p442-t136 pages=442 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -18202,7 +17784,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 443 -->
 
 ## Justification au premier euro
 
@@ -18283,7 +17864,6 @@ Après avoir chuté en 2020 (-34 %), les dépenses de recherche et technologie 
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p444-t522 pages=444 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -18308,7 +17888,6 @@ Au titre de la recherche incitative de l’action 13 « Recherche partenariale 
 - Arrêté de reports de crédits généraux du 28/02/22 pour 84 113 € en AE et 1 129 741 € en CP.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 445 -->
 
 Au titre du plan de relance de l’action 14 « Recherche dans le domaine de l’aéronautique civile », trois décrets de transfert de crédits venant abonder la ligne de 186 M€ en AE et 335 M€ en CP :
 
@@ -18341,7 +17920,6 @@ Sans incidence sur le montant de la ressource globale du P190 :
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p446-t164 pages=446 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -18375,12 +17953,10 @@ Sans incidence sur le montant de la ressource globale du P190 :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 447 -->
 
 Après une première analyse, la DGAC estime à 30 M€ environ le montant de restes à payer ne correspondant à aucune créance réelle d’industriels et a entrepris une identification fine des conventions soldées mais non clôturées dans Chorus pour identifier les montants qui pourront être dégagés dans Chorus afin de fiabiliser le montant du reste à payer.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -18422,7 +17998,6 @@ L’année 2022 fut marquée par un taux élevé de succès sur les appels à pr
 L’INERIS est intégré au réseau européen PARC2 piloté par l’ANSES dans le cadre d’Horizon Europe. Il a également confirmé sa contribution au développement des services Copernicus Atmosphère avec le centre météorologique européen (ECMWF).
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 449 -->
 
 L’institut a également développé des projets de recherche exploratoire dans le domaine de la qualité de l’air, financés par la quote-part de la liquidation de l’astreinte décidée par le Conseil d’État suite à la condamnation de l’État dans le cadre du contentieux relatif à la qualité de l’air dont l’INERIS a été bénéficiaire.
 
@@ -18445,7 +18020,6 @@ Dans le domaine de la recherche en sûreté nucléaire, l’IRSN a poursuivi en 
 L’année 2022 a également été marquée par la réalisation du deuxième essai (essai CIP1-2B) du programme international CIP (Cabri international program) visant à étudier le comportement thermomécanique de crayons combustible des réacteurs du parc électronucléaire (différents combustibles, différents matériaux de gainage) lors d’un transitoire de puissance représentatif d’un accident d’insertion de réactivité pouvant intervenir sur un réacteur en fonctionnement. Ce programme, placé sous l’égide de l’Agence pour l’énergie nucléaire de l’OCDE, est piloté et en grande partie financé par l’IRSN, et réalisé dans le réacteur CABRI exploité par le CEA. L’année 2022 a aussi été marquée par la réalisation des actions préparatoires et des pré-calculs pour les des deux essais prévus en 2023.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 Un autre projet mené dans le cadre de l’action RSNR du PIA s’est achevé en 2022, il s’agit du projet MIRE (mitigation des rejets à l’environnement en cas d’accident nucléaire) visant à investiguer les possibilités de limiter les rejets dans l’environnement en cas d’accident majeur affectant un réacteur électronucléaire. L’année 2022 a permis la production d’une synthèse des travaux menés sur l’étude de l’efficacité du piégeage d’espèces d’iode gazeuses par des filtres en zéolites dopées à l’argent. Ces travaux ont permis d’engager auprès des industriels des actions d’amélioration de la ligne de filtration de l’enceinte de confinement pour minimiser les rejets dans l’environnement.
 
@@ -18458,7 +18032,6 @@ Dans le domaine de l’environnement et plus spécifiquement de la recherche sur
 Dans le domaine des aléas naturels, l’IRSN a poursuivi en 2022 les actions de caractérisation du système de failles sur lequel s’est produit le séisme du Teil en novembre 2019, actions dont les résultats permettront une réévaluation de l’aléa sismique dans cette région qui accueille les centrales de Cruas et du Tricastin. Concernant le site du Tricastin (bassin sédimentaire propice à l’amplification des mouvements sismiques), l’analyse du bruit de fond sismique mesuré dans le cadre du projet DARE financé pour partie par l’ANR a permis une estimation empirique de l’amplification à basse fréquence mais des travaux restent à mener pour ce qui concerne les hautes fréquences, pour lesquelles les mesures sont polluées par les sources locales de vibrations liées à l’industrialisation de la zone. Concernant les aléas hydro-météorologiques, les travaux ont principalement porté en 2022 sur l’évaluation statistique des événements extrêmes, avec notamment le développement d’un nouveau modèle statistique pour le risque de submersion marine, qui combine des niveaux marins issus de mesures (marégraphes) à des estimations fondées sur des données historiques. Concernant les risques d’inondation, l’IRSN a développé son propre modèle de comportement fluvial de la Loire, qui a produit les données nécessaires à l’étude probabiliste du risque d’inondation externe du site sur lequel est située la centrale nucléaire de Belleville.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 451 -->
 
 Dans le domaine de la recherche sur les effets sur l’homme des rayonnements ionisants , l’IRSN a mené des études épidémiologiques afin d’évaluer les risques associés aux expositions médicales diagnostiques. Ainsi, l’IRSN a contribué à montrer que le risque de développement de tumeur maligne du cerveau est augmenté chez l’enfant et le jeune adulte après des examens scanners de la tête, même si cet excès de risque reste faible au regard du bénéfice diagnostique. Parallèlement, l’IRSN a démarré, dans le cadre du projet RADIO-AIDE, financé par l’ANR, la collecte de données au sein de la cohorte EPIBRAINRAD de patients atteints de glioblastomes et traités par radiothérapie, pour la mise au point de modèle d’intelligence artificielle pour la détection et l’identification, à partir d’images IRM, de lésions radio-induites aux tissus sains. Dans le cadre du programme européen MEDIRAD, l’IRSN a contribué à une étude mettant en avant l’apparition d’altérations cardiaques après radiothérapie du sein et suggérant ainsi la nécessité de porter une attention particulière au risque d’arythmie, et a lancé un projet de recherche sur un modèle animal sur les risques de cardiotoxicité post-radiothérapie, ce qui s’inscrit en cohérence avec les recommandations publiées en 2022 par la Société Européenne de Cardiologie. Concernant spécifiquement l’exposition des travailleurs du nucléaire, l’IRSN a contribué à mettre en évidence une association entre l’exposition à de faibles niveaux de radon chez des mineurs d’uranium (cohorte internationale PUMA) et le risque de mortalité par cancer du poumon. Et l’analyse menée au sein de la cohorte SELTINE (travailleurs du nucléaire français) a mis en avant une association entre la dose de rayonnements ionisants et le risque de mortalité par démence et maladie d’Alzheimer.
 
@@ -18469,7 +18042,6 @@ Parallèlement à ces travaux, l’IRSN a poursuivi en 2022 les actions de reche
 Dans le domaine de la surveillance radiologique de l’environnement, l’IRSN a poursuivi en 2022 le déploiement des balises automatiques de spectrométrie gamma à proximité des installations nucléaires (SpectroTéléaray). Ces balises permettent de disposer d’informations plus précises sur les radionucléides rejetés par les installations nucléaires, notamment en situation incidentelle ou accidentelle, mais également de caractériser les élévations de débit de dose gamma ambiant dans l’air détecté par le réseau Téléray (réseau de balises de mesure de la radioactivité gamma ambiant transmises à un système de supervision centralisé afin de surveiller la radioactivité émise sur le territoire national, métropole et départements et régions d’outre-mer). Parallèlement, l’IRSN a finalisé l’étude radiologique de site (ERS) dans l’environnement de la centrale nucléaire de Saint-Alban-Saint-Maurice-L’Exil, engagée en 2019. Cette étude visait à caractériser finement l’influence du site nucléaire sur son environnement en acquérant de nombreuses mesures radiologiques (970 prélèvements et plus de 1200 analyses, 34 communes participantes, 110 foyers enquêtés, 40 exploitations agricoles participantes, 4 fédérations de chasse et une fédération de pêche mobilisées, etc.). L’IRSN a présenté les principaux résultats de cette étude aux parties prenantes (exploitants, associations, citoyens, élus…) lors d’une réunion ouverte au public organisée par l’IRSN le 9 mars 2022 à Saint-Maurice-l’Exil. Pour les actions d’ouverture à la société menées dans le cadre de l’Étude Radiologique de Site de Saint-Alban, l’IRSN a été lauréat des Trophées de la participation et de la concertation 2022.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 ##### 2) Appui aux pouvoirs publics – 4.3 M€
 
@@ -18492,7 +18064,6 @@ Concernant l’EPR de Flamanville, plus d’une vingtaine d’avis ont été ren
 Concernant les autres installations nucléaires, l’IRSN a poursuivi l’expertise du deuxième réexamen de sûreté de l’usine UP3A de retraitement de combustible du site de la Hague en vue d’établir son premier rapport d’expertise mi-2023 et enclenché l’expertise du deuxième réexamen de l’usine MELOX de fabrication de combustibles. L’IRSN a également examiné les dispositions présentées par Orano pour la création d’un nouvel entreposage de matières plutonifères permettant de faire face à une saturation des moyens actuels. L’IRSN a également rendu en 2022 plusieurs expertises liées à la reprise, après dix ans d’interruption, de la fabrication d’assemblages issus d’uranium de retraitement.
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 453 -->
 
 Concernant la gestion des déchets anciens, l’IRSN a notamment évalué le dimensionnement et les dispositions de maîtrise des risques associés à la construction du bâtiment DFG qui permettra de conditionner les déchets de faible granulométrie actuellement entreposés dans plusieurs ateliers du site de La Hague.
 
@@ -18509,7 +18080,6 @@ L’IRSN intervient en appui au haut fonctionnaire de défense et de sécurité 
 S’agissant de l’application par la France des traités internationaux de non-prolifération nucléaire (traité Euratom, accord de garanties AIEA et protocole additionnel, accords bilatéraux) et d’interdiction des armes chimiques (Convention sur l’interdiction des armes chimiques), l’IRSN a mené ses missions de concours et d’appui technique, en assurant la centralisation et la retransmission aux organismes de contrôle, des déclarations des exploitants et en réalisant l’accompagnement des inspections internationales diligentées par l’AIEA et Euratom pour ce qui concerne le domaine nucléaire, et par l’OIAC pour le domaine de la chimie.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 En complément de ces activités récurrentes et au titre de ses missions de concours technique pour l’application par la France des traités internationaux de non-prolifération dans le domaine nucléaire au profit du Comité technique Euratom (CTE) et de la direction générale de l’énergie et du climat du MTE, l’IRSN a également participé, en tant qu’appui technique au CTE, aux négociations de révision de textes et accords internationaux. Enfin l’IRSN a participé, avec le CTE, à une revue de la nouvelle organisation du système national britannique pour la mise en œuvre de ses obligations dans le domaine des garanties nucléaires vis-à-vis de l’AIEA et des pays avec lesquels il a passé des accords de coopération nucléaire. Cette revue a été sollicitée par l’autorité britannique compétente, l’Office for Nuclear Regulation (ONR), dans le contexte de la sortie de l’Union européenne en 2020 du Royaume-Uni qui ne peut donc plus s’appuyer sur la Commission européenne pour la mise en œuvre de ses obligations.
 
@@ -18545,7 +18115,6 @@ La subvention pour charges de service public versée au titre de l’année 2022
 L’année 2022 a été une année de consolidation des fonctionnements harmonisés au sein de la nouvelle université (soutien de base aux composantes de recherche, processus doctoraux unifiés). L’université a également été accréditée pour délivrer les doctorats sur six écoles doctorales supplémentaires (sur ses campus de Nantes, Lyon et Marseille), poursuivant ainsi sa politique d’insertion dans les tissus locaux de l’ESR.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 455 -->
 
 Comme les années précédentes depuis la création de l’université, la publication : Regards APP sur l’année 2022, sortira en avril-mai 2023 afin de présenter plusieurs actions emblématiques de l’université en appui aux politiques publiques. Une sélection de 60-70 actions originales y est mise en valeur tous les ans par les composantes de recherche et de formation de l’université. Ces Regards annuels sont téléchargeables depuis le site de l’université, rubrique « appui aux politiques publiques ».
 
@@ -18570,7 +18139,6 @@ Le CSTB développe des activités de recherche et d’expertise à destination d
 Comme ces dernières années, la dotation a été utilisée très majoritairement pour financer des projets de recherche, projets qui constituent des actifs de recherche par l’immobilisation des coûts, hors frais généraux. Ainsi, le développement et la finalisation de 28 actifs (restructurés) de recherche (dite 100 % ou collaborative) a été financé avec la subvention d’investissement pour 14,57 M€. Le reliquat a financé de l’investissement matériel.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p456-t180 pages=456 -->
 - **Titre** : ACTION 13 – Recherche partenariale dans le développement et l'aménagement durable
@@ -18613,7 +18181,6 @@ Comme ces dernières années, la dotation a été utilisée très majoritairemen
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 457 -->
 
 #### SOUS-ACTION
 
@@ -18626,7 +18193,6 @@ Comme chaque année, l’ANSES a lancé fin 2021 le millésime 2022 de ses appel
 À ce titre, 42 nouveaux projets ont été retenus dans le cadre des appels à projets 2022 du PNR EST, dont 9 sur la thématique santé-environnement au titre du programme 190.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p458-t161 pages=458 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Recherche et développement dans le domaine de l'aéronautique civile
@@ -18660,7 +18226,6 @@ A fin octobre 2022, sur le périmètre complet du volet R&D aéronautique du pla
 La dotation en CP a également été abondée par la mission Relance qui l’a portée de 110,4 M€ après mise en réserve à 445,4 M€, dotation qui a été intégralement consommée, pour partie sur des engagements antérieurs à 2022.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 459 -->
 
 <!-- tableau id=p459-t152 pages=459 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -18711,7 +18276,6 @@ En 2022, le montant exécuté en AE s’élève à 186 M € au titre de 31 con
 - le successeur de l’A320, l’avion commercial le plus vendu au monde, selon deux directions d’effort complémentaires : l’ultra sobriété énergétique (gain de 30 % de consommation de carburant), avec la capacité à utiliser des carburants alternatifs durables jusqu’à un taux d’incorporation de 100 %, et le passage à l’hydrogène comme source d’énergie principale, pour un appareil « zéro émission de CO2 » ; cet appareil, qui pourrait entrer en service à l’horizon 2035, définira les nouveaux standards mondiaux d’avions de ligne sur le plan environnemental ;
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 - un nouvel avion régional, ultra sobre sur le plan énergétique, à propulsion hybride électrique ou à propulsion hydrogène, qui entrerait en service à l’horizon 2030 ;
 
@@ -18736,7 +18300,6 @@ Par ailleurs, en appui à ces travaux technologiques portés par les industriels
 A fin octobre 2022, sur le périmètre complet du volet R&D aéronautique du plan de relance incluant l’action aéronautique du PIA, l’intégralité de l’enveloppe disponible (près de 1,6 Md€) a été engagée en soutien à près de 230 projets de recherche représentant au total plus de 3 Md€ d’investissements. Ces projets associent largement la filière : 254 entités différentes dont près de 210 équipementiers, ETI et PME et 37 organismes de recherche partenaires ou leaders de projets. Les ETI et PME ont reçu directement 12 % des soutiens engagés au total. Les organismes de recherche ont perçu 7 % en volume financier. En tenant compte de la redistribution via la sous-traitance (plus de 25  % de la valeur des travaux soutenus), il ressort qu’environ 40 % des soutiens engagés bénéficie in fine aux partenaires des grands intégrateurs. Pour les PME-ETI en particulier, cet investissement représente un effort considérable au vu de leur chiffre d’affaires, d’autant plus dans le contexte économique actuel. Cette association large aux travaux de préparation technologique des futurs programmes d’aéronefs est essentielle pour ces entreprises : elle leur offrira une très grande longueur d’avance d’ici 5 à 10 ans, lorsqu’il s’agira pour les grands intégrateurs de sélectionner les partenaires industriels de leurs nouveaux programmes basés sur les acquis de ces travaux de recherche technologique.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 461 -->
 
 Cette dynamique de construction de projets menés par des PME-ETI, ou d’association de ces entreprises aux projets menés par les grands intégrateurs, est le fruit d’un travail de fond conduit auprès des entreprises par la DGAC et le GIFAS, qui se poursuit et s’amplifie : un accès direct « CORAC PME » a été mis en place pour toutes les PME-ETI requérantes, même non-membres du CORAC ou du GIFAS, qui permet d’accompagner individuellement chaque entreprise pour lui proposer la solution la plus adaptée (soutien direct sans partenariat, soutien en partenariat avec d’autres PME, partenariat avec un ou plusieurs donneurs d’ordres, sous-traitance, …) et lui apporter tout éclairage ciblé venant des agendas de recherche des grands intégrateurs pour améliorer la pertinence de son projet.
 
@@ -18765,7 +18328,6 @@ Les crédits de paiement ont été consommés sur ces engagements ainsi que sur 
 En 2022, 6,2 M€ de CP ont été mobilisés au titre de cette sous-action. Ils portent sur le financement du développement expérimental par avance remboursable de la version ATR 42-600S « short take-off and landing ». Les améliorations techniques et d’opérabilité des moteurs envisagées doivent permettre la réduction de la pollution et des nuisances locales notamment sonores.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p462-t180 pages=462 -->
 - **Titre** : ACTION 15 – Charges nucléaires de long terme des installations du CEA
@@ -18807,7 +18369,6 @@ Les projets A&D peuvent se classer en cinq grandes catégories :
 - les études pour préparer la seconde phase des chantiers de démantèlement, ainsi que les projets de R&D en soutien à l’ensemble des opérations.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 463 -->
 
 A ces cinq catégories, il convient d’ajouter l’exploitation des installations de service.
 
@@ -18856,7 +18417,6 @@ Les dépenses réalisées en 2022 au titre de l’action 15 « Charges nucléai
 Ainsi une augmentation des dépenses a été constatée (+68,2 M€), qui s’explique par la forte sous-exécution constatée en 2021. Les dépenses du fonds dédié se sont élevées à 734,5 M€ en 2022, conduisant à une sous-exécution de 51,3 M€ pour cette année par rapport aux ressources prévues sur l’exercice (785,8 M€ correspondant à un montant de 740 M€ de subvention augmenté du report de gestion de 2021 de 45,8 M€).
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p464-t180 pages=464 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 16 – Recherche dans le domaine de l'énergie nucléaire
@@ -18897,7 +18457,6 @@ Les activités de recherche du CEA dans le domaine du nucléaire civil visent à
 - à apporter des éléments de réponse aux préoccupations du Gouvernement et du public, en particulier sur le plan environnemental.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 465 -->
 
 Le CEA conduit également un programme important de modernisation de ses installations nucléaires, support à ses activités de recherche.
 
@@ -18944,7 +18503,6 @@ Sur le cycle du combustible, le CEA apporte notamment un soutien pour :
 - la caractérisation et le comportement à long terme des déchets ultimes ;
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 - le développement du projet de stockage des déchets radioactifs de haute et moyenne activité à vie longue dans le projet de Centre industriel de stockage géologique (Cigéo), ainsi que pour le projet de stockage de faible activité à vie longue ;
 
@@ -18975,7 +18533,6 @@ Les études de R&D pour le multirecyclage en REP ont été initiées, en 2019, 
 Dans l’objectif d’acquérir des éléments de démonstration concernant le multirecyclage du plutonium issu des combustibles usés MOX REP en réacteur à neutrons rapides (RNR), une irradiation dans un réacteur expérimental à neutrons rapides de tronçons d’aiguilles RNR chargées en Pu provenant d’un crayon MOX irradié en REP est en cours de préparation, en collaboration avec EDF. A la suite du déclenchement de la guerre en Ukraine par la Russie, la collaboration avec ROSATOM a été suspendue. En accord avec EDF et Orano, l’instruction de la possibilité de réaliser cette irradiation dans le réacteur japonais JOYO a débuté.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 467 -->
 
 Dans le cadre de sa participation au projet Nuward®[2], les études du CEA se concentrent sur les études de neutronique d’un cœur sans bore soluble et sur les études et essais de thermohydraulique du générateur de vapeur compact à plaques pour lesquels des premiers résultats ont été obtenus sur les boucles montées sur le site de Cadarache.
 
@@ -18998,7 +18555,6 @@ Concernant la neutronique, l’amélioration de la précision des calculs et la 
 Dans le domaine de la mécanique, le plan de travail pluriannuel d’un code de mécanique unifié «  de nouvelle génération » MANTA (intégrant nativement les formalismes implicites et explicites de la mécanique statique et dynamique) a été édité en 2022. Sur la base de ce document, un groupe de travail CEA-EDF-Framatome a instruit les différentes possibilités de mutualiser avec le code industriel d’EDF (Aster) et de co-développer certaines parties de MANTA.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 ##### Assainissement-démantèlement (69,05 M€)
 
@@ -19042,7 +18598,6 @@ Par rapport à la prévision en LFI, le CEA a dû réarticuler les dépenses aff
 [^3]: [3] Laboratoire équipé pour la manipulation ou le traitement de substances fortement radioactives.
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 469 -->
 
 #### SOUS-ACTION
 
@@ -19073,7 +18628,6 @@ Au niveau national, dans le cadre du plan de relance, le CEA participe activemen
 En 2022, les experts du CEA ont contribué aux travaux de structuration de la filière batteries dans le cadre du Comité stratégique de filière (CSF) Nouveaux systèmes énergétiques. À ce titre le CEA, en collaboration avec les fabricants nationaux de batteries, a construit une offre nationale de formation aux technologies du domaine. La concrétisation des IPCEI en 2022 a permis au CEA de renforcer ses partenariats stratégiques avec ACC, Solvay, SAFT et Umicore.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 Dans le domaine des batteries lithium-ion, les efforts du CEA portent sur le haut niveau de fiabilité et de sûreté, et les batteries gélifiées ou tout solide. Dans le cadre de la stratégie de reconquête industrielle et des projets de construction de gigafactory en Europe, le CEA travaille en étroite collaboration avec Saft sur des batteries Li-ion de 3 e génération plus sûres et durables. Parmi les options technologiques étudiées, la diminution de la teneur en cobalt à l’électrode positive et l’introduction de matériaux à base de silicium à l’électrode négative sont des pistes privilégiées. Un travail mené en collaboration avec Solvay depuis de nombreuses années a permis, de façon complémentaire aux avancées sur les matériaux d’électrode, la mise au point d’un procédé d’électrolyte gélifié qui permet des gains importants à la fois en facilité de mise en œuvre en supprimant le recours aux solvants, et en sûreté de fonctionnement. La durée de vie étant de premier ordre dans le calcul du coût et de l’empreinte environnementale, le CEA travaille également sur le recyclage et la capacité à fabriquer des électrodes à base de matériaux recyclés.
 
@@ -19096,7 +18650,6 @@ Concernant la diminution de la consommation énergétique et la réduction des �
 Concernant l’accroissement de l’efficacité énergétique, le CEA s’intéresse plus particulièrement aux secteurs de l’industrie et du bâtiment. Dans le secteur de l’industrie, le CEA travaille à la limitation des pertes thermiques, en particulier en améliorant les rendements de conversion des cycles thermodynamiques (cycles combinés, optimisation des points froids) et en valorisant les rejets thermiques sous forme de stockage thermique ou par conversion.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 471 -->
 
 Les activités du CEA dans le second domaine s’articulent autour :
 
@@ -19137,7 +18690,6 @@ Le projet StrategyCCUS a donné naissance à un nouveau projet H2020, PilotStrat
 [^3]: [3] Solid oxide fuel cells (SOFC).
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 En parallèle, dans le cadre du projet européen REX-CO2, l’IFPEN a contribué à l’élaboration d’un outil numérique d’aide à la décision pour la réutilisation de puits de production pétrolière et gazière en fin de vie en vue du stockage de CO2.
 
@@ -19166,7 +18718,6 @@ Le recyclage des métaux critiques utilisés dans la préparation des catalyseur
 Dans le domaine de la production de biocarburants avancés pour les transports routier et aérien, l’année 2022 a été marquée par l’implication d’IFPEN dans le projet BioTJet, au côté d’Élyse Énergy, Avril et de plusieurs industriels. L’objectif est de préparer l’implantation en France de la première industrielle de la technologie BioTfueL pour la production de Biojet à partir de biomasse non alimentaire. Le projet « Éthanol-To-Jet » a aussi été lancé, en partenariat avec Axens.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 473 -->
 
 Concernant la chimie biosourcée, des tests de performance à froid des équipements ont été réalisés sur le démonstrateur Biobutterfly, qui vise à produire du butadiène à partir d’éthanol issu de biomasse en remplacement du butadiène pétrochimique. Par ailleurs, en collaboration avec la filiale d’un grand groupe français, les équipes d’IFPEN ont finalisé le développement d’un procédé de transformation de sucre. Il permettra de produire une molécule biosourcée utilisée dans la fabrication de résines non-toxiques et durables pour le collage du bois.
 
@@ -19191,7 +18742,6 @@ Dans le domaine de l’hydrogène, les travaux visent l’évaluation d’une pa
 Enfin, Le 6 octobre 2022, à l’occasion de la première édition de la journée internationale de la géodiversité, proclamée par l’Unesco, le projet d’application mobile Rocknet d’IFPEN a fait l’objet d’une exposition au siège de l’organisation à Paris. L’application vise à faciliter l’accès du grand public aux connaissances géologiques. IFPEN et l’Unesco ont signé en 2020 un partenariat pour l’étude et la promotion de la géodiversité.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 - Recherche et innovation Mobilité durable
 
@@ -19214,7 +18764,6 @@ IFPEN a conçu, en collaboration avec la Fabrique de la logistique, l’outil «
 Enfin, les études d’Analyse de Cycle de Vie (ACV) prenant en compte les trois dimensions énergétique, environnementale et économique se sont généralisées. Les différents acteurs de la mobilité ont en effet besoin d’être éclairés sur l’impact des choix de technologies et de vecteurs énergétiques pour répondre aux évolutions des réglementations environnementales.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 475 -->
 
 - Recherche fondamentale transverse
 
@@ -19247,7 +18796,6 @@ L’année 2022 a été marquée essentiellement par :
 - Le classement à la 4e place du palmarès des écoles d’ingénieurs les plus engagées sur les enjeux de responsabilité sociétale dans le classement spécial RSE du label HappyIndex®AtSchool.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 - La signature de trois conventions dans le cadre de la chaire d’enseignement CarMa portée par IFP School : l’une avec le MIT, la seconde avec le CNRS et la 3e avec INRAE-AgroParisTech.
 
@@ -19260,7 +18808,6 @@ Pour identifier des opportunités de collaboration avec des PME ou jeunes entrep
 Enfin, grâce à un dispositif d’essaimage, IFPEN accompagne également ses salariés dans leur projet d’entreprise. En 2022, une salariée a été soutenue dans la création de SO SPONGE, une entreprise qui propose une solution de régulation de l’humidité dans les serres agricoles sans consommation d’énergie.
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 477 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -19333,10 +18880,8 @@ Enfin, grâce à un dispositif d’essaimage, IFPEN accompagne également ses sa
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Justification au premier euro mobilité durables Programme n° 190 479 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -19373,7 +18918,6 @@ La réduction des effectifs enregistrée en 2022 par rapport à l’effectif cib
 Par ailleurs le sous-effectif sur le périmètre hors plafond (-25) est lié au nombre d’alternants et contrats temporaires étrangers : compte tenu du volume important d’alternants de la promotion 2020/2021, il n’y a pas eu de promotion en 2021/2022. Ainsi le budget 2022, limité à 29,6 ETPT au lieu de 46 ETPT en autorisation, a été exécuté à 21 ETPT.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p480-t136 pages=480 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -19424,7 +18968,6 @@ Ainsi, au 31 décembre 2022, l’IRSN comptait 1716 ETP, contre 1 671 ETP au 
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 481 -->
 
 ## Opérateurs
 
@@ -19451,7 +18994,6 @@ L’IFPEN a déposé en 2022 près de 140 nouveaux brevets, dont une centaine da
 De nombreux partenariats sont noués avec les milieux industriels et académiques nationaux, européens et internationaux. IFPEN contribue à la création de richesse et d’emplois, en soutenant la compétitivité des acteurs industriels et en favorisant le développement économique des filières liées aux secteurs de la mobilité, de l’énergie et des éco-industries. La mise sur le marché de ses innovations se fait au travers de collaborations étroites avec des industriels et via les filiales de son groupe. Par ailleurs, IFPEN accompagne le développement de start-up et PME dans le cadre d’accords leur permettant de bénéficier de son savoir-faire technique et juridique.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p482-t149 pages=482 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -19483,7 +19025,6 @@ Les financements liés au programme 172 correspondent à des acomptes sur subven
 L’écart entre la prévision et l’exécution 2022 correspond à la réserve de 2,1 M€.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 483 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -19539,7 +19080,6 @@ Le compte de résultat peut être décomposé selon les éléments suivants :
 - les autres produits sont constitués à hauteur de 131 M€ par des ressources propres, en particulier par des redevances (43,3 M€), prestations et recherches collaboratives (40,9 M€), dividendes (36,8 M€), production immobilisée (6,1 M€), quote-part de subvention d’investissement (1,3 M€) et produits exceptionnels (2,1 M€) ;
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2022 -->
 
 - les dépenses de personnel correspondent à la masse salariale, charges sociales incluses, pour un montant de 146,6 M€. Le nombre d’ ETPT rémunérés en 2022 est de 1 732 (stable par rapport à 2021).
 
@@ -19591,7 +19131,6 @@ La trésorerie ressort à 22,5 M€ (dont 2,8 M€ de trésorerie à reverser 
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 485 -->
 
 <!-- tableau id=p485-t161 pages=485 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -19633,7 +19172,6 @@ En réponse à ces attentes et à ces enjeux et dans le cadre de son Contrat d�
 - Maintenir une expertise de qualité, en apportant un appui opérationnel aux autorités et aux pouvoirs publics, en contribuant à l’élaboration et au déploiement des politiques publiques ainsi qu’à la promotion des approches françaises de sûreté et de radioprotection auprès des homologues étrangers et notamment au sein du réseau ETSON ;
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2022 -->
 
 - Déployer la stratégie scientifique et conduire une recherche de haut niveau, en favorisant l’émergence de partenariats, en valorisant les plateformes expérimentales de l’Institut, en renforçant les liens avec le secteur académique ;
 
@@ -19675,7 +19213,6 @@ La subvention pour charge de service public allouée à l’IRSN au titre du pro
 L’IRSN bénéficie par ailleurs d’une taxe affectée versée par les exploitants d’installations nucléaires de base, plafonnée à 61,1 M€ en 2022, en baisse de 0,3 M€ par rapport à 2021[1].
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 487 -->
 
 La subvention pour charges de service public inscrite au programme 212 participe au financement des activités de l’Institut en matière de sûreté et de radioprotection des activités et installations de défense. Le montant alloué à l’IRSN en 2022 est de 4,2 M€, en augmentation de 0,1 M€ par rapport à 2021.
 
@@ -19712,7 +19249,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 [^1]: [1] Rendement de 61,4 M€, plafonné à 61,3 M€, avec 0,1 M€ remboursé à l’État
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p488-t141 pages=488 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -19760,7 +19296,6 @@ La capacité d’autofinancement, prévue lors du BI 2021 à 16,1 M€, s’él
 Les ressources, d’un montant global de 14,6 M€ comprenant la capacité d’autofinancement de 13,2 M€ prévoyaient par ailleurs au budget initial un financement de 10 M€ au titre du plan de relance, non exécuté en 2022 et décalé à 2023.
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 489 -->
 
 ##### Emplois
 
@@ -19802,7 +19337,6 @@ L’écart par rapport au budget initial s’explique par une augmentation de 1,
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p490-t130 pages=490 -->
 - **Unité** : (en milliers d'euros)
@@ -19863,7 +19397,6 @@ L’écart par rapport au budget initial s’explique par une augmentation de 1,
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2022 Recherche dans les domaines de l'énergie, du développement et de la Opérateurs mobilité durables Programme n° 190 491 -->
 
 <!-- tableau id=p491-t141 pages=491 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -19915,7 +19448,6 @@ Les recettes sont exécutées en retrait de 11,4 M€ par rapport au budget ini
 Les écarts entre budget et exécution sont limités concernant l’enveloppe de personnel.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 Opérateurs PLR 2022 -->
 
 Concernant le fonctionnement, en AE, le principal écart est lié au contrat pluriannuel Cabri, en sûreté radioprotection des installations (+22,4 M€). De même, en CP, l’exécution sur ce poste est en écart de +3,9 M€ (expertise et contrat Cabri en recherche).
 
@@ -19955,7 +19487,6 @@ Par ailleurs le sous-effectif sur le périmètre hors plafond (-25) est lié au 
 # PROGRAMME 192 : Recherche et enseignement supérieur en matière économique et industrielle
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -19978,7 +19509,6 @@ Les évaluations du CII identifient l’existence d’un effet positif de la dé
 - Le dispositif d’exonération fiscale et de cotisations sociales des « Jeunes entreprises innovantes » (JEI) a confirmé son attractivité en 2022 : le nombre de bénéficiaires du dispositif a plus que triplé, passant de 1 300 en 2004 à 4 580 en 2021 pour une dépense budgétaire en 2022 de 263,3 M€ (compensation de l’exonération de cotisation à la sécurité sociale). La loi de finances pour 2020 a prolongé le régime jusqu’au 31 décembre 2022 ; il a été prorogé jusqu’en 2025 par la loi de finances pour 2023. Les études économiques du dispositif JEI montrent qu’il atteint ses objectifs : inciter les jeunes entreprises à engager des dépenses de R&D, augmenter l’emploi des chercheurs et du personnel salarié associé à ces activités 4. L’indicateur de performance du programme montre que les entreprises bénéficiaires du statut de JEI connaissent une dynamique d’emploi très supérieure aux entreprises comparables qui ne touchent pas ces aides. En 2021, l’écart entre la dynamique d’emploi des JEI sur les 4 premières années d’existence et celle d’entreprises similaires est estimé à +78 % (+137 % en 2020). Par ailleurs, la Commission européenne a réalisé en 2014 un comparatif des dispositifs d’incitation fiscaux à la R&D et a classé la JEI en première position au niveau européen. En juin 2022, un rapport du Gouvernement3 confirme cet effet positif du dispositif sur l’activité économique, la JEI favorisant chez les entreprises bénéficiaires un accroissement de l’emploi, du salaire par tête et des dépenses de R&D. Le rapport souligne également que le dispositif entraîne un recours plus fort des entreprises aux aides à l’innovation de Bpifrance et au CIR. Il met en évidence que bénéficier des aides JEI favoriserait la dynamique de l’emploi, la croissance du salaire par tête et aussi la masse salariale (hors cotisations sociales patronales). Par ailleurs, en allégeant de 13 % les dépenses de main-d’œuvre qualifiée, le dispositif a un impact fort en termes d’emplois sur les JEI. Il conduit les entreprises bénéficiaires à accroître globalement leur effort de R&D d’un montant supérieur au coût du régime pour les finances publiques.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Bilan stratégique Programme n° 192 495 -->
 
 L’étude montre que le recours au dispositif JEI permet aux entreprises bénéficiaires d’accroître à la fois l’emploi salarié total et l’emploi salarié dédié à la R&D. Le dispositif JEI ne conduit pas à une hausse du salaire horaire mais augmente la masse salariale des entreprises.
 
@@ -20003,7 +19533,6 @@ Au-delà de ces actions de soutien à l’innovation, le programme a porté une 
 - l’École nationale supérieure de création industrielle (ENSCI - les Ateliers) a accueilli 359 élèves en 2022 dans ses deux principaux masters de formation en design industriel et design textile. Elle a continué de développer son activité de formation continue dans des masters spécialisés. En matière de recherche, elle a renforcé ses partenariats de recherche et notamment son activité au sein du centre de recherche en design (CRD) qu’elle a initié avec l’École nationale supérieure de Paris Saclay.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Bilan stratégique PLR 2022 -->
 
 Enfin, par le biais des dotations versées au Laboratoire national de métrologie et d’essais (LNE), le programme promeut des actions de transfert de connaissances du LNE vers l’industrie et participe à la compétitivité des entreprises en ayant un rôle majeur dans la définition de standards internationaux en matière de mesure. L’énergie et les nouveaux systèmes de communication ont été au cœur des préoccupations du réseau métrologie : analyse de la qualité des batteries au lithium, distribution de bio-méthane, bio-gaz et hydrogène. Par ailleurs, un brevet a été déposé pour les mesures de pression dynamique avec un nouvel outil développé en lien avec une PME  (le pycnomètre). Dans le domaine de la métrologie scientifique, plusieurs projets ont été finalisés en lien avec la feuille de route pour une nouvelle définition de la seconde. Les résultats de ces travaux placent le LNE au plus haut niveau sur la scène internationale.
 
@@ -20034,7 +19563,6 @@ Enfin, par le biais des dotations versées au Laboratoire national de métrologi
 ##### INDICATEUR 2.2 : Nombre de brevets déposés par an par les chefs de file bénéficiaires du Plan Nano2022
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 497 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -20079,7 +19607,6 @@ Sources des données : consolidation des informations apportées par les établ
 Mode de calcul : Publications scientifiques de rang « A » annuelles, rapportées au nombre de chercheurs compté en ETP (NB : un enseignant chercheur est compté comme 0,5 ETP recherche).
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -20128,7 +19655,6 @@ L’objectif 1 est associé à l’action « Organismes de formation supérieur
 L’activité de recherche des écoles placées sous tutelle du ministère de l’économie et des finances est largement orientée vers les préoccupations des entreprises, auxquelles elles entendent répondre par une démarche scientifique de haut niveau, se traduisant notamment par des publications de premier rang international. Ce modèle de recherche partenariale vise à développer dans les laboratoires des écoles des actions de recherche menées en étroite collaboration avec les entreprises dans un souci de transfert technologique, et permet ainsi d’allier la production de connaissances académiques et leur valorisation industrielle.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 499 -->
 
 Le financement de la recherche est ainsi assuré à quasi parité :
 
@@ -20159,7 +19685,6 @@ Le résultat pour 2022 ne peut être pas être estimé au moment de la rédactio
 L’excellent chiffre de taux d’emploi à 6 mois des ingénieurs et managers confirme la forte attractivité des métiers d’ingénieurs et de managers des entreprises.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Favoriser l'innovation par les entreprises
 
@@ -20216,7 +19741,6 @@ Il est a noter que l’échantillon considéré est restreint aux secteurs d’a
 L’objectif 2 porte sur l’innovation et l’intégration de nouvelles technologies dans les produits et les services délivrés par les entreprises qui constituent des garants de leur compétitivité dans un monde fortement concurrentiel. L’indicateur retenu valorise l’impact du régime d’exonération sociale des jeunes entreprises innovantes sur la dynamique d’emploi des entreprises bénéficiaires.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Objectifs et indicateurs de performance Programme n° 192 501 -->
 
 Pour rappel, les données nécessaires au calcul de cet indicateur, à savoir la liste des entreprises bénéficiant d’exonérations de charges sociales patronales au titre du statut de JEI fournie par l’Acoss, et la base de données Esane (Élaboration des statistiques annuelles d’entreprises) de l’Insee ne sont disponibles qu’avec un délai  : l’indicateur pour l’année N peut être calculé à l’été N+2. L’analyse porte donc sur les résultats de l’indicateur pour les années 2020 et 2021.
 
@@ -20227,7 +19751,6 @@ Pour l’année 2021, seul le résultat provisoire est estimé (78 %) et ne pou
 Pour 2022, le chiffre devrait s’établir autour des 350, la consolidation devant être obtenue mi -2023, le temps que les dépôts soient bien pris en compte par l’INPI. La cible pour les cinq ans du programme 2018-2022 s’établissait à 2  000 brevets. Bien que le résultat final s’établisse plutôt autour de 1 700, le résultat est plus que satisfaisant, en tenant compte de l’impact de la crise COVID-19. Il est plutôt remarquable que pour des thématiques aussi précises d’innovation dans un domaine – la microélectronique – déjà très breveté, le nombre de dépôts par an se maintienne et se stabilise à ce niveau.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -20270,7 +19793,6 @@ Pour 2022, le chiffre devrait s’établir autour des 350, la consolidation deva
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 503 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -20305,7 +19827,6 @@ Pour 2022, le chiffre devrait s’établir autour des 350, la consolidation deva
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p504-t222 pages=504 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -20339,7 +19860,6 @@ Pour 2022, le chiffre devrait s’établir autour des 350, la consolidation deva
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 505 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -20382,7 +19902,6 @@ Pour 2022, le chiffre devrait s’établir autour des 350, la consolidation deva
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p506-t136 pages=506 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -20422,7 +19941,6 @@ Pour 2022, le chiffre devrait s’établir autour des 350, la consolidation deva
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Présentation des crédits et des dépenses fiscales Programme n° 192 507 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -20452,7 +19970,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -20493,7 +20010,6 @@ En projet de loi de finances pour 2022, les crédits du programme 192 s’éleva
 Aucun amendement parlementaire n’ayant modifié ces montants lors de l’examen du PLF au Parlement, ce sont aussi ceux de la LFI.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 509 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -20546,7 +20062,6 @@ Ils ont tous été versés sur le fonds de concours rattaché au programme 192, 
 [^1]: 1 En application du protocole « carrières et rémunérations » signé le 12 octobre 2020 à Matignon par trois syndicats (SNPTES, Sgen-CFDT et Unsa), 2 000 promotions de maîtres de conférences comme professeurs des universités doivent avoir lieu jusqu’en 2025.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 Depuis le 2 janvier 2020, le financement du soutien accordé par l’État au volet national du programme Nano2022 est assuré en partie à partir des crédits du programme d’investissements d’avenir (PIA). Dans ce cadre, la Caisse des dépôts et consignations (CDC) opérateur désigné, procède au reversement de ces crédits par tranches annuelles au programme 192, via un fonds de concours rattaché à ce programme. C’est la convention État – Bpifrance signée le 25 février 2019 qui régit les versements du Fonds pour l’innovation et l’industrie pour le plan Nano 2022.
 
@@ -20565,7 +20080,6 @@ Les crédits du fonds de concours rattaché au P192 et dédié au plan Nano 2022
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 511 -->
 
 ### Dépenses pluriannuelles
 
@@ -20590,7 +20104,6 @@ Les crédits du fonds de concours rattaché au P192 et dédié au plan Nano 2022
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p512-t164 pages=512 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -20624,7 +20137,6 @@ Les crédits du fonds de concours rattaché au P192 et dédié au plan Nano 2022
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 513 -->
 
 Les engagements sur années antérieures non couverts par des paiements au 31/12/2022 s’élèvent à 359 941 023 €, soit une légère hausse de 3,7 % par rapport aux engagements non couverts par des paiements au 31/12/2021, qui s’élevaient à 347 224 956 €.
 
@@ -20643,7 +20155,6 @@ Au total, on a : 784  M€ = 731,5 M€ + 52,5 M€.
 Le solde des crédits non consommés au 31/12/2022 s’élève à 1,6 M€ en AE et 180,2 M€ en CP.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -20688,7 +20199,6 @@ L’action n° 1 représente 4 058 ETPT rémunérés par les établissements 
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 515 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -20722,7 +20232,6 @@ S’agissant du GENES, les dépenses destinées aux bourses sociales des élève
 Enfin, une subvention de 200 000 € a été versée au GIP « Grande école du numérique » (GEN). Par arrêté du 21 octobre 2021, le GIP GEN est actuellement à durée indéterminée. Il a pour objectif de répondre aux besoins d’emplois dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des personnes éloignées de l’emploi et de la formation, en particulier des jeunes, des femmes et des publics issus des quartiers prioritaires de la politique de la ville. Pour son fonctionnement, la GEN bénéficie d’une subvention de trois ministères (trois fois 200  000 €), le ministère chargé de l’emploi, le ministère chargé de l’éducation et de la jeunesse et le ministère de l’économie, des finances et de la souveraineté industrielle et numérique. En 2022, la GEN a continué la réalisation de sa feuille de route : appel à projets innovation, appel à labellisation de formations, mise en place d’un observatoire national de l’offre de formation au numérique (GEN-SCAN).
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -20759,7 +20268,6 @@ L’action 2 « Soutien et diffusion de l’innovation technologique » vise �
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 517 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -20792,7 +20300,6 @@ Les dépenses d’opérations financières de la catégorie 72 (dotations en fon
 L’écart avec la LFI est lié à la réserve de précaution, d’une part, et à un redéploiement entre les trois enveloppes de crédits disponibles du LNE, les crédits d’intervention (T6) et de la dotation en fonds propres (T7) ayant été légèrement diminués au profit de la SCSP, d’autre part.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p518-t178 pages=518 -->
 - **Titre** : ACTION 03 – Soutien de la recherche industrielle stratégique
@@ -20824,7 +20331,6 @@ L’action 3 porte les dépenses des dispositifs du FCE (fonds de compétitivit�
 L’action 3 (dépenses cumulées d’intervention et de fonctionnement) fait apparaître une consommation d’autorisations d’engagement de 171 759 152 € (une fois neutralisés 52 498 862 € de retraits d’AE engagées les années antérieures à 2022) et de crédits de paiements de 110 384 223 €. L’écart entre les crédits ouverts sur l’action 3 en LFI et les crédits consommés est lié à la réserve de précaution, aux reports, à un transfert entrant de crédits et à l’ouverture de fonds de concours dont le détail figure ci-dessus. En autorisations d’engagement (données nettes CHORUS), ce montant est inférieur de 52 498 862 € au montant effectif des engagements de l’État réalisés au cours de l’exercice 2022. Cet écart s’explique par des mouvements sur des engagements juridiques des années antérieures (retraits d’AE) qui viennent minorer la consommation CHORUS.
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 519 -->
 
 Pour déterminer la consommation effective, il convient d’effectuer les retraitements suivants :
 
@@ -20866,14 +20372,12 @@ L’action 3 porte les dépenses des dispositifs suivants :
 - L’appel à projets « régime d’appui aux PME pour l’innovation duale – RAPID » a conduit à la consommation de -1,3 M€ en consommation nette Chorus d’AE (retraits sur engagements des années antérieures), correspondant à une consommation effective nulle, et à une consommation de 551 k€ en CP. Ce dispositif spécifiquement consacré au financement des projets de recherche industrielle ou de développement expérimental à fort potentiel technologique sur les marchés militaire et civil a été rattaché en totalité au ministère des armées en 2021. Quelques restes à payer sont restés à la DGE, en accord avec le ministère des armées, et ont donné lieu au versement de 551 k€ en CP en 2022.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 D’autres projets du FCE ont fait l’objet de paiements de restes à payer en 2022, pour un montant total de 9,3 M€. Parmi ceux-ci, les projets ECSEL en cours ont notamment fait l’objet de paiements à hauteur de 510 k€, pour deux projets ECSEL PRIOME et TARANTO dans le cadre de Nano 2017. Les paiements réalisés au titre des clusters Eurêka (hors Nano) se sont élevés à 2,8 M€. En 2022, le programme a payé 5 M€ de CP pour le plan Batteries, afin d’achever la couverture de l’engagement de 15 M€ intervenu sur le programme, qui a permis de démarrer en 2020 le projet ACC [1] dans le cadre du projet important d’intérêt européen commun (PIIEC) lié aux Batteries. Outre la gigafactory d’ACC à Douvrin, les PIIEC batteries ont permis de soutenir trois acteurs français sur les matériaux de spécialité pour les batteries – Arkema, Solvay et Carbone Savoie. Au total, « l’Alliance des batteries » regroupe désormais 63 projets industriels dans 12 États membres, représentant 20 milliards d’euros d’investissements.
 
 \1. « Automotive Cells Company », co-entreprise créée par PSA et Saft, filiale de Total.
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 521 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -20937,7 +20441,6 @@ D’autres projets du FCE ont fait l’objet de paiements de restes à payer en 
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -20958,7 +20461,6 @@ D’autres projets du FCE ont fait l’objet de paiements de restes à payer en 
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Justification au premier euro Programme n° 192 523 -->
 
 <!-- tableau id=p523-t114 pages=523 -->
 | Opérateur Réalisation 2021 Prévision 2022 Réalisation2022 | ETPT rémunérés par ce programme ou d'autres | ETPT rémunérés par les opérateurs | ETPT rémunérés par les opérateurs | ETPT rémunérés par les opérateurs | ETPT rémunérés par les opérateurs | ETPT rémunérés par d'autres collectivités |
@@ -21003,7 +20505,6 @@ Le schéma d’emploi opérateurs, fixé à +6 ETP en LFI 2022 (dont +3 ETP po
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -21032,7 +20533,6 @@ L’ ENSAE – ENSAI Formation Continue forme près de 1 200 stagiaires par an 
 [^1]: [1] « massive open online course » en anglais = formation en ligne ouverte à tous
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 525 -->
 
 ##### Principaux axes stratégiques de développement
 
@@ -21069,7 +20569,6 @@ L’ENSAE est membre du l’établissement expérimental « Institut polytechni
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -21124,7 +20623,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 527 -->
 
 <!-- tableau id=p527-t144 pages=527 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -21191,7 +20689,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p528-t164 pages=528 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21248,7 +20745,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 529 -->
 
 #### OPÉRATEUR Groupe Mines Télécom
 
@@ -21279,7 +20775,6 @@ Elles proposent des formations au diplôme national de master, le plus souvent e
 La dimension internationale des écoles est très importante, tant par le nombre d’élèves étrangers en formation diplômante (23 %) ou en séjour long, que par la durée des périodes passées à l’étranger. De nombreux partenariats avec des universités et instituts prestigieux ont été développés dans tous les continents.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 Les écoles sont par ailleurs pionnières dans le développement de la formation en alternance  ;elles proposent de nombreuses formations d’ingénieur sous statut salarié (20 spécialités en apprentissage, 19 en formation continue diplômante et 2 formations sous statut de fonctionnaire). Plus de 29 % des ingénieurs et managers diplômés par les écoles en sont issus.
 
@@ -21302,7 +20797,6 @@ Les écoles, avec, l’association ARMINES comme partenaire stratégique, sont t
 Les écoles du groupe participent à de nombreux pôles de compétitivité à vocation mondiale. Elles sont également très impliquées dans le programme cadre de recherche et de développement technologique Horizon 2020 de l’Union européenne. Il faut noter quelques succès remportés dans l’obtention des très sélectives bourses ERC (conseil européen de recherche).
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 531 -->
 
 ##### Soutien à la création d’entreprise
 
@@ -21369,10 +20863,8 @@ L’IMT a adopté fin 2022 une nouvelle stratégie d’ensemble, précisant son 
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 533 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -21427,7 +20919,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p534-t144 pages=534 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -21492,7 +20983,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 535 -->
 
 <!-- tableau id=p535-t162 pages=535 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -21551,7 +21041,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR LNE - Laboratoire national de métrologie et d'essais
 
@@ -21580,7 +21069,6 @@ La rationalisation des achats se poursuit, notamment au travers d’un suivi str
 Concernant la politique immobilière, et conformément à son schéma pluriannuel de stratégie immobilière (SPSI), le LNE a engagé en 2022 pour 4,8 M€ les importants travaux d’isolation prévus de quatre de ses bâtiments les plus mal isolés (site de Trappes), sur financement France Relance. Ces travaux seront achevés fin 2023. Le LNE a également conduit des opérations de rénovation de ses locaux ou de ses installations techniques à hauteur de 2,5  M€ en 2022, hors France Relance, financées sur ressources propres. Parmi ces opérations, dans le cadre du développement de l’autoconsommation, on peut signaler le développement des ombrières photovoltaïques pour le rechargement des véhicules électriques.
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 537 -->
 
 <!-- tableau id=p537-t149 pages=537 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -21609,7 +21097,6 @@ Concernant la politique immobilière, et conformément à son schéma pluriannue
 L’écart entre la réalisation 2022 et la LFI 2022 s’explique par la réserve de précaution.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -21659,7 +21146,6 @@ Avertissement Le compte financier a été certifié par le Commissaire aux compt
 L’établissement enregistre un résultat net bénéficiaire de 1,3 M€ en dépit de la très forte augmentation des prix de l’énergie. Les charges de fonctionnement se sont révélées sensiblement inférieures aux prévisions, en particulier les charges de sous-traitance d’études et les achats de fournitures. La subvention de l’État est supérieure aux prévisions (+57 k€), bien que la réserve de précaution ait été supérieure (+179 k€) à celle anticipée par le LNE dans son budget initial, principalement en raison de l’intégration en exécution de la subvention annuelle du ministère chargé de la recherche (67 k€) et d’une subvention exceptionnelle versée aux employeurs d’apprentis (181 k€).
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2022 Recherche et enseignement supérieur en matière économique et industrielle Opérateurs Programme n° 192 539 -->
 
 Le financement de l’actif par l’État concerne principalement la subvention d’investissement comptabilisée dans le compte 10413. La prévision 2022 prévoyait également des crédits du Plan de relance et du Plan national quantique, qui n’ont pas été attribués.
 
@@ -21714,7 +21200,6 @@ La trésorerie finale est supérieure aux prévisions, les engagements de projet
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 Opérateurs PLR 2022 -->
 
 Les effectifs sont en retrait par rapport aux prévisions en raison des tensions persistantes sur le marché de l’emploi sur les profils d’expertise et du gel des recrutements au second semestre au regard de la hausse des dépenses sur le budget de fonctionnement. L’impact de la crise énergétique sur les dépenses de fonctionnement a en effet conduit la direction du LNE à différer les recrutements afin de préserver l’équilibre financier de l’établissement.
 
@@ -21731,7 +21216,6 @@ A noter que dans le PAP, les contrats d’apprentissage avaient été indiqués 
 # PROGRAMME 191 : Recherche duale (civile et militaire)
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Recherche duale (civile et militaire) Programme n° 191 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -21768,7 +21252,6 @@ En ce qui concerne le CEA, les orientations ont été maintenues et les recherch
 ##### INDICATEUR 1.1 : Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Recherche duale (civile et militaire) Programme n° 191 543 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -21803,7 +21286,6 @@ Pour le CNES, les montants des projets labellisés « Sécurité et Défense �
 Pour l’année 2022, les crédits de recherche duale du programme 191 ont été pris en charge par le plan de relance de l’économie (programme 363) qui porte un projet ambitieux pour le domaine spatial et la recherche duale. L’indicateur n’est donc pas calculé en 2022.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Recherche duale (civile et militaire) Programme n° 191 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -21848,7 +21330,6 @@ Pour l’année 2022, les crédits de recherche duale du programme 191 ont été
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Recherche duale (civile et militaire) Programme n° 191 545 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -21871,7 +21352,6 @@ Pour l’année 2022, les crédits de recherche duale du programme 191 ont été
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -21913,7 +21393,6 @@ L’ensemble des tableaux ci-dessous présentent les montants prévus et consomm
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 547 -->
 
 <!-- tableau id=p547-t150 pages=547 -->
 - **Titre** : ECHEANCIERS DES PAIEMENTS (EN M€)
@@ -21936,7 +21415,6 @@ L’ensemble des tableaux ci-dessous présentent les montants prévus et consomm
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p548-t164 pages=548 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -21970,7 +21448,6 @@ L’ensemble des tableaux ci-dessous présentent les montants prévus et consomm
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 549 -->
 
 ### Justification par action
 
@@ -22017,7 +21494,6 @@ Pour le volet NRBC-E :
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2022 -->
 
 ##### SYNTHÈSE ACTION 01
 
@@ -22062,7 +21538,6 @@ Cette action en recherche duale concerne des recherches réalisées par le CEA s
 - photonique.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 551 -->
 
 Dans le domaine de la cybersécurité, les principaux résultats et faits marquants obtenus en 2022 sont :
 
@@ -22099,7 +21574,6 @@ Les principaux résultats dans le domaine des composants, des technologies quant
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p552-t136 pages=552 -->
 - **Titre** : ENGAGEMENTS ET ÉCHÉANCIERS DE PAIEMENT (EN M€)
@@ -22141,7 +21615,6 @@ En 2022, la participation de l’État dans le cadre de cette action a permis no
 - MUSIS/CSO : le programme MUltinational Space-based Imaging System (MUSIS) est le programme de la défense française destiné à fournir une capacité multi-capteur d’observation de la Terre (optique, radar), dont la composante spatiale optique (CSO) est à la charge de la France. Les travaux se sont poursuivis en 2022, avec notamment la revue d’aptitude en vol de CSO3 ;
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 553 -->
 
 - CERES : le programme CapacitE de Renseignement Électromagnétique (ROEM) Spatiale (CERES), est destiné au renseignement sur les communications et sur les radars. Les travaux menés par le CNES dans le cadre de ce programme auront des retombées pour les futurs programmes civils, ce qui illustre parfaitement l’aspect dual des travaux menés. Le projet s’est achevé en 2022 avec la revue de recette en vol ;
 
@@ -22167,7 +21640,6 @@ Par ailleurs, un grand nombre d’études de R&T dans le domaine des systèmes o
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2022 -->
 
 ##### SYNTHÈSE ACTION 03
 
@@ -22207,7 +21679,6 @@ L’ensemble des actions relevant du P191 ont été financées au titre du Plan 
 Cette action en recherche duale concerne des recherches réalisées par le CEA. Elle comporte un volet du programme interministériel de R&D NRBC-E, et cible par ailleurs des recherches pour la réalisation de systèmes énergétiques embarqués.
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Recherche duale (civile et militaire) Programme n° 191 555 -->
 
 Concernant la thématique « Systèmes énergétiques pour l’embarqué » :
 
@@ -22248,7 +21719,6 @@ Pour le volet NRBC-E, les faits marquants sont les suivants :
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Recherche duale (civile et militaire) Programme n° 191 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p556-t172 pages=556 -->
 - **Titre** : ENGAGEMENTS ET ÉCHÉANCIERS DE PAIEMENT (EN M€)
@@ -22269,7 +21739,6 @@ L’ensemble des actions relevant du P191 ont été financées au titre du Plan 
 # PROGRAMME 142 : Enseignement supérieur et recherche agricoles
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Enseignement supérieur et recherche agricoles Programme n° 142 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -22300,7 +21769,6 @@ La priorité est donnée à la réussite des élèves et étudiants, à leur ins
 ##### L’enseignement supérieur agricole a connu des évolutions importantes en 2022 avec l’organisation sur le plateau de Saclay de la première rentrée d’AgroParisTech, composante de l’université de rang international Paris-Saclay, dans un
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Bilan stratégique Programme n° 142 559 -->
 
 campus de plus de 65 000 m² aux meilleurs standards pédagogiques et scientifiques. Par ailleurs, AgroSup Dion a rejoint l’Institut Agro, issu du rapprochement précédent d’AgroCampus Ouest, de Montpellier SupAgro. L’Institut Agro est ainsi composé d’écoles fortement ancrées dans les territoires et en lien avec les filières, devenues respectivement l’Institut Agro Rennes-Angers, l’Institut Agro Dijon et l’Institut Agro Montpellier. Enfin, la nouvelle école vétérinaire privée d’intérêt général UniLaSalle à Rouen a organisé sa première rentrée.
 
@@ -22329,7 +21797,6 @@ L’ensemble de ces efforts se traduit, encore une fois en 2022, par des indicat
 ##### INDICATEUR 3.1 : Nombre d’opérations collectives portées par INRAE mobilisant une expertise scientifique en appui aux politiques publiques par an
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Enseignement supérieur et recherche agricoles Programme n° 142 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -22375,7 +21842,6 @@ Ces résultats d’un niveau élevé sont en progression sensible par rapport à
 Outre la qualité reconnue des formations, de tels résultats s’expliquent par la politique développée par les écoles, consistant à donner une place importante aux stages en entreprises et à l’organisation de sessions de préparation à l’emploi en dernière année.
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement supérieur et recherche agricoles Programme n° 142 561 -->
 
 #### OBJECTIF 2 – Organiser les formations dans des conditions optimales de coût et de qualité de service
 
@@ -22412,7 +21878,6 @@ Le DGER finalise ses travaux d’élaboration d’un nouvel indicateur de dépen
 Pour mémoire, l’indicateur s’établissait à 13 774 € en 2020 pour les cursus de référence, en baisse par rapport à l’année précédente. Cette évolution s’explique par l’augmentation importante des effectifs (+5,6 %) qui est supérieure à l’augmentation des subventions pour charges de service public des établissements du fait d’un soutien exceptionnel dans le contexte de crise lié à la Covid-19 et celui lié à la masse salariale (glissement vieillesse-technicité).
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Enseignement supérieur et recherche agricoles Programme n° 142 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF
 
@@ -22458,7 +21923,6 @@ Par ailleurs, l’année 2022 a vu démarrer trois nouvelles opérations qui dev
 S’agissant du second sous-indicateur sur les dispositifs pérennes en appui aux politiques publiques, un onzième dispositif sur la dérive de pulvérisation a été validé en 2022, en association avec la direction générale de l’alimentation (DGAL) du ministère de l’Agriculture et de la Souveraineté alimentaire. Ce dispositif a pour objectif d’expertiser les techniques et moyens permettant de diminuer la dérive de pulvérisation des produits phytopharmaceutiques. Les travaux se poursuivent sur d’autres missions candidates à des dispositifs pérennes, comme la thématique de gestion des ressources génétiques forestières, le système d’information des fermes DEPHY (AgroSyst), la conservation des ressources génétiques végétales, les incendies de forêts, la surveillance des tiques, etc.
 
 <!-- p. 563 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 563 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -22497,7 +21961,6 @@ S’agissant du second sous-indicateur sur les dispositifs pérennes en appui au
 <!-- /tableau -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -22528,7 +21991,6 @@ S’agissant du second sous-indicateur sur les dispositifs pérennes en appui au
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 565 -->
 
 <!-- tableau id=p565-t222 pages=565 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -22567,7 +22029,6 @@ S’agissant du second sous-indicateur sur les dispositifs pérennes en appui au
 <!-- /tableau -->
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p566-t136 pages=566 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -22618,7 +22079,6 @@ S’agissant du second sous-indicateur sur les dispositifs pérennes en appui au
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement supérieur et recherche agricoles Programme n° 142 567 -->
 
 <!-- tableau id=p567-t136 pages=567 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -22629,7 +22089,6 @@ S’agissant du second sous-indicateur sur les dispositifs pérennes en appui au
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Enseignement supérieur et recherche agricoles Programme n° 142 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -22666,7 +22125,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 569 -->
 
 ## Justification au premier euro
 
@@ -22713,7 +22171,6 @@ Les mouvements réglementaires intervenus en gestion sont les suivants :
 - 979 000 € en provenance du programme 150 « Formations supérieures et recherche universitaire », au titre du financement des mesures reconventionnelles 2022 issues de la loi de programmation de la recherche d’application.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 - Arrêté du 25 octobre 2022 portant répartition de crédits :
 
@@ -22768,7 +22225,6 @@ Une annulation de crédits a été opérée sur la réserve de précaution (HT2)
 Ces crédits ont été ré-ouverts par la LFR n° 2022-1157 du 16 août 2022, en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas. Ces ouvertures ont été ensuite gelées, portant le niveau de la mise en réserve (HT2) à 6 210 381 € en AE et à 5 838 954 M€ en CP, soit les montants initialement prévus dans le DRICE. Une annulation partielle a été effectuée en fin de gestion à hauteur de 741 767 € en AE et 741 768 € en CP.
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 571 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -22816,7 +22272,6 @@ Le plafond d’emplois du programme 142 « Enseignement supérieur et recherche
 <!-- /tableau -->
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 Le programme 142 réalise un schéma d’emplois de +16 ETP conforme à la programmation. Ces créations d’emplois sont destinées à renforcer les moyens pédagogiques (enseignants-chercheurs, chargés d’enseignement, ingénieurs de recherche et ingénieurs d’études) au sein des écoles nationales vétérinaires.
 
@@ -22869,7 +22324,6 @@ Les effectifs en ETP au 31/12/2022 correspondent aux seuls moyens permanents.
 L’action 02 comprend les chefs de projet et les doctorants en « Formation complémentaire par la recherche » (FCPR) et les ETPT consacrés à la convention de coopération territoriale « Alliance Agreenium ».
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 573 -->
 
 <!-- tableau id=p573-t136 pages=573 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -22944,7 +22398,6 @@ Les allocations de retour à l’emploi ont concerné 127 agents pour un montant
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 En 2022, le montant total des dépenses de personnel (hors CAS pensions) est de 157,72  M€, soit une augmentation de +2,66 % par rapport à l’exécution 2021 retraitée.
 
@@ -22965,7 +22418,6 @@ La glissement vieillesse-technicité (GVT) « solde » sur les dépenses de ma
 <!-- /tableau -->
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 575 -->
 
 <!-- tableau id=p575-t161 pages=575 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -22990,7 +22442,6 @@ En 2022, les mesures catégorielles représentent pour le programme 142 une dép
 - des orientations ministérielles communes pour l’ensemble des programmes portant des dépenses de personnel (programmes 142, 143, 206 et 215), notamment l’accompagnement des parcours professionnels via deux plans de requalification (catégorie C vers catégorie B et catégorie B vers catégorie A).
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -23009,7 +22460,6 @@ En 2022, les mesures catégorielles représentent pour le programme 142 une dép
 Au titre du CPER 2015-2020, 200 000 € en CP ont été alloués à l’École nationale supérieure de paysage (ENSP) de Versailles.
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 577 -->
 
 <!-- tableau id=p577-t164 pages=577 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -23043,12 +22493,10 @@ Au titre du CPER 2015-2020, 200 000 € en CP ont été alloués à l’École
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 Le montant de 10 869 978 € d’AE non couverts par des CP au 31 décembre 2022 correspond à la gestion pluriannuelle des investissements de mise en sécurité et d’accessibilité ainsi que de mise à niveau des outils numériques pour assurer la continuité pédagogique dont 4,1 M€ pour l’Institut Agro pour la rénovation de ses sites d’Angers, Clermont, Dijon, Florac, Montpellier et Rennes.
 
 <!-- p. 579 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 579 -->
 
 ### Justification par action
 
@@ -23094,7 +22542,6 @@ Ces crédits correspondent aux frais de gestion versés aux CROUS dans le cadre 
 Ces dépenses concernent principalement le paiement de la licence nationale d’abonnement aux revues de l’éditeur ELSEVIER à l’agence bibliographique de l’enseignement supérieur (ABES) pour le compte de 5 établissements pour un montant de 242 k€. Elle a pour objet de permettre, dans le cadre d’une licence nationale, l’accès aux établissements d’enseignement supérieur et de recherche français dans la plupart des revues scientifiques.
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : 45 059 110 € en AE et en CP
 
@@ -23141,7 +22588,6 @@ Le ministère chargé de l’agriculture, tout comme celui en charge de l’ense
 Le nombre de bénéficiaires des bourses sur critères sociaux et des aides d’urgence, pour l’année universitaire 2021/2022, s’élève à 3 460 étudiants. Pour l’année 2022/2023, les prévisions des différents CROUS tablent sur un effectif boursier de 3 700 étudiants. 50 % d’entre eux sont à l’échelon 0bis (exonération de frais d’inscription, de sécurité sociale et versement de 1 032 € de bourse) et plus de 20 % ont touché plus de 3 900 € (échelons 4 à 7).
 
 <!-- p. 581 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 581 -->
 
 \2. Les bourses de coopération internationale : 676 762 € en AE et en CP
 
@@ -23178,7 +22624,6 @@ DOTATIONS EN FONDS PROPRES 22 454 925 € en AE et 17 935 262 € en CP
 Ces crédits ont principalement permis d’engager des travaux de mise en sécurité (sécurisation des campus, réhabilitation de bâtiments, électricité, alarmes incendie), de mise aux normes sanitaires (réseaux d’assainissement notamment), d’accessibilité dans les établissements ou d’infrastructure numérique afin d’assurer la continuité des enseignements.
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 ##### Investissements des établissements d’enseignement supérieur publics CPER : 11 770 625 € en AE et 11 741 150 € en CP
 
@@ -23222,7 +22667,6 @@ Par ailleurs, 88 560 000 € d’AE ont été reportés de 2021 sur 2022 pour
 <!-- /tableau -->
 
 <!-- p. 583 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 583 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -23259,7 +22703,6 @@ La dotation versée en 2022 a permis :
 Des éléments complémentaires figurent dans la partie « Opérateurs » (ACTA/ACTIA) de ce rapport annuel de performance.
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Enseignement supérieur et recherche agricoles Programme n° 142 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -23309,7 +22752,6 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » (ACT
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Justification au premier euro Programme n° 142 585 -->
 
 Les données relatives à la réalisation 2022 des emplois des écoles d’enseignement supérieur agricole et vétérinaire ne sont pas encore stabilisées. A titre transitoire, les données de la réalisation 2021 sont maintenues pour la réalisation 2022.
 
@@ -23342,7 +22784,6 @@ Les données relatives à la réalisation 2022 des emplois des écoles d’ensei
 <!-- /tableau -->
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -23361,7 +22802,6 @@ Les deux associations bénéficient chacune d’un nouveau contrat d’objectif 
 Le ministère souhaite rationaliser les réseaux existants, renforcer l’excellence de la recherche effectuée dans les instituts et centres techniques et développer leurs liens avec la recherche et la formation. À cet effet, en application de la loi n° 2006-11 du 5 janvier 2006 d’orientation agricole, le ministère a élaboré une procédure de qualification des instituts et centres techniques (la qualification de l’ACTA et de l’ACTIA, renouvelée en 2018 pour une période de 5 ans est en cours de renouvellement) et promeut de nouvelles formes de partenariat avec les organismes de recherche et d’enseignement supérieur (unités mixtes technologiques et réseaux mixtes technologiques).
 
 <!-- p. 587 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 587 -->
 
 <!-- tableau id=p587-t149 pages=587 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -23412,7 +22852,6 @@ Par ailleurs, les actions d’accompagnement suivantes au titre de 2022 et de so
 - animation du réseau national d’expertise scientifique et technique sur les sols (RNEST)
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2022 -->
 
 Enfin, des versements au titre de restant dû sur des projets antérieurs de recherche technologique, d’innovation et de partenariat sont venus compléter le transfert vers l’ACTA de 155 473 €.
 
@@ -23460,7 +22899,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 589 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 589 -->
 
 <!-- tableau id=p589-t141 pages=589 -->
 - **Titre** : TRÉSORERIE
@@ -23507,7 +22945,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Les dix établissements publics d’enseignement supérieur agricole placés sous la tutelle du ministère chargé de l’agriculture sont des établissements d’enseignement supérieur au sens des articles L. 123-1 et suivants du code de l’éducation. Ils exercent des missions d’enseignement et de recherche dans les domaines de la formation d’ingénieurs en sciences et techniques agronomiques, environnementales, agroalimentaires, horticoles et forestières, de vétérinaires, de paysagistes, de cadres spécialisés, d’enseignants, de chercheurs prévues à l’article L812-1 du code rural et de la pèche maritime.
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2022 -->
 
 En 2022-2023, les effectifs d’étudiants dans les cursus de référence des établissements d’enseignement supérieur agricole publics étaient de 5 507 ingénieurs, 3 484 vétérinaires et 233 paysagistes, soit 9 124 étudiants, alternants et élèves fonctionnaires (IAE). Ces établissements publics accueillent d’ores et déjà plus d’étudiants que la cible 2025 qui était fixée à 8 900 pour tenir compte de la démographie de la population étudiante.
 
@@ -23546,7 +22983,6 @@ Les établissements d’enseignement supérieur agricole publics, énumérés à
 Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « Enseignement supérieur » du programme 142. Cette action permet de soutenir leur fonctionnement ainsi que leurs investissements. Par ailleurs, les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche : ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées à des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR) ; ces subventions sont inscrites sur l’action 2, « Développement et transfert de technologie ».
 
 <!-- p. 591 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 591 -->
 
 <!-- tableau id=p591-t149 pages=591-592 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -23621,7 +23057,6 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 <!-- /tableau -->
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2022 -->
 
 - Pour le programme 206, concernant les Écoles d’enseignement supérieur agricole et vétérinaire (ENSV, ENVT et ONIRIS) ont conclu diverses conventions imputées en transfert pour un montant total de 2,78 M€ en AE et 2,29 M€ en CP. Elles se répartissent principalement ainsi :
 
@@ -23638,7 +23073,6 @@ Les établissements publics d’enseignement supérieur sont principalement fina
 - Pour le programme 215, concernant les différents établissements d’enseignement et de recherche, il s’agit essentiellement d’une participation du ministère aux frais de fonctionnement immobilier (essentiellement fluides) ou à l’organisation de formations.
 
 <!-- p. 593 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 593 -->
 
 - Pour le programme 143, concernant les Écoles d’enseignement supérieur agricole et vétérinaire, au-delà des actions mises en œuvre, dans le cadre du dispositif national d’appui à l’enseignement agricole technique (3 344 404 €), différents autres travaux ont été menés, notamment en lien avec la réforme de l’apprentissage et le plan « Enseigner à produire autrement 2 ».
 
@@ -23686,7 +23120,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p594-t141 pages=594 -->
 - **Titre** : TRÉSORERIE
@@ -23740,7 +23173,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 595 -->
-<!-- entete-page: PLR 2022 Enseignement supérieur et recherche agricoles Opérateurs Programme n° 142 595 -->
 
 <!-- tableau id=p595-t141 pages=595 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -23794,7 +23226,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Enseignement supérieur et recherche agricoles Programme n° 142 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p596-t136 pages=596 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

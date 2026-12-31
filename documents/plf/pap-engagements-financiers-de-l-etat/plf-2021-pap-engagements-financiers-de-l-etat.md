@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -166,7 +165,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Engagements financiers de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -187,7 +185,6 @@ Le programme 344 « Fonds de soutien relatif aux prêts et contrats financiers 
 Enfin, un programme de la mission n'est pas doté de crédits pour l’année 2021. Le programme 338 « Augmentation de capital de la banque européenne d’investissement » a été créé en 2013 pour porter la participation de la France à l’augmentation de capital de la Banque européenne d’investissement (BEI), qui constituait l’une des mesures phares du Pacte européen pour la croissance et l’emploi adopté en juin 2012, sous l’impulsion de la France.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Engagements financiers de l'État Mission 9 -->
 
 ### IMPACT DU PLAN DE RELANCE
 
@@ -236,7 +233,6 @@ Le montant évaluatif de ces dépenses de soutien des acteurs économiques et in
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -266,7 +262,6 @@ Le montant évaluatif de ces dépenses de soutien des acteurs économiques et in
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Engagements financiers de l'État Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -295,7 +290,6 @@ Le montant évaluatif de ces dépenses de soutien des acteurs économiques et in
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p012-t140 pages=12 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -322,7 +316,6 @@ Le montant évaluatif de ces dépenses de soutien des acteurs économiques et in
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Engagements financiers de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -349,7 +342,6 @@ Le montant évaluatif de ces dépenses de soutien des acteurs économiques et in
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Engagements financiers de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p014-t140 pages=14 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -384,7 +376,6 @@ Le montant évaluatif de ces dépenses de soutien des acteurs économiques et in
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -417,7 +408,6 @@ Le responsable du programme est la directrice générale du Trésor. L’AFT, se
 La Banque de France participe à la mise en œuvre du programme en tant que teneur du compte unique du Trésor ainsi qu’en tant que prestataire de services spécifiques, notamment dans le cadre des adjudications de titres d’État.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) PRÉSENTATION STRATÉGIQUE Programme n° 117 17 -->
 
 La Caisse de la dette publique (CDP), établissement public administratif créé par l’article 32 de la loi de finances rectificative pour 1986, modifié par l’article 125 de la loi de finances pour 2003, est susceptible d’intervenir sur le marché secondaire pour en assurer la liquidité et pour amortir des titres de dette publique, concourant à la qualité de la signature de l’État.
 
@@ -448,7 +438,6 @@ Les dépenses de fonctionnement de l’AFT ne sont pas retranscrites dans ce pro
 ### INDICATEUR 4.2 Incidents d'exécution des opérations de dette et de trésorerie
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -502,7 +491,6 @@ Cet indicateur est construit à partir des données de chaque adjudication. Le t
 Source des données : Agence France Trésor
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 19 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -539,7 +527,6 @@ Source des données : Agence France Trésor
 L’objectif de solde en fin de journée est fixé d’après l’encours rémunéré par la Banque de France au taux EONIA ( Euro OverNight Index Average). Cet encours est actuellement de 820 M€. Au-delà de cet encours, les montants déposés ne sont pas rémunérés ou coûtent le taux de facilité de dépôt de la BCE lorsque celui-ci est négatif. En conséquence, le but est d’atteindre un solde compris entre 810 et 830 M€ en fin de journée. En effet, lorsque les placements de l’AFT sont réalisés à des taux supérieurs à 0 (ou au taux de facilité de dépôt de la BCE si celui-ci est négatif), viser ce solde permet de minimiser le coût de la trésorerie de l’État et donc de répondre à l’intérêt du contribuable. Si la rémunération proposée sur le marché est meilleure que l’EONIA, l’AFT peut réduire son encours à la Banque de France jusqu’à
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 70 M€. Ce montant correspond à une encaisse minimale de sécurité. La cible de solde est alors de 70 à 80 M€. Alors que la performance s’était stabilisée à haut niveau en 2014 (90 %), la faiblesse des rémunérations proposées sur le marché depuis lors a réduit les opportunités de placement par l’AFT des excédents de trésorerie. En conséquence, le faible nombre de jours où une cible peut être définie tend à rendre non significative la mesure de l’indicateur. Dans ce contexte, l’objectif de 85 % retenu l’an dernier pour 2020 est reconduit sans changement.
 
@@ -574,7 +561,6 @@ Afin de conduire sa mission de gestion de la trésorerie de l’État, l’AFT r
 Historiquement, la qualité des annonces faites à l’AFT a bénéficié (i) de la mise en place du système d’annonces au Trésor (SAT) en 1999, qui a permis de réduire fortement l’encaisse de fin de journée sur le compte unique à la Banque de France et de mettre en œuvre une véritable gestion active de la trésorerie de l’État ; (ii) de l’ajout en 2011 à l’application de tenue du compte à la Banque de France d’un module dit de «  supervalidation », qui assure que les virements supérieurs à un million d’euros qui n’ont pas été annoncés la veille ne peuvent être exécutés sans l’approbation de l’AFT.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 21 -->
 
 La qualité des annonces est mesurée en rapportant, pour les collectivités locales et les établissements publics et pour les seules opérations supérieures à un million d’euros, le volume des annonces de la veille au volume des opérations effectivement passées.
 
@@ -627,7 +613,6 @@ Deux indicateurs sont ainsi définis (qualité du système de contrôle ; suivi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -688,7 +673,6 @@ Les prévisions et cible sont fixées conventionnellement à la note maximale (1
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 117 23 -->
 
 Précisions méthodologiques
 
@@ -701,7 +685,6 @@ Les prévisions et cible pour cet indicateur sont fixées conventionnellement à
 Les prévisions 2020 actualisées correspondent ainsi aux réalisations du premier semestre 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -728,7 +711,6 @@ Les prévisions 2020 actualisées correspondent ainsi aux réalisations du premi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 25 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -764,7 +746,6 @@ Les prévisions 2020 actualisées correspondent ainsi aux réalisations du premi
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -803,7 +784,6 @@ Pour 2020. Le besoin de financement s’établit à 344,7 Md€, contre 230,5 
 Pour 2021. Le besoin de financement est principalement constitué d’un déficit à financer de 152,8 Md€ et d’amortissements de titres à moyen/long terme qui devraient atteindre 128,1 Md€ (127,3 Md€ hors supplément d’indexation, versé aux détenteurs de l’OAT€i qui sera remboursé en 2021). Ce besoin sera principalement couvert par un volume d’émissions de dette à moyen/long terme de 260 Md€ et par une hausse des emprunts de court terme de 18,8 Md€. Si des cessions de participations intervenaient au cours de l'année, elles pourraient être affectées soit au fonds pour l’innovation déposant au Trésor, soit au désendettement, et contribueraient également au financement des besoins de l’année.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 27 -->
 
 <!-- tableau id=p027-t152 pages=27 -->
 | montants en milliards d’euros | Exécution 2018 | Exécution 2019 | 2020 LFI | 2020 révisé | 2021 PLF |
@@ -835,7 +815,6 @@ Courbe des taux d'État français en %
 source : Banque centrale européenne (à fin juillet) source : Bloomberg
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Scénario de taux à moyen et long terme. Après une forte volatilité au mois de mars, les conditions de financement se sont assouplies sous l'effet de l'intervention massive de la BCE. Au mois de mars le taux à 10 ans se redressait brusquement de 60 points de base, le Tec 10 atteignant 0,3 %. Depuis le mois de juin, il évolue entre -0,2 % et -0,1 %. Au 7 septembre 2020, le taux à l’émission de titres à 10 ans est de -0,08  % en moyenne pour 2020, après 0,23 % en 2019. Le scénario retenu pour la fin 2020 et pour 2021 retient l'hypothèse, prudente, que les taux longs sont susceptibles de remonter. Les niveaux actuels extrêmement bas reflètent un fort pessimisme et l'anticipation de mesures monétaires accommodantes prolongées, de sorte que tout évènement favorable à l'activité économique et/ou une réaction de la BCE en-deçà des attentes de marché sont susceptibles d'entraîner une remontée des taux d'intérêt. Le taux à 10 ans est attendu à 0,20 % fin 2020 et 0,70 % fin 2021, soit des conditions de financement qui resteraient très favorables.
 
@@ -850,7 +829,6 @@ sources : US Treasury ; Banque de France ; Agence France Trésor
 Scénario de taux à court terme. Dans un contexte macroéconomique affaibli par la crise sanitaire, les prévisions d'inflation restent éloignées de l'objectif de la BCE ("...niveau suffisamment proche de, mais inférieur à 2 %..."). Pour 2021, sous hypothèse de maintien des taux directeurs à un niveau bas pendant une période prolongée, la prévision de charge de la dette fait l'hypothèse que les taux des BTF à 3 mois seraient stables en 2021, entre -0,50 % et -0,40 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 29 -->
 
 Inflation sous-jacente en zone euro, hypothèses successives de la BCE moyenne annuelle, en %
 
@@ -871,7 +849,6 @@ Références pour la charge d'indexation - Zone euro indice base 100 en 2015
 sources : Insee ; Agence France Trésor sources : Eurostat ; Agence France Trésor
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -898,7 +875,6 @@ sources : Insee ; Agence France Trésor sources : Eurostat ; Agence France Trés
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -928,7 +904,6 @@ La principale technique d’émission de l’État est l’adjudication. Elle es
 Les adjudications de titres à moyen et long terme se font à des dates et horaires prédéfinis au moment de la publication du programme indicatif annuel. Les titres à taux fixe à long terme sont émis tous les premiers jeudis du mois, à l’exception des mois d’août et décembre. Les titres à moyen terme et les titres indexés sont émis tous les troisièmes jeudis du mois, à l’exception des mois d’août et décembre. Le calendrier prévoit en outre deux dates d’adjudication optionnelles, qui sont retenues ou non en fonction de la demande des investisseurs. Il s’agit des premiers jeudis d’août et de décembre. Les adjudications optionnelles peuvent porter indifféremment sur toutes les catégories de titres. Par ailleurs, l’État émet ponctuellement des titres par voie de syndication.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2020, la hausse du programme d'émission à moyen-long terme, porté de 205  Md€ en LFI à 260 Md€ en LFR 3, a conduit à tenir les deux adjudications optionnelles d'août et décembre et à en ajouter une seconde au mois d'août.
 
@@ -979,7 +954,6 @@ Entre 2020 (révisé) et 2021, la charge de la dette augmenterait de 0,7 Md€,
 - la variation de la charge due aux effets calendaires sur opérations de l’année serait de +0,3 Md€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 33 -->
 
 ### Charge budgétaire de la dette négociable évolution d'une année à l'autre et décomposition (Md€)
 
@@ -1005,7 +979,6 @@ Compte tenu des évolutions présentées précédemment dans le tableau de finan
 Une remontée durable des taux d’intérêt constitue un facteur d’augmentation progressive de la charge de la dette. L'effet d’un choc de +1 % (+100 points de base) par rapport au scénario de référence, qui interviendrait en fin d'année, sur l’ensemble de la courbe et sur toute la durée de la projection, est présenté ci-dessous. Le surcroît de dépense, par rapport à la prévision de base, serait de 2,5 Md€ la première année, de 15 Md€ la cinquième année.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Cette évaluation est établie en comptabilité maastrichtienne, équivalente à la comptabilité générale de l’État. Elle tient compte de l’ensemble des flux de paiements associés aux émissions de dette, en répartissant uniformément la dépense d’intérêt sur la durée de vie d’un titre. Elle agrège ainsi les intérêts courus et l’étalement des primes et décotes à l’émission. Cette présentation rend mieux compte des effets complets d’un choc de taux que la comptabilité budgétaire, qui ne tient compte que des coupons effectivement décaissés. Une évaluation budgétaire dépendrait en particulier de la répartition entre les émissions sur les souches créées après le choc (leur coupon intégrant le choc) et les émissions sur les anciennes souches (dont les coupons ont été fixés avant le choc).
 
@@ -1020,7 +993,6 @@ En tenant compte d’un choc d’inflation de 0,5 % simultané au choc de taux 
 Enfin, une remontée des taux liée à une augmentation de la croissance et/ou de l’inflation serait, toute chose égale par ailleurs, accompagnée parallèlement d’un accroissement des recettes publiques. En période d’effort structurel, incluant notamment une modération de la dépense, l’effet de ce choc conjoncturel devrait au total être positif sur le solde public, malgré l’alourdissement de la charge de la dette.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Charge de la dette et trésorerie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 117 35 -->
 
 <!-- tableau id=p035-t162 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1052,7 +1024,6 @@ Afin d’optimiser l’intérêt financier de l’État, l’AFT mène une gesti
 L’optimisation de l’intérêt financier de l’État repose sur une gestion prévisionnelle de son profil de trésorerie. Ce profil est marqué par le caractère asynchrone des calendriers de recouvrement de recettes et d’exécution des dépenses. Les dépenses courantes de l’État et de ses correspondants ainsi que les flux liés aux émissions de titres de dette sont, en effet, relativement réguliers au cours de l’année. En revanche certaines recettes fiscales, de même que les flux de dépenses liés à la dette (paiement des intérêts et remboursement des titres arrivés à échéance), sont concentrés sur quelques grandes échéances. Pour disposer des liquidités nécessaires pour faire face aux échéances de paiement, l’AFT émet des titres de court terme (BTF).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Charge de la dette et trésorerie de l'État (crédits évaluatifs) Programme n° 117 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’impact budgétaire de la gestion de trésorerie de l’État correspond à la rémunération reçue des placements et à celle versée sur les fonds déposés au Trésor. La plupart des fonds déposés au Trésor ne sont pas rémunérés, en particulier ceux des collectivités locales. Cependant, l’impact budgétaire de la trésorerie de l’État est aujourd’hui structurellement déficitaire du fait de la rémunération des fonds non consommables destinés au financement des investissements d’avenir.
 
@@ -1097,7 +1068,6 @@ Pour 2020 les montants de dépense budgétaire seront revus lors du collectif de
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1130,7 +1100,6 @@ Le Gouvernement a mis en œuvre dès mars 2020 un dispositif exceptionnel de gar
 Quatre produits de réassurance publique des risques d’assurance-crédit (CAP, CAP+, Cap Francexport et Cap Francexport+) ont été mis en place en 2020 pour maintenir ou renforcer les couvertures d’assurance-crédit individuelles. Ils couvrent à la fois le marché domestique, à travers les deux produits CAP et CAP+, réassurés par la Caisse centrale de réassurance, et le marché à l'export avec les dispositifs de soutien public à l’assurance-crédit Cap
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) PRÉSENTATION STRATÉGIQUE Programme n° 114 39 -->
 
 Francexport et Cap Francexport+, mis en œuvre, pour ce qui concerne ces derniers, par Bpifrance. Ces dispositifs aident les entreprises françaises à répondre à leur besoin de trésorerie en permettant à celles qui font face à des refus ou à des réductions de garanties en matière d’assurance-crédit, de continuer à être couvertes.
 
@@ -1157,7 +1126,6 @@ Le programme 114 poursuit et amplifie en 2021 le financement des dispositifs de 
 L’objectif principal de ces garanties publiques est d’apporter un appui financier aux entreprises françaises exportatrices. L’intervention de l'État au moyen de garanties dans la structuration financière des contrats à l’étranger et dans les démarches de prospection des entreprises se révèle souvent nécessaire en raison de la durée de ces contrats, de leur montant et du risque de contrepartie, que le marché privé ne peut ou ne veut pas prendre en charge seul.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Ces garanties sont retracées sur le compte de commerce 915 « Soutien financier au commerce extérieur », créé par l’article 47 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, qui reproduit – à l’exception de la ligne Garantie de taux d’intérêt Natixis – la présentation de l’action 04 du programme 114. Des abondements depuis le programme 114 viennent compenser les sections déficitaires sur l'année précédente du compte de commerce, en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres. La rémunération de Bpifrance Assurance Export au titre de sa mission est quant à elle portée par l’action 07 du programme 134 « Développement des entreprises et régulations » de la mission « Économie ».
 
@@ -1192,7 +1160,6 @@ Dans le contexte de création du Mécanisme de résolution unique prévu par le 
 Le FRU ne disposera de l’ensemble de ses ressources qu’au 1 er janvier 2024. Le financement-relais des États membres au bénéfice du FRU prend la forme de lignes de crédit de chaque État membre à son compartiment national. Cela représente pour la France un effort potentiel maximal de 15,3 Md€. Le mécanisme de cette ligne de crédit est porté par la SPPE.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) PRÉSENTATION STRATÉGIQUE Programme n° 114 41 -->
 
 ### Contribution française à la garantie des émissions du Fonds européen de stabilité financière
 
@@ -1225,7 +1192,6 @@ Du fait des contraintes fortes qui pèsent sur le responsable de programme et de
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1261,7 +1227,6 @@ Source des données : Bpifrance Assurance Export.
 Depuis plusieurs années, l’objectif d’un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit compris entre 2 et 4,5 a été retenu, tant pour le stock de garanties accordées que pour le flux de nouvelles garanties délivrées annuellement. Cet intervalle semble adapté aux caractéristiques de la procédure d’assurance-crédit publique. En effet, un indice moyen pondéré de risque-pays du portefeuille d’assurance-crédit inférieur à 2 signifierait que l’État se substitue au marché privé pour des catégories de risques que celui-ci pourrait prendre en charge, ce qui contreviendrait au principe de subsidiarité. À l’inverse, un indice trop élevé serait le signe d’une prise de risque dont les conséquences financières pourraient être difficilement maîtrisables à moyen terme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 43 -->
 
 Pour 2019 et 2020, les résultats observés révèlent une hausse conjoncturelle de l’indice de risque en flux, qui s’explique principalement par un nombre inférieur à celui de 2018, d’opérations importantes concernant des pays de catégorie zéro. Les deux indices moyens pondérés de risque-pays du portefeuille d’assurance-crédit (celui qui est relatif au stock et celui qui est relatif au flux) demeureront néanmoins à un niveau satisfaisant, situé dans la fourchette d’objectifs fixée pour l’année.
 
@@ -1300,7 +1265,6 @@ Le gestionnaire de la procédure acquiert sur le marché, dans le cadre de la ge
 Ces dernières années, la PNR du portefeuille de garanties de change est demeurée nettement positive en oscillant autour des 10 M€. Cette tendance devrait se poursuivre.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 La prévision de PNR pour 2020, actualisée au 30 juin 2020, s’établit à 3,5.
 
@@ -1337,7 +1301,6 @@ En 2018, l’assurance prospection a été simplifiée afin d’être plus attra
 L’indicateur choisi est le taux de retour global. Cet indicateur permet de mesurer le résultat des actions de prospection conduites par les bénéficiaires au cours de la période pendant laquelle l’entreprise bénéficie des versements. Il est calculé une fois le dossier couvert terminé (période d’indemnisation puis d’amortissement). L’objectif de moyen terme est de maintenir cet indicateur aux alentours de 50 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 45 -->
 
 ### INDICATEUR 3.1 – Taux de retour en fin de période de garantie
 
@@ -1374,7 +1337,6 @@ Le « pourcentage des bons risques » n’est exprimé qu’en montants d’en
 Afin de simplifier la lecture de cet indicateur, le nombre de sous-indicateurs est dorénavant réduit en ne distinguant plus la garantie des cautions de celle des préfinancements.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 4.1 – Pourcentage des bons risques et des moins bons risques parmi les entreprises bénéficiaires des garanties du risque exportateur
 
@@ -1411,7 +1373,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 Cette évolution traduit une volonté de rééquilibrer progressivement le pilotage du risque et de respecter les cibles fixées.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1458,7 +1419,6 @@ Cette évolution traduit une volonté de rééquilibrer progressivement le pilot
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1495,7 +1455,6 @@ Cette évolution traduit une volonté de rééquilibrer progressivement le pilot
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 49 -->
 
 <!-- tableau id=p049-t226 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1508,7 +1467,6 @@ Cette évolution traduit une volonté de rééquilibrer progressivement le pilot
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1535,7 +1493,6 @@ Cette évolution traduit une volonté de rééquilibrer progressivement le pilot
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 51 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1571,7 +1528,6 @@ Totaux 2 504 800 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1618,7 +1574,6 @@ Les prêts à l’accession sociale (PAS) et les prêts à taux zéro (PTZ, NPTZ
 Ces financements accordés par les établissements de crédit et contre-garantis par l'État dans le cadre de son action en faveur du logement, sont gérés par la Société de gestion des financements et de la garantie de l’accession sociale à la propriété (SGFGAS) pour le compte de l'État.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 53 -->
 
 Les Fonds d’épargne et son utilisation .
 
@@ -1655,7 +1610,6 @@ La dépense budgétaire au titre de cette action concerne uniquement les prêts 
 L’augmentation des montants de prêts garantis a entraîné une hausse du montant des sinistres pris en charge par l’État entre 2010 et 2019, si on excepte l’année 2018, atypique dans la mesure où le Crédit Foncier de France, principal déclarant, a rencontré des difficultés organisationnelles pour déclarer des sinistres. La sinistralité a par ailleurs crû au cours de la même période en raison de la conjoncture économique :
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p054-t121 pages=54 -->
 |  | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 (1er semestre) |
@@ -1694,7 +1648,6 @@ Les appels en garantie au titre des prêts garantis par l’État (PGE) mis en p
 Le dispositif d’affacturage à la commande, Pour favoriser la reprise de l’activité et soutenir la trésorerie des entreprises, sans pour autant accroître leur endettement moyen-terme, un dispositif permettant aux sociétés d’affacturage de bénéficier de la garantie de l’État en contrepartie de la mise à disposition des lignes de financement garanties, dès la prise de commande par les entreprises clientes, a été introduit. Cela donnerait 45 jours d’avance de trésorerie en moyenne sur la cession ordinaire des factures. La garantie de l’État s’impute dans le plafond d’encours de la garantie sur les PGE (300 Md€).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 55 -->
 
 #### Le régime de garanties à la construction navale
 
@@ -1715,7 +1668,6 @@ Les garanties liées au soutien du secteur bancaire concernent notamment la gara
 - une garantie externe pour les titres financiers chirographaires, en principal, intérêts, intérêts de retard, frais et accessoires, émis par la Caisse centrale du Crédit immobilier de France ayant la nature de titres de créance, pour un encours total maximal en principal de 16 Md€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’encours garanti évolue constamment en fonction des besoins des entités internes et des émissions ou remboursement de titres par la Caisse centrale du CIF.
 
@@ -1765,7 +1717,6 @@ Aucune dotation n’a été prévue pour la prise en charge d’appels en garant
 Cette action regroupe des dispositifs de garanties permettant aux entreprises de mieux faire face aux risques liés à leur développement à l’international. S'agissant de transactions commerciales, les exportateurs sont en général en situation de concurrence et les conditions de garantie accordées sont un des éléments décisifs de l'offre financière de la société. Les procédures de soutien public couvrent les besoins rencontrés par les exportateurs aux différents stades de leur démarche, de la prospection de nouveaux marchés (assurance prospection) à la négociation des contrats commerciaux (garantie de change) et à leur financement (garanties du risque exportateur et assurance-crédit).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 57 -->
 
 Deux catégories de dispositifs sont portées par l’action 04 :
 
@@ -1792,7 +1743,6 @@ Depuis 2019, l’assurance prospection est financée en partie par le programme 
 Par ailleurs, les crédits budgétaires consacrés à cet outil seront en particulier renforcés pour les projets de transition écologique, ainsi que pour les plus petites sociétés à travers la création d’une variante ciblée sur les PME les plus petites, assortie d’une obligation de prestations de préparation et de conseil à l’international, assurées par la Team France Export ou par des acteurs privés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Garantie du risque exportateur (sous-action 06) : 5 M€
 
@@ -1823,7 +1773,6 @@ La gestion à l’équilibre du dispositif est un objectif à part entière qui 
 L’assurance-crédit consiste à couvrir les exportateurs, essentiellement à moyen et long terme contre le risque d’interruption (risque de fabrication) de leur contrat, et à couvrir les banques contre le risque de non remboursement des crédits à l’exportation (risque de crédit) qu’elles octroient à des acheteurs étrangers publics ou privés principalement pour les grands contrats de biens d’équipement dans les pays émergents.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 59 -->
 
 L’encours total d’assurance-crédit s’élevait à 66,9 Md€ fin 2019. L’assurance-crédit est structurellement excédentaire. Cette sous-action comprend aussi la nouvelle Garantie des Projets Stratégiques ainsi que l’Assurance Investissement.
 
@@ -1862,7 +1811,6 @@ Depuis le transfert de la gestion des procédures de la Coface à Bpifrance Assu
 - En premier lieu, le compte de commerce 915 « Soutien financier au commerce extérieur », retrace les flux générés par ces garanties (ainsi que le dispositif de garantie à la construction navale porté par l’action 3 du présent programme) ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Par ailleurs, la rémunération de l’organisme gestionnaire est désormais isolée du résultat technique des procédures. N’étant plus comptabilisée dans le solde annuel des procédures, elle ne transite pas par le compte de commerce mais est portée par le programme 134 « Développement des entreprises et régulation » de la mission « Économie ».
 
@@ -1894,7 +1842,6 @@ Cette action retrace les dépenses liées à la mise en jeu de la garantie de l�
 - la garantie de l’État aux emprunts et cautions de l’Agence nationale des établissements français à l’étranger (ANEFE).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Appels en garantie de l'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 114 61 -->
 
 <!-- tableau id=p061-t150 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1927,7 +1874,6 @@ Au 30 juin 2020, l’encours théorique global concerné par les garanties des �
 L’accord de partenariat entre l’UE et les pays Afrique Caraïbes Pacifique (ACP), dit « Cotonou II », entré en vigueur au 1er juillet 2008, implique l’ensemble des États membres de l’UE. Il introduit un mécanisme de réserve (comptes LLCA), financée par une prime de risque facturée aux emprunteurs (le montant des fonds de réserve s’élève au 31 juillet 2020 à 76 M€). Ce mécanisme sert de premier recours en cas d’impayés. Seuls les impayés résiduels restent à la charge des États membres et sont alors appelés sur le compte MSCA de l’État (celui de la France dispose d’un solde de 11,3 M€ au 30 juin 2020). Ce mécanisme concerne les engagements de la BEI intervenus à compter du 12 juin 2007.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Appels en garantie de l'État (crédits évaluatifs) Programme n° 114 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Un montant de 0,5 M€ est retenu à titre conservatoire pour 2021, en AE et en CP, au titre des échéances dues en 2021 qui s’élèvent à 13 M€, dans un contexte i) de montée des risques de la FI Cotonou en lien avec la pression européenne liée à la crise migratoire, ii) de concentration géographique des risques de la FI Cotonou sur des pays dont la situation macro-économique se détériore et iii) d’une dégradation globale de la situation économique des pays de la région ACP dans le cadre de la crise mondiale liée à la pandémie de covid-19 mais dont les effets sur la qualité du portefeuille de prêts sont difficilement prévisibles.
 
@@ -1948,7 +1894,6 @@ Aucune dotation n’a été prévue pour la prise en charge d’appels en garant
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Épargne Programme n° 145 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1973,7 +1918,6 @@ Une partie des dépôts placés sur ces produits d’épargne réglementée est 
 Enfin, à travers les dépenses fiscales qui lui sont rattachées, le programme s’intéresse à la constitution d’une épargne de long terme. Cette constitution peut passer par l’assurance-vie, source de stabilité pour le financement de l’économie et d’une possibilité de meilleurs rendements pour les souscripteurs, ainsi qu’à la contribution des encours de l’assurance-vie au financement des entreprises. Elle passe aussi par l’épargne salariale, système d'épargne collectif mis en place au sein de certaines entreprises, permettant aux salariés de déposer sur un plan d’épargne salariale
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Programme n° 145 Épargne 65 -->
 
 (PEE, PERCO, et PER mis en place par la loi PACTE) des sommes issues de l’intéressement, de la participation ou de versements volontaires.
 
@@ -2006,7 +1950,6 @@ En conséquence, la stratégie du programme « Épargne » ne se limite pas au
 ### INDICATEUR 2.1 Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2054,7 +1997,6 @@ Sources des données : les données sont issues du rapport annuel du fonds d'ép
 Mode de calcul : la méthode consiste à rapporter l'écart entre le taux des emprunts contractés par le secteur du logement social auprès du Fonds d'épargne et le taux de marché (hypothèse de TMO - taux du marché obligataire) au stock d'emprunts du secteur pour chaque année.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 67 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2087,7 +2029,6 @@ Il faut enfin noter que le montant réalisé publié dans le RAP 2018 (13 points
 La loi dispose que les livrets centralisés pour partie au Fonds d'épargne (livret A, LDDS et LEP) bénéficient de la garantie de l’État qui donne lieu chaque année, conformément à l'article R. 221-11 du code monétaire et financier, à une rémunération prélevée sur le Fonds d'épargne. Cette rémunération est assise sur les excédents de fonds propres prudentiels du Fonds d’épargne. Le prélèvement au titre de 2019 (versé en 2020) a été annulé, afin de consolider les fonds propres du Fonds d’épargne pour faire face à la crise économique en cours. L’impact de la crise économique conduira très probablement à annuler les versements jusqu’en 2026 (au titre de 2025). Les incertitudes qui pèsent sur le contexte macroéconomique rendent toutefois cet exercice de prévision très aléatoire. Par ailleurs, l’augmentation de la collecte d’épargne réglementée exerce également une pression à la baisse sur ce ratio, lorsque cette augmentation ne s’accompagne pas d’une hausse proportionnelle du résultat du Fonds d’épargne.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Épargne Programme n° 145 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 1.3 – Taux de clôtures de PEL donnant lieu à un prêt d'épargne logement
 
@@ -2120,7 +2061,6 @@ L’objectif visé par la fiscalité de l’assurance-vie est de stimuler le dé
 L’indicateur choisi permet d’apprécier la part des actifs des entreprises d’assurance portant le risque vie consacrés au financement des entreprises. Jusqu’en 2015, l’indicateur recouvrait un champ étendu, prenant en compte l’ensemble des actifs (actions, dettes et immobilier) investis dans les entreprises financières et non financières. La construction de l’indicateur a été revue depuis 2016 afin de mieux appréhender la contribution des entreprises d’assurance au titre des contrats d’assurance sur la vie au financement de l’économie réelle et productive. L’indicateur cible ainsi plus précisément la part des placements des assureurs vie et mixte investie en actions et titres de dette des sociétés non financières. Cette précision été rendue possible par l’exploitation des données et travaux fournis par la Banque de France, portant sur la mise en transparence des titres d’organismes de placement collectif (OPC) résidents détenus par les assureurs.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 145 Épargne 69 -->
 
 ### INDICATEUR 2.1 – Rapport des placements finançant les entreprises sur le total des placements des compagnies d'assurance dans le cadre des contrats d'assurance vie gérés
 
@@ -2149,7 +2089,6 @@ L’année 2019 est marquée par une progression des cotisations investies sur d
 En 2019, la dégradation de l'indicateur de financement des sociétés non financières UE par les assureurs (passage de 18,8 % à 18,3 % de leurs placements – source ACPR) découle d'effets de conjoncture. La baisse des taux d'intérêt a en effet eu des répercussions significatives sur les ratios prudentiels, que les assureurs ont redressé en vendant des actions à hauteur de plusieurs milliards d’euros - ce qui se traduit par des indicateurs à la baisse.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2176,7 +2115,6 @@ En 2019, la dégradation de l'indicateur de financement des sociétés non finan
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 71 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2213,7 +2151,6 @@ En 2019, la dégradation de l'indicateur de financement des sociétés non finan
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2267,10 +2204,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 145 Épargne 75 -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Épargne Programme n° 145 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2293,7 +2228,6 @@ Parmi les principales dépenses fiscales contribuant à la politique publique fi
 - n°140109 – Exonération des revenus provenant de l’épargne salariale (participation et plan d’épargne salariale) : les revenus des titres détenus dans un plan d’épargne salariale bénéficient d'une exonération d'impôt sur le revenu s'ils sont remployés dans le plan d'épargne et frappés de la même indisponibilité que les titres auxquels ils se rattachent. Ils sont définitivement exonérés à l'expiration de la période d'indisponibilité correspondante. Les gains nets réalisés dans le cadre d'un plan d'épargne sont également exonérés d'impôt sur le revenu.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2320,7 +2254,6 @@ Différents dispositifs de soutien au financement du logement induisent égaleme
 L’État encourage enfin les placements dans d’autres produits d’épargne, à travers les dépenses fiscales rattachées au programme « Épargne ». En particulier, le régime d’imposition des contrats d’assurance-vie est structuré pour favoriser une détention longue de l’épargne. L’épargne en assurance-vie présente l’avantage d’être liquide pour les assurés tout en se traduisant par des passifs longs pour les assureurs, ce qui leur permet de tenir un rôle d’investisseurs de long terme et de contribuer ainsi au financement des entreprises (actions, obligations et immobilier).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### 1. Données relatives à l’épargne des ménages
 
@@ -2373,7 +2306,6 @@ L’encours d’assurance-vie correspond aux droits nets des ménages sur les r�
 Sources des données : comptes financiers annuels de la Banque de France (base 2010).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 79 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2409,7 +2341,6 @@ Totaux 62 350 073 0 0 0
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les dépenses liées à la mise en œuvre du programme « Épargne » sont annuelles. Les crédits sont donc programmés en AE = CP. Les dépenses du programme 145 sont programmées de la manière suivante :
 
@@ -2418,7 +2349,6 @@ Les dépenses liées à la mise en œuvre du programme « Épargne » sont ann
 - S'agissant de l'action 02, les dépenses sont effectuées en compensation exacte des frais engagés par la SGFGAS (pour la gestion et le contrôle des prêts conventionnés) et le Crédit Foncier (pour la bonification et la gestion de prêts à l’accession aujourd’hui en extinction). La dépense liée au paiement de bonifications sur des contingents de prêts très anciens, en extinction, est réalisée sur la base de prévisions établies de manière concertée avec le Crédit Foncier.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 81 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2448,7 +2378,6 @@ L’efficacité du dispositif d’épargne-logement vis-à-vis du financement du
 - une première réforme est entrée en vigueur au 1er mars 2011, avec l’objectif de recentrer le PEL sur les projets d’accession à la propriété d’une résidence principale, tout en prenant en compte les impacts environnementaux. Ainsi, pour les plans ouverts à compter de cette date, le versement de la prime d’épargne-logement est désormais conditionné à la souscription d’un prêt épargne-logement d’un montant minimum de 5 000 €. Le montant de la prime est modulé selon le niveau de performance énergétique du logement : la prime est plafonnée à 1 000 €, mais peut s’élever jusqu’à 1 525 € en cas d’acquisition ou de construction d’un logement dont le niveau de performance énergétique globale est supérieur à celui qu’impose la législation en vigueur ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - une deuxième réforme est intervenue au 1er février 2015, concernant uniquement les PEL ouverts à compter de cette date. Le taux de rémunération a été fixé à 2 % pour les plans ouverts à compter du 1er février 2015 et le taux d’intérêt des prêts PEL à 3,20 % contre 4,20 % pour les prêts PEL des plans ouverts entre août 2003 et janvier 2015 ;
 
@@ -2487,7 +2416,6 @@ Depuis 2014, la SGFGAS est chargée de l’animation réglementaire, du reportin
 [^1]: [1] Pour les PEL et CEL ouverts avant cette date, la prime d’État est versée automatiquement à la clôture du PEL/CEL, sans condition de souscription à un prêt d’épargne-logement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 83 -->
 
 En conséquence, les frais de fonctionnement pour l’action 01 sont évalués en 2021 à 1 462 978 € en AE et en CP.
 
@@ -2540,7 +2468,6 @@ Ces informations et le niveau de l’encours (fonction du taux de rémunération
 - l’évolution des taux d’intérêt.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’analyse comparative de l’ensemble de ces données, associée à la prise en compte des effets de la réglementation fiscale en vigueur, permet, dans une certaine mesure, d’extrapoler pour l’année à venir les taux de clôture de l’ensemble des générations de PEL et d’en déduire le montant de primes à payer. Néanmoins, indépendamment des facteurs conjoncturels ou économiques qui influencent les épargnants dans leur décision de clôturer ou non leur PEL, voire de souscrire ou non un prêt immobilier d’épargne-logement, la prévision de leur comportement comprend nécessairement une part d'incertitude, source d'imprécision pour la prévision de la dépense budgétaire.
 
@@ -2559,7 +2486,6 @@ Ce tableau montre l’évolution depuis 2015 des encours de PEL par grandes cat�
 - les PEL ouverts à compter du 1er mars 2011 et de plus de 4 ans, dont la durée de détention est limitée à 15 ans et pour lesquels le versement de la prime est conditionné à la souscription d’un prêt d’épargne-logement de 5 000 € minimum, dont la part passe de 6 % en 2015 à 50 % en 2019 ; Cette hausse est liée aux dernières générations de PEL rémunérés à 2,5 % qui ont désormais plus de 4 ans et dont le volume d’encours est significatif ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Programme n° 145 Épargne 85 -->
 
 - les PEL de moins de quatre ans, qui ne sont pas encore susceptibles de donner lieu à prime, qui passent de 43 % à 8 %, entre 2015 et 2019, en lien avec un taux de rémunération du PEL qui est passé en 2016 à 1 %.
 
@@ -2601,7 +2527,6 @@ Les partenaires de l’État sont le Crédit Foncier, la Compagnie de financemen
 L’État peut également verser d’éventuelles dotations d’équilibre au fonds de garantie du secteur aidé géré par le Crédit Foncier.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Épargne Programme n° 145 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Présentation des dispositifs :
 
@@ -2648,7 +2573,6 @@ La dépense s’est élevée à 333 175 € en 2019 et la dépense prévisionne
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Dotation du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2689,7 +2613,6 @@ Les instruments d’assistance du MES disponibles sont :
 - une assistance financière à titre de précaution , sous la forme d’une ligne de crédit (« Enhanced Conditions Credit Line », ECCL) assortie de conditions. L’instrument mis en place par le MES dans le cadre particulier de la crise covid-19 (« Pandemic Crisis Support Instrument », PCS) est une assistance financière sur la base de la ligne de crédit de précaution ECCL déjà existante, et adaptée à l'ampleur de la crise : il est accessible à tous les États membres de la zone euro, à hauteur de 2 % de leur PIB. La seule condition attachée à ce soutien financier est l’obligation d’y recourir pour financer les coûts directs et indirects de santé et de prévention liés à la pandémie ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 Dotation du Mécanisme européen de stabilité PRÉSENTATION STRATÉGIQUE Programme n° 336 89 -->
 
 - une assistance financière pour la recapitalisation d’institutions financières , sous forme de prêts à un État membre du MES, dans le but spécifique de recapitaliser des institutions financières de cet État membre ;
 
@@ -2720,7 +2643,6 @@ Aujourd’hui, le MES est engagé dans le financement de trois programmes d’as
 L’encours de prêt total du MES au 31 décembre 2019 est de 89,9 Md€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Dotation du Mécanisme européen de stabilité Programme n° 336 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2745,7 +2667,6 @@ L’encours de prêt total du MES au 31 décembre 2019 est de 89,9 Md€.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dotation du Mécanisme européen de stabilité Programme n° 336 91 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2776,7 +2697,6 @@ L’encours de prêt total du MES au 31 décembre 2019 est de 89,9 Md€.
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Dotation du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2792,7 +2712,6 @@ L’encours de prêt total du MES au 31 décembre 2019 est de 89,9 Md€.
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Dotation du Mécanisme européen de stabilité JUSTIFICATION AU PREMIER EURO Programme n° 336 93 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2828,7 +2747,6 @@ Totaux 79 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Dotation du Mécanisme européen de stabilité Programme n° 336 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2872,7 +2790,6 @@ En 2021, le montant des intérêts rétrocédés au MES au titre de l’année 2
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2895,12 +2812,10 @@ En dépit des conséquences financières importantes pour la Banque de la crise 
 La création, à la demande du Conseil européen, d’un Fonds pan-européen de garantie (doté de 25 Md€ et permettant à la Banque de déployer 200 Md€ de produits financiers) n’a pas non plus d’incidence directe sur le bilan de la BEI ni sur un éventuel besoin de recapitalisation. En effet, ce Fonds fait l’objet d’un véhicule juridique ad hoc et d’un bilan distinct, géré par la BEI (qui en est le mandataire), dont les premières pertes reposent sur des garanties apportées par les États contributeurs (elles-mêmes calculées sur la base de leur pourcentage de détention du capital de la BEI soit 4,7 Md€ pour la France correspondant à 18,78 % de 25 Md€).
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Augmentation de capital de la Banque européenne d'investissement PRÉSENTATION STRATÉGIQUE Programme n° 338 97 -->
 
 Cependant, les conclusions du Conseil européen du 21 juillet 2020 indiquent qu’une revue du capital de la Banque par le Conseil des gouverneurs (soit les ministres des finances) est attendue d’ici fin 2020. Ces conclusions font en particulier mention de la « nécessité pour la banque d’avoir le capital nécessaire pour mettre en œuvre les politiques de l’Union » et invitent le Conseil des gouverneurs de la BEI à « revoir le capital de la banque pour mettre en œuvre le Cadre financier pluriannuel et Next Generation EU ainsi que pour contribuer aux objectifs de l’UE en matière de climat et de numérisation ».
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2943,7 +2858,6 @@ Cependant, les conclusions du Conseil européen du 21 juillet 2020 indiquent qu�
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Augmentation de capital de la Banque européenne d'investissement JUSTIFICATION AU PREMIER EURO Programme n° 338 99 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2981,7 +2895,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Augmentation de capital de la Banque européenne d'investissement Programme n° 338 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3013,7 +2926,6 @@ En outre, les conclusions du Conseil européen du 21 juillet évoquent une possi
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3042,7 +2954,6 @@ Le fonds de soutien est doté d’un comité national d’orientation et de suiv
 Parallèlement, un service à compétence nationale dénommé « Service de pilotage du dispositif de sortie des emprunts à risque » a été créé par décret n° 2014-810 du 16 juillet 2014 et rattaché conjointement aux ministres chargés du budget, des collectivités territoriales et des Outre-mer. Ses activités, recentrées sur l’exécution des conventions d’aides signées entre l’État et les bénéficiaires (notamment le suivi du paiement des aides jusqu’en 2028 en lien avec l’Agence de services et de paiement, la gestion des dossiers d’aide relevant du dispositif dérogatoire (cf. infra)), sont prises en charge depuis la fin de l’année 2017 par les services de la Direction générale des finances publiques (DGFiP), à qui le pilotage et la gestion opérationnelle du fonds de soutien ont été transférés. Ce transfert a été juridiquement acté par la délégation de gestion signée le 13 novembre 2017 entre le ministre de l’économie et des finances et le ministre de l’action et des comptes publics, publiée au Journal officiel du 18 novembre 2017.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION STRATÉGIQUE Programme n° 344 103 -->
 
 ### La DGFiP assure notamment les missions suivantes
 
@@ -3059,7 +2970,6 @@ OBJECTIF 1 Assurer un versement efficient des aides aux collectivités territori
 ### INDICATEUR 1.1 Part (en nombre) des rejets de virement
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3102,7 +3012,6 @@ Cependant, l’organisation finale telle qu’actée permet d’éviter un épar
 Le motif est essentiel pour le comptable public, car il lui permet d’imputer l’aide sur le compte du bon bénéficiaire.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 344 105 -->
 
 À défaut de motif, le comptable rejettera le virement.
 
@@ -3113,7 +3022,6 @@ Cette obligation accentue la participation de l’ASP dans l’ensemble de la ch
 Quelles que soient les prévisions concernant le nombre de virements à compter de 2021, l’objectif assigné à l’ASP est l’absence totale de rejets de virements, signe d’efficacité de la gestion du processus de mise en paiement par l'ASP.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3138,7 +3046,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 344 107 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3174,7 +3081,6 @@ Quelles que soient les prévisions concernant le nombre de virements à compter 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3206,12 +3112,10 @@ Seules 77 collectivités, pour un total de 120 prêts, bénéficient du fonds de
 Le montant de crédits de paiement de 189 491 766 € comprend le lancement d'une campagne de de versement des aides de petit montant (APM), qui sera réalisée en 2021, grâce à l'augmentation de +14,6 M€ des crédits par rapport à la LFI 2020. Le fonds va procéder au versement en une fois des APM, alors que les collectivités bénéficiaires de ces aides devaient recevoir l'aide par fraction annuelle jusqu'en 2028. Cela permettra à la fois afin de renforcer la situation financière des collectivités bénéficiant de ces aides et d'optimiser le fonctionnement du fonds de soutien.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 109 -->
 
 Les 189,5 M€ seront  financés à hauteur de près de 100 M€ par la taxe additionnelle à la taxe systémique créée pour le financement du fonds de soutien par l’article 26 de la loi n° 2014-1655 du 29 décembre 2014 de finances rectificative pour 2014. À ce montant de 189,5 M€ s’ajoutera la contribution annuelle de 11,5 M€ (sous forme de fonds de concours) que la Société de financement local (SFIL) et sa filiale, la Caisse française de financement local (CAFFIL) d’une part, et DEXIA d’autre part, non assujetties à la taxe systémique, se sont engagées à verser chaque année au bénéfice du fonds, à hauteur respectivement de 10 M€ et 1,5 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3246,7 +3150,6 @@ Les 189,5 M€ seront  financés à hauteur de près de 100 M€ par la taxe 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 111 -->
 
 ### Concernant l’estimation des restes à payer au 31 décembre 2020
 
@@ -3271,7 +3174,6 @@ Il convient cependant de noter que le besoin en crédits de paiements, tel qu’
 Ce besoin sera moindre au regard de l’estimation de l’engagement réel de l’État au titre du fonds de soutien dans la mesure où l’ensemble des conventions ont été signées avec leurs bénéficiaires pour un montant total de 2,53 Mds€.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3307,7 +3209,6 @@ Ce besoin sera moindre au regard de l’estimation de l’engagement réel de l�
 Ces textes, complétés par la doctrine d’emploi du fonds de soutien du 2 avril 2015 (publiée sur le site www.collectivites-locales.gouv.fr), permettent au fonds de soutien d’asseoir son intervention auprès des bénéficiaires potentiels à travers un dispositif d’aide consolidé et à même de soutenir les entités publiques locales les plus impactées par une progression importante des taux, comme cela a été le cas dès janvier 2015 suite à la décision de la Banque nationale suisse de laisser s’apprécier la devise helvétique entraînant ainsi une hausse conséquente des échéances de prêts et des indemnités de remboursement anticipé des acteurs publics locaux détenteurs de prêts indexés sur la parité EUR/CHF.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque JUSTIFICATION AU PREMIER EURO Programme n° 344 113 -->
 
 L’aide au titre du fonds de soutien peut être apportée selon trois modalités distinctes :
 
@@ -3345,7 +3246,6 @@ Au-delà des crédits consacrés au versement des aides, la direction générale
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fonds de soutien relatif aux prêts et contrats financiers structurés à risque Programme n° 344 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La gestion du fonds de soutien ayant été transférée à la direction générale des finances publiques (DGFiP) au cours de l’été 2017 dans le cadre d’une délégation de gestion, les dépenses de personnel, tout comme les dépenses courantes de fonctionnement liées à la gestion du dispositif, sont désormais supportées par le seul programme 156 « Gestion fiscale et financière de l’État et du secteur public local ».
 

@@ -156,7 +156,6 @@ Chaque année, les comptes nationaux de la santé proposent une « photographie 
 ### Tableaux détaillés
 
 <!-- p. 10 -->
-<!-- entete-page: Vue d’ensemble Vue d’ensemble -->
 
 En 2025, la dépense courante de santé au sens international (DCSi) s’élève à 353 milliards d’euros en France, soit 11,8 % du PIB. Elle augmente de 3,3 %, un peu moins qu’en 2024 (+3,5 %). Les dépenses de médicaments et les soins courants en ville ralentissent, tandis que les dépenses de prévention rebondissent et les dépenses de soins de longue durée (SLD) sont de nouveau dynamiques. Malgré ce léger ralentissement, la DCSi augmente à un rythme plus élevé qu’avant la crise sanitaire. En 2025, la DCSi progresse plus vite que le PIB, de sorte que le poids des dépenses de santé dans le PIB augmente, de 11,7 % à 11,8 %. Sur le périmètre de la consommation de soins et biens médicaux (CSBM), soit 256 milliards d’euros en 2025, les dépenses de santé ralentissent en valeur à +2,7 %, après 3,5 % en 2024. Ce ralentissement s’explique par celui des volumes (+2,0 % après +2,8 % en 2024) : en particulier, les volumes de soins courants en ville fléchissent nettement et la consommation de médicaments en volume ralentit. Les prix augmentent de nouveau modérément, au même rythme qu’en 2024 (+0,7 %). En 2025, la structure de financement de la DCSi est stable. Les administrations publiques financent 77,4 % des dépenses de santé, comme en 2024. La part des dépenses financées par les organismes complémentaires (OC) augmente légèrement (12,3 %, après 12,2 % en 2024), en miroir du taux de reste à charge des ménages qui diminue légèrement (9,7 % après 9,8 % en 2024). En 2025, la DCSi augmente moins en France que dans l’ensemble de l’Union Européenne (+5,9 %). En revanche, la part des dépenses de santé dans le PIB demeure plus élevée en France (11,8 %) que dans l’Union européenne (UE) [10,5 %]. Concernant le financement, la France se caractérise par une prise en charge publique plus élevée que dans le reste de l’UE (74,3 % en moyenne dans l’UE en 2024), par un reste à charge des ménages plus bas (14,8 % en moyenne dans l’UE en 2024), et par une part plus élevée des dépenses prises en charge par les organismes complémentaires (10,9 % en moyenne dans l’UE en 2024). La DCSi augmente de 3,3 % pour s’établir à 353 milliards d’euros
 
@@ -165,7 +164,6 @@ La dépense courante de santé au sens international (DCSi) est l’agrégat cen
 La consommation de soins et de biens médicaux (CSBM) constitue la principale composante de la DCSi, dont elle représente environ les trois quarts. La CSBM mesure spécifiquement l’ensemble des dépenses relatives au traitement d’une perturbation de l’état de santé d’une personne. Elle comprend les dépenses de soins curatifs et de rééducation (en ville ou à l’hôpital), les dépenses de services auxiliaires (laboratoires de biologie médicale, imagerie, transports sanitaires), ainsi que les dépenses de biens médicaux, à l’exclusion des produits immunisants classés en dépenses de prévention. La CSBM exclut également les dépenses au titre des soins de longue durée ainsi que les frais de gestion du système de santé. En 2025, la CSBM s’élève à 256,5 milliards d’euros. Elle augmente de 2,7 %, après +3,5 % en 2024. Ce ralentissement est lié d’abord aux dépenses de médicaments (+1,3 % en 2025, après +4,0 % en 2024) et aux dépenses de soins courants en ville (+3,7 % en 2025, après +4,8 % en 2024), deux postes de dépenses très dynamiques en 2024. La part de la CSBM dans le PIB s’établit à 8,6 % en 2025, un niveau proche de sa moyenne d’avant crise.
 
 <!-- p. 11 -->
-<!-- entete-page: Vue d’ensemble -->
 
 ###### Tableau 1 Dépense courante de santé au sens international par composante, en France
 
@@ -227,7 +225,6 @@ DCSi CSBM PIB En %
 Lecture > En 2025, la dépense courante de santé au sens international (DCSi) progresse de 3,3 % et la consommation de soins et de biens médicaux (CSBM) de 2,7 %. Cette progression est supérieure à celle du produit intérieur brut (+1,9 %). Sources > Drees, comptes de la santé ; Insee pour le PIB.
 
 <!-- p. 12 -->
-<!-- entete-page: Vue d’ensemble -->
 
 Les dépenses de prévention, qui comprennent les dépenses de prévention institutionnelle ainsi que les dépenses de consommation de produits immunisants, sont très dynamiques en 2025 : elles progessent de 6,8 %, après plusieurs années marquées par le reflux des dépenses de prévention liées au Covid-19. En 2025, les dépenses de vaccins, notamment contre le virus varicelle-zona, les méningocoques et pneumocoques et la grippe sont particulièrement soutenues. Les dépenses de prévention s’établissent au total à 9,2 milliards d’euros en 2025 et représentent 3 % de la DCSi. Les dépenses de soins de longue durée (SLD) réprésentent 20 % des dépenses de santé en 2025. Elles rassemblent les dépenses de santé pour les personnes âgées en perte d’autonomie et les personnes handicapées, à l’exclusion des soins curatifs ou de rééducation, comptabilisés au sein de la CSBM. Dans le système des comptes de la santé, ces dépenses incluent également les dépenses de soins auprès des personnes souffrant d’addiction. En 2025, les dépenses de SLD sont de nouveau dy-namiques. Elles augmentent de 4,7 % (après +4,0 % en 2024), un rythme supérieur à celui de la DCSi dans son ensemble. Leur part dans le total des dépenses de santé progresse en raison du vieillis-sement de la population. La DCSi comprend enfin les frais de gestion du sys-tème de santé. Ils recouvrent les frais de gestion (principalement des salaires et des cotisations so-ciales) de la Sécurité sociale, des autres administra-tions publiques responsables du pilotage des poli-tiques de santé ainsi que les frais de gestion des OC. Les frais de gestion du système de santé sont
 
@@ -252,7 +249,6 @@ Valeur Volume Prix En %
 Sources > Drees, comptes de la santé ; Insee et statistique mensuelle de la Cnam pour les indices des prix.
 
 <!-- p. 13 -->
-<!-- entete-page: Vue d’ensemble -->
 
 ###### Les soins hospitaliers du secteur public retrouvent leur niveau d’activité d’avant crise sanitaire
 
@@ -287,7 +283,6 @@ Sources > Drees, SAE et ATIH ; calculs Drees.
 [^1]: 1 En comptabilité nationale, la production de soins hos-pitaliers du secteur public est évaluée au coût des diffé-rents facteurs de production.
 
 <!-- p. 14 -->
-<!-- entete-page: Vue d’ensemble -->
 
 En 2025, la consommation de soins hospitaliers pri-vés progresse de 2,6 %, quasiment au même rythme qu’en 2024. Elle recouvre les frais de séjours et de séances, les dotations et forfaits, les médica-ments et dispositifs médicaux facturés en sus ainsi que les rémunérations des praticiens au titre de leur activité en clinique. Ces honoraires des praticiens, en hausse de 4,7 %, sont plus dynamiques que l’en-semble en 2025. En 2025 comme en 2024, la crois-sance de la consommation de soins hospitaliers pu-blics est portée par les prix (+2,3 % après +2,7 %). Les soins hospitaliers privés avaient retrouvé leur volume d’avant Covid dès 2021. La consommation de soins ambulatoires ralentit en valeur comme en volume
 
@@ -296,7 +291,6 @@ En 2025, les dépenses de soins ambulatoires s’éta-blissent à 75,4 milliards
 En 2025, les dépenses de consommation de biens médicaux s’établissent à 56,9 milliards d’euros, soit 16 % de la DCSi. Elles ralentissent, à +2,0 % en 2025, après +4,0 % en 2024. Les biens médicaux désignent ici les produits de santé, c’est-à-dire les médicaments, à l’exclusion des produits immunisants (classés en dépenses de prévention), et les dispositifs médicaux (optique mé-dicale, audioprothèses et autres dispositifs médi-caux), consommés en ambulatoire. Ils excluent les biens médicaux consommés avec les services hos-pitaliers, c’est-à-dire les biens médicaux consom-més à l’intérieur de l’hôpital. Les dépenses de biens médicaux sont mesurées nettes des remises pro-duits conventionnelles ou d’accès dérogatoires ver-sées par les entreprises à l’Assurance maladie au titre de biens médicaux cédés pour une consomma-tion en ville ou dans le cadre de la rétrocession hos-pitalière. En 2025, les dépenses de médicaments ralentissent (+1,3 % après +4,0 %), du fait notamment de l’ac-croissement des remises. En volume, la consomma-tion de médicaments demeure soutenue (+3,7 % en 2025 après +6,5 % en 2024). Les remises portant sur les médicaments vendus en ambulatoire sont estimées à 6,2 milliards d’euros en 2025, après 5,2 milliards d’euros en 2024. La part des remises dans les dépenses brutes de médicaments est ainsi pas-sée de 2,3 % en 2015 à 16,2 % en 2025. Les dépenses de dispositifs médicaux progressent de 3,1 % en 2025 (après +4,0 % en 2024). Les dé-penses d’audioprothèses enregistrent un net rebond (+7,9 %), en hausse pour la première fois depuis 2021 et la pleine montée en charge du dispositif 100 % santé. Dans le même temps, les dépenses d’optique médicale et d’autres dispositifs médicaux ralentissent. La consommation de dispositifs médi-caux dans leur ensemble progresse de 3,1 % en vo-lume, après +2,8 % en 2024, tandis que les prix sont stables.
 
 <!-- p. 15 -->
-<!-- entete-page: Vue d’ensemble -->
 
 ###### Tableau 2 DCSi par financeur en 2025 en France
 
@@ -328,7 +322,6 @@ En 2025, les dépenses de consommation de biens médicaux s’établissent à 56
 En 2025, les dépenses de santé prises en charge par les administrations publiques s’élèvent à 273,5 milliards d’euros, soit 77,4 % des dépenses de santé dans leur ensemble (tableau 2). Sur le champ de la CSBM, elles s’élèvent à 203,3 milliards d’euros, soit 79 % de celle-ci. Au sein des administrations, la Sécurité sociale est le principal financeur de la DCSi. En 2025, les dépenses de santé qu’elle prend en charge s’élèvent ainsi à 249,2 milliards d’euros (tableau 2), soit 70,6 % de la DCSi. Sur le sous-champ de la CSBM, la Sécurité so-ciale prend en charge la très grande majorité des dé-penses publiques : les dépenses de la Sécurité so-ciale pour la CSBM s’élèvent à 201,6 milliards d’euros, tandis que les dépenses des autres adminis-trations s’établissent à 1,7 milliard d’euros et corres-pondent à des dispositifs s’adressant à des publics spécifiques (aides médicale d’État et exonérations ac-cordées aux invalides de guerre). Le niveau de prise en charge des dépenses par les administrations publiques est variable selon les postes de dépenses. Il est très élevé pour les soins hospitaliers : le taux de prise en charge publique des soins hospitaliers atteint 94 % en 2025. Il augmente tendanciellement depuis 2010 du fait de situations d’exonérations du ticket modérateur plus fréquentes et de la baisse des durées de séjour. En 2025, les soins courants en ville sont pris en charge à 62 % par les administrations publiques, mais dans des proportions très contrastées selon le type de soins : à 79 % pour les soins de médecins généralistes, mais à 7 % pour les dépenses de soins de psychologues par exemple. Les administrations publiques financent 76 % des activités techniques et auxiliaires en 2025. Au sein de cette catégorie, les transports sanitaires se dis-tinguent par un haut niveau de prise en charge, à 93 %. En 2025, les dépenses de médicaments en ambula-toire sont prises en charge à 76 % par les adminis-trations publiques. Cette part est relativement stable depuis 2021. Elle avait progressé au cours de la dé-cennie avec le taux de remboursement moyen des médicaments. Les dispositifs médicaux sont en moyenne moins financés par les administrations pu-bliques que les médicaments, à 45 % en 2025. Les dépenses de dispositifs sont en effet davantage prises en charge par les organismes complémen-taires, en particulier s’agissant des dépenses d’op-tique médicale et d’audioprothèses. En 2025, 70 % des dépenses de prévention sont prises en charge par les administrations publiques. L’État et les collectivités locales sont les principaux financeurs de la prévention, via les programmes de prévention institutionnelle, tandis que les produits immunisants sont principalement financés par la Sé-curité sociale. Pour les dépenses de soins de longue durée, 79 % sont prises en charge par les administrations pu-bliques : Sécurité sociale, collectivités locales (pour l’aide à domicile notamment) et, dans une moindre mesure, l’État.
 
 <!-- p. 16 -->
-<!-- entete-page: Vue d’ensemble -->
 
 Les dépenses de gestion du système de santé cons-tituent une catégorie distincte des dépenses de santé dans la mesure où elles ne concernent pas directement un bien ou service de santé, mais une consommation de services administratifs. Du point de vue de leur financement en particulier, la part des administrations reflète le poids relatif des coûts de gestion publics par rapport aux coûts de gestion des organismes complémentaire, et non un taux de prise en charge. Cette part diminue tendanciellement de-puis 2010. En 2025, elle s’établit à 48 %.
 
@@ -453,7 +446,6 @@ Sources > Drees, comptes de la santé ; Insee pour le PIB.
 0,0
 
 <!-- p. 17 -->
-<!-- entete-page: Vue d’ensemble -->
 
 Le taux de prise en charge publique des dépenses de santé est relativement stable depuis 2020, mais supérieur à son niveau d’avant crise sanitaire
 
@@ -498,7 +490,6 @@ En % et en points
 Note > Le reste à charge (RAC) des ménages s’établit à 9,7 % en 2025, après 9,8 % en 2024. II diminue avec le RAC sur les soins de longue durée, dans le contexte de dépenses publiques relativement dynamiques. La baisse du RAC dans son ensemble est atténuée par la hausse de celui sur les activités techniques et auxiliaires, en lien notamment avec la hausse des participations forfaitaires sur les analyses en laboratoire. Source > Drees, comptes de la santé.
 
 <!-- p. 18 -->
-<!-- entete-page: Vue d’ensemble -->
 
 ###### Graphique 7 Reste à charge par composante de la DCSi en 2025
 
@@ -571,7 +562,6 @@ Avec une dépense courante de santé au sens inter-national (DCSi) représentant
 En 2025, la DCSi augmente dans la totalité des pays de l’UE. La croissance est particulièrement marquée en Pologne (+21,0 %). De manière générale, la DCSi progresse davantage dans les pays d’Europe de l’Est, où les dépenses de santé demeurent infé-rieures à celles du reste de l’UE, mais l’écart se ré-duit. Avec +3,3 % en 2025, la France a l’une des hausses les plus modérées de l’UE, où la DCSi en valeur progresse en moyenne de 5,9 %. Dans la plu-part des pays, l’évolution de la DCSi observée en
 
 <!-- p. 19 -->
-<!-- entete-page: Vue d’ensemble -->
 
 2025 correspond à une hausse ou une stabilité de la part de PIB consacrée aux dépenses de santé ; tou-tefois, cette part diminue de 0,1 ou 0,2 point de PIB en Suède, en Finlande, en Grèce, en Espagne et au Japon. La progression de la DCSi en 2025 est supérieure à la progression moyenne annuelle observée avant la crise du Covid-19 entre 2010 et 2019, en moyenne dans l’UE-27 (+3,0 % par an) ainsi que dans la plu-part des pays étudiés à l’exception des pays scandi-naves. Dans l’UE, les administrations publiques prennent en charge trois quarts de la DCSi
 
@@ -604,7 +594,6 @@ La plupart des pays européens ont un système de santé de type beveridgien ou 
 \1. Données manquantes en 2025. 2. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles. Note > Malte n’est pas représenté car les données ne sont pas disponibles. Lecture > En France, la DCSi représente 11,7 % du PIB en 2024 et 11,8 % du PIB en 2025. Sources > Drees, comptes de la santé pour la France ; OCDE, Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 20 -->
-<!-- entete-page: Vue d’ensemble -->
 
 ###### Graphique 9 Part de la DCSi prise en charge par des administrations publiques en 2024
 
@@ -666,7 +655,6 @@ Note > Malte n’est pas représenté car les données ne sont pas disponibles. 
 \1. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles. Lecture > En France, en 2024, le RAC dans la DCSi s’élève à 9,8 % des dépenses ; en 2023, il s’établissait à 9,8 %. Sources > Drees, comptes de la santé pour la France ; OCDE, Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 21 -->
-<!-- entete-page: Vue d’ensemble -->
 
 ###### La part de la dépense de santé restant à la charge des ménages est la plus faible en France, en Croatie et au Luxembourg
 
@@ -697,7 +685,6 @@ Pour l’ensemble des pays étudiés, les RAC ont peu varié entre 2023 et 2024.
 ### Tableaux détaillés
 
 <!-- p. 24 -->
-<!-- entete-page: 01 La dépense courante de santé au sens international e 01 • La dépense courante de santé -->
 
 01
 
@@ -727,7 +714,6 @@ La dépense courante de santé au sens international (DCSi) s’élève à 353 m
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: La dépense courante de santé au sens international 01 -->
 
 ###### Graphique 1 Part de la DCSi dans le PIB
 
@@ -775,7 +761,6 @@ Sources > Drees, comptes de la santé.
 En 2022 et 2023, la hausse de la DCSi était ralentie par le reflux des dépenses de prévention (fiche 27), après le pic atteint lors de la crise du Covid-19. Après une progression mesurée en 2024 (+0,9 %), ces dépenses croissent fortement en 2025 (+6,8 %). Cette hausse est principalement portée par les dé-penses d’immunisation, en lien avec la montée en charge des vaccins contre la varicelle-zona (CCSS, 2026) et un recours accru aux vaccins contre les méningocoques et les pneumocoques. Les soins de longue durée (SLD), qui rassemblent les dépenses à destination des personnes âgées ou en situation de handicap (fiche 26) accélèrent pour atteindre +4,7 % en 2025 (après +4,0 % en 2024). Historiquement, les SLD enregistrent le rythme le plus soutenu parmi les composantes de la DCSi (ta-bleau 1), avec une hausse moyenne de +4,6 % sur la période 2015-2024. Les dépenses de gestion du système de santé (fiche 28) restent dynamiques, à +3,8 % en 2025 après +4,9 % en 2024. À la fin des années 2010, elles progressaient peu (+0,4 % par an en moyenne entre 2015 et 2019). Depuis la fin de la crise sani-taire, elles sont nettement plus dynamiques, et plus particulièrement tirées par les frais de gestion des organismes complémentaires. Au sein de la CSBM, les soins hospitaliers publics constituent la seule composante plus dynamique en 2025 qu’en 2024 (+2,9 % contre +2,7 %), portés par la hausse des cotisations employeurs versées par les établissements de santé publics. La croissance des autres composantes de la CSBM ralentit en 2025. En particulier, la croissance des biens médicaux, qui rassemblent les médicaments et les dispositifs médicaux, est divisée par deux (+2,1 % en 2025, contre 4,0 % en 2024) : les baisses de prix sur les médicaments, l’optique mé-dicale et les autres dispositifs médicaux, tout comme la hausse des remises, n’ont pas été compensées par une dynamique en volume suffisamment forte. Les activités techniques et auxiliaires ralentissent nettement, à +1,0 % après +2,8 % en 2024 : les frais de transports en taxi marquent le pas, tandis que l’imagerie médicale n’est plus portée par la hausse des forfaits techniques observée en 2024. Les soins courants en ville restent dynamiques (+3,7 % après +4,8 % en 2024) : en effet, l’activité des généralistes accélère sous l'effet de la revalorisation d’honoraires de décembre 2024, mais celle de l’ensemble des autres professions (médecins spécialistes, kinési-thérapeutes, etc.) ralentit après une forte croissance en 2024. En 2025, les soins hospitaliers constituent le princi-pal moteur de la hausse de la DCSi (graphique 2), pour +1,0 point, principalement en raison de leur poids dans le total de l’agrégat. À long terme, ils res-tent le premier moteur de croissance de la DCSi avec une contribution moyenne de +1,3 point par an entre 2015 et 2024. Derrière eux, les soins de longue durée contribuent pour 0,9 point à la hausse de la DCSi en 2025, un niveau proche de leur moyenne sur la période 2015-2024 (+0,8 point). Le vieillissement de la population est un facteur déter-minant de cette dynamique et accentue le poids des SLD dans la dépense totale. La prévention, malgré
 
 <!-- p. 26 -->
-<!-- entete-page: 01 La dépense courante de santé au sens international -->
 
 son dynamisme en 2025, a une contribution plus modeste en raison de son poids limité dans la DCSi. ■
 
@@ -816,11 +801,10 @@ Source > Drees, comptes de la santé.
 and sustainability in challenging times. OECD Health Working Papers, No. 193.
 
 <!-- p. 27 -->
-<!-- entete-page: De la dépense courante de santé au sens international à la consommation de soins et de biens e 02 • De la dépense courante de santé au sens international à la consommation de soins médicaux 02 -->
 
 02
 
-##### et de biens médicaux
+##### De la dépense courante de santé au sens international à la consommation de soins et de biens médicaux
 
 La dépense courante de santé au sens international (DCSi) constitue l’agrégat central du système des comptes de la santé. Au sein de la DCSi, la consommation de soins et de biens médicaux (CSBM) représente l’agrégat historique des comptes de la santé français, observable en valeur depuis 1950 et en volume depuis 2010. La CSBM mesure l’ensemble des dépenses relatives au traitement d’une perturbation de l’état de santé d’une personne. Elle se focalise spécifiquement sur les dépenses de soins curatifs et de rééducation, excluant ainsi les frais de gestion du système de santé, les soins de prévention et de longue durée. Elle s’élève à 256,5 milliards d’euros en 2025, et représente 73 % de la DCSi. La consommation de soins et de biens médicaux représente 73 % de la DCSi en 2025
 
@@ -853,7 +837,6 @@ sée dans le cadre du suivi de l’Objectif national des dé-penses d’Assuranc
 [^1]: 1 La DCSI est un agrégat proche mais différent concep-tuellement de la mesure des dépenses de santé réali-
 
 <!-- p. 28 -->
-<!-- entete-page: 02 De la dépense courante de santé au sens international à la consommation de soins et de biens médicaux -->
 
 La DCSi comprend aussi deux catégories transversales, à visée thérapeutique mais non rattachées à une finalité spécifique de soin1 :
 
@@ -886,7 +869,6 @@ La DCSi comprend aussi deux catégories transversales, à visée thérapeutique 
 [^1]: 1 À l’exception des dépenses de prévention.
 
 <!-- p. 29 -->
-<!-- entete-page: De la dépense courante de santé au sens international à la consommation de soins et de biens médicaux 02 -->
 
 ###### Les dépenses de santé depuis 1950
 
@@ -919,16 +901,14 @@ En % du PIB
 Note > Des ruptures de série interviennent entre 2000 et 2001, puis entre 2009 et 2010, année à partir de laquelle la DCSi est calculée. Par ailleurs, les soins ambulatoires comprennent les soins courants en ville et les activités techniques et auxiliaires. Lecture > En 2025, la DCSi représente 11,8 % du PIB. Les soins hospitaliers en représentent 4,1 % et les soins de longue durée 2,3 %. Sources > Drees, comptes de la santé ; Insee pour le PIB.
 
 <!-- p. 30 -->
-<!-- entete-page: 02 De la dépense courante de santé au sens international à la consommation de soins et de biens médicaux -->
 
 ###### Pour en savoir plus > System of Health Accounts (SHA) (2011). Plus d’informations sur https://www.oecd.org/en/topics/ policy-issues/health-spending-and-financial-sustainability/sha-guidelines.html
 
 <!-- p. 31 -->
-<!-- entete-page: L’évolution en volume et en prix de la consommation de soins et de biens médicaux 03 e 03 • L’évolution en volume et en prix de la consommation de soins et de biens -->
 
 03
 
-##### médicaux
+##### L’évolution en volume et en prix de la consommation de soins et de biens médicaux
 
 En 2025, la consommation de soins et de biens médicaux (CSBM), qui représente 73 % des dépenses de santé, augmente de 2,7 % en valeur, après +3,5 % en 2024. La CSBM est portée par les volumes, en 2025 comme en 2024, et son ralentissement s’explique par leur décélération (+2,0 % en 2025, après +2,8 % en 2024) dans un contexte de hausse modérée des prix (+0,7% en 2025, comme l’année précédente). Cette décélération des volumes provient de la baisse du volume de soins courants de médecins généralistes, et du ralentissement de celui des médicaments. La hausse limitée des prix de la CSBM s’explique quant à elle par le ralentissement du prix des dispositifs médicaux, et par l’accentuation de la baisse du prix des activités de laboratoire de biologie médicale. Ces évolutions compensent l’accélération du prix des soins courants en ville, alimentée par la revalorisation des honoraires des médecins généralistes en décembre 2024. En 2025, la CSBM augmente de 2,7 % en valeur, après +3,5 % en 2024
 
@@ -939,7 +919,6 @@ Sur le champ de la CSBM, qui représente 73 % de la dépense courante de santé 
 (DCSi), il est possible de décomposer l’évolution en valeur entre un effet volume et un effet prix (an-nexe 4). Le ralentissement de la CSBM en 2025 est lié à la décélération de son volume (+2,0 %, après +2,8 % en 2024) dans un contexte de hausse modérée des prix (+0,7 % en 2024 et 2025). Entre 2010 et 2019, la croissance en valeur de la CSBM s’élevait en moyenne à 1,9 % par an. Elle était intégralement portée par celle des volumes, les prix reculant légèrement sur la période. Les années de crise sanitaire ont été plus heurtées, avec des évolutions importantes en volume (baisse en 2020, puis hausse l’année suivante), ainsi qu’en prix (hausses liées aux mesures de soutien à l’activité, puis au Ségur de la santé). Depuis 2024, l’évolution des volumes est davan-tage comparable au régime d’avant la crise sa-nitaire, tandis que les prix restent un peu plus dynamiques. En 2025, malgré un ralentissement, la CSBM augmente plus rapidement en valeur que la consom-mation effective des ménages dans son ensemble. L’écart s’explique essentiellement par un effet volume. Le prix de la CSBM évolue au même rythme que l’inflation mesurée pour la consommation effective des ménages dans son ensemble.
 
 <!-- p. 32 -->
-<!-- entete-page: 03 L’évolution en volume et en prix de la consommation de soins et de biens médicaux -->
 
 ###### Graphique 1 Évolution de la CSBM et de la consommation effective des ménages, en valeur, volume et prix, depuis 2011
 
@@ -1042,7 +1021,6 @@ En %
 Lecture > En 2025, la CSBM augmente de 2,7 % en valeur, et la consommation effective des ménages de 1,5 %. La croissance de la CSBM se décompose en un effet volume de 2,0 % et un effet prix de 0,7 %. La croissance de la consommation effective des ménages se décompose en un effet volume de 0,5 % et un effet prix de 1,0 %. Sources > Drees, comptes de la santé ; Insee pour la consommation effective des ménages.
 
 <!-- p. 33 -->
-<!-- entete-page: L’évolution en volume et en prix de la consommation de soins et de biens médicaux 03 -->
 
 ###### Graphique 2 Taux de croissance en valeur, volume et prix des composantes de la CSBM, en 2024 et 2025
 
@@ -1141,7 +1119,6 @@ Le ralentissement du volume de la CSBM s’explique principalement par la diminu
 La décélération du volume de médicaments (+3,7 %, après +6,5 %) a aussi un impact significatif sur le vo-lume de la CSBM : sa contribution passe ainsi de +0,9 point en 2024 à +0,5 point en 2025. Le volume de la CSBM est soutenu par celui des soins hospitaliers publics, dont la contribution s’élève à +0,9 point en 2024 et 2025. L’activité de soins hospitaliers publics est portée majoritairement par l’activité de soins de médecine, chirurgie, obsté-trique et odontologie (MCO). Au sein de ces soins, les prises en charge d’affections de l’appareil circu-latoire et d’affections et traumatismes de l’appareil musculosquelettique et du tissu conjonctif sont de nouveau dynamiques en 2025, et les prises en charge de soins critiques accélèrent (fiche 8).
 
 <!-- p. 34 -->
-<!-- entete-page: 03 L’évolution en volume et en prix de la consommation de soins et de biens médicaux -->
 
 ###### Les hausses et les baisses de prix entre les différents postes se compensent en 2025
 
@@ -1252,11 +1229,10 @@ Sources > Drees, comptes de la santé ; Insee et Statistique mensuelle de la Cna
 ### Tableaux détaillés
 
 <!-- p. 38 -->
-<!-- entete-page: 04 Le financement de la dépense courante de santé au sens international e 04 • Le financement de la dépense courante -->
 
 04
 
-##### de santé au sens international
+##### Le financement de la dépense courante de santé au sens international
 
 La Sécurité sociale est le principal financeur de la dépense courante de santé au sens international (DCSi) : en 2025, elle prend en charge 70,6 % de la dépense, en légère hausse par rapport à 2024. La part financée par les organismes complémentaires (OC) s’élève à 12,3 %, en hausse de 0,1 point. Le reste à charge des ménages diminue de 0,1 point, à 9,7 % de la DCSi en 2025. La Sécurité sociale finance principalement les soins hospitaliers, les organismes complémentaires les soins courants en ville, tandis que les ménages et les autres administrations publiques financent en premier lieu les soins de longue durée. Les dépenses non prises en charge par la Sécurité sociale concernent plus particulièrement les dépassements d’honoraires et le ticket modérateur. La part des dépassements dans les honoraires des praticiens est plus élevée dans les cabinets et centres dentaires. La Sécurité sociale est le principal financeur de la DCSi
 
@@ -1267,7 +1243,6 @@ Les autres administrations publiques (État, orga-nismes divers d’administrati
 Le financement des autres administrations pu-bliques de la CSBM recouvre les prestations ver-sées aux anciens combattants ou au titre de l’aide médicale de l’État (AME), ainsi que le financement des hôpitaux militaires. Les organismes complémentaires (OC) financent 12,3 % de la DCSi en 2025 (43,4 milliards d’euros), et les frais de gestion (9,2 milliards d’euros) repré-sentent 21 % de ce financement. Les autres princi-paux postes de dépenses concernent les biens mé-dicaux, à commencer par l’optique (5,8 milliards d’euros, soit 13 %), ainsi que les soins en ville, notamment les soins de médecins (4,1 milliards d’euros, 10 %) et les soins prothétiques (8 %). Les dépenses restant à la charge des ménages s’élèvent à 34,0 milliards d’euros en 2025. Les mé-nages financent surtout les SLD (14,3 milliards d’euros, soit 40 % du total) et les biens médicaux, en particulier les médicaments non remboursables (2,8 milliards). Parmi les soins courants en ville, les soins des auxiliaires médicaux peu pris en charge par la Sécurité sociale (psychologues, ergothéra-peutes, psychomotriciens, diététiciens) constituent le premier poste de dépenses des ménages (6 % de leur financement total). Enfin, les entreprises financent la médecine du tra-vail du secteur privé, au sein des dépenses de pré-vention (2,2 milliards d’euros en 2025).
 
 <!-- p. 39 -->
-<!-- entete-page: Le financement de la dépense courante de santé au sens international 04 -->
 
 ###### Tableau 1 Dépenses de santé par financeur en 2025
 
@@ -1322,7 +1297,6 @@ En %
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 04 Le financement de la dépense courante de santé au sens international -->
 
 ###### Les dépenses prises en charge par les OC sont dynamiques en 2025
 
@@ -1362,7 +1336,6 @@ gériatriques et gynécologiques en décembre 2024 ; ré-forme du programme M’
 [^1]: 1 Consultation des médecins généralistes portée à 30 € et revalorisation tarifaire des consultations pédiatriques,
 
 <!-- p. 41 -->
-<!-- entete-page: Le financement de la dépense courante de santé au sens international 04 -->
 
 ###### Graphique 2 Évolution du financement de la DCSi depuis 2010
 
@@ -1425,7 +1398,6 @@ Entre 2010 et 2019, la part de la DCSi financée par les administrations publiqu
 Avec le retrait progressif de ces mesures, à la sortie de la crise sanitaire, les dépenses de santé pu-bliques rapportées au PIB diminuent, tout en restant supérieures au niveau d’avant crise, soit 9,0 % en 2024. Le taux de financement augmente légèrement en 2025, les dépenses de santé publique augmen-tent plus rapidement que le PIB (+3,3 % pour la DCSi, +1,9 % pour le PIB). Rapporté au PIB, le financement de la DCSi par les OC demeure stable depuis 2010, à 1,5 %, de même que le financement par les entreprises (0,1 %). En revanche, le financement de la DCSi par les mé-nages poursuit sa baisse au regard du PIB : 1,3 % en 2010, 1,1 % en 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 04 Le financement de la dépense courante de santé au sens international -->
 
 ###### Graphique 3 Évolution du financement de la DCSi rapporté au PIB depuis 2010
 
@@ -1508,7 +1480,6 @@ Les dépenses de la DCSi (hors gestion du système de santé) non couvertes par 
 - enfin, le forfait journalier hospitalier, soit la partici-pation des patients aux frais d’hébergement et d’entretien liés à leur hospitalisation, représente 1,5 milliard d’euros de dépenses, dont 80 % dans le secteur privé.
 
 <!-- p. 43 -->
-<!-- entete-page: Le financement de la dépense courante de santé au sens international 04 -->
 
 ###### Graphique 4 Décomposition de la DCSi non prise en charge par les administrations publiques en 2025
 
@@ -1629,7 +1600,6 @@ Les dépassements, dans les honoraires des professionnels de santé, sont de 13,
 Les participations des assurés, payées par les ménages à la Sécurité Sociale, s’élèvent à 1,5 milliard d’euros en 2025, soit 1,0 % des honoraires. À la suite du doublement des participations forfaitaires (à plafond annuel inchangé) courant 2024, les dépenses ont augmenté de 0,6 milliards d’euros (+56,1 %), alors qu’elles était restées stables entre 2021 et 2023. Les dépenses de franchises médicales dans la consommation de médicaments suivent la même tendance : stabilité à 0,7 milliard d’euros entre 2021 et 2023, puis hausse suite au doublement des franchises médicales, à plafond inchangé. Elles atteignent ainsi 1,0 milliard d’euros en 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 04 Le financement de la dépense courante de santé au sens international -->
 
 ###### Graphique 5 Montants des dépassements, des participations des assurés et des franchises, sur l’ensemble des professionnels de santé
 
@@ -1700,7 +1670,6 @@ Hors dépenses de prothèses dentaires, la part des dépassements dans les honor
 [^1]: 1 Les dépassements d’honoraires des auxiliaires médi-caux ne sont autorisés que dans des cas très spéci-fiques (par exemple, soins réalisés tôt le matin ou tard le soir, ou sur le lieu de travail).
 
 <!-- p. 45 -->
-<!-- entete-page: Le financement de la dépense courante de santé au sens international 04 -->
 
 ###### Tableau 3 Part des dépassements dans les honoraires des professionnels de santé en 2025
 
@@ -1729,7 +1698,6 @@ Hors dépenses de prothèses dentaires, la part des dépassements dans les honor
 ns : non significatif. nc : non concerné. 1. Y compris les sociétés de téléconsultations, les centres d'imagerie et les cabinets des auxiliaires médicaux. 2. Stomatologues et spécialistes en chirurgie maxillo-faciale ou orale. 3. Y compris les dépenses des directeurs de laboratoires, des radiologues et des anatomo-cytopathologistes. Note > Les dépenses de prothèses dentaires et les soins des médecins non conventionnés et des médecins spécialistes en santé publique ou médecine légale sont exclues. Source > Drees, comptes de la santé.
 
 <!-- p. 46 -->
-<!-- entete-page: 05 Le financement par les administrations publiques e 05 • Le financement par les administrations -->
 
 05
 
@@ -1740,7 +1708,6 @@ En 2025, les administrations publiques prennent en charge 273,5 milliards d’eu
 En 2025, la dépense courante de santé au sens in-ternational (DCSi) financée par les administrations publiques s'élève à 274 milliards d'euros (3 972 eu-ros par habitant), soit 77,4 % de la DCSi (graphique 1). Le financement du secteur hospitalier et des soins de longue durée (financement des établissements médico-sociaux, aides aux personnes âgées et han-dicapées) représente plus de la moitié de la dé-pense publique de santé (62,8 %). Les soins hospitaliers (1 690 euros par habitant en 2025) sont les postes où la puissance publique fi-nance la proportion la plus élevée des soins. Ainsi, 95,6 % de la dépense à l’hôpital public est financée par les administrations publiques, 87,5 % en cli-nique. Les soins courants en ville sont couverts à 62,4 % par les administrations publiques (524 euros de financement par habitant en 2025) : en ville, se-lon le praticien consulté, la prise en charge publique peut en effet être importante (78,7 % de la dépense de soins de médecins généralistes est assurée par la Sécurité sociale et l’État), ou minime (seuls 7,0 % de la dépense de soins de psychologues est finan-cée publiquement). Les dispositifs médicaux sont moins remboursés par les administrations publiques (45,4 %) : le financement est hétérogène selon les dispositifs (4,4 % de la dépense d’optique médicale est supportée par les administrations publiques, tan-dis que 61,8 % de la dépense de prothèses et or-thèses est financée par le public). Les activités techniques et auxiliaires (imagerie mé-dicale, analyses et prélèvements en laboratoire de biologie médicale, transports sanitaires), les médi-caments, la prévention et les soins de longue durée sont pris en charge par le secteur public dans des proportions similaires à l’ensemble de la DCSi. La part assurée par les administrations publiques dans la DCSi (77,4 %) est inférieure à celle de la consommation de soins et de biens médicaux (CSBM), agrégat historique des comptes de la santé (79,3 %) qui exclut les soins de longue durée, les dépenses de prévention et de gestion du système de santé. Ce taux plus faible pour la DCSi provient essentiellement des dépenses de gestion du sys-tème de santé, et dans une moindre mesure des dé-penses de prévention. Le niveau de couverture pu-blique des soins de longue durée est très proche de celui de la CSBM.
 
 <!-- p. 47 -->
-<!-- entete-page: Le financement par les administrations publiques 05 -->
 
 ###### Graphique 1 Dépenses des administrations publiques par composante de la DCSi en 2025
 
@@ -1827,7 +1794,6 @@ La prise en charge publique des frais de gestion poursuit sa baisse de longs ter
 En 2025, le financement public de la DCSi a connu particulièrement une vive progression dans le do-maine des soins de longue durée (+5,5 %) et de la prévention (+6,6 %) [tableau 2]. Ces deux postes af-fichent également les plus fortes hausses sur la pé-riode 2015-2024, témoignant du vieillissement de la population et de l’effort porté sur la prévention, en particulier depuis la crise sanitaire. Les dépenses publiques de soins hospitaliers, si elles représentent la majeure partie des dépenses publiques de santé, augmentent moins vite que la DCSi en 2025 (+2,8 % contre +3,3 %). Il en va de même pour la consommation d’activités techniques et auxiliaires (+0,2 %) et de médicaments en ambu-latoire (+0,9 %). Les dépenses de soins courants en ville et de dispositifs médicaux sont dynamiques (respectivement +3,8 % et +4,4 %).
 
 <!-- p. 48 -->
-<!-- entete-page: 05 Le financement par les administrations publiques -->
 
 ###### Graphique 2 Taux de financement public des composantes de la DCSi
 
@@ -1914,7 +1880,6 @@ Source > Drees, comptes de la santé.
 La Sécurité sociale finance 70,6 % de la DCSi en 2025, soit 249 milliards d’euros (tableau 2). Il s’agit de remboursements de soins d’une part et de rému-nérations directes aux établissements et aux profes- sionnels d’autre part. Les frais de gestion de la Sé-curité sociale s’élèvent en 2025 à 7,2 milliards d’eu-ros. Les collectivités locales financent 6,5 % de la DCSi, soit 17 milliards d’euros. Ces dépenses correspon-dent à la prise en charge des frais de santé en éta-blissements et services pour personnes âgées ou handicapées, ainsi qu’aux prestations versées en faveur de l’autonomie : allocation personnalisée d’autonomie, prestation de compensation du handi-cap, aide sociale à l’hébergement, etc. Les collecti-vités locales financent également des campagnes de prévention. Le financement de la DCSi par l’État s’élève à 4,8 milliards d’euros en 2025 (soit 1,4 % de la DCSi) correspondant à plusieurs financements spéci-fiques. Il comprend l’Aide médicale de l’État (AME, 1,5 milliard d’euros en 2025), ainsi que le finance-ment des hôpitaux militaires et des soins aux inva-lides de guerre. L’État est aussi un acteur du finan-cement des soins de longue durée (1,3 milliard d’euros) via les aides personnalisées au logement, des crédits et réductions d’impôts, et de la préven-tion, en particulier des campagnes de prévention (0,8 milliard d’euros). Enfin, les frais de gestion liés aux dépenses de santé de l’État s’établissent à 1,0 milliard d’euros en 2025.
 
 <!-- p. 49 -->
-<!-- entete-page: Le financement par les administrations publiques 05 -->
 
 Les opérateurs comme Santé publique France fi-nancent 0,5 % de la DCSi, soit 2 milliards d’euros. Il s’agit principalement des dépenses de gestion du système de santé (fiche 28), qui englobent différents opérateurs, comme la Haute autorité de santé (an-nexe 2). Le financement de la DCSi par la Sécurité sociale croît au même rythme que l’ensemble de la prise en charge publique (+3,3 %). Le financement de la DCSi par les collectivités locales est plus soutenu (+4,0 %) en raison de la nature de celui-ci : il est principalement dévolu aux soins de longue durée (fiche 26), eux-mêmes dynamiques (+4,7 % en 2025). Les dépenses des autres financeurs publics con-naissent une croissance plus modérée.
 
@@ -1946,7 +1911,6 @@ forfait journalier hospitalier : c’est la dépense que l’État a prise en ch
 - Financés par la Sécurité sociale (28,1 milliards d’euros). Ils prennent dans ce cas souvent la forme d’exonérations du reste à charge, payé par la Sécurité sociale plutôt que par l’assuré ou son éventuelle complémentaire santé. Le principal dispositif est celui relatif aux affections de longue durée, qui permet la prise en charge du ticket mo-dérateur pour les soins reconnus en lien avec une affection dont souffre le bénéficiaire : ‒ 27,2 milliards d’euros de ticket modérateur exonéré ;
 
 <!-- p. 50 -->
-<!-- entete-page: 05 Le financement par les administrations publiques -->
 
 ‒ 0,9 milliard d’euros de liberté tarifaire sur les
 
@@ -1989,14 +1953,12 @@ Base 100 en 2021
 Champ > Hors dispositifs Covid-19. Les financements complémentaires du reste à charge excluent les soins en hôpital public. Les exonérations de franchises et participations forfaitaires ne sont pas incluses dans ces estimations. Source > Drees, comptes de la santé.
 
 <!-- p. 51 -->
-<!-- entete-page: Le financement par les administrations publiques 05 -->
 
 ###### Les dépenses liées aux affections de longue durée s’élèvent à 17,6 milliards d’euros en 2025 hors hôpital public
 
 Le dispositif le plus coûteux concerne la couverture du reste à charge pour les personnes en affection de longue durée (ALD), pour leurs soins relatifs à cette affection (hors hôpital public). En 2025, les dé-penses associées s’établissent à 17,6 milliards d’euros, soit 59,5 % de l’ensemble des finance-ments publics dédiés au reste à charge. La complémentaire santé solidaire, le deuxième dis-positif plus conséquent, qui permet sous conditions de ressources d’avoir accès à une complémentaire santé financée par la Sécurité sociale, correspond à des dépenses de 3,2 milliards d’euros en 2025 (hors hôpital public). Il est suivi par le dispositif finançant le reste à charge des personnes en situation d’inva-lidité, dont les dépenses s’établissent à 3,1 milliards d’euros en 2025 (hors hôpital public). En France, lorsque le ticket modérateur dépasse 24 euros, le supplément est payé par les administra-tions publiques, afin d’éviter un reste à charge trop lourd pour les patients ou leur complémentaire lors de soins coûteux. Ce dispositif représente en 2025 une dépense de 1,7 milliard d’euros. Enfin, l’AME, constitue le quatrième dispositif le plus important. Les dispositifs suivants représentent une dépense moindre, de 4,2 milliards d’euros. La complémentaire santé solidaire est le dispositif dont les dépenses croissent le plus fortement en 2025 (+9,7 %). Les dépenses d’ALD augmentent de 5,3 %, un peu plus rapidement que l’ensemble des dispositifs (+4,4 %), comme les dépenses liées à l’AME (+4,8 %). Les dépenses au profit des personnes en situation d’invalidité et des invalides de guerre diminuent lé-gèrement (respectivement -4,4 % et -2,8 %), tout comme la prise en charge du ticket modérateur pour les personnes bénéficiaires de l’allocation de solida-rité aux personnes âgées (-7,5 %). Si les dépenses liées à la maternité se stabilisent (+1,1 %), les dépenses liées aux nouveau-nés re-fluent (-4,1 %), en lien avec la baisse de la natalité en 2025 (-2,1 %).
 
 <!-- p. 52 -->
-<!-- entete-page: 05 Le financement par les administrations publiques -->
 
 ###### Tableau 3 Dispositifs de financement du reste à charge hors hôpital public par les administrations publiques par catégorie
 
@@ -2039,7 +2001,6 @@ Le dispositif le plus coûteux concerne la couverture du reste à charge pour le
 Les rémunérations directes, c’est-à-dire les verse-ments de l’Assurance maladie aux établissements et aux professionnels qui ne sont pas liés à des presta-tions, s’élèvent à 59,3 milliards au total en 2025 (ta-bleau 4), en hausse de 1,2 %, et de 4,5 % depuis 2021. Ces rémunérations directes représentent 21,7 % de la dépense publique de santé. Ainsi, la prise en charge par la Sécurité sociale des cotisations des médecins conventionnés secteur 1 correspond à une dépense de 2,2 milliards d’euros en 2025 et le forfait patientèle médecin traitant (hors contribution des organismes complémentaires) à une dépense de 0,6 milliard d’euros (le forfait pa-tientèle médecin traitant est une rémunération forfai-taire au médecin pour le suivi de ses patients en sa qualité de médecin traitant). Des transferts en sens inverse, vers les administra-tions publiques, existent également : les remises conventionnelles ou d’accès dérogatoires sur les médicaments et dispositifs médicaux (délivrés en ville ou en sus à l’hôpital) versées par les industries pharmaceutiques à l’Assurance maladie sont comp-tabilisées en diminution des dépenses publiques dans les comptes de la santé. En 2025, ces remises s’élèvent à 10,8 milliards, dont 6,2 milliards d’euros au titre des médicaments délivrés en ville (fiche 21).
 
 <!-- p. 53 -->
-<!-- entete-page: Le financement par les administrations publiques 05 -->
 
 ###### Tableau 4 Décomposition de la DCSi financée par les administrations publiques par composante et par type de dépenses en 2025
 
@@ -2070,7 +2031,6 @@ Les rémunérations directes, c’est-à-dire les verse-ments de l’Assurance m
 La part des rémunérations directes perçues par les médecins et sages-femmes est supérieure en 2025 de 0,5 point à la part de 2019, notamment à la faveur des revalorisations récentes du forfait patientèle mé-decin traitant et de la rémunération sur objectifs de santé publique. Les ambulanciers ont également bénéficié, depuis 2021, de fortes revalorisations de l’indemnité de garde ambulancière. Ainsi, en 2025, la Sécurité so-ciale a versé 0,5 milliard d’euros au titre de cette indemnité, contre 0,1 milliard d’euros en 2021. Avec ces revalorisations, la part des versements directs des administrations publiques dans la con-sommation de transports sanitaires est passée en 2021 de 3,7 % en 2021 et à 9,3 % en 2025. Depuis 2023, cette part décroît toutefois (elle avait atteint 12,2 %), en raison de l’arrêt de certaines aides transitoires versées aux ambulanciers. ■
 
 <!-- p. 54 -->
-<!-- entete-page: 05 Le financement par les administrations publiques -->
 
 ###### Graphique 4 Part des rémunérations directes dans les soins ambulatoires
 
@@ -2124,7 +2084,6 @@ Source > Drees, comptes de la santé.
 ###### Pour en savoir plus > Plaindoux, M., Reduron., V. Drees, Études et Résultats. À paraître.
 
 <!-- p. 55 -->
-<!-- entete-page: e 06 • Le financement par les organismes Le financement par les organismes complémentaires 06 -->
 
 06
 
@@ -2145,7 +2104,6 @@ les comptes de la santé utilisent une version prélimi-naire des données de l�
 [^2]: 2 Les activités techniques auxiliaires recouvrent princi-palement les activités de laboratoire de biologie médi-cale, l’imagerie médicale et les transports sanitaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 06 Le financement par les organismes complémentaires -->
 
 ###### Tableau 1 Financement de la DCSi par les organismes complémentaires par composante
 
@@ -2179,7 +2137,6 @@ les comptes de la santé utilisent une version prélimi-naire des données de l�
 FPMT : forfait patientèle médecin traitant ; ns : non significatif ; nd : non disponible. Note > Avant 2021, les dépenses relatives aux prestations connexes à la santé, à la périphérie des soins et aux frais d'hébergement à l'hôpital ou en cure ne sont pas distinguées. Les données pour le FPMT ne sont pas disponibles avant 2021. Lecture > Frais d'hébergement à l'hôpital ou en cures : suppléments chambres particulières, télévision, frais de long séjour, etc. Prestations à la périphérie des soins de santé : ostéopathie, psychothérapie, etc. et prestations individuelles de prévention. L'évolution des prestations à la périphérie des soins de santé n'est pas présentée car une partie de l'évolution s'explique par un taux de déclaration qui peut varier d'une année sur l'autre. En 2025, les organismes complémentaires prennent en charge 14,1 milliards d'euros de la DCSi pour les soins en ville. Source >  Drees, comptes de la santé.
 
 <!-- p. 57 -->
-<!-- entete-page: Le financement par les organismes complémentaires 06 -->
 
 ###### Tableau 2 Financement de la DCSi par type d’organismes complémentaires en 2025
 
@@ -2213,7 +2170,6 @@ FPMT : forfait patientèle médecin traitant ; ns : non significatif ; nd : non 
 1.FPMT : forfait patientèle médecin traitant. Lecture > En 2025, les organismes complémentaires prennent en charge 5,8 milliards d'euros de dépenses d'optique médi-cale, ce qui représente 13,3 % du total dépensé par les organismes complémentaires. Source > Drees, comptes de la santé.
 
 <!-- p. 58 -->
-<!-- entete-page: 06 Le financement par les organismes complémentaires -->
 
 ###### Graphique 1 Dépenses des organismes complémentaires par composante de la DCSi en 2025
 
@@ -2314,7 +2270,6 @@ Le taux de prise en charge de la DCSi par les OC augmente légèrement en 2025, 
 De 2010 à 2019, le taux de prise en charge par les organismes complémentaires a peu varié, s’établis-sant à 12,7 % en moyenne sur la période (graphique 2). La crise sanitaire a entraîné une di-minution de la part des dépenses de santé des OC de plus d’un point, de 12,7 % en 2019 à 11,5 % en 2020. En effet, l’épidémie a induit une hausse des dépenses de la Sécurité sociale dans l’ensemble des dépenses de santé. En 2021, la part des OC dans le financement de la DCSi augmente très légè-rement, à 11,6 %, dans un contexte d’’amélioration de la situation sanitaire. Elle progresse de 0,3 point entre 2021 et 2023, puis continue d’augmenter de 0,3 point en 2024 et 0,1 point en 2025. Son niveau actuel reste cependant inférieur à celui de 2019. La participation des OC au financement des soins hospitaliers, très largement assuré par la Sécurité sociale, est limitée à 3,3 % pour les soins hospita-liers publics, mais plus élevée pour les soins hospi-taliers privés (6,2 %). En matière de soins et prothèses dentaires, le taux de prise en charge par les OC reste stable entre 2024 et 2025. La moyenne de prise en charge de ce poste est de 44,4 % depuis 2021, contre 36,8 % avant la période Covid-19. Le financement des soins ambulatoires hors soins et prothèses dentaires par les OC est quasi stable en 2025 (+0,1 point). Ce taux est toutefois inférieur à son niveau de 2019 (-0,7 point). Dans l’optique médicale, la prise en charge par les OC progresse de 1,1 point par rapport à 2024 et de 2,4 points par rapport à 2019. En revanche, le taux de prise en charge des audioprothèses par les OC recule de 1,2 point par rapport à l’année précédente.
 
 <!-- p. 59 -->
-<!-- entete-page: Le financement par les organismes complémentaires 06 -->
 
 ###### Graphique 2 Taux de financement de la DCSi par les organismes complémentaires
 
@@ -2349,7 +2304,6 @@ l’Assurance maladie ; un déremboursement de l’Assu-rance maladie conduit do
 [^1]: 1 Pour une majorité de contrats, les OC ne remboursent que les médicaments déjà partiellement remboursés par
 
 <!-- p. 60 -->
-<!-- entete-page: 06 Le financement par les organismes complémentaires -->
 
 ###### Graphique 3 Taux de financement par les OC des postes du 100 % santé
 
@@ -2387,7 +2341,6 @@ Note > Avant 2021, les dépenses relatives aux prothèses dentaires ne sont pas 
 assurant une couverture santé. Drees, rapport.
 
 <!-- p. 61 -->
-<!-- entete-page: e 07 • Le reste à charge des ménages Le reste à charge des ménages 07 -->
 
 07
 
@@ -2396,7 +2349,6 @@ Après intervention des administrations publiques et des organismes complémenta
 Le montant total des dépenses financées par les ménages sur le champ de la dépense courante de santé au sens international (DCSi) s’établit à 34,1 milliards d’euros en 2025 (tableau 1), après 33,4 milliards d’euros en 2024. Ce reste à charge (RAC) représente 9,7 % du financement total de la DCSi et environ 495 euros par habitant. Près de 42 % du RAC concerne les soins de longue durée (SLD). Les montants agrégés de RAC augmentent pour l’en-semble des grandes composantes de la DCSi (CSBM, prévention, SLD). Les différentes compo-santes de la CSBM voient leur RAC progresser en va-leur, à l’exception des dispositifs médicaux (-1,6 % en 2025). Le RAC augmente fortement en prévention (+27,5 %) et sur les activités techniques et auxiliaires (+18,9 %), même si leur poids dans le total du RAC reste très minoritaire. Le taux de RAC sur le périmètre de la DCSi diminue légèrement en 2025, de 9,8 % à 9,7 %, avec la baisse du taux de RAC des SLD (20,4 % en 2025, après 21,0 % en 2024) et des dispositifs médicaux (16,3 % en 2025, après 17,0 % en 2024) [gra-phique 1]. Le taux de RAC pour les soins courants en ville diminue également légèrement (-0,2 point). Le taux de RAC des soins hospitaliers demeure stable pour le secteur public (à 1,1%) et en légère baisse pour le secteur privé (6,3 % en 2025 après 6,4 %). Le taux de RAC sur le périmètre de la consomma-tion de soins et de biens médicaux (CSBM) s’établit à 7,7 % en 2025, comme en 2024. Entre 2010 et 2019, le taux de RAC a diminué de 11,7 % à 11,2 % de la DCSi. Cette baisse s’explique principalement par la forte progression du nombre de personnes en affections de longue durée (ALD), due au double effet du vieillissement de la popula-tion et de l’augmentation de la prévalence à âge donné, et par la meilleure prise en charge des dé-penses de dispositifs médicaux par les organismes complémentaires (OC) sur cette période (le taux de RAC des dispositifs médicaux a ainsi diminué de 27,8 % en 2010 à 19,0 % en 2019). Cette hausse de la prise en charge par les OC s’est notamment ma-nifestée sur les dispositifs d’optique médicale. En 2020, la crise sanitaire entraîne une diminution du taux de RAC pour l’ensemble des composantes de la DCSi, exceptés celui des activités techniques et auxi-liaires (4,2 % en 2020 après 4,0 % en 2019) et celui les dispositifs médicaux (22,5 % après 19,0 %), qui augmente fortement avec l’achat de masques sani-taires non remboursables. Le taux de RAC total a ainsi diminué à 10,3 %. Cette baisse de 0,9 point est due à la prise en charge par l’Assurance maladie de la plupart des dépenses exceptionnelles pour lutter contre l’épidémie de Covid-19, doublée d’un change-ment de structure des dépenses de santé cette année (beaucoup moins de dépenses de santé hors soins hospitaliers, dépenses où le taux de reste à charge est en moyenne plus élevé qu’en établissement de santé). Le taux de RAC a continué de diminuer en 2021, jusqu’à 9,8 %, et a augmenté ensuite à 9,9 % en 2022. Le taux de RAC diminue depuis, avec une baisse du RAC pour les SLD, les soins hospitaliers et les dispositifs médicaux. Le taux de RAC pour les soins ambulatoires (soins courants en villle et activités techniques et auxilliaires) a connu deux dynamiques différentes sur la période 2010-2025. De 2010 à 2021, il a baissé progressivement, passant de 17,9 % à 12,5 %. Il est un peu remonté depuis, pour atteindre 13,3 % en 2025. Ceci s’explique notamment par la hausse des dépenses en dépassements d’honoraires, la baisse des remboursements par la Sécurité sociale des soins dentaires depuis octobre 2023, et par le doublement des participations forfaitaires et franchises médicales. Le taux de RAC pour les dépenses de médicaments en ambulatoire est stable depuis 2022 (aux alentours de 13 %), après une diminution progressive entre 2010 (14,6 %) et 2020 (12,4 %).
 
 <!-- p. 62 -->
-<!-- entete-page: 07 Le reste à charge des ménages -->
 
 ###### Tableau 1 Décomposition du reste à charge des ménages, par composante de la DCSi
 
@@ -2488,7 +2440,6 @@ En %
 Note > Les taux de reste à charge inférieurs à 12 % sont représentés sur le graphique de gauche, et ceux supérieurs à 12 % sur le graphique de droite. Lecture > En 2025, le reste à charge représente 9,7 % du total de la DCSi. Pour les médicaments en ambulatoire, 13,2 % des dépenses sont à la charge des ménages. Source > Drees, comptes de la santé.
 
 <!-- p. 63 -->
-<!-- entete-page: Le reste à charge des ménages 07 -->
 
 Entre 2010 et 2019, le taux de RAC pour les SLD a faiblement augmenté, passant de 24,3 % à 24,9 %. Il diminue continûment depuis, pour s’établir à 20,4 % en 2025, du fait d’une augmentation dynamique des dépenses publiques en SLD. En 2025, le RAC s’élève à 495 euros par habitant en moyenne
 
@@ -2561,7 +2512,6 @@ Prévention
 Lecture > En 2025, le reste à charge représente 6,3 % du total de la consommation de soins hospitaliers privés, soit une dépense de 25 euros en moyenne par habitant. Source > Drees, comptes de la santé.
 
 <!-- p. 64 -->
-<!-- entete-page: 07 Le reste à charge des ménages -->
 
 ###### Graphique 3 Décomposition de la variation du taux de reste à charge de 2024 à 2025
 
@@ -2628,7 +2578,6 @@ plus faible chez les retraités aisés et très élevé pour certains ménages m
 ### Les soins hospitaliers
 
 <!-- p. 70 -->
-<!-- entete-page: 08 Les soins hospitaliers publics -->
 
 08
 
@@ -2660,7 +2609,6 @@ En comptabilité nationale, la production de soins hospitaliers publics est éva
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Les soins hospitaliers publics 08 -->
 
 <!-- tableau id=p071-t077 pages=71 -->
 - **Titre** : Tableau 2  Évolution des soins hospitaliers publics par poste de dépense en 2025
@@ -2685,7 +2633,6 @@ En 2025, le volume de soins hospitaliers publics pro-gresse quasiment au même r
 [^1]: 1 Une discipline coûteuse pèsera donc davantage sur l’évolution en volume qu’une discipline moins coûteuse, toutes choses égales par ailleurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 08 Les soins hospitaliers publics -->
 
 ###### Graphique 1 Évolution du volume des soins hospitaliers publics
 
@@ -2743,7 +2690,6 @@ Note > Le volume de l’ensemble des soins hospitaliers publics comprend un effe
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Les soins hospitaliers publics 08 -->
 
 L’activité de soins de médecine, chirurgie, obsté-trique et odontologie (MCO) représente la majeure partie des activités de soins hospitaliers (77 %) et constitue le premier facteur de croissance de son volume. Elle est mesurée à travers l’évolution du nombre de séjours des différentes catégories de soins de même nature (classés en « groupes homo-gènes de malade » [tableau 3]). En 2025, elle est de nouveau dynamique (+2,8 %, après +2,7 %) et croît à un rythme plus soutenu que celui observé avant la crise sanitaire (+1,9 % en moyenne de 2014 à 2019). Elle est notamment por-tée par la prise en charge des affections de l’appareil circulatoire et des affections et traumatismes de l’ap-pareil musculosquelettique et du tissu conjonctif, ainsi que par l’accélération des prises en charge de soins critiques. À l’inverse, les prises en charge d’af-fections respiratoires diminuent en volume en 2025. L’activité de soins en psychiatrie représente 13 % de l’activité hospitalière du secteur public. Elle est me-surée à travers l’observation du nombre de journées d’hospitalisation complète, du nombre de journées d’hospitalisation partielle et du nombre d’actes am-bulatoires. Elle recule de nouveau en 2025 (-1,9 %, après -1,6 %), après avoir diminué chaque année depuis 2014 (première année de disponibilité de la série), à l’exception du rebond post-Covid-19. La baisse structurelle du nombre de journées d’hospi-talisation complète depuis 2013 (-26 %) et partielle (-33 %) n’est pas compensée par la hausse des prises en charge en ambulatoire (soins de très courte durée, [fiche 09]), relativement modérée (+7 % depuis 2013). À l’inverse, l’activité en soins médicaux et de réadap-tation (SMR) [9 % de l’activité] poursuit en 2025 la reprise amorcée en 2022. Elle est mesurée à tra-vers l’observation du nombre de journées d’hospitali-sation complète et partielle. En 2025, elle progresse ainsi de 3,0 %, après +2,8 % en 2024. En 2025, l’ac-tivité en SMR demeure en dessous de son niveau de 2019, du fait d’une baisse importante du nombre de journées d’hospitalisation complète (-9 %). Enfin, l’activité d’hospitalisation à domicile, bien que très minoritaire dans l’activité du secteur hospitalier public (1 %), est très dynamique. Elle progresse de 6,2 % en 2025, et de 18 % depuis 2019. Avec une progression dynamique des volumes et une hausse des dépenses totales qui reste contenue, les
 
@@ -2752,7 +2698,6 @@ prix des soins hospitaliers publics augmentent de nouveau très modérément en 
 La Sécurité sociale est le principal financeur des dé-penses de soins hospitaliers publics (tableau 4) : en 2025, le taux de prise en charge des soins hospita-liers publics par l’Assurance maladie obligatoire s’établit à 94,6 %. En ajoutant le financement des administrations centrales (aide médicale de l’État, hôpitaux militaires, dépenses au titre des invalides de guerre, dispositifs Covid-19 financés par Santé publique France), le financement des soins hospita-liers publics par les administrations publiques atteint 95,6 % en 2025. Le reste à charge après prise en compte du finance-ment des administrations publiques représente 4,4 % des dépenses. Il comprend les tickets modé-rateurs, les forfaits journaliers et autres forfaits (for-faits patient urgence, forfait actes lourds, etc.). Il est majoritairement pris en charge par les organismes complémentaires, si bien que le reste à charge des ménages est, en moyenne, résiduel (1,1 % en 2025). Ce faible taux de reste à charge moyen n’ex-clut pas l’existence de restes à charge ponctuelle-ment élevés. Les ménages et les organismes com-plémentaires financent aussi des prestations hospitalières ne relevant pas de soins et donc du pé-rimètre de la DCSi. C’est notamment le cas des dé-penses de prestations délivrées aux usagers et ac-compagnants par les établissements publics hospitaliers. Composées principalement de majora-tion pour chambre particulière, elles s’élèvent à 0,8 milliard d’euros en 2025. Le taux de financement public des soins hospita-liers publics augmente tendanciellement (+2 points depuis 2010 [graphique 2]), avec la prévalence des personnes atteintes d’affections longue durée (ALD), qui bénéficient d’une prise en charge à 100 % des soins en lien avec leur ALD (hors forfait journalier). Du côté des ménages et des orga-nismes complémentaires, la part des dépenses prises en charge baisse également, du fait de la diminution de la durée moyenne des séjours, via le forfait journalier. ■
 
 <!-- p. 74 -->
-<!-- entete-page: 08 Les soins hospitaliers publics -->
 
 <!-- tableau id=p074-t085 pages=74 -->
 - **Titre** : Tableau 4  Financement des dépenses de soins hospitaliers publics en 2025
@@ -2837,7 +2782,6 @@ Source > Drees, comptes de la santé.
 hospitalière 2025 : MCO, urgences, HAD.
 
 <!-- p. 75 -->
-<!-- entete-page: Les soins hospitaliers privés 09 -->
 
 09
 
@@ -2868,7 +2812,6 @@ nd : données non disponibles. 1. Sont retenus ici uniquement les EBNL sur la gr
 [^1]: 1 Les rémunérations retenues correspondent à l’activité des praticiens en clinique ; leurs soins réalisés en ville sont comptabilisés parmi les soins ambulatoires.
 
 <!-- p. 76 -->
-<!-- entete-page: 09 Les soins hospitaliers privés -->
 
 ###### Graphique 1 Décomposition de l’évolution des soins hospitaliers privés entre volume et prix
 
@@ -2905,7 +2848,6 @@ Lecture > En 2025, la consommation de soins hospitaliers privés augmente de 2,6
 En 2025, les rémunérations versées aux cliniques privées s’élèvent à 20,4 milliards d’euros, soit 73,3 % de la consommation de soins hospitaliers privés (+2,0 % d’augmentation par rapport à 2024). Les rémunérations des praticiens atteignent 7,1 mil-liards d’euros, soit 25,4 % de la dépense, et progres-sent plus rapidement (+4,7 %). Ces dernières sont constituées pour l’essentiel des honoraires, qui re-présentent 6,7 milliards d’euros (+4,4 %). Les cures thermales, représentent 0,4 milliard d’euros. Les spécialités de médecine constituent le premier poste de rémunération des praticiens en clinique, avec 2,8 milliards d’euros en 2025, soit 39,1 % du total. Elles précèdent les spécialités de chirurgie, qui représentent 2,2 milliards d’euros, soit 30,7 %, et les spécialités médico-chirurgicales, regroupant notam-ment la gynécologie-obstétrique, l’oto-rhino-laryngo-logie et l’ophtalmologie, avec 0,8 milliard d’euros, soit 11,8 %. Ces trois spécialités concentrent ainsi près de 80 % des rémunérations des praticiens. En 2025, les rémunérations des spécialités de chirurgie augmentent davantage (+6,1 %) que celles des spé-cialités de médecine (+4,8 %) tandis que celles des spécialités médico-chirurgicales progressent plus modérément (+2,6 %). Parmi les autres postes, les dépenses de médecins généralistes augmentent le plus (+11% en 2025). Le taux moyen de dépassements d’honoraires s’éta-blit à 39,0 % du tarif opposable. Il varie fortement selon les catégories de praticiens : il dépasse 72 % pour les spécialités de chirurgie et les spécialités médico-chirurgicales, contre 31,3 % pour les spé-cialités de médecine. Il est en revanche très faible pour les laboratoires de biologie médicale, les mé-decins généralistes, les spécialités de plateaux techniques et les kinésithérapeutes. Au sein des grands types d’activité hospitalière, les soins de médecine, chirurgie et obstétrique (MCO) constituent le premier poste de dépense. Ils attei-gnent 11,5 milliards d’euros en 2025, soit 41,3 % de la consommation totale de soins hospitaliers privés, et augmentent de 1,6 %. Les dépenses de soins mé-dicaux et de réadaptation (SMR) s’élèvent à 3,2 mil-liards d’euros et progressent de 3,9 %, soit la hausse la plus élevée parmi les disciplines.
 
 <!-- p. 77 -->
-<!-- entete-page: Les soins hospitaliers privés 09 -->
 
 ###### Tableau 2 Rémunérations des praticiens en clinique par catégorie en 2025
 
@@ -2954,7 +2896,6 @@ En 2025, les rémunérations versées aux cliniques privées s’élèvent à 20
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 09 Les soins hospitaliers privés -->
 
 En 2025, les dispositifs médicaux facturés en sus progressent fortement (+4,5 %). Les dépenses de médicaments inscrits sur la liste en sus ou pris en charge au titre d’un accès dérogatoire progressent plus modérément (+1,9 %)1. Les dépenses de psy-chiatrie augmentent de 1,9 %, celles de dialyse de 0,9 %. Enfin, les dépenses d’hospitalisation à domi-cile sont quasi stables (+0,1 %), comme pour celles des cures thermales. La Sécurité sociale finance près de 90 %des soins hospitaliers privés
 
@@ -2980,7 +2921,6 @@ aux rémunérations des cliniques, tandis que les biens de la liste en sus sont 
 [^1]: 1 Les biens médicaux utilisés au cours d’un séjour sont soit inclus dans le tarif du séjour, ils sont alors dits « in-tra-GHS », soit facturés séparément lorsqu’ils figurent sur la liste en sus. Les biens intra-GHS sont intégrés
 
 <!-- p. 79 -->
-<!-- entete-page: Les soins hospitaliers privés 09 -->
 
 ###### Graphique 2 Évolution de la structure du financement des soins hospitaliers privés
 
@@ -3051,7 +2991,6 @@ résultats 2025, prévisions 2026. > Comité économique de l’hospitalisation 
 MCO, urgences, HAD.
 
 <!-- p. 80 -->
-<!-- entete-page: 10 Le secteur hospitalier e 10 • Le secteur hospitalier -->
 
 10
 
@@ -3072,7 +3011,6 @@ Les activités des établissements de santé peuvent être regroupées en quatre
 Les trois premières disciplines (MCO, SMR et PSY) regroupent des prises en charge à temps complet (séjours avec nuitée, en général) et d’autres à temps partiel (séjours sans nuitée). En psychiatrie, des prises en charges de très courte durée (moins de 3 heures), dites ambulatoires - et distinctes des hospitalisations à temps partiel - sont également organisées dans les centres médico-psycholo-giques, les unités de consultation des services, et les centres d’accueil thérapeutique à temps partiel. Par ailleurs, les unités de soins de longue durée (USLD), rattachéesqui appartiennent quasi exclusivement au secteur public, forment une composante spécifique de l’offre de soins hospitaliers. Elles accueillent des patients présentant une perte d’autonomie, du fait de leur âge ou de leur parcours de santé, nécessitant des soins souvent peu techniques mais sur une longue durée. Dans tous les pays de l’Organisation de coopération et de développement économiques (OCDE), les comptes de la santé regroupent pour cette raison l’analyse des USLD avec celle des Ehpad (qui ne sont pas juridiquement des établissements de santé) au sein de la catégorie des soins de longue durée (fiche 26) : leur activité n’est pas étudiée dans cette fiche. Le secteur public offre 74 % des capacités d’accueil en hospitalisation complète (soit 249 900 des 338 200 lits ouverts à fin 2024), 69 % en hospitalisation partielle et 78 % en hospitalisation à domicile (HAD) [tableau 1]. Le secteur public représente une plus grande part des lits d’hospitalisation complète en MCO (80 %), qu’en psychiatrie (70 %) ou qu’en SMR (65 %). En hospitalisation partielle, le secteur public concentre 89 % des places en psychiatrie, mais 56 % en SMR et 61 % en MCO, surtout du fait de la chirurgie. Les
 
 <!-- p. 81 -->
-<!-- entete-page: Le secteur hospitalier 10 -->
 
 spécialisations sectorielles sont en effet visibles aussi au sein du court séjour (MCO) : le secteur public offre en médecine 88% des lits et 86% des places, et en gynécologie-obstétrique 81 % des lits et 90 % des places, tandis que les cliniques privées offrent 40 % des lits et 61 % des places de chirurgie ambulatoire.
 
@@ -3103,7 +3041,6 @@ Un « virage ambulatoire » au long cours Au cours des dernières années, comme
 [^1]: 1 Les actes de psychiatrie ambulatoire ne sont pas décomptés comme des hospitalisations.
 
 <!-- p. 82 -->
-<!-- entete-page: 10 Le secteur hospitalier -->
 
 ###### En moyen séjour (SMR), une croissance de l’activité modérée
 
@@ -3144,7 +3081,6 @@ Secteur privé lucratif : séjours d'hospitalisation complète Secteur privé lu
 Note > MCO : médecine, chirurgie, obstétrique et odontologie. Lecture > En 2025, les établissements de santé privés à but lucratif ont pris en charge 5,2 millions de journées d’hospitalisation partielle (sans nuitée) en MCO. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA. Sources > ATIH, PMSI-MCO, traitements Drees.
 
 <!-- p. 83 -->
-<!-- entete-page: Le secteur hospitalier 10 -->
 
 ###### Graphique 2 Activité de moyen séjour (SMR) en hospitalisation complète et partielle (journées), par secteur
 
@@ -3181,7 +3117,6 @@ Le nombre de prises en charge à temps partiel diminue de 2,7 % en 2025 pour la 
 [^2]: 2 Pour mesurer l’activité ambulatoire, tous les actes d’entretien, démarche, groupe et accompagnement de la grille EDGARX sont comptabilisés ici.
 
 <!-- p. 84 -->
-<!-- entete-page: 10 Le secteur hospitalier -->
 
 ###### L’activité d’hospitalisation à domicile poursuit sa progression
 
@@ -3212,7 +3147,6 @@ Secteur privé lucratif : journées d'hospitalisation complète Secteur privé l
 Note > Dans le temps complet, les prises en charge correspondent à des hospitalisations (de plus de 24 heures), et n'incluent pas ici les hospitalisations à domicile. Dans le temps partiel, elles, incluent à la fois des hospitalisations en hôpital de jour ou de nuit (de 3 à 24 heures), et des venues en ateliers thérapeutiques (rapportées en journées). Les actes de psychiatrie ambulatoire incluent les actes ambulatoires de psychiatrie (de moins de 3 heures) de type entretien, démarche, groupe et accompagnement selon la grille EDGARX. Lecture > En 2025, les établissements de santé privés à but lucratif ont pris en charge 5,0 millions de journées d’hospitalisation partielle en psychiatrie. Champ > France (incluant Saint-Martin et Saint-Barthélemy), y compris le SSA, hors secteur pénitentiaire. Sources > Drees, SAE 2013-2024, ATIH, RIM-P 2024-2025, traitements Drees.
 
 <!-- p. 85 -->
-<!-- entete-page: Le secteur hospitalier 10 -->
 
 ###### Graphique 4 Nombre de séjours en hospitalisation à domicile (HAD), par secteur
 
@@ -3281,7 +3215,6 @@ Taux de croissance (en %) Variations par catégorie (en niveau)
 Note > Le personnel médical regroupe les médecins et assimilés salariés, les internes, docteurs juniors et faisant fonction d’internes et les sages-femmes salariées. Le personnel non médical soignant comprend les infirmières, les aides-soignantes ainsi que le personnel salarié d’encadrement des services de soins, les salariés psychologues, psychanalystes et psychothérapeutes non-médecins, les agents de services hospitaliers et le personnel de rééducation. La catégorie « personnel non soignant » rassemble le personnel administratif, le personnel éducatif et social, le personnel médico-technique, technique et ouvrier. Lecture > En 2024, les effectifs salariés hospitaliers croissent de 0,7 % par rapport à 2023 : les effectifs de personnel médical augmentent de 4 700, ceux de personnel non médical soignant augmentent de 2 900, et ceux de personnel non soignant augmentent de 2 900. Champ > Salariés du secteur hospitalier, public et privé, présents au 31 décembre (personnes physiques), y compris contrats aidés, hors stagiaires, externes et apprentis ; France. Sources > Insee, SIASP, DADS/BTS et FDT, calculs Drees; Drees, SAE.
 
 <!-- p. 86 -->
-<!-- entete-page: 10 Le secteur hospitalier -->
 
 ###### Le nombre de passage aux urgences augmente
 
@@ -3302,7 +3235,6 @@ AM : Assurance maladie ; GHS : groupe homogène de séjour. Note > Ce schéma re
 Le financement du secteur hospitalier suit majori-tairement une logique de tarification à l’activité (T2A). Lorsqu’un patient est admis à l’hôpital, son séjour est codifié dans une catégorie appelée « groupe homogène de séjour » (GHS) à partir de l’ensemble des actes qu’il reçoit, de la durée de son séjour, de la complexité de son état de santé, etc. Pour chaque GHS, un tarif de référence est fixé pour les établissements du secteur public, d’une part, et pour ceux du secteur privé lucratif, d’autre part. Ces tarifs, souvent compris entre quelques centaines et quelques milliers d’euros, servent de base au financement du séjour par l’Assurance maladie. Dans le secteur privé, ce tarif ne couvre pas les honoraires des médecins exerçant en libéral, alors qu’il englobe tous les soins dans le secteur public. Ces mécanismes de tarification permettent d’articuler la description de l’activité des hôpitaux (séjours, durée, patientèle, etc.) et de leur comptabilité (schéma 1). Au-delà de la tarification à l’activité, l’Assurance maladie peut fournir un financement additionnel dans des cas spécifiques, tels que la prise en charge des médicaments innovants. L’ensemble du financement des hôpitaux par l’Assurance maladie, principalement via le mécanisme de tarif, est piloté chaque année par l’Objectif national des dépenses d’assurance maladie (Ondam) hospitalier. La dégradation des comptes financiers des hôpitaux publics se poursuit en 2024 La principale source de financement des hôpitaux publics1 est l’Assurance maladie (77 % des ressources du budget principal, qui regroupe les activités de court (MCO) et de moyen séjour (SMR) ainsi que de psychiatrie) et le principal poste de dépense concerne le personnel (60 % des dépenses du budget principal). En 2024, le déficit global des hôpitaux publics s'est accentué et a atteint 2,9 milliards d’euros (après 2,4 milliards en 2023), soit 2,7 % de leurs recettes, une proportion inobservée depuis 2005. Cette nouvelle dégradation est largement attribuable à la détérioration du résultat d’exploitation, qui peut notamment s’expliquer par le non-dégel du coefficient prudentiel de 0,7 % des tarifs décidé en fin d’année 2024 et par la réduction des dispositifs de soutien mis en place pendant la crise sanitaire. Cette détérioration s’inscrit aussi plus généralement dans un contexte de hausse passée de l’inflation, mais également d’accélération du glissement-vieillesse-technicité (GVT) à la suite des revalorisations salariales décidées lors du Ségur de la santé en 2020 (du fait, par exemple, du raccourcissement de durées d’échelons ou de l’accroissement d’écarts d’indices entre échelons). D’après de premières estimations, le déficit global des hôpitaux publics atteindrait 2,3 milliards d’euros en 2025, soit 2,1 % de leurs recettes. L’effort d’investissement des hôpitaux publics fléchit en 2024, à 5,5 milliards d’euros (après 5,6 milliards en 2023), malgré les fonds prévus par l’État à la suite des accords du Ségur de la santé de 2020, qui a contribué à le rehausser les années précédentes. L’investissement des hopitaux publics représente 5,1 % des recettes en 2024, contre 5,4 % en 2023 et 4,7 % en 2019). Ce léger repli traduit vraisemblablement le retard pris sur de nombreux projets, en raison de la dégradation de la situation financière des établissements, du renchérissement des coûts des projets et d’importants compléments d’instruction potentiels (Le Ludec et Mulliez, 2024). Le financement des investissements hospitaliers repose sur des sources internes (capacité d’autofinancement [CAF]) ou externes (subventions dont le Fonds pour la modernisation et l’investissement en santé [FMIS], les emprunts, et autres ressources). La CAF, qui représente les ressources dégagées par l’activité des établissements pour assurer le financement de leur investissement, se replie fortement depuis 2021, en lien notamment avec la dégradation du résultat net.
 
 <!-- p. 87 -->
-<!-- entete-page: Le secteur hospitalier 10 -->
 
 À 1,0 % des recettes en 2024 (après 1,7 % en 2023 et 4,9 % en 2020, son dernier point haut), la capacité d’autofinancement (CAF) des hopitaux publics est nettement inférieure à l’effort d’investissement, qui s’élève à 5,1 % des recettes. En 2025, l’investissement s’élèverait à environ 5,4 milliards d’euros, et la CAF remonterait à 1,8 % des recettes.
 
@@ -3315,7 +3247,6 @@ Au-delà du financement de l’Assurance maladie, les établissements sont finan
 [^1]: 1 Dans cette section uniquement, les hôpitaux publics ne tiennent pas compte des établissements privés à but non lucratif.
 
 <!-- p. 88 -->
-<!-- entete-page: 10 Le secteur hospitalier -->
 
 libéraux), éventuellement réduit d’une participation des organismes complémentaires. Les frais connexes au séjour, tels que la facturation d’une chambre particulière, ne sont pas compris dans l’activité de santé en comptabilité nationale (fiche 8). ■
 
@@ -3352,9 +3283,10 @@ reste à un niveau élevé – Premiers résultats sur les établissements de sa
 ### Les soins courants en ville
 
 <!-- p. 90 -->
-<!-- entete-page: 11 Les soins des médecins généralistes e 11 • Les soins des médecins généralistes -->
 
 11
+
+#### Les soins des médecins généralistes
 
 En 2025, les soins de médecins généralistes représentent une dépense de 12,1 milliards d’euros, soit 3,4 % de la dépense courante de santé au sens international (DCSi). Ils augmentent de 6,0 %, en raison de la hausse du tarif de la consultation, et malgré une baisse de 5,5 % du volume de soins. Les médecins généralistes exercent très majoritairement en secteur 1 ; la part des soins de médecins généralistes du secteur 2 s’élève à 5 % : ces soins sont plus souvent composés d’actes techniques. La structure du financement des soins de médecins généralistes se stabilise en 2025 ; le taux de reste à charge des ménages s’établit à 6,5 % en 2025, après 6,6 % en 2024. Les dépenses de soins courants des médecins généralistes sont de nouveau très dynamiques en 2025
 
@@ -3381,7 +3313,6 @@ l’évolution du nombre de consultations ou la quantité de travail des médeci
 [^1]: 1 L’évolution en volume est une évolution à prix cons-tants (en valeur aux prix de l’année précédente, voir an-nexe 4). Elle est la résultante des évolutions constatées en valeur et en prix. Elle ne mesure pas directement
 
 <!-- p. 91 -->
-<!-- entete-page: Les soins des médecins généralistes 11 -->
 
 ###### Graphique 1 Décomposition de l'évolution des soins de médecins généralistes entre volume et prix
 
@@ -3426,7 +3357,6 @@ Enfin, si les soins fournis à distance (téléconsulta-tions) sont minoritaires
 Les contrats et assimilés représentent 18,3 % de la consommation de soins de médecins généralistes en 2025, soit 2,2 milliards d’euros (tableau 2). Ces rému-nérations ont progressé quasiment deux fois plus vite depuis 2021 (6,9 % par an en moyenne) que les ho-noraires (3,6 % par an en moyenne). En 2025, les rémunérations sur objectifs, contrats et intéressement, ont augmenté de 10,3 %, notamment avec la rémunération sur objectifs de santé publique (ROSP) [Assurance maladie, 2026].
 
 <!-- p. 92 -->
-<!-- entete-page: 11 Les soins des médecins généralistes -->
 
 ###### Graphique 2 Structure de la dépense de soins courants des médecins généralistes en 2024
 
@@ -3496,7 +3426,6 @@ CPTS : Communautés professionnelles territoriales de santé. MPS : Maisons de s
 Au 1er janvier 2025, 83 100 médecins généralistes (hors salariés hospitaliers exclusifs) exercent en France. L’effectif des médecins généralistes re-trouve ainsi son niveau de 2021 (83 000), mais reste inférieur à celui de 2015 (85 000).  En 2025, pour la deuxième année consécutive, les effectifs augmen-tent, après plusieurs années de baisse. Pour la première fois, en 2025, la croissance des ef-fectifs de médecins généralistes concerne à la fois les libéraux exclusifs (+0,2 %), les salariés exclusifs (hors salariés hospitaliers, c’est-à-dire des méde-cins exerçant en centre de santé par exemple) [+1,1 %] et les mixtes (qui partagent leur temps entre une activité libérale et une activité salariée) [4,2 %]. Cependant, la part des médecins généra-listes libéraux exclusifs continue de diminuer en 2025 (67,2 % en 2025, contre 67,5 % en 2024). En effet, le nombre de médecins généralistes exerçant en mode mixte croît rapidement (+3,7 % par an en moyenne depuis 2021), ce qui reflète notamment l’attrait de ce mode d’exercice chez les jeunes diplô-més.
 
 <!-- p. 93 -->
-<!-- entete-page: Les soins des médecins généralistes 11 -->
 
 <!-- tableau id=p093-t100 pages=93 -->
 - **Titre** : Tableau 3  Effectifs de médecins généralistes (hors salariés hospitaliers exclusifs) par mode d’exercice, au 1er janvier
@@ -3538,7 +3467,6 @@ Les dépassements d’honoraires pratiqués par les médecins généralistes rep
 Les quelques dépassements des médecins en sec-teur 1 (en cabinet libéral et en centre de santé) cor-respondent aux rares cas pour lesquels ces profes-sionnels sont autorisés à en facturer (notamment les dépassements pour exigence particulière du patient, par exemple quand un médecin se déplace au do-micile d’un patient à sa demande, sans qu’il n’y ait de motif médical avéré à ce déplacement). Ces dé-passements représentent cependant une part mi-nime des honoraires des médecins en secteur 1 (0,6 %). Depuis 2010, les dépassements représentent une part de moins en moins importante dans les hono-raires des médecins généralistes (3,9 % en 2010, 1,8 % en 2025).
 
 <!-- p. 94 -->
-<!-- entete-page: 11 Les soins des médecins généralistes -->
 
 ###### Graphique 3 Part des dépassements dans les honoraires des médecins généralistes
 
@@ -3576,7 +3504,6 @@ En 2025, la Sécurité sociale finance 78,3 % de la consommation de soins des m�
 En 2024, la part des dépenses financées par les or-ganismes complémentaires avait augmenté de 0,3 point, tandis que le reste à charge des ménages avait augmenté de 1,2 point, avec notamment le doublement de la participation forfaitaire sur les con-sultations et les actes médicaux au 15 mai 2024. Au total, en 2025, la structure de financement des soins de médecins généralistes se stabilise, et reste identique à celle de 2024 (graphique 4). Le taux de reste à charge des ménages est quasiment stable par rapport à 2024 (-0,1 point) malgré une nouvelle hausse des participations forfaitaires (+15 % en 2025, après +54 % en 2024). Le taux de finance-ment des soins de médecins généralistes par les or-ganismes complémentaires est également quasi-ment stable (-0,1 point). ■
 
 <!-- p. 95 -->
-<!-- entete-page: Les soins des médecins généralistes 11 -->
 
 <!-- tableau id=p095-t095 pages=95 -->
 - **Titre** : Tableau 5  Financement des soins de médecins généralistes en 2025
@@ -3659,9 +3586,10 @@ Note > En 2021, la bascule du financement de la complémentaire santé solidaire
 semaine en 2025. Drees, Études et Résultats, 1381.
 
 <!-- p. 96 -->
-<!-- entete-page: 12 Les soins des médecins spécialistes e 12 • Les soins des médecins spécialistes -->
 
 12
+
+##### Les soins des médecins spécialistes
 
 En 2025, les dépenses de soins courants de médecins spécialistes en ville s’élèvent à 11,8 milliards d’euros, soit 3,3 % de la dépense courante de santé au sens international (DCSi). Elles augmentent de 4,7 % par rapport à 2024, portées par les soins d’ophtalmologie et de cardiologie. La part des dépassements dans les honoraires des médecins spécialistes est en hausse depuis 2021, et atteint 19 % en 2025. Si les dépenses de médecins spécialistes demeurent majoritairement financées par l’Assurance maladie, la part restant à la charge des ménages continue d’augmenter pour s’établir à 12,3 % en 2025. Les dépenses de soins courants de médecins spécialistes continuent d’augmenter en 2025
 
@@ -3693,7 +3621,6 @@ lions d’euros) et des actes d’imagerie médicale de ra-diologues pour le dé
 [^1]: 1 Elles se répartissent entre des consultations de der-mato-vénérologie pour la prévention des IST (160 mil-
 
 <!-- p. 97 -->
-<!-- entete-page: Les soins des médecins spécialistes 12 -->
 
 ###### Graphique 1 Décomposition de l'évolution des soins de médecins spécialistes en ville (hors médecins généralistes) entre volume et prix
 
@@ -3740,7 +3667,6 @@ Les cabinets libéraux représentent la quasi-intégra-lité de la consommation 
 - enfin, les deux tiers des dépenses de soins de médecins spécialistes en centres de santé sont réalisés pour des spécialités « médico-chirurgi-cales », majoritairement pour des soins d’ophtal-mologie.
 
 <!-- p. 98 -->
-<!-- entete-page: 12 Les soins des médecins spécialistes -->
 
 <!-- tableau id=p098-t088 pages=98 -->
 - **Titre** : Tableau 2  Décomposition par spécialité des montants des soins courants des médecins spécialistes en ville (hors médecins généralistes) en 2025
@@ -3784,7 +3710,6 @@ Les cabinets libéraux représentent la quasi-intégra-lité de la consommation 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: Les soins des médecins spécialistes 12 -->
 
 ###### Graphique 2 Répartition par famille de spécialités des dépenses de soins courants de médecins spécialistes en ville (hors médecins généralistes) en 2025
 
@@ -3859,7 +3784,6 @@ La structure des dépenses de soins courants des spécialistes diffère en fonct
 CPTS : Communautés professionnelles territoriales de santé ; MPS : Maisons de santé pluriprofessionnelles. Source > Drees, comptes de la santé.
 
 <!-- p. 100 -->
-<!-- entete-page: 12 Les soins des médecins spécialistes -->
 
 ###### Graphique 3 Structure de la dépense de soins courants de médecins spécialistes en ville (hors médecins généralistes) en 2025
 
@@ -3911,7 +3835,6 @@ Les dépassements représentent 19,0 % des hono-raires des médecins spécialist
 [^2]: 2 Sur le fondement de l’article L162-5-13 du code de la Sécurité sociale.
 
 <!-- p. 101 -->
-<!-- entete-page: Les soins des médecins spécialistes 12 -->
 
 <!-- tableau id=p101-t100 pages=101 -->
 - **Titre** : Tableau 4  Effectifs des médecins spécialistes (hors médecins généralistes et hors salariés hospitaliers exclusifs) par mode d’exercice, au 1er janvier
@@ -3971,7 +3894,6 @@ Les radiothérapeutes sont la spécialité pratiquant le moins le dépassement d
 À l’inverse, les médecins spécialisés en chirurgie et les gynécologues ont les taux de dépassements les plus élevés : 38,6 % pour les spécialistes en chirurgie plastique reconstructrice, 35,1 % pour les neurochirurgiens, 30,6 % pour les spécialistes en chirurgie orthopédique, 30,2 % pour les gynéco-logues. Pour ces spécialités, 80 % de leur activité est réalisée en cabinet libéral en secteur 2 (88 % en moyenne pour les chirurgiens).
 
 <!-- p. 102 -->
-<!-- entete-page: 12 Les soins des médecins spécialistes -->
 
 ###### Tableau 5 Part des dépassements dans les honoraires des médecins spécialistes en ville (hors médecins généralistes) par famille de spécialités en 2025
 
@@ -4026,7 +3948,6 @@ Les radiothérapeutes sont la spécialité pratiquant le moins le dépassement d
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: Les soins des médecins spécialistes 12 -->
 
 ###### Le taux du reste à charge des ménages augmente depuis 2020
 
@@ -4079,7 +4000,6 @@ En % En %
 Note > En 2021, la bascule du financement de la complémentaire santé solidaire des administrations publiques centrales et locales vers la Sécurité sociale induit une baisse du taux de financement des soins de médecins spécialistes par les administrations publiques centrales et locales. Source > Drees, comptes de la santé.
 
 <!-- p. 104 -->
-<!-- entete-page: 13 Les soins de sages-femmes e 13 • Les soins de sages-femmes -->
 
 13
 
@@ -4107,7 +4027,6 @@ Depuis 2010, les prix des soins de sages-femmes contribuent assez peu à la croi
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: Les soins de sages-femmes 13 -->
 
 ###### Graphique 1 Décomposition de l’évolution des soins de sages-femmes entre volume et prix
 
@@ -4163,7 +4082,6 @@ Au-delà du virage ambulatoire, les soins de sages-femmes prennent également un
 La structure des soins de sages-femmes dépend du lieu de rattachement (cabinet libéral ou centre de santé) et du lieu d’exécution (à domicile, à distance ou au cabinet). Les sages-femmes en centre de santé pratiquent légèrement plus d’échographies (31 %) qu’en cabinet libéral (18 %), et moins d’actes techniques d’obstétrique : 22 % en centre de santé contre 41 % en cabinet libéral. Les sages-femmes travaillant en centre de santé se déplaçant au domi-cile de la patiente ou consultant à distance effec-tuent moins d’actes techniques (46 %) que les sages-femmes en libéral à domicile ou en télécon-sultation (64 %).
 
 <!-- p. 106 -->
-<!-- entete-page: 13 Les soins de sages-femmes -->
 
 ###### Graphique 2 Structure des honoraires de sages-femmes en 2025
 
@@ -4212,7 +4130,6 @@ Le reste à charge après Assurance maladie obliga-toire, financé par les organ
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Les soins de sages-femmes 13 -->
 
 ###### Graphique 3 Évolution du financement des soins de sages-femmes
 
@@ -4285,7 +4202,6 @@ Dotés d’un pouvoir de diagnostic et d’un droit de prescription, les sages-f
 ###### > Assurance maladie (2024). Arrêté du 1er mars 2024 - Forfaits IVG.
 
 <!-- p. 108 -->
-<!-- entete-page: 14 Les soins et prothèses dentaires e 14 • Les soins et prothèses dentaires -->
 
 14
 
@@ -4314,7 +4230,6 @@ La consommation de soins et prothèses dentaires représente, en 2025, 16,4 mill
 nd : non disponible. Note > Les dépenses de prévention sont commentées dans la fiche 27. Avant 2021, les orthodontistes sont comptabilisés avec les chirurgiens-dentistes. Sources > Drees, comptes de la santé ; Statistique mensuelle de la Cnam pour les indices de prix.
 
 <!-- p. 109 -->
-<!-- entete-page: Les soins et prothèses dentaires 14 -->
 
 ###### Graphique 1 Décomposition de l’évolution des soins et prothèses dentaires entre volume et prix
 
@@ -4361,7 +4276,6 @@ Les honoraires des professionnels des soins den-taires correspondent à différe
 librement. Les chirurgiens-dentistes n’ont pas l’autorisation de pratiquer des dépassements sur les soins conserva-teurs et les radiologies. Cependant, ils peuvent béné-ficier d’une liberté tarifaire en fonction des prothèses dentaires qu’ils fournissent, ainsi que sur les soins non remboursables, dont les prix sont fixés librement. En 2025, les soins conservateurs, radiologies et soins non remboursables représentent 35 % des hono-raires des professionnels des soins dentaires. Les prothèses dentaires représentent 50 % des dépenses et l’orthodontie remboursable en représente 15 % (ta-bleau 2). Environ la moitié des dépenses de pro-thèses dentaires correspondent à des prothèses 100 % santé (sans reste à charge pour les ménages), tandis que les prothèses dentaires à tarifs maîtrisés et à tarifs libres en représentent chacune à peu près un quart. Cette structure de la consommation est stable depuis 2021. En 2025, les dépenses de soins conservateurs, ra-diologies et soins non remboursables augmentent de 5,7 %, plus rapidement que les prothèses (+1,3 %) et que l’orthodontie remboursable (+1,9 %). Cette dynamique est surtout due aux prix des soins conservateurs, qui ont été revalorisés de 4 % en janvier 2025.
 
 <!-- p. 110 -->
-<!-- entete-page: 14 Les soins et prothèses dentaires -->
 
 <!-- tableau id=p110-t091 pages=110 -->
 - **Titre** : Tableau 2  Répartition des honoraires de soins et prothèses dentaires
@@ -4404,7 +4318,6 @@ Les effectifs des professionnels des soins dentaires (chirurgiens-dentistes, ort
 L’augmentation des effectifs salariés est liée à l’es-sor des centres de santé dentaires, dans lesquels les professionnels sont salariés (graphique 2). De-puis 2010, la part des soins et prothèses dentaires fournis en centre de santé plutôt qu’en cabinet libé-ral est en effet passée de 7,5 % à 16,2 %. Entre 2021 et 2025, la part des soins fournis par des chi-rurgiens-dentistes en centre de santé a en particu-lier augmenté de 2,4 points, pour atteindre 18 % en 2025. Cette dynamique ne semble pas concerner les médecins spécialistes en stomatologie et/ou chi-rurgie maxillo-faciale ainsi que les orthodontistes : pour ces professions, la part de soins fournis en centre de santé reste stable ou quasiment stable de-puis 2021. Ainsi, les types de soins dentaires sont différents se-lon le professionnel qui les dispense. Les médecins spécialistes en stomatologie et/ou chirurgie maxillo-faciale dispensent davantage de soins conserva-teurs que l’ensemble des professionnels et fournis-sent très peu de prothèses dentaires. Les chirur-giens-dentistes qui n’ont pas le titre d’orthodontistes peuvent en théorie pratiquer des soins orthodon-tiques. En pratique, ils le font cependant assez peu.
 
 <!-- p. 111 -->
-<!-- entete-page: Les soins et prothèses dentaires 14 -->
 
 ###### Graphique 2 Part des soins et prothèses dentaires fournis en centre de santé par professionnel
 
@@ -4489,7 +4402,6 @@ En %
 Note > Les soins non remboursables correspondent à l’orthodontie commencée après 16 ans, à l’implantologie et à la parodontologie. Source > Drees, comptes de la santé.
 
 <!-- p. 112 -->
-<!-- entete-page: 14 Les soins et prothèses dentaires -->
 
 ###### Graphique 4 Part des dépassements dans les honoraires des professionnels des soins dentaires
 
@@ -4542,7 +4454,6 @@ En %
 Note > Avant 2021, les dépassements ne sont pas distinguables par catégorie de professionnel. Les soins non remboursables (implantologie, parodontologie, orthodontie commencée après 16 ans) sont ici exclus. Source > Drees, comptes de la santé.
 
 <!-- p. 113 -->
-<!-- entete-page: Les soins et prothèses dentaires 14 -->
 
 ###### Une activité différenciée selon le lieu de fourniture des soins
 
@@ -4568,7 +4479,6 @@ Les organismes complémentaires constituent le pre-mier financeur des soins et p
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 14 Les soins et prothèses dentaires -->
 
 <!-- tableau id=p114-t104 pages=114 -->
 - **Titre** : Tableau 5  Financement de la consommation de prothèses dentaires en 2025 selon le type de tarification
@@ -4594,7 +4504,6 @@ Pour en savoir plus > Lapinte, A., Pollak, C., Solotareff, R. (2024). La complé
 garanties – Edition 2024. Paris, France : Drees, coll. Panoramas de la Drees-Santé
 
 <!-- p. 115 -->
-<!-- entete-page: Les soins et prothèses dentaires 14 -->
 
 ###### Graphique 5 Évolution du financement des soins et prothèses dentaires
 
@@ -4725,7 +4634,6 @@ En % En %
 Note > Avant 2021, les dépenses de soins et prothèses dentaires ne sont pas distinguables par catégorie. Le financement par les administrations publiques centrales et locales, négligeable, n'est pas présenté. Les soins non remboursables correspondent à l'orthodontie commencée après 16 ans, à l'implantologie, et à la parodontologie. Le reste à charge des prothèses dentaires 100 % santé étant nul, il n'est pas représenté. Source > Drees, comptes de la santé.
 
 <!-- p. 116 -->
-<!-- entete-page: 15 Les soins infirmiers e 15 • Les soins infirmiers -->
 
 15
 
@@ -4740,7 +4648,6 @@ En 20232, les effectifs d’infirmières s’établissent à 607 600. Les infirm
 [^2]: 2 Les dernières données sur les effectifs d’infirmières portent sur l’année 2023, en raison de l‘insuffisante qua-lité, à ce jour, des données relatives aux infirmières dans le RPPS.
 
 <!-- p. 117 -->
-<!-- entete-page: Les soins infirmiers 15 -->
 
 <!-- tableau id=p117-t100 pages=117 -->
 - **Titre** : Tableau 1  Consommation de soins infirmiers
@@ -4791,7 +4698,6 @@ Volume Prix Valeur En %
 Note > La croissance des soins infirmiers présente une potentielle rupture de série en 2021, dans la mesure où l’éventuel différentiel de croissance entre soins infirmiers courants et soins infirmiers de longue durée n’est pas connu avant cette date. Sources > Drees, comptes de la santé ; Statistique mensuelle de la Cnam pour les indices des prix.
 
 <!-- p. 118 -->
-<!-- entete-page: 15 Les soins infirmiers -->
 
 ###### La Sécurité sociale prend en charge 92 % de la consommation de soins infirmiers
 
@@ -4852,7 +4758,6 @@ Source > Drees, comptes de la santé.
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Les soins infirmiers 15 -->
 
 ###### Graphique 3 Évolution du financement des soins infirmiers
 
@@ -4921,9 +4826,10 @@ En %
 Note > En 2021, la bascule du financement de la complémentaire santé solidaire des administrations publiques centrales et locales vers la Sécurité sociale induit une baisse (respectivement une hausse) de leurs taux de financement des soins infirmiers. Source > Drees, comptes de la santé.
 
 <!-- p. 120 -->
-<!-- entete-page: 16 Les soins de kinésithérapie e 16 • Les soins de kinésithérapie -->
 
 16
+
+##### Les soins de kinésithérapie
 
 En 2025, la consommation de soins de kinésithérapie en ville, hors soins de longue durée, s’élève à 6,7 milliards d’euros, soit 1,9 % de l’ensemble de la dépense courante de santé au sens international (DCSi). Elle augmente de 4,7 % par rapport à 2024, davantage que la DCSi (+3,3 %). Le volume d’activité ralentit, mais reste dynamique (+4,7 %), tandis que les prix se stabilisent (+0,4 %). Les honoraires représentent 96 % des dépenses de kinésithérapie. La Sécurité sociale finance 67,8 % des soins, les organismes complémentaires 19,0 % et les ménages 13,0 % Le taux de reste à charge des soins de kinésithérapie augmente depuis 2022. Les dépenses de soins courants de kinésithérapie restent dynamiques en 2025
 
@@ -4949,7 +4855,6 @@ nd : non disponible. Note > Les soins de longue durée de kinésithérapie ne so
 [^1]: 1 Les soins courants de kinésithérapie réalisés en centre de santé ne représentent que 0,1 % de la dé-pense totale (10 millions d’euros en 2025).
 
 <!-- p. 121 -->
-<!-- entete-page: Les soins de kinésithérapie 16 -->
 
 Sources > Drees, comptes de la santé ; Statistique mensuelle de la Cnam pour les indices des prix. Graphique 1  Décomposition de l’évolution des soins de kinésithérapie entre volume et prix
 
@@ -5006,7 +4911,6 @@ Au 1er janvier 2025, hors salariés hospitaliers exclu-sifs, 95 100 kinésithér
 La Sécurité sociale est le premier financeur des soins courants de kinésithérapie en 2025, à 67,6 %, soit 4,5 milliards d’euros (tableau 3). Les orga-nismes complémentaires en financent 19,0 %, et le reste à charge des ménages s’établit à 0,9 milliard d’euros. La structure de financement est restée relativement stable entre 2010 et 2022 (graphique 3). Depuis 2022, le taux de reste à charge des ménages aug-mente (+3,2 points entre 2022 et 2025). En particu-lier, en mars 2024, le montant des franchises sur ces soins a doublé (de 0,50 euro à 1 euro, avec un plafond annuel inchangé). Les dépassements d’ho-noraires sont très peu pratiqués (1,1 % en 2025), les auxiliaires médicaux ne peuvent en facturer que sur « exigence particulière du patient ». ■
 
 <!-- p. 122 -->
-<!-- entete-page: 16 Les soins de kinésithérapie -->
 
 <!-- tableau id=p122-t100 pages=122 -->
 - **Titre** : Tableau 2  Effectifs des kinésithérapeutes (hors salariés hospitaliers exclusifs) par mode d’exercice, au 1er janvier
@@ -5082,11 +4986,10 @@ En % En %
 Note > En 2021, la bascule du financement de la complémentaire santé solidaire des administrations publiques centrales et locales vers la Sécurité sociale induit une baisse (respectivement une hausse) de leurs taux de financement des soins de kinésithérapie. Source > Drees, comptes de la santé.
 
 <!-- p. 123 -->
-<!-- entete-page: Les soins des auxiliaires médicaux hors soins infirmiers et de kinésithérapie 17 e 17 • Les soins des auxiliaires médicaux hors -->
 
 17
 
-##### soins infirmiers et de kinésithérapie
+##### Les soins des auxiliaires médicaux hors soins infirmiers et de kinésithérapie
 
 En 2025, la consommation de soins courants des auxiliaires médicaux, hors soins infirmiers et de kinésithérapie, s’élève à 4,4 milliards d’euros, soit 1,3 % de l’ensemble de la dépense courante de santé au sens international (DCSi). Ces dépenses augmentent plus vite que la DCSi depuis une décennie. La quasi-totalité de ces soins est réalisée en cabinet libéral, dont un tiers par les psychologues, un tiers par les orthophonistes et un tiers par les autres professions. La consommation en centre de santé est résiduelle (0,1 milliard d’euros, dont 96 % de soins d’orthoptistes). Ces soins sont pris en charge à 48 % par les ménages et 36 % par l’Assurance maladie. Une croissance très dynamique, depuis une décennie
 
@@ -5120,7 +5023,6 @@ En 2025, la consommation en soins courants d’auxi-liaires médicaux, en dehors
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 17 Les soins des auxiliaires médicaux hors soins infirmiers et de kinésithérapie -->
 
 ###### La hausse en volume soutient la croissance des dépenses
 
@@ -5163,7 +5065,6 @@ En %
 Lecture > La valeur des soins des auxiliaires médicaux hors infirmiers et kinésithérapeutes augmente de 5,0 % en 2025. Cette hausse se décompose en une hausse de 0,4 % du prix des soins et une hausse de 4,6 % en volume. Source > Drees, comptes de la santé ; Statistique mensuelle de la Cnam pour les indices des prix.
 
 <!-- p. 125 -->
-<!-- entete-page: Les soins des auxiliaires médicaux hors soins infirmiers et de kinésithérapie 17 -->
 
 ###### Les dépenses de soins courants d’orthoptie ont presque triplé depuis 2015
 
@@ -5206,7 +5107,6 @@ Les soins de pédicures-podologues représentent une dépense de 0,4 milliard d�
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 17 Les soins des auxiliaires médicaux hors soins infirmiers et de kinésithérapie -->
 
 ###### Les dépenses de soins d’ergothérapeutes, de psychomotriciens et de diététiciens augmentent fortement depuis plusieurs années
 
@@ -5234,7 +5134,6 @@ En 2025, les ménages sont le premier financeur de soins courants d’auxiliaire
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Les soins des auxiliaires médicaux hors soins infirmiers et de kinésithérapie 17 -->
 
 La part des soins des auxiliaires médicaux, hors infir-mières et kinésithérapeutes, financés par la Sécurité sociale a baissé entre 2010 et 2020 (graphique 2), par un effet de structure surtout : l’augmentation des dé-penses de psychologues, d’ergothérapeutes, de psychomotriciens et de diététiciens, qui sont moins financées par l’Assurance Maladie que les autres dépenses d’auxiliaires médicaux. Depuis 2021, le taux de financement par la Sécurité sociale s’est stabilisé, en raison notamment de la montée en charge du dispositif « Mon Soutien Psy ».
 
@@ -5294,11 +5193,10 @@ Note > Le financement par les administrations publiques centrales et locales n'e
 ### auxiliaires
 
 <!-- p. 130 -->
-<!-- entete-page: 18 Les analyses et prélèvements en laboratoire de biologie médicale e 18 • Les analyses et prélèvements en -->
 
 18
 
-##### laboratoire de biologie médicale
+##### Les analyses et prélèvements en laboratoire de biologie médicale
 
 En 2025, les dépenses d’actes en laboratoire de biologie médicale de ville (analyses et prélèvements) s’élèvent à 4,9 milliards d’euros, soit 1,4 % de la dépense courante de santé au sens international (DCSi). Elles diminuent pour la deuxième année consécu-tive (-1,3 % après -1,2 % en 2024), en raison d’une baisse importante des prix (-9,3 %), compensée par une croissance à prix constants importante (+8,9 % en volume). Le financement public de ces actes diminue en 2025, passant de 70,3 % à 69,2 %, tandis que le taux de participation directe des ménages augmente (de 5,8 % à 8,0 %). Les dépenses d‘actes de laboratoires de biologie médicale diminuent de nouveau
 
@@ -5324,7 +5222,6 @@ La consommation d’actes de laboratoires d’ana-lyses biologiques en ville s�
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: Les analyses et prélèvements en laboratoire de biologie médicale 18 -->
 
 ###### Graphique 1 Décomposition de l’évolution des actes de laboratoires de biologie médicale entre volume et prix
 
@@ -5379,7 +5276,6 @@ Le dynamisme de la consommation des actes de laboratoires de biologie médicale 
 En 2025, les actes des laboratoires de biologie médi-cale sont financés à 68,6 % par la Sécurité sociale, et à 22,8 % par les organismes complémentaires (tableau 3). L’État assure un financement résiduel (0,6 %), lorsqu’il prend en charge certains actes pour des populations spécifiques (Aide médicale de l’État, soins aux invalides de guerre). Les ménages participent directement au financement des actes de biologie médicale à hauteur de 8,0 %. À partir du 15 mai 2024, le doublement des participations forfaitaires sur les actes de laboratoire de biologie médicale (de 1 à 2 euros par acte) a contribué à faire reculer le taux de financement de ces actes par la Sécurité sociale, de 2,2 points en
 
 <!-- p. 132 -->
-<!-- entete-page: 18 Les analyses et prélèvements en laboratoire de biologie médicale -->
 
 2024 puis de 1,1 point en 2025 (graphique 2). Les participations forfaitaires n’étant pas prises en charge par les contrats responsables des organismes complémentaires, qui représentent la majorité des contrats souscrits, cette mesure a contribué à l’augmentation du taux de financement des actes par les ménages : +1,5 point en 2024, +2,2 points en 2025. ■
 
@@ -5444,7 +5340,6 @@ En % En %
 Note > Le financement par les administrations publiques centrales et locales, négligeable, n'est pas présenté. Source > Drees, comptes de la santé.
 
 <!-- p. 133 -->
-<!-- entete-page: e 19 • L’imagerie médicale L’imagerie médicale 19 -->
 
 19
 
@@ -5473,7 +5368,6 @@ L’imagerie médicale répond principalement à un be-soin diagnostique, mais a
 [^2]: 2 En 2024, le nombre d’équipements lourds s’élève à 1 300 IRM et 1 400 scanners (Igas-IGF, 2025).
 
 <!-- p. 134 -->
-<!-- entete-page: 19 L’imagerie médicale -->
 
 Au cours de la période 2015-2024, les dépenses ont progressé de 4,0 % par an en moyenne en valeur, avec une croissance portée par les volumes. La de-mande en imagerie médicale s’explique notamment par le vieillissement de la population, la prévalence des maladies chroniques et l’accentuation des cam-pagnes de prévention et de dépistage (Igas-IGF, 2025).
 
@@ -5525,7 +5419,6 @@ En %
 Lecture > Les dépenses d'imagerie médicale augmentent de 4,2 % en 2025. Cette hausse se décompose en une hausse de 4,7 % du volume et une baisse de 0,5 % du prix. Sources > Drees, comptes de la santé ; Statistique mensuelle de la Cnam pour les indices de prix.
 
 <!-- p. 135 -->
-<!-- entete-page: L’imagerie médicale 19 -->
 
 ###### Les effectifs de professionnels de l’imagerie médicale s’élèvent à 10 400 en 2025
 
@@ -5552,7 +5445,6 @@ En 2025, les dépassements d’honoraires sur l’ima-gerie médicale s’élèv
 Le montant total de participation forfaitaire a aug-menté de 55 %, passant de 47 millions d’euros en 2023 à 73 millions d’euros en 2024. Il augmente encore de 17 % en 2025. La part financée par la Sécurité sociale diminue depuis 2021 : elle est de 78,1 % en 2025, contre 80,8 % en 2021 (graphique 2). Les dépenses de la Sécurité sociale (4,5 milliards d’euros) sont com-posées de l’intégralité des forfaits techniques, des contrats et assimilés, des prises en charge de co-tisations sociales, et d’une partie des honoraires. Concernant les honoraires, le taux de rembourse-ment légal est de 70 % de la base de rembourse-ment de la Sécurité sociale, mais le taux effectif est plus élevé (78 % en 2025) en raison des exonéra-tions de ticket modérateur liées, notamment, aux affections de longue durée (ALD). À l’inverse, la Sécurité sociale ne finance pas les dépassements d’honoraires. La prise en charge des administrations publiques centrales et locales représente 0,4 % de la dé-pense en 2025 (aide médicale de l’État et prise en charge des dépenses des invalides de guerre). ■
 
 <!-- p. 136 -->
-<!-- entete-page: 19 L’imagerie médicale -->
 
 <!-- tableau id=p136-t081 pages=136 -->
 - **Titre** : Tableau 3  Financement de l'imagerie médicale en 2025
@@ -5615,7 +5507,6 @@ Source > Drees, comptes de la santé.
 ###### Pour en savoir plus > Inspection générale des finances, Inspection générale des affaires sociales (2025, mai). Fiche sectorielle n° 3 – imagerie médicale. Dans Causes et effets de la financiarisation du système de santé. > System of Health Accounts (SHA). Plus d’informations sur http://www.oecd.org/els/health-systems/
 
 <!-- p. 137 -->
-<!-- entete-page: e 20 • Les transports sanitaires Les transports sanitaires 20 -->
 
 20
 
@@ -5646,7 +5537,6 @@ En 2025, la consommation de transports sanitaires en ambulatoire s’élève à 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 20 Les transports sanitaires -->
 
 ###### Graphique 1 Décomposition de l'évolution de la consommation de transports sanitaires entre volume et prix
 
@@ -5687,7 +5577,6 @@ La diversité des types de transports sanitaires (am-bulances, VSL, taxis conven
 En 2025, les taxis conventionnés représentent 50 % des dépenses de trajets (graphique 2). Leur part a progressé de 12 points par rapport à 2015, au détri-ment des ambulances et des VSL. Les ambulances représentent désormais 32 % des dépenses de tra-jets (39 % en 2015) et les VSL 17 % (19 % en 2015). Le recours aux autres modes de transport (trans-ports en commun, véhicules personnels) s’érode continuellement depuis 2010 (4 % en 2010 contre 2 % en 2025). Un protocole d’accord de maîtrise des dépenses a été signé en septembre 2025 entre les transporteurs sanitaires et l’Assurance maladie, intégrant des me-sures d’efficience afin de réaliser 150 millions d’eu-ros d’économies à l’horizon 2027. La baisse du vo-lume observée peut s’expliquer par ce protocole, ayant pour objectif de développer le transport par-tagé, d’inciter à la certification et de lutter contre la fraude, mais aussi par les grèves intervenues en 2025 en opposition à celui-ci.
 
 <!-- p. 139 -->
-<!-- entete-page: Les transports sanitaires 20 -->
 
 ###### Graphique 2 Consommation de transports sanitaires (hors contrats et assimilés) par mode de transport
 
@@ -5741,7 +5630,6 @@ Source > Drees, comptes de la santé.
 Les dépenses de transports sanitaires sont essentiellement prises en charge par la Sécurité sociale : en 2025, celle-ci finance 93,1 % de la dépense (tableau 3). Cette prise en charge élevée s’explique par le profil des patients transportés, souvent touchés par des affections de longue durée et exonérés du ticket modérateur de ce fait. À cela s’ajoute la gratuité des transports sanitaires urgents : les transports en ambulances privées demandés par le service d'aide médicale urgente (Samu) sont pris en charge à 100 % depuis 2023. En 2025, sur les 2,8 milliards d’euros de ticket modérateur au taux théorique de 55 % de la base de remboursement, 2,4 milliards sont financés par la Sécurité sociale en raison des différentes exonérations prévues. En mai 2023, le taux de remboursement légal de la Sécurité sociale a baissé de 10 points, passant de 65 % à 55 %. Du fait des exonérations, cette mesure a eu un effet limité sur le montant de transports sanitaires financé par la Sécurité sociale en 2024 (environ -1 %). De même, le doublement des franchises médicales en mars 2024 a un effet négligeable sur les dé-penses de la Sécurité sociale en transports sani-taires. Même si leur valeur unitaire a augmenté de 2 à 4 euros, leur plafond annuel est resté inchangé (50 euros). Le montant de franchises sur des trans-ports sanitaires est passé de 34 millions d’euros en 2023 à 39 millions d’euros en 2024. En 2025, il s’établit à 38 millions d’euros. Les organismes complémentaires financent 3,5 % des dépenses de transports sanitaires en 2025. Cette part diminuait tendanciellement entre 2010 et 2023, mais elle augmente en 2024 et en 2025 en raison de l’augmentation du taux de ticket modéra-teur légal en mai 2023 (+0,6 point entre 2023 et 2025) [graphique 3]. En effet, la grande majorité des tickets modérateurs non exonérés sont pris en charge par les organismes complémentaires.
 
 <!-- p. 140 -->
-<!-- entete-page: 20 Les transports sanitaires -->
 
 Le reste à charge des ménages s’établit à 0,2 milliard d’euros en 2025, soit 2,7 % des dépenses. Il est légèrement en baisse depuis 2023 (2,9 %). Entre 2010 et 2025, la part de la dépense de transports sanitaires à la charge des ménages est passée de 1,8 % à 2,7 %. ■
 
@@ -5818,9 +5706,10 @@ résultats 2025, prévisions 2026.
 ### ambulatoire
 
 <!-- p. 142 -->
-<!-- entete-page: 21 Les médicaments en ambulatoire e 21 • Les médicaments en ambulatoire -->
 
 21
+
+#### Les médicaments en ambulatoire
 
 En 2025, la consommation de médicaments en ambulatoire, hors produits immunisants, s’établit à 34,9 milliards d’euros, soit 9,9 % de la dépense courante de santé au sens international (DCSi). Elle augmente de 1,3 % en valeur, en ralentissement par rapport à 2024. Les remises versées par les laboratoires pharmaceutiques à l’Assurance maladie au titre de médicaments consommés en ambulatoire augmentent de nouveau, pour atteindre 6,2 milliards d’euros en 2025. La Sécurité sociale est le principal financeur des médicaments en ambulatoire (75 % de la dépense). Les médicaments remboursables au taux légal de 65 % sont les plus consommés. Leur taux effectif de remboursement par l’Assurance maladie est en moyenne de 86 % en 2025, en raison des dispositifs d’exonération de ticket modérateur. Tous médicaments confondus, y compris ceux non remboursables, le reste à charge des ménages sur les médicaments s’élève à 13,3 % de l’ensemble, une part en hausse depuis 2023. La consommation de médicaments en ambulatoire ralentit en 2025
 
@@ -5831,7 +5720,6 @@ En 2025, le fort dynamisme des remises provient en par-tie d’une modification 
 [^1]: 1 L’indice de prix des médicaments utilisé dans les comptes de la santé est un majorant, dans la mesure où les remises contribuent également à baisser les prix net (prix facial moins remises) des médicaments d’une an-née sur l’autre, lorsque le taux de remise par médica-ment est rehaussé. Cet effet est néanmoins atténué du fait de l’existence de baisses du prix facial reflétant une transformation des remises : dans ce cas, le prix facial diminue, mais le prix net reste inchangé.
 
 <!-- p. 143 -->
-<!-- entete-page: Les médicaments en ambulatoire 21 -->
 
 la comptabilité nationale, et le prix moyen reflète cet effet de structure. Cet effet de composition est ca-ractéristique du marché du médicament : alors que les prix des médicaments décroissent continûment, la valeur de la consommation totale augmente, du fait des médicaments innovants qui présentent des prix plus importants à l’entrée pour financer l’innova-tion (Cadillac, Maugendre, 2026). Certains médicaments récemment introduits sur le marché se trouvent parmi les plus consommés en valeur en 2025 (avant prise en compte des remises) en raison de leur coût important : le vutrisiran et le tafamidis pour le traitement des neuropathies, le ris-diplam pour l’amyotrophie spinale ou le faricimab pour la DMLA néovasculaire. En 2025, l’indice des prix des médicaments rem-boursables baisse de 2,8 %. Celui des médicaments non remboursables augmente de nouveau en 2025, de 3,1 % (après -1,2 % en 2024 et +5,3 % en 2023). Le dynamisme des médicaments remboursables est contenu par celui des remises conventionnelles ou d’accès dérogatoires. En effet, les remises ont plus que doublé entre 2021 et 2025, passant de 2,9 mil-liards d’euros à 6,2 milliards d’euros. Dans le même temps, les dépenses brutes (i.e. avant prise en compte des remises) ont augmenté de 22 %. La part des remises dans les dépenses brutes est passée de 2,3 % en 2015 à 16,2 % en 2025. L’avenant n°1 à la convention nationale des phar-maciens, signé en juin 2024, prévoit notamment la revalorisation des astreintes et des honoraires de garde en cas de permanence pharmaceutique, la création d’un nouvel honoraire de garde « nuit pro-fonde » entre minuit et 6 h du matin et l’augmentation de 20 % de l’honoraire de dispensation à l’ordon-nance. Les honoraires de dispensation augmentent moins vite que la consommation de médicaments en ambu-latoire (+0,6 % contre 1,3 %). Ils s’établissent à 4,2 milliards d’euros en 2025 et représentent 12 % de la consommation de médicaments en ambulatoire. Les rémunérations forfaitaires des pharmaciens par l’Assurance maladie s’élèvent à 0,2 milliard d’euros en 2025, en progression de 2,3 % (contre - 0,8 % en 2024). Les médicaments en ambulatoire représentent 83 % des 43,9 milliards d’euros de dépense totale de médicament
 
@@ -5840,7 +5728,6 @@ Les médicaments en ambulatoire représentent l’essentiel du volume et de la v
 Au 1er janvier 2025, 64 800 pharmaciens (hors sa-lariés hospitaliers exclusifs) exercent en France (ta-bleau 3). Les effectifs de pharmaciens sont en très légère hausse (+0,2 % en 2025, après +1,3 % en 2024) et retrouvent leur niveau de 2019. La dyna-mique des effectifs de pharmaciens se caractérise par une hausse lente et régulière des salariés non hospitaliers (+1,5 % en 2025, +0,8 % par an en moyenne depuis 2016) et par une baisse toute aussi régulière des effectifs de pharmaciens exclusive-ment libéraux (-1,4 % en 2025, -1,3 % par an en moyenne depuis 2013). Les salariés non hospita-liers représentent 57,4 % des effectifs de pharma-ciens en 2025, les effectifs libéraux 42,4 %. Dix ans plus tôt, en 2015, ces proportions s’élevaient res-pectivement à 52,3 % et 47,5 %. Les effectifs de pharmaciens exerçant en mode mixtes restent très minoritaires.
 
 <!-- p. 144 -->
-<!-- entete-page: 21 Les médicaments en ambulatoire -->
 
 <!-- tableau id=p144-t088 pages=144 -->
 - **Titre** : Tableau 1  Consommation de médicaments en ambulatoire et autres rémunérations des pharmaciens
@@ -5899,7 +5786,6 @@ Médicaments remboursables Médicaments non remboursables En %
 Note > L’indice des prix à la consommation est calculé à qualité constante. Il mesure la variation des prix des médicaments pour un panier de médicaments constant. Il exclut par construction les nouveaux médicaments, en particulier les médicaments innovants particulièrement onéreux, dont la consommation est traitée comme une augmentation du volume dans les comptes de la santé. Dans le partage volume-prix des médicaments effectués dans les comptes de la santé, les remises sont comptabilisées dans l’effet volume : ainsi, l’effet prix ne tient pas compte de l’évolution du taux de remise par médicament d’une année sur l’autre. Lecture > En 2025, l'indice de prix des médicaments remboursables diminue de 2,8 %, et celui des médicaments non remboursables augmente de 3,1 %. Source > Insee.
 
 <!-- p. 145 -->
-<!-- entete-page: Les médicaments en ambulatoire 21 -->
 
 ###### Tableau 2 Consommation de médicaments en ambulatoire et à l’hôpital en 2025
 
@@ -5943,7 +5829,6 @@ Note > L’indice des prix à la consommation est calculé à qualité constante
 En 2025, la Sécurité sociale finance 75,2 % de la dé-pense de médicaments en ambulatoire (tableau 4). Les administrations publiques centrales et locales en prennent en charge 0,6 % et les organismes complémentaires 11 %. Le reste à charge des mé-nages représente 13,2 % de la dépense de médica-ments ambulatoire totale, soit 4,6 milliards d’euros. Sur le champ remboursable, le reste à charge des ménages atteint 1,9 milliards d’euros, soit 5,9 % des médicaments remboursables. Il est composé en premier lieu des franchises médicales ainsi que des dépenses de médicaments remboursables non prescrites ou non présentées au remboursement. Les franchises médicales s’élèvent à 1,0 milliard d’euros en 2025. Elles ont augmenté de 5,4 % en 2025, après +36,1 % en 2024, année de double-ment des franchises médicales (à plafond annuel in-changé). Sur le champ non-remboursable, les ménages fi-nancent 97,5 % des dépenses de médicaments (soit 2,7 milliards d’euros), et les organismes complé-mentaires en financent 2,5 % (0,7 milliard d’euros). Le taux de reste à charge des médicaments en am-bulatoire est en hausse depuis 2023 (12,9 %) [gra-phique 2]. Depuis 2010 toutefois, il a diminué de 1,4 point. Sur la même période, la part financée par la Sécurité sociale a augmenté de 6,8 points, et celle financée par les organismes complémentaires a re-culé de 4,5 points. Cette hausse de la prise en charge des médicaments par la Sécurité sociale s’explique à la fois par une hausse de la consomma-tion de médicaments mieux remboursés, mais aussi par une montée en puissance des dispositifs d’exo-nération de ticket modérateur (en particulier les af-fections de longue durée) [fiche 5]. En raison des dispositifs d’exonération du ticket mo-dérateur, le taux de remboursement effectif des médi-caments est supérieur à leur taux de remboursement
 
 <!-- p. 146 -->
-<!-- entete-page: 21 Les médicaments en ambulatoire -->
 
 légal. En 2025, les médicaments remboursés dans le cas général à 65 % par la Sécurité sociale sont pris en charge en moyenne à 86 % du fait de ces disposi-tifs par exemple (graphique 3). Hormis les médica-ments remboursés à 100 %1, totalement pris en charge par la Sécurité sociale (exception faite des franchises), les médicaments remboursables sont donc remboursés entre 21 et 28 points de plus que le taux théorique prévu. Ainsi, les dépenses brutes de médicaments remboursés à 65 % représentent-elles 18,7 milliards d’euros en 2025, et ceux remboursés à 100 % représentent 8,9 milliards d’euros. ■
 
@@ -6035,7 +5920,6 @@ Note > Le financement par les administrations publiques centrales et locales n'e
 [^1]: 1 Les médicaments peuvent être remboursés à 100 % s’ils sont considérés comme irremplaçables et coûteux par la Haute Autorité de Santé (HAS).
 
 <!-- p. 147 -->
-<!-- entete-page: Les médicaments en ambulatoire 21 -->
 
 ###### Graphique 3 Taux de remboursement effectifs moyens des dépenses brutes de médi-caments remboursables en ambulatoire (hors rétrocession hospitalière, hors honoraires de dispensation), en fonction de leur taux de remboursement légal
 
@@ -6080,11 +5964,10 @@ les déterminants de la hausse des dépenses de médicaments en France (2016-202
 et complémentarité. Chapitre I, Des soins hospitaliers inégalement accessibles selon les spécialités, les territoires et les patients.
 
 <!-- p. 148 -->
-<!-- entete-page: 22 La structure des ventes de médicaments aux officines e 22 • La structure des ventes de médicaments -->
 
 22
 
-##### aux officines
+##### La structure des ventes de médicaments aux officines
 
 En 2025, les pharmacies d’officine ont acheté pour 30,5 milliards d’euros de médicaments (valorisés au prix facial hors taxes) auprès des laboratoires pharma-ceutiques, soit 1,9 milliard de plus qu’en 2024 (+6,8 %) et 9,3 milliards de plus que cinq ans auparavant. Cette dépense est essentiellement composée de médicaments remboursables, en hausse de 6,7 % par rapport à 2024, contre 8,6 % pour les médi-caments non remboursables. Les médicaments inscrits au répertoire des géné-riques représentent plus de la moitié des boîtes de médicament remboursables ven-dues et presque 30 % du chiffre d’affaires. Les médicaments biologiques et leurs biosimilaires représentent 9 % de l’ensemble des remboursables. Le prix moyen d’une boîte de médicaments datant de plus de 20 ans est dix fois moins élevé que pour un médicament mis sur le marché depuis 10 à 20 ans, lui-même 1,6 fois moins élevé que pour un médicament de moins de 10 ans. En 2025, le marché des médicaments vendus aux officines se compose de 13 170 présentations1 dif-férentes de médicaments. Son chiffre d’affaires brut (CA), entendu comme les ventes des laboratoires aux officines aux prix hors taxes avant remises con-ventionnelles et hors remises commerciales (prix fa-cial), est de 30,5 milliards d’euros en France métro-politaine (tableau 1). Le champ considéré est plus restreint que celui de la fiche 21, tant par son péri-mètre (la rétrocession hospitalière n’est pas comp-tabilisée) que par les dépenses prises en compte (ici prix faciaux hors taxes, hors honoraires de dispen-sations des pharmaciens) [encadré]. Une hausse marquée du chiffre d’affaires des médicaments vendus aux officines en 2025
 
@@ -6099,7 +5982,6 @@ Les médicaments génériques sont élaborés à partir d’un produit de réfé
 [^2]: 2 En France, à l'expiration du brevet, le princeps subit une décote de 20 % et les prix des génériques éventuel-lement introduits sont fixés à 60 % en dessous de son prix historique.
 
 <!-- p. 149 -->
-<!-- entete-page: La structure des ventes de médicaments aux officines 22 -->
 
 de l’ensemble des médicaments remboursables (+6,7 %), contrairement aux années précédentes. Par ailleurs, les médicaments du répertoire géné-rique soumis au tarif forfaitaire de responsabilité (TFR)2 représentent un chiffre d’affaires de 1,8 milliard d’euros, soit 21,4 % de l’ensemble du répertoire en 2025. Cette part a diminué en 2025 (22,6 % en 2024), prolongeant la baisse déjà ob-servée entre 2023 et 2024. Auparavant, elle était en hausse quasi continue depuis 2015, passant de 17,2 % cette année-là à son niveau maximal ob-servé en 2023 (23,2 %). Les médicaments géné-riques du répertoire sous TFR dégagent un chiffre d’affaires 3 fois plus important que celui de leurs princeps génériquables associés, alors que les gé-nériques au TFR enregistrent à un niveau proche celui de leur princeps. Tableau 1  Ventes de médicaments aux officines
 
@@ -6131,7 +6013,6 @@ cher de son groupe, nommé tarif forfaitaire de respon-sabilité (TFR). Le TFR e
 [^2]: 2 Lorsque les génériques sont insuffisamment prescrits au sein d’un groupe générique, la base de rembourse-ment du princeps est fixée au prix du générique le moins
 
 <!-- p. 150 -->
-<!-- entete-page: 22 La structure des ventes de médicaments aux officines -->
 
 d’accès dérogatoire à l’assurance maladie. La consommation de médicaments présentée dans la fiche 21 est supérieure d’environ 18 % aux ventes aux officines, du fait de ces distinctions de champs.
 
@@ -6216,7 +6097,6 @@ En %
 Lecture > En 2025, les médicaments inscrits au répertoire générique représentent 29,9 % du chiffre d'affaires des produits remboursables, dont 17,1 % pour les génériques. Champ > Ventes de médicaments remboursables aux officines pharmaceutiques aux prix catalogue hors taxes en France métropolitaine. Source > GERS, traitements Drees.
 
 <!-- p. 151 -->
-<!-- entete-page: La structure des ventes de médicaments aux officines 22 -->
 
 ###### Graphique 3 Parts de marché des médicaments remboursables vendus aux officines selon leur classe d’âge, de 2015 à 2025
 
@@ -6271,7 +6151,6 @@ les dépenses entre 2016 et 2024, qu’ils soient délivrés à l’hôpital ou 
 [^1]: 1 Même en tenant compte des remises, les médica-ments récents prescrits à l’hôpital ont tiré à la hausse
 
 <!-- p. 152 -->
-<!-- entete-page: 22 La structure des ventes de médicaments aux officines -->
 
 Les groupes biologiques similaires vendus aux offi-cines, au nombre de 18, génèrent au total 2,5 mil-liards de CA en 2025, dont 1,6 milliard pour les seuls bioréférents. Cela représente 9 % du CA de l’en-semble des médicaments remboursables. Ce CA augmente de 9 % par rapport à 2024 et de 77 % en 7 ans (Dahmouh, 2019). Parmi les 18 groupes bio-logiques similaires, un seul n’a pas encore de biosi-milaire associé, contre 4 en 2024. Pour les
 
@@ -6290,7 +6169,6 @@ et résultats n° 1123.
 [^1]: 1 La substitution par le pharmacien est encadrée par plusieurs conditions notamment par l’information préa-lable du patient et du prescripteur, son développement est également soutenu par des mécanismes d’incitation
 
 <!-- p. 153 -->
-<!-- entete-page: e 23 • L’optique médicale L’optique médicale 23 -->
 
 23
 
@@ -6303,7 +6181,6 @@ Tendanciellement, la consommation d’optique médi-cale croît également en ra
 Les verres représentent 64 % de la dépense d’optique médicale en 2025, les montures 25 % et les lentilles 11 %. Cette structure reste stable depuis 2021 et s’est peu déformée depuis une dizaine d’années : la part des montures dans la consommation d’optique médicale était de 27 % en 2015 et celle de verres de 62 %.
 
 <!-- p. 154 -->
-<!-- entete-page: 23 L’optique médicale -->
 
 <!-- tableau id=p154-t096 pages=154 -->
 - **Titre** : Tableau 1  Consommation d’optique médicale
@@ -6355,7 +6232,6 @@ Lecture > Les dépenses d'optique médicale augmentent de 0,9 % en 2025. Cette h
 En 2025, 44 200 opticiens exercent en France (tableau 2). En dix ans, les effectifs d’opticiens en France ont augmenté de près de 63 %. La part des salariés en ville est largement majoritaire en 2025, à 80,6 % contre 74,2 % en 2014, soit une augmentationde 6,4 points en 10 ans. En 2025, la croissance des effectifs salariés est de nouveau dynamique (5,2 %, contre +1,7 % pour les opticiens libéraux et mixtes).
 
 <!-- p. 155 -->
-<!-- entete-page: L’optique médicale 23 -->
 
 <!-- tableau id=p155-t100 pages=155 -->
 - **Titre** : Tableau 2  Effectifs d’opticiens (hors salariés hospitaliers exclusifs) par mode d’exercice, au 1er janvier
@@ -6392,7 +6268,6 @@ L’optique médicale se singularise par un mode de financement très différent
 2025), 64 % sont financés par la Sécurité sociale, dont la majeure partie par la Complémentaire santé solidaire (C2S). Ainsi, la C2S finance près de 45 % de la consommation d’optique médicale du panier A. Les organismes complémentaires prennent en chargeun peu plus d’un tiers du panier A. Jusqu’en 2019,avant la réforme du 100 % santé, le taux de financement des dépenses d’optique médicale par les OC était tendanciellement en hausse (+3,2 % par an en moyenne). Parallèlement, le taux de reste à charge (RAC) des ménages présentait une tendance à la baisse sur cette période (-5,7 % par an en moyenne), et celui des administrations publiques demeurait stable (passant de 3,9 % en 2010 à 4,2 % en 2018). Avec la réforme du 100 % santé en 2020, la base de remboursement de la Sécurité sociale d'une paire de lunette hors 100 % santé (panier B) est passée à
 
 <!-- p. 156 -->
-<!-- entete-page: 23 L’optique médicale -->
 
 15 centimes1, et celle des paires de lunette du 100 % santé (panier A) a augmenté à 28,5 euros pour l’optique simple et 63 euros pour l’optique complexe (Lapinte, et al., 2024). La Sécurité sociale continue de financer 60 % de la base de remboursement. Le taux de financement du panier B par les administrations publiques a baissé de 3,6 points entre 2019 et 2021, et le taux de RAC des ménages a augmenté de 4,2 points (graphique 2). L’impact sur le taux de financement du panier B par les organismes complémentaires a été moins
 
@@ -6495,7 +6370,6 @@ garanties – Edition 2024. Paris, France : Drees, coll. Panoramas de la Drees-S
 [^1]: 1 Après 7,42 euros pour l’optique simple et 23,58 euros pour l’optique complexe.
 
 <!-- p. 157 -->
-<!-- entete-page: e 24 • Les audioprothèses Les audioprothèses 24 -->
 
 24
 
@@ -6506,7 +6380,6 @@ La consommation d’audioprothèses s’établit en 2025 à 2,1 milliards d’eu
 En 2024, 4 900 audioprothésistes exercent en France (tableau 2). La majorité est salariée en ville (71,2 %). En dix ans, les effectifs d’audioprothésiste en France ont presque doublé, passant de 2 600 à 4 900. Depuis 2020, la croissance de ces effectifs est assez régulière (+8,0 % par an en moyenne). Elle est portée à la fois par les audioprothésistes ins-tallés en libéral (+9,0 % entre 2020 et 2024 par an en moyenne) et les salariés (+7,7 %). Cette aug-mentation de l’offre semble répondre également à une hausse de la demande de l’équipement en au-dioprothèses, induite par le vieillissement de la po-pulation et encouragée par la réforme du 100 % santé.
 
 <!-- p. 158 -->
-<!-- entete-page: 24 Les audioprothèses -->
 
 ###### Tableau 1 Consommation d’audioprothèses
 
@@ -6572,7 +6445,6 @@ Lecture > En 2025, le prix des audioprothèses augmente de 0,1 %. Sources > Dree
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: Les audioprothèses 24 -->
 
 ###### Les organismes complémentaires financent environ la moitié des dépenses d’audioprothèses
 
@@ -6594,7 +6466,6 @@ En 2025, le financement des audioprothèses est assuré principalement par les o
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 24 Les audioprothèses -->
 
 ###### Graphique 2 Évolution du financement des audioprothèses par panier
 
@@ -6723,11 +6594,10 @@ Pour en savoir plus > Lapinte, A., Pollak, C., Solotareff, R. (2024). La complé
 garanties – Edition 2024. Paris, France : Drees, coll. Panoramas de la Drees-Santé.
 
 <!-- p. 161 -->
-<!-- entete-page: e 25 • Les dispositifs médicaux hors optique Les dispositifs médicaux hors optique médicale et audioprothèses 25 -->
 
 25
 
-##### médicale et audioprothèses
+##### Les dispositifs médicaux hors optique médicale et audioprothèses
 
 En 2025, la consommation de dispositifs médicaux hors optique médicale et audioprothèses s’établit à 11,6 milliards d’euros, soit 3,3 % de la dépense courante de santé au sens international (DCSi). Elle augmente de 3,8 % après +5,6 % en 2024. La Sécurité sociale finance environ 78 % de ces dépenses, et les organismes complémentaires 14 % ; le taux de reste à la charge des ménages s’élève à 7 %. Les dépenses de dispositifs médicaux restent dynamiques en 2025
 
@@ -6765,7 +6635,6 @@ la consommation de dispositifs médicaux, en cohérence avec les définitions in
 [^1]: 1 Les dépenses d’optique médicale et d’audioprothèses s’établissent respectivement à 8,3 milliards d’euros (fiche 23) et 2,1 milliards d’euros (fiche 24) en 2025. Les autotests du Covid-19 et du VIH ne sont pas inclus dans
 
 <!-- p. 162 -->
-<!-- entete-page: 25 Les dispositifs médicaux hors optique médicale et audioprothèses -->
 
 La consommation de matériels d’autocontrôle et d’autotraitement du diabète soutient la croissance des dépenses
 
@@ -6810,7 +6679,6 @@ Volume Prix Valeur En %
 Lecture > La valeur de la consommation de dispositifs médicaux augmente de 3,8 % en 2025. Cette hausse se décompose en une hausse de 3,9 % du volume et une baisse de 0,1 % du prix. Sources > Drees, comptes de la santé ; Insee pour les indices des prix.
 
 <!-- p. 163 -->
-<!-- entete-page: Les dispositifs médicaux hors optique médicale et audioprothèses 25 -->
 
 ###### Les fournisseurs de matériels, les prestataires et les pharmacies sont les principaux acteurs
 
@@ -6827,7 +6695,6 @@ Au 1er janvier 2024, 4 400 professionnels de l’ap-pareillage (hors salariés h
 [^2]: 2 Professionnel de l’appareillage du globe oculaire non fonctionnel d’une personne malade ou handicapée.
 
 <!-- p. 164 -->
-<!-- entete-page: 25 Les dispositifs médicaux hors optique médicale et audioprothèses -->
 
 ###### Graphique 2 Répartition des dépenses de dispositifs médicaux (hors optique médicale et audioprothèses), par profession de santé, en 2025
 
@@ -6910,7 +6777,6 @@ VPH : Véhicules pour personnes en situation de handicap. Source > Drees, compte
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: Les dispositifs médicaux hors optique médicale et audioprothèses 25 -->
 
 L’Assurance maladie obligatoire prend en charge prend en charge plus de 80 % des dépenses de dispositifs médicaux remboursables
 
@@ -6921,7 +6787,6 @@ Les exonérations de ticket modérateur représentent 30 % du financement des di
 En 2025, les dépenses des administrations publiques au titre de l’exonération de ticket modérateur s’élèvent à 2,7 milliards d’euros, soit 24 % des dépenses tous financeurs confondus (graphique 4), et 30 % des dé-penses totales des administrations publiques. Deux milliards concernent les exonérations des patients en affection de longue durée, répartis ainsi : 1,2 milliard de matériels de traitement à domicile, 0,7 milliard en dispositifs médicaux non durables et 0,1 milliard en prothèses et orthèses. Les exonérations des titulaires de pension d’invalidité s’établissent à 0,4 milliard d’euros, dont 0,2 milliard en matériels de traitement à domicile. Le financement des dépenses de dispositifs médi-caux par les OC et les ménages est constitué du ticket modérateur (1,3 milliard d’euros), de dépasse-ments tarifaires (0,8 milliard) et de dépenses non remboursables (0,4 milliard). Les dépassements se concernent principalement pour les consommations de prothèses et orthèses (0,6 milliard d’euros) et de VPH (0,1 milliard d’euros). ■
 
 <!-- p. 166 -->
-<!-- entete-page: 25 Les dispositifs médicaux hors optique médicale et audioprothèses -->
 
 ###### Tableau 4 Répartition des dépenses de dispositifs médicaux (hors optique médicale et audioprothèses), par financeur, en 2025
 
@@ -6996,7 +6861,6 @@ En % En %
 Source > Drees, comptes de la santé.
 
 <!-- p. 167 -->
-<!-- entete-page: Les dispositifs médicaux hors optique médicale et audioprothèses 25 -->
 
 <!-- tableau id=p167-t106 pages=167 -->
 - **Titre** : Graphique 4  Répartition des dépenses de dispositifs médicaux (hors optique médicale et audioprothèses), par type de financement, en 2025
@@ -7014,7 +6878,6 @@ Source > Drees, comptes de la santé.
 ### de santé
 
 <!-- p. 170 -->
-<!-- entete-page: 26 Les soins de longue durée e 26 • Les soins de longue durée -->
 
 26
 
@@ -7029,7 +6892,6 @@ Les dépenses de soins longue durée (SLD) s’élè-vent à 69,9 milliards d’
 - Les personnes souffrant d’alcoolisme ou de toxi-comanie : 1 milliard d’euros (1,5 % des SLD). Ces dépenses n’incluent que celles identifiées comme finançant de la santé, c’est-à-dire prenant en charge des établissements médicalisés (établisse-ments d’hébergement de personnes âgées dépen-dantes [Ehpad], unités de SLD), des soins fournis par des professionnels de santé et de l’aide à la vie quotidienne (AVQ : prendre un bain, faire sa toilette, s’habiller). Elles n’incluent pas les dépenses so-ciales de SLD qui financent des établissements d’in- sertion et des aides instrumentales à la vie quoti-dienne (AIVQ : préparer les repas, faire ses courses). La partie sociale des SLD, non incluse dans la DCSi, comprend notamment les finance-ments de la Sécurité sociale aux unités d’évaluation, de réentraînement, d’orientation socio-profession-nelle (UEROS), aux services d’accompagnement médico-social pour adultes handicapés (SAMSAH), aux services d’aide et d’accompagnement à domi-cile (SAAD), aux services d’éducation spéciale et de soins à domicile (SESSAD), ainsi que les verse-ments de l’allocation journalière de présence paren-tale (AJPP) et l’allocation journalière du proche ai-dant (AJPA). En 2025, les dépenses sociales de SLD s’élèvent à 7,6 milliards d’euros, soit 0,3 % du PIB. Les dépenses de soins de longue durée dans le champ de la DCSi sont dynamiques, à +4,7 % en 2025, contre +3,3% pour la DCSi dans son en-semble. Toutes les composantes contribuent à la hausse globale : les dépenses en faveur des per-sonnes âgées, portées par le vieillissement de la po-pulation augmentent de 4,7 % en 2025, les dé-penses en faveur des personnes en situation de handicap de +4,6 %, et les dépenses de lutte contre l’alcoolisme et la toxicomanie de +6,8 %.
 
 <!-- p. 171 -->
-<!-- entete-page: Les soins de longue durée 26 -->
 
 ###### Tableau 1 Les dépenses de soins de longue durée par publics
 
@@ -7076,7 +6938,6 @@ santé (finançant des AVQ), au contraire des dépenses pour l’hébergement en
 [^1]: 1 En accord avec le manuel international System of Health Accounts disposant des règles de production des comptes de la santé, les dépenses de soins de longue durée pour le maintien à domicile sont distinguées entre dépenses sociales (finançant des AIVQ) et dépenses de
 
 <!-- p. 172 -->
-<!-- entete-page: 26 Les soins de longue durée -->
 
 Les soins aux patients hébergés représentent 73,9 % des dépenses de SLD (tableau 2), en aug-mentation de 4,3 % en 2025 (contre +4,4 % entre 2015 et 2024). Les prises en charge alternatives à l’hébergement avec nuitée sont plus dynamiques que les soins aux patients hébergés : +5,0 % en 2025 et +9,5 % en moyenne annuelle entre 2015 et 2024. Ces soins ne représentent toutefois que 1,4 %
 
@@ -7101,7 +6962,6 @@ La dépense de soins aux personnes hébergées en Ehpad et Ehpa représente 95,7
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: Les soins de longue durée 26 -->
 
 ###### Graphique 1 Les soins de longue durée en 2025, par publics, types de séjours et fournisseurs
 
@@ -7132,7 +6992,6 @@ Les SLD sont financés pour moitié (53,9 %) par la Sécurité sociale (tableau 
 [^1]: 1 L’allocation personnalisée d’autonomie et la prestation de compensation du handicap financent à la fois des dé-penses sociales et de santé. Seul le financement des dépenses de santé est pris en compte ici.
 
 <!-- p. 174 -->
-<!-- entete-page: 26 Les soins de longue durée -->
 
 ###### Depuis 2020, le taux de financement des SLD des ménages diminue progressivement
 
@@ -7207,7 +7066,6 @@ Source > Drees, comptes de la santé.
 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 2020 2021 2022 2023 2024 2025
 
 <!-- p. 175 -->
-<!-- entete-page: e 27 • Les dépenses de prévention Les dépenses de prévention 27 -->
 
 27
 
@@ -7228,7 +7086,6 @@ En 2025, les dépenses de dépistage et de vaccination liées au Covid-19 diminu
 [^3]: 3 La vaccination est étendue à toutes les personnes de 65 ans ou plus et remboursée à 65 % par l’Assurance maladie depuis le 14 octobre 2025.
 
 <!-- p. 176 -->
-<!-- entete-page: 27 Les dépenses de prévention -->
 
 ###### Graphique 1 Dépenses annuelles de prévention par secteur
 
@@ -7293,7 +7150,6 @@ Source > Drees, comptes de la santé.
 \1. Montants bruts de remises conventionnelles ou dérogatoires. 2. L'immunisation passive comprend les dépenses d'injection d'anticorps. Source > Drees, comptes de la santé.
 
 <!-- p. 177 -->
-<!-- entete-page: Les dépenses de prévention 27 -->
 
 ###### Les dépenses pour des actions de prévention réalisées en pharmacie sont très dynamiques
 
@@ -7336,7 +7192,6 @@ Note > Les organismes de prévention comprennent principalement les fonds nation
 [^1]: 1 Les pharmaciens peuvent prescrire et administrer (sous limite d’âge) l’ensemble des vaccins mentionnés dans le calendrier de vaccination.
 
 <!-- p. 178 -->
-<!-- entete-page: 27 Les dépenses de prévention -->
 
 ###### Graphique 3 Répartition des dépenses de prévention par fournisseur et par secteur en 2025
 
@@ -7375,7 +7230,6 @@ Entre 2010 et 2019, les administrations publiques finançaient en moyenne 65 % d
 La Sécurité sociale est le deuxième financeur des dépenses de prévention en 2025 (29 % des dépenses totales). La forte progression de sa contri-bution (+4,2 points) est portée par le dynamisme des dépenses vaccinales (1,4 milliard d’euros), premier poste de dépense de l’Assurance maladie. Les dépenses financées par les entreprises (méde-cine du travail, risques professionnels) sont restées stables en 2025 (2,2 milliards d’euros). Les dépenses des organismes complémentaires augmentent de 50 % en 2025 (300 millions d’euros en 2024), car ils remboursent principalement la part complémentaire des dépenses vaccinales. Enfin, le financement par les ménages représente, en 2025, 1 % de la dépense de prévention (soit 0,1 milliard d’euros). Il regroupe principalement les vaccinations non remboursées par l’Assurance maladie (comme la vaccination contre la grippe de populations non à risque), mais dont une partie des dépenses est néanmoins prise en charge par les organismes complémentaires. ■
 
 <!-- p. 179 -->
-<!-- entete-page: Les dépenses de prévention 27 -->
 
 <!-- tableau id=p179-t083 pages=179 -->
 - **Titre** : Tableau 2  Répartition des dépenses de prévention par financeur en 2025
@@ -7457,7 +7311,6 @@ La prévention a été définie en 1948 par l’OMS comme l’ensemble « des me
 - La prévention tertiaire comprend les actions diminuant la prévalence des incapacités chroniques ou des récidives et réduisant les complications, invalidités ou rechutes consécutives à la maladie. Les comptes nationaux de la santé s’inscrivent dans le cadre conceptuel du système des comptes de la santé (System of Health Accounts - SHA). Dans ce cadre, le périmètre de la prévention est limitée aux dépenses de préventions primaire et secondaire, car les actions de prévention tertiaire sont difficilement dissociables des soins à visée curative. Les dépenses de prévention présentées ici comprennent les actes de prévention individuelle médicalisée (examens de santé, bilans bucco-dentaires, vaccination), qualifiée de prévention non institutionnelle, ainsi que la prévention institutionnelle. La prévention institutionnelle est financée par des crédits du budget de l’État, les fonds de prévention portés par la Sécurité sociale, les collectivités territoriales et la médecine du travail du secteur privé. Si La prévention institutionnelle s’illustre par ses dispositifs collectifs d’information et d’éducation à la santé sur différentes thématiques, elle englobe également des démarches individuelles par le biais des programmes de vaccination, de détection précoce de maladie (dépistages organisés par exemple) ou encore par la prévention des risques professionnels. Les campagnes de prévention financées par les organismes complémentaires ne sont pas comptabilisées, faute d’information.
 
 <!-- p. 180 -->
-<!-- entete-page: 27 Les dépenses de prévention -->
 
 Dans les comptes de la santé, les dépenses de prévention sont détaillées selon les catégories suivantes définies dans SHA :
 
@@ -7480,7 +7333,6 @@ Dans les comptes de la santé, les dépenses de prévention sont détaillées se
 résultats 2025, prévisions 2026.
 
 <!-- p. 181 -->
-<!-- entete-page: e 28 • Les dépenses de gestion du système de Les dépenses de gestion du système de santé 28 -->
 
 28
 
@@ -7521,7 +7373,6 @@ Les dépenses de gestion du système de santé s’élèvent à 17,6 milliards d
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 28 Les dépenses de gestion du système de santé -->
 
 ###### Graphique 1 Évolution des dépenses de gestion et principales contributions à la croissance
 
@@ -7566,7 +7417,6 @@ sociale (implants dentaires, ostéopathie, chambres particulières, etc.). Les d
 - les frais d’administration et autres charges tech-niques nettes retracent la gestion courante des contrats et des systèmes d’information (encaisse-ment des cotisations, mise à jour des dossiers, etc.). Les contrats collectifs (souscrits par une personne morale pour un groupe de personnes) présentent globalement des frais de gestion plus faibles que les contrats individuels (graphique 2), grâce aux écono-mies d’échelle permises par l’interlocuteur unique qu’est l’entreprise souscriptrice. Les institutions de prévoyance, spécialisées en contrats collectifs, affi-chent ainsi les coûts de gestion les plus faibles, en part des cotisations. A contrario, les entreprises d’assurance ont les coûts de gestion les plus élevés en part de leurs cotisations, du fait notamment de frais d’acquisition sensiblement plus élevés que ceux des autres organismes complémentaires. Les mutuelles ont, quant à elles, des frais d’administra-tion plus importants.
 
 <!-- p. 183 -->
-<!-- entete-page: Les dépenses de gestion du système de santé 28 -->
 
 ###### Graphique 2 Part des dépenses de gestion en santé dans les cotisations hors taxes perçues en santé par les organismes complémentaires, en 2025, selon leur nature
 
@@ -7624,11 +7474,10 @@ assurant une couverture santé. Drees, rapport.
 ### Tableaux détaillés
 
 <!-- p. 186 -->
-<!-- entete-page: 29 Comparaisons internationales de la dépense courante de santé en 2024 et 2025 e 29 • Comparaisons internationales de la dépense courante de santé en 2024 et -->
 
 29
 
-##### 2025
+##### Comparaisons internationales de la dépense courante de santé en 2024 et 2025
 
 En 2025, la DCSi augmente de 3,6 % en valeur en moyenne dans l’UE ; la hausse est un peu moins marquée en France (+3,3 %). Relativement au PIB, la DCSi augmente dans la majorité des pays de l’OCDE (+0,3 point dans l’UE). En tête des pays de l’OCDE, les États-Unis consacrent l’équivalent de 17,6 % de leur PIB à la DCSi en 2025, contre 11,8 % en France. En tenant compte des différences de prix existant entre pays pour la santé, la dépense par tête s’élève à 6 220 € PPA santé aux États-Unis, loin devant l’Allemagne (5 670 €), la Suisse (5 320 €) et la France (5 140 €), chaque euro PPA correspondant à un « euro français ». Dans l’Union européenne, les administrations publiques financent 74,3 % de cette dépense ; cette part est un peu plus élevée en France (77,4 %). Les soins courants, incluant l’hôpital et les soins de ville, représentent la moitié de la dépense de santé en moyenne dans l’UE ainsi qu’en France. Les biens médicaux (notamment les médicaments) constituent une part importante de la DCSi dans les pays les moins riches. Le System of Health Accounts (SHA) prévoit un cadre harmonisé de présentation des statistiques sur les dépenses de santé, de façon à assurer la comparabilité entre pays. Son agrégat central est la dépense courante de santé au sens international (DCSi). SHA est piloté par l’Organisation de coo-pération et de développement économiques (OCDE), Eurostat et l’Organisation mondiale de la santé (OMS) [annexe 1]. En Europe, la DCSi progresse à un rythme plus soutenu en 2025 qu’en moyenne entre 2010 et 2019
 
@@ -7647,7 +7496,6 @@ Relativement au produit intérieur brut (PIB), la DCSi augmente de 0,3 point dan
 [^2]: 2 Le salaire moyen est passé de 6 346 zlotys en 2022 à 7 155 zlotys en 2023 et 8 182 zlotys en 2024, soit des hausses de 13 % et 14 % respectivement (source : of-fice central des statistiques de Pologne)
 
 <!-- p. 187 -->
-<!-- entete-page: Comparaisons internationales de la dépense courante de santé en 2024 et 2025 29 -->
 
 Quelques pays s’écartent de cette tendance géné-rale : en Suède notamment, la part de la DCSi dans le PIB a augmenté de 0,3 pp par an en moyenne sur la période.
 
@@ -7710,7 +7558,6 @@ Nord-Ouest Sud Est hors-UE .
 \1. Données manquantes en 2025. 2. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles. Note > La variation présentée entre 2010 et 2019 est la variation moyenne annuelle sur la période. Malte n’est pas représenté car les données ne sont pas disponibles. Lecture > En France, la DCSi a progressé de 0,2 point de PIB en 2025. Sources > Drees, comptes de la santé pour la France ; OCDE, Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 188 -->
-<!-- entete-page: 29 Comparaisons internationales de la dépense courante de santé en 2024 et 2025 -->
 
 ###### Les États-Unis dépensent pour la santé environ 22 % de plus par habitant que la France
 
@@ -7721,7 +7568,6 @@ En moyenne, les pays d’Europe du Nord-Ouest consacrent à la santé une part d
 Pour comparer les dépenses moyennes de santé par personne, on peut rapporter la DCSi au nombre d’habitants. Pour prendre en compte les différences de coûts des services de santé entre pays on utilise les parités de pouvoir d’achat (PPA) en santé (glos-saire), fondées sur une comparaison des prix prati-qués dans chaque pays pour un panier de produits et services de santé standards, comprenant les équipements, les médicaments et le personnel soi- gnant. D’un pays à l’autre, les prix des biens et ser-vices de santé varient significativement, plus que les prix des biens et services dans leur ensemble. En pratique, on utilise les estimations de PPA santé pour rapporter les dépenses moyennes de santé par individu à des dépenses « en euros en France », ce qui signifie que tout euro en PPA santé correspond à un euro en France. En moyenne, en 2025, les pays de l’UE consacrent 3 830 euros PPA santé par habitant aux dépenses de santé. Les dépenses par habitant sont particuliè-rement élevées en Europe de l’Ouest et dans les pays étudiés en dehors de l’Union européenne : cela s’explique en grande partie par les dépenses consa-crées aux soins de longue durée (graphique 7) qui sont plus élevées dans ces pays qu’en Europe du Sud ou de l’Est. La neutralisation de l’effet prix ne bouleverse pas toutes les hiérarchies observées en comparant les pourcentages de PIB. L’Allemagne, où les prix des biens et services de santé sont un peu plus élevés que ceux de la France (annexe 4), est aussi le pays de l’UE où la DCSi par habitant est la plus élevée, avec 5 670 euros PPA santé par habitant en 2025. La France arrive en deuxième position, avec 5 120 euros PPA santé par habitant. De même, parmi les pays de l’OCDE, c’est toujours aux États-Unis que la DCSi par tête est la plus élevée : en 2025, elle atteint 6 220 euros PPA santé par habitant (graphique 4), soit 22 % de plus qu’en France. La Suisse, où les biens et services de santé sont les plus onéreux dans l’OCDE, se retrouve en 3e posi-tion parmi les pays étudiés, avec une dépense par tête de 5 320 euros PPA santé. À l’inverse, la Tchéquie présente des prix de santé parmi les plus faibles d’Europe et se classe au 6e rang des pays étudiés, avec 4 660 euros PPA santé en 2025 – une moyenne proche de celles des Pays-Bas (4 640 euros), bien au-dessus de celles des autres pays d’Europe de l’Est (moins de 3 300 euros).
 
 <!-- p. 189 -->
-<!-- entete-page: Comparaisons internationales de la dépense courante de santé en 2024 et 2025 29 -->
 
 ###### Graphique 3 DCSi en 2024 et 2025
 
@@ -7780,7 +7626,6 @@ En euros en parité de pouvoir d’achat santé (PPA santé) par habitant, Franc
 [^1]: 1 000
 
 <!-- p. 190 -->
-<!-- entete-page: 29 Comparaisons internationales de la dépense courante de santé en 2024 et 2025 -->
 
 ###### Graphique 5 Part de la DCSi financée par des administrations publiques en 2024
 
@@ -7833,7 +7678,6 @@ les revenus du travail et dont les droits sont acquis sur la base de l’activit
 [^1]: 1 Du nom du chancelier allemand Otto von Bismarck qui, en réponse aux mouvements socialistes et ouvriers, a proposé une assurance maladie obligatoire assise sur
 
 <!-- p. 191 -->
-<!-- entete-page: Comparaisons internationales de la dépense courante de santé en 2024 et 2025 29 -->
 
 Dans les pays du nord et du sud de l’Europe, au Royaume-Uni, en Irlande et au Canada, le premier financeur de la DCSi est l’État, qui as-sure un service national de santé financé par l’impôt. Dans ce type de système de santé, dit « beveridgien1 », les administrations centrales, ré-gionales et locales sont responsables du finance-ment du système de santé et disposent du droit de lever des impôts pour couvrir les dépenses de santé engagées. Les résidents de ces pays sont automatiquement couverts par le service national de santé, qu’ils contribuent ou non à son finance-ment, et le parcours de soins y est très encadré : les soins primaires sont souvent dispensés dans des centres publics où les médecins sont généra-lement salariés ou payés à la capitation2. Une offre de soins privée peut toutefois se développer en marge de l’offre publique, mais les patients qui souhaitent y avoir recours supportent le coût total des traitements et des soins reçus (directement ou via des assurances privées facultatives). Les Pays-Bas et la Suisse ont un système d’as-surance maladie obligatoire pour tous les rési-dents, mais géré par des assureurs privés mis en concurrence. Ainsi, dans ces deux pays, les assurances privées obligatoires financent respectivement 51 % et 42 % de la DCSi. L’État intervient notamment via la régu-lation pour pallier les défaillances du marché et pour garantir un haut niveau de solidarité, mais les admi-nistrations publiques financent une part de la DCSi bien plus basse que dans les systèmes bismarck-iens ou beveridgiens : 32 % aux Pays-Bas et 26 % en Suisse. Aux États-Unis, l’obligation individuelle de souscrire à une assurance maladie (publique ou privée) intro-duite en 20143 a été supprimée en janvier 2019 ; seuls certains États (Californie, Massachussetts) ont maintenu une obligation. Les assurances pu-bliques sont seulement destinées aux plus mo-destes : Children’s Health Insurance Program pour les plus jeunes, Medicare pour les personnes âgées, Medicaid pour les personnes à faibles revenus. En 2024, les assurances privées obligatoires financent 33 % de la DCSi, et les administrations publiques 50 %.
 
@@ -7850,7 +7694,6 @@ Les soins courants, qui regroupent les soins hospitaliers et les soins de ville,
 [^3]: 3 Patient Protection and Affordable Care Act (ACA ou « Obamacare »)
 
 <!-- p. 192 -->
-<!-- entete-page: 29 Comparaisons internationales de la dépense courante de santé en 2024 et 2025 -->
 
 ###### Les dépenses de santé hors CSBM sont plus élevées hors-Europe et en Europe du Nord-Ouest
 
@@ -7863,7 +7706,6 @@ des montants sensiblement différents. Cf SHA guide-lines
 [^1]: 1 Le manuel SHA laisse aux pays la possibilité de choisir entre deux méthodologies pour comptabiliser les dé-penses de gouvernance, incluant ou non les profits réels des compagnies d’assurances, ce qui peut conduire à
 
 <!-- p. 193 -->
-<!-- entete-page: 29 -->
 
 <!-- tableau id=p193-t002 pages=193 -->
 | En % de la DCSi | Slovaquie Roumanie Pologne Lituanie Lettonie Hongrie Estonie Croatie Bulgarie Portugal Italie Grèce Espagne Chypre Suède Pays-Bas Luxembourg Irlande Finlande Danemark Belgique Autriche Allemagne Est Sud |  | omp cture › S c à e e e rk e | araiso de la oins ourant l'hôpit | ns inte DCSi s › S c s e al d | rnati elon oins ouran n cab e ville | onales la fonc ts inet | de la tion d Médica › Méd | de la tion d Médica | dépens e la dép ments | e courante ense en 2 Dispositifs médicaux | de santé en 2024 et 2025 024 (partie CSBM) Autres Total dépenses CSBM CSBM 10 73 |
@@ -7876,7 +7718,6 @@ des montants sensiblement différents. Cf SHA guide-lines
 \1. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles. Note > Malte n’est pas représenté car les données ne sont pas disponibles. Les autres dépenses CSBM (consommation de soins et de biens médicaux) correspondent aux services auxiliaires et aux soins courants à domicile (annexe 1). La CSBM dans la DCSi caractérise les dépenses de santé qui concourent directement au traitement d’une perturbation de l’état de santé : elle comprend les soins courants (à l’hôpital, en cabinet de ville ou à domicile), les biens médicaux et les services auxiliaires. Lecture > En France, en 2024, en pourcentage de la DCSi, la CSBM se décompose comme suit : 29 % pour les soins courants à l’hôpital, 17 % pour les soins en cabinet de ville, 11 % pour les médicaments, 5 % pour les dispositifs médicaux et 10 % pour les autres dépenses de la CSBM (soins auxiliaires et soins courants à domicile), pour une CSBM totale de 73 % de la DCSi. Source > Drees, comptes de la santé pour la France ; Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 194 -->
-<!-- entete-page: 29 Comparaisons internationales de la dépense courante de santé en 2024 et 2025 -->
 
 ###### Graphique 7 Structure de la DCSi selon la fonction de dépense en 2024 (partie hors CSBM)
 
@@ -7922,7 +7763,6 @@ Irlande France Finlande Danemark
 \1. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles. Note > Malte n’est pas représenté car les données ne sont pas disponibles. Lecture > En France, en 2024, en pourcentage de la DCSi, la DCSi hors CSBM se décompose comme suit : 20 % pour les soins de longue durée, 3 % pour les soins préventifs, 5 % pour la gouvernance du système de santé, de sorte que la dépense totale hors CSBM s’établit à 27 % de la DCSi. Source > Drees, comptes de la santé pour la France ; Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 195 -->
-<!-- entete-page: Comparaisons internationales de la dépense courante de santé en 2024 et 2025 29 -->
 
 ###### Graphique 8 Dépenses de gouvernance des systèmes de santé en 2024
 
@@ -7967,11 +7807,10 @@ Pour en savoir plus > Eurostat et OCDE (2023). Eurostat-OECD Methodological Manu
 LTC usage across Europe. Eur. Actuar. J. 10, 557–597. https://doi.org/10.1007/s13385-020- 00242-1 > OCDE (2023). Panorama de la santé 2023 – Les indicateurs de l’OCDE. Paris, France : éditions OCDE.
 
 <!-- p. 196 -->
-<!-- entete-page: 30 Comparaisons internationales du reste à charge des ménages en 2024 e 30 • Comparaisons internationales du reste à -->
 
 30
 
-##### charge des ménages en 2024
+##### Comparaisons internationales du reste à charge des ménages en 2024
 
 En 2024, dernière année où les données sont disponibles pour l’ensemble des pays, le reste à charge (RAC) des ménages en France s’élève à 9,8 % de la dépense courante de santé au sens international (DCSi) : c’est le troisième RAC le plus faible des pays étudiés, avec la Croatie (8,6 %) et le Luxembourg (8,8 %). Globalement, la part de la DCSi restant à la charge des ménages est bien plus faible dans les pays de l’ouest et du nord de l’Europe que dans les pays de l’est et du sud de l’Europe. Le reste à charge par habitant, en prenant en compte les écarts de prix entre les pays en matière de santé, est de 490 euros en France en 2024, contre 590 euros en moyenne dans l’Union européenne (UE). En part de revenu disponible, le RAC varie de 1,1 % en Croatie à 4,6 % en Lettonie, contre 1,8 % en France. Parmi les pays étudiés, les biens médicaux (et en particulier les médicaments) ainsi que les soins ambulatoires sont généralement les premiers contributeurs au RAC des ménages. Les soins de longue durée (SLD) sont moins bien pris en charge que les autres dépenses de santé dans certains pays du nord et de l’ouest de l’Europe. Ainsi, en France, 21 % des dépenses de SLD restent à la charge des ménages, contre seulement 15 % des dépenses de biens médicaux et 6 % des dépenses de soins de santé. Le reste à charge (RAC) des ménages est le mon-tant de la dépense de santé qu’il reste à acquitter par les ménages après intervention des assu-rances maladie de base et complémentaires. Il ne comprend pas les dépenses non présentées au remboursement de la Sécurité sociale (médecines douces, médicaments sans ordonnance) et n’inclut pas les montants prélevés sur les ménages pour financer les assurances publiques et privées (coti-sations sociales, impôts et les taxes, primes d’as-surance). L’existence d’un reste à charge peut conduire certains ménages à renoncer à des soins pour des raisons financières. Les données de l’Or-ganisation de coopération et de développement économiques (OCDE) permettent de calculer un RAC de la dépense courante de santé au sens in-ternational (DCSi) par pays. Selon les pays, un RAC élevé peut avoir plusieurs explications liées à l’organisation du système de santé, par exemple la non-couverture d’une partie de la population, le non-remboursement partiel ou total de certains soins, ou encore l’existence d’une franchise indivi-duelle. Le RAC moyen ne donne pas d’information sur la part de personnes confrontées à des RAC très élevés. Afin de limiter cette part, la plupart des pays de l’OCDE prévoient des exemptions par-tielles ou totales de participation financière pour certaines populations spécifiques, afin de garantir leur accès aux soins. Ces exemptions peuvent no-tamment dépendre du revenu, de l’âge ou de l’état de santé.
 
@@ -7980,7 +7819,6 @@ La part de la dépense de santé restant à la charge des ménages est la plus f
 Dans tous les pays considérés ici, les régimes obli-gatoires (États et les collectivités locales, assu-rances maladies obligatoires ou assurances pri-vées obligatoires) assurent la majeure partie du financement des dépenses de santé (fiche 29). Une faible part est également prise en charge par les assurances privées facultatives. Le reste est di-rectement payé par les ménages : on parle com-munément de reste à charge (RAC) des ménages. En 2024, en moyenne dans les pays de l’Union eu-ropéenne (UE), 14,8 % de la DCSi reste à la charge des ménages (graphique 1). Avec 9,8 % en 2024, le RAC de la France est l’un des plus faibles de l’UE, derrière la Croatie (8,6 %) et le Luxem-bourg (8,8 %). Les RAC sont globalement plus élevés dans les pays de l’est et du sud de l’Europe : ils sont supé-rieurs à 20 % dans la plupart des pays, et attei-gnent jusqu’à 34,1 % en Bulgarie, 33,1 % en Let-tonie et 34,2 % en Grèce. A l’inverse, la Tchéquie, la Slovénie et la Croatie présentent des RAC infé-rieurs à 15 %. Dans la plupart des pays d’Europe du Nord-Ouest et des autres pays hors UE étudiés ici, le RAC se situe entre 10 % et 15 %, y compris aux États-Unis où le RAC s’élève à 11,0 % de la DCSi en 2024. La Belgique (21,8 %), la Suisse (21,5 %) et l’Autriche (17,7 %) se distinguent avec des ratios de RAC plus élevés. Entre 2023 et 2024, le RAC est resté quasi stable dans la plupart des pays d’Europe du Nord et de l’Ouest tandis qu’il a baissé dans la plupart des pays d'Europe de l’Est et du Sud, à l’exception de la Pologne et de la Slovénie où il est déjà relative-ment bas : il est par exemple passé de 20,9 à 20,1 % en Espagne, de 23,0 à 22,0 % en Rouma-nie et même de 35,1 à 33,1 % en Lettonie.
 
 <!-- p. 197 -->
-<!-- entete-page: Comparaisons internationales du reste à charge des ménages en 2024 30 -->
 
 Les premières estimations du RAC réalisées par l’OCDE pour 20251, disponibles pour 18 pays et susceptibles d’être révisées, indiquent également une stabilité entre 2024 et 2025.
 
@@ -8025,7 +7863,6 @@ En raisonnant ici en volume de soins, c’est-à-dire en prenant en compte les d
 [^3]: 3 Soit 315 euros et 2630 euros environ respectivement. L’assuré a la possibilité de choisir le montant de sa fran-chise : la prime mensuelle qu’il verse à l’assurance ma-ladie dépend du montant choisi.
 
 <!-- p. 198 -->
-<!-- entete-page: 30 Comparaisons internationales du reste à charge des ménages en 2024 -->
 
 plafonnés à 2 % du revenu annuel brut du ménage (Jusot et Lemoine, 2024). Les dispositifs de prise en charge du RAC peuvent également cibler certaines catégories de personnes en fonction de leur âge ou de leur état de santé : par exemple, les personnes souffrant de certaines pa-thologies telles que des maladies chroniques (en Al-lemagne, Autriche, Belgique, France et Suisse), ou encore les femmes enceintes. En France, les per-sonnes atteintes d’une affection de longue durée (ALD) exonérante1, soit environ 22 % de la popula-tion, sont dispensées de ticket modérateur pour le traitement de ces affections (Plaindoux et Reduron, 2026). En Suède également, le montant annuel du RAC est plafonné pour l’ensemble des individus pour les consultations chez le médecin, et égale-ment à l’hôpital pour les 85 ans ou plus (Tikkanen, et al., 2020). Aux Pays-Bas, pays qui applique une franchise obligatoire d’environ 385 euros (à laquelle peut s’ajouter une franchise volontaire pouvant aller jusqu’à 500 €), les soins liés à la grossesse, les con-sultations de médecine générale, les dépistages et les soins fournis aux mineurs, sont dispensés de franchise (Commission des comptes de la Sécurité sociale, 2021).
 
@@ -8060,7 +7897,6 @@ s’ajoutent les affections graves caractérisées hors liste (ALD 31) et les po
 [^1]: 1 Une liste de 29 ALD exonérantes est définie à l’article D160-4 du code de la Sécurité sociale. À cette liste
 
 <!-- p. 199 -->
-<!-- entete-page: Comparaisons internationales du reste à charge des ménages en 2024 30 -->
 
 ###### En France, les soins de longue durée représentent une grande part du reste à charge des ménages
 
@@ -8069,7 +7905,6 @@ En France, comme dans l’ensemble des pays étu-diés, la structure du RAC des 
 4 % aux Pays-Bas à 32 % en Espagne, Estonie et Lituanie (contre 12 % en moyenne dans les pays de l’UE). En France, les soins dentaires représentent 7 % du RAC des ménages, un des taux les plus bas d’Europe. En 2019, juste avant la réforme du 100 % santé, ces soins représentaient 9 % du RAC des ménages (Didier et Lefebvre, 2024). L’hôpital représente une faible part du RAC des mé-nages dans la plupart des pays étudiés, à l’excep-tion de la Grèce (31 %), de la Slovaquie (20 %) et du Danemark (15 %). La part de l’hôpital est de 6 % en moyenne dans l’UE, de même qu’en France. La part élevée de RAC liée aux dépenses hospitalières en Grèce traduit le haut niveau de dépenses pour les services hospitaliers fournis par le secteur privé dans ce pays, généralement moins bien rembour-sées que celles du secteur public (OCDE, 2023). Enfin, les soins de longue durée (SLD) peuvent s’avérer onéreux pour les ménages, même après in-tervention des régimes obligatoires et facultatifs d’assurance. De manière générale, c’est dans les pays du nord et de l’ouest de l’Europe que les mé-nages consacrent la proportion la plus importante de leurs dépenses pour les SLD : à 42 %, la France se place en seconde position pour ce type de dé-penses, derrière l’Allemagne (46 %) et largement devant l’Irlande (25 %). Cette part est également élevée au Royaume-Uni, au Canada et en Suisse, où les SLD représentent plus de 25 % du RAC (res-pectivement 41 %, 28 % et 27 %). À l’inverse, dans les pays du sud et de l’est de l’Europe, la part du RAC des ménages consacrée aux dépenses de SLD reste relativement faible : de moins de 1 % en Bulgarie, en Croatie, en Pologne, en Slovaquie, Hongrie et Tchéquie à 11 % en Italie, 13 % à Chypre et 18 % en Estonie. Ces proportions doivent toute-fois être mises en regard du faible niveau de dé-pense pour les SLD dans ces pays. Les systèmes dans lesquels l’État joue un rôle central (pays scandinaves, Autriche) investissent davantage dans les SLD que les pays où la prise en charge de la dépendance repose davantage sur la famille (Espagne, Italie, Grèce, pays d’Europe de l’Est) [Fuino, et al., 2020].
 
 <!-- p. 200 -->
-<!-- entete-page: 30 Comparaisons internationales du reste à charge des ménages en 2024 -->
 
 ###### Graphique 3 Structure du reste à charge des ménages en 2024
 
@@ -8142,7 +7977,6 @@ Suède Finlande Danemark Luxembourg
 \1. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles en 2024. 2. Les données relatives à la part des SLD financée par le RAC ne sont pas disponibles pour la Grèce et l’Islande. 3. Pour les États-Unis, la décomposition du RAC pour les soins courants ambulatoires ou à l’hôpital n’est pas disponible. 4. Pour l’Italie et le Portugal, la décomposition du RAC entre soins ambulatoires hors dentaire et soins dentaires n’est pas disponible. 5. Les autres dépenses DCSi correspondent aux services auxiliaires, aux soins courants à domicile, à la prévention institutionnelle, aux dépenses de gouvernance et aux autres dépenses non classées ailleurs. Note > Les données relatives à Malte ne sont pas disponibles en 2024. Lecture > En France, en 2024, le RAC des ménages se structure ainsi : 24 % pour les biens médicaux dont 15 % pour les médicaments et 10 % pour les dispositifs médicaux ; 14 % pour les soins ambulatoires hors dentaire et 7 % pour les soins dentaires ; 6 % pour les soins courants à l’hôpital ; 42 % pour les soins de longue durée ; enfin, 6 % pour les autres dépenses de la DCSi. Sources > Drees, comptes de la santé pour la France ; OCDE, Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 201 -->
-<!-- entete-page: Comparaisons internationales du reste à charge des ménages en 2024 30 -->
 
 ###### Graphique 4 Part des dépenses de santé financée par le RAC, par secteur en 2024
 
@@ -8193,7 +8027,6 @@ En % des dépenses
 \1. Les données relatives à la part des SLD financée par le RAC ne sont pas disponibles en Grèce et en Islande. Elles sont disponibles en Pologne, en Tchéquie et en Slovaquie mais cette part est particulièrement faible (< 1 %). 2. Moyenne calculée sur la base des pays pour lesquels les données sont disponibles en 2024. Note > Les données relatives à Malte ne sont pas disponibles en 2024. Les biens médicaux incluent les médicaments et les dispositifs médicaux. Les soins de santé incluent les soins à l'hôpital et les soins ambulatoires, y compris dentaires. Lecture > En France, en moyenne, 15 % des dépenses pour les biens médicaux, 6 % des dépenses pour les soins de santé (hôpital, ambulatoire et dentaire) et 21 % des soins de longue durée restent à la charge des ménages. Sources > Drees, comptes de la santé pour la France ; OCDE, Eurostat et OMS, Système international des comptes de la santé (SHA) pour les autres pays.
 
 <!-- p. 202 -->
-<!-- entete-page: 30 Comparaisons internationales du reste à charge des ménages en 2024 -->
 
 ###### Des RAC globalement plus élevés sur les biens médicaux et particulièrement hétérogènes sur les SLD
 
@@ -8204,7 +8037,6 @@ En France, le taux d’effort des ménages pour les dépenses de santé restant 
 Dans le budget d’un ménage, l’effort direct pour le reste à charge des dépenses de santé peut être me-suré en rapportant le RAC des ménages à leur re-venu disponible brut (RDB). Pour rappel, le RAC des ménages inclut exclusivement les dépenses di-rectes des ménages, après remboursement des ré-gimes publics et privés obligatoires et des orga-nismes complémentaires. En 2024, l’effort des ménages pour le reste à charge des dépenses de santé varie de 1,1 % du RDB en Croatie et 1,4 % du RDB au Luxembourg, à 4,6 % du RDB en Lettonie, 4,3 % en Grèce et au Portugal, et 4,1 % en Belgique (graphique 5). Les taux sont globalement plus élevés dans les pays du sud de l’Europe (2,9 % ou plus) et en Suisse (4,3 % en 2023). Plus généralement, les pays ayant les RAC les plus élevés en euros PPA santé par habitant (graphique 2) sont également les pays pour lesquels les taux d’effort des ménages sont le plus impor-tants. En 2024, en France, après impôts et trans-ferts, les Français consacrent 1,8 % de leur RDB aux dépenses de santé, soit un montant inférieur à l’Allemagne (2,2 %) et à la moyenne des pays de l’UE (2,6 %). Dans la mesure où les dépenses de santé augmentent avec l’âge, le RAC dans le RDB des personnes âgées pourrait être plus élevé que celui de la population générale. Ces résultats moyens masquent toutefois certaines disparités. De nombreux ménages dans les pays étudiés font face à des dépenses de santé dites « catastrophiques », représentant plus de 40 % de leur reste à vivre. La fréquence de ces RAC « catas-trophiques » varie considérablement : ils concernent moins de 3 % des ménages en Irlande, en France (Adjerad et Courtejoie, 2020), au Luxembourg ou en Allemagne, tandis qu’ils touchent plus de 14 % des ménages en Lettonie ou en Lituanie (Thomson, et al., 2024). Les ménages du quintile de revenu le plus bas sont par ailleurs particulièrement vulnérables : ils représentent au moins 40 % des ménages con-frontés à des RAC « catastrophiques » dans l’en-semble des pays étudiés, et plus de 70 % en Croa-tie, en France, en Slovaquie ou en Hongrie. ■
 
 <!-- p. 203 -->
-<!-- entete-page: Comparaisons internationales du reste à charge des ménages en 2024 30 -->
 
 ###### Graphique 5 Taux d’effort direct des ménages pour leurs dépenses de santé en 2024
 
@@ -8260,14 +8092,13 @@ scriptive analysis of financial protection in 40 countries. The Lancet Regional 
 
 ### La DCSi par composante Comparaisons internationales Les dépenses de santé
 
-### par âge et sexe <
+### Les dépenses de santé par âge et sexe
 
 ### Annexes
 
 ### Tableaux détaillés
 
 <!-- p. 206 -->
-<!-- entete-page: 31 Les dépenses de santé par âge et sexe e 31 • Les dépenses de santé par âge et sexe -->
 
 31
 
@@ -8305,7 +8136,6 @@ En 2025, les dépenses de santé des femmes s’élè-vent à 195,5 milliards d�
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: Les dépenses de santé par âge et sexe 31 -->
 
 ###### Graphique 1 Dépenses de santé par habitant et par classe d’âge en 2025
 
@@ -8364,7 +8194,6 @@ Source > Drees, comptes de la santé.
 [^2]: 2 Les dépenses spécifiques aux femmes sont identifiées en sélectionnant les postes de soins relevant à plus de 95 % de dépenses engagées par des femmes, au ni-veau le plus fin de la nomenclature. Aucun poste spéci-fiquement masculin n’est identifié selon ce critère.
 
 <!-- p. 208 -->
-<!-- entete-page: 31 Les dépenses de santé par âge et sexe -->
 
 Les écarts de dépenses moyens de santé entre femmes et hommes varient selon l’âge. Entre 20 et 59 ans, les dépenses moyennes de santé des femmes sont plus élevées que celles des hommes (graphique 2), Sur la classe 25-64 ans, cet écart est quasi systématique et largement porté par les soins spécifiques aux femmes, les soins cou-rants en ville ainsi que les soins hospitaliers. Les soins spécifiquement féminins sont supérieurs à 200 euros par femme entre 20 et 39 ans, et attei-gnent un maximum pour la classe 30-34 ans, à près de 600 euros par femme. Sur la classe d’âge de 25 à 64 ans, les dépenses des hommes sont uniquement plus élevées en soins de longue durée, du fait d’une proportion plus élevée d’hommes dans les établissements d’accueil pour jeunes et adultes handicapés. À l’inverse, après 65 ans, les dépenses moyennes de santé des hommes dépassent celles des femmes sur l’ensemble des postes (graphique 3), à l’exception des soins de longue durée. Cet écart est en partie lié à la différence de structure des patholo-gies entre hommes et femmes : les hommes sont davantage sujets à des pathologies lourdes comme les maladies cardiovasculaires (OCDE, 2025), qui génèrent des dépenses importantes à un âge plus avancé. En particulier, après 65 ans, les hommes dépensent davantage pour des soins hospitaliers. Le différentiel de dépenses en soins hospitaliers pu-blics entre hommes et femmes dépasse ainsi 1 200 euros par personne à partir de 65 ans. La mortalité plus précoce des hommes relativement aux femmes conduit à ce qu’une proportion plus im-portante d’entre eux se trouve, entre 55 et 84 ans, dans les années précédant immédiatement le dé-cès, particulièrement coûteuses en soins. La diffé-rence d’espérance de vie entre hommes et femmes contribue ainsi à des dépenses moyennes des hommes plus élevées que celles des femmes entre 55 ans et 84 ans. À partir de 85 ans, les dépenses moyennes des femmes redeviennent supérieures à celles des hommes, portées essentiellement par les soins de longue durée et en particulier les dépenses en Ehpad, au sein desquels les femmes sont très ma-joritaires. Cette dynamique de fin de vie dessine ainsi deux trajectoires distinctes selon le sexe : les hommes, davantage atteints par des pathologies lourdes et une mortalité plus précoce, concentrent une part plus importante de leurs dépenses de fin de vie sur les soins hospitaliers, tandis que les femmes, en moyenne plus âgées au moment du décès, orien-tent davantage leur parcours de soins vers les éta-blissements de soins de longue durée.
 
@@ -8397,7 +8226,6 @@ Femmes Soins spécifiquement féminins Hommes En euros
 Note > Ici, la catégorie « Femmes » ne contient pas les montants des soins spécifiquement féminins. Source > Drees, comptes de la santé.
 
 <!-- p. 209 -->
-<!-- entete-page: Les dépenses de santé par âge et sexe 31 -->
 
 ###### Graphique 3 Écarts de dépenses par habitant entre femmes et hommes de 65 ans ou plus par composante en 2025
 
@@ -8448,9 +8276,8 @@ Pour en savoir plus > A. Pierre, P.-L. Bithorel, R. Solotareff, Dépenses de san
 ### Tableaux détaillés
 
 <!-- p. 212 -->
-<!-- entete-page: • Comparaison des différents agrégats Annexe 1 Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
-##### macroéconomiques de dépenses de santé
+##### Annexe 1 • Comparaison des différents agrégats macroéconomiques de dépenses de santé
 
 Plusieurs institutions publiques produisent annuellement une évaluation macroéconomique des dépenses de santé. Il existe ainsi aujourd’hui cinq nomenclatures principales de dépenses, dont deux produites par la Drees, et une dizaine d’agrégats macroéconomiques. Cette annexe présente de manière synthétique ces agrégats, et analyse leurs principales différences (tableau 1). Elle ne vise pas à présenter de manière ex-haustive l’ensemble des différences à une maille très fine1, mais plutôt à donner à voir de manière synthé-tique les grandes catégories de dépenses incluses ou non dans les différents agrégats. L’ensemble des documents méthodologiques publiés sur les différentes nomenclatures est listé à la fin de cette annexe, dans l’encadré « Pour en savoir plus ». Les dépenses de santé : cinq nomenclatures, une dizaine d’agrégats comptables
 
@@ -8469,7 +8296,6 @@ En France et en Europe, il existe aujourd’hui cinq grands cadres conceptuels, 
 [^4]: 4 Les dépenses des branches ne sont pas intégralement reprises dans l’Ondam. Ainsi, seule une partie des dé-penses de la branche AT-MP figure-t-elle dans l’Ondam (dépenses liées aux soins et aux indemnités journalières) alors que d’autres en sont exclues (prestations de long terme comme les rentes d’incapacité).
 
 <!-- p. 213 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 - La classification des fonctions des administrations publiques (COFOG), produite par l’Insee dans un cadre comptable européen (Eurostat). La nomenclature COFOG décompose l’ensemble des dé-penses publiques en dix agrégats, appelées fonctions (Défense, Enseignement, etc), et soixante-neuf sous-agrégats. Les dépenses relatives à la santé au sens large sont comptabilisées dans deux postes de la COFOG : dans la fonction santé (fonction 7) d’une part, dans la fonction protection sociale, sous-fonction maladie et invalidité (sous-fonction 10.1) d’autre part. Il n’existe pas d’agrégat intégrant ces différentes composantes des dépenses de santé au sens large dans la COFOG. La COFOG considère uniquement les dépenses publiques de santé (pas celles des organismes com-plémentaires ou celles qui restent à la charge des ménages) ; dans ce cadre, les dépenses de santé correspondent aux sommes versées par les administrations publiques, au titre de la santé.
 
@@ -8493,7 +8319,6 @@ En France et en Europe, il existe aujourd’hui cinq grands cadres conceptuels, 
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 - Les Comptes de la Protection Sociale (CPS), produits par la Drees dans un cadre européen (Euro-pean System of Integrated Social Protection Statistics, ESSPROS, Eurostat). Les CPS sont un compte satellite de la Comptabilité Nationale, comme les CNS. Les dépenses de prestations sociales y sont distinguées par grands risques (vieillesse, famille, santé, etc.). Deux grands agrégats sont produits sur le champ santé : les prestations du sous risque maladie et les prestations du risque santé (qui ras-semble les sous-risques maladie, invalidité et accidents du travail-maladies professionnelles). Les CPS abordent les dépenses de santé du point de vue des bénéficiaires de la protection sociale. Dans ce cadre, les dépenses de santé correspondent aux prestations reçues par les bénéficiaires au titre de la protection sociale en santé.
 
@@ -8556,7 +8381,6 @@ En milliards d’euros
 EPA : Établissements et services pour personnes âgées ; EPH : Établissements et services pour personnes handicapées ; AT-MP : Accidents du travail et maladies professionnelles. * Agrégat non natif dans la nomenclature, regroupement Drees. Note > Le montant 2024 des dépenses sociales de santé au sens de SOCX est estimé à partir du montant 2022 (dernière année disponible) et du taux de croissance en valeur du risque santé des CPS entre 2022 et 2024. Lecture > En 2024, la dépense courante de santé au sens International (DCSi), agrégat des Comptes Nationaux de la Santé (CNS), s’élève à 342 milliards d’euros, dont 250 milliards de consommation de soins et biens médicaux (CSBM). Champ > France entière. Sources > Comptes Nationaux de Santé (CNS), PLFSS 2026 annexe 5 « Ondam et dépenses de santé », base de données COFOG de l’Insee, base de données SOCX de l’OCDE, Panorama des Comptes de la Protection Sociale de la Drees.
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Différences entre agrégats des dépenses de santé
 
@@ -8592,7 +8416,6 @@ CAMIEG : Caisse d’Assurance maladie des industries électriques et gazières ;
 [^2]: 2 L’exclusion des contrats individuels a été mise en œuvre à partir du millésime 2023 des CPS par cohérence avec le cadre central de la comptabilité nationale (base 2020).
 
 <!-- p. 216 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 La nomenclature la plus extensive sur les financeurs est celle des Comptes Nationaux de la Santé, puisqu’elle inclut l’ensemble des financeurs. C’est la seule, parmi les cinq étudiées ici, qui comptabilise les dépenses prises en charge directement par les ménages (reste à charge). Les dépenses dites « non remboursables », c’est-à-dire non remboursables par la Sécurité sociale1, sont prises en compte dans les CNS, dans la CSBM et la DCSi, ainsi que dans les CPS et SOCX (rembourse-ments des organismes privés). Comme ces dépenses ne sont par définition pas prises en charge par une administration publique, elles ne sont donc pas prises en compte dans l’Ondam, ou les dépenses en nomen-clature COFOG.
 
@@ -8625,7 +8448,6 @@ Les soins et biens médicaux correspondant strictement au champ de la CSBM dans 
 [^2]: 2 Dans les CNS, les CPS et SOCX, les dépenses hospitalières incluent néanmoins la consommation de capital fixe annuelle qui varie selon les montants d’investissements passés.
 
 <!-- p. 217 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 COFOG. Les dépenses de soins et biens médicaux au titre de l’Aide Médicale d’État, financées par l’État, ne sont pas classées en santé1. Par ailleurs la partie des soins et biens médicaux prise en charge par la C2S (hors hôpital public) est comptabilisée dans la fonction protection sociale en COFOG, et n’apparaît donc que dans l’agrégat « Santé, maladie et invalidité » mais pas dans l’agrégat « Santé ».
 
@@ -8659,7 +8481,6 @@ Les soins de longue durée (appelés soins de longue durée, de dépendance ou d
 [^1]: 1 En COFOG, l’AME est classée dans les « dépenses d’exclusion sociale non classées ailleurs ».
 
 <!-- p. 218 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Différences notables sur le cadre comptable
 
@@ -8684,7 +8505,6 @@ Les CNS (voir annexe sources et méthodes du panorama) mobilisent les mêmes sou
 [^1]: 1 Pour le calcul du PIB, les services non-marchands, fournis gratuitement ou à des prix qui ne sont pas économique-ment significatifs, et dont font partie le secteur hospitalier public, sont estimés à partir des coûts de production.
 
 <!-- p. 219 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 L’Ondam est produit essentiellement à partir des données comptables des caisses d’assurance maladie et de la CNSA.
 
@@ -8697,7 +8517,6 @@ Les graphiques qui suivent permettent de visualiser de manière synthétique les
 AMO : Assurance maladie obligatoire ; C2S : Complémentaire santé solidaire ; ESMS : Établissement ou service social ou médico-social : OC : Organismes complémentaires ; RAC : Reste à charge ; USLD : Unité de soins de longue durée ; ESMS PA : ESMS Personnes âgées ; ESMS PH : ESMS Personnes handicapées ; IJ hors mater : Indemnités journalières hors maternité ; Soins dom. : Soins à domicile. Note > Les aires des rectangles sont proportionnelles aux montants dépensés. Les dépenses de l’État correspondent principalement à l’Aide Médicale d’État et aux dotations aux ARS. Source > Drees.
 
 <!-- p. 220 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Graphique 3 Catégories de dépenses incluses dans les CNS
 
@@ -8708,7 +8527,6 @@ AMO : Assurance maladie obligatoire ; C2S : Complémentaire santé solidaire ; E
 Note > Les aires des rectangles sont proportionnelles aux montants dépensés. Les aires grises correspondent aux dépenses exclues de l’agrégat et les aires hachurées aux dépenses incluses partiellement. Les dépenses de l’État correspondent principalement à l’Aide Médicale d’État et aux dotations aux ARS. Source > Drees.
 
 <!-- p. 221 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Graphique 4 Catégories de dépenses incluses dans les CPS
 
@@ -8719,7 +8537,6 @@ Note > Les aires des rectangles sont proportionnelles aux montants dépensés. L
 Note > Les aires des rectangles sont proportionnelles aux montants dépensés. Les aires grises correspondent aux dépenses exclues de l’agrégat et les aires hachurées aux dépenses incluses partiellement. Les dépenses de l’État correspondent principalement à l’Aide Médicale d’État et aux dotations aux ARS. Certaines catégories de dépenses de santé au sens large sont comptabilisées dans les CPS, mais en dehors de ces deux agrégats (les aides à domicile aux personnes âgées sont comptabilisées dans le risque vieillesse, les IJ maternité sont comptabilisés dans le risque famille). Source > Drees.
 
 <!-- p. 222 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Graphique 5 Catégories de dépenses incluses dans l’Ondam
 
@@ -8730,7 +8547,6 @@ Note > Les aires des rectangles sont proportionnelles aux montants dépensés. L
 Note > Les aires des rectangles sont proportionnelles aux montants dépensés. Les aires grises correspondent aux dépenses exclues de l’agrégat et les aires hachurées aux dépenses incluses partiellement. L’Ondam Médico-Social correspond à la somme des sous-objectifs « établissements et services pour personnes âgées » et « établissements et services pour personnes handicapées ». Source > Drees.
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Graphique 6 Catégories des dépenses incluses en COFOG
 
@@ -8741,7 +8557,6 @@ Note > Les aires des rectangles sont proportionnelles aux montants dépensés. L
 Note > Les aires des rectangles sont proportionnelles aux montants dépensés. Les aires grises correspondent aux dépenses exclues de l’agrégat et les aires hachurées aux dépenses incluses partiellement. Certaines catégories de dépenses de santé au sens large sont comptabilisées dans les dépenses de protection sociale en COFOG et donc en dehors de ces deux agrégats : l’APA et les dotations aux ESMS PA (vieillesse), les IJ maternité et les prestations pour enfants handicapés (famille), l’Aide Médicale d’État (autres). Source > Drees.
 
 <!-- p. 224 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Graphique 7 Catégories des dépenses incluses dans SOCX
 
@@ -8752,14 +8567,12 @@ Note > Les aires des rectangles sont proportionnelles aux montants dépensés. L
 Note > Les aires des rectangles sont proportionnelles aux montants dépensés. Les aires grises correspondent aux dépenses exclues de l’agrégat. Certaines catégories de dépenses de santé au sens large sont comptabilisées dans SOCX, mais en dehors de ces deux agrégats : les dotations aux ESMS PA et l’aide à domicile aux personnes âgées (vieillesse), les IJ maternité (famille). Source > Drees.
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe 1 > Comparaison des différents agrégats macroéconomiques de dépenses de santé -->
 
 ###### Pour en savoir plus
 
 Objectif national de dépenses de l’Assurance maladie, Ondam > Direction de la Sécurité Sociale (2025), Projet de loi de financement de la sécurité sociale pour 2026, annexe 5 Ondam. https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/PLFSS/2026/PLFSS2026-Annexe5-2025-10-14_avec%20couverture.pdf Comptes de la protection sociale / ESSPROS > Dherbécourt, C. et Didier, M. (2025), La protection sociale en France et en Europe en 2024 - Résultats des comptes de la protection sociale - Édition 2025. > Eurostat (2022), European system of integrated social protection statistics ESSPROS – Manual and user guidelines – 2022 edition. https://ec.europa.eu/eurostat/web/products-manuals-and-guidelines/-/ks-gq-22-013 Comptes de la Santé / SHA > Eurostat, OCDE, OMS (2017), A System of Health Accounts 2011: Revised edition. https://www.oecd.org/en/topics/policy-issues/health-spending-and-financial-sustainability/sha-guide-lines.html Classification des fonctions des administrations publiques, COFOG > Eurostat (2019), Manual on sources and methods for the compilation of COFOG statistics — Classifi- cation of the Functions of Government (COFOG) — 2019 edition. https://ec.europa.eu/eurostat/en/web/products-manuals-and-guidelines/-/ks-gq-19-010 > Insee (2025), Fiche méthodologique n°20: la ventilation fonctionnelle des dépenses des administrations publiques en base 2020. > Insee (2026), Fiche méthodologique n°22: la fonction Protection sociale (10) dans la ventilation fonctionnelle des dépenses des administrations publiques. https://www.insee.fr/fr/metadonnees/source/serie/s2144/documentation-methodologique Base de données des dépenses sociales, SOCX > OCDE (2019), The OECD SOCX Manual 2019 Edition - A guide to the OECD Social Expenditure https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/social-spending/socx_ma-nuel_2019.pdf. Note France (sources): https://stats.oecd.org/wbos/fileview2.aspx?IDFile=12b94e18-95fd-48ce-add3-a1b95947d042 Base de données des dépenses sociales (SOCX) | OCDE
 
 <!-- p. 226 -->
-<!-- entete-page: Annexe 2 Annexe 2 > Sources et méthodes -->
 
 ##### Sources et méthodes
 
@@ -8784,7 +8597,6 @@ Dans les comptes de la santé, la dépense courante de santé au sens internatio
 - Les biens et les services non marchands sont produits sans objectif d’être vendus à un prix garantissant un revenu suffisant au producteur. L’activité de production non marchande ne vise pas à être économi-quement rentable. Ces produits sont fournis en comptabilité nationale par les administrations publiques ou les organisations à but non lucratif (associations, etc.). Les prix affichés des biens et services non mar-chands, lorsqu’ils existent, sont considérés comme économiquement non significatifs et ne sont pas rete-nus pour estimer leur valeur économique. Cette dernière est estimée par la somme des coûts impliqués dans le processus de production (les salaires versés et les consommations intermédiaires, y compris les autres impôts à la production nets des subventions d’exploitation). Dans les comptes de la santé, les soins hospitaliers publics sont des services non marchands. La définition de la valeur des biens et services retenue dans les comptes de la santé diffère sur certains points de celle du cadre central des comptes nationaux (la consommation effective des ménages en santé). Le cadre central évalue la consommation au prix facturé, y compris les taxes et subventions sur les produits (la taxe sur la valeur ajoutée par exemple). En accord avec les conventions internationales établies par l’OMS, l’OCDE et Eurostat au sein du System of Health Accounts, norme de référence internationale pour la production des comptes de la santé, les comptes de la santé définissent la CSBM comme une consommation effective des ménages en santé ajustée, qui intègre les formes de subventions d’exploitation (subventions à la production) versées aux professionnels ou aux établissements de santé. Ainsi, les prises en charge des cotisations sociales des professionnels de santé exerçant en secteur 1, incluses dans la CSBM, sont exclues de l’estimation de la consommation effective des ménages en santé du cadre central. De même, les remises conventionnelles sur les biens médicaux, versées par les fabricants de médicaments et de dispositifs médi-caux à l’Assurance maladie, sont comptées dans la CSBM comme des dépenses moindres, qui réduisent le financement des biens médicaux par la Sécurité sociale. En accord avec les conventions internationales des comptes de la santé, les remises conventionnelles, si elles n’ont pas d’effet direct sur le prix toutes taxes comprises (TTC), puisqu’elles sont versées directement à l’Assurance maladie, contribuent à diminuer le prix TTC global des biens médicaux concernés. Dans le cadre central de la comptabilité nationale, seules les remises conventionnelles dites ATU (autorisation temporaire d'utilisation) sont prises en compte, les autres remises produites étant comptabilisées comme des impôts.
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe 2 > Sources et méthodes -->
 
 Certaines dépenses hors champ de la CSBM, en tant qu’elles sont des dépenses de prévention, sont incluses dans la consommation effective des ménages en santé :
 
@@ -8811,14 +8623,12 @@ Les soins hospitaliers sont décomposés dans les comptes de la santé entre les
 Les comptes de la santé sont calculés sur le champ de la production marchande, à partir des informations sur la consommation de soins et de biens médicaux présentes dans le Système national de données de santé (SNDS). Le SNDS couvre l’ensemble des dépenses de santé totalement ou partiellement (avec un reste à charge) financées par les caisses d’assurance maladie. Cela inclut les dépenses au titre de dispositifs comme la complémentaire santé solidaire (C2S) ou l’Aide médicale de l’État, dont les versements sont assurés par ces caisses malgré leur financement particulier. Le SNDS est mobilisé par les comptes de la santé pour l’en-semble des régimes d’affiliation, excepté les régimes spéciaux des parlementaires qui en sont absents, et pour la France entière y compris les versements du régime local d’Alsace-Moselle. Les montants des dépenses de santé issues du SNDS sont ensuite calés sur les montants comptables des tableaux de centralisation des données comptables (TCDC) produits par les différents régimes obligatoires de l’Assurance maladie, pour chaque poste comptable. Les TCDC, fournis par la Direction de la Sécurité sociale du ministère de la Santé, permettent également de connaître certaines dépenses des régimes d’as-surance maladie qui n’apparaissent pas dans le SNDS, principalement leurs participations aux cotisations sociales de certains médecins et auxiliaires médicaux. L’estimation des dépenses de soins en clinique, de soins ambulatoires et de biens médicaux non remboursables
 
 <!-- p. 228 -->
-<!-- entete-page: Annexe 2 > Sources et méthodes -->
 
 Pour l’évaluation des dépenses de santé marchande non remboursables par l’Assurance maladie, diverses sources sont utilisées, fournies notamment par la Caisse nationale de l’Assurance maladie (Cnam) pour les soins des professionnels non conventionnés, par l’entreprise OpenHealth pour celles des médicaments et dispositifs médicaux non remboursés et par l’Union nationale des associations agréées pour les soins des auxiliaires médicaux non remboursables (psychologues, ergothérapeutes, diététiciens, psychomotriciens, soins non pris en charge des pédicures-podologues). Enfin, certaines dépenses non recensées dans les sources disponibles sont estimées en proportion de la dépense connue, par exemple les actes non remboursables (hors nomenclature) et les dépenses associées aux feuilles de soin papier non envoyées. L’estimation des soins de longue durée, des dépenses de prévention et des coûts de gestion du système de santé
 
 La dépense courante de santé au sens international (DCSi) inclut, outre la consommation de soins et de biens médicaux (CSBM) les dépenses de soins de longue durée, de prévention, et les coûts de gestion du système de santé. Les dépenses de prévention comprennent les dotations des administrations publiques à des programmes de prévention institutionnelle (par exemple M’T Dents pour la prévention bucco-dentaire), les financements de l’Agence nationale de santé publique (Santé publique France), de l’Agence de la biomédecine, de l’Établis-sement français du sang et de l’Agence nationale de sécurité du médicament et des produits de santé, des dépenses de fonds de prévention publics comme privés, et les cotisations des entreprises au financement de la médecine du travail. Les dépenses de prévention comprennent en outre les actes de prévention indivi-duelle médicalisée (examens de santé, bilans bucco-dentaires, vaccination). Ces dépenses sont identifiées à partir du SNDS. Les dépenses dans le champ des soins de longue durée incluent les prestations médico-sociales finançant des aides à la vie quotidienne, versées aux ménages par les administrations publiques ; des estimations de la participation financière des ménages aux dépenses liées au handicap ou à la perte d’autonomie et le financement de la Sécurité sociale aux établissements médico-sociaux (établissements d’hébergement pour personnes âgées dépendantes, établissements spécialisés dans la lutte contre l’alcoolisme et les toxicoma-nies, etc.). Les coûts de gestion du système de santé sont estimés à partir des financements versés au ministère chargé de la Santé, des frais de fonctionnement des régimes de Sécurité sociale transmis par la Direction de la Sécurité sociale, ainsi que les frais de fonctionnement de la Haute Autorité de santé, de l’Agence technique de l’information hospitalière, du Centre national de gestion, de l’Agence nationale d’appui à la performance des établissements de santé et médico-sociaux et de l’Office national d’indemnisation des victimes d’acci-dents médicaux. Ils incluent également les charges de gestion des organismes complémentaires (hors sub-ventions d’exploitation et frais de gestion, relatifs à la collecte de la taxe de solidarité additionnelle).
 
 <!-- p. 229 -->
-<!-- entete-page: Annexe 2 > Sources et méthodes -->
 
 ###### Sources pour l’estimation du financement par les organismes complémentaires
 
@@ -8835,9 +8645,8 @@ Les données utilisées pour les comptes de la santé sont arrêtées aux dates 
 - Mai 2026 pour les données du secteur hospitalier public, issues du compte provisoire de l’Insee.
 
 <!-- p. 230 -->
-<!-- entete-page: • Les révisions de l’édition 2026 Annexe 3 Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
-##### des comptes de la santé
+##### Annexe 3 • Les révisions de l’édition 2026 des comptes de la santé
 
 Conformément aux recommandations du Code de bonnes pratiques de la statistique européenne, la Drees présente chaque année les révisions apportées aux séries annuelles des comptes de la santé. Cette annexe répertorie les révisions sur les agrégats présentés dans ce panorama, en indiquant leur origine et leur montant. Les révisions apportées aux comptes de la santé portent sur la période de 2010 à 2025. Elles peuvent être de deux ordres :
 
@@ -8848,7 +8657,6 @@ Conformément aux recommandations du Code de bonnes pratiques de la statistique 
 Dans cette annexe, seules les révisions qui modifient le montant de dépense courante de santé au sens international (DCSi) ou sa répartition par financeur sont présentées. Néanmoins, la catégorisation des dé-penses en postes (soins courants en ville, activités techniques et auxiliaires, etc.) peut aussi évoluer d’une édition à l’autre des comptes de la santé. L’historique d’un poste peut ainsi être modifié par rapport aux précédentes éditions, si sa définition est révisée. Les changements de nomenclature introduits dans cette édition sont les suivants. Le poste des soins en centre de santé est supprimé. Les dépenses afférentes (4,0 milliards d’euros en 2025) sont réparties dans les différentes postes de soins courants en ville, principalement les soins et pro-thèses dentaires (2,7 milliards d’euros) mais aussi les soins de médecins généralistes (0,6 milliard d’euros), les soins de médecins spécialistes (0,5 milliard d’euros), les soins infirmiers (0,1 milliard d’euros) et les auxi-liaires médicaux (0,1 milliard d’euros de soins d’orthoptistes). Les spécialités de médecine de ville relevant de la stomatologie et de la chirurgie maxillo-faciale ont été affectées au poste des soins et prothèses dentaires. Cette catégorisation est harmonisée avec le SHA. Dans les éditions précédentes, elles relevaient du poste des soins de médecins spécialistes. Ce reclassement diminue la série des soins de médecins spécialistes de 0,3 milliard d’euros par an, sur les années récentes, par rapport à la série publiée lors de la précédente édition. Symétriquement, elle réhausse la série des soins et prothèses dentaires du même montant. Pour la même raison, l’activité en ville des médecins anatomo-cytopathologistes a été affectée au poste des analyses en laboratoire de biologie médicale. Dans les éditions précédentes, elles relevaient du poste des soins de médecins spécialistes. Ce reclassement diminue la série des soins de médecins spécialistes de 0,2 à 0,3 milliard d’euros par an, sur les années récentes, par rapport à la série publiée lors de la précé-dente édition. Elle réhausse la série des analyses en laboratoire de biologie médicale du même montant.
 
 <!-- p. 231 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 ###### Les révisions liées au caractère provisoire des données
 
@@ -8882,7 +8690,6 @@ Les soins non remboursables de kinésithérapie sont révisés à la baisse, de 
 Nouvelle estimation des soins infirmiers et de kinésithérapie de longue durée Dans cette édition, un travail méthodologique a permis de mieux identifier quels soins infirmiers relèvent de soins de longue durée, notamment les soins à domicile à des personnes âgées dépendantes, à partir de la nomenclature d’actes des soins infirmiers. Cette meilleure catégorisation conduit également à une modifica-tion significative du partage entre soins infirmiers courants et soins infirmiers de longue durée : la série des soins infirmiers courants est révisée à la baisse, de 3,0 à 3,5 milliards d’euros selon les années sur la période récente. La série des soins de longue durée augmente du même montant, symétriquement, par rapport à la série publiée lors de la précédente édition.
 
 <!-- p. 232 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 Un travail similaire a été effectué pour les soins de kinésithérapie relevant des soins de longue durée, diminuant la série des soins de kinésithérapie d’environ 0,6 milliard d’euros par an sur la période récente. Elle augmente celle des soins de longue durée du même montant, en miroir, par rapport à la série publiée lors de la précédente édition. Comptabilisation de l’ensemble des dépenses de soins de longue durée en établissement en soins de santé Le SHA distingue les soins sociaux de longue durée des soins de longue durée de santé à partir des notions d’aides à la vie quotidienne (AVQ) et d’aides instrumentales à la vie quotidienne (AIVQ). Les AIVQ corres-pondent à des dépenses engagées pour les besoins sociaux des individus, mais ne répondant pas à un besoin essentiel au maintien de leur état de santé, contrairement aux AVQ qui répondent à des besoins vitaux (alimentation, hygiène, etc.). Les dépenses d’AVQ font partie des dépenses de soins de longue durée de santé, tandis que les dépenses d’AIVQ sont classées dans le cas général en tant que soins sociaux, en dehors du périmètre de la dépense courante de santé. Cependant, dans le cas particulier des dépenses réalisées en établissements, dans le contexte de la difficulté à tracer la frontière entre ce qui relève des dépenses d’AVQ et d’AIVQ, l’OCDE recommande de comptabiliser l’ensemble de ces dépenses au sein des soins de longue durée de santé à des fins de comparabilité. L’alignement des comptes de la santé sur cette recommandation conduit à une révision à la hausse des dépenses des soins de longue durée de santé et de la DCSi (+9,5 milliards d’euros), et à une baisse de même montant des dépenses de soins sociaux de longue durée (hors DCSi). Elle comprend une révision à la hausse des dépenses de soins de longue durée de santé en Ehpad (+3,5 milliards) ainsi que la prise en compte dans la DCSi de la prise en charge par les départements des frais de séjours en établissement d’accueil pour handicapés (+6,0 milliards d’euros).
 
@@ -8899,7 +8706,6 @@ Les révisions méthodologiques s’appliquent à l’ensemble de la série annu
 L’édition 2024 des comptes de la santé était la première à être réalisée avec un nouveau processus de production, dont la principale innovation était l’utilisation des données détaillées issues du Système national de données de santé (Reduron, 2025). L’année suivante, l’édition 2025 était une année d’approfondissement de ce processus, occasionnant des révisions. Cette édition 2026 est la troisième à être réalisée avec la nouvelle chaîne de programmes ; le nombre de révisions est plus circonscrit et sans lien avec la refonte des chaînes de production lors de l’édition 2024. Les principales révisions de cette édition 2026 ont trait à la refonte des soins de longue durée (SLD), qui sont fortement révisés à la hausse, d’environ 15 milliards d’euros (tableau 2), et qui induisent une révision de la DCSi de l’ordre de 10 milliards d’euros après prise en compte des reclassements entre postes. Les soins non remboursables de kinésithérapie sont par ailleurs révisés à la baisse de 0,6 milliard d’euros.
 
 <!-- p. 233 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 <!-- tableau id=p233-t083 pages=233 -->
 - **Titre** : Tableau 2  Révisions de la DCSi de 2021 à 2024 par composante
@@ -8942,7 +8748,6 @@ L’édition 2024 des comptes de la santé était la première à être réalis�
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 <!-- tableau id=p234-t093 pages=234 -->
 - **Titre** : Tableau 4  Révisions de la série annuelle des taux de croissance annuels de la DCSi, en points de pourcentage
@@ -9002,7 +8807,6 @@ Source > Drees, comptes de la santé. La part de la DCSi dans le produit intéri
 Le financement par les administrations centrales et locales est révisé du fait du reclassement des dépenses des organismes divers d’administration centrale (ODAC) comme Santé publique France et les agences ré-gionales de santé. Dans cette édition, elles sont affectées aux administrations publiques centrales, y compris lorsqu’elles sont partiellement financées par la Sécurité sociale. Dans les éditions précédentes, elles étaient affectées à la Sécurité sociale. Les financements des fonds d’intervention régionale et les dépenses de vac-cins de Santé publique France sont notamment concernés. Cette révision est sans effet sur le montant fi-nancé par les administrations publiques dans son ensemble (tableau 5).
 
 <!-- p. 235 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 ###### Tableau 5 Effets des révisions du classement des organismes divers d’administration centrale par financeur
 
@@ -9065,7 +8869,6 @@ Le financement par les administrations centrales et locales est révisé du fait
 0
 
 <!-- p. 236 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 Source > Drees, comptes de la santé.
 
@@ -9122,16 +8925,14 @@ Le tableau 8 détaille les révisions pour l’ensemble des postes de dépenses 
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: Annexe 3 > Les révisions de l’édition 2026 des comptes de la santé -->
 
 ###### Pour en savoir plus
 
 \> Reduron, V. (2025, octobre). Produire les comptes de la santé avec les données du Système national des données de santé – Un exemple de microfondation des comptes au sein de la comptabilité nationale. Collection Drees Méthodes, numéro 24. > OCDE (2018, mars). Accounting and mapping of long-term care expenditure Under SHA 2011. > System of Health Accounts (SHA). Plus d’informations sur http://www.oecd.org/els/health-systems/
 
 <!-- p. 238 -->
-<!-- entete-page: > Le partage volume/prix dans les comptes de la santé Annexe 4 Le partage volume/prix dans les comptes de la -->
 
-##### santé
+##### Annexe 4 • Le partage volume/prix dans les comptes de la santé
 
 L’un des principaux objectifs des comptes de la santé est de synthétiser l’ensemble des dépenses de santé réalisées en France. Pour cela, les comptes de la santé fournissent chaque année une estimation détaillée de la valeur de dépense courante de santé au sens international (DCSi). Ces données sont exprimées en valeurs monétaires (en euros). Toutefois, cette première approche des dépenses en valeur n’est pas suffisante pour appréhender pleinement l’évolution des dépenses. En effet, les dépenses en valeur peuvent évoluer à la suite d’une variation des prix (effet prix) ou d’une variation des volumes (effet volume). Les volumes, ou valeurs à prix constant, peuvent varier en raison d’une modification des quantités consommées (effet quantité) ou d’un changement dans la composition de la dépense (effet structure). La décomposition de l’évolution de la valeur et de ses composantes entre l’évolution des volumes et des prix constitue le partage volume/prix. Les comptes de la santé effectuent ce partage volume/prix sur le sous champ de la consommation de soins et de biens médicaux (CSBM). Les indices de prix et de volume en comptabilité nationale
 
@@ -9180,7 +8981,6 @@ L’indice d’évolution de la valeur du panier entre t-1 et t dépend des prix
 La logique du partage volume/prix induit que l’indice d’évolution de la valeur est aussi le produit entre l’indice d’évolution du volume et l’indice d’évolution du prix.
 
 <!-- p. 239 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 Volumes : La comptabilité nationale introduit la notion de volumes aux prix de l’année précédente qui somme les volumes des produits en les pondérant par les prix de l’année précédente. Le volume aux prix de l’année précédente du panier à la date t est :
 
@@ -9227,7 +9027,6 @@ L’indice de prix se définit donc comme une mesure synthétique de l’évolut
 Le partage ci-dessus permet d’agréger différents produits entre eux mais suppose que ceux-ci restent ho-mogènes dans le temps, seuls leurs prix et leurs quantités consommées évoluent. Cette stabilité est rarement constatée, d’autant plus que la plage temporelle est grande ou que le panier est large. Dans ces cas-là, les indices de prix cherchent toujours à mesurer un effet prix à structure constante, c’est-à-dire à mesurer l’évolution des prix comme si les produits ne changeaient pas. En conséquence, l’indice de volume combine deux facteurs : un facteur « quantité » (parfois appelé « volumes physiques ») et un facteur « structure ». Par exemple, dans la consommation de montures de lunettes, la quantité peut être appréciée par le nombre de montures vendues, la structure appréciée par la composition des différents modèles de montures (différen-ciés par la robustesse des matériaux, leur confort, etc.), et l’évolution du prix comme la dynamique des prix unitaires à structure constante. En pratique, l’indice de volume peut également se définir comme le rapport entre l’indice de valeur et l’indice de prix. L’effet structure peut également s’interpréter comme la part de la dynamique des volumes inexpliquée par la dynamique des quantités.
 
 <!-- p. 240 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Source des indices de prix dans les comptes de la santé
 
@@ -9238,7 +9037,6 @@ Les indices de prix calculés ou utilisés dans les comptes de la santé sont is
 Les soins hospitaliers du secteur public (établissements publics et des établissements privés à but non lucratif anciennement sous dotation globale) sont considérés comme des services non marchands. Le partage vo-lume/prix est alors effectué en appliquant une méthode output, qui consiste à calculer dans un premier temps un indice de volume prenant la forme d’un taux d’évolution des quantités entre t-1 et t à l’aide de données sur les quantités consommées de soins hospitaliers publics. À partir de l’édition 2026, quatre sous-indices sont construits, portant sur les quatre disciplines hospitalières : MCO (médecine, chirurgie, obstétrique et odontologie), PSY (psychiatrie), SMR (soins médicaux et de réa-daptation), HAD (hospitalisation à domicile). L’indice de volume de MCO est calculé à partir du nombre de séjours pondérés par leur coût moyen. Il est calculé à partir de données de l’ATIH. Jusqu’à l’édition 2025, la HAD était incluse implicitement dans la discipline de MCO. Depuis l’édition 2026, un indice de volume spécifique est calculé à partir du nombre de journées de HAD réalisées, mesuré à partir du Programme de Médicalisation des Systèmes d'Information (PMSI), sauf pour l’année n-1, dont le nombre de journées réalisées est mesuré à partir de données provisoires de l’ATIH. Jusqu’à l’édition 2025, l’indice de volume en psychiatrie était calculé à partir du nombre de journées (com-plètes et partielles, valant autant) en psychiatrie. À partir de l’édition 2026, il est augmenté d’une estimation des actes ambulatoires des hôpitaux de psychiatrie, et l’hospitalisation complète est surpondérée par rapport à l’hospitalisation partielle et aux actes ambulatoires, afin de prendre en compte la différence de nature entre ces deux types d’hospitalisation. Jusqu’à l’année n-2, les données relatives aux journées d’hospitalisation sont issues de la SAE et les données sur les actes ambulatoires sont issues du PMSI. Pour l’année n-1, les mesures sont issues de données provisoires de l’ATIH. Cette refonte méthodologique entraîne une révision de la mesure de l’activité en PSY depuis 2013 (graphique 1) : le constat de la diminution du volume de soins psychiatriques est maintenu, mais il est atténué par la prise en compte des actes ambulatoires. L’indice de volume de SMR est calculé à partir du nombre de journées également. Les actes ambulatoires, très rares en SMR, ne sont pas comptés. Cet indice fait l’objet d’une refonte méthodologique à deux titres avec l’édition 2026 : l’hospitalisation complète est surpondérée par rapport à l’hospitalisation partielle (jusqu’à l’édition 2025, les journées étaient considérées comme équivalente dans le partage volume/prix), et les esti-mations jusqu’à l’année n-2 ne sont plus produites à partir de la SAE mais à partir du PMSI, ces données ayant été jugées de meilleure qualité. Pour l’année n-1, les données sont estimées à partir de données provisoires de l’ATIH. Cette refonte induit une légère révision de la dynamique du volume d’activité en SMR depuis 2013. Les révisions apportées avec l’édition 2026 (estimation d’un volume propre de la HAD et révisions des indices de PSY et de SMR) contribuent à réviser l’indice de volume des soins hospitaliers publics légèrement à la hausse (graphique 2).
 
 <!-- p. 241 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Graphique 1 Révisions des indices de volume en PSY et en SMR
 
@@ -9305,7 +9103,6 @@ Sources > Drees, comptes de la santé ; Insee et Statistique mensuelle de la Cna
 Note > Avant 2013, l’indice de volume des soins hospitaliers publics est figé. Sources > Drees, comptes de la santé ; Insee et Statistique mensuelle de la Cnam pour les indices des prix ; ATIH et SAE pour les indices de volume.
 
 <!-- p. 242 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Le prix des soins hospitaliers privés
 
@@ -9336,7 +9133,6 @@ Les indices de prix fournis par l’Insee déflatent :
 [^1]: 1 La SAE est une enquête administrative exhaustive obligatoire, réalisée chaque année par la Drees auprès de tous les établissements de santé de France, avec un décalage de 2 ans. Ainsi, pour l’édition 2026 des comptes de la santé, des données allant jusqu’à l’année 2024 sont disponibles. 2 Les remises conventionnelles sont négociées par l’Assurance maladie auprès des fournisseurs de médicaments et autres dispositifs médicaux à travers le Comité économique des produits de santé (CEPS). Ces remises, versées directement à l’Assurance maladie (sans effet sur le prix en officine), constituent un rabais sur le prix qu’elle paye sur certains médicaments et dispositifs médicaux. En ce sens, les remises relèvent clairement d’une politique de baisse des prix. Cependant, le partage volume/prix effectué par les comptes de la santé mesure les évolutions des prix d’une année sur l’autre et ne prennent donc pas en compte les diminutions de prix instaurées dès l’entrée sur le marché d’un médicament.
 
 <!-- p. 243 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Le prix des soins de médecins
 
@@ -9351,7 +9147,6 @@ Pour les dépenses d’analyses de laboratoire, l’indice de prix est calculé 
 Les indices de prix des médicaments (remboursables et non remboursables) calculés par l’Insee correspon-dent aux prix de vente toutes taxes comprises en officines, avant prise en charge par la Sécurité sociale et les organismes complémentaires. L’indice de prix à la consommation cherchant à mesurer l’évolution des prix, un nouveau médicament n’est intégré effectivement à l’indice que l’année suivant son introduction via sa dynamique de prix et non directement son niveau. Dans le cas des médicaments, un médicament est considéré comme nouveau s’il contient une nouvelle molécule (ou une nouvelle association de molécules), ou s’il correspond à une présentation nouvelle d’an-ciennes molécules (par exemple, le passage d’une présentation sous forme de comprimés à une présenta-tion sous forme de sirop). À l’inverse, un médicament n’est pas considéré comme un produit nouveau mais comme un substitut à des produits existants lorsqu’il s’agit d’un médicament générique ou si, par exemple, la présentation passe de 20 à 30 comprimés par boîte. La baisse des prix observée depuis de nombreuses années n’est pas uniquement due à des baisses de prix ciblées, mais aussi au mode de calcul de l’indice, effectué à produit constant (développement des génériques en particulier). Par ailleurs, les médicaments innovants n’intégrant l’échantillon suivi que l’année après leur mise sur le marché, l’indice ne retrace pas le fait qu’ils sont généralement plus coûteux que les médicaments déjà existants. Enfin, l’indice des prix ne retrace pas, par définition, le développement des médicaments onéreux dans la consommation de médicaments. En effet, si un médicament onéreux se développe forte-ment, mais que son prix reste stable d’une année sur l’autre, la hausse de dépense associée est interprétée comme une augmentation du volume de la consommation de médicaments. Le déremboursement d’un médicament n’a pas d’effet direct sur l’indice global des prix. Mais si le prix du médicament change à l’occasion de son déremboursement, cela a un impact sur les deux indices de prix calculés par l’Insee : l’indice de prix des médicaments remboursables et l’indice de prix des médicaments non remboursables. Une révision significative est introduite dans l’édition 2026 s’agissant de la prise en compte des re-mises dans le partage volume/prix. L’IPC est utilisé pour effectuer le partage volume/prix de la consom-mation des médicaments nette des remises conventionnelles, alors que dans les éditions précédentes l’IPC était appliqué aux dépenses brutes, et l’indice de prix des comptes était calculé en considérant que les re-mises conduisaient à une diminution du prix d’une année sur l’autre. Or, si les remises conduisent bien à une baisse de prix des médicaments une année donnée, elles ne conduisent pas dans le cas général à une baisse des prix des médicaments considérés individuellement d’une année sur l’autre. Ce changement mé-thodologique conduit à une révision à la hausse des indices de prix des médicaments des comptes, et à une révision à la baisse de l’indice d’évolution de la consommation en volume. Cette édition propose aussi une décomposition de l'évolution en valeur des médicaments en ambulatoire (hors rétrocession hospitalière) selon l'évolution du nombre de boîtes délivrées et l'évolution du prix moyen d'une boîte délivrée. L'évolution du nombre de boîtes délivrées est calculée à partir de deux sources : les données Medic'AM de la Cnam pour les médicaments remboursables et prescrits, les données d'Open-Health Company pour les autres médicaments (non remboursables ou non prescrits). L'évolution du prix moyen d'une boîte délivrée en est déduite.
 
 <!-- p. 244 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Le prix des dispositifs médicaux
 
@@ -9376,7 +9171,6 @@ Les indices calculés par la Cnam tiennent compte précisément des évolutions 
 [^1]: 1 Les montants avant 2021 ne sont pas issus du SNDS, mais d’autres données, notamment comptables, et rétropo-lées à un niveau d’agrégation moins fin (annexe 3). Ainsi, des dépenses spécifiques comme celles de bas de con-tention, des fauteuils roulants, ou des échographies, sont bien comptabilisées, mais non isolables au sein des agré-gats.
 
 <!-- p. 245 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Le prix des soins de sages-femmes
 
@@ -9403,7 +9197,6 @@ Le transport de patients se décompose en quatre sous-postes : le transport de p
 Les rémunérations forfaitaires sont retracées directement dans les postes auxquels elles se réfèrent. L’indice de prix qui est appliqué aux rémunérations forfaitaires est, par convention, le même indice que pour le reste du poste (par exemple : le prix des rémunérations forfaitaires des médecins généralistes suit les prix des honoraires des médecins généralistes). Certaines dépenses des comptes de la santé ne nécessitent pas d’indice de prix car elles sont considérées comme un pur effet prix. C’est le cas du dispositif d’indemnisation à la perte d’activité (Dipa), de la garantie de financement mise en place en 2020, 2021 et 2022 du fait de la crise liée au Covid-19, et depuis l’édition 2026 des aides transitoires versées par les Agences régionales de santé aux transporteurs sanitaires. Ainsi, ces dépenses n’influencent pas l’estimation de l’évolution du volume des postes concernés.
 
 <!-- p. 246 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Synthèse : révision du partage volume/prix de la CSBM
 
@@ -9471,7 +9264,6 @@ En points
 Sources > Drees, comptes de la santé ; Insee et Statistique mensuelle de la Cnam pour les indices des prix ; ATIH et SAE pour les indices de volume.
 
 <!-- p. 247 -->
-<!-- entete-page: Annexe 4 > Le partage volume/prix dans les comptes de la santé -->
 
 ###### Graphique 5 Révisions de l’indice de volume de la CSBM entre les éditions 2025 et 2026
 
@@ -9549,9 +9341,8 @@ En points
 Sources > Drees, comptes de la santé ; Insee et Statistique mensuelle de la Cnam pour les indices des prix ; ATIH et SAE pour les indices de volume.
 
 <!-- p. 248 -->
-<!-- entete-page: Annexe 5 Annexe 5 > Liste des sigles utilisés -->
 
-##### Liste des sigles utilisés
+##### Annexe 5 • Liste des sigles utilisés
 
 ###### A ________________________
 
@@ -9570,7 +9361,6 @@ CA : chiffre d’affaires CAF : capacité d’autofinancement CAHT et CATTC : ch
 DADS : déclaration annuelle de données sociales DCSi : dépense courante de santé au sens international DCIR : datamart de consommation interrégimes DG : dotation globale DGCL : Direction générale des collectivités locales DGFiP : Direction générale des finances publiques
 
 <!-- p. 249 -->
-<!-- entete-page: Annexe 5 > Liste des sigles utilisés -->
 
 DGT : direction générale du travail Dipa : Dispositif d’indemnisation à la perte d’activité DM : dispositifs médicaux DMLA : dégénérescence maculaire liée à l’âge Drees : Direction de la recherche, des études, de l’évaluation et des statistiques DROM : départements et régions d’outre-mer DSS : Direction de la Sécurité sociale
 
@@ -9607,7 +9397,6 @@ MAS : maison d’accueil spécialisée MCO : médecine, chirurgie, obstétrique 
 OC : organismes complémentaires OCDE : Organisation de coopération et de développement économiques ODAC : organismes divers d’administration centrale OFSP : Office fédéral de la santé publique (Suisse) OGD : objectif global de dépenses (médico-sociales) OMS : Organisation mondiale de la santé Ondam : objectif national de dépenses d’Assurance maladie Oniam : Office national d’indemnisation des accidents médicaux, des affections iatrogènes et des infections nosocomiales
 
 <!-- p. 250 -->
-<!-- entete-page: Annexe 5 > Liste des sigles utilisés -->
 
 OPPBTP : Organisme professionnel de prévention du bâtiment et des travaux publics Optam : option pratique tarifaire maîtrisée Optam-ACO : option pratique tarifaire maîtrisée, anesthésire-chirurgie-obstétrique (Optam-CO avant le 1er janvier 2025) OQN : objectif quantifié national (de dépenses de soins de suite et de réadaptation et de psychiatrie des établissements de santé privés)
 
@@ -9638,9 +9427,8 @@ UE : Union européenne UEROS : unités d’évaluation, de réentraînement et d
 VIH : virus de l’immunodéficience humaine VPH : véhicule pour personne en situation de handicap VSL : véhicule sanitaire léger
 
 <!-- p. 251 -->
-<!-- entete-page: Annexe 6 Annexe 6 > Glossaire -->
 
-##### Glossaire
+##### Annexe 6 • Glossaire
 
 ###### Activités techniques et auxiliaires
 
@@ -9687,7 +9475,6 @@ La consommation de soins et de biens médicaux mesure les dépenses de consommat
 Agrégat comptabilisant les soins et biens médicaux acquis par les ménages résidents pour la satisfaction de leurs besoins, que ces acquisitions aient fait, ou non, l’objet d’une dépense de leur part. La consommation effective des ménages comprend les biens et les services acquis par leurs propres dépenses de consommation finale, mais aussi les biens et les services qui, ayant fait l’objet de dépenses de consommation individualisable des administrations publiques ou des institutions sans but lucratif au service des ménages (ISBLSM), donnent lieu à des transferts sociaux en nature de leur part vers les ménages.
 
 <!-- p. 252 -->
-<!-- entete-page: Annexe 6 > Glossaire -->
 
 ###### Dépassement
 
@@ -9742,7 +9529,6 @@ Indemnité versée par l’Assurance maladie aux établissements de santé afin 
 Médicament ayant la même composition qualitative et quantitative en principes actifs, et la même forme pharmaceutique que la spécialité de référence (princeps) et ayant démontré la bioéquivalence avec cette dernière, c’est-à-dire la même biodisponibilité (même vitesse et même intensité de l’absorption) dans l’organisme et, en conséquence, la même efficacité. Sa commercialisation est possible dès que le brevet du princeps tombe dans le domaine public (vingt ans). Un groupe générique est défini, dans le répertoire générique, par le médicament de référence (princeps) et les médicaments génériques de celui-ci. Depuis 1999, les pharmaciens peuvent délivrer un générique à la place d’un princeps (droit de substitution) et y sont encouragés au travers de plusieurs mécanismes financiers (en particulier, depuis 2012, à travers la ROSP).
 
 <!-- p. 253 -->
-<!-- entete-page: Annexe 6 > Glossaire -->
 
 ###### Gestion du système de santé
 
@@ -9783,7 +9569,6 @@ Liste des médicaments et des dispositifs médicaux facturés en plus du tarif d
 Le médecin traitant est un médecin généraliste ou spécialiste, exerçant en ville ou à l’hôpital. Il assure notamment le premier niveau de recours aux soins, coordonne et oriente le suivi médical des patients, établit un protocole de soins en cas d’affection de longue durée et assure une prévention personnalisée.
 
 <!-- p. 254 -->
-<!-- entete-page: Annexe 6 > Glossaire -->
 
 ###### Médicaments en ambulatoire
 
@@ -9824,7 +9609,6 @@ Eurostat et l’OCDE calculent régulièrement les PPA pour environ 50 catégori
 - s’il s’agit des services de santé produits par les pouvoirs publics (producteurs non marchands), les dépenses sont estimées en additionnant les coûts de production des biens et services. Les prix des biens médicaux et des équipements achetés par les ménages mais aussi l’État sont bien pris en compte. Le niveau des rémunérations des praticiens à l’hôpital ou en cabinet de ville également (médecins, infirmiers, autres professions médicales, mais aussi les emplois non médicaux à l’hôpital). Les soins en ambulatoire comme à l’hôpital sont étudiés dans le cadre de la parité de pouvoir d’achat en santé. Pour en savoir plus : Eurostat-OECD (2012). Methodological Manual on Purchasing Power Parities, Eurostat/OECD. Luxembourg, Publications Office of the European Union.
 
 <!-- p. 255 -->
-<!-- entete-page: Annexe 6 > Glossaire -->
 
 ###### Participation forfaitaire
 
@@ -9879,7 +9663,6 @@ Part de la dépense de santé restant à la charge des ménages après prise en 
 Le revenu disponible brut (RDB) est le revenu dont disposent les ménages pour consommer ou investir, après opérations de redistribution. Il comprend l’ensemble des revenus d’activité (rémunérations salariales y compris cotisations légalement à la charge des employeurs, revenu mixte des non-salariés), des revenus de la propriété (intérêts, dividendes, revenus d’assurance-vie, etc.) et des revenus fonciers (y compris les revenus locatifs imputés aux ménages propriétaires du logement qu’ils occupent). On y ajoute principalement les prestations sociales en espèces reçues par les ménages et on en retranche les cotisations sociales et les impôts versés. Le revenu disponible brut ajusté (RDBA) est égal au RDB augmenté des transferts sociaux en nature, contrepartie des consommations individualisables incluses dans les dépenses des administrations publiques et des institutions sans but lucratif au service des ménages (ISBLSM), en particulier les dépenses de santé.
 
 <!-- p. 256 -->
-<!-- entete-page: Annexe 6 > Glossaire -->
 
 ###### Rémunération sur objectifs de santé publique (ROSP)
 
@@ -9924,7 +9707,6 @@ Ensemble de bases de données médico-administra-tives ayant trait à la santé 
 - les données de causes médicales de décès (base du CépiDC de l’Inserm).
 
 <!-- p. 257 -->
-<!-- entete-page: Annexe 6 > Glossaire -->
 
 Le SNDS comprend également une partie « cata-logue » progressivement enrichi et regroupant des bases de données ne couvrant pas l’ensemble de la population.
 
@@ -9961,7 +9743,6 @@ Participation forfaitaire de 24 euros remplaçant le ticket modérateur théoriq
 ### Tableaux détaillés <
 
 <!-- p. 260 -->
-<!-- entete-page: Tableaux détaillés • Les dépenses de santé depuis 2015 Tableaux détaillés > Les dépenses de santé depuis 2015 -->
 
 ###### Tableau 1 La dépense courante de santé au sens international (en valeur)
 
@@ -10005,7 +9786,6 @@ Participation forfaitaire de 24 euros remplaçant le ticket modérateur théoriq
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: Tableaux détaillés > Les dépenses de santé depuis 2015 -->
 
 ###### Tableau 2 Évolution de la dépense courante de santé au sens international (en valeur)
 
@@ -10049,7 +9829,6 @@ Participation forfaitaire de 24 euros remplaçant le ticket modérateur théoriq
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: Tableaux détaillés > Les dépenses de santé depuis 2015 -->
 
 ###### Tableau 3 Évolution des indices de prix de la consommation de soins et de biens médicaux
 
@@ -10088,7 +9867,6 @@ Participation forfaitaire de 24 euros remplaçant le ticket modérateur théoriq
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: Tableaux détaillés > Les dépenses de santé depuis 2015 -->
 
 ###### Tableau 4 Évolution de la consommation de soins et de biens médicaux (en volume)
 
@@ -10127,7 +9905,6 @@ Participation forfaitaire de 24 euros remplaçant le ticket modérateur théoriq
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: Tableaux détaillés > Les dépenses de santé depuis 2015 -->
 
 ###### Tableau 5 Le financement de la dépense courante de santé au sens international (en valeur)
 

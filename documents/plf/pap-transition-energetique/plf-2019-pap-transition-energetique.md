@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Transition énergétique
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLF 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -136,7 +133,6 @@ d) La compensation, en application de l'article L. 121-36 du même code, des cha
 e) La régularisation, mentionnée au premier alinéa de l'article L. 121-41 du même code, des dépenses du d du présent 2° ainsi que la charge ou le produit mentionné au second alinéa du même article L. 121-41 et induit par les dépenses du même d ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DU COMPTE Transition énergétique Mission 9 -->
 
 f) Des versements au profit du budget général correspondant aux montants des remboursements et dégrèvements au titre de la taxe intérieure sur la consommation finale d'électricité prévue à l'article 266 quinquies C du code des douanes ;
 
@@ -147,7 +143,6 @@ h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'é
 i) Des versements au profit des gestionnaires des réseaux publics d’électricité pour des projets d’interconnexion et pour un montant maximum cumulé de 42,7 millions d’euros.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -166,7 +161,6 @@ La loi relative à la transition énergétique pour la croissance verte vise à 
 Sur cette action, 395 M€ d’investissements au titre du grand plan seront mobilisés en 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Transition énergétique Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -186,7 +180,6 @@ Sur cette action, 395 M€ d’investissements au titre du grand plan seront mob
 (+ : excédent ;   - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transition énergétique Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2019 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -205,7 +198,6 @@ Sur cette action, 395 M€ d’investissements au titre du grand plan seront mob
 Comme en LFI 2018, le PLF 2019 prévoit d’affecter une fraction exprimée en montants du produit des taxes intérieures sur la consommation sur les houilles, lignites et cokes (TICC) et sur la consommation de produits énergétiques (TICPE) plutôt que des taux du produit de ces taxes, afin de limiter l’incertitude sur le niveau des recettes abondant le CAS TE. En outre, les revenus tirés de la mise aux enchères des garanties d’origine seront par ailleurs affectés au CAS, pour un montant estimé à 32 M€. Cette évaluation est toutefois sensible aux hypothèses faites sur le prix des enchères, ainsi que sur la période couverte sur 2019 par les enchères car il y a un décalage entre la période de production et la mise aux enchères des garanties d’origine. En effet, une partie des garanties au titre de la production 2019 ne sera mise aux enchères que début 2020. La somme de ces trois recettes permettra de couvrir les crédits inscrits dans le PLF 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 RÉCAPITULATION DES CRÉDITS Transition énergétique Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -226,7 +218,6 @@ Comme en LFI 2018, le PLF 2019 prévoit d’affecter une fraction exprimée en m
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -240,7 +231,6 @@ Comme en LFI 2018, le PLF 2019 prévoit d’affecter une fraction exprimée en m
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 764 -->
 
 # Soutien à la transition énergétique
 
@@ -258,7 +248,6 @@ Comme en LFI 2018, le PLF 2019 prévoit d’affecter une fraction exprimée en m
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -271,7 +260,6 @@ Lutter contre le dérèglement climatique et réduire la facture énergétique d
 Le soutien au développement des énergies renouvelables (EnR) est un axe majeur de la loi relative à la transition énergétique pour la croissance verte, qui a notamment acté l’objectif de porter à 32 % la part des EnR dans la consommation énergétique finale en 2030. Pour l’électricité, l’objectif est de porter la part des EnR à 40 % de la production d’électricité en 2030. Les fournisseurs historiques sont tenus de conclure des contrats d’achat de l’électricité produite à partir d’EnR par les installations éligibles à l’obligation d’achat ou lauréates d’un appel d’offres dans lequel le soutien est attribué sous forme de tarif d’achat. Le surcoût résultant de l’application de ces contrats, qui correspond à la différence entre le coût d’achat de l’électricité produite et le coût évité par ces mêmes quantités, fait l’objet d’une compensation des fournisseurs historiques via le programme 764. La loi relative à la transition énergétique pour la croissance verte a créé un nouveau dispositif de soutien aux énergies renouvelables fondé sur la possibilité de vendre directement sur le marché l’électricité produite tout en bénéficiant du versement d’une prime, appelée « complément de rémunération ». Le soutien est attribué soit en guichet ouvert, soit à l’issue d’un appel d’offres. Les coûts qui résultent, pour EDF, du versement de ce « complément de rémunération » font l’objet d’une compensation via le programme 764. Dans certains cas,  la réalisation d’études techniques (ex : identification de zones propices au développement des EnR), juridiques et financières, et les dépenses relatives à l’organisation des consultations du public en lien avec la mise en œuvre des  procédures de mise en concurrence, peuvent s’avérer nécessaires. Cela vaut en particulier pour le développement de certaines filières de production telles que l’éolien en mer, lorsque les zones propices à l’implantation des installations sont rares ou lorsque les risques de conflits d’usage sont importants. Il est prévu que ces dépenses soient prises en charge par le programme « Soutien à la transition énergétique ». Concernant le gaz naturel, l’objectif fixé par la loi relative à la transition énergétique pour la croissance verte est de porter la part des énergies renouvelables à 10 % de la consommation à l’horizon 2030. Cet objectif passe notamment par un développement de l’injection du bio-méthane dans les réseaux de transport et de distribution de gaz naturel. Les travaux effectués dans le cadre de la programmation pluriannuelle de l’énergie ont montré que l’atteinte de cet objectif nécessite l’injection annuelle d’environ 8 TWh de bio-méthane à l’horizon 2023. Les surcoûts supportés par les fournisseurs de gaz naturel au titre de l’achat du bio-méthane injecté donnent lieu également à compensation via le programme 764, par référence au prix moyen constaté sur le marché de gros du gaz naturel ; le programme supporte aussi la prise en compte des coûts de gestion du dispositif.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Soutien à la transition énergétique Programme n° 764 17 -->
 
 ### 2- Soutenir le développement des effacements de consommation
 
@@ -288,7 +276,6 @@ Les effacements de consommation d'électricité représentent des moyens efficac
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -317,7 +304,6 @@ Les prévisions 2018, 2019 et 2020 de la production totale d’électricité se 
 Il est à noter que la PPE pour la métropole sera révisée avant la fin de l’année 2018 et qu’il conviendra d’actualiser les objectifs 2019 et 2020 en conséquence dans la prochaine loi de finances.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Soutien à la transition énergétique Programme n° 764 19 -->
 
 ### OBJECTIF N° 2
 
@@ -342,7 +328,6 @@ L’objectif initial à 2023 de 6,1 TWh a été ajusté à la hausse à 8 TWh af
 Dans le cadre de sa délibération du 12 juillet 2018 relative à l’évaluation des charges de service public de l’énergie, et sur la base des prévisions d’achat des fournisseurs de gaz naturel, la CRE prévoit l’injection d’environ 1,66 TWh de bio-méthane en 2018.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -373,7 +358,6 @@ Dans le cadre de sa délibération du 12 juillet 2018 relative à l’évaluatio
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 21 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -402,7 +386,6 @@ Dans le cadre de sa délibération du 12 juillet 2018 relative à l’évaluatio
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -416,7 +399,6 @@ Dans le cadre de sa délibération du 12 juillet 2018 relative à l’évaluatio
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -437,7 +419,6 @@ Dans le cadre de sa délibération du 12 juillet 2018 relative à l’évaluatio
 Les charges de service public de l’électricité et du gaz liées aux actions 01, 02 et 03 ont été évaluées par la Commission de régulation de l’énergie (CRE) dans sa délibération du 12 juillet 2018 relative à l’évaluation des charges de service public de l’énergie pour 2019. Les montants inscrits correspondent aux charges au titre de 2019. Il est à noter que le code de l’énergie prévoit le paiement des charges prévisionnelles pour une année N telles qu’évaluées par la CRE sur un calendrier décalé par rapport à l’année budgétaire, de mars de l’année N à février de l’année N+1 pour les charges relevant du CAS. Par ailleurs le montant des charges réellement supportées dépend de l’évolution des prix sur les marchés de l’énergie et de la production des différents opérateurs. Conformément au code de l’énergie, le paiement effectif des charges prévisionnelles pour l’année N de février de l’année N à janvier de l’année N+1 est ainsi mis en œuvre en prenant en compte outre les charges prévisionnelles au titre de l’année N, des écarts de reprévision et de constatation des charges au titre des années antérieures, ainsi que de la régularisation des frais financiers et frais de gestion du dispositif conformément aux évaluations de la CRE. Toutefois, il convient de rappeler que l’Etat inscrit en loi de finances initiale au titre de l’année n le montant de la meilleure prévision des charges que supporteront chaque année les opérateurs, c’est-à-dire les charges au titre de l’année n estimées par la CRE. Ainsi, les montants prévus dans le PLF 2019 correspondent aux charges prévisionnelles des opérateurs au titre de 2019.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -471,7 +452,6 @@ Les charges de service public de l’électricité et du gaz liées aux actions 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -508,7 +488,6 @@ La politique du Gouvernement en faveur de la transition énergétique repose sur
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p026-t152 pages=26 -->
 - **Titre** : En 2019, elles sont composées principalement à 55 % par les charges de la filière photovoltaïque et à 29 % par celles de la filière éolienne.
@@ -546,7 +525,6 @@ ACTION N° 02 0,8 %
 Cette dépense correspond au financement des appels d’offres prévus par l’article L 271-4 du code de l’énergie organisés à partir de 2018 et visant à développer les capacités d’effacement de consommation électrique. Le montant prévisionnel retenu pour l’appel d’offre au titre de l’année 2019 dans le cadre de la délibération du 12 juillet 2018 de la CRE s’élève à 45 M€.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
 <!-- tableau id=p027-t156 pages=27 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -595,7 +573,6 @@ ACTION N° 04 0,0 %
 Le fonds d’interconnexion est doté pour la première année de 1,4M€ en AE-CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p028-t156 pages=28 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -610,7 +587,6 @@ Le fonds d’interconnexion est doté pour la première année de 1,4M€ en AE-
 Cette dotation matérialise l’engagement de la France, pris auprès de la Commission européenne par Note des Autorités Françaises du 23 novembre 2016 de compenser pour l’année 2016 un mécanisme de soutien aux énergies renouvelables considéré par la Commission comme incompatible avec les articles 30 et 110 du Traité sur le Fonctionnement de l’Union Européenne (interdiction des droits de douane ou autres impositions intérieures favorisant les produits nationaux). Le montant des garanties d’origines d’électricité renouvelable importée au titre de l’année 2016 doit être compensé par une subvention à RTE pour un projet d’interconnexion pour lequel la rentabilité est faible ou non avérée. La France s’est engagée à verser sur plusieurs années une somme totale de 42,7 M€. Les projets proposés étaient soit la ligne d’interconnexion avec l’Espagne par le Golfe de Gascogne, soit un projet d’interconnexion entre la France et l’Irlande (projet dit Celtic). La France ayant bénéficié au titre du projet Gascogne d’une subvention européenne de 393,3 M€, il est proposé d’attribuer cette subvention au projet Celtic de ligne en courant continu de 700 MW entre le Finistère et le sud de l’Irlande. Ce projet a été déclaré d’intérêt commun européen. Ce projet n’est pas encore en phase de travaux, aussi les montants versés au titre du budget 2019 ne représentent qu’un montant modeste adapté aux études sous-marines et procédures en cours.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 765 -->
 
 # Engagements financiers liés à la transition énergétique
 
@@ -627,7 +603,6 @@ Cette dotation matérialise l’engagement de la France, pris auprès de la Comm
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Engagements financiers liés à la transition énergétique Programme n° 765 PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -650,7 +625,6 @@ Les charges de service public de l’électricité financées par la CSPE (contr
 Le programme 765 retrace également les remboursements liés aux régimes d’exonération de l’ancienne CSPE : les entreprises consommant plus de 7 GWh pouvaient demander le remboursement de la CSPE payée au-delà de 0,5 % de leur valeur ajoutée. Cette disposition s’appliquant aux consommations réalisées jusqu’au 31 décembre 2015, des demandes de remboursements, soumises à la validation de la Commission de régulation de l’énergie, ont lieu jusqu’en 2018.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -677,7 +651,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -704,7 +677,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -717,7 +689,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -732,7 +703,6 @@ Le programme 765 retrace également les remboursements liés aux régimes d’ex
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 35 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -766,7 +736,6 @@ Totaux 1 839 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 

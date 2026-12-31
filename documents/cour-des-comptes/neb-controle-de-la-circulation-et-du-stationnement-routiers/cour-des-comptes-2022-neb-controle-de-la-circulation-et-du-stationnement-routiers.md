@@ -79,7 +79,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - ANNEXES — p. 43
@@ -116,7 +115,6 @@ Le taux de disponibilité des radars n’a jamais atteint l’objectif affiché 
 [^1]: 1 Loi n°2014-58 du 27 janvier 2014 modifiée de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM) 2 Document de politique transversale 2022 « sécurité routière » : total des crédits en AE consacrés à la politique transversale au PLF 2021.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La loi de finances rectificative de fin d’année3 a pris en compte la hausse des prévisions de recettes et a ajusté les montants de ressources prévus par affectataire, en augmentant sensiblement les crédits des programmes 754 (+ 68 M€) et 755 (+ 60 M€). La subvention versée par le programme 751 à l’ANTAI a été minorée de 7 M€ en AE et CP pour tenir compte de la situation de trésorerie de l’agence et d’un moindre besoin.
 
@@ -159,7 +157,6 @@ Programme 755 – Désendettement de l’Etat ; responsable : sous-directeur de 
 [^4]: 4 Article 49 de la loi n°2005-1719 du 30 décembre 2005 5 Couvre-feu national de décembre 2020 à juin 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : CAS « Contrôle de la circulation et du stationnement routiers » - Exécution 2022 (CP, en M€)
 
@@ -286,7 +283,6 @@ Evolution du solde en M€
 Source : Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 1 047,4 948,6
 
@@ -307,7 +303,6 @@ Les nombreuses modifications apportées à son architecture et son fonctionnemen
 Source : Direction du budget
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ### I - Des évolutions qui rendent l’architecture du CAS très complexe et peu lisible
 
@@ -370,7 +365,6 @@ Le montant prévisionnel de recettes des amendes de circulation prévu en LFI es
 Ce taux est lié aux modalités de reversement des recettes au sein du CAS :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 -les recettes des amendes forfaitaires radars non majorées reversées dans les deux sections du CAS ne peuvent dépasser 340 M€ pour la section 1 et 170 M€ pour la section 2 (soit 72 % des recettes prévues en LFI 2022). Le reste subventionne (hors CAS) le FMIS pour un montant fixe de 26 M€ et l’AFITF. Plus le montant de la prévision de recettes est élevé, plus la subvention de l’AFITF est importante. En 2022, la subvention attribuée à l’AFITF en LFI est de 177 M€ (contre 278 M€ en 2021) ;
 
@@ -421,7 +415,6 @@ Inversement, l’usage des crédits de l’AFITF et des collectivités territori
 Si des efforts ont été accomplis par la délégation à la sécurité routière (DSR) pour parfaire l’information sur l’usage des crédits de l’AFITF et des collectivités territoriales. Les données demeurent parfois peu détaillées et restent éloignées des demandes de la Cour, car elles ne permettent pas d’évaluer la part des crédits effectivement alloués à la sécurité routière.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### IV - Des indicateurs de performance sans lien avec les résultats de la politique de contrôle sanction automatisé
 
@@ -456,7 +449,6 @@ La rebudgétisation du CAS pourrait s’opérer en trois temps :
 La direction générale des collectivités locales (DGCL) indique qu’elle est indirectement concernée par la recommandation de la Cour. La DGCL rappelle que les échanges visant à améliorer la lisibilité du CAS, tout en préservant un lien direct et clair entre les recettes issues de la lutte contre la délinquance routière et les investissements de sécurité routière réalisés par les collectivités, se poursuivent. Elle insiste sur le fait qu’une rebudgétisation du CAS ne pourrait être envisagée que si elle s’accompagnait de garanties visant à assurer aux collectivités territoriales la stabilité et la prévisibilité des montants versés d’une année sur l’autre.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t069 pages=20 -->
 |  |
@@ -489,7 +481,6 @@ Suite aux fortes baisses des recettes 2020 liées aux confinements pendant la cr
 Le tableau n°1 retrace les éléments qui concourent aux hypothèses de prévision de recettes forfaitaires radars en 2021 et 2022.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t168 pages=22 -->
 - **Titre** : Tableau n° 1 : hypothèses de recettes des amendes forfaitaires radars en 2021 et 2022
@@ -561,7 +552,6 @@ Le taux de disponibilité des radars a oscillé entre 81 % et 91 %, avec une moy
 Le ratio avis de contravention / dossiers d’infraction du contrôle automatisé des vitesses pour les immatriculations françaises a baissé en 2022 pour s’établir à 72,6 %. C’est 0,8 points de moins qu’en 2021 et 3 points de moins qu’en 2020. L’agence nationale de traitement automatisé des infractions (ANTAI), opérateur du CAS, a dû faire face à des problèmes techniques sur certains appareils de contrôle et des modifications sur le système informatique pour le répertoire des entreprises et des établissements (SIRENE).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 2 - Une hausse de 9 % des recettes des amendes forfaitaires hors radars et des amendes forfaitaires majorées
 
@@ -618,7 +608,6 @@ Le montant des crédits reportés de 2022 sur 2023 s’élève à 462,4 M€ en 
 [^13]: 13 Ce mode de compensation est prévu par l’article 45 de la loi de finances pour 2016 qui organise à l’intérieure du CAS un prélèvement sur le produit des amendes radars.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : de la LFI à l’exécution (CP, en M€)
 
@@ -684,7 +673,6 @@ Les années 2018 à 2021 ont un caractère exceptionnel au regard des crises qui
 La transformation des organisations et des modes de travail sont susceptibles d’affecter le volume du trafic routier durablement et, indirectement, le montant des recettes attendues. Un changement de comportement des automobilistes après la période traversée ne peut également être totalement exclu.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 D’autres facteurs liés au changement climatique et aux politiques associées amènent à restreindre l’usage des véhicules routiers sans que des études d’impact sur les recettes du CAS soient menées.
 
@@ -719,7 +707,6 @@ L’action 1 « dispositif de contrôle », dont l’objet est de maintenir et d
 [^14]: 14 Arrêté du 26 janvier 2022 pour les AE et du 22 février 2022 pour les CP 15 Loi n°2022-1499 du 1er décembre 2022 de finances rectificative pour 2022
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t120 pages=30 -->
 - **Titre** : Tableau n° 5 : LFI / Consommation (2022)
@@ -786,7 +773,6 @@ Le parc atteint 4 530 appareils à fin 2022 contre 4 422 en 2021. Ce chiffre cor
 Le déploiement de l’externalisation de la conduite des voitures radars s’est poursuivi au cours de l’année pour atteindre l’objectif de couverture des 55 départements des 8 régions retenues.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t134 pages=32 -->
 - **Titre** : Tableau n° 8 : coûts moyens de maintenance par type de radars en € (2021-2022)
@@ -848,7 +834,6 @@ Le fonds spécial « innovation » pour les nouvelles technologies, créé en 20
 L’action 4 couvre les dépenses liées à la mise en œuvre du programme de modernisation du système d’information de l’éducation routière et du permis de conduire validé par la direction interministérielle du numérique (DINUM) en septembre 2019. Il permettra d’intégrer les fonctionnalités liées à la gestion de la formation et aux examens du permis de conduire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Plus de 80% de la ressource AE et 60% de la ressource CP ont été consommés à fin août notamment en raison de la surconsommation des impressions de courriers de restitution et de retrait de points liée à des décalages d’une année sur l’autre (soit 1,47 millions de lettres supplémentaires par rapport à 2021 pour un surcoût de 3,5 M€).
 
@@ -904,7 +889,6 @@ L’intégralité des reliquats de crédits non consommés des années 2015-2020
 Au 31 décembre 2022, les crédits non consommés dus aux collectivités locales du programme 754 s’élèvent à 462 M€ AE et CP, correspondant aux éléments suivants :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t134 pages=36 -->
 - **Titre** : Tableau n° 10 : crédits non consommés et dus aux collectivités territoriales du programme 754
@@ -982,7 +966,6 @@ En 2022, alors que le schéma d’emploi était stable en PLF, une autorisation 
 [^19]: 19 Mise en place du tarif minoré par six nouvelles collectivités et intégration des deux-roues dans le dispositif dans certaines communes importantes, dont Paris à compter de septembre 2022. 20 En valeur absolue, les subventions ont augmenté en 2022 mais ont baissé en proportion par rapport aux dépenses des 3 programmes budgétaires du CAS (hors désendettement de l’Etat).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 | 2023 | 2024 | 2025 | 2026 | 2027 |
@@ -1059,7 +1042,6 @@ L’agence dispose au 31 décembre 2022 d’une trésorerie de 71,7 M€, supér
 [^21]: 21 Fin 2022, il s’agit de deux emplois portés par le plafond d’emploi dont la rémunération est assurée par le P 176 – Police nationale dans le cadre d’une convention de gestion et de deux mises à disposition hors plafond portées par le P 176 et le P 152 – Gendarmerie nationale. 22 Après écritures d’inventaire.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### F - Des indicateurs de performance aux résultats encourageants
 
@@ -1104,7 +1086,6 @@ Le ratio ACO/DIF du contrôle automatisé des vitesses pour les immatriculations
 [^24]: 24 En 2021, l’arrêt du partenariat avec le Royaume-Uni suite au Brexit, qui était l’un des pays qui comptait le plus grand volume de véhicules flashés par les radars en France comparé aux autres pays étrangers. Depuis janvier 2021, il n’est plus possible d’envoyer un avis de contravention au titulaire d’un véhicule immatriculé au Royaume-Uni.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### 3 - Disponibilité des radars en hausse
 
@@ -1137,7 +1118,6 @@ Sur l’ensemble des années 2019 et 2020, le ratio ACO/DIF PVe État s’établ
 ## Annexes
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

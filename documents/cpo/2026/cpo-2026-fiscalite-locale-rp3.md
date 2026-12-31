@@ -36,7 +36,6 @@ errata: []
 ## Septembre 2026
 
 <!-- p. 2 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 # SOMMAIRE
 
@@ -65,7 +64,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 2 -->
 
 <!-- tableau id=p003-t065 pages=3 -->
 | 5. | L’ÉVOLUTION DE LA FISCALITÉ LOCALE AU SERVICE DE LA TRANSITION ÉCOLOGIQUE ............................................................................................................................. 60 |
@@ -76,7 +74,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 # SYNTHÈSE
 
@@ -95,7 +92,6 @@ La fiscalité locale, hors impôts d’Etat, acquittée par les entreprises repr
 [^1]: 1 La TICPE et les taxes sur l’électricité, le gaz naturel, le charbon et les produits énergétiques mis à la consommation outre-mer ont été fusionnés au sein de l’accise sur l’énergie. L’expression TICPE est conservée dans ce rapport pour désigner la fraction de l’accise sur l’énergie sur les produits énergétiques autres que le gaz et le charbon perçue en métropole. L’expression TCFE est conservée pour la fraction de l’accise sur l’énergie sur l’électricité.
 
 <!-- p. 5 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 2 -->
 
 \1. Les réformes des impôts de production ont allégé la fiscalité locale, reposant sur les entreprises. La fiscalité locale représente en effet 45 % (43 Md€) des impôts de production (96 Md€ en 2024). Elle repose sur le facteur capital (31 Md€), à travers notamment les taxes foncières, mais également sur le facteur travail (12 Md€), via le versement mobilité. Les impôts locaux dans les impôts de production représentaient 51 Md€ en 2019, soit une diminution de 8 Md€, en cinq ans. La réduction a été portée par la trajectoire de suppression de la CVAE, qui n’est, depuis 2023, plus un impôt local puisque son rendement n’est plus affecté aux collectivités territoriales. La réforme des bases de CFE pour les entreprises industrielles a également contribué à l’allégement de la charge.
 
@@ -112,7 +108,6 @@ En effet, la fiscalité locale n’exerce qu’une influence marginale sur les c
 La simplification de la fiscalité locale, qui forme un ensemble peu lisible, pourrait ainsi contribuer au maintien du lien entre entreprise et territoire. Vingt impôts locaux affichent un rendement inférieur à 1 Md€, dont neuf de moins de 100 M€. Les rapporteurs préconisent ainsi de supprimer, de fusionner ou de remplacer par des redevances les impôts locaux à faible rendement, dans une logique de simplification et de réduction des coûts de gestion.
 
 <!-- p. 6 -->
-<!-- entete-page: 3 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 La suppression complète de certains impôts ayant entamé des trajectoires d’extinction pourrait également contribuer à cet objectif. Bien qu’elle ait perdu son caractère local, la suppression de la CVAE demeure inachevée. Cette situation dégrade la lisibilité de la fiscalité locale pour les entreprises, puisque le mécanisme initial demeure mais son rendement est affecté à l’Etat. Les rapporteurs préconisent ainsi d’améliorer la lisibilité de la fiscalité locale économique en achevant la suppression de la CVAE. Il faudra en revanche prévenir les conséquences d’une telle mesure sur les finances publiques.
 
@@ -129,7 +124,6 @@ Le développement économique des territoires repose également sur leur capacit
 Les DMTO constituent une ressource dynamique mais volatile des départements. Après une période de forte croissance des recettes entre 2019 et 2022, le retournement du marché immobilier en 2023 et 2024 a entraîné une chute brutale de son rendement, illustrant la fragilité de cette ressource financière. Au-delà des aspects budgétaires, les DMTO agissent comme un frein à la mobilité des ménages, en créant notamment un « effet de verrouillage » qui restreint la capacité des propriétaires à déménager. Pour remédier à ces distorsions, un basculement de la taxation de l'acquisition (flux) vers celle de la détention (stock), soit le basculement des DMTO vers la taxe foncière, est à étudier dans le cadre de la réforme des valeurs locatives des locaux d’habitation. Une telle évolution pourrait permettre de fluidifier le marché immobilier, de faciliter l'accès à la propriété des primo-accédants et d'offrir aux collectivités une ressource financière plus stable et prévisible.
 
 <!-- p. 7 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 4 -->
 
 Autre facteur d’attractivité, la possibilité de proposer aux ménages des logements ouverts à la location résidentielle. Pour lutter contre la vacance de logements, le système français a reposé jusqu’à présent sur deux taxes : la Taxe sur les Logements Vacants (TLV) pour les zones "tendues" et la Taxe d'Habitation sur les Logements Vacants (THLV) pour les autres zones. L'efficacité de ces dispositifs est incertaine, d'autant que les propriétaires développent des stratégies d'évitement en déclarant leurs biens comme résidences principales pour échapper à l'impôt.
 
@@ -146,14 +140,12 @@ Le recul du trait de côte constitue un phénomène naturel et prévisible, acce
 Pour combler ce besoin de financement, le recours à la fiscalité locale est à privilégier à ce stade par rapport à la solidarité nationale. Les principales pistes incluent l'élargissement de la taxe GEMAPI (Gestion des milieux aquatiques et prévention des inondations) pour l’ensemble des actions de lutte et d’adaptation, ainsi que le relèvement des taxes spéciales d'équipement (TSE) au profit des établissements publics fonciers pour faciliter l'acquisition de terrains de repli. En complément, il est proposé d’étudier l'instauration d'un taux additionnel aux taxes foncières spécifiquement dédié au financement d’action de lutte et d’adaptation.
 
 <!-- p. 8 -->
-<!-- entete-page: 5 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 # LISTE DES PROPOSITIONS
 
 Proposition n° 1 : Encadrer toute potentielle évolution des recettes du versement mobilité et évaluer sa place dans le financement des mobilités ainsi que son poids sur le coût du travail Proposition n° 2 : Poursuivre la rationalisation des dispositifs zonés Proposition n° 3 : Supprimer, fusionner ou remplacer par des redevancesles impôts locaux à faible rendement, dans une logique de simplification et de réduction des coûts de gestion Proposition n° 4 : Améliorer la lisibilité de la fiscalité locale économique en achevant la suppression de la CVAE Proposition n° 5 : Écarter toute régionalisation de l’impôt sur les sociétés. Proposition n° 6 : fusionner en une taxe locale obligatoire au bénéfice des communes et des EPCI les taxes nationales et communales relatives à la cession de terrains nus rendus constructibles et rehausser le montant de la taxe issue de cette fusion. Proposition n° 7 :  limiter la rétention des biens en remplaçant les abattements sur les plus-values de cessions foncières et immobilières pour durée de détention par une prise en compte de l’évolution des prix de la construction et des travaux d’amélioration réalisés par le vendeur. Proposition n° 8 : intégrer les actions de lutte et d’adaptation contre le recul du trait de côte dans le champ de la compétence GEMAPI. Proposition n° 9 : étudier l’opportunité de relever le montant des TSE des EPF locaux situés sur le littoral pour financer l’acquisition de foncier pour faciliter la relocalisation d’activités menacées par le recul du trait de côte. Proposition n° 10 : étudier les modalités de l’instauration d’un taux communal ou intercommunal additionnel aux taxes foncières applicable dans les communes ou EPCI situés sur le littoral et concernés par le recul du trait de côte afin de financer des actions de lutte et d’adaptation à ce recul.
 
 <!-- p. 9 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 # INTRODUCTION
 
@@ -166,7 +158,6 @@ A cette fin, les rapporteurs ont analysé la littérature administrative et acad
 A l’issue de cette instruction, le rapport présente, dans une première partie, les enjeux financiers que représente la fiscalité locale. Elle décompose ainsi les fiscalités indirectes et les fiscalités directes locales ainsi que les impôts d’Etat affectés. La deuxième partie est consacrée à la fiscalité locale acquittée par les entreprises et à son évolution depuis 2014. La troisième partie est dédiée aux effets des réformes fiscales récentes et souligne que plusieurs instruments restent à disposition pour maintenir le lien entre territoires et entreprises malgré la baisse des impôts de production. La quatrième partie examine les effets de la fiscalité locale en matière de mobilité et de logement des ménages. Plus précisément, sont abordés les effets des droits de mutation à titre onéreux (DMTO) et des taxes visant à lutter contre la vacance des logements. La cinquième partie traite des enjeux environnementaux à travers l’examen du rôle que peut jouer la fiscalité locale dans l’atteinte de l’objectif de zéro artificialisation nette (ZAN) et dans le financement des actions de lutte et d’adaptation au recul du trait de côte.
 
 <!-- p. 10 -->
-<!-- entete-page: 2 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 1. La fiscalité locale est passée de 5,7 % du PIB en 2014 à 6,2 % en 2024 et sa croissance a été portée par la hausse des fractions d’impôts nationaux
 
@@ -207,7 +198,6 @@ Fiscalité locale directe Fiscalité locale indirecte Impôts d'Etat
 Source : DGCL ; calculs des rapporteurs.
 
 <!-- p. 11 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 3 -->
 
 ## 1.1.2. La part de la fiscalité locale dans les recettes réelles de fonctionnement des collectivités a progressé de six points entre 2014 (57 %) et 2024 (63 %)
 
@@ -249,7 +239,6 @@ La fiscalité directe locale représente les impôts perçus au profit des colle
 - la cotisation foncière des entreprises (CFE), composante de la fiscalité économique locale assise sur les valeurs locatives foncières des biens utilisés par les entreprises pour leur activité.
 
 <!-- p. 12 -->
-<!-- entete-page: 4 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 La valeur cadastrale est l’assiette commune à ces quatre taxes. A ces principales taxes s’ajoutent plusieurs impositions annexes ou assimilées. Certaines sont directement liées à l’activité économique :
 
@@ -284,7 +273,6 @@ La fiscalité directe locale diminue de 84,9 Md€ en 2014 à 68,6 Md€ en 2024
 Cette contraction est partiellement compensée par le dynamisme de la fiscalité foncière. La taxe foncière sur les propriétés bâties progresse de 12,6 Md€ sur la période, pour atteindre 41,9 Md€ en 2024. Elle constitue désormais la principale ressource de fiscalité directe locale, sous l’effet combiné de la revalorisation des bases, de la progression des taux et du transfert de la part départementale aux communes dans le cadre de la réforme de la taxe d’habitation. La TEOM progresse également fortement, de 6,4 Md€ à 9,0 Md€ (+2,6 Md€), en lien avec la hausse du coût du service public de gestion des déchets.
 
 <!-- p. 13 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 5 -->
 
 Les autres impositions présentent des dynamiques plus modérées. La CFE augmente de 1,1 Md€, l’IFER de 447 M€ et la TASCOM de 327 M€. La fiscalité GEMAPI et TASA, inexistante en 2014 dans le tableau, atteint 623 M€ en 2024. À l’inverse, les recettes liées à l’apprentissage et à la formation professionnelle diminuent fortement (-1,7 Md€).
 
@@ -348,7 +336,6 @@ La fiscalité directe locale est très majoritairement affectée au bloc communa
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 6 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Source : DGCL ; calculs des rapporteurs. Note : la TH inclut la THRS.
 
@@ -369,7 +356,6 @@ La fiscalité locale indirecte représente 33,9 Md€ en 2024, contre 22,8 Md€
 Le versement mobilité contribue également fortement à la hausse. Son produit passe de 7,7 Md€ en 2014 à 12,2 Md€ en 2024, soit une progression de 4,5 Md€ en dix ans. Il représente ainsi la deuxième composante de la fiscalité locale indirecte, derrière les DMTO. Cette dynamique traduit à la fois l’évolution de la masse salariale assujettie, la progression des taux votés par les autorités organisatrices de la mobilité et l’extension des périmètres couverts.
 
 <!-- p. 15 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 7 -->
 
 Les certificats d’immatriculation et l’octroi de mer contribuent également à la hausse, dans des proportions plus limitées. Les recettes issues des certificats d’immatriculation progressent de 285 M€ entre 2014 et 2024, pour atteindre 2,4 Md€. Les recettes d’octroi de mer augmentent quant à elles de 521 M€, pour s’établir à 1,6 Md€ en 2024.
 
@@ -404,7 +390,6 @@ Plusieurs impositions présentent enfin des rendements très limités au regard 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 8 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 1.3.3. Les recettes de fiscalité indirecte locale sont réparties à parts égales entre le bloc communal, les départements et les régions
 
@@ -437,7 +422,6 @@ Cette répartition tient toutefois à des profils de recettes très différents.
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 9 -->
 
 ## 1.4. Les impôts d’Etat affectés ont pris une part prépondérante dans la fiscalité locale depuis 2014 (76,9 Md€ en 2024, contre 19,9 Md€ en 2014)
 
@@ -468,7 +452,6 @@ La principale évolution tient à la montée en puissance de la TVA comme ressou
 [^4]: 4 Article 55 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023
 
 <!-- p. 18 -->
-<!-- entete-page: 10 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 1.4.2. Les autres impôts d’Etat affectés aux collectivités territoriales sont portés par l’affectation d’une fraction de TVA
 
@@ -492,7 +475,6 @@ Les autres impositions progressent plus modérément. La TICPE augmente de 963 M
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 11 -->
 
 ## 2. La fiscalité locale, hors impôts d’Etat, acquittée par les entreprises représente 52 Md€ en 2024, soit 50 % du total
 
@@ -567,7 +549,6 @@ Fiscalité locale directe acquittée par les entreprises (% PIB en valeur)
 Source : DGCL ; calculs des rapporteurs.  Note : La différence avec le rapport du CPO de mai 2014 relatif à la fiscalité locale et aux entreprises s’explique par la prise en compte de la fiscalité locale indirecte et d’une clé de répartition différente concernant les taxes foncières.
 
 <!-- p. 20 -->
-<!-- entete-page: 12 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Encadré 1 : Méthodologie de ventilation de la fiscalité effective par secteur institutionnel
 
@@ -628,7 +609,6 @@ Fiscalité locale directe Fiscalité locale indirecte
 Source : DGCL ; calculs des rapporteurs.
 
 <!-- p. 21 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 13 -->
 
 En 2024, la fiscalité locale acquittée par les entreprises s’élève à 51,5 Md€, dont 33,5 Md€ de fiscalité locale directe et 18,0 Md€ de fiscalité locale indirecte. Sur l’ensemble de la période 2014-2024, la fiscalité locale directe demeure majoritaire, bien que son poids relatif tende à diminuer au profit de la fiscalité indirecte.
 
@@ -679,7 +659,6 @@ Fiscalité locale directe Fiscalité locale indirecte
 Source : DGCL ; calculs des rapporteurs.
 
 <!-- p. 22 -->
-<!-- entete-page: 14 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 2.1.2. La fiscalité locale directe acquittée par les entreprises atteint 33,5 Md€ en 2024, contre 40,3 Md€ en 2014, sous l’effet de la suppression de la CVAE
 
@@ -744,7 +723,6 @@ TFPB et TFNPB CFE CVAE TEOM IFER TASCOM GEMAPI et TASA Autres
 Source : DGCL ; calculs des rapporteurs
 
 <!-- p. 23 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 15 -->
 
 ## 2.1.3. La fiscalité locale indirecte acquittée par les entreprises atteint 18 Md€ en 2024, contre 11,9 Md€ en 2014, portée par la dynamique du versement mobilité
 
@@ -787,7 +765,6 @@ Source : DGCL ; calculs des rapporteurs.
 [^5]: 5 Ces droits portent sur les achats d'immeubles de bureaux, de locaux commerciaux, d'entrepôts, ou lors de la cession de parts de sociétés à prépondérance immobilière (SCI, SCPI).
 
 <!-- p. 24 -->
-<!-- entete-page: 16 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 2.1.4. La fiscalité locale acquittée par les entreprises représente des recettes significatives pour les collectivités territoriales (19 % des RRF en 2024 contre 24 % en 2014)
 
@@ -842,7 +819,6 @@ Part de la FL acquittée par les entreprises dans les impôts et taxes
 Source : DGCL ; calculs des rapporteurs.
 
 <!-- p. 25 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 17 -->
 
 ## 2.1.5. L’analyse sectorielle des quatre principaux impôts locaux ne permet pas de conclure en raison de la structure des assiettes (prépondérance des activités immobilières)
 
@@ -869,14 +845,12 @@ La faible part des activités immobilières (section L de la NAF) dans les recet
 [^6]: 6 Pour la CVAE, il s’agit du montant de 2022, soit 9 Md€.
 
 <!-- p. 26 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Graphique 8 : Répartition sectorielle des quatre principaux impôts locaux directs gérés par la DGFIP (en M€)
 
 Source : Calcul des rapporteurs à partir des données de la DGFIP. Lecture : périmètre comprend la CVAE, TFPB, TPBNB et CFE.
 
 <!-- p. 27 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 19 -->
 
 Graphique 9 : Ventilation des recettes par secteur et par impôt en 2023
 
@@ -907,7 +881,6 @@ CVAE CFE TFPB TFPNB
 Source : Calcul des rapporteurs à partir des données de la DGFIP. Lecture : périmètre comprend la CVAE, TFPB, TPBNB et CFE.
 
 <!-- p. 28 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 2.1.6. L’analyse par taille d’entreprises redevables montre une contribution plus importante des ETI, notamment s’agissant des taxes foncières
 
@@ -940,7 +913,6 @@ Cette lecture par le nombre de redevables doit toutefois être rapprochée des m
 Les PME et les microentreprises contribuent également de manière significative, respectivement à hauteur de 7,7 Md€ et 5,5 Md€. Leur poids est davantage lié au nombre élevé d’entreprises redevables qu’à une contribution moyenne élevée par entreprise. À l’inverse, les grandes entreprises, bien que peu nombreuses, acquittent 4,8 Md€, principalement au titre de la CVAE et de la CFE.
 
 <!-- p. 29 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 21 -->
 
 Ces résultats doivent cependant être interprétés avec prudence en raison du poids de la catégorie « non déterminé ». Celle-ci représente une part très importante des redevables, notamment 2,4 millions pour la CFE, 2,1 millions pour la TFPNB et 1,4 million pour la TFPB. Elle correspond également à 8,0 Md€ de montants dus, dont 7,1 Md€ de TFPB. Cette catégorie limite donc la portée de l’analyse par taille d’entreprise et peut biaiser l’appréciation du poids relatif des microentreprises, PME, ETI et grandes entreprises, en particulier pour les taxes foncières.
 
@@ -1013,7 +985,6 @@ ETI Non déterminé PME Micro GE
 Source : Présentation rapporteurs à partir des données de la DGFIP. Lecture : périmètre comprends la CVAE, TFPB, TPBNB et CFE.
 
 <!-- p. 30 -->
-<!-- entete-page: 22 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 2.2. Les réformes des impôts de production ont allégé la fiscalité, mais ont affaibli le retour financier pour les collectivités des efforts en faveur du développement économique
 
@@ -1074,7 +1045,6 @@ Source : Les impôts de production en 2024, DGFiP Statistiques n°47, mai 2026.
 [^7]: 7 La fiscalité de production, MM. Dubief et Lepage, juin 2018.
 
 <!-- p. 31 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 23 -->
 
 Tableau 7 : Ventilation des impôts de production selon le type d’impôts et le facteur
 
@@ -1116,7 +1086,6 @@ Tableau 7 : Ventilation des impôts de production selon le type d’impôts et l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 24 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Sur un total de 96,0 Md€ d’impôts de production en 2024, la fiscalité locale représente 43,1 Md€, soit près de 45 % du total. Elle repose sur des assiettes fiscales diversifiées, bien que fortement concentrées sur le facteur capital.
 
@@ -1187,7 +1156,6 @@ Facteur travail Impôts de production x Fiscalité locale
 Source : DGFiP ; calculs des rapporteurs.
 
 <!-- p. 33 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 25 -->
 
 ## 2.2.2. La suppression progressive de la CVAE a affaibli le lien fiscal entre les entreprises et les territoires mais a permis une baisse des impôts de production
 
@@ -1212,7 +1180,6 @@ Engagée depuis 2021, une importante baisse des taux a permis d’alléger progr
 [^8]: 8 Certaines branches sont exonérées ou bénéficient d’allégements (artisans, coopératives agricoles, pêche, sociétés de location meublée, etc.). L’impôt est calculé par établissement mais la valeur ajoutée peut être répartie entre les établissements d’une même entreprise.
 
 <!-- p. 34 -->
-<!-- entete-page: 26 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Graphique 16 : Évolution du montant de la CVAE (hors dégrèvements, Md€)
 
@@ -1251,7 +1218,6 @@ La baisse de CVAE s’est appuyée sur une baisse progressive des taux (graphiqu
 [^9]: 9 L'article 8 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 a abaissé le taux de la CVAE à hauteur de la part affectée à l'échelon régional, soit 50 %. Corrélativement, il prévoit de modifier le schéma de financement des régions en substituant à cette perte de ressources, une fraction de taxe sur la valeur ajoutée (TVA). En conséquence, à compter du 1er janvier 2021, le taux théorique de CVAE passe de 1,5 % à 0,75 % ;
 
 <!-- p. 35 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 27 -->
 
 Afin de contenir le déficit public, la suppression complète de la CVAE a été différée à plusieurs reprises. La contribution temporaire exceptionnelle sur la valeur ajoutée de 2025 n’a pas été reconduite dans la loi de finances pour 2026. Les taux appliqués à la valeur ajoutée de 2026 et 2027 sont ramenés respectivement à 0,19 % et 0,09 % pour les entreprises dont le chiffre d’affaires dépasse 50 M€. Son extinction est prévue d’ici 2030.
 
@@ -1318,7 +1284,6 @@ Entre 2020 et 2021, la réforme des bases industrielles se traduit par une baiss
 [^10]: 10 Les bases d’imposition correspondent à l’assiette fiscale sur laquelle s’applique le taux d’imposition pour calculer le montant dû par le contribuable.
 
 <!-- p. 36 -->
-<!-- entete-page: 28 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Depuis 2021, les bases progressent à nouveau. Les bases de CFE atteignent 26,4 Md€ en 2023, soit +2,5 Md€ par rapport à 2021, sans retrouver leur niveau de 2020. Les bases de TFPB s’élèvent à 41,1 Md€ en 2023, soit +3,4 Md€ depuis 2021, un niveau proche de celui observé avant la réforme.
 
@@ -1371,7 +1336,6 @@ Ces constats sont confirmés par l’institut des politiques publiques13 qui ind
 [^11]: 11 Comme les entreprises paient moins d’impôts locaux du fait de la baisse des bases d’imposition, les collectivités auraient dû perdre une partie de leurs recettes fiscales. Pour éviter cette perte, l’État verse chaque année une compensation budgétaire aux collectivités via un prélèvement sur recettes de l’État au profit des collectivités territoriales. 12 Analyse de l’exécution budgétaire 2024, « Prélèvements sur recettes au profit des collectivités territoriales », Cour des comptes, janvier 2025. 13 La baisse des impôts de production : ciblage et évaluation, IPP, octobre 2025.
 
 <!-- p. 37 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 29 -->
 
 Graphique 19 : Evolution des bases de la CFE par secteur entre 2017 et 2023 (en Md€)
 
@@ -1468,7 +1432,6 @@ Total
 Source : DGFIP, rôle général de TFPB, répertoire SIRUS.
 
 <!-- p. 38 -->
-<!-- entete-page: 30 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Les rapporteurs ont procédé à l’analyse de la répartition de la baisse des impôts de production entre les différentes catégories d’entreprises (graphique 21). Les baisses de la CVAE et de la CFE ont bénéficié principalement aux ETI et aux PME, qui ont bénéficié de baisses d’impôts supérieures à leur part dans la valeur ajoutée (42 % de la baisse pour la CVAE et 47 % pour la CFE, contre 26 % de la valeur ajoutée). Les grandes entreprises ont bénéficié de 23 % de la baisse de CVAE et de 26 % de la baisse de CFE, alors qu’elles représentent 34 % de la valeur ajoutée. Enfin les microentreprises, qui sont en majorité exonérées de CVAE n’ont pas bénéficié des réformes des impôts de production.
 
@@ -1515,7 +1478,6 @@ Cette transformation est particulièrement marquée pour les régions et les dé
 [^14]: 14 « Etat des lieux de la fiscalité locale de production », document de travail n°87, Rexecode, septembre 2023.
 
 <!-- p. 39 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 31 -->
 
 Entre 2019 et 2024, les recettes fiscales avec pouvoir de taux des départements ont diminué de 15,7 Md€, soit une baisse de 58 %. Dans le même temps, leurs recettes fiscales sans pouvoir de taux ont progressé de 18,7 Md€, principalement sous l’effet de l’attribution d’une fraction de TVA, qui atteint 20,7 Md€ en 2024. La part des recettes disposant d’un pouvoir de taux dans les recettes réelles de fonctionnement des départements est ainsi passée de 61 % à 24 %.
 
@@ -1548,7 +1510,6 @@ Recettes fiscales avec pouvoir de taux Autres recettes
 Source : Rapporteurs à partir des données de la DGCL.
 
 <!-- p. 40 -->
-<!-- entete-page: 32 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 2.3. Le versement mobilité constitue désormais le principal point de tension de la fiscalité locale applicable aux entreprises
 
@@ -1579,7 +1540,6 @@ Les dépenses d’investissement sont financées selon une logique distincte, co
 Source : Rapporteurs.
 
 <!-- p. 41 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 33 -->
 
 La loi de finances pour 2025 a introduit la possibilité pour les régions d’instaurer un versement mobilité régional et rural (VMRR).
 
@@ -1606,7 +1566,6 @@ Ce mode de financement est cohérent avec les objectifs de politique publique as
 - il augmente le coût du travail et freine l’embauche de manière déconnectée de la rentabilité, et ne diminue pas en cas de baisse d’activité, ce qui fragilise les marges et l’investissement des entreprises concernées.
 
 <!-- p. 42 -->
-<!-- entete-page: 34 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Les recettes du versement mobilité ont presque doublé depuis 2010. Elles atteignent 12,2 Md€ en 2024, contre 6,3 Md€ en 2010, soit une progression moyenne de +6,4 % par an. Cette hausse concerne l’ensemble des catégories d’AOM. Elle est toutefois principalement portée par Île-de-France Mobilités (IDFM) et par les AOM disposant de transports collectifs en site propre (TCSP). La part d’IDFM dans le produit total du versement mobilité est demeurée globalement stable sur la période, autour de 50 %, ce qui traduit une progression parallèle des recettes franciliennes et de celles des autres AOM.
 
@@ -1627,7 +1586,6 @@ Autres AOM de 100 000 habitants et plus AOM de moins de 100 000 habitants
 Source : Cour des comptes.  N.B. : Les autorités organisatrices de transports collectifs en site propre (TCSP) désignent des autorités organisatrices de la mobilité (AOM) qui sont compétentes pour créer, organiser et financer des services de transport collectif bénéficiant d’un site propre, c’est-à-dire d’une infrastructure réservée, séparée ou priorisée par rapport à la circulation générale (tramway, métros, bus à haut niveau de service).
 
 <!-- p. 43 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 35 -->
 
 ## 2.3.3. La dynamique du versement mobilité s’explique par une extension du périmètre d’assujettissement et une contribution des usagers inférieure par rapport à 2014
 
@@ -1662,7 +1620,6 @@ Source : Rapporteurs à partir des statistiques de masse salariale de l’Urssaf
 [^15]: 15 Selon le MEDEF, en 2021, 82 % des recettes étaient acquittées par les employeurs privés. Les rapporteursont supposé cette part constante sur l’ensemble de la période 2014-2024. 16 « La contribution des usagers au financement des transports collectifs urbains », Cour des comptes, septembre 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 36 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Figure 1 : Taux du versement mobilité selon le l’AOM en 2024
 
@@ -1685,7 +1642,6 @@ La conférence Ambition France Transports identifie d’ailleurs ce point en pro
 [^17]: 17 Le financement des autorités organisatrices de la mobilité, IGF-IGEDD, septembre 2025.
 
 <!-- p. 45 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 37 -->
 
 Le financement des transports collectifs pourrait, à terme, davantage reposer sur les bénéficiaires indirects des infrastructures que sur les seuls employeurs assujettis au versement mobilité.
 
@@ -1704,7 +1660,6 @@ Les auteurs soulignent toutefois que cette bascule aurait des effets très diff�
 [^18]: 18 Les politiques d’exonérations de cotisations sociales : une inflexion nécessaire, MM. Antoine Bozio et Etienne Wasmer, octobre 2024.
 
 <!-- p. 46 -->
-<!-- entete-page: 38 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 2.4. Les dispositifs zonés ne sont pas efficaces et doivent être clarifiés et simplifiés
 
@@ -1723,7 +1678,6 @@ Le rapport commun IGF-IGAS-IGA-CGEDD relève également des taux élevés de non
 [^19]: 19 Les dispositifs zonés de soutien du développement économique et de l’emploi dans les territoires, IGF-IGAS-IGA-CGEDD, avril 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 39 -->
 
 Une étude de la DGFiP20 sur les dispositifs zonés fondée sur des données exhaustives chiffre, pour l’année 2019, le montant des exonérations à 380 M€ au titre de la fiscalité locale. En 2019, 129 500 entreprises bénéficient de 957 millions d’euros d’exonérations fiscales liées aux dispositifs zonés. Les cinq dispositifs les plus importants en termes de montant sont les suivants : les quartiers prioritaires de la politique de la ville, les zones franches urbaines-territoire entrepreneur, les zones de revitalisation rurale, les zones à finalité régionale et les zones franches d’activité nouvelle génération ; ils représentent 98 % du total de l’ensemble des dispositifs en nombre d’entreprises et en montant d’exonération.
 
@@ -1753,7 +1707,6 @@ Les aides au titre de la fiscalité locale ont atteint 3,8 M€. Toutefois, ce m
 [^20]: 20 Panorama des dispositifs zonés d'exonération fiscale pour les entreprises, DGFiP, novembre 2023. 21 Les aides à l'installation des médecins libéraux - recentrer les aides sur les besoins en santé de la population, Cour des comptes, 2025.
 
 <!-- p. 48 -->
-<!-- entete-page: 40 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Une étude de la Drees22 sur les difficultés et l’adaptation des médecins généralistes face à l’offre de soins locales montre que les aides financières et logistiques ne constituent pas un motif d’installation déterminant pour les médecins généralistes. Ce motif est néanmoins mentionné près de trois fois plus par les moins de 40 ans que pour les autres. Deux déterminants conditionnent le choix du lieu d’installation des médecins généralistes :
 
@@ -1806,7 +1759,6 @@ Source : DREES, observatoires régionaux de la santé (ORS) et unions régionale
 [^22]: 22 Difficultés et adaptation des médecins généralistes face à l'offre de soins locale, Drees, janvier 2020.
 
 <!-- p. 49 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 41 -->
 
 ## 3. Si les réformes récentes ont atténué l’impact de la fiscalité locale sur les entreprises, le maintien du lien entre entreprise et territoire ne passe pas nécessairement par une hausse de la fiscalité
 
@@ -1825,7 +1777,6 @@ La comparaison avec les autres pays membres de l’OCDE montre que la France occ
 Source : OCDE ; traitements des rapporteurs.
 
 <!-- p. 50 -->
-<!-- entete-page: 42 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 3.2. La fiscalité locale, ensemble peu lisible, appelle une simplification
 
@@ -1869,7 +1820,6 @@ Tableau 9 : Impôts et taxes de fiscalité directe et indirecte présentant un r
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 43 -->
 
 La coexistence d’un grand nombre de taxes de faible rendement complexifie également les circuits de répartition et de suivi des recettes. Certaines impositions reposent sur des assiettes étroites, peu dynamiques ou économiquement obsolètes, tandis que d’autres donnent lieu à des produits très variables selon les territoires, sans toujours répondre à un objectif clair de politique publique. Cette fragmentation limite les gains d’efficacité administrative et alimente un sentiment d’illisibilité de la fiscalité locale.
 
@@ -1892,7 +1842,6 @@ Compte tenu de la situation des finances publiques, cette baisse d’impôts dev
 ### Proposition n° 4 : Améliorer la lisibilité de la fiscalité locale économique en achevant la suppression de la CVAE
 
 <!-- p. 52 -->
-<!-- entete-page: 44 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 3.3. Si la territorialisation de l’IS émerge comme une possibilité permettant de rétablir un lien entre création de richesse et financement local, son impact réel serait limité et sa mise en œuvre difficile
 
@@ -1929,7 +1878,6 @@ Le taux normal de l’impôt sur les sociétés a fait l’objet d’une baisse 
 [^23]: 23 Le financement des collectivités territoriales, Cour des comptes, octobre 2022. 24 Décentralisation : Le temps de la confiance, M. Eric Woerth, mai 2024.
 
 <!-- p. 53 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 45 -->
 
 Le rendement de l’impôt sur les sociétés a progressé entre 2014 et 2024, malgré une évolution marquée par plusieurs fluctuations conjoncturelles. Après un recul entre 2014 et 2018, où son rendement passe de 36,5 Md€ à 28,7 Md€, les recettes d’IS augmentent fortement à partir de 2021 pour atteindre un point haut de 64,3 Md€ en 2022, avant de se stabiliser autour de 59 Md€ en 2023 et 2024. La part de l’IS dans le PIB suit une trajectoire comparable. Elle diminue jusqu’à 1,2 % du PIB en 2018, avant de progresser rapidement pour atteindre 2,4 % du PIB en 2022. En 2024, le rendement de l’IS représente encore 2,0 % du PIB, soit un niveau supérieur à celui observé sur la première moitié de la décennie.
 
@@ -1994,7 +1942,6 @@ Cette difficulté est d’autant plus forte que le bénéfice imposable ne refl�
 Pour contourner cette difficulté, le rapport Woerth propose de répartir la fraction d’IS entre régions à partir de critères économiques territorialisés, par exemple le nombre de salariés ou le foncier d’entreprises dans chaque région. Cette méthode présente l’avantage de mieux rattacher la ressource aux lieux d’activité économique réelle, mais elle revient à s’éloigner de l’assiette juridique de l’IS. La ressource ne serait plus territorialisée à partir du bénéfice fiscal lui-même, mais à partir d’indicateurs indirects censés approximer la contribution économique des territoires.
 
 <!-- p. 54 -->
-<!-- entete-page: 46 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 L’expérience de la CVAE montre que cette solution n’est pas neutre. La Cour des comptes25rappelle que la valeur ajoutée fiscale était elle-même mesurée au niveau de l’entreprise et n’était directement territorialisée que lorsque l’entreprise ne disposait que d’un seul établissement ou lorsque ses établissements étaient situés dans une même commune. Pour les entreprises multi-établissements, le produit était réparti selon une clé mixte : deux tiers au prorata des effectifs salariés et un tiers au prorata des valeurs locatives des immobilisations. Cette clé de répartition a permis d’organiser une territorialisation administrative d’une assiette non directement localisable, mais a aussi montré ses limites. La Cour souligne notamment que les données déclaratives utilisées pour répartir la CVAE manquent de fiabilité, ce qui a pu favoriser les métropoles et, en particulier, les territoires concentrant davantage de sièges sociaux.
 
@@ -2040,7 +1987,6 @@ La clé fondée sur l’emploi (cf. tableau 13) atténue partiellement cette con
 [^25]: 25 L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la (dé)territorialisation de l’impôt, cour des Comptes, janvier 2025.
 
 <!-- p. 55 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 47 -->
 
 <!-- tableau id=p055-t082 pages=55 -->
 - **Titre** : Tableau 12 : Valeur ajoutée et part par région (en M€)
@@ -2100,7 +2046,6 @@ La clé fondée sur l’emploi (cf. tableau 13) atténue partiellement cette con
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 48 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 3.3.4. Un dispositif correcteur serait nécessaire afin d’atténuer les écarts entre régions mais limiterait le lien entre création de richesse et territoire
 
@@ -2123,7 +2068,6 @@ L’affectation d’une fraction d’impôt sur les sociétés aux régions ne c
 [^26]: 26 En comptabilité nationale le produit de l’IS ressort à 57,3 Md€ en 2024 et à 66,9 Md€ en 2025. 27 Les prévisions de recettes des prélèvements obligatoires, juillet 2024.
 
 <!-- p. 57 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 49 -->
 
 Le rapport Woerth en tient compte dans son scénario, présenté « à isopérimètre », c’est-à-dire sans hausse ni baisse des ressources locales. Il chiffre notamment à 10 Md€ la fraction d’IS qui serait transférée aux régions, mais prévoit en contrepartie des mouvements inverses de ressources, notamment une recentralisation d’accises sur l’énergie et une réduction de certaines fractions de TVA. Le tableau de transferts du rapport (cf. tableau 10) fait ainsi apparaître un solde global nul, ce qui signifie que la proposition n’est soutenable qu’à la condition d’être gagée par d’autres redéploiements de recettes.
 
@@ -2136,7 +2080,6 @@ Dès lors, une affectation d’IS aux régions ne pourrait être envisagée que 
 [^28]: 28 L’évolution de la répartition des impôts locaux entre ménages et entreprises et de la déterritorialisation de l’impôt, janvier 2025, Cour des comptes.
 
 <!-- p. 58 -->
-<!-- entete-page: 50 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 4. Des dispositifs fiscaux peu favorables à l’attractivité économique résidentielle
 
@@ -2157,7 +2100,6 @@ Les délibérations notifiées à l’administration fiscales avant le 15 avril 
 [^29]: 29 G. Bérard et A. Trannoy, The impact of the 2014 increase in the real estate transfer taxes on the French housing market, Economics and Statistics, 2018.
 
 <!-- p. 59 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 51 -->
 
 Encadré 5 : Les DMTO, des recettes fiscales dépendant du nombre et du prix des transactions
 
@@ -2188,7 +2130,6 @@ Source : rapporteurs d’après données DGFiP
 [^5]: 5 000
 
 <!-- p. 60 -->
-<!-- entete-page: 52 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Le revers de ce dynamisme (+ 25,2 %, soit 3,4 Md€, pour la part départementale entre 2019 et 2022) réside dans le caractère procyclique de cette ressource qui peut subir des variations importantes mais dont les effets peuvent être toutefois atténués par les mécanismes de lissage des recettes. En un an, entre 2022 et 2023, la baisse a été de 22,3 % en raison du retournement du marché immobilier, ramenant en 2023 le niveau de la part départementale des DMTO au niveau observé en 2020, comme l’illustrent ci-dessous les évolutions du nombre de ventes de logements anciens.
 
@@ -2235,7 +2176,6 @@ Ces résultats rejoignent globalement ceux constatés lors d’études de cas si
 [^30]: 30 Article 77 de la loi n° 2013-1728 de finances pour 2014. 31 CPO, Pour une fiscalité du logement plus cohérente, décembre 2023 et CPO, L’impact de la fiscalité sur le marché du logement, rapport particulier n° 2, novembre 2023. 32 Les acheteurs et les professionnels de l’immobilier anticipent les hausses annoncées de droits de mutation, conduisant à accroître le volume des transactions immobilières juste avant leur entrée en vigueur.
 
 <!-- p. 61 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 53 -->
 
 Aux Pays-Bas, dans le cadre d’une approche empirique, Van Ommeren et Van Leuvensteijn estime qu’une hausse de 1 % des coûts de transaction immobilière33 conduit à une baisse de 8 % de la mobilité résidentielle pour les propriétaires. Ces résultats renvoient à la notion d’effet de verrouillage (ou lock-in) mis en avant par la théorie économique, soit la tendance des propriétaires à moins déménager en raison des coûts de transaction qu’ils doivent supporter et une moindre accession à la propriété pour les non propriétaires.
 
@@ -2252,7 +2192,6 @@ La hausse des DMTO n’est pas non plus sans incidence sur les prix et la répar
 [^33]: 33 Ils précisent qu’aux Pays-Bas, les taxes et les divers frais liés à l’achat représentent environ 12 % du prix de vente. 34 Christian A.L. Hilber et Teemu Lyytikäinen, Transfer Taxes and Household Mobility: Distortion on the Housing or Labor Market ?, Journal of Urban Economics, Volume 101, juin 2017. 35 Essi Eerola, Oskari Harjunen, Teemu Lyytikäinen et Tuukka Saarimaa, Revisiting the effects of housing transfer taxes, Journal of Urban Economics, volume 124, juillet 2021. 36 Causa, O. et J. Pichelmann, Should I stay or should I go ? Housing and residential mobility across OECD countries, OECD Economics Department Working Papers, No. 1626, OECD Publishing, octobre 2020. 37 APEC, L’attachement des cadres à leur région - Un critère clé dans les choix professionnels, Focus, janvier 2026. 38 Ministère de la transition écologique et de la cohésion des territoires, Chiffres clés du logement – Edition 2022, juillet 2022.
 
 <!-- p. 62 -->
-<!-- entete-page: 54 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 4.1.3. Basculer d’une taxation de l’acquisition vers une taxation de la détention
 
@@ -2273,7 +2212,6 @@ La vacance structurelle42 s’élevait, en 2024, à 3,5 % du parc de logements p
 [^39]: 39 OCDE, Pierre par pierre : Bâtir de meilleures politiques du logement, Éd. OCDE, mai 2021. 40 Ibid. 41 Cour des comptes, Renforcer la péréquation pour réduire les inégalités de ressources entre les collectivités territoriales, Rapport public annuel 2026, mars 2026 : « Bien que réduit de moitié par le Fonds national de péréquation, l’écart entre les recettes de DMTO par habitant du département le moins favorisé (Saône-et-Loire) et de celui qui l’est le plus (Paris) reste considérable (de 1 à 3 contre de 1 à 6 avant péréquation). ». 42 La vacance structurelle se distingue de la vacance frictionnelle liée au fonctionnement normal du marché immobilier. Ce taux est stable depuis 2020 au regard des données LOVAC. 43 Cour des comptes, La lutte contre les logements vacants dans le parc privé, mai 2025.
 
 <!-- p. 63 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 55 -->
 
 Pour lutter contre les logements vacants, deux taxes, l’une nationale (la taxe sur les logements vacants ou TLV), l’autre locale (la taxe d’habitation sur les logements vacants – THLV) ont été mises en place au tournant des années 2000 selon une approche coercitive. Malgré des évolutions récentes pour en étendre la portée alors que leur efficacité n’est pas avérée, la loi de finances pour 2026 a prévu leur fusion en une nouvelle taxe sur la vacance des locaux d'habitation (TVLH), applicable à compter du 1er janvier 2027, sans pour autant répondre aux enjeux de l’articulation de ce dispositif avec la majoration de la taxe sur les résidences secondaires (THRS).
 
@@ -2296,7 +2234,6 @@ En 2024, la TLV a représenté une recette nette, après dégrèvements46, de 34
 [^44]: 44 En effet, les locaux meublés affectés à l’habitation sont soit des résidences principales et donc non taxés, soit des résidences secondaire et donc soumis à la taxe d’habitation sur les résidences secondaires. 45 Toutefois, l’appréciation du caractère tendu est, en partie, différente selon que l’agglomération avait plus de 50 000 habitants ou non. 46 Les difficultés rencontrées par le nouvel outil de déclaration de la situation des logements (GMBI – gérer mes biens immobiliers) a conduit à gonfler artificiellement les recettes de la TLV, de la THLV et surtout de la THRS pour l’année 2023. Au début du mois d’octobre 2024, la DGFIP avait ainsi procédé à des dégrèvements au titre de 2023 à hauteur de 1,3
 
 <!-- p. 64 -->
-<!-- entete-page: 56 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ### La taxe d’habitation sur les logements vacants (THLV)
 
@@ -2313,7 +2250,6 @@ Selon les termes de la doctrine fiscale (BOI-IF-AUT-60), les logements habitable
 Md€, dont près de 1 Md€ pour la THRS et 253 M€ pour la TLV (source : Cour des Comptes, Gérer mes biens immobiliers, janvier 2025).
 
 <!-- p. 65 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 57 -->
 
 ## 4.2.2. Des dispositifs fiscaux ou des taxes à l’efficacité incertaine
 
@@ -2338,7 +2274,6 @@ La TVLH a une portée nationale. Elle est de droit dans les communes présentant
 [^47]: 47 Mariona Segú, The impact of taxing vacancy on housing markets : Evidence from France, Journal of Public Economics, 185, mai 2020. 48 IGF, CGEDD, Évaluation de politique publique, Mobilisation des logements et des bureaux vacants, janvier 2016 et IGF-CGEDD-IGA, Lutte contre l’attrition des résidences principales dans les zones touristiques en Corse et sur le territoire continental, juin 2022. 49 Cour des comptes, La lutte contre les logements vacants dans le parc privé, mai 2025. 50 Les délibérations instaurant la THLV seront caduques à compter du 1er janvier 2027. Les communes dans lesquelles la TVLH n’est pas de droit, devront donc délibérer pour la mettre en place. Elles ont jusqu’au 1er octobre de l’année précédant l’année de taxation.
 
 <!-- p. 66 -->
-<!-- entete-page: 58 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 La taxe est due sur les logements vacants au 1er janvier depuis au moins un an lorsque le logement est situé dans une commune classée en zone tendue ou au moins deux années lorsque le logement est situé dans une commune ne remplissant pas ces conditions.
 
@@ -2359,7 +2294,6 @@ Encadré 8 : La majoration de la taxe d’habitation sur les résidences seconda
 Sans à proprement constituer un dispositif fiscal de lutte contre la vacance de logements, la majoration de THRS, issue de la loi du 29 décembre 2014 de finances rectificative pour 2014 pourrait, indirectement, jouer un rôle pour inciter les propriétaires de résidences secondaires inoccupées à mettre leurs biens sur le marché immobilier (vente ou location). En effet, l’exposé des motifs du projet de loi indique qu’il est proposé de renforcer le coût d’opportunité de la non-affectation à l’habitation principale des locaux d’habitation lorsque ces derniers sont situés dans des zones tendues (principalement résidences d’agrément). Il s’agit ainsi d’inciter à remettre sur le marché de la location de longue durée des logements qui ne sont occupés que de manière occasionnelle. La majoration de THRS (art. 1407 ter du CGI) peut être mise en place sur délibération du conseil municipal dans les zones de tension sur les logements, soit jusqu’à présent dans les communes concernées par la TLV. A l’avenir, elle sera possible dans celles où la TVLH sera obligatoirement appliquée. Elle correspond à une majoration comprise, selon le choix de la commune, entre 5 et 60 % de la cotisation de THRS due. La majoration de THRS a été dynamique ces dernières années, particulièrement en 2024 en raison du très fort accroissement du nombre de communes concernées. Près de 40 % des communes éligibles l’ont établie. Son produit représentait 436 M€.
 
 <!-- p. 67 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 59 -->
 
 Dans une étude publiée en 2023, Belgodere et Casamatta51 estime que la mise en place à compter de 2015 de la possibilité d’instaurer une majoration de THRS a conduit à une baisse du nombre de résidences secondaires, non pas au travers d’une mise sur le marché mais en raison principalement d’une stratégie d’évitement de la majoration consistant à déclarer une résidence secondaire comme résidence principale. En sens inverse, le CPO mentionnait dans le rapport particulier n° 1 consacré à la fiscalité du logement (2023)52 que les travaux parlementaires de la loi de finances pour 2023 indiquaient que certains propriétaires préféraient déclarer un logement comme vacant et non comme résidence secondaire pour ne pas supporter la majoration de THRS. Enfin, dans leur rapport de 2022 (Ibid.), les services de l’Etat jugeaient qu’à défaut d’effets incitatifs majeurs (la population détentrice étant, en partie, probablement aisée), la majoration permettait d’apporter des recettes aux communes concernées pour financer une politique foncière et de l’habitat plus active.
 
@@ -2376,7 +2310,6 @@ Cette modification constitue un premier pas vers le rapprochement entre les rég
 [^51]: 51 Antoine Belgodere et Georges Casamatta, Second Home Taxation : Effects of the 2015 French Reform, septembre 2023. 52 CPO, Panorama budgétaire et juridique de la fiscalité du logement, rapport particulier n° 1, décembre 2023. 53 André YCHÉ, rapport à l’attention du ministre délégué au logement, Pour une nouvelle économie immobilière – Propositions destinées à faciliter l’émergence d’une industrie de la transformation des actifs immobiliers, juin 2024. 54 Recommandation n° 10 du rapport du CPO de décembre 2023 consacré à la fiscalité du logement (ibid.).
 
 <!-- p. 68 -->
-<!-- entete-page: 60 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 5. L’évolution de la fiscalité locale au service de la transition écologique
 
@@ -2401,7 +2334,6 @@ Or, réutiliser du foncier déjà artificialisé coûte plus cher, voire tout si
 [^55]: 55 Loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. 56 Intercommunalités de France, Mettre la fiscalité au service du ZAN, septembre 2023. 57 « Le prix des terres agricoles atteint rarement en France les 10 000 euros l’hectare, soit 1 euro le m², alors que le prix de terrains à bâtir est rarement inférieur à 50 euros le m². Le changement d’usage résultant de la vente d’un hectare de terres agricoles à un lotisseur en vue de la construction de maisons individuelles augmentera ainsi la valeur du terrain de près de 500 000 euros » (source : CPO, Fiscalité du logement et enjeux environnementaux, Rapport particulier n° 4, novembre 2023). 58 CPO, La fiscalité locale dans la perspective du ZAN, octobre 2022.
 
 <!-- p. 69 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 61 -->
 
 Le modèle économique repose sur l’importance de l’écart de prix entre terrains naturels et terrains aménagés et construits. Dans leur rapport de 2025, les inspections des finances et de l’environnement estiment qu’à l’issue du processus d’aménagement et de construction, la valeur d’un terrain agricole a été multipliée par 10 00059.
 
@@ -2418,7 +2350,6 @@ Cette dimension économique rejoint certaines aspirations sociétales. La posses
 [^59]: 59 IGEDD et IGF, Evaluation des conséquences de la sobriété foncière sur l’économie de l’aménagement, juillet 2025. 60 Division par deux de la consommation d’espaces naturels, agricoles et forestiers par rapport à la période de référence (2011-2020).
 
 <!-- p. 70 -->
-<!-- entete-page: 62 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 5.1.2. La nécessaire articulation entre l’objectif de ZAN et la construction de logement
 
@@ -2441,7 +2372,6 @@ Il est ainsi bien moins coûteux pour un ménage d’acquérir un logement neuf 
 [^61]: 61 Cerema, Analyse de la consommation d’espaces naturels agricoles et forestiers - Période du 1er janvier 2011 au 1er janvier 2024, décembre 2025. 62 Margot Holvoet et Jean Guiony, Le modèle économique de la sobriété foncière, L’économie politique, 2025/4 n° 108, 2025.
 
 <!-- p. 71 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 63 -->
 
 En ce sens, la fiscalité visant à lutter contre la vacance des logements ou leur utilisation ponctuelle dans l’année (résidences secondaires) peut indirectement contribuer à réduire la pression sur le foncier naturel. En incitant à la remise sur le marché de ces logements, elle permet de réduire le besoin de construction de nouvelles habitations. Le CGDD indiquait en 2018 que si 80 % du stock de logements vacants était utilisé pour les besoins de l’habitat (soit 2,15 millions de logements vacants), le gisement d’économie serait de 5 années d’artificialisation due aux logements (sur la base d’un logement à construire en moins pour chaque logement vacant en moins) ou encore 2,5 années d’artificialisation tous usages confondus63.
 
@@ -2460,7 +2390,6 @@ En matière de densification des constructions qui constitue un moyen de limiter
 [^63]: 63 CGDD, Objectif « zéro artificialisation nette » - Éléments de diagnostic, Théma, octobre 2018 64 Chambre régionale des comptes Pays de la Loire, Nantes Métropole, Rapport thématique : la sobriété foncière, Rapport thématique : la sobriété foncière, décembre 2024.
 
 <!-- p. 72 -->
-<!-- entete-page: 64 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Encadré 9 : Rappel des principaux documents d’urbanisme
 
@@ -2485,7 +2414,6 @@ De nombreuses propositions d’évolution des règles fiscales ont été formul�
 [^65]: 65 https://www.ecologie.gouv.fr/sites/default/files/documents/Guide%20complet.pdf
 
 <!-- p. 73 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 65 -->
 
 En 2022, le CPO relevait dans son rapport consacré au ZAN66 que l’outil fiscal avait peu évolué pour limiter l’artificialisation des sols et atteindre les objectifs fixés par la loi et qu’en particulier la fiscalité locale avait comme premier objectif une finalité de rendement pour garantir le financement des collectivités territoriales. Deux objectifs qu’il convient donc de concilier dans la perspective d’une réorientation de la fiscalité locale au service de la mise en œuvre du ZAN.
 
@@ -2506,7 +2434,6 @@ Elles ont pour intérêt de capter une partie des plus-values retirées de la d�
 [^66]: 66 Ibid. 67 En référence à la loi n° 2010-874 du 27 juillet 2010 de modernisation de l'agriculture et de la pêche qui l’a instaurée avec pour objectif de lutter contre la spéculation sur le foncier agricole.
 
 <!-- p. 74 -->
-<!-- entete-page: 66 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 Les abattements68 liés à la durée de détention des terrains après qu’ils ont été rendus constructibles en limitent toutefois la portée. Par ailleurs, des abattements à l’impôt sur le revenu et aux prélèvements sociaux réduisent également la taxation des plus-values tirées de la revente de ces terrains69.
 
@@ -2525,7 +2452,6 @@ Proposition n° 7 :  limiter la rétention des biens en remplaçant les abatteme
 [^68]: 68 Pour la taxe nationale, abattement cumulable de 10 % par an à partir de la 8ème année de détention et donc exonération totale à compter de 18 ans. Pour la taxe locale : exonération au-delà de 18 années de détention. 69 Pour l’impôt sur le revenu : abattement progressif applicable à partir de la 6ème année et exonération à partir de la 22ème année. Pour les prélèvements sociaux : abattement progressif applicable à partir de la 6ème année et exonération à partir de la 30ème année
 
 <!-- p. 75 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 67 -->
 
 ## 5.2. La mobilisation des outils fiscaux locaux au service de l’adaptation au recul du trait de côte
 
@@ -2548,7 +2474,6 @@ Source : Cour des comptes, La gestion du trait de côte en période de changemen
 [^70]: 70 Limite entre la terre et la mer lors des marées les plus hautes hors événements exceptionnels. D'après l'indicateur national de l'érosion côtière, près d'un quart des côtes en France métropolitaine et dans les DROM (hors Guyane) est concerné par l'érosion du littoral. 71 Sauf cas particuliers, par exemple lorsque les risques de submersion et d’érosion se cumulent. 72 La loi (art. 239, codifié à l’art. L. 321-15 du code de l’environnement) prévoit notamment qu’un décret liste les communes dont l'action en matière d'urbanisme et la politique d'aménagement doivent être adaptées aux phénomènes hydrosédimentaires entraînant l'érosion du littoral. L’inscription dans le décret se fait sur la base du volontariat ; début 2026, 371 communes étaient recensées sur un total de 500 communes concernées par ce phénomène (le littoral français regroupe 947 communes maritimes).
 
 <!-- p. 76 -->
-<!-- entete-page: 68 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## 5.2.2. Des coûts financiers potentiellement élevés pour adapter le littoral
 
@@ -2565,7 +2490,6 @@ Source : CEREMA, Projection du trait de côte et analyse des enjeux au niveau na
 [^73]: 73 Cerema, Projection du trait de côte et analyse des enjeux au niveau national, Horizons 2050 et 2100, février 2024. Etude conduite en lien avec la mission IGA-IGEDD : Financement des conséquences du recul du trait de côte, Comment accompagner la transition des zones littorales menacées ?, novembre 2023. 74 Scénario dans lequel les ouvrages actuels de protection du littoral (dunes, digues etc.) sont maintenus et où les évolutions du trait de côté observées se poursuivent.
 
 <!-- p. 77 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 69 -->
 
 <!-- tableau id=p077-t096 pages=77 -->
 - **Titre** : Tableau 14 : Estimation de la valeur vénale75 des logements et locaux d’activité (bureaux et commerces) potentiellement atteints en 2050 (en Md€)
@@ -2604,7 +2528,6 @@ Les questions relatives aux ressources à mobiliser sont donc d’ores et déjà
 [^75]: 75 Valeur 2023 non actualisée à 2050. 76 Cour des comptes, La gestion du trait de côte en période de changement climatique, rapport public annuel 2024, mars 2024. 77 CGEDD, IGA et IGF, Recomposition spatiale des territoires littoraux, mars 2019.
 
 <!-- p. 78 -->
-<!-- entete-page: 70 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 - mobilisation des financements publics : financements locaux et à quelle échelle (commune, EPCI, département, régions) ? Et/ou financements nationaux complémentaires (solidarité nationale) compte tenu de l’ampleur des phénomènes en cause et des coûts associés et à quelle échéance ?
 
@@ -2629,7 +2552,6 @@ Concernant la TSE (taxe spéciale d’équipement)82, celle-ci est perçue au b�
 [^78]: 78 La loi Climat et Résilience prévoit notamment pour les communes énumérées dans le décret prévu par l’article L. 321-15 du code de l’environnement, qu’elles annexent à leur document d’urbanisme une carte locale d'exposition au recul du trait de côte de leur territoire projetée à horizon de 30 ans et à un horizon compris entre 30 et 100 ans (art. L. 121-22-2 du code de l’environnement). Les années à venir devraient voir se multiplier ce type de document, permettant d’en mesurer l’effet sur l’évolution des prix de l’immobilier. 79 IGA, IGEDD, Financement des conséquences du recul du trait de côte. Comment accompagner la transition des zones littorales menacées ?, novembre 2023. 80 Art. 1530 bis du CGI. 81 D’après la Direction de la législation fiscale (DLF) sur la base des données 2024. 82 Art. 1607 bis et ter du CGI.
 
 <!-- p. 79 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 71 -->
 
 Porter le montant des TSE des EPF locaux situés sur le littoral au plafond légal pourrait rapporter de l’ordre de 40 M€83, soit un montant somme tout limité au regard des enjeux à très long terme, mais significatif d’ici à 2050 avec un total cumulé de près de 1 Md€. Dans un premier temps, cette ressource pourrait donc être mobilisée.
 
@@ -2650,7 +2572,6 @@ Proposition n° 10 : étudier les modalités de l’instauration d’un taux com
 [^83]: 83 D’après les estimations de la DLF sur la base des données 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: 72 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 # ANNEXE 1 – LISTE DES INTERLOCUTEURS RENCONTRÉS
 
@@ -2701,7 +2622,6 @@ Proposition n° 10 : étudier les modalités de l’instauration d’un taux com
 - M. Alexis Sautreau, responsable de la section fiscalité locale directe.
 
 <!-- p. 81 -->
-<!-- entete-page: FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES 73 -->
 
 ## Direction de la législation fiscale
 
@@ -2756,7 +2676,6 @@ Proposition n° 10 : étudier les modalités de l’instauration d’un taux com
 - M. Nicolas End, chef économiste, responsable du pôle économie.
 
 <!-- p. 82 -->
-<!-- entete-page: 74 FISC A LI TÉ L OC AL E ET DÉV EL O PP EM EN T ÉCON O MIQU E DES TER RI TOIR ES -->
 
 ## Personnalités qualifiées
 

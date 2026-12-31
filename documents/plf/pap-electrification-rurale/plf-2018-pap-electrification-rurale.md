@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement des aides aux collectivités pour l'électrification rurale
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT DES AIDES AUX COLLECTIVITÉS POUR L'ÉLECTRIFICATION RURALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement des aides aux collectivités pour l'électrification rurale Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -114,7 +111,6 @@ a) les aides liées au financement d'une partie du coût des travaux de dévelop
 b) les frais liés à la gestion de ces aides.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 Financement des aides aux collectivités pour l'électrification rurale ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -134,7 +130,6 @@ b) les frais liés à la gestion de ces aides.
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement des aides aux collectivités pour l'électrification rurale Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -147,7 +142,6 @@ b) les frais liés à la gestion de ces aides.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 Financement des aides aux collectivités pour l'électrification rurale RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -176,7 +170,6 @@ b) les frais liés à la gestion de ces aides.
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement des aides aux collectivités pour l'électrification rurale Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -191,7 +184,6 @@ b) les frais liés à la gestion de ces aides.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 793 -->
 
 # Électrification rurale
 
@@ -209,7 +201,6 @@ b) les frais liés à la gestion de ces aides.
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Électrification rurale Programme n° 793 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -232,7 +223,6 @@ Le présent programme est la traduction financière du soutien aux travaux de d�
 ### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -264,7 +254,6 @@ Les deux sous-indicateurs sont calculés à partir des données issues des état
 La prévision est construite sur le coût estimé par les AODE des travaux de renforcement et de sécurisation qu’elles lanceront en très grande partie grâce aux aides du CAS FACÉ. Les autorités organisatrices disposent par ailleurs au maximum de quatre années pour réaliser et solder ces travaux. Elles doivent pour cela établir, dès leurs demandes de cofinancement, un dossier prévisionnel des travaux permettant d’estimer le nombre de kilomètres de fil traité via les aides du CAS. La durée quadriennale de ces programmes ne permet donc pas d’obtenir une prévision annuelle. Il en est de même pour les résultats.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Électrification rurale Programme n° 793 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2 Nombre de départs mal alimentés
 
@@ -306,7 +295,6 @@ Précisions méthodologiques
 Pour les années 2015 à 2017, la valeur du stock 2015 a été prise en compte (ce qui permet d’actualiser la prévision 2016, les inventaires étant en cours de réalisation lors de la rédaction du PAP 2018). Cet indicateur vise à mesurer le niveau de sécurisation apporté dans la distribution d’électricité en zone rurale par la mesure du nombre de kilomètres de fil nu restant à couvrir sur l’ensemble des ouvrages ruraux du réseau, ce stock ayant pour vocation de diminuer dans le temps.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Électrification rurale Programme n° 793 17 -->
 
 ### INDICATEUR 2.2 Coût moyen du km de fil nu pris en charge par les aides du CAS FACE
 
@@ -328,7 +316,6 @@ Le mode de calcul est le suivant depuis le PAP 2017 : L’indicateur est calcul�
 Les stocks de fil nu sont encore importants à ce jour mais sont en diminution régulière à mesure des efforts consacrés par les AODE à la résorption de ces fils nus. On peut prévoir un rythme de résorption continu mais assez lent de ces fils nus sur l’ensemble de la période. Le coût moyen de la prise en charge des fils nus varie selon que son remplacement est effectué par une mise en souterrain (plus coûteuse) ou par la pose de câble aérien torsadé. La cible à 70 000 € reflète un prix se situant à mi-chemin entre le coût moyen du câble souterrain et le coût moyen du câble torsadé aérien.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -367,7 +354,6 @@ Les stocks de fil nu sont encore importants à ce jour mais sont en diminution r
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Électrification rurale Programme n° 793 19 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -404,7 +390,6 @@ Les stocks de fil nu sont encore importants à ce jour mais sont en diminution r
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Électrification rurale Programme n° 793 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -419,7 +404,6 @@ Les stocks de fil nu sont encore importants à ce jour mais sont en diminution r
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -440,7 +424,6 @@ Les stocks de fil nu sont encore importants à ce jour mais sont en diminution r
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -476,7 +459,6 @@ Les stocks de fil nu sont encore importants à ce jour mais sont en diminution r
 Le montant global des autorisations d’engagement non couvertes par des paiements est estimé à 401,4 M€ fin 2017. Les reports en AE d’une année sur l’autre s’expliquent essentiellement par la transmission tardive par certaines autorités organisatrices de la distribution d’énergie (AODE) de leurs états prévisionnels de projets des travaux, ce qui ne permet pas l’engagement dans l’année d’un certain nombre de subventions, qui ne sont engagées qu’au début de l’année suivante.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -519,7 +501,6 @@ ACTION N° 04 11,6 %
 Les aides relevant de cette action ont pour objet d’aider à l’extension des réseaux, hormis le cas où ceux-ci ne sont pas à la charge du maître d’ouvrage.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p024-t156 pages=24 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -570,7 +551,6 @@ ACTION N° 06 13,8 %
 Les aides relevant de cette action visent à la sécurisation des départs de réseau basse tension en fils nus, hors fils nus de faible section. Ces fils nus particulièrement vulnérables aux intempéries (vent, neige) et occasionnent d’importants incidents (coupures) en cas d’événement atmosphérique exceptionnel. Leur résorption participe donc à l’amélioration globale de la qualité de la distribution électrique dans les zones rurales.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 25 -->
 
 <!-- tableau id=p025-t156 pages=25 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -619,7 +599,6 @@ Sont éligibles aux aides relevant de cette action, les travaux portant sur des 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Électrification rurale Programme n° 793 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Les frais de fonctionnement du CAS sont constitués des frais logistiques et de fonctionnement de la mission du financement de l’électrification rurale (prévue à l’article 4.1.3. de l’arrêté du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire) d’une part, au titre du secrétariat du Conseil à l’électrification rurale, et, d’autre part, au titre de la gestion quotidienne des opérations du CAS : préparation et suivi de la répartition des aides, contrôle de l’éligibilité de la dépense, suivi des relations et des objectifs avec les autorités organisatrices de la distribution concernées, suivi des dépenses et des pièces justificatives ainsi que de toutes les opérations de contrôle sur pièces et sur place.
 
@@ -658,7 +637,6 @@ Cette action a pour objet d’aider à l’enfouissement de réseaux sous maîtr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Électrification rurale Programme n° 793 27 -->
 
 Les demandes d’aides au titre de cette action doivent être présentées par l’autorité organisatrice de la distribution d’électricité concernée qui précise le projet de ligne et les travaux envisagés. La décision d’attribution d’une aide ne peut intervenir que si la déclaration d’utilité publique a fait l'objet d’une publication au Journal officiel. De plus, les aides ne sont versées que si la demande d’aide est accompagnée d’une attestation établie par le directeur régional de l’environnement, de l’aménagement et du logement et certifiant qu’après autorisation d’exécution, délivrance du permis de construire, accords amiables des propriétaires et/ou mise en servitude légale par décision préfectorale, les travaux de construction des lignes THT ont effectivement commencé. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9 e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales est également sollicité.
 
@@ -690,7 +668,6 @@ L’aide porte sur le coût relatif au renforcement ou à l'enfouissement des po
 Les demandes d’aides doivent faire l’objet d’un dossier établi par l’autorité organisatrice de la distribution d’électricité, cosigné par le gestionnaire de réseau de distribution concerné, et être présentées dans un délai maximum de six mois suivant la survenance des intempéries. L’avis du gestionnaire de réseaux concerné doit être sollicité ; en cas d’avis défavorable, l’avis du Conseil à l’électrification rurale mentionné au 9 e alinéa du I de l’article L.2224-31 du code général des collectivités territoriales est également sollicité.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 794 -->
 
 # Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries
 
@@ -708,7 +685,6 @@ Les demandes d’aides doivent faire l’objet d’un dossier établi par l’au
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLF 2018 -->
 
 Programme n° 794 PROJET ANNUEL DE PERFORMANCES
 
@@ -733,7 +709,6 @@ Les aides sont attribuées au cas par cas, par décision du ministre chargé de 
 ### INDICATEUR 1.2 Sites isolés ayant bénéficié d'une desserte en électricité en outre-mer
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 31 -->
 
 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 794
 
@@ -782,7 +757,6 @@ Tout comme les demandes de dossiers concernant les sites isolés en métropole, 
 Source des données : DGEC Le mode de calcul repose sur un suivi fin et par projet des aides accordées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLF 2018 -->
 
 Programme n° 794 OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -795,7 +769,6 @@ Une précision d’importance doit être apportée concernant les projets financ
 - en outre-mer, des projets de ce type sont également aidés, mais le CAS FACE apporte aussi son aide pour des installations de production de plus grande ampleur destinées à alimenter des communes éloignées du réseau, comprenant parfois plusieurs centaines, voire milliers d’habitants avec présence de réseau (cas des renforcements de centrales électriques des bourgs de Maripasoula et de Regina en Guyane, aidés en 2015 et de Grand Santi en 2016). Ces opérations présentent des coûts largement supérieurs aux sites isolés. De par leur caractère exceptionnel (ces opérations, qui concernent principalement les centrales de production des communes de l’intérieur en Guyane, ne sont pas financées chaque année) et pour des raisons de comparabilité inter-annuelle mais également entre l’outre-mer et la métropole, ces opérations ne sont pas recensées dans le cadre du calcul de l’indicateur : pour avoir une véritable indication de l’efficience de l’action, il faudrait pouvoir rapporter le coût du projet au nombre d’habitants / foyers alimentés en électricité.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 33 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 
@@ -830,7 +803,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLF 2018 -->
 
 Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -863,7 +835,6 @@ Programme n° 794 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 35 -->
 
 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 
@@ -878,7 +849,6 @@ PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLF 2018 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 
@@ -898,7 +868,6 @@ Programme n° 794 JUSTIFICATION AU PREMIER EURO
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 37 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -934,7 +903,6 @@ JUSTIFICATION AU PREMIER EURO Programme n° 794
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLF 2018 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 
@@ -972,7 +940,6 @@ Le bénéficiaire de l’installation verse au gestionnaire du réseau de distri
 La justification économique de chaque opération de production décentralisée envisagée est appréciée à partir des éléments fournis au moyen d’un dossier-type, qui inclut notamment un plan de financement du projet, un devis détaillé des travaux, un engagement de prise en concession de l’installation par le gestionnaire du réseau de distribution concerné, un engagement du propriétaire des lieux sur les conditions d’installation des équipements et un engagement du bénéficiaire de l’électricité produite sur les conditions de fonctionnement et de participation aux frais de l’installation.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et Opérations de maîtrise de la demande d’électricité, de production intempéries 39 -->
 
 JUSTIFICATION AU PREMIER EURO Programme n° 794
 
@@ -1008,7 +975,6 @@ La justification économique de chaque opération de production décentralisée 
 Les installations concernées ne doivent pas dépasser le seuil de puissance fixé par le décret n° 2004-46 du 6 janvier 2004 fixant le seuil mentionné à l’article L.2224-33 du Code général des collectivités territoriales (1 mégawatt en France métropolitaine et 2 mégawatts en Guadeloupe, en Guyane, en Martinique, à la Réunion et à Saint-Pierre-et-Miquelon).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérations de maîtrise de la demande d’électricité, de production d’électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées, déclarations d’utilité publique et intempéries PLF 2018 -->
 
 Programme n° 794 JUSTIFICATION AU PREMIER EURO
 

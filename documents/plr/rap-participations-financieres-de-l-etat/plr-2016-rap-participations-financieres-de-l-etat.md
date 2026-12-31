@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l'État
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PARTICIPATIONS FINANCIÈRES DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l'État Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -122,7 +119,6 @@ Les opérations retracées sur le compte sont de deux types :
 Le Commissaire aux participations de l’État, directeur général du service à compétence nationale « Agence des participations de l’État » (APE), est responsable des deux programmes rattachés au compte.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -154,7 +150,6 @@ L’exécution 2016 a donné lieu à l’encaissement de 5 280 M€ de recettes 
 -La cession des participations majoritaires détenues par l’État au capital des sociétés de gestion des aéroports de Nice et de Lyon a généré une recette de 1 757 M€. Ces opérations ont été autorisées par l’article 191 de la loi du 6 août 2015 pour la croissance, l'activité et l'égalité des chances économiques. Chacune de ces deux cessions a fait l’objet, à l’issue d’une phase de concertation avec les acteurs publics locaux concernés, d’une procédure d’appel d’offres sur cahier des charges publié le 10 mars 2016, placée sous le contrôle de la Commission des Participations et Transferts. L’État a annoncé le 28 juillet 2016 avoir choisi le consortium constitué de Vinci Airports (51 %), la CDC (24,5 %) et Predica (24,5 %), comme acquéreur pressenti de la participation de 60 % détenue par l’État au capital de la société Aéroports de Lyon (ADL)  et le consortium Azzurra, constitué de Atlantia (65,01 %), Aeroporti di Roma (10 %) et EDF (24,99 %), comme acquéreur pressenti de la participation de 60 % détenue par l’État au capital de la société Aéroports de la Côte d’Azur (ACA). Conformément à l’arrêté du 3 novembre 2016, l’État a cédé, le 9 novembre 2016, les 88 799 actions qu’il détenait au capital de la société Aéroports de la Côte d’Azur à la société Azzurra Aeroporti pour un montant de 1 221 M €. Conformément à l’arrêté du 3 novembre 2016, l’État a cédé, le 9 novembre 2016, les 88 799 actions qu’il détenait au capital de la société Aéroports de Lyon à la société ADL Participations pour un montant de 536 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 -Une cession de titres Safran a entraîné une recette de 365 M€. L’État a cédé en novembre 2016 5 800 000 titres Safran qui ont fait l’objet d’un placement sur les marchés, garanti par un syndicat bancaire au prix de 63 € par action. Au terme de ce placement, l’État est resté le premier actionnaire de Safran, avec 14 % de son capital et environ 22 % des droits de vote.
 
@@ -181,7 +176,6 @@ L’exécution 2016 a donné lieu à l’encaissement de 5 280 M€ de recettes 
 - Enfin 265 M€ ont été perçus dans le cadre des redéploiements des investissements d’avenir. Conformément aux décisions du premier ministre, le CAS FPE a redéployé ces sommes au profit des opérateurs concernés mais seuls 135 M€ ont fait l’objet d’un rétablissement de crédits sur le CAS PFE (les 130 M€ restants ont fait l’objet d’un rétablissement de crédits sur les programmes du budget général concernés qui ont ensuite procédé à un abondement du CAS PFE). L’impact en termes de consommation des crédits du CAS PFE dans les opérations de redéploiement des PIA s’élève ainsi à 130 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 ÉQUILIBRE DU COMPTE ET RECETTES Participations financières de l'État Mission 11 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -226,7 +220,6 @@ Le reversement de dotations en capital et de produits de réduction de capital o
 Si le remboursement du solde de l’avance en compte courant accordée à la SIGUY en 2003 (5,5 M€) était bien identifié dans le PLF 2016, le calendrier et le montant de l’opération concernant le remboursement du solde de l’avance en compte courant d’associé accordée à FSI Équation (18,3 M€), qui a fait suite au rachat de cette société holding détenant la participation de Bpifrance au capital d’Eramet par l’État en août 2016, ne pouvait être connu à cette époque (voir les détails de cette opération à l’action n°1 de la partie « justification au premier euro » de la présentation du programme 731).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l'État Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 #### Ligne 05 :
 
@@ -251,7 +244,6 @@ Les versements du budget général ont été effectués pour un montant de 2 538
 Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 2016.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -275,7 +267,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Participations financières de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -293,7 +284,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS Participations financières de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -308,7 +298,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l'État
 
@@ -324,7 +313,6 @@ Ces opérations n’étaient pas connues au moment de l’élaboration du PLF 20
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l'État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -355,7 +343,6 @@ Outre ces objectifs, l’APE veille à la généralisation des bonnes pratiques 
 Du fait de son inscription dans un compte d’affectation spéciale, ce programme n’appréhende pas les moyens humains et de fonctionnement utilisés par l’APE, qui sont retracés dans le programme « Stratégie économique et fiscale » de la mission « Économie ». Par conséquent, ceux-ci ne sont pas placés directement en regard des objectifs fixés et des résultats obtenus ; la présentation de ces moyens figure également dans le rapport annuel sur l’État actionnaire susvisé et annexé chaque année au projet de loi de finances.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -374,7 +361,6 @@ Du fait de son inscription dans un compte d’affectation spéciale, ce programm
 ### INDICATEUR 2.2 Taux des commissions versées par l'État à ses conseils
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -421,7 +407,6 @@ Commentaires techniques
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 Commentaires techniques
 
@@ -456,7 +441,6 @@ La sous performance du portefeuille hors énergie en 2016 comparé au CAC 40 s�
 (*) Y compris acomptes sur dividendes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l'État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -504,7 +488,6 @@ Il est égal à : Montant total des coûts / Montant total des recettes de cessi
 Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct et concernant les titres GDF Suez ; la seconde a été effectuée par SOGEPA et concernait les titres Airbus (ex EADS). Pour 2015, il s'agit de la cession de titres Safran et ENGIE (ex GDF Suez). Pour 2016, il s’agit de la cession de titres Safran.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 23 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -553,7 +536,6 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -592,7 +574,6 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 25 -->
 
 <!-- tableau id=p025-t237 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -613,7 +594,6 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l'État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -652,7 +632,6 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -692,7 +671,6 @@ Pour 2014 il s’agit de deux cessions, l'une effectuée par l'État en direct e
 Les crédits du PLF du programme 731 ont été minorés de 321 M€ par amendement adopté en première lecture à l’Assemblée Nationale pour majorer les crédits du programme 190 : « Recherche dans les domaines de l’énergie, du développement et de la mobilité durables » afin que celui-ci porte désormais la totalité des coûts de démantèlement et d’assainissement des installations nucléaires du Commissariat à l’énergie atomique et aux énergies alternatives en exploitation ou à l’arrêt au 31 décembre 2009.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p028-t161 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -728,7 +706,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -770,7 +747,6 @@ En outre, la loi de finances rectificative intervenue le 30 décembre 2016 a ouv
 - Banque Ouest Africaine de Développement (BOAD) pour 0,5 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -Augmentation de capital de la Société immobilière de Guyane (SIGUY) par l’intermédiaire de l’Agence
 
@@ -787,7 +763,6 @@ française de Développement (AFD). L’État a souscrit par l’intermédiaire 
 L’État a décidé de procéder à une augmentation de capital de 55 M€ dans le cadre du Contrat d’objectifs et de moyens (COM) 2015-2019. Cela répond notamment au souci de conforter la situation bilancielle de l’entreprise dans la durée, et reflète le fait qu’une partie des dépenses prévues dans le COM engendrera une augmentation de l’actif du bilan (immobilisations liées à la réhabilitation de la Maison de la radio notamment). En application du décret n° 2016-1370 du 13 octobre 2016 autorisant l’État à souscrire à l’augmentation de capital réalisée par la société Radio France, il a été décidé de souscrire à l’intégralité de cette augmentation (55 M€) qui a été libérée pour moitié (27,5 M€) le 20 octobre 2016.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 -Libérations en numéraire du capital de la SLI (16 M€) Pour atteindre l’objectif fixé par le Président de la République de construire 30 000 logements intermédiaires, l’État a décidé d’investir directement dans la production de ce type de logement par le biais d’une société à prépondérance immobilière à capital variable (SPPICAV), créée en 2015 et dénommée « Société pour le Logement Intermédiaire ». L’État a souscrit au capital de cette société pour 750 M€, ce qui permettra la réalisation de 13 000 logements intermédiaires d’ici 2020. Le versement des fonds est réalisé progressivement en fonction des besoins de la SLI. Un montant de 16,3 M€ a été versé en 2016.
 
@@ -819,7 +794,6 @@ En revanche, trois opérations d’achats de titres non prévues lors de l’él
 -Divers achats de titres : Dans le cadre de la création de la Société pour le logement intermédiaire, l’État a également acquis une action  de la société Solinter Holding pour 10 €, conformément à la structuration juridique retenue pour le projet.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l'État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p032-t150 pages=32 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -862,7 +836,6 @@ La prévision sur cette action est établie de façon notionnelle sur un montant
 Les dépenses effectuées en 2016 ont concerné l’ensemble des frais liés aux opérations Safran, Aéroports de Nice et Lyon, FSI Equation et le Nickel SLN (commissions, conseils, etc).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Opérations en capital intéressant les participations financières de l'État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 <!-- tableau id=p033-t150 pages=33 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -890,7 +863,6 @@ Les dépenses effectuées en 2016 ont concerné l’ensemble des frais liés aux
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l'État et d'établissements publics de l'État
 
@@ -906,7 +878,6 @@ Les dépenses effectuées en 2016 ont concerné l’ensemble des frais liés aux
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -925,7 +896,6 @@ Les dépenses prévues au compte d’affectation spéciale se répartissent, à 
 ### INDICATEUR 1.2 Part des ressources consacrées au désendettement de l'État et d'administrations publiques
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Désendettement de l'État et d'établissements publics de l'État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -966,7 +936,6 @@ L’indicateur mesure la part des recettes du compte affectée au désendettemen
 En raison de l’ampleur des opérations à financer en 2017, notamment dans le cadre des engagements pris sur la filière énergétique, il n’y a pas eu de contribution au désendettement en 2016 du CAS PFE, et aucune contribution n’est prévue en 2017.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -999,7 +968,6 @@ En raison de l’ampleur des opérations à financer en 2017, notamment dans le 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 39 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1026,7 +994,6 @@ En raison de l’ampleur des opérations à financer en 2017, notamment dans le 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1045,7 +1012,6 @@ En raison de l’ampleur des opérations à financer en 2017, notamment dans le 
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État et d'établissements publics de l'État Programme n° 732 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1066,7 +1032,6 @@ En raison de l’ampleur des opérations à financer en 2017, notamment dans le 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1096,7 +1061,6 @@ En raison de l’ampleur des opérations à financer en 2017, notamment dans le 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 Désendettement de l'État et d'établissements publics de l'État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 <!-- tableau id=p043-t161 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1132,7 +1096,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l'État et d'établissements publics de l'État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

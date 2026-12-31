@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -148,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AVANCES À DIVERS SERVICES DE L'ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -183,7 +181,6 @@ Ce compte de concours financiers retrace:
 Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 Avances à divers services de l'État ou organismes gérant des services PRÉSENTATION STRATÉGIQUE DE LA MISSION publics Mission 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -228,7 +225,6 @@ L’indicateur donne le nombre d’avances ayant donné lieu à :
 - constatation d’une perte probable faisant l’objet d’une disposition particulière en loi de finances.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à divers services de l'État ou organismes gérant des services publics Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 L’objectif est le strict respect de la durée initiale de l'avance pour toutes les avances accordées.
 
@@ -277,7 +273,6 @@ Les avances accordées en 2020 et 2021, en complément du financement des invest
 Source des données : Direction générale du Trésor.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES publics Mission 11 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -299,7 +294,6 @@ Source des données : Direction générale du Trésor.
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à divers services de l'État ou organismes gérant des services publics Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -341,7 +335,6 @@ Le montant des recettes attendues en 2022 s’élève à 224,8 M€. Il comprend
 Par ailleurs, il est fait l’hypothèse que l’enveloppe d’avance de 100 M€ destinée aux situations d’urgence sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, concernant la dépense, qui pourra être inférieure.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 Avances à divers services de l'État ou organismes gérant des services ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES publics Mission 13 -->
 
 #### Ligne n°4:
 
@@ -356,7 +349,6 @@ Le montant des recettes attendues en 2022 s’élève à 321,9 M€.
 Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux remboursements des avances octroyées au titre de l’indemnisation des victimes du Benfluorex sera décaissée et remboursée dans l’année. Cette hypothèse est conventionnelle, à la fois concernant la dépense, qui pourra être inférieure et concernant le remboursement  qui peut intervenir pendant une ou sur plusieurs années.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -391,7 +383,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Avances à divers services de l'État ou organismes gérant des services RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS publics Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -416,7 +407,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances à divers services de l'État ou organismes gérant des services publics Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -450,7 +440,6 @@ Il est fait l’hypothèse que l’enveloppe d’avance de 15 M€ destinée aux
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -481,7 +470,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances. Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Avances à l'Agence de services et de paiement au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -506,7 +494,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -529,7 +516,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Avances à l'Agence de services et de paiement au titre du préfinancement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES des aides communautaires de la politique agricole commune Programme n° 821 21 -->
 
 <!-- tableau id=p021-t226 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -542,7 +528,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -558,7 +543,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune JUSTIFICATION AU PREMIER EURO Programme n° 821 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -594,7 +578,6 @@ Totaux 10 000 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances à l'Agence de services et de paiement au titre du préfinancement des aides communautaires de la politique agricole commune Programme n° 821 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -634,7 +617,6 @@ Compte tenu des besoins identifiés pour l'exercice 2022, l’ouverture de 10 mi
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -657,7 +639,6 @@ Les avances de moyen terme doivent financer exclusivement des dépenses d’inve
 L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Elle veille dans la limite de ses prérogatives au respect des règles d’utilisation des avances du Trésor, notamment leur remboursement à la date prévue. Cependant, elle n’assure pas la tutelle des organismes bénéficiaires de l'avance.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -682,7 +663,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -705,7 +685,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Avances à des organismes distincts de l'État et gérant des services publics PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 823 29 -->
 
 <!-- tableau id=p029-t226 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -718,7 +697,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -734,7 +712,6 @@ L'Agence France Trésor (AFT) est chargée de la mise en œuvre des avances. Ell
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Avances à des organismes distincts de l'État et gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 823 31 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -772,7 +749,6 @@ Totaux 334 400 000 0 0 0
 En 2021, les AE engagées au profit de FranceAgrimer dans le cadre du préfinancement de la campagne exceptionnelle d'aide alimentaire au titre de l'instrument REACT-EU de 2021 à 2023 s'élèvent à 121 M€. Les engagements sur l’exercice 2021 qui seront non couverts par des paiements au 31/12/2021 s'élèvent à 17 M€. Il est proposé de reporter à 2022 ces crédits pour un montant de 17 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances à des organismes distincts de l'État et gérant des services publics Programme n° 823 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -822,7 +798,6 @@ Il est proposé d’ouvrir des crédits pour un montant plafonné à 334,4 M€ 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances à des services de l'État Programme n° 824 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -849,7 +824,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Elle s'assure de la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances. Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux objectifs de ce programme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -874,7 +848,6 @@ Elle s'assure de la conformité de la mise en œuvre aux règles applicables en 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances à des services de l'État Programme n° 824 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -897,7 +870,6 @@ Elle s'assure de la conformité de la mise en œuvre aux règles applicables en 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Avances à des services de l'État Programme n° 824 37 -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -910,7 +882,6 @@ Elle s'assure de la conformité de la mise en œuvre aux règles applicables en 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -926,7 +897,6 @@ Elle s'assure de la conformité de la mise en œuvre aux règles applicables en 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Avances à des services de l'État Programme n° 824 39 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -962,7 +932,6 @@ Totaux 707 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances à des services de l'État Programme n° 824 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1008,7 +977,6 @@ Pour 2022, les prévisions du trafic aérien se situent à environ 30 % en deç�
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1039,7 +1007,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 Le volet performance retrace la conformité de la mise en œuvre aux règles applicables en matière d’avances, fixées par l'article 24 de la loi organique relative aux lois de finances. Le respect de la règle de neutralité budgétaire des opérations pour l’État et le respect des conditions de durée des avances constituent les deux mesures de la performance de ce programme.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1064,7 +1031,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1087,7 +1053,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES l'indemnisation des victimes du Benfluorex Programme n° 825 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1100,7 +1065,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1116,7 +1080,6 @@ Le volet performance retrace la conformité de la mise en œuvre aux règles app
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 affections iatrogènes et des infections nosocomiales (ONIAM) au titre de Avances à l'Office national d'indemnisation des accidents médicaux des JUSTIFICATION AU PREMIER EURO l'indemnisation des victimes du Benfluorex Programme n° 825 47 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1152,7 +1115,6 @@ Totaux 15 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Avances à l'Office national d'indemnisation des accidents médicaux des affections iatrogènes et des infections nosocomiales (ONIAM) au titre de l'indemnisation des victimes du Benfluorex Programme n° 825 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1194,7 +1156,6 @@ Toutefois, en 2017, les Laboratoires Servier ont refusé de payer les indemnisat
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1221,7 +1182,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances votées par
 Les avances font l'objet de décisions du ministre chargé des finances. Chaque décision détermine le bénéficiaire, le taux de l'avance, sa durée maximale et le montant des sommes avancées, ainsi que, le cas échéant, les modalités pluriannuelles de remboursement de l’avance.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titre des dépenses de sûreté-sécurité Programme n° 826 51 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1246,7 +1206,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1269,7 +1228,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES titre des dépenses de sûreté-sécurité Programme n° 826 53 -->
 
 <!-- tableau id=p053-t226 pages=53 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1282,7 +1240,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1298,7 +1255,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au JUSTIFICATION AU PREMIER EURO titre des dépenses de sûreté-sécurité Programme n° 826 55 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1334,7 +1290,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Avances aux exploitants d'aéroports touchés par la crise de covid-19 au titre des dépenses de sûreté-sécurité Programme n° 826 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1362,7 +1317,6 @@ Des crédits ont été ouverts en troisième loi de finances rectificative pour 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1381,7 +1335,6 @@ En revanche, un tel mode de financement n’a pas vocation à être pérenne dè
 - à la neutralité financière de l’avance pour l’État ; cette neutralité étant assurée par la facturation d’un taux d’intérêt au moins égal à celui du titre de dette de l’État de même échéance, conformément à l’article 24 de la LOLF qui prévoit que : « [Les prêts et avances] sont assortis d'un taux d'intérêt qui ne peut être inférieur à celui des obligations ou bons du Trésor de même échéance ou, à défaut, d'échéance la plus proche » . Cet article précise toutefois qu’il peut être dérogé à ce principe de neutralité budgétaire par décret en Conseil d’État. Par exception, le choix d’un taux d’intérêt nul est inscrit dans le protocole liant l’État et IDFM.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 PRÉSENTATION STRATÉGIQUE Programme n° 827 59 -->
 
 ### Pilotage et acteurs
 
@@ -1390,7 +1343,6 @@ Les avances font l'objet de décisions du ministre chargé des finances. Chaque 
 L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait l’objet d’un vote par le Parlement et d’une décision d’ouverture de crédits par le ministre chargé des finances.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1415,7 +1367,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES suite des conséquences de l'épidémie de la covid-19 Programme n° 827 61 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1436,7 +1387,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p062-t226 pages=62 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1447,7 +1397,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 827 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1463,7 +1412,6 @@ L'Agence France Trésor est chargée de mettre en œuvre les avances ayant fait 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 Programme n° 827 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1499,7 +1447,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir Île-de-France Mobilités à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 827 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1527,7 +1474,6 @@ La quatrième loi de finances rectificative pour 2020 a ouvert des crédits pour
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1554,7 +1500,6 @@ Le montant ouvert par la loi de finances rectificative est de 750 M€ en AE et 
 ### INDICATEUR 1.2 Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu'à la date limite de remboursement du 31/12/2030
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 828 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1599,7 +1544,6 @@ Le rythme de remboursement dépend donc de l’activation de la clause de retour
 En l'absence de connaissance de la date de l’activation de la clause de retour à meilleure fortune, il n'est pas possible de déterminer une prévision de remboursement des avance pour 2022 et au-delà.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1624,7 +1568,6 @@ En l'absence de connaissance de la date de l’activation de la clause de retour
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 828 71 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1645,7 +1588,6 @@ En l'absence de connaissance de la date de l’activation de la clause de retour
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p072-t226 pages=72 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1656,7 +1598,6 @@ En l'absence de connaissance de la date de l’activation de la clause de retour
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 828 73 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1672,7 +1613,6 @@ En l'absence de connaissance de la date de l’activation de la clause de retour
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 Programme n° 828 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1699,7 +1639,6 @@ En l'absence de connaissance de la date de l’activation de la clause de retour
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 Avances remboursables destinées à soutenir les autorités organisatrices de la mobilité à la suite des conséquences de l'épidémie de la covid-19 JUSTIFICATION AU PREMIER EURO Programme n° 828 75 -->
 
 ### JUSTIFICATION PAR ACTION
 

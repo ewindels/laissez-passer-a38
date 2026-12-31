@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -70,7 +69,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Crédits non répartis
 
@@ -81,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -97,7 +94,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Crédits non répartis Mission 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -114,7 +110,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 551 -->
 
 # Provision relative aux rémunérations publiques
 
@@ -132,7 +127,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -157,7 +151,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -182,7 +175,6 @@ Prévisions FDC et ADP
 Total
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p014-t237 pages=14 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -195,7 +187,6 @@ Total
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Provision relative aux rémunérations publiques JUSTIFICATION AU PREMIER EURO Programme n° 551 15 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -222,7 +213,6 @@ En PLF pour 2016, le montant de la dotation est fixé à 11,4 M€ en autorisati
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 552 -->
 
 # Dépenses accidentelles et imprévisibles
 
@@ -240,7 +230,6 @@ En PLF pour 2016, le montant de la dotation est fixé à 11,4 M€ en autorisati
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -265,7 +254,6 @@ En PLF pour 2016, le montant de la dotation est fixé à 11,4 M€ en autorisati
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -288,7 +276,6 @@ En PLF pour 2016, le montant de la dotation est fixé à 11,4 M€ en autorisati
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -301,7 +288,6 @@ En PLF pour 2016, le montant de la dotation est fixé à 11,4 M€ en autorisati
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 

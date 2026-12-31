@@ -76,12 +76,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 5 -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 7 -->
 
 ## I. LA SITUATION ÉCONOMIQUE (1)
 
@@ -100,7 +98,6 @@ Au Japon, après un fort rebond en 2010 (4,4 %), l’activité s’est contract�
 Quoiqu’en léger ralentissement par rapport à 2010, la croissance au sein des économies émergentes et en développement est restée solide en 2011 (6,2 % après 7,5 % selon le FMI). Cette moindre croissance s’explique en grande partie par le durcissement des politiques économiques en Chine, en Inde ou encore au Brésil. Face à la montée des tensions inflationnistes, les politiques monétaires ont en effet été resserrées, mais aussi, dans le cas spécifique de la Chine, afin de réduire les risques de bulle sur le marché immobilier. Au Brésil, pour faire face à l’afflux massif de capitaux étrangers, susceptible d’engendrer une surchauffe de l’économie, les contrôles aux entrées de capitaux ont quant à eux été renforcés.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. LA SITUATION EN FRANCE
 
@@ -123,7 +120,6 @@ Les échanges extérieurs ont été globalement neutres en 2011, comme en 2010. 
 [^1]: 1 Comptes Nationaux provisoires pour 2011, publiés par l’Insee le 15 mai 2012. 2 Le déflateur des dépenses de consommation des ménages est traditionnellement préféré à l’indice des prix à la consommation (IPC) pour calculer le pouvoir d’achat du revenu disponible brut des ménages. A la différence de l’IPC, le déflateur de la consommation des ménages intègre notamment le prix des services d’intermédiation financière indirectement mesurés (SIFIM). Il a été moins dynamique que l’IPC en 2010 (+ 1,1 % contre + 1,5 %) ; les deux indicateurs ont connu la même croissance en 2011 (+ 2,1 %)
 
 <!-- p. 9 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 9 -->
 
 ## II. ÉLÉMENTS CARACTERISTIQUES DE L’EXERCICE 2011
 
@@ -144,7 +140,6 @@ En 2011, le déficit hors FMI inscrit en loi de finances initiale (- 91,6 millia
 S’agissant des comptes spéciaux : Le solde des comptes spéciaux hors FMI, arrêté en collectif à – 3,4 milliards €, s’établit à - 0,6 milliard € (+ 2 milliards € en 2010). L’amélioration globale de 2,8 milliards € par rapport à la dernière prévision de résultat des comptes spéciaux concerne : 3  Situation en crédits de paiements.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 - les comptes d’affectation spéciale dont le solde, prévu en déficit de 0,2 milliard €, ressort à + 1,5 milliard €. Cet écart de + 1,7 milliard € provient principalement :
 
@@ -189,7 +184,6 @@ S’agissant des comptes spéciaux : Le solde des comptes spéciaux hors FMI, ar
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 11 -->
 
 <!-- tableau id=p011-t135 pages=11 -->
 - **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
@@ -239,7 +233,6 @@ S’agissant des comptes spéciaux : Le solde des comptes spéciaux hors FMI, ar
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. SYNTHESE PATRIMONIALE DE L’EXERCICE 2011
 
@@ -258,7 +251,6 @@ Selon le calendrier prévisionnel de montée en charge des dispositifs d’attri
 - Affectée par les perturbations sur les marchés de titres souverains, la Grèce a bénéficié en 2010 d’un plan de soutien sous forme de prêts bilatéraux des États membres de la zone euro. La France, pour sa part, a opéré quatre versements complémentaires en 2011 portant la dette de la Grèce envers la France à 11,4 milliards €, inscrite à l’actif du bilan de l’État en prêts et avances. Depuis mai 2010, dans le contexte de la mise en place du programme d’assistance financière à la Grèce, les fortes tensions financières observées en zone euro ont amené les chefs d’État et de Gouvernement de la zone à définir et à renforcer les instruments permettant d’assurer la stabilité financière de la zone. Le Fonds européen de stabilité financière (FESF) a été mis en place pour trois ans dès juin 2010, pour une capacité totale d’intervention de 440 milliards €. La France a apporté, dès 2010, sa garantie au FESF (plafond de garantie de 111 milliards €), puis augmenté cette garantie en 2011 (plafond relevé à 159 milliards €). Le FESF a été mobilisé au profit de l’Irlande en 2010 et du Portugal en 2011, conjointement avec une assistance financière du FMI. L’ensemble des garanties accordées est retracé dans les engagements hors bilan à hauteur de 7,3 milliards €. L’année 2011 a vu le lancement puis l’accélération des travaux pour la finalisation du Mécanisme Européen de Stabilité (MES). Destiné à préserver la stabilité financière en Europe, il a vocation à être permanent et à reposer, non pas sur les seules garanties des États, mais sur un capital effectivement constitué auquel la France contribuera à hauteur de 16,3 milliards € . La date d’entrée en vigueur du traité sur le MES, initialement prévue pour mi-2013, devrait être anticipée, l’objectif commun étant actuellement une entrée en vigueur au mois de juillet 2012 en remplacement du FESF.
 
 <!-- p. 13 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 13 -->
 
 - L’aggravation de la crise des dettes souveraines et l’instabilité corollaire des marchés financiers ont affecté le groupe Dexia et l’ont conduit à adopter un plan de restructuration. Pour accompagner cette restructuration, les États belge, luxembourgeois et français se sont engagés à lui accorder leur garantie. La mise en œuvre de ce plan de soutien à la banque DEXIA adopté début octobre 2011 se traduit dans les comptes de l’Etat par un engagement hors bilan de 16,8 milliards €.
 
@@ -285,7 +277,6 @@ L’ensemble de ces faits marquants reçoit sa traduction économique et financi
 L’exercice 2011 constitue la deuxième année de pleine application de la norme 14 du recueil des normes comptables de l’Etat visant notamment à assurer la comparabilité des états financiers à la fois dans le temps et avec ceux des autres entités. Les années 2010 et 2009 ont donc été retraitées des impacts des changements de méthodes comptables et des corrections d’erreurs intervenus en 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### BILAN 2011
 
@@ -325,7 +316,6 @@ L’exercice 2011 constitue la deuxième année de pleine application de la norm
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 15 -->
 
 #### 3. ÉLEMENTS D’APPRECIATION SUR LES FINANCES PUBLIQUES
 
@@ -389,7 +379,6 @@ L’exercice 2011 constitue la deuxième année de pleine application de la norm
 (1) Dette notifiée
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p016-t105 pages=16 -->
 | III. LA SITUATION BUDGETAIRE |
@@ -427,7 +416,6 @@ Les recettes fiscales nettes des R&D -en augmentation de 2 273 millions- € son
 S’agissant des comptes spéciaux, la réimputation au budget général de 735 millions € relatifs à des encaissements tardifs en 2011 de cotisation foncière des entreprises au titre de 2010 conduit à diminuer les recettes du compte d’avances aux collectivités locales. Ce reclassement est neutre sur le déficit.
 
 <!-- p. 17 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 17 -->
 
 ##### 1.4 La loi de finances rectificative n° 2011-1978 du 28 décembre 2011
 
@@ -471,7 +459,6 @@ Le total général des recettes y compris fonds de concours a été réajusté �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p018-t124 pages=18 -->
 - **Titre** : 2- ÉVOLUTION DES CREDITS
@@ -519,7 +506,6 @@ Les ouvertures de crédits supplémentaires ont porté sur un total de 1 863 mil
 Cette loi de finances rectificative a procédé d’une part, à l’extension de la garantie de l’Etat aux nouvelles modalités d’intervention du Fonds européen de stabilité financière, sans incidence budgétaire, et d’autre part, à une modification des hypothèses de croissance et d’inflation qui a eu pour effet de peser sur les charges de la dette, révisées à la hausse à hauteur de 1 438 millions € en AE et en CP. Par ailleurs, les R&D ont été majorés de 549 millions € en AE et en CP.
 
 <!-- p. 19 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 19 -->
 
 <!-- tableau id=p019-t124 pages=19 -->
 - **Unité** : (En millions €)
@@ -565,7 +551,6 @@ Cette loi a procédé à des ajustements de crédits en ouvertures et en annulat
 Les ouvertures de crédits supplémentaires ont porté sur un montant de 2 386 millions € en AE et 1 230 millions € en CP (dont 381 millions € de R&D en AE et en CP) sur le budget général et de 298 millions € en AE et 303 millions en CP sur les comptes spéciaux. Par ailleurs, le solde des comptes de commerce enregistre une réévaluation à la hausse de 343 millions € résultant principalement du report à 2012 d’une dépense de 310 millions € prévue sur le compte « Gestion des actifs de carbone ».
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Les annulations de crédits associées à cette loi de finances rectificative ont porté sur un montant total de 1 422 millions € en AE et de 1 478 millions € en CP.
 
@@ -603,7 +588,6 @@ Ces ouvertures ont été entièrement compensées par des annulations de crédit
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 21 -->
 
 <!-- tableau id=p021-t103 pages=21 -->
 | B - LES MESURES REGLEMENTAIRES |
@@ -625,7 +609,6 @@ Le projet de loi de règlement comporte diverses mesures d’ouvertures et d’a
 - en ce qui concerne les comptes spéciaux, une autorisation de découvert complémentaire de 7 568 millions € est demandée sur le FMI, compte usuellement non doté en loi de finances initiale. Les annulations de crédits s’élèvent à 8 395 millions € en AE et à 8 942 millions en CP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le tableau qui suit récapitule les modifications apportées aux lois de finances initiale et rectificatives par les mesures réglementaires et la loi de règlement. Le détail de ces mouvements ventilé entre le titre 2 « Dépenses de personnel » et les autres titres « Autres dépenses » est développé dans les annexes jointes à la loi de règlement conformément au 2° de l’article 54 de la LOLF.
 
@@ -665,7 +648,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 23 -->
 
 <!-- tableau id=p023-t216 pages=23 -->
 - **Titre** : RECTIFICATIVES PAR LES MESURES RÉGLEMENTAIRES ET LA LOI DE RÈGLEMENT
@@ -690,7 +672,6 @@ Le tableau qui suit récapitule les modifications apportées aux lois de finance
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. ANALYSE DE L’EXECUTION
 
@@ -715,7 +696,6 @@ Cette évolution recouvre : 1° une augmentation de 0,5 % du produit des recette
 3° Pour leur part, les fonds de concours et ADP (3,8 milliards €) enregistrent une progression de 22 % (3,1 milliards € en 2010).
 
 <!-- p. 25 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 25 -->
 
 <!-- tableau id=p025-t143 pages=25 -->
 - **Titre** : 1.2 Les recettes fiscales, hors R&D, s'établissent à 255 milliards € contre 253,6 milliards € en 2010 (+ 0,5 %).
@@ -747,7 +727,6 @@ Le montant des autres recettes fiscales nettes s'élève à 18,3 milliards € c
 Les recettes non fiscales s’élèvent à 16,4 milliards €, inférieures de 1,8 milliard € (- 9,8 %) à celles de 2010 (18,2 milliards €), globalement en ligne avec la prévision retenue en collectif de décembre (16,5 milliards €).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 Le produit des dividendes et recettes assimilées s’élève à 7,8 milliards €, de même niveau qu’en 2010 (7,9 milliards €). On relève notamment :
 
@@ -766,7 +745,6 @@ Le produit des dividendes et recettes assimilées s’élève à 7,8 milliards �
 - le prélèvement effectué sur les salaires des conservateurs des hypothèques (0,5 milliard €). 2 LES DÉPENSES 2.1 En 2011, la dépense a été contenue et respecte la double norme exprimée en volume et en valeur. Selon la norme de dépense « zéro volume » appréciée sur le périmètre élargi depuis 2008 aux prélèvements sur recettes (retraités en 2010 et 2011, des effets transitoires de la réforme de la taxe professionnelle), les dépenses nettes exécutées du budget général s’élèvent à 357,4 milliards €, soit 1,7 milliard € de moins que la norme en volume (359,1 milliards €). La norme en valeur des dépenses de l’État, c’est-à-dire hors charge de la dette et pensions, prévoyait le respect d’un plafond de 275,6 milliards € prévu par le collectif de décembre. Cette norme est respectée puisque les dépenses exécutées s’élèvent à 275,4 milliards €. Les dépenses nettes du budget général (291,2 milliards €) sont en baisse de 31,5 milliards € par rapport à celles de 2010 (- 9,8 %) en raison des dépenses d’investissements d’avenir et du plan de relance de l’économie constatées en 2010 (respectivement 32 milliards € et 5 milliards €), sans équivalent en 2011. A l’inverse, la charge de la dette a crû de près de 6 milliards € entre 2010 et 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 27 -->
 
 L’analyse en pourcentage de l’exécution totale des dépenses du budget général par mission (291,2 milliards € hors R&D) met en relief les dépenses suivantes :
 
@@ -813,7 +791,6 @@ supérieur
 8,7%
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### DEPENSES DU BUDGET GENERAL PAR TITRE
 
@@ -873,7 +850,6 @@ Le montant 2011 des dépenses de fonctionnement (46,2 milliards € sur le titre
 - les subventions pour charges de service public (24,9 milliards € en 2011 après 22,9 milliards € en 2010). Cette augmentation apparente est la conséquence des mesures de périmètre dues à la réforme des universités de la mission « Recherche et enseignement supérieur », et à la création courant 2010 des agences régionales de santé et l’extension en année pleine en 2011 de la réforme. Cette augmentation 2011 est partiellement compensée par la mise en œuvre en 2010 du plan d’investissement d’avenir.
 
 <!-- p. 29 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 29 -->
 
 - et les dépenses de fonctionnement de l’État (21,3 milliards € après 23,3 milliards € en 2010, soit - 8,6 %). Cette baisse apparente s’explique par la mise en œuvre en 2010 de la fin du plan de relance de l’économie et du plan exceptionnel d’investissements d’avenir.
 
@@ -912,7 +888,6 @@ territoriales qui atteignent 55,8 milliards € contre 85,3 milliards € en 201
 (18,2 milliards € au lieu de 17,6 milliards € en 2010).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 ##### C- LE SOLDE DES COMPTES SPÉCIAUX (HORS FMI) SE DEGRADE DU FAIT DES COMPTES DE CONCOURS FINANCIERS
 
@@ -945,7 +920,6 @@ En recettes, le montant de l’abondement du budget général passe de 40,5 mill
 Les comptes d’opérations monétaires sont en excédent de 1,5 milliard € imputable aux opérations réalisées avec le FMI. Hors FMI, ces comptes n’enregistrent aucune évolution significative.
 
 <!-- p. 31 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 31 -->
 
 ##### STRUCTURE DES SOLDES DES COMPTES SPECIAUX (HORS F.M.I.)
 
@@ -990,7 +964,6 @@ En 2011, le budget de l’État compte deux budgets annexes : « Contrôle et ex
 - d’une augmentation des dépenses de 1,2 % (1 818 millions € au lieu de 1 796 millions € en 2010).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 <!-- tableau id=p032-t128 pages=32 -->
 - **Titre** : E - LES EFFECTIFS
@@ -1064,7 +1037,6 @@ Schémas d'emplois réalisés en 2011 (ETP)
 - par les conséquences des suppressions d’emplois à hauteur de - 31 728 ETPT. Il s’agit de l’impact des 31 194 suppressions d’emplois réalisées en 2010 et des 32 005 suppressions d’emplois réalisées en 2011. Ces dernières sont légèrement supérieures aux 31 638 suppressions prévues en LFI. Par ailleurs, la consommation est nettement inférieure au plafond autorisé par le Parlement pour 2011 (ETPT). Tous les ministères ont respecté leur plafond. L’écart entre la consommation des emplois et le plafond d’emplois autorisé par le Parlement est analysé de manière détaillée, programme par programme, dans les rapports annuels de performances.
 
 <!-- p. 33 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 33 -->
 
 ## IV. LA SITUATION PATRIMONIALE
 
@@ -1129,7 +1101,6 @@ dettes financières dettes non financières autres passifs
 [^1]: 1 175 984 147 312 206 870
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS -->
 
 #### 2. LE COMPTE DE RESULTAT
 
@@ -1170,7 +1141,6 @@ Les produits régaliens nets sont composés essentiellement par des produits fis
 -le produit net de l’impôt sur le revenu qui passe de 47,7 milliards € en 2010 à 51,5 milliards € en 2011 (+ 8 %), du fait notamment d’une évolution favorable des revenus de 2010 et de la mise en place de diverses mesures fiscales en 2011 ;
 
 <!-- p. 35 -->
-<!-- entete-page: PROJET DE LOI DE REGLEMENT DES COMPTES ET RAPPORT DE GESTION POUR L’ANNEE 2011 EXPOSÉ GÉNÉRAL DES MOTIFS 35 -->
 
 -le produit net de la taxe sur la valeur ajoutée (TVA) présente un montant de 132,4 milliards € au lieu de 129,8 milliards € en 2010. Cette variation de + 2,5 milliards € (soit + 2 %) est le résultat d’une évolution marquée à la hausse des obligations fiscales (+ 5,4 milliards €) qui a compensé la forte augmentation du produit brut de TVA (+ 8,2 milliards €).
 
@@ -1195,19 +1165,16 @@ RÉSULTAT CHARGES NETTES PRODUITS RÉGALIENS NETS
 charges de fonctionnement nettes charges d'intervention nettes charges financières nettes produits régaliens nets résultat
 
 <!-- p. 37 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 37 -->
 
 ### RAPPEL DES DISPOSITIONS DE LA LOI ORGANIQUE N° 2001-692 DU 1ER AOUT 2001 RELATIVE AUX LOIS DE FINANCES
 
 Articles du projet de loi : Conformément à l’article 37 de la loi organique relative aux lois de finances du 1er août 2001, la loi de règlement : I – […] arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle : article 1er II – […] arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement : article 2 III – […] approuve le compte de résultat de l’exercice, établi à partir des ressources et des charges constatées dans les conditions prévues par l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que ses annexes : article 3 IV – Le cas échéant, la loi de règlement : 1° Ratifie les modifications apportées par décret d’avance aux crédits ouverts par la dernière loi de finances afférente à cette année : sans objet cette année ; 2° Ouvre, pour chaque programme ou dotation concerné, les crédits nécessaires pour régulariser les dépassements constatés résultant de circonstances de force majeure dûment justifiées et procède à l’annulation des crédits n’ayant été ni consommés ni reportés : articles 4 (budget général), 5 (budgets annexes), 6 (comptes spéciaux - comptes à crédits) ; 3° Majore, pour chaque compte spécial concerné, le montant du découvert autorisé au niveau du découvert constaté : article 6 (comptes spéciaux non dotés de crédits – comptes à découverts) ; 4° Arrête les soldes des comptes spéciaux non reportés sur l’exercice suivant : article 7 ; 5° Apure les profits et pertes survenus sur chaque compte spécial : sans objet cette année ; V – […] peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics : article 8. Annexes au projet de loi : L’article 54 de la LOLF établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général : développement des recettes du budget général ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et comportant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ; 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures : rapports annuels de performances ; 5 - Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° : comptes des recettes et dépenses des budgets annexes ; développement des opérations constatées aux comptes spéciaux ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performances ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, ainsi qu’une évaluation des engagements hors bilan de l’État. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice : compte général de l’État ; rapport de présentation.
 
 <!-- p. 39 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 39 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE
 
 <!-- p. 41 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 41 -->
 
 # PROJET DE LOI
 
@@ -1224,7 +1191,6 @@ Articles du projet de loi : Conformément à l’article 37 de la loi organique 
 Le présent projet de loi de règlement des comptes et rapport de gestion pour l’année 2011, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le Ministre de l’économie et des finances et le Ministre délégué, chargé du budget qui seront chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 43 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 43 -->
 
 #### Article 1er :
 
@@ -1277,12 +1243,10 @@ I – Le résultat budgétaire de l’État en 2011 est arrêté à la somme de 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Le I de l’article 37 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances dispose que « la loi de règlement arrête le montant définitif des recettes et des dépenses du budget auquel elle se rapporte, ainsi que le résultat budgétaire qui en découle ». Les résultats définitifs de l’exécution de la loi de finances de l’année 2011 présentés dans le présent article sont à rapprocher de l’article 81 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 45 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 45 -->
 
 #### Article 2 :
 
@@ -1318,12 +1282,10 @@ Le montant définitif des ressources et des charges de trésorerie ayant concour
 Exposé des motifs : Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement arrête le montant définitif des ressources et des charges de trésorerie ayant concouru à la réalisation de l’équilibre financier de l’année correspondante, présenté dans un tableau de financement. Tel est l’objet du présent article. Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace donc les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l'État. Le besoin de financement de l’Etat s’établit in fine à 188,6 milliards € en 2011, avec un impact en trésorerie du solde de la gestion 2011 évalué dans le tableau de financement à 93,1 milliards €. (Pour mémoire, les différences de périmètre entre les référentiels comptables et les données mobilisées pour construire le tableau de financement empêchent la comparaison directe entre l’impact en trésorerie du solde de la gestion issu du tableau de flux de trésorerie et le solde en gestion issu du tableau de financement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Du côté des ressources de financement, les émissions de titres à moyen et long terme, nettes des rachats, se sont établies à 183,4 milliards €. L’année 2011 a été marquée par la hausse des dépôts des correspondants (+ 12,4 milliards €). Cette hausse s’explique notamment par le rapatriement sur le compte du Trésor de disponibilités de plusieurs entités pour 5,5 milliards € dont la Coface et le Fonds stratégique d’investissement (FSI), par la poursuite du rapatriement sur le compte du Trésor de sommes placées auparavant par des entités publiques en OPCVM (1,9 milliards €), par la hausse des dépôts des collectivités locales (4,3 milliards €) et par l’augmentation des dépôts des banques centrales africaines (2 milliards €). Par ailleurs, les autres ressources de trésorerie ont atteint 6,1 milliards €, dont l’essentiel provient de la compensation de la provision pour charges d’indexation qui ne donne lieu à aucun décaissement (4 milliards €) ; des primes et décotes à l’émission et au rachat (1,7 milliards €) et le solde est imputable aux indexations à l’émission (0,4 milliard €). Le solde du compte en fin d’année a quant à lui augmenté de 3,9 milliards €, en raison notamment d’un solde budgétaire meilleur qu’anticipé. En conséquence de ces éléments, l’encours de titres à court terme a pu être réduit de 9,3 milliards € en 2011. Au final, l’augmentation de la dette à plus d’un an, appréciée en fin d’année s’est établie à 88,5 milliards €, en deçà du plafond de 89,2 milliards € fixé par la loi n°2011-1978 du 28 décembre 2011 de finances rectificative pour 2011.
 
 <!-- p. 47 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 47 -->
 
 #### Article 3
 
@@ -1340,7 +1302,6 @@ Charges nettes
 2
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Produits régaliens nets
 
@@ -1351,7 +1312,6 @@ II. – Le résultat comptable de l’exercice 2011 est affecté au bilan à la 
 3
 
 <!-- p. 49 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 49 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1416,7 +1376,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2011 est appr
 6
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Conformément au III de l’article 37 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, la loi de règlement approuve le compte de résultat de l’exercice établi à partir des ressources et des charges constatées dans les conditions prévues à l’article 30. Elle affecte au bilan le résultat comptable de l’exercice et approuve le bilan après affectation ainsi que l’annexe. La présentation du compte de résultat qui regroupe la totalité des charges et des produits d’un exercice comptable est scindée en trois tableaux :
 
@@ -1429,7 +1388,6 @@ Exposé des motifs : Conformément au III de l’article 37 de la loi organique 
 - l’actif qui recense les éléments du patrimoine ayant une valeur positive pour l’État : actif immobilisé, actif circulant, trésorerie… - le passif constitué des obligations à l’égard des tiers qui existent à la date de clôture : dettes financières, dettes non financières, provisions pour risques et charges, trésorerie passive… En outre, le tableau de la situation nette présente deux particularités. Il isole le poste « trésorerie » à l’actif et au passif et il comporte un poste « situation nette » qui ne peut pas être rapproché des capitaux propres d’une entreprise puisqu’il ne comporte ni capital initial ni équivalent de ce dernier. Le compte de résultat et le bilan font l’objet d’analyses détaillées dans le compte général de l’État annexé à la présente loi et dans le rapport de présentation qui l’accompagne. Le compte général de l’État, défini au 7° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, comprend des états financiers dont les données antérieures sont retraitées des changements de méthodes comptables et de corrections d’erreurs intervenus pendant l’exercice afin d’assurer leur comparabilité.
 
 <!-- p. 51 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 51 -->
 
 #### Article 4
 
@@ -1592,7 +1550,6 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 55 -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2011 est arrêté par mission et programme aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -1670,10 +1627,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 57 -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p058-t103 pages=58-59 -->
 | Désignation des missions et des programmes |  | Dépenses (en euros) |  | Ajustements de la loi de règlement › Ouvertures de crédits complémentaires › (en euros) | Ajustements de la loi de règlement › Annulations de crédits non consommés et non reportés (en euros) |
@@ -1741,10 +1696,8 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 59 -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : Les mouvements de crédits afférents à la fongibilité asymétrique sont désormais intégrés depuis 2008 dans les mouvements de crédits de l’année (le détail de ces mouvements, ventilés entre titre de personnel et autres titres, est développé dans l’annexe « Développement des crédits ouverts et des dépenses constatées au budget général » jointe à la présente loi, conformément au 2° de l’article 54 de loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances). Dès lors, les montants d’ouvertures et d’annulations complémentaires présentés en loi de règlement sont « nettés » des mouvements liés à la fongibilité asymétrique. Il est rappelé que ces mouvements consistent en une annulation sur le titre 2 (dépenses de personnel) et une ouverture sur les autres titres (autres dépenses). Outre le dépassement de centimes (0,36 €) relevé sur la mission « Solidarité, insertion et égalité des chances » et justifié par le fait que les dépenses sont arrêtées en centimes tandis que les crédits le sont en euros, l’ouverture de crédits de paiement complémentaires s’explique comme suit :
 
@@ -1758,7 +1711,6 @@ Exposé des motifs : Les mouvements de crédits afférents à la fongibilité as
 La présente loi contient des données relatives aux autorisations d'engagement consommées durant l'année qui peuvent différer de celles contenues dans les rapports annuels de performance. Le montant figurant dans la loi de règlement retrace en effet le montant global des AE consommées, minoré des retraits d'engagement sur années antérieures. Les rapports annuels de performance détaillent le montant des AE consommés par action et sous-action. Or, ce niveau d'exécution n'existait pas préalablement au 1er janvier 2006. Il n'a donc par construction pas été possible d'imputer rétrospectivement ces retraits d'engagement, que ce soit par destination (action et sous action) ou par nature (titre et catégorie). Il en résulte mécaniquement un écart entre le montant global des AE consommées figurant dans la loi de règlement et le montant des AE consommées par programme, action et sous action présentées dans les rapports annuels de performance annexés à la présente loi.
 
 <!-- p. 61 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 61 -->
 
 #### Article 5
 
@@ -1797,7 +1749,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2011 sont
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs : L’origine des ouvertures complémentaires par programme est détaillée ci-dessous. En ce qui concerne les budgets annexes et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
@@ -1813,7 +1764,6 @@ Exposé des motifs : L’origine des ouvertures complémentaires par programme e
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 63 -->
 
 #### Article 6
 
@@ -1904,10 +1854,8 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 65 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 65 -->
 
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2012 sont arrêtés, au 31 décembre 2011, par mission et programme aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -1989,10 +1937,8 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 <!-- p. 67 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 67 -->
 
 <!-- tableau id=p067-t103 pages=67 -->
 |  | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorationsdu découvert › (en euros) |
@@ -2018,7 +1964,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2012 sont arrêtés, à la date du 31 décembre 2011, aux sommes ci-après :
 
@@ -2072,7 +2017,6 @@ IV. Les soldes arrêtés au III sont reportés à la gestion 2012 à l’excepti
 -d’un solde débiteur global de 638 659 885,32 € concernant les comptes de concours financiers suivants : « Prêts à des Etats étrangers » (637 926 885,32 €) et « Prêts et avances à des particuliers ou à des organismes privés » (733 000,00 €) ; - d’un solde débiteur de 1 793 478,89 € relatif au compte de commerce « Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes» ; - d’un solde débiteur de 7 876 235,13 € afférent au compte d’opérations monétaires « Pertes et bénéfices de change ».
 
 <!-- p. 69 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 69 -->
 
 <!-- tableau id=p069-t091 pages=69 -->
 - **Titre** : Exposé des motifs : Outre le dépassement de 0,01 € relevé sur les comptes d’affectation spéciale et justifié par le fait que les dépenses sont exprimées en centimes alors que les crédits le sont en euros, l’origine des ouvertures complémentaires est détaillée ci-dessous.
@@ -2089,7 +2033,6 @@ Le solde débiteur relatif aux comptes de concours financiers s’élevant à 63
 - 637 926 885,32 € concernant le compte de concours financiers « Prêts à des États étrangers » correspondent aux montants des échéances en capital de l’année 2011 au titre des remises de dettes aux pays étrangers. Le développement desdites remises de dettes, détaillées par pays, en capital et en intérêts capitalisés, fait l’objet de l’annexe jointe au présent projet de loi et retracée dans le développement des opérations constatées aux comptes spéciaux. Elles sont ventilées comme suit : a) accords termes de Naples, de Lyon et de Cologne : 529 550 513,26 € b) accords de Yaoundé : 68 219 388,36 € c) contrats de désendettement et de développement : 34 828 848,73 € d) conversion de dettes : 5 328 134,97 € TOTAL : 637 926 885,32 € - 733 000 € concernant le compte de concours financiers « Prêts et avances à des particuliers ou à des organismes privés » au titre d’admissions en non valeur et de remises gracieuses. Le solde débiteur de 1 793 478,89 € concernant le compte de commerce « Lancement de certains matériels aéronautiques et de certains matériels d’armement complexes» correspond à des pertes sur avances remboursables sous conditions et à des admissions en non valeur. Enfin, le solde débiteur de 7 876 235,13 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change » est soldé au 31 décembre de chaque année en application de l’article 20 de la loi n°49-310 du 8 mars 1949 relative aux comptes spéciaux du Trésor et n’est donc pas repris en balance d’entrée. Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° de l’article 54 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « le montant définitif des recettes et des dépenses constatées, des crédits ouverts, ainsi que les modifications de crédits demandés » font l’objet de l’annexe explicative jointe à la présente loi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE -->
 
 #### Article 7
 
@@ -2123,7 +2066,6 @@ Cette dernière prévoyait en effet le transfert progressif, jusqu’au 1er janv
 Conformément au 4° du IV de l’article 37 de la loi organique relative aux lois de finances, le présent article arrête le solde du compte « Opérations industrielles et commerciales des directions départementales et régionales de l’Équipement» à un montant de 20 658 747,45 € apuré par la présente loi.
 
 <!-- p. 71 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSÉ DES MOTIFS PAR ARTICLE 71 -->
 
 #### Article 8
 
@@ -2148,6 +2090,5 @@ Exposé des motifs : Dans la continuité de l'article 151 de la loi de finances 
 - l'article L.5211-1 du code de la défense dans la mesure où il fait référence aux lois de 1948 et 1955. Aux termes de l’article 37-V de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, « la loi de règlement peut également comporter toutes dispositions relatives à l’information et au contrôle du Parlement sur la gestion des finances publiques, ainsi qu’à la comptabilité de l’État et au régime de la responsabilité pécuniaire des agents des services publics ». L’abrogation proposée s’inscrit dans le cadre de cet article. Enfin, l'intitulé du chapitre I du titre I du livre II de la cinquième partie du code de la défense est remplacé par l’intitulé "Avances de trésorerie" afin de tenir compte de la réforme opérée.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2011 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Fait à Paris, le  22 juin 2012 M. Jean-Marc AYRAULT PAR LE PREMIER MINISTRE : Le Ministre de l’Économie et des Finances M. Pierre MOSCOVICI Le Ministre délégué, chargé du Budget M. Jérôme CAHUZAC

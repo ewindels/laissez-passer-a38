@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -154,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Administration générale et territoriale de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -179,7 +177,6 @@ Les préfectures et des sous-préfectures ont néanmoins dû faire face à deux 
 Cette année marque enfin une étape supplémentaire dans l’investissement au bénéfice des agents de l’ATE, avec, d’une part, la poursuite des opérations immobilières rendues nécessaires par la création des SGCD, DREETS et DDETS et financées par le plan de relance et, d’autre part, un nouveau renforcement du parc informatique nomade de l’ATE, qui compte désormais près de 55 000 ordinateurs portables équipant trois quart des agents de l’ATE.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Administration générale et territoriale de l'État Mission 9 -->
 
 ##### Le programme 232 « Vie politique »
 
@@ -202,7 +199,6 @@ En outre, le programme veille à la modernisation et à l’amélioration de l�
 L’année 2022 a également été marquée par la poursuite du déploiement du nouveau système d’information des achats de l’État, APPACH, qui entraîne des conséquences importantes dans les méthodes de travail des acteurs de l’achat public au sein du ministère de l’Intérieur et des Outre-mer, que ce soit en administration centrale ou déconcentrée.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 La priorité en matière de systèmes d’information a été donnée à la poursuite de l’un des quatre objectifs du plan de transformation numérique du ministère de l’Intérieur et des Outre-mer : organiser une fonction numérique forte. La DNUM a poursuivi la consolidation d’une gouvernance et d’un pilotage du numérique toujours plus efficients.
 
@@ -241,7 +237,6 @@ Le décret du 23 mars 2022 a transféré 219,5 M€ en AE et 217,6 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Administration générale et territoriale de l'État Mission 11 -->
 
 ##### OBJECTIF 2 : Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres (P354)
 
@@ -298,7 +293,6 @@ Le décret du 23 mars 2022 a transféré 219,5 M€ en AE et 217,6 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 <!-- tableau id=p012-t161 pages=12 -->
 - **Titre** : Indicateur 4.4 : Optimisation de l'occupation de l'immobilier de bureau (P354)
@@ -336,7 +330,6 @@ Le décret du 23 mars 2022 a transféré 219,5 M€ en AE et 217,6 M€ en CP 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Administration générale et territoriale de l'État Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -377,7 +370,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -429,7 +421,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Administration générale et territoriale de l'État Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -495,7 +486,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 17 -->
 
@@ -504,7 +494,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 354 : Administration territoriale de l'État
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale de l'État Programme n° 354 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -535,7 +524,6 @@ Les renforts habituellement octroyés tant aux services en charge de l’immigra
 Cette année marque enfin une étape supplémentaire dans l’investissement au bénéfice des agents de l’ATE, avec, d’une part, la poursuite des opérations immobilières rendues nécessaires par la création des SGCD, DREETS et DDETS et financées par le plan de relance et, d’autre part, un nouveau renforcement du parc informatique nomade de l’ATE, qui compte désormais près de 55 000 ordinateurs portables équipant trois quart des agents.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Administration territoriale de l'État Bilan stratégique Programme n° 354 19 -->
 
 ##### * *
 
@@ -588,7 +576,6 @@ S’agissant de la performance des services de l’ATE, les résultats obtenus s
 ##### INDICATEUR 5.1 : Taux de féminisation dans les primo-nominations
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -641,7 +628,6 @@ Mode de calcul  : cet indicateur mesure le respect de la programmation annuelle
 Les ERP soumis à obligation de contrôle sont les ERP de 1re, 2e, 3e et 4e catégories, ainsi que les locaux à sommeil de 5e catégorie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 21 -->
 
 Sont comptabilisés au numérateur les ERP et les IGH soumis à obligation de contrôle ayant fait l’objet d’une visite périodique obligatoire au cours de l’année.
 
@@ -684,7 +670,6 @@ Le coût moyen d’un litige en contentieux des étrangers diminue légèrement 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -737,7 +722,6 @@ Le résultat de l’indicateur est la moyenne pondérée des résultats départe
 Le délai de référence, de 12 jours pour les passeports biométriques et 15 jours pour les CNI, correspond à un niveau de qualité jugé satisfaisant pour les usagers.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 23 -->
 
 Le délai moyen d’instruction d’une demande de passeport biométrique est de 18 jours en 2022 (source ANTS), soit 6 jours de plus que la cible du PAP. Pour une demande de CNI, il est de 21 jours (source ANTS), soit 6 jours de plus que la cible du PAP.
 
@@ -783,7 +767,6 @@ Mode de calcul :
 Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les résultats nationaux de ces deux sous-indicateurs correspondent à la moyenne des résultats départementaux pondérée par leur volumétrie respective.
 
@@ -834,7 +817,6 @@ Pour 2022, le taux de contrôle des actes budgétaires réalisé par les préfec
 Depuis 2020, on assiste à une hausse des actes reçus en préfectures. Alors qu’en 2021, les préfectures recevaient 290 834 actes budgétaires, en 2022, ce nombre s’élevait à 317 375 actes budgétaires soit une hausse de 9 %. En 2021, cela représentait en volume d’actes contrôlés 167 721 actes budgétaires contre 180 688 actes budgétaires en
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 25 -->
 
 \2022. A ce titre, bien que le taux de contrôle a baissé en 2022, les préfectures ont contrôlé plus d’actes budgétaires alors que dans le même temps, les services affectés au contrôle budgétaire comptabilisaient moins d’ ETPT. Ainsi, entre 2021 et 2022, on en dénombrait 39 en moins sur la mission.
 
@@ -883,7 +865,6 @@ Cet indicateur est calculé au niveau de l’administration centrale (par la DMA
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -954,7 +935,6 @@ A partir de 2021, afin de tenir compte de la création des SGC, il a été reten
 - nombre d’ ETPT annuels compris dans le plafond d’emplois (programme 354) du périmètre des réseaux de préfectures et sous-préfectures, hors emplois DATE, membres du corps préfectoral et chargés de mission SGAR qui sont gérés par l’administration centrale à ce jour. Sont pris en compte la métropole, les DROM et les COM.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 27 -->
 
 - nombre d’ ETPT annuels de niveau départemental en DDI relevant du soutien d’un SGC-D en métropole et nombre d’ ETPT annuels de niveau régional en DR relevant du soutien d’un SGC dans les DROM ou des services de l’État en Guyane b) - Les effectifs gérants (soutenants) :
 
@@ -1028,7 +1008,6 @@ La méthode repose sur une pondération des sites en fonction de leur importance
 Sources des données   : synthèse réalisée par la DMATES/SDATE d’après les données déclaratives communiquées par les SGAR (hors outre-mer)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul  : les résultats sont obtenus à partir du quotient suivant :
 
@@ -1077,7 +1056,6 @@ Le ratio 2022 s’établit à 494 €, soit une baisse de près de 48 % par ra
 Cette dégradation de l’indicateur s’explique par un niveau moins élevé des dépenses bureautiques en 2022 (dénominateur). En effet, après le niveau exceptionnel constaté sur ce type de dépenses en 2021, lié à l’effort réalisé en vue de doter tous les agents de postes de travail leur permettant d’exercer leurs fonctions en télétravail conformément à l’objectif gouvernemental assigné au CITP du 5 février 2021, 2022 a constitué l’année d’achèvement de cette vague massive d’équipement en poste nomades. Dans le même temps, le niveau des effectifs (dénominateur) est resté stable d’une année à l’autre (73 997 agents en 2022 contre 74 007 en 2021).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 29 -->
 
 La dégradation de l’indicateur est plus modérée dès lors que sont neutralisées les dépenses liées aux achats de portables (16,5 M€). Ainsi, le ratio 2021 « retraité » s’établit à 527 € par comparaison aux 494 € constatés en 2022.
 
@@ -1112,7 +1090,6 @@ L’indicateur de multi-occupation immobilière a pour objet de valoriser les ef
 Après plusieurs années de progression, l’indicateur s’est stabilisé en 2020 et 2021 du fait principalement des conséquences de la crise sanitaire sur les opérations de mutualisation immobilière projetées, la mise en œuvre des secrétariats généraux communs départements ayant notamment été décalée du 1er juin 2020 au 1er janvier 2021.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLR 2022 -->
 
 La reprise de ces opérations de regroupements, et notamment de celles induites par la mise en œuvre des réformes de l’OTE, a conduit à l’atteinte d’un taux de mutualisation de 42 % en 2022, soit 3 points de plus que la cible atteinte en 2021.
 
@@ -1149,12 +1126,10 @@ La part des primo-nominations féminines en 2022 est en hausse par rapport à l�
 Malgré la tendance constatée en 2022 pour les emplois de préfets et DAC, ces résultats sont le fruit d’une politique volontariste du ministère de l’Intérieur et des Outre-mer de promouvoir l’accès des femmes aux emplois d’encadrement supérieur. Plusieurs leviers peuvent à ce titre être soulignés : accompagnements spécifiques dans le cadre du cycle de formation Ariane, circulaire d’identification des hauts potentiels féminins susceptibles de pouvoir exercer des fonctions de préfète ou de sous-préfète, étude sur les parcours des femmes au ministère de l’Intérieur, séminaire de promotion des métiers préfectoraux auprès des publics féminins, efforts d’amélioration de la conciliation entre les temps de vie professionnels et personnels.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 31 -->
 
 Outre les primo-nominations, la part des femmes dans les emplois de préfet et de sous-préfet progresse depuis plusieurs années pour atteindre respectivement 34 % et 39 % en 2022 (29 % et 36 % en 2021).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1209,7 +1184,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Administration territoriale de l'État Programme n° 354 33 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1235,7 +1209,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale de l'État Programme n° 354 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p034-t178 pages=34 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1292,7 +1265,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Administration territoriale de l'État Programme n° 354 35 -->
 
 <!-- tableau id=p035-t404 pages=35 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1327,7 +1299,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale de l'État Programme n° 354 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p036-t296 pages=36 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -1365,7 +1336,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Administration territoriale de l'État Programme n° 354 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1416,7 +1386,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale de l'État Programme n° 354 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p038-t136 pages=38 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1437,7 +1406,6 @@ Outre les primo-nominations, la part des femmes dans les emplois de préfet et d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 39 -->
 
 ## Justification au premier euro
 
@@ -1484,7 +1452,6 @@ Les crédits hors titre 2 ont été minorés de 2 207 473 € en LFI (amendem
 Les crédits en titre 2 ont été majorés de 165 000 € en LFI (amendement permettant le recrutement d’un 23e directeur de projet-expert de haut niveau afin d’accompagner les préfets dans le cadre de la mise en œuvre territoriale des politiques publiques, et conformément à l’engagement pris lors du 6 e comité interministériel de la transformation publique de juillet 2021).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1533,7 +1500,6 @@ Transferts entrants à hauteur de 23,8 M€ en AE et 24,7 M€ en CP , répartis
 - 25 750 € destinés au financement du fonctionnement courant des directions régionales aux droits des femmes et à l’égalité (DRDFE) des cinq départements ultramarins, en provenance du programme 137.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 41 -->
 
 Transferts sortants à hauteur de 8 297 593 € en AE et en CP , répartis ainsi :
 
@@ -1588,7 +1554,6 @@ Au titre des décrets de virement et de transfert entrant, le programme a béné
 - 144 576 € dont 97 805 € hors CAS destiné au financement de la masse salariale des agents participant à la gestion de la Cité administrative de Saint-Severs ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 - 1 293 996 € hors CAS destinés à la compensation de la prise en charge par le programme 354 de la hausse de l’indemnité de sujétions spéciales des agents transférés au sein des SGC-D en 2021 et dont la décision relevait du ministère de la transition écologique au titre de la campagne d’évaluation de l’année 2021 ;
 
@@ -1633,7 +1598,6 @@ Les crédits hors-titre 2 ont été abondés des crédits de fonds de concours (
 - FDC 671 « Participations du FEDER aux dépenses de fonctionnement d’assistance technique - Hors titre 2 » à hauteur de 2 774 423 € en AE et 2 871 106 € en CP ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 43 -->
 
 - FDC 138 « Participation de l’ANTS aux dépenses supportées par l’administration territoriale pour la production des titres sécurisés » à hauteur de 8 730 561 € en AE et CP s’agissant de la production et de l’acheminement de la carte nationale d’identité ;
 
@@ -1688,7 +1652,6 @@ Les crédits hors-titre 2 ont été abondés des crédits de fonds de concours (
 - ADP 633 « Produits des cessions de biens mobiliers - outre-mer et étranger » à hauteur de 170 955 € en AE et CP ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 - ADP 859 « Redevances perçues à l’occasion de l’exploitation du bac « La Gabrielle » et en rémunération des prestations fournies en outre-mer » à hauteur de 320 896 € en AE et CP ;
 
@@ -1737,7 +1700,6 @@ La mise en réserve des crédits appliquée en 2022 au programme « Administrat
 Hors titre 2, la LFR n° 2022-1530 du 8 décembre 2022 a annulé les crédits de la réserve de précaution à hauteur de 16,49 M€ en AE et 14,42 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 45 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1785,7 +1747,6 @@ Le responsable de programme 354 a par ailleurs été autorisé à dépasser son 
 - 97 ETPT afin de permettre aux services en charge des étrangers de répondre à la crise ukrainienne et notamment au titre de la délivrance des autorisations provisoires de séjour (APS) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 - 85 ETPT afin de répondre à l’augmentation des délais de délivrance des titres d’identité et de voyage (cartes nationales d’identité et passeports) au sein des centres d’expertise et de ressources titres.
 
@@ -1818,7 +1779,6 @@ Le nombre d’entrées par voie de concours diminue entre 2021 (866) et 2022 (56
 En termes de sorties, si le nombre de départs en retraite se stabilise (1 124 contre 1 106 en 2021), le nombre de départs par voie de mobilités augmente (+101).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 47 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1876,7 +1836,6 @@ Les services régionaux représentent 3,32 % des effectifs du programme et regr
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 Le responsable de programme a souhaité s’engager dans une démarche de chaînage vertueux à partir des données exécutées et présentées en RAP 2021. Cette méthodologie n’était pas encore appliquée au moment des travaux préparatoires au projet de loi de finances 2022. Les écarts présentés et concentrés sur les actions 2 et 4, rendent compte de ces méthodologies différenciées et ont été identifiés dans les mêmes proportions entre le PAP 2021 et le RAP 2021.
 
@@ -1903,7 +1862,6 @@ L’action 6 ne porte ni emplois ni dépenses de personnel.
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 49 -->
 
 Au 31 décembre 2022, deuxième année de mise en œuvre du plan « 10 000 jeunes », le nombre d’apprentis présents est de 630 au sein du programme 354. La progression des dépenses de titre 2 entre 2021 et 2022 (+3,29 M€) s’explique par l’extension en année pleine des 325 recrutements supplémentaires mis en œuvre en cours d’année 2021 au titre de ce plan.
 
@@ -1946,7 +1904,6 @@ Enfin, la sur-exécution sur la catégorie 23 s’explique par la non ventilatio
 Le montant de l’allocation pour le retour à l’emploi exécuté au titre de l’année 2022 est de 7,7 M  € pour 9 913 bénéficiaires.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t149 pages=50 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2006,7 +1963,6 @@ L’exécution de la masse salariale hors CAS Pensions est composée, d’une pa
 - Un GVT solde de 4,47 M€, dont 16,19 M€ de GVT positif (1,17 % de la masse salariale) et -11,72 M€ de GVT négatif.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 51 -->
 
 - Au titre des dépenses non liées à l’évolution des emplois :
 
@@ -2051,7 +2007,6 @@ En ce qui concerne les coûts moyens entrants des hauts fonctionnaires, une dimi
 L’évolution des coûts moyens de sorties semble suivre une trajectoire normale.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p052-t164 pages=52 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2100,7 +2055,6 @@ Les autres mesures indemnitaires prévues en LFI 2022 ont été exécutées à h
 - L’indemnité temporaire de mobilité (0,06 M€ exécutés contre une prévision de 0,23 M€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 53 -->
 
 <!-- tableau id=p053-t161 pages=53 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2125,7 +2079,6 @@ Les crédits d’action sociale concernent :
 Après deux années atypiques, l’année 2022 peut être considérée comme une année de référence. L’ensemble des activités de l’action sociale ont connu une évolution à la hausse, à l’exception des dépenses relatives à l’harmonisation des subventions de restauration collective concernant les directions régionales qui ont continué à être exécutées sur le programme 354 avant leur transfert en gestion définitif vers le programme 216 en 2023, à l’instar de celles concernant les directions interministérielles départementales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p054-t164 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2159,7 +2112,6 @@ Après deux années atypiques, l’année 2022 peut être considérée comme une
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 55 -->
 
 Le montant des CP hors titre 2 consommés en 2022 s’élève à 579,6 M€ dont 262,5 M€ sur des engagements antérieurs.
 
@@ -2168,7 +2120,6 @@ Le montant des CP nécessaires aux engagements restant à couvrir au 31 décembr
 Le montant des CP nécessaires après 2023 (inclus) pour couvrir les engagements non couverts au 31 décembre 2022 s’élève à 338,9 M€, principalement sur la brique « immobilier de l’occupant » à hauteur de 147,3 M€ et et sur la brique « fonctionnement courant » à hauteur de 153,5 M€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2214,7 +2165,6 @@ Les dépenses de titre 2 se décomposent de la manière suivante :
 - la consommation des dépenses sur les prestations sociales et allocations diverses s’élève à 1,7 M€, soit +0,4 M€ (+35 %) par rapport à la prévision en LFI. Cette augmentation est due à la mise en œuvre de la protection sociale complémentaire - non ventilée en LFI 2022 sur la catégorie 23.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 57 -->
 
 Les hausses constatées sur les 2 catégories de dépenses sont principalement dues à la revalorisation du point d’indice et aux mesures interministérielles (convergence indemnitaire des personnels A et B administratifs, révision des grilles des agents de catégorie C…).
 
@@ -2246,7 +2196,6 @@ En gestion, les crédits de l’action 02 ont bénéficié, au-delà des crédit
 Après retraitement de dépenses incorrectement imputées, cette consommation s’élève à 27,01 M€ en AE et 27,63 M€ en CP. La sous-consommation s’explique principalement par la fin de la production de la CNI.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p058-t172 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2291,7 +2240,6 @@ L’exécution de ces crédits s’élève à 27,01 M€ en AE et 27,63 M€ e
 -25,57 M€ AE/CP au titre de l’ADP n° 2-2-632 relative à la redevance SIV (imputée par erreur en titre 6).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 59 -->
 
 <!-- tableau id=p059-t161 pages=59 -->
 - **Titre** : ACTION 03 – Contrôle de légalité et conseil aux collectivités territoriales
@@ -2337,7 +2285,6 @@ Les éléments de dépense en masse salariale par nature se décomposent ainsi 
 - des dépenses de prestations sociales et allocations diverses pour un montant de +1,28 M€, soit (+34,7 %).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 Au titre des prestations sociales et allocations, l’évolution constatée s’explique par la mise en œuvre de la cotisation de protection sociale complémentaire (PSC), non ventilée en catégorie 23 au titre de la LFI 2022.
 
@@ -2377,7 +2324,6 @@ L’action 04 ne porte aucun crédit hors titre 2. Le montant indiqué correspon
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 61 -->
 
 ###### Dépenses de titre 2
 
@@ -2417,7 +2363,6 @@ Au total, l’action 05 supporte les moyens de fonctionnement courant de près d
 Ces dépenses s’entendent comme les moyens nécessaires au bon fonctionnement des services, dont notamment les dépenses relatives aux parcs informatique et automobile. Elles intègrent également les frais d’organisation et de communication de manifestations publiques. Ces moyens concourent à la réalisation des politiques publiques ministérielles mises en œuvre par les services déconcentrés de l’État. A contrario, l’action 05 ne porte pas les crédits spécifiques liés aux missions techniques des services.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 Les crédits hors-titre 2 de l’action 05 votés en LFI s’élèvent à 227,86 M€ en AE et 220,79 M€ en CP, hors prévisions de fonds de concours et attributions de produit. Ces crédits ont évolué suite aux mouvements suivants :
 
@@ -2472,7 +2417,6 @@ Les crédits hors-titre 2 de l’action 05 votés en LFI s’élèvent à 227,86
 La consommation des crédits de l’action 05 s’établit à 237,83 M€ en AE et 236,97 M€ en CP. Après retraitement de dépenses incorrectement imputées, cette consommation s’élève à 234,23 M€ en AE et 233,05 M€ en CP.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 63 -->
 
 <!-- tableau id=p063-t152 pages=63 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2521,7 +2465,6 @@ Les éléments de la dépense par nature sur l’action 5 du titre 2 se décompo
 - pour les cotisations et contributions sociales, l’exécution des dépenses de personnel s’élève à 161 M€, en baisse de – 5,5 M€ (soit -3,41 %) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 - enfin, pour les prestations sociales et allocations diverses la consommation des dépenses de personnel s’élève à 4,3 M€, soit une augmentation de 1 M€ (+32 %).
 
@@ -2550,7 +2493,6 @@ La consommation crédits de titre 5 de l’action 05 s’élèvent à 14,23 M�
 Après retraitement de dépenses incorrectement imputées, cette consommation s’élève à 21,56 M€ en AE et 22,27 M€ en CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 65 -->
 
 Les dépenses informatiques restent élevées, très supérieures aux prévisions LFI, traduisant la poursuite des investissements destinés à répondre à l’accélération des besoins en matière de travail à distance, en particulier l’acquisition de PC portables (cf. supra).
 
@@ -2590,7 +2532,6 @@ Les crédits hors-titre 2 de l’action 06 votés en LFI s’élèvent 347,42 M
 - au titre de la réserve de précaution : -5,28 M€ en AE et -2,98 M€ en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 La consommation des crédits de l’action 06 s’établit à 303,8 M€ en AE et 314,2 M€ en CP. Après retraitement de dépenses incorrectement imputées, cette consommation s’élève à 306,8 M€ en AE et 318,7 M€ en CP. La sous-consommation en AE s’explique par la réserve prudentielle conservée au niveau du programme et destinée à la couverture des engagements pluriannuels.
 
@@ -2637,7 +2578,6 @@ Au titre de l’État occupant, le périmètre immobilier soutenu est celui de l
 - 73 directions régionales du champ de l’administration territoriale de l’État, dont 20 en départements-régions d’outre-mer ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 67 -->
 
 - 28 services de l’éducation nationale installés en cité administrative, dans des locaux communs avec les précédents services.
 
@@ -2682,7 +2622,6 @@ La consommation des crédits de l’occupant de l’action 06 s’élèvent à 2
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 Plusieurs postes de dépenses présentent un niveau de consommation en décalage par rapport aux prévisions retenues en LFI :
 
@@ -2729,7 +2668,6 @@ La consommation des crédits du propriétaire de l’action 06 s’élèvent à 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 69 -->
 
 De manière consolidée, les dépenses immobilières de l’État propriétaire ont connu un surcoût de 7 %, soit 3,92 M€ CP par rapport aux prévisions retenues en LFI.
 
@@ -2764,7 +2702,6 @@ En outre, au-delà de la hausse des coûts (matières premières, énergie …) 
 - Les travaux de restructuration de la préfecture de Haute-Corse connaissent également du retard. Les travaux de clos et de couvert devaient être livrés en juillet 2023. 1,3 M€ en AE ont été affectées, 0,6 M€ d’AE engagées et 0,9 de CP consommés. L’année 2023 sera consacrée notamment à l’achèvement de ces travaux.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 - Dans le cadre des travaux de rénovation de la sous-préfecture de Draguignan, une expertise structure a été diligentée. 245 k€ AE et 66 k€ CP ont été mobilisés dès 2022 afin de lancer cette expertise qui se poursuivra en 2023 pour un montant d’1,2 M€ en AE et 0,5 M€ en CP.
 
@@ -2777,7 +2714,6 @@ Ces activités financent indistinctement différentes dotations :
 - Des dotations nationales, au titre de projets spécifiques, pour financer des travaux du propriétaire, parfois au-delà du seul périmètre préfectoral. Tel est le cas des crédits du plan de relance utilisés pour des compléments sur les chantiers des cités administratives (P348) ou de rénovations énergétiques (P362). Ces crédits ont notamment été mobilisés sur des dépenses immobilières du propriétaire afin de poursuivre les actions de regroupement des services induites par la réforme de l’organisation territoriale de l’État.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Administration territoriale de l'État Programme n° 354 71 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2803,7 +2739,6 @@ Le programme 354 ne verse pas de subvention pour charges de service public à l�
 Le montant des transferts au profit de l’ANTS correspond à la redevance acheminement associée au certificat d’immatriculation dont le circuit via fonds de concours doit être prochainement révisé. Au moment du PLF 2022, la projection s’est appuyée sur des prévisions plus optimistes de demandes en envisageant une progression à la hausse par rapport à 2021. Au BI 2022, l’ANTS avait prévu 30,47 M€ de recettes au titre de la redevance acheminement. La réalisation 2022 s’est avérée inférieure, le nombre de CIV pour 2022 s’étant élevé à 10,6 millions pour 11,9 millions en 2021.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2850,7 +2785,6 @@ L’ensemble des missions dévolue à l’ANTS s’appuie sur un plafond d’emp
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Administration territoriale de l'État Opérateurs Programme n° 354 73 -->
 
 ## Opérateurs
 
@@ -2887,7 +2821,6 @@ Grâce au développement du télétravail et à la disponibilité de ses systèm
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Administration territoriale de l'État Programme n° 354 Opérateurs PLR 2022 -->
 
 ##### II – ACTIVITÉS DE L’ANTS EN 2022
 
@@ -2920,7 +2853,6 @@ Autres activités de l’Agence : l’ANTS a poursuivi en 2022 ses partenariats
 COMEDEC  : l’activité s’est maintenue à un niveau élevé en 2022, près de 9 millions de consultations ayant été effectuées par les notaires. Plus de 1 500 communes étaient raccordées fin 2022.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Administration territoriale de l'État Opérateurs Programme n° 354 75 -->
 
 DOC’VERIF : le développement de l’utilisation de cet outil de lutte contre la fraude documentaire et l’usurpation d’identité par le contrôle de la validité des titres se poursuit à un rythme satisfaisant. Le raccordement des partenaires publics et privés du Cercle 2 (administrations et entreprises) a commencé en 2022
 
@@ -2960,7 +2892,6 @@ L’ANTS contribue à la réalisation de l’objectif du programme 354 « Admin
 Le programme 354 ne verse pas de subvention pour charges de service public à l’ANTS. Les ressources de l’agence sont exclusivement constituées de taxes affectées et de ressources propres. Cependant, conformément au décret n° 2008-850 du 26 août 2008 qui institue une redevance d’acheminement destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules, le produit de cette redevance doit revenir intégralement à l’agence. Toutefois, il ne lui est pas versé directement. Ces sommes transitent par une attribution de produits au programme 354, conformément au décret n° 2008-1535 du 22 décembre 2008, puis sont reversées à l’ANTS. Le montant du produit de la redevance d’acheminement pour 2022 s’élève à 25 564 516.42 € pour un taux unitaire de 2,76 € (arrêté du 24 décembre 2008 portant fixation du tarif de la redevance d’acheminement des certificats d’immatriculation des véhicules, CIV). Par ailleurs, le projet interministériel de l’Identité numérique régalienne fait l’objet d’un contrat de transformation conclu entre la direction de projet interministérielle France Identité Numérique, le ministère de l’Intérieur et la direction interministérielle de la transformation publique (DITP). Ce contrat prévoit notamment l’attribution d’une subvention du fonds pour la transformation de l’action publique (FTAP), d’un montant total de 27,67  M€, pour la durée totale et le périmètre complet du projet. Les crédits sont mis en place au fur et à mesure, soit au ministère de l’intérieur, soit à l’ANTS s’agissant du marché de réalisation du service de garantie de l’identité numérique. Aucun versement n’a été reçu en 2022.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Administration territoriale de l'État Programme n° 354 Opérateurs PLR 2022 -->
 
 Le montant des transferts au profit de l’ANTS correspond à la redevance acheminement associée au certificat d’immatriculation dont le circuit via fonds de concours devra être prochainement revu. Au moment du PLF 2022, la projection s’est appuyée sur des prévisions plus optimistes de demandes en envisageant une progression à la hausse par rapport à 2021. Au BI 2022, l’ANTS avait prévu 30,47 M€ de recettes au titre de la redevance acheminement. La réalisation 2022 s’est avérée inférieure, le nombre de CIV pour 2022 s’est élevé à 10,6 millions pour 11,9 millions en 2021.
 
@@ -3010,7 +2941,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le compte de résultat et l’évolution de la situation patrimoniale traduisent la consolidation renforcée de la situation financière de l’ANTS. Le résultat patrimonial (excédent de 17,6 M€) permet de conforter les fonds propres de l’agence (+5 M€). La capacité d’autofinancement est confortée à un niveau de sécurité satisfaisant (36,7 M€), permettant de faire face aux investissements, visant notamment à sécuriser et améliorer la résilience des systèmes d’information. L’augmentation apparente des produits doit être relativisée du fait de l’encaissement d’un indû de Taxe CIV ayant fait l’objet de reversement. Les produits sont dans les faits relativement stables. L’atteinte du plafond des taxes affectées s’est opérée relativement tôt notamment pour les titres d’identité dont la demande a très fortement augmenté. Les recettes propres liées à la plateforme COMEDEC témoignent également d’une légère progression. Seule la redevance acheminement est en recul de 4 M €. Avec une augmentation de 20 M€ du montant total des paiements par rapport à 2021, mais avec un report de l’exécution d’une partie des dépenses de l’agence, notamment sur le projet de la refonte du SIV, de l’identité numérique et sur le déploiement des dispositifs de recueil, la gestion s’est soldée par un excédent budgétaire de 21,2 M€. Il en résulte une augmentation de la trésorerie fin 2022 de 21,22 M€ par rapport à celle de fin 2021. Toutefois, les charges à payer représentent 22 M€ et les restes à payer connaissent une légère augmentation, à 71 M€ fin 2022. Le délai global de paiement, quant à lui, s’est nettement amélioré : il est de 15,4 jours en annualisé sur la gestion 2022.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Administration territoriale de l'État Opérateurs Programme n° 354 77 -->
 
 Les dépenses de fonctionnement de l’ANTS sont plus importantes que ce qui était prévu lors du BI 2022 en AE en raison de l’augmentation de la production de titres (titres d’identité) et de la prise en compte du reversement indû de la taxe CIV. En revanche les dépenses de fonctionnement ont diminué en CP entre le BI 2022 et le compte financier. Cela s’explique notamment par la réception tardive de certaines factures de la part d’IN Groupe, par l’économie permise par l’application du pli CIP Premium sur le marché d’acheminement, par le report du déploiement des dispositifs de recueil et par le moindre remboursement de l’hébergement des systèmes d’information au ministère.
 
@@ -3034,7 +2964,6 @@ La situation de trésorerie de l’ANTS en fin de gestion 2022 se monte à 113.2
 Le niveau de trésorerie couvre très largement le seuil prudentiel de 60 jours d’activité des charges de fonctionnement de l’exercice 2023, puisqu’il se situe à environ 133 jours.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Administration territoriale de l'État Programme n° 354 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p078-t144 pages=78 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3115,7 +3044,6 @@ Le niveau de trésorerie couvre très largement le seuil prudentiel de 60 jours 
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Administration territoriale de l'État Opérateurs Programme n° 354 79 -->
 
 <!-- tableau id=p079-t381 pages=79 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3155,7 +3083,6 @@ Le niveau de trésorerie couvre très largement le seuil prudentiel de 60 jours 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Administration territoriale de l'État Programme n° 354 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p080-t136 pages=80 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3183,7 +3110,6 @@ L’ensemble des missions dévolue à l’ANTS s’appuie sur un plafond d’emp
 # PROGRAMME 232 : Vie politique
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique Programme n° 232 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3212,7 +3138,6 @@ La Commission nationale des comptes de campagne et des financements politiques (
 ##### INDICATEUR 1.1 : Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 232 Vie politique 83 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3255,7 +3180,6 @@ Source des données : Bureau des élections politiques (ministère de l’Inté
 Commentaires : le coût moyen par électeur correspond au coût global de l’élection ramené au nombre d’électeurs. Le coût de la propagande par électeur correspond au coût global de dépenses de propagande (mise sous pli et acheminement, remboursement aux candidats, campagnes audiovisuelles sur les antennes publiques), ramené au nombre d’électeurs.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique Programme n° 232 Objectifs et indicateurs de performance PLR 2022 -->
 
 Précautions d’interprétation : le coût moyen de l’élection par électeur inscrit doit se comparer pour un même type d’élection.
 
@@ -3284,7 +3208,6 @@ Les élections présidentielle et législatives ayant eu lieu respectivement les
 Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 232 Vie politique 85 -->
 
 ## Présentation des crédits
 
@@ -3327,7 +3250,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique Programme n° 232 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3362,7 +3284,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 232 Vie politique 87 -->
 
 <!-- tableau id=p087-t222 pages=87 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3402,7 +3323,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique Programme n° 232 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -3452,7 +3372,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 232 Vie politique 89 -->
 
 <!-- tableau id=p089-t164 pages=89 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3463,7 +3382,6 @@ Le coût définitif de ces scrutins ne sera donc connu qu’en 2023.
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -3504,7 +3422,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 Dans le cadre du vote de la loi de finances pour 2022, les crédits du programme 232 « vie politique » en hors titre 2 ont été minorés de 1 597 310 €. Cette mesure a été portée par l’action « organisation des élections ».
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 232 Vie politique 91 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3541,7 +3458,6 @@ Le décret n° 2022-935 du 27 juin 2022 portant virement de crédits à destin
 La loi n° 2022-1157 du 16 août 2022 de finances rectificatives pour 2022 a rétabli les crédits annulés par le décret n° 2022-512 du 7 avril 2022 soit 9 663 755 € en AE et en CP en hors titre 2.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 La loi n° 2022-1499 du 1er décembre 2022 de finances rectificatives pour 2022 a annulé la réserve de précaution à hauteur de 13 983 583 € en AE et 16 402 758 € en CP en hors titre 2.
 
@@ -3577,7 +3493,6 @@ Le programme 232 a, par ailleurs, procédé à une fongibilité asymétrique à 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 232 Vie politique 93 -->
 
 <!-- tableau id=p093-t127 pages=93 -->
 - **Unité** : (en ETPT)
@@ -3618,7 +3533,6 @@ Par ailleurs, le montant versé au titre de la participation de l’employeur à
 Enfin, l’indemnité télétravail a représenté un coût total de 3 082,50 €.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p094-t149 pages=94 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -3669,7 +3583,6 @@ Le programme ne fait pas l’objet d’une notification de schéma d’emplois, 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 232 Vie politique 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -3722,7 +3635,6 @@ Les dépenses d’ARE représentent 81 % des prestations sociales et allocation
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 Le montant des crédits du programme 232 « Vie politique » dépend principalement du calendrier électoral. En 2022, ce dernier a été marqué par les élections présidentielle, législatives et territoriales (Saint-Martin, Saint-Barthelémy, Saint-Pierre-et-Miquelon, Wallis-et-Futuna) ainsi qu’une élection législative partielle.
 
@@ -3755,7 +3667,6 @@ Ainsi, en 2022, ont été consommés :
 - 6 484 € au titre de la médecine de prévention pour les seuls agents permanents de la CNCCFP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 232 Vie politique 97 -->
 
 <!-- tableau id=p097-t164 pages=97 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3789,7 +3700,6 @@ Ainsi, en 2022, ont été consommés :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 Le montant des restes à payer constatés au terme de l’exercice 2022 sur le programme 232 « Vie politique » s’élève à 25,7 M€ contre 26,9 M€ en 2021 et 22,2 M€ en 2020.
 
@@ -3802,7 +3712,6 @@ L’exercice 2022 a été marqué par l’organisation des élections président
 Au regard de la typologie et du montant du reste à payer du programme, celui-ci est généralement payé en année N+1.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 232 Vie politique 99 -->
 
 ### Justification par action
 
@@ -3839,7 +3748,6 @@ Au regard de la typologie et du montant du reste à payer du programme, celui-ci
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p100-t172 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3882,7 +3790,6 @@ Les paiements réalisés sur la gestion 2022 ont concerné l’élection présid
 La crise sanitaire a entraîné des coûts supplémentaires dans le cadre de l’organisation des élections s’élevant à 9,67 M€ en AE et 9,73 M€ en CP, correspondant à l’achat de matériel sanitaire (masques et gel hydro alcoolique principalement).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 232 Vie politique 101 -->
 
 <!-- tableau id=p101-t188 pages=101 -->
 - **Titre** : ACTION 03 – Commission nationale des comptes de campagne et des financements politiques
@@ -3925,7 +3832,6 @@ Hors titre 2, l’écart entre le montant des crédits votés en LFI, 1 931 20
 Au 31 décembre 2022, la consommation s’élève à 1,74 M€ en AE et 3,044 M€ en CP, soit un taux d’exécution en AE de 93,86 % et en CP de 97,91 % des crédits disponibles. Ce niveau de consommation témoigne de l’activité soutenue de la Commission en 2022 et d’efforts pour une gestion optimisée des crédits après des années budgétaires marquées par la crise de la Covid-19.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Vie politique Programme n° 232 Justification au premier euro PLR 2022 -->
 
 Titre 3 : Dépenses de fonctionnement
 
@@ -3958,7 +3864,6 @@ Ces crédits ont été consacrés à la poursuite de la modernisation des systè
 # PROGRAMME 216 : Conduite et pilotage des politiques de l'intérieur
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3987,7 +3892,6 @@ Enfin le contentieux des étrangers voit le nombre des recours augmenter très f
 Conformément au principe de spécialité des crédits budgétaires prévu à l’article 7 de la n° 2001-692 du 1er août 2001 modifiée relative aux lois de finances , la DLPAJ met en œuvre les recommandations du rapport de l’inspection générale de l’administration (IGA) de 2018 sur l’imputation budgétaire des contentieux afin d’écarter la prise en charge par le programme 216 de condamnations indemnitaires d’un montant important, dès lors qu’elles résultent de l’absence de paiement d’une dépense dont l’acquittement relève du programme budgétaire qui aurait dû prendre en charge la dépense initialement.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Bilan stratégique Programme n° 216 105 -->
 
 La fiabilisation de la détermination des provisions pour litiges se poursuit notamment par un recensement encore plus précis des informations relatives aux contentieux.
 
@@ -4018,7 +3922,6 @@ Le secrétariat général du comité (SG-CIPDR) prépare les travaux et délibé
 Au plan départemental, cette politique relève de la responsabilité des préfets de département, et des procureurs de la République. Au plan territorial, ses pouvoirs de police générale et sa qualité d’agent de l’État font du maire le premier acteur local de la prévention de la délinquance.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Bilan stratégique PLR 2022 -->
 
 Cette politique s’inscrit dans une logique de coopération avec les autres services de l’État, et l’ensemble des collectivités territoriales, ainsi que leurs établissements publics compétents.
 
@@ -4047,7 +3950,6 @@ De plus depuis 2020, les actions de sécurisation des sites sensibles sont port�
 Le rattachement en 2020 de la MIVILUDES au ministère de l’Intérieur a symbolisé la renaissance d’une véritable politique publique de lutte contre les dérives du phénomène sectaire accompagnée d’une collaboration accentuée avec les services d’enquête et de renseignement. L’objectif était de réinsérer pleinement la MIVILUDES dans le maillage administratif et de réaffirmer la Mission comme une véritable plateforme de coordination de l’action préventive et répressive dans la lutte contre ce phénomène. Cette politique s’est accompagnée pour la seconde fois en 2022 d’un appel à projets national doté de 1 M€.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Bilan stratégique Programme n° 216 107 -->
 
 ##### Actions de contre-discours républicain
 
@@ -4076,7 +3978,6 @@ L’efficience des organisations achat est de plus en plus liée à la robustess
 Ces enjeux sociaux, environnementaux et économiques ont substantiellement évolué dans le temps au regard des engagements internationaux de plus en plus forts, et sont aujourd’hui pleinement intégrés dans le processus de la commande publique.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Bilan stratégique PLR 2022 -->
 
 À ce titre, le ministère de l’Intérieur et des Outre-Mer a été labellisé «  relations fournisseurs et achats responsables (RFAR) ». Ce label - adossé à la norme ISO 20400 achats responsables - a été obtenu au mois de septembre 2022. Il vise à distinguer les organisations ayant fait la preuve de relations durables et équilibrées avec leurs fournisseurs. Il s’inscrit dans le prolongement des 10 engagements définis par la charte relations fournisseurs responsables à laquelle le ministère de l’Intérieur avait adhéré en 2011. Il vise notamment à diffuser les bonnes pratiques à l’ensemble des services de l’organisation, d’impliquer et de responsabiliser chacun des acteurs qui jouent un rôle dans la qualité de la relation avec les fournisseurs. »
 
@@ -4105,7 +4006,6 @@ En 2022 la DNUM a préparé la réorganisation du numérique ministériel. Cette
 Le vote de la LOPMI a permis le lancement de la réorganisation du numérique ministériel. En 2023, la nouvelle direction de la transformation numérique sera ainsi dirigée par un secrétaire général adjoint chargé du numérique, directeur de la transformation numérique. La direction ainsi créée devra piloter la ré internalisation des compétences, indispensables à la réalisation de nos missions, mais également accompagner la professionnalisation des métiers. En renforçant les fonctions de gouvernance et de pilotage des projets, elle permettra au ministère de l’intérieur et des outre-mer de se doter d’outils numériques mieux suivis, innovants tout en renforçant la cyber sécurité.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Bilan stratégique Programme n° 216 109 -->
 
 ##### La gestion des ressources humaines
 
@@ -4134,7 +4034,6 @@ Par ailleurs, outre les nouvelles priorités de formation du PMF à déployer (q
 Une autre priorité s’est imposée en 2022 s’agissant des CERT CNI/Passeport. En effet, devant la recrudescence des demandes de titres CNI/Passeport et afin de permettre aux CERT de remplir leurs objectifs de résorption des dossiers en attente, la SDRF a organisé 16 sessions pour former en 2 mois près de 200 vacataires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Bilan stratégique PLR 2022 -->
 
 En outre, dans le cadre de la démarche de convergence dans l’administration territoriale de l’État, la DRH, qui s’est vue confier la charge de la formation des directeurs d’administration territoriale de l’État (DATE) depuis fin 2022, a initié le déploiement d’un plan de formation spécifique. Ce plan sera enrichi en 2023 pour tenir compte des contraintes professionnelles inhérentes aux fonctions des DATE, par la construction d’un parcours de professionnalisation riche et innovant.
 
@@ -4167,7 +4066,6 @@ En administration centrale, l’année 2022 est une année charnière. L’élab
 ##### INDICATEUR 2.4 : Efficience de la fonction achat
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 111 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4221,7 +4119,6 @@ Commentaires techniques
 - Mode de calcul : (dépenses de l’action 06 du programme 216 relatives à la protection fonctionnelle + coût moyen des ETPT affectés au traitement de la protection fonctionnelle) / nombre d’agents du MI
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLR 2022 -->
 
 Chaque agent du ministère de l’Intérieur peut bénéficier de la protection fonctionnelle prévue par l’article L. 134-1 du code général de la fonction publique l’article L.113-1 du code de la sécurité intérieure et le décret n°  2017-97 du 26 janvier 2017 relatif aux conditions et aux limites de la prise en charge des frais exposés dans le cadre d’instances civiles ou pénales par l’agent public ou ses ayants droit . Il est donc nécessaire de calculer le coût de la protection rapporté à chaque agent du ministère de l’Intérieur. Ce coût intègre à la fois les frais d’avocats, le coût des agents chargés du traitement de ces dossiers, principalement porté par le programme 216 depuis le 1er  janvier 2020 compte tenu du transfert d’ ETP opéré du programme 176 au programme 216 s’agissant des agents administratifs affectés dans le SGAMI hors préfecture de police ainsi que les éventuelles autres indemnisations (demande directe du fonctionnaire, remboursement au FGTI lorsque le fonctionnaire est indemnisé par celui-ci).
 
@@ -4270,7 +4167,6 @@ La cible a été fixée en 2022 à 80 % en tenant compte des résultats observ�
 L’utilisation par une soixantaine de préfectures de l’outil SIAJ, ainsi que les échanges développés avec ces dernières (dans le cadre de dialogues de gestion) ont permis de fiabiliser progressivement les remontées statistiques depuis 2017.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 113 -->
 
 Le taux de réussite est en augmentation en 2022 (+2,12 points par rapport à 2021). Cette augmentation est le résultat de l’activité des sept pôles d’appui juridique mis en place à partir de 2017 spécialisés en droit des polices administratives et de la sécurité routière (trois pôles), en matière de refus de concours de la force publique et responsabilité de l’État (trois pôles) et en contentieux statutaire (deux pôles) qui contribuent, d’une part, à une meilleure prévention du contentieux par les conseils qui sont prodigués aux préfectures et aux SGAMI et, d’autre part, à une identification, en amont, des contentieux à fort enjeu financier ainsi qu’à une défense renforcée. De fait, le volume de contentieux est en diminution (-14,37 %).
 
@@ -4301,7 +4197,6 @@ Le coût moyen de la fonction auto-assurantielle par véhicule opérationnel chu
 Ceci s’explique quasi-exclusivement par une hausse des recettes (+100 %) par rapport à l’année 2021, la masse salariale et le montant des dépenses restant eux stables. Le service d’assurance automobile du ministère de l’Intérieur (SAAMI), service à compétence nationale rattaché à la DLPAJ créé par arrêté du 4 septembre 2020, est dédié au traitement des dossiers d’accidents de la circulation et exerce des compétences auparavant dispersées entre la DLPAJ et les SGAMI, ce qui permet une gestion professionnalisée, uniformisée et économe de ces dossiers.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLR 2022 -->
 
 En 2022, le SAAMI a notamment beaucoup progressé dans sa capacité à recouvrer des recettes liées à des accidents corporels (T2, frais médicaux, IFG). La dépense reste maîtrisée d’une part grâce à une analyse solide des responsabilités et d’autre part à une maîtrise des postes de préjudices.
 
@@ -4324,7 +4219,6 @@ L’abondement du Ministère de la Transition Écologique et de la Cohésion des
 Les pôles d’appui juridique « refus de concours de la force publique et de responsabilité de l’État » ont particulièrement soutenu les services (préfectures, DDETS, DDETS PP), par le biais de conseils juridiques au cours de l’année 2022, le niveau est comparable à celui observé en 2021.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 115 -->
 
 #### OBJECTIF 2 – Améliorer la performance des fonctions supports
 
@@ -4386,7 +4280,6 @@ Mode de calcul  : L’indicateur « indisponibilité des applications DNUM »
 Le taux est calculé à partir des faits marquants (recensement des événements majeurs) qui touchent les systèmes d’information hébergés et exploités à la DNUM. Cet indicateur reflète un état du temps d’indisponibilité subi par tout ou partie des utilisateurs des applications du TOP DNUM.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### 2.2.2 Ratio d’efficience bureautique
 
@@ -4455,7 +4348,6 @@ Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imput�
 Les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (programmes 104 et 303) et de la délégation à la sécurité et à la circulation routières (programme 207) sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par ce programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 117 -->
 
 #### INDICATEUR
 
@@ -4504,7 +4396,6 @@ En ce qui concerne les hauts fonctionnaires, les principales formations à la pr
 - la formation des nouveaux secrétaires généraux de préfecture.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLR 2022 -->
 
 En ce qui concerne les personnels administratifs, les principales formations à la prise de poste organisées en 2022 ont été :
 
@@ -4553,7 +4444,6 @@ En 2022, le seuil cible de l’indisponibilité moyenne des applications du TOP 
 - SIV (environ 32h d’indisponibilité)
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 119 -->
 
 Un plan d’action est en cours de construction et sera suivi tout au long de l’année 2023. Les applications PARAFE et SCHENGEN-NSIS2 participent à la chaîne opérationnelle du passage aux frontières en particulier dans les aéroports. Le plan d’action concernant ces 2 applications fixera des échéances d’amélioration forte avant la coupe de monde de rugby qui débutera en septembre 2023.
 
@@ -4588,7 +4478,6 @@ Les ratios affichés demeurent dans une épure stable. Si les effectifs, notamme
 La dynamique, résultant de la stratégie ministérielle qui privilégie les réhabilitations et les mises aux normes par rapport aux constructions neuves, continue de se traduire dans l’évolution à la hausse de ce ratio.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLR 2022 -->
 
 ###### 2.3.5 Ratio entretien courant / SUB
 
@@ -4601,7 +4490,6 @@ Les économies achats 2022 ne sont pas consolidées compte tenu du calendrier de
 Le résultat des économies achat pour l’année 2022 est en hausse par rapport à l’année précédente (2021) qui était de 13,9 M€ du fait notamment du travail de formation de l’outil achat de l’État (APPACH).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'intérieur Programme n° 216 121 -->
 
 ## Présentation des crédits
 
@@ -4668,7 +4556,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4692,7 +4579,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'intérieur Programme n° 216 123 -->
 
 <!-- tableau id=p123-t178 pages=123 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -4742,7 +4628,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p124-t337 pages=124 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4777,7 +4662,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'intérieur Programme n° 216 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -4824,7 +4708,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p126-t136 pages=126 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -4877,7 +4760,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'intérieur Programme n° 216 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4888,7 +4770,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -4937,7 +4818,6 @@ Le résultat des économies achat pour l’année 2022 est en hausse par rapport
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 129 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4982,7 +4862,6 @@ Le décret de transfert n° 2022-935 du 27 juin 2022 est venu diminuer les cré
 - +21 202 € en AE et CP en provenance du programme 215 « Conduite et pilotage des politiques de l’agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales » destinés au financement de l’hébergement par le Ministère de l’Intérieur ;
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 - +4 250 € en AE et CP en provenance du programme 215 « Conduite et pilotage des politiques de l’agriculture » de la mission « Agriculture, alimentation, forêt et affaires rurales destinés au financement de l’hébergement-exploitation du SI PHILAE par le ministère de l’intérieur ;
 
@@ -5023,7 +4902,6 @@ Le décret de transfert n° 2022-935 du 27 juin 2022 est venu diminuer les cré
 - -2 920 000 € en AE et -3 875 813 en CP à destination du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du Gouvernement » et destinés au financement de prestations du Réseau interministériel de l’État (RIE) des sites mutualisés, et des services associés ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 131 -->
 
 - -32 000 € en AE et CP à destination du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques » et destinés au financement du système d’information des assistants sociaux (SISS) ;
 
@@ -5058,7 +4936,6 @@ Le décret de virement n° 2022-935 du 27 juin 2022 est venu augmenter les cré
 - +1 031 908 € dont 414 396 € de CAS Pensions en provenance du programme 152 « Gendarmerie nationale » au titre du financement de huit personnels et de la masse salariale associée au profit de la direction des affaires européennes et internationales ;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 - +152 784 € dont 44 596 € de CAS Pensions en provenance du programme 152 « Gendarmerie nationale » au titre du financement de quatre personnels et de la masse salariale associée dans le cadre du déploiement de l’équipe Réseau radio du futur ;
 
@@ -5103,7 +4980,6 @@ Les autres crédits reportés se sont élevés à 14 427 059 € en AE et à 
 - le report de 4 000 0000 € en AE pour le BOP CIPD correspond aux AE perçues en dégel de MER et ouvertes en LFR fin novembre 2021 afin de financer le plan de videoprotection déployé sur le territoire de Marseille suite aux annonces du Président de la République à l’été 2021. Les crédits ont couvert les engagements liés aux subventions d’investissement versées selon un cadencement pluriannuel dans le cadre du programme « vidéoprotection et sécurisation des sites sensibles » ;
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 133 -->
 
 - le report de 6 200 000 € en AE pour le BOP CPTR- UO CAIM pour assurer l’engagement reporté du bail de Lognes : le renouvellement du bail de Lognes, programmé en 2021, mais dont la mise en œuvre a été contrariée par les aléas résultant de négociations entre l’administration du Domaine et le bailleur, a été réalisé au premier trimestre 2022 ;
 
@@ -5134,7 +5010,6 @@ En effet, le marché « gros électricité » 2023 notifié par la DAE au four
 Dans le cadre de la LFR du 01 décembre 2022, 15,14 M€ en AE et 23,6 M€ en CP ont été annulés.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5181,7 +5056,6 @@ Par rapport à 2021, les attributions de produits sont en baisse de -71 %. Cett
 Concernant le HT2, une partie des crédits de la MER a été annulée, en mars 2022, pour un montant de 16,7  M€ en AE et en CP en vue de permettre le financement des mesures liées à la crise ukrainienne.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 135 -->
 
 Dans le cadre de la LFR du 16 août 2022, des crédits ont été ouverts pour 154,7  M€ en AE et 16 ,7 M€ en CP, afin d’une part de reconstituer les marges en gestion (16,7 M€ AE et CP) et de financer, d’autre part, le renouvellement du bail du site de Lumière (138 M€ en AE).
 
@@ -5216,7 +5090,6 @@ Pour le T2, la réserve de précaution a été dégelée, soit 3,8 M€ CAS com
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p136-t127 pages=136 -->
 - **Unité** : (en ETPT)
@@ -5248,7 +5121,6 @@ Cette diminution tient compte de l’impact des schémas d’emplois 2021 et 202
 Les emplois transférés en gestion en interne au ministère de l’Intérieur, en complément de la masse salariale associée, s’élèvent à 11 ETPT, soit 3,5 hauts fonctionnaires, 0,5 agent de catégorie A et 1 personnel technique et 6 officiers de gendarmerie. Quatorze ETPT, en provenance du programme 152 « Gendarmerie nationale », sont destinés à la direction des affaires européennes et internationales du ministère de l’intérieur (8 ETPT), à la constitution de l’équipe du réseau radio du futur (4 ETPT) et au renforcement de la sécurité numérique du service du haut fonctionnaire de défense (2 ETPT). Dix ETPT en provenance du programme 176 concernent le financement d’un emploi pour le recrutement d’un conducteur au secrétariat général du ministère de l’intérieur et d’un emploi affecté à la coordination nationale pour la sécurité des Jeux et des grands évènements sportifs, et la régularisation d’erreurs d’imputation budgétaire d’agents devant être portés par le P176 (8 ETPT). Un transfert vers le programme 161 « Sécurité civile » de -2 ETPT est également intervenu au titre des sirènes SAIP. Enfin, un transfert vers le programme 354 «  Administration territoriale de l’État » à hauteur de -11 ETPT concerne la reprise en paie par ce programme des effectifs du Conseil supérieur de l’appui territorial et de l’évaluation (-9 ETPT), la régularisation d’erreurs d’imputation budgétaire d’agents devant être portés par le P354 (3 ETPT), et le rétro transfert au titre de la reprise en paye tardive sur le programme 216 des agents du Pôle interrégional d’appui au contrôle de légalité (-5 ETPT)
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 137 -->
 
 <!-- tableau id=p137-t175 pages=137 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -5280,7 +5152,6 @@ Le volume d’entrées réalisées est supérieur à la prévision (+658 entrée
 Les sorties réalisées sont également supérieures à la prévision (+658 sorties). Cette évolution porte essentiellement sur ces mêmes catégories d’emplois et s’explique en partie par l’augmentation du nombre de départs à la retraite (+142 par rapport à la prévision).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -5330,7 +5201,6 @@ Cette évolution à la hausse pour ces actions s’explique notamment par la né
 La réalisation du plafond d’emplois de l’action 09 « Sécurité routière » est inférieure de -138,51 ETPT par rapport à la prévision initiale, s’expliquant comme en 2021 par de moindres recrutements, des entrées plus tardives et des sorties plus précoces que prévues.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 139 -->
 
 <!-- tableau id=p139-t161 pages=139 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5371,7 +5241,6 @@ Les pensions des ministres des cultes sont traitées dans un dispositif spécifi
 L’exécution 2022 est supérieure de 9,98 M€ par rapport aux crédits ouverts en loi de finances initiale. Cette évolution s’explique notamment par le paiement des nouvelles mesures exogènes intervenues en cours de gestion (convergence indemnitaire des A et des B, revalorisation de la catégorie C, bonification de la grille des C, relèvement du traitement minimum, hausse du SMIC…).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p140-t175 pages=140 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5425,7 +5294,6 @@ La ligne « Rebasage de dépenses au profil atypique – hors GIPA » comprend
 La ligne « autres variations » correspond à la prime télétravail (0,8 M€), le forfait mobilité durable (0,06 M€), l’augmentation du nombre d’apprentis dans la cadre du plan 10 000 (0,81 M€), la rémunération des effectifs recrutes dans le cadre du renforcement des moyens de lutte contre la radicalisation (0,5 M€).
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 141 -->
 
 <!-- tableau id=p141-t178 pages=141 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5453,7 +5321,6 @@ Les coûts sont calculés sur la base des entrées et sorties constatées sur l�
 A l’exception des coûts d’entrée des hauts fonctionnaires, des coûts d’entrée, sortie et global des personnels techniques, des coûts d’entrée et de sortie des hauts fonctionnaires, corps de conception et de direction et corps de commandement et du corps d’encadrement et d’application, des coûts de sortie et global des officiers et des sous-officiers du corps de soutien technique et administratif de la gendarmerie nationale, des coûts de sortie des inspecteurs et délégués du permis de conduire, les coûts moyens (entrée, sortie et global) 2022 sont plus élevés que ceux indiqués dans le rapport annuel de performances pour 2021.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p142-t161 pages=142 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5482,7 +5349,6 @@ Par rapport aux mesures prévues en PAP 2022, la mesure intitulée « passage a
 Le programme 216 a déployé deux mesures catégorielles indemnitaires d’attractivité en 2022 avec la mise en place d’une indemnité temporaire de mobilité (ITM), devant permettre de viser des secteurs géographiques particulièrement touchés ainsi que certains postes particulièrement difficiles à pourvoir, de même qu’une mesure d’action sociale en faveur des personnels issus des DDI pour combler les barèmes d’action sociale hétérogènes des personnels issus de ministères différents.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 143 -->
 
 <!-- tableau id=p143-t161 pages=143 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -5510,7 +5376,6 @@ La rubrique « autres » reprend les crédits consacrés à l’accompagnement
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -5569,7 +5434,6 @@ La modernisation du système de gestion des demandes de visas a pour objet la re
 L’évolution du coût du projet depuis son lancement prend en compte à la fois de nouvelles exigences fonctionnelles (solution spécifique pour les JO 2024) et techniques (migrations techniques). Le programme France-Visas est en phase de déploiement massif des modules tournés vers l’instruction de la demande par l’administration, et vers les consultations sécuritaires. La prévision d’exécution 2023 a été actualisée en fonction de la consommation réelle 2022.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 145 -->
 
 La RIM du 07/02/23, consacrée aux grands projets numériques du MIOM, a acté que le projet France Visas ne sera plus suivi par la DINUM au titre du Panorama des grands projets de l’État à partir de la prochaine campagne. A compter de 2024, le budget du projet sera exécuté sur le programme 303.
 
@@ -5616,7 +5480,6 @@ LOG-MI permettra ainsi de gérer la chaîne logistique globale avec efficience e
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -5672,7 +5535,6 @@ La méthode d’analyse de la valeur des projets numériques Mareva2 liste les i
 - gain d’efficacité : le même service est assuré en effectuant moins de tâches par la suppression d’activités sans valeur ajoutée. Les enjeux sont également, concentrés sur les plateformes de distribution nationales avec une économie envisagée de 4 M€, en titre 2, catégorie B ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 147 -->
 
 - économies induites : cet item regroupe les économies indirectes permises par le projet : revalorisation des déchets, diminution du besoin foncier avec l’optimisation des surfaces d’exploitation ou encore la baisse de charge de la flotte de transport interne. L’économie est estimée à 6,6 M€ en hors titre 2 ;
 
@@ -5719,7 +5581,6 @@ MCIC-2 sera déployé sur l’ensemble du territoire, y compris en outre-mer, av
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p148-t143 pages=148 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5773,7 +5634,6 @@ En raison de son avancement, le projet INPT ne sera plus suivi par la DINUM au t
 La notification en 2021, d’un nouveau marché pour les liaisons louées amène un surcoût pour le budget annuel de l’INPT. Le budget 2024 sera porté par le programme 161.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 149 -->
 
 ##### PC-STORM
 
@@ -5825,7 +5685,6 @@ Le prévisionnel 2023 a été réajusté pour tenir compte de l’exécuté 2022
 Ce projet, notifié courant 2018, vise à garantir la fiabilité des communications radios des forces de sécurité intérieure également en situation de crise. Il constitue une première brique d’évolution du réseau radio INPT (infrastructure nationale partagée des transmissions).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ##### RÉSEAU RADIO DU FUTUR
 
@@ -5872,7 +5731,6 @@ L’échéancier actualisé tient compte de la trajectoire du scénario du RFF s
 S’agissant de la période d’investissement (2020-2025), le besoin en financement total prévu est de 308,9  M€ - contre 349 M€ auparavant (hors contributions des autres ministères et autres programmes du MI, notamment PN/GN).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 151 -->
 
 Le coût d’exploitation et de fonctionnement du RRF, en cible, sera quasiment équivalent au coût actuel des réseaux radio en incluant le financement des abonnements Néo (solutions de mobilité pour la sécurité intérieure), pour un service et un périmètre significativement supérieur. Le projet RRF permettra donc de dégager des gains budgétaire et opérationnel conséquent :
 
@@ -5924,7 +5782,6 @@ Le programme « administration numérique pour les étrangers en France » (AN
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p152-t143 pages=152 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5978,7 +5835,6 @@ Le coût de MCO (2 années de fonctionnement après achèvement du programme) n�
 Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023, des économies de fonctionnement évaluées en moyenne à 15 M€ par an. Ces économies résulteront de la réduction des indus sur l’allocation pour demandeurs d’asile (ADA), de l’accélération du traitement des convocations par l’OFPRA, de la suppression des récépissés et titres provisoires émis au cours de la procédure de demande de titres de séjour et de la fin du recours à la gestion électronique de document privé en préfecture. Le système d’information AEF permettra également une dématérialisation des archives ainsi qu’une réduction du nombre de passages physique des usagers en préfecture ainsi qu’une forte diminution des files d’attente.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 153 -->
 
 ##### MARCHÉS DE PARTENARIAT
 
@@ -6013,7 +5869,6 @@ La direction générale de la sécurité intérieure est installée dans un imme
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ##### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CRÉDIT-BAIL IMMOBILIER GARANCE
 
@@ -6031,7 +5886,6 @@ L’acquisition de l’immeuble « Le Garance », dans le XXe arrondissement, 
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 155 -->
 
 <!-- tableau id=p155-t164 pages=155 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6065,7 +5919,6 @@ L’acquisition de l’immeuble « Le Garance », dans le XXe arrondissement, 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -6112,7 +5965,6 @@ Le décret n° 2022-415 du 23 mars 2022 a transféré 198,5 M€ en AE et 195,
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 157 -->
 
 Le montant des dépenses de « hors titre 2 » de l’action 01 s’élève à 72,6 M€ d’AE et 65,7 M€ de CP, détaillé comme suit :
 
@@ -6139,7 +5991,6 @@ Cet écart résulte principalement d’une part d’un transfert de 2,5 M€ en
 Le reste de la sous-consommation (-2,5 M€ d’AE et -3,1 M€ de CP) résulte d’une sous-consommation des dépenses d’investissement pour l’achat de véhicules (-0,8 M€ d’AE et de -1,4 M€ de CP) lié à la pénurie des semi-conducteurs dans le secteur de l’automobile et de l’application de la réserve de précaution (-1,74 M€ en AE et -1,70 M€ en CP).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p158-t161 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Numérique
@@ -6182,7 +6033,6 @@ Le décret n° 2022-415 du 23 mars 2022 a transféré 198,5 M€ en AE et 195,
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 159 -->
 
 Le BOP CNUM a bénéficié en 2022 de crédits supplémentaires par rapport aux prévisions, correspondant notamment à une partie des crédits du Plan de relance exécutés sur le P216 après transfert de crédits depuis le programme 363 (113 300 000 € en AE et 111 800 000 €), à des reports de crédits de l’année 2021 (25 311 781 € en AE et 8 126 547 € en CP) et des crédits perçus dans le cadre des décrets de transfert et de virement (24 060 733 € en AE et 14 212 920 € en CP).
 
@@ -6203,7 +6053,6 @@ Les dépenses hors titre 2 relatives aux systèmes d’information et de communi
 La dotation mise à la disposition de la DNUM par le responsable du P216 en 2022 a permis d’assurer le maintien en condition opérationnelle (MCO) des infrastructures, des réseaux (réseau interministériel de l’État (RIE), moyens de communication), des liaisons radio utilisées par les services du ministère de l’intérieur, des plateformes d’hébergement et des applications informatiques. Elle a aussi permis de financer 12 projets majeurs  du ministère de l’intérieur ayant bénéficié des crédits issus du Plan de relance pour un montant total de 120 354 279 € en AE et 64 877 052 € en CP.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 L’année 2022 a été marquée par des dépenses sur les postes suivants :
 
@@ -6226,7 +6075,6 @@ L’écart entre la prévision et l’exécution 2022 sur le projet PVPP s’exp
 - L’Innovation et transformation numérique : 10,9 M€ en AE et 8,8 M€ en CP consommés. Ces crédits ont permis de financer les travaux des lauréats du concours start up d’État, le laboratoire de l’innovation du ministère de l’intérieur (LabMI).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 161 -->
 
 <!-- tableau id=p161-t161 pages=161 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Action sociale et formation
@@ -6264,7 +6112,6 @@ La rubrique « autres » reprend les crédits consacrés à l’accompagnement
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p162-t152 pages=162 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -6306,7 +6153,6 @@ Il est à noter que ces crédits couvrent également les dépenses liées à l�
 Enfin, ils servent également à financer les CPF des agents d’administration centrale ainsi que des agents des préfectures, sous-préfectures, juridictions administratives, secrétariats généraux communs, les personnels civils de la gendarmerie nationale, les personnels en SGAMI relevant du programme 216, et ceux affectés en DDI qui relèvent du ministère de l’intérieur ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 163 -->
 
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale de la direction des ressources humaines a la responsabilité.
 
@@ -6343,7 +6189,6 @@ Dans le domaine de la gestion des crises, le dispositif de formation sur mesure 
 Enfin, depuis le 1er septembre 2022, le pilotage des directions départementales interministérielles (DDI) en matière de ressources humaines et de formation, qui était une des attributions de la DMAT, a été transféré à la DRH-SDRF dans le cadre de la démarche de convergence dans l’administration territoriale de l’État (ATE).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 En ce qui concerne les données chiffrées, les nombres de journées stagiaires indiqués ne tiennent pas compte des formations réalisées en ligne sur la plateforme de formation FORMI de la SDRF alors que certains modules sont conçus par des prestataires externes et qu’elles ont mobilisé 20 713 agents pour un nombre de jours de formation estimé à 51 783.
 
@@ -6372,7 +6217,6 @@ Les crédits prévus au PAP 2022 s’élèvent à 64,19 M€ en AE et 64,94 M�
 Le budget de l’action sociale connaît cependant une hausse très significative liée à un élargissement de périmètre des dépenses de restauration collective au regard des dépenses 2021. Ce sont en effet 55,67 M€ (+22,18 M€) en autorisation d’engagement (AE) et 52,85 M€ (+20,49 M€) en crédits de paiement (CP) qui ont été consacrés aux politiques d’action sociale, détaillées dans le tableau ci-dessous. S’ajoutent à ces dépenses 1,04  M€ de crédits versés par le FIPHFH et destinés à financer les actions en faveur de l’insertion des personnes en situation de handicap, soit une consommation totale de 56,71 M€ en AE et 53,90 M€ en CP pour les politiques d’action sociale, relevant du titre 3 portées par le programme 216.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 165 -->
 
 <!-- tableau id=p165-t128 pages=165 -->
 | Politiques menées | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Montant (CP en €) (3)=(1)x(2) |
@@ -6409,7 +6253,6 @@ Ces dépenses sont effectuées au titre des politiques de médecine de préventi
 Les crédits alloués par le FIPHFP de 1,04 M€ ont été entièrement consommés. La consommation des crédits handicap « métier » est de 0,3 M€ soit un montant proche des prévisions du PAP (0,4 M€).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 - Partenariat social
 
@@ -6452,7 +6295,6 @@ Le décret n° 2022-415 du 23 mars 2022 a transféré 198,5 M€ en AE et 195,
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 167 -->
 
 L’exécution des crédits sur l’action 05 « affaires immobilières » concerne les dépenses immobilières de fonctionnement et d’investissement des sites d’administration centrale. Ces dépenses comprennent, depuis le 1 er janvier 2020, celles des Secrétariats Généraux d’Administration du Ministère de l’Intérieur (SGAMI), transférés du programme 176 « police nationale ». L’investissement des quatre implantations cultuelles des départements concordataires d’Alsace et de Moselle (séminaires et palais épiscopaux de Metz et de Strasbourg) a intégré le programme 216 au 1 er janvier 2022.
 
@@ -6475,7 +6317,6 @@ Par ailleurs, 1,8 M€ de CP ont été redéployés vers l’action 06 – Affa
 Enfin, 4,2 M€ d’AE et 6,6 M€ de CP correspondent à l’application de la réserve de précaution en LFI.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p168-t161 pages=168 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Affaires juridiques et contentieuses
@@ -6523,7 +6364,6 @@ Il convient de noter que l’année 2022 a été marquée par une très forte au
 - des condamnations juridictionnelles en matière d’attroupements gilets jaunes et de contentieux des étrangers.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 169 -->
 
 Cette augmentation s’est traduite par une consommation très rapide des crédits par l’ensemble des UO et une situation de cessation d’engagement et de paiements anticipée de la plupart d’entre elles entre le début et la fin de l’été. Cette année a confirmé la forte reprise de l’activité contentieuse constatée en 2021.
 
@@ -6561,7 +6401,6 @@ c) Autres mises en cause de l’État
 Ce poste de dépenses est en très forte baisse par rapport à 2021 (-73 %). Celle-ci s’explique principalement par l’absence de condamnation de l’État sur des dossiers à fort enjeu financier cette année.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 Les recommandations du rapport de l’IGA de janvier 2018 sur l’imputation budgétaire des contentieux du ministère de l’intérieur, en application du principe de spécialité des crédits budgétaires prévu à l’article 7 de la loi organique n° 2001-692 du 1er août 2001 modifiée relative aux lois de finances, continuent d’être appliquées et permettent une meilleure maîtrise de cette dépense par la prise en charge par les directions métiers des contentieux relevant de leur compétence.
 
@@ -6592,7 +6431,6 @@ La DLPAJ, en lien avec les SGAMI, continue à mettre en œuvre une série d’ac
 Cette plateforme permettra d’affiner et d’harmoniser la gestion de ces dossiers une fois qu’une base d’informations sera constituée grâce à l’utilisation des agents.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 171 -->
 
 <!-- tableau id=p171-t161 pages=171 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Cultes et laïcité
@@ -6644,7 +6482,6 @@ Le léger décalage entre la consommation des AE et des CP résulte de deux fait
 - la création d’un marché pour une étude sur les imams dont le paiement est prévu en trois tranches. La totalité des AE ont été engagées, le règlement des CP se faisant en trois tranches, deux restent à solder en 2023.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p172-t180 pages=172 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Immigration, asile et intégration
@@ -6681,7 +6518,6 @@ L’action 08 « Immigration, asile et intégration » regroupe les effectifs 
 L’action 09 « Sécurité et éducation routières » regroupe notamment les effectifs et la masse salariale de la délégation à la sécurité routière (DSR).
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 173 -->
 
 <!-- tableau id=p173-t152 pages=173 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6728,7 +6564,6 @@ La consommation 2022 en AE est supérieure de +5,34 M€ (soit +7,7 %) par rap
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 Le décret n° 2022-415 du 23 mars 2022 a transféré 198,5 M€ en AE et 195,7 M€ en CP sur le programme 216 depuis le programme 363 du plan de relance. 10 M€ en AE et 8 M€ en CP ont contribué au financement du fonds interministériel de prévention de la délinquance (FIPD).
 
@@ -6772,7 +6607,6 @@ Aussi, une large partie des dépenses de fonctionnement (titre 3) exécutées su
 - 12,65 M€ consommés en AE au titre des actions des référents de parcours de radicalisation mais également de contre-discours, de soutien à l’insertion, de soutien à la parentalité, de soutien psychologique, de sensibilisation en et hors entreprise et de lutte contre les dérives sectaires, contre 17,97 M€ en LFI reventilée pour 2022.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 175 -->
 
 ##### Au titre des autres actions de sécurisation (Programme S) :
 
@@ -6785,7 +6619,6 @@ Aussi, une large partie des dépenses de fonctionnement (titre 3) exécutées su
 L’exécution sur le programme « délinquance » est supérieure au montant prévisionnel en LFI compte tenu de l’engagement politique à un soutien renforcé à la création de postes d’intervenants sociaux en commissariat et gendarmerie (ISCG : 8,81 M€) ainsi qu’au renforcement du programme « sécurisation » dont le soutien à la vidéoprotection (19,09 M€).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6830,7 +6663,6 @@ L’exécution sur le programme « délinquance » est supérieure au montant 
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 177 -->
 
 Le CNAPS bénéficie d’une subvention pour charges de service public (SCSP) de 17,5  M€ versée par le programme 216. En 2022, compte tenu des taux de mise en réserve appliqués aux crédits de personnel (0,5  %) et de fonctionnement (4 %), la réserve de précaution s’est élevée à 225 657 €, soit une dotation nette de 17,274 M€. Le montant de la SCSP reste inchangé par rapport à 2021.
 
@@ -6876,7 +6708,6 @@ L’exécution du plafond d’emplois du CNAPS pour 2022 est de 213,3 ETPT, en 
 En 2022, le CNAPS a bien respecter le schéma d’emplois prévu en LFI, avec un solde neutre.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -6907,7 +6738,6 @@ La part des décisions « cas A » (avis positif sans enquête administrative 
 Jusqu’à la réforme intervenue à la fin du premier semestre 2022, tout recours contentieux à l’encontre d’une décision de refus doit faire l’objet d’un recours administratif préalable obligatoire (RAPO) devant la commission nationale d’agrément et de contrôle (CNAC). Le taux de recours devant la CNAC était alors de 9 %, en légère baisse par rapport à 2021 (10 %). Au contentieux, le taux d’annulation des décisions de la CNAC par les juridictions administratives reste stable (28,5 % en 2022 contre 28 % en 2021).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Opérateurs Programme n° 216 179 -->
 
 ###### 2. L’action disciplinaire
 
@@ -6936,7 +6766,6 @@ Un contrat d’objectifs et de performance (COP) pour la période 2018-2021, ado
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, qui a pour objet de définir précisément la situation du patrimoine immobilier de l’opérateur et de définir sa stratégie en matière immobilière dans les prochaines années dans une logique d’accroissement de la performance immobilière, a été adopté par le collège de l’établissement le 9 juillet 2020.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p180-t149 pages=180 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6986,7 +6815,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Opérateurs Programme n° 216 181 -->
 
 <!-- tableau id=p181-t164 pages=181 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7039,7 +6867,6 @@ Cette différence s’explique par un niveau de trésorerie en fin d’exercice 
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p182-t130 pages=182 -->
 - **Unité** : (en milliers d'euros)
@@ -7103,7 +6930,6 @@ Cette différence s’explique par un niveau de trésorerie en fin d’exercice 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Conduite et pilotage des politiques de l'intérieur Opérateurs Programme n° 216 183 -->
 
 <!-- tableau id=p183-t127 pages=183 -->
 - **Unité** : (en milliers d'euros)

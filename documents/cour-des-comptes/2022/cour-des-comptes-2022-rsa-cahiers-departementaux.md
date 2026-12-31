@@ -69,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Chapitre IV  Les résultats de la politique d’insertion ...............................65 I - Les modalités d’évaluation mises en œuvre par les départements ............65
 
@@ -124,7 +123,6 @@ RSA est trois fois supérieure à la moyenne nationale (Martinique et Réunion) 
 - les départements urbains peuplés, relativement pauvres et confrontés à des difficultés financières (Seine-Saint-Denis et Pas-de-Calais) ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - les départements urbains à métropole régionale présentant un taux de
 
@@ -178,7 +176,6 @@ L’Ille-et-Vilaine se caractérise par une croissance démographique deux fois 
 [^1]: 1 Au 1er avril 2020, l’allocataire du RSO perçoit un forfait de 531,94 € par mois si le revenu mensuel du foyer ne dépasse pas 413,90 € pour une personne seule. Au-delà, et dans la limite du plafond des ressources (945,84 €), l’allocation est dégressive et correspond à la différence entre le plafond des ressources et le revenu initial mensuel du foyer. 2 En 2019, La Martinique et La Réunion comptent respectivement 750 et 5 5761 foyers allocataires du RSO pour un coût annuel de 4,68 € et 36,72 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Le Bas-Rhin est un département historiquement riche mais dont les principaux indicateurs économiques et sociaux se dégradent depuis la crise économique de 2008. Cette détérioration s’est traduite par une hausse de 30 % du nombre de bénéficiaires du RSA entre 2009 et 2019. Comme en Ille-et-Vilaine, la moitié des allocataires résident dans le chef-lieu de département, et ils sont près de 75 % à vivre dans l’une des 33 communes de l’Eurométropole de Strasbourg.
 
@@ -232,7 +229,6 @@ Financé par l’État, il s’adresse aux personnes de moins de 25 ans ayant tr
 Il existe, dans tous les départements, une part significative d’allocataires inscrits au RSA depuis plus de cinq ans : ces derniers représentent plus de la moitié des effectifs en Martinique et près de 45 % en Seine-Saint-Denis. Bien que sociologiquement et économiquement différents, les neuf départements de l’échantillon sont donc tous confrontés à une même problématique d’enlisement dans la précarité et d’inefficacité des mécanismes d’insertion pour une frange significative des allocataires du RSA.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les difficultés éprouvées pour sortir du RSA peuvent être multiples.
 
@@ -271,7 +267,6 @@ Le rôle de la mutualité sociale agricole (MSA) est marginal compte tenu du nom
 Quelle que soit la stratégie retenue en matière de RSA, la mise en œuvre et l’animation globale du dispositif nécessitent la signature de multiples partenariats entre les départements et les différents acteurs de l’insertion (CAF, Pôle emploi, État, associations, entreprises d’insertion par l’activité économique, agences régionales de santé, régions, etc.).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Dans le Bas-Rhin, le cadre conventionnel servant de socle à l’articulation des différentes actions d’insertion en faveur des allocataires du RSA s’est avéré particulièrement mouvant : au cours de la période 2009-2019, plans, pactes, protocoles et conventions se sont succédé sans que les instances de coordination prévues par ces textes ne soient réunies pour autant.
 
@@ -324,7 +319,6 @@ Entre 2010 et 2019, les dépenses engagées au titre des allocations RSA (y comp
 Cette tendance, dont les ressorts sont explicités dans les différents cahiers départementaux, résulte à la fois de la hausse du nombre d’allocataires et des montants moyens versés (suite notamment à la revalorisation du montant forfaitaire de l’allocation entre 2013 et 2017 mais aussi à l’évolution des revenus d’activité et aux changements de structure dans l’ancienneté et la composition moyenne des foyers).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Entre 2010 et 2019, le nombre d’allocataires du RSA recensés au 31 décembre a crû de 12 % dans le Pas-de-Calais, de 21 % en Martinique et dans le Bas-Rhin, de 32 % en Seine-Saint-Denis et dans l’Allier.
 
@@ -388,7 +382,6 @@ Rapportées au nombre moyen de foyers, les dépenses nettes de RSA s’avèrent 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La crise sanitaire de la covid 19 a eu une incidence sur le niveau des dépenses. Entre 2019 et 2020, ces dernières ont augmenté de 14 % en Ille-et-Vilaine, de 10 % dans le Bas-Rhin, de 5 % en Gironde, de 4 % dans le Pas-de-Calais. Cette augmentation en valeur s’explique en grande partie par la hausse du nombre d’allocataires au RSA au cours de la même période (augmentation de 11 % en Ille-et-Vilaine, de 8 % dans le Bas-Rhin).
 
@@ -425,7 +418,6 @@ En moyenne, tous allocataires confondus, la prime d’activité, les allocations
 Après consolidation des différentes allocations et primes, les écarts en termes de dépense moyenne par habitant restent donc globalement inchangés entre départements : en 2019, La Réunion présente une dépense annuelle totale de 1 088 € par habitant, contre 137 € en Ille-et-Vilaine.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : dépenses annuelles par habitant en 2019
 
@@ -462,7 +454,6 @@ Les dépenses de gestion du RSA par les CAF et les MSA (instruction, versement e
 Seuls les départements de l’Allier, de l’Aude et de la Gironde ont fait état de frais de gestion pour la MSA (0,4 M€ en 2019 pour ce dernier). Pour les autres territoires, le nombre d’allocataires servis par la MSA est soit nul (outre-mer) soit non significatif.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### C - Les dépenses d’accompagnement
 
@@ -499,7 +490,6 @@ Les dépenses d’intervention des départements regroupent des engagements de n
 Les dépenses engagées en 2019 apparaissent très variables selon les départements : la Seine-Saint-Denis et le Bas-Rhin affichent tous deux une dépense de près de 15 M€ pour un nombre d’allocataires variant du simple au triple. Cette situation s’explique en partie par la situation financière de la Seine-Saint-Denis dont les dépenses d’intervention en faveur de l’insertion des allocataires du RSA sont très faibles en proportion du nombre d’allocataires et de la dépense d’allocation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La Martinique présente le niveau de dépenses le plus faible de l’échantillon (soit 4,76 M€ en 2019). Compte tenu du nombre d’allocataires, cette situation apparaît singulière mais elle s’explique en partie par l’incapacité de la collectivité à suivre et à restituer l’ensemble de ses dépenses en matière de RSA.
 
@@ -532,7 +522,6 @@ La masse salariale de Pôle emploi consacrée au suivi des allocataires du RSA s
 Dans l’Allier, où deux-tiers des allocataires bénéficient d’un accompagnement professionnel, les charges de personnel de Pôle emploi s’élèvent en 2019 à 1,83 M€, contre 0,91 M€ pour celles du Département. La situation s’avère identique en Ille-et-Vilaine où les orientations vers Pôle emploi sont pourtant faibles (25 % environ) mais où l’opérateur mobilise 4,6 M€, contre 1,9 M€ pour le département.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 b) Dépenses d’intervention
 
@@ -581,7 +570,6 @@ Source : Juridictions financières
 Pour financer le transfert de la compétence de gestion du RMI en 2003, l’État a décidé d’affecter aux départements une fraction de la taxe intérieure sur les produits pétroliers, devenue depuis taxe intérieure de consommation sur les produits énergétiques (TICPE). Ce choix a conduit, dès l’origine, à un net décrochage entre la dépense et la recette affectée, décrochage qui s’est accentué par la suite.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 En raison du caractère figé de la fraction transférée, qui découle du principe de compensation au coût historique, et de la dynamique propre de son assiette liée à la consommation de produits pétroliers, la TICPE n’apparaît pas comme un outil de financement adapté à la croissance des dépenses de RSA, notamment en période de crise. Le taux de couverture de la dépense de RMI puis de RSA par la TIPCE n’a d’ailleurs cessé de chuter : ce taux était de 100 % en 2003 et a diminué jusqu’à atteindre 52,6 % au niveau national en 2019.
 
@@ -624,7 +612,6 @@ Le dynamisme de l’allocation RSA, conjugué à la relative stabilité des rece
 La création et la pérennisation de divers fonds de soutien à partir de 2014 n’ont pas permis de réduire l’écart entre les dépenses et les recettes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Entre 2013 et 2019, cet effet a été particulièrement significatif en Seine-Saint-Denis, en Gironde et à La Réunion, pour lesquels le différentiel entre les dépenses de RSA et les recettes affectées a augmenté respectivement de 78,08 M€, 49,00 M€ et 41,68 M€.
 
@@ -663,7 +650,6 @@ Source : Juridictions financières
 Les départements où l’incidence du RSA est la plus faible (Ille-et-Vilaine, Bas-Rhin, Gironde) sont ceux qui affichent le reste à charge (hors DMTO) le plus élevé en valeur relative. Le dispositif actuel, en raison notamment des critères présidant à la répartition interdépartementale des recettes fiscales, conduit donc à majorer la contribution budgétaire des territoires les moins exposés au « risque RSA ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La Réunion, où les adultes bénéficiaires du RSA représentent plus de 10 % de la population, affiche d’ailleurs l’un des taux de reste à charge (hors DMTO et RSO inclus) les plus bas de l’échantillon : 21 % en 2019, soit deux fois moins que l’Ille-et-Vilaine, le Bas-Rhin et la Gironde. Le reste à charge y est inférieur, en valeur absolue, à celui de la Seine-Saint-Denis, et ce malgré un nombre d’allocataires plus élevé (l’île de La Réunion compte environ 10 000 allocataires de plus).
 
@@ -714,7 +700,6 @@ Conséquence de l’écart croissant entre le versement des dépenses d’alloca
 Comme la Guyane et Mayotte en ont bénéficié en 2019, La Réunion a obtenu par la loi de finances pour 2020 la recentralisation du RSA au 1er janvier 2020.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Le transfert à l’État de la compétence en matière d’attribution et de financement de l’allocation RSA s’accompagne du transfert par le département des ressources équivalentes à celles qui étaient consacrées à son financement suivant le principe du « coût historique », utilisé ici de manière symétrique. La récupération par l’État du financement et de la gestion de l’allocation ne s’est pas accompagné par le transfert des personnels du département assurant actuellement ces missions. L’État a pourtant inclus la valorisation financière de ces emplois non transférés, estimés à 0,85 M€.
 
@@ -741,7 +726,6 @@ Les modalités d’instruction des demandes de RSA sont définies aux articles L
 Dans les différents départements de l’échantillon, la procédure dématérialisée tend peu à peu à s’imposer comme le mode de transmission prépondérant des dossiers. La crise sanitaire a été l’occasion d’amplifier ce phénomène : dans le Bas-Rhin, les demandes faites par ce canal sont passées de 57 % en avril 2019 à 85 % en avril 2020. En Gironde, comme dans d’autres départements, le développement de la téléprocédure a été concomitant à la réorganisation des services et à la rationalisation des sites d’accueil de la CAF. Pour les allocataires les plus éloignés du numérique, cette tendance s’est traduite par un transfert des demandes d’instruction vers les associations ou les centres d’action sociale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 2 - Les difficultés d’instruction
 
@@ -773,7 +757,6 @@ Dans plusieurs départements de l’échantillon, le délai nécessaire à l’o
 Les services sociaux du département de l’Ille-et-Vilaine notent que « la suspension de l’allocation, bien que légalement définie, comporte une certaine dose de subjectivité ».
 
 <!-- p. 39 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 39 -->
 
 Dans le Bas-Rhin, la situation disciplinaire des allocataires du RSA apparaît différente selon que leur dossier relève du département ou de la ville de Strasbourg. Malgré la mise en place d’un règlement commun, la pratique se révèle distincte entre commissions territoriales : les commissions de la ville de Strasbourg convoquent chaque année 6 % des allocataires tandis que celles du département en convoquent plus du double. Les taux de maintien des droits sont en revanche identiques.
 
@@ -796,7 +779,6 @@ La détection des fraudes est effectuée par la CAF et la MSA principalement mê
 Direction générale des finances publiques ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - des contrôles sur pièces (y compris dans le cadre de la vérification comptable).
 
@@ -815,7 +797,6 @@ Une expérimentation menée par la CAF de Seine-Saint-Denis sur des bénéficiai
 [^12]: 12 Le datamining est l'exploration et l'analyse de données volumineuses pour découvrir des modèles et des règles significatives 13 Le montant mensuel moyen du RSA des allocataires identifiés s’élevait à 382 euros
 
 <!-- p. 41 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 41 -->
 
 ##### 2 - Les actions engagées contre le non-recours
 
@@ -835,7 +816,6 @@ Pour satisfaire à ces obligations, le président du conseil départemental peut
 [^14]: 14 Les droits et devoirs s’appliquent à tous les bénéficiaires dont le montant des revenus tirés de l'exercice d'une activité professionnelle est, en moyenne mensuelle calculée sur un trimestre de référence, inférieur à 500 euros (article D. 262-65 CASF).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - Un parcours destiné aux jeunes de moins de 25 ans, qui consiste en un accompagnement par une mission locale.
 
@@ -852,7 +832,6 @@ Lorsque l’employabilité d’un allocataire du RSA est jugée suffisante, ce d
 Lorsqu’un allocataire est proche du marché du travail mais n’est pas orienté vers Pôle emploi parce qu’il relève d’un autre réseau d’accompagnement (indépendants, exploitants agricoles, personnes en situation de handicap relevant de CAP emploi, jeunes de moins de 25 ans suivis par les missions locales), celui-ci conclut un CER avec une autre structure du service public de l’emploi.
 
 <!-- p. 43 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 43 -->
 
 #### A - L’orientation des allocataires du RSA
 
@@ -875,7 +854,6 @@ Deux grands types de processus coexistent au sein de l’échantillon : l’orie
 [^15]: 15 D’après Drees, Minima sociaux et prestations sociales, édition 2020, pages 180-181
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 En Seine-Saint-Denis, l’importance des flux a entraîné la mise en place d’un processus d’orientation largement automatisé, dans lequel une proposition d’orientation émane d’un algorithme. Cette procédure permet d’assurer, chaque année, l’orientation rapide de près de 30 000 nouveaux allocataires. Le délai d’orientation estimé se situe entre 19 et 24 jours, selon la cohorte et la règle de calcul prises en compte.
 
@@ -884,7 +862,6 @@ En Gironde, depuis la fin de l’année 2017, les orientations sont déterminée
 Compte tenu d’un flux annuel de nouveaux entrants plus faible, l’Allier a pour sa part fait le choix d’une orientation reposant sur un entretien de diagnostic personnalisé : un questionnaire socio-professionnel est rempli avec chaque allocataire en vue de déterminer de manière précise son orientation. Cette étape, qui dure de trente à soixante minutes, a pour objectif de réaliser un diagnostic de la situation des allocataires en amont de leur parcours (notamment en identifiant leurs atouts et les freins périphériques susceptibles d’empêcher leur retour rapide vers l’emploi). Le délai au cours duquel s’effectue cette orientation est en moyenne de trois à quatre semaines. Les départements de La Martinique, de La Réunion, de l’Aude, du Bas-Rhin, du Pas-de-Calais, d’Ille-et-Vilaine ont eux aussi fait un choix consistant à privilégier un entretien individuel approfondi pour arrêter l’orientation de chaque allocataire.
 
 <!-- p. 45 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 45 -->
 
 L’Aude a pour caractéristique d’avoir confié cette tâche à un groupement d’opérateurs sélectionnés à l’issue d’une procédure de mise en concurrence. Le département, dans ce cadre, arrête l’orientation de chaque allocataire non pas en fonction des évaluations menées par ses propres services mais en fonction d’un diagnostic établi par les opérateurs titulaires du marché public.
 
@@ -895,7 +872,6 @@ Les taux d’orientation recensés par la direction de la recherche, des études
 La faiblesse des taux d’orientation des primo-entrants indique en outre que les dispositifs mis en œuvre ne sont pas de nature à permettre l’orientation des nouveaux allocataires dans le délai fixé par le code de l’action sociale et des familles. Le manque de célérité des échanges de données et des procédures d’entretien aboutit à ce qu’une minorité d’allocataires soient orientés l’année même de leur inscription : 40 % seulement des allocataires de l’Allier nouvellement inscrits en 2019 ont pu être orientés au 31 décembre de cette même année (ils étaient 25 % en Martinique, 50 % dans l’Aude et 51 % à La Réunion).  Seule la Seine-Saint-Denis fait ici exception, pour les raisons décrites précédemment.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t198 pages=46 -->
 - **Titre** : Tableau n° 7 : part des personnes primo-orientées au 31/12 (en %)
@@ -924,7 +900,6 @@ Au-delà des facteurs déjà évoqués, au premier rang desquels l’importance 
 [^16]: 16 Ces chiffres ne sont toutefois pas exactement comparables à l’objectif fixé par le CASF. La Drees se place en effet du point de vue du bénéficiaire : elle fait démarrer le délai d’orientation à la date de la demande de RSA, et non à la date de notification d’ouverture des droits par la CAF ou la MSA. Les chiffres sont donc majorés puisqu’ils intègrent les délais de traitement des caisses.
 
 <!-- p. 47 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 47 -->
 
 La première est le rythme, en général mensuel, de transmission des flux d’informations en provenance de la CAF et de la MSA. Une transmission plus régulière des données permettrait d’assurer une prise en charge plus rapide puisqu’aujourd’hui il peut s’écouler jusqu’à 31 jours entre l’ouverture de droit et sa notification au département pour enclencher le processus d’orientation.
 
@@ -951,7 +926,6 @@ La qualité des informations transmises dans les flux informatiques fait égalem
 L’allongement des délais d’orientation au-delà des plafonds fixés par le CASF constitue un facteur potentiel de démobilisation des allocataires du RSA, lesquels, parce qu’ils se trouvent temporairement privés de leurs droits à l’accompagnement, peuvent se détourner de leurs obligations contractuelles et ne plus respecter certains des devoirs consubstantiels au versement de cette allocation. Dans les départements dont les délais sont les plus importants, les entretiens d’orientation destinés à évaluer la situation de chaque allocataire sont d’ailleurs marqués par un taux d’absentéisme élevé :  35 % à La Réunion et 47 % dans le Bas-Rhin.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Dans l’Aude, l’ampleur des difficultés rencontrées pour établir les diagnostics d’orientation en présence des allocataires concernés a conduit le département à recourir à une orientation d’office vers ses services sociaux en cas d’absence injustifiée. Entre 2013 et 2019, près de la moitié des décisions d’orientation (soit 13 000 environ sur un total de 30 000) ont été ainsi prises sans entretien préalable.
 
@@ -964,7 +938,6 @@ Les différentes stratégies départementales en matière d’orientation et d�
 Si certains départements, comme l’Allier, la Gironde, et La Réunion orientent plus de 60 % de leurs allocataires vers un parcours professionnel supervisé par Pôle emploi, d’autres privilégient un accompagnement social pris en charge par les travailleurs sociaux du département (Ille-et-Vilaine, Pas-de-Calais) ou bien un accompagnement mixte pris en charge par des délégataires de la collectivité (Seine-Saint-Denis, Martinique).
 
 <!-- p. 49 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 49 -->
 
 ###### Graphique n° 11 : répartition des parcours au 31 décembre
 
@@ -981,7 +954,6 @@ Il existe donc un décalage important entre la situation des bénéficiaires du 
 Ces défaillances du circuit d’orientation pourraient être corrigées par le biais de réorientations ultérieures. Plus généralement, les réorientations sont une condition essentielle de l’adaptation continue aux besoins des personnes tout au long de leur parcours d’insertion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Or dans les faits, malgré les incohérences relevées dans les orientations initiales, les réorientations sont rares. En Seine-Saint-Denis par exemple, entre 2014 et 2019, Pôle emploi a soumis au département une moyenne de 320 demandes de réorientation par an pour les bénéficiaires du RSA dont il assurait l’accompagnement, ce qui ne représente que 2,3 % du flux annuel des bénéficiaires orientés vers lui. À Strasbourg, les bénéficiaires suivis par Pôle emploi représentent 40 % des bénéficiaires RSA de la ville mais seulement 2,5 % des réorientations. Dans l’Allier, moins de 5 % des allocataires du RSA, toutes orientations confondues, sont concernés par une réorientation et un changement de référent.
 
@@ -1012,7 +984,6 @@ Au 31 décembre 2019, 181 795 bénéficiaires du RSA sont suivis et accompagnés
 En dépit de son poids institutionnel, Pôle emploi n’est pas représenté de façon homogène dans les différentes instances départementales chargées d’arrêter l’orientation des allocataires du RSA. À La Réunion, Pôle emploi n’est ainsi pas associé aux décisions d’orientation ; en Seine-Saint-Denis, il y est associé depuis 2020 seulement.
 
 <!-- p. 51 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 51 -->
 
 ##### 1 - La contractualisation avec Pôle emploi
 
@@ -1033,7 +1004,6 @@ L’accompagnement des allocataires du RSA s’inscrit dans le cadre des procéd
 - L’accompagnement « Renforcé » : il s’adresse aux demandeurs d’emploi qui ont besoin d’être fortement accompagnés par leur conseiller dans leur trajectoire de retour à l’emploi, notamment à travers de contacts plus intensifs. Les portefeuilles des conseillers sont alors de 97 demandeurs d’emploi en moyenne ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - L’accompagnement « Global » : il est destiné aux demandeurs d’emploi qui présentent un cumul important de difficultés sociales entravant leur capacité d’accès à l’emploi17. Les demandeurs d’emploi sont suivis conjointement par un conseiller de Pôle emploi, dont le portefeuille comporte 59 personnes environ, et par les services sociaux du département.
 
@@ -1052,7 +1022,6 @@ En Martinique, le déploiement de l’accompagnement global s‘est avéré, lui
 [^17]: 17 Ces difficultés sont appelées « freins périphériques à l’emploi ». Pôle emploi en distingue sept familles principales : se loger, se soigner, se déplacer, difficultés financières, contraintes familiales, insertion communication, difficultés administratives
 
 <!-- p. 53 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 53 -->
 
 ##### 4 - La répartition des allocataires du RSA entre les différentes modalités d’accompagnement
 
@@ -1073,7 +1042,6 @@ Dans le Bas-Rhin, l’accompagnement « global » se révèle élevé (6 % des a
 La Seine-Saint-Denis a quant à elle presque supprimé l’accompagnement « suivi », comme le Pas-de-Calais, mais sans avoir pour autant développé le « global », qui est le plus faible de l’échantillon (1 %) avec l’Outre-mer.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 La Réunion est dans une situation doublement atypique : l’accompagnement « guidé » rassemble à lui seul 76 % des allocataires, tandis que le « renforcé » est moins développé qu’ailleurs (7 %), de même que le « global » (1 %).
 
@@ -1096,7 +1064,6 @@ En Seine-Saint-Denis par exemple, en 2019 :
 - Les personnes cumulant les trois difficultés (RSA, chômage de très longue durée et niveau de formation brevet des collèges ou inférieur) ne sont que 5 % à bénéficier d’un accompagnement intensif.
 
 <!-- p. 55 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 55 -->
 
 ##### 5 - Le contenu et la fréquence de l’accompagnement
 
@@ -1113,7 +1080,6 @@ Paradoxalement, les départements les plus pauvres de l’échantillon sont ceux
 En termes de contenu, les prestations réalisées par Pôle emploi sont peu nombreuses. En accompagnement « Renforcé », qui constitue l’une des deux modalités de suivi intensif, les allocataires du RSA bénéficient d’une prestation tous les deux ans en moyenne : le nombre de prestation réalisée par allocataire et par an était en 2019 de 0,3 en Seine-Saint-Denis tout comme en Ille-et-Vilaine.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### 6 - Le suivi dans le temps
 
@@ -1130,7 +1096,6 @@ Pour ces personnes, la réponse proposée par Pôle emploi, laquelle est destin�
 Les résultats de l’accompagnement des allocataires RSA par Pôle emploi sont ici présentés à travers deux indicateurs. Le tableau ci-dessous présente les taux mensuels moyens d’accès à l’emploi des bénéficiaires du RSA (« BRSA ») selon le mode d’accompagnement dont ces derniers bénéficient.
 
 <!-- p. 57 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 57 -->
 
 <!-- tableau id=p057-t198 pages=57 -->
 - **Titre** : Tableau n° 10 : taux mensuels moyens d’accès à l’emploi (2019)
@@ -1172,7 +1137,6 @@ Les résultats de l’accompagnement des allocataires RSA par Pôle emploi sont 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les taux mensuels d’accès à l’emploi des allocataires du RSA sont globalement faibles. En valeur absolue, ils oscillent entre 0,9 et 6,2% par mois en moyenne selon les départements. Dans chaque territoire, la probabilité de leur retour à l’emploi est ainsi deux fois moins élevée que celle des autres demandeurs d’emploi.
 
@@ -1189,7 +1153,6 @@ Comme l’accompagnement professionnel assuré par Pôle emploi, l’accompagnem
 [^18]: 18 L’article 262-29 du code est très précis sur ce point : « Lorsqu'il apparaît que des difficultés tenant notamment aux conditions de logement, à l'absence de logement ou à son état de santé font temporairement obstacle à son engagement dans une démarche de recherche d'emploi, vers les autorités ou organismes compétents en matière d'insertion sociale. »
 
 <!-- p. 59 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 59 -->
 
 L’étude des conditions dans lesquelles se déploie l’accompagnement social montre des faiblesses, à la fois sur le plan quantitatif et qualitatif, qui font peser un doute sérieux quant à sa véritable consistance.
 
@@ -1222,7 +1185,6 @@ Le délai de contractualisation prévu par le code de l’action sociale et des 
 En computant les délais successifs nécessaires à l’instruction, à l’orientation et à la contractualisation, la prise en charge des allocataires du RSA dans un parcours d’insertion n’est finalement effective qu’au bout de cinq à six mois : 126 jours en Seine-Saint-Denis, 135 jours dans l’Allier et le Bas-Rhin, 177 jours à La Réunion et 192 en Martinique.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t198 pages=60 -->
 - **Titre** : Tableau n° 12 : délais de procédure par phase (2019)
@@ -1264,7 +1226,6 @@ En matière de taux de contractualisation, les situations divergent selon les te
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 61 -->
 
 ##### 2 - Le manque de substance des CER
 
@@ -1293,7 +1254,6 @@ L’analyse du contenu même des contrats met par ailleurs en évidence un défa
 Actions : 9 types d'actions possibles : santé ; logement ; mobilité ; garde ; social autre ; formation ; embauche ; immersion ; professionnel autre. Source : Juridictions financières, analyse d'échantillons de CER tirés aléatoirement
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Dans de nombreux contrats examinés, les actions prescrites sont du type : « s’occuper de son enfant », « trouver un mode de garde », « mettre en place un suivi médical ». De façon plus générale, les actions ne sont que rarement intensives, peu tournées vers le retour à l’emploi (ce qui explique que les actions de formation sont peu mobilisées), et dans bien des cas les contrats signés désignent par le terme d’ « actions » des positions de principe qui relèvent de préceptes comportementaux sans rapport avec l’implication des pouvoirs publics19.
 
@@ -1314,7 +1274,6 @@ En Seine-Saint-Denis, une étude réalisée en 2016 sur échantillon aléatoire 
 [^19]: 19 On pourra citer un contrat consulté d’une durée de six mois, signé en 2015 et jamais renouvelé alors que la personne était encore au RSA au 2019. Il portait comme action à mener, classée dans la catégorie « autre », le fait d’accoucher.
 
 <!-- p. 63 -->
-<!-- entete-page: LA GESTION DU RSA ET L’ACCOMPAGNEMENT DE SES BÉNÉFICIAIRES 63 -->
 
 130 000 entretiens annuels ont été réalisés, dont 35 % pour les allocataires du RSA. Parmi ces derniers, 28 % ont bénéficié d’au moins un entretien, 21 % de deux entretiens, 14 % de trois entretiens, 10 % de quatre entretiens et 26 % de cinq entretiens et plus.
 
@@ -1347,7 +1306,6 @@ Dans l’Allier, les tableaux de bord financiers de la direction de l’insertio
 En Martinique, les bilans afférents au RSA s’avèrent rares et incomplets, en raison notamment d’un fonctionnement cloisonné entre deux directions (direction de l’action sociale d’une part et direction de l’économie sociale et solidaire et de l’insertion d’autre part), huit antennes locales et huit circonscriptions médico-sociales.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 À La Réunion, aucun service n’est à proprement parler chargé du suivi des taux et des délais d’orientation et de contractualisation : seuls sont observés les indicateurs de réalisation des actions du PDI et le nombre de bénéficiaires du RSA. L’assemblée départementale n’est donc informée des besoins des allocataires qu’au moment de l’adoption du PDI, de sa prolongation ou de son échéance.
 
@@ -1390,7 +1348,6 @@ En Seine-Saint-Denis, les fiches actions du Programme départemental d’Inserti
 prévoyait également deux indicateurs de suivi : le taux de présence dans les formations financées par le conseil général et le taux de sortie positive des personnes, après avoir bénéficié d’un PDI.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ##### 4 - Des objectifs qui peuvent conduire à un diagnostic erroné
 
@@ -1419,7 +1376,6 @@ Une étude des trajectoires des bénéficiaires du RSA a été réalisée à par
 Cet exercice s’est heurté à des difficultés de disponibilité des données dans les bases de gestion des départements : aussi, n’a pu être retenu qu’un petit nombre de variables, à caractère administratif, relatives à la situation individuelle des personnes (notamment genre, âge, situation familiale, niveau de formation) et à leur situation dans le RSA (présence dans le RSA, signature d’un contrat d’accompagnement, orientation vers Pôle emploi). En revanche, dans la majorité des cas, aucune donnée relative au contenu de l’accompagnement, comme la tenue de rendez-vous de suivi ou la prescription de formations ou d’autres prestations, n’est renseignée dans les systèmes d’information. L’absence de saisie de ces données constitue une limite importante pour la gestion du RSA, qu’il convient de souligner indépendamment des résultats présentés ici.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les trajectoires d’accompagnement et de sortie du RSA sont calculées pour la génération des allocataires entrés au RSA au premier trimestre de 2014, sur une durée totale de six ans. Sur l’échantillon considéré21, l’analyse des taux de sortie permet de conforter les principaux constats énoncés dans les rapports départementaux, à savoir :
 

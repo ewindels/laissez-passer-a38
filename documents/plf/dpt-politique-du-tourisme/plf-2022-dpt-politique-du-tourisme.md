@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -77,7 +76,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique du tourisme
 
@@ -86,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## POLITIQUE DU TOURISME
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique du tourisme DPT LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -118,10 +115,8 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -140,7 +135,6 @@ La saison estivale 2021 a enregistré un début de reprise, grâce en particulie
 Dans ce contexte de crise, le Gouvernement a donc pris différentes mesures, et ce dès mars 2020. Certaines mesures sont spécifiques au tourisme, d’autres amplifient, pour ce secteur, des mesures générales décidées pour l’ensemble de l’économie. Certaines décisions ont été prises dès mars 2020. D’autres mesures ont connu plusieurs approfondissements au fil du déroulement de la crise sanitaire qui ont été notamment décidés lors du Comité interministériel du tourisme du 12 octobre 2020. Pour rappel, un plan tourisme a été annoncé lors du 5 e comité interministériel du tourisme (CIT) du 14 mai 2020, conjuguant aides d’urgence et mesures de relance. Le tourisme était alors le premier secteur de l’économie faisant l’objet d’un tel soutien spécifique. Outre les dispositifs de soutien, des feuilles de route territoriales ont également été conclues, en particulier avec la Corse et la Ville de Lourdes.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 11 -->
 
 La première mesure spécifique au secteur a consisté dans la prise de l’ordonnance n° 2020-315 du 25 mars 2020, dite ordonnance « avoirs ». Cette ordonnance a particulièrement concerné les agences de voyage mais également les hôtels et locations saisonnières. L’ordonnance « avoirs » a permis aux voyagistes de ne pas rembourser les prestations annulées dans les délais habituels et de fournir aux clients des avoirs qui ne peuvent pas être remboursés avant 18 mois, valables pour des prestations équivalentes.
 
@@ -157,7 +151,6 @@ D’autres mesures de soutien ont été mises en place. Elles sont souvent gén�
 - Concernant les cotisations sociales et patronales, lors de la 1ère vague (mars à juin 2020), les entreprises de moins de 250 salariés appartenant aux secteurs S1 et S1bis ont pu bénéficier d’une exonération d’une partie des cotisations et contributions patronales et d’une aide au paiement des cotisations et contributions sociales correspondant à 20% des salaires versés au cours du mois précédent (hors revenus d’activité partielle). Ces mesures ont été réinstaurées à l’automne 2020, avec la 2e vague épidémique. Les entreprises des secteurs S1 et S1bis de moins de 250 salariés ont donc pu bénéficier à nouveau de ces dispositifs, à condition cette fois d’avoir subi une interdiction d’accueil du public ou une perte de chiffre d’affaires d’au moins 50 %. Ensuite, pour les mois de juin à août 2021, afin de soutenir l’emploi et de permettre le retour au travail de salariés en activité partielle, l'aide au paiement des cotisations et contributions sociales a été maintenue mais a évolué. Le critère de seuil minimum de perte de chiffre d’affaires a été supprimé.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 ## D’autres dispositifs complètent ce soutien, notamment les mesures suivantes :
 
@@ -204,7 +197,6 @@ L’action de l’État, en matière de tourisme, ne se limite pas aux crédits 
 Depuis le projet de loi de finances pour 2012, la DGE élabore, avec la coopération d’autres ministères, le présent document de politique transversale (DPT) relatif au tourisme. L'objectif de ce document est de présenter l'effort budgétaire total de l'État en faveur du tourisme.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 13 -->
 
 À ce jour, hors dépenses fiscales et hors impact du COVID 19, l’effort global de l’État est évalué à près de 5 milliards d’euros (crédits de paiement en LFI 2019) portés par 21 programmes budgétaires relevant de 13 missions.
 
@@ -235,7 +227,6 @@ Le plan d’investissement dédié au tourisme de montagne « Avenir Montagnes�
 Une consultation citoyenne sur le tourisme durable a par ailleurs été lancée en 2021, dans le cadre de laquelle près de 50 000 contributeurs ont proposé des pistes et projets pour renforcer l’évolution vers un tourisme plus responsable et améliorer l’offre touristique française.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 L’impact de la crise sanitaire a mis en avant la nécessité de recréer les conditions de l’attractivité du territoire. La réassurance sanitaire favorisera le retour des clientèles internationales et la mise en place d’une stratégie ambitieuse permettra de gagner en compétitivité.
 
@@ -258,7 +249,6 @@ L’objectif de cet appel à projets, doté de 150 000 €, était de sélection
 La DGM-DE a soutenu financièrement le développement de la filière et encourage son ouverture internationale et l’accueil de touristes étrangers par l’appui à la mise en place d‘un programme spécifique de communication et le déploiement d’actions de sensibilisation et de formation des entreprises du secteur.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 15 -->
 
 ## Itinérance
 
@@ -279,7 +269,6 @@ En parallèle de nouveaux services numériques au bénéfice de l’expérience 
 La valorisation et le développement du tourisme culturel est un élément central de la politique touristique française. Avec plus de 8 000 musées dont 1 200 possèdent le label « Musées de France », 1 500 festivals, 14 100 monuments classés, 40 sites culturels inscrits sur la liste du patrimoine mondial de l’UNESCO, sans oublier les parcs, jardins d’exception et tout le patrimoine immatériel scientifique et technique, l’offre culturelle et patrimoniale représente l’un des principaux atouts touristiques de la France. Conscient du poids du tourisme culturel et de la nécessité d’accompagner la filière, les ministères chargés de la culture et du tourisme ont signé une convention cadre pour doter la France d’une stratégie plus offensive pour accroître les retombées économiques touristiques à travers la valorisation des sites et événements culturels. Le MEFR, le MEAE et le Ministère de la culture mènent en ce sens plusieurs actions coordonnées :
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 - développement de la marque Qualité Tourisme dans les lieux de visite culturelle ;
 
@@ -302,7 +291,6 @@ En 2020, la DGE a amorcé une démarche plus ambitieuse et plus globale d’anim
 Pour l’avenir, les actions de la DGE viseront ainsi à mettre en place une communauté d’innovation tourisme rassemblant les différents acteurs du tourisme (startups, grands groupes, acteurs institutionnels et pouvoirs publics). Aujourd’hui le réseau compte, en sus de France Tourisme Lab et de ces startups, 40 activateurs de l’innovation en région. Demain, la DGE souhaite mettre en place une communauté « French Tourism » puissante avec le soutien des institutionnels qui accompagnent l’innovation de manière transversale (BPI, French Tech, Business France). Dans le cadre de cette communauté, plusieurs programmes de grande ampleur pourront être proposés, tels que des dispositifs concrets d’aide à l’émergence de licornes françaises du tourisme et le développement d’un plus grand nombre de startups sur le territoire national ou la mise en place d’une plateforme de connexion et d’information. En outre, la DGE continuera à favoriser l’émergence d’évènements phares créateurs de valeurs pour l’écosystème. Enfin, la DGE poursuivra la promotion auprès de la filière, via cette communauté « French Tourism », de grands programmes nationaux accompagnement la transition et la transformation des acteurs (France num, gaia-x) et mis en place de la gouvernance nécessaire pour porter ces sujets matière d’hébergement et de location touristique. Les plateformes numériques d’intermédiation ont acquis un poids considérable dans le secteur du tourisme, nécessitant des outils de régulation adaptés.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Politique du tourisme DPT 17 -->
 
 Pour la réservation hôtelière, l’article 133 de de la loi sur la croissance, l’activité et l’égalité des chances économiques du 6 août 2015, codifiée dans le code du tourisme à l’article L. 311-5-1, a imposé le mandat dans les relations entre hôteliers et plateformes et interdit la clause de parité tarifaire (qui obligeait les hôteliers à fournir leur meilleure offre aux plateformes). Ces dispositions visent à rendre leur liberté commerciale aux hôteliers vis-à-vis des plateformes.
 
@@ -323,7 +311,6 @@ De manière plus structurelle, la DGE contribue aux actions visant à lever les 
 Ces actions nationales, portées au plus près du terrain, en lien étroit avec les représentants institutionnels et les professionnels du tourisme se doublent d’un engagement international de la France porté par le MEAE, tout particulièrement au sein des enceintes et institutions internationales (G20 Tourisme, Organisation mondiale du tourisme) et dans le cadre d’accords bilatéraux de coopération. Ces engagements contribuent au rayonnement de l’offre touristique française, à la reconnaissance et à l’exportation de l’expertise et des savoir-faire français, au rapprochement des cadres normatifs nationaux et visent à favoriser l’accès des acteurs économiques français aux marchés étrangers. La France poursuit également une active politique européenne visant à favoriser la coordination des pratiques et des dispositifs de soutien aux acteurs du tourisme. La Présidence française de l’Union européenne au premier semestre 2022 permettra d’accentuer cette dynamique européenne et de renforcer la place de la France et de ses acteurs dans l’écosystème européen du tourisme.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique du tourisme DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2022 -->
 
 \1. Les données de fréquentation hôtelière citées proviennent de : Insee Focus n°201 – 31 août 2020
 
@@ -348,14 +335,12 @@ OBJECTIF DPT-2406 : Préserver le patrimoine culturel
 OBJECTIF DPT-2408 : Protéger les ressources naturelles
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX Politique du tourisme VACANCES DPT 19 -->
 
 # AXE 1 : AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX VACANCES
 
 OBJECTIF DPT-2403 : Améliorer la qualité de services
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique du tourisme DPT AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX VACANCES PLF 2022 -->
 
 ## OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -405,7 +390,6 @@ Dans l’attente d’une visibilité suffisante sur l’évolution du trafic a�
 Comme leviers pour améliorer la fluidité de l’espace aérien et donc la ponctualité des vols, la DSNA développe notamment des outils collaboratifs connectés au gestionnaire de réseau européen (Network manager). ils permettent d’anticiper les charges de trafic et de soutenir l’efficacité des vols en temps réel et ce en liaison avec les compagnies aériennes et les grands aéroports. Cette synergie sera renforcée par le déploiement de 4-FLIGHT.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 AMÉLIORER L'OFFRE TOURISTIQUE ET FAVORISER L'ACCÈS D'UN PUBLIC ÉLARGI AUX Politique du tourisme VACANCES DPT 21 -->
 
 ## INDICATEUR P205-857-860
 
@@ -433,7 +417,6 @@ La cible 1.3.a peut être fixée à un niveau de référence 2018, les progrès 
 Pour la cible 1.3.b le taux 2018 est de 10/628 , 10 transmissions au parquet pour 628 inspections environnement (source Thetis EU).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2022 -->
 
 # AXE 2 : RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE
 
@@ -478,7 +461,6 @@ Ce sous-indicateur permet de mettre en parallèle le nombre de cours dispensés 
 Périmètre : Établissements à autonomie financière pluridisciplinaires (EAF) et alliances françaises conventionnées (AF) dans le pays disposant d'un service de coopération et d'action culturelle (hors poste de présence diplomatique).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 23 -->
 
 Sous-indicateur 3 : « Nombre de candidats aux certifications en langue française »
 
@@ -513,7 +495,6 @@ Le prévisionnel actualisé 2021 se chiffre à 808 000 élèves, – 5 % en des
 Le prévisionnel 2022 s’élève à 850 000 élèves (soit une réévaluation de +5% de la prévision 2021 initiale).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2022 -->
 
 ## Sous-indicateur 2 : « Nombre d'heures/élèves de cours de langue des établissements du réseau culturel et de coopération et du réseau des Alliances françaises »
 
@@ -542,7 +523,6 @@ Plusieurs pays font/feront l’objet d’un accompagnement, à leur demande, ou 
 Les enjeux liés aux certifications et diplômes de langue française sont importants à plus d’un titre pour le réseau de coopération et d’action culturelle. Ces produits de haut de gamme, reconnus au niveau international, contribuent de manière très significative à la performance des centres de langue des Alliances françaises comme des Instituts français, participent ainsi à l’amélioration de leurs résultats en terme d’autofinancement et en renforcent l’attractivité.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 25 -->
 
 Ils constituent des instruments de valorisation de l’expertise française en matière d’enseignement du français et s’intègrent à la stratégie de coopération éducative et linguistique des postes en accompagnant par exemple l’essor du label LabelFrancÉducation, et de l’enseignement bilingue plus globalement. Ils jouent un rôle majeur dans le cadre de la mobilité étudiante et participent à la professionnalisation des enseignants.
 
@@ -589,7 +569,6 @@ Universcience, délégation stratégie, prospective et grands événements (DSP-
 Mode de calcul : Conformément au COP 2017-2020, le taux de satisfaction des visiteurs est calculé sur la base d’une moyenne pondérée par la fréquentation de chacun des sites (Explora, Cité des sciences et de l’industrie, Cité des enfants et Palais de la Découverte). On calcule ici la part des visiteurs d’Universcience attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite. Il s’agit d’un indicateur composite élaboré par l’établissement permettant de noter tous les aspects d’une visite. L’enquête est conduite par un observatoire des publics sur des échantillons représentatifs, tout au long de l’année, sur les espaces de la Cité des sciences (Explora, Cités des enfants) et du Palais de la découverte.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2022 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -648,7 +627,6 @@ N2 = Nombre cumulé de visiteurs dans les murs et hors les murs des lieux de cr�
 Dans le domaine du spectacle vivant, le niveau de fréquentation fournit un premier élément d’évaluation de l’attractivité des établissements, résultant à la fois de leur ambition artistique, de leur rayonnement local et de leur politique tarifaire. La progression de cet indicateur doit être recherchée par la mise en place de dispositifs, notamment tarifaires, visant à mieux répondre aux attentes du public, sans limiter toutefois la capacité des établissements à prendre des risques artistiques en matière de création contemporaine. Les établissements sont tributaires, d’une saison à l’autre, de variations éventuelles du succès rencontré par les spectacles auprès du public, mais aussi d’événements exogènes (réalisation de travaux, mouvements sociaux, contexte sécuritaire dégradé).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 27 -->
 
 La prévision 2021 est largement actualisée à la baisse, presque de moitié. Il convient en effet de prendre en compte une fermeture deux fois plus longue que pour l’exercice 2020, les différentes conditions de reprises d’activité et de jauges autorisées (35 % de jauge de mi-mai à mi-juin, 65 % de mi-juin à mi-juillet, puis 100 % à partir de la mi-juillet), l’effet du « pass sanitaire » instauré en juillet 2021, ainsi que de la situation spécifique de l’Opéra national de Paris, contributeur majeur de cet indicateur dont l’activité aura été impactée par la fermeture liée à la crise sanitaire et à des travaux scéniques. La prévision 2022 est quant à elle portée à un niveau légèrement plus élevé que le résultat 2020.
 
@@ -686,7 +664,6 @@ Mode de calcul :
 1ère ligne : N1/N2 en % où :
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2022 -->
 
 N1 = Nombre de représentations des spectacles hors ville siège (dans ou en dehors de la région d’origine en France et à l’étranger) au cours des saisons n-3/n-2, n-2/n-1 et n-1/n pour les opérateurs, saison n-3/n-2, année civile n-2 et n-1 pour les centres dramatiques nationaux, centres chorégraphiques nationaux, années civiles n-3, n-2 et n-1 pour les opéras nationaux en région ; ;
 
@@ -729,7 +706,6 @@ Source des données  :
 3ᵉ ligne : Centre des monuments nationaux (CMN) (Observatoire des publics), Domaine national de Chambord, Cité de l’architecture et du patrimoine (CAPA), musées nationaux relevant du programme 175 « Patrimoines » (statistiques sur les musées nationaux services à compétence nationale de l’Établissement public de la Réunion des musées nationaux et du Grand Palais des Champs-Élysées, données des musées nationaux opérateurs et services à compétence nationale).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 29 -->
 
 Les données ont été actualisées en fonction des actualisations faites par les établissements pour l’année 2019.
 
@@ -778,7 +754,6 @@ Source des données  :
 elle prend en compte l’ensemble des musées nationaux (liste établie par le code du patrimoine) sous tutelle de la direction générale des patrimoines relevant du programme 175. A compter du 1er janvier 2017, les crédits et emplois de l’Établissement Public du Palais de la Porte Dorée ont été transférés du programme 224 vers le programme 175 ; compte tenu des contraintes techniques liées à cette bascule, l’intégration de l’EPPPD au périmètre de calcul de cet indicateur n’a été effective qu’à compter du RAP 2018.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2022 -->
 
 Les données RAP ont ainsi été mises à jour en fonction des données fiabilisées et consolidées des établissements pour l’année 2019.
 
@@ -841,7 +816,6 @@ N2 : nombre de personnes ayant répondu à l'enquête.
 Le ministère s’engage à offrir aux publics des institutions culturelles relevant de la direction générale des patrimoines le niveau le plus élevé de satisfaction à l'égard de leur visite. Aussi, l’objectif est de maintenir un très haut niveau de satisfaction avec une proportion d’au moins 75 % de visiteurs se déclarant « très satisfaits ». Ce nouvel indicateur remplace les deux précédentes mesures de la satisfaction et offre un aperçu simple et lisible de l’évolution de la perception qu’ont les publics de leur expérience de visite dans les institutions culturelles patrimoniales.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE Politique du tourisme SA CULTURE DPT 31 -->
 
 ## INDICATEUR P185-12112-14046
 
@@ -884,7 +858,6 @@ Les projections pour 2021 conduisent à évaluer à 50 millions le nombre de vis
 Face à l’ampleur de la crise, le gouvernement s’est mobilisé fortement auprès des acteurs du tourisme. Les pouvoirs publics ont tenu dès le départ à s’engager dans l’accompagnement du secteur dans la durée, de manière concrète et immédiate, avec la mise en place du plan tourisme porté à hauteur de 18 Md€, mais également le prêt garanti par l’État (PGE) et PGE saison, la prise en charge de l’activité partielle et l’annulation des loyers et redevances d’occupation du domaine public pour les TPE et PME pendant la durée de fermeture administrative. Deux comités interministériels du tourisme tenus en 2020 ont conduit à la mise en place, à l'extension et à la prolongation de ces dispositifs. Au 31 juillet 2021, ce sont plus de 35 Md€ qui ont été engagés au titre des mesures d’urgence. Dans le cadre du plan France Relance présenté par le Premier Ministre en septembre 2020, un fonds dédié au tourisme durable a par ailleurs été doté de 50 M€, afin d’accompagner la transition durable des activités touristiques. Ces mesures de soutien ont permis de sauvegarder le secteur et d'encourager la restructuration et l'amélioration qualitative de l'offre touristique, participant au renforcement de l'attractivité de la destination France. Elles ont été conjuguées avec une active campagne de promotion à l'international. L'opérateur Atout France a ainsi été fortement mobilisé par de nouvelles actions de communication, notamment dans le cadre d'une campagne européenne de promotion de la Destination France, ciblant 10 pays européens prioritaires, lancée en mai 2021.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique du tourisme DPT RENFORCER LA VALORISATION TOURISTIQUE DU PATRIMOINE DE LA FRANCE ET DE SA CULTURE PLF 2022 -->
 
 Les incertitudes de la crise sanitaire ne permettent pas à ce stade de se projeter sur les résultats envisagés pour les exercices 2022 et 2023.
 
@@ -925,7 +898,6 @@ N2 = Somme des CP exécutés sur les titres 5 et 6 (investissement) pour la rest
 Conformément aux recommandations du rapport de la mission d’audit de modernisation sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques  » (avril 2006), le ministère s’engage à continuer à maintenir a minima à 15 % la part des crédits des monuments historiques allouée à la conservation en amont par rapport aux crédits alloués à la restauration. Le maintien de cet objectif dans le temps est la garantie d’une utilisation optimale des crédits ouverts en loi de finances. Les prévisions et la cible ont donc été fixées en conséquence.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique du tourisme DPT DÉVELOPPER UN TOURISME DURABLE RESPECTUEUX DE L'ENVIRONNEMENT PLF 2022 -->
 
 # AXE 3 : DÉVELOPPER UN TOURISME DURABLE RESPECTUEUX DE L'ENVIRONNEMENT
 
@@ -966,7 +938,6 @@ Les données 2018 et 2019 incluent les pollutions observées en métropole et da
 La fluctuation entre le réalisé de 2019 (5,1) et celui de 2020 (14) invite à la prudence et à retenir un objectif cible médian à 10 %. L’année 2020 ne peut, en effet, être retenue comme une année de référence compte tenu du contexte particulier lié à la pandémie.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 35 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1049,10 +1020,8 @@ La fluctuation entre le réalisé de 2019 (5,1) et celui de 2020 (14) invite à 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1080,7 +1049,6 @@ Le programme 102 structure l’aide aux demandeurs d’emploi, en particulier le
 L’action du ministère s’appuie sur un service public de l’emploi (SPE) constitué d’acteurs aux offres de services complémentaires, présents sur l’ensemble du territoire et travaillant à développer des synergies locales pour atteindre les objectifs communs du programme : Pôle emploi, les missions locales et les Cap emploi.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 39 -->
 
 La mise en place du plan #1jeune1solution annoncé en juillet 2020 a permis de développer plus avant les collaborations entre les acteurs du SPE autour du public jeunes fortement affecté par la crise, notamment à travers la mise en place d’objectifs territoriaux partagés entre Pôle emploi et les missions locales. Cette recherche de complémentarité sera amplifiée en 2022. En particulier, il s’agira de :
 
@@ -1099,7 +1067,6 @@ Ainsi, il est prévu d’améliorer et adapter l’offre de service de Pôle emp
 Les orientations et actions stratégiques de Pôle emploi définies par la convention tripartite 2019-2022 conclue entre l’État, Pôle emploi et l’Unédic, ainsi que les objectifs et cibles associés, devront être adaptés afin de tenir compte des conséquences de la crise sanitaire et économique. Les moyens supplémentaires dont a bénéficié Pôle emploi dans la cadre du plan de relance ont permis à faire face à une hausse du nombre de demandeurs d’emploi, tout en maintenant la qualité de l’accompagnement, en particulier en direction des publics les plus éloignés de l’emploi et les plus fragilisés, sans pour autant remettre en cause les actions structurantes de la convention tripartite qui paraissent pertinentes malgré le contexte économique dégradé (nouveau diagnostic de la situation et des besoins du demandeur d’emploi, personnalisation accrue de l’accompagnement, développement de l’accompagnement global, appui renforcé au recrutement en cas de difficultés de recrutement). L’année 2022 sera consacrée à l’évaluation et aux négociations entre État, Unédic et Pôle emploi en vue de préparer la nouvelle convention tripartite.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Il est également prévu en 2022 de soutenir la mobilisation du réseau des missions locales dans l’accompagnement des jeunes, notamment en réponse à l’obligation de formation jusqu’à 18 ans, et la montée en puissance du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et de la Garantie Jeunes et dans l’orientation des jeunes vers les parcours de formation qualifiants vers les métiers d’avenir, en intégrant lorsque c’est nécessaire une étape préalable de formation préqualifiante.
 
@@ -1118,7 +1085,6 @@ Le gouvernement a réformé en 2018 le dispositif des contrats aidés avec la cr
 En réponse aux effets de la crise sanitaire, le plan « #1jeune1solution », a permis le financement de 130 000 contrats dédiés aux jeunes en 2021 dans le secteur non-marchand (Parcours emploi compétences - PEC) et dans le secteur marchand (Contrats initiative emploi - CIE), grâce aux financements de la mission « Plan de relance ». En complément, 48 000 parcours emploi compétences destinés aux résidents en quartiers prioritaires politique de la ville (QPV) ou en zone de revitalisation rurale (ZRR), soit le doublement du réalisé de 2020 ont été ouverts, dans le cadre de nouvelles mesures pour prévenir et lutter contre la pauvreté. En 2022, dans le contexte de la sortie progressive de la crise, le PLF prévoit de revenir à un contingent PEC plus proche du tendanciel pré-crise, qui permettra d’assurer le renouvellement éventuel des contrats signés en 2021, et de financer 45 000 nouvelles entrées en CIE jeunes.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 41 -->
 
 Les exigences qualitatives attachées aux contrats aidés (accompagnement, formation obligatoire pour les PEC) depuis la réforme de 2018 se poursuivront en 2022. La réforme qualitative des contrats aidés concerne aussi bien les PEC du secteur non-marchand que les CIE du secteur marchand déployés depuis 2021. Ainsi la prestation « Compétences PEC » se poursuivra en 2022 et s’appliquera systématiquement à toutes les entrées en contrats aidés. Cette prestation, lancée en 2019 dans une phase expérimentale et financée dans le cadre du Plan d'investissement dans les compétences (PIC), propose une valorisation des acquis de l’expérience permettant d’obtenir tout ou partie d’une certification professionnelle.
 
@@ -1141,7 +1107,6 @@ Accompagnement vers et dans l’emploi des personnes en situation de handicap
 La période inédite liée à la crise sanitaire a rappelé le rôle pivot dans les territoires des entreprises adaptées (EA) pour accompagner vers l’emploi les travailleurs en situation de handicap les plus éloignés du marché du travail ou ceux qui risquent de perdre leur emploi en raison de leur handicap.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le fonds d’accompagnement à la transformation des entreprises adaptées (FATEA) permet d’accompagner le changement d’échelle des EA en soutenant des filières porteuses et créatrices d’emplois. L’exercice 2022 permettra de poursuivre des projets nationaux ambitieux lancés pendant la crise sanitaire et dont l’ambition s’étend sur plusieurs années.
 
@@ -1172,7 +1137,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 - plusieurs programmes du PIC renforcent l’efficacité des démarches d’amélioration et de territorialisation en faveur de l’accès des jeunes à l’emploi. Ainsi, les actions prévues pour le repérage des jeunes les plus en difficulté engagées en 2019 se poursuivent en 2022 dans le cadre d’une 2nde vague d’appels à projets dotés de 40 M€. En complément de la dimension territoriale de cet appel à projets, un volet national vise à « aller vers » les publics dits « invisibles » à travers des « maraudes » dans l’espace numérique, afin de prendre en compte la présence plus importante des jeunes dans l’espace numérique, amplifiée par la crise. Le plan finance également des parcours supplémentaires au sein du réseau des écoles de la 2 e chance (E2C) ou de l’Établissement pour l'insertion dans l'emploi (EPIDE) ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 43 -->
 
 - un ensemble de mesures d’ampleur à destination des jeunes a été mis en œuvre dans le cadre du plan #1jeune1solution pour faire face aux crises sanitaire et économique traversées depuis mars 2020. Le plan renforce plusieurs dispositifs mis en œuvre grâce aux crédits portés dans le programme 102. En 2021, les moyens supplémentaires alloués aux missions locales ont porté l’ambition du renforcement des entrées en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA) et en Garantie jeunes. Cette ambition sera poursuivie en 2022 et assurée par le déploiement d’une enveloppe de 689,26 M€ en autorisations d’engagement et 596,78 M€ en crédits de paiements à destination des missions locales permettant notamment l’accompagnement de 200 000 nouveaux bénéficiaires en Garantie jeunes ;
 
@@ -1205,7 +1169,6 @@ Le programme 103 comporte plusieurs objectifs :
 Dans le cadre de la sortie de crise progressive anticipée en 2022, la priorité du programme est d’accompagner les entreprises dans la transformation de leur activité et les actifs dans le développement de leurs compétences, pour s’adapter aux évolutions des différents pans de notre économie.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Soutenir les actifs et les entreprises dans leurs phases de transition et dans leur montée en compétence
 
@@ -1226,7 +1189,6 @@ En juin 2020 a été lancé un accompagnement des branches professionnelles en t
 Le programme conforte également les TPE/PME dans leur processus de recrutement, d’optimisation de leur démarche de gestion prévisionnelle des emplois et des compétences et de professionnalisation de leur fonction RH, via notamment la prestation « conseil en ressources humaines des TPE/PME », cofinancée par l’État. L’instruction du 8 mars 2016 relative à cette prestation a été remplacée par l’instruction du 4 juin 2020 permettant ainsi d’actualiser les thèmes d’intervention dans le contexte de crise sanitaire pour soutenir et organiser la reprise de l’activité. Fin juin 2021, soit un an après la mise en œuvre de cette nouvelle instruction, plus de 4  000 entreprises ont pu bénéficier de cet accompagnement avec un objectif de près de 8 000 entreprises d’ici la fin de l’année 2021. Cette ambition est maintenue en 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 45 -->
 
 ## Édifier une société de compétences
 
@@ -1255,7 +1217,6 @@ L’action de l’État en direction des habitants des quartiers prioritaires de
 Après un démarrage en 2020, suivi d’une phase de ralentissement pendant les premiers mois de la crise sanitaire, le dispositif a retrouvé une forte dynamique au troisième trimestre, permettant d’atteindre la cible annuelle. L’année 2020 a également été marquée par l’entrée en vigueur à compter du 15 octobre des « Emplois francs+ », revalorisation temporaire du montant de l’aide versée pour le recrutement d’un jeune de moins de 26 ans dans le cadre du Plan 1 jeune 1 solution jusqu’au 31 mai 2021. Ainsi, en 2020, 22 544 emplois francs ont été signés dont 716 emplois francs+.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’effort s’amplifie en 2021 avec un objectif de 29 200 emplois francs signés. Au total, depuis le lancement de l’expérimentation et à fin juillet 2021, 57 699 emplois francs avaient été conclus, dont 80 % sous forme de CDI.
 
@@ -1282,7 +1243,6 @@ Les résultats exceptionnels constatés en matière d’apprentissage doivent s�
 Aussi, des travaux ont été lancés par le Gouvernement et France compétences, et notamment l’analyse de la comptabilité analytique des CFA, dont la transmission annuelle à l’opérateur est désormais obligatoire. Les résultats obtenus viendront éclairer les pouvoirs publics sur le niveau de prise en charge pertinent par les branches, et ainsi renforcer le pouvoir de recommandation détenu par France compétences dans cet exercice de positionnement, qui vise à assurer la convergence interbranches, garantie de l’harmonisation et de la soutenabilité du modèle de financement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 47 -->
 
 <!-- tableau id=p047-t172 pages=47 -->
 - **Titre** : P112 IMPULSION ET COORDINATION DE LA POLITIQUE D'AMÉNAGEMENT DU TERRITOIRE
@@ -1317,7 +1277,6 @@ Les crédits dédiés au tourisme figurent dans l’action 11 « FNADT Section l
 S’agissant de l’action 11, les crédits d’intervention concernés sont mobilisés au sein de la section locale du FNADT au titre des crédits contractualisés notamment dans les contrats de plan État-Région (CPER), les contrats de plan interrégional État-région (CPIER), les contrats de convergence et de transformation (CCT) et les pactes de développement territorial. Parmi les projets financés, on peut citer la rénovation du Musée de la Boissellerie localisé à Bois d'Amont dans le Jura, ou la construction de la maison d’accueil du Markstein dans les Vosges.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Une partie de l’enveloppe pour les engagements CPER 2015-2020 est destinée aux opérations prévues par les conventions interrégionales pour le développement des massifs : conception, développement et commercialisation de projets de « tourisme solidaire et durable », avec notamment la rénovation de plusieurs refuges gérés par des associations dans les Pyrénées.
 
@@ -1340,7 +1299,6 @@ Le programme 112 participe à la politique interministérielle de l’État en f
 Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opérateur placé sous la tutelle des ministres en charge de l’aménagement du territoire, des collectivités locales et de la politique de la Ville, participe également au suivi et à la mise en place de ces politiques. En effet, l’ANCT, à travers sa direction générale déléguée « Appui opérationnel et stratégique » et son programme « Ruralité Montagne » est chargée, notamment, de favoriser le développement des territoires ruraux ainsi que de cerner et d’analyser les problématiques et les actions relatives à ces territoires. A ce titre, elle assure le suivi et la réflexion sur des chantiers thématiques tels que le tourisme, la culture et le patrimoine ou le développement rural et peut s’appuyer sur ses commissariats de massifs pour mettre en œuvre ces politiques au plus près des territoires. Ce programme pilote notamment la mise en œuvre du plan « Avenir Montagnes ».
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : P119 CONCOURS FINANCIERS AUX COLLECTIVITÉS TERRITORIALES ET À LEURS GROUPEMENTS
@@ -1371,7 +1329,6 @@ L’action 1 du programme 119 concourt au soutien des investissements et projets
 Cette action est complétée par l’action 9, sur laquelle est imputée la dotation de soutien à l’investissement local exceptionnelle (DSIL exceptionnelle), créée par la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 (3), et alors abondée de 950 M€ en AE, qui est attribuée selon les mêmes modalités que la DSIL et pourra donc également contribuer à des projets liés au développement touristique. 276 M€ en CP sont inscrits en PLF pour 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Enfin, la dotation de soutien à l’investissement des départements (DSID) portée sur l’action 3, qui remplace depuis 2019 la dotation globale d’équipement des départements, est attribuée aux conseils départementaux par les préfets de régions et est susceptible d’abonder des projets à caractère touristique. Les projets à caractère touristique ne sont pas non plus précisément identifiés dans les remontées d’information relatives à cette dotation.
 
@@ -1400,7 +1357,6 @@ Les crédits mentionnés pour l’action 4 correspondent aux crédits de DGD dé
 Les crédits de l’action 5 correspondent aux crédits de dotation générale de décentralisation (DGD) alloués depuis 2014 à trois régions au titre des transferts des monuments historiques pour un montant de 652 649 €. Ils concernent notamment la compensation du transfert de 15 agents à deux régions.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 51 -->
 
 ## SUIVI DES CREDITS LIEES A L’IMPACT DE LA CRISE SANITAIRE ET AUX DISPOSITIFS DE RELANCE
 
@@ -1436,7 +1392,6 @@ En complément de l’action des collectivités, le ministère des outre-mer int
 L’action 2 « aménagement du territoire » du programme 123 apporte son soutien au secteur touristique grâce à des opérations financées dans le cadre des contrats de convergence et transformation (CCT), prévus par la loi n° 2017-256 du 28 février 2017 de programmation relative à l’égalité réelle outre-mer, et les contrats de développement (CDEV), dans les collectivités d’outre-mer.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le volet touristique est doté d’une enveloppe de 26 M€ sur la durée des contrats[1], dont 17,9 M€ pour les   territoires de la Nouvelle-Calédonie et de Polynésie française[2].
 
@@ -1467,7 +1422,6 @@ S’agissant de la stimulation de l’offre et de la relance de la promotion des
 - une action "business to business" sur le tourisme durable avec un volet formation des destinations ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 53 -->
 
 - une action "business to consumer" au sein de l’écosystème France.fr (valorisation des destinations auprès des couples actifs sans enfants et des jeunes âgés entre 25 et 35 ans).
 
@@ -1503,7 +1457,6 @@ L'offre culturelle permet d’encourager et de mieux diffuser les approches arti
 [^2]: [2] ce montant est renseigné à titre indicatif, du fait de la révision par avenant de la nature et des montants des projets du cdev de la nouvelle-calédonie, courant 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 2020 a été une année particulière pour la culture. La pandémie a rendu inaccessible la tenue des festivals tels que le festival de théâtre d’Avignon, les rencontres photographiques d’Arles ainsi que les festivals musicaux.
 
@@ -1530,7 +1483,6 @@ Les actions et les expositions organisées par les centres d'art implantés en z
 - Action n° 06 : Soutien à l’emploi et structurations des professions Cette action concerne la politique de soutien à l’emploi et la structuration des professions. Elle s’articule à travers divers dispositifs d’aides aux artistes et structures du spectacle vivant : le fonds national pour l’emploi pérenne dans le spectacle, le fonds de professionnalisation et de solidarité. Elle permet notamment de compenser la hausse de contribution sociale généralisée pour les artistes auteurs. Cette aide contribue également à structurer le secteur professionnel.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 55 -->
 
 Le soutien apporté par l'État à la sauvegarde et au développement des métiers d'art concourt au développement touristique, notamment des publics européens, nord-américain ou asiatique, très intéressés par les traditions créatives qui se sont maintenues et développées en France.
 
@@ -1569,7 +1521,6 @@ Le programme 134 « Développement des entreprises et régulations » a pour fin
 Depuis la loi de finances pour 2012, la direction générale des entreprises (DGE) élabore, avec la coopération d’autres ministères, le présent document de politique transversale (DPT) relatif au tourisme. L'objectif de ce document est de présenter l'effort budgétaire total de l'État en faveur du tourisme.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1592,7 +1543,6 @@ En 2020 l’exécution a été largement perturbée par la crise sanitaire. Les 
 En juillet 2020, la plateforme DATAtourisme agrégeait ainsi plus de 320 000 points d’informations touristiques émanant de 94 départements et couvrant 13 grandes régions. Le nombre de POI est en constante augmentation, ce qui engendre un trafic de plus en plus important sur la plateforme et en assure sa reconnaissance. On compte aujourd’hui, en effet, près de 11 millions de points d’intérêt touristiques téléchargés par mois, utilisés pour beaucoup par des startups, confirmant bien la vocation première de la plateforme de soutenir l’innovation en favorisant la création de nouveaux services.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 57 -->
 
 Au titre de ses services, on peut citer la mise en ligne en juin 2020, sur le portail France.fr d’une carte interactive initiée par Atout France, ADN Tourisme et l’IGN donnant à voir la réouverture des sites touristiques sur le territoire et les conditions sanitaire de cette réouverture après la période de  confinement liée à l’épidémie de COVID-19.
 
@@ -1623,7 +1573,6 @@ La DGCCRF concourt à la politique du tourisme, notamment en ce qui concerne la 
 L’opération interministérielle vacances (OIV) s’appuie sur un dispositif interministériel qui mobilise de nombreux services sur le terrain : les agents de la DGCCRF en DIRECCTE et en directions départementales interministérielles - DDI (DDPP et DDCSPP), ceux du service national des enquêtes (SNE) de la DGCCRF, ainsi que des services relevant d’autres directions ou administrations (douanes, affaires maritimes, gendarmerie, police...).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Afin de tenir compte de la reprise économique du secteur touristique après la période de confinement puis de déconfinement liée à la pandémie du COVID 19, le lancement de l’OIV 2020 a été reporté au 29 juin 2020 et se prolongera, selon les régions et si les circonstances le justifient, au regard des enjeux et spécificités touristiques locales, jusqu’en octobre.
 
@@ -1656,7 +1605,6 @@ Concernant les suites données aux contrôles en anomalie, les suites pédagogiq
 Pour la troisième année consécutive, l’OIV 2019 a été marquée par une visite ministérielle en présence de la secrétaire d’État auprès du ministre de l'Économie et des Finances. La visite s’est déclinée en trois séquences  : OIV sur un marché, EGALIM pour les fausses promotions et accueil des consommateurs sur le thème des réclamations au centre national d’appel.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 59 -->
 
 ## PRÉSENTATION DES CRÉDITS CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -1704,7 +1652,6 @@ La loi pour le développement économique des outre-mer (LODEOM) du 27 mai 2009 
 Ces passeports sont délivrés par l’agence de l’outre-mer pour la mobilité (LADOM) aux jeunes domiens, néo-calédoniens, wallisiens et futuniens, saint-pierrais et miquelonnais qui bénéficient d’une indemnité mensuelle de mobilité, d’une allocation d’installation et du paiement de leurs frais pédagogiques aux centres de formation pour leurs études en métropole, en Europe ou à l’international.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Entre 2015 et 2020, LADOM a permis à 1 762 jeunes ultramarins de se former aux métiers du tourisme au moyen d’une mobilité. En 2020, les formations dans les secteurs du tourisme, de l’hôtellerie et de la restauration représentent 3,8% des formations annuelles pourvues par l’opérateur (moins 4,9% par rapport à l’exercice 2019).
 
@@ -1745,7 +1692,6 @@ Dans le secteur du tourisme, de l’hôtellerie et de la restauration, le SMA co
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 61 -->
 
 ## PRESENTATION DES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -1768,7 +1714,6 @@ Au même titre que les MAEC, les aides à l'agriculture biologique visent à inc
 Les autres actions environnementales concernent principalement la mesure « grands prédateurs » destinée à accompagner les éleveurs dans les zones de prédation du loup. Elles financent essentiellement du gardiennage, des clôtures, des chiens de protection et des analyses de vulnérabilité. Le coût de la mesure de protection des troupeaux suit la zone d'extension de la population du loup.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## Concernant les filières forestières, l'action 26 “Gestion durable de la forêt et développement de la filière bois” contribue au tourisme à travers les politiques publiques suivantes :
 
@@ -1807,7 +1752,6 @@ Les crédits mentionnés correspondent aux dispositifs suivants :
 - aides à l'agriculture biologique ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 63 -->
 
 - autres mesures agro-environnementales et pastoralisme ;
 
@@ -1853,7 +1797,6 @@ Le CGDD a pour objectif de promouvoir le développement durable, au sein de tout
 Le CGDD participe au développement du tourisme durable dans le cadre des engagements internationaux de la France (assises du tourisme en 2014, programme tourisme durable (2015-2016) du Cadre décennal de programmation concernant les modes de consommation et de production durables (10YFP) relevant du Programme des Nations Unies pour l’environnement (PNUE), ou encore mise en place d’un groupe de travail consacré au tourisme durable dans le cadre de la Convention alpine (dernière conférence en mai 2019).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En 2020, le CGDD s’est attelé à développer un outil de mesure du bilan carbone du tourisme car en effet, selon l’Ademe, le tourisme représente 8 % des émissions de gaz à effet de serre dans le monde, et est également responsable de pressions sur les ressources naturelles, générant une consommation annuelle supplémentaire d’eau de +211 % et d’énergie de +287 % pour les territoires fortement touristiques.
 
@@ -1899,7 +1842,6 @@ Le montant prévisionnel de l’enveloppe a été maintenu à 60 000 au PLF 202
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 65 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -1938,7 +1880,6 @@ Pour les actions 04 et 09, l’ensemble des mesures qui les composent ont un imp
 L’action 04, connaît une augmentation de sa dotation afin d’engager les dernières opérations programmée dans le cadre du PEI.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 L’action 09, dispose d’une dotation stable..
 
@@ -1982,7 +1923,6 @@ Elle s’appuie sur le développement des synergies avec les différents acteurs
 Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur le patrimoine muséal, monumental, archéologique, archivistique et immatériel ainsi que l’architecture, et à assurer la diffusion de ces patrimoines auprès du public le plus large.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 67 -->
 
 Le programme 175 participe à la politique transversale du tourisme, tant par la politique de préservation et de promotion du patrimoine que par le développement de l’offre culturelle pour le public national et international, garants d’attractivité du territoire français.
 
@@ -2007,7 +1947,6 @@ De nombreuses initiatives nationales soutenues par le programme 175 jouent égal
 A noter également le lancement en 2018 par le Centre des monuments nationaux du projet présenté par le Président de la République de mise en valeur du château de Villers-Cotterêts appelé à devenir un site patrimonial d’attractivité locale, nationale et internationale.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Parallèlement, certains dispositifs spécifiques sont mis en place pour améliorer la connaissance de l’impact touristique des patrimoines et favoriser la valorisation du patrimoine sur l’ensemble du territoire français :
 
@@ -2034,7 +1973,6 @@ Ces maisons ouvrent leurs portes aux visiteurs plus de quarante jours par an, pr
 En 2017, apparaît le premier guide national, réédité en 2018. Autre nouveauté, la traduction la même année du guide Ile-de-France en cinq langues (Français, Anglais, Espagnol, Japonais et Chinois), distribué gratuitement.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 69 -->
 
 Le label Maison des Illustres a encouragé des initiatives comme celle du musée Delacroix, qui organise depuis 2017, à travers un parcours francilien, des visites au sein des maisons-ateliers associées.
 
@@ -2067,7 +2005,6 @@ Le périmètre retenu pour rendre compte de la contribution du programme est :
 L’État et le ministère de la Culture se sont fortement mobilisés dès le début de la crise pour répondre à l’urgence, aider le secteur culturel à faire face aux mesures sanitaires ainsi qu’à soutenir la reprise d’activité. Au-delà des mesures transversales de soutien et d’accompagnement mises en place par l’État dont ont pu bénéficier les professionnels du secteur (fonds de solidarité, activité partielle, prêts garantis par l’État, reports d’échéances fiscales et sociales), des aides d’urgence sectorielles ont été déployées en 2020 à hauteur de 69 M€ dont 64 M€ pour soutenir les opérateurs nationaux les plus fragilisés par la crise et 5 M€ pour doter le fonds de soutien à la filière économique du patrimoine et de l’architecture installé en 2021 et abrité par l’Institut pour le financement du cinéma et des industries culturelles (IFCIC).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Ces moyens seront complétés par le déploiement du plan de relance pour le secteur de l’architecture et du patrimoine de 614 M€ en 2021 et 2022. L’évaluation de l’impact de la crise sanitaire se poursuit et pourrait donner lieu à un soutien financier complémentaire de la part de l’État.
 
@@ -2106,7 +2043,6 @@ Ces actions sont déclinées géographiquement en fonction de priorités précis
 Le programme 185 vise aussi à soutenir et accompagner le développement de nos relations avec les pays émergents (Chine, Inde, Russie, Brésil, Afrique du sud), les pays méditerranéens et les « nouveaux émergents» (Indonésie, Vietnam, Colombie, Mexique, Turquie), sans oublier les grands pays développés (Amérique du Nord, Japon et Corée notamment).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 71 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2155,7 +2091,6 @@ Dans le cadre de l’action 7, le ministère de l’Europe et des Affaires étra
 Ces crédits doivent notamment permettre la mise en œuvre des recommandations définies par l’État et par Atout France dans le contrat d’objectifs et de performance (COP) de l’opérateur pour la période 2020-2023. Les axes prioritaires du COP sont les suivants : i) promouvoir et valoriser la Destination France sur les marchés internationaux et domestique, ii) participer à l’amélioration de la qualité et la compétitivité de l’offre touristique , iii) renforcer la connaissance et l’observation du secteur et développer son étude prospective , iv) assurer une gestion performante de l’opérateur.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 En LFI 2021, les crédits de l’action 7 s’élèvent à 30 279 020 € et comprennent le montant de la subvention pour charges de service public (SCSP) de l’opérateur qui s’élève à 28 259 020 €.
 
@@ -2186,7 +2121,6 @@ Ces interventions ont permis de préserver l’équilibre budgétaire de l’op�
 S’agissant du secteur touristique, face à l’intensification de la crise, le Président de la République a annoncé le 2 juin 2021 le lancement d’un plan de reconquête et de transformation du tourisme. Élaboré en concertation étroite avec les acteurs de ce secteur, il devrait être adopté à l’automne 2021 lors d’un Comité interministériel du tourisme pour être mis en œuvre dès 2022.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 73 -->
 
 Dans le même temps, les dispositifs de soutien dont ont bénéficié les acteurs du tourisme (pour un montant de   36 Md€ au 1er août 2021) seront prolongés et adaptés selon l’évolution du contexte sanitaire. Le ministère restera mobilisé aux côtés de ces acteurs, notamment dans le cadre du Comité de filière Tourisme.
 
@@ -2227,7 +2161,6 @@ L’Agence pour l’enseignement français à l’étranger (AEFE) est l’opér
 Campus France participe à la politique de mobilité universitaire et scientifique ainsi qu’à la promotion de l’attractivité française.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Le GIE Atout France, dont la co-tutelle est exercée par le ministère de l'europe et des affaires étrangères (MEAE) et le ministère de l'économie, des finances et de la relance (MEFR), est l’opérateur en charge du développement touristique de la France. Il est chargé de renforcer le positionnement de la destination France à l’international. Il accompagne ainsi les territoires dans leur stratégie de développement et favorise le montage de projets d’investissements afin de stimuler l’offre touristique française et accroître sa qualité.
 
@@ -2254,7 +2187,6 @@ Ce programme participe indirectement à la politique du tourisme à travers le d
 Ainsi, le programme 203 finance d’une part, indirectement l’amélioration de l’offre du tourisme fluvial par le versement d’une subvention pour charges de service public (SCSP) à Voies navigables de France (VNF), opérateur chargé de l’exploitation, de l’entretien, de la modernisation et du développement du réseau fluvial, dont une partie est dédiée au tourisme, et d’autre part, participe au développement d’un tourisme social en favorisant l’accès d’un public élargi aux vacances par le biais de tarifs sociaux mis en œuvre par la SNCF pour certaines catégories d’usagers.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 75 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2265,7 +2197,6 @@ Les actions du programme concernées par ces politiques sont les suivantes :
 Une partie de la subvention pour charge de service public (SCSP) versée à l’établissement Voies navigables de France (VNF), opérateur chargé de l’exploitation, de l’entretien, de la modernisation et du développement du réseau fluvial dont une partie est dédiée au tourisme, contribue directement à l’essor du tourisme fluvial. Il s’avère toutefois difficile d’isoler cette part « tourisme » des dépenses globales de VNF. Depuis le DPT tourisme 2018, le programme 203 s’appuie sur une méthodologie basée sur les dépenses de personnel (financées par la SCSP) liées aux effectifs dédiés à la maintenance, à l’exploitation et à la gestion hydraulique du réseau VNF de petit gabarit, à vocation majoritairement touristique. Cette méthode revient à appliquer un taux de 40 % à la SCSP versée à VNF pour déterminer le montant de la contribution du P203 au tourisme fluvial.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les axes de développement principaux conduits par VNF et participant au développement du tourisme sont les suivants:
 
@@ -2304,7 +2235,6 @@ De même qu’en 2020, VNF a été mobilisé cette année pour faire face à la 
 - un report au 1er octobre du recouvrement des sommes dues au titre du péage pour les professionnels du tourisme et des redevances liées aux activités de tourisme.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 77 -->
 
 ### 2/ concernant l’occupation du domaine public géré par VNF :
 
@@ -2348,7 +2278,6 @@ Celle-ci se concentre essentiellement vers :
 - la participation à la protection de l’environnement marin et littoral, notamment la préparation à la lutte contre les pollutions maritimes par hydrocarbures (volet terrestre du plan POLMAR) ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - la recherche d’un meilleur équilibre entre les différents usagers de la mer (marine de commerce, pêches et aquaculture, nautisme, littoral, énergie, extraction de granulats, etc.) par une réglementation et une organisation adaptées, ainsi qu’une participation forte à l’action de l’État en mer (AEM) en interface des préfets maritimes et des préfets ;
 
@@ -2373,7 +2302,6 @@ Grâce à son action interministérielle, le programme contribue à préserver l
 La communication est également un enjeu majeur des politiques publiques dans ce secteur : la filière des activités nautiques est hétérogène et représente un public important (environ 5 millions de plaisanciers réguliers et 14 millions de pratiquants réguliers ou occasionnels du nautisme). Concernant la connaissance du secteur, le ministère développe des bases d'informations, permettant la constitution de données précises sur les ports de plaisance français maritimes et en eaux intérieures. De même, le système national d’observation de la sécurité des activités nautiques est un observatoire interministériel créé en juillet 2015 qui vise à mieux connaître les caractéristiques des accidents relatifs à la plaisance et aux sports nautiques, à des fins de prévention.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 79 -->
 
 ## PRÉSENTATION DES CRÉDITS CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2418,7 +2346,6 @@ En cas de pollution marine majeure, le volet POLMAR/Terre de l’ORSEC départem
 Les moyens mis à disposition du préfet maritime pour Polmar/Mer sont principalement ceux de la marine nationale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Les moyens matériels mis à disposition des préfets de département pour la lutte sur le littoral relèvent principalement, eux, du programme 205 de la Direction des affaires maritimes et sont fournis par les 14 centres de stockage rattachés aux directions de la mer outre- mer et aux directions interrégionales de la mer en métropole. Les services départementaux de l’État assurent la mise en œuvre du dispositif Polmar/Terre: estimation des besoins en matériel pour la lutte, organisation de la réception des moyens de lutte, participation à l'organisation du nettoyage du littoral, activation des marchés de crise anticipés (notamment pour le stockage provisoire et l’évacuation des déchets).
 
@@ -2450,7 +2377,6 @@ Le programme 207 « Sécurité et éducation routières » retrace l'action et
 La mortalité routière varie durant l’année selon la mobilité des français ; la fréquence et la typologie des déplacements dépendant de leurs activités de loisirs ou liées au travail, et des conditions météorologiques qui incitent ou non à sortir de chez soi. Le troisième trimestre est traditionnellement le trimestre qui enregistre le plus de personnes tuées sur les routes. Pour l’année 2020, il représente même 32 % de la mortalité routière de l’année, les déplacements de la période estivale ayant été le moins impactés par les mesures de restrictions liées à la gestion de la crise sanitaire. Cependant, le nombre de personnes tuées ce trimestre reste inférieur à celui enregistré l’année précédente (801 personnes tuées contre 928 en 2019).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 81 -->
 
 Sur l’année, les confinements et couvre-feux successifs ont profondément changé les habitudes de mobilité des Français. Notamment, la crise sanitaire a favorisé le report modal vers les modes individuels (marche à pied, vélo, deux-roues et véhicules légers) ce qui a eu pour principale conséquence d’augmenter l’accidentalité des usagers vulnérables. Ainsi, le nombre d’accidents piétons baisse moins que la moyenne (92 tués de moins, soit -19 %), s’expliquant par une baisse des déplacements pendant les périodes de confinements largement compensée par une mobilité accrue le reste du temps. En outre, la mortalité des cyclistes recule peu (-5 % par rapport à 2019 représentant neuf cyclistes tués en moins) mais le nombre d’accidents augmente aussi bien en agglomération qu’hors agglomération, traduisant le développement de la pratique du vélo après le premier confinement.
 
@@ -2473,7 +2399,6 @@ Les jours fériés de la période estivale furent l’occasion pour les françai
 A la veille des départs en vacances, il importe que tous les conducteurs fassent preuve de la plus grande prudence afin d’éviter que la période estivale ne soit marquée par de nouvelles tragédies sur les routes. Dans ce but, la sécurité routière lance chaque année, avant la période estivale, des campagnes de sensibilisation aux dangers de la route.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 Un concours de photographies sur les aires d’autoroutes via Instagram, organisé avec le groupe autoroutier Sanef et la Fnac, (« on pose pour la pause ») a renforcé ce dispositif pendant les grandes migrations estivales.
 
@@ -2506,7 +2431,6 @@ La mise en œuvre des politiques relatives à ce programme s’organise de la ma
 Le programme s’appuie également sur des partenariats nationaux et locaux, en particulier avec les collectivités territoriales et les milieux professionnels (entreprises, CNAMTS, assurances) et associatifs.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 83 -->
 
 <!-- tableau id=p083-t184 pages=83 -->
 - **Titre** : P217 CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES
@@ -2534,7 +2458,6 @@ ALPARC, grâce aux subventions reçues, peut animer le réseau des espaces prot�
 CIPRA France de son côté, pour l’année 2021, à l’issue de la présidence française de la Convention alpine, contribue à la valorisation des acquis de cette présidence, notamment sur la qualité de l’air (8ème rapport sur l’état des Alpes), auprès des partenaires internationaux et au niveau français. Cinq thèmes ont été identifiés : la vie dans les villages alpins, le changement climatique, l’agriculture et la forêt, le tourisme durable, et la mobilité dans les territoires.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## ACTIONS SUR LESQUELLES LES CREDITS SONT IMPUTÉS
 
@@ -2572,7 +2495,6 @@ La stratégie du programme 219 « Sport » vise un double objectif
 En 2020 se sont tenus les Jeux Olympiques de la Jeunesse, un tournoi qualificatif olympique (TQO) de basket, le championnat d’Europe de badminton, avant que le confinement ne soit imposé suite à la crise de la Covid-19. La France a ensuite organisé fin 2020 la coupe du monde slalom en canoë-kayak, puis en 2021 un Championnat du Monde (CM) de judo sourds, un TQO de karaté, un TQO d’handball masculin, un TQO de boxe, un TQO de tir à l’arc, l’Euro de basket 3x3, l’Euro de basket féminin, les CM de patinage synchronisé juniors, deux championnats du Monde de vol en planeur, les championnats du monde de vol libre.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 85 -->
 
 En 2022, elle organisera les championnats du monde de golf, les Gymnasiades, les championnats du monde de patinage artistique et danse, les championnats du monde de cyclisme sur piste, les championnats du monde de cyclisme BMX, les championnats du monde de pelote basque.
 
@@ -2601,7 +2523,6 @@ S’agissant de l’action 1, la direction des sports contribue aux politiques p
 - la participation au développement de la pratique du vélo avec le coordonnateur interministériel pour le développement de l’usage du vélo, le comité national du tourisme à vélo, les fédérations sportives concernées et les associations en charge du développement du vélo (Départements et Régions Cyclables, France Vélo Tourisme) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - l’organisation d’un réseau conjoint avec les ministères chargés de l’éducation nationale et de l’enseignement agricole pour développer la pratique des sports de nature chez les jeunes ;
 
@@ -2638,7 +2559,6 @@ C'est dans cette perspective que des travaux seront engagés courant 2022, prép
 Ces travaux porteront particulièrement sur le renforcement de la robustesse et de l'opérationnalité des méthodologies d'analyse des impacts social et environnemental de ces événements, afin de mieux mettre en lumière les bonnes pratiques et les écueils à éviter et de consolider l'appui à la décision publique de ces travaux d'analyse.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 87 -->
 
 Concernant l’action 3, les campagnes de prévention en montagne et milieu nautique et aquatique permettent de sensibiliser les pratiquants aux règles essentielles de sécurité tout en promouvant la pratique des activités sportives. Ces campagnes se traduisent par la réalisation de nombreux outils (mémentos, affiches, fiches sécurité etc…), qui sont diffusés en versions imprimées (notamment sur des espaces prévention dans les offices de tourisme, syndicats d’initiative, bureaux des guides) et numériques.
 
@@ -2671,7 +2591,6 @@ Sur un plan plus sectoriel, un soutien financier spécifique de 20,7 M€ a éga
 Ces mesures d'urgence ont ainsi constamment été adaptées aux besoins des acteurs les plus touchés par les mesures de gestion de la crise de la Covid-19.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 À ces mesures générales, se sont ajoutées des mesures spécifiques au secteur « sport ».
 
@@ -2712,7 +2631,6 @@ Les partenaires suivants contribuent à la mise en œuvre du programme dans le d
 - la direction des sports développe des campagnes de prévention qui sont coordonnées au niveau local par les services déconcentrés et relayées par les partenaires de ces campagnes : ministère de l’Intérieur, ministère de l’Économie, fédérations sportives concernées, maires des stations de montagne et nombreux acteurs publics ou privés (Météo France, Domaines skiables de France, Décathlon, Rossignol…).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 89 -->
 
 <!-- tableau id=p089-t152 pages=89 -->
 - **Titre** : P350 JEUX OLYMPIQUES ET PARALYMPIQUES 2024
@@ -2739,7 +2657,6 @@ Ainsi, il est proposé de créer un dispositif de billetterie permettant de coup
 En outre, plusieurs actions seront mises en œuvre, au plan touristique, pour utiliser les JOP comme accélérateurs de la création d’une identité touristique métropolitaine nouvelle et améliorer l’accueil et la qualité de la chaîne touristique en concertation avec le COJO, Atout France, Business France, les professionnels du tourisme et de nombreux acteurs locaux, notamment associatifs : réaliser une veille prospective sur les technologies numériques qui pourront être déployées au cours des JOP afin d’améliorer « l’expérience visiteur », faire perdurer l’héritage des JOP dans le temps en prenant appui sur une image renouvelée et valorisante du territoire afin de contribuer à augmenter les flux touristiques de manière significative sur la destination Grand Paris.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -2770,7 +2687,6 @@ A l’action 2, le COJO est une association loi 1901, qui a pour rôle principal
 [^1]: [1] Cartographie des emplois directement mobilisés par l’organisation des Jeux Olympiques et Paralympiques de 2024 (analyse réalisée par le Comité d’organisation des Jeux Olympiques et Paralympiques de 2024, en lien avec le Centre de Droit et d’Economie du Sport de Limoges et le groupe Amnyos, mars 2019)
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 91 -->
 
 <!-- tableau id=p091-t152 pages=91 -->
 - **Titre** : P361 TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
@@ -2809,7 +2725,6 @@ Le ministère de la Culture mène, avec le ministère de l’Europe et des Affai
 - soutenir un développement touristique durable des territoires par la valorisation et la promotion de leurs ressources culturelles dans toutes leurs dimensions : le patrimoine, matériel et immatériel, la création et la scène artistiques, les industries culturelles et créatives, par exemple le cinéma ; une attention particulière est portée aux territoires ruraux et ultramarins ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - accroître les synergies entre les acteurs publics et privés de la culture et du tourisme, leurs organisations, les associations et réseaux représentatifs de l’offre culturelle et patrimoniale, les acteurs du tourisme social et solidaire ; rapprocher les compétences, développer les formations conjointes des professionnels des deux secteurs, instaurer des cadres d’échange durables comme les Rencontres du tourisme culturel initiées par le ministère de la Culture (Paris, décembre 2016 ; Louvre-Lens, novembre 2018 ; une troisième édition est envisagée en 2022); avec les Directions régionales des affaires culturelles (DRAC) et les Directions des affaires culturelles (DAC), le ministère de la Culture encourage et soutient également des rencontres organisées dans les régions ;
 
@@ -2838,7 +2753,6 @@ Afin d’accompagner les institutions culturelles dans leur démarche d'accueil 
 Au-delà des crédits budgétaires, les dépenses fiscales en faveur du cinéma et de l’audiovisuel ont des retombées positives sur le tourisme : la revalorisation du crédit d’impôts entrée en vigueur en 2016 a renforcé l’attractivité de la France pour les tournages de films et de séries. En plus d'avoir favorisé l'activité économique de manière directe à travers ces tournages, cette réforme a contribué, de manière indirecte, au développement du tourisme et a permis une hausse des recettes fiscales et sociales de l'État (charges sociales, TVA, etc.).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 93 -->
 
 En 2021, le programme 361 a obtenu 2 M€ au titre de la sécurisation des sites et évènements culturels. Ce dispositif, qui a pris le relai à partir de 2019 du fonds d’urgence initialement porté par le CNV, sert à améliorer les conditions de sécurité d’accueil du public dans un contexte de menaces. Il permet de rassurer les touristes et in fine d’améliorer l’attractivité du secteur culturel et des territoires. Ce fonds est reconduit en PLF 2022 mais transféré en quasi intégralité sur le programme 131.
 
@@ -2877,7 +2791,6 @@ Les services et opérateurs suivants participent à la mise en œuvre du program
 - Universcience ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 - les établissements publics du ministère de la Culture : on peut citer le Centre des monuments nationaux, les musées et en premier lieu le musée du Louvre, le Château de Versailles, etc.
 
@@ -2914,7 +2827,6 @@ Dans ce contexte, la DSNA continuera à contribuer à l’attractivité économi
 En effet, le transport aérien doit devenir un secteur clef en matière de lutte contre le réchauffement climatique. La clientèle, en particulier touristique, y est de plus en plus sensible. La DSNA jouera un rôle important et porte un certain nombre de projets visant à réduire la consommation d’énergie et la pollution sonore, notamment au moyen de l’amélioration des trajectoires (free route, descente continue, …).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 95 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2953,7 +2865,6 @@ Pour le compte de la DSNA, les services participant à la mise en œuvre du prog
 - SEAC Wallis et Futuna.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->
 
 <!-- tableau id=p096-t152 pages=96 -->
 - **Titre** : P751 STRUCTURES ET DISPOSITIFS DE SÉCURITÉ ROUTIÈRE
@@ -2985,7 +2896,6 @@ Les automobilistes peuvent également s’aider de l’application « mode condu
 Les crédits du programme 751 consacrés à la politique transversale « Tourisme » sont imputés sur l’unité budgétaire n° 06 intitulée « Communication » de l’action 03 « Soutien au programme ».
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Politique du tourisme DPT 97 -->
 
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 
@@ -3010,4 +2920,3 @@ Les crédits du programme 751 consacrés à la politique transversale « Tourism
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique du tourisme DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2022 -->

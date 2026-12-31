@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Avant-propos
 
@@ -39,7 +38,6 @@ En application des dispositions des articles L. 143-1 et L. 143-4 du code des ju
 La divulgation prématurée, par quelque personne que ce soit, des présentes observations provisoires, qui conservent un caractère confidentiel jusqu’à l’achèvement de la procédure contradictoire, porterait atteinte à la bonne information des citoyens par la Cour. Elle exposerait en outre à des suites judiciaires l’auteur de toute divulgation dont la teneur mettrait en cause des personnes morales ou physiques ou porterait atteinte à un secret protégé par la loi.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 3 -->
 
 ## Synthèse
 
@@ -56,7 +54,6 @@ Ces difficultés de budgétisation initiale et ces tensions sur les besoins de c
 Alors que le plafond d’emplois n’est pas consommé, la masse salariale correspondante a augmenté de 2,6 % entre 2017 et 2018 (contre +4,5% entre 2016 et 2017), soit un rythme deux fois plus élevé que celui des emplois (1,3%). Cet écart résulte en large part de l’augmentation du recours au heures supplémentaires, encore soutenue en 2018, et des effets de moyens terme du PPCR. Comme en 2017, ces mesures alimentent un effet prix (augmentation de la rémunération moyenne des agents du
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### ministère) qui se cumule encore en 2018 avec l’effet volume résultant de la mise en œuvre du programme de création d’emplois pendant la précédente législature.
 
@@ -71,7 +68,6 @@ Enfin un grand nombre d’emplois permanents contribuant à la mission Enseignem
 Premier poste de dépenses du programme (2 852,6 M€), les dépenses d’intervention ont progressé, en cinq ans, de 14 %. La moitié de ces crédits correspond aux subventions versées aux EPLE en contrepartie de la prise en charge de la rémunération des assistants d’éducation (1 391,1 M€). Au sein de cette catégorie de dépenses, l’année 2018 a été marquée par une sous- consommation de 22,6 % des crédits ouverts en LFI (237,1 M€) pour le fonds de soutien au développement des activités périscolaires destiné à accompagner les communes dans la mise en place de la réforme des rythmes scolaires. La possibilité offerte aux communautés éducatives et aux communes par le décret du 27 juin 2017 de revenir à la semaine de quatre jours a été largement mise en œuvre à la rentrée 2018 et la tendance baissière devrait se poursuivre en 2019.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 5 -->
 
 Le plafond d’emplois du programme pour 2018 était de 55 598 ETPT, en progression de 7 601 ETPT (+ 15,8%) par rapport au plafond autorisé en 2017. Au cours des cinq derniers exercices, il a augmenté de 55,3 % (+ 19 805 ETPT) en raison principalement de la mesure de création de 32 000 postes d’AESH sur cinq années annoncée lors de la Conférence nationale du handicap du 19 mai 2016. L’année 2018 affiche une sous-réalisation du plafond d’emplois, à hauteur de 839 ETPT, laquelle s’explique principalement par des vacances d’emplois de personnels médico-sociaux et la réalisation partielle, bien qu’en progrès, de l’objectif de transformation des contrats aidés en AESH.
 
@@ -88,12 +84,10 @@ S’agissant du volet performance de la mission, les dernières années ont ét�
 Enfin les caractéristiques du financement et de la gestion des actions des programmes investissement d’avenir (PIA) ont été critiquées par la Cour. Elles s’apparentent à un processus de débudgétisation, qui permet de soustraire les crédits dédiés au financement des opérations des
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### PIA au principe d’annualité et aux risques de régulation budgétaire. Des efforts de lisibilité et de transparence sont toujours nécessaires.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 7 -->
 
 <!-- tableau id=p007-t145 pages=7 -->
 |  |
@@ -117,7 +111,6 @@ Recommandation n°5 : renseigner annuellement les indicateurs LOLF, en particuli
 ###### Recommandation n°6 - nouvelle : Remplacer l’intitulé de l’indicateur 2.1 du programme 230 par « proportion d’élèves ayant bénéficié du bilan de santé dans leur sixième année » et introduire un sous indicateur relatif à l’ensemble des élèves.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -136,7 +129,6 @@ Recommandation n°5 : renseigner annuellement les indicateurs LOLF, en particuli
 3.1 Les dépenses fiscales ............................................................ 60 3.2 Les opérateurs et les taxes affectées ..................................... 63 3.3 Les fonds sans personnalité juridique .................................. 65 3.4 Les programmes d’investissements d’avenir ........................ 66 3.5 L’évolution de la dépense totale (budgétaire, fiscale, extrabudgétaire) sur moyenne période (5 ans au moins) ...... 69 3.6 L’analyse de la performance ................................................ 70
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 9 -->
 
 ## Introduction
 
@@ -170,14 +162,12 @@ La mission interministérielle Enseignement scolaire (MIES) est composée de six
 ###### 1 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### du budget général1 contre 21,4 % en 2012. À ce titre, la NEB MIES est dite prioritaire.
 
 Les six programmes de la mission financent essentiellement des dépenses de rémunération du personnel puisque les dépenses de titre 2 représentent 92,8 % des crédits de la mission inscrits en LFI (respectivement 99,8 % et 99,6 % pour les programmes d’enseignement 140 et 141). Par ailleurs, les 1 037 076 ETPT de la mission représentent 52,9 % (50 % en 2012) du total du plafond d’emplois autorisés par la LFI pour le budget général et les budgets annexes de l’État. Le principal enjeu de gestion de la mission est donc le pilotage de la masse salariale et la gestion des ressources humaines du ministère.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 11 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -208,7 +198,6 @@ Le document de répartition initiale des crédits et des emplois a été visé p
 ###### 2 Avis rendu le 2 mars 2018 pour le programme 140, le 5 mars pour le programme 139, le 6 mars pour les programmes 141 et 230, le 8 mars pour le programme 214.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 a invité ce dernier à « limiter l’exécution de la dépense aux crédits disponibles ». La prévision de dépenses affichait un déficit pour les programmes 139, 214 et 230 financé par le dégel intégral de la réserve de précaution (7,2 M€ en AE et CP pour le programme 139, 21,3 M€ en AE et 19,2 M€ en CP pour le programme 214, 42,5 M€ en AE et en CP pour le programme 230).
 
@@ -221,7 +210,6 @@ Comme la Cour l’a déjà signalé dans ses précédentes notes d’exécution 
 Les risques identifiés en début d’année ont été revus à la hausse dans les comptes rendus de gestion de mai et en septembre ainsi que les prévisions établies par le CBCM. Le besoin de financement supplémentaire en crédits de titre 2 hors CAS Pensions était estimé à 120,6 M€ dans le CRG de mai et à 139,8 M€ dans celui de septembre.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 13 -->
 
 ###### Par ailleurs, le CBCM a également rendu un avis défavorable sur quatre demandes de fongibilité asymétrique, motivé par l’insuffisance des crédits disponibles sur le titre 2 hors CAS Pensions (cf. infra).
 
@@ -238,7 +226,6 @@ Au 31 décembre 2017, les AE affectées et non engagées (AENE) s’élevaient �
 3 Notes d’analyse des CRG1 et CRG2 adressée à la direction du budget les 21 juin 2018 et 24 septembre 2018. 4 Le schéma de fin de gestion a validé l’analyse du CBCM, puisque sur les crédits gelés au titre de la réserve de précaution, la loi de finances rectificative n° 2018-104 du 10 décembre 2018 a pu annuler sur l’action 03 « action sociale aux élèves » 4,3 M€ en AE, et 4,7 M€ en CP du fait d’une moindre consommation des crédits (cf. infra). 5 L’appréciation du CBCM s’est également avérée exacte sur ce point, puisque, en 2018, la consommation du titre 2 hors CAS pensions a été inférieure de 6,9 M€ (- 1%) à la prévision du CRG 2 élaborée mi-septembre.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### (art 158 du décret GBCP6), 0,07 M€ d’AE relatives à des opérations abandonnées n’ont pas été reportés.
 
@@ -253,7 +240,6 @@ Au 31 décembre 2018, les AENE se montent à 153,4 M€, soit une augmentation d
 6 Décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (art 158 : « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées (…) »).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 15 -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -293,7 +279,6 @@ Au titre de l’année 2018, la mise en réserve initiale des crédits (403,7 M�
 ###### - un taux de 0,5 % a été appliqué aux crédits de titre 2 (dépenses de personnel) ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### - un taux de 3 % a été appliqué aux crédits hors titre 27. Cependant, comme les années précédentes le taux de mise en réserve de 0,5 % a été appliqué aux dotations assimilables à des dépenses de personnel8 qui représentent 56,7 % des crédits de hors titre 2.
 
@@ -314,7 +299,6 @@ S’agissant des crédits hors titre 2, le taux de 3 % prévu par la circulaire 
 -pour le programme 214 : la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels. 9 Dans le compte-rendu de gestion de septembre, le ministère demandait encore une levée intégrale de la réserve de précaution des crédits HT2 de ce programme (42,5 M€), en particulier pour couvrir la rémunération des contrats aidés ainsi que le versement de fonds au FSDAP (fonds de soutien au développement des activités périscolaires).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 17 -->
 
 ###### de 9,13 M€ en CP. Le solde, soit 4,26 M€ en AE et 4,69 M€ en CP, a fait l’objet d’une annulation en loi de finance rectificative. Ces crédits mis en réserve annulés concernent l’action 03 « action sociale aux élèves ».
 
@@ -327,7 +311,6 @@ S’agissant des crédits hors titre 2, le taux de 3 % prévu par la circulaire 
 La LOLF prévoit une mise en réserve des crédits limitatifs pour assurer « le respect du plafond global des dépenses du budget général voté par le Parlement ». La mise à disposition de cette réserve « doit être limitée à la couverture des aléas de gestion qui ne pouvaient être anticipés par le responsable de programme (…). »  Or, la nécessité de lever la quasi-totalité de la réserve de précaution avait été exprimée dès les réunions techniques de février, en contradiction avec le principe même de la réserve tel que défini par la LOLF.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### Projet de recommandation n° 1. (reformulée) proscrire toute anticipation du dégel de la réserve de précaution dans les documents prévisionnels de gestion soumis au visa du CBCM.
 
@@ -346,7 +329,6 @@ Celles-ci concernent dans leur quasi-totalité des crédits hors titre 2 (57,7 M
 ###### 10 Dont 81,31 M€ d’AE et 101,95 de CP reportés sur FDC. 11 Loi n° 2018-1104 du 10 décembre 2018.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 19 -->
 
 ###### l’opération de redéploiement de ces crédits vers l’action « Développement de l’économie numérique ».
 
@@ -363,12 +345,10 @@ Sept décrets de transfert ont été pris en cours de gestion pour un solde posi
 12 Les crédits T2 du programme 143 - Enseignement technique agricole ont, à l’inverse, fait l’objet d’une annulation de crédits de 2,1 M€, liée notamment au recrutement de contractuels à la place de statutaires. 13 Décret n° 2017-1639 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : de la LFI à l’exécution (CP, en M€)
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 21 -->
 
 #### 1.2.3 Globalisation et fongibilité asymétrique
 
@@ -403,7 +383,6 @@ Au regard du montant total des crédits de la mission Enseignement scolaire, les
 Pour les programmes relevant du ministère de l’éducation nationale, le principal mouvement (4,89 M€) a été effectué sur le programme 140-Enseignement scolaire public du premier degré afin de compenser la dépense engagée par les collectivités territoriales pour l’accueil des élèves mis en place les jours de grève. Ce mouvement est financé par des crédits
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### correspondant aux retenues sur salaires des enseignants grévistes. Il est en nette progression par rapport à 2017 (0,86 M€).
 
@@ -414,7 +393,6 @@ Pour le programme rattaché au ministère de l’agriculture et de l’alimentat
 ###### L’utilisation systématique d’une mesure de fongibilité asymétrique pour gérer cette situation est relevée : le caractère récurrent de ce mode opératoire révèle un problème de budgétisation initiale.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 23 -->
 
 ### 1.3 L’évolution de la dépense et de ses composantes
 
@@ -455,7 +433,6 @@ Pour le programme rattaché au ministère de l’agriculture et de l’alimentat
 Au cours de la gestion 2018, les AE ont été abondés de 360,8 M€ et les CP de 316 M€, soit une hausse 0,5 % des crédits disponibles (l’augmentation était plus marquée en 2017 : 0,8 %). Les crédits ouverts en loi de finance rectificative pour un montant total de 205,4 M€ constituent l’essentiel de cette hausse. Les crédits ouverts ont été consommés dans leur quasi-totalité : 99,5 % des AE et 99,7 % des CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t220 pages=24 -->
 - **Titre** : Tableau n° 6 : Évolution des dépenses en AE/CP
@@ -489,7 +466,6 @@ En 2018 et à périmètre constant, les crédits de la mission ont progressé de
 ###### Les crédits de la mission sont caractérisés par la prépondérance très marquée des dépenses de personnel (92,8 % des CP consommés en 2018).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 25 -->
 
 ###### Graphique n° 3 : Les dépenses de la mission par titre en 2018 (% des CP)
 
@@ -500,7 +476,6 @@ En 2018 et à périmètre constant, les crédits de la mission ont progressé de
 Le plafond d’emplois de la mission Enseignement scolaire pour 2018 adopté en loi de finances initiale est de 1 037 076 ETPT, en progression de 1,39 % (+14 223 ETPT) par rapport au plafond autorisé en LFI 2017. Entre 2012 et 2017, la hausse du plafond d’emplois a été de 5,49 %, soit 53 270 ETPT supplémentaires, et elle était de +2,04 % entre 2016 et 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t220 pages=26 -->
 - **Titre** : Tableau n° 7 : Plafond d’emplois 2018 par programme, en ETPT
@@ -532,7 +507,6 @@ Une fois neutralisées les mesures techniques, la progression du plafond d’emp
 ###### 14 Auxquels s’ajoutaient 5 000 postes dans l’enseignement supérieur et 1 000 dans l’enseignement agricole.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 27 -->
 
 ###### Le plafond d’emploi a été pour la première fois abaissé en fin d’exercice. En effet, on observait depuis plusieurs années une sous-consommation.
 
@@ -558,7 +532,6 @@ Une fois neutralisées les mesures techniques, la progression du plafond d’emp
 ###### Sources : NEB MIES 2012 à 2017 et MENJ / MAA pour 2018
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Afin de réduire l’écart constaté de manière récurrente depuis plusieurs années entre plafond et consommation des emplois , l’article 11 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022, introduit à l’initiative de la commission des finances du Sénat, prévoit qu’« à compter de l'exercice 2019, le plafond des autorisations d'emplois prévu en loi de finances initiale, spécialisé par ministère, conformément à l'article 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances, ne peut excéder de plus de 1 % la consommation d'emplois constatée dans la dernière loi de règlement, corrigée de l'incidence des schémas d'emplois, des mesures de transfert et des mesures de périmètre intervenus ou prévus ».
 
@@ -569,7 +542,6 @@ Cette initiative répond aux interrogations de la Cour sur la qualité de la pro
 En 2018, l’exécution est de nouveau marquée par une sous-réalisation du plafond d’emplois adopté en LFI, à hauteur de 17 226 ETPT (contre 16 814 ETPT en 2017 et 12 702 ETPT en 2016). Cette sous réalisation a été ramenée à 13 760 ETPT après la correction effectuée en LFR. Le plafond d’emplois a été consommé à hauteur de 98,34 % de la prévision en LFI, et 98,67 % par rapport au plafond corrigé en LFR. Cette sous-consommation résulte essentiellement de la gestion du MENJ, en particulier sur le programme 141 qui concentre plus des deux tiers des ETPT non consommés.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 29 -->
 
 <!-- tableau id=p029-t205 pages=29 -->
 - **Titre** : Tableau n° 9 : Consommation du plafond d’emplois 2017 et 2018
@@ -605,7 +577,6 @@ D’une part, les effectifs de ce programme sont gérés par des agents rattach�
 ###### D’autre part, la sous-consommation constatée au niveau de la mission ne se vérifie pas pour le programme 143 : le plafond d’emplois a été dépassé en exécution de 59 ETPT (après 78 ETPT en 2017).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Concernant les autres programmes de la mission, l’exercice 2018 est néanmoins encore caractérisé par une hausse significative du niveau des emplois réellement consommés (+13 811 ETPT, après +16 320 ETPT en 2017, +12 634 ETPT en 2016, +10 153 ETPT en 2015 et +7 860 ETPT en 2014), ce qui résulte de la très forte inertie du ministère de l’éducation nationale en matière de pilotage de l’exécution du plafond d’emplois.
 
@@ -622,7 +593,6 @@ Dans sa version initiale, la loi de finances présente un schéma d'emplois pré
 ###### Le schéma d’emplois réalisé s’établit à 801 ETP, dont 839 pour les programmes du ministère de l’éducation nationale.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 31 -->
 
 C’est pour l’essentiel le programme 140 qui explique ce niveau de sur réalisation : par rapport à la prévision, le nombre d’emplois créés effectivement pourvus est supérieur de 884 pour le programme 140, avec des entrées plus importantes que prévues et des sorties (hors départs à la retraite) en moins grand nombre expliquant les deux tiers de l’écart. Il faut noter que le schéma d‘emplois réalisé sur le programme 141 est également très éloigné de la prévision, mais les écarts sont presque identiques entre les entrées et les sorties (-1 808 entrées et -1 798 sorties) et se neutralisent.
 
@@ -747,7 +717,6 @@ prévu
 38 117 -79 -170 -92 -78 104 113 -9 0 0 0 226 69 157 198 207 -9 -153 -153 0 1 163 1 210 -47
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 33 -->
 
 ##### 1.3.2.3 La masse salariale et la gestion des crédits de titre 2
 
@@ -781,7 +750,6 @@ Après prise en compte de l’ensemble des mouvements intervenus en cours d’an
 Entre les exercices 2017 et 2018, la masse salariale a progressé de 2,1 % (1,36 Md€), contre +4,3 % (+2,67 Md€) en 2017. Après l’évolution encore très soutenue enregistrée en 2017 sous l’effet de l’ensemble des mesures adoptées pendant la précédente législature (programme de création d’emplois, revalorisations des carrières avec le PPCR et catégorielles avec notamment l’amélioration du régime indemnitaire en éducation prioritaire), l’année 2018 est caractérisée par un très net ralentissement du rythme de cette progression, qui a été divisé par deux.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t233 pages=34 -->
 - **Titre** : Tableau n° 12 : Évolution des crédits T2 de la mission entre 2016 et 2018
@@ -823,7 +791,6 @@ L’évolution de la masse salariale reste très supérieure à celle des emploi
 Le glissement vieillesse technicité (GVT) est l’une des composantes essentielles de l’effet valeur qui est observé ci-dessus sur la masse salariale et qui s’ajoute à l’effet volume, résultant de l’évolution du volume d’emplois à rémunérer et des heures supplémentaires. En 2018, le GVT
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 35 -->
 
 ###### solde est évalué à 286,5 M€, supérieur de 17,9 M€ à la LFI. Cet écart tient à une progression du GVT positif (+21,1 M€) et du GVT négatif (-3,2 M€).
 
@@ -842,7 +809,6 @@ En 2018, les dépenses en heures supplémentaires15 hors charges se sont élevé
 15 Les heures supplémentaires se décomposent en plusieurs catégories : les heures supplémentaires année (HSA) correspondent aux heures d’enseignement effectuées chaque semaine au-delà des obligations règlementaires de service (ORS). Le dépassement est régulier pendant la durée de l’année scolaire. Les heures supplémentaires effectives (HSE) correspondent à des dépassements d’ORS passagers (par exemple, suppléance d’un collègue absent). Les heures d’interrogation (plus communément appelées « heures de colle ») sont effectuées dans les classes préparatoires aux grandes écoles.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Au-delà des explications ponctuelles liées à la mise en place d’un dispositif précis comme « devoirs faits », l’articulation entre évolution en volume des heures supplémentaires et sous consommation du plafond d’emplois reste à expliquer.
 
@@ -859,7 +825,6 @@ L’exécution sur le titre 3 est en deçà de l’autorisation accordée en LFI
 16 En 2016-2017, les personnels enseignants ont réalisé en moyenne environ 2,2 jours de formation dans le premier degré public, 2,3 dans le second degré public et près de 37,2 % des enseignants n’ont pas suivi de formation dans le premier degré, 32,8 % dans le second. Source : DEPP. RERS 2017 et 2018.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 37 -->
 
 L’écart observé entre la prévision et l’exécution 2018 s’explique également par une budgétisation en titre 3 de dépenses parfois exécutées sur d’autres titres, comme pour les dépenses liées aux grand projets informatiques pour lesquelles l’inscription en LFI s’est élevée à 55,5 M€, pour une exécution 2018 sur le titre 3 à 31,2 M€, 25,1 M€ ayant été imputés en dépenses d’investissement (titre 5). Des opérations similaires ont été réalisées en 2016 et 2017 : 19,8 M€ initialement budgétés en titre 3 ont finalement été exécutés en titre 5 en 2016 et 16,6 M€ en 2017.
 
@@ -884,7 +849,6 @@ Les dépenses d’intervention relèvent principalement du programme 230 – Vie
 Hors le programme 230, les dépenses d’intervention concernent essentiellement les programmes 139 – Enseignement privé du premier et second degrés et 143 – Enseignement technique agricole. Les principales sont des dépenses dites « de guichet », qui sont des aides et prestations versées automatiquement dès lors que les bénéficiaires répondent aux conditions d’éligibilité définies par la réglementation : forfait d’externat (programme 139), subventions accordées aux établissements privés du « rythme approprié » et ceux du « temps plein » (programme 143), bourses d’études et fonds sociaux (chacun de ces deux programmes est concerné).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ##### 1.3.3.3 Les dépenses d’investissement et d’opérations financières
 
@@ -908,7 +872,6 @@ Les crédits exécutés en 2018, inférieurs aux crédits ouverts en LFI, s’é
 ###### La sous-consommation des crédits s’explique par le retard pris dans certaines opérations immobilières (bâtiments administratifs dans les services déconcentrés et constructions scolaires outre-mer).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 39 -->
 
 ##### 1.3.3.4 Les ressources allouées aux opérateurs
 
@@ -923,7 +886,6 @@ L’exécution budgétaire 2018, avec un montant de 161,52 M€ se situe au-del�
 17 Réseau CANOPE (ex Service culture, éditions, ressources pour l’éducation nationale (SCEREN)) ; Centre national d’enseignement à distance (CNED) ; Office national d’information sur les enseignements et les professions (ONISEP) ; Centre d’étude et de recherche sur les qualifications (CEREQ) ; Centre international d’études pédagogiques (CIEP).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -978,7 +940,6 @@ Le dépassement du plafond observé dès la première année de mise en œuvre d
 Le financement des réformes annoncées doit donc être mieux documenté et rendu compatible avec la trajectoire définie par la LPFP. Des mesures de corrections doivent être rapidement adoptées pour atteindre cet objectif.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 41 -->
 
 # 2 LE PROGRAMME 230 : VIE DE l’ELEVE
 
@@ -993,7 +954,6 @@ Les effectifs réellement alloués au programme vont bien au-delà des seuls 54 
 ###### 18 Vie scolaire et éducation à la responsabilité, Santé scolaire, Inclusion scolaire des élèves en situation de handicap, Action sociale, Politique de l’internat et établissements à la charge de l’État, Actions éducatives complémentaires aux enseignements.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t223 pages=42 -->
 - **Titre** : Tableau n° 18 : Répartition des crédits, emplois et dépenses de personnel par action
@@ -1023,7 +983,6 @@ En revanche, une relative stabilité caractérise les crédits hors titre 2 du p
 ###### Au titre de l’exercice, les AE ont été abondées de 13,99 M€ et les CP de 15,63 M€ soit une hausse de 0,27 % des crédits disponibles. Le niveau de réalisation est très proche du prévisionnel avec un écart de
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 43 -->
 
 ###### 6,08 M€ en AE et 5,77 M€ en CP. Le taux de consommation est donc supérieur à 99,8 % tant en AE qu’en CP.
 
@@ -1064,7 +1023,6 @@ En revanche, une relative stabilité caractérise les crédits hors titre 2 du p
 ###### l’acquisition de matériel pédagogique adapté aux élèves.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Deux autres enveloppes disposent en revanche de moyens conséquents.
 
@@ -1079,7 +1037,6 @@ représentent le premier poste de dépenses du programme 230 (47,3 %). Le montan
 Hors CAS Pensions, le déficit serait notamment dû à l’inscription en T2 d’AESH CDIsés obtenus par transformation des contrats aidés. Dès l’annonce, lors de la Conférence nationale du handicap, de la création de 32 000 postes d’accompagnants des élèves en situation de handicap sur cinq ans, cette évolution était connue et le ministère considérait qu’elle était financée : la Cour s’interroge sur l’insuffisance de crédits apparue en 2018.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 45 -->
 
 ###### D’autres raisons, tel le dépassement de 11,6 M€ des crédits ouverts pour la mesure « devoirs faits », concourent au déficit.
 
@@ -1094,7 +1051,6 @@ La réduction d’impôts pour frais de scolarité dans l’enseignement seconda
 Le plafond d’emplois du programme 230 pour 2018 adopté en loi de finances initiale est de 55 598 ETPT, en progression de 7 601 ETPT (+ 15,8 %) par rapport au plafond autorisé en 2017. Ce plafond a progressé de 55,3 % au cours des cinq derniers exercices (+ 19 805 ETPT) sous l’effet du fort développement de l’action 3 (inclusion des élèves en situation de handicap) et notamment de la décision de créer 32 000 postes d’AESH sur cinq années annoncée lors de la Conférence nationale du handicap du 19 mai 2016. Comme le montre le tableau ci-dessous, les effectifs sous plafond d’emploi relèvent désormais majoritairement de l’action 3.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t210 pages=46 -->
 - **Titre** : Tableau n° 20 : Répartition du plafond d’emplois par action (ETPT)
@@ -1128,7 +1084,6 @@ Le schéma d'emplois du programme 230 « Vie de l'élève » reste stable en 201
 ###### 19 24 838 AESH CDD ETP en 2018 contre 19 036 en 2017.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 47 -->
 
 <!-- tableau id=p047-t206 pages=47 -->
 - **Titre** : Tableau n° 21 : Évolution des AESH en CDD et en CDI entre 2017 et 2018
@@ -1166,7 +1121,6 @@ Pour le ministère, le plafond d’emplois inscrit au projet de loi de finances 
 ###### Les emplois sont exprimés en ETPT * Ces données sont provisoires et seront affinées lors de l’élaboration du RAP 2018. Source : Cour des comptes d’après MENJ.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les crédits de titre 2 ouverts en LFI 2018 se sont élevés à 2 502,8 M€, en progression de 443 M€ par rapport à la LFI 2017 (+ 21,5 %). Les crédits consommés se sont élevés à 2 525 M€ en 2018, en progression de 12,3 % par rapport à l’exécution 2017 (+ 277 M€), soit une exécution se situant au-delà de l’autorisation accordée en LFI, à hauteur de 22,2 M€ et traduisant une sous-budgétisation récurrente des crédits de titre 2 du programme, certes moins importante qu’en 2017 (188,6 M€) mais d’un niveau comparable à 2016 (29,4 M€). Cet écart aux prévisions qui concerne principalement la prise en charge en T2 des rémunérations d’accompagnants des élèves en situation de handicap (AESH) précédemment rémunérés en HT2 (22 M€) et la budgétisation de la transformation des contrats aidés (26,6 M€) interroge puisque ces facteurs de dynamisme de la dépense de personnel sont connus et identifiés depuis plusieurs années et non intégrés de manière satisfaisante aux prévisions budgétaires.
 
@@ -1203,7 +1157,6 @@ Le programme 230 se caractérise par un nombre de personnels rémunérés ne rel
 ###### Dans sa note d’exécution budgétaire 2017, la Cour relevait déjà qu’ « un grand nombre d’emplois permanents contribuant à la mission Enseignement scolaire n’apparaissent pas dans les plafonds d’emplois
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 49 -->
 
 (ministériels et opérateurs) et invitait à placer tous les assistants d’éducation et les AESH du MEN et du MAA sous plafond d’emplois. Le ministère refuse au motif que les assistants d’éducation sont employés par les établissements publics locaux d’enseignement (EPLE) et que leur rémunération relève, au titre de leur mission d’assistance éducative, des dépenses d’intervention de l’État et non des dépenses de personnel.
 
@@ -1224,7 +1177,6 @@ La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des cha
 ###### 20 Le décret n° 2003-484 du 6 juin 2003 fixe les conditions de recrutement et d’emploi des assistants d’éducation.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 l’enfant en situation de handicap validé par la Maison départementale des personnes handicapées (MDPH) préalablement saisie. Ce PPS précise les modalités de scolarisation de l’enfant, notamment les conditions de son accompagnement (aide humaine individuelle ou mutualisée).
 
@@ -1235,7 +1187,6 @@ Dans un contexte de forte croissance des effectifs d’élèves en situation de 
 21 40 ULIS ont été créées en 2017 et 39 à la rentrée 2018. 51 000 élèves y sont scolarisés dans le premier degré et 37 677 dans le second degré dont 30 364 en collège et 3 163 en lycée professionnel. 22 Le recours croissant aux personnels contractuels, un enjeu désormais significatif pour l’éducation nationale, Communication à la commission des finances du Sénat, Mars 2018. Ce rapport souligne les disparités géographiques des prescriptions des MDPH pour lesquelles des progrès en termes d’harmonisation au niveau national restent à réaliser.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 51 -->
 
 <!-- tableau id=p051-t218 pages=51 -->
 - **Titre** : Tableau n° 24 :  Taux de couverture des prescriptions des commissions des droits et de l’autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap (indicateur 2.3)
@@ -1261,7 +1212,6 @@ L’Éducation nationale recrute les agents chargés de l’accompagnement des e
 ###### 23 Accompagnants des élèves en situation de handicap : agents contractuels de l’État, qui bénéficient d’un CDI après six années continues d’engagement. Ils étaient précédemment appelés auxiliaires de vie scolaire (AVS).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ETPT ne permet d’apprécier l’effort de l’État. Il est notamment difficile d’apprécier l’impact du plan de transformation en cours jusqu’en 2020. Comme la Cour le soulignait dans son rapport de mars 201824, si le rythme de progression des prescriptions et le poids des aides humaines individualisées se prolongent, les 32 000 postes d’AESH précités ne suffiront en effet pas à couvrir le besoin, ce qui est de nature à interroger sur les modalités d’une association plus étroite du prescripteur à la mise en œuvre de l'accompagnement des élèves en situation de handicap.
 
@@ -1280,7 +1230,6 @@ Le projet annuel de performance ne comporte qu’un seul indicateur se rapportan
 ###### 24 Le recours croissant aux personnels contractuels, un enjeu désormais significatif pour l’éducation nationale, Communication à la commission des finances du Sénat, mars 2018.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 53 -->
 
 ###### cible 2020 fixée à 95 %. On observe que la prévision 2018 fixée dans sa version initiale à 75 % a dû être ramenée à 65 %.
 
@@ -1302,7 +1251,6 @@ e année, à l’effectif total des élèves dont l’âge se situe entre 5 et 6
 Le ministère justifie son choix de limiter le nouvel indicateur au périmètre de l’éducation prioritaire par son souci de réduction des inégalités de santé dès le plus jeune âge. Néanmoins cet indicateur est largement incomplet : il ne permet pas d’évaluer dans quelle mesure ce dépistage est conduit pour tous les élèves. De surcroît, il illustre la situation alarmante dans laquelle se trouve la médecine scolaire, caractérisée par la baisse du nombre des médecins scolaires et le manque d’attractivité du métier pour les jeunes médecins en formation. La mise en place d’un service sanitaire de santé inclus dans les maquettes de formation de 47 000 étudiants à la rentrée 2018 cherche à y remédier.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### La création d’un service sanitaire de santé
 
@@ -1321,7 +1269,6 @@ Le nombre d’ETPT attaché à cette action est faible au regard des besoins : 9
 25 11 villes ont été destinataires de cette subvention versée par les académies concernées : Saint-Quentin (Amiens), Bordeaux (Bordeaux), Grenoble (Grenoble), Lyon, Villeurbanne (Lyon), Nantes (Nantes), Antibes, Cannes, Nice (Nice), Paris (Paris), Strasbourg (Strasbourg).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 55 -->
 
 ###### la médecine scolaire et sa capacité d’adaptation à la nature des enjeux de santé actuels comme l’analyse menée par la Cour en 2011 l’avait montré26.
 
@@ -1336,7 +1283,6 @@ La Cour recommande de mesurer la manière dont le ministère remplit cette oblig
 ###### 26 Cour des Comptes. Contribution à l’évaluation de la médecine scolaire. Rapport demandé par le président de l’Assemblée nationale pour le comité d’évaluation et de contrôle des politiques publiques (article L. 132-5 du code des juridictions financières) septembre 2011.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### 2.3.3 Les autres actions du programmes
 
@@ -1357,7 +1303,6 @@ Cette action représente 17 % des crédits du programme, à hauteur de 921,2 M�
 27 Ce dispositif permettant aux élèves, sur la base du volontariat, de rester à l’école pour faire leurs devoirs après leurs cours, a pour objectif de remédier aux inégalités entre élèves constatées en matière de travail personnel. 28 Indicateur de performance 1.2. Le taux moyen de signalements pour 1 000 élèves en 2017-2018 diminue au collège (- 0,4 point) et au lycée professionnel (- 2,9 points) mais augmenté au lycée d’enseignement général et technologique (+ 1,2 point).
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 57 -->
 
 ###### revalorisation des bourses de collège, et l’augmentation des échelons des bourses de collège et de lycée.
 
@@ -1374,7 +1319,6 @@ Définies dans la circulaire du Ministère de l'Éducation Nationale en date du 
 Cette action porte moins de 1,2 % des crédits du programme, à hauteur de 63,0 M€ et vise notamment à renforcer l’attractivité des internats dont près d’un cinquième des places n’est pas occupé. Elle contribue également au financement des établissements restés à la charge de l’État à hauteur de 9,6 M€ (établissements du second degré de Mayotte, Saint-Pierre-et-Miquelon et Wallis et Futuna, par exemple).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### L’action 06 Actions éducatives complémentaires aux enseignements
 
@@ -1399,12 +1343,10 @@ L’évolution à la baisse du nombre de communes et d’OGEP ayant opté pour u
 ###### L’action 6 couvre également le financement pour 62 M€ des subventions attribuées aux associations assurant la mise en œuvre de politiques éducatives au sein desquelles les conventions pluriannuelles
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 59 -->
 
 d’objectifs (CPO) (52,6 M€) occupent une place prépondérante. L’action apporte également son concours financier pour 7,7 M€ au dispositif « École ouverte » développé en priorité dans les établissements des réseaux d’éducation prioritaire et permettant d’accueillir les collégiens et lycéens sur les vacances scolaires ainsi que pour 6,3 M€ au dispositif « Devoirs faits » et de l’accompagnement éducatif.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -1415,7 +1357,6 @@ Les dépenses fiscales contribuant aux programmes de la MIES de manière princip
 ###### Graphique n° 5 : Dépenses fiscales et budgétaires de la mission (en M€)
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 61 -->
 
 ###### Graphique n° 6 : Dépenses budgétaires et fiscales par programme (en M €)
 
@@ -1437,7 +1378,6 @@ Le montant des dépenses fiscales pour 2018 est de 165 M€ pour les dépenses �
 ###### Source : réponses du MENJ. (1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire. Le montant rattaché à chaque programme n'est pas connu.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Les dépenses fiscales liées à la mission ont globalement augmenté de 40 % depuis 2008. Les dépenses à titre principal pour la réduction d’impôt pour frais de scolarité dans l’enseignement secondaire ont baissé de près de 30 % depuis 2008 (cf. annexe 4). Les effectifs d’élèves du second degré ont augmenté de près de 5 % de 2009 à 2016. Il serait nécessaire d’évaluer les résultats et l’impact de cette réduction d’impôt.
 
@@ -1450,7 +1390,6 @@ De même, le taux de 10 % pour les recettes provenant de la fourniture des repas
 On constate par ailleurs que certaines dépenses fiscales liées à la scolarité des élèves ne sont ni comptabilisées ni évaluées au titre des programmes de la mission. Ainsi la mesure fiscale 110246 « Crédit d'impôt au titre de l'emploi d'un salarié à domicile (jusqu'en 2017: pour les contribuables exerçant une activité professionnelle ou demandeurs d'emploi depuis au moins trois mois) » du programme 103 – « Accompagnement des mutations économiques et développement de l’emploi » d’un montant de 4,74 Md€ pour 2018 participe de l’effort
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 63 -->
 
 ###### éducatif dans la mesure où les dépenses au titre du soutien scolaire peuvent donner lieu à ce crédit d’impôt.
 
@@ -1471,7 +1410,6 @@ Au cours de l’exercice 2018, les contrats d’objectifs et de performance (COP
 ###### 29 Comme par exemple « devoirs faits » en collège ou les deux heures hebdomadaires d’accompagnement personnalisé pour tous les élèves au lycée général et technologique.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 sont en phase de signature. Ils couvrent la période 2019-2022. Le COP du CNED a été approuvé par le conseil d’administration de l’établissement le 11 janvier 2019 et il est en cours de signature auprès du ministre de l’Éducation nationale et de la jeunesse et de la ministre de l’enseignement supérieur. Leur exécution fera l’objet d’examens annuels par des comités de tutelle dédiés. Les COP de Réseau Canopé et de l’ONISEP couvrant la période 2017-2019 et arrivant à échéance prochainement, l’instruction de nouveaux COP débutera au cours de l’exercice 2019.
 
@@ -1486,7 +1424,6 @@ Le nombre d’emplois des opérateurs sous plafond en 2018 est de 3 093. La LFI 
 ###### L’exécution constatée en 2018 est inférieure de 266 ETPT au plafond prévu en LFI 2018. Cette sous exécution résulte, d’une part, des vacances de postes sur lesquels les établissements ne sont pas parvenus à recruter dans les délais prévus et, d’autre part, des gels d’emplois effectués pour maîtriser la masse salariale.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 65 -->
 
 Les opérateurs emploient également des personnels hors plafond et des personnels rémunérés par l’État, principalement des enseignants en poste adapté de longue durée affectés au CNED. On peut constater la baisse de l’ensemble de ces personnels depuis trois ans :
 
@@ -1503,7 +1440,6 @@ Depuis 2017 et la possibilité offerte par le décret n° 2017- 1108 du 27 juin 
 ###### 30 Cour des comptes : Rapport sur le budget de l’état en 2017, disponible sur www.ccomptes.fr
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### la dépense qui a été de 183,4 M€ en 2018 (cf. supra, programme 230). Les crédits inscrits en LFI 2019 au titre du FSDAP s’élèvent à 66,4 M€.
 
@@ -1526,7 +1462,6 @@ Les dépenses réalisées en 2018 dans le cadre de ces PIA s’éloignent parfoi
 L’action du PIA 1 a été dotée de 400 M€. Une première tranche, correspondant aux opérations de création d'internats devant ouvrir dès la rentrée 2010, a fait l'objet d'un engagement par les services du ministère à hauteur de 48 M€. Le solde a été versé à l’agence nationale pour la rénovation urbaine (ANRU), opérateur chargé de la gestion de l’action. Sur les 352 M€ gérés par l’ANRU, 355 M€ ont été engagés et 219 M€ ont été décaissés. 9 M€ ont été versés sur cette action, dans le cadre de la fin de gestion 2017 au titre du plan d’urgence pour la Guyane.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 67 -->
 
 L’action correspondante du PIA 2 est aujourd’hui dotée de 14 M€, 124 M€ sur les 138 M€ de l’enveloppe initiale ayant déjà été redéployés pour financer le plan numérique. Sur cette enveloppe, 13 M€ ont été engagés.
 
@@ -1537,7 +1472,6 @@ Les projets développés en 2018, visent essentiellement le développement de l�
 31 La construction des bâtiments scolaires ne relève pas de l’État mais des collectivités territoriales, à l’exception de Mayotte et de certains établissements de Nouvelle Calédonie. 32 Rapport public annuel 2014, Tome I, « Des internats d’excellence à ceux de la réussite : la conduite chaotique d’une politique éducative et sociale » disponible sur www.ccomptes.fr
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Dépenses dans le cadre de l’action « Innovation numérique pour l’excellence éducative » :
 
@@ -1554,7 +1488,6 @@ Des banques de ressources numériques, en complément des manuels scolaires, pro
 L’appel à projets « écoles numériques innovantes et ruralités » (ENIR phase 1) publié en mai 2017 a donné lieu à la sélection de 797 écoles. Cet appel à projets permet de soutenir les démarches locales, qu’elles viennent des élus ou des équipes éducatives, d’en assurer la cohérence et de développer ainsi le partenariat local entre les communes et les services de l’Éducation nationale autour des enjeux de l’innovation numérique pour l’éducation et de la réussite des élèves. Il serait nécessaire de suivre l’utilisation de l’ensemble de ces crédits pour en vérifier le caractère innovant.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 69 -->
 
 Outre le caractère peu conforme aux objectifs initiaux de ces PIA de certains projets ainsi développés, on constate encore en 2018 que la gestion des actions PIA, mobilisant des FSPJ (cf. supra) et utilisant des fonds de concours contrevient aux principes budgétaires et altère la visibilité du Parlement, comme cela a déjà été relevé par la Cour.
 
@@ -1571,7 +1504,6 @@ Bien que la mobilisation des crédits des PIA créés en 2010 et 2014 soit confo
 ###### Depuis 2012, l’évolution de la dépense ministérielle a été de près de 15 %, largement soutenu par l’évolution des dépenses de masse salariale (le T2 représentant près de 93% du total des dépenses de la mission).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t211 pages=70 -->
 - **Titre** : Tableau n° 28 : Évolution des dépenses par titre depuis 2012
@@ -1611,7 +1543,6 @@ Cette progression est caractérisée par deux phénomène marquant : elle a beau
 Depuis 2010, le dispositif de performance de la mission a fortement évolué : les objectifs se sont recentrés sur les différentes étapes de la scolarité des élèves, le nombre d’indicateurs a baissé. Certains indicateurs phares, comme le taux d’accès au bac ou les sorties sans diplôme ont atteint les cibles fixées. On notera toutefois des problèmes persistants d’architecture de la mission, de renseignement de certains indicateurs, en lien avec les difficultés déjà signalées par la Cour sur la question de l’évaluation, comme par exemple l’atteinte du socle commun de connaissance, de compétences et de culture. En outre, certains indicateurs qui permettraient de mieux apprécier l’efficience de la mission ne sont pas présents. En particulier, des indicateurs de coût par élève pour chaque niveau de formation permettraient d’éclairer les efforts actuellement réalisés pour rééquilibrer les dotations en faveur du premier degré. L’atteinte des objectifs en matière de santé scolaire doit par ailleurs être mesurée par un indicateur éclairant l’ensemble des objectifs fixés par la loi. Le pilotage du programme, par un dialogue de gestion annuel avec les académies, nécessite la déclinaison de nombreux indicateurs complémentaires, notamment des indicateurs de gestion. On remarque cependant l’absence de déclinaisons géographiques fines de nombreux indicateurs, qui ne permet pas aux différents acteurs locaux d’évaluer leur action.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 71 -->
 
 #### 3.6.1 Une forte évolution du dispositif de performance et certains objectifs phares d’ores et déjà atteints.
 
@@ -1624,7 +1555,6 @@ Ces objectifs sont, à partir du PAP 2019, illustrés dans la présentation stra
 Dans le PAP 2018, les objectifs et indicateurs de mission reflétaient encore imparfaitement la scolarité des élèves et l’articulation avec le socle commun. Seule l’atteinte du socle commun en fin de scolarité primaire était mentionnée parmi les indicateurs représentatifs de la mission (détails annexe 9).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 La question de l’architecture de la mission et des programmes déjà soulevée par la Cour reste toutefois posée. La formation des élèves au socle commun couvre l’ensemble de la scolarité obligatoire jusqu’à la classe de 3e, alors que le programme 140 couvre la scolarité jusqu’au CM2 et que le programme 141 s’étend de la 6e au lycée. Il serait plus simple de gérer dans un même programme des enseignants de primaire et de collège, ce qui permettrait par exemple de faciliter la rémunération des échanges de service d’un niveau de formation à l’autre.
 
@@ -1641,7 +1571,6 @@ Le renseignement des données du dispositif de performance suppose la mise en pl
 Les indicateurs des PAP, en particulier ceux portant sur les résultats des élèves, complétés par des évaluations internationales, permettent d’infléchir les politiques menées. Certains objectifs sont par ailleurs définis dans un cadre européen.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 73 -->
 
 ###### Certaines cibles, comme l’atteinte par 80 % d’une génération du niveau baccalauréat, objectif central de la mission, ont été réitérées depuis la loi d’orientation de 198933.
 
@@ -1664,7 +1593,6 @@ Pour renseigner les indicateurs du PAP, une mesure du socle est effectuée seule
 33 Dans le cadre des PAP, il est complexe de fixer des cibles à trois ans pour des politiques d’éducation. Certains leviers développés, comme par exemple les CP dédoublés en REP +, pourront avoir un impact sur les résultats de la mission dans 12 ans, lorsque les élèves de cette génération se présenteront au baccalauréat. 34 L’objectif de 1989 de 80 % d’élèves au niveau du baccalauréat est d’ores et déjà atteint.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 cet effet ne permet pas d’obtenir toutes les déclinaisons géographiques qui seraient utiles dans le cadre du pilotage de la mission (cf. infra). Le MENJ précise que la complexité de sa mise en œuvre ne permet pas de l’étendre à la mesure de l’ensemble des compétences du socle. D’autres évaluations sont utilisées par le ministère pour vérifier les compétences des élèves, comme les évaluations CEDRE en CM2 et en 3e pour les langues vivantes, l’histoire géographe ou les sciences, ou les évaluations exhaustives en début d’année de CP, CE1 et 6e qui sont déclinables sur tout le territoire. Ces évaluations, même si elles complètent l’information du ministère, ne permettent toutefois pas d’évaluer l’ensemble des compétences du socle commun.
 
@@ -1681,7 +1609,6 @@ La Cour a déjà constaté les difficultés relatives à l’évaluation du syst
 ###### 35 L’Éducation nationale : organiser son évaluation pour améliorer sa performance , décembre 2017, Cour des comptes - www.ccomptes.fr
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 75 -->
 
 conviendrait de pouvoir suivre l’évolution du coût d’un élève du premier degré après les différentes étapes des mesures de dédoublement des CP et d’avoir connaissance des cibles fixées en la matière par le directeur de programme. La recommandation n°3 ci-dessous a été introduite dans la NEB 2017.
 
@@ -1694,7 +1621,6 @@ Pour une meilleure information du Parlement et des citoyens, il convient de publ
 #### Projet de recommandation n° 3. (reconduction) Introduire dès la prochaine loi de finances des indicateurs de coût par élève aux différents niveaux de formation dans les programmes et dès la présentation stratégique de la mission.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Projet de recommandation n° 4. (MAA) (reconduction) Afin d’en garantir la représentativité, calculer les indicateurs 2.1 (coût unitaire de formation par élève) et 2.2 (pourcentage de structures pédagogiques comportant 10 élèves et moins) en intégrant les données correspondant à l’ensemble des élèves et des établissements, quel qu’en soit le statut, public comme privé, en adaptant les modalités de calcul et en déclinant l’indicateur par filière de formation.
 
@@ -1714,7 +1640,6 @@ Concernant le programme 143 – Enseignement technique agricole, il serait égal
 ###### Un dialogue stratégique de gestion et de performance se tient annuellement entre les académies et les différents services du ministère.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 77 -->
 
 La budgétisation des crédits dédiés aux académies s’appuie davantage sur des indicateurs de moyens (taux d’encadrement dans les premier et second degrés), évolutions démographiques d’élèves, prise en compte d’un critère social, que sur la déclinaison des indicateurs de performance inscrits dans les PAP et les RAP.
 
@@ -1735,12 +1660,10 @@ En réponse à la recommandation n°6 ci-dessous, déjà formulée dans la NEB 2
 Dans un cadre d’évaluation renouvelée, les établissements et les académies doivent pouvoir disposer d’éléments d’évaluation et de comparaison appropriés. Il convient de reconduire la recommandation, qui n’est pas mise en œuvre.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 #### Projet de recommandation n° 6. (reconduction) Renseigner annuellement les indicateurs LOLF, en particulier ceux relatifs à l’objectif prioritaire d’atteinte par les élèves des connaissances et compétences du socle commun ; les décliner à tous les niveaux opérationnels pour les dialogues de gestion.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 79 -->
 
 <!-- tableau id=p079-t249 pages=79 -->
 - **Titre** : Annexe n° 1 :  Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
@@ -1814,7 +1737,6 @@ Dans un cadre d’évaluation renouvelée, les établissements et les académies
 ###### * Totalement mise en œuvre, mise en œuvre en cours, mise en œuvre incomplète, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t219 pages=84 -->
 - **Titre** : Annexe n° 3 :  Les décrets de transfert et de virement
@@ -1847,7 +1769,6 @@ Dans un cadre d’évaluation renouvelée, les établissements et les académies
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 85 -->
 
 #### Annexe n° 4 : Dépenses fiscales au titre de la mission
 
@@ -1869,7 +1790,6 @@ Dans un cadre d’évaluation renouvelée, les établissements et les académies
 ###### Source : Cour des comptes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 #### Annexe n° 5 : Dépenses hors titre 2
 
@@ -1891,7 +1811,6 @@ Dans un cadre d’évaluation renouvelée, les établissements et les académies
 ###### Sources : réponses ministères
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 87 -->
 
 #### Annexe n° 6 : Les fonds sans personnalité juridique (FSPJ) se trouvant dans le cadre de la MIES
 
@@ -1912,14 +1831,12 @@ Depuis 2017 et la possibilité offerte par le décret n° 2017- 1108 du 27 juin 
 ###### - le Fonds pour l'équipement informatique des établissements scolaires n’a pas été mobilisé au titre de la MIES en 2018,
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### - Formation par alternance - Fonds mixte CDC (Investissements d'avenir),
 
 - le Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). En 2018, la FIPHFP a participé à des aménagements de poste d’agents en versant au ministère des crédits via un fonds de concours : 3,69 M€.
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 89 -->
 
 #### Annexe n° 7 : Les fonds de concours abondés par les PIA en 2018
 
@@ -1944,12 +1861,10 @@ L’action « Transition numérique de l’État et modernisation de l’action 
 ###### - Programme 214 :
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 FDC 1-2-00387 (HT2) au titre du financement de projets innovants destinés à simplifier l’action publique, tels que le projet Open scol (Outils Pédagogiques d'Évaluations Numériques Scolaires): 0,02 M€ ont été rattachés en 2018. Applications pour le suivi et l’évaluation des élèves en école et au collège, en particulier dans le cadre de l’inclusion scolaire, en amont de l’application LSUN.
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 91 -->
 
 #### Annexe n° 8 : Les opérateurs
 
@@ -1991,7 +1906,6 @@ FDC 1-2-00387 (HT2) au titre du financement de projets innovants destinés à si
 ###### Source : MENJ
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t221 pages=92 -->
 - **Titre** : Tableau n° 34 : Emplois des opérateurs sous plafond
@@ -2024,7 +1938,6 @@ FDC 1-2-00387 (HT2) au titre du financement de projets innovants destinés à si
 ###### Source : MENJ. Données exprimées en ETPT
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ENSEIGNEMENT SCOLAIRE 93 -->
 
 #### Annexe n° 9 : Présentations stratégiques des PAP 2019 et 2018
 
@@ -2044,7 +1957,6 @@ FDC 1-2-00387 (HT2) au titre du financement de projets innovants destinés à si
 ###### Source : PAP 2019 publié en 2018.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 <!-- tableau id=p094-t223 pages=94 -->
 - **Titre** : Tableau n° 37 : Objectifs et indicateurs représentatifs de la mission dans le PAP 2018

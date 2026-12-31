@@ -153,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Action extérieure de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -194,7 +193,6 @@ Dans un contexte de multiplication des crises et de mutations de l’ordre inter
 Ces priorités s’appuient sur une capacité renforcée à mobiliser un large écosystème autour d’une diplomatie qui dialogue davantage avec la Nation, s’appuyant notamment sur l’Académie diplomatique et consulaire, établissement dédié à la formation et ouvert sur la société civile.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 ##### Français à l’étranger et affaires consulaires (P151)
 
@@ -211,7 +209,6 @@ Le programme 185 porte les crédits destinés à mettre en œuvre la politique d
 Mobilisés très majoritairement (à hauteur de plus des 2/3 des crédits hors titre 2) par les trois opérateurs que sont l’Agence pour l’enseignement français à l’étranger (AEFE), l’Institut français et Campus France, les crédits relevant du programme 185 sont également déployés au sein d’un réseau culturel et de coopération fort de 137 services de coopération et d’action culturelle (SCAC) et 4 services pour la science et la technologie scientifiques (SST) au sein des ambassades, 5 centres culturels franco-étrangers, 124 établissements à autonomie financière (EAF) ainsi que 830 Alliances françaises dont 380 conventionnées ou ayant bénéficié d’un soutien du ministère.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 Les moyens mobilisés en 2025 sur le programme 185 s’inscrivent dans la déclinaison des priorités stratégiques pour le réseau d’influence de la France, mettant l’accent sur la langue française, le plurilinguisme, l’éducation, l’enseignement supérieur, la recherche, les industries culturelles et créatives, les médias.
 
@@ -251,7 +248,6 @@ Sous-indicateur 2.1.2 « Effectifs totaux des fonctionnaires internationaux fran
 L’année 2025 n’a pas connu de nouvelle fermeture d’OMP. La cible a été dépassée en raison des mesures prises en réponse à la crise budgétaire qui touche le maintien de la paix. Ces mesures comprennent une réduction globale de 15 % des coûts et de 25 % des effectifs, qui expliquent cette évolution sur le terrain.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 ##### Sous-indicateur 2.1.2. « Effectifs totaux des fonctionnaires internationaux français et comparaison avec autres effectifs »
 
@@ -303,7 +299,6 @@ Le délai médian d’instruction des demandes de visas de court séjour corresp
 La lecture de cet indicateur suppose des précautions méthodologiques car il ne tient pas toujours pleinement compte des spécificités du traitement des demandes en poste (type de documents délivrés, contexte local lié au risque migratoire ou sécuritaire, à la fraude documentaire, etc.), ni de la structure des équipes consulaires (statuts et attributions variés). Il est en effet plus difficile de rationaliser l’organisation dans les petits postes consulaires (deux ou trois agents totalement polyvalents). De plus, il faut prendre en considération le fait que les agents dédiés à l’administration des Français peuvent également cumuler d’autres activités telles que l’inscription sur la liste électorale, l’établissement de procurations de vote, la délivrance de certificats de vie, etc. Ces activités ne sont pas prises en compte dans ce calcul, de même que les services liés à l’information et à l’assistance consulaire apportés à nos compatriotes.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Passeports ordinaires et nouvelles cartes nationales d’identité (réseau)
 
@@ -320,7 +315,6 @@ En 2025, l’usager formulant une demande d’acte a obtenu une réponse dans le
 En 2025, le délai de traitement est inférieur à la cible prévue (-1 jour). Les données statistiques issues de France-Visas permettent désormais de calculer plus précisément les délais d’instruction de nos postes. Le délai est ainsi calculé du jour de la prise en charge par le consulat de la demande au jour de délivrance du visa. La période comprise entre le moment où le requérant initie sa demande dans France-Visas et le moment où le consulat débute l’instruction du dossier n’est pas quantifiable.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -359,7 +353,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -413,7 +406,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -471,14 +463,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
 
 # PROGRAMME 105 : Action de la France en Europe et dans le monde
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -503,7 +493,6 @@ Le ministère a mis en œuvre, par l’action de la direction de la communicatio
 ##### Le MEAE a maintenu son fort engagement sur les questions stratégiques et de sécurité, notamment au sein de l’Alliance atlantique et par son rôle moteur pour l’Europe de la défense, l’accompagnement politique et
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 diplomatique de ses opérations militaires extérieures, la lutte contre la prolifération des armes de destruction massive, la maîtrise des armements, la sécurité des activités dans l’espace, la lutte contre le terrorisme et la criminalité organisée, ou encore la lutte contre les trafics de drogues. Tout en poursuivant la diversification de ses partenariats et de ses actions de coopération en matière de sécurité et de défense, le ministère a également poursuivi le renforcement de son réseau d’écoles nationales à vocation régionale (ENVR). Des efforts importants ont été déployés pour des opérations d’évacuation, qui ont permis le rapatriement de nos ressortissants, notamment en Iran et en Israël.
 
@@ -520,7 +509,6 @@ En 2025, le renforcement de notre appareil diplomatique s’est confirmé par la
 Le MEAE conduit une politique immobilière dynamique dans 170 pays, regroupant plus de 2000 bâtiments, reposant sur les orientations fixées par le Ministre et avec pour objectif d’offrir un environnement de travail adapté aux agents et aux missions d’accueil des communautés françaises partout dans le monde. Une cinquantaine de chantiers ont été poursuivis ou achevés en 2025, parmi lesquels la réfection du tombeau des rois et la restructuration de l’hypogée à Jérusalem, la rénovation des intérieurs de la résidence de France à Dublin, la reprise des façades et des désordres structurels à Athènes, la remise en état des toitures et du système chauffage ventilation climatisation (CVC) de l’Institut français à Bucarest, la réfection de l’étanchéité des toitures à l’ambassade à Moscou, ou encore la rénovation du centre de langues à Londres. En parallèle, la mise en œuvre du plan de sécurisation des emprises diplomatiques s’est poursuivie, dans un contexte de dégradation de la situation sécuritaire et de la hausse du nombre d’emprises situées dans des zones à risque.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 L’année 2025 a enfin été marquée par la montée en puissance de l’Académie diplomatique et consulaire, lieu de formation, initiale et continue, des agents du ministère et à l’interministériel. L’Académie a aussi vocation à nourrir nos partenariats internationaux et à valoriser notre expertise auprès des Français et des territoires (Fabrique de la diplomatie, réserve diplomatique citoyenne).
 
@@ -557,7 +545,6 @@ Les défis qu’ont constitué en 2025 la poursuite de la guerre d’agression r
 ##### INDICATEUR 3.4 : Poursuivre les efforts en faveur de l'égalité femme/homme
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -598,7 +585,6 @@ La DCSD délègue des crédits aux postes diplomatiques, qui exécutent sa progr
 En zone ANMO, la DCSD poursuit sa stratégie d’accès et de soutien aux exportations. La coopération reprend avec le Koweït après 4 ans d’interruption. Un poste Marine a été créé à Oman pour renforcer la coopération dans le détroit d’Ormouz. La DCSD renforce ses liens avec les forces de sécurité au Liban et en Palestine. La coopération en Afrique du Nord dépend de l’état des relations : arrêt avec l’Algérie, réduction avec la Tunisie et densification avec le Maroc.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 En Europe, la DCSD poursuit son action contre les menaces hybrides. Elle diffuse des savoir-faire français pour renforcer la résilience de l’Ukraine et soutenir sa convergence avec les standards européens. En Moldavie, le coopérant Gendarmerie nationale participe au renforcement de l’État de droit. Le Centre de Développement des Capacités Cyber au Monténégro (devenu une OI en 2025) illustre la contribution française à la résilience des forces de cybersécurité. Parallèlement est préparée la création d’un centre régional contre le trafic d’armes légères.
 
@@ -635,7 +621,6 @@ Sous-indicateur 1.2.2 « Ratio localisés-signalés » = pourcentage des personn
 Sous-indicateur 1.2.3 « Temps moyen d’attente d’un appelant » = nombre de minutes entre l’appel de l’usager et le moment où il peut s’entretenir avec un agent.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -660,7 +645,6 @@ Les réponses ouvertes en 2025 illustrent cette variation (temps moyen de 6,77 m
 Afin de faciliter la prise d’informations, le CDCS forme ses agents à l’utilisation de son logiciel de recensement et de suivi des situations individuelles.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -733,7 +717,6 @@ Nouveaux comptes :
 - French Response (+182 000)
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ##### 1.3.2 « Nombre d’alertes par incident »
 
@@ -767,7 +750,6 @@ Sous-indicateur 2.1.1 « Évolution des mandats des opérations de maintien de l
 Sous-indicateur 2.1.2 « Effectifs totaux des fonctionnaires internationaux français et comparaison avec autres effectifs » : comptabilisation des effectifs d’administrateurs français par rapport aux effectifs d’administrateurs d’autres États-membres (États-Unis, Royaume-Uni, Allemagne, Italie, Espagne, Chine, Russie, Inde, Japon). Le périmètre de l’indicateur a été réduit aux seuls fonctionnaires présents au Secrétariat des Nations Unies à New York, plus directement impliqués dans les OMP que leurs homologues à Vienne, Nairobi ou Genève.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -810,7 +792,6 @@ Sous-indicateur 2.2.3 « Nombre de dossiers préparés dans le cadre des échang
 La poursuite du soutien indéfectible à l’Ukraine dans toutes ses dimensions, la préparation à l’élargissement de l’UE, les nombreuses crises internationales, le lancement d’un nouveau cycle institutionnel avec la mise en œuvre du nouveau programme législatif de la Commission, ainsi que les nombreuses échéances liées à la réforme de l’Union européenne et à la mise en œuvre de ses priorités politiques (sécurité économique, autonomie stratégique, migrations, enjeux budgétaires et de gouvernance, etc.) ont conduit la Direction à produire et coordonner un nombre élevé de productions (notes, dossiers, flashs, instructions, briefings, etc.).
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### 2.2.2. « Nombre de dossiers préparés dans le cadre des échanges bilatéraux »
 
@@ -863,7 +844,6 @@ Sous-indicateur 2.3.1 « Part/volume des contributions internationales concouran
 Le volume des contributions internationales concourant à des objectifs environnementaux décaissées à hauteur de 18,7 M€ est globalement stable par rapport à la prévision 2025.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -901,7 +881,6 @@ Le montant réalisé de 320 M€ intègre désormais l’ensemble des contributi
 [1] Selon les dernières données disponibles publiées par le Conseil des Chefs de Secrétariat pour la Coordination de l’ONU (CEB)
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF 3 – Assurer un service diplomatique efficient et de qualité
 
@@ -944,7 +923,6 @@ Le ratio a augmenté, passant de 28,71 €/m² de SUB en 2024 à 32,92 €/m² d
 Il est à noter qu’en fin de gestion, une trentaine d’opérations (pour 4 M€ d’AE et 2,4 M€ de CP) n’ont finalement pas pu être dotées et ont été décalées à 2026. Outre les urgences rendues nécessaires en raison de pannes, de dysfonctionnements ou de mises aux normes obligatoires, la priorité a été donnée notamment à des opérations de densification comme à Oslo (regroupement des services de l’ambassade sur le site de l’institut français, 4 M€ de CP consommés en 2025) ou à Vienne (avec la restructuration de notre dispositif immobilier, incluant les deux représentations permanentes RP OSCE et RP ONU, 3 M€ de CP consommés), qui permettront de générer des économies à l’avenir. Des rénovations techniques sont également en cours notamment à Tunis, Érevan ou Dublin (1,5 M€ consommés pour chacune de ces opérations).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 En France, une faible sous-consommation, à hauteur de 9,1 M€, a été constatée par rapport au budget alloué initialement (-7 %). Une dizaine de chantiers ont été finalisés en 2025, parmi lesquels :
 
@@ -994,7 +972,6 @@ Il n’existe plus de projet pertinent au regard de l’indicateur, l’applicat
 Onze projets supérieurs à 5 M€ sont actuellement en cours et ont vu leur coût et leur montant varier comme suit :
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 - restructuration de l’institut français d’Amérique latine à Mexico : le coût prévisionnel de la restructuration de l’institut français d’Amérique latine à Mexico a augmenté sensiblement et s’établit désormais à 13,5 M€. Le nouveau projet (augmentation de l’ambition du programme) et son montant sera soumis à validation de la commission interministérielle chargée d’émettre un avis sur les opérations immobilières de l’État à l’étranger (CIME) ;
 
@@ -1017,7 +994,6 @@ Onze projets supérieurs à 5 M€ sont actuellement en cours et ont vu leur co�
 - restauration de la Marsa à Tunis : la rénovation de la résidence de l’ambassade de France en Tunisie a un coût stabilisé et maîtrisé le chantier devrait s’achever en 2028.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1066,7 +1042,6 @@ En 2025, la mission ministérielle des achats (MMA) est montée en compétences 
 L’ensemble de cette performance n’est cependant pas attribuable à l’année 2025, en raison des méthodes de comptabilisation. En effet, ces gains achats importants sont liés à des marchés notifiés en fin d’année 2025, la performance est donc majoritairement imputable à l’année 2026. A cet effet, le prorata 2026 généré sur les contrats 2025 est de 1.891million d’euros. 2/ Des éléments conjoncturels. L’année dernière, deux marchés -PROTOCOLE - Pavoisement & PROTOCOLE - Audiovisuel lots 1 & 2-, avaient généré à eux-seuls près de 40 % du total de l’économie achat déclarée.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ##### 3/ L’optimisation de la méthodologie de la DAE de 2025.
 
@@ -1093,7 +1068,6 @@ Méthodologie : application du décret n° 2023-1136 du 5 décembre 2023 relatif
 Le score reste stable. Le plan en faveur de l’égalité professionnelle entre les femmes et les hommes, publié en septembre 2024, est à présent mis en œuvre à plus de 80 % et permet d’envisager une amélioration de ce résultat en 2026. L’action du ministère a été reconnue dès 2017 par le label Égalité professionnelle entre les femmes et les hommes de l’AFNOR. Le ministère ayant poursuivi sur sa trajectoire d’amélioration et s’étant engagé à aller plus loin dans les années à venir, le label a été renouvelé en 2023 pour quatre ans. Les réponses apportées aux points d’attention soulevés dans le cadre d’un audit réalisé en 2025 (en centrale et dans les postes) permettent d’envisager un renouvellement en 2027.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -1168,7 +1142,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1204,7 +1177,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t428 pages=36 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1238,7 +1210,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t222 pages=37 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1280,7 +1251,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1326,7 +1296,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -1375,7 +1344,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p040-t136 pages=40 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -1414,7 +1382,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ## Justification au premier euro
 
@@ -1467,7 +1434,6 @@ Le score reste stable. Le plan en faveur de l’égalité professionnelle entre 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 Crédits de titre 2 : Le montant des crédits du titre 2 du programme 105 a été réduit au PLF 2025 par :
 
@@ -1496,7 +1462,6 @@ L’action 11 « Conférence des Nations unies sur l’océan » a été créée
 Crédits de titre 2 : En cours de gestion 2025, le programme 105 a bénéficié des crédits complémentaires suivants :
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 - un transfert de crédits d’un montant de 80 k€ en provenance du programme 212 du ministère des armées au titre des dépenses de personnel en poste à l’étranger, par décret n° 2025-624 du 9 juillet 2025 ;
 
@@ -1557,7 +1522,6 @@ Pour le financement du fonctionnement de la Commission pour l’élimination des
 Pour le financement de solutions de cyberdéfense développées dans le cadre d’une assistance aux ministères civils ukrainiens en provenance du programme 424 (Financement des investissements stratégiques, 14 M€).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 Pour le financement de postes de jeunes experts associés (JEA) au sein de l’Organisation des nations unies (ONU) en provenance du programme 144 (Environnement et prospective de la politique de défense, 0,29 M€).
 
@@ -1616,7 +1580,6 @@ Le programme 105 a bénéficié d’ouverture de crédits au titre des fonds de 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 - 1-3-00242 Participation de tiers étrangers aux dépenses de coopération militaire et de sécurité exposées par la France : 4 684 789,20 €
 
@@ -1658,7 +1621,6 @@ La réserve de précaution initiale s’élevait à 71,8 M€ en AE et 72,1 M€
 La loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025 a annulé des crédits à hauteur de 49 M€ en AE et 46 M€ en CP, soit la totalité de la réserve de précaution reconstituée.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -1702,7 +1664,6 @@ Par catégorie LOLF, l’exécution 2025 par rapport au plafond LFI s’établit
 - G4 (militaires) : la consommation s’est située à 638 ETPT (plafond LFI fixé à 646 ETPT), soit 98,76 % du plafond d’emplois pour cette catégorie ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 - G5 (agents de droit local) : la consommation s’est située à 4 745 ETPT (plafond LFI fixé à 5 041 ETPT), soit 94,13 % du plafond d’emplois pour cette catégorie.
 
@@ -1741,7 +1702,6 @@ Ces ressources nouvelles, ainsi que les redéploiements de postes effectués dan
 - La modernisation du ministère à travers, à titre d’illustration, le renforcement de nos postes de présence diplomatique et l’ouverture de notre ambassade au Guyana.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -1791,7 +1751,6 @@ Les personnels relevant de la catégorie G4 « militaires » sont inscrits dans 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 <!-- tableau id=p049-t151 pages=49 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -1866,7 +1825,6 @@ Le montant de remboursements des prestations versées par France Travail (alloca
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 Le socle d’exécution 2024 hors CAS « Pensions » d’un montant de 1 094 M€ tient compte des débasages de dépenses au profil atypique, parmi lesquelles la garantie individuelle du pouvoir d’achat (GIPA), le compte-épargne temps (CET) et l’attribution de produits (ADP) au titre des visas.
 
@@ -1889,7 +1847,6 @@ Enfin, la ligne « autres variations » qui s’élève à 18,35 M€, regroupe 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -1926,7 +1883,6 @@ L’activité solidarité et engagement dont la consommation s’est élevée en
 - Les subventions versées aux associations agissant dans le domaine social ainsi qu’à la mutuelle des affaires étrangères au titre de la convention de référencement, qui se sont élevées à 2,85 M€ en AE et 2,39 M€ en CP contre un montant de 2,02 M€ en 2024. Cette augmentation s’explique par le soutien renforcé accordé à l’association des œuvres sociales du ministère (ADOS) pour lui permettre d’assurer les deux missions confiées par le ministère :
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 gestion directe du restaurant administratif de Nantes jusqu’au 30 novembre 2025 (au 1er décembre 2025, reprise par le groupe Élior - cf supra) et la gestion du centre de santé sis rue de la Convention ;
 
@@ -1937,7 +1893,6 @@ gestion directe du restaurant administratif de Nantes jusqu’au 30 novembre 202
 - Les « autres types de dépenses » et la « qualité de vie au travail » concernent notamment les fêtes de Noël de Paris et de Nantes pour les enfants d’agents jusqu’à 12 ans révolus, le paiement des consultants spécialisés (psychologue, notaire, avocat...) mis à disposition des agents par le service social à Paris et à l’organisation d’événements liés à l’engagement. Par exemple, plusieurs actions ont été engagées pour accompagner le départ des agents dans le cadre d’une première expatriation (Forum Servir la France à l’étranger), faciliter le retour de poste et/ou l’arrivée des nouveaux agents en administration centrale (Session Embarquement), pour favoriser un meilleur équilibre vie professionnelle/vie personnelle (Forum des associations, conférence parentalité, ouverture de la Celle St Cloud aux familles etc.).
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 ### Dépenses pluriannuelles
 
@@ -1973,7 +1928,6 @@ Une version 8.0 de Vitam (back office et front office Vitam UI) sera déployée 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t130 pages=54 -->
 - **Titre** : Évolution du coût et de la durée
@@ -1987,7 +1941,6 @@ Une version 8.0 de Vitam (back office et front office Vitam UI) sera déployée 
 Le projet s'inscrit dans le « cadre stratégique commun de modernisation des archives » de la circulaire du Premier ministre N°5815/SG du 7 octobre 2015. Il est destiné à répondre à l'obligation légale d'archivage. Les gains sont difficilement chiffrables étant donné qu'il est question d'une valeur non destructive ; le projet ne permet pas d'engendrer des gains, mais de se prémunir d'une perte.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t171 pages=55 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2021,7 +1974,6 @@ Le projet s'inscrit dans le « cadre stratégique commun de modernisation des ar
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2065,7 +2017,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t181 pages=57 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT Centre de crise
@@ -2096,7 +2047,6 @@ Deux cellules de crise ont été armées dans le courant de l’année 2025 pour
 Pendant le conflit Israël-Iran, trois vols civils affrétés au départ d’Amman vers Paris ont permis le départ de 450 ressortissants. En complément des vols civils, un avion militaire A400M a effectué sept rotations entre Tel Aviv et Larnaca entre le 24 et le 27 juin avec à son bord près de 400 ressortissants français, et 4 vols commerciaux affrétés leur ont ensuite permis de rejoindre Paris depuis Chypre. En parallèle, 161 ressortissants ont pu quitter le territoire iranien par les frontières terrestres et rejoindre la France par des vols commerciaux. Ces opérations ont engendré un coût global de 2,97 M€ pour le CDCS.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, en 2025, 13 opérations ont été menées pour sortir de Gaza des personnes pouvant être accueillies en France. 357 personnes ont bénéficié de ces opérations pour un montant de 0,67 M€.
 
@@ -2125,7 +2075,6 @@ Pour l’année 2025, la consommation totale (APIE compris) s’est élevée à 
 - 250 k€ (6,5 %) pour les autres dépenses (taxis, états de frais, refacturations par la Présidence, etc.) contre 259 k€ (6 %) en 2024, soit une diminution de 3 %.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
 - **Titre** : Protocole
@@ -2160,7 +2109,6 @@ Dans le contexte de la tenue de la troisième conférence des Nations unies sur 
 L’écart entre les crédits rimés et l’exécution provient de 2 facteurs. D’abord, le montant inscrit en LFI pour le SAIA n’incluait que la part du MEAE arbitrée en réunion interministérielle, soit 2 M€. De même, le montant prévu pour l’UNOC ne mentionne que la part imputable au budget du Protocole, soit 20 M€. Les transferts d’autres programmes ont été reçus en cours d’exercice ce qui explique le décalage entre la LFI et l’exécution. Toutefois, tous les transferts prévus pour l’UNOC n’ont pas été nécessaires en raison d’une exécution maîtrisée et très inférieure au dernier budget présenté en réunion interministérielle (35,8 M€ contre 52 M€ rimés). Ce montant ne prend pas en compte les dépenses d’indemnisation qui ne sont pas encore connues.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 En plus de ces deux sommets, des dépenses ont également été engagées pour l’organisation de la conférence sur la Syrie à Paris le 13 février 2025.
 
@@ -2200,7 +2148,6 @@ Concernant les missions liées à des voyages officiels, la consommation de ces 
 L’activité acquisition d’information, de documentation et d’outils de veille couvre notamment l’achat de titres de presse d’information générale et spécialisée (abonnements pour 0,6 M€ et distribution pour 0,1 M€), l’accès aux dépêches de presse ainsi qu’à plusieurs bases de données, à la production de panoramas de presse (0,1 M€), le paiement des droits de copie afférents (0,3 M€) ainsi que les agences de presse (0,2 M€). Les destinataires en sont les services d’administration centrale et les postes à l’étranger. Son coût a régulièrement diminué ces dernières années (dont -10 % en 2025 par rapport à 2024) du fait de mesures de rationalisation (fin de la distribution de presse papier, licences de site au lieu d’abonnements individuels, centralisation des abonnements à Paris pour les postes). Cette ligne comprend également les dépenses liées à la veille stratégique et à la lutte contre la désinformation en 2025, soit les outils de veille sur les réseaux sociaux (0,5 M€), les analyses et actions de riposte (0,3 M€) et les prestations de veille stratégique externalisées (0,1 M€). En 2025, le ministère a renforcé ses capacités de riposte aux manœuvres informationnelles visant la France. Cela s’est traduit par un renforcement des effectifs dans la lutte informationnelle et une augmentation du temps consacré aux actions de riposte, notamment en lien avec les postes, mais aussi par la création de nouveaux outils comme le compte X « French Response » destiné à réagir en temps réel aux attaques dont la France est la cible.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 La consommation sur l’activité actions de communication événementielle a été conforme à la prévision actualisée. Le principal poste de dépense de cette activité a concerné la préparation des journées européennes du patrimoine (JOP), la conférence des ambassadrices et des ambassadeurs, la nuit des idées, la fête de la musique, la fête de l’Europe le 9 mai, la fête de la musique centrée en 2025 autour de la thématique des diasporas. Concernant les actions de communication digitale et audiovisuelle, les principales dépenses ont concerné la campagne Marque France « make it iconic  », à hauteur de 10,9 M€, soit 84 % des dépenses totales de l’activité pour la production et diffusion du film à l’international dans la presse, les réseaux sociaux. Le MEAE a centralisé les crédits provenant de l’interministériel pour coordonner, sous l’autorité du service d’information du gouvernement (SIG), cette campagne lancée autour des jeux olympiques et paralympiques de Paris.
 
@@ -2233,7 +2180,6 @@ Trois subventions du centre de crise et de soutien ont été accordées aux asso
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 Les subventions du centre d’analyse, de prévision et de stratégie (CAPS), versées à des think tanks œuvrant dans le domaine d’intervention du CAPS, ont représenté 0,6 M€ en 2025. Par ailleurs, le CAPS a assuré la prise en charge de deux experts techniques internationaux placés auprès de think tanks à Washington via Expertise France, pour 0,3 M€.
 
@@ -2258,7 +2204,6 @@ En 2025, le programme d’invitations de journalistes étrangers a concerné 68 
 Une subvention associations de presse diplomatique a été octroyée pour un montant total de 4 k€ à l’association de la presse diplomatique française (APDF).
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t167 pages=63 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Action européenne
@@ -2293,7 +2238,6 @@ Les dépenses de communication du ministre chargé des affaires européennes con
 Les subventions octroyées par le cabinet du ministre chargé des affaires européennes à des associations œuvrant en faveur de l’intégration et du développement européens, de la citoyenneté, de la jeunesse, de la culture et des valeurs européennes, se sont élevées à 0,6 M€ en 2025. L’enveloppe a également permis de financer le Prix Henrik Enderlein (5 k€) ainsi que le Fonds Démocratie du Contrat triennal Strasbourg capitale européenne (60 k€). Le taux de consommation des contributions européennes sur crédits ouverts en LFI s’est établi à 75,3 %. Cette sous-consommation est principalement imputable à la Facilité européenne pour la paix (FEP). La FEP avait été budgétée en LFI 2025 à 104,1 M€ mais les appels de fonds n’ont atteint que 60,1 M€ (21,2 M€ ont été versés sur crédits 2024 et 38,9 M€ sur crédits 2025) en raison des délais de mise en œuvre des mesures d’assistance non létales et des équilibres politiques au sein du Conseil de l’Union européenne qui retardent l’adoption d’un paquet de mesures en faveur de l’Ukraine. Un dispositif d’experts nationaux détachés (END) non-titulaires, gérés par Expertise France et positionnés dans les instances européennes est financé sur le programme 105 (1,9 M€). Le décalage de -0,4 M€ entre l’exécuté et le montant en LFI s’explique par un ajustement de l’enveloppe en début de gestion.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 En outre, une surconsommation de l’enveloppe dédiée au Conseil de l’Europe a été observée en raison de l’augmentation de son budget à l’automne 2025, plus importante que prévue en LFI.
 
@@ -2343,7 +2287,6 @@ En outre, une surconsommation de l’enveloppe dédiée au Conseil de l’Europe
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t311 pages=65 -->
 - **Titre** : ACTION 03 – Dépenses de personnel concourant au programme "Diplomatie culturelle et d'influence"
@@ -2377,7 +2320,6 @@ En outre, une surconsommation de l’enveloppe dédiée au Conseil de l’Europe
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p066-t167 pages=66 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Contributions internationales
@@ -2420,7 +2362,6 @@ La consommation sur l’activité des opérations de maintien de la paix (OMP) s
 Le taux de consommation des contributions internationales payables en euros représente 102,7 % des crédits votés en LFI. La consommation est supérieure de 5,2 M€ aux crédits votés du fait que l’enveloppe de contributions volontaires (relevant de la direction des Nations unies et des organisations internationales) a bénéficié de redéploiements en fin de gestion, finançant notamment :
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 - La mission multinationale de soutien sécuritaire en Haïti (3 M€) ;
 
@@ -2462,7 +2403,6 @@ La sous-consommation constatée de 7,8 M€ est principalement imputable à un �
 Comme les années précédentes, la volatilité des taux de change a de nouveau justifié de recourir pour 2025 au dispositif des ordres d’achat à terme (OAT) pour 85 % des contributions payées en devises.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t113 pages=68 -->
 |  | LFI 2025 (CP) | Consommation 2025 (CP) |
@@ -2506,7 +2446,6 @@ Comme les années précédentes, la volatilité des taux de change a de nouveau 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- tableau id=p069-t167 pages=69 -->
 - **Titre** : ACTION 05 – Coopération de sécurité et de défense
@@ -2545,7 +2484,6 @@ L’écart constaté entre la ressource disponible et les crédits consommés en
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 Inscrivant son action dans les quatre priorités stratégiques de la Revue nationale stratégique (RNS) par le biais des partenariats de souveraineté qu’elle conçoit, met en œuvre et pilote, la DCSD est spécifiquement concernée par le 7e objectif de la RNS (approfondissement et diversification des coopérations internationales de la France). Les dépenses d’intervention qu’elle réalise se répartissent entre les activités formation, ingénierie et expertise et aide logistique :
 
@@ -2574,7 +2512,6 @@ Par ailleurs, des ressources extrabudgétaires ont été perçues en 2025 par vo
 - FDC 1-1-00241 « Participation de la Commission européenne aux dépenses de coopération militaire et de sécurité exposées par la France » : 3,19 M€ en AE/CP ont été perçus au titre des projets « Defend Ghana/Togo » (0,19 M€) et « Defend Burkina/Bénin » (3 M€). Ce fonds de concours centralise les subventions obtenues de la part de l’UE par tranches de préfinancement à mesure de l’avancée des projets sur validation des rapports financiers intermédiaires soumis par la DCSD au bailleur. Le projet « Defend Burkina/Bénin », également financé via ce fonds de concours a été achevé en 2024. En 2025, les dépenses concernent pour l’essentiel l’achat de matériel comme des fusils brouilleurs anti drones, des équipements vie en campagne, des dépenses de transport/fonctionnement, etc.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 - FDC 1-2-00289 « Participation de tiers métropolitains aux dépenses de coopération militaire et de sécurité exposées par la France » : 30 250 € ont été perçus auprès de l’organisation internationale francophone (OIF) au titre de sa participation au projet « Formation francophone de formateurs aux opérations de maintien de la paix » dans le cadre de l’ONU.
 
@@ -2605,7 +2542,6 @@ Les principales dépenses réalisées en 2025 concernent :
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t157 pages=72 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2653,7 +2589,6 @@ Les principales dépenses réalisées en 2025 concernent :
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 Depuis 2025, les frais de représentation des services en France, qui recouvrent les dépenses de frais de représentation de l’ensemble des services d’administration centrale, sont répartis sur deux activités (frais de représentation des services en France – hors direction générale de l’administration et de la modernisation (DGAM) et frais de représentation des services en France - DGAM). La première activité recouvre les frais des directions politiques et géographiques ainsi que des ambassadeurs thématiques qui leur sont rattachés, de la direction de l’Union européenne, de la direction des affaires juridiques, de la direction des archives, de la direction du numérique, du centre d’analyse, de prévision et de stratégie, du protocole et du secrétariat général. Le centre de crise et de soutien ainsi que l’inspection générale des affaires étrangères émargent également sur cette activité. La deuxième activité regroupe les frais de la direction générale de l’administration et de la modernisation, ces deux activités émargeant sur le programme 105. La consommation totale s’est établie à 604 k€ en AE et à 616 k€ en CP.
 
@@ -2676,7 +2611,6 @@ Enfin, les postes à l’étranger ont consommé 175,8 k€ en AE et 156 k€ en
 La surconsommation sur l’activité fonctionnement des services en Île-de-France (7,17 M€ en CP consommés) s’explique par les besoins nombreux en mobilier générés par des opérations de réaménagement de bureaux (centre enterré du quai d’Orsay notamment et déménagements entre sites) et l’augmentation annuelle du marché multi-technique multi services (MTMS).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 Le principal poste de dépense (4,4 M€) a concerné le volet « services » (nettoyage, aménagements-déménagements, gestion des déchets) du marché MTMS. La convention UGAP annuelle pour l’accueil téléphonique ministériel commun aux sites parisiens et nantais (0,8 M€ en AE/CP), ainsi que le contrat d’entretien des parcs et jardins (0,7 M€ en AE et CP) constituent les deux autres postes de dépenses principaux. Cette activité supporte également l’approvisionnement courant des services en mobilier et commandes diverses de fournitures de bureau.
 
@@ -2701,7 +2635,6 @@ La consommation de la valise diplomatique s’est élevée à 7,96 M€ en AE et
 Trois activités spécifiques ont été créées en 2025 pour les dépenses relatives à l’accompagnement des contractuels, aux volontaires internationaux, apprentis et stagiaires et pour l’organisation des concours et examens professionnels.
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t154 pages=75 -->
 - **Titre** : Les dépenses relatives à la formation ont été réparties comme suit :
@@ -2743,7 +2676,6 @@ L’écart entre la dotation LFI et la consommation s’explique notamment par :
 - Les dépenses de restauration qui concernent la participation du ministère au coût des repas pris par ses agents dans les restaurants administratifs du ministère ainsi que dans les restaurants inter-administratifs ou d’entreprise pour les agents travaillant sur des sites extérieurs en régions parisienne et nantaise. Ces dépenses impliquent également le coût d’une assistance à maîtrise d’ouvrage pour le suivi du marché de restauration à Paris. En 2025, les dépenses se sont élevées à 2,26 M€ en AE et 2,06 M€ en CP, en légère augmentation par rapport à la gestion 2024 en raison du coût du nouveau marché de restauration en Île-de-France mis en place au 1er janvier 2025 (Newrest), de la conclusion d’un marché de restauration à Nantes (Élior) à compter du 1er décembre 2025 et de la participation aux frais de restauration des quelques 200 agents installés dans le nouveau site à Saint-Denis depuis septembre 2025 ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les dépenses de logement concernent principalement les conventions de réservation pluriannuelles passées avec des bailleurs sociaux, et dans une moindre mesure, le paiement de loyers de l’hébergement d’urgence. En 2025, le ministère a ainsi dépensé 0,97 M€ en AE et 1,64 M€ en CP afin de pouvoir loger ses agents dans des appartements avec lesquels des conventions ont été signées (Paris-Habitat, Régie Immobilière de la Ville de Paris (RIVP), Résidences le Logement des Fonctionnaires (RLF). Des crédits ont également été alloués à la signature de cinq conventions de logements avec de nouveaux bailleurs sociaux pour un montant de 950 k€ ;
 
@@ -2774,7 +2706,6 @@ La consommation de l’activité divers dont mises à disposition et frais de ju
 L’écart entre la dotation LFI et la consommation réelle s’explique par des incertitudes inhérentes aux dépenses financées sur cette activité. En effet, dans le cadre de la programmation, une estimation des dépenses attendues est réalisée alors que les contentieux, les protections fonctionnelles et les aménagements de poste des agents en situation de handicap est réalisée. Celle-ci peut diverger des dépenses réelles constatées en cours d’exercice.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 Concernant l’activité d’accompagnement des contractuels, la consommation de ces crédits s’est élevée à 0,19 M€ en AE et 0,10 M€ en CP. Les dépenses comprennent notamment les frais de gestion des allocations d’aide au retour à l’emploi (ARE), qui reposent sur des estimations difficiles à anticiper. Le nombre d’agents indemnisés a ainsi été surestimé en 2025 (109,9 k€ consommés). Au titre de l’attractivité, 136 k€ en AE et 26 k€ en CP ont été engagés notamment pour l’abonnement LinkedIn (109,5 k€) qui a été engagé en 2025, mais n’a pu être décaissé en CP en raison d’une incapacité du prestataire à fournir la facture dans le temps imparti avant la fin de la gestion.
 
@@ -2802,7 +2733,6 @@ L’activité organisation des concours et des examens professionnels concerne l
 Pour l’année 2025, la consommation sur l’activité entretien et maintenance courant en Île-de-France est conforme à la ressource disponible (7,64 M€ en AE et 7,74 M€ en CP). La partie multi-techniques des prestations forfaitaires du marché multi-technique-multiservices (MTMS), qui donnent lieu à l’établissement d’un bon de commande annuel, constitue la principale dépense sur cette activité (environ 3 M€/an). Il s’agit de couvrir les dépenses récurrentes de maintenance des sites franciliens du ministère (Quai d’Orsay, Convention, La Courneuve, Invalides). Le reste des crédits consacrés à cette activité (4,8 M€) concerne des opérations de travaux courants (réaménagement de bureaux, travaux de mise aux normes techniques, entretien et réparation d’équipements techniques), dont nombre d’entre elles concourt à la sobriété énergétique. Parmi les principales opérations réalisées en 2025 figurent des travaux de mise aux normes électriques des bâtiments du site du quai d’Orsay (0,5 M€), de mise aux normes pour les personnes à mobilité réduite (PMR), de réfection des sanitaires des Invalides (0,2 M€) ainsi que la remise en état de bureaux sur le site des Invalides (0,5 M€).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 Les principaux postes de dépenses relatifs à la ligne entretien et maintenance courant à Nantes ont concerné l’entretien et la maintenance des bâtiments dans le cadre de la convention UGAP, ainsi que l’entretien des ascenseurs, des équipements techniques et des espaces verts. Outre ces dépenses contractuelles récurrentes, la dotation est destinée à couvrir de nombreux travaux courants parmi lesquels : le remplacement de l’armoire électrique du groupe électrogène, le changement des ilots froids pour le restaurant collectif, la modernisation d’un ascenseur ou le rafraichissement des peintures des bureaux de France visas. L’ancienneté des sites nantais rend nécessaire un nombre élevé d’interventions qui justifie une surconsommation sur cette ligne (+1,4 M€ en AE et +1,3 M€ en CP). Celle-ci a été compensée par des ressources extra-budgétaires (attributions de produits fléchées).
 
@@ -2817,7 +2747,6 @@ Une surconsommation (+0,96 M€ en AE et +1,13 M€ en CP, soit respectivement +
 A travers ces opérations, un soutien de 1,26 M€ en AE a été apporté aux entreprises françaises intervenant dans les domaines du design, de l’ameublement, des métiers d’art et de la création artistique. Une contribution au rayonnement de la France est aussi effectuée à travers les projets menés en partenariat avec les institutions déposantes, notamment les manufactures nationales – Sèvres & Mobilier National, avec lesquelles une convention quadripartite a été signée en septembre 2025 afin d’amplifier les collaborations, ce dont témoignent les récents aménagements réalisés à Ottawa et au Palais Farnese. Enfin, une attention particulière est portée au réemploi du patrimoine du ministère, à l’exemple de l’aménagement des espaces de réception des directions du quai d’Orsay, lors de leur transfert sur le site des Invalides.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 En ce qui concerne les locations et charges en France, le MEAE a pris à bail le site « Spallis » implanté en Seine-Saint-Denus, dans lequel environ 250 agents du ministère ont été relocalisés le 15 septembre 2025 en raison du lancement des travaux d’extension et de rénovation de l’aile des archives du quai d’Orsay (ERA). Cette activité a financé l’augmentation du loyer et les charges locatives au titre de l’année 2025. Autre fait notable, le premier des deux paiements liés au rappel des taxes foncières du site avenue Wilson (période 2015-2024) a également été réalisé pour un montant de 0,35 M€ en AE/CP. Les autres dépenses correspondent à diverses taxes, à des charges de copropriété et des loyers (sites de la valise diplomatique, RP UNESCO et Invalides notamment). Au total, les consommations d’AE et de CP (respectivement 3,1 M€ et 4,7 M€) sont conformes à la LFI 2025 (3,1 M€ et 5 M€).
 
@@ -2839,7 +2768,6 @@ L’activité sécurité incendie en France concerne essentiellement le marché 
 Le gardiennage en France prend en charge les prestations de sûreté, ainsi que les prestations d’accueil des seize sites franciliens et nantais du ministère de l’Europe et des affaires étrangères. Les dépenses de gardiennage relevant des contrats souscrits auprès de l’UGAP sont en hausse de 5,9 %, en 2025 après avoir subi une augmentation de 10,7 % en 2024, soit 17,23 % en deux ans. Un nouveau marché relevant de la direction des achats de l’État sera engagé en 2026. Par ailleurs, les travaux sur le chantier ERA et la relocalisation d’une partie des services sur les sites de Spallis et des Invalides ont conduit à l’élargissement du périmètre du gardiennage et de l’accueil. Enfin, les prestations ponctuelles d’accueil et de gardiennage sont également à la hausse du fait des nombreux évènements, séminaires et conférences, organisés sur les sites du ministère en 2025.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### NUMÉRIQUE
 
@@ -2880,7 +2808,6 @@ Ainsi, la consommation sur l’activité « poste de travail » s’est élevée
 0,56 M€ en AE et 0,63 M€ en CP ont été consacrés à la location de copieurs multifonctions et à l’achat des consommables en administration centrale.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 Télécommunications individuelles 3,46 M€ en AE et 3,49 M€ en CP ont été consacrés aux télécommunications individuelles.
 
@@ -2901,7 +2828,6 @@ En France, la DNUM a engagé et dépensé 0,29 M€ pour la modernisation du câ
 Le projet de migration vers la solution Dphone s’est poursuivi avec l’acquisition de licences Cryptosmart. Afin de répondre au défi de la cybersécurité et mieux parer les attaques de services étatiques, la DNUM a poursuivi ses efforts de modernisation de ses infrastructures de sécurité (pare-feu et infrastructure de sécurité, licences logiciel de sécurité, modernisation de son réseau d’administration et autres matériels de protection). Par ailleurs, de nombreux audits applicatifs ont été menés afin de renforcer la sécurité de notre SI.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Services applicatifs
 
@@ -2922,7 +2848,6 @@ Elle a également vocation à accompagner les agents de la DNUM dans leurs prati
 La consommation pour cette activité en 2025 s’est élevée à 3,69 M€ en AE et 3,72 M€ en CP. Celle-ci porte les dépenses liées aux besoins techniques nécessaires aux phases de développements, notamment la Nouvelle Forge, Diploconnect, Diplodémarche. En 2025, a été initiée la mise en place d’un centre de compétences low code/no code permettant l’industrialisation des développements simples ou moyennement complexes à partir d’outils de développement minimisant l’utilisation de langages de programmation complexes. Il s’agit ici de disposer d’une plateforme permettant une refonte rapide d’applications simples et de résorber ainsi l’obsolescence applicative du SI existant, dans des délais plus courts et à moindre coût pour le ministère.
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 ###### Service de sécurité du SI - Prestation
 
@@ -2953,7 +2878,6 @@ L’enveloppe portée en LFI 2025 de 2,55 M€ en AE et 4,79 M€ en CP pour l�
 - l’aménagement du nouveau site Spallis (275 postes de travail) : le déménagement de services entre les sites des Invalides, le quai d’Orsay et Spallis ont mobilisé plus de 500 collaborateurs et environ 400 autres le seront en 2026.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 En outre, des travaux de câblage et de rafraîchissement importants ont été réalisés à cette occasion sur le site des Invalides ;
 
@@ -2994,7 +2918,6 @@ Concernant la sécurité passive en France, les dépenses de maintenance des ins
 Cette activité a comme objet le MCO des deux datacenters résiliant implantés sur les sites de Paris et de Nantes représentant 1580 machines virtuelles et 792 To de données.6,07 M€ en AE et 5,89 M€ en CP ont été consacrés) ces services en vue de la rénovation des équipements d’infrastructure qui permettront d’offrir de nouveaux services, tout en améliorant le chiffrement et la sécurité du réseau de télécommunication mondial du MEAE. Par ailleurs, le projet de messagerie Bluemind s’est poursuivi pour un montant de 1,22 M€ avec l’objectif d’une mise à disposition à l’ensemble des agents du MEAE en 2026.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 Enfin, la DNUM a poursuivi pour le compte de la direction des archives le renouvellement des équipements de stockage et de sauvegarde des données, pour un montant de 0,19 M€. Il a également été réalisé l’acquisition de serveurs et de 4 baies stockages de données, pour les besoins de la direction de la communication et de la presse, pour un montant total de 0,25 M€.
 
@@ -3031,7 +2954,6 @@ Enfin, la DNUM a poursuivi pour le compte de la direction des archives le renouv
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t167 pages=86 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Réseau diplomatique
@@ -3070,7 +2992,6 @@ Les ressources extrabudgétaires ont progressé, attestant du dynamisme des post
 L’activité des frais de représentation de la RP-UNESCO couvre les dépenses de frais de représentation de la représentation permanente de la France auprès de l’UNESCO, située à Paris. La consommation de crédits de cette activité s’est établie en 2025 à 30 k€ en AE et 27 k€ en CP. Avec une consommation de 53,8 M€ en AE et 53,9 M€ en CP, l’activité fonctionnement courant regroupe des dépenses de natures diverses (contrats, frais de tournées, valise diplomatique, achat de petits matériels, charges de copropriété…). La part des contrats (jardinage, nettoyage, entretien et maintenance technique notamment) est en hausse constante (18,3 M€, contre 17,3 M€ en 2024, 16,2 M€ en 2023 et 15,6 M€ en 2022) en raison de l’indexation des contrats sur l’inflation et les salaires minima, de la priorité donnée à l’entretien et à la maintenance des matériels techniques ainsi que des décisions d’externalisations liées à des suppressions d’emplois de service sous plafond du ministère (dans le contexte d’Action publique 2022). Néanmoins, alors que la dotation des contrats était en hausse de 7 %, la hausse de la dépense a été contenue à +5,5 %, grâce aux efforts de rationalisation et de remise en concurrence menés par le ministère.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 Les dépenses de frais de tournées en 2025 (7,98 M€) sont relativement stables par rapport aux deux exercices précédents (8 M€ en 2024 et 7,9 M€ en 2023). Malgré l’augmentation des effectifs des attachés à compétence régionale, que ce soit dans le réseau du MEAE ou d’autres ministères (défense, douanes), la dépense reste maîtrisée. Enfin, les « dépenses diverses » sont quasi stables en 2025 (11,8 M€) par rapport à 2024 (11,9 M€), après une baisse progressive sur les exercices précédents (12,5 M€ en 2023 et 13,7 M€ en 2022), illustrant des efforts de rationalisation des achats et d’affectation plus précise sur cette ligne, mais aussi des arbitrages des postes sur des dépenses prioritaires et indispensables dans un contexte d’absorption de la hausse de l’inflation à budget constant.
 
@@ -3089,7 +3010,6 @@ La ligne gratification des stagiaires concerne les gratifications versées aux �
 Dotée de 15,5 M€ en LFI, la consommation de la ligne énergie et fluides s’est élevée à 12,43 M€ en AE et 12,30 M€ en CP. Les dépenses d’énergie et fluides sont soumises aux aléas du change, à la fluctuation des prix du pétrole et du gaz, à la hausse des tarifs de l’électricité. La dépense avait fortement augmenté (+22,5 %) entre 2019 (12 M€) et 2022 (14,7 M€), puis avait baissé de 3 % entre 2023 et 2024. En 2025, la dépense est restée stable par rapport à 2024. Ces chiffres illustrent les effets de la politique d’économie énergétique (isolation des bâtiments, changement des éclairages notamment) combinés à la stabilisation globale du coût de l’énergie. Néanmoins, cette activité reste un point de vigilance compte tenu de la volatilité des coûts mondiaux de l’énergie et de leur dépendance au contexte géopolitique mondial.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation de la ligne téléphonie et internet, s’est élevée à 5,34 M€ en AE et 5,34 M€ en CP. Cette ligne reste soumise à des tensions, en raison du déploiement des outils de mobilité, de la remise à niveau ou de la sécurisation des lignes en cas de situation locale sensible et de la nécessité de sécuriser et de renforcer les liaisons internet nécessaires au bon fonctionnement d’applications en ligne (Diplomatie, France Visa, Crocus) utilisant la dématérialisation des documents. Néanmoins, les efforts de maîtrise des coûts faits par les postes portent leur fruit, comme en atteste la baisse puis la stabilisation de la dépense (5,4 M€ en 2024, 5,6M € en 2023, 5,7 M€ en 2022).
 
@@ -3120,7 +3040,6 @@ La programmation budgétaire 2025 pour les loyers à l’étranger était de 31,
 - la double prise à bail lors de travaux ou dans le cadre de relocalisations (Houston, Bangalore). En 2025, l’activité entretien, maintenance à l’étranger a bénéficié d’une dotation en LFI fixée à 10,4 M€ auxquels s’ajoutent les crédits issus de l’attribution de produits 2-3-00447 pour un montant de 1,7 M€ en AE et 1,76 M€ en CP, dont une partie a été redéployée par les postes au profit de l’activité fonctionnement courant. Les dépenses exécutées sur cette ligne s’élèvent à 13,14 M€ en AE et 13,04 M€ en CP et à 94 % de la ressource disponible ; la consommation est en baisse de 7 % par rapport à 2024 (14,1 M€). La phase initiale de services votés en 2025 a entraîné un ralentissement du rythme de consommation budgétaire. Néanmoins, ce retard a pu être rattrapé au deuxième semestre, l’activité affichant un taux de consommation de
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 134 % de la ressource initiale, qui illustre la persistance des besoins. L’entretien courant constitue une priorité afin d’assurer une maintenance régulière du bâti, de répondre aux besoins liés aux urgences et aux crises, aux aléas climatiques ou sismiques comme récemment au Vanuatu, ce qui évite de recourir par la suite à des opérations de rénovation plus lourdes et plus coûteuses pour le budget de l’État. Ces dépenses ont également permis de poursuivre les efforts d’amélioration des conditions de travail des personnels et d’hébergement dans les logements mis à disposition des agents dans certains postes, afin de répondre à une demande toujours très forte des réunions de dialogue social, relayée notamment lors des États généraux de la diplomatie (EGD) en 2023.
 
@@ -3157,7 +3076,6 @@ Les principales composantes de la consommation de l’activité Indemnité de ch
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses de fonctionnement en sécurité passive des postes concernent les contrats de maintenance des installations (tunnels rayons X, vidéoprotection, dispositifs anti-intrusion) et les travaux de réparation ou de remplacement du matériel. Afin d’assurer un fonctionnement optimal des dispositifs en place, une politique systématique de mise en œuvre de contrats de maintenance est menée. Un double mouvement (une technicité grandissante de la menace et donc des systèmes de protection nouvellement acquis d’une part et, d’autre part, le vieillissement des équipements plus anciens) explique l’accroissement des besoins budgétaires de la maintenance (consommation en hausse de 5,33 % entre 2024 et 2025) pour maintenir les capacités au niveau requis, assurer leur durabilité et reculer leur seuil d’obsolescence. La hausse du coût du transport ainsi que les tensions et les pénuries sur le marché des composantes électroniques des systèmes de sûreté (vidéoprotection, contrôle d’accès, alarmes) contribuent également à cette augmentation des charges de maintien en condition opérationnelle. La plupart des systèmes de sécurité ayant été installés il y a plus de dix ans, une campagne de recensement des besoins de maintenance préventive a été lancée. Enfin, obligation réglementaire résultant des dispositions de l’Instruction générale interministérielle sur la protection du secret de la Défense nationale (IGI 1 300) qui régit la protection de certains systèmes et zones sensibles des postes diplomatiques, le recours à des sociétés françaises habilitées et le suivi des normes ANSSI ont pour effet mécanique le renchérissement des procédures de maintenance. Si une part de maintenance locale de premier niveau est systématiquement recherchée dans les contrats, celle-ci ne peut concerner certains systèmes sensibles qui sont au cœur de nos dispositifs. Les dépenses de gardiennage à l’étranger prennent en compte le gardiennage des emprises diplomatiques et consulaires, ainsi que la protection des agents lors de leurs déplacements en dehors des sites (trajets de et vers l’aéroport, rendez-vous extérieurs, …) dans les pays où les risques sont les plus importants. Cette ligne gardiennage comprend donc à la fois des dispositifs classiques de vigiles mais également parfois des accompagnements en véhicules blindés accompagnés de gardes armés, prestations dont le coût est particulièrement élevé. Il s’agit des pays identifiés comme des pays en crise (catégorie 1 de la doctrine de sécurité du MEAE) tels que la Libye, l’Irak, Haïti, ainsi que certains pays sujets à une menace terroriste (catégorie 2).
 
@@ -3174,7 +3092,6 @@ Dans le but de contenir la hausse des moyens budgétaires consacrés à ces pres
 Les crédits affectés sur la ligne des missions de renfort et missions d’audit de sécurité financent essentiellement les missions de longue durée de gardes de sécurité (police et gendarmerie) affectés en mission de renfort dans les postes diplomatiques et consulaires particulièrement exposés et, dans une moindre mesure, les missions pour la surveillance des zones protégées lors de travaux ainsi que les indemnités versées lors des stages préparatoires à la prise de fonction des gardes de sécurité diplomatiques. A ces missions, s’ajoutent les missions d’audit effectuées par les experts techniques de la direction de la sécurité diplomatique. Les missions de renfort temporaire dans les postes sont indispensables pour ajuster les dispositifs de sécurité face aux survenances de crises et pour assurer la sécurité des agents sur site et lors de leurs déplacements.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 La consommation de cette ligne est en forte augmentation par rapport à 2024 (+1 M€). Les dépenses supplémentaires sont principalement liées à des déploiements ponctuels dans des postes en crise (Côte d’Ivoire, Madagascar, Cameroun…), qui s’ajoutent aux missions de renfort déployées sur une période plus longue en raison du contexte en Israël, Ukraine, Haïti, Irak, Mali, République Centrafricaine, République Démocratique du Congo par exemple. Concernant l’entretien des véhicules blindés, les dépenses portent sur la maintenance du parc déployé dans les postes (216 véhicules), la location pour certaines situations urgentes (Irak, Libye, Syrie, Haïti) et les actions de formation des chauffeurs. La part la plus importante des dépenses prises en charge par les postes en 2025 concerne l’entretien du parc de véhicules blindés et l’achat de pièces détachées.
 
@@ -3207,7 +3124,6 @@ La LFI prévoyait en 2025 une enveloppe de 44,5 M€ en AE et de 37,3 M€ en CP
 Au 31 décembre 2025, la consommation sur cette activité s’est élevée à 41 M€ en AE et à 48,6 M€ en CP. Malgré un ralentissement du rythme de consommation en début d’année en raison de la période de gestion en services votés, l’année a été marquée par une activité soutenue. En dépit des redéploiements opérés, les ajustements budgétaires rendus nécessaires par les annulations de crédits en cours de gestion ont essentiellement porté sur l’investissement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans ce contexte, 310 opérations ont été conduites à des stades d’avancement divers. En ce qui concerne les études, 46 opérations ont été menées représentant 4,1 M€ en AE et 3,1 M€ en CP. Les nouveaux chantiers ont concerné 33 opérations représentant 25,4 M€ en AE et 8,9 M€ en CP. Quant aux chantiers poursuivis ou achevés en 2025, ils sont au nombre de 53, totalisant 9 M€ AE et 30 M€ CP. L’année 2025 a également été marquée par la coordination croissante avec la direction de la sécurité diplomatique (DSD) avec laquelle 34 opérations conjointes ont été menées, pour un budget DIL de 18,6 M€ en AE et 11,8 M€ en CP. Certaines opérations ont été repoussées pour permettre d’absorber des opérations nécessaires mais non programmées. Ces opérations concernent essentiellement des interventions urgentes, liées à des pannes, des casses ou des alertes de dysfonctionnement. Elles touchent ainsi à la maintenance lourde des équipements, telle que le remplacement de systèmes de sécurité incendie, le changement de groupes électrogènes, de chaudières ou de systèmes de climatisation, le lancement d’audits électriques, des reprises de toitures ou de faux-plafonds.
 
@@ -3236,7 +3152,6 @@ Pour l’année 2025, la direction de la sécurité diplomatique (DSD) a consacr
 . au renouvellement à 50 % des effectifs des conseillers techniques sûreté, ; . aux conditions politiques et sécuritaires, qui n’ont pas permis par exemple de pouvoir redémarrer les opérations en Russie ou au Mali, ce qui a provoqué le nouveau report des AE affectées non engagées (AENE) sur tranche fonctionnelle en 2026 ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 Les crédits non utilisés ont été redéployés sur la ligne de maintenance, afin de prolonger la durée de vie des installations de sûreté existantes, et sur des opérations d’investissement urgentes concernant la sécurité passive en France. La DSD suit par ailleurs une soixantaine d’opérations (travaux de moindre importance et suivi d’opérations plus lourdes lancées les années précédentes).
 
@@ -3271,7 +3186,6 @@ En ce qui concerne l’achat de véhicules blindés, la DSD n’a pas pu mettre 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t157 pages=94 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -3315,7 +3229,6 @@ En ce qui concerne l’achat de véhicules blindés, la DSD n’a pas pu mettre 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t152 pages=95 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -3361,7 +3274,6 @@ En ce qui concerne l’achat de véhicules blindés, la DSD n’a pas pu mettre 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t167 pages=96 -->
 - **Titre** : ACTION 10 – Personnel concourant à l'action "Instruction des demandes de visa"
@@ -3404,7 +3316,6 @@ En ce qui concerne l’achat de véhicules blindés, la DSD n’a pas pu mettre 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 Le budget de la Conférence des Nations unies sur l’océan (UNOC 3), qui a été organisé sur le port Lympia de Nice du 9 au 13 juin 2025, avait été établi lors de la seconde réunion interministérielle (RIM) de mars 2025 à 52,3 M€ (20 M€ sur le programme 105 – enveloppe du protocole-, 10 M€ sur le programme 2029, 4 M€ issus de l’enveloppe des contributions internationales du programme 105, 14 M€ de contributions d’autres ministères et 4,3 M€ non répartis). L’ensemble des dépenses de la conférence représente actuellement 46,9 M€ dont 35,78 M€ pour le Protocole, sur le programme 105 dans l’attente d’éventuelles dépenses d’indemnisation. Les principaux postes de dépenses de la zone bleue, celles consacrées au sommet stricto sensu et imputées sur le programme 105, sont les suivantes : 18,6 M€ ont été consacrés aux aménagements, 8,6 M€ aux prestations techniques générales et de sécurité, 5,1 M€ au pilotage général et à l’assistance à la maîtrise d’ouvrage et 2 M€ de frais de restauration.
 
@@ -3421,7 +3332,6 @@ Ces crédits ont été consommés sur l’enveloppe du protocole, au sein de l�
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3467,7 +3377,6 @@ Ces crédits ont été consommés sur l’enveloppe du protocole, au sein de l�
 # PROGRAMME 185 : Diplomatie culturelle et d'influence
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3492,7 +3401,6 @@ Diffusion linguistique et filières bilingues La stratégie linguistique s’est
 Le seuil de plus de 400 000 étudiants étrangers accueillis a été franchi ces dernières années. La France vise à renforcer sa position parmi les principales destinations mondiales d’accueil des étudiants internationaux, par une approche qualitative en matière d’attractivité étudiante répondant à nos intérêts stratégiques, dans le cadre de la refonte en cours de la stratégie « Bienvenue en France ». La politique des bourses demeure un levier stratégique, avec une enveloppe dédiée de 70,1 M€, afin de cibler certaines priorités dans un contexte de concurrence internationale accrue
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 La gestion 2025 a confirmé plusieurs orientations structurantes :
 
@@ -3519,7 +3427,6 @@ La direction de la diplomatie économique a poursuivi son travail de soutien à 
 ##### Promouvoir l’attractivité économique de la France
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, la France conserve la 1re position en Europe en matière d’attractivité pour les investissements étrangers, malgré un contexte économique et géopolitique incertain. Selon le Baromètre EY, le pays a attiré 1 025 projets d’investissement, se classant ainsi en tête pour la sixième année consécutive, devant le Royaume-Uni et l’Allemagne. Le point d’orgue de l’attractivité économique demeure l’organisation du Sommet Choose France, dont la 8e édition, qui s’est tenue le 19 mai 2025, a donné lieu à l’annonce de 53 nouveaux investissements, représentant 40,8 Md€ et 13 000 créations d’emplois pérennes. Parallèlement, la direction de la diplomatie économique a initié un programme de visites et d’événements à destination des ambassades étrangères en France (AMB-ECO) et des personnalités étrangères du monde économique (VIP-ECO).
 
@@ -3556,7 +3463,6 @@ Promouvoir la régulation et la normalisation internationales au service de l’
 ##### INDICATEUR 4.1 : Autofinancement et partenariats
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3605,7 +3511,6 @@ Périmètre : SCAC de l’ambassade, établissements à autonomie financière pl
 Données non disponibles.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur 2 : « Part du volume des crédits consacrés aux projets culturels incluant une action spécifique en direction des professionnels des secteurs culturels »
 
@@ -3650,7 +3555,6 @@ Le sous-indicateur fait référence au nombre d’inscrits aux certifications de
 Périmètre : diplôme initial de langue française (DILF), diplôme d’études en langue française (DELF), le diplôme approfondi de langue française (DALF) et le test de connaissance du français (TCF).
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3679,7 +3583,6 @@ Certifications à fort enjeu social, les sessions regroupent des candidats souha
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -3716,7 +3619,6 @@ Les effectifs des établissements sont passés de 350 000 (2018) à 400 704 él�
 La cible de 40 % de professeurs formés a été dépassée (réalisation > 50 % pour 2025). Sur 31 848 enseignants, 16 186 ont été formés (efficacité des IRF et des accords de partenariats multipliant les offres de formations). Les professeurs locaux de l’EFE sont formés au sein des 16 Instituts régionaux créés le 1er janvier 2023. Le projet PàP (« professeurs à professionnaliser ») s’adresse aux personnels de droit local rejoignant le réseau ou à ceux expérimentés ressentant un besoin de se perfectionner. Il comprend plusieurs parcours déclinés pour le 1er et pour le 2d degrés, déployés dans les 16 zones à travers leurs plans régionaux de formation. Pour les années 2024-2025 et 2025-2026 plusieurs nouveaux parcours (formateurs du réseau et conseillers pédagogiques, ainsi qu’un parcours sur l’usage de l’intelligence artificielle) ont été mis en place, ainsi qu’un guide auteur-concepteur relatif à l’hybridation de la formation.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 #### INDICATEUR
 
@@ -3762,7 +3664,6 @@ Pour autant, l’objectif quantitatif fixé par le Président de la République 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -3785,7 +3686,6 @@ Le décalage de certaines actions dans l’année par les postes faute de crédi
 Lancée en 2018, la stratégie « Bienvenue en France » (BeF) incarne l’ambition française d’un renforcement de son attractivité universitaire. Elle a pour objectif de faire de la France l’une des premières destinations pour les études supérieures. L’objectif présidentiel de 500 000 étudiants internationaux accueillis en 2027 est en passe d’être atteint (443 000 étudiants internationaux inscrits en 2024-2025). Au-delà de cet objectif quantitatif, la stratégie doit être affinée en interministériel en vue d’une approche plus qualitative et plus stratégique.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 #### INDICATEUR
 
@@ -3843,7 +3743,6 @@ Sources des données : Système d’information de Campus France.
 10 848 élèves ont accepté une proposition d’admission (22 367 bacheliers). Très légère baisse en vaeur absolue (10 971 en 2024, -1,12 %). Le Bureau parcours des élèves et orientation (BPEO) administre le portail Parcoursup et accompagne les chefs d’établissement et les élèves. Il met des ressources à disposition des élèves, des familles et des équipes éducatives (webinaires, espace collaboratif sur l’intranet,..), participant à la promotion de l’enseignement supérieur français et facilitant l’arrivée en France des bacheliers EFE.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme France Excellence-Major est piloté par l’AEFE (830 bacheliers étrangers de l’EFE en 2025). Il alloue chaque année environ 100 bourses (baisse). Bourses de 5 ans (niveau M2) permettant aux meilleurs de poursuivre un cursus de haut niveau. En 2025, 180 lauréats ont été sélectionnés parmi 737 candidats (96 pays, 135 établissements).
 
@@ -3891,7 +3790,6 @@ Sous-indicateur 2 Nombre de bourses de couverture sociale accordées à des Bour
 Sources des données : Systèmes d’informations de Campus France.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Périmètre : Cet indicateur correspond aux bourses qui comprennent uniquement la prise en charge de la couverture sociale par les crédits P185 de la DGM. Le versement d’une allocation est assuré par un partenaire ou bien le bénéficiaire ne perçoit pas d’argent. Les données dont dispose le MEAE concernant les bourses de couverture sociale (BCS) accompagnées du cofinancement d’un partenaire ne prennent en compte que les cofinancements passant par l’opérateur Campus France.
 
@@ -3930,7 +3828,6 @@ Périmètre : L’enquête sur les indicateurs de diplomatie économique de l’
 Sous-indicateur 1 : « Nombre de visites d’investisseurs auxquelles les ambassades et Business France ont contribué / nombre d’investisseurs rencontrés » Les résultats enregistrés pour 2025, fondés sur les retours des postes, soulignent leur engagement continu auprès des investisseurs étrangers et leur travail de conviction et d’accompagnement ciblé de ces acteurs. Ils soulignent la mobilisation collective de la Team France au service de cette attractivité. Ce taux de transformation, entre la manifestation d’un intérêt pour un investissement en France et une visite de prospection/engagement, progresse sensiblement depuis 2023.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 L’élaboration avec les 22 postes prioritaires du chantier Attractivité économique de la France, piloté par le MEAE, de feuilles de route sur la valorisation de cette attractivité auprès des investisseurs étrangers, l’organisation d’événements de promotion de la France comme destination privilégiée pour les investisseurs, l’animation et la coordination d’une démarche collective de conviction et de communication participent en particulier de cet engagement croissant des postes. La cible proposée pour 2026 est en cohérence avec la tendance de ces résultats et l’importance conférée à la promotion de l’attractivité économique de la France.
 
@@ -3945,7 +3842,6 @@ Le ministre de l’Europe et des affaires étrangères et, par délégation, le 
 Malgré le contexte international impliquant incertitudes et nécessaires adaptations des entreprises françaises, les résultats obtenus par la TFE sont satisfaisants. En 2025, Business France a atteint toutes les cibles de son contrat d’objectifs et de moyens. Enfin, l’action du ministère, et notamment des postes, pour accompagner les entreprises gagne en efficacité (cf. indicateur 3.1). C’est un atout pour les entreprises qui sont accompagnées pour faire faces aux conséquences de tensions commerciales accrues et un indicateur du soutien constant que l’État leur apporte.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 #### INDICATEUR
 
@@ -3989,7 +3885,6 @@ Le sous-indicateur 1 correspond au ratio qui présente le nombre de résultats o
 [1] A noter qu’une partie significative de cette baisse s’explique aussi par des données manquantes pour 2025.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Sous indicateur 2 : « Nombre de changements favorables aux intérêts français obtenus suite à une démarche de l’ambassade
 
@@ -4028,7 +3923,6 @@ Conversion en € des FS, au 1er /10 de N. Frais de première inscription non co
 Périmètre : EGD + établissements conventionnés du réseau.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 Sous-indicateur 2 : « Taux d’autofinancement des établissements à autonomie financière pluridisciplinaires hors personnel MEAE »
 
@@ -4065,7 +3959,6 @@ Retour à la normale en 2025 avec maîtrise des dépenses et recettes propres gl
 Montant des participations externes s’élevant à 117 M€ (bourses et projets compris), inférieur à la cible. Donnée établie sur la base des éléments reçus de 140 SCAC et Postes à présence diplomatique contre 154 au 19 février 2025. Donnes collectées sur une nouvelle plateforme lancée en 2026. Ces nouvelles modalités de collecte ont participé à ralentir la remontée de la donnée. La baisse de 22 % observée en 2025 est donc à nuancer.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -4120,7 +4013,6 @@ Montant des participations externes s’élevant à 117 M€ (bourses et projets
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4167,7 +4059,6 @@ Montant des participations externes s’élevant à 117 M€ (bourses et projets
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p118-t152 pages=118 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -4224,7 +4115,6 @@ Montant des participations externes s’élevant à 117 M€ (bourses et projets
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 <!-- tableau id=p119-t365 pages=119 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -4255,7 +4145,6 @@ Montant des participations externes s’élevant à 117 M€ (bourses et projets
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t136 pages=120 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -4294,7 +4183,6 @@ Montant des participations externes s’élevant à 117 M€ (bourses et projets
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 ## Justification au premier euro
 
@@ -4333,7 +4221,6 @@ Le réseau culturel français est complété et soutenu par les dispositifs gér
 Les SCSP versées aux trois opérateurs relevant du programme 185 (AEFE, Institut Français, Campus France) font l’objet d’une présentation dédiée dans le volet « opérateurs » (cf. infra).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### LE RÉSEAU DE COOPÉRATION ET D ’ACTION CULTURELLE
 
@@ -4358,7 +4245,6 @@ Dans ce cadre, le rôle de la FAF, soutenue financièrement par le ministère es
 - dans le cadre d’une gouvernance renouvelée : l’inscription des EAF dans la LOLF (loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion publique) a permis de sécuriser leur fonctionnement à travers la reconnaissance de la dérogation aux principes budgétaires de la LOLF, avec, en corollaire, la double exigence d’une redevabilité accrue et d’une maîtrise des fonds de roulement ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 - selon un principe de solidarité au sein du réseau (accompagnement renforcé des établissements les plus fragilisés). La double dynamique de renforcement et de modernisation de ce réseau, particulièrement vulnérable aux crises, qu’elles soient économiques (contexte inflationniste, surcoûts de l’énergie et de l’immobilier, perte au change) ou socio-politiques (instabilités locales et régionales, conflits armés) a été poursuivie en 2025. On notera plus particulièrement la poursuite des « chantiers » initiés au bénéfice des agents de droit local (processus de revalorisation/convergence salariale, mesures d’amélioration de la protection sociale).
 
@@ -4414,7 +4300,6 @@ Pour mémoire, si la programmation immobilière est mise en œuvre par la direct
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 - Situation financière des EAF L’année 2025 s’est traduite par une forte contraction budgétaire :
 
@@ -4425,7 +4310,6 @@ Pour mémoire, si la programmation immobilière est mise en œuvre par la direct
 Outre les dotations du ministère, les différentes sources de recettes propres ont connu des évolutions variées : si les recettes de sponsoring/parrainage ont baissé en 2025 (-17 %), certains secteurs ont continué de croître : les cours particuliers de spécialité (+35 %), les tests de langues (+4 %) et les produits Études en France (+10 %) les cours en ligne (+7 %), les ventes de billets pour les manifestations culturelles (+6 %).
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 Les EAF ont intégré la diminution des enveloppes de programmation lors de l’élaboration de leurs prévisions annuelles 2025 et limité, en conséquence, leurs dépenses. Le résultat budgétaire des EAF est globalement positif à hauteur de 6 M€ à fin 2025, et le niveau global des fonds de roulement hors provisions a atteint 67 M€ (contre 62,8 M€ en 2024).
 
@@ -4491,7 +4375,6 @@ Après plusieurs années de forte augmentation, le niveau global des fonds de ro
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p126-t411 pages=126-127 -->
 |  |  |  |  |  |
@@ -4588,10 +4471,8 @@ Après plusieurs années de forte augmentation, le niveau global des fonds de ro
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 - DÉPENSES
 
@@ -4652,7 +4533,6 @@ Après plusieurs années de forte augmentation, le niveau global des fonds de ro
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 - COMPTES DE PROVISION
 
@@ -4685,7 +4565,6 @@ Caractéristiques La politique des bourses du gouvernement français constitue l
 Délivrées sur le seul critère de l’excellence, les bourses permettent d’attirer en France des étudiants et chercheurs étrangers de haut niveau. Il s’agit d’un outil de mobilité choisie. Les bourses sont un moyen d’attirer et de former en France les talents et futurs cadres politiques, académiques, économiques, scientifiques des pays partenaires. Ces individus, qui structurent un réseau d’alumni, peuvent devenir des acteurs de diffusion de la langue, de la culture, des valeurs et du modèle scientifique et académique français.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 Les bourses participent du renforcement de la visibilité internationale de l’enseignement supérieur et de la recherche français (notamment dans les classements internationaux), dans un contexte de concurrence internationale accrue.
 
@@ -4710,7 +4589,6 @@ Les programmes spécifiques de l’administration centrale, mis en œuvre par l�
 - 3,95 M€ au titre du programme « Excellence Major » de l’AEFE, destiné aux meilleurs bacheliers des établissements français à l’étranger ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 - 1,5 M€ au titre du programme « France Excellence Europa », qui permet de financer 52 bourses de Master à destination d’étudiants de pays de l’Union européenne (contre 48 en 2024) ;
 
@@ -4751,7 +4629,6 @@ Ces partenariats sont mis en place de façon encadrée : ils font l’objet de c
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -4774,7 +4651,6 @@ Des reliquats de crédits liés à la non mise en œuvre totale ou partielle des
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4806,7 +4682,6 @@ Des reliquats de crédits liés à la non mise en œuvre totale ou partielle des
 L’intégralité des crédits mis en réserve a été annulée par le décret n° 2025-374 du 25 avril 2025 portant annulation de crédits (annulation de la réserve initiale). En fin de gestion, la totalité des crédits constitués des deux mesures de surgels opérées en cours d’année a été annulée, soit 13 M€. Cette annulation a pu être absorbée au cours de la gestion, sans incidence sur la soutenabilité budgétaire du programme.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4842,12 +4717,10 @@ L’intégralité des crédits mis en réserve a été annulée par le décret n
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 Le montant des restes à payer correspond principalement à des reports de charges liés à des projets informatiques avec un marché engagé tardivement.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4889,7 +4762,6 @@ L’exécution des crédits par action fait l’objet d’une exécution corrig�
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 <!-- tableau id=p137-t157 pages=137 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4924,7 +4796,6 @@ Les dotations de fonctionnement Les dotations de fonctionnement aux EAF pluridis
 - 8 EAF pour la protection sociale en 2025 (279 226 €) contre 14 EAF en 2024 (945 000 €).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 La sous-exécution de 3,7 M€ des crédits relatifs aux dotations de fonctionnement aux EAF s’explique notamment par l’application de mesures de régulation en cours de gestion.
 
@@ -4965,7 +4836,6 @@ L’exécution des crédits par action fait l’objet d’une exécution corrig�
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t157 pages=139 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5000,7 +4870,6 @@ Les actions menées en 2025 ont permis de décliner cette feuille de route suiva
 On notera également que le Collège international de Villers-Cotterêts (inauguré dans le cadre du XIXe Sommet de la Francophonie), a commencé à accueillir en résidence des chercheurs en didactique du français. Y sont également développés un programme spécifique de haut niveau pour les cadres éducatifs de la francophonie ainsi qu’une filière dédiée au renforcement de capacité des interprètes francophones.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 Coopération et diffusion culturelles (55,3 M€ en AE et CP) Mobilisant le réseau de coopération et d’action culturelle dans son ensemble (SCAC, instituts, AF) ainsi que l’Institut français (IF), opérateur pour l’action culturelle extérieure de la France, la stratégie de promotion et de coopération culturelle du ministère s’articule autour de deux axes principaux : (i) l’appui aux industries culturelles et créatives (ICC) et (ii) le renforcement du rayonnement intellectuel et culturel de la France.
 
@@ -5021,7 +4890,6 @@ Par ailleurs, la valorisation de l’expertise culturelle française demeure une
 Bourses (3,6 M€ en AE/CP) Se reporter à « Éléments transversaux au programme – les bourses de mobilité (supra)
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 Exécutés à hauteur de 3,6 M€ (en AE/CP), les crédits de bourses se répartissent entre la coopération linguistique (75 %), la coopération culturelle (22 %) et les stagiaires FLE (3 %).
 
@@ -5040,7 +4908,6 @@ Enfin, bien que reconduite, la subvention versée chaque année à la Fondation 
 Les dotations pour « Autres crédits d’intervention des directions et des postes » sur l’action 2 se répartissent entre coopération culturelle et coopération linguistique à hauteur respectivement de 70 % et 30 %. Ces dépenses d’intervention recouvrent à la fois des actions mises en œuvre par l’administration centrale et par les postes diplomatiques, (principalement sous la forme de subventions et partenariats financiers), avec le souci de maximiser la valeur ajoutée apportée par chaque canal de mise en œuvre. Se reporter aux paragraphes « Langue française et diversité linguistique » et « Coopération et diffusion culturelles » (supra).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 Subvention pour charges de service public à l’Institut français /IF (25,6 M€ en AE/CP) Au titre de l’exercice 2025, la subvention pour charge de service public (SCSP) à verser à l’Institut français était prévue à 26 521 625 € (AE=CP) en LFI. Après application de la réserve de précaution, la SCSP versée à l’opérateur s’est élevée à 25 568 722 € (pour plus de détails, se reporter au volet « opérateurs » infra).
 
@@ -5066,7 +4933,6 @@ Cette dotation permet de financer les charges de fonctionnement et d’intervent
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t157 pages=143 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5106,7 +4972,6 @@ Les crédits consommés au titre de cette action portent sur le financement de b
 L’exécution des crédits par action fait l’objet d’une exécution corrigée des erreurs d’imputation des dépenses sur certaines actions, déclinée pour chacune des actions dès lors que des écarts d’imputation ont été identifiés en fin de gestion.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t157 pages=144 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -5141,7 +5006,6 @@ Mobilisant le réseau de coopération (SCAC, IFRE-UMIFRE) ainsi que l’opérate
 La stratégie interministérielle d’attractivité universitaire de la France « Bienvenue en France » demeure la feuille de route de la politique d’attractivité universitaire et scientifique. Cette stratégie, qui a permis d’atteindre le nombre de 430 000 étudiants internationaux inscrits dans l’enseignement supérieur français en 2024-2025, vise aussi à accueillir, d’ici à 2027, 500 000 étudiants internationaux. Dans un contexte qui demeure extrêmement concurrentiel, le nécessaire recentrage qualitatif des objectifs de la stratégie « Bienvenue en France » est mis en œuvre à différents niveaux (dans le prolongement notamment des recommandations du rapport d’évaluation sur l’attractivité de l’enseignement supérieur français pour les étudiants internationaux publié par la Cour des Comptes en mars 2025) : définition de géographies et de niveaux de cursus prioritaires de provenance des étudiants, simplification des procédures administratives d’inscription et de candidature (poursuite du chantier de modernisation de la plateforme « Études en France »), amélioration du suivi des boursiers pendant (enquête de satisfaction, suivi pédagogique renforcé) et après leur séjour (poursuite de la mise en œuvre du plan d’action « France Alumni », mis en place en 2024 et piloté par Campus France).
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 ##### (ii) Continuer à appuyer la projection de l’enseignement supérieur français à l’international
 
@@ -5164,7 +5028,6 @@ Le neuvième appel à candidatures, financé par le ministère de l’Europe et 
 L’édition 2025 a fait l’objet d’une dotation exceptionnelle de 2,6 M€, financée sur les crédits du programme 185, à l’occasion des 10 ans de l’Accord de Paris.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 Cinq grands domaines de recherche sont éligibles : les sciences du système terrestre ; les sciences du changement climatique et de la durabilité ; la transition énergétique ; les enjeux sociétaux des questions environnementales ; la santé humaine, animale et environnementale telle que définie dans le cadre de l’approche « Une seule santé » (One Health).
 
@@ -5187,7 +5050,6 @@ Se reporter à « Éléments transversaux au programme – les bourses de mobili
 Échanges d’expertise et échanges scientifiques dont Partenariats Hubert Curien / PHC (6 ,1 M€ en AE/CP) Cette dotation permet de financer des missions d’experts français (dans une discipline particulière) qui se rendent dans un pays étranger afin d’appuyer la modernisation ou la création d’une filière universitaire, ou à l’inverse, d’un enseignant étranger invité par une université française ou encore d’un chercheur étranger invité en France par une institution (par ex. CNRS) ou dans le cadre de colloques. Outre le fait que cette politique d’échanges permet de construire des communautés d’experts qui sont la pierre angulaire de la recherche internationale, elle revêt également une grande importance pour certaines thématiques stratégiques (questions polaires ou océaniques dans le cadre de la lutte contre le changement climatique) pour lesquelles la recherche est une clé d’entrée pour la France.
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 ##### == Focus sur le PHC ==
 
@@ -5204,7 +5066,6 @@ Dotations pour opérations aux EAF et aux UMIFRE (2,6 M€ en AE/CP) Alors que l
 En illustration des actions réalisées, on notera le programme inter-UMIFRE (CEFRES / CMB / IRECA) de bourses non-résidentielles pour les chercheur(e)s ukrainiens comprenant une aide à la recherche (2000 €), la participation à un séminaire mensuel « Penser l’après… » et l’accès à toutes les activités et ressources documentaires des UMIFRE de manière hybride ou encore l’ANR FORESEA inter-UMIFRE (CEFC / IRASEC) sur les migrations et le travail forcé dans les économies maritimes d’Asie globalisée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 Autres crédits d’intervention dans les postes et en administration centrale (17 M€ en AE/CP)
 
@@ -5236,7 +5097,6 @@ Déclinaison des quatre axes stratégiques définis (supra), les actions mises e
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 <!-- tableau id=p149-t170 pages=149 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5279,7 +5139,6 @@ Subvention pour charges de service public à l’AEFE Au titre de l’exercice 2
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t157 pages=150 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5318,7 +5177,6 @@ Afin de concrétiser les objectifs présentés dans le rapport annuel de perform
 - Contribution au bureau international des expositions (BIE) d’un Montant de 48 k€ pour 2025 et 48 k€ pour 2026 (versée Par Anticipation).
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 - Promouvoir la régulation et la normalisation internationales au service de l’économie française et de notre politique internationale (100 k€)
 
@@ -5327,7 +5185,6 @@ Afin de concrétiser les objectifs présentés dans le rapport annuel de perform
 - Promotion et la défense des intérêts nationaux (association française de normalisation, propriété intellectuelle AFNOR et la protection des indications géographiques françaises au niveau international, etc. -50 k€).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5443,7 +5300,6 @@ Afin de concrétiser les objectifs présentés dans le rapport annuel de perform
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. Les écarts entre la prévision et la réalisation tiennent à plusieurs facteurs :
 
@@ -5454,7 +5310,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 - Quant à l’Institut français, l’écart entre la subvention pour charges de service public allouée depuis le P185 en réalisation 2025 par rapport à la loi de finances s’explique par l’application de la mise en réserve pondérée. Par ailleurs, l’Institut français a bénéficié de crédits de transferts à hauteur de 5,3 M€ depuis le programme 185 (Saison Méditerranée 2026, ICC, etc.).
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5491,12 +5346,10 @@ Quant à l’Institut français, il sous-consomme légèrement son plafond d’e
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 Le schéma d’emploi des opérateurs du programme 185 est négatif à hauteur de -138,7 ETP. Cette exécution est principalement portée par l’AEFE (-115 ETP) et, dans une moindre mesure, par l’Institut français (-16 ETP), et Campus France (-7,7 ETP).
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 ## Opérateurs
 
@@ -5515,7 +5368,6 @@ Dans cette perspective, la sous-direction du développement et du conseil (SDC) 
 Les 16 instituts régionaux de formation (IRF), répartis dans chaque zone géographique et créés le 1er janvier 2023, ont augmenté leur offre de formation en 2024-2025, et ont vu un accroissement du nombre de personnels formés de l’ordre de 9,5 % par rapport à l’année précédente. Le projet PàP (« professeurs à professionnaliser ») comprend plusieurs parcours déclinés à chaque fois pour le 1er et pour le 2d degrés, selon des modalités hybrides (formation à distance mais également accompagnement personnalisé). 2 816 professeurs ont bénéficié de ces formations en 2024-2025, en augmentation par rapport à l’année précédente (un peu moins de 2 500 professeurs avaient bénéficié du dispositif).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 Au total, en 2025, sur 31 848 enseignants, 16 186 ont été formés (50,82 %) contre près de 14 000 l’année précédente. Il s’agit principalement d’enseignants en poste dans les EGD et ou les établissements conventionnés. Cette augmentation témoigne de l’efficacité du déploiement des IRF et des accords de partenariats passés avec les universités et les opérateurs pour multiplier les offres de formations et les adapter aux besoins.
 
@@ -5553,7 +5405,6 @@ L’AEFE a poursuivi le renforcement du lien vers les études supérieures en Fr
 - au titre de la subvention pour charges de service public : à 410,92 M€ après application de la mise en réserve de précaution (416,64 M€ avant réserve).
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 - au titre de la subvention au lycée franco-australien de Canberra (programme 185) à 500 k€ ;
 
@@ -5605,7 +5456,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 L’écart entre le niveau des dépenses d’investissement budgété et exécuté (-27 M€) s’explique par des difficultés récurrentes de programmation sur le terrain dans les établissements, raison pour laquelle un certain volume de crédits a été déprogrammé en budget rectificatif par anticipation de la fin de gestion. S’agissant des produits, l’écart est principalement marqué, sur le programme 185, par une baisse de la SCSP (-24 M€) intervenue à l’issue de la discussion parlementaire sur le PLF 2025, et sur le programme 151, par un amendement de baisse de -2 M€, complété en gestion de mesures de régulation complémentaires (à hauteur de -5,1 M€). Ces baisses ont été en partie compensées par des revenus d’activités meilleurs qu’initialement envisagés.
 
@@ -5629,7 +5479,6 @@ L’écart en trésorerie entre le budget initial et le compte financier 2025 s�
 - la consommation réduite de l’enveloppe d’investissements (sous-exécution de 17 M€).
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 <!-- tableau id=p161-t154 pages=161 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -5690,7 +5539,6 @@ L’écart en trésorerie entre le budget initial et le compte financier 2025 s�
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p162-t151 pages=162 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5734,7 +5582,6 @@ Les dépenses s’élèvent à 1 163,6 M€ en AE et 1 177,9 M€ en CP soit une
 La sous-exécution des dépenses de fonctionnement de 12,9 M€ en CP se matérialise dans les EGD, sous l’effet cumulé des taux de change et d’un ralentissement du rythme des engagements et des dépenses en fin d’année 2025 dans la perspective de l’augmentation de la hausse des contributions à l’AEFE. La sous exécution des dépenses d’intervention, de 4,75 M€ en AE et 11,55 M€ en CP (par rapport aux besoins actualisés en budget rectificatif n° 2) s’explique en très grande partie par des difficultés pour exécuter des opérations de décaissement des aides à la scolarité octroyées en fin d’année 2025. Une partie de cette sous-exécution s’explique également par des écarts de change et de réajustements liés à une différence entre la demande anticipée et réelle. Le solde des CP non consommés en 2025 (soit 11,55 M€) a été inscrit en charges à payer et devrait être consommé au cours du premier trimestre 2026.
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 Enfin, concernant les dépenses d’investissement, la baisse de 21,5 M€ en AE et 29,1 M€ en CP s’explique par la déprogrammation dans les EGD de dépenses intervenues en cours d’année et n’ayant pu être engagées ou payées avant la fin de l’exercice pour des raisons variées d’un établissement à l’autre (retard de travaux, contentieux en cours, retard de facturation des prestataires, etc.).
 
@@ -5760,7 +5607,6 @@ En conséquence, la baisse des dépenses, plus importante que celle des recettes
 Ce taux de consommation, malgré un schéma d’emploi négatif mis en œuvre à la rentrée 2025, se justifie par une évolution dans le périmètre des emplois en cours d’année 2025. L’AEFE, avec l’appui de la tutelle, a souhaité mettre fin à une situation historique qui conduisait à comptabiliser des postes à coût complet en hors plafond (264 ETPT). La bascule sera réalisée sur deux années, et a donc eu pour conséquence, en 2025, de transférer 134 ETPT sous plafond d’emplois. La diminution des emplois hors plafond est due essentiellement par les 90 postes ETPT ouverts mais restant à pourvoir.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CAMPUS France
 
@@ -5791,7 +5637,6 @@ Il convient de rappeler que l’opérateur Campus France n’a pas de lien organ
 Outre un conseil d’administration qui comprend 29 membres, la gouvernance de l’opérateur Campus France se compose d’un conseil d’orientation qui compte 19 membres, notamment des représentants des étudiants, des conférences d’établissements d’enseignement supérieur et des collectivités territoriales. Ses membres se réunissent chaque année en vue d’émettre des recommandations au conseil d’administration sur les questions relatives aux conditions d’accueil et de séjour des étudiants et des chercheurs étrangers en France.
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 Les établissements d’enseignement supérieur français participent au « Forum Campus France », inscrit dans le décret constitutif de l’opérateur, lancé officiellement le 18 décembre 2012, qui se subdivise en commissions thématiques, lesquelles se réunissent régulièrement et font des propositions au conseil d’administration.
 
@@ -5839,14 +5684,12 @@ Le contrat d’objectifs et de performance (COP) 2023-2025 de l’établissement
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
 L’écart entre la subvention pour charges de service public allouée par le programme 185 en 2025 (3,31 M€) et les montants inscrits en loi de finances initiale (3,38 M€), s’explique par la mise en réserve pondérée. S’agissant des transferts (crédits mandatés à l’opérateur pour la mise en œuvre des programmes de mobilités sur les programmes 185 et 209), la sous-exécution s’explique par un solde positif de l’opérateur en 2024 (3,046 M€), ayant permis la mobilisation de trésorerie en 2025, de la baisse du nombre de nouvelles bourses induites en partie par un début d’exercice budgétaire marqué par les services votés, ainsi que des résultats du groupe de travail dédié à la décomposition de la trésorerie de l’opérateur. En effet, il avait été identifié en 2024 un reliquat de 21,4 M€ sur la trésorerie fléchée pour des opérations pour mandat, liée à une avance devenue sans objet. Après un apurement de 20,42 M€ en 2024, 1,018 M€ ont également été déduits en 2025.
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -5892,7 +5735,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p168-t151 pages=168 -->
 - **Titre** : TRESORERIE
@@ -5946,7 +5788,6 @@ La trésorerie s’élève à 74,49 M€ (soit 2,2 M€ de moins que les prévis
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 169 -->
 
 <!-- tableau id=p169-t151 pages=169 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -6008,7 +5849,6 @@ La trésorerie s’élève à 74,49 M€ (soit 2,2 M€ de moins que les prévis
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
 Le solde budgétaire 2025 de Campus France est excédentaire à hauteur de 5,56 M€ alors que le budget initial 2025 présentait un déficit budgétaire prévisionnel de -7,66 M€. Cet écart résulte d’un niveau d’exécution des dépenses budgétaires inférieur de 1,07 M€ à la prévision initiale, et des recettes budgétaires supérieures de 12,15 M€. En effet, le démarrage plus rapide que prévu du programme européen SAFE (« Supporting at-risk researchers with fellowships in Europe ») doté d’une enveloppe financière globale de 12 M€ dont 10,4 M€ gérés par Campus France, a eu un impact significatif sur le solde budgétaire de l’exercice.
 
@@ -6034,7 +5874,6 @@ Le solde budgétaire 2025 de Campus France est excédentaire à hauteur de 5,56 
 Seul opérateur pluridisciplinaire de l’action culturelle extérieure de la France, l’Institut français assume un rôle de premier ordre dans la mise en œuvre des priorités politiques de notre diplomatie culturelle et d’influence. Son action s’inscrit dans le cadre de la Feuille de route de l’influence portée par le ministre de l’Europe et des affaires étrangères depuis 2021, ou encore de l’agenda transformationnel pour l’Afrique souhaité par le président de la République. L’Institut français s’attache également à transcrire dans ses activités les orientations du Comité interministériel de la coopération internationale et du développement (CICID) de juillet 2023 et du Conseil présidentiel pour les partenariats internationaux (CPPI) d’avril 2025 par un fort investissement dans la jeunesse, par la promotion de l’innovation et de l’entreprenariat africain ou encore par un soutien au secteur des industries créatives et culturelles (ICC), une des sept filières stratégiques de notre pays. Le contrat d’objectifs et de performance (COP) actuel de l’opérateur porte sur la période 2025-2027, signé le 18 juillet 2025 En 2025, l’Institut français a poursuivi son soutien au réseau culturel français à l’étranger à travers son rôle de conseil, d’expertise et de financement auprès des établissements pour la mise en œuvre de leurs projets linguistiques ou culturels, de formation ou de modernisation (taux de satisfaction 2024 du réseau vis-à-vis de l’IF : 77 %). Ce sont ainsi 1 690 agents du réseau culturel, toutes fonctions et tous statuts confondus, qui ont été formés en 2025.
 
 <!-- p. 171 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 171 -->
 
 L’opérateur contribue au développement à l’international des industries créatives et culturelles (ICC) française en participant par exemple au plan « France relance » et à la stratégie d’accélération du secteur des ICC lancée dans le cadre de France 2030. L’opérateur poursuit également, avec Business France, le programme « ICC Immersion » qui accompagne des entreprises françaises dans leur développement sur des marchés à fort potentiel, et l’appel à projet ICC à destination de notre réseau de coopération et d’action culturelle à l’étranger. Au total, 2 187 professionnels et entreprises françaises (hors dispositifs de résidence et mobilité) ont pu être présents à l’international en 2025 avec le soutien de l’opérateur. L’Institut français promeut la création française à l’international, en assurant une présence française sur de grandes manifestations internationales à forte visibilité, en mettant en œuvre par exemple le pavillon français à la Biennale de Venise (150 000 visiteurs présents sur le pavillon en 2025) et le pavillon Les Cinémas du monde au Festival de Cannes. Il soutient la mobilité artistique à travers plusieurs programmes de résidences (Villa Kujoyama à Kyoto, Cité internationale des arts de Paris, etc.) et travaille aux côtés du MEAE à la structuration des programmes de résidences et villas portés par le réseau culturel français à l’étranger. En 2025, 170 artistes et auteurs ont été soutenus via les dispositifs de résidence et de mobilité, entrants et sortants. L’Institut français a également porté en 2025 la Saison Brésil et la Saison Ukraine (jusqu’en mars 2026) ainsi que des séquences de débats d’idées dans le cadre du programme « Face à la guerre – Dialogues européens ». Le débat d’idées a constitué un axe fort de l’action de l’IF en 2025, avec 62 postes diplomatiques soutenus dans leur programmation.
 
@@ -6065,7 +5904,6 @@ L’agenda transformationnel pour l’Afrique souhaité par le président de la 
 L’écart entre la subvention pour charges de service public allouée depuis le programme 185 en 2025 (25,57 M€) par rapport aux montants inscrits en loi de finances initiale (26,5 M€), s’explique par la mise en réserve pondérée. Par ailleurs, l’Institut français a bénéficié de crédits sur projets à hauteur de 4 M€ depuis le programme 185 (Saison Méditerranée 2026, ICC, etc.).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -6111,7 +5949,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 <!-- tableau id=p173-t141 pages=173 -->
 - **Titre** : TRESORERIE
@@ -6165,7 +6002,6 @@ En diminution de -1,9 M€, la trésorerie s’établit à 24,7 M€ au 31/12/20
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p174-t151 pages=174 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -6223,7 +6059,6 @@ En diminution de -1,9 M€, la trésorerie s’établit à 24,7 M€ au 31/12/20
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 L’augmentation des subventions fléchées de l’État est due au versement en cours d’exercice de subventions du MEAE telles que les ICC (Industries culturelles et créatives du réseau), Série Mania, la Saison Méditerranée, l’obtention de deux Fonds équipe France, non anticipées dans le budget initial 2025.
 
@@ -6249,7 +6084,6 @@ Par ailleurs, les 15,06 ETPT hors plafond prévus en budget initial 2025 ont ég
 # PROGRAMME 151 : Français à l'étranger et affaires consulaires
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6296,7 +6130,6 @@ En LFI 2025, les crédits destinés aux bourses scolaires s’élevaient à 109,
 - le développement de la nouvelle solution de vote par internet (VPI) mise en œuvre dans le cadre du marché renouvelé pour la période 2024-2028, embarquant une nouvelle modalité d’authentification de l’électeur via l’identité numérique certifiée.
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 - Élections
 
@@ -6335,7 +6168,6 @@ La réalisation des taux de dématérialisation (objectif n° 2) est en amélior
 ##### INDICATEUR 2.1 : Dématérialisation des services consulaires
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6383,7 +6215,6 @@ L’indicateur 1.1 permet la mesure d’une productivité moyenne mensuelle.
 La lecture de cet indicateur suppose des précautions méthodologiques car il ne tient pas toujours compte ni des spécificités du traitement des demandes en poste ni de la structure des équipes consulaires.
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 ##### Administration des Français (réseau)
 
@@ -6425,7 +6256,6 @@ Direction des Français à l’étranger et de l’administration consulaire (DF
 Sous-indicateurs 1.2.1, 1.2.2. et 1.2.3. : données extraites de l’infocentre OSCAR
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLRG – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur 1.2.4. : données communiquées par le service central d’état civil
 
@@ -6466,7 +6296,6 @@ En 2025, l’usager formulant une demande d’acte a obtenu une réponse dans le
 En 2025, le délai de traitement est inférieur à la cible prévue (-1 jour). Les données statistiques issues de France-Visas permettent désormais de calculer plus précisément les délais d’instruction de nos postes. Le délai est ainsi calculé du jour de la prise en charge par le consulat de la demande au jour de délivrance du visa. La période comprise entre le moment où le requérant initie sa demande dans France-Visas et le moment où le consulat débute l’instruction du dossier n’est pas quantifiable.
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 #### INDICATEUR
 
@@ -6497,7 +6326,6 @@ Depuis 2010, les transcriptions d’actes d’état civil relevant de l’Algér
 Les contrôles renforcés et les vérifications auprès de l’état civil local, nécessaires dans certains pays, allongent le délai moyen de transcription et limitent la portée de cet indicateur. Par conséquent, le délai moyen mondial en consulat en résultant apparaît très peu significatif. Toutefois, le SCEC effectue un suivi de cet indicateur par poste consulaire afin de rechercher des pistes d’améliorations en cas de difficultés.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Simplifier les démarches administratives
 
@@ -6541,7 +6369,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 Sur les 166 359 inscriptions réalisées en 2025, 34,9 % des usagers se sont inscrits en ligne sans se rendre auprès d’un consulat.
 
 <!-- p. 185 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 185 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6584,7 +6411,6 @@ Sur les 166 359 inscriptions réalisées en 2025, 34,9 % des usagers se sont ins
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -6645,7 +6471,6 @@ Sur les 166 359 inscriptions réalisées en 2025, 34,9 % des usagers se sont ins
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 <!-- tableau id=p187-t371 pages=187 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6669,7 +6494,6 @@ Sur les 166 359 inscriptions réalisées en 2025, 34,9 % des usagers se sont ins
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p188-t136 pages=188 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -6717,7 +6541,6 @@ Sur les 166 359 inscriptions réalisées en 2025, 34,9 % des usagers se sont ins
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 <!-- tableau id=p189-t136 pages=189 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6728,7 +6551,6 @@ Sur les 166 359 inscriptions réalisées en 2025, 34,9 % des usagers se sont ins
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -6767,7 +6589,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Conformément à l’arrêté pris le 18 mars 2025 fixant la liste des zones géographiques concernées par un appel à quitter la zone ou une opération de retour collectif pour l’application au titre de l’année 2024 du dégrèvement de la taxe d’habitation sur les résidences secondaires prévu à l’article 1414 A du code général des impôts, la liste des zones géographiques est la suivante : Haïti, Iran, Liban et Vanuatu.
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 ## Justification au premier euro
 
@@ -6810,7 +6631,6 @@ Les crédits inscrits en LFI 2025 pour le programme 151 HT2 s’élevaient à 15
 - Une annulation de crédits (décret n° 2025-374 du 25 avril 2025) de 3 M€ (AE=CP) qui a été intégralement déduite de la réserve de précaution constituée à hauteur de 8,5 M€ en début d’année, ramenant la réserve à 5,5 M€ après annulation ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 - Un surgel de 3 M€ intervenu le 29 août 2025, relevant le niveau de la réserve de précaution à 8,5 M€. L’intégralité de ce surgel a été portée sur les bourses scolaires, compte tenu de son montant.
 
@@ -6842,7 +6662,6 @@ En 2025, ce fonds de concours a perçu un remboursement au titre des fonds europ
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 ### Dépenses pluriannuelles
 
@@ -6878,7 +6697,6 @@ En 2025, ce fonds de concours a perçu un remboursement au titre des fonds europ
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Engagements ante ou égaux à 2024 non couverts par des paiements au 31/12/2025 (325 k€) :
 
@@ -6887,7 +6705,6 @@ Il s’agit principalement des engagements contractés fin 2024 pour la mise en 
 Engagements 2025 non couverts par des paiements au 31/12/2025 (1,5 M€) : Il s’agit principalement des engagements pris sur le marché de vérifiabilité du vote par internet, des engagements liés aux dépenses relatives aux projets de modernisation (certaines prestations engagées en 2025 n’ont pu être intégralement livrées en raison de difficultés techniques imprévues nécessitant des délais supplémentaires), des engagements divers ainsi que les prestations du centre d’appel SFC au titre du mois de décembre qui sont certifiées après la date de la clôture de gestion (200 k€).
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 ### Justification par action
 
@@ -6927,7 +6744,6 @@ Engagements 2025 non couverts par des paiements au 31/12/2025 (1,5 M€) : Il s�
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CRÉDITS DE FONCTIONNEMENT PÔLE ASSEMBLÉE DES FRANÇAIS DE L’ÉTRANGER (AFE)
 
@@ -6954,7 +6770,6 @@ Dotation en LFI : 0,39 M€ (AE = CP) Consommation AE : 0,26 M€
 Consommation CP : 0,27 M€ Ces dépenses recouvrent les frais de représentation et de missions des services, ainsi que la gratification des stagiaires. La dotation en LFI intégrait également une provision dédiée au règlement de protocoles transactionnels, au paiement de prestations intellectuelles ou au remboursement d’indus versés par les usagers au bureau des légalisations pour des formalités qui n’ont pu être réalisées. La sous-consommation des crédits s’explique par la mise en œuvre des services votés qui a impacté les projets de déplacements prévus en début d’année.
 
 <!-- p. 197 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
 - Service central de l’état civil (SCEC)
 
@@ -6981,7 +6796,6 @@ Cette rubrique regroupe les achats de documents sécurisés et non sécurisés e
 Consommation AE : 0,03 M€ Consommation CP : 0,03 M€
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 Comme en 2023 et en 2024, la Mission de l’adoption internationale (MAI) a sollicité le Service social international (SSI, organisation non gouvernementale basée à Genève) pour une prestation de services (fourniture d’états de situation sur les pays d’origine de l’adoption internationale et de fiches pays sur la recherche des origines, ainsi que deux évaluations approfondies sur la Thaïlande et le Vietnam) pour un montant de 30 000 €. L’organisation d’une nouvelle session de formation conjointe avec l’École nationale de la magistrature, envisagée fin 2025, a été reportée en mars 2026. Le reliquat de crédits a en conséquence été redéployé vers d’autres activités au sein du programme 151.
 
@@ -7006,7 +6820,6 @@ Dotation en LFI : 1,20 M€ Consommation AE : 0,86 M€
 Consommation CP : 0,86 M€ Le réseau est constitué de 502 agences consulaires réparties dans 100 pays. Ces agences proposent aux Français établis à l’étranger un réseau de proximité complémentaire des consulats permettant de réaliser un grand nombre de démarches (retrait de passeport et de CNI, établissement d’une procuration de vote ou d’un certificat de vie, etc.) et contribuant à la protection de nos compatriotes (visites aux détenus, aux Français accidentés, suivi des décès).
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 Les dotations aux agences consulaires, destinées à la prise en charge totale ou partielle de leurs dépenses incompressibles de fonctionnement (location de bureaux, frais de déplacement dans le cadre de missions d’assistance à des Français de l’étranger), permettent d’assurer la bonne marche de ce réseau. Les crédits 2025 ont été consommés à hauteur de 0,86 M€ en raison notamment de la vacance de certaines agences dont les consuls honoraires sont en cours d’accréditation.
 
@@ -7047,7 +6860,6 @@ Les dépenses 2025 ont principalement porté sur :
 - Les évolutions de TES tenant compte de l’adaptation du logiciel de l’ANTS (164 k€) ;
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 - La modernisation des bases de gestion des commissions rogatoires, des consuls honoraires, de la protection des mineurs et de la famille (100 k€) ;
 
@@ -7078,7 +6890,6 @@ Le vote par internet (VPI) est proposé aux Français de l’étranger depuis 20
 Les crédits de cette ligne budgétaire ont été renforcés afin de répondre aux besoins liés à la mise en œuvre du VPI pour l’élection législative partielle dans la 5e circonscription des Français de l’étranger, qui n’avait pas été budgétée.
 
 <!-- p. 201 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 201 -->
 
 - Autres projets informatiques
 
@@ -7111,7 +6922,6 @@ Aucune élection n’était programmée au calendrier électoral en 2025. En LFI
 Afin d’engager les dépenses relatives à l’organisation de ces élections, cette ligne a été abondée par redéploiement. Par ailleurs, le coût de l’élection législative de la 5e circonscription des Français établis hors de France a été partiellement pris en charge par un transfert de crédits du ministère de l’Intérieur, conformément à la clé de répartition prévue entre les deux ministères.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CRÉDITS D’INVESTISSEMENT PÔLE MODERNISATION DE L’ADMINISTRATION CONSULAIRE
 
@@ -7148,7 +6958,6 @@ En 2025, les crédits de subvention de la MAI ont permis de financer à hauteur 
 Les crédits d’intervention ont également permis de financer, en 2025, 12 projets pour un montant total de 180 k€, mis en œuvre dans les pays d’origine (Brésil, Bulgarie, Chili, Côte d’Ivoire, Inde, Madagascar, Salvador, Sénégal, Sri Lanka) par les ONG partenaires du SSI visant, en priorité, à accompagner la recherche des origines. La MAI a également apporté son soutien au renforcement des capacités opérationnelles des acteurs locaux, par exemple en Côte d’Ivoire (projet d’archivage) et à Madagascar. Une attention particulière a été portée à l’ancrage des projets en cours dans les dispositifs locaux.
 
 <!-- p. 203 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 203 -->
 
 - Rapatriements et hospitalisations
 
@@ -7171,7 +6980,6 @@ Conformément à l’article 140 de la LFI pour 2011, l’État participe à la 
 Ce dispositif a représenté environ 2 150 contrats d’adhésion en 2025 couvrant 3 557 bénéficiaires (pour un coût au titre des allégements de cotisation estimé à 5,3 M€ pour la CFE).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 - Aide sociale Dotation en LFI : 15,2 M€ Consommation AE : 13,88 M€ Consommation CP : 13,88 M€
 
@@ -7205,7 +7013,6 @@ Consommation AE : 1,26 M€ Consommation CP : 1,26 M€
 Partenaires importants de l’action de l’État en faveur de nos compatriotes les plus démunis à l’étranger, les organismes locaux d’entraide et de solidarité (OLES) jouent un rôle précieux en complément de nos consulats. C’est à ce titre que leur sont octroyées des subventions. Les crédits disponibles en 2025 pour le soutien aux OLES ont initialement permis d’allouer 1,13 M€ de subventions à 86 associations venant en aide aux Français.
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 En fin d’année, un reliquat de crédits d’aide sociale a permis un redéploiement au profit de 26 OLES, portant le montant total des subventions versées en 2025 à 1,261 M€.
 
@@ -7235,7 +7042,6 @@ Certains projets ayant été annulés en cours d’année, la consommation des c
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p206-t157 pages=206 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -7269,7 +7075,6 @@ Le niveau de crédits pour 2025 tient compte du niveau exécuté sur cette ligne
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 <!-- tableau id=p207-t152 pages=207 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -7308,14 +7113,12 @@ Consommation CP : 0,22 M€ Les crédits du fonds de concours « Remboursement p
 Consommation CP : 1,27 M€ Depuis 2022, le programme 151 est chargé de la gestion des frais de justice induits par les contentieux à la suite de refus de visas. Il s’agit principalement des frais irrépétibles auxquels peut être condamné l’État en application de l’article L. 761-1 du code de justice administrative.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, afin de résorber le stock de dossiers et traiter le flux annuel de nouveaux dossiers, la dotation a été portée à 3,78 M€ en LFI 2025, complétée en gestion par un remboursement de 2 M€ du ministère de l’Intérieur en atténuation de dépenses (le programme 151 bénéficie d’un remboursement de la part du MI à hauteur de 50 % des frais de justice engagés lors de l’exercice budgétaire précédent). Cette hausse de la capacité budgétaire, associée à la reconduction du renforcement des moyens humains (maintien de trois vacataires) a permis de réduire de façon significative le nombre de dossiers en stock : 809 dossiers étaient en instance de paiement fin décembre 2025 contre 1 590 fin décembre 2024.
 
 Le montant des crédits consommés en 2025 a été infléchi par le ralentissement du rythme des nouvelles décisions à mettre en paiement reçues du tribunal administratif de Nantes : 1 817 nouveaux dossiers reçus en 2025 contre 2 547 en 2024.
 
 <!-- p. 209 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 209 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

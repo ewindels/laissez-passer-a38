@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Transition énergétique
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transition énergétique Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -159,7 +156,6 @@ h) Lorsqu'elles sont liées à l'implantation d'installations produisant de l'é
 i) Des versements au profit des gestionnaires des réseaux publics d’électricité pour des projets d’interconnexion et pour un montant maximum cumulé de 42,7 millions d’euros.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Transition énergétique Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -180,7 +176,6 @@ L’objectif principal de la mission est de contribuer à porter à 40 % la part
 Le deuxième objectif est de contribuer à l'injection annuelle de 8 TWh de biométhane à l'horizon 2023. Le volume de biométhane injecté en est l’indicateur.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transition énergétique Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -207,7 +202,6 @@ Une annulation de crédits en autorisations d’engagement (AE) et crédits de p
 Sur le programme 765, les versements de remboursement du principal de la dette liée au déficit de compensation supporté par EDF au titre des charges de service public de l’électricité (action 01 du programme) ont été réalisés conformément à l’échéancier prévu. Le droit des consommateurs à demander le remboursement partiel de l’ancienne contribution au service public de l’électricité (CSPE) au titre du dispositif de plafonnement à la valeur ajoutée en vigueur jusqu’en 2015 s’est éteint en 2018. Toutefois, les dernières demandes de remboursement n’ont pas encore toutes été traitées et le solde non exécuté fait l’objet d’un report de crédit.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Transition énergétique Mission 11 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -226,7 +220,6 @@ Sur le programme 765, les versements de remboursement du principal de la dette l
 L’affectation de recettes au compte d’affectation spéciale a été ajustée en loi de finances rectificative pour 2019 pour prendre en compte l'annulation de crédits à hauteur de 571,4 M€ (en AE = CP) ainsi qu’une prévision de revenus tirés de la mise aux enchères de garanties d’origine inférieure à celle de la loi de finances initiale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -260,7 +253,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transition énergétique Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -286,7 +278,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transition énergétique Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -312,7 +303,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 764 -->
 
 # Soutien à la transition énergétique
 
@@ -328,7 +318,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Soutien à la transition énergétique Programme n° 764 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -359,7 +348,6 @@ Les effacements de consommation d’électricité représentent des moyens effic
 En outre ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables, en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe. Enfin, ils peuvent permettre des économies d’énergie, qui se traduisent par des baisses de factures, notamment pour les ménages.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 Soutien à la transition énergétique BILAN STRATÉGIQUE Programme n° 764 17 -->
 
 Des appels d’offres annuels sont organisés depuis le début de l'année 2018 pour développer les capacités d’effacement, conformément à la loi de transition énergétique pour la croissance verte. Un travail a été mené en 2019 en associant l’ensemble des parties prenantes institutionnelles (Administration, Agence de l’environnement et de la maîtrise de l’énergie, Commission de régulation de l’énergie, Réseau de transport d’électricité, Enedis) et sur la base d’une large consultation des acteurs pour construire un diagnostic partagé s'agissant des fondamentaux économiques de la filière et identifier les leviers, dans les mécanismes de marché comme dans les dispositifs de soutien à la filière, qui pourraient être utilisés pour sécuriser l’atteinte des objectifs de la programmation pluriannuelle de l'énergie.
 
@@ -374,7 +362,6 @@ Des appels d’offres annuels sont organisés depuis le début de l'année 2018 
 ### INDICATEUR 2.1 Volume de bio-méthane injecté
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien à la transition énergétique Programme n° 764 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -413,7 +400,6 @@ Concernant l’électricité renouvelable, la production de la filière hydrauli
 S’agissant du volume de biométhane injecté, il connaît une forte hausse en 2019 par rapport à 2018 (+73 %) à 1,235 TWh. Les résultats restent néanmoins légèrement inférieurs à la prévision actualisée (1,4 TWh).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 19 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -458,7 +444,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -495,7 +480,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien à la transition énergétique Programme n° 764 21 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -535,7 +519,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien à la transition énergétique Programme n° 764 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p022-t136 pages=22 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -546,7 +529,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -584,7 +566,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p024-t157 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -618,7 +599,6 @@ S’agissant du volume de biométhane injecté, il connaît une forte hausse en 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 25 -->
 
 Le calendrier de compensation des charges de service public de l’énergie prévu par le code de l’énergie, de mars N à février N + 1, implique que le dernier versement de la compensation au titre d’une année donnée est réalisé au début de l’année suivante. Le solde des compensations au titre des charges de 2018 a ainsi été versé aux opérateurs début 2019, tandis que celui au titre des charges de 2019 a été versé début 2020.
 
@@ -633,7 +613,6 @@ Les contrats de soutien, signés entre les opérateurs de service public de l’
 [^1]: 1 https://www.ecologique-solidaire.gouv.fr/comite-gestion-des-charges-service-public-lelectricite
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -674,7 +653,6 @@ Dans sa délibération du 12 juillet 2018, la Commission de régulation de l’�
 Les compensations versées aux opérateurs au titre du soutien aux énergies renouvelables ont été versées en prenant en compte l’évaluation des charges à compenser pour 2019 par la Commission de régulation de l’énergie dans le cadre de sa délibération du 12 juillet 2018, intégrant les actualisations de charges au titre des années 2017 et 2018 et s’élevant à 4 641 M€. En tenant compte des écarts de compensation antérieurs, des frais financiers associés aux compensations et d’un retraitement des charges négatives, le montant total à verser au titre de l’action 01 pour l’année 2019 s’élève à 4 626 M€. Sur ce montant, 3 609 M€ de charges ont été payées au cours de l’année budgétaire 2019, compte tenu du calendrier de versement de mars 2019 à février 2020 et de la prise en compte de l’actualisation à la baisse des charges au titre de 2019 et 2018 par la Commission de régulation de l’énergie dans sa délibération du 11 juillet 2019 pour ajuster les compensations versées en 2019 au plus près des charges réellement supportées par les opérateurs. Le solde de la compensation a été versé au début de l’année 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 27 -->
 
 Les études préalables à l’implantation de parcs d’éoliennes en mer, pour les projets au large de Dunkerque, de l’île d’Oléron et de la Normandie, ont été financées sur cette action en 2019 à hauteur de respectivement 3,7 M€ (AE) et 4,0 M€ (CP).
 
@@ -706,7 +684,6 @@ Cette dépense correspond au financement des appels d’offres prévus par l’a
 Le solde des charges prévisionnelles pour 2018, 1,5 M€, a été versé en février 2019 selon le calendrier prévu par le code de l'énergie. Dans sa délibération du 12 juillet 2018, la Commission de régulation de l’énergie avait évalué les charges à compenser pour 2019 à 64,1 M€. Conformément à cette délibération et au calendrier de versement, 58,76 M€ ont été payés au titre de ce soutien entre mars et décembre 2019 et le solde des charges pour 2019, 5,34 M€, a été versé en février 2020.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien à la transition énergétique Programme n° 764 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p028-t145 pages=28 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -740,7 +717,6 @@ Afin de favoriser l’injection de biométhane dans les réseaux de transport et
 Dans sa délibération du 12 juillet 2018, la Commission de régulation de l’énergie a évalué à partir des déclarations des opérateurs la production prévisionnelle de biométhane soutenue en 2019 à hauteur de 1,7 TWh, pour un surcoût de 132,1 M€ au titre de l’année 2019. En intégrant les réévaluations de charges au titre de 2017 et 2018 dans le cadre de la même délibération, et un retraitement des charges négatives, le montant des charges à compenser pour 2019 s’élevait à 94,9 M€. Dans le détail, et conformément au calendrier de versement prévu par le code de l’énergie, 7,04 M€ de charges prévisionnelles pour 2018 ont été payées en février 2019 et 87,0 M€ de charges prévisionnelles pour 2019 ont été réglées en 2019, le solde des charges à compenser pour 2019, 7,91 M€, ayant été versé en février 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Soutien à la transition énergétique Programme n° 764 29 -->
 
 <!-- tableau id=p029-t145 pages=29 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -778,7 +754,6 @@ Les crédits inscrits au titre du budget 2019 représentent un montant modeste l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PROGRAMME 765 -->
 
 # Engagements financiers liés à la transition énergétique
 
@@ -793,7 +768,6 @@ Les crédits inscrits au titre du budget 2019 représentent un montant modeste l
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Engagements financiers liés à la transition énergétique Programme n° 765 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -834,7 +808,6 @@ Le programme 765 retrace également deux autres dépenses :
 - les remboursements liés aux régimes d’exonération de l’ancienne contribution au service public de l’électricité : les entreprises consommant plus de 7 GWh pouvaient demander le remboursement de la contribution payée au-delà de 0,5 % de leur valeur ajoutée. Cette disposition s’appliquant aux consommations réalisées jusqu’au 31 décembre 2015, les consommateurs pouvaient effectuer des demandes de remboursements jusqu'en 2018, soumises à la validation de la Commission de régulation de l’énergie.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Engagements financiers liés à la transition énergétique BILAN STRATÉGIQUE Programme n° 765 33 -->
 
 ### Focus sur la réforme du financement des charges de service public de l’énergie
 
@@ -875,7 +848,6 @@ Certaines dépenses telles que le budget du Médiateur national de l’énergie,
 Concernant le compte d'affectation spéciale « Transition énergétique », 82 % des charges pour 2019 évaluées par la Commission de régulation de l’énergie ont été payées en 2019, le solde étant versé au début de l'année 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -912,7 +884,6 @@ Concernant le compte d'affectation spéciale « Transition énergétique », 82
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Engagements financiers liés à la transition énergétique Programme n° 765 35 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -957,7 +928,6 @@ Concernant le compte d'affectation spéciale « Transition énergétique », 82
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Engagements financiers liés à la transition énergétique Programme n° 765 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -979,7 +949,6 @@ Concernant le compte d'affectation spéciale « Transition énergétique », 82
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1013,7 +982,6 @@ Concernant le compte d'affectation spéciale « Transition énergétique », 82
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1047,12 +1015,10 @@ Concernant le compte d'affectation spéciale « Transition énergétique », 82
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 39 -->
 
 Les crédits du programme 765 ouverts en loi de finances initiale ont permis de payer l’intégralité de l’annuité de remboursement à EDF du déficit de compensation accumulé au 31 décembre 2015 par le dispositif avant réforme, soit 1 839 M€ de désendettement global, ainsi que des remboursements liés aux régimes d’exonération de l’ancienne contribution au service public de l’énergie à hauteur de 2,4 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Engagements financiers liés à la transition énergétique Programme n° 765 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1095,7 +1061,6 @@ Conformément à l’échéancier défini par l’arrêté du 13 mai 2016, puis 
 L’ancienne contribution au service public de l’électricité (CSPE) applicable jusqu’au 31 décembre 2015 prévoyait des plafonnements qui pouvaient donner lieu à des remboursements aux bénéficiaires jusqu’à 3 ans après l’exercice concerné. Le droit des consommateurs à demander un tel remboursement pour les consommations s’est ainsi éteint en 2018. Toutefois, les dernières demandes de remboursement n’ont pas encore toutes été traitées et le solde non exécuté fait l’objet d’un report de crédit.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Engagements financiers liés à la transition énergétique JUSTIFICATION AU PREMIER EURO Programme n° 765 41 -->
 
 <!-- tableau id=p041-t155 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

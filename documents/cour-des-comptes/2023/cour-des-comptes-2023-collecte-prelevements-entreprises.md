@@ -60,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III Étendre les usages de la déclaration sociale nominative et poursuivre les réorganisations de la collecte — p. 83
@@ -101,7 +100,6 @@ Sauf pour les rapports réalisés à la demande du Parlement ou du Gouvernement,
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le présent rapport est issu d’une enquête conduite sur le fondement de l’article L. 143-6 du code des juridictions financières qui permet à la Cour de mener des enquêtes thématiques.
 
@@ -142,7 +140,6 @@ Les formalités déclaratives des entreprises ont en revanche sensiblement évol
 [^2]: 2 Cour des comptes, Simplifier la collecte des prélèvements versés par les entreprises, rapport public thématique, juillet 2016. 3 Dans le rapport de 2016, 233 prélèvements avaient été recensés selon la même méthodologie.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Alors que la Cour avait constaté que l’organisation de la collecte des prélèvements était dispersée entre de nombreux organismes, imposant aux entreprises de nouer des liens avec un grand nombre d’interlocuteurs, le Gouvernement a affiché en 2018, dans le cadre du projet Action Publique 2022, l’objectif de centraliser la collecte au sein d’une agence unique de recouvrement. Au terme d’une réflexion approfondie, il a été décidé non pas l’unification complète du recouvrement fiscal et social, mais des regroupements de la collecte des prélèvements autour de la DGFiP dans la sphère fiscale et du réseau des Urssaf dans le secteur social, comme la Cour le proposait dans son rapport de 2016.
 
@@ -169,7 +166,6 @@ Dans les deux réseaux, le traitement des autres entreprises demeure de la respo
 Les coûts de gestion de la collecte ont évolué sur la période 2014-2021 de manière différente selon les réseaux : ils ont connu une baisse significative à la DGFIP (- 15,1 %) du fait de la réduction des effectifs, une légère baisse à la DGDDI (- 1,2 %) et une augmentation (de 4,4 %) pour le réseau des Urssaf hors intégration du RSI. Le taux d’intervention, défini comme le rapport des coûts de collecte au rendement des prélèvements, a connu une baisse tendancielle dans les trois réseaux (DGFiP, DGDDI, Urssaf). Les modalités de mesure des taux d’intervention devraient toutefois être ajustées au plus près des coûts et rendements effectifs. Afin de mieux rendre compte de l’efficience de la collecte, des indicateurs de coût de gestion moyen par contribuable et par cotisant, indépendants de l’évolution du rendement des prélèvements, devraient de surcroît être mis en place dans les deux réseaux de collecte.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Un accompagnement des entreprises à faire progresser
 
@@ -202,7 +198,6 @@ Le passage à un recouvrement à partir des données individuelles appelle des t
 Un autre enjeu concerne le transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés aujourd’hui assurée par des groupes privés de protection sociale pour le compte de l’Agirc-Arrco. Organisé par la LFSS pour 2020, reporté à plusieurs reprises jusqu’en 2024, ce projet a été retiré début 2023 par le Gouvernement dans la loi de financement rectificative de la sécurité sociale portant réforme des retraites. Toutefois, le 14 avril 2023, le Conseil constitutionnel a censuré pour des raisons de procédure les dispositions annulant le transfert. En l’état des règles de droit en vigueur, celui-ci reste prévu au 1er janvier 2024.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La Cour s’est exprimée à plusieurs reprises en faveur d’un tel transfert4. Le retrait souhaité par le Gouvernement dans le cadre du projet de loi de financement rectificative de la sécurité sociale pour 2023 laisserait sans solution le fait que les assiettes des cotisations déclarées par les entreprises à ce titre, soit environ trois points du PIB de prélèvements obligatoires, ne font toujours l’objet d’aucun contrôle malgré des dispositions législatives en ce sens jamais appliquées depuis 2007. Par ailleurs, les entreprises continueraient à avoir deux interlocuteurs distincts sans claire hiérarchisation des responsabilités, pour leur signaler et demander la correction d’erreurs de déclaration des salaires et des cotisations. Enfin, la duplication maintenue de certaines tâches entre les Urssaf et l’Agirc-Arrco réduirait les perspectives de gains d’efficience. À cette recommandation en faveur du transfert, la Cour a associé certaines conditions pour assurer l’exactitude du calcul des cotisations et des droits à retraite complémentaire, pour articuler les responsabilités et les modes opératoires des Urssaf et de l’Agirc-Arrco et sécuriser la future organisation par des tests à grande échelle.
 
@@ -247,7 +242,6 @@ Enfin, les axes de coopération mis en œuvre entre le réseau de la DGFiP et le
 \6. Mettre en place une instance interministérielle chargée d’assurer la gouvernance stratégique des données sociales, de leur déclaration jusqu’à leur utilisation pour les prélèvements fiscaux et sociaux et les droits et prestations sociales (ministère de la santé et de la prévention, ministère des comptes publics, ministère du travail, du plein emploi et de l’insertion).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### Renforcer l’organisation de la collecte autour de la DGFiP et des Urssaf
 
@@ -270,7 +264,6 @@ La Cour avait publié en juillet 2016 un rapport thématique sur la collecte des
 Depuis lors, des évolutions importantes sont intervenues : la généralisation en 2017 de la déclaration sociale nominative (DSN) à l’ensemble des entreprises du secteur privé employant des salariés ; la mise en œuvre en 2019 du prélèvement à la source de l’impôt sur le revenu des personnes physiques, dont les entreprises sont les collecteurs ; des décisions visant à regrouper à partir de 2018 la collecte de la plupart des prélèvements autour de deux réseaux, la DGFiP dans la sphère fiscale et les Urssaf dans la sphère sociale ; l’intégration en 2020 du régime social des indépendants (RSI) au sein du régime général de sécurité sociale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Compte tenu de ces évolutions, la Cour a souhaité examiner de nouveau la question de la collecte des prélèvements versés par les entreprises, sur un périmètre similaire à celui de 2016 : un champ large des prélèvements5 ; une analyse des différentes étapes de la collecte (formalités déclaratives, paiement, recouvrement, contrôles) ; une réflexion à la fois du point de vue des organismes de collecte (efficience, efficacité) et de celui des entreprises (notamment en termes d’obligations administratives). Toutefois, comme en 2016, la Cour n’a pas cherché à analyser les incidences des prélèvements versés par les entreprises sur l’emploi, la compétitivité ou la croissance économique, ni à s’interroger sur la pertinence de certains de ces prélèvements. Elle n’a pas non plus examiné les stratégies de contrôle en réponse à la fraude aux prélèvements fiscaux et sociaux.
 
@@ -307,7 +300,6 @@ Comme en 2016, la Cour a souhaité disposer d’une vision large - sans prétend
 [^6]: 6 En 2020, l’Insee a dénombré 4,53 millions d’entreprises (unités légales) dans les secteurs marchands non agricole et non financier, dont 4,15 millions de microentreprises, 283 800 PME (hors microentreprises), 65 700 entreprises de taille intermédiaire et 25 700 grandes entreprises (cf. Insee, Les entreprises en France, Insee références, édition 2022). S’y ajoutaient 416 100 exploitations agricoles et 206 400 unités légales dans le secteur financier.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### A - Une multiplicité de prélèvements
 
@@ -362,7 +354,6 @@ Les prélèvements sont assez similaires à ce qu’ils étaient en 2016, très 
 [^10]: 10 Dont les taxes intérieures sur la consommation finale d’électricité et sur la consommation de gaz naturel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Enfin, le recensement met en évidence la coexistence de deux ensembles de prélèvements d’un poids comparable : ceux qui relèvent des administrations fiscales (480 Md€) et ceux qui relèvent des organismes sociaux (477 Md€). Deux réseaux de collecte ont un rôle prépondérant : la DGFiP dans la sphère fiscale, l’Acoss dans la sphère sociale.
 
@@ -393,7 +384,6 @@ La mise en œuvre du régime de l’« assujetti unique » en matière de TVA (c
 [^11]: 11 Recommandations n° 1 et 2 (cf. l’annexe n° 2). 12 Rapport d’évaluation des politiques de sécurité sociale relatif au financement. 13 Le « code-type de personnel » (CTP) - qui peut concerner un prélèvement, une exonération de cotisation ou la réduction générale de cotisation - identifie des montants à déclarer selon de mêmes modalités de calcul pour chaque catégorie de salariés. Plus il y a de codes-types dans une déclaration, plus elle compte d’éléments différents à calculer, donc plus elle est complexe.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les rares indicateurs disponibles n’indiquent donc pas de réduction de la complexité des dispositions législatives et réglementaires.
 
@@ -428,7 +418,6 @@ Parmi les services proposés par le site « Net-Entreprises », placé sous la r
 [^14]: 14 La déclaration mensuelle comporte 553 données (selon le cahier technique 2022), alors que les employeurs devaient renseigner 800 rubriques pour la seule déclaration annuelle des données sociales unifiée (DADS-U).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Dressant un premier bilan en 201817, la Cour relevait néanmoins plusieurs axes d’amélioration visant à tirer profit des potentialités de simplification et de collecte de données à la source de la DSN. Depuis lors, une partie des évolutions recommandées par la Cour ont été prises en compte. En particulier, en 202218, les employeurs publics ont rejoint la DSN, portant à 28 millions le nombre de déclarations mensuelles émises. Ce basculement n’a toutefois pas été complet : près de 10 % des employeurs publics19 n’étaient pas encore passés dans le régime de la DSN au 1er janvier 2022 et devaient le faire au 1er janvier 202320.
 
@@ -453,7 +442,6 @@ Pour les entreprises du secteur privé, la retenue à la source appliquée aux s
 [^21]: 21 En termes de prélèvements fiscaux, la DSN est également le support de la déclaration à la DGFiP de la taxe sur les salaires ; par ailleurs, la DGFiP est, via la DSN, destinataire des éléments de rémunérations des salariés, qui servent notamment au pré-remplissage des déclarations de revenus (cf. l’arrêté du 9 février 2022 fixant les données de la DSN adressées aux administrations et organismes compétents). 22 Cour des comptes, La mise en œuvre du prélèvement à la source, observations définitives, janvier 2022. 23 Par défaut, l’administration fiscale transmet aux entreprises, pour chacun de leurs salariés, un taux de prélèvement à la source personnalisé, calculé sur la base de la dernière déclaration des revenus. Mais un salarié peut refuser la transmission de ce taux personnalisé à son employeur et demander que le prélèvement à la source soit calculé avec un taux non personnalisé, dépendant uniquement du montant de sa rémunération selon un barème fixé par l’administration.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En pratique, l’intégration du prélèvement à la source se traduit par l’ajout dans la DSN d’au plus cinq informations pour chaque salarié : le montant du prélèvement, le taux, le type de taux24, l’identifiant du taux25, le montant de la rémunération soumise au prélèvement.
 
@@ -486,7 +474,6 @@ La déclaration unifiée a amélioré la connaissance des revenus des non-salari
 [^26]: 26 Recommandation n° 19 du rapport précité de juillet 2016 (cf. l’annexe n° 2). 27 Concrètement, les travailleurs indépendants réalisent leur déclaration fiscale habituelle sur le site « impots.gouv.fr » et ils accèdent à leur déclaration de revenus qui est complétée d’un volet « social » spécifique. 28 Cour des comptes, La protection sociale des travailleurs indépendants à la suite de la suppression du RSI : des objectifs globalement atteints, de nouvelles évolutions à envisager, Ralfss 2022, chapitre X, octobre 2022. 29 9 035 répondants parmi 11 206 sollicités sur 300 000 destinataires du questionnaire. 30 97 000 artisans et commerçants taxés d’office en l’absence de déclaration de leur revenu 2020, contre 121 000 taxations d’office pour absence de déclaration des revenus 2019 en octobre 2020 (- 20 %) et 14 900 professionnels libéraux taxés d’office en l’absence de déclaration de leur revenu 2020, contre 26 800 taxations d’office pour absence de déclaration des revenus 2019 en octobre 2020 (- 44 %).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Cependant, le déploiement de ces nouvelles modalités déclaratives ne s’est pas accompagné d’un rapprochement des fichiers des cotisants et des contribuables entre DGFiP et Urssaf, permettant de détecter des cotisants ou contribuables non répertoriés. En outre, le calcul des cotisations et des contributions sociales demeure complexe et appelle des modifications s’agissant notamment de la définition de l’assiette31.
 
@@ -515,7 +502,6 @@ Au-delà des régimes simplifiés, et pour toutes les entreprises, le déploieme
 [^35]: 35 Le seuil dépend de la nature de l’activité : livraisons de biens, ventes à consommer sur place et prestations d'hébergement, 85 800 € ; autres prestations de services, 34 400 € ; activités spécifiques des avocats, auteurs et artistes-interprètes, 44 500 € ; autres activités des avocats, auteurs et artistes-interprètes, 18 300 €. 36 818 000 € pour les activités de commerce et de fourniture de logement (hôtels, chambres d'hôtes, gîtes ruraux, meublés de tourisme) ; 247 000 € pour les entreprises de prestation de services.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ## III - Un important mouvement de transferts de collecte vers la DGFiP et les Urssaf
 
@@ -550,7 +536,6 @@ Pour les premiers mouvements, l’ensemble des missions de gestion des taxes (é
 [^37]: 37 La taxe intérieure sur la consommation finale d’électricité́ (TICFE), la taxe intérieure de consommation sur le gaz naturel (TICGN) et la taxe intérieure de consommation sur les charbons, les houilles, les lignites et les cokes (TICC). 38 Le transfert de la collecte à la DGFiP (avec la généralisation de l’autoliquidation) concerne les entreprises et organismes publics redevables à la TVA en France. La DGDDI conserve la compétence pour le recouvrement de la TVA des non assujettis. 39 Seront transférées simultanément à la TICPE, la taxe spéciale de consommation (TSC) et la taxe incitative relative à l’utilisation d’énergie renouvelable dans le transport (TIRUERT).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 DGFiP les bases imposables et les taux de TVA pour pré-remplir les déclarations. Par ailleurs, les deux directions s’informent mutuellement des résultats de leurs contrôles (pour la DGDDI, sur les déclarations en douane ; pour la DGFiP, sur les déclarations de TVA).
 
@@ -583,7 +568,6 @@ Un nouvel élargissement des compétences des Urssaf a été organisé au-delà 
 [^44]: 44 Cette problématique concerne aussi la nouvelle taxe annuelle sur les engins maritimes de plaisance qui englobe deux taxes (le droit annuel de francisation et de navigation et le droit de passeport) transférées de la DGDDI à la direction générale des affaires maritimes, de la pêche et de l'aquaculture (DGAMP), relevant du ministère en charge de l’agriculture et de la pêche, d’un rendement total de 49 M€ en 2021. 45 Loi du 3 février 2008 relative à la réforme de l’organisation du service public de l’emploi. 46 Sur décision des branches professionnelles, la collecte des contributions conventionnelles pourrait être confiée aux Urssaf à compter de 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Compétences, le nouveau mode de collecte se serait traduit par une augmentation de 31 % du nombre d’entreprises contributrices et de 8 % du montant des contributions, soit 700 M€.
 
@@ -610,7 +594,6 @@ Toutefois, ces dispositions ont été rétablies par le Conseil constitutionnel 
 [^48]: 48 S’agissant d’employeurs publics et non d’entreprises, ce volet de la réforme n’est pas approfondi dans le cadre du présent rapport.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 2 - Des progrès en termes de simplification et d’efficacité du recouvrement
 
@@ -641,7 +624,6 @@ Alors que la Cour avait fait le constat en 2016 d’une dispersion de la collect
 Dans le domaine fiscal, les lois de finances pour 2019 et 2020 ont organisé le transfert par étapes de la plus grande part des missions fiscales de la Douane vers la DGFiP. Environ 30 Md€ de prélèvements ont été transférés à la fin de l’année 2021, dans un mouvement qui portera d’ici 2025 sur environ 80 Md€ au total. La Douane continue d’intervenir sur certaines étapes du recouvrement d’impôts transférés, s’agissant de la TVA à l’importation et, en 2024 et 2025, des contributions indirectes (droits sur les tabacs et alcools) ainsi que de la taxe intérieure de consommation sur les produits pétroliers. Ce processus, qu’il convient de mener à son terme, appelle une grande vigilance pour consolider la qualité du recouvrement et ne pas affecter le rendement de ces impôts et taxes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Dans la sphère sociale, la loi de financement de la sécurité sociale pour 2020 et d’autres textes ont poursuivi le mouvement d’unification du recouvrement auprès des Urssaf marqué, lors de la décennie précédente, par celui des contributions d’assurance chômage. En particulier, les Urssaf assument désormais la collecte des contributions légales à la formation professionnelle et à l’apprentissage et celle de certaines cotisations de régimes particuliers (Cnieg, Cipav, marins notamment) pour un total d’environ 15 Md€. En outre, l’intégration du régime social des indépendants au régime général a unifié la responsabilité de la collecte au sein des Urssaf (26,5 Md€ en 2019), menant ainsi à leur terme les rapprochements fonctionnels antérieurs entre les caisses du RSI et les Urssaf.
 
@@ -666,7 +648,6 @@ Les organismes de collecte des prélèvements ont continué à faire évoluer l�
 Les efforts d’efficience des réseaux de la DGFiP et des Urssaf se sont traduits par des évolutions, d’ampleur variable, du nombre de leurs implantations et de leurs effectifs (A). Les coûts de collecte, mesurés par les taux d’intervention, ont connu des évolutions à la baisse, là encore plus ou moins marquées selon les réseaux (B).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### A - Des réorganisations des réseaux territoriaux dans les deux sphères, des efforts d’efficience à poursuivre
 
@@ -709,7 +690,6 @@ Les entreprises ou leurs établissements dont les obligations déclaratives et d
 [^51]: 51 Voir sur le site de la DGFiP les critères de rattachement à la DGE. 52 Source : rapport annuel de performance 2021 de la mission Gestion des finances publiques.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le réseau des Urssaf est composé d’un organisme national, établissement public de l’État, l’agence centrale des organismes de sécurité sociale (Acoss), d’unions régionales de recouvrement (Urssaf) en France métropolitaine et d’organismes exerçant les missions de ces dernières dans les départements et régions d’outre-mer53. Ces différentes structures sont dotées de la personnalité morale.
 
@@ -752,7 +732,6 @@ Le réseau des SIE et SIP-SIE a connu depuis 2014 un resserrement significatif55
 [^55]: 55 Conformément à une recommandation formulée en 2016 par la Cour dans son RPT intitulé Simplifier la collecte des prélèvements versés par les entreprises - recommandation n° 9 (cf. l’annexe n° 2).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le déploiement par la DGFiP du projet de « nouveau réseau de proximité » (NRP), annoncé en 2019 et mis en œuvre à partir de 2020, a poursuivi le mouvement engagé de concentration des structures locales (SIP, SIE, trésoreries) avec, en contrepartie, le développement de nouvelles modalités d’accueil et d’accompagnement des particuliers et des collectivités locales56. Au terme de la mise en place du NRP, aujourd’hui fixée à fin 2025, le réseau de la DGFiP devrait compter 276 SIE et plus aucune structure mixte SIP-SIE.
 
@@ -781,7 +760,6 @@ Dans les trois réseaux, l’évolution des coûts de gestion est étroitement l
 [^59]: 59 En 2021, deux centres de contact ont été créés à Pau (pour servir les DDFiP de Gironde et de Haute-Garonne) et à Lons-le-Saunier (pour la DDFiP du Rhône). En 2022, deux autres centres ont été créés, à Morlaix (pour les DDFiP des Yvelines et du Val-de-Marne) et à Decazeville (pour la DDFiP des Bouches-du-Rhône).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 1 - Des réductions des coûts de gestion d’ampleur variable selon les réseaux
 
@@ -826,7 +804,6 @@ b) La DGDDI
 [^61]: 61 Les « dépenses complètes » de gestion de la fiscalité des professionnels étaient constituées des dépenses des actions « métier » 01 et 02 du programme 156, complétées de dépenses « support » (actions de conduite et de pilotage, de soutien et de services polyvalents) relevant du même programme ou d’autres programmes, notamment le programme 218 - Conduite et pilotage des politiques économiques et financières (programme « support » de la mission Gestion des finances publiques). 62 Pour en mesurer l’évolution à périmètre constant, les dépenses de l’action 05 sont considérées hors aides aux débitants de tabac (cf. l’annexe n° 7).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 401 ETP. Les transferts à la DGFiP de la collecte de taxes relevant précédemment de la DGDDI (cf. supra, dans le Chapitre I III -A -) ont contribué à la diminution des effectifs à hauteur de 122 ETP à la fin de l’année 202163. La part de la fiscalité des professionnels dans l’ensemble des dépenses et des effectifs de la DGDDI a légèrement diminué sur la période 2014-2021.
 
@@ -879,7 +856,6 @@ Contrairement à la DGFiP et à la DGDDI, pour lesquelles on ne dispose pas des 
 [^64]: 64 Les montants ici présentés sont ceux des charges de gestion courante présentées dans les comptes du réseau des Urssaf établis par l’Acoss. Ces charges sont exprimées selon les règles de la comptabilité générale en droits constatés : en particulier, elles incluent des dotations aux amortissements au titre des immobilisations, mais pas les dépenses d’investissement. Pour la DGFiP et la DGDDI, les dépenses de gestion, qui sont issues de la comptabilité budgétaire de l’État, correspondent aux sommes décaissées au cours de l’année. Elles comprennent les dépenses d’investissement payées au cours de l’année ; en revanche, elles n’intègrent pas de dotations aux amortissements. 65 Centres nationaux du chèque emploi service universel (Cesu) et de la prestation d’accueil du jeune enfant (centre Pajemploi) compétents pour les prélèvements sociaux des particuliers employeurs, unités spécialisées pour certains particuliers (travailleurs frontaliers en Suisse, bénéficiaires de la protection maladie universelle) et certaines missions de l’Acoss (centralisation des impôts et prélèvements sociaux collectés et transférés par la DGFiP ou d’autres organismes de sécurité sociale, gestion de la trésorerie et couverture des besoins d’emprunt des régimes de sécurité sociale).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 À périmètre constant66, les charges de gestion du réseau des Urssaf ont augmenté de 4,4 % sur la période 2014-2021 (+ 0,6 % en moyenne par an) et les charges de personnel de 3,1 % sur la même période (+ 0,4 % en moyenne par an). Sur cette même période, les effectifs totaux ont légèrement baissé, de 0,6 % (0,1 % en moyenne annuelle). Cette diminution a résulté de deux mouvements de sens contraire : une réduction des effectifs en CDI (dont le nombre est passé de 13 244 en 2014 à 12 658 en 2021, soit ‑ 586 emplois) et, à l’opposé, une augmentation presque continue des effectifs en CDD et en intérim (dont le nombre est passé de 326 en 2014 à 834 en 2021, soit + 508 emplois), en principe affectés à la réalisation de tâches temporaires.
 
@@ -908,7 +884,6 @@ En ce qui concerne la DGFiP, le taux d’intervention a continûment baissé de 
 [^68]: 68 Compte tenu du changement d’indicateur sur la période, cette évolution est estimée en chaînant les taux d’évolution annuelle calculés avec l’indicateur le plus récent disponible chaque année. 69 Dispositif d’aide aux entreprises mis en place durant la crise sanitaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 S’agissant de la DGDDI, le taux d’intervention est passé de 0,45 % en 201470 à 0,39 % en 2019 (-13 %). Il est remonté à 0,45 % en 2020, puis à 0,46 % en 2021. Sur l’ensemble de la période, les coûts de gestion ont donc été stables. Les variations du taux d’intervention s’expliquent par celles des recettes : elles ont continûment augmenté de 2014 à 2019, puis diminué en 2020 du fait de la crise sanitaire et en 2021 en raison du transfert à la DGFiP de la collecte de plusieurs taxes. Ainsi, la baisse du taux d’intervention ne traduit pas une efficience accrue de la collecte.
 
@@ -937,7 +912,6 @@ Cette correction a fait disparaître un biais à l’effet croissant au cours de
 72 Ces restitutions, enregistrées dans les dépenses de la mission Remboursements et dégrèvements, concernent notamment la TVA (63 Md€ pour des recettes brutes de 249,8 Md€ en 2021) et l’impôt sur les sociétés (28,2 Md€ pour des recettes brutes de 74,5 Md€ en 2021). 73 Cf. la version actualisée du REPSS 2022 publiée concomitamment au PLFSS 2023. 74 Recettes fiscales collectées par l’État et affectées au financement de la sécurité sociale (TVA, taxe sur les salaires, droits de consommation sur les tabacs notamment), recettes sociales collectées par l’État (CSG et CRDS sur les revenus du capital) et par des organismes de sécurité sociale (prélèvements sociaux sur les revenus de remplacement versés), compensation d’exonérations ciblées de cotisations par le budget de l’État, financement par l’État des prestations versées pour son compte, versements de la Caisse d’amortissement de la dette sociale (Cades) au titre de la reprise de déficits des branches du régime général de sécurité sociale et du fonds de solidarité vieillesse. 75 Les coûts de gestion sans lien avec la collecte effectuée par les Urssaf représentent une part minime du montant total des coûts de gestion du réseau des Urssaf. 76 Du fait notamment de l’affectation croissante de recettes de TVA, de l’augmentation de la prime d’activité et de l’AAH financées par le budget de l’État et des reprises de déficits en application de la loi du 7 août 2020 relative à la dette sociale et à l’autonomie.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 pas le montant net d’une partie des produits de gestion courante77 ; d’autre part, le montant des prélèvements sociaux figurant au dénominateur devrait être celui des encaissements, et non pas celui des produits comptables, qui ne sont pas recouvrés en totalité. Ces deux ajustements porteraient, pour 2021, le taux d’intervention à 41 centimes pour 100 euros, soit 0,41 %.
 
@@ -970,7 +944,6 @@ Elle est destinée au contribuable, particulier comme entreprise, qui, à jour d
 [^78]: 78 https://www.plus.transformation.gouv.fr/ 79 Lancé le 1er mars 2019 de manière autonome, le site « oups.fr » est, depuis la mise en service du site « Services Publics + » en janvier 2021, accessible via sa page d’accueil. 80 Une procédure analogue existe dans le champ social : dans le cadre d’un contrôle, si l’entreprise a commis une erreur de bonne foi, aucune majoration de retard ne sera appliquée si le redressement n’est pas supérieur au plafond de la sécurité sociale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 En dehors du cadre de la loi Essoc, mais dans le même esprit, le réseau des Urssaf a actualisé son offre de visite-conseil81 en 2019 et mis en place fin 2018 le contrôle à la demande, avec redressement éventuel, à l’initiative du cotisant.
 
@@ -1005,7 +978,6 @@ L’information des entreprises sur les prélèvements sociaux a été significa
 [^83]: 83 https://boss.gouv.fr, lancé le 8 mars 2021. 84 https://bofip.impots.gouv.fr.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Dès 2021, plus de 800 000 visites ont été enregistrées sur le site
 
@@ -1042,7 +1014,6 @@ La garantie fiscale peut être accordée à l’issue d’une vérification de c
 Appliquée dans plus de 18 400 dossiers en 2022 (contre 17 200 en 2021), cette procédure a permis de sécuriser les contribuables pour l’avenir, sans demande préalable de leur part, sur plus de 36 000 points fiscaux. La mise en œuvre de la garantie a toutefois été jugée frileuse par certaines entreprises, les vérificateurs hésitant à valider formellement certains points, par crainte de faire à tort jurisprudence pour l’avenir. La DGFiP a communiqué à nouveau auprès de son réseau pour favoriser une application plus sereine de ces dispositions, dont il conviendra de mesurer les effets.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 L’examen de conformité fiscale (ECF) est entré en vigueur en 202187. Il permet à une entreprise de s’assurer, auprès d’un tiers certificateur (souvent un expert-comptable), de la bonne application de la législation fiscale sur des points particuliers. En cas de contrôle donnant lieu à un redressement après un examen de conformité, l’entreprise n’est pas redevable de pénalités, ni d’intérêts de retard sur le point validé par l’ECF, mais uniquement d’une correction de l’impôt (si sa bonne foi n’est pas remise en cause).
 
@@ -1071,7 +1042,6 @@ Les rescrits dans la sphère sociale sont plus récents : ils ont été mis en p
 En matière de délais de réponse l’Urssaf dispose d’un délai unique de trois mois à la suite duquel, si elle n’a pas répondu, aucun redressement ne peut être fondé sur la législation qui s’appliquait à la situation exposée dans la demande.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Dans la sphère fiscale, le délai dont dispose l’administration dépend de la catégorie du rescrit (cf. l’annexe n° 9). Pour la catégorie « rescrit général »88, l’administration doit en principe répondre dans un délai de trois mois mais, en tout état de cause (y compris au-delà de ce délai), seule une réponse expresse de sa part l’engage. Pour les autres rescrits, l’absence de réponse dans le délai légal vaut accord tacite de l’administration. Ce délai est de trois mois pour les « rescrits spécifiques » et de six mois pour les rescrits en matière de mécénat.
 
@@ -1104,7 +1074,6 @@ Il ressort des premières évaluations conduites par les administrations90 que l
 [^89]: 89 Rapport 2022 du Médiateur de Bercy. 90 L’expérimentation doit faire l’objet, par chaque administration concernée, d’un bilan qui doit être transmis au Parlement au plus tard le 1er juin 2022 afin d’évaluer son incidence sur les délais administratifs (cf. article 5 du décret n° 2018-1019 du 21 novembre 2018). Ce document n’a pas été transmis à la Cour.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Par ailleurs, la mesure ne permet pas de garantir une meilleure sécurité juridique du fait de la crispation des parties, relevées par certains conseils, notamment à l’approche de l’échéance du délai de 270 jours. Par ailleurs, la DGFiP est déjà tenue à des limitations de délais91 et l’article 6 de la LFSS pour 2023 a généralisé la limitation à trois mois de la durée des contrôles pour les entreprises de 10 à 20 salariés92.
 
@@ -1133,7 +1102,6 @@ Plus largement, la personnalisation de la relation avec les entreprises a fait l
 [^95]: 95 Recommandation n° 5 (cf. l’annexe n° 2).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ##### 1 - Dans les Urssaf, une meilleure connaissance des besoins des cotisants
 
@@ -1164,7 +1132,6 @@ L’Acoss a en outre généralisé en 2020 des accueils physiques de proximité 
 [^99]: 99 Entre avril et mai 2022, la consultation a recueilli 1 276 952 votes de 120 000 visiteurs uniques, et plus de 10 000 propositions. 100 Cour des comptes, Bilan de la réforme de la protection sociale des travailleurs indépendants, Ralfss 2022, octobre 2022. 101 Dans 14 accueils sur 37 en 2021. L’Urssaf d’Alsace communique sur cette offre conjointe avec la DDFiP : Accueil commun TI - Urssaf.fr 102 Harmoniser les Échanges entre Les Partenaires au service des travailleurs indépendants.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ##### 2 - À la DGFiP, une spécialisation croissante des structures
 
@@ -1207,7 +1174,6 @@ Plusieurs résultats sont supérieurs aux objectifs conventionnels. Le taux d’
 [^105]: 105 Taux d'affiliation dans les délais, taux d’appels aboutis, taux de courriels traités dans les délais, taux de réclamations traitées dans les délais, taux de récupération des créances, taux de satisfaction des contacts et taux de satisfaction global.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Toutefois, entre 2018 et 2021, le taux global de satisfaction des cotisants est demeuré stable à 85,4 %, alors que la cible a progressé, passant de 85 à 88 % sur la même période. Il recouvre des populations hétérogènes - employeurs de salariés et particuliers employeurs - qui ont des caractéristiques distinctes et bénéficient d’offres de service différenciées. À cet égard, le taux de satisfaction des contacts (hors travailleurs indépendants)107 a baissé, passant de 79,6 % à 74 % (cible de 78 % en 2021).
 
@@ -1238,7 +1204,6 @@ Le contrat d’objectifs et de moyens prévoit également certains chantiers qui
 [^109]: 109 Rapport annuel de performances du programme 156 - Gestion fiscale et financière de l'État et du secteur public local pour l’année 2021 (mode de calcul de l’indicateur, page 15).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Enfin, la DGFiP diligente un sondage BVA110 annuel de mesure de la satisfaction des usagers, distinguant entre types d’usagers (y compris les tiers déclarants). Les éléments apportés par la première partie du sondage relèvent davantage de la mesure de l’activité (le nombre de contacts) que de celle de la qualité de service. La deuxième partie met en évidence une satisfaction élevée des entreprises (94 %) à l’égard du contact avec la DGFiP (par l’intermédiaire du site internet ou d’un agent). Dans le détail, plusieurs indicateurs s’inscrivent en-deçà de ce taux global, notamment en ce qui concerne la qualité de la réponse apportée à la demande : la capacité des agents à comprendre les besoins s’élève à 88 % et la rapidité de traitement de la demande à 84 %. Outre la simplification des démarches (58 %), les attentes d’amélioration des entreprises portent à 55 % sur l’apport d’une réponse plus claire et 54 % sur la réduction des délais de réponse et de traitement des dossiers. Le taux de satisfaction des professionnels à l’issue de leur rendez-vous dans le cadre de l’accueil personnalisé sur rendez-vous (APRDV), qui atteignait 73,4 % en 2021111, est moins élevé que celui des particuliers.
 
@@ -1263,7 +1228,6 @@ Les indicateurs de qualité de service devraient être revus et complétés afin
 [^114]: 114 DITP, Améliorer l’accueil téléphonique, guide pratique à destination des services publics, décembre 2019
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### ___________CONCLUSION ET RECOMMANDATIONS___________
 
@@ -1290,7 +1254,6 @@ Enfin, dans l’objectif d’améliorer la qualité de la relation avec les entr
 La mesure de la qualité de service soulève toutefois des interrogations liées à la rareté des objectifs ou à des cibles non atteintes. Par ailleurs, les indicateurs pour lesquels des objectifs sont fixés sont trop agrégés pour permettre d’apprécier de manière suffisamment précise la qualité du service rendu. Il conviendrait que les indicateurs de qualité de service soient revus et complétés. Ils devraient mieux informer sur les délais d’accès, les délais et la qualité des réponses des organismes de collecte et les réitérations de demandes des entreprises auprès de chacun des réseaux de collecte. Afin de faciliter les comparaisons entre les réseaux, les définitions des indicateurs qui ont des finalités communes devraient être harmonisées.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 La Cour formule les recommandations suivantes :
 
@@ -1315,7 +1278,6 @@ La Cour formule les recommandations suivantes :
 Afin d’améliorer la fiabilité des déclarations des entreprises, plusieurs évolutions ont vocation à être engagées ou poursuivies. Il s’agit en premier lieu de rendre encore plus fiables les données de la déclaration sociale nominative en mettant en place une homologation des logiciels de paie et en structurant le pilotage stratégique des données déclarées, utilisées de plus en plus pour le versement de prestations (I). Il s’agit ensuite d’engager un changement progressif de mode de collecte par les Urssaf, pour aller vers un recouvrement à partir des données individuelles en tirant pleinement partie de la déclaration sociale nominative (II). Au vu des coûts collectifs liés à l’abandon de cette opération, il convient de mettre en œuvre le transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés d’Agirc-Arrco (III). Enfin, il importe d’approfondir les rapprochements fonctionnels entre la DGFiP et les Urssaf, au bénéfice des entreprises comme des finances publiques (IV).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ## I - Fiabiliser les données de la déclaration sociale nominative, un enjeu pour la collecte des prélèvements et le versement des prestations
 
@@ -1350,7 +1312,6 @@ Ces évolutions soulignent l’enjeu de la fiabilité des déclarations de donn�
 [^118]: 118 Cour des comptes, Les prestations sociales versées en fonction des ressources de leurs bénéficiaires : simplifier pour mieux gérer, Ralfss 2022, octobre 2022.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 S’agissant des prestations contributives, dont l’attribution et le calcul sont fonction de périodes travaillées et cotisées (retraites, allocations chômage, indemnités journalières, pensions d’invalidité et rentes d’accidents du travail – maladies professionnelles), l’enjeu est double : il s’agit d’assurer l’exactitude des données de salaire brut par salarié déclarées par les employeurs dans la DSN qui sont prises en compte pour calculer ces prestations ; il s’agit aussi que les données de salaire brut déclarées par les employeurs au titre des cotisations exigibles coïncident avec celles retenues pour le calcul des prestations.
 
@@ -1379,7 +1340,6 @@ La relation du GIP-MDS avec les éditeurs s’inscrit dans l’esprit de la dém
 [^120]: 120 Prévu par l’article 2. VI du décret n° 2016-1567 du 21 novembre 2016 relatif à la généralisation de la déclaration sociale nominative, cet arrêté conjoint des ministres chargés de la sécurité sociale, de l'agriculture et du travail n’a jamais été pris. 121https://www.net-entreprises.fr/media/documentation/signataires-charte-editeurs.pdf, fichier mis à jour le 18 janvier 2023. 122 Le GIP-MDS publie chaque année une nouvelle version du cahier technique, qui entre en vigueur au 1er janvier suivant. Trois à six mois de délai sont laissés aux éditeurs pour s’y adapter.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 La labellisation ou certification obligatoire des versions des logiciels vendues par les éditeurs a été proposée par un rapport sénatorial du 21 juin 2022 sur l’unification du recouvrement social123, dans le double objectif de garantir la qualité des déclarations et d’éviter que la conformité aux dernières évolutions de la norme DSN ne fasse l’objet d’une tarification différenciée de plusieurs versions du même logiciel. Une évolution de cette nature a été examinée par l’Igas dans un rapport de juillet 2022124, qui a constaté l’importance et la complexité du chantier à engager, compte tenu de la fréquence d’évolution de la norme NEODeS.
 
@@ -1412,7 +1372,6 @@ L’installation d’une instance interministérielle ayant pour mission d’ins
 À l’occasion du déploiement de la déclaration sociale nominative, la collecte des prélèvements sociaux par les Urssaf est demeurée fondée sur des données agrégées des salariés d’un même établissement, alors même que la DSN permet d’individualiser pour chaque salarié, chaque mois, les montants de salaires et de prélèvements (A). Il conviendrait de transformer progressivement le mode de collecte des Urssaf en engageant les travaux nécessaires à un recouvrement à partir des données individuelles par salarié et, dans une première étape, en changeant d’échelle dans la fiabilisation des données agrégées et individuelles (B).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### A - Une collecte toujours assurée au niveau agrégé par établissement
 
@@ -1445,7 +1404,6 @@ D’une part, elle alourdit la charge déclarative des entreprises, ce qui peut 
 [^125]: 125 Le régime de la SNCF occasionne 25 CTP spécifiques, celui des marins 20, celui des artistes-auteurs 16, les notaires 14 et les IEG 12. Les spécificités de la réglementation des prélèvements sociaux applicable à certains territoires se traduisent par de nombreux CTP : Mayotte fait l’objet de 54 CTP particuliers, l’Alsace-Moselle de 15, Saint-Martin, Saint-Barthélémy, les zones de revitalisation rurale (ZRR) et les zones franches urbaines (ZFU) de cinq chacun. 126 Ces données sont retracées par un indicateur du rapport annuel d'évaluation des politiques de sécurité sociale (REPSS) relatif au financement de la sécurité sociale, au titre de l’objectif de simplification des procédures.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 D’autre part, elle suscite des distorsions entre données, les données agrégées par établissement n’étant pas nécessairement égales à la somme des données par salarié et réciproquement. Cinq années après la généralisation de la DSN à l’ensemble des entreprises, les données agrégées ne peuvent toujours pas être reconstituées à partir des données individuelles par salarié, la norme technique de la DSN n’ayant été que partiellement adaptée afin de permettre cette reconstitution.
 
@@ -1474,7 +1432,6 @@ Il pourrait s’accompagner soit d’un maintien de l’autoliquidation par les 
 [^128]: 128 Cour des comptes, La déclaration sociale nominative : une première étape réussie, une nouvelle impulsion nécessaire, Ralfss 2018, octobre 2018 ; Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis, Ralfss, octobre 2020.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Les données agrégées nécessaires à l’affectation des sommes dues aux organismes attributaires seraient reconstituées automatiquement à partir des données individuelles.
 
@@ -1515,7 +1472,6 @@ Six contrôles portent sur les données individuelles, tels que la cohérence en
 Huit contrôles de cohérence entre les données agrégées et individuelles visent à détecter les situations dans lesquelles l’une ou l’autre des données n’a pas été déclarée, et à vérifier la cohérence des assiettes plafonnées, contributions chômage, cotisations maladie et celle des exonérations apprentis. En janvier 2023, 32 nouveaux points de contrôle ont été activés et le déploiement de 32 autres, de complexité croissante, est prévu pour juillet 2023.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Les contrôles de cohérence des données déclaratives mis en œuvre depuis octobre 2022 par les Urssaf prennent place dans le cadre d’un référentiel commun de contrôles convenu avec l’Agirc-Arrco dans la perspective du transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés. Indépendamment des perspectives de ce transfert (voir III – infra), il importe que le réseau des Urssaf poursuive le déploiement des contrôles de cohérence des données, en portant une attention particulière aux contrôles des données individuelles et à la comparaison de ces dernières avec les données agrégées.
 
@@ -1546,7 +1502,6 @@ Initialement fixé au 1er janvier 2022, ce transfert a été reporté une premi�
 [^131]: 131 Cour des comptes, Simplifier la collecte des prélèvements versés par les entreprises, rapport public thématique, juillet 2016 ; Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis, Ralfss 2020, chapitre XI, octobre 2020. 132 Annoncé lors de la réunion de la Commission des comptes de la sécurité sociale du 27 septembre 2022, le transfert aurait concerné les grandes entreprises assujetties au versement en un lieu unique (VLU) le 1er janvier 2023 et les PME le 1er janvier 2024.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 L’annulation par le Conseil constitutionnel, pour des raisons de procédure, des dispositions de la loi de financement rectificative de la sécurité sociale supprimant les deux transferts précités a pour effet de maintenir en vigueur la base juridique et le calendrier du transfert aux Urssaf de la collecte des cotisations d’Agirc-Arrco. Au vu des coûts collectifs de l’absence d’un tel transfert, la Cour réitère sa recommandation de confier aux Urssaf la collecte des cotisations de retraite complémentaire des salariés dans des conditions sécurisées.
 
@@ -1581,7 +1536,6 @@ Au regard du montant net des redressements réalisés par les Urssaf en faveur d
 [^134]: 134 Les résultats des années suivantes ont été perturbés par la crise sanitaire.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Urssaf (contrôles comptables d’assiette et actions de lutte contre le travail non déclaré) a pour effet de minorer d’environ 300 M€ le montant annuel des créances émises par les organismes sociaux sur les entreprises.
 
@@ -1620,7 +1574,6 @@ Ce pourcentage peut apparaître faible par rapport au taux d’intervention des 
 En l’absence de transfert, plusieurs tâches restent dupliquées entre les Urssaf et l’Agirc-Arrco : création et radiation des cotisants ou modification d’une partie de leurs données d’identification, relances amiables des DSN manquantes et des paiements, contrôles de premier niveau sur les données déclarées, encaissements, régularisations, etc.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 #### B - Mettre en place une organisation cible commune aux Urssaf et à l’Agirc-Arrco
 
@@ -1655,7 +1608,6 @@ En vue du transfert de collecte, le référentiel commun des contrôles automati
 [^135]: 135 L’Agirc-Arrco indique que les déclarations en excédent sont, pour l’essentiel, des erreurs déclaratives sans impact sur les comptes de carrière des assurés. 136 Annexe 9 au PLFSS 2020, p. 53.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 Urssaf (sur les données agrégées, les données individuelles et la cohérence réciproque des deux catégories de données) et 97 contrôles du ressort d’Agirc-Arrco, sur les seules données individuelles.
 
@@ -1688,7 +1640,6 @@ Enfin, alors que les réponses apportées aux éditeurs de logiciels et aux entr
 La Cour recommande ainsi de mener à bien le transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés, dans le cadre d’une organisation cible associant l’Agirc-Arrco et garantissant la prise en compte des mêmes montants de salaires pour calculer les cotisations exigibles et les points de retraite complémentaire. Il permettrait de mettre fin à la grave anomalie que constitue l’absence de contrôle de l’assiette des cotisations Agirc-Arrco et d’appliquer les dispositions de l’article L. 243-7 du code de la sécurité sociale en les intégrant aux contrôles effectués par les Urssaf. Quel que soit le calendrier qui serait retenu pour ce transfert, les travaux engagés par l’Acoss, l’Agirc-Arrco et la direction de la sécurité sociale pour fiabiliser les déclarations et mettre en place des retours coordonnés vers les déclarants doivent être menés à leur terme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ## IV - Des rapprochements fonctionnels entre les réseaux de collecte fiscaux et sociaux à amplifier
 
@@ -1725,7 +1676,6 @@ Dans son rapport d’activité pour 2021, la DGFiP comptabilise près de 24 000 
 [^139]: 139 Urssaf, Banque de France et Direccte jusqu’en 2020.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Outil transversal, l’application « Signaux Faibles » gagnerait à être enrichie d’informations fiscales utiles qui n’y ont pas été intégrées à ce jour (déclarations de TVA pour détecter une baisse d’activité, non-paiement des dettes fiscales par exemple). Par ailleurs, les conditions de son extension aux entreprises de moins de 10 salariés seraient à examiner.
 
@@ -1760,7 +1710,6 @@ En avril 2022, le coût total de « Portail Pro » a été chiffré par la Direc
 [^141]: 141 Paiement de créances publiques, informations juridiques, taux et barèmes, calendrier des échéances. 142 Notamment la simulation du crédit impôt recherche innovation, du calcul d’acomptes de la TGAP, des cotisations sociales, de la réduction générale de cotisations etc.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 (Acoss, DGFiP et DGDDI) par le développement d’interfaces de programmation d'application (API).
 
@@ -1793,7 +1742,6 @@ Au vu des enjeux et des potentialités de cet outil, les travaux de développeme
 [^145]: 145 En application du décret n° 2022-1220 du 9 septembre 2022.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 #### C - Rapprocher les procédures de recouvrement entre les deux sphères
 
@@ -1830,7 +1778,6 @@ En outre, la loi de finances pour 2021150 a fixé des règles communes pour le r
 [^147]: 147 Selon l’Inspection générale des finances, « il questionne notamment le rôle des pôles de recouvrement spécialisé (PRS) qui sont pour le moment chargés du recouvrement des créances des professionnels et des particuliers ». Cf. Annexe 1 du bilan du contrat d’objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, septembre 2022. 148 Lorsque le projet a été lancé, sa durée était estimée à 69 mois et son coût total à 56,7 M€. Sa durée prévisionnelle a depuis lors été portée à 94 mois et son coût actualisé à 96,4 M€ dans le PAP 2023 du programme 156. 149 Article L. 274 du livre des procédures fiscales dans sa version en vigueur au 1er janvier 2022, modifié par l’article 160 de la loi de finances pour 2021. 150 Article 160 de la loi de finances pour 2021.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ##### 2 - La mise en place de conventions de mandat pour les débiteurs communs aux sphères fiscale et sociale : un projet ambitieux, des contraintes juridiques à lever
 
@@ -1871,7 +1818,6 @@ Dans la sphère fiscale, comme indiqué supra, la saisie administrative à tiers
 [^154]: 154 À titre d’illustration de cet enjeu, aucune procédure juridique ne fait obstacle à l’heure actuelle à ce qu’une entreprise faisant l’objet d’un redressement par l’Urssaf pour travail illégal perçoive un remboursement de crédit de TVA par la DGFiP, dont l’Urssaf n’aura d’ailleurs pas connaissance. 155 Article L. 162 du livre des procédures fiscales.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 L’OTD sociale présente des différences importantes avec la SATD fiscale. En premier lieu, elle ne peut être faite qu’avec un titre exécutoire définitif non frappé de recours157. Ainsi, sauf en cas de fraude sociale (voir infra), l’OTD ne peut être mise en œuvre qu’à la suite de l’échec successif de deux procédures (mise en demeure puis contrainte), alors que la SATD peut être notifiée dès l’échec de la seule mise en demeure dès lors que l’administration fiscale dispose d’un titre exécutoire. En outre, les SATD sont adressées en masse par la DGFiP, alors que les OTD ont un caractère exceptionnel en raison notamment de leur coût de gestion158.
 
@@ -1904,7 +1850,6 @@ Ces procédures demeurent toutefois très peu utilisées par les organismes du r
 [^160]: 160 Article L. 133-1 du code de la sécurité sociale. 161 Article L. 133-4-9 du code de la sécurité sociale. 162 Articles L. 211-1 à L. 211-5 du code des procédures civiles d’exécution. 163 Articles L. 8222-1 à L. 8222-5 code du travail. 164 Article 24 de la LFSS 2017. 165 Article 24 de la LFSS 2015. 166 Article L. 16-0 BA du livre des procédures fiscales.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 c) Des voies de rapprochement pour harmoniser les délais
 
@@ -1935,7 +1880,6 @@ Le renforcement des coopérations entre le réseau de la DGFiP et celui des Urss
 Alors que la convention d’objectifs et de gestion de l’Acoss pour les années 2018 à 2022 et le contrat d’objectifs et de moyens de la DGFiP pour les années 2020 à 2022 n’abordaient aucunement les coopérations avec l’autre réseau, il conviendrait pour l’avenir de reconnaître un caractère stratégique à leur développement dans le cadre d’un projet structuré.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ###### ___________CONCLUSION ET RECOMMANDATIONS___________
 
@@ -1966,7 +1910,6 @@ La Cour formule les recommandations suivantes :
 \7. mener à bien le transfert aux Urssaf de la collecte des cotisations de retraite complémentaire des salariés, dans le cadre d’une organisation cible associant l’Agirc-Arrco et garantissant la prise en compte des mêmes montants de salaires pour calculer les cotisations exigibles et les points de retraite complémentaire (ministère de la santé et de la prévention, Acoss, Agirc-Arrco) ;
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 \8. prolonger le mandat de la mission France Recouvrement, en le recentrant sur l’extension des fonctionnalités de « portailpro.gouv.fr » pour les entreprises et la mutualisation des informations relatives aux entreprises entre les administrations de collecte (ministère des comptes publics, ministère de la santé et de la prévention, Acoss) ;
 
@@ -1983,7 +1926,6 @@ Acoss ............ Agence centrale des organismes de sécurité sociale Agirc-Ar
 Association pour le régime de retraite complémentaire des salariés AGS .............. Assurance de garantie des salaires APL .............. Aide personnalisée au logement ASP .............. Agence de services et de paiement AT-MP ......... Accidents du travail – maladies professionnelles (branche de la sécurité sociale) BA ................ Bénéfices agricoles BIC ............... Bénéfices industriels et commerciaux BNC ............. Bénéfices non commerciaux Bofip ............ Bulletin officiel des finances publiques Boss .............. Bulletin officiel de la sécurité sociale C2S ............... Complémentaire santé solidaire Cavimac ....... Caisse d'assurance vieillesse, invalidité et maladie des cultes CCMSA ........ Caisse centrale de la mutualité sociale agricole CCSF ............ Commissions des chefs de services financiers Cesu .............. Chèque emploi service universel Cipav ............ Caisse interprofessionnelle de prévoyance et d’assurance vieillesse CGI ............... Code général des impôts Ciri ............... Comité interministériel de restructuration industrielle CJUE ............ Cour de justice de l’Union européenne Cnaf .............. Caisse nationale des allocations familiales Cnieg ............ Caisse nationale des industries électriques et gazières CNRACL ..... Caisse nationale de retraite des agents des collectivités locales CODEFI ....... Comité départemental d'examen des problèmes de financement des entreprises COG ............. Convention d’objectifs et de gestion COM ............ Contrat d’objectifs et de moyens CPSTI ........... Conseil de la protection sociale des travailleurs indépendants CRDS ........... Contribution au remboursement de la dette sociale CRM ............. Compte-rendu métier (DSN)
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 CRPCEN ...... Caisse de retraite et de prévoyance des clercs et employés de notaire CSG .............. Contribution sociale généralisée CTP .............. Code type personnel DA ................ Données agrégées (dans la DSN) DADS-U....... Déclaration annuelle des données sociales unifiée DDFiP .......... Direction départementale des finances publiques DFSU ........... Déclaration fiscale et sociale unifiée DGDDI ......... Direction générale des douanes et droits indirects DGE ............. Direction des grandes entreprises (service à compétence nationale de la DGFiP) DGEFP ......... Délégation générale à l’emploi et à la formation professionnelle DGFiP .......... Direction générale des finances publiques DI ................. Données individuelles (dans la DSN) Dinum .......... Direction interministérielle du numérique DITP ............. Direction interministérielle de la transformation publique DREETS....... Directions régionales de l'économie, de l'emploi, du travail et des solidarités DRFiP .......... Direction régionale des finances publiques DRM ............ Dispositif ressources mensuelles DSN .............. Déclaration sociale nominative DSS .............. Direction de la sécurité sociale Enim ............. Établissement national des invalides de la marine Erafp ............. Établissement de retraite additionnelle de la fonction publique Essoc ............ (loi pour un) État au service d’une société de confiance ETI ............... Entreprise de taille intermédiaire ETP .............. Équivalent temps plein ETPMA ........ Équivalent temps plein en moyenne annuelle ETPT ............ Équivalent temps plein travaillé FTAP ............ Fonds pour la transformation de l'action publique GIE ............... Groupement d’intérêt économique GIP-MDS ..... Groupement d’intérêt public Modernisation des données sociales GPS .............. Groupe paritaire de protection sociale Igas ............... Inspection générale des affaires sociales IGF ............... Inspection générale des finances IRC ............... Institution de retraite complémentaire Ircantec ......... Institution de retraite complémentaire des agents non titulaires
 
@@ -2015,7 +1957,6 @@ IS .................. Impôt sur les sociétés LFSS ............ Loi de finance
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ### Annexe n° 1 : liste des prélèvements
 
@@ -2100,7 +2041,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 <!-- p. 131 -->
 
@@ -2151,7 +2091,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 <!-- p. 133 -->
 
@@ -2193,7 +2132,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -2259,7 +2197,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 <!-- p. 137 -->
 
@@ -2321,7 +2258,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 <!-- p. 139 -->
 
@@ -2365,7 +2301,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Source : Cour des comptes
 
@@ -2418,7 +2353,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 <!-- p. 143 -->
 
@@ -2441,7 +2375,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 <!-- tableau id=p144-t223 pages=144 -->
 - **Titre** : Annexe n° 2 : les suites des recommandations du rapport de la Cour de juillet 2016
@@ -2497,7 +2430,6 @@ Non mise en œuvre. Fusion Urssaf Haute et Basse-Normandie au 1er janvier 2022. 
 Devenue sans objet.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 <!-- tableau id=p146-t176 pages=146 -->
 | Recommandations |
@@ -2547,7 +2479,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ### Annexe n° 3 : l’assujettissement unique à la TVA
 
@@ -2580,7 +2511,6 @@ Cette obligation nouvelle poursuit plusieurs objectifs :
 [^174]: 174 « Les factures des transactions entre assujettis à la taxe sur la valeur ajoutée sont émises sous forme électronique et les données y figurant sont transmises à l’administration pour leur exploitation à des fins, notamment, de modernisation de la collecte et des modalités de contrôle de la taxe sur la valeur ajoutée ». Le projet est également inscrit dans le contrat d’objectifs et de moyens de la DGFIP (Chantier 11-2 dans le cadre de l’objectif 11 « dématérialiser 100% des démarches usagers »).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 L’ « e-reporting » est essentiel à l’administration afin de reconstituer la situation d’une entreprise en matière de TVA et donc de mieux connaître l’ensemble des revenus à soumettre à TVA afin de prévenir les risques de fraude : les transactions avec les opérateurs étrangers (notamment dans le cadre de la lutte contre la « fraude au carrousel »), les données concernant les transactions vers les particuliers (B2C), ainsi que le statut de paiement des factures afin de connaître la date d’exigibilité et de déductibilité.
 
@@ -2611,7 +2541,6 @@ Un rapport d’étape remis en décembre 2018 rappelait l’organisation fractio
 [^179]: 179 Intervention du ministre de l'action et des comptes publics - 11 juillet 2018. 180 Lorsque cette mission lui a été confiée, M. Alexandre Gardette était directeur de la direction nationale des vérifications de situations fiscales (DNVSF).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 À la suite d’une seconde lettre de mission des ministres (avril 2019), le rapport final de juin 2019 invitait à prolonger le transfert d’activités de collecte au sein de chacune des sphères fiscale et sociale, d’une part, et à créer une mission interministérielle qui porterait la construction d’un portail commun du recouvrement, d’autre part.
 
@@ -2655,7 +2584,6 @@ Les tableaux ci-dessous présentent les transferts de collecte récents ou à ve
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 [^183]: 183 La DGDDI est chargée de constater l’exactitude des éléments déclarés sur la déclaration d’importation et entrant dans la base d’imposition de la TVAI. Elle ne contrôle plus si le taux de TVAI sélectionné par l’opérateur est correct, et n’est plus compétente pour se prononcer sur le bien-fondé des exonérations.
 
@@ -2674,7 +2602,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 <!-- tableau id=p156-t198 pages=156 -->
 - **Titre** : Tableau n° 10 : transferts réalisés dans la sphère sociale
@@ -2716,7 +2643,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ### Annexe n° 7 : les coûts de gestion de la fiscalité des professionnels à la DGFiP et à la DGDDI
 
@@ -2769,7 +2695,6 @@ ANNEXES
 *Actions « 01 – Fiscalité des grandes entreprises » et « 02 – Fiscalité des PME » Source : Cour des comptes, à partir des rapports annuels de performance 2014 à 2021 de la mission Gestion des finances publiques
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : dépenses et effectifs de la DGDDI (programme 302)
 
@@ -2835,7 +2760,6 @@ Le premier axe porte sur l’accompagnement des entreprises en difficulté ou qu
 Le deuxième axe concerne la mutualisation des actions entre les deux réseaux. Au-delà de la signature des conventions entre les organismes au niveau local, les mutualisations visent en particulier le recouvrement forcé, la gestion des procédures collectives, la mise en place de conventions de mandat.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Le troisième axe vise le partage des informations autour des contrôles, avec en particulier l’ouverture de bases de données aux agents de l’autre réseau, et des échanges sur la programmation ou les résultats des contrôles.
 
@@ -2884,7 +2808,6 @@ ANNEXES
 [^184]: 184 Exprès : l’administration doit en principe se prononcer dans le délai prévu et, en tout état de cause, seule une réponse expresse de sa part l’engage. Tacite : l’absence de réponse de l’administration dans le délai prévu vaut accord.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 <!-- tableau id=p164-t210 pages=164 -->
 - **Titre** : Tableau n° 17 : délais de traitements des demandes de rescrits généraux par les services centraux de la DGFiP
@@ -2919,7 +2842,6 @@ Par ailleurs, la loi n° 2018-898 du 23 octobre 2018 relative à la lutte contre
 [^185]: 185 Comme les listes JEI et ZFU, les charges non justifiées selon l’article 39-1 du CGI. 186 De tels échanges étaient déjà possibles au sein de la sphère fiscale. Le livre des procédures fiscales prévoit en effet un droit d’échange spontané d’information entre la DGDDI et la DGFiP, non soumis à l’exigence d’une demande préalable et s’étendant à l’ensemble des documents et renseignements détenus ou recueillis dans le cadre de l’ensemble de leurs missions respectives. À ce titre, la DGDDI a accès à un grand nombre d’applications de la DGFiP. 187 Comptes bancaires ouverts dans un établissement financier en France et, à compter de 2023, dans la zone SEPA. 188 Contrats d’assurance-vie. 189 Données relatives au patrimoine immobilier. 190 Transactions immobilières. 191 Ce dernier retrace l’ensemble des bénéficiaires de droits et de prestations sociales et les prestations sociales qui leur sont versées.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 La DGFiP transmet par ailleurs aux Urssaf des informations susceptibles de les intéresser192 : en 2021, 3 222 opérations de contrôle fiscal externe ont donné lieu à l’envoi d’un bulletin de recoupement.
 

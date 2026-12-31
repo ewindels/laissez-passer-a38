@@ -48,7 +48,6 @@ Assemblée nationale : 1re lecture : 2619, 2633 et T. 274.
 2e lecture : 2805.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 SOMMAIRE
 
@@ -69,7 +68,6 @@ ___
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # AVANT-PROPOS
 
@@ -88,7 +86,6 @@ EN PROGRESSION ET COÛTEUX POUR LE RÉGIME D’ASSURANCE CHÔMAGE
 du 11 janvier 2008 sur la modernisation du marché du travail, qui a été transposé par la loi n° 2008 596 du 25 juin 2008 portant modernisation du marché du travail. (3) Dares, « Les ruptures conventionnelles », janvier 2026.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 travail permettant d’organiser des séparations amiables dans un cadre juridique sécurisé.
 
@@ -105,7 +102,6 @@ STRICTEMENT L’AVENANT DU 25 FÉVRIER 2026 CONCLU PAR LES PARTENAIRES SOCIAUX
 - L’article unique du présent projet de loi vise à pourvoir la base légale nécessaire à l’agrément de l’avenant conclu entre les partenaires sociaux le 25 février 2026. Ledit accord prévoit l’instauration de durées maximales d’indemnisation spécifiques pour les demandeurs d’emploi ayant conclu une rupture conventionnelle individuelle. La mesure prévue par les partenaires sociaux réduit plus précisément la durée d’indemnisation de droit commun à quinze mois pour les allocataires âgés de moins de 55 ans (contre 18 mois pour les autres modes de rupture), et à 20,5 mois pour les allocataires âgés de 55 ans et (1) Analyses de l’Unedic, « Panorama statistique sur les ruptures conventionnelles », février 2026. (2) Voir plusieurs études : Dares, « Les salariés ayant signé une rupture conventionnelle : une pluralité de motifs conduit à la rupture de contrat », octobre 2013 ; « CDD, CDI : comment évoluent les embauches et les ruptures depuis 25 ans ? », juin 2018 ; Pauline Carry, Adrien Mangold et Benjamin Schoefer, « Rupture conventionnelle et licenciement : conflit ou coopération ? », notes de l’Institut des politiques publiques n° 117, novembre 2025. (3) Unedic, ibid.
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 plus (contre 22,5 mois pour les demandeurs d’emploi âgés de 55 à 56 ans et 27 mois pour ceux âgés de 57 ans et plus).
 
@@ -124,7 +120,6 @@ Le Conseil d’État, dans son avis sur le projet de loi (3), a estimé qu’une
 (1) Les effets sur l’emploi sont évalués, d’après l’étude d’impact du projet de loi, entre 12 000 et 15 000 retours à l’emploi supplémentaires. (2) D’après l’étude d’impact du présent projet de loi. (3) Avis n° 410688 du Conseil d’État délibéré le 19 mars 2026.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # COMMENTAIRE DE L’ARTICLE UNIQUE
 
@@ -149,7 +144,6 @@ Bien qu’elle ne soit pas constitutive d’une privation d’emploi dite involo
 (1) Décret d’application n° 2008-715 du 18 juillet 2008 portant diverses mesures relatives à la modernisation du marché du travail. (2) Article L. 1237-11 du code du travail. (3) Voir également le paragraphe 3 de l’article 2 du règlement général de la convention d’assurance chômage du 15 novembre 2024.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 - En 2024, 19 % des ouvertures de droits à l’allocation d’aide au retour à l’emploi ont eu lieu à la suite d’une rupture conventionnelle individuelle, part en progression depuis 2008.
 
@@ -168,7 +162,6 @@ Les durées maximales d’indemnisation fixées par le règlement général de l
 (1) Analyses de l’Unedic, « Panorama statistique sur les ruptures conventionnelles », février 2026.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 La contracyclicité amène, sur le fondement de l’article L. 5422-2-2 du code du travail, à faire varier la durée des droits à l’allocation chômage en tenant compte d’indicateurs conjoncturels sur l’emploi et le fonctionnement du marché du travail. Ce coefficient, égal à 0,75, est systématiquement appliqué à la période de référence dite d’affiliation.
 
@@ -191,7 +184,6 @@ A.  LES DISPOSITIONS DU PROJET DE LOI INITIAL
 (1) Avis n° 410688 du Conseil d’État précité.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 En outre-mer, hors Mayotte, la durée maximale d’indemnisation serait respectivement portée à 20 mois (contre 24) pour les moins de 55 ans et 30 mois pour les plus de 55 ans (contre 30 mois entre 55 et 57 ans et 36 mois pour les plus de 57 ans).
 
@@ -220,7 +212,6 @@ La commission des affaires sociales de l’Assemblée nationale a adopté l’ar
 2026/deuxieme-seance-du-jeudi-16-avril-2026#4066965.
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # TRAVAUX DE LA COMMISSION
 
@@ -237,7 +228,6 @@ Cette dynamique s’accompagne d’une sollicitation accrue du régime d’assur
 (1) https://assnat.fr/ZHQBdH
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 Ce poids relatif plus important de la RCI s’explique par les caractéristiques spécifiques des allocataires concernés : ceux qui y ont recours présentent des profils plus jeunes, qualifiés et des trajectoires professionnelles plus stables. Ils perçoivent des indemnités journalières plus élevées et disposent de droits plus longs que la moyenne des demandeurs d’emploi. Ces analyses suggèrent que ces publics bénéficient, en moyenne, de chances objectives plus favorables de retrouver une activité professionnelle plus rapidement.
 
@@ -248,7 +238,6 @@ Compte tenu de ces analyses, les partenaires sociaux ont fait le choix d’ajust
 L’avenant négocié par les partenaires sociaux prévoit de réduire la durée maximale de versement des allocations à la suite d’une RCI à quinze mois pour les moins de 55 ans contre dix-huit mois dans le régime de droit commun, après application du coefficient de contracyclicité. Pour les demandeurs d’emploi âgés de 55 ans et plus, le plafond est fixé à vingt mois et demi, contre vingt-deux mois et demi à vingt-sept mois, selon l’âge, pour les autres modes de rupture. Le dispositif ne fait pas l’économie d’une nécessaire prise en compte des situations spécifiques et des publics les plus vulnérables. Des garanties essentielles ont été préservées, notamment pour les territoires d’outre-mer dans lesquels les durées resteront plus protectrices : vingt mois pour les moins de 55 ans et trente mois au-delà. S’agissant des seniors, une clause de sauvegarde a été instaurée, afin de ne pas fragiliser les profils les plus éloignés de l’emploi : dès le douzième mois d’indemnisation, un examen de situation réalisé par France Travail permettra d’évaluer le projet professionnel de l’allocataire et de prolonger sa durée d’indemnisation en l’alignant sur le droit commun si des difficultés de réinsertion sont constatées.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Trois impératifs doivent donc guider notre vote de ce jour. D’abord, la cohérence juridique et le respect du dialogue social : il s’agit de traduire fidèlement un compromis équilibré, fruit de notre démocratie sociale. Ensuite, la responsabilité budgétaire : d’après l’étude d’impact du projet de loi, la mesure permettra, en régime de croisière, de réaliser entre 600 et 800 millions d’euros d’économies annuelles dès 2029 et de sécuriser ainsi la trajectoire financière du régime d’assurance chômage. Enfin, l’équité sociale et l’efficacité : le fait de renforcer les incitations au retour à l’activité devrait se traduire par 12 000 à 15 000 reprises d’emploi supplémentaires.
 
@@ -263,7 +252,6 @@ Vous avez eu raison de souligner l’importance de la soutenabilité du régime 
 J’en viens plus précisément aux ruptures conventionnelles, en particulier les RCI, dont le nombre a littéralement explosé dans notre pays – 63 % de plus au cours des dix dernières années –, ce qui perturbe le marché du travail, la capacité des entreprises à embaucher, la pérennisation et la qualité des emplois concernés. Dans le cadre des travaux de la mission « flash » consacrée aux chiffres du chômage, dont j’ai été l’un des rapporteurs, nous avons tenu à organiser une table ronde réunissant des économistes, tels que M. Stéphane Carcillo de l’Organisation de coopération et de développement économiques, M. Pierre Cahuc de l’Institut d’études politiques de Paris ou M. Bertrand Martinot de l’Institut Montaigne. Tous ont souligné que la surutilisation des ruptures conventionnelles et des contrats courts par les employeurs perturbait la bonne santé du marché du travail, la pérennisation et la qualité des emplois.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 C’est pourquoi notre groupe considère que l’accord trouvé grâce à la démocratie sociale constitue déjà une avancée pour agir et réformer l’assurance chômage. Respectons-le.
 
@@ -282,7 +270,6 @@ Mme Ségolène Amiot (LFI-NFP). Par ce projet de loi, le Gouvernement s’attaqu
 En première lecture, l’Assemblée nationale a rejeté ce texte qui ne traduit ni une demande syndicale ni une demande patronale. En effet, la majorité des organisations étaient en réalité opposées à une réduction des droits au chômage pour les 55 ans et plus. Ensuite, les négociations se sont fondées sur un document erroné de l’Institut des politiques publiques présentant le recours à une rupture conventionnelle comme une fraude à la démission. D’ailleurs, cette note a été critiquée en interne, par exemple par Tom Breda. Enfin, la CGT et la CFE-CGC rejettent le texte en bloc, et pour cause : il fait des économies injustes sur le dos des personnes privées d’emploi, alors qu’elles ont cotisé, et ce alors que l’Unedic n’est pas endetté – l’État a d’ailleurs bénéficié de ses excédents de 2023 à 2026, à hauteur de 4 milliards d’euros encore cette année. Mais voilà que, face à un léger déficit survenu l’année dernière, le Gouvernement exige de nouvelles économies de 400 à 900 millions par an sur le dos des chômeurs.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Il s’agit d’un nouveau passage en force. La démocratie sociale a été, une fois de plus, atomisée par Emmanuel Macron, dans un pays qui compte déjà plus de 15 millions de pauvres. Le groupe La France insoumise votera résolument contre.
 
@@ -297,7 +284,6 @@ Mme Justine Gruet (DR). Ce texte pose une question de bon sens : notre système 
 Soyons clairs : les ruptures conventionnelles sont utiles. Depuis leur création en 2008, elles ont apporté de la souplesse au marché du travail, sécurisé des séparations entre employeurs et salariés et permis d’éviter de nombreux contentieux prud’homaux. Dans les petites et moyennes entreprises, elles sont devenues un outil de gestion essentiel.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 Toutefois, les chiffres montrent aussi une dérive que nous ne pouvons plus ignorer. En 2024, plus de 515 000 ruptures conventionnelles ont été signées. Elles représentent désormais près d’un allocataire sur cinq à l’assurance chômage et ont coûté 9,4 milliards d’euros en une seule année, soit plus d’un quart des dépenses totales d’indemnisation.
 
@@ -316,7 +302,6 @@ La première, c’est que l’adoption de ce projet de loi permettrait de respec
 Deuxièmement, sur le fond, j’entends dire que les ruptures conventionnelles permettraient de sécuriser les séparations à l’amiable. Mais le rapport de force entre les employeurs et les salariés est asymétrique, puisque ces derniers sont dans une situation de subordination totale. La prétendue sécurisation bénéficie donc bien davantage aux employeurs qu’aux travailleuses et aux travailleurs : le dispositif est avantageux pour les patrons, qui peuvent ainsi se séparer d’un salarié sans motif de licenciement, sans préavis imposé, avec un risque de contentieux moindre et un coût souvent inférieur à celui d’un licenciement économique.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 En outre, dans la grande majorité des cas, les ruptures conventionnelles mettent fin à une situation conflictuelle : ce ne sont pas des démissions déguisées, mais des ruptures de contrat subies.
 
@@ -331,7 +316,6 @@ Respectueux de la démocratie sociale et du dialogue qu’elle ouvre, cet avenan
 Néanmoins, nous serons attentifs, dans les mois qui suivront l’entrée en vigueur du texte, à ce que la réduction de la durée d’indemnisation ne fragilise pas indûment des salariés qui ont eu recours à la rupture conventionnelle de bonne foi, souvent après de longues carrières. Nous serons également vigilants quant aux effets potentiels de la réforme sur les comportements des employeurs, afin qu’elle n’encourage pas des usages détournés du dispositif.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 Ce projet de loi étant indispensable à la soutenabilité de notre modèle social, actuellement en difficulté, le groupe Les Démocrates le soutiendra.
 
@@ -350,7 +334,6 @@ Vous ne pouvez pas, chers collègues de gauche, avoir une conception à géomét
 Le groupe Horizons & Indépendants soutiendra donc pleinement ce texte et espère son adoption conforme en deuxième lecture.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 M. Stéphane Viry (LIOT). Notre commission examine pour la deuxième fois le projet de loi transposant l’avenant au protocole relatif à l’assurance chômage signé le 23 mars dernier par plusieurs organisations patronales et syndicales.
 
@@ -367,7 +350,6 @@ M. Yannick Monnet (GDR). Les raisons de s’opposer au projet de loi sont multip
 En outre, alors que le taux de chômage dépasse de nouveau les 8 %, cette modulation frappe durement les salariés, en particulier les plus âgés, et risque d’aggraver leur situation, pourtant déjà très difficile. L’adoption du projet de loi entraînera une augmentation du nombre de personnes âgées de plus de 55 ans n’étant ni en emploi, ni à la retraite, ni indemnisées et créera une trappe à déqualification, comme le dénonce notamment la CFE-CGC.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Par ailleurs, la rupture conventionnelle implique deux parties prenantes. Pourtant, le comportement des employeurs et leur gestion flexible des effectifs ne sont absolument pas remis en question. De ce point de vue, le projet de loi redéfinit la rupture conventionnelle en accroissant sensiblement le pouvoir de l’employeur sur le salarié, ce dernier étant désormais sanctionné s’il recourt à une rupture conventionnelle ou s’il la subit.
 
@@ -386,7 +368,6 @@ Quant aux trajectoires des personnes et à leur retour à l’emploi, la plupart
 Au fond, c’est un accord gagnant-gagnant qu’il nous est proposé de transposer, puisque le retour à l’emploi bénéficiera à la fois aux recettes de la sécurité sociale et aux droits – notamment à la retraite – des salariés. À la veille d’échéances budgétaires importantes, nous nous devons d’enclencher ce cercle vertueux. Je vous appelle donc à soutenir ce projet de loi.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Article unique : Permettre la modulation de la durée d’indemnisation au titre de l’assurance chômage selon le mode de rupture du contrat de travail
 
@@ -405,7 +386,6 @@ Celui de la CFTC du 2 mars montre son enthousiasme : « Face aux exigences budg�
 Collègues, je vais vous révéler un secret : nous sommes des députés, et non des négociateurs paritaires. Les négociateurs négocient au mieux, dans un cadre donné ; les députés sont là pour modifier le cadre de la négociation. C’est pourquoi nous voulons refuser ce texte : s’il est rejeté, la lettre de cadrage du Gouvernement sera supprimée et la négociation ne pourra en être que meilleure.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Je ne dois d’ailleurs pas être le seul à le penser, puisque, le 16 avril, lorsque l’hémicycle a rejeté le texte, les députés de droite étaient cachés : seuls neuf macronistes et un député DR – vous, monsieur Bazin – étaient présents. L’enthousiasme des parlementaires ne semble donc pas si évident.
 
@@ -426,7 +406,6 @@ Je ne comprends pas cette obsession à vouloir réduire des droits et cet acharn
 Je vous souhaite de ne jamais être au chômage passé 55 ans. Lorsque l’on raccourcit les durées d’indemnisation, on réduit les droits et on fait peser une pression supplémentaire sur les plus fragiles sur le marché de l’emploi. Pour nous, c’est inacceptable.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 M. Nicolas Turquois (Dem). Aucun salarié n’est obligé de signer une RCI si les droits qui y sont associés ne lui conviennent pas. Les dérives du dispositif existant menacent l’équilibre global de notre système d’assurance chômage. Arrêtons par conséquent de critiquer l’évolution proposée : personne ne sera obligé de signer une rupture conventionnelle donnant droit à une indemnisation plus faible qu’auparavant.
 
@@ -449,7 +428,6 @@ Mme Ségolène Amiot (LFI-NFP). L’amendement tend à exclure du dispositif les
 Cette disproportion s’explique par le fait que, dans une très petite entreprise (TPE), la rupture conventionnelle peut permettre de faire cesser une situation de souffrance au travail, qu’elle soit liée à l’organisation, au matériel ou simplement au fait de ne pas aimer son emploi. Elle s’explique aussi souvent par la proximité avec l’employeur, le salarié n’ayant pas envie d’entrer en conflit avec lui ou de porter un contentieux devant les prud’hommes – ce qui serait la seule solution disponible si votre texte était adopté. Nous proposons d’éviter une telle situation en excluant les salariés des TPE du champ d’application de la disposition.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 M. le rapporteur. Le critère de la taille de l’entreprise me semble arbitraire. Il méconnaît l’hétérogénéité des situations des salariés et n’a aucun lien direct avec leur situation face à l’emploi. Il n’est donc pas pertinent.
 
@@ -468,7 +446,6 @@ Je le répète : même dans le cas d’une rupture conventionnelle, les rapports
 M. Hadrien Clouet (LFI-NFP). L’amendement AS17 tend également à limiter la casse en protégeant les plus de 57 ans des réductions de droits à l’assurance chômage prévues par le texte. Je vous invite de nouveau, chers collègues, à lire l’excellent rapport de M. Bazin qui, en page 16, écrit : « près de 40 % des salariés ayant conclu une rupture conventionnelle déclarent qu’ils auraient démissionné si ce dispositif n’avait pas existé ». Le calcul est simple : si 40 % des salariés seraient partis, cela signifie que 60 % auraient voulu rester en poste et ont involontairement perdu un emploi. Dans 60 % des cas, la rupture conventionnelle individuelle est donc un licenciement déguisé. Voilà les gens auxquels vous allez faire les poches !
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 M. Yannick Monnet (GDR). Mon amendement est un amendement de repli – à tel point que je ne suis pas certain que nous voterions le texte même s’il devait être adopté...
 
@@ -487,7 +464,6 @@ Mme Ségolène Amiot (LFI-NFP). À plusieurs reprises, que ce soit à l’occasi
 Or voilà qu’il est question de les priver de plusieurs mois de droits au chômage parce qu’elles auraient accepté une rupture conventionnelle : vous détricotez d’un côté ce que vous aviez tricoté de l’autre. Vous pleurez devant la difficulté des plus de 55 ans à retrouver un emploi, mais vous voulez leur supprimer en plus la possibilité de survivre pendant cette période !
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 M. le rapporteur. Océane Godard évoque à juste titre la réalité du marché du travail, incontestablement plus difficile pour les seniors. Espérons que le récent accord relatif à l’emploi des salariés expérimentés, qui prévoit un accompagnement intensif et personnalisé ainsi que le renforcement des négociations sur ces questions, porte ses fruits. L’emploi des seniors doit véritablement être considéré comme une cause nationale, tant il conditionne l’accès aux droits.
 
@@ -508,7 +484,6 @@ C’est trop facile : d’un côté, vous essayez de déployer une politique pou
 M. Gaëtan Dussausaye (RN). J’apporte ma petite pierre à l’édifice du travail d’archéologie des rapports de la Dares engagé par La France insoumise.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 M. Clouet s’est référé à une note de 2013 pour affirmer que, dans la majorité des cas de rupture conventionnelle à l’initiative de l’employeur, les salariés auraient souhaité rester en poste.
 
@@ -529,7 +504,6 @@ Amendement AS15 de Mme Ségolène Amiot
 M. Hadrien Clouet (LFI-NFP). Là encore, il s’agit de limiter la casse en empêchant que les demandeuses et demandeurs d’emploi les plus précaires ne perdent leurs droits. Le nombre de chômeurs de longue durée a augmenté de 8 % en un an. Dans le même temps, c’est chez les seniors que l’usage de la rupture conventionnelle a le plus augmenté.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 D’ici la fin de l’année, 55 000 personnes perdront entre trois et six mois d’assurance chômage pour avoir signé une rupture conventionnelle – sans doute après avoir entendu un député de droite leur avoir vanté ce dispositif en 2008.
 
@@ -548,7 +522,6 @@ Quant à votre analyse générale selon laquelle l’assurance chômage reposera
 M. Nicolas Turquois (Dem). Je réagis assez vivement aux propos de M. Clouet sur les relations au sein de l’entreprise. Je ne nie pas que certaines relations puissent être déséquilibrées et toxiques mais, dans l’immense majorité des cas, la relation entre les employés et l’employeur est équilibrée, chacun ayant besoin de l’autre : un chef d’entreprise qui maltraite ses employés pénalisera son entreprise.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 J’en ai marre de ces poncifs sur la relation toxique qu’entretiendraient les employeurs à l’égard de leurs employés. Dans certains cas, c’est l’employé qui peut être à l’origine de cette relation toxique. La rupture conventionnelle a d’ailleurs été créée précisément pour faciliter le départ de salariés qui ont un rapport particulier à l’emploi. Je veux dénoncer ces propos systématiquement hostiles aux employeurs.
 
@@ -571,7 +544,6 @@ M. Nicolas Turquois (Dem). J’aimerais inviter Mme Amiot à créer une entrepri
 Mme Ségolène Amiot (LFI-NFP). Je suis déjà patron et j’ai déjà quatre salariés, je vous remercie.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 M. Nicolas Turquois (Dem). Quand un salarié occupant une place stratégique dans l’entreprise est très régulièrement absent ou en retard, ou qu’il rencontre des difficultés au travail, quel en est l’impact pour l’entreprise dans son ensemble ? Il n’existe pas que des grandes entreprises : des dizaines de milliers de petites et moyennes entreprises peuvent se retrouver en difficulté en raison du comportement inadapté de certains salariés.
 
@@ -594,7 +566,6 @@ En discriminant les droits selon la personne à l’initiative de la rupture con
 On observe que les licenciements qui sont remplacés par des ruptures conventionnelles individuelles n’auraient pas donné lieu à des contentieux mais plutôt à des licenciements amiables. Les relations conflictuelles entre l’employeur et le salarié et le rapport de force que vous décrivez empêchent, dans la majorité des cas, d’aboutir à des ruptures conventionnelles. À cet égard, cet amendement n’est pas cohérent avec les précédents, puisque, lorsque la rupture conventionnelle est à l’initiative de l’employeur, il a tendance à fixer une indemnité plus importante.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 Je vous invite à retirer votre amendement ; à défaut, avis défavorable.
 
@@ -611,7 +582,6 @@ Enfin, s’agissant de la note de la Dares, le député du Rassemblement nationa
 Il existe deux manières de procéder. La première, utilisée dans la note de 2013 que j’évoquais, consiste à interroger les salariés sur leur ressenti : souhaitaient-ils rester en poste ? Il s’agit d’une approche déclarative, purement qualitative. La seconde, employée dans la note de juin 2018, repose sur une estimation : elle consiste à analyser la courbe d’évolution conjoncturelle des licenciements, notamment au moment de l’instauration des ruptures conventionnelles. À cette aune, il ressort du graphique n° 2 en page 7 que près de la moitié des licenciements économiques observés sur la période ont été remplacés par des ruptures conventionnelles.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 M. Gaëtan Dussausaye (RN). Au-delà du mépris pathologique dont fait preuve La France insoumise, je vous recommande d’être plus attentifs aux exposés sommaires de vos amendements. Ainsi, d’après celui de l’amendement AS30, qui sera bientôt examiné, « 12 % des licenciements personnels ont été évités, transformés en ruptures conventionnelles ». Je vous invite donc à vous accorder sur vos propres chiffres, le débat n’en sera que plus intéressant.
 
@@ -636,7 +606,6 @@ Ce recul des droits me pose un problème car il constitue une atteinte à la val
 Nous entendons beaucoup votre président, Laurent Wauquiez, parler de la valeur travail – il n’est d’ailleurs pas le seul –, mais encore faudrait-il la définir.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 Mme Danielle Simonnet (EcoS). Il faut différer l’entrée en vigueur du texte au 1er mai 2027, pour plusieurs raisons. D’abord, le calendrier d’application initial est contraint. Le Gouvernement espérait une application dès l’automne 2026 mais l’organisme France Travail a lui-même indiqué qu’il ne pourrait être prêt avant le 1er novembre.
 
@@ -657,7 +626,6 @@ Monsieur Monnet, les droits des personnes qui perdent involontairement leur empl
 Ce texte ne concerne qu’un seul mode de rupture. Pour les autres, les durées d’indemnisation ne sont absolument pas modifiées. La portée de l’avenant est donc très limitée : les salariés qui refuseraient de voir la durée de leur indemnisation réduite choisiront un autre mode de rupture.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 M. Christophe Mongardien (EPR). Je ne comprends pas l’objectif de ces amendements. Si M. Mélenchon était élu Président de la République, il supprimerait la rupture conventionnelle, puisqu’il y est opposé. Or une telle suppression ne serait pas favorable aux salariés.
 
@@ -680,7 +648,6 @@ M. Hadrien Clouet (LFI-NFP). Ce rapport permettrait de fournir trois éléments 
 La commission rejette l’amendement.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 Puis elle adopte l’article unique non modifié.
 
@@ -705,7 +672,6 @@ Face à ce constat, il s’agit de faire œuvre de clarté. Or la clarté n’a 
 # M. le rapporteur. Défavorable.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 M. Gaëtan Dussausaye (RN). Je suis très étonné que vous ayez présenté l’amendement AS27 et non l’amendement AS30, qui vise à intituler le texte : « projet de loi visant à donner aux patrons voyous un nouveau moyen de pression sur les salariés ».
 
@@ -724,7 +690,6 @@ M. Hadrien Clouet (LFI-NFP). Je vous présente mes excuses pour ne pas avoir pri
 Je ne pense pas pour autant que tous les patrons soient des voyous. Le fait que je critique les patrons voyous suscite une levée de boucliers, mais personne ne m’empêchera de les critiquer – ni vous, ni quiconque. Oui, les patrons voyous sont un problème. Et oui, donner plus de moyens de pression à des patrons voyous, c’est un problème tant pour les salariés que pour les patrons qui se comportent bien.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Je suis d’ailleurs choqué que vous vous sentiez heurtés en votre for intérieur parce qu’on critique des voyous. J’assume donc totalement cet amendement.
 
@@ -747,7 +712,6 @@ M. Jean-François Rousset (EPR). Je suis navré de constater que la campagne est
 La commission rejette successivement les amendements.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 L’ensemble du projet de loi est ainsi adopté.
 
@@ -760,7 +724,6 @@ En conséquence, la commission des affaires sociales demande à l’Assemblée n
 # Texte comparatif : https://assnat.fr/6hawrH
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 # ANNEXE TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI
 

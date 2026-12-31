@@ -1982,7 +1982,6 @@ Des remerciements particuliers doivent être adressés aux nombreuses personnes 
 -la Direction Générale du Trésor, dont les travaux sont à l’origine d’une très large partie de ce rapport. Je tiens tout particulièrement à remercier Marie Chanchole, Pierre Leblanc, Antoine Deruennes et Michel Houdebine pour la disponibilité dont ils ont fait preuve et la richesse de leurs suggestions. Des remerciements spéciaux sont à adresser à Clément Schaff pour ses encouragements et son aide extrêmement précieuse. Enfin, je remercie les bureaux Macro 1 et Fipu3, en particulier Jean-Alain Andrivon et Eric Janbon.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 -->
 
 # ANNEXE N°2
 
@@ -2017,7 +2016,6 @@ Puis, dans un second temps, il détermine le montant de TVA rémanente en croisa
 74
 
 <!-- p. 75 -->
-<!-- entete-page: 75 -->
 
 -l’information sur le bien vendu car certains produits sont exclus du droit à déduction : on parle dans ce cas de « vecteurs d’exclusion » (VE) ;
 
@@ -2038,7 +2036,6 @@ i) + VEi
 75
 
 <!-- p. 76 -->
-<!-- entete-page: 76 -->
 
 # ANNEXE N°3
 
@@ -2061,7 +2058,6 @@ Formellement, pour déterminer le contenu en imports indirects dans les différe
 76
 
 <!-- p. 77 -->
-<!-- entete-page: 77 -->
 
 Cette hypothèse peut cependant être relâchée grâce à la disponibilité d’un « TES symétrique », préparé par l’Insee et disponible publiquement sur le site d’Eurostat depuis la base 2000 (à ce stade, les seules années publiées sont 2010 et 2011) : ce tableau indique en effet, pour chaque emploi et chaque produit, la fraction des biens directement importés. Dès lors, on peut affiner la méthode de calcul du contenu en imports et estimer, pour chaque produit, un contenu spécifique à chaque emploi. Par exemple, le contenu en imports des exportations est plus faible avec le TES symétrique que dans la méthode classique, à l’inverse de tous les autres emplois consommés domestiquement.
 

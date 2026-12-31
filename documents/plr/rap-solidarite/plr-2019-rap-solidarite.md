@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -113,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Solidarité insertion et égalité des chances
 
@@ -127,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -158,7 +155,6 @@ Dans le cadre de la protection et de l’accompagnement des enfants, des jeunes 
 ### Enfin, le programme 304 finance l’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine. Le nombre de bénéficiaires étant en deçà de ce qui était attendu, l’article 269 de la LFI pour 2020 a réformé ce dispositif pour accroître son attractivité auprès des chibanis.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité insertion et égalité des chances Mission 9 -->
 
 Le programme 157 « Handicap et dépendance » a quant à lui pour objectif de permettre aux personnes en situation de handicap et aux personnes âgées en perte d’autonomie de choisir librement leur mode de vie en leur facilitant l’accès au droit commun et en leur offrant des dispositifs adaptés à leurs besoins. Il s’inscrit également dans le cadre de la stratégie gouvernementale de prise en compte du handicap afin de mettre en place une réelle société inclusive et relever ainsi les défis de demain liés à la perte d’autonomie.
 
@@ -185,7 +181,6 @@ L’AAH, déjà revalorisée en 2018, a connu une revalorisation au 1er novembre
 Par ailleurs, la stratégie nationale de prévention et de lutte contre la pauvreté s’est déployée tout au long de l’année 2019. Cette stratégie ambitieuse a fait le choix de l’investissement social et de la prévention, en mobilisant les ressources des territoires et en se fondant sur de nouvelles modalités de conduire l’action publique : la contractualisation avec les conseils départementaux et la participation des personnes concernées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Enfin, le premier Grenelle contre les violences conjugales a été lancé le 3 septembre 2019. Il visait à apporter une réponse forte et coordonnée au nombre trop important de féminicides (en 2018, 121 femmes succombaient encore sous les coups de leur conjoint ou ex-conjoint). Il a permis de réunir de nombreux acteurs pour prendre en 2019 des engagements concrets et collectifs. Ainsi, à titre d’exemple, 1000 nouvelles places d’hébergement et de logement temporaires seront ouvertes à partir de janvier 2020 pour mettre à l’abri les femmes victimes de violence conjugale.
 
@@ -240,7 +235,6 @@ Au dénominateur : nombre de travailleurs (allocataires, conjoints, enfants à c
 Source des données : fichiers de la Caisse nationale des allocations familiales (CNAF)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité insertion et égalité des chances Mission 11 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -282,7 +276,6 @@ S’agissant des services bénéficiant d’un ratio inférieur à 10 % de la v
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -327,7 +320,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité insertion et égalité des chances Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -397,10 +389,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité insertion et égalité des chances Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -456,7 +446,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 304 -->
 
 # Inclusion sociale et protection des personnes
 
@@ -473,7 +462,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -516,7 +504,6 @@ La stratégie de prévention et de lutte contre la pauvreté a en effet fait le 
 Pour les personnes en grande difficulté sociale, l’expérimentation du référent de parcours dans quatre départements (Ariège, Bas-Rhin, Paris et Pas-de-Calais) a permis de mettre en lumière l’intérêt de la démarche. Le référent de parcours est un professionnel disposant d’une vision globale des interventions sociales qu’il coordonne, en accord avec la personne et en lien avec l’ensemble des intervenants qui l’accompagnent. Il assure la continuité du parcours d’insertion de la personne accompagnée et la cohérence des interventions qui lui sont proposées. Il est désigné par la personne accompagnée parmi les professionnels concernés par son suivi. Il n’a pas vocation à suppléer ces intervenants mais à assurer l’échange d’informations et la coordination entre ces derniers.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes BILAN STRATÉGIQUE Programme n° 304 19 -->
 
 Point innovant de l’expérimentation, la personne accompagnée est placée au centre de la démarche et bénéficie de l’intervention concertée de l’ensemble des professionnels ayant un rôle à jouer dans le traitement de sa situation, en particulier dans le cadre de commissions.
 
@@ -539,7 +526,6 @@ Le programme 304 « inclusion sociale et protection des personnes » est l’un 
 Des crédits sont aussi délégués aux services déconcentrés chargés de la cohésion sociale pour l’appui à la gestion locale de l’aide alimentaire, au fonctionnement des lieux de stockage et de distribution et au repérage de projets innovants sur les territoires Ces crédits doivent aussi permettre de favoriser l’accès à une alimentation de qualité pour les personnes en situation de précarité alimentaire et de soutenir les actions contribuant au développement des capacités des personnes à agir pour elles-mêmes et dans leur environnement, tout en assurant une bonne couverture du territoire et en appuyant les actions de coopération qui permettent de mieux répondre aux besoins.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2019 -->
 
 Le Fonds européen d’aide aux plus démunis (FEAD) contribue à la mise en œuvre de cette politique. Pour la programmation 2014-2020 du FEAD la France bénéficie d’une enveloppe financière d’un montant total de 587,4 M€ (après l’Italie (788,9 M€) et l’Espagne (662,8 M€)).
 
@@ -568,7 +554,6 @@ Dans ce contexte, les crédits déployés localement visent à soutenir priorita
 - Des actions complémentaires visant à poursuivre l’appui au réseau des établissements de formation en travail social, en vue de faire évoluer la structuration de l’appareil de formation en travail social et d’améliorer la qualité pédagogique des formations délivrées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes BILAN STRATÉGIQUE Programme n° 304 21 -->
 
 ### PROTECTION JURIDIQUE DES MAJEURS
 
@@ -603,7 +588,6 @@ Dès 2019, des travaux ont été engagés, notamment ceux de la démarche de con
 ### Parallèlement, un second plan de lutte contre les violences faites aux enfants a été lancé le 20 novembre 2019. Il couvre la période 2020-2022, dans la continuité du premier plan interministériel qui concernait la période 2017-2019.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 BILAN STRATÉGIQUE PLR 2019 -->
 
 Par rapport au précédent, le nouveau plan 2020-2022 traduit une ambition plus large, puisqu’il vise à lutter contre les violences faites aux enfants dans tous leurs contextes de vie – et pas seulement dans le cadre intrafamilial.
 
@@ -628,7 +612,6 @@ L’aide à la réinsertion familiale et sociale des anciens migrants dans leur 
 Le nombre de bénéficiaires de l’ARFS ayant été largement en deçà de ce qui était attendu initialement, l’article 269 de la LFI pour 2020 a réformé ce dispositif pour accroître son attractivité auprès des chibanis. Cette réforme interviendra le 1er juillet 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes BILAN STRATÉGIQUE Programme n° 304 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -649,7 +632,6 @@ Le nombre de bénéficiaires de l’ARFS ayant été largement en deçà de ce q
 ### INDICATEUR 3.1 Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -707,7 +689,6 @@ Source des données : fichiers de la Caisse nationale des allocations familiales
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 25 -->
 
 Commentaires techniques
 
@@ -762,7 +743,6 @@ La prime d’activité est ouverte à tous les travailleurs dès 18 ans qu’ils
 La revalorisation exceptionnelle qu’a connue la prime d’activité à compter du 1er janvier 2019, dans le cadre des mesures d’urgences économiques et sociales, a eu des effets importants sur le périmètre des bénéficiaires. Ces effets ont pu jouer sur les résultats des différents indicateurs présentés ici. Pour rappel, cette revalorisation est intervenue par l’intermédiaire de l’augmentation de 90 euros du montant maximum du bonus individuel de la prime d’activité. Elle a eu pour conséquence d’accroître considérablement le nombre de bénéficiaires (1,25 M de foyers supplémentaires dont 550 000 devenus nouvellement éligibles). Les allocataires nouvellement éligibles ont des revenus plus élevés que les foyers déjà bénéficiaires de la prime d’activité (57 % d’entre eux ont des revenus supérieurs à 1500 euros mensuels par unité de consommation alors que ce n’est le cas que de 5 % des foyers allocataires déjà éligibles et déjà recourant). Ce sont plus souvent des personnes seules sans enfant et des couples biactifs. Il est cependant difficile d’apprécier l’impact précis de la diversification des profils des allocataires, liée à cette revalorisation exceptionnelle, sur chacun de ces indicateurs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Les trois indicateurs ci-dessous permettent de porter une analyse générale sur l’évolution annuelle de la situation des allocataires de la prime d’activité et du RSA vis-à-vis de l'emploi. Ils permettent en outre d’estimer à grands traits la qualité des emplois retrouvés :
 
@@ -793,7 +773,6 @@ Le deuxième sous-indicateur mesure la part des foyers bénéficiaires de la pri
 L’indicateur 1.3 permet d’indiquer si la prime d’activé atteint l’objectif fixé lors de son lancement d’améliorer l’accès à l’emploi et l’autonomie financière des bénéficiaires du RSA et de la prime d’activité. Le taux de sortie du dispositif en 2019 (5,5 %) est en baisse par rapport à celui de l’année passée. En effet, en conséquence de la revalorisation exceptionnelle de la prime d’activité opérée en 2019, le point de sortie de la prime est porté de 1,3 SMIC (1565 euros) à 1,5 SMIC (1806 euros) pour une personne seule sans enfant. Le taux de sortie 2019 indique que 5,5 % des foyers bénéficiaires ont accès à un revenu supérieur aux conditions d’éligibilité de la prime d’activité (ces conditions varient selon la configuration familiale) ainsi qu’à une reprise d’une activité professionnelle, compte tenu notamment des évolutions favorables du marché du travail.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 ### OBJECTIF 2
 
@@ -842,7 +821,6 @@ Le taux d’appels transmis aux conseils départementaux (deuxième sous-indicat
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -865,7 +843,6 @@ S’agissant des services bénéficiant d’un ratio inférieur à 10 % de la v
 Le financement sous forme de dotation globale permet donc, grâce à la mise en place d’indicateurs tenant compte de la charge de travail des services, d’améliorer et d’optimiser l’allocation du financement public et de réduire les écarts entre les services les mieux dotés et les moins dotés. Les résultats de cette politique de convergence tarifaire doivent toutefois également s’apprécier au regard des évolutions respectives des budgets et de l’activité (nombre de points).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -900,7 +877,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p030-t164 pages=30 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -931,7 +907,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -984,7 +959,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1021,7 +995,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
@@ -1070,7 +1043,6 @@ Le financement sous forme de dotation globale permet donc, grâce à la mise en 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1106,10 +1078,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p036-t178 pages=36 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
@@ -1127,7 +1097,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1174,7 +1143,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p038-t171 pages=38 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1188,7 +1156,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 39 -->
 
 <!-- tableau id=p039-t157 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1222,7 +1189,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1259,7 +1225,6 @@ La consommation des crédits de l’action 11 se décompose comme suit :
 La prime d’activité est un complément de revenu mensuel versé sous condition de ressources aux travailleurs, dès 18 ans, qu’ils soient salariés ou indépendants. Elle remplace, depuis le 1er janvier 2016, le volet « activité » du RSA et la prime pour l’emploi (PPE).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 41 -->
 
 Afin de cibler les foyers modestes, le barème de la prime d’activité est largement familialisé : il tient compte de la composition familiale et des ressources de l’ensemble des membres du foyer. Une composante individuelle, le bonus, est également introduite afin d’inciter à l’activité. Le bonus est versé à chaque membre du foyer dont les revenus sont supérieurs à 0,5 Smic. Il augmente de façon linéaire de 0,5 à 1 Smic, où il atteint son montant maximal et reste stable.
 
@@ -1296,7 +1261,6 @@ Les caractéristiques globales de l’ensemble des bénéficiaires de la prime d
 - Les familles monoparentales sont également plus nombreuses (+183 000 en mars 2019) même si leur part relative baisse (20 % en mars 2018 contre 23 % en mars 2019).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Par ailleurs, les bénéficiaires de la prime d’activité sont plus nombreux parmi les tranches de revenus plus élevées. Entre mars 2018 et mars 2019, le nombre de foyers dont les revenus sont compris entre 1 250 euros et 2 000 euros et plus est passé de 39 % à 55 %. A contrario, le nombre de foyers dont les revenus sont inférieurs à 1 000 euros est passé de 41 % à 30 %.
 
@@ -1319,7 +1283,6 @@ L’action 11 finance également le RSA pour les départements de Guyane et de M
 Le montant total des dépenses liées au RSA recentralisé s’élève à 176 651 877 €.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 43 -->
 
 ### Action 13
 
@@ -1368,7 +1331,6 @@ Le marché passé avec « Finances & Pédagogie » et « France ESF » portait s
 En 2018, les premiers livrables prévus par le marché ont été remis, à savoir les supports pédagogiques qui seront utilisés lors de sessions de formations tests auprès des personnels des PCB existants, puis en 2019, ont été transmis par les deux prestataires la restitution des évaluations des sessions, ainsi que des supports pédagogiques revus en fonction de celles-ci.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Enfin, afin d’outiller les acteurs de l’éducation financière et budgétaire, dont principalement les Points conseils budget labellisés en 2019, les supports pédagogiques ont été publiés sur le site « mesquestionsd’argent » de la Banque de France.
 
@@ -1407,7 +1369,6 @@ Le cadrage a permis de définir une expression générale de besoins, des princi
 - Conseils régionaux des personnes accueillies (CRPA) : 4 604 € en AE et en CP. Il s’agit de soutenir la mise en œuvre des vingt-deux conseils régionaux des personnes accueillies (« CRPA ») qui traitent de l’ensemble des politiques liées à la lutte contre la pauvreté et pour l’inclusion sociale et prioritairement de la politique de lutte contre le sans abrisme et le mal logement ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 45 -->
 
 - Centre national des personnes accueillies (CNPA) : 15 396 € en AE et en CP. La FADS organise et anime le CNPA en étroite collaboration avec les personnes accueillies ou accompagnées ou l’ayant été. À ce titre, la FADS sollicite les personnes accueillies ou accompagnées souhaitant sur la base du volontariat participer aux réunions du CNPA.
 
@@ -1439,7 +1400,6 @@ La lutte contre la précarité alimentaire est menée selon une approche intermi
 Le ministère des solidarités et de la santé utilise notamment à cette fin l’action 14 du programme 304 « inclusion sociale et protection des personnes » qui est l’un des outils financiers lui permettant de déployer sa politique au plus près des territoires.  Ces crédits financent pour l’essentiel l’achat de denrées destinées à être distribuées par les associations habilitées, soit au titre du marché centralisé cofinancé par le Fonds Européen d’aide au plus démunis, soit au titre des crédits nationaux aux épiceries sociales. Le solde permet de subventionner au niveau national le travail d’animation des têtes de réseau ainsi que des projets d’approvisionnement spécifiques (fruits et légumes, produits de la mer), et au niveau déconcentré le fonctionnement des acteurs locaux. 0,2 % des crédits sont consacrés à des projets lauréats de l’appel à projet du Programme National pour l’Alimentation, et qui relèvent d’approches systémiques, c’est-à-dire répondant à la fois à des enjeux agro-alimentaires, environnementaux et sociaux.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Des crédits sont aussi délégués aux services déconcentrés chargés de la cohésion sociale pour l’appui à la gestion locale de l’aide alimentaire, au fonctionnement des lieux de stockage et de distribution et au repérage de projets innovants sur les territoires. Ces crédits doivent aussi permettre de favoriser l’accès à une alimentation de qualité pour les personnes en situation de précarité alimentaire et de soutenir les actions contribuant au développement des capacités des personnes à agir pour elles-mêmes et dans leur environnement, tout en assurant une bonne couverture du territoire et en appuyant les actions de coopération qui permettent de mieux répondre aux besoins.
 
@@ -1471,7 +1431,6 @@ Les crédits exécutés ont permis de financer les subventions suivantes :
 - Fédération française des banques alimentaires (FFBA) : 1 000 000 € pour le soutien à la mise en œuvre de l’aide alimentaire ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 47 -->
 
 - Secours populaire français : 171 600 € pour le soutien à la mise en œuvre de l’aide alimentaire ;
 
@@ -1522,7 +1481,6 @@ En 2019, les crédits se répartissent comme suit :
 Les crédits exécutés ont permis la mise en œuvre du stockage, du transport et de la distribution de l’aide alimentaire, dans les conditions d’hygiène et de sécurité réglementaire, ainsi que l’accueil et l’accompagnement des bénéficiaires (location de locaux, entretien, fluides, matériel, etc.), l’achat local de denrées manquantes, les projets innovants ou encore la prise en compte de situations spécifiques régionales, telles que celle de Calais  : il s’agit de financer le dispositif annoncé par le Président de la République le 16 janvier 2018, en vue de la prise en charge globale par l’État de la distribution de denrées alimentaires aux personnes migrantes sur Calais, le besoin est évalué localement à 3,5 M€ . La prestation est réalisée dans le cadre d’un marché public pluriannuel, sur la base deux distributions quotidiennes de repas 7j/7 (environ 1500 repas / jour distribués) organisés sur site, comprenant un petit déjeuner complet et un repas complet comprenant deux rations alimentaires.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Contribution nationale au FEAD (volet privation alimentaire, hors assistance technique) : 27 786 390 € en AE et 26 786 390 € en CP
 
@@ -1557,7 +1515,6 @@ Au titre d’une opération engagée au titre des dépenses d’assistance techn
 Achat d'une prestation de conception, programmation et mise en production d'un robot logiciel destiné à la saisie automatisée des opérations des campagnes FEAD 2016, 2017 et 2018 du Fonds Européen d'Aide aux plus Démunis (FEAD). Un marché a été conclu en 2019 avec le cabinet Ernst&Young et une partie de la dépense a été payée en 2019 (22 680 € TTC). Cette opération a été financée à hauteur de 15 % par des crédits nationaux et 85 % par des crédits européens.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 49 -->
 
 - Licence informatique UiPath pour les saisies automatisées sur E-Synergie : 4 980 € en AE=CP
 
@@ -1603,7 +1560,6 @@ Le montant des crédits exécutés sur l’action 15 en 2019 s’élève à 5 3
 Depuis 2015, l’action intègre la prise en charge des dépenses liées aux processus de certification de certains diplômes d’État en travail social, regroupant la certification classique et la certification par validation des acquis de l’expérience (VAE). Cette enveloppe comprend les dépenses relatives à la rémunération et à l’indemnisation des membres des jurys, dont le traitement administratif est externalisé depuis 2011 à l’agence de services et de paiement, les frais de gestion de cet opérateur, ainsi que sa rémunération au titre des tâches administratives et logistiques liées à l’organisation des certifications professionnelles par VAE dans le champ social (en complément de l’École des hautes études en santé publique (EHESP) pour le certificat d'aptitude aux fonctions de directeur d'établissement ou de service d'intervention sociale (CAFDES)).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Cette dépense se répartit comme suit :
 
@@ -1630,7 +1586,6 @@ Les crédits exécutés ont permis le financement d’actions locales d’appui 
 - les actions de professionnalisation, destinées prioritairement aux membres des jurys de certification ainsi qu’aux formations de tuteurs référents de sites qualifiants pour l’accueil des étudiants en travail social en parcours d’alternance.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 51 -->
 
 ### Action 16
 
@@ -1673,7 +1628,6 @@ Les dépenses inscrites en fonctionnement correspondent à des erreurs d’imput
 Les dépenses au titre de la protection juridique des majeurs s’élèvent au total, en 2019, à 667 289 639 € en AE et 666 566 454 € en CP. L’écart avec le montant des crédits inscrits en LFI de 0,9 M€ en AE s’explique par les difficultés d’appréhension des nouvelles modalités de financement fixées dans le cadre de la réforme du barème intervenue fin
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 2018 qui a notamment nécessité un aménagement du calendrier de la campagne tarifaire 2019. Par ailleurs, le reliquat supplémentaire de 0,8 M€ en CP correspond au montant des charges à payer sur l’exercice suivant.
 
@@ -1710,7 +1664,6 @@ Le nombre de mesures confiées aux mandataires individuels progresse de 10 %. C
 - même si les textes ne précisent pas de critères dans l’affectation d’une mesure à un mandataire judiciaire, il s’avère que les mandataires individuels se voient confier une part importante de personnes âgées. Or, avec le vieillissement de la population, la part des personnes âgées dépendantes placées sous mesure de protection augmente également.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 53 -->
 
 S’agissant du dispositif d’information et de soutien aux tuteurs familiaux (ISTF), le montant des crédits alloués s’élève à 4 309 685 € en AE et en CP.
 
@@ -1746,7 +1699,6 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 - Le groupement d’intérêt public pour l’enfance en danger (GIPED), composé du service national d’accueil téléphonique pour l’enfance en danger (SNATED) et de l’observatoire national pour la protection de l’enfance (ONPE) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Le soutien à des têtes de réseaux associatifs partenaires dans le domaine de la protection et de l’accompagnement de l’enfance, de l’adolescence et des familles vulnérables ;
 
@@ -1789,7 +1741,6 @@ A noter que le montant réellement engagé au titre de ces marchés s’élève 
 - CP : 38 046 €
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 55 -->
 
 - L’accompagnement et le suivi des familles confrontées à la disparition d’un enfant, marché dévolu au Centre Français de Protection de l’Enfance-CFPE Enfants disparus puis repris par la Fondation MEQUIGNON sous le nom de marque « Droit d’enfance » ont représenté :
 
@@ -1824,7 +1775,6 @@ La loi n°2016-297 du 14 mars 2016 relative à la protection de l’enfant a pé
 Une réforme des modalités de participation financière forfaitaire de l’État à la phase de mise à l’abri et d’évaluation des personnes se présentant comme MNA a été adoptée en 2019.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour les évaluations réalisées à compter du 1er janvier 2019, conformément au décret n° 2019-670 du 27 juin 2019 et à l’arrêté du 28 juin 2019 pris pour son application, la participation forfaitaire financière de l’État à la phase de mise à l’abri et d’évaluation des personnes se présentant comme MNA est fixée à :
 
@@ -1851,7 +1801,6 @@ Le public des PAEJ ne se limite pas aux jeunes (12-26 ans) : les personnes accu
 Afin de réaffirmer les missions socles des PAEJ et donner une nouvelle impulsion à ce dispositif de proximité, le cahier des charges des PAEJ a été rénové. Il vise le renforcement des modes d’intervention et d’organisation des PAEJ en fixant des plages minimums d’accueil inconditionnel par semaine et un nombre minimum de trois équivalents temps plein (ETP) par PAEJ. La gouvernance de ce dispositif est également rénovée tant au niveau national qu’au niveau régional et départemental.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 57 -->
 
 ### Action 18
 
@@ -1891,7 +1840,6 @@ Au total, sur l’année 2019, 26 personnes ont bénéficié de l’aide, parmi 
 La LFI pour 2020 a modifié les dispositions relatives à l’ARFS afin de lever les freins qui ont empêché ce dispositif d’atteindre de manière efficiente le public cible, et qui ont été identifiés dans les rapports de Mme Stella Dupont, députée, et de l’IGAS. Cette réforme entrera en vigueur au 1er juillet 2020.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 19
 
@@ -1919,7 +1867,6 @@ L’écart entre les crédits inscrits en LFI et les crédits consommés est li�
 - Une subvention d’un montant de 142 000 € versée à la Fédération française des banques alimentaire et imputée sur l’action 14.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 59 -->
 
 ### Le Fonds d’appui aux politiques d’insertion
 
@@ -1954,7 +1901,6 @@ Les mesures qui en constituent le socle sont les suivantes :
 - Refonder et revaloriser le travail social au service de toutes les familles, en particulier en généralisant les démarches de premier accueil social inconditionnel de proximité et de référent de parcours.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Pour certains territoires sont également financés la création ou le renforcement de maraudes mixtes associant les compétences logement / hébergement / scolarisation de l’État et les compétences d’action sociale et de protection de l’enfance des départements ainsi que le renforcement ou la création d’actions de terrain relevant de la prévention spécialisée.
 
@@ -1981,7 +1927,6 @@ Une évaluation in itinere par le cabinet EY (montant AE 20 281,34K€) a début
 - La mise en place d’une tarification sociale des cantines : cette mesure vise à inciter les communes de moins de 10 000 habitants à mettre en place une tarification sociale pour l’accès à la cantine. L'Agence de services et de paiement assure, pour le compte de l'État et en lien avec la Direction générale de la cohésion sociale, l'instruction et le versement d’une aide de 2 € par repas facturé à la tranche la plus basse (maximum 1 €) d’un barème qui doit en contenir au moins trois. Le soutien de l’État bénéficie aussi aux communes et intercommunalités éligibles qui ont déjà mis en place une tarification sociale. A terme, la mesure a pour objectif de concerner 70000 élèves pour 140 repas / an, dans les collectivités éligibles.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 61 -->
 
 - Des crédits de gouvernance pour assurer un pilotage de l’ensemble de la stratégie, ils ciblent notamment :
 
@@ -2010,7 +1955,6 @@ Une évaluation in itinere par le cabinet EY (montant AE 20 281,34K€) a début
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2055,7 +1999,6 @@ Une évaluation in itinere par le cabinet EY (montant AE 20 281,34K€) a début
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 63 -->
 
 <!-- tableau id=p063-t136 pages=63 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2082,7 +2025,6 @@ Une évaluation in itinere par le cabinet EY (montant AE 20 281,34K€) a début
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2019 -->
 
 ## OPÉRATEURS
 
@@ -2112,7 +2054,6 @@ Dans le même sens, la Stratégie nationale de prévention et de protection de l
 Un taux de mise en réserve réduit sur la part des dépenses de personnel inscrites au budget initial 2019 de l’Agence française de l’adoption a été appliqué à la subvention pour charge de service public qui lui a été versée. La réserve de précaution représentait ainsi, au total, 1,29 %. L’opérateur disposant de suffisamment de trésorerie, le versement du solde de la subvention prévue pour 2019 n’a pas été effectué.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 65 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -2160,7 +2101,6 @@ Le budget initial 2019 validé par le conseil d’administration du 18 octobre 2
 Concernant les dépenses, l’écart entre le réalisé et le budget rectificatif s’explique d’une part par une sous consommation de l’enveloppe de frais de personnel, liée à des vacances de postes plus ou moins longues, d’autre part par un report des investissements en matière informatique, et enfin par une sous consommation de l’enveloppe de fonctionnement due à des économies et au report ou à l’annulation de certaines actions prévues.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLR 2019 -->
 
 Les encaissements et décaissements non budgétaires sont restés très mesurés et la variation du niveau de trésorerie est quasi-équivalente à la variation du fonds de roulement.
 
@@ -2217,7 +2157,6 @@ Les encaissements et décaissements non budgétaires sont restés très mesurés
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 67 -->
 
 <!-- tableau id=p067-t141 pages=67 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2276,7 +2215,6 @@ Les encaissements et décaissements non budgétaires sont restés très mesurés
 La sous-exécution du plafond d’emplois résulte notamment de vacances de postes constatées tout au long de l’année à l’Agence française de l’adoption et du retard pris dans certains recrutements.
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 157 -->
 
 # Handicap et dépendance
 
@@ -2292,7 +2230,6 @@ La sous-exécution du plafond d’emplois résulte notamment de vacances de post
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Handicap et dépendance Programme n° 157 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2329,7 +2266,6 @@ Un nouveau comité interministériel s’est tenu le 3 décembre 2019. Il a perm
 Ce travail s’est appuyé sur les propositions du rapport « Plus simple la vie » du député Adrien Taquet et du conseiller économique, social et environnemental Jean-François Serres.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Handicap et dépendance Programme n° 157 71 -->
 
 Pour 2020, le Gouvernement se fixe comme objectif la mise en œuvre de 22 nouvelles mesures destinées à faciliter le quotidien des personnes handicapées. Afin de susciter la mobilisation et l’adhésion de l’ensemble des acteurs à la construction de cette société inclusive, la prochaine Conférence nationale du handicap doit se tenir symboliquement le 11 février 2020, soit 15 ans après le vote de la loi de 2005.
 
@@ -2350,7 +2286,6 @@ Les crédits du programme 157 « Handicap et dépendance » contribuent très 
 La revalorisation de l’AAH, destinée à lutter contre la pauvreté des personnes auxquelles leur handicap interdit ou limite fortement l’accès au travail, constitue un engagement présidentiel majeur mis en œuvre dès 2018. Une première revalorisation exceptionnelle de l’allocation a en effet porté le montant mensuel versé pour une allocation à taux plein à 860 € en novembre 2018. Le montant plafond de référence est celui fixé pour un célibataire sans enfant.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Handicap et dépendance Programme n° 157 BILAN STRATÉGIQUE PLR 2019 -->
 
 Une deuxième revalorisation exceptionnelle a été mise en œuvre pour porter le montant mensuel de l’AAH à taux plein à 900 € au 1er novembre 2019. Il s’agit d’une hausse sans précédent, qui représente un effort de plus de 500 M€ en 2019 et de plus de 2 Md€ sur l’ensemble du quinquennat.
 
@@ -2377,7 +2312,6 @@ Pour aller au-delà du dispositif de signalement, la ministre des solidarités e
 - La valorisation des initiatives citoyennes locales en termes de bientraitance.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Handicap et dépendance Programme n° 157 73 -->
 
 Ces travaux s’inscrivent dans le cadre du plan d’action national de prévention et de lutte contre la maltraitance (2020-2022) dont la mise en œuvre devrait être lancée au cours du second semestre 2020. La finalisation et la diffusion de ce document de référence sont prévues pour novembre/décembre 2020.
 
@@ -2410,7 +2344,6 @@ Enfin, le programme 157 attribue des subventions aux associations et fédératio
 INDICATEUR 4.1 Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2450,7 +2383,6 @@ Pour atteindre les cibles et réduire les disparités d’attribution de l’AAH
 Par lettre d’avril 2019, la Secrétaire chargée des personnes en situation de handicap a chargé l’IGAS d’une mission relative à l’élaboration de scénarios de création de cette mission nationale de contrôle et d’audit. Le rapport de fin de mission a été publié en février 2020 et les propositions formulées sont en cours d’ expertise. Cette mission nationale aura pour objet d’assurer l’égalité de traitement entre les bénéficiaires, l’équité territoriale dans l’attribution de ces droits et l’efficience de la gestion des demandes par les MDPH. Elle sera particulièrement attentive à la juste attribution des prestations attribuées par les MDPH et financées par le budget de l’État, comme l’AAH.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 75 -->
 
 De plus, conformément aux annonces du Président de la République lors de la Conférence nationale du handicap du 11 février 2020, les critères et les conditions d’attribution de l’AAH – en particulier du critère complexe et composite de la Restriction Substantielle et Durable d’Accès à l’Emploi (RSDAE) – devront faire l’objet d’une revue dès l’été 2020, notamment afin de favoriser l’accès et le maintien en emploi, la sécurisation des parcours et la prévisibilité des ressources pour les personnes en situation de handicap.
 
@@ -2495,7 +2427,6 @@ Source : extranet Esat de l’Agence de services et de paiement
 Mode de calcul : nombre de femmes travailleuses handicapées ayant intégré un ESAT durant l’année N / nombre de travailleurs ayant intégré un ESAT sur la même année.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Sous-indicateur 2.1.3
 
@@ -2549,7 +2480,6 @@ Source des données  : CNAF, fichier BENETRIM.
 Mode de calcul : allocataires de l'AAH percevant des ressources d'activité professionnelle propres en milieu ordinaire / allocataires de l'AAH de moins de 60 ans.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 77 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2576,7 +2506,6 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 Une expérimentation a ainsi été mise en place afin de créer des contrats de travail à durée déterminée dit «  tremplin » pour les personnes en situation de handicap particulièrement éloignées de l’emploi, tels que les bénéficiaires de l’AAH, visant à favoriser leur insertion pérenne vers le milieu ordinaire de travail. Mise en place depuis janvier 2019, cette expérimentation est reconduite en 2020. Les publics cibles pour les embauches en contrats à durée déterminée d’insertion sont les bénéficiaires de l’AAH (objectif de 30 % parmi les publics cibles).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 4
 
@@ -2609,7 +2538,6 @@ Par ailleurs, 61 % de l’ensemble des appels répondus en 2019, sont effective
 Toutefois, comme toujours, la part des appels liés à des erreurs de numéro reste importante : 30 % en 2019.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2648,7 +2576,6 @@ Toutefois, comme toujours, la part des appels liés à des erreurs de numéro re
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2679,7 +2606,6 @@ Toutefois, comme toujours, la part des appels liés à des erreurs de numéro re
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 81 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -2711,7 +2637,6 @@ Toutefois, comme toujours, la part des appels liés à des erreurs de numéro re
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2751,7 +2676,6 @@ Toutefois, comme toujours, la part des appels liés à des erreurs de numéro re
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 83 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2793,7 +2717,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 85 -->
 
 <!-- tableau id=p085-t491 pages=85 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -2809,7 +2732,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p086-t149 pages=86 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (7)
@@ -2828,7 +2750,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 87 -->
 
 <!-- tableau id=p087-t177 pages=87 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -2844,7 +2765,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2890,7 +2810,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 89 -->
 
 <!-- tableau id=p089-t157 pages=89 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2924,7 +2843,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2964,7 +2882,6 @@ Les crédits de l’action 12 financent très majoritairement l’allocation aux
 Les dépenses d’AAH ici retracées comprennent le financement de l’allocation dans son ensemble ainsi que de ses compléments associés, à savoir, la majoration pour la vie autonome et le complément de ressources des personnes handicapées. Depuis le 1er décembre 2019, le complément de ressources a été supprimé pour les nouveaux demandeurs. Il continue néanmoins d’être versé, y compris à l’occasion d’une demande de renouvellement, pendant une durée maximale de dix ans, pour les personnes qui en bénéficiaient avant cette date, tant qu’elles continuent d’en remplir les conditions
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 91 -->
 
 La dotation en LFI 2019 au titre de l’AAH s'élevait à 10 285 M€ en AE = CP. L’exécution des crédits de l’allocation aux adultes handicapés s’est élevée à 10 326 M€ en AE = CP.
 
@@ -3010,7 +2927,6 @@ En effet, cette évolution générale masque une quasi stabilité depuis 2014 du
 Le nombre d’allocataires de l’AAH-1 de moins de 60 ans a augmenté de 0,6 % tandis que le nombre d’allocataires de l’AAH-2 de moins de 60 ans a connu une augmentation de 9,4 %.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p092-t140 pages=92 -->
 - **Titre** : Le tableau ci-dessous permet de constater les évolutions sur un an entre juin 2018 et juin 2019.
@@ -3051,7 +2967,6 @@ En outre, par lettre de mission en date d’avril 2019, la Secrétaire d’État
 En réponse aux conclusions de ce rapport et conformément aux annonces du Président de la République lors de la Conférence nationale du handicap du 11 février 2020, les critères et les conditions d’attribution de l’AAH devront faire l’objet d’une revue dès l’été 2020, notamment afin de favoriser l’accès et le maintien en emploi, la sécurisation des parcours et la prévisibilité des ressources pour les personnes en situation de handicap.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 93 -->
 
 ### L’allocation supplémentaire d’invalidité (ASI) (251 M€)
 
@@ -3082,7 +2997,6 @@ La dynamique à la baisse observée ces dernières années avait cependant été
 Les crédits de l’action 12 permettent le financement de l’aide au poste dans le cadre de la garantie de rémunération des travailleurs handicapés (GRTH), correspondant à la compensation partielle de la rémunération des travailleurs handicapés, des cotisations sociales afférentes et de la formation professionnelle continue et de la prévoyance, des personnes accueillies en ESAT.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 En complément de la part directement financée par l’ESAT qui doit être supérieure à 5  % du SMIC, l’aide au poste a vocation à permettre la compensation par l’État des charges supportées par les ESAT au titre de la rémunération, des cotisations sociales afférentes, du financement partiel de la formation professionnelle continue et de la prévoyance des travailleurs handicapés admis dans ces établissements et services, dans les conditions définies par les articles L. 243-4 et suivants du code de l’action sociale et des familles.
 
@@ -3120,7 +3034,6 @@ L’action 13 finance par ailleurs le développement de la politique de bientrai
 - la promotion d’une culture de la bientraitance dans les établissements accueillant des personnes âgées ou des personnes handicapées, appuyée notamment par la Haute Autorité de Santé.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 95 -->
 
 Le programme 157 concourt aussi au financement de l’offre d’accompagnement, via un soutien au fonctionnement des instituts nationaux de jeunes déficients sensoriels (sourds, aveugles) dont la DGCS assure la tutelle technique. Ces subventions sont affectées à la rémunération des enseignants.
 
@@ -3158,7 +3071,6 @@ Un montant de 6 920 366 € en AE=CP était prévu en LFI 2019. Après mise en
 Introduit dans le code du travail (article L. 5213-2-1) et le code de l’action sociale et des familles (article L. 243-1 nouveau) par une disposition de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, ce dispositif vise à permettre aux personnes en situation de handicap d’accéder à un emploi rémunéré en milieu ordinaire de travail et de le conserver dans la durée. Il repose sur un accompagnement médico-social ainsi qu’un soutien à l’insertion professionnelle pour la personne et sur un accompagnement de son employeur, ces deux accompagnements n’étant pas limités dans le temps.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Un cahier des charges fixé par un décret du 27 décembre 2016, complété par un décret du 3 avril 2017, a précisé les personnes morales susceptibles de porter ce type de dispositif, dont les ESAT, ainsi que les modalités concrètes de mise en œuvre de l’emploi accompagné. Une circulaire interministérielle n° DGCS/3B/5A/DGEFP/METH/2017/125 du 14 avril 2017 a fixé les modalités de mise en œuvre du dispositif. Elle répartit entre les ARS les financements pouvant être mobilisés dans ce cadre, sur la base notamment de la convention nationale de cadrage du dispositif d’emploi accompagné conclue le 21 mars 2017 entre l’État et les fonds d’insertion pour les personnes handicapées (AGEFIPH et FIPHFP). Le financement de ces fonds s’élève à 2 500 000 € en 2017 et en 2018.
 
@@ -3177,7 +3089,6 @@ Au 30 juin 2019, 88 dispositifs conventionnés étaient dénombrés (soit 34 de 
 Les personnes accompagnées partagent des caractéristiques communes : un niveau de qualification faible et un éloignement important de l’emploi.  La plus-value de l’accompagnement par l’Emploi accompagné sera étayée en 2020 par une qualification et une quantification fine des modalités d’accompagnement.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 97 -->
 
 Les premiers résultats en année pleine confirment que l’Emploi accompagné permet de retrouver rapidement un emploi. Parmi les 1 555 personnes suivies au 31 décembre 2019, près des deux tiers ont travaillé dans le cadre de l’emploi accompagné : 15 % avaient déjà un emploi à l’entrée et 50 %, soit 775 personnes, dans les 6 mois. Parmi les personnes encore en emploi au 31 décembre 2019, 45 % sont en CDI et 26 % en CDD.
 
@@ -3208,7 +3119,6 @@ Les crédits consommés dans le cadre de la lutte contre la maltraitance se sont
 Un montant de 1 099 000 € en AE = CP a été consacré au financement du dispositif national d’écoute téléphonique et de traitement des signalements de maltraitance des personnes âgées et des adultes handicapés qui gère la plate-forme nationale d’accueil téléphonique, à laquelle toute personne peut accéder à partir d’un numéro national unique, le 3977. La fédération est chargée de l’organisation interne de la plate-forme d’écoute téléphonique et notamment de l’animation, de la formation, de la coordination et du développement de l’ensemble du réseau de proximité. Elle assure également la gestion et l’évolution technique du central téléphonique ainsi que du système d’information dédié et elle définit, en lien avec les centres de proximité (principalement réseau Alma), les modalités opérationnelles de transfert d’information entre la plateforme nationale et le niveau local en vue du suivi des situations signalées. La Fédération
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 3977 a suppléé en 2019 à l’activité de 13 départements ne disposant pas de centres de proximité pour le suivi des situations.
 
@@ -3241,7 +3151,6 @@ La dépense en faveur des CREAI s’élève à 606 250 € en AE=CP.
 Le réseau des CREAI s’est engagé en 2016 et 2017 dans des rapprochements et des fusions afin de s’adapter au nouveau découpage régional issu de la loi n° 2015-29 du 16 janvier 2015 relative à la délimitation des régions, dans l’objectif de disposer d’un CREAI unique pour chaque nouvelle région. Aussi, treize CREAI interviennent aujourd’hui dans le domaine du handicap, qui reste le cœur de leurs activités, mais aussi dans le champ de l’accompagnement des personnes âgées, de la protection de l’enfance et des majeurs, de l’exclusion. Ils exercent des fonctions de conseil et d’appui aux acteurs, d’observation, d’étude, d’évaluation et de formation. La loi n°2015-1776 du 28 décembre 2015 relative à l’adaptation de la société au vieillissement par son article 78 modifiant l’article L.312-4 du CASF reconnaît le rôle et la contribution des CREAI à l’élaboration et à la mise en œuvre des politiques sociales, en indiquant qu’ils « contribuent, en réponse à la demande des autorités compétentes pour l’élaboration des schémas d’organisation sociale et médico-sociale, à l’analyse des besoins et de l’offre, ainsi qu’à toute action liée à la mise en œuvre des schémas ».
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 99 -->
 
 ### Le centre national d’information sur la surdité - CNIS (0,1 M€)
 
@@ -3254,7 +3163,6 @@ Cette mission est assurée par la Fondation OVE. En 2019, en application d’un
 Un montant de 474 000 € en AE = CP a permis de soutenir des associations jouant un rôle structurant, au niveau national, dans le soutien des personnes âgées ou handicapées et de leurs familles et qui sont amenées à dialoguer avec les pouvoirs publics.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3276,7 +3184,6 @@ Un montant de 474 000 € en AE = CP a permis de soutenir des associations joua
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 137 -->
 
 # Égalité entre les femmes et les hommes
 
@@ -3292,7 +3199,6 @@ Un montant de 474 000 € en AE = CP a permis de soutenir des associations joua
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3325,7 +3231,6 @@ L’architecture du programme 137 traduit cette triple ambition de pilotage reno
 - le développement des initiatives d’information et de sensibilisation pour l’égalité (action 23 « Soutien du programme Égalité entre les femmes et les hommes »).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 Égalité entre les femmes et les hommes BILAN STRATÉGIQUE Programme n° 137 103 -->
 
 ### LA LUTTE CONTRE TOUTES LES FORMES D’AGISSEMENTS ET DE VIOLENCES SEXISTES ET SEXUELLES
 
@@ -3356,7 +3261,6 @@ Le 21 juin 2019 a été lancé un Plan national d’action visant à éradiquer 
 Par ailleurs, les actions de prévention et d’accompagnement des personnes en situation de prostitution ont été poursuivies, afin de permettre aux personnes concernées d’entrer dans un parcours de sortie de la prostitution et d’insertion sociale et professionnelle.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### LA PROMOTION DE L’ÉGALITÉ PROFESSIONNELLE ET UNE MEILLEURE CONCILIATION DES TEMPS DE VIE
 
@@ -3381,7 +3285,6 @@ La politique interministérielle en faveur de l’égalité entre les femmes et 
 - mise en place de mesures pour favoriser l’égalité entre les femmes et les hommes dans la vie économique : actions favorisant l’équilibre entre vie professionnelle et vie personnelle, actions de soutien à un égal accès à l’entrepreneuriat et aux financements, lutte contre les biais de genre et les stéréotypes dans l’orientation professionnelle des élèves.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 Égalité entre les femmes et les hommes BILAN STRATÉGIQUE Programme n° 137 105 -->
 
 ### UN ÉTAT EXEMPLAIRE POUR GARANTIR UN ÉGAL ACCÈS AUX RESPONSABILITÉS ET POUR DIFFUSER LA CULTURE DE L’ÉGALITÉ
 
@@ -3404,7 +3307,6 @@ L’animation du réseau des hauts fonctionnaires à l’égalité des droits (H
 L’expérimentation d’un budget intégrant l’égalité (ou budget sensible au genre) : suite aux décisions du comité interministériel pour l’égalité réelle entre les femmes et les hommes du 8 mars 2018, une expérimentation d’un budget intégrant l’égalité, pilotée conjointement par la direction du Budget et le Service des droits des femmes et de l’égalité de la DGCS, s’est déroulé tout le long de l’année 2019 avec les ministères de l’Agriculture, de la Culture, de la Cohésion des territoires et des Affaires Sociales. Le BIE permet une analyse fine de l’impact de toutes les actions publiques sur chacun des sexes grâce aux indicateurs de performance pouvant être genrés lorsqu’ils visent des publics. Cette expérimentation a donné lieu à un rapport remis aux ministres en décembre 2019.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Égalité entre les femmes et les hommes Programme n° 137 BILAN STRATÉGIQUE PLR 2019 -->
 
 La garantie d’un égal accès aux responsabilités : le 9 mars 2018, à la suite du comité interministériel à l’égalité entre les femmes et les hommes, une concertation, suivie d’une négociation, a été lancée sur l’égalité professionnelle entre les femmes et les hommes dans la fonction publique afin de renforcer les acquis du protocole d’accord du 8 mars 2013. Le 30 novembre 2018, un accord ambitieux, a été signé par la majorité des organisations syndicales représentatives des agents publics et par les représentants des employeurs des trois versants de la fonction publique. Certaines mesures de l’accord ont été renforcées dans le cadre de la loi de transformation de la fonction publique, du 6 août 2019, et sont déjà en œuvre en 2020. Cet accord relatif à l’égalité professionnelle entre les femmes et les hommes dans la fonction publique forme une étape structurante dans ce domaine.
 
@@ -3443,7 +3345,6 @@ Au titre de son rôle d’animation de cette politique publique, la Direction g�
 - prévention et lutte contre la prostitution et la traite des êtres humains à des fins d’exploitation sexuelles.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 Égalité entre les femmes et les hommes BILAN STRATÉGIQUE Programme n° 137 107 -->
 
 Le pilotage du programme 137 est assuré au niveau national par la DGCS.
 
@@ -3466,7 +3367,6 @@ Les déclinaisons locales du programme relèvent des directrices régionales et 
 ### INDICATEUR 3.1 Développement de la culture de l'égalité
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3519,7 +3419,6 @@ En 2019, le taux de réponse de la FNSF s’élève à 84,1 % (81 401 appels t
 Le taux de réponse en 2019 est donc quasi conforme à celui de la cible définie pour 2019. Un renforcement de l’équipe d’écoutantes a été réalisé lors du lancement de campagne « Grenelle » pour faire face à un afflux d’appels en constante augmentation depuis fin 2017 et qui a été particulièrement marqué à partir de septembre 2019.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 109 -->
 
 ### Indicateur 1.2
 
@@ -3561,7 +3460,6 @@ S’agissant de la première année d’utilisation de l’indicateur, la réali
 S’agissant de la première année d’utilisation de l’indicateur, la réalisation d’un historique n’est pas encore possible. Cependant il est à noter que la réalisation correspond à la prévision actualisée et permet de souligner l’effet de levier des crédits utilisés dans le cadre du programme 137 en matière d’égalité professionnelle au regard de l’ensemble des crédits tous financeurs confondus (hors FSE).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -3592,7 +3490,6 @@ La cible envisagée est doublée au regard de l’état des lieux 2018. Ceci cor
 La réalisation 2019 est légèrement supérieure à la cible, ce qui traduit la bonne implication du réseau des DRDFE dans la politique de formation et de sensibilisation du public à la culture de l’Égalité et dont témoigne également le succès du Grenelle contre les violences conjugales.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 111 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3635,7 +3532,6 @@ La réalisation 2019 est légèrement supérieure à la cible, ce qui traduit la
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3670,7 +3566,6 @@ La réalisation 2019 est légèrement supérieure à la cible, ce qui traduit la
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 113 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -3703,7 +3598,6 @@ La réalisation 2019 est légèrement supérieure à la cible, ce qui traduit la
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3735,7 +3629,6 @@ La réalisation 2019 est légèrement supérieure à la cible, ce qui traduit la
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 115 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3765,7 +3658,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3812,7 +3704,6 @@ La maquette du programme a évolué de façon substantielle, en 2019, avec notam
 - Action 23 : Soutien du programme égalité entre les femmes et les hommes.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 117 -->
 
 Cette nouvelle architecture du programme 137 traduit l’ambition d’un pilotage renouvelé par l’État, notamment via des dispositifs spécifiques (action 21) exerçant un effet de levier, de soutien et de promotion de partenariats tout en répondant à des situations territoriales diversifiées et des actions innovantes permettant l’émergence de nouvelles pratiques (action 22) et de développement des initiatives d’information et de sensibilisation pour l’égalité (action 23).
 
@@ -3838,7 +3729,6 @@ Les ouverture de fonds de concours s'établissent au total à 661 821 € en AE
 La réserve de précaution initiale qui représentait 3 % du montant total des crédits votés en LFI a été intégralement levée en fin de gestion afin de financer les premières mesures prises dans le cadre du Grenelle contre les violences conjugales.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p118-t157 pages=118 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3872,7 +3762,6 @@ La réserve de précaution initiale qui représentait 3 % du montant total des 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 119 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3914,7 +3803,6 @@ A noter également que les dépenses enregistrées sur deux activités rattaché
 Après correction des erreurs d’imputation, l’exécution au 31 décembre 2019 sur l’action 21 s’élève à 23 811  425 € en AE et 23 022 858 € en CP.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’écart avec la LFI de 0,8 M€ en AE et 0,6 M€ en CP s’explique essentiellement par des ouvertures de crédits de fonds de concours et de reports.
 
@@ -3959,7 +3847,6 @@ Les domaines d’information portent plus particulièrement sur le droit de la f
 Les crédits alloués aux établissements d’information, de consultation et de conseil familial (EICCF), ont été intégralement mobilisés soit 2 509 497 € en AE et 2 470 841 € et en CP.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 121 -->
 
 Les EICCF, sont des services spécifiques contribuant, au côté des centres de planification familiale, à informer et à accompagner les personnes en matière de vie affective, relationnelle et sexuelle. Une réforme a été menée par la DGCS, en consultation avec les têtes de réseaux des établissements concernés, qui a abouti à un décret (7 mars 2018) et une instruction (23 août 2018) dans l’objectif de rééquilibrer la répartition territoriale de ces acteurs. Une enquête menée au niveau national permet de recenser 136 structures agréées EICCF ainsi que leur financement. Son exploitation définitive permettra de disposer de données chiffrées plus fines pour les financements octroyés en 2019 ainsi que d’une cartographie des associations agréées et d’un diagnostic en matière de maillage territorial. Par ailleurs, le partenariat avec la principale tête de réseau sur ce champ (Mouvement français pour le planning familial) en matière de gouvernance des EICCF-EVARS au regard des besoins territoriaux identifiés est renforcé.
 
@@ -3980,7 +3867,6 @@ D’autres actions de lutte contre les violences (par exemple des actions de for
 - 39 projets ont été menés au niveau régional. Les autres projets se répartissent dans 21 départements.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Tous les projets portent sur les violences sexistes et sexuelles dont une grande majorité sur les conjugales. Parmi les projets soutenus, arrivent en tête ceux présentant des actions généralistes et d’accompagnement des FVV (30 projets), suivis par les projets axés sur la formation des professionnels (25 projets). Les actions de prévention et d’éducation (liant souvent éducation à la sexualité et prévention des violences) auprès des jeunes sont présentes dans 22 projets.
 
@@ -4023,7 +3909,6 @@ Dans le champ de l’emploi et de l’insertion sociale et professionnelle des f
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 123 -->
 
 281 533 € en AE et 404 725 € en CP imputées par erreur en dépenses de fonctionnement relèvent de l’intervention. Aucune dépense de fonctionnement n’est normalement imputée sur cette action.
 
@@ -4068,7 +3953,6 @@ De même, suite aux différents engagements du gouvernement (25 novembre et CIEF
 - s’orienter vers une plus grande mixité des filières et des formations.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Dans le but de dynamiser la déclinaison territoriale de l’accord-cadre signé en 2013 entre Pôle emploi, le ministère du travail, de l’emploi, de la formation professionnelle et du dialogue social et le ministère des droits des femmes, et renouvelé en avril 2015, un bilan a été dressé en janvier 2018 associant la Direction générale de la cohésion sociale (DGCS), la Délégation générale à l’emploi et la formation professionnelle (DGEFP) et Pôle emploi. De nombreuses actions partenariales, co-financées par le programme 137, ont été menées dans ce cadre au niveau local. Un nouvel accord-cadre devrait être signé entre l’État et Pôle emploi en 2020.
 
@@ -4103,7 +3987,6 @@ En 2019, les CIDFF proposant un service emploi ou un BAIE, ont informé individu
 Selon les chiffres-clé consolidés pour l’année 2018, les seuls disponibles, fournis par la tête de réseau, la Fédération nationale des CIDFF (FNCIDFF), les CIDFF proposant un service emploi ou un BAIE, ont informé individuellement 23 190 personnes. Parmi ces dernières, 8 674 personnes ont bénéficié d’un accompagnement, ce qui représente 33 895 entretiens de suivi.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 125 -->
 
 Les crédits dédiés aux projets innovants en faveur de l'égalité s’élèvent à 1 584 722 € en AE et 1 762 250 € en CP se répartissant de la manière suivante :
 
@@ -4148,7 +4031,6 @@ Dans le domaine sportif :
 - La DRDFE de Bretagne et le pôle sport de la DRDJSCS apportent un soutien à des actions pour l’accès à la pratique sportive, la féminisation des instances et la lutte contre les violences sexistes et sexuelles dans le sport : EGASPORT menée dans le Morbihan en liaison avec le Conseil départemental a permis notamment la venue de Mélissa Plaza, le 23 novembre 2019 pour sensibiliser le monde sportif à l'égalité femmes-hommes et à la lutte contre les violences faites aux femmes.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - Des Interventions dans les établissements scolaires pour une sensibilisation sur l’égalité et la mixité dans le sport en développant des épreuves sportives mixtes portées par Fémix.
 
@@ -4202,7 +4084,6 @@ Cette action finance, pour l’essentiel, les dépenses de communication portée
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 127 -->
 
 Il est à noter que les crédits imputés en AE et en CP en dépenses d’intervention l’ont été à tort et correspondent à des dépenses de fonctionnement.
 
@@ -4215,7 +4096,6 @@ La consommation sur cette action se décompose de la manière suivante :
 - 227 093 € en AE et 223 993 € en CP au titre des dépenses de fonctionnement courant des délégations régionales aux droits des femmes et à l’égalité (DRDFE) de l’outremer, à l’exception de la Martinique qui fait partie de l’expérimentation de la mise en place d’un BOP 333 « Moyens mutualisés des administrations déconcentrées ».
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4246,7 +4126,6 @@ La consommation sur cette action se décompose de la manière suivante :
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PROGRAMME 124 -->
 
 # Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative
 
@@ -4263,7 +4142,6 @@ La consommation sur cette action se décompose de la manière suivante :
 <!-- /sommaire -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4292,7 +4170,6 @@ S’agissant des crédits HT2, les moyens alloués aux 17 agences régionales de
 Le programme 124 a dû en 2019 porter, par redéploiement interne de crédits, une nouvelle vague d’indemnisation des victimes dans le cadre du contentieux relatif à la Caisse complémentaire de retraite de la fonction publique (CREF), qui n’avait pu faire l’objet d’une provision en LFI. Outre ce contentieux, le programme 124 a financé en 2019 plusieurs projets significatifs qui n’avaient pas été intégrés en LFI. On peut citer l’organisation de la participation ministérielle au G7 sous Présidence française, supporté à hauteur de 0,86 M€ par les programmes soutien (dont 0,5 M€ sur le programme 124) ou encore la communication gouvernementale concernant la réforme des retraites et la concertation citoyenne menée sur ce thème. Enfin, le programme a également cofinancé, pour environ 1 M€, deux projets informatiques majeurs retenus par le Fonds de transformation de l’action publique (FTAP) : un premier projet de transformation numérique de la protection juridique des majeurs et un second projet en faveur de l’accès et du maintien dans le logement des personnes vulnérables.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la BILAN STRATÉGIQUE jeunesse et de la vie associative Programme n° 124 131 -->
 
 En dépit d’un contexte de fin de gestion particulièrement difficile, qui a pesé sur la chaîne de la dépense (mouvements de grèves importants), les crédits du P124 hors dépenses de personnel ont été consommés à hauteur de 716,8  M€ en AE et 732,2 M€ en CP (soit respectivement 97 % et 96 % de la dotation initiale votée en LFI).
 
@@ -4319,7 +4196,6 @@ En dépit d’un contexte de fin de gestion particulièrement difficile, qui a p
 ### INDICATEUR 3.1 Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4367,7 +4243,6 @@ Source des données : Direction des ressources humaines (DRH) / sous-direction d
 Mode de calcul : Les bénéficiaires de l’obligation d’emploi, définie aux articles L5212-2 et L5212-3 du code du travail, sont listés aux articles L5212-13 et L5212-15 de ce même code. Le taux d’emploi des bénéficiaires de l’obligation d’emploi est calculé sur l’effectif physique total rémunéré des ministères sociaux. Il s’agit du taux d’emploi légal au sens du Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Ce taux peut donc intégrer les dépenses dites « déductibles » : dépenses liées au handicap donnant lieu à des unités déductibles de l’ensemble de l’effectif (à la différence du taux d’emploi « direct » qui ne les prend pas en compte).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 133 -->
 
 Depuis 2017, les données sont issues du logiciel de gestion des personnels renseigné par chaque gestionnaire, régional ou central. La mission de la diversité et de l’égalité des chances réalise une requête permettant de connaître le taux, dans le calendrier imparti par le FIPHFP. Les données présentées en RAP sont provisoires, et font l’objet d’une consolidation au 30 juin de l’année N+1.
 
@@ -4400,7 +4275,6 @@ Les ministères sociaux poursuivent depuis plusieurs années une politique volon
 Le taux d’emploi provisoire est supérieur à 6 % en 2019. Pour mémoire, ce taux d’emploi était de 6,04 % en 2017 et 6,9 % en 2018. Le taux provisoire présenté n’intègre pas l’effort financier réalisé en faveur des personnes en situation de handicap (c’est-à-dire les dépenses dites déductibles). Ainsi, les résultats provisoires de la mesure du taux d’emploi légal, sur la base de la comptabilisation des seuls effectifs   sont conformes aux prévisions, sur l’ensemble du périmètre santé et solidarité, sport, jeunesse et vie associative, travail et emploi.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Par ailleurs, la part d’agents de catégorie A en situation de handicap est en constante augmentation depuis 2017 (18,7 % en 2017, 21 % en 2018 et 25 % en 2019) sans toutefois égaler la part de catégorie A au sein de ministères sociaux (53 %).
 
@@ -4444,7 +4318,6 @@ Le numérateur couvre également les coûts internes (titre 2) de support et de 
 Conformément à la méthodologie interministérielle, le dénominateur est établi depuis plusieurs exercices à partir de l’inventaire des comptes nominatifs de messagerie.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 135 -->
 
 ### INDICATEUR 2.2 Efficience de la gestion immobilière
 
@@ -4485,7 +4358,6 @@ Mode de calcul : La méthode interministérielle de calcul des économies achats
 Pour 2019, la conférence des achats de l’État du 19 novembre 2018 a validé de nouvelles modalités d’imputation des résultats d’efficience économique des achats publics. Le principe retenu consiste désormais à comptabiliser des économies achat réalisées selon une logique de valorisation de la performance de l’acheteur (imputation au profit du service porteur de la démarche achat concernée) et d’abandonner la logique de suivi budgétaire qui prévalait jusqu’à présent (imputation au profit du service effectuant la dépense). Ainsi, une économie achat réalisée sur un marché interministériel de la Direction des achats de l’État (DAE) sera enregistrée sur le compte de la DAE et non plus sur les comptes des ministères utilisant le dit marché.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 2.4 Respect des coûts et délais des grands projets
 
@@ -4537,7 +4409,6 @@ Le report de ces charges sur 2019 pourrait impacter l’évolution du ratio à l
 Pour mémoire, la valeur du dénominateur (poste bureautique) augmente du fait d’une meilleure appréciation des effectifs d’inspecteurs élèves du travail et d’inspecteurs du travail stagiaires formés à l’Institut national du travail de l'emploi et de la formation professionnelle (INTEFP), dans le cadre du plan de transformation dans l’emploi, et dont l’équipement informatique relève du secrétariat général des ministères sociaux. A noter que cette augmentation ponctuelle n’a pas d’incidence sur la trajectoire du ratio.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 137 -->
 
 #### 2.2 – Efficience de la gestion immobilière
 
@@ -4568,7 +4439,6 @@ Cet indicateur permet la déclinaison ministérielle de l’indicateur « gains
 Pour mémoire, lors de la rédaction du PAP 2019, les objectifs 2019-2021 n’avaient pas été fixés par la DAE, ce qui n’avait pas permis de renseigner une prévision pour 2019, ni une cible pour 2020.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Les ministères sociaux ont légèrement dépassé les objectifs du triennal 2016-2018 (réalisés à 103,7 %), qui avait fixé un objectif d’économie d’achat de 6 M€ par an. On note un fléchissement du résultat net en 2018 traduisant essentiellement une baisse significative de l’assiette achats. Celle-ci est passée de 345 M€ en 2015 (référence ayant servi à fixer les objectifs du triennal) à 213 M€ en 2018, soit une baisse de 38 % sous l’effet notamment de la réorganisation territoriale et du transfert des crédits de fonctionnement courant des DRDJSCS et des DIRECCTE de métropole vers le programme 333 « Moyens mutualisés des administrations », mais également en vertu de l’effort global de maîtrise des dépenses.
 
@@ -4595,7 +4465,6 @@ S’agissant du projet « RENOIRH », celui-ci n’a pas connu, en 2019, d’a
 S’agissant du projet « SI SAMU », les coûts et délais prévisionnels globaux du projet pris en compte pour le calcul de l’indicateur en 2019 sont les mêmes que ceux présentés dans le cadre du RAP 2018.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 139 -->
 
 ### OBJECTIF 3
 
@@ -4638,7 +4507,6 @@ Deux opérations accusent cependant un retard relativement important par rapport
 Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va être poursuivi et les auteurs veilleront tout particulièrement à leurs engagements de production. De plus, le Bureau des Publications et de la Communication est maintenant associé étroitement à la réalisation de la cible et la liste des opérations, définie en comité de direction (CODIR), continuera à faire l’objet d’une vigilance accrue.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4683,7 +4551,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 141 -->
 
 <!-- tableau id=p141-t178 pages=141 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -4724,7 +4591,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4764,7 +4630,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 143 -->
 
 <!-- tableau id=p143-t178 pages=143 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -4802,7 +4667,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -4843,7 +4707,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 145 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4888,7 +4751,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p146-t136 pages=146 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -4941,7 +4803,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 147 -->
 
 <!-- tableau id=p147-t136 pages=147 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4961,7 +4822,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5008,7 +4868,6 @@ Pour 2020, l’effort engagé pour sensibiliser les bureaux aux échéances va �
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 149 -->
 
 <!-- tableau id=p149-t136 pages=149 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5051,7 +4910,6 @@ Le solde des mouvements intervenus au titre de l’exercice 2019 s’élève à 
 - du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État », dans le cadre de la contribution du programme 124 à la constitution de l’équipe du délégué interministériel à l’accueil et à l’intégration des réfugiés, pour un montant de -90 009 € en AE et CP.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 \2. Les mouvements entrants sont les suivants :
 
@@ -5082,7 +4940,6 @@ Plusieurs transferts de crédits ont été organisés par décrets en 2019 pour 
 - un virement entrant (n° 2019-1258 du 28 novembre 2019) de +400 000 € en AE et en CP, en provenance du programme 304 « Inclusion sociale et protection des personnes » au titre d’études conduites par la Direction de la recherche, des études, de l’évaluation et des statistiques (DREES) dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 151 -->
 
 ### 2) Reports de crédits pour un montant total de 23 524 562 € en AE et 6 801 164 € en CP :
 
@@ -5129,7 +4986,6 @@ Ont été rattachés par voie de fonds de concours et attribution des produits d
 Le détail par fonds de concours est précisé dans la partie « origine et emploi des fonds de concours et attributions de produits ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### 4) Loi de finances rectificative
 
@@ -5170,7 +5026,6 @@ En 2019, quatre fonds de concours destinés à financer des dépenses hors titre
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 153 -->
 
 <!-- tableau id=p153-t136 pages=153 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -5214,7 +5069,6 @@ Dans le cadre du schéma de fin de gestion, la réserve de précaution a fait l�
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p154-t127 pages=154 -->
 - **Unité** : (en ETPT)
@@ -5268,7 +5122,6 @@ Cet écart, équivalent à 0,9 % du plafond autorisé, s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 155 -->
 
 Le schéma d’emplois réalisé en 2019 sur le programme 124 est de -270 ETP, contre -250 ETP fixé en LFI 2019.
 
@@ -5323,7 +5176,6 @@ En outre la situation fin 2019 en administration centrale correspond à un effor
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p156-t136 pages=156 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5350,7 +5202,6 @@ Le tableau ci-dessous montre à ce titre que la part respective de chaque action
 La comparaison de la réalisation 2019 avec la réalisation 2018 fait apparaître une consommation d'emplois en diminution de 391 ETPT, ainsi répartie par action : -252 ETPT pour les personnels mettant en œuvre les politiques sociales et de la santé ; -67 ETPT pour les personnels mettant en œuvre les politiques du sport, de la jeunesse, de l’éducation populaire et de la vie associative ; -31 ETPT pour les personnels mettant en œuvre les politiques pour les droits des femmes ; +30 ETPT pour les personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement et -71 ETPT pour les personnels transversaux et de soutien.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 157 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -5418,7 +5269,6 @@ Les prestations sociales et allocations diverses versées en 2019 s’élèvent 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Socle Exécution 2018 retraitée
 
@@ -5441,7 +5291,6 @@ Les -3,7 M€ inscrits sur ce poste correspondent à la variation par rapport �
 L’écart constaté entre la LFI 2019 (718,7 M€) et l’exécution (714,3 M€) révèle un taux d’exécution des crédits de 98,9 %, intégrant un dégel de la réserve de précaution hors Cas pensions (0,98 M€ sur un total de 2,57 M€). Il s’explique principalement par une consommation moins élevée que prévue sur les crédits du CAS Pensions qui sont distincts des crédits de rémunération hors CAS pensions.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 159 -->
 
 <!-- tableau id=p159-t136 pages=159 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5489,7 +5338,6 @@ Les mesures catégorielles exécutées en 2019, dont le montant total s’établ
 - la mise en œuvre d’une mesure de revalorisation des des contractuels occupant des emplois de statisticiens dans les services centraux contractuels statisticiens, pour un montant de 0,14 M€ hors CAS Pensions.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p160-t136 pages=160 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -5519,7 +5367,6 @@ Elles se décomposent autour des cinq postes suivants :
 - 1,14 M€ pour le poste Autres qui correspond majoritairement à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés (par exemple frais de transport et aménagement des postes de travail).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 161 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5564,7 +5411,6 @@ La réalisation 2019 se situe en deçà du prévisionnel s’agissant des crédi
 RenoiRH est sorti en 2019 du panorama des grands projets SI de l’État piloté par la Direction interministérielle du numérique (DINUM), c’est pourquoi, aucun indicateur n’est renseigné dans la colonne « PAP 2020 ».
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p162-t178 pages=162 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5598,7 +5444,6 @@ RenoiRH est sorti en 2019 du panorama des grands projets SI de l’État piloté
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 163 -->
 
 Le montant des engagements non couverts par des paiements au 31 décembre 2019 est de 112  M€. Ces restes à payer se répartissent comme suit :
 
@@ -5611,7 +5456,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2019 e
 - le solde correspond à des engagements pluriannuels relatifs aux études et statistiques (5 %) au fonctionnement des services (3 % correspondant par exemple aux contrats de maintenance) et aux actions de communication (3 %).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5665,7 +5509,6 @@ Les dépenses de fonctionnement des services portées par l’action n° 10 reco
 Le périmètre des dépenses de fonctionnement courant sur le programme 124 a évolué par transferts successifs depuis 2017.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 165 -->
 
 Ainsi, en 2019, les crédits de fonctionnement courant ont couvert, pour les services centraux et les services déconcentrés situés en Outre-mer (à l’exception de la Martinique) les dépenses suivantes :
 
@@ -5713,7 +5556,6 @@ L’administration centrale et les services déconcentrés poursuivent leur obje
 Les services des ministères sociaux sont appelés à recourir à des prestations externes intellectuelles, qui concernent en priorité des opérations d’accompagnement des réformes et de modernisation de l’administration (appui, conseil, etc.).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les principaux projets engagés en 2019 par l’administration centrale concernent une étude sur la revue des missions des ministères sociaux dans le cadre du programme « Action publique 2022 » (0,8 M€) et l’accompagnement des services dans le cadre de la réforme de l’Organisation territoriale de l’État (OTE) (1 M€).
 
@@ -5760,7 +5602,6 @@ Dans les services déconcentrés 1 717 euros en AE et en CP ont été consommés
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 167 -->
 
 Ces dépenses regroupent l’ensemble des projets concourant à améliorer la performance de la sécurité sociale. Elles sont constituées :
 
@@ -5802,7 +5643,6 @@ L’action n° 11 regroupe les crédits dédiés aux systèmes d’information 
 - les dépenses de bureautique, pour l’administration centrale, sur l’ensemble du périmètre des ministères sociaux (y compris secteur travail), ainsi que celles effectuées par les DJSCS situées en Outre-mer (hors Martinique) ;
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - les dépenses relatives au développement, à la maintenance d’applications et de produits numériques de gestion ou visant à la mise en œuvre des politiques publiques portées par les directions métiers, pour l’administration sanitaire, sociale, du sport, de la jeunesse et de la vie associative.
 
@@ -5852,7 +5692,6 @@ Ces dépenses ont été exécutées par la direction des systèmes d’informati
 - 2,4 M€ ont été consacrés aux applications des domaines support : finances, moyens généraux, juridique et immobilier ;
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 169 -->
 
 - 2,1 M€ ont été consacrés aux applications des domaines de la solidarité, de la jeunesse, des sports et de la vie associative ;
 
@@ -5896,7 +5735,6 @@ Les dépenses d’intervention sur l’action n° 11 s’élèvent en 2019 à 94
 L’action n°12 porte l’ensemble des dépenses immobilières de l’administration centrale et des cabinets des ministères sociaux. Elle porte également les dépenses immobilières des services déconcentrés d’outre-mer de l’administration sociale, du sport, de la jeunesse et de la vie associative (hors Martinique).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p170-t145 pages=170 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5946,7 +5784,6 @@ Les dépenses d’exploitation et d’entretien du patrimoine immobilier corresp
 Les dépenses d’acquisition et construction s’inscrivent dans le cadre du schéma pluriannuel de stratégie immobilière (SPSI) d’administration centrale des ministères sociaux, qui prévoit le regroupement de leurs agents sur deux sites au lieu des quatre occupés actuellement. Le scénario d’un regroupement sur l’ancien site de l’INSEE à Malakoff a été arrêté ; les échanges avec la Ville et l’établissement public territorial (EPT) se poursuivent, sous l’autorité du Préfet des Hauts-de-Seine et de la Direction de l’immobilier de l’État (DIE), afin d'articuler au mieux le projet de l'État avec les souhaits de la ville pour son opération urbaine des « Portes de Paris ».
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 171 -->
 
 Les dépenses engagées en 2019 dans ce cadre (2,4 M€ en AE) correspondent à des dépenses d’assistance à maîtrise d’ouvrage (accompagnement technique, juridique et contractuel).
 
@@ -5989,7 +5826,6 @@ L’action n°14 couvre les dépenses de communication des services de l’admin
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -6029,7 +5865,6 @@ Les opérations  ont principalement porté sur le plan de lutte contre les noya
 - 1,2 M€ en AE et 0,8 M€ en CP pour financer la communication du Haut-commissariat à la réforme des retraites dans le cadre de la poursuite des concertations publiques démarrées en 2018 ;
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 173 -->
 
 - 1 M€ en AE et 0,9 M€ en CP pour le service public d’information en santé (SPIS) en matière de promotion pour la campagne portail SANTE.FR ;
 
@@ -6077,7 +5912,6 @@ Cette action regroupe les crédits nécessaires aux missions de coopération et 
 Ces crédits sont portés par la Délégation aux affaires européennes et internationales (DAEI).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p174-t145 pages=174 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6113,7 +5947,6 @@ Ainsi, en 2019, les crédits de fonctionnement exécutés sur l’action n°15, 
 L’écart constaté (-1,7 M€ en AE et CP) sur les crédits d’intervention de l’action n°15 entre la prévision inscrite en LFI 2019 et l’exécution s’explique par les nouvelles modalités de financement par les ministères sociaux, de l’Établissement public industriel et commercial (EPIC) Expertise France (EF), mises en place au cours de l’année 2019 : des contributions sont désormais versées en fonction de projets présentés par l’EPIC, en lieu et place de l’allocation d’une subvention globale. Ainsi, en 2019, la contribution financière du programme 124 s’est élevée à 405 293€, soit un montant très inférieur à celui budgété initialement (1,8 M€). A partir de 2020, l’enveloppe prévisionnelle de crédits d’intervention, inscrite en LFI sur l’action n°15, tient compte de ce nouveau schéma de financement.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 175 -->
 
 S’agissant des autres dépenses d’intervention, la consommation des crédits se situe à un niveau très proche des montants inscrits en LFI 2019. Elles correspondent au financement de contributions volontaires à différents programmes de coopération prévus par des conventions pluriannuelles, pour un montant global de 2,63 M€, à savoir :
 
@@ -6155,7 +5988,6 @@ L’écart constaté (+1 M€ en AE) entre la prévision inscrite en LFI et l�
 - d’un redéploiement interne de +0,6 M€ depuis l’action « Systèmes d’information », dans le cadre de la refonte du Fichier national des établissements sanitaires et sociaux (FINESS).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p176-t145 pages=176 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6202,7 +6034,6 @@ Outre la réalisation des travaux récurrents (notamment la collecte de la stati
 Par ailleurs, la préparation de l’enquête nationale périnatale 2021 en collaboration avec la DGS, la DGOS, l’INSERM et Santé Publique France a été initiée.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 177 -->
 
 ### 2. Valorisation des travaux : 0,4 M€ en AE et en CP
 
@@ -6235,7 +6066,6 @@ Les dépenses d’intervention dans ce domaine ont permis en 2019 de contribuer 
 Les dépenses d’intervention des services déconcentrés ont été consommées en 2019, dans le domaine de l’observation de la solidarité, pour un montant de 0,3 M€ en AE et CP.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 17
 
@@ -6284,7 +6114,6 @@ L’écart de 23 M€ constaté entre les crédits inscrits en LFI et la consom
 Constitués des personnels mettant en œuvre les politiques sociales et de santé, les effectifs de l’action 18 s’élèvent à 3 011 ETPT annuels, soit 31,8 % des emplois consommés en 2019.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 179 -->
 
 <!-- tableau id=p179-t145 pages=179 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6324,7 +6153,6 @@ Constitués des personnels mettant en œuvre les politiques du sport, de la jeun
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 20
 
@@ -6365,7 +6193,6 @@ Constitués des personnels mettant en œuvre les politiques pour les droits des 
 Constitués des personnels mettant en œuvre les politiques de la ville, du logement et de l’hébergement, les effectifs de l’action 21 s’élèvent à 806 ETPT annuels, soit 8,5 % des emplois consommés en 2019.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 181 -->
 
 <!-- tableau id=p181-t145 pages=181 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6405,7 +6232,6 @@ Constitués des personnels transversaux et de soutien, les effectifs de l’acti
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 23
 
@@ -6455,7 +6281,6 @@ Les dépenses de fonctionnement sur l’action n°23 s’élèvent en 2019 à 22
 Les dépenses d’action sociale sur le titre 3 s’élèvent en 2019 à 5,5 M€ en AE et 5,3 M€ en CP. La justification de cette consommation est décrite dans la partie dépenses de personnel - Action sociale Hors titre 2 de la justification au premier euro.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 183 -->
 
 ### Formation
 
@@ -6496,7 +6321,6 @@ Les dépenses destinées à l’accompagnement des cadres des ministères sociau
 Les dépenses d’intervention s’élèvent en 2019 à 113 465 € en AE et 109 521 € en CP et correspondent à des subventions versées à diverses associations culturelles et sportives au titre de l’action sociale, par les services déconcentrés.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -6530,7 +6354,6 @@ Sur le programme 124, des crédits ont été alloués en 2019 à des opérateurs
 Bien que le programme 124 ne soit pas chef de file pour ces opérateurs, les crédits alloués sont comptabilisés comme des « Subventions pour charge de service public » (catégorie budgétaire 32) dans la mesure où il s’agit de crédits destinés à des entités dites « contrôlées ». Une subvention de 13 000 € a été allouée par une DRDJCS à une Université (sur l’action n°16) sur la catégorie budgétaire 64 « Transfert aux autres collectivités », suite à une erreur d’imputation.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 185 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -6578,12 +6401,10 @@ L’écart au plafond 2019 s’élève à 136 ETPT (8 168 plafond LFI 2019 - 8
 Le schéma d’emploi (SE) prévisionnel de -210 ETP a été atténué par une mesure technique de +50 ETP afin, notamment, de prendre en compte la création de l’ARS de Mayotte et du centre de ressources national (CRN). Installé en 2019, le CRN est localisé au sein de l’ARS Nouvelle Aquitaine, compte cinq professionnels à temps plein et a notamment pour objectifs de soutenir les ARS ultramarines (sécurisation juridique, supervision financière, aide dans les projets immobiliers, expertise médicale, …) et d’accompagner des transferts de compétences vers les collaborateurs de ces agences.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’effort demandé aux ARS visait donc en 2019 une baisse de 160 ETP aux ARS. Le SE 2019 réalisé (-123 ETP) est proche de cette cible. Il traduit un effort important des ARS de rationalisation de leurs effectifs dans un contexte de maintien voire de développement de leurs missions.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 187 -->
 
 ## OPÉRATEURS
 
@@ -6604,7 +6425,6 @@ Le personnel des ARS est diversifié : il rassemble des fonctionnaires, des con
 Une enquête activité annuelle permet d’identifier finement les missions auxquelles sont dédiés les agents des ARS. Selon cette enquête, la répartition des effectifs des ARS au 31 décembre 2018 est la suivante :
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2019 -->
 
 Le renforcement du niveau départemental des agences, afin de permettre un meilleur maillage de leur action et une plus grande proximité avec les citoyens, a été traduit en objectif stratégique dans le cadre de la nouvelle génération de contrats pluriannuels d’objectifs et de moyens (CPOM) et par des mesures visant à valoriser fonctionnellement le positionnement des directeurs des délégations départementales des ARS.
 
@@ -6641,7 +6461,6 @@ Aussi, 53 % d’entre elles ont élaboré et validé leur schéma pluriannuel d
 Ces retours montrent une tendance à la rationalisation des surfaces et à la mutualisation de certaines fonctions, à une réelle prise de conscience en matière de développement durable et une volonté d’intégrer les bâtiments domaniaux dans la mesure du possible et libérer les surfaces locatives.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 189 -->
 
 ### Rationalisation des fonctions support
 
@@ -6689,7 +6508,6 @@ Un groupement de commandes permanent associant l’ensemble des ARS a été cons
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2019 -->
 
 Le programme 157 finance deux dispositifs d’intervention (le dispositif « emplois accompagnés » et une partie des Centres Régionaux pour l’enfance et l’adolescence -CREAI) qui étaient inscrits, jusqu’au 1 er janvier 2019, dans les budgets principaux des ARS. Désormais ces crédits sont intégrés au Fonds d’intervention régionale et donc pilotés via le budget annexe des ARS. L'inscription des crédits correspondant en transfert est une erreur de catégorisation.
 
@@ -6724,7 +6542,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 191 -->
 
 <!-- tableau id=p191-t164 pages=191 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -6772,7 +6589,6 @@ Le montant de crédits de 7 319 000 € versés par le programme 157 relèvent 
 L'inscription d'un montant de financement de l'actif par l'État provient d'un erreur d'imputation de la part de 4 ARS. Aucune dotation en fonds propre n'a été réalisée en 2019.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p192-t144 pages=192 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6831,7 +6647,6 @@ L'inscription d'un montant de financement de l'actif par l'État provient d'un e
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2019 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 193 -->
 
 <!-- tableau id=p193-t141 pages=193 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6881,7 +6696,6 @@ La baisse significative du solde budgétaire par rapport à 2018 (solde déficit
 Il est à noter que les montants des dépenses de personnel et de fonctionnement mentionnés dans le tableau des autorisations budgétaires sont différents de ceux indiquées dans le tableau du compte de résultat. En effet, les dépenses fiscales sur rémunération sont comptées dans les dépenses de personnel en comptabilité budgétaire, tandis qu’elles font partie des charges de fonctionnement en comptabilité générale.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p194-t174 pages=194 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS

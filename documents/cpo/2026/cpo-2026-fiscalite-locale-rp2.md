@@ -112,7 +112,6 @@ INTRODUCTION ...................................................................
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
 
 # SYNTHÈSE
 
@@ -149,7 +148,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 ### *
 
 <!-- p. 8 -->
-<!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
 
 # LISTE DES CONSTATS
 
@@ -175,7 +173,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
 
 # LISTE DES PROPOSITIONS
 
@@ -190,7 +187,6 @@ Sur le fondement de ces observations, plusieurs hypothèses d’évolution de la
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
 
 # INTRODUCTION
 
@@ -229,7 +225,6 @@ La seconde précision tient à l’ambiguïté même des notions de fiscalité e
 Entre ces deux pôles, plusieurs situations intermédiaires peuvent être identifiées. Il en va ainsi, d’abord, des mécanismes de dégrèvement, dans lesquels la collectivité perçoit un produit supérieur à celui effectivement acquitté par le contribuable, la différence étant prise en charge par l’État et intégrée au produit voté. Il en va ensuite des impositions reposant sur une assiette territorialisée mais dépourvues de véritable liberté de taux. Le lien fiscal subsiste alors, dans la mesure où l’évolution spontanée de l’assiette dépend de l’attractivité du territoire, mais il demeure nécessairement atténué. Il en va enfin des mécanismes de partage d’impôt, qui s’apparentent, en réalité, à des dotations indexées sur le produit budgétaire d’impositions nationales. Dans cette hypothèse, le lien fiscal avec le territoire est, sauf exceptions, inexistant.
 
 <!-- p. 14 -->
-<!-- entete-page: FISCALITÉ LOCALE ET INÉGALITÉS SOCIALES ET TERRITORIALES -->
 
 ## 1. Depuis 20 ans, les inégalités de recettes fiscales entre territoires demeurent significatives, mais leur ampleur varie selon les strates de collectivités
 

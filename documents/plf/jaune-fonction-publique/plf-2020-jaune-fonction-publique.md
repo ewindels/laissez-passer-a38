@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -48,7 +47,6 @@ errata: []
 ### Fiches thématiques
 
 <!-- p. 7 -->
-<!-- entete-page: VUES D'ENSEMBLE -->
 
 #### L’emploi public 1
 
@@ -57,12 +55,10 @@ errata: []
 #### Les rémunérations dans la fonction publique 3
 
 <!-- p. 9 -->
-<!-- entete-page: Vues d'ensemble -->
 
 # 1 L’emploi public
 
 <!-- p. 11 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -105,7 +101,6 @@ Les femmes, déjà majoritaires dans la fonction publique (62 % des agents de la
 ###### Enfin, la rotation du personnel continue de s’accentuer, avec des augmentations des nombres d’entrants (+ 8,3 % soit 7,1 % hors recrutement d’anciens contrats aidés) et de sortants (+ 4,9 %).
 
 <!-- p. 12 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -144,7 +139,6 @@ Champ : Emplois principaux, tous statuts, situés en France (métropole + DOM, h
 Dans une approche économique alternative, généralement utilisée pour les comparaisons internationales, les « administrations publiques » (au sens de la comptabilité nationale, incluant des organismes privés à financement public) emploient 6,100 millions de personnes en France (métropole + DOM) fin 2016.
 
 <!-- p. 13 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -176,7 +170,6 @@ Un cinquième des agents ne travaillent pas à temps complet, fin 2017. Ils trav
 [^1]: 1 Les bénéficiaires de contrats aidés ne sont donc pas comptés dans les « agents publics » car ce sont des salariés de droit privé. Formellement, les apprentis ne sont pas des agents publics mais sont comptés avec eux dans cette publication. 2 Dans la suite et dans les fiches thématiques, est regroupé sous le terme d’EPA l’ensemble des établissements publics nationaux hors établissements publics industriels et commerciaux, à savoir les EPA proprement dits, les EPLE, les autorités administratives indépendantes ou encore les établissements publics à caractère scientifique et technique.
 
 <!-- p. 14 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -241,7 +234,6 @@ Champ emploi total : Salariés et non-salariés des secteurs public et privé, y
 Encadré 1 : les premières estimations d’emploi pour 2018 D’après l’estimation trimestrielle de l’évolution de l’emploi publiée par l’Insee, on observe une légère hausse de 2 300 emplois dans la fonction publique au quatrième trimestre 2018 après une augmentation des effectifs au 3e trimestre (+3 800). Etant donnée la baisse du 1er semestre (-16 300), sur un an (entre fin 2017 et fin 2018), l’emploi dans la fonction publique reculerait de 10 200 unités (soit -0,2%).
 
 <!-- p. 15 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -298,7 +290,6 @@ Type de données : Trimestrielles, Bénéficiaires au 31 décembre 2018.
 (1) Regroupe les communes, les établissements communaux et intercommunaux.
 
 <!-- p. 16 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -343,7 +334,6 @@ En dix ans, la répartition des effectifs par versant s’est modifiée notammen
 De 2004 à 2014, le nombre d’agents dans la FPE a diminué chaque année en lien d’une part avec des suppressions de postes et d’autre part avec des transferts vers la FPT dans le cadre de la décentralisation. Ainsi, en effectifs physiques, la part de la FPE dans l’ensemble de la fonction publique a fortement diminué sur la période passant de plus de la moitié en 2003 à 43,9 % en 2014. Depuis 2015, les effectifs de la FPE progressent à nouveau. Hors bénéficiaires de contrats aidés, le nombre d’agents de l’État augmente de 18 700 postes (Figure V 1-4), dont 11 500 postes correspondent à l’intégration comme contractuels de droit public d’anciens bénéficiaires de contrat aidé de ce même versant.
 
 <!-- p. 17 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -358,7 +348,6 @@ Avec 18 500 postes supplémentaires (+1,4 %), la hausse de l’emploi au minist
 Les effectifs du ministère de l’Intérieur et de l’Outre-mer augmentent de 1,2 %, soit +3 600 postes provenant intégralement de la police et de la gendarmerie nationale (+4 600 postes), notamment dans le cadre du plan de lutte antiterrorisme avec +2 700 pour la police (+1,9 %) et +1 900 pour la gendarmerie (+1,9 %).
 
 <!-- p. 18 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -405,7 +394,6 @@ Enfin, le ministère de la Justice connaît une nouvelle augmentation significat
 En dehors de ces trois ministères, le nombre d’agents de l’État diminue de 4 700 en 2017, dont 3 500 dans les ministères économiques et financiers et au ministère de l’Écologie. Ces derniers avaient connu une réduction d’effectifs encore plus importante en 2016. Dans les ministères économiques
 
 <!-- p. 19 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -422,7 +410,6 @@ Les effectifs sont presque stables dans les collectivités territoriales (-0,1 %
 La hausse de l’emploi dans les établissements intercommunaux est notamment liée à des transferts au sein du bloc communal : 15 400 agents travaillent en 2017 dans des établissements intercommunaux alors qu’ils travaillaient fin  2016 dans des communes ou des établissements communaux. Parmi eux, 4 500 travaillent dans les établissements créés en 2017 (métropoles de Toulouse, Rennes et Tours et les communautés urbaines de Clermont-Ferrand, Caen et Poitiers, créées en 2017 à la place des anciennes communautés d’agglomération). Au total, les effectifs du secteur communal qui regroupe communes, établissements communaux et intercommunaux augmentent en 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -458,7 +445,6 @@ Hors contrats aidés, les effectifs de la FPH ont augmenté de 0,7 % en 2017 (Fi
 Comme les années précédentes, l’emploi augmente moins dans les hôpitaux publics (+0,4 %) que dans les établissements médico-sociaux. Aussi, leur poids dans le versant diminue de 0,3 point pour s’établir à 87,7 %. Il était de 90,3 % en 2012. En leur sein, le nombre de médecins et internes augmente de 1,7 %, à un rythme supérieur à celui des dix dernières années (+1,3 % en moyenne par an). Le nombre d’internes (+3,0 %) augmente davantage que le nombre de médecins (+1,1 %). L’emploi dans les établissements d’hébergement pour personnes âgées (EHPA) continue d’augmenter (+3,1 %) mais à un rythme inférieur à celui observé entre 2007 et 2017 (+4,3 %). Leur part dans l’effectif total de la FPH est passée de 6,8 % à 8,7 % entre 2012 et 2017.
 
 <!-- p. 21 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -493,7 +479,6 @@ Dans la FPE, le nombre de fonctionnaires est stable. Sous l’effet des créatio
 Comme en 2016, le nombre de contractuels augmente fortement en 2017. Le poids des contractuels augmente de 0,7 point (18,4 % de l’effectif total de la fonction publique). Leur augmentation est plus soutenue que la tendance globale depuis 2007 (en moyenne +0,3 point par an) tient en grande partie à la transformation en contractuels de droit public d’anciens bénéficiaires de contrats aidés. En neutralisant cet effet, l’emploi des contractuels augmenterait de 0,3 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -532,7 +517,6 @@ En revanche, la proportion de contractuels en CDI souhaitant avoir un autre empl
 Les mêmes types d’écarts sont observés dans le privé où 11 % des salariés en CDI souhaitent changer d’emploi contre 23 % des salariés en CDD.
 
 <!-- p. 23 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -560,7 +544,6 @@ Le nombre de militaires augmente de 0,5 % (+1 500) après une hausse de 5 100 en
 Enfin le nombre d’agents relevant des « autres catégories et statuts » est stable dans l’ensemble de la fonction publique. Il baisse dans la FPE et dans la FPT et augmente dans la FPH, en lien avec la hausse du nombre de médecins (+1,7 %). Dans la FPE, la diminution du nombre d’ouvriers d’État (-2 200) est plus importante que l’augmentation du nombre d’apprentis (+1 200), dans le cadre de la poursuite du plan de relance de l’apprentissage adopté en 2015, et d’enseignants du privé sous contrat (+600). Dans la FPT, la baisse totale (-2,4 %) résulte d’une diminution de 1,9 % du nombre d’assistants maternels (-900) et de celui des collaborateurs de cabinet (-400 emplois).
 
 <!-- p. 24 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -613,7 +596,6 @@ Lecture : Parmi les nouveaux apprentis embauchés par la FPE en 2018, 28,0 % l�
 (1) Dans l’ensemble de cet encadré, les données relatives à l’année 2018 sont considérées comme semi-définitives. Elles sont en effet susceptibles d’être légèrement révisées lors de la prochaine publication. (2) Pour plus de détail sur les bénéficiaires des nouveaux contrats d’apprentissage dans la fonction publique en 2018, consulter « Les nouveaux apprentis dans la fonction publique en 2018 », Stats Rapides no 52, DGAFP, juillet 2019.
 
 <!-- p. 25 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -628,7 +610,6 @@ Ainsi, dans la FPE, les agents de catégorie A sont majoritaires (56,0 %), nota
 Enfin, dans la FPH, près d’un agent sur deux appartient à la catégorie C. En dix ans, leur part est restée quasi stable. En revanche, la part des agents de catégorie A a augmenté de 18 points tandis que celle des agents relevant de la catégorie B a diminué d’autant. Cette évolution s’explique par des mesures de revalorisations qui ont entraîné des requalifications de certains corps de catégorie B en catégorie A. Ce fut d’abord le cas pour les corps des infirmiers spécialisés au début des années 2000, suivis par les infirmiers diplômés d’État en 2010. Ainsi, alors qu’en 2011, près de 41 % des infirmiers de la FPH relevaient de la catégorie B, ils ne sont plus que 27 % fin 2017. Entre fin 2016 et fin 2017, la tendance générale se poursuit : la part des agents de catégorie A a augmenté de 1,4 point.
 
 <!-- p. 26 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -658,7 +639,6 @@ Enfin parmi les agents de catégorie A, on distingue des agents de catégorie 
 Fin 2017, on compte 77,3 agents publics, hors contrats aidés, en équivalent temps plein (ETP) pour 1 000  habitants. Toutefois, l’implantation des militaires sur le territoire répondant à des objectifs particuliers, on utilise le taux d’administration civil hors bénéficiaires de contrats aidés pour comparer les poids relatifs de la fonction publique de plusieurs territoires. En 2017, la France métropolitaine et les DOM (hors Mayotte) comptent ainsi 72,7 agents civils en ETP pour 1 000 habitants (Figure V 1-9). Ce taux est sensiblement plus élevé dans les DOM (86,3 ETP pour 1 000 habitants) et en Corse (81,2 ETP pour 1 000 habitants), départements qui du fait de leur isolement et de leur éloignement doivent réunir sur un territoire restreint l’ensemble des services publics. Au sein de la France métropolitaine, le taux d’administration est plus élevé en Île-de France (81,6 ETP pour 1 000 habitants) que dans le reste du pays (70,1 ETP pour 1 000 habitants). Cette plus forte concentration francilienne de l’emploi public s’explique par la spécificité de la région parisienne qui concentre les services centraux des ministères, de nombreuses administrations ou encore de grands centres hospitaliers, en témoigne le taux d’administration de 142,8 ETP pour mille habitants dans la capitale. Par ailleurs, les spécificités de la ville, son pouvoir d’attraction économique et touristique entraînent des besoins en services publics plus importants. La région Pays de la Loire est celle où ce taux est le plus faible (64 ETP pour 1 000 habitants). Depuis 2007, le
 
 <!-- p. 27 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -690,7 +670,6 @@ Taux d’administration : nombre d’agents civils de la fonction publique (conv
 En France métropolitaine, le nombre d’agents civils augmente dans toutes les régions (Figure V 1-10). Comme en 2016, la Corse est la région dans laquelle le nombre d’agents civils augmente le plus (+2,3 % après +1,8 % en 2016), en lien avec une augmentation de 4,1 % du nombre d’agents territoriaux, à la veille de la mise en place de collectivité territoriale unique. Par ailleurs, en Île-de-France, le nombre d’agents publics augmente moins qu’ailleurs alors que le nombre d’agents de la FPE y augmente le plus vite (+1,2 %). La hausse modérée du nombre d’agents civils dans cette région est liée à des baisses dans la FPT et la FPH. À l’inverse dans les Hauts-de-France, l’évolution demeure faible car le nombre d’agents dans la FPE diminue alors qu’il augmente légèrement dans les deux autres versants. En outre-mer, comme en 2016, le nombre d’agents civils augmente davantage qu’en métropole. En Guadeloupe, il diminue dans la FPE (-0,5 %) mais il augmente de 1,9 % dans la FPT et de 1,3 % dans la FPH. Enfin, en Guyane, malgré un nombre d’agents civils en forte hausse (+4,8 %) porté par l’augmentation du nombre d’agents de l’État (+8,6 %), la forte croissance de la population guyanaise en 2016 (+6,0 %) entraîne une diminution de plus d’un point du taux d’administration civil.
 
 <!-- p. 28 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -739,7 +718,6 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi.
 Champ : Emplois principaux, civils, situés en métropole + DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés.
 
 <!-- p. 29 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -770,7 +748,6 @@ Dans un maillage plus fin que la région, on constate une plus grande hétérog�
 25% des zones d’emploi des unités urbaines de 100 à 500 000 habitants (Limoges, Besançon, Poitiers, Brest, Amiens par exemple) et 10% des zones de moins de 100 000 habitants (comme Draguignan, Ajaccio, Châlons-en-Champagne, Bourges) ont un taux d’administration comparable ou supérieur à celui des grandes métropoles. À l’inverse, certaines zones d’agglomérations de plus de 100 000 habitants cumulent une faible présence des différents blocs d’emploi ; c’est le cas notamment de Thionville, Villefranche-sur-Saône, Douai, Saint-Omer, Mulhouse ou Saint-Nazaire dont le taux d’administration est inférieur à 6,5.
 
 <!-- p. 30 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -853,7 +830,6 @@ Lecture : On compte 9,9 emplois publics pour 100 habitants en Île-de-France, do
 (1) Dherbécourt C. et Deschard F. (2019), « La répartition territoriale des emplois publics », Note d’analyse et document de travail France Stratégie, téléchargeables sur https://www.strategie.gouv.fr/publications/repartition-territoriale-emplois-publics. Les données détaillées pour chaque zone d’emploi et chaque région peuvent être téléchargées à la même adresse. (2) Emplois civils de Siasp, hors contrats aidés, emplois de La Poste, de la Banque de France et des organismes de Sécurité sociale des données ACOSS, mesurés en équivalent temps plein au 31 décembre 2015, et emplois militaires de Siasp mesurés en équivalent temps plein au 31 décembre 2016. (3) Faute de données ces emplois n’ont pas été ventilés entre services locaux et non locaux.
 
 <!-- p. 31 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -866,7 +842,6 @@ Les femmes sont majoritaires dans les trois catégories hiérarchiques. C’est 
 À l’exception de la FPH, les femmes sont plus nombreuses parmi les contractuels que parmi les fonctionnaires. Dans la FPT, 67 % des agents contractuels sont des femmes contre 59 % des fonctionnaires. Dans la FPE (hors enseignants), l’écart est même un petit peu plus marqué (63 % contre 53 %). Dans la FPT et la FPE, la part des femmes dans les « autres catégories et statuts », qui comprend notamment les enseignants du privé sous contrat, les ouvriers d’État et les apprentis, est plus élevée mais très variable entre chaque catégorie de statut. Particulièrement dans la FPT, les femmes occupent 84 % de ces emplois, dont 81 % des agents sont des assistants maternels et familiaux. Enfin, la proportion de femmes a augmenté de 0,4 point en 2017 et de 2 points en dix ans parmi les militaires, statut le moins féminisé avec 16 % de femmes en 2017.
 
 <!-- p. 32 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -907,7 +882,6 @@ Les agents de la fonction publique sont plus âgés que ceux du secteur privé (
 Entre fin 2010 et 2017, l’âge moyen des agents de la fonction publique s’est accru de 1,3 an en passant de 42,1 ans à 43,4 ans. En sept ans, la part des agents de 50 ans et plus a augmenté de 4,6 points. Ils représentent désormais près de 34 % des agents de la fonction publique (en hausse de 0,4 point par rapport à 2016). Leur nombre continue d’augmenter à un rythme bien supérieur à celui de l’ensemble des agents de la fonction publique tous âges confondus (+1,9 % contre +0,8 %). Fin 2017, la part des moins de 30 ans s’élève à 14 % après une légère augmentation de 0,1 point par rapport à 2016 grâce notamment à l’emploi comme contractuel de nombreux contrats aidés, majoritairement jeunes, précédemment exclus du décompte de l’emploi public. Cette part était stable en 2016 et diminuait les cinq années précédentes.
 
 <!-- p. 33 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -957,7 +931,6 @@ Dans la FPE, l’âge moyen est de 42,5 ans mais, hors militaires, il atteint 4
 [^50]: 50 000 40 000 30 000 20 000 10 000 0 10 000 20 000 30 000 40 000 50 000 15
 
 <!-- p. 34 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -988,7 +961,6 @@ En 2017, comme en 2016, la part des 50  ans et plus a augmenté dans toutes les
 Les agents relevant de la catégorie A+ sont en moyenne âgés de 48,8 ans soit 5,4 ans de plus que l’âge moyen de l’ensemble des agents de la fonction publique. Cet âge moyen est en hausse de 4 mois par rapport à 2016. Les agents de moins de 30 ans occupent 1,8 % de ces emplois (en baisse de 0,1 point par rapport à 2016). À l’opposé, 48,9 % d’entre eux sont âgés de 50 ans et plus. Les agents de catégorie A+ de la FPT (52,4 ans) sont plus âgés que ceux des deux autres versants.
 
 <!-- p. 35 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -1005,7 +977,6 @@ Le nombre d’entrants dans la FPT s’établit à 168 300, hors mouvement inter
 Enfin, dans la FPH, l’augmentation du nombre d’entrants provient de la hausse de 8,9 % du nombre de contractuels entrants (dont 1,6 point par transformation d’anciens contrats aidés) qui s’accompagne d’une baisse du nombre de fonctionnaires entrants (-0,8 %). En revanche, le nombre
 
 <!-- p. 36 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -1018,7 +989,6 @@ La moyenne d’âge des entrants est de 33 ans et celle des sortants de 43 ans
 Enfin, les femmes sont majoritaires dans les effectifs des entrants ou des sortants quel que soit le statut, à l’exception des militaires. Elles représentent 18 % des militaires entrants soit 2 points en plus qu’en 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -1038,7 +1008,6 @@ Enfin, les femmes sont majoritaires dans les effectifs des entrants ou des sorta
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -1203,7 +1172,6 @@ Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires 
 Lecture : En 2017, 5,5 % des entrants contractuels intègrent la fonction publique à 24 ans.
 
 <!-- p. 39 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 1.1 L’emploi dans la fonction publique en 2017 1
 
@@ -1262,7 +1230,6 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi.
 Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires de contrats aidés, situés en France (métropole + DOM, hors COM et étrangers), hors Mayotte.
 
 <!-- p. 40 -->
-<!-- entete-page: 1 Vues d'ensemble -->
 
 ###### L’emploi public
 
@@ -1275,7 +1242,6 @@ Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires 
 - Büsch F. et Mainguené A. (2018), « La baisse des effectifs dans la fonction publique territoriale se poursuit en 2017 », BIS No 128, décembre 2018, DGCL.
 
 <!-- p. 41 -->
-<!-- entete-page: Vues d'ensemble -->
 
 # 2 Les flux de personnels dans les trois versants
 
@@ -1286,7 +1252,6 @@ Champ : Postes principaux (définitions) au 31 décembre, hors bénéficiaires 
 ###### Les départs à la retraite dans la fonction publique 2.2
 
 <!-- p. 43 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1317,7 +1282,6 @@ Après une hausse du nombre de postes offerts en 2016, l’année 2017 connaît 
 [^1]: 1 Direction générale de l’administration et de la fonction publique, département des études, des statistiques et des systèmes d’information (DGAFP – Dessi).
 
 <!-- p. 44 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1346,7 +1310,6 @@ Le nombre d’emplois offerts aux recrutements externes sans concours, y compris
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1399,7 +1362,6 @@ En 2017, l’État a pourvu 90 % des postes offerts2 par le recrutement de 38 36
 [^2]: 2 Pour la septième année consécutive, le niveau effectif des recrutements est inférieur à celui du nombre de postes offerts qui habituellement intègre des recrutements sur liste complémentaire suite à l’apparition de besoins nouveaux après publication des arrêtés d’ouverture de concours au -RXUQDOR৽FLHO.
 
 <!-- p. 46 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1442,7 +1404,6 @@ La voie du concours unique passe de 1 152 recrutements en 2016 à 798 en 2017, 
 Pour le troisième concours, le nombre de recrutements a progressé mais évolue moins rapidement que les postes offerts en 2017, soit une hausse de 17,8 % pour les postes offerts et de 16,0 % pour les recrutés. Ce concours est réservé aux personnes ayant déjà une expérience professionnelle dans le privé ou un mandat électoral.
 
 <!-- p. 47 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1535,7 +1496,6 @@ Note : Pour répondre à des besoins imprévus (par exemple vacances de postes s
 [^10]: 10 000
 
 <!-- p. 48 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1615,7 +1575,6 @@ Pourtant, en 2017, l’offre totale d’emplois via les recrutements externes a 
 On observe cette baisse selon le type de recrutement externe uniquement pour les concours externes et uniques ; Aux seuls concours externes, la sélectivité baisse de 0,6 point, passant ainsi de 7,9 en 2016 à 7,3 en 2017. De même, au concours unique, la sélectivité diminue par rapport
 
 <!-- p. 49 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1660,7 +1619,6 @@ Lecture : En 2017, la sélectivité des concours de catégorie A s’établit �
 La sélectivité dans la catégorie  B diminue de 0,5 point en 2017 (11,3 en 2017 contre 11,8 en 2016) malgré le repli du nombre de postes offerts. En effet, le nombre de candidats présents diminue (-30,2 %) plus fortement que le nombre de postes offerts (-24,1 %). Le nombre d’admis diminue fortement pour les gardiens de la paix mais les présents diminuent plus encore, si bien que la sélectivité recule à 5,8 (contre 9,2 en 2016 et 7,6 en 2015). Pour les contrôleurs des finances publiques, les greffiers et dans une moindre mesure les techniciens de recherche de l’Enseignent supérieur, les admis reculent mais la sélectivité augmente, grâce à une moindre baisse du nombre
 
 <!-- p. 50 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1741,7 +1699,6 @@ Source : GRECO Report, DGAFP – Dessi.
 Lecture : 71,4 % des agents recrutés en 2017 occupent des emplois de catégorie A dans la FPE.
 
 <!-- p. 51 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1766,7 +1723,6 @@ Enfin, certains concours font exception et permettent d’accéder à la catégo
 [^3]: 3 Les organisateurs de recrutements renseignent généralement dans l’enquête le niveau d’études requis au moment de l’inscription mais dans certains cas celui au moment de la titularisation. Le niveau d’études requis au moment de l’inscription des candidats et au moment de la titularisation des lauréats est généralement le même. Cependant, il peut différer notamment pour les concours d’enseignants. Pour ces concours, c’est le niveau d’étude au moment de la titularisation (Bac +5) qui a été renseigné par le ministère de l’Éducation nationale.
 
 <!-- p. 52 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -1893,7 +1849,6 @@ C C hors inconnu
 Source : GRECO Report, DGAFP – Dessi.
 
 <!-- p. 53 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -1966,7 +1921,6 @@ Enfin, les recrutements en catégorie C représentent 14,8 % du recrutement tot
 Le niveau de diplôme des recrutés dans cette catégorie est inconnu dans 15,0 % des cas en 2017. Parmi ceux pour lesquels il est connu, 16,5 % avaient un niveau supérieur ou égal au Bac +4, 35,7 % un niveau Bac +2 ou Bac +3 et 33,6 % un niveau Bac.
 
 <!-- p. 54 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2046,7 +2000,6 @@ Lecture figure a : En 2017, la FPE a organisé 419 concours externes. Parmi ces
 Lecture figure b : Les sélections internes (concours internes, examens professionnels et concours de titularisation réservés - loi Sauvadet) avec épreuve de RAEP représentent 42,8 % de l’ensemble des sélections internes en 2017.
 
 <!-- p. 55 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2087,7 +2040,6 @@ En revanche, pour les postes de catégories B et C, si les femmes restent major
 Toutes catégories hiérarchiques confondues, la part des femmes dans les recrutements externes de l’État augmente avec le niveau de diplôme détenu, excepté pour les titulaires d’un Bac +5 et plus (Figure V2.1-12). Elles sont systématiquement majoritaires parmi les lauréats possédant un diplôme de niveau supérieur à Bac +3 (hors doctorat 47,1 %) et minoritaires en deçà. Depuis 2017, les titulaires d’un Bac +2 sont également majoritaires (55,6 % des recrutés).
 
 <!-- p. 56 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2131,7 +2083,6 @@ En 2017, les ministères économiques et financiers, la Défense, l’Écologie 
 En 2017, les ministères de l’enseignement enregistrent un léger recul de leurs recrutements (-224 postes). Le corps des adjoints administratifs a diminué fortement passant de 872 recrutés en 2016 à 360 en 2017. Les adjoints techniques de la recherche ont également baissé leur
 
 <!-- p. 57 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2160,7 +2111,6 @@ Ces emplois déconcentrés sont à pourvoir très majoritairement à l’Éducat
 Le ministère de l’Intérieur a diminué le nombre de postes offerts à un niveau déconcentré (1 933 postes en 2017 après 3 188). Mais, en 2016, il avait organisé un concours exceptionnel de gardiens de la paix, en plus de la session habituelle.
 
 <!-- p. 58 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2181,7 +2131,6 @@ Le concours d’attachés territoriaux n’a pas été organisé cette année, c
 Contrairement à la FPE, qui recrute essentiellement par concours et sur des postes de catégorie A, le profil du recrutement dans la FPT est à l’image de la structure de ses effectifs. Ainsi, en 2017, près de 47 % des recrutements concernent des emplois de catégorie C (11 % dans la FPE) (Figure V2.1-14).
 
 <!-- p. 59 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2232,7 +2181,6 @@ Les concours d’accès aux emplois de catégorie A (professeurs de la Ville de
 La catégorie  B représente 37,0 % des recrutements sur concours de fonctionnaires de la FPT avec 4 232 admis, en hausse par rapport à l’année précédente (+377 agents). En 2017, les centres de gestion de la FPT ont organisé le recrutement de rédacteurs (1 160  admis) d’animateurs (369 admis), contrairement à l’année précédente où ces concours n’avaient pas été organisés. Les concours de techniciens et de techniciens principaux n’ont pas eu lieu en 2017 alors qu’en 2016, 1 688 techniciens avaient été admis.
 
 <!-- p. 60 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les flux de personnels dans les trois versants de la fonction publique
 
@@ -2292,7 +2240,6 @@ Dans la fonction publique territoriale hors la Ville de Paris, la sélectivité 
 La sélectivité des concours de la Ville de Paris est plus élevée que dans le reste de la fonction publique territoriale. Pour la catégorie A, elle baisse de 3,8 points par rapport à l’année précédente (5,4 contre 9,2). Les concours de catégorie B sont les plus sélectifs (11,1 présents pour un admis). Pour la catégorie C (hors recrutements directs), la sélectivité des concours a diminué de 4,3 points à la Ville de Paris, et de 5,5 points dans les autres concours territoriaux.
 
 <!-- p. 61 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.1 Les recrutements externes dans la fonction publique de l’État et la fonction publique territoriale en 2017 2
 
@@ -2335,7 +2282,6 @@ Sources : Association nationale des directeurs et directeurs adjoints des centre
 - Vaslin Y., Gautier K., Gautier L. et Chataigner N. : « Les départs à la retraite dans la fonction publique en 2017 », Rapport annuel sur l’état de la fonction publique. Faits et chiffres, édition 2018.
 
 <!-- p. 63 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2364,7 +2310,6 @@ L’âge moyen de départ à la retraite – au sens de la radiation des cadres 
 Le vieillissement des effectifs dans les trois versants de la fonction publique se poursuit. En particulier, la part des 50 ans et plus représente, fin 2017, 35,6 % des effectifs de fonctionnaires civils de l’État (hors La Poste et Orange), 44,4 % des fonctionnaires territoriaux et 34,2 % des fonctionnaires hospitaliers.
 
 <!-- p. 64 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2395,7 +2340,6 @@ Le Fonds spécial des pensions des ouvriers des établissements industriels de l
 La CNRACL est la caisse de retraite des fonctionnaires hospitaliers et de la plupart des fonctionnaires territoriaux.
 
 <!-- p. 65 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2414,7 +2358,6 @@ Concernant les fonctionnaires de la fonction publique hospitalière (FPH), 26 05
 En 2018, 3 905 pensions de droit dérivé sont entrées en paiement à la CNRACL dans la fonction publique hospitalière, dont 12,3 % suite à des décès d’agents en activité. Après une baisse de 1,5 point entre 2015 et 2017, la part des pensions de droit dérivé remonte de 0,1 point pour atteindre 13,0 %.
 
 <!-- p. 66 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2470,7 +2413,6 @@ Sources : DGFiP – SRE, CNRACL et FSPOEIE. Tous les chiffres présentés sont d
 L’Ircantec est le régime complémentaire obligatoire des agents contractuels des trois versants de la fonction publique, praticiens hospitaliers et fonctionnaires territoriaux à temps non complet (moins de 28h par semaine). Leur régime de base est le régime général de la Sécurité sociale. En 2018, l’Ircantec compte 186 754 nouveaux retraités de droit direct dans le régime salarié (hors élus mais y compris 8,6 % d’agents ne relevant pas de la fonction publique), en légère baisse de 0,2 % par rapport à 2017 (Figure V 2.2-2). Toutefois, le nombre de pensions entrées en paiement de fonctionnaires territoriaux toujours en poste dans la fonction publique moins d’un an avant leur date de liquidation était de 885, soit un recul de 24,7 % par rapport à 2017 (après -5,6 % l’année précédente).
 
 <!-- p. 67 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2516,7 +2458,6 @@ Ils sont 31,9 % à avoir cotisé plus de 5 ans dans le champ de la fonction pub
 [^1]: 1 Les figures 2.2-3 et 2.2-4 sont hors pensionnés ayant cotisé au sein du secteur semi-publique et hors indéterminés.
 
 <!-- p. 68 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2541,7 +2482,6 @@ Contrairement aux régimes spéciaux de fonctionnaires, l’Ircantec est un rég
 [^2]: 2 Y compris les praticiens hors établissement hospitalier. 3 Il s’agit notamment des militaires qui quittent l’armée sans remplir les conditions permettant de bénéficier d’une pension militaire (deux ans de service pour les contrats démarrant à compter du 1er janvier 2014, quinze ans de service minimum auparavant).
 
 <!-- p. 69 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2600,7 +2540,6 @@ Source : IRCANTEC, chiffres définitifs au 31 décembre de l’année. Traiteme
 (1) Les données présentées ici portent sur les liquidations de droit direct à l’Ircantec en 2018, uniquement pour les agents publics du régime des salariés (hors régime des élus locaux donc). La borne supérieure de chaque intervalle de durée de cotisation est incluse.
 
 <!-- p. 70 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2636,7 +2575,6 @@ Depuis 2012, cet âge s’est accru d’un an et dix mois pour les fonctionnai
 [^4]: 4 Il y a en règle générale moins d’un mois d’écart entre la date de radiation des cadres (date de cessation d’activité) et celle de première mise en paiement (date de cessation d’activité ou le premier jour du mois suivant selon le cas).
 
 <!-- p. 71 -->
-<!-- entete-page: Vues d'ensemble -->
 
 <!-- tableau id=p071-t194 pages=71 -->
 - **Titre** : 2.2 Les départs à la retraite dans la fonction publique 2
@@ -2669,7 +2607,6 @@ Depuis 2012, cet âge s’est accru d’un an et dix mois pour les fonctionnai
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2695,7 +2632,6 @@ Depuis 2012, cet âge s’est accru d’un an et dix mois pour les fonctionnai
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2770,7 +2706,6 @@ FPT FPH FPE (y compris La Poste et Orange)
 [^54]: 54 ans et moins 55 ans 56 à 59 ans 60 ans et plus
 
 <!-- p. 74 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2849,7 +2784,6 @@ Après avoir dépassé, pour la première fois en 2012 la barre des 60 ans, l�
 Dans la FPT, l’âge moyen à la radiation des cadres est de 61 ans et 5 mois pour l’ensemble des départs (+1 mois par rapport à 2017). Il est en hausse de 11 mois par rapport à 2012, année qui avait succédé à un point bas en raison principalement de la baisse sensible des départs anticipés des parents de trois enfants (Encadré 3) et du décalage de l’âge légal de départ à la retraite. Il est de 61 ans et 8 mois pour les départs pour motifs familiaux (+4 mois) et de 56 ans et 11 mois
 
 <!-- p. 75 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2884,7 +2818,6 @@ Dans le régime spécial de retraite des fonctionnaires, si le fonctionnaire se 
 Dans la fonction publique de l’État et selon l’article L24-I-1o du code des pensions civiles et militaires de retraite, sont classés dans la catégorie active les emplois présentant un risque particulier ou des fatigues exceptionnelles
 
 <!-- p. 76 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -2946,7 +2879,6 @@ Moins de 45 ans 45-49 ans 50-54 ans 55-59 ans 60-64 ans 65 ans et plus
 Sources : DGFiP – SRE et CNRACL. Traitement DGAFP – Dessi. Champ : Pensionnés de droit direct dont la pension est entrée en paiement au cours de l’année, pensions civiles (hors La Poste et Orange) et militaires de la FPE, fonctionnaires de la FPT et de la FPH affiliés à la CNRACL.
 
 <!-- p. 77 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -2989,7 +2921,6 @@ Il existe d’autres dispositifs que la seule catégorie active au sein des dép
 [^5]: 5 La catégorie insalubre dans la fonction publique territoriale est ici incluse dans la catégorie active (statistiques de la CNRACL). 6 Seuls les agents partant au titre de l’ancienneté dans la catégorie active sont comptabilisés dans les actifs.
 
 <!-- p. 78 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3022,7 +2953,6 @@ Figure V 2.2-9 : Part des différents types de départ des fonctionnaires affili
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3033,7 +2963,6 @@ En 2014, l’enquête mise en place en 2010 par le COR, la Drees, la DSS et la C
 [^7]: 7 Cet encadré reprend les éléments publiés par Grosbois et Henry dans Questions Retraites & Solidarité no 23, juillet 2018.
 
 <!-- p. 80 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3054,7 +2983,6 @@ Après avoir augmenté régulièrement de 2004 à 2014, passant de 37 euros par
 Les bénéficiaires de la surcote en 2018 pour la CNRACL obtiennent un gain moyen mensuel de 165 euros, après 177 euros en 2017 et 172 euros en 2016. Cette baisse est plus prononcée dans la FPH (170 euros en 2018, après 195 euros en 2017) que dans la FPT (163 euros en 2018, après 171 euros en 2017).
 
 <!-- p. 81 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3088,7 +3016,6 @@ En 2018, le SRE a versé 7 800 nouvelles pensions décotées (Encadré 5), soi
 La part des agents nouvellement pensionnés de droit direct de la CNRACL concernés par la décote en 2018 est de 7,3 % pour la FPT (+0,4 point) et la FPH (+0,3 point) conséquence d’une hausse plus prononcée du nombre d’agents subissant une décote (+12,0 %) que du nombre total de départs (+4,4 %). Le taux moyen de décote reste inchangé à 10,3 % pour la FPH et augmente de 0,9 point dans la FPT (12,3 %).
 
 <!-- p. 82 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3117,7 +3044,6 @@ des droits
 Jusqu’en 2005 Pas de décote Pas de décote 2006 0,13 Limite d’âge moins 16 trimestres 2007 0,25 Limite d’âge moins 14 trimestres 2008 0,38 Limite d’âge moins 12 trimestres 2009 0,50 Limite d’âge moins 11 trimestres 2010 0,63 Limite d’âge moins 10 trimestres 2011 0,75 Limite d’âge moins 9 trimestres 2012 0,88 Limite d’âge moins 8 trimestres 2013 1,00 Limite d’âge moins 7 trimestres 2014 1,13 Limite d’âge moins 6 trimestres 2015 1,25 Limite d’âge moins 5 trimestres 2016 1,25 Limite d’âge moins 4 trimestres 2017 1,25 Limite d’âge moins 3 trimestres 2018 1,25 Limite d’âge moins 2 trimestres 2019 1,25 Limite d’âge moins 1 trimestre 2020 1,25 Limite d’âge
 
 <!-- p. 83 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3134,7 +3060,6 @@ Plus d’un agent fonctionnaire civil sur trois est âgé de 50 ans et plus, fi
 [^8]: 8 Les fonctionnaires à temps non complet, les contractuels et les médecins hospitaliers ne sont pas affiliés à la CNRACL. En revanche, la totalité des fonctionnaires stagiaires de la FPH sont pris en compte parmi les affiliés de la CNRACL.
 
 <!-- p. 84 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3233,7 +3158,6 @@ La part des fonctionnaires civils quittant la FPE à 60  ans parmi ceux encore 
 [^9]: 9 C’est-à-dire la différence entre les effectifs de fonctionnaires de la FPE âgés de 59 ans l’année N-1 et ceux de fonctionnaires de la FPE âgés de 60 ans l’année N, rapportée aux effectifs de fonctionnaires de la FPE âgés de 59 ans de l’année N-1.
 
 <!-- p. 85 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3438,7 +3362,6 @@ Champ : Agents contractuels des ministères et EPA hors collectivités d’outre
 [^2]: 2 000
 
 <!-- p. 86 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3635,7 +3558,6 @@ La part des fonctionnaires quittant la FPT à l’âge de 60 ans parmi ceux tou
 [^10]: 10 Les agents de 50 ans et plus sont plus nombreux parmi les agents directement transférés, aussi bien dans les départements que dans les régions. Au 1er janvier 2009, la part des agents de 50 ans et plus chez les agents transférés était de 34 % dans les régions et de 38 % dans les départements.
 
 <!-- p. 87 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -3826,7 +3748,6 @@ Champ : Agents contractuels hors collectivités d’outre-mer.
 [^2]: 2 000
 
 <!-- p. 88 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -3925,7 +3846,6 @@ La part des fonctionnaires quittant la FPH à l’âge de 60 ans parmi les fonc
 La pyramide des âges des agents contractuels affiche une population nettement plus jeune, avec un pic autour de 24 ans (seulement 14,3 % des agents sont âgés de 50 ans et plus au 31 décembre 2017) (Figure V 2.2-21). La pyramide des âges des agents relevant des autres catégories et statuts (comprenant notamment les praticiens hospitaliers) laisse apparaître à la fois un pic autour de 26 ans et une part non négligeable des agents âgés de 50 ans et plus (31,0 % fin 2017) (Figure V 2.2-22).
 
 <!-- p. 89 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -4202,7 +4122,6 @@ Source : SIASP, Insee. Traitement DGAFP – Dessi. Champ : Agents relevant des a
 [^1]: 1 000
 
 <!-- p. 90 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -4301,7 +4220,6 @@ Champ : France métropolitaine, salariés hors entreprises publiques, hors inté
 Le code des pensions civiles et militaires de retraite (pour les fonctionnaires civils de l’État) et le décret no  2003-1306 du 26  décembre 2003 pour la CNRACL (fonctionnaires territoriaux et hospitaliers), puis la loi no 2010-1330 du 9 novembre 2010 portant réforme des retraites prévoient une ouverture anticipée des droits à la retraite, pour les personnes dont l’emploi est classé dans la catégorie active ayant accompli 17 ou 27 ans de services actifs, à l’âge de 52 ou 57 ans (d’autres âges sont prévus pour certains emplois (voir fiche thématique 5.1). La notion de services actifs et insalubres est liée à l’occupation d’un emploi présentant un « risque particulier » ou des « fatigues exceptionnelles », aux termes de l’article L. 24 du code des pensions.
 
 <!-- p. 91 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -4343,7 +4261,6 @@ Champ : France hors collectivités d’Outre-Mer. Agents fonctionnaires civils a
 [^111]: 111 850 27 460 3 823
 
 <!-- p. 92 -->
-<!-- entete-page: 2 Vues d'ensemble -->
 
 ###### Les flux de personnels dans la fonction publique
 
@@ -4388,7 +4305,6 @@ Agents de service mortuaire et de désinfection exerçant dans des services de s
 Source : SIASP, Insee. Traitements DGAFP – Dessi. Champ : France hors collectivités d’Outre-Mer. Agents fonctionnaires civils au 31 décembre de l’année. (1) Corps de catégorie B mis en extinction par le décret du 23 décembre 2003 et remplacé progressivement par le corps de professeur des écoles (catégorie A). (2)Techniciens supérieurs du développement durable exerçant leurs fonctions dans la navigation, la sécurité maritime et la gestion de la ressource halieutique et des espaces marin et littoral et affectés sur un moyen nautique des affaires maritimes, dans une unité littorale des affaires maritimes ou dans un centre de sécurité des navires. (3) Pour le suivi statistique de l’emploi et des salaires, les agents de la préfecture de police de Paris sont désormais classés dans la fonction publique de l’État. Le personnel de surveillance de la préfécture de Paris sera affecté à la commune de Paris le 1er janvier 2019. nd : non disponible.
 
 <!-- p. 93 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 2.2 Les départs à la retraite dans la fonction publique 2
 
@@ -4417,12 +4333,10 @@ Source : SIASP, Insee. Traitements DGAFP – Dessi. Champ : France hors collecti
 - Papon S. et Beaumel C., 2019, « Bilan démographique 2018 – La fécondité baisse depuis quatre ans », Insee Première no 1730.
 
 <!-- p. 95 -->
-<!-- entete-page: Vues d'ensemble -->
 
 # 3 Les rémunérations dans la fonction publique
 
 <!-- p. 97 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4463,7 +4377,6 @@ Cet article a bénéficié également des contributions de Yohann Vaslin, Patric
 [^1]: 1 DGCL, Département des études et des statistiques locales. 2 Drees, bureau des professions de santé. 3 DGAFP, Département des études, des statistiques et des systèmes d’information.
 
 <!-- p. 98 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4472,7 +4385,6 @@ Dans la fonction publique de l’État et dans la fonction publique territoriale
 Dans l’ensemble de la fonction publique, l’augmentation de la rémunération nette moyenne des personnes en place (RMPP nette), c’est-à-dire le salaire net moyen des personnes présentes tout au long de deux années consécutives chez le même employeur avec la même quotité de travail, a accéléré, augmentant de 3,0 % en euros courants après 1,8 % en 2016. L’accélération de la hausse des prix modère la hausse de la RMPP en euros constants : +2,0 % après +1,6 % en 2016 dans l’ensemble de la fonction publique, +2,4 % après +1,7 % dans la FPE, +1,3 % après +1,5 % dans la FPH et +1,8 % après +1,1 % dans la FPT. Le dynamisme de la RMPP s’explique pour les fonctionnaires par la mise en œuvre des mesures catégorielles, consécutivement à l’accord de 2016 sur la modernisation des parcours professionnels, des carrières et des rémunérations des personnels. Cette évolution moyenne cache toutefois une certaine dispersion : 29,5 % des fonctionnaires « en place » dans la fonction publique ont connu une baisse de pouvoir d’achat alors que 36,3 % des contractuels sont dans ce cas. Celle-ci est essentiellement liée à la hausse des cotisations retraite et à l’évolution d’éléments variables de rémunération (primes, heures supplémentaires, etc.).
 
 <!-- p. 99 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4521,7 +4433,6 @@ Champ pour la fonction publique : hors militaires, hors assistants maternels et 
 [^1]: 1 000
 
 <!-- p. 100 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4550,7 +4461,6 @@ Les rémunérations prises en compte pour les agents des hôpitaux publics sont 
 Dans les statistiques de la direction de la recherche, des études, de l’évaluation et des statistiques (Drees), les ETMS recoupent les trois versants de la fonction publique (voir Nahon, 2014). Toutefois, ici, les statistiques produites sur la FPH n’incluent que les parties de ces deux secteurs relevant de la fonction publique hospitalière. Ainsi, l’essentiel des établissements médico-sociaux pris en compte dans la FPH relèvent de l’accueil et de l’hébergement de personnes âgées, tandis que les secteurs «accueil de jeunes enfants» et «aide à domicile» sont plus marginaux.
 
 <!-- p. 101 -->
-<!-- entete-page: Vues d'ensemble -->
 
 <!-- tableau id=p101-t193 pages=101 -->
 - **Titre** : 3.1 Les rémunérations dans la fonction publique en 2017 3
@@ -4573,7 +4483,6 @@ Dans les statistiques de la direction de la recherche, des études, de l’éval
 4
 
 <!-- p. 102 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4596,7 +4505,6 @@ Ensuite, la comparaison directe des rémunérations moyennes entre public et pri
 La comparaison des salaires entre secteurs public et privé constitue donc un exercice à considérer avec prudence. En effet, les écarts salariaux observés sont en grande partie attribuables aux différences entre les structures de qualification et d’âge des deux secteurs. Des analyses plus approfondies, notamment de type économétrique (« toutes choses égales par ailleurs »), sont nécessaires afin de prendre en compte au mieux ces effets de composition et de parvenir à des comparaisons plus robustes.
 
 <!-- p. 103 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4652,7 +4560,6 @@ Champ pour le privé : salariés du privé et des entreprises publiques. Sont ex
 Champ pour la fonction publique : y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Hors militaires, hors assistants maternels et familiaux, hors apprentis, hors internes et externes des hôpitaux publics.
 
 <!-- p. 104 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4702,7 +4609,6 @@ La rémunération des agents croît avec l’expérience, donc avec l’âge : a
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4727,7 +4633,6 @@ En 2017, les praticiens hospitaliers représentent un tiers des emplois rémuné
 Les salaires de fonctionnaires de catégorie A+ sont détaillés dans la fiche thématique 6.3-12. Ils se distinguent des autres fonctionnaires par la part des primes dans leur rémunération particulièrement élevée (plus de 40 %).
 
 <!-- p. 106 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4784,7 +4689,6 @@ Note : Les fonctionnaires d’un corps donné détachés sur un emploi fonctionn
 Lecture : 33 % des praticiens hospitaliers ont une rémunération mensuelle nette supérieure à 6 500 euros. Ils représentent 42,5 % des agents en poste en France ou à l’étranger dont la rémunération est supérieure à ce seuil.
 
 <!-- p. 107 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4805,7 +4709,6 @@ Le salaire moyen des contractuels est inférieur à celui des fonctionnaires. Ce
 [^5]: 5 Deux tiers des fonctionnaires de catégorie A sont des enseignants. En 2017, dans la FPE, le salaire net moyen des fonctionnaires de catégorie A s’élève à 2 975 euros, dont 2 729 euros pour les enseignants de catégorie A et 3 771 euros pour les autres fonctionnaires de catégorie A.
 
 <!-- p. 108 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4853,7 +4756,6 @@ Sources : DADS, Siasp, Insee. Traitement Insee, Drees, DGCL – Département de
 [^6]: 6 Dans la fonction publique de l’État, cette catégorie regroupe majoritairement des enseignants et des documentalistes des établissements d’enseignement privé sous contrat et dans une moindre mesure, des ouvriers de l’État. Dans les collectivités locales, cette catégorie correspond essentiellement aux collaborateurs de cabinet. Sur le champ des hôpitaux publics et des établissements médico-sociaux de la fonction publique hospitalière, cette catégorie correspond quasi-exclusivement aux médecins et médecins remplaçants.
 
 <!-- p. 109 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -4931,7 +4833,6 @@ Sources : DADS, Siasp, Insee. Traitement Insee, Drees, DGCL – Département de
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5009,7 +4910,6 @@ Sources : DADS, Siasp, Insee. Traitement Insee, Drees, DGCL – Département de
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5041,7 +4941,6 @@ L’évolution du salaire net moyen en valeur a été plus dynamique dans la FPE
 Dans la FPE, le neuvième décile est moins dynamique que le bas de la distribution : +1,5 % alors que l’évolution sur le reste de l’échelle salariale dépasse les 2,0 %. Le salaire net moyen de la FPE des fonctionnaires augmente de 2,2 % (Figure V 3-7). Les fonctionnaires bénéficient des hausses du point d’indice successives intervenues en juillet 2016 et février 2017. L’évolution est différenciée suivant les catégories. La hausse est plus importante pour les fonctionnaires de catégorie  A (+2,4 %), qui s’explique en grande partie du fait de l’augmentation de leur traitement indiciaire en lien avec la revalorisation notamment des corps d’enseignants de l’Éducation nationale dans le cadre du protocole PPCR. La hausse est de 1,9 % pour le salaire moyen des fonctionnaires de catégorie C, induite elle aussi par la hausse du traitement en lien avec la revalorisation en 2017 des grilles C-type et notamment la fusion des échelles de rémunération 4 et 5 en une grille unique. Pour les agents de catégorie B, le salaire net moyen augmente de 1,3 % en euros courants. Les personnels administratifs et techniques de catégorie B ont eux aussi bénéficié de la revalorisation de leurs grilles indiciaires en 2017. L’évolution du salaire des contractuels s’établit à 0,1 %.
 
 <!-- p. 112 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5052,7 +4951,6 @@ Dans la FPT, les salaires nets augmentent de 1,9 à 2,3 % suivant le décile con
 L’accélération de l’évolution nominale du salaire moyen ne s’est traduite qu’en partie en termes réels du fait de l’évolution de l’indice des prix à la consommation (y compris tabac), passant de +0,18 % en 2016 à +1,03 % en 2017. Toutefois, globalement, l’évolution du salaire net en euros constants est plus favorable aux agents qu’en 2016. Dans l’ensemble de la fonction publique, le salaire net moyen augmente de +0,9 % après +0,3 % en 2016. L’évolution est positive dans chacun des versants de la fonction publique : +1,0 % dans la FPE et la FPT (après respectivement +0,2 % et +0,4 % en 2016), +0,3 % après +0,4 % dans la FPH.
 
 <!-- p. 113 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5130,7 +5028,6 @@ L’accélération de l’évolution nominale du salaire moyen ne s’est tradui
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5163,7 +5060,6 @@ La rémunération des fonctionnaires comprend une partie reposant sur une grille
 En 2017, les fonctionnaires ont perçu un salaire brut mensuel moyen de 2 841 euros composé de 2 212 euros de traitement indiciaire brut et de 630 euros de primes et indemnités (Figure V 3-8).
 
 <!-- p. 115 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5205,7 +5101,6 @@ nd : données non disponibles, non communiquées ou manquantes
 En 2016, la qualité des données sur les heures supplémentaires n’est pas suffisante pour diffuser les données pour les ministères.
 
 <!-- p. 116 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5226,7 +5121,6 @@ L’évolution des prélèvements sociaux des fonctionnaires contribue à l’é
 [^7]: 7 L’assiette de cotisation au RAFP est plafonnée à 20 % du traitement indiciaire brut.
 
 <!-- p. 117 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5271,7 +5165,6 @@ Dans la FPE, d’après la direction du budget, alors que les deux tiers de la p
 Les mesures générales peuvent passer notamment par l’attribution de points et/ou par l’augmentation de la valeur du point d’indice.
 
 <!-- p. 118 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5312,7 +5205,6 @@ Elle a également été transposée au corps des manipulateurs d’électroradio
 Le protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) met en place une restructuration des grilles de rémunération des corps et cadres d’emplois des catégories A, B et C pour l’ensemble des fonctionnaires des trois versants de la fonction publique. Sa mise en œuvre a débuté en 2016.
 
 <!-- p. 119 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5347,7 +5239,6 @@ Les agents relevant des autres catégories et statuts sont dans des proportions 
 La rémunération nette moyenne des personnes en place (RMPP) mesure le salaire moyen des seules personnes présentes toute l’année en 2016 et 2017 chez le même employeur avec la même quotité de travail. La RMPP nette a accéléré dans l’ensemble de la fonction publique à +3,0 % en euros courants après 1,8 % en 2016 (Figure V 3-11). L’accélération se confirme en termes réels +2,0 % après +1,5 % en 2016 malgré la reprise de l’inflation (+1,0 % après +0,2 % en 2016). L’évolution de la RMPP nette est identique hors contrats aidés. En pouvoir d’achat, l’évolution de la RMPP a accéléré dans la FPE (+2,4 % après +1,7 %) et dans la FPT (+1,8 % après 1,1 %) alors qu’elle ralentit dans la FPH (+1,3 % après +1,5 %).
 
 <!-- p. 120 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5386,7 +5277,6 @@ Lecture : 64 % des agents présents dans la FPE en 2017 ont été présents avec
 Comme chaque année, il existe certains agents qui enregistrent une baisse de leur rémunération. La rémunération nette des personnes en place a ainsi diminué en valeur entre 2016 et 2017 pour 17,6 % des agents dans l’ensemble de la fonction publique : 16,7 % des agents de la FPE, 15,0 % de ceux de la FPT et 23,6 % de ceux de la FPH (Figure V 3-10). La part des personnes ayant subi une perte nominale de rémunération baisse ainsi de 15 points sur l’ensemble de la fonction publique par rapport à l’année précédente. Cette baisse est généralisée et importante dans l’ensemble des versants entre (-10,7 points dans la FPH et -17,5 points dans la FPT). Les baisses de salaire net sont la conséquence de l’augmentation des cotisations sociales pour une petite partie seulement (de 3 à 4 % des agents selon les versants). Pour le reste, ces baisses observées chez les agents en place reflètent une grande hétérogénéité de situations : les salaires perçus l’année précédente ont pu être supérieurs dès lors que des rappels ont été perçus, le recours aux heures supplémentaires ou aux mesures de rachat de jours du compte d’épargne temps a pu diminuer pour certains agents. Ces baisses salariales peuvent aussi correspondre à des situations d’arrêts maladie.
 
 <!-- p. 121 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5545,7 +5435,6 @@ Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, y compris
 Lecture : Dans la FPE, parmi les agents en place en 2016 et 2017, le salaire net moyen a évolué de +2,4 %. Pour la moitié des agents en place en 2016 et 2017, le salaire net a augmenté de plus de 2,0 %. Il a diminué de 2,4 % pour 10 % des agents et augmenté de plus de 8,9 % pour 10 % des agents.
 
 <!-- p. 123 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5590,7 +5479,6 @@ En 2017, si la structure des emplois8 était restée identique à celle de l’a
 [^8]: 8 La qualité des informations sur la répartition des agents par échelon étant variable d’un versant à l’autre, la structure des emplois est définie en termes de corps, grade et échelon dans la FPE, de grade et statut (fonctionnaires, contractuels, etc.) dans la FPH, et de cadre d’emplois et de statut dans la FPT. 9 L’indicateur à structure constante est calculé comme l’évolution de la moyenne à structure constante (indice de Laspeyre). 10
 
 <!-- p. 124 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5624,7 +5512,6 @@ Au total, l’impact du solde des entrées et des sorties sur l’évolution du 
 (1) Rémunération moyenne des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années. Pour la FPT, y compris les agents qui changent artificiellement d’employeur suite à des fusions d’établissements publics de coopération intercommunale (EPCI).
 
 <!-- p. 125 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5655,7 +5542,6 @@ Au total, l’effet de noria s’accroît avec l’écart de rémunération entr
 Ces résultats seraient plus précis et plus clairement interprétables, si l’on isolait les agents publics recrutés dans l’année et leur rémunération en éliminant les « faux entrants » constitués par des agents de retour de congé en cours de carrière, et en isolant symétriquement les « faux sortants »Mais cela nécessiterait une information annexe non disponible dans les fichiers courants.
 
 <!-- p. 126 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5691,7 +5577,6 @@ L’importance de la rémunération indemnitaire est très variable d’un corps
 [^11]: 11 Voir aussi l’étude de la DGAFP sur l’encadrement supérieur et dirigeant dans les trois versants de la fonction publique (Baradji et al. 2015) et la fiche thématique 6-3.12.
 
 <!-- p. 127 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5752,7 +5637,6 @@ Champ : France métropole et DOM (hors Mayotte) hors COM et étranger, en équiv
 Lecture : le salaire net moyen a évolué de +1,2% en euros constants pour les fonctionnaires de la FPE. Cette évolution globale du salaire net moyen en euros constants peut se décomposer ainsi : +1,9% imputable à l’évolution du salaire brut, dont +1,8% à l’évolution du traitement brut indiciaire et +0,1% à l’évolution des primes et indemnités ; et –0,7% imputable à l’augmentation des prélèvements sociaux.
 
 <!-- p. 129 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5793,7 +5677,6 @@ Source : Siasp, Insee. Traitement DGAFP – Dessi.
 Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. Fonctionnaires civils des ministères jusqu’en 2009, fonctionnaires civils de la FPE depuis 2010.
 
 <!-- p. 130 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5840,7 +5723,6 @@ Elle progresserait de 2,1 % en 2019. Les mesures catégorielles verraient leur c
 La différence entre l’évolution du traitement brut des personnes en place et de l’ITB-GI peut s’identifier à l’évolution du traitement indiciaire brut des agents présents vingt-quatre mois consécutifs, hors effet imputable à la mise en œuvre de ces mesures. En d’autres termes, cet indice peut être utilisé pour décomposer la RMPP brute des fonctionnaires présents deux années consécutives selon différentes contributions : une composante indiciaire liée aux mesures générales et catégorielles (l’ITB-GI), une composante indiciaire liée à des effets individuels propres aux agents et une composante liée à l’évolution des primes. La composante liée aux effets individuels, aussi appelée « glissement vieillesse-technicité » (GVT) positif, résulte des
 
 <!-- p. 131 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5906,7 +5788,6 @@ Note : À partir de 2016, la qualité des données sur les heures supplémentair
 Note : Attention, l’évolution du salaire moyen brut et de la RMPP brute dans la FPE a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat, dite «  loi TEPA  ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la RMPP brute apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009, et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point).
 
 <!-- p. 132 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -5938,7 +5819,6 @@ Le salaire mensuel net moyen des agents territoriaux diffère selon l’employeu
 Lecture : Le salaire net moyen a évolué de +1,0 % en euros constants pour les fonctionnaires de la FPT. Cette évolution globale du salaire net moyen peut se décomposer ainsi : +1,7 point imputable à l’évolution du salaire brut, dont +1,6 point à l’évolution du traitement brut indiciaire et +0,1 point à l’évolution des primes et indemnités, et -0,7 point imputable à l’augmentation des prélèvements sociaux.
 
 <!-- p. 133 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -5972,7 +5852,6 @@ En euros constants, l’évolution de la rémunération moyenne nette des person
 (2) La métropole de Lyon est ici classée avec les EPCI à fiscalité propre.
 
 <!-- p. 134 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6004,7 +5883,6 @@ Dans la FPH, la rémunération moyenne des personnels médico-techniques et des 
 La part des agents pris en compte dans le calcul de la RMPP (c’est-à-dire qui ont travaillé vingt-quatre mois consécutifs en 2016 et 2017 chez le même employeur, avec la même quotité de travail) est plus élevée dans les hôpitaux publics (68 %) que dans les établissements médico-sociaux (Figure V 3-23) (60 %) reflétant la plus grande part d’emploi contractuel et sa moindre stabilité dans le secteur médico-social.
 
 <!-- p. 135 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6051,7 +5929,6 @@ Le pouvoir d’achat de la RMPP nette a augmenté de +1,3 % dans les hôpitaux p
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6064,7 +5941,6 @@ La part des primes baisse dans les hôpitaux publics à 22,2 % (-0,7  point) co
 Dans les deux secteurs, la part des primes et rémunérations annexes dans la rémunération brute totale des fonctionnaires décroît pour toutes les catégories hiérarchiques. L’augmentation du traitement brut de 2,6 % s’explique pour toutes les catégories par les revalorisations du point d’indice intervenues en juillet 2016 et février 2017, mais aussi par les mesures du PPCR. Les primes et rémunérations annexes diminuent en moyenne dans chacune des catégories hiérarchiques d’environ 10 euros par mois en partie, pour les catégories A et C, du fait du transfert primes/ points en 2017. En parallèle, l’évolution du traitement brut contribue positivement pour ces deux catégories à l’évolution du pouvoir d’achat atténué par les prélèvements sociaux associés.
 
 <!-- p. 137 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6109,7 +5985,6 @@ Dans les deux secteurs, la part des primes et rémunérations annexes dans la r�
 Lecture : Le salaire net moyen a augmenté de 0,3 % en euros constants pour les fonctionnaires de la fonction publique hospitalière, des hôpitaux publics comme des établissements médico-sociaux. Cette évolution globale du salaire net moyen peut se décomposer ainsi dans la FPH : +0,9 % imputable à l’évolution du salaire brut, dont +1,5% à l’évolution du traitement brut indiciaire et -0,6% à l’évolution des primes et indemnités ; et -0,6 % imputable à l’augmentation des prélèvements sociaux. Dans les hôpitaux publics : +0,8% imputable à l’évolution du salaire brut, dont +1,5% à l’évolution du traitement brut indiciaire et -0,7% à l’évolution des primes et indemnités ; et -0,6 % imputable à l’augmentation des prélèvements sociaux. Dans les établissements médico-sociaux : +1,0% imputable à l’évolution du salaire brut, dont +1,7% à l’évolution du traitement brut indiciaire et -0,8 % à l’évolution des primes et indemnités ; et -0,6 % imputable à l’augmentation des prélèvements sociaux.
 
 <!-- p. 138 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6134,7 +6009,6 @@ Le faible nombre de bénéficiaires de la Gipa s’explique à la fois par le ni
 Contrairement aux années précédentes, les femmes sont moins nombreuses (47 %) que les hommes à bénéficier du dispositif, pour un montant versé inférieur en moyenne (396 euros contre 410 euros pour les hommes) (Figure V 3-A1-1).
 
 <!-- p. 139 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6174,7 +6048,6 @@ Les agents âgés de 50 ans et plus représentent une majorité des bénéficia
 Le montant moyen versé augmente avec l’âge pour atteindre 415 euros en moyenne pour les agents âgés de 55 ans et plus.
 
 <!-- p. 140 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6229,7 +6102,6 @@ L’accélération de l’inflation (+1,22 point entre la période 2014-2018 et
 Sur le périmètre ministériel, 0,8 million d’euros a été versé en 2018 au titre de la Gipa, 0,7 million d’euros pour les militaires et 0,1 million d’euros pour les civils. Du fait de la parution tardive de l’arrêté prorogeant le dispositif de la Gipa, le ministère n’a pas pu verser cette indemnité à l’ensemble du personnel concerné en 2017. Un rattrapage a été réalisé en 2018. Ce phénomène s’est reproduit en 2018 et fera l’objet d’un rattrapage en 2019. Si le nombre de bénéficiaires de la Gipa 2018 a augmenté par rapport à 2017, c’est ainsi en raison de la prise en compte en 2018 des rattrapages de l’année antérieure.
 
 <!-- p. 141 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6278,7 +6150,6 @@ Lecture : 90 % des agents à temps plein ont vu leur traitement indiciaire brut 
 Note : Le montant versé au titre de la Gipa en 2019 est calculé sur la base de l’évolution entre décembre 2014 et décembre 2018 du traitement indiciaire à temps plein, calculé sur la base de l’indice majoré au 31 décembre valorisé au point fonction publique en moyenne annuelle.
 
 <!-- p. 142 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6305,7 +6176,6 @@ Dans la FPE, l’analyse des caractéristiques principales des bénéficiaires d
 Près d’un homme sur dix bénéficie d’une indemnisation des jours de congés en 2018, alors que les femmes ne sont que 4 % pour des montants inférieurs en moyenne de 27 % parmi les bénéficiaires. Les agents âgés de 50 ans et plus ainsi que les agents de catégorie B continuent d’être fortement représentés parmi les bénéficiaires comme en 2017 (Figure V 3-A2-1). Un quart des agents des ministères sociaux et un cinquième des agents du ministère de l’Intérieur ont bénéficié en 2018 d’une indemnité pour congés non pris. Le corps d’encadrement et d’application de la Police nationale compte plus de 20 000 agents ayant racheté des jours sur leur CET. En revanche les personnels enseignants du ministère de l’Éducation nationale et de l’Enseignement supérieur n’ayant pas de compte épargne-temps, les agents de ce ministère sont notablement sous-représentés parmi les agents ayant demandé une indemnisation de leurs jours de congés non pris.
 
 <!-- p. 143 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6376,7 +6246,6 @@ Lecture : en 2018, les fonctionnaires de catégorie B représentent 44,7 % de l�
 Sur les huit premiers mois de l’année 2019, le nombre de bénéficiaires de rachat de jours de CET augmente de 18 %. Les fonctionnaires de catégorie  A sont 10 % de plus à avoir demandé une indemnisation, les fonctionnaires de catégorie B 20 % et ceux de catégorie C 27 %. La revalorisation de 10 euros des montants par jour indemnisé conduit à une hausse plus importante (+32 %) des montants versés au cours de cette période.
 
 <!-- p. 144 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -6444,7 +6313,6 @@ Dans la fonction publique territoriale, fin 2015, on comptabilise environ 468 60
 (1) RAFP : retraite additionnelle de la fonction publique..
 
 <!-- p. 145 -->
-<!-- entete-page: Vues d'ensemble -->
 
 ###### 3.1 Les rémunérations dans la fonction publique en 2017 3
 
@@ -6519,7 +6387,6 @@ Dans les établissements de santé du secteur public, le nombre de jours de CET 
 La baisse est particulièrement marquée parmi le personnel médical. Elle s’explique par la mise en œuvre en 2013 du décret 2012-1481 du 27 décembre 2012 concernant les personnels médicaux, qui prévoit notamment que le total des comptes épargne-temps historiques et pérennes ne pourront plus excéder 206 jours à compter du 1er janvier 2016 contre 300 jours jusqu’à fin 2015.
 
 <!-- p. 146 -->
-<!-- entete-page: 3 Vues d'ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 

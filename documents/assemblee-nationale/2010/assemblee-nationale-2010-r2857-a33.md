@@ -52,7 +52,6 @@ AU NOM DE LA COMMISSION DES FINANCES, DE L’ÉCONOMIE GÉNÉRALE ET DU CONTRÔL
 # ____
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 ## SOMMAIRE
 
@@ -83,7 +82,6 @@ AU NOM DE LA COMMISSION DES FINANCES, DE L’ÉCONOMIE GÉNÉRALE ET DU CONTRÔL
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: — 4 — -->
 
 <!-- sommaire -->
     - IV.– LES AVANCÉES DE LA MODERNISATION DU SYSTÈME DE RECHERCHE — p. 30
@@ -115,7 +113,6 @@ AU NOM DE LA COMMISSION DES FINANCES, DE L’ÉCONOMIE GÉNÉRALE ET DU CONTRÔL
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 <!-- sommaire -->
     - C.– QUELLES NOUVELLES PRIORITÉS POUR LA RECHERCHE AGRONOMIQUE, BIOTECHNOLOGIQUE ET VÉTÉRINAIRE ? — p. 56
@@ -131,7 +128,6 @@ AU NOM DE LA COMMISSION DES FINANCES, DE L’ÉCONOMIE GÉNÉRALE ET DU CONTRÔL
 L’article 49 de la loi organique du 1er août 2001 relative aux lois de finances (LOLF) fixe au 10 octobre la date limite pour le retour des réponses aux questionnaires budgétaires. Au 11 octobre 2010, seulement 71 % des réponses au questionnaire sont parvenues à la commission des Finances.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 Le présent rapport spécial concerne plus particulièrement six programmes de la mission Recherche et enseignement supérieur : les programmes 172 Recherches scientifiques et technologiques pluridisciplinaires, 193 Recherche spatiale, 192 Recherche et enseignement supérieur en matière économique et industrielle, 191 Recherche duale (civile et militaire), 186 Recherche culturelle et culture scientifique et 142 Enseignement supérieur et recherche agricoles.
 
@@ -140,7 +136,6 @@ Des autres programmes de la mission, deux font l’objet du rapport spécial de 
 Quant aux programmes 150 Formations supérieures et recherche universitaire et 231 Vie étudiante, ils font l’objet du rapport spécial de M. Laurent Hénart relatif à l’Enseignement supérieur (doc. AN n° 2857, annexe n° 35).
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # INTRODUCTION
 
@@ -157,7 +152,6 @@ Les crédits de la mission interministérielle Recherche et enseignement supéri
 # Enfin, en complément à ces ressources budgétaires nouvelles, la réforme du crédit impôt recherche engagée en 2008 a accru le niveau de la créance fiscale dont bénéficient les entreprises éligibles. Cette créance va progresser d’un
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 montant initial de 1,68 milliard d’euros en 2007 à un montant estimé à 4,5 milliards d’euros en 2010, soit un quasi-triplement (+ 194 %) entre 2007 et 2010. Le Rapporteur spécial considère que ce dispositif a pris trop d’ampleur et qu’il soutient des activités qui ne sont pas assimilables à la recherche développement. Son coût est aujourd’hui tel qu’il appelle une nouvelle réforme pour en corriger les travers, afin de recentrer les aides publiques vers la recherche-développement, qui conditionne l’avenir de l’économie française.
 
@@ -172,7 +166,6 @@ Aussi il est essentiel de bien diriger l’effort national : une dépense de 4,5
 Le Rapporteur spécial souligne que les montants qui manquent à certains de nos organismes pour développer les projets existants semblent dérisoires à côté de certaines dépenses fiscales admises par ailleurs. De même, on peut citer à titre d’exemple les quelques millions d’euros qui manquent et qui permettraient à l’Agence d’évaluation de la recherche et de l’enseignement supérieur de remplir ses missions avec plus d’assurance, sachant que de son travail dépend l’élévation du niveau global de la recherche française.
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 # PREMIÈRE PARTIE : DES MOYENS ENCORE EN PROGRESSION POUR UNE POLITIQUE AMBITIEUSE ET RÉFORMATRICE
 
@@ -193,7 +186,6 @@ Dans le cadre d’un budget de l’État fondé sur la règle d’évolution « 
 Le Rapporteur spécial tient à souligner que la part des dépenses consacrées à la recherche dans la mission interministérielle se situe toujours à un niveau élevé dans le budget général de l’État : cette part est passée de 3,21 % en 2005 à 4,92 % en 2011. Elle se situe au-dessus de 4,30 % chaque année depuis 2006, ainsi que le montre le tableau suivant.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 <!-- tableau id=p010-t101 pages=10 -->
 - **Titre** : PART DU BCRD PUIS DE LA PART RECHERCHE DE LA MIRES AU SEIN DU BUDGET DE L’ÉTAT (EN STRUCTURE COURANTE)
@@ -219,7 +211,6 @@ On soulignera que pendant plusieurs années, la progression considérable des mo
 La part de la recherche effectuée dans les entreprises dans la dépense totale de recherche est aujourd’hui de 63 %, une part du même ordre que celle des pays de l’Union européenne mais inférieure à celle de l’ensemble des pays de l’OCDE, où elle monte à 70 %. En valeur monétaire de 2008, la dépense de recherche des entreprises françaises se maintient au 5ème rang, derrière celle des États-Unis, du Japon, de l’Allemagne, de la Corée du Sud mais devant celle du Royaume-Uni.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 <!-- tableau id=p011-t092 pages=11 -->
 - **Titre** : INDICATEURS DE L’EFFORT DE RECHERCHE DES PRINCIPAUX PAYS DE L’OCDE
@@ -243,7 +234,6 @@ Au sein des administrations, les effectifs de chercheurs ont continué de s’é
 Lorsque le nombre de chercheurs est rapporté à la population active, la France, avec 8,2 chercheurs pour mille actifs, se place toujours derrière le Japon (10,3 pour mille) et les États-Unis (9,2 pour mille en 2007) mais devant l’Allemagne (7,2 pour mille), le Royaume-Uni (8,1 pour mille) et l’Espagne (5,7 pour mille). Selon cet indicateur, plusieurs pays moins peuplés se situent en très bonne position, en particulier la Finlande et la Suède, avec respectivement près de 15 et 9,8 pour mille.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 Ces comparaisons mettent en évidence l’importance des moyens dont disposent certains pays dans le domaine de la recherche : les États-Unis ont une capacité suffisante pour couvrir tous les domaines scientifiques, le Japon mobilise aussi, particulièrement depuis quelques années, un potentiel scientifique et technique très large et fonde plus que jamais son développement industriel sur l’innovation et les produits à haute valeur technologique.
 
@@ -277,7 +267,6 @@ Ces comparaisons mettent en évidence l’importance des moyens dont disposent c
 L’évolution est légèrement différente à périmètre courant : les crédits s’élèvent à 10,24 milliards d’euros en autorisations d’engagement et 10,27 milliards d’euros en crédits de paiement, soit une quasi reconduction en autorisations d’engagement (+ 1,51 million d’euros ; + 0,01 %) et une progression de 2,29 % en crédits de paiement (+ 230,48 millions d’euros par rapport à 2010).
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # Plusieurs mesures de périmètre expliquent cette évolution.
 
@@ -302,7 +291,6 @@ Par circulaire en date du 24 décembre 2009, le taux de mise en réserve prévu 
 # Par décision interministérielle, les taux réduits appliqués en 2009 par les EPST ont été reconduits en 2010, soit 0,25 % au titre de la masse salariale et 2,50 % au titre des autres dépenses.
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 ## C.– LES PRINCIPALES INFLEXIONS DU PROJET DE BUDGET DE LA RECHERCHE EN 2011
 
@@ -323,7 +311,6 @@ Ces organismes subiront en 2011 l’ajustement des subventions ou dotations qui 
 En particulier, la réduction de moyens au titre de la norme transversale générale d’économies de fonctionnement applicable aux opérateurs de l’État sera de 26,4 millions d’euros et le rendu de crédits reçus au titre du « Plan de relance de l’investissement public 2009-2010 » sera de 35,16 millions d’euros.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 # Hors CEA et CNES, les établissements publics industriels et commerciaux devront contribuer par une économie de 2,64 millions d’euros.
 
@@ -346,7 +333,6 @@ Le soutien à l’aéronautique civile diminuera de 197 millions d’euros en au
 # Le programme de dépenses d’avenir doit par principe s’ajouter aux crédits récurrents des organismes. Pourtant des ajustements de crédits ont été effectués pour recentrer les programmes et éviter des doublons dans les financements.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 La subvention versée à l’Agence nationale de la recherche (ANR) sera diminuée de 68 millions d’euros et des ajustements sont opérés sur les dispositifs ministériels, qui diminuent de 21,9 millions d’euros. Il est mis fin au financement par le ministère de l’Enseignement supérieur et de la recherche des actions au titre du Grenelle de l’environnement.
 
@@ -365,7 +351,6 @@ Le projet de loi de finances pour 2011 consacre par ailleurs la poursuite du rem
 Le plafond connaît cependant une diminution liée au passage des établissements d’enseignement supérieur aux responsabilités et aux compétences élargies, dans le cadre de la loi relative aux responsabilités et libertés des universités du 10 août 2007. Le plafond d’emplois des opérateurs du ministère progresse corrélativement à 233 339 ETP dont 68 396 ETP pour les organismes de recherche du ministère, 142 665 ETP pour les enseignements d’enseignement supérieur et 12 727 pour le réseau du CNOUS et du CROUS.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 Les mesures intéressant les personnels s’élèvent à 78,4 millions d’euros dont 47,71 millions de CAS pensions (25 millions en 2010), et 21,56 millions de mesures catégorielles. Ces dernières sont réparties entre d’une part, pour 13 millions d’euros, la poursuite du chantier carrières avec la prime d’excellence scientifique, allouée à 20 % des chercheurs, et les promotions ; et, d’autre part, la mise en œuvre du nouvel espace indiciaire de la catégorie avec 8,56 millions d’euros.
 
@@ -382,7 +367,6 @@ La tranche 2011 du « Plan Carrières 2009-2011 » applicable dans les EPST se t
 # Enfin, une mesure d’actualisation de 9,5 millions d’euros est destinée à couvrir la progression normée de la masse salariale du CEA.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 ## II.– L’APPORT DU GRAND EMPRUNT AU FINANCEMENT DE LA RECHERCHE
 
@@ -407,7 +391,6 @@ Les dépenses en faveur de l’enseignement supérieur et de la recherche s’é
 La loi de finances rectificative prévoit également le financement de dispositifs rattachés à la MIRES au titre des programmes Nucléaire de demain, Recherche dans le domaine de l’aéronautique et Instituts d’excellence en matière d’énergies décarbonées.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 Le programme Institut thématique d’excellence en matière d’énergies décarbonées, doté de 1 milliard d’euros, permettra d’accélérer la professionnalisation du dispositif de valorisation de la recherche publique en matière d’énergie. Les financements apportés permettront de créer 5 à 10 campus d’innovation technologique en matière d’énergies renouvelables.
 
@@ -424,7 +407,6 @@ L’agence se voit confier un rôle d’organisation des appels à projets, de g
 # En application de conventions établies entre l’État et l’agence, l’ANR assurera la gestion des fonds pour les actions suivantes.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 <!-- tableau id=p020-t106 pages=20 -->
 - **Titre** : PROGRAMMES D’INVESTISSEMENTS D’AVENIR DONT L’OPÉRATEUR EST L’ANR
@@ -457,7 +439,6 @@ L’agence se voit confier un rôle d’organisation des appels à projets, de g
 # Enfin, l’agence assurera le suivi tant des projets que des fonds alloués.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 ## III.– LE SOUTIEN À LA RECHERCHE PRIVÉE : LA PROGRESSION DU CRÉDIT D’IMPÔT RECHERCHE
 
@@ -482,7 +463,6 @@ L’agence se voit confier un rôle d’organisation des appels à projets, de g
 # Sont éligibles au crédit d'impôt recherche, dans la limite de 60 000 euros par an, les primes et cotisations ou la part des primes ou cotisations afférentes à des contrats d'assurance de protection juridique prévoyant la prise en charge des dépenses exposées, à l’exclusion de celles procédant d’une condamnation éventuelle, dans le cadre de litiges portant sur un brevet ou un certificat d'obtention végétal dont l'entreprise est titulaire.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Les avances remboursables sont déduites de la base de l’assiette du CIR, au même titre que les subventions. Elles sont ajoutées aux bases de calcul du CIR l’année au cours de laquelle elles sont remboursées à l’organisme qui les a versées.
 
@@ -501,7 +481,6 @@ Enfin, la loi de modernisation de l’économie du 4 août 2008 a ouvert la poss
 Le nombre de déclarants et le montant du CIR ont sensiblement augmenté de 2004 à 2008. En 2009, avec la réforme mise en place en 2008, le décollage est particulièrement net : progression de 34 % du nombre de déclarants et de 146 % du montant du CIR.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 À partir de 2008, en raison des nouvelles mesures – pérennes, puis temporaires –, la montée en puissance du CIR a été très rapide. La créance fiscale en résultant a progressé en effet de 1,6 milliard d’euros en 2008 (au titre de l’année 2007) à 4,15 milliards d’euros en 2009, au titre de l’année 2008.
 
@@ -535,7 +514,6 @@ Les déclarations reçues à fin 2009 permettent de savoir que 12 949 entreprise
 Le Gouvernement a transmis au Parlement en 2010 un rapport d’évaluation du CIR, en application de l’article 102 de la loi de finances initiale. Ce rapport fournit les derniers chiffres disponibles sur la pratique du CIR par les entreprises et présente les résultats des études d’évaluation qui ont été conduites depuis 2005 dans un cadre d’ensemble. Il présente les résultats de l’enquête menée en 2009 auprès de multinationales françaises et étrangères sur l’impact du CIR sur l’attractivité de la France pour les activités de R&D.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 Un quatrième rapport sur le dispositif doit être prochainement remis conformément à l’article 89 de la loi de finances initiale pour 2010. Ce rapport comportera les résultats de l’étude économétrique en cours qui prend en compte l’évolution du dispositif de 2004 à 2008. Elle doit permettre notamment d’apprécier si le passage à un dispositif en volume a eu une influence sur l’impact du CIR.
 
@@ -552,7 +530,6 @@ Contribuer à renforcer l’attractivité du site France était un des objectifs
 Cependant le rapport a également fait apparaître que le dispositif favorisait les stratégies d’optimisation fiscale. Ainsi par exemple, le nombre de holdings bénéficiaires du CIR a plus que doublé entre 2007 et 2008, passant de 971 en 2007 à 2 436 en 2008, alors que la part des entreprises indépendantes a peu progressé en comparaison (6 314 en 2007 et 6 379 en 2008).
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Concernant les entreprises bénéficiaires, le CIR étant une mesure générale, elle bénéficie de la même manière aux différents secteurs en fonction de l’importance de leurs activités de recherche. Le dispositif d’optimisation fiscale n’est pas non plus discriminant selon que l’entreprise est intégrée fiscalement ou non. Au total, la large ouverture du dispositif a directement pour effet de renchérir le coût du crédit d’impôt recherche pour l’État.
 
@@ -579,7 +556,6 @@ Réponse : Le rapport sur le CIR transmis au Parlement en mars 2010 présentait 
 # Le ministère est favorable à la demande des parlementaires. Cet effort statistique permettrait d’avoir une meilleure visibilité de l’effort public en faveur
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 de la R&D des entreprises et de clarifier la question de l’intensité de cet effort par taille d’entreprise. Le ministère s’efforcera, en coopération avec les autres détenteurs des données pertinentes, de compléter la prise en compte de l’ensemble des aides et le calcul du ratio par tranches d’effectifs.
 
@@ -606,7 +582,6 @@ Le gouvernement transmettra au Parlement, notamment par l’intermédiaire du Ra
 Le rapport propose, à juste titre, de ne pas remettre en cause l’économie générale du dispositif, reconnaissant que les acteurs ont besoin d’être assurés d’une certaine pérennité du système pour en titrer les bénéfices dans la durée. Cette constatation vaut pour tous les types d’entreprises.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Les 20 premiers déclarants ont déclaré près de 6 milliards d’euros de dépenses éligibles au titre de l’année 2008. Ces groupes sont les « locomotives » de l’effort de R&D privé et ce sont aussi des groupes internationaux, dont certains expliquent que sans la réforme du CIR la localisation de leurs activités de R&D aurait évolué plus défavorablement à la France. Pour ces groupes, comme pour les groupes étrangers, une remise en cause si peu de temps après la réforme de 2008 enverrait un mauvais signal, et pourrait avoir des conséquences immédiates sur leurs décisions d’investissement.
 
@@ -631,7 +606,6 @@ Réponse : Un tel correspondant pourrait effectivement être utile, en compléme
 # Réponse : Le ministère est favorable à cette proposition.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 # Proposition 9. Mettre en place des outils quantitatifs et qualitatifs de suivi de la performance du CIR
 
@@ -658,7 +632,6 @@ Reprenant les propositions de la Mission d’évaluation et de contrôle, adapt�
 # Le second amendement, n° I-49, part de la constatation que au seul titre des groupes fiscalement intégrés, l’appréciation filiale par filiale renchérissait le coût du CIR de 390 millions d'euros en 2008.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 Afin de mettre un terme à cette optimisation, l’amendement proposait de consolider le montant total de dépenses de recherche par les groupes d’entreprises liées, c’est-à-dire placées sous un contrôle commun. La consolidation sur le périmètre de l’intégration fiscale ne peut, en effet, assurer un terme à l’optimisation dans la mesure où la prise en compte des filiales dans le périmètre d’intégration est optionnelle.
 
@@ -673,7 +646,6 @@ Enfin, un amendement présenté par le Rapporteur général, M. Gilles Carrez, n
 # Par ailleurs, les rémunérations forfaitaires seront également déduites de l’assiette lorsqu’elles excédent 5 % de l’assiette (c’est-à-dire, dans le cas général, 16,6 % de l’avantage en impôt).
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 ## IV.– LES AVANCÉES DE LA MODERNISATION DU SYSTÈME DE RECHERCHE
 
@@ -688,7 +660,6 @@ La part du financement incitatif au sein du financement global des organismes de
 Le tableau suivant présente la synthèse des dépenses des organismes de recherche, le total des crédits incitatifs et la part de ceux-ci dans le total, pour 2009 et 2010. Il montre le poids croissant de la masse salariale dans les dépenses, ce qui suscite des interrogations, car il faudra veiller à ce que les moyens de fonctionnement et d’investissement des laboratoires se maintiennent et se placent même à un niveau suffisant pour assurer le renouvellement des équipements de recherche, garants d’une recherche avancée située en bonne position par rapport à la recherche des pays concurrents.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 ### EXERCICES 2009 (COMPTES FINANCIERS, CF) ET 2010 (BUDGETS PRIMITIFS VOTÉS, BP) :
 
@@ -730,7 +701,6 @@ La loi relative aux libertés et responsabilités des universités du 11 août 2
 C’est pourquoi les organismes de recherche ont été soumis depuis 2007 à des réformes visant notamment à les faire évoluer vers une double mission d’opérateur et d’agence de moyens, tout en améliorant la coordination entre eux et les conditions de leur partenariat avec les universités. Après le CNRS et L’INSERM, c’est aujourd’hui le tour de l’IRD et du CIRA d’être touchés par les réformes.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 La création d’alliances s’inscrit dans cette dynamique en renforçant la fonction de programmation nationale, fonction qui fait le lien entre les orientations définies par le gouvernement dans la stratégie nationale de recherche et d’innovation et la recherche réalisée dans les universités, les écoles et les organismes.
 
@@ -755,7 +725,6 @@ La cinquième Alliance (Athéna) concerne les sciences humaines et sociales qui 
 L’Alliance pour les sciences humaines et sociales a été créée le 22 juin 2010 avec quatre membres fondateurs, le CNRS, l’INED, la Conférence des présidents d’université (CPU) et la Conférence des grandes écoles. L’Alliance a pour but de contribuer de manière déterminante au développement de l’enseignement supérieur et de la recherche dans les sciences humaines et sociales. Elle a ainsi pour objectif de consolider les dispositifs d’accueil scientifique (IUF, MSH, Chaires d’excellence, Instituts d’études avancées, Maisons des Sciences de l’Homme) et de faire des propositions pour développer les interfaces entre les
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 # acteurs de la recherche en matière d’infrastructures de recherche et de grands équipements (bibliothèques, numérisation).
 
@@ -778,7 +747,6 @@ Des questions restent posées sur lesquelles le Rapporteur spécial va faire por
 La gestion des ressources humaines évolue également vers l’encouragement de l’excellence : ont été introduites des mesures comme la prime d’excellence, la possibilité de recourir à des contrats à durée déterminée pour attirer des chercheurs étrangers de haut niveau, des mesures fiscales visant à encourager le passage de la recherche à l’entreprise. Il est important de suivre si et comment les chercheurs s’approprient ces dispositifs essentiels à la compétitivité de notre recherche. Il semble que ces évolutions soient encore trop lentes.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 ## 3.– La mise en place de la délégation globale de gestion : le stade de l’expérimentation
 
@@ -797,7 +765,6 @@ Le décret n° 2009-645 du 9 juin 2009 sur la propriété intellectuelle confie 
 # Le Rapporteur spécial se félicite que ces simplifications longtemps espérées soient enfin mises en œuvre.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 ## 4.– Les très grandes infrastructures de recherche : une forte demande des chercheurs mais prudence face aux nouveaux investissements
 
@@ -814,7 +781,6 @@ Le coût de ces équipements et de leur fonctionnement pèse sur les autres cré
 La construction de nouveaux équipements ne peut conduire à une augmentation significative du budget du ministère, aussi il doit être mis fin à certaines TGIR. Des nouvelles recettes seraient souhaitables. La RGPP a préconisé de facturer l’accès aux équipements aux équipes de recherche qui les utilisent. Cette préconisation a été suivie par le ministère qui prévoit la facturation dès l’année prochaine, pour un rapport financier escompté de 6 millions d’euros. Cette solution logique au premier abord a cependant des inconvénients : le risque de voir sacrifier des pans de la recherche pour les laboratoires moins dotés qui ne pourront plus y avoir recours, la concurrence entre TGIR avec le choix par les équipes des conditions les plus avantageuses, notamment prendre en considération
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 # la concurrence de pays comme le Japon ou les États-Unis prêts à offrir voyage et séjour pour attirer les chercheurs sur leur territoire. Il convient d’éviter aussi la transformation des TGIR en agences de services voire leur privatisation à terme.
 
@@ -837,7 +803,6 @@ Au 31 décembre 2008, le nombre de non titulaires dans les EPST s’élève à 1
 Les personnels non titulaires représentent 30 % de l’effectif total des personnes physiques présentes dans les EPST. Toutefois, cette proportion évolue si l’on considère le temps de travail effectif dans l’année : les budgets prévisionnels des EPST établissent, en ETPT, une part de non titulaires dans l’effectif total de 24 %. En matière de financement, les mêmes documents permettent d’isoler les emplois financés sur subvention pour charge de service public (subvention de l’État) des emplois financés sur ressources propres. Les emplois se répartissent également entre ces deux sources de financement.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 L’unité de mesure retenue influe donc sur la part des personnels de non titulaires dans l’effectif total, davantage que pour les personnels titulaires. Une partie des recrutements est en effet par nature de courte durée, effectuée dans le cadre de besoins occasionnels ou saisonniers : ces recrutements ont concerné 1 287 personnes physiques à l’INRA en 2008 et 178,2 ETPT. En 2008, au CNRS ces recrutements représentaient 2 430 personnes physiques pour 882,6 ETPT.
 
@@ -856,7 +821,6 @@ On mentionnera que les modalités d'attribution de la prime de mobilité pédago
 Elle peut être également accordée aux personnels bénéficiant d'une distinction scientifique de niveau international ou national conférée par un organisme de recherche ou qui apportent une contribution exceptionnelle à la recherche. Elle est accordée de plein droit aux membres de l'institut universitaire de France.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 Elle est attribuée pour une période de quatre ans renouvelable à un taux modulable par les établissements publics d'enseignement supérieur et de recherche. D’un montant minimal de 3 500 euros, la prime peut atteindre 15 000 euros, et 25 000 euros pour les lauréats d'une distinction scientifique de niveau international.
 
@@ -873,7 +837,6 @@ La création du contrat doctoral (décret n° 2009-464 du 23 avril 2009 relatif 
 Il fixe aussi un cadre unique à la rémunération, sous forme de « planchers » ; enfin il garantit une protection sociale complète, par l’application d’un régime reprenant l’essentiel du décret du 17 janvier 1986. Les chercheurs contractuels doctorants bénéficient, à compter de la rentrée universitaire 2009-2010, d’un salaire mensuel minimum de 1 671,54 euros bruts si le doctorant consacre la totalité de son temps de travail aux activités de recherche destinées à la préparation du doctorat et 2 006,93 euros bruts si leur service intègre d’autres activités. Ce salaire peut être négocié au-dessus de ce minimum sans limite de plafond de rémunération. Les jeunes diplômés de master ou les jeunes ingénieurs peuvent ainsi s'engager dans une thèse tout en conservant un salaire.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 Les statuts d’allocataire de recherche et de docteurs-conseil ont été fusionnés dans un cadre juridique unique, le contrat doctoral, par le décret du 23 avril 2009 relatif aux doctorants contractuels des établissements publics d’enseignement supérieur ou de recherche. Ce contrat, d’une durée de trois ans, apporte non seulement toutes les garanties sociales d'un vrai contrat de travail, conforme au droit public, mais valorise aussi l’activité d'enseignement et de recherche lorsque le jeune chercheur assure des missions de conseil ou d'expertise auprès des entreprises ou des collectivités publiques.
 
@@ -888,7 +851,6 @@ Ces jeunes maîtres de conférences, recrutés à parité par des représentants
 Dans ce cadre, les maîtres de conférences recrutés bénéficient d'une prime significative de 6 000 à 15 000 euros par an, de crédits destinés à soutenir leurs recherches (de 10 000 à 20 000 euros par an) et du double label université et organisme.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 ## 4.– Une souplesse accrue de recrutement des personnels scientifiques
 
@@ -909,7 +871,6 @@ Les organismes ont eu recours à cette nouvelle faculté avec beaucoup de préca
 Ce caractère exceptionnel de la mobilité a conduit le Gouvernement à améliorer le dispositif existant à travers la loi d’orientation et de programme du 18 avril 2006 pour la recherche. La loi du 2 février 2007 de modernisation de la Fonction publique et le décret du 2 mai 2007 relatif au cumul d'activités des fonctionnaires, des agents non titulaires de droit public et des ouvriers des établissements industriels de l'État pris pour son application ont modifié les possibilités d’expertises ou de consultations auprès d'une entreprise ou d'un organisme privé. Différents décrets et circulaires ont été pris ensuite pour lever les freins réglementaires à la mobilité, à la consultance et à la création d’entreprise par les chercheurs.
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 Pour apporter une meilleure information aux chercheurs intéressés, le ministère a publié sur son site en mai 2010 un vade-mecum des passerelles public-privé, guide pratique des coopérations avec les entreprises pour les chercheurs et les enseignants-chercheurs.
 
@@ -924,7 +885,6 @@ Cet appel à candidatures dont la gestion a été confiée au CEMAGREF vise à i
 # * * *
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 # DEUXIÈME PARTIE : LA PRÉSENTATION DES PROGRAMMES
 
@@ -962,7 +922,6 @@ Le programme 172 Recherches scientifiques et technologiques pluridisciplinaires,
 # À structure constante, le programme 172 est doté de 5 090,31 millions d’euros en autorisations d’engagements (– 2,1 % par rapport à 2010) et en crédits de paiement (– 1,5 %) par le présent projet de loi. Cette évolution s’explique par les flux budgétaires suivants :
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 - l’ajustement des crédits d’intervention et de fonctionnement du ministère, soit une diminution de 45,5 millions d’euros en autorisations d’engagement et de 16,53 millions d’euros en crédits de paiement. Cette diminution s’explique en partie par le fait que les actions relevant du Grenelle de l’environnement ne sont plus budgétées sur ce programme en 2011 et sont relayées par le programme Investissements d’avenir ;
 
@@ -983,7 +942,6 @@ Les emplois autorisés sous plafonds pour les EPST sont au nombre de 50 048 ETP,
 # Les emplois des EPIC sont consolidés au niveau de 18 074 ETP pour 2011.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 B.– LA PERFORMANCE DU PROGRAMME : L’ÉVOLUTION DE L’INDICATEUR PORTANT SUR LES PUBLICATIONS
 
@@ -1000,7 +958,6 @@ L’érosion de la part mondiale de la France entre 2003 et 2008 n’est pas un 
 # Le tableau suivant montre la part de la production française au sein de la communauté internationale des chercheurs, par discipline et depuis cinq ans.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 <!-- tableau id=p046-t082 pages=46 -->
 - **Titre** : PRODUCTION DE LA FRANCE ET ÉVOLUTIONS 2003-2008, PAR DISCIPLINE
@@ -1037,7 +994,6 @@ Toutefois, le projet de loi de finances manque de sincérité budgétaire en sou
 - Ganil-Spiral 2 (+ 3,8 millions d’euros) ;
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 - Xfel-FAIR (+ 2 millions d’euros) ;
 
@@ -1064,7 +1020,6 @@ C’est au prix de cette sous-budgétisation que le PAP peut afficher des crédi
 # Le Rapporteur spécial ne peut approuver une telle approximation.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Pour l’année 2010, le CNRS comme d’autres organismes a pu bénéficier de taux minorés de mise en réserve de ses crédits de fonctionnement, d’équipement et d’investissement : ce taux a été fixé à, respectivement, 0,25 % pour la masse salariale et 2,5 % pour els autres crédits. Cette mise en réserve minorée lui a permis de bénéficier d’environ 5 millions d’euros de masse salariale supplémentaire disponible et de 10 millions de crédits de fonctionnement, d’équipement et d’investissement.
 
@@ -1083,7 +1038,6 @@ En 2010, 48 appels à projets ont été lancés pour un budget de programmation 
 Pour 2011, l’ANR a élaboré une proposition de programmation en procédant à une large consultation afin de recenser les intentions et les demandes de la communauté scientifique ; au total plus de 400 idées concourant à la définition de programmes ont été soumises aux 8 comités sectoriels de l’ANR. Comme pour la programmation 2010, les programmes ont été définis comme devant être à la conjonction de deux grands objectifs, qui garantissent le caractère stratégique du choix :
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 - répondre à des enjeux importants du point de vue de la société : enjeux économiques et sociaux (compétitivité, productivité, emploi, sécurité, enjeux industriels, politiques publiques), enjeux écologiques et environnementaux (pollutions, dégradations des écosystèmes, lutte contre l’effet de serre, notamment) ;
 
@@ -1108,7 +1062,6 @@ L’indicateur de l’objectif 5 Parfaire l’intégration européenne de la rec
 # Le centre national d’études spatiales (CNES) pilote de ce programme.
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 # La subvention globale pour charges de service public inscrite au présent projet de loi de finances s’élève à 761,19 millions d’euros, soit 599 millions d’euros sur le programme Recherche spatiale et 162 millions d’euros sur le programme 191 relevant du ministère de la Défense.
 
@@ -1127,7 +1080,6 @@ L'année 2009 est marquée par une forte progression de la contribution allemand
 Cependant, les nouveaux engagements souscrits par la France lors du conseil ministériel de La Haye, associés aux contributions restant à verser au titre des programmes souscrits auparavant, ont replacé la France au premier rang des contributeurs de l'ESA dès 2009.
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 <!-- tableau id=p051-t101 pages=51 -->
 - **Titre** : CONTRIBUTION FRANÇAISE À L’ESA ET ÉVOLUTION DE LA DETTE POUR LA PÉRIODE 2005-2010
@@ -1156,7 +1108,6 @@ Ce nouveau modèle budgétaire ne permet donc plus de visualiser dans le budget 
 # Il est regrettable que la mise en réseau des centres techniques de l’Agence spatiale européenne et des États membres ait peu progressé.
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Le contrat pluriannuel État-CNESpour 2005-2010 préconisait une meilleure coordination des actions des différentes institutions sous la forme d’une stratégie de réseaux européens. Cela aurait permis de « constituer entre les Agences spatiales européennes et l’ESA des réseaux d’assistance à la maîtrise d’ouvrage, visant d’une part à minimiser les duplications dans le domaine des investissements matériels (moyens d’essais, centre de maintien et mise à poste, etc.) et immatériels (R&T, spécialisations technologiques, etc.) et, d’autre part, à optimiser le recours aux expertises et compétences techniques nationales (en particulier dans le domaine des lanceurs) dans une logique de subsidiarité coordonnée via des réseaux structurés en consortium », ainsi que l’indiquait le contrat.
 
@@ -1171,7 +1122,6 @@ Comme l’a rappelé le 5ème Conseil Espace, la politique spatiale européenne 
 Ce nouveau contrat va permettre de consolider les résultats déjà obtenus et de mettre en oeuvre la politique spatiale et les programmes prioritaires définis par le Président de la République à Kourou en 2008. Il prendra en compte, outre les priorités en termes de programmes et de coopération internationale, le cadre européen issu de la présidence française de l’Union européenne en 2008, des résolutions du conseil Espace, des décisions du conseil de l’ESA au niveau ministériel de fin 2008, du Traité de Lisbonne, ainsi que du rapport remis au Premier ministre sur l’avenir des lanceurs en Europe.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 # La répartition par action du programme des crédits du CNES dans le projet de budget s’appuie sur les données extrapolées puis consolidées issues de la description analytique des activités.
 
@@ -1196,7 +1146,6 @@ L’organisation européenne des satellites de météorologie EUMETSAT, où Mét
 Le lancement de nouvelles générations de satellites, dans les années à venir, entraîne une augmentation importante du budget de l’organisation. Ainsi, son budget pour 2012 est estimé à 406,4 millions d’euros, soit une progression de 12 % par rapport au pic budgétaire de 1999.
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 Pour 2011, la contribution française à l’organisation est estimée à 44,24 millions d’euros, dans un contexte de replanification des activités à long terme. Une augmentation de cette contribution jusqu’à un montant de 55 millions d’euros d’ici 2012 est probable.
 
@@ -1221,7 +1170,6 @@ Le programme pour 2011 fait l'objet d'une mesure de périmètre vers le programm
 # La modification principale consiste en la réintroduction du sous indicateur d’insertion professionnelle « courte ».
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 Cet indicateur existait initialement mais il avait été remplacé, suite à une recommandation du comité interministériel d’audit des programmes (CIAP), par un taux d’insertion à 18 mois. Après analyse, a été réintroduit le sous indicateur Taux d’insertion des diplômés à 12 mois, qui coexiste avec le Taux d’insertion à 18 mois. Ainsi, le deuxième indicateur permet de comparer l’insertion des étudiants du programme avec ceux des universités. Le taux d’insertion à 18 mois de l’enseignement agricole étant déjà supérieur à celui des universités à 3 ans, il n’a pas été ajouté d’indicateur mesurant l’insertion à trois ans.
 
@@ -1246,7 +1194,6 @@ Pour les établissements de l’enseignement supérieur privé, la dotation 2010
 # Les autres lignes de l’action 01 ont été budgétées en tenant compte de la mesure transversale de maîtrise des dépenses de fonctionnement, soit 5 % de diminution en 2011.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 - L’action 02 Recherche, développement et transfert de technologie
 
@@ -1271,7 +1218,6 @@ C.– QUELLES NOUVELLES PRIORITÉS POUR LA RECHERCHE AGRONOMIQUE, BIOTECHNOLOGIQ
 La recherche agronomique, biotechnologique et vétérinaire est essentiellement mise en œuvre dans les établissements d’enseignement supérieur agronomiques et vétérinaires, des établissements publics de recherche ainsi que dans les instituts et centres techniques agricoles et agroalimentaires.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 # Les crédits de recherche du ministère de l’Alimentation, de l'agriculture et de la pêche (MAAP) concourent à assurer la formation par la recherche, la recherche finalisée et la recherche appliquée.
 
@@ -1294,7 +1240,6 @@ L’INRA est le principal organisme de recherche dans le domaine agricole. Il in
 Le consortium national pour l'agriculture, l'alimentation, la santé animale et l'environnement, créé par décret du 7 mai 2009 va renforcer les collaborations de l'INRA avec les établissements d'enseignement supérieur et le Cirad, membres de cet EPCS. De plus, l’élargissement partenarial de l’INRA se renforce en direction du monde agricole en intégrant la prise en compte du caractère multifonctionnel de l’agriculture.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 L'INRA fait actuellement l'objet d'une évaluation par l'AERES. Les recommandations de Agence devront être prises en compte dans le cadre du prochain plan stratégique, lequel sera lié au nouveau contrat d'objectifs à passer entre l'État et l'INRA pour la période 2010-2013, ainsi qu'une convention entre le ministère et l’organisme pour la même période.
 
@@ -1315,7 +1260,6 @@ Il serait souhaitable que le ministère, dans le cadre du prochain contrat avec 
 À la suite d’une réflexion stratégique rassemblant des acteurs publics, de grandes entreprises, des chercheurs et des pôles de compétitivité, le ministre de l'agriculture et de la pêche a fixé en mars 2009 dix priorités dont l'ambition est le développement de projets industriels et la mise sur le marché de produits et services innovants et créateurs de richesse.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 La recherche-développement et l'innovation constituent en effet des leviers essentiels de la compétitivité de l'agriculture et des entreprises agro-industrielles. L'objectif est de mobiliser les moyens de la recherche autour de ces dix priorités et de les articuler avec les compétences technologiques développées au sein des pôles de compétitivité.
 
@@ -1332,7 +1276,6 @@ On mentionnera aussi le plan Objectif Terres 2020 lancé par le ministre de l'ag
 # * * *
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 # COMPTE RENDU DE LA COMMISSION ÉLARGIE DU 26 OCTOBRE 2010
 
@@ -1371,7 +1314,6 @@ Il faudra aussi parler des crédits, des réformes de l’enseignement supérieu
 Mme la présidente Michèle Tabarot.. Je salue Mme la ministre de l’enseignement supérieur et de la recherche et M. le ministre chargé de l’industrie que les membres de la Commission des affaires culturelles sont heureux d’accueillir. Nous les remercions de leur disponibilité.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 Notre commission a désigné deux rapporteurs pour avis : Bernard Debré, qui s’est penché sur la recherche et qui a travaillé plus particulièrement sur la réforme du système français de recherche, ainsi qu’Olivier Jardé qui a étudié les crédits de l’enseignement supérieur, et souhaité intervenir sur le rapprochement entre les universités et les grandes écoles.
 
@@ -1396,7 +1338,6 @@ Qu’en est-il des engagements du Grenelle de l’environnement en matière de r
 Je me réjouis que la loi de programmation pluriannuelle sanctuarise en quelque sorte les crédits de recherche. Mais tel n’est pas le cas des crédits destinés à la politique de recherche dans le domaine du développement durable. Certains opérateurs majeurs voient leurs subventions de service public décrocher très fortement. Peut-on parler d’un effort quand les crédits baissent de 20 %, comme à l’Institut national de l’environnement industriel et des risques (INERIS) ? À l’IFP Énergies nouvelles, les crédits diminuent de 11 %. Quant à l’Agence de l’environnement et de la de maîtrise de l’énergie (ADEME), qui est l’opérateur majeur du secteur, ses moyens budgétaires sont en retrait de 23 % tandis que le projet de loi de finances lui affecte par ailleurs une fraction supplémentaire de la taxe intérieure sur les produits pétroliers (TIPP).
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 Il faudra que la Commission des finances fasse la lumière sur cette politique qui consiste à remplacer progressivement les crédits de l’ADEME par une fiscalité affectée sur laquelle le Parlement perd tout contrôle.
 
@@ -1419,7 +1360,6 @@ Toujours à propos de l’ANR. Il faut distinguer, d’une part, les projets th�
 Ma deuxième question concernera le CNRS. Depuis un an, le CNRS, qui formait les chercheurs, et les universités en charge des étudiants se sont rapprochés. En ce qui concerne la médecine et la recherche médicale, il a été envisagé d’instituer des instituts hospitalo-universitaires qui sélectionneraient les CHU d’excellence et fusionneraient la recherche, l’enseignement et le soin mieux qu’aujourd'hui. C’est ce qu’avait suggéré une commission qui avait été créée lors de la loi hospitalière, et qui était présidée par le professeur Marescaux. Où en est-on des recommandations qu’elle avait formulées ?
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 Troisièmement, j’aurais une proposition à vous faire. Le paysage audiovisuel s’est considérablement enrichi, grâce à la gamme des chaînes thématiques. Mais aucune n’est consacrée à la recherche et à la science. Les chercheurs sont unanimes, et les téléspectateurs très nombreux, à le déplorer. On s’en est rendu compte quand on a discuté des OGM ; beaucoup d’entre nous n’étaient pas très au fait de tous les problèmes posés. Nous avons une recherche extraordinaire qu’il serait bon d’accompagner par une chaîne qui pourrait vulgariser ses travaux et ses découvertes.
 
@@ -1446,7 +1386,6 @@ De même, le Centre national d’études spatiales fait partie des rares établi
 Toutefois, certaines inquiétudes demeurent. Le budget multilatéral du CNES connaît, certes, une hausse appréciable de 2,6 %, mais il devrait ensuite rester constant sur la période 2011-2013, ce qui risque de contraindre fortement la capacité d’investissement du Centre. Quels sont les engagements de l’État dans le contrat d’objectifs 2011-2015 ?
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 Par ailleurs, le Commissariat à l’énergie atomique va être confronté dès 2011 à un pic d’investissement dû au développement du réacteur Jules Horowitz. La progression de 11,6 millions du budget du CEA pour 2011 doit être mise en regard des 49 millions de charges, dont 35 millions au titre du réacteur de Jules Horowitz, 10 millions au titre de la masse salariale et 8 millions destinés à la rénovation immobilière d’urgence. En conséquence, à moins de reporter le programme à 2012, le CEA devra réduire de 37 millions d’euros, soit une baisse moyenne de 3,5 %, son concours aux autres programmes de recherche dès l’année prochaine.
 
@@ -1471,7 +1410,6 @@ Le CIR serait-il un moyen de relocaliser la recherche dans notre pays ? Cet argu
 De même, il serait bien difficile de prouver que le CIR est une arme anti-délocalisations, d’autant qu’aucune entreprise, bien entendu, ne soutiendra le contraire !
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 En matière d’emploi, il est nécessaire de faire le lien entre la recherche réalisée en France et la localisation dans notre pays des activités de production qui en sont les suites logiques.
 
@@ -1504,7 +1442,6 @@ Mme Geneviève Fioraso, rapporteure pour avis de la Commission des affaires éco
 La France occupe désormais le quatorzième rang mondial en matière de recherche et le dix-huitième en matière d’innovation. Si votre budget augmente autant que vous l'annoncez depuis trois ans, comment expliquez-vous ce recul constant par rapport aux autres pays ?
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 De multiples appels d'offre ont été lancés dans le domaine de la recherche et de l'enseignement supérieur. Une forte impulsion pouvait en être espérée. Pourtant, les chercheurs nous disent qu'ils doivent consacrer beaucoup de temps à des procédures administratives dont les règles changent sans cesse et dont les effets sont peu visibles dans leurs laboratoires. Ne serait-il pas temps de simplifier les divers financements et de choisir un cadre plus stable ?
 
@@ -1527,7 +1464,6 @@ Ne pourrait-on pas inciter les grands groupes que l'on aide par le crédit d’i
 Enfin, ne craignez-vous pas un désengagement des collectivités locales vis-à-vis des industries à risques ou à investissements importants, comme la micro-électronique – dont dépend 12 % de notre dynamisme économique – ou la chimie – dont la mutation vers la « chimie verte » est nécessaire – à la suite de la suppression de la taxe professionnelle, phénomène qui serait encore accentué par la « mise au pot national » de la péréquation de cette taxe ? Comment allez-vous compenser le manque à gagner des collectivités et encourager leur engagement déjà fort dans les pôles de compétitivité et les grands projets structurants, alors que le modèle économique se trouve brutalement bouleversé au bénéfice de l'État ?
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 M. André Chassaigne, rapporteur pour avis de la Commission du développement durable, pour la recherche dans les domaines du développement durable. Mon rapport est consacré à la recherche dans le domaine de la gestion des milieux et des ressources et dans les domaines de l’énergie, du développement et de l'aménagement durables.
 
@@ -1560,7 +1496,6 @@ Mme Valérie Pécresse, ministre de l’enseignement supérieur et de la recherc
 Les chiffres dont nous disposons ne sont pas tout à fait identiques aux vôtres, madame la rapporteure : entre 2007 et 2009, le montant consacré à la R&D en France est passé de 2,07 à 2,21 % du PIB. L’augmentation est de 1,1 % pour le privé et de 4,3 % pour le public. Comme vous, j’estime que les dépenses de recherche privée restent insuffisantes. Mais, contrairement à certains rapporteurs, je constate des progrès tangibles depuis la réforme du crédit d’impôt recherche réalisée fin 2007. La faiblesse de la recherche privée en France est un phénomène structurel auquel on ne remédiera pas d’un coup de baguette magique, en l’espace d’un budget. Même avec la réforme du CIR, on ne peut espérer atteindre l’objectif de Lisbonne en un an et demi.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 Cela dit, malgré la crise, la R&D privée a progressé de 4 % entre 2007 et 2008 et de 1,1 % entre 2008 et 2009. Les investissements étrangers sont dynamiques : en 2008, les dépenses de R&D des filiales étrangères ont progressé de 9 %. De 2007 à 2009, le nombre de projets de centres de R&D, de design et d’ingénierie étrangers recensés par l’Agence française pour les investissements internationaux est passé de 34 à 51.
 
@@ -1585,7 +1520,6 @@ La mise en œuvre des investissements d’avenir, qui a fait l’objet de plusie
 Plusieurs séries d’appels à projets sont closes. Les jurys examinent les 333 dossiers reçus pour les équipements d’excellence, les 36 dossiers concernant les infrastructures nationales de santé et les 43 dossiers relatifs aux cohortes. Monsieur Bernard Debré, l'appel à projets portant sur la création d'instituts hospitalo-universitaires (IHU) sera clos le 5 novembre. Aujourd'hui, entre 15 et 20 projets semblent en préparation.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 Il existe donc un réel enthousiasme. La communauté scientifique se mobilise sur tout le territoire et dans toutes les disciplines, y compris les sciences humaines et sociales. Les premiers lauréats seront connus au début de 2011, après une procédure comprenant un examen par un jury scientifique, puis l’intervention du Commissariat général à l’investissement, dont le conseil de surveillance est présidé par MM. Alain Juppé et Michel Rocard. La première vague de sélection sera bouclée l’été prochain.
 
@@ -1606,7 +1540,6 @@ Parallèlement à cette prime individuelle, nous avons mis en place un intéress
 Au titre du Grenelle de l’environnement, le Président de la République a fixé l’objectif de 1 milliard d’euros supplémentaire d’ici à 2012, autour de quatre axes : 300 millions d’euros seront consacrés à un redéploiement des priorités au sein des opérateurs de recherche ; l’ANR bénéficiera d’un effort supplémentaire de 212 millions d’euros au titre des questions environnementales ; le fonds démonstrateur de l’ADEME sera doté de 450 millions ; enfin 1,6 milliard d’euros sera consacré aux questions environnementales au titre des investissements d’avenir. Des crédits supplémentaires seront consacrés à des actions spécifiques via des appels à projets à hauteur de 165 millions d’euros. D’après les projections des agences de financement et des organismes de recherche, le seuil de 1 milliard d’euros supplémentaire consacré à la recherche environnementale devrait être largement dépassé dès 2011, soit avec un an d’avance. Ce résultat est le fruit d’une mobilisation exceptionnelle de l’État et des agences de financement, mais aussi des organismes de recherche et des chercheurs eux-mêmes, qui ont compris la nécessité d’accompagner les mutations entamées par le Grenelle de l’environnement.
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 Vous m’interrogez sur l’évolution de l’ANR et de la recherche sur projets. Depuis 2006, via la création de l’ANR et, plus récemment, le programme « Investissements d’avenir », nous développons le financement de la recherche sur projets. Ces modes de financement reposent sur des processus désormais éprouvés de jugement par les pairs. Je ne peux pas vous laisser dire que l’ANR n’a pas de pouvoir de décision quant aux investissements d’avenir, alors que l’Agence participe à la désignation des jurys scientifiques chargés de donner un avis sur les projets. Certes, le Commissariat général à l’investissement a le dernier mot dans le cadre du grand emprunt, mais les projets sont sélectionnés d’après leur valeur scientifique. Je rappelle qu’à rebours de la commission Juppé-Rocard, qui souhaitait confier la gestion du grand emprunt à une agence spécifique, nous avons préféré rapatrier tous les crédits à l’ANR, dont l’expertise est reconnue en matière de recherche.
 
@@ -1623,7 +1556,6 @@ Je ne peux vous laisser dire, monsieur Claeys, que le grand emprunt serait là p
 Nous souhaitons tous la création d’une chaîne thématique consacrée à la recherche. Pour le moment, je travaille à faire émerger des émissions de vulgarisation scientifique, le modèle de la National Science Foundation américaine, dont 10 % des dotations de recherche sont destinées à la diffusion de la culture scientifique étant une piste à explorer. Les résultats d’un sondage tout récent, qui montre que 60 % des Français ne s’intéressent pas à la science, alors que 95 % reconnaissent son utilité sociale, prouvent l’urgence de rapprocher la science de la société. De même, le silence médiatique qui a entouré le décès le week-end dernier du chercheur français Mandelbrot, le père des fractales, montre combien nous devons progresser en matière de diffusion de la culture scientifique.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 Nous sommes particulièrement impliqués dans la formation de la jeunesse africaine. Les universités françaises accueillent 100 000 étudiants en provenance du Maghreb et de l’Afrique subsaharienne, dans les mêmes conditions que les étudiants français. Nous favorisons par ailleurs l’émergence en Afrique de filières de formation modernes et adaptées aux besoins des économies africaines, tel l’Institut franco sud-africain de technologie à Pretoria, l’Agence universitaire de la francophonie et les campus numériques francophones dans vingt-six universités africaines, ainsi que le lancement de l’Institut panafricain de gouvernance universitaire, destiné à former les cadres dont manquent les universités d’Afrique. En ce qui concerne le développement d’une communauté scientifique africaine, nous soutenons le projet d’institut africain des sciences mathématiques AIMS-Sénégal.
 
@@ -1644,7 +1576,6 @@ Je plaiderai auprès du Premier ministre, monsieur Lasbordes, en faveur d’une 
 Il est vrai, monsieur Chassaigne, que les crédits du CIRAD, de l’IFREMER et de l’INRA sont en baisse. Mais, là encore, je vous demande de comparer ces baisses très légères avec les 3,581 milliards d’euros d’appels à projets déjà lancés, notamment dans le domaine environnemental, qui bénéficieront également à la flotte. Je vous rappelle par ailleurs que celle-ci a déjà bénéficié l’an dernier de 2 millions d’euros de crédits dans le cadre du plan de relance.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 Un milliard cinq cents millions d’euros ont été consacrés aux appels à projets relevant de l’action Santé-biotechnologies, dont l’un, « Biotechnologies et bio-ressources » est intégralement dédié à la biologie végétale, et bénéficiera à l’INRA, au CIRAD et à l’IFREMER. Un appel à projets « Infrastructures et démonstrateurs », ouvert aux projets de biologie végétale, a également été lancé. À cela s’ajoutent les actions menées par les laboratoires d’excellence, où les sciences du vivant sont très largement représentées.
 
@@ -1665,7 +1596,6 @@ Vous m’avez demandé combien d’emplois de chercheur avaient été créés gr
 L’effort public en matière de R&D a aussi une incidence sur l’évolution du nombre des brevets déposés en France au cours des cinq dernières années. Après une période de relative stabilité, le nombre des dépôts de brevets a baissé de 5 % entre 2007 et 2009 en raison de la crise économique, qui a poussé certaines grandes entreprises, en particulier du secteur automobile, à limiter le nombre des dépôts. En revanche, le nombre de brevets déposés par les PME a augmenté de 13 % au cours de la même période.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 Certes, monsieur Paul, le CIR ne saurait assurer à lui seul une véritable attractivité de la France. Il n’atteint sa pleine efficacité qu’au sein d’un ensemble de mesures, telles la suppression de la taxe professionnelle – ce sont 12 milliards d’euros d’impôt sur les investissements productifs que les entreprises françaises n’auront pas à payer en 2010 – ou les investissements d’avenir : autant d’outils qui ont contribué à la création de tant d’emplois dans la recherche, à la relocalisation de tant d’entreprises et à la création de tant de postes de chercheurs. Il faut y ajouter les pôles de compétitivité qui ont pris un tel essor depuis cinq ans que nous avons dû faire évoluer leur conception pour les rapprocher des clusters européens.
 
@@ -1686,7 +1616,6 @@ Nous consacrerons 12,4 milliards au développement de filières industrielles po
 Le financement des mesures des états généraux de l’industrie s’élève à 1 milliard d’euros. Je me félicite que les trois mesures prévues dans le cadre des états généraux soient toutes opérationnelles aujourd’hui : 500 millions d’euros pour les prêts verts ; 200 millions pour l’aide à la réindustrialisation depuis le début du mois de juillet – il s’agit d’accompagner les entreprises qui relocalisent, dont le problème est de trouver les moyens d’investir en matière d’immobilier, d’outils informatiques ou encore d’outils de recherche ; à cela s’ajoutent 300 millions d’euros pour la structuration des onze filières industrielles stratégiques, sur lesquelles je reviendrai dans un instant.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 Les 3 milliards dédiés à la création d’instituts de recherche technologique et des instituts d’excellence constituent, par exemple, une occasion unique de créer de grands clusters, de faire des champions internationaux à partir de nos meilleurs pôles de compétitivité, à l’image du cluster Tiger M allemand dans le domaine des biotechnologies. Je pense en particulier à des filières stratégiques telles que l’aéronautique, les industries de santé, les biotechnologies, les nanotechnologies et les éco-technologies, dont on peut espérer, dans le cadre de la croissance verte, la création de près de 350 000 emplois et de près de 10 milliards de chiffre d’affaires par an, dans notre seul pays, à compter de 2020.
 
@@ -1707,7 +1636,6 @@ Dans le cadre des dépenses d’avenir, nous lançons également un appel à pro
 Madame Fioraso, vous avez déploré le recul de notre industrie, et estimé que nous tardions à instaurer une politique de filières. Or, si cette politique avait été instaurée à la fin des années 1990, comme ce fut le cas en Allemagne, on ne parlerait pas aujourd’hui de retard dans notre pays. Nous avons perdu 550 000 emplois industriels depuis 1998-1999. À cette époque, l’Allemagne a su bâtir des éco-systèmes de filières qui n’existent pas en France : nous avons des branches et des secteurs, mais pas de filières structurées. Contrairement à notre pays, l’Allemagne a su organiser une solidarité entre les grands groupes industrielles, les équipementiers et les PME sous-traitantes.
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 J’ai demandé qu’on lance un Observatoire du « fabriqué en France », qui sera actualisé tous les six mois. Je souhaite, en effet, développer une culture du résultat. La création des comités stratégiques de filières nous y aidera.
 
@@ -1736,7 +1664,6 @@ Grâce à ces 300 millions d’euros, nous pourrons développer des plateformes 
 Je rappelle, en outre, que le Fonds stratégique d’investissement (FSI) a investi 1,4 milliard d’euros dans des PME innovantes telles que Carbone Lorraine, Inside Contactless, Daher et Dailymotion. L’investissement dans les fonds sectoriels porte également ses fruits : le Fonds de modernisation des équipementiers automobiles (FMEA) a ainsi bénéficié de 200 millions d’euros dans le cadre de la plateforme « automobile », qui a bien accompagné nos équipementiers en leur permettant de résister et de passer maintenant à une phase d’innovation, comme le dernier mondial de l’automobile l’a démontré. Le fonds Innobio a également bénéficié de 50 millions d’euros. Je rappelle, à ce sujet, que 30 % des médicaments devraient être issus des biotechnologies dans deux ans. Afin de demeurer parmi les trois leaders mondiaux dans l’industrie pharmaceutique, nous devons dégager les moyens nécessaires – et nous le faisons.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 Je fais mienne votre analyse sur le photovoltaïque : nous achetons en Chine et en Allemagne pour développer une simple politique de service en France. Nous n’avons pas su être au rendez-vous.
 
@@ -1761,7 +1688,6 @@ On pouvait craindre que la maîtrise des déficits, qui doit être équitable, n
 S’agissant de l’évolution des crédits, le groupe UMP souhaite appeler l’attention sur les efforts consacrés à l’amélioration de l’immobilier – concrétisation de nombreux partenariats public-privé dans le cadre de l’opération Campus, amélioration du logement étudiant avec la construction, chaque année, de 5 000 logements nouveaux, réhabilitation de 7 000 autres logements.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 N’oublions pas non plus la continuité de la politique des pôles de compétitivité à laquelle nous sommes très attachés, ni les incitations fiscales destinées à impliquer les entreprises dans le champ de la recherche et de l’enseignement supérieur.
 
@@ -1788,7 +1714,6 @@ Je ne reviendrai pas sur le développement durable, dont il a déjà été quest
 Nous aimerions pouvoir saluer le progrès effectué du point de vue de la considération dont bénéficie la recherche dans notre pays. C’est dans les temps de crise, de recul de l’industrie, de l’activité et de l’emploi, qu’il faut investir dans la recherche. Nous étions prêts à saluer un effort en ce sens, et à vous féliciter, madame la ministre, d’avoir su négocier un budget de la recherche favorable. Nous observons, hélas, que ce budget recouvre d’autres réalités que la seule recherche.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 Comme de nombreux chercheurs, qui continuent à réaliser d’excellents travaux en dépit de la faiblesse des moyens dont ils bénéficient, nous craignons que vous ne fassiez preuve de myopie : vous figez et vous soutenez, pour l’essentiel, ce qui marche, sans encourager suffisamment la créativité et l’innovation, la recherche non finalisée qui est une condition pour l’avenir. Nous craignons une stagnation, voire un recul du nombre d’emplois dans la recherche, et nous redoutons une gestion managériale, propre à l’entreprise et éloignée de ce qui convient à la recherche. Avec la vision qui prévaut aujourd’hui, nous n’aurions pas pu suivre certains tournants essentiels que nous avons connus, dans le domaine des sciences de la vie, par exemple – je pense au tournant de la biologie moléculaire et à celui de la biologie cellulaire.
 
@@ -1813,7 +1738,6 @@ Le débat tenu à l’occasion de l’examen de l'article 15 du projet de loi de
 Par ailleurs, le syndicat national unifié des impôts (SNUI) a mis en évidence l’absence de moyens, pour les agents du fisc, de déceler les fraudes dans ce domaine. En conséquence, en juin dernier, il a proposé six pistes pour un crédit d’impôt recherche efficace : en établir un suivi détaillé et qualitatif ; organiser un même suivi s’agissant des bénéficiaires ; rééquilibrer la part des aides directes au sein des aides à la recherche ; envisager un lien entre dépenses éligibles au crédit d’impôt recherche et lieu d'exploitation des recherches ; améliorer les contrôles ; enfin, favoriser les jeunes entreprises réellement innovantes. Madame la ministre quel est votre avis sur ces propositions ?
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 La course aux financements et la politique de la prétendue excellence nous font craindre l'abandon de pans entiers de domaines et de programmes de recherche universitaire. Je me fais à cet égard l'intermédiaire du SNESUP qui déplore de ne pas connaître le nombre total de contrats doctoraux, sachant que dans de nombreuses universités, il semble diminuer. Pouvez-vous communiquer des éléments précis à la représentation nationale ?
 
@@ -1848,7 +1772,6 @@ Au nom du groupe Nouveau Centre, je voterai en faveur du budget qui nous est pr�
 Mme Valérie Pécresse, ministre de l’enseignement supérieur et de la recherche. Monsieur Grosperrin, dans la filière de l’enseignement supérieur et de la recherche, l’État est au rendez-vous des contrats de projets État-région (CPER) : le taux de consommation des crédits de ces derniers pour 2007-2012 est de 50 % alors que nous avons dû rattraper, après notre arrivée, dix-huit mois de retard pris entre 2000 et 2006.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 L’effort immobilier, qui profite à toutes les universités, a été particulièrement considérable.
 
@@ -1875,7 +1798,6 @@ Par ailleurs, si en effet une fraction du conseil d’administration, – celle 
 Monsieur Jardé, enfin, je vous remercie de votre analyse.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 M. Daniel Garrigue. La création de l’ANR en 2005 par le gouvernement de Dominique de Villepin a été un facteur de dynamisation de la recherche et de meilleure reconnaissance des équipes de chercheurs.
 
@@ -1908,7 +1830,6 @@ Madame la ministre, vous avez déjà été alertée, dès la mi-2009, par les pr
 En réponse aux questions qui vous avaient été adressées en novembre 2009, la Direction générale pour l'enseignement supérieur et l'insertion professionnelle (DGESIP) vient de publier un texte complémentaire à la note M.9.3 – relative à la structure budgétaire des établissements publics à caractère scientifique, culturel et professionnel dans le cadre des responsabilités et compétences élargies. Ce document, validé à l'unanimité par le comité de suivi réuni le 13 octobre 2010, a été diffusé le 14 octobre à la Conférence plénière des présidents d'universités. Il semblerait que la majorité des présidents présents ait émis un avis négatif sur le fond.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 Vous nous l’avez dit, madame la ministre, vous avez adressé des instructions précises aux recteurs pour faire respecter les textes en vigueur et pour vérifier les allocations de ressources – moyens financiers et emplois – réservés aux IUT. Pouvez-vous faire le point sur une situation qui, si elle ne se normalisait pas, serait très préjudiciable aux IUT et à leurs étudiants, voire à l'existence même de ces établissements ?
 
@@ -1937,7 +1858,6 @@ L’opération Campus permet une meilleure structuration de notre enseignement s
 Même si, avec plus de 13 000 chambres livrées cette année, les objectifs de construction de logements étudiants ont été atteints – et ce pour la première fois –, de très nombreux étudiants connaissent encore des difficultés de logement considérables. Madame la ministre, quelles mesures les crédits inscrits pour 2011 vous permettront-ils de prendre ?
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 Mme Françoise de Panafieu. En avril dernier, j’avais, madame la ministre, appelé votre attention sur la forte augmentation des droits d’inscription en master de gestion et d’économie internationale à l’Université de Paris-Dauphine. Les étudiants, dont la famille dispose d’un revenu annuel supérieur à 80 000 euros par an, paient en effet désormais 4 000 euros par année. Vous m’avez réaffirmé en juin votre détermination à faire respecter ses engagements par cette université – qui délivre majoritairement des diplômes nationaux – dont les droits d’inscription sont fixés annuellement par arrêté ministériel, sans toutefois évoquer le cas spécifique de ces nouveaux masters. Or, les masters les plus prisés de nombreuses universités, comme celui de Paris-Dauphine, n’entrent pas dans cette catégorie et sont assujettis à des frais d’inscription très élevés, fixés librement par les établissements. Des réductions de droits n’étant en règle générale accordées qu’aux étudiants dont les familles ont moins de 80 000 euros de revenus annuels, de nombreux étudiants sont exclus de ces formations, notamment ceux originaires des classes moyennes, dont les parents n’ont pas les moyens de payer de telles sommes, en sus de financer la vie quotidienne de l’étudiant. Ne faudrait-il pas mieux encadrer les droits d’inscription de ces nouveaux diplômes qui se développent dans nombre d’universités, à côté des diplômes nationaux aux droits réglementés ? N’ouvre-t-on pas sinon la voie à des diplômes « à deux vitesses » au sein d’une même université, au risque d’aboutir à deux catégories inégales de diplômés ?
 
@@ -1954,7 +1874,6 @@ Pourriez-vous également faire le point sur l’état d’avancement des finance
 M. Jean-Paul Chanteguet. Le Président de la République déclarait, il y a quelques mois, que pour chaque euro investi dans le nucléaire civil, un euro le serait également dans les énergies renouvelables. Quel est le montant des crédits de recherche alloués respectivement à chacun de ces secteurs ? S’agissant des énergies renouvelables, comment se répartissent-ils entre énergie éolienne, solaire, issue de la biomasse et de la géothermie ?
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 Ma seconde question a trait au projet de réacteur ITER. Son coût a triplé, passant de 5,9 à 15 milliards d’euros, financés à 45 % par l’Union européenne, 20 % de ce financement communautaire étant supporté par notre pays, dont la participation passera de 500 millions à 1,3 milliard d’euro. Cette dérive aura-t-elle une incidence sur les autres programmes de recherche ? Ne pensez-vous pas, à l’instar de Georges Charpak, qu’il serait opportun de renoncer à ITER, projet à la fois hors de prix et inutilisable ?
 
@@ -1973,7 +1892,6 @@ S’agissant d’Universciences, je vous rassure : tous les crédits restants de
 Monsieur Gaudron, nous travaillons sans relâche à valoriser les métiers de la recherche. Pour ce qui est des carrières et des métiers stricto sensu, nous avons dégagé 280 millions d’euros sur la période
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 2009-2011 ; nous avons augmenté de 12 % à 25 % les salaires d’embauche des maîtres de conférence ; nous avons valorisé toutes les activités des enseignants-chercheurs, en sus de l’enseignement et de la recherche, ce qui n’était pas fait jusqu’à présent ; nous avons doublé la prime pédagogique versée aux chercheurs qui parallèlement enseignent ; nous avons créé la prime d’excellence scientifique ainsi que les chaires d’excellence ; nous avons doublé le nombre des places à l’Institut universitaire de France ; nous avons largement multiplié le nombre de promotions possibles et ouvert la possibilité aux équipes d’un intéressement collectif. Mais il faut aller plus loin encore. Cette valorisation des métiers de la recherche ne prendra tout son sens que lorsque les chantiers de l’opération Campus auront été lancés, car l’environnement de travail des chercheurs n’est bien entendu pas indifférent. À mon arrivée au ministère, on dénombrait 38 % de locaux vétustes, ce qui inévitablement donnait une mauvaise image des métiers de la recherche et ne contribuait pas à l’épanouissement des personnels !
 
@@ -1990,7 +1908,6 @@ Monsieur Marc, en même temps que nous cherchons à faire émerger des pôles un
 Madame Girardin, une Fondation de coopération scientifique pour la recherche sur la biodiversité a été créée, dont nous avons doublé le budget. Elle doit être un interlocuteur privilégié pour les projets de préservation de la biodiversité partout sur le territoire. Elle y travaille, portant, je le sais, une attention toute particulière à l’outre-mer et à la gestion du plateau continental. Dites-moi, si besoin, ce que je peux faire pour faciliter vos relations avec cette fondation.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 M. Lecou et M. Priou ont tous deux évoqué l’IFREMER. L’IFREMER présentera plusieurs projets dans le cadre du grand emprunt, un concernant la flotte pour les équipements d’excellence, un autre concernant les énergies marines. Mon ministère y prête la plus grande attention, de même que celui de Jean-Louis Borloo, pour qui ces projets sont également une priorité. Comme vous le savez, pour le grand emprunt, mon ministère ne décide pas, ne faisant qu’accompagner les porteurs de projets. Dès lors, même si un projet n’est pas retenu dans ce cadre, il aura toujours été utile pour l’organisme qui l’aura soumis de s’être ainsi projeté dans l’avenir et d’avoir construit une stratégie autour de ses points d’excellence. Le budget de l’État ou celui du contrat d’établissement pourra éventuellement prendre le relais. Soyez pleinement rassuré, monsieur Priou, le projet nantais SEM-REV est jugé tout à fait intéressant à ce stade des auditions.
 
@@ -2009,7 +1926,6 @@ Monsieur Chanteguet, la part respective du financement des secteurs du nucléair
 Il est par ailleurs exact que le prix d’ITER a été multiplié par trois, mais ce projet ambitieux, coûteux et risqué n’en fait pas moins l’unanimité de l’ensemble de ses partenaires internationaux comme j’ai pu le constater moi-même aux États-Unis, en Chine et au Japon. Si vous me permettez de filer une métaphore énergétique un peu archaïque : l’enjeu en vaut la chandelle. J’ajoute que la France devrait être la dernière à envisager la remise en cause d’un tel projet car elle en sera la première bénéficiaire, notamment la région PACA – les collectivités territoriales ont d’ailleurs déjà beaucoup investi. Je précise, de surcroît, que nous sommes parvenus à financer les surcoûts d’ITER sans augmenter les impôts des contribuables européens au budget de l’Union en utilisant les crédits non consommés de ce dernier. Enfin, le changement de la gouvernance permettra désormais de ne procéder qu’à des dérapages… contrôlés.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 M. Yves Censi, président. Je vous remercie, madame la ministre, pour ces réponses directes et argumentées.
 
@@ -2034,7 +1950,6 @@ M. Olivier Jardé, rapporteur pour avis de la Commission des affaires culturelle
 J’ajoute que si les grandes écoles nous pénalisent en raison de leur émiettement – de petites structures concentrant des budgets importants –, nous disposons d’excellentes écoles professionnelles même si elles ne sont pas toujours orientées vers la recherche – quoique la situation semble évoluer positivement de ce point de vue. En l’occurrence, le contrat doctoral constitue une très bonne disposition.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 Les classes préparatoires aux grandes écoles, quant à elles, doivent-elles demeurer au sein des lycées ou migrer vers les universités puisque, notamment après une hypokhâgne ou une khâgne, la plupart des étudiants y échouent – non au sens négatif du terme, cela s’entend ? Est-il à ce propos envisageable de constituer de nouveaux établissements fonctionnant sur un mode fédéral, dotés d’une personnalité morale et relativement autonomes – ce qui permettrait d’améliorer notre situation dans le classement de Shanghai ? De surcroît, la gouvernance des établissements de « nouvelle génération » n’impliquerait-elle pas la mise en place de conseils d’administration plus resserrés afin que ces derniers s’insèrent parfaitement dans la loi LRU ?
 
@@ -2057,7 +1972,6 @@ Avant le processus d’autonomie, le GVT était globalisé au sein du budget de 
 Si deux universités – Paris VI et Corte – se sont prononcées très tôt en faveur de l’acquisition de la compétence patrimoniale, huit autres se sont manifestées depuis. Le transfert de gestion du patrimoine constitue en l’occurrence la deuxième étape de la mise en œuvre de l’autonomie, laquelle est consubstantielle à l’exercice plein et entier de politiques scientifiques et pédagogiques autonomes. Cela étant, comme il est hors de question de confier la gestion d’un patrimoine immobilier à des universités qui ne disposeraient d’aucun projet pour celui-ci, nous avons souhaité qu’avant le transfert ces dernières puissent définir une politique et des schémas directeurs immobiliers afin de promouvoir une véritable vision stratégique à moyen terme, une comptabilité patrimoniale digne de ce nom et, enfin, les équipes professionnelles idoines. Paris VI par exemple, étant en charge de la gestion d'un patrimoine immobilier de 1 milliard d’euros et de 30 000 mètres carrés de droits à construire en face de Notre-Dame, il importe grandement de prendre la mesure des potentialités offertes.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 J’ajoute que quantité de financements innovants permettent de dynamiser la gestion de ce patrimoine et que la définition d’une stratégie immobilière n’implique pas nécessairement la possession d’un patrimoine, comme j’ai pu le constater en visitant des universités étrangères. L’Ecole polytechnique fédérale de Lausanne, par exemple, dont le nouveau learning center a reçu le Prix Pritzker d’architecture, a ainsi réussi à faire financer ce centre uniquement par des partenaires privés en étant simplement locataire du terrain sur lequel il a été construit.
 
@@ -2076,7 +1990,6 @@ Monsieur Jardé, vous avez raison : il faudrait que les professeurs qui font des
 Je souhaite que les pôles de recherche et d’enseignement supérieur (PRES) développent une action commune en matière de diplômation et de formation par la recherche. Cinq d’entre eux ont d’ores et déjà prévu de délivrer un diplôme de doctorat : le PRES ParisTech, le PRES de Grenoble, le PRES de l’Université de
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 Lorraine, le PRES Paris Cité et le PRES Université Paris-Est. Il convient d’encourager ce mouvement. La proposition de loi des sénateurs Philippe Adnot et Jean-Léonce Dupont répond à cette préoccupation.
 
@@ -2107,7 +2020,6 @@ Vous avez coutume de dire que vous êtes la ministre des engagements tenus. Pour
 Autre engagement non tenu, datant de septembre 2009 : le versement d’un dixième mois de bourse aux étudiants. Lorsque nous avions proposé cette mesure en 2008, vous vous y étiez opposée, parce que vous estimiez que l’année universitaire durait neuf mois et non dix. Aujourd’hui, vous la mettez en œuvre, mais seulement à moitié : il manque 80 à 90 millions d’euros dans le projet de budget. Il faudra donc attendre 2012 pour voir cet engagement se concrétiser.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 Enfin, le plan Anciaux, prévoyait la construction ou la réhabilitation de 48 000 logements étudiants en quatre ans. Vous en annoncez 44 000 : le compte n’y est pas !
 
@@ -2142,7 +2054,6 @@ Par ailleurs, la dotation du Fonds national d’aide d’urgence va diminuer de 
 Je veux à mon tour souligner le retard pris par rapport au plan Anciaux. J’en profite pour regretter la suppression de 548 chambres dans la résidence universitaire d’Antony et la programmation dans les deux années à venir de la destruction totale ou partielle de quatre autres bâtiments. Ce sont au total 1 090 lits qui risquent de disparaître. Pourtant, une réhabilitation ambitieuse de cette résidence aurait pu être entreprise – mais il faut dire qu’elle se trouve face au parc de Sceaux…
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 Sachant que les loyers ont doublé dans le privé depuis 1994, il est par ailleurs urgent de revaloriser les aides au logement.
 
@@ -2169,7 +2080,6 @@ Monsieur Juanico, j’ai déjà répondu à vos questions. Je vous rappelle que 
 Madame Delong, 13 700 prêts étudiants ont été accordés pour un montant de 7 800 euros, ce qui représente un financement total de 108 millions d’euros. Ces prêts n’auraient jamais été accordés si l’État n’avait pas accordé sa garantie. Notre objectif n’est pas de modifier les taux, même si ceux-ci sont légèrement inférieurs à ceux du marché, mais de nous porter caution pour les étudiants. Il existe par ailleurs un différé de remboursement, lié à l’obtention d’un emploi. Le nombre de prêts est inférieur à ce que nous espérions, mais cela est peut-être dû à la crise, les étudiants ayant moins recours à l’endettement faute de perspectives d’embauche.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 Madame Amiable, les sommes issues du versement des intérêts de l’opération Campus – qui était dotée de 5 milliards – seront utilisés dès cette année, avant même la conclusion des PPP, afin de financer des projets qui auront majoritairement trait à la vie étudiante.
 
@@ -2184,7 +2094,6 @@ M. Yves Censi, président. Madame la ministre, je vous remercie. Nous en avons t
 La réunion de la commission élargie s’achève à douze heures cinquante.
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 # EXAMEN EN COMMISSION
 
@@ -2209,7 +2118,6 @@ Cependant, après examen détaillé des besoins, je souhaite rectifier mon amend
 # M. Yves Censi. Cet amendement propose de transférer 3,7 millions d’euros du programme 187 Recherche dans le domaine de la gestion des milieux
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 et des ressources vers le programme 142 Enseignement supérieur et recherche agricoles. Le transfert se ferait de l’action n° 02 du programme 187 : Recherches scientifiques et technologiques les systèmes de production et de transformation associés, vers l’action n° 02 du programme 142 : Recherche, développement et transfert de technologie.
 
@@ -2220,7 +2128,6 @@ L’Institut national de recherche agronomique (INRA) pourra ainsi, dans le cadr
 # La Commission adopte l’amendement II-CF-73, puis les crédits de la mission Recherche et enseignement supérieur.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 # Article 78 Réforme du dispositif d’exonération de cotisations sociales
 
@@ -2249,7 +2156,6 @@ Le caractère progressif de cette diminution permettra, en outre, d’éviter le
 Cette réforme entraînera une économie budgétaire de l’ordre de 57 M€ par an dès 2011, dont environ 1,7 M€ au titre du plafonnement de rémunération, environ 31 M€ au titre du plafonnement par établissement et environ 24 M€ au titre de la sortie progressive.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 # Observations et décision de la Commission :
 
@@ -2276,7 +2182,6 @@ L'entreprise qualifiée de JEI est exonérée de cotisations sociales patronales
 - les gérants minoritaires de sociétés à responsabilité limitée et de sociétés d'exercice libéral à responsabilité limitée ;
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 - les présidents directeurs généraux et directeurs généraux de sociétés anonymes ;
 
@@ -2305,7 +2210,6 @@ Les réformes successives ont incité de très nombreuses petites et très petit
 # Les « Jeunes Entreprises Innovantes » sont au nombre de 2780 environ en 2009, et elles ont bénéficié de 150 millions d’euros d'exonérations de cotisations patronales de sécurité sociale.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 Le montant annuel moyen d'allégements de charges sociales – l’essentiel des allégements dont bénéficient les JEI, par entreprise –, stable pendant la période, est donc d’environ cinquante mille euros. Ce montant est comparable à la rémunération brute annuelle (y compris les charges sociales patronales) d’un salarié d’une entreprise bénéficiant du dispositif. Les entreprises concernées sont de très petite taille.
 
@@ -2326,7 +2230,6 @@ Le dispositif proposé par le Gouvernement instaure une diminution progressive d
 M Laurent Hénart. Le dispositif proposé par le Gouvernement réforme le dispositif d’exonération de cotisations sociales accordée aux jeunes entreprises innovantes (JEI) en instaurant une diminution progressive des exonérations sociales au cours de la vie de l’entreprise, semblable à celle déjà en vigueur pour les dégrèvements fiscaux dont bénéficient les mêmes entreprises.
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 Il prévoit un plafond de rémunération mensuelle brute par personne, fixé à 4,5 fois le salaire minimum (SMIC), ainsi qu’un plafond annuel de cotisations éligibles par établissement, fixé à trois fois le plafond annuel de la sécurité sociale, soit 103 860 euros pour 2010.
 
@@ -2337,7 +2240,6 @@ Cette limitation de la dépense au titre du dispositif JEI est largement compens
 # * * *
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 # AMENDEMENTS EXAMINÉS PAR LA COMMISSION
 
@@ -2402,7 +2304,6 @@ II. – Modifier ainsi les crédits de paiement :
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 ### EXPOSÉ SOMMAIRE
 
@@ -2425,7 +2326,6 @@ Un effort dans le domaine de la recherche appliquée doit permettre à l’agric
 Le présent amendement permettra enfin une véritable contractualisation indispensable et efficace entre l’INRA et l’ACTA et les ITA.
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 ### Amendement n° II-CF-75 rectifié présenté par MM. Yves CENSI, Hervé MARITON, Jean-François MANCEL, Jean-Marie BINETRUY, Jérôme CHARTIER, Marc LE FUR :
 
@@ -2474,7 +2374,6 @@ Le solde de 3 M€ constitue véritablement la seule mesure nouvelle en 2011, à
 Au regard de ce constat, la subvention par étudiant sera en baisse en 2011.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 L’accord entre l’État et les fédérations prévoit que la contractualisation tendra à rapprocher l’évolution des moyens par étudiant pour les établissements représentés par les fédérations signataires de celle dont bénéficient l’ensemble des établissements d’enseignement supérieur public.
 
@@ -2489,7 +2388,6 @@ Cette affectation d’une part des crédits Recherche à l’enseignement supér
 - investir dans l'activité de recherche.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 # ANNEXE : LISTE DES AUDITIONS RÉALISÉES PAR LE RAPPORTEUR SPÉCIAL
 

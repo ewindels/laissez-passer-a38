@@ -40,7 +40,6 @@ errata: []
 ## 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Justice
 
@@ -61,7 +60,6 @@ errata: []
 ### Programme 335 – Conseil supérieur de la magistrature
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 3 -->
 
 <!-- tableau id=p003-t197 pages=3 -->
 | LFI | + | Crédits ouverts | Exécution |
@@ -82,7 +80,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -101,7 +98,6 @@ Une partie des crédits de la réserve de précaution (48 M€) a été artifici
 L’exécution 2014 des effectifs de la mission a été marquée par un arbitrage du Premier ministre, intervenu en cours d’exercice, visant notamment à accompagner la mise en œuvre de la loi n° 2014-896 du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales. Cette décision a conduit au recrutement de 300 personnels supplémentaires sur le programme 107 - Administration pénitentiaire. En dépit de ces recrutements, le plafond d’emplois de la mission n’est pas saturé : il atteint 76 508 ETPT contre 77 951 ouverts en loi de finances. La maîtrise de la masse salariale constitue un enjeu à part entière, le titre 2 représentant désormais 62 % des crédits de la mission. Hors CAS pensions, les dépenses de rémunération progressent encore, atteignant 3,23 Md€ en 2014 contre 3,17 Md€ en 2013. Cette situation, qui devrait s’accentuer, soulève la question de la soutenabilité de cette évolution. Elle rend incontournable la rationalisation des outils de gestion du titre 2 de la mission.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 5 -->
 
 ##### Les mesures de rationalisation des autres dépenses n’ont pas encore produit tous les effets attendus
 
@@ -118,7 +114,6 @@ La mission Justice a fait partie des missions pilotes pour lesquelles a été en
 En dépit de l’arrêt du programme PPP, les dépenses liées à ces contrats rigidifient durablement le budget de la mission et créent un effet d’éviction sur les autres dépenses de fonctionnement. Leurs conditions de budgétisation en AE biaisent significativement l’analyse des restes à payer de la mission. Indépendamment des PPP, le niveau du solde des engagements n’ayant pas donné lieu à consommation de crédits de paiement est particulièrement élevé. Leur apurement constitue un enjeu fort pour la mission Justice.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ### Les recommandations de la Cour
 
@@ -133,7 +128,6 @@ Au titre de l’année 2014, une recommandation, déjà formulée en 2012 et 201
 Enfin, une recommandation nouvelle est ajoutée : « Disposer d’indicateurs qui, pour la chaîne pénale, permettent de refléter les résultats de l’activité judiciaire et pénitentiaire dans les documents budgétaires. ».
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 7 -->
 
 ## Sommaire
 
@@ -160,7 +154,6 @@ Enfin, une recommandation nouvelle est ajoutée : « Disposer d’indicateurs qu
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -175,7 +168,6 @@ Enfin, un programme est réservé au conseil supérieur de la magistrature (prog
 Les crédits ouverts en loi de finances initiale sont en augmentation croissante depuis 2013, en AE comme en CP, ce qui traduit la priorité conférée à la mission Justice. En particulier, les autorisations d’engagement progressent de 21 % entre la LFI 2014 et la LFI 2015 pour atteindre 9 194 M€. Cette hausse concerne plus spécifiquement l’administration pénitentiaire qui voit ses autorisations d’engagement augmenter de 65 %.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 9 -->
 
 La mission finance cinq opérateurs, dont le poids total représente moins de 1 % des crédits de la mission. Il s’agit de : l’école nationale de la magistrature (ENM), l’école nationale de l’administration pénitentiaire (ENAP), l’agence publique pour l’immobilier de la Justice (APIJ), l’établissement public du Palais de justice de Paris (EPPJP) et le GIP « Droit et Recherche ». La mission ne finance pas l’AGRASC (Agence de gestion et de recouvrement des avoirs saisis et confisqués), établissement public placé sous la tutelle conjointe des ministres de la justice et du budget, mais financée par des ressources non budgétaires.
 
@@ -192,7 +184,6 @@ Par rapport à l’exécution 2013, la consommation de crédits est globalement 
 La consommation de CP est en hausse constante depuis 2012, passant de 7 300 M€ en 2012 à 7 661 M€ en 2014. Par rapport à l’exécution 2013, l’augmentation de la dépense est de 87 M€. En CP, cette augmentation est particulièrement marquée sur le programme 107 - Administration pénitentiaire (+ 41 M€ entre 2013 et 2014), comme sur le programme 101 - Accès au droit et à la justice (+ 44 M€ entre 2013 et 2014). La forte augmentation de la consommation de crédits de ce programme s’explique notamment par le versement exceptionnel de 32 M€ au FIDA (fonds d’indemnisation des avoués) et par la suppression de la contribution pour l’aide juridique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les tableaux suivants présentent l’exécution des crédits de la mission Justice en 2014 :
 
@@ -217,7 +208,6 @@ Les tableaux suivants présentent l’exécution des crédits de la mission Just
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 11 -->
 
 ###### Exécution des CP de la mission Justice
 
@@ -252,7 +242,6 @@ Aucun changement de périmètre n’est intervenu au sein de la mission Justice.
 Le budget 2014 a néanmoins été marqué par la suppression, à compter du 1er janvier 2014, de la contribution pour l’aide juridique, qui avait été instaurée par l’article 54 de la loi de finances rectificative du 29 juillet 2011 et qui s’est traduite par une augmentation des dépenses budgétaires de 60 M€ correspondant à la baisse de recette.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les différents programmes ont présenté une programmation soutenable, hors dégel de la mise en réserve, à l’exception du programme 107 – Administration pénitentiaire. Celui-ci a soumis un document prévisionnel de gestion des emplois et des crédits du personnel dépassant de 18 M€ les crédits ouverts en LFI. Il en est résulté un refus initial de visa du DPGECP de la mission Justice de la part du contrôleur budgétaire et comptable ministériel. Sauf à donner un caractère fictif à la réserve de précaution et à mettre en péril la soutenabilité du budget de l’Etat, la Cour souligne qu’il appartient aux responsables de programme de conformer leurs prévisions de gestion à l’autorisation parlementaire.
 
@@ -265,7 +254,6 @@ Au terme de  son examen de l’exécution budgétaire de la mission Justice, la 
 La méthode de budgétisation de ces investissements paraît dérogatoire au regard des dispositions de la LOLF et des dispositions réglementaires d’application de cette dernière. La méthode actuelle résulte de la mise en œuvre de la circulaire du 14 septembre 2005 relative aux règles budgétaires afférentes à la signature de contrats de partenariat. Cette circulaire prévoit de limiter l’ouverture d’AE l’année de la signature du contrat aux seuls coûts d’investissement, complétés par le montant du dédit, à l’exclusion de la partie financement et fonctionnement du PPP qui font pourtant l’objet de l’engagement contractuel. En application de cette circulaire, les AE correspondant au financement et au fonctionnement de l’ouvrage sur la durée, sont ouvertes à compter de la livraison du bien par tranche annuelle et jusqu’à la fin du contrat1.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 13 -->
 
 Cette méthode a été confortée par des instructions récentes2, qui l’étendent, de surcroît, au crédit-bail et aux AOP-LOA (autorisations d’occupation temporaire-locations avec option d’achat) pour lesquels les AE correspondant aux coûts de fonctionnement et de financement sont consommées au début de chaque année civile, par tranche annuelle jusqu’au terme du contrat, soit  en AE = CP.
 
@@ -276,7 +264,6 @@ L’article 8 de la LOLF énonce en effet suffisamment clairement que, « les au
 Dans le prolongement de ce texte, le référentiel de comptabilité budgétaire définit l’engagement comme « l’acte par lequel l’Etat crée ou constate à son encontre une obligation de laquelle résultera une dette ». Il en déduit l’existence d’une « continuité complète entre la notion 1 Circulaire 1BRE-04-4048 des ministères de l’économie et du budget : « Jusqu'à présent, de nombreux contrats conclus sur une base pluriannuelle se traduisent par le versement de crédits de fonctionnement, même s'ils correspondent en tout ou partie à des opérations d’investissement. C'est notamment le cas des montages immobiliers, qui associent un préfinancement privé de la construction d'un bâtiment, au versement ultérieur de loyer par la personne publique cocontractante. Cette imputation au fil de l'eau des dépenses budgétaires ne permet pas de retracer correctement la réalité de l'engagement de l'État sur la longue période. L'entrée en vigueur de la LOLF, avec la généralisation des autorisations d'engagement à l’ensemble des crédits, permet de retracer désormais dans la comptabilité budgétaire la réalité des engagements de l'État, en distinguant les contrats qui relèvent d'une charge de fonctionnement courante, relativement peu engageante à terme, de ceux qui se traduisent par un engagement ferme sur longue période. » 2 Annexe 6 bis de la circulaire du 3 février 2015 relative à la préparation des rapports annuels de performance de l’exercice 2014.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 d’engagement présentée dans le règlement général sur la comptabilité publique (RGCP) et celle qui est instaurée par la LOLF. La généralisation de l’autorisation d’engagement à toutes les natures de dépenses traduit la volonté de contrôler la dépense au moment de son initiation (…) L’obligation d’associer l’échéancier de paiements à des engagements de portée pluriannuelle traduit la nécessité de cohérence entre la budgétisation en AE et la budgétisation en CP au cours des exercices suivants. »
 
@@ -289,7 +276,6 @@ La budgétisation en AE = CP des dépenses de « loyers » de fonctionnement et 
 Surtout, cette méthode de budgétisation ne permet pas de présenter clairement le degré de rigidité de la dépense, à moyen et long terme, lors de l’adoption de la LFI. Cette situation est contraire à l’objectif de contrôle de la dépense au moment de son initiation, pourtant voulu par la LOLF. En outre, elle rend factice l’analyse et le suivi des « restes à payer » par le Parlement.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 15 -->
 
 Si l’on peut admettre que l’engagement juridique de l’État n’est cristallisé qu’à la livraison du bien et à sa mise en service, la dépense de loyers est au plus tard à cette date inéluctable. Aussi, l’application correcte du droit budgétaire devrait conduire à  une inscription en AE couvrant la totalité de l’engagement juridique ferme, c’est-à-dire :
 
@@ -306,7 +292,6 @@ De plus, l’engagement juridique de l’Etat étant complet pour toute la duré
 [^3]: 3 Niveau qui se situe dans la moyenne des TRI observés dans les contrats de PPP.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS
 
@@ -337,7 +322,6 @@ En ce qui concerne les engagements budgétaires relatifs aux PPP pénitentiaires
 Conformément à la circulaire du 22 novembre 2013 relative à la mise en réserve, prise en application de l’article 51 de la LOLF, des montants, correspondants exactement aux taux de 0,5 % pour les crédits du titre 2 et 7 % pour les autres titres, ont été mis en réserve au sein de la mission Justice. 2,5 M€ ont été retirés de la réserve pour tenir compte de la part de rémunération financée par les subventions pour charge de service public versées aux opérateurs. Aucune autre catégorie de crédits n’a été dispensée de gel. Sur les 23 M€ de crédits gelés sur le titre 2, 4,21 M€ sont restés indisponibles en fin de gestion. Sur les 210 M€ de crédits hors titre 2 mis en réserve (CP), 48 M€ ont été maintenus en réserve dans la perspective d’un report sur la gestion 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 17 -->
 
 ##### 2 - Les mouvements de crédits
 
@@ -362,7 +346,6 @@ a) Le compte de commerce n° 909 – Régie industrielle des
 Le compte n° 909 – RIEP retrace les opérations relatives à l’activité des 47 ateliers de production gérés par le Service de l’emploi pénitentiaire, service à compétence nationale placé sous l’autorité du directeur de l’administration pénitentiaire, chargé de l’emploi et de l’apprentissage des détenus condamnés à de longues peines.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Pour la première fois depuis plusieurs années, le solde de ce compte de commerce se dégrade en 2014. La baisse de la commande publique, partiellement compensée par une hausse des commandes privées liées à des partenariats public-privé (PPP), a entraîné une baisse du chiffre d’affaires. Malgré une forte baisse des dépenses, portant en particulier sur les achats, les dépenses de renouvellement des matériels et installations d’exploitation et la rémunération du travail des détenus, le montant élevé des sommes restant dues par certains clients à la clôture de l’exercice 2014 provoque une dégradation du solde de ce compte de commerce. Cette évolution traduit les lacunes du système de recouvrement des produits divers de l’Etat, qui incombe aux services du Trésor.
 
@@ -385,7 +368,6 @@ L’autorisation de découvert du compte de commerce n° 909, qui sert à gérer
 Après plusieurs années de travaux, le passage de ce compte de commerce sous Chorus est achevé.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 19 -->
 
 b) Le compte de commerce n° 912 – Cantine et travail des détenus
 
@@ -412,7 +394,6 @@ Le montant moyen du découvert de trésorerie constaté chaque fin de mois en 20
 Ces difficultés de trésorerie trouvent en bonne part leur origine dans des difficultés de recouvrement. En effet, comme les années précédentes, la Cour relève qu’il existe, de façon structurelle, des retards de paiement de la main-d’œuvre pénale chez certains concessionnaires en gestion déléguée. À la clôture de l’exercice 2014, le montant des créances sur ces concessionnaires a augmenté de 1,5 M€ par rapport à l’année précédente. Les efforts déployés par la mission Justice pour améliorer le recouvrement, qui incombe aux services du Trésor, tardent à produire leurs effets.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### D - L’exécution 2014 dans le budget triennal 2013-2015 est inférieure à la prévision initiale
 
@@ -443,7 +424,6 @@ Source : ministère de la justice
 Comme en 2012 et 2013, les missions du ministère de la justice ont été jugées prioritaires. Par suite, le schéma d’emplois de la mission prévoyait des créations nettes d’emplois en 2014 (555 ETP en LFI 2014). En exécution, la variation d’effectifs a été supérieure à la prévision, avec une variation positive d’ETP de 744, soit une différence de 189 ETP. Elle s’explique par le recrutement en cours d’année, à la suite d’un arbitrage du Premier ministre de 100 personnels supplémentaires pour les services pénitentiaires d’insertion et de probation et par le rattrapage du schéma d’emplois non exécuté de 2013, avec 200 surveillants recrutés en septembre 2014.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 21 -->
 
 Indépendamment de l’impact de cet arbitrage intermédiaire, il convient toutefois de relever l’écart statistique entre le niveau des sorties et des entrées autorisées en LFI et leur exécution les années précédentes. Au final, l’exécution 2014 des entrées et des sorties atteint un niveau très proche de celui de l’exécution précédente. Le volume des sorties pour retraite semble en revanche mieux maîtrisé que les années précédentes.
 
@@ -476,7 +456,6 @@ L’augmentation des entrées nettes n’a toutefois pas permis à la mission Ju
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 La loi de finances pour 2015 augmente sensiblement les dotations en effectifs du programme 107 - Administration pénitentiaire, qui passent de 35 812 (LFI 2014) à 36 758 (LFI 2015), soit une augmentation de 946 ETPT. Ces nouveaux emplois répondent notamment à la mise en œuvre de la loi du 15 août 2014 relative à l’individualisation des peines et renforçant l’efficacité des sanctions pénales, aux besoins nouveaux liés à l’ouverture de nouveaux établissements et au comblement de postes vacants.
 
@@ -489,7 +468,6 @@ Sur l’ensemble des crédits de titre 2 de la mission, l’exécution (4 747 M�
 L’augmentation des dépenses de masse salariale (hors CAS) s’explique d’abord par l’importance des mesures catégorielles, puis par l’impact du schéma d’emplois.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 23 -->
 
 ###### Évolution de la masse salariale de la mission Justice 2013-2014 hors CAS pensions (M€)
 
@@ -522,7 +500,6 @@ Plusieurs mouvements budgétaires ont affecté la gestion des crédits du titre 
 Comme chaque année depuis 2009, le programme 107 – Administration pénitentiaire a sur-exécuté son titre 2, hors CAS pensions. Ce dépassement de 18 M€ en 2014 s’explique, par les arbitrages intervenus postérieurement au PLF 2014 et par la mise en œuvre de mesures n’ayant pu entrer en vigueur en 2013. Cet écart se décompose ainsi :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - pour 2,4 M€, par le recrutement de 100 personnels supplémentaires pour les services pénitentiaires d’insertion et de probation et par le rattrapage du schéma d’emploi non exécuté de 2013, avec 200 surveillants recrutés en septembre 2014 ;
 
@@ -539,7 +516,6 @@ Plusieurs facteurs expliqueraient cette dynamique : l’encellulement individuel
 La permanence de ces facteurs pose la question de la soutenabilité à moyen terme du titre 2 de ce programme, les besoins identifiés par la direction de l’administration pénitentiaire pour armer les nouveaux établissements pénitentiaires étant évalués à 2 260 postes supplémentaires d’ici 2017, ce qui devrait conduire soit à poursuivre les arbitrages favorables dont bénéficie l’administration pénitentiaire soit à « une réflexion systémique »4 sur les missions et le fonctionnement des établissements.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 25 -->
 
 En 2015, les crédits du titre 2 du programme 107 - Administration pénitentiaire s’élèvent à 2 117 M€, soit une augmentation de 102 M€ par rapport à la loi de finances initiale pour 2014 (2 015 M€).
 
@@ -556,7 +532,6 @@ Ces divergences trouvent en partie leur origine dans l’absence de système d�
 4Audit conjoint de l’Inspection générale des finances et de l’Inspection générale des services judiciaires sur les dépenses de personnel de l’administration pénitentiaire (2014)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Les autres dépenses de fonctionnement sont en baisse mais des réformes structurelles tardent à produire tous les effets escomptés (catégorie 31)
 
@@ -567,7 +542,6 @@ L’exécution 2014 des crédits de la mission Justice marque un infléchissemen
 Le montant total des dépenses de fonctionnement de la mission s’élève à 1 908 M€ en 2014, contre 1 921 M€ prévu en LFI. Cette baisse est particulièrement marquée pour le programme 166 – Justice judiciaire, qui sous-exécute ses dépenses de fonctionnement de 16 M€ avec 738 M€ de dépenses de fonctionnement contre 755 M€ prévus en LFI et pour le programme 182 – Protection judiciaire de la jeunesse, en sous-exécution de 16M€ à 289 M€. Cette évolution s’explique par le non-renouvellement de plusieurs dépenses exceptionnelles intervenues en 2013 (réduction de la dette à l’égard des associations, dépenses de restructuration). À l’inverse, les dépenses de fonctionnement du programme 310 – Conduite et pilotage de la justice ont été supérieures de 22 M€ à celle prévues en LFI. Les dépenses de fonctionnement de ce programme restent néanmoins inférieures à leur niveau de 2013.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 27 -->
 
 ###### Évolution de l’exécution des dépenses de fonctionnement
 
@@ -592,7 +566,6 @@ Des gains d’efficience ont pu être trouvés, grâce à la poursuite des chant
 Ces économies ont permis de réduire les dépenses de fonctionnement de l’ensemble des programmes. Ainsi, l’exécution 2014 des dépenses de fonctionnement (catégorie 31) est en baisse de 48 M€, à 1 908 M€ contre 1 956 M€ en 2013, mais reste encore significativement supérieure à son niveau de 2012 (1 855 M€). Des marges de progression sont encore envisageables. A titre d’illustration, la création de la plateforme nationale des interceptions judiciaires, encore au stade expérimental en 2014, n’a pas produit les 40 M€ d’économies escomptées. Le montant des frais de justice5 est ainsi supérieur à sa prévision en LFI (455 M€) et atteint 469 M€ en 2014, soit un niveau légèrement inférieur à celui de 2013 (473 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### C - La hausse des dépenses d’intervention n’est pas en lien avec la démarche de performance du ministère
 
@@ -607,7 +580,6 @@ Le nombre d’admissions à l’aide juridictionnelle connaît pourtant une lég
 [^5]: 5 Objet d’un rapport de la Cour demandé par la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale en application du 2° de l’article 58 de la LOLF, et rendu public le 28 octobre 2014.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 29 -->
 
 La deuxième dépense d’intervention en masse de crédits est la part patronale de la cotisation maladie payée par l’administration pénitentiaire au titre des personnes détenues. Elle s’est élevée en 2014 à 95 M€ et couvre désormais intégralement la cotisation due par l’administration pénitentiaire à l’ACOSS.
 
@@ -620,7 +592,6 @@ L’augmentation significative des sommes décaissées par le fonds en raison no
 Pour garantir, à moyen terme, l’équilibre du fonds, la loi de finances pour 2015 a augmenté le droit de timbre en appel (porté de 150 à 225 €) et prolongé la durée d’exigibilité de cette taxe jusqu’à 2026. Le montant total des engagements de l’État s’élèverait à 480 M€. Ce montant est destiné à l’indemnisation des 430 avoués, devenus avocats, ainsi que les charges financières dues pour les avances octroyées par la CDC et les frais facturés pour la gestion du fonds.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Évolution des dépenses d’intervention
 
@@ -657,7 +628,6 @@ Pour garantir, à moyen terme, l’équilibre du fonds, la loi de finances pour 
 Hors FIDA, l’évolution des dépenses d’intervention, et notamment celle des dépenses discrétionnaires, semble maîtrisée.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 31 -->
 
 ###### Évolution des dépenses d’intervention (exécution)
 
@@ -680,7 +650,6 @@ Les mesures d’économies du ministère portent en premier lieu sur les dépens
 Ainsi, comme en 2013, l’exécution laisse apparaître un écart très significatif entre la programmation initiale et la consommation des crédits de titre 5, en AE (- 169 M€) comme en CP (- 153 M€). Cette forte baisse concerne en premier lieu le programme 166 – Justice judiciaire. La dotation initiale prévoyait la poursuite des opérations de remise à niveau des juridictions ainsi que des travaux de rénovation lourde visant notamment à remettre à niveau le parc immobilier au regard de la sécurité des personnes et à assurer l’entretien indispensable à la pérennité du patrimoine. Sur ce programme, une exécution négative est constatée en AE (- 34 M€), soit un écart de 238 M€ avec la programmation initiale. En CP, cet écart est de 41 M€, avec une exécution de 124 M€. Le ministère explique ce désengagement par la renégociation des taux de financement des PPP des palais de justice de Paris et de Caen, laquelle a conduit à l’annulation de 99 M€ d’AE, à l’occasion de la première LFR. Les crédits d’investissement du programme 310 - Conduite et pilotage de la politique de la justice, baissent significativement (37 M€ en AE et 34 M€ en CP), soit une dépense effective de 7 M€ en CP contre 41 M€ en LFI. Le ministère précise que cette baisse de crédits qui concerne les grands projets informatiques à hauteur de 17 M€, est partiellement compensée par un report de crédit de 10 M€ en 2015.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 A contrario, sur le programme 107- Administration pénitentiaire, les dépenses d’investissement ont été supérieures à la prévision en LFI, en AE (269 M€ contre 166 M€ en LFI). En CP, l’exécution reste cependant bien inférieure à la dotation initiale (279 M€ contre 354 M€ en LFI). Les dépenses d’investissement intervenues en 2014 ont porté prioritairement sur la réalisation d’unités de vie familiale et sur la réalisation du plan de sécurisation des établissements pénitentiaires. Comme en 2013, les crédits d’investissements disponibles ont été affectés à la poursuite des opérations immobilières les plus engagées ainsi qu’à des opérations de mise en conformité.
 
@@ -706,7 +675,6 @@ Aucun rapport d’évaluation socio-économique préalable n’a été réalisé
 La part des investissements financée par des crédits extérieurs et peu significative (1,6 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 33 -->
 
 #### E - Les dépenses des opérateurs sont contenues en dépit de l’augmentation de la charge de travail
 
@@ -725,7 +693,6 @@ Les dispositifs généraux de maîtrise des dépenses de l’Etat se sont tradui
 [^6]: 6 CNRS : Centre national de la recherche scientifique.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t191 pages=34 -->
 - **Titre** : Évolution des effectifs des opérateurs (ETPT)
@@ -748,7 +715,6 @@ Aucun opérateur de la mission justice ne bénéficie de taxes affectées. L’A
 Le coût estimé des dépenses fiscales de la mission Justice est faible, mais en nette augmentation : il passe de 12 M€ en 2012 à 30 M€ en 2014. Ces dépenses portent sur la franchise en base de TVA pour les avocats et les avocats aux conseils dont le chiffre d’affaires annuel n’excède pas 42 600 €, en application de l’article 293 B-III-1 du CGI (code général des impôts). Le ministère explique cette évolution par l’augmentation du taux normal de TVA au 1er janvier 2014 de 19,6 % à 20 %, ainsi que par l’augmentation des seuils de chiffre d’affaires limites de la franchise. Cette exonération serait ainsi justifiée par le soutien au secteur du conseil juridique pour les activités qui démarrent.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 35 -->
 
 Cependant, contrairement aux dispositions de l’article 18 de la loi de programmation des finances publiques pour 2012-2017, cette mesure n’a pas fait l’objet d’une évaluation de son efficacité. Cette évaluation pourrait intervenir, conformément à l’article 22 de la loi de programmation des finances publiques pour 2014-2019 qui prévoit une revue régulière des dépenses de toute nature, y compris fiscales.
 
@@ -767,7 +733,6 @@ Ces dysfonctionnements sont en effet de nature à affecter le principe d’annua
 En 2014, le compte de commerce n° 909 a remboursé au budget général 1,3 M€ au titre du remboursement des traitements des agents de l’administration pénitentiaire affectés à la RIEP (ligne 35 des dépenses de ce compte de commerce). Ce remboursement revêt un caractère forfaitaire : pour compenser intégralement la charge des salaires de ces agents, il aurait dû atteindre 8,5 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Dès lors, ce versement n’est pas conforme aux dispositions de l’article 23 de la loi n° 50-1615 du 31 décembre 1950 créant la RIEP, qui prescrivent un remboursement intégral « au budget général des émoluments des agents affectés à la régie industrielle ». L’entrée en vigueur de la LOLF n’a pas privé d’effet ces dispositions législatives, qui continuent dès lors de régir le fonctionnement du compte de commerce. La Cour avait d’ailleurs déjà relevé l’irrégularité de cette pratique dans son référé adressé le 27 septembre 2013 à la garde des sceaux, et relatif au service de l’emploi pénitentiaire et à la RIEP pour les exercices 2007 à 2011.
 
@@ -780,7 +745,6 @@ Un important travail de simplification et d’amélioration des indicateurs de m
 Ce travail se heurte toutefois aux limites des systèmes d’information et la suppression de plusieurs indicateurs paraît a contrario plus contestable. En effet, à l’issue de ce travail, les indicateurs jugés les plus représentatifs de la mission et présentés dans le PLF 2015 couvrent encore imparfaitement le champ des politiques mises en œuvre par le ministère et des moyens dont il dispose. L’activité des services judiciaires n’est reflétée qu’à travers un seul indicateur, le délai moyen de traitement des seules procédures civiles. En revanche, en l’absence de système d’information, le ministère n’est plus en mesure de renseigner les indicateurs relevant de la procédure pénale. Ainsi, les délais moyens de traitement des procédures pénales et le taux de réponse pénale ne sont pas renseignés. Les taux de mise à exécution des peines ne sont pas connus. L’indicateur du « taux de réponse pénale » a été supprimé au motif que celui-ci avait atteint un niveau de réalisation conforme à la cible et qu’il ne connaîtrait plus d’évolution significative. Le taux de récidive, qui aurait pu constituer un indicateur synthétique de la mission, n’a pas non plus été retenu faute de données fiables disponibles. En outre, le ministère ne souhaitait pas faire apparaître cet indicateur qui ne reflèterait selon lui que l’impact de décisions anciennes, et ne résulterait pas immédiatement des choix budgétaires de l’année. Il n’en reste pas moins que cet indicateur, qui n’a de sens que dans la durée, constituerait un indicateur particulièrement pertinent pour la mission. Parmi les nouveaux indicateurs stratégiques de mission, le choix de retenir « le pourcentage de détenus bénéficiant d’une formation générale ou professionnelle » paraît contestable : il ne constitue pas en effet un indicateur de résultat mais seulement de moyens.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 37 -->
 
 L’indicateur retenu au niveau de la présentation stratégique de la mission, pour le programme 107 - Administration pénitentiaire, relatif au taux d’aménagement des peines, a été, pour la première fois en 2015, complété, dans la présentation stratégique de la mission, par un indicateur relatif au taux d’occupation des places en maison d’arrêt. La cible retenue à l’horizon 2017 (133 %) est légèrement supérieure au niveau constaté en 2012 (131 %).
 
@@ -789,7 +753,6 @@ L’indicateur choisi pour caractériser l’activité des services de la protec
 Les ratios transversaux, relatifs à la performance des fonctions support connaissent sous l’impulsion de la direction du budget une évolution significative tendant à harmoniser et alléger la présentation des données. Les statistiques relatives au ratio d’efficience de la gestion des ressources humaines (ratio gérant/géré), reflètent la performance de gestion des ressources humaines de l’ensemble de la mission, dans la mesure où elles intègrent la totalité des effectifs de personnel « gérant », et non pas seulement la performance du programme de soutien. Le niveau atteint sur cet indicateur situe le ministère dans la moyenne observée au sein des différents départements ministériels.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La performance est utilisée à l’occasion du dialogue de gestion qui intervient au sein de chacun des programmes. L’examen des indicateurs d’activité et de ratios de performance, qui intègre une dimension comparative, permet de dresser un état des lieux des différentes structures administratives. Au sein du programme 166 - Justice judiciaire, ce dialogue peut conduire à réallouer des moyens à une juridiction en difficulté, à travers la signature d’un contrat d’objectifs. La signature d’un tel contrat, en contrepartie du renforcement temporaire de l’allocation de magistrats à une cour d’appel a ainsi permis, en quelques mois, de réduire le stock d’affaires en instance de cette juridiction.
 
@@ -802,7 +765,6 @@ La soutenabilité se définit comme la capacité à respecter la trajectoire bud
 L’analyse de l’écart à la programmation pluriannuelle présente un caractère particulier en raison du choix politique de retenir cette mission parmi celles qualifiées de prioritaires. L’augmentation de la consommation des crédits traduit ainsi le caractère prioritaire des politiques du ministère de la justice.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 39 -->
 
 <!-- tableau id=p039-t188 pages=39 -->
 - **Titre** : En M€
@@ -821,7 +783,6 @@ La mission se caractérise par un degré élevé de rigidité de sa dépense. Le
 La mission est également marquée par le fort volume des restes à payer, c’est-à-dire du solde des engagements n’ayant pas donné lieu à consommation de crédits de paiement.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t191 pages=40 -->
 - **Titre** : Tableau de suivi des restes à payer
@@ -844,7 +805,6 @@ Les modalités de budgétisation des AE/CP pour les PPP conduisent cependant à 
 Il en va de même des dépenses de rémunération du programme 107 – Administration pénitentiaire, dont les prévisions doivent absolument être améliorées.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION JUSTICE ET COMPTES DE COMMERCE 41 -->
 
 ### IV - Les recommandations de la Cour
 
@@ -869,7 +829,6 @@ Deux recommandations ont été mises en œuvre partiellement et sont renouvelée
 Un nouvel indicateur portant sur l’action du service pénitentiaire dans le domaine de la prévention de la récidive et de l’accompagnement des personnes placées sous main de justice a bien été introduit dans la présentation du programme 107 - Administration pénitentiaire, avec la création de l’indicateur 1.2 « mesure de l’activité des SPIP », qui indique le pourcentage de propositions d’aménagements de peine avec avis favorable du SPIP au regard du nombre de dossiers examinés par les SPIP ainsi que la rapidité de la prise en charge. Mais ces indicateurs constituent des indicateurs de moyen et d’activité et non pas de performance. L’analyse du taux de récidive des personnes suivies dans un horizon temporel de moyen terme révélerait mieux les résultats de l’activité des SPIP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les dépenses enregistrées en frais de justice en exécution 2014 sont stables par rapport à 2013, à 470 M€, mais le niveau de dépense excède la prévision en LFI en raison des retards pris dans la mise en œuvre des réformes structurelles. La recommandation n° 4 est donc renouvelée, en dépit d’une mise en œuvre partielle.
 

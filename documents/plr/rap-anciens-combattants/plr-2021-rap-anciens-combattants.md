@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -143,7 +142,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Anciens combattants, mémoire et liens avec la Nation
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la Nation Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -168,7 +166,6 @@ La modernisation des opérateurs de la mission s’est poursuivie en 2021, deuxi
 Conformément aux dispositions de l'article 59 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, le ministère des armées s'est engagé dans le développement d'un dispositif de comptabilité analytique pour « mesurer les coûts d'une structure, d'une fonction, d'un projet, d'un bien produit ou d'une prestation réalisée et, le cas échéant, des produits afférents en vue d'éclairer les décisions d'organisation et de gestion ».
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Anciens combattants, mémoire et liens avec la Nation Bilan de la programmation pluriannuelle Mission 9 -->
 
 Ce dispositif de comptabilité analytique des services est conçu pour s'adapter aux besoins de chaque entité. Les informations économiques produites sont utiles au pilotage opérationnel des activités par les directions et les services. Elles permettent d’adosser des coûts à des réalisations physiques et d’apporter un éclairage sur le coût des moyens mis en œuvre par les services pour réaliser les missions qui leur sont confiées. Son élaboration est pilotée par la direction des affaires financières du ministère des armées.
 
@@ -202,7 +199,6 @@ Dans le périmètre de la mission « Anciens combattants, mémoire et liens avec
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -241,7 +237,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Anciens combattants, mémoire et liens avec la Nation Récapitulation des crédits et des emplois Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -273,7 +268,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la Nation Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -329,7 +323,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 167 : Liens entre la Nation et son armée
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Liens entre la Nation et son armée Programme n° 167 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -360,7 +353,6 @@ Dans ce cadre, les classes de défense, les cadets de la défense et les périod
 Le SMV, service à compétence nationale rattaché à la DSNJ, est un dispositif interarmées d’inclusion sociale des jeunes métropolitains en difficulté. Il offre aux jeunes de 18 à 25 ans éloignés de l’emploi la possibilité d’apprendre un métier parmi plus de 50 filières en adéquation avec les besoins des bassins d’emploi dans l’un de ses 7 centres. Fort de résultats probants et d’un taux d’insertion supérieur à 70 % depuis sa création, le SMV a poursuivi sa mission d’insertion avec 1229 volontaires stagiaires recrutés en 2021, accueillant ainsi 1457 bénéficiaires (dont 228 volontaires expert). A la demande du Président de la République, le SMV vient d’installer une nouvelle antenne à Marseille. En
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Liens entre la Nation et son armée Bilan stratégique Programme n° 167 15 -->
 
 2021, et malgré les circonstances liées à la crise sanitaire, le SMV est parvenu à atteindre et dépasser son objectif de 1200 jeunes, avec l’incorporation de 1 229 volontaires et a élevé le niveau d’insertion à 82 % (contre 70 % en 2020).
 
@@ -383,7 +375,6 @@ Malgré la crise sanitaire, la restauration de la nécropole d’Eygalayes (Drô
 ##### INDICATEUR 2.1 : Taux d'insertion professionnelle des volontaires du SMV (service militaire volontaire)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -433,7 +424,6 @@ Un traitement informatique sera réalisé à partir des questionnaires pour pré
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Liens entre la Nation et son armée Programme n° 167 17 -->
 
 Commentaires techniques
 
@@ -476,7 +466,6 @@ Par ailleurs, le passage à la JDC en ligne a interrompu la détection des jeune
 Ce constat confirme la nécessité de revenir rapidement à une JDC au format d’une journée complète, assurée par deux animateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### INDICATEUR 1.2 « Coût moyen par participant »
 
@@ -523,7 +512,6 @@ A compter du RAP 2021, cet indicateur est adapté afin de distinguer le taux d�
 Source des données  : Système automatisé de gestion et d’information (SAGI) LAGON.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Liens entre la Nation et son armée Programme n° 167 19 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -536,7 +524,6 @@ Le SMV présente un taux d’insertion de 82 % à fin 2021 (89 % d’insertion
 L’essentiel du financement de la formation professionnelle des volontaires est pris en charge par des opérateurs extérieurs au MINARM : les régions, les opérateurs de compétence et certaines et des entreprises partenaires. En 2021, le SMV a poursuivi ses recherches de financements externes, enjeu essentiel pour se développer : allocataire du fonds social européen (FSE) au titre du programme 2019-2020, le SMV est déjà inscrit dans le programme national 2021-2027. Ce mode de fonctionnement novateur vise à maximiser le recrutement et à doper les capacités du SMV en formation et insertion (18,74 M€ sur 2019-2020). Une première avance de 6,1 M€ a été reçue en juillet 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -575,7 +562,6 @@ L’essentiel du financement de la formation professionnelle des volontaires est
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Liens entre la Nation et son armée Programme n° 167 21 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -626,7 +612,6 @@ L’essentiel du financement de la formation professionnelle des volontaires est
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p022-t172 pages=22 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -665,7 +650,6 @@ L’essentiel du financement de la formation professionnelle des volontaires est
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Liens entre la Nation et son armée Programme n° 167 23 -->
 
 <!-- tableau id=p023-t136 pages=23 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -704,7 +688,6 @@ L’essentiel du financement de la formation professionnelle des volontaires est
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -729,7 +712,6 @@ L’essentiel du financement de la formation professionnelle des volontaires est
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Liens entre la Nation et son armée Programme n° 167 25 -->
 
 <!-- tableau id=p025-t384 pages=25 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -762,7 +744,6 @@ La 1re loi de finances rectificative n° 2021-953 du 19 juillet 2021 a annulé e
 La 2e loi de finances rectificative n° 2021-1549 du 1er décembre 2021 a annulé 4 343 131 en AE (dont 3 408 471 hors crédits positionnés sur la réserve de précaution) et 4 728 254 € en CP (dont 3 798 433 € hors crédits positionnés sur la réserve de précaution) correspondant à des moindres besoins, concernant notamment à la journée défense et citoyenneté, conséquence de la crise sanitaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -786,7 +767,6 @@ Le fonds de concours « remboursement par la Belgique des dépenses d’entreti
 Les crédits de la réserve de précaution en AE et CP (s’élevant respectivement à 1 539 197 € et 1 534 358 €) ont été annulés par les deux loi de finances rectificatives précédemment citées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Liens entre la Nation et son armée Programme n° 167 27 -->
 
 <!-- tableau id=p027-t164 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -820,7 +800,6 @@ Les crédits de la réserve de précaution en AE et CP (s’élevant respectivem
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -856,7 +835,6 @@ Cette journée a pour fonction de sensibiliser les appelés aux droits et devoir
 Cette OS regroupe également la coordination de l’ensemble des dispositifs en faveur de la jeunesse mis en œuvre par les armées (classes de défense et de sécurité globales, cadets de la défense…).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Liens entre la Nation et son armée Programme n° 167 29 -->
 
 <!-- tableau id=p029-t126 pages=29 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -903,7 +881,6 @@ Cette OB regroupant près de 80 % des crédits consacrés à la JDC inscrits en
 - dépenses de transport des jeunes : aucune dépense d’indemnisation de transport n’a été engagée dans le cadre de la JDC dématérialisée, conduisant à une moindre consommation de 6,8 M€ en AE et 7 M€ en CP pendant cette seule période. Lors des périodes de JDC adaptée, les dépenses de transport se sont établies à 3,17 M€ en AE/CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 ##### OPERATION STRATEGIQUE : SERVICE MILITAIRE VOLONTAIRE (SMV)
 
@@ -937,7 +914,6 @@ Les écarts de consommation de fonds de concours s’expliquent par l’absence 
 L’écart entre les crédits inscrits en LFI et la consommation s’élève à 0,5 M€ en AE et est le résultat d’un effort supplémentaire des actions de communication afin d’atteindre les objectifs de recrutement en 2021 et, pour partie (0,1 M€), de la campagne de communication dédiée au recrutement de volontaires sur Marseille pour 2022 mise en place à la suite de l’annonce présidentielle.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Liens entre la Nation et son armée Programme n° 167 31 -->
 
 ###### OB « Fonds social européen »
 
@@ -984,7 +960,6 @@ Concernant les fonds de concours perçus au titre de conventions régionales, se
 Au titre des conventions régionales, le SMV a finalement bénéficié de 2,7 M€ en AE et de 3,5 M€ en CP - ouverture et reports 2020 sur 2021 compris.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 Dans le détail, les rattachements proviennent de :
 
@@ -1029,7 +1004,6 @@ Enfin, le SMV a bénéficié d’une première avance de 20 % de la subvention 
 La consommation des crédits de l’action 2 « Politique de mémoire » s’établit, en 2021, à 21,5  M€ en AE et 21,5 M€ en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Liens entre la Nation et son armée Programme n° 167 33 -->
 
 ##### OPÉRATION STRATÉGIQUE : MÉMOIRE
 
@@ -1066,7 +1040,6 @@ Pour le soutien de projets mémoriels, 2,1 M€ ont été versés : 83 acteurs 
 L’opération stratégique « sépultures de guerre et lieux de mémoire » finance la valorisation et la rénovation des sépultures de guerre et des hauts lieux de la mémoire nationale (HLMN) du ministère des armées. Elle soutient également le tourisme de mémoire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p034-t126 pages=34 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -1103,7 +1076,6 @@ Les partenariats publics territoriaux ont fait l’objet d’un soutien financie
 - la restauration des espaces mémoriels de la chapelle mortuaire et de la crypte ossuaire de l’église de Loigny-la-Bataille (Eure-et-Loir) ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Liens entre la Nation et son armée Programme n° 167 35 -->
 
 - la création du centre de ressources multimédia pour l’émancipation des femmes dans le monde, sur la commune de Saint-Amand-Les-Eaux (Nord), dans la maison natale de Louise de Bettignies, figure de la Première Guerre Mondiale ;
 
@@ -1147,7 +1119,6 @@ Les partenariats publics territoriaux ont fait l’objet d’un soutien financie
 Le montant de l'indemnité annuelle due par le gouvernement belge aux autorités françaises pour l’entretien des tombes militaires belges en France perçu en 2021 au titre de 2020 est de 56 131 €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1183,7 +1154,6 @@ Le montant de l'indemnité annuelle due par le gouvernement belge aux autorités
 # PROGRAMME 169 : Reconnaissance et réparation en faveur du monde combattant
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1206,7 +1176,6 @@ Par ailleurs, les mesures mises en œuvre depuis 2019 en faveur des anciens memb
 La politique de modernisation des opérateurs s’est poursuivie et les moyens prévus ont été mis à disposition des établissements. L’année 2021 constituait la deuxième année d’application du contrat d’objectifs et de performance (COP) de l’ONAC-VG pour la période 2020-2025. Conformément aux termes de ce contrat et à la LFI, la subvention pour charges de service public (SCSP) versée à l’ONAC-VG en 2021 s’est établie à 55,9  M€, dont 2,5 M€ destinés à l’entretien des sépultures de guerre et des hauts lieux de mémoire. Pour sa part, l’Institution nationale des invalides (INI) a reçu une SCSP conforme au montant inscrit en LFI (12,3 M€) complétée par 3,7 M€ de dotation en fonds propres. Ces moyens ont permis à l’opérateur de poursuivre le programme de travaux de rénovation de ses infrastructures, qui inclut en particulier la création d’un pôle de réhabilitation post-traumatique.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Bilan stratégique Programme n° 169 39 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1229,7 +1198,6 @@ La politique de modernisation des opérateurs s’est poursuivie et les moyens p
 ##### INDICATEUR 4.1 : Coût de la journée d'un pensionnaire de l'INI
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1270,7 +1238,6 @@ Les instances 2020-2021 ont été traitées en 247 jours en moyenne pour une pr�
 Le déploiement du portail PMI s’est poursuivi en 2021, contribuant à simplifier les démarches des demandeurs en matière de constitution des dossiers. Ainsi, depuis le 1er juillet 2021, la brigade des sapeurs-pompiers de Paris (BSPP) et la gendarmerie nationale (DGNN) ont accès au portail PMI via le réseau intranet interministériel AdER (Administration en réseau). De plus, des travaux ont été engagés en octobre 2021 afin de permettre aux services de l’ONAC-VG d’accéder au portail PMI via AdER. Cette solution permettra aux administrés rayés des contrôles de déposer et suivre leurs demandes de PMI dans les services départementaux de l’ONAC-VG. La mise à disposition du portail PMI sur internet est reportée à 2023 (SI PENSIONS).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Objectifs et indicateurs de performance Programme n° 169 41 -->
 
 #### OBJECTIF 2 – Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
@@ -1311,7 +1278,6 @@ La prévision initiale fixée pour 2021 au PAP (19 800 dossiers traités par ag
 Le levier d'action principal pour augmenter la productivité demeure la progression de la dématérialisation et de la télétransmission des feuilles de soins (via SESAM-Vitale) ainsi que son utilisation généralisée par les professionnels de santé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 3 – Fournir les prestations de l'ONAC-VG avec la meilleure efficacité possible
 
@@ -1371,7 +1337,6 @@ Sources des données : extraction KAPTA
 Le nombre moyen de dossiers traités par agent en 2021 s’élève à 1 362 contre 904 en 2020. Cette augmentation de 50 % est une conséquence directe du processus de centralisation de l’activité cartes et titres au sein du département reconnaissance et réparation (DRR) de Caen, engagé depuis 2020. Elle est rendue possible par le développement de la professionnalisation, la refonte en profondeur de l’application métier Kapta et la mise en place du service de demande dématérialisée de la carte du combattant qui accompagnent et renforcent la centralisation de l’activité cartes et titres. A compter du 1er janvier 2022, l’intégralité de l’activité cartes et titres sera centralisée au DRR. Les ETPT consacrés à l’activité cartes et titres seront passés de 36,75 en 2020 à 20,0 au 1er janvier 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Objectifs et indicateurs de performance Programme n° 169 43 -->
 
 L’écart observé entre la prévision (1 500) et le réalisé (1 362) résulte d’un nombre total de dossiers traités en baisse (27 246 contre 30 000 prévus en cible).
 
@@ -1418,7 +1383,6 @@ Mode de calcul :
 Sources des données : département achats finances, patientèle et systèmes d’information de l’INI.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Objectifs et indicateurs de performance PLR 2021 -->
 
 La cible 2023 du tableau est issue du PAP21. Depuis, elle a été redéfinie en conformité avec la nouvelle méthode à l’occasion du PAP22. Elle s’élève désormais à 370€.
 
@@ -1427,7 +1391,6 @@ La cible 2023 du tableau est issue du PAP21. Depuis, elle a été redéfinie en 
 Le coût de la journée d’un pensionnaire de l’Institution nationale des Invalides (INI) s’établit ainsi à 366  € en 2021. Ce résultat est en phase avec la prévision actualisée. L’évolution de l’indicateur entre 2020 et 2021 s’explique principalement par la persistance de la crise sanitaire liée à l’épidémie de Covid-19, qui a entraîné une baisse du taux d’occupation au centre des pensionnaires, ramené à 95 % contre 98 % initialement prévu.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Présentation des crédits et des dépenses fiscales Programme n° 169 45 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1478,7 +1441,6 @@ Le coût de la journée d’un pensionnaire de l’Institution nationale des Inv
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p046-t164 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1525,7 +1487,6 @@ Le coût de la journée d’un pensionnaire de l’Institution nationale des Inv
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Présentation des crédits et des dépenses fiscales Programme n° 169 47 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1556,7 +1517,6 @@ Le coût de la journée d’un pensionnaire de l’Institution nationale des Inv
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p048-t164 pages=48 -->
 - **Titre** : 2020 / CRÉDITS DE PAIEMENT
@@ -1585,7 +1545,6 @@ Le coût de la journée d’un pensionnaire de l’Institution nationale des Inv
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Présentation des crédits et des dépenses fiscales Programme n° 169 49 -->
 
 <!-- tableau id=p049-t222 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1619,7 +1578,6 @@ Le coût de la journée d’un pensionnaire de l’Institution nationale des Inv
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1669,7 +1627,6 @@ Le coût de la journée d’un pensionnaire de l’Institution nationale des Inv
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Présentation des crédits et des dépenses fiscales Programme n° 169 51 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1701,10 +1658,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 53 -->
 
 ## Justification au premier euro
 
@@ -1757,7 +1712,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 55 -->
 
 <!-- tableau id=p055-t492 pages=55 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -1784,7 +1738,6 @@ Le programme 169 a fait l’objet d’un report de crédits hors fonds de concou
 Le programme 169 a fait l’objet du décret n° 2021-1508 du 19 Novembre 2021 portant virement de crédits en provenance du programme 167 pour 767 179 € destiné au financement partiel de la couverture de dépenses supplémentaires de réparation au titre du code des pensions militaires d’invalidité et des victimes de guerre et du code de la sécurité sociale.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 ##### Loi de finances rectificative
 
@@ -1808,7 +1761,6 @@ Le programme 169 a fait l’objet d’une ouverture de crédits en AE et CP de 3
 Les crédits de la réserve de précaution en AE et CP s’élevant respectivement à 76 311 948 € et 76 459 948 € ont été intégralement libérés en fin de gestion.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 57 -->
 
 <!-- tableau id=p057-t164 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1842,7 +1794,6 @@ Les crédits de la réserve de précaution en AE et CP s’élevant respectiveme
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1878,7 +1829,6 @@ Les dispositions de l’article 221 de la loi n° 2020-1721 du 29 décembre 2020
 Cette mesure, applicable aux pensions en paiement au 1er janvier 2021, à compter de la demande des intéressés, permet d’atténuer la disproportion significative pouvant exister entre le montant de la pension militaire d’invalidité que percevait l’ayant-droit de son vivant et le montant versé au conjoint ou partenaire survivant.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 59 -->
 
 L'arrêté du 31 août 2021 a porté la valeur du point PMI à 14,70 € au 1er janvier 2021 à la suite de l'augmentation de l'indice de traitement brut - grille indiciaire (publié conjointement par l'INSEE et le service statistique de la direction générale de l'administration et de la fonction publique - DGAFP).
 
@@ -1926,7 +1876,6 @@ Le coût moyen unitaire par personne, sur la base de l’effectif moyen de 2021 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 (1) Les crédits consommés correspondent à la dépense enregistrée sur le programme 743 du « CAS Pensions ».
 
@@ -1961,7 +1910,6 @@ Le montant du versement 2021 effectué par le programme 169 au programme 743, s�
 En 2021, 639,4 M€ ont été versés aux bénéficiaires par le programme 743, en baisse de - 52 M€ par rapport à la dépense de 2020 (691,4 M€), diminution qui reflète principalement la baisse tendancielle des effectifs bénéficiaires.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 61 -->
 
 L’écart entre les dépenses exécutées sur le programme 169 et le montant de retraite du combattant versé par le programme 743  résulte d’un ralentissement plus fort que prévu des attributions des cartes dites 62/64 et d’une diminution des bénéficiaires légèrement plus importante que prévue par rapport aux estimations ayant servi à déterminer le montant de la dernière tranche de la contribution budgétaire du programme 169 au CAS Pensions.
 
@@ -2013,7 +1961,6 @@ L’écart entre les dépenses exécutées sur le programme 169 et le montant de
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p062-t161 pages=62 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Gestion des droits liés aux pensions militaires d'invalidité
@@ -2057,7 +2004,6 @@ Les articles L. 212-1 et R. 211-2 du Code des pensions militaires d’invalidit�
 Les articles L. 213-1 et R. 211-2 du CPMIVG disposent que les invalides pensionnés au titre du Code ont droit aux appareils nécessités par les infirmités qui ont motivé la pension. Les appareils et accessoires sont fournis, réparés et remplacés aux frais de l'État tant que l'infirmité en cause nécessite l'appareillage.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 63 -->
 
 La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces prestations. Elle permet également de financer les frais de gestion de la caisse nationale militaire de sécurité sociale (CNMSS), les expertises médicales prescrites aux demandeurs de pensions militaires d’invalidité et les affections présumées imputables au service (APIAS).
 
@@ -2110,7 +2056,6 @@ Les bénéficiaires potentiels de soins médicaux gratuits sont des invalides de
 L’écart constaté de 0,6 M€ par rapport à la prévision initiale résulte de l’augmentation du coût des prestations en raison de l’impact des hausses salariales dans le secteur hospitalier.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p064-t152 pages=64 -->
 - **Titre** : Evolution des effectifs et des crédits consacrés aux soins médicaux gratuits et au suivi sanitaire des anciens militaires (hors frais de gestion de la CNMSS)
@@ -2161,7 +2106,6 @@ Pour mémoire, la dépense pour les prothèses de nouvelle génération s’est 
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 65 -->
 
 ###### Les dépenses liées aux frais d’expertises médicales des pensions militaires d’invalidité :
 
@@ -2208,7 +2152,6 @@ La provision mise en place au 1er semestre 2020 était d’un montant supérieur
 Ce type de situation ne se reproduira plus à l’avenir. Dans un souci de simplification, en lien avec la SNCF (fournisseur) et les services de l’ONACVG (producteur des statistiques de titulaires de la carte d’invalidité), il a été convenu de mettre un terme à la procédure de la provision à compter de la gestion 2021. Ainsi, la facture honorée lors de la gestion 2022 le sera au titre de la compensation des réductions de tarifs accordées en 2021 et ne portera pas de provision à déduire.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p066-t138 pages=66 -->
 - **Titre** : Evolution des effectifs et des crédits consacrés au remboursement des réductions de transport accordées aux invalides
@@ -2269,7 +2212,6 @@ Le coût du régime en 2020 (83,9 M€) est donc en augmentation de + 4,9 % pa
 [^5]: 5 095 NA 16 465
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 67 -->
 
 Cette augmentation s’explique principalement par les mesures salariales adoptées pendant la crise sanitaire (primes exceptionnelles, complément de traitement indiciaire…) et par le coût des dispositifs relatifs à la prise en charge des patients COVID (coût des soins, masques, oxygène...).
 
@@ -2367,7 +2309,6 @@ Dépenses exécutées
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p068-t136 pages=68 -->
 - **Titre** : SUIVI DES FONDS DE CONCOURS ET ADP
@@ -2413,7 +2354,6 @@ Le programme 169 dispose d'une attribution de produit au titre du « Rembourseme
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 69 -->
 
 #### SOUS-ACTION
 
@@ -2459,7 +2399,6 @@ ACT
 [^306]: 306 490 Nb bénéficiaire s
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 La dépense d’exercice s’est élevée à 222,5 M€ en 2021, supérieure de 1,3 M€ à la prévision initiale, mais en baisse de 3,3 % par rapport à l'année précédente (230 M€). La diminution de la dépense constatée depuis 2014 se confirme et s’amplifie pour la facturation 2021. Le taux de revalorisation des majorations légales servies en 2020 (1 %)[2] - facturées en 2021 – a également été moins important que pour l’année précédente (1,6 %)[3].
 
@@ -2533,7 +2472,6 @@ Cette sous-action retrace les subventions de fonctionnement versées à des asso
 [^3]: [3] Arrêté du 18 décembre 2018 portant majoration de certaines dettes viagères.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 71 -->
 
 <!-- tableau id=p071-t140 pages=71 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2593,7 +2531,6 @@ Les priorités des prestations d’action sociale délivrées par l’ONACVG son
 - de renforcer la prise en charge des victimes d’actes de terrorisme, notamment des nouveaux pupilles de la Nation dont le nombre est en augmentation depuis 2015.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p072-t126 pages=72 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2643,7 +2580,6 @@ Les actes de terrorisme ont donné lieu à 91 jugements d’adoption sur 159 ren
 L’ONACVG perçoit une subvention pour charges de service public (SCSP) pour couvrir les charges de masse salariale et de fonctionnement courant de sa direction générale, de l’ensemble de ses services départementaux, de ses services des collectivités d’outre-mer et du Maghreb, de ses hauts lieux de la mémoire nationale et de ses secteurs d’entretien des sépultures de guerre et des hauts lieux de la mémoire nationale.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 73 -->
 
 <!-- tableau id=p073-t126 pages=73 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2682,7 +2618,6 @@ Cette sous-action retrace le financement de la SCSP allouée à l’INI. Par ail
 La subvention pour charges de service public (SCSP) et la DFP ont été intégralement versées à l’INI conformément à la LFI.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 #### SOUS-ACTION
 
@@ -2725,7 +2660,6 @@ La SCSP a été versée intégralement au CNCCL conformément à la LFI.
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 75 -->
 
 <!-- tableau id=p075-t161 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Actions en faveur des rapatriés
@@ -2765,7 +2699,6 @@ L’intégralité des crédits budgétaires des activités « allocation de rec
 L’activité « aides et mesure en faveur des rapatriés » retrace les crédits du dispositif de solidarité pour les enfants de harkis ainsi que les crédits dévolus aux divers soutiens décrits supra. Le dispositif de solidarité en faveur des enfants de harkis a bénéficié en 2021 de 4,9 M€ de crédits budgétaires complétés par un recours à la trésorerie de l’ONACVG fixé en PAP 2021 à 2,1 M€ et porté à 2,9 M€, soit un montant total d’aides de 7,8 M€ représentant 1 072 avis favorables de la commission ad hoc (contre 6,1 M€ pour 833 avis favorables en 2020).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p076-t132 pages=76 -->
 - **Titre** : Autorisations d’engagement et crédits de paiement (en €)
@@ -2794,7 +2727,6 @@ L’activité « aides et mesure en faveur des rapatriés » retrace les créd
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Justification au premier euro Programme n° 169 77 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2828,7 +2760,6 @@ La ligne « Transferts » du programme 169 comprend la subvention de l’action 
 Le CNCCL a bénéficié du versement de la SCSP de 1,71 M€ à la suite du versement de la réserve de précaution.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Justification au premier euro PLR 2021 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2878,7 +2809,6 @@ L'INI n'a pas pu réaliser la cible relative au plafond d'emploi en raison de di
 Le schéma d'emplois négatif prévu au PLF 2021 a été amplifié par les déflations supplémentaires opérées par l'ONAC-VG du fait du nombre de départs des agents de l'Office en fin d'année supérieur à celui des recrutements, sans toutefois que la qualité du service rendu aux ayants droit soit  remise en cause.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 79 -->
 
 ## Opérateurs
 
@@ -2911,7 +2841,6 @@ Par ailleurs, le solde budgétaire, hors opérations liées au schéma directeur
 L’exécution budgétaire 2021 confirme le maintien de l’équilibre budgétaire fixé comme objectif prioritaire du COP 2017-2021. Ce COP, qui portait également l’ambition de la mise en œuvre du parcours de soins du blessé militaire et la réalisation de l’opération immobilière, voit le calendrier de ces grands enjeux initiaux glisser pour être mis en œuvre dans le cadre du nouveau COP 2022-2026, qui doit accompagner la profonde mutation de l’Institution nationale des Invalides.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p080-t149 pages=80 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2962,7 +2891,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 81 -->
 
 <!-- tableau id=p081-t141 pages=81 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3024,7 +2952,6 @@ Pour mémoire, lors de l’élaboration du budget initial, les mesures relatives
 Le versement d’un complément de DAF, à hauteur de 2,6 M€, a ainsi participé à la CAF constatée en fin d’exercice.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 Par ailleurs, l’INI a comptabilisé une variation positive sur le fonds de roulements de 5,2  M€, à hauteur de 2,7 M€ (contre 1,6 M€ en 2020), déduction faite des opérations liées au SDI et autres opérations fléchées.
 
@@ -3074,7 +3001,6 @@ Parallèlement, la trésorerie a été impactée par l’ensemble des décaissem
 Par ailleurs, le niveau final de restes à payer, composé essentiellement des opérations liées au schéma directeur d'infrastructure (SDI), s’établit à 23 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 83 -->
 
 Au 31 décembre 2021, le niveau de trésorerie final s’élève à 41,4 M€ dont 27,5 M€ de trésorerie fléchée (24,2 M€ au titre du SDI).
 
@@ -3139,7 +3065,6 @@ La soutenabilité budgétaire pluriannuelle de l’Institution est donc assurée
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p084-t187 pages=84 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3198,7 +3123,6 @@ L'abondement de la trésorerie sur l'exercice est de 5,1 M€.
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 85 -->
 
 Au 31 décembre 2021, 392,4 ETP sous plafond étaient présents à l'INI.
 
@@ -3247,7 +3171,6 @@ Dans ce contexte, l’ONAC-VG a cependant maintenu sa trajectoire de déflation 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 Les subventions versées à partir du programme 167 sont les suivantes, après abondement en gestion 2021 :
 
@@ -3296,7 +3219,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 87 -->
 
 <!-- tableau id=p087-t141 pages=87 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3347,7 +3269,6 @@ Le niveau final de trésorerie de l'ONAC-VG s'élève à 25,1 M€ en 2021, soi
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p088-t130 pages=88 -->
 - **Unité** : (en milliers d'euros)
@@ -3396,7 +3317,6 @@ Le niveau final de trésorerie de l'ONAC-VG s'élève à 25,1 M€ en 2021, soi
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 89 -->
 
 <!-- tableau id=p089-t162 pages=89 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3450,7 +3370,6 @@ Le solde budgétaire est excédentaire de +6,3 M€, soit un différentiel de +
 Le solde budgétaire se traduit par un abondement de la trésorerie pour un montant de 5,8  M€, se répartissant entre un prélèvement en trésorerie non fléchée de -0,6 M€ et un abondement de la trésorerie fléchée de +6,3 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p090-t136 pages=90 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3495,7 +3414,6 @@ En 2021, malgré la crise sanitaire, l’ordre de la Libération a pu poursuivre
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 91 -->
 
 Au cours de l’exercice 2021, l’établissement a perçu de la part du programme 169 la totalité de la subvention pour charges de service public (SCSP) prévue en LFI, soit 1,7 M€
 
@@ -3547,7 +3465,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L’établissement présente un résultat bénéficiaire de 244 k€, en hausse par rapport au niveau prévu en budget initial (74 k€).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 La fermeture au public du musée pendant près de six mois a entraîné de moindres dépenses de surveillance et de nettoyage et, en conséquence, une augmentation de la capacité d’autofinancement et du fonds de roulement de l’établissement.
 
@@ -3585,7 +3502,6 @@ Le niveau final de la trésorerie de l'Ordre de la Libération-Conseil national 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Reconnaissance et réparation en faveur du monde combattant Opérateurs Programme n° 169 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
 - **Unité** : (en milliers d'euros)
@@ -3645,7 +3561,6 @@ Le niveau final de la trésorerie de l'Ordre de la Libération-Conseil national 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 Opérateurs PLR 2021 -->
 
 <!-- tableau id=p094-t127 pages=94 -->
 - **Unité** : (en milliers d'euros)
@@ -3697,7 +3612,6 @@ Un personnel contractuel chargé de recherches et de saisies a été recruté, h
 # PROGRAMME 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3724,7 +3638,6 @@ Aux termes des trois décrets mis en œuvre au sein du programme, les décisions
 ##### INDICATEUR 1.1 : Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de Objectifs et indicateurs de performance barbarie pendant la seconde guerre mondiale Programme n° 158 97 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3768,7 +3681,6 @@ Le délai moyen de paiement des dossiers d’indemnisation des victimes de spoli
 Le délai moyen constaté en 2007, avant que le programme n’ait été doté d’indicateurs de performance, était de 5,4 mois pour les résidents français et de 6 mois pour les non-résidents. Depuis, les résultats de performance se maintiennent grâce à la rationalisation des procédures de traitement des dossiers mise en œuvre par chacun des acteurs du dispositif d’indemnisation des victimes de spoliations. Sur les exercices de 2018 à 2020, 160 recommandations en moyenne ont été traitées par an, correspondant à plus de 300 bénéficiaires indemnisés chaque année pour cette même période. Sur l’exercice 2020, une baisse sensible du nombre de dossiers était constatée, due au ralentissement de l’activité lié à la crise sanitaire. En 2021, le nombre de dossiers traités est stable.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Objectifs et indicateurs de performance PLR 2021 -->
 
 <!-- tableau id=p098-t118 pages=98 -->
 | Année | Recommandations | Bénéficiaires |
@@ -3785,7 +3697,6 @@ Ainsi, les délais moyens constatés sont stables mais difficilement compressibl
 Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi que leur report en prévision 2022 puis en cible 2023.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 99 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3824,7 +3735,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3876,7 +3786,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de Présentation des crédits et des dépenses fiscales barbarie pendant la seconde guerre mondiale Programme n° 158 101 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3908,7 +3817,6 @@ Toutes ces raisons expliquent la permanence des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3935,7 +3843,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 103 -->
 
 ## Justification au premier euro
 
@@ -3978,7 +3885,6 @@ Les crédits du programme 158 votés en loi de finances initiale pour 2021 s’�
 Les ressources ont été abondées par le report en 2021 de crédits non consommés l'année précédente à hauteur de 10,1 M€ en AE et 10,2 M€ en CP.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2021 -->
 
 Deux lois de finances rectificatives successives ont diminué les crédits du programme :
 
@@ -4021,7 +3927,6 @@ Aucune mesure de fongibilité asymétrique n'a été opérée en 2021 pour le pr
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 105 -->
 
 <!-- tableau id=p105-t127 pages=105 -->
 - **Unité** : (en ETPT)
@@ -4066,7 +3971,6 @@ Le schéma d'emplois exécuté de la CIVS est de -1,8 ETP, en raison de départs
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p106-t127 pages=106 -->
 - **Unité** : (en ETP)
@@ -4121,7 +4025,6 @@ L'indicateur de gestion des ressources humaines correspond au ratio d'efficience
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 107 -->
 
 Pour un montant voté en LFI 2021 de 1,5 M€ dont 0,3 M€ de « CAS Pensions », la consommation des crédits de titre 2 est de 1,2 M€ dont 0,2 M€ de CAS « Pensions ». Cette dépense est répartie entre les personnels de la CIVS situés à Paris (1,1 M€) et les personnels de l'antenne de la CIVS à Berlin (0,1 M€).
 
@@ -4172,7 +4075,6 @@ S'agissant des principaux facteurs d'évolution de la masse salariale, le détai
 - le montant des variations des dépenses de personnels (+3 243 €) correspond d'une part à la variation des prestations sociales et d'autre part à d'autres variations liées principalement aux dépenses HPSOP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p108-t164 pages=108 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -4204,7 +4106,6 @@ Le coût entrant n'est pas renseigné car un seul ETP entrant a été constaté 
 Les dépenses d'action sociale des agents du programme 158 sont mentionnées dans le volet JPE du programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l'action du Gouvernement ».
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 109 -->
 
 <!-- tableau id=p109-t164 pages=109 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4238,7 +4139,6 @@ Les dépenses d'action sociale des agents du programme 158 sont mentionnées dan
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2021 -->
 
 En 2021, la consommation de CP hors titre 2 du programme 158 s'est élevée à 86 026 813  € et se décompose comme suit :
 
@@ -4249,7 +4149,6 @@ En 2021, la consommation de CP hors titre 2 du programme 158 s'est élevée à 8
 L'ensemble des restes à payer au 31 décembre 2021 devrait être couvert en 2022.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 111 -->
 
 ### Justification par action
 
@@ -4340,7 +4239,6 @@ Toutefois :
 - il est difficile de déterminer la date à laquelle les recommandations de la CIVS vont être présentées au Premier ministre, notamment celles concernant des patrimoines importants à fort enjeux financiers.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 113 -->
 
 <!-- tableau id=p113-t126 pages=113 -->
 | Action 1 / Sous-action 1 | Transmis par la CIVS dossiers | Indemnisations › dossiers | Indemnisations › bénéficiaires |
@@ -4381,7 +4279,6 @@ La consommation en 2021 est inférieure de 2,6 M€ en AE et en CP à la dotati
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p114-t180 pages=114 -->
 - **Titre** : ACTION 02 – Indemnisation des victimes d'actes de barbarie durant la seconde guerre mondiale
@@ -4419,7 +4316,6 @@ Les dépenses d'intervention de l'action 02 exécutées en 2021 s’élèvent à
 La convention-cadre signée en 2020 avec l'Office national des anciens combattants et victimes de guerre (ONAC-VG) prévoit que soient versés pour une année donnée les montants correspondant aux charges supportées sur l'exercice en cours. Ainsi, les arrérages versés à l'ONAC-VG en 2021 couvrent les douze mois de l'année 2021.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Justification au premier euro Programme n° 158 115 -->
 
 Entre le début de la campagne d'indemnisation en 2004, et le 31 décembre 2020, le département « Reconnaissance et réparation » de l’ONAC-VG, service instructeur, avait enregistré 34 384 demandes. A la même date, le Premier ministre avait octroyé l’aide financière prévue à 22 778 bénéficiaires, et rejeté 4 358 demandes.
 
@@ -4448,7 +4344,6 @@ La consommation en 2021 est inférieure de 2,2 M€ en AE et CP à la dotation 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

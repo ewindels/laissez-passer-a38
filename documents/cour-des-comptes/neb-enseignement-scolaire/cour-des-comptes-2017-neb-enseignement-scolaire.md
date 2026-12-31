@@ -30,7 +30,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission interministérielle Enseignement scolaire
 
@@ -47,14 +46,12 @@ errata: []
 ###### Programme 143 – Enseignement technique agricole
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 3 -->
 
 ## Synthèse
 
 #### Les principales données de la mission
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 5 -->
 
 Nombre de dépenses fiscales : 4
 
@@ -71,7 +68,6 @@ Nombre de dépenses fiscales : 4
 - Centre international d’études pédagogiques (CIEP)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -86,7 +82,6 @@ En 2017 à nouveau, le CBCM a émis sur les documents prévisionnels de gestion,
 Un grand nombre d’emplois permanents contribuant à la mission Enseignement scolaire n’apparaissent pas dans les plafonds d’emplois (ministériels et opérateurs). Il s’agit des assistants d’éducation et d’une partie des assistants d’élèves en situation de handicap (53 838 ETPT au MEN).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 7 -->
 
 En matière de pilotage des emplois et de la masse salariale, le MEN a parachevé son programme de création d’emplois (54 000 au MEN et 1 000 au MAAF), en sus du remplacement systématique des agents quittant le ministère. L’exercice 2014 avait été le premier qui reflétait pleinement et exclusivement la nouvelle politique d’emplois du MEN, le volume d’exécution du plafond d’emplois étant en hausse de 7 860 ETPT (il était encore en baisse à hauteur de -1 332 ETPT en 2013). En 2017, la hausse des emplois effectivement consommés a atteint 16 320 ETPT, après 12 634 ETPT en 2016 et 10 153 ETPT en 2015.
 
@@ -101,7 +96,6 @@ Enfin les caractéristiques du financement et de la gestion des actions du progr
 [^1]: 1 Dont 1 325 AED, non décomptés sur le plafond d’emplois ministériel.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t145 pages=8 -->
 |  |
@@ -125,7 +119,6 @@ Cette recommandation, non entièrement mise en œuvre, a été reprise dans le r
 Recommandation n°3 : achever le processus de conclusion des contrats d’objectifs et de performance (pour le CNED) et formaliser les conditions de leur suivi.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 9 -->
 
 Recommandation n°4 – nouvelle : introduire dès la prochaine loi de finances des indicateurs de coûts par élève aux différents niveaux de formation dans les programmes et dès la présentation stratégique de la mission.
 
@@ -134,7 +127,6 @@ Recommandation n°5 (MAA) : afin d’en garantir la représentativité, calculer
 Recommandation n°6 - nouvelle :  renseigner annuellement les indicateurs LOLF, en particulier ceux relatifs à l’objectif prioritaire d’atteinte par les élèves des connaissances et compétences du socle commun ; les décliner à tous les niveaux opérationnels pour les dialogues de gestion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -157,7 +149,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 57 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 57
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 11 -->
 
 ## Introduction
 
@@ -189,14 +180,12 @@ Le tableau ci-dessous offre une vue synthétique des moyens alloués à la missi
 Avec 70 011,76 M€ de crédits de paiement, la mission interministérielle enseignement scolaire est le premier poste de dépenses pour l’État2 en LFI 2017. Elle représente 21,7 % des crédits de paiement du budget général3 contre 21,4 % en 2012.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Les six programmes de la mission financent essentiellement des dépenses de rémunération du personnel puisque les dépenses de titre 2 représentent 92,7 % des crédits de la mission (respectivement 99,8 % et 99,4 % pour les programmes d’enseignement 140 et 141). Par ailleurs, les 1 022 853 ETPT de la mission représentent 52,6 % (50 % en 2012) du total du plafond d’emplois autorisés par la LFI pour le budget général et les budgets annexes de l’État. Le principal enjeu de gestion de la mission est donc le pilotage de la masse salariale et la gestion des ressources humaines du ministère.
 
 [^2]: 2 Hors mission Remboursements et dégrèvements. 3 Hors mission Remboursements et dégrèvements.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 13 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -227,7 +216,6 @@ Le document de répartition initiale des crédits et des emplois a été visé p
 Le 6 mars 2017, le CBCM a ensuite rendu un avis favorable sur les DPG de hors titre 2 pour les programmes 139,140,141 et 214 mais a invité le ministère à « limiter l’exécution de la dépense aux crédits disponibles », la prévision de dépenses présentée impliquant le dégel de la réserve de précaution., Le CBCM a émis un avis défavorable sur le Programme 230, un déficit de 55,2 M€ en AE et 66,2 M€ en CP subsistant sur ce programme après dégel de la réserve. Ce déficit, dont le CBCM souligne le caractère largement subi trouvait son origine dans l’insuffisance des fonds prévus pour le fonds de soutien au développement des activités périscolaires (FDSAP)4, l’assistance éducative et les bourses.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Dans l’attente de la réception du DPEGCP, et s’appuyant sur les documents produits lors de la réunion technique du 24 février entre les services du MEN et ceux du budget, le CBCM a également rendu le 6 mars un avis défavorable sur la programmation des crédits de titre 2. La programmation faisait apparaître un déficit de 604,5 M€ pour les crédits hors CAS pensions, incomplètement couvert par le dégel de la réserve, le besoin d’ouverture de crédits par décret d’avance étant évalué à 383 ,6 M€.
 
@@ -240,7 +228,6 @@ Les comptes rendus de gestion produits par le ministère en mai et en septembre 
 [^4]: 4 Le fonds de soutien au développement des activités périscolaires a été instauré par l’article 67 de la loi 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 15 -->
 
 Pour ce qui concerne le programme 143, le CBCM du ministère de l’agriculture et de l’alimentation a rendu un avis favorable sur le DRICE tout en relevant que le caractère soutenable de la programmation des crédits reposait sur l’hypothèse d’un dégel quasi-total de la réserve de précaution. Le DPEGCP du ministère de l’agriculture5 a ensuite fait l’objet d’un refus de visa du CBCM : pour le programme de l’enseignement technique agricole, la prévision d’exécution faisait état d’un dépassement de la masse salariale de 2,31 M€ et d’un dépassement du plafond d’emplois de 78 ETPT.
 
@@ -268,7 +255,6 @@ La nécessité de recourir au dégel de la réserve de précaution, identifiée 
 [^5]: 5 La prévision d’exécution présentée dans le DPEGCP du ministère de l’agriculture faisait ressortir un dépassement du plafond d’emploi de 368 ETPT et un dépassement de masse salariale de 18,23 M€). Le DPEGCP a finalement été visé le 16 mai après réception de deux notes de couverture signées du secrétaire d’état chargé du budget autorisant un recrutement complémentaire de 350 ETPT pour le traitement de la PAC 2017 et la gestion de la crise aviaire H5N8. 6 Notes d’analyse des CRG1 et CRG2 adressée à la direction du budget les 6 juillet et 27 septembre 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au total, 41,14 M€ ont fait l’objet d’un report sur 2017. À fin 2016, les AE affectées et non engagées pour les programmes de la mission relevant du MEN s’élevaient à 41,53 M€. Conformément aux dispositions prévues pour les opérations d’investissement non mouvementées pendant deux ans (art 158 du décret GBCP7), 0,12 M€ d’AE relatives à des opérations abandonnées n’ont pas été reportés. D’autres AE (0,27 M€), devenues obsolètes ont également été clôturées.
 
@@ -281,7 +267,6 @@ Pour le programme 143, l’ensemble des AE affectées a été engagé sur l’ex
 [^7]: 7 Décret n°2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (art 158 : « si pendant une période de deux ans, aucune consommation d’autorisation d’engagement n’intervient au titre d’une opération d’investissement pour laquelle une décision d’affectation est intervenue, les autorisations d’engagement correspondantes ne sont pas reportées (…) »).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 17 -->
 
 ### 1.2 La gestion des crédits
 
@@ -305,7 +290,6 @@ Pour le programme 143, l’ensemble des AE affectées a été engagé sur l’ex
 Au titre de l’année 2017, la mise en réserve initiale des crédits (506 M€ en AE et 501 M€ en CP) a été effectuée conformément aux dispositions de la circulaire 1BE-16-3591 du 23 décembre 2016 de la direction du budget :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - un taux de 0,5 % a été appliqué aux crédits de titre 2 (dépenses de personnel) ;
 
@@ -322,7 +306,6 @@ La LOLF prévoit une mise en réserve des crédits limitatifs pour assurer « le
 8Ces dépenses sont constituées de : - pour le programme 139 : la part « personnel » du forfait d’externat ; - pour le programme 230 : la rémunération des assistants d’éducation, des auxiliaires de vie scolaire, des contrats aidés, des emplois d’avenir professeurs, des MI-SE affectés en Polynésie française, des personnels techniques territoriaux mis à disposition de Mayotte ; - pour le programme 214 : la part des subventions pour charges de service public versées aux établissements publics nationaux consacrée à la rémunération des personnels.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 19 -->
 
 Recommandation n°1 : veiller à ce que les documents prévisionnels de gestion soumis au CBCM en début d’exercice n’anticipent pas le dégel de la réserve de précaution.
 
@@ -337,7 +320,6 @@ Pour le titre 2, la réserve de 4,67 M€ constituée en début de gestion au ta
 ###### Graphique n° 1 : Utilisation de la réserve de la MIES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 1.2.2 Les mouvements effectués par voie réglementaire ou législative
 
@@ -358,7 +340,6 @@ De manière plus marginale, des crédits devenus sans emploi ont également ét�
 [^9]: 9 Décret n°2017-1182 du 20 juillet 2017 portant ouverture et annulation de crédits à titre d’avance. 10 Décret n°2017-1639 du 30 novembre 2017 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 21 -->
 
 Pour les seuls programmes relevant du ministère de l’éducation nationale, 467,3 M€ en AE et en CP ont été ouverts au titre des dépenses de personnel. La nécessité d’ajuster les crédits de masse salariale résulte de la combinaison de plusieurs facteurs :
 
@@ -385,7 +366,6 @@ En effet, tous les besoins faisant l’objet de crédits alloués au ministère 
 Ainsi, pour ce qui concerne la sous budgétisation du GVT, l’imprévisibilité est un argument peu recevable : depuis plusieurs années, le ministère est confronté à un problème de sous budgétisation chronique, qui n’a pas été totalement réglé cette année, malgré l’effort indéniable consenti en LFI depuis 201611.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’imprévisibilité est également contestable concernant les besoins en crédits résultant de la revalorisation du socle d’exécution 2016, qui est connu pour l’essentiel avant le vote de la LFI, et en totalité dès le début de la gestion 2017, ou encore du financement du nouveau régime de cotisation des personnels dans les DOM, mesure dont le calendrier de mise en œuvre est connu depuis l’adoption du PLFSS 2015. Enfin, le plan de transformation des contrats aidés en emploi d’AESH avait été annoncé lors de la Conférence nationale du Handicap, le 19 mai 2016.
 
@@ -400,7 +380,6 @@ La liste des mouvements de crédits pris par décret de transfert, de virement e
 [^11]: 11 En 2016, le GVT solde a bénéficié d’une inscription à hauteur de 236 M€, contre 171 M€ en 2015, mais l’exécution effective en 2015 a été de 290 M€ et celle de 2016 de 287,6 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 23 -->
 
 ##### 1.2.3 Globalisation et fongibilité asymétrique
 
@@ -431,7 +410,6 @@ Au regard du montant total des crédits de la mission Enseignement scolaire, les
 Pour les programmes relevant du ministère de l’éducation nationale, le principal mouvement (0,86 M€) a été effectué sur le programme 140-Enseignement scolaire public du premier degré afin de compenser la dépense engagée par les collectivités territoriales pour l’accueil des élèves mis en place les jours de grève. Ce mouvement est financé par des crédits correspondants aux retenues sur salaires des enseignants grévistes, il est en net recul par rapport à 2016 (3,25 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Par ailleurs, les quatre demandes de fongibilité relatives à la rémunération des personnels mis à disposition de l’académie des sciences, de l’Institut de France et de l’ANRU ont fait l’objet d’un avis défavorable du contrôleur budgétaire et comptable ministériel (CBCM) en raison de l’insuffisance des crédits de titre 2. Ces transferts ont cependant été réalisés afin d’honorer les conventions signées.
 
@@ -444,7 +422,6 @@ L’utilisation systématique d’une mesure de fongibilité asymétrique pour g
 Le ministère n’a pas apporté de réponse sur ce point.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 25 -->
 
 ### 1.3 L’évolution de la dépense
 
@@ -483,7 +460,6 @@ Le ministère n’a pas apporté de réponse sur ce point.
 Au titre de l’exercice 2017, les AE ont été abondées de 572,2 M€ et les CP de 621,1 M€ soit une hausse de 0,8 % des crédits disponibles. Les crédits ouverts par le décret d’avance de fin d’année pour un montant total de 466,3 M€ constituent l’essentiel de cette hausse. La quasi-totalité des crédits ouverts a été consommée (99,5 % des AE et 99,6 % des CP).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t194 pages=26 -->
 - **Titre** : Tableau n° 7 : Évolution des dépenses en AE/CP
@@ -546,7 +522,6 @@ LPFP 2014-
 Cette année encore, les crédits exécutés de la mission dépassent le cadrage du triennal. Pour l’exercice 2017, le niveau de dépassement entre le plafond prévu par la loi de programmation des finances publiques et l’exécution dépasse les deux milliards d’euros. Le total des dépassements pour la période 2014 - 2017 excède désormais 3 Md€, contre 1,7 Md€ pour le triennal 2013 à 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -583,7 +558,6 @@ Une fois neutralisées les mesures techniques, la progression du plafond d’emp
 L’année 2017 constitue une année de transition pendant laquelle les dispositions adoptées en loi de finance initiale, et qui traduisent en fait les engagements pris dans le cadre de la loi de refondation pour la dernière année, ont effectivement été mis en œuvre. Depuis 2012, le plafond d’emplois de la mission a progressé de 53 270 ETPT soit une hausse totale de 5,5 % en cinq exercices. La consommation du plafond d’emplois n’a en revanche progressé que de 4,75 %, soit 45 635 ETPT sur la même période.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 29 -->
 
 <!-- tableau id=p029-t257 pages=29 -->
 - **Titre** : Tableau n° 10 : Évolution du plafond d’emplois depuis 2012
@@ -607,7 +581,6 @@ L’exécution est également de nouveau marquée par une sous-réalisation du p
 Ce phénomène récurrent résulterait d’après le ministère de facteurs techniques (notamment le sur-calibrage des corrections techniques effectuées au moment du passage à Chorus pour le décompte des emplois à partir des fichiers de paye, qui ne permet pas la conversion des acomptes en ETPT), et des effets frictionnels dans la gestion des emplois liés au rythme particulier imposé par l’année scolaire (décrue des ETPT l’été liée à la diminution du volume de contractuels). Concernant le léger recul du niveau de consommation en 2017, le ministère indique qu’il résulte de paramètres conjoncturels comme le report en année pleine des moindres créations d'emplois de la rentrée 2016, la montée en puissance progressive de la transformation des contrats aidés en AESH prévue à la rentrée 2017 qui s'est réalisée graduellement et une sous consommation des emplois dédiés au dispositif de l'apprentissage que ce soit le recours aux étudiants apprentis professeurs ou des apprentis "administratifs".
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Tableau n° 11 : Consommation du plafond d’emplois 2016 et 2017
 
@@ -641,7 +614,6 @@ L’exercice 2017 est néanmoins le quatrième consécutif caractérisé par une
 L’évolution du volume d’emplois réellement consommé décrite dans le paragraphe précédent résulte en grande partie de la politique du ministère incarnée par le pilotage du schéma d’emplois, qui vise à calibrer les flux entrant et sortant de personnels. Le ministère de l’éducation nationale a adopté un rythme de gestion calé pour l’essentiel sur l’année scolaire, les départs et les arrivées intervenant majoritairement au mois de septembre. De ce fait, l’évolution de la consommation du plafond d’emplois d’une année donnée N résulte aux deux-tiers de la réalisation du schéma d’emplois N-1 et pour le tiers restant de la réalisation du schéma d’emplois à la rentrée de septembre de l’année en cours.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 31 -->
 
 Le schéma d’emplois positif du ministère lui permet non seulement de remplacer l’ensemble des sorties anticipées, et notamment les départs à la retraite, mais également de créer des postes supplémentaires, conformément aux engagements pris dans le cadre de la loi d’orientation et de programmation pour la refondation de l’école de la République.
 
@@ -767,7 +739,6 @@ prévu
 23 23 0 -328 -244 -84 122 433 -311 0 0 0 -16 -155 139 -199 57 -256 40 63 -23 -159 120 -279
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 33 -->
 
 Ce sont pour l’essentiel les programmes de l’enseignement scolaire public qui expliquent ce niveau de sous réalisation : par rapport à la prévision, le nombre d’emplois créés effectivement pourvus est inférieur de 670 pour le programme 140, de 1 019 pour le programme 141.
 
@@ -780,7 +751,6 @@ La hausse des moyens votés au bénéfice de la mission est en lien avec l’obj
 La mise en œuvre des dispositions de la loi d’orientation et de programmation est déclinée dans les schémas d’emplois de la mission qui, depuis la loi de finances rectificative pour 2012, prévoient des créations nettes de postes. Le bilan de ces créations s’établit à 54 000 postes pour les exercices 2012 à 2017 (pour 2012, le bilan ne prend en compte que la LFR-2).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Tableau n° 13 : Bilan des créations d’emplois et de la réalisation des
 
@@ -810,7 +780,6 @@ Il convient de signaler que sur l’exercice 2016, les créations d’emplois in
 En matière de recrutement, sur les 54 000 postes créés entre 2012 et 2017, 46 291 ont été effectivement pourvus. Le ministère a par ailleurs produit un décompte précis du bilan des créations de postes effectuées en application de loi d’orientation et de programmation pour la refondation de l’école de la République.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 35 -->
 
 <!-- tableau id=p035-t217 pages=35 -->
 - **Titre** : Tableau n° 14 : Bilan des créations d’emplois depuis 2012
@@ -873,7 +842,6 @@ Ce bilan complet fait apparaître quelques écarts, peu significatifs toutefois,
 [^6]: 6 005 1 951 7 956
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 2.1.3 La masse salariale et la gestion des crédits de titre 2
 
@@ -909,7 +877,6 @@ Après prise en compte de l’ensemble des mouvements intervenus en cours d’an
 Entre les exercices 2016 et 2017, la masse salariale a progressé de 4,3 % soit 2,67 Md€. La progression a été de 4,5 % pour les crédits hors CAS Pensions, et de 3,8 % pour les crédits de CAS Pensions. Cette évolution très soutenue amplifie le phénomène observé entre 2015 et 2016, la masse salariale ayant progressé de 1,9 % soit 1,17 Md€ sur cette période, après une progression plus contenue sur les exercices antérieurs.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 37 -->
 
 ###### Tableau n° 16 : Évolution des crédits T2 de la mission entre 2016 et
 
@@ -949,7 +916,6 @@ Cette évolution est supérieure à celle des emplois consommés, qui n’ont pr
 Entre 2012 et 2017, la masse salariale de la mission a progressé deux fois plus vite que le nombre d’emplois : +4,8 % pour les emplois consommés et +10,2 % pour la masse salariale. Ce différentiel signale une augmentation significative du niveau de rémunération de l’emploi moyen.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Tableau n° 18 : Évolution des emplois et de la masse salariale entre
 
@@ -994,7 +960,6 @@ En réalité, l’analyse détaillée du tableau 19 de l’évolution de la mass
 Outre l’augmentation du volume des emplois rémunérés, l’évolution de la masse salariale est également affectée par celle du glissement vieillesse technicité (GVT). En 2017, le GVT solde a fait l’objet d’une nouvelle réévaluation à hauteur de 262,5 M€. Le niveau de réalisation est cette année très proche du prévisionnel, à 260,9 M€, soit un écart à la prévision de seulement 1,6 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 39 -->
 
 Mais en 2017, l’essentiel de la dynamique qui affecte la masse salariale est porté d’une part par les mesures d’ordre générale (385,6M€), qui retracent les crédits nécessaires à la prise en charge de l’augmentation de 0,6% du point d’indice, d’autre part par les mesures catégorielles, et en particulier le PPCR, qui représente 500 M€, et l’augmentation de l’ISAE qui représente 200 M€.
 
@@ -1015,7 +980,6 @@ Les crédits de titre 3 ouverts en LFI 2017 se sont élevés à 764,57 M€, en 
 L’exécution est en deçà de l’autorisation accordée en LFI, à hauteur de 65,8 M€. On constate une budgétisation en titre 3 de dépenses parfois exécutées sur d’autres titres, comme pour les dépenses liées aux grand projets informatiques pour lesquelles l’inscription en LFI s’est élevée à 55,4 M€, pour une exécution 2017 sur le titre 3 à 28,11 M€, 16,6 M€ ayant été imputés en dépenses d’investissement (titre 5).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Plus de trois quarts de ces dépenses ont été exécutées sur le programme 214 – Soutien de la politique de l’éducation, qui regroupe l’essentiel des crédits relatifs à la gestion du parc immobilier, des systèmes d’information et projets informatiques, et de l’organisation des concours et examens.
 
@@ -1056,7 +1020,6 @@ Les dépenses d’intervention se sont élevées en 2017 à 4 358,8 M€ en 2017
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 41 -->
 
 Les dépenses dites « de guichet » sont des aides et prestations versées automatiquement dès lors que les bénéficiaires répondent aux conditions d’éligibilité définies par la réglementation. Elles concernent notamment le forfait d’externat, le fonds de soutien pour le développement des activités périscolaires, les droits d’auteur et les bourses d’études. Ces dépenses ne sont pas encadrées par une norme de progression. Pour le MEN, elles se sont élevées en 2017 à 1,96 Md€, en deçà de l’autorisation donnée en LFI, à 1,99 Md€. Par rapport à l’exécution 2016, les dépenses sont en baisse de 3,6 M€ soit – 0,18 %. Les dépenses de guichet relevant du MAA se sont élevées à 479,8 M€, soit une hausse de 1,5 % depuis 2016, avec une exécution supérieure de 8,2 M€ à l’inscription en LFI.
 
@@ -1069,7 +1032,6 @@ La subvention au titre de l’assistance éducative du MEN s’établit à 1,48 
 La transformation sur cinq ans des 56 000 contrats aidés (contrat unique d’insertion ou d’accompagnement dans l’emploi, CUI-CAE) occupés par des personnels chargés de l’aide humaine en 32 000 emplois (35 h par semaine) d’AESH, annoncée le 19 mai 2016 lors de la conférence nationale du handicap est progressivement mise en œuvre. En conséquence, 8 533 ETPT d’AESH auxquels se sont ajoutés 450 ETPT (mesure nouvelle) ont été placés sous plafond d’emplois.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Tableau n° 22 : Répartition des effectifs et de la masse salariale des
 
@@ -1099,7 +1061,6 @@ Cette recommandation, reconduite et ajustée car non entièrement mise en œuvre
 La direction du budget précise toutefois que la mise sous plafond d’empois de ces personnels doit être mise en regard des réformes engagées dans l’éducation nationale sur l’autonomie des EPLE. Ce sont en effet les établissements qui, actuellement, recrutent les assistants d’éducations.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 43 -->
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
@@ -1127,7 +1088,6 @@ Les écarts observés entre la LFI et les montants constatés en exécution rés
 Les cinq opérateurs du MEN rattachés au programme 214 – Soutien de la politique de l’éducation nationale ont perçu des subventions d’un montant de 154,08 M€ en 2017, en diminution de 3,29 M€ par rapport à l’exécution 2016 (- 2 %).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le montant des subventions versées aux opérateurs de l’enseignement scolaire en gestion 2017 est inférieur de 0,92 M€ au montant prévu en LFI 2017.
 
@@ -1171,7 +1131,6 @@ Cette variation résulte de plusieurs ajustements à la hausse et à la baisse :
 La LFI 2017 présente une diminution de 38 ETPT du plafond des opérateurs inscrits au programme 214 par rapport à la LFI 2016. Cette baisse du plafond d’emplois s’explique notamment par un schéma d’emplois de – 13 ETP réparti ainsi : CNED : - 6 ETP et pour l’ONISEP : – 7 ETP.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 45 -->
 
 En outre, deux abattements techniques ont été appliqués aux plafonds d’emplois du CNED (- 10 ETP) et de réseau Canopé (- 15 ETP) au vu du nombre de postes demeurés structurellement vacants lors des exercices précédents.
 
@@ -1205,7 +1164,6 @@ Après le CEREQ en 2014 puis le CIEP en 2015, le réseau Canopé et l’ONISEP o
 Pour le CNED, la signature du contrat est prévue en 2018. Une mission sur les synergies entre opérateurs est inscrite au programme de l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR). Le report de la signature du COP a été décidé dans l’attente de la remise de ce rapport. En fonction de ses conclusions et des choix qui seront opérés par le ministère de tutelle, les objectifs et indicateurs de performance seront déclinés au sein du contrat. Les contrats d’objectifs et de performance (COP) du CEREQ et du CIEP sont arrivés à échéance. La rédaction des prochains COP est en cours d’élaboration, en lien avec ces deux opérateurs. Ces COP prévoient des points d’étape annuels présentés aux conseils d’administration.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le CBCM précise toutefois que ces points d’étape portent actuellement essentiellement sur des objectifs techniques et ne traitent que marginalement de la situation financière de l’établissement et de la soutenabilité à terme de ses finances.
 
@@ -1222,7 +1180,6 @@ Un mécanisme budgétaire particulier a été mis en place en 2015 et 2016 pour 
 [^12]: 12 Fonds de concours n°1-2-00 442. 13 Ce sont donc les rectorats qui cofinancent les actions des collectivités grâce à ces fonds.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 47 -->
 
 Les dispositions de la convention du 29 décembre 2015 entre l’Etat et la CDC relative à l’action INEE répondent au schéma de gestion des crédits PIA : principe de l’appel à projets dont le cahier des charges est approuvé par arrêté du Premier ministre, tenue d’une comitologie régulière qui intervient notamment au moment de la sélection des projets et des décisions de financement.
 
@@ -1241,7 +1198,6 @@ Les spécificités de financement et de gestion des PIA ont été critiquées pa
 [^14]: 14 Le programme d’investissements d’avenir, une démarche exceptionnelle, des dérives à corriger, rapport public thématique, Cour des comptes, décembre 2015.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### 2.7 Les dépenses fiscales
 
@@ -1265,7 +1221,6 @@ La réduction d’impôts pour frais de scolarité dans l’enseignement seconda
 (1) La réduction d'impôt pour frais de scolarité dans l'enseignement secondaire est également rattachée au programme 143 à titre subsidiaire, Le montant rattaché à chaque programme n'est pas connu
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 49 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -1290,7 +1245,6 @@ Le PAP 2017 décline dans sa présentation stratégique les priorités issues no
 La présentation stratégique du PAP 2018 précise l’inflexion de la politique suivie. Elle renforce le caractère prioritaire du premier degré, insistant sur le premier objectif de la mission consistant à conduire 100 % des élèves à la réussite.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les objectifs présentés comme étant « les plus représentatifs » de la mission, « conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire » et « conduire le maximum de jeunes aux niveaux de compétences attendues en fin de formation initiale et à l’obtention des diplômes correspondants » auxquels s’ajoutera à partir de 2018 « favoriser la poursuite d’études des jeunes à l’issue de la scolarité secondaire », pourraient traduire de façon plus explicite les grands objectifs assignés à l’enseignement scolaire français15 : amener chaque élève à la maîtrise des connaissances et compétences du socle commun à l’issue de la scolarité obligatoire, diviser par deux la proportion des élèves qui sortent du système scolaire sans qualification, réduire les inégalité, réaffirmer les objectifs de conduire plus de 80 % d'une classe d'âge au baccalauréat et 50 % d'une classe d'âge à un diplôme de l'enseignement supérieur
 
@@ -1311,7 +1265,6 @@ Face aux priorités affichées, les indicateurs du niveau mission illustrent ég
 [^15]: 15 Loi n° 2005-380 du 23 avril 2005 d’orientation et de programme pour l’avenir de l’école et loi n° 2013-595 du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République et annexes.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 51 -->
 
 Sur les cinq indicateurs représentatifs de la mission publiés au PAP 2017, deux ne sont pas renseignés (maîtrise du socle commun en fin de sixième, public, privé, qui constitue pourtant une priorité affichée) et un l’est de façon incomplète (MEC.2.3). Ceci nuit à la qualité de la présentation stratégique de la mission.
 
@@ -1326,7 +1279,6 @@ Dans la présentation stratégique du PAP 2016, l’analyse de l’évolution de
 [^16]: 16 Décret n° 2015-372 du 31-3-2015 - J.O. du 2-4-2015
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’utilisation des indicateurs relatifs au socle commun dans le cadre du pilotage opérationnel de la mission reste limitée. Leur calcul est prévu sur échantillon, décliné par académie avec des résultats en éducation prioritaire et hors éducation prioritaire, public et privé. Il n’y a pas de déclinaison prévue aux niveaux département, circonscription, école ou collège pour les dialogues de gestion. C’est pourtant sur ces niveaux opérationnels que l’analyse annuelle des résultats serait le plus utile.
 
@@ -1341,7 +1293,6 @@ Des efforts notables ont été réalisés depuis le PAP 2014. Le nombre d’indi
 [^17]: 17 A périmètre identique, le programme 408 « internats de la réussite » ayant été depuis supprimé.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 53 -->
 
 <!-- tableau id=p053-t194 pages=53 -->
 - **Titre** : Tableau n° 29 : Récapitulatif du nombre d’objectifs et d’indicateurs
@@ -1370,7 +1321,6 @@ Les indicateurs permettant d’apprécier l’efficience sont par ailleurs trop 
 [^18]: 18 Cour des comptes, Rapport public thématique : Le coût du lycée. La Documentation française, septembre 2015, 133 p., ; La situation et les perspectives des finances publiques – juin 2017 disponibles sur - www.ccomptes.fr - 19 Repères et références statistiques. Publication annuelle de la DEPP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Seul le programme 143 comporte un indicateur « Coût unitaire de formation par élève pour l’état » ayant fait l’objet d’une recommandation qui peut être reconduite.
 
@@ -1387,7 +1337,6 @@ Le dialogue de gestion et de performance n’est organisé pour l’enseignement
 Des résultats éloignés de la cible donnent lieu à une analyse croisée entre l’académie et l’administration centrale et peuvent déboucher sur des préconisations dont la mise en œuvre sera mesurée lors du dialogue de l’année suivante. Ces préconisations sont formulées en termes d’objectifs opérationnels mobilisant des leviers tels que la formation continue des enseignants, la valorisation des acquis de la recherche, le redéploiement de la carte des formations, la lutte contre le décrochage scolaire. Ce dialogue est aussi l’occasion de repérer les bonnes pratiques et les modalités de gestion les plus efficientes.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 55 -->
 
 Cette organisation du dialogue stratégique de gestion et de performance gagnerait à s’appuyer davantage sur les priorités de la mission. Sur les cinq indicateurs du niveau mission du PAP 2017, seuls les indicateurs « taux d’accès au DNB » et « Taux d’accès au bac » comportent une déclinaison académique exhaustive en 2017.
 
@@ -1400,14 +1349,12 @@ Le premier degré, d’une façon générale, dispose pour le moment de très pe
 Dans ce contexte d’évolution, il est d’autant plus regrettable que les indicateurs LOLF sur la maîtrise du socle commun ne soient pas annuellement calculés puis déclinés aux niveaux opérationnels. Le ministère a commencé à développer à la rentrée 2017 des évaluations standardisées informatisées en français et mathématiques à l’entrée en classe de 6e. Par ailleurs, le nouveau livret scolaire unique numérique, (LSUN), mis en œuvre à la rentrée 2016, va permettre de nouvelles remontées sur l’évaluation des connaissances et compétences du socle commun en fin de CE2, 6e et 3e. L’utilisation de tels outils pourrait contribuer à améliorer l’évaluation de la maîtrise du socle commun, la diffusion et l’analyse des résultats des élèves.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Bien que des efforts de lisibilité du dispositif aient été réalisés, la démarche de performance relative à la mission Enseignement scolaire reste encore marquée par des insuffisances tenant à une évaluation trop partielle, faisant obstacle à un pilotage effectif du système éducatif par la performance.
 
 Recommandation n°6  - nouvelle :  renseigner annuellement les indicateurs LOLF, en particulier ceux relatifs à l’objectif prioritaire d’atteinte par les élèves des connaissances et compétences du socle commun ; les décliner à tous les niveaux opérationnels pour les dialogues de gestion.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 57 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1430,14 +1377,12 @@ Recommandation n°3 : achever le processus de conclusion des contrats d’object
 Recommandation n°4 – nouvelle : introduire dès la prochaine loi de finances des indicateurs de coût par élève aux différents niveaux de formation dans les programmes et dès la présentation stratégique de la mission.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Recommandation n°5 (MAA) : afin d’en garantir la représentativité, calculer les indicateurs 2.1 (coût unitaire de formation par élève) et 2.2 (pourcentage de structures pédagogiques comportant 10 élèves et moins) en intégrant les données correspondant à l’ensemble des élèves et des établissements, quel qu’en soit le statut, public comme privé, en adaptant les modalités de calcul et en déclinant l’indicateur par filière de formation.
 
 Recommandation n°6  - nouvelle :  renseigner annuellement les indicateurs LOLF, en particulier ceux relatifs à l’objectif prioritaire d’atteinte par les élèves des connaissances et compétences du socle commun ; les décliner à tous les niveaux opérationnels pour les dialogues de gestion.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ENSEIGNEMENT SCOLAIRE 59 -->
 
 <!-- tableau id=p059-t203 pages=59 -->
 - **Titre** : Annexe n° 1 : Mouvements administratifs en gestion
@@ -1467,7 +1412,6 @@ Recommandation n°6  - nouvelle :  renseigner annuellement les indicateurs LOLF,
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- tableau id=p060-t176 pages=60 -->
 | Décret n° 2017- |  | transfert en provenance du programme 123 Conditions de vie outre-mer de la mission Outre- |  |  |  |

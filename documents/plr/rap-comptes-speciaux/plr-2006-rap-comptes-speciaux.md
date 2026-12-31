@@ -222,7 +222,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATIONS Comptes spéciaux 11 -->
 
 ## RÉCAPITULATIONS
 
@@ -253,7 +252,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 COMPTES D’AFFECTATION SPÉCIALE Comptes spéciaux 13 -->
 
 ## COMPTES D’AFFECTATION SPÉCIALE
 
@@ -281,7 +279,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 (+ : excédent ;   - : charge)
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE Comptes spéciaux 15 -->
 
 ## CINÉMA, AUDIOVISUEL ET EXPRESSION RADIOPHONIQUE LOCALE
 
@@ -316,7 +313,6 @@ Objet : Ce compte d’affectation spéciale est composé de trois sections :
 - en dépenses : les subventions octroyées par le Fonds de soutien à l’expression radiophonique (FSER), au titre du programme « Soutien à l’expression radiophonique locale ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Cinéma, audiovisuel et expression radiophonique locale ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -361,7 +357,6 @@ Objet : Ce compte d’affectation spéciale est composé de trois sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Cinéma, audiovisuel et expression radiophonique locale 17 -->
 
 <!-- tableau id=p017-t233 pages=17 -->
 - **Titre** : RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -392,14 +387,12 @@ Objet : Ce compte d’affectation spéciale est composé de trois sections :
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre des sections n°s 1 et 2 : Ligne n° 01 : Le niveau de la taxe additionnelle au prix des places dans les salles de spectacles cinématographiques est essentiellement lié à la fréquentation des salles de cinéma et à la valeur du prix moyen des places de cinéma. En 2006, la fréquentation des salles cinématographiques a été supérieure de près de 2 % à la fréquentation prévue en loi de finances. Par ailleurs, le prix moyen du billet de cinéma observé en 2006 a été supérieur de 3 % par rapport au prix moyen prévu. Cet écart est largement dépendant des politiques tarifaires menées par les exploitants de salles de cinéma plus que d’une progression constante et régulière observée des prix de ce secteur.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Cinéma, audiovisuel et expression radiophonique locale ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 Lignes n°s 06 et 10 : Le marché de la vidéo a enregistré en 2006 une réduction de son chiffre d’affaires qui se poursuit en 2007. L’écart entre prévision et réalisation tient essentiellement au retournement du marché intervenu à l’été 2006 qui a enregistré une diminution de près de 7 % du produit des ventes et locations de vidéogrammes par rapport à 2005, alors que les prévisions de la loi de finances intégraient une progression des ressources par rapport à l’exercice précédent. Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 3 : Lignes n°s 14 et 15 : Les recettes de la section sont constituées du produit de la taxe sur les recettes publicitaires de la radio et de la télévision prévue à l’article 302 bis KD du code général des impôts (ligne 14), et des recettes diverses liées aux régularisations, paiements tardifs, ou demandes de remboursement (ligne 15).
 
 Les recettes constatées (25,4 millions €) ont été supérieures de 1,7 million € à celles prévues en loi de finances initiale. Les raisons de cet écart tiennent à la nature de ces recettes qui dépendent de l’évolution du marché publicitaire de la télévision et de la radio, positive en 2006. La modification du barème de perception de la taxe susmentionnée, intervenue au 1er janvier 2005, avait déjà donné lieu à une augmentation importante des recettes en 2005 (24,1 millions €, soit + 1,7 million € par rapport à 2004). Cette tendance s’est poursuivie en 2006.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Cinéma, audiovisuel et expression radiophonique locale 19 -->
 
 <!-- tableau id=p019-t233 pages=19 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -425,7 +418,6 @@ Les recettes constatées (25,4 millions €) ont été supérieures de 1,7 milli
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Cinéma, audiovisuel et expression radiophonique locale ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p020-t233 pages=20 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -447,7 +439,6 @@ Les recettes constatées (25,4 millions €) ont été supérieures de 1,7 milli
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 Industries cinématographiques Programme n° 711 23 -->
 
 ## PROGRAMME 711 : INDUSTRIES CINÉMATOGRAPHIQUES
 
@@ -460,7 +451,6 @@ Les recettes constatées (25,4 millions €) ont été supérieures de 1,7 milli
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Industries cinématographiques Programme n° 711 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -497,7 +487,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 - celui relatif à l’activité propre du CNC, qui enregistre notamment en recettes les ressources provenant de cette section du CAS et en dépenses les soutiens relatifs aux aides automatiques et sélectives, qu’il finance et gère.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 711 Industries cinématographiques 25 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -526,7 +515,6 @@ soutenus
 - INDICATEUR 5.1 : Part de marché des films français édités sur support vidéo - INDICATEUR 5.2 : Recettes générées par les films vidéo rapportées aux recettes en salle générées par les mêmes films, et comparaison avec les films américains - INDICATEUR 5.3 : Chiffre d’affaires généré par les vidéogrammes ayant bénéficié du soutien sélectif, rapporté à la dotation budgétaire
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -573,7 +561,6 @@ soutenus
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 27 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -602,7 +589,6 @@ soutenus
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -631,7 +617,6 @@ soutenus
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 711 Industries cinématographiques 29 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -652,7 +637,6 @@ soutenus
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Industries cinématographiques Programme n° 711 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -677,7 +661,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 711 Industries cinématographiques 31 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -704,7 +687,6 @@ Action n°03 (31,18%)
 Action n°04 (4,64%)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Industries cinématographiques Programme n° 711 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -741,7 +723,6 @@ ACTION n° 03 : Diffusion
 ACTION n° 04 : Fonction support
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 33 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -784,7 +765,6 @@ Source des données : CNC : Direction des affaires européennes et international
 Source des données : CNC : Direction des affaires européennes et internationales. N1/N2 où N1 : nombre de films français sélectionnés et N2 : nombre total de films sélectionnés Commentaires techniques : les festivals internationaux retenus sont : Cannes, Berlin, Venise, Locarno, Toronto, San Sebastian. Seules les sélections officielles des festivals sont prises en compte (pour Toronto, il s’agit de la sélection « Vision »).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p034-t184 pages=34 -->
 - **Titre** : INDICATEUR 1.4 : Part du chiffre d’affaires du cinéma français réalisée à l’étranger
@@ -807,7 +787,6 @@ En ce qui concerne le succès du cinéma français à l’étranger, il faut sou
 Ainsi, en 2006, 298 films sont montrés en salle à l’étranger (pour rappel : la fourchette prévisionnelle était de 300-330) et la part des films français parmi les films montrés dans les principaux festivals internationaux est de 19,5 % (pour rappel : la prévision était de 19-21 %).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 35 -->
 
 ## OBJECTIF n° 2 : Oeuvrer à la qualité et à la diversité de la création cinématographique (du point de vue du citoyen et du contribuable)
 
@@ -845,7 +824,6 @@ Source des données : CNC : Direction du cinéma, Service des aides sélectives 
 Commentaire technique : indicateur abandonné en 2007.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p036-t196 pages=36 -->
 - **Titre** : INDICATEUR 2.4 : Part des films d’animation, documentaires ou expérimentaux parmi les films de court métrage soutenus
@@ -875,7 +853,6 @@ Concernant le court métrage, l’objectif de diversification des films de ce se
 Dans un contexte globalement favorable, les aides et le soutien à la création doivent permettre de soutenir la diversité. Cet objectif se traduit par le maintien en 2006 de la part de ces financements et une priorité à ces actions.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 37 -->
 
 ## OBJECTIF n° 3 : Contribuer à une répartition de l’offre cinématographique équilibrée sur l’ensemble du territoire (du point de vue du citoyen et du contribuable)
 
@@ -917,7 +894,6 @@ Source des données : CNC : Direction du cinéma / Service de l’exploitation. 
 Source des données : CNC : Service des études, des statistiques et de la prospective ; Agence de développement régional pour le cinéma (ARDC).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Commentaire technique : cet indicateur évalue l’impact de l’aide du CNC à l’ADRC pour le dispositif « petites villes » (villes dont le nombre d’entrées annuelles est inférieur à 35 000). Il mesure le nombre d’entrées générées par un euro de subvention au budget de tirage de copies. Le coefficient P permet de pondérer le résultat obtenu par les effets de l’évolution de la fréquentation globale ; P = fréquentation de l’année de référence (2001) / fréquentation de l’année n. Cet indicateur repose sur des informations issues du rapport d’activité de l’association ADRC. Le rapport d’activité de 2006 ne sera disponible qu’en mai 2007. L’indicateur a été supprimé au PLF 2007. ANALYSE DES RÉSULTATS
 
@@ -940,7 +916,6 @@ Ce mouvement devrait se poursuivre dans les prochaines années, étant donné qu
 Enfin, concernant l’évaluation de l’action entreprise par l’Agence de développement régional du cinéma (ADRC), dans les « petites villes » pour la distribution, les données ne sont pas disponibles. Par ailleurs l’indicateur a été supprimé car il existait un biais difficile à corriger (quasi impossibilité d’isoler l’effet de substitution entre une copie ADRC et une copie commerciale).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 39 -->
 
 ## OBJECTIF n° 4 : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales (du point de vue du citoyen et du contribuable)
 
@@ -972,7 +947,6 @@ Source des données : CNC : Direction de la création, des territoires et des pu
 Source des données : CNC : Service des études, des statistiques et de la prospective : dossier « Les coûts de production des films en 2006 », mars 2007. Commentaires techniques : sont prises en compte les dépenses techniques au sens strict, c’est-à-dire hors salaires des techniciens de la production. Il s’agit des postes suivants : décors et costumes, transports, défraiements, régie, moyens techniques, pellicules-laboratoires. Le mode de calcul des deux sous-indicateurs a été modifié par rapport au PAP 2006 ; les valeurs historiques, prévisionnelles et cibles ont été ajustées en conséquence ; la prévision faite au titre du PAP 2006 n’est donc plus pertinente. Le changement de périmètre enregistré est le suivant : il s’agit de prendre en compte ces dépenses pour les films d’initiative française ayant reçu un agrément de production entre le 1er janvier et le 31 décembre 2006 de fiction, ainsi que celles des documentaires et des films d’animation. N1/N2 : où N1 = dépenses techniques en France engendrées par les films français de fiction, les documentaires et les films d’animation et où N2 = les dépenses techniques totales engendrées par ces mêmes films L’indicateur a été supprimé au PLF 2007.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -995,7 +969,6 @@ Concernant la part des dépenses techniques effectuées en France sur les dépen
 Concernant la dégradation du ratio entre le réalisé 2006 et le réalisé 2005, l’explication tient au fait qu’en 2006, les dépenses éligibles au crédit d’impôt ont été élargies aux dépenses artistiques. Or, les dépenses éligibles ne peuvent représenter plus de 80 % du budget de production. Par conséquent, les producteurs, en introduisant dans le calcul du crédit d’impôt des dépenses artistiques à l’intérieur d’un plafond global de 80 % du budget de production, ont réduit la part relative des dépenses techniques, d’où un ratio qui passe de 78,1 % en 2005 à 74,1 % en 2006. Les comparaisons seront réalisées sur la totalité des dépenses afin d’apprécier l’effet du crédit d’impôt sur la « relocalisation » des tournages.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 711 Industries cinématographiques 41 -->
 
 ## OBJECTIF n° 5 : Accompagner la montée en puissance de l’édition vidéographique dans l’économie du cinéma et favoriser la diffusion du film vidéo français (du point de vue du citoyen)
 
@@ -1031,7 +1004,6 @@ Source des données : CNC : Service des études, des statistiques et de la prosp
 Source des données : CNC : Direction du multimédia et des industries techniques. Commentaires techniques : cet indicateur n’a pas été renseigné lors du PLF 2006 et a été supprimé en PLF 2007. Il se construit à travers une enquête effectuée auprès de plus de 100 éditeurs, afin d’obtenir le chiffre d’affaires généré par les vidéogrammes aidés, différent du chiffre d’affaires total généré par la vente des vidéogrammes. Par ailleurs, la fiabilité de cet indicateur et la pérennité de son périmètre dépend de taux de retour des éditeurs sollicités.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Industries cinématographiques Programme n° 711 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -1046,7 +1018,6 @@ En ce qui concerne les deux autres indicateurs :
 - le chiffre d’affaires généré par les vidéogrammes ayant bénéficié du soutien sélectif, rapporté à la dotation budgétaire (indicateur qui n’a jamais été renseigné et qui a été supprimé au PLF 2007) : un effet de levier est constaté dans le secteur pour les œuvres aidées par le dispositif des aides sélectives.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 43 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1088,7 +1059,6 @@ En ce qui concerne les deux autres indicateurs :
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p044-t170 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1147,7 +1117,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 45 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1187,7 +1156,6 @@ Ces dépenses correspondent aux soutiens suivants :
 S’agissant du niveau des droits générés en 2006, mobilisables sur une durée de 5 ans, celui-ci a été proche de 72,9 millions € (la part de marché du film français en 2006 a été de 45 % pour un niveau de fréquentation de 188 millions d’entrées). Le montant des droits générés au profit des producteurs résulte de l’application d’un barème dégressif, qui fait correspondre au produit des taxes collectées sur les différents supports de diffusion des films le montant des aides générées, et de différentes hypothèses économiques : niveau des recettes des films français en salles, répartition des films suivant les tranches d’entrées du barème (qui est dégressif), montant des ventes de films français aux télévisions et montant des ventes de vidéogrammes de films français ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 2°/  Les soutiens « sélectifs » (68,2 millions € d’engagements en 2006) sont attribués aux œuvres au cas par cas, après avis consultatif de commissions composées de professionnels du secteur, qu’il s’agisse d’œuvres de long métrage (avance sur recettes, par exemple) ou de court métrage, ainsi qu’aux industries techniques. Ils regroupent notamment les dispositifs suivants :
 
@@ -1229,7 +1197,6 @@ S’agissant du niveau des droits générés en 2006, mobilisables sur une duré
 Est présentée ci-dessus la consommation des crédits au titre du compte d’affectation spéciale, représentant les subventions attribuées au Centre National de la Cinématographie au titre de l’exercice 2006.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 47 -->
 
 Est présentée, ci-dessous, la consommation des crédits au titre du budget propre du CNC en tant qu’opérateur principal. Dans ce cas, cette consommation retrace le niveau des aides réellement attribuées par l’opérateur au titre de son activité en 2006. Les écarts constatés entre le montant de consommation sur le compte d’affectation spéciale et le niveau des soutiens attribués par le CNC, sont liés au rythme de réinvestissement du soutien automatique généré, au rythme d’attribution des aides sélectives, et aux délais de paiement de ces aides.
 
@@ -1269,7 +1236,6 @@ Ces crédits sont destinés :
 3°/  au soutien financier à des organismes en charge de la promotion du cinéma en France et du cinéma français à l’étranger (16,7 millions € d’engagements en 2006). Le CNC apporte notamment un soutien financier substantiel à l’association du Festival international du Film de Cannes en raison de la contribution essentielle de cette manifestation au rayonnement du cinéma français et du cinéma mondial. En fonction des prévisions budgétaires de l’association, le montant de cette subvention est arrêté au regard du montant des autres subventions publiques (collectivités territoriales, pour l’essentiel) et des prévisions de recettes propres, en particulier de mécénat et de parrainage. L’équilibre recherché entre financements publics et privés garantit la solidité de la structure financière de l’association et conforte la dimension culturelle de la manifestation. Le CNC soutient également des sélections parallèles durant le Festival de Cannes : Quinzaine des Réalisateurs et Semaine de la critique. Au total, une enveloppe de 3,9 millions € avait été inscrite à ce titre pour 2006, ce qui correspond également à l’exécuté 2006. Le CNC finance également une part importante du budget de l’association UNIFRANCE Film International, structure chargée de la promotion du cinéma français dans le monde. Les autres ressources de l’association proviennent des recettes de fonctionnement et d’une subvention du ministère des affaires étrangères. Les crédits inscrits en loi de finances pour cette intervention s’élevaient à 7,3 millions €. Le montant de la subvention effectivement réalisée s’élève à 6,9 millions €.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Industries cinématographiques Programme n° 711 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p048-t186 pages=48 -->
 - **Titre** : ACTION n° 03 : Diffusion
@@ -1317,7 +1283,6 @@ Le soutien du secteur de l’exploitation et de l’édition vidéographique op�
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 711 Industries cinématographiques 49 -->
 
 <!-- tableau id=p049-t199 pages=49 -->
 - **Titre** : ACTION n° 04 : Fonction support
@@ -1341,7 +1306,6 @@ Le soutien du secteur de l’exploitation et de l’édition vidéographique op�
 Les crédits de fonctionnement courant couvrent les charges de gestion relatives au soutien des industries cinématographiques et audiovisuelles. Ils concourent notamment à la couverture des besoins en matériels et fournitures de bureau et des dépenses de télécommunications et d’informatique.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 Industries audiovisuelles Programme n° 712 51 -->
 
 ## PROGRAMME 712 : INDUSTRIES AUDIOVISUELLES
 
@@ -1354,7 +1318,6 @@ Les crédits de fonctionnement courant couvrent les charges de gestion relatives
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Industries audiovisuelles Programme n° 712 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1385,7 +1348,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 - celui relatif à l’activité propre du CNC, qui enregistre notamment en recettes les ressources provenant de cette section du CAS et en dépenses les soutiens relatifs aux aides automatiques et sélectives, qu’il finance et gère.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 712 Industries audiovisuelles 53 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1402,7 +1364,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 - INDICATEUR 3.1 : Impact d’un euro versé par le CNC aux fonds régionaux sur le soutien des collectivités territoriales en faveur des programmes audiovisuels - INDICATEUR 3.2 : Dépenses techniques effectuées en France rapportées au total des dépenses techniques relatives aux oeuvres de fiction audiovisuelle
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1445,7 +1406,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 55 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1474,7 +1434,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p056-t237 pages=56 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1503,7 +1462,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 712 Industries audiovisuelles 57 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1516,7 +1474,6 @@ Opérateur principal, le CNC assure directement la mission de soutien à l’ind
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Industries audiovisuelles Programme n° 712 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1548,7 +1505,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 712 Industries audiovisuelles 59 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1575,7 +1531,6 @@ Action n°03 (0,70%)
 Action n°04 (4,80%)
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Industries audiovisuelles Programme n° 712 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1594,7 +1549,6 @@ ACTION n° 03 : Soutien aux industries techniques
 ACTION n° 04 : Fonction support
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 61 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1627,7 +1581,6 @@ En 2006, la part du soutien automatique notifié aux 10 premières sociétés es
 Concernant le chiffre d’affaires à l’export des industries françaises de programme, les informations communiquées par TVFI témoignent, à ce stade, du succès croissant des programmes français à l’étranger malgré le changement du mode de calcul du chiffre d’affaires à l’export des programmes. En effet, en prenant en compte cette nouvelle méthode de calcul (hors coproductions), le réalisé 2004 s’élève à 146,8 millions €, pour un réalisé 2005 de 150,8 millions €, soit une croissance de 2,7 %.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Industries audiovisuelles Programme n° 712 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Enrichir l’offre de programmes et soutenir l’innovation audiovisuelle (du point de vue du citoyen et du contribuable)
 
@@ -1660,7 +1613,6 @@ Concernant le premier indicateur, il est en cours de construction et sera dispon
 L’objectif de modifier la répartition des genres dans le financement de la production audiovisuelle aidée a été atteint en 2006, notamment dans le domaine de l’animation. Ces actions sont conduites en prenant en compte à la fois la progression des devis et l’amélioration du financement des diffuseurs. Pour le documentaire, on enregistre en 2006 une progression de 6,8 % de cette source de financement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 712 Industries audiovisuelles 63 -->
 
 ## OBJECTIF n° 3 : Favoriser l’attractivité du territoire national et l’implication des collectivités territoriales (du point de vue du citoyen et du contribuable)
 
@@ -1697,7 +1649,6 @@ Concernant l’effet de levier sur les collectivités territoriales d’un euro 
 Concernant la part des dépenses techniques effectuées en France sur les dépenses techniques totales des œuvres audiovisuelles de fiction, l’objectif a été atteint et dépassé.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1739,7 +1690,6 @@ Concernant la part des dépenses techniques effectuées en France sur les dépen
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 65 -->
 
 <!-- tableau id=p065-t170 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1798,7 +1748,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1838,7 +1787,6 @@ Les aides aux producteurs et créateurs d’œuvres audiovisuelles sont de trois
 - aides sélectives spécifiques (13,1 millions € d’engagements en 2006) : soit l’ensemble des aides « en amont » de la production comme les aides à la préparation, les aides aux pilotes, etc.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 67 -->
 
 <!-- tableau id=p067-t186 pages=67 -->
 - **Titre** : ACTION n° 02 : Promotion et vente de programmes audiovisuels en France et sur les marchés étrangers
@@ -1884,7 +1832,6 @@ Cette action est composée exclusivement d’aides sélectives de deux types :
 ## - les soutiens sélectifs à l’exportation (1,3 million € d’engagements en 2006).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Industries audiovisuelles Programme n° 712 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p068-t186 pages=68 -->
 - **Titre** : ACTION n° 03 : Soutien aux industries techniques
@@ -1924,7 +1871,6 @@ La totalité des crédits concernés sont des crédits d’intervention destiné
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 712 Industries audiovisuelles 69 -->
 
 <!-- tableau id=p069-t186 pages=69 -->
 - **Titre** : ACTION n° 04 : Fonction support
@@ -1948,7 +1894,6 @@ La totalité des crédits concernés sont des crédits d’intervention destiné
 Les crédits de fonctionnement courant de l’action couvrent les charges de gestion relatives aux deux programmes du compte pilotés par le CNC. Ils concourent notamment à la couverture des dépenses de fonctionnement courant : matériels et fournitures de bureau, dépenses de télécommunications et d’informatique, etc.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2006 Soutien à l’expression radiophonique locale Programme n° 713 71 -->
 
 ## PROGRAMME 713 : SOUTIEN À L’EXPRESSION RADIOPHONIQUE LOCALE
 
@@ -1960,7 +1905,6 @@ Les crédits de fonctionnement courant de l’action couvrent les charges de ges
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Soutien à l’expression radiophonique locale Programme n° 713 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1991,7 +1935,6 @@ Cette année a été notamment marquée :
 L’avenir du fonds sera marqué par la mise en œuvre de la réforme, dont les objectifs sont d’améliorer son fonctionnement et d’optimiser son utilisation, tout en maintenant l’équilibre général du système. La gestion du fonds sera améliorée grâce à des ajustements techniques de nature à simplifier l’instruction des dossiers de demande et le versement des subventions.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 713 Soutien à l’expression radiophonique locale 73 -->
 
 Dans ce cadre, le nouveau décret prévoit que les services de radio pourront se voir accorder trois subventions à caractère automatique (subvention d’installation, subvention d’exploitation et subvention d’équipement) ainsi qu’une subvention à caractère sélectif (subvention sélective à l’action radiophonique). Cette nouvelle subvention, qui succède à la majoration de la subvention de fonctionnement a pour principal objectif d’inciter les radios à s’engager dans des domaines particulièrement essentiels pour l’intérêt général.
 
@@ -2008,7 +1951,6 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 - Indicateur n°1 : Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2047,7 +1989,6 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2006 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 75 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2072,7 +2013,6 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Soutien à l’expression radiophonique locale Programme n° 713 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p076-t237 pages=76 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2102,7 +2042,6 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2006 Soutien à l’expression radiophonique locale CRÉDITS DU PROGRAMME Programme n° 713 77 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2124,7 +2063,6 @@ En 2006, le projet annuel de performances de ce programme ne comportait ni objec
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Soutien à l’expression radiophonique locale Programme n° 713 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2145,7 +2083,6 @@ Action n°01 (99,90%)
 Action n°02 (0,10%)
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 713 Soutien à l’expression radiophonique locale 79 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2170,7 +2107,6 @@ ACTION n° 01 : Soutien à l’expression radiophonique locale
 ACTION n° 02 : Fonction support
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2208,7 +2144,6 @@ ACTION n° 02 : Fonction support
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 81 -->
 
 <!-- tableau id=p081-t170 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2267,7 +2202,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2308,7 +2242,6 @@ L’origine des recettes des radios est très variable :
 \2.  Les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par le CNASEA (principal bailleur public après le FSER), du Fonds d’action et de soutien pour l’intégration et la lutte contre les discriminations (FASILD, qui a été intégré, le 31 mars 2006, à l’ACSÉ [Agence nationale pour la cohérence nationale et l’égalité des chances]), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. La part des dons des communautés ou institutions religieuses est parfois considérable pour les radios confessionnelles.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 713 Soutien à l’expression radiophonique locale 83 -->
 
 Le montant des crédits consommés en 2006 en autorisations d’engagement et en crédits de paiement sur le programme « Soutien à l’expression radiophonique locale » (25,9 millions €) correspond à la somme des crédits consommés au titre :
 
@@ -2350,12 +2283,10 @@ Les engagements du FSER pris au titre de l’année 2006 (24,9 millions €) pre
 L’arrêté du 22 décembre 2004, applicable en 2006, a fixé à 0,4 % du produit net de la taxe sur la publicité diffusée par voie de radiodiffusion sonore et de télévision prévue à l’article 302 bis KD du code général des impôts le montant des frais de fonctionnement attachés à l’intervention du FSER. Précédemment, ce taux s’élevait à 2 % du produit net de la taxe, dont 1,6 % était affecté à l’Institut national de l’audiovisuel au titre de la gestion du FSER, et 0,4 % à la prise en charge des frais de fonctionnement de la commission. En 2006, ces frais s’élèvent à 25 066 €, contre 95 000 € prévus en loi de finances initiale.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Soutien à l’expression radiophonique locale Programme n° 713 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 Les frais de déplacement des membres de la commission qui donne un avis sur les demandes d’aides instruites par les services de la Direction du développement des médias sont pris en charge par le FSER. Cette commission comprend onze membres, qui viennent siéger deux fois par mois, d’avril à janvier. Parmi eux, quatre représentants des radios associatives viennent de province ; leurs frais de déplacement et de séjour sont pris en charge, sur justificatif, selon le droit commun des remboursements de frais dans l’administration. Par ailleurs, les dépenses de fonctionnement peuvent couvrir des frais d’études ou de fournitures courantes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2006 CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE Comptes spéciaux 85 -->
 
 ## CONTRÔLE ET SANCTION AUTOMATISÉS DES INFRACTIONS AU CODE DE LA ROUTE
 
@@ -2366,7 +2297,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 - en dépenses : les coûts relatifs à la conception, à l’entretien, à la maintenance, à l’exploitation et au développement de systèmes automatiques de contrôle et sanction, y compris les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire et des lettres relatives à la restitution de points y afférents, ainsi que les dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Contrôle et sanction automatisés des infractions au code de la route ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -2401,7 +2331,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Contrôle et sanction automatisés des infractions au code de la route 87 -->
 
 <!-- tableau id=p087-t233 pages=87 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -2414,7 +2343,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Contrôle et sanction automatisés des infractions au code de la route ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p088-t233 pages=88 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -2429,7 +2357,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Contrôle et sanction automatisés des infractions au code de la route 89 -->
 
 <!-- tableau id=p089-t233 pages=89 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -2445,7 +2372,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2006 Programme n° 751 Radars 91 -->
 
 ## PROGRAMME 751 : RADARS
 
@@ -2458,7 +2384,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2471,7 +2396,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circulation routières le 22 novembre 2006, succédant ainsi à M. Rémy HEITZ. La réduction remarquable du nombre de morts sur les routes (près de 40 % en quatre ans) et, d'une manière générale, les progrès en matière de sécurité routière représentent une avancée considérable. Ces résultats s’expliquent essentiellement par la baisse des vitesses moyennes (– 1,2 % au cours des huit premiers mois) et par la stagnation du trafic. Le respect des limitations de vitesse a grandement contribué à la réduction de l’accidentalité. En effet, la réduction du nombre d’accidents et de victimes depuis le 18 décembre 2002 est imputable à hauteur de 75 % à la baisse des vitesses. Avant la mise en place des radars du contrôle automatisé, la tendance générale au cours des dernières années était à une légère diminution de la part des conducteurs roulant en excès de vitesse. L’installation des radars automatiques provoque une rupture de cette tendance sur l’ensemble du territoire. La rupture de tendance est fortement marquée, en particulier au niveau du radar. Mais si les usagers adaptent très rapidement leurs vitesses, il a été constaté que celles-ci restent stables par la suite. La mise en place d'un radar automatique engendre une importante diminution locale des vitesses, qui touche également, mais de manière moindre, le sens de circulation opposé au contrôle. Au troisième quadrimestre 2006, les taux de dépassement de plus de 10 km/h des vitesses limites pour les conducteurs de voitures de tourisme et de poids lourds ont légèrement augmenté par rapport au quadrimestre précédent et retrouvent le niveau du début d’année. C’est sur les routes nationales à 2 x 2 voies et les routes départementales que la vitesse s’est légèrement accrue en fin d’année. Le taux des motos est en progrès, mais toujours nettement au-dessus de celui des autres catégories d’usagers. La proportion des grands excès de vitesse, et notamment celle des très grands excès > à 40 km/h au-delà de la vitesse limite autorisée, est également en augmentation fin 2006. En ce qui concerne l’activité de contrôle, on note au cours de ce dernier quadrimestre une baisse, résultant de problèmes techniques, du nombre de contraventions enregistrées. En dépit de cette remontée des vitesses qui explique en partie les mauvais résultats en termes d’accidents de ces derniers mois, le bilan des vitesses de l’année 2006 reste globalement positif puisque la vitesse moyenne est en retrait de  1,1 % par rapport à 2005. L’impact de contrôles automatiques sur les vitesses entraînant une forte diminution des personnes tuées ou blessées permet d’envisager une extension de ces contrôles dans d’autres domaines : contrôles des inter-distances dans les tunnels, des stationnements, du respect des feux rouges.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 751 Radars 93 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2480,7 +2404,6 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 - INDICATEUR 1.1 : Évolution des vitesses moyennes - INDICATEUR 1.2 : Pourcentage d’avis de contravention envoyés par rapport au nombre d’infractions relevées par les flashs des radars - INDICATEUR 1.3 : Coût moyen de la gestion d’un radar
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2515,7 +2438,6 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 751 Radars 95 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -2540,7 +2462,6 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Radars Programme n° 751 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p096-t237 pages=96 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2574,7 +2495,6 @@ Madame Cécile PETIT a été nommée Directrice de la sécurité et de la circul
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 751 Radars 97 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2595,7 +2515,6 @@ Action n°01 (100,00%)
 Action n°02 (0,00%)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Radars Programme n° 751 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2627,7 +2546,6 @@ ACTION n° 01 : Radars
 ACTION n° 02 : Aide au financement du permis de conduire des jeunes
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 99 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2664,7 +2582,6 @@ Source des données : Centre national de traitement. Précisions méthodologique
 Source des données : Centre national de traitement. Précisions méthodologiques : le calcul porte sur une période de réalisation du marché d’acquisition, d’installation, d’exploitation et de maintenance des radars fixes et mobiles qui s’étend du 25 mai 2004 au 25 mai 2007. Ce calcul reflète une tendance. Les radars sont mis en service progressivement depuis novembre 2003.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -2733,7 +2650,6 @@ Les progrès les plus importants en matière d’évolution des vitesses moyenne
 A l’inverse le comportement des conducteurs en matière de respect de la vitesse sur les voies d’entrée / sortie des agglomérations s’est relativement peu amélioré.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 101 -->
 
 Évolution des vitesses moyennes pratiquées de jour par les véhicules de tourisme en milieu urbain, hors intempéries
 
@@ -2792,7 +2708,6 @@ vitesse en km/h
 Précision et fiabilité de l’évaluation de la réalisation 2006 : Les valeurs de vitesse moyenne présentées dans ce tableau sont données par un indicateur synthétique qui tient compte de la répartition du trafic sur les différents types de réseaux tant urbains (voies d’entrée/sortie, centres-villes, traversées de petites agglomérations) que de rase campagne (autoroutes de liaison, de dégagement, routes nationales et départementales), de jour comme de nuit, en situation de circulation non contrainte. Cette hausse sensible en fin d’année 2006 n’atteint cependant pas le niveau relevé à la fin de l’année 2005. Globalement, l’année 2006 a vu la baisse des vitesses amorcée fin 2002 se poursuivre comme le montre le graphique ci-dessous : au total, ce sont 8 km/h, soit près de 9 %, qui ont été gagnés en six ans.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p102-t129 pages=102 -->
 - **Titre** : Évolution des excès de vitesse de plus de 30 km/h et de plus de 40 km/h :
@@ -2843,7 +2758,6 @@ Pour les véhicules légers et poids lourds : observations du troisième quadrim
 Depuis le début 2002, les proportions de grands excès de vitesse ont fortement chuté. On a assisté cependant au cours du dernier quadrimestre 2006, à une détérioration des comportements qui s’est traduite par une hausse sensible de la proportion des grands excès de vitesse, notamment ceux qui dépassent de plus de 40 km/h la vitesse limite autorisée.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 103 -->
 
 ## Grands excès de vitesse
 
@@ -2932,7 +2846,6 @@ Il convient de distinguer le calcul établi sur des véhicules immatriculés en 
 Le calcul porte sur l’acquisition, l’installation, l’exploitation et la maintenance des radars fixes et mobiles. L’augmentation du nombre de radars installés explique principalement l’évolution du résultat par une diminution de la part des charges fixes par radar. De nouveaux marchés en cours de lancement devraient confirmer la baisse des coûts moyens pour l’investissement et le fonctionnement.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2970,7 +2883,6 @@ Le calcul porte sur l’acquisition, l’installation, l’exploitation et la ma
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 105 -->
 
 <!-- tableau id=p105-t170 pages=105 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3029,7 +2941,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3063,7 +2974,6 @@ L’écart entre la consommation et les prévisions s’explique principalement 
 Par ailleurs, dans le cadre de l’application du plan comptable de l’État, une partie des dépenses de maintenance des équipements, autrefois imputées sur l’investissement, relève maintenant des dépenses de fonctionnement. Enfin, le décalage entre les AE engagées et les CP mandatés, d’un montant de 22 053 754 €, provient de l’engagement en AE sur la base des minima prévus pour les nouveaux marchés alors que les CP reposent sur une facturation qui intervient au fur et à mesure des prestations de maintenance, elles-mêmes tributaires des installations des matériels.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 107 -->
 
 <!-- tableau id=p107-t176 pages=107 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3101,7 +3011,6 @@ Les développements informatiques (7 341 260 € d’AE / 6 226 168 € de CP) o
 Cette somme négative, de 32 785 €, correspond à des reliquats sur des conventions signées en 2005 avec deux villes pour l’expérimentation du contrôle lié au franchissement des feux rouges. Elles ont fait l’objet de prolongation de durée.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p108-t199 pages=108 -->
 - **Titre** : ACTION n° 02 : Aide au financement du permis de conduire des jeunes
@@ -3125,7 +3034,6 @@ Cette somme négative, de 32 785 €, correspond à des reliquats sur des conven
 La prise en charge du financement du dispositif « Permis de conduire à 1 € par jour » a été transférée au programme « Sécurité routière », en application de la décision du Conseil constitutionnel n° 2005-530 DC du 29 décembre 2005 (considérants 34 et 35).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2006 Fichier national du permis de conduire Programme n° 752 111 -->
 
 ## PROGRAMME 752 : FICHIER NATIONAL DU PERMIS DE CONDUIRE
 
@@ -3136,7 +3044,6 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 <!-- /sommaire -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3173,7 +3080,6 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 113 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -3196,7 +3102,6 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Fichier national du permis de conduire Programme n° 752 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p114-t237 pages=114 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3226,7 +3131,6 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 752 Fichier national du permis de conduire 115 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3240,7 +3144,6 @@ La prise en charge du financement du dispositif « Permis de conduire à 1 € p
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Fichier national du permis de conduire Programme n° 752 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3259,7 +3162,6 @@ Pilotage et acteurs : Le responsable du programme est Bernadette MALGORN, Secré
 ACTION n° 01 : Fichier national du permis de conduire
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 117 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3295,7 +3197,6 @@ ACTION n° 01 : Fichier national du permis de conduire
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p118-t170 pages=118 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3354,7 +3255,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 752 Fichier national du permis de conduire 119 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3398,7 +3298,6 @@ Pour l’année 2006, 6,85 millions de lettres ont été envoyées aux contreven
 Lors de la préparation de la loi de finances pour 2006 et de la création du compte d’affectation spéciale, les moyens prévisionnels ont été inscrits en dépenses d’investissement au titre de la modernisation du fichier national du permis de conduire, sachant que les frais d’impression, de personnalisation, de routage et d’expédition des lettres relatives à l’information des contrevenants sur les points dont ils disposent sur leur permis de conduire devaient également être supportées sur le programme. En 2006, la totalité de la dépense a porté sur ces derniers coûts, le processus de modernisation du fichier se trouvant en effet à un stade d’études préalables à la conception ne donnant pas lieu à charges financières. De facto, les moyens initiaux ont donc été exécutés en fonctionnement.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2006 DÉVELOPPEMENT AGRICOLE ET RURAL Comptes spéciaux 121 -->
 
 ## DÉVELOPPEMENT AGRICOLE ET RURAL
 
@@ -3409,7 +3308,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Développement agricole et rural ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -3440,7 +3338,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Développement agricole et rural 123 -->
 
 <!-- tableau id=p123-t233 pages=123 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -3455,7 +3352,6 @@ Objet : Ce compte d’affectation spéciale retrace :
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne n° 01 : L’estimation des recettes 2006 a été sous-évaluée, compte tenu des résultats antérieurs, par rapport à la collecte effective, le « rendement » de la taxe ayant été meilleur que prévu. Ligne n° 02 : L’explication est la même. De plus, l’opération de liquidation de l’ADAR était par nature très complexe et ne pouvait donc donner lieu qu’à une estimation très prudente.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Développement agricole et rural ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p124-t233 pages=124 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -3468,7 +3364,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Développement agricole et rural 125 -->
 
 <!-- tableau id=p125-t233 pages=125 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -3481,7 +3376,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2006 Développement agricole et rural Programme n° 775 127 -->
 
 ## PROGRAMME 775 : DÉVELOPPEMENT AGRICOLE ET RURAL
 
@@ -3494,7 +3388,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /sommaire -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Développement agricole et rural Programme n° 775 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3521,7 +3414,6 @@ Le contrôle de l’utilisation des crédits attribués a été organisé, d’u
 Par ailleurs, un travail d’évaluation a été confié à un comité d’évaluation composé de personnalités indépendantes. Son travail, en 2006, a consisté en la réalisation de deux missions auprès de la chambre régionale d’agriculture du Limousin et auprès du CETIOM. Ces missions ont donné l’occasion d’un cadrage méthodologique précis ayant vocation à être généralisé au cours des années à venir pour chacune des évaluations auxquelles le comité procédera.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 775 Développement agricole et rural 129 -->
 
 ## Bilan relatif à la structuration en actions : L’ensemble des interventions en direction des bénéficiaires a été inscrit sous l’action n° 1. La fonction support a quant à elle été sollicitée pour des moyens de fonctionnement.
 
@@ -3538,7 +3430,6 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 - INDICATEUR 2.1 : Financements impliquant une unité mixte technologique (UMT), rapportés aux financements du programme "innovation et prospective" - INDICATEUR 2.2 : Financements impliquant un réseau mixte thématique (RMT), rapportés aux financements du programme "innovation et prospective"
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Développement agricole et rural Programme n° 775 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3583,7 +3474,6 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 775 Développement agricole et rural 131 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -3612,7 +3502,6 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Développement agricole et rural Programme n° 775 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p132-t237 pages=132 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3643,7 +3532,6 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 775 Développement agricole et rural 133 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3656,7 +3544,6 @@ Afin d’améliorer la lisibilité des politiques financées par le CAS DAR, il 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Développement agricole et rural Programme n° 775 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3677,7 +3564,6 @@ Action n°01 (99,92%)
 Action n°02 (0,08%)
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 775 Développement agricole et rural 135 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -3704,7 +3590,6 @@ ACTION n° 01 : Développement agricole et rural
 ACTION n° 02 : Fonction support
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Développement agricole et rural Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3741,7 +3626,6 @@ Il est donc proposé de le faire apparaître pour un niveau de 99 % pour 2006.
 La suppression de cet indicateur a été proposée dans le cadre de la préparation du PLF 2008.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 775 Développement agricole et rural 137 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3772,7 +3656,6 @@ Commentaires techniques : La constitution « d’unités mixtes technologiques �
 Commentaires techniques : La mise en œuvre du dispositif des « réseaux mixtes technologiques » n’a pas été engagée en 2006. Le premier résultat pour cet indicateur sera connu en fin d’année 2007.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Développement agricole et rural Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -3781,7 +3664,6 @@ L’objectif de qualité des politiques de développement agricole est décliné
 Les organismes ayant monté un partenariat labellisé UMT démontrent ainsi une excellente capacité à construire des projets de partenariats dans le cadre de l’appel à projets.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural 139 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -3823,7 +3705,6 @@ Les organismes ayant monté un partenariat labellisé UMT démontrent ainsi une 
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural 141 -->
 
 <!-- tableau id=p141-t170 pages=141 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3882,7 +3763,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Développement agricole et rural Programme n° 775 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -3931,7 +3811,6 @@ Une sous-consommation des crédits (en CP essentiellement) apparaît toutefois e
 Les crédits dédiés ont été affectés à des réengagements de crédits pour des opérations engagées par l’ADAR et non achevées à la date de la liquidation de l’agence.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 775 Développement agricole et rural 143 -->
 
 Par ailleurs, les crédits qui provenaient de l’ADAR et qui restaient libres d’engagement ont été mobilisés selon trois axes :
 
@@ -3969,7 +3848,6 @@ L’importante sous-consommation des crédits a pour origine le caractère tardi
 Cette action sera menée en 2007.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2006 GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT Comptes spéciaux 145 -->
 
 ## GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
@@ -3998,7 +3876,6 @@ La mission de France Domaine ne se limite plus aux travaux d’évaluation et de
 Le compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État », initialement mis en place dans le cadre de la loi de finances rectificative pour 2005, constitue l’instrument budgétaire et comptable de cette politique. Il retrace de manière transparente l’ensemble des cessions immobilières de l’État et la répartition des produits entre le désendettement, à hauteur de 15 % au moins, et les dépenses immobilières des ministères, notamment de relogement.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Comptes spéciaux GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT PLR 2006 -->
 
 Chaque produit de cession donne lieu à un traitement différencié selon que la cession est inférieure ou supérieure à 2 millions € :
 
@@ -4007,7 +3884,6 @@ Chaque produit de cession donne lieu à un traitement différencié selon que la
 - cessions supérieures ou égales à 2 millions € : les conditions de relogement font l'objet d'une décision du ministre délégué au budget et à la réforme de l’État sur la base des propositions de chaque administration, après une instruction qui associe, outre le ministère concerné, le service France Domaine, la direction du budget et le secrétariat général du conseil de l’immobilier de l’État. Cette décision est destinée à s'assurer que les conditions de relogement sont, au-delà des aspects fonctionnels, budgétairement conformes aux objectifs de l'État, c’est-à-dire qu’elles participent à la réduction du coût des dépenses immobilières.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Gestion du patrimoine immobilier de l’État 147 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -4038,7 +3914,6 @@ Chaque produit de cession donne lieu à un traitement différencié selon que la
 (+ : excédent ;   - : charge)
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Gestion du patrimoine immobilier de l’État ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p148-t233 pages=148 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -4064,7 +3939,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 - pour 168 millions € : la part des opérations conclues en 2005 ou antérieurement mais dont des produits de cessions ont été encaissés sur 2006.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Gestion du patrimoine immobilier de l’État 149 -->
 
 <!-- tableau id=p149-t233 pages=149 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -4077,7 +3951,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Gestion du patrimoine immobilier de l’État ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p150-t233 pages=150 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -4090,7 +3963,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2006 Gestion du patrimoine immobilier de l’État Programme n° 721 153 -->
 
 ## PROGRAMME 721 : GESTION DU PATRIMOINE IMMOBILIER DE L’ÉTAT
 
@@ -4103,7 +3975,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Gestion du patrimoine immobilier de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4162,7 +4033,6 @@ L’écart entre l’objectif de produit de cession fixé par la loi de finances
 - pour 168 millions € : la part des opérations conclues en 2005 ou antérieurement mais dont des produits de cessions ont été encaissés sur 2006.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 721 Gestion du patrimoine immobilier de l’État 155 -->
 
 Le compte d’affectation spéciale : un outil efficace : Mis en place en 2006, le compte d’affectation spéciale s’est révélé un instrument budgétaire très efficace, réactif et d’utilisation simple. Il a indéniablement constitué un facteur de mobilisation des ministères, qui bénéficient grâce à cet outil des retours sur leurs ventes, dans des délais très brefs. Cette attribution de moyens pour les ministères s’effectue dans le respect de la doctrine d’emploi du compte, fixée par la loi de finances et précisée par la charte de gestion. Quelque 68 millions € ont été consacrés au désendettement de l’État. L’écart entre le montant des recettes (798,89 millions €) et celui des dépenses (293,66 millions €) s’explique par le décalage dans le temps entre la constatation de la recette et la consommation des crédits sur le BOP des ministères concernés. Les opérations les plus importantes se sont concentrées dans les derniers mois de l’année 2006.
 
@@ -4207,7 +4077,6 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 - les acquisitions et les prises à bail de l’État seront examinées au regard des critères d’amélioration de la performance immobilière de l’État. Au titre des cessions, le produit attendu sur le compte d’affectation spéciale, pour 2007 (LFI) a été estimé à 500 millions €.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Gestion du patrimoine immobilier de l’État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4216,7 +4085,6 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 - INDICATEUR 1.1 : Nombre d’immeubles dont la cession sera proposée grâce à une prise d’initiative formelle du service des Domaines
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2006 Gestion du patrimoine immobilier de l’État CRÉDITS DU PROGRAMME Programme n° 721 157 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4259,7 +4127,6 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Gestion du patrimoine immobilier de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4284,7 +4151,6 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2006 Gestion du patrimoine immobilier de l’État CRÉDITS DU PROGRAMME Programme n° 721 159 -->
 
 <!-- tableau id=p159-t237 pages=159 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4315,7 +4181,6 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Gestion du patrimoine immobilier de l’État Programme n° 721 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4336,7 +4201,6 @@ Outre le désendettement de l’État (68 millions €), les crédits ont été 
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 721 Gestion du patrimoine immobilier de l’État 161 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4357,7 +4221,6 @@ Action n°01 (17,27%)
 Action n°02 (82,73%)
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Gestion du patrimoine immobilier de l’État Programme n° 721 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -4380,7 +4243,6 @@ ACTION n° 01 : Contribution au désendettement de l’État
 ACTION n° 02 : Dépenses immobilières
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 721 Gestion du patrimoine immobilier de l’État 163 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4422,7 +4284,6 @@ Afin de satisfaire à l’un des objectifs de la  dynamisation de la politique i
 Les opérations de cession ont pu débuter à compter du 7 février 2006, date de notification à chaque service départemental du Domaine de son programme de cessions.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Gestion du patrimoine immobilier de l’État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 L’accroissement des ventes est le résultat d’une mobilisation tant des services locaux du Domaine que de l’ensemble des administrations. En effet, au cours de l’année, 155 cessions ont été effectuées, soit un taux de réalisation de 48 % (rapporté à l’ensemble des biens recensés), pour un montant encaissé d’environ 130 millions €.
 
@@ -4443,7 +4304,6 @@ Cette mobilisation locale s’est révélée connaître un franc succès. Elle a
 - enfin, plusieurs facteurs ont pu retarder l’avancement des dossiers : la contestation du prix, l’acquisition par les collectivités territoriales (dans le cadre du droit de priorité ou d’acquisition amiable) qui, une fois leur décision prise, ont tardé à concrétiser l’opération ainsi que les questions de pollution/dépollution des terrains.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 721 Gestion du patrimoine immobilier de l’État 165 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -4481,7 +4341,6 @@ Cette mobilisation locale s’est révélée connaître un franc succès. Elle a
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Gestion du patrimoine immobilier de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p166-t170 pages=166 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4540,7 +4399,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 721 Gestion du patrimoine immobilier de l’État 167 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -4576,7 +4434,6 @@ L’écart par rapport aux prévisions de la LFI 2006 provient, pour l’essenti
 Il est par ailleurs rappelé que la prévision de recettes de la ligne de recettes non fiscales n° 2211 du budget général, alimentée par la contribution de la politique immobilière de l’État au désendettement (action 01 du programme 721), a été revue lors de la loi de finances rectificative et ramenée à 64,70 millions €.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Gestion du patrimoine immobilier de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p168-t176 pages=168 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4589,7 +4446,6 @@ Il est par ailleurs rappelé que la prévision de recettes de la ligne de recett
 Cette dépense ne peut s’expliquer que par une erreur d’imputation d’un gestionnaire n’ayant pas vocation à intervenir sur l’action 01, étant donné que seul le service France Domaine central était habilité en 2006 à ordonnancer des dépenses (imputables sur le seul titre 3) sur cette action.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 721 Gestion du patrimoine immobilier de l’État 169 -->
 
 <!-- tableau id=p169-t186 pages=169 -->
 - **Titre** : ACTION n° 02 : Dépenses immobilières
@@ -4642,7 +4498,6 @@ LOCATIONS ET CHARGES DIVERSES IMPOSITIONS DIVERSES
 DIVERS
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Gestion du patrimoine immobilier de l’État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -4688,21 +4543,18 @@ ACOMPTES DIVERSES TRAVAUX EN COURS NON CONTRÔLES PAR L'ETAT
 DIVERS
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 721 Gestion du patrimoine immobilier de l’État 171 -->
 
 ## DÉPENSES POUR IMMOBILISATIONS INCORPORELLES DE L’ÉTAT
 
 Cette catégorie de dépense n’était pas éligible au CAS en 2006. Il s’agit par conséquent d’une erreur d’imputation, la dépense s’imputant en totalité sur la catégorie « Dépenses pour immobilisations corporelles de l’État ».
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2006 PARTICIPATIONS FINANCIÈRES DE L’ÉTAT Comptes spéciaux 173 -->
 
 ## PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
 Objet : Ce compte d’affectation spéciale retrace : 1°- en recettes : a) tout produit des cessions par l’État de titres, parts ou droits de sociétés qu’il détient directement ; b) les produits des cessions de titres, parts ou droits de sociétés détenus indirectement par l’État qui lui sont reversés ; c) les reversements de dotations en capital, produits de réduction de capital ou de liquidation ; d) les remboursements des avances d’actionnaires et créances assimilées ; e) les remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État ; f) les versements du budget général. 2°- en dépenses : a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve des retraites (FRR) ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Participations financières de l’État ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -4733,7 +4585,6 @@ Objet : Ce compte d’affectation spéciale retrace : 1°- en recettes : a) tout
 (+ : excédent ;   - : charge)
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Participations financières de l’État 175 -->
 
 <!-- tableau id=p175-t233 pages=175 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -4752,7 +4603,6 @@ Objet : Ce compte d’affectation spéciale retrace : 1°- en recettes : a) tout
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne n° 01 : La réalisation au cours du premier semestre 2006 des cessions directes pour des montants supérieurs aux évaluations (participations dans trois les sociétés autoroutières : APRR, ASF et Sanef) et la cession par l’État de sa participation dans Alstom (intervenue fin juin pour 2 milliards €) expliquent l’écart entre réalisation et prévision. Ligne n° 02 : La réalisation au cours du premier semestre des cessions indirectes (via l’établissement Autoroutes de France) pour des montants supérieurs aux évaluations (participations dans trois les sociétés autoroutières : APRR, ASF et Sanef) explique l’écart entre réalisation et prévision.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Participations financières de l’État ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p176-t233 pages=176 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -4768,7 +4618,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Participations financières de l’État 177 -->
 
 <!-- tableau id=p177-t233 pages=177 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -4781,7 +4630,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2006 Participations financières de l’État Programme n° 731 179 -->
 
 ## PROGRAMME 731 : PARTICIPATIONS FINANCIÈRES DE L’ÉTAT
 
@@ -4794,7 +4642,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /sommaire -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Participations financières de l’État Programme n° 731 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4819,7 +4666,6 @@ En ce qui concerne l’exécution des opérations sur le compte, dès lors que l
 Les recettes du compte sont prioritairement affectées au financement des opérations en capital inéluctables (recapitalisation, avances d’actionnaires) ; elles ne sont affectées aux dépenses de désendettement (programme 732 à compter de la LFI 2007) qu’à partir du moment où le financement intégral des opérations en capital inéluctables est assuré ; le niveau des opérations en capital intéressant les participations financières de l’État est cependant apparu plus faible qu’anticipé en 2006. Ces évolutions sont à prendre en considération dans un contexte où les principales entreprises publiques ou à participation publique du secteur concurrentiel ont vu leur situation économique et financière poursuivre leur amélioration (progression de + 5,7 % de leur chiffre d’affaires au cours de l’exercice 2005 par rapport à 2004 et doublement de leur résultat net). Certains versements ont également été reportés en 2007.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 731 Participations financières de l’État 181 -->
 
 Pour ce qui est des résultats, l’impact de la contribution des versements à la CDP est directement appréhendé par l’Agence France Trésor. Et l’impact des opérations de l’État actionnaire stricto sensu (dotations en capital, souscriptions aux augmentations de capital, etc.) est apprécié sur la durée des restructurations financières des entités qui en bénéficient.
 
@@ -4838,7 +4684,6 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 - INDICATEUR 3.1 : Réduction de la dette et des charges d’intérêts des entités entrant dans le périmètre des APU hors État - INDICATEUR 3.2 : Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4867,7 +4712,6 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 731 Participations financières de l’État 183 -->
 
 <!-- tableau id=p183-t254 pages=183 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -4892,7 +4736,6 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -4925,7 +4768,6 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 731 Participations financières de l’État 185 -->
 
 <!-- tableau id=p185-t237 pages=185 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4956,7 +4798,6 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Participations financières de l’État Programme n° 731 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4970,7 +4811,6 @@ Pour ce qui est des résultats, l’impact de la contribution des versements à 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 731 Participations financières de l’État 187 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4992,7 +4832,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5022,7 +4861,6 @@ Action n°04 (0,03%)
 Action n°05 (0,14%)
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 731 Participations financières de l’État 189 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -5041,7 +4879,6 @@ Les cessions d’actifs sont réalisées principalement dans le cadre des lois d
 Le responsable du programme est le Directeur général de l’APE. Ce service à compétence nationale rattaché à la Direction générale du Trésor et de la politique économique a pour mission de veiller aux intérêts patrimoniaux de l’État au sein des principales entreprises et principaux organismes contrôlés ou détenus, majoritairement ou non, directement ou indirectement par l’État. Au-delà de la définition donnée plus haut des opérations qui sont à sa charge, l’APE veille à la bonne gouvernance des entreprises, à la solidité de leur structure financière et à la maîtrise des risques pris.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Participations financières de l’État Programme n° 731 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -5056,7 +4893,6 @@ ACTION n° 04 : Autres investissements financiers de nature patrimoniale
 ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 Participations financières de l’État 191 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5097,7 +4933,6 @@ ACTION n° 05 : Prestations de services : commissions bancaires, frais juridique
 Commentaire technique : La soutenabilité de l’endettement rapporte l’EBITDA (proche de l’excédent brut d’exploitation) dégagé par les principales participations financières contrôlées à leur dette nette (passif financier courant et non courant diminué des disponibilités et valeurs mobilières de placement). Un deuxième ratio qui est l’inverse du précédent a été introduit depuis ; il mesure combien d’années d’EBITDA permettraient, toutes choses égales par ailleurs, d’atteindre une dette nette nulle (3,9 années en 2005 et 3,2 années en 2006).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -5110,7 +4945,6 @@ Les indicateurs associés à l’objectif sont sans lien direct avec les opérat
 Les indicateurs associés à l’objectif se rapportent, pour 2006, à l’exercice comptable 2005 et étaient donc connus lors de la rédaction du projet annuel de performance 2007 ; ils sont en nets progrès par rapport aux indicateurs établis l’année précédente sur la base des comptes 2004 (après retraitement en normes IFRS). A 11,6 %, la rentabilité opérationnelle de l’ensemble, qui rapporte le résultat opérationnel aux actifs qui ont permis de développer l’activité, a progressé de près d’un point de pourcentage en 2005 par rapport à 2004, comme celle des entreprises industrielles du CAC 40, qui s’établit à 6,5 %. La rentabilité financière des capitaux propres, qui rapporte cette fois le résultat net aux capitaux propres Part du groupe, s’est établie pour l’exercice 2005 à 24,4 % (contre 19,7 % en 2004). La soutenabilité de l’endettement apparaît mieux assurée, le ratio dette nette / EBITDA s’établissant pour 2005 à 3,2 contre 3,9 en 2004.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 Participations financières de l’État 193 -->
 
 ## OBJECTIF n° 2 : Assurer le succès des opérations de cessions des participations financières (du point de vue du contribuable)
 
@@ -5147,7 +4981,6 @@ Commentaire : Cet indicateur prend en compte en réalisation 2006 la seule ouver
 - privatisation de trois sociétés autoroutières : 11,96 millions € de commissions, à rapporter à 9,32 milliards € de produits de cession directe (ie hors titres détenus par Autoroutes de France), soit un taux pondéré de 0,13 %.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -5178,7 +5011,6 @@ Objectif rattaché à l’action n° 02 : Désendettement de l’État ou d’é
 Commentaire : Économie 2006 : 2,88 % (taux moyen BTF 3 mois sur 2006) x 12 960 M€ = 373 M€.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 Participations financières de l’État 195 -->
 
 Économie moyenne 2007-2010 : 3,80 % (taux moyen OAT 10 ans sur 2006) x 12 960 M€ = 492 M€. Économie moyenne 2006-2010 = 469 M€. ANALYSE DES RÉSULTATS
 
@@ -5189,7 +5021,6 @@ La diminution plus faible de la charge d’intérêts comparée à la prévision
 Les évolutions de l’indicateur 3.2 résultent essentiellement des effets volumes (ie du montant des versements à la CDP) et plus marginalement du décalage des versements au cours de l’année. L’évolution du niveau des taux a un effet plus contrasté compte tenu de la re-pentification de la courbe des taux (baisse des taux à long terme et légère augmentation des taux à court terme).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -5219,7 +5050,6 @@ Les évolutions de l’indicateur 3.2 résultent essentiellement des effets volu
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 731 Participations financières de l’État 197 -->
 
 <!-- tableau id=p197-t131 pages=197 -->
 - **Titre** : CONSOMMATION
@@ -5240,7 +5070,6 @@ Les évolutions de l’indicateur 3.2 résultent essentiellement des effets volu
 L’écart de 0,1 million € entre les consommations d’AE et de CP résulte du versement de commissions différé sur 2007, la prestation n’ayant pas été exécutée. L’écart entre la prévision d’exécution et les AE et CP effectivement consommés au titre de l’action 2 (4,32 milliards €) résulte de l’affectation à cette action des recettes non utilisées au titre des actions 01 (1,03 milliard €) et 05 (0,12 million €) et des plus values de recettes enregistrées au cours de l’exercice (3,18 milliards €).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p198-t170 pages=198 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5300,7 +5129,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 731 Participations financières de l’État 199 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -5345,7 +5173,6 @@ Les dépenses de participations financières réalisées ont été les suivantes
 - la capitalisation initiale du LFB (25 millions €), dans le cadre de la transformation de ce GIP en société anonyme. En revanche, compte tenu de la situation de trésorerie de GIAT, la libération de fonds anticipée (200 millions €) n’a pas été opérée et la réserve « de précaution » pour aléas n’a pas été consommée. C’est ce qui explique l’écart entre la consommation d’AE/CP et la prévision.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p200-t186 pages=200 -->
 - **Titre** : ACTION n° 02 : Désendettement de l’État ou d’établissements publics de l’État
@@ -5375,7 +5202,6 @@ L’écart entre prévision d’exécution et les crédits effectivement consomm
 - l’Établissement public de financement et de restructuration (EPFR), créé en 1995 afin de gérer le soutien financier apporté par l’État au Crédit Lyonnais dans le cadre du cantonnement de certains de ses actifs, pour 512,5 millions €.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 731 Participations financières de l’État 201 -->
 
 <!-- tableau id=p201-t186 pages=201 -->
 - **Titre** : ACTION n° 03 : Achats ou souscriptions de titres, parts ou droits de société
@@ -5402,7 +5228,6 @@ L’écart entre prévision d’exécution et les crédits effectivement consomm
 Une seule opération a été réalisée : l’acquisition d’une société pré-existante afin de créer dans des délais très brefs la Sovafim (cf. action n° 1).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p202-t186 pages=202 -->
 - **Titre** : ACTION n° 04 : Autres investissements financiers de nature patrimoniale
@@ -5428,7 +5253,6 @@ Une seule opération a été réalisée : l’acquisition d’une société pré
 Une seule opération a été réalisée : un versement au Fonds de fonds technologique n° 3 (FFT 3) constitué sous forme d’un fonds commun de placement à risques géré par une société de gestion gérée par la Caisse des dépôts et Consignations. Le FFT 3 a vocation à investir dans des fonds de capital risque qui participent au financement de la création et du développement de PME innovantes.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 731 Participations financières de l’État 203 -->
 
 <!-- tableau id=p203-t198 pages=203 -->
 - **Titre** : ACTION n° 05 : Prestations de services : commissions bancaires, frais juridiques et frais liés aux opérations de gestion des participations financières de l’État
@@ -5466,7 +5290,6 @@ L’écart entre la consommation (imputée sur la catégorie « Dépenses de fon
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2006 PENSIONS Comptes spéciaux 205 -->
 
 ## PENSIONS
 
@@ -5503,7 +5326,6 @@ Objet : Ce compte d’affectation spéciale, prévu par l’article 21 de la loi
 - les recettes et dépenses au titre du régime des rentes accident du travail des ouvriers civils des établissements militaires. La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financées par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Pensions ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -5548,7 +5370,6 @@ Objet : Ce compte d’affectation spéciale, prévu par l’article 21 de la loi
 (+ : excédent ;   - : charge)
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Pensions 207 -->
 
 <!-- tableau id=p207-t233 pages=207-208 -->
 - **Titre** : RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -5612,22 +5433,18 @@ Objet : Ce compte d’affectation spéciale, prévu par l’article 21 de la loi
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Pensions ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Pensions 209 -->
 
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1 : Lignes n°s 1 à 23 : cotisations : Sur l’ensemble de ces lignes, un léger surcroit de recettes, de 129 millions €, est constaté : il comprend notamment le versement d’environ 60 millions € de cotisations restant dues au titre de 2005 (personnels militaires). Sur l’exercice 2006 proprement dit, l’écart réel entre la prévision et l’exécution est donc évalué à environ 1,4 %. Lignes n°s 26 à 39 : contributions employeurs : Sur ces lignes la qualité de la prévision est attestée par un faible écart : 186 millions €, soit seulement 0,6 % du montant attendu. Une large part de cet écart (107 millions €) est due à la révision à la baisse de la masse salariale de l’employeur France Télécom soumise à contribution. Lignes n°s 42 à 53 : transferts : La révision, par la commission de la compensation, des montants à percevoir au titre de la compensation démographique inter-régimes (pour les militaires) est l’élément prépondérant pour expliquer un surcoût de transferts financiers à hauteur de 163 millions €. Ligne n° 57 : versement de La Poste : La révision à la baisse des versements de La Poste au titre des pensions de ses agents n’est qu’apparente : elle a en effet été compensée par une diminution du même ordre en dépenses, dans la mesure où les montants dus à La Poste au titre de la compensation ont été diminués à due concurrence. Ligne n° 65 : recettes diverses : Sur cette ligne a été inscrite la recette en provenance du programme 195 du budget général, au titre de la régularisation de la comptabilisation du paiement des pensions du mois de décembre 2005 (voir infra). Cette opération purement comptable a été répartie sur les programmes 741 et 743 et équilibrée en recettes / dépenses (crédits inscrits au sein du programme 195 en loi de finances rectificative 2006 et arrêté du 17 janvier 2007 portant majoration de recettes et ouverture de crédits sur le CAS Pensions). Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 2 : Ligne n° 71 : Les recettes constatées sont proches des recettes prévues en LFI, avec un faible écart de 0,4 %. Ligne n° 72 : Les recettes sont supérieures de 55,5 millions € aux prévisions de la LFI. Cet écart s’explique notamment par le rattachement de 60 millions € d’encaissements effectués en 2006 au titre de l’exercice 2005. Ces encaissements sont liés aux versements trimestriels effectués par le ministère de la défense de la contribution au Fonds spécial des pensions des ouvriers des établissements industriels de l’État au titre des cessations anticipées d’activité. En effet, ces versements étant trimestriels, leur exercice de rattachement est difficilement prévisible. Ligne n° 73 : L’écart relatif aux compensations démographiques est dû à un surcroit de recettes dans les prévisions des acomptes de novembre et décembre et de la régularisation au titre de l’exercice 2005. Le montant définitif résulte des résultats validés par la commission de compensation. Ligne n° 74 : L’écart concernant les recettes diverses est dû à une sous-estimation des produits financiers.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Pensions ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 3 : La mise en œuvre de la LOLF impose désormais de comptabiliser les pensions lors de leur décaissement et non plus en début de mois suivant, comme c’était le cas jusqu’en 2005. Dès lors, l’exercice 2006 a du supporter 13 mois de pensions pour supprimer ce décalage. Pour ce faire, des recettes supplémentaires ont été prévues au moyen d’un versement du programme 195 de la mission « Régimes sociaux et de retraites » du budget général : 235 millions € concernaient le programme 743, au titre des pensions militaires d’invalidité (ligne 88), de la retraite du combattant (ligne 82) et des pensions d’Alsace-Lorraine (ligne 90).
 
 Hors régularisation dues à la comptabilisation des pensions de décembre 2005, les recettes de la section « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » ont été proches des prévisions inscrites en LFI, à 25 millions € près (- 0,9 %). Rappelons qu’afin d’assurer l’équilibre de ce programme, il est régulièrement appelé auprès des programmes supports du budget général les fonds nécessaires au paiement des dépenses restant à payer sur l’exercice. Il y a donc une adaptation constante des recettes aux dépenses prévisibles. Du fait de ce mécanisme, les recettes exécutées sont très proches des dépenses exécutées.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Pensions 211 -->
 
 <!-- tableau id=p211-t233 pages=211 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -5658,7 +5475,6 @@ Hors régularisation dues à la comptabilisation des pensions de décembre 2005,
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Pensions ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p212-t233 pages=212 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -5682,7 +5498,6 @@ Hors régularisation dues à la comptabilisation des pensions de décembre 2005,
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 215 -->
 
 ## PROGRAMME 741 : PENSIONS CIVILES ET MILITAIRES DE RETRAITE ET ALLOCATIONS TEMPORAIRES D’INVALIDITÉ
 
@@ -5695,7 +5510,6 @@ Hors régularisation dues à la comptabilisation des pensions de décembre 2005,
 <!-- /sommaire -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5718,7 +5532,6 @@ En résumé, les crédits ouverts in fine sur l’exercice 2006 s’élèvent à
 [^4]: 4 Hors opération de régularisation du mois de décembre 2005, le solde s’élèverait à + 1,161 milliard € (ce montant est obtenu en supposant que la régularisation comptable ne concerne pas la régularisation de l’échéance de décembre 2005). En effet, la répartition des crédits entre les programmes 741 et 743 a dû être réalisée avant de disposer de la synthèse de l’ensemble des postes comptables. In fine, il s’est avéré que la répartition ex ante a conduit à un petit écart de 8 millions € sur les crédits du programme 741 au profit du programme 743, l’opération de régularisation étant strictement neutre pour la mission.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité RAPPORT ANNUEL DE PERFORMANCES Programme n° 741 217 -->
 
 ## Les dépenses de l’exercice :
 
@@ -5741,7 +5554,6 @@ Conformément au contenu du PAP associé à la LFI 2006, en ce qui concerne l’
 De manière générale, l’objectif de report de l’âge moyen de départ est atteint (59,01 ans réalisés contre 58,53 prévus). En revanche, l’allongement de la durée validée n’est pas au niveau prévu (140,43 trimestres réalisés pour 141,23 prévus).
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 ## Voies d’amélioration de la stratégie du programme :
 
@@ -5764,7 +5576,6 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 - INDICATEUR 2.1 : Âge moyen à la date de radiation des cadres - INDICATEUR 2.2 : Durée moyenne de cotisation
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 219 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5809,7 +5620,6 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -5836,7 +5646,6 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité CRÉDITS DU PROGRAMME Programme n° 741 221 -->
 
 <!-- tableau id=p221-t237 pages=221 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5869,7 +5678,6 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5882,7 +5690,6 @@ Afin de mesurer plus efficacement, les effets de la réforme des retraites d’a
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 223 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5906,7 +5713,6 @@ Action n°02 (21,06%)
 Action n°03 (0,33%)
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -5921,7 +5727,6 @@ Depuis le 1er janvier 2006, conformément aux dispositions de l’article 21 de 
 4° Le Trésor public : Les centres régionaux des pensions assurent la mise en paiement des pensions, en effectuant l’ensemble des opérations et des contrôles incombant au comptable public. Les différents comptables publics compétents sont chargés du recouvrement des recettes destinées au financement du CAS et de l’imputation des dites recettes sur les lignes de recettes appropriées. Cette dernière attribution permet d’avoir une vision exhaustive et précise des différentes recettes et ainsi de pouvoir effectuer des contrôles de cohérence par rapport à la masse salariale exécutée.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 225 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -5932,7 +5737,6 @@ ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires d
 ACTION n° 03 : Allocations temporaires d’invalidité
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5967,7 +5771,6 @@ Commentaire technique : 1. Champ : flux de nouveaux retraités 2004, 2005 et 200
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 227 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -6004,7 +5807,6 @@ L'âge moyen à la radiation des cadres augmente de 0,29 an en 2006, après une 
 [^2]: 2 Pour les agents classés en catégories sédentaires, l’âge minimal de départ en retraite est 60 ans. Pour les agents classés en catégorie active, cet âge minimal est de 55 ans, voire 50 ans pour certains corps (policiers, douaniers, surveillants de l’administration pénitentiaire, etc.).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 en faisant abstraction des effets de structure. Cette augmentation, de l'ordre de 0,09 an, concernait les hommes et femmes, actifs et sédentaires avec la même ampleur.
 
@@ -6029,7 +5831,6 @@ Part des agents concernés par la décote : 2006 Fonctionnaires civils 12 % Sour
 [^6]: 6 Ces bonifications ne sont pas fixées dans le cadre de l’article L. 12 du code des pensions civiles et militaires de retraite mais sont issues généralement de textes particuliers qui permet à certains fonctionnaires civils de bénéficier d’une bonification du cinquième du temps de service accompli. Contrairement aux bonifications dites « L. 12 », ces « bonifications non L. 12 » ne permettent pas d’augmenter le pourcentage maximum de liquidation au-delà de 75 %.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 229 -->
 
 Part des agents concernés par la surcote : Source : Minéfi – Service des pensions : base des pensions. Champ : flux de nouveaux retraités 2004, 2005 et 2006 (chiffre provisoire pour 2006).
 
@@ -6046,7 +5847,6 @@ La part de nouveaux retraités concernés par la surcote augmente régulièremen
 Corrélativement à cette augmentation de la part des nouveaux retraités concernés par la surcote, le nombre moyen de trimestres de surcote, le taux de surcote et son montant moyen augmentent entre 2004 et 2006. Le montant moyen de surcote passe ainsi de 435 € par an en 2004 à 923 € par an en 2006. Le montant moyen de décote est beaucoup plus faible : 89 € par an en 2006.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -6086,7 +5886,6 @@ Corrélativement à cette augmentation de la part des nouveaux retraités concer
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 231 -->
 
 <!-- tableau id=p231-t143 pages=231 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -6130,7 +5929,6 @@ En ce qui concerne les pensions des militaires, le léger surcroît de dépenses
 Par ailleurs, des dépenses supplémentaires ont eu lieu en 2005 pour tenir compte de l’augmentation et l’indemnité de sujétion spéciale des gendarmes (ISSP) prise en compte dans leurs droits à pension pour un montant de 44 millions €. Ces dépenses ont été déduites de la base des prévisions 2006. En exécution, ces déductions ont été réparties sur l’ensemble des lignes concernées. Les dépenses prévues initialement en 2006 (13 millions €) seront finalement payées en 2007.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La diminution attendue des dépenses consécutive aux décès de 2005 et 2006 est plus importante que prévue : 19 millions € pour 2005 et 11 millions € pour 2006. Le nombre de décès et le niveau de la pension moyenne des décédés se sont avérés un peu plus importants que prévu.
 
@@ -6151,7 +5949,6 @@ La diminution attendue des dépenses consécutive aux décès de 2005 et 2006 es
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 233 -->
 
 <!-- tableau id=p233-t170 pages=233 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6210,7 +6007,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -6246,7 +6042,6 @@ Ces dépenses regroupent le paiement des intérêts moratoires et des frais de j
 Les dépenses de transferts ont été inférieures aux prévisions d’environ 121 millions €. En réalité, ce montant recouvre deux mouvements de sens contraire : la diminution des versements à La Poste (compensée par une diminution de même ampleur en recettes ; voir plus haut), et un léger surcroît de charge pour l’État au titre de sa contribution à la compensation démographique inter-régimes issue des derniers calculs validés par la commission de compensation.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2006 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 235 -->
 
 <!-- tableau id=p235-t199 pages=235 -->
 - **Titre** : ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
@@ -6278,7 +6073,6 @@ Les dépenses de transferts ont été inférieures aux prévisions d’environ 1
 Les versements au régime général d’assurance vieillesse (CNAVTS) et au régime complémentaire des agents non titulaires de l’État (IRCANTEC), au titre des titulaires sans droits, ont été supérieurs aux prévisions LFI. Cet écart sera corrigé à l’occasion du prochain PLF.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p236-t199 pages=236 -->
 - **Titre** : ACTION n° 03 : Allocations temporaires d’invalidité
@@ -6294,7 +6088,6 @@ Les versements au régime général d’assurance vieillesse (CNAVTS) et au rég
 Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la justification des crédits consommés s’y rapportant se trouve développée plus haut, sous la rubrique « Éléments transversaux au programme ».
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2006 Ouvriers des établissements industriels de l’État Programme n° 742 239 -->
 
 ## PROGRAMME 742 : OUVRIERS DES ÉTABLISSEMENTS INDUSTRIELS DE L’ÉTAT
 
@@ -6307,7 +6100,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /sommaire -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6330,7 +6122,6 @@ La performance globale du programme met en évidence une relative stabilité de 
 En matière de gestion du régime, les indicateurs mis en place permettent de suivre de façon satisfaisante la performance de la CDC. Ce sont des indicateurs repris de façon horizontale pour les régimes spéciaux subventionnés. Par ailleurs, les deux indicateurs « Âge moyen de la radiation des cadres » et « Durée moyenne de cotisation » permettent d’apprécier l’évolution des comportements.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 742 Ouvriers des établissements industriels de l’État 241 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6351,7 +6142,6 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 - INDICATEUR 4.1 : Taux de récupération des indus et trop-versés
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Ouvriers des établissements industriels de l’État Programme n° 742 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6400,7 +6190,6 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2006 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 243 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -6431,7 +6220,6 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Ouvriers des établissements industriels de l’État Programme n° 742 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p244-t237 pages=244 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6464,7 +6252,6 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2006 Ouvriers des établissements industriels de l’État CRÉDITS DU PROGRAMME Programme n° 742 245 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6477,7 +6264,6 @@ En matière de gestion du régime, les indicateurs mis en place permettent de su
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6507,7 +6293,6 @@ Action n°04 (0,52%)
 Action n°05 (3,36%)
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 742 Ouvriers des établissements industriels de l’État 247 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -6538,7 +6323,6 @@ ACTION n° 04 : Gestion du régime
 ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6564,7 +6348,6 @@ La LOLF impose une gestion équilibrée du programme, à la fois en terme d’é
 6 millions € supplémentaires, au titre de la décristallisation des pensions servies à d’anciens combattants de l’armée française ressortissants des pays antérieurement placés sous souveraineté française, ne pouvaient pas être prévus dans les prévisions initiales, compte tenu de la décision prise en cours d’année. Hors décristallisation, l’écart est de - 1 million €, soit moins de 0,1 % des prévisions.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 249 -->
 
 ## OBJECTIF n° 2 : Maîtriser le besoin de financement du programme (du point de vue du citoyen)
 
@@ -6591,7 +6374,6 @@ L'indicateur 2.1 fait apparaître un âge moyen à la radiation des cadres (donn
 L'indicateur 2.2 présente un résultat conforme à la prévision.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 3 : Maîtriser les coûts de la gestion administrative inclus dans la dépense totale (du point de vue du contribuable)
 
@@ -6622,7 +6404,6 @@ L’objectif de maîtrise des coûts de gestion est atteint, le ratio atteignant
 Le petit écart peut s'expliquer notamment par la prise en compte des frais postaux et des lettres chèques, pour un montant de 116 000 € qui n'avait pu être intégré dans la prévision.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 251 -->
 
 ## OBJECTIF n° 4 : Optimiser le taux de recouvrement (du point de vue du contribuable)
 
@@ -6637,7 +6418,6 @@ Le petit écart peut s'expliquer notamment par la prise en compte des frais post
 Commentaire technique : Cet indicateur n'avait pas pu être renseigné dans le cadre du PAP associé au PLF 2006. Les applications informatiques de la CDC ne permettent pas, en effet, d’isoler les montants recouvrés dans l’année faisant référence à l’année en cours ainsi que les créances irrécouvrables correspondantes (un indu peut courir sur plusieurs années et peut se rattacher à une autre année que celle d’annulation). Conformément au projet annuel de performance associé au projet de loi de finances pour 2007, sera présenté à l’avenir un taux qui rapporte le montant brut des récupérations recouvrées dans l’année à la somme du montant brut des récupérations recouvrées et du montant des abandons de créances dans l’année n. Ce taux se base sur les créances non recouvrées au-delà de deux mois de réclamation.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -6681,7 +6461,6 @@ Commentaire technique : Cet indicateur n'avait pas pu être renseigné dans le c
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 253 -->
 
 <!-- tableau id=p253-t168 pages=253 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -6698,7 +6477,6 @@ Commentaire technique : Cet indicateur n'avait pas pu être renseigné dans le c
 Remarque générale : dans le cadre de la LFI 2006, les crédits ont été, par erreur, imputés sur la catégorie « Cotisations ». L’imputation s’est trouvée corrigée dans le cadre de l’exécution budgétaire. Action n° 01 : Le nombre total de pensionnés, hors pensions payées sous avances, s’établit à 105 116 en 2006 contre 107 227 en 2005, soit une diminution de 1,6 %. Au total, le montant dévolu au règlement des pensions s’est accru de 1,6 %, pour s’établir à 1,64 milliard €. Hors cessations anticipées d’activité, ce montant s’établira à 1,49 milliard €. Action n° 02 : Cette dotation correspond à la contribution du secteur de la défense au financement des différents dispositifs de cessations anticipées d’activité mis en place depuis 1993 dans le cadre de plans de restructurations (Giat-Industries, DCN), notamment les surcoûts générés par ces départs anticipés pour le régime des ouvriers de l’État. Le montant versé au titre de ces cessations anticipées d’activité s’établit en 2006 à 145,3 millions € ; ce montant est en hausse de 4,9 % par rapport à 2005, où il s’établissait à 136,1 millions €. Les dépenses sur cette action ont été imputées sur l’action 01. En effet, la nomenclature comptable employée par la Caisse des dépôts et consignations n’a pas permis de distinguer entre les dépenses relatives à l’action 01 et celles relatives à l’action 02 au moment de l’intégration des comptes du FSPOEIE sur le CAS « Pensions ». Action n° 03 : Cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, telles les transferts de cotisations réalisés avec le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC), au titre des titulaires sans droit, les charges financières ainsi que les charges techniques correspondant aux pertes sur créances irrécouvrables et aux excédents de cotisation sur validations. Le montant des crédits consommés s’élève à 1,4 million € (prestations diverses, transferts, pertes sur créances irrécouvrables, excédents de cotisations sur validation et charges financières). Action n° 05 : Les crédits consommés au titre de cette action correspondent aux dépenses des rentes accidents du travail des ouvriers civils des établissements militaires. Sur un total de 57,2 millions € de dépenses, 56,3 millions € correspondent à des versements de rentes. En 2006, le nombre total de bénéficiaires de rentes s’est élevé à 10 336.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p254-t170 pages=254 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6757,7 +6535,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 255 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -6786,7 +6563,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 Les dépenses de cette action s’imputent en totalité sur le titre 2 ; le motif de la non-consommation des crédits est apporté plus haut, sous la rubrique « Éléments transversaux au programme ».
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p256-t212 pages=256 -->
 - **Titre** : ACTION n° 03 : Autres dépenses spécifiques
@@ -6820,7 +6596,6 @@ Ces dépenses regroupent les prestations diverses, les pertes sur créances irr�
 La réintégration des comptes du FSPOEIE dans ceux du FSPOEIE et le passage d’une nomenclature à l’autre n’ont pas permis l’imputation des dépenses sur le titre « Dépenses d’intervention ».
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 257 -->
 
 <!-- tableau id=p257-t212 pages=257 -->
 - **Titre** : ACTION n° 04 : Gestion du régime
@@ -6855,7 +6630,6 @@ Ces dépenses regroupent les frais de gestion du FSPOEIE et ceux du RATOCEM. La 
 Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la justification des crédits consommés s’y rapportant est développée plus haut, sous la rubrique « Éléments transversaux au programme ».
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 259 -->
 
 ## PROGRAMME 743 : PENSIONS MILITAIRES D’INVALIDITÉ ET DES VICTIMES DE GUERRE ET AUTRES PENSIONS
 
@@ -6866,7 +6640,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /sommaire -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6896,7 +6669,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 261 -->
 
 <!-- tableau id=p261-t254 pages=261 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -6922,7 +6694,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -6957,7 +6728,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions CRÉDITS DU PROGRAMME Programme n° 743 263 -->
 
 <!-- tableau id=p263-t237 pages=263 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6990,7 +6760,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7003,7 +6772,6 @@ Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la just
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 743 265 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7039,7 +6807,6 @@ Action n°06 (0,39%)
 Action n°07 (0,03%)
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -7074,7 +6841,6 @@ ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense p
 ACTION n° 07 : Pensions de l’ORTF
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 267 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7106,7 +6872,6 @@ ACTION n° 07 : Pensions de l’ORTF
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p268-t131 pages=268 -->
 - **Titre** : CONSOMMATION
@@ -7142,14 +6907,12 @@ Le responsable de programme prévoit de faire modifier la nomenclature comptable
 Action n° 03 : Ces dépenses en titre 2 correspondent au paiement des pensions d’Alsace-Lorraine dont les crédits nécessaires sont portés par le programme 232 : « Vie politique, cultuelle et associative », placé sous la responsabilité du ministre de l’intérieur et inscrit au sein de la mission « Administration générale et territoriale de l’État ». Action n° 07 : Ces dépenses en titre 2 correspondent au paiement des allocations surcomplémentaires de retraite dont les crédits nécessaires sont portés par le programme 195 : « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite ».
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 269 -->
 
 Un arrêté du 26 juin 1980 a prévu que ces prestations seraient liquidées et payées, pour le compte de l’État, par l’Association pour la prévoyance collective (APC). Pour la fin de la première année d’exercice du CAS Pensions, les écritures comptables relatives à ces prestations, tant en recettes qu’en dépenses, ont été réintégrées en fin d’année dans la comptabilité du CAS. Or, le compte PCE retenu pour retracer la dépense correspondante aux « pensions pour ancienneté », cohérent du point de vue comptable, s’est révélé inadapté du point de vue budgétaire, car relevant du titre 2 pour lequel aucun crédit n’avait été ouvert en loi de finances.
 
 Le responsable du programme mettra tout en œuvre afin d’y remédier dès l’exercice 2007 et au plus tard en 2008.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p270-t170 pages=270 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7208,7 +6971,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 271 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -7240,7 +7002,6 @@ Les crédits inscrits à cette action sont également retracés :
 Les crédits du budget général alimentent les recettes inscrites en regard de la présente action, au sein de la section de compte « Pensions militaires d’invalidité et des victimes de guerre et autres pensions ». La justification des crédits consommés afférents à cette action est développée dans les rapports annuels de performance des programmes du budget général.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p272-t186 pages=272 -->
 - **Titre** : ACTION n° 02 : Réparation
@@ -7278,7 +7039,6 @@ Les crédits du budget général alimentent les recettes inscrites en regard de 
 La justification des crédits consommés afférents à cette action est développée dans le rapport annuel de performance du programme 169 du budget général.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 273 -->
 
 <!-- tableau id=p273-t186 pages=273 -->
 - **Titre** : ACTION n° 03 : Pensions d’Alsace-Lorraine
@@ -7296,7 +7056,6 @@ Hors régularisation relative à la comptabilisation des pensions de décembre 2
 Les dépenses de cette action s’imputent en totalité sur le titre 2 ; la justification des crédits consommés s’y rapportant est développée plus haut, sous la rubrique « Éléments transversaux au programme ».
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p274-t173 pages=274 -->
 - **Titre** : ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
@@ -7333,7 +7092,6 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 La justification des crédits consommés afférents à cette action est développée dans le rapport annuel de performance du programme précité.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 275 -->
 
 <!-- tableau id=p275-t186 pages=275 -->
 - **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
@@ -7369,7 +7127,6 @@ Les crédits inscrits à cette action sont également retracés au programme du 
 La justification des crédits consommés relatifs à la présente action est développée au sein du programme du budget général.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p276-t198 pages=276 -->
 - **Titre** : ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
@@ -7407,7 +7164,6 @@ Les crédits inscrits à cette action sont également retracés au sein du progr
 La justification des crédits consommés relatifs à la présente action est développée au sein du programme du budget général.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2006 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 277 -->
 
 <!-- tableau id=p277-t186 pages=277 -->
 - **Titre** : ACTION n° 07 : Pensions de l’ORTF
@@ -7441,7 +7197,6 @@ Ces dépenses de fonctionnement correspondent aux frais de gestion de l’APC qu
 Ces dépenses correspondent au paiement des rentes d’accidents du travail pour les agents de l’ex ORTF ayant été victime d’un accident du travail survenu avant le 1er octobre 1963. Les crédits nécessaires sont portés par le programme 195 « Régime de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite ». Une partie des dépenses a été consommée à tort sur le titre 2 (voir supra).
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2006 COMPTES DE CONCOURS FINANCIERS Comptes spéciaux 279 -->
 
 ## COMPTES DE CONCOURS FINANCIERS
 
@@ -7469,14 +7224,12 @@ Ces dépenses correspondent au paiement des rentes d’accidents du travail pour
 (+ : excédent ;   - : charge)
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2006 ACCORDS MONÉTAIRES INTERNATIONAUX Comptes spéciaux 281 -->
 
 ## ACCORDS MONÉTAIRES INTERNATIONAUX
 
 Objet : Ce compte de concours financiers retrace, respectivement en recettes et en dépenses, les opérations d’octroi et de remboursement des appels en garantie de convertibilité effectuées par le Trésor au profit des banques centrales liées à la France par un accord monétaire international. Nature des crédits inscrits : Étant donné qu’il intéresse les banques centrales liées à la France par un accord monétaire international, le programme inscrit à ce compte est doté de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Accords monétaires internationaux ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -7506,7 +7259,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 (+ : excédent ;   - : charge)
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Accords monétaires internationaux 283 -->
 
 <!-- tableau id=p283-t233 pages=283 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -7519,7 +7271,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Accords monétaires internationaux ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p284-t233 pages=284 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -7534,7 +7285,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Accords monétaires internationaux 285 -->
 
 <!-- tableau id=p285-t233 pages=285 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -7547,7 +7297,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2006 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 287 -->
 
 ## PROGRAMME 811 : RELATIONS AVEC LES BANQUES CENTRALES LIÉES À LA FRANCE PAR UN ACCORD INTERNATIONAL
 
@@ -7558,7 +7307,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /sommaire -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7599,7 +7347,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2006 Relations avec les banques centrales liées à la France par un accord international CRÉDITS DU PROGRAMME Programme n° 811 289 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -7617,7 +7364,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p290-t237 pages=290 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7645,7 +7391,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Relations avec les banques centrales liées à la France par un accord international Programme n° 811 291 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7659,7 +7404,6 @@ Objet : Ce compte de concours financiers retrace, respectivement en recettes et 
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -7698,7 +7442,6 @@ La garantie de convertibilité accordée par la France fonctionnant pour chacune
 - Zone Comores et BCC.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Relations avec les banques centrales liées à la France par un accord international Programme n° 811 293 -->
 
 Pilotage : Le responsable du programme est : Xavier MUSCA Directeur général du Trésor et de la politique économique.
 
@@ -7711,7 +7454,6 @@ En 2006, la garantie de convertibilité n’a pas eu à jouer. La situation des 
 ACTION n° 01 : Relations avec les banques centrales liées à la France par un accord international
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -7747,7 +7489,6 @@ ACTION n° 01 : Relations avec les banques centrales liées à la France par un 
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2006 Relations avec les banques centrales liées à la France par un accord international JUSTIFICATION AU PREMIER EURO Programme n° 811 295 -->
 
 <!-- tableau id=p295-t170 pages=295 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7807,7 +7548,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Relations avec les banques centrales liées à la France par un accord international Programme n° 811 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -7829,7 +7569,6 @@ des paiements au 31/12/2005
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2006 AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS Comptes spéciaux 297 -->
 
 ## AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
@@ -7840,7 +7579,6 @@ Objet : Ce compte de concours financiers retrace :
 - les avances du Trésor octroyées à d’autres services de l’État ou organismes gérant des services publics : budgets annexes, établissements publics nationaux, services autonomes de l’État, services concédés ou nationalisés, sociétés d’économie mixte, organismes divers de caractère social. Il est débité du montant des avances accordées et crédité des remboursements obtenus.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Avances à divers services de l’État ou organismes gérant des services publics ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -7871,7 +7609,6 @@ Objet : Ce compte de concours financiers retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Avances à divers services de l’État ou organismes gérant des services publics 299 -->
 
 <!-- tableau id=p299-t233 pages=299 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -7886,7 +7623,6 @@ Objet : Ce compte de concours financiers retrace :
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne n° 01 : L’estimation du montant des recettes se fonde sur la prévision des dépenses, qui est elle-même basée sur le montant des avances octroyées ces dernières années. Au final, le montant de ces avances ayant été moindre, le montant des remboursements a également été moins important. Ligne n° 02 : Les recettes attendues au titre du remboursement des avances octroyées aux services de l’État ou organismes gérant des services publics sont par nature difficiles à anticiper puisqu’elles dépendent des capacités de ces organismes à rembourser, en fonction de leur situation de trésorerie. Ce montant a été au final moins important que prévu en raison du rééchelonnement de l’avance consentie à l’Office national interprofessionnel des produits de la mer et de l’aquaculture (OFIMER) pour un montant de 50 millions €, en partie compensé par le remboursement, par l’Association nationale pour la garantie des droits des mineurs (ANGDM), de l’avance octroyée en décembre 2006 pour un montant de 41,35  millions €.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Avances à divers services de l’État ou organismes gérant des services publics ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p300-t233 pages=300 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -7899,7 +7635,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Avances à divers services de l’État ou organismes gérant des services publics 301 -->
 
 <!-- tableau id=p301-t233 pages=301 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -7911,7 +7646,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 303 -->
 
 ## PROGRAMME 821 : AVANCES À DIVERS SERVICES DE L’ÉTAT OU ORGANISMES GÉRANT DES SERVICES PUBLICS
 
@@ -7924,7 +7658,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 <!-- /sommaire -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7947,7 +7680,6 @@ Le bilan de l’emploi des avances du Trésor en 2006 est le suivant :
 - INDICATEUR 1.1 : Respect de la règle de neutralité budgétaire des opérations, pour l’État - INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics CRÉDITS DU PROGRAMME Programme n° 821 305 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7990,7 +7722,6 @@ Le bilan de l’emploi des avances du Trésor en 2006 est le suivant :
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -8015,7 +7746,6 @@ Le bilan de l’emploi des avances du Trésor en 2006 est le suivant :
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics CRÉDITS DU PROGRAMME Programme n° 821 307 -->
 
 <!-- tableau id=p307-t237 pages=307 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8043,7 +7773,6 @@ Le bilan de l’emploi des avances du Trésor en 2006 est le suivant :
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8064,7 +7793,6 @@ Action n°01 (95,40%)
 Action n°02 (4,60%)
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 309 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -8077,7 +7805,6 @@ ACTION n° 01 : Avances du Trésor à l’Agence centrale des organismes d’int
 ACTION n° 02 : Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8094,7 +7821,6 @@ ACTION n° 02 : Avances du Trésor à d’autres services de l’État ou organi
 Source des données : DGTPE. Commentaire technique : La précision et la fiabilité de la réalisation 2006 de l’indicateur sont totales.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 821 311 -->
 
 <!-- tableau id=p311-t184 pages=311 -->
 - **Titre** : INDICATEUR 1.2 : Respect des conditions de durée des avances du Trésor
@@ -8119,7 +7845,6 @@ Commentaires : La précision et la fiabilité de la réalisation 2006 de l’ind
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -8128,7 +7853,6 @@ L’avance consentie à l’ODEADOM a, en réalité, permis le remboursement de 
 Les décisions de rééchelonnement prises pour les avances consenties à l’OFIMER et à l’INRAP résultent d'une part de l’impossibilité pour ces établissements publics de mobiliser dans les délais des ressources pour rembourser les avances arrivées à échéance en 2006, d'autre part du fait que les tutelles techniques ne se sont pas substituées à leurs opérateurs.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 821 313 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -8166,7 +7890,6 @@ Les décisions de rééchelonnement prises pour les avances consenties à l’OF
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p314-t170 pages=314 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8226,7 +7949,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2006 Avances à divers services de l’État ou organismes gérant des services publics JUSTIFICATION AU PREMIER EURO Programme n° 821 315 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -8256,7 +7978,6 @@ La prévision des dépenses se fonde sur le montant des avances octroyées ces d
 - l’avance consentie au dernier trimestre 2006, au titre de l’exercice 2006, était inférieure de 522 millions € au montant prévu.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Avances à divers services de l’État ou organismes gérant des services publics Programme n° 821 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p316-t212 pages=316 -->
 - **Titre** : ACTION n° 02 : Avances du Trésor à d’autres services de l’État ou organismes gérant des services publics
@@ -8286,14 +8007,12 @@ Les avances aux services de l’État ou organismes gérant des services publics
 - de la décision de recourir à une avance du Trésor pour financer un besoin ponctuel de l’Agence nationale pour la garantie des droits de mineurs (ANGDM), pour un montant de 41,35 millions €.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2006 AVANCES À L’AUDIOVISUEL PUBLIC Comptes spéciaux 317 -->
 
 ## AVANCES À L’AUDIOVISUEL PUBLIC
 
 Objet : Ce compte de concours financiers retrace les opérations de recettes et de dépenses relatives à la redevance audiovisuelle. Le compte est débité des avances accordées par l’État aux organismes de l’audiovisuel public. Il est crédité, d’une part des remboursements d’avances correspondant au produit de la redevance audiovisuelle, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances, et d’autre part du montant des dégrèvements de redevance pour motifs sociaux pris en charge par le budget général de l’État.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Avances à l’audiovisuel public ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -8324,7 +8043,6 @@ Objet : Ce compte de concours financiers retrace les opérations de recettes et 
 (+ : excédent ;   - : charge)
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Avances à l’audiovisuel public 319 -->
 
 <!-- tableau id=p319-t233 pages=319 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -8336,7 +8054,6 @@ Objet : Ce compte de concours financiers retrace les opérations de recettes et 
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Avances à l’audiovisuel public ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p320-t233 pages=320 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -8352,7 +8069,6 @@ Objet : Ce compte de concours financiers retrace les opérations de recettes et 
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Avances à l’audiovisuel public 321 -->
 
 <!-- tableau id=p321-t233 pages=321 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -8364,7 +8080,6 @@ Objet : Ce compte de concours financiers retrace les opérations de recettes et 
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2006 Avances aux organismes de l’audiovisuel public Programme n° 822 323 -->
 
 ## PROGRAMME 822 : AVANCES AUX ORGANISMES DE L’AUDIOVISUEL PUBLIC
 
@@ -8377,7 +8092,6 @@ Objet : Ce compte de concours financiers retrace les opérations de recettes et 
 <!-- /sommaire -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Avances aux organismes de l’audiovisuel public Programme n° 822 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8404,7 +8118,6 @@ L’objectif de conservation et de valorisation du patrimoine audiovisuel franç
 Enfin, les organismes de l’audiovisuel public ont respecté l’objectif de gérer efficacement les fonds publics, en donnant la priorité aux dépenses de programmes, ainsi que l’objectif d’assurer la maîtrise de l’emploi dans l’audiovisuel public. En effet, la structure des charges des sociétés de l’audiovisuel public est proche de la cible et les sociétés ont bien privilégié les dépenses en programmes qui représentent ainsi environ 70 % des charges opérationnelles d’ARTE France comme des chaînes du groupe France Télévisions. Les indicateurs liés aux dépenses de personnels et au recours à l’intermittence sont également maîtrisés.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 822 Avances aux organismes de l’audiovisuel public 325 -->
 
 Par ailleurs, 2006 a consacré la poursuite de la négociation des contrats d’objectifs et de moyens (COM) qui doivent, aux termes de l’article 53–I de la loi du 30 septembre 1986, lier l'État et les organismes du service public de l’audiovisuel.
 
@@ -8437,7 +8150,6 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 - INDICATEUR 4.1 : Part des charges de personnel dans les charges d’exploitation (tous organismes) - INDICATEUR 4.2 : Évolution de la part de l’emploi intermittent par rapport à l’emploi total
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Avances aux organismes de l’audiovisuel public Programme n° 822 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8486,7 +8198,6 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2006 Avances aux organismes de l’audiovisuel public CRÉDITS DU PROGRAMME Programme n° 822 327 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -8517,7 +8228,6 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Avances aux organismes de l’audiovisuel public Programme n° 822 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p328-t237 pages=328 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8545,7 +8255,6 @@ France - INDICATEUR 1.4 : Évolution du budget d’approvisionnement en programm
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2006 Avances aux organismes de l’audiovisuel public CRÉDITS DU PROGRAMME Programme n° 822 329 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -8567,7 +8276,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Avances aux organismes de l’audiovisuel public Programme n° 822 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8597,7 +8305,6 @@ Action n°04 (2,10%)
 Action n°05 (2,84%)
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 822 Avances aux organismes de l’audiovisuel public 331 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -8630,7 +8337,6 @@ ACTION n° 04 : Radio France Internationale
 ACTION n° 05 : Institut national de l’audiovisuel
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Avances aux organismes de l’audiovisuel public Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8665,7 +8371,6 @@ Précision méthodologique : volume de chansons d’expression française diffus
 Commentaires techniques : Seule la programmation du Mouv’ est ici concernée. Le recours à des mesures Yacast, qui en terme d’analyse de contenus musicaux constituent l’outil de référence parmi les professionnels de la radio, aurait renforcé la fiabilité des indicateurs 1.1 et 1.2. Leur unité de mesure, fondée sur le nombre de titres diffusés (et non le volume horaire ici retenu) permet de rendre compte précisément de la diversité de la programmation musicale. Ces pourquoi les indicateurs du PAP 2007 ont été ajustés selon ces orientations.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Avances aux organismes de l’audiovisuel public 333 -->
 
 <!-- tableau id=p333-t190 pages=333 -->
 - **Titre** : INDICATEUR 1.3 : Part des nouveaux talents dans la programmation de chanson d’expression française de Radio France
@@ -8710,7 +8415,6 @@ Précisions méthodologiques : volume de programmes sous-titrés (en heures), ra
 Commentaires techniques : Pour France Télévisions, seuls les programmes de France 2, France 3 et France 5 sont concernés. France 4 n’est pas soumise à l’obligation de diffusion de programmes sous-titrés pour 2006.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Avances aux organismes de l’audiovisuel public Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 <!-- tableau id=p334-t179 pages=334 -->
 - **Titre** : INDICATEUR 1.6 : Audience cumulée hebdomadaire de France Télévisions et d’Arte France
@@ -8750,7 +8454,6 @@ Précision méthodologique : pourcentage des auditeurs ayant écouté les antenn
 Commentaires techniques : un changement de méthodologie mis en œuvre par Médiamétrie à partir de septembre 2006 (qui comprend le retrait des jours de moindre activité) rend impossible la comparaison des résultats 2006 avec ceux des exercices précédents. Par ailleurs, dans le cadre du PAP 2007 et du COM, compte tenu de leurs formats radiophoniques et de leur écoute plus ponctuelle, l’audience des chaînes France Culture et France Musiques sera indiquée sur une période de trois semaines (panel Médiamétrie).
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Avances aux organismes de l’audiovisuel public 335 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -8775,7 +8478,6 @@ L’année 2006 a été marquée par l’intégration dans le panel MEDIAMAT de 
 Part des programmes d’Arte France adaptée au public sourd et malentendant, hors publicité et habillage antenne : L’objectif fixé en début d’année (644 heures) n’a pas pu être complètement atteint (599 heures). Malgré tout, l’augmentation du nombre d’heures sous-titrées en 2006 est importante : +28 % par rapport à 2005. Le stade des 50 % d’heures sous-titrées a été dépassé sur 2006. En 2007, plus de 60 % des heures devront être sous-titrées.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Avances aux organismes de l’audiovisuel public Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 Audience cumulée hebdomadaire d’Arte France : L’audience est en léger fléchissement, dans un contexte de concurrence accrue des nouvelles chaînes de la TNT. C’est pourquoi ARTE a élaboré une nouvelle grille de programmes pour 2007 afin d’améliorer son audience. Au-delà de 2007, les discussions sur le contrat d’objectifs et de moyens de la chaîne ont conduit à fixer également un objectif de légère croissance de l’audience cumulée pour dépasser 25 % d’ici 2011.
 
@@ -8788,7 +8490,6 @@ Audience cumulée en jour moyen du lundi au vendredi de Radio France  : Les rés
 Ces résultats et les tendances constatées dans l’évolution de l’écoute radio confirment le caractère ambitieux de l’objectif prévu par le COM de maintien des audiences au niveau de 2006. Dans ce contexte, Radio France a entamé un programme de recherches qualitatives dans le but de mieux comprendre les différents auditoires et ainsi répondre le mieux possible à leurs attentes. Au cours de la saison 2005-2006, Radio France a travaillé plus spécifiquement avec les auditeurs de France Musiques et de France Info et sur le lien qu’ils entretiennent avec l’information.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Avances aux organismes de l’audiovisuel public 337 -->
 
 ## OBJECTIF n° 2 : Assurer la conservation et la valorisation du patrimoine audiovisuel (du point de vue du contribuable)
 
@@ -8819,7 +8520,6 @@ En 2006, l’INA a sauvegardé 66 553 heures de programmes dont 12 176 heures de
 Suivi du chiffre d'affaires issu des cessions de droits : cet indicateur doit permettre de favoriser la valorisation des collections de l’INA. L’indicateur est légèrement plus élevé en 2006 que dans la prévision 2006, en raison notamment d’une forte progression de la vente d’extraits.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Avances aux organismes de l’audiovisuel public Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 3 : Gérer efficacement les fonds publics consacrés à l’audiovisuel, en donnant la priorité aux dépenses de programmes (du point de vue du citoyen et du contribuable)
 
@@ -8862,7 +8562,6 @@ Source des données : RFO.
 Commentaires techniques : le chiffre indiqué exprime la part d’exposition des productions propres de RFO sur la diffusion totale. Cet indicateur n’a pas été retenu dans le PAP 2007.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Avances aux organismes de l’audiovisuel public 339 -->
 
 <!-- tableau id=p339-t154 pages=339 -->
 - **Titre** : INDICATEUR 3.4 : Coût de l’heure produite et diffusée par Radio France
@@ -8895,7 +8594,6 @@ Part des dépenses de programmes dans les dépenses totales d’ARTE France : co
 Coût de l’heure produite et diffusée par Radio France : conformément à l’évolution anticipée par le contrat d’objectifs et de moyens de Radio France, cet indicateur évolue à la hausse entre 2005 et 2006, étant donnée la grande stabilité des volumes de programmes diffusés, à opposer aux glissements du numérateur. Il est par ailleurs rappelé que cet indicateur ne peut offrir qu’une mesure très synthétique de l’évolution de la productivité apparente de Radio France, sachant qu’une diminution ou augmentation du coût de l’heure diffusée n’est pas en soi un gage de bonne ou mauvaise performance, et qu’elle doit être analysée à l’aune du contenu et de la densité des programmes. Ainsi, l’indicateur agrège des programmes produits et diffusés localement et nationalement ; des programmes très simples (fil musical par exemple) et très élaborés (documentaires, informations, fictions).
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Avances aux organismes de l’audiovisuel public Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 4 : Assurer la maîtrise de l’emploi et de la masse salariale (du point de vue du citoyen et du contribuable)
 
@@ -8960,7 +8658,6 @@ Source des données : comptes sociaux des sociétés.
 Précision méthodologique : numérateur : ETPT intermittents et cachetiers ; dénominateur : total des ETPT.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 822 Avances aux organismes de l’audiovisuel public 341 -->
 
 ## ANALYSE DES RÉSULTATS
 
@@ -8992,7 +8689,6 @@ Part des charges de personnel dans les charges d'exploitation : l’augmentation
 Part des charges de personnel dans les charges d'exploitation : RFI connaît une constante augmentation de la part des frais de personnel dans le total des charges d'exploitation qui passe de 47,8 % en 2003 à 51,9 % en 2006 (ces chiffres sont encore susceptibles de modifications car les comptes 2006 de RFI n’ont pas encore été arrêtés par le conseil d’administration). Cette tendance s'explique d'une part par la progression régulière des charges de personnel du fait de l'évolution mécanique de la masse salariale et des accords signés mais aussi par la maîtrise des charges d'exploitation. En effet, entre 2003 et 2006 la progression des charges de personnel a été de +10 % alors que, sur la même période, les charges d'exploitation ont augmenté de 1,4 % seulement. Cette faible augmentation est imputable à la diminution des frais de diffusion en ondes courtes et notamment à la renégociation du contrat TDF qui a commencé à produire ses effets en 2006 mais aussi à un effort de maîtrise de l'ensemble des charges d'exploitation. S’agissant plus précisément du réalisé 2006, le ratio des charges de personnel dans les charges d'exploitation s'établit à 51,9 % pour une prévision de 50,8 %. L'écart entre ces deux ratios est imputable à la différence importante entre les frais de personnels budgétés et les réalisations (67,3 millions € contre 69,3 millions €, soit une différence de + 2 millions €). Cette variation est due à une réévaluation de l'estimation des provisions pour congés payés et indemnités de départs à la retraite demandée par les commissaires aux comptes de RFI, qui représente une progression de 4 millions €. Ce montant pourra être modifié si l’évaluation du risque financier correspondant est affinée par RFI. Malgré cet écart sur les frais de personnel la variation des charges d'exploitation entre le budget et le réalisé n'est que de 0,8 % (132,6 millions € contre 133,6 millions € réalisés), du fait essentiellement de l'impact de la renégociation du contrat TDF déjà évoquée plus haut.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Avances aux organismes de l’audiovisuel public Programme n° 822 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 L’analyse détaillée des comptes 2006 de RFI permettra de vérifier et d’affiner cette analyse.
 
@@ -9001,7 +8697,6 @@ L’analyse détaillée des comptes 2006 de RFI permettra de vérifier et d’af
 Part des charges de personnel dans les charges d'exploitation : en 2006, l’indicateur correspond à la masse salariale du personnel permanent (57,1 millions €) rapportée au total des charges d’exploitation (98,1 millions €). La masse salariale de personnel permanent en 2006 est en ligne avec les prévisions (+ 0,3 million €) et les charges d’exploitation sont en économie par rapport à la prévision pour 2006 (98,1 millions € contre une prévision à 99,7 millions €). Ainsi, si l’indicateur dépasse en 2006 les prévisions, c’est en raison d’une bonne maîtrise des charges d’exploitation.
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 343 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -9045,7 +8740,6 @@ Part des charges de personnel dans les charges d'exploitation : en 2006, l’ind
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p344-t170 pages=344 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -9105,7 +8799,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 345 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -9149,7 +8842,6 @@ Comme le montre le compte de résultat ci-dessous, l’année 2006 consacre la p
 Cela a notamment été rendu possible par une progression de + 4,6 % du chiffre d’affaires du groupe par rapport au précédent exercice (2 853 millions € en 2006 contre 2 727 millions € en 2005). Hors consolidation de France 24, soit à périmètre comparable 2005, le chiffre d’affaires du groupe progresse de 4,0 %, notamment grâce à l’augmentation importante des recettes de publicité et de parrainage (833,6 millions € en 2006, contre 780,5 millions € en 2005, soit
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 + 6,8 % par rapport à 2005). En 2006, la redevance représente 64,3 % du chiffre d’affaires, contre 65,9 % en 2005 à structure constante.
 
@@ -9170,7 +8862,6 @@ Quant à la structure financière, celle-ci reste satisfaisante :
 - la trésorerie nette (hors France 24) progresse et s’élève à 114,2 millions € au 31 décembre 2006 (contre 112,4 millions € fin 2005). En intégrant France 24, elle s’élève à 137,9 millions €, mais ce solde a peu de sens dans la mesure où FTV ne peut mobiliser la trésorerie de France 24.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 347 -->
 
 ## CHIFFRES CLÉS DE FRANCE TÉLÉVISIONS
 
@@ -9199,7 +8890,6 @@ Quant à la structure financière, celle-ci reste satisfaisante :
 [^8]: 8 Un compte de résultat 2004 pro forma (tenant compte de RFO en année pleine alors que la société a été intégrée au 1er juillet 2004) a été établi lors de la clôture des comptes 2005 afin de permettre une comparaison entre les deux exercices. 9 Pour 2005, le nombre indiqué correspond à un pro forma tenant compte de l’intégration de France 24.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p348-t140 pages=348 -->
 - **Titre** : Comptes annuels 2006 :
@@ -9248,7 +8938,6 @@ Quant à la structure financière, celle-ci reste satisfaisante :
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 349 -->
 
 <!-- tableau id=p349-t165 pages=349 -->
 - **Titre** : COMPTE DE RÉSULTAT CONSOLIDÉ
@@ -9287,7 +8976,6 @@ Quant à la structure financière, celle-ci reste satisfaisante :
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p350-t199 pages=350 -->
 - **Titre** : ACTION n° 02 : Arte France
@@ -9331,7 +9019,6 @@ La gestion 2006 de la société ARTE France se traduit par un résultat positif.
 Par ailleurs, ARTE France a maintenu ses efforts en faveur de la création audiovisuelle et cinématographique, avec près de 93,1 millions € investis dans la production et l’achat de programmes, dont 75,9 millions € en production d’œuvres (fictions, cinéma, documentaire, spectacles, magazines).
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 351 -->
 
 ## Comptes annuels 2006 d’Arte
 
@@ -9386,7 +9073,6 @@ Les comptes ci-dessous sont prévisionnels. Ils n’ont encore été ni analysé
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p352-t246 pages=352 -->
 | A C T I F N E T | 2006 | 2005 |
@@ -9434,7 +9120,6 @@ Les comptes ci-dessous sont prévisionnels. Ils n’ont encore été ni analysé
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 353 -->
 
 Groupe et associés 1 251 188 1 114 909
 
@@ -9492,7 +9177,6 @@ TOTAL GÉNÉRAL 163 563 702 163 149 864
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p354-t174 pages=354 -->
 - **Titre** : ACTION n° 03 : Radio France
@@ -9526,7 +9210,6 @@ L’audience diminue légèrement, en audience cumulée dans le cadre d’un eff
 L’année 2006 a également été consacrée au renforcement du dialogue social et la signature de nombreux accords d’entreprise, ainsi que par le lancement de la gestion prévisionnelle des emplois et des compétences.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 355 -->
 
 ## 2. Les comptes 2006 de Radio France : un résultat d’exploitation en progression, positif pour la quatrième année consécutive :
 
@@ -9579,7 +9262,6 @@ S’agissant des investissements, ceux liés au chantier de réhabilitation de l
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p356-t147 pages=356 -->
 - **Titre** : CHARGES DE PERSONNEL DE RADIO FRANCE :
@@ -9644,7 +9326,6 @@ Emplois  (ETP) (personnels permanents et occasionnels)
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 357 -->
 
 <!-- tableau id=p357-t151 pages=357 -->
 - **Titre** : BILAN - PASSIF
@@ -9704,7 +9385,6 @@ Emplois  (ETP) (personnels permanents et occasionnels)
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p358-t355 pages=358 -->
 - **Titre** : ACTION n° 04 : Radio France Internationale
@@ -9744,7 +9424,6 @@ Par ailleurs, malgré des marges de manœuvres restreintes, la société est par
 Les comptes de RFI étant arrêtés au mois de juin, il n’est pas possible, à ce stade, de communiquer des informations exhaustives sur la gestion 2006 de RFI.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 359 -->
 
 Comme cela a été acté lors de l’adoption du budget 2006, l’entreprise dégagera un résultat net déficitaire, du fait de l’abandon de 10,9 millions € de créances accordé à TDF dans le cadre de la renégociation du contrat ondes courtes. La renégociation du contrat avec TDF permet toutefois à RFI de dégager une économie pérenne de 5,6 millions € sur la période 2006-2011. La société bénéficie ainsi depuis 2006 d’une économie annuelle pérenne de 0,5 à 1 million € sur sa facture ondes courtes TDF.
 
@@ -9782,7 +9461,6 @@ En termes d’amélioration de la gestion de l’établissement, une modernisati
 Au total, sur 19 indicateurs contenus dans le COM 2005-2009, 16 ont été atteints voire dépassés.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Avances aux organismes de l’audiovisuel public Programme n° 822 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p360-t150 pages=360 -->
 - **Titre** : COMPTE DE RÉSULTAT :
@@ -9845,7 +9523,6 @@ Les dépenses de personnel permanent atteignent 57,1 millions € en 2006 et son
 [^10]: 10 Décision modificative du budget 2006, adoptée par le conseil d’administration du 21 décembre 2006. Cette décision de transfert de 3,9 millions € de redevance était motivée par la reprise, de montant équivalent, d’une provision exceptionnelle liée à un contentieux avec la société Technicolor.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 822 Avances aux organismes de l’audiovisuel public 361 -->
 
 De même, les dépenses de personnel non permanent et intermittents en 2006 atteignent 6,1 millions €, ce qui représente une hausse de 0,4 million € par rapport au réalisé 2005.
 
@@ -9885,7 +9562,6 @@ Les montants d’investissement affectés au PSN en 2006 s’élèvent à 7,2 mi
 Enfin, la trésorerie de l’INA s’élève au 31 décembre 2006 à 31 millions €, soit une baisse de 2,5 millions € par rapport au 31 décembre 2005. La trésorerie de l’institut a progressé de près de 170 % depuis 2002.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2006 AVANCES AUX COLLECTIVITÉS TERRITORIALES Comptes spéciaux 363 -->
 
 ## AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
@@ -9896,7 +9572,6 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Avances aux collectivités territoriales ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -9935,7 +9610,6 @@ Objet : Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales 365 -->
 
 <!-- tableau id=p365-t233 pages=365 -->
 - **Titre** : RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -9967,7 +9641,6 @@ En 2006, il n’y a pas eu de recettes sur la section, pour les raisons suivante
 - aucune dépense n’ayant finalement été effectuée en 2005, aucune recette n’a été versée en 2006.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Avances aux collectivités territoriales ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 2 : Les recettes de la section sont de deux types :
 
@@ -9999,7 +9672,6 @@ Cet écart de 842 millions € tient donc pour l’essentiel à une surestimatio
 Concernant la part de TIPP transférée à compter de 2006 aux départements en compensation des charges de RMI et RMA, le montant inscrit en LFI correspondait au montant garanti par l’État, soit 4 942 millions €. En exécution, les recettes de TIPP s’inscrivent globalement en moins-value par rapport à la prévision de LFI, à hauteur de 155 millions €. Ce moindre encaissement est toutefois neutre pour les départements puisqu’il est de facto pris à sa charge par l’État, qui garantit un versement égal à ce montant de 4 942 millions € (cf. dépenses).
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales 367 -->
 
 <!-- tableau id=p367-t233 pages=367 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -10018,7 +9690,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Avances aux collectivités territoriales ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p368-t233 pages=368 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -10037,7 +9708,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 371 -->
 
 ## PROGRAMME 832 : AVANCES AUX COLLECTIVITÉS ET ÉTABLISSEMENTS PUBLICS, TERRITOIRES, ÉTABLISSEMENTS ET ÉTATS D’OUTRE-MER
 
@@ -10048,7 +9718,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /sommaire -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10080,7 +9749,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer CRÉDITS DU PROGRAMME Programme n° 832 373 -->
 
 <!-- tableau id=p373-t254 pages=373 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -10108,7 +9776,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -10147,7 +9814,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer CRÉDITS DU PROGRAMME Programme n° 832 375 -->
 
 <!-- tableau id=p375-t237 pages=375 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10175,7 +9841,6 @@ Concernant la part de TIPP transférée à compter de 2006 aux départements en 
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -10202,7 +9867,6 @@ Action n°03 (0,00%)
 Action n°04 (0,00%)
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 377 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -10225,7 +9889,6 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -10254,7 +9917,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer JUSTIFICATION AU PREMIER EURO Programme n° 832 379 -->
 
 <!-- tableau id=p379-t131 pages=379 -->
 - **Titre** : CONSOMMATION
@@ -10270,7 +9932,6 @@ ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du 
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p380-t170 pages=380 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10330,7 +9991,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2006 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer JUSTIFICATION AU PREMIER EURO Programme n° 832 381 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -10362,7 +10022,6 @@ Les crédits réservés à la procédure centralisés, se sont élevés, en loi 
 En 2006, aucune avance de plus de 45 735 € n'a été demandée par le ministre de l'économie, des finances et de l'industrie.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Avances aux collectivités et établissements publics, territoires, établissements et États d’outre-mer Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p382-t211 pages=382 -->
 - **Titre** : ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
@@ -10390,7 +10049,6 @@ Ces avances, qui doivent être remboursées sur le produit de l’emprunt réali
 Aucune avance n’a été accordée à ce titre depuis plusieurs années. En 2006, aucune avance n'a même été demandée.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 385 -->
 
 ## PROGRAMME 833 : AVANCES SUR LE MONTANT DES IMPOSITIONS REVENANT AUX RÉGIONS, DÉPARTEMENTS, COMMUNES, ÉTABLISSEMENTS ET DIVERS ORGANISMES
 
@@ -10403,7 +10061,6 @@ Aucune avance n’a été accordée à ce titre depuis plusieurs années. En 200
 <!-- /sommaire -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -10440,7 +10097,6 @@ Ainsi, la quasi-totalité (99,8 %) des versements a pu être effectuée aux coll
 - INDICATEUR 3.1 : Pourcentage des trop-perçus constatés au cours de l’année n-1 et apurés au 31 décembre de l’année n
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 387 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10481,7 +10137,6 @@ Ainsi, la quasi-totalité (99,8 %) des versements a pu être effectuée aux coll
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -10504,7 +10159,6 @@ Ainsi, la quasi-totalité (99,8 %) des versements a pu être effectuée aux coll
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers CRÉDITS DU PROGRAMME Programme n° 833 organismes 389 -->
 
 <!-- tableau id=p389-t237 pages=389 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10540,7 +10194,6 @@ Ainsi, la quasi-totalité (99,8 %) des versements a pu être effectuée aux coll
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -10554,7 +10207,6 @@ Ainsi, la quasi-totalité (99,8 %) des versements a pu être effectuée aux coll
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 391 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -10563,7 +10215,6 @@ Finalités : Ce programme a pour finalité de garantir, aux collectivités local
 ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10582,7 +10233,6 @@ Objectif rattaché à l’action n° 01 : Avances sur le montant des impositions
 Commentaire : Les versements devaient être effectués avant le 31 décembre 2006 pour le mois de janvier, et avant le 25 du mois s’agissant des autres mois. Ces dates limites ont été respectées.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 393 -->
 
 ## OBJECTIF n° 2 : Assurer aux collectivités une recette certaine correspondant à la totalité des taxes et impositions directes locales émises au titre d’une année donnée (du point de vue de l’usager)
 
@@ -10611,7 +10261,6 @@ Objectif rattaché à l’action n° 01 : Avances sur le montant des impositions
 Commentaire : Sur un en-cours de trop-perçus s’élevant à 47,034 millions €, les remboursements intervenus se sont élevés à 37,241 millions €.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -10647,7 +10296,6 @@ Commentaire : Sur un en-cours de trop-perçus s’élevant à 47,034 millions �
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 395 -->
 
 <!-- tableau id=p395-t170 pages=395 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10707,7 +10355,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -10740,7 +10387,6 @@ L’imputation sur cette catégorie d’AE consommées résulte d’une erreur d
 L’imputation sur cette catégorie d’AE consommées résulte d’une erreur de restitution comptable. Dans les faits, ces AE ont été consommées sur le titre 7 : « Dépenses d’opérations financières », conformément à l’objet du programme 833.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2006 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 397 -->
 
 <!-- tableau id=p397-t189 pages=397 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10772,7 +10418,6 @@ L’imputation sur cette catégorie d’AE consommées résulte d’une erreur d
 L’imputation sur cette catégorie d’AE consommées résulte d’une erreur de restitution comptable. Dans les faits, ces AE ont été consommées sur le titre 7 : « Dépenses d’opérations financières », conformément à l’objet du programme 833.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p398-t198 pages=398 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -10811,7 +10456,6 @@ La part des crédits correspondants aux remboursements et dégrèvements se trou
 Les dépenses effectuées (4 940 millions €) présentent un écart de 2 millions € avec le montant inscrit en LFI (4 942 millions €). Cette différence correspond à un montant versé en 2007 au titre de l’année 2006.
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2006 PRÊTS À DES ÉTATS ÉTRANGERS Comptes spéciaux 399 -->
 
 ## PRÊTS À DES ÉTATS ÉTRANGERS
 
@@ -10836,7 +10480,6 @@ Objet : Ce compte de concours financiers est composé de trois sections :
 - créditée des remboursements sur les prêts à l’AFD. Nature des crédits inscrits : Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Prêts à des États étrangers ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -10881,7 +10524,6 @@ Objet : Ce compte de concours financiers est composé de trois sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Prêts à des États étrangers 401 -->
 
 <!-- tableau id=p401-t233 pages=401 -->
 - **Titre** : RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -10914,7 +10556,6 @@ En effet, une telle opération donne lieu au décaissement d’un nouveau prêt 
 Sur l’année 2006, les recettes ont été supérieures de 62 millions € aux recettes prévues en LFI 2006. Cette différence résulte pour partie de l’accord de remboursement anticipé conclu entre l’Algérie et le Club de Paris le 11 mai 2006 (+ 28 millions €) et d’un paiement non anticipé en LFI de 80 millions € résultant de l’accord conclu entre le Nigéria et le Club de Paris le 20 octobre 2005. Cette augmentation des recettes a en partie été compensée par des montants remboursés par refinancement inférieurs aux montants prévus en LFI 2006 en raison d’opérations de refinancement qui ne sont pas intervenues dans le calendrier ou les conditions escomptées.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Prêts à des États étrangers ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p402-t233 pages=402 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
@@ -10933,7 +10574,6 @@ Sur l’année 2006, les recettes ont été supérieures de 62 millions € aux 
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Prêts à des États étrangers 403 -->
 
 <!-- tableau id=p403-t233 pages=403 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
@@ -10952,7 +10592,6 @@ Sur l’année 2006, les recettes ont été supérieures de 62 millions € aux 
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 405 -->
 
 ## PROGRAMME 851 : PRÊTS À DES ÉTATS ÉTRANGERS, DE LA RÉSERVE PAYS ÉMERGENTS, EN VUE DE FACILITER LA RÉALISATION DE PROJETS D’INFRASTRUCTURE
 
@@ -10965,7 +10604,6 @@ Sur l’année 2006, les recettes ont été supérieures de 62 millions € aux 
 <!-- /sommaire -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -10990,7 +10628,6 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 - INDICATEUR 1.1 : Pourcentage de protocoles de prêt signés au cours de l’année n-2 ayant donné lieu à l’imputation d’un contrat dans les deux ans après la signature (mesuré l’année de l’imputation)
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 407 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11033,7 +10670,6 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -11058,7 +10694,6 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure CRÉDITS DU PROGRAMME Programme n° 851 409 -->
 
 <!-- tableau id=p409-t237 pages=409 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11086,7 +10721,6 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -11100,7 +10734,6 @@ De nouveaux protocoles ont été signés en 2006 dont un prêt de 200 millions �
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 411 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -11117,7 +10750,6 @@ Depuis la création de la Réserve pays émergents (RPE), en 1998, des financeme
 ACTION n° 01 : Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11150,7 +10782,6 @@ Pour l’année 2006, l’indicateur s‘établit à 80 %, pour une prévision �
 Ce résultat doit s’apprécier dans une perspective de moyen terme, en tenant compte de plusieurs éléments. En effet, différents facteurs exogènes, indépendants de l’activité du programme (évolution de la conjoncture économique dans les pays concernés, forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation des marchés, etc.), conditionnent pour une large part la concrétisation de ces décisions, notamment en termes de délais. Ces circonstances expliquent également la variabilité annuelle du nombre de projets concernés, et donc la « volatilité » des résultats de l’indicateur d’une année sur l’autre.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 413 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -11186,7 +10817,6 @@ Ce résultat doit s’apprécier dans une perspective de moyen terme, en tenant 
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p414-t170 pages=414 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -11246,7 +10876,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers, de la Réserve pays émergents, en vue de faciliter la réalisation de projets d’infrastructure JUSTIFICATION AU PREMIER EURO Programme n° 851 415 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -11280,7 +10909,6 @@ La consommation d’AE de l’année 2006 est exceptionnellement élevée, en ra
 Les nouveaux engagements au titre des protocoles signés en 2006 s’élèvent à 15,4 millions €. Du fait de problèmes techniques, l’imputation d’un financement de 200  millions € pour un projet de transport en Asie signé en octobre 2006 n’a pu être réalisée que sur l’année 2007.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 417 -->
 
 ## PROGRAMME 852 : PRÊTS À DES ÉTATS ÉTRANGERS POUR CONSOLIDATION DE DETTES ENVERS LA FRANCE
 
@@ -11293,7 +10921,6 @@ Les nouveaux engagements au titre des protocoles signés en 2006 s’élèvent �
 <!-- /sommaire -->
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11318,7 +10945,6 @@ Pour ces raisons, la France travaille actuellement avec les institutions financi
 - INDICATEUR 1.1 : Pourcentage des pays qui ont bénéficié, avec succès, de l’initiative en faveur des pays pauvres très endettés
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 419 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11359,7 +10985,6 @@ Pour ces raisons, la France travaille actuellement avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -11382,7 +11007,6 @@ Pour ces raisons, la France travaille actuellement avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers pour consolidation de dettes envers la France CRÉDITS DU PROGRAMME Programme n° 852 421 -->
 
 <!-- tableau id=p421-t237 pages=421 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11410,7 +11034,6 @@ Pour ces raisons, la France travaille actuellement avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -11424,7 +11047,6 @@ Pour ces raisons, la France travaille actuellement avec les institutions financi
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers pour consolidation de dettes envers la France RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 852 423 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -11451,7 +11073,6 @@ S'agissant des opérations d'annulation de créances, des crédits budgétaires 
 ACTION n° 01 : Prêts résultant de l’exécution d’accords conclus avec les gouvernements étrangers et portant consolidation des dettes de leur pays envers la France
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11472,7 +11093,6 @@ L’indicateur a été modifié pour tirer profit de la création du cadre d’a
 Le niveau de cet indicateur démontre l’importance pour les pays en développement de maîtriser, après avoir bénéficié des initiatives d’annulation de dette, leurs politiques économiques, notamment de réendettement. Sans maîtrise du réendettement, c’est la trajectoire de développement et de croissance de ces pays qui peut se trouver potentiellement fragilisée. L’effet positif des politiques d’annulation de dette se trouverait alors remis en cause.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 425 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -11508,7 +11128,6 @@ Le niveau de cet indicateur démontre l’importance pour les pays en développe
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p426-t170 pages=426 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -11568,7 +11187,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2006 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 427 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -11604,7 +11222,6 @@ Les 7 millions € restants ont concerné les accords de restructuration de dett
 L’écart de 225 millions € avec les prévisions s’explique par l’anticipation en LFI de conclusions d’accords de restructuration de dette qui ne se sont pas toutes concrétisées. Certains de ces accords sont susceptibles d’intervenir en 2007 ; pour d’autres, la situation économique et financière des pays concernés a pu s’améliorer, rendant caduque la nécessité d’un accord de restructuration de dette.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2006 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 429 -->
 
 ## PROGRAMME 853 : PRÊTS À L’AGENCE FRANÇAISE DE DÉVELOPPEMENT EN VUE DE FAVORISER LE DÉVELOPPEMENT ÉCONOMIQUE ET SOCIAL DANS DES ÉTATS ÉTRANGERS
 
@@ -11615,7 +11232,6 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 <!-- /sommaire -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11656,7 +11272,6 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2006 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États CRÉDITS DU PROGRAMME Programme n° 853 étrangers 431 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -11679,7 +11294,6 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p432-t237 pages=432 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11707,7 +11321,6 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 433 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -11721,7 +11334,6 @@ L’écart de 225 millions € avec les prévisions s’explique par l’anticip
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -11750,14 +11362,12 @@ Les objectifs du présent programme reprennent les orientations françaises en m
 - Assurer une gestion efficace et rigoureuse des crédits octroyés à l'aide au développement (Objectif n° 3 du programme déjà cité). Pilotage : Le responsable du programme est le Directeur général du Trésor et de la politique économique. Le programme est mis en œuvre par le biais du financement de l'AFD.
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États Programme n° 853 étrangers 435 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
 ACTION n° 01 : Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLR 2006 -->
 
 <!-- tableau id=p436-t052 pages=436 -->
 | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers | Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers |
@@ -11799,7 +11409,6 @@ ACTION n° 01 : Prêts à l’Agence française de développement en vue de favo
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2006 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États JUSTIFICATION AU PREMIER EURO Programme n° 853 étrangers 437 -->
 
 <!-- tableau id=p437-t170 pages=437 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -11859,7 +11468,6 @@ des paiements au 31/12/2005
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Prêts à l’Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -11893,14 +11501,12 @@ Les AE demandées étaient destinées, d’une part (pour 210 millions €) à c
 L’écart important entre la restitution de consommation des AE et la prévision en LFI s’explique par le fait que la consommation des engagements juridiques, à la suite d'une erreur technique de saisie dans le système d'information budgétaire, n'a été comptabilisée qu'à hauteur des paiements effectués. Une régularisation portant sur les AE sera opérée dans le système d'information en 2007.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2006 PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS Comptes spéciaux 439 -->
 
 ## PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 Objet : Ce compte de concours financiers connaît cinq subdivisions : 1° les « Avances aux fonctionnaires de l’État pour l’acquisition de moyens de transport » (ligne de recettes n° 01 et action n° 01 du programme) : ce régime d’avances a été institué par l’article 79 de la loi n° 47-1465 du 8 août 1947, dont les conditions d’application ont été redéfinies par le décret n° 96-890 du 7 octobre 1996 ; 2° les « Avances aux agents de l’État pour l’amélioration de l’habitat » (ligne de recettes n° 02 et action n° 02 du programme) ; 3° les « Avances aux associations participant à des tâches d’intérêt général » (ligne de recettes n° 03 et action n° 03 du programme) ; 4° les « Avances aux agents de l’État à l’étranger pour la prise en location d’un logement » (ligne de recettes n° 04 et action n° 04 du programme) ; 5° les « Prêts pour le développement économique et social » (ligne de recettes n° 05 et action n° 05 du programme), qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ## ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS
 
@@ -11931,7 +11537,6 @@ Objet : Ce compte de concours financiers connaît cinq subdivisions : 1° les «
 (+ : excédent ;   - : charge)
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Prêts et avances à des particuliers ou à des organismes privés 441 -->
 
 <!-- tableau id=p441-t233 pages=441 -->
 - **Titre** : RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
@@ -11947,7 +11552,6 @@ Objet : Ce compte de concours financiers connaît cinq subdivisions : 1° les «
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 <!-- tableau id=p442-t233 pages=442 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
@@ -11963,7 +11567,6 @@ Objet : Ce compte de concours financiers connaît cinq subdivisions : 1° les «
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2006 ÉQUILIBRE DU COMPTE, RECETTES ET RÉCAPITULATION DES CRÉDITS Prêts et avances à des particuliers ou à des organismes privés 443 -->
 
 <!-- tableau id=p443-t233 pages=443 -->
 - **Titre** : RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
@@ -11977,7 +11580,6 @@ Objet : Ce compte de concours financiers connaît cinq subdivisions : 1° les «
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 445 -->
 
 ## PROGRAMME 861 : PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
@@ -11990,7 +11592,6 @@ Objet : Ce compte de concours financiers connaît cinq subdivisions : 1° les «
 <!-- /sommaire -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -12021,7 +11622,6 @@ Ce très bon chiffre confirme que l’intervention des prêts pour le développe
 - INDICATEUR 2.1 : Effet de levier sur les capitaux privés d’un prêt pour le développement économique et social - INDICATEUR 2.2 : Pérennité des entreprises soutenues, à n+3, mesurée par le biais du taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés CRÉDITS DU PROGRAMME Programme n° 861 447 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12049,7 +11649,6 @@ Ce très bon chiffre confirme que l’intervention des prêts pour le développe
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p448-t254 pages=448 -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -12073,7 +11672,6 @@ Ce très bon chiffre confirme que l’intervention des prêts pour le développe
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés CRÉDITS DU PROGRAMME Programme n° 861 449 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -12104,7 +11702,6 @@ Ce très bon chiffre confirme que l’intervention des prêts pour le développe
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p450-t237 pages=450 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12136,7 +11733,6 @@ Ce très bon chiffre confirme que l’intervention des prêts pour le développe
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 451 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -12166,7 +11762,6 @@ Action n°04 (18,90%)
 Action n°05 (75,50%)
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -12187,7 +11782,6 @@ ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise e
 ACTION n° 05 : Prêts pour le développement économique et social
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 453 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12215,7 +11809,6 @@ Source des données : Minéfi : DGCP. ANALYSE DES RÉSULTATS
 L’écart de 10 jours constaté finalement en 2006 (20 jours constatés au lieu des 10 jours prévus) est dû notamment au délai nécessaire à l’obtention de la validation de la création du tiers bénéficiaire de l’avance dans l’application d’exécution de la dépense, ACCORD-LOLF.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Appuyer les dispositifs de sauvegarde des entreprises (du point de vue du contribuable)
 
@@ -12242,7 +11835,6 @@ Précisions méthodologiques : L'indicateur est élaboré sur la base du suivi d
 Les indicateurs de performance pour l’année 2006 sont à un bon niveau. Ils confirment l’utilité de l’intervention des prêts pour le développement économique et social lorsqu’ils contribuent à mobiliser un apport de fonds privés dans une entreprise qui s’engage dans des restructurations. Le taux de remboursement des prêts accordés par le CIRI en 2003 montre l’intervention des prêts pour le développement économique et social permet aux entreprises ainsi aidées de retrouver une situation économique saine.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés JUSTIFICATION AU PREMIER EURO Programme n° 861 455 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -12272,7 +11864,6 @@ Les indicateurs de performance pour l’année 2006 sont à un bon niveau. Ils c
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p456-t131 pages=456 -->
 - **Titre** : CONSOMMATION
@@ -12289,7 +11880,6 @@ Les indicateurs de performance pour l’année 2006 sont à un bon niveau. Ils c
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés JUSTIFICATION AU PREMIER EURO Programme n° 861 457 -->
 
 <!-- tableau id=p457-t174 pages=457 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -12313,7 +11903,6 @@ Les indicateurs de performance pour l’année 2006 sont à un bon niveau. Ils c
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -12339,7 +11928,6 @@ Les indicateurs de performance pour l’année 2006 sont à un bon niveau. Ils c
 Les avances effectivement allouées pour l’acquisition de moyen de transport se révèlent nettement inférieures à celles prévues en loi de finances. Le taux actuel appliqué à ces avances (5,5 %) ainsi que le montant maximum de l’avance accordée (6 707,76 €) semblent de nature à expliquer le faible nombre des demandes de prêts traitées en 2006.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés JUSTIFICATION AU PREMIER EURO Programme n° 861 459 -->
 
 <!-- tableau id=p459-t199 pages=459 -->
 - **Titre** : ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
@@ -12379,7 +11967,6 @@ Les avances effectivement allouées pour l’acquisition de moyen de transport s
 Les avances effectivement allouées pour l’amélioration de l’habitat se révèlent nettement inférieures à celles prévues en loi de finances. La diminution du nombre de demandes peut s’expliquer par le montant relativement peu élevé de l’avance versée (1 067,14 €). Par ailleurs ces avances étant accordées aux allocataires relevant du régime des prestations familiales désormais versées par les caisses d’allocations familiales, certains fonctionnaires ont pu adresser directement aux CAF leurs demande de prêt.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Prêts et avances à des particuliers ou à des organismes privés Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p460-t199 pages=460 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -12403,7 +11990,6 @@ Les avances effectivement allouées pour l’amélioration de l’habitat se ré
 Un « transfert » de crédit a été opéré en novembre 2006 au profit de cette action, par prélèvement sur les dotations des actions 1 et 2, en raison d’un besoin de financement légèrement supérieur à celui prévu en loi de finances.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2006 Prêts et avances à des particuliers ou à des organismes privés JUSTIFICATION AU PREMIER EURO Programme n° 861 461 -->
 
 <!-- tableau id=p461-t199 pages=461 -->
 - **Titre** : ACTION n° 05 : Prêts pour le développement économique et social
@@ -12431,7 +12017,6 @@ Par ailleurs, et contrairement à ce qui avait été anticipé, les demandes des
 Enfin, les niveaux de consommation de ces prêts, qui sont un outil indispensable à l’efficacité de l’action du CIRI, sont très dépendants de la situation dans laquelle se trouvent les entreprises qui le saisissent. La possibilité d’obtenir un prêt pour le développement économique et social, garantie par un niveau significatif de dotation budgétaire initiale, est l’une des principales motivations de la saisine du CIRI par les entreprises. Même si celles-ci ne bénéficient pas in fine de tels prêts, le recours au CIRI leur permet de bénéficier de l’intervention de celui-ci qui leur apporte ainsi par d’autres voies des solutions de nature à assurer leur pérennité.
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2006 COMPTES DE COMMERCE Comptes spéciaux 463 -->
 
 ## COMPTES DE COMMERCE
 
@@ -12457,7 +12042,6 @@ Enfin, les niveaux de consommation de ces prêts, qui sont un outil indispensabl
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Comptes spéciaux COMPTES DE COMMERCE PLR 2006 -->
 
 ## RÉCAPITULATION DES RECETTES, DÉPENSES ET SOLDES
 
@@ -12483,7 +12067,6 @@ Enfin, les niveaux de consommation de ces prêts, qui sont un outil indispensabl
 (+ : excédent ;   - : charge)
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2006 APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS Comptes spéciaux 465 -->
 
 ## APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS
 
@@ -12494,7 +12077,6 @@ Objet : Ce compte de commerce retrace :
 - en dépenses, l’achat des produits pétroliers, le remboursement au budget de la défense des frais engagés pour des cessions à des gouvernements étrangers, et les charges d’exploitation de l’oléoduc Donges-Metz.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Comptes spéciaux APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS PLR 2006 -->
 
 <!-- tableau id=p466-t233 pages=466 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12517,7 +12099,6 @@ Objet : Ce compte de commerce retrace :
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2006 APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS Comptes spéciaux 467 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -12530,7 +12111,6 @@ Les recettes ont enregistré une augmentation de 14,3 % résultant essentielleme
 Le découvert maximal, au cours de la gestion, a été constaté fin août, pour un montant d’environ 59 millions €.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Comptes spéciaux APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS PLR 2006 -->
 
 <!-- tableau id=p468-t233 pages=468 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -12563,7 +12143,6 @@ Il s'agit de recettes issues de la couverture pétrolière sur l'année.
 Les recettes diverses (versement par les compagnies pétrolières au titre des comptes « échange », régularisations diverses) ont été moins élevées que ce qui était prévu (- 58,6 %).
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2006 APPROVISIONNEMENT DES ARMÉES EN PRODUITS PÉTROLIERS Comptes spéciaux 469 -->
 
 <!-- tableau id=p469-t224 pages=469 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -12593,14 +12172,12 @@ Les remboursements au budget de la défense de certaines dépenses liées à la 
 Les dépenses relatives aux instruments financiers de couverture des variations du prix des approvisionnements en produits pétroliers ont été moins importantes que prévu (- 8,5 %).
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2006 CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE Comptes spéciaux 471 -->
 
 ## CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE
 
 Objet : Ce compte ne retrace plus actuellement que les opérations financières et comptables relatives à sa clôture, qui doit intervenir le 31 décembre 2007 (cf. art. 115 de la loi de finances rectificative pour 2005).
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Comptes spéciaux CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE PLR 2006 -->
 
 <!-- tableau id=p472-t233 pages=472 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12623,7 +12200,6 @@ Objet : Ce compte ne retrace plus actuellement que les opérations financières 
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2006 CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE Comptes spéciaux 473 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -12634,7 +12210,6 @@ L'année 2006 s'est soldée par un résultat de trésorerie négatif, qui s'éta
 NÉANT
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Comptes spéciaux CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE PLR 2006 -->
 
 <!-- tableau id=p474-t233 pages=474 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -12665,7 +12240,6 @@ L'écart entre les prévisions et l'exécution résulte d'un avenant de clôture
 Ces recettes correspondent à des reversements de provisions prévues initialement pour un contrat passé par le service de l’attaché d’armement à Washington avant la transformation de DCN en société et non apporté à DCN-SA et des produits issus du commissariat de la marine de Toulon dans le règlement de litiges, dommages et assurances.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2006 CONSTRUCTIONS NAVALES DE LA MARINE MILITAIRE Comptes spéciaux 475 -->
 
 <!-- tableau id=p475-t237 pages=475 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -12695,14 +12269,12 @@ Il s’agit essentiellement de charges exceptionnelles qui résultent de sommes 
 Ces lignes, provisionnées par prudence, n'ont pas été utilisées.
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2006 COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT Comptes spéciaux 477 -->
 
 ## COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT
 
 Objet : Ce compte de commerce retrace les opérations de couverture des risques financiers de l’État effectuées au moyen d’instruments financiers à terme dans le cadre de l’autorisation prévue chaque année en loi de finances, à l’exception de celles liées à la gestion de la dette négociable et non négociable et de la trésorerie de l’État. Il retrace, à compter de 2006, les opérations de couverture du risque de change menées pour le compte du ministre des affaires étrangères, notamment en ce qui concerne les contributions obligatoires ou volontaires de la France aux organisations internationales, libellées en devises étrangères.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p478-t233 pages=478 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12725,7 +12297,6 @@ Objet : Ce compte de commerce retrace les opérations de couverture des risques 
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2006 COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT Comptes spéciaux 479 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -12740,14 +12311,12 @@ En 2006, le compte a retracé des opérations de couverture de risques relevant 
 - le compte de commerce « Approvisionnement des armées en produits pétroliers », géré par le ministère de la défense. Sur l'exercice, environ 6 millions € de primes ont été versés au titre de nouveaux contrats sur options d'achat de produits pétroliers, et environ 2 millions € ont été perçus, à la suite de l’exercice d’options d’achat.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLR 2006 -->
 
 ## ÉVOLUTION INFRA-ANNUELLE DU DÉCOUVERT
 
 NÉANT
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2006 COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT Comptes spéciaux 481 -->
 
 <!-- tableau id=p481-t233 pages=481 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -12774,7 +12343,6 @@ Ligne n° 12 : Cette ligne retrace les versements effectués dans le cadre des i
 - pour les couvertures des approvisionnements en produits pétroliers mises en place au profit du compte de commerce « Approvisionnement des armées en produits pétroliers », de versements résultant de l’exercice auprès des contreparties financières d’options d’achat de produits pétroliers.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Comptes spéciaux COUVERTURE DES RISQUES FINANCIERS DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p482-t261 pages=482 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -12793,14 +12361,12 @@ Ligne n° 31 : Cette ligne retrace le reversement aux contreparties financières
 Ligne n° 34 : Cette ligne retrace le reversement des flux financiers reçus des contreparties financières aux programmes ou comptes pour le compte desquels sont mises en œuvre les opérations de couverture des risques. Son montant est donc identique à celui de la ligne de recettes n° 12.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2006 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 483 -->
 
 ## EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT
 
 Objet : Ce compte de commerce retrace les recettes et les dépenses afférentes aux réparations, modifications, fabrications et prestations diverses effectuées sur des matériels aériens par les ateliers industriels de l’aéronautique de l’État, ainsi que le produit des aliénations et transferts d’affectation de biens immobiliers et les aliénations et cessions de biens mobiliers et stockés affectés à l’exploitation de ces ateliers.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Comptes spéciaux EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p484-t233 pages=484 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12823,7 +12389,6 @@ Objet : Ce compte de commerce retrace les recettes et les dépenses afférentes 
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2006 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 485 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -12838,7 +12403,6 @@ Les dépenses augmentent également mais dans une moindre mesure (environ 3,5 %)
 NÉANT
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Comptes spéciaux EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p486-t233 pages=486 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -12861,7 +12425,6 @@ NÉANT
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne n° 11 : Ces produits sont en hausse en raison de prises de commandes plus importantes que celles prévues, notamment en ce qui concerne la marine. Ligne n° 12 : Ces recettes augmentent en raison d'un fort accroissement des prestations en faveur des clients étrangers. Elles proviennent principalement des prestations réalisées au profit du Brésil et du Maroc.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2006 EXPLOITATIONS INDUSTRIELLES DES ATELIERS AÉRONAUTIQUES DE L’ÉTAT Comptes spéciaux 487 -->
 
 <!-- tableau id=p487-t237 pages=487 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -12883,7 +12446,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 Justification de l’écart entre le montant de dépenses constaté et le montant de dépenses prévu : Lignes n°s 31, 32 et 33 : Les achats de matières premières et autres fournitures, ainsi que les sous-traitances et les autres charges externes en provenance de tiers sont en légère hausse (3,5 %) par rapport aux prévisions initiales, en raison notamment d'une activité à la hausse en 2006. Ligne n° 34 : La hausse importante de ce poste (37 %) résulte d'un solde de taxe professionnelle et d'un rappel de TVA pour les années 2002 à 2005, ce dernier concernant les ventes d'électricité à EDF et la TVA intracommunautaire. Ligne n° 35 : Les remboursements au budget de la défense des charges de personnel restent proches des prévisions (+ 2 %).
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2006 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 489 -->
 
 ## GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT
 
@@ -12894,7 +12456,6 @@ Objet : Ce compte de commerce est divisé en deux sections. La première section
 - d’une autorisation de découvert évaluative. La seconde section retrace les opérations de gestion de la dette et de la trésorerie de l’État effectuées au moyen d’instruments financiers à terme. Elle comporte, en dépenses et en recettes, les produits et les charges des opérations d’échange de devises ou de taux d’intérêt, d’achat ou de vente d’options ou de contrats à terme sur titres d’État autorisées en loi de finances. Elle fait l’objet d’une autorisation de découvert limitative.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p490-t233 pages=490 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -12917,7 +12478,6 @@ Objet : Ce compte de commerce est divisé en deux sections. La première section
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2006 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 491 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -12932,7 +12492,6 @@ Les recettes ont diminué de 0,375 milliard € par rapport à la LFI, notamment
 S’agissant de la section 1, le découvert maximal constaté en cours de gestion s’est élevé à environ 61 millions €.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p492-t233 pages=492 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -12955,12 +12514,10 @@ S’agissant de la section 1, le découvert maximal constaté en cours de gestio
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu (section 1) : Ligne n° 11 : La révision sensible du programme d’émission sur les OAT par rapport au PLF a conduit à une baisse des coupons courus. Ligne n° 12 : Il n’y a pas eu d’émission d’OAT aux personnes physiques en 2006. Ligne n° 13 : Au moment de la préparation du PLF, le portefeuille constitutif de la dette reprise EMC n’était pas connu. Ligne n° 14 : La rémunération du compte courant du Trésor à la Banque de France s’est établie à un montant supérieur aux prévisions, grâce à l’augmentation des taux à court terme (2,84 % au 31 décembre 2006 contre un taux prévisionnel de 2,3 % en loi de finances), laquelle a plus que compensé la diminution de l’encours moyen. Par ailleurs, par prudence, il avait été considéré, lors de l’examen du PLF, que le compte courant du Trésor à l’IEDOM ne serait pas créditeur à l’instar de 2005, ce qui n’a pas été le cas. Ligne n° 15 : La rémunération des prêts interbancaires (136 millions € contre 62 millions €) et des prêts avec prise en pension sur titre d’État a dépassé les prévisions, en raison de la hausse des taux à court terme.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2006 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 493 -->
 
 Ligne n° 19 : Le versement du budget général, qui équilibre la première section, diminue en raison de la baisse de la charge nette de la dette avant swap. Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu (section 2) : La section 2 du compte de commerce retrace les recettes reçues au titre des contrats d’échange de taux d’intérêt, conclus dans le cadre de la politique de macro-couverture. Le montant résulte de l’évolution des taux, ainsi que du portefeuille de swap existants. Ligne n° 32 : Sur la base d’une répartition analytique, le montant serait ressorti à 0,0397 million €, du fait des intérêts perçus sur les appels de marge ayant fait l’objet de placements interbancaires.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Comptes spéciaux GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT PLR 2006 -->
 
 <!-- tableau id=p494-t237 pages=494 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -12990,19 +12547,16 @@ Ligne n° 19 : Le versement du budget général, qui équilibre la première sec
 Justification de l’écart entre le montant de dépenses constaté et le montant de dépenses prévu (section 1) : Ligne n° 51 En droit budgétaire, les intérêts sont pré-comptés et dépendent donc de l’évolution du programme d’émission, réduit de 95,3 milliards € à 66,3 milliards €. Ligne n° 52 : La charge d’intérêt sur stock diminue plus fortement que l’augmentation de la charge d’intérêt sur les émissions en 2006, expliquant la baisse générale de 68 millions €.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2006 GESTION DE LA DETTE ET DE LA TRÉSORERIE DE L’ÉTAT Comptes spéciaux 495 -->
 
 Ligne n° 53 : Cette ligne retrace l’évolution de la charge des intérêts sur OAT à taux fixe et OAT TEC 10. Alors que la charge d’intérêt sur stock est stable par rapport au PLF 2006, la nette révision à la baisse du programme d’émission d’OAT (49 milliards € contre 57 milliards €) explique l’essentiel de la baisse de la charge d’intérêt sur cette ligne. La charge d’intérêt relative aux OAT TEC 10 a également diminué en raison de la baisse du TEC 10. Ligne n° 54 : La diminution des intérêts sur stock d’OAT indéxées s’explique par la baisse des intérêts servis sur le stock de dette et par la nette révision à la baisse du programme d’émission (18,2 milliards € contre 21,7 milliards € initialement). Ligne n° 55 : La forte augmentation de la charge d’indexation du capital des OAT indexées s’explique par l’émission d’un BTAN indexé juillet 2010, ainsi que par la forte hausse des coefficients d’indexation de la zone euro et de la France. Ligne n° 56 : La LFI 2006 avait été bâtie sur la charge constatée en 2004. Or celle-ci a sensiblement diminué en 2006 en raison de l’absence de syndication. Ligne n° 57 : La réalisation est conforme aux prévisions. Ligne n° 58 : Il s’agit des intérêts payés au titre de la couverture des risques affectant la dette reprise par l’EMC. Ligne n° 59 : Sans objet. Ligne n° 61 : Par prudence, la LFI avait maintenue une estimation de 30 millions € au titre des charges d’intérêt sur bons du trésor sur formule. Or ceux-ci se sont établis à 3,41 millions € en 2006. Ligne n° 62 : Le montant inscrit en exécution correspond aux intérêts payés en 2006 au titre de l’engagement du SOMIVAC. Ligne n° 71 : Les principaux mouvements significatifs sur cette ligne sont d’une part la baisse des intérêts servis sur le compte courant de l’IEDOM et sur les comptes des correspondants du Trésor hors collectivités locales et d’autre part la hausse des intérêts sur les comptes de dépôts à terme des collectivités locales et sur les comptes d’opérations des banques centrales africaines (BEAC, BCEAO). Justification de l’écart entre le montant de dépenses constaté et le montant de dépenses prévu (section 2) : La section 2 du compte de commerce retrace les dépenses engagées au titre des contrats d’échange de taux d’intérêt, conclus dans le cadre de la politique de swaps. Le montant résulte de l’évolution des taux, ainsi que du portefeuille de swap existants.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2006 LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES Comptes spéciaux 497 -->
 
 ## LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES
 
 Objet : Ce compte de commerce retrace les opérations de recettes et de dépenses auxquelles donnent lieu l’octroi et le remboursement des avances prévues en application de l’article 5 de la loi n° 63-1293 du 21 décembre 1963 par les contrats conclus pour le lancement de certains matériels d’armement complexes. Le compte est débité du montant des avances consenties ; il est crédité des versements effectués par le budget général en couverture de ces opérations ainsi que du produit du remboursement en capital et intérêts par les entreprises bénéficiaires des avances dont il s’agit.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Comptes spéciaux LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES PLR 2006 -->
 
 <!-- tableau id=p498-t233 pages=498 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13025,7 +12579,6 @@ Objet : Ce compte de commerce retrace les opérations de recettes et de dépense
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2006 LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES Comptes spéciaux 499 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13042,7 +12595,6 @@ Sur le plan budgétaire, aucun crédit n’est accordé à la procédure qui est
 NÉANT
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Comptes spéciaux LANCEMENT DE CERTAINS MATÉRIELS AÉRONAUTIQUES ET DE CERTAINS MATÉRIELS D’ARMEMENT COMPLEXES PLR 2006 -->
 
 <!-- tableau id=p500-t233 pages=500 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13071,7 +12623,6 @@ Justification de l’écart entre le montant de dépenses constaté et le montan
 En 2006, cinq opérations nouvelles ont fait l’objet d’avances, pour un montant total de 5,12 millions € en première phase, et cinq opérations en cours ont fait l’objet de décisions d’avance en deuxième ou troisième phase, pour un montant total de 10,56 millions €. En outre, plusieurs projets examinés à la fin de l’année 2005 ont fait l’objet de versements en 2006 et sont également comptabilisés.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2006 LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES Comptes spéciaux 501 -->
 
 ## LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES
 
@@ -13082,7 +12633,6 @@ Objet : Ce compte de commerce retrace les opérations de recettes et de dépense
 - les liquidations résultant d’activités exercées par des services de l’État.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Comptes spéciaux LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES PLR 2006 -->
 
 <!-- tableau id=p502-t233 pages=502 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13105,7 +12655,6 @@ Objet : Ce compte de commerce retrace les opérations de recettes et de dépense
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2006 LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES Comptes spéciaux 503 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13118,7 +12667,6 @@ Les dépenses imputées à ce compte sont difficilement évaluables, qui sont li
 NÉANT
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Comptes spéciaux LIQUIDATION D’ÉTABLISSEMENTS PUBLICS DE L’ÉTAT ET LIQUIDATIONS DIVERSES PLR 2006 -->
 
 <!-- tableau id=p504-t233 pages=504 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13157,7 +12705,6 @@ Le montant de près d’1,1 million € de la ligne 15 correspond au reversement
 Aucune dépense n’a été exécutée au titre de 2006.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE Comptes spéciaux 505 -->
 
 ## OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE
 
@@ -13168,7 +12715,6 @@ Objet : Créé par l’article 58 de la loi de finances pour 1979, ce compte de 
 - la diffusion dans le public, sous toutes formes et sur tous supports, des documents et informations des administrations et services publics. Le compte de commerce de la Documentation française est clos à la date du 31 décembre 2006, en application de l’article 35 de la loi de finances pour 2007. Le solde des opérations de ce compte est repris, en balance d’entrée, dans un nouveau budget annexe intitulé « Publications officielles et information administrative », budget annexe commun à la direction des Journaux officiels et à la direction de la Documentation française. Les activités de la Documentation française, ainsi que celles des centres interministériels de renseignements administratifs (CIRA), qui lui ont été rattachés par le décret n° 2006-531 du 11 mai 2006, sont retracées, à compter de 2007, au programme n° 622, intitulé « Édition publique et information administrative » et inscrit au budget annexe précité.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Comptes spéciaux OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE PLR 2006 -->
 
 <!-- tableau id=p506-t233 pages=506 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13191,7 +12737,6 @@ Objet : Créé par l’article 58 de la loi de finances pour 1979, ce compte de 
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE Comptes spéciaux 507 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13204,14 +12749,12 @@ Dès avant la publication du rapport du sénateur François Marc (juin 2004), la
 La clôture du compte de commerce et la création du budget annexe commun ouvrent de nouvelles perspectives pour les deux directions.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Comptes spéciaux OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE PLR 2006 -->
 
 ## ÉVOLUTION INFRA-ANNUELLE DU DÉCOUVERT
 
 Au 31 décembre 2005, le découvert du compte s’élevait à 2 790 033 €. Grâce à la progression des recettes, évoquée plus haut, et à la maîtrise des dépenses, l’utilisation du découvert s’est élevée, en moyenne, à moins de 1 325 000 €, pendant l’année 2006. Comme les années précédentes, le découvert constaté a été plus élevée en fin d’année, pour atteindre 2 090 616 € au 31 décembre 2006, soit une diminution d’un quart par rapport à l’année précédente. Ce résultat important est un des éléments notables du désendettement du compte de commerce.
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE Comptes spéciaux 509 -->
 
 <!-- tableau id=p509-t233 pages=509 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13228,7 +12771,6 @@ Au 31 décembre 2005, le découvert du compte s’élevait à 2 790 033 €. Gr�
 Justification de l’écart entre le montant de recettes constaté et le montant de recette prévu : Ligne n° 11 : Comme indiqué plus haut, le périmètre des opérations à caractère industriel et commercial de la Documentation française s’est accru en 2006 avec la prise en diffusion des publications éditées par les Journaux officiels. Ce changement de périmètre n’avait pas pu être évalué et inscrit dans le projet de loi de finances pour 2006, avant la présentation au Parlement. Les recettes de cette nouvelle activité ont représenté environ 1,3 million € de recettes en 2006, soit 81 % des recettes supplémentaires constatées. Les autres recettes supplémentaires (19 % de la progression) sont liées à la progression des activités de prestations de services et de formation en ligne.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Comptes spéciaux OPÉRATIONS À CARACTÈRE INDUSTRIEL ET COMMERCIAL DE LA DOCUMENTATION FRANÇAISE PLR 2006 -->
 
 <!-- tableau id=p510-t261 pages=510 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -13245,7 +12787,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 Justification de l’écart entre le montant de dépenses constaté et le montant de dépenses prévu : Ligne n° 31 : Le montant des dépenses liées à l’activité industrielle et commerciale a progressé (moins fortement que les recettes), en raison de l’augmentation du périmètre commercial (résultant notamment de l’accroissement du volume des affranchissements, emballages et transports de marchandises) et de celle, concomitante, des prestations de services (sous-traitance des travaux d’impression et de travaux de routage et envois en nombre). Ligne n° 32 : Le montant des dépenses sur avoirs des administrations a été un peu plus élevé que prévu, à l’initiative des administrations commanditaires, et s’explique par l’accroissement des activités de prestations de services (celles-ci pouvant être financées par les avoirs inscrits au compte de commerce). Ligne n° 33 : Le montant plus élevé que prévu des dépenses diverses et accidentelles s’explique principalement par une progression des décaissements de TVA, par rapport à 2005. Cette progression est justifiée par la progression sensible du chiffre d’affaires. Ligne n° 34 : Le montant des remboursements de frais de personnel au budget général de l’État a été globalement conforme à la prévision et en faible augmentation (hors CAS Pensions) par rapport à 2005 (+2,8 %). Sans l’imputation au compte de commerce des versements de cotisations salariales employeur à la Caisse nationale d’allocations familiales, le montant des remboursements aurait même été inférieur à celui de 2005, du fait du non remplacement de 7 agents partis en cours d’année (5 % de l’effectif concerné).
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 511 -->
 
 ## OPÉRATIONS COMMERCIALES DES DOMAINES
 
@@ -13270,7 +12811,6 @@ Objet : Ce compte de commerce retrace les recettes et les dépenses auxquelles d
 - les opérations réalisées qui sont liées aux remises effectuées en application de décisions de justice, à l’exception des opérations effectuées dans le cadre de la lutte contre les stupéfiants et des remises décidées en cours d’instruction en application de l’article 99-2 du code des procédures pénales. Ces différentes catégories d’opérations font chacune l’objet d’une subdivision particulière du compte (ligne de recettes et ligne de dépenses ayant un intitulé identique).
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLR 2006 -->
 
 <!-- tableau id=p512-t233 pages=512 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13293,7 +12833,6 @@ Objet : Ce compte de commerce retrace les recettes et les dépenses auxquelles d
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 513 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13312,7 +12851,6 @@ L’exécution fait apparaître une variation importante à la hausse des recett
 NÉANT
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLR 2006 -->
 
 <!-- tableau id=p514-t233 pages=514 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13334,7 +12872,6 @@ NÉANT
 Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu : Ligne n° 11 : Les recettes réelles constatées sont supérieures de 18 % à celles prévues initialement, qui elles-mêmes prenaient en compte la tendance à la hausse régulièrement observée (hors opérations ponctuelles) au cours des années précédentes. Cette tendance à la hausse est donc confirmée de manière plus marquée encore en 2006. Ligne n° 16 : Comme indiqué plus haut dans la présentation générale, l’écart entre exécution et prévision résulte essentiellement de l’apurement de créances anciennes, inscrites à l’actif du bilan de cette subdivision depuis plusieurs années, apurement dont la réalisation était incertaine au moment de l’établissement de la prévision de recettes 2006. Ligne n° 17 : L’écart de 25 millions € constaté entre exécution et prévision provient de l’accroissement notable en 2006 du volume d’activité (c’est-à-dire du nombre de nouvelles opérations engagées en 2006), alors qu’il était observé, depuis plusieurs années, un déclin de ce volume d’activité, tendance déclinante qui avait été prise en compte pour l’établissement de la prévision initiale. Ligne n° 18 : La prévision initiale avait été établie sur la base, d’une part des éléments produits, en juillet 2005, par les départements de Guadeloupe (900 000 €) et de Martinique (420 000 €) relativement au nombre d’opérations nouvelles qui seraient engagées en 2006, d’autre part du nombre d’opérations engagées au cours des exercices antérieurs dont la régularisation comptable devait s’opérer en 2006.
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS COMMERCIALES DES DOMAINES Comptes spéciaux 515 -->
 
 Au final, le nombre d’opérations nouvelles réellement engagées en 2006 par les départements en question, et surtout le nombre d’opérations dont la régularisation comptable à pu être effectuée sur 2006, se sont révélés inférieurs aux prévisions initiales. Le chiffre de prévision 2007 a été ajusté en conséquence (1,2 million €). Ligne n° 19 : L’écart de 2,5 millions € entre le montant de recettes prévu et celui constaté résulte principalement de l’imputation sur 2006 d’environ 2 millions € de recettes enregistrées sur un compte d’imputation provisoire à la fin de l’année 2005. Au moment de l’établissement de la prévision initiale 2006 (juillet 2005), la prise en compte sur la gestion 2005 de ces recettes constatées en 2005 ne pouvait être mise en doute.
 
@@ -13358,7 +12895,6 @@ Au final, le nombre d’opérations nouvelles réellement engagées en 2006 par 
 Justification de l’écart entre le montant de dépenses constaté et le montant de dépenses prévu : Ligne n° 31 : Les dépenses constatées sont supérieures d’environ 50 % à celles prévues. Cette écart résulte essentiellement du fait qu’en raison de recettes plus élevées que prévues, les excédents de trésorerie reversés au budget général ou transférés vers des subdivisions dont la trésorerie était, à la clôture des exercices précédents, traditionnellement déficitaire, ont plus que doublé (plus de 10 millions €, contre 5 millions € initialement prévus) ; les dépenses exceptionnelles et  imprévisibles ont également augmenté en proportion.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Comptes spéciaux OPÉRATIONS COMMERCIALES DES DOMAINES PLR 2006 -->
 
 Ligne n° 37 : Comme indiqué plus haut dans la présentation générale, l’écart provient essentiellement d’une augmentation marquée, en 2006, du volume d’activité. Ligne n° 38 : Le principe de fonctionnement de cette subdivision étant que, lorsqu’une opération est achevée, les recettes et les dépenses qui ont transité sur le compte de commerce « Opérations commerciales des domaines » soient équivalentes, il avait été arrêté, pour la prévision initiale, un montant de dépenses équivalent au montant des recettes prévues.
 
@@ -13367,7 +12903,6 @@ En 2006, le montant des reversements au budget général (aide exceptionnelle ac
 Mais les reversements s’établissent en définitive à seulement 653 000 €, du fait qu’à la date du 31 décembre 2006, la majorité des opérations auxquelles se rapportent les encaissements réalisés en 2005 et 2006 n’étaient pas clôturées, et que le reversement aux agences de la part du prix de cession laissée à la charge des acquéreurs, s’agissant des opérations achevées dans le courant du second semestre 2006, ne sera réalisé par le CSDOM (comptable spécialisé du Domaine, qui validera et paiera les mandats émis à cet effet par les TPG de Guadeloupe et de Martinique) que dans le courant du premier semestre 2007.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT Comptes spéciaux 517 -->
 
 ## OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT
 
@@ -13378,7 +12913,6 @@ Objet : Ce compte de commerce retrace, pour l’ensemble des départements, les 
 - en recettes : le produit des prestations ainsi réalisées au profit de l’État, des départements, des communes et des autres personnes publiques ou privées ; les versements de l’État et des autres personnes publiques ; les recettes diverses ou accidentelles.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Comptes spéciaux OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT PLR 2006 -->
 
 <!-- tableau id=p518-t233 pages=518 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13401,7 +12935,6 @@ Objet : Ce compte de commerce retrace, pour l’ensemble des départements, les 
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT Comptes spéciaux 519 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13418,7 +12951,6 @@ Par ailleurs, pour la seconde année consécutive, les prix des produits pétrol
 Le découvert maximal, au cours de la gestion, a été constaté fin juillet, pour un montant de 137,204 millions €. C'est le plus important découvert constaté depuis 1995.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Comptes spéciaux OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT PLR 2006 -->
 
 <!-- tableau id=p520-t233 pages=520 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13436,7 +12968,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 Toutefois, le niveau des recettes de la présente ligne demeure difficile à évaluer, s’agissant de pénalités, de cessions d'immobilisation du compte de commerce et autres recettes accidentelles.
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS INDUSTRIELLES ET COMMERCIALES DES DIRECTIONS DÉPARTEMENTALES ET RÉGIONALES DE L’ÉQUIPEMENT Comptes spéciaux 521 -->
 
 <!-- tableau id=p521-t240 pages=521 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -13463,7 +12994,6 @@ Justification de l’écart entre le montant de dépenses constaté et le montan
 - la prévision incluait l'anticipation des dépenses relatives au dispositif de mise en œuvre de la « cessation anticipée amiante » ; pour les OPA, cette procédure n’a été effectivement mise en place qu’en 2007.
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2006 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 523 -->
 
 ## RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES
 
@@ -13474,7 +13004,6 @@ Objet : Ce compte de commerce retrace les opérations relatives à la fabricatio
 - en recettes : le produit de la vente des objets fabriqués, le montant des travaux de bâtiment, des prestations de service et des opérations de négoce visés à l’alinéa précédent.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLR 2006 -->
 
 <!-- tableau id=p524-t233 pages=524 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13497,7 +13026,6 @@ Objet : Ce compte de commerce retrace les opérations relatives à la fabricatio
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2006 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 525 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13510,7 +13038,6 @@ S’agissant des dépenses, elles ont concerné non seulement les achats opéré
 NÉANT
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLR 2006 -->
 
 <!-- tableau id=p526-t233 pages=526 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13537,7 +13064,6 @@ Ligne n° 13 : La baisse du secteur privé confirme la tendance amorcée depuis 
 Malgré les réactivations de certains vpcistes et malgré les marchés avec les sociétés sous traitantes de l’administration pénitentiaire pour l’installation ou la rénovation d’établissements, l’activité est en baisse avec cette famille de clients dans bon nombre d’ateliers.
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2006 RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES Comptes spéciaux 527 -->
 
 <!-- tableau id=p527-t240 pages=527 -->
 - **Titre** : DÉPENSES CONSTATÉES
@@ -13569,14 +13095,12 @@ Ligne n° 34 : Des délais dans la transmission des titres de perception ont occ
 Ligne n° 35 : Le montant forfaitaire (1 320 358 €) n’a pas été appelé en 2006.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Comptes spéciaux RÉGIE INDUSTRIELLE DES ÉTABLISSEMENTS PÉNITENTIAIRES PLR 2006 -->
 
 Ligne n° 36 : La hausse de ce poste est liée à une indemnité versée suite à un litige ainsi qu’au versement d’intérêts moratoires dus à la mise en place difficile d’un nouvel outil de gestion commerciale.
 
 Ligne n° 37 : Le montant de TVA à payer a augmenté du fait de l’augmentation du CA avec le secteur public : cela implique moins de TVA collectée et surtout moins de TVA déductible sur les achats de matières liées à la fabrication et une récupération moins importante sur les frais généraux et immobilisations.
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2006 COMPTES D’OPÉRATIONS MONÉTAIRES Comptes spéciaux 531 -->
 
 ## COMPTES D’OPÉRATIONS MONÉTAIRES
 
@@ -13592,7 +13116,6 @@ Ligne n° 37 : Le montant de TVA à payer a augmenté du fait de l’augmentatio
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Comptes spéciaux COMPTES D’OPÉRATIONS MONÉTAIRES PLR 2006 -->
 
 ## RÉCAPITULATION DES RECETTES, DÉPENSES ET SOLDES
 
@@ -13608,7 +13131,6 @@ Ligne n° 37 : Le montant de TVA à payer a augmenté du fait de l’augmentatio
 (+ : excédent ;   - : charge)
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2006 ÉMISSION DES MONNAIES MÉTALLIQUES Comptes spéciaux 533 -->
 
 ## ÉMISSION DES MONNAIES MÉTALLIQUES
 
@@ -13619,7 +13141,6 @@ Objet : Ce compte d’opérations monétaires retrace les opérations auxquelles
 - débité de la valeur nominale des pièces retirées de la circulation et du montant des sommes versées à l’administration des monnaies et médailles en règlement des dépenses de fabrication.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Comptes spéciaux ÉMISSION DES MONNAIES MÉTALLIQUES PLR 2006 -->
 
 <!-- tableau id=p534-t233 pages=534 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13642,7 +13163,6 @@ Objet : Ce compte d’opérations monétaires retrace les opérations auxquelles
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2006 ÉMISSION DES MONNAIES MÉTALLIQUES Comptes spéciaux 535 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13689,14 +13209,12 @@ L’écart de solde résiduel (+ 10,5 millions €) résulte notamment :
 - d’une variation positive de la circulation monétaire plus importante.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Comptes spéciaux ÉMISSION DES MONNAIES MÉTALLIQUES PLR 2006 -->
 
 ## ÉVOLUTION INFRA-ANNUELLE DU DÉCOUVERT
 
 NÉANT
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2006 ÉMISSION DES MONNAIES MÉTALLIQUES Comptes spéciaux 537 -->
 
 <!-- tableau id=p537-t233 pages=537 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13725,7 +13243,6 @@ Justification de l’écart entre le montant de dépenses constaté et le montan
 L’analyse détaillée de l’exécution est donnée plus haut, dans le cadre de la présentation générale.
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL Comptes spéciaux 539 -->
 
 ## OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL
 
@@ -13736,7 +13253,6 @@ Objet : Ce compte d’opérations monétaires retrace les opérations de recette
 - les mouvements de fonds avec la Banque de France, dépositaire des avoirs du FMI.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Comptes spéciaux OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL PLR 2006 -->
 
 <!-- tableau id=p540-t233 pages=540 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13759,7 +13275,6 @@ Objet : Ce compte d’opérations monétaires retrace les opérations de recette
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2006 OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL Comptes spéciaux 541 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13778,7 +13293,6 @@ La situation nette de l’exercice 2006 est débitrice de 1,24 milliard €. Com
 Le découvert maximal, au cours de la gestion, a été constaté fin juin, pour un montant de 11 454 198 707 €, qui correspond au cumul du solde débiteur de l’exercice 2006 (1 241 844 733 €) et du déficit de la balance d’entrée 2006 (10 212 353 973 €).
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Comptes spéciaux OPÉRATIONS AVEC LE FONDS MONÉTAIRE INTERNATIONAL PLR 2006 -->
 
 <!-- tableau id=p542-t233 pages=542 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13801,7 +13315,6 @@ Le découvert maximal, au cours de la gestion, a été constaté fin juin, pour 
 Justification de l’écart entre les montants de recettes et dépenses constatés et les montants de recettes et dépenses prévus : Les opérations avec le FMI sont, par nature, déterminées par ses propres besoins et ceux de ses pays membres, ainsi que par les mouvements de change. Elles présentent, de ce fait, des variations fréquentes et imprévisibles. Dans ces conditions, il n’est pas possible de fournir, dans le cadre du projet de loi finances, des prévisions fiables relatives à ces opérations.
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2006 PERTES ET BÉNÉFICES DE CHANGE Comptes spéciaux 543 -->
 
 ## PERTES ET BÉNÉFICES DE CHANGE
 
@@ -13814,7 +13327,6 @@ Objet : Ce compte d’opérations monétaires retrace les opérations de recette
 - la prise en charge par le Trésor public du solde net des éventuelles opérations du Fonds de stabilisation des changes.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Comptes spéciaux PERTES ET BÉNÉFICES DE CHANGE PLR 2006 -->
 
 <!-- tableau id=p544-t233 pages=544 -->
 - **Titre** : ÉVALUATION DU SOLDE
@@ -13837,7 +13349,6 @@ Objet : Ce compte d’opérations monétaires retrace les opérations de recette
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2006 PERTES ET BÉNÉFICES DE CHANGE Comptes spéciaux 545 -->
 
 ## PRÉSENTATION GÉNÉRALE DE L’EXÉCUTION
 
@@ -13848,7 +13359,6 @@ Le solde annuel 2006 correspond intégralement aux différences de change géné
 Le découvert maximal constaté au cours de la gestion 2006 s’est élevé à environ 1 million d’euros (942 996 euros). Le montant du découvert autorisé par la LFI (soit 400 M€) peut paraître excessif au vu des opérations ordinaires des comptables centraux (agence comptable centrale du trésor ; trésorerie générale pour l’étranger ; agence comptable des services industriels de l’armement). Il se justifie toutefois par le montant éventuel des pertes qui peuvent être ponctuellement enregistrées sur le compte 953 en application de la garantie de change accordée par l’Etat français aux avoirs déposés en compte d’opération par la Banque centrale des Etats de l’Afrique de l’Ouest et la Banque centrale des Comores.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Comptes spéciaux PERTES ET BÉNÉFICES DE CHANGE PLR 2006 -->
 
 <!-- tableau id=p546-t233 pages=546 -->
 - **Titre** : RECETTES CONSTATÉES
@@ -13866,7 +13376,6 @@ Justification de l’écart entre le montant de recettes constaté et le montant
 - aux recettes résultant des opérations de fonctionnement et d’investissement pour un montant de 11 748 284 euros.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2006 PERTES ET BÉNÉFICES DE CHANGE Comptes spéciaux 547 -->
 
 <!-- tableau id=p547-t220 pages=547 -->
 - **Titre** : DÉPENSES CONSTATÉES

@@ -183,7 +183,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -208,7 +207,6 @@ Les éléments suivants présentent le poids des principales missions budgétair
 Au-delà des dépenses budgétaires, il convient de souligner l’effort financier de l’État accordé à travers les dépenses fiscales qui sont présentées en annexe et, pour les plus significatives, dans la première partie de ce document. Ces dépenses fiscales sont estimées pour 2026 à 4,89 Md€. L’effort global de l’État pour les territoires ultra-marins est donc de 24,93 Md€ d’AE et de 26,83 Md€ de CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La diminution de l’effort moyen par habitant pour 2025 et 2026 s’explique principalement par la baisse des crédits du programme 345 « Service public de l’énergie » (2 034 M€ en 2024, 1 395 M€ en LFI 2025 et 113 M€ en PLF 2026), en raison de la mise en place depuis le 1er août 2025 d’une réforme de la péréquation tarifaire dans les ZNI (zones non interconnectées). Ces dépenses sortent du périmètre de dépense de l’État.
 
@@ -233,7 +231,6 @@ Le DPT outre-mer doit prendre en compte deux objectifs ambitieux : présenter de
 - Axe 5 : accompagner les collectivités territoriales.
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 Afin de faciliter la saisie et réduire les risques d’erreurs, chaque programme budgétaire contribuant à la politique transversale est rattaché à un axe stratégique unique, à la seule exception des deux programmes de la mission budgétaire outre-mer, dont les dispositifs, variés, sont répartis sur les axes concernés.
 
@@ -266,7 +263,6 @@ Le document fait également l’objet d’une relecture par la direction du budg
 Les comparaisons interannuelles doivent donc être réalisées en prenant en compte les différences entre les trois exercices et le fait que certaines dépenses ne peuvent, par nature, faire l’objet d’une répartition territoriale dans le cadre du projet de loi de finances. Dans le corps du document, les données budgétaires présentées dans les tableaux introductifs des programmes sont exprimées en euros et tous titres confondus.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Enfin, le ministère des outre-mer sera très attentif aux remarques qui seraient formulées sur ce document dans la perspective des évolutions complémentaires envisagées pour les années à venir, dans l’objectif de rendre toujours plus accessibles les informations relatives à la politique de l’État en faveur des territoires ultramarins.
 
@@ -313,7 +309,6 @@ OBJECTIF P119-2158 : Promouvoir les projets de développement local, en assurant
 notamment des communes des DROM ayant signé un COROM
 
 <!-- p. 15 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 15 -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -385,7 +380,6 @@ notamment des communes des DROM ayant signé un COROM
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -396,7 +390,6 @@ P422 Valorisation de la recherche P423 Accélération de la modernisation des en
 P425 Financement structurel des écosystèmes d'innovation
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRESENTATION DES PRINCIPALES DEPENSES FISCALES PARTICIPANT A LA POLITIQUE TRANSVERSALE
 
@@ -441,14 +434,12 @@ P425 Financement structurel des écosystèmes d'innovation
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 <!-- p. 23 -->
 
 # AXE 1 : Développer l’emploi, la production et l’investissement outre-mer
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -469,7 +460,6 @@ Le ministère des outre-mer soutient l’emploi et la compétitivité des entrep
 Par ailleurs, la politique en faveur de la formation professionnelle des demandeurs d’emploi menée par l’État s’inscrit en complémentarité avec les actions de droit commun pilotées par les régions ultramarines. À la suite des pactes ultramarins d’investissement dans les compétences de 2019-2023, l’État s’est engagé en 2024 dans une nouvelle phase de contractualisation pour la période 2024-2027. En parallèle, les parcours de formation en mobilité dans l’hexagone déployés par l’Agence de l’outre-mer pour la mobilité (LADOM) permettent de combler les limites des appareils de formation locaux sur les filières saturées ou en tension. A ce titre, les financements consacrés à la formation professionnelle en mobilité s’établiront, en 2026, à hauteur de 8,18 M€ en AE et 5,56 M€ en CP. De plus, il est constaté depuis 2019 une forte croissance du recours aux contrats d’apprentissage dans les territoires ultramarins (21 231 nouvelles entrées en 2023, contre 5 642 en 2019)[3]. Cette évolution positive s’explique par la mobilisation de la prime exceptionnelle à l’embauche pour un contrat d’apprentissage et par les effets positifs des dispositions introduites par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 Enfin, le ministère du travail et de l’emploi soutient l’action du réseau des douze missions locales ultramarines, à travers la mise en œuvre du Parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA) et du Contrat d’engagement jeunes (CEJ) depuis le 1er mars 2022. Ce dernier constitue un cadre rénové de l’accompagnement dispensé par les missions locales et France Travail, par un engagement des bénéficiaires à hauteur de 15 à 20 heures de suivi hebdomadaire. En parallèle, le Service militaire adapté (SMA), soutenu par le ministère des outre-mer, est un dispositif d’insertion sociale et professionnelle spécifique aux territoires ultramarins qui repose sur un cadre d’accompagnement militaire. Il a bénéficié en 2024 à près de 5 843 jeunes et obtient des résultats probants (80,1 % d’insertion des volontaires stagiaires). Des moyens conséquents sont également mobilisés en vue de l’insertion des publics les plus éloignés de l’emploi, par l’intermédiaire :
 
@@ -498,7 +488,6 @@ Le développement des économies ultramarines passe également par :
 - La modernisation des filières agricoles, agroalimentaires et de la pêche. Les secteurs agricole et agroalimentaire occupent un poids important dans les économies ultramarines. Le ministère de l’Agriculture et de la Souveraineté alimentaire soutient les filières agricoles en complémentarité avec les financements européens. Il dédie une enveloppe de 145 M€ annuels à la filière canne-sucre et de 45 M€ aux filières de diversification. Ces crédits sont notamment complétés par une enveloppe de 6 M€ du ministère des outre-mer. L’effort financier vient soutenir la démarche de transformation agricole des outre-mer initiée en 2019 et visant à améliorer la souveraineté alimentaire de chacun des territoires à horizon 2030. De plus, le ministère des outre-mer soutient les exploitations agricoles qui subissent des pertes du fait d’aléas climatiques au moyen du fonds de secours pour les outre-mer. Le ministère des outre-mer finance également l’Agence française de développement (AFD) à hauteur de 43,522 M€ en AE pour 2025. L’objectif est de favoriser les investissements des acteurs publics en réduisant le coût des ressources empruntées et d’assurer l’accompagnement en ingénierie des collectivités ultramarines dans la mise en œuvre de leurs projets d’investissements. Cet appui se traduit par une bonification d’intérêt aux prêts accordés par l’AFD aux collectivités territoriales et aux personnes publiques, mais aussi par la mise en œuvre d’actions d’assistance à maîtrise d’ouvrage (AMO) par des subventions allouées au travers du Fonds outre-mer (FOM).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ainsi, dix programmes budgétaires contribuent à ce premier axe : Emploi outre-mer (P138), Conditions de vie outre-mer (P123), Accès et retour à l’emploi (P102), Accompagnement des mutations économiques et développement de l’emploi (P103), Aide économique et financière au développement (P110), Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture (P149), Statistiques et études économiques (P220), Stratégies économiques (P305), Soutien des progrès de l’enseignement et de la recherche (P421) et Valorisation de la recherche (P422).
 
@@ -507,7 +496,6 @@ Ainsi, dix programmes budgétaires contribuent à ce premier axe : Emploi outre-
 [2] Dernières données annuelles disponibles. [3] Source : DARES (portail PoEm – extraction au 28 août 2024).
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -548,7 +536,6 @@ Période de référence : les données prises en compte pour le calcul de cet in
 Si l’indicateur est > 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est supérieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de l’hexagone.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -590,7 +577,6 @@ Les données sont saisies par les régiments responsables de l’archivage de to
 Chaque unité du SMA (7 au total) répond de manière obligatoire aux échéances fixées (soit 100 %). Si les conditions d’insertion du volontaire ne sont pas connues, alors ce dernier est comptabilisé comme non inséré par le SMA.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 Sous-indicateur 2.1.1 « Taux d’insertion des volontaires stagiaires du SMA en fin de contrat »
 
@@ -630,7 +616,6 @@ Le taux d’insertion global ayant une tendance baissière, le taux d’insertio
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -659,7 +644,6 @@ Un nouvel accord-cadre a été signé entre LADOM et France Travail le 25 avril 
 - LADOM sur l’accompagnement de la mobilité. La mise en œuvre d’un partenariat aussi structurant pour les deux opérateurs s’inscrit dans un temps long. Les effets positifs attendus en matière d’insertion professionnelle des demandeurs d’emploi accompagnés conjointement s’inscrivent dans cette même temporalité et dépendent également de facteurs exogènes, parmi lesquels l’évolution de la réglementation applicable à LADOM au titre du dispositif de passeport pour la mobilité en formation professionnelle (PMFP) qui doit permettre notamment d’accompagner des formations préalables à l’embauche. Cette extension attendue du périmètre d’intervention au-delà des formations certifiantes doit avoir un effet positif sur l’insertion professionnelle des demandeurs d’emploi ainsi accompagnés.
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 ### OBJECTIF DPT-231 Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
 
@@ -699,7 +683,6 @@ Point d’attention : Les données de « réalisation » affichées chaque anné
 Les cibles sont construites sur la base du résultat de 2024 et d’une ambition de progression des indicateurs de sortie en emploi et en emploi durable. Le maintien des exigences relatives au socle qualitatif des Parcours emploi compétence (PEC) - systématisation de l’entretien tripartite d’entrée, livret dématérialisé, entretien de sortie pour éviter toute sortie sans solution, mobilisation systématique de l’offre de service de France Travail pour les sortants de PEC en fonction de leurs besoins - a vocation à faire progresser le taux d’insertion professionnelle des sortants de PEC. La circulaire relative au fonds d’inclusion dans l’emploi (FIE) démontre l’attention portée aux territoires ultramarins avec une majoration du taux moyen de prise en charge des PEC de ces territoires de 43,5 % contre 37 % en métropole en 2025. En 2024, 17 939 PEC, CIE et CIE jeunes ont été prescrits en outre-mer. Dans la circulaire relative au Fonds d’inclusion dans l’emploi du 4 avril 2025, l’enveloppe de PEC / CIE notifiée à ces territoires représentait 40 % de l’enveloppe nationale en AE et CP. Après l’abondement exceptionnel des enveloppes de La Réunion et Mayotte grâce, entre autres, à un transfert des crédits du programme 123 « Conditions de vie Outre-mer » à hauteur de 26 M€ d’AE et 6 M€ de CP, la part de l’Outre-Mer passe en 2025 à 61 % des AE et 55 % des CP.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF DPT-232 Faciliter l'insertion dans l'emploi par le développement de l'alternance
 
@@ -735,7 +718,6 @@ Une évaluation menée en 2024 sur la mise en œuvre de ces orientations, met en
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 Précisions méthodologiques
 
@@ -762,7 +744,6 @@ Méthode de calcul : Le flux de nouveaux contrats correspond au nombre de nouvea
 Pour la part des apprentis préparant un diplôme de niveau 3 et 4 : Si l’apprentissage s’est fortement développé dans l’enseignement supérieur (61 % des apprentis préparent un diplôme ou un titre de niveau 5 ou supérieur en 2024 contre 39 % en 2018), les premiers niveaux de formation ont également profité de cette augmentation, bien que dans une moindre mesure (le nombre de contrats d’apprentissage conclus pour préparer un diplôme ou titre de niveaux 3 et 4 ayant progressé de 67 % entre 2018 et 2024 passant de 195 000 à 327 000). Les études montrent que pour les niveaux bac et infra bac, la plus-value de l’apprentissage reste la plus forte en termes d’insertion professionnelle. Dans la mesure où les enjeux de développement de l’apprentissage dans les territoires ultramarins se concentrent davantage sur le développement de formations dans l’enseignement supérieur (niveaux 5 à 7), les cibles pour l’infra bac ne requièrent pas une hausse significative (contrairement à la France hexagonale).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Pour les contrats d’apprentissage ayant débuté au cours de l’année considérée dans les secteurs privé et public :
 
@@ -797,7 +778,6 @@ Champ : ensemble des apprentis du CAP au BTS, taux d’insertion en emploi en Fr
 Lecture : En janvier 2023, 67,4 % des apprentis en année terminale de formation en 2021-2022 n’ayant pas poursuivi leurs études sont insérés en emploi salarié privé ou public.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -833,7 +813,6 @@ Précisions méthodologiques
 L’indicateur était calculé à partir d’une enquête spécifique menée par la DARES sur un échantillon de 100 000 sortants, permettant de connaître leur insertion à 6 mois après leur sortie effective. Les sortants étaient repérés grâce aux données du système d’information Extrapro alimenté par les OPCO (opérateurs de compétences). L’arrêt de cette enquête à partir des sortants 2022 ne permet pas de produire cet indicateur. Des travaux sont en cours afin de disposer d’une nouvelle source de données stabilisée.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -842,7 +821,6 @@ Le contrat de professionnalisation en Outre-mer bénéficie de spécificités li
 Les contrats de professionnalisation sont utilisés dans les territoires ultramarins, de manière légèrement plus importante que dans l’hexagone, pour former aux qualifications reconnues dans une convention collective nationale ou pour préparer des contrats de professionnalisation expérimentaux, démontrant ainsi l’intérêt de ce type de contrat pour l’acquisition de compétences centrées sur les besoins à court terme des entreprises et favorisant l’élaboration de parcours sur mesure.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -875,7 +853,6 @@ Le dispositif d’allègement et d’exonération de cotisations de sécurité s
 - Un régime dit « d’innovation et de croissance » pour les activités concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sur la base des prévisions arrêtées par les organismes de sécurité sociale fin 2024, les versements effectivement réalisés en gestion auprès des différents régimes se sont établis à 1 605,45 M€.
 
@@ -902,7 +879,6 @@ Depuis le 1er janvier 2018, conformément aux termes de l’article 71 de la loi
 5,28 M€ en AE et 6,75 M€ en CP ont été consommées en 2024 sur ce dispositif d’aide au fret. Les crédits ouverts en LFI 2025 représentent 4,37 M€ en AE et 2,38 M€ en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 ### PROGRAMME P123 – Conditions de vie outre-mer
 
@@ -935,7 +911,6 @@ Au-delà des transferts aux collectivités, l’action 9 du programme 123 permet
 L’Agence française de développement en est le principal actionnaire aux côtés de banques intervenant dans les collectivités françaises du Pacifique. En 2024, 43 M€ en AE et 43,00 M€ en CP ont ainsi été exécutés dans le cadre de ces transferts aux entreprises.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P102 – Accès et retour à l'emploi
 
@@ -960,7 +935,6 @@ En 2026, les travaux entamés en étroite concertation avec le secteur de l’IA
 Les structures d’insertion par l’activité économique (SIAE), tout comme les entreprises adaptées (EA) et les entreprises adaptées de travail temporaire (EATT), sont appelées, en lien avec les autres employeurs de leur territoire et les autres acteurs du réseau pour l’emploi, à poursuivre la professionnalisation de leur organisation en vue de mobiliser de manière optimale d’une part les moyens financiers alloués par les services de l’État et d’autre part les outils à disposition pour préparer et former les travailleurs qu’elles accompagnent à des embauches durables. Elles sont invitées à mutualiser certaines fonctions support, à développer les pratiques de médiation à l’entreprise, à instaurer un dialogue régulier et des partenariats avec les branches. Et, pour consolider leur modèle économique, s’inscrire dans des filières qui se structurent et répondre à la commande publique / aux marchés réservés. Le soutien à la formation se poursuit en 2026 dans les SIAE, les EA et les EATT, avec un budget dédié dans le Plan d’investissement dans les compétences (PIC) du programme 103, au regard de la nécessité d’accompagner la montée en compétences des personnes en insertion pour favoriser leur accès au marché du travail et compte tenu de la capacité des structures à financer la formation.
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 #### Accompagnement vers et dans l’emploi des personnes en situation de handicap
 
@@ -983,7 +957,6 @@ En 2026, l’augmentation du taux d’emploi des 16-25 ans, priorité du quinque
 - Le contrat d’engagement jeune (CEJ) qui, depuis le 1er janvier 2025, constitue l’une des modalités du contrat d’engagement prévu dans le cadre de la loi pour le plein emploi. L’inscription comme demandeur d’emploi est désormais un préalable à l’entrée en CEJ. L’amélioration de la qualité du parcours et notamment la systématisation des expériences en entreprise dans les premiers mois seront les priorités stratégiques de l’année 2026 ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Les missions locales poursuivront la mise en œuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA), au titre duquel une allocation peut être attribuée pour répondre à un besoin ponctuel dans le cadre du parcours d’insertion. Comme le CEJ, le PACEA est devenu l’une des modalités du contrat d’engagement dont peuvent bénéficier les jeunes demandeurs d’emploi ;
 
@@ -1010,7 +983,6 @@ Le programme 103 vise prioritairement à accompagner les actifs et les entrepris
 Les dispositifs d’appui aux mutations économiques permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences compte tenu notamment des enjeux liés à la transition numérique, écologique et démographique. L’engagement de développement de l’emploi et des compétences (EDEC) est un accord annuel ou pluriannuel conclu entre l’État et une ou plusieurs branches professionnelles pour la mise en œuvre d’un plan d’actions négocié. Il a pour objectifs d’anticiper les conséquences des mutations économiques, sociales et démographiques et des transitions numérique et écologique sur les emplois et les compétences et d’adapter notamment les formations et les certifications à ces mutations. Ces démarches contribuent à l’amélioration du dialogue social et permettent d’accompagner et d’outiller les TPE PME en matière de RH afin de les professionnaliser, de lever certains freins au recrutement et de maintenir les salariés dans l’emploi.
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 Sur le champ de la préservation de l’emploi, le dispositif d’activité partielle peut être mobilisé pour atténuer les chocs économiques ponctuels. Il peut être mobilisé rapidement par les entreprises qui subissent des baisses d’activité. Le dispositif d’activité partielle de longue durée (APLD), applicable jusqu’au 31 décembre 2026, demeure mobilisé par les entreprises subissant des difficultés économiques plus durables afin de leur permettre de maintenir les emplois et les compétences. Il n’est en revanche plus possible pour une entreprise d’accéder au dispositif depuis le 1er janvier 2023. Le dispositif d’activité partielle de longue durée rebond (APLD-R), institué par l’article 193 de la loi de finances 2025, permet de soutenir les entreprises subissant des difficultés durables qui ne sont pas de nature à compromettre leur pérennité. Ce nouveau dispositif prévoit la prise d’engagements renforcés, de la part des entreprises, en matière de maintien dans l’emploi et de formation professionnelle. L’entrée dans ce dispositif est possible jusqu’au 28 février 2026. Lorsque les licenciements ne peuvent être évités, les dispositifs de reclassement (cellules d’appui à la sécurisation professionnelle, prestations grands licenciements) contribuent à en limiter les conséquences notamment au bénéfice des salariés des entreprises en grande difficulté.
 
@@ -1029,7 +1001,6 @@ L’effet levier du Plan d’investissement dans les compétences (PIC) a active
 Le ministère chargé de l’emploi et de la formation professionnelle a initié un nouveau cycle 2024-2027 de financement de formations additionnel à l’effort propre des régions, dans l’objectif d’atteinte du plein emploi en 2027.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Soutenir la transformation de l’agence pour la formation professionnelle des adultes (AFPA)
 
@@ -1050,7 +1021,6 @@ Les exonérations de cotisations sociales visent à réduire le niveau des prél
 Les dispositifs d’exonération continuent à être fortement mobilisés, reflet du maintien du dynamisme en matière d’entrées en apprentissage ou de recours aux services d’aide à domicile exercés par des personnes employées par une association ou une entreprise auprès d’un particulier « fragile ». Il est prévu la suppression du volet salarial de l’exonération de CSG-CRDS pour les contrats d’apprentissage conclus à compter du 1er janvier 2026.
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 ### PROGRAMME P110 – Aide économique et financière au développement
 
@@ -1077,7 +1047,6 @@ La consommation de CP en 2024 s’est établie à 2,36 M€. La prévision d’e
 Comme précité, le seul opérateur qui intervient est l’AFD.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P149 – Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt
 
@@ -1108,7 +1077,6 @@ L’ODEADOM met en œuvre des aides nationales financées sur une enveloppe dist
 - Les crédits relevant du Comité interministériel des Outre-mer (CIOM) : l’enveloppe agricole du CIOM est utilisée pour intervenir au profit des productions locales de diversification et du développement endogène, en complément national du FEAGA dans le cadre du POSEI. Les crédits CIOM ont été augmentés à partir de 2020, conformément aux engagements pris par le Président de la République pour atteindre 60 M€ dans le cadre du PLF 2024.
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 - Les crédits d’orientation territorialisés qui s’élèvent à 0,92 M€ en 2024 (P149), complétés par une enveloppe d’environ 6 M€ des crédits du MOM (P123). La part de ces crédits en provenance du P149 participe au financement de dispositifs mis en œuvre dans le cadre du FEADER à Mayotte.
 
@@ -1135,7 +1103,6 @@ Le programme 149 contribue aux objectifs inscrits dans le 3e pilier du Livre ble
 Une convention est notamment passée annuellement entre le MASA/DGPE et l’ONF pour confier à l’Office une mission d’intérêt général DOM (MIG-DOM). En 2024, cette mission s’élève à 2,5 M€ et consiste en un appui technique aux DAAF pour l’instruction des demandes de défrichement, la surveillance des impacts de l’orpaillage en Guyane, le développement de la filière forêt-bois, etc. Ce dispositif est doté de 2,4 M€ en 2025.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### SUIVI DES CRÉDITS DE LA PLANIFICATION ECOLOGIQUE
 
@@ -1162,7 +1129,6 @@ Le programme 220 « Statistiques et études économiques » est un programme ess
 Les établissements des Antilles-Guyane, de La Réunion et de Mayotte effectuent des missions de collecte, d’exploitation et de diffusion de statistiques et d’études. Ils remplissent notamment les missions régaliennes de l’Insee, via la réalisation du recensement, la tenue des répertoires des entreprises et des personnes physiques, la mise à jour du fichier électoral et la production de l’indice des prix à la consommation. Ils participent à la réalisation d’enquêtes pérennes, comme l’enquête statistique annuelle sur les entreprises (ESANE), l’enquête emploi, l’enquête sur les loyers et les charges, ainsi que d’enquêtes ponctuelles.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 Les évolutions de dépenses sur la période 2024-2025 résultent en premier lieu de la dotation forfaitaire de recensement versée aux communes. Les opérations de recensement de la population sont réalisées suivant une périodicité quinquennale dans les collectivités d’outremer, suivant le calendrier suivant :
 
@@ -1191,7 +1157,6 @@ Le programme 305 « Stratégies économiques » porte les moyens, en France et �
 En Guadeloupe, Guyane, Martinique, à la Réunion, de Mayotte, ainsi que dans les collectivités de Saint-Barthélemy, de Saint-Martin et de Saint-Pierre-et-Miquelon, l’IEDOM, filiale de la Banque de France, assure la mise en circulation des monnaies métalliques et l’entretien de la monnaie fiduciaire. Il contribue également à la stabilité financière par la gestion du fichier des comptes d’Outre-mer (FICOM) à Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il participe à l’inclusion bancaire grâce à l’exercice du droit au compte, la tenue de secrétariats de surendettement et de l’observatoire des tarifs bancaires. Enfin, il tient les comptes de l’État dans ces territoires.
 
@@ -1222,7 +1187,6 @@ Elles assurent au bénéfice de ces entreprises :
 Le dispositif, qui est entré dans sa 22ᵉ année d’exécution en 2024, a fait l’objet d’un important travail de refonte depuis mai 2018. Au terme d’un travail de concertation avec l’ensemble des parties prenantes, il a été décidé de coordonner le parcours d’accompagnement des structures bénéficiaires, de renforcer la gouvernance régionale, de tendre vers une meilleure équité de la répartition des enveloppes financières déléguées en régions, d’optimiser la mobilisation du Fonds social européen (FSE) et d’améliorer la formation des chargés de mission DLA.
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 Ces crédits d’intervention sont délégués aux services déconcentrés du Ministère du Travail (DREETS) qui attribuent, via des conventions, des subventions aux DLA locaux. En 2025, l’État participe également au financement du DLA national dans les Outre-mer à hauteur de 0,75 M€ en AE et CP.
 
@@ -1249,7 +1213,6 @@ Mission : Investir pour la France de 2030 Responsable du programme : Bruno Bonne
 Les programmes relevant de la mission « Investir pour la France de 2030 », sont synthétisés sous le programme 424.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P424 – Financement des investissements stratégiques
 
@@ -1286,7 +1249,6 @@ Dans le détail :
 A ce jour, 407,2 M€ (part État) ont été contractualisés sur les 500 M€ disponibles, soit 814,4 M€ (État – Régions) sur le milliard cible.
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 #### LE FINANCEMENT DE PROJETS EN OUTRE-MER
 
@@ -1325,7 +1287,6 @@ Plus généralement, les territoires d’outre-mer peuvent bénéficier de finan
 - L’Université de la Nouvelle-Calédonie, lauréate de l’appel à projet ExcellencES avec le projet « DiversitES » (14,97 €) : à travers ce projet, l’UNC fait sienne la thématique des diversités, biologiques, culturelles et linguistiques, qui caractérise en tout point l’archipel, et en fait non seulement un potentiel levier de transformation de l’Université mais aussi un outil majeur de développement économique, social et culturel au service des transitions de la Nouvelle-Calédonie.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### En Martinique :
 
@@ -1360,7 +1321,6 @@ Les programmes relevant de la mission « Investir pour la France de 2030 », son
 # AXE 2 : Promouvoir l'égalité des chances en outre-mer
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -1403,7 +1363,6 @@ Cette politique se décline en plusieurs volets complémentaires (auxquels il co
 Ces spécificités de l’outre-mer conduisent l’État à fournir un effort important notamment en termes d’infrastructures scolaires, soit en raison de la compétence qu’il a conservée dans ce domaine à Mayotte (second degré) ou à Wallis-et-Futuna, soit en raison des difficultés financières de certaines collectivités à réaliser ces opérations, comme c’est le cas de la plupart des communes de Guyane et de Mayotte pour la construction des établissements scolaires du premier degré. Les actions menées en urgence dans les suites du cyclone CHIDO sont pérennisées par la loi du 11 août 2025 pour la reconstruction et la refondation de Mayotte. La promotion de l’égalité des chances passe, pour la Guyane et Mayotte, par un classement presque complet en politique d’éducation prioritaire, afin de tenir compte des difficultés sociales et scolaires prégnantes, mais aussi par la délivrance de bourses de l’enseignement supérieur : la mesure du comité interministériel des outre-mer (CIOM) destinée à améliorer les conditions de vie des étudiants ultramarins a été mise ne œuvre pour les étudiants ultramarins avec l’augmentation des bourses à compter de l’année universitaire 2023-2024. La prise en compte du plurilinguisme dans les apprentissages, renforcée dans le cadre du CIOM (juillet 2023), constitue également un des axes majeurs de la politique éducative, afin de favoriser la réussite de chaque élève. La circulaire langues et cultures régionales du 14 décembre 2021 témoigne du travail engagé par le MENJ au service de la valorisation et du développement des langues vivantes régionales (LVR). Les langues mahoraises (kibushi et shimaoré) ont été intégrées à la liste des langues reconnues et enseignées. Le CIOM prévoit notamment de favoriser l’accueil des élèves dans leur langue maternelle à l’école maternelle (mesure 29).
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 Dispositif s’adressant aux jeunes ultramarins âgés de 18 à 25 ans en difficulté scolaire ou professionnelle, le service militaire adapté (SMA) allie développement citoyen et formation professionnelle dans un environnement militaire. Le programme 140 contribue au déploiement du SMA pour lequel 40 emplois de professeur des écoles sont mis à disposition des Régiments du SMA (RSMA) conformément à l’accord-cadre national signé le 9 juillet 2021 et renouvelé le 21 février 2025.
 
@@ -1414,7 +1373,6 @@ La promotion de l’égalité passe par le déploiement d’actions visant à r�
 Enfin, l’égalité des chances passe par l’accès à l’enseignement supérieur et le déploiement de la recherche. La mise en place des contrats d’objectifs, de moyens et de performance (COMP) permet de renforcer l’autonomie des établissements, d’améliorer leur pilotage et d’affirmer le lien de l’établissement avec son territoire. C’est dans ce cadre que plusieurs universités ultramarines bénéficient de financements pour leurs projets d’investissement. De même, dans le cadre des appels à projets France 2030, de nombreux projets de recherche ultramarins ont été financés pour un montant total supérieur à 50 M€ pluriannuels. Le ministère de l’enseignement et de la recherche contribue également au titre des programmes 150, 172 et 231 au financement des CCT 2024-2027.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1448,7 +1406,6 @@ L’ensemble de ces mesures, qui favorisent l’acquisition des savoirs fondamen
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Précisions méthodologiques
 
@@ -1485,7 +1442,6 @@ Afin de rehausser le niveau d’exigence et d’ambition pour tous les élèves,
 Des dispositifs d’accompagnement pédagogique spécifiques pendant le temps scolaire ainsi que dans le cadre des stages de réussite sont proposés durant l’année scolaire aux élèves rencontrant des difficultés importantes d’apprentissage. Dans le cas où ces dispositifs ne permettent pas de pallier les difficultés, l’équipe pédagogique peut décider du redoublement. L’avis de l’IEN est obligatoire en cas de second redoublement ou de situation de handicap. Le dialogue avec la famille est privilégié, sans que son avis sur la décision finale ne soit requis. La famille a un droit de recours auprès de la commission départementale d’appel comme prévu précédemment. Il est important de souligner que cette réglementation ne conduit pas nécessairement à une augmentation du nombre de redoublements. Les élèves concernés bénéficieront d’un soutien intensif et ciblé, augmentant ainsi leurs chances de réussir sans avoir à redoubler. Il s’agit aussi de permettre à tout élève de réussir sa scolarité suite à un redoublement en évitant d’accumuler des difficultés d’apprentissage non résolues pendant son parcours.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le retard à l’entrée en 6e en Rep est ciblé à 6,5 % pour 2026. La cible 2026 pour les élèves hors éducation prioritaire est de 4 % et pour les élèves en Rep+, elle est de 7,5 %. Ces réductions établissent la cible totale à 5,4 % pour 2026.
 
@@ -1515,7 +1471,6 @@ Des groupes de besoins sont constitués pour les niveaux 6e et 5e depuis la rent
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 Précisions méthodologiques
 
@@ -1553,7 +1508,6 @@ Précisions méthodologiques
 Source des données : MENESR – SG -DEPP
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Champ : Candidats au DNB des établissements de l’enseignement public dépendant du MENESR en France métropolitaine + DROM hors Mayotte. Ne prend pas en compte les candidats sous statut individuel.
 
@@ -1576,7 +1530,6 @@ Le principe de continuité Bac -3 / Bac +3 s’accompagne d’une préparation �
 Un parcours différencié, pendant les six dernières semaines de l’année de terminale professionnelle, permet à ces lycéens de préparer leur poursuite d’études ou leur insertion professionnelle.
 
 <!-- p. 63 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 63 -->
 
 Les filières professionnelles et technologiques sont valorisées par la priorisation de places pour les bacheliers professionnels en sections de techniciens supérieurs (STS) et pour les bacheliers technologiques dans les instituts universitaires de technologie (IUT).
 
@@ -1632,7 +1585,6 @@ Mode de calcul : il s’agit de la proportion d’étudiants en classes prépara
 La politique ambitieuse d’orientation des lycéens vers l’enseignement supérieur est mise en œuvre dans le cadre d’un continuum de formation qui articule les trois années précédant et suivant le baccalauréat (Bac-3/ Bac+3). Elle vise à renforcer le niveau de la qualification des jeunes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Depuis la rentrée scolaire 2024, la découverte des métiers au collège, amorcée dès la 5e, est poursuivie tout au long du cycle 4, notamment portée par une part du PACTE enseignant qui lui est dédiée : visites d’entreprises, mini-stages, rencontres avec des professionnels, etc. La promotion de l’égalité entre les filles et les garçons et la prévention des stéréotypes sociaux ou de genre seront également au cœur de ces démarches, avec l’appui des Campus des métiers et des qualifications. Après une légère augmentation entre 2022 et 2023, le « taux de poursuite d’études des nouveaux bacheliers » dans l’enseignement supérieur est resté stable entre 2023 et 2024 (-0.1 %).
 
@@ -1649,7 +1601,6 @@ Le ministère examine, avec l’ensemble des partenaires, les leviers à actionn
 Les crédits déconcentrés alloués par l’Agence nationale du Sport (indicateur 1.2) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques, le soutien à l’emploi sportif et la promotion du sport comme facteur de santé.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 ### INDICATEUR DPT-978-1449
 
@@ -1695,7 +1646,6 @@ Données de population au 1er janvier de l’année considérée selon l’INSEE
 La cible 2025 a été établie dans le DPT 2025. Les cibles 2026, 2027 et 2028 sont établies afin de poursuivre la dynamique constatée.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR DPT-978-3976
 
@@ -1730,14 +1680,12 @@ Le champ recouvre les départements et les collectivités d’outre-mer (hors Co
 [^1]: [1] Hors crédits attribués dans le cadre de transferts indirects à la Corse, Polynésie française et Wallis-et-Futuna.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 #### JUSTIFICATION DES CIBLES
 
 Au regard de la mise en place, dès 2019, du dispositif relatif aux « projets sportifs fédéraux (PSF) » (29 fédérations + CNOSF), qui consiste à responsabiliser les fédérations dans la déclinaison de leur projet de développement fédéral, de son extension en 2020 (77 fédérations + CNOSF) et de sa généralisation en 2023 (104 fédérations + CNOSF), les prévisions 2025 et suivantes doivent être relativisées. L’Agence nationale du Sport rappelle dans les notes de service relatives aux projets sportifs fédéraux (PSF) et projets sportifs territoriaux (PST) que ces dispositifs doivent contribuer à l’atteinte des objectifs fixés dans le cadre de la convention État / Agence nationale du Sport (parasport, sport féminin, territoires carencés, sport santé, etc.). S’agissant des PST, les préfets et hauts commissaires et délégués territoriaux de l’Agence décident de l’attribution des subventions au regard de l’enveloppe qui leur est allouée, de leurs besoins et contraintes locales, après concertation et avis des conférences des financeurs.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -1770,7 +1718,6 @@ En 2024, 357,42 M€ en AE et 331,25 M€ en CP ont été consommés sur cette a
 Cette formation globale, d’une durée moyenne de 10 mois, repose sur les règles de vie et de discipline militaires, renforcées par un accompagnement socio-éducatif permanent et un suivi individualisé de chaque volontaire. Dans ce domaine, la lutte pour sortir les jeunes de l’illettrisme (35 % d’illettrés en 2024) est une absolue priorité.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 En 2024, 80 % des 4 453 jeunes volontaires accueillis et formés par le service militaire adapté ont été insérés. Ils ont ainsi accédé à l’emploi, majoritairement durable et sur leur territoire, tandis que les autres ont poursuivi leur parcours de formation.
 
@@ -1801,7 +1748,6 @@ Au titre de la formation professionnelle des demandeurs d’emploi, LADOM n’es
 L’action n° 3 «  Pilotage des politiques des outre-mer » finance les dépenses de fonctionnement du cabinet du ministre des outre-mer et de la Direction générale des outre-mer (DGOM).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2024, 2,95 M€ en AE et 3,05 M€ en CP ont été consommés sur cette action. En LFI 2025, ont été inscrits 3,61 M€ en AE et 3,37 M€ en CP.
 
@@ -1836,7 +1782,6 @@ Depuis 2019, l’égalité entre les femmes et les hommes figure dans les contra
 Pour 2025, dans le cadre des CCT 2024-2027, 200 000 € sont prévus par territoire au titre des CCT sur les crédits du programme 137 (pour la Guyane, les crédits sont imputés dans le PITE 162).
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 La Réunion a, quant à elle, valorisé 240 000 €.
 
@@ -1859,7 +1804,6 @@ Le programme 137, pour l’année 2025, contribue au fonctionnement des CPCA dan
 - La lutte contre le système prostitutionnel : Une commission départementale de lutte contre la prostitution est mise en place dans tous les territoires. Au 31 décembre 2024, 40 personnes étaient en parcours de sortie de la prostitution dans ces territoires (PSP). Pour appuyer ce dispositif, par exemple en Guyane, le programme 137 a versé une subvention à l’Association Guyanaise d’Aide aux Victimes d’un montant de 0,060 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le fonds issu de l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) pour 2025, ayant donné lieu à un appel à projets régional, a permis de retenir au moins une action par territoire afin de développer les actions « d’aller vers » et de sensibilisation des publics, ou encore de renforcer la prise en charge des personnes en PSP, pour un montant total de 0,35 M€.
 
@@ -1878,7 +1822,6 @@ En 2023, le premier plan d’actions régional pour l’entrepreneuriat féminin
 En Martinique, l’Association Réseau Lilas est soutenue par le P137 (0,02 M€) pour son programme d’autonomisation et d’insertion professionnelle, via l’entrepreneuriat, pour des femmes en situation de vulnérabilité. L’association Les Premières de Guadeloupe met en place des actions en faveur de l’entrepreneuriat féminin. En 2025, l’association a été soutenue financièrement à hauteur de 0,04 M€ par le P137.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 Par ailleurs, l’insertion professionnelle des femmes est soutenue par les CIDFF, dont la plupart disposent d’un service emploi spécialisé dans l’accompagnement socioprofessionnel des femmes vers l’emploi par la levée des freins périphériques, notamment des femmes présentant des vulnérabilités particulières et/ou victimes de violences. En 2025, 3 services emploi sont en place à Mayotte, en Guadeloupe et en Guyane. Pour l’année 2025, le programme 137 contribue au fonctionnement des services emploi ultramarins à hauteur de 55 k€.
 
@@ -1899,7 +1842,6 @@ Ce pilotage permet de renforcer les partenariats engagés avec tous les acteurs 
 Cette mission, renouvelée par le décret n° 2024-1159 du 4 décembre 2024, vise à mieux coordonner les acteurs qui concourent à la politique d’égalité entre les femmes et les hommes en Outre-mer, à travers toutes ses dimensions et ses champs d’intervention. Son financement repose à titre principal sur ce programme 137 - Égalité entre les femmes et les hommes, notamment dans le cadre de l’application dans les territoires ultramarins du PIEFH (Plan interministériel pour l’égalité entre les femmes et les hommes). Dans ce cadre, la Mission Solidarité, insertion et égalité des chances, pilotée par la DGCS, finance les associations (CIDFF, Planning familial, plateforme d’appel d’urgence, l’Aide universelle d’urgence, l’entrepreneuriat des femmes) y compris dans ces territoires d’Outre-mer.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En outre, d’autres programmes contributifs sont mobilisés pour garantir les conditions de réussite de cette politique publique :
 
@@ -1928,7 +1870,6 @@ Le programme 139 contribue ainsi à l’axe 2 « Promouvoir l’égalité des ch
 Le fonctionnement du système éducatif dans le premier et le second degré est identique dans les cinq académies des DROM à celui des académies de l’hexagone. Il respecte, dans les collectivités d’outre-mer, la répartition des responsabilités organisée par la loi entre l’État et chaque collectivité territoriale. L’État assume alors les charges qui sont les siennes en relation avec la collectivité.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 La principale contribution porte sur les crédits du titre 2 et concerne la prise en charge de la rémunération des enseignants, à hauteur de 427,2 M€ en AE=CP en 2024.
 
@@ -1959,7 +1900,6 @@ La mise en œuvre du programme, placé sous la responsabilité de la directrice 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 140 regroupe l’ensemble des moyens affectés aux actions mises en place par l’État au profit des élèves des écoles maternelles et élémentaires publiques.
 
@@ -1982,7 +1922,6 @@ L’État veille à la prise en compte de la diversité et de la richesse des id
 Cette démarche différenciée apporte des réponses adaptées aux besoins identifiés des élèves et des personnels du territoire, sur la base d’un projet d’action porté par les équipes éducatives. Dans le premier degré, 134 écoles sont impliquées, dans les cinq DROM.
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 Le plafond d’emplois du programme 140 s’élevait en outre-mer à 21 651 ETPT au 31 décembre 2024.
 
@@ -2005,7 +1944,6 @@ Enfin, dans le cadre de l’intégration des enseignants du premier degré de Wa
 Au-delà des premières mesures d’urgence mises en œuvre à la suite des dommages subis du fait du cyclone Chido, la loi de programmation 2025 pour la reconstruction de Mayotte, promulguée le 11 août 2025, détaille les moyens permettant de pérenniser les actions de l’État et d’approfondir le rattrapage des retards de développement de Mayotte. Ce texte contient des mesures qui se veulent structurelles pour corriger durablement les difficultés du territoire. Ainsi, une stratégie de reconstruction a été élaborée pour relever les défis auxquels le territoire fait face pour le développement du système éducatif.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Mayotte est le seul territoire, de l’hexagone et d’outre-mer, qui enregistrera une croissance continue de ses effectifs d’élèves scolarisés dans l’enseignement public du premier degré jusqu’en 2027, alors qu’il est attendu au niveau national une baisse de 77 000 élèves à la rentrée scolaire 2025 et de plus de 100 000 élèves à la rentrée scolaire 2026.
 
@@ -2034,7 +1972,6 @@ Il s’agit d’une démarche différenciée apportant des réponses adaptées a
 La diversité ultramarine est depuis de nombreuses années prise en compte dans les programmes de français, d’histoire et de géographie des classes du second degré. L’intégration de la dimension ultramarine dans les apprentissages, introduite en complément des dispositions de l’article L.311-4 du code de l’éducation visant à faire connaître la diversité et la richesse des cultures représentées en France, renforce la visibilité et la valorisation des outre-mer.
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 A Mayotte, les moyens ont été renforcés notamment pour développer la formation des personnels et pour affermir l’attractivité du territoire (mouvement spécifique pour les professeurs détenant la certification FLS (Français langue seconde), droit au retour dans le département ou l’académie d’origine, CAPES à affectation locale.
 
@@ -2053,7 +1990,6 @@ L’académie a bénéficié de 864 ETP d’enseignement supplémentaires dans l
 Afin d’améliorer le niveau d’encadrement pédagogique, l’État dote depuis la rentrée scolaire 2018 les établissements de plus de 1 400 élèves d’un deuxième poste de direction (adjoint au chef d’établissement). Des actions sont programmées pour soutenir les actions à destination des collégiens dans les temps péri et extra scolaires qui viennent en soutien au déploiement de dispositifs existants ou par l’accompagnement d’offres associatives pour cette tranche d’âge.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -2080,7 +2016,6 @@ En 2024-2025, le nombre de nouveaux entrants augmente de 5,7 %.
 L’outil principal de pilotage des opérateurs est le contrat pluriannuel passé avec l’État. Il précise les objectifs et les engagements des parties. Des indicateurs associés et des jalons permettent d’en suivre la réalisation.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 #### CONTRACTUALISATION OUTRE-MER
 
@@ -2105,7 +2040,6 @@ Enfin, le calendrier a été revu pour deux d’entre elles afin de tenir compte
 Les contrats de convergence et de transformation (CCT) contribuent pleinement à l’investissement en Outre-mer. La nouvelle génération de CCT pour la période 2024-2027 fait l’objet d’une enveloppe du ministère chargé de l’Enseignement supérieur et de la Recherche à hauteur de 33,6 M€ sur les programmes 150 et 231 (dont 32,2 M€ sur le programme 150) pour financer des opérations immobilières pour les établissements d’enseignement supérieur implantés en Outre-mer sur les 6 territoires ultramarins suivants : la Guadeloupe, la Martinique, Mayotte, La Réunion, la Nouvelle-Calédonie et la Polynésie française. Cette enveloppe correspond à la reconduction de l’enveloppe du précédent CCT sauf pour Mayotte dont l’enveloppe augmente de 85 % en raison du besoin en locaux universitaires pour accompagner la pression démographique.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, est maintenue une enveloppe de 6,3 M€ (même montant que le CCT 2019-2023) pour le volet enseignement supérieur de la Guyane géré sur le programme d’interventions territoriales de l’État – PITE (programme 162).
 
@@ -2144,7 +2078,6 @@ La Guyane coordonne cinq projets France 2030 pour un montant total de 20 M€, p
 Mayotte coordonne trois projets France 2030 pour un montant total de 3,6 M€, dont le projet de démonstrateur numérique dans l’enseignement supérieur (DémoES) X-MEM qui vise à rendre plus accessibles les ressources, les outils et les pratiques pédagogiques et estudiantines grâce au téléphone portable. Ce projet est porté par l’Université de Mayotte.
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 La Nouvelle-Calédonie coordonne six projets France 2030 pour un montant total 30,7 M€, parmi lesquels :
 
@@ -2173,7 +2106,6 @@ Enfin, le dispositif « Santé Psy Étudiant », qui vise à offrir un accompagn
 La direction de la protection judiciaire de la jeunesse (DPJJ) est chargée au sein du ministère de la Justice de l’ensemble des questions intéressant la justice des mineurs et de la concertation avec les acteurs de la justice et les institutions partenaires. En liaison avec les directions compétentes, elle en conçoit les normes et les cadres d’organisation. Elle anime et contrôle l’action du ministère public en matière de protection de l’enfance. Elle garantit et assure, directement ou par les associations qu’elle habilite et finance, d’une part, la prise en charge des mineurs et jeunes majeurs qui lui sont confiés par les magistrats et, d’autre part, une aide aux décisions de l’autorité judiciaire en matière civile et pénale. Elle contrôle et évalue l’ensemble des structures publiques et associatives accueillant les mineurs sous mandat judiciaire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La DPJJ est présente dans l’ensemble des 5 DROM avec des directions territoriales en Guyane, Martinique, Guadeloupe (également compétente sur les îles de Saint-Pierre-et-Miquelon, Saint-Martin et Saint-Barthélemy), La Réunion et Mayotte ainsi que dans la collectivité d’outre-mer de Polynésie française. Cette organisation permet un pilotage des actions menées au plus près des réalités locales, offrant ainsi des interlocuteurs de proximité à l’État et aux acteurs locaux. Dans la même logique, la DPJJ met 8 postes d’éducateurs à disposition du gouvernement de Nouvelle-Calédonie et y détache plusieurs cadres chaque année (directeur de service et responsables d’unité éducative).
 
@@ -2200,7 +2132,6 @@ L’offre de placement à Mayotte a par ailleurs été consolidée par la péren
 Les passages sur l’île de Mayotte, du Cyclone Chido puis de la tempête Dikeledi, ont notamment entraîné la perte du bâtiment principal de la DPJJ, accueillant 40 des 70 personnels affectés sur l’île, nécessitant de réorganiser les modalités de mise en œuvre de son action afin d’assurer la continuité de sa mission sur le territoire.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 En Polynésie française le réajustement des moyens déployés par la PJJ a amené au développement des missions de l’UEHD de Papeete en la forme d’une UEHD-Renforcée (UEHD-R).
 
@@ -2227,7 +2158,6 @@ Au-delà du partenariat général mené avec les agences régionales de santé s
 Le programme « Soutien de la politique de l’éducation nationale » porte les ressources nécessaires aux fonctions support nécessaires pour mettre en œuvre les politiques publiques relevant des missions interministérielles de l’enseignement scolaire (MIES), de l’enseignement supérieur et de la recherche (MIRES) et depuis 2021 de la mission du sport, jeunesse et de la vie associative (MSJVA).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 214 contribue à travers la présence de personnels administratifs et de services sur les territoires ultramarins, le développement de constructions scolaires – principalement à Mayotte – ainsi que la mise en œuvre de la politique immobilière de l’État, en finançant des opérations portant sur les bâtiments administratifs.
 
@@ -2260,7 +2190,6 @@ Au titre de 2024, la consommation du plafond d’emplois du programme 214 dans l
 - 1 580 ETPT dans les structures administratives des DROM ;
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 - 358 ETPT dans les vice-rectorats de Nouvelle-Calédonie, de Polynésie Française, des Îles Wallis et Futuna, et au service de l’éducation nationale de Saint-Pierre-et-Miquelon.
 
@@ -2289,7 +2218,6 @@ L’État apporte un financement au titre des constructions scolaires du second 
 Le MENESR apporte un financement au titre de la construction d’un espace de restauration ainsi que d’un LAB d’innovation académique sur le site de Dothémare afin de permettre à tous les acteurs de l’académie d’expérimenter, d’échanger, d’apprendre et tester des solutions répondant aux défis de l’éducation d’aujourd’hui et de demain.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Saint-Martin
 
@@ -2322,7 +2250,6 @@ Le programme 216 « Conduite et pilotage des politiques de l’intérieur » por
 L’exécution des emplois ultramarins et d’administration centrale du programme 216 concerne le ministère des Outre-mer, la direction générale des Outre-mer ainsi que les effectifs dédiés à la politique de sécurité et d’éducation routières. Ces emplois ont augmenté en 2024 (274,9 ETPT) par rapport à 2023 (261,6 ETPT). L’augmentation de la masse salariale consommée en 2024 (22,6 M€) par rapport à la consommation 2023 (20,7 M€) s’explique notamment par la hausse des effectifs.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 En 2025, les personnels dédiés à la politique transversale de l’État en Outre-mer représentent 280 ETPT pour une masse salariale de 22,71 M€, soit une augmentation par rapport à la consommation 2024 de 0,8 %. En 2026, les personnels dédiés à la politique transversale de l’État en Outre-mer représentent 280 ETPT pour une masse salariale de 23,6 M€, soit une augmentation par rapport à la consommation 2024 de près de 4,6 % compte tenu de l’augmentation des coûts moyens 2024 et d’un GVT positif de 2,41 %.
 
@@ -2351,7 +2278,6 @@ Les crédits d’action sociale (programme 216) ont vocation à contribuer à l�
 Enfin, en 2025, est pris en charge sur l’UO administration centrale (titre 2) les aides versées aux agents suite au cyclone Chido (0,84 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### L’immobilier (BGSAC)
 
@@ -2374,7 +2300,6 @@ En 2024, les crédits d’engagement ont été principalement alloués aux syst�
 Le programme 219 vise la promotion du sport pour le plus grand nombre, la prévention par le sport et la protection des sportifs et la promotion des métiers du sport. En concertation avec les collectivités territoriales, les services déconcentrés ultramarins de l’État déploient des actions et dispositifs qui répondent aux priorités ministérielles. Il s’agit particulièrement du déploiement de la Stratégie Nationale Sport Santé, du soutien aux antennes médicales de prévention du dopage, et de l’apprentissage de la natation par le biais du plan « aisance aquatique ».
 
 <!-- p. 91 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 91 -->
 
 L’action du ministère chargé des Sports se conjugue avec la stratégie Trajectoire Outre-mer 5.0, pilotée par le ministère des Outre-mer, et notamment son axe 4 « Zéro exclusion : des sociétés inclusives luttant contre toute forme d’exclusion ». Elle concourt également à l’ensemble des axes de la politique transversale, et notamment les axes 1, 2 et 4 par le truchement des crédits Sésame pour l’accès à la qualification dans les DROM et du financement d’actions mêlant sport, éducation et santé dans les zones de géographie prioritaire.
 
@@ -2409,7 +2334,6 @@ Les Maisons Sport-Santé (MSS) réunissent des professionnels de la santé et du
 L’habilitation MSS ne vaut pas attribution systématique d’une subvention mais une telle aide financière peut être allouée par les DRAJES. Avec 38 MSS habilitées dans les territoires ultramarins (sur 530 dans l’ensemble du territoire national), une délégation de 0,55 M€ (9 % de l’enveloppe) a été opérée pour l’ensemble des acteurs du secteur éligibles au dispositif. Les deux heures hebdomadaires supplémentaires d’activité physique et sportive pour les collégiens ont pour finalité de soutenir la pratique sportive des collégiens. Pour les 86 collèges ultramarins et les 12 collèges de Polynésie française engagés dans le dispositif. 0,6 M€ ont été alloués pour mettre en œuvre la phase d’expérimentation puis la phase de réorientation du dispositif ciblant les seuls collèges REP/REP+ pour 2024-2025.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au titre de la campagne 2024 du Pass’Sport, 2,1 M€ ont été consommés sur les 6 territoires ultramarins engagés dans le dispositif : DROM et Saint-Pierre-et-Miquelon (2,5 % de l’enveloppe de remboursement soit 41 670 Pass’Sport remboursés).
 
@@ -2434,7 +2358,6 @@ Par ailleurs, les financements directs de l’ANS en Outre-mer s’établissent 
 [1] Il s’agit des crédits de paiement de l’année 2024 des dossiers fléchés au CCT depuis 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 [2] Il n’y a pas eu d’AE en 2024 en Nouvelle-Calédonie, car aucun dossier de demande de subvention n’a été déposé compte-tenu des émeutes. La Nouvelle-Calédonie a demandé le report des crédits affectés à son territoire sur l’année 2025, ce qui a été validé en CA du 20 juin 2024.
 
@@ -2459,7 +2382,6 @@ Les conditions de vie de l’élève à l’école ont une importance majeure po
 À Mayotte, afin de prendre en compte les besoins particulièrement importants du territoire, les cinq projets de Dembeni, Kawéni, Longoni, Ouangani et Chirongui sont financés par l’État à hauteur de 78 % à 100 %, au lieu des 50 % habituels, pour un coût de près de 42,5 M€ représentant 710 places.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La Guyane, territoire prioritaire pour la politique d’internat bénéficie, à titre dérogatoire, de financements par le PIA (Programme d’Investissement d’Avenir), à hauteur de 100 % du coût total des opérations au cas par cas, en particulier pour prendre en compte des coûts de construction élevés et les difficultés financières locales. La subvention PIA s’élève à 30,7 M€, afin de financer six projets d’internats et 772 places : Maripasoula (140 places), Saint-Georges de l’Oyapock (140 places), Rémire-Montjoly (82 places), Grand Santi (82 places), Saint-Laurent du Maroni (206 places) et Matiti (122 places). Le contexte social globalement défavorisé dans les DROM conduit à porter une attention particulière à la qualité de la vie matérielle des élèves à l’école. Donner accès à une restauration scolaire de qualité à chaque élève reste un objectif prioritaire et constant du ministère chargé de l’éducation nationale qui travaille en liaison avec les acteurs concernés et les collectivités territoriales compétentes. Ainsi, la livraison d’une cuisine centrale et de 24 cuisines satellites est prévue à Mayotte dans le cadre de la programmation du CCT.
 
@@ -2478,7 +2400,6 @@ En 2025, 492,96 M€ sont consacrés par le ministère chargé de l’éducation
 Ce texte contient des mesures qui se veulent structurelles pour corriger durablement les difficultés du territoire. Dans le cadre des mesures de sécurité aux abords des établissements scolaires, un plan de sécurisation des établissements et des transports scolaires a permis de renforcer la présence des forces de l’ordre et des médiateurs scolaires (dont les membres de l’équipe mobile de sécurité font partie).
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 En mars 2025, le plan d’avenir pour Mayotte présente un bilan positif avec l’objectif de se concentrer sur la réduction du taux de décrochage scolaire, l’amélioration du niveau en français et en mathématiques des élèves, une meilleure inclusion des élèves à besoins éducatifs particuliers et une augmentation de la scolarisation en internat favorisant l’égalité des chances.
 
@@ -2507,7 +2428,6 @@ En outre, un complément de 30 € est attribué aux étudiants ultramarins bour
 - Aides indirectes : logement et restauration (dont le repas à 1 € pour les étudiants boursiers ou précaires), ces compétences assurées par le réseau des œuvres universitaires (Centre National des Œuvres Universitaires et Scolaires (CNOUS) et Centres Régionaux des Œuvres Universitaires et Scolaires (CROUS).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### LE LIVRE BLEU OUTRE MER / INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -2534,7 +2454,6 @@ De plus, depuis la rentrée 2023, les étudiants boursiers ultramarins bénéfic
 Dans le cadre de la loi Levi, une aide individuelle pour les étudiants situés sans solution de restauration collective à proximité de leur lieu d’études est accordée depuis 2025. Une majoration de 10 € par mois est prévue pour les étudiants ultramarins ce qui porte l’aide à 50 € par mois pour les boursiers ultramarins et à 30 € par mois pour les non-boursiers ultramarins.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 Dès le lendemain du passage du Cyclone Chido en décembre 2024, les Crous ont mis en place des dispositifs d’écoute et d’information. De plus, tous les étudiants inscrits dans un établissement relevant de la compétence du ministre chargé de l’enseignement supérieur, dont le domicile familial se situe dans le département de Mayotte ont pu bénéficier d’une aide d’urgence de 300 €. Cette aide a été attribuée automatiquement, sans que les 7000 étudiants concernés n’aient de démarche à effectuer.
 
@@ -2555,7 +2474,6 @@ Les actions du réseau des œuvres universitaires et scolaires sont également d
 # AXE 3 : Valoriser les atouts et favoriser les conditions de vie en outre-mer
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -2570,7 +2488,6 @@ Le ministère des outre-mer contribue à travers l’action 1 « Logement » du 
 En matière de santé, l’amélioration des conditions de vie outre-mer passe par des mesures supplémentaires aux plans nationaux (volet outre-mer de la stratégie nationale de santé et de la stratégie nationale de santé sexuelle), des plans spécifiques, tel le plan chlordécone IV ou le volet sanitaire du plan eau et assainissement en outre-mer (PEDOM 2016-2026) ainsi que le déploiement de la recherche dans des domaines propres aux outre-mer. Ces mesures visent à faire progresser la situation sanitaire des outre-mer et à améliorer les connaissances en prenant plus en compte les spécificités locales (contexte tropical, environnement, etc.). Quant au comité d’indemnisation des victimes des essais nucléaires (CIVEN), il vise à indemniser les personnes atteintes de maladies résultant d’une exposition aux rayonnements des essais nucléaires français : environ un tiers des personnes bénéficiant de ce dispositif d’indemnisation réside en Polynésie française. Enfin, avec un financement de plus de 50 M€, entièrement couvert par l’État, l’Agence de santé de Wallis et Futuna poursuit ses actions en matière de prise en charge et prévention en santé. Elle a finalisé son projet territorial de santé dans une logique d’amélioration de l’accès aux soins. La valorisation des langues concerne particulièrement les outre-mer. Organisés à La Réunion en octobre 2021 par le ministère de la culture, le ministère des outre-mer et le ministère de l’éducation nationale, les États généraux du multilinguisme en outre-mer ont permis de réunir un grand nombre d’acteurs des politiques linguistiques et de proposer des pistes concrètes pour valoriser l’usage et la présence des langues locales. Créé le 31 mars 2022 par le Premier ministre, le Conseil national des langues et cultures régionales, dont le secrétariat général est assuré par la DGLFLF, intègre un grand nombre d’acteurs locaux représentatifs de la diversité des langues parlées en outre-mer.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 Aussi, en mobilisant divers opérateurs et en contribuant aux investissement en outre-mer dans le cadre des CCT, neuf programmes relevant de cinq missions contribuent à ce troisième axe :
 
@@ -2601,7 +2518,6 @@ Les axes stratégiques 2026 sont les suivants :
 - la mise en œuvre du plan de lutte contre les sargasses 2026-2029.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -2641,7 +2557,6 @@ Sous-indicateur 1.1.1 « Délai d’attente pour l’attribution d’un logement
 Sous-indicateur 1.1.2 « Pression de la demande sur le logement social » : l’indicateur est calculé pour les départements d’outre-mer (Guadeloupe, Guyane, Martinique et La Réunion) hors Mayotte. Il mesure le ratio de satisfaction de la demande.
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 Le sous-indicateur se calcule de la manière suivante : N1/N2
 
@@ -2682,7 +2597,6 @@ L’objectif principal de l’action 08 du PITE consiste à réduire l’exposit
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -2711,7 +2625,6 @@ Ce recentrage des contrôles explique la révision des cibles depuis 2018.
 L’indicateur retenu se rapporte à l’objectif poursuivi en matière d’amélioration des conditions de vie de la population guyanaise. Celui-ci s’attache à rendre compte de la mise en œuvre du contrat de convergence et de transformation sur deux thématiques : l’éducation et la culture. L’indicateur mesure le nombre de personnes bénéficiant de l’amélioration du niveau d’équipement, d’une part, au sein des établissements scolaires du second degré bénéficiant d’une réhabilitation ou d’une extension de leurs équipements et, d’autre part, au regard de la fréquentation des équipements culturels tels que les micro-folies (dispositif de musée numérique). Les « micro folies » ne font plus parties du CCT 2024-2027 signé le 8 novembre 2024.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 ### INDICATEUR P162-20101-17188
 
@@ -2751,7 +2664,6 @@ Pour assurer la mission de protection du patrimoine, le ministère de la Culture
 L’objectif est de développer les opérations de prévention afin de diminuer, à terme, la nécessité d’interventions curatives plus coûteuses. Ainsi, le ministère accorde une attention particulière aux programmes de travaux d’entretien dans les monuments historiques.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR DPT-958-1412
 
@@ -2791,7 +2703,6 @@ On observe une variabilité des données d’une année sur l’autre plus forte
 Parallèlement à la restauration des monuments historiques, le ministère poursuit un objectif d’encouragement des opérations de conservation préventive afin de réduire les interventions curatives souvent plus coûteuses. Le ministère s’engage à fixer à 18 % ou plus la part des crédits des monuments historiques alloués à la conservation préventive par rapport aux crédits alloués à la restauration. Les directions des affaires culturelles (DAC) d’outre-mer sont concernées par cette problématique au titre : des 122 monuments historiques classés et inscrits qui se trouvent en Guadeloupe, 90 en Guyane, 123 en Martinique, 15 à Mayotte et 198 à la Réunion. Par ailleurs, 16 monuments historiques sont protégés à Saint-Pierre-et-Miquelon ainsi que 7 à Saint-Barthélemy et 3 à Saint-Martin. Les territoires de la Polynésie française et de la Nouvelle-Calédonie ne possèdent pas d’immeubles protégés au titre du code du patrimoine et disposent de leurs propres régimes de monuments historiques.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 ### OBJECTIF DPT-1797 Améliorer l'état de santé de la population et réduire les inégalités territoriales et sociales de santé
 
@@ -2834,7 +2745,6 @@ Le taux de participation est le rapport entre le nombre de personnes de 50 à 74
 La population moyenne éligible est obtenue en faisant la moyenne arithmétique de la population cible Insee des personnes de 50 à 74 ans des années civiles N 1 à N, à laquelle il faut soustraire le nombre moyen (moyenne arithmétique) des personnes de 50 à 74 ans exclues du programme pour des raisons médicales au cours de ces deux années civiles.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### JUSTIFICATION DES CIBLES
 
@@ -2872,7 +2782,6 @@ Cette organisation rénovée se traduit par :
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 Précisions méthodologiques
 
@@ -2893,7 +2802,6 @@ A l’instar du niveau national, la couverture vaccinale chez les personnes âg�
 A noter, qu’il demeure difficile de prévoir le taux de couverture vaccinale car il dépend fortement de l’adhésion de la population à la campagne qui est variable d’une année à l’autre en fonction de différents facteurs (sentiment de surexposition à la vaccination, sévérité et durée de l’épidémie, ...).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -2920,7 +2828,6 @@ En matière de logement locatif social, 3 000 logements sociaux ont été financ
 L’effort de l’État en matière de résorption de l’habitat insalubre (RHI) concerne les DROM et plus particulièrement Mayotte. Chido, le plus violent cyclone que Mayotte a connu depuis 90 ans, a détruit une grande partie de l’habitat le 14 décembre 2024. Les habitats précaires ont été sévèrement touchés, de même que ceux en tôle avec des destructions complètes. Néanmoins, les bidonvilles ont été très rapidement reconstruits dans les jours qui ont suivi, la problématique reste donc entière.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 En 2024, les crédits visant à financer l’aménagement urbain ont été principalement utilisés pour abonder les fonds régionaux d’aménagement foncier et urbain (FRAFU) de deux territoires : la Guyane et Mayotte.
 
@@ -2953,7 +2860,6 @@ En 2024, 0,57 M€ en AE et 0,68 M€ en CP ont été exécutés. La LFI 2025 pr
 La dynamique de l’activité internationale des collectivités bénéficiaires s’est poursuivie en 2024 par une coopération diversifiée. Cette année encore, elle a porté sur la mobilité des jeunes, des échanges éducatifs, sportifs et culturels, ainsi que sur des projets dans le domaine de la santé et de l’agriculture impulsés dans les collectivités d’outre-mer.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour l’exercice 2025, au-delà des secteurs traditionnels d’intervention (culture, éducation, sport), les priorités thématiques structurantes seront notamment la santé, l’environnement et le développement durable, la mobilité et les connexions ainsi que les échanges économiques en valorisant les savoir-faire et l’innovation.
 
@@ -2982,7 +2888,6 @@ Le CIVEN compte 10 agents (en ETPT), 2 médecins instructeurs et un Collège com
 En titre 2, par convention, toutes les dépenses de personnel du CIVEN sont valorisées dans le présent document.
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 Hors titre 2, les sommes indiquées pour les années 2025 - 2026 sont une simple estimation en fonction du tendanciel actuel concernant le nombre de dossiers reçus et acceptés pour les résidents en Outre-Mer (Polynésie française).
 
@@ -3011,7 +2916,6 @@ En 2025, le montant total des crédits d’investissement mis à disposition du 
 En fonctionnement, ces crédits permettent notamment de soutenir financièrement les lieux labellisés lorsqu’ils existent, ou les autres lieux non labellisés (ex : les scènes conventionnées d’intérêt national ou les tiers-lieux de la création), ainsi que les équipes artistiques du spectacle vivant ou les artistes plasticiens, ou encore les festivals ou les résidences d’artistes. L’ensemble de ces acteurs concourt au développement économique et à l’aménagement concerté des territoires d’une part, et participe à l’attractivité touristique ou au développement des pratiques artistiques professionnelles et amateurs d’autre part.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Plus précisément, le programme 131 favorise le développement des territoires ultramarins en accompagnant et en aidant à la structuration de la création et de la diffusion du spectacle vivant et des arts visuels, ainsi qu’en favorisant la circulation des œuvres et des créateurs ultramarins. Il contribue à la valorisation des atouts de l’Outre-mer par le biais des actions et dispositifs suivants :
 
@@ -3036,7 +2940,6 @@ Au total, en 2024, l’ONDA a engagé 276 339 € au titre des soutiens financie
 En complément des aides financières, une attention constante est portée à la présence et à la visibilité des artistes ultra-marins : présence systématique de projets d’artistes ultramarins pendant les échanges artistiques (35 projets en 2024), en présentiel ou à distance ainsi que dans les Newsletters « Repérages de l’ONDA. Enfin, l’ONDA organise régulièrement des rencontres itinérantes qui rassemblent des programmateurs en territoire ultramarin (en Guadeloupe et à La Réunion en 2023) ou en hexagone (1 rencontre professionnelle/mise en réseau dédiée à la création ultramarine au Musée de l’Homme en mars 2024, en partenariat avec le Théâtre National de Chaillot) qui ont des impacts visibles sur la diffusion des artistes ultramarins et génèrent des tournées coordonnées pour des spectacles créés par des artistes ultramarins.
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 Elles permettent également la mise en lien de professionnels hexagonaux et ultramarins, ce qui débouche sur des projets de coopération entre structures de diffusion de différents territoires. L’outil Cooprog développé par l’ONDA et dédié au montage de tournées participe de la visibilité des artistes ultramarins.
 
@@ -3065,7 +2968,6 @@ Il porte également, depuis 2021, les crédits du budget annexe dédié au servi
 L’action 08 – plan chlordécone en Martinique et Guadeloupe, dédiée à la mise en œuvre de ce plan, s’articule autour des axes suivants : élaborer localement une stratégie de développement durable, favoriser une approche de prévention du risque sanitaire et de protection des populations, poursuivre les actions de recherche, répondre aux enjeux socio-économiques et enfin les mesures du plan chlordécone IV.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les trois premiers plans d’action (2008-2010 ; 2011-2013 et 2014-2020) ont permis d’améliorer les connaissances sur l’impact sanitaire de la chlordécone, engager des actions pour protéger la population (recherche et surveillance des denrées) et accompagner les professionnels fortement concernés (ex : pêcheurs), et créer les conditions d’un développement durable de la qualité de vie sur le plan économique, sanitaire, social et culturel.
 
@@ -3086,7 +2988,6 @@ Pour mémoire : les crédits État contractualisés dans le cadre du CCT 2019-20
 - L’extension de l’installation de stockage des déchets non dangereux de Saint-Laurent du Maroni.
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 #### INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -3123,7 +3024,6 @@ Elle s’appuie sur le développement des synergies avec les différents acteurs
 L’enjeu est non seulement de développer une gestion dynamique des biens culturels matériels et immatériels constitutifs de la mémoire collective mais aussi d’en assurer la transmission aux générations futures. La mise en valeur du patrimoine contribue à l’attractivité des territoires et participe à l’amélioration du cadre de vie et au soutien de l’activité économique et de l’emploi.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le programme 175 « Patrimoines » contribue ainsi, dans toutes ses composantes, à la réalisation de l’axe n° 3 « Valoriser les atouts et favoriser les conditions de vie en outre-mer ».
 
@@ -3140,7 +3040,6 @@ Sur le plan muséal, le ministère de la Culture soutient le développement de p
 Les mandats de la nouvelle génération des CCT 2024-2027 ont été signés en juillet 2024 en intégrant les enjeux patrimoniaux, écologique et d’apaisement des mémoires, permettront au programme 175 de soutenir la valorisation du patrimoine ultra marin et d’apport un appui en ingénierie patrimonial. Pour mémoire, la participation du programme 175 aux contrats de convergence et de transformation (CCT) signés pour la période 2019-2022 et prolongés d’un an en 2023 est multiple et s’est élevée à 1,84 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 Par exemple, les actions retenues au titre du CCT 2019-2023 pour La Réunion ont contribué à la promotion et à la valorisation d’un tourisme culturel. Dans ce cadre, des financements du programme 175 ont été consacrés à différents projets comme la restauration du pont de la Rivière de l’Est, la restauration de la toiture de maison principale du domaine de Mare à Citrons et la restauration des façades et toitures de la chapelle de l’ex-Apeca.
 
@@ -3169,7 +3068,6 @@ A noter qu’en Guyane, depuis la réforme des services de l’État, ce territo
 Le programme 180 « Presse et médias » regroupe les moyens budgétaires permettant de soutenir la presse et les médias dans toute leur diversité d’expression et de défendre ainsi le pluralisme des idées et des opinions au niveau national et dans les territoires d’outre-mer.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sa contribution se manifeste notamment à travers l’aide au pluralisme des titres de presse ultramarins d’information politique et générale. Les titres de presse ultramarins peuvent également bénéficier des autres dispositifs d’aides directes ouverts à l’ensemble des titres de presse du territoire répondant aux critères d’éligibilité :
 
@@ -3205,7 +3103,6 @@ La dotation de 2 M€ inscrite en LFI 2024 a été consommée entièrement, comp
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 #### Aide aux services de presse tout en ligne
 
@@ -3245,7 +3142,6 @@ En 2024, 88 radios associatives locales d’outre-mer ont pu bénéficier d’un
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P193 – Recherche spatiale
 
@@ -3278,7 +3174,6 @@ Ce projet d’un montant de plus de 50 millions d’euros pour les moyens commun
 Par ailleurs, avec les importants programmes CSG-NG et FDS, décidés lors des Conseils au niveau ministériel (CMIN) de 2019 et 2022, plus de 280 millions d’euros sont investis pour moderniser le CSG, rénover les systèmes radar ainsi que la climatisation des bâtiments de préparation des satellites, accomplir une transformation numérique du centre afin d’améliorer l’efficience des moyens et activités, réaliser un nouveau centre des opérations de lancement (dont la première pierre a été posée en septembre 2024), etc. et contribuer à la décarbonation de la consommation énergétique du CSG.
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 Dans le cadre de la stratégie de développement durable, la phase de réalisation du projet HYGUANE pour la création d’une filière d’hydrogène vert en Guyane a également été décidée en février 2024. Programme public/privé territorial soutenu par l’ADEME, il permettra dans sa première phase la production d’hydrogène vert pour Ariane 6 à hauteur de 15 % des besoins, pour des usages de mobilité lourde et des usages stationnaires (piles à combustible).
 
@@ -3301,7 +3196,6 @@ Depuis la rentrée scolaire 2023, les élèves de 6e des villages amérindiens i
 Accompagner l’éducation reste une des missions phares du CNES. Lancé il y a 40 ans, le dispositif d’attribution des bourses connaît toujours le même succès. Depuis 1984, le CNES comptabilise 203 dotations d’excellence, auxquelles s’ajoutent 89 dotations d’études et 34 dotations d’apprentissage, ces dernières ayant été introduites en 2018. En 2024, 25 post-bacheliers ont bénéficié de ces dotations boursières.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le CNES poursuit également son engagement financier vis-à-vis du territoire en signant plusieurs conventions avec des acteurs majeurs de vulgarisation scientifique : pour la jeunesse (le Centre de culture scientifique, technique et industrielle (CCSTI) Canopée des Sciences, l’association Guyane Astronomie et le Club scientifique de Guyane), pour l’organisation du concours Act’In Space et l’accompagnement de porteurs de projets numériques (Guyane Développement Innovation), enfin pour les actions de coordination de l’ensemble des MFR du territoire (la Fédération des Maisons Familiales Rurales de Guyane).
 
@@ -3328,7 +3222,6 @@ Dans la prolongation de son soutien de longue date à l’observatoire géodési
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 Le programme budgétaire n° 204 « Prévention, sécurité sanitaire et offre de soins », piloté par le directeur général de la santé, est structuré autour de trois axes de politiques de santé conduites par l’État : la prévention, la sécurité sanitaire et la modernisation de l’offre de soins.
 
@@ -3351,7 +3244,6 @@ Veille et sécurité sanitaire : La mise en œuvre des plans de lutte contre les
 Des campagnes intensives de communication sociale et de mobilisation communautaire ont été conduites afin de favoriser l’adoption de gestes de protection individuelle, différents matériels sanitaires ont été acheminés et distribués dans les foyers prioritaires et une campagne de vaccination ciblée a été lancée puis adaptée.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2024, une épidémie de choléra à Mayotte est également survenue par l’importation de cas en provenance de l’Union des Comores, où une circulation active de la bactérie a été observée. Dès les premiers cas, un plan de riposte a été mis en place par l’ARS, en coordination avec les autorités nationales, reposant sur la détection systématique des cas suspects, le renforcement de la prise en charge hospitalière, des mesures de gestion (désinfection des lieux de vie des malades, vaccination préventive des personnes contacts) combinées à la sensibilisation aux gestes d’hygiène et à l’accès à l’eau potable. Malgré la fin de l’épidémie depuis juillet 2024 sur le territoire, une surveillance renforcée a été maintenue pour détecter toute reprise possible. En parallèle, des travaux visant à élaborer un plan ORSAN DOM (organisation de la réponse sanitaire) spécifique aux outre-mer sont initiés. Un premier volet du plan ORSAN National comprendra prochainement des dispositions d’appui spécifiques aux outre-mer pour renforcer la coordination des actions nationales et régionales en situation de crise sanitaire en outre-mer. Ce plan cadre tiendra compte des enseignements tirés des précédentes crises et proposera des mécanismes de réponse adaptés aux réalités locales.
 
@@ -3370,7 +3262,6 @@ L’agence de santé du territoire des îles Wallis-et-Futuna est un établissem
 Les crédits du programme 204 inscrits en LFI 2025 pour permettre à l’agence de santé de Wallis-et-Futuna de remplir ses missions s’élèvent à 52,3 M€ en AE et 53,6 M€ en CP (dotation de fonctionnement en hausse de 2,7 M€ par rapport à la LFI 2024 afin d’engager la résorption du déficit structurel de l’Agence dont la situation financière s’est nettement dégradée depuis fin 2021).
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 L’agence de santé de Wallis-et-Futuna poursuit ainsi la mise en œuvre de mesures visant à développer la prévention sur le territoire et à remettre à niveau l’offre de soins pour améliorer la réponse aux besoins des usagers.
 
@@ -3391,7 +3282,6 @@ La Haute Autorité de Santé a été saisie par la ministère chargé de la sant
 Le Ministère chargé de la santé participe au renforcement de la toxicovigilance en outre-mer par le biais d’un financement supplémentaire alloué en 2024 à hauteur de 0,10 M€ pour appuyer la création d’un dispositif de toxicovigilance en Guyane (mise en place actée par l’arrêté du 31 octobre 2024).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’Institut national du cancer (INCa) mène des actions en faveur des territoires d’outre-mer, dans l’ensemble des domaines d’intervention (recherche, santé publique, observation et données, information et communication). L’INCa mène un accompagnement spécifique des départements d’outre-mer, notamment Mayotte, pour soutenir le déploiement des dépistages organisés afin d’en améliorer les taux de participation et d’en faciliter l’accès, par exemple par le biais de l’étude de stratégies d’aller-vers.
 
@@ -3426,7 +3316,6 @@ La déconcentration est renforcée dans les Outre-mer afin de mener une politiqu
 Les différentes actions portées par le programme 361, qui contribuent à l’axe 6 « Valoriser les atouts et favoriser les conditions de vie en Outre-Mer », s’articulent autour du développement de l’enseignement supérieur Culture, de l’éducation artistique et culturelle des jeunes et plus globalement la participation à la vie culturelle de tous et du soutien à la maîtrise de la langue française et des langues de France.
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 #### L’ENSEIGNEMENT SUPERIEUR CULTURE ET L’INSERTION PROFESSIONNELLE
 
@@ -3455,7 +3344,6 @@ La génération 2024-2027 des CCT dont la signature est intervenue au cours de l
 Opérateur sous la tutelle directe de la DG2TDC, Universcience, mène des actions sur la plupart des territoires ultra-marins avec le dispositif Fab Lab, qui met à disposition des équipements technologiques et scientifiques au sein des écoles afin de stimuler la curiosité et la créativité des élèves. Il a été ainsi déployé dès septembre 2023 en Martinique, Guyane, Guadeloupe et à la Réunion. Le projet Demos de la Philharmonie de Paris est également implanté dans les territoires ultra-marins, avec l’Orchestre Démos Nord Réunion et l’orchestre Démos Guadeloupe CAP Excellence. Un orchestre avancé Démos est également actif à La Réunion.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### LES DISPOSITIFS : FEAC ET FONDS OUTRE-MER
 
@@ -3470,7 +3358,6 @@ Le ministère de la Culture dispose d’un budget spécifique pour les Outre-mer
 # AXE 4 : Promouvoir l'aménagement et la transition écologique des territoires ultramarins
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -3495,7 +3382,6 @@ A titre d’exemple, entre 2016 et 2024, 25 M€ ont ainsi été mobilisés par 
 - Les mécanismes de solidarité et de maîtrise de demande d’énergie. L’État accompagne également la politique de restructuration et de sécurisation des réseaux de distribution de l’électricité au travers du compte d’affectation spéciale « Financement des aides aux collectivités pour l’électrification rurale » (CAS Facé). Il participe ainsi à la lutte contre la précarité énergétique, à la modernisation et la résilience des réseaux électriques, et, par conséquent, au développement économique des territoires ultramarins;
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 Le plan national d’adaptation au changement climatique (PNACC 3) publié en mars 2025 définit les actions prioritaires devant être mises en œuvre.
 
@@ -3512,7 +3398,6 @@ Ces actions sont notamment définies et mises en œuvre au travers de la straté
 Dans ce cadre, l’État agit en faveur de la protection et la gestion durable des récifs coralliens et des écosystèmes associés (mangroves et herbiers marins) d’outre-mer, dont le rôle est déterminant dans la protection du littoral contre les risques climatiques et dont les services rendus sont particulièrement importants (apport en nourriture, tourisme, puits de carbone océanique). L’Initiative française pour les récifs coralliens (Ifrecor), coprésidée et financée par les ministères chargés des outre-mer et de la transition écologique dont le budget annuel est de 1,5 M€, mène ses actions afin d’atteindre l’objectif protection de 100 % des récifs coralliens des outre-mer français d’ici à 2025. Elle agit au travers d’un réseau de 11 comités locaux représentant les collectivités françaises abritant des récifs coralliens et leurs écosystèmes associés : Guadeloupe, Martinique, Guyane, Saint-Barthélemy, Saint-Martin, La Réunion, Mayotte, les îles Éparses (TAAF), la Nouvelle-Calédonie, Wallis-et-Futuna et la Polynésie française.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’État œuvre également aux côtés des territoires pour prévenir et réduire les risques, ainsi que garantir la sécurité, dont la sécurité sanitaire, des citoyens de ces territoires via l’élaboration d’un certain nombre de programmes et plans d’actions tels que les plans de prévention des risques naturels (PPRN), les programmes d’actions de prévention des inondations (PAPI), les plans de prévention des risques technologiques, ou encore le Plan séisme Antilles.
 
@@ -3533,7 +3418,6 @@ Treize programmes relevant de six missions contribuent à ce quatrième axe :
 [^1]: [1] Les zones non interconnectées incluent : la Guadeloupe, la Guyane, la Martinique, La Réunion, Mayotte, la Corse, Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, Wallis et Futuna, les îles du Ponant (les îles de Sein, Molène, Ouessant et Chausey). La Nouvelle-Calédonie et la Polynésie française ont des statuts particuliers et ne sont pas considérées comme des ZNI.
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -3579,7 +3463,6 @@ Le sous-indicateur « Taux d’avancement des projets financés par les contrats
 Sources de données : remontées des préfectures, Hauts commissariats et administrations supérieures
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Modalité de calcul  :
 
@@ -3618,7 +3501,6 @@ Le Ministère de la transition écologique, de la biodiversité, de la forêt, d
 - la mise en place de filières de « responsabilité élargie des producteurs » (REP), dispositifs réglementaires par lesquels les personnes qui mettent sur le marché des produits sont rendues responsables de financer ou d’organiser la gestion de la fin de vie des déchets issus de ces produits.
 
 <!-- p. 137 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 137 -->
 
 ### INDICATEUR P181-10621-17030
 
@@ -3656,7 +3538,6 @@ La cible de l’indicateur retenue pour les territoires ultramarins est calculé
 Pour les années 2025 à 2028, il en découle les cibles suivantes : 56 kt en 2025 ; 54 kt en 2026 ; 51 kt en 2027 ; 48 kt en 2028. Ces cibles sont en diminution compte tenu de la baisse du fonds économie circulaire en 2025 (174 M€ au lieu de 300 M€).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### OBJECTIF P181-10622 Réduire la vulnérabilité des personnes, des biens et de l'environnement aux risques naturels majeurs et hydrauliques-
 
@@ -3694,7 +3575,6 @@ Mode de calcul :
 Source des données :
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 Les DREAL renseignent de façon annuelle le nombre de TRI couverts par un PAPI sur leur région. Ces données intègrent les programmes d’études préalables (précédemment désignés PAPI d’intention) ou les PAPI avec convention signée et non échue. Ce suivi s’appuie sur l’application SAFPA (suivi administratif et financier des PAPI).
 
@@ -3723,7 +3603,6 @@ Renforcer la sécurité maritime dans le cadre des obligations internationales e
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Précisions méthodologiques
 
@@ -3754,12 +3633,10 @@ Dans le cadre de la lutte contre les algues sargasses, la direction de la mer Gu
 Afin de maintenir en état la signalisation maritime de Mayotte pour le développement du futur grand port maritime de Mayotte (2028), de la croisière et des activités de pêche et de plaisance et les moyens POLMAR Terre, les actions suivantes ont été menées : en 2024, environ 0,21 M€ ont été identifiés sur des opérations d’investissement à Mayotte pour le marché d’entretien des bouées, mise à jour des établissements de signalisation maritime, mise en conformité des bouées au niveau des couleurs.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 Le montant prévu en 2025 est estimé à 0,15 M€ pour les opérations de remise en place du pieu Platier détruit par le cyclone Chido, l’utilisation de matériel antipollution suite au cyclone
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -3798,7 +3675,6 @@ L’action n° 02 «  Aménagement du territoire  » vise à contribuer au déve
 - à Wallis-et-Futuna, le financement des Chantiers de développement local (2,55 M€ en AE et 2,18 M€ en CP) ;
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 143 -->
 
 - à Saint-Martin, la rénovation et la reconstruction du collège du Quartier d’Orléans (1,9 M€ en AE et 1,26 M€ en CP) ;
 
@@ -3831,7 +3707,6 @@ Les montants consommés en 2024 pour les périmètres des DROM et des COM confon
 2/ le fonds d’échanges éducatifs, culturels et sportifs (FEBECS) participe à la prise en charge financière des dépenses liées aux transports pour les scolaires, sportifs et artistes dans le cadre de leur participation à une manifestation ou compétition dans la zone régionale ou dans l’hexagone. Le FEBECS a ainsi pour objectif prioritaire de soutenir les déplacements des jeunes de moins de 30 ans résidents des DROM et, depuis 2020, des COM du Pacifique.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2024, les crédits engagés se sont élevés à 4,00 M€ et les crédits mandatés à 3,96 M€. Il est prévu en LFI 2025 des montants de 2,04 M€ en AE=CP.
 
@@ -3868,7 +3743,6 @@ Ce dispositif regroupe les crédits des CCT et des CPER, engagés sur les préc�
 Pour l’exercice 2025, 8 M€ de crédits FNADT ont été programmés, dont 1,4 M€ en Guadeloupe, 0,6 M€ en Guyane, 1,1 M€ en Martinique, 1,2 M€ à Mayotte et 3,6 M€ à La Réunion. La partie infra dédiée aux CCT précise les thématiques financées par le P112.
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 Le programme France Services : Ce programme territorial concerne les subventions de fonctionnement versées par l’État via le FNADT aux espaces France Services (part FNADT de 25 000 € par France Services en 2025). Véritable outil de promotion de l’accès aux services publics, ces structures proposent une large gamme de prestations à destination des usagers, allant de la délivrance d’informations simples jusqu’à l’accompagnement à la réalisation de démarches spécifiques.
 
@@ -3895,7 +3769,6 @@ Les principales thématiques financées par le P112 dans le cadre des CCT concer
 En 2025, 4,6 M€ ont été engagés en Outre-Mer dont 0,59 M€ en Guadeloupe, 0,11 M€ en Guyane, 0,66 M€ en Martinique, 1,1 M€ à Mayotte et 1,5 M€ à La Réunion.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### INVESTISSEMENTS ET INTERVENTIONS EN OUTRE-MER
 
@@ -3930,7 +3803,6 @@ Les crédits du programme 113 sont aussi mobilisés ponctuellement pour l’acc�
 Par ailleurs, la particularité des cours d’eau des DROM est qu’ils sont tous domaniaux. De ce fait, les crédits du programme 113 sont également utilisés pour l’entretien de l’important domaine public fluvial (DPF).
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 Enfin, les services de l’État portent activement, aux côtés des Offices de l’eau, la mise en œuvre du programme de mesure des schémas directeurs d’aménagement et de gestion des eaux, en s’appuyant notamment sur les ressources du BOP 113.
 
@@ -3961,7 +3833,6 @@ Ainsi, en 2024, 150 ha ont été acquis. Les dépenses du conservatoire pour 202
 Par ailleurs, plusieurs actions de restaurations ont été entreprises, comme la chapelle de la Vierge aux marins (972), les restaurations d’habitats naturels littoraux à Pierrefonds (974) et de la forêt littorale sèche à Ste Anne (971) ou encore le lancement du projet Life Adapto en particulier avec un site de démonstration en baie de Fort-de-France (972).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Parc nationaux : Parc Amazonien de Guyane (PAG), Parc National de la Guadeloupe (PNG), Parc National de la Réunion (PNRun)
 
@@ -3988,7 +3859,6 @@ Les 3 Parcs ont poursuivi leurs missions de sensibilisation. A noter en cette an
 L’année 2024 a été la première année de mise en œuvre des nouveaux Contrats d’Objectifs et de Performance (COP) des parcs nationaux (2024-2028).
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 Les 3 Parcs ont poursuivi leur collaboration avec les communes des territoires.
 
@@ -4031,7 +3901,6 @@ Le montant de la contribution de l’OFB aux CCT a été revu à la hausse à ha
 - 7 projets de lutte contre les Espèces Exotiques Envahissantes ont été retenus en Outre-mer pour un montant de 1,4 M€ au global financés par l’OFB ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - La direction des outre-mer dispose « d’unités techniques connaissance » dans les DROM qui mettent en œuvre des projets de recherche et connaissance au bénéfice de la gestion, comme le suivi des grands prédateurs en Guyane.
 
@@ -4064,7 +3933,6 @@ Pour élargir son action dans les territoires ultramarins, le CEREMA a créé en
 Dans le cadre de la nouvelle gouvernance de l’établissement partagée entre l’État et les collectivités locales, 54 collectivités ultra-marines ont adhéré.
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 Parmi les actions en territoires ultramarins peuvent être citées :
 
@@ -4105,7 +3973,6 @@ Les premiers travaux d’un troisième millésime de la base « Occupation du so
 L’opérateur poursuit sa politique d’équipements de pointe dans les départements et territoires d’outre-mer pour une contribution majeure à la sécurité des personnes et des biens.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Annexe au projet de loi de finances : Document de politique transversale -->
 
 À Mayotte, les échanges avec le Conservatoire du littoral ont permis de converger sur la mise à disposition d’un terrain sur la Pointe de la Vigie. La construction et la mise en opérationnel d’un radar seront achevées d’ici fin 2027.
 
@@ -4132,7 +3999,6 @@ Ce programme vise à permettre la production de connaissances et de savoir-faire
 Le programme finance des projets pluridisciplinaires, des équipements scientifiques et des dispositifs de transfert de technologie qui structurent la recherche en Outre-mer et répondent aux enjeux locaux de biodiversité, santé, climat et risques naturels. Il contribue à l’intégration des Outre-mer dans les grands enjeux nationaux de la connaissance et favorise par ailleurs, l’innovation, la diversification économique, la création d’emplois qualifiés et l’attractivité des territoires.
 
 <!-- p. 153 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 153 -->
 
 #### PARTICIPATION AUX CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -4155,7 +4021,6 @@ Dans le cadre du Plan national de prévention et de lutte contre les Sargasses, 
 Depuis 2011, les régions côtières de la mer des Caraïbes et du golfe du Mexique sont en effet, confrontées à des échouements de plus en plus massifs d’algues sargasses. Leur dégradation provoque des dégagements importants d’ammoniac et d’hydrogène sulfureux qui entraînent la fermeture de plages et l’évacuation des populations côtières.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -4180,7 +4045,6 @@ Enfin, les programmes et équipements prioritaires de recherche (PEPR) tout en �
 Le PEPR Bridges doté de 28,31 M€ (sud-oues de l’océan Indien) est porté par le CNRS, l’Ifremer et l’Université de la Réunion, autour de l’adaptation au changement climatique des systèmes socio-écologiques.
 
 <!-- p. 155 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 155 -->
 
 Le PEPR SOLU-BIOD doté de 44,2 M€, porté par le CNRS et l’INRAe, favorise la valorisation écologique et la gestion durable des zones protégées dans les RUP et les PTOM.
 
@@ -4213,7 +4077,6 @@ Les opérations emblématiques financées par le fonds de prévention des risque
 - En Guyane, une opération de réalisation d’un atlas des zones inondables de la façade littorale de Guyane a été engagée pour 0,1 M€ en 2024. De plus, des opérations de levés électromagnétiques, engagées en 2023, ont fait l’objet d’un paiement pour un total de 0,5 M€ pour l’acquisition de nouvelles connaissances géologiques, géomorphologiques et hydro géomorphologiques dans le cadre de la mise en révision des plans de prévention des risques sur les mouvements de terrains de Roura et de l’île de Cayenne.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - A Mayotte, le FPRNM a été mobilisé pour financer le programme annuel d’actions du réseau de surveillance volcanologique et sismologique de Mayotte (REVOSIMA) à hauteur de 3,5 M€ en 2024. Ce programme concerne des opérations de surveillance de la zone active au large de Mayotte liée au volcan sous-marin Fani Maoré, dont les campagnes océanographiques annuelles de surveillance, financées depuis 2019.
 
@@ -4236,7 +4099,6 @@ La contribution de l’ADEME aux CCT et CDT s’opère à travers :
 - Le Fonds Chaleur de l’ADEME qui accompagne la structuration des filières d’approvisionnement des filières consommatrices de biomasse locale. Il s’agit également d’accompagner les projets de rafraichissement tels que les SWAC (sea water air conditionning). Dans les zones avec un besoin de chauffage, l’ADEME soutient les investissements de production de chaleur renouvelable (récupération de chaleur, solaire thermique, biomasse...) ;
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 157 -->
 
 - Des actions de sensibilisation aux actions d’économie d’énergie et l’accompagnement des maîtres d’ouvrage publics et privés dans leurs projets de sobriété et d’efficacité énergétiques. En outre-mer, il s’agit en particulier de soutenir les centres de ressources, d’accompagner la filière biomatériaux et de soutenir les collectivités dans l’amélioration de la connaissance et de la performance énergétique de leur patrimoine ;
 
@@ -4283,7 +4145,6 @@ La Nouvelle Calédonie n’apparait pas sur cette liste car l’ADEME délègue 
 - Saint-Pierre et Miquelon, 2024, Création d’une déchèterie à Miquelon. Aide ADEME de 1,36 M€.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P203 – Infrastructures et services de transports
 
@@ -4323,7 +4184,6 @@ Le programme 203 met ensuite en œuvre les dépenses relatives aux opérations p
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
 Les opérations prévues dans ces contrats 2024-2027 portent sur les infrastructures routières (70 M€), les ports (65 M€), les transports collectifs (5 M€) et les véloroutes (2 M€). Le volet mobilité du CCT Guyane 2024-2027 (171 M€) fait également l’objet d’un financement de l’AFITF. Il est cependant mis en œuvre dans le cadre de fonds de concours versés au programme 162 « Interventions territoriales de l’État » qui relève du Premier ministre.
 
@@ -4360,7 +4220,6 @@ En 2024, le total des crédits versés pour l’outre-mer sur le P203 est de 138
 En complément des fonds de concours versés au programme 203, l’AFITF peut également financer directement les maîtres d’ouvrages. 54,1 M€ de CP ont ainsi été versés en 2024 pour la nouvelle route du littoral à La Réunion et 1,1 M€ de CP pour le financement d’aménagements cyclables en Guadeloupe.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Pour 2025, il est prévu à ce stade 3 M€ de CP pour la nouvelle route du littoral. A noter que ces dépenses n’étant pas imputées sur le programme 2023, elles ne sont donc pas retracées dans le tableau des crédits dudit programme.
 
@@ -4397,7 +4256,6 @@ Dans les territoires ultramarins, la DGAMPA s’appuie sur différents services 
 - Des centres régionaux opérationnels de surveillance et de sauvetage (CROSS) / maritime rescue coordination center (MRCC) / joint rescue coordination center (JRCC) présents en Martinique, à La Réunion, en Nouvelle-Calédonie et en Polynésie française ;
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 161 -->
 
 - Des centres de sécurité des navires (CSN).
 
@@ -4426,7 +4284,6 @@ Présentation des actions territorialisées du programme :
 - L’action n° 08 « planification et économie bleue » intervient dans 2 principaux domaines que sont la coordination mer et littoral et le dispositif nautisme et plaisance qui vise à encadrer, sécuriser les activités de plaisance et de loisirs mais aussi à développer la pratique de loisirs et les activités professionnelles.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### INVESTISSEMENTS ET INTERVENTIONS EN OUTRE-MER
 
@@ -4455,7 +4312,6 @@ Mission : Écologie, développement et mobilité durables Responsable du program
 Le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » a pour vocation d’être au service des politiques publiques mises en œuvre par le pôle ministériel regroupant les ministères et ministères délégués en charge de la transition écologique, de la cohésion des territoires, de la transition énergétique, des transports et de la mer.
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 163 -->
 
 Les moyens du programme 217 qui contribuent à la politique transversale outre-mer concernent :
 
@@ -4492,7 +4348,6 @@ Avec le transfert des moyens de fonctionnement courant et immobilier sur le prog
 Les opérateurs rattachés au programme 217, l’École nationale des ponts et chaussées (ENPC) et l’École nationale des travaux publics de l’État (ENTPE) ne développent pas de dispositifs particuliers pour les services d’outre-mer.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P343 – Plan France Très haut débit
 
@@ -4525,7 +4380,6 @@ Les projets portés par les collectivités d’Outre-mer soumises au code des po
 Dans le cadre de l’objectif du bon haut débit pour tous, l’État a mis en place un appel à projets CNT pour lequel a été consacrée une enveloppe de 19,20 M€ pour l’ensemble du territoire français. Ce dispositif, mis en place en partenariat avec les opérateurs de communications électroniques qui proposent des offres d’accès à Internet (par satellite, boucle locale radio ou 4G fixe), permet de soutenir l’équipement de technologie hertzienne des foyers qui ne bénéficient pas à date du bon haut débit. Les opérateurs préfinancent la subvention lors de la souscription de l’utilisateur et demandent ensuite le remboursement à l’État. Cet appel à projets concerne l’ensemble du territoire français (hexagone et Outre-mer). Le dispositif initial devait s’éteindre au 31/12/2020.
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 165 -->
 
 Dans le contexte de crise sanitaire rendant indispensable l’accès à internet, le Gouvernement a acté sa prolongation en 2021 et à nouveau en 2022. Ensuite, un nouvel appel à projets a été publié le 21/04/2022, augmentant de 150 à 300 € le plafond de l’aide alloué pour les offres THD. Ce plafond peut être majoré à 600 € pour les ménages les plus fragiles. L’appel à projets a été prolongé pour l’année 2023 et étendu à la zone d’initiative privée. Au 31/12/2023, près de 145 000 kits hertziens cumulés ont été installés et ont fait l’objet d’une demande de subvention des opérateurs auprès de l’État pour un montant total cumulé de 11,5 M€. En Outre-mer, depuis le 01/01/2024, toutes les communes sont éligibles au dispositif, sous réserve d’attester d’absence d’éligibilité au bon haut débit filaire. En Guadeloupe, Martinique, Guyane, à La Réunion, Mayotte et Saint-Martin, des offres d’opérateurs ont été labélisées, ce qui a conduit jusqu’à présent à environ 7 000 kits ayant fait l’objet de versements de la part de l’État. Le dispositif a été prolongé jusqu’au 31/12/2025.
 
@@ -4538,7 +4392,6 @@ Ce projet vient compléter une initiative antérieure de la collectivité qui a 
 Plan d’action en faveur de Mayotte dans le cadre de l’appel à projets RIP : Le conseil départemental de Mayotte a apporté de la fibre optique au cœur de douze villages (opérations de montée en débit) en privilégiant les zones encore mal desservies en haut débit et a couvert en fibre optique une cinquantaine de sites prioritaires. Ces travaux permettent aujourd’hui d’augmenter significativement les débits proposés dans ces zones et préparent l’arrivée future de la fibre optique jusqu’à l’abonné. Le soutien financier de l’État s’élevait à 4,5 M€ pour 2023.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il est à ce stade abondé de 12,9 M€ en 2024 et 15,9 M€ en 2025. Le Département a attribué son marché concessif au groupe Océinde fin 2024, pour la conception, réalisation et exploitation d’un réseau de fibre optique visant à couvrir l’ensemble de l’archipel. En conséquence, les services de l’État vont procéder à une instruction du projet mahorais pour fixer le montant de la subvention qui sera lui effectivement alloué.
 
@@ -4563,7 +4416,6 @@ Le fonds d’accélération de la transition écologique dans les territoires ou
 Le programme a pour objectif d’accélérer la transition écologique dans les territoires, en apportant les derniers financements nécessaires à la mise en œuvre des projets portés par les collectivités. La circulaire du 28 février 2025 précise les priorités retenues dans le déploiement du programme. Dans le prolongement de l’application du plan national d’adaptation au changement climatique, une attention particulière est portée sur les mesures d’adaptation au changement climatique. Le recyclage foncier et la rénovation des bâtiments publics locaux sont également prioritaires.
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 167 -->
 
 Depuis 2023, le programme a contribué à la réalisation d’opérations d’envergure en matière d’adaptation au changement climatique dans les territoires ultramarins, particulièrement exposés aux risques naturels. Les soutiens apportés au déplacement du village de Miquelon en 2023 et 2024 ou au déploiement du plan de crise de l’eau à Mayotte en 2024 ont mobilisé des crédits ouverts au titre du Fonds vert.
 
@@ -4590,7 +4442,6 @@ En 2024, les territoires ultramarins ont utilisé 87,2 M€ d’AE et 30,1 M€ 
 - Polynésie française : Recyclage foncier - réhabilitation du quartier Manuhoe, avec démolition et aménagement de voirie publique dans le cadre du plan de rénovation urbaine de Papeete (1,38 M€);
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - St-Barthelemy/St-Martin : Verdissement des établissements scolaires de Saint-Martin dans le cadre de la mesure de renaturation (1,14 M€);
 
@@ -4623,7 +4474,6 @@ Le nouveau programme national de développement agricole et rural (PNDAR) 2022-2
 Le compte d’affectation spécial de développement agricole et rural (CASDAR), outil financier du PNDAR, est alimenté par une taxe sur le chiffre d’affaires des exploitations agricoles et constitue un financement mutualisé de projets de recherche agricole appliquée. Indispensable à la diffusion des innovations, cet outil, placé sous la gestion directe du ministère, vise à intensifier et massifier la transition agro-écologique.
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 169 -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE OUTRE-MER
 
@@ -4652,7 +4502,6 @@ S’agissant des projets déjà en cours, outre les projets nationaux qui peuven
 - Le projet « FertiDOM » à hauteur d’une subvention de 0,32 M€ et porté par le CIRAD (développement des outils d’aide à la fertilisation des cultures tropicales favorisant le recours aux MAFOR et aux résidus de légumineuses dans les départements d’Outre-Mer (DOM)).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### OPÉRATEURS PARTICIPANT AUX DISPOSITIFS OUTRE-MER
 
@@ -4679,7 +4528,6 @@ Le compte d’affectation spéciale « Financement des aides aux collectivités 
 Le CAS Facé – Programme principal 793 (362,3 M€ au niveau national en LFI, 375,5 M€ avec les reports 2024) accompagne une politique de restructuration et de sécurisation des réseaux de distribution de l’électricité basse tension dans les territoires dans les domaines du renforcement, de l’extension, de la sécurisation des fils nus et de l’enfouissement essentiellement, mais aussi de la sécurisation à la suite de dégâts liés aux intempéries. Le CAS Facé est géré par la Mission du financement de l’électrification rurale (MFER) de la Direction générale de l’énergie et du climat (DGEC).
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 171 -->
 
 #### INVESTISSEMENTS ET INTERVENTIONS EN OUTRE MER
 
@@ -4698,7 +4546,6 @@ Il convient de noter que, en programmation 2025 et en PLF 2026 les CP de report 
 # AXE 5 : Accompagner les collectivités territoriales
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -4767,7 +4614,6 @@ Des dotations et des prélèvements sur recettes communs avec les collectivités
 - Dotation globale d’autonomie de la Polynésie française ;
 
 <!-- p. 175 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 175 -->
 
 - Troisième instrument financier en Polynésie française.
 
@@ -4780,7 +4626,6 @@ Ainsi, 2,729 milliards d’euros ont été versés en 2024 aux collectivités te
 Les dotations et prélèvements sur recettes communs avec les collectivités territoriales de l’hexagone évolueront selon les règles nationales.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -4816,7 +4661,6 @@ L’objectif de limiter la durée des opérations à deux ans nécessite un effo
 A compter du PLF 2026, cet indicateur porte sur le délai séparant la décision de subvention de la fin de réalisation du projet subventionné au titre du « fonds d’investissement pour les territoires » (FIT) qui fusionne la dotation d’équipement des territoires ruraux (DETR), la dotation de soutien à l’investissement local (DSIL) et la dotation politique de la ville (DPV).
 
 <!-- p. 177 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 177 -->
 
 La cible est fixée à 32 mois pour tenir compte des délais de réalisation de la DSIL et de la DPV.
 
@@ -4865,7 +4709,6 @@ L’indicateur est évalué au regard de l’évolution de trois fondamentaux fi
 La progression des cibles fixées pour les années 2026 à 2028 correspond à un objectif d’amélioration de la situation financière des communes concernées.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -4900,7 +4743,6 @@ Les actions du P123 rattachées à l’axe 5 « Accompagner les collectivités t
 - les subventions de fonctionnement, comme le soutien au conseil départemental de Mayotte (100 M€ en AE=CP) ou le soutien à la collectivité territoriale de Guyane (30 M€ en AE et 15 M€ en CP au titre de la convention 2024) ;
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 179 -->
 
 - Les actions d’urgence et de solidarité nationale liées aux calamités et les actions de défense civile : 22,15 M€ en AE et 31,09 M€ en CP ;
 
@@ -4935,7 +4777,6 @@ Au titre de l’exercice 2025, le FEI continuera d’accompagner les collectivit
 Le programme 119 contribue à l’axe 5 « Relations avec les collectivités territoriales ». Il poursuit des objectifs de compensation des charges transférées dans le cadre de la décentralisation (dotations générales de décentralisation) et de soutien à l’investissement local.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le soutien à l’investissement prend la forme de quatre dotations : la dotation d’équipement des territoires ruraux (DETR, 1,046 Md€), la dotation politique de la ville (DPV, 150 M€), la dotation de soutien à l’investissement local (DSIL, 420 M€) et la dotation de soutien à l’investissement des départements (DSID, 212 M€). Ces crédits sont gérés, au niveau central, par la direction générale des collectivités locales (DGCL) et au niveau déconcentré, par les préfectures et les hauts commissariats. Le programme 119 porte également la dotation de soutien aux communes pour la protection de la biodiversité et la valorisation des aménités rurales, qui a bénéficié en 2024 à hauteur de 3,5 M€ aux communes des départements d’outre-mer, ainsi que la dotation pour les titres sécurisés, dont 4,7 M€ ont été affectés aux communes d’outre-mer.
 
@@ -4964,7 +4805,6 @@ Par ailleurs, les circonscriptions territoriales de Wallis-et-Futuna, les commun
 - 21 projets subventionnés à hauteur de 3,2 M€ à La Réunion, dont 0,26 M€ attribués à la commune de Saint-Paul pour des travaux d’adaptation et d’extension de l’école primaire de la Grande Ravine ;
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 181 -->
 
 - 23 projets subventionnés à hauteur de 5,4 M€ à Mayotte, dont des travaux d’aménagement de la rue M’dallah Foundi à M’Tsangamouji à hauteur de 1,4 M € ;
 
@@ -5001,7 +4841,6 @@ Pour 2024, 17 communes étaient éligibles pour un total de 6,4 M€. Cette somm
 - 5 projets subventionnés à hauteur de 0,51 M€ en Guadeloupe, dont 0,23 M€ pour la construction d’un plateau sportif dans le quartier de Sonis, porté par la communauté d’agglomération Cap Excellence ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - 1 projet d’aménagement durable dans les quartiers de Fort-de-France subventionné à hauteur de 0,56 € en Martinique ;
 
@@ -5032,7 +4871,6 @@ La DSID a permis de soutenir 12 projets structurants en outre-mer, qui représen
 Pour 2025, un montant global de 10,75 M€ est à répartir, en outre-mer, par les représentants de l’État au niveau local en fonction des projets présentés par les Conseils départementaux et collectivités d’outre-mer.
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 183 -->
 
 ### PROGRAMME P122 – Concours spécifiques et administration
 
@@ -5061,7 +4899,6 @@ L’action n° 01 « Aides exceptionnelles aux collectivités territoriales » r
 Les crédits de l’action n° 01 représentaient 1,93 M€ en AE et 1,99 M€ en CP versés en faveur de l’outre-mer en 2024, ventilés de la manière suivante : 1,72 M€ en AE et en CP au titre des aides aux communes en difficultés financières, 0,20 M€ en AE et en CP au titre de la dotation particulière relative aux conditions d’exercice des mandats locaux (DPEL) et 0,01 M€ en AE et 0,08 M€ en CP au titre du fonds « violences urbaines ».
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le montant total de crédits à verser en 2025 au titre de l’action n° 01 du programme 122 n’est pas encore connu. L’action n° 04 « Dotations outre-mer » est composée des dotations initialement inscrites sur le programme 123 « conditions de vie outre-mer » et transférées à compter de 2009 vers le programme 122 « concours spécifiques et administration » dans le cadre de la mise en œuvre de la revue générale des politiques publiques (RGPP). Ces dotations font l’objet d’indexations prévues par la loi ou la loi organique. Le montant des crédits exécutés en 2024 pour les territoires ultramarins au titre de l’action n° 04 s’élevait à 149,93 M€ en AE et en CP. En 2025, le total des dotations outre-mer de l’action n° 04 du programme 122 inscrites en LFI s’élève à 151,19 M€ en AE et en CP au titre des dotations suivantes :
 
@@ -5090,7 +4927,6 @@ Concernant la DGF des communes, on distingue la dotation forfaitaire des commune
 Ainsi, le montant de DACOM correspond à une quote-part, calculée en appliquant au montant des dotations de péréquation communale (DSR, DNP, DSU) le rapport, majoré de 63 %, entre la population totale des communes d’outre-mer et la population totale nationale.
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 185 -->
 
 La DACOM comprend trois composantes depuis 2020 :
 
@@ -5123,7 +4959,6 @@ Les collectivités d’outre-mer bénéficient également des crédits du fonds 
 En l’absence de recentralisation nouvelle du RSA au 1er janvier 2026, le montant du FMDI pour 2026 restera égal à celui réparti en depuis l’année 2023. Toutefois, il ne peut être anticipé, à ce stade, le résultat de la répartition de ce fonds pour les années 2025 comme 2026 dans la mesure où plusieurs données concourant à cette répartition ne sont pas encore disponibles à ce jour. Certains prélèvements sur recettes sont enfin propres à l’outre-mer : la dotation de compensation liée au processus de départementalisation de Mayotte (107 M€ en 2025), le prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane (27 M€ en 2025) et le prélèvement sur les recettes de l’État au profit de la Polynésie française (90,55 M€ en 2025). Les montants de ces PSR sont reconduits d’une année sur l’autre.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p186-t180 pages=186 -->
 - **Titre** : PRÉLÈVEMENT SUR RECETTES 3108 – Dotation élu local
@@ -5156,7 +4991,6 @@ Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 187 -->
 
 <!-- tableau id=p187-t180 pages=187 -->
 - **Titre** : PRÉLÈVEMENT SUR RECETTES 3113 – Dotation régionale d'équipement scolaire
@@ -5189,7 +5023,6 @@ Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées
 Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées au niveau du 3101-Prélèvement sur les recettes de l’État au titre de la dotation globale de fonctionnement.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p188-t180 pages=188 -->
 - **Titre** : PRÉLÈVEMENT SUR RECETTES 3136 – Prélèvement sur les recettes de l’État au profit de la collectivité territoriale de Guyane
@@ -5216,7 +5049,6 @@ Les données relatives aux prélèvements sur recettes (PSR) sont synthétisées
 # Annexes
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Les dépenses sociales outre-mer
 
@@ -5253,7 +5085,6 @@ Caisse nationale des allocations familiales (CNAF), Mutualité sociale agricole 
 Fin 2023, 203 800 aides sociales au titre de l’insertion étaient attribuées par les départements et régions d’outre-mer, hors Mayotte, soit une baisse de 0,2 % par rapport à fin 2022. En excluant la Guyane et La Réunion du champ d’observation, territoires dans lesquels le financement du RSA et du RSO a été recentralisé en 2019 et 2020, la diminution est identique[2]. Le revenu de solidarité active (RSA) et le revenu de solidarité outre-mer (RSO) constituent 72 % des aides sociales départementales.
 
 <!-- p. 191 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 191 -->
 
 L’aide sociale à l’enfance (ASE), placée sous l’autorité des présidents des conseils départementaux, a enregistré 14 100 mesures au 31 décembre 2023 dans les départements et régions d’outre-mer, hors Mayotte, soit une hausse de 7,5 % en un an. Plus de la moitié (51 %) des mesures concernent des enfants placés hors du milieu familial, et 49 % concernent des actions éducatives en milieu ouvert ou à domicile.
 
@@ -5280,7 +5111,6 @@ Source : Direction de la recherche, des études, de l’évaluation et des stati
 Les dépenses nettes d’aide sociale aux personnes âgées s’élèvent dans les DROM, hors Mayotte, à 427 millions d’euros en 2023, en hausse de 10 % en un an en euros courants. L’allocation personnalisée d’autonomie (APA) représente 74 % de ce total[4]. Avec les dépenses d’accueil en établissement[5] (18 %), elle a constitué la quasi-totalité des dépenses d’aide sociale aux personnes âgées engagées dans ces départements en 2023 ; 2,7 % des dépenses ont été destinées à l’aide sociale à domicile hors APA et 0,4 % ont été engagées au titre de l’accueil par des particuliers.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2023, les dépenses nettes des DROM, hors Mayotte, pour l’aide sociale à l’enfance (ASE) augmentent de 14 % en euros courants par rapport à 2022 et atteignent 313 millions d’euros. La structure des dépenses d’aide sociale à l’enfance est quasi inchangée :
 
@@ -5307,7 +5137,6 @@ Enfin, les dépenses nettes d’aide sociale aux personnes handicapées s’él�
 [^5]: [5] Hors allocation personnalisée d’autonomie (APA).
 
 <!-- p. 193 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 193 -->
 
 ## Les dispositifs d'exonérations en vigueur en outre-mer
 
@@ -5344,7 +5173,6 @@ Les modalités de versements des crédits dus aux différents organismes au titr
 Au cours de ces dernières années, ce dispositif a connu différentes réformes significatives destinées à rationaliser l’action de l’État au regard d’une dépense dynamique, sans toutefois remettre en cause le principe d’une intervention renforcée, spécifique aux outre-mer.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 1- Les exonérations de cotisations patronales applicables aux entreprises implantées en outre-mer
 
@@ -5370,7 +5198,6 @@ De ce fait c’est un niveau de zéro charges patronales qui est atteint au nive
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 195 -->
 
 - Régime « innovation croissance » : exonération totale jusqu’à 1,7 SMIC, puis maintien de l’exonération calculée pour un salaire de 1,7 SMIC jusqu’au seuil de 2,5 SMIC, seuil à partir duquel une dégressivité est appliquée avec un point de sortie fixé à 3,5 SMIC. Sont éligibles à ce régime les employeurs de moins de 250 salariés et ayant réalisé un chiffre d’affaires annuel inférieur à 50 M€, au titre de la rémunération des salariés concourant essentiellement à la réalisation de projets innovants dans le domaine des technologies de l’information et de la communication.
 
@@ -5407,7 +5234,6 @@ Dans ce cadre, pour un salarié rémunéré au niveau de 2 SMIC, l’aide financ
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Annexe au projet de loi de finances : Document de politique transversale -->
 
 L’ensemble de ces modifications vise donc à améliorer l’efficacité de ce dispositif en renforçant le niveau des exonérations pour les plus bas salaires, pour lesquels le coût du travail diminuera, même en tenant compte de la suppression du CICE.
 
@@ -5430,7 +5256,6 @@ Ces exonérations forfaitaires, fixées par l’article L.241-10 du code de la s
 Ce dispositif est également applicable à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon. Enfin, pour mémoire, le contrat d’accès à l’emploi (CAE-DOM), qui permettait aux employeurs ultramarins de bénéficier d’une exonération totale de leurs cotisations patronales de sécurité sociale jusqu’au seuil de 1,3 SMIC et dont la compensation se trouve également imputée sur cette même ligne budgétaire du programme 138, a été supprimé et remplacé par le contrat initiative emploi (CIE) par ordonnance du 3 décembre 2015.
 
 <!-- p. 197 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 197 -->
 
 #### 4 - Point sur l’activité 2024
 
@@ -5471,7 +5296,6 @@ La LFI 2025 a ouvert une enveloppe de 1 822,86 M€ en AE et en CP pour assurer 
 [1] La valeur maximale d’exonération relative aux dispositifs LODEOM correspond à la somme des taux de cotisations et contributions à la charge de l’employeur, soit 31,93 % pour un employeur assujetti à la contribution au FNAL au taux de 0,1 % et 32,33 % pour un employeur assujetti à la contribution au FNAL au taux de 0,5 %. Les réductions proportionnelles des cotisations d’assurance maladie et d’allocations familiales (respectivement 6 % et 1,8 %), cumulables avec les dispositifs LODEOM, permettent d’obtenir un taux maximal d’exonérations au niveau du SMIC égal à 39,73 % ou 40,13 % en fonction du nombre de salariés.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Le détail et coût des compléments de rémunérations, de pensions et d'indemnités temporaires des fonctionnaires en poste en outre-mer
 
@@ -5490,7 +5314,6 @@ Dans les DOM et dans les COM, en 2024, le coût de ces majorations et indexation
 (b) 1,35 mais le traitement net majoré était également affecté d’un index de correction complémentaire de 1,138 (soit +13,8 %) historiquement par rapport au franc CFA, ce qui portait la majoration totale à environ 1,52. Ce correctif est désormais obsolète.
 
 <!-- p. 199 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 199 -->
 
 (c) 1,4. Le traitement net majoré a été également affecté d’une indemnité spéciale compensatrice actuellement fixée à 30,67 %, ce qui portait la majoration totale jusqu’à 1,75. Cette dernière disposition n’est plus appliquée depuis une instruction du Ministère de la Transformation et de la Fonction publiques du 6 août 2020.
 
@@ -5515,7 +5338,6 @@ Elle est renouvelable une seule fois consécutivement. Le tableau suivant prése
 Dans les Terres Australes et Antarctiques Françaises (T.A.A.F.) les chefs de districts bénéficient aussi d’une indemnité d’éloignement qui est de 15/12e du traitement brut annuel pour Kerguelen et Crozet et de 14/12e pour la Terre Adélie et Amsterdam pour un séjour de 1 an, versée en deux fractions égales. Les agents du siège qui accomplissent une « mission » ou une « tournée » dans les différents districts perçoivent une indemnité interdistricts sur la base de 14/12e calculée au prorata du nombre de jours réellement passés sur place et l’indexation de leur traitement en fonction du ou des districts où ils ont séjourné. (Loi n° 50-772 du 30 juin 1950, décret N° 51-511 du 5 mai 1951 – personnels civils, décret n° 51-1185 du 11 octobre 1951 – personnels militaires, décret n° 52-1122 du 6 octobre 1952).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le décret n° 2001-1225 du 20 décembre 2001 a créé une prime spécifique d’installation (PSI) afin de favoriser la mobilité vers la métropole des fonctionnaires de l’État en fonction dans les départements d’outre-mer, correspondant à 12 mois du traitement indiciaire brut de l’agent, pour les fonctionnaires de l’État et les magistrats des départements d’outre-mer affectés pour la première fois en métropole à la suite d’une mutation ou d’une promotion ainsi qu’à ceux qui y sont affectés à la suite de leur entrée dans l’administration. Ces dispositions ont été étendues à Saint-Pierre-et-Miquelon par le décret n° 2001-1224 du 20 décembre 2001.
 
@@ -5538,7 +5360,6 @@ b- Les congés administratifs : Dans les COM, le dispositif en vigueur est celui
 Ce dispositif permet la prise de congés spécifiques d’une durée de 2 mois à l’issue d’une affectation de deux ans sur les territoires listés ci-dessus. Ces congés s’ajoutent aux congés de droit commun, sauf pour les personnels enseignants, qui sont astreints aux congés académiques.
 
 <!-- p. 201 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 201 -->
 
 Il faut noter que les dispositions du décret de 1996 ne s’appliquent pas aux agents ayant leur centre des intérêts moraux et matériels sur leur territoire d’affectation. Ces derniers peuvent toutefois bénéficier également d’un congé administratif. Ce congé d’une durée de trois mois au maximum après trois ans d’activités est alors régi par l’article 35 du décret du 2 mars 1910 (portant règlement sur la solde et les rémunérations accessoires des fonctionnaires, employés et agents des services coloniaux) Selon les situations (article 41 du décret n° 98-844 du 22 septembre 1998), notamment s’il s’accompagne d’un changement de résidence administrative, le déplacement résultant du congé administratif ouvre droit à la prise en charge par l’État des frais de transport des agents et de leur famille.
 
@@ -5596,7 +5417,6 @@ Il faut noter que les dispositions du décret de 1996 ne s’appliquent pas aux 
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 203 -->
 
 <!-- tableau id=p203-t670 pages=203-205 -->
 - **Titre** : Tableau B – Compléments de rémunération 2024 dans les COM par missions et programmes :
@@ -5638,26 +5458,22 @@ Il faut noter que les dispositions du décret de 1996 ne s’appliquent pas aux 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 205 -->
 
 #### Tableau C – Compléments de rémunération 2024 dans les DOM/COM par nature :
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Tableau D – Évolution des compléments de rémunération versés entre 2014 et 2024 par nature :
 
 #### Tableau E – Évolution des compléments de rémunération versés entre 2017 et 2024 par territoire :
 
 <!-- p. 207 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 207 -->
 
 #### ANNEXE 1 - tableau récapitulatif des bases juridiques des sur rémunérations des fonctionnaires de l’État outre-mer :
 
 [^1]: [1] Un tableau récapitulatif des bases juridiques des différents régimes de rémunération des fonctionnaires de l’État outre-mer est en annexe de cette synthèse.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### LES MILITAIRES
 
@@ -5686,7 +5502,6 @@ Base juridique : décret n° 50-1258 du 6 octobre 1950 modifié.
 - 60 % de la solde de base nette mensuelle, de l’indemnité d’état militaire (IEM), de l’indemnité de garnison (IGAR) et des primes de qualifications des médecins, déduction faite des retenues pour pensions, à Saint-Pierre et Miquelon ;
 
 <!-- p. 209 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 209 -->
 
 - 71 % ou 92 % (selon les communes) de la solde de base nette mensuelle, de l’indemnité d’état militaire (IEM), de l’indemnité de garnison (IGAR) et des primes de qualifications des médecins, déduction faite des retenues pour pensions, en Nouvelle-Calédonie ;
 
@@ -5734,7 +5549,6 @@ Au 31 décembre 2024, les missions Défense et Anciens combattants comptabilisai
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Périmètre : données issues des travaux programmation LPM transmises par les BOP (hors BOP DGSE).
 
@@ -5749,7 +5563,6 @@ Une sincérisation de dépenses diverses qui n’ont pu être rattachées à un 
 Le compte d’affectation spéciale « Pensions » prévu par l’article 21 de la LOLF a été créé par l’article 51 de la Loi de Finances pour 2006 et comprend trois programmes dont deux sont placés sous la responsabilité du Chef du Service des Retraites de l’État. Le programme 741 « Pensions civiles et militaires de retraite et allocations temporaires d’invalidité », qui représente 95 % des enjeux financiers du compte d’affectation spéciale pensions, retrace l’intégralité des dépenses et recettes afférentes aux pensions des personnels civils et militaires relevant du code des pensions civiles et militaires de retraite (PCMR) et aux allocations temporaires d’invalidité. Les pensions des fonctionnaires de l’État sont intégralement financées par des recettes propres résultant principalement de la retenue pour pensions supportée par les fonctionnaires de l’État civils et militaires, ainsi que du produit de la contribution à la charge de leur employeur (ministère, établissement public, etc.). Le taux de cette contribution employeur est calculé de façon à équilibrer le compte après prise en compte des autres recettes.
 
 <!-- p. 211 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 211 -->
 
 Ce programme permet ainsi, d’une part, de budgéter en coût complet des dépenses de personnel qui incluent, outre la rémunération, les charges réelles liées aux droits à pensions des personnels et, d’autre part, d’identifier les engagements viagers de l’État en matière de pensions (qui font l’objet des tableaux ci-dessous).
 
@@ -5772,7 +5585,6 @@ Au 1er juin 2025, 32 750 personnes bénéficient d’une indemnité temporaire d
 Pour l’ensemble des tableaux ci-dessous, les données liées à la mise en place de la retraite progressive ne sont pas incluses.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p212-t142 pages=212 -->
 - **Titre** : Tableau G : Pensions de retraite versées en 2024 (exécution) : 2 471,20 M€
@@ -5823,7 +5635,6 @@ Pour l’ensemble des tableaux ci-dessous, les données liées à la mise en pla
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 213 -->
 
 <!-- tableau id=p213-t142 pages=213 -->
 - **Titre** : Tableau I : Pensions de retraite versées en 2026 (prévision)* : 2 585,9 M€
@@ -5882,7 +5693,6 @@ Pour l’ensemble des tableaux ci-dessous, les données liées à la mise en pla
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p214-t140 pages=214 -->
 - **Titre** : Pensions civiles et militaires (Programmes 741 et 743)
@@ -5953,14 +5763,12 @@ Pour l’ensemble des tableaux ci-dessous, les données liées à la mise en pla
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 215 -->
 
 Source : DGFIP, service des retraites de l’État
 
 Champ : nombre de pensions civiles et militaires de retraite et de pensions militaires d’invalidité assorties de l’ITR
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## La péréquation horizontale dans les collectivités territoriales d'outre-mer
 
@@ -5993,7 +5801,6 @@ Les collectivités territoriales d’outre-mer participent à la péréquation h
 L’article 144 de la loi de finances pour 2012 (articles L.2336-1 et suivants du CGCT) a créé un nouvel outil de péréquation horizontale : le fonds national de péréquation des ressources intercommunales et communales (FPIC). Il s’agit d’un mécanisme de péréquation horizontale pour le secteur communal (communes et établissements publics de coopération intercommunale à fiscalité propre - EPCI). Il consiste à prélever une fraction des ressources fiscales de certaines collectivités pour la reverser à des collectivités moins favorisées. Le montant des ressources du
 
 <!-- p. 217 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 217 -->
 
 FPIC est fixé ex ante dans la loi de finances (un milliard d’euros depuis 2016). Pour la répartition du FPIC, l’ensemble intercommunal (c’est-à-dire chaque EPCI et ses communes membres) est considéré comme l’échelon de référence. Les communes isolées qui ne sont pas membre d’un EPCI sont également considérées comme des ensembles intercommunaux. La mesure de la richesse se fait de façon consolidée à cet échelon, par le biais du potentiel financier agrégé (PFIA). Le fonds est alimenté par un prélèvement sur les ressources des ensembles intercommunaux et des communes isolées dont le potentiel financier agrégé (PFIA) par habitant est supérieur à 90 % du PFIA par habitant moyen au niveau national.
 
@@ -6020,7 +5827,6 @@ En 2025, le montant total du prélèvement au titre du FPIC s’élève à 3,39 
 Le reversement : L’enveloppe revenant aux communes et EPCI des DOM est répartie dans les conditions de droit commun, mais l’indice synthétique est calculé avec un potentiel financier et un revenu par habitant spécifique. Pour l’année 2025, 10 ensembles intercommunaux sont éligibles au reversement et bénéficiaires nets du dispositif pour un montant de
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Annexe au projet de loi de finances : Document de politique transversale -->
 
 39,56 M€, soit un montant en légère hausse par rapport à 2024 (37,85 M€). Un EI, la CIVIS à La Réunion, est éligible depuis 2024 au dispositif de garantie de sortie dégressive et perçoit en 2025 75 % de son attribution de 2023, soit 3,81 M€. Un autre EI, la CA Nord Basse Terre en Guadeloupe, perd son éligibilité au reversement en 2025 et perçoit donc une garantie de sortie égale à 90 % de son attribution 2024, soit 2,31 M€.
 
@@ -6062,7 +5868,6 @@ Ensuite, chaque collectivité dispose de modalités spécifiques de répartition
 Le fonds national de péréquation des droits de mutation à titre onéreux perçus par les départements (FNP DMTO) a été créé par l’article 255 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Il est codifié aux articles L. 3335-2 et R. 3335-2 du CGCT. Il regroupe trois anciens fonds : le fonds DMTO « historique », le fonds de solidarité des départements (FSD) et le fonds de soutien interdépartemental (FSID), lui-même créé en 2019.
 
 <!-- p. 219 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 219 -->
 
 Il fait l’objet de deux prélèvements, calculés en fonction des DMTO :
 
@@ -6085,7 +5890,6 @@ En 2025, le seuil de 1,6 Md€ n’a pas été atteint (prélèvement total de 1
 En 2025, les départements d’outre-mer sont prélevés à hauteur de 10,14 M€. Dans le même temps, ils bénéficient de reversements à hauteur de 297 M€. Leur solde s’élève ainsi à 286, 9 M€, en hausse par rapport à 2023 (282,8 M€).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p220-t113 pages=220 -->
 |  | Population DGF 2025 | Produits DMTO 2024 (art. 1594 A et 1595 CGI) | Prélèvement 2025 | Reversement 2025 | Solde 2025 | Solde 2024 |
@@ -6124,12 +5928,10 @@ Aucune des quatre régions d’outre-mer, ni Mayotte, ne sont prélevées au tit
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 221 -->
 
 En 2024, les régions d’outre-mer et Mayotte ont ainsi perçu 90 % des sommes reversées au titre du fonds de solidarité régional, la Corse étant la seule région métropolitaine à en bénéficier. [1] Ce critère a vocation à être progressivement supprimé à l’horizon 2026.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Les dispositifs et mesures d'aides fiscales spécifiques aux DROM
 
@@ -6150,7 +5952,6 @@ Les dispositifs en vigueur ont fait l’objet de plusieurs modifications dans le
 Pour pallier l’impact de la baisse du taux d’impôt sur les sociétés applicable dans l’hexagone et dans les DROM sur le montant des aides fiscales dont bénéficient les exploitants des collectivités d’outre-mer (COM) et de Nouvelle-Calédonie, la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 a créé un nouveau dispositif d’aide fiscale : la réduction d’impôt sur les sociétés, codifié à l’article 244 quater Y du code général des impôts (CGI). Ce nouveau dispositif s’applique aux investissements productifs et aux investissements dans le secteur du logement locatif (social, location-accession ou intermédiaire) réalisés par des entreprises soumises à l’impôt sur les sociétés à compter du 1er janvier 2022. Les investissements réalisés avant cette date par ces mêmes entreprises relèvent du dispositif de déduction fiscale prévue à l’article 217 duodecies du CGI, sorti de vigueur au 31 décembre 2021.
 
 <!-- p. 223 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 223 -->
 
 Par ailleurs, le dispositif d’aide fiscale en matière de logement prévu à l’article 199 undecies A du CGI a été recentré. Actuellement, les opérations de réhabilitation et de confortation contre les risques sismiques et cycloniques des logements achevés depuis plus de vingt ans sont éligibles au régime d’aide fiscale, la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 ayant prorogé ce régime jusqu’au 31 décembre 2029.
 
@@ -6177,7 +5978,6 @@ Dans les DROM, certains dispositifs nationaux sont adaptés, voire remplacés pa
 Ainsi, une fraction de cette accise est perçue en outre-mer sur les produits énergétiques, autres que les gaz naturels et les charbons (celle-ci remplace la taxe spéciale de consommation ou « TSC ») au bénéfice des collectivités locales, en lieu et place de la fraction d’accise applicable dans l’hexagone (qui remplace la taxe intérieure de consommation sur les produits énergétiques ou « TICPE »). Les tarifs de cette fraction d’accise sont fixés par le Conseil régional à
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La Réunion et en Guadeloupe, la Collectivité territoriale unique en Martinique et en Guyane et le Conseil départemental à Mayotte. Ces tarifs spécifiques ne peuvent excéder les tarifs pratiqués dans l’hexagone.
 
@@ -6208,7 +6008,6 @@ D’autre part, jusqu’au 31 décembre 2025, les occupants irréguliers de bien
 Enfin, les actes de partage de succession et de licitation de biens héréditaires bénéficient d’une exonération du droit de partage de 2,5 % pour les opérations constatées jusqu’au 31 décembre 2038. Cette mesure réservée à l’origine à Mayotte, a été étendue depuis le 1er janvier 2018 aux autres DROM ainsi qu’aux collectivités de Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon (article 750 bis C du CGI).
 
 <!-- p. 225 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 225 -->
 
 #### DESCRIPTION DES PRINCIPALES MESURES FISCALES RELEVANT DU PROGRAMME 138 « EMPLOI OUTRE-MER »
 
@@ -6229,7 +6028,6 @@ L’article 4 de la loi n° 2009-594 du 27 mai 2009 pour le développement écon
 Ce dispositif a concouru à améliorer la rentabilité des entreprises des DOM. Toutefois, il était jugé trop complexe, insuffisamment ciblé et tendait à perdre en efficacité du fait de la réduction progressive des taux d’exonération qui étaient octroyés.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au regard de l’existence de divers dispositifs « zonés » entraînant une perte de lisibilité de l’ensemble de ces dispositifs et un risque d’insécurité juridique pour les opérateurs économiques des DOM, les assises de l’outre-mer ont permis d’aboutir à une réforme des dispositifs fiscaux « zonés » pour ces entreprises. Aussi, l’article 19 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019 a proposé la suppression de deux dispositifs (dispositifs des « zones de revitalisation rurale » et des « zones franches urbaines – territoires entrepreneur ») à destination des entreprises des DOM et la création d’un dispositif unique de « zones franches d’activité nouvelle génération » (ZFANG) applicable aux entreprises établies dans les DOM. Les principales améliorations du dispositif étaient sa pérennisation, sa simplification tenant notamment à la disparition de zones géographiques particulières sur le territoire desquelles les entreprises pouvaient bénéficier de taux majorés ainsi que le retrait de la condition tenant à une contribution à la formation professionnelle pour bénéficier du régime.
 
@@ -6250,7 +6048,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 [2] Le crédit d’impôt est le seul mécanisme qui ne peut être mobilisé que directement par l’entreprise bénéficiaire de l’aide fiscale (article 244 quater W du CGI). Cette aide fiscale peut également prendre la forme d’une réduction d’impôt ou d’une déduction fiscale.
 
 <!-- p. 227 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 227 -->
 
 [3] Dispositifs codifiés aux articles 244 quater W et 244 quater X du code général des impôts.
 
@@ -6259,7 +6056,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 [6] Sources : INSEE, données issues de l’enquête Budget des familles 2017-2018. |7] Cet abattement de 80 % a été porté à 100 % à Mayotte jusqu’au 31 décembre 2029 par la loi de programmation pour la refondation de Mayotte. [8] La loi n° 2025-127 du 14 février 2025 de finances pour 2025 permet d’exonérer temporairement une liste de produits de première nécessité en Martinique et en Guadeloupe (art.45).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p228-t205 pages=228 -->
 - **Titre** : Le suivi des crédits liés aux contrats de convergence et de transformation
@@ -6294,7 +6090,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 229 -->
 
 ## Effort budgétaire et financier de l'Etat dans les outre-mer
 
@@ -6436,7 +6231,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p232-t547 pages=232-235 -->
 - **Titre** : GUADELOUPE
@@ -6576,10 +6370,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 235 -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p236-t164 pages=236-239 -->
 - **Titre** : MARTINIQUE
@@ -6719,7 +6511,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 239 -->
 
 <!-- tableau id=p239-t494 pages=239-242 -->
 - **Titre** : GUYANE
@@ -6859,10 +6650,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 243 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 243 -->
 
 <!-- tableau id=p243-t164 pages=243-246 -->
 - **Titre** : LA REUNION
@@ -7002,7 +6791,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p246-t494 pages=246-249 -->
 - **Titre** : SAINT-PIERRE-ET-MIQUELON
@@ -7142,10 +6930,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 249 -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p250-t164 pages=250-253 -->
 - **Titre** : MAYOTTE
@@ -7285,7 +7071,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 253 -->
 
 <!-- tableau id=p253-t494 pages=253-256 -->
 - **Titre** : SAINT-MARTIN
@@ -7425,10 +7210,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 257 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 257 -->
 
 <!-- tableau id=p257-t164 pages=257-260 -->
 - **Titre** : SAINT-BARTHELEMY
@@ -7568,7 +7351,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p260-t494 pages=260-263 -->
 - **Titre** : TERRES AUSTRALES ET ANTARCTIQUES FRANÇAISES (TAAF)
@@ -7708,10 +7490,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 263 -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p264-t164 pages=264-267 -->
 - **Titre** : WALLIS-ET-FUTUNA
@@ -7851,7 +7631,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 267 -->
 
 <!-- tableau id=p267-t494 pages=267-270 -->
 - **Titre** : POLYNESIE FRANÇAISE
@@ -7991,10 +7770,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 271 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 271 -->
 
 <!-- tableau id=p271-t164 pages=271-274 -->
 - **Titre** : NOUVELLE-CALEDONIE
@@ -8134,7 +7911,6 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p274-t494 pages=274-277 -->
 - **Titre** : CREDITS NON REPARTIS
@@ -8274,10 +8050,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 277 -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p278-t205 pages=278-281 -->
 - **Titre** : Effort budgétaire et financier de l'Etat dans les outre-mer - titre 2
@@ -8416,10 +8190,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 281 -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- tableau id=p282-t205 pages=282-285 -->
 - **Titre** : Effort budgétaire et financier de l'Etat dans les outre-mer - hors titre 2
@@ -8559,10 +8331,8 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 285 -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Effectifs de la fonction publique de l'Etat intervenant en outre-mer au 31 décembre 2024
 
@@ -8584,12 +8354,10 @@ Les secteurs du tourisme et du BTP sont un vecteur majeur de soutien au dévelop
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 287 -->
 
 #### REPARTITION DES ETPT PAR TERRITOIRE AU 31/12/2024
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Les plans interministériels applicables en outre-mer
 
@@ -8622,7 +8390,6 @@ Le programme 172, via le Centre de coopération internationale en recherche agro
 - une contribution à l’observatoire OPALE pour le suivi de la pollution des ressources en eau liée aux activités agricoles passées et présentes, en particulier la contamination à la chlordécone ;
 
 <!-- p. 289 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 289 -->
 
 - l’amélioration de la qualité sanitaire de la viande ovine issue de pâturages contaminés.
 
@@ -8659,7 +8426,6 @@ Le programme 123 finance des mesures liées à la lutte contre les sargasses en 
 Les actions menées correspondent à une assistance pour un centre de stockage expérimental.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Programme 162 - Interventions territoriales de l’État
 
@@ -8690,7 +8456,6 @@ Le programme 181 a accompagné les projets suivants :
 L’action 01 « Logement » du programme 123 contribue au Plan Séisme Antilles à travers des actions de réhabilitation parasismique du parc locatif social. A ce titre, 4,33 M€ en AE et 3,68 M€ en CP ont été exécutés en 2024. L’action 02 « Aménagement du territoire » finance également des opérations menées dans le cadre du Plan Séisme Antilles, à hauteur de 0,5 M€ en AE et 0,31 M€ en CP en 2024. Cela inclut notamment 0,21 M€ en CP au titre des contrats de convergence et de transformation (CCT), pour des opérations de réduction de la vulnérabilité sismique d’établissements scolaires et du stade Pierre-Aliker en Martinique.
 
 <!-- p. 291 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 291 -->
 
 #### Programme 181 - Prévention des risques
 
@@ -8729,7 +8494,6 @@ Enfin, le programme 123 mobilise aussi des crédits sur l’action 6 pour accomp
 Le programme 159 apporte une assistance à maîtrise d’ouvrage au syndicat « Les Eaux de Mayotte » (LEMA).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Programme 380 - Fonds d’accélération de la transition écologique dans les territoires
 
@@ -8764,7 +8528,6 @@ Les crédits consacrés par le programme 123 à l’opération Harpie proviennen
 Le programme 149 contribue à l’opération Harpie via l’Office national des forêts (convention MIG DOM ONF).
 
 <!-- p. 293 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 293 -->
 
 #### Programme 152 - Gendarmerie nationale
 

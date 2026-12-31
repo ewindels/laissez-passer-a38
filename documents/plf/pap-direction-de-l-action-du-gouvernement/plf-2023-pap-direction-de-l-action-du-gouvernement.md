@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -142,7 +141,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Direction de l'action du Gouvernement
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -179,7 +177,6 @@ Le secrétariat général du Gouvernement (SGG) veille, sous l’autorité de la
 Le secrétariat général des affaires européennes (SGAE) assure, sous l’autorité de la Première ministre, la coordination des relations entre les autorités gouvernementales françaises et la représentation française auprès des institutions européennes, et suit les mesures de transposition des directives européennes. Il veille au maintien des résultats positifs obtenus ces dernières années (réduction du nombre de textes législatifs ou communautaires dépourvus de
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 9 -->
 
 ##### mesures d’application, réduction des délais d’élaboration des mesures réglementaires d’application des lois et des mesures de transposition des directives, etc.).
 
@@ -208,7 +205,6 @@ La Commission nationale de l’informatique et des libertés (CNIL) bénéficier
 La fusion du Conseil supérieur de l’audiovisuel (CSA) et de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) au sein d’un organe unique, l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM), est effective depuis le 1er janvier 2022. Cette autorité publique indépendante, compétente sur tout le champ des contenus audiovisuels et numériques, assure la régulation des médias audiovisuels et la protection des œuvres et objets protégés par un droit d’auteur ou un droit voisin. L’ARCOM bénéficiera en 2023
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l'action du Gouvernement Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### de moyens supplémentaires pour répondre à l’élargissement de son champ d’action à de nouveaux acteurs du numérique et à de nouveaux types ou technologies de piratage.
 
@@ -246,7 +242,6 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Direction de l'action du Gouvernement Mission 11 -->
 
 ##### OBJECTIF 2 : Améliorer la sécurité et la performance des systèmes d'information de l'État (P129)
 
@@ -263,7 +258,6 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -321,7 +315,6 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -383,10 +376,8 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Direction de l'action du Gouvernement Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Direction de l'action du Gouvernement Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -432,7 +423,6 @@ Le Défenseur des droits disposera de moyens supplémentaires pour achever la mo
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -471,7 +461,6 @@ Sous la responsabilité de la secrétaire générale du Gouvernement, le program
 Conformément à la circulaire du 19 avril 2022 du ministre délégué chargé des comptes publics, relative à la préparation des volets « performance » des projets annuels de performance du projet de loi de finances pour 2023, trois indicateurs dits « transversaux » de l’objectif « Optimiser la gestion des fonctions support » sont supprimés : l’indicateur, d’efficience bureautique, l’indicateur d’efficience de la gestion des ressources humaines et l’indicateur de respect de l’obligation d’emploi des personnes handicapées tandis que l’indicateur « Efficience de la gestion immobilière » est conservé.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Coordination du travail gouvernemental Présentation stratégique Programme n° 129 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -518,7 +507,6 @@ Conformément à la circulaire du 19 avril 2022 du ministre délégué chargé d
 ##### INDICATEUR 8.1 : Délais moyens d’instruction et de paiement des demandes d’indemnisation des victimes des essais nucléaires
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -545,7 +533,6 @@ Depuis 1997, la Commission européenne présente régulièrement (désormais tou
 Cet objectif mérite, dans le contexte actuel, une attention encore accrue. Dans une communication intitulée «  Le droit de l’UE : une meilleure application pour de meilleurs résultats », publiée le 19 janvier 2017, la Commission européenne a en effet indiqué qu’elle réaliserait désormais « une évaluation plus structurée, plus systématique et plus efficace de la transposition et de la conformité des mesures nationales qui mettent en œuvre le droit de l’UE  » et se fixerait désormais un délai de 12 mois pour saisir la CJUE en cas de défaut persistant de transposition d’une directive. Dans le cadre de tels recours, la Commission annonce qu’elle demandera systématiquement à la Cour d’infliger une somme forfaitaire assortie d’une demande de condamnation de l’État membre concerné à une astreinte financière.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 21 -->
 
 L’organisation du suivi de la transposition des directives au plan interne résulte notamment de la circulaire du 27 septembre 2004 relative à la procédure de transposition en droit interne des directives et décisions-cadres négociées dans le cadre des institutions européennes. Cette circulaire rappelle tout particulièrement que «  chaque ministère assume, dans son domaine propre, la responsabilité de la préparation de la transposition du droit européen en droit interne ». Le secrétariat général des affaires européennes (SGAE) accompagne ce processus en assurant une mission d’impulsion et de coordination en matière de transposition des directives. Un groupe de haut niveau, coprésidé par le Secrétaire général du Gouvernement et par la Secrétaire générale des affaires européennes, se réunit à échéances régulières pour assurer le suivi des transpositions, notamment lorsqu’elles appellent un vecteur législatif.
 
@@ -610,7 +597,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sous-indicateurs : Nombre cumulé de mesures appliquées dans un « délai inférieur ou égal à 6 mois », « entre 6 mois et 12 mois », « supérieur à 12 mois », pendant la législature
 
@@ -655,7 +641,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 -Numérateur : nombre de directives européennes applicables au marché intérieur et non complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 23 -->
 
 -Dénominateur : nombre de directives européennes applicables au marché intérieur et devant être complètement transposées en droit interne à l’échéance de transposition fixée à la date t (désormais 31 mai ou 30 novembre).
 
@@ -705,7 +690,6 @@ Le Service d’information du Gouvernement (SIG) est notamment chargé d’infor
 - la mise en accessibilité des principales prises de parole gouvernementale, à destination des personnes en situation de handicap.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 Afin de mener à bien ses missions, le SIG s’appuie sur :
 
@@ -747,7 +731,6 @@ Sources des données  : Les données sont fournies trimestriellement par le dé
 Modalités de calcul  : La valeur de l’indicateur résulte d’une enquête réalisée plusieurs fois par an. Il correspond à la moyenne annuelle du taux de personnes se déclarant très bien ou bien informées sur l’action du Gouvernement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 25 -->
 
 Sous-indicateur « Nombre de visites cumulées et agrégées des sites de l’État  »
 
@@ -792,7 +775,6 @@ Dans la continuité des constats de 2021, la fréquentation des sites de l’Ét
 - Dans le cadre des campagnes de communication gouvernementales, les sites Internet de l’État font partie intégrante des dispositifs media et des canaux de communication utilisés pour s’adresser aux citoyens. Dans la prolongation, ou en complémentarité, des réseaux sociaux ou autres supports de communication, la poursuite de navigation vers les sites référents est mieux identifiée ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 - La démarche de transformation numérique de l’action publique vise, à la fois, à optimiser la communication numérique auprès des citoyens mais également, à aboutir à une dématérialisation de 100 % des procédures et services de l’État, ce qui impacte nécessairement à la hausse le nombre de visites ;
 
@@ -831,7 +813,6 @@ Les prévisions pour les années 2023-2025 sont donc portées à 77 et 78 %.
 L’évolution de cet indicateur est perçue comme un outil de pilotage de l’action interministérielle et permet d’ajuster l’action gouvernementale en matière de lutte contre les drogues et conduites addictives sur les prochaines années.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 27 -->
 
 #### OBJECTIF
 
@@ -876,7 +857,6 @@ L’ensemble des actions devrait permettre aux chefs de projet de continuer à m
 Dans ce contexte, la MILDECA estime la progression de cet indicateur à 2 points entre 2023 et 2025.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF 4 – Eclairer la décision politique en offrant une expertise reconnue
 
@@ -922,7 +902,6 @@ Source des données   : le suivi de ce sous-indicateur pour France Stratégie e
 Mode de calcul : ce sous-indicateur rend compte, pour une année donnée, du nombre de références à France Stratégie et aux organismes rattachés précités dans tous les supports médiatiques confondus (presse écrite, Internet, radio, télévision et Twitter). Les données sont obtenues mensuellement à partir des restitutions fournies par les sociétés prestataires (Argus de la presse, Kantarmédia et Meltwater).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 29 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -947,7 +926,6 @@ Concernant le CEPII, les chiffres ont été actualisés pour inclure dans les re
 En 2022, le calendrier électoral du premier semestre impacte le rythme et la fréquence des publications et des événements, avec une moindre visibilité médiatique à la clé. En conséquence, cette année ne devrait pas s’accompagner d’une croissance de la couverture médiatique mais prend en compte les 9 semaines de réserve avant une stabilisation probable de cette visibilité dans les années 2023 à 2025. Ceci à l’exception du COR, pour lequel les premières remontées de 2022 (janvier à juillet) semblent confirmer une hausse de son indicateur pour l’année en cours et celles à venir.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### OBJECTIF mission 5 – Améliorer la sécurité et la performance des systèmes d'information de l'État
 
@@ -982,7 +960,6 @@ L’indicateur a été conçu pour correspondre au ressenti des utilisateurs du 
 Le ressenti réel des utilisateurs est par ailleurs souvent lié au débit disponible en plus de la qualité technique de service offerte, mais ce débit disponible reste, pour l’essentiel, à la main des ministères bénéficiaires et non de la DINUM. L’indicateur exposé reste de fait limité aux leviers sur lesquels la DINUM peut effectivement agir.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 31 -->
 
 #### INDICATEUR mission
 
@@ -1037,7 +1014,6 @@ Il porte sur le taux de réalisation des prévisions de déploiement, en rapport
 La trajectoire est encourageante et liée au lancement des RIM Cyber dès août 2021 avec des points dédiés à la cybersécurité réguliers auprès de chaque ministère. Par ailleurs, la mise en place des conseiller dédiés à la cybersécurité dans les cabinets ministériels renforce ce suivi.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Sous-indicateur : « Niveau d’avancement des grands projets interministériels en matière de sécurité des systèmes d’information »
 
@@ -1076,7 +1052,6 @@ Mode de calcul  : N1 représente le nombre de sites sensibles RIE (voir défini
 L’indicateur global est le ratio N1/N2 (exprimé en pourcentage) et représente le taux de sites sensibles ayant subi un incident dont la durée globale est supérieure à 4h.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1114,7 +1089,6 @@ Le sous-indicateur « Nombre d’API référencées sur API.gouv.fr » vise à
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -1147,7 +1121,6 @@ L’assiette des démarches pour le calcul de l’indice change au fur et à mes
 L’assiette change aussi avec environ 3 ou 4 entrées/sorties de démarches du TOP250 (Observatoire des démarches) par édition chaque trimestre. Pour autant, par tous les moyens à sa disposition (appui technique ou financier), la DINUM s’efforcera de promouvoir l’amélioration de la qualité des démarches. Le chiffre consolidé pour 2022 sera disponible à la fin de l’année.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 35 -->
 
 #### OBJECTIF 7 – Optimiser le coût et la gestion des fonctions support
 
@@ -1204,7 +1177,6 @@ La modification de l’occupation des bâtiments résultant du dernier changemen
 L’augmentation de ce ratio résulte notamment du prochain renouvellement des marchés de maintenance multitechnique et des travaux d’entretien courant. La hausse du coût des matières premières et la complexité d’intervention dans des sites (8 Hôtels classés monuments historiques) devraient en effet impacter les prix des prochains marchés.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Ratio Entretien lourd/SUB
 
@@ -1257,7 +1229,6 @@ Glissement budgétaire = (SOMME (estimé du coût final de tous les projets du T
 Glissement calendaire = (SOMME (estimé du nombre de mois tous les projets du Top50) – SOMME (nombre de mois initial de tous les projets du Top50)) / SOMME(nombre de mois initial de tous les projets du Top50)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 37 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1310,7 +1281,6 @@ Les conclusions du plan des achats de l’État ne sont pas connues à ce stade 
 Les exercices 2021 et 2022 ont été fortement affectés par les économies réalisées sur les marchés relatifs au Réseau interministériel de l’État (RIE). Ainsi, 1,9 M € en 2021 et 5,5 M € en 2022 d’économies achats ont été engendrées par ces supports.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les prévisions d’économies pour les années ultérieures sont prudentes compte-tenu du contexte de l’inflation des prix ainsi que de la réduction des marges d’économie par le fait que progressivement l’ensemble des leviers d’économie sont utilisés sur les supports contractuels à renouveler.
 
@@ -1356,7 +1326,6 @@ Modalités de calcu l : les résultats sont obtenus à partir du quotient suiva
 - dénominateur : nombre de demandes ayant fait l’objet d’une mise en paiement sur l’année considérée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Coordination du travail gouvernemental Programme n° 129 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1365,7 +1334,6 @@ Les délais d’instruction des demandes d’indemnisation sont conformes aux at
 La mise en place d’un réseau partagé avec la DSAF et la réduction des délais de traitement auprès du comptable assignataire ont permis de faire face à l’accroissement du nombre de dossiers traités (505 en 2021 contre 300 en 2020) et ont permis d’éviter un report de charge d’une année sur l’autre. Cela devrait également se traduire par une réduction des délais d’indemnisation à compter de 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1422,7 +1390,6 @@ La mise en place d’un réseau partagé avec la DSAF et la réduction des déla
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 41 -->
 
 <!-- tableau id=p041-t226 pages=41 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1492,10 +1459,8 @@ La mise en place d’un réseau partagé avec la DSAF et la réduction des déla
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Coordination du travail gouvernemental Programme n° 129 43 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1523,7 +1488,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -1546,7 +1510,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -1570,7 +1533,6 @@ Le programme 129 « Coordination du travail gouvernemental » ne connaît pas 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 47 -->
 
 <!-- tableau id=p047-t136 pages=47 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1604,7 +1566,6 @@ Le programme 129 fait l’objet de trois transferts entrants et de trois transfe
 - 227 331 € en AE et en CP de crédits HT2 vers le programme 623 « Édition et diffusion » pour le transfert de la gestion de la plateforme d’échange et de contrôle Hubee.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1651,7 +1612,6 @@ Le schéma d’emplois du programme 129 s’élève à +129 ETP pour 2023 et co
 - +10 ETP à la direction interministérielle du numérique (DINUM), pour poursuivre la mise en œuvre des projets de modernisation numérique des administrations ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 49 -->
 
 - +5 ETP pour la direction des services administratifs et financiers (DSAF) en vue du renforcement de la sécurité des systèmes d’informations et pour la mise en œuvre de la réforme de l’encadrement supérieur de l’État ;
 
@@ -1697,7 +1657,6 @@ Tous les agents rémunérés par le programme sont affectés en administration c
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 Pour mémoire, par rapport au PAP 2022, la LFI 2022 intègre des amendements ayant eu pour conséquence :
 
@@ -1720,7 +1679,6 @@ Nombre d’apprentis pour l’année 2022-2023 : 141.
 La dépense prévue au titre des apprentis est composée de leur rémunération mensuelle brute (1  400 € par apprenti) et de la prime forfaitaire de maître d’apprentissage (500 € nets par an).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 51 -->
 
 Par ailleurs, l’administration d’accueil supporte un coût hors titre 2 estimé à 2 000 € par an et par apprenti, comprenant notamment les coûts informatiques.
 
@@ -1782,7 +1740,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale (CAS
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 La prévision d’exécution 2022 hors compte d’affectation spéciale (CAS) « Pensions » s’élève à 214,75 M€.
 
@@ -1819,7 +1776,6 @@ Les autres variations de dépenses de personnel s’élèvent à 3,40 M€. Ell
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 53 -->
 
 Les coûts d’entrée supérieurs aux coûts de sortie des contractuels résultent de la haute qualification des contractuels entrants qui sont également de plus en plus expérimentés.
 
@@ -1847,7 +1803,6 @@ Les coûts d’entrée supérieurs aux coûts de sortie des contractuels résult
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -1866,7 +1821,6 @@ Les coûts d’entrée supérieurs aux coûts de sortie des contractuels résult
 Les autres dépenses correspondent notamment à la salle de sport (près de 160 abonnés) de l’ilôt Ségur-Fontenoy et à la conciergerie (près de 1 100 abonnés).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 55 -->
 
 ### Dépenses pluriannuelles
 
@@ -1902,7 +1856,6 @@ Les autres dépenses correspondent notamment à la salle de sport (près de 160 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 Le montant prévisionnel des engagements non couverts par des paiements au 31 décembre 2022 est estimé à 400,3 M€, répartis principalement entre :
 
@@ -1917,7 +1870,6 @@ Le montant prévisionnel des engagements non couverts par des paiements au 31 d�
 - la Mission interministérielle de la lutte contre les drogues et les conduites addictives (MILDECA) : 25 M€. Ce montant correspond principalement à des conventions de recherche pluriannuelles ainsi qu’au décalage d’activité induit par les modalités spécifiques d’utilisation du fonds de concours qui lui est rattaché.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 57 -->
 
 ### Justification par action
 
@@ -1965,7 +1917,6 @@ Les crédits de titre 2 inscrits sur l’action 01 permettent le financement de 
 - la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT (créée par le décret 2012-221 du 16 février 2012) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 - la délégation interministérielle à l’encadrement supérieur de l’État (créée par le décret n° 2021-1775 du 24 décembre 2021) ;
 
@@ -2013,7 +1964,6 @@ Les crédits de fonctionnement s’élèvent à 14,1 M€ en AE et en CP. Ils p
 - actions de communication : 7 M€ en AE et en CP. Ces crédits permettront la conception, la production et la diffusion des campagnes de communication qui seront pilotées par le service au cours de l’année et dont les thématiques restent à définir ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 59 -->
 
 - analyse de l’évolution de l’opinion publique et des contenus des médias : 4 M€ en AE et CP. Ces crédits permettent au SIG d’assurer le suivi et la compréhension de l’état de l’opinion au regard de l’actualité, de l’action et de la communication gouvernementales et des sujets de société, au moyen d’études, de sondages, de veille et d’analyse des médias traditionnels et des réseaux sociaux ;
 
@@ -2048,7 +1998,6 @@ Le CIVEN dispose d’un budget prévisionnel de 12,9 M€ en AE et CP pour couv
 Une augmentation des demandes d’indemnisation est attendue en 2023 à la suite, d’une part, à la décision du Conseil constitutionnel du 10 décembre 2021 ayant déclaré inconstitutionnel l’article 57 de la loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire qui modifie les critères d’examen des demandes et, d’autre part, à la mise en place d’une équipe en Polynésie française ayant pour mission d’aider à l’accomplissement des démarches de demande de reconnaissance du statut de victime des essais nucléaires français et d’indemnisation.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 #### ACTION (52,2 %)
 
@@ -2090,7 +2039,6 @@ Les fonds spéciaux sont consacrés au financement de diverses actions liées à
 Créé par le décret n° 2002-497 du 12 avril 2002, le groupement interministériel de contrôle (GIC) est un service du Premier ministre chargé de centraliser les demandes d’autorisation de mise en œuvre des techniques de renseignement émises par les services. Le GIC présente ces demandes d’autorisation à la Première ministre, après les avoir soumises à l’avis de la Commission nationale de contrôle des techniques de renseignement (CNCTR), autorité indépendante chargée de vérifier que celles-ci sont employées dans le respect du cadre légal.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 61 -->
 
 Le GIC est adossé administrativement et financièrement au SGDSN depuis le 1 er mai 2016. Cette évolution a été actée par le décret n° 2016-1772 du 20 décembre 2016 qui a fait du GIC un service à compétence nationale, rattaché à la Première ministre.
 
@@ -2130,7 +2078,6 @@ Les crédits de fonctionnement du SGDSN hors GIC s’élèvent à 82,4 M€ en 
 - 1,4 M€ en AE et 1,5 M€ en CP ont vocation à financer la coordination territoriale de l’ANSSI, ses relations internationales, ainsi que la participation de cette dernière à des séminaires et événements en vue de diffuser les messages d’information à un public élargi.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ###### Communications électroniques sécurisées de l’État (20,5 M€ en AE et 21,2 M€ en CP)
 
@@ -2163,7 +2110,6 @@ Les crédits de fonctionnement du SGDSN hors GIC s’élèvent à 82,4 M€ en 
 Les crédits destinés au financement d’actions liées à la sécurité extérieure et intérieure de l’État s’élèvent à 76  M€ en AE et CP, versés aux différents services de renseignement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 63 -->
 
 ##### 3. Groupement interministériel de contrôle
 
@@ -2202,7 +2148,6 @@ Les dépenses d’investissement prévues par le SGDSN hors GIC pour 2022 sont �
 - 0,5 M€ en AE et 1,5 M€ en CP sont liés à la poursuite des travaux immobiliers du SGDSN situé à l’Hôtel national des Invalides dans le cadre de la rénovation des bâtiments 38 et 10.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ###### Projets à caractère interministériel (98 M€ en AE et 98,6 M€ en CP)
 
@@ -2248,7 +2193,6 @@ Conformément au décret n° 2005-1283 du 17 octobre 2005, le Secrétariat gén
 - assure, avec le SGG, la mise en œuvre des procédures qui incombent au Gouvernement pour l’application de l’article 88-4 de la Constitution ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 65 -->
 
 - coordonne, avec le ministre chargé des affaires européennes, le dispositif interministériel permettant l’information des membres du Parlement européen sur les positions de négociations du Gouvernement ;
 
@@ -2287,7 +2231,6 @@ La répartition prévisionnelle des crédits pour l’année 2023 est la suivant
 - 0,2 M€ en AE et en CP destinés à couvrir les dépenses informatiques (bureautique, évolution et la maintenance des applications métiers, abonnements électroniques).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2325,7 +2268,6 @@ La DSAF exerce le soutien notamment administratif de la Première ministre et de
 Cette direction peut se voir confier l’animation, la coordination et le pilotage opérationnel de la mise en œuvre de politiques et de projets qui intéressent plusieurs services et autorités budgétairement rattachés à la Première ministre. Elle identifie et met en œuvre les projets de modernisation et de mutualisation des fonctions transversales. Elle propose et met en œuvre une stratégie de développement durable des services du Premier ministre.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 67 -->
 
 <!-- tableau id=p067-t156 pages=67 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2380,7 +2322,6 @@ Les services soutenus dans leur fonctionnement, totalement ou partiellement, par
 - la délégation interministérielle à la lutte contre le racisme, l’antisémitisme et la haine anti-LGBT;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 - la délégation interministérielle à l’encadrement supérieur de l’État ;
 
@@ -2411,7 +2352,6 @@ Les crédits prévus pour les baux locatifs s’élèvent à 1,3 M€ en AE et 
 Les crédits couvrant les dépenses de fonctionnement courant (fournitures et mobilier de bureau, dépenses d’impression, frais de correspondance, déménagements etc.) s’élèvent à 4,6 M€ en AE et 4,4 M€ en CP (dont 1,5 M€ en AE et en CP pour les dépenses automobiles), en augmentation significative par rapport à 2022 pour tenir compte de l’inflation.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 69 -->
 
 ##### 4. Dépenses informatiques et de télécommunications (13,9 M€ en AE et 13,5 M€ en CP)
 
@@ -2462,7 +2402,6 @@ Action sociale et santé  : 0,9 M€ en AE et 1,1 M€ en CP. Ces crédits so
 - l’appui au déploiement dans les services du Premier ministre d’un dispositif de protection sociale complémentaire.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 Formation continue et apprentissage  : 0,8 M€ en AE et 0,9 M€ en CP :
 
@@ -2497,7 +2436,6 @@ Ces crédits visent notamment à mettre en œuvre dans les services du Premier m
 Dépenses RH diverses : 0,8 M€ en AE et en CP : charges d’examens et concours, activités juridiques et expertises, gratifications et frais de transport versés aux stagiaires, dépenses de sténotypie des instances de dialogue social, etc.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 71 -->
 
 ##### 6. Actions de la délégation interministérielle à l’encadrement supérieur de l’État (4,1 M€ en AE et CP)
 
@@ -2532,7 +2470,6 @@ Il est prévu d’acquérir 30 véhicules en 2023 dont 19 à motorisation élect
 Le montant de l’enveloppe prévue pour les dépenses d’acquisition de licences et de matériels spécifiques est de 1,5 M€ en AE et 1,4 M€ en CP pour 2023.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2578,7 +2515,6 @@ L’action de France Stratégie s’articule en quatre missions :
 - proposer des politiques, réformes, orientations au Gouvernement, en mettant en lumière les arbitrages possibles, les expériences étrangères et les positions des acteurs.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 73 -->
 
 Les huit organismes du réseau France Stratégie font partie du périmètre budgétaire de l’action 11 « Stratégie et prospective ».
 
@@ -2617,7 +2553,6 @@ Créé par le décret n° 2005-326 du 7 avril 2005, le Conseil d’orientation 
 - de formuler des propositions afin de lever les obstacles de toute nature à la création d’emplois, d’améliorer le fonctionnement du marché de l’emploi et d’accroître l’efficacité des différents dispositifs d’incitation au retour à l’emploi.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 Il peut en outre être saisi de toute question par la Première ministre et par les ministres chargés du travail et de l’économie. Ses rapports et recommandations sont communiqués au Parlement et rendus publics.
 
@@ -2648,7 +2583,6 @@ Le Haut Conseil est chargé d’établir un état des lieux du système de finan
 Le Centre d’études prospectives et d’informations internationales (CEPII) créé par le décret n°  78-353 du 20 mars 1978 constitue le principal centre de recherche français dans le domaine de l’économie internationale. À ce titre, il est régulièrement consulté par les grands organismes internationaux comme la Commission européenne, l’organisation mondiale du commerce, le fonds monétaire international, ou encore la banque mondiale.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 75 -->
 
 Il produit des études, recherches, bases de données et analyses sur les grands enjeux de l’économie mondiale (politiques commerciales, grandes économies émergentes, intégration européenne, mondialisation financière, migrations).
 
@@ -2681,7 +2615,6 @@ Il peut rendre des avis sur des politiques déjà adoptées, et indiquer ce qui 
 Il peut également fournir des propositions pour informer l’ensemble des acteurs du débat politique, le gouvernement, ainsi que les parlementaires et les citoyens.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p076-t156 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2728,7 +2661,6 @@ Dans ce cadre, une prévision de 2,7 M€ s’établit tel qu’il suit dans le
 - édition et diffusion des travaux, affranchissements, actions de communication : 0,6 M€. L’éclairage de la société civile et l’organisation de débats et de concertation impliquent des dépenses d’édition, de diffusion et de communication, notamment digitale. Ces dépenses (notes d’analyse, rapports, Lettres mensuelles) concernent notamment la diffusion, de manière ciblée, des travaux d’expertise, auprès des décideurs publics, des parlementaires, des collectivités territoriales, des établissements de recherche, des partenaires sociaux, des directeurs de la stratégie des grandes entreprises, ainsi qu’aux journalistes ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 77 -->
 
 - déplacements en métropole et à l’étranger : 0,1 M€. Ces dépenses concernent essentiellement la participation à des colloques et séminaires (agents ou intervenants extérieurs), la présentation d’articles auprès des divers organismes de recherche.
 
@@ -2778,7 +2710,6 @@ Enfin 0,8 M€ est prévu au titre des appels à projets de recherche.
 L’action de la Grande chancellerie de la Légion d’honneur est détaillée dans la partie « Opérateurs » du présent projet annuel de performance.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p078-t156 pages=78 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2814,7 +2745,6 @@ Pour la mise en œuvre de cette action, la MILDECA s’appuie sur l’Observatoi
 La MILDECA bénéficie également du produit de la vente après jugement des biens des trafiquants saisis et confisqués, qui alimente le fonds de concours n° 1-2-00864 « Produit des cessions de biens confisqués dans le cadre de la lutte contre les produits stupéfiants » (dit fonds de concours « Drogues »). La MILDECA redistribue ces crédits, selon une clef de répartition actée en réunion interministérielle en 2007, aux ministères de l’intérieur (Police nationale et Gendarmerie nationale), de la justice et des comptes publics (direction générale des douanes et droits indirects) en vue de financer des projets en matière de lutte contre les trafics de stupéfiants  ; 10 % des crédits sont alloués par la MILDECA à des actions de prévention.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 79 -->
 
 Les principales activités de la MILDECA sont les suivantes.
 
@@ -2837,7 +2767,6 @@ La lutte contre les drogues et les conduites addictives appelle une approche int
 Ce volet doit permettre d’améliorer la connaissance des routes de la drogue et d’accroître la coordination entre les ministères concernés par une mutualisation des moyens et des actions.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p080-t156 pages=80 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2878,7 +2807,6 @@ L’Observatoire français des drogues et tendances addictives (OFDT) bénéfici
 Ces crédits participent à la mise en œuvre de la politique publique de lutte contre les drogues et conduites addictives telle que définie dans le plan national de mobilisation contre les addictions 2018-2022. Ils s’élèvent à 11,37  M€ en AE et CP et sont répartis entre les actions menées aux niveaux central (international et national) et territorial.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 81 -->
 
 ##### 1° Au niveau central (2,8 M€ en AE et CP)
 
@@ -2903,7 +2831,6 @@ L’action de la MILDECA s’inscrit dans cette dynamique d’amplification de l
 Le fonds de concours est alimenté par les sommes et par le produit de la vente des biens mobiliers et immobiliers définitivement confisqués par l’autorité judiciaire en matière de trafic de stupéfiants.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 Les crédits perçus tout au long d’une année par le fonds sont ouverts l’année suivante sur le budget opérationnel de programme de la MILDECA, par voie d’arrêté de report du ministre chargé du budget. Ils sont ensuite répartis entre unités opérationnelles ministérielles selon une clef actée en réunion interministérielle en 2007  : 35 % pour la police, 25 % pour la gendarmerie, 20 % pour le ministère de la justice, 10 % pour la direction générale des douanes et droits indirects (DGDDI). 10 % des crédits sont réservés pour financer des actions de prévention pilotées par la MILDECA.
 
@@ -2947,7 +2874,6 @@ Les missions de la direction interministérielle du numérique (DINUM) consisten
 Ces missions appellent une grande variété de métiers et de formats d’action : la DINUM opère le réseau d’échanges de données et de communications électroniques (réseau interministériel de l’État – RIE), veille à la qualité, à la sécurité et à la maîtrise des coûts des grands socles informatiques (cloud, bases de données, infrastructures profondes). Elle autorise le lancement des nouveaux grands projets informatiques et prévient leurs dérives. Elle soutient la diffusion dans l’administration de la culture et des méthodes numériques (utilisations des données, recours aux méthodes agiles), la coopération avec la société civile et les écosystèmes innovants (open data, GOV TECH). Elle collabore avec les services compétents en matière d’achat, de gestion des ressources humaines, de travail législatif ou de négociations internationales pour ce qui concerne le numérique ou les systèmes d’information.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 83 -->
 
 <!-- tableau id=p083-t177 pages=83 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2995,7 +2921,6 @@ Cette mission consiste à labelliser des solutions et des outils numériques de 
 Cette mission consiste à poursuivre le développement de FranceConnect pour les particuliers (en permettant notamment de donner procuration d’identification à un tiers afin qu’il puisse réaliser des démarches en ligne pour son compte), à décliner FranceConnect pour les agents publics (AgentConnect) et les Entreprises (ProConnect), et à aider la mission interministérielle, portée par le ministère de l’intérieur, de développement d’offres d’identification numérique très sécurisées.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ###### Gérer et maîtriser le cycle de vie de la donnée (mission DATA)
 
@@ -3040,7 +2965,6 @@ Le département « Performance des services numériques » définit les orient
 - développement de l’administration numérique avec et pour l’usager en améliorant et simplifiant ses relations avec l’administration et en favorisant le partage de bonnes pratiques ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 85 -->
 
 - contribution aux politiques d’inclusion numérique et notamment pilotage de la mise en accessibilité des services en ligne pour les usagers en situation de handicap ;
 
@@ -3085,7 +3009,6 @@ L’écart de la ressource entre AE et CP correspond aux restes à payer résult
 Les crédits d’investissement de la DINUM sur le programme 129 pour l’année 2023, s’élèvent à 7  M€ en AE et 3,3 M€ en CP. Ces crédits correspondent aux dépenses liées à la mise en place de la nouvelle plateforme d’accès à internet du réseau interministériel de l’État ainsi que la sécurisation de cette plateforme.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 ##### FONDS DE CONCOURS
 
@@ -3096,7 +3019,6 @@ La DINUM dispose de deux fonds de concours actifs sur le programme 129. Aucun ra
 - le fonds de concours n° 1-2-00523 dont les versements sont faits par le FIPHFP (Fonds pour l’insertion des personnes handicapées dans la fonction publique). Un rattachement est attendu d’ici la fin de l’année 2022, à hauteur de 0,3 M€ en AE et CP, à titre de solde de la convention « Accessibilité numérique ». Une partie de ces crédits sera reportée sur 2023.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Coordination du travail gouvernemental Programme n° 129 87 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3136,7 +3058,6 @@ La DINUM dispose de deux fonds de concours actifs sur le programme 129. Aucun ra
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Coordination du travail gouvernemental Programme n° 129 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p088-t140 pages=88 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3182,7 +3103,6 @@ Il est prévu 16 ETPT rémunérés par d’autres programmes (dont 10 ETPT ren
 Un emploi actuellement mis à disposition est intégré au plafond de l’opérateur (finalisation de la reprise des missions de l’observatoire des jeux – transfert de 1 ETPT depuis le programme 124). Le PLF 2023 prévoit également la création d’un ETP sous plafond (ainsi que la masse salariale correspondante) afin de régulariser l’emploi du directeur, mis à disposition sans remboursement jusqu’en juillet 2023. Cette création permettra de conserver en parallèle un emploi de chargé d’études, confortant la capacité d’observation territoriale de l’Observatoire. Le plafond d’emplois s’élèvera en 2023 à 30 ETPT (28 ETPT en 2022).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Coordination du travail gouvernemental Opérateurs Programme n° 129 89 -->
 
 ## Opérateurs
 
@@ -3221,7 +3141,6 @@ Il s’agit de l’ensemble des dossiers traités par la grande chancellerie dan
 La gestion des dossiers de nominations et de promotions, réalisée postérieurement à la publication des décrets a concerné 11 556 dossiers du fait du report, en raison de la crise sanitaire, des cérémonies de remise initialement prévues en 2020.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2023 -->
 
 Les orientations prises par le Président de la République relatives aux ordres nationaux doivent permettre de veiller :
 
@@ -3270,7 +3189,6 @@ D’autre part, l’institution poursuit ses projets relatifs à ses missions pr
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Coordination du travail gouvernemental Opérateurs Programme n° 129 91 -->
 
 Le PLF pour 2023 prévoit une augmentation de crédits par rapport à 2022 de 1,1 M€ dont 0,1 M€ pour le financement de deux nouveaux emplois : 0,5 M€ pour la programmation immobilière et le solde pour absorber les hausses de l’inflation et de la masse salariale.
 
@@ -3305,7 +3223,6 @@ En 2023, la programmation immobilière de la GCLH prévoit une dépense de 5,4 
 La subvention pour charges d’investissement constitue en effet une ressource minimale pour assurer l’entretien courant et le maintien aux normes de ce patrimoine immobilier. Elle permet également, d’une part d’acquérir divers mobiliers et matériels à immobiliser, indispensables au fonctionnement de l’Ordre et d’autre part de poursuivre la mise en œuvre des évolutions technologiques y compris pour le projet « Mémoire de l’honneur ».
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2023 -->
 
 Pour mémoire, il convient de rappeler que l’ensemble des bâtiments est propriété de l’Ordre de la Légion d’honneur, personne morale de droit public sui generis, à savoir :
 
@@ -3332,7 +3249,6 @@ La grande chancellerie, qui dispose d’un bureau des bâtiments, des jardins et
 - suppose que la politique active de mécénat mise en place par l’ordre de la Légion d’honneur, qui est entrée depuis 2022 dans une semi-professionnalisation, permettra de compléter la subvention pour charges d’investissement. Depuis 2012, les grands chanceliers ont obtenu de divers mécènes le versement de dons de près de 14 M€. Depuis, l’arrivée en septembre 2016, du général d’armée Benoît Puga en qualité de grand chancelier, ce sont en moyenne 1,5 M€ par an de mécénats qui sont versés à l’institution sans parler parfois de mécénats de compétence.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Coordination du travail gouvernemental Opérateurs Programme n° 129 93 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3377,7 +3293,6 @@ La direction de l’IHEDN poursuit en 2022 la mise en œuvre de son plan straté
 - améliorer le modèle économique de l’Institut dans un cadre budgétaire contraint.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2023 -->
 
 ##### Perspectives 2023
 
@@ -3418,7 +3333,6 @@ En 2023, l’IHEDN consolidera le modèle de sa nouvelle offre de formation asso
 Le SGDSN, en sa qualité de tutelle de l’IHEDN, pourvoit aux besoins de fonctionnement de l’Institut par l’octroi d’une subvention pour charges de service public (SCSP) de 7,86 M€, en hausse par rapport à 2022 pour garantir l’équilibre du modèle économique de l’opérateur, le solde étant couvert par l’emploi de ses ressources propres constituées essentiellement par les droits d’inscription des auditeurs.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Coordination du travail gouvernemental Opérateurs Programme n° 129 95 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3454,7 +3368,6 @@ L’assemblée générale du GIP se réunit au moins deux fois par an. La Mildec
 Le PLF 2023 prévoit l’intégration sous plafond du second emploi prévu dans le cadre du transfert des missions de l’Observatoire des jeux. L’OFDT doit également bénéficier de crédits d’études et d’une création d’emploi pour renforcer l’observation territoriale.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Coordination du travail gouvernemental Programme n° 129 Opérateurs PLF 2023 -->
 
 <!-- tableau id=p096-t178 pages=96 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3495,7 +3408,6 @@ L’Observatoire français des drogues et tendances addictives (OFDT) bénéfici
 L’intégration sous plafond de l’emploi actuellement mis à disposition est prévu en 2023 (finalisation de la reprise des missions de l’observatoire des jeux – transfert d’1 ETPT depuis le programme 124). Le PLF 2023 prévoit également la création d’un ETP sous plafond (ainsi que la masse salariale correspondante) afin de régulariser l’emploi du directeur, mis à disposition sans remboursement jusqu’en juillet 2023. Cette création permettra de conserver en parallèle un emploi de chargé d’études, confortant la capacité d’observation territoriale de l’Observatoire.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Coordination du travail gouvernemental Opérateurs Programme n° 129 97 -->
 
 L’OFDT comprendra 37 ETPT en 2023 :
 
@@ -3524,7 +3436,6 @@ L’OFDT comprendra 37 ETPT en 2023 :
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Protection des droits et libertés Programme n° 308 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3557,7 +3468,6 @@ La mutualisation des fonctions support entre les différentes autorités indépe
 Par ailleurs, conformément à la circulaire du 19 avril 2022 du ministre délégué chargé des comptes publics relative à la préparation des volets « performance » des projets annuels de performance du projet de loi de finances pour 2023, trois indicateurs dits « transversaux » de l’objectif « Optimiser la gestion des fonctions support » sont supprimés : l’indicateur d’efficience bureautique, l’indicateur d’efficience de la gestion des ressources humaines et l’indicateur de respect de l’obligation d’emploi des personnes handicapées tandis que l’indicateur « Efficience de la gestion immobilière » est conservé.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Protection des droits et libertés Programme n° 308 101 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3584,7 +3494,6 @@ Par ailleurs, conformément à la circulaire du 19 avril 2022 du ministre délé
 ##### INDICATEUR 3.1 : Efficience de la gestion immobilière
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3613,7 +3522,6 @@ Les saisines sur un programme et celles relatives à des problèmes de réceptio
 Dans le cadre de la réponse graduée, l’Arcom reçoit quotidiennement des saisines de quatre ayants droit : l’Association de lutte contre le piratage audiovisuel (ALPA), la Société des auteurs, compositeurs et éditeurs de musique (Sacem), la Société civile des producteurs phonographiques (SCPP) et la Société civile des producteurs de phonogrammes en France (SPPF). Ces saisines sont adressées directement par les ayants droit via une interconnexion sécurisée.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 103 -->
 
 ##### Commission d’accès aux documents administratifs (CADA)
 
@@ -3648,7 +3556,6 @@ Cet indicateur vise à mesurer le nombre de déclarations de responsables public
 Il est rappelé que, selon la complexité de chaque dossier, il existe un délai incompressible en deçà duquel la qualité de l’instruction peut être remise en cause.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### Commission nationale de l’informatique et des libertés (CNIL)
 
@@ -3675,7 +3582,6 @@ L’indicateur retenu s’attache à mesurer la performance de la CNCTR à l’�
 Cet indicateur vise à mesurer la capacité de la Haute Autorité à se prononcer sur les demandes d’avis de reconversion professionnelle dans des délais satisfaisants, en deçà du délai légal de deux mois. Le calcul de l’indicateur se base sur le délai de traitement des avis rendus au titre de l’article 23 de la loi du 11 octobre 2013 et de l’article 25 octies de la loi du 13 juillet 1983, partant de la date de la saisine à la date de la notification de l’avis.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 105 -->
 
 ##### Comité consultatif national d’éthique pour les sciences de la vie et de la santé (CCNE)
 
@@ -3704,7 +3610,6 @@ Le CGLPL a choisi de rendre compte du nombre de lieux de privation de liberté
 Dans la modalité précédente de calcul, chaque lieu visité compte pour une unité quel que soit sa taille, le nombre de personnes hébergées ou le volume des moyens à mobiliser pour l’institution afin de la contrôler. Cet indicateur, ainsi comptabilisé, constituait un indicateur quantitatif d’activité dénué de toute recherche d’efficience. La réalisation de nombreuses missions rapides dans les lieux de privation de liberté de toute petite taille (locaux de garde vue en milieu rural notamment) et ne présentant aucun enjeu réel du point de vue des droits fondamentaux permettait de le réaliser, au détriment toutefois de l’utilité de contrôles réguliers et très cursifs dans des lieux qui le justifient, en raison de situations conjoncturelles ou structurelles.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Redéfinir cet indicateur est apparu nécessaire, à compter de 2022, en pondérant le poids relatif de chaque lieu de privation de liberté en fonction de sa taille réelle et du nombre de personnes privées de liberté traitées  : les lieux de garde à vue sont pondérés en dessous d’une unité, les grosses structures voient leur poids relatif augmenter en fonction du nombre des personnes privées de liberté accueillies.
 
@@ -3737,7 +3642,6 @@ Cet indicateur est destiné à mesurer dans quelle proportion les propositions d
 Lorsqu’un responsable de traitement de données à caractère personnel ne respecte pas ses obligations, la présidente de la CNIL a le pouvoir de le mettre en demeure de faire cesser le manquement constaté dans un délai déterminé.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 107 -->
 
 Le sous-indicateur CNIL 1.6 précise le niveau de suivi, par les responsables de traitements de données à caractère personnel, des mises en demeure qui leur sont adressées, sous le contrôle du service des sanctions de la Commission.
 
@@ -3796,7 +3700,6 @@ Numérateur : nombre de dossiers enregistrés par an (comprend les dossiers ins
 Dénominateur : nombre d’ ETPT « rédacteurs » consommé.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Sous-indicateur Nombre de dossiers sortants par an/ nombre d’ ETP d’agents traitants
 
@@ -3841,7 +3744,6 @@ Sur le 1er semestre 2022, les thématiques qui ont suscité le plus d’alertes 
 L’Arcom, qui s’est engagée à répondre aux besoins d’information des téléspectateurs et des auditeurs, continue d’améliorer l’accessibilité et l’efficacité de ses procédures de recueil et de traitement des alertes grâce notamment au travail éditorial effectué sur le site internet et les réseaux sociaux. Elle a notamment lancé en 2022 un assistant conversationnel sur les réseaux sociaux et sur son site arcom.fr pour mieux orienter les saisines.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 109 -->
 
 La réponse graduée, quant à elle, permet de lutter contre les pratiques illicites en pair à pair. Si, en 2010, plus de 8 millions d’internautes utilisaient le pair à pair à des fins délictueuses, les efforts de l’Hadopi pour mettre fin à ces pratiques ont permis de faire diminuer celles-ci d’environ 60 % en dix ans : en 2020, environ 3,5 millions d’internautes avaient encore recours au pair à pair dans le cadre de pratiques illicites.
 
@@ -3880,7 +3782,6 @@ Le service des relations avec les publics (SRP) est le « front office » mult
 Le service assure également le standard, le renseignement administratif et l’enregistrement des courriers pour l’ensemble des services de la CNIL.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 En 2021, le SRP a traité près de 18.000 requêtes (cf. RAP 2021). Ces chiffres confirment la sollicitation massive du service des relations avec les publics, service polyvalent à effectif maîtrisé, sur des thématiques de plus en plus complexes, et ne devraient pas décliner.
 
@@ -3913,7 +3814,6 @@ En 2023, aucune élection n’étant prévue à ce jour, la Haute Autorité cont
 A ce jour, les seules élections prévues en 2024 sont les élections des représentants français au Parlement européen. La Haute Autorité s’attachera à examiner les déclarations des représentants entrants et sortants et les déclarations de responsables publics considérés comme prioritaires par le plan de contrôle. La cible (3 400) correspond à la fourchette haute de l’objectif de contrôle des déclarations des responsables publics que la Haute autorité se fixe à compter de 2023 (entre 3 200 et 3 400).
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 111 -->
 
 #### INDICATEUR
 
@@ -3964,7 +3864,6 @@ Sous-indicateur Délai moyen de traitement des saisines reçues par les services
 Sources des données :  les données sont issues de l’application métier utilisée par les services gestionnaires des plaintes.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Modalités de calcul :  les résultats, exprimés en jours calendaires, sont obtenus à partir du quotient suivant :
 
@@ -4019,7 +3918,6 @@ Sous-indicateur : « Délai moyen de notification des mesures de blocage de si
 Sources des données : les données sont fournies par la direction de la création de l’Arcom
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 113 -->
 
 Modalités de calcul : les résultats (estimation) sont obtenus à partir du quotient suivant :
 
@@ -4068,7 +3966,6 @@ Ce résultat est le fruit des efforts engagés ces dernières années. Les axes 
 - la mise en œuvre d’une pratique définie au niveau européen de mise en état des plaintes avant transmission à l’autorité cheffe de file permettant de régler de façon plus fluide certains dossiers et retours d’expérience vers la Commission européenne pour l’amélioration de l’outil informatique de coopération entre autorités de contrôle.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 La cible 2023 relative au délai moyen de traitement des saisines est stabilisée à 180 jours pour tenir compte de l’apurement progressif des dossiers plus anciens (dont la clôture impacte le délai moyen de traitement). Les axes de travail présentés ci-dessus permettent toutefois de confirmer l’ambition de réduction des délais de gestion des plaintes reçues par la CNIL avec une cible fixée à 80 jours calendaires en 2024 puis à 70 en 2025 pour le délai de 1 er traitement, et une cible fixée à 160 jours calendaires en 2024 puis à 140 en 2025 pour le délai de traitement complet d’une plainte.
 
@@ -4097,7 +3994,6 @@ Cette moyenne masque évidemment des disparités. Si beaucoup de dossiers ne pos
 S’agissant de l’année 2022, la Haute Autorité relève que le nombre de saisines pour reconversion professionnelle enregistrées à la mi-juillet 2022 excède déjà le nombre total de saisines enregistrées sur l’ensemble de l’année 2021 – ce constat est également vrai, et même plus marqué, pour les saisines préalables à la nomination à certains emplois publics. L’actualité électorale et politique a en effet engendré un surcroît d’activité très important (contrôles préalables à la nomination des collaborateurs du Président de République et des membres des cabinets ministériels à traiter en 15 jours ; contrôle de la reconversion professionnelle dans le secteur privé des anciens membres du Gouvernement, de leurs collaborateurs et des collaborateurs du Président de la République). Dès lors, un allongement du délai de traitement sera constaté à la fin de l’année 2022 et la cible de 40 jours, bien qu’elle soit pour le moment respectée, pourrait être légèrement dépassée.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 115 -->
 
 Enfin, le surcroît de travail de l’année 2022 se reportera vraisemblablement pour partie sur le début de l’année 2023. En outre, le premier semestre de l’année 2022 a confirmé la raréfaction des saisines irrecevables et erronées, du fait d’une meilleure appropriation du dispositif par les administrations. Une telle tendance ne fera que se renforcer dans les prochaines années. Ces saisines pouvant être traitées très rapidement, leur raréfaction fait mécaniquement augmenter le délai moyen de traitement. Dans ce contexte, maintenir la cible à 40 jours pour l’année 2023 et les années suivantes constitue un objectif ambitieux.
 
@@ -4126,7 +4022,6 @@ Le nouveau dispositif de lutte contre le piratage sportif, introduit par les dis
 Le nombre de saisines devrait progresser dans les prochaines années, avec la mise en place d’outils d’automatisation du processus, tant au stade de la transmission des saisines entre les titulaires de droits et l’Arcom d’une part, que de la communication par l’Arcom aux FAI des noms de domaine à bloquer d’autre part.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Pour ce qui concerne le dispositif de lutte contre les sites miroirs, nouvellement prévu aux articles L. 331-27 et suivants du code de la propriété intellectuelle (CPI), les premières saisines des titulaires de droit devraient intervenir dans le courant du dernier trimestre 2022. Le cadre législatif de ce dispositif différant de celui prévu pour la lutte contre le piratage sportif, l’instruction des saisines pourrait impliquer, dans un premier temps, des opérations de constatations plus longues, étant précisé qu’une décision du collège plénier demeure nécessaire pour notifier les demandes de blocage des sites miroirs identifiés, là où la décision d’un membre du collège de l’Arcom, sur délégation du président, est suffisante dans le cadre du dispositif de lutte contre le piratage sportif. C’est la raison pour laquelle le délai moyen de notification des mesures de blocage des sites diffusant illicitement des manifestations et compétitions sportives ou des sites miroirs est fixé, de façon prévisionnelle, à 10 jours sur l’ensemble de la période 2022-2025.
 
@@ -4171,7 +4066,6 @@ Sources de données   :
 Les données sont fournies par les services administratifs du contrôleur général des lieux de privation de liberté (CGLPL).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 117 -->
 
 Modalités de calcu l :
 
@@ -4212,7 +4106,6 @@ La CNCTR rappelle que le rythme des contrôles a posteriori avait été ralenti 
 La relative amélioration de la situation sanitaire en 2021 a permis à la CNCTR de conduire un nombre de contrôles sur pièces et sur place comparable à celui atteint au cours des années antérieures à la pandémie de Covid -19. Alors que les déplacements dans les locaux des services de renseignement ont été en partie suspendus durant la troisième période de confinement, ils ont été menés à un rythme soutenu lorsque les conditions sanitaires le permettaient. Ainsi, 117 contrôles sur pièces et sur place ont été réalisés en 2021, contre 76 en 2020. Ce chiffre est, en outre, supérieur à la centaine de contrôles comptabilisés en 2018 et 2019 et proche des 120 mis en œuvre en 2017.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Les contrôles sur pièces et sur place constituent la méthode privilégiée par la CNCTR. Elle offre en effet l’occasion de mener un dialogue utile et efficace avec les services et garantit à la commission une bonne connaissance du fonctionnement et des difficultés rencontrées par chaque service. Elle se heurte néanmoins à la progression continue du nombre de techniques mises en œuvre et à leur degré de complexité croissant alors que les moyens matériels et humains de la CNCTR sont restés stables depuis 2015. En outre, les formats actuels dans lesquels sont menés les contrôles sur place et sur pièces ne permettent pas à la commission de bénéficier de toute la réactivité exigée par certains dossiers. Il apparaît aujourd’hui nécessaire que les contrôles sur pièces et sur place soient doublés d’un renforcement des possibilités de contrôle à distance de la commission.
 
@@ -4229,7 +4122,6 @@ Afin de rendre davantage compte du contenu des demandes adressées à la CNIL et
 Les objectifs cibles sont relevés à 5 000 vérifications conduites en 2024, puis 5 500 en 2025. Ces prévisions tiennent compte, d’une part, de la croissance constatée du nombre de demandes adressées à la CNIL depuis 2021, tendance qui devrait se confirmer avec l’ouverture aux usagers, fin 2022, d’un téléservice dédié à l’exercice des droits indirects. D’autre part, l’amélioration des procédures et outils numériques proposés aux agents en charge de l’instruction des demandes, inscrite au Schéma directeur des systèmes d’information de la CNIL, devrait permettre de conduire plus de vérifications à effectif maîtrisé.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 119 -->
 
 #### INDICATEUR
 
@@ -4286,7 +4178,6 @@ Au 1er août 2022, 52 % des rapports de visites des 124 missions de contrôle m
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -4329,7 +4220,6 @@ Lorsqu’un organisme ne respecte pas les obligations prévues par le règlemen
 Comme évoqué dans le cadre du RAP 2021, de telles procédures précontentieuses (réservées aux cas les plus graves) ont démontré leur efficacité et leur pertinence.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 121 -->
 
 En complément, la formation restreinte de la CNIL (chargée de prononcer les sanctions) dispose d’un pouvoir d’injonction, notamment sous astreinte, afin d’obtenir une mise en conformité. Ce type de procédures, nouvellement intégrées dans le périmètre du présent indicateur dans un souci de transparence, a démontré son efficacité ces dernières années.
 
@@ -4354,7 +4244,6 @@ La CNCDH, créée en 1947 et refondée par la loi n° 2007-292 du 5 mars 2007, 
 Créée par la loi du 25 octobre 2021, l’Autorité de régulation de la communication audiovisuelle et numérique (Arcom) succède au Conseil supérieur de l’audiovisuel (CSA) et à la Haute Autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI), dont elle reprend les missions en garantissant la liberté de communication audiovisuelle en France et la protection des œuvres et des droits d’auteur. La loi du 30 septembre 1986, modifiée à de nombreuses reprises, lui confie de larges responsabilités, parmi lesquelles : la protection des mineurs et des consommateurs, l’organisation des campagnes électorales à la radio et à la télévision, l’attribution des fréquences aux opérateurs, ainsi que le fait de veiller au respect de l’expression pluraliste des courants d’opinion, de la dignité de la personne humaine et à la rigueur dans le traitement de l’information. De plus, l’Autorité est désormais chargée de contrôler le respect par les plateformes en ligne, telles que les réseaux sociaux ou les plateformes de partage de vidéos, de leurs obligations en matière de lutte contre les contenus haineux et la manipulation de l’information. Elle a également pour missions de lutter contre le piratage des œuvres et de promouvoir l’offre légale ; de veiller à l’accessibilité des programmes de la télévision aux personnes souffrant d’un handicap auditif ou visuel  ; de veiller à la représentation de la diversité de la société française dans les médias ; de contribuer aux actions en faveur de la protection de la santé ; de « veiller à la défense et à l’illustration de la langue et de la culture françaises » sur les antennes, etc.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Pour toutes ces missions, l’Autorité procède régulièrement à la publication d’avis, de rapports et d’études, et formule chaque année des propositions d’évolution de la législation et de la réglementation du secteur de l’audiovisuel. En intervenant publiquement par la voix de ses représentants lors d’événements nationaux et internationaux, elle contribue à la visibilité des grands enjeux liés au secteur de l’audiovisuel et à l’animation du débat public sur ces thèmes.
 
@@ -4398,7 +4287,6 @@ Modalités de calcul :  les résultats, exprimés en jours calendaires, sont obt
 Commission nationale consultative des droits de l’homme (CNCDH)
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 123 -->
 
 Sources des données  : les données sont fournies par le secrétariat général de la CNCDH. Sur le plan national, la contribution de la CNCDH revêt les formes suivantes :
 
@@ -4447,7 +4335,6 @@ CNCDH
 Comme annoncé l’an passé, 2022 est une année de transition pour la Commission. Le mandat des membres des collèges de l’institution a pris fin en avril 2022. Or dans le contexte électoral du premier semestre 2022, la Commission vit une période d’inter-mandature de plusieurs mois, période pendant laquelle, en l’absence de membres, il est impossible d’adopter des avis qui ne sont adoptés qu’en assemblée plénière. Toutefois, le Secrétariat général assure la continuité des mandats nationaux et des saisines au plan international. L’arrêté de nomination ne sera probablement pas publié avant la fin septembre, voire le début octobre 2022. Le dernier trimestre de l’année 2022 sera par conséquence consacré à l’installation de la nouvelle mandature et à l’élaboration d’une nouvelle stratégie sous l’impulsion des nouveaux membres.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Néanmoins, en cette période d’inter-mandature, la CNCDH continue de répondre aux saisines du Gouvernement et du Parlement, grâce au travail des agents du Secrétariat général et de l’implication, à la demande, des futurs nouveaux membres de l’institution.
 
@@ -4472,7 +4359,6 @@ A partir de 2023, la prévision estimée est plus élevée afin d’intégrer le
 Cet objectif permet d’apprécier la performance dans le domaine de l’efficience de gestion, des autorités  administratives indépendantes du programme qui assurent leur propre soutien.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Protection des droits et libertés Programme n° 308 125 -->
 
 Conformément à la circulaire du 19 avril 2022 de la direction du Budget, les trois indicateurs relatifs aux fonctions support sont désormais supprimés : efficience bureautique, efficience de la gestion des ressources humaines, respect de l’obligation d’emploi des personnes handicapées.
 
@@ -4528,7 +4414,6 @@ Prévu par la loi n° 2021-1382 du 25 octobre 2021 relative à la régulation e
 L’année 2022 est donc principalement marquée par les dépenses exceptionnelles nécessaires au regroupement de l’ensemble des agents de l’Arcom (ex-CSA et ex-Hadopi) sur le site de la tour Mirabeau.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 Objectifs et indicateurs de performance PLF 2023 -->
 
 Ces opérations de réaménagement se poursuivront en 2023 avec des dépenses supplémentaires liées aux opérations d’archivage et à l’achat de mobilier (aménagement des espaces communs). Par ailleurs, dès 2023 et conformément au code du travail, l’Arcom effectuera une évaluation des risques résultant de l’exposition aux rayonnements optiques artificiels de type lumière bleue et à des champs électromagnétiques.
 
@@ -4541,7 +4426,6 @@ Sous-indicateur : « ratio SUN / postes de travail »
 Le sous indicateur n° 2 est en diminution par rapport à la réalisation 2021 et à la prévision du PAP 2022. Le regroupement de l’ensemble des agents de l’Arcom sur le site de la Tour Mirabeau, sans prise à bail supplémentaire, permet d’obtenir un ratio de 12 m² par poste de travail, contre 14 m² les années précédentes.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 127 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4598,7 +4482,6 @@ Le sous indicateur n° 2 est en diminution par rapport à la réalisation 2021 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p128-t226 pages=128 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4660,10 +4543,8 @@ Le sous indicateur n° 2 est en diminution par rapport à la réalisation 2021 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Protection des droits et libertés Programme n° 308 129 -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -4686,7 +4567,6 @@ Le sous indicateur n° 2 est en diminution par rapport à la réalisation 2021 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -4727,7 +4607,6 @@ Le plafond d’emplois du programme 308 « Protection des droits et libertés 
 - et de l’extension en année pleine sur 2023 du schéma d’emplois de 2022 (+7 ETPT).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4774,7 +4653,6 @@ En outre, l’ARCOM bénéficie de 15 emplois supplémentaires, qui n’apparais
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p134-t128 pages=134 -->
 - **Unité** : (en ETP)
@@ -4804,7 +4682,6 @@ Tous les agents du programme sont affectés en administration centrale.
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 135 -->
 
 <!-- tableau id=p135-t538 pages=135 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -4825,7 +4702,6 @@ Par ailleurs, l’administration d’accueil supporte un coût hors titre 2 esti
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance ».
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4887,7 +4763,6 @@ La répartition des cotisations au CAS « Pensions » des actions du programme
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 137 -->
 
 La prévision d’exécution 2022 hors compte d’affectation spéciale (CAS) « Pensions » s’élève à 49,16 M€.
 
@@ -4924,7 +4799,6 @@ Les autres variations (1,56 M€) sont principalement constituées des prestati
 Les coûts d’entrée supérieurs aux coûts de sortie des contractuels résultent de la haute qualification des contractuels entrants qui sont également de plus en plus expérimentés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p138-t136 pages=138 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4955,7 +4829,6 @@ L’enveloppe prévue pour les mesures catégorielles permettra le financement d
 Le montant global de l’action sociale relative au programme 308 s’élève à 0,52  M€ et est composé majoritairement des dépenses concernant la restauration collective pour un montant de 0,36 M€ pour 605 agents.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 139 -->
 
 ### Dépenses pluriannuelles
 
@@ -4993,7 +4866,6 @@ Totaux 68 348 854 2 738 839 0 0
 La prévision des engagements non couverts par des paiements au 31 décembre 2022 est de 3,2  M€. Ces engagements non couverts sont issus de l’exercice 2021. Les paiements sont répartis sur les exercices 2023 et 2024. Ils correspondent aux restes à payer des autorités du programme (bail du CGLPL, notamment).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -5019,7 +4891,6 @@ En complément de sa mission de régulateur de la protection des données person
 La régulation des données personnelles portée par la CNIL se veut donc équilibrée dans son architecture, reposant sur deux piliers d’importance égale : en amont, l’accompagnement des opérateurs avec le développement d’instruments de sécurité juridique, d’actions et d’outils sectoriels d’accompagnement (packs de conformité, certification, codes de conduite, référentiels, service dédié à l’accompagnement des délégués à la protection des données) ; en aval, le contrôle de la mise en œuvre des traitements et la répression des manquements, à travers la chaîne de gestion des plaintes, les enquêtes et enfin les sanctions.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 141 -->
 
 Concernant l’activité liée aux professionnels, qui s’approprient peu à peu les nouveaux mécanismes du RGPD, les exercices 2021 et 2022 sont marqués chacun par la réception et le traitement de plus de 5 000 notifications de violation de données en France, qui permettent à la CNIL d’orienter au mieux son action de conseil ainsi que son action répressive et, finalement, de jouer son rôle dans l’écosystème de la cybersécurité. Pour répondre aux enjeux numériques de la vie quotidienne des Français, la CNIL a enrichi son offre éditoriale (recommandations, fiches, vidéos etc.) et a créé de nouveaux outils pratiques pour aider les particuliers à maîtriser leurs données personnelles et exercer leurs droits.
 
@@ -5050,7 +4921,6 @@ L’activité de la CNIL reste marquée par la continuité de la mise en applica
 Dans ce cadre, la CNIL bénéficie en 2023 de 0,1 M€ supplémentaire en AE et CP pour poursuivre sa montée en puissance.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5085,7 +4955,6 @@ Les dépenses d’action sociale intègrent principalement la restauration colle
 Une enveloppe budgétaire est prévue pour financer sur le site Ségur/Fontenoy le recours aux services mutualisés des Services du Premier ministre, avec lesquels plusieurs conventions de service ont été signées (0,2  M€).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 143 -->
 
 L’externalisation partielle du traitement de certaines plaintes simples, au moyen d’un marché de prestation initié en 2022, sera poursuivie et développée en 2023, pour faire face à l’accroissement constant du nombre de plaintes reçues.
 
@@ -5129,7 +4998,6 @@ L’Arcom a repris l’ensemble des missions précédemment exercées par le CSA
 - assurer la régulation et la veille dans le domaine des mesures techniques de protection et d’identification des œuvres et des objets protégés par un droit d’auteur ou un droit voisin.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 A ces missions se sont récemment ajoutées, d’une part, la régulation systémique des plateformes numériques de partage de contenus, et, d’autre part, la mise en œuvre de nouveaux moyens de lutte contre le piratage en ligne et à protéger l’accès du public aux œuvres cinématographiques et audiovisuelles, avec notamment :
 
@@ -5162,7 +5030,6 @@ En outre, le Parlement européen et le Conseil des ministres de l’Union europ�
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 145 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -5191,7 +5058,6 @@ L’investissement informatique se traduit par une hausse du niveau de dépenses
 S’agissant du reste des dépenses de fonctionnement, l’Arcom opère un regroupement de l’ensemble de ses agents (ex-CSA et ex-Hadopi) sur le site de la tour Mirabeau (Paris 15e) sans prise à bail supplémentaire. L’économie générée par l’arrêt du bail des locaux de la rue du Texel où était implantée la Hadopi (environ 0,9 M€ en tenant compte des contrats de maintenance, d’accueil et de surveillance du site), permettra de couvrir les coûts supplémentaires de fonctionnement informatique susmentionnés, les nouveaux marchés publics (par exemple d’études) nécessaires à la mise en œuvre des nouvelles missions, ainsi que les actualisations annuelles des dépenses afférentes à l’ensemble des marchés publics existants, qui devraient être plus importantes que ces dernières années en raison de la hausse de l’inflation.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 #### ACTION (4,4 %)
 
@@ -5217,7 +5083,6 @@ Le contrôle s’effectue sur la base de missions dont la longueur et l’effect
 En parallèle, le CGLPL traite environ 3 200 courriers environ par an, la plupart émanant de détenus ou de leurs familles. Cette tâche est accomplie par 7 contrôleurs permanents, sous le pilotage de la directrice des affaires juridiques et de son adjointe.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 147 -->
 
 <!-- tableau id=p147-t156 pages=147 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5265,7 +5130,6 @@ La Commission d’accès aux documents administratifs (CADA) créée par la loi 
 - elle émet des avis sur le caractère communicable de documents administratifs ou de documents d’archives publiques dont la communication a été refusée par l’autorité administrative qui les détient, ou, en cas de litige, sur les modalités d’accès, ou encore en matière de réutilisation d’informations publiques. Dans ces domaines de compétences, la saisine de la CADA est un préalable obligatoire à l’exercice de tout recours contentieux ;
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 - elle rend des conseils aux administrations qui la consultent sur le droit d’accès ou le droit de réutilisation ;
 
@@ -5296,7 +5160,6 @@ La loi n° 2021-1017 du 2 août 2021 relative à la bioéthique contient plusie
 Le nombre des membres du Comité passe de 39 à 45, en sus de son Président, avec six représentants d’associations de personnes malades et d’usagers du système de santé, d’associations de personnes handicapées, d’associations familiales et d’associations œuvrant dans le domaine de la protection des droits des personnes.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 149 -->
 
 Comme dans les précédentes lois de bioéthique, la clause de réexamen périodique de la loi dans un délai de sept ans est renouvelée.
 
@@ -5337,7 +5200,6 @@ La CNCDH est également rapporteur national indépendant :
 Depuis 1988, elle décerne chaque année le « Prix des droits de l’Homme de la République française – Liberté – Égalité – Fraternité ».
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p150-t156 pages=150 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5382,7 +5244,6 @@ Ces crédits tiennent compte de :
 De plus, le CCNE célèbrera son 40e anniversaire en 2023. À cette occasion, il est prévu la publication d’un ouvrage et d’un fascicule qui sera traduit en anglais, ainsi que l’organisation de différents évènements sur le territoire.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 151 -->
 
 ##### 3. Commission nationale consultative des droits de l’homme
 
@@ -5412,7 +5273,6 @@ La Défenseure des droits est assistée de quatre adjoints désignés, sur sa pr
 L’institution dispose parallèlement de près de 550 délégués bénévoles répartis sur l’ensemble du territoire national. Ces derniers assurent des permanences d’accueil du public, examinent la recevabilité des demandes reçues et aident les réclamants à résoudre leurs difficultés en traitant directement leur litige ou en les orientant vers les structures compétentes.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 L’institution du Défenseur des droits peut être saisie directement par tout citoyen ou indirectement, par l’intermédiaire d’un député, d’un sénateur, d’un député européen, du président de l’Assemblée nationale ou du Sénat dans le cas de pétitions déposées auprès de l’assemblée concernée, mais aussi du médiateur européen ou d’un homologue étranger. Elle dispose également de la faculté de se saisir d’office.
 
@@ -5441,7 +5301,6 @@ Depuis 2022, l’institution connaît une transformation substantielle de sa mis
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 153 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5479,7 +5338,6 @@ La répartition prévisionnelle des dépenses, pour 2023, se décline ainsi :
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 Créée par les lois du 11 octobre 2013 relatives à la transparence de la vie publique, la Haute Autorité pour la transparence de la vie publique est une autorité administrative indépendante (AAI). La Haute Autorité assure les principales missions suivantes :
 
@@ -5506,7 +5364,6 @@ Les modalités d’organisation et de fonctionnement de la HATVP sont fixées pa
 Outre son président nommé par le Président de la République, le collège de la Haute Autorité est composé de douze membres depuis le 1er février 2020, dont deux membres élus par le Conseil d’État, deux membres élus par la Cour de cassation, deux membres élus par la Cour des comptes, deux membres nommés par le président de l’Assemblée nationale, deux membres nommés par le président du Sénat et deux membres nommés par le Gouvernement.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 155 -->
 
 <!-- tableau id=p155-t156 pages=155 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5554,7 +5411,6 @@ La répartition prévisionnelle des crédits d’investissement intègre une dot
 La loi n° 2015-912 du 24 juillet 2015 relative au renseignement et la loi n° 2015-1556 du 30 novembre 2015 relative à la surveillance des communications électroniques internationales ont instauré un cadre juridique général pour l’activité des services de renseignement, codifié au livre VIII du code de la sécurité intérieure. Le législateur a ainsi fixé les conditions de mise en œuvre des techniques permettant de recueillir du renseignement avec le double objectif de renforcer la protection de la vie privée tout en sécurisant l’action des services.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 Créée par la loi du 24 juillet 2015, la Commission nationale de contrôle des techniques de renseignement (CNCTR) est une autorité administrative indépendante dont la composition, les missions et les règles de fonctionnement sont définies au titre III du livre VIII du code de la sécurité intérieure.
 
@@ -5587,7 +5443,6 @@ La loi du 30 juillet 2021 a ensuite précisé et complété le cadre régissant 
 - elle a précisé les conditions dans lesquelles les services de renseignement peuvent, d’une part, exploiter des renseignements au titre d’une finalité différente de celle qui en a justifié la collecte et, d’autre part, se transmettre des renseignements collectés par la mise en œuvre de techniques. La loi place l’ensemble de ces opérations sous le contrôle a posteriori de la CNCTR. En outre, dans deux cas particuliers, elle subordonne la transmission de renseignements à la délivrance d’une autorisation préalable de la Première ministre après avis de la commission : l’obtention de cette autorisation est ainsi nécessaire lorsqu’un service souhaite transmettre des renseignements à un service partenaire pour une autre finalité que celle qui en avait permis le recueil ou lorsque que les renseignements concernés sont issus de la mise en œuvre d’une technique de renseignement à laquelle le service destinataire n’aurait pu recourir au titre de la finalité qui motive la transmission ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 157 -->
 
 - la loi autorise les services de renseignements du premier cercle et le Groupement interministériel de contrôle à conserver des renseignements pour une durée plus longue que celle normalement applicable, jusqu’à cinq ans et sous le contrôle de la CNCTR, à la seule fin de pouvoir conduire des programmes de recherche en matière de capacités techniques de recueil et d’exploitation. Elle prévoit que les paramètres techniques applicables à chacun de ces programmes doivent être soumis à une autorisation préalable de la Première ministre qu’il ne peut délivrer qu’après avoir consulté l’avis de la commission. Le législateur confie également à la CNCTR la mission de contrôler la conservation, l’utilisation et la destruction des données faisant l’objet de tels programmes ;
 
@@ -5598,7 +5453,6 @@ La loi du 30 juillet 2021 a ensuite précisé et complété le cadre régissant 
 - Enfin, cette loi a modifié certaines dispositions du code de la sécurité intérieure relatives au contrôle préalable de la mise en œuvre de techniques de renseignement pour les mettre en conformité avec les exigences qu’impose le droit de l’Union européenne en la matière, la Cour de justice de l’Union européenne ayant jugé dans un arrêt dit « La Quadrature du Net E.A. » du 6 octobre 2020 que l’accès à des données de connexion par des autorités publiques doit être soumis au contrôle préalable d’une juridiction ou d’une autorité administrative indépendante dotée d’un pouvoir contraignant. La loi prévoit ainsi désormais que lorsque la Première ministre délivre une autorisation de mise en œuvre d’une technique de renseignement après avis défavorable de la CNCTR, le Conseil d’État est immédiatement saisi par la commission et doit statuer dans un délai de vingt-quatre heures. La décision de la Première ministre ne peut être exécutée avant que le Conseil d’État ait statué, sauf en cas d’urgence dûment justifiée et si la Première ministre a ordonné sa mise en œuvre immédiate. Un tel caractère d’urgence ne peut cependant être invoqué lorsqu’est concernée une personne titulaire d’un mandat parlementaire ou exerçant la profession de magistrat, d’avocat ou de journaliste. La loi limite en outre la faculté dont dispose la Première ministre d’invoquer l’urgence pour certaines techniques de renseignement parmi les plus intrusives : ainsi, seules les finalités prévues aux 1° (la défense de l’indépendance nationale, de l’intégrité du territoire et de la défense nationale), 4° (la prévention du terrorisme) et 5a (la prévention des atteintes à la forme républicaine des institutions ) de l’article L. 811-3 du code l’autorisent à invoquer l’urgence pour la mise en œuvre des techniques de sonorisation, de prise d’image et de recueil de données informatiques dans un lieu privé. Lorsque la technique implique la pénétration dans un lieu privé à usage de domicile, seule la prévention du terrorisme lui permet de faire usage de cette faculté.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Protection des droits et libertés Programme n° 308 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p158-t190 pages=158 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5642,7 +5496,6 @@ Les autres dépenses (énergie, entretien des locaux, entretien du véhicule, fo
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Protection des droits et libertés Programme n° 308 159 -->
 
 La Commission du secret de la défense nationale (CSDN), créée par la loi n°  98-567 du 8 juillet 1998, est chargée de donner un avis à l’autorité administrative sur la déclassification et la communication d’informations ayant fait l’objet d’une classification en application des dispositions de l’article L. 413-9 du Code pénal, à l’exclusion des informations dont les règles de classification ne relèvent pas des seules autorités françaises. L’avis de la CSDN est rendu à la suite de la demande motivée d’une juridiction française. Le président de la CSDN exerce en outre certaines compétences particulières dans les perquisitions intervenant dans des locaux abritant des informations protégées au titre du secret de la défense nationale.
 

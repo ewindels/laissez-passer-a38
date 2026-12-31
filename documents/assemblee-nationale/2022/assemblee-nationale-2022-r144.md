@@ -149,7 +149,6 @@ Voir le numéro : 19.
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # AVANT-PROPOS
 
@@ -164,7 +163,6 @@ L’attention du Gouvernement et de cette majorité envers le pouvoir d’achat 
 # Cette situation n’est pas due aux fruits du hasard, mais aux efforts constants de la puissance publique pour limiter l’augmentation des prix, et notamment les prix de l’énergie, tout en soutenant le pouvoir d’achat des ménages les plus modestes.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 Qu’il s’agisse du bouclier tarifaire de l’énergie, de la remise de 18 centimes d’euros par litre de carburant appliquée depuis le 1er avril 2022, de l’indemnité de 100 euros versée à 38 millions de Français pour faire face à l’inflation, de la revalorisation exceptionnelle du chèque-énergie pour 6 millions de nos concitoyens ou encore de la revalorisation du barème kilométrique, c’est un ensemble inédit de mesures de protection du pouvoir d’achat des Français qui a permis de limiter les effets les plus néfastes de la tendance inflationniste mondiale.
 
@@ -177,7 +175,6 @@ L’article 2 apporte également un soutien significatif aux travailleurs indép
 # L’article 3 vise à favoriser la diffusion de l’intéressement, en particulier dans les petites et moyennes entreprises, dans le prolongement des réformes
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 conduites sous le précédent quinquennat. À cette fin, il ouvre l’accès au dispositif simplifié de mise en place d’un régime d’intéressement par décision unilatérale, aujourd’hui réservé à l’employeur d’une entreprise de moins de 11 salariés, à l’employeur d’une entreprise de moins de cinquante salariés, dans le cas où celle-ci serait dépourvue de délégué syndical et de comité social et économique (CSE), à la condition toutefois que l’absence d’installation du comité ne résulte pas d’une carence de l’employeur, mais aussi dans le cas où la négociation n’aurait pas abouti à la conclusion d’un accord. Par ailleurs, il porte de trois à cinq ans la durée maximale pendant laquelle un accord d’intéressement ou une décision unilatérale peut produire ses effets. Enfin, il simplifie les modalités de contrôle des accords et décisions unilatérales d’intéressement.
 
@@ -190,7 +187,6 @@ L’article 6, quant à lui, porte sur les dépenses de logement, qui représent
 # L’article 7 vise à simplifier les démarches des consommateurs désireux de résilier un contrat. À cet effet, il comporte deux mesures favorables qui contribuent à la préservation du pouvoir d’achat autant qu’elles participent à la protection du
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 droit des consommateurs : en premier lieu, il affirme le principe suivant lequel tout contrat souscrit par voie électronique peut être résilié suivant la même modalité ; en second lieu, il fait obligation aux professionnels de mettre à la disposition des consommateurs une fonctionnalité susceptible de leur permettre d’accomplir à distance les formalités nécessaires à la rupture du contrat. En l’occurrence, l’article s’inspire du dispositif de « bouton résiliation » développé en Allemagne sur le fondement d’une loi de 2021.
 
@@ -207,7 +203,6 @@ Poursuivant le même objectif de mobilisation de tous les leviers disponibles pe
 L’article 12 permet au ministre chargé de l’énergie de suspendre ou de restreindre l’activité des centrales électriques à gaz en cas de menace sur la sécurité d’approvisionnement en gaz. Si, à cette première menace, s’ajoute une menace sur la sécurité d’approvisionnement en électricité, le ministre pourra réquisitionner ces centrales. Les exploitants des installations bénéficieront d’une indemnisation.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 L’article 13 ouvre la possibilité d’imposer à l’opérateur d’un terminal méthanier flottant de maintenir l’exploitation de son installation, lorsque cela est nécessaire à la sécurité d’approvisionnement en gaz. Une compensation est prévue à hauteur des coûts engendrés par un tel maintien.
 
@@ -220,7 +215,6 @@ Les trois derniers articles du titre III apportent enfin quelques aménagements 
 Face à la forte hausse des prix du gaz naturel véhicule (GNV) et du bioGNV qui place aujourd’hui à l’arrêt les poids lourds ayant fait le choix de ces énergies décarbonées, l’article 20 permet aux transporteurs routiers de répercuter les variations du coût de toutes les énergies alternatives au gazole, comme le gaz mais aussi l’électricité et l’hydrogène, dans les contrats de transport grâce à un mécanisme d’indexation élargi.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 # COMMENTAIRE DES ARTICLES
 
@@ -247,7 +241,6 @@ Elles peuvent être classées en deux catégories, en fonction de leur caractèr
 - Hors exceptions liées à des situations particulières, les primes versées par l’employeur sont considérées comme des compléments de rémunération soumis à l’impôt sur le revenu (articles 79 et 82 du code général des impôts), aux cotisations sociales (article L. 242-1 du code sécurité sociale) et contributions sociales (par exemple, article L. 136-1-1 du même code pour la contribution sociale généralisée).
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 # Avant l’instauration de la prime exceptionnelle de pouvoir d’achat en 2019, les quelques exceptions à ce principe portaient sur trois types de primes :
 
@@ -274,7 +267,6 @@ Elles peuvent être classées en deux catégories, en fonction de leur caractèr
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 ### B. LA PRIME EXCEPTIONNELLE DE POUVOIR D’ACHAT : UN DISPOSITIF INÉDIT POUR AMÉLIORER LE POUVOIR D’ACHAT DES FRANÇAIS
 
@@ -299,7 +291,6 @@ contributions dues au Fonds national d’aide au logement (FNAL) ; contribution 
 unique à la formation professionnelle et à l’alternance ; participation des employeurs au développement de la formation professionnelle continue ; contribution dédiée au financement du compte personnel de formation ; contribution patronale au titre de la formation professionnelle en alternance ; participations des employeurs (agricoles et non agricoles) à l’effort de construction ; le cas échéant, contributions résultant d’accords conventionnels de branche.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 - un délai d’application limité (1) ;
 
@@ -316,7 +307,6 @@ Source : INSEE, 2020.
 - À la suite du « Grand débat national », la PEPA a été reconduite en 2020 par l’intermédiaire de l’article 7 de la loi de financement de la sécurité sociale (LFSS) pour 2020 (4), pour la période allant du 1er janvier au 30 juin 2020. Alors que les principales caractéristiques de la PEPA applicable en 2019 ont été (1) L’exonération était applicable aux primes versées entre le 11 décembre 2018 et le 31 mars 2019 aux salariés présents le 31 décembre 2018 dans l’entreprise ou à la date du versement de la prime si elle était antérieure au 31 décembre 2018. (2) Le montant de la prime ne pouvait être modulé entre les bénéficiaires qu’en fonction de trois critères : le niveau de rémunération, la durée de présence effective au sein de l’entreprise en 2018 et la durée du travail prévue par le contrat de travail. (3) Étienne Frel-Cazenave, Fabien Guggemos, « Prime exceptionnelle de pouvoir d’achat en 2019 : entre hausse des salaires et aubaine pour les entreprises », Emploi, chômage, revenus du travail, édition 2020 - Insee Références, 2 juillet 2020. (4) Loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 conservées, cette LFSS en ajoute une nouvelle : la mise en œuvre préalable d’un plan d’intéressement dans l’entreprise, à l’exception des établissements ou service d’aide par le travail (ESAT) et des associations et fondations à but non lucratif et reconnues d’utilité publique.
 
@@ -345,7 +335,6 @@ conservées, cette LFSS en ajoute une nouvelle : la mise en œuvre préalable d�
 (1) Au sens de l’article L. 1251-1 du code du travail. (2) Ordonnance n° 2020-385 du 1er avril 2020 modifiant la date limite et les conditions de versement de la prime exceptionnelle de pouvoir d’achat. (3) Article 3 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020. (4) Loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 - avoir mis en œuvre un accord d’intéressement ;
 
@@ -362,7 +351,6 @@ Source : rapport de la mission d’accompagnement des partenaires sociaux dans l
 (1) Christine Ehrel et Sophie Moreau-Follenfant, Rapport de la mission d’accompagnement des partenaires sociaux dans la démarche de la reconnaissance des travailleurs de la deuxième ligne, 19 décembre 2021 https://www.vie-publique.fr/sites/default/files/rapport/pdf/283080.pdf.
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 La mission avait identifié dix-sept métiers, représentant environ 4,6 millions de salariés dans le secteur privé, en combinant deux critères : le degré d’exposition potentielle au covid-19 lors de l’activité ordinaire de travail et le fait d’avoir majoritairement continué à travailler sur site durant le premier confinement en raison de l’impossibilité d’exercer l’activité en télétravail.
 
@@ -397,7 +385,6 @@ MONTANT TOTAL ET MOYEN DE PRIME PEPA VERSÉS EN 2021 ET 2022 EN FONCTION DU
 # Toujours d’après l’étude d’impact, le montant moyen de la PEPA a varié entre 2019 et 2022, s’échelonnant entre 66 et 572 euros par bénéficiaire en fonction des années.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 MONTANTS DE PEPA VERSÉS, NOMBRE D’ÉTABLISSEMENTS L’AYANT VERSÉE ET DE
 
@@ -424,7 +411,6 @@ Source : URSSAF.
 (1) URSSAF Caisse nationale, « Stat’ur bilan » décembre 2021, n° 334 https://www.URSSAF.org/files/Publications/Stat_ur/Stat_Ur_334.pdf
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 ÉVOLUTION DE LA PEPA MOYENNE EN 2020 (%)
 
@@ -443,7 +429,6 @@ Ainsi que l’a annoncé le Président de la République, le dispositif proposé
 (1) Ordonnance n° 2020-385 du 1er avril 2020 modifiant la date limite et les conditions de versement de la prime exceptionnelle de pouvoir d’achat. (2) Assemblée nationale, rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi de finances rectificative pour 2021 (n° 4215), par M. Laurent Saint-Martin, rapporteur général, 8 juin 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 ### A. LA « PRIME DE PARTAGE DE LA VALEUR », UNE NOUVELLE PRIME PÉRENNE DONT LA PART EXONÉRÉE PEUT ATTEINDRE 6 000 EUROS
 
@@ -466,7 +451,6 @@ Pour l’employeur, les primes et le forfait social sont déductibles du résult
 (1) Article 235 bis du code général des impôts. (2) Article L. 137-15 du code de la sécurité sociale. (3) I de l’article 16 de la LFSS 2020. (4) 1° de l’article L. 1251-1 du code du travail.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 - les établissements d’aide et les services d’aide par le travail employant des travailleurs handicapés.
 
@@ -483,7 +467,6 @@ En effet, le Conseil d’État a indiqué, dans son avis rendu dans le cadre de 
 - le 3° prévoit enfin que la prime ne saurait se substituer à aucun élément de rémunération (4), à une augmentation de rémunération ou à des primes prévues par un accord salarial, le contrat de travail ou les usages en vigueur au sein de l’entreprise ou de l’établissement public. La rapporteure y attache une véritable attention, compte tenu du fait que le versement de la prime ne saurait se faire au (1) Conseil d’État, avis public n° 396509 du 18 décembre 2018. (2) La classification professionnelle d’un salarié permet de définir le niveau du salarié dans l’entreprise en fonction de ses compétences et de son ancienneté dans l’emploi proposé, ainsi que des tâches demandées. (3) Reprenant ainsi un amendement adopté par la commission des affaires sociales de l’Assemblée nationale à l’initiative du rapporteur général lors de l’examen du projet de loi portant mesures d’urgence économiques et sociales. (4) Définis à l’article L. 242-1 du code de la sécurité sociale.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 # détriment du paiement à bon droit des cotisations, constitutives de droit pour les salariés, comme de ressources pour la sécurité sociale.
 
@@ -500,7 +483,6 @@ En effet, le Conseil constitutionnel avait indiqué, dès 2007, que « si le pri
 (1) Conseil constitutionnel, décision n° 2007-555 DC du 16 août 2007. (2) Article L. 3312-5 du code du travail. (3) « Tout travailleur participe, par l’intermédiaire de ses délégués, à la détermination collective des conditions de travail ainsi qu’à la gestion des entreprises. » (4) Articles L. 3322-1 à L. 3322-5 du code du travail.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 - Dans la lignée de ses versions exceptionnelles antérieures, la prime de partage de la valeur ajoutée poursuit en effet l’objectif de développement des plans d’intéressement dans nos entreprises, dispositif concret de partage de la valeur ajoutée entre l’investissement et le travail (1). Il est donc tout à fait pertinent et indispensable que la prime de partage de la valeur reprenne le schéma de la PEPA depuis la LFSS 2020, en incitant les entreprises à conclure de tels accords d’intéressement et leur permettant ainsi de bénéficier d’un montant doublé de la prime de partage de la valeur.
 
@@ -521,7 +503,6 @@ En effet, le Conseil constitutionnel avait indiqué, dès 2007, que « si le pri
 (1) Sur ce point, il est possible de référer au commentaire de l’article 3 du présent projet de loi. (2) Articles 200 et 238 bis du code général des impôts. (3) Article L. 344-2 du code de l’action sociale et des familles.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 ### B. UNE NOUVELLE PRIME EXCEPTIONNELLE VALABLE JUSQU’EN 2023
 
@@ -544,7 +525,6 @@ La commission a également adopté l’amendement AS290 de Mme Pouzyreff visant 
 [^24]: 24 janvier 1996 relative au remboursement de la dette sociale (CRDS). (2) Article 1417 du code général des impôts.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 Enfin, la commission a adopté l’amendement AS352 de M. Martin qui demande à ce que le gouvernement soumette au parlement, au plus tard le 30 juin 2024, un rapport permettant d’évaluer l’efficacité de la prime de partage de la valeur.
 
@@ -573,7 +553,6 @@ DES TRAVAILLEURS INDÉPENDANTS S’INSCRIVENT DANS LE CONTEXTE D’UN SYSTÈME D
 - ils sont les seuls contributeurs au financement de leur protection sociale, ne pouvant pas bénéficier, comme les salariés, d’une prise en charge partagée entre employeur et salarié.
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 - La catégorie des « travailleurs indépendants » révèle donc une forte hétérogénéité des métiers et secteurs d’activités, allant des professions médicales et paramédicales à l’immobilier, en passant par les services aux entreprises et à la personne, le droit, l’informatique ou l’agriculture. Certaines de ces professions voient leur accès réglementé, notamment les avocats et architectes ainsi qu’une grande partie des professions médicales et paramédicales.
 
@@ -594,7 +573,6 @@ DES TRAVAILLEURS INDÉPENDANTS S’INSCRIVENT DANS LE CONTEXTE D’UN SYSTÈME D
 %20Rapport%20TI%202020%20-%20Tome%20I.pdf (3) Depuis le 1er janvier 2016, il n’existe plus de différence entre les régimes de l’auto-entrepreneur et du micro-entrepreneur. Ils sont tous deux désignés juridiquement sous l’appellation « micro-entrepreneur », même si l’appellation « auto-entrepreneur » demeure employée.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 RÉPARTITION DES COTISANTS PAR REGROUPEMENT DE SECTEURS D’ACTIVITÉ
 
@@ -609,7 +587,6 @@ Source : Conseil de la protection sociale des travailleurs indépendants, 2021.
 (1) Conseil de la protection sociale des travailleurs indépendants, « Les travailleurs indépendants et leur protection sociale en chiffres », édition 2021/données 2020. (2) Les PAMC dépendent de leur régime propre pour ce qui concerne l’assurance maladie à la double condition d’exercer cette activité professionnelle depuis au moins un mois et dans le cadre d’une convention. (3) Les artistes-auteurs dépendent de la « sécurité sociale des artistes-auteurs », rattachée en pratique au régime général. (4) Les marins-pêcheurs dépendent d’un établissement public administratif dédié pour ce qui concerne leur sécurité sociale, l’Établissement national des invalides de la marine (ENIM).
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 LES COMPTES DE COTISANTS À LA SÉCURITÉ SOCIALE DES INDÉPENDANTS
 
@@ -630,7 +607,6 @@ Ce rebond démographique peut s’expliquer notamment par la part du secteur ter
 (1) HCFiPS, 2020, op. cit.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 # depuis lors (700 000 en 2011 (1) et 1,9 million fin juin 2020 (2), en augmentation de 21,8 % sur un an).
 
@@ -649,7 +625,6 @@ En 2020, la proportion d’auto-entrepreneurs progresse chez les artisans et les
 C3%A9t%C3%A9s%20et%20de%20micro%2Dentrepreneurs%20en%202021,-Eric%20Hofstetter%20(Insee&text=En%202021%2C%20le%20nombre%20de,le%20premier%20confinem ent%20en%202020. (4) Conseil de la protection sociale des travailleurs indépendants, op.cit. (5) https://www.insee.fr/fr/statistiques/4246305
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 La disparité de revenus est plus marquée pour les travailleurs indépendants que pour les salariés, comme le rappelle le HCFiPS : « un non-salarié "classique" sur dix gagne moins de 500 euros par mois, alors que ce seuil est de 850 euros pour les salariés du secteur privé, soit 1,7 fois plus » (1).
 
@@ -666,7 +641,6 @@ Source : INSEE, 2020.
 (1) HCFiPS, op. cit., 2020 (page 48). (2) https://www.URSSAF.org/home/observatoire-economique/publications/acoss-stat/2021/acoss-stat- n321.html#:~:text=Fin%20juin%202020%2C%20le%20r%C3%A9seau,%25%20un%20an%20plus%20t% C3%B4t).
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 - Cette différence de rémunération peut se lire en fonction des catégories professionnelles et des sexes.
 
@@ -687,7 +661,6 @@ Source : INSEE, 2022.
 Le RSI est toutefois rapidement contesté, plaçant notamment les travailleurs indépendants face à une diversité d’institutions qui leur versent leurs prestations sociales (URSSAF, RSI, organismes conventionnés). Le recouvrement et le traitement des cotisations connaissent d’importants dysfonctionnements, dans un
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 # contexte où les responsabilités entre RSI et URSSAF sont difficiles à établir. La Cour des comptes qualifie, en 2017, le RSI de « catastrophe industrielle » (1).
 
@@ -704,7 +677,6 @@ En termes de dépenses, 4,1 milliards d’euros ont été consacrés aux soins d
 (1) Cour des comptes, « Certification des comptes du Régime général de la sécurité sociale », exercice 2016, mai 2017. (2) Artisans, commerçants et professions libérales à l’exclusion des praticiens et auxiliaires médicaux conventionnés (PAMC). (3) Conseil de la protection sociale des travailleurs indépendants, op. cit. (4) Hors dispositifs dérogatoires mis en place pour faire face à la crise sanitaire. (5) HCFiPS, op. cit., 2020 (pages 69 et suivantes). (6) Article L. 311-3 du code de la sécurité sociale.
 
 <!-- p. 34 -->
-<!-- entete-page: — 34 — -->
 
 # b. Les différentes assiettes sociales en fonction des catégories des travailleurs indépendants
 
@@ -729,7 +701,6 @@ En termes de dépenses, 4,1 milliards d’euros ont été consacrés aux soins d
 (1) De faibles différences existent, comme précisé par l’article L. 131-6 du code de la sécurité sociale. (2) Il faut également ajouter la possibilité de choisir un versement libératoire au titre de l’impôt sur le revenu sur cette même assiette. (3) 71 % pour les activités de ventes et de services ; 50 % pour les activités artisanales ; 34 % pour les autres indépendants (profession libérale non règlementée). (4) Le taux de la cotisation d’allocations familiales est fixé à 5,25 %. Ce taux est réduit de 1,8 point pour les salariés dont l’employeur entre dans le champ d’application de la réduction générale et dont les rémunérations ou gains n’excèdent pas 3,5 fois le Smic annuel. (5) Cette cotisation n’existe pas pour les salariés, car ce risque est couvert par l’assurance maladie.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 # 7,2 % pour les artisans-commerçants et 6,5 % pour les professions libérales (1) et les exploitants agricoles ;
 
@@ -750,7 +721,6 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 (1) Il faut souligner que, contrairement aux artisans-commerçants, les professions libérales s’acquittent d’une cotisation d’indemnités journalières, qui n’est pas comprise dans la cotisation d’assurance maladie.
 
 <!-- p. 36 -->
-<!-- entete-page: — 36 — -->
 
 # Au total, l’étude d’impact fournie par le Gouvernement résume les différentes cotisations dont s’acquittent les différentes catégories de travailleurs indépendants.
 
@@ -809,7 +779,6 @@ COTISATIONS ACQUITTÉES PAR LES CHEFS D’EXPLOITATION OU D’ENTREPRISE
 - Une exonération peut se définir comme la minoration ou la suppression des taux de cotisations ou contributions applicables sur l’assiette des rémunérations (1) Ils ne bénéficient donc pas de l’abattement forfaitaire relatif aux frais professionnels.
 
 <!-- p. 37 -->
-<!-- entete-page: — 37 — -->
 
 ou des revenus perçus, et qui prennent la forme soit d’allégements de cotisations, soit de réduction de taux. Les exemptions d’assiette, quant à elles, minorent l’assiette sur laquelle sont calculées les prélèvements sociaux et appliqués ces mêmes taux.
 
@@ -834,7 +803,6 @@ En conséquence, le taux de la cotisation croît linéairement de 1,5 % jusqu’
 (1) Décret n° 2017-1894 du 30 décembre 2017 relatif aux modalités de calcul et aux dispositifs d’exonération des cotisations de sécurité sociale des travailleurs indépendants.
 
 <!-- p. 38 -->
-<!-- entete-page: — 38 — -->
 
 ÉVOLUTION DU TAUX DE COTISATION D’ASSURANCE MALADIE DES PROFESSIONNELS
 
@@ -857,7 +825,6 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 - pour les travailleurs indépendants ayant un revenu compris entre 110 % et 140 % du PASS (soit 57 590 euros en 2021), le taux de la cotisation croît linéairement de 0 % jusqu’à 3,1 %. Le montant de l’exonération décroît en conséquence à partir de ce seuil jusqu’à devenir nul à 140 % du PASS.
 
 <!-- p. 39 -->
-<!-- entete-page: — 39 — -->
 
 EFFET DE L’EXONÉRATION SUR LE TAUX DE COTISATION APPLICABLE
 
@@ -878,7 +845,6 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 [^24]: 24 juin 2019 modifiant le décret n° 2011-2085 du 30 décembre 2011 relatif à l’exonération générale sur les bas salaires et au taux des cotisations et de la contribution sociales applicables à Mayotte et le décret n° 2020-158 du 24 février 2020 relatif aux modalités d’application à Mayotte du dispositif prévu à l’article L. 613-7 du code de la sécurité sociale. (3) En cas de revenu ne dépassant pas 390 euros.
 
 <!-- p. 40 -->
-<!-- entete-page: — 40 — -->
 
 - les micro-entrepreneurs, dont le taux unique de cotisation est réduit de deux tiers pour les micro-entrepreneurs au cours des sept premiers trimestres civils d’activité (1) ;
 
@@ -899,7 +865,6 @@ Source : annexe 5 au projet de loi de financement de la sécurité sociale pour 
 - Il faut noter toutefois que tous les travailleurs indépendants peuvent bénéficier du dispositif d’exonération dit « Acre » (aide à la création ou à la reprise (1) 4,3 % pour les activités vente des commerçants et 7,4 %, pour les prestataires de service commerçants et artisans et pour les personnes exerçant une activité libérale relevant de la CIPAV. (2) Les données issues de l’annexe 5 au PLFSS pour 2022 ne couvrent pas les années 2019 et 2020 en ce qui concerne le nombre de personnes concernées par ce dispositif. (3) Cotisations d’assurance maladie pour la part relative aux indemnités journalières, d’assurance vieillesse de base, d’invalidité-décès et, le cas échéant, de retraite complémentaire dues par les travailleurs indépendants. (4) HCFiPS, op. cit., 2020 (page 79).
 
 <!-- p. 41 -->
-<!-- entete-page: — 41 — -->
 
 # d’une entreprise, article L. 131-6-4 du code de la sécurité sociale). Ce dispositif est soumis à certaines conditions listées dans l’article L. 5141-1 du code du travail. Le bénéfice de cette exonération diffère en fonction du statut :
 
@@ -931,7 +896,6 @@ TAUX DE COTISATION POUR LES MICRO-ENTREPRENEURS BÉNÉFICIAIRES DU
 (1) Contribution aux unions régionales des professionnels de santé. (2) Le HCFiPS procède en comparant des revenus nets disponibles avant impôts identiques entre les différentes catégories d’assurés, « car c’est ce qui se rapproche le plus et de l’assiette des cotisations des indépendants "classiques", et du salaire net des salariés, de calculer le niveau des prélèvements effectifs dus par les assurés [...] et de rapporter ces prélèvements au revenu "super brut", notion proche du coût du travail » (HCFiPS, op. cit., 2020, page 80).
 
 <!-- p. 42 -->
-<!-- entete-page: — 42 — -->
 
 TAUX EFFECTIFS DE L’ENSEMBLE DES PRÉLÈVEMENTS DE SÉCURITÉ SOCIALE
 
@@ -952,7 +916,6 @@ Si, pour les rémunérations inférieures ou égales au SMIC, le taux de prélè
 (1) Les professionnels libéraux, mentionnés à l’article L. 640-1 du code de la sécurité sociale, relèvent, à l’exception des avocats, d’une section professionnelle de la Caisse nationale d’assurance vieillesse des professions libérales (CNAVPL). Ces sections professionnelles, qui sont au nombre de dix, constituent autant de caisses en charge de la gestion de la retraite complémentaire et l’assurance invalidité décès des professions libérales. La caisse des avocats (CBF) est indépendante de la CNAVPL. Les dix sections professionnelles et la CBF disposent chacune de leurs propres paramètres de gestion (assiette, taux de cotisation...) pour la retraite complémentaire et l’invalidité-décès.
 
 <!-- p. 43 -->
-<!-- entete-page: — 43 — -->
 
 ### II. LE DISPOSITIF PROPOSÉ : DE NOUVELLES EXONÉRATIONS DE COTISATIONS SOCIALES POUR LES TRAVAILLEURS INDÉPENDANTS
 
@@ -979,7 +942,6 @@ Ces derniers sont en effet logiquement exclus des dispositifs mis en place pour 
 (1) Article L. 324-3 du code du tourisme.
 
 <!-- p. 44 -->
-<!-- entete-page: — 44 — -->
 
 - les personnes exerçant une activité de location de locaux d’habitation meublés dont les recettes sont supérieures à un certain seuil, lorsque ces locaux sont loués à une clientèle y effectuant un séjour à la journée, à la semaine ou au mois et n’y élisant pas domicile ;
 
@@ -1004,7 +966,6 @@ Ces derniers sont en effet logiquement exclus des dispositifs mis en place pour 
 (1) Mentionnée au 4° de l’article L. 110-1 du code de commerce. (2) Article L. 131-6 du code de la sécurité sociale. (3) Article L. 131-6-1 du code de la sécurité sociale. (4) Article L. 131-6-1-1 du code de la sécurité sociale. (5) Article L. 131-6-2 du code de la sécurité sociale. (6) Article L. 613-7 du code de la sécurité sociale.
 
 <!-- p. 45 -->
-<!-- entete-page: — 45 — -->
 
 En effet, alors que ces deux catégories de travailleurs indépendants ont été intégrées, avec la réforme du régime social des indépendants, dans le même régime pour ce qui concerne l’assurance maladie, le Conseil constitutionnel ne permet qu’une divergence entre taux fondée sur des différences historiques. À ce titre, le 2° du I prévoit que cette différence de taux ne peut être comprise qu’entre 0,3 et 0,7 point sur l’ensemble des revenus.
 
@@ -1017,7 +978,6 @@ Pour ce qui concerne la limite haute de ce « couloir » (0,7 point), il faut ra
 (1) Leurs ayants droit y sont également rattachés dès lors que ceux-ci ne relèvent pas, à titre personnel, d’un autre régime. (2) Sur le montant pour la fraction de revenus inférieur à un seuil fixé par décret. (3) Conseil constitutionnel, décision n° 2014-698 DC, 6 août 2014.
 
 <!-- p. 46 -->
-<!-- entete-page: — 46 — -->
 
 de 2017 (1), que celle-ci « n’aboutisse pas à faire qu’une partie non négligeable (en l’espèce, un tiers) des bénéficiaires d’une prestation d’assurance maladie ou d’assurance vieillesse versée par un régime obligatoire de sécurité sociale n’ait plus à acquitter la totalité de la cotisation due ».
 
@@ -1034,7 +994,6 @@ En ce sens, le a du 4° du I, outre des modifications d’ordre rédactionnel, p
 - une baisse de la cotisation d’assurance maladie, en la supprimant jusqu’à 40 % du PASS (3) et en rendant son taux progressif entre 40 % et 60 % du PASS. Au-delà de 40 % du PASS, le taux augmenterait de 0 % à 4,5 % pour des revenus (1) Conseil constitutionnel, décision n° 2017-756 DC, 21 décembre 2017. (2) Celui-ci visait les professions libérales et les avocats, qui sont désormais visés dans le nouvel article L. 621-1 tel que proposé par le 2° du I. (3) Le SMIC 2022 équivaut à environ 38 % du PASS.
 
 <!-- p. 47 -->
-<!-- entete-page: — 47 — -->
 
 correspondant à 60 % (1) du PASS, soit l’équivalent du niveau actuel de cotisation. L’exonération totale de cotisations sociales pour les travailleurs indépendants dont les revenus sont les plus faibles ne s’oppose pas à la doctrine établie par le Conseil constitutionnel depuis 2017 (2) évoquée supra ;
 
@@ -1052,7 +1011,6 @@ correspondant à 60 % (1) du PASS, soit l’équivalent du niveau actuel de coti
 (1) Cela correspond à un niveau proche de 1,6 SMIC, c’est-à-dire le seuil de sortie de la réduction générale de cotisations patronales. (2) Conseil constitutionnel, décision n° 2017-756 DC du 21 décembre 2017. (3) Maintenue à 0,30 % pour les professions libérales et à un niveau forfaitaire pour les travailleurs non salariés agricoles.
 
 <!-- p. 48 -->
-<!-- entete-page: — 48 — -->
 
 Source : étude d’impact.
 
@@ -1073,7 +1031,6 @@ Source : étude d’impact.
 Le a du 1° du I propose d’abord d’une modification d’ordre rédactionnel, en définissant un taux « effectif global » plutôt qu’un taux seulement « global » pour lequel les cotisations des micro-entrepreneurs doivent être d’un niveau équivalent à celui des autres travailleurs indépendants, étant donné qu’il est fait mention, à la même phrase du premier alinéa de l’article L. 613-7 du CSS, d’un « taux global ». Ce même a du 1° du I opère également une simplification légistique au premier alinéa de l’article L. 613-7 du CSS, au sujet de la distinction des taux entre les micro-entrepreneurs et les autres travailleurs indépendants.
 
 <!-- p. 49 -->
-<!-- entete-page: — 49 — -->
 
 En outre, en cohérence avec la refonte de l’article L. 631-1 du CSS, le b du 1° du I prévoit, dans des modifications d’ordre rédactionnel, d’en supprimer la mention dans le deuxième alinéa de l’article L. 613-7 du CSS. Il précise également la référence faite à l’article 50-0 du code général des impôts, pour le taux de d’abattement de 71 % (qui concerne les entreprises mentionnées par le 1° de l’article 50-0 du code général des impôts (1)), et modifie en conséquence la même référence pour les abattements de 50 % (2) et de 34 % (3).
 
@@ -1090,7 +1047,6 @@ Sur la base des revenus 2019, l’impact budgétaire de cette mesure, hors micro
 (1) Seules les entreprises mentionnées par le 1° de l’article 50-0 du code général des impôts seraient concernées, c’est-à-dire « les entreprises dont le chiffre d’affaires hors taxes, ajusté s’il y a lieu au prorata du temps d’exploitation au cours de l’année de référence, n’excède pas, l’année civile précédente ou la pénultième année 176 200 euros s’il s’agit d’entreprises dont le commerce principal est de vendre des marchandises, objets, fournitures et denrées à emporter ou à consommer sur place ou de fournir le logement, à l’exclusion de la location directe ou indirecte de locaux d’habitation meublés ou destinés à être loués meublés, autres que ceux mentionnés aux 2° et 3° du III de l’article 1407 ». (2) C’est-à-dire « les entreprises dont le chiffre d’affaires hors taxes, ajusté s’il y a lieu au prorata du temps d’exploitation au cours de l’année de référence, n’excède pas, l’année civile précédente ou la pénultième année ». (3) La référence est ici faite à l’article 102 ter du code général des impôts, afin de désigner les personnes « qui perçoivent des revenus non commerciaux dont le montant hors taxes de l’année civile précédente ou de la pénultième année, ajusté s’il y a lieu au prorata du temps d’activité au cours de l’année de référence, n’excède pas 72 600 euros est égal au montant brut des recettes annuelles diminué d’un abattement forfaitaire de 34 % ».
 
 <!-- p. 50 -->
-<!-- entete-page: — 50 — -->
 
 # Article 3 Promotion de la diffusion de l’intéressement
 
@@ -1115,7 +1071,6 @@ Aux termes de l’article L. 3312-1 du code du travail, l’intéressement est u
 « La formule de calcul décrite au 1° peut être complétée d’un objectif pluriannuel lié aux résultats ou aux performances de l’entreprise. »
 
 <!-- p. 51 -->
-<!-- entete-page: — 51 — -->
 
 ### A. UN DISPOSITIF MIS EN PLACE PAR ACCORD D’ENTREPRISE OU DÉCISION UNILATÉRALE DE L’EMPLOYEUR
 
@@ -1158,7 +1113,6 @@ social et économique, la ratification est demandée conjointement par l’emplo
 [^11]: 11 salariés, est l’instance de représentation du personnel dans l’entreprise. (3) Lorsqu’il existe dans l’entreprise une ou plusieurs organisations syndicales représentatives ou un comité
 
 <!-- p. 52 -->
-<!-- entete-page: — 52 — -->
 
 Une entreprise peut, sur le fondement de l’article L. 3312-8 du même code, faire application d’un dispositif d’intéressement conclu au niveau de la branche (1). Cela ne la dispense néanmoins pas de conclure un accord selon l’une des modalités énumérées plus haut sauf si elle compte moins de 50 salariés, auquel cas elle peut opter pour l’application de ce dispositif au moyen d’un document unilatéral d’adhésion si l’accord de branche le prévoit et « propose, sous forme d’accord type indiquant les différents choix laissés à l’employeur, des stipulations spécifiques pour ces entreprises ».
 
@@ -1171,7 +1125,6 @@ Selon ses promoteurs, la réforme portée par cette loi devait produire deux typ
 (1) L’accord de branche doit être agréé par le ministère du travail. (2) Loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d’autres mesures urgentes ainsi qu’au retrait du Royaume-Uni de l’Union européenne. (3) Articles L. 3313-3 et D. 3313-1 du code du travail. (4) Le contrôle est opéré par les directions départementales de l’économie, de l’emploi, du travail et des solidarités (DDETS). (5) Articles L. 3345-2 et D. 3345-5 du code du travail.
 
 <!-- p. 53 -->
-<!-- entete-page: — 53 — -->
 
 Simultanément à la délivrance du récépissé ou, à défaut, à l’expiration du délai d’un mois, l’autorité administrative transmet l’accord, suivant les cas, aux unions de recouvrement des cotisations de sécurité sociale et d’allocations familiales (URSSAF), aux caisses générales de sécurité sociale (CGSS) ou aux caisses de mutualité sociale agricole (CMSA), chargées d’opérer un contrôle de fond (légalité des clauses du texte), qui disposent d’un délai de trois mois pour demander le retrait ou la modification des clauses contraires aux dispositions légales, à l’exception des règles relatives aux modalités de dénonciation et de révision des accords (1). En l’absence d’observation de leur part, les exonérations fiscales et sociales associées à la mise en place d’un régime d’intéressement sont réputées acquises pour l’exercice en cours. Les organismes de recouvrement des cotisations sociales disposent d’un délai supplémentaire de deux mois (à compter de l’expiration du délai de trois mois) pour formuler, le cas échéant, des demandes de retrait ou de modification de clauses contraires aux dispositions légales de sorte que l’entreprise puisse mettre l’accord en conformité avec les dispositions en vigueur pour les exercices suivant celui du dépôt. En l’absence de demande, les exonérations sont réputées acquises pour les exercices ultérieurs.
 
@@ -1184,7 +1137,6 @@ L’entreprise qui applique un accord de branche d’intéressement se trouve da
 (1) Articles L. 3345-2 et D. 3345-5 du code du travail. (2) Article L. 3312-8 du code du travail. (3) Article L. 3345-4 du code du travail. (4) L’article L. 3342-1 du code du travail précise notamment que, « [p]our la détermination de l’ancienneté éventuellement requise, sont pris en compte tous les contrats de travail exécutés au cours de la période de calcul et des douze mois qui la précèdent ».
 
 <!-- p. 54 -->
-<!-- entete-page: — 54 — -->
 
 À l’inverse, il ne bénéficie pas, en principe, aux dirigeants de société. Mais la règle connaît une exception. En effet, l’accord d’intéressement peut prévoir, en ce qui concerne les entreprises qui emploient 1 à 249 salariés, que le dispositif profite également au chef d’entreprise ou, s’il s’agit de personnes morales, au président, directeur général, gérant ou membres du directoire, ou encore au conjoint ou partenaire lié par un pacte civil de solidarité du chef d’entreprise s’il a le statut de conjoint collaborateur ou de conjoint associé mentionné à l’article L. 121-4 du code de commerce ou à l’article L. 321-5 du code rural et de la pêche maritime (1).
 
@@ -1203,7 +1155,6 @@ Ces sommes ne sont pas non plus soumises au forfait social dans les entreprises 
 (1) Article L. 3312-3 du code du travail. (2) Il s’agit de celles définies aux articles L. 131-6 et L. 242-1 du code de la sécurité sociale et aux articles L. 731-14, L. 731-15 et L. 741-10 du code rural et de la pêche maritime (3) Ainsi, par exemple, de la contribution au fonds national d’aide au logement (FNAL), du versement mobilité ou des cotisations d’assurance chômage. (4) Article L. 137-15 du code de la sécurité sociale. (5) Article L. 137-16 du code de la sécurité sociale.
 
 <!-- p. 55 -->
-<!-- entete-page: — 55 — -->
 
 # L’intéressement est soumis à la contribution sociale généralisée (CSG) et à la contribution pour le remboursement de la dette sociale (CRDS) (1) ainsi que, le cas échéant, à la taxe sur les salaires (2).
 
@@ -1234,7 +1185,6 @@ Sous la précédente législature, la majorité présidentielle s’est employé
 (1) Article L. 136-1-1 du code de la sécurité sociale. (2) Article 231 du code général des impôts. (3) Article L. 3315-1 du code du travail. (4) Article L. 3315-2 du code du travail. (5) Étude d’impact du projet de loi, p. 6.
 
 <!-- p. 56 -->
-<!-- entete-page: — 56 — -->
 
 La loi du 22 mai 2019, dite loi PACTE (1), a sensiblement simplifié le cadre légal, en obligeant les branches à négocier des accords-types d’intéressement avant le 31 décembre 2020, accords-types susceptibles d’être repris à leur compte par les petites et moyennes entreprises, dispensées ce faisant de négociations en leur sein, en sécurisant le bénéfice des exonérations associées aux primes d’intéressement pour toute la durée d’un accord, en facilitant le développement de l’intéressement de projet ou encore, l’énumération n’étant pas exhaustive, en améliorant l’information des salariés sur les sommes épargnées et les modalités d’investissement de ces sommes.
 
@@ -1257,7 +1207,6 @@ Dans la continuité de cette loi, la loi du 17 juin 2020 précitée, adoptée da
 (1) Loi n° 2019-486 du 22 mai 2019 pour la croissance, l’activité et l’égalité des chances économiques.
 
 <!-- p. 57 -->
-<!-- entete-page: — 57 — -->
 
 De son côté, la loi de financement de la sécurité sociale pour 2019 (1) a significativement réduit les prélèvements sur les sommes versées dans le cadre des dispositifs de partage de la valeur. Elle a supprimé le forfait social de 20 % auquel étaient soumis les sommes distribuées au titre de l’intéressement pour les entreprises de moins de 250 salariés et, plus généralement, l’ensemble des versements d’épargne salariale pour les entreprises de moins de 50 salariés.
 
@@ -1272,7 +1221,6 @@ Ce frémissement ne suffit pas à battre en brèche le constat selon lequel ce d
 (1) Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019. (2) Loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales. (3) Loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. (4) Cette disposition a fait l’objet d’aménagements par la suite (voir le commentaire de l’article 1er). (5) DARES, Participation, intéressement et épargne salariale en 2020, n° 19, avril 2022, p. 1. (6) Idem. (7) Ibidem, p. 2. (8) Étude d’impact du projet de loi, p. 57.
 
 <!-- p. 58 -->
-<!-- entete-page: — 58 — -->
 
 PART DES SALARIÉS AYANT ACCÈS À UN DISPOSITIF DE PARTICIPATION,
 
@@ -1307,7 +1255,6 @@ Le 1°, qui modifie le I de cet article, prévoit que l’accord d’intéressem
 (1) Avis n° 405548 sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, 30 juin et 4 juillet 2022, point 22, p. 9. (2) Étude d’impact du projet de loi, p. 59.
 
 <!-- p. 59 -->
-<!-- entete-page: — 59 — -->
 
 Il prévoit aussi le principe du renouvellement de l’accord par tacite reconduction, énoncé au dernier alinéa du même I, si aucune des parties habilitées à le négocier ou à le ratifier n’a demandé de renégociation dans les trois mois précédant chacune de ses échéances, cette rédaction traduisant l’hypothèse d’un renouvellement répété dans le temps (b du 1°).
 
@@ -1324,7 +1271,6 @@ Le 2°, qui réécrit intégralement le II du même article, ouvre l’accès au
 (1) À ce jour, ce régime peut être mis en place à la condition qu’aucun accord d’intéressement ne soit applicable ni n’ait été conclu dans l’entreprise (de moins de 11 salariés) depuis au moins cinq ans avant la date d’effet de la décision de l’employeur. (2) « Tout travailleur participe, par l’intermédiaire de ses délégués, à la détermination collective des conditions de travail ainsi qu’à la gestion des entreprises. » (3) Conseil d’État, avis précité sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, point 22, p. 9.
 
 <!-- p. 60 -->
-<!-- entete-page: — 60 — -->
 
 Enfin, gage supplémentaire d’assouplissement du cadre juridique, il pourra être reconduit par décision unilatérale de l’employeur et non plus par accord conclu au terme d’une négociation, cette seconde solution apparaissant peu adaptée à la réalité du terrain.
 
@@ -1341,7 +1287,6 @@ Il n’aura pas d’incidence, à tout le moins dans l’immédiat, sur les fina
 (1) Voir notamment l’article D. 3313-1 et les articles D. 3345-1 à D. 3345-4 du code du travail. (2) Étude d’impact du projet de loi, p. 61. (3) Idem.
 
 <!-- p. 61 -->
-<!-- entete-page: — 61 — -->
 
 - Le V procède à une réécriture complète de l’article L. 3345-2 du code du travail dans la perspective d’une simplification de la procédure de contrôle par l’autorité administrative des accords d’intéressement et de participation ainsi que des règlements de plans d’épargne salariale.
 
@@ -1360,7 +1305,6 @@ L’AS395 aménage la rédaction de l’article L. 3312-2 du code du travail tel
 L’AS400 précise utilement que les accords-types d’intéressement qui seront mis à la disposition des entreprises par voie dématérialisée en application du nouveau dispositif prévu à l’article L. 3313-3 dudit code seront conformes aux dispositions légales en vigueur, sur le modèle de ce que prévoit actuellement le même article.
 
 <!-- p. 62 -->
-<!-- entete-page: — 62 — -->
 
 # Article 4 Incitation des branches à négocier régulièrement sur les salaires en facilitant l’engagement d’une procédure de fusion à défaut d’accord
 
@@ -1387,7 +1331,6 @@ Selon le ministère du travail, il existe, en effet, une corrélation importante
 (1) Articles L. 2253-1 et L. 2253-2 du code du travail. (2) Ordonnance n° 2017-1385 du 22 septembre 2017 relative au renforcement de la négociation collective.
 
 <!-- p. 63 -->
-<!-- entete-page: — 63 — -->
 
 # des branches de plus de 10 000 salariés avaient une activité conventionnelle régulière (1).
 
@@ -1412,7 +1355,6 @@ Codifié à l’article L. 2261-32 du code du travail, cet outil permet au minis
 (1) https://travail-emploi.gouv.fr/dialogue-social/negociation-collective/article/la-restructuration-des- branches-professionnelles (2) Loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. (3) Loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi. (4) Loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. (5) La loi du 8 août 2016 prévoyait une mise en œuvre du dispositif pour une branche « caractérisée par la faiblesse des effectifs salariés ». L’article 12 de l’ordonnance n° 2017-1385 du 22 septembre 2017 précitée a retenu le seuil de 5 000 salariés.
 
 <!-- p. 64 -->
-<!-- entete-page: — 64 — -->
 
 # 4° par un taux d’adhésion à une organisation professionnelle représentative des employeurs des entreprises de moins de 5 % ;
 
@@ -1435,7 +1377,6 @@ Si le montant du SMIC augmente, une négociation doit, en principe, intervenir d
 (1) Ce sixième critère a été ajouté par l’article 34 de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. (2) https://travail-emploi.gouv.fr/dialogue-social/negociation-collective/article/la-restructuration-des- branches-professionnelles (3) L’article L. 3231-2 du code du travail assure un salaire minimum de croissance aux salariés dont les rémunérations sont les plus faibles afin de « garantir leur pouvoir d’achat » et de « participer au développement économique de la nation ». Le montant du SMIC est fixé par voie réglementaire et revalorisé au moins une fois par an, au 1er janvier, en application de l’article L. 3231-6. Il peut l’être à nouveau en cours d’année au regard de l’inflation ou par décision du Gouvernement.
 
 <!-- p. 65 -->
-<!-- entete-page: — 65 — -->
 
 La négociation doit également permettre de revaloriser les salaires correspondant aux coefficients les plus faibles de l’échelle des rémunérations afin qu’ils se situent au-dessus du SMIC, reflétant une progression de carrière des salariés concernés.
 
@@ -1458,7 +1399,6 @@ En l’absence d’une nouvelle négociation de branche, un certain nombre de sa
 (1) Entre le 1er janvier 2017 et le 1er janvier 2021, le SMIC horaire brut est passé de 9,76 € à 10,48 €, soit un accroissement de 4 % en 4 ans, contre 3,1 % d’augmentation au cours de la seule année 2021 et 3,5 % entre le 1er janvier et le 1er mai 2022. (2) Rapport du groupe d’experts sur l’évolution du SMIC, 26 novembre 2021, p. 31. (3) Étude d’impact du projet de loi, p. 64. (4) Selon l’étude d’impact du projet de loi, les prix à la consommation se sont accrus de 5,2 % sur un an en mai 2022, soit le plus haut niveau de l’inflation depuis novembre 1985. (5) Alexandre Durain, « Comment en finir avec les ‘smicards à vie’ », 2022 la grande conversation, Terra Nova.
 
 <!-- p. 66 -->
-<!-- entete-page: — 66 — -->
 
 # inférieur au SMIC. Au 1er juillet 2022, 112 branches demeuraient dans cette situation (1).
 
@@ -1481,7 +1421,6 @@ Votre rapporteure note par ailleurs que, bien que la loi prévoie d’ores et d�
 (1) https://travail-emploi.gouv.fr/actualites/presse/communiques-de-presse/article/comite-de-suivi-de-la- negociation-salariale-de-branches
 
 <!-- p. 67 -->
-<!-- entete-page: — 67 — -->
 
 Votre rapporteure constate que si les mesures du projet de loi soutiennent en effet le pouvoir d’achat des salariés, celles-ci ne sauraient répondre à elles seules à l’enjeu de progression des carrières qui requiert avant tout un travail de négociation des partenaires sociaux. Aussi votre rapporteure souhaite adresser un message d’encouragement aux organisations patronales et syndicales à parvenir à des évolutions notables, comme cela a pu être le cas récemment dans certaines branches, notamment celle de l’hôtellerie et de la restauration.
 
@@ -1494,7 +1433,6 @@ Suivant l’avis favorable de votre rapporteure, la commission a adopté deux am
 # * * *
 
 <!-- p. 68 -->
-<!-- entete-page: — 68 — -->
 
 # CHAPITRE II Revalorisation anticipée de prestations sociales
 
@@ -1523,7 +1461,6 @@ Par l’ampleur inédite de son périmètre (pensions de retraites, prestations 
 (1) Mme Élisabeth Borne, déclaration prononcée devant l’Assemblée nationale lors de la séance du mercredi 6 juillet 2022 en application de l’article 50-1 de la Constitution.
 
 <!-- p. 69 -->
-<!-- entete-page: — 69 — -->
 
 ### A. EN PRINCIPE, LES PRESTATIONS SOCIALES FONT L’OBJET D’UNE REVALORISATION ANNUELLE AFIN DE TENIR COMPTE DU TAUX D’INFLATION CONSTATÉ
 
@@ -1544,7 +1481,6 @@ Dans un objectif de clarification, la loi de financement de la sécurité social
 - La plupart des autres prestations sociales – minima sociaux, prestations familiales, prestations AT-MP des régimes de sécurité sociale, plafonds de ressources pour la complémentaire santé solidaire, etc. – sont revalorisées le 1er avril de chaque année.
 
 <!-- p. 70 -->
-<!-- entete-page: — 70 — -->
 
 - Le législateur a également simplifié le mode de calcul de la revalorisation du montant des droits et prestations, lequel se fonde désormais sur un coefficient égal à l’évolution de la moyenne annuelle des prix à la consommation, hors tabac, constatée sur les douze derniers indices mensuels de ces prix publiés par l’Institut national de la statistique et des études économiques (INSEE).
 
@@ -1563,7 +1499,6 @@ La situation s’est produite à plusieurs reprises sous le précédent quinquen
 - Afin de préserver le pouvoir d’achat des ménages les plus modestes, plusieurs prestations ont toutefois été exclues totalement ou partiellement du champ de cette mesure pour être revalorisées au niveau de l’inflation :
 
 <!-- p. 71 -->
-<!-- entete-page: — 71 — -->
 
 - la loi de financement de la sécurité sociale pour 2020 a exclu du champ d’application de la revalorisation maîtrisée, pour l’année 2020, les pensions de retraite et d’invalidité des assurés dont le montant total est inférieur ou égal à 2 000 euros bruts par mois – soit 77 % des pensionnés, représentant 14 millions de personnes selon l’étude d’impact –, les majorations de pensions de retraite afférentes auxdites pensions (minimum contributif, majoration pour conjoint à charge et pension majorée de référence des exploitants agricole) et l’allocation de veuvage ;
 
@@ -1580,7 +1515,6 @@ La situation s’est produite à plusieurs reprises sous le précédent quinquen
 Si l’on tient compte de l’évolution de l’indice des prix à la consommation (hors tabac) observée entre janvier 2017 et janvier 2022 (+ 6,9 % selon l’INSEE), l’ASPA et l’AAH ont donc fait l’objet d’une revalorisation réelle respective de 7,2 % et 6,5 %.
 
 <!-- p. 72 -->
-<!-- entete-page: — 72 — -->
 
 ### C. L’ACCÉLÉRATION HISTORIQUE DE L’INFLATION PLAIDE POUR DES MESURES D’URGENCE EXCEPTIONNELLES
 
@@ -1619,7 +1553,6 @@ Note de lecture : l’indice des prix à la consommation hors tabac a évolué d
 (1) Chiffres INSEE.
 
 <!-- p. 73 -->
-<!-- entete-page: — 73 — -->
 
 # Cette situation s’explique par plusieurs facteurs qui ne seront rappelés que brièvement ici :
 
@@ -1638,7 +1571,6 @@ De plus, les prestations sociales non contributives représentent une part signi
 - En outre, les sous-jacents actuels de l’inflation affectent particulièrement les ménages modestes qui dépensent une part importante de leurs ressources dans les produits énergétiques et l’alimentation. L’alimentation représente ainsi 18,3 % des dépenses des 20 % des ménages les plus modestes (contre 16 % pour l’ensemble des ménages) (3). De plus, la hausse des prix de l’énergie les affecte davantage puisqu’ils allouent 6 % de leurs dépenses à l’électricité et au chauffage (contre 4,9 % pour l’ensemble des ménages). Enfin, il convient de relever que le poids des (1) Minima sociaux et prestations sociales, édition 2021, panoramas de la DREES. (2) Données DREES, 2018. Les ménages sont qualifiés de modestes lorsqu’ils appartiennent aux 40 % des personnes dont le niveau de vie est le plus bas. Les ménages pauvres au sens monétaire sont ceux dont le niveau de vie est inférieur à 60 % du niveau de vie médian soit, pour l’année 2018, inférieur à 1 063 euros par mois. (3) Enquête Budget de famille 2017, INSEE.
 
 <!-- p. 74 -->
-<!-- entete-page: — 74 — -->
 
 # dépenses contraintes dans la dépense totale des ménages est plus important pour les ménages modestes. Ils disposent donc d’une moindre capacité d’épargne pour leur permettre de faire face, même temporairement, à une accélération des prix.
 
@@ -1667,7 +1599,6 @@ Note de lecture : entre mai 2021 et mai 2022, l’indice des prix à la consomma
 # Cela étant, l’enjeu que représente la reprise historique de l’inflation plaide pour des mesures d’urgence bénéficiant à la grande majorité des Français.
 
 <!-- p. 75 -->
-<!-- entete-page: — 75 — -->
 
 II.  LE DISPOSITIF PROPOSÉ : UN EFFORT INÉDIT PERMETTANT D’ANTICIPER LA REVALORISATION DES PRESTATIONS SOCIALES DÈS LE 1ER JUILLET
 
@@ -1690,7 +1621,6 @@ On notera que les pensions des fonctionnaires civils et militaires sont incluses
 (1) La liste complète des prestations concernées est détaillée dans l’étude d’impact annexée au présent projet de loi. (2) Article L. 161-23-1 du code de la sécurité sociale. Les régimes alignés sur le régime général sont le régime des salariés agricoles et la sécurité sociale des indépendants (professions artisanales, industrielles et commerciales).
 
 <!-- p. 76 -->
-<!-- entete-page: — 76 — -->
 
 Il en va de même pour d’autres prestations dont la revalorisation s’effectue dans les mêmes conditions que les pensions de vieillesse du régime général : l’allocation de veuvage (1), la majoration forfaitaire pour enfant à charge, le montant minimal de pension de réversion, le montant minimal de la pension de vieillesse de veuve ou de veuf (2), les minima contributifs et l’allocation de solidarité aux personnes âgées (3).
 
@@ -1707,7 +1637,6 @@ Le second alinéa du I du présent article permet donc d’appliquer la revalori
 (1) Article L. 356-2 du code de la sécurité sociale. (2) Articles L. 342-4 et L. 342-6 dudit code. (3) Articles L. 815-4 et L. 816-2 du même code. (4) Article 3 de la loi n° 2005-5 du 5 janvier 2005 relative à la situation des maîtres des établissements d’enseignement privés sous contrat et aux bourses nationales d’enseignement du second degré. (5) Ce ratio est défini comme le rapport entre la somme de la réserve de financement du régime, de la valeur actualisée des ressources diverses qui lui sont affectées et de la valeur actuelle probable des cotisations qui lui seront versées (c’est-à-dire ses ressources) d’une part, et la valeur actuelle probable des prestations qui seront versées aux bénéficiaires du régime (ses charges) d’autre part (article 19 du décret n° 2005-1233 du 30 septembre 2005). (6) Article L. 341-5 du code de la sécurité sociale.
 
 <!-- p. 77 -->
-<!-- entete-page: — 77 — -->
 
 On retrouve notamment dans cette catégorie les indemnités et rentes dues aux victimes d’accidents du travail atteintes d’une incapacité permanente (1) et à leurs ayants droit, la prestation complémentaire pour recours à une tierce personne (2) et le montant minimal de la pension d’invalidité (3).
 
@@ -1726,7 +1655,6 @@ De façon plus générale, on notera que la rédaction retenue permet d’appliq
 (1) Articles L. 434-1 et L. 434-15 du même code. (2) Article L. 434-2 du même code. (3) Article L. 341-5 du même code. (4) Article L. 551-1 du même code. (5) À l’exception du complément de sixième catégorie dont le calcul ne se fonde pas sur la base mensuelle des allocations familiales. (6) Article L. 842-3 du code de la sécurité sociale. (7) Article L. 861-1 du même code.
 
 <!-- p. 78 -->
-<!-- entete-page: — 78 — -->
 
 - les allocations versées dans le cadre du « contrat engagement jeune » (1) et de la garantie jeune, ainsi que l’allocation ponctuelle versée en application de l’article L. 5131-5 du code du travail ;
 
@@ -1751,7 +1679,6 @@ De façon plus générale, on notera que la rédaction retenue permet d’appliq
 (1) Article D. 5131-19 du code du travail.
 
 <!-- p. 79 -->
-<!-- entete-page: — 79 — -->
 
 <!-- tableau id=p079-t096 pages=79 -->
 - **Titre** : IMPACT DE LA MESURE POUR LES ALLOCATAIRES DE MINIMA SOCIAUX
@@ -1783,7 +1710,6 @@ Le présent article prévoit ainsi d’imputer le coefficient de revalorisation 
 # Cette hausse ne se cumule donc pas avec la revalorisation de droit commun mais elle est sanctuarisée dans tous les cas.
 
 <!-- p. 80 -->
-<!-- entete-page: — 80 — -->
 
 - Selon l’étude d’impact, cette mesure représente un effort budgétaire considérable de l’ordre de 8 milliards d’euros au total, dont 6,6 milliards d’euros pour l’année 2022 :
 
@@ -1802,7 +1728,6 @@ Votre rapporteure relève également que les prestations de solidarité et d’i
 (1) Décision n° 2000-441 DC du 28 décembre 2000, Loi de finances rectificative pour 2000, cons. 11.
 
 <!-- p. 81 -->
-<!-- entete-page: — 81 — -->
 
 ### B. LA PRISE EN COMPTE DE L’ÉVOLUTION DU SMIC DANS LE CALCUL DU MONTANT MINIMAL DE RETRAITE DES EXPLOITANTS AGRICOLES POUR L’ANNÉE 2022
 
@@ -1827,7 +1752,6 @@ Ce complément est calculé de façon à assurer un montant minimal annuel de re
 (1) Le SMIC net agricole correspond au SMIC brut fixé chaque année par décret duquel on déduit les cotisations sociales applicables aux revenus des travailleurs de la production agricole. Il est donc légèrement inférieur au SMIC net de droit commun.
 
 <!-- p. 82 -->
-<!-- entete-page: — 82 — -->
 
 ### 2. La modification, à titre dérogatoire, de la date de référence du SMIC retenue pour le calcul du montant minimal de retraite des exploitants agricoles
 
@@ -1848,7 +1772,6 @@ En effet, cet article prévoit que, lorsque l’indice national des prix à la c
 (1) Il s’agit plus précisément de l’indice mensuel des prix à la consommation hors tabac des 20 % des ménages les plus modestes (article R. 3231-2 du code du travail). (2) L’indice des prix à la consommation de mars 2022 (publié en avril) était en hausse de 2,65 % par rapport à l’indice de référence de novembre 2021.
 
 <!-- p. 83 -->
-<!-- entete-page: — 83 — -->
 
 # Article 6 Définition d’un plafond temporaire d’indice de référence des loyers à 3,5 % et révision anticipée des paramètres de dépense des aides personnelles au logement
 
@@ -1881,7 +1804,6 @@ Les barèmes de calcul de l’APL ont été élaborés au regard de cet objectif
 - les équivalences de loyer et de charges locatives ;
 
 <!-- p. 84 -->
-<!-- entete-page: — 84 — -->
 
 ### Les trois aides personnelles au logement
 
@@ -1900,7 +1822,6 @@ Les règles applicables à ces aides, initialement éclatées entre différents 
 (1) Article L. 841-1 du code de la construction et de l’habitation. (2) Pour des raisons historiques, elle est également versée aux jeunes ménages mariés depuis moins de 5 ans et aux femmes enceintes isolées. (3) Cf. PLF pour 2022, mission « Cohésion des territoires », programme 109, projet annuel de performances, page 18. (4) C’est ce que l’on a appelé le « bouclage » des APL.
 
 <!-- p. 85 -->
-<!-- entete-page: — 85 — -->
 
 - les paramètres représentatifs des ressources des locataires, qui sont revalorisés au 1er janvier de chaque année :
 
@@ -1930,7 +1851,6 @@ Le calcul des APL présente certains éléments de complexité et ses modalités
 1837 du 30 décembre 2017 de finances pour 2018.
 
 <!-- p. 86 -->
-<!-- entete-page: — 86 — -->
 
 ### Le mode de calcul des APL
 
@@ -1955,7 +1875,6 @@ Pour les étudiants et depuis la réforme du versement contemporain des aides, R
 (1) Article D. 823-16 du code de la construction et de l’habitation. (2) Arrêté du 27 septembre 2019, article 7. Les montants diffèrent pour la location d’une chambre (article 8). (3) Arrêté du 27 septembre 2019, article 11 et article D. 823-16 précité, alinéa 9, pris en application de l’article 126 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. (4) Article D. 823-17 du code de la construction et de l’habitation. (5) Arrêté du 27 septembre 2019, article 13. (6) Ils comprennent aussi les revenus taxés à un taux proportionnel ou soumis à un prélèvement libératoire de l’IR ainsi que les revenus perçus hors de France ou versés par une organisation internationale. (7) Pour les autres sommes retenues ou déduites, voir l’article R. 822-4 du même code. (8) Arrêté du 27 septembre 2019, article 6.
 
 <!-- p. 87 -->
-<!-- entete-page: — 87 — -->
 
 R0 est un abattement forfaitaire appliqué aux ressources du ménage, son montant étant donc déduit de celui des ressources du bénéficiaire. Depuis le 1er janvier 2015, le montant est calculé à partir du montant du forfait R0 de l’année N-1 revalorisé selon le taux progression de l’IPC hors tabacs de l’année N-2, calculé en moyenne annuelle (1). Le montant de R0 est défini par arrêté (2) (voir tableau de gauche ci-dessous).
 
@@ -1974,7 +1893,6 @@ RL, exprimé en pourcentage et arrondi à la deuxième décimale, représente le
 (1) Pour 2021, l’application de cette règle aurait débouché sur une « revalorisation » négative de – 0,2 %, du fait de la crise sanitaire. Il a donc été choisi de geler l’indexation du paramètre pour ne pas affecter négativement les prestations perçues en période de crise. (2) Arrêté du 27 septembre 2019, article 15. (3) Arrêté du 27 septembre 2019, article 14.
 
 <!-- p. 88 -->
-<!-- entete-page: — 88 — -->
 
 ### B. L’INDICE DE RÉFÉRENCE DES LOYERS (IRL)
 
@@ -1997,7 +1915,6 @@ Lors des auditions menées par votre rapporteure, les positions ont divergé sur
 (1) Article 9 de la loi n° 2008-111 du 8 février 2008 pour le pouvoir d’achat. (2) Article 17-1 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs et portant modification de la loi n° 86-1290 du 23 décembre 1986, modifié par l’article 6 de la loi n° 2014-366 du 24 mars 2014 pour l’accès au logement et un urbanisme rénové (ALUR). (3) Ministère de l’économie, des finances et de la relance, avis publié au Journal officiel du 14 juillet 2022.
 
 <!-- p. 89 -->
-<!-- entete-page: — 89 — -->
 
 # possibles par l’IRL. Cette possibilité a été récemment explicitée par le législateur à l’occasion de la loi dite « 3DS » du 22 février 2022 (1).
 
@@ -2041,7 +1958,6 @@ Certaines règles prévues par le législateur dans la loi du 24 mars 2014 pour 
 (1) L’article 87 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale consacre le droit des organismes d’habitations à loyer modéré et des autres bailleurs sociaux à déroger à une application stricte de l’IRL pour la révision de leurs loyers.
 
 <!-- p. 90 -->
-<!-- entete-page: — 90 — -->
 
 ### Montant du loyer révisé
 
@@ -2070,7 +1986,6 @@ Cette tendance haussière devrait se poursuivre au deuxième trimestre 2022. Sel
 (1) Ministère de la transition écologique, Rapport du compte du logement 2020, septembre 2021, page 18.
 
 <!-- p. 91 -->
-<!-- entete-page: — 91 — -->
 
 C’est pourquoi le II du présent article 6 propose de plafonner à + 3,5 % la variation, en glissement annuel, de l’IRL pour les quatre prochains trimestres à partir de juillet 2022. Concrètement, cela signifie que les IRL pour le T3 et le T4 de 2022 et le T1 et le T2 de 2023, calculés selon les modalités expliquées plus haut, ne pourront augmenter de plus de 3,5 %. Ils pourront toutefois se situer en-deçà de ce plafond.
 
@@ -2087,7 +2002,6 @@ Il importe de rappeler, à cet égard, que dans le cadre de la loi dite « Clima
 (1) Article 159 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets.
 
 <!-- p. 92 -->
-<!-- entete-page: — 92 — -->
 
 # contrat de location. Elle s’applique à tous les logements dont le diagnostic de performance énergétique les classe F ou G, ce qui représente un quart du parc locatif.
 
@@ -2106,7 +2020,6 @@ De façon à mieux accompagner la hausse des loyers et en parallèle des autres 
 # Cette mesure porte concrètement sur une augmentation immédiate de + 3,5 % des barèmes du loyer éligible L et du forfait charges C. Ces paramètres de dépenses étant habituellement révisés au 1er octobre, le projet de loi prévoit une révision rétroactive au 1er juillet, ce qui représente un gain de trois mois d’augmentation des sommes perçues pour les allocataires. Cette mesure a un coût estimé par les administrations à 114 M€ pour le troisième trimestre 2022.
 
 <!-- p. 93 -->
-<!-- entete-page: — 93 — -->
 
 En même temps, comme le précise l’étude d’impact et comme le Gouvernement l’a assuré à votre rapporteure, un décret et un arrêté seront publiés, dans la mesure du possible avant le 31 juillet, qui revaloriseront, au 1er juillet 2022, les paramètres de ressources : le barème R0 sera ainsi augmenté de 4 % et le forfait représentatif des ressources étudiantes de 3,5 %. Cette mesure, qui revient à anticiper de six mois la révision de ces paramètres de ressources – ceux-ci n’étant habituellement révisés qu’au 1er janvier de l’année – aura un coût budgétaire de 55 M€ pour les deux trimestres restants en 2022. Il est précisé que, si la situation le justifie, les taux seront à nouveau augmentés au 1er janvier 2023.
 
@@ -2123,7 +2036,6 @@ Source : étude d’impact annexée au projet de loi, page 107.
 # La commission des affaires sociales a adopté l’article ainsi modifié.
 
 <!-- p. 94 -->
-<!-- entete-page: — 94 — -->
 
 ### TITRE II PROTECTION DU CONSOMMATEUR
 
@@ -2154,7 +2066,6 @@ Comme l’observait justement Mme Olivia Grégoire, ministre déléguée chargé
 Pannier Runacher, ministre de la transition énergétique, et de Mme Olivia Grégoire, ministre déléguée auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, chargée des petites et moyennes entreprises, du commerce, de l’artisanat et du tourisme, sur les mesures d’urgence pour la protection du pouvoir d’achat, organisée par la commission des Affaires économiques et la commission des affaires sociales le 11 juillet (https://videos.assemblee-nationale.fr/video.12033680_62cc719135976.commission-des-affaires-economiques-et-commission-des-affaires-sociales--monsieur-olivier-dussopt--11-juillet-2022).
 
 <!-- p. 95 -->
-<!-- entete-page: — 95 — -->
 
 # augmente et il importe de garantir à chacun la possibilité de réaliser des arbitrages de consommation au regard de ses ressources et de leur utilité.
 
@@ -2175,7 +2086,6 @@ Si les chiffres consolidés manquent afin de quantifier l’ampleur du phénomè
 En outre, les représentants d’associations de consommateurs alertent sur les risques inhérents à l’absence d’une information claire et circonstanciée sur les effets produits par une résiliation. D’après leur analyse, certains processus dématérialisés ne mettent pas les consommateurs en position de connaître la date à laquelle les contrats prennent fin, ni de déterminer les prestations et garanties conservées ou perdues.
 
 <!-- p. 96 -->
-<!-- entete-page: — 96 — -->
 
 ### 2. Un recours aux procédés dématérialisés peu encouragé par le droit en vigueur
 
@@ -2192,7 +2102,6 @@ Suivant l’analyse de l’étude d’impact, seul ce concept offre aujourd’hu
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, pp. 111-114, juillet 2022. (2) Directive 2011/83/UE du Parlement européen et du Conseil du 25 octobre 2011 relative aux droits des consommateurs, modifiant la directive 93/13/CEE du Conseil et la directive 1999/44/CE du Parlement européen et du Conseil et abrogeant la directive 85/577/CEE du Conseil et la directive 97/7/CE du Parlement européen et du Conseil, considérant n° 52. (3) Voir également en ce sens le considérant n° 42 de la directive : « Les dispositions relatives au droit de rétractation devraient être sans préjudice des dispositions législatives et réglementaires des États membres qui régissent la résiliation ou le caractère non exécutoire d’un contrat ou la possibilité pour le consommateur de remplir ses obligations contractuelles avant le terme fixé dans le contrat ». (4) Cf. notamment le chapitre Ier du titre II du livre II du code de la consommation.
 
 <!-- p. 97 -->
-<!-- entete-page: — 97 — -->
 
 ### II. LE DISPOSITIF PROPOSÉ : UN OUTIL DE SIMPLIFICATION DE LA VIE DES CONSOMMATEURS DANS LE CONTEXTE D’UNE DIGITALISATION DES PRATIQUES DE CONSOMMATION
 
@@ -2213,7 +2122,6 @@ Au sens du présent texte, la notion de « contrats conclus par voie électroniq
 (1) Les alinéas 3 et 4 de l’article 7 tirent les conséquences de la nouvelle organisation de l’article L. 221-14 du code de la consommation en prévoyant l’insertion d’un I formé des trois alinéas qui le constituent dans sa rédaction actuelle (alinéa 3) et un nouveau II constitué par les alinéas 5 et 6 du présent article.
 
 <!-- p. 98 -->
-<!-- entete-page: — 98 — -->
 
 # conclusion n’interviendrait pas dans le cadre d’un système organisé de vente ou de prestation de service à distance.
 
@@ -2234,7 +2142,6 @@ Pannier Runacher, ministre de la transition énergétique, et de Mme Olivia Gré
 contrats conclus à distance et des contrats hors établissement en énumérant les contrats non soumis à ces règles.
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 - les contrats portant sur les services de santé fournis par des professionnels de la santé aux patients pour évaluer, maintenir ou rétablir leur état de santé, y compris la prescription, la délivrance et la fourniture de médicaments et de dispositifs médicaux ;
 
@@ -2261,7 +2168,6 @@ contrats conclus à distance et des contrats hors établissement en énumérant 
 - les contrats portant sur des biens vendus sur saisie ou de quelque autre manière par autorité de justice.
 
 <!-- p. 100 -->
-<!-- entete-page: — 100 — -->
 
 ### B. LA MISE EN PLACE D’UNE FONCTIONNALITÉ DESTINÉE À FAVORISER L’ALLÉGEMENT ET L’EFFICACITÉ DES DÉMARCHES DE RÉSILIATION
 
@@ -2282,7 +2188,6 @@ La troisième phrase du cinquième alinéa établit l’objet de la « fonctionn
 - troisièmement, l’information de la date à laquelle la résiliation prend effet : l’alinéa 5 de l’article 7 indique que l’information doit être communiquée
 
 <!-- p. 101 -->
-<!-- entete-page: — 101 — -->
 
 « sur un support durable et sans retard injustifié » ; cette précision rend possible l’usage de SMS ou courriels ou de tout système de communication, l’obligation prévue par la loi étant satisfaite dès lors que le dispositif retenu assure la préservation des éléments communiqués.
 
@@ -2299,7 +2204,6 @@ D’après les éléments recueillis par la rapporteure, la loi allemande fait o
 « bouton de résiliation » sur les sites internet qui permettent aux consommateurs de conclure des contrats de commerce électronique visant à établir une relation d’obligation permanente de prestation moyennant un prix. Il peut s’agir du site internet d’un professionnel comme de celui d’un tiers. En revanche, l’obligation ne vaut pas pour les contrats dont la résiliation exige des formalités plus contraignantes que la forme écrite (signature électronique qualifiée, acte notarié). N’entrent également pas dans le champ d’application de la loi les contrats et sites internet portant sur des services financiers.
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 ### Le dispositif allemand de « bouton résiliation »
 
@@ -2324,7 +2228,6 @@ Source : direction générale de la concurrence, de la consommation et de la ré
 Cette sanction découle des modifications opérées à l’article L. 242-10 du code de la consommation (par le 2° du I du présent article). En supprimant le mot « information », le projet de loi tire les conséquences du nouveau champ de l’article L. 221-14 du même code auquel la disposition fait référence : celui-ci, en effet, ne comporte pas désormais que des obligations d’information.
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 ### C. UNE ENTRÉE EN VIGUEUR EFFECTIVE D’ICI AU DÉBUT DE 2023
 
@@ -2347,7 +2250,6 @@ Dans une certaine mesure, cette disposition présente une portée rétroactive e
 pouvoir d’achat, considérant n° 24 : « Le Conseil d’État observe que l’application de ces mesures aux
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 ### III. LA POSITION DE LA COMMISSION DES AFFAIRES ÉCONOMIQUES
 
@@ -2368,7 +2270,6 @@ Par ailleurs et à l’initiative de la rapporteure, la commission a adopté des
 contrats en cours à la date d’entrée en vigueur de la loi ne porte pas, eu égard à leur objectif de protection des consommateurs, une atteinte disproportionnée ni à la liberté contractuelle, ni au droit au respect des biens garantis par l’article 1er du premier protocole additionnel à la convention européenne de sauvegarde des droits de l’homme et des libertés fondamentales. ».
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 # Article 8 Résiliation en « trois clics » des contrats d’assurance, couvrant les consommateurs, souscrits par voie électronique
 
@@ -2391,7 +2292,6 @@ Au regard des normes générales applicables aux contrats de consommation, la r�
 Cette volonté se manifeste, depuis le début des années 2000, par une succession de réformes du droit applicable aux contrats d’assurance souscrits auprès des entreprises d’assurance, des mutuelles et des institutions de prévoyance. Relatives aux conditions d’exécution des conventions, elles poursuivent deux objectifs essentiels : d’une part, rendre plus régulier l’exercice du droit de résiliation ; d’autre part, simplifier les démarches par un usage accru des outils procurés par les nouvelles technologies de l’information et de la communication.
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 ### 1. Des mesures législatives destinées à assurer l’exercice régulier du droit de résiliation
 
@@ -2406,7 +2306,6 @@ Dans cette optique, le législateur a entendu assurer la protection des droits d
 (1) Loi n° 2005-67 du 28 janvier 2005 tendant à conforter la confiance et la protection du consommateur. (2) Entrent dans le champ d’application de la loi Chatel : les contrats proposés aux personnes physiques disposant d’une clause de reconduction tacite ; les contrats d’assurance habitation ; les contrats d’assurance automobile et pour tout véhicule ; les contrats individuels de complémentaire santé ; les contrats individuels de garantie des accidents de la vie ; les contrats individuels d’assurance obsèques ; les contrats de services télécom. La loi ne régit pas les assurances professionnelles, les contrats d’assurance de groupe, les contrats d’assurance-vie, ainsi que les contrats de prévoyance décès et obsèques. (3) Loi n° 2014-344 du 17 mars 2014 relative à la consommation. (4) Article L. 113-15-2 du code des assurances. (5) Cf. décret n° 2014-1685 du 29 décembre 2014 relatif à la résiliation à tout moment de contrats d’assurance et portant application de l’article L. 113-15-2 du code des assurances. Ce décret insère dans le code des assurances des articles R. 113-11 et R. 113-12 et inclut dans le champ d’application des dispositions autorisant la résiliation infra-annuelle les assurances pour les véhicules terrestres (autres que ferroviaires), les contrats de responsabilité civile pour les véhicules terrestres automoteurs, ainsi que les assurances de dommages aux biens et les contrats de responsabilité civile associée.
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 - En dernier lieu, la loi n° 2020-270 du 28 février 2022 (1) prévoit une obligation d’information de même nature en ce qui concerne les contrats d’assurance emprunteurs (2).
 
@@ -2429,7 +2328,6 @@ Dans cette optique, le législateur a entendu assurer la protection des droits d
 (1) Loi n° 2022-270 du 28 février 2022 pour un accès plus juste, plus simple et plus transparent au marché de l’assurance emprunteur. (2) Cf. articles L. 313-8 du code de la consommation et L. 113-15-3.-I du code de la mutualité. (3) Ce faisant, le législateur a élargi le choix offert par l’article L. 113-14 du code des assurances. En effet, celui-ci disposait déjà que « dans tous les cas où l’assuré a la faculté de demander la résiliation, il peut le faire à son choix, soit par une déclaration faite contre récépissé au siège social ou chez le représentant de l’assureur dans la localité, soit par acte extrajudiciaire, soit par lettre recommandée ou par envoi recommandé électronique, soit par tout autre moyen indiqué dans la police. ». (4) Ordonnance n° 2017-1433 du 4 octobre 2017 relative à la dématérialisation des relations contractuelles dans le secteur financier.
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 assurances (1) et offre la possibilité de créer des « espaces personnels » dématérialisés et mis à disposition. L’ordonnance impose en conséquence aux assureurs, aux intermédiaires et aux souscripteurs d’un contrat d’assurance de groupe certaines obligations quant à la conservation des données contenues par l’espace personnel mis à la disposition d’un assuré. (2) En dernier lieu, elle établit l’équivalence de principe entre l’envoi recommandé électronique et l’envoi par lettre recommandée et reconnait la signature électronique, tant dans le code des assurances que dans celui de la mutualité. (3)
 
@@ -2444,7 +2342,6 @@ Les représentants de la Fédération française de l’assurance soulignent cer
 (1) Article L. 111-9 du code des assurances : « Constitue un support durable, au sens du présent code, tout instrument offrant la possibilité à l’assuré, à l’assureur, à l’intermédiaire ou au souscripteur d’un contrat d’assurance de groupe de stocker des informations qui lui sont adressées personnellement, afin de pouvoir s’y reporter ultérieurement pendant un laps de temps adapté aux fins auxquelles les informations sont destinées, et qui permet la reproduction à l’identique des informations conservées ». (2) Article L. 111-11 du code de la consommation : « Lorsque l’assureur, l’intermédiaire ou le souscripteur d’un contrat d’assurance de groupe met à disposition de l’assuré un espace personnel sécurisé sur internet, il garantit l’accessibilité des informations et documents conservés dans cet espace pendant une durée adaptée à leur finalité. Pour les documents précontractuels et contractuels, cette durée ne peut être inférieure à cinq ans après la fin de la relation contractuelle. Lorsque l’assureur, l’intermédiaire ou le souscripteur envisage de ne plus rendre accessibles ces informations et documents, il doit en informer préalablement, dans un délai qui ne peut être inférieur à deux mois, l’assuré par tout moyen adapté à la situation de ce dernier. » (3) Article L. 111-12 du code des assurances : « Lorsqu’une signature est exigée, celle-ci peut être apposée par écrit ou par tout autre moyen prévu à l’article 1367 du code civil. L’envoi recommandé électronique est équivalent à l’envoi par lettre recommandée, dès lors qu’il satisfait aux exigences de l’article L. 100 du code des postes et communications électroniques ». Même dispositif à l’article L. 221-6-7 du code de la mutualité. (4) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 119, juillet 2022.
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 Même en l’absence de données consolidées, il semble que les modalités d’usage des outils d’information et de communication, voire les pratiques de certains opérateurs, ne garantissent pas nécessairement le respect du parallélisme des formes prévu la loi. Les assurés peuvent rencontrer des difficultés similaires à celles décrites précédemment en ce qui concerne les contrats de consommation (1).
 
@@ -2465,7 +2362,6 @@ A.  UN APPUI JURIDIQUE À LA RÉSILIATION DES CONTRATS D’ASSURANCE PAR VOIE É
 (1) Voir le commentaire de l’article 7 du projet de loi.
 
 <!-- p. 110 -->
-<!-- entete-page: — 110 — -->
 
 # La notion de « contrats d’assurance souscrits par voie électronique » se confond, pour l’essentiel, avec celle des contrats conclus à distance. En l’espèce, la notion renvoie :
 
@@ -2484,7 +2380,6 @@ L’obligation consacrée par l’article 8 vaut pour les contrats d’assurance
 (1) Les assurances affinitaires désignent toute garantie d’assurance ou d’assistance ou tout service accessoire en lien avec l’univers d’un produit ou service, présenté par un distributeur non-assureur et qui n’est pas le motif principal d’achat du client. (2) Voir le commentaire de l’article 7 du présent projet de loi.
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 ### 2. Un cadre pour le développement du « bouton de résiliation » sur le modèle allemand
 
@@ -2501,7 +2396,6 @@ Ces prescriptions n’emportent d’obligation que pour l’emplacement et la vi
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 121, juillet 2022. (2) Pour les caractéristiques du « bouton de résiliation » développé en Allemagne, voir le commentaire de l’article 7 du projet de loi. (3) Cf. articles L. 112-2-1, L. 232-3 et L.232-4 du code des assurances, L. 181-1, L. 181-3 et L. 221-18 du code de la mutualité et L. 932-26 du code de la sécurité sociale.
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 ### B. UNE ENTRÉE EN VIGUEUR EFFECTIVE D’ICI À DÉBUT 2023
 
@@ -2520,7 +2414,6 @@ Pour être ambitieux, le délai fixé par la loi n’apparait pas irréaliste, e
 # C’est la raison pour laquelle, à l’initiative de la rapporteure, la commission des affaires économiques a résolu de maintenir l’échéance fixée par le projet de loi et qu’elle a donc repoussé deux amendements destinés, pour l’un, à avancer la date d’entrée en vigueur de l’article 7, et pour l’autre, à différer sa mise en œuvre à août 2023.
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 Comme précédemment observé à propos de l’article 7, l’échéance assignée pour la prise du décret conditionnant l’application de l’article 8 ne méconnaît pas la compétence du législateur. Il ressort en effet de la jurisprudence du Conseil constitutionnel que l’entrée en vigueur d’une disposition législative ne peut être suspendue à la publication d’un décret (1).
 
@@ -2543,7 +2436,6 @@ Analogue à celle introduite à l’article 7, cette nouvelle rédaction se tend
 pouvoir d’achat , considérant n° 24 : « Le Conseil d’État observe que l’application de ces mesures aux contrats en cours à la date d’entrée en vigueur de la loi ne porte pas, eu égard à leur objectif de protection des consommateurs, une atteinte disproportionnée ni à la liberté contractuelle, ni au droit au respect des biens garantis par l’article 1er du premier protocole additionnel à la convention européenne de sauvegarde des droits de l’homme et des libertés fondamentales. ».
 
 <!-- p. 114 -->
-<!-- entete-page: — 114 — -->
 
 # de définir, sans préjudice de la spécificité des canaux par lesquels les contrats peuvent être souscrits.
 
@@ -2572,7 +2464,6 @@ En l’absence de toute mention expresse au I de l’article 9, les dispositions
 # La protection des droits des consommateurs nécessite aujourd’hui de relever de nombreux défis : la démultiplication des échanges, l’ouverture des frontières et
 
 <!-- p. 115 -->
-<!-- entete-page: — 115 — -->
 
 l’affermissement d’une économie numérique fondée sur les nouvelles technologies de l’information et de la communication renouvellent assez profondément le cadre des rapports entre professionnels et consommateurs. Ils invitent à s’interroger sur la portée et l’efficacité des outils de régulation développés par la puissance publique, notamment dans le cadre d’un droit de la consommation qui s’est progressivement étoffé et a acquis une certaine autonomie par rapport au droit civil.
 
@@ -2591,7 +2482,6 @@ Objet des articles L. 121-1 à L. 121-7 du code de la consommation, les pratique
 (1) Cf. chapitre Ier du titre II du livre Ier du code de la consommation. La catégorie des pratiques commerciales interdites présente un large champ d’application, dont relèvent notamment l’abus de faiblesse ainsi que le refus et la subordination de vente et de prestation de services.
 
 <!-- p. 116 -->
-<!-- entete-page: — 116 — -->
 
 - en premier lieu, la création d’une confusion avec un autre bien ou service, une marque, un nom commercial ou un autre signe distinctif d’un concurrent ;
 
@@ -2622,7 +2512,6 @@ En application de l’article L. 121-6, une pratique peut relever de cette quali
 # 5° Toute menace d’action alors que cette action n’est pas légalement possible.
 
 <!-- p. 117 -->
-<!-- entete-page: — 117 — -->
 
 ### 2. Une prévention et une répression fondées sur des sanctions pénales et civiles
 
@@ -2645,7 +2534,6 @@ Par ailleurs, la sanction de ces pratiques commerciales déloyales peut donner �
 (1) Article L. 132-4 du code de la consommation. Sur le fondement de cette disposition, le tribunal peut également ordonner la diffusion, aux frais de la personne condamnée, d’une ou de plusieurs annonces rectificatives.
 
 <!-- p. 118 -->
-<!-- entete-page: — 118 — -->
 
 - pour la répression des pratiques commerciales agressives, le régime établi par le code de la consommation comporte également des sanctions civiles, en l’occurrence la possibilité d’obtenir la nullité du contrat conclu (en vertu de l’article L. 132-10 du code de la consommation).
 
@@ -2670,7 +2558,6 @@ Dans l’accomplissement de ses missions, la DGCCRF dispose de prérogatives de 
 (1) Décret n° 2001-1178 du 12 décembre 2001 relatif à la direction générale de la concurrence, de la consommation et de la répression des fraudes.
 
 <!-- p. 119 -->
-<!-- entete-page: — 119 — -->
 
 D’après l’étude d’impact (1), un tel dispositif présente l’avantage de permettre aux agents de la DGCCRF de prendre connaissance d’informations concernant certains opérateurs soupçonnés d’avoir commis des infractions multiples et constatées par plusieurs corps de contrôle.
 
@@ -2687,7 +2574,6 @@ L’article L. 521-3-1 du même code confère à la direction le pouvoir de pron
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 125, juillet 2022.
 
 <!-- p. 120 -->
-<!-- entete-page: — 120 — -->
 
 ### 2. Des aménagements procéduraux envisageables
 
@@ -2706,7 +2592,6 @@ La question se pose en particulier dans le cadre de la mise en œuvre d’une co
 (1) Article L. 214-4 du code de la sécurité intérieure. (2) Article L. 232-20 du code du sport. (3) Article 4 de la loi n° 2021-1729 du 22 décembre 2021 pour la confiance dans l’institution judiciaire.
 
 <!-- p. 121 -->
-<!-- entete-page: — 121 — -->
 
 parcellaires ou inexactes », à « mettre fin à un trouble à l’ordre public » ainsi qu’à sauvegarder « tout autre impératif d’intérêt public ». La différence de traitement entre les agents de la DGCCRF, privés d’une telle possibilité, et les OPJ ne semble pas fondée en pratique, compte tenu du concours que ceux-là peuvent apporter à l’action de la justice.
 
@@ -2727,7 +2612,6 @@ Ces articles visent les situations dans lesquelles un professionnel obtient la s
 (1) Sous-section 1 de la section 1 du chapitre II du titre III du livre Ier du code de la consommation. (2) Sous-section 2 de la section 1 du chapitre II du titre III du livre Ier du code de la consommation.
 
 <!-- p. 122 -->
-<!-- entete-page: — 122 — -->
 
 # aggravante ainsi formalisée évoque l’infraction de tromperie réprimée par l’article L. 441-1 du code de la consommation.
 
@@ -2754,7 +2638,6 @@ Toutefois, au vu des éléments recueillis au cours des auditions, le recours à
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 126, juillet 2022.
 
 <!-- p. 123 -->
-<!-- entete-page: — 123 — -->
 
 ### 2. Un relèvement sensible du quantum des peines encourues en cas de circonstances aggravantes
 
@@ -2777,7 +2660,6 @@ Du reste, le dispositif porté par l’article 9 paraît cohérent avec l’évo
 (1) Cf. notamment la directive 2005/29/CE du Parlement européen et du Conseil du 11 mai 2005 relative aux pratiques commerciales déloyales des entreprises vis-à-vis des consommateurs dans le marché intérieur et modifiant la directive 84/450/CEE du Conseil et les directives 97/7/CE, 98/27/CE et 2002/65/CE du Parlement européen et du Conseil et le règlement (CE) n° 2006/2004 du Parlement européen et du Conseil (dite «directive sur les pratiques commerciales déloyales»).
 
 <!-- p. 124 -->
-<!-- entete-page: — 124 — -->
 
 # directive 2019-2161 du 27 novembre 2019 dite « Omnibus », qui avait pour objectif une meilleure application des règles de l’Union en matière de protection du consommateur (1).
 
@@ -2796,7 +2678,6 @@ Au regard de son dispositif, ainsi que des précisions apportées par l’étude
 - des règles organisant la liberté des prix et de la concurrence, fixées par le livre IV du code de commerce (5) : celui-ci rassemble notamment les normes qui fondent la prévention et la répression des pratiques anticoncurrentielles, ainsi que le contrôle des concentrations économiques ; il traite également des conditions (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 131, juillet 2022. (2) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, pp. 126-129, juillet 2022. (3) Assemblée générale du Conseil d’État, Avis sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat (NOR : ECOX2217989 L), considérant 25, p. 10, juillet 2022. (4) Articles L. 511 à L. 541-3 du code de la consommation. (5) Articles L. 410-1 à L. 490-14 du code de commerce.
 
 <!-- p. 125 -->
-<!-- entete-page: — 125 — -->
 
 # de la transparence des marchés, des pratiques restrictives de concurrence et d’autres pratiques prohibées.
 
@@ -2817,7 +2698,6 @@ La réalisation de cet objectif donnerait lieu à une modification de l’articl
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 130, juillet 2022. (2) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, pp. 128 et 130, juillet 2022.
 
 <!-- p. 126 -->
-<!-- entete-page: — 126 — -->
 
 # Aux termes de l’étude d’impact (1), l’ordonnance aurait pour objet de modifier le code de la consommation, le code de commerce et le code de procédure pénale afin d’instaurer un dispositif de publicité applicable à :
 
@@ -2840,7 +2720,6 @@ Le premier alinéa du II de l’article 9 limite la durée de l’habilitation d
 (1) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 130, juillet 2022. (2) Étude d’impact sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, p. 131, juillet 2022. (3) Loi n° 2021-1729 du 22 décembre 2021 pour la confiance dans l’institution judiciaire.
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 Au regard des usages entourant le recours à l’article 38 de la Constitution, les délais prévus par le projet de loi ne peuvent être tenus pour déraisonnables ou anormaux. Ils paraissent de nature à favoriser un travail technique abouti et à permettre un examen des dispositifs élaborés, de sorte que le Parlement puisse exercer sa vigilance en temps utile par rapport à l’examen du projet de loi.
 
@@ -2855,7 +2734,6 @@ La commission des affaires économiques a émis un avis favorable à l’adoptio
 # * * *
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 # Article 9 bis (nouveau) Taux d’intérêt légaux pour non-remboursement ou non-rétablissement d’un compte bancaire objet d’une opération de paiement non autorisée et signalée
 
@@ -2880,7 +2758,6 @@ L’article L. 133-18 du code monétaire et financier vise à protéger les util
 # La protection ainsi assurée par le code monétaire et financier suppose que l’utilisateur du service de paiement ait signalé l’opération de paiement non autorisée dans des conditions prévues par l’article L. 133-24 du même code. Par ailleurs, le
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 prestataire de services de paiement ou l’établissement gestionnaire du compte peuvent s’exonérer de leur obligation s’il a de bonnes raisons de soupçonner une fraude de l’utilisateur du service de paiement et s’il communique ces raisons par écrit à la Banque de France.
 
@@ -2903,7 +2780,6 @@ Les dispositions introduites à l’article L. 133-18 ne modifient pas les condi
 # * *
 
 <!-- p. 130 -->
-<!-- entete-page: — 130 — -->
 
 ### TITRE III SOUVERAINETÉ ÉNERGÉTIQUE
 
@@ -2934,7 +2810,6 @@ Afin d’assurer son approvisionnement, la France est contrainte d’importer la
 - soit au moyen de terminaux méthaniers. Le gaz naturel est alors acheminé par bateau, depuis les pays producteurs vers les pays importateurs, sous forme liquide. Il est ensuite regazéifié au niveau d’un port grâce à un terminal méthanier, afin de pouvoir être injecté dans les réseaux de transport.
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 La France est donc largement tributaire de ses importations de gaz naturel. En 2020, celui-ci représentait 15,8 % de la consommation d’énergie primaire en France (1). La même année, la France s’approvisionnait principalement auprès de la Norvège (36 % du total des entrées brutes), de la Russie (17 %), suivis par l’Algérie et les Pays-Bas (8 % chacun) (2).
 
@@ -2951,7 +2826,6 @@ Les infrastructures de stockage sont gérées par les opérateurs de stockage et
 Teréga).
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 ### B. LES DISPOSITIONS ENCADRANT LE STOCKAGE DU GAZ NATUREL EN FRANCE ONT ÉTÉ RÉCEMMENT RÉFORMÉES
 
@@ -2972,7 +2846,6 @@ Afin de garantir un stockage de gaz naturel satisfaisant, la loi n° 2017-1839 p
 (1) Loi n° 2017-1839 du 30 décembre 2017 mettant fin à la recherche ainsi qu’à l’exploitation des hydrocarbures et portant diverses dispositions relatives à l’énergie et à l’environnement. (2) Ordonnance n° 2018-1165 du 19 décembre 2018 modifiant les missions et les obligations incombant aux gestionnaires de réseaux de transport, aux fournisseurs, aux opérateurs d’infrastructures de stockage et aux opérateurs de terminaux méthaniers en matière de fonctionnement du système gazier et définissant les règles relatives au délestage de la consommation de gaz naturel. (3) Arrêté du 13 mai 2022 relatif aux stocks minimaux de gaz naturel pour garantir la sécurité d’approvisionnement en gaz naturel pendant la période comprise entre le 1er novembre 2022 et le 31 mars 2023. (4) Arrêté du 9 mai 2018 précisant certaines dispositions relatives au stockage souterrain de gaz naturel. (5) Article L. 421-5-1 du code de l’énergie.
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 Les opérateurs de stockage sont rémunérés par le revenu de ces enchères. Une compensation est prévue en cas de revenu insuffisant à l’issue des enchères par rapport au coût supporté par les opérateurs de stockage : un terme tarifaire stockage, intégré au tarif d’utilisation des réseaux de transport de gaz, est alors reversé, en complément, à ces opérateurs. À l’inverse, si le montant des enchères procure un revenu supérieur aux coûts supportés, l’excédent de recettes est reversé aux gestionnaires du réseau de transport de gaz naturel. C’est la CRE qui définit les modalités précises de ces ajustements tarifaires.
 
@@ -2999,7 +2872,6 @@ Le fonctionnement actuel de la régulation du stockage de gaz naturel en France 
 (1) https://www.cre.fr/Actualites/le-stockage-de-gaz-en-france
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 # de stockage de gaz naturel a permis d’assurer le niveau de souscription des capacités de stockage voulu ».
 
@@ -3022,7 +2894,6 @@ Compte tenu des tensions sur l’approvisionnement en gaz précédemment rappel�
 (UE) 2017/1938 et (CE) n° 715/2009 en ce qui concerne le stockage de gaz.
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 - « sécuriser un éventuel remplissage anticipé ou renforcé des infrastructures de stockage », d’autre part.
 
@@ -3051,7 +2922,6 @@ Concrètement, la mesure a pour but de « pouvoir fixer une trajectoire de rempl
 # En lien direct avec l’établissement d’une trajectoire de remplissage, l’article 10 du projet de loi modifie les obligations incombant aux opérateurs de stockage, d’une part, et aux fournisseurs, d’autre part, en matière de stockage de gaz naturel :
 
 <!-- p. 136 -->
-<!-- entete-page: — 136 — -->
 
 - l’article 10 modifie l’article L. 421-6 du code de l’énergie : seuls les fournisseurs devront constituer des stocks complémentaires, sur décision ministérielle, en cas de capacités souscrites insuffisantes. Cela signifie que les opérateurs de stockage ne pourront plus être sollicités pour assurer cette mission ;
 
@@ -3076,7 +2946,6 @@ Un tel système permettra de renforcer la sécurité d’approvisionnement en ga
 La commission a adopté l’amendement CE231 de la rapporteure, qui permet de préciser la définition de la trajectoire annuelle de remplissage et celle de l’objectif minimal de remplissage des infrastructures imposés aux opérateurs de stockage. Il est indiqué que la trajectoire est composée d’objectifs intermédiaires de remplissage ainsi que d’un objectif minimal de remplissage au 1er novembre.
 
 <!-- p. 137 -->
-<!-- entete-page: — 137 — -->
 
 L’adoption de l’amendement CE229 de la rapporteure conduit à renvoyer à une délibération de la CRE la définition des modalités techniques de constitution et de cession des stocks par les opérateurs de stockage, plutôt qu’à un décret, s’agissant de mesures particulièrement techniques.
 
@@ -3105,7 +2974,6 @@ Le gaz naturel est aujourd’hui acheminé des sites de stockage, des points d�
 (1) Un millier de sites très consommateurs sont ainsi directement raccordés à un réseau de transport, selon l’étude d’impact accompagnant le projet de loi.
 
 <!-- p. 138 -->
-<!-- entete-page: — 138 — -->
 
 Aux termes des articles L. 431-3 et L. 432-11 du code de l’énergie, ce sont les gestionnaires de réseaux qui sont responsables de l’équilibre du réseau dont ils ont la charge. Afin de garantir l’équilibrage des flux et la sécurité d’approvisionnement, il existe divers mécanismes de flexibilité permettant d’ajuster au mieux l’offre et la demande en gaz naturel. Cela permet donc de sécuriser la livraison des consommateurs finals. En particulier, deux mécanismes de flexibilité font intervenir les grands consommateurs de gaz naturel :
 
@@ -3126,7 +2994,6 @@ Aucun contrat d’interruptibilité garantie n’a été signé à ce jour, selo
 (1) Voir les articles R. 434-1 à R. 434-4 du code de l’énergie.
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 ### 2. L’interruptibilité secondaire
 
@@ -3147,7 +3014,6 @@ Afin d’augmenter les capacités de flexibilité des réseaux, l’article 11 �
 (1) Il existe cependant une réduction du tarif d’utilisation des réseaux de transport de gaz naturel pour les consommateurs de gaz naturel qui souscrivent de tels contrats d’interruptibilité.
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 # ailleurs, indiqué à votre rapporteure que les consultations opérées en amont ont permis de confirmer l’intérêt pour ce dispositif de certains consommateurs industriels de gaz naturel raccordés à un réseau de distribution.
 
@@ -3174,7 +3040,6 @@ L’article 12 octroie au ministre chargé de l’énergie des prérogatives imp
 - si, à cette première menace, s’ajoute une menace sur la sécurité d’approvisionnement en électricité, le ministre peut réquisitionner ces installations.
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 ### I. L’ÉTAT DU DROIT : EN MATIÈRE D’ÉNERGIE, DES MESURES DE SAUVEGARDE DE PORTÉE TRÈS GÉNÉRALE EN CAS DE CRISE
 
@@ -3193,7 +3058,6 @@ L’équilibre des réseaux peut être menacé par divers facteurs comme, par ex
 (1) Article L. 141-8 du code de l’énergie. (2) Articles L. 143-1 à L. 143-8 du code de l’énergie. (3) Article L. 143-4 du code de l’énergie.
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 ### II. LES DISPOSITIONS PROPOSÉES : UN DISPOSITIF SPÉCIFIQUE DE
 
@@ -3218,7 +3082,6 @@ Un article L. 143-6-1 nouveau est donc inséré dans le code de l’énergie, qu
 - si la sécurité d’approvisionnement en électricité est également menacée, le ministre peut réquisitionner les services exploitant ces installations, afin que ces dernières fonctionnent « uniquement selon les directives et sous le contrôle des opérateurs [que le ministre] désigne ».
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 Il s’agit donc, pour l’État, de pouvoir disposer des moyens de production d’électricité à partir de gaz naturel lorsque la sécurité d’approvisionnement – et donc l’équilibre des réseaux – est menacée. Le ministère de la transition énergétique précise qu’ « il s’agit ici de donner la possibilité, lorsque la sécurité d’approvisionnement est en jeu, de limiter le fonctionnement des centrales (pour économiser le gaz) totalement ou en le ciblant sur des périodes de pointe de demande électrique (durant lequel le fonctionnement serait requis), sans s’en remettre uniquement aux signaux de marché ».
 
@@ -3231,7 +3094,6 @@ Les pouvoirs octroyés au ministre chargé de l’énergie par l’article 12 so
 Le Conseil d’État souligne également, s’agissant de tels pouvoirs, qu’ils sont « précisément encadrés, limités dans le temps et strictement proportionnés à la gravité de la menace pesant sur les réseaux », comme l’exige la jurisprudence en la matière. Le 5° de l’article 12 dispose en effet que les mesures de suspension ou de restriction d’activité ou de réquisition ne s’appliquent que « pendant la durée strictement nécessaire » pour assurer la sécurité d’approvisionnement du pays et sont « proportionnées » à la gravité de cette menace. La décision du ministre chargé de l’énergie doit être motivée et préciser « sa durée d’application et les modalités de sa mise en œuvre » (dernier alinéa du 2° de l’article L. 143-6-1 nouveau du code de l’énergie).
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 # Une indemnisation de l’exploitant concerné est prévue, à hauteur des pertes matérielles, directes et certaines dues à la décision de réquisition, de restriction ou de suspension :
 
@@ -3256,7 +3118,6 @@ L’amendement CE99 exclut des installations de production qui peuvent être ré
 # La commission des affaires sociales a adopté cet article, sur lequel la commission des affaires économiques avait émis un avis favorable.
 
 <!-- p. 145 -->
-<!-- entete-page: — 145 — -->
 
 # Article 13 Possibilité de maintenir en exploitation un terminal méthanier flottant pour garantir la sécurité d’approvisionnement en gaz naturel
 
@@ -3285,7 +3146,6 @@ Il n’existe actuellement en France que des terminaux méthaniers terrestres, q
 (1) https://www.grtgaz.com/medias/actualites/reduction-flux-gaz
 
 <!-- p. 146 -->
-<!-- entete-page: — 146 — -->
 
 11 térawattheures pouvoir calorifique supérieur (TWh PCS) pour 2022 et de 13 TWh PCS pour 2023, selon l’étude d’impact du projet de loi. Celle-ci précise aussi que les terminaux de Dunkerque et de Montoir « ont lancé des processus d’optimisation visant à accroître dans des proportions plus modestes la capacité de ces terminaux ».
 
@@ -3308,7 +3168,6 @@ Il existe un régime dérogatoire à ce droit d’accès des tiers, prévu à l�
 (1) Article L. 111-97 du code de l’énergie (2) Article L. 452-2 du code de l’énergie (3) Arrêté du 18 février 2010 autorisant la société Dunkerque LNG à bénéficier d’une exemption à l’accès régulé des tiers pour son projet de terminal méthanier à Dunkerque
 
 <!-- p. 147 -->
-<!-- entete-page: — 147 — -->
 
 # auquel sont soumis les terminaux méthaniers terrestres, ne lui est pas applicable ».
 
@@ -3331,7 +3190,6 @@ Le terminal méthanier flottant demeure donc un navire et c’est cette nature p
 - possibilité d’un régime dérogatoire au droit d’accès des tiers mentionné à l’article L. 111-109 du même code.
 
 <!-- p. 148 -->
-<!-- entete-page: — 148 — -->
 
 ### II. LES DISPOSITIONS PROPOSÉES : LA POSSIBILITÉ D’OBLIGER UN OPÉRATEUR DE TERMINAL MÉTHANIER FLOTTANT AU MAINTIEN EN EXPLOITATION DE SON INSTALLATION
 
@@ -3354,7 +3212,6 @@ Les dispositions sur le droit d’accès des tiers sont adaptées en ce qu’ell
 - les tarifs d’utilisation des réseaux de transport couvrent l’ensemble des coûts supportés par l’opérateur du terminal en raison de son maintien en exploitation, « dans la mesure où ces coûts correspondent à ceux d’un opérateur efficace » ;
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 - les gestionnaires de réseau de transport de gaz naturel reversent leur dû aux opérateurs, selon des modalités fixées par la CRE ;
 
@@ -3379,7 +3236,6 @@ La commission a adopté l’amendement CE104 de notre collègue Marie-Noëlle Ba
 (1) Voir commentaire de l’article 10 du projet de loi
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 # Article 14 Régime procédural dérogatoire applicable à la construction des infrastructures nécessaires au raccordement d’un terminal méthanier flottant dans le port du Havre
 
@@ -3408,7 +3264,6 @@ Un terminal méthanier flottant présente l’avantage, par rapport à un termin
 TWh par an : https://www.grtgaz.com/medias/actualites/reduction-flux-gaz
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 # terminal méthanier flottant nécessite des délais de raccordement moins importants qu’un terminal méthanier terrestre.
 
@@ -3431,7 +3286,6 @@ Un tel projet peut être soumis, le cas échéant, à évaluation environnementa
 (1) Voir p. 153 de l’étude d’impact du projet de loi. (2) Articles R. 122-2 et R. 122-17 du code de l’environnement.
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 Les dispositions encadrant le recours à une telle dérogation figurent à l’article 2, paragraphe 4, de la directive 2011/92/UE (1). La dispense d’évaluation environnementale n’est permise que « lorsque l’application desdites dispositions entraînerait une atteinte à la finalité du projet, pour autant que les objectifs de la présente directive soient atteints ». Un certain nombre d’obligations incombent néanmoins aux États membres lorsqu’une évaluation n’est pas réalisée, afin d’assurer la bonne prise en compte des incidences environnementales du projet, en particulier :
 
@@ -3454,7 +3308,6 @@ Une transposition ponctuelle de dispositions de la directive 2011/92/UE est ains
 (1) Directive 2011/92/UE du Parlement européen et du Conseil du 13 décembre 2011 concernant l’évaluation des incidences de certains projets publics et privés sur l’environnement, modifiée par la directive 2014/52/UE du Parlement européen et du Conseil du 16 avril 2014.
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 ### 1. L’avis du Conseil d’État confirme la possibilité de recourir à un régime procédural dérogatoire pour un projet spécifiquement désigné
 
@@ -3481,7 +3334,6 @@ Une transposition ponctuelle de dispositions de la directive 2011/92/UE est ains
 # Le régime dérogatoire mis en place ne prive pas l’autorisation de construction de la canalisation de toute garantie environnementale : il aménage le droit existant pour permettre d’accélérer et de simplifier certaines procédures préalables à la mise en service du terminal méthanier flottant.
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 Le I de l’article 14 dispose ainsi que l’instruction du projet peut être conduite selon tout ou partie des règles dérogatoires prévues à l’article 14 « lorsque l’application des règles de droit commun serait incompatible avec la finalité poursuivie par le projet, en particulier sa date de mise en service ».
 
@@ -3506,7 +3358,6 @@ Le V de l’article dresse la liste des éléments à fournir pour la demande d�
 # Le VI de l’article permet de lancer les travaux soumis au seul régime déclaratif et nécessaires pour préparer la pose et la construction de la canalisation avant l’obtention de l’autorisation, lorsqu’ils sont réalisés dans un milieu déjà artificialisé.
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 Le VII de l’article ouvre la possibilité de limiter les travaux d’archéologie préventive à réaliser au seul cas où les travaux de construction de la canalisation et des infrastructures associées sont susceptibles d’avoir un impact « notable et direct » sur le patrimoine archéologique.
 
@@ -3527,7 +3378,6 @@ La commission a adopté l’amendement CE106 de Mme Marie-Noëlle Battistel, qui
 # * *
 
 <!-- p. 156 -->
-<!-- entete-page: — 156 — -->
 
 # CHAPITRE II Dispositions relatives à la sécurité d’approvisionnement en électricité
 
@@ -3554,7 +3404,6 @@ L’article 1er de l’ordonnance précise que seuls les salariés dont l’entr
 (1)  Le décret n°2019-1467 du 26 décembre 2019 instaure un plafond d’émission de gaz à effet de serre pour les installations de production d’électricité à partir de combustibles fossiles à 0,7 kilotonne d’équivalents CO2 par mégawatt.
 
 <!-- p. 157 -->
-<!-- entete-page: — 157 — -->
 
 # Gardanne-Meyreuil, les salariés des centrales du Havre et de Cordemais ayant été reclassés en interne par Électricité de France (EDF).
 
@@ -3575,7 +3424,6 @@ Dans une logique d’incitation au retour à l’emploi, le salarié bénéficia
 Dans le cadre de la fermeture de la centrale Émile Huchet, son exploitant Gazel Énergie a mis en place un document unilatéral portant plan de sauvegarde de l’emploi (PSE), homologué par l’administration le 31 mars 2021. Ce document prévoit que tous les salariés concernés se voient proposer un congé de reclassement de douze mois, pouvant être porté à dix-huit mois pour les salariés âgés de quarante-cinq et plus, avec une allocation de reclassement égale à 65 % de la rémunération brute des douze derniers mois, conformément aux dispositions de l’ordonnance n° 2020-921.
 
 <!-- p. 158 -->
-<!-- entete-page: — 158 — -->
 
 Le plan de sauvegarde de l’emploi prévoyait 87 départs volontaires pour le site de Saint-Avold. Selon les informations communiquées à votre rapporteure par les services du ministère chargé de la transition énergétique, 3 salariés sont partis avant la conclusion du PSE, 7 ont fait valoir leurs droits à la retraite depuis mars, 7 autres sont déjà reclassés et un dernier est en cours de reconversion.
 
@@ -3596,7 +3444,6 @@ La réouverture de la centrale de Saint-Avold suppose le recrutement de personne
 (1) Étude d’impact du projet de loi, p. 161.
 
 <!-- p. 159 -->
-<!-- entete-page: — 159 — -->
 
 des centrales à charbon en cas de menace sur la sécurité d’approvisionnement en électricité du pays, et ce, dès le 1er juillet (IV de l’article). La proximité du risque justifie en effet un lancement anticipé du processus de recrutement. L’article 15 ouvre cette faculté pour toutes les centrales à charbon fermées ; mais il ne concernera, dans les faits, que celle de Saint-Avold.
 
@@ -3613,7 +3460,6 @@ Le présent article introduit un article 21 bis au sein de l’ordonnance n° 20
 (1) Avis n° 405548 sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat. (2) Même source.
 
 <!-- p. 160 -->
-<!-- entete-page: — 160 — -->
 
 - Le I ouvre un nouveau cas, très délimité, autorisant le recours aux contrats de travail à durée déterminée (CDD) ou aux contrats de mission aux entreprises ayant mis en œuvre un PSE – en l’espèce, Gazel Énergie –, en sus des cas mentionnés aux articles L. 1242-2, L. 1242-3, L. 1251-6 et L. 1251-7 du code du travail : celui d’une reprise temporaire d’activité résultant de la mise en œuvre, par l’autorité administrative, de la faculté ouverte par l’article 16 du présent projet de loi pour faire face aux menaces sur l’approvisionnement en électricité.
 
@@ -3630,7 +3476,6 @@ Le présent article introduit un article 21 bis au sein de l’ordonnance n° 20
 - Enfin, le IV circonscrit l’application de ce nouvel article 21 bis à la période courant du 1er juillet 2022 au 31 décembre 2023, démontrant le caractère exceptionnel des dérogations apportées au code du travail.
 
 <!-- p. 161 -->
-<!-- entete-page: — 161 — -->
 
 ### III. LA POSITION DE LA COMMISSION
 
@@ -3661,7 +3506,6 @@ Conformément à la promesse du Président de la République de fermer l’ensem
 (1) Cf. II de l’article L. 311-5-3 du code de l’énergie.
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 # 700 heures par an (1). Cela devait en particulier conduire à la fermeture progressive des quatre dernières centrales à charbon encore en activité au moment du vote de la loi.
 
@@ -3678,7 +3522,6 @@ Selon l’article L. 311-1 du code de l’énergie, l’exploitation d’une ins
 (1) Cette durée est abaissée à 500 heures par an pour les centrales à fioul en application de la directive européenne sur les émissions industrielles (directive 2010/75/UE dite IED), en raison de leurs émissions d’oxydes d’azote (NOx).
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 # Le décret du 26 décembre 2019 précité s’inscrivait précisément dans cette trajectoire.
 
@@ -3695,7 +3538,6 @@ Pour sécuriser le passage de l’hiver 2021-2022 dans un contexte d’indisponi
 - 0,6 kilotonne d’équivalents dioxyde de carbone par mégawatt de puissance électrique installée entre le 1er mars 2022 et le 31 décembre 2022.
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 # Cela n’a pourtant pas suffi et la France a dû recourir à des importations massives d’électricité, parfois proches du seuil technologique maximum, pour faire face à ses besoins lors du dernier hiver.
 
@@ -3716,7 +3558,6 @@ Un projet de décret, en consultation publique jusqu’au 21 juillet 2022, prév
 # Même avec un tel rehaussement, la production d’électricité à partir de charbon resterait marginale en France (de l’ordre de 1 %).
 
 <!-- p. 165 -->
-<!-- entete-page: — 165 — -->
 
 Toutefois, eu égard au caractère primordial de la lutte contre l’effet de serre, il est apparu nécessaire, à la fois, de confirmer la possibilité légale de relever ces plafonds au regard des impératifs de sécurité d’approvisionnement en électricité, en confortant son fondement juridique, et de lui associer, en contrepartie, une obligation de compensation carbone renforcée.
 
@@ -3739,7 +3580,6 @@ Cela concernera le prochain hiver ; mais l’article 16 dessine aussi un cadre j
 # L’article 16 prévoit que le décret rehaussant le plafond d’émissions des centrales à combustibles fossiles devra imposer aux exploitants des installations concernées une compensation spécifique des émissions de gaz à effet de serre résultant de ce rehaussement – ou plus exactement des émissions supplémentaires générées par la remobilisation effective des centrales, le nouveau plafond n’étant qu’un maximum.
 
 <!-- p. 166 -->
-<!-- entete-page: — 166 — -->
 
 Si le premier alinéa de l’article 16 renvoie au décret de rehaussement la définition du niveau et des modalités de la nouvelle compensation, le second alinéa précise que cette obligation de compensation ne dispense pas les exploitants de leurs obligations de restitution des quotas carbone définies par le marché carbone européen (également appelé EU ETS) et transcrites dans l’article L. 229-7 du code de l’environnement. Elle viendrait s’ajouter aux obligations déjà existantes.
 
@@ -3756,7 +3596,6 @@ Afin d’en limiter les répercussions climatiques, le projet de décret prévoi
 (1) Avis n° 405548 sur un projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat. (2) Pour rappel, une centrale à charbon émet 1 058 grammes d’équivalents en dioxyde de carbone par kilowattheure (geqCO2/kWh) contre 6 grammes pour l’électricité nucléaire, 418 pour une centrale au gaz et 730 pour une centrale au fioul.
 
 <!-- p. 167 -->
-<!-- entete-page: — 167 — -->
 
 par exemple des boisements, la reconstitution de peuplements forestiers dégradés, l’accompagnement de la transition vers des pratiques agricoles vertueuses, la plantation de haies, etc. Il convient cependant d’observer que la réduction ou l’absorption des émissions se fera dans un calendrier différé par rapport aux émissions de CO2 dues au fonctionnement des centrales. Aussi l’impact climatique, bien qu’atténué, ne sera pas immédiatement annulé.
 
@@ -3775,7 +3614,6 @@ L’obligation de compensation renchérirait alors d’environ 24,75 euros par M
 # La commission a adopté deux amendements rédactionnels de sa rapporteure
 
 <!-- p. 168 -->
-<!-- entete-page: — 168 — -->
 
 # (CE265 et 266) ainsi qu’un amendement CE264 qui réécrit le premier alinéa de cet article, afin :
 
@@ -3804,7 +3642,6 @@ L’article 17 permet de transférer les volumes d’électricité relevant du d
 Le mécanisme de l’ARENH a été mis en place par la loi n° 2010-1488 du 7 décembre 2010 portant nouvelle organisation du marché de l’électricité (dite « loi NOME »), dans le double objectif d’ouvrir effectivement à la concurrence un marché de la fourniture d’électricité dominé par Électricité de France (EDF) et de permettre aux consommateurs français de continuer à bénéficier de prix compétitifs, car reflétant les coûts amortis du parc nucléaire historique, quel que soit leur choix
 
 <!-- p. 169 -->
-<!-- entete-page: — 169 — -->
 
 # de fournisseur. Il est la contrepartie de la mise en extinction des tarifs réglementés de vente d’électricité (TRVE).
 
@@ -3819,7 +3656,6 @@ Conçu comme une solution transitoire, le dispositif prendra fin le 31 décembre
 (1) Un guichet de mi-année est également organisé au cours de cette année civile pour permettre aux fournisseurs d’ajuster, le cas échéant, leurs réservations (cf. le commentaire de l’article 18).
 
 <!-- p. 170 -->
-<!-- entete-page: — 170 — -->
 
 ### I. LE DROIT EN VIGUEUR : UN DISPOSITIF DE FOURNITURE DE SECOURS EN ÉLECTRICITÉ À OPTIMISER AVANT DE LE FINALISER
 
@@ -3838,7 +3674,6 @@ La CRE y souligne une lacune du dispositif légal de l’ARENH qui réduirait no
 (1) Cf. délibération n° 2021-315 précitée.
 
 <!-- p. 171 -->
-<!-- entete-page: — 171 — -->
 
 # Le Gouvernement a alors suspendu la publication du cahier des charges du futur appel à candidatures et, par suite, l’organisation de cette sélection jusqu’à ce que cette difficulté soit résolue.
 
@@ -3859,7 +3694,6 @@ S’agissant de sujets très techniques, la version initiale du projet de loi pr
 Les autres alternatives seraient extrêmement complexes, voire impossibles à mettre en œuvre ou économiquement non viables – transfert des droits par tranche pour suivre de plus près les éventuelles sorties avant la fin de l’année des clients repris (ce qui implique un suivi fin de milliers de comptes), réattribution des droits ARENH par les procédures habituelles (mécanisme lourd et chronophage, qui ne garantirait pas, au demeurant, que ces droits reviennent aux fournisseurs ayant récupéré les clients auxquels ils étaient initialement attachés), obligation pour un fournisseur de secours sélectionné de constituer par anticipation une réserve d’électricité de secours pour des prises en charge futures (montant impossible à estimer et atteinte à l’équité résultant de la charge qui leur est imposée, résultant du différentiel de coût entre ce qu’ils auraient à payer pour les volumes ARENH et les prix des marchés où ils s’approvisionneront quand ils récupèreront les clients), etc.
 
 <!-- p. 172 -->
-<!-- entete-page: — 172 — -->
 
 Au demeurant, la CRE souligne qu’elle travaille avec les services du ministère chargé de la transition énergétique à prévenir les situations de défaillance, en renforçant la vérification des capacités des sociétés sollicitant une autorisation de vente sur le marché français à faire face à leurs engagemetns.
 
@@ -3878,7 +3712,6 @@ Il convient cependant de souligner qu’EDF restera dans sa position spécifique
 # * * *
 
 <!-- p. 173 -->
-<!-- entete-page: — 173 — -->
 
 # Article 18 Supprimer le guichet ARENH de mi-année
 
@@ -3903,7 +3736,6 @@ Le volume d’électricité cédé à un fournisseur est calculé, pour une ann�
 # Il revient alors à la CRE d’organiser chaque année le partage du volume global entre les différents fournisseurs, dans le cadre d’une procédure dénommée « guichet » qui détermine les droits et engagements de chacun pour l’année à venir.
 
 <!-- p. 174 -->
-<!-- entete-page: — 174 — -->
 
 ### Processus contractuel de répartition annuelle de l’ARENH
 
@@ -3940,7 +3772,6 @@ Le guichet de référence pour la ventilation annuelle des droits ARENH est orga
 # L’expérience a néanmoins montré que ces guichets de mi-année étaient peu utilisés. Jusqu’en 2017, seules 7 demandes étaient effectuées en moyenne lors de ces guichets, contre 28 aux guichets de janvier.
 
 <!-- p. 175 -->
-<!-- entete-page: — 175 — -->
 
 Dans son Rapport d’évaluation du dispositif ARENH entre 2011 et 2017, publié le 18 janvier 2018, la CRE a constaté en outre que c’étaient essentiellement des fournisseurs de grands consommateurs, généralement très stables, qui recouraient à ces guichets de mi-année. L’ampleur des évolutions semble indiquer qu’il s’agissait le plus souvent d’arbitrages financiers, jouant sur les écarts de prix entre le marché et l’ARENH, plutôt que de véritables variations de leurs besoins.
 
@@ -3963,7 +3794,6 @@ Il préserve toutefois la possibilité, pour l’autorité réglementaire, d’e
 # En tout état de cause, cet article ne revient pas sur le caractère annuel de la procédure normale d’attribution des droits ARENH, défini au premier alinéa de l’article L. 336-3 du code de l’énergie
 
 <!-- p. 176 -->
-<!-- entete-page: — 176 — -->
 
 ### III. LA POSITION DE LA COMMISSION
 
@@ -3992,7 +3822,6 @@ L’un des enjeux centraux était notamment de garantir à l’ensemble des cons
 Ce souci de sécurité pour les consommateurs au sein d’un cadre concurrentiel rénové et équilibré pour les producteurs s’est traduit par la mise en place du dispositif de l’accès régulé à l’électricité nucléaire historique (ARENH, cf. la présentation en introduction de l’article 17). Celui-ci organise la livraison aux fournisseurs alternatifs qui le demandent d’une partie de la production d’électricité d’origine nucléaire d’Électricité de France (EDF) à un prix réglementé souvent inférieur – et aujourd’hui très inférieur – aux prix des marchés.
 
 <!-- p. 177 -->
-<!-- entete-page: — 177 — -->
 
 Initialement fixé à 100 térawattheure (TWh) par an par la loi NOME, le volume global d’électricité pouvant être ainsi cédé par EDF, défini à l’article L. 336-2 du code de l’énergie, a été porté à 150 TWh (hors fourniture des pertes des gestionnaires de réseaux) depuis la loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat, dite « loi LEC ».
 
@@ -4011,7 +3840,6 @@ Le dispositif en vigueur interdisant de livrer davantage d’ARENH, les demandes
 (1) Dans le cadre du consortium Exeltium
 
 <!-- p. 178 -->
-<!-- entete-page: — 178 — -->
 
 # annuel. Ainsi, lorsque la somme des volumes maximaux des acheteurs alternatifs excède de 20 % le plafond ARENH, la CRE réduit de 20 % les droits de chaque demandeur.
 
@@ -4052,7 +3880,6 @@ Soit un surcoût de 275 M€ HT pour le premier groupe et de 360 M€ HT (440 M�
 Theory of Industry Structure (1982), la théorie des marchés contestables met l’accent sur l’importance de l’étude des conditions d’entrée et de sortie du marché considéré. Selon cette approche, un marché doit être considéré comme « contestable », c’est-à-dire soumis au jeu d’une concurrence suffisante, lorsqu’un nouvel offreur est en mesure d’y entrer et d’en sortir librement.
 
 <!-- p. 179 -->
-<!-- entete-page: — 179 — -->
 
 L’écrêtement réduit en outre la prévisibilité des prix et, par suite, la capacité des fournisseurs à établir des offres de prix pluriannuelles. Les consommateurs, notamment industriels, n’ont désormais plus de visibilité sur les prix de l’année suivante.
 
@@ -4069,7 +3896,6 @@ Pour garantir à EDF de pouvoir trouver les 20 TWh d’ARENH supplémentaires qu
 Pour limiter concomitamment le manque à gagner financier pour EDF, qui perd l’opportunité de vendre plus cher son électricité nucléaire (pour une partie du moins, car la référence du prix ARENH s’applique à une large part de ses contrats de fourniture) et le surcoût des volumes rachetés, le décret a également fixé un prix de rétrocession de 257 €/MWh, correspondant à la moyenne des prix à terme pour 2022 constatés entre le 2 et le 23 décembre 2021, cependant qu’un second arrêté du 11 mars 2022 a relevé le tarif de vente des volumes d’ARENH supplémentaires à
 
 <!-- p. 180 -->
-<!-- entete-page: — 180 — -->
 
 46,2 €/MWh. Le coût financier final reste élevé, évalué par EDF entre 8 et 10 milliards d’euros, mais le risque pour l’entreprise est stabilisé dans un contexte d’extrême volatilité des prix de marché et d’incertitudes accentuées par la guerre en Ukraine.
 
@@ -4090,7 +3916,6 @@ L’augmentation de 20 TWh du volume d’ARENH à livrer en 2022 a profité à t
 L’annulation du décret du 11 mars 2022 contraindrait les différents consommateurs à payer rétroactivement le différentiel de prix. Les représentants des entreprises et industries grandes consommatrices d’électricité ont notamment fait part à la rapporteure de leur grande inquiétude face à cette perspective – à tel point que le Comité de liaison des entreprises consommatrices d’électricité (CLEEE) a déposé un mémoire en défense du dispositif.
 
 <!-- p. 181 -->
-<!-- entete-page: — 181 — -->
 
 # L’Union des industries utilisatrices d’énergie (UNIDEN) montre, dans le tableau ci-dessous, la progression des coûts énergétiques de l’industrie et les impacts des parts ARENH à 100 TWh et à 120 TWh en 2022 sur les prix supportés.
 
@@ -4128,7 +3953,6 @@ Une validation législative doit satisfaire à plusieurs critères pour être l�
 Conseil constitutionnel, si le législateur peut modifier rétroactivement une règle de droit ou valider un acte
 
 <!-- p. 182 -->
-<!-- entete-page: — 182 — -->
 
 # Dans son avis du 4 juillet 2022, le Conseil d’État s’est attaché à vérifier chaque condition de régularité de la mesure de validation et a confirmé son respect des exigences constitutionnelles.
 
@@ -4145,7 +3969,6 @@ Quant au principe de non-ingérence du législateur dans une procédure en cours
 administratif ou de droit privé, c’est à la condition que cette modification ou cette validation respecte tant les décisions de justice ayant force de chose jugée que le principe de non-rétroactivité des peines et des sanctions et que l’atteinte aux droits des personnes résultant de cette modification ou de cette validation soit justifiée par un motif impérieux d’intérêt général. En outre, l’acte modifié ou validé ne doit méconnaître aucune règle, ni aucun principe de valeur constitutionnelle, sauf à ce que le motif impérieux d’intérêt général soit lui-même de valeur constitutionnelle. Enfin, la portée de la modification ou de la validation doit être strictement définie (CC, décision n° 2013-366 QPC du 14 février 2014, cons. 3). »
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 ### TITRE IV DISPOSITIONS RELATIVES AU TRANSPORT ROUTIER DE MARCHANDISES
 
@@ -4168,7 +3991,6 @@ L’article L. 3222-2 du code des transports précise qu’à défaut de stipula
 S’y ajoute, au II des articles précités, un dispositif d’indexation identique s’agissant spécifiquement des « charges de carburant nécessaires au fonctionnement de groupes frigorifiques autonomes », qui peuvent concerner du gazole non routier.
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 # Le non-respect, par le cocontractant d’un transporteur routier, des obligations résultant de ce dispositif d’indexation est puni d’une amende de 15 000 euros (article L. 3242-3 du code des transports).
 
@@ -4189,7 +4011,6 @@ Actuellement, les motorisations alternatives demeurent toutefois peu répandues.
 (1) Task-Force « Transition énergétique du transport routier de marchandises », conclusions intermédiaires n° 2 établies par les organisations professionnelles représentatives du secteur, mai 2022.
 
 <!-- p. 185 -->
-<!-- entete-page: — 185 — -->
 
 (B100 ou HVO). Au 1er janvier 2020, parmi les 5 700 véhicules ne roulant pas au diesel, 4 700 roulaient au GNV (1). En 2021, 4,8 % des immatriculations de poids lourds concernaient une motorisation alternative dont 1 944 immatriculations au gaz et 46 à l’électricité (2).
 
@@ -4212,7 +4033,6 @@ Cette nouvelle rédaction permet d’inclure les énergies alternatives comme le
 (RSVERO). Au 1er janvier 2020, le parc de poids lourds s’élève à 601 040 véhicules dont environs 300 000 camions. (2) Étude d’impact jointe au projet de loi. (3) Comité National Routier.
 
 <!-- p. 186 -->
-<!-- entete-page: — 186 — -->
 
 ### III. MODIFICATIONS APPORTÉES PAR LA COMMISSION
 
@@ -4221,7 +4041,6 @@ Cette nouvelle rédaction permet d’inclure les énergies alternatives comme le
 # * * *
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->
 
 # AUDITION DES MINISTRES
 
@@ -4242,7 +4061,6 @@ M. Olivier Dussopt, ministre du travail, du plein emploi et de l’insertion. Le
 (1) https://videos.assemblee-nationale.fr/video.12033680_62cc719135976.commission-des-affaires- economiques-et-commission-des-affaires-sociales--m-olivier-dussopt-mme-ag-11-juillet-2022 discussion de ce texte relatif au pouvoir d’achat, mais nous avons fait le choix de le présenter en Conseil des ministres dès la nouvelle Assemblée installée afin que celle-ci puisse l’examiner aussi rapidement que possible et qu’il entre en vigueur au plus tôt. Nombre de mesures que nous proposons sont des mesures de protection attendues par nos concitoyens, et même si les avis peuvent diverger sur telle ou telle, même s’il peut exister des désaccords sur le curseur ou le niveau de protection ou d’engagement, il y a chez nous tous – je l’espère – la volonté partagée de protéger le pouvoir d’achat de nos compatriotes.
 
 <!-- p. 188 -->
-<!-- entete-page: — 188 — -->
 
 Ce dernier est évidemment au cœur des préoccupations du Gouvernement, comme il était au cœur des préoccupations des gouvernements qui se sont succédé au cours du précédent quinquennat. Pour m’en tenir à ces quelques exemples, sous le précédent quinquennat, les impôts des ménages ont baissé de 25 milliards d’euros et le minimum vieillesse, l’allocation aux adultes handicapés (AAH) et la prime d’activité ont été revalorisés dans des proportions inédites. Plus largement, depuis 2017, nos priorités ont été de renforcer l’appareil productif et de réformer le marché du travail pour créer de la richesse et de l’emploi durable. Nous persévérons dans cette voie, celle de la croissance et du plein emploi, car nous considérons que c’est à ces seules conditions que nous pourrons améliorer de façon durable le pouvoir d’achat de nos concitoyens.
 
@@ -4255,7 +4073,6 @@ Ces mesures ont massivement soutenu le pouvoir d’achat des Français. Elles on
 Répondre à cette urgence par des mesures concrètes est le premier objectif du projet de loi – même si, la présidente Khattabi l’a rappelé, tout ne figure pas dans le texte. Il existe d’autres mesures, qui ne relèvent pas du périmètre de la loi : je pense à l’indemnité carburant pour les travailleurs, qui sera versée en octobre prochain, ou à l’aide exceptionnelle de solidarité, qui bénéficiera à près de 14 millions de personnes à la rentrée. Autant de mesures que nous pouvons prendre par voie réglementaire sans que nous ayons à prévoir une disposition législative. Qu’elles soient absentes du projet de loi signifie donc, non pas qu’elles sont abandonnées, mais que nous les mettons en œuvre d’une autre manière.
 
 <!-- p. 189 -->
-<!-- entete-page: — 189 — -->
 
 On trouvera néanmoins dans ce texte une deuxième réponse, qui consiste à mieux valoriser le travail, par la baisse pérenne des charges sociales qui pèsent sur les travailleurs indépendants, par le renforcement des dispositifs de partage de la valeur, et en s’assurant que les salariés ne voient pas leurs salaires bloqués au SMIC malgré leur ancienneté et les évolutions de postes – je pense aux conventions collectives et aux minima de branche. Je tiens, dès à présent, à préciser que valoriser le travail, ce n’est pas fragiliser nos entreprises. Ce sont elles qui créent les emplois. Je ne suis pas de ceux qui opposent le pouvoir d’achat des salariés et le résultat des entreprises. Répondre à l’urgence sans perdre de vue nos objectifs à plus long terme est aussi l’enjeu de ce projet de loi, dont je vais à présent détailler les mesures sociales.
 
@@ -4272,7 +4089,6 @@ Nous proposons de baisser les cotisations sociales des travailleurs indépendant
 Enfin, nous proposons une mesure visant à inciter les branches professionnelles à maintenir des minima conventionnels au moins au niveau du SMIC. Il s’agit de se donner les moyens de fusionner celles des branches qui présenteraient des minima durablement inférieurs au SMIC, ce qui freine la progression salariale et pénalise l’attractivité de ces secteurs. Le Gouvernement s’attelle pleinement à la résolution de ce problème. J’ai d’ailleurs réuni jeudi dernier le comité de suivi de la négociation salariale de branches – le précédent s’était tenu en décembre dernier sous la présidence de la ministre du travail de l’époque, Mme Élisabeth
 
 <!-- p. 190 -->
-<!-- entete-page: — 190 — -->
 
 Borne. Nous ne relâcherons pas nos efforts. J’ai demandé à mes services d’être particulièrement attentifs à l’état des négociations par branche sur cette question.
 
@@ -4287,7 +4103,6 @@ Mme Agnès Pannier-Runacher, ministre de la transition énergétique. Nous somme
 Depuis plusieurs mois, le système énergétique européen est sous tension. Cela se traduit par une hausse sans égale depuis des décennies des cours du carburant, du gaz et, par voie de conséquence, de l’électricité, qui s’ajoute aux tensions inflationnistes que nous observions déjà fin 2021 en raison de la reprise économique plus rapide qu’attendu après la crise sanitaire. Par ailleurs, le fonctionnement actuel du marché de l’électricité conduit les Français à être exposés partiellement aux prix des dernières centrales « appelées » à l’échelle européenne. Si cela permet d’apporter quarante jours par an de l’électricité en France, cela présente l’inconvénient de ne pas faire totalement profiter les Français des coûts compétitifs des installations qu’ils ont financées, notamment le parc nucléaire. Nos concitoyens comprennent difficilement qu’ils payent leur électricité en partie au prix du gaz alors que nous avons l’un des mix les plus décarbonés d’Europe. Il y va de l’acceptabilité sociale comme de la justice environnementale, deux enjeux qui sont au cœur de la transition. Nous devons le corriger.
 
 <!-- p. 191 -->
-<!-- entete-page: — 191 — -->
 
 Dire que nous faisons face à une crise énergétique, ce n’est pas employer des mots en vain : il s’agit du quotidien de nos concitoyens. L’augmentation des prix de l’énergie représente 60 % de l’augmentation globale des prix qu’ils subissent actuellement. Si nous sommes dans une course contre la montre, c’est donc d’abord pour protéger le pouvoir d’achat des Français en contenant la hausse des prix de l’énergie. Avec le Président de la République, nous avons pris dès le début de la crise énergétique des mesures fortes visant à protéger le pouvoir d’achat des Français, en particulier de ceux qui dépendent des énergies fossiles pour se déplacer et pour se chauffer. Avec la majorité présidentielle, nous avons mis en place un blocage des prix du gaz et de l’électricité, ainsi qu’une réduction directement à la pompe de 18 centimes par litre d’essence. Fin 2021, nous avions déjà prévu un chèque énergie exceptionnel pour nos compatriotes les plus modestes, et un chèque inflation de 100 euros, qui a bénéficié à près de 38 millions de Français. Les résultats sont là : grâce à ces mesures, nous avons contenu l’inflation à 5 % quand elle dépasse 10 % voire 20 % chez nos voisins européens. C’est moitié moins que la moyenne européenne, mais c’est encore trop, et le Gouvernement et la majorité en ont bien conscience. Grâce au bouclier tarifaire – en d’autres termes, au blocage des prix –, nous avons évité une hausse des factures des Français de 50 % sur le gaz et de 35 % sur l’électricité. Ces hausses, que l’on observe ailleurs, auraient été insupportables. Les mesures que nous avons prises n’ont pas d’équivalent en Europe. Le présent projet de loi et le projet de loi de finances rectificative (PLFR) ont vocation à poursuivre nos efforts pour protéger les Français, et je sais que tous les membres de vos commissions ont conscience de la nécessité d’agir vite, fort et efficacement.
 
@@ -4298,7 +4113,6 @@ Nous allons prendre diverses mesures, dont certaines figurent dans le présent p
 Par souci de cohérence avec nos ambitions climatiques, le texte prévoit des dispositions permettant de compenser les émissions de gaz à effet de serre liées à un éventuel fonctionnement ponctuel de la centrale à charbon de Saint-Avold, dont la fermeture est, par précaution, retardée de quelques mois. Les centrales à charbon représentaient, je le rappelle, moins de 1 % de la production d’électricité française pendant l’hiver 2021-2022. Si notre objectif demeure de ne pas avoir recours au charbon, tant que cela est possible, nous nous donnons néanmoins une sécurité afin de passer l’hiver. Enfin, pour maximiser les outils à notre disposition en cas de tension ponctuelle d’approvisionnement, nous étendons le mécanisme qui permet aux consommateurs de gaz de participer volontairement – j’y insiste – à une réduction de leur consommation en cas de tension sur le réseau. Ce mécanisme d’effacement est planifié et rémunéré. En conformité avec l’esprit de responsabilité qui est le nôtre, ces dispositions nous permettront de préparer une éventuelle situation de très forte tension cet hiver sans transiger sur notre ambition climatique.
 
 <!-- p. 192 -->
-<!-- entete-page: — 192 — -->
 
 Si nous sommes dans une course contre la montre, c’est enfin pour mettre en œuvre dès maintenant la transition énergétique et libérer les Français des énergies fossiles. C’est une nécessité absolue si l’on veut lutter contre le dérèglement climatique. La situation actuelle le démontre : libérer les Français des énergies fossiles, c’est aussi agir pour leur pouvoir d’achat, puisqu’ils ne peuvent pas du jour au lendemain changer leur véhicule, leur chaudière à fuel ou à gaz. Il est de notre responsabilité de trouver des solutions pour les accompagner dans la décarbonation de leur mode de l’ordre de transport et de leur mode de chauffage. C’est pourquoi il faut ponctuellement mettre en place un bouclier énergétique. Le PLFR prévoit en outre une augmentation de 400 millions d’euros du budget alloué au dispositif MaPrimeRénov’ et de 400 millions du bonus écologique, d’un montant maximum de 6 000 euros, qui permet d’accompagner nos compatriotes vers l’achat de véhicules électriques, que beaucoup ne peuvent pas se payer. Nous avons aussi engagé avec la Première ministre un chantier prioritaire autour de la sobriété énergétique, avec un objectif de réduction de 10 % de la consommation d’énergie d’ici à 2024, et nous avons commencé par installer des groupes de travail sur l’État, qui doit être exemplaire, sur les entreprises, avec les partenaires sociaux, et sur les surfaces commerciales, avec Mme Olivia Grégoire ; le prochain portera sur le logement. Si nous voulons réussir la transition énergétique, il faut une mobilisation collective et, en premier lieu, un effort des institutions et des acteurs privés. La sobriété énergétique appelle un changement de comportement en profondeur, qui doit être accompagné par les politiques publiques. J’ai demandé aux énergéticiens de s’emparer du sujet et d’être eux aussi exemplaires, en proposant aux Français des contrats avantageux qui valorisent leur effort de sobriété en permettant de faire plus d’économies : tarification en heures pleines / heures creuses, incitation à mieux piloter sa consommation à distance… On peut faire beaucoup. L’énergie n’est pas illimitée : la meilleure énergie est celle qu’on ne consomme pas.
 
@@ -4309,7 +4123,6 @@ Mesdames et messieurs les députés, ce projet de loi est indispensable pour nou
 Mme Olivia Grégoire, ministre déléguée auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, chargée des petites et moyennes entreprises, du commerce, de l’artisanat et du tourisme. Je tiens d’abord à dire que je me sens honorée de représenter ce soir le ministère de l’économie, des finances et de la souveraineté industrielle et numérique. C’est aussi un honneur pour moi de revenir à l’Assemblée nationale pour parler d’un sujet qui est, depuis plusieurs mois, au cœur des débats politiques et des préoccupations de nos concitoyens et, depuis plusieurs années, des combats que je mène.
 
 <!-- p. 193 -->
-<!-- entete-page: — 193 — -->
 
 Le présent projet de loi comprend deux axes. Le premier concerne le pouvoir d’achat – je suis obligée d’y faire référence en tant que ministre déléguée chargée des petites et moyennes entreprises (PME) et des indépendants. Il s’agit non seulement de protéger rapidement le pouvoir d’achat des Français qui ne peuvent pas ou plus travailler mais aussi de renforcer le pouvoir d’achat de ceux qui travaillent, en particulier dans les PME ou parmi les indépendants.
 
@@ -4326,7 +4139,6 @@ Ces mesures s’inscrivent dans la continuité de travaux engagés lors du préc
 Toujours pour protéger le consommateur, l’article 9 prévoit quant à lui de créer deux circonstances aggravantes pour mieux sanctionner les pratiques commerciales déloyales. Premier cas : lorsque la pratique a donné lieu à la conclusion d’un contrat, c’est-à-dire lorsque l’arnaque – pardonnez-moi, la pratique commerciale déloyale – a réussi et que la victime se retrouve engagée financièrement, parfois de manière significative. Deuxième cas : lorsque la pratique a été commise en bande organisée, c’est-à-dire qu’un groupe de personnes agit tout au long de la chaîne de commercialisation de dispositifs comme les économies d’énergie, le compte personnel de formation ou encore les pronostics sportifs.
 
 <!-- p. 194 -->
-<!-- entete-page: — 194 — -->
 
 Il vous a été proposé d’habiliter le Gouvernement à légiférer par ordonnance afin de préciser comment la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) pourrait organiser son action dans ce domaine, qu’il s’agisse des échanges d’informations avec les autres autorités publiques ou encore de la communication qu’elle pourra donner aux suites administratives et pénales. Cela suppose un travail interministériel assez lourd, qui prendra du temps. Nous avons pris bonne note des débats passionnants qui ont eu lieu cet après-midi. Vous avez souhaité revenir sur la forme ; nous sommes ouverts à cette possibilité d’évolution.
 
@@ -4343,7 +4155,6 @@ Le bouclier loyers sera en outre accompagné d’une revalorisation de 3,5 % des
 Au total, 5,8 millions de foyers bénéficieront de cette revalorisation, dont 2,6 millions résidant en logement social et 800 000 étudiants, pour un effort budgétaire d’environ 169 millions d’euros.
 
 <!-- p. 195 -->
-<!-- entete-page: — 195 — -->
 
 Il revient au Parlement de débattre de ces mesures et éventuellement de les enrichir. Je me réjouis, à cet égard, de l’adoption de l’article 6 cet après-midi en commission des affaires économiques et en commission des finances. Cela témoigne du fait que cette priorité est partagée par votre assemblée. Toutefois, j’ai conscience que ces mesures soulèvent chez certains d’entre vous des interrogations ; je me tiens donc, comme mes collègues, à votre disposition pour y répondre.
 
@@ -4364,7 +4175,6 @@ Les difficultés auxquelles font face une partie de nos concitoyens pour se loge
 Néanmoins, j’appelle l’attention du Gouvernement sur le fait que la mesure n’est pas compensée pour les collectivités : celles-ci devront la prendre à leur charge. Si l’on peut évidemment considérer que les collectivités locales, à l’instar de l’État et des entreprises, doivent prendre leur part, l’impact pour certaines d’entre elles sera majeur. Je me fais ici l’écho de la situation des départements les plus peuplés, particulièrement le Nord. Ce département compte ainsi 90 000 bénéficiaires du RSA. La mesure représente une charge supplémentaire de 40 millions d’euros pour la collectivité, comme me l’a indiqué son président. Il en est de même pour certaines petites communes rurales disposant de très faibles marges de manœuvre. Quelle est la position du Gouvernement sur ces situations particulières ?
 
 <!-- p. 196 -->
-<!-- entete-page: — 196 — -->
 
 Par ailleurs, dans sa déclaration de politique générale, la Première ministre a annoncé la volonté du Gouvernement d’aller au bout de la déconjugalisation de l’AAH. Dans le prolongement de cette déclaration, nous sommes plusieurs députés de différents groupes à avoir déposé des amendements en ce sens.
 
@@ -4383,7 +4193,6 @@ L’article 2 permet quant à lui de répondre à une forme d’inégalité entr
 Les articles 3 et 4 contiennent eux aussi des mesures destinées à protéger le niveau de vie des Français.
 
 <!-- p. 197 -->
-<!-- entete-page: — 197 — -->
 
 L’article 3 traduit la volonté du Gouvernement de prolonger l’effort consenti depuis 2017 en faveur de la diffusion de l’intéressement, en particulier dans les entreprises de moins de cinquante salariés, où il est peu répandu, par la simplification et l’assouplissement des règles.
 
@@ -4406,7 +4215,6 @@ Ces évolutions doivent permettre, avec les autres mesures prises par la majorit
 Les mesures contenues dans cet article ont été ratifiées par le Conseil national de l’habitat, qui rassemble les acteurs du logement. Il convient d’ailleurs de saluer les membres de cette instance, qui se sont réunis dans des délais contraints pour analyser les dispositions. Au cours des auditions que j’ai menées vendredi dernier, neuf heures durant, avec plusieurs collègues de la commission des affaires économiques, nous avons toutefois constaté qu’il y avait, comme toujours dans ce secteur, une variété de points de vue sur les mesures proposées.
 
 <!-- p. 198 -->
-<!-- entete-page: — 198 — -->
 
 C’est le cas, par exemple, en ce qui concerne le plafonnement à 3,5 % de l’augmentation des loyers, qui vise à refléter la hausse des prix de façon partielle et partagée. Avec une inflation qui pourrait atteindre 7 % en fin d’année, il nous paraît important de protéger les locataires en plafonnant l’évolution à la hausse de leur loyer. En effet, si nous ne faisons rien, la hausse de l’IRL, sur lequel sont annexés les loyers du parc privé et du parc social, pourrait dépasser les 5 % à la fin de l’année et au début de l’année prochaine.
 
@@ -4423,7 +4231,6 @@ L’article 8 propose l’application des mêmes règles et d’un dispositif si
 L’article 9 participe au renforcement de la protection des droits des consommateurs, dans la mesure où il vise à doter la puissance publique de nouveaux instruments, dans l’intérêt du respect de la loi. En premier lieu, l’article alourdit les sanctions pénales encourues pour pratiques commerciales déloyales. En second lieu, le texte proposait dans sa version initiale – cette partie de l’article a été supprimée cet après-midi en commission –, sur le fondement de l’article 38 de la Constitution, d’habiliter le Gouvernement à légiférer par ordonnance afin d’alléger les procédures d’enquête et les procédures administratives de la DGCCRF. Il visait également à accroître la portée dissuasive des actions de la DGCCRF. J’espère que nous pourrons retravailler cette disposition avec le Gouvernement.
 
 <!-- p. 199 -->
-<!-- entete-page: — 199 — -->
 
 En commission des affaires économiques, nous sommes parvenus à des compromis sur les articles qui nous avaient été délégués. Je forme le vœu que ce travail soit utile à nos débats et que, dans un esprit constructif, nous sachions apporter des réponses aux attentes de nos concitoyens.
 
@@ -4444,7 +4251,6 @@ L’article 12 accorde au ministre chargé de l’énergie des pouvoirs exceptio
 Les articles 13 et 14 définissent le cadre juridique nécessaire à la construction et à l’exploitation d’un nouveau terminal méthanier flottant sur le site du port du Havre. Cela permettra d’accroître temporairement et rapidement nos capacités d’importation de gaz, sans pour autant construire d’infrastructures pérennes. Il s’agit bien de mettre en place une solution réversible, dans un contexte de crise, tout en apportant un niveau suffisant de garanties environnementales. Nous ne remettons pas en cause la trajectoire qui doit nous conduire à la neutralité carbone en 2050.
 
 <!-- p. 200 -->
-<!-- entete-page: — 200 — -->
 
 Les articles 15 et 16 contiennent eux aussi des dispositions visant à sécuriser notre approvisionnement énergétique. Au-delà des mesures relatives au gaz, le Gouvernement a commencé à sensibiliser nos compatriotes aux efforts nécessaires en matière d’optimisation et de sobriété, mais cela pourrait ne pas être suffisant. Il faut donc que nous disposions, en dernier recours, d’un autre outil. En l’occurrence, nous devons pouvoir exploiter les centrales à charbon plus qu’il était prévu.
 
@@ -4463,7 +4269,6 @@ La guerre en Ukraine, qui sévit depuis le 24 février 2022, n’est évidemment
 Afin de garantir les engagements du Président de la République, qui visent à revenir à un déficit public égal à 3 % du PIB d’ici à 2027, il s’agit désormais de privilégier des mesures temporaires et ciblées en faisant preuve de responsabilité vis-à-vis des générations futures. Le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat que nous allons examiner répond à la préoccupation première des Français. C’est un sujet primordial à nos yeux. Nous devons soutenir les revenus des travailleurs pour faire en sorte que le travail paie toujours mieux et aider les Français à se loger, se déplacer, se nourrir et se chauffer cet hiver. Comme le dit si bien notre Première ministre, Élisabeth Borne, nous devons mettre en place des « mesures concrètes, rapides et efficaces », toujours dans l’objectif – que nous partageons tous – de permettre à nos concitoyens de vivre dignement.
 
 <!-- p. 201 -->
-<!-- entete-page: — 201 — -->
 
 La commission des affaires sociales examinera cinq articles visant à pérenniser la « prime Macron » en en faisant une prime de partage de la valeur grâce au triplement de ses plafonds, à baisser les cotisations sociales pour les travailleurs indépendants, à rendre plus simple la mise en œuvre d’accords d’intéressement dans les petites entreprises, à dynamiser les négociations de branche professionnelle sur les salaires et à anticiper la revalorisation des retraites, des prestations sociales et des bourses étudiantes sur l’inflation.
 
@@ -4478,7 +4283,6 @@ Nous attendons la révision du barème d’attribution de l’AAH, lequel n’in
 Mme Laure Lavalette (RN). Enfin, le Gouvernement se saisit de la question du pouvoir d’achat, thème que Marine Le Pen a su mettre au centre de la campagne présidentielle depuis le mois de septembre. Voilà ce que nous considérons être une opposition constructive !
 
 <!-- p. 202 -->
-<!-- entete-page: — 202 — -->
 
 Ce projet de loi est discuté dans un contexte d’urgence pour tous nos concitoyens. Vous le savez, après cinq ans d’Emmanuel Macron, un Français sur quatre ne mange pas à sa faim, des étudiants font la queue devant les banques alimentaires, certains retraités vivent avec 8 euros par jour, et cet hiver, en France, des Français ont dû choisir entre se chauffer et dîner. S’il y a aujourd’hui urgence, c’est parce que, pendant cinq ans, il y a eu défaillance. Nous sommes particulièrement inquiets lorsque Bruno Le Maire annonce qu’à partir du 1er janvier 2023, les factures d’électricité et de gaz pourraient être indexées sur les revenus. Faudra-t-il, mesdames et messieurs les ministres, montrer sa fiche de paye pour acheter sa baguette de pain ? Est-ce vraiment la France que vous voulez ?
 
@@ -4493,7 +4297,6 @@ L’usage du cavalier législatif nous paraît excessif au regard des propositio
 M. le président Guillaume Kasbarian. J’observe que vous n’avez pas été muselée puisque vous avez pu vous exprimer. Par ailleurs, je vous informe qu’en commission des affaires économiques, nous avons passé un long moment à expliquer les raisons qui ont conduit à qualifier certaines dispositions de cavaliers législatifs. Les présidences de commission appliquent la Constitution. Elles censurent les amendements lorsqu’ils sont considérés comme des cavaliers. Tous les groupes politiques sont logés à la même enseigne. Le Gouvernement lui-même est soumis à cette censure lorsqu’il dépose des amendements. Avec la présidente Khattabi, nous appliquons les règles à la lettre. C’est également le cas de la commission des finances, qui a déclaré irrecevables un certain nombre de cavaliers. Au sein du groupe RN, vous avez par exemple déposé des amendements sur la TVA. J’ai expliqué à M. Meizonnet que la commission des finances avait censuré ce type d’amendements, lors de l’examen du projet de loi sur le pouvoir d’achat, et invité les commissaires à les déposer dans le cadre du PLFR. Nous ne faisons qu’appliquer la loi et la Constitution.
 
 <!-- p. 203 -->
-<!-- entete-page: — 203 — -->
 
 M. Hadrien Clouet (LFI-NUPES). Ce texte n’est pas un projet de loi comme un autre. Pour nous, c’est une facture géante que vous adressez à la population française pour lui faire les poches. Vous nous présentez là un document qui est une facture étalée dans le temps. Rien, dans ce texte, n’est du nouveau pouvoir d’achat ; cela se rapproche beaucoup plus d’un vulgaire crédit conso. Pas une seule fois, vous n’augmentez le dû des salariés, c’est-à-dire leur salaire ; vous versez uniquement de l’intéressement ou de la prime. C’est donc évidemment une arnaque d’ampleur puisque, sans cotisations sociales, rien de tout cela ne compte pour une pension de retraite et que cela met les comptes de la sécurité sociale dans le rouge. Une prime qui vous plonge dans la pauvreté et menace de ruiner les seniors, il fallait y penser, Mme Borne l’a fait !
 
@@ -4504,7 +4307,6 @@ Alors que tout le pays est étranglé par l’inflation et que vous récoltez un
 Par ailleurs, vous nous présentez ici la facture de vos propres erreurs. La loi El Khomri, par exemple, puis les ordonnances Pénicaud ont retiré aux branches le pouvoir de négocier dans toute une série de domaines : je pense notamment au temps de travail. Plutôt que de rétablir leurs prérogatives, vous les liquidez administrativement. Plutôt que de placer sous conditions les 66 milliards d’euros annuels d’exonérations de cotisations sociales, qui coûtent 1 000 euros à chaque habitant du pays, vous allumez un cierge, en espérant que le patronat négocie. On s’étonne, finalement, que vous n’ayez pas encore proposé de transformer l’ensemble des travailleuses et travailleurs du pays en chauffeurs Uber, ce qui est un bon signe, puisque cela indique qu’Emmanuel Macron se tient à distance du travail parlementaire.
 
 <!-- p. 204 -->
-<!-- entete-page: — 204 — -->
 
 Enfin, vous nous présentez, en prime, la facture de vos renoncements climatiques : les projets d’énergies renouvelables sont gelés dans le pays, vous êtes à 20 % en dessous de nos engagements dans le mix énergétique français et nous sommes le seul pays européen à ne pas tenir ses engagements en matière de renouvelables. Vous venez avec votre texte, comme si de rien n’était, nous expliquer qu’on rouvre les centrales à charbon et qu’on accroît les capacités d’importation de gaz naturel liquéfié. L’heure est pourtant à la bifurcation écologique et au développement des énergies renouvelables, à la sobriété et à de véritables plans de rénovation thermique du bâti.
 
@@ -4519,7 +4321,6 @@ En tout état de cause, l’appauvrissement de nos compatriotes nous impose de p
 Toutefois, arrêtons de nous voiler la face en proposant des chèques qui oublient trop souvent les classes moyennes. Les Français paient des taxes à l’État, et l’État leur verse des chèques avec lesquels ils vont payer de nouvelles taxes : c’est un serpent qui se mord la queue. Ces mesures bancales et temporaires n’aboutissent pas à des solutions pérennes. Nous proposons des mesures concrètes qui permettraient par exemple de baisser la taxe sur les carburants. Le prix de l’essence est devenu insoutenable pour de nombreux foyers. Nous réclamons – en l’assumant très clairement – une forte baisse des taxes sur les carburants qui profiterait à tous de manière indifférenciée et qui permettrait de faire baisser le prix du carburant à la pompe pour qu’il ne dépasse pas 1,50 euro du litre. Nous proposons pour cela de supprimer la TVA sur la taxe intérieure de consommation sur les produits énergétiques (TICPE), qui est effectivement une taxe sur la taxe totalement injuste.
 
 <!-- p. 205 -->
-<!-- entete-page: — 205 — -->
 
 Par ailleurs, nous appelons de nos vœux une baisse de la TICPE. Ce serait une mesure de justice fiscale, dans la mesure où les habitants des zones rurales, lourdement pénalisés par la flambée des prix à la pompe, ont perdu 1 point de pouvoir d’achat supplémentaire par rapport aux habitants des zones urbaines.
 
@@ -4534,7 +4335,6 @@ Pour permettre aux Français de gagner plus chaque mois, il contient des mesures
 Le groupe Démocrate (MoDem et Indépendants) salue également les dispositions de l’article 3, qui simplifient considérablement la mise en œuvre des plans d’intéressement dans les petites et moyennes entreprises. Cette mesure, que notre famille politique porte depuis la dernière législature, doit permettre de mieux partager la valeur produite et de mieux impliquer les salariés dans la réussite des entreprises. Cela s’articule de manière cohérente avec le relèvement des plafonds de la prime de pouvoir d’achat. Sur ce sujet, notre groupe proposera de permettre aux entreprises qui le souhaitent de compléter leurs versements au cours de l’année civile par un nouvel accord, dans la limite des plafonds imposés.
 
 <!-- p. 206 -->
-<!-- entete-page: — 206 — -->
 
 Par ailleurs, les membres de notre groupe, comme la plupart d’entre nous, défendront la déconjugalisation de l’AAH, conformément aux annonces de la Première ministre. Si d’importantes divergences ont été exprimées sur cette question, il s’agit d’une attente forte qui ne peut être occultée. Notre groupe veillera cependant à ce que cette réforme ne fasse aucun perdant.
 
@@ -4547,7 +4347,6 @@ Dans un contexte économique et politique inédit, il nous appartient à nous, d
 M. Gérard Leseul (SOC). Je regrette les mauvaises conditions d’examen de ce texte, que nous étudions simultanément dans trois commissions, avec un délai de moins de quarante-huit heures pour rédiger les amendements, alors même que le Gouvernement élabore ce projet depuis plusieurs semaines. Cela augure très mal de la nouvelle méthode annoncée par la Première ministre. Ce premier texte de la législature concerne le pouvoir d’achat, ou plutôt, devrais-je dire, est supposé en traiter, car il nous est finalement présenté un projet de loi un peu fourre-tout, principalement composé de mesures relatives au domaine énergétique, avec quelques dispositions d’ordre économique, mais qui ne traite pas au fond du pouvoir d’achat global de nos concitoyens.
 
 <!-- p. 207 -->
-<!-- entete-page: — 207 — -->
 
 Pour protéger le pouvoir d’achat, vous consacrez une vision court-termiste qui se cantonne finalement à trois types de solutions largement insuffisantes : la sous-indexation des prestations sociales des bénéficiaires, la baisse des cotisations sociales et l’incitation à verser des primes aux salariés par les entreprises. Les trois premiers articles creusent délibérément le trou de la sécurité sociale, sur lequel le Gouvernement pourra ensuite s’appuyer pour justifier la baisse des droits sociaux et notamment la réforme des retraites. L’article 1er prévoit un triplement du plafond de la « prime Macron » et l’exonération de prélèvements sociaux dans la plupart des cas. L’article 2 instaure de nouvelles exonérations de cotisations pour les indépendants, dont la compensation par l’État à la sécurité sociale n’est pas prévue. L’article 3 comprend des mesures visant à la généralisation de l’intéressement, un dispositif qui échappe à la plupart des prélèvements sociaux par l’employeur. Pour l’ensemble des comptes sociaux, c’est une perte massive.
 
@@ -4562,7 +4361,6 @@ Mesdames et messieurs les ministres, nous sommes opposés, philosophiquement et 
 M. Thierry Benoit (HOR). Nous voici rassemblés ce soir pour examiner le projet de loi « portant mesures d’urgence pour la protection du pouvoir d’achat ». On aurait pu aussi bien écrire « portant mesures d’urgence en faveur du reste à vivre », parce que, pour un certain nombre de nos concitoyens, il s’agit bien de cela. Je souhaite au Gouvernement de connaître, avec ce texte, un succès identique à celui que lui ont valu les mesures de soutien aux activités économiques au moment de la crise sanitaire. Je rappelle que le fonds de solidarité, l’activité partielle, le report de charges, les prêts garantis par l’État ont permis de traverser cette crise, avec 850 000 emplois créés en 2021, une baisse d’impôts qui a été malgré tout significative, puisqu’elle a excédé 20 milliards d’euros, et un taux de chômage qui oscille autour de 7 %. Dans le bassin d’emploi où je vis, à Fougères, nous avons un taux de chômage de 4,5 % ; il oscille, dans mon département, entre 3 % et 7 %, ce qui signifie que les mesures qui ont été prises vont dans le bon sens.
 
 <!-- p. 208 -->
-<!-- entete-page: — 208 — -->
 
 Il faut évaluer qui sont les gagnants et les perdants de la crise. Nous le savons tous, il n’y a pas eu que des perdants. Les banques, certaines compagnies d’assurances, la distribution et les centrales internationales de services, les fabricants de médicaments, la logistique internationale et les entreprises gestionnaires de porte-conteneurs, celles du secteur de l’énergie pourraient peut-être alimenter un fonds d’aide spécifique au pouvoir d’achat ?
 
@@ -4583,7 +4381,6 @@ Mme Sandrine Rousseau (Écolo-NUPES). Dans l’hémicycle, mais aussi en commiss
 En outre, la plupart de nos amendements ont été déclarés irrecevables. Il sera donc impossible de les étudier en commission et il nous faudra nous contenter des amendements les moins ambitieux !
 
 <!-- p. 209 -->
-<!-- entete-page: — 209 — -->
 
 Vous prétendez qu’il s’agit d’un projet de loi d’urgence pour le pouvoir d’achat, mais il ne répond en rien à l’urgence ou au pouvoir d’achat. Pire, il est écocidaire alors que nous traversons une canicule exceptionnelle et que plus personne ne nie le caractère dramatique de la situation écologique, surtout pas le Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC) qui nous invite à agir radicalement, et de toute urgence.
 
@@ -4606,7 +4403,6 @@ M. le président Guillaume Kasbarian. Nous avons l’habitude de débattre calme
 En outre, vous ne pouvez mettre incessamment en cause les présidences de commission. Les règles d’irrecevabilité des amendements sont les mêmes pour tous les groupes. Ce n’est pas un choix politique, mais l’application du droit, en l’occurrence de la Constitution. Si un amendement est déposé dans une commission qui n’examine pas l’article auquel il est rattaché, s’il crée des dépenses – article 40 de la Constitution –, s’il est cavalier et relève à ce titre de l’article 45 de la Constitution, les présidents de commission, quelle que soit leur étiquette politique, doivent prononcer l’irrecevabilité.
 
 <!-- p. 210 -->
-<!-- entete-page: — 210 — -->
 
 D’ailleurs, tous les groupes d’opposition ne s’amusent pas à remettre systématiquement en cause ces décisions. Ainsi, Les Républicains n’ont pas jugé bon de nous reprocher l’utilisation de l’article 45. Pourtant, j’ai censuré certains de leurs amendements – comme ceux relatifs au démarchage téléphonique intempestif.
 
@@ -4627,7 +4423,6 @@ Je ne parlerai même pas des retraites, et des retraités modestes, oubliés de 
 Le Président des riches, le président de l’Uber-République, le Président de la République des consultants, de la République des milliardaires, ne sera décidément pas celui du pouvoir d’achat. Vous prenez soin des sociétés anonymes, mais vous renoncez à prendre soin des gens.
 
 <!-- p. 211 -->
-<!-- entete-page: — 211 — -->
 
 Nous avons déposé des propositions auxquelles nous avons réfléchi ensemble, afin de prendre en compte ce que nos concitoyens nous ont dit durant la campagne électorale. Ceux qui ont bossé toute leur vie, et qui ont une retraite modeste, attendent des mesures concrètes. Ceux qui se lèvent le matin pour faire tourner l’usine, ceux qui travaillent dans les métiers du lien et ont été au charbon durant la crise sanitaire attendent des mesures sonnantes et trébuchantes. Les étudiants précaires, dont on a tant parlé lors de la crise du covid, attendent, eux aussi, des mesures efficaces.
 
@@ -4650,7 +4445,6 @@ Quant au plafonnement à 3,5 % de la hausse des loyers, il est insuffisant et ne
 Pour les plus vulnérables, les personnes en situation de handicap, nous nous battons depuis des années pour individualiser le calcul de l’AAH. C’est une mesure de justice sociale et d’autonomie. Je me réjouis que le travail de notre collègue Jeanine Dubié aboutisse enfin.
 
 <!-- p. 212 -->
-<!-- entete-page: — 212 — -->
 
 Pour conclure, la question du pouvoir d’achat est indissociable de celle des salaires. Les primes sont intéressantes, mais elles doivent demeurer ponctuelles car elles ne sont pas créatrices de droits sociaux. La prolongation de la prime exceptionnelle de pouvoir d’achat (PEPA) n’est pas sans risque. Elle pourrait désinciter les entreprises à augmenter les salaires ou à mettre en place de véritables dispositifs d’intéressement.
 
@@ -4673,7 +4467,6 @@ M. Didier Martin. Nous préparons des interventions de deux minutes, et non d’
 M. Jean-Hugues Ratenon. Je vais centrer mon intervention sur les outre-mer, même si la situation s’aggrave partout en France. Les mauvais coups portés par le Gouvernement ont provoqué son rejet massif lors des dernières élections présidentielle et législatives dans les outre-mer. C’est peut-être pour nous punir de ne pas avoir bien voté que vous avez supprimé un ministère des outre-mer de plein exercice, pour le remplacer par une tutelle...
 
 <!-- p. 213 -->
-<!-- entete-page: — 213 — -->
 
 Alors que la fortune des milliardaires français a quasiment doublé pendant la crise, augmentant de 230 milliards d’euros, aujourd’hui même, l’INSEE révèle qu’à La Réunion, trois individus sur dix sont touchés par deux formes de pauvreté : la pauvreté monétaire et la privation matérielle. Ainsi, 14 % de la population – personnes âgées, enfants, familles entières – sont concernés par une pauvreté sévère. Six personnes sur dix doivent s’endetter pour vivre, c’est grave ! Le cumul des pauvretés est cinq fois plus fréquent à La Réunion qu’en France hexagonale. Les chiffres parlent d’eux-mêmes : l’inflation et des revenus inadaptés continuent d’aggraver une situation quasi-identique dans tous les outre-mer.
 
@@ -4694,7 +4487,6 @@ Un article du projet de loi vise à donner force de loi à ce qui ne devrait êt
 M. Pierre Dharréville. À la lecture du projet de loi, on constate que le débat sur les salaires est clairement tabou. Vous faites tout pour ne surtout pas en parler. Aucune mesure ne concerne la rémunération contractuelle du travail par le salaire... Vous tentez de nous y habituer depuis cinq ans, mais nous ne parvenons pas à nous y habituer.
 
 <!-- p. 214 -->
-<!-- entete-page: — 214 — -->
 
 Il faut poser cette question. Notre économie en a besoin, ainsi que les femmes et les hommes qui travaillent. C’est également ce qui finance la sécurité sociale et crée des droits pour les salariés. Ma première question est donc simple : quand va-t-on parler de salaire ?
 
@@ -4715,7 +4507,6 @@ Je vais vous poser deux questions, et me permettre de vous souffler les réponse
 Qui va payer l’inflation ? La vie des gens va-t-elle être la variable d’ajustement ? Devront-ils faire des choix dans les dépenses contraintes – se déplacer, bien manger ou offrir des loisirs à leurs enfants ? Où allez-vous enfin cibler la rente privée et les profiteurs de crise ? Nous avons la réponse : j’encourage tout le monde à lire – une fois n’est pas coutume – le numéro spécial consacré aux fortunes de France par Challenges. Leur patrimoine a doublé en un quinquennat. Ce n’est donc pas la crise pour tout le monde mais, bien sûr, vous n’allez pas cibler les plus riches car vous allez faire payer la grande masse des Français.
 
 <!-- p. 215 -->
-<!-- entete-page: — 215 — -->
 
 Contrairement à ce qu’affirme l’intitulé de votre projet de loi, il ne protège pas le pouvoir d’achat. Au contraire, il entérine sa baisse ! Quand il s’agit de faire des cadeaux aux plus riches et aux grandes entreprises, sans aucun effet, vous mettez le paquet. En revanche, quand il s’agit de revaloriser les revenus des ménages face à l’inflation, vous leur donnez des miettes ! En réalité, vous ne donnez rien ; vous anticipez des revalorisations déjà prévues et vous imaginez toutes les astuces possibles pour éviter d’augmenter les salaires.
 
@@ -4738,7 +4529,6 @@ En outre, l’exonération de cotisations sociales et d’impôts creusera encor
 Cette prime, vous le savez, sert d’excuse aux patrons pour ne pas augmenter les salaires réels. C’est sans doute ce que vous recherchez vous-même puisque vous refusez obstinément la hausse du SMIC réel, et des salaires réels de manière générale. Ce seraient pourtant les seules mesures à même d’augmenter durablement les revenus, sans rogner sur les recettes publiques et alors que les marges des entreprises sont historiquement élevées !
 
 <!-- p. 216 -->
-<!-- entete-page: — 216 — -->
 
 M. Alexandre Vincendet. Vous prévoyez de revaloriser les APL et de plafonner les loyers mais vous ne traitez pas la question de l’accession à la propriété. Dans les métropoles, le prix de l’immobilier explose, avec la hausse des prix d’achat, l’augmentation des taux et des coûts de construction. Ne faudrait-il pas restaurer les APL accession, supprimées en 2018 ? Il faut savoir que les aides au logement locatif données à une personne qui reste dans le parc social, alors qu’elle pourrait devenir propriétaire, sont trois fois plus coûteuses. Cette mesure, qui pourrait concerner les zones les plus tendues et les quartiers prioritaires de la politique de la ville (QPV), favoriserait le parcours résidentiel.
 
@@ -4759,7 +4549,6 @@ Enfin, échec de votre zigzag en matière énergétique – qui pourrait bien se
 Mme Josiane Corneloup. Les ménages résidant en zone rurale, davantage dépendants de la voiture et dont les dépenses de carburant et d’énergie pour le logement augmentent, ressentent plus vivement la progression de l’inflation. Ce texte contient, pêle- mêle, diverses mesures de revalorisation, peu lisibles pour les Français. L’indemnité carburant ne prend pas du tout en compte la spécificité des territoires ruraux ; à nos yeux, le litre d’essence à 1,50 euro serait une mesure équitable, tant pour les citoyens que pour les chefs d’entreprise, qui souffrent aussi de la hausse des prix des carburants.
 
 <!-- p. 217 -->
-<!-- entete-page: — 217 — -->
 
 Il est par ailleurs nécessaire de créer les conditions d’une France plus prospère en valorisant le travail, plutôt que l’assistanat. C’est la raison pour laquelle je suis tout à fait favorable à la défiscalisation des heures supplémentaires.
 
@@ -4778,7 +4567,6 @@ Monsieur le ministre, pourquoi n’abandonnez-vous pas votre costume pour partir
 Mme Rachel Keke. Votre projet de loi prétend viser l’amélioration du pouvoir d’achat des Français, mais il est une insulte de plus à leur espoir d’améliorer le quotidien. Ce texte ignore complètement les besoins réels de la population. Celle-ci souffre, monsieur le ministre. Nous n’arrivons pas à finir le mois, nous n’arrivons même plus à acheter un carton de poulet pour nos enfants ! Est-ce que vous êtes humain ? Est-ce que vous savez que la vie est dure pour nous ?
 
 <!-- p. 218 -->
-<!-- entete-page: — 218 — -->
 
 L’augmentation du SMIC, c’est possible. Notre lutte, pendant vingt-deux mois, à l’hôtel Ibis des Batignolles a permis de changer les conditions de travail ; le salaire est passé de 1 600 à 2 000 euros. L’argent existe ! Vous pouvez le mettre à la disposition des gens qui souffrent, qui manifestent, qui crient, qui pleurent, qui souffrent !
 
@@ -4799,7 +4587,6 @@ M. Olivier Dussopt, ministre. J’espère que les débats dans l’hémicycle et
 Je commencerai par souligner que la revalorisation de 4 % qui sera appliquée sur les droits et prestations sociales vient après la revalorisation de 1,1 % des retraites en janvier et celle des prestations sociales, à hauteur de 1,8 %, en avril – soit, en cumulé, 5,1 % et 5,8 %. Afin de protéger le pouvoir d’achat des Français, cette revalorisation exceptionnelle anticipe les revalorisations de droit commun prévues jusqu’en avril 2023. La mesure coûte 6,7 milliards d’euros, ce qui est loin d’être dérisoire.
 
 <!-- p. 219 -->
-<!-- entete-page: — 219 — -->
 
 Des craintes ont été exprimées quant à la capacité des départements, dans les outre-mer ou en métropole, d’assumer l’augmentation du RSA. Mes collègues Christophe Béchu et Caroline Cayeux ont engagé une discussion globale avec les collectivités sur la question du financement et c’est un point auquel nous accordons toute notre attention. Je tiens toutefois à souligner que les dépenses liées au RSA en 2022 sont en diminution de 5,1 %, après une première baisse de 2,1 % en 2021, du fait de la reprise économique et d’un nombre d’allocataires moins élevé. Nous estimons qu’après la revalorisation de 4 % du RSA, la baisse des dépenses serait en moyenne de 0,3 % en 2023. La revalorisation nous paraît donc absorbable, mais nous suivons avec attention la situation de chaque département.
 
@@ -4816,7 +4603,6 @@ Nous proposons, avec l’article 4, de créer un nouveau critère de restructura
 Nous avons constaté, dans le cadre des négociations collectives, que les revalorisations, qui étaient en moyenne de 1,5 % par an entre 2014 et 2020, sont passées à 1,9 % en 2021 et se situent aujourd’hui entre 2,5 et 3 %. Nous voyons bien que l’effet inflationniste a des conséquences sur le niveau des branches. Nous avons choisi de ne pas indexer les paliers des branches sur le SMIC, considérant que le dialogue social devait permettre des différences de revalorisation entre paliers. Nous avons laissé aux partenaires sociaux le soin de cette discussion, même si nous la suivons de très près – je préside, comme ma prédécesseure Élisabeth Borne, le comité de suivi des négociations salariales.
 
 <!-- p. 220 -->
-<!-- entete-page: — 220 — -->
 
 Pas moins de 4 millions de personnes ont perçu la PEPA depuis sa création. Nous proposons d’instaurer une prime de partage de la valeur (PPV), dont le montant pourra aller jusqu’à 3 000 euros, et jusqu’à 6 000 euros lorsqu’un dispositif d’intéressement sera mis en œuvre par l’entreprise. Premier dispositif : cette prime sera totalement défiscalisée pour les salariés qui perçoivent moins de 3 SMIC. Suivant l’avis du Conseil d’État, nous avons prévu que ce dispositif serait temporaire et prendrait fin au 31 décembre 2023. Nous introduisons une nouveauté, le fractionnement, en précisant, pour éviter tout effet d’éviction du salaire, qu’il ne peut s’agir de mensualisation.
 
@@ -4835,7 +4621,6 @@ Je m’excuse par avance auprès de ceux à qui je n’aurais pas répondu, mais
 Mme Agnès Pannier-Runacher, ministre. Le dispositif ARENH est le seul qui permette d’accompagner les entreprises industrielles, car celles-ci ne bénéficient pas du blocage apporté par le bouclier énergétique. L’ARENH a ainsi permis de préserver 150 entreprises industrielles et 45 000 emplois industriels et de sécuriser plusieurs sites. À ce sujet, madame Battistel, vous vous souvenez certainement du dossier Ferropem, que vous aviez suivi de très près avec moi : c’est un exemple typique.
 
 <!-- p. 221 -->
-<!-- entete-page: — 221 — -->
 
 Le prix de ce dispositif est supérieur au coût de production. On fait donc une confusion lorsqu’on dit qu’EDF vend à perte, puisqu’il vend au-dessus de son coût de production ; en revanche, il y a bien une perte d’opportunité par rapport au coût de l’électricité. On pourrait dire, si on était un peu taquin, que c’est une façon de taxer des surprofits…
 
@@ -4852,7 +4637,6 @@ En ce qui concerne le développement des énergies renouvelables, le projet de l
 Madame Rousseau, vous aurez constaté que dans le projet de loi de finances rectificative, comme je l’ai dit dans mon propos introductif, des crédits additionnels sont consacrés à la rénovation thermique et à la conversion de véhicules. Par ailleurs, l’obligation de rénovation des passoires thermiques a été votée dans le cadre de la loi « climat et résilience » ; certains ici l’ont jugée trop vigoureuse, vous trouvez qu’elle ne l’est pas assez : on peut donc penser qu’elle représente un juste milieu.
 
 <!-- p. 222 -->
-<!-- entete-page: — 222 — -->
 
 En ce qui concerne les centrales à charbon, il y a des projets durables de reconversion. D’abord, trois implantations dans la chimie verte, sur la plateforme industrielle de Saint-Avold, soutenues par France relance : Circa, Metex et Afyren. Je me suis rendue sur place pour finaliser ces projets, qui représentent plusieurs centaines d’emplois. Une centrale biomasse va alimenter le territoire en chaleur renouvelable, avec le soutien de l’État. Un projet de production d’hydrogène de bus pourra être financé grâce au fonds de compensation carbone que nous instituons dans le présent projet de loi.
 
@@ -4871,7 +4655,6 @@ En matière de sobriété, nous devons nous préparer collectivement en vue de l
 Monsieur Jumel, dans les faits, le bouclier énergétique est un blocage des prix de l’électricité et du gaz – je ne sais pas comment l’appeler autrement puisqu’il consiste à bloquer le prix.
 
 <!-- p. 223 -->
-<!-- entete-page: — 223 — -->
 
 En ce qui concerne l’accompagnement des stocks de gaz, il existe un système permettant de sécuriser les énergéticiens qui vont prendre position pour accélérer les achats de gaz et remplir nos stocks stratégiques. Le taux de remplissage étant de 65 %, il faut continuer.
 
@@ -4892,12 +4675,10 @@ Mme Danielle Simonnet. À part pendant le covid-19, elles sont en hausse !
 M. Olivier Klein, ministre délégué. En tout cas, depuis 2017, elles sont en baisse. Nous y resterons très attentifs et nous serons exigeants envers les bailleurs, notamment sociaux, pour qu’ils mettent tous en œuvre les mesures de protection prévues au premier euro d’impayé. Il ressort de mes échanges avec Emmanuelle Cosse qu’il n’y a pas actuellement d’alerte particulière quant à une hausse du nombre d’impayés.
 
 <!-- p. 224 -->
-<!-- entete-page: — 224 — -->
 
 ### M. le président Guillaume Kasbarian. Merci beaucoup.
 
 <!-- p. 225 -->
-<!-- entete-page: — 225 — -->
 
 # TRAVAUX DE LA COMMISSION DES AFFAIRES SOCIALES
 
@@ -4918,7 +4699,6 @@ L’exercice, je le répète, n’est pas aisé. C’est pourquoi, en cas de dou
 (1) https://videos.assemblee-nationale.fr/video.12039389_62cd8dbbdd162.commission-des-affaires-sociales-- mesures-d-urgence-pour-la-protection-du-pouvoir-d-achat--12-juillet-2022 peuvent avoir des incidences sur le pouvoir d’achat, mais qu’il n’a pas été possible de relier à une des dispositions du projet de loi. Cela concerne cent trente-trois amendements. Bon nombre d’entre eux ont d’ailleurs vocation à être discutés dans le cadre du projet de loi de finances rectificative et je constate que certains de nos collègues ont déjà déposé en ce sens.
 
 <!-- p. 226 -->
-<!-- entete-page: — 226 — -->
 
 Il nous reste donc à examiner cent soixante-quatre amendements sur lesquels nous aurons des débats nourris, riches et utiles à nos concitoyens. J’indique enfin, à toutes fins utiles, que nous suspendrons nos travaux, si cela est nécessaire, pour voter dans l’hémicycle où est discuté le projet de loi de veille et de sécurité sanitaire.
 
@@ -4937,7 +4717,6 @@ Que les intérimaires soient rétribués au minimum pour une journée, ce n’es
 La Première ministre, la semaine dernière, a utilisé le mot-clef de « compromis ». Comment bâtir un compromis si on exclut par principe la moindre disposition qui dépasse du périmètre étroit qu’a tracé le Gouvernement ? Que vous nous disiez que vous n’acceptez pas nos solutions, d’accord, mais discutons-en ! En l’occurrence, nous ne pouvons pas défendre les travailleurs de notre pays.
 
 <!-- p. 227 -->
-<!-- entete-page: — 227 — -->
 
 Mme la présidente Fadila Khattabi. Je prends note de vos remarques. Je me borne à appliquer la Constitution. Nous avons cinq ans pour travailler, monsieur Ruffin, pour agir au service des Français.
 
@@ -4962,7 +4741,6 @@ Je vous propose plutôt d’adopter l’amendement AS351 de Mme Christine Le Nab
 M. Pierre Dharréville. La possibilité d’un fractionnement présente en effet le risque d’une mensualisation, la prime correspondant dès lors à un salaire de seconde zone. La rapporteure a évoqué une substitution de rémunération mais, quelle que soit la modalité, c’est bien de cela qu’il s’agira : la philosophie de cette prime relève du contournement de salaire. C’est pourquoi nous ne cessons de poser la question centrale du salaire. Vous essayez quant à vous de la contourner, comme le montre votre accord autour du fractionnement et, donc, d’une forme d’institutionnalisation de cette part de salaire sans droits.
 
 <!-- p. 228 -->
-<!-- entete-page: — 228 — -->
 
 M. Thibault Bazin. Selon l’amendement AS351 de Mme Le Nabour, le fractionnement serait possible dès lors qu’il ne serait pas mensuel ?
 
@@ -4983,7 +4761,6 @@ La défiscalisation de la prime pénalisera les recettes de l’État. Dans quel
 M. Jean-Philippe Nilor. On perçoit votre malaise. Vous voulez sauver les apparences – il ne faudrait pas que cette prime, mensualisée, ressemble trop à un salaire – mais l’article 1er illustre parfaitement la philosophie du projet de loi et sa temporalité. S’agit-il d’un coup à court terme ou voulez-vous investir dans le long terme ? Sur le long terme, on ne pourra pas échapper à une augmentation des salaires et prestations sociales. En choisissant les primes, c’est le court-termisme et l’électoralisme que vous choisissez. C’est bien dommage et cela laisse mal augurer de la suite de la législature.
 
 <!-- p. 229 -->
-<!-- entete-page: — 229 — -->
 
 Mme Sandrine Rousseau. Nous n’avons pas encore abordé la question de la justice entre salariés. En effet, la prime sera versée au bon vouloir des responsables des entreprises et il existe une différence notable entre les grandes et les petites structures. Ces dernières ayant souffert de la crise du covid, elles ne disposeront peut-être pas de la trésorerie nécessaire pour verser de telles primes à leurs salariés.
 
@@ -5004,7 +4781,6 @@ Vous estimez que les primes nuisent à la progression des rémunérations. Mais 
 En outre, quand on connaît un peu la vie des entreprises, on sait que, dans une situation favorable, elles peuvent financer une prime plus facilement qu’une hausse de salaire. Cela assure un complément de rémunération au salarié qui, sans ce dispositif, n’aurait rien.
 
 <!-- p. 230 -->
-<!-- entete-page: — 230 — -->
 
 Nous souhaitons faciliter la vie des entreprises, Je propose donc à nos collègues de retirer leurs amendements au profit de celui de Mme Le Nabour, qui permet le versement fractionné de la prime afin de tenir compte de l’état de la trésorerie des entreprises.
 
@@ -5035,7 +4811,6 @@ Mme la rapporteure. En ce qui concerne l’amendement présenté par notre coll�
 La commission adopte l’amendement.
 
 <!-- p. 231 -->
-<!-- entete-page: — 231 — -->
 
 Mme la présidente Fadila Khattabi. Il s’agit du premier amendement adopté par notre commission pour cette législature.
 
@@ -5064,7 +4839,6 @@ M. Hadrien Clouet. Je partage l’analyse : nous faisons contre mauvaise fortune
 Les primes provoquent de la pauvreté : en les rémunérant de la sorte, quand ils partent en retraite ou perdent leur emploi, les salariés risquent de basculer sous le seuil de pauvreté, indépendamment des revenus qu’ils percevaient. Mais enfin, si ces primes leur permettent de tenir jusqu’à la fin du mois, on prend ! Y compris pour ceux qui sont en apprentissage ou en stage, c’est-à-dire ceux dont la moitié du temps de travail n’est pas payée puisqu’ils travaillent souvent à temps plein sans être rémunérés pour le travail réalisé.
 
 <!-- p. 232 -->
-<!-- entete-page: — 232 — -->
 
 M. Didier Le Gac. Vous évoquez la prime Ségur. Il s’agit en l’espèce d’une revalorisation salariale, de 183 euros nets par mois, pour tous les agents hospitaliers ! Certes, elle a été versée en plusieurs vagues, d’abord à tous les agents hospitaliers de l’État – qui ne sont pas exclusivement des soignants – puis aux salariés des établissements d’hébergement pour personnes âgées dépendantes, aux agents du secteur médico-social, à tous ceux qui travaillent dans les instituts médico-éducatifs...
 
@@ -5091,7 +4865,6 @@ Mme la rapporteure. Avis favorable. Vous proposez un critère objectif qui n’�
 M. Adrien Quatennens. Nous examinons un projet de loi visant à protéger le pouvoir d’achat. Or, l’impact de la hausse des prix ne varie pas selon l’ancienneté dans l’entreprise ! Vous ajoutez un critère d’individualisation de la rémunération, qui va rendre l’accès aux primes encore plus inégalitaire et aléatoire. Si votre but est bien de protéger le pouvoir d’achat, cessez d’ajouter des critères, d’autant que cette prime n’est déjà versée qu’à une minorité de salariés. Il faut rejeter l’amendement.
 
 <!-- p. 233 -->
-<!-- entete-page: — 233 — -->
 
 M. Hadrien Clouet. Je partage l’analyse de M. Quatennens. On s’éloigne de plus en plus du principe selon lequel à travail égal, salaire égal. Vous parlez d’individualisation ; je comprends plutôt compétition... Bientôt, dans une entreprise de 200 salariés, on aura 200 bulletins de salaire différents, y compris pour des postes équivalents ! À quand la modulation du salaire en fonction du niveau des eaux ou de la couleur des cheveux ? Soyons raisonnables, il serait plus intéressant d’augmenter globalement le niveau de rémunération des salariés, mais surtout de s’assurer que, pour un même poste et une même activité, les personnels perçoivent la même rémunération.
 
@@ -5114,7 +4887,6 @@ La commission rejette l’amendement.
 Puis elle adopte successivement les amendements rédactionnels AS366, AS375, AS367 et AS381 de la rapporteure.
 
 <!-- p. 234 -->
-<!-- entete-page: — 234 — -->
 
 Amendements identiques AS240 de M. Pierre Dharréville et AS422 de la commission des finances.
 
@@ -5149,7 +4921,6 @@ Mme la rapporteure. Avis défavorable. Outre que nous souhaitons éviter la rigi
 M. Thibault Bazin. Une entreprise peut être dans une situation financière permettant de verser une PPV pour certains sites, services ou équipes, et dans une situation moins favorable pour d’autres. L’idéal serait de combiner l’approche de l’auteur des amendements et la mienne afin d’obtenir une mesure incitative et, en même temps, propre à développer un esprit collectif dans les entreprises.
 
 <!-- p. 235 -->
-<!-- entete-page: — 235 — -->
 
 La réunion est suspendue de dix-huit heures cinquante à dix-neuf heures cinq.
 
@@ -5174,7 +4945,6 @@ M. François Ruffin. Ce qui vous gêne, chers collègues de la majorité, c’es
 Vous ne voulez donc rien d’autre que le bon vouloir des chefs d’entreprise. Le Gouvernement, par la voix du ministre de l’économie, appelle les entreprises à augmenter les salaires ; il appelle, mais on ne répond pas beaucoup ! Le même demande gentiment un effort supplémentaire à Total, qui a consenti, en début d’année, à reverser 0,33 % de son bénéfice : effort considérable ! Quant au ministre de l’agriculture, il demande à la grande distribution si elle veut bien proposer des promotions dans les supermarchés. Vous n’avez aucune volonté d’adopter des lois pour que les salariés bénéficient véritablement du fruit du travail commun. Vous vous contentez d’attendre qu’une sorte d’autorégulation tombe du ciel. Parmi les chefs d’entreprise, certains sont pleins de bonne volonté, d’autres non : pour les salariés, l’arbitraire règne. Nous voulons qu’une règle assure la justice et l’égalité.
 
 <!-- p. 236 -->
-<!-- entete-page: — 236 — -->
 
 J’observe que contraindre les citoyens, en revanche, ne pose aucun problème. Vous voulez bien leur interdire, par temps de covid-19, d’aller promener leur chien à plus d’un kilomètre de chez eux sans remplir des papiers, ou distinguer des commerces essentiels et non essentiels. Mais dans le domaine de l’économie et de l’entreprise, le laisser-faire règne !
 
@@ -5199,7 +4969,6 @@ M. Thibault Bazin. Les entreprises ne respectant pas les normes sociales et envi
 Si l’on additionne les amendements de M. Leseul, les entreprises ne pourront donc pas verser la PPV si elles ne respectent pas certains standards sociaux et environnementaux, mais elles seront obligées de la verser à partir d’un certain résultat, ce qui les empêche d’investir dans leur transition écologique... Cela ne me semble guère cohérent.
 
 <!-- p. 237 -->
-<!-- entete-page: — 237 — -->
 
 Mme Sandrine Rousseau. Il serait temps que l’argent public aille prioritairement aux entreprises qui respectent des critères sociaux et environnementaux. C’est même l’urgence ! Si nous nous inscrivions résolument dans le cadre de la transition écologique, nous le ferions sans problème.
 
@@ -5226,7 +4995,6 @@ M. Éric Alauzet. Il n’y a ici que des députés !
 Mme Farida Amrani. J’étais syndicaliste avant mon élection et je l’étais encore il y a très peu de temps. J’en ai fait, des grèves et des manifestations pour m’opposer au versement de primes à la place d’une augmentation de salaire. Toutes les primes ne sont pas prises en compte dans le calcul de la retraite. Les Français travaillent dur pour ces fameuses primes, mais il ne faut pas oublier qu’elles sont versées à la tête du client : elles ne sont pas fonction du travail fait ni données à tout le monde de façon équitable !
 
 <!-- p. 238 -->
-<!-- entete-page: — 238 — -->
 
 ### Mme Christine Le Nabour. Dans quel monde ?
 
@@ -5249,7 +5017,6 @@ N’amalgamez pas les très grandes entreprises et les millions de petites et mo
 M. Arthur Delaporte. Certains propos ont semblé méprisants à l’endroit de notre collègue Farida Amrani qui a commis le crime de révéler son passé syndicaliste. Nous sommes bien conscients qu’en tant que députés, nous devons défendre l’intérêt général. Mais nous avons le droit de prouver que, nous aussi, nous connaissons le milieu de l’entreprise, même si nous étions salariés plutôt que dirigeants. Personne n’a le monopole de l’entreprise et il n’est pas question de mettre tous les employeurs dans le même sac. Mais nous tenons à rappeler que tout le monde a des droits sociaux. Une prime doit être socialisée. La socialisation du travail, c’est du salaire différé. C’est le fondement du droit du travail français.
 
 <!-- p. 239 -->
-<!-- entete-page: — 239 — -->
 
 M. François Ruffin. Comment faire nation, faire communauté alors qu’au sein d’une même entreprise, tous les salariés ne recevront pas la prime ? Ce n’est pas comme si l’inflation et la baisse du pouvoir d’achat ne concernaient que certains et pas les autres. Au lieu de résoudre un problème national à l’échelle nationale, vous appliquez de petits coups de pinceau à droite et à gauche. La question se pose pour les agents d’entretien dans leur ensemble, les caristes dans leur ensemble, les ouvriers du bâtiment dans leur ensemble. Ce n’est pas en s’en remettant aux entreprises qui décideront de verser ou non la prime, ou de l’accorder à tel salarié plutôt qu’à tel autre, que nous nous en sortirons. Vous avez la responsabilité de légiférer pour que le travail de tous les salariés de ce pays soit reconnu, grâce au salaire. Au lieu de cela, vous prenez le risque d’aggraver le sentiment d’injustice déjà exacerbé depuis cinq ans.
 
@@ -5278,7 +5045,6 @@ Amendement AS205 de M. Stéphane Viry.
 M. Stéphane Viry. Le régime social et fiscal de la prime exceptionnelle de pouvoir d’achat versée entre 2019 et le 31 mars 2022 se caractérisait par sa simplicité. Elle était exonérée de toutes les cotisations et contributions sociales ainsi que d’impôt sur le revenu pour les salariés rémunérés moins de trois fois la valeur du SMIC annuel. Votre nouvelle version est plus complexe et sans doute moins efficace. Je propose de revenir au dispositif antérieur.
 
 <!-- p. 240 -->
-<!-- entete-page: — 240 — -->
 
 Mme la rapporteure. Nous aurions, nous aussi, préféré en rester au modèle initial. Le Conseil d’État ayant décelé un risque constitutionnel de rupture d’égalité devant les charges publiques, nous avons dû distinguer un dispositif pérenne d’un dispositif temporaire, destiné à répondre à l’urgence jusqu’à la fin de l’année 2023.
 
@@ -5301,7 +5067,6 @@ M. François Ruffin. Notre groupe est bien au-delà du compromis : ce sont des k
 En outre, nous payons le prix des quarante dernières années de modération salariale. Vous ne pouvez plus vous permettre de prendre des mesures pour l’automne, comme vous l’avez trop souvent fait, avant de vous souvenir que le peuple existe et de vous résigner à distribuer quelques miettes avant les prochaines élections. L’un de vos députés l’a lui-même reconnu : nous sommes en train de déguster le sucré ; demain, ce sera le salé !
 
 <!-- p. 241 -->
-<!-- entete-page: — 241 — -->
 
 Mme la présidente Fadila Khattabi. Ces miettes s’élèvent tout de même à quelques milliards d’euros.
 
@@ -5322,7 +5087,6 @@ M. Marc Ferracci. Afin de clarifier le cadre juridique et de renforcer l’attra
 Mme la rapporteure. Nous en arrivons à l’amendement que j’évoquais au début de cette réunion, qui permet aux entreprises qui ont des contraintes de trésorerie de verser la prime en plusieurs fois.
 
 <!-- p. 242 -->
-<!-- entete-page: — 242 — -->
 
 L’amendement de M. Thibault Bazin toutefois n’interdit pas un versement mensualisé, ce qui présenterait les risques évoqués de confusion avec le salaire. Je l’invite donc à retirer son amendement au profit de celui qu’a présenté M. Marc Ferracci.
 
@@ -5353,7 +5117,6 @@ Mme la rapporteure. Il est nécessaire de conserver l’assujettissement de la p
 M. François Ruffin. Il s’agirait, nous dit-on, de répondre à une situation d’urgence pour les salariés voulant profiter du mécanisme d’épargne salariale. Mais un salarié qui a des difficultés ne peut pas épargner ! C’est toute l’ambiguïté de ce texte, renforcée par le relèvement du plafond de la prime à 6 000 euros. Qui recevra un tel montant ? Personne, dans ma circonscription, n’est dupe. Ceux qui recevront 6 000 euros sont ceux qui perçoivent déjà de gros salaires. Ceux-là, oui, pourront épargner.
 
 <!-- p. 243 -->
-<!-- entete-page: — 243 — -->
 
 Le temps est vraiment venu de faire nation et de se demander comment les travailleurs de la seconde ligne – le Président de la République disait vouloir rappeler que notre pays repose sur ces femmes et ces hommes que nos économies reconnaissent et rémunèrent si mal – bénéficieront d’une augmentation de salaire en pleine crise de l’inflation. Votre proposition ne fera qu’aggraver les inégalités au sein même des entreprises.
 
@@ -5386,7 +5149,6 @@ M. Stéphane Viry. Nous ne sommes pas tenus de suivre l’avis du Conseil d’É
 (1) https://videos.assemblee-nationale.fr/video.12045186_62cdc960e6645.commission-des-affaires-sociales-- mesures-d-urgence-pour-la-protection-du-pouvoir-d-achat-12-juillet-2022
 
 <!-- p. 244 -->
-<!-- entete-page: — 244 — -->
 
 Mme Sandrine Rousseau. Supprimer le plafond de la prime revient à reconnaître qu’il ne s’agit pas d’accroître le pouvoir d’achat des plus fragiles mais de soutenir les primes défiscalisées pour l’ensemble des salariés, y compris les cadres et les cadres supérieurs, ce qui est inacceptable.
 
@@ -5419,7 +5181,6 @@ M. Stéphane Viry. L’amendement est défendu.
 Suivant l’avis de la rapporteure, la commission rejette l’amendement.
 
 <!-- p. 245 -->
-<!-- entete-page: — 245 — -->
 
 Amendement AS209 de M. Stéphane Viry.
 
@@ -5456,7 +5217,6 @@ Mme la rapporteure. À la lecture de l’avis du Conseil d’État, on peut pens
 La commission rejette l’amendement.
 
 <!-- p. 246 -->
-<!-- entete-page: — 246 — -->
 
 Amendement AS243 de M. Sébastien Peytavie.
 
@@ -5483,7 +5243,6 @@ N’étant pas prise sur le salaire, la PPV n’entraînera pas de perte de rece
 D’après le rapport présenté à la Commission des comptes de la sécurité sociale, nonobstant les différentes primes instituées au cours des années passées, la masse salariale a continué d’augmenter, de 8 %, ce qui a procuré des recettes supplémentaires à la sécurité sociale. L’argument selon lequel les mesures qui permettent aux entreprises d’accorder des primes aux salariés réduiraient les recettes sociales ne tient pas. Si tel était le cas, il ne serait d’ailleurs pas nécessaire d’inscrire une compensation, puisque celle-ci découle des textes en vigueur.
 
 <!-- p. 247 -->
-<!-- entete-page: — 247 — -->
 
 M. Thibault Bazin. Je ne soutiendrai pas l’amendement, mais ses auteurs soulèvent une question fondamentale que nous devrons traiter lors de l’examen du projet de loi de financement de la sécurité sociale (PLFSS) – il est d’ailleurs dommage que, dans la situation actuelle, on ne nous soumette pas de PLFSS rectificatif – et sur laquelle nous pourrions tous nous retrouver : la compensation des mesures d’exonération par le budget de l’État.
 
@@ -5506,7 +5265,6 @@ Le système d’exonération spécifique de la PPV est prévu en deux temps. Jus
 Compte tenu du changement des critères d’attribution et du montant de la prime versée, il serait intéressant de réaliser un premier bilan du dispositif au 30 juin 2024, soit six mois après la fin de la première phase – le 31 décembre 2023.
 
 <!-- p. 248 -->
-<!-- entete-page: — 248 — -->
 
 L’amendement tend à ce que le Gouvernement remette au Parlement un rapport d’évaluation visant à s’assurer que la PPV a bien atteint ses objectifs et qu’elle ne se substitue pas à des augmentations de rémunération.
 
@@ -5543,7 +5301,6 @@ M. Pierre Dharréville. L’article 2 introduit une nouvelle baisse des cotisati
 Pour ces raisons, l’amendement AS256 a pour objet de rappeler au Gouvernement la règle, héritée de la « loi Veil » du 25 juillet 1994, selon laquelle toute baisse de cotisation sociale doit être intégralement compensée au régime concerné par le budget de l’État. Nous relevons que, depuis 2018, cette obligation n’a pas été observée de manière absolue par les gouvernements successifs, en application de la « doctrine Charpy ». Ce fut notamment le cas, à la fin de l’année 2019, de mesures d’urgence d’un montant de 3 milliards d’euros qui visaient déjà à renforcer le pouvoir d’achat, en réponse au mouvement des « gilets jaunes ». Nous avions critiqué à l’époque cette décision sans précédent.
 
 <!-- p. 249 -->
-<!-- entete-page: — 249 — -->
 
 Les présentes dispositions s’inscrivant dans la continuité de ces mesures, il y a lieu de s’inquiéter. Chaque fois que l’État déroge à la « loi Veil », il remet en cause les fondements et le principe même de la sécurité sociale, initialement conçue comme un ensemble géré par les organisations syndicales et financé par les cotisations.
 
@@ -5562,7 +5319,6 @@ M. Hadrien Clouet. La mesure qui nous est présentée tend à opposer, dans le t
 En l’état de la rédaction, la hausse de pouvoir d’achat des travailleuses et travailleurs indépendants résultera exclusivement d’une réduction des cotisations sociales. Cela marque un recul du financement de la sécurité sociale, d’où la compensation demandée, à juste titre, par mes camarades. Le Gouvernement manque en outre l’occasion de tirer les leçons de plusieurs échecs passés. Je pense notamment au rapport d’information sur l’allocation des travailleurs indépendants (ATI), publié par cette commission il y a un an. Il montrait l’inefficacité totale de l’ATI lorsque les indépendants perdent leur activité, alors même que les périodes d’affiliation sont plus longues pour eux que pour les salariés et qu’ils sont soumis à des conditions de ressource plus exigeantes.
 
 <!-- p. 250 -->
-<!-- entete-page: — 250 — -->
 
 Pour nous, la priorité est le maintien du financement pérenne de la sécurité sociale et l’égalisation – enfin ! – des droits sociaux des indépendants avec ceux des salariés.
 
@@ -5585,7 +5341,6 @@ Mme Stéphanie Rist, rapporteure générale. M. Dussopt s’est engagé hier, lo
 M. Paul Christophe. Contrairement à la loi « gilets jaunes », ce qui nous avait d’ailleurs fait réagir, l’article L. 131-7 du code de la sécurité sociale prévoit expressément une compensation. C’est le régime de droit commun, si je puis dire. Notre rôle, monsieur Bazin, est effectivement de contrôler son application.
 
 <!-- p. 251 -->
-<!-- entete-page: — 251 — -->
 
 La réunion est suspendue de vingt-trois heures cinq à minuit trente le mercredi 13 juillet.
 
@@ -5620,7 +5375,6 @@ M. Pierre Dharréville. Nous contestons le principe qui est à l’origine de ce
 ### Mme la rapporteure. Avis défavorable.
 
 <!-- p. 252 -->
-<!-- entete-page: — 252 — -->
 
 L’objectif est de rendre plus souple l’accès à l’intéressement tout en préservant le dialogue social : il faudra au préalable une consultation des représentants du personnel, sauf carence en la matière dans les entreprises – cela se produit souvent dans celles de moins de cinquante salariés, ce qui peut bloquer l’accès à l’intéressement.
 
@@ -5639,7 +5393,6 @@ M. Thibault Bazin. Je n’en peux plus des discours caricaturaux – il a été 
 Mme Justine Gruet. Vous êtes en train de faire passer tous les chefs d’entreprise pour des méchants, alors que ce n’est pas du tout le ressenti que j’ai eu pendant ma campagne. C’est plutôt du donnant-donnant, un travail d’équipe fait dans une grande complémentarité. Je tiens à saluer l’engagement de nos chefs d’entreprise qui, eux aussi, ont été victimes de la crise et qui affrontent encore des problèmes auxquels nous devons nous intéresser : le manque de main-d’œuvre, l’augmentation des prix de l’énergie et celle du coût des matières premières. L’enjeu, en matière de pouvoir d’achat, est aussi de redonner de la confiance aux chefs d’entreprise, au lieu d’instaurer de la défiance. La prime d’intéressement, quand le chef d’entreprise connaît ses salariés, est une belle façon de les valoriser et de les fidéliser.
 
 <!-- p. 253 -->
-<!-- entete-page: — 253 — -->
 
 M. Adrien Quatennens. Il ne s’agit pas de dire qu’il y a des gentils et des méchants mais que le rapport du salarié avec son patron est de subordination. C’est du rapport entre le capital et le travail qu’il est question.
 
@@ -5666,7 +5419,6 @@ Si l’on veut préserver les ressources de la sécurité sociale, c’est-à-di
 ### Mme la rapporteure. Avis défavorable.
 
 <!-- p. 254 -->
-<!-- entete-page: — 254 — -->
 
 Je ne partage pas du tout la vision de nos collègues de La France insoumise, qui sont contre les primes et contre l’intéressement. Pour nous, il est important que les employeurs puissent avoir une multitude d’outils allant au-delà des salaires. Nous encourageons à augmenter ces derniers, mais les salariés sont également favorables aux primes et à l’intéressement. Nous souhaitons donc conserver le caractère incitatif des accords d’intéressement.
 
@@ -5687,7 +5439,6 @@ Le rapport de Christine Erhel sur les 4,6 millions de salariés de la deuxième 
 Il faut relever le niveau des salaires en France. Vous n’y parviendrez pas avec des incantations ou en vous remettant au bon vouloir des patrons. Je fais une distinction entre les petits patrons qui font ce qu’ils peuvent et les requins du CAC40. Les salariés des petites entreprises ne doivent pas être des salariés de seconde zone. Les grandes entreprises traitent souvent mieux leurs salariés que les sous-traitants car les premières peuvent distribuer la valeur ajoutée qu’elles ont confisquée aux seconds.
 
 <!-- p. 255 -->
-<!-- entete-page: — 255 — -->
 
 Comment mieux répartir la valeur ajoutée tout au long de la chaîne ? Comment faire en sorte que le travail en bénéficie plus que le capital ? Les réponses qui nous sont apportées sont vraiment médiocres mais je doute que le problème vous intéresse.
 
@@ -5720,7 +5471,6 @@ Mme la rapporteure. La durée est alignée sur celle qui est prévue pour le ré
 La commission rejette l’amendement.
 
 <!-- p. 256 -->
-<!-- entete-page: — 256 — -->
 
 Amendement AS161 de M. Gérard Leseul.
 
@@ -5763,7 +5513,6 @@ M. Thibault Bazin. L’amendement AS102 vise à exonérer de forfait social les 
 Mme la rapporteure. Les sommes versées au titre de l’intéressement sont déjà exonérées de forfait social dans les entreprises de moins de deux cent cinquante salariés. De manière plus générale, les cotisations liées à l’intéressement bénéficient aussi d’un régime préférentiel.
 
 <!-- p. 257 -->
-<!-- entete-page: — 257 — -->
 
 La suppression totale du forfait social relève plutôt du projet de loi de financement de la sécurité sociale. En outre, le coût de la mesure dépasse 2 milliards d’euros.
 
@@ -5792,7 +5541,6 @@ M. Thibault Bazin. La monétisation des jours de réduction du temps de travail 
 Mme la rapporteure. Votre amendement, qui consiste à pérenniser à un dispositif mis en place à l’occasion de la crise sanitaire afin de tenir compte des situations d’activité partielle et d’ouvrir d’autres possibilités de revenus pour les salariés, me semble insuffisamment encadré et précis. Comment s’articulerait-il avec le dispositif existant dans les entreprises qui disposent d’un CET ? De surcroît, il n’y a pas eu de consultation préalable avec les partenaires sociaux, ce qui me semblerait, vu le sujet, une précaution souhaitable. Dans ces conditions, il me semble difficile d’émettre un avis favorable à votre amendement. Je vous propose de le retirer et de le retravailler.
 
 <!-- p. 258 -->
-<!-- entete-page: — 258 — -->
 
 M. Marc Ferracci. J’ajoute que le programme présidentiel prévoit la création d’un compte épargne-temps universel, qui sera précédée d’une large concertation avec les partenaires sociaux et qui vise à étendre le CET actuel et à permettre sa monétisation dans des conditions à définir. Ce sera l’occasion d’en rediscuter.
 
@@ -5813,7 +5561,6 @@ On doit pouvoir vivre de son salaire. Ceux qui célèbrent continuellement la «
 La réunion est suspendue de une heure quinze à une heure cinquante.
 
 <!-- p. 259 -->
-<!-- entete-page: — 259 — -->
 
 Mme Rachel Keke. La sous-traitance, c’est la maltraitance. On dit qu’on prend trop souvent les entreprises pour des méchants, mais certaines entreprises sont vraiment très méchantes ; elles profitent des femmes de ménage, ne paient pas les heures supplémentaires. Je peux vous en parler : je suis dedans. Il arrive que nous fassions trente à cinquante chambres pour toucher, à la fin du mois, 700 à 900 euros. C’est de la pure maltraitance.
 
@@ -5838,7 +5585,6 @@ M. Hadrien Clouet. Si je comprends bien, lorsqu’une entreprise polluera ou mal
 Mme Sandrine Rousseau. Quel amendement fascinant ! Après nous avoir expliqué que l’on ne pouvait pas aider les entreprises en fonction de critères environnementaux, vous proposez maintenant que les salariés prennent en charge, à travers leurs primes, les risques liés aux activités polluantes de l’entreprise ? J’ai vraiment du mal à comprendre comment vous concevez les critères sociaux et environnementaux... Néanmoins, je reste positive : je suis certaine qu’un jour nous parviendrons à faire en sorte qu’on les prenne en considération pour accorder des aides aux entreprises.
 
 <!-- p. 260 -->
-<!-- entete-page: — 260 — -->
 
 M. Thibault Bazin. Évitons les caricatures. Ce n’est pas du tout l’esprit de cet amendement.
 
@@ -5863,7 +5609,6 @@ Comme vous le savez, l’article 6 comporte deux mesures principales. Premièrem
 mesures-d-urgence-pour-la-protection-du-pouvoir-d-achat-suite-13-juillet-2022 à un niveau proche de l’évolution de l’indice de référence des loyers (IRL) attendue au deuxième trimestre 2022.
 
 <!-- p. 261 -->
-<!-- entete-page: — 261 — -->
 
 Deuxièmement, il plafonne la variation de l’IRL pendant un an à compter de juillet 2022, afin de limiter l’impact de l’inflation sur les loyers et de rendre plus prévisibles les dépenses que les ménages consacrent au logement. À mon initiative, la commission des affaires économiques n’a adopté que des corrections d’ordre rédactionnel afin d’assurer la bonne application de la loi. Après des débats riches et animés, elle a ainsi adopté l’article 6 modifié par six amendements rédactionnels.
 
@@ -5882,7 +5627,6 @@ Deuxièmement, il habilite le Gouvernement à légiférer par ordonnance afin d�
 En dernier lieu, la commission a voté en faveur de trois amendements identiques visant à appliquer des intérêts légaux majorés à l’encontre d’un établissement bancaire ou d’un service de paiement, soit en cas de non-remboursement des opérations de paiement non autorisées et signalées, soit dans l’hypothèse de l’absence de rétablissement d’un compte bancaire dans son état antérieur à l’opération litigieuse. J’avais émis un avis de sagesse.
 
 <!-- p. 262 -->
-<!-- entete-page: — 262 — -->
 
 ### TITRE IER PROTECTION DU NIVEAU DE VIE DES FRANÇAIS
 
@@ -5923,7 +5667,6 @@ La commission adopte l’amendement AS406 de la commission des affaires économi
 Puis elle adopte l’article 9 modifié.
 
 <!-- p. 263 -->
-<!-- entete-page: — 263 — -->
 
 Article 9 bis (nouveau) : Taux d’intérêt légaux pour non-remboursement ou non-rétablissement d’un compte bancaire objet d’une opération de paiement non autorisée et signalée (examen délégué)
 
@@ -5944,7 +5687,6 @@ Enfin, nous avons adopté un amendement de Mme Battistel, à l’article 14 qui 
 Les amendements adoptés sur les cinq articles suivants – 15 à 19 –, sont tous rédactionnels, hormis mon amendement AS446 qui vise à clarifier les principes introduits par l’article 16 et à préciser les exigences de qualité des mesures de surcompensation visées.
 
 <!-- p. 264 -->
-<!-- entete-page: — 264 — -->
 
 ### TITRE III SOUVERAINETÉ ENERGÉTIQUE
 
@@ -5987,7 +5729,6 @@ Article 15 : Permettre l’embauche et la réembauche de salariés pour faire fa
 La commission adopte successivement les amendements AS443, AS444 et AS445 de la commission des affaires économiques.
 
 <!-- p. 265 -->
-<!-- entete-page: — 265 — -->
 
 Puis elle adopte l’article 15 modifié.
 
@@ -6030,7 +5771,6 @@ Amendement de suppression AS259 de M. Pierre Dharréville.
 M. Yannick Monnet. À l’heure actuelle, 112 des 171 branches du régime général affichent encore une grille comportant au moins un coefficient inférieur au SMIC en vigueur, ce qui affecte près de 7,5 millions de salariés. Ces grilles débutant à des minima inférieurs au
 
 <!-- p. 266 -->
-<!-- entete-page: — 266 — -->
 
 SMIC dévalorisent les travailleurs, amenuisent leurs perspectives d’évolution de carrière et, in fine, font perdre son sens au travail. Comment s’étonner, ensuite, de ce que le Gouvernement appelle une « pénurie de main-d’œuvre » ?
 
@@ -6051,7 +5791,6 @@ M. Thibault Bazin. Pour ma part, je suis surpris que vous refusiez cet article, 
 M. Nicolas Turquois. La réflexion de nos collègues ne me laisse pas indifférent. Je ne sais pas comment on peut permettre qu’une branche applique des minima inférieurs au SMIC. Je trouve donc qu’on devrait aller plus loin en la matière et prévoir une échelle, adaptée à chaque branche, mais qui commence au moins au SMIC. On a constaté l’année dernière à quel point il était difficile de revaloriser la grille des aides à domicile, qui commençait en dessous du SMIC – ces professionnels devaient attendre neuf ans pour atteindre le salaire minimum.
 
 <!-- p. 267 -->
-<!-- entete-page: — 267 — -->
 
 Mme Astrid Panosyan-Bouvet. Je suis également sensible aux propos qui ont été tenus. Nous avons appelé l’attention du ministre du travail sur le tassement d’un certain nombre de branches vers les bas salaires et sur l’existence de salariés payés en dessous du SMIC. La compensation qui leur est octroyée pour leur permettre d’atteindre une rémunération théorique au SMIC prend souvent la forme de chèques-restaurant ou d’une aide au logement, lesquels sont insuffisants pour leur assurer un reste à vivre correct. Nous devons engager une réflexion sur les grilles salariales et les effets de seuil qui coincent les salariés dans les trappes à bas salaire. Le texte ne va sans doute pas assez loin face à l’urgence des mesures à adopter dans certaines branches.
 
@@ -6066,7 +5805,6 @@ Mme Rachel Keke. Il faut augmenter les salaires, car les petites entreprises sou
 M. Pierre Dharréville. Nous avions proposé, par un amendement qui a été jugé irrecevable, la tenue d’une négociation, au sein des branches, sur l’échelle des salaires, ce qui aurait pu avoir un effet sur le pouvoir d’achat.
 
 <!-- p. 268 -->
-<!-- entete-page: — 268 — -->
 
 J’ai souvenir que la fusion des branches avait été évoquée, il y a quelque temps déjà, mais pour d’autres objectifs. Je ne voudrais pas que l’on se serve de la question du pouvoir d’achat pour réorganiser les branches contre l’avis des acteurs sociaux.
 
@@ -6087,7 +5825,6 @@ M. Paul-André Colombani. Cet amendement vise à créer un mécanisme plus opér
 M. Stéphane Viry. À travers ces amendements, nous souhaitons rappeler l’importance du dialogue social et de la confiance que l’on doit accorder aux branches, notamment pour mener à bien les négociations salariales. Il faut cependant constater un manque de dynamisme dans certaines branches, qui est préjudiciable aux salariés. Ce texte manque l’occasion d’inciter à la négociation et d’offrir des perspectives d’évolution aux salariés. C’est pourquoi je propose de raccourcir le délai laissé à la partie patronale pour ouvrir des négociations, ce qui permettrait une revalorisation des minima dès que possible. On ne peut pas admettre qu’un grand nombre de branches aient encore des minima conventionnels inférieurs au SMIC.
 
 <!-- p. 269 -->
-<!-- entete-page: — 269 — -->
 
 ### Mme la rapporteure. Avis défavorable.
 
@@ -6110,7 +5847,6 @@ Mme la rapporteure. Au vu des débats et dans le souci partagé d’inciter les 
 La commission adopte les amendements.
 
 <!-- p. 270 -->
-<!-- entete-page: — 270 — -->
 
 Amendement AS110 de M. Thibault Bazin.
 
@@ -6141,7 +5877,6 @@ Mme la rapporteure. Le ministre s’appuie sur un faisceau d’indices. Il pourr
 Mme Sandrine Rousseau. La notion de faisceau d’indices n’existe pas dans le droit du travail. Par ailleurs, si les ministres faisaient des appréciations sur la base de faisceaux d’indices, certains auraient déjà quitté le Gouvernement. Il est préférable de fixer des critères dans la loi.
 
 <!-- p. 271 -->
-<!-- entete-page: — 271 — -->
 
 M. Nicolas Turquois. Je suis surpris de l’argumentation de la rapporteure. Le délai de deux ans est un bon point d’équilibre. C’est un laps de temps raisonnable pour permettre au chef d’entreprise de négocier et au ministre d’accompagner les branches et de réagir en cas de carence.
 
@@ -6174,7 +5909,6 @@ L’amendement prévoit également une caisse de péréquation entre les entrepr
 M. Gérard Leseul. Si vous souhaitez protéger le pouvoir d’achat, vous ne pouvez pas faire l’économie d’une juste rémunération du travail et donc d’une revalorisation des salaires, à commencer par le SMIC. En janvier dernier, le groupe Socialistes et apparentés avait déposé une proposition de loi visant à augmenter le SMIC et à ouvrir une conférence nationale sur les salaires. À l’époque, la plupart des groupes s’y étaient opposés. Pourtant, la branche de l’hôtellerie-restauration a revalorisé de 16,33 % ses minima ! Les augmentations de 15 % que nous proposions correspondent donc aux demandes de la plupart des branches aujourd’hui.
 
 <!-- p. 272 -->
-<!-- entete-page: — 272 — -->
 
 La revalorisation du SMIC est aussi dictée par l’absence de coup de pouce depuis plus de dix ans. Le groupe d’experts s’y refuse catégoriquement. Pourtant, à l’heure où les dividendes explosent, il est légitime de revaloriser l’ensemble des salaires, à commencer par le SMIC, en le portant à 1 923 euros bruts mensuels.
 
@@ -6195,7 +5929,6 @@ Le SMIC peut progresser sans pour autant prendre le risque de mettre à mal cert
 M. Hadrien Clouet. Puisque, depuis le début de la législature, vous êtes favorables à la concertation et aux grandes coalitions, je reviens sur le cas de l’Allemagne. La hausse du SMIC, qui va être porté à 12 euros brut par heure, a été l’un des sujets autour desquels s’est bâtie la grande coalition allemande. J’en conviens, les effets de structure rendent les comparaisons difficiles mais le SMIC a progressé en Allemagne de 22 % sur l’année – et il ne s’agit que de compenser la hausse des prix. Ce qui doit guider nos choix politiques, ce n’est pas la compétitivité à l’exportation mais exclusivement la capacité à vivre de son travail.
 
 <!-- p. 273 -->
-<!-- entete-page: — 273 — -->
 
 M. Philippe Vigier. M. Ferracci a raison, pour comparer la France et l’Allemagne, il faut considérer le salaire médian : or l’écart est de 20 %. Le SMIC agricole en Allemagne était bien plus faible il y a cinq ans, ce qui en faisait un élément de concurrence déloyale ; depuis, il a un peu augmenté.
 
@@ -6214,7 +5947,6 @@ Je suis choqué que nous discutions aujourd’hui d’un projet de loi sur le po
 Les considérations internationales sont donc secondaires. Ce qui importe, c’est de savoir si les gens peuvent vivre de leur travail. Comment répartir les richesses dont notre pays ne manque pas ? Il faut peut-être prendre à des gens comme nous pour donner à ceux qui font un boulot au moins aussi essentiel, si ce n’est plus que le nôtre, et qui doivent voir leurs salaires nettement réévalués. Mais ce n’est pas cela qui est à l’ordre du jour.
 
 <!-- p. 274 -->
-<!-- entete-page: — 274 — -->
 
 Mme Rachel Keke. Les grandes entreprises peuvent aider les petites. Lorsque les salariés se mettent en grève, les entreprises sous-traitantes prétendent qu’elles ne peuvent pas augmenter les salaires parce que le donneur d’ordre ne leur en donne pas les moyens. Si la lutte dure, le donneur d’ordre finit par lâcher de l’argent pour mettre fin au conflit.
 
@@ -6235,7 +5967,6 @@ M. Thibault Bazin. Selon moi, qui ne suis pas ultralibéral, le salaire minimum 
 M. Rémy Rebeyrotte. Je souscris à ce qui vient d’être dit. Tout l’enjeu du texte est de répondre au problème de pouvoir d’achat sans relancer la spirale prix-salaires. J’ai entendu parler de « changer la vie des gens » mais en 1982, François Mitterrand et Jacques Delors ont bien dit qu’il fallait absolument endiguer cette spirale – on augmente les salaires, les entreprises relèvent leurs prix pour reconstituer leurs marges, ce qui appelle une nouvelle augmentation des salaires... Ce n’est pas un jeu de NUPES, c’est un jeu de dupes ! L’inflation devient alors l’exutoire des conflits sociaux. Et l’augmentation des prix domestiques a des conséquences, qui ont probablement déterminé le choix de MM. Mitterrand et Delors : elle réduit nécessairement les exportations et accroît les importations. C’est sans doute pourquoi la désindustrialisation de la France s’est accélérée à ce moment-là.
 
 <!-- p. 275 -->
-<!-- entete-page: — 275 — -->
 
 Il faut donc savoir ce que l’on veut. Il faut effectivement redonner du pouvoir d’achat, mais sans relancer ce mécanisme que nous connaissons parfaitement, car il pourrait avoir des conséquences dramatiques sur l’emploi et sur les structures économiques et industrielles de notre pays.
 
@@ -6254,7 +5985,6 @@ M. Arthur Delaporte. Je suis heureux de prendre la parole après cette leçon d�
 Nous aimons nous comparer à nos voisins européens. Or nous n’avons pas augmenté le SMIC au même niveau en France que dans les autres pays européens – Royaume-Uni, Allemagne, Portugal, Espagne. Certes, tous les pays ne partent pas du même point, mais la France est le seul pays où le niveau du SMIC a baissé, de manière continue, par rapport à celui du salaire médian. Autrement dit, alors que tous nos voisins augmentent le SMIC, nous le baissons, par rapport à l’évolution du coût de la vie. C’est une situation tangible, et je veux que nous en soyons conscients.
 
 <!-- p. 276 -->
-<!-- entete-page: — 276 — -->
 
 Il faut donc agir. Nos amendements sont essentiels, car ils concentrent toute notre philosophie, notamment sur la question de la valeur du travail. Nous voulons augmenter le SMIC ; c’est la seule solution pour améliorer durablement le pouvoir d’achat.
 
@@ -6275,7 +6005,6 @@ L’enjeu est de donner du pouvoir de négociation aux salariés au sein des ent
 On a comparé tout à l’heure le salaire médian en Allemagne et en France. S’il y a un tassement des salaires autour du SMIC en France, c’est précisément à cause des exonérations de cotisations sociales sur les bas salaires appliquées au cours des dix dernières années.
 
 <!-- p. 277 -->
-<!-- entete-page: — 277 — -->
 
 M. Pierre Dharréville. Notre discussion révèle un choc entre deux visions de la société, deux modèles. Je souhaite en tout cas démystifier l’idée selon laquelle la modération salariale serait une bonne chose pour lutter contre le chômage : depuis les années 1970, nous avons eu en même temps la modération salariale et le chômage de masse ! C’est le résultat des politiques qui ont été menées et que vous proposez de poursuivre.
 
@@ -6302,7 +6031,6 @@ Amendement AS89 de M. Paul-André Colombani.
 M. Paul-André Colombani. L’amendement vise à créer un mécanisme plus incitatif pour les branches professionnelles qui ne respectent pas l’obligation de garantir des salaires au moins au niveau du SMIC. Nous proposons de conditionner les exonérations de cotisations à la revalorisation des minima de branche. Dans le cas où ces minima resteraient inférieurs au SMIC pendant plus de six mois, les entreprises ne pourraient plus bénéficier des exonérations de cotisations sociales actuellement applicables. En revanche, si des négociations de branche débouchaient dans ce délai sur une revalorisation des minima à un niveau au moins égal au SMIC, le bénéfice des exonérations serait maintenu.
 
 <!-- p. 278 -->
-<!-- entete-page: — 278 — -->
 
 Mme la rapporteure. J’émets un avis défavorable, car il serait fâcheux de pénaliser des entreprises en raison d’une insuffisance ou d’un manque de dynamique dans leur branche, alors même qu’elles peuvent avoir une politique de rémunération relativement favorable. Vous prévoyez qu’elles puissent se prémunir contre ce risque grâce à un accord d’entreprise, mais il est complexe, notamment pour les plus petites d’entre elles, d’engager de telles négociations, qui peuvent être longues.
 
@@ -6325,7 +6053,6 @@ Avis défavorable.
 La commission rejette l’amendement.
 
 <!-- p. 279 -->
-<!-- entete-page: — 279 — -->
 
 Amendements AS300 de M. Hadrien Clouet, AS257 de M. Pierre Dharréville et AS145 de M. Gérard Leseul (discussion commune).
 
@@ -6352,7 +6079,6 @@ M. Adrien Quatennens. Par cet amendement, nous proposons de systématiser les n�
 Mme la rapporteure. Je vous suggère de retirer votre amendement, sans quoi j’émettrai un avis défavorable. Il est satisfait par le mécanisme prévu à l’article L. 2241-10 du code du travail, selon lequel les partenaires sociaux se réunissent dans un délai de trois mois – que nous venons d’abaisser à quarante-cinq jours – pour négocier sur les salaires minima devenus inférieurs au SMIC.
 
 <!-- p. 280 -->
-<!-- entete-page: — 280 — -->
 
 M. Adrien Quatennens. Les manquements que j’évoquais, dans 120 branches sur 171, ont été constatés précisément après la revalorisation du SMIC intervenue en mai dernier. Il importe donc de signifier dans la loi que les branches concernées doivent systématiquement ouvrir des négociations après chaque augmentation du SMIC.
 
@@ -6381,7 +6107,6 @@ Qui paie l’inflation ? Pas les grandes entreprises : en pleine supposée crise
 Ce sont les salariés qui paient l’inflation : leurs revenus n’augmentent pas au même rythme que les prix, et c’est leur pouvoir de vie qui est rogné. J’énonce ce qui est pour nous une évidence : les travailleurs, sur qui « le pays repose tout entier », qui le font tourner, doivent vivre de leur travail, pas seulement en survivre. Le revenu tiré de leurs efforts ne doit pas s’éroder.
 
 <!-- p. 281 -->
-<!-- entete-page: — 281 — -->
 
 L’inflation n’est pas un mal inconnu. D’ailleurs, tant qu’elle ne galope pas, sans doute n’est-elle même pas un mal tout court ; l’expansion d’après-guerre s’est faite avec l’inflation. Pour que les salariés n’en pâtissent pas, une solution a longtemps existé : l’indexation des salaires sur l’inflation, autrement appelée échelle mobile des salaires. Quand les prix augmentent de 5 %, tous les salaires – et pas seulement le salaire minimum – augmentent de 5 %.
 
@@ -6412,7 +6137,6 @@ En effet, si la revalorisation anticipée de 4 % des retraites et des prestation
 Par conséquent, il est proposé de procéder à une réévaluation du coefficient appliqué par le présent article en vue de le corriger éventuellement à la hausse dans le cas où l’inflation progresserait encore fortement.
 
 <!-- p. 282 -->
-<!-- entete-page: — 282 — -->
 
 M. Jérôme Guedj. Revaloriser de 4 %, c’est bien, ; le problème, c’est que l’inflation est de 5,5 %, et qu’elle atteindra peut-être 7 % d’ici à la fin de l’année. On risque un effet ciseaux sur les prestations concernées par la revalorisation – on parle beaucoup, et à juste titre, des pensions de retraite, mais cela concerne aussi les prestations familiales, dont on sait combien elles sont déterminantes pour sortir une partie de nos concitoyens de situations de pauvreté. C’est pourquoi nous proposons par l’amendement AS166 que dans un délai de trois mois à compter de la promulgation du présent texte, le Gouvernement remette au Parlement un rapport permettant de mesurer l’impact de l’inflation sur le pouvoir d’achat de leurs bénéficiaires.
 
@@ -6435,7 +6159,6 @@ Cet article confirme que le projet de loi entérine une baisse du pouvoir d’ac
 M. Éric Alauzet. Je pense pour ma part que nos concitoyens seront extrêmement heureux de ces revalorisations. C’est vrai, c’est dur de vivre avec un SMIC, et c’est plus dur encore de vivre avec des prestations sociales. C’est bien la raison pour laquelle la majorité et le Président de la République ont deux grands projets : d’une part le plein emploi, qui fera monter les salaires, d’autre part le revenu de base, ou du moins la solidarité à la source. Ce sera bien plus utile pour nos concitoyens. C’est bien beau d’essayer de gratter 1 % ou 2 %, mais quand on a très peu, cela ne représente pas grand-chose. En revanche, permettre à des dizaines de milliers de nos concitoyens de toucher des prestations sociales qu’ils ne réclamaient pas, voilà qui devrait être un objectif commun, bien plus fort que toutes ces discussions sur des pouillèmes de pourcentage. J’aimerais que nous essayions de l’atteindre ensemble, dans une volonté commune d’améliorer la situation de nos concitoyens les plus malheureux et les plus défavorisés. Voilà ce que j’attends de vous, monsieur Quatennens, plutôt que de la polémique permanente.
 
 <!-- p. 283 -->
-<!-- entete-page: — 283 — -->
 
 Mme Sandrine Rousseau. De ces « pouillèmes de pourcentage » dépend la vie des gens. Je rappelle que ce sont les bénéficiaires de minima sociaux qui ont le plus de dépenses contraintes par rapport à leur revenu, en particulier l’énergie et le loyer. Ce sont les premiers touchés par l’inflation, qui ne pèse pas d’un même poids sur tous les Français. Indexer les minima sociaux sur l’inflation est le minimum que l’on puisse faire.
 
@@ -6450,7 +6173,6 @@ Mme la rapporteure. On nous dit que nous ne nous préoccupons pas des bénéfici
 Ce texte permettra non seulement d’accroître les revenus, donc le pouvoir d’achat, mais aussi de réduire les dépenses et de limiter l’inflation, qui est en France plus basse que chez nos voisins européens – en Allemagne, par exemple, on prévoit une inflation de 8,7 %. Ce ne sont pas des miettes, c’est un effort important, fondé de surcroît sur une anticipation de manière à protéger au plus vite le pouvoir d’achat des Français, dans la lignée des mesures prises ces derniers mois.
 
 <!-- p. 284 -->
-<!-- entete-page: — 284 — -->
 
 La commission rejette successivement les amendements.
 
@@ -6473,7 +6195,6 @@ Amendement AS167 de M. Gérard Leseul.
 M. Arthur Delaporte. Nous demandons un rapport sur l’absence de revalorisation de la prestation de compensation du handicap depuis 2005 et les effets de la conjugalisation du mode de calcul des montants des fonds départementaux de compensation du handicap. Un grand nombre de personnes sont en souffrance et considèrent que ces montants sont nettement insuffisants. Il faut agir.
 
 <!-- p. 285 -->
-<!-- entete-page: — 285 — -->
 
 Mme la rapporteure. Il s’agit d’une question qui relève du périmètre réglementaire. Je suggère que vous retiriez l’amendement et que vous le déposiez en séance afin d’examiner la question directement avec le Gouvernement.
 
@@ -6502,7 +6223,6 @@ Mme la rapporteure. Nous en venons à la question de la déconjugalisation de l�
 La majorité s’y était montrée défavorable, pour plusieurs raisons. En premier lieu, cette mesure, si elle aurait un effet financier favorable pour la plupart des intéressés, aurait aussi des conséquences négatives pour 45 000 personnes. Ensuite, l’AAH s’assimile à une compensation de l’absence de revenus liés au travail : comme d’autres prestations sociales, elle est rattachée au foyer. Déconjugaliser l’AAH conduirait donc à remettre en cause le fonctionnement de l’ensemble de notre système de protection sociale. Traiter cette question à part serait discutable, puisque cela reviendrait à appliquer un traitement particulier aux personnes en situation de handicap.
 
 <!-- p. 286 -->
-<!-- entete-page: — 286 — -->
 
 Néanmoins, après tous ces débats, je crois que nous avons la possibilité d’aller vers un changement de mode de fonctionnement, en engageant la coconstruction que, d’une certaine manière, les Français ont appelée de leurs vœux. Nous pourrions tous faire un pas les uns vers les autres pour aboutir à un compromis qui satisfasse la grande majorité d’entre nous. De son côté, le Président de la République a infléchi sa position et s’est engagé à aller vers la déconjugalisation. Lors de son discours de politique générale, la Première ministre l’a confirmé et nous a autorisés à intégrer cette question dans le présent texte, en annonçant qu’elle lèverait le gage.
 
@@ -6521,7 +6241,6 @@ M. Philippe Vigier. Il faut donc qu’un amendement soit proposé à l’ensembl
 Ensuite, vous indiquez dans votre amendement, madame la rapporteure, que la réforme doit entrer en vigueur au plus tard le 1er janvier 2024. On ne peut pas en rester là. Vu le contexte, un délai de six mois semblerait préférable – c’est en tout cas la proposition que j’émets au nom du groupe Dem.
 
 <!-- p. 287 -->
-<!-- entete-page: — 287 — -->
 
 Porter un tel amendement de façon transversale, comme cela s’est déjà fait par le passé, serait un acte fort.
 
@@ -6542,7 +6261,6 @@ J’avais présenté la proposition dans l’hémicycle à trois reprises avec J
 Nous soutenons l’idée d’une coconstruction, mais qui permette à chaque groupe de déposer son amendement, même identique aux autres, afin de pouvoir livrer sa propre interprétation dans son exposé sommaire.
 
 <!-- p. 288 -->
-<!-- entete-page: — 288 — -->
 
 Enfin, le délai d’application doit effectivement être beaucoup plus court. On a beaucoup trop traîné, l’attente est immense, les associations sont unanimes : il faut aller vite.
 
@@ -6565,7 +6283,6 @@ Mme Christine Pires Beaune. Merci de m’accueillir au sein de votre commission.
 Je salue le travail accompli pendant les cinq dernières années, en particulier par Jeanine Dubié. À plusieurs reprises au cours du quinquennat, nous – c’est-à-dire des députés siégeant sur presque tous les bancs – avons tenté de faire adopter la déconjugalisation, hélas sans succès. Chargée de suivre cette mesure au nom du groupe Socialistes et apparentés dans différentes propositions de loi, j’avais parlé à l’époque de procrastination. Il nous paraissait tellement injuste de laisser toutes les personnes concernées dans cette situation !
 
 <!-- p. 289 -->
-<!-- entete-page: — 289 — -->
 
 Dans son discours de politique générale, la Première ministre s’est dite favorable à la déconjugalisation et a levé le gage. Nous allons enfin faire cesser cette humiliation selon laquelle une personne subissant un handicap doit dépendre des revenus de son conjoint ou de sa conjointe. Le handicap ne se partage pas ! C’est la solidarité nationale qui doit permettre l’autonomie des personnes handicapées, non la solidarité familiale.
 
@@ -6594,7 +6311,6 @@ Nous soutiendrons la méthode consistant à déposer des amendements identiques 
 La mesure doit être appliquée le plus rapidement possible : pas question de traîner davantage.
 
 <!-- p. 290 -->
-<!-- entete-page: — 290 — -->
 
 Le traitement des perdants n’est pas un détail. Près de 50 000 de nos concitoyens sont concernés, plus peut-être demain. Mais de toute façon, une mesure de justice ne saurait créer une nouvelle injustice.
 
@@ -6623,7 +6339,6 @@ Mme Sandrine Rousseau. Il s’agit de demander un rapport sur l’extension du r
 Mme la rapporteure. Demande de retrait, car il existe déjà plusieurs rapports sur le sujet, dont celui de M. Ruffin.
 
 <!-- p. 291 -->
-<!-- entete-page: — 291 — -->
 
 M. Adrien Quatennens. Je soutiens l’amendement. J’ai entendu un de nos collègues s’exclamer : « Mon Dieu, mon Dieu, le RSA à 18 ans ! » On devrait plutôt dire : « Mon Dieu, mon Dieu, des jeunes de 18 ans qui font la queue pour chercher à manger ! » Personne ici ne dit ni ne dira jamais que le RSA est la panacée. Mais la précarité absolue de la jeunesse que nous avons observée récemment, et qui perdure, doit être soulagée. Pour cela, le RSA serait un minimum. Nous avions déposé un amendement créant une allocation d’autonomie jeunesse pour qu’aucun jeune indépendant du foyer fiscal de ses parents ne vive sous le seuil de pauvreté, mais il a été déclaré irrecevable. Il nous semble essentiel que cette question soit traitée, surtout dans un texte sur la protection du pouvoir d’achat.
 
@@ -6656,7 +6371,6 @@ Demande de retrait.
 Mme Sandrine Rousseau. Le rapprochement des bases ressources des aides sociales n’est pas le revenu universel. Je maintiens l’amendement.
 
 <!-- p. 292 -->
-<!-- entete-page: — 292 — -->
 
 La commission rejette l’amendement.
 
@@ -6691,14 +6405,12 @@ Suivant l’avis de la rapporteure, la commission rejette l’amendement.
 Enfin, la commission adopte l’ensemble du projet de loi modifié.
 
 <!-- p. 293 -->
-<!-- entete-page: — 293 — -->
 
 * *     *
 
 En conséquence, la commission des affaires sociales demande à l’Assemblée nationale d’adopter le projet de loi figurant dans le document annexé au présent rapport.
 
 <!-- p. 295 -->
-<!-- entete-page: — 295 — -->
 
 # TRAVAUX DE LA COMMISSION DES AFFAIRES ÉCONOMIQUES
 
@@ -6725,7 +6437,6 @@ Deuxième point : la présidente de la commission des affaires sociales, Mme Fad
 (1) https://videos.assemblee-nationale.fr/video.12031097_62cc1bf893818.commission-des-affaires- economiques--mesures-d-urgence-pour-la-protection-du-pouvoir-d-achat-11-juillet-2022
 
 <!-- p. 296 -->
-<!-- entete-page: — 296 — -->
 
 En clair, cela signifie que ces quatorze articles nous sont délégués au fond, procédure prévue explicitement depuis la réforme du Règlement de 2019 et qui emporte plusieurs conséquences.
 
@@ -6744,7 +6455,6 @@ Rien dans le Règlement ne s’oppose à ce que la commission siège pendant la 
 Autre particularité de ce projet de loi, le Gouvernement a choisi de ne pas être présent en commission durant l’examen des articles, que ce soit en commission des affaires économiques, en commission des finances ou en commission des affaires sociales. C’est son droit, en vertu de l’article 45 du Règlement. Les orateurs des groupes pourront s’exprimer et interroger le Gouvernement lors de la réunion de ce soir, consacrée à l’audition, conjointe avec la commission des affaires sociales, de M. Olivier Dussopt, ministre du travail, du plein emploi et de l’insertion, de Mme Agnès Pannier-Runacher, ministre de la transition énergétique, et de Mme Olivia Grégoire, ministre déléguée chargée des PME, du commerce, de l’artisanat et du tourisme.
 
 <!-- p. 297 -->
-<!-- entete-page: — 297 — -->
 
 La commission des affaires économiques poursuivra l’examen des articles demain, mardi, après les questions au Gouvernement et le soir, et continuera, si nécessaire, mercredi.
 
@@ -6767,7 +6477,6 @@ D’autres amendements, en particulier fiscaux, n’avaient manifestement aucun 
 S’agissant des amendements sur la protection du consommateur, j’ai retenu ceux visant à lutter contre des pratiques déjà illégales, mais j’ai écarté ceux tendant à encadrer des pratiques licites, notamment en matière de frais bancaires ou de démarchage téléphonique. Les députés Les Républicains en ont déposé un certain nombre à ce sujet.
 
 <!-- p. 298 -->
-<!-- entete-page: — 298 — -->
 
 Enfin, en matière d’énergie, les articles dont nous sommes saisis portent sur la sécurité d’approvisionnement en gaz et en électricité, ainsi que sur l’accès régulé à l’électricité nucléaire. Les autres problématiques, comme la rénovation énergétique, par exemple, ne pouvaient pas être retenues.
 
@@ -6788,7 +6497,6 @@ Vous avez fait part de vos propres regrets, monsieur le président, mais on mesu
 Mme Aurélie Trouvé. Je souscris tout à fait aux propos de Sébastien Jumel ; nous avons fait un courrier en ce sens au nom de tous les députés de la NUPES membres de cette commission.
 
 <!-- p. 299 -->
-<!-- entete-page: — 299 — -->
 
 Alors que nous sommes saisis avec délégation au fond d’articles dont certains concernent étroitement les questions écologiques – les centrales à gaz, le projet de terminal méthanier, un autre terminal flottant – et impliquent d’importantes répercussions, je m’étonne beaucoup que les organisations environnementales n’aient pas été auditionnées. Nous vous l’avons fait savoir dans notre lettre, nous aurions aimé que ce soit le cas de Réseau action climat (RAC), de WWF et de bien d’autres. Leur expertise et leur avis auraient été utiles.
 
@@ -6807,7 +6515,6 @@ M. le président Guillaume Kasbarian. Monsieur Jumel, en ce qui concerne les dé
 En ce qui concerne les « cavaliers législatifs », le Gouvernement met ce qu’il veut dans le projet de loi au dépôt ; vous n’êtes pas obligés d’être d’accord avec lui ni de voter ses articles, mais c’est ainsi. En revanche, le Gouvernement est lui-même soumis à la censure qui frappe les amendements au titre de l’article 45 : s’il venait à présenter des amendements sans lien avec le projet de loi, il subirait exactement la même règle que vous tous. J’applique la même règle à tout le monde, sans distinction de groupe politique ni de personne. J’analyse chaque amendement, je regarde s’il a un lien direct ou indirect avec le texte, j’essaye de l’y raccrocher et le moindre doute bénéficie à l’auteur de l’amendement. C’est ainsi que j’ai repêché un amendement LR portant sur les pratiques illicites de démarchage téléphonique abusif, puisqu’elles étaient déjà illicites.
 
 <!-- p. 300 -->
-<!-- entete-page: — 300 — -->
 
 Je ne vous garantis d’ailleurs absolument pas que les amendements en question passeront in fine. Madame Chikirou, les 25 % des articles d’EGALIM jugés non conformes à la Constitution, c’était après l’ensemble du processus législatif et malgré le filtrage consciencieux des cavaliers par mon prédécesseur en commission, puis avant la séance. Quant à la loi ASAP, soixante députés de gauche avaient saisi le Conseil constitutionnel de 144 articles et plus d’une vingtaine avaient été censurés comme étant des cavaliers, ce dont les auteurs de la saisine s’étaient félicités, de manière un peu paradoxale – on dépose des cavaliers, on fait un recours devant le Conseil constitutionnel, puis on applaudit la censure de toute une partie du texte… Choisissons nos combats !
 
@@ -6824,7 +6531,6 @@ Le Gouvernement n’ayant déposé le projet de loi sur le bureau de notre assem
 En raison des délais contraints, tous les acteurs n’ont pu se rendre disponibles. Nous avons tout de même pu auditionner, sur la consommation, France assureurs, la Mutualité française, l’UFC-Que choisir et la confédération Consommation Logement Cadre de vie (CLCV) ainsi que les directions concernées, la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) et le Trésor ; sur le logement, la CLCV, la Confédération nationale du logement, l’Association Force ouvrière consommateurs, l’Union nationale des propriétaires immobiliers, la Fédération des offices HLM, la Fédération nationale de l’immobilier (FNAIM) et l’Union nationale des syndicats immobiliers (UNIS).
 
 <!-- p. 301 -->
-<!-- entete-page: — 301 — -->
 
 Je remercie vivement tous ces intervenants d’avoir pu se rendre disponibles littéralement du jour au lendemain. Ces auditions et les échanges avec mes collègues m’ont beaucoup aidée à mieux comprendre les dispositions du texte et à creuser certaines d’entre elles.
 
@@ -6845,7 +6551,6 @@ L’article 9 vise deux objectifs. En premier lieu, il tend à alourdir les sanc
 Vous le voyez, le projet de loi mobilise une grande diversité de leviers d’action afin de préserver le pouvoir d’achat et de limiter le pic d’inflation que connaît le pays. Comme vous, je peux regretter que le cadre imparti à sa discussion ne permette pas de mener tous les débats voulus. Néanmoins, j’espère que, dans un esprit constructif, nous saurons répondre aux attentes de nos concitoyens en assurant l’efficacité des mesures d’intérêt public que le projet comporte.
 
 <!-- p. 302 -->
-<!-- entete-page: — 302 — -->
 
 M. le président Guillaume Kasbarian. Aucun amendement à l’article 6 n’ayant été adopté en commission des finances, je lève la réserve sur cet article, par l’examen duquel nous commençons donc sans attendre.
 
@@ -6866,7 +6571,6 @@ Il faut distinguer en la matière ce qui est prévu par la loi de ce qui est fix
 L’étude d’impact, que je n’avais pas eu le temps de lire lorsque nous avons eu ces échanges vendredi, inclut, aux pages 106 et 107, des tableaux présentant l’impact positif de la mesure sur différents types de foyers – couples, personnes isolées, avec ou sans enfants – selon leur situation géographique. Cela m’a rassurée : on peut considérer que ce n’est pas suffisant – peut-être les débats vont-ils le mettre en évidence –, mais le montant de la revalorisation peut aller jusqu’à plus de 20 euros.
 
 <!-- p. 303 -->
-<!-- entete-page: — 303 — -->
 
 Loin de moi l’envie de vous tromper. Je suis députée comme vous, nous avons fait les auditions ensemble. Simplement, étant rapporteure pour avis, j’ai passé quelques coups de fil et je suis plutôt agréablement surprise de ce résultat et des confirmations que j’ai pu en obtenir.
 
@@ -6887,7 +6591,6 @@ Dès 2017, vous avez pris des mesures visant à dégrader considérablement le n
 Le Gouvernement a promis, dites-vous, de prendre en compte les réalités, mais nous ne voyons rien de concret dans le texte pour l’instant, mis à part la limitation de la hausse des loyers, et vous refusez d’augmenter substantiellement les aides au logement. Depuis 2017, 10 milliards d’euros ont été ponctionnés dans la poche des locataires. En diminuant les APL de 5 euros, le Gouvernement a pris 1 milliard aux plus pauvres, au moment même où il supprimait l’impôt de solidarité sur la fortune (ISF) et donnait 3 milliards à ses amis. Cette histoire nous est restée en travers de la gorge.
 
 <!-- p. 304 -->
-<!-- entete-page: — 304 — -->
 
 En l’espèce, le compte n’y est pas ; « cela ne fait pas la maille », comme on dit chez moi. C’est pourquoi nous avons déposé des amendements. Celui-ci, le CE173, vise à geler les loyers. Telle est la proposition du groupe communiste.
 
@@ -6910,7 +6613,6 @@ Je rappelle que l’IRL, publié chaque trimestre par l’INSEE, correspond à u
 En l’occurrence, l’INSEE doit publier dans quelques jours – il le fait habituellement autour du 15 juillet – l’indice pour le deuxième trimestre de 2022. Selon les calculs, il devrait se situer autour de 3,55 %. L’inflation ayant atteint 5,2 % en mai et étant appelée à augmenter encore, l’IRL pourrait s’élever, d’après les estimations, autour de 5 % au quatrième trimestre.
 
 <!-- p. 305 -->
-<!-- entete-page: — 305 — -->
 
 L’article 6 vise à plafonner la hausse de l’IRL à 3,5 % pour les quatre trimestres à venir. Je pense qu’il vaut mieux préserver ce taux fixe de 3,5 %, qui permet en outre une prévisibilité des dépenses, salutaire en période d’inflation. La stabilité des prévisions est essentielle pour que les ménages puissent orienter leurs dépenses dans un contexte marqué par les contraintes sur leur budget.
 
@@ -6927,7 +6629,6 @@ Vous parlez de rente, mais l’immobilier n’est pas une rente pour tout le mon
 M. Sébastien Jumel. Tout le monde a compris : Thibault Bazin s’occupe des propriétaires ; nous proposons que l’on s’occupe des locataires ; la majorité a décidé de ne s’occuper ni des uns, ni des autres. Nous contestons le terme de « revalorisation » des aides au logement, puisqu’elle ne compensera pas, comme j’en ai fait la démonstration tout à l’heure, les coupes à répétition que vous avez pratiquées depuis 2017 au détriment des locataires.
 
 <!-- p. 306 -->
-<!-- entete-page: — 306 — -->
 
 Vous nous avez fait une réponse compliquée, madame la rapporteure pour avis. Êtes-vous, oui ou non, favorable au gel de l’IRL ? J’ai l’impression que vous écrivez une nouvelle version de la chanson de Brassens : « mourir de faim à cause de son loyer, d’accord, mais de mort lente ». En réalité, vous ne freinez pas l’augmentation des loyers ; vous vous contentez de la limiter et de l’accompagner. Ces mesurettes de pouvoir d’achat sont des mesurettes d’accompagnement de la mort lente de ceux dont le frigo est vide et ne se remplira pas davantage avec votre texte. C’est pourquoi je maintiens l’amendement CE173. J’espère qu’il sera adopté, car il est attendu par la Confédération nationale du logement (CNL) et par toutes les associations qui sont, au quotidien, au chevet des locataires.
 
@@ -6950,7 +6651,6 @@ M. William Martinet. L’amendement CE194 vise à geler les loyers dans le parc 
 Qui plus est, l’augmentation de 3,5 % de l’IRL que vous prévoyez est historique : jamais depuis sa création l’IRL n’a été revalorisé à ce niveau. Les associations de locataires nous ont d’ailleurs appris qu’il avait été nécessaire de faire évoluer l’indice et de créer l’IRL en 2008 précisément pour éviter les revalorisations antérieures qui pouvaient atteindre 2,5 % et que tout le monde jugeait insupportables.
 
 <!-- p. 307 -->
-<!-- entete-page: — 307 — -->
 
 Enfin, je le répète, le Gouvernement a arbitré en faveur de la rente locative au détriment du pouvoir d’achat des locataires. Rappelons qu’il y a une forte concentration de la propriété dans notre pays : d’après les chiffres publiés par l’INSEE il y a quelques mois, 3,5 % des ménages détiennent 50 % des logements mis en location. Que l’on ne nous serve pas la fable du petit propriétaire ! Les petits propriétaires ont sans doute besoin d’être aidés, mais cela peut passer par d’autres dispositifs, notamment une garantie universelle des loyers. En réalité, vous favorisez les 3,5 % de multipropriétaires, d’où le présent amendement.
 
@@ -6971,7 +6671,6 @@ Mme Sandra Marsaud, rapporteure pour avis. Je ne suis pas favorable au gel des l
 Nous avons retenu un taux nettement inférieur à l’inflation prévue sur l’année qui vient, mais qui est tout de même positif, de manière à faire porter l’effort à la fois sur les bailleurs et sur les locataires de manière proportionnée. Certains estiment que ce n’est pas satisfaisant, mais il faut trouver un équilibre. À cet égard, l’État prend toute sa part, en augmentant les APL afin de protéger les plus faibles. Monsieur Jumel, cette hausse sera opérée par décret, et son incidence sera bien plus positive que ne le laissent penser les auditions. J’invite chacun d’entre vous à lire l’étude d’impact, qui présente des tableaux très clairs à ce sujet. De ce point de vue, il serait regrettable de ne pas revaloriser l’IRL, car le calcul des APL, déjà très complexe, est fondé en grande partie sur l’IRL : lorsque l’IRL augmente, les APL augmentent également – et inversement.
 
 <!-- p. 308 -->
-<!-- entete-page: — 308 — -->
 
 Par ailleurs, un point est souvent passé sous silence : à partir du 25 août 2022, c’est-à-dire dans un mois et demi, conformément à l’article 159 de la loi « climat et résilience », le loyer des logements classés F et G eu égard à leur diagnostic de performance énergétique (DPE) sera gelé en France hexagonale. Cela représente tout de même un quart du parc locatif. Il s’agit d’un gel indirect, mais c’est bel et bien un gel. Du reste, il déplaît à de nombreux propriétaires. On peut comprendre leurs difficultés, mais c’est conforme aux objectifs que nous avons adoptés, et j’assume d’avoir voté cette mesure.
 
@@ -6990,7 +6689,6 @@ Lors de mes échanges avec les administrations, je leur ai demandé d’où vena
 M. Sébastien Jumel. Je vous remercie, madame la rapporteure pour avis, de votre honnêteté et de votre sincérité. Vous nous donnez une indication forte sur la manière dont vous entendez conduire le mandat : vous affirmez tout de go que ce texte est le fruit non pas d’orientations, de décisions ou d’arbitrages politiques mais le fruit de la technostructure. Il y a de quoi s’inquiéter ! D’une part, le texte nous semble en complet déphasage avec ce que vivent les gens au quotidien. D’autre part, les mêmes ont été capables de vous faire des propositions inverses, consistant à taper sur le pouvoir d’achat ou à prendre le pognon aux plus nombreux, à savoir les pauvres, pour le donner aux plus riches, ce qui a eu les conséquences que nous connaissons.
 
 <!-- p. 309 -->
-<!-- entete-page: — 309 — -->
 
 Présenter un texte sur le pouvoir d’achat suppose de faire une photographie de l’impact dramatique qu’aura l’augmentation des prix sur le quotidien des Français. Nous faisons le constat que, lorsque tout augmente, la valeur travail n’est pas reconnue. Vous refusez de le partager et excluez donc de toucher aux salaires et aux retraites. Il y a évidemment une posture idéologique de votre part. Vos mesurettes techniques visent non pas à empêcher l’impact de l’inflation sur le quotidien des Français, mais à le limiter. Nous avons là la révélation du caractère inopérant, inefficace et injuste de ce texte, qui produira les effets que vous prédisez.
 
@@ -7005,7 +6703,6 @@ Dans l’étude d’impact, très théorique, il manque un élément : quelle se
 Mme Danielle Simonnet. Madame la rapporteure pour avis, vous venez de nous révéler la façon dont le projet de loi a été élaboré. Je souhaite porter à la connaissance de tous les membres de la commission que, lors des auditions de vendredi dernier, les organisations de représentants des propriétaires nous ont fait d’autres révélations : ils étaient très satisfaits de la concertation menée en amont des annonces faites par M. Bruno Le Maire et la limitation de l’augmentation des loyers à 3,5 % faisait partie de leurs demandes. J’informe en outre mes collègues que les organisations représentatives des locataires, pour leur part, se sont fortement étonnées de ne pas avoir été consultées avant ces annonces. On voit donc bien quels intérêts sont défendus.
 
 <!-- p. 310 -->
-<!-- entete-page: — 310 — -->
 
 L’encadrement de la hausse des loyers à 3,5 % est en fait une autorisation d’augmenter d’autant les loyers, alors que l’ensemble des organisations de représentants des locataires demandaient le gel des loyers, voire leur baisse dans les zones tendues. Je suis une nouvelle députée et je suis assez naïve : je pensais que, puisqu’on nous invitait à travailler sur un texte de loi relatif au pouvoir d’achat, nous allions effectivement nous préoccuper du pouvoir d’achat. Or je me rends compte que, dans l’article que nous examinons, on se préoccupe de la rente des propriétaires.
 
@@ -7024,7 +6721,6 @@ La rapporteure pour avis a reconnu avec humilité que le Gouvernement avait pass
 Ce texte n’est effectivement pas examiné dans des conditions idéales, mais ne faites pas semblant de découvrir, parce que notre collègue rapporteure pour avis a dit la vérité, que l’exécutif prend à cette occasion la main sur le Parlement. Pas vous, monsieur Jumel… Au cours de la législature, nous aurons certainement un débat sur la manière de réformer les institutions et de rééquilibrer les pouvoirs. J’espère qu’il sera transpartisan, car nous pouvons être unis en la matière.
 
 <!-- p. 311 -->
-<!-- entete-page: — 311 — -->
 
 M. Hervé de Lépinau. Je rappelle qu’un bail de location est un contrat, qui doit, par principe, être appliqué de bonne foi et qui comporte généralement une clause d’indexation du loyer, dans laquelle figure l’indice de référence. Certains d’entre vous souhaitent-ils déséquilibrer le contrat ou contraindre les parties à écarter cette clause ? J’aimerais en outre que l’on fasse la distinction entre bailleurs sociaux et bailleurs particuliers. Les contrats de bail passés avec les organismes publics de l’habitat ne prévoient pas nécessairement de révision du loyer, ou alors au bout de trois ans plutôt que tous les ans. En revanche, je le répète, les contrats de bail conclus entre particuliers comprennent généralement une clause d’indexation, qui en fait partie intégrante. Je vois mal comment on pourra contraindre ces propriétaires et ces locataires à se dégager du contrat.
 
@@ -7049,7 +6745,6 @@ Lorsque les collectivités locales ne se sont pas saisies de la possibilité ouv
 Dans les zones dites tendues, l’encadrement des loyers serait assuré par la fixation du seul loyer de référence comme loyer plafond, ce qui entraînerait de fait une diminution des loyers lorsque ceux-ci sont plus élevés que le loyer moyen des logements comparables. Un loyer de référence minoré serait conservé, ce qui permettrait aux bailleurs de logements dont les loyers sont inférieurs à ce plancher de procéder à une correction. Le dispositif ne ferait pas obstacle à ce que le loyer puisse tenir compte de la réalisation de travaux, comme la loi le permet déjà.
 
 <!-- p. 312 -->
-<!-- entete-page: — 312 — -->
 
 Dans les zones dites détendues, aux loyer de référence et loyer de référence minoré s’adjoindrait un loyer de référence majoré permettant de tenir compte, dans l’établissement du loyer, de caractéristiques de localisation ou de confort supérieures à celles des logements comparables.
 
@@ -7070,7 +6765,6 @@ Mme Danielle Simonnet. Il est essentiel de mettre en place un encadrement des lo
 Par ailleurs, il faut encadrer les loyers à la baisse dans les zones tendues. Dans une ville extrêmement dense comme Paris, presque un tiers des locations ne respectent pas l’encadrement des loyers. Cela pose la question des moyens alloués à une police du logement, pour que soient bien poursuivis ceux qui s’adonnent à la délinquance financière.
 
 <!-- p. 313 -->
-<!-- entete-page: — 313 — -->
 
 Dans chaque zone, il faut absolument fixer un loyer de référence inférieur au loyer médian et que les propriétaires ne puissent pas le dépasser quand le bien est mis en location – car il faut faire baisser durablement les loyers.
 
@@ -7097,7 +6791,6 @@ L’encadrement a été mis en place dans plusieurs métropoles. On peut se pose
 Je m’interroge donc sur l’efficacité du dispositif d’encadrement : on l’a essayé et on a vu qu’il ne donnait pas les fruits escomptés. Certes, Bordeaux a pu récemment mettre en œuvre l’encadrement des loyers, mais on peut douter que cela y résoudra la crise du logement.
 
 <!-- p. 314 -->
-<!-- entete-page: — 314 — -->
 
 Je m’oppose à ces amendements parce qu’ils proposent une fausse bonne solution.
 
@@ -7124,7 +6817,6 @@ Il faut agir maintenant, avant qu’il ne soit trop tard.
 Vous ne voulez pas entendre le point de vue des locataires – manifestement vous avez fait un autre choix. Mais écoutez au moins celui des employeurs, qui ne parviennent pas à recruter, car les salariés ne peuvent pas se loger à un prix décent. Si vous ne voulez pas intervenir pour les locataires, faites-le au moins pour les patrons. Mais faites-le, parce que les gens en ont besoin.
 
 <!-- p. 315 -->
-<!-- entete-page: — 315 — -->
 
 Mme Sandra Marsaud, rapporteure pour avis. La généralisation de l’encadrement des loyers ne répond pas aux problèmes rencontrés dans les zones rurales, où il faut souvent procéder à de coûteux travaux de rénovation des logements vacants. Il faut y traiter les choses d’une manière différente de celle retenue avec l’encadrement des loyers dans les zones en tension.
 
@@ -7155,7 +6847,6 @@ Comme vous le savez, le ministère du logement a refusé l’encadrement des loy
 L’échange entre la rapporteure pour avis et M. Bazin est une vraie réussite. L’encadrement des loyers prévu par la loi constitue une usine à gaz. Son application extrêmement difficile permet à M. Bazin d’expliquer que l’encadrement ne fonctionne pas et de demander sa suppression. La loi ELAN ne traduisait pas une réelle volonté politique du Gouvernement d’encadrer les loyers. Vous avez fait le service minimum et vous l’avez fait de la manière la plus compliquée possible.
 
 <!-- p. 316 -->
-<!-- entete-page: — 316 — -->
 
 Voilà pourquoi les amendements précédents, que vous avez rejetés, ce que je regrette profondément, étaient indispensables pour mettre en place un dispositif fonctionnel d’encadrement des loyers, dont les locataires auraient perçu les effets à la fin de chaque mois.
 
@@ -7180,7 +6871,6 @@ Je comprends votre vision, qui permet de faire des effets de manche. Mais nombre
 Il faut accompagner tous les territoires et ne pas opposer les uns aux autres.
 
 <!-- p. 317 -->
-<!-- entete-page: — 317 — -->
 
 M. Hervé de Lépinau. Cette législature va être passionnante parce que les clivages idéologiques ressortent enfin. Nous allons débattre.
 
@@ -7207,7 +6897,6 @@ Mme Sophia Chikirou. Nous pouvons tous faire part d’anecdotes liées à notre 
 Il faut rappeler que 3,5 % des propriétaires détiennent 50 % des logements mis en location. On ne parle donc pas de petits propriétaires. On légifère pourtant en mettant en avant la situation de ces derniers. Au nom d’une minorité qu’on chercherait à protéger, on fait des cadeaux énormes à 3,5 % de rentiers. Il faut avoir cela présent à l’esprit une bonne fois pour toutes.
 
 <!-- p. 318 -->
-<!-- entete-page: — 318 — -->
 
 Il faut discuter sérieusement de nos propositions, qui ne sont pas irréalistes et qui répondent à la nécessité d’aider les Français à supporter la charge du loyer – qui représente entre 30 % et 50 % de leurs revenus.
 
@@ -7236,7 +6925,6 @@ M. le président Guillaume Kasbarian. Pour votre information, Monsieur Fournier,
 La commission rejette l’amendement.
 
 <!-- p. 319 -->
-<!-- entete-page: — 319 — -->
 
 ### Titre II PROTECTION DU CONSOMMATEUR
 
@@ -7271,7 +6959,6 @@ Mme Sophia Chikirou. Il me semble que cet amendement a été adopté lors du vot
 M. le président Guillaume Kasbarian. De mon siège, je vois parfaitement l’ensemble des députés des différents groupes et je souhaite que vous ne remettiez pas en question toutes mes annonces sur les résultats des votes. Ou bien présentez votre candidature à la présidence de la commission et prenez ma place.
 
 <!-- p. 320 -->
-<!-- entete-page: — 320 — -->
 
 Pendant les cinq années précédentes, les débats ont été apaisés au sein de cette commission et le résultat des votes n’a pas été systématiquement discuté.
 
@@ -7304,7 +6991,6 @@ En premier lieu, elle ne relève pas de l’article 7, qui concerne une disposit
 En second lieu et plus fondamentalement, l’objet de l’article 7 n’est pas de réduire de manière arbitraire les frais de résiliation qui peuvent être imputés aux consommateurs en cas de rupture anticipée de leurs engagements. Il s’agit de favoriser les démarches de résiliation dans le respect de l’équilibre des relations contractuelles nouées avec les professionnels.
 
 <!-- p. 321 -->
-<!-- entete-page: — 321 — -->
 
 En l’absence d’évaluation, votre proposition pourrait aboutir à des comportements opportunistes susceptibles de déstabiliser le marché concerné. Demande de retrait ou avis défavorable.
 
@@ -7335,7 +7021,6 @@ M. Julien Dive. Il s’agit de dispenser les personnes engagées dans une procé
 Mme Sandra Marsaud, rapporteure pour avis. Le surendettement constitue déjà un motif légitime de résiliation anticipée des contrats d’abonnement téléphonique. Le paiement d’indemnité n’est alors pas dû, seuls les frais de dossier peuvent rester à la charge du consommateur. Toutefois, cette faculté dépend des stipulations contractuelles. Elle est laissée à l’appréciation des professionnels. Le surendettement doit constituer un événement imprévisible lors de la souscription de l’abonnement et empêcher sa poursuite.
 
 <!-- p. 322 -->
-<!-- entete-page: — 322 — -->
 
 La mesure proposée paraît utile en ce qu’elle permet de prévenir l’aggravation de situations personnelles. Toutefois, elle aurait sans doute plus sa place dans le code de la consommation et exige peut-être de trouver les moyens de prévenir des comportements opportunistes. Votre préoccupation me semble ici légitime – nous devons absolument reparler du précédent amendement. J’émets donc un avis de sagesse.
 
@@ -7362,7 +7047,6 @@ Ce qu’a dit M. Bothorel, c’est que les offres des entreprises françaises �
 Le choix est le suivant : est-ce à l’État, à travers la contrainte réglementaire et l’argent public, de soutenir le pouvoir d’achat ou l’État doit-il conjuguer son action avec les opportunités du marché ?
 
 <!-- p. 323 -->
-<!-- entete-page: — 323 — -->
 
 Les deux amendements sont présentés par M. Julien Dive, ce qui ne les empêche pourtant pas de pouvoir être adoptés, mais ils pourraient avoir pour effet un renchérissement des offres.
 
@@ -7395,7 +7079,6 @@ M. Thibault Bazin. L’attente des clients s’agissant de la résiliation est f
 Nous savons que l’adaptation des systèmes d’information demande du temps – nous l’avons vu pour la contemporanéisation de l’APL. Les délais de réaction des prestataires, qu’ils soient publics ou privés, sont souvent plus longs que ce que nous voudrions. N’inscrivons pas dans la loi un délai intenable. Ne prenons pas le risque de voir un consommateur privé de téléphone portable après avoir changé d’opérateur.
 
 <!-- p. 324 -->
-<!-- entete-page: — 324 — -->
 
 La commission rejette les amendements.
 
@@ -7426,7 +7109,6 @@ La commission rejette successivement les amendements.
 Elle émet un avis favorable à l’adoption de l’article 8 modifié.
 
 <!-- p. 325 -->
-<!-- entete-page: — 325 — -->
 
 Chapitre II Lutte contre les pratiques commerciales illicites
 
@@ -7453,7 +7135,6 @@ Le vote de l’article, que je souhaite évidemment, n’interdit pas d’obteni
 M. Sébastien Jumel. Nous en avons fait l’expérience, l’abus d’ordonnances nuit gravement à la santé de nos concitoyens. Nous sommes partisans d’un retour en force du Parlement. Les parlementaires sont capables de faire preuve de discernement et de précision pour légiférer. C’est la raison pour laquelle nous soutenons les amendements déposés par nos collègues de droite.
 
 <!-- p. 326 -->
-<!-- entete-page: — 326 — -->
 
 Si le Gouvernement est en mesure de préciser le champ de l’habilitation, il pourra déposer en séance un amendement pour rétablir cette dernière. En attendant, devant le flou artistique de la rédaction actuelle, nous refusons de nous dessaisir de nos prérogatives.
 
@@ -7482,7 +7163,6 @@ Toutefois, si j’ai bien compris, l’article 9 prévoit d’aggraver les sanct
 M. Vincent Rolland. Rien ne nous interdit de légiférer rapidement. Pourquoi serions-nous condamnés à agir à un rythme de tortue ?
 
 <!-- p. 327 -->
-<!-- entete-page: — 327 — -->
 
 Il reste une question : les administrations auront-elles les moyens d’agir et de contrôler les fraudeurs ?
 
@@ -7511,7 +7191,6 @@ Demande de retrait ; sinon, avis défavorable.
 Mme Sophia Chikirou. Les compagnies d’assurances dont il est question sont particulièrement bénéficiaires et très loin de tout risque financier, à la différence de nos concitoyens qui peuvent se retrouver dans des situations dramatiques – et de plus en plus, compte tenu des effets du changement climatique. En faisant en sorte qu’elles informent mieux et proposent d’élargir les garanties auxquelles il est possible de souscrire, cet amendement relève du bon sens. Si l’assuré ne le fait pas, il en assumera les conséquences.
 
 <!-- p. 328 -->
-<!-- entete-page: — 328 — -->
 
 M. Sébastien Jumel. Selon le bon sens populaire, une assurance, c’est bien tant que l’on n’en a pas besoin, et il est préférable de savoir lire les petites lignes et les astérisques pour savoir à quelle sauce on sera mangé en cas de sinistre.
 
@@ -7538,7 +7217,6 @@ Mme Julie Laernoes. Le code monétaire et financier prévoit que lorsqu’un con
 Pourtant, selon le dernier rapport de la Banque de France, les fraudes bancaires se multiplient ; elles représentent plus d’1,2 milliard d’euros et touchent un nombre croissant de victimes. Pas moins d’1,3 million de ménages en ont ainsi été victimes en 2020, soit une hausse de 161 % depuis 2010. De plus, une fraude sur six n’est pas remboursée par les banques, qui trouvent des subterfuges. Selon l’UFC-Que choisir, elles dupent leurs clients en leur faisant croire qu’ils sont fautifs.
 
 <!-- p. 329 -->
-<!-- entete-page: — 329 — -->
 
 Pour protéger le pouvoir d’achat des consommateurs, il convient donc de renforcer la législation en instaurant une sanction en cas de refus de remboursement afin de contraindre les banques à respecter leur obligation légale.
 
@@ -7563,7 +7241,6 @@ M. Nicolas Meizonnet. Il convient de sanctionner plus durement les ententes et a
 Mme Sandra Marsaud, rapporteure pour avis. Cet amendement tend à modifier le code de commerce afin de porter la peine encourue par les personnes physiques en cas de pratiques anti-concurrentielles de 75 000 à 300 000 euros.
 
 <!-- p. 330 -->
-<!-- entete-page: — 330 — -->
 
 Il est certes possible de partager la volonté que cessent ces agissements qui nourrissent l’inflation et amputent le pouvoir d’achat mais le durcissement des sanctions ne présente qu’un caractère symbolique et pas nécessairement dissuasif. Il importe davantage d’assurer la bonne application de la loi en permettant aux services chargés de veiller au respect du droit de la concurrence de mener les contrôles nécessaires et de détecter les pratiques anticoncurrentielles.
 
@@ -7592,7 +7269,6 @@ Ce sont précisément les montants prévus depuis l’entrée en vigueur de la l
 L’amendement est retiré.
 
 <!-- p. 331 -->
-<!-- entete-page: — 331 — -->
 
 ### TITRE III SOUVERAINETÉ ÉNERGÉTIQUE
 
@@ -7615,7 +7291,6 @@ Enfin, les articles 17, 18 et 19 concernent l’ARENH, l’objectif étant que l
 Mme Julie Laernoes. Je m’étonne de l’irrecevabilité d’un certain nombre d’amendements dès lors que nous sommes tous d’accord pour agir en faveur de la souveraineté énergétique, donc, de la sécurité énergétique. Il aurait été de bonne politique d’inclure dans le texte des dispositifs qui favorisent la sobriété. Nous savons tous que le premier levier de la sécurité énergétique consiste à réduire drastiquement la consommation. Nous en avons les moyens, nous avons fait des propositions dont je regrette qu’elles n’aient pas été retenues. Couper l’arrivée d’énergie dans des bâtiments vides ou rénover, sur le plan énergétique et thermique, des bâtiments ou des transports, relève du bon sens. Rouvrir une centrale à charbon et des ports méthaniers, en dépit de vos propos liminaires, ne me semble pas limiter les impacts climatiques.
 
 <!-- p. 332 -->
-<!-- entete-page: — 332 — -->
 
 Je regrette que les associations environnementales, notamment le Réseau Action Climat, n’aient pas été auditionnées à cette fin.
 
@@ -7640,7 +7315,6 @@ M. Hervé de Lépinau. La question du gaz est en effet problématique mais la ba
 Des entreprises sont également prises à la gorge. Pour l’une d’entre elles, dans la Meuse, qui fabrique des panneaux de bois pour les aménagements intérieurs, le mégawatt équivalent gaz coûtait environ 14 euros il y a un an et il en coûte aujourd’hui 136. Cela représente 800 000 euros de coûts supplémentaires et les salariés sont à deux doigts du chômage technique.
 
 <!-- p. 333 -->
-<!-- entete-page: — 333 — -->
 
 Vous vous apprêtez à relancer une centrale à charbon parce que des centrales nucléaires ont été fermées pour faire plaisir aux écolos, avoir leurs voix et stabiliser des majorités. Nous arrivons au grand moment de vérité pour ceux qui ont fait non pas de l’écologie mais de l’idéologie.
 
@@ -7671,7 +7345,6 @@ Amendement CE134 de M. Thibault Bazin.
 M. Thibault Bazin. Cet amendement apporte plusieurs clarifications, afin que la trajectoire annuelle que le ministre chargé de l’énergie devra fixer porte sur le remplissage des capacités de stockage et que la constitution des stocks de sécurité soit individualisée pour chaque opérateur de stockage de gaz naturel. Il conviendrait aussi d’ajouter une référence explicite à ce régime exceptionnel, comme cela est du reste prévu à l’article 12 du projet de loi.
 
 <!-- p. 334 -->
-<!-- entete-page: — 334 — -->
 
 Pour ce qui est du modèle financier, vous avez prévu une couverture des coûts associés à la constitution des stocks de sécurité complémentaires par les tarifs régulés, qui répondent donc à cette obligation de service public. Le mécanisme financier proposé n’est toutefois pas adapté pour certains opérateurs, en raison, tout d’abord, de l’ampleur des montants en jeu, compte tenu d’un effet volume et d’un effet prix. Un financement spécifique est donc nécessaire. En outre, un financement a posteriori reposant sur les tarifs régulés des opérateurs d’infrastructures posera à court terme la question du préfinancement de ces montants énormes. L’amendement vise donc à corriger le dispositif prévu en prévoyant plutôt une couverture budgétaire de l’État.
 
@@ -7688,7 +7361,6 @@ M. Thibault Bazin. Mon amendement comporte plusieurs points et la rapporteure po
 M. Hervé de Lépinau. Moi qui suis un bleu, au début de mon premier mandat, je ne comprends pas pourquoi cette disposition s’inscrit dans le cadre de la loi relative au pouvoir d’achat. Merci de m’apporter une explication, qui intéressera certainement d’autres collègues.
 
 <!-- p. 335 -->
-<!-- entete-page: — 335 — -->
 
 Mme Sophia Chikirou. Mes deux amendements relatifs à l’abonnement au gaz et à l’électricité ont été déclarés irrecevables sous prétexte qu’ils ne correspondaient pas au texte, mais nous discutons ici de dispositions pour lesquelles le lien avec le pouvoir d’achat peut poser question. Comme M. Jumel, cependant, je considère que ces éléments peuvent avoir des effets sur les prix et je vois donc le lien entre la mesure proposée et le pouvoir d’achat. C’est du reste la raison pour laquelle nous voterons pour cet amendement. L’irrecevabilité de mes amendements me reste cependant en travers de la gorge, car ils auraient pu contribuer à préserver le pouvoir d’achat des Français.
 
@@ -7715,7 +7387,6 @@ Mme Maud Bregeon, rappporteure pour avis. Il s’agit de simplifier les formalit
 La commission adopte l’amendement.
 
 <!-- p. 336 -->
-<!-- entete-page: — 336 — -->
 
 Amendement CE184 de M. Sébastien Jumel.
 
@@ -7740,7 +7411,6 @@ Amendement CE136 de M. Thibault Bazin.
 M. Thibault Bazin. Cet amendement est presque rédactionnel. Dans le règlement « stockage » adopté par le Conseil de l’Union européenne, le dispositif du stockage stratégique permet de renforcer la sécurité d’approvisionnement. Or ce dispositif manque parmi les mesures énumérées au titre III de ce projet de loi. Par cohérence, l’amendement propose donc d’harmoniser les mesures pouvant être mises en œuvre par notre pays avec celles du règlement européen. Il ne s’agit pas de définir si cette mesure est activée ou non, mais de permettre à l’État français de disposer de cet outil et de l’activer à terme, si le contexte l’exige.
 
 <!-- p. 337 -->
-<!-- entete-page: — 337 — -->
 
 Mme Maud Bregeon, rapporteure pour avis. Le rehaussement des stocks prévu à l’article 10 est suffisant et il n’y a pas lieu de créer des conditions de stockage supplémentaires, qui induiraient du reste pour les stockeurs des problèmes nouveaux à gérer. Avis défavorable.
 
@@ -7771,7 +7441,6 @@ M. Charles Fournier. L’article prévoit une indemnité en cas de restriction, 
 Mme Maud Bregeon, rapporteure pour avis. Avis défavorable. En France, une expropriation donne lieu à compensation financière. Il semble donc normal qu’une réquisition de centrale à gaz donne lieu à une indemnisation en conséquence.
 
 <!-- p. 338 -->
-<!-- entete-page: — 338 — -->
 
 Mme Sophia Chikirou. Notre groupe soutiendra évidemment cet amendement. Le texte prévoit de faire payer par de l’argent public les pertes éventuelles des producteurs, qui sont donc, dans tous les cas, toujours gagnants. Dans un projet de loi destiné à préserver le pouvoir d’achat des Français, on s’apprête à rémunérer les entreprises avec leurs impôts ! Un effort collectif est nécessaire, mais il n’est pas fait par les gaziers et les producteurs d’électricité. Or cet effort doit être partagé. Il serait sain et normal que, tous ensemble – puisque c’est le mot qu’on entend prononcer en permanence dans l’hémicycle –, nous disions qu’il y a une limite à la mutualisation des pertes du capital et que ces entreprises peuvent mettre la main à la poche. Ce n’est pas le cas avec cet article ni, du reste, avec les suivants.
 
@@ -7796,7 +7465,6 @@ La commission rejette l’amendement.
 Elle adopte successivement les amendements rédactionnels CE226 et CE227 de Mme Maud Bregeon.
 
 <!-- p. 339 -->
-<!-- entete-page: — 339 — -->
 
 Amendements CE101 et CE102 de Mme Marie-Noëlle Battistel.
 
@@ -7825,7 +7493,6 @@ Mme Maud Bregeon, rapporteure pour avis. RTE est cependant chargé de l’équil
 La commission rejette l’amendement.
 
 <!-- p. 340 -->
-<!-- entete-page: — 340 — -->
 
 Amendement CE100 de Mme Marie-Noëlle Battistel.
 
@@ -7846,7 +7513,6 @@ Mme Sophia Chikirou. Notre groupe est plutôt favorable à une planification éc
 M. Sébastien Jumel. Si nous en sommes là, c’est parce que vous n’avez pas eu de stratégie globale, cohérente et publique de maîtrise d’un mix énergétique équilibré, intelligent et partagé. Vos errements à propos du niveau du mix, des investissements à réaliser et des éléments de souveraineté soumettent le pays à une forte dépendance. Chaque fois qu’on se dote d’outils qui permettent à l’État de reprendre la main, nous voudrions que ça dure encore un peu ! Je partage donc l’idée qu’en matière énergétique, nous n’avons pas besoin de moins d’État, mais de plus d’État.
 
 <!-- p. 341 -->
-<!-- entete-page: — 341 — -->
 
 Mme Maud Bregeon, rapporteure pour avis. Je maintiens mon avis défavorable, mais je suis prête à rouvrir la discussion sur cette question pour voir ce que nous pouvons faire.
 
@@ -7877,7 +7543,6 @@ M. Maxime Laisney. L’étude d’impact précise que nos difficultés d’appro
 (1) https://videos.assemblee-nationale.fr/video.12039366_62cd8d7fee6ea.commission-des-affaires- economiques---mesures-d-urgence-pour-la-protection-du-pouvoir-d-achat-12-juillet-2022 n’entendez donc pas répondre à une urgence mais développer encore davantage ces énergies. La guerre paraît une sorte de prétexte pour importer du gaz naturel liquéfié (GNL), notamment du gaz de schiste américain. Par ailleurs, j’observe que les infrastructures d’importation de gaz en Europe sont en surcapacité.
 
 <!-- p. 342 -->
-<!-- entete-page: — 342 — -->
 
 On pourrait se passer des deux tiers des importations russes en développant les énergies renouvelables et l’efficacité énergétique. L’étude d’impact nous apprend que ces terminaux méthaniers sont destinés à faire face à d’éventuelles difficultés au cours de l’hiver 2023-2024. Là encore, on aurait pu anticiper, en particulier au cours des cinq dernières années, en développant les énergies renouvelables. Comme l’a indiqué le Haut Conseil pour le climat (HCC), la France est le seul pays d’Europe qui n’a pas atteint ses objectifs, puisque la part des énergies renouvelables dans la consommation finale n’y était que de 19 % en 2020, pour un objectif de 23 %. La France a d’ailleurs été condamnée en octobre 2021 à réparer avant le 31 décembre 2022 le préjudice écologique causé, estimé à 15 millions de tonnes de CO2. Avec l’ouverture d’un nouveau terminal méthanier, l’État s’expose à une troisième condamnation.
 
@@ -7896,7 +7561,6 @@ Mme Delphine Batho. L’argument tiré de la guerre en Ukraine est pour le moins
 Par ailleurs, l’argument selon lequel la France serait dépendante du gaz de Poutine est irrecevable, dans la mesure où le gaz russe représente à peine 17 % de la consommation française. On pourrait largement s’en passer en effectuant des travaux d’économie d’énergie, en isolant les logements, en remplaçant les chaudières à gaz par des pompes à chaleur ou des chauffages modernes au bois, etc.
 
 <!-- p. 343 -->
-<!-- entete-page: — 343 — -->
 
 Depuis quatre mois, le Gouvernement ne prend aucune mesure pour permettre aux Français de se chauffer au cours de l’hiver prochain. Au demeurant, l’article 13 ne propose pas de remplacer le gaz russe par du gaz d’une autre provenance, mais d’augmenter les capacités d’importation d’énergies fossiles en France.
 
@@ -7909,7 +7573,6 @@ M. Matthias Tavel. Nous examinons plusieurs articles qui traitent de la stratég
 M. Sébastien Jumel. Peut-être le Conseil constitutionnel sera-t-il amené à apprécier si ces articles exorbitants du droit commun sur l’énergie sont ou non des cavaliers. Vous adoptez des mesures d’exception sur un certain nombre de sujets – tels que l’approvisionnement ou le terminal méthanier. Or, l’énergie n’est pas une marchandise mais un bien de première nécessité, un bien commun. Je pense que vous avez le trac face à la perspective de la dérégulation complète et de son incidence sur le coût d’accès à l’énergie. Pour l’instant, vous êtes dans un flou artistique complet. Ces mesures d’exception ne doivent pas nous exonérer de remettre à plat la PPE, le choix du curseur dans le mix énergétique, les outils stratégiques à privilégier pour mener une politique publique de l’énergie. La Première ministre clame à tout va que le Gouvernement va nationaliser mais, en réalité, vous allez recapitaliser, alors que l’ARENH (accès régulé à l’électricité nucléaire historique) a siphonné de manière colossale les moyens d’intervention d’EDF. Je demande aux parlementaires d’ouvrir les yeux sur cette question. Nous parviendrons, je crois, à établir un front commun pour s’opposer à ce que vous reveniez par la petite porte pour mener à bien votre projet de saucissonnage du fleuron industriel que constitue EDF.
 
 <!-- p. 344 -->
-<!-- entete-page: — 344 — -->
 
 M. le président Guillaume Kasbarian. Cette disposition ne peut être considérée comme un cavalier, puisqu’elle figure dans le projet de loi initial, mais il vous est en effet loisible de déférer le texte devant le Conseil constitutionnel. Je tiens à vous assurer que, quelle que soit l’origine des amendements – parlementaire ou gouvernementale –, j’apprécie leur recevabilité exactement de la même manière.
 
@@ -7928,7 +7591,6 @@ Amendement CE232 de Mme Maud Bregeon.
 Mme Delphine Batho. Cet amendement rédactionnel évoque bien une augmentation des capacités d’importation d’énergies fossiles en France. Il ne s’agit donc pas, comme vous le dites, de remplacer du gaz russe par du gaz de schiste américain, mais d’augmenter les capacités d’importation de gaz en France.
 
 <!-- p. 345 -->
-<!-- entete-page: — 345 — -->
 
 Il est temps de prendre l’urgence climatique au sérieux. Pour avoir vécu l’alerte rouge canicule dans les Deux-Sèvres, pour y constater quasi quotidiennement des incendies dans les cultures et l’état critique de la ressource en eau, il me paraît invraisemblable d’entendre des phrases comme « il y a l’urgence climatique, mais… » : c’est désormais une question de sécurité nationale !
 
@@ -7951,7 +7613,6 @@ M. Jean-Paul Lecoq. Deux navires seront concernés par le terminal méthanier : 
 Mme Sophia Chikirou. Nous sommes favorables à cet amendement de repli de Mme Battistel, et je remercie M. Lecoq de l’éclairage qu’il nous a fourni. On soulève ici un problème de sécurité des travailleurs et des riverains. Or je ne suis pas certaine que ce projet de loi fait à la va-vite et bourré d’erreurs rédactionnelles – M. Jumel l’a rappelé – apporte les garanties nécessaires quant à la sécurité des deux navires, en particulier de celui qui restera à quai. Pour la postérité – disons-le ainsi –, je vous alerte, madame la rapporteure pour avis, sur les risques encourus à l’endroit considéré et sur les conséquences qu’un accident pourrait entraîner. Le Gouvernement, auquel vous ne manquerez pas de transmettre ces éléments, en porterait alors l’entière responsabilité. Au Liban, pays méditerranéen qui n’est pas si éloigné de la France, s’est produit une catastrophe qui a provoqué un désastre absolu.
 
 <!-- p. 346 -->
-<!-- entete-page: — 346 — -->
 
 Mme Maud Bregeon, rapporteure pour avis. J’imagine que vous faites référence aux installations classées pour la protection de l’environnement (ICPE). Or, après vérification, il apparaît qu’un tel terminal ne relève pas du cadre applicable aux ICPE, précisément parce qu’il ne s’agit pas d’une installation fixe.
 
@@ -7974,7 +7635,6 @@ J’appelle à mon tour votre attention : le degré d’acceptabilité pour les 
 Aucune précaution n’est prise : vous entendez simplifier, avec l’article 14, toutes les procédures applicables à ce type d’implantation. Les mesures que nous proposons ne sont pas révolutionnaires : elles visent simplement, au moyen d’un décret en Conseil d’État, à sécuriser l’installation et à en prévoir le démantèlement – elle a vocation à être provisoire. En les rejetant en bloc, vous créez les conditions d’une très faible acceptation du projet, voire d’une opposition à celui-ci. Si vous vous y preniez autrement, il pourrait être intelligible. Je pense que vous avez tort.
 
 <!-- p. 347 -->
-<!-- entete-page: — 347 — -->
 
 Mme Sophia Chikirou. Le groupe LFI-NUPES votera cet amendement. Je souscris aux propos de mes collègues concernant les risques environnementaux, sociaux et sanitaires que vous faites courir et dont vous ne tenez pas compte.
 
@@ -7991,7 +7651,6 @@ Plusieurs articles du titre III, relatifs à l’énergie, sont censés « encad
 M. Éric Bothorel. Sans verser dans les exagérations de certains – nous ferions passer des projets dans l’urgence, au lieu de traiter des sujets beaucoup plus importants –, je comprends le sens de cet amendement. En tant que parlementaire breton, j’ai eu à vivre un projet de nature différente mais qui peut rappeler celui-ci sur certains points : l’extraction de sable en baie de Lannion – dont la page est désormais tournée. Cette majorité, avec un certain nombre de députés d’autres groupes, a réformé le code minier, car ses dispositions protectrices n’étaient pas suffisantes au regard des attentes, croissantes, de la population concernant les phases de mise en œuvre de ces projets, d’exploitation et de démantèlement.
 
 <!-- p. 348 -->
-<!-- entete-page: — 348 — -->
 
 Nous pourrions envisager avec bienveillance la proposition de Mme Battistel et de son groupe. Les dispositions du décret en Conseil d’État pourraient permettre d’accompagner au mieux le projet, de pacifier et de rassurer les acteurs locaux mentionnés par M. Jumel, à savoir les professionnels et les citoyens. Pour ma part, j’estime que cet amendement va dans le bon sens et le soutiendrai.
 
@@ -8014,7 +7673,6 @@ M. Maxime Laisney. Cet article 14 est une nouvelle blague ! Certes, il ne vise p
 J’en viens à quelques éléments de fond. Le gaz naturel liquéfié (GNL) qui arriverait au Havre en provenance des États-Unis est issu à 98 % de gaz de schiste, autrement dit de la fracturation hydraulique, procédé interdit en France. Le GNL dégage du méthane, lequel a, sur vingt ans, un pouvoir d’effet de serre 84 fois supérieur à celui du dioxyde de carbone. Le Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC) nous encourage à réduire de 34 % les émissions de méthane d’ici à 2030. Nous n’en prendrions donc pas le chemin. Pour obtenir du GNL, il faut liquéfier le gaz, c’est-à-dire l’amener à – 160 degrés Celsius, ce qui demande une débauche d’énergie. Rien de cela ne va dans le bon sens. L’Agence internationale de l’énergie (AIE) nous encourage à diminuer de 60 % notre consommation de GNL d’ici à 2050 pour respecter les objectifs fixés par la COP21.
 
 <!-- p. 349 -->
-<!-- entete-page: — 349 — -->
 
 Telles sont les raisons pour lesquelles nous souhaitons supprimer l’article 14.
 
@@ -8033,7 +7691,6 @@ Mme Delphine Batho. À partir du moment où il n’y a pas d’évaluation envir
 L’article 14 donnera le droit de réaliser les travaux en détruisant des espèces protégées, de les commencer sans attendre l’autorisation du projet et de se passer peu ou prou de l’avis des communes traversées, puisqu’elles devront se déterminer dans des délais raccourcis. Vous poursuivez votre œuvre de démantèlement du droit de l’environnement. Qui plus est, vous créez un précédent : désormais, une disposition législative pourra accorder à n’importe quel projet une dérogation complète à l’ensemble des règles de base du code de l’environnement. C’est pourquoi je maintiens mon amendement CE116, qui a la même importance que mon amendement de suppression de l’article 13.
 
 <!-- p. 350 -->
-<!-- entete-page: — 350 — -->
 
 M. Matthias Tavel. Nous avons effectivement débattu du principe de ce projet de terminal, et notre opposition est connue. Nous discutons désormais de ses modalités. Vous nous avez indiqué, madame la rapporteure pour avis, que les règles de protection relatives aux ICPE, notamment le classement Seveso, ne s’appliqueraient pas à ce terminal méthanier, au motif qu’il est flottant, alors même que tous les terminaux méthaniers existants sont classés Seveso – il y en a un dans ma circonscription.
 
@@ -8050,7 +7707,6 @@ Le Conseil d’État estime que les dérogations que vous fustigez sont justifi�
 La commission rejette les amendements.
 
 <!-- p. 351 -->
-<!-- entete-page: — 351 — -->
 
 ### M. Matthias Tavel. Ça se compte !
 
@@ -8081,7 +7737,6 @@ Si toute contrainte est un empêchement, un embarras, à quoi servent le Parleme
 Mme Maud Bregeon, rapporteure pour avis. Je regrette votre présentation un peu caricaturale.
 
 <!-- p. 352 -->
-<!-- entete-page: — 352 — -->
 
 Le fait de devoir agir dans des délais plus contraints que le droit commun ne lève pas toute contrainte. En outre, des mesures de compensation sont prévues. Avis défavorable.
 
@@ -8116,7 +7771,6 @@ Entre 2020 et 2021, l’État a dû recourir au charbon afin de pallier les déf
 M. Matthias Tavel. L’article 15 pose un double problème. Le premier concerne la trajectoire énergétique. Vous n’avez pas tenu la promesse de mettre à l’arrêt les centrales à charbon, faute d’avoir planifié le développement des énergies renouvelables et d’avoir incité fortement à la sobriété énergétique. Vous n’avez proposé aucun projet de conversion desdites centrales. La Première ministre a confirmé hier la fermeture sèche de la centrale de Cordemais sans que nous sachions comment sera produite l’électricité dont a besoin le Grand Ouest après
 
 <!-- p. 353 -->
-<!-- entete-page: — 353 — -->
 
 \2026. Peut-être nous demanderez-vous alors de prolonger encore son activité à titre exceptionnel au nom de l’urgence et du risque de pénurie.
 
@@ -8147,7 +7801,6 @@ La fermeture de la centrale thermique du Havre a été très violente pour les a
 Nous acceptons de nous inscrire dans une perspective de sortie des énergies fossiles et de décarbonation de notre production énergétique. Mais dès lors que l’énergie se stocke difficilement, il est préjudiciable de ne pas pouvoir compter sur des énergies pilotables en cas de pic de consommation ou de chute de l’approvisionnement.
 
 <!-- p. 354 -->
-<!-- entete-page: — 354 — -->
 
 J’aimerais que vous dressiez un bilan de trente ans de libéralisation qui ont abouti au bazar actuel et laminé la politique énergétique, empêchant de développer la sobriété des logements et de construire un mix énergétique intelligent et concerté. S’agissant des énergies renouvelables, l’absence de planification et d’anticipation des conflits d’usage a pour conséquence de ralentir les projets voire de les compromettre.
 
@@ -8172,7 +7825,6 @@ Gouverner, c’est prévoir : le projet a pour but de nous préparer à la situa
 Chacun doit prendre ses responsabilités. Nous ne prenons pas ces mesures de gaieté de cœur mais nous n’avons pas le choix. Épargnez-nous vos procès d’intention. Certains de ceux qui sont présents dans la salle auraient pu préparer notre pays lorsqu’ils étaient aux manettes il y a quelques années.
 
 <!-- p. 355 -->
-<!-- entete-page: — 355 — -->
 
 M. Paul Molac. Pour illustrer le débat sur l’impréparation des gouvernements successifs, la concertation sur le projet éolien offshore de Saint-Brieuc a eu lieu il y a dix ans. Il a fallu dix ans pour commencer à forer. Les élus bretons ont même craint que le projet ne soit abandonné. Nous avons perdu énormément de temps. Je ne sais pas quel gouvernement doit être incriminé mais l’impréparation est réelle.
 
@@ -8201,7 +7853,6 @@ Amendement rédactionnel CE260 de Mme Maud Bregeon.
 Mme Delphine Batho. Madame la rapporteure, il n’est pas opportun de mettre en doute ma parole. Ayant été ministre en charge de l’énergie, et notamment de la sûreté nucléaire, lorsque j’affirme que le risque d’un défaut générique dans le parc nucléaire français était identifié dans les études, je pense savoir de quoi je parle.
 
 <!-- p. 356 -->
-<!-- entete-page: — 356 — -->
 
 M. Sébastien Jumel. Ayant deux centrales dans ma circonscription, je connais un peu le sujet du nucléaire. Je ne nie pas les investissements dans la maintenance et le Grand carénage. Je maintiens que les renoncements industriels successifs ont abouti à une perte de savoir-faire et de souveraineté qu’illustrent la catastrophe de Flamanville et la mise à l’arrêt de treize réacteurs. L’asphyxie par EDF de ses sous-traitants en est aussi responsable.
 
@@ -8232,7 +7883,6 @@ Vous voulez supprimer un article qui prévoit des compensations, notamment la cr
 Mme Julie Laernoes. Nouvellement élue, j’avais l’illusion que les rapporteurs étaient précis dans leurs explications et ne se livraient pas à des approximations telles que celle que nous venons d’entendre : ce n’est pas à cause de la guerre en Ukraine que nous avons un problème d’approvisionnement électrique en France ! La centrale de Landivisiau a été ouverte durant le quinquennat précédent : on a choisi de construire un équipement destiné à produire de l’électricité à partir d’énergies fossiles, ce qui est une ineptie lorsqu’on veut s’engager dans la transition énergétique et la planification écologique, puisque l’électricité peut et doit être produite à partir d’énergies renouvelables. La cause de nos problèmes d’approvisionnement n’est donc pas, comme vous le dites, la guerre en Ukraine, mais l’imprévision quant au parc nucléaire. Tenez-vous-en donc aux faits et expliquez pourquoi vous ouvrez ces dispositifs dans un texte relatif au pouvoir d’achat. C’est du moins ce que la nouvelle députée que je suis attend de la rapporteure sur les questions énergétiques.
 
 <!-- p. 357 -->
-<!-- entete-page: — 357 — -->
 
 M. le président Guillaume Kasbarian. Vous avez raison de dire qu’on attend d’un rapporteur de la précision, et j’ai le sentiment que notre rapporteure est très précise. lorsqu’on n’est pas satisfait de ses réponses, on peut voter dans un sens différent de ce que préconise un rapporteur, mais la tradition de notre assemblée veut qu’on évite de l’attaquer personnellement. Notre rapporteure fait un beau travail.
 
@@ -8253,7 +7903,6 @@ M. Paul Molac. L’amendement CE131 a le même objet.
 Mme Maud Bregeon, rapporteure pour avis. Je demande le retrait des amendements CE108 et CE131, à défaut j’émettrai un avis défavorable. Le prix de 27,50 euros prévu par mon amendement est déjà élevé et viendra en outre s’additionner à ce que devra payer l’exploitant au titre du dispositif instauré par l’Union européenne. Notre objectif était de trouver un point d’équilibre permettant d’investir dans ce fonds pour assurer de réelles compensations et de garantir une soutenabilité économique du projet, dont l’objectif est précisément de maintenir les conditions que connaissent les salariés et l’équilibre global du projet.
 
 <!-- p. 358 -->
-<!-- entete-page: — 358 — -->
 
 Mme Delphine Batho. La compensation est une vue de l’esprit, sinon une fumisterie et une illusion. En effet, notre problème collectif, à l’échelle du destin de l’humanité, est de réduire notre empreinte carbone en valeur absolue, non pas d’en compenser la hausse qui se poursuit – la différence est importante. Nous pourrions discuter des puits de carbone, mais le subterfuge de la compensation qui nous est présenté est un mécanisme fallacieux qui sert à justifier des mesures telles que la poursuite de l’utilisation du charbon en France – laquelle ne sera, en réalité, pas compensée.
 
@@ -8278,7 +7927,6 @@ Amendement de suppression CE147 de M. Sébastien Jumel.
 M. Sébastien Jumel. Cet article propose de réattribuer les volumes d’ARENH des fournisseurs alternatifs qui ne parviendraient pas à répondre à leurs obligations ou verraient leur autorisation suspendue. Cette capacité de sécurité que s’octroie le ministre chargé de l’énergie peut paraître anodine, mais elle introduit une rupture du contrôle démocratique sur ce point car, jusqu’à présent, il revient à la CRE de procéder à la réattribution des volumes d’ARENH. La procédure envisagée, si elle répond à un besoin d’efficacité de l’approvisionnement, vient donc empêcher le débat nécessaire pour organiser la régulation.
 
 <!-- p. 359 -->
-<!-- entete-page: — 359 — -->
 
 Cette disposition est également critiquée pour sa rédaction, qui ne tient pas compte du mécanisme d’attribution des volumes d’ARENH. La fourniture des droits ARENH est annuelle et on peut supposer que la fourniture de secours ne dure que quelques semaines ; or les droits seront, dans ce cadre, récupérés sur l’année entière par le fournisseur de secours, alors qu’il ne sera certainement intervenu que pendant une durée limitée. La disposition apparaît ainsi disproportionnée et tous ces éléments militent pour une suppression de l’article.
 
@@ -8291,7 +7939,6 @@ M. Matthias Tavel. Nous en arrivons à trois articles relatifs à l’ARENH et a
 Dans le contexte de crise où nous nous trouvons, vous prenez des dispositions exceptionnelles et dérogatoires, et êtes même prêts à évoquer des réquisitions et des obligations. Il est temps de décider, par exemple, la suspension de ce mécanisme et de faire en sorte que, lorsqu’un opérateur est défaillant, ce soit à EDF de reprendre la main, et non pas à un concurrent qui est, de toute façon, incapable de produire. En prévoyant la possibilité que d’autres opérateurs viennent au secours et récupèrent la part d’ARENH du fournisseur défaillant, vous accentuez encore les dégâts. Ce n’est pas sérieux. Si nous voulons éviter la pénurie, il faut commencer par remettre en cause ce mécanisme, sans l’étendre encore et toujours, de telle sorte que l’ARENH passe ensuite de fournisseur défaillant en fournisseur défaillant, alors que c’est tout le contraire qu’il faut faire.
 
 <!-- p. 360 -->
-<!-- entete-page: — 360 — -->
 
 Mme Delphine Batho. Nous ne prenons pas ce débat par le bon bout, car la solution à la crise actuelle est la renationalisation complète d’EDF, la suspension des directives européennes relatives au prix de l’électricité et le retour au tarif réglementé pour tout le monde, en particulier pour les collectivités et pour les consommateurs, les petites entreprises, les moyennes entreprises et les établissements de taille intermédiaire.
 
@@ -8318,7 +7965,6 @@ Mme Maud Bregeon, rapporteure pour avis. Avis défavorable. Nous aurons ce déba
 M. Matthias Tavel. Ce que vient de dire Mme la rapporteure pour avis est intéressant. Selon elle, l’ARENH n’est pas satisfaisant et nous devons avoir un débat sur l’organisation du marché de l’énergie et de l’électricité en France et en Europe. Nous sommes d’accord, mais vous nous obligez à nous prononcer sur de telles mesures avant que nous puissions avoir ce débat. Tel est bien le sens de ma première intervention, où j’indiquais que nous avions besoin d’un débat global sur la stratégie énergétique et sur l’organisation du marché de l’énergie. Vous ne pouvez pas nous dire au départ qu’il faut des décisions d’urgence, puis que les modalités retenues ne sont pas satisfaisantes mais qu’il faut absolument les appliquer. C’est bien la preuve, au contraire, qu’il nous faut prendre le temps d’avoir ce débat, de l’organiser et peut-être même de trouver des compromis sur ces questions, puisque vous n’êtes pas satisfaite non plus de cette situation et qu’un espace de dialogue est peut-être possible. En tout cas, ce ne sera pas en faisant voter des articles instaurant des dispositifs qui ne sont pas limités dans le temps. De fait, vous n’êtes pas en train de nous proposer des dispositions pour passer l’hiver, mais de voter des dispositions pérennes. Quels engagements avons-nous que nous pourrons avoir ce débat plus tard si nous ne l’avons pas à l’occasion de ce texte ?
 
 <!-- p. 361 -->
-<!-- entete-page: — 361 — -->
 
 Mme Maud Bregeon, rapporteure pour avis. Il me semble de bon sens que les consommateurs puissent disposer, en cas de faillite de leur fournisseur, d’une offre qui ne soit pas à 100 % fondée sur les prix du marché, notamment au niveau du prix de l’électricité que l’on constate sur les marchés spot. Quant au débat de fond sur l’organisation du marché de l’électricité, il prendra du temps.
 
@@ -8339,7 +7985,6 @@ D’autre part, puisque nous entamerons à l’article 19 le débat sur l’AREN
 Enfin, lorsque le relèvement du plafond a été porté à 20 % supplémentaires, cela s’est fait dans une certaine précipitation et sans se préoccuper de savoir si EDF disposait de ce volume de productible ou si elle devait aller le chercher sur le marché, ce qui a été le cas et qui a aggravé sa situation financière de plusieurs milliards d’euros. Je poursuivrai mon propos en présentant mon prochain amendement.
 
 <!-- p. 362 -->
-<!-- entete-page: — 362 — -->
 
 Mme Maud Bregeon, rapporteure pour avis. Le guichet d’été n’est plus utilisé depuis longtemps et vous pourrez, du reste, encore instaurer, au besoin, un guichet par acte réglementaire. De fait, si nous nous trouvions dans une situation exigeant de disposer d’un guichet en cours d’année – et même si je ne vois guère comment cela se pourrait – ce serait ponctuellement possible. Pour le reste, le prix de 42 euros est assurément inférieur au coût économique, mais ce n’est pas le sujet de l’article que nous examinons.
 
@@ -8366,7 +8011,6 @@ Je reprends la discussion engagée précédemment. De fait, puisqu’il est ques
 La Première ministre propose d’aller au secours d’EDF et le ministre Bruno Le Maire déclare que l’État sera toujours au chevet d’EDF mais, dans le même temps, on capte auprès de cette entreprise des milliards d’euros qui pourraient être fléchés vers les investissements massifs, nécessaires dans le domaine des énergies, renouvelables ou autres, pour servir des entreprises qui n’en ont pas forcément besoin. Tout cela a été dénoncé à de multiples reprises. Cet article, qui vise à se soustraire à la justice administrative, n’est pas acceptable. Ce ne sont pas des méthodes, et j’espère que notre proposition de suppression sera suivie.
 
 <!-- p. 363 -->
-<!-- entete-page: — 363 — -->
 
 M. Matthias Tavel. Nous contestons le principe même de l’ARENH, qui vise à spolier les Français du produit de leurs efforts et à brader l’électricité produite par EDF pour que des concurrents privés, qui n’ont pas été capables d’en produire eux-mêmes, puissent se présenter comme des fournisseurs d’électricité alors qu’ils n’en ont que la devanture. Ce mécanisme organise le pillage d’un bien public. Vous proposez de l’aggraver en lui attribuant un volume additionnel de 20 térawattheures, alors même que l’alliance CFE UNSA Énergies affirme qu’EDF ne sera pas en mesure de fournir un tel volume sans acheter l’électricité au prix fort, la production de l’année 2022 ayant déjà été vendue. Vous voulez de surcroît le faire à un prix qui n’est pas satisfaisant – n’est-ce pas un certain Jean-François Carenco, qui, le 1er juin, estimait que, dans le cadre de l’ARENH, le prix de l’électricité devait être fixé à 49,50 euros au moins ? Peut-être le nouveau ministre délégué chargé des outre-mer pourrait-il faire valoir auprès de ses collègues du Gouvernement la position qu’il défendait le mois dernier ?
 
@@ -8389,7 +8033,6 @@ M. Bertrand Bouyx. Ne perdons pas non plus de vue que le prix de l’électricit
 Mme Marie-Noëlle Battistel. Madame la rapporteure pour avis, je connais le rapport de la commission Champsaur et sais quels objectifs avaient été fixés à l’ARENH. Il était à cette époque important pour la Commission européenne, dans le cadre de la conservation du monopole du nucléaire, de permettre le développement de fournisseurs alternatifs. Mais aujourd’hui, on ne peut pas dire qu’ils ne sont pas suffisamment nombreux ! Or combien d’entre eux ont investi dans l’outil de production ? Aucun, ou presque.
 
 <!-- p. 364 -->
-<!-- entete-page: — 364 — -->
 
 Certes, le relèvement du plafond de l’ARENH a aidé un certain nombre d’entreprises en difficulté qui ont pu bénéficier de prix régulés, mais il a aussi servi à beaucoup d’autres qui n’en avaient absolument pas besoin. Il y a là un problème de ciblage et de fléchage.
 
@@ -8418,7 +8061,6 @@ Elle adopte l’amendement de clarification rédactionnelle CE268 de la rapporte
 Elle émet un avis favorable à l’adoption de l’article 19 modifié.
 
 <!-- p. 365 -->
-<!-- entete-page: — 365 — -->
 
 # TRAVAUX DE LA COMMISSION DES FINANCES, DE L’ÉCONOMIE GÉNÉRALE ET DU CONTRÔLE BUDGÉTAIRE
 
@@ -8439,7 +8081,6 @@ Dans ces conditions, si le revenu disponible brut (RDB) des Français doit croî
 # L’article 1er institue, à compter du 1er août 2022, une prime de partage de la valeur (PPV). Inspirée de la prime exceptionnelle pour le pouvoir d’achat (PEPA), créée au début de la précédente législature et plusieurs fois reconduite jusqu’au 31 mars dernier (1), elle s’en distingue par son caractère pérenne et par le triplement de ses plafonds ouvrant droit à plusieurs exonérations.
 
 <!-- p. 366 -->
-<!-- entete-page: — 366 — -->
 
 Sous ses différentes formes temporaires, prévoyant une exonération totale avec un plafond de 1 000 euros pour les salariés percevant moins de trois SMIC, auquel s’est ajouté celui de 2 000 euros dans les entreprises de moins de 50 salariés et en cas de signature d’un accord d’intéressement ou de valorisation des travailleurs dits de deuxième ligne face à la pandémie, la PEPA a bénéficié à 15,3 millions de salariés pour un total de 8,3 milliards d’euros.
 
@@ -8460,7 +8101,6 @@ Le rapporteur partage l’analyse du Conseil d’État, lequel souligne « l’i
 article 7 de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020 ; article 3 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 ; article 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021.
 
 <!-- p. 367 -->
-<!-- entete-page: — 367 — -->
 
 # consulté préalablement au versement de la PPV par l’employeur, au lieu d’être simplement informé, lorsqu’il entend décider unilatéralement de son montant, de la rémunération maximale des salariés éligibles et de sa répartition entre eux.
 
@@ -8481,7 +8121,6 @@ Hors part relative aux indemnités journalières (IJ) versées lors des arrêts 
 (1) Articles 8 et 9 de la loi n° 2017-1836 du 30 décembre 2017 de financement de la sécurité sociale pour 2018. (2) Décision n° 2015-725 DC du 29 décembre 2015 sur la loi de finances pour 2016 (cons. 77).
 
 <!-- p. 368 -->
-<!-- entete-page: — 368 — -->
 
 Cet allégement coûtera 320 millions d’euros en 2022, puis 400 millions d’euros en 2023, exercice qui verra une hausse de 7,5 % du PASS. Pour un revenu équivalent au SMIC, le gain sera de 551 euros pour un artisan ou commerçant et de 504 euros pour un libéral ou un chef d’exploitation agricole. Pour un revenu équivalent à environ 1,6 fois le SMIC, il sera encore de 423 euros pour un AC et de 365 euros pour un PL ou un TNSA : la différence tient au rapprochement avec le point de sortie des allégements généraux, fixé à 60 % du PASS.
 
@@ -8496,7 +8135,6 @@ Malheureusement, la mise en œuvre de l’intéressement reste, dans les entrepr
 (1) Loi n° 2020-1525 du 7 décembre 2020 d’accélération et de simplification de l’action publique.
 
 <!-- p. 369 -->
-<!-- entete-page: — 369 — -->
 
 # Les dispositions prévues à l’article 3 permettront précisément de lever ce frein, tout en assouplissant plusieurs autres contraintes :
 
@@ -8517,7 +8155,6 @@ Par ailleurs, le ministère du travail, du plein emploi et de l’insertion rel�
 Une modification législative paraît cependant nécessaire pour faire de l’impossibilité structurelle de conclure spécifiquement des accords de branche assurant le respect du SMIC par les minima un élément de caractérisation de ce critère de faiblesse de la vie conventionnelle. Tel est précisément l’objet de l’article 4, qui complète en ce sens l’article L. 2261-32, précité, du code du travail.
 
 <!-- p. 370 -->
-<!-- entete-page: — 370 — -->
 
 - Le chapitre II de ce même titre Ier concerne les prestations sociales.
 
@@ -8542,7 +8179,6 @@ Dans ce dernier cas de figure, la revalorisation correspond à la progression de
 (1) La liste des prestations concernées, avec le mois de revalorisation pour chacune, figure en annexe.
 
 <!-- p. 371 -->
-<!-- entete-page: — 371 — -->
 
 Ces règles ont pour effet de créer un décalage temporel d’une année entre la variation des prix et l’ajustement du montant des prestations. Lorsque les prix et la conjoncture économique sont stables, ces modalités de revalorisation assurent la lisibilité et la prévisibilité du dispositif : en se fondant sur l’inflation constatée et non anticipée, aucun rattrapage n’est à effectuer en année N+1 en cas d’inflation inférieure à la prévision.
 
@@ -8561,7 +8197,6 @@ La revalorisation proposée par le texte s’ajoute cependant à celles déjà i
 - la revalorisation anticipée sera appliquée au régime additionnel obligatoire des maîtres des établissements d’enseignement privé sous contrat, par dérogation au droit commun. En effet, l’article R. 914-41 du code de l’éducation prévoit que ce régime ne bénéficie de la revalorisation sur l’inflation que si le ratio technique d’équilibre des charges est supérieur à 1. Cette condition n’étant pas remplie en 2021, les pensions servies par ce régime n’ont pas été revalorisées au cours de l’année passée. Le coût afférent à la revalorisation de juillet 2022 soit 4 millions d’euros, sera pris en charge par l’État ;
 
 <!-- p. 372 -->
-<!-- entete-page: — 372 — -->
 
 - la valeur du SMIC retenue pour le calcul du montant du minimum de retraite du régime complémentaire des non-salariés agricoles (équivalent à 85 % du SMIC) est celle de juillet 2022, afin de tenir compte de la revalorisation automatique du SMIC intervenue le 1er mai dernier (1).
 
@@ -8576,7 +8211,6 @@ Un coût supplémentaire de 1,4 milliard d’euros est également attendu au tit
 (1)  En application de l’article L. 3231-5 du code du travail, lorsque l’inflation atteint au moins 2 % par rapport à l’indice des prix constaté lors de l’établissement du SMIC immédiatement antérieur, le SMIC est relevé dans les mêmes proportions.
 
 <!-- p. 373 -->
-<!-- entete-page: — 373 — -->
 
 <!-- tableau id=p373-t099 pages=373 -->
 - **Titre** : INCIDENCES BUDGÉTAIRES DE LA MESURE DE REVALORISATION ANTICIPÉE POUR 2022
@@ -8605,7 +8239,6 @@ Un coût supplémentaire de 1,4 milliard d’euros est également attendu au tit
 La formule de calcul des APL dépend de nombreux facteurs : la zone géographique, le type de logement, les revenus du foyer, la situation professionnelle de ses différents membres, la composition familiale et le montant des loyers ou des mensualités de remboursement. Conformément à l’article L. 823-4 du code de la construction et de l’habitation (CCH), les paramètres du barème des APL relatifs aux dépenses des ménages (terme constant de la participation personnelle, plafond de loyer, montant forfaitaire des charges, équivalence de loyer et charges locatives, plafond de charges de remboursement dans le cas du versement de l’APL aux titulaires de contrats de location-accession ou aux propriétaires d’un logement construit, acquis ou amélioré au moyen d’aides de l’État lorsqu’ils l’occupent) sont réévalués chaque année le 1er octobre suivant l’indice de référence des loyers (IRL) du deuxième trimestre de l’année en cours. L’IRL correspond à la moyenne, sur les douze derniers mois, de l’évolution de l’indice des prix à la consommation hors tabac et hors loyers.
 
 <!-- p. 374 -->
-<!-- entete-page: — 374 — -->
 
 Dérogeant à l’article L. 823-4, précité, du CCH, l’article 6 fixe le niveau de revalorisation des paramètres du barème des APL à 3,5 %, ce qui correspond approximativement à l’augmentation de l’indice de référence des loyers du deuxième trimestre 2022 qui sera annoncé par l’INSEE en juillet et qui n’est pas encore connu au moment de la rédaction de cet avis. Cette hausse de 3,5 % est cohérente avec celle des prestations sociales prévue à l’article 5 du projet de loi. Alors que l’augmentation de l’IPC atteint 5,8 % en juin, la revalorisation des APL dès juillet permet aux ménages concernés de bénéficier, sans attendre le mois d’octobre, d’une augmentation de leur aide pouvant atteindre plusieurs dizaines d’euros. Cette revalorisation des paramètres du barème relatifs aux dépenses s’accompagne de la revalorisation anticipée au 1er juillet de ceux relatifs aux ressources (abattement forfaitaire de ressources R0 et, pour les étudiants, montant forfaitaire des ressources). Cette revalorisation a normalement lieu le 1er janvier ; elle est d’ordre réglementaire.
 
@@ -8618,7 +8251,6 @@ Le rapporteur admet que la fixation du plafond d’évolution des loyers à 3,5 
 # Les différents amendements examinés par la commission des finances, qui proposaient de geler le montant des loyers ou de fixer un plafond sensiblement
 
 <!-- p. 375 -->
-<!-- entete-page: — 375 — -->
 
 inférieur à l’IRL du deuxième trimestre 2022, ne permettaient pas de respecter cet équilibre entre propriétaires et locataires. Fixer un plafond d’évolution des loyers à 1 % dans le parc privé (CF102) aurait ainsi conduit à limiter la revalorisation des loyers à un niveau inférieur à celui constaté en 2019, alors même que le niveau d’inflation était beaucoup plus faible à l’époque. Le rapporteur rappelle que 26 % du parc locatif privé appartient à des propriétaires n’ayant qu’un ou deux logements en location. Il est enfin à noter que le plafonnement de la hausse des loyers à 3,5 % entraînerait un transfert des bailleurs aux locataires de l’ordre de 705 millions d’euros en comparaison de l’évolution spontanée des loyers.
 
@@ -8641,7 +8273,6 @@ L’article 15 modifie l’ordonnance n° 2020-921 du 29 juillet 2020 portant di
 - autorise le renouvellement, sans délai de carence, des CDD ou des contrats de mission (III dudit article 21 bis).
 
 <!-- p. 376 -->
-<!-- entete-page: — 376 — -->
 
 # Toutes ces dérogations sont applicables aux contrats conclus à compter du 1er juillet 2022 et jusqu’au 31 décembre 2023.
 
@@ -8662,7 +8293,6 @@ Ainsi, l’article 17 améliore l’efficacité du dispositif de fourniture de s
 # Cette obligation a été créée à l’origine pour permettre aux fournisseurs d’ajuster leurs demandes d’ARENH en cas d’évolution de leur portefeuille de
 
 <!-- p. 377 -->
-<!-- entete-page: — 377 — -->
 
 clients en cours d’année. La CRE a recommandé de la supprimer au regard de sa faible utilisation, voire de son caractère superflu depuis 2018 avec l’atteinte systématique du plafond d’attribution de l’ARENH fixé à 100 térawattheures, ainsi que des possibilités d’arbitrage de marché sur des périodes infra-annuelles qui contrevenaient aux objectifs de l’ARENH. La faculté de fixer la périodicité des guichets d’attribution par voie réglementaire a pour objectifs de simplifier le fonctionnement de l’ARENH, d’éliminer les arbitrages opportunistes au cours de l’année sur les marchés de gros et de donner à l’échelle d’une année de la visibilité sur les quantités d’ARENH effectivement mises à disposition.
 
@@ -8679,7 +8309,6 @@ Les dispositions de ce projet de loi et du premier PLFR pour 2022 apporteront un
 Conseil d’État, ordonnance du 17 mai 2022, CFE-CGC énergies Tricastin Provence et autres, n° 463531.
 
 <!-- p. 378 -->
-<!-- entete-page: — 378 — -->
 
 ### Réunion du lundi 11 juillet 2022 à 15 heures
 
@@ -8702,7 +8331,6 @@ La seconde mesure consiste à plafonner à 3,5 % l’augmentation des loyers de 
 (1) https://videos.assemblee-nationale.fr/video.12031113_62cc1c3b65ac8.commission-des-finances--mesures- d-urgence-pour-la-protection-du-pouvoir-d-achat-11-juillet-2022
 
 <!-- p. 379 -->
-<!-- entete-page: — 379 — -->
 
 Au bénéfice de ces deux mesures, et sans préjudice de celles que nous examinerons ce soir, j’émets un avis favorable à l’adoption de l’article 6.
 
@@ -8731,7 +8359,6 @@ S’agissant des bailleurs sociaux, les auteurs de l’amendement sont conscient
 L’amendement a pour objet de soulever la question. Pourquoi 3,5 % et non 1 % ou 4 % ? M. le rapporteur pour avis a-t-il pu, dans les brefs délais qui lui ont été impartis, auditionner des propriétaires privés et des représentants du mouvement HLM pour savoir ce qu’ils pensent de cette mesure ?
 
 <!-- p. 380 -->
-<!-- entete-page: — 380 — -->
 
 M. Louis Margueritte, rapporteur pour avis. La question soulevée par les auteurs de l’amendement est importante.
 
@@ -8758,7 +8385,6 @@ Rappelons que 3,5 % des ménages possèdent 50 % des logements mis en location. 
 M. Louis Margueritte, rapporteur pour avis. Comme je l’ai indiqué à notre collègue Charles de Courson, tous les propriétaires ne sont pas des multipropriétaires très aisés. Pour beaucoup, la mise en location d’un logement est un complément de revenu. Tous n’ont pas un emprunt en face. Par ailleurs, ils doivent s’acquitter de charges d’entretien en tout genre, à l’échelle de l’appartement ou du foyer et de la copropriété.
 
 <!-- p. 381 -->
-<!-- entete-page: — 381 — -->
 
 Le taux de 3,5 % peut être débattu. Il constitue néanmoins un effort et un point d’équilibre raisonnable.
 
@@ -8783,7 +8409,6 @@ M. Charles de Courson. Je suis prêt à retirer l’amendement, mais il faut tro
 Monsieur le rapporteur pour avis, le plafonnement de l’augmentation de l’IRL s’applique-t-il sur tout le territoire de la République ? S’appliquera-t-il, par exemple, en Polynésie française, dans les Antilles ? Traditionnellement, l’étude d’impact – je l’ai eue tardivement – comporte une rubrique précisant le champ d’application des mesures prévues. Êtes-vous ouvert à l’idée d’autoriser le Gouvernement à moduler ses mesures, selon la situation outre-mer mais aussi dans les 400 bassins de logement ?
 
 <!-- p. 382 -->
-<!-- entete-page: — 382 — -->
 
 M. Louis Margueritte, rapporteur pour avis.. Sont soumises de plein droit à ces dispositions la Guadeloupe, la Guyane, la Martinique, La Réunion, Mayotte, Saint-Barthélemy, Saint-Martin et Saint-Pierre-et-Miquelon. Je suis prêt à retravailler l’amendement pour préciser les critères de modulation.
 
@@ -8810,7 +8435,6 @@ Le projet de loi que nous examinons est l’un des deux vecteurs du paquet « po
 (1) https://videos.assemblee-nationale.fr/video.12033666_62cc715761fd2.commission-des-finances--mesures- d-urgence-pour-la-protection-du-pouvoir-d-achat-examen-pour-avis--11-juillet-2022
 
 <!-- p. 383 -->
-<!-- entete-page: — 383 — -->
 
 L’article 1er prévoit l’instauration d’une prime de partage de la valeur (PPV), dont le montant peut atteindre 3 000 euros par bénéficiaire et par année, et 6 000 euros si elle est versée par une entreprise mettant en œuvre un dispositif d’intéressement ou par un organisme d’intérêt général. Cette mesure s’inspire assez largement de la « prime Macron » instaurée en 2019 et applicable jusqu’au mois de mars 2022, qui a connu un assez large succès. Ce levier assez puissant permet de répondre, au moins partiellement, à la question de l’augmentation des salaires. Il permet aussi de préserver le pouvoir d’achat de nos concitoyens et d’améliorer l’attractivité des entreprises pour les compétences.
 
@@ -8825,7 +8449,6 @@ Par ailleurs, le projet de loi apporte un soutien particulier aux publics dépen
 Cette revalorisation anticipée aura des effets massifs : elle concerne plus de 18 millions de retraités, plus de 6 millions de familles bénéficiaires des prestations familiales, ainsi que 4,5 millions de foyers bénéficiaires de la prime d’activité et près de 2 millions de foyers bénéficiaires du revenu de solidarité active (RSA). L’effort budgétaire afférent est estimé à 6,6 milliards d’euros en 2022 et 1,4 milliard d’euros en 2023.
 
 <!-- p. 384 -->
-<!-- entete-page: — 384 — -->
 
 L’article 6 du projet de loi, précédemment examiné, vise à indexer par anticipation les APL sur l’inflation.
 
@@ -8846,7 +8469,6 @@ L’article 18, sur recommandation de la CRE, supprime l’obligation d’avoir 
 L’article 19 procède à la validation législative du décret du 11 mars 2022 définissant les modalités spécifiques d’attribution d’un volume additionnel d’électricité pouvant être alloué jusqu’en 2022, à titre exceptionnel, dans le cadre de l’ARENH. Il s’agit de mettre un terme aux éventuels litiges provoqués par l’attribution, au début de l’année, d’un volume supplémentaire de 20 térawattheures au titre de l’ARENH. L’annulation contentieuse de ces dispositions provoquerait d’importantes perturbations, susceptibles d’entraîner des hausses des marchés et de fragiliser les fournisseurs. Il s’agit de sécuriser le dispositif.
 
 <!-- p. 385 -->
-<!-- entete-page: — 385 — -->
 
 Le texte proposé par le Gouvernement est un volet du paquet « pouvoir d’achat ». Il prévoit des mesures fortes, générales et particulières, en faveur du pouvoir d’achat, pour protéger nos concitoyens dans la situation inédite que nous connaissons. Il est associé à un projet de loi de finances rectificative (PLFR) pour 2022, pour un montant global de 20 milliards d’euros, qui s’ajoutent aux 26 milliards d’euros engagés au premier semestre.
 
@@ -8867,7 +8489,6 @@ Mme Marianne Maximi (LFI-NUPES). À lire ce projet de loi censé rendre du pouvo
 On nous explique que ce paquet sera financé avec les 55 milliards d’euros de recettes fiscales supplémentaires, mais ces milliards n’existent que grâce au rebond relatif de notre croissance, qui, auparavant, s’est trop longuement effondrée. Ils résultent aussi de la hausse mécanique des recettes de la TVA, impôt injuste s’il en est, en raison de l’augmentation des prix.
 
 <!-- p. 386 -->
-<!-- entete-page: — 386 — -->
 
 En persistant à décalquer le même logiciel néolibéral, vous ne réglez aucun problème. Malheureusement, cela ne fera qu’empirer la situation. Vous nous parlez de l’absence d’augmentation des impôts, nous vous parlons de l’austérité qui s’annonce pour réaliser les 80 milliards d’économies promis à Bruxelles, qui aura de graves conséquences sur nos services publics et nos politiques publiques.
 
@@ -8892,7 +8513,6 @@ Le texte que nous examinons vise précisément à permettre aux Français de gag
 Les députés du groupe Démocrate soutiendront ce texte, tout en proposant des avancées, par des amendements déposés en vue de son examen par la commission des affaires sociales. La crise de l’énergie, d’une ampleur exceptionnelle, nous oblige à poursuivre et à intensifier nos politiques visant à la sobriété énergétique, notamment les mesures de soutien à la rénovation énergétique de l’habitat, et à développer une politique ambitieuse de souveraineté énergétique, seule capable d’assurer la sécurité de notre approvisionnement.
 
 <!-- p. 387 -->
-<!-- entete-page: — 387 — -->
 
 Mme Karine Lebon (GDR-NUPES). Ce projet de loi nous semble bien éloigné de ce qu’exige la situation économique et sociale particulièrement alarmante de notre pays. D’après le baromètre publié par l’institut CSA au mois de mai sur le pouvoir d’achat, il manque aux Français environ 490 euros par mois pour vivre convenablement. C’est le chiffre le plus élevé depuis huit ans.
 
@@ -8913,7 +8533,6 @@ On nous lance des mesurettes, qui ne serviront malheureusement pas à beaucoup d
 Nous regrettons que le paquet « pouvoir d’achat » soit une bouée trouée lancée aux mauvaises personnes.
 
 <!-- p. 388 -->
-<!-- entete-page: — 388 — -->
 
 M. Mickaël Bouloux (SOC). Depuis 2019, notre pays connaît une succession de crises, qui ont durablement inscrit nos concitoyennes et nos concitoyens dans des difficultés de pouvoir d’achat. En 2019, 9,2 millions de personnes vivaient sous le seuil de pauvreté ; elles sont désormais 14 millions, soit près d’un Français sur cinq. Au lieu de proposer des réformes structurelles, le Gouvernement présente à nouveau des solutions conjoncturelles.
 
@@ -8936,7 +8555,6 @@ Ce matin encore, le ministre de l’économie, des finances et de la souverainet
 La majorité prend la bonne direction mais elle s’arrête trop tôt : il faudrait adapter l’ensemble des mesures pour prendre en compte les fractures sociales et territoriales. Nous avons ainsi proposé un amendement pour moduler le bouclier loyer selon les bassins de logement. Nous y réfléchirons avec le rapporteur mais il faudrait généraliser cette démarche à l’ensemble du texte.
 
 <!-- p. 389 -->
-<!-- entete-page: — 389 — -->
 
 Par ailleurs, le projet de loi prévoit d’augmenter de 4 % certaines prestations sociales. Cette mesure aidera les plus modestes de nos concitoyens mais le paquet « pouvoir d’achat » manque de cohérence. Pourquoi limiter à 3,5 % l’augmentation du point d’indice pour les fonctionnaires alors que les prestations sociales sont revalorisées de 4 % ? Il faudrait aider les Français qui travaillent, d’autant plus que beaucoup d’entre eux sont découragés de se rendre sur leur lieu de travail en raison de la hausse du prix de l’énergie. Surtout, il conviendrait de porter la revalorisation au niveau réel de l’inflation, qui pourrait atteindre 6,8 % en glissement annuel en décembre 2022, selon l’Institut national de la statistique et des études économiques (INSEE). L’écart reste significatif.
 
@@ -8953,7 +8571,6 @@ Les mesures décidées en Europe pour lutter contre la montée des prix du gaz e
 Pour ce qui est de la prime de partage de la valeur, le ministre a été très clair : toutes les entreprises qui en ont les moyens doivent augmenter les salaires de leurs salariés. Certaines, en revanche, ne le pourront pas, notamment les très petites entreprises (TPE) et les petites et moyennes entreprises (PME). Pas moins de 96 % de nos entreprises comptent moins de 20 salariés. Que répondrons-nous à l’artisan boulanger ou à l’entrepreneur du bâtiment qui ne peut pas augmenter ses employés si la hausse du SMIC est insoutenable pour lui ? La prime de partage de la valeur permettra à chaque entreprise de redistribuer les gains, sans s’engager pour l’avenir.
 
 <!-- p. 390 -->
-<!-- entete-page: — 390 — -->
 
 Ces mesures suffisent-elles à compenser les effets de l’inflation ? La hausse des prix s’élevait déjà, en glissement annuel, à 5,2 % au mois de mai puis à 5,8% au mois de juin. La revalorisation des prestations sociales de 4 % s’ajoute à celles de 1,1 % et de 1,8 % respectivement intervenues aux mois de janvier et avril. Si on les additionne, le résultat couvre quasiment l’inflation.
 
@@ -8980,7 +8597,6 @@ Amendements CF86 de M. Hadrien Clouet et CF103 de M. Michel Castellani (discussi
 M. David Guiraud. N’oublions pas les origines de la prime de partage de la valeur qui devrait remplacer la prime exceptionnelle de pouvoir d’achat, dite prime Macron, décidée en 2018 pour calmer les gilets jaunes. Cette façon de distribuer des chèques à chaque crise sociale nous donnait déjà une idée de la manière dont serait élaboré ce projet de loi.
 
 <!-- p. 391 -->
-<!-- entete-page: — 391 — -->
 
 Vous proposez de pérenniser le dispositif et de porter le montant maximal à 3 000 euros, voire 6 000 euros si l’employeur a prévu un dispositif d’intéressement.
 
@@ -9003,7 +8619,6 @@ Combien de personnes bénéficieront, finalement, de ce dispositif ? Il ne sert 
 Quant à l’argument selon lequel l’incidence budgétaire de cette mesure serait nulle, il a vécu. Vous avez pris soin de préciser, dans cet article, que la prime ne pourrait se substituer à une négociation salariale mais ce principe reste théorique et vous permet d’en déduire qu’il n’y aura pas de perte de recettes fiscales et sociales pour l’État ou les organismes de sécurité sociale.
 
 <!-- p. 392 -->
-<!-- entete-page: — 392 — -->
 
 M. Louis Margueritte, rapporteur pour avis. Vous citez les bons chiffres. En quatre ans, 15,3 millions de personnes ont bénéficié de ce dispositif et 8,3 milliards d’euros ont été versés. Il est difficile de prédire l’avenir mais nous voulons continuer à inciter les employeurs à verser cette prime, dont nous avons triplé le montant maximal. Le dispositif est suffisamment souple pour que chaque entreprise, quels que soient sa taille et son secteur d’activité, puisse en faire profiter ses salariés, sans s’engager pour l’avenir.
 
@@ -9032,7 +8647,6 @@ M. Charles de Courson. Vous voyez bien que votre dispositif est complexe, mêlan
 Mme Véronique Louwagie. Le dispositif présente un intérêt pour les entreprises en ce qu’il ne revêt aucun caractère contraignant et pourrait promouvoir l’intéressement.
 
 <!-- p. 393 -->
-<!-- entete-page: — 393 — -->
 
 M. Louis Margueritte, rapporteur pour avis. Ces mécanismes sont complémentaires. La prime de partage de la valeur peut être immédiatement versée tandis que l’intéressement dépend des résultats de l’entreprise et des accords. Je reste défavorable à l’amendement pour les mêmes raisons.
 
@@ -9065,7 +8679,6 @@ M. David Guiraud. Les hommes et les femmes qui font le ménage, ces travailleurs
 M. Louis Margueritte, rapporteur pour avis. Je crois au dialogue social, d’autant plus qu’il existe une convention collective nationale des entreprises d’aides, de l’accompagnement, des soins et des services à domicile. Nous voulons, bien évidemment, protéger le pouvoir d’achat de ces salariés mais il ne me semble pas que nous devions, à l’occasion de la réunion de notre commission saisie pour avis, nous substituer aux partenaires sociaux, a fortiori en imposant une mesure salariale dont nous ne connaissons pas les conséquences pour l’équilibre économique de ces entreprises.
 
 <!-- p. 394 -->
-<!-- entete-page: — 394 — -->
 
 Je vous invite à retirer votre amendement ; à défaut, j’y serai défavorable.
 
@@ -9100,7 +8713,6 @@ Article 3 : Favoriser la diffusion de l’intéressement
 Amendement de suppression CF98 de Mme Karine Lebon.
 
 <!-- p. 395 -->
-<!-- entete-page: — 395 — -->
 
 M. Jean-Marc Tellier. Il s’agit de supprimer l’article 3 dont l’objectif affiché est de simplifier la distribution de primes d’intéressement, formes de rémunération hors salaire auxquelles il s’agirait finalement de donner un caractère structurel. Cet article va profondément déréglementer la négociation salariale, car un employeur pourra passer outre ses salariés s’il n’existe pas d’instance représentative – il pourrait pourtant organiser un référendum – ou, pire encore, passer outre les instances représentatives si un accord n’a pas été conclu. Que l’employeur puisse passer outre affaiblit les syndicats, et le rapport de forces en devient tel qu’il n’y a plus de négociation possible. Ce n’est pas acceptable.
 
@@ -9131,7 +8743,6 @@ Amendement de suppression CF109 de Mme Karine Lebon.
 Mme Karine Lebon. L’article 4 prévoit qu’en cas de blocage des négociations au niveau d’une branche, le Gouvernement pourra décider, unilatéralement, de fusionner une branche avec une autre. Nous refusons que le Gouvernement décide seul de fusionner deux branches professionnelles, ces démarches devant émaner des organisations syndicales et patronales. En outre, nous ne comprenons pas quels effets sur les négociations de branche un tel dispositif pourrait avoir. En quoi fusionner trois branches incapables de parvenir à un accord permettrait-il à la branche nouvellement créée de parvenir à un accord ?
 
 <!-- p. 396 -->
-<!-- entete-page: — 396 — -->
 
 M. Louis Margueritte, rapporteur pour avis. Il serait dommage de se priver de cette possibilité qui augmente les chances d’aboutir à un accord, sachant qu’il n’y sera recouru qu’en ultime ressort. Je suis donc défavorable à votre amendement.
 
@@ -9164,7 +8775,6 @@ La commission rejette l’amendement CF89.
 Amendement CF79 de Mme Clémence Guetté.
 
 <!-- p. 397 -->
-<!-- entete-page: — 397 — -->
 
 Mme Marianne Maximi. Nous proposons que des négociations de branches soient ouvertes à chaque fois que le SMIC est revalorisé. Cette méthode efficace permet de diffuser les hausses du SMIC dans l’échelle salariale, bénéficiant ainsi aux travailleurs les plus modestes.
 
@@ -9199,7 +8809,6 @@ La réunion est suspendue de vingt-deux heures vingt à vingt-deux heures quaran
 Amendement CF81 de M. Hadrien Clouet.
 
 <!-- p. 398 -->
-<!-- entete-page: — 398 — -->
 
 Mme Alma Dufour. Par cet amendement, nous proposons l’ouverture de conférences de branche pour augmenter les salaires et les protéger de l’inflation, instaurer une échelle de 1 à 20 et concrétiser l’égalité professionnelle entre les femmes et les hommes. Les prix s’envolent mais les salaires ne suivent pas ; nous l’avons dit à plusieurs reprises. Le Gouvernement préfère les primes, non prises en compte dans le calcul des pensions de retraite, à des mesures augmentant réellement les salaires. Nous proposons une autre logique.
 
@@ -9228,7 +8837,6 @@ Amendement CF93 de Mme Rachel Keke.
 Mme Alma Dufour. Nous proposons de faire des administrations publiques des modèles du point de vue de la considération des métiers de première ligne, premiers de cordée, ou de corvée, comme M. Emmanuel Macron a appelé, pendant la crise, agents d’entretien et femmes de ménage. La maltraitance sociale frappe les femmes de ménages, obligées de travailler très tôt le matin ou tard le soir pour que leur travail reste invisible. En plus des nombreuses difficultés qui affectent leur vie quotidienne, ces rythmes de travail sont très nocifs pour leur santé. Cette indignité est due à l’inhumaine loi de la concurrence libre et non faussée entre des entreprises prestataires ; notre chère collègue et amie Rachel Keke nous en offre le témoignage le plus parfait. Il faut légiférer d’urgence contre la pénibilité de nombreux métiers. C’est pourquoi nous proposons d’imposer à toute administration publique de ne recourir qu’au travail d’entretien fait en journée, en particulier à l’Assemblée nationale, qui se doit de montrer l’exemple.
 
 <!-- p. 399 -->
-<!-- entete-page: — 399 — -->
 
 M. Louis Margueritte, rapporteur pour avis. Même si nous devons être sensibles à la question des conditions de travail, cela n’a pas de rapport avec la protection du pouvoir d’achat. Je vous invite, chère collègue, à retirer cet amendement.
 
@@ -9257,7 +8865,6 @@ Mme Karine Lebon. Il s’agit d’encadrer les écarts de rémunération dans le
 M. Louis Margueritte, rapporteur pour avis. Un tel encadrement remettrait en cause la liberté contractuelle. Les exemples que vous citez comme inadmissibles sont caricaturaux, car ils ne concernent que de très grandes entreprises, non les TPE et les PME qui constituent l’immense majorité de nos entreprises. Les écarts de 1 à 20 n’existent que dans très peu de cas. De plus, si notre pays est le seul à les encadrer à ce point, cela posera un problème d’attractivité. Enfin, ce n’est pas l’écart entre les rémunérations que nous visons dans ce texte mais le pouvoir d’achat. Je vous invite à retirer votre amendement ; à défaut, j’y serai défavorable.
 
 <!-- p. 400 -->
-<!-- entete-page: — 400 — -->
 
 Mme Karine Lebon. Monsieur le rapporteur, je vous propose d’arrêter de me demander de retirer les amendements avec lesquels vous n’êtes pas d’accord. Nous avons des désaccords de fond, que nous assumons sans aucun problème.
 
@@ -9290,7 +8897,6 @@ Article 5 : Anticipation de la revalorisation des retraites et des prestations s
 La commission émet un avis favorable à l’adoption de l’article 5 non modifié.
 
 <!-- p. 401 -->
-<!-- entete-page: — 401 — -->
 
 ### Après l’article 5
 
@@ -9311,7 +8917,6 @@ Nous partageons pleinement l’objectif de réparer une injustice sociale. Toute
 Par ailleurs, l’amendement CF113 vise à supprimer la référence au plafond fixé par décret, ce qui autoriserait à cumuler sans limite les revenus et l’AAH. Ce n’était sans doute pas votre objectif. Je suis donc défavorable à cet amendement.
 
 <!-- p. 402 -->
-<!-- entete-page: — 402 — -->
 
 M. Mathieu Lefèvre. Le groupe Renaissance ne votera pas ces amendements car, en l’état, ils font plusieurs dizaines de milliers de perdants. Nous souhaitons trouver un compromis sur la réforme d’ampleur de l’AAH qui sera proposée à la commission des affaires sociales. Nous ne pouvons pas légiférer sur un coin de table avec un amendement qui fait 45 000 perdants.
 
@@ -9336,7 +8941,6 @@ La revalorisation de 4 % prévue à l’article 5 s’appliquera à l’AAH, mai
 M. Louis Margueritte, rapporteur pour avis. Ne boudons pas notre plaisir : nous sommes tous d’accord sur l’objectif et sur la nécessité d’agir vite. La seule incertitude porte sur la rédaction, à laquelle nous n’avons pas eu le temps de travailler collectivement.
 
 <!-- p. 403 -->
-<!-- entete-page: — 403 — -->
 
 Acceptons de prendre quelques jours de plus pour aboutir à la bonne rédaction de la commission des affaires sociales.
 
@@ -9363,7 +8967,6 @@ Amendements identiques CF16 de M. Dino Cinieri, CF40 de Mme Émilie Bonnivard et
 M. Dino Cinieri. Il s’agit de demander au Gouvernement de remettre au Parlement un rapport sur les modalités et le calendrier de mise en œuvre de la déconjugalisation de l’AAH, dans un délai de trois mois après la publication de la loi portant mesures d’urgence pour la protection du pouvoir d’achat. Le mode de calcul de cette allocation maintient les personnes handicapées dans une dépendance financière vis-à-vis de leur conjoint. Une telle situation est injuste et en totale contradiction avec l’esprit de la loi du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées.
 
 <!-- p. 404 -->
-<!-- entete-page: — 404 — -->
 
 M. Louis Margueritte, rapporteur pour avis. La mesure sera prise dans les prochains jours et donnera lieu à des analyses, dans trois, six ou douze mois. Alors que l’on veut produire des lois simples, il ne semble pas opportun d’inscrire dans la loi l’obligation d’un nouveau rapport . Avis défavorable.
 
@@ -9392,7 +8995,6 @@ Je suis donc défavorable à cet amendement.
 Mme Alma Dufour. Selon France énergie éolienne, 3 gigawattheures d’énergie éolienne et 4 gigawattheures d’énergie solaire attendent d’être raccordés au réseau électrique. Non, le Gouvernement n’a pas tout fait pour éviter la pénurie, au travers tant d’économies d’énergie que du déploiement des énergies renouvelables. Nous restons opposés à la réouverture, même temporaire, de la centrale de Saint-Avold.
 
 <!-- p. 405 -->
-<!-- entete-page: — 405 — -->
 
 M. Fabien Di Filippo. Emmanuel Macron et sa majorité ont soutenu pendant quatre ans la politique de Nicolas Hulot, consistant à fermer une douzaine de centrales nucléaires, dont celle de Fessenheim. Cette stratégie irréaliste et mortifère pour le pays a provoqué des pertes de compétences et la fin d’investissements, qui expliquent l’arrêt de certains réacteurs.
 
@@ -9427,7 +9029,6 @@ La commission émet un avis favorable à l’adoption de l’article 17 non modi
 Article 18 : Suppression du guichet ARENH de mi-année
 
 <!-- p. 406 -->
-<!-- entete-page: — 406 — -->
 
 Amendement de suppression CF95 de Mme Sophia Chikirou.
 
@@ -9460,7 +9061,6 @@ Du point de vue de l’ordre juridique et du respect de la justice, porter au ni
 M. Louis Margueritte, rapporteur pour avis. Dans son avis sur le projet de loi, le Conseil d’État indique que « l’atteinte portée par la mesure de validation à la garantie des droits est justifiée par un motif impérieux d’intérêt général ». Nous gravons donc cette validation dans le marbre de la loi.
 
 <!-- p. 407 -->
-<!-- entete-page: — 407 — -->
 
 La commission rejette l’amendement CF84.
 
@@ -9469,7 +9069,6 @@ Elle émet un avis favorable à l’adoption de l’article 19 non modifié.
 La commission émet un avis favorable à l’adoption de l’ensemble des dispositions dont elle est saisie, modifiées.
 
 <!-- p. 409 -->
-<!-- entete-page: — 409 — -->
 
 # ANNEXES
 
@@ -9496,7 +9095,6 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire des représentants d’intérêts de la Haute Autorité pour la transparence de la vie publique (HATVP), qui vise à fournir une information aux citoyens sur les relations entre les représentants d’intérêts et les responsables publics lorsque sont prises des décisions publiques.
 
 <!-- p. 411 -->
-<!-- entete-page: — 411 — -->
 
 ### ANNEXE N° 2 : LISTE DES PERSONNES AUDITIONNÉES PAR LES RAPPORTEURES DE LA COMMISSION DES AFFAIRES ÉCONOMIQUES
 
@@ -9529,7 +9127,6 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 - Direction générale du Trésor – M. Quentin Guerineau, chef du bureau Assur 2, et M. Jérémy Hadjadj, adjoint au chef du bureau
 
 <!-- p. 412 -->
-<!-- entete-page: — 412 — -->
 
 ### Liste des personnes auditionnées par Mme Maud Bregeon
 
@@ -9558,14 +9155,12 @@ La commission émet un avis favorable à l’adoption de l’ensemble des dispos
 - Association nationale des opérateurs détaillants en énergie (ANODE) (*) – Mme Naima Idir, directrice des affaires réglementaires et du business development
 
 <!-- p. 413 -->
-<!-- entete-page: — 413 — -->
 
 # Par ailleurs, Mme Maud Bregeon a reçu une contribution écrite de Réseau de transport d’électricité (RTE) (*).
 
 * Ces représentants d’intérêts ont procédé à leur inscription sur le répertoire des représentants d’intérêts de la Haute Autorité pour la transparence de la vie publique (HATVP), qui vise à fournir une information aux citoyens sur les relations entre les représentants d’intérêts et les responsables publics lorsque sont prises des décisions publiques.
 
 <!-- p. 415 -->
-<!-- entete-page: — 415 — -->
 
 <!-- tableau id=p415-t144 pages=415 -->
 - **Titre** : ANNEXE N° 3 : TEXTES SUSCEPTIBLES D’ÊTRE ABROGÉS OU MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI PORTANT MESURES D’URGENCE POUR LA PROTECTION DU POUVOIR D’ACHAT

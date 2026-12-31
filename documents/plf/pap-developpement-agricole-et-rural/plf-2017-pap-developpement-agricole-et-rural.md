@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -110,7 +107,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Développement agricole et rural Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -130,7 +126,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -147,7 +142,6 @@ Depuis la LFI 2015, l’intégralité de la collecte de la taxe due par les expl
 Comme tout compte d’affectation spéciale, le montant des engagements du CASDAR en 2017 sera ajusté tout au long de l’année au niveau des recettes réellement constatées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -165,7 +159,6 @@ Comme tout compte d’affectation spéciale, le montant des engagements du CASDA
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -181,7 +174,6 @@ Comme tout compte d’affectation spéciale, le montant des engagements du CASDA
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -199,7 +191,6 @@ Comme tout compte d’affectation spéciale, le montant des engagements du CASDA
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -224,7 +215,6 @@ L’objectif stratégique du programme 775 sera donc pour la programmation 2014-
 À cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « Conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « Anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 PROJET ANNUEL DE PERFORMANCES Développement et transfert en agriculture Programme n° 775 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -233,7 +223,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -266,7 +255,6 @@ Le résultat 2015 de l'indicateur reste provisoire, car les données définitive
 La volonté du ministre en charge de l’agriculture est de mobiliser les moyens du programme au service du projet agro-écologique pour la France. A cet effet, la cible fixée pour 2017 est d’affecter plus de 60% des effectifs à des actions en faveur de l’agro-écologie financées par le programme 775. Cet objectif est atteint depuis 2014 en raison de la bonne prise en compte de l'agro-écologie par les organismes bénéficiaires du CASDAR. Il devrait évoluer à la hausse dans le PAP 2018.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -293,7 +281,6 @@ La volonté du ministre en charge de l’agriculture est de mobiliser les moyens
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -318,7 +305,6 @@ La volonté du ministre en charge de l’agriculture est de mobiliser les moyens
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -333,7 +319,6 @@ La volonté du ministre en charge de l’agriculture est de mobiliser les moyens
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -374,7 +359,6 @@ Le programme 775 est défini en cohérence avec les objectifs du PNDAR dont les 
 Le programme 775 permet ainsi aux différents acteurs du développement agricole et rural d'engager des actions de fond visant à décliner le projet agro-écologique notamment dans les domaines de la protection des milieux, de la soutenabilité des modes de production ou encore de l'évolution des systèmes d'exploitation et des pratiques techniques vers la double performance économique et environnementale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 21 -->
 
 #### Pilotage et acteurs
 
@@ -399,7 +383,6 @@ Le ministre en charge de l’agriculture arrête chaque année la répartition d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -434,7 +417,6 @@ Le ministre en charge de l’agriculture arrête chaque année la répartition d
 Les montants indiqués ci-dessus reposent sur une hypothèse de couverture de l’ensemble des restes à payer au 31 décembre 2016 en cours de gestion 2017 et d’une consommation intégrale des crédits de paiement disponibles en 2017. Toutefois, le rythme de la gestion des programmes comporte un risque de report marginal de crédits de paiement en fin d’année qui viendrait impacter l’échéancier des paiements.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -474,7 +456,6 @@ Les crédits du programme 775-01 financeront les mesures ci-dessous :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 Les crédits de l’action 1 : « développement et transfert » assurent le financement à hauteur de :
 
@@ -515,7 +496,6 @@ Les crédits de cette sous-action financent les actions supports du programme 77
 Les crédits de l’action 2 permettent de couvrir les frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, logiciels, frais de déplacements d'experts et membres de commissions et de jury, etc.).
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -533,7 +513,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -570,7 +549,6 @@ Le programme finance les actions de recherche à travers quatre volets : Les pro
 Les actions thématiques transversales constituent une nouvelle modalité, introduite dans le PNDAR 2014-2020. Elles représentent 7 % des dépenses, et visent à mieux coordonner et mutualiser les travaux sur certaines thématiques prioritaires d’intérêt commun au réseau des ITA, qui étaient initialement traitées dans le cadre des programmes pluriannuels et annuels des ITA.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Recherche appliquée et innovation en agriculture PROJET ANNUEL DE PERFORMANCES Programme n° 776 27 -->
 
 Les appels à projets sont publiés annuellement et portent sur des thématiques de recherche définies par le ministre chargé de l’agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ils représentent 37 % des dépenses. Ces appels à projets sont largement ouverts. Peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture, les bureaux d’études, etc. Les opérations financées sont choisies après évaluation par un jury spécifique ou un conseil scientifique.
 
@@ -597,7 +575,6 @@ Enfin, 5 % des dépenses du programme 776 soutiennent des « actions d’accompa
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -629,7 +606,6 @@ La priorité est donnée à la qualité des projets, plutôt qu’à leur volume
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 29 -->
 
 Précisions méthodologiques
 
@@ -652,7 +628,6 @@ Pour les programmes pluriannuels, le dispositif « Produisons autrement » et le
 Concernant les appels à projets, les réseaux mixtes technologiques (RMT) de nouvelle génération ont été agréés pour la période 2014-2018 lors d’un appel à projets lancé en 2013. Ces RMT ont commencé à travailler ensemble, notamment sur les questions touchant aux modalités de soutien des projets « Innovation et partenariat ». Le nombre de projets « Innovation et partenariat » associant des RMT devrait donc se maintenir à un bon niveau, sans nécessairement atteindre un résultat au-delà de la cible comme en 2015. C'est pourquoi la prévision 2016 est maintenue à 56 % avec une prévision 2017 fixée au même niveau que la cible, 57 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -679,7 +654,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) de no
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 31 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -704,7 +678,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) de no
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -719,7 +692,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) de no
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -750,7 +722,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) de no
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -787,7 +758,6 @@ Le programme 776 finance à la fois des programmes annuels de développement agr
 En 2017, comme pour les années précédentes, le montant des crédits de paiement ouverts sera égal à celui des autorisations d’engagement. Le paiement des sommes dues sur les projets engagés s ‘étalant sur plusieurs années, ces ouvertures se traduiront par une stabilité du niveau des reports de crédits à 44 M€ en début d’année.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -819,7 +789,6 @@ Des actions en accompagnement  aux programmes pluriannuels et annuels des instit
 Pour l’ensemble de ces actions, les réalisations annuelles sont suivies par la direction générale de l’enseignement et de la recherche dans le cadre d’un dialogue régulier avec chaque institut, le conseil d’orientation scientifique et technique de l’ACTA et enfin par l’analyse systématique du rapport annuel de réalisation présenté pour paiement du solde.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### Appels à projets
 
@@ -844,7 +813,6 @@ Les opérations financées sont choisies après évaluation par un jury spécifi
 - Les réseaux mixtes technologiques (RMT) sélectionnés dans le cadre de l’appel à propositions conduit en 2013 et agréés pour une période de 5 ans seront financés en 2017 pour la deuxième partie de la période couverte par leur agrément (2017-2018) après bilan à mi-parcours de leur première période d’activité (2017-2016) et ajustements éventuels proposés après évaluation par le comité d’orientation scientifique et technique de l’ACTA.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2017 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 37 -->
 
 Les dossiers présentés aux appels à projets peuvent s’inscrire dans un ensemble intégrant des composantes soumises à d’autres appels à projets, tels ceux de l’Agence nationale pour la recherche (ANR) par exemple.
 
@@ -888,7 +856,6 @@ ACTION N° 02 0,5 %
 Cette action porte les crédits de fonctionnement afférents aux actions précédentes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p038-t156 pages=38 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

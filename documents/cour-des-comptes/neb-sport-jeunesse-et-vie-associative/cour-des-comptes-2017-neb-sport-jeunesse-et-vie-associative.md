@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Table des matières
 
@@ -61,14 +60,12 @@ Introduction ...................................................................
 [^4]: 4 Les recommandations de la Cour............................................. 54
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 3 -->
 
 ## Les principales données de la mission
 
 ##### 0,2 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### Principaux opérateurs :
 
@@ -85,7 +82,6 @@ Introduction ...................................................................
 - Musée nationale du sport (MNS)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -102,7 +98,6 @@ Pour le programme 163- Jeunesse et vie associative, la gestion 2017 a été marq
 En 2015 et en 2016, la Cour avait relevé le caractère « chaotique » de la gestion budgétaire du service civique, justifiée par le caractère imprévu de cette montée en puissance. Il apparait que cette gestion aléatoire et incertaine a encore caractérisé l’exercice 2017, même si les mouvements intervenus en cours de gestion ont été moindres que lors des exercices précédents. Cette année encore, les crédits votés en LFI ont été délibérément sous-estimés par rapport aux besoins pour remplir les objectifs (390 M€ tandis que l’atteinte de l’objectif théorique final nécessiterait 530 M€), et les ressources complémentaires ont été inscrites au fur et à mesure de l’atteinte de la cible (62,6 M€ supplémentaires ouverts en sus du dégel de la réserve pour 30,3 M€).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 7 -->
 
 Par ailleurs, la Cour recommande depuis plusieurs années que les dépenses fiscales - qui représentent 2,4 Md€ soit plus de cinq fois les crédits du programme 163 auquel elles sont pour leur quasi-totalité rattachées – fassent l’objet d’une évaluation. Cette recommandation a été reprise dans le référé que le Premier président a adressé le 19 juillet 2017 au ministre de l’action et des comptes publics. En juin 2013, un rapport de l'Inspection générale des finances (IGF) intitulé « Pour des aides simples et efficaces au service de la compétitivité » a relevé que plusieurs dépenses fiscales rattachées à la mission étaient de nature à générer des effets d’aubaine et que leur efficacité n’était pas démontrée. Cependant, aucune conséquence de ces observations n’a jusqu’à présent été tirée par le ministère, notamment dans le cadre des conférences fiscales.
 
@@ -121,7 +116,6 @@ Enfin, deux faits ont marqué la fin de l’exercice 2017, mais auront surtout d
 350 – Jeux olympiques et paralympiques de 2024, doté de 58 M€ en AE et 48 Me en CP.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Les recommandations de la Cour
 
@@ -147,7 +141,6 @@ La Cour formule trois recommandations au titre de l’exercice 2017 :
 1) Procéder à l’évaluation des dépenses fiscales rattachées à la mission, notamment au regard de leur cohérence avec la politique publique en faveur de la vie associative, et tirer les conséquences des évaluations réalisées (recommandation reprise dans le référé du Premier président du 19 juillet 2017 et réitérée).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 9 -->
 
 ###### Au titre de la soutenabilité :
 
@@ -156,7 +149,6 @@ La Cour formule trois recommandations au titre de l’exercice 2017 :
 3) Parvenir à une solution permettant à l’État d’être exonéré de façon pérenne du paiement de l’indemnité pour absence de club résident (IACR) au Consortium du Stade de France.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -179,7 +171,6 @@ Le Centre national de développement du sport (CNDS) ne bénéficie pas de subve
 L’architecture de la mission est restée inchangée en 2017. Cependant, au PLF 2018, un nouveau programme 350 - Jeux olympiques et paralympiques 2024 a été créé. A compter de 2018, la mission SJVA est donc composée de 3 programmes.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 11 -->
 
 ###### Le nouveau programme 350 - Jeux olympiques et paralympiques
 
@@ -208,7 +199,6 @@ Enfin, des transferts en base sont intervenus :
 Les crédits du programme 163 – Jeunesse et vie associative progressent de 89,20 M€ de la LFI 2016 à la LFI 2017. Cette augmentation résulte pour l’essentiel du développement du service civique. En 2017, 130 000 jeunes devaient pouvoir être engagés dans une mission de service civique contre 110°000 en 2016 (chiffres théoriques prévisionnels).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Selon le responsable de programme, l’estimation du besoin pour la subvention de l’Agence du service civique est fonction du nombre de « mois-jeunes » en service civique à considérer pour l’année examinée. Cette donnée dépend :
 
@@ -229,7 +219,6 @@ Concernant le programme 219 - Sport, la construction du PLF 2017 s’est inscrit
 Conformément à l’article 67 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique, le document de répartition initiale des crédits et des emplois (DRICE) et un document retraçant la programmation des crédits hors titre 2, sont préparés par les responsables de programme, puis transmis, sous couvert de la direction des finances, des achats et des services (DFAS), au contrôleur budgétaire et comptable ministériel (CBCM), pour visa s’agissant du DRICE et pour avis s’agissant du second document. En revanche, il n’est pas établi de document prévisionnel de gestion des emplois et des crédits de personnel, les personnels étant rattachés à la mission Solidarité, insertion et égalité des chances. Cette procédure a été rappelée aux responsables de programmes dans une note du 9 décembre 2015 par la DFAS.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 13 -->
 
 Les documents de répartition initiale des crédits (DRICE) des programmes 219 et 163 de la mission ont donné lieu à visa du contrôleur budgétaire et comptable ministériel (CBCM) le 29 décembre 2016.
 
@@ -250,12 +239,10 @@ Pour le programme 219 – Sport, il est à noter qu’un certain nombre de dispo
 [^1]: 1 En application du CPER, seul ce CREPS est désormais concerné compte tenu du transfert des CREPS aux régions (cf. supra).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, la réserve de précaution s’est établie à 37,3 M€ en AE=CP (30,37 M€ en 2016), ce qui représentait 7,8 % des crédits du programme. Toutes les activités du programme ont été concernées. La réserve a été majorée de 1,23 M€ en AE et 2 M€ en CP, du fait du blocage des reports, puis de 20 M€ en CP, en avril 2017, dans le but de préserver les équilibres des finances publiques votés en LFI 2017.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 15 -->
 
 ### 1.2 La gestion des crédits
 
@@ -291,7 +278,6 @@ S’agissant du programme 163 – Jeunesse et vie associative, la réserve de pr
 Pour le programme 219- Sport, si les prévisions du DRICE 2017 se sont avérées proches de l’exécution constatée en fin d’année, la fongibilité a néanmoins été utilisée. Les opérations principales ont porté d’une part sur les crédits attribués pour l’investissement sportif des écoles et CREPS hors INSEP (4,84 M€ de consommation en CP pour 3,49 M€ prévus au DRICE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 2017) ; d’autre part sur les aides personnalisées aux sportifs de haut niveau, où les dotations initiales (9,42 M€ prévus en DRICE) se sont traduits par une consommation de 9,57 M€ en CP. Ces différentiels ont été financés par des mouvements de crédits en provenance de la brique « fonctionnement sport ».
 
@@ -300,7 +286,6 @@ Sur le programme 163 - Jeunesse et vie associative, plusieurs mouvements de fong
 Des mouvements ont enfin été réalisés depuis l’activité « Fonds de développement pour la vie associative » (1 M€) vers les activités « Aide au réseau information jeunesse » et « Politiques partenariales ». Ces mouvements étant récurrents il a été décidé de les pérenniser dans la construction du PLF 2017. D’autres mouvements ont enfin été réalisés à l’initiative des services déconcentrés depuis l’activité « Politiques partenariales locales » vers l’activité « Aide au réseau information jeunesse » (0,5 M€)
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 17 -->
 
 ###### 1.2.1.2 La réserve de précaution
 
@@ -337,7 +322,6 @@ S’agissant du programme 219 – Sport, le montant de la réserve initiale a é
 [^2]: 2 Office franco-allemand pour la jeunesse, Office franco-québécois pour la jeunesse et CONFEJES.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - en avril, un surgel intégral des reports LFI pour 0,1 M€ en AE et
 
@@ -360,7 +344,6 @@ Les crédits reportés ont été bloqués par les services du contrôleur budgé
 En second lieu, le fonds de concours « Investissement d’avenir : transition numérique de l’Etat et modernisation de l’action publique » a été abondé en gestion de 0,45 M€ (0,25 M€ en 2016). Parallèlement, un nouveau fonds de concours « Contributions aux missions d’observation et d’étude de l’INJEP » a été créé en cours de gestion pour permettre de recueillir les participations financières des organismes partenaires de l’INJEP. Il a été abondé en fin de gestion à hauteur de 7 312 € (0,06 M€ en 2016). Les CP ont été bloqués pour permettre le respect de la cible d’exécution.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 19 -->
 
 Enfin, conformément au décret du 11 août 2016 relatif à la rémunération des services rendus par l'INJEP, le programme a bénéficié de l’attribution des produits de la vente publications de l’INJEP, à hauteur de 1 024,20 €. Les CP correspondants ont été bloqués pour permettre le respect de la cible d’exécution.
 
@@ -379,7 +362,6 @@ Pour le programme 219 – Sport, 24,69 M€ en AE et 24,98 M€ en CP ont, au to
 [^3]: 3 Décret de transfert n° 2017-1222 du 1er août 2017.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Pour le programme 163 - Jeunesse et vie associative, différents mouvements sont venus modifier les crédits au cours de l’exercice. L’essentiel a affecté le financement de l’Agence du service civique (ASC).
 
@@ -398,7 +380,6 @@ Il n’a pas été possible d’engager ni de payer la majeure partie des dossie
 Aucune dépense inhabituelle n’a été effectuée en fin d’exercice et il n’y pas eu non plus d’anticipation sur des dépenses prévues en 2018, à l’exception d’une dotation en fonds propres à l'ENSM de 0,40 M€ pour des travaux d’isolation et d’accessibilité du site de Chamonix. Les charges à payer (service fait en 2017 sans que les factures n’aient pu être payées pour des raisons techniques) sont d’un montant total très limité (0,88 M€).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 21 -->
 
 Au final, 1,32 M€ en AE (dont 0,85 M€ d’AE réellement disponibles et donc éligibles à reports) et 1,98 M€ en CP restent non consommés en 2017, dont le report sera demandé.
 
@@ -415,7 +396,6 @@ S’agissant de la réserve parlementaire, 1,3 M€ en AE et en CP sont restés 
 [^4]: 4 Créé par l’article 39 de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, le compte d’engagement citoyen (CEC) s’inscrit dans le compte personnel d’activité (CPA) et vise à reconnaître et valoriser l’engagement à travers l’octroi d’heures de formation citoyenne ou professionnelle adossées au compte personnel de formation (CPF). Le programme 163 doit prendre en charge la mise en œuvre de ce dispositif s’agissant des bénévoles associatifs ainsi que des volontaires en service civique et de certains réservistes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Aucune dépense inhabituelle n’a été effectuée sur le programme en fin d’exercice, ni aucune dépense « normale » différée. Le montant des charges à payer au 31 décembre 2017 est de 0,32 M€ (contre 0,37 M€ en 2016 et 0,50 M€ en 2015).
 
@@ -450,7 +430,6 @@ Le fait marquant reste, pour ce qui est du programme 163, la montée en charge d
 L’exécution 2017 du programme 163 – Jeunesse et vie associative est supérieure de 25 % à celle de 2016. Cette progression s’explique pour l’essentiel par le montant de la subvention pour charges de service public versée à l’ASC. On observe aussi une forte diminution des dépenses imputées sur l’activité FEJ qui s’explique, quant à elle, par le versement à l’ANRU en toute fin d’exercice, de crédits (10 M€ en AE et CP) obtenus en LFR et destinés à abonder l’action « Projets innovants en faveur de la jeunesse » du PIA. Une nouvelle opération de moindre ampleur et également non reconductible, a été exécutée en 2017 visant à subventionner la Fondation « La France s’engage ». Sans ces dépenses spécifiques, l’écart avec l’exécution 2016 est en baisse de 3 % en AE et 4 % en CP.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 23 -->
 
 Concernant le programme 219 - Sport, le taux d’exécution a augmenté en AE entre 2016 et 2017 (de 98,79 % à 99,45 %) et est quasiment identique en CP (de 99,27 % à 99,19 %).
 
@@ -484,7 +463,6 @@ S’agissant du programme 163 – Jeunesse et vie associative, l’exécution fi
 La LPFP 2014-2017 prévoyait pour l’exercice 2017 un montant de 325,1 M€ (corrigé des transferts) pour le programme 163. Le montant des crédits exécutés est de 540,6 M€. L’exécution 2017 (hors réserve parlementaire) a en effet été marquée par deux évolutions non anticipées en LPFP : d’une part la montée en charge plus forte que prévue du service (125 000 jeunes auront été accueillis en service civique en 2017) ; d’autre part, les décisions prises par le comité interministériel du 6 mars 2015 consacrée à l’égalité et la citoyenneté (CIEC) qui ont impliqué me recours à des moyens supplémentaires afin de soutenir le mouvement associatif à hauteur de 10 M€ pour 2017. Le tableau ci-dessous décrit les mouvements intervenus entre la LPFP retraitée pour 2017 et la LFI 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Tableau n° 5 : Programme 163 – Mouvements intervenus entre la
 
@@ -514,7 +492,6 @@ Par la suite, plusieurs évolutions ont affecté le montant du PLF 2017 :
 - l’ouverture de crédits de 36,10 M€ pour financer pour la première fois la compensation auprès de l’ACOSS des exonérations de charges sociales accordées au titre de la rémunération des juges et arbitres sportifs (cette mesure est traitée comme une mesure de périmètre dans le cadre du PLF 2017) ;
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 25 -->
 
 - des amendements d’ouverture et d’annulation de crédits votés par le
 
@@ -539,7 +516,6 @@ Concernant le programme 219 - Sport, la demande de reports sur l’exercice 2018
 Les charges à payer 2017 sont estimées à 0,88 M€ dont 0,74 M€ pour le BOP centrale correspondant à des soldes de marchés d’études et de prestation intellectuelle par nature pluriannuels qui n’ont pu faire l’objet de paiement fin 2017.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 1.4.1.2 Les restes à payer et les AE non engagées (AENE)
 
@@ -571,7 +547,6 @@ S’agissant du programme 163 – Jeunesse et vie associative, le montant des re
 Quant au programme 219 – Sport, le montant initial d’AENE était de 0,04 M€. Toutefois, après retraitement des AENE relatives à des opérations clôturées suite à la décentralisation des CREPS, le montant est désormais de 2 626 € d’AENE « vivantes » et dont il est demandé le report.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 27 -->
 
 #### 1.4.2 Les facteurs de risques
 
@@ -596,7 +571,6 @@ En 2017, trois avenants sont intervenus :
 - un avenant n° 16 visant à déterminer les modalités de financement des dégradations non évoquées dans le contrat et à régulariser les remises en état effectuées à ce titre depuis 2012 – cette régularisation s’est traduite par une facture de 0,04 M€ à la charge de l’Etat ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - un avenant n°18 relatif à la maintenance des logements de fonction.
 
@@ -613,7 +587,6 @@ Enfin, il avait été annoncé en 2015 qu’une étude de parangonnage sur les p
 Cette opération devait initialement être réalisée en 2016. Il avait ensuite été décidé que cette analyse comparative des différents coûts des prestations de service engloberait l’ensemble des autres services (entretien et maintenance, gardiennage, gestion des espaces verts, gestion des déchets). Cependant, à fin 2017, cette étude n’avait toujours pas été engagée.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 29 -->
 
 Le responsable de programme a indiqué que l’étude a été engagée au cours du second semestre 2017 et qu’elle sera livrée en totalité au cours du premier trimestre 2018. La Cour considère donc que sa recommandation a été prise en compte. Elle appelle le responsable de programme à en tirer les conséquences, une fois que les conclusions de l’étude auront été rendues.
 
@@ -628,7 +601,6 @@ En 2016, les crédits prévus permettaient d’assurer la rémunération de 80 0
 En 2017, alors que la subvention initiale s’élevait à 390 M€, l’agence estimait que l’atteinte des objectifs nécessiterait 136 M€ de plus. Comme les autres années, des crédits complémentaires ont été alloués en cours d’exercice mais leur montant définitif s’est finalement établi à 93 M€ (y compris le dégel de la réserve de précaution au titre de l’ASC) car le nombre de jeunes en service civique en 2017 a atteint 126 000, contre 150 000 théoriquement prévus.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Dans son insertion au RPA 2018 « Le service civique : une montée en charge réussie, un dispositif mal financé aux effets mal connus », la Cour a notamment souligné que, depuis la montée en puissance du service civique, sa programmation budgétaire manque donc de réalisme. Les crédits votés en LFI sont délibérément sous-estimés par rapport aux besoins pour remplir les objectifs en effectifs, l’État s’engageant à inscrire des ressources complémentaires au fur et à mesure de l’atteinte de la cible, par budget rectificatif. Or ces crédits supplémentaires se révèlent systématiquement trop importants en fin d’année, ce qui nécessitent des annulations en fin d’exercice. Cette gestion soulève finalement la question de la sincérité du budget.
 
@@ -647,7 +619,6 @@ Recommandation n° 2 : Assurer la sincérité de la prévision budgétaire du fi
 La loi de financement de la sécurité sociale pour 2014 a simplifié le dispositif applicable à l’engagement du service civique, l’ensemble des cotisations étant désormais versé aux URSSAF par l’agence de services des paiements (ASP) et financé par la subvention pour charges de service public de l’Agence du service civique (ASC). Jusqu’en 2013, l’Etat acquittait une contribution supplémentaire au titre de l’assurance vieillesse, de sorte que l’ensemble des trimestres de service civique effectuées puissent être validés.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 31 -->
 
 S’agissant de l’ancien régime du volontariat associatif (loi du 23 mai 2006 - période 2007-2010), la Cour avait relevé l’existence d’un trop versé par l’Etat, confirmé par l’Agence centrale des organismes de sécurité sociale (ACOSS). Comme l’avait recommandé la Cour, des démarches ont été entreprises par le responsable de programme vis-à-vis de l’ACOSS. La situation établie par l’ACOSS faisait apparaître à fin 2016 un solde en faveur du programme 163 de 0,20 M€, ce montant devait être régularisé au cours de l’exercice 2017. Sur ce point, la recommandation avait été considérée comme mise en œuvre en 2016.
 
@@ -662,7 +633,6 @@ Le dispositif de retraite des sportifs de haut niveau est entré en vigueur en j
 Lors de l’entrée en vigueur du dispositif, le coût prévisionnel avait été calculé entre 6,4 M€ et 9 M€. Cette évaluation a donné lieu à un premier versement à l’ACOSS de 5,73 M€, ce qui s’est révélé par la suite « largement surestimé », selon le responsable du programme. Aucun versement complémentaire n’a donc été effectué jusqu’à l’apurement de cette créance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Pour 2017, il a été relevé que la consommation était estimée à 0,8 M€. Toutefois, à l’occasion du compte rendu de gestion de septembre 2017, le contrôleur budgétaire ministériel a observé que les données actualisées transmises par la CNAV estimaient à 1,87 M€ le coût effectif pour 2017.
 
@@ -681,7 +651,6 @@ Le coût de ces mesures n’est donc pas été évalué de façon suffisamment p
 L’Etat concédant verse au Consortium du Stade de France (CSDF) une indemnité pour absence de club résident (IACR) diminuée de la redevance versé par le concessionnaire, dont les modalités de calcul sont prévues par le contrat de concession signé en avril 1995. En application de ce contrat, 114 M€ ont été versés sur la période 1998 à 2012 au CSDF, en montant net. Compte tenu de l’importance de ces versements, l’Etat a décidé de revoir les modalités du contrat et, à compter de 2013, de ne plus inscrire de crédits destinés au versement de l’IACR.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 33 -->
 
 En septembre 2013 un avenant n° 4 au contrat de concession a été conclu entre l’Etat et le Consortium Stade de France au terme duquel le versement de l’indemnité compensatrice au concessionnaire était supprimé pour la période 2013-2016 et au-delà de cette période, tant qu’il existera entre le concessionnaire et la fédération française de football (FFF) d’une part et la fédération française de rugby (FFR) d’autre part une convention d’utilisation. Cet avenant a permis de mettre fin aux charges financières pesant sur l’Etat du fait de l’IACR jusqu’en 2016, ce qui conduit à une économie de l’ordre de 16 M€ par an soit 48 M€ sur la période 2014-2016.
 
@@ -698,7 +667,6 @@ En tout état de cause, cette prolongation d’un an de l’accord avec la FFR n
 [^5]: 5 Mission d’appui relative à l’analyse du projet de grand stade de la Fédération française de rugby, janvier 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Recommandation n° 3 : Parvenir à une solution permettant à l’Etat d’être exonéré de façon pérenne du paiement de l’indemnité pour absence de club résident (IACR) au Consortium du Stade de France.
 
@@ -715,7 +683,6 @@ Ces dépenses6 sont peu élevées : elles représentent 20,3 M€ en 2017, soit 
 [^6]: 6 Les dépenses examinées ici correspondent à une partie des dépenses de fonctionnement du titre 3 : celles qui relèvent de la catégorie 31 « dépenses de fonctionnement autres que celles de personnel ». Ne sont pas abordées les subventions pour charges de service public (catégorie 32), c’est-à-dire les subventions versées aux opérateurs (cf.infra).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 35 -->
 
 <!-- tableau id=p035-t194 pages=35 -->
 - **Titre** : Tableau n° 8 : Evolution des dépenses de fonctionnement (en M€)
@@ -740,7 +707,6 @@ Les dépenses d’intervention représentent 271 M€ en 2017 dont 91,6 M€ pou
 [^7]: 7 Les dépenses de fonctionnement courant (fonctionnement des services) de la DJEPVA sont portées par le programme 124. Les dépenses de fonctionnement (catégorie 31) portées par le programme 163 ne concernent que 1 % de l’exécution 2017.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 2016, elles marquent une certaine stabilité par rapport à l’exécution 2016 pour la mission et au niveau de chacun des programmes.
 
@@ -770,7 +736,6 @@ Les dépenses dites discrétionnaires représentent la majeure partie des dépen
 [^8]: 8 73,8 M€ en 2017, dans le cadre de conventions conclues avec les fédérations sportives agréées : 76 fédérations unisport (dont 31 olympiques et 45 non olympiques) et 25 fédérations multisports (dont 2 paralympiques). Ces conventions sont conclues dans un cadre pluriannuel (2014-2017).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 37 -->
 
 Au titre des dépenses « de guichet », on compte :
 
@@ -791,7 +756,6 @@ Le programme 163 ne réalise pas de dépenses « de guichet ». Néanmoins, une 
 [^9]: 9 L'article 85 de la loi de financement de la sécurité sociale pour 2012 permet la prise en compte de périodes pendant lesquelles des personnes ont été inscrites sur la liste annuelle des sportifs de haut niveau établie par arrêté du ministre chargé des sports, pour l'ouverture du droit à pension dans le cadre du régime général, sous certaines conditions d'âge, de ressources et de nombre total de trimestres. 10 Estimation du coût de la compensation à l’ACOSS fondé pour une hypothèse de 2 000 sportifs validant en moyenne trois trimestres de cotisation.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Pour le reste, les dépenses d’intervention du programme 163 concernent pour l’essentiel les subventions directes (soutien à la structuration du projet associatif ou autres subventions dans le cadre de partenariats). Par rapport à l’année précédente, des économies ont été réalisées pour tenir compte de la baisse des crédits intervenue lors de la construction du PLF (- 2,2 M€ au total). Ces économies ont été répercutées pour l’essentiel sur le développement de la vie associative JEP avec une baisse des dépenses sur les postes « soutien aux associations nationales agréées JEP » (- 1 M€) et « politiques partenariales locales » (- 0,9 M€).
 
@@ -804,7 +768,6 @@ Au titre du programme 2019 – Sport, après la décentralisation du patrimoine 
 L’analyse de l’exécution des dépenses d’investissement en 2016 confirme la tendance d’une baisse des crédits dédiés à ces opérations. Pour le programme 219 - Sport, ces dépenses se sont élevées à 8,85 M€ en CP (6,32 M€ en 2016) et 6,62 M€ en AE (en 2016, l’exécution avait conduit à une consommation négative liée à un rétablissement de crédit). Ainsi, l’exécution traduit une sur consommation des CP à hauteur de 7,5 % et de 40,3 % s’agissant des AE.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 39 -->
 
 <!-- tableau id=p039-t194 pages=39 -->
 - **Titre** : Tableau n° 10 : Dépenses d’investissement (en M€)
@@ -833,7 +796,6 @@ Alors que vingt-trois opérateurs étaient rattachés au programme 219 – Sport
 [^11]: 11 L’Institut national du sport, de l’expertise et de la performance (INSEP), l’Ecole nationale des sports de montagne (ENSM), l’Ecole nationale de voile et des sports
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 S’agissant du programme 163 – Jeunesse et vie associative, en vertu du décret n° 2015-1771 du 24 décembre 2015 portant transformation de l’INJEP en service à compétence national (SCN), ce dernier a été dissous en tant qu’établissement public administratif à compter du 31 décembre 2015. Les biens, droits et obligations de cet établissement, y compris à l’égard de son personnel, pour ce qui relève des missions d’observation et d’évaluation, de valorisation et de diffusion ainsi que des missions de documentation et de centre de ressources de cet établissement, ont été transférés à l’Etat. Les biens, droits et obligations résultant de ses autres activités (Agence Erasmus+ Jeunesse et Sport) ont été transférés au GIP Agence du service civique (ASC). Ce GIP demeure donc désormais l’unique opérateur relevant du programme 163. Il relève de modalités particulières de contrôle exercées par le commissaire du gouvernement et le service du contrôle général économique et financier (CGEFi).
 
@@ -859,7 +821,6 @@ Cette évolution s’explique par une augmentation de la subvention versée à p
 nautiques (ENVSN), le Centre national pour le développement du sport (CNDS), le Musée national du sport (MNS) et l’Institut français du cheval et de l’équitation (IFCE), établissement du programme 154 de la mission Agriculture, pêche, alimentation, forêt et affaires rurales sous double tutelle avec le ministère chargé de l’agriculture.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 41 -->
 
 progresser de 33,44 % par rapport à 2016 (après avoir progressé de 87,6 % en 2016 et de 28,4 % en 2015). Le financement du dispositif du service civique par le programme 163 atteint désormais 441,88 M€ en exécution 2017 (contre 326,30 M€ en 2016 et 173,9 M€ en 2015).
 
@@ -884,7 +845,6 @@ Conformément à l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de 
 [^12]: 12 Cf. art. 1 609 novovicies et tricies du CGI.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### 2.5.2 La mise en réserve appliquée aux subventions
 
@@ -905,7 +865,6 @@ Le rapport annexé à la LPFP pour 2012-2015 a fixé, pour les opérateurs de l�
 S’agissant du programme 163 - Jeunesse et vie associative, le service civique constitue un projet majeur en faveur de l’engagement des jeunes dont la montée en puissance est une priorité. En 2017, plus de 126 000 jeunes (estimation au 31 décembre 2017) étaient en service civique, soit plus de 20 fois le nombre de jeunes dans le dispositif en 2010. Dans ce contexte de forte progression, la subvention pour charges de service public attribuée par l’État à l’Agence du service civique a bien évidemment progressé de 22,7 M€ en 2010 à 441,9 M€ en 2017 (contre 326,3 M€ en 2016, et 173,9 M€ en 2015).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 43 -->
 
 La plupart des postes de dépenses ont été réévaluées proportionnellement à cette évolution. En outre, les dépenses liées aux systèmes d’information ont fortement progressé (de 0,4 M€ en 2016 à 1,9 M€ en 2017) pour permettre la mise en place du schéma directeur des systèmes d’information de l’agence, adopté fin 2016.
 
@@ -935,7 +894,6 @@ Pour le CNDS, on note une hausse de 4,17 % des taxes affectées à 270 M€ en 2
 Le responsable du programme 219 a souligné que le modèle économique des établissements qui lui sont rattachés se traduit par des dépenses de fonctionnement (hors masse salariale) très majoritairement couvertes par des recettes propres liées à leur activité (accompagnement des sportifs de haut niveau et des stagiaires de la formation professionnelle, accueil de stages organisés par le mouvement associatif.). L’accroissement de l’activité génère de la recette et de la dépense.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### 2.5.3.2 L’évolution du plafond des emplois des opérateurs
 
@@ -963,7 +921,6 @@ Pour le programme 163 - Jeunesse et vie associative, les effectifs sous plafond 
 [^13]: 13 Par exemple, l’ENSM avait prévu de recruter 5 contrats aidés, 2 contrats d’apprentissage et 3 agents en service civique.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 45 -->
 
 Les effectifs hors plafond de l’Agence du service civique sont fixés à 30 ETPT pour 2017. Ils sont stables en volume comme dans leur structure par rapport à 2016. Ils correspondent à 3 ETPT rattachés aux activités de service civique (contrats aidés), et 27 ETPT rattachés aux activités de l’agence Erasmus + Jeunesse & Sport.
 
@@ -980,7 +937,6 @@ L’Agence du service civique (ASC) a présenté, dès 2016, son budget sous ce 
 L’importance des dépenses fiscales de la mission Sport, jeunesse et vie associative et leur disproportion par rapport au budget global de celle-ci ont été régulièrement relevées dans les précédentes notes d’exécution budgétaire de la Cour.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t194 pages=46 -->
 - **Titre** : Tableau n° 14 : Evolution des dépenses fiscales
@@ -1013,7 +969,6 @@ Quant au programme 163 – Jeunesse et vie associative, il concentre l’essenti
 - la « réduction d’import au titre des dons » pour l’impôt de solidarité sur la fortune, estimée à 152 M€ pour 2017 ;
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 47 -->
 
 - la « réduction d’impôt au titre des dons faits par les entreprises à des œuvres ou organismes d’intérêt général », estimée à 680 M€ pour 2017.
 
@@ -1030,7 +985,6 @@ Depuis l’exercice 2012, la Cour a recommandé de procéder à un suivi et à u
 Les responsables de programme ont indiqué que, conformément à l’article 18 de la LPFP pour 2012-2017, la direction de la législation fiscale avait organisé en 2013 et en 2014, dans le cadre de la préparation des projets de loi de finances 2014 et 2015, des conférences fiscales avec les services ministériels ayant pour objet la revue des dépenses fiscales sur la base d’évaluations produites par les corps de contrôle, le comité d’évaluation des dépenses fiscales et des niches sociales ou les services ministériels. La DLF n’a pas jugé nécessaire de reconduire ce dispositif de conférence fiscale en 2015 ni en 201614.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Seule l’« Exonération des retenues à la source prévues aux c et b du I de l’article 182 B du CGI et à l’article 119 bis du CGI à raison des bénéfices réalisés en France et des revenus de source française versés ou perçus par des organismes chargés de l’organisation en France d’une compétition sportive internationale et de leurs filiales, directement liés à l’organisation de la compétition sportive internationale », a fait l’objet d’une évaluation en 2017, selon le responsable de programme, en grande partie grâce à une contribution de la Cour.
 
@@ -1047,7 +1001,6 @@ Hormis ces différents travaux d’ordre général et cette étude particulière
 [^14]: 14 La direction de la législation fiscale a précisé que « les évaluations transmises lors du cycle 2014 des conférences fiscales à la DLF, à la demande de celle-ci, par les responsables de la mission Sport, jeunesse et vie associative se sont révélées très lacunaires et aucune proposition de suppression ou de recentrage du dispositif fiscal n’a été proposée par ces derniers ».
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 49 -->
 
 En l’état, le Parlement ne dispose donc pas d’éléments objectifs pour juger du caractère optimal de ces différents avantages fiscaux. La Cour ne peut que réitérer sa recommandation. Elle souligne en outre qu’il est du ressort du responsable de programme de mener cette évaluation sur l’ensemble des dépenses fiscales qui lui sont rattachées.
 
@@ -1066,7 +1019,6 @@ Le programme 219 n’a pas bénéficié de rétablissements de crédits en 2017.
 S’agissant du fonds de concours versé par le centre national pour le développement du sport (CNDS) à l’État pour le financement d’une partie des conventions d’objectifs signées par le ministère, cette pratique, dénoncée par la Cour depuis l’exercice 2011, est restée en vigueur en 2017. Son montant, inchangé depuis 2012, s’est élevé en 2016 à 19,5 M€, puis à 21,1 M€ en 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Ce mécanisme est critiquable dans la mesure où il déroge au principe général de non affectation des recettes aux dépenses en substituant à une subvention pour charges de service public et à des dépenses d’intervention des impôts et taxes affectés, le CNDS étant en effet financé par des recettes fiscales affectées par la loi de finances15. Le fonds de concours versé par le CNDS a donc permis à l’Etat de réaffecter au programme 219 – Sport une quote-part de ces recettes sans la reverser au budget général, ce qui a nui à la lisibilité du programme 219 – Sport.
 
@@ -1087,7 +1039,6 @@ Depuis 2016, le programme 163 dispose d’une procédure d’attribution de prod
 [^15]: 15 Cf. développement supra sur le financement des opérateurs.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 51 -->
 
 ###### Le Fonds d’expérimentation pour la jeunesse (FEJ)
 
@@ -1106,7 +1057,6 @@ Le FEJ est actuellement déposé à la Caisse des dépôts et consignations qui 
 Le responsable de programme a privilégié la stabilité du dispositif de performance nécessaire à une évaluation pluriannuelle des politiques menées qui permet, selon lui, une utilisation effective des indicateurs dans le pilotage des services déconcentrés, des établissements et des fédérations sportives via les BOP régionaux, les contrats de performance et les conventions pluriannuelles d’objectifs.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Conformément à la préconisation de la Cour des comptes, le nombre d’objectifs du programme a été réduit de 6 (PAP 2013) à 5 (PAP 2014 à PAP 2017). Les cinq objectifs du programme sport sont maintenus à l’identique par rapport au PAP 2016.
 
@@ -1123,7 +1073,6 @@ L’indicateur 1.3 relatif à la part des jeunes ayant moins d’opportunité (J
 Enfin les sous-indicateurs de l’indicateur 3.1 relatif aux contrôles des accueils collectifs de mineurs ont été modifiés de manière à ne plus distinguer, parmi les accueils sans hébergement, le contrôle des accueils périscolaires et hors périscolaires, en cohérence avec l’actualisation de l’objectif. Le troisième sous-indicateur a été supprimé et l’intitulé du deuxième modifié.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 53 -->
 
 Au titre des « indicateurs les plus représentatifs de la mission », l’indicateur relatif à la part des jeunes engagés dans le service civique et peu ou pas diplômés est mise en exergue, en cohérence avec les orientations stratégiques en faveur de la Jeunesse, ainsi qu’avec l’axe stratégique transversal visant à renforcer les politiques partenariales.
 
@@ -1138,7 +1087,6 @@ Enfin, s’agissant des opérateurs, les moyens octroyés sont ajustés au vu de
 Pour le programme 163 – Jeunesse et vie associative, le choix des indicateurs reflète les priorités politiques du ministère. Les indicateurs ont vocation à mesurer des résultats et non des moyens, associés aux objectifs fixés ; cette mesure permet en théorie d’orienter les politiques conduites, selon le responsable de programme. Cependant, les moyens budgétaires alloués ne sont pas directement liés aux indicateurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### 3.2.3 La mesure de la performance des opérateurs
 
@@ -1157,7 +1105,6 @@ Chaque année, dans le cadre de rendez-vous stratégiques ou de réunions avec l
 Recommandation n° 1 : Mettre fin au recours au CNDS par la voie du fonds de concours ou à défaut le réduire à due concurrence de la réduction des subventions de l’État aux fédérations sportives (recommandation réitérée).
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 55 -->
 
 Cette recommandation a été formulée chaque année par la Cour dans le cadre de la note d’exécution budgétaire depuis l’exercice 2011.
 
@@ -1178,7 +1125,6 @@ Les responsables de programme ont mentionné quelques travaux d’ordre généra
 Cependant aucun de ces différents travaux n’a conduit à modifier ou faire évoluer les dépenses fiscales rattachées à la mission. Cette recommandation n’est donc pas mise en œuvre.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Recommandation n° 3 : Stabiliser l’exécution du PPP pour l’INSEP en menant à terme le projet d’avenant donnant plus de souplesse à la relation contractuelle ; réaliser l’étude sur les prestations, prévue depuis 2015.
 
@@ -1197,7 +1143,6 @@ Cette recommandation est donc mise en œuvre.
 ###### Recommandation n° 4 : Améliorer la prévision budgétaire du financement du service civique en lien avec le suivi réalisé de l’atteinte des objectifs.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SPORT, JEUNESSE ET VIE ASSOCIATIVE 57 -->
 
 Cette recommandation a été formulée pour la première fois au titre de l’exercice 2016.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Administration générale et territoriale de l'État
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -155,7 +152,6 @@ Le ministère a également contribué au financement public de la vie démocrati
 - La mise en œuvre des mesures de prévention de la délinquance et de la radicalisation retenues dans les plans de lutte contre la radicalisation et le terrorisme, tout en veillant à respecter les orientations prioritaires de la stratégie nationale de prévention de la délinquance 2013-2017.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 BILAN DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 9 -->
 
 Cela s’est traduit par :
 
@@ -190,7 +186,6 @@ Cela s’est traduit par :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2017 -->
 
 ### OBJECTIF MAB.3 (P216.1) : Optimiser la fonction juridique du ministère
 
@@ -206,7 +201,6 @@ Cela s’est traduit par :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -247,7 +241,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -299,7 +292,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -359,10 +351,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2017 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 15 -->
 
 ## ANALYSE DES COÛTS
 
@@ -385,7 +375,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 En sa qualité de programme soutien, le programme 216 « Conduite et pilotage des politiques de l’intérieur » concourt à l’activité des autres programmes relevant du ministère de l’intérieur et du ministère des outre-mer.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLR 2017 -->
 
 Les déversements de crédits s’effectuent majoritairement au profit de la mission « Sécurités »pour 559 M€, essentiellement au bénéfice des programmes 176 « Police nationale » et 207 « Sécurité et éducation routières ». Les déversements restants concernent les missions « Immigration, asile et intégration » pour 37,7 M€, « Outre-mer »pour 38,8 M€ et « Relations avec les collectivités territoriales » pour 10,8 M€.
 
@@ -402,7 +391,6 @@ Par ailleurs, les actions 01 à 04 du programme 307 reçoivent des déversements
 Le montant total des dépenses complètes de la mission « Administration générale et territoriale de l’État », après déversements, s’établit à 2 518 M€ pour 2017. Ces différents déversements, qu’ils soient internes ou externes, entrants ou sortants, créent un différentiel sur chaque action du programme entre coûts directs et coûts complets.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 17 -->
 
 ### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -423,7 +411,6 @@ L’essentiel de l’activité du programme 216, programme support du ministère
 - mission « Outre-mer » : programmes 123 « Conditions de vie outre-mer » et 138 « Emploi outre-mer » relevant du ministère des outre-mer ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLR 2017 -->
 
 - mission « Immigration, asile et intégration » : programmes 104 « Intégration et accès à la nationalité française » et 303 « Immigration et asile » ;
 
@@ -476,7 +463,6 @@ Par ailleurs, le programme 216 est à l’origine de deux déversements correspo
 - Une affectation de crédits afférents à la direction générale des collectivités locales, vers le programme 122 « Concours spécifiques et administration ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Administration générale et territoriale de l'État ANALYSE DES COÛTS Mission 19 -->
 
 ### Programme 307 « Administration territoriale »
 
@@ -528,7 +514,6 @@ Au sein du programme 307, les crédits inscrits à l’action 05 « Animation et
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration générale et territoriale de l'État Mission ANALYSE DES COÛTS PLR 2017 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -575,7 +560,6 @@ Pour le programme 307, les facteurs expliquant la différence de 9,7 M€ entre 
 - des dotations aux amortissements et aux provisions pour un montant de 19 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 307 -->
 
 # Administration territoriale
 
@@ -592,7 +576,6 @@ Pour le programme 307, les facteurs expliquant la différence de 9,7 M€ entre 
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 307 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -617,7 +600,6 @@ En matière de sécurité nationale : les objectifs sont globalement atteints ex
 - Le taux d’élaboration des plans communaux de sauvegarde pour les communes soumises à obligation légale de 79 %, en hausse de trois points par rapport à 2016, témoigne d’une forte mobilisation des services ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Administration territoriale Programme n° 307 23 -->
 
 - Le taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à des plans particuliers d’intervention (PPI) se stabilise autour de 80 % sans atteindre la cible. Le taux de préfectures ayant réalisé au moins 4 exercices dans l’année s’est amélioré et dépasse la cible des 80 %.
 
@@ -654,7 +636,6 @@ Enfin, en matière d’actions de modernisation et de qualité, l’indicateur m
 ### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées Qualipref numérique 2.0
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -707,7 +688,6 @@ Cet indicateur est renseigné annuellement.
 Le résultat de l’indicateur correspond à la moyenne pondérée des valeurs départementales.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 25 -->
 
 ### INDICATEUR 1.3 mission Niveau de préparation aux crises
 
@@ -757,7 +737,6 @@ Les résultats peuvent fluctuer en raison des réorganisations en commune nouvel
 Indicateur 1.2 : Taux d’établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité En matière de prévention des risques et de panique dans les établissements recevant du public, 86,6 % des établissements soumis à l’obligation de contrôle ont été visités par la commission de sécurité en 2017. Ce résultat se dégrade par rapport à 2016 (90,6 %) et est en deçà de la cible de 96 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 La non-atteinte de la cible peut, en partie, s’expliquer par des problèmes de quorum, qui nécessitent de reporter à l’année N+1 la visite de certains établissements. Par ailleurs, les résultats dégradés de certaines préfectures ont une réelle incidence sur la moyenne nationale (14 % des préfectures affichent un écart de plus de 25 points par rapport à la cible) et appellent à un travail d’appui renforcé de la part des services du ministère de l’intérieur.
 
@@ -798,7 +777,6 @@ A compter de 2017, l’indicateur mesure la capacité des préfectures et égale
 Le résultat de l’indicateur est la moyenne des résultats départementaux. Il est exprimé en nombre de fraudes détectées pour 1 000 dossiers traités.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 27 -->
 
 ### INDICATEUR 2.2 mission Délais moyens de délivrance des titres
 
@@ -842,7 +820,6 @@ Cette amélioration concerne l’ensemble des titres :
 - le doublement du nombre de communes raccordées à COMEDEC pour la transmission des données d’état civil dans le cadre des demandes de passeports et, depuis 2017, des CNI.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 - S’agissant des titres associés au véhicule et à la conduite, le déploiement des CERT chargés des certificats d’immatriculation des véhicules (CIV) et des permis de conduire est intervenu à partir du 6 novembre 2017, de sorte que l’amélioration, quoique avérée, est moins notable que pour les CNI et les passeports. Pour autant, les premiers résultats obtenus du fait de la spécialisation des équipes dans les CERT et du déploiement d’une application (SELFIM) permettant d’ores et déjà la détection automatique de 9 modes opératoires frauduleux pour le CIV, laissent présager une progression plus importante encore de la détection en 2018.
 
@@ -884,7 +861,6 @@ Seuls les actes contrôlés sur le fond et sur la forme sont pris en compte.
 Le résultat national de cet indicateur est la moyenne pondérée des résultats départementaux.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 29 -->
 
 ### INDICATEUR 3.2 Taux d'actes transmis via le système d'information @CTES
 
@@ -931,7 +907,6 @@ Comme l’année passée, les écarts à la cible sont justifiés par les élém
 La tendance est plutôt à la stabilisation du résultat de cet indicateur, autour de 57 %, même s’il est constaté une très légère dégradation en 2017 (de 1 point) par rapport au résultat constaté en 2016.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Cette très légère dégradation de l’indicateur entre 2016 et 2017 peut être expliquée par la baisse du nombre d’actes budgétaires reçus (-5 % entre 2016 et 2017) et par la diminution du nombre d’actes contrôlés (-5,3 % entre 2016 et 2017).
 
@@ -974,7 +949,6 @@ Mode de calcul : cet indicateur mesure le pourcentage de préfectures labellisé
 En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en découle, le référentiel qualité est devenu obsolète en 2017 et a été révisé. Un indicateur corrigé incluant une nouvelle cible sera proposé à l'horizon du PAP 2019. Il correspondra au taux de préfectures labellisées sur le nouveau référentiel.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1025,7 +999,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1068,7 +1041,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 33 -->
 
 <!-- tableau id=p033-t237 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1099,7 +1071,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 (*) y.c. FDC et ADP
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1112,7 +1083,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1158,7 +1128,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p036-t138 pages=36 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -1216,7 +1185,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 37 -->
 
 <!-- tableau id=p037-t150 pages=37 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1235,7 +1203,6 @@ En raison du déploiement de PPNG et de la nouvelle relation à l'usager qui en 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1290,7 +1257,6 @@ Par rapport projet de loi de finances (PLF), la loi de finances (LFI) 2017 a inc
 Ces amendements sont relatifs aux frais de fonctionnement associés aux emplois concernés par ces plans ou transferts.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 39 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1345,7 +1311,6 @@ Les ressources du programme ont été minorées des montants suivants :
 - -34 € en AE et en CP par décret du 31 janvier 2018 portant annulation de crédits.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1402,7 +1367,6 @@ Sont restés sans emploi :
 - 217 608 € en AE et 2 534 043 € en CP de fonds de concours et attributions de produit divers (cession de biens mobiliers, participation des autres ministères aux travaux d’équipement, rémunération des prestations fournies par l’administration territoriale…).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 41 -->
 
 <!-- tableau id=p041-t150 pages=41 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1448,7 +1412,6 @@ Le plafond d'emplois LFI 2017 intègre un solde net de transferts de -18 ETPT co
 - transfert entrant du programme 216 « Conduite et pilotage des politiques de l’intérieur » de 14 emplois du Pôle interrégional d’appui au contrôle de légalité ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - transfert entrant du programme 333 « Moyens mutualisés des administrations déconcentrées » de 13 emplois par correction du transfert des services interministériels départementaux des systèmes d’information et de communication intervenu au 1er janvier 2016 ;
 
@@ -1495,7 +1458,6 @@ Le programme a réalisé, de date à date et à périmètre constant, un schéma
 Les flux d’entrée et de sortie sont retraités des flux de contractuels infra-annuels et des flux de changements de quotités de temps de travail.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 43 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1544,7 +1506,6 @@ L’action 5 comprend les personnels affectés en administration centrale et don
 - le comité supérieur de l’appui territorial et de l’évaluation (CSATE).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -1579,7 +1540,6 @@ La consommation de crédits sur la catégorie 23 (prestations sociales et alloca
 Le programme a versé 3,94 M€ de prestations chômage pour une prévision de 4,7 M€ (PAP 2017). La dépense ARE reste relativement stable (4,05 M€ consommés en 2016) dans un contexte marqué à la fois par un recours plus important aux CDD (PPNG, crise migratoire) et un environnement économique plus favorable.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 45 -->
 
 <!-- tableau id=p045-t141 pages=45 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1645,7 +1605,6 @@ Le GVT positif a représenté une progression de la masse salariale de 12,09 M�
 Dans la catégorie « Rebasage de dépenses au profil atypique - hors GIPA », la ligne « Autres » (4,14 M€) correspond à la rémunération des délégués du préfet (décret de transfert depuis le programme 147).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Dans la catégorie « Autres variations de dépenses de personnel », la ligne « Autres » (-2,35 M€) comprend :
 
@@ -1689,7 +1648,6 @@ Pour les personnels administratifs représentant la très grande majorité des e
 Dans le cadre du complément indemnitaire annuel (CIA), un versement exceptionnel a été effectué pour les personnels administratifs et techniques d’un montant de 3,4 M€ HCAS.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1733,7 +1691,6 @@ Le financement du projet COMEDEC a été assuré intégralement par l'ANTS sans 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -1767,7 +1724,6 @@ La progression du total des dépenses est justifiée principalement par l’int�
 COMEDEC génère au profit de l’ANTS des ressources propres. Du fait des obligations de dématérialisation des actes d’état civil fixées par la la loi n° 2016-1547 de modernisation de la Justice du 21 e siècle et de l’obligation faite aux communes disposant ou ayant disposé d’une maternité sur leur territoire de se raccorder au plus tard le 1 er novembre 2018, on constate une progression significative du taux d’utilisation et de raccordement à COMEDEC des collectivités et des notaires (4 570 études sur environ 5 000 études utilisent COMEDEC). Ainsi, plus de 1 200 000 vérifications d’état civil ont été réalisées en 2017 sur les demandes de titres. Si l'utilisation de la plate-forme d'échange est gratuite pour les communes, en revanche chaque consultation par les notaires est payante. À raison de 2,50 € la consultation, COMEDEC génère une ressource propre de 2,3 M€ en 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 49 -->
 
 <!-- tableau id=p049-t165 pages=49 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -1786,7 +1742,6 @@ Les ressources de l’opérateur sont exclusivement constituées de taxes affect
 Restent à ce jour 3,5 M€ à solder au titre de la production de 2016 ainsi que la redevance correspondant à la production de fin 2017 : 7,9 M€. Le coût unitaire de l’acheminement est de 2,76 €.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p050-t161 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1822,7 +1777,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 51 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1831,7 +1785,6 @@ Le montant des CP hors titre 2 consommés en 2017 est de 221,86 M€ dont 14,44 
 Le montant des CP 2018 nécessaires aux engagements restant à couvrir au 31 décembre 2017 s’élève à 26,12 M€ dont 14,87 M€ du PNE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1878,7 +1831,6 @@ L'action 2 porte la rémunération des agents des préfectures et hauts-commissa
 La dépense exécutée en 2017 s'élève à 685 M€. Elle est conforme à la prévision LFI (676,8 M€, +1,2 %).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 53 -->
 
 #### Les crédits des autres titres
 
@@ -1932,7 +1884,6 @@ Les dépenses hors CNI se répartissent comme suit :
 Aucun crédit n’est inscrit en titre 5 de l’action 2 en LFI. Les dépenses HT2 effectuées sur cette action sont donc issues d’erreurs d’imputation. Elles relèvent soit de dépenses de titre 3 de la présente action soit de l’action 5.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1972,7 +1923,6 @@ L’action 3 ne porte aucun crédit HT2. Les dépenses HT2 effectuées sur cette
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 55 -->
 
 <!-- tableau id=p055-t162 pages=55 -->
 - **Titre** : ACTION N° 04 Pilotage territorial des politiques gouvernementales
@@ -2027,7 +1977,6 @@ Ces dépenses sont destinées au pilotage territorial des politiques gouvernemen
 La sur-exécution s’explique par les reports et les rattachements de fonds de concours indispensables à la couverture des dépenses nécessaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p056-t156 pages=56 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2071,7 +2020,6 @@ La consommation réelle de titre 2 sur l'action 5 s'élève à 7 580 549 €. La
 L’action 5 concerne les dépenses relatives au fonctionnement courant, à l’immobilier, à l’informatique et à l’animation du réseau des préfectures et sous-préfectures.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 57 -->
 
 Les crédits HT2 de l’action 5 votés en LFI, hors FDC et ADP, sont de 173,71 M€ en AE et 158,4 M€ en CP pour une consommation totale de 170,41 M€ en AE et 149,37 M€ en CP.
 
@@ -2122,7 +2070,6 @@ Ces dépenses s’exécutent de la façon suivante :
 - la maintenance des équipements de vidéosurveillance suite à la suppression des gardes statiques des agents de la police nationale (1,41 M€ en AE et 1,36 M€ en CP),
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 - les démarches de certification et l’amélioration des processus métiers des préfectures (0,34 M€ en AE et 0,36 M€ en CP),
 
@@ -2161,7 +2108,6 @@ Ces dépenses s’exécutent de la façon suivante :
 Les crédits consommés sur le titre 6 relèvent d’erreurs d’imputation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Administration territoriale Programme n° 307 59 -->
 
 ## OPÉRATEURS
 
@@ -2190,7 +2136,6 @@ Le produit des taxes reversées à l’ANTS est plafonné. Il s’élève à 195
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2017 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2228,7 +2173,6 @@ Schéma d’emplois 2017 en ETP 16 16
 Dans le cadre de la LFI 2017, le plafond d’emplois de l’ANTS pour 2017 a été augmenté de 20 ETPT par rapport au plafond prévu en LFI 2016 pour permettre la réalisation des objectifs de montée en charge qui lui sont assignés dans le cadre du PPNG. Parmi ces 20 ETPT, 4 ont fait l’objet d’une autorisation exceptionnelle de recrutement, par anticipation, dès la fin de la gestion 2016 par décision du secrétaire d’État au budget pour permettre la mise en place de nouvelles modalités de contacts avec les usagers pour répondre à leur besoin d’information et à l’enregistrement de leurs demandes de titres notamment dans la perspective de la fermeture des guichets des préfectures.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Administration territoriale Programme n° 307 61 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2257,7 +2201,6 @@ Le contrat d’objectifs et de performance (COP) : Le conseil d’administration
 La lettre de mission du directeur : Une lettre d’objectif annuelle a été notifiée au nouveau directeur après avis du CBCM.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2017 -->
 
 Le comité stratégique : Le comité stratégique de l’ANTS s’est tenu le 11 février 2018 et a permis d’aborder l’ensemble des priorités de l’action de l’agence notamment en ce qui concerne le développement de la gestion et la maintenance des systèmes d’information et applications informatiques dans le cadre de PPNG en relation avec la maîtrise d’ouvrage.
 
@@ -2287,7 +2230,6 @@ Le programme 307 ne verse pas de subvention pour charges de service public à l�
 La redevance pour acheminement du certificat d’immatriculation estimée à 28,7 M€ lors du vote du budget initial 2017 a été ajustée en cours d’année pour prendre en compte d’une part les produits à recevoir 2016 enregistrés au compte financier 2016 et d’autre part la volumétrie des titres produits (11,6 M€ de titres au lieu de 10,4 M€ de titres en prévision à raison d’un coût unitaire d’acheminement de 2,76 €). Au final en 2017, l’ANTS a perçu 33,2 M€ au titre de la redevance d’acheminement des certificats d’immatriculation dont 9,1 M€ au titre de 2016 et 24,2 M€ correspondant à une partie de la production 2017.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Administration territoriale Programme n° 307 63 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -2336,7 +2278,6 @@ Par ailleurs, le compte de résultat traduit un excédent de gestion de 11,5 M�
 Les ressources financières dégagées par l’ANTS sur sa gestion courante pour financer ses investissements diminuent en 2017. Sa capacité d’autofinancement, tout en restant positive, passe de 45,8 M€ en 2016 à 30,2 M€. La CAF a permis de financer 28,1 M€ en investissement en 2017. Il s’agit essentiellement du renouvellement du parc des dispositifs de recueil et de la maintenance évolutive des systèmes d’information.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2017 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2395,7 +2336,6 @@ Les crédits de paiement sont inférieurs de 2,7 M€ aux prévisions initiales 
 - les permis de conduire (-200 000) ; ce qui représente une économie de près de 1,4 M€ (6,84 € * 202 107)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Administration territoriale Programme n° 307 65 -->
 
 <!-- tableau id=p065-t149 pages=65 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2446,7 +2386,6 @@ La redevance pour acheminement du certificat d’immatriculation estimée à 28,
 Le solde budgétaire de l’exercice 2017 s’établit à 3,4 M€
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale Programme n° 307 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p066-t150 pages=66 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2500,7 +2439,6 @@ L’abondement de trésorerie au compte financier 2017 résulte des recettes fl�
 Au 31 décembre 2017, l’effectif de l’agence compte 131,40 ETP (effectif physique : 132) ; la moyenne annuelle en ETPT s’élevant à 128,06. L’agence sature quasiment son plafond d’emploi en ETPT s’établissant à 129.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2017 OPÉRATEURS Administration territoriale Programme n° 307 67 -->
 
 <!-- tableau id=p067-t141 pages=67 -->
 - **Titre** : CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
@@ -2517,7 +2455,6 @@ Au 31 décembre 2017, l’effectif de l’agence compte 131,40 ETP (effectif phy
 (1) Sur la base des conventions d’attribution signées du CGI. (2) Reprise des données figurant au PAP 2018. (3) Consommation de l’année 2017 (entre le 01/01/2017 et le 31/12/2017).
 
 <!-- p. 69 -->
-<!-- entete-page: PROGRAMME 232 -->
 
 # Vie politique, cultuelle et associative
 
@@ -2533,7 +2470,6 @@ Au 31 décembre 2017, l’effectif de l’agence compte 131,40 ETP (effectif phy
 <!-- /sommaire -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2554,7 +2490,6 @@ Enfin, les missions qu’exerce le ministère de l’intérieur dans le cadre de
 Enfin, le programme 232 supporte les dépenses liées à la lutte contre le terrorisme et destinées au financement de l’ouverture de nouveaux diplômes universitaires et de programmes de recherches académiques sur l’islam.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2017 RAPPORT ANNUEL DE PERFORMANCES Vie politique, cultuelle et associative Programme n° 232 71 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2563,7 +2498,6 @@ Enfin, le programme 232 supporte les dépenses liées à la lutte contre le terr
 ### INDICATEUR 1.1 Coût moyen de l’élection par électeur inscrit sur les listes électorales
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2600,7 +2534,6 @@ Commentaires : * le coût moyen de l’élection par électeur inscrit doit se c
 Précautions d’interprétation : La réalisation des indicateurs relatifs au coût des élections organisées en 2017 (présidentielle, législatives, sénatoriales) prend en compte les dépenses réalisées en 2017 ainsi que le reliquat des dépenses prévu en 2018 pour solder ces élections.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique, cultuelle et associative Programme n° 232 73 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2623,7 +2556,6 @@ Le coût moyen par électeur inscrit pour les élections sénatoriales s’élè
 La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarifs d’acheminement postal, postes dynamiques sur cette élection, expliquent la hausse du coût de 0,02 €, par rapport au dernier scrutin de référence, à savoir 0,16 € en 2014.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2674,7 +2606,6 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 75 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2717,7 +2648,6 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p076-t237 pages=76 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2747,7 +2677,6 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 (*) y.c. FDC et ADP
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 77 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2791,7 +2720,6 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p078-t138 pages=78 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2802,7 +2730,6 @@ La diminution de l’indemnité forfaitaire ainsi que l’augmentation des tarif
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2857,7 +2784,6 @@ Dans le cadre du vote de la loi de finances pour 2017, les crédits du programme
 - Amendement n° 558 : inscription de 315 500 € de crédits hors titre 2 au titre de la réserve parlementaire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2898,7 +2824,6 @@ Le décret n° 2017-1789 du 28 décembre 2017 portant répartition des crédits 
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 81 -->
 
 #### Réserve de précaution
 
@@ -2944,7 +2869,6 @@ Le programme 232 a par ailleurs procédé à une fongibilité asymétrique à ha
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les ETPT du programme, rattachés à la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), appartiennent à l’action 3. Pour les autres actions du programme, les personnels sont rattachés aux programmes 216 « Conduite et pilotage des politiques de l’intérieur » et 307 « Administration territoriale ».
 
@@ -2994,7 +2918,6 @@ Elle a, par ailleurs, procédé à l’examen des comptes des candidats dans le 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 83 -->
 
 L’écart se justifie par une sous exécution d’emploi liée à des recrutements différés en raison d’un plan de charge serré en 2017, année particulièrement dense au plan électoral. Le départ non compensé en 2017 le sera en 2018.
 
@@ -3056,7 +2979,6 @@ L’écart se justifie par une sous exécution d’emploi liée à des recruteme
 Le montant des crédits de titre 2 du programme 232 « Vie politique, cultuelle et associative » dépend principalement du calendrier électoral. En 2017, 85 % de ces crédits ont en effet été consommés sous forme d’indemnités et de vacations dans le cadre de l’organisation des élections présidentielle, législatives, sénatoriales ainsi que des élections territoriales ultramarines et des élections partielles.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 En augmentation par rapport à 2016, le niveau de consommation des crédits de titre 2 en 2017 s’explique par :
 
@@ -3081,7 +3003,6 @@ En augmentation par rapport à 2016, le niveau de consommation des crédits de t
 Les dépenses d’action sociale ne concernent que l’action 03 « Commission nationale des comptes de campagne et des financements politiques » (CNCCFP). 50 507 € ont ainsi été consommés au profit de l’ensemble des agents de la CNCCFP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 85 -->
 
 <!-- tableau id=p085-t161 pages=85 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3117,7 +3038,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3164,7 +3084,6 @@ Au 31 décembre 2017, les restes à payer s’élèvent à 14 463 149 €. Ils c
 Enfin, 0,7 M€ d’autorisations d’engagement non couvertes au 31 décembre 2017 sont devenues sans objet et doivent être clôturées.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 87 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3203,7 +3122,6 @@ Bien que le montant inscrit dans la loi de finances pour 2017 au titre de l’ai
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### EFFECTIFS
 
@@ -3254,7 +3172,6 @@ Les dépenses de fonctionnement ont principalement concerné les dépenses liée
 - au solde des reliquats de dépense au titre d’élections antérieures (0,3 M€ en AE et 0,4 M€ en CP).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 89 -->
 
 Enfin, 1 M€ en AE et 1,1 M€ en CP ont été consommés au titre du maintien en condition opérationnelle des applications informatiques liées aux élections (e-propagande, élections, e-listelec, et référendum d’initiative partagée).
 
@@ -3293,7 +3210,6 @@ Par ailleurs, un montant de 1,5 M€ en AE et en CP a été consommé au titre d
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3335,7 +3251,6 @@ Ces dernières concernent d’une part les frais d’affranchissement et les fra
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 91 -->
 
 Les crédits consommés sur l’action 04 « Cultes » se répartissent de la manière suivante :
 
@@ -3381,7 +3296,6 @@ Les crédits d’investissement imputés sur cette action sont destinés à fina
 Les crédits consommés (0,7 M€ en AE et 0,5 M€ en CP) ont été exclusivement utilisés pour des travaux de pérennisation du patrimoine (réfection de toitures et de menuiseries extérieures), de mise en sécurité (structurelles ou relevant de la réglementation incendie) et de mise en accessibilité (mise en conformité de l’ascenseur PMR).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3426,7 +3340,6 @@ Les dépenses réalisées dans le cadre du plan de lutte contre le terrorisme po
 Les crédits de fonctionnement  consacrés à la vie associative visent à assurer la maintenance du répertoire national des associations (RNA). Ce système d’information national contient les données des associations déclarées conformément aux dispositions de la loi du 1er juillet 1901 relative au contrat d’association (les associations établies dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle, régies par le droit local, ne pont pas répertoriées).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2017 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 93 -->
 
 En 2017, les crédits consommés ont permis le maintien en condition opérationnelle du RNA. Ce maintien en condition opérationnelle, lié à l’hébergement de l’application à la direction des systèmes d’information et de communication du ministère de l’intérieur, porte sur l’infrastructure utilisée (serveurs mais aussi stockage et sauvegarde et services de sécurité) dont l’objectif est de garantir la disponibilité et le niveau de sécurité attendus par les utilisateurs.
 
@@ -3458,7 +3371,6 @@ Ainsi, dix-sept subventions ont été payées en 2017 pour un montant de 61 000 
 L’écart avec la consommation affichée de 98 000 € en AE et 93 000 € en CP s’explique par des erreurs d’imputation.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 216 -->
 
 # Conduite et pilotage des politiques de l'intérieur
 
@@ -3475,7 +3387,6 @@ L’écart avec la consommation affichée de 98 000 € en AE et 93 000 € en C
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3498,7 +3409,6 @@ Le premier objectif du programme intitulé « optimiser la fonction juridique du
 En outre, le pilotage régional des crédits de contentieux a été généralisé en 2017, hors région Île-de-France et a permis de renforcer le pilotage de la gestion des crédits, d’affiner la prévision budgétaire et d’améliorer le dialogue de gestion désormais structuré entre la DLPAJ et des correspondants régionaux professionnalisés. Enfin, la DLPAJ participe à la mise en œuvre du plan « Préfectures nouvelle génération » (PPNG) par l’animation et le pilotage de six pôles d’appui juridique, spécialisés dans différentes matières (droit de la police administrative et de la sécurité routière, concours de la force publique et responsabilité de l’État, contentieux statutaire) permettant une meilleure prévention du contentieux et une défense de l’État renforcée.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 97 -->
 
 ### La mise en œuvre des actions de prévention de la radicalisation et de la délinquance
 
@@ -3533,7 +3443,6 @@ Dans ce cadre, le programme 216 a conduit des réformes statutaires afin d’acc
 Le programme 216 finance plusieurs actions relatives à l’action sociale : celles menées directement par le ministère (restauration collective ou aménagement des espaces sociaux de restauration, aides aux séjours, politique du handicap…) et celles relative au pilotage et contrôle des partenaires sociaux auquel le ministère confie, par conventionnement pluriannuel, la gestion d’une partie des prestations d’action sociale, ainsi que les différents dispositifs d’accompagnement du personnel (service social, médecine préventive, santé et sécurité au travail). Dans ce cadre et dans un souci de modernisation, la priorité est donnée à l’amélioration de la qualité de vie au travail, au soutien aux forces de police, ainsi qu’à la mise en œuvre de réformes structurelles du ministère comme le plan PPNG.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 En matière de formation et de recrutement également, la mise en œuvre de PPNG a été la priorité pour 2017 avec le déploiement des formations des personnels et des cadres affectés sur les centres d’expertise et de ressources des titres (CERT), les formations relatives aux nouvelles missions des préfectures et celle des parcours de formation des recrutements liés au repyramidage des effectifs. Les autres actions prioritaires entreprises ont visé à développer la professionnalisation des personnels techniques et des ingénieurs SIC ainsi qu’à renforcer l’offre de formation en ligne.
 
@@ -3550,7 +3459,6 @@ L’ensemble des indicateurs transversaux immobiliers respectent les cibles rete
 -la sûreté des sites comme la rénovation du poste central de contrôle et la sécurité du site Beauvau réalisés en 2017.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur RAPPORT ANNUEL DE PERFORMANCES Programme n° 216 99 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3569,7 +3477,6 @@ L’ensemble des indicateurs transversaux immobiliers respectent les cibles rete
 ### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3611,7 +3518,6 @@ Afin d’établir la cible pour 2017, il a été pris en considération le taux 
 Pour évaluer le taux de réussite des « autres contentieux » devant les juridictions administratives et judiciaires, sont pris en compte les contentieux suivants intéressant le ministère de l’intérieur : attroupements, élections, circulation et sécurité routière, commande publique, police administrative et contentieux statutaires. La cible a été fixée à 79 % en tenant compte des résultats observés en 2016 et au premier semestre 2017. L’utilisation par une soixantaine de préfectures de l’outil SIAJ, ainsi que les échanges développés avec ces dernières (dans le cadre de dialogues de gestion) ont permis de fiabiliser progressivement les remontées statistiques au cours des années 2016 et 2017. C’est la raison pour laquelle le taux de réussite stabilisé est de 79 % pour l’ensemble de l’année 2017, soit conforme à la cible.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
 Par ailleurs, dans le cadre de la mise en œuvre du plan PPNG, l’installation, de trois pôles d’appui juridique, à Dijon, Orléans et Lille, spécialisés en droit de la police administrative et de la sécurité routière et d’un pôle d’appui juridique à Limoges dédié au contentieux statutaire, animés et pilotés par la DLPAJ, contribue, d’une part, à une meilleure prévention du contentieux par les conseils qui sont prodigués aux préfectures et, d’autre part, à une identification, en amont, des contentieux à fort enjeu financier ainsi qu’à une défense renforcée. La plus-value de ces pôles dont l’activité progresse de manière régulière devra être évaluée en 2018.
 
@@ -3658,7 +3564,6 @@ Source de données : MI / services gestionnaires du MI et SIRH. Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 Commentaires techniques
 
@@ -3727,7 +3632,6 @@ Mode de calcul : somme des coûts de l’entretien lourd (programmes : 216, 307,
 À compter de 2016, les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (P104 et 303) et de la délégation à la sécurité et à la circulation routières (P207), non prises en compte antérieurement,  sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par le programme 216.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 103 -->
 
 ##### 2.3.5 Ratio entretien courant / SUB
 
@@ -3778,7 +3682,6 @@ Par ailleurs, l’offre à destination des personnels techniques a été renforc
 Le ratio d’efficience de la gestion des ressources humaines est de 2,34 % pour l’année 2017. Ce ratio est supérieur à la cible du fait d’une révision à la hausse de la prévision des effectifs gérants de la DRH et de la DGGN depuis la prévision 2017.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ##### 2.1.3 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87 – 517 du 10 juillet 1987
 
@@ -3799,7 +3702,6 @@ Le ratio d’efficience bureautique était fixé à 596 € par poste fonctionne
 Le nombre de postes fonctionnels était fixé à 185 913 pour la cible 2017 et 190 754 pour la dernière estimation 2017 faite à l’occasion du PAP 2018. Le niveau effectivement atteint en 2017 (202 717) est supérieur de 6 % à la dernière prévision : cette augmentation est due à la remise à niveau du nombre de postes dans les périmètres de la gendarmerie et de la police nationales.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2017 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 105 -->
 
 ### 2.3 Efficience immobilière
 
@@ -3832,7 +3734,6 @@ En atteignant un montant d’économies de 58,9 M€, le ministère de l’inté
 La répartition par domaine achat des 189 fiches d’impact validées par le responsable ministériel des achats montre que les segments d’achats sur lesquels le ministère est régulièrement le plus performant sont respectivement immobilier-travaux et informatique-télécoms. Pour le segment immobilier-travaux qui relève de la seule compétence des services du ministère, les économies d’achats représentent 9,9 M€ sur un montant total d’achats de 278 M€ (taux de 3,6 % d’économies achats).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3867,7 +3768,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 107 -->
 
 <!-- tableau id=p107-t256 pages=107 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -3898,7 +3798,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3949,7 +3848,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 109 -->
 
 <!-- tableau id=p109-t237 pages=109 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3991,7 +3889,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4034,7 +3931,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2017 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 111 -->
 
 <!-- tableau id=p111-t138 pages=111 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -4092,7 +3988,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 <!-- tableau id=p112-t164 pages=112 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4103,7 +3998,6 @@ La répartition par domaine achat des 189 fiches d’impact validées par le res
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 113 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4152,7 +4046,6 @@ Les crédits du titre 2 ont été minorés de 8 981 328 € en AE et en CP corre
 -le plan d’aide aux migrants, prévu par l’amendement n° II-481 pour un montant de 1 018 885 € ; - l’amendement n° II-130 destiné à garantir le respect de la norme de dépense en valeur de l’État pour un montant de - 10 M€ ; - l’amendement n° II-558 relatif à la décentralisation de la gestion du FEDER pour - 213 €.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les crédits hors titre 2 ont été majorés de 30 039 738 € en AE et de 20 039 738 € en CP correspondants aux amendements pris pour la mise en œuvre, en 2017, des décisions suivantes :
 
@@ -4189,7 +4082,6 @@ Les mouvements réglementaires ayant modifié en 2017 les crédits de titre 2 et
 - à destination du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » pour un montant total de crédits titre 2 et hors titre 2 de 36 915 517 € en AE et en CP, dont 36 704 492 € en titre 2 correspondant à 630 ETPT ;
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 115 -->
 
 - à destination du programme 333 « Moyens mutualisés des administrations déconcentrées » : 0,16 M€ en AE et en CP de crédits hors titre 2 ;
 
@@ -4230,7 +4122,6 @@ Les mouvements réglementaires ayant modifié en 2017 les crédits de titre 2 et
 - arrêté du 28 mars 2017 portant report de crédits : 21 427 923 € en AE et 9 244 445 € en CP en crédit de hors titre 2 au titre du report de crédits du programme 122 « Concours spécifiques et administration » pour le FIPD.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 #### 6) loi de finances rectificative :
 
@@ -4263,7 +4154,6 @@ S’agissant des crédits hors titre 2, sont intervenues en cours de gestion des
 Aucun mouvement de fongibilité asymétrique n’a été réalisé en 2017 sur le programme 216.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 117 -->
 
 <!-- tableau id=p117-t157 pages=117 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -4313,7 +4203,6 @@ Contrairement à ce qui est affiché dans la colonne 4 du tableau des transferts
 - Inspecteurs et délégués du permis de conduire : + 1
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Les mesures de transfert prévues en LFI 2017 s’établissaient à -13 ETPT. Les transferts exécutés au cours de la gestion 2017 s’élèvent à - 628 ETPT et se déclinent comme suit :
 
@@ -4350,7 +4239,6 @@ Les départs en retraite (171 ETP) sont supérieurs à ceux prévus au PAP 2017 
 Le schéma d’emplois prévu au PLF de -60 ETP, a été modifié et fixé à - 47 ETP en LFI en raison de la création de 13 emplois au titre plan d’aide aux migrants. Par ailleurs, le schéma d’emplois réalisé en 2017 (-65 ETP) tient compte de la suppression en cours d’année des 18 ETP relatifs à la prise en charge des cabinets du ministère de l’aménagement du territoire et de son secrétariat d’État.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 119 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4409,7 +4297,6 @@ La ligne « Opérateurs » regroupe les agents en poste à l’Office français 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 L’allocation de retour à l’emploi a bénéficié à 127 personnes pour un montant total de 872 943 €.
 
@@ -4459,7 +4346,6 @@ La ligne « Impact des mesures de transferts et de périmètre 2016 – 2017 » 
 En 2017, l’indemnité dite de garantie individuelle de pouvoir d’achat prévue par le décret n° 2008 – 539 du 16 juillet 2008 a été versée à 366 agents pour un coût de 0,13 M€. Le montant des mesures bas salaires a été de 0,04 M€pour 207 agents. Le GVT positif (2,32 %) a représenté une progression de la masse salariale de 4,53 M€. Le GVT négatif s’établit à -4,06 M€.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 121 -->
 
 La ligne « Rebasage de dépenses au profil atypique – hors GIPA » comprend notamment :
 
@@ -4506,7 +4392,6 @@ Concernant les ouvriers d’État, les fonctionnaires du corps d’encadrement e
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 Le montant exécuté des mesures catégorielles s’élève à 1,87 M€ en 2017. Elles ont été mises en œuvre selon les modalités suivantes :
 
@@ -4561,7 +4446,6 @@ Les travaux du data-center interministériel sécurisé B015 se sont poursuivis 
 Les écarts constatés entre la prévision 2017 et l’exécution 2017, en termes d’AE et de CP, s’expliquent par des aléas inhérents à la vie du chantier, notamment la découverte et le retrait de l’amiante.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 123 -->
 
 ### GAINS DU PROJET
 
@@ -4600,7 +4484,6 @@ Le ministère des armées a signé, en 2008, une autorisation d’occupation tem
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
@@ -4631,7 +4514,6 @@ En application du schéma pluriannuel de stratégie immobilière du ministère, 
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
 <!-- tableau id=p125-t161 pages=125 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4667,7 +4549,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4678,7 +4559,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2017 est
 Les CP 2018 qui permettront de couvrir les engagements non couverts au 31 décembre 2017 sont estimés à près de 124 M€ et concernent notamment les opérations immobilières détaillées ci-après : - dépenses du fonds interministériel de prévention de la délinquance : 31,8 M€ ; - immeuble « Le Lumière » : 23,7 M€ ; - opérations relevant des systèmes d’information et de communication : 20,9 M€ ; - pôle de renseignements : 16,3 M€ ; - renouvellement de baux : 13,5 M€, - immeuble « Le Garance » : 10,3 M€ ; - autres dépenses immobilières : 4,4 M€ ; - siège de la DGGN : 3,1 M€.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 127 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4756,7 +4636,6 @@ L’action 1 porte notamment les emplois des services suivants :
 - 3 volontaires de la gendarmerie nationale.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4795,7 +4674,6 @@ Les dépenses d’investissement portées par l’action ont été entièrement 
 Les dépenses d’intervention correspondent à des subventions (associations et groupements d’intérêts public). Ce montant intègre notamment la contribution du ministère de l’intérieur, pour l’année 2017, au GIP « Mission du centenaire de la Première Guerre mondiale 1914-2014 » à hauteur de 131 000 €.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 129 -->
 
 <!-- tableau id=p129-t162 pages=129 -->
 - **Titre** : ACTION N° 03 Système d'information et de communication
@@ -4837,7 +4715,6 @@ L’exécution des crédits de fonctionnement, après correction des erreurs d�
 Il est à noter que l’exécution est supérieure à la prévision (52,3 M€ en AE et 53,1 M€ en CP) en raison notamment de l’augmentation des dépenses du maintien en condition opérationnelle des applications (4,3 M€ en AE et 3,4 M€ en CP) et les dépenses de soutien et de pilotage (4,7 M€ en AE et 4,4 M€ en CP).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4871,7 +4748,6 @@ Les dépenses de l’action 4 « action sociale et formation », soit 39,1 M€ 
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale et de l’accompagnement du personnel de la direction des ressources humaines a la responsabilité.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 131 -->
 
 <!-- tableau id=p131-t140 pages=131 -->
 - **Titre** : Formation, concours et promotion professionnelle (6,4 M€ en AE et 6,2 M€ en CP)
@@ -4900,7 +4776,6 @@ En outre, il convient de noter que le coût de la formation des apprentis releva
 Le montant des dépenses d’action sociale hors titre 2 pour l’année 2017 apparaît en diminution par rapport à 2016 (-0,4 M€). Ainsi, 31,4 M€ en AE et 31,3 M€ en CP ont été consacrés aux politiques d’action sociale, détaillées dans le tableau ci-dessous. S’ajoutent à ces dépenses 1,3 M€ de crédits versés par le FIPHFP et destinés à financer les actions en faveur de l’insertion des personnes en situation de handicap.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p132-t114 pages=132 -->
 | Politiques menées | Inducteur de coût | Nombre (1) | Coût unitaire (2) | Montant (CP en €) (3) = (1) x (2) |
@@ -4929,7 +4804,6 @@ Le montant des dépenses d’action sociale hors titre 2 pour l’année 2017 ap
 - Missions transversales (0,1 M€ en CP) : la baisse des dépenses des missions (-13 K€ en CP, soit -13 %) traduit la poursuite de l’effort de réduction et de rationalisation des dépenses notamment grâce à une internalisation de certaines dépenses. Le nombre d’actions d’information et de prévention est légèrement supérieur à celui de 2016 (57 actions en 2017 contre 55 en 2016) ainsi qu’aux prévisions du PAP (49 actions).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -4972,7 +4846,6 @@ Les dépenses imputées sur l’action 5 « Affaires immobilières » s’élèv
 -loyers de l’administration centrale : 58,35 M€ d’AE et 60,33 M€ en CP (dont 10,16 M€ en CP au titre de la redevance annuelle du crédit bail immobilier de l’immeuble Garance) ; - loyers budgétaires (y compris les sites des services de l’outre-mer) : 21,22 M€ en AE=CP ; - frais financiers du pôle renseignements : 1,03 M€ en CP ; - frais financiers et exploitation/maintenance du pôle DGGN : 10,19 M€ en AE=CP ; - charges de fonctionnement (fluides, entretien, aménagement, maintenance) : 15,92 M€ d’AE et 19,52 M€ en CP. Ces charges s’élèvent à 3,05 M€ en AE et 7 M€ en CP pour les fluides, 6 M€ en AE et 6,28 M€ en CP pour l’entretien (travaux d’entretien, nettoyage, manutention, déménagement) et 6,86 M€ en AE et 6,24 M€ en CP pour les contrats de maintenance ; - travaux d’investissement pour l’administration centrale déconcentrée : 2,57 M€ d’AE et 1,59 M€ en CP ; - travaux d’investissement pour l’immobilier social : 0,27 M€d’AE et 0,18 M€ en CP ; - travaux d’investissement pour l’administration centrale : 6,68 M€ d’AE et 6,05 M€ en CP ; - remboursement en capital du pôle renseignement et du pôle DGGN : 17,94 M€ en CP.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 La consommation d’AE 2017 est plus élevée de 4 M€ que la LFI 2017. L’augmentation de la consommation des AE entre 2016 et 2017 est dépendante du rythme de renouvellement des différents contrats (baux et marchés). Elle s’explique par la prise à bail d’un troisième site au profit de la DGSI pour un montant de 26,5 M€ permise d’une part par du redéploiement de 19,4 M€ prévus au titre du renouvellement du bail de Nanterre (renouvellement budgété initialement pour une durée de 9 ans, les négociations ont abouti à un engagement sur 6 ans et une franchise de loyer de 7 mois) et d’autre part par l’obtention d’autorisation d’engagement par dégel de la réserve de précaution (7 M€).
 
@@ -5013,7 +4886,6 @@ Afin de financer les besoins complémentaires en matière de contentieux, la res
 La consommation au 31 décembre 2017 s’élève à 139,9 M€ en AE et à 139,3 M€ en CP (soit un taux de consommation des crédits mis à disposition de 93,4  % en AE et de 93,0  % en CP). Le niveau des dépenses exécutées pour l’année
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 135 -->
 
 2017 est supérieur au niveau constaté pour l’année 2016 (+65,7  %) et traduit la volonté du Gouvernement d’apurer la situation des contentieux portés par le ministère de l’intérieur. Cette augmentation s’explique par un report de charges de 2016 en 2017 particulièrement important (30,2 M€), par la prise en charge de contentieux exceptionnels tels que EDF Martinique, Côte Basque Adour, Métropole de Lyon, Communauté de communes de Lacq Orthez (38,7 M€), ainsi que par des dossiers sensibles d’indemnisation des ayants droits des victimes d’attentat..
 
@@ -5057,7 +4929,6 @@ d) Accidents de la circulation : Par rapport à 2016, on constate une augmentati
 - SGAMI: à l’inverse, on constate une augmentation des dépenses (+3,14 M€) entre 2016 et 2017 pour tous les SGAMI tant pour l’indemnisation des accidents de la police nationale que de la gendarmerie nationale.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 e) Litiges relatifs au droit des étrangers : Ce poste de dépenses est en augmentation de +6,82 M€ (+55,82 %) par rapport à 2016. Les dotations plus importantes allouées en 2017 ont permis de régler un plus grand nombre de décisions de justice et d’apurer le report de charges de l’exercice précédent qui s’élevait à 4,3 M€.
 
@@ -5101,7 +4972,6 @@ L’action 8 « Immigration, asile et intégration » est constituée de 535 ETP
 - 18 personnels techniques.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 137 -->
 
 <!-- tableau id=p137-t150 pages=137 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5145,7 +5015,6 @@ L’action 9 « Sécurité et éducation routières », qui regroupe les effecti
 Les montants indiqués en consommation 2017 correspondent à des erreurs d’imputation.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 <!-- tableau id=p138-t162 pages=138 -->
 - **Titre** : ACTION N° 10 Fonds interministériel de prévention de la délinquance
@@ -5178,7 +5047,6 @@ Sur ces crédits, 83,4 M€ en AE (98,6 %) et 72,9 M€ en CP (99,9  %) ont ét�
 Les dépenses de titre 3 « fonctionnement » ont été exécutées, après correction des erreurs d’imputation, à hauteur de 0,9 M€ en AE et 1,8 M€ en CP et se ventilent de la manière suivante : - La subvention pour charges de service public prévue en LFI à hauteur de 22 M€ pour le groupement d’intérêt public « Réinsertion et citoyenneté », a été consommée à hauteur de 0,75 M€. Cet écart est lié à l’arrêt de l’expérimentation et à la fermeture du centre de Pontourny (Indre et Loire) effective à l’été 2017 (voir partie opérateur) ; - D’autres dépenses de fonctionnement à hauteur de 0,13 M€ en AE et 1,03 M€ en CP exécutées sur les crédits métiers (projets de communication, formation à portée nationale notamment).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 139 -->
 
 <!-- tableau id=p139-t150 pages=139 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5201,7 +5069,6 @@ Les dépenses de titre 6 « intervention » ont été exécutées à hauteur de 
 -Le plan de lutte antiterroriste : 35,9 M€ en CP contre 40,1 M€ en CP en LFI 2017. Cette dernière partie s’est développée sur l’exercice 2017 pour devenir un des axes prioritaires du FIPD. Ainsi, le FIPD a financé de nouvelles actions de sécurisation comme la sécurisation des établissements scolaires (21,4 M€) et des sites culturels (3,3 M€), a développé le financement des actions de prévention de la radicalisation au niveau central et déconcentré (6,6 M€) tout en pérennisant le financement de la sécurisation des sites sensibles (4,1 M€) et l’équipement des polices municipales (gilets pare-balle et terminaux radio-portatifs) (0,5 M€).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2017 -->
 
 ## OPÉRATEURS
 
@@ -5238,7 +5105,6 @@ En LFI 2017, le CNAPS a bénéficié d’une augmentation de son plafond d’emp
 En exécution 2017, le CNAPS a consommé 8 ETPT supplémentaires par rapport à 2016. Le GIPRC a consommé au total 24 ETPT en 2017. En revanche, en ETP, le CNAPS a maintenu ses effectifs par rapport à 2016 (-1 ETP) suite à des problèmes de vacance d’emploi sur certains postes. Le GIPRC, dont la fermeture est prévue depuis juillet 2017 et interviendra au 31 mars 2018, ne comptait déjà plus que 3 ETP au 31/12/2017.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 141 -->
 
 <!-- tableau id=p141-t138 pages=141 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -5265,7 +5131,6 @@ La sous-exécution du plafond d’emploi de 7 ETPT au CNAPS se justifie par une 
 Concernant le GIPRC, l’ouverture d’un seul centre sur les 13 prévus initialement ainsi que la fermeture de ce seul centre dès juillet 2017 a conduit à une sous-consommation importante du plafond d’emplois (-69 ETPT).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2017 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5296,7 +5161,6 @@ En 2017, le CNAPS a réalisé 1 868 contrôles d’entreprises, d’établisseme
 La mission disciplinaire confiée au CNAPS repose sur les contrôles des activités privées de sécurité réalisés sur l’ensemble du territoire et sur les sanctions prononcées par les CLAC en application du code de la sécurité intérieure. En 2017, 2 302 sanctions ont été prononcées par les CLAC (contre 1 521 en 2016). Par ailleurs, le montant des pénalités financières s’élève à 12,3 millions d’euros. Enfin, en 2017, 404 recours contentieux ont été formés devant les tribunaux administratifs (requêtes au fond et en référé).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 143 -->
 
 #### Le conseil et l’assistance à la profession
 
@@ -5332,7 +5196,6 @@ Depuis sa création, le CNAPS bénéficie d’une subvention pour charges de ser
 Compte tenu des besoins de l’opérateur, et à l’issue d’un dialogue de gestion avec ce dernier, la SCSP effectivement versée s’est élevée à 16,25 M€ en 2017, ramenant le niveau de trésorerie à 3,6 M€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2017 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -5395,7 +5258,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 145 -->
 
 <!-- tableau id=p145-t162 pages=145 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5440,7 +5302,6 @@ Les recettes inscrites au compte financier 2017 du CNAPS sont de 16,31 M€ soit
 En dépenses, le compte financier 2017 est inférieur de 274 K€ en AE et supérieur de 35 K€ en CP par rapport au BI 2017. Cela s’explique par une sous-exécution de 250 K€ en AE/CP sur les dépenses de personnel (vacance frictionnelle liées à de nombreux départs) mais à des paiements plus importants sur les dépenses de fonctionnement et d’investissement justifiés par des restes à payer importants en fin de gestion 2016.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p146-t150 pages=146 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5494,7 +5355,6 @@ La diminution de la subvention pour charges de service public de 1,25 M€ a con
 L’exécution du plafond d’emploi du CNAPS pour 2017 est de 214 ETPT soit -7 ETPT par rapport au plafond inscrit en LFI 2017. Cela s’explique par une vacance d’emploi frictionnelle sur 2017.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 147 -->
 
 ### GIP "Réinsertion et citoyenneté"
 
@@ -5522,7 +5382,6 @@ Par la suite, la décision de dissoudre le GIPRC est votée en assemblée géné
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2017 -->
 
 ### COMPTE FINANCIER 2017 DE L’OPÉRATEUR
 
@@ -5580,7 +5439,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2017 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 149 -->
 
 <!-- tableau id=p149-t149 pages=149 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5636,7 +5494,6 @@ Le budget de liquidation 2018 du GIPRC établit un besoin de 1,27 M€ de recett
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLR 2017 -->
 
 <!-- tableau id=p150-t138 pages=150 -->
 - **Unité** : (en milliers d’euros)

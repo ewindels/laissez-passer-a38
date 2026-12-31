@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -63,7 +62,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -74,7 +72,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -105,7 +102,6 @@ Récapitulation des crédits 8
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Pouvoirs publics 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -138,7 +134,6 @@ Récapitulation des crédits 8
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 Les dispositions de l'article 115 de la loi de finances pour 2002 prévoient que la Présidence de la République produit un document budgétaire destiné à l'information du Parlement.
 
@@ -180,7 +175,6 @@ Ces résultats ont pu être obtenus et seront confortés en 2015 en s’appuyant
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t113 pages=13 -->
 |  | Budget 2013 | Budget 2014 | Budget 2015 |
@@ -202,7 +196,6 @@ Ces résultats ont pu être obtenus et seront confortés en 2015 en s’appuyant
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ### CHARGES
 
@@ -251,7 +244,6 @@ Les frais de fonctionnement recouvrent des dépenses de natures très diverses d
 - des réceptions organisées au palais de l’Élysée dans le cadre de l’activité diplomatique et nationale du Président de la République, dont le volume en 2015 sera revu à la hausse pour tenir compte du niveau d’activité 2014 qui s’est intensifié.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 La dotation de 0,19 M€ consacrée au secours des services sociaux sera reconduite en 2015.
 
@@ -290,7 +282,6 @@ La mise en place d’un nouveau marché pour la billetterie aérienne permettra 
 Une réduction de 10,4 % est ainsi prévue en PLF 2015 par rapport à la LFI 2014 (14,3 M€ contre 16 M€).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ### ÉQUIPEMENTS, TRAVAUX ET PROJETS D’INVESTISSEMENT (4 000 000 €)
 
@@ -335,7 +326,6 @@ Les produits exceptionnels représentent 3 350 000 € et concernent :
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 Les questeurs de l’Assemblée nationale et du Sénat, réunis le 9 juillet 2014 en commission commune, sous la présidence de M. Christian Babusiaux, président de chambre à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2015, respectivement à :
 
@@ -352,7 +342,6 @@ Les crédits des assemblées parlementaires sont répartis au sein de la mission
 - dotation « La Chaîne parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat). La Commission a disposé des comptes des deux assemblées parlementaires portant sur l’exercice 2013 qui font état des dépenses réalisées et permettent d’éclairer utilement l’examen de leur projet de budget. Les comptes 2013 des deux assemblées ont fait l’objet d’un audit de la Cour des comptes en vue de leur certification, conformément à la convention signée le 23 juillet 2013 par le président du Sénat et le président de l’Assemblée nationale, d’une part, et par le Premier président de la Cour, d’autre part. Ces audits ont conduit à une certification sans réserves des comptes 2013 des deux assemblées. Pour la troisième année consécutive, les deux assemblées ont décidé de reconduire leurs demandes de crédits aux mêmes montants en euros courants que ceux obtenus pour l’année précédente, et de consolider ainsi l’économie de 3 % réalisée sur le budget 2012. Elles ont également choisi d’effectuer des prélèvements sur leurs disponibilités pour financer une partie de leurs dépenses, notamment celles relatives aux investissements. Le budget de chacune des assemblées ne comprend pas, en ressources, les prévisions de produits financiers résultant du placement de la trésorerie et des disponibilités qu’ils contribuent à abonder. Enfin, les dotations destinées aux deux chaînes télévisuelles affichent une stabilité en euros courants pour La Chaîne parlementaire – Assemblée nationale et une hausse de 1,5 % pour Public Sénat. Il est rappelé qu’en application de l’article 2 de la loi du 30 décembre 1999 portant création de La Chaîne parlementaire, « chaque société de programme conclut annuellement avec l’assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette assemblée ». Dans les faits, les crédits destinés aux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations demandées au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 19 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -398,7 +387,6 @@ Les tendances suivantes se dégagent :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ### CHARGES
 
@@ -425,7 +413,6 @@ Parmi les autres charges, les crédits pour frais de voyages et déplacements di
 Les autres charges liées au mandat, soit 5 990 000 € (+4,17 %), comprennent pour l’essentiel les frais de communication des députés et les dépenses d’équipement informatique des députés en circonscription. Cette hausse s’explique notamment par l’accroissement des dépenses de téléphonie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 ### Les charges de personnel
 
@@ -454,7 +441,6 @@ Les impôts, taxes et versements assimilés, évalués à 3 766 500 €, diminue
 Les crédits d’investissement pour 2014 reculent de 7,06 % par rapport à ceux prévus initialement pour 2014, soit une baisse de 1 407 000 €. Ils s’élèvent ainsi à 18 525 193 €. La reconduction d’une dotation pour dépenses imprévues de 3 544 393 € vise notamment les travaux de rénovation et d’étanchéité de la Cour d’Honneur. Ces travaux ne pourront être engagés que si la coupure parlementaire de l’été 2015 est suffisamment longue. Les dépenses d’immobilisations corporelles, soit 12 261 000 €, diminuent de 10,39 %. Parmi celles-ci, les dépenses de construction sont prévues en recul de 13,74 % à 9 178 000 €. Elles concerneront la réfection de la toiture de la salle des Pas-Perdus, la poursuite de la restauration des murs d’enceinte de l’Hémicycle, mais aussi la réfection des installations audiovisuelles et la poursuite des travaux de mise en conformité et d’accessibilité des locaux. Les dépenses d’immobilisations incorporelles, soit 1 842 800 €, diminuent de 6,46 % et suivent le rythme de mise en œuvre du schéma directeur informatique 2013-2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ### RESSOURCES
 
@@ -475,7 +461,6 @@ En conclusion la dotation demandée à l’État pour 2015 est stable par rappor
 [^1]: 1 En 2014, la gestion est confiée au Sénat, l’Assemblée nationale versant au Sénat sa quote-part des dépenses de l’office. En 2015, la gestion passera à l’Assemblée nationale, qui supportera la totalité des dépenses de l’office, le Sénat lui versant sa quote-part des dépenses.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 ## SÉNAT
 
@@ -512,14 +497,12 @@ Au total, les dépenses du Sénat en 2015 s’élèveraient donc à 340 212 540 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 Cependant, lors des années précédentes, le budget exécuté a toujours été significativement différent du budget réparti. Ainsi, en 2013, alors que le budget voté avait été fixé à 341 505 840 €, le budget exécuté, tel qu’il ressort des comptes adoptés par la commission spéciale chargée du contrôle des comptes et de l’évaluation interne, s’est établi à 327 363 624 €, soit 14 142 216 € de moins que prévu, imputable notamment au report d’importantes opérations d’investissement.
 
 Le budget du Sénat ayant bénéficié en outre de 6 556 919 € de produits (contre 5 027 400 € au budget de 2013), le prélèvement sur les ressources propres initialement prévu (12 893 840 €) n’a donc pas été nécessaire. La dotation budgétaire versée par l’État a été intégralement consommée.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -562,7 +545,6 @@ Le total des dépenses des deux sections s’élève donc à 327 171 440 €, so
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ### CHARGES DE FONCTIONNEMENT
 
@@ -587,7 +569,6 @@ Les autres aides à l’exercice du mandat parlementaire restent stables : 11 44
 Les autres charges de fonctionnement, y compris les charges exceptionnelles 3, sont en baisse par rapport au budget réparti de 2014, à l’exception des impôts et taxes, mais en hausse par rapport au budget exécuté de 2013. 2  Les subventions aux groupes parlementaires sont également d’un montant stable : 10 423 300 € sont prévus au budget de 2015, contre 10 408 200 € au budget de 2014 ; les subventions versées en 2013 se sont élevées à 10 413 251 €. 3  Les « autres charges exceptionnelles » comptabilisent les crédits (920 000 € en 2015, 1 665 100 € en 2014 et 750 € en exécution 2013) correspondant à une partie de l’écart entre les crédits demandés par les directions et les crédits finalement accordés à l’issue du dialogue budgétaire. Ils ont vocation à financer des opérations non prévues (notamment d’éventuels travaux d’intersession).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 ### PRODUITS
 
@@ -598,7 +579,6 @@ Les cessions de produits, marchandises et prestations de service s’élèvent �
 En stabilisant la dotation de l’État à son niveau de 2012 et en poursuivant les efforts engagés pour maîtriser les dépenses de fonctionnement, ce qui doit se traduire par une diminution de ces dépenses de 3,81 % pour la mission institutionnelle en 2015, le Sénat a décidé dans le même temps de relancer ses dépenses d’investissement en 2014 (principalement, la transformation en bureaux et salles de réunion de l’immeuble du 77 rue Bonaparte et la restructuration et mise aux normes d’accessibilité du 64 boulevard Saint-Michel). Ces deux opérations s’achèveront en 2015. Les dotations inscrites à la section d’investissement de la mission institutionnelle s’élèvent à 9 583 500 €, contre 18 532 500 € prévus pour 2014 (-48,29 %) et 5 236 823 € constatés en 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -637,7 +617,6 @@ Le total des dépenses des deux sections s’élève donc à 12 888 100 €, né
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -674,7 +653,6 @@ Tant que les dépenses prises en charge par le Sénat restent relativement faibl
 [^4]: 4 Les 70 000 € de dépenses sont inscrites en classe 2 « travaux immobilisables » (aménagement des combles) contrairement aux dépenses de l’exercice 2014 de classe 6.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 ## LA CHAÎNE PARLEMENTAIRE
 
@@ -701,7 +679,6 @@ L’exécution du budget de 2013 a fait apparaître un montant de dépenses d’
 [^5]: 5 Le mécanisme institué par le COM ne permet pas de régulariser le montant de la dotation annuelle versée à Public Sénat en fonction de l’inflation constatée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 La dotation de 532 000 € constitue l’unique ressource du budget d’investissement qui couvre différents besoins de renouvellement de matériels techniques, de développement numérique de la chaîne et d’adaptation à la diffusion en haute définition.
 
@@ -729,7 +706,6 @@ La dotation de 532 000 € constitue l’unique ressource du budget d’investis
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2015 s’élève à 10,190 M€, en diminution de 5,44% par rapport au budget de 2014 (10,776 M€). Cette baisse du budget du Conseil est la sixième consécutive depuis 2010. En six ans, le budget aura diminué de 18,22 %, alors même qu’avec la réforme constitutionnelle de 2008, entrée en vigueur en 2010, l’activité du Conseil constitutionnel a triplé.
 
@@ -761,7 +737,6 @@ Les dépenses de travaux s’élèvent à 1,610 M€ (2,106 M€ en 2014). Ces d
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2015 -->
 
 <!-- tableau id=p036-t150 pages=36 -->
 - **Titre** : Prévisions budgétaires pour l’année 2015 : frais de fonctionnement et frais de justice
@@ -807,7 +782,6 @@ Le montant du loyer, fixé à 450 000 euros en mars 2013 est en diminution de 2,
 Ce poste, qui représente 15 % de la dotation globale, hors procès, est en augmentation de 8 % compte tenu du nombre prévisible de séances de la commission des requêtes.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2015 ÉLÉMENTS RELATIFS AUX DOTATIONS Cour de justice de la République 37 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 

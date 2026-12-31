@@ -135,7 +135,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sport, jeunesse et vie associative
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -162,7 +161,6 @@ Les politiques de jeunesse, d’engagement et de vie associative revêtent une i
 Le service civique permet de développer des politiques de jeunesse innovantes en favorisant notamment l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer leur compétence dans un continuum éducatif. Il a vocation à faire émerger une génération de citoyens engagés souhaitant consacrer du temps au service de la collectivité grâce à une expérience reconnue et valorisée dans leur parcours. La dotation prévue pour 2026 doit ainsi permettre d’atteindre un objectif de 110 000 jeunes engagés.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Le dispositif « 1 jeune, 1 mentor » vise à faire bénéficier des jeunes de l’accompagnement d’un mentor (étudiant, professionnel en exercice ou retraité). Fondé sur le volontariat, le mentorat s’inscrit dans la durée : le binôme que forment le mentor et le jeune se rencontre plusieurs heures par mois, pendant au moins six mois. Ce binôme est encadré par une structure, le plus souvent une association, qui offre un cadre sécurisé pour chacun.
 
@@ -183,7 +181,6 @@ S’agissant de l’objectif n° 2, il s’agit désormais de l’objectif « Fa
 Les sous indicateurs « Part des jeunes de 18 à 24 ans en mission de service civique au cours d’une année N étant sorti du système scolaire sans aucun diplôme » et « Part des jeunes résidant dans les quartiers politiques de la ville en mission de service civique au cours d’une année N » sont conservés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 1 : Réduire les inégalités d'accès à la pratique sportive et promouvoir l'insertion du sport dans les différentes politiques publiques (P219)
 
@@ -219,7 +216,6 @@ Il repose sur trois principes fondamentaux : l’accessibilité, la mixité et l
 La mixité sociale suppose de permettre aux jeunes, quels que soient leur situation, leur niveau de qualification et leur lieu d’habitation, de s’engager au service d’un projet collectif. L’indicateur 2.1 est particulièrement représentatif des actions menées pour les jeunes éloignés de l’emploi, dans le cadre du service civique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 2.1 : Part des jeunes considérés comme éloignés parmi les jeunes engagés dans une mission de service civique (P163) (P163)
 
@@ -255,7 +251,6 @@ Le périmètre du sous indicateur 2.1.1 concerne les jeunes âgés de 18-24 ans,
 Les cibles pour les exercices 2026 et suivants sont maintenues.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -297,7 +292,6 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -368,10 +362,8 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -412,7 +404,6 @@ Les cibles pour les exercices 2026 et suivants sont maintenues.
 # PROGRAMME 219 : Sport
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -439,7 +430,6 @@ Après avoir enregistré 3,7 millions de pratiquants sportifs réguliers sur la 
 ##### En héritage de l’organisation des JOP à Paris et de la Grande cause nationale 2024, la « Fête du sport » devient un rendez-vous annuel poursuivant une double ambition : promouvoir la force sociétale du sport et inciter les Français
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 à la pratique régulière du sport. Temps fort de la rentrée, cet évènement doit s’ancrer durablement, à l’instar de la fête de la musique, dans le calendrier national, tous les 14 septembre.
 
@@ -464,7 +454,6 @@ Dans la continuité des plans équipements qui ont été menés de 2022 à 2025,
 - Par le renforcement de la politique de formation et d’emploi dans le sport Le 30 juin 2025, le bilan du Grenelle de l’emploi et des métiers du sport s’appuie sur trois objectifs : l’amélioration de la qualité des emplois dans le sport, la simplification de l’accès aux emplois et aux formations et le renforcement de l’attractivité des métiers du sport. Cet événement a permis de dresser le bilan de la feuille de route interministérielle pour l’emploi et l’insertion par le sport lancé en novembre 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 Pour mettre en avant la contribution du bénévolat et du volontariat, le ministère chargé des sports déploie une campagne de valorisation des compétences des bénévoles. Le soutien à la filière de l’économie du sport contribue à une transformation de l’offre sportive pour mieux répondre aux besoins de nouveaux publics. Il s’agit notamment d’encourager l’innovation à travers les technologies numériques au service du développement des pratiques, y compris le e-sport. L’ANS y participe pleinement.
 
@@ -493,7 +482,6 @@ L’année 2025 a permis d’établir un premier bilan de la mise en œuvre des 
 ##### INDICATEUR 2.2 : Indépendance financière des fédérations sportives
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 ##### OBJECTIF 3 : Conforter le rang de la France parmi les grandes nations sportives et favoriser l'insertion professionnelle des sportifs de haut niveau
 
@@ -514,7 +502,6 @@ L’année 2025 a permis d’établir un premier bilan de la mise en œuvre des 
 ##### INDICATEUR 5.1 : Proportion de diplômés qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -539,7 +526,6 @@ Les personnes socialement défavorisées pratiquent moins d’activités sportiv
 Le ministère s’intéresse, en coordination avec d’autres acteurs, à des leviers d’action permettant d’infléchir ces tendances et déploie des stratégies sectorielles associant l’ensemble des parties prenantes tel que la stratégie nationale sport-santé 2019/2024 et la stratégie nationale sport-handicaps 2020/2024. Cette stratégie a été reconduite sur la période 2025-2030, et se traduit par la valorisation et la diffusion de « bonnes pratiques », la mise en place de processus d’évaluation, d’observation, de diagnostics, l’animation de réseaux assurés avec l’appui des pôles ressources nationaux.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -579,7 +565,6 @@ Les sous-indicateurs 1.1 « Taux de licences des jeunes de 14 à 20 ans », 1.2 
 - le nombre de licences annuelles féminines pour 100 habitantes est de 19 en 2024 (6,7 millions de licences annuelles pour 35,3 millions d’habitantes) ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 - le nombre de licences annuelles pour 100 habitants en quartiers prioritaires de la politique de la ville (QPV) en 2023 est estimé à 12,4 selon la géographie 2015 des QPV (0,65 million de licences annuelles pour une population estimée de 5,3 millions d’habitants), et à 13,7 selon la géographie 2024 des QPV (0,79 millions de licences annuelles pour une population estimée de 5,7 millions d’habitants) ;
 
@@ -624,7 +609,6 @@ Mode de calcul : part de crédits de la part territoriale consacré aux publics,
 Les crédits déconcentrés alloués par l’ANS (indicateur 1.2) constituent un soutien à des associations locales dont l’action met en œuvre les priorités ministérielles pour la réduction des inégalités territoriales, sociales, économiques et physiques, le soutien à l’emploi sportif et la promotion du sport comme facteur de santé.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Le sous-indicateur 1.2.4 « Part de l’enveloppe budgétaire consacrée à la professionnalisation / total des moyens mobilisés dans le cadre des Projets sportifs territoriaux » a été créé.
 
@@ -668,7 +652,6 @@ Cet indicateur mesure le résultat de l’effort réalisé par les fédérations
 Les cibles 2026, 2027 et 2028 sont appréhendées à ce stade avec une relative stabilité, notamment en raison de fragilité structurelle pour celles qui sont identifiées comme étant fragiles ou dégradées.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -704,7 +687,6 @@ Au niveau mondial, le sport de compétition est l’objet d’une concurrence to
 La qualité de « sportif de haut niveau- SHN » fait l’objet d’une reconnaissance juridique. Ainsi, sont considérés comme SHN – stricto sensu – les sportifs classés par le ministère chargé des sports dans les catégories « Élite »,
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 « Senior », « Relève » et « Reconversion ». Cette définition s’accompagne de l’octroi de certains droits : faire acte de candidature aux concours administratifs sans remplir les conditions de diplôme exigées, accéder aux grades et emplois publics de l’État et des collectivités territoriales sans se voir opposer de limite d’âge, bénéficier d’aides personnalisées de l’État. L’efficacité du dispositif repose sur un contingentement du nombre de sportifs inscrits sur les listes établies par le MSJVA.
 
@@ -755,7 +737,6 @@ Le sous-indicateur 3.1.3 « Rang sportif apprécié à partir des résultats des
 Le nombre de médailles obtenues par la France varie en fonction du nombre de compétitions de référence organisées lors de l’année. Certaines fédérations internationales n’organisent pas de championnats du monde tous les ans mais tous les deux ans, en alternance avec les championnats continentaux. Il s’agit notamment de la natation et de l’athlétisme qui représentent à elles deux 30 % des titres olympiques. Plus de 200 pays intègrent ce classement en ayant obtenu au moins une médaille.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 Pour l’année 2026, les cibles tiennent compte :
 
@@ -800,7 +781,6 @@ Les données utilisées pour renseigner cet indicateur sont issues au départ d�
 Par la suite, une enquête est diligentée auprès des directeurs techniques nationaux (responsables de l’inscription en listes ministérielles) afin de connaître la situation socioprofessionnelle deux ans après la sortie de liste.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -835,7 +815,6 @@ Source des données : Bureau Éthique sportive et protection des publics – Dir
 Mode de calcul : le nombre de sportifs de haut niveau, de sportifs des collectifs nationaux ou de sportifs classés « espoirs » est celui des inscrits sur les listes arrêtées par le ministre des sports. Seuls les sportifs inscrits sur la liste « reconversion » peuvent être exclus de l’obligation de suivi médical.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 Le recensement du nombre de sportifs de haut niveau, de sportif(ive)s des collectifs nationaux et de sportifs classés « espoirs » ayant bénéficié d’un suivi médical est issu d’une enquête spécifique menée en février 2020 et août 2024 par la Direction des sports auprès des fédérations sur la base de leur déclaration en croisant les données avec la base de données nationale des sportifs listés. Un suivi médical complet se définit par la réalisation de l’ensemble des examens fixés par la réglementation et les fédérations en fonction de la discipline et de l’âge du sportif. Dès lors qu’il manque un suivi médical, il est considéré comme partiel.
 
@@ -871,7 +850,6 @@ Sous la supervision de l’Agence mondiale antidopage, l’AFLD veille à ce que
 Pour les sportifs ne pratiquant pas un sport de haut niveau, la lutte contre le dopage demeure un sujet de santé publique. Moins nombreux, ces contrôles bénéficient néanmoins du travail de renseignement et de la mise en œuvre des enquêtes antidopage. La prévision 2026 est maintenu à 80 % et tient compte de l’objectif de poursuite des efforts réalisés pour cette catégorie de sportifs qui reste significative au sein de la population française.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 #### INDICATEUR
 
@@ -909,7 +887,6 @@ La sécurité des pratiquants et du public est l’une des missions régaliennes
 Dans ce même objectif de sécurité des pratiquants, et notamment des publics jeunes, le MSJVA s’assure de l’honorabilité des personnes en charge de l’encadrement des activités sportives (dirigeants d’établissements, exploitants, entraîneurs, arbitres, etc…) au travers d’une vérification des antécédents judiciaires. La création de l’indicateur 4.3 « Protection des publics » participe à la prévention par le sport et à la protection des sportifs. Les sous-indicateurs ont été créés pour mesurer le contrôle des établissements d’activités physiques et sportives et de leurs encadrants.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Adapter la formation aux évolutions des métiers
 
@@ -948,7 +925,6 @@ La définition des cibles de 2024 à 2027 table sur une légère croissance du f
 La prévision actualisée concernant la « proportion de diplômés BPJEPS, spécialité « Éducateur sportif » qui occupent un emploi en rapport avec la qualification obtenue après la délivrance du diplôme » est de 80 % pour 2026.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -989,7 +965,6 @@ La prévision actualisée concernant la « proportion de diplômés BPJEPS, spé
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t209 pages=34 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1058,7 +1033,6 @@ La prévision actualisée concernant la « proportion de diplômés BPJEPS, spé
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t486 pages=35 -->
 - **Titre** : TAXES AFFECTEES PLAFONNEES
@@ -1078,7 +1052,6 @@ Prélèvement sur les paris sportifs en ligne de la FDJ et des nouveaux opérate
 Taxe sur la cession de droits d’exploitation audiovisuelle des manifestations sportives : Depuis l’entrée en vigueur du II de l’article 59 de la loi n° 99-1172 du 30 décembre 1999 de finances pour 2000, une contribution au taux de 5 % est prélevée sur les cessions de droits de diffusion télévisuelle des manifestations ou compétitions sportives. La loi n° 2019-812 du 1er août 2019 relative à la création de l’ANS lui a affecté le produit de cette taxe. Les paramètres d’évolution du rendement de la « taxe Buffet » dépendent de deux composantes essentielles :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 - la force de marché des détenteurs de droits : l’assiette étant assise sur le produit de la commercialisation des droits d’exploitation audiovisuelle des compétitions sportives, l’évolution du rendement est fortement connectée à la force de marché des détenteurs des droits. Elle dépend surtout de la structure du marché du spectacle sportif, dont la configuration a fortement évolué au cours des cinq dernières années avec, d’une part la réduction du nombre d’éditeurs de télévision payante candidats à l’acquisition de droits sportifs, d’autre part l’entrée sur le marché de nouveaux opérateurs de plateformes de diffusion, aux fortes capacités d’investissement mais recherchant un retour à très court terme ;
 
@@ -1118,10 +1091,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1158,7 +1129,6 @@ Cette évolution s’explique essentiellement par :
 Pour 2026, les crédits consacrés à la masse salariale des CTS s’élèvent à 134,34 M€ en AE=CP, dont 41, 2 M€ au titre du CAS pensions, représentant entre la LFI 2025 et le PLF 2026 une augmentation de 1,96 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -1197,7 +1167,6 @@ Pour 2026, les crédits consacrés à la masse salariale des CTS s’élèvent �
 Le schéma d’emplois du programme « Sport » prévoit une baisse de 26 ETP en 2026.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -1250,7 +1219,6 @@ La répartition des emplois par action est issue des lettres de mission des cons
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t113 pages=41 -->
 | Catégorie – Militaires – Ouvriers de l'État (subvention d'équilibre au FSPOEIE) – Autres (Cultes et subvention exceptionnelle au CAS Pensions) Cotisation employeur au FSPOEIE Autres cotisations | LFI 2025 13 672 038 | PLF 2026 44 137 12 227 532 |
@@ -1301,14 +1269,12 @@ Le montant prévisionnel du CAS « Pensions » tient compte de la hausse du taux
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 Le PLF 2026 est construit sur l’hypothèse d’une valeur de point fonction publique de 59,0734 €. La ligne « Débasage de dépenses au profil atypique » correspond au retraitement de l’impact du paiement différé en 2025 de l’indemnité de fonctions, de sujétions et d’expertise (IFSE) au titre de 2024 des directeurs techniques nationaux (DTN) et entraîneurs nationaux (EN) détachés sur contrat (-0,68 M€ HCAS pensions) ainsi que diverses autres dépenses (+0,11 M€). Les montants inscrits dans la ligne « Autres » de la rubrique « rebasage de dépenses au profil atypique » correspondent à l’indemnité rupture conventionnelle (0,03 M€).
 
 La ligne « Autres variations des dépenses de personnels » correspond à la mise en œuvre de la protection sociale complémentaire (PSC) santé et prévoyance (0,43 M€) ainsi qu’à diverses autres dépenses et mesures d’économies prévues sur 2026 (-0,12 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1354,7 +1320,6 @@ La ligne « Autres variations des dépenses de personnels » correspond à la mi
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t130 pages=44 -->
 - **Titre** : Contrat de convergence et de transformation 2024-2027
@@ -1398,14 +1363,12 @@ Totaux 420 087 195 128 915 533 128 065 533 43 752 957
 Les clés d’ouverture des crédits de paiement sur AE 2026 indiquées dans l’échéancier ci-dessus sont très globales, et s’appliquent à l’ensemble du programme 219 « Sport », où prédominent très largement les crédits d’intervention (plus des ¾ des crédits du programme hors titre 2, hors programmes équipements sportifs de proximité) pour lesquels la budgétisation est en AE = CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Il convient également de signaler que les plans équipements Génération 2024 et 5 000 équipements de proximité, pour lesquels aucun paiement n’interviendra en raison de leur clôture en 2025, produiront un niveau de restes à payer de 133,2 M€ ne reflétant pas la réalité de la situation du programme. Un apurement des engagements réalisées avant 2025 et n’ayant pas vocation à faire l’objet de paiements sera nécessaire. C’est également le cas des restes à payer théoriques pour 18,6 M€ issus du dispositif de la billetterie « COVID », pour lesquels des indus ont fait l’objet de remboursements.
 
 Par conséquent ces clés sont théoriques au regard de l’analyse qui précède.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1446,7 +1409,6 @@ Les crédits de fonctionnement courant alloués à cette action (2,89 M€ en AE
 - la participation de l’État au recensement des équipements sportifs (0,46 M€ en AE=CP). Il s’agit de poursuivre la mise en œuvre, par les services déconcentrés, du recensement des équipements sportifs (RES). Ce recensement est au cœur des problématiques d’aménagement du territoire. Il s’agit de l’un des outils d’observation permettant aux maîtres d’ouvrage d’élaborer des stratégies partagées ayant pour objectifs de doter le pays des équipements structurants et de veiller à réduire les déséquilibres territoriaux ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 - la pérennisation de l’enquête lancée en 2018 sur la pratique sportive en France (0,13 M€ en AE=CP). La maîtrise d’œuvre de cette enquête est assurée par l’Institut de la jeunesse et de l’éducation populaire (INJEP), service relevant du ministère des Sports, de la jeunesse et de la vie associative (MSJVA) ;
 
@@ -1485,7 +1447,6 @@ Le montant des crédits d’intervention s’élève à 96,85 M€ en AE et 96,9
 Agence nationale du sport (46,64 M€ en AE=CP)  : Cela représente une baisse -108,61 M€ en AE et de -8,61 M€ en CP par rapport à la LFI 2025, principalement en raison de la clôture des plans d’équipements Génération 2024 et 5 000 équipements de proximité. La baisse des autorisations d’engagement reflète l’évolution budgétaire classique d’un programme d’investissement tel que le plan d’équipement Génération 2024. La couverture des restes à payer au titre du plan d’équipement sera autofinancée par l’ANS.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Autres dispositifs faisant l’objet d’une refonte (43,47 M€ en AE=CP) :
 
@@ -1516,7 +1477,6 @@ Agence nationale du sport (46,64 M€ en AE=CP)  : Cela représente une baisse -
 - les conférences régionales du sport, organisées chaque année et représentant, en 2026, 0,08 M€ en AE et 0,1 M€ en CP.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 #### ACTION (59,7 %)
 
@@ -1554,7 +1514,6 @@ L’ANS contribue à cet objectif, notamment par le biais de la conclusion des c
 Dans le cadre d’un nouveau volet « optimisation de la performance », l’Agence est appelée à développer des programmes d’accompagnement transverses à destination des fédérations, de leurs sportifs et de leurs entraîneurs, permettant d’aller chercher un avantage concurrentiel pour progresser durablement et contribuer de manière significative au tableau des médailles, lors des grandes échéances olympiques et paralympiques, mondiales ou européennes. Le domaine du sport de haut niveau repose sur des critères bien établis qui sont : la reconnaissance du caractère de haut niveau des disciplines sportives, les compétitions de référence, la liste des SHN et les projets de performance fédéraux (PPF) qui ont succédé aux parcours de l’excellence sportive (PES). Il s’appuie sur le réseau existant des 1 429 ETPT CTS auprès des fédérations sportives (effectif correspondant au plafond d’emplois inscrit au PLF 2026).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 L’INSEP est chargé de l’animation du réseau du sport de haut niveau, constitué des établissements publics du ministère et des structures retenues dans le cadre des parcours de l’excellence sportive des fédérations sportives. Cette mission s’est considérablement renforcée avec la conduite de plusieurs actions dans le cadre du réseau « Grand INSEP ».
 
@@ -1581,7 +1540,6 @@ Sur le partenariat public-privé (PPP) INSEP, la projection sur la période 2023
 - l’application d’une évolution indicielle des prix de 2 % par an entre 2024 et 2027 applicable aux loyers L2, L3 et L4.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 Au total les crédits consacrés au PPP, intégrant le PPI, représentent 12,44 M€ en AE=CP sur le titre 3 (16,91 M€ en AE=CP tous titres confondus).
 
@@ -1618,7 +1576,6 @@ Des éléments de présentation complémentaires figurent dans la partie « Opé
 Les crédits d’investissement concernent notamment l’amortissement du contrat PPP de l’INSEP qui permet la réalisation des travaux relatifs à la partie Sud de l’établissement et les subventions pour charges d’investissement des Écoles nationales du sport et de l’INSEP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 - Loyer PPP et travaux dans la zone Nord de l’INSEP (2,16 M€ en AE et 4,47 M€ en CP) : Pour 2026, l’amortissement du loyer d’investissement/financement (dit L1) en titre 5 est fixé à 2,2 M€ en AE et 3,2 M€ en CP. Le montant de l’enveloppe dédiée aux travaux de la zone Nord de l’INSEP est de 1,3 M€ en CP. Dans le cadre du contrat PPP, signé fin 2006, la rénovation de la partie Nord du site, qui comprend les locaux d’hébergement, de formation et d’administration, a été confiée à la société Sport Partenariat. Selon les termes du contrat, le ministère doit verser à la société titulaire un loyer destiné à compenser l’investissement, son financement et la maintenance/exploitation du bâtiment (s’agissant de la prestation de maintenance/exploitation, le loyer est assimilé d’un point de vue comptable à une dépense de fonctionnement, de même que la somme due au titre des charges financières – voir supra).
 
@@ -1645,7 +1602,6 @@ La subvention de fonctionnement est consacrée :
 4) la prise en charge des cotisations retraite des SHN éligibles à ce dispositif, instauré par l’article L.351-3 du code de la sécurité sociale complété par l’article 85 de la loi de financement de la sécurité sociale pour 2012, est fixée à 2,5 M€ en AE=CP ; 5) le dispositif de couverture au titre des accidents du travail et maladies professionnelles des SHN, qui voit son montant reconduit à 3 M€ en AE=CP ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 6) le financement de l’exploitation du dispositif de dépollution des terrains assuré par le concessionnaire du Stade de France (dispositif incombant à l’État conformément au contrat de concession du Stade de France), pour un montant reconduit à 0,27 M€ en AE=CP ;
 
@@ -1658,7 +1614,6 @@ La subvention de fonctionnement est consacrée :
 11) la reconduction de la dotation de 0,1 M€ en AE=CP, au titre de l’entretien et de la maintenance du portail France.sport créé en 2023. Ce dispositif est un outil commun dont la vocation première est de fédérer les acteurs du haut niveau autour d’un nom de domaine rassemblant le sport français et d’offrir des services personnalisés aux sportifs en leur apportant des réponses sur leurs préoccupations en matière de reconversion, d’insertion-professionnelle, de droits des SHN et de demandes d’accompagnements ; 12) une mesure nouvelle de 7,2 M€ en AE=CP, au titre des primes des médaillés olympiques et paralympiques dans le cadre des jeux olympiques et paralympiques d’hiver 2026 à Milan et Cortina d’Ampezzo.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (5,9 %)
 
@@ -1695,7 +1650,6 @@ La SNSS a pour objectif de lutter contre :
 - les inégalités dans l’accès aux APS, en favorisant l’accès à toutes et tous sur l’ensemble du territoire,. Cette stratégie est structurée autour de trois axes visant à :
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 - renforcer et diffuser les connaissances sur les domaines du sport et de la santé ;
 
@@ -1718,7 +1672,6 @@ La prévention du dopage est une mission assurée par l’État. Les médecins c
 Le ministère a présenté le plan national de prévention du dopage 2019-2024 qui a permis d’améliorer la formation des sportifs et des acteurs de la prévention. Dans ce cadre, un travail de construction d’un module de e-learning à destination de l’ensemble des sportifs listés a été engagé. Il a été mis en ligne avec le renouvellement des listes ministérielles de sportifs 2020.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 L’implication des fédérations dans ce domaine devant être renforcée, un guide d’accompagnement à l’élaboration d’une politique de prévention du dopage à destination des fédérations a été présenté dès l’automne 2020. Le ministère a en notamment réaffirmé la position des Conseillers régionaux antidopage (CORAD) dans la lutte contre les trafics de substances dopantes avec la publication de deux instructions en 2020 et 2024, ayant pour objectif de renforcer le rôle des CORAD dans la lutte contre les trafics et, corrélativement, dans sa prévention. Des travaux relatifs à l’établissement d’une norme relative à la prévention du dopage dans les espaces de loisir marchands ont également été engagés avec l’Agence française de normalisation et financés par le MSJVA. Contrôle des conditions de pratique des APS, sécurité des équipements sportifs
 
@@ -1745,7 +1698,6 @@ Les crédits de fonctionnement courant de cette action inscrits au PLF 2026 s’
 La subvention pour charges de service public d’un montant de 0,20 M€ en AE=CP en faveur de l’INSEP est reconduite au PLF 2026. Elle est consacrée au suivi médical et épidémiologique des SHN, et plus précisément en faveur de l’Institut de recherche biomédicale et d’épidémiologie du sport (IRMES), placé notamment sous la tutelle de l’INSEP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ##### DEPENSES D’INTERVENTION
 
@@ -1774,7 +1726,6 @@ Les crédits d’intervention mobilisés pour cette action s’élèvent à 24,8
 - des maisons sport santé (MSS) à hauteur de 6 M€ en AE=CP. Les MSS sont réunies dans un réseau national du sport-santé et identifiées sur l’ensemble du territoire et représentent une grande variété de structures. Pour se prévaloir du titre de « MSS », une structure doit se voir délivrer une habilitation administrative par les services régionaux du ministère des Sports (DRAJES) et du ministère de la santé (ARS). L’objectif associé aux MSS est de prendre en charge et d’accompagner les publics vers une pratique d’activité physique durable, grâce à des programmes sport-santé personnalisés ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 - d’un appel à projet à destination des fonctions publiques d’État et hospitalière, et de l’enseignement supérieur pour 1 M€ en AE=CP. Ce dispositif a pour ambition de promouvoir les activités physiques et sportives en milieu professionnel, dans une logique d’engagement des employeurs afin de :
 
@@ -1816,7 +1767,6 @@ Un soutien est apporté aux initiatives qui concourent à la promotion du sport,
 Des études prospectives, quantitatives et qualitatives, en matière d’emploi et de formation dans le domaine des métiers du sport sont menées par les DRAJES. Ces études apportent des éléments stratégiques permettant d’apprécier l’évolution des métiers dans le champ du sport et de contribuer à mesurer l’opportunité d’adapter ou de créer de nouvelles spécialités, mentions ou qualifications. Création, mise en œuvre et contrôle des certifications adaptées aux besoins des branches professionnelles
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 Les certifications sont créées en lien avec les partenaires sociaux de la commission professionnelle consultative (CPC) des métiers du sport et de l’animation, afin de favoriser leur reconnaissance sur le marché du travail. Les services déconcentrés mettent en œuvre et contrôlent les dispositifs de certification, validation des acquis de l’expérience professionnelle et d’organisation des examens (jurys) conduisant à l’ensemble des diplômes délivrés par le ministère. Mise en œuvre et contrôle des actions de formation professionnelle
 
@@ -1855,7 +1805,6 @@ L’École des Cadres du sport (EDC) a pour objectif d’améliorer la formation
 - assurer le diagnostic des besoins de formation et l’évaluation de l’offre.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 Pour déployer une dynamique à la hauteur de ses ambitions, l’école des cadres doit s’assurer d’un contact permanent avec les acteurs sur les territoires. Elle se doit ainsi de développer des collaborations par un travail en réseau avec les cadres auxquels son action est destinée.
 
@@ -1888,7 +1837,6 @@ Cette dotation concerne cinq établissements : l’Institut français du cheval 
 4) une partie des dépenses de fonctionnement courant des Écoles pour 0,49 M€, en AE=CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 ##### DEPENSES D’INTERVENTION
 
@@ -1907,7 +1855,6 @@ Cette économie de -0,2 M€ en AE=CP porte sur les rémunérations versées par
 - de l’organisation de sessions de regroupement des partenaires impliqués dans la promotion des métiers du sport au niveau local (0,8 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1955,7 +1902,6 @@ Cette économie de -0,2 M€ en AE=CP porte sur les rémunérations versées par
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 <!-- tableau id=p063-t151 pages=63 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -1977,7 +1923,6 @@ Cette économie de -0,2 M€ en AE=CP porte sur les rémunérations versées par
 Dans le cadre du PLF 2026, le plafond d’emplois intègre d’une part l’extension en année pleine en 2026 du schéma d’emplois 2025, à hauteur de -3 ETPT sur l’INSEP, et d’autre part un schéma d’emplois de -4 ETP sur l’ANS.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2006,7 +1951,6 @@ Dans le cadre d’une profonde évolution du modèle sportif français, cette de
 - le collège des représentants des acteurs économiques, qui détient 10 % des droits de vote. Sur le volet sport de haut niveau, le collège des représentants de l’État détient la majorité des voix. Les orientations de la convention d’objectifs et de moyens (COM) 2020-2024 de l’ANS ont servi de cadre de référence aux projets sportifs territoriaux (PST) établis par les conférences régionales du sport, prévues à l’article L.112-14 du code du sport. Ces PST associent à la fois des représentants de l’État, des collectivités territoriales et des acteurs du monde sportif et du monde économique. Une nouvelle COM sera établie sur le fondement des bilans et évaluation de l’action de l’ANS menés en 2024 et 2025.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 ##### Perspectives 2026
 
@@ -2045,7 +1989,6 @@ Le montant des taxes affectées perçues par l’ANS est fixé à 240,1 M€ ava
 - contribution sur la cession à un service de télévision des droits de diffusion de manifestations ou de compétitions sportives dite « Taxe Buffet » pour 59,7 M€.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2079,7 +2022,6 @@ L’ENVSN développe une offre de formations aux métiers de la voile et des spo
 ##### L’École nationale des sports de montagne (ENSM)
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 L’École nationale des sports de montagne (ENSM) est un établissement public administratif créé par décret du 12 novembre 2010. Elle compte deux sites : l’École nationale de ski et d’alpinisme (ENSA) à Chamonix (Haute-Savoie) et le Centre national de ski nordique et de moyenne montagne (CNSNMM) à Prémanon (Jura). Ces deux sites fonctionnent en synergie depuis le 1er septembre 2009.
 
@@ -2102,7 +2044,6 @@ L’ENVSN est dans une phase d’évolutions statutaires. Un projet de décret e
 L’activité de la formation professionnelle est la première mission de l’ENSM. Cette activité a été fortement impactée depuis 2023 par la réforme de la formation professionnelle initiée par le ministère en charge de sports avec l’entrée en vigueur de nouveaux formats de diplômes à organiser sur trois exercices (2023,2024, 2025). Cet accroissement d’activité, à effectifs constants, nécessite des aménagements structurels et organisationnels.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p068-t151 pages=68 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2146,7 +2087,6 @@ Les crédits prévus au PLF 2026 au titre de la subvention pour charges d’inve
 ##### Missions
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 L’Institut national du sport, de l’expertise et de la performance (INSEP) est un établissement public scientifique culturel et professionnel (EPSCP) constitué sous la forme d’un « grand établissement » au sens de l’article L717-1 du code de l’éducation.
 
@@ -2171,7 +2111,6 @@ Les missions exercées par l’INSEP visent à assurer, en liaison avec les féd
 - la création, par l’INSEP, du Réseau Francophone de Recherche en Médecine du Sport (ReFORM)) composés de 5 centres médicaux situés en France, Suisse, Luxembourg, Belgique, Canada, dont les compétences sont reconnues dans le domaine de la prévention des blessures et la protection de la santé de athlètes. ReFORM a été agréé centre de recherche du CIO en 2018. Fort de ce label, l’INSEP a initié depuis 2019 des programmes de recherche novateurs en matière de prévention des maladies et des blessures ;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 - des actions menées en matière de relations internationales et de coopération, visant à promouvoir et à développer l’échange d’expertise et de savoir-faire en matière de performance sportive. Ces échanges favorisent la mise en œuvre de projets innovants facilitant l’accueil des délégations étrangères dans le respect des projets de performance fédéraux.
 
@@ -2206,7 +2145,6 @@ Néant
 Du fait de redéploiements en gestion, le montant de subvention pour charges d’investissement de l’INSEP est prévu à 0,5 M€ en 2026.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2244,7 +2182,6 @@ Le MNS s’est engagé dans une politique de diversification des offres pour tou
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 Le MNS dispose d’un conseil d’administration qui se réunit en moyenne trois fois par an avec la présence des ministères de tutelles (ministère de la culture et chargé des sports). Il est assisté d’un comité d’orientation - instance scientifique – qui émet des avis sur les orientations culturelles de l’établissement et sur l’ensemble de ses activités. Il évalue l’accomplissement de ses différentes missions.
 
@@ -2277,7 +2214,6 @@ Néant
 La subvention pour charge de service public du Musée national du sport reste stable pour 2026.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -2301,7 +2237,6 @@ La subvention pour charge de service public du Musée national du sport reste st
 # PROGRAMME 163 : Jeunesse et vie associative
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2326,7 +2261,6 @@ Pour accompagner les jeunes vers l’émancipation, le programme met également 
 Le dispositif « 1 jeune, 1 mentor » ambitionne de consolider le nombre de jeunes qui bénéficient de l’accompagnement d’un mentor (étudiant, professionnel en exercice ou retraité), pendant leur parcours scolaire, dans leurs choix d’orientation ou en phase d’insertion professionnelle. Ce plan national de soutien au mentorat apporte un appui concret aux associations dans l’accompagnement des jeunes. La dotation prévue au PLF 2026 est de 24,5 M€. Parallèlement, l’accès des jeunes à l’information, dans tous les domaines, est une condition nécessaire à leur émancipation en matière d’emploi, mais aussi de logement, de santé, de culture, de loisirs. À cette fin, le ministère de l’Éducation nationale, de l’enseignement supérieur et de la recherche (MENESR) s’appuie sur le réseau Information Jeunesse, réparti sur l’ensemble du territoire. Il permet de délivrer une information à la fois généraliste et précise grâce à 1 300 points d’accueil. En 2026, plus de 7 M€ seront consacrés à cette politique. La mobilité internationale est également un facteur important d’intégration sociale et professionnelle des jeunes, dont ils tirent des bénéfices à la fois personnels et professionnels. La mobilité et l’engagement favorisent l’acquisition de compétences socio- professionnelles et la découverte d’une autre culture. Le MENESR dispose d’importants leviers d’intervention dans ce domaine : le service civique, mais également les programmes portés par deux offices internationaux – l’Office franco-allemand pour la jeunesse (OFAJ) et l’Office franco-québécois pour la jeunesse (OFQJ) pour lesquels 18,3 M€ sont prévus en 2026– ainsi que par l’agence Erasmus + Jeunesse & Sports (0,3 M€ prévus dans le PLF 2026). En 2026, le service national universel ne disposera plus de crédit.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 ##### Pour conforter les actions d’éducation populaire
 
@@ -2349,7 +2283,6 @@ Par ailleurs, le FDVA consacrera également 25 M€ au soutien au fonctionnement
 En outre, une quote-part des sommes acquises à l’État au titre des comptes bancaires inactifs est affectée au FDVA depuis 2021. En 2026, la prévision des moyens alloués au FDVA grâce à ce dispositif est estimée à 35 M€.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, l’État contribue fortement au développement de la vie associative à l’aide de différents dispositifs fiscaux relevant, soit du régime applicable aux organismes (les associations loi de 1901 ne sont en principe pas soumises aux impôts commerciaux), soit d’incitations fiscales aux dons. Pour 2026, le total de ces mesures, rattachées au programme 163, s’élève à 4,2 Md€.
 
@@ -2370,7 +2303,6 @@ Enfin, l’État contribue fortement au développement de la vie associative à 
 ##### INDICATEUR 3.1 : Rapport entre le nombre de contrôles effectués et le nombre d'accueils
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2403,7 +2335,6 @@ L’indicateur 1.1 vise à déterminer la part de jeunes ayant moins d’opportu
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -2450,7 +2381,6 @@ Un taux supérieur à 100 % signifie que les jeunes en QPV sont surreprésentés
 Le service national universel ne disposera d’aucun crédit en 2026. Dans l’attente de la réforme du dispositif, aucune cible n’est donc fixée pour cet indicateur à partir de 2026.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 #### OBJECTIF 2 – Soutenir le développement de la vie associative
 
@@ -2495,7 +2425,6 @@ Sous indicateur 2.1.3 :
 numérateur : nombre d’associations employant au plus deux salariés parmi celles qui bénéficient de subvention au titre du fonds pour le développement de la vie associative (FDVA) dans le cadre du soutien au fonctionnement et aux innovations des associations ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 dénominateur : nombre total d’associations ayant bénéficié d’une subvention au titre du FDVA dans le cadre du soutien au fonctionnement et aux innovations des associations.
 
@@ -2532,7 +2461,6 @@ Précisions méthodologiques
 Source des données :
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Nombre total d’accueils : extraction du système d’information relatif aux accueils de mineurs (SIAM).
 
@@ -2553,7 +2481,6 @@ Le périmètre couvert par l’indicateur a évolué en 2025. Il valorise désor
 L’ajustement de cet indicateur permet de mieux rendre compte de la mise en œuvre des plans départementaux de protection des mineurs en accueil collectif de mineurs (ACM) identifiant les priorités départementales et les objectifs à atteindre en matière d’évaluation et de contrôle. L’évolution du taux de contrôle est notamment liée à une mobilisation accrue des services déconcentrés. A ce titre, les renforts en effectifs, tels que le réseau jeunesse engagement et sports, contribuent à l’amélioration de l’indicateur. Une stabilisation est prévue à compter de 2028.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2594,7 +2521,6 @@ L’ajustement de cet indicateur permet de mieux rendre compte de la mise en œu
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t209 pages=85 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2642,7 +2568,6 @@ L’ajustement de cet indicateur permet de mieux rendre compte de la mise en œu
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2680,10 +2605,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2726,7 +2649,6 @@ Par ailleurs, la dotation relative au soutien national aux associations agréés
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -2770,7 +2692,6 @@ Aucun recrutement n’est nécessaire pour le SNU en 2026.
 En 2026, le SNU ne disposera d’aucun emploi.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t151 pages=90 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2833,12 +2754,10 @@ En 2026, le SNU ne disposera d’aucun emploi.
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 Aucun crédit n’est inscrit au titre du SNU au PLF 2026.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2876,7 +2795,6 @@ Totaux 661 640 612 22 176 986 0 0
 L’exécution du programme 163 est réalisée en AE=CP. Néanmoins, des restes à payer structurels sont constatés chaque année. Les restes à payer estimés pour la fin de l’exercice 2025 correspondront, pour l’essentiel, à des dépenses de fonctionnement des start-up d’État et sur d’autres dispositifs. Il est attendu un reste à payer de 2,5 M€.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 ### Justification par action
 
@@ -2908,7 +2826,6 @@ Les crédits prévus au PLF 2026 sont maintenus par rapport à la LFI 2025 à ha
 La plateforme numérique « JeVeuxAider.gouv.fr par la réserve civique » et « l’API (application programming interface) engagement » sont deux services publics numériques destinés à développer et promouvoir l’engagement en France.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 JeVeuxAider.gouv.fr est la plateforme publique du bénévolat, proposée par la Réserve Civique. Elle met en relation celles et ceux, âgés de plus de 16 ans, qui veulent agir pour l’intérêt général avec les associations, acteurs publics et collectivités territoriales qui ont besoin de bénévoles. Elle est aujourd’hui un outil de mobilisation dans le cadre du quotidien (distributions alimentaires, soutien scolaire, etc.), et dans le cadre d’événements exceptionnels comme lors de la crise sanitaire, ou encore avec l’accueil des déplacés venus d’Ukraine. Depuis le lancement de cette plateforme en mars 2020, plus de 680 000 bénévoles et 17 000 organisations (associations, collectivités territoriales, organisations publiques…) se sont inscrits partout en France. La plateforme propose plus de 20 000 missions de bénévolat.
 
@@ -2925,7 +2842,6 @@ Lancé en 2018, le Compte Asso vise à devenir le guichet centralisé des démar
 Cette mutualisation des outils engendre des économies et se concrétise par le développement et le déploiement d’une offre de service interministérielle « Le Compte Asso – Osiris », principalement axée sur les demandes de subvention. Au fur et à mesure, d’autres administrations choisissent cet outil et lui apportent une plus grande visibilité (l’Agence nationale du sport et l’Agence nationale de la cohésion des territoires pour les demandes de subvention, la Direction des sports pour le « Pass’Sport » ou encore la Direction générale de la cohésion sociale). Cette offre de service s’est également enrichie depuis 2021 de l’outil « Data-Subvention », qui permet aux services instructeurs d’avoir une vision transversale et consolidée de l’ensemble des subventions versées par l’État. Cet outil est réalisé par une start-up d’État, dont un des objectifs majeurs est également de collecter les données relatives aux subventions versées par les collectivités territoriales. L’ensemble de ces outils s’appuie sur des briques logicielles communes et évolutives, facilement mutualisables. Parmi les nouveaux services en cours de développement dont le déploiement sera généralisé en 2026, une base de données centralisée des agréments ministériels de l’État et d’outils communs pour les instruire sera constituée. Le lancement de ce service, prévu initialement en 2025, a été retardé en raison de l’obligation de refonte DSFR (système de design de l’État) et RGAA (Référentiel général d’amélioration de l’accessibilité) du Compte Asso. Cette refonte étant conséquente en matière de coût et d’impact sur les outils, elle a été répartie sur les exercices 2025 et 2026.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 Par ailleurs, la généralisation de l’interface Osiris – Chorus pour les demandes de paiement (DP) est prévue pour 2026. Cette interface a été mise en service pour les DP de la Politique de la Ville en 2025. Couplée à des outils de gestion des tiers efficaces, elle génère un gain de temps majeur dans les traitements de mise en paiement des subventions.
 
@@ -2952,7 +2868,6 @@ En moyenne, le FDVA Formations permet le financement annuel de près de 2 000 as
 - Fonctionnement et innovations – Fonds de développement de la vie associative (FDVA) : 25 000 000 € (AE=CP) Le FDVA s’est vu confier, par la loi de finances pour 2018, la responsabilité d’attribuer aux associations dans les territoires une part (25 M€) des fonds anciennement versés au titre de la réserve parlementaire. Le FDVA doit permettre le financement global du fonctionnement d’une association ou la mise en œuvre de projets ou d’activités qu’elle a créées dans le cadre du développement de nouveaux services à la population. Les associations de tous les secteurs peuvent en bénéficier. Les projets retenus sont destinés à irriguer le tissu associatif local.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 En 2026, les prévisions de recettes issues de l’application de l’article 272 de la loi de finances pour 2020 sont évaluées à environ 35 000 000 €, soit un niveau deux fois plus élevé que celui constaté avant la majoration de la quote-part des comptes inactifs affectés au FDVA de 20 % à 40 %.
 
@@ -2983,7 +2898,6 @@ En 2026, le budget dédié à l’animation de la vie associative locale est sta
 Ce soutien se traduit par des subventions allouées soit à des fédérations nationales actives en matière de développement du bénévolat et d’engagement citoyen, soit à des initiatives fédératrices ou innovantes en matière de développement de la vie associative, de dons et de mécénat. Des structures telles que le Mouvement associatif, France Bénévolat ou encore le Réseau national des Maisons des associations sont ainsi subventionnées.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 En 2026, le budget est stable par rapport à 2025.
 
@@ -3018,7 +2932,6 @@ La majoration de 7,3 M€ par rapport à la LFI 2025 s’explique par un changem
 Le FONJEP est un instrument partenarial chargé d’assurer le versement de subventions d’appui au secteur associatif, dites « postes FONJEP ». Cette subvention est destinée à la rémunération d’un personnel qualifié et permanent chargé prioritairement de la mise en œuvre de l’action associative ou de l’animation du projet associatif. Le montant de la subvention annuelle pour un « poste » s’élève à 7 164 € et est attribué pour une durée de trois ans (renouvelable deux fois). Seules les associations agréées jeunesse et éducation populaire (JEP) au niveau national ou local peuvent bénéficier d’une subvention « Jeunesse et éducation populaire » versée par l’intermédiaire du FONJEP.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 Les postes FONJEP « Cohésion sociale » sont des subventions attribuées aux centres sociaux, aux foyers de jeunes travailleurs et aux espaces de vie sociale.
 
@@ -3047,7 +2960,6 @@ L’État développe une politique de continuité éducative qui vise à favoris
 La continuité éducative se caractérise par la volonté de rapprocher les acteurs éducatifs (enseignants, animateurs, intervenants sportifs et culturels et familles) afin de mieux articuler les différents temps de l’enfant et du jeune. Elle s’inscrit dans la démarche d’alliance éducative qui est aussi déclinée dans les territoires prioritaires par les Cités éducatives et les Territoires éducatifs ruraux.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Ces politiques sont mises en œuvre dans le cadre de partenariats avec la direction générale de l’enseignement scolaire (DGESCO), l’agence nationale de la cohésion des territoires (ANCT), les fédérations d’éducation populaire et avec la Caisse nationale d’allocations familiales (CNAF).
 
@@ -3072,7 +2984,6 @@ Au-delà de la délivrance de diplômes, la DJEPVA souhaite favoriser l’insert
 Annoncé par le Président de la République le 1er mars 2021, le dispositif « 1 jeune, 1 mentor » vise à faire bénéficier les jeunes, notamment en situation de fragilité, de l’accompagnement d’un mentor (étudiant, professionnel en exercice ou retraité), pendant leur parcours scolaire, dans leurs choix d’orientation ou en phase d’insertion professionnelle.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 Le mentorat permet de mettre en relation des jeunes de moins de 30 ans, avec des personnes expérimentées et volontaires (salariés, retraités, étudiants, etc.). Elles interagissent avec eux régulièrement pour leur donner des conseils, partager leur expérience ou encore leur mettre à disposition leurs connaissances et leurs réseaux, afin de les aider à bâtir un projet professionnel. En 2024, plus de 160 000 jeunes ont été accompagnés par des actions de mentorat.
 
@@ -3099,7 +3010,6 @@ En France, la gestion et l’animation de ce programme est confiée à deux agen
 - l’Agence Erasmus+ France Éducation & Formation, plus spécialisée dans le domaine scolaire, universitaire, de l’apprentissage et de la formation professionnelle ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 - l’Agence Erasmus+ Jeunesse & Sport, intégrée dans l’Agence du service civique et spécialisée dans l’éducation non formelle permettent aux jeunes, aux acteurs des domaines du sport et de la jeunesse de faire l’expérience d’une mobilité et d’engagement, tout en développant des compétences personnelles et professionnelles.
 
@@ -3118,7 +3028,6 @@ Le Fonds citoyen franco-allemand soutient les initiatives citoyennes bénévoles
 L’office franco-québécois pour la Jeunesse (OFQJ) a pour mission de développer les relations entre les jeunesses française et québécoise, de favoriser l’ouverture de ces relations à l’ensemble de la francophonie et de contribuer à sa promotion. Il participe à la mise en œuvre des politiques de mobilité jeunesse menées par les deux gouvernements. Ainsi, l’OFQJ développe des échanges de porteurs de projets, âgés de 18 à 35 ans, par le biais de stages individuels, de missions de service civique ou par l’organisation de missions de coopération professionnelle (collectives ou individuelles, qui peuvent être initiées ou non par l’OFQJ dans les domaines de la culture, de l’économie et de l’engagement citoyen). Leur caractéristique commune est de lier cette mobilité à une formation qualifiante, à l’acquisition ou au renforcement de compétences professionnelles et sociales, ainsi qu’à l’accès à l’emploi ou à la création d’entreprise.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 En 2026, la contribution de la France aux actions de l’OFQJ est maintenue à 2 164 860 €, ce qui correspondait en 2025 à l’accompagnement de 2 600 jeunes.
 
@@ -3154,7 +3063,6 @@ Ces crédits de fonctionnement sont consacrés à diverses dépenses liées aux 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse favorisant l’insertion des jeunes à travers leur engagement, tout en leur permettant de développer des compétences dans un continuum éducatif.
 
@@ -3177,7 +3085,6 @@ Les crédits inscrits sur cette action s’élèvent à 465 M€ et corresponden
 Il est mis un terme au dispositif du service national universel. Aucun crédit n’est donc inscrit sur cette action en PLF 2026.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3212,7 +3119,6 @@ Des éléments complémentaires figurent dans la partie « Opérateurs » du pr�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t151 pages=105 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -3235,7 +3141,6 @@ En 2026, les ETPT inscrits, au titre des opérateurs, sur le programme 163 sont 
 Au total, l’ASC dispose de 131 ETPT se décomposant en 69 ETPT sous plafond et 62 ETPT hors plafond (dont 5 apprentis). 62 ETPT hors plafond ainsi que 8 ETPT sous plafond (contribution de l’État français) sont rattachés à la mise en œuvre des programmes européens Erasmus+ jeunesse & sports et Corps européen de solidarité au sein de l’Agence. Les emplois hors plafond sont intégralement financés par la subvention de l’Union européenne.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3264,7 +3169,6 @@ L’agence est placée sous la tutelle du ministère des Sports, de la Jeunesse 
 - d’un comité national Erasmus+, qui réunit l’ensemble des parties prenantes au programme Erasmus+ jeunesse et sport, auquel sont présentés l’état d’avancement du programme et les problématiques rencontrées, ainsi que d’un comité permanent Erasmus+, qui réunit les deux agences nationales Erasmus+ (éducation formelle et non formelle) et leurs tutelles respectives. La mission de ce dernier consiste à suivre les travaux communs, à partager les enjeux, difficultés et solutions mises en œuvre par chacun.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 Enfin, l’ASC s’appuie sur un réseau de délégués territoriaux pour porter son action locale. Ces équipes déconcentrées sont constituées de référents de l’agence en Délégations régionales académiques à la jeunesse, à l’engagement et aux sports (DRAJES) et dans les Services départementaux à la jeunesse, à l’engagement et aux sports (SDJES) rattachés aux Directions des services départementaux de l’éducation nationale (DSDEN). Ces référents sont les acteurs clé de la mise en œuvre et du développement du service civique, à la fois proches des volontaires et des structures d’accueil dont ils sont les interlocuteurs de proximité pour répondre à leurs questions et faciliter leurs démarches.
 
@@ -3293,7 +3197,6 @@ La cible du nombre de volontaires en mission de service civique en 2026 est de 1
 Près de 92 % des crédits alloués à l’agence du service civique sont destinés aux indemnités versées aux volontaires et à leurs structures d’accueil. Le solde est destiné, d’une part, au fonctionnement du service civique et notamment aux actions de communication, de système d’information, d’animation territoriale et de contrôle ainsi qu’à la rémunération de ses agents et, d’autre part, au fonctionnement de l’Agence Erasmus+ Jeunesse et Sports (participation de l’État français).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -3322,7 +3225,6 @@ Enfin, 1 ETPT est mis à disposition par l’Institut de France, financé par le
 # PROGRAMME 385 : Jeux olympiques et paralympiques d'hiver 2030
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3363,7 +3265,6 @@ Les priorités associées aux prochains CA du COJOP sont notamment, l’adoption
 ##### La Société de livraison des ouvrages olympiques (SOLIDEO Alpes 2030)
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 Créé par décret le 10 février 2025, cet établissement public industriel et commercial placé sous la tutelle de l’État, est très fortement inspiré, dans sa gouvernance comme dans ses missions, de la SOLIDEO créée en 2017 en vue des Jeux de Paris 2024. Son siège est à Marseille.
 
@@ -3396,7 +3297,6 @@ Les priorités des prochains CA de l’opérateur seront notamment de :
 ##### INDICATEUR 1.3 : Taux d'opérations ayant atteint les objectifs environnementaux assignés dans les conventions d'objectifs
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3431,7 +3331,6 @@ Le suivi des délais de ces différentes phases d’activités de la SOLIDEO Alp
 S’agissant du respect des coûts, la SOLIDEO Alpes 2030 et ses tutelles veilleront à ce que le budget alloué à chaque ouvrage s’inscrive dans la maquette financière.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 #### INDICATEUR
 
@@ -3483,7 +3382,6 @@ Précisions méthodologiques
 Source des données : SOLIDEO
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : pourcentage calculé à partir du nombre total des ouvrages olympiques, qui nécessiteraient un abondement additionnel au budget de la SOLIDEO et, le cas échéant, nombre d’entre eux pour lesquels cet abondement dépasserait de 10 % le financement initialement envisagé.
 
@@ -3508,7 +3406,6 @@ Unité 2023 2024 2025 (Cible PAP
 2025)
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3541,7 +3438,6 @@ Unité 2023 2024 2025 (Cible PAP
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t209 pages=116 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3591,7 +3487,6 @@ Unité 2023 2024 2025 (Cible PAP
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 ## Justification au premier euro
 
@@ -3613,7 +3508,6 @@ Le programme 385 a été créé par la loi de finances initiale (LFI) pour 2025 
 Ce programme comporte trois actions : une consacrée aux subventions de l’État à la société de livraison des ouvrages olympiques (SOLIDEO) Alpes 2030, une consacrée au comité d’organisation des Jeux olympiques et paralympiques (COJOP) Alpes 2030, et la dernière dédiée aux autres dépensées liées aux Jeux. En 2026, seules les deux premières actions comportent des crédits
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3649,7 +3543,6 @@ Totaux 54 805 758 66 800 000 120 000 000 169 901 891
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 ### Justification par action
 
@@ -3696,7 +3589,6 @@ A ce stade, il est proposé une ventilation entre les deux catégories de dépen
 - 1,4 M€ en AE et 0,3 M€ en CP constituant des transferts aux entreprises.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (90,2 %)
 
@@ -3723,7 +3615,6 @@ Conformément à la lettre d’engagement adressée au président du CIO en date
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3773,7 +3664,6 @@ Conformément à la lettre d’engagement adressée au président du CIO en date
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3806,7 +3696,6 @@ Le conseil d’administration (CA) de la SOLIDEO Alpes 2030 compte 42 membres, d
 - 12 représentants des deux Régions hôtes, des élus, au niveau départemental et communal issus des quatre départements qui accueilleront des sites olympiques et paralympiques (Haute-Savoie, Savoie, Hautes-Alpes, Alpes maritimes) ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 - 9 autres membres : représentants du mouvement olympique et paralympique, représentants du personnel et personnalités qualifiées.
 
@@ -3839,7 +3728,6 @@ Les effectifs de la SOLIDEO Alpes 2030, seront composés d’une quarantaine de 
 Le montant de la subvention pour charges de service public (SCSP) prévu en 2026 pour la SOLIDEO Alpes 2030 est de 4 M€ en AE=CP.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 

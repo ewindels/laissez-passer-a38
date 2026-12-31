@@ -110,7 +110,6 @@ _______________________________
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF Projet de loi de finances 7 -->
 
 ### ARTICLE 2 : INDEXATION SUR L'INFLATION DU BARÈME DE L'IMPÔT SUR LE REVENU POUR LES REVENUS DE 2023 ET DES GRILLES DE TAUX PAR DÉFAUT DU PRÉLÈVEMENT À LA SOURCE
 
@@ -176,7 +175,6 @@ C. – Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances PLF -->
 
 » ;
 
@@ -210,7 +208,6 @@ C. – Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF Projet de loi de finances 9 -->
 
 » ;
 
@@ -244,7 +241,6 @@ C. – Au 1 du III de l’article 204 H :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances PLF -->
 
 » ;
 
@@ -273,7 +269,6 @@ Le calcul de l’impôt sur le revenu (IR) résulte de l’application au revenu
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF Projet de loi de finances 11 -->
 
 Ce barème s’applique par part de quotient familial1 et l’avantage fiscal retiré des majorations de quotient familial est plafonné : l’avantage maximum en impôt résultant de l’application du quotient familial attribué au titre des enfants à charge principale ou exclusive est fixé à 1 678 € au titre de l’imposition des revenus de 2022 pour chaque demi-part qui s’ajoute à une part pour les contribuables célibataires, divorcés ou veufs et à deux parts pour les contribuables soumis à imposition commune.
 
@@ -312,7 +307,6 @@ L’article 2 de la loi n° 2015-1785 du 29 décembre 2015 de finances pour 2016
 L’article 2 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 a, d’une part, indexé les tranches de revenus du barème de l’IR sur la prévision d’évolution de l’IPC hors tabac de 2016 par rapport à 2015, soit 0,1 %, et, d’autre part, institué une réduction d’IR sous condition de ressources, dite « de 20 % ».
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances PLF -->
 
 L’article 2 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 a indexé les tranches de revenus du barème de l’IR sur la prévision d’évolution de l’IPC hors tabac de 2017 par rapport à 2016, soit 1 %.
 
@@ -353,7 +347,6 @@ Deux grilles spécifiques, qui intègrent les réfactions de 30 % et 40 % prévu
 Les grilles de taux par défaut sont ajustées chaque année afin de coller, dans la mesure du possible, au niveau d’imposition existant, sur la base du barème de l’IR dû au titre des revenus de l’année précédente.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF Projet de loi de finances 13 -->
 
 <!-- tableau id=p013-t130 pages=13-14 -->
 - **Titre** : Les grilles de taux par défaut applicables depuis le 1er janvier 2023 figurent dans le tableau synthétique suivant :
@@ -385,7 +378,6 @@ Les grilles de taux par défaut sont ajustées chaque année afin de coller, dan
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances PLF -->
 
 [3L’assiette des salaires et pensions soumis à retenue à la source est constituée par le montant imposable à l’IR avant application de la déduction des frais professionnels ou de l’abattement de 10 %, étant rappelé que les débiteurs de salaires, pensions et revenus de remplacement procèdent déjà à ce calcul. L’assiette de l’acompte est constituée du montant des bénéfices ou revenus imposés au barème progressif de l’IR la dernière année pour laquelle l’impôt a été établi à la date du versement de l’acompte.
 
@@ -412,7 +404,6 @@ L’absence d’indexation des tranches de revenus du barème de l’IR sur l’
 En outre, elle emporterait des conséquences sur de nombreux seuils et limites indexés sur le barème de l’IR et, en particulier, sur des régimes dérogatoires en matière de fiscalité directe locale ou de contributions sociales ciblés sur des ménages modestes, qui sont placés sous condition de ressources indexées sur le barème de l’IR.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF Projet de loi de finances 15 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -459,7 +450,6 @@ Par ailleurs, plusieurs dispositifs, fiscaux ou non, comportent des dispositions
 Nb : les montants, seuils, limites, plafonds, etc. marqués (*) font l’objet d’une actualisation triennale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de finances PLF -->
 
 #### 3.2.1. Dans le domaine de l’impôt sur le revenu
 
@@ -518,7 +508,6 @@ Nb : les montants, seuils, limites, plafonds, etc. marqués (*) font l’objet d
 L’indexation sur l’évolution de la limite supérieure de la première tranche du barème de l’IR des seuils et limites prévus à l’article 1417 du CGI susmentionné entraîne la mise à jour automatique de dispositifs non fiscaux qui y font référence, notamment des seuils de revenus retenus pour l’ouverture ou la prolongation d’un compte sur livret d’épargne populaire (article L. 221-15 du code monétaire et financier).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF Projet de loi de finances 17 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -573,7 +562,6 @@ L’indexation des tranches de revenus du barème de l’IR et des seuils et lim
 Cette mesure n’a pas d’incidence sur l’égalité entre les femmes et les hommes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances PLF -->
 
 #### 4.1.4. Incidence sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -628,14 +616,12 @@ Aucun texte d’application n’est nécessaire.
 Le dispositif proposé ne requiert pas de moyen particulier pour sa mise en œuvre.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF Projet de loi de finances 19 -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 La disposition proposée est d’application pérenne.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances PLF -->
 
 ### ARTICLE 3 : RÉGIME FISCAL DU PLAN D'ÉPARGNE AVENIR CLIMAT
 
@@ -680,7 +666,6 @@ III.- A. Le I s’applique à compter de la date prévue au III de l’article [
 B. Le II s’applique à compter du 1er janvier 2024.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF Projet de loi de finances 21 -->
 
 ## Évaluation préalable de l’article
 
@@ -713,7 +698,6 @@ Pour encourager l’orientation de l’épargne vers des investissements finanç
 Par ailleurs, le code monétaire et financier (CMF) ne fixe actuellement pas d’âge minimal pour souscrire un PER, permettant son ouverture pour un enfant mineur. Bien qu’un mineur non émancipé soit incapable de contracter, l’adhésion à un PER tout comme un versement volontaire peuvent être réalisés par les administrateurs légaux du mineur.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances PLF -->
 
 L’article 163 quatervicies du CGI dispose que les versements volontaires réalisés sur un PER par chaque membre du foyer fiscal sont, sauf application de l’option pour la non déduction prévue au deuxième alinéa de l’article L. 224-20 du CMF, déductibles du revenu global dans une limite annuelle et individuelle, sous réserve, toutefois, de ne pas avoir été déduits des bénéfices professionnels en application des dispositions des articles 154 bis ou 154 bis 0 A du CGI. Les cotisations versées par des parents sur un PER ouvert au profit de leur enfant mineur membre du foyer fiscal doivent être regardées comme des versements volontaires de l’enfant au sens du 1° de l’article L. 224-2 du CMF et sont, en conséquence, déductibles du revenu global du foyer fiscal. Cette possibilité donne aujourd’hui lieu à des comportements d’optimisation fiscale liés à la déductibilité des versements volontaires de l’assiette de l’impôt sur le revenu, en contournant le plafond de déductibilité fiscale des versements des parents. Dès lors que le PEAC offre un produit d’épargne spécifiquement conçu pour les mineurs, il apparaît opportun, corrélativement à cette création, de supprimer la possibilité pour les mineurs d’ouvrir un PER.
 
@@ -744,7 +728,6 @@ Le régime fiscal du PEAC créé par l’article xx de la loi xx relative à l�
 Parallèlement à la mise en œuvre de ce nouveau plan, assorti d’avantages fiscaux, il convient de supprimer la possibilité d’ouvrir un PER pour les mineurs, dès lors que cette faculté sera permise par le PEAC. Cette évolution, qui s’analyse comme une mesure liée à la création du PEAC, poursuit également un objectif de lutte contre les comportements d’optimisation fiscale relatifs à la déductibilité des versements volontaires de l’assiette de l’impôt sur le revenu.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF Projet de loi de finances 23 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -789,7 +772,6 @@ Option n° 1 : conserver la possibilité pour les mineurs d’ouvrir un PER revi
 Option n° 2 : supprimer la possibilité pour les mineurs d’ouvrir un PER permet de rationaliser le nombre de produits d’épargne à leur disposition, de conforter l’attractivité du nouveau PEAC et de mettre fin à des possibilités d’optimisation fiscale.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances PLF -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -854,7 +836,6 @@ Le projet d’article, qui ne vise pas à transposer en droit français des norm
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF Projet de loi de finances 25 -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -889,7 +870,6 @@ La mise en place d’un nouveau produit d’épargne défiscalisé dédié aux p
 L’un des objectifs du PEAC est de permettre aux plus jeunes de se constituer progressivement un capital pour préparer leur insertion dans la vie active qui s’accompagne traditionnellement de dépenses importantes (études, logement, permis de conduire, etc.) tout en répondant à leurs aspirations en matière d’investissement en orientant leur épargne vers le financement de l’économie réelle et de la transition écologique. En prévoyant une exonération d’impôt sur le revenu et de prélèvements sociaux, l’attractivité de ce produit auprès de la jeunesse sera accrue.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances PLF -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -938,7 +918,6 @@ La création du PEAC par la loi relative à l’industrie verte n° ... du xx xx
 Sans objet.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF Projet de loi de finances 27 -->
 
 ### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -949,7 +928,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances PLF -->
 
 ### ARTICLE 4 : TRANSPOSITION DE LA DIRECTIVE (UE) 2022/2523 DU 14 DÉCEMBRE 2022 VISANT À ASSURER UN NIVEAU MINIMUM D'IMPOSITION MONDIAL POUR LES GROUPES D'ENTREPRISES MULTINATIONALES ET LES GROUPES NATIONAUX DE GRANDE ENVERGURE
 
@@ -1006,7 +984,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « 9° Entité d’investissement :
 
 <!-- p. 29 -->
-<!-- entete-page: PLF Projet de loi de finances 29 -->
 
 « a) Un fonds d’investissement ou un véhicule d’investissement immobilier ;
 
@@ -1049,7 +1026,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « 16° Entité mère intermédiaire : une entité constitutive qui détient, directement ou indirectement, une participation dans une autre entité constitutive du même groupe d’entreprises multinationales ou du même groupe national, sans être considérée comme une entité mère ultime, une entité mère partiellement détenue, un établissement stable ou une entité d’investissement ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances PLF -->
 
 « 17° Entité mère partiellement détenue : une entité constitutive, qui n’est pas considérée comme une entité mère ultime, un établissement stable ou une entité d’investissement, qui détient, directement ou indirectement, une participation dans une autre entité constitutive du même groupe d’entreprises multinationales ou du même groupe national, et dont plus de 20 % des titres ouvrant droit à ses bénéfices sont détenus, directement ou indirectement, par une ou plusieurs personnes qui ne sont pas des entités constitutives du groupe d’entreprises multinationales ou du groupe national ;
 
@@ -1092,7 +1068,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « a) Les états financiers établis par une entité en application d’une norme de comptabilité financière qualifiée, dans lesquels les actifs, passifs, produits, charges et flux de trésorerie de cette entité et des entités dans lesquelles elle détient une participation conférant le contrôle au sens du 38° sont présentés comme si ces entités constituaient une seule unité économique ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLF Projet de loi de finances 31 -->
 
 « b) Pour les groupes définis au b du 26°, les états financiers établis par l’entité en application d’une norme de comptabilité financière qualifiée ;
 
@@ -1145,7 +1120,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « 29° Impôt complémentaire : un impôt calculé pour un État ou territoire ou une entité constitutive en application de la sous-section 2 de la section IV ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances PLF -->
 
 « 30° Impôt imputé remboursable non qualifié : un impôt, autre qu’un impôt imputé qualifié, dû ou acquitté par une entité constitutive et qui est :
 
@@ -1186,7 +1160,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « i) Exclusivement à des fins religieuses, caritatives, scientifiques, artistiques, culturelles, sportives, éducatives, de santé publique, de promotion et de protection des droits de l’homme et des animaux et de protection de l’environnement ou à d’autres fins similaires ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF Projet de loi de finances 33 -->
 
 « ii) Ou en tant que fédération professionnelle, organisation patronale, chambre de commerce, organisation syndicale, organisation agricole ou horticole, organisation civique ou organisme dont l’objet exclusif est de promouvoir l’action sociale ;
 
@@ -1233,7 +1206,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « 42° Règle relative aux bénéfices insuffisamment imposés qualifiée : un ensemble de règles mises en œuvre dans le droit interne d’un État ou territoire, qui sont équivalentes et appliquées conformément aux règles prévues par le présent chapitre ou par le modèle de règles adopté par le Cadre inclusif de l’Organisation de coopération et de développement économiques le 14 décembre 2021, selon lesquelles un État ou territoire perçoit la fraction lui revenant de l’impôt complémentaire d’un groupe d’entreprises multinationales, qui n’a pas été prélevé en application d’une règle d’inclusion du revenu qualifiée ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances PLF -->
 
 « 43° Résultat qualifié : le résultat net comptable défini à l’article 223 VN d’une entité constitutive corrigé conformément aux paragraphes 2 à 5 de la sous-section 1 de la section III ;
 
@@ -1280,7 +1252,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « L’option est reconduite tacitement, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre du dernier exercice d’application de l’option. En cas de renonciation, une nouvelle option ne peut être exercée au titre des cinq exercices suivant le dernier exercice d’application de l’option.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF Projet de loi de finances 35 -->
 
 « Sous-section 2
 
@@ -1331,7 +1302,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « Détermination du dénominateur
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances PLF -->
 
 « Paragraphe 1
 
@@ -1376,7 +1346,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « a) Des titres de portefeuille dont elle a la propriété économique depuis moins d’un an à la date de la distribution ;
 
 <!-- p. 37 -->
-<!-- entete-page: PLF Projet de loi de finances 37 -->
 
 « b) Une participation dans une entité faisant l’objet de l’option mentionnée au 1 de l’article 223 WV bis ;
 
@@ -1425,7 +1394,6 @@ A. Après le chapitre II du titre Ier de la première partie du livre Ier, il es
 « 10° Accord de financement intragroupe : l’opération financière au titre de laquelle une ou plusieurs entités constitutives accordent un financement à une ou plusieurs autres entités constitutives du même groupe, dans le cadre de prêts ou de la mise à disposition de sommes, ou effectuent un investissement dans ces entités ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances PLF -->
 
 « 11° Provisions techniques exclues : les charges comptabilisées par une entreprise d’assurance au titre de l’augmentation des engagements envers les assurés résultant de la perception de dividendes ou de la réalisation de plus-values exclus en application des 2° et 3° de l’article 223 VO bis.
 
@@ -1472,7 +1440,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « Art. 223 VO septies. – Le montant comptabilisé en diminution des fonds propres d’une entité constitutive et imputable à des distributions payées ou à payer au titre d’un instrument émis par cette entité constitutive en application des règles prudentielles prévues par le règlement (UE) n° 575/2013 du Parlement européen et du Conseil du 26 juin 2013 concernant les exigences prudentielles applicables aux établissements de crédit et aux entreprises d’investissement et modifiant le règlement (UE) n° 648/2012, dénommés « fonds propres additionnels T1 », ou par la directive n° 2009/138/CE du Parlement européen et du Conseil du 25 novembre 2009 sur l’accès aux activités de l’assurance et de la réassurance et leur exercice complété par le règlement délégué (UE) 2015/35 de la Commission du 10 octobre 2014, dénommés « fonds propres restreints de niveau 1 », est traité comme une charge du résultat qualifié de l’entité constitutive.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF Projet de loi de finances 39 -->
 
 « Le montant comptabilisé en augmentation des fonds propres d’une entité constitutive et résultant des distributions perçues ou à percevoir au titre de « fonds propres additionnels T1 » détenus par cette entité est traité comme un produit du résultat qualifié de l’entité constitutive.
 
@@ -1497,7 +1464,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « En cas de renonciation à l’option, l’entité constitutive réintègre au résultat qualifié du premier exercice au titre duquel l’option cesse de s’appliquer, un montant égal à la différence entre la juste valeur des actifs ou des passifs, déterminé au premier jour de cet exercice, et leur valeur d’origine si la juste valeur est supérieure à la valeur comptable ou le déduit du résultat qualifié si la valeur comptable est supérieure à la juste valeur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances PLF -->
 
 « Art. 223 VO decies. – Sur option exercée par l’entité constitutive déclarante, la plus-value nette agrégée de cession de biens immobiliers est soumise aux règles prévues par le présent article.
 
@@ -1530,7 +1496,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « Art. 223 VO terdecies. – Sur option exercée par l’entité constitutive déclarante, et par dérogation au 2° de l’article 223 VO, les dividendes perçus ou à percevoir par une entité constitutive afférents à des titres de portefeuille dont elle a la propriété économique depuis au moins un an à la date de la distribution sont inclus dans le calcul du résultat qualifié.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF Projet de loi de finances 41 -->
 
 « Cette option est valable pour une période de cinq exercices, à compter de celui au titre duquel elle est exercée et s’applique à l’ensemble des dividendes afférents à des titres de portefeuille perçus par une même entité constitutive. Elle est formulée sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre du premier exercice d’application.
 
@@ -1571,7 +1536,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « a) La location coque nue d’un navire à une autre entreprise de transport maritime qui n’est pas une entité constitutive du même groupe, sous réserve que la durée du contrat n’excède pas trois ans ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances PLF -->
 
 « b) La vente de billets émis par d’autres entreprises de transport maritime pour le trajet intérieur d’un voyage international ;
 
@@ -1608,7 +1572,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « Art. 223 VQ ter. – Lorsqu’une entité constitutive est un établissement stable défini au d du 20° de l’article 223 VK, son résultat net comptable est déterminé en prenant en compte les produits qui ne sont pas imposés et les charges qui ne sont pas déduites fiscalement dans l’État ou territoire où est situé son siège, dans la mesure où ces produits et ces charges peuvent être rattachés aux activités exercées en dehors de cet État ou territoire.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF Projet de loi de finances 43 -->
 
 « Art. 223 VQ quater. – Sous réserve des dispositions de l’article 223 VQ quinquies, le résultat net comptable d’un établissement stable n’est pas pris en compte pour la détermination du résultat qualifié de son siège.
 
@@ -1665,7 +1628,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « 1° L’impôt complémentaire dû par une entité constitutive au titre d’un impôt national complémentaire qualifié ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances PLF -->
 
 « 2° L’impôt complémentaire dû par une entité mère au titre de la règle d’inclusion du revenu qualifiée ;
 
@@ -1718,7 +1680,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « Au titre des exercices ultérieurs à celui au titre duquel l’option mentionnée au précédent alinéa est exercée, le groupe est tenu, lorsqu’un bénéfice qualifié net et un montant corrigé d’impôts couverts positif sont constatés pour l’État ou territoire concerné, de minorer ce montant corrigé d’impôts couverts du montant égal à la différence mentionnée au premier alinéa. Cette minoration ne peut toutefois pas conduire à constater un montant corrigé d’impôts couverts négatif au titre d’un exercice.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF Projet de loi de finances 45 -->
 
 « Si le montant corrigé d’impôts couverts est inférieur au montant égal à la différence mentionnée au premier alinéa, l’excédent de ce dernier montant est imputé dans les mêmes conditions au titre des exercices ultérieurs.
 
@@ -1761,7 +1722,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « 3° La variation constatée au titre d’un actif d’impôt différé qui est liée à une correction de sa valeur ou de sa reconnaissance comptable ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Projet de loi de finances PLF -->
 
 « 4° La variation de la charge d’impôt différé qui résulte de la prise en compte d’un changement de taux d’imposition applicable dans l’État ou territoire concerné ;
 
@@ -1808,7 +1768,6 @@ Aux fins du présent article, on entend par principe de pleine concurrence le pr
 « i) Le montant du crédit d’impôt correspondant à l’impôt acquitté à l’étranger que la législation de l’État ou territoire permet d’imputer sur un exercice postérieur à celui au titre duquel l’entité constituante a constaté un déficit, avant prise en compte de tout revenu de source étrangère ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF Projet de loi de finances 47 -->
 
 « ii) Le montant du déficit de l’entité constitutive au titre de l’exercice, avant prise en compte de tout revenu de source étrangère, multiplié par le taux normal de l’impôt équivalent à l’impôt sur les sociétés.
 
@@ -1853,7 +1812,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Pour l’application du présent article, une entité hybride s’entend d’une entité constitutive considérée comme une entité imposable dans l’État ou territoire où elle se situe mais dont les produits, charges, bénéfices ou pertes sont traités par la législation de l’État ou territoire dans lequel se situe son détenteur, pour la part se rapportant à ses droits dans cette entité, comme s’ils étaient réalisés ou comptabilisés par ce détenteur.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances PLF -->
 
 « Article 223 VW quinquies. – Le montant des impôts couverts comptabilisé dans les états financiers d’une entité constitutive qui détient directement une participation dans une autre entité constitutive, relatifs à une distribution de cette entité au cours de l’exercice, est affecté à l’entité distributrice.
 
@@ -1898,7 +1856,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Cette option s’applique, pour l’ensemble des entités constitutives situées dans l’État ou territoire, à l’exercice au titre duquel elle est exercée. Elle est formulée sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre du premier exercice d’application. L’option est reconduite tacitement, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre du dernier exercice d’application de l’option.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF Projet de loi de finances 49 -->
 
 « Art. 223 VX bis. – Lorsque le taux d’imposition applicable dans un État ou territoire est abaissé en dessous du taux minimum d’imposition et qu’il en résulte une variation de la charge d’impôt différé prise en compte au titre d’un exercice antérieur, celle-ci donne lieu à une correction des impôts couverts de ce même exercice conformément au paragraphe 2 de la sous-section 2 de la section III.
 
@@ -1943,7 +1900,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 1° Pour les groupes d’entreprises multinationales, d’une déclaration établie, conformément à la directive (UE) 2016/881 du 25 mai 2016 modifiant la directive 2011/16/UE en ce qui concerne l’échange automatique et obligatoire ou aux conventions conclues par la France permettant l’échange automatique et obligatoire des informations relatives à la déclaration pays par pays, sur la base des états financiers consolidés de l’entité mère ultime ou, à défaut, des états financiers individuels des entités constitutives, sous réserve qu’ils soient établis à partir d’une norme de comptabilité financière qualifiée ou d’une norme de comptabilité financière agréée et que les informations contenues dans ces états soient fiables, au sens de l’article 223 VN ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances PLF -->
 
 « 2° Pour les groupes nationaux, de la déclaration de résultats.
 
@@ -1978,7 +1934,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Les impôts couverts simplifiés de cette entité mère ultime autres que ceux auxquels s’appliquent le régime de dividendes déductibles sont réduits dans la même proportion que le bénéfice ou la perte avant impôt sur les bénéfices.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF Projet de loi de finances 51 -->
 
 « Art. 223 VZ sexies. – Les dispositions de l’article 223 VZ bis s’appliquent aux entités d’investissement et aux entités d’investissement d’assurance qui ne sont pas des entités transparentes, sous réserve que les conditions cumulatives suivantes soient remplies :
 
@@ -2035,7 +1990,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Cette option s’applique pour l’ensemble des entités constitutives situées dans l’État ou territoire pour lequel elle est exercée. Elle est formulée sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre de l’exercice pour lequel l’option s’applique. Elle est tacitement reconduite, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre du dernier exercice d’application de l’option.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances PLF -->
 
 « Art 223 WA ter. – La part de la déduction afférente aux charges de personnel d’une entité constitutive située dans un État ou territoire est égale à 5 % des charges de personnel relatives aux employés qui exercent des activités pour le groupe d’entreprises multinationales ou le groupe national dans cet État ou territoire, à l’exception des charges de personnel qui sont :
 
@@ -2072,7 +2026,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Art 223 WA nonies. – 1. Par dérogation à l’article 223 WA ter, pour les exercices ouverts à compter du 31 décembre des années mentionnées ci-dessous, le taux de la déduction pour charges de personnel est fixé comme suit :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF Projet de loi de finances 53 -->
 
 <!-- tableau id=p053-t129 pages=53 -->
 - **Titre** : «
@@ -2125,7 +2078,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Le bénéfice excédentaire est égal à la différence positive entre le bénéfice qualifié net d’un groupe dans un État ou territoire et le montant de la déduction fondée sur la substance définie à la sous-section 1.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances PLF -->
 
 « Art 223 WB ter. – L’impôt complémentaire affecté à une entité constitutive au titre d’un exercice est égal au produit de l’impôt complémentaire du groupe dans un État ou territoire par le rapport entre le bénéfice qualifié de cette entité constitutive et la somme des bénéfices qualifiés des entités constitutives situées dans cet État ou territoire.
 
@@ -2162,7 +2114,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 2° La moyenne des bénéfices qualifiés nets ou des pertes qualifiées nettes de cet État ou territoire, au sens du 1° de l’article 223 VK au titre de cet exercice et des deux exercices précédents, est une perte ou un bénéfice inférieur à un million d’euros.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF Projet de loi de finances 55 -->
 
 « Art 223 WD bis. – L’option est formulée sur la déclaration mentionnée au 2 de l’article 223 WW souscrite au titre du premier exercice au titre duquel elle s’applique. Elle est reconduite tacitement, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au même article souscrite au titre du dernier exercice d’application de l’option.
 
@@ -2209,7 +2160,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Ce bénéfice excédentaire peut être calculé à partir du résultat net comptable déterminé selon les principes comptables français, prévu par le règlement de l’Autorité des normes comptables, ou selon les normes comptables internationales, en lieu et place de la norme de comptabilité financière utilisée pour l’établissement des états financiers consolidés de l’entité mère ultime.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances PLF -->
 
 « 3. Le taux est déterminé conformément au deuxième alinéa de l’article 223 WB bis.
 
@@ -2252,7 +2202,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 2. Toutefois, lorsque l’impôt national complémentaire qualifié dû dans un État ou territoire a été calculé à partir des normes comptables internationales ou de la norme de comptabilité financière utilisée pour l’établissement des états financiers consolidés de l’entité mère ultime, aucun impôt complémentaire n’est dû sur le fondement de la règle d’inclusion du revenu à raison des entités constitutives situées dans cet État ou territoire.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF Projet de loi de finances 57 -->
 
 « 3. Le montant de l’impôt national complémentaire qualifié non acquitté au cours des quatre exercices suivants celui au cours duquel il est dû est ajouté à l’impôt complémentaire déterminé selon la règle d’inclusion du revenu ou selon la règle relative aux bénéfices insuffisamment imposés prévue à la sous-section 3.
 
@@ -2291,7 +2240,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 2. Le montant total de l’impôt complémentaire établi selon la règle relative aux bénéfices insuffisamment imposés est égal, au titre d’un exercice, à la somme de l’impôt complémentaire calculé pour chaque entité constitutive faiblement imposée du groupe d’entreprises multinationales au titre de cet exercice, déterminé dans les conditions prévues aux articles 223 WB à 223 WB quinquies.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances PLF -->
 
 « Toutefois, pour l’application du présent article, l’impôt complémentaire calculé pour une entité constitutive faiblement imposée du groupe est :
 
@@ -2324,7 +2272,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 1° La moitié du rapport entre, au numérateur, le nombre d’employés de l’entité constitutive concernée, déterminé en équivalent temps plein, y compris les travailleurs indépendants et les intérimaires mentionnés au 1° de l’article 223 WA, et, au dénominateur, le nombre total d’employés, déterminé dans les mêmes conditions, de toutes les entités constitutives du groupe situées en France ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF Projet de loi de finances 59 -->
 
 « 2° La moitié du rapport entre, au numérateur, la somme des valeurs nettes comptables des actifs corporels détenus par l’entité constitutive concernée et, au dénominateur, la somme des valeurs nettes comptables des actifs corporels détenus par toutes les entités constitutives du groupe situées en France.
 
@@ -2367,7 +2314,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 2. Au titre de l’exercice d’acquisition, et des exercices suivants, le résultat qualifié et le montant corrigé des impôts couverts de l’entité sont déterminés sur la base de la valeur comptable de ses actifs et passifs avant le transfert ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances PLF -->
 
 « 3. Au titre de l’exercice d’acquisition les frais de personnel de l’entité pris en compte pour la détermination de la déduction prévue à la sous-section 1 de la section IV correspondent aux coûts figurant dans les états financiers consolidés de l’entité mère ultime ;
 
@@ -2408,7 +2354,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Art. 223 WN bis. – Une entité constitutive cédante intègre la plus ou moins-value résultant d’une cession dans le calcul de son résultat qualifié.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF Projet de loi de finances 61 -->
 
 « Une entité constitutive cessionnaire détermine son résultat qualifié en retenant la valeur d’acquisition des actifs et passifs de l’entité cédante, déterminée selon la norme comptable et financière utilisée pour l’établissement des états financiers consolidés de son entité mère ultime.
 
@@ -2455,7 +2400,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « i) Elle a pour objet exclusif, ou presque exclusif, de détenir des actifs ou de réaliser des placements pour le compte de ses investisseurs ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de finances PLF -->
 
 « ii) Elle exerce des activités qui sont accessoires à celles exercées par l’entité exclue ;
 
@@ -2504,7 +2448,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « d) Les titres émis par les entités mères ultimes parties à l’accord sont cotés, négociés ou transférés de façon indépendante sur différents marchés financiers ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF Projet de loi de finances 63 -->
 
 « e) Les entités mères ultimes établissent des états financiers consolidés réunissant les actifs, passifs, recettes, dépenses et flux de trésorerie de l’ensemble des entités des groupes concernés comme les éléments d’une seule et même entité économique. Ces états financiers consolidés sont certifiés conformément à la réglementation comptable en vigueur.
 
@@ -2545,7 +2488,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Art. 223 WQ bis. – 1. Le bénéfice qualifié d’une entité mentionnée à l’article 223 WQ est réduit, au titre d’un exercice, à raison de la part de ce bénéfice qualifié revenant, directement ou indirectement, au détenteur d’une participation dans l’entité mère ultime lorsque ce détenteur est imposable sur ce bénéfice au titre d’une période d’imposition qui se termine au plus tard dans les douze mois suivant la clôture de l’exercice de l’entité et si l’une des deux conditions suivantes est remplie :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances PLF -->
 
 « 1° Le détenteur est imposable sur ce bénéfice à un taux nominal supérieur ou égal au taux minimum d’imposition ;
 
@@ -2590,7 +2532,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 3. Le bénéfice qualifié d’un exercice est également réduit, sans pouvoir être négatif, à raison des sommes distribuées sous forme de dividendes déductibles au titre d’une période d’imposition se terminant au plus tard dans les douze mois suivant la clôture de l’exercice de l’entité mère ultime, lorsque l’une des conditions suivantes est remplie :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF Projet de loi de finances 65 -->
 
 « 1° Le bénéficiaire des dividendes est une personne physique et les dividendes correspondent à des ristournes accordées par une coopérative d’approvisionnement ;
 
@@ -2625,7 +2566,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Art. 223 WS quater. – Le produit du montant résiduel de perte qualifiée nette, après application du dernier alinéa de l’article 223 WS ter, par le taux minimum d’imposition est reporté sur les exercices suivants et est déduit du montant résiduel figurant dans les états de suivi de l’impôt sur les distributions présumées après application de l’article 223 WS ter.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances PLF -->
 
 « Art. 223 WS quinquies. – Le solde éventuel figurant dans l’état de suivi de l’impôt sur les distributions présumées à la clôture du quatrième exercice suivant celui au titre duquel cet état de suivi a été établi est considéré comme une réduction du montant corrigé des impôts couverts déterminé précédemment pour cet exercice. Le taux effectif d’imposition et l’impôt complémentaire au titre de cet exercice doivent être recalculés en conséquence, conformément à la sous-section 3 de la section IV.
 
@@ -2660,7 +2600,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Art. 223 WT quater. – L’impôt complémentaire de l’entité d’investissement ou l’entité d’investissement d’assurance mentionnées à l’article 223 WT est égal au produit du taux d’impôt complémentaire de cette entité par le montant de la part de son résultat qualifié attribuable au groupe d’entreprises multinationales ou au groupe national diminuée de la déduction fondée sur la substance calculée conformément au dernier alinéa.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF Projet de loi de finances 67 -->
 
 « Le taux d’impôt complémentaire d’une entité d’investissement ou d’une entité d’investissement d’assurance est égal à la différence positive entre le taux minimum d’imposition et le taux effectif d’imposition de cette entité.
 
@@ -2697,7 +2636,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 2° Période considérée : la période s’étendant de l’ouverture de l’exercice considéré jusqu’à la clôture de l’exercice au titre duquel l’impôt complémentaire est établi ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Projet de loi de finances PLF -->
 
 « 3° Revenu réputé distribué : tout revenu réputé provenir d’une distribution conformément à la législation d’un État ou territoire applicable à une entité détenant une participation dans une entité d’investissement ou une entité d’investissement d’assurance.
 
@@ -2732,7 +2670,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « En cas de renonciation, la part de l’entité détenant la participation mentionnée à l’article 223 WV bis dans le bénéfice qualifié non distribué de l’entité d’investissement ou de l’entité d’investissement d’assurance pour l’exercice considéré à la clôture du dernier exercice de validité de l’option est considérée comme un bénéfice qualifié de l’entité d’investissement ou de l’entité d’investissement d’assurance au titre du premier exercice où l’option cesse de s’appliquer. Le produit de ce bénéfice qualifié par le taux minimum d’imposition est considéré, au titre de cet exercice, comme un impôt complémentaire d’une entité constitutive faiblement imposée au sens des sous-sections 2 et 3 de la section V.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF Projet de loi de finances 69 -->
 
 « Section VIII
 
@@ -2773,7 +2710,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « 3. 1° Par dérogation au 5° de l’article 223 VU quater, les actifs d’impôts différés relatifs aux crédits d’impôt qui figurent dans les états financiers consolidés de l’entité constitutive à l’ouverture de l’exercice de transition sont pris en compte pour la détermination du taux effectif d’imposition au titre de l’exercice de transition et, le cas échéant, des exercices ultérieurs.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances PLF -->
 
 « 2° Lorsque le taux d’imposition appliqué pour déterminer les actifs d’impôts différés de l’entité constitutive mentionnés au 1° est inférieur au taux minimum d’imposition, le montant des actifs d’impôts différés est égal aux actifs d’impôts différés qui figurent dans les états financiers consolidés de l’entité constitutive.
 
@@ -2804,7 +2740,6 @@ Article 223 VW bis. – Le montant des impôts couverts comptabilisé dans les �
 « Exonération temporaire de l’impôt complémentaire dû
 
 <!-- p. 71 -->
-<!-- entete-page: PLF Projet de loi de finances 71 -->
 
 « Art. 223 WY. – 1. Une entité mère ultime, ou une entité mère intermédiaire lorsque l’entité mère ultime est une entité exclue, est exonérée de l’impôt complémentaire dû en application des 1°, 2° ou 4° de l’article 223 WG, à raison des entités constitutives, y compris elle-même, faiblement imposées situées en France :
 
@@ -2849,7 +2784,6 @@ C. Le II de la section I du chapitre Ier du livre II est complété par un 13 ai
 D. Après l’article 1729 F, il est inséré un article 1729 F bis ainsi rédigé :
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances PLF -->
 
 « Art. 1729 F bis. – 1. Lorsqu’ils n’entraînent pas l’application d’une majoration d’un montant plus élevé, sont passibles d’une amende :
 
@@ -2882,7 +2816,6 @@ Toutefois, les dispositions mentionnées à l’alinéa précédent s’applique
 Au cours des dernières années, la France a adopté, à la suite des travaux auxquels elle a participé dans le cadre de l’OCDE et de l’Union européenne, diverses mesures afin de renforcer la lutte contre la planification fiscale agressive des entreprises. Ont ainsi été introduits les dispositifs issus de la transposition des directives « ATAD 1 » et « ATAD 2 », visant à lutter contre les pratiques d’évasion fiscale qui ont une incidence directe sur le fonctionnement du marché intérieur. Ces dispositifs, respectivement codifiés aux articles 212 bis et 205 B à 205 D du code général des impôts (CGI), ont pour objet, d’une part, de limiter la déduction des charges financières engagées par les entreprises situées en France et, d’autre part, de lutter contre le recours à des montages ou dispositifs hybrides, qui résultent de divergences entre les législations de différents États.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF Projet de loi de finances 73 -->
 
 Par ailleurs, des dispositifs existent d’ores et déjà en droit interne, pour lutter contre l’érosion des bases d’imposition et le transfert de bénéfices dans des États ou territoires à fiscalité privilégiée, parmi lesquels peuvent notamment être cités :
 
@@ -2917,7 +2850,6 @@ Aucun dispositif en vigueur ne prévoit néanmoins de règles parfaitement compa
 La mondialisation de l’économie et le poids croissant des actifs incorporels, qui sont mobiles, ont conduit, dans le contexte de la crise économique de 2008 et d’une prise de conscience accrue des possibilités ouvertes aux entreprises multinationales pour réduire leurs contributions fiscales, à l’adoption d’un plan d’action visant à lutter contre l’érosion de la base d’imposition. Le Projet BEPS (Base Érosion and Profit Shifting – érosion de la base d’imposition et transfert de bénéfices), adopté en 2013 par les États membres de l’OCDE et du G20, poursuit ainsi, via quinze actions, trois objectifs principaux : harmoniser les règles nationales qui influent sur les activités transnationales, renforcer les exigences de substance dans les standards internationaux existants et améliorer la transparence ainsi que la sécurité juridique.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances PLF -->
 
 Pour assurer l’avancement des travaux, l’OCDE s’est dotée en 2016 d’une gouvernance spécifique afin d’associer les États non membres. Le Cadre inclusif de BEPS rassemble ainsi aujourd’hui 142 États ou territoires, ainsi que 15 organisations internationales et régionales ayant le statut d’observateur.
 
@@ -2940,7 +2872,6 @@ La mise en œuvre du dispositif d’imposition minimale mondiale suppose l’app
 Ces règles s’appliqueront aux groupes d’entreprises multinationales ainsi qu’aux groupes nationaux dont le chiffre d’affaires consolidé excède 750 M€.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF Projet de loi de finances 75 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -2987,7 +2918,6 @@ Directive, article 2 ; Model Rules, article 1.1.
 Ces articles prévoient l’application des règles aux groupes d’entreprises multinationales et aux groupes nationaux dont le chiffre d’affaires annuel consolidé est égal ou supérieur à 750 M€ au cours d’au moins deux des quatre exercices précédant l’exercice considéré.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances PLF -->
 
 Si le modèle de règles « GloBE » de l’OCDE ne visait que les seuls groupes d’entreprises multinationales et les seules entités situées dans un État différent de celui de l’entité mère, la directive (UE) 2022/2523 étend l’application des règles aux groupes nationaux dits « de grande envergure » pour assurer sa conformité au droit primaire de l’Union européenne, notamment au principe de liberté d’établissement. Pour cette raison, les règles d’imposition minimale s’appliquent également aux entités situées dans l’État de l’entité mère du groupe.
 
@@ -3026,7 +2956,6 @@ Cette troisième section prévoit les modalités de détermination du taux effec
 Elle présente d’abord les règles qui, à partir du résultat net comptable issu des états financiers établis aux fins de consolidation (articles 223 VN et 223 VN bis) et après différents retraitements visant à tenir compte de certaines opérations ou de certains évènements (articles 223 VO à 223 VO quaterdecies), permettent de déterminer le résultat « GLoBE » d’une entité constitutive au titre d’un exercice (ci-après désigné comme « résultat qualifié », et se déclinant en « bénéfice qualifié » ou « perte qualifiée »). Ce résultat constitue le dénominateur du rapport permettant de calculer le taux effectif d’imposition d’un groupe d’entreprises dans un État ou territoire (sous-section 1).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF Projet de loi de finances 77 -->
 
 Certaines règles spécifiques sont prévues pour les activités d’exploitation de navires en trafic international (articles 223 VP à 223 VP quinquies), pour la répartition du résultat imposable entre les établissements stables et leur siège (articles 223 VQ à 223 VQ quinquies), ainsi que pour les entités interposées (articles 223 VR à 223 VR sexies).
 
@@ -3065,7 +2994,6 @@ Par ailleurs, afin d’établir le résultat qualifié d’une entité constitut
 - les crédits d’impôt qui sont considérés comme qualifiés (c’est-à-dire les crédits d’impôt remboursables dans un délai maximal de quatre ans suivant la date à laquelle ils ont été accordés, ce qui est par exemple, en France, le cas du crédit d’impôt recherche) sont traités comme des produits et s’ajoutent au dénominateur du rapport permettant de calculer le taux effectif d’imposition. En revanche, les crédits d’impôt non qualifiés réduisent le montant des impôts couverts qui figure au numérateur de ce rapport ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances PLF -->
 
 - certaines charges engagées dans le cadre d’accords de financement intra-groupe sont exclues de la détermination du résultat qualifié, notamment si celles-ci conduisent à majorer les charges d’une entité constitutive située dans un État ou territoire à faible imposition sans que les produits correspondants n’accroissent le résultat fiscal d’une entité constitutive située dans un État ou territoire qui n’est pas à faible imposition ;
 
@@ -3098,7 +3026,6 @@ Directive, article 17 ; Model Rules, article 3.3.
 En raison de la grande volatilité de son volume d’activité et de ses longs cycles économiques, le secteur du transport maritime est soumis dans de nombreux États à des régimes fiscaux dérogatoires.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF Projet de loi de finances 79 -->
 
 Dans le cadre des négociations à l’OCDE, les États participants se sont accordés pour éviter de compromettre cette logique et permettre de continuer à appliquer un traitement fiscal spécifique à ce secteur, conformément à la pratique internationale et aux règles relatives aux aides d’État dans l’Union européenne.
 
@@ -3141,7 +3068,6 @@ Directive, article 20 ; Model Rules, articles 4.2.
 Les impôts couverts sur la base desquels est déterminé le taux effectif d’imposition sont définis de façon large, de sorte à inclure tous les impôts comptabilisés exigibles d’une entité constitutive au titre d’un exercice qui sont assis sur ses revenus ou ses bénéfices, compte tenu des différents systèmes d’imposition des États. Ils couvrent :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances PLF -->
 
 - les impôts sur les résultats des entités constitutives, y compris les impôts dus au titre de la quote-part de résultat d’autres entités constitutives qui leur reviendrait. La définition comprend tout prélèvement ayant pour assiette le bénéfice ou le revenu d’une entité. En France, les impôts couverts sont notamment l’impôt sur les sociétés, les contributions additionnelles assises sur cet impôt et la taxe sur les excédents de provision ;
 
@@ -3182,7 +3108,6 @@ Les articles 223 VU à 223 VU octies et 223 VV à 223 VV quinquies précisent le
 À cet égard, les articles 223 VU à 223 VU octies prévoient notamment de retenir, pour déterminer le montant total de la correction pour impôts différés, la charge d’impôt différé comptabilisée dans les états financiers au titre des impôts couverts, prise en compte à hauteur du taux le plus faible entre le taux minimum d’imposition et le taux applicable dans l’État ou territoire concerné.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF Projet de loi de finances 81 -->
 
 Pour les besoins de l’application des règles OCDE reprises par la directive, certains ajustements sont par ailleurs à effectuer au titre des impôts différés constatés dans les états financiers.
 
@@ -3215,7 +3140,6 @@ Les présents articles définissent des règles particulières de réaffectation
 Ces règles particulières visent à préserver l’équilibre du dispositif d’imposition minimale en affectant les impôts couverts en cohérence avec les règles d’attribution du revenu (notamment celles prévues aux articles 223 VQ à 223 VR sexies), afin de permettre un calcul du taux effectif d’imposition fidèle à la réalité, d’éviter toute double prise en compte d’un même impôt et de prévenir les différends entre États.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances PLF -->
 
 - Articles 223 VX à 223 VX quater :
 
@@ -3260,7 +3184,6 @@ Le calcul du taux effectif d’imposition est alors réalisé sur des bases simp
 Ce régime de protection transitoire repose sur les données contenues dans la déclaration pays par pays (CbCR) établie conformément à la directive (UE) 2016/881 du 25 mai 2016 modifiant la directive 2011/16/UE en ce qui concerne l’échange automatique et obligatoire ou à des conventions conclues par la France permettant l’échange automatique et obligatoire des informations relatives à la déclaration pays par pays, et prévue en France à l’article 223 quinquies C du CGI.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF Projet de loi de finances 83 -->
 
 Ainsi, l’impôt complémentaire dans un État ou territoire est réputé être nul lorsqu’au moins l’un des tests suivants est satisfait :
 
@@ -3301,7 +3224,6 @@ L’impôt complémentaire ainsi établi en application de la RIR est mis à la 
 Les dispositions de la présente section prévoient également une exclusion de minimis pour les entités constitutives situées dans le même État ou territoire lorsque leur chiffre d’affaires et leur bénéfice ou perte nets n’excèdent pas certains seuils (article 223 WD à 223 WD quater).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances PLF -->
 
 Enfin, des règles spécifiques sont prévues pour le calcul du taux effectif d’imposition et de l’impôt complémentaire dans le cas d’entités constitutives à détention minoritaire (article 223 WE à 223 WE ter).
 
@@ -3340,7 +3262,6 @@ Cet impôt complémentaire est réparti entre les entités constitutives située
 L’impôt complémentaire ainsi déterminé permet de calculer l’impôt dû par les entités mères redevables (article 223 WG), ou par les entités constitutives elles-mêmes au titre de l’impôt national complémentaire (article 223 WF).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF Projet de loi de finances 85 -->
 
 En application des articles 223 VY à 223 VY quater, l’impôt complémentaire de chaque entité apatride est calculé séparément.
 
@@ -3397,7 +3318,6 @@ Ainsi, l’impact sur le taux effectif d’imposition global du groupe pour un �
 Cette section précise les différentes modalités de prélèvement de l’imposition complémentaire due en France, à savoir la RIR, la RBII et l’impôt national complémentaire.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances PLF -->
 
 - Sous-section 1 : Impôt national complémentaire qualifié
 
@@ -3438,7 +3358,6 @@ Toutefois, lorsque l’entité mère ultime n’est pas soumise à cette règle 
 Ainsi, pourront être redevables de l’impôt complémentaire les entités intermédiaires situées en France dont les entités mères sont situées dans des États n’appliquant pas la RIR.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF Projet de loi de finances 87 -->
 
 Enfin, afin d’éviter toute perte de recettes à raison de la présence d’un actionnariat minoritaire, mais significatif détenant indirectement une entité constitutive sous-imposée, il est prévu, de façon dérogatoire, qu’une entité mère partiellement détenue est redevable de l’impôt complémentaire à raison de sa propre sous-imposition ainsi que de celles des entités constitutives du groupe dont elle est l’entité mère.
 
@@ -3481,7 +3400,6 @@ Les entités constitutives du groupe qui sont situées dans des États appliquan
 Plus précisément, il est fait masse des impôts complémentaires dus par les entités sous-imposées d’un groupe qui n’ont pas pu être appréhendés par le biais de la RIR. Ces impôts complémentaires sont répartis entre les États appliquant la RBII selon une clé d’allocation déterminée sur la base du nombre d’employés et de la valeur nette comptable des actifs corporels des entités établies dans chacun de ces États. Le recouvrement de l’impôt complémentaire est effectué auprès des entités constitutives par les États où elles sont situées.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances PLF -->
 
 En France, l’impôt complémentaire dû par une entreprise au titre de la RBII est prélevé au moyen d’un prélèvement ad hoc.
 
@@ -3528,7 +3446,6 @@ Au cours de l’exercice d’acquisition, le groupe d’entreprises multinationa
 La prise de contrôle d’une entité constitutive n’entraîne aucun changement de valorisation comptable de ses actifs et de ses passifs : ceux-ci seront pris en compte par le groupe cessionnaire sur la base de leurs valeurs comptables historiques telles qu’elles étaient comptabilisées par le groupe cédant. Cette disposition permet d’assurer le caractère intercalaire d’une opération d’acquisition en différant l’imposition de la plus-value latente sur les actifs transférés à leur cession ultérieure.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF Projet de loi de finances 89 -->
 
 En outre, le présent article prévoit les modalités de calcul de la déduction fondée sur la substance lors de telles opérations d’acquisition. Les frais de personnel de l’entité acquise pris en compte chez le groupe cessionnaire correspondent aux montants enregistrés dans les états financiers depuis la date d’acquisition. La valeur comptable des actifs corporels pris en compte correspond, quant à elle, à une valeur ajustée au prorata de la période pendant laquelle l’entité appartient au groupe cessionnaire.
 
@@ -3569,7 +3486,6 @@ En droit interne, sont notamment concernés les transferts d’actifs, de siège
 - Sous-section 4 : Coentreprises
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances PLF -->
 
 - Articles 223 WO à 223 WO quater :
 
@@ -3618,7 +3534,6 @@ Directive, article 39 ; Model Rules, article 7.2.
 Ces articles permettent de tenir compte de certains régimes fiscaux spécifiques, en permettant une diminution du résultat fiscal d’une entité à hauteur du montant que celle-ci distribue.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF Projet de loi de finances 91 -->
 
 Les dispositions de cet article conduisent ainsi certaines entités mères ultimes à réduire leur bénéfice qualifié à hauteur du montant de certaines distributions, lorsque celles-ci sont déductibles selon leur droit fiscal interne, et à condition qu’elles soient imposées entre les mains du bénéficiaire. Les bénéfices qui ne sont pas distribués restent pris en compte dans le bénéfice imposable de l’entité mère ultime.
 
@@ -3659,7 +3574,6 @@ Ces articles introduisent, par dérogation aux articles 223 VY à 223 WC quater,
 De manière générale, il est prévu de calculer le taux effectif d’imposition et l’impôt complémentaire des entités d’investissement séparément de ceux des autres entités situées dans le même État ou territoire.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances PLF -->
 
 Des règles optionnelles alternatives sont prévues, d’une part, aux articles 223 WU à 223 WU ter afin qu’une entité d’investissement soit traitée comme une entité transparente, d’autre part, aux articles 223 WV à 223 WV quinquies afin d’appliquer une méthode dite de distribution imposable à une entité d’investissement.
 
@@ -3706,7 +3620,6 @@ Par dérogation, une entité constitutive est dispensée du dépôt de la décla
 - une entité locale désignée pour le compte de l’entité constitutive ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLF Projet de loi de finances 93 -->
 
 - une entité mère ultime située dans un État ou territoire ayant conclu avec la France un accord prévoyant l’échange automatique des déclarations relatives à un impôt complémentaire ;
 
@@ -3749,7 +3662,6 @@ Ces articles prévoient un dispositif temporaire applicable aux groupes d’entr
 Un groupe d’entreprises multinationales est considéré comme étant dans une phase de développement de ses activités à l’international s’il détient des entités constitutives situées dans six États ou territoires au maximum et si la somme de la valeur nette comptable des actifs corporels de toutes les entités constitutives du groupe, à l’exclusion de celles situées dans l’État dit de référence n’excède pas 50 M€. L’État de référence est celui dans lequel les entités constitutives du groupe enregistrent la valeur nette comptable d’actifs corporels la plus élevée.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances PLF -->
 
 - Autres dispositions introduites dans le CGI et le livre des procédures fiscales (LPF)
 
@@ -3790,7 +3702,6 @@ Toutefois, les dispositions se rapportant à la RBII s’appliqueront aux exerci
 Le présent article comporte également une disposition autorisant le Gouvernement à prendre par ordonnance toute mesure relative à la déclaration, au recouvrement, au contrôle et aux sanctions des impôts complémentaires dus au titre de la RIR, de la RBII et de l’impôt national complémentaire.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF Projet de loi de finances 95 -->
 
 En effet, des discussions sont encore en cours à l’OCDE sur les modalités déclaratives de l’impôt complémentaire ainsi que sur les informations figurant dans les déclarations qui seront échangées entre les différents États ou territoires. Afin de pouvoir notamment tenir compte d’éventuelles modifications concernant le régime déclaratif relatif aux règles « GloBE », il est proposé d’habiliter le Gouvernement à tirer par ordonnance les conséquences de ces discussions, si elles s’avéraient de niveau législatif.
 
@@ -3839,7 +3750,6 @@ L’impôt complémentaire additionnel est un mécanisme s’appliquant à l’i
 L’assimilation d’un tel impôt complémentaire additionnel à l’impôt national complémentaire qualifié institué par la France est cohérente avec l’institution d’un tel impôt national complémentaire. Elle conduirait à attribuer à la France l’impôt additionnel le cas échéant dû par les entités qui y sont situées, sans pour autant que cet impôt ne vienne réduire le montant de l’impôt national complémentaire dû. Ce dispositif d’impôt complémentaire additionnel garantirait à la France des ressources fiscales à raison des corrections ultérieures apportées à l’assiette de leur imposition par les entités constitutives redevables de l’impôt national complémentaire.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances PLF -->
 
 Option n° 2 : ne pas prévoir l’application d’un tel dispositif.
 
@@ -3880,7 +3790,6 @@ En cohérence avec le traitement applicable à la charge d’impôt sur les soci
 L’option n° 1 est privilégiée, afin de préserver les recettes fiscales nationales.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF Projet de loi de finances 97 -->
 
 #### 2.2.2. Assimiler l’impôt complémentaire additionnel à l’impôt national complémentaire qualifié
 
@@ -3927,7 +3836,6 @@ Par ailleurs, les conventions fiscales sont des traités internationaux visant n
 S’agissant de l’articulation du nouveau dispositif avec les conventions fiscales bilatérales, l’OCDE a rappelé dans une publication du 2 février 2023 (Agreed Administrative Guidance for the Pillar Two GloBE Rules, § 2) que les règles de l’impôt minimum mondial étaient compatibles avec les modèles de convention pour l’élimination des doubles impositions de l’OCDE et de l’ONU.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -3974,7 +3882,6 @@ La mise en place de l’imposition minimale vise, à long terme, à réduire l�
 D’après le FMI6, le pilier 2 pourra contribuer à réduire la concurrence fiscale entre les pays. Le taux effectif d’imposition mondial augmenterait, en ce que l’imposition minimale inciterait les pays à faible fiscalité à relever leurs taux effectifs d’imposition et les pays à fiscalité élevée à interrompre les trajectoires de baisse de fiscalité des entreprises observées au cours des dernières années en raison de la concurrence fiscale internationale. La limitation du différentiel de taxation entre juridictions aurait pour conséquence de limiter les stratégies de planification fiscale agressive des multinationales. Pour l’OCDE7, la mise en place du pilier 2 favorisera la croissance et l’investissement, en réduisant les mesures fiscales unilatérales non coordonnées ainsi que les différends commerciaux et les coûts administratifs afférents par une uniformisation des règles fiscales.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF Projet de loi de finances 99 -->
 
 Au niveau mondial, l’OCDE estime que le pilier 2 générera environ 220 Md$ de recettes fiscales mondiales supplémentaires chaque année, soit 9 % des recettes mondiales provenant de l’impôt sur les bénéfices des sociétés (chiffre estimé sur l’année 2018). L’OCDE estime que toutes les catégories de pays devraient voir leurs recettes augmenter, à l’exception de quelques pôles d’investissements spécifiques. L’OCDE prend en compte dans son chiffrage certaines réactions comportementales comme la réduction des transferts de bénéfices par les entreprises et le rehaussement probable du taux d’imposition des pays à fiscalité avantageuse.
 
@@ -3999,7 +3906,6 @@ Le chiffrage étant réalisé à partir des liasses fiscales à l’impôt sur l
 D’après l’estimation minorante présentée dans la présente étude d’impact, le secteur majoritairement contributeur serait, selon les liasses fiscales à l’impôt sur les sociétés 2019, le secteur « information et communication », suivi par le secteur « activités spécialisées, scientifiques et techniques et activités de services administratifs et de soutien », ces deux secteurs représentant les deux tiers du rendement estimé (contre 20 % de part de la valeur ajoutée en France d’après les comptes nationaux de l’Insee en 2019).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances PLF -->
 
 [8 Le critère des charges de personnel permet de déterminer le secteur d’activité dominante au sein du périmètre de l’intégration fiscale.
 
@@ -4034,7 +3940,6 @@ L’estimation des recettes fiscales qui pourraient résulter pour la France de 
 Selon ces données, une estimation minorante du surcroît de recettes fiscales collectées serait d’environ 1,5 Md€ à horizon 2026. Ce gain est lié aux implantations en France des entités assujetties. Cette estimation est minorante car elle retient l’hypothèse de l’instauration contemporaine d’impôts nationaux complémentaires en France comme dans le reste du monde.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF Projet de loi de finances 101 -->
 
 Parallèlement, des estimations publiques réalisées sans cette hypothèse, détaillées dans la rubrique 4.3.2., aboutissent à une estimation de l’ordre de 3 Md€ à 4 Md€, qui peut être retenue comme une fourchette haute.
 
@@ -4063,7 +3968,6 @@ L’impact de la transposition en droit interne de la directive « GloBE » a é
 Si ces données ne permettent pas de retracer les effets de cette réforme pour les entités établies à l’étranger, cette information n’est pas nécessaire afin d’obtenir une estimation fiable du rendement attendu pour la France. En effet, il est fait l’hypothèse dans ce chiffrage que les États instaurent un impôt national complémentaire en même temps que la France, conformément à ce que permettent les règles « GloBE » ainsi que la directive (UE) 2022/2523. De ce fait, dans ce chiffrage, les recettes pour la France proviennent des filiales françaises de groupes d’entreprises multinationales français et des filiales françaises de groupes d’entreprises multinationales étrangers, dont les données fiscales sont disponibles dans les liasses fiscales déposées en France.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances PLF -->
 
 Les données des liasses fiscales ne permettent pas d’opérer directement la distinction entre groupes français et étrangers. Cette distinction peut être opérée grâce au rapprochement d’autres bases de données, notamment la base Liaisons Financières de l’Insee, qui permet d’établir l’appartenance d’une filiale à son groupe économique et, par suite, de connaître la nationalité de la société tête de ce groupe.
 
@@ -4094,7 +3998,6 @@ Le CAE (Taxation minimale des multinationales : contours et quantification, focu
 La mesure proposée ne nécessite aucune consultation obligatoire. Toutefois, les présentes règles ont été discutées et établies, au niveau international, dans le cadre de groupes de travail mis en place par l’OCDE, dans lesquels l’ensemble des États parties à l’accord international sur l’imposition minimale étaient présents (participation des États au travers de contributions écrites, de présence au sein des groupes d’échanges sur le projet de texte, d’entretiens avec le Secrétariat de l’OCDE). Il en a été de même au niveau européen.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF Projet de loi de finances 103 -->
 
 ### 5.2. Consultations facultatives
 
@@ -4119,7 +4022,6 @@ Sans objet.
 ##### Logigramme annoncé au 1.5. :
 
 <!-- p. 105 -->
-<!-- entete-page: PLF Projet de loi de finances 105 -->
 
 ### ARTICLE 5 : CRÉDIT D'IMPÔT AU TITRE DES INVESTISSEMENTS EN FAVEUR DE L'INDUSTRIE VERTE
 
@@ -4164,7 +4066,6 @@ I. – Le titre premier de la première partie du livre premier du code généra
 « a) La fabrication de cellules photovoltaïques ou hybrides pouvant être associées à la fabrication de modules photovoltaïques ou hybrides, et la fabrication de plaquettes de silicium dédiées aux usages photovoltaïques, de lingots de silicium et de supports des panneaux sur tout type de surface ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances PLF -->
 
 « b) La fabrication des composants essentiels conçus et utilisés principalement comme intrants directs dans la production des équipements mentionnés au a, y compris le verre utilisé dans les applications de production d’énergie solaire ;
 
@@ -4213,7 +4114,6 @@ I. – Le titre premier de la première partie du livre premier du code généra
 « d) Être acquis aux conditions du marché auprès d’un tiers qui n’est pas lié, au sens du 12 de l’article 39, à l’entreprise bénéficiant du crédit d’impôt ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLF Projet de loi de finances 107 -->
 
 « e) Être affectés à l’exploitation des investissements pour lesquels le crédit d’impôt est accordé pendant l’un des deux délais mentionnés au 5° du I.
 
@@ -4262,7 +4162,6 @@ Le cumul du crédit d’impôt et des autres aides d’État reçues au titre de
 « 3° Les dépenses mentionnées au III engagées à compter de la date de réception de la demande d’agrément sont prises en compte dans l’assiette du crédit d’impôt.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances PLF -->
 
 « 4° Le non-respect des conditions mentionnées au présent article postérieurement à la délivrance de l’agrément entraîne le retrait de celui-ci et la déchéance des avantages fiscaux qui y sont attachés dans les conditions prévues à l’article 1649 nonies A.
 
@@ -4303,7 +4202,6 @@ IV. – Le présent article entre en vigueur à une date fixée par décret, pos
 L’Union européenne (UE) s’est engagée à adopter la neutralité carbone d’ici 2050, avec un objectif intermédiaire de réduction des émissions de l’UE pour 2030 de 55 % par rapport à 1990, dans le cadre du paquet « Fit For 55 » négocié par la France lors de sa présidence de l’UE au premier semestre 2022.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF Projet de loi de finances 109 -->
 
 Pour atteindre cet objectif, le projet de loi relatif à l’industrie verte, en cours d’examen au Parlement, comporte des mesures visant à faciliter et à accélérer l’implantation de sites industriels en France, à financer l’industrie verte par la mobilisation des fonds publics et privés, à favoriser les entreprises vertueuses et à former aux métiers de l’industrie verte.
 
@@ -4332,7 +4230,6 @@ Dans le respect de ce cadre temporaire, le présent article prévoit la créatio
 Le C3IV permettra de soutenir l’investissement dans les capacités de production des composants clés sur l’intégralité de la chaîne de production des batteries, panneaux photovoltaïques, éoliennes et pompes à chaleur. Entrent ainsi dans le champ du dispositif la production de ces quatre équipements, la fabrication des composants et des sous-composants nécessaires à leur production, ainsi que la production et la valorisation des matières premières critiques.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances PLF -->
 
 Le choix de cibler ces technologies spécifiques par rapport à l’ensemble des possibilités offertes par le TCTF répond à un objectif d’efficacité de la dépense publique. Les filières ciblées par le C3IV sont les filières stratégiques de la transition énergétique, où les dispositifs d’aides précédemment mis en œuvre ne permettent plus de faire face à la concurrence internationale en matière d’aides publiques et dont les technologies bénéficient d’une maturité suffisante pour permettre l’industrialisation dans les délais d’application du TCTF.
 
@@ -4367,7 +4264,6 @@ En effet, sans dispositif de soutien, les industriels ne seraient pas en mesure 
 Option n° 2 : la création d’un crédit d’impôt sous agrément préalable permet à l’administration de s’assurer du respect des conditions d’éligibilité qui découlent du TCTF et de sécuriser les entreprises dans leurs investissements.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF Projet de loi de finances 111 -->
 
 L’agrément confère aux investisseurs une meilleure sécurité juridique, particulièrement utile au regard de l’ampleur des projets et du poids du crédit d’impôt dans leur financement global. En effet, les investissements qui seront soutenus par le C3IV sont des investissements de grande ampleur, dont les montants peuvent atteindre des dizaines ou des centaines de millions d’euros. En l’absence d’agrément, dans l’hypothèse où une entreprise ne serait finalement pas éligible au crédit d’impôt, les conséquences financières pourraient lui être très préjudiciables. Il est d’ailleurs possible que les entreprises se refuseraient à prendre un tel risque, ce qui ferait échec à l’objectif que se fixe le Gouvernement avec le C3IV.
 
@@ -4410,7 +4306,6 @@ Le TCTF impose de déterminer le plafond de l’aide fiscale en tenant compte de
 Modalités d’application dans les départements et régions d’outre-mer :
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances PLF -->
 
 <!-- tableau id=p112-t114 pages=112 -->
 |  |  |
@@ -4465,7 +4360,6 @@ La mesure a une incidence sociale directe au regard des emplois qui devraient ê
 Le C3IV devrait permettre de générer environ 23 Md€ d’investissements et la création d’environ 40 000 emplois directs sur le territoire national d’ici 2030.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF Projet de loi de finances 113 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -4504,7 +4398,6 @@ S’agissant de la filière des batteries, les projets permettent de produire (o
 Les services de la DGE ont mené lors du deuxième trimestre de l’année 2023 une large consultation permettant d’ajouter à la liste des projets déjà connus de la DGE sur les différentes filières de nouveaux projets susceptibles de faire l’objet d’une demande d’agrément par les entreprises porteuses de ces projets. L’estimation à 3 Md€ de la dépense fiscale est obtenue en pondérant les aides de chaque projet identifié par les probabilités de réalisation anticipées. L’estimation à 3,6 Md€ est faite en créditant tous les coûts associés aux projets jugés les plus certains (mais qui présentent encore d’importants risques de réalisation), et en créditant la moitié des coûts des projets jugés peu certains.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances PLF -->
 
 ### 5. Consultations menées
 
@@ -4541,7 +4434,6 @@ Le non-respect de ces conditions entraînera le retrait de l’agrément et la d
 La mesure s’appliquera aux crédits d’impôt calculés au titre de projets d’investissement agréés jusqu’au 31 décembre 2025, conformément au bornage temporel prévu par la section 2.8 du TCTF.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF Projet de loi de finances 115 -->
 
 ### ARTICLE 6 : AMÉNAGEMENT DE LA FISCALITÉ DU LOGEMENT
 
@@ -4590,7 +4482,6 @@ iv) Il est complété par un d ainsi rédigé :
 « 1° Supérieurs aux seuils annuels suivants :
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances PLF -->
 
 <!-- tableau id=p116-t129 pages=116 -->
 - **Titre** : «
@@ -4646,7 +4537,6 @@ iv) Au 5 :
 - le début de la première phrase du dernier alinéa est ainsi rédigé : « Toutefois, lorsque l’avance est consentie pour financer des travaux mentionnés aux 1° bis et 1° ter du présent I, … (le reste sans changement). » ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF Projet de loi de finances 117 -->
 
 v) Au second alinéa du 6 bis et à la seconde phrase du 9, les mots : « au 2° du 2 » sont remplacés par les mots : « aux 1° bis, 1° ter et 2° du 2 » ;
 
@@ -4685,7 +4575,6 @@ f) Le VI bis est ainsi rédigé :
 « La durée de remboursement de l’avance remboursable mentionnée au 1 du présent VI bis ne peut excéder cent quatre-vingts mois. Par dérogation, cette durée est portée à deux cent quarante mois lorsque l’avance finance des travaux mentionnés au 2° du 2 du I ou au 2° du 2 du présent VI bis.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances PLF -->
 
 « 7. Par dérogation au deuxième alinéa du 5 du présent VI bis, l’avance prévue au 1 peut être consentie aux syndicats de copropriétaires au titre de logements ayant déjà fait l’objet d’une avance remboursable accordée en application du même VI bis, pour financer d’autres travaux mentionnés au 1° du 2 du présent VI bis, à la condition que l’offre d’avance complémentaire soit émise dans un délai de cinq ans à compter de l’émission de l’offre d’avance initiale et que la somme des montants de l’avance initiale et de l’avance complémentaire n’excède pas la somme de 30 000 € au titre d’un même logement. Par dérogation, lorsque l’une des deux avances a financé ou finance des travaux mentionnés au 2° du 2 du I ou au 2° du 2 du présent VI bis, la somme des deux montants ne doit pas excéder 50 000 €. » ;
 
@@ -4728,7 +4617,6 @@ b) Après le I, il est inséré un I bis ainsi rédigé :
 « 1° Ils étaient achevés depuis au moins quarante ans à la date de dépôt de la demande d’agrément mentionnée au 4° ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF Projet de loi de finances 119 -->
 
 « 2° Ils ont bénéficié d’un prêt réglementé au sens du 2° du I de l’article 278 sexies ou ils bénéficient d’une convention à l’aide personnalisée au logement depuis au moins quarante ans ;
 
@@ -4767,7 +4655,6 @@ B. – Le 2° du II s’applique aux logements dont la construction est achevée
 C. – Le I et le 3° du II s’appliquent aux offres de prêts émises à compter du 1er janvier 2024.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances PLF -->
 
 ## Évaluation préalable de l’article
 
@@ -4814,7 +4701,6 @@ Les travaux finançables par un éco-PTZ comprennent :
 Le montant plafond de l’éco-PTZ est fixé à 30 000 € par logement, y compris en cas de cumul de plusieurs éco-PTZ, et la durée maximale de remboursement du prêt s’établit à 180 mois (15 ans). Pour les offres d’avances émises à compter du 1er janvier 2022, le plafond applicable aux travaux de « performance énergétique globale minimale » est porté à 50 000 € et la durée de remboursement du prêt à 20 ans.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF Projet de loi de finances 121 -->
 
 L’éco-PTZ est accordé, sans conditions de ressources, aux propriétaires, occupants ou bailleurs, de logements achevés depuis plus de deux ans et utilisés ou destinés à être utilisés en tant que résidence principale. Il peut également être octroyé aux copropriétaires ainsi qu’aux syndicats de copropriétaires, représentés par le syndic, pour réaliser des travaux de performance énergétique en immeuble collectif.
 
@@ -4857,7 +4743,6 @@ La créance imputable à l’IS bénéficie aux personnes morales suivantes :
 La créance d’impôt sur les sociétés est égale au montant de la TFPB prévue à l’article 1380 du CGI qui est mise en recouvrement au cours de l’exercice pour les logements mentionnés au III de l’article 220 Z septies du CGI. Le montant s’entend aussi, le cas échéant, de la taxe pour la gestion des milieux aquatiques et la prévention des inondations prévue à l’article 1530 bis du CGI ; de la taxe additionnelle spéciale annuelle au profit de la région d’Île-de-France prévue à l’article 1599 quater D du CGI ; des taxes spéciales d’équipement additionnelles à la TFPB prévues à l’article 1607 bis, à l’article 1607 ter et aux articles 1609 B à 1609 G du CGI ; des impositions additionnelles à la TFPB levées conformément à l’article 1609 quater du CGI ; des prélèvements opérés par l’État sur ces taxes et impositions en application de l’article 1641 du CGI.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances PLF -->
 
 La créance d’impôt sur les sociétés concerne les logements répondant aux conditions posées aux 1° et 3° à 5° du I de l’article 279-0 bis A du CGI et dont la construction est achevée à compter du 1er janvier 2023.
 
@@ -4890,7 +4775,6 @@ Pour l’application du crédit d’impôt de 25 %, l’article 18 ter de l’an
 Ce dispositif arrive à échéance au 31 décembre 2023.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF Projet de loi de finances 123 -->
 
 #### 1.1.6. Suppression des conditions de zonage applicables aux opérations de rénovation et de réhabilitation des logements sociaux dans les départements et régions d’outre-mer
 
@@ -4929,7 +4813,6 @@ L’article 86 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 202
 En matière d’impôt sur les bénéfices, les articles 32 et 81 de la loi de finances n° 2021-1900 du 30 décembre 2021 de finances pour 2022 ont substitué à l’exonération de 20 ans de TFPB une créance à l’impôt sur les sociétés (IS) d’égal montant et pour la même durée et supprimé, pour les programmes situés dans les communes comptant déjà plus de 25 % de logements locatifs sociaux au sens de ceux décomptés pour les besoins de la loi n° 2000-1208 du
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances PLF -->
 
 13 décembre 2000 dite loi « SRU », la condition consistant à imposer au moins 25 % de logements sociaux au sein des programmes de logements intermédiaires.
 
@@ -4966,7 +4849,6 @@ L’article 13 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 202
 Dans une logique d’harmonisation de l’ensemble des mécanismes d’aide fiscale applicables outre-mer, l’article 14 de la même loi a procédé à un ajustement rédactionnel du dispositif prévu à l’article 244 quater X du CGI, en substituant la notion de « subventions publiques » par celle d’« aides publiques ».
 
 <!-- p. 125 -->
-<!-- entete-page: PLF Projet de loi de finances 125 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -5001,7 +4883,6 @@ En matière de TVA, le régime fiscal soutenant actuellement le secteur intermé
 - d’une part, dans son périmètre géographique, aux seules zones tendues. Or, le besoin de réhabilitation de logements existants à loyer maîtrisé est également avéré dans des zones moins tendues où existent des programmes de revitalisation des villes moyennes et des centres-villes ou dans les communes qui se réindustrialisent. Ces extensions ont été annoncées dans les conclusions des travaux du Conseil national de la refondation (CNR) pour son volet logement présentées le 5 juin 2023. Ce besoin de réhabilitation est également présent dans les périmètres concernés par des opérations programmées d’amélioration de l’habitat (OPAH) et des opérations de requalification de copropriétés dégradées déclarée d’intérêt national (ORCOD), dispositifs incitatifs à la réalisation de travaux dans les immeubles d’habitation et les logements situés dans des copropriétés, quartiers ou zones présentant un bâti dégradé voire indigne, en milieu rural, péri-urbain ou urbain, dans tous types de bourgs, de villes ou d’agglomérations, et généralement confrontés à des phénomènes de vacance de logements, de dévalorisation de l’immobilier, d’insuffisance quantitative et qualitative de logements et enfin, d’insuffisance des équipements publics et/ou de déclin des commerces.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Projet de loi de finances PLF -->
 
 - d’autre part, dans son champ d’application, aux seules livraisons de logements résultant d’une construction nouvelle ou d’une transformation de locaux affectés à un usage autre que l’habitation par des travaux concourant à la production d’un immeuble neuf au sens de la TVA. Aussi, s’il peut contribuer à répondre au besoin estimé de production supplémentaire annuelle de logements intermédiaires, ce régime pourrait concourir à la résorption des passoires énergétiques. Les opérateurs pourraient racheter de tels logements moyennant une décote sur le prix d’acquisition et les rénover aux standards fixés par la loi Climat et Résilience qui prévoit notamment, l’interdiction de location des passoires thermiques (étiquettes G, F puis E).
 
@@ -5036,7 +4917,6 @@ Compte tenu du ciblage de « MaPrimeAdapt’ » sur les personnes aux revenus mo
 [^3]: 3 À titre d’illustration, lancé en février 2022, le plan antichute des personnes âgées, vise à réduire de 20 % le nombre de chutes mortelles ou invalidantes des personnes de 65 ans et plus d’ici 2024.]
 
 <!-- p. 127 -->
-<!-- entete-page: PLF Projet de loi de finances 127 -->
 
 #### 1.3.6. Suppression des conditions de zonage applicables aux opérations de rénovation et de réhabilitation des logements sociaux dans les départements et régions d’outre-mer
 
@@ -5071,7 +4951,6 @@ En matière d’impôt sur les bénéfices, le présent article vise à sécuris
 En matière de TVA, le présent article vise, conformément aux annonces de la Première ministre à l’occasion des conclusions des travaux du Conseil national de la refondation (CNR) pour son volet logement présentées le 5 juin 2023, à développer l’offre locative intermédiaire institutionnel en étendant :
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances PLF -->
 
 - son champ d’application à l’acquisition-amélioration de logements produisant ainsi des logements intermédiaires par recyclage urbain, de manière à concilier le développement de l’offre locative intermédiaire, la rénovation énergétique des logements, la sobriété foncière et la réhabilitation des centres anciens ;
 
@@ -5104,7 +4983,6 @@ Toutefois, afin de disposer du temps nécessaire à l’examen des conditions d�
 [^8]: 8 La transformation annuelle de 10 000 logements initialement de classe F et G en logements de classe A ou B induirait un gain en moindres émissions de l’ordre de 0,6 à 1,9 MtéqCO2 sur 50 ans par rapport à leur démolition-reconstruction (estimation DHUP).]
 
 <!-- p. 129 -->
-<!-- entete-page: PLF Projet de loi de finances 129 -->
 
 Enfin, dans le but de concentrer l’effort budgétaire sur les ménages aux revenus les plus modestes, les ménages disposant des revenus les plus aisés (appartenant aux déciles de revenus 9 et 10) ne pourront plus bénéficier, à compter du 1er janvier 2024, du crédit d’impôt.
 
@@ -5149,7 +5027,6 @@ Option n° 1 : maintenir inchangé le cadre fiscal applicable en cas d’opérat
 Option n° 2 : créer, en faveur des logements locatifs sociaux les plus anciens et faisant l’objet d’une réhabilitation lourde, un dispositif de « seconde vie » qui ouvrirait droit à une exonération de TFPB similaire à celle applicable aux constructions neuves.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances PLF -->
 
 #### 2.1.5. Prorogation et modification du crédit d’impôt en faveur de l’adaptation des logements dans la perspective de la mise en place de « MaPrimeAdapt’ »
 
@@ -5196,7 +5073,6 @@ S’agissant du volet relatif à la TVA ;
 Option n° 1 : cette option permet d’accroître l’offre de logements locatifs intermédiaires dans les territoires où se concentrent les besoins en logement, dans le respect de la sobriété foncière. Néanmoins, elle ne tient pas compte du besoin de réhabilitation qui existe dans les zones moins tendues où s’appliquent des programmes de revitalisation des centres villes anciens dégradés ou dans les zones où le besoin en logements va croître du fait de la réindustrialisation et du besoin en main-d’œuvre associé.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF Projet de loi de finances 131 -->
 
 Option n° 2 : cette option permet de répondre au besoin en réhabilitation de logements existants à loyer maîtrisé à la fois en zone tendue, dans les communes signataires d’une ORT et dans les territoires des communes de réindustrialisation.
 
@@ -5233,7 +5109,6 @@ L’option n° 2 est retenue afin de maintenir le soutien apporté aux ménages 
 En matière d’impôt sur les bénéfices, l’option n° 2 est privilégiée car elle permet de clarifier la loi, conformément à l’intention initiale du législateur sur chacun des deux points.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances PLF -->
 
 La TSE a été créée au profit de la société du GPSO par la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 et s’applique à compter de l’année suivant celle de la création de l’établissement public Société du GPSO. Ce dernier ayant été créé par l’article 1er de l’ordonnance n° 2022-307 du 2 mars 2022 relative à la Société du GPSO, cette taxe est entrée en vigueur au 1er janvier 2023. Dès lors, il est nécessaire de procéder à la coordination proposée afin de la prendre en compte dans le calcul de la créance LLI.
 
@@ -5282,7 +5157,6 @@ Ces modifications intègreront la mise en œuvre de la contemporanéisation des 
 La mesure proposée modifie le VII de l’article 99 de la loi n° 2008-1425 du 27 décembre 2008 de finances pour 2009 ainsi que l’article 244 quater U du CGI.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF Projet de loi de finances 133 -->
 
 Il sera par ailleurs nécessaire de modifier certaines dispositions réglementaires relatives à l’éco-PTZ, notamment au sein :
 
@@ -5331,7 +5205,6 @@ Le crédit d’impôt pour investissement dans le secteur du logement social dan
 Le dispositif visant à l’exonération de TFPB en faveur des opérations dites « seconde vie » de rénovation lourde des logements locatifs sociaux s’inscrit dans le cadre du service d’intérêt économique général (SIEG) « logement social » prévu à l’article L. 411-2 du code de la construction et de l’habitation et n’a pas à être notifié à la Commission. Il est compatible avec le droit en vigueur, notamment avec la décision 2012/21/UE de la Commission du 20 décembre 2011 relative à l’application de l’article 106, paragraphe 2, du traité sur le fonctionnement de l’Union européenne aux aides d’État sous forme de compensations de service public octroyées à certaines entreprises chargées de la gestion de services d’intérêt économique général.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -5380,7 +5253,6 @@ Dans l’attente du déploiement en outre-mer des nouveaux diagnostics de perfor
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF Projet de loi de finances 135 -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -5425,7 +5297,6 @@ Le PTZ constitue une aide à la première accession à la propriété des ménag
 L’éco-PTZ constitue une aide au financement du reste à charge des ménages réalisant des travaux de rénovation énergétique dans leur logement, dont la prorogation de quatre années apportera aux ménages la visibilité nécessaire pour engager des opérations lourdes de rénovation énergétique. En contrepartie des prêts qu’ils octroient, les établissements de crédit, les sociétés de financement et les sociétés de tiers financement consentant des prêts ne portant pas intérêt dans le cadre de ce dispositif bénéficient d’un crédit d’impôt.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances PLF -->
 
 ###### 4.1.2.3. Clarification et extension du dispositif fiscal en faveur du LLI
 
@@ -5470,7 +5341,6 @@ La prorogation du PTZ et le recentrage du PTZ neuf permettent de faciliter l’a
 La prorogation de l’éco-PTZ jusqu’au 31 décembre 2027, la simplification et le renforcement du dispositif permettront de faciliter la réalisation de travaux de rénovation énergétique par les ménages. La mesure aura potentiellement un impact positif sur le marché du travail, notamment sur l’activité des entreprises de rénovation énergétique et, plus largement, sur le secteur du bâtiment.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF Projet de loi de finances 137 -->
 
 ###### 4.1.5.3. Clarification et extension du dispositif fiscal en faveur du LLI
 
@@ -5505,7 +5375,6 @@ La prorogation de l’éco-PTZ permettra de maintenir le soutien aux ménages qu
 Les mesures auront un impact environnemental favorable en raison de la conciliation qu’elles permettent d’opérer entre le développement de l’offre locative intermédiaire et la rénovation énergétique des logements et la sobriété foncière.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances PLF -->
 
 ###### 4.1.6.4. Exonération de TFPB en faveur des opérations dites « seconde vie » de rénovation lourde des logements locatifs sociaux
 
@@ -5558,7 +5427,6 @@ La mesure présente un coût non chiffrable pour l’État, les collectivités t
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF Projet de loi de finances 139 -->
 
 <!-- tableau id=p139-t129 pages=139 -->
 - **Titre** : 4.2.1.3. Incidences budgétaires relatives à la clarification et à l’extension du dispositif fiscal en faveur du LLI
@@ -5613,7 +5481,6 @@ Le coût du crédit d’impôt résultant des nouvelles conditions d’éligibil
 Les mesures proposées n’ont pas d’impact sur l’emploi public et la charge administrative
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances PLF -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -5656,7 +5523,6 @@ L’hypothèse est faite d’une montée en puissance progressive du régime ain
 Par ailleurs, la simulation repose sur l’hypothèse d’une imputation en intégralité de la créance d’impôt sur l’IS dû au titre de l’exercice suivant la naissance de cette dernière.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF Projet de loi de finances 141 -->
 
 La créance d’impôt sur l’IS s’applique pendant vingt ans à compter de la première mise en recouvrement de la TFPB pour les logements, elle ne produira d’effet budgétaire sur ce volet qu’en 2025.
 
@@ -5697,7 +5563,6 @@ Un décret modifiera certaines dispositions réglementaires relatives au PTZ, au
 Un décret modifiera certaines dispositions réglementaires relatives à l’éco-PTZ, au sein de la section V vicies du chapitre II du titre Ier de la première partie du livre premier de l’annexe III au CGI et au sein du chapitre IX du titre Ier du livre III de la partie réglementaire du CCH. Un arrêté modifiera par ailleurs notamment l’arrêté du 30 mars 2009 relatif aux conditions d’application de dispositions concernant les avances remboursables sans intérêt destinées au financement de travaux de rénovation afin d’améliorer la performance énergétique des logements anciens et l’arrêté du 25 mai 2011 relatif à l’application outre-mer de dispositions concernant les avances remboursables sans intérêts destinées au financement de travaux de rénovation afin d’améliorer la performance énergétique des logements anciens.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances PLF -->
 
 #### 6.1.3. Clarification et extension du dispositif fiscal en faveur du LLI
 
@@ -5746,7 +5611,6 @@ S’agissant des dispositions relatives à l’article 279-0 bis A, le IV de l�
 Suivi des opérations dans le cadre du SIAP (système d’information des aides à la pierre) et par le service de gestion fiscale de la direction générale des finances publiques.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF Projet de loi de finances 143 -->
 
 #### 6.3.5. Prorogation et modification du crédit d’impôt en faveur de l’adaptation des logements dans la perspective de la mise en place de « MaPrimeAdapt’ »
 
@@ -5757,7 +5621,6 @@ Le dispositif ainsi modifié est borné au 31 décembre 2025.
 Le dispositif prévu à l’article 244 quater X du CGI est borné au 31 décembre 2029.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances PLF -->
 
 ### ARTICLE 7 : AMÉNAGEMENT DES DISPOSITIFS FISCAUX DE SOUTIEN AU DÉVELOPPEMENT DES TERRITOIRES RURAUX ET PROROGATION DES DISPOSITIFS FISCAUX DE SOUTIEN À LA POLITIQUE DE LA VILLE ET AU DÉVELOPPEMENT DES TERRITOIRES EN RECONVERSION
 
@@ -5804,7 +5667,6 @@ c) Après l’article 44 quindecies, il est inséré un article 44 quindecies A 
 « B. – Dans les zones France Ruralités Revitalisation définies au II, les entreprises qui sont créées entre le 1er juillet 2024 et le 31 décembre 2029 et qui exercent une activité mentionnée au A du présent I sont exonérées d’impôt sur le revenu ou d’impôt sur les sociétés à raison des bénéfices réalisés, à l’exception des plus-values constatées lors de la réévaluation des éléments d’actif, jusqu’au terme du cinquante-neuvième mois suivant celui de leur création et déclarés selon les modalités prévues au A du présent I.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF Projet de loi de finances 145 -->
 
 « C. – Les A et B du présent I ne s’appliquent pas dans les zones France Ruralités Revitalisation et France Ruralités Revitalisation « plus » bénéficiant des dispositions de l’article 44 quaterdecies.
 
@@ -5843,7 +5705,6 @@ c) Après l’article 44 quindecies, il est inséré un article 44 quindecies A 
 « VI. – Les exonérations mentionnées au I s’appliquent à une activité non sédentaire implantée dans une zone France Ruralités Revitalisation, lorsque la part de cette activité réalisée en dehors d’une telle zone représente au plus 25 % du chiffre d’affaires de l’activité. Au-delà de 25 %, les bénéfices réalisés sont soumis à l’impôt sur le revenu ou à l’impôt sur les sociétés dans les conditions de droit commun en proportion du chiffre d’affaires réalisé en dehors des zones déjà citées. Cette condition de chiffre d’affaires s’apprécie exercice par exercice.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances PLF -->
 
 « Lorsque le contribuable exerce d’autres activités en dehors de la zone, les bénéfices réalisés sont soumis à l’impôt sur le revenu ou à l’impôt sur les sociétés, dans les conditions de droit commun, en proportion du montant hors taxes du chiffre d’affaires ou de recettes réalisé en dehors de ces zones.
 
@@ -5876,7 +5737,6 @@ b) Au II :
 i) A l’avant-dernier alinéa, le mot : « six » est remplacé par le mot : « neuf » ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLF Projet de loi de finances 147 -->
 
 ii) Au dernier alinéa, le mot : « cinq » est remplacé par le mot : « huit » ;
 
@@ -5933,7 +5793,6 @@ c) A la première phrase du dixième alinéa, la référence : « 1383 I » est 
 « III. – Pour bénéficier de l’exonération, le redevable de la taxe foncière sur les propriétés bâties déclare au service des impôts du lieu de situation des biens, avant le 1er janvier de l’année au titre de laquelle l’exonération prend effet et sur un modèle établi par l’administration, les éléments d’identification des immeubles. A défaut du dépôt de cette demande dans ce délai, l’exonération n’est pas accordée au titre de l’année concernée.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances PLF -->
 
 « Pour les années suivantes, une déclaration est à souscrire, avant le 1er janvier de l’année au titre de laquelle l’exonération est applicable, uniquement en cas de modification d’un élément quelconque servant à l’établissement de l’exonération.
 
@@ -6002,7 +5861,6 @@ c) A la première phrase du deuxième alinéa du II :
 i) La référence : « 1464 G, » est supprimée ;
 
 <!-- p. 149 -->
-<!-- entete-page: PLF Projet de loi de finances 149 -->
 
 ii) La référence : « 1465 A, » est supprimée, la référence : « ou 1466 D » est remplacée par les références : « , 1466 D ou 1466 G » et les références : « I quinquies A » et « I sexies » sont supprimées ;
 
@@ -6053,7 +5911,6 @@ b) A la première phrase du b, la référence : « 1464 G, » est supprimée ;
 36° Au 2 du II de l’article 1639 A quater :
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances PLF -->
 
 a) Au a :
 
@@ -6114,7 +5971,6 @@ XI. – Au III de l’article L. 343-1 du code du tourisme, les mots : « de rev
 XII. – Le code du travail est ainsi modifié :
 
 <!-- p. 151 -->
-<!-- entete-page: PLF Projet de loi de finances 151 -->
 
 1° Au II de l’article L. 5134-110, les mots : « de revitalisation rurale au sens de l’article 1465 A » sont remplacées par les mots : « France Ruralités Revitalisation mentionnées aux II et III de l’article 44 quindecies A » ;
 
@@ -6165,7 +6021,6 @@ C. – 1° L’exonération prévue à l’article 44 quindecies A du code gén�
 D. – Le 2°, le ii du a et le c du 3°, le 5°, le a du 6°, le c du 7°, le c du 8°, les 9°, 11° et 13°, le c du 15°, les 17° à 19°, les ii et iii du b du 21°, les ii et iii du b du 22°, les 23° et 24°, le c du 27°, le ii du c du 29°, le b du 30°, les 33°et 34°, le i du a du 35°, le i du a du 36° et le i du a du 37° du I, les II à XIV et le XVI s’appliquent à compter du 1er juillet 2024.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances PLF -->
 
 E. – Les délibérations prises en application de l’article 1639 A bis du code général des impôts ouvrant droit aux exonérations prévues, dans les zones de revitalisation rurales, à l’article 1383 E et aux 1° et 2° du I de l’article 1464 D du même code dans leur rédaction antérieure à la présente loi, cessent de produire leurs effets. Toutefois, les contribuables bénéficiant, sur le fondement de ces délibérations, au 30 juin 2024, des exonérations de taxe foncière sur les propriétés bâties et de cotisation foncière des entreprises mentionnées à ces articles continuent à bénéficier, jusqu’à leur terme, de ces mêmes exonérations.
 
@@ -6198,7 +6053,6 @@ Instaurées en 1995 par les articles 42 et 52 de la loi n° 95-115 du 4 février
 L’article 1er de la LOADT dispose également que la politique d’aménagement et de développement du territoire a pour but de corriger les inégalités entre citoyens liées à leur situation géographique, ces inégalités pouvant concerner la démographie, l’accès au savoir, l’économie ou l’emploi. Le dispositif ZRR a plus spécifiquement pour objectif d’aider au développement des entreprises dans les territoires ruraux par des mesures d’allègements fiscal et social.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF Projet de loi de finances 153 -->
 
 En application des articles 42 et 52 de la LOADT, les ZRR constituaient initialement un sous-ensemble des territoires ruraux de développement prioritaire (TRDP), au titre « des difficultés particulières » qu’elles rencontraient. Les critères édictés à l’article 52 de la loi n° 95-115 pour définir précisément les ZRR ne retenaient que des paramètres de nature démographique[2].
 
@@ -6231,7 +6085,6 @@ Le dispositif des ZRR a déjà été prorogé à deux reprises : de deux ans jus
 [^2]: [2 Rapport d’information n° 2251 du 8 octobre 2014, présenté par MM. Alain Calmette et Jean-Pierre Vigier, députés, au nom de la commission du développement durable et de l’aménagement du territoire.]
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances PLF -->
 
 ###### 1.1.1.2. Les exonérations fiscales adossées aux ZRR
 
@@ -6248,7 +6101,6 @@ Le classement d’une commune en ZRR emporte l’application de plusieurs exoné
 - sauf délibération contraire des communes ou des EPCI dotés d’une fiscalité propre, une exonération de CFE d’une durée maximale de cinq ans pour les créations d’activités en ZRR par des artisans, inscrits au répertoire des métiers, procédant à des travaux de fabrication, de transformation, de réparation ou à des prestations de services et pour lesquels la rémunération du travail représente plus de 50 % du chiffre d’affaires, et pour les créations d’activités commerciales et les reprises d’activités commerciales, artisanales ou professionnelles au sens du 1 de l’article 92 du CGI réalisées par des entreprises exerçant le même type d’activité, avec moins de cinq salariés et installées dans une commune de moins de 2 000 habitants (article 1465 A du CGI).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF Projet de loi de finances 155 -->
 
 Des dispositifs fiscaux complémentaires sont également applicables en ZRR :
 
@@ -6301,7 +6153,6 @@ Plusieurs mesures non fiscales sont adossées aux ZRR. Il s’agit notamment des
 Créés par l’article 130 de la loi de finances rectificative pour 2006 modifiant l’article 42 de la loi n° 95-115 du 4 février 1995 d’orientation pour l’aménagement et le développement du territoire (LOADT), le dispositif des BER tend à instituer une nouvelle zone caractérisée, suivant les termes de ce dernier texte, « par des handicaps géographiques, économiques ou sociaux », et pouvant à ce titre bénéficier de « politiques renforcées et différenciées de développement ».
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances PLF -->
 
 Les BER, dont les critères géographiques sont fixés au 3 bis de l’article 42 de la LOADT, correspondent à des zones d’emploi déterminées en fonction :
 
@@ -6326,7 +6177,6 @@ Le classement d’une commune en BER emporte l’application de plusieurs exoné
 - sauf délibération contraire des collectivités territoriales et des EPCI dotés d’une fiscalité propre, des exonérations temporaires de TFPB, de CFE et de CVAE en faveur des créations et des extensions d’établissements réalisées en BER jusqu’au 31 décembre 2023 (article 1383 H, I quinquies A de l’article 1466 A, et article 1586 nonies du CGI).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF Projet de loi de finances 157 -->
 
 En application des dispositions de l’article 130 de la loi de finances rectificative pour 2006 précitée, les entreprises installées en BER avant le 31 décembre 2020 bénéficient également d’une exonération de cotisation patronale de sécurité sociale, de contributions au fonds national d’aide au logement et de versement transport. L’exonération s’applique dans la limite du produit du nombre d’heures rémunérées par le montant du SMIC majoré de 40 %. Pour les entreprises implantées dans un BER, à compter du 1er janvier 2014, l’exonération est accordée pendant cinq ans à compter de l’implantation ou de la création de l’entreprise dans la zone, ou, pour les salariés embauchés au cours de ces cinq années, à compter de la date d’effet du contrat. Pour les entreprises implantées avant le 31 décembre 2013, ces durées sont fixées à sept ans.
 
@@ -6349,7 +6199,6 @@ La liste des communes classées en ZoRCoMiR figure en annexe de l’arrêté du 
 Le zonage ZoRCoMiR recoupe largement celui des ZRR. Ainsi, 77,3 % des communes classées en ZoRCoMiR sont aussi classées en ZRR.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances PLF -->
 
 ###### 1.1.3.2. Les exonérations fiscales adossées aux ZoRCoMiR
 
@@ -6402,7 +6251,6 @@ Le principe des zones franches urbaines (ZFU) a été instauré par la loi n° 9
 Les ZFU sont au nombre de cent : quarante-quatre ZFU dites de 1re génération, créées par la loi n° 96-987 du 14 novembre 1996 relative à la mise en œuvre du pacte de relance pour la ville ; quarante-et-une ZFU dites de 2e génération, créées par la loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine ; et quinze ZFU dites de 3e génération, créées par la loi n° 2006396 du 31 mars 2006 pour l’égalité des chances.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF Projet de loi de finances 159 -->
 
 Les ZFU-TE ont avant tout été conçues pour doter ces quartiers, caractérisés notamment par un déficit d’activités, d’un régime fiscal dérogatoire au droit commun ayant vocation à attirer la création d’entreprises et de nouveaux emplois par des exonérations fiscales et sociales.
 
@@ -6437,7 +6285,6 @@ S = 0,6 x [(0,7 x RMUC-nat) + (0,3 x RMUC-UU)],
 2° pour les unités urbaines de 5 millions d’habitants ou plus (unité urbaine de Paris) :
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances PLF -->
 
 S = 0,6 x [(0,3 x RMUC-nat) + (0,7 x RMUC-UU)].
 
@@ -6476,7 +6323,6 @@ Le classement d’une commune en zone AFR emporte l’application de plusieurs e
 - sur délibération des collectivités territoriales ou des EPCI à fiscalité propre, des exonérations temporaires de CFE et de CVAE en faveur des entreprises procédant à certaines opérations dans les zones AFR. Il s’agit des créations ou extensions d’activités industrielles ou de recherche scientifique et technique, ou de services de direction, d’études, d’ingénierie et d’informatique, des reconversions dans le même type d’activités et des reprises d’établissements en difficulté exerçant le même type d’activités, ces opérations étant éligibles jusqu’au 31 décembre 2023 (articles 1465 et 1586 nonies du CGI).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF Projet de loi de finances 161 -->
 
 Par ailleurs, l’article 1465 B du CGI prévoit que l’article 1465 précité s’applique également, jusqu’au 31 décembre 2023, dans les ZAIPME. Il s’agit donc d’une extension dans ces zones, en faveur des seules PME, de l’exonération prévue à l’article 1465 du CGI.
 
@@ -6501,7 +6347,6 @@ Les BUD donnent lieu à plusieurs exonérations :
 - une exonération de droit de moitié de la TFPB (au I de l’article 1383 F du CGI)[8] ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances PLF -->
 
 - une exonération de la deuxième moitié de la TFPB sur délibération des communes ou des EPCI (au II de l’article 1383 F du CGI).
 
@@ -6550,7 +6395,6 @@ Au 1er janvier 2023, 474 communes sont classées en ZRCV.
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF Projet de loi de finances 163 -->
 
 Fin d'inci-dence budgé-
 
@@ -6697,7 +6541,6 @@ certaines caractéristiques (taux
 [^3]: 3 ans (75%,
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances PLF -->
 
 <!-- tableau id=p164-t114 pages=164 -->
 | Régime | Critères géographiques | Zones cou-vertes | Articles du CGI | Im-pôts | Durée › Taux plein | Durée › Taux plein | Durée › Dégressif | Durée › Dégressif | Coût Etat 2020 (M€) | Compen-sation | Compen-sation | Fin du fait généra-teur | Fin d'inci-dence budgé-taire pour l’Etat |
@@ -6742,7 +6585,6 @@ certaines caractéristiques (taux
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF Projet de loi de finances 165 -->
 
 Fin d'inci-dence budgé-
 
@@ -6919,7 +6761,6 @@ de
 [^3]: 3 ans
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances PLF -->
 
 <!-- tableau id=p166-t114 pages=166 -->
 | Régime | Critères géographiques | Zones cou-vertes | Articles du CGI | Im-pôts | Durée › Taux plein | Durée › Dégressif | Coût Etat 2020 (M€) | Compen-sation | Fin du fait généra-teur | Fin d'inci-dence budgé-taire pour l’Etat |
@@ -6935,7 +6776,6 @@ de
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF Projet de loi de finances 167 -->
 
 Fin d'inci-dence budgé-
 
@@ -6994,7 +6834,6 @@ Les articles 1464 B et 1464 C du CGI ont été créés par les articles 1er et 2
 L’article 1465 A du CGI a été créé par l’article 52 de la loi n° 95-115 du 4 février 1995 d’orientation pour l’aménagement et le développement du territoire. Ce dispositif a été modifié pour la dernière fois par l’article 19 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, qui a exclu les communes des départements et régions d’outre-mer du zonage ZRR.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances PLF -->
 
 L’exonération de CVAE en ZRR est prévue par les I à III de l’article 1586 nonies du CGI. Ces dispositions, créées par l’article 2 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, ont été modifiées pour la dernière fois par l’article 1er du décret n° 2019-559 du 6 juin 2019 portant incorporation au CGI de divers textes modifiant et complétant certaines dispositions de ce code (actualisation pour 2018 des plafonds des exonérations en faveur des zones urbaines en difficulté).
 
@@ -7029,7 +6868,6 @@ La loi de finances n° 2017-1837 pour 2018 (article 70) a prorogé l’entrée d
 Le dispositif des BER a été prorogé à deux autres reprises : jusqu’au 31 décembre 2022 par l’article 223 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 et jusqu’au 31 décembre 2023 par l’article 68 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF Projet de loi de finances 169 -->
 
 Enfin l’article 55 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 prévoit la suppression progressive de la CVAE et donc la disparition de l’exonération de CVAE dans les BER prévue par l’article 1586 nonies du CGI à compter du 1er janvier 2024.
 
@@ -7080,7 +6918,6 @@ Le dispositif QPV a été modifié pour la dernière fois par l’article 68 de 
 La carte des zones AFR et les ZAIPME est fixée, pour la période 2022-2027, par le décret n° 2022-968 du 30 juin 2022. Les exonérations d’IR et d’IS, de TFPB, de CFE, de CVAE sont codifiées aux articles 44 sexies, 1383 A, 1464 B, 1465, 1465 B, et 1586 nonies A du CGI.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances PLF -->
 
 L’exonération d’impôt sur les bénéfices prévue à l’article 44 sexies du CGI a été instaurée par l’article 14 de la loi n° 88-1149 du 23 décembre 1988 de finances pour 1989. Sa dernière modification date de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 qui prévoit une prorogation jusqu’au 31 décembre 2023.
 
@@ -7121,7 +6958,6 @@ Ces trois zonages se superposent en grande partie. Ainsi, 80 % des communes clas
 En outre, les objectifs spécifiques à la création de chaque régime ont conduit, malgré l’objectif commun de soutien au développement économique local, à appliquer des critères d’éligibilité et des règles d’assiette souvent complexes, qui diffèrent d’un dispositif à l’autre et, pour un même régime, d’un impôt à l’autre. Ces complexités compromettent l’intelligibilité des dispositifs et empêchent les élus locaux et les entreprises de s’en saisir pleinement pour favoriser le développement de leur territoire.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF Projet de loi de finances 171 -->
 
 S’agissant du dispositif des ZoRCoMiR, l’atteinte de l’objectif de soutien du commerce en milieu rural reste limité. À cet égard, une note du Conseil d’analyse économique publiée en mai 2023 sur les petits commerces indique que le nombre de petits commerces continue à diminuer dans les zones rurales et les villes isolées[9].
 
@@ -7159,7 +6995,6 @@ Par ailleurs, réserver les exonérations d’impôt aux créations d’entrepri
 De manière générale, le champ des opérations éligibles aux exonérations zonées a été précisé par la jurisprudence et la doctrine, qui ont conduit à tracer des démarcations souvent complexes entre les notions de création, extension, reprise intrafamiliale, reprise par soi-même, restructuration, concentration et transfert d’établissement. Ces définitions peuvent présenter des spécificités d’un régime à l’autre, et s’apprécient différemment pour chaque impôt. Cette complexité est également à l’origine d’une part importante des demandes formulées par les entreprises auprès de l’administration fiscale pour l’application de ces exonérations.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances PLF -->
 
 Dès lors, il est proposé, pour les seules zones rurales les plus vulnérables, de simplifier le champ d’application des dispositifs zonés en les ouvrant aux opérations de création d’activité en zone.
 
@@ -7201,7 +7036,6 @@ Par ailleurs, il est envisagé, à des fins de simplification, d’harmoniser le
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLF Projet de loi de finances 173 -->
 
 (*) À l’exception des BNC soumis à l’impôt sur les sociétés
 
@@ -7242,7 +7076,6 @@ Ainsi, les BUD s’inscrivent dans le cadre de l’engagement pour le renouveau 
 Il en est de même s’agissant du dispositif d’exonération d’impôts locaux dans les ZRCV, instauré en 2020 par l’article 111 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 avec l’objectif de compléter l’initiative « action cœur de ville », qui constitue le support de l’action du Gouvernement pour la revitalisation des villes moyennes. Ce dispositif vise à doter les collectivités territoriales et leurs EPCI d’un outil de soutien fiscal aux petites et moyennes entreprises (PME) exerçant une activité commerciale ou artisanale en vue de renforcer l’attractivité des centres-villes de villes moyennes. L’acte 2 du programme « Action cœur de ville » prolonge cette initiative jusqu’en 2026.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances PLF -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -7282,7 +7115,6 @@ Liste des départements de France métropolitaine avec une densité d’habitant
 Le second niveau renforcé, dit « FRR + », porte sur un périmètre ciblé d’environ 4 000 communes, identifiées parmi les 14 000 communes du socle et caractérisées par une forte déprise démographique et économique, justifiant une intervention renforcée de la part de l’État. Pour ce niveau, l’objectif ne serait pas seulement de favoriser le développement économique, mais également d’assurer la pérennité des entreprises déjà installées et qui animent l’économie locale, conduisant à l’application de leviers fiscaux intensifiés.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF Projet de loi de finances 175 -->
 
 Les EPCI seraient retenus pour le niveau renforcé à partir d’un indicateur composite traduisant la vulnérabilité d’un territoire sur la période 2008-2019, à partir de trois variables : l’évolution de la population, l’évolution du revenu médian et l’évolution du taux d’emploi.
 
@@ -7321,7 +7153,6 @@ Cette mesure permettra d’apporter de la simplicité et de la lisibilité pour 
 Par mesure de simplification, et toujours dans l’objectif de rechercher un meilleur taux de recours des entreprises à ces exonérations, il est proposé de supprimer dans le zonage renforcé la condition d’implantation exclusive de l’entreprise en zone. Elle est en effet incompatible avec une exonération qui s’appliquerait désormais à l’activité.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances PLF -->
 
 En revanche, les règles spécifiques s’appliquant pour les activités non sédentaires seront maintenues afin de s’assurer que pour les activités très particulières telles que celles du BTP ou des transports, un minimum d’activité économique est bien localisé dans la zone considérée.
 
@@ -7370,7 +7201,6 @@ Le zonage BUD s’applique sur un large périmètre couvrant 159 communes du Nor
 [^14]: [14 Dépense fiscale n° 230602 rattachée au programme 112 Impulsion et coordination de la politique d’aménagement du territoire.]
 
 <!-- p. 177 -->
-<!-- entete-page: PLF Projet de loi de finances 177 -->
 
 Il couvre notamment une partie des territoires concernés par « l’engagement pour le renouveau du bassin minier » (ERBM), signé le 7 mars 2017 pour une durée de dix ans, qui regroupe 250 communes et 8 intercommunalités, pour une population de 1,2 million d’habitants s’étendant de Béthune à Valenciennes[15]. Le dispositif BUD vient compléter, pour les communes qu’il couvre, une série de politiques publiques engagées pour accomplir la transformation progressive du paysage du bassin minier.
 
@@ -7417,7 +7247,6 @@ Option n° 2 : étendre les exonérations aux créations d’activité dans l’
 [^16]: [16] Circulaire du 31 août 2023 relative à l’élaboration des contrats de ville 2024-2030 dans les départements métropolitains.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances PLF -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -7454,7 +7283,6 @@ L’option n° 2 est retenue compte tenu des contractualisations en cours, qui n
 L’option n° 1 est retenue. Celle-ci permet une simplification du dispositif tout en participant à la stratégie de lutte contre les déserts médicaux. Elle présente également l’avantage de contenir la hausse du coût de la réforme en circonscrivant les opérations concernées aux créations d’entreprise dans les zones socle et aux créations d’activité dans les zones FRR +. L’inclusion des professions libérales, et notamment des professionnels de santé, permettra d’accompagner le renforcement de l’accès aux soins dans les zones rurales vulnérables.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF Projet de loi de finances 179 -->
 
 ### 3. Dispositif juridique
 
@@ -7489,7 +7317,6 @@ Il est par ailleurs compatible avec le droit européen en vigueur :
 - en dehors des zones AFR, les dispositifs en ZAIPME, en BUD et en ZDP sont soumis à l’article 17 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 précité ;
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances PLF -->
 
 - dans les zones AFR, les dispositifs en BUD et en ZDP et l’exonération de CFE prévue à l’article 1465 du CGI sont soumis aux articles 13 et/ou 14 du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 précité ;
 
@@ -7536,7 +7363,6 @@ La modification proposée permettra de poursuivre la politique de soutien à l�
 La simplification des conditions d’éligibilité, l’ouverture des exonérations aux micro-entreprises ainsi qu’aux filiales et aux franchises permettront une augmentation du taux de recours au dispositif et donc une amélioration de la compétitivité des entreprises concernées.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF Projet de loi de finances 181 -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -7585,7 +7411,6 @@ La mesure n’a pas d’impact spécifique sur la jeunesse.
 Concernant la prorogation des différents dispositifs de soutien à certains territoires, le chiffrage s’appuie sur les données issues des déclarations fiscales des entreprises au titre des exercices clos en 2021 et bénéficiant des dispositifs visés par les présentes prorogations. Le chiffrage tient compte des estimations des coûts par année de création ou de reprise.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances PLF -->
 
 Sont ainsi prorogées pour :
 
@@ -7628,14 +7453,12 @@ Un arrêté établira la liste des communes classées.
 Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en place de ces mesures.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF Projet de loi de finances 183 -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 La mesure est d’application temporaire. Elle ne s’applique que pour les créations jusqu’à une certaine date qui varie selon le dispositif zoné. La mise en œuvre de cette disposition sera retracée dans l’évaluation des voies et moyens (tome II), annexé au projet de loi de finances.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances PLF -->
 
 ### ARTICLE 8 : AMÉNAGEMENT DE LA SUPPRESSION DE LA COTISATION SUR LA VALEUR AJOUTÉE DES ENTREPRISES
 
@@ -7708,7 +7531,6 @@ E. – A la fin du second alinéa du 1 du III de l’article 1600 :
 3° Le taux : « 13,84 % » est remplacé par le taux : « 27,68 % ».
 
 <!-- p. 185 -->
-<!-- entete-page: PLF Projet de loi de finances 185 -->
 
 F. – Au premier alinéa du 2° du V de l’article 1609 nonies C, après la référence : « I bis », sont insérés les mots : « , de la fraction du produit net de la taxe sur la valeur ajoutée affectée aux communes mentionnée au XXIV de l’article 55 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 ».
 
@@ -7779,7 +7601,6 @@ H. – Le 3° du E du I s’applique aux impositions établies au titre de 2026.
 İ. – Le C du I s’applique à la cotisation sur la valeur ajoutée des entreprises due par les redevables au titre de 2024 à 2026.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances PLF -->
 
 ## Évaluation préalable de l’article
 
@@ -7810,7 +7631,6 @@ Jusqu’au 1er janvier 2023, les entreprises étaient, en pratique, redevables d
 Dans le cadre de la suppression progressive de la CVAE, le dégrèvement barémique a été transformé, en 2023, en un taux d’imposition progressif.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF Projet de loi de finances 187 -->
 
 <!-- tableau id=p187-t129 pages=187 -->
 - **Titre** : Trajectoire actuelle du taux de CVAE depuis 2020
@@ -7853,7 +7673,6 @@ Les dispositifs d’exonération ou d’abattements facultatifs permanents sont 
 - des caisses de crédit municipal (article 1464 du CGI, sur délibération) ;
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances PLF -->
 
 - des entreprises de spectacles vivants et des établissements cinématographiques (article 1464 A du CGI, sur délibération) ;
 
@@ -7904,7 +7723,6 @@ Conformément aux dispositions de l’article 1600 du CGI, la taxe pour frais de
 Le montant de ces taxes, reversé à CCI France, est plafonné chaque année. En 2023, les plafonds étaient respectivement fixés à 280 M€ pour la TACFE et à 245,117 M€ pour la TACVAE, soit un montant total de 525,117 M€.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF Projet de loi de finances 189 -->
 
 S’agissant plus particulièrement de la TACVAE, le 1 du III de l’article 1600 du CGI dispose que son montant est égal à une fraction de la CVAE visée à l’article 1586 ter du CGI et qu’elle est due par les entreprises redevables après application du barème progressif prévu à l’article 1586 quater du même code. La TACVAE est donc assise sur la cotisation effective de CVAE et non sur la base d’imposition de cette dernière. Elle est reversée à CCI France l’année suivant celle de sa collecte.
 
@@ -7939,7 +7757,6 @@ Le montant du dégrèvement résultant du plafonnement de la CET n’est pas lim
 L’entreprise est autorisée à réduire, sous sa responsabilité, le montant de son acompte de CFE, lorsqu’elle a demandé le plafonnement de ses cotisations de CET de l’année précédente. Dans cette hypothèse, elle peut déduire du montant de son acompte (ou du montant global des acomptes dans le cas où elle dispose de plusieurs établissements) une somme égale à la moitié des dégrèvements obtenus ou attendus au titre de ce plafonnement. Par ailleurs, en application de l’article 1679 quinquies du CGI, les redevables peuvent, sous leur responsabilité, réduire le montant du solde de CFE du montant du dégrèvement attendu du plafonnement de la CET due au titre de la même année.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances PLF -->
 
 Le mécanisme du PVA a été instauré pour la première fois pour la taxe professionnelle (TP) par la loi n° 79-15 du 3 janvier 1979 instituant une dotation globale de fonctionnement versée par l’État aux collectivités locales et à certains de leurs groupements et aménageant le régime des impôts directs locaux pour 1979, puis repris et pérennisé par la loi n° 80-10 du 10 janvier 1980 portant aménagement de la fiscalité directe locale.
 
@@ -7984,7 +7801,6 @@ Le 2 du II de l’article 1586 ter et les I et II de l’article 1586 quater du 
 Ces articles ont été modifiés pour la dernière fois par l’article 55 de la loi n° 1726-2022 du 30 décembre 2022 de finances pour 2023, qui prévoit la suppression en deux temps de la CVAE. Cet article a réduit de moitié le taux pour la CVAE due au titre de 2023 et prévoit une suppression totale de la CVAE à compter du 1er janvier 2024. Le dégrèvement barémique a été supprimé en conséquence de l’affectation au budget de l’État du produit de la CVAE, et le taux d’imposition de chacune des tranches déterminées en fonction du chiffre d’affaires selon les modalités prévues à l’article 1586 quater du CGI a été diminué de moitié pour 2023. Le taux maximal a ainsi été ramené de 0,75 % à 0,375 %. Le montant du dégrèvement complémentaire prévu au II de l’article 1586 quater du CGI a été abaissé de 500 euros à 250 euros.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF Projet de loi de finances 191 -->
 
 La cotisation minimum de CVAE est prévue par l’article 1586 septies du CGI. Cet article, créé par l’article 2 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, a été modifié par l’article 8 de la loi n° 2020-1721 de finances pour 2021, qui a divisé par deux cette cotisation, la portant de 250 € à 125 €. Cet article a été modifié pour la dernière fois par l’article 55 de la loi n° 1726-2022 du 30 décembre 2022 de finances pour 2023 qui a abaissé le montant de la cotisation minimum de 125 € à 63 €.
 
@@ -8017,7 +7833,6 @@ En outre, aux termes de l’article L. 5219-8-1 du CGCT, les modalités de verse
 Les impôts de production désignent l’ensemble des impôts supportés par les entreprises dans le cadre de leur activité de production. Ils constituent pour ces dernières un coût fixe et partagent la spécificité d’être dus quelle que soit la rentabilité des activités de l’entreprise ou sa situation financière.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances PLF -->
 
 Dans le cadre du plan France Relance, la loi de finances pour 2021 a donc procédé à plusieurs mesures pérennes d’allègement d’impôts, pour un montant d’environ 10 Md€ annuels, en :
 
@@ -8044,7 +7859,6 @@ Pour les redevables dont le chiffre d’affaires est compris entre 500 000 € e
 *Note de lecture : simulation pour une part théorique de valeur ajoutée fixée à 40 % du chiffre d’affaires, avec le taux de CVAE applicable en 2022 et un dégrèvement de 500 €
 
 <!-- p. 193 -->
-<!-- entete-page: PLF Projet de loi de finances 193 -->
 
 #### 1.3.4. S’agissant des attributions de compensation
 
@@ -8087,7 +7901,6 @@ Option n° 1 : reporter la suppression définitive de la CVAE d’un an, soit en
 Option n° 2 : étaler la suppression définitive de la CVAE sur quatre ans, pour une suppression totale en 2027.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances PLF -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -8132,7 +7945,6 @@ Cette mesure ne vise pas à transposer en droit français des normes juridiques 
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF Projet de loi de finances 195 -->
 
 <!-- tableau id=p195-t138 pages=195 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -8183,7 +7995,6 @@ La mesure n’a pas d’impact environnemental.
 La mesure n’a pas d’impact sur la jeunesse.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Projet de loi de finances PLF -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -8228,7 +8039,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 Dispositif pérenne.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF Projet de loi de finances 197 -->
 
 ### ARTICLE 9 : MÉCANISME D’ENCADREMENT DE L’IMPOSITION FORFAITAIRE SUR LES ENTREPRISES DE RÉSEAUX PORTANT SUR LES RÉSEAUX DE TÉLÉCOMMUNICATIONS FIXES
 
@@ -8257,7 +8067,6 @@ Afin de ne pas pénaliser le déploiement des réseaux de nouvelles technologies
 Depuis plusieurs années, la migration des abonnements de lignes cuivre vers des lignes fibre exonérées pendant cinq ans est à l’origine d’une contraction de l’assiette de l’IFER fixe. Il en résulte que le produit de l’IFER fixe n’a, depuis 2015, jamais atteint le plancher prévu de 400 M€, le tarif unitaire étant revalorisé sur la base de l’assiette de l’année précédente, comme le montre le graphique ci-dessous.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances PLF -->
 
 Ainsi, depuis 2015, le produit de l’IFER fixe connaît une baisse tendancielle. Le déficit de rendement de l’IFER fixe par rapport à l’objectif de plancher a même atteint 43 M€ en 2022, le produit constaté de l’IFER s’élevant à 357 M€1.
 
@@ -8280,7 +8089,6 @@ Elle a été modifiée pour la dernière fois par l’article 177 de la loi n° 
 Par ailleurs, chaque année, les tarifs sont mis à jour à l’article 1599 quater B du CGI, conformément au II de l’article 1635-0 quinquies du CGI.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF Projet de loi de finances 199 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -8299,7 +8107,6 @@ Dans le cadre du plan « France très haut débit », de nombreuses lignes de fi
 Même s’il s’agit d’une simple substitution d’assiette, les nouvelles lignes fibre remplaçant celles en cuivre à cette échéance, la combinaison du volume important de lignes fibre qui vont entrer dans l’imposition et du mécanisme d’ajustement tarifaire devrait avoir des conséquences importantes sur le rendement de l’IFER, son produit devant quasiment doubler, pour atteindre 795 M€ à l’horizon 2030 (cf. graphique ci-dessous), et sur le consommateur final.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Projet de loi de finances PLF -->
 
 Enfin, comme précisé au 1.1., toute augmentation de l’IFER fixe se traduit par une augmentation identique du tarif du dégroupage facturé par Orange aux opérateurs tiers pour l’accès aux lignes cuivre, avec des conséquences pour l’ensemble des opérateurs commercialisant des offres sur support cuivre.
 
@@ -8328,7 +8135,6 @@ Option n° 1 : cette option permettrait de limiter la forte augmentation des rec
 Option n° 2 : cette option présente l’avantage de pouvoir garantir un niveau d’imposition assurant un rendement prévisionnel de 400 M€. En faisant entrer plus rapidement les nouvelles lignes (fibre) dans l’assiette imposable, elle augmenterait sensiblement le nombre de lignes imposables, ce qui permettrait de répartir l’imposition sur un nombre plus important de lignes et de limiter l’augmentation du tarif.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF Projet de loi de finances 201 -->
 
 Toutefois, en mettant fin aux exonérations des nouvelles lignes commercialisées, cette option serait susceptible d’affecter la poursuite du déploiement du très haut débit et d’en renchérir le coût pour les collectivités territoriales délégantes comme pour les usagers.
 
@@ -8375,7 +8181,6 @@ La mesure proposée se rattache donc à la première partie de la loi de finance
 La mesure proposée est non codifiée.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances PLF -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -8426,7 +8231,6 @@ La mesure proposée doit donc permettre d’éviter que l’augmentation prévis
 Les opérateurs, tels que définis à l’article 32 du code des postes et des communications électroniques (CPCE), concernés par la réforme sont :
 
 <!-- p. 203 -->
-<!-- entete-page: PLF Projet de loi de finances 203 -->
 
 - l’opérateur d’immeuble « cuivre » : l’entreprise opératrice unique et historique du réseau « cuivre » est Orange SA. Cet opérateur est imposé au titre des lignes cuivre commercialisées. Conformément à la régulation de l’Arcep, il peut répercuter intégralement une hausse de l’IFER dans les tarifs d’accès à son réseau. L’impact de la réforme sur cet opérateur est donc globalement neutre ;
 
@@ -8471,7 +8275,6 @@ Sans objet.
 A partir des prévisions de déploiement de lignes de la direction générale des entreprises, le coût évalué résulte de la différence entre la chronique de rendement d’IFER de référence calculée sur la base du mécanisme de majoration existant, et la chronique rendement d’IFER simulée mettant en œuvre le mécanisme de majoration-minoration décrit dans le projet d’article (option n° 1), et ce en tenant compte de l’inflation.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances PLF -->
 
 ### 5. Consultations menées
 
@@ -8512,7 +8315,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La disposition s’appliquera à compter des impositions établies au titre de l’année 2024, pour une durée indéterminée et ne requiert aucun suivi particulier.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF Projet de loi de finances 205 -->
 
 ### ARTICLE 10 : TRANSPOSITION DE LA DIRECTIVE (UE) 2020/285 DU 18 FÉVRIER 2020 RELATIVE AU SYSTÈME COMMUN DE TAXE SUR LA VALEUR AJOUTÉE EN CE QUI CONCERNE LE RÉGIME PARTICULIER DES PETITES ENTREPRISES
 
@@ -8565,7 +8367,6 @@ b) Aux 1 et 2, les mots : « à l’article 293 B » sont remplacés par les mot
 « II. – L’assujetti dont le siège de l’activité économique est situé en territoire tiers et qui dispose d’un établissement stable en France est rattaché à la France lorsque les conditions cumulatives suivantes sont remplies :
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Projet de loi de finances PLF -->
 
 « 1° Il a manifesté auprès de l’administration française, dans les conditions déterminées par décret, l’intention de bénéficier de la franchise mentionnée à l’article 293 B ou, au moyen de la notification prévue à l’article 293 B ter, l’intention de bénéficier de la franchise mentionnée à cet article dans un ou d’autres États membres ;
 
@@ -8616,7 +8417,6 @@ b) Aux 1 et 2, les mots : « à l’article 293 B » sont remplacés par les mot
 « 1° Leur chiffre d’affaires sur le territoire de l’Union européenne n’excède pas 100 000 € lors de l’année précédente et lors de l’année en cours ;
 
 <!-- p. 207 -->
-<!-- entete-page: PLF Projet de loi de finances 207 -->
 
 « 2° L’assujetti a adressé à son État membre d’établissement une notification préalable ou une mise à jour de celle-ci indiquant qu’il entend faire usage de la franchise en France, selon les formalités prévues par les dispositions transposant, dans cet État, les 3 et 4 de l’article 284 de la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée.
 
@@ -8653,7 +8453,6 @@ b) Aux 1 et 2, les mots : « à l’article 293 B » sont remplacés par les mot
 « Il communique le montant des livraisons de biens et prestations de services mentionnées au A du III qui ont été effectuées entre le début du trimestre civil en cours et la date à laquelle le plafond de chiffre d’affaires annuel dans l’Union européenne a été dépassé.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Projet de loi de finances PLF -->
 
 « V. – L’administration désactive sans délai le numéro individuel d’identification mentionné au deuxième alinéa du I ou, si l’assujetti continue de faire usage du régime de franchise dans un ou plusieurs autres États membres, adapte sans délai les informations qu’il a transmises dans le cadre de la notification préalable ou de ses mises à jour, en ce qui concerne le ou les États membres concernés, dans les cas suivants :
 
@@ -8704,7 +8503,6 @@ b) Aux 1 et 2, les mots : « à l’article 293 B » sont remplacés par les mot
 « Art. 293 E. – I. – Les assujettis bénéficiant d’une franchise de taxe mentionnée à l’article 293 B ou à l’article 293 B bis ou régie par les dispositions transposant, dans un autre État membre, la section 2 du chapitre 1 du titre XII de la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée ne peuvent opérer aucune déduction de la taxe sur la valeur ajoutée sur les biens et services utilisés pour les besoins de ces opérations.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF Projet de loi de finances 209 -->
 
 « II. – Les assujettis bénéficiant d’une franchise de taxe mentionnée à l’article 293 B ou à l’article 293 B bis ne peuvent faire apparaître la taxe sur leurs factures, notes d’honoraires ou sur tout autre document en tenant lieu.
 
@@ -8743,7 +8541,6 @@ En outre, en cas de dépassement des plafonds, la législation prévoit des disp
 Le I de l’article 293 B du CGI, modifié par le décret n° 2023-422 du 31 mai 2023, détermine le montant supérieur de chiffre d’affaires des livraisons de biens et des prestations de services, réalisé par tout assujetti établi en France au cours de la période de référence à ne pas dépasser pour bénéficier du régime de la franchise de droit commun. Le III et le IV de l’article 293 B du CGI fixent respectivement le montant de chiffre d’affaires afférent aux livraisons de biens et aux prestations de services que les avocats, les auteurs d’œuvres de l’esprit et les artistes ne doivent pas dépasser afin de bénéficier du régime spécifique de franchise, d’une part pour leurs opérations « cœur de métier » que sont les opérations effectuées dans le cadre de l’activité réglementée de la profession d’avocat, les livraisons d’œuvres de l’esprit ainsi que l’exploitation de leurs droits patrimoniaux, d’autre part pour leurs opérations connexes.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances PLF -->
 
 L’article 293 BA du CGI, créé par l’article 15 de la loi n° 2007-1824 du 25 décembre 2007 de finances rectificative pour 2007, exclut du bénéfice de la franchise tout contribuable ayant fait l’objet d’une procédure de flagrance, dans les conditions prévues à l’article L. 16-0 BA du livre des procédures fiscales (LPF), au titre de l’année ou de l’exercice au cours duquel la procédure est mise en œuvre.
 
@@ -8768,7 +8565,6 @@ De plus, le droit de l’Union européenne réservait le bénéfice des franchis
 Les dispositions de la directive (UE) 2020/285 du 18 février 2020 modifient le régime de la franchise dans la mesure où elles fixent un plafond harmonisé de chiffre d’affaires pour le bénéfice de la franchise pour l’ensemble des États membres, organisent les conditions de sortie du dispositif et, surtout, offrent, sous certaines conditions, la possibilité pour les entreprises de bénéficier des franchises dans des États membres où elles ne sont pas établies. Enfin, elles prévoient la mise en place d’un dispositif d’échange d’informations intra-européen destiné à assurer le bon fonctionnement du mécanisme de la franchise pour les entreprises non établies.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF Projet de loi de finances 211 -->
 
 Les États membres sont tenus de transposer les règles harmonisées en matière de TVA. Les dispositions de la directive (UE) 2020/285 du 18 février 2020 doivent être transposées au plus tard le 31 décembre 2024 et s’appliqueront à partir du 1er janvier 2025.
 
@@ -8813,7 +8609,6 @@ Des dispositions règlementaires devront également être prises pour tirer les 
 Cette mesure transpose en droit interne les dispositions de la directive (UE) 2020/285 du 18 février 2020 et permet d’assurer la conformité de la législation française au droit de l’Union européenne.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -8866,7 +8661,6 @@ La présente mesure n’a pas d’incidence en matière d’égalité entre les 
 La présente mesure n’a pas d’impact sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF Projet de loi de finances 213 -->
 
 #### 4.1.5. Incidences sociales (incidence sur l’emploi et le marché du travail en particulier)
 
@@ -8915,7 +8709,6 @@ Aucune consultation obligatoire n’est requise.
 La mesure a fait l’objet d’échanges avec la confédération des petites et moyennes entreprises (CPME) ainsi que l’union des entreprises de proximité (U2P).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Projet de loi de finances PLF -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -8932,7 +8725,6 @@ La communication à l’administration par les assujettis établis en France des
 La disposition proposée est d’application pérenne.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF Projet de loi de finances 215 -->
 
 ### ARTICLE 11 : ADAPTATION DES TARIFS D'ACCISE SUR LES ÉNERGIES
 
@@ -8978,7 +8770,6 @@ Dans le contexte récent de hausse des prix de l’énergie, un « bouclier tari
 Chaque année, le tarif normal des gaz naturels combustibles décroît en raison de son indexation inverse en fonction de la quantité de biométhane injectée dans le réseau. Les tarifs normaux d’accise sur l’électricité appliqués aux ménages et aux petites et moyennes entreprises croissent, pour leur part, du fait de leur indexation partielle sur l’inflation (indexation limitée à la fraction du tarif excédant 22,5 €/MWh).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Projet de loi de finances PLF -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -9021,7 +8812,6 @@ La faculté d’augmenter par arrêté le tarif normal d’accise sur les gaz na
 Option n° 1 : mettre fin aux minorations d’accise permettant de limiter la hausse des tarifs réglementés de vente d’électricité (TRVe) découlant de la hausse du prix de l’électricité sur les marchés depuis 2022.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF Projet de loi de finances 217 -->
 
 Option n° 2 : maintenir le niveau de fiscalité actuel à compter du 1er février 2024 jusqu’au 31 janvier 2025.
 
@@ -9072,7 +8862,6 @@ Article L. 312-36 du CIBS.
 Arrêté prévoyant le tarif d’accise sur les gaz naturels combustibles.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Projet de loi de finances PLF -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -9121,7 +8910,6 @@ La faculté de relever par arrêté le tarif normal d’accise sur les gaz natur
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF Projet de loi de finances 219 -->
 
 #### 3.4.2. Faculté d’augmentation du tarif normal d’accise sur les gaz naturels combustibles
 
@@ -9174,7 +8962,6 @@ Les mesures n’ont pas d’impact en matière d’égalité entre les femmes et
 Les mesures n’ont pas d’impact sur la stratégie d’ensemble relative aux personnes en situation de handicap.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Projet de loi de finances PLF -->
 
 #### 4.1.5. Incidences sociales (incidence sur l’emploi et le marché du travail en particulier)
 
@@ -9233,7 +9020,6 @@ L’intégration des majorations régionales d’accise au tarif normal supprime
 Le présent chiffrage s’appuie sur les données de consommations d’électricité constatées par la DGFiP en 2022 dans le cadre des déclarations de droits d’accise, ainsi que sur des hypothèses de répartition de ces consommations entre les différents acteurs économiques, notamment au regard des droits à déduire la TVA, construites à partir de rapports de la CRE.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF Projet de loi de finances 221 -->
 
 Le coût de la présente prorogation comprend le coût brut résultant des moindres recettes d’accise sur l’électricité, ainsi que les effets de second ordre que sont, d’une part, les moindres recettes de TVA (part assise sur l’accise) et, d’autre part, l’impact sur les impôts sur les bénéfices, la baisse du droit d’accise constituant une diminution des charges pesant sur les entreprises.
 
@@ -9268,7 +9054,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La disposition s’appliquera à compter des impositions établies au titre de l’année 2024 et ne requiert aucun suivi particulier.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Projet de loi de finances PLF -->
 
 ### ARTICLE 12 : RÉDUCTION PROGRESSIVE DE DÉPENSES FISCALES DÉFAVORABLES À L'ENVIRONNEMENT
 
@@ -9323,7 +9108,6 @@ II. - Le code des impositions sur les biens et services est ainsi modifié :
 A. - Le 2° de l’article L. 133-4 est ainsi rédigé :
 
 <!-- p. 223 -->
-<!-- entete-page: PLF Projet de loi de finances 223 -->
 
 « 2° Le règlement d’exemption par catégorie pour les petites et moyennes entreprises dans le secteur de la pêche et de l’aquaculture s’entend du règlement (UE) 2022/2473 du 14 décembre 2022 déclarant certaines catégories d’aides aux entreprises actives dans la production, la transformation et la commercialisation des produits de la pêche et de l’aquaculture compatibles avec le marché intérieur en application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne, dans sa rédaction en vigueur ; ».
 
@@ -9384,7 +9168,6 @@ H. - A l’article L. 312-69, les mots : « avant le 31 décembre 2026 » sont s
 I. - L’article L. 312-74 est ainsi modifié :
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Projet de loi de finances PLF -->
 
 1° Les mots : « ou SEQE » sont remplacés par les mots : « pour les installations fixes ou SEQE-IF » ;
 
@@ -9455,7 +9238,6 @@ V. - A. - Le A et le C du I s’appliquent à l’impôt sur le revenu dû au ti
 B. - Le B du I s’applique aux cessions réalisées à compter du 1er janvier 2024.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF Projet de loi de finances 225 -->
 
 ## Évaluation préalable de l’article
 
@@ -9506,7 +9288,6 @@ Elle a par la suite été reportée trois fois :
 - face aux premières difficultés rencontrées par les acteurs du bâtiment et des travaux publics dans le contexte économique dégradé par la crise sanitaire, l’entrée en vigueur de cette mesure a été reportée au 1er juillet 2021 par l’article 6 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 (l’application progressive de la mesure étant également supprimée). Ce report ne concernait toutefois pas la suppression de la différence de tarifs entre les usages routiers et non routiers pour les produits autres que le gazole (GPL et gaz naturel), qui était réalisée à l’avantage des redevables ou dont les incidences étaient limitées ; cette dernière est donc effective depuis le 1er juillet 2020 ;
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Projet de loi de finances PLF -->
 
 - du fait des tensions constatées dans l’approvisionnement en matières premières en 2021 et 2022, le législateur a reporté de nouveau cette suppression au 1er janvier 2023, par l’article 7 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021, puis au 1er janvier 2024, par l’article 22 de la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022.
 
@@ -9529,7 +9310,6 @@ Ces tarifs réduits ne s’appliquent qu’aux entreprises intensives en énergi
 En revanche, ces tarifs réduits ne concernent pas les produits destinés à certains procédés industriels et chimiques qualifiés de « double usage » (utilisation à la fois en tant que matière première et en tant que source d’énergie, notamment la réduction chimique, l’électrolyse et les procédés métallurgiques) ou aux procédés minéralogiques, lesquels bénéficient de tarifs nuls (article L. 312-64 du CIBS).
 
 <!-- p. 227 -->
-<!-- entete-page: PLF Projet de loi de finances 227 -->
 
 <!-- tableau id=p227-t113 pages=227 -->
 | €/MWh | Tarif normal | Tarif des installations soumises à quotas | Tarif des installations exposées à la concurrence internationale | Tarif pour les installations de valorisation de la biomasse |
@@ -9565,7 +9345,6 @@ Le décret n° 2022-422 du 31 mai 2023 a ainsi augmenté les plafonds de la DEP 
 La DEP étant plafonnée selon le niveau de bénéfice imposable, en dessous de 28 612 €, la déduction s’élève à 100 % du bénéfice imposable. Au-delà, la déduction est plafonnée par tranche : entre 28 612 € et 52 985 € de bénéfice imposable, le plafond de déduction est de 28 612 € majoré de 30 % du bénéfice excédant cette limite à concurrence de 52 985 € ; entre 52 985 € et 79 478 €, le plafond de déduction est de 35 924 € majoré de 20 % du bénéfice excédant 52 985 € à concurrence de 79 478 € ; entre 79 478 € et 105 970 €, le plafond de déduction est de 41 222 € majoré de 10 % du bénéfice excédant 79 478 € à concurrence de 105 970 €. Enfin, au-delà de 105 970 € de bénéfice imposable, la déduction s’élève à 43 872 €.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Projet de loi de finances PLF -->
 
 #### 1.1.5. Exonération des plus-values agricoles
 
@@ -9606,7 +9385,6 @@ La loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 a borné dans le
 - Troisième report de la suppression : article 22 de la loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF Projet de loi de finances 229 -->
 
 #### 1.2.2. Travaux agricoles et forestiers
 
@@ -9645,7 +9423,6 @@ Ce seuil a été modifié pour la dernière fois par l’article 1 du décret n�
 L’article 71 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 a prévu l’extinction, au 1er janvier 2027, des tarifs réduits prévus aux articles L. 312-78 et L. 312-69 du CIBS respectivement pour les charbons consommés pour les besoins des installations de valorisation de la biomasse et les produits pétroliers consommés pour les besoins de la construction aéronautique.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Projet de loi de finances PLF -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -9674,7 +9451,6 @@ L’extinction au 1er janvier 2027 prévue par l’article 71 de la loi de finan
 La révision du cadre européen en matière d’aides d’État (remplacement du règlement (UE) n° 1388/2014 par le règlement (UE) 2022/2473 du 14 décembre 2022 et modification du règlement (UE) n° 651/2014 de la Commission du 17 juin 2014 par le règlement (UE) 2023/1315 de la Commission du 23 juin 2023) nécessite de mettre à jour les renvois actuels à ce cadre qui sont aujourd’hui ménagés pour l’application des divers tarifs réduits d’accise.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF Projet de loi de finances 231 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -9721,7 +9497,6 @@ Code général des impôts : articles 69, 73 et 151 septies.
 La possibilité d’instaurer un tarif spécifique pour les usages non routiers est prévue à l’article 8 de la directive 2003/96/CE du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l’électricité.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Projet de loi de finances PLF -->
 
 Ce tarif spécifique ne constitue pas, au contraire des tarifs réduits prévus par les articles 5, 15 et 17 de cette directive, une dérogation aux principes régissant la structure de taxation de l’énergie, mais un élément de cette structure. Ce tarif n’ayant pas le caractère d’une dérogation et n’étant pas limité à certains secteurs d’activités, il ne s’agit pas d’une aide d’État.
 
@@ -9764,7 +9539,6 @@ La possibilité d’instaurer un tarif réduit pour les produits énergétiques 
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF Projet de loi de finances 233 -->
 
 <!-- tableau id=p233-t138 pages=233 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -9819,7 +9593,6 @@ La mesure n’a pas d’incidence sociale.
 La mesure conduira, par un renchérissement de leurs coûts, à une moindre utilisation des produits émettant des gaz à effet de serre.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Projet de loi de finances PLF -->
 
 #### 4.1.7. Incidences sur la jeunesse
 
@@ -9866,7 +9639,6 @@ Dans ce cadre, le rendement de l’accise par application des nouveaux tarifs su
 Le présent chiffrage tient également compte de l’impact sur les recettes d’impôt sur le revenu et d’impôt sur les sociétés, ainsi que des différents effets de trésorerie consécutifs aux remboursements faits a posteriori et de la nouvelle avance prévue pour les travaux agricoles et forestiers. De même, la gestion du tarif réduit dédié aux travaux agricoles et forestiers directement à la pompe à compter de 2030 est prise en compte, générant un sursaut dans la présente chronique à cette même année.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF Projet de loi de finances 235 -->
 
 #### 4.3.2 Entreprises grandes consommatrices d’énergie
 
@@ -9911,7 +9683,6 @@ Mise à jour des circulaires régissant les dispositifs de remboursement d’acc
 Aucune.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Projet de loi de finances PLF -->
 
 ### ARTICLE 13 : RENFORCEMENT DES INCITATIONS FISCALES À L’UTILISATION D’ÉNERGIE RENOUVELABLE DANS LES TRANSPORTS
 
@@ -9972,7 +9743,6 @@ II. – Le I entre en vigueur le 1er janvier 2025, à l’exception du ii du a d
 Les objectifs d’utilisation d’énergie renouvelable dans les transports sont harmonisés au niveau européen. La directive (UE) 2018/2001 du Parlement européen et du Conseil du 11 décembre 2018 relative à la promotion de l’utilisation de l’énergie produite à partir de sources renouvelables (ENR), dite directive « RED II », fixe ainsi un objectif d’utilisation d’ENR de 14 % en 2030 dans le secteur des transports. Toutefois, la directive « RED II » est en cours de révision dans le cadre du paquet « Fit for 55 ». Ces révisions tendent à faire évoluer les objectifs de réduction des émissions de gaz à effet de serre (GES) et d’utilisation d’énergie renouvelable dans l’ensemble des secteurs du transport, et non uniquement dans le secteur routier.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF Projet de loi de finances 237 -->
 
 En France, le principal levier fiscal permettant l’atteinte de cet objectif est la taxe incitative relative à l’utilisation d’énergie renouvelable dans les transports (TIRUERT), dont les paramètres sont définis en vue de traduire les orientations européennes au niveau national.
 
@@ -9999,7 +9769,6 @@ Les principales évolutions intervenues depuis 2017 sont les suivantes :
 - depuis le 1er janvier 2020 : augmentation des objectifs (+0,3 % pour les essences et +0,1 % pour les gazoles), exclusion des produits à base d’huile de palme, diminution du plafonnement du tallöl et renforcement des obligations de traçabilité pour l’ensemble des matières premières faisant l’objet d’une comptabilisation avantageuse, notamment les résidus sucriers ;
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Projet de loi de finances PLF -->
 
 - depuis le 1er janvier 2021 : plafonnement de l’utilisation des produits à base de soja à 0 % dans les essences et 0,70 % dans les gazoles ;
 
@@ -10034,7 +9803,6 @@ Option n° 2 : en complément de l’option n° 1, augmenter corrélativement le
 Option n° 1 : augmenter de 10 points le taux d’EP2 éligibles pour la comptabilisation de l’atteinte du plafond d’incorporation EP2 et amidons résiduels (soit 60 % au lieu de 50 %) et diminuer de 10 points le taux d’EP2 éligibles pour la comptabilisation de l’atteinte du plafond d’incorporation des matières premières en concurrence alimentaire (soit 40 % au lieu de 50 %).
 
 <!-- p. 239 -->
-<!-- entete-page: PLF Projet de loi de finances 239 -->
 
 Option n° 2 : maintenir une comptabilisation du taux d’EP2 à 50 % éligibles pour l’atteinte du plafond d’incorporation EP2 et amidons résiduels et à 50 % éligibles pour la comptabilisation de l’atteinte du plafond d’incorporation des matières premières en concurrence alimentaire.
 
@@ -10071,7 +9839,6 @@ Option n° 1 : elle limite la possibilité de modifier la répartition de prise 
 Option n° 2 : elle permet de prendre en compte en cours d’année les progrès techniques réalisés par les producteurs, ainsi que les capacités de productions annuelles d’EP2 selon les évolutions du marché, en concertation avec la filière de production de bioéthanol et les redevables de la TIRUERT, afin d’ajuster au mieux le taux de contenu énergétique des EP2 pris en compte respectivement pour l’application des seuils prévus pour les catégories 1 et 2.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Projet de loi de finances PLF -->
 
 #### 2.2.4. S’agissant de la suppression du double compte pour la comptabilisation du volume d’énergie renouvelable contenu dans les carburéacteurs
 
@@ -10114,7 +9881,6 @@ La mesure proposée modifie l’article 266 quindecies du code des douanes.
 Un arrêté conjoint du ministre chargé du budget, du ministre chargé de l’énergie et du ministre chargé de l’agriculture au 1er janvier 2025 sera également nécessaire afin de fixer le taux de contenu énergétique des EP2 pris en compte pour l’application des seuils respectivement prévus pour les catégories 1 et 2.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF Projet de loi de finances 241 -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -10165,7 +9931,6 @@ Le renforcement du soutien aux énergies renouvelables contribue à sécuriser d
 La mesure a pour conséquence directe un recours accru à l’énergie renouvelable dans les transports au détriment des énergies fossiles.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Projet de loi de finances PLF -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -10218,7 +9983,6 @@ Aucune consultation obligatoire n’est nécessaire.
 Des consultations ont été menées par la direction générale de l’énergie et du climat auprès des producteurs de biocarburants, des metteurs à la consommation, ainsi qu’auprès des administrations en charge du pilotage du mécanisme de la TIRUERT (direction générale des douanes et des droits indirects, direction de la législation fiscale, direction générale de la performance économique et environnementale des entreprises, direction générale des affaires maritimes, de la pêche et de l’aquaculture).
 
 <!-- p. 243 -->
-<!-- entete-page: PLF Projet de loi de finances 243 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -10235,7 +9999,6 @@ Néant.
 Néant.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Projet de loi de finances PLF -->
 
 ### ARTICLE 14 : RENFORCEMENT DU CARACTÈRE INCITATIF À LA TRANSITION ÉNERGÉTIQUE DE LA FISCALITÉ APPLICABLE AUX VÉHICULES
 
@@ -10315,7 +10078,6 @@ BARÈME CO2, MÉTHODE DITE WLTP, POUR LES ANNÉES À COMPTER DE 2024
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF Projet de loi de finances 245 -->
 
 » ;
 
@@ -10355,7 +10117,6 @@ b) Après le premier alinéa, il est inséré un tableau ainsi rédigé :
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Projet de loi de finances PLF -->
 
 » ;
 
@@ -10403,7 +10164,6 @@ BARÈME POUR LES ANNÉES À COMPTER DE 2024
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF Projet de loi de finances 247 -->
 
 .
 
@@ -10468,7 +10228,6 @@ b) Les articles L. 421-120, L. 421-121 et L. 421-122 sont ainsi rédigés :
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Projet de loi de finances PLF -->
 
 .
 
@@ -10513,7 +10272,6 @@ BARÈME EN PUISSANCE ADMINISTRATIVE
 . » ;
 
 <!-- p. 249 -->
-<!-- entete-page: PLF Projet de loi de finances 249 -->
 
 c) A compter du 1er janvier 2025, les articles L. 421-120, L. 421-121 et L. 421-122 sont ainsi rédigés :
 
@@ -10572,7 +10330,6 @@ BARÈME NEDC
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Projet de loi de finances PLF -->
 
 <!-- tableau id=p250-t118 pages=250 -->
 | (CV) | (€) |
@@ -10630,7 +10387,6 @@ BARÈME NEDC
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF Projet de loi de finances 251 -->
 
 A partir de 137 65
 
@@ -10697,7 +10453,6 @@ BARÈME NEDC
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Projet de loi de finances PLF -->
 
 .
 
@@ -10746,7 +10501,6 @@ b) Les articles L. 421-134 et L. 421-135 sont ainsi rédigés :
 « Art. L. 421-135. – Le tarif annuel, en fonction de la catégorie d’émissions de polluants, est le suivant :
 
 <!-- p. 253 -->
-<!-- entete-page: PLF Projet de loi de finances 253 -->
 
 <!-- tableau id=p253-t129 pages=253 -->
 - **Titre** : «
@@ -10797,7 +10551,6 @@ Plusieurs barèmes sont applicables, en fonction de la norme dans laquelle les v
 Pour les véhicules dont la première immatriculation est intervenue à compter du 1er janvier 2022, le montant de la taxe est par ailleurs plafonné à 50 % du prix d’acquisition du véhicule toutes taxes comprises.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Projet de loi de finances PLF -->
 
 ###### 1.1.2.2. S’agissant du malus masse
 
@@ -10840,7 +10593,6 @@ Afin de les assujettir aux taxes environnementales frappant les véhicules à us
 - ils appartiennent à la catégorie N1 (véhicule conçu et construit pour le transport de marchandises ayant un poids maximal inférieur ou égal à 3,5 tonnes) ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLF Projet de loi de finances 255 -->
 
 - ils relèvent de la carrosserie européenne « Camion pick-up » (BE) (soit, au sens du droit européen, un véhicule dont la masse maximale n’excède pas 3 500 kg et dans lequel les places assises et la zone de cargaison ne se trouvent pas dans un compartiment unique) ;
 
@@ -10887,7 +10639,6 @@ Tout véhicule de tourisme affecté à des fins économiques sur le territoire d
 Les données du système d’immatriculation des véhicules (SIV) relatives aux immatriculations de véhicules neufs (VN) et aux premières immatriculations de véhicules importés (PIVO) pour 2022 ont permis de mettre en évidence la limite des critères actuels de détermination des véhicules de tourisme, tant du point de vue du nombre de places que de la désignation des carrosseries européennes visées.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Projet de loi de finances PLF -->
 
 En se fondant sur une définition commerciale opérationnelle des « pick-up », non limitée aux véhicules immatriculés dans la carrosserie BE, ces données ont en effet révélé qu’une part substantielle de ces véhicules continuait d’échapper à la fiscalité :
 
@@ -10927,7 +10678,6 @@ Il en résulte que le bénéfice du remboursement ne peut être accordé à un f
 Or, dans la mise en œuvre de ce dispositif, les services de la direction générale des finances publiques chargés de l’instruction des demandes de remboursement en faveur des familles nombreuses ont pu constater un certain nombre de dérives en présence d’usagers sollicitant un remboursement dans le cadre de l’acquisition d’un véhicule suivie de sa cession immédiate ou à intervalles très rapprochés.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF Projet de loi de finances 257 -->
 
 Dans ce contexte, la mise en place d’une condition restreignant le bénéficie de ce dispositif à un nombre limité de fois sur une certaine période permettrait de limiter ces pratiques frauduleuses.
 
@@ -10966,7 +10716,6 @@ La masse des véhicules a une incidence significative sur leur consommation d’
 Après une relative stabilisation de la masse moyenne à vide des voitures particulières neuves, entre 2013 et 2018, autour de 1 250 kg, la récente tendance est à la hausse, augmentant annuellement de l’ordre de 17 à 25 kg. Or, les véhicules plus lourds ont un impact plus important sur le climat (consommation accrue de matière à la fabrication et de carburants, à l’usage) et « présentent [en outre] de nombreuses autres externalités » négatives (accidents plus graves, émission accrue de particules fines au freinage et occupation plus grande de l’espace public)1.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Projet de loi de finances PLF -->
 
 L’instauration d’un malus masse, depuis le 1er janvier 2022, vise à lutter contre cette tendance à l’accroissement de la masse des véhicules, mais son seuil de déclenchement à 1 800 kg et le champ des exonérations aboutissent à n’affecter qu’une proportion très limitée de ceux-ci (de l’ordre de 1,9 %).
 
@@ -11007,7 +10756,6 @@ Le régime d’exonération de la taxe, trop large, n’est plus pertinent du po
 ###### 1.3.3.2. Sur la taxe annuelle sur l’ancienneté des véhicules
 
 <!-- p. 259 -->
-<!-- entete-page: PLF Projet de loi de finances 259 -->
 
 Le tarif annuel de la taxe est actuellement calculé en fonction de l’année de première immatriculation du véhicule et de la source d’énergie (si le véhicule fonctionne au gazole ou non). Censé inciter au renouvellement du parc automobile des entreprises, le barème n’atteint toutefois pas l’objectif poursuivi puisqu’il prévoit un tarif particulièrement faible pour les véhicules immatriculés à partir de 2015. Or, les véhicules de tourisme détenus par les entreprises bénéficient d’une ancienneté très faible les excluant de facto de la taxe. Le dispositif actuel ne permet donc pas d’inciter au renouvellement de la flotte des entreprises, et a un très faible rendement.
 
@@ -11052,7 +10800,6 @@ Le présent article a également pour objectif d’assurer une plus grande cohé
 Il entend également lutter de manière plus efficiente contre la tendance, observée depuis l’année 2018, à la hausse de la masse moyenne des véhicules neufs, afin d’en limiter les externalités négatives en matière de climat, de qualité de l’air, de sécurité routière et d’occupation de l’espace public. La diminution de la masse moyenne des véhicules présenterait ainsi un triple avantage sur le plan écologique, sécuritaire et urbanistique.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Projet de loi de finances PLF -->
 
 Il incite enfin les constructeurs à fabriquer des véhicules moins lourds, donc moins polluants et également moins onéreux à l’usage comme à l’achat.
 
@@ -11091,7 +10838,6 @@ Option n° 1  : verdir l’ensemble de la fiscalité applicable aux véhicules d
 Option n° 2  : rehausser la fiscalité de manière ciblée sur les véhicules les plus émetteurs de CO2 et les plus polluants.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF Projet de loi de finances 261 -->
 
 ### 2.2 Description des avantages/inconvénients des différentes options
 
@@ -11130,7 +10876,6 @@ La refonte complète de la taxe sur l’ancienneté afin d’en faire une taxe e
 L’option n° 2 est retenue afin de permettre au pouvoir réglementaire de s’adapter rapidement aux pratiques de contournement qui pourraient être mises en place dans les opérations d’immatriculation des véhicules pour échapper aux taxes environnementales. Il appartiendra ainsi au décret de reprendre la liste des véhicules N1 assimilables à des véhicules de tourisme qui figure actuellement au 2° de l’article L. 421-2 du CIBS et de l’étendre aux véhicules de la carrosserie « pick-up » (BE) à partir de 4 places (et non plus seulement 5) et à ceux dont la carrosserie est « Camion » (BA) et qui sont hors route.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Projet de loi de finances PLF -->
 
 Par ailleurs, la limitation du remboursement de malus aux familles nombreuses à une fois par période de deux ans permettra de mettre un terme aux stratégies de contournement constatées dans la mise en œuvre de ce dispositif.
 
@@ -11177,7 +10922,6 @@ Les dispositions à modifier sont les articles L. 421-60 (modification), L. 421-
 Les dispositions à modifier sont les articles L. 421-72 (modification), L. 421-73 (modification), L. 421-75 (modification) et L. 421-79 du CIBS (modification).
 
 <!-- p. 263 -->
-<!-- entete-page: PLF Projet de loi de finances 263 -->
 
 #### 3.2.3. Sur le verdissement de la fiscalité applicable aux véhicules de tourisme des entreprises :
 
@@ -11222,7 +10966,6 @@ La mesure aura un impact sur le marché des véhicules neufs mais aussi des véh
 - en favorisant l’achat par les entreprises de véhicules moins polluants, elle permettra d’orienter le parc automobile d’occasion vers des véhicules moins polluants dans la mesure où les véhicules neufs des entreprises sont revendus par la suite aux particuliers.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Projet de loi de finances PLF -->
 
 Enfin, la stratégie industrielle des constructeurs français sera fléchée par la présente mesure, même si cette stratégie embrasse déjà la trajectoire d’un verdissement des flottes, le présent article faisant ainsi office d’accélérateur des transitions mises en œuvre par les entreprises (entreprises détentrices comme constructeurs).
 
@@ -11267,7 +11010,6 @@ Ces mesures n’ont pas d’impact sur la jeunesse.
 Augmentation nette (+) ou diminution nette (-) des recettes fiscales exprimée en milliards d’euros.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF Projet de loi de finances 265 -->
 
 <!-- tableau id=p265-t113 pages=265 -->
 |  | 2024 | 2025 | 2026 | 2027 | Augmentation pérenne (+) ou diminution pérenne (-) |
@@ -11318,7 +11060,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Projet de loi de finances PLF -->
 
 ### ARTICLE 15 : TAXE SUR L'EXPLOITATION DES INFRASTRUCTURES DE TRANSPORT DE LONGUE DISTANCE
 
@@ -11375,7 +11116,6 @@ I. – Le titre II du livre IV du code des impositions sur les biens et services
 « 2° L’infrastructure exploitée n’est pas principalement utilisée pour la réalisation de déplacements autorisés par un État étranger dans le cadre d’une convention conclue avec ce dernier.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF Projet de loi de finances 267 -->
 
 « Art. L. 425-6. – Les revenus de l’exploitation d’une ou plusieurs infrastructures de transport de longue distance s’entendent de l’ensemble des contreparties, hors taxe sur la valeur ajoutée, obtenues ou à obtenir par l’entreprise qui exploite ces infrastructures au titre des opérations économiques qu’elle réalise, à l’exception des revenus suivants :
 
@@ -11426,7 +11166,6 @@ I. – Le titre II du livre IV du code des impositions sur les biens et services
 « 1° Les revenus de l’exploitation encaissés au cours de l’année civile, pour la fraction qui excède le seuil mentionné au 2° de l’article L. 425-2 ;
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Projet de loi de finances PLF -->
 
 « 2° Le taux de 4,6 %.
 
@@ -11479,7 +11218,6 @@ II. – Le code général des impôts est ainsi modifié :
 III. – L’article L. 1512-20 du code des transports est complété par un 4° ainsi rédigé :
 
 <!-- p. 269 -->
-<!-- entete-page: PLF Projet de loi de finances 269 -->
 
 « 4° La taxe sur l’exploitation des infrastructures de transport de longue distance mentionnée à l’article L. 425-1 du code des impositions sur les biens et services. »
 
@@ -11516,7 +11254,6 @@ L’investissement dans les infrastructures ferroviaires est indispensable au re
 - du nécessaire développement du réseau (poursuite des projets de lignes nouvelles engagés, déploiement des RER métropolitains, etc.).
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Projet de loi de finances PLF -->
 
 Ces investissements permettront également d’améliorer la qualité des transports ferroviaires, de baisser leurs émissions de gaz à effet de serre et de continuer à développer une filière industrielle solide dont 80 % des investissements bénéficient à des entreprises françaises.
 
@@ -11559,7 +11296,6 @@ L’article 34 de la Constitution dispose que l’assiette, le taux et les modal
 L’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances dispose que la première partie de la loi de finances de l’année comporte les dispositions relatives aux ressources de l’État, y compris lorsqu’elles n’affectent pas l’équilibre budgétaire.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF Projet de loi de finances 271 -->
 
 Les dispositions proposées affectent les ressources de l’État et se rattachent ainsi à la première partie de la loi de finances.
 
@@ -11612,7 +11348,6 @@ Au regard du double seuil de recettes et de rentabilité, la taxe proposée ne c
 Les infrastructures situées dans les collectivités ultramarines ne remplissent toutefois pas, en l’état, les conditions de seuils relatives au chiffre d’affaires et à la forte rentabilité structurelle.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Projet de loi de finances PLF -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -11671,7 +11406,6 @@ La mesure n’a pas d’incidence sur l’emploi public et la charge administrat
 L’estimation du gain de la mesure est réalisée à partir des données fiscales relatives à la TVA et aux liasses fiscales déposées par les entreprises entrant dans le champ d’application de la taxe (celles exploitant les infrastructures de transport de longue distance) pour les exercices comptables de 2016 à 2022.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF Projet de loi de finances 273 -->
 
 Les entreprises qui déclarent un revenu de l’exploitation supérieur à 120 M€ et une rentabilité moyenne sur les sept derniers exercices, en excluant les deux exercices pour lesquels ce niveau est le plus élevé et les deux pour lesquels il est le plus faible, supérieure à 10 % sont redevables de la taxe.
 
@@ -11702,7 +11436,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La disposition est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Projet de loi de finances PLF -->
 
 ### ARTICLE 16 : RÉFORME DES REDEVANCES DES AGENCES DE L'EAU
 
@@ -11759,7 +11492,6 @@ iii) Les trois derniers alinéas sont remplacés par les dispositions suivantes 
 « 2° Le niveau de la pollution évitée par les dispositifs de dépollution mis en place par le redevable, déterminée à partir de mesures effectuées chaque année lorsque le dispositif de suivi a été validé par l’agence de l’eau ou, à défaut, à partir de coefficients évaluant l’efficacité du dispositif de dépollution mis en œuvre. Lorsque la pollution produite provient d’un épandage direct, la pollution évitée est calculée indirectement en prenant en compte la qualité des méthodes de récupération des effluents et d’épandage.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF Projet de loi de finances 275 -->
 
 « II ter. – L’assiette déterminée dans les conditions prévues au II ou au II bis est majorée de 40 % lorsque :
 
@@ -11816,7 +11548,6 @@ f) Il est ajouté un V ainsi rédigé :
 « La conversion des effectifs animaux en unités de gros bétail s’effectue dans des conditions déterminées par arrêté conjoint du ministre chargé de l’environnement et du ministre chargé de l’agriculture.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Projet de loi de finances PLF -->
 
 « III. – Le montant de l’assiette est réputé nul lorsque le nombre des unités de gros bétail est inférieur au seuil suivant déterminé en fonction de la zone considérée :
 
@@ -11878,7 +11609,6 @@ f) Il est ajouté un V ainsi rédigé :
 « VII. – Un décret détermine les modalités d’application du présent article. » ;
 
 <!-- p. 277 -->
-<!-- entete-page: PLF Projet de loi de finances 277 -->
 
 7° Après le paragraphe 3 de la sous-section 3 de la section 3 du chapitre III, dans sa rédaction issue du 5°, il est inséré un paragraphe 3 bis ainsi rédigé :
 
@@ -11929,7 +11659,6 @@ f) Il est ajouté un V ainsi rédigé :
 « 2° Le tarif fixé par l’agence de l’eau, dans les conditions prévues à l’article L. 213-9-1, dans la limite de 0,5 euro par mètre cube. Cette limite est indexée sur l’inflation dans les conditions prévues au chapitre II du titre III du livre Ier du code des impositions sur les biens et services ;
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Projet de loi de finances PLF -->
 
 « 3° Le coefficient de modulation global égal au quotient entre :
 
@@ -11992,7 +11721,6 @@ i) Au début du premier alinéa, il est inséré une subdivision : « A. – » 
 ii) Les deuxième et troisième alinéas sont remplacés par cinq alinéas ainsi rédigés :
 
 <!-- p. 279 -->
-<!-- entete-page: PLF Projet de loi de finances 279 -->
 
 « Le montant de la redevance est égal au produit de l’assiette d’imposition et du tarif déterminé, en centimes d’euros par mètre cube, par l’agence de l’eau en fonction de la catégorie des ressources en eau prélevées et de l’usage auquel donne lieu le prélèvement parmi celles et ceux mentionnés au B du présent V.
 
@@ -12038,7 +11766,6 @@ c) Après le V, sont insérés un V bis, un V ter et un V quater ainsi rédigés
 « V quater. – Les V bis et V ter ne s’appliquent pas au volume d’eau prélevé par les centrales nucléaires qui disposent d’un dispositif de comptage indirect installé conformément à la section 1 du chapitre II du titre III de la décision n° 2013-DC-0360 de l’Autorité de sûreté nucléaire du 16 juillet 2013 relative à la maîtrise des nuisances et de l’impact sur la santé et l’environnement des installations nucléaires de base.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Projet de loi de finances PLF -->
 
 « Lorsque ce dispositif de comptage indirect ne permet pas de respecter la marge d’incertitude de 5 % prévue par l’article 3.2.3 de ladite décision, le tarif de la redevance est majoré de 40 %. » ;
 
@@ -12095,7 +11822,6 @@ b) Les deuxième, quatrième et cinquième alinéas sont supprimés ;
 18° L’avant-dernier alinéa de l’article L. 213-11-10 est ainsi rédigé :
 
 <!-- p. 281 -->
-<!-- entete-page: PLF Projet de loi de finances 281 -->
 
 « L’ordonnateur n’émet pas d’ordre de recouvrer pour les redevances ou supplément de redevances inférieurs à 100 euros. » ;
 
@@ -12154,7 +11880,6 @@ e) Le VI est supprimé ;
 a) Le premier alinéa est ainsi modifié :
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Projet de loi de finances PLF -->
 
 i) Les mots : « pour modernisation des réseaux de collecte » sont remplacés par les mots : « sur la consommation d’eau potable, pour la performance des réseaux d’eau potable, pour la performance des systèmes d’assainissement collectif » et les mots : « pour obstacle sur les cours d’eau » sont remplacés par le mot : « cynégétique » ;
 
@@ -12201,7 +11926,6 @@ Les agences de l’eau perçoivent sept taxes, dénommées « redevances des age
 - la redevance pour pollution de l’eau d’origine domestique ;
 
 <!-- p. 283 -->
-<!-- entete-page: PLF Projet de loi de finances 283 -->
 
 - la redevance pour pollution de l’eau d’origine non domestique ;
 
@@ -12246,7 +11970,6 @@ La redevance pour prélèvement sur la ressource en eau applicable en France mé
 Elle porte sur le volume brut d’eau prélevé dans le milieu naturel. Les tarifs d’imposition sont fixés par les agences de l’eau dans la limite de plafonds qui diffèrent selon la catégorie des ressources en eau prélevées (zone de tension quantitative ou non) et selon l’usage auquel donne lieu le prélèvement.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Projet de loi de finances PLF -->
 
 En application de l’article L. 213-14-1, un tarif plancher est, en outre, prévu pour les seuls départements et régions d’outre-mer (DROM).
 
@@ -12285,7 +12008,6 @@ En effet, les tarifs prévus pour les substances qui sont particulièrement dang
 Les épisodes de sécheresse qui se généralisent sur l’ensemble territoire national ont des conséquences sur la ressource en eau. Ainsi, à l’été 2022, plus de 2 000 communes ont connu des difficultés d’approvisionnement en eau potable.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF Projet de loi de finances 285 -->
 
 Fondée sur le principe du préleveur-payeur, la redevance pour prélèvement sur la ressource en eau constitue, en principe, le levier fiscal permettant d’envoyer aux différents usagers un signal-prix relatif à la raréfaction de l’eau. Toutefois, les modalités de calcul de cette redevance peuvent atténuer sa portée environnementale en permettant l’application d’assiettes forfaitaires, d’exonérations ou de tarif préférentiels.
 
@@ -12326,7 +12048,6 @@ La réforme de la redevance pour prélèvement sur la ressource en eau vise à m
 - en renforçant le signal-prix associé à la raréfaction de la ressource en eau (augmentation des tarifs plafonds dans une proportion de 40 %, introduction de seuils plancher pour encadrer la fixation des tarifs par les agences de l’eau, afin de garantir une contribution minimale de chaque catégorie d’usagers, etc) ;
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Projet de loi de finances PLF -->
 
 - en procédant à des rééquilibrages entre usages (agriculture, énergie, etc) ;
 
@@ -12371,7 +12092,6 @@ Option n° 2 : assurer le financement du « plan eau » par les seules agences d
 Option n° 1  : cette option prend acte des recommandations formulées sur la disparition des primes pour performance épuratoire à l’échéance des 11es programmes d’intervention et assure la continuité du principe du pollueur-payeur. La prise en compte accrue de la performance pour le calcul de la fiscalité nécessite toutefois un accompagnement des redevables par les agences de l’eau dans le cadre des 12es programmes d’intervention pour assurer la convergence des performances des services sur les valeurs médianes.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF Projet de loi de finances 287 -->
 
 Option n° 2 : cette option ne nécessite aucune évolution législative. Cependant, elle maintient une subvention en fonctionnement des services eau potable et assainissement dont la fin a été annoncée.
 
@@ -12416,7 +12136,6 @@ En outre, le I de l’article 34 de la loi organique n° 2001-692 du 1er août 2
 La mesure proposée se rattache à la première partie de la loi de finances pour 2024.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Projet de loi de finances PLF -->
 
 ### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -12447,7 +12166,6 @@ Cette mesure ne vise pas à transposer en droit français des normes juridiques 
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLF Projet de loi de finances 289 -->
 
 <!-- tableau id=p289-t132 pages=289 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer :
@@ -12496,7 +12214,6 @@ En ce qui concerne la redevance pour pollution de l’eau non domestique, l’in
 Par ailleurs, les modifications relatives à la redevance pour pollution de l’eau par les activités d’élevage sont d’ordre rédactionnel à des fins de meilleure lisibilité. Ces mesures n’ont donc pas d’impact financier.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Projet de loi de finances PLF -->
 
 #### 4.1.3. Incidences en matière d’égalité entre les femmes et les hommes
 
@@ -12551,7 +12268,6 @@ Les réformes envisagées ont un impact nul (redevances consommation eau potable
 La réforme n’a pas d’incidence sur l’emploi public et la charge administrative.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF Projet de loi de finances 291 -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -12598,7 +12314,6 @@ Sans objet.
 La mesure est d’application pérenne.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Projet de loi de finances PLF -->
 
 ### ARTICLE 17 : SUPPRESSION DE DÉPENSES FISCALES INEFFICIENTES ET D’UNE TAXE À FAIBLE RENDEMENT
 
@@ -12659,7 +12374,6 @@ b) Le dernier alinéa du 13 est supprimé ;
 « V. – Les dispositions du présent article sont applicables lorsque l’achèvement du logement ou des travaux de réhabilitation ou de rénovation intervient au plus tard le 1er juillet 2025 ou, dans le cas de logements acquis en l’état futur d’achèvement après le 1er juillet 2021, lorsque les logements sont achevés dans un délai de quatre ans à compter de la date d’acquisition » ;
 
 <!-- p. 293 -->
-<!-- entete-page: PLF Projet de loi de finances 293 -->
 
 8° L’article 199 septvicies est complété par un XII ainsi rédigé ;
 
@@ -12722,7 +12436,6 @@ Les lois de programmation des finances publiques (LPFP) successives ont exploré
 Ces principes doivent permettre d’identifier régulièrement les dispositifs inefficients, car devenus obsolètes ou ne remplissant pas les objectifs de politique publique ayant présidé à leur instauration, afin de ne pas les proroger ou de proposer leur abrogation. Dans cette perspective, depuis le projet de loi de finances pour 2020, un programme d’évaluation des dépenses fiscales est élaboré et présenté dans l’évaluation préalable de l’article relatif à la suppression des dépenses fiscales inefficientes chaque année.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Projet de loi de finances PLF -->
 
 Enfin, la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques comporte plusieurs dispositions de nature à améliorer la connaissance et la maîtrise du coût pour les finances publiques des dépenses fiscales ainsi que l’information du Parlement.
 
@@ -12757,7 +12470,6 @@ Lorsque l’option est exercée, les dépenses de reconstruction et d’agrandis
 ###### 1.1.2.1.3. Déduction dégressive sur les revenus des logements loués à usage d’habitation principale pour les investissements réalisés entre le 3 avril 2003 et le 31 décembre 2009 – dispositifs dits « Robien classique » et « Robien recentré » (dépense fiscale n° 130208)
 
 <!-- p. 295 -->
-<!-- entete-page: PLF Projet de loi de finances 295 -->
 
 Ce dispositif, prévu au h du 1° du I de l’article 31 du CGI, permet aux propriétaires de logements situés en France, acquis neufs ou en l’état futur d’achèvement entre le 3 avril 2003 et le 31 décembre 2009, qui s’engagent à louer le logement nu pendant au moins neuf ans à usage d’habitation principale à une personne autre qu’un membre de son foyer fiscal, de pratiquer une déduction au titre de l’amortissement égale à 6 % du prix d’acquisition du logement pour les sept premières années et à 4 % de ce prix pour les deux années suivantes.
 
@@ -12782,7 +12494,6 @@ Ce dispositif, prévu au l du 1° du I de l’article 31 du CGI, permet aux prop
 Ce dispositif, prévu au m du 1° du I de l’article 31 du CGI, permet aux propriétaires qui proposent à la location à titre d’habitation principale des logements faisant l’objet d’une convention avec l’Agence nationale de l’habitat (ANAH) et conclue au plus tard le 31 décembre 2016, pour les baux conclus à compter du 1er octobre 2006, de pratiquer une déduction fixée à 30 % des revenus bruts des logements donnés en location.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Projet de loi de finances PLF -->
 
 Le bénéfice de cette déduction peut être maintenu lors de la reconduction de ce contrat de location, tant que le même locataire reste en place et que toutes les conditions, notamment celles de loyer, sont remplies.
 
@@ -12811,7 +12522,6 @@ Ce dispositif, prévu à l’article 199 decies G bis, permet aux propriétaires
 Ce dispositif n’a plus d’incidence budgétaire depuis 2022.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF Projet de loi de finances 297 -->
 
 ###### 1.1.2.1.11. Réduction d’impôt sur le revenu au titre des investissements locatifs réalisés dans le secteur de la location meublée non professionnelle – dispositif dit « Censi-Bouvard » (dépense fiscale n° 110250)
 
@@ -12844,7 +12554,6 @@ Ce dispositif, prévu par les articles 14 B, 39 et 92 B du CGI, permet aux baill
 Lorsque l’entreprise locataire est exploitée par un ascendant, un descendant ou un membre du foyer fiscal du bailleur, le bénéfice de ce dispositif est subordonné à la condition que le bailleur puisse justifier par tous moyens des difficultés de trésorerie de l’entreprise.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Projet de loi de finances PLF -->
 
 Ce dispositif n’a plus d’incidence budgétaire depuis 2022.
 
@@ -12881,7 +12590,6 @@ Ce dispositif n’a plus d’incidence budgétaire à compter de 2023.
 Ce dispositif, créé par l’article 20 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021, instaure un crédit d’impôt, sous conditions, en faveur des bailleurs personnes physiques ou personnes morales qui consentent à certaines entreprises locataires de locaux situés en France particulièrement affectées par les mesures prises pour limiter la propagation de l’épidémie de Covid-19 des abandons ou renonciations définitifs de loyers dus au titre du mois de novembre 2020 (abandons consentis au plus tard le 31 décembre 2021).
 
 <!-- p. 299 -->
-<!-- entete-page: PLF Projet de loi de finances 299 -->
 
 L’objet du dispositif est de soutenir les entreprises locataires de moins de 5 000 salariés et à leur permettre de faire face aux conséquences économiques de la crise sanitaire en bénéficiant d’un allègement de leurs charges de loyers.
 
@@ -12920,7 +12628,6 @@ Les recettes nettes sont entendues comme étant la différence entre les ressour
 Cette taxe est tombée en désuétude et ne présente plus de rendement depuis plusieurs années.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Projet de loi de finances PLF -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -12965,7 +12672,6 @@ Sa dernière modification a été introduite par l’article 31 de la loi n° 20
 ###### 1.2.1.7. Déduction spécifique sur les revenus des logements donnés en location dans le cadre d’une convention ANAH – dispositif dit « Borloo ancien » (dépense fiscale n° 130215)
 
 <!-- p. 301 -->
-<!-- entete-page: PLF Projet de loi de finances 301 -->
 
 Prévu au m du 1° du I de l’article 31 du CGI, ce dispositif a été introduit par l’article 39 de la loi n° 2006-872 du 13 juillet 2006 portant engagement national pour le logement.
 
@@ -13004,7 +12710,6 @@ Sa dernière modification substantielle a été introduite par l’article 75 de
 ###### 1.2.2.1. Déductibilité ou non-imposition des loyers et accessoires non perçus afférents à des immeubles donnés en location à une entreprise et consentis entre le 15/04/2020 et le 31/12/2021 (dépense fiscale n° 260101)
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Projet de loi de finances PLF -->
 
 Ce dispositif, prévu par les articles 14 B, 39 et 92 B du CGI, a été créé par l’article 3 de la loi n° 2020-473 du 25 avril 2020 de finances rectificative pour l’année 2020.
 
@@ -13047,7 +12752,6 @@ Ce dispositif temporaire a été créé par l’article 26 de la loi n° 2020-17
 Ce dispositif a été créé par l’article 80 de la loi n° 2005-1719 du 30 décembre 2005.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF Projet de loi de finances 303 -->
 
 Sa dernière modification a été introduite par l’article 59 de la loi n° 2011-1978 du 28 décembre 2011 de finances rectificative pour 2011 et visait à apporter des corrections rédactionnelles.
 
@@ -13099,7 +12803,6 @@ Ces dispositifs fiscaux qui n’ont pas été renouvelés à leur échéance ne 
 Le bornage de ces dispositifs permettrait de rationaliser et simplifier le paysage fiscal et s’inscrit, par conséquent, dans la démarche de suppression des dépenses fiscales devenues inefficientes portée par le présent article. Il permettra un outre un meilleur pilotage de la dépense fiscale.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Projet de loi de finances PLF -->
 
 Le choix de borner certains de ces dispositifs plutôt que de les supprimer correspond à la nécessité de ne pas remettre en cause les droits acquis par les contribuables toujours bénéficiaires du dispositif.
 
@@ -13121,7 +12824,6 @@ Le choix de borner certains de ces dispositifs plutôt que de les supprimer corr
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Projet de loi de finances PLF -->
 
 ###### 1.3.2.2. Dispositifs temporaires mis en place dans le contexte de la crise sanitaire liée à la pandémie de Covid-19
 
@@ -13138,7 +12840,6 @@ Les dispositifs temporaires mis en place dans le contexte de la crise sanitaire 
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF Projet de loi de finances 307 -->
 
 Dispositif qu’il est proposé de supprimer Raisons présidant à la suppression
 
@@ -13183,7 +12884,6 @@ Option n° 1  : réformer les dépenses fiscales et dispositifs fiscaux sélecti
 Option n° 2  : cette option permet de supprimer ou empêcher la perpétuation dans le temps de dispositifs obsolètes. Elle contribue ainsi à simplifier la norme fiscale et à la mettre en conformité avec les objectifs de politiques publiques retenus par le Gouvernement.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Projet de loi de finances PLF -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -13250,7 +12950,6 @@ Les dispositions proposées affectent les ressources de l’État et se rattache
 - Abrogation des articles 46 AZ et 46 AZ bis de l’annexe 3 au CGI ;
 
 <!-- p. 309 -->
-<!-- entete-page: PLF Projet de loi de finances 309 -->
 
 - Abrogation de l’article 298 duodecies du CGI et modification de l’article 298 terdecies du CGI.
 
@@ -13309,7 +13008,6 @@ La mesure de suppression n’aura pas d’incidence significative sur les béné
 La mesure n’a pas d’impact en matière d’égalité entre les femmes et les hommes.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Projet de loi de finances PLF -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -13368,7 +13066,6 @@ Aucune consultation obligatoire n’apparaît nécessaire.
 Aucune consultation facultative n’a eu lieu.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF Projet de loi de finances 311 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -13389,7 +13086,6 @@ Aucun moyen autre que budgétaire et juridique n’est nécessaire à la mise en
 La disposition proposée est d’application pérenne et ne requiert aucun suivi particulier.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Projet de loi de finances PLF -->
 
 ### ARTICLE 18 : MISE EN ŒUVRE DU TRANSFERT DU RECOUVREMENT DES CONTRIBUTIONS INDIRECTES À LA DGFIP
 
@@ -13442,7 +13138,6 @@ III. - Le code de la sécurité sociale est ainsi modifié :
 « Art. L. 245-10. - Les règles relatives au contrôle, au recouvrement et au contentieux de la taxe sont celles applicables à l’accise sur les alcools et mentionnées à la section 8 du chapitre III du titre Ier du livre III du code des impositions sur les biens et services. »
 
 <!-- p. 313 -->
-<!-- entete-page: PLF Projet de loi de finances 313 -->
 
 IV. - L’article 130 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 est ainsi modifié :
 
@@ -13493,7 +13188,6 @@ VII. - Dans les conditions prévues à l’article 38 de la Constitution, le Gou
 1° Harmoniser les conditions dans lesquelles ces impositions sont liquidées, recouvrées, remboursées et contrôlées, y compris en adaptant les dispositions relatives au fait générateur et à l’exigibilité de l’impôt ainsi qu’aux régimes mentionnés au premier alinéa du présent VII ;
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Projet de loi de finances PLF -->
 
 2° Améliorer la lisibilité des dispositions concernées et des autres dispositions dont la modification est rendue nécessaire, notamment en remédiant aux éventuelles erreurs ou insuffisances de codification, en regroupant des dispositions de nature législative qui n’ont pas été codifiées ou l’ont été dans des codes différents, en réorganisant le plan et la rédaction de ces dispositions et en abrogeant les dispositions obsolètes, inadaptées ou devenues sans objet ;
 
@@ -13530,7 +13224,6 @@ Aux termes de l’article L. 314-35 du même code, les bouilleurs de cru ayant s
 Le transport de passagers aériens fait l’objet d’une taxe assise sur le nombre des embarquements, régie par les articles L. 422-13 et suivants du CIBS, qui comprend quatre tarifs cumulatifs affectés à diverses missions d’intérêt général liées ou non au transport aérien, ainsi que deux majorations locales, en Corse et outre-mer, prévues respectivement aux articles L. 422-29 et L. 422-30 du même code, et affectées localement. Par ailleurs, dans le cas particulier de l’aéroport de Bâle-Mulhouse, qui, compte tenu de son caractère transfrontalier, fait l’objet d’une convention fiscale avec la Suisse, deux des quatre tarifs susmentionnés sont regroupés au sein d’un tarif unique obéissant à des règles de détermination qui lui sont propres (article L. 422-26 du CIBS).
 
 <!-- p. 315 -->
-<!-- entete-page: PLF Projet de loi de finances 315 -->
 
 Ces quatre tarifs, de même que les autres taxes propres au secteur aérien, sont régis par les mêmes règles de procédures que la taxe sur la valeur ajoutée (TVA), sous réserve de quelques adaptations, et gérées par la direction générale de l’aviation civile (DGAC), qui constitue ainsi l’interlocuteur unique des redevables pour les déclarations, le paiement et le contrôle. En revanche, la majoration en Corse, si elle est également régie par les mêmes règles de procédures que la TVA, est gérée par la DGFiP et donc déclarée et payée selon d’autres canaux (via l’annexe à la déclaration de TVA). La majoration outre-mer est, quant à elle, régie par les règles de procédures des droits de douane et gérée par la DGDDI. Enfin, le tarif unique fait l’objet d’une gestion propre compte tenu de la convention fiscale susmentionnée.
 
@@ -13563,7 +13256,6 @@ Les majorations de la taxe sur le transport aérien de passagers sont prévues a
 Le CIBS a été créé le 1er janvier 2022 par l’ordonnance n° 2021-1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l’Union européenne. Cette ordonnance a été ratifiée par le VI de l’article 80 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Projet de loi de finances PLF -->
 
 L’article 128 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 habilite, jusqu’au 31 décembre 2023, le Gouvernement à poursuivre les travaux de recodification par ordonnance.
 
@@ -13604,7 +13296,6 @@ Les bénéficiaires de ce régime resteront soumis à une obligation déclarativ
 L’objectif est de finaliser l’unification de la gestion et du régime des procédures fiscales dans le secteur maritime et le secteur aérien en alignant les règles des deux majorations et de la taxe en cause sur les règles de droit commun propres à chacun de ces deux secteurs et déjà mises en œuvre pour les taxes frappant les mêmes assiettes et/ou les mêmes redevables.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF Projet de loi de finances 317 -->
 
 #### 1.4.4. Recodification des taxes sur les biens et services
 
@@ -13653,7 +13344,6 @@ L’option n° 1 permet d’assurer le transfert efficient du recouvrement de l�
 L’option n° 2 impose le développement d’un nouveau circuit déclaratif par la DGFiP. Les formalités déclaratives et de paiement seraient de plus effectuées avec un décalage temporel, jusqu’à 15 mois au maximum. La première déclaration concernée serait celle déposée en 2025 pour les distillations de 2024.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Projet de loi de finances PLF -->
 
 #### 2.2.3. Unification de la gestion et du régime des procédures des taxes sur le transport maritime et aérien
 
@@ -13710,7 +13400,6 @@ La mesure proposée se rattache donc à la première partie de la loi de finance
 - Modification de l’article L. 245-10 du code de la sécurité sociale ;
 
 <!-- p. 319 -->
-<!-- entete-page: PLF Projet de loi de finances 319 -->
 
 - Modification de l’article L. 313-34 du CIBS ;
 
@@ -13765,7 +13454,6 @@ Les transferts des majorations aériennes et de la taxe maritime seront applicab
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Projet de loi de finances PLF -->
 
 ### 4. Impact de la disposition envisagée
 
@@ -13824,7 +13512,6 @@ Aucune consultation obligatoire n’apparaît nécessaire.
 Les syndicats de bouilleurs de cru, à savoir la Fédération Nationale des Syndicats des Récoltants familiaux de fruits et Producteurs d’Eau de vie naturelle (FNSRPE) ont été consultés.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF Projet de loi de finances 321 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -13841,7 +13528,6 @@ La mesure proposée s’inscrit dans la continuité des travaux de rationalisati
 La disposition proposée est d’application pérenne.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Projet de loi de finances PLF -->
 
 ### ARTICLE 19 : MISE EN ŒUVRE DU PLAN DE LUTTE CONTRE LES FRAUDES
 
@@ -13890,7 +13576,6 @@ b) Au IV, les mots : « des I à III » sont supprimés ;
 « 3° Il dispose d’un mandat écrit de l’assujetti mentionné au I qui précise sa période d’application et les conditions dans lesquelles le mandant confie en France des biens à son mandataire conformément au 4° du présent II ;
 
 <!-- p. 323 -->
-<!-- entete-page: PLF Projet de loi de finances 323 -->
 
 « 4° Les biens sur lesquels portent les opérations mentionnées aux 1° et 2° du I lui sont confiés en France dans le cadre d’un contrat de vente en consignation, d’ouvraison, de montage, de façon, de location ou d’entreposage ou d’un contrat assurant le transit des biens à destination d’un autre territoire que la France.
 
@@ -13941,7 +13626,6 @@ ii) Les 2° et 3° sont ainsi rédigés :
 b) Le second alinéa du 4 est ainsi rédigé : « Le représentant en douane transmet au redevable ou lui rend accessible par voie électronique, au plus tard… (le reste sans changement). » ;
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Projet de loi de finances PLF -->
 
 c) Après les mots : « dispositions du 4, », la fin du 5 est ainsi rédigée : « dans les cas mentionnés aux c et d du 2° du 2, la personne qui réalise la livraison de bien importé et le destinataire de cette livraison sont solidairement tenus au paiement de la taxe. » ;
 
@@ -13992,7 +13676,6 @@ II. – Le livre des procédures fiscales est ainsi modifié :
 4° Le chapitre I septies du titre II de la première partie du livre des procédures fiscales est ainsi rétabli :
 
 <!-- p. 325 -->
-<!-- entete-page: PLF Projet de loi de finances 325 -->
 
 « CHAPITRE I SEPTIES
 
@@ -14045,7 +13728,6 @@ b) Après la quatorzième ligne du tableau du second alinéa de l’article L. 5
 L. 115 Résultant de la loi n° XX du XX
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Projet de loi de finances PLF -->
 
 » ;
 
@@ -14100,7 +13782,6 @@ VI. – Le b du 3°, le 4° et le 5° du I et le 2° du II entrent en vigueur le
 L’article 154 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 autorise les administrations fiscale et douanière à titre expérimental et pour une durée de trois ans à collecter et exploiter au moyen de traitements informatisés et automatisés n’utilisant aucun système de reconnaissance faciale les contenus, librement accessibles sur les sites internet des opérateurs de plateforme en ligne mentionnés au 2° du I de l’article L. 111-7 du code de la consommation, manifestement rendus publics par leurs utilisateurs.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF Projet de loi de finances 327 -->
 
 Ces opérations de collecte et de traitement sont strictement limitées aux besoins de la recherche des manquements et infractions mentionnés au c du 1 de l’article 1728 (activité occulte), à l’article 1729 découlant d’un manquement aux règles fixées à l’article 4 B (règles de domiciliation fiscale), à l’article 1791 ter (fabrication, détention, vente ou transport illicites de tabac), aux 3° (fabrication et transport frauduleux d’alcools), 8° (vente frauduleuse de métaux précieux) et 10° (vente frauduleuse de tabac) de l’article 1810 du code général des impôts (CGI), ainsi qu’aux articles 414 (contrebande de marchandises prohibées ou de tabac), 414-2 (tout fait de contrebande) et 415 (blanchiment douanier) du code des douanes.
 
@@ -14133,7 +13814,6 @@ Lorsque de telles opérations sont réalisées directement par un site marchand 
 [^1]: [1 À titre d’illustration, les aides pour les entreprises touchées par les conséquences des mesures de prévention de la Covid-19 (40 Md€), les aides à la rénovation énergétique (certificats d’économie d’énergie, Ma Prime Rénov’), etc.]
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Projet de loi de finances PLF -->
 
 #### 1.1.5 Aménagements des règles de la TVA à l’importation
 
@@ -14174,7 +13854,6 @@ Le 2 septies de l’article 283 du code général des impôts (CGI) prévoit l�
 Le dispositif a été institué par l’article 154 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Ses modalités d’application ont été précisées par un décret en Conseil d’État (décret n° 2021-148 du 11 février 2021).
 
 <!-- p. 329 -->
-<!-- entete-page: PLF Projet de loi de finances 329 -->
 
 #### 1.2.2. Création de l’enquête sous pseudonyme à des fins de lutte contre la fraude fiscale
 
@@ -14211,7 +13890,6 @@ Afin de prévenir ou de faire cesser la fraude intra-communautaire, l’administ
 La procédure propre au commerce en ligne relative à la mise en œuvre de la solidarité des plateformes facilitatrices au paiement des impositions dues par les opérateurs en situation irrégulière (article 283 bis du CGI introduit par la loi n° 2018-898 du 23 octobre 2018 relative à la lutte contre la fraude) ne peut être mise en œuvre lorsque les irrégularités sont commises par des opérateurs qui vendent directement leurs produits via leur propre site sans passer par des plateformes facilitatrices.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Projet de loi de finances PLF -->
 
 #### 1.2.5 Aménagements des règles de la TVA à l’importation
 
@@ -14242,7 +13920,6 @@ En l’absence de cadre juridique spécifique, les investigations de l’adminis
 Or, les échanges avec les utilisateurs d’un groupe fermé par exemple peuvent permettre de recueillir des preuves de la commission et de l’étendue de la fraude et de son intentionnalité. A titre d’illustration, la possibilité, pour l’administration fiscale, de se connecter à un site qui propose la création d’activité de dropshipping (plateforme de e-commerce qui met en relation clients et fournisseurs sans gestion de stock) permettrait à ses agents de comprendre les mécanismes de ce type de commerce, mais également d’identifier les personnes physiques qui encouragent cette activité pour des raisons fiscales ainsi que les personnes ayant recours au dropshipping. De même, l’accès aux échanges au sein d’un groupe fermé constitué sur un réseau social pourrait permettre à l’administration fiscale de détecter plus facilement les fraudes en réseau, comme celles commises par des officines proposant l’ouverture de comptes à l’étranger ou pour obtenir des informations commerciales d’une société prétendument établie à l’étranger.
 
 <!-- p. 331 -->
-<!-- entete-page: PLF Projet de loi de finances 331 -->
 
 #### 1.3.3. Création d’une sanction administrative balai en cas de fraude aux aides publiques
 
@@ -14279,7 +13956,6 @@ Le « dropshipping » est une pratique commerciale qui consiste, pour un interm�
 Si cette pratique n’est pas illégale en elle-même, elle soulève de nombreuses questions sur le plan de la protection du consommateur (l’article 6 de la n° 2023-451 du 9 juin 2023 visant à encadrer l’influence commerciale et à lutter contre les dérives des influenceurs sur les réseaux sociaux a d’ailleurs clarifié et renforcé leur responsabilité à cet égard), mais également sur le plan fiscal.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Projet de loi de finances PLF -->
 
 En effet, le « dropshipper » étant absent du circuit logistique, il peut se produire que la TVA perçue lors de l’importation soit assise, non pas sur la vente faite par le « dropshipper » au consommateur final, mais sur la vente faite par le fournisseur au « dropshipper », conduisant ainsi à l’absence d’imposition de la marge du « dropshipper », qui peut être élevée. Or, les moyens légaux et procéduraux dont disposent la DGFiP et la DGDDI pour appréhender ces pratiques de minoration ne sont pas toujours opérants. D’une part, compte tenu des incertitudes existant au niveau européen sur la détermination de la bonne valeur en douane dans ces situations, il n’est pas toujours possible de caractériser avec certitude une infraction. D’autre part, même lorsqu’une infraction existe, elle ne peut être détectée par la DGDDI. Si elle peut l’être par la DGFiP en cas de contrôle du « dropshipper », cette dernière ne peut réclamer le complément d’impôt car, en l’absence de vente territorialisée en France, c’est le consommateur final qui est redevable. Par ailleurs, s’il est possible d’engager la responsabilité du « dropshipper » au titre de sa complicité dans un schéma de fraude, de telles procédures peuvent être difficiles à mettre en œuvre au regard de la complexité des circuits.
 
@@ -14308,7 +13984,6 @@ Or, s’agissant d’opérations similaires à celles visées par ces dispositio
 Par ailleurs, certaines des références existantes dans le code de l’énergie nécessitent d’être mises à jour, les certificats de garantie d’origine de biogaz visés à l’article L. 446-20 du code de l’énergie étant identiques à ceux mentionnés à l’article L. 446-18 du même code depuis sa recodification.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF Projet de loi de finances 333 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -14353,7 +14028,6 @@ Les investigations passives seront circonscrites au même champ d’infractions.
 L’une comme l’autre de ces deux modalités d’investigation ne pourront être mises en œuvre que par des agents ayant au moins le grade de contrôleur des finances publiques et spécialement habilités. En outre, s’agissant de l’enquête active, elle sera réservée à des agents habilités à cet effet et affectés dans un service à compétence nationale.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Projet de loi de finances PLF -->
 
 À titre d’illustration, ces nouveaux moyens d’action à disposition des agents de la DGFIP seront notamment utiles :
 
@@ -14390,7 +14064,6 @@ La réforme vise à ce que :
 - les représentants en douane aient l’obligation de transmettre aux assujettis à la TVA l’ensemble des informations afférentes à leurs importations ;
 
 <!-- p. 335 -->
-<!-- entete-page: PLF Projet de loi de finances 335 -->
 
 - soit déclarée et acquittée auprès de la DGDDI la TVA frappant les importations réalisées par les entreprises non identifiées à la TVA en France qui n’y réalisent que des importations soumises à déclaration verbale ou des importations dans le cadre de foires et salons, à l’exclusion de toute autre opération soumise à la TVA en France. En effet, dans ces situations très particulières, une identification et une déclaration auprès de l’administration fiscale ne sont pas adaptées ;
 
@@ -14435,7 +14108,6 @@ Option n° 1 : instaurer un régime général de sanction, applicable sauf dispo
 Option n° 2 : ne pas prévoir de sanction autre que celle du délit pénal.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Projet de loi de finances PLF -->
 
 #### 2.1.4. Création d’une procédure d’injonction de mise en conformité fiscale
 
@@ -14486,7 +14158,6 @@ Option n° 1 : cette option présente l’avantage de l’intelligibilité de la
 Option n° 2 : cette option limite les cas pouvant être sanctionnés et donc l’effet dissuasif de la lutte contre la fraude, ce qui nuit tant aux finances publiques qu’à la cohésion sociale.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF Projet de loi de finances 337 -->
 
 #### 2.2.4. Création d’une procédure d’injonction de mise en conformité fiscale
 
@@ -14533,7 +14204,6 @@ L’option n° 2 est retenue car elle permet de doter l’administration fiscale
 L’option n° 1 est retenue dès lors que l’instauration d’un régime général permettra de garantir que toutes les fraudes aux aides publiques pourront être efficacement sanctionnées, y compris en l’absence de régimes de sanction particuliers.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Projet de loi de finances PLF -->
 
 Le principe de légalité des peines s’applique à toutes les sanctions administratives au même titre qu’aux sanctions pénales et implique que les éléments constitutifs des infractions soient définis par la loi. Il est donc indispensable que la sanction des fraudes aux aides publiques soit législativement établie.
 
@@ -14578,7 +14248,6 @@ Il est précisé, s’agissant :
 - de la création d’une sanction administrative balai en cas de fraude aux aides publiques, que la mesure est susceptible d’affecter l’équilibre budgétaire de l’État, tant en recettes qu’en dépenses (recettes liées à la sanction ; moindres dépenses à terme du fait de l’effet dissuasif de la sanction) en permettant une action plus rapide et plus efficiente à l’égard des fraudeurs. Cette mesure a donc une incidence directe sur les ressources budgétaires de l’État au sens de l’article 3 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. Elle trouve donc sa place dans la loi de finances en application du 2° du I de l’article 34 de la même loi organique.
 
 <!-- p. 339 -->
-<!-- entete-page: PLF Projet de loi de finances 339 -->
 
 ### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -14619,7 +14288,6 @@ Ce changement du redevable légal de la TVA, qui déroge au mécanisme général
 Les autres mesures du présent article ne visent pas à transposer en droit français des normes juridiques européennes. Elles sont par ailleurs compatibles avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -14682,7 +14350,6 @@ Les autres mesures du présent article ne visent pas à transposer en droit fran
 Modalités d’application dans les départements et régions d’outre-mer :
 
 <!-- p. 341 -->
-<!-- entete-page: PLF Projet de loi de finances 341 -->
 
 <!-- tableau id=p341-t114 pages=341 -->
 |  |  |
@@ -14747,7 +14414,6 @@ Guadeloupe Application de plein droit
 Guyane TVA non applicable en Guyane
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Projet de loi de finances PLF -->
 
 <!-- tableau id=p342-t114 pages=342 -->
 |  |  |
@@ -14800,7 +14466,6 @@ La mesure rétablit les conditions de concurrence entre les schémas de « drops
 Sans objet pour les autres mesures.
 
 <!-- p. 343 -->
-<!-- entete-page: PLF Projet de loi de finances 343 -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -14853,7 +14518,6 @@ Sans objet pour les autres mesures.
 Le présent article n’a pas d’incidence notable sur l’emploi public et la charge administrative des contribuables.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Projet de loi de finances PLF -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -14904,7 +14568,6 @@ S’agissant des conditions et modalités de collecte et d’exploitation des do
 Le traitement est mis en œuvre par l’équipe chargée du projet CFVR déjà constituée à la DGFiP, ainsi que par l’équipe projet de la DGDDI.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF Projet de loi de finances 345 -->
 
 S’agissant des aménagements des règles de la TVA à l’importation
 
@@ -14921,7 +14584,6 @@ L’objet du texte proposé est de proroger cette expérimentation en modifiant 
 Les autres mesures sont pérennes.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Projet de loi de finances PLF -->
 
 ### ARTICLE 20 : DÉLIT DE MISE À DISPOSITION D'INSTRUMENTS DE FACILITATION DE LA FRAUDE FISCALE
 
@@ -14974,7 +14636,6 @@ La législation permet déjà, dans certaines situations, de sanctionner pénale
 Ainsi, les personnes qui apportent leur concours à la commission du délit de fraude fiscale peuvent être poursuivis au titre de la complicité de fraude ou dans certaines situations, au titre du blanchiment de fraude fiscale.
 
 <!-- p. 347 -->
-<!-- entete-page: PLF Projet de loi de finances 347 -->
 
 Aux termes de l’article 1742 du code général des impôts et des articles 121-6 et 121-7 du code pénal, les complices du délit de fraude fiscale visé à l’article 1741 du code général des impôts (CGI) encourent les mêmes peines que l’auteur de l’infraction.
 
@@ -15007,7 +14668,6 @@ La prestation consiste à :
 L’amende est égale à 50 % des revenus tirés de la prestation fournie au contribuable, son montant ne pouvant être inférieur à 10 000 €.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Projet de loi de finances PLF -->
 
 En application de l’article 324-1 du code pénal, le blanchiment est le fait de faciliter, par tout moyen, la justification mensongère de l’origine des biens ou des revenus de l’auteur d’un crime ou d’un délit ayant procuré à celui-ci un profit direct ou indirect. Constitue également un blanchiment le fait d’apporter un concours à une opération de placement, de dissimulation ou de conversion du produit direct ou indirect d’un crime ou d’un délit. Le blanchiment est puni de cinq ans d’emprisonnement et de 375 000 € d’amende. La dernière modification de cet article a été opérée par l’article 3 de l’ordonnance n° 2000-916 du 19 septembre 2000.
 
@@ -15034,7 +14694,6 @@ Ce délit sera autonome de la fraude fiscale ou de sa complicité, ce qui signif
 Les poursuites pénales engagées sur ce fondement permettront non seulement de réprimer plus rapidement les monteurs, mais également d’assurer un contrôle fiscal plus efficace des contribuables bénéficiaires de ces schémas frauduleux à travers la coordination des actions administratives et judiciaires. Le dispositif permettra ainsi, à partir d’une information ou d’un recoupement sur l’existence d’une offre de montage de fraude fiscale aggravée présentant un degré élevé de complexité, de mobiliser directement des moyens d’investigation judiciaire pour rassembler les éléments de preuve nécessaires, avoir éventuellement accès au fichier client et mettre en place corrélativement, à partir des informations recueillies auprès de l’autorité judiciaire, une stratégie de contrôle fiscal permettant d’appréhender dans les meilleures conditions l’ensemble du dispositif frauduleux.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF Projet de loi de finances 349 -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -15081,7 +14740,6 @@ Elle trouve sa place dans la loi de finances en application du 2° du I de l’a
 Cet article est compatible avec le droit européen en vigueur ou en cours d’élaboration. L’absence d’application de l’amende fiscale prévue à l’article 1740 A bis du code général des impôts en cas de poursuites sur le fondement de la nouvelle incrimination permet d’assurer le respect du principe « non bis in idem ».
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -15144,7 +14802,6 @@ Cette mesure n’a pas d’impact en matière environnementale.
 Cette mesure n’a pas d’impact sur la jeunesse.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF Projet de loi de finances 351 -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -15185,7 +14842,6 @@ La mise en place du dispositif ne nécessite pas de moyens particuliers.
 La mesure ne nécessite pas d’entrée en vigueur spécifique. Elle s’appliquera aux faits commis à compter de l’entrée en vigueur de la loi et pour une durée indéterminée.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Projet de loi de finances PLF -->
 
 ### ARTICLE 21 : PEINE COMPLÉMENTAIRE DE PRIVATION DES DROITS À RÉDUCTIONS ET CRÉDITS D'IMPÔT SUR LE REVENU ET D'IMPÔT SUR LA FORTUNE IMMOBILIÈRE
 
@@ -15218,7 +14874,6 @@ De même, selon l’article 16 de la loi n° 2018-898 du 23 octobre 2018 relativ
 Enfin, l’article 1750 du même code (dans sa version en vigueur depuis le 19 mai 2011) dispose que les personnes reconnues coupables de fraude fiscale encourent des peines complémentaires d’interdiction de gérer une entreprise ou une société industrielle ou commerciale ou d’exercer une profession libérale, commerciale ou industrielle, selon les modalités de l’article 131-27 du code pénal (l’interdiction peut être soit définitive, soit temporaire ; dans ce dernier cas, elle ne peut excéder une durée de cinq ans) ou de suspension du permis de conduire, pour une durée de trois ans au plus, ou de six ans au plus en cas de récidive.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF Projet de loi de finances 353 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -15259,7 +14914,6 @@ Plusieurs options ont été examinées s’agissant du champ d’application de 
 Option n° 1 : viser l’ensemble des contribuables, personnes physiques et morales susceptibles d’être condamnées pour fraude fiscale aggravée et, partant, l’ensemble des réductions et crédits d’impôt (RICI) susceptibles de s’appliquer aux particuliers comme aux professionnels.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Projet de loi de finances PLF -->
 
 Option n° 2 : restreindre le champ d’application de la mesure aux personnes physiques et, partant, uniquement aux RICI relevant de l’impôt sur revenu (IR) et de l’impôt sur la fortune immobilière (IFI).
 
@@ -15300,7 +14954,6 @@ En l’absence de plafonnement de la peine complémentaire, la sanction constitu
 En tout état de cause les RICI à l’IR et à l’IFI dont peuvent bénéficier les contribuables sont déjà plafonnés individuellement ou globalement (respectivement à 10 000 € voire 18 000 € pour les RICI à l’IR et 50 000 € pour les RI à l’IFI), permettant ainsi au juge de connaître le niveau de sanction financière encourue et d’apprécier, dans son principe, la proportionnalité de la sanction.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF Projet de loi de finances 355 -->
 
 La mise en œuvre en sera simplifiée pour les services fiscaux, auxquels il reviendra de surveiller la correcte application de la sanction au moment de l’établissement et de la liquidation de l’impôt dû par le contribuable au cours des années suivant la condamnation définitive pour fraude fiscale.
 
@@ -15359,7 +15012,6 @@ La sanction devra être mise en œuvre par le juge pénal dans le respect de la 
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Projet de loi de finances PLF -->
 
 ### 4. Incidence de la disposition envisagée
 
@@ -15414,7 +15066,6 @@ Sans objet.
 La mise en place de ce dispositif ne requiert aucune consultation obligatoire.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF Projet de loi de finances 357 -->
 
 ### 5.2. Consultations facultatives
 
@@ -15435,7 +15086,6 @@ Le dispositif proposé ne nécessite pas de moyens particuliers pour sa mise en 
 La mesure ne nécessite pas d’entrée en vigueur spécifique. Elle s’appliquera aux faits commis à compter de l’entrée en vigueur de la loi et pour une durée indéterminée. Elle est d’application pérenne.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Projet de loi de finances PLF -->
 
 ### ARTICLE 22 : RENFORCEMENT DU CONTRÔLE DES PRIX DE TRANSFERT DES ENTREPRISES MULTINATIONALES
 
@@ -15478,7 +15128,6 @@ II. – Le livre des procédures fiscales est ainsi modifié :
 III. – Le 1° du II s’applique aux exercices ouverts à compter du 1er janvier 2024.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF Projet de loi de finances 359 -->
 
 ## Évaluation préalable de l’article
 
@@ -15511,7 +15160,6 @@ Ces difficultés sont renforcées lorsque la cession s’inscrit dans un context
 Or, les délocalisations d’éléments incorporels peuvent entraîner d’importantes pertes de bénéfices potentiels pour les entreprises établies en France, qu’il s’agisse du siège des groupes français ou de filiales de groupes étrangers, conduisant à réduire les recettes fiscales de la France.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Projet de loi de finances PLF -->
 
 ### 1.2. Description des dispositifs juridiques en vigueur et date de leur dernière modification
 
@@ -15546,7 +15194,6 @@ Le contrôle des prix de transfert de ces entreprises par l’administration fis
 L’abaissement du seuil à 150 M€ vise à remédier à cette situation.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF Projet de loi de finances 361 -->
 
 Le montant de l’amende plancher prévue à l’article 1735 ter du CGI en cas de défaut de réponse ou de réponse partielle à la mise en demeure mentionnée au III de l’article L. 13 AA est fixé à 10 000 €. Or, certains contrôles ont permis de mettre en évidence qu’il existe des cas où l’entreprise vérifiée, membre d’un groupe important, mais ne réalisant elle-même que peu de transactions intragroupes, ne fournit pas ou fournit partiellement cette documentation en opérant un arbitrage financier entre le montant de l’amende plancher et les honoraires facturés par certains cabinets d’avocat pour la préparation de la documentation requise, dont le montant excède souvent le montant de l’amende plancher.
 
@@ -15579,7 +15226,6 @@ Le chapitre VI des « Principes applicables en matière de prix de transfert »,
 La mesure poursuit donc deux objectifs. D’une part, elle vise, comme le préconisent les principes de l’OCDE, à permettre à l’administration de rectifier, dans le cadre d’un contrôle, la valorisation d’un actif incorporel, en se fondant sur des informations postérieures à la cession qui remettent en cause les hypothèses retenues pour la détermination de la valeur de l’actif lors de son transfert entre membres d’un même groupe. Toutefois, cette rectification n’est pas applicable si au cours du débat contradictoire, le contribuable fournit des éléments justifiant que la différence entre les prévisions initiales et les résultats réels postérieurs résulte d’événements imprévisibles au jour de la cession.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Projet de loi de finances PLF -->
 
 D’autre part, pour donner pleine effectivité à ces principes et à l’instar d’autres pays européens, le délai de reprise dont bénéficie l’administration pour rehausser le résultat d’une entreprise serait étendu au-delà de la prescription de droit commun pour les transferts d’actifs incorporels et une nouvelle exception de garantie de non renouvellement d’une vérification de comptabilité serait créée sur ce sujet.
 
@@ -15612,7 +15258,6 @@ Le renforcement de l’amende plancher constituera par ailleurs une incitation a
 Enfin, la mesure d’opposabilité de la documentation présentée par l’entreprise permettra à l’administration de disposer d’une documentation de meilleure qualité, reflétant fidèlement les prix de transfert pratiqués par les entreprises, sans porter préjudice aux sociétés vérifiées qui pourront remettre en cause la présomption de transfert de bénéfice en apportant la preuve contraire dans le cadre de la procédure de rectification contradictoire. Cette mesure renforcera l’adhésion de l’entreprise à la loi fiscale, tout en diminuant le risque de contentieux en cas de rehaussements fondés sur la politique de prix de transfert qu’elle présente.
 
 <!-- p. 363 -->
-<!-- entete-page: PLF Projet de loi de finances 363 -->
 
 #### 2.2.2. S’agissant du contrôle des actifs incorporels difficiles à évaluer
 
@@ -15665,7 +15310,6 @@ En outre, le paragraphe 2° du I de l’article 34 de la loi organique n° 2001-
 Néant.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -15728,7 +15372,6 @@ La mesure n’a pas d’incidence sur l’environnement.
 La mesure n’a pas d’impact sur la jeunesse.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF Projet de loi de finances 365 -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -15771,7 +15414,6 @@ Sans objet
 Dispositif pérenne.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Projet de loi de finances PLF -->
 
 ### ARTICLE 23 : AMÉNAGEMENT DES MODALITÉS DE RÉALISATION DES CONTRÔLES FISCAUX
 
@@ -15816,7 +15458,6 @@ De même, s’agissant des organismes sans but lucratif, le contrôle prévu par
 À l’instar de ce qu’admet la jurisprudence du Conseil d’État en matière de vérification de comptabilité, lorsque les documents et pièces utiles au contrôle se situent chez un tiers (comptable, avocat ou mandataire de l’organisme contrôlé), le contrôle peut se dérouler dans les locaux de ce tiers si l’organisme contrôlé en fait expressément la demande.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF Projet de loi de finances 367 -->
 
 S’agissant de la procédure d’anonymisation des agents des finances publiques prévue à l’article L. 286 B du LPF.
 
@@ -15849,7 +15490,6 @@ D’autre part, en l’absence de mécanisme de délégation, l’article L. 286
 Or, dans le cadre de la lutte contre la fraude fiscale, qui est une priorité de l’action publique, les agents de la direction générale des finances publiques sont amenés à lutter contre les activités illicites ou à entrer en contact avec des contribuables potentiellement dangereux, car liés, par exemple, au grand banditisme ou au terrorisme.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Projet de loi de finances PLF -->
 
 Plus largement, certains contribuables peuvent adopter un comportement agressif, voire menaçant à l’encontre des agents chargés de ces missions, comme en ont témoigné les événements dramatiques survenus le 21 novembre 2022 dans le Pas-de-Calais.
 
@@ -15886,7 +15526,6 @@ Option n° 1  : introduction d’un mécanisme de délégation de signature au p
 Option n° 2  : introduction d’un mécanisme de délégation de signature au profit d’un cadre supérieur détenant un grade déterminé.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF Projet de loi de finances 369 -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -15927,7 +15566,6 @@ En outre, le paragraphe 2° du I de l’article 34 de la loi organique n° 2001-
 La mesure proposée modifie le I de l’article L. 13 du LPF, l’article L. 14 A du LPF et le troisième alinéa du I de l’article L. 286 B du LPF.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Projet de loi de finances PLF -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -15986,7 +15624,6 @@ La mesure n’a pas d’impact sur la stratégie d’ensemble relative aux perso
 La mesure n’a pas d’incidence sociale.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF Projet de loi de finances 371 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -16035,7 +15672,6 @@ Aucun autre moyen n’est nécessaire.
 La disposition proposée est d’application pérenne.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Projet de loi de finances PLF -->
 
 ### ARTICLE 24 : FIXATION POUR 2024 DE LA DOTATION GLOBALE DE FONCTIONNEMENT (DGF) ET DES VARIABLES D'AJUSTEMENT
 
@@ -16076,7 +15712,6 @@ Les recettes réelles de fonctionnement mentionnées au premier alinéa du prés
 Pour les communes et les établissements publics de coopération intercommunale, ces recettes sont également minorées du produit des mises à disposition de personnel facturées dans le cadre de mutualisations de services entre l’établissement public de coopération intercommunale à fiscalité propre et ses communes membres, tel que constaté dans les comptes de gestion afférents à l’année 2022. Pour les communes situées sur le territoire de la métropole du Grand Paris, ces recettes sont en outre minorées des recettes reversées au titre des contributions au fonds de compensation des charges territoriales, telles que constatées dans les comptes de gestion afférents à l’année 2022. Pour la métropole de Lyon, ces recettes sont affectées d’un coefficient de 44,55 % ou de 55,45 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences intercommunales ou départementales. Pour la Guyane, ces recettes sont affectées d’un coefficient de 79,82 % ou de 20,18 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences départementales ou régionales. Pour la Martinique, ces recettes sont affectées d’un coefficient de 81,58 % ou de 18,42 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences départementales ou régionales. Pour la collectivité de Corse, ces recettes sont affectées d’un coefficient de 43,44 % ou de 56,56 % selon que la minoration porte sur une dotation versée, respectivement, au titre de ses compétences départementales ou régionales.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF Projet de loi de finances 373 -->
 
 ## Évaluation préalable de l’article
 
@@ -16107,7 +15742,6 @@ L’article 43 de la loi n° 2021-1900 de finances pour 2022 a fixé trois crit�
 - Présenter un reste à charge (RAC) au titre du RSA par habitant supérieur à 1,2 fois le reste à charge national moyen par habitant ;
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Projet de loi de finances PLF -->
 
 - Présenter une proportion de bénéficiaires de l’allocation dans la population supérieure à 1,2 fois à la moyenne nationale ;
 
@@ -16134,7 +15768,6 @@ Les compensations d’exonérations, composantes des variables d’ajustement, s
 Ainsi, l’exonération sort le contribuable du rôle ou de son obligation d’autoliquidation. À la différence des dégrèvements, elle exonère son bénéficiaire de l’impôt concerné et par conséquent rend inutile le calcul de ce dernier. Les exonérations peuvent être décidées soit par l’État, soit par les collectivités territoriales.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF Projet de loi de finances 375 -->
 
 Lorsque les exonérations sont compensées, la compensation s’effectue au moyen de prélèvements sur recettes évalués en loi de finances de l’année. Une partie des compensations d’exonérations est minorée par application d’un coefficient afin de respecter l’évolution des concours financiers de l’État aux collectivités locales souhaitée par le Gouvernement. Cette minoration s’est appliquée depuis 2012 sur le périmètre issu de la réforme de la fiscalité directe locale (intégrant notamment les allocations compensatrices de cotisation sur la valeur ajoutée des entreprises (CVAE), dans le sillage de l’existant en matière de taxe professionnelle jusqu’en 2010).
 
@@ -16173,7 +15806,6 @@ En 2024, le montant de la DGF tient compte des mouvements suivants :
 La minoration des variables d’ajustement permet, quant à elle, de neutraliser en partie les évolutions à la hausse de certains des concours financiers de l’État au bénéfice des collectivités territoriales en 2024 par rapport aux crédits fixés sur ce périmètre par la loi de finances pour 2023.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Projet de loi de finances PLF -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -16228,7 +15860,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLF Projet de loi de finances 377 -->
 
 <!-- tableau id=p377-t132 pages=377 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -16287,7 +15918,6 @@ La minoration des variables d’ajustement et le plafonnement du prélèvement s
 L’impact pour l’État est donc un coût supplémentaire de 146,7 M€ en 2024.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Projet de loi de finances PLF -->
 
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -16324,7 +15954,6 @@ Le dispositif proposé ne requiert pas de moyens particuliers pour sa mise en œ
 La présente mesure fera l’objet d’un suivi dans le cadre de l’annexe au projet de loi de finances relative aux transferts financiers de l’État aux collectivités territoriales.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF Projet de loi de finances 379 -->
 
 ### ARTICLE 25 : CRÉATION D’UN PRÉLÈVEMENT SUR LES RECETTES DE L’ÉTAT POUR COMPENSER LES PERTES DE RECETTES RÉSULTANT DE LA RÉFORME 2023 DE LA TAXE SUR LES LOGEMENTS VACANTS
 
@@ -16355,7 +15984,6 @@ La liste des communes concernées est fixée par le décret n° 2013-392 du 10 m
 En outre, les communes où est applicable la TLV peuvent majorer d’un pourcentage compris entre 5 % et 60 % la part leur revenant de la cotisation de taxe d’habitation sur les résidences secondaires et autres locaux meublés non affectés à l’habitation principale due au titre des logements meublés (THRS), conformément à l’article 1407 ter du CGI.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Projet de loi de finances PLF -->
 
 L’article 73 de la loi n° 2022 1726 du 30 décembre 2022 de finances pour 2023 a étendu le champ d’application de la TLV aux communes qui, sans appartenir à une zone d’agglomération continue de plus de 50 000 habitants, sont confrontées à une attrition des logements disponibles pour l’habitation principale. Pour ces dernières, la loi prévoit que la tension immobilière est notamment appréciée à partir des prix élevés à l’achat de logements anciens, de prix élevés à la location ou de la proportion élevée de résidences secondaires par rapport à l’ensemble du parc de logements.
 
@@ -16386,7 +16014,6 @@ L’intégration de nouvelles communes et EPCI dans le zonage est susceptible d�
 Conformément à la décision prise par le Gouvernement, les communes et EPCI subissant une perte de THLV du fait de leur entrée dans le nouveau zonage seront intégralement compensés par l’État (en métropole comme en outre-mer), ce qui permettra d’assurer la neutralité budgétaire de la réforme pour les communes et EPCI concernés. Plus largement, pour toutes les autres communes et EPCI, la compensation intégrale du produit de THLV permettra de ne pas influer sur leur choix d’instituer ou non la majoration de THRS.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF Projet de loi de finances 381 -->
 
 Cartographie du zonage en vigueur
 
@@ -16401,7 +16028,6 @@ Cartographie de nouveau zonage
 - Option 2 : Une dotation budgétaire.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Projet de loi de finances PLF -->
 
 ### 2.2. Description des avantages/inconvénients des différentes options
 
@@ -16450,7 +16076,6 @@ Sans objet.
 Le dispositif sera également applicable dans les communes des collectivités régies par l’article 73 de la Constitution (départements et régions d’outre-mer) répondant aux critères prévus. La liste exhaustive des communes concernées sera précisée en annexe du décret n° 2023-822 du 25 août 2023 modifiant le décret n° 2013-392 du 10 mai 2013 relatif au champ d’application de la taxe annuelle sur les logements vacants instituée par l’article 232 du code général des impôts.
 
 <!-- p. 383 -->
-<!-- entete-page: PLF Projet de loi de finances 383 -->
 
 <!-- tableau id=p383-t132 pages=383 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -16505,7 +16130,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Projet de loi de finances PLF -->
 
 #### 4.1.7. Incidences sur la jeunesse
 
@@ -16561,7 +16185,6 @@ Lors de sa séance du 13 juin 2023, le Comité des finances locales a émis un a
 Sans objet.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF Projet de loi de finances 385 -->
 
 ### 6. Mise en œuvre de la disposition
 
@@ -16584,7 +16207,6 @@ Sans objet.
 - et, d’autre part, il impose le monopole des lois de finances pour l’évaluation du montant des PSR ainsi que pour leur création, la loi de finances devant alors préciser l’objet du prélèvement ainsi que les collectivités territoriales qui en sont bénéficiaires.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Projet de loi de finances PLF -->
 
 ### ARTICLE 26 : RÉTROCESSION DU PRODUIT DES AMENDES « ZONES À FAIBLES ÉMISSIONS » AUX COLLECTIVITÉS TERRITORIALES
 
@@ -16623,7 +16245,6 @@ La loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités pose le
 Sans modification des plafonds et cibles d’affectation du CAS, à droit constant, ces recettes seraient redistribuées selon les règles d’affectation actuelles de l’article 49 de la loi n° 2005-1719 du 30 décembre 2005 de finances pour
 
 <!-- p. 387 -->
-<!-- entete-page: PLF Projet de loi de finances 387 -->
 
 2006, et notamment celles du CAS. En particulier, la mise en œuvre de ce contrôle automatisé des ZFE-m, prévue pour 2025, augmenterait le montant total des amendes émises par la voie de systèmes automatiques de contrôle et sanction, mais reviendrait in fine à l’Agence de financement des infrastructures de transport de France (AFIT).
 
@@ -16662,7 +16283,6 @@ La répartition des amendes étant prévue par l’article 49 de la loi de finan
 - D’autre part, d’affecter directement ces recettes aux collectivités territoriales.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Projet de loi de finances PLF -->
 
 La rétrocession peut être mise en œuvre soit par affectation directe, soit par modification du CAS.
 
@@ -16697,7 +16317,6 @@ S’agissant plus particulièrement de l’inscription de cette mesure dès le p
 Sans objet.
 
 <!-- p. 389 -->
-<!-- entete-page: PLF Projet de loi de finances 389 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -16752,7 +16371,6 @@ Les personnes en situation de handicap bénéficiaires d’une carte mobilité i
 Dans le cas où les recettes excéderaient les coûts de fonctionnement du contrôle automatisé, le produit contribuera au financement des mesures d’accompagnement mises en place par les collectivités territoriales, notamment pour les ménages aux plus faibles revenus et pour lesquels les conditions de mobilité sont l’un des facteurs importants pour l’accès au marché du travail.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Projet de loi de finances PLF -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -16807,7 +16425,6 @@ L’estimation du volume d’avis de contravention émis est très incertaine co
 En tout état de cause, l’article L. 2213-4-2 du code général des collectivités territoriales (CGCT) plafonne le nombre d’équipements de contrôle qui peuvent être activés en fonction de la longueur de voirie concernée par les restrictions, ainsi que la proportion de véhicules pouvant faire l’objet de contrôles automatisés.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF Projet de loi de finances 391 -->
 
 De plus, comme la finalité du contrôle automatisé est le respect des règles de la ZFE-m afin de garantir l’efficacité des mesures pour l’amélioration de la qualité de l’air, les recettes seront d’autant plus faibles que l’objectif sera atteint.
 
@@ -16846,7 +16463,6 @@ La mise en œuvre annuelle de la rétrocession permettra d’évaluer la disposi
 Le projet de décret d’application prévoit par ailleurs que chaque commune et établissement public de coopération intercommunale bénéficiant de la rétrocession publie annuellement un bilan faisant état des sommes perçues et des dépenses réalisées.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Projet de loi de finances PLF -->
 
 ### ARTICLE 28 : DISPOSITIONS RELATIVES À L'AFFECTATION DE RESSOURCES À DES TIERS
 
@@ -16994,7 +16610,6 @@ I.- Le produit des impositions de toutes natures mentionnées à la colonne A et
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF Projet de loi de finances 405 -->
 
 II.- Au titre de l’année 2024, le produit des ressources instituées par les dispositions mentionnées à la colonne A affecté aux bénéficiaires mentionnés à la colonne B est plafonné conformément aux montants inscrits à la colonne C du tableau ci-après :
 
@@ -17076,7 +16691,6 @@ II.- Au titre de l’année 2024, le produit des ressources instituées par les 
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Projet de loi de finances PLF -->
 
 III. – L’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est ainsi modifié :
 
@@ -17101,7 +16715,6 @@ D. – Le III bis est ainsi modifié :
 4° La colonne B du tableau du 1 est ainsi modifiée :
 
 <!-- p. 409 -->
-<!-- entete-page: PLF Projet de loi de finances 409 -->
 
 a) À la deuxième ligne, le taux : « 13,59 % » est remplacé par le taux : « 14,5 % » ;
 
@@ -17162,7 +16775,6 @@ V. – Le code des transports est ainsi modifié :
 2° Au deuxième alinéa de l’article L. 6360-2, les mots : « prévu au I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 » sont remplacés par le mot : « annuel ».
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Projet de loi de finances PLF -->
 
 VI. – Au quatrième alinéa de l’article 706-163 du code de procédure pénale, les mots : « conformément au I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 » sont remplacés par le mot : « annuellement ».
 
@@ -17211,7 +16823,6 @@ XVII. – L’article 3 de la loi n° 48-977 du 16 juin 1948 relative à la taxe
 2° Au septième alinéa, les mots : « prévu au I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 précitée » sont remplacés par les mots : « du plafond général mentionné ci dessus » ;
 
 <!-- p. 411 -->
-<!-- entete-page: PLF Projet de loi de finances 411 -->
 
 3° Au dernier alinéa, les mots : « du même article 46 » sont remplacés par les mots : « de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 ».
 
@@ -17268,7 +16879,6 @@ a) L’année : « 2020 » est remplacée par l’année : « 2024 » ;
 b) Les mots : « 362,6 millions d’euros et 389,6 millions d’euros » sont remplacés par les mots : « 397,6 millions d’euros et 424,6 millions d’euros » ;
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Projet de loi de finances PLF -->
 
 2° Au premier alinéa de l’article 137, l’année : « 2022 » est remplacée par l’année : « 2024 » et le montant : « 69,7 » est remplacé par le montant : « 74,7 ».
 
@@ -17327,7 +16937,6 @@ A. – L’article L. 300-2 est ainsi modifié :
 B. – L’article L. 452-1 est complété d’un dernier alinéa ainsi rédigé :
 
 <!-- p. 413 -->
-<!-- entete-page: PLF Projet de loi de finances 413 -->
 
 « Elle concourt au financement du fonds mentionné à l’article L. 300-2. »
 
@@ -17356,7 +16965,6 @@ D’autre part, la loi organique n° 2021-1836 du 28 décembre 2021 relative à 
 - La taxe pour frais de chambre de métiers (TFCM) est une taxe additionnelle à la cotisation foncière des entreprises (TA-CFE) définie à l’article 1601 du code général des impôts et qui finance en partie le réseau des chambres de métiers et de l’artisanat (pour moins d’un quart de leurs ressources). Cette taxe repose sur (i) un droit fixe, égal à 144 € par assujetti en 2023, proportionnel (0,3275 %) au plafond annuel de la sécurité sociale (43 992 € en 2023) et (ii) un droit additionnel à la cotisation foncière des entreprises (CFE) entre 60 % et 90 % du produit du droit fixe destiné à CMA France. CMA France a voté le taux maximum de 90 % depuis 2021, équivalent à environ 130 € par assujetti. La TFCM est plafonnée depuis 2012, en application de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012. La loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 a fixé ce plafond à 196 M€ en 2023 en baisse de 7 M€ par rapport à 2022.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Projet de loi de finances PLF -->
 
 - La Société du Grand Paris (SGP), établissement public de l’État à caractère industriel et commercial, a été créée par l’article 7 de la loi n° 2010-597 du 3 juin 2010 relative au Grand Paris, qui lui confère pour mission principale de concevoir et d’élaborer le schéma d’ensemble et les projets d’infrastructures composant le réseau de transport public du Grand Paris et d’en assurer la réalisation. Cet établissement public est financé par taxes affectées, notamment la taxe sur les locaux à usages de bureaux en Île-de-France, la taxe annuelle sur les surfaces de stationnement en Île-de-France, l’imposition forfaitaire sur le matériel roulant circulant sur le réseau de transport ferroviaire géré par la RATP, ou encore la taxe additionnelle à la taxe de séjour.
 
@@ -17373,7 +16981,6 @@ D’autre part, la loi organique n° 2021-1836 du 28 décembre 2021 relative à 
 La réforme de la taxe d’habitation a conduit à une diminution de l’assiette de ces taxes, pour laquelle il a été fait le choix de compenser les établissements par dotation budgétaire sur le programme 135 depuis la loi de finances pour 2021 afin de ne pas reporter la charge fiscale sur les autres assujettis : le H du V de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 dispose qu’ « à compter de 2021, une dotation de l’État est versée aux établissements publics fonciers mentionnés aux articles 1607 bis, 1607 ter, 1609 B, 1609 C, 1609 D et 1609 G du code général des impôts. Le montant de cette dotation est égal au produit versé à ces établissements publics fonciers en 2020 au titre du produit des taxes spéciales d’équipement réparti, en 2020, entre les personnes assujetties à la taxe d’habitation sur les résidences principales. »
 
 <!-- p. 415 -->
-<!-- entete-page: PLF Projet de loi de finances 415 -->
 
 - Pour tenir compte de l’intégration de la direction de programme interministériel France identité numérique (DP FIN) à l’ANTS, au titre de l’année 2023, un transfert en gestion a été réalisé du programme 216 vers l’ANTS pour opérer le transfert d’effectifs. Ce transfert s’accompagne de la masse salariale associée qui ne peut être fléchée directement vers un opérateur dans la procédure de transfert en PLF et qui est donc actuellement positionnée sur le programme 354, programme porteur de l’ANTS.
 
@@ -17396,7 +17003,6 @@ La réforme de la taxe d’habitation a conduit à une diminution de l’assiett
 #### S’agissant des dispositions liées à la mise en conformité des taxes affectées non conformes aux nouvelles dispositions de l’article 2 de la LOLF
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Projet de loi de finances PLF -->
 
 La loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a renforcé les règles organiques applicables aux affectations de taxe de la LOLF. L’article 2 de la LOLF modifiée introduit de nouveaux critères : le tiers affectataire doit désormais être doté de la personnalité morale et il doit exister un lien entre sa mission de service public et l’imposition qui lui est affectée. Il confère également aux lois de finances un monopole sur les affectations de taxes.
 
@@ -17433,7 +17039,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation
 - La dernière modification des plafonds de taxes affectées aux établissements publics fonciers (EPF) a été opérée par l’article 116 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023. Les taxes spéciales d’équipement concernées sont prévues à l’article 1607 ter du code général des impôts.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF Projet de loi de finances 417 -->
 
 - La dernière modification pour l’ANTS du tableau du I de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012 est intervenue en décembre 2022 lors du vote de la LFI 2023 pour les mêmes raisons que celles évoquées aujourd’hui : appliquer la trajectoire budgétaire prévue par la loi d’orientation et de programmation du ministère de l’Intérieur (LOPMI) et prendre acte des transferts interministériels à destination de l’ANTS pour l’intégration de la DP FIN.
 
@@ -17458,7 +17063,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation
 - La contribution prévue à l’article L. 612-20 du CMF est recouvrée par la Banque de France auprès de laquelle l’ACPR est adossée qui affecte les produits recouvrés à l’ACPR. L’article L. 612-18 du CMF n’a été modifié depuis sa création en 2010 qu’en 2013 pour l’actualisation de la dénomination de l’autorité. Le II de l’article L. 612-20 relatif aux dispositions applicables en matière d’assiette de la contribution a été modifié par la LFI 2022.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Projet de loi de finances PLF -->
 
 - S’agissant de la taxe affectée au FNAVDL : l’article L. 300-2 du code de la construction et de l’habitation (CCH) encadre le fonctionnement du FNAVDL. Il a été modifié pour la dernière fois par l’article 224 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020.
 
@@ -17489,7 +17093,6 @@ La loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation
 - L’intégration de 7 ETPT à l’ANTS se traduit par une évolution de la masse salariale de l’opérateur. Dans le cadre du PLF 2024, afin que le financement de cette masse salariale soit pérennisé, il convient de le traduire par un relèvement du plafond des taxes affectées au bénéfice de l’ANTS. D’autre part, il convient de relever le plafond des taxes affectées à l’ANTS à hauteur de ce qui est prévu par la loi n° 2023-22 du 24 janvier 2023 d’orientation et de programmation du ministère de l’intérieur (LOPMI) en 2024.
 
 <!-- p. 419 -->
-<!-- entete-page: PLF Projet de loi de finances 419 -->
 
 - S’agissant des droits et contributions affectés à l’AMF : le relèvement du plafond de ressources affectées de 114,5 M€ en LFI 2023 à 121 M€ doit permettre la soutenabilité du budget prévisionnel présenté par l’AMF en prenant en compte une programmation fine des investissements informatiques nécessaires à l’exercice de ses missions et ses orientations en matière de finance durable et digitale. Ce budget doit aussi permettre à l’Autorité de s’impliquer pleinement dans les travaux européens (avec une augmentation des contributions à verser à l’Autorité européenne des marchés financiers – ESMA) et de superviser et accompagner les acteurs qui choisissent de s’implanter ou de renforcer leurs activités en France à la suite de la sortie du Royaume-Uni de l’Union européenne.
 
@@ -17512,7 +17115,6 @@ La réaffectation de cette contribution à l’entité d’adossement de l’ACP
 - Contrairement à l’attribution versée aux départements pour le financement des SDIS, également prévue à l’article 53 de la LFI pour 2005, le montant de la part revenant au BMPM est figée et n’évolue pas avec le produit de la TSCA, relativement dynamique. Ainsi, les produits de la TSCA SDIS versés aux départements ont augmenté de plus de 40 % entre 2007 et 2022. Pour accompagner la ville de Marseille dans le financement de son service d’incendie et de secours, exposé à une sollicitation opérationnelle très importante, il a donc été décidé d’augmenter la part de la contribution versée par l’État.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Projet de loi de finances PLF -->
 
 #### S’agissant des dispositions liées à la mise en conformité des taxes affectées non conformes aux nouvelles dispositions de l’article 2 de la LOLF
 
@@ -17541,7 +17143,6 @@ La réaffectation de cette contribution à l’entité d’adossement de l’ACP
 - Le relèvement du plafond de la redevance hydraulique affectée à VNF (+9 M€) a pour objectif de permettre à l’opérateur de bénéficier du rendement escompté de la redevance, dans un contexte d’évolution dynamique en raison de mécanisme d’indexation et de révision des tarifs au regard des besoins de l’établissement.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF Projet de loi de finances 421 -->
 
 - L’objectif poursuivi est de permettre aux établissements publics fonciers de faire face aux besoins nouveaux suivants :
 
@@ -17578,7 +17179,6 @@ La réaffectation de cette contribution à l’entité d’adossement de l’ACP
 - La suppression de l’affectation de la taxe que perçoit aujourd’hui le FNAVDL permet une mise en conformité avec les nouvelles dispositions de l’article 2 de la LOLF et rend nécessaire de compenser la perte de la contribution d’Action Logement par celle des OLS.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Projet de loi de finances PLF -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -17625,7 +17225,6 @@ En outre, afin de mieux réguler le niveau et la dynamique des ressources publiq
 - S’agissant de l’imposition de toute nature actuellement affectée au FNAVDL :
 
 <!-- p. 423 -->
-<!-- entete-page: PLF Projet de loi de finances 423 -->
 
 - Option 1 : supprimer la participation de la CGLLS aux ressources du FNAVDL ;
 
@@ -17674,7 +17273,6 @@ La solution consistant à mettre en place un dispositif de plafonnement présent
 - Concernant l’ACPR, la suppression de l’affectation dérogatoire de la contribution en la maintenant au profit du budget général n’apparaîtrait pas pertinente au regard du fondement de cette contribution, à savoir la réalisation de contrôles dans le cadre de l’article L. 612-1 du CMF, alors que la réalisation de ces contrôles n’incombe pas à l’État.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Projet de loi de finances PLF -->
 
 L’option du maintien de cette ressource en régularisant son affectation dérogatoire en vue de mise en conformité avec la LOLF modifiée couplé au dispositif de plafonnement de cette ressource affectée présente l’avantage de conserver le principe d’auto-financement des secteurs des banques et des assurances pour le contrôle de certaines de leurs obligations financières tout en permettant annuellement à la représentation nationale et à l’État de piloter le niveau de la ressource affectée pour l’exercice de ces missions.
 
@@ -17719,7 +17317,6 @@ C’est pourquoi, afin d’améliorer la présentation de la liste et du produit
 - S’agissant de la taxe dite sur les éoliennes en mer : la suppression de la fraction affectée au comités départementaux et interdépartementaux est nécessaire afin de se conformer aux nouvelles dispositions de l’article 2 de la LOLF. Toutefois, cela a pour conséquence de priver ces comités d’une possibilité de financer des projets relevant de leur territoire alors même que l’affectation d’une fraction de la taxe éolienne à ces comités des pêches dans le ressort desquels les éoliennes sont implantées pouvait se justifier par les sujétions sur les activités de pêche résultant de ces installations. Il est proposé d’inscrire à l’article 1519 C du CGI la participation des comités départementaux et interdépartementaux à la gouvernance des fonds nouvellement affectés aux comités régionaux, sous la forme d’un avis simple au moment de la sélection des projets. Cette disposition permettra ainsi la mise en œuvre effective de l’utilisation des ressources nouvelles issues de la réaffectation de la taxe sur les éoliennes en mer vers les comités régionaux.
 
 <!-- p. 425 -->
-<!-- entete-page: PLF Projet de loi de finances 425 -->
 
 - S’agissant de l’affectation de taxe à la Banque de France, l’option du maintien de la contribution avec mise en conformité avec la LOLF de son affectation dérogatoire et le maintien du plafonnement de son affectation est retenue pour maintenir le principe de l’auto-financement du secteur bancaire et du secteur de l’assurance dans une partie des opérations de contrôle auxquels ils sont soumis.
 
@@ -17770,7 +17367,6 @@ Modification de l’article 46 de la loi n° 2011-1977 du 28 décembre 2011 de f
 - Modification des articles L. 300-2 et L. 452-1 du CCH.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Projet de loi de finances PLF -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -17814,7 +17410,6 @@ Les plafonds des taxes affectées prévus par le présent article, dès lors qu�
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF Projet de loi de finances 427 -->
 
 - S’agissant des agences de l’eau :
 
@@ -17863,7 +17458,6 @@ Dans le cadre de la mise en conformité des taxes affectées aux nouvelles dispo
 Sans objet.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Projet de loi de finances PLF -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -17896,7 +17490,6 @@ Des instructions pourront s’avérer nécessaires pour la régulation des affec
 L’annexe « Voies et moyens » au PLF 2024 développe les données relatives à la prévision d’encaissement des ressources affectées soumises à plafonnement conformément au IV de l’article 46 de la LFI pour 2012.
 
 <!-- p. 429 -->
-<!-- entete-page: PLF Projet de loi de finances 429 -->
 
 ### ARTICLE 29 : STABILITÉ DES CONTRIBUTIONS DES BAILLEURS SOCIAUX AU FINANCEMENT DES AIDES À LA PIERRE
 
@@ -17927,7 +17520,6 @@ Les ressources du FNAP sont notamment constituées par une fraction des cotisati
 1° Le dispositif de modulation est prévu à l’article L. 452-4 du code de la construction et de l’habitation. Il a été créé par l’article 126 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018. Par dérogation, l’article 223 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020, pour les années 2020 à 2022, et l’article 118 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, pour l’année 2023, ont modifié les paramètres de modulation afin que la somme totale des majorations prévues soit inférieure de 300 millions d’euros à celle des réductions.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Projet de loi de finances PLF -->
 
 2° Le niveau de la contribution des bailleurs sociaux au FNAP est fixé par l’article L. 435-1 du code de la construction et de l’habitation. De manière analogue et par dérogation pour les années 2020 à 2022, l’article 223 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 a ramené ce montant annuel de 375 à 75 millions d’euros (idem pour l’année 2023 avec l’article 118 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023).
 
@@ -17968,7 +17560,6 @@ La suppression du contreseing du ministre de l’économie et des finances sur l
 - l’option 1 remet en cause l’équilibre financier du secteur du logement social en cours de discussion dans le cadre du pacte de confiance avec le secteur, en contradiction avec la reconduction de la réduction de loyer de solidarité et les objectifs ambitieux du Gouvernement en matière de production neuve et de rénovation du parc existant ;
 
 <!-- p. 431 -->
-<!-- entete-page: PLF Projet de loi de finances 431 -->
 
 - l’option 2 permet de conforter l’équilibre financier du secteur en trouvant d’autres moyens pour assurer le financement des aides à la pierre.
 
@@ -18013,7 +17604,6 @@ Les remboursements de cotisations CGLLS font partie des aides d’État au logem
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Projet de loi de finances PLF -->
 
 <!-- tableau id=p432-t132 pages=432 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -18068,7 +17658,6 @@ L’impact sur les conditions de logement des jeunes est positif dans la mesure 
 Sans objet.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF Projet de loi de finances 433 -->
 
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -18103,7 +17692,6 @@ Modification du formulaire Cerfa N° 15268*06 et de la plateforme de télédécl
 La disposition sera suivie par la CGLLS en termes de produit, et par l’État en termes d’effets sur l’activité de production et de réhabilitation des bailleurs sociaux.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Projet de loi de finances PLF -->
 
 ### ARTICLE 31 : FIXATION POUR 2024 DE LA FRACTION DU PRODUIT DE LA TAXE SUR LA VALEUR AJOUTÉE TRANSFÉRÉE AU COMPTE DE CONCOURS FINANCIERS "AVANCES À L'AUDIOVISUEL PUBLIC" ET AMÉNAGEMENT DE SES MODALITÉS DE VERSEMENT
 
@@ -18142,7 +17730,6 @@ Par ailleurs, la LFR 1 pour 2022 a modifié le VI de l’article 46 de la loi n�
 - à titre transitoire, pour 2022, il est prévu que les recettes du CCF seront alimentées d’une part, à titre principal, par une fraction du produit de la TVA prévue aux articles 256 et suivants du CGI et, d’autre part, à titre accessoire, par des remboursements d’avances correspondant au produit résiduel de la contribution à l’audiovisuel public à la suite de sa suppression (3 du VI de l’article 46 de la loi de finances pour 2006 susmentionnée) ;
 
 <!-- p. 435 -->
-<!-- entete-page: PLF Projet de loi de finances 435 -->
 
 - à partir de 2023, les recettes du CCF sont uniquement alimentées par une fraction du produit de la TVA, jusqu’au 31 décembre 2024 (2° du 1 du VI de l’article 46 de la loi de finances pour 2006 susmentionnée).
 
@@ -18179,7 +17766,6 @@ L’option 2 résout cette difficulté en autorisant de procéder à de premiers
 L’option 2 a été retenue pour permettre davantage de souplesse dans la modulation des versements opérés, sans préjudice de l’information du Parlement.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Projet de loi de finances PLF -->
 
 ### 3. Dispositif juridique
 
@@ -18234,7 +17820,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 Sans objet.
 
 <!-- p. 437 -->
-<!-- entete-page: PLF Projet de loi de finances 437 -->
 
 #### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -18267,7 +17852,6 @@ Un nouveau programme 848 « Programme de transformation » est créé au sein du
 Les mesures retenues devront faire l’objet de définition d’objectifs, d’indicateurs et de jalons infra-annuels précis dans le cadre des COM de chaque société pour chaque projet, permettant d’en mesurer la mise en œuvre. En complément, un comité interministériel de contrôle et de suivi sera réuni périodiquement pour s’assurer de la mise en œuvre de ces engagements.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Projet de loi de finances PLF -->
 
 Cette dotation viendra en soutien des coopérations en matière de proximité, et notamment des rapprochements entre les réseaux France Bleu et France 3, mais également du renforcement de l’offre d’information du secteur audiovisuel public, et de la stratégie de développement numérique des entreprises qui le composent.
 
@@ -18312,7 +17896,6 @@ Sans objet.
 La disposition a une incidence de -209,4 M€ sur le solde budgétaire de l’État par rapport à 2023.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF Projet de loi de finances 439 -->
 
 <!-- tableau id=p439-t129 pages=439 -->
 - **Titre** : En millions d’euros.
@@ -18368,7 +17951,6 @@ Aucune consultation facultative n’a été menée.
 Sans objet.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Projet de loi de finances PLF -->
 
 ### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -18383,7 +17965,6 @@ La mise en œuvre de cette disposition sera retracée dans :
 - les projets et rapports annuels de performances de la mission « Avances à l’audiovisuel public », annexés au projet de loi de finances et au projet de loi relative aux résultats de la gestion et portant approbation des comptes de l’année.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF Projet de loi de finances 441 -->
 
 ### ARTICLE 32 : RELATIONS FINANCIÈRES ENTRE L'ÉTAT ET LA SÉCURITÉ SOCIALE
 
@@ -18422,7 +18003,6 @@ Les mouvements entre l’État et la sécurité sociale emportent des conséquen
 Par ailleurs, eu égard aux excédents de l’Unédic, 2,5 Md€ sont restitués au budget de l’État via la fraction de TVA et assureront le financement de France Compétences. Le modèle en vigueur est particulièrement protecteur pour le régime d’assurance chômage alors que le contexte financier a beaucoup évolué depuis 2019. L’État, au travers de l’ACOSS compense intégralement l’Unédic des pertes issues de la réduction générale des contributions patronales. Encore déficitaire en 2019 (-1,9 Md€), l’Unédic est aujourd’hui revenue à des excédents structurels et croissants
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Projet de loi de finances PLF -->
 
 (4,3 Md€ en 2022). Cette amélioration tient, d’une part, à l’amélioration du marché de l’emploi, avec notamment 1,7 million de créations nettes d’emplois depuis six ans, qui ont mécaniquement rehaussé le rendement des cotisations patronales et de la contribution sociale généralisée (CSG) affectée à l’Unédic et, d’autre part, aux réformes du régime mises en place par le Gouvernement ces dernières années qui ont permis des gains considérables pour le régime d’assurance chômage. La restitution de 2,5 Md€ au budget de l’État via la fraction de TVA permet de financer les dispositifs de développement des compétences.
 
@@ -18463,7 +18043,6 @@ L’article L. 131-8 du code de la sécurité sociale, qui dispose de la répart
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF Projet de loi de finances 443 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -18526,7 +18105,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Projet de loi de finances PLF -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -18578,7 +18156,6 @@ Arrêté conjoint du ministre chargé de la sécurité sociale et du ministre ch
 Les systèmes d’information gérant les flux entre l’État et la sécurité sociale devront être mis à jour.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF Projet de loi de finances 445 -->
 
 La convention relative aux impôts, taxes et contributions affectées à la sécurité sociale conclue entre l’État et l’ACOSS devra faire l’objet d’une révision.
 
@@ -18587,7 +18164,6 @@ La convention relative aux impôts, taxes et contributions affectées à la séc
 La mise en œuvre des présentes dispositions sera retracée dans les documents budgétaires, notamment le « Bilan des relations financières entre l’État et la protection sociale » et l’annexe 3 au PLFSS (« Équilibre des finances sociales : recettes, dépenses, soldes et relations financières avec les autres administrations publiques des régimes de base de sécurité sociale »).
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Projet de loi de finances PLF -->
 
 ### ARTICLE 45 : GARANTIE DE L’ÉTAT À LA BANQUE DE FRANCE SUR UN PRÊT AU FONDS MONÉTAIRE INTERNATIONAL
 
@@ -18614,7 +18190,6 @@ Le 5° du II de l’article 34 de la loi organique n° 2001-692 du 1er août 200
 Les prêts au FRPC de 2010, 2018, 2020 et 2023 sont respectivement couverts par la garantie de l’État par l’article 105 de la loi n° 2009-1674 du 30 décembre 2009 de finances rectificative pour 2009, l’article 144 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, l’article 31 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 et l’article 155 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF Projet de loi de finances 447 -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -18651,7 +18226,6 @@ L’octroi des garanties par l’État et la fixation de leur régime relève du
 L’article proposé ne nécessite pas de modifier ou d’abroger des dispositions en vigueur.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Projet de loi de finances PLF -->
 
 ### 3.3. Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -18694,7 +18268,6 @@ La présente disposition n’a pas d’impact direct en matière d’environneme
 La présente disposition n’a pas d’impact spécifique sur la jeunesse.
 
 <!-- p. 449 -->
-<!-- entete-page: PLF Projet de loi de finances 449 -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -18737,7 +18310,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le présent dispositif ne dispose pas de modalités de suivi, mais il est régulièrement procédé à l’évaluation des contributions françaises au sein des organisations internationales par l’intermédiaire des administrateurs de la France qui siègent au sein de leur conseil d’administration.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Projet de loi de finances PLF -->
 
 ### ARTICLE 46 : OCTROI DE LA GARANTIE DE L’ÉTAT AU FONDS FIDUCIAIRE « UE POUR L’UKRAINE » DE LA BANQUE EUROPÉENNE D’INVESTISSEMENT (BEI) AU TITRE DU SOUTIEN À L’ÉCONOMIE UKRAINIENNE
 
@@ -18766,7 +18338,6 @@ Les garanties apportées aux banques multilatérales de développement constitue
 Néanmoins, cette action rencontre des limites en raison du niveau de risque élevé lié au financement de projets dans un pays en situation de guerre. Le modèle financier des banques multilatérales de développement n’est pas prévu pour faire face et absorber un tel niveau de risque à court terme., Ainsi, le déploiement de leurs activités va continuer de nécessiter un soutien de leurs actionnaires sous la forme de garanties.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF Projet de loi de finances 451 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -18807,7 +18378,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure est de portée immédiate et entrera en vigueur dès que sera signée les accords de garantie entre, d’une part, chacun des banques multilatérales de développement et, d’autre part, la République française.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Projet de loi de finances PLF -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -18866,7 +18436,6 @@ Sans objet.
 Cette mesure ne requiert aucune consultation obligatoire.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF Projet de loi de finances 453 -->
 
 ### 5.2. Consultations facultatives
 
@@ -18889,7 +18458,6 @@ Le suivi général de l’activité de la BEI – notamment via la participation
 Un suivi spécifique est par ailleurs prévu dans le cadre de son fonds fiduciaire UE pour l’Ukraine.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Projet de loi de finances PLF -->
 
 ### ARTICLE 47 : OCTROI DE LA GARANTIE DE L’ÉTAT À LA BANQUE EUROPÉENNE POUR LA RECONSTRUCTION ET LE DÉVELOPPEMENT (BERD) AU TITRE DU SOUTIEN À L’ÉCONOMIE UKRAINIENNE
 
@@ -18918,7 +18486,6 @@ Les garanties apportées aux banques multilatérales de développement constitue
 Néanmoins, cette action rencontre des limites en raison du niveau de risque élevé lié au financement de projets dans un pays en situation de guerre. Le modèle financier des banques multilatérales de développement n’est pas prévu pour faire face et absorber un tel niveau de risque à court terme. Ainsi, le déploiement de leurs activités va continuer de nécessiter un soutien de leurs actionnaires sous la forme de garanties.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF Projet de loi de finances 455 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -18959,7 +18526,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure est de portée immédiate et entrera en vigueur dès que seront signés les accords de garantie entre, d’une part, la BERD et, d’autre part, la République française.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Projet de loi de finances PLF -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -19012,7 +18578,6 @@ La mesure n’a pas d’incidence sur l’emploi public.
 Sans objet.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF Projet de loi de finances 457 -->
 
 ### 5. Consultations menées
 
@@ -19039,7 +18604,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le suivi général de l’activité de la BERD – notamment via la participation du ministre chargé de l’économie au Conseil des gouverneurs et la participation de la direction générale du Trésor au conseil d’administration – permettra de mesurer l’impact effectif des projets conduits par la BERD.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Projet de loi de finances PLF -->
 
 ### ARTICLE 48 : OCTROI DE LA GARANTIE DE L’ÉTAT À LA SOCIÉTÉ FINANCIÈRE INTERNATIONALE (SFI) AU TITRE DU SOUTIEN À L’ÉCONOMIE UKRAINIENNE
 
@@ -19068,7 +18632,6 @@ Les garanties apportées aux banques multilatérales de développement constitue
 Néanmoins, cette action rencontre des limites en raison du niveau de risque élevé lié au financement de projets dans un pays en situation de guerre. Le modèle financier des banques multilatérales de développement n’est pas prévu pour faire face et absorber un tel niveau de risque à court terme., Ainsi, le déploiement de leurs activités va continuer de nécessiter un soutien de leurs actionnaires sous la forme de garanties.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF Projet de loi de finances 459 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -19109,7 +18672,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 La mesure est de portée immédiate et entrera en vigueur dès que seront signés les accords de garantie entre, d’une part, la SFI et, d’autre part, la République française.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Projet de loi de finances PLF -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -19168,7 +18730,6 @@ Sans objet.
 Cette mesure ne requiert aucune consultation obligatoire.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF Projet de loi de finances 461 -->
 
 ### 5.2. Consultations facultatives
 
@@ -19189,7 +18750,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le suivi général de l’activité de la SFI – notamment via la participation du ministre chargé de l’économie au Conseil des gouverneurs et la participation de la direction générale du Trésor au conseil d’administration – permettra de mesurer l’impact effectif des projets conduits par la SFI.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Projet de loi de finances PLF -->
 
 ### ARTICLE 49 : GARANTIE DE L’ÉTAT AU FONDS UNIQUE DE LA SOCIÉTÉ MENTIONNÉE À L’ARTICLE L. 313-19 DU CODE DE LA CONSTRUCTION ET DE L’HABITAT
 
@@ -19216,7 +18776,6 @@ II. – Le code de la construction et de l’habitation est modifié comme suit 
 III. – Un décret en Conseil d’État précise les obligations de service public incombant à la société mentionnée à l’article L. 313-19 du code de la construction et de l’habitation au titre des garanties de loyers impayés et de dégradations locatives, ainsi que les conditions d’application du I, en particulier le seuil d’appel de la garantie de l’État et ses conditions d’exercice et de rémunération. Ces conditions sont définies dans le respect des critères prévus par la décision 2012/21/UE de la Commission européenne du 20 décembre 2011 relative à l’application de l’article 106, paragraphe 2, du traité sur le fonctionnement de l’Union européenne aux aides d’État sous forme de compensations de service public octroyées à certaines entreprises chargées de la gestion de services d’intérêt général.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF Projet de loi de finances 463 -->
 
 ## Évaluation préalable de l’article
 
@@ -19257,7 +18816,6 @@ Entre 2016 et juin 2023, 1 million de contrats Visale ont été signés au total
 2° L’article L. 313-19-2 du CCH, introduit par l’ordonnance précitée de 2016, dispose qu’ALS gère cinq fonds dans le cadre d’une « comptabilité séparée ». Ces dispositions n’ont été modifiées qu’une fois par la loi n° 2018-1021 du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique dont l’article 102 a complété au 4° du I de l’article L. 313-19-2 les ressources issues de la participation supplémentaire de employeurs à l’effort de construction.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Projet de loi de finances PLF -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -19298,7 +18856,6 @@ Ce montant d’encours maximal tient compte des projections d’Action Logement 
 - Pour l’option 1 : La mise en œuvre de la garantie de l’État sur le dispositif Visale permet de limiter le besoin d’endettement d’Action Logement Services en modérant ses engagements hors bilan, qui génèrent un besoin de fonds propres pour respecter ses obligations prudentielles. La garantie de l’État expose le budget de l’État à la sinistralité de Visale.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF Projet de loi de finances 465 -->
 
 - Pour l’option n° 2 : Ne pas accorder la garantie de l’État au dispositif « Visale » aurait pour avantage de ne pas exposer l’État au risque d’impayé des locataires couverts par le dispositif. Cependant, cela réduirait les effets favorables de la réforme envisagée sur le besoin de refinancement d’ALS. Or, ALS ayant été reclassée comme organisme divers d’administration centrale (ODAC) au sens de la comptabilité publique par l’Insee en août 2022, tout nouvel endettement de sa part dégradera les finances publiques.
 
@@ -19327,7 +18884,6 @@ L’octroi d’une garantie d’État à un fonds d’ALS au titre du dispositif
 Enfin, la gratuité du service conforte le caractère solidaire du dispositif pour les locataires, la prestation étant, par définition du fait de sa gratuité, indépendante de tout effort contributif des bénéficiaires. La garantie de l’État est enfin accordée à titre onéreux.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -19382,7 +18938,6 @@ Pour l’État, l’octroi d’une telle garantie représente un coût potentiel
 Sans objet.
 
 <!-- p. 467 -->
-<!-- entete-page: PLF Projet de loi de finances 467 -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -19437,7 +18992,6 @@ La mise en œuvre de la garantie de l’État nécessite la prise par le ministr
 S’agissant de la mesure de fusion des fonds d’ALS portée au II de l’article, qui constitue le support nécessaire de la garantie, elle requiert la modification des textes suivants :
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Projet de loi de finances PLF -->
 
 - le décret n° 2017-1730 du 21 décembre 2017 relatif à la gestion des fonds de la société mentionnée à l’article L. 313-19 du code de la construction et de l’habitation, qui fixe les règles de gestion des 5 fonds existants d’ALS ;
 
@@ -19454,7 +19008,6 @@ L’avis du comité consultatif de la législation et de la réglementation fina
 La garantie de l’État sur Visale fera l’objet d’un suivi détaillé par le ministère de l’économie, des finances et de la souveraineté industrielle et numérique, en lien avec le groupe Action Logement. Ce suivi prendra la forme d’un suivi, dont les modalités et la fréquence seront à déterminer, retraçant tous les paramètres du dispositif (engagements financiers par type de publics, niveaux de sinistralité et de recouvrement, frais de fonctionnement associés).
 
 <!-- p. 469 -->
-<!-- entete-page: PLF Projet de loi de finances 469 -->
 
 ### ARTICLE 50 : ÉVOLUTION DE LA PRIME DE TRANSITION ÉNERGÉTIQUE DITE « MAPRIMERÉNOV’ »
 
@@ -19493,7 +19046,6 @@ La prime de transition énergétique a été créée par l’article 15 de la lo
 1° Depuis sa création, la prime de transition énergétique a évolué : elle comporte depuis 2021 un forfait « rénovation globale » ouvert aux ménages aux ressources intermédiaires et supérieures. Le maintien de ce forfait nécessite de modifier l’article 15 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. L’article 151 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets prévoit que l’atteinte des objectifs de rénovation énergétique « repose sur une incitation financière accrue aux rénovations énergétiques performantes et globales, au sens du 17° bis de l’article L. 111-1 du code de la construction et de l’habitation, via la mise en œuvre d’un système stable d’aides budgétaires, d’aides fiscales de l’État ou d’aides résultant du dispositif défini aux articles L. 221-1 à L. 221-13 du présent code, accessibles à l’ensemble des ménages et modulées selon leurs ressources ».
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Projet de loi de finances PLF -->
 
 La modification de l’article 15 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 fait partie intégrante des évolutions des aides à la rénovation énergétique prévues en 2024, à travers le renforcement des aides à la rénovation globale performante (qui inclut les ménages aux ressources intermédiaires et supérieures dont les travaux sont aidés via le dispositif MaPrimeRénov’ porté par le programme 174).
 
@@ -19534,7 +19086,6 @@ La modification de l’article 15 de la loi n° 2019-1479 du 28 décembre 2019 d
 - L’option 1 ne permet pas de mieux structurer l’activité des mandataires ni de lutter plus fortement contre la fraude opérée par certaines de ces entreprises ;
 
 <!-- p. 471 -->
-<!-- entete-page: PLF Projet de loi de finances 471 -->
 
 - L’option 2 permet de mieux structurer l’activité des mandataires et de lutter plus fortement contre la fraude opérée par certaines de ces entreprises.
 
@@ -19586,7 +19137,6 @@ Les dispositions envisagées sont conformes au droit européen en vigueur ou en 
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Projet de loi de finances PLF -->
 
 ### 4. Incidences de la disposition envisagée
 
@@ -19633,7 +19183,6 @@ Le montant des primes engagées pour des travaux réalisés par des ménages aux
 Ces mesures luttent activement contre la fraude aux aides à la rénovation énergétique et permettent donc de rendre plus efficace la dépense publique, en réduisant les versements de primes indues et en interrompant les schémas frauduleux répétés. Par nature, les économies en dépenses sont difficilement évaluables s’agissant de mesures de lutte contre la fraude aux aides publiques, même si celles-ci sont certaines et directes.
 
 <!-- p. 473 -->
-<!-- entete-page: PLF Projet de loi de finances 473 -->
 
 <!-- tableau id=p473-t129 pages=473 -->
 - **Titre** : En millions d’euros.
@@ -19686,7 +19235,6 @@ Sans objet.
 - Évaluations annuelles de la prime dans le cadre des lois de finances.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Projet de loi de finances PLF -->
 
 ### ARTICLE 51 : PROLONGATION COMPLÉMENTAIRE DU CONGÉ D’ACCOMPAGNEMENT SPÉCIFIQUE DES SALARIÉS DANS LE CADRE DE LA FERMETURE DES CENTRALES À CHARBON
 
@@ -19719,7 +19267,6 @@ Les salariés des centrales à charbon, des ports ou des sous-traitants concern�
 Ainsi, les salariés des centrales à charbon qui n’ont pas retrouvé d’emploi à l’expiration du congé de reclassement défini à l’article L. 1233-71 du code du travail bénéficient d’un congé d’accompagnement spécifique pour le maintien dans l’emploi d’une durée de douze mois. Conformément aux dispositions de l’article 7 de l’ordonnance du 29 juillet
 
 <!-- p. 475 -->
-<!-- entete-page: PLF Projet de loi de finances 475 -->
 
 2020 susmentionnée, la durée de ce congé d’accompagnement spécifique peut être portée à dix-huit mois lorsque la durée séparant le début du congé de reclassement et l’âge d’ouverture du droit à pension de retraite applicable au salarié est inférieure ou égale à soixante mois ou lorsque, au début du congé de reclassement, le salarié a atteint l’âge d’ouverture du droit à pension de retraite sans remplir les conditions d’une liquidation au taux plein.
 
@@ -19754,7 +19301,6 @@ Il s’agit de prolonger un dispositif existant : la décision de prolonger le d
 Cette mesure doit permettre d’accompagner les salariés des centrales à charbon fermées qui doivent retrouver un emploi dans des bassins d’emploi parfois peu dynamiques et alors que leur filière est progressivement placée en extinction pour respecter la trajectoire des émissions de gaz à effet de serre.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Projet de loi de finances PLF -->
 
 ### 2. Options possibles et nécessité de légiférer
 
@@ -19805,7 +19351,6 @@ La mesure envisagée est compatible avec les règles européennes en matière d�
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF Projet de loi de finances 477 -->
 
 Modalités d’application dans les départements et régions d’outre-mer
 
@@ -19856,7 +19401,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Projet de loi de finances PLF -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -19912,7 +19456,6 @@ Les conventions individuelles de congé d’accompagnement spécifique des salar
 Sans objet.
 
 <!-- p. 479 -->
-<!-- entete-page: PLF Projet de loi de finances 479 -->
 
 ### ARTICLE 52 : PROLONGATION TEMPORAIRE DU BOUCLIER TARIFAIRE SUR L’ÉLECTRICITÉ ET MODIFICATION DES CONDITIONS D’ÉTABLISSEMENT DES TARIFS RÉGLEMENTÉS DE VENTE DE L’ÉLECTRICITÉ
 
@@ -19949,7 +19492,6 @@ D. – Les pertes de recettes mentionnées au B du présent I supportées par le
 Les pertes de recettes mentionnées au B du présent I supportées par les fournisseurs d’électricité pour leurs offres de marché sont calculées par application d’un montant unitaire en euros par mégawattheure aux volumes livrés aux consommateurs finals domestiques définis au 1° du I de l’article L. 337-7 du code de l’énergie, entre l’entrée en vigueur des tarifs mentionnés au A du présent I tels qu’arrêtés par les ministres, et la première évolution de l’année 2025 des tarifs réglementés de vente mentionnés à l’article R. 337-18 du même code.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Projet de loi de finances PLF -->
 
 La compensation de ces pertes de recettes ne peut excéder la différence entre, d’une part, la somme des produits des consommations livrées aux clients par le prix de l’électricité tel qu’il aurait été facturé à chacun de ces clients en l’absence de compensation, lorsque celui-ci est supérieur au prix de l’électricité du tarif réglementé de vente d’électricité applicable sur la même période, et, d’autre part, le produit de la somme de ces mêmes consommations par le prix de l’électricité du tarif réglementé de vente d’électricité applicable sur la même période. Cette compensation est limitée à la couverture des coûts d’approvisionnement pour l’activité de fourniture de ces fournisseurs, attestés par leur commissaire aux comptes ou, le cas échéant, par leur comptable public, effectivement supportés au titre des consommateurs concernés sur la période mentionnée. La Commission de régulation de l’énergie précise les modalités selon lesquelles les pertes de recettes, les coûts d’approvisionnement de l’activité de fourniture et leur affectation doivent être déclarés.
 
@@ -19972,7 +19514,6 @@ III. – Par dérogation aux articles L. 121-9 et L. 121-37 du code de l’éner
 IV. – Les fournisseurs d’électricité mentionnent sur les factures, sur une ligne séparée, le montant de la réduction de facture dont bénéficie le consommateur au titre du dispositif prévu au I du présent article.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF Projet de loi de finances 481 -->
 
 V. – 1° Le premier alinéa de l’article L. 337-6 du code de l’énergie est complété par deux phrases ainsi rédigées : « En outre, les tarifs réglementés sont établis de manière à ce que le produit total qu’ils procurent couvre, pour l’année en cause et les deux années qui précèdent, l’ensemble des coûts de l’activité de fourniture de l’électricité à ce titre. Ce produit total est apprécié, s’il y a lieu, en prenant en compte les sommes perçues en compensation de la fixation des tarifs réglementés à un niveau inférieur à celui résultant de l’application des dispositions du présent alinéa. » ;
 
@@ -20001,7 +19542,6 @@ L’article 181 de loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 
 L’article L. 337-6 du code de l’énergie dispose des conditions de couverture des coûts pour l’activité de fourniture d’électricité au TRVe. Il a été pour la dernière fois modifié par l’article 65 de la loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Projet de loi de finances PLF -->
 
 ### 1.3. Problème à résoudre, raisons pour lesquelles les moyens existants sont insuffisants et le cas échéant nécessité de procéder à une nouvelle modification des dispositifs existants
 
@@ -20030,7 +19570,6 @@ En cohérence avec le mécanisme trisannuel de détermination des charges du ser
 - Option 2 : Ne pas prendre de dispositions pour la protection des consommateurs aurait pour avantage de réduire les dépenses publiques liées à l’énergie. Cependant, l’impact de la hausse des prix de l’électricité en l’absence d’intervention publique induirait pour les ménages des pertes de pouvoir d’achat que le Gouvernement entend éviter. Par ailleurs, ne pas amender l’article L. 337-6 du code de l’énergie maintiendrait une insécurité juridique sur les modalités de calcul des TRVe, qui doivent prendre en compte une condition de pluri-annualité.
 
 <!-- p. 483 -->
-<!-- entete-page: PLF Projet de loi de finances 483 -->
 
 ### 2.3. Raisons ayant présidé au choix de l’option proposée
 
@@ -20077,7 +19616,6 @@ Les dispositions du présent article ne constituent pas une aide d’État dans 
 Les DROM sont des zones non interconnectées (ZNI) au réseau électrique de métropole continentale qui bénéficient de tarifs réglementés de vente de l’électricité pour toutes les catégories de consommateurs selon l’article L. 337-8 du code de l’énergie. La déclinaison du bouclier tarifaire s’y réalise donc naturellement.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Projet de loi de finances PLF -->
 
 <!-- tableau id=p484-t147 pages=484 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -20134,7 +19672,6 @@ Sans objet.
 En milliards d’euros.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF Projet de loi de finances 485 -->
 
 <!-- tableau id=p485-t113 pages=485 -->
 |  | 2024 | 2025 | 2026 | 2027 | Coût pérenne ou économie pérenne (-) |
@@ -20186,14 +19723,12 @@ Décret de modification de l’article R. 337-19 du code de l’énergie pour pr
 Modalités définies dans les textes d’application (déclarations, justifications).
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Projet de loi de finances PLF -->
 
 ### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 Pour le bouclier tarifaire sur l’électricité : poursuite du dispositif sur l’année 2024. Les modalités de suivi via la CRE sont également poursuivies. Le suivi des dispositions est de plus intégré aux modalités de suivi et d’évaluation du programme 345 « Service public de l’énergie ».
 
 <!-- p. 487 -->
-<!-- entete-page: PLF Projet de loi de finances 487 -->
 
 ### ARTICLE 53 : CRÉATION DES PÔLES D’APPUI À LA SCOLARITÉ (PAS)
 
@@ -20228,7 +19763,6 @@ I. – L’article L. 351-3 du code de l’éducation est remplacé par les disp
 II. – L’article L. 351-3 du code de l’éducation dans sa rédaction issue de la présente loi est applicable dans les départements dans lesquels sont créés, à compter du 1er septembre 2024 et par décision du ministre chargé de l’éducation, des pôles d’appui à la scolarité. Les dispositions de l’article L. 351-3 dans sa rédaction antérieure à la présente loi demeurent applicables dans les autres départements.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Projet de loi de finances PLF -->
 
 Les pôles d’appui à la scolarité sont créés dans tous les départements au plus tard le 1er septembre 2026. Dès leur création, ils se substituent, dans chaque département, aux pôles inclusifs d’accompagnement localisés.
 
@@ -20273,7 +19807,6 @@ Il s’agit donc de transformer le service public de l’école inclusive en app
 À terme, la cible est de mobiliser un personnel supplémentaire de l’éducation nationale par PAS, ayant des compétences renforcées sur la scolarisation des élèves à besoins particuliers. Le coût de cette mesure et son impact sur le schéma d’emplois du ministère de l’éducation nationale et de la jeunesse dès 2024 sont documentés dans le projet annuel de performances « Enseignement scolaire ».
 
 <!-- p. 489 -->
-<!-- entete-page: PLF Projet de loi de finances 489 -->
 
 Ces personnels assureront :
 
@@ -20324,7 +19857,6 @@ L’option n° 2 est retenue afin de répondre plus rapidement et plus efficacem
 Les dispositions définissent les modalités d’organisation des pôles d’accompagnement à la scolarité et confient de nouvelles missions à l’éducation nationale dans le cadre de l’école inclusive, qui nécessitent des moyens budgétaires et en personnels additionnels en 2024. Elles présentent en ce sens une incidence directe et certaine sur les dépenses budgétaires de l’État au sens du b du 7° du II de l’article 34 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances (LOLF).
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Projet de loi de finances PLF -->
 
 ### 3.2. Liste des dispositions (législatives et réglementaires) à créer, à modifier ou à abroger
 
@@ -20379,7 +19911,6 @@ Dans le PIAL, le coordonnateur est actuellement rémunéré par une indemnité p
 Sans objet.
 
 <!-- p. 491 -->
-<!-- entete-page: PLF Projet de loi de finances 491 -->
 
 #### 4.1.4. Incidences sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -20425,7 +19956,6 @@ Les coûts ci-dessous prennent en compte les dates de recrutements fixées au 1e
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Projet de loi de finances PLF -->
 
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -20460,7 +19990,6 @@ Sans objet.
 La réforme proposée commencera à s’appliquer en 2024 avec un déploiement progressif jusqu’en 2026.
 
 <!-- p. 493 -->
-<!-- entete-page: PLF Projet de loi de finances 493 -->
 
 ### ARTICLE 54 : SUPPRESSION DU FONDS DE SOUTIEN AU DÉVELOPPEMENT DES ACTIVITÉS PÉRISCOLAIRES (FSDAP)
 
@@ -20489,7 +20018,6 @@ L’article 67 de la loi du 8 juillet 2013 a été modifié par :
 - l’article 125 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 afin de permettre, d’une part, la reconduction de la totalité des aides du fonds d’amorçage versées au titre de l’année scolaire 2013-2014 aux communes et aux organismes de gestion des écoles privées sous contrat appliquant la réforme des rythmes scolaires à la rentrée 2013 et, d’autre part, le versement de ces mêmes aides aux communes et aux organismes de gestion des écoles privées sous contrat qui appliqueront cette réforme à la rentrée 2014 ;
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Projet de loi de finances PLF -->
 
 - l’article 96 de la loi n° 2014-1654 du 29 décembre 2014 qui a pérennisé le fonds d’amorçage (qui se nomme désormais fonds de soutien) et impose comme condition nouvelle de versement de l’aide l’organisation des activités périscolaires dans le cadre d’un projet éducatif territorial à compter de l’année scolaire 2015-2016.
 
@@ -20516,7 +20044,6 @@ En permettant aux communes de choisir une organisation du temps scolaire sur qua
 En outre, le faible nombre de communes bénéficiaires du fonds ne permet plus de garantir un effet levier de l’aide de l’État dans le déploiement d’activités périscolaires de qualité sur l’ensemble du territoire. Il importe donc de réinterroger l’action de l’État en faveur de l’accompagnement des communes au déploiement d’une activité périscolaire de qualité.
 
 <!-- p. 495 -->
-<!-- entete-page: PLF Projet de loi de finances 495 -->
 
 ### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
@@ -20563,7 +20090,6 @@ Le décret n° 2015-996 du17 août 2015 pris pour l’application de cet article
 Sans objet.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -20618,7 +20144,6 @@ La suppression de ce fonds n’a pas d’incidence sur les élèves en situation
 Pas d’incidence sur l’emploi ni sur le marché du travail à prévoir.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF Projet de loi de finances 497 -->
 
 #### 4.1.6. Incidences environnementales
 
@@ -20676,7 +20201,6 @@ L’incidence de la mesure proposée sur le développement des jeunes élèves e
 L’incidence de la suppression du FSDAP sur l’emploi public ou sur la charge administrative est neutre. Ce dispositif a en effet vocation à être remplacé par des dispositifs bénéficiant à un plus grand nombre de communes et d’élèves (devoirs faits).
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Projet de loi de finances PLF -->
 
 ### 4.3. Description synthétique de la méthode d’évaluation utilisée
 
@@ -20707,7 +20231,6 @@ Sans objet.
 L’extinction du FSDAP est prévue pour être effective au 1er septembre 2024. Disposition pérenne.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF Projet de loi de finances 499 -->
 
 ### ARTICLE 55 : EXTENSION DU CHAMP DE LA CONTINUITÉ TERRITORIALE EN OUTRE-MER
 
@@ -20750,7 +20273,6 @@ III. – Après l’article L. 1803-6, sont insérés quatre articles ainsi réd
 « Art. L. 1803-7-1. – L’aide destinée aux personnes morales de droit privé implantées dans l’une des collectivités mentionnées à l’article L. 1803-2, au titre du caractère innovant de l’entreprise, est dénommée « passeport pour la mobilité des entreprises innovantes ». Elle a pour objet le financement au profit d’une entreprise innovante, au sens de l’article L. 421-10 du code de l’entrée et du séjour des étrangers et du droit d’asile, de tout ou partie du coût des titres de transport liés à certains déplacements professionnels nécessaires au développement de son activité.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Projet de loi de finances PLF -->
 
 « Art. L. 1803-7-2. – Le bénéfice des aides mentionnées aux articles L. 1803-7 et L. 1803-7 1 est subordonné au respect du règlement XX-XX relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis. » ;
 
@@ -20781,7 +20303,6 @@ Un défi supplémentaire est celui de l’élévation des compétences disponibl
 Un autre défi est celui de la capacité de financement des mobilités – en vue de prospection ou promotion de l’activité – des jeunes entreprises innovantes. En effet, les dirigeants des entreprises innovantes domiciliées outre-mer n’ont pas toujours les fonds suffisants pour prospecter sur les marchés au-delà de leur périmètre régional et notamment sur celui de France hexagonale. L’étroitesse des marchés domestiques rend indispensable un développement à l’extérieur du marché d’origine pouvant impliquer dans le cadre du développement de leurs activités des déplacements pour la rencontre d’interlocuteurs économiques situés en France hexagonale (par exemple de potentiels financeurs, des rencontres interprofessionnelles ou avec des institutionnels, etc.) générateurs de charges d’exploitation présentant un surcoût non négligeable par rapport à ceux supportés par les concurrents situés en France hexagonale.
 
 <!-- p. 501 -->
-<!-- entete-page: PLF Projet de loi de finances 501 -->
 
 Parmi les configurations non couvertes actuellement par la continuité territoriale et pour lesquelles des besoins sont identifiés, l’une supplémentaire à celles existantes concerne les personnes physiques, et deux autres concernent les personnes morales étendant ainsi le principe de la continuité territoriale à un champ nouveau d’intervention.
 
@@ -20820,7 +20341,6 @@ S’agissant de la mesure à destination des personnes physiques, plusieurs opti
 - pré-identifier des secteurs privilégiés en fonction de la situation des marchés ultramarins de l’emploi.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Projet de loi de finances PLF -->
 
 #### 2.1.2. Description des avantages/inconvénients des différentes options
 
@@ -20855,7 +20375,6 @@ Seront particulièrement pris en compte dans l’examen de l’éligibilité :
 - la qualité et la pérennité du projet, qui feront l’objet d’une appréciation dans l’attribution de cette aide. Ces critères pourront notamment être étayés par la production d’un plan de prospection du besoin outre-mer, la fourniture d’un contrat de travail signé avec une entreprise implantée dans un territoire ultramarin en lien avec la tension constatée dans certains secteurs d’emploi ;
 
 <!-- p. 503 -->
-<!-- entete-page: PLF Projet de loi de finances 503 -->
 
 - la pérennité du projet, qui pourra particulièrement être étayée par la production d’éléments permettant de juger de l’attache directe ou indirecte avec le territoire sur lequel l’installation est envisagée.
 
@@ -20900,7 +20419,6 @@ Le choix retenu est celui d’une aide directe budgétaire, sous enveloppe annue
 Cette aide est versée en complément de la participation financière OPCO uniquement sur la part des frais de transports restant à charge de l’entreprise. Cette aide est disponible au départ de toutes les collectivités ultramarines.
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Projet de loi de finances PLF -->
 
 ### 2.3. Dispositif « Passeport pour la mobilité au sein des entreprises innovantes »
 
@@ -20951,7 +20469,6 @@ En effet, le Règlement (UE) n° 1407/2013 sur les aides de minimis fixe ce plaf
 - Concernant le passeport pour la mobilité des actifs salariés, il est prévu de n’ouvrir celui-ci qu’aux entreprises de moins de 50 salariés. L’hypothèse de travail repose sur le fait qu’une entreprise n’envoie pas l’ensemble de ses salariés en formation au même moment ou au cours de la même année. La fiche d’impact du projet de texte réglementaire d’application précisera le coût définitif en fonction de l’ensemble des critères arrêtés, étant précisé que l’enveloppe budgétaire dévolue à ces trois nouveaux dispositifs est de 4,45 M€ pour 2024 ;
 
 <!-- p. 505 -->
-<!-- entete-page: PLF Projet de loi de finances 505 -->
 
 - Concernant le passeport pour la mobilité des entreprises innovantes, l’hypothèse de travail repose sur quatre à cinq aller-retour par an, avec un billet d’avion aller-retour au prix moyen de 1.500 € entre les outre-mer et la France hexagonale. L’enveloppe budgétaire dévolue à ces trois nouveaux dispositifs est de 4,45 M€ pour 2024.
 
@@ -20998,7 +20515,6 @@ Les mesures intitulées passeport pour la mobilité des actifs salariés et pass
 Aide à la continuité territoriale pour l’installation outre-mer : bénéfice pour les personnes physiques résidantes en France hexagonale et souhaitant s’installer professionnellement et durablement dans une collectivité ultramarine (jusqu’à un aller et retour et demi par bénéficiaire, aide à l’installation et accompagnement possible). Pas de coûts induits par la mesure proposée.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Projet de loi de finances PLF -->
 
 Passeport pour la mobilité des actifs salariés : bénéfice pour les entreprises (personnes morales) domiciliées dans une collectivité d’outre-mer de moins de 50 salariés (précision qui sera apportée au niveau réglementaire) dont un ou plusieurs salariés doivent bénéficier d’une formation continue en mobilité car localement inexistante (prise en charge du reste-à-charge potentiel non couvert par l’OPCO d’un aller et retour outre-mer-France hexagonale voire entre deux collectivités ultramarines au sens des articles 73 et 74 de la Constitution et la Nouvelle-Calédonie). Pas de coûts supplémentaire induits par la mesure proposée.
 
@@ -21035,7 +20551,6 @@ Il convient de comparer ces données numériques au nombre de passagers annuels 
 Quoique le dispositif d’aide à l’installation ou celui dans les entreprises liés la formation professionnelle des salariés ne dispose d’aucun critère d’âge, un impact sur la jeunesse est attendu en matière d’installation de talents.
 
 <!-- p. 507 -->
-<!-- entete-page: PLF Projet de loi de finances 507 -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -21085,7 +20600,6 @@ Il est prévu que LADOM assure ces nouvelles missions à ressources constantes d
 L’évaluation proposée résulte d’un travail conjoint avec LADOM sur le coût des mesures par rapport aux mesures actuellement déployées (achat des titres de transports aériens).
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Projet de loi de finances PLF -->
 
 ### 5. Consultations menées
 
@@ -21114,7 +20628,6 @@ Adaptation de LADOM (EPA) au même titre que tout organisme gestionnaire d’aid
 Mesure pérenne. Suivi par les tutelles de LADOM (direction du budget et direction générale des outre-mer) lors du conseil d’administration de l’agence.
 
 <!-- p. 509 -->
-<!-- entete-page: PLF Projet de loi de finances 509 -->
 
 ### ARTICLE 56 : RÉPARTITION DE LA DOTATION GLOBALE DE FONCTIONNEMENT
 
@@ -21157,7 +20670,6 @@ a) Le dernier alinéa du II est supprimé ;
 b) La seconde phrase du troisième alinéa du III est supprimée ;
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Projet de loi de finances PLF -->
 
 c) L’avant-dernier alinéa du III est complété par une phrase ainsi rédigée : « A compter de 2024, pour l’application du présent article, les dispositions prévues au troisième alinéa de l’article L. 5211-28-1 du présent code s’appliquent à l’ensemble des communes appartenant à un établissement public de coopération intercommunale à fiscalité propre. » ;
 
@@ -21192,7 +20704,6 @@ c) L’avant-dernier alinéa du III est complété par une phrase ainsi rédigé
 9° Le dernier alinéa de l’article L. 2334-18-2 est complété par une phrase ainsi rédigée : « Par dérogation, les communes nouvelles regroupant au moins une commune éligible à la dotation l’année précédant la fusion sont considérées comme ayant été éligibles l’année précédant la fusion et le montant perçu l’année précédant la création de la commune nouvelle correspond à la somme des attributions perçues par les anciennes communes éligibles. » ;
 
 <!-- p. 511 -->
-<!-- entete-page: PLF Projet de loi de finances 511 -->
 
 10° Au second alinéa de l’article L. 2334-20, l’année : « 2023 » est remplacée par l’année : « 2024 » ;
 
@@ -21247,7 +20758,6 @@ c) Au dernier alinéa du 2° du V, les mots : « des fonds prévus aux articles 
 5° Au b du 2° du III de l’article L. 3335-4, les mots : « ceux supportés par les départements de la région d’Île-de-France en application des articles L. 3335-1 et » sont remplacés par les mots : « celui supporté par les départements de la région d’Île-de-France en application de l’article ».
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Projet de loi de finances PLF -->
 
 IV. – L’article L. 3663-9 du même code est ainsi modifié :
 
@@ -21300,7 +20810,6 @@ c) Au a et au b du 1° et au a et au b du 1° bis du II, les mots : « la cotisa
 VI. – En 2024, une part de la dotation globale de fonctionnement revenant aux communes et à certains de leurs groupements mentionnée à l’article L. 2334-1 du code général des collectivités territoriales est affectée, à hauteur de 2,5 millions d’euros, au fonds d’aide pour le relogement d’urgence prévu à l’article L. 2335-15 du même code.
 
 <!-- p. 513 -->
-<!-- entete-page: PLF Projet de loi de finances 513 -->
 
 VII. – De 2024 à 2026, le potentiel fiscal des départements prévu à l’article L. 3334-6 du code général des collectivités territoriales est majoré ou minoré d’une fraction de correction visant à égaliser les variations de cet indicateur liées aux dispositions du a du 1° du III du présent article. Cette fraction de correction est déterminée dans des conditions prévues par décret en Conseil d’État.
 
@@ -21337,7 +20846,6 @@ Par ailleurs, le calcul du potentiel fiscal des départements inclut une correct
 La troisième fraction de la dotation de solidarité rurale (DSR), dite fraction « cible », bénéficie aux 10 000 premières communes de métropole classées selon un indice synthétique composé à 70 % du rapport entre le potentiel financier par habitant de la strate démographique et celui de la commune, et à 30 % du rapport entre le revenu par habitant de la strate et celui de la commune.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Projet de loi de finances PLF -->
 
 La dotation nationale de péréquation (DNP) est constituée de deux parts : une part « principale » attribuée aux communes caractérisées par une insuffisance de ressources au regard des deux critères de potentiel financier par habitant et d’effort fiscal et une part « majoration » attribuée aux communes de moins de 200 000 habitants éligibles à la part principale et dont les produits issus de la réforme de la taxe professionnelle (TP) sont inférieurs à 85 % de la moyenne.
 
@@ -21372,7 +20880,6 @@ Les modalités de répartition de la DNP sont prévues à l’article L. 2334-14
 L’article L. 2334-23-1 du CGCT, qui fixe l’architecture de la dotation d’aménagement des communes d’outre-mer (DACOM) a été modifié par la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023, afin de rehausser de 56,5 % à 63 % le coefficient de majoration démographique des communes des départements d’outre-mer, et ainsi achever le rattrapage de la péréquation des communes d’outre-mer sur celle des communes de métropole, annoncé par le Président de la République en 2019.
 
 <!-- p. 515 -->
-<!-- entete-page: PLF Projet de loi de finances 515 -->
 
 ##### Communes nouvelles
 
@@ -21411,7 +20918,6 @@ Enfin, sans intervention législative, le coefficient de majoration démographiq
 Le droit actuel ne prévoit pas les modalités de répartition des dotations de péréquation en cas de défusion d’une ou plusieurs communes. Si une commune est remplacée par plusieurs nouvelles communes, il n’existe actuellement aucune base légale pour lui attribuer un montant de DGF.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Projet de loi de finances PLF -->
 
 S’agissant spécifiquement de la DSU, les communes nouvelles sont aujourd’hui privées du bénéfice de la garantie de non-baisse des communes éligibles deux années de suite, quand bien même elles regrouperaient une ou plusieurs communes éligibles à cette dotation l’année précédente.
 
@@ -21442,7 +20948,6 @@ S’agissant des départements, le projet d’article supprime la fraction de co
 515 communes ont perdu leur éligibilité à la part « majoration » de la DNP en 2023 ; elles avaient perçu à ce titre 6,8 M€ en 2022. La création proposée d’une garantie de sortie pour cette part conduirait donc à attribuer environ 3,4 M€ aux communes sortantes, soit 2 % du total de la part « majoration », égal à 170 M€ en 2023.
 
 <!-- p. 517 -->
-<!-- entete-page: PLF Projet de loi de finances 517 -->
 
 Le rattrapage des dotations de péréquation des communes des départements d’outre-mer, annoncé par le Président de la République en 2019, s’est achevé en 2023. Il convient donc désormais de pérenniser le niveau du coefficient de majoration démographique utilisé pour le calcul de la quote-part des dotations de péréquation nationales revenant aux communes ultramarines. Les dispositions proposées permettent d’éviter une absence de majoration démographique en 2024, qui se traduirait par une forte baisse de la DGF des communes des départements d’outre-mer, de l’ordre de 142 M€.
 
@@ -21493,7 +20998,6 @@ Il permet également aux communes nouvelles rassemblant au moins une commune él
 - Option 3 : Les mécanismes de péréquation, et notamment la DSU, nécessitent d’être alimentés chaque année de manière à financer leurs garanties internes ainsi que les collectivités nouvellement éligibles. Cette option conduirait par ailleurs à protéger, au sein de la DGF, le poids de composantes partiellement ou intégralement figées, au détriment des dotations réparties en fonction de la situation actuelle des collectivités. Environ 50 % des communes verraient leur DGF baisser en 2024.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Projet de loi de finances PLF -->
 
 ##### Ajustement des indicateurs financiers des collectivités
 
@@ -21548,7 +21052,6 @@ L’article modifie un nombre important d’articles de la partie législative d
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 519 -->
-<!-- entete-page: PLF Projet de loi de finances 519 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -21611,7 +21114,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Projet de loi de finances PLF -->
 
 ### 4.2. Évaluation des conséquences pour les administrations publiques concernées
 
@@ -21654,7 +21156,6 @@ Aucun moyen supplémentaire n’est nécessaire.
 Les dispositions prévues dans le présent article ont vocation à s’appliquer dès la publication de loi de finances pour 2024.
 
 <!-- p. 521 -->
-<!-- entete-page: PLF Projet de loi de finances 521 -->
 
 ### ARTICLE 57 : RÉFORME DE LA DOTATION DE SOUTIEN AUX COMMUNES POUR LA PROTECTION DE LA BIODIVERSITÉ ET POUR LA VALORISATION DES AMÉNITÉS RURALES
 
@@ -21699,7 +21200,6 @@ La dotation de soutien aux communes pour la protection de la biodiversité et po
 Pour bénéficier d’une attribution, les communes doivent en outre répondre à un critère démographique (population inférieure à 10 000 habitants) et de richesse (potentiel financier par habitant inférieur au double du potentiel financier par habitant moyen des communes de la même strate démographique).
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Projet de loi de finances PLF -->
 
 Au total, la dotation s’est élevée :
 
@@ -21736,7 +21236,6 @@ Dans cette perspective, parmi plusieurs mesures, une quatrième fraction « parc
 À ce jour, la dotation biodiversité ne couvre qu’une partie des espaces protégés au sens de la stratégie nationale des aires protégées (SNAP), prévue par l’article L. 110-4 du code de l’environnement, et qui vise à couvrir 30 % du territoire national par un réseau d’aires protégées et 10 % de ce même territoire sous protection forte :
 
 <!-- p. 523 -->
-<!-- entete-page: PLF Projet de loi de finances 523 -->
 
 - Pour les zones de protection forte, sont seules éligibles à la dotation les communes situées en cœur de parc national ;
 
@@ -21785,7 +21284,6 @@ Le présent article modifie l’article L. 2335-17 du code général des collect
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Projet de loi de finances PLF -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -21844,7 +21342,6 @@ Cette mesure n’a pas d’incidences sociales directes mais permet de sécurise
 Cette mesure accroîtra les incitations des communes à mettre en œuvre des actions de protection de l’environnement.
 
 <!-- p. 525 -->
-<!-- entete-page: PLF Projet de loi de finances 525 -->
 
 #### 4.1.7. Incidences sur la jeunesse
 
@@ -21891,7 +21388,6 @@ Aucun.
 La réforme proposée trouvera à s’appliquer à partir de la répartition de la dotation en 2024.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Projet de loi de finances PLF -->
 
 ### ARTICLE 58 : MODALITÉS DE RÉPARTITION DE LA DOTATION POUR LES TITRES SÉCURISÉS
 
@@ -21935,7 +21431,6 @@ Elle se compose de deux parts :
 - Une part forfaitaire de 9 000 €, attribuée pour chaque station en fonctionnement dans la commune au 1er janvier de l’année en cours ;
 
 <!-- p. 527 -->
-<!-- entete-page: PLF Projet de loi de finances 527 -->
 
 - Une part variable, attribuée pour chaque station en fonction du nombre de demandes de passeports et de cartes nationales d’identité enregistrées au cours de l’année précédente, selon un barème fixé par décret de 0 € à 12 500 €.
 
@@ -21966,7 +21461,6 @@ L’article D. 2335-23 du CGCT, fixant le montant de la part forfaitaire et le b
 La réforme intervenue en loi de finances initiale pour 2023 s’est accompagnée d’une réduction des délais d’obtention d’un rendez-vous pour la délivrance des CNI et des passeports, qui s’élevaient à soixante-dix-sept jours en juin 2022 et qui se portent désormais à trente-deux jours en moyenne.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Projet de loi de finances PLF -->
 
 Néanmoins, ces délais demeurent importants ; il est donc nécessaire d’être en mesure de renforcer le caractère incitatif de la DTS et de l’adapter à l’évolution de ces délais. Or, en fixant une architecture en deux parts, l’une forfaitaire et l’autre variable, l’actuel article L. 2335-16 du CGCT ne semble pas permettre, par exemple, de passer d’une attribution de montants fixes lorsqu’est dépassé un nombre déterminé de demandes, à une attribution exclusivement forfaitaire en fonction du nombre de demandes qui éviterait des effets de seuil.
 
@@ -22009,7 +21503,6 @@ Le présent article modifie l’article L. 2335-16 du code général des collect
 Cet article ne vise pas à transposer en droit français des normes juridiques européennes. Il est, par ailleurs, compatible avec le droit européen en vigueur ou en cours d’élaboration.
 
 <!-- p. 529 -->
-<!-- entete-page: PLF Projet de loi de finances 529 -->
 
 ### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -22068,7 +21561,6 @@ Cette mesure n’a pas d’incidences sociales directes mais permet de sécurise
 Sans objet.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Projet de loi de finances PLF -->
 
 #### 4.1.7. Incidences sur la jeunesse
 
@@ -22115,7 +21607,6 @@ Aucun.
 La réforme proposée s’appliquera à partir de la répartition de la DTS en 2024.
 
 <!-- p. 531 -->
-<!-- entete-page: PLF Projet de loi de finances 531 -->
 
 ### ARTICLE 59 : RÉFORME DE LA DOTATION PARTICULIÈRE RELATIVE AUX CONDITIONS D’EXERCICE DES MANDATS LOCAUX
 
@@ -22171,7 +21662,6 @@ L. 2123-18-2 la loi n° 2022-1726 du 30 décembre 2022
 II. – Au dernier alinéa de l’article L. 127-4 du code des communes de la Nouvelle-Calédonie, le nombre : « 3 500 » est remplacé par le nombre : « 10 000 ».
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Projet de loi de finances PLF -->
 
 III. – L’article L. 2335-1 du code général des collectivités territoriales s’applique aux communes de la Nouvelle-Calédonie dans sa rédaction résultant de la présente loi.
 
@@ -22208,7 +21698,6 @@ En élargissant le nombre de communes éligibles, cette mesure permettra de mieu
 - Option 1 : conserver les règles actuelles.
 
 <!-- p. 533 -->
-<!-- entete-page: PLF Projet de loi de finances 533 -->
 
 - Option 2 : élargir l’éligibilité aux communes comprenant entre 3 500 et 10 000 habitants et abonder la dotation à hauteur de 0,4 M€ afin de financer l’extension du barème à ces communes.
 
@@ -22266,7 +21755,6 @@ Cet article ne vise pas à transposer en droit français des normes juridiques e
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Projet de loi de finances PLF -->
 
 <!-- tableau id=p534-t147 pages=534 -->
 - **Titre** : Application éventuelle dans les collectivités d’outre-mer
@@ -22323,7 +21811,6 @@ La réforme proposée concerne les modalités de répartition d’un concours de
 Il est toutefois proposé, dans le cadre du projet de loi de finances pour 2024, en parallèle de la rénovation des modalités de répartition de la DPEL d’augmenter l’enveloppe globale qui lui est allouée par rapport à la loi de finances initiales pour 2023 afin de pas diminuer le montant unitaire de la dotation par commune. Ainsi, il est inscrit en première partie, à l’article d’évaluation des prélèvements sur recettes au profit des collectivités territoriales une hausse de 0,4 M€ au titre de la dotation élu local.
 
 <!-- p. 535 -->
-<!-- entete-page: PLF Projet de loi de finances 535 -->
 
 #### 4.2.2. Incidences sur l’emploi public et la charge administrative
 

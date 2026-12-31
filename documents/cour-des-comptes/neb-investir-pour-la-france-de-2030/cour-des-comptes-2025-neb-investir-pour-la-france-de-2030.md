@@ -85,7 +85,6 @@ Dans ce cadre contraint, l’exécution a été ajustée à la ressource mobilis
 Aucune AE nouvelle n’a été ouverte en 2025. Après des mouvements en gestion, les AE disponibles s’établissaient à 2,05 Md€ et l’exécution atteint 412 M€, soit un taux d’exécution de 20 %, en retrait après les années de montée en charge du plan. Les flux opérationnels confirment par ailleurs la dissociation entre rythme budgétaire et rythme de paiement aux bénéficiaires : en 2025, les opérateurs en charge de la gestion du plan ont décaissé 660 M€ au titre du PIA 3 et 4,81 Md€ au titre de France 2030, portant les décaissements cumulés de la mission à 21,52 Md€ fin 2025.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des engagements à couvrir sur la durée, un pilotage des CP et de la trésorerie à renforcer
 
@@ -152,7 +151,6 @@ Les crédits du PIA 3 sont retracés dans trois programmes budgétaires :
 Le plan France 2030 a été annoncé le 12 octobre 2021 par le Président de la République puis intégré à la mission Investir pour la France de 2030 lors de l’examen de la loi de finances initiale pour 2022, dont le périmètre d’intervention a été élargi vers le soutien à l’industrialisation et à certains investissements stratégiques. Il repose sur une enveloppe globale de 54,00 Md€ comprenant 34,00 Md€ votés en loi de finances initiale pour 2022 et 20,00 Md€ correspondant au PIA 4, désormais intégré au plan France 2030. Son cadre juridique s’inscrit dans la doctrine des investissements d’avenir1, avec une architecture resserrée de conventions État-opérateurs et un pilotage interministériel confié au secrétariat général pour l’investissement (SGPI). Les projets, sélectionnés au terme de procédures formalisées, sont validés par le Premier ministre.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le plan France 2030 vise à transformer durablement des secteurs clés par l’innovation et l’investissement et à positionner la France sur des segments stratégiques de l’économie, en couvrant l’ensemble du cycle de vie de l’innovation depuis la recherche jusqu’au déploiement et à l’industrialisation. Il est structuré autour de dix objectifs déclinés selon trois axes et articulé à des leviers transversaux qui conditionnent la capacité de mise en œuvre (détail du plan en annexe). La mise en œuvre mobilise les quatre opérateurs historiques des investissements d’avenir et s’appuie sur une combinaison d’instruments, principalement sous forme de subventions.
 
@@ -191,7 +189,6 @@ un flux budgétaire de l’État vers les opérateurs, correspondant aux autoris
 [^3]: 3 Article 8 de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : articulation entre les flux budgétaires et opérationnels
 
@@ -212,7 +209,6 @@ Ces informations font l’objet d’un suivi extra-budgétaire dans le système 
 La mission mobilise plusieurs modalités de soutien dont les profils de versement et de retour sont hétérogènes : subventions, dotations décennales, avances remboursables, prêts et interventions en fonds propres.
 
 <!-- p. 15 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 15 -->
 
 Cette diversité d’instruments contribue à ce que les rythmes de décaissement soient structurellement différenciés selon les dispositifs. Les calendriers de versement peuvent s’étendre sur 10 à 20 ans pour des projets de recherche amont, tandis qu’ils sont plus courts, de trois à cinq ans, pour des projets industriels proches du marché. Hormis les dotations décennales finançant des projets de recherche et les interventions en fonds propres, qui sont décaissées en même temps que l’engagement, l’aide apportée aux projets est le plus souvent décaissée en trois à cinq ans.
 
@@ -244,7 +240,6 @@ Le tableau ci-dessous retrace l’exécution budgétaire des programmes de la mi
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - Une baisse des crédits dès la loi de finances initiale
 
@@ -284,7 +279,6 @@ Ces crédits votés représentaient en baisse de 32 % (-2,44 Md€) par rapport 
 La LFI pour 2025 marquait par conséquent un net recul par rapport aux crédits votés les années précédentes.
 
 <!-- p. 17 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 17 -->
 
 ###### Graphique n° 1 : évolution des CP votés en LFI, en M€
 
@@ -370,7 +364,6 @@ Source : SGPI
 L’augmentation des crédits ouverts au titre du programme 422 correspondait principalement à l’abondement du dispositif de fonds d’investissement national « Frontier venture » destiné à soutenir de jeunes entreprises par l’apport de capitaux propres. Une dernière tranche de 100 M€ en CP a été ouverte en 2025 afin de couvrir les engagements pris les années précédentes.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les crédits destinés aux dispositifs « territoires d’innovation », « démonstrateurs » et « nucléaire de demain » financés par le programme 422 ont par ailleurs été augmentés par rapport à la LFI 2024 afin de faire face aux engagements pris et à la montée en charge des projets soutenus.
 
@@ -422,7 +415,6 @@ D’importants mouvements ont été opérés en cours de gestion, qui ont condui
 [^1]: 1 000
 
 <!-- p. 19 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 19 -->
 
 ###### 1 - Les reports de crédits
 
@@ -458,7 +450,6 @@ En cours d’exercice, plusieurs mesures d’annulation sont intervenues pour un
 [^4]: 4 Décret n° 2025-1158 du 3 décembre 2025 portant transfert de crédits.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En intégrant le surgel, le montant annulé et bloqué atteint 1,94 Md€, soit 37 % de la ressource initiale. À titre de comparaison, aucune annulation de crédits n’avait été réalisée en 2023 et l’exercice 2024 avait connu des mesures de régulation d’une ampleur plus limitée, qui n’avaient porté que sur 17 % des crédits votés.
 
@@ -497,7 +488,6 @@ Si le programme 424 avait déjà été mobilisé lors des ajustements intervenus
 Comparativement à 2024, l’exercice 2025 ne se limite donc pas à une régulation conjoncturelle. Il constitue une inflexion marquée de la trajectoire annuelle des crédits, tant par son ampleur quantitative que par ses implications structurelles. Si les paiements aux bénéficiaires ont pu être assurés grâce à la mobilisation de la trésorerie des opérateurs (cf. infra), cette situation appelle une vigilance accrue sur la soutenabilité pluriannuelle des engagements pris au titre des investissements d’avenir.
 
 <!-- p. 21 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 21 -->
 
 ###### 4 - La récupération des reliquats
 
@@ -530,7 +520,6 @@ Plusieurs opérations de recyclage d’AE ont été réalisées en 2025, pour un
 [^5]: 5 Dans le cadre prévu par l’article 17 de la loi organique n°2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 - 91 M€ d’AE sur l’action Maturation de technologies, R&D, valorisation de la recherche du programme 424.
 
@@ -555,7 +544,6 @@ Au regard de la recommandation formulée dans la NEB 2024, la situation de 2025 
 [^6]: 6 Cour des comptes, Analyse de l’exécution budgétaire 2024, Mission Investir pour la France de 2030, avril 2025.
 
 <!-- p. 23 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 23 -->
 
 La question de l’information budgétaire et de la lisibilité pour le Parlement demeure toutefois un point d’attention. Si les rétablissements sont retracés en gestion, leur articulation avec la trajectoire pluriannuelle des crédits et avec la situation de trésorerie des opérateurs pourrait nécessiter une présentation consolidée afin d’éviter toute opacité entre mouvements extra-budgétaires et traduction budgétaire en loi de finances.
 
@@ -574,7 +562,6 @@ Source : SGPI
 Ces 2,05 Md€ d’AE représentent une capacité d’engagement significative concentrée sur un seul programme, ce qui accroît l’enjeu de priorisation des engagements futurs et renforce la nécessité d’un pilotage fin, en particulier dans un contexte de contrainte accrue sur les crédits de paiement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t136 pages=24 -->
 - **Titre** : Tableau n° 6 :  détail des AE disponibles, en M€
@@ -604,7 +591,6 @@ En intégrant ce surgel, les crédits effectivement mobilisables en fin de gesti
 Source : SGPI
 
 <!-- p. 25 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 25 -->
 
 Les mouvements réalisés en gestion n’ont pas fondamentalement modifié les équilibres au sein de la mission : le PIA 3 représentait ainsi 10 % des CP votés en LFI et 12 % des CP disponibles.
 
@@ -634,7 +620,6 @@ En 2025, aucune AE nouvelle n’a été ouverte en loi de finances initiale sur 
 [^7]: 7 Ce total est un solde net. Les AE consommées au titre de France 2030 s’élèvent à 563 M€ mais elles sont diminuées par l’annulation de 152 M€ d’AE intervenue en gestion sur le PIA 3, ce qui explique l’exécution nette de 412 M€ à l’échelle de la mission.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : Tableau n° 8 :  chronique de la consommation des AE, en M€
@@ -698,7 +683,6 @@ L’exécution 2025 des AE de la mission est intégralement portée par le plan 
 [^1]: 1 000
 
 <!-- p. 27 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 27 -->
 
 La mise en perspective pluriannuelle fait apparaître trois séquences distinctes : une phase d’engagement massif lors du lancement du plan (2021 et 2022), suivie d’une phase de normalisation en 2023. Enfin, une phase de stabilisation à un niveau nettement plus modéré est entamée depuis 2024.
 
@@ -750,7 +734,6 @@ En 2025, la mission a consommé 3,30 Md€ de CP sur 3,32 Md€ disponibles, soi
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : SGPI
 
@@ -800,7 +783,6 @@ a) Les CP du PIA 3
 Les programmes 421 à 423 ont consommé 388 M€ en 2025 pour 388 M€ disponibles, soit une consommation complète des crédits. Par rapport à 2024 (247 M€), l’exécution a augmenté de 141 M€ (+57 %). Cette hausse apparente doit être interprétée dans une logique de fin de cycle dans la mesure où les CP du PIA 3 relèvent désormais principalement du paiement aux bénéficiaires finaux et de la gestion des recettes associées, les enveloppes étant déjà très largement déléguées aux opérateurs depuis 2017.
 
 <!-- p. 29 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 29 -->
 
 ###### Graphique n° 9 : évolution des CP consommés dans le cadre du PIA 3, en M€
 
@@ -879,7 +861,6 @@ Source : SGPI
 [^1]: 1 000
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le SGPI explique cette contraction de la dépense principalement par la contrainte budgétaire et la recherche d’économies sur la mission en ajustant autant que possible les CP aux besoins des opérateurs.
 
@@ -934,7 +915,6 @@ Le plan national de relance et de résilience (PNRR) constitue la part des inves
 [^8]: 8 Les CP votés en LFI étaient par ailleurs en retrait de 416 M€ par rapport à la proposition formulée dans le projet de loi de finances pour 2025.
 
 <!-- p. 31 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 31 -->
 
 - contribuer aux transitions climatique (à hauteur de 37 % des dépenses du plan) et numérique (à hauteur de 20 %) ainsi qu’à la croissance potentielle, à la création d’emplois et à la résilience économique et sociale ;
 
@@ -955,7 +935,6 @@ La cinquième demande de paiement que présentera la France en 2026 pour un mont
 Les flux extrabudgétaires s’inscrivent en aval du cycle budgétaire et permettent de suivre les différentes étapes du versement des financements par les opérateurs aux bénéficiaires finaux. Ils sont constitués des engagements, déclenchés par la décision du Premier ministre, et des décaissements, correspondant aux versements effectifs vers les bénéficiaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : schéma simplifié des circuits financiers du plan France 2030
 
@@ -988,7 +967,6 @@ Les engagements comme les décaissements ont progressé de manière régulière 
 [^9]: 9 Comité de surveillance des investissements d’avenir, France 2030 : Lancement maîtrisé d’un plan d’investissement à impacts majeurs, juin 2023
 
 <!-- p. 33 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 33 -->
 
 ###### Graphique n° 12 : évolution des engagements et décaissements dans le cadre du PIA 3, en Md€
 
@@ -1037,7 +1015,6 @@ Au cours de l’exercice, les opérateurs ont décaissé 4,81 Md€ aux bénéfi
 Annoncé fin 2021 dans la continuité du plan France Relance, le plan France 2030 se démarque par la rapidité des engagements réalisés durant les premières années, qui témoigne de la volonté de déployer rapidement les dispositifs pour décaisser les financements.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : évolution des engagements et décaissements dans le cadre du plan France 2030, en Md€
 
@@ -1076,7 +1053,6 @@ La soutenabilité de la mission repose notamment sur la capacité à couvrir, da
 Pour le PIA 3, la totalité des AE (10,00 Md€) a été ouverte en 2017 et presque intégralement consommée en 2017 et 2018. Fin 2025, le cumul d’AE consommées s’élevait à 9,41 Md€, soit un taux de consommation de 94 %. Le solde d’AE à consommer était de 592 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 35 -->
 
 ###### Graphique n° 14 : consommation des AE du PIA 3, en Md€
 
@@ -1142,7 +1118,6 @@ AE consommées Cumul AE consommées
 Source : SGPI
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - Un encours d’AE restant à couvrir encore élevé sur France 2030
 
@@ -1179,7 +1154,6 @@ Source : SGPI
 Sur le plan France 2030, les CP exécutés cumulés atteignaient 21,97 Md€ fin 2025 pour 48,91 Md€ d’AE consommées. En conséquence, 45 % des AE consommées depuis le lancement du plan ont été couverts par des CP.
 
 <!-- p. 37 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 37 -->
 
 ###### Graphique n° 17 : AE restant à couvrir au titre du plan France 2030, en Md€
 
@@ -1214,7 +1188,6 @@ Le calibrage des CP vise à assurer la continuité de paiement des dispositifs t
 Les trajectoires successives transmises depuis 2023 montrent cependant la difficulté à anticiper l’exécution annuelle des CP et le report progressif de la charge à 2028 et au-delà.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : consommation projetée et réalisée des CP, en Md€
 
@@ -1257,7 +1230,6 @@ La trésorerie s’établissait fin 2025 à 4,96 Md€, dont 4,15 Md€ au titre
 Cette trésorerie doit toutefois être mise en regard des décaissements, qui ont diminué de 2,26 Md€ entre 2024 et 2025, soit un recul supérieur à celui de la trésorerie. Par conséquent, la trésorerie équivalait à 383 jours de décaissements en 2024 et 422 jours en 2025.
 
 <!-- p. 39 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 39 -->
 
 ###### Graphique n° 19 : trésorerie des opérateurs au titre de la mission, en Md€ et en jours de décaissements
 
@@ -1332,7 +1304,6 @@ Cette trésorerie, constituée par des CP versés sur les comptes des opérateur
 En revanche, une trésorerie durablement excédentaire soulève plusieurs enjeux de pilotage. Elle réduit d’abord la lisibilité de l’exécution en dissociant davantage les CP exécutés et les décaissements. Elle peut ensuite conduire à immobiliser des crédits qui auraient pu être ouverts plus tard. Enfin, elle expose, à l’inverse, à un risque de tension si une régulation budgétaire intervient alors que les décaissements accélèrent et que les marges de trésorerie sont faibles.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La réponse à ces enjeux relève d’un pilotage plus fin et plus réactif de la trésorerie et des CP, qui peut mobiliser deux leviers complémentaires :
 
@@ -1361,7 +1332,6 @@ Pour chacune des missions concernées, il présente notamment :
 [^10]: 10 Le « jaune » budgétaire relatif à la mise en œuvre et au suivi des investissements d’avenir.
 
 <!-- p. 41 -->
-<!-- entete-page: L’ANALYSE DE L’EXÉCUTION 2025 41 -->
 
 - les objectifs poursuivis et les résultats attendus et obtenus, mesurés au moyen d’indicateurs précis dont le choix est justifié ;
 
@@ -1386,7 +1356,6 @@ L’information relative à l’ensemble des investissements réalisés n’est 
 [^11]: 11 Flux budgétaire : les dépenses de l’État vers les opérateurs sont suivies dans le cadre de procédure budgétaire annuelle. 12 Flux extra-budgétaire : les dépenses depuis l’opérateur vers les bénéficiaires finaux sont suivies avec une comptabilité ad hoc et font l’objet d’un reporting trimestriel à destination du Parlement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Ainsi que la Cour le notait dans la précédente note d’exécution budgétaire, la mise en libre accès, sous un format exploitable, de la liste des bénéficiaires avec les montants, la répartition par type de financement (subvention, avance remboursable, etc.), l’état d’avancement du projet (en cours, terminé, annulé) et les retours attendus (financiers et extra-financiers), en prenant soin de retirer les informations protégées par le secret des affaires, permettrait une meilleure information au Parlement ainsi qu’aux citoyens. Le SGPI considère néanmoins que la communication d’une liste exhaustive de tous les projets d’investissement ne serait pas lisible, sachant qu’il y a, à ce jour, un peu plus de 7 500 projets pour France 2030 uniquement, et n’aurait aucune portée analytique. La liste des bénéficiaires associée aux montants d’aide perçus pourrait a minima être intégrée à la remontée d’information trimestrielle transmise au Parlement.
 
@@ -1413,7 +1382,6 @@ Parallèlement à cette maquette de performance, le SGPI a en effet élaboré un
 [^13]: 13 PIA 4 inclus. 14 Produire 20 biomédicaments, deux millions de véhicules électriques et hybrides, etc.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - des indicateurs transversaux à l’ensemble des projets (indicateurs socles) mesurant leur impact sur les grands objectifs sociétaux du plan (innovation, développement économique, capital humain, rayonnement scientifique, transition écologique et environnementale, autonomie stratégique, mixité).
 
@@ -1456,7 +1424,6 @@ La convention commune du 10 avril 2021 régissant le fonctionnement du plan Fran
 [^18]: 18 Le projet Nuward (EDF), financé à hauteur de 300 M€, n’est pas concerné par l’obligation d’ESE car il recouvre la réalisation d’études. 19 Crée en 2010 par le législateur dans le cadre de la mise en place du premier programme pour les investissements d’avenir (PIA), il est composé de 4 parlementaires et 10 personnes qualifiées. 20 Le dernier rapport d’étape du CSIA a été publié en 2023. Un prochain rapport est attendu en 2026. 21 Elle dispose que « les études à entreprendre et la part des crédits à affecter à chacune d’elles sont décidées par le secrétariat général pour l’investissement. Les gestionnaires assurent la mise en œuvre des mesures validées ». 22 Les travaux d’évaluation sont le plus souvent externalisés. 23 La programmation 2024-2026 comprend deux axes : 1/la production d’une vingtaine de modules évaluatifs quantitatifs selon trois grandes finalités d’impacts : le développement économique et la croissance, le leadership scientifique, technologique et industriel et la décarbonation et la transition environnementale ; 2/la revue d’avancement de chacun des 10 objectifs et leviers de France 2030.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Malgré ces progrès, le SGPI ne dispose pas encore d’outils assez robustes pour procéder à l’évaluation in itinere du plan, et, le moment venu, pour réaliser l’évaluation ex post. L’automatisation dans le système d’information NEXT-Sise de la remontée des données des projets est récente : avant 2024, ces remontées s’effectuaient par le biais de messages électroniques et de fichiers Excel. Par ailleurs, cet outil, sur lequel repose le suivi des indicateurs, n’est pas encore pleinement déployé et les enrichissements prévus pour 2026 (automatisation de la remontée des retards, échecs, arrêts et fins de projets, précision du coût total des projets et des co-financements, caractérisation des résultats obtenus par rapport à la cible initiale) sont essentiels pour permettre au SGPI de mesurer le déploiement du plan et l’atteinte des résultats attendus.
 
@@ -1503,7 +1470,6 @@ Depuis 2021, plus de 7 500 projets ont été contractualisés. Les notes obtenue
 [^27]: 27 La taxonomie européenne désigne une classification des activités économiques ayant un effet favorable sur l’environnement. 28 Montants ayant fait l’objet d’une décision du Premier ministre.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 20 : notes moyennes (sur 2) des projets selon les axes environnementaux (2024 et 2025)
 
@@ -1564,7 +1530,6 @@ Afin de fiabiliser les informations déclarées et d’augmenter le taux de comp
 Toutefois le SGPI ne dispose pas d’information spécifique remontée par les opérateurs pour attester du caractère effectif du respect du critère DNSH, ni du détail des grilles d’impacts renseignées par les lauréats. Comme le soulignait la Cour dans la précédente note d’analyse de l’exécution budgétaire, ces grilles sont remplies sur la base de données déclaratives et devraient faire l’objet de contrôles indépendants de la part des opérateurs et du SGPI. Sur la base d’un échantillonnage tenant compte du niveau d’investissement de l’État, des contrôles pourraient être menés sur l’ensemble de la chaîne allant de l’analyse des informations contenues dans la grille à la mise en œuvre concrète des projets.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Cette grille ne s’applique pas à l’ensemble des projets du plan France 2030. C’est notamment le cas des aides dites de « guichet » (aides distribuées dans le cadre des leviers transversaux du plan, notamment pour soutenir les start-ups30), pour lesquelles Bpifrance a mis en place un indicateur simplifié. Son taux de complétude est de 29% seulement. Le SGPI n’a pas mis en place de contrôle de la fiabilité des données renseignées.
 
@@ -1611,7 +1576,6 @@ Il est toutefois prévu que cette part diminue en 2026, pour passer à 35 % ce q
 [^33]: 33 Dépenses favorables : Cette catégorie recouvre trois types de dépenses : - les dépenses ayant un objectif environnemental principal ou participant directement à la production d’un bien ou service environnemental (éco-activité). Note 3 - les dépenses sans objectif environnemental mais ayant un impact indirect avéré. Note 2 - les dépenses favorables mais à l’impact controversé en présence notamment d’effets de court terme favorables pouvant présenter un risque de verrouillage technologique à long terme. Note 1 34 Dépenses neutres : dépense sans effet significatif sur l’environnement. Note 0 35 Dépenses non cotées : L’état actuel des connaissances scientifiques ne permet pas d’évaluer de manière consensuelle l’impact environnemental de la dépense et/ou l’évaluation est rendue impossible du fait du manque de données disponibles sur la dépense. Aucune note. 36 Rapport sur la stratégie pluriannuelle des financements de la transition écologique et de la politique énergétique nationale (SPAFTE), PLF 2025, p.40. 37 Rapport sur l’impact environnemental du budget vert de l’État, PLF 2026, p 31.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La part de CP neutres, qui est restée relativement stable en 2025 par rapport à 2024 et qui devrait croître en 2026, correspond à des dispositifs relatifs aux domaines de la santé, du spatial, des industries culturelles et créatives, de l’enseignement, de la robotique et électronique, ainsi qu’une partie du soutien « structurel ».
 
@@ -1668,7 +1632,6 @@ Pour les fonds de fonds, la cotation s’est faite au niveau des fonds soutenus 
 [^38]: 38 Fonds national d’amorçage 3 39 Il s’agit du règlement (UE) 2019/2088 Sustainable Finance Disclosure Regulation (SFRD) du Parlement européen et du Conseil du 27 novembre 2019 concernant les informations à fournir en matière de développement durable dans le secteur des services financiers (dit règlement SFDR ou règlement Disclosure). 40 La classification SFDR distingue trois types de produits financiers : les « article 9 » qui visent un objectif d’investissement durable, les « article 8 » qui intègrent des critères ESG, et les « article 6 » qui n’ont pas d’objectif durable ni de prise en compte des critères ESG.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 S’agissant du suivi des impacts environnementaux, la grille d’impacts qui a été mise en place pour mesurer l’impact des projets au moment de leur candidature (ex-ante) sera également appliquée en suivi, à mi-parcours des projets. Elle sera mise à jour enfin au moment de la clôture des projets.
 
@@ -1707,7 +1670,6 @@ Quinze FSPJ sont actuellement utilisés pour mettre en œuvre certaines actions 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t114 pages=56 -->
 | Programme | Nom | AE | CP |  | Engagé (au T3) | Décaissé (T4) |
@@ -1763,7 +1725,6 @@ Le Procureur général près la Cour des comptes a par ailleurs adressé, le 17 
 Le SGPI n’a en effet pas mis en place l’ensemble des mesures nécessaires pour s’assurer que l’ensemble des créances dues étaient effectivement recouvrées par les opérateurs puis versées en totalité sur les comptes de l’État. Il a une très faible visibilité sur les procédures et outils des opérateurs (suivi des retours, recouvrement, contrôle interne), qui ne sont pas audités par le SGPI, ainsi que sur leurs performances de recouvrement. L’ADEME a de son propre chef engagé un travail d’analyse des retours financiers sur un périmètre restreint de projets terminés42, concluant à un taux de recouvrement de 51%.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le SGPI s’est engagé, en réponse à la communication du Procureur général, à mener un certain nombre d’actions afin de remédier à ces carences.
 
@@ -1800,7 +1761,6 @@ La Cour formule les recommandations suivantes :
 Annexe n° 1 : suivi des recommandations antérieures ................................................................ 62
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t145 pages=62 -->
 - **Titre** : Annexe n° 1 :  suivi des recommandations antérieures
@@ -1826,7 +1786,6 @@ LES AUTRES MOYENS CONSACRÉS PAR L’ÉTAT AUX INVESTISSEMENTS D’AVENIR ET LEU
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- p. 65 -->
 

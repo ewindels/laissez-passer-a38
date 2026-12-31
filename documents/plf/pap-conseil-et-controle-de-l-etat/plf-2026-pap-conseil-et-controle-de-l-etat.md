@@ -136,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Conseil et contrôle de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -167,7 +166,6 @@ Les juridictions financières soutenues par le programme comportent plusieurs en
 Le programme 165 « Conseil d’État et autres juridictions administratives » regroupe les moyens affectés au Conseil d’État, aux cours administratives d’appel, aux tribunaux administratifs, à la Cour nationale du droit d’asile et au Tribunal du stationnement payant.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 Les juridictions administratives ont, par leur double finalité juridictionnelle et consultative, pour objectif de garantir le respect du droit par l’administration. Cette mission inclut le jugement des différends opposant l’administration et les administrés, le conseil aux autorités publiques dans l’élaboration des projets de loi et d’ordonnance ainsi que des principaux décrets, et la réalisation d’études et d’expertises juridiques à la demande du Gouvernement ou à l’initiative du Conseil d’État. Ainsi, le programme 165, support budgétaire de ces juridictions, est un des vecteurs essentiels de l’État de droit dans notre pays.
 
@@ -194,7 +192,6 @@ L’année 2026 consolidera cette démarche de modernisation des juridictions fi
 ##### PROGRAMME 165 « CONSEIL D’ÉTAT ET AUTRES JURIDICTIONS ADMINISTRATIVES » La juridiction administrative mène depuis plusieurs années une politique ambitieuse de modernisation de son organisation et de ses méthodes de travail.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 Le renforcement des moyens alloués au cours des dernières années, avec l’engagement des magistrats et agents de greffe, a permis d’atteindre puis de dépasser l’objectif assigné à la juridiction administrative de ramener à un an le délai prévisible moyen de jugement. Au début des années 2000, ce délai était d’environ deux ans en première instance et de plus de trois ans en appel. La réduction est d’autant plus remarquable que de 2000 à 2024, les entrées contentieuses en données nettes ont progressé de 147 % en première instance et de 91 % en appel.
 
@@ -215,7 +212,6 @@ La Commission du contentieux du stationnement payant est devenue au 1er janvier 
 L’indicateur 2.1 « suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes » permet de mesurer tant l’audience et la pertinence des recommandations formulées par les juridictions financières, que l’implication des pouvoirs publics dans leur mise en œuvre.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 ##### Indicateur 1.1 : Suites données aux recommandations de la Cour et des chambres régionales et territoriales des comptes (P164)
 
@@ -249,7 +245,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -305,7 +300,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -367,7 +361,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -410,7 +403,6 @@ L’évolution de cet indicateur reflète l’évolution de la performance de la
 # PROGRAMME 165 : Conseil d'État et autres juridictions administratives
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -437,7 +429,6 @@ En dépit de ces résultats, qui peuvent être jugés satisfaisants, la situatio
 Durant l’année 2024, la Cour nationale du droit d’asile a maintenu un haut niveau d’activité juridictionnelle en tenant 5 414 audiences et en rendant 61 593 décisions alors qu’elle a été saisie de 56 497 recours.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 17 -->
 
 Elle a ainsi réduit son stock global de 15 % (22 194 en 2024 contre 26 132 en 2023) alors que le stock des affaires de plus d’un an s’élève à 10 %. De plus, son délai global de jugement a été réduit de 24 jours (5 mois et 9 jours en 2024 contre 6 mois et 3 jours en 2023).
 
@@ -460,7 +451,6 @@ Au titre de la prévention du contentieux, le Conseil d’État poursuit son act
 ##### INDICATEUR 2.1 : Taux d'annulation des décisions juridictionnelles
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 3 : Améliorer l'efficience des juridictions
 
@@ -473,7 +463,6 @@ Au titre de la prévention du contentieux, le Conseil d’État poursuit son act
 ##### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -521,7 +510,6 @@ Le délai prévisible moyen de jugement devant le Tribunal du stationnement paya
 Au Conseil d’État, le délai moyen constaté de jugement des affaires pour 2023 et 2024 ont été inférieurs de 1 mois et 22 jours par rapport à la cible en raison du volume des référés sur lesquels le juge statue dans des délais courts selon une procédure adaptée à l’urgence (6 % des décisions contentieuses en 2023-2024). Dès lors, au regard des règles de procédures contentieuses ordinaires (avec des délais procéduraux d’instruction incompressibles comprenant notamment un délai de production du mémoire complémentaire de 3 mois) et compte-tenu de la part importante des pourvois en cassation dans l’ensemble des contentieux enregistrés (66,3 % en 2024, 64,8 % en 2023), la cible du délai moyen constaté de jugement des affaires est maintenue à 9 mois pour les trois années à venir.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 Dans les cours administratives d’appel, le délai de jugement s’est amélioré en 2024 de 4 jours par rapport à 2023. Cependant, ce délai devrait augmenter dans les années à venir. En effet, si la suppression de l’appel dans de nombreux contentieux a pu contribuer ponctuellement à modérer le nombre d’affaires dont les cours sont saisies, les entrées devraient repartir à la hausse et entraîner un allongement des délais de jugement.
 
@@ -562,7 +550,6 @@ Mode de calcul :
 Pour chaque niveau de juridiction, la proportion d’affaires en stock enregistrées depuis plus de deux ans correspond au nombre de dossiers enregistrés depuis plus de deux ans, divisé par le nombre total de dossiers en stock en fin d’année.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 Pour la Cour nationale du droit d’asile et pour le Tribunal du stationnement payant la proportion d’affaires en stock enregistrées depuis plus d’un an correspond au nombre de dossiers enregistrés depuis plus d’un an, divisé par le nombre total de dossiers en stock en fin d’année.
 
@@ -583,7 +570,6 @@ Au Tribunal du stationnement payant, la proportion d’affaires enregistrées de
 L’effort de productivité demandé à la juridiction administrative ne doit pas se traduire par des décisions juridictionnelles de moindre qualité. Le respect de cet objectif est mesuré, pour chaque niveau de juridiction, grâce au suivi d’indicateurs de taux d’annulation des décisions juridictionnelles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -628,7 +614,6 @@ Ces chiffres traduisent une qualité constante de la justice administrative de p
 Le taux d’annulation par le Conseil d’État des décisions de la Cour nationale du droit d’asile a été supérieur à l’objectif fixé en 2024 en passant de 5,9 % en 2023 à 7,3 % en 2024, avec une légère hausse du nombre de décisions donnant satisfaction partielle ou totale (passant de 40 à 43) contre une baisse plus importante du nombre de décisions rendues par le Conseil d’État (de 668 à 592). Ce taux devrait se rapprocher des prévisions fixées sur 2026-2028.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 S’agissant du Tribunal du stationnement payant, le taux d’annulation de ses décisions par le Conseil d’État est faible et devrait rester stable à moins de 10 % des décisions infirmant partiellement ou totalement la décision rendue par le Tribunal.
 
@@ -680,7 +665,6 @@ Le nombre d’affaires réglées par membre du Conseil d’État affecté à la 
 Dans les cours administratives d’appel, la cible fixée pour 2024 n’a pu être atteinte en raison, notamment, de l’apurement de dossiers plus complexes et plus longs à juger. Le maintien de la cible à 135 affaires par magistrat est un objectif ambitieux qu’il conviendra de réexaminer périodiquement en fonction notamment des modifications de la structure du contentieux. Dans les tribunaux administratifs, le nombre de dossiers traités par magistrat a dépassé la cible de 280 en 2023 (meilleur résultat jamais atteint pour cet indicateur) et en 2024. Toutefois, de manière prudente, la cible fixée pour 2025 est reconduite jusqu’en 2028.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 À la Cour nationale du droit d’asile, le nombre d’affaires traitées s’est élevé à 204 par rapporteur en 2024, ce qui est inférieur à l’objectif fixé. La réforme de la Cour et la création de chambres territoriales, à compter du 1er septembre 2024, devraient permettre d’améliorer cet indicateur en facilitant l’audiencement des affaires et en réduisant le taux de renvoi.
 
@@ -731,7 +715,6 @@ Au Conseil d’État, le nombre d’affaires réglées par agent de greffe est d
 La productivité des agents de greffe des tribunaux administratifs et cours administratives est corrélée à l’activité des juridictions : stable dans les cours administratives d’appel entre 2023 et 2024, elle est en hausse dans les tribunaux administratifs où le nombre d’affaires traitées dépasse la cible fixée. Les cibles fixées pour les cours administratives d’appel et les tribunaux administratifs en 2025 sont reconduites jusqu’en 2028. Pour la Cour nationale du droit d’asile le nombre d’affaires réglées par ses agents est directement corrélé à l’activité de la Cour. La réforme de la Cour et la création de chambres territoriales à compter du 1er septembre 2024 devraient permettre d’améliorer cet indicateur en facilitant l’audiencement des affaires et en réduisant le taux de renvoi.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 Pour le Tribunal du stationnement payant, les cibles du PAP 2025 sont maintenues sur 2026-2028.
 
@@ -767,7 +750,6 @@ Nombre de textes examinés par les sections administratives du Conseil d’État
 Malgré le dépassement des objectifs fixés sur les dernières années, la difficulté de déterminer des objectifs globaux normés dans ce domaine, au regard de la grande hétérogénéité des textes examinés, conduit à maintenir un objectif plancher de 95 % des lois et ordonnances et de 90 % des décrets examinés en moins de deux mois par les sections administratives du Conseil d’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -824,7 +806,6 @@ Malgré le dépassement des objectifs fixés sur les dernières années, la diff
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 <!-- tableau id=p027-t222 pages=27 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -877,10 +858,8 @@ Malgré le dépassement des objectifs fixés sur les dernières années, la diff
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 ## Justification au premier euro
 
@@ -909,7 +888,6 @@ Les progressions des crédits de titre 2 intègrent l’évolution tendancielle 
 Concernant les crédits hors titre 2, les autorisations d’engagement (AE) 2026 sont en hausse de 21,1 M€ par rapport aux autorisations d’engagement de 2025, essentiellement en raison du renouvellement de certains baux. Les crédits de paiement (CP) 2026, dont le montant s’élève à 105,4 M€, sont en diminution par rapport aux CP 2025. Cette évolution est liée, d’une part au fait que la dotation 2025 contenait les paiements de projets majeurs, qui arriveront à leur terme à compter de 2026 (opérations de relogement de la Cour nationale du droit d’asile et du tribunal administratif de Montreuil, des services du secrétariat général du Conseil d’État ou encore du tribunal administratif de Guyane), d’autre part à des mesures d’économie sur l’ensemble des postes de dépenses.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DU PERIMETRE DU PROGRAMME
 
@@ -960,7 +938,6 @@ En 2026, le plafond d’emplois est fixé à 4 498 ETPT. Il tient compte de l’
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Le schéma d’emplois du programme est neutre pour l’année 2026.
 
@@ -1008,7 +985,6 @@ Les emplois inscrits en « Administration centrale » correspondent aux membres 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 Action 1 : Fonction juridictionnelle – Conseil d’État
 
@@ -1051,7 +1027,6 @@ Ratios gestionnaires / effectifs gérés Effectifs gérés
 intégralement
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t107 pages=33 -->
 |  |  | (inclus dans le plafond d’emplois) |
@@ -1099,7 +1074,6 @@ Contrairement aux éléments présentés pour le PAP 2025, les agents de greffe 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 1,2 M€ au titre du versement de l’allocation d’aides au retour à l’emploi pour 250 bénéficiaires.
 
@@ -1157,7 +1131,6 @@ Les montants inscrits dans la ligne « Autres » de la rubrique « Autres variat
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Les coûts moyens d’entrée et de sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d’emplois du programme, aux modalités de recrutement ainsi qu’à l’exigence de mobilité qu’implique la carrière des membres du Conseil d’État et des magistrats administratifs. Les entrées des catégories B et C se rapportent en partie à des personnels dont la carrière est plus avancée que les personnes concernées par les sorties, notamment pour les agents de greffe.
 
@@ -1192,7 +1165,6 @@ Les mesures catégorielles intègrent l’extension en année pleine de la réfo
 La ligne « Autres » comprend notamment les chèques cadeaux Noël, la médecine de prévention, les matériels et transports liés au handicap, les frais de fonctionnement de la Fondation d’Aguesseau, ainsi que des bourses d’études.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits d’action sociale du programme 165 (1,76 M€ prévus en 2026) concernent les membres et agents du Conseil d’État, les agents de la Cour nationale du droit d’asile et les membres du corps des tribunaux administratifs et des cours administratives d’appel. Les dotations en faveur des agents de greffe des tribunaux administratifs et des cours administratives d’appel, qui relèvent statutairement du ministère de l’Intérieur, sont portées par le budget de ce dernier.
 
@@ -1235,7 +1207,6 @@ La direction de l’équipement poursuit ses efforts en matière de recherche d�
 La direction des systèmes d’information s’efforce malgré les contraintes budgétaires de maintenir à un haut niveau de qualité l’ensemble des outils mis à disposition des agents et n’a de cesse de développer un support utilisateur performant.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ### Dépenses pluriannuelles
 
@@ -1273,7 +1244,6 @@ La direction des systèmes d’information s’efforce malgré les contraintes b
 Le montant prévisionnel des engagements non soldés au 31/12/2025 est évalué à 99,9 M€. Il est principalement constitué des AE couvrant, après 2025, la durée ferme des baux en cours des juridictions administratives (60 M€), les dépenses relatives à l’immobilier (25 M€), les opérations lancées en matière de projets informatiques (8,5 M€) et les divers engagements pluriannuels (6,4 M€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1307,7 +1277,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 #### ACTION (12,6 %)
 
@@ -1354,7 +1323,6 @@ Les magistrats sont assistés par des agents de greffe qui assurent notamment la
 L’action 3 recouvre l’ensemble de l’activité contentieuse des tribunaux administratifs. Ils sont les juges administratifs de droit commun en premier ressort des litiges administratifs.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 Il existe 42 tribunaux, dont 31 en France métropolitaine (Amiens, Bastia, Besançon, Bordeaux, Caen, Cergy-Pontoise, Châlons-en-Champagne, Clermont-Ferrand, Dijon, Grenoble, Lille, Limoges, Lyon, Marseille, Melun, Montpellier, Montreuil, Nancy, Nantes, Nice, Nîmes, Orléans, Paris, Pau, Poitiers, Rennes, Rouen, Strasbourg, Toulon, Toulouse, Versailles), auxquels s’ajoutent 11 tribunaux administratifs d’outre-mer (Guyane, Martinique, La Réunion, Nouvelle-Calédonie, Guadeloupe, Saint-Pierre-et-Miquelon, Polynésie française, Mayotte, Wallis et Futuna, Saint-Barthélemy et Saint-Martin).
 
@@ -1384,7 +1352,6 @@ Le Conseil d’État assure un rôle de conseiller juridique pour le Gouvernemen
 Le Conseil d’État peut, par ailleurs, être consulté par le Gouvernement sur toute question ou difficulté d’ordre juridique ou administratif. L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente.
 
@@ -1418,7 +1385,6 @@ La fonction « services rendus aux administrations de l’État et des collectiv
 - les magistrats et agents de greffe des tribunaux administratifs qui assurent la désignation des commissaires-enquêteurs et la taxation de leurs frais.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (23,6 %)
 
@@ -1469,7 +1435,6 @@ Les dépenses de fonctionnement hors frais de justice résultent, d’une part, 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 La juridiction administrative s’inscrit dans une démarche de maîtrise de ses dépenses de fonctionnement. Ainsi, la recherche systématique d’économies, obtenue notamment grâce à la renégociation des baux, la professionnalisation de l’achat public et la dématérialisation des procédures avec la mise en œuvre de Télérecours, permet de limiter l’évolution des dépenses de titre 3 malgré l’augmentation régulière de l’activité des juridictions, et donc des frais de justice, l’accroissement des charges locatives et l’inflation.
 
@@ -1486,7 +1451,6 @@ Le montant prévisionnel 2026 de ces dépenses s’élève à 4,20 M€ en AE et
 - en matière d’équipement et de transports (0,20 M€ d’AE et 0,17 CP), l’achat de matériels divers et le remplacement de véhicules de service.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (9,7 %)
 
@@ -1514,7 +1478,6 @@ La CNDA est une juridiction administrative unique, à caractère national, qui j
 - d’autre part, la poursuite du mouvement de modernisation (informatisation, dématérialisation) de son organisation afin notamment de faire face à l’augmentation du contentieux.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 #### ACTION (1,7 %)
 
@@ -1542,7 +1505,6 @@ Implanté à Limoges (Haute-Vienne), le tribunal est composé de magistrats admi
 # PROGRAMME 126 : Conseil économique, social et environnemental
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1565,7 +1527,6 @@ Concernant la participation citoyenne, le CESE a mis en place une stratégie de 
 S’agissant de rayonnement de l’institution au-delà des travaux et de la participation citoyenne, en contribuant au débat public, le CESE poursuivra en 2026 trois types d’actions. Tout d’abord, organiser des évènements, ouverts à tous, en lien avec les travaux et l’actualité (ex. Quartiers urbains populaires : quelles solutions ou la prévention en santé : passons aux actes en 2025). Ensuite, renforcer ses liens avec les deux assemblées parlementaires : suivi de l’agenda parlementaire pour le choix de ses thèmes de travail, amélioration de la communication autour de ses avis auprès des parlementaires, organisation de rendez-vous réguliers avec les parlementaires et leurs assistants. Enfin, cette stratégie de rayonnement se traduit par le développement des échanges avec les CESER, la mise en place d’un ERASMUS des sociétés civiles (programme d’échange avec les CESE européens) ou l’accompagnement de pays candidats à l’entrée dans l’Union Européenne dans la mise en place d’institution similaire.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 En parallèle, le CESE continuera en 2026 à améliorer la performance de sa gestion, en s’appuyant notamment sur le rapport de la Cour des comptes de juillet 2025 : développement du contrôle interne, mise en place d’une démarche de maîtrise des risques, modernisation de ses outils métiers, certification des comptes. Le CESE a lancé à l’automne 2023 un programme pluriannuel d’investissement, financé sur les ressources propres et la trésorerie de l’institution, qui couvre l’immobilier (Palais d’Iéna) et l’informatique. S’agissant de l’immobilier, après l’achèvement de la phase d’études et de tests, les travaux de réfection de la salle Hypostyle, principal projet, commenceront au printemps 2026. Sur le plan informatique, le CESE poursuivra la mise en œuvre de son plan sécurisation des systèmes d’information et de modernisation de ses pratiques et de ses outils (outil de gestion des amendements, portail applicatif des membres, changement de SI RH, etc.).
 
@@ -1590,7 +1551,6 @@ L’année 2026 sera enfin marquée par le changement de mandature (fin avril). 
 ##### INDICATEUR 3.1 : Interagir avec les territoires
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1634,7 +1594,6 @@ Les saisines issues d’une pétition citoyenne sont prises en compte dans les s
 Source des données : direction des services consultatifs.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1674,7 +1633,6 @@ Après une année 2024 exceptionnelle en termes de participation citoyenne, avec
 À compter de 2027, le CESE entend retrouver un tendanciel réhaussé avec 30 % de ses travaux associant des citoyens, indépendamment des conventions citoyennes, en poursuivant et déclinant dans diverses modalités l’association des citoyens, en fonction des thématiques, aux travaux du CESE.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1717,7 +1675,6 @@ Ce suivi est illustré notamment par deux postes d’émissions carbone inhéren
 - sous-indicateur 2.1.1 « impact carbone des déplacements ». Les membres du CESE sont amenés à se déplacer, pour les besoins de leurs travaux, que ce soit pour venir siéger au palais d’Iéna (avec une représentation géographique vaste des membres y compris en Outre-mer), nourrir leurs avis d’éléments de terrain (en dehors du territoire métropolitain) ou encore assurer la représentation internationale de l’institution. La participation citoyenne engendre également des frais de déplacement.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 - sous-indicateur 2.1.2 « bilan carbone du bâtiment ». L’État met à disposition du CESE le palais d’Iéna, bâtiment classé au titre des monuments historiques.
 
@@ -1763,7 +1720,6 @@ S’agissant de l’impact carbone du bâtiment, indicateur 2.1.2, la projection
 Le CESE, dans sa mission de nourrir le débat public et dans sa volonté de prendre en compte la diversité des situations territoriales dans cette mission, développe ses liens avec les instances consultatives des collectivités locales. Ainsi, le sous-indicateur 3.1.1 suit le pourcentage des travaux annuels associant de telles instances, selon trois modalités : la participation de membres de ces instances aux travaux du CESE ; les contributions écrites ou orales (auditions) de ces instances aux travaux du CESE ; les aller-vers, c’est-à-dire les déplacements des formations de travail du CESE auprès de ces instances.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1790,7 +1746,6 @@ Nota bene : l’indicateur ne permet pas de comptabiliser les cas fréquents où
 L’évolution du sous-indicateur 3.1.1 traduit la volonté du CESE d’associer les instances consultatives territoriales à au moins la moitié de ses travaux.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1823,7 +1778,6 @@ L’évolution du sous-indicateur 3.1.1 traduit la volonté du CESE d’asso
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t222 pages=56 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1866,7 +1820,6 @@ L’évolution du sous-indicateur 3.1.1 traduit la volonté du CESE d’asso
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 ## Justification au premier euro
 
@@ -1899,7 +1852,6 @@ Les indemnités des conseillers et des personnalités associées sont définies 
 Pour couvrir les frais inhérents à leur mandat (déplacement, hébergement, restauration, équipement informatique…), les membres perçoivent par ailleurs une indemnité représentative de frais dont le montant diffère selon l’origine géographique. L’usage de cette indemnité est contrôlé et chaque dépense doit être justifiée.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -1948,7 +1900,6 @@ Le schéma d’emploi, de -2 ETP, reposera sur le non-renouvellement d’un agen
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t133 pages=59 -->
 - **Unité** : (en ETP)
@@ -1988,7 +1939,6 @@ L’indicateur est calculé sur la base du ratio entre le nombre de personnes ge
 - au numérateur, sont comptabilisés les effectifs « gérants » (8 ETP avant retraitement) de l’ensemble des personnels, sous et hors plafond d’emplois, intégralement ou partiellement gérés. Pour rendre compte dans le calcul des spécificités de la gestion des ressources humaines, un coefficient de 75,84 % correspondant aux seuls effectifs gérés inclus dans le plafond d’emplois a été appliqué aux effectifs « gérants ». Il convient de souligner que le Conseil économique, social et environnemental assure l’intégralité de la fonction paie, au-delà des opérations de pré-liquidation de la paie. Le CESE a par ailleurs des fonctions élargies en matière de retraite. Le numérateur ainsi retraité pour les effectifs « gérants » à 6,07 ETP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t120 pages=60 -->
 | Ratios effectifs gestionnaires / effectifs gérés |  | Effectifs intégralement gérés (inclus dans le plafond d’emplois) |
@@ -2024,7 +1974,6 @@ L’indicateur est calculé sur la base du ratio entre le nombre de personnes ge
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 253.584 € au titre du versement de l’allocation d’aides au retour à l’emploi pour 14 bénéficiaires. Ce nombre élevé rapporté aux effectifs du CESE s’explique par la fin des contrats cours recrutés en renfort pour l’organisation de la convention citoyenne sur les temps de l’enfant ainsi que par l’impact du changement de mandature sur les effectifs du cabinet de la présidence du CESE.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t147 pages=61 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -2070,7 +2019,6 @@ Les montants inscrits dans la ligne « Autres » de la rubrique « rebasage de d
 Les montants inscrits dans la ligne « Prestations sociales » de la rubrique « Autres variations des dépenses de personnels » portent principalement sur l’indemnisation des anciens membres du cabinet du Président (153.708 €), modulo la baisse du coût de l’indemnisation d’autres bénéficiaires, certains arrivant en fin de droit en 2026 (-99 864 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t154 pages=62 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -2105,7 +2053,6 @@ Aucune mesure catégorielle n’est prévue en 2026.
 La rubrique « Autres » correspond à diverses dépenses d’action sociale (bourses d’études, chèques cadeaux de Noël, et la médecine de prévention).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ### Dépenses pluriannuelles
 
@@ -2141,7 +2088,6 @@ La rubrique « Autres » correspond à diverses dépenses d’action sociale (bo
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2174,7 +2120,6 @@ Enfin, le CESE poursuit et renforce son action en Europe comme à l’internatio
 Le CESE est également membre du bureau de l’association internationale des conseils économiques et sociaux (qui travaille en lien avec l’Organisation internationale de la francophonie, ainsi que le conseil économique et social des Nations unies), de même que du bureau de l’union des conseils économiques et sociaux francophones (UCESIF). En 2026, l’UCESIF travaillera sur les sujets liés à la coopération économique, la gouvernance internationale de l’eau ainsi que sur la relation Europe-Afrique. Enfin, le CESE appuiera la présidence française du G7 en 2026, en portant auprès d’elle la voix de la société civile sur les enjeux économiques, sociaux et environnementaux.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 #### ACTION (63,6 %)
 
@@ -2209,7 +2154,6 @@ Le CESE poursuit sa modernisation informatique :
 # PROGRAMME 164 : Cour des comptes et autres juridictions financières
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2240,7 +2184,6 @@ L’exercice 2025 a représenté l’année d’aboutissement du projet stratég
 L’année 2026 consolide cette démarche de modernisation des juridictions financières au service des citoyens, en phase avec les enjeux actuels de l’action publique, dont ceux de la transition écologique et de la soutenabilité de la dette (lancement de « JF 2025+ ». Les crédits sollicités pour l’exercice 2026 s’élèvent à 267 M€ dont 242 M€ en dépenses de personnel et 25 M€ en dépenses de fonctionnement et d’investissement. Ainsi 90 % des crédits relèvent de la masse salariale des personnels, soit 1 804 ETPT. Les crédits hors masse salariale accompagnent les personnels dans des dépenses dites courantes (immobilier, logistique, informatique, déplacements, formations, documentation, etc.) et intègrent le financement de projets structurants sur le périmètre de l’immobilier (rénovation du patrimoine, mise aux normes thermiques, travaux de sobriété énergétique) et du numérique (digitalisation des pratiques, outils de facilitation des contrôles notamment).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2267,7 +2210,6 @@ L’année 2026 consolide cette démarche de modernisation des juridictions fina
 ##### INDICATEUR 4.1 : Suites données aux irrégularités
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2309,7 +2251,6 @@ Source des données :
 Mode de calcul : Nombre de rapports publiés dans l’année par la Cour des comptes et par les chambres régionales et territoriales des comptes, dont les rapports issus de la consultation citoyenne.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2356,7 +2297,6 @@ Mode de calcul : Le taux est constitué par le rapport entre :
 - au dénominateur : la somme des recommandations suivies par les juridictions financières, correspondant à la fois aux recommandations formulées dans les publications de la Cour de l’année n-3 et ayant pu faire l’objet d’un suivi, et aux recommandations des CRTC suivies dans le cadre de l’application de l’article L. 243-9 du code des juridictions financières.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 N.B. : un rapport annuel porte spécifiquement sur le suivi des recommandations, permettant de mettre en évidence les progrès accomplis en matière de gestion publique.
 
@@ -2400,7 +2340,6 @@ Cet objectif correspond à :
 - les missions spécifiques du Haut Conseil des finances publiques, chargé de rendre un avis sur tout ou partie des principaux textes qui régissent les finances publiques, avant leur présentation au Parlement (hypothèses macroéconomiques retenues par le Gouvernement, cohérence de l’article liminaire des projets de lois de finances et de financement de la sécurité sociale au regard de l’objectif pluriannuel de dépenses fixé dans la loi de programmation des finances publiques, dispositions des projets de loi de programmation sectorielles ayant une incidence sur les finances publiques, etc.). La réalisation de cet objectif est mesurée par trois indicateurs :
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 - l’indicateur 3.1 recensant le nombre d’auditions au Sénat et à l’Assemblée nationale de la Cour et des chambres régionales et territoriales des comptes. Sur une tendance haussière de long terme (24 auditions en 2013, 83 en 2024), cet indicateur est notamment sensible à l’organisation des travaux parlementaires (effet des changements de législature, intérêt porté par les parlementaires aux travaux de la Cour, avec l’exemple du rapport public annuel de 2024) ;
 
@@ -2444,7 +2383,6 @@ Pour les années 2026 et 2028, le nombre d’auditions devrait rester comparable
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -2489,7 +2427,6 @@ Soucieux de contribuer à la qualité de l’élaboration des projets de textes 
 Cet objectif répond à la mission des juridictions financières de mise en jeu de la responsabilité des gestionnaires publics, y compris de fait, par la vérification de la régularité des recettes et des dépenses publiques conformément au régime répressif défini par l’ordonnance n° 2022-408 du 23 mars 2022. La juridiction unifiée en charge du jugement des fautes en première instance est la chambre du contentieux de la Cour des comptes. Les jugements rendus par cette chambre peuvent être contestés devant la cour d’appel financière composée de quatre conseillers d’État, de quatre conseillers maîtres à la Cour des comptes et de deux personnalités qualifiées. La cassation relève du Conseil d’État.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 Trois sous-indicateurs mesurent les suites données aux irrégularités par le ministère public, à savoir :
 
@@ -2532,7 +2469,6 @@ Une montée progressive du nombre de déférés et de réquisitoires est envisag
 Pour les communications administratives, leur nombre devrait également augmenter mais il est plus difficile de fixer une cible précise. Par conséquent, une fourchette a été choisie d’après le nombre de communications comptabilisées les années précédentes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -2589,7 +2525,6 @@ Pour les communications administratives, leur nombre devrait également augmente
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t197 pages=77 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -2619,7 +2554,6 @@ Pour les communications administratives, leur nombre devrait également augmente
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t143 pages=78 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -2653,7 +2587,6 @@ Pour les communications administratives, leur nombre devrait également augmente
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 ## Justification au premier euro
 
@@ -2693,7 +2626,6 @@ Pour les communications administratives, leur nombre devrait également augmente
 Les corrections techniques intègrent l’impact des promotions internes (changement de catégorie d’emplois) ainsi qu’un ajustement lié à la prévision de consommation 2025.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t156 pages=80 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2725,7 +2657,6 @@ Il est prévu 230 départs au total en 2026 (hors promotions internes) dont 116 
 Il est prévu 230 entrées au total en 2026 (hors promotions internes) dont 116 de catégorie A+, 68 de catégorie A, 30 de catégorie B et 16 de catégorie C. La prévision intègre le retour de 30 magistrats (réintégration après détachement ou mise en disponibilité), et de 15 agents de catégorie A, 1 agent de catégorie B et 2 agents de catégorie C. 30 primo-recrutements sont prévus, pour les catégories A+, A, B et C, les arrivées s’effectuent par la voie du détachement ou de l’affectation.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -2779,7 +2710,6 @@ Les agents de la Cour des comptes figurent sur la ligne « Administration centra
 Les juridictions financières vont accueillir 4 apprentis au cours de l’année scolaire 2025-2026 dont 1 ayant débuté son apprentissage sur l’année scolaire 2024-2025 et 3 nouveaux apprentis.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t178 pages=82 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2806,7 +2736,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale pens
 La ligne « Prestations sociales et allocations diverses » intègre une prévision de dépenses de 0,40 M€ au titre du versement de l’allocation d’aides au retour à l’emploi pour 20 bénéficiaires.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t147 pages=83 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -2848,7 +2777,6 @@ La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypiqu
 La ligne « Autres » de la rubrique « Rebasage de dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2026 la prévision de remboursement des rémunérations des agents mis à disposition (-1 M€) et comprend 0,60 M€ pour les retours de personnels de disponibilité ou de détachement.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t128 pages=84 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -2902,7 +2830,6 @@ L’action sociale mise en œuvre dans les juridictions financières couvre nota
 - la médecine de prévention.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 ##### COUTS SYNTHETIQUES
 
@@ -2944,7 +2871,6 @@ Sur l’occupation :
 Le coût de l’entretien courant (ligne 8) correspond aux prévisions de consommation sur le titre 3 des programmes 164 et 723 en crédits de paiement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 A cet égard et s’agissant du programme 164, les dépenses projetées en administration centrale consisteront à poursuivre l’adaptation des espaces de travail de la Cour des comptes pour garantir la sécurité des personnes et améliorer le cadre de travail.
 
@@ -2955,7 +2881,6 @@ Le coût de l’entretien lourd (ligne 10) correspond aux prévisions de consomm
 Sur le programme 164, il est plus particulièrement prévu, pour la Cour des comptes, de finaliser les travaux de réorganisation spatiale, traduction opérationnelle de l’action 30 du projet stratégique « JF 2025 », permettant de moderniser les espaces de travail et d’augmenter la fluidité et l’efficience du travail collectif au quotidien. Au cours de l’exercice 2026, il s’agira enfin de réaménager les espaces de la chambre régionale des comptes Pays de la Loire afin de densifier son occupation et s’inscrire dans le cadre de la trajectoire de la politique immobilière de l’État (PIE).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ### Dépenses pluriannuelles
 
@@ -2995,7 +2920,6 @@ Reste à payer au
 31/12/2026
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p088-t107 pages=88 -->
 |  |  |  |  |  |
@@ -3022,7 +2946,6 @@ Au 31 décembre 2026, les restes à payer prévisionnels s’élèveront à 24,7
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ### Justification par action
 
@@ -3055,7 +2978,6 @@ Par ailleurs, la Cour des comptes exerce les fonctions de commissaire aux compte
 Le montant des crédits de fonctionnement inscrits sur l’action 21 (0,45 M€ en AE et CP) correspond aux dépenses liées aux marchés d’expertise pour la certification des comptes de l’État et du régime général de la sécurité sociale. Les marchés de certification sont des prestations techniques et ciblées, comme l’expertise sur les évaluations actuarielles des engagements et des besoins de financement actualisés de certains régimes de retraite et dispositifs d’indemnisation et d’intervention de l’État dans le cadre de la certification des comptes de l’État.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (7,8 %)
 
@@ -3096,7 +3018,6 @@ Pour leur part, les chambres régionales et territoriales des comptes rendent de
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 Cette action recouvre l’ensemble des contrôles effectués sur la régularité et la qualité de la gestion des collectivités et organismes publics par la Cour des comptes et les chambres régionales et territoriales des comptes. Il s’agit de la première activité des juridictions financières par le volume des moyens qu’elles y consacrent.
 
@@ -3122,7 +3043,6 @@ La Cour évalue les politiques publiques, en appréciant notamment l’efficienc
 Les chambres régionales disposent d’une compétence en matière d’évaluation à la suite de la loi n° 2022-217 du 21 février 2022 (dite « 3DS ») et de son décret d’application n° 2022-1549 du 8 décembre 2022.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,5 %)
 
@@ -3163,7 +3083,6 @@ L’action 25 recouvre l’activité de publication (pilotée par le rapporteur 
 La mise en jeu de la responsabilité des comptables et des gestionnaires publics repose essentiellement sur le travail de contrôle réalisé par la Cour des comptes et les cours régionales et territoriales des comptes (CRTC). La chambre du contentieux de la Cour des comptes, composée de magistrats de la Cour et des CRTC, est le juge de première instance de ce régime de responsabilité unifié créé par l’ordonnance n° 2022-408 du 23 mars 2022. Les jugements rendus par cette chambre peuvent être contestés devant la cour d’appel financière composée de quatre conseillers d’État, de quatre conseillers maîtres à la Cour des comptes et de deux personnalités qualifiées. La cassation relève du Conseil d’État.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 #### ACTION (19,9 %)
 
@@ -3207,7 +3126,6 @@ Le Premier Président est chargé de l’administration de la Cour et des chambr
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (ACTION 27 - TITRE 3)
 
@@ -3252,7 +3170,6 @@ L’exécution des crédits de fonctionnement courant est appliquée majoritaire
 Ces dépenses de fonctionnement courant se répartissent comme suit :
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 - Dépenses logistiques : 2 254 735 € en AE et 2163 866 en CP
 
@@ -3293,7 +3210,6 @@ Ces dépenses de communication, entendues au sens strict, concernent notamment l
 - Frais juridiques : 60 000 € en AE et CP
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits permettent de financer les prestations de conseil juridique et les frais de justice. Dépenses informatiques et de télécommunications : 5,97 M€ en AE et 5,97 M€ en CP
 
@@ -3346,7 +3262,6 @@ Les crédits d’investissement inscrits sur l’action 27 s’élèvent pour 20
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 Les dépenses concernent :
 

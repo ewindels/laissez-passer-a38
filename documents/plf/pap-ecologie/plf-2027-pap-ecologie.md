@@ -346,7 +346,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Écologie, développement et mobilité durables
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -377,7 +376,6 @@ Dans la suite de la Conférence des Nations unies sur l’océan organisée en 2
 - La promotion d’une pêche et d’une aquaculture durables.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 ##### Prévenir les risques, protéger la biodiversité et notre ressource en eau, connaître l’environnement et les territoires et gestion durable des forêts
 
@@ -398,7 +396,6 @@ Le programme 113 « Paysages, eau et biodiversité » présente un budget adapt�
 Le programme 362 « Écologie – mise en extinction du plan de relance » retrace les crédits initialement déployés au sein de la mission « Plan de relance ». Ce programme porte des dispositifs variés désormais en voie de finalisation, qui relèvent de la rénovation énergétique des bâtiments, de l’évolution des modes de transport et de la limitation de l’impact écologique de l’activité humaine, qu’il s’agisse de la préservation de la mer, de la protection de la biodiversité, de la lutte contre l’artificialisation des sols, de la décarbonation de l’industrie ou de l’accélération de la transition agricole.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Effectifs et moyens support
 
@@ -429,7 +426,6 @@ Parmi ces moyens, les orientations stratégiques de l’inspection des installat
 Afin de promouvoir l’Europe comme le premier continent neutre pour le climat en 2050, la « loi européenne sur le climat » adoptée en 2021 a défini un objectif juridiquement contraignant de neutralité carbone à l’horizon 2050, avec un objectif intermédiaire, à l’horizon 2030, de réduction des émissions de GES de à 55 % par rapport à 1990 (paquet dit « Ajustement à l’objectif 55 »). En mars 2026, une révision du règlement climat, adoptée par le Conseil européen, a introduit un nouvel objectif intermédiaire pour 2040, visant une réduction d’environ 90 % des émissions par rapport à 1990.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 À l’échelle nationale, la nouvelle ambition climatique européenne se traduit par le rehaussement de l’objectif de réduction des émissions brutes de gaz à effet de serre de -40 % à -50 % entre 1990 et 2030. Ce jalon 2030 est important pour placer la France sur la bonne trajectoire pour atteindre la neutralité carbone à l’horizon 2050.
 
@@ -470,17 +466,14 @@ L’empreinte carbone correspond à l’ensemble des émissions associées à la
 Entre 1990 et 2025, les émissions de gaz à effet de serre brutes en France (hors émissions et absorptions associées à l’usage des terres et à la foresterie) ont diminué de 34,3 % selon les données provisoires (Secten 2026), ce qui représente une baisse de 187,6 Mt CO2eq. Depuis plusieurs années, la dynamique marque une accélération de la baisse des émissions, avec un rythme moyen de réduction de 2,8 % par an entre 2017 et 2025, contre 0,6 % par an sur l’ensemble de la période 1990-2016. Les années 2024 et 2025 montrent cependant un léger ralentissement du rythme de baisse par rapport aux années précédentes.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLF – PAP – Budget général / Budget annexe -->
 
 Les cibles (projections des émissions de gaz à effet de serre par habitant) reprennent le scénario de référence de la 3e SNBC.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION POUR 2026 ET 2027
 
@@ -694,10 +687,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2026, 2027, 2028 ET 2029
 
@@ -880,15 +871,12 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 ##### CONTRIBUTION AU FINANCEMENT DES PENSIONS DE RETRAITE DES FONCTIONNAIRES DE L’ÉTAT
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2026
 
@@ -942,7 +930,6 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t117 pages=29 -->
 | 2026 › Programme ou type de dépense | 2026 › AE CP | 2026 › PLF | 2026 | 2026 › LFI | 2026 | 2026 › LFR | 2026 › LFI + LFR | 2026 › LFI + LFR | 2027 › PLF | 2027 › PLF |
@@ -969,7 +956,6 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 ## Budget européen
 
@@ -998,7 +984,6 @@ Le FEAMPA (5,3 Md€ sur la période 2021-2027) est un instrument de la politiqu
 LiFE est le programme dédié à l’environnement et au climat. Entre 2014 et 2024, 453 M€ ont été captés par la France dans les 4 sous programmes : nature et biodiversité, économie circulaire et qualité de vie, climat, transition vers une énergie propre. Le ministère a mis en place un accompagnement au dépôt de dossiers qui a fait ses preuves (la France présentant un taux de lauréats de 40 % contre 33 % au niveau européen) et, depuis 2023, un plan d’action autour de deux axes : développer les actions auprès des institutions européennes pour influencer le champ d’action du programme et renforcer la capacité d’ingénierie de projet et les initiatives de communication sur le programme.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 Le programme Démantèlement et sécurité nucléaires vise à assister la Bulgarie, la Lituanie et la Slovaquie dans le déclassement de réacteurs nucléaires de conception soviétique. Ces projets intéressent les entreprises spécialisées dans les activités de démantèlement, dont la filiale d’EDF, Cyclife.
 
@@ -1007,7 +992,6 @@ Le programme Démantèlement et sécurité nucléaires vise à assister la Bulga
 # PROGRAMME 203 : Infrastructures et services de transports
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1032,7 +1016,6 @@ Ce levier est traduit par une partie de l’objectif 3 (améliorer la régulatio
 - ceux des gestionnaires d’infrastructures (SNCF Réseau, Voies navigables de France, les ports maritimes et fluviaux, les sociétés publiques concessionnaires d’autoroutes, ainsi que la compagnie nationale du Rhône). L’importance stratégique de ce levier a été particulièrement mise en lumière par la conférence de financement des mobilités, « Ambition France Transports », organisée sous l’égide de Philippe Tabarot, ministre des Transports, entre mai et juillet 2025. La méthode participative déployée au cours de cette conférence a permis de dégager un consensus solide et des conclusions qui affirment la priorité absolue à accorder aux investissements dans la régénération, la modernisation et la performance des infrastructures existantes. Ces orientations sont traduites dans le projet de loi cadre relatif au développement des transports qui a été adopté à une très large majorité par le
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 Sénat le 28 avril puis par la commission du développement durable et de l’aménagement du territoire de l’Assemblée nationale le 2 juillet.
 
@@ -1049,7 +1032,6 @@ Du point de vue modal, la priorité accordée aux modes alternatifs à la route 
 Pour obtenir une baisse des émissions des gaz à effet de serre des transports routiers, ferroviaires et fluviaux, un troisième levier, complémentaire à ceux financés par le programme, relatif aux émissions des véhicules devra donc être activé, en 2026 comme les années précédentes, par l’électrification des véhicules et le déploiement de bornes de recharge. Le plan d’électrification des usages présenté par le Gouvernement au printemps 2026, en plaçant les transports et les mobilités au cœur de sa stratégie, en constitue une illustration marquante avec la relance du « leasing social », le subventionnement de 50 000 véhicules électriques additionnels pour les salariés effectuant plus de 12 000 km par an, notamment les « professions du quotidien » (aides-soignantes, infirmières, artisans, etc.), l’électrification de la mobilité lourde et la planification du déploiement des bornes de recharge sur le réseau routier national.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1090,7 +1072,6 @@ Pour obtenir une baisse des émissions des gaz à effet de serre des transports 
 ##### INDICATEUR 5.1 : Embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1119,7 +1100,6 @@ Cet indicateur répond à l’objectif de mesurer la réduction des émissions d
 - l’extraction de ressources primaires. Des solutions techniques éprouvées permettent de réduire l’empreinte carbone de ces opérations, notamment le recyclage d’agrégats d’enrobés, les techniques à froid et le réemploi de matériaux. Pour évaluer l’effort en matière de réduction de l’empreinte carbone des opérations routières, il est donc retenu de suivre pour cet indicateur le taux d’utilisation d’agrégats d’enrobés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1.2 Réduction des émissions du secteur du transport routier de marchandises
 
@@ -1170,7 +1150,6 @@ Source des données : Citepa-SECTEN et Insee, projections de population 2021-207
 Champ : France métropolitaine et outre-mer (Guadeloupe, Martinique, Saint-Martin, Réunion, Mayotte, Guyane), soit le périmètre du protocole de Kyoto, émissions de GES des poids lourds et des véhicules utilitaires légers seulement.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1195,7 +1174,6 @@ Cet indicateur comprend quatre sous-indicateurs mesurant l’état des réseaux.
 2.2.4. Taux de disponibilité du réseau fluvial principal : ce sous-indicateur mesure l’écart entre le nombre de jours de chômage annoncés et le nombre de jours d’arrêts réels sur ce réseau. Il reflète les efforts de maîtrise des délais d’interruption du réseau fluvial principal par VNF mais reste sensible aux événements météorologiques (crues, gel, étiages) pouvant affecter l’utilisation du réseau fluvial.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1235,7 +1213,6 @@ Les valeurs cibles pour les années 2026 à 2029 sont fixées dans le contrat de
 Les valeurs cibles pour les années 2026 à 2028 sont fixées dans le contrat de performance 2021-2030 signé entre l’État et SNCF Réseau. Elles intègrent dans leur calcul :
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 - les effets liés aux obligations législatives et réglementaires (exemples : fin de l’utilisation du glyphosate pour +2 k€ par km et par an et application de la loi n° 2014-774 du 7 juillet 2014 visant à répartir les responsabilités et les charges financières concernant les ouvrages d’art de rétablissement des voies) ;
 
@@ -1290,7 +1267,6 @@ Champ : réseau fluvial principal.
 Sources des données : Voies navigables de France (VNF).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 L’indicateur rapporte le nombre de jours disponibles pour la navigation au nombre de jours d’ouverture prévus, hors jours fériés et chômages décidés par VNF. Il mesure donc les fermetures pour aléa climatique, réparation sur ouvrage, détection d’un dysfonctionnement ou lorsque des chantiers augmentent la durée des chômages.
 
@@ -1317,7 +1293,6 @@ La part des modes complémentaires ou alternatifs à la route, la part de march�
 Trois indicateurs sont utilisés pour mesurer l’atteinte de cet objectif. 3.1 Part modale des transports non routiers
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Cet indicateur mesure, chaque année, la part modale des transports collectifs (urbains et interurbains) de voyageurs, d’une part, et des transports ferroviaires et fluviaux de marchandises, d’autre part. Il permet ainsi d’apprécier concrètement la réalisation progressive des reports modaux du transport individuel vers le transport collectif de voyageurs et du transport de marchandises de la route vers les modes fluvial et ferroviaire, sobres en énergie et peu polluants, conformément aux objectifs de la France en matière de réduction des émissions de gaz à effet de serre. L’indicateur mesure enfin la part modale du vélo dans les trajets domicile-travail comme élément d’appréciation des avancées du plan vélo et marche 2023-2027.
 
@@ -1355,7 +1330,6 @@ Sources des données : le bilan annuel des transports publié par le service des
 Pour la part modale du vélo dans les trajets domicile-travail, les données reposent sur l’enquête annuelle de recensement de la population de l’Insee dont le résultat est également publié dans le bilan annuel des transports.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 Révision des données : le bilan annuel des transports de 2025 n’est pas encore publié, les données restent des estimations pour 2025. Les chiffres présentés sont donc des estimations de la DGITM.
 
@@ -1389,7 +1363,6 @@ Les cibles minimales de 2026 à 2028 sont maintenues par rapport au RAP 2025 et 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 Précisions méthodologiques
 
@@ -1433,7 +1406,6 @@ Précisions méthodologiques
 Source des données : bases de données GRECO gérées par la DGITM. Les informations sont renseignées par les directions régionales de l’environnement, de l’aménagement et du logement (DREAL).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 3.3.1 Intensité des contrôles des entreprises de transport routier de marchandises, de transport collectif de personnes et des commissionnaires de transport : proportion des entreprises contrôlées parmi les entreprises inscrites au registre des transporteurs
 
@@ -1462,7 +1434,6 @@ Les contrôleurs des transports terrestres disposent d’équipements avancés d
 Depuis 2023, le renouvellement des équipements de pesage en marche a permis de reconstituer un parc de 29 stations de présélection des surcharges sur le réseau routier principal. Enfin, l’efficience des contrôles repose sur le programme de formation initiale et continue des contrôleurs.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Ces réformes conduisent à prévoir une stabilité des cibles minimales pour les années 2026 et 2027 (45 %), puis une hausse en 2028 (47 %) et 2029 (50 %).
 
@@ -1487,7 +1458,6 @@ Les résultats des TET au premier semestre 2026 ont été affectés par des cond
 Ces difficultés conjoncturelles ne remettent pas en cause la trajectoire de performance retenue pour les années 2027 à 2029, qui suppose un retour à des conditions d’exploitation plus proches de la normale, la poursuite des actions engagées pour renforcer la robustesse du système ferroviaire et l’arrivée progressive des nouvelles rames Oxygène sur les principales lignes structurantes. Les cibles proposées traduisent ainsi une trajectoire ambitieuse mais réaliste. La répétition de conditions climatiques exceptionnelles du même type que celles de l’été 2026 pourrait néanmoins pénaliser l’atteinte des cibles pour les indicateurs de régularité.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1524,7 +1494,6 @@ La trajectoire retenue ensuite repose sur l’hypothèse d’une amélioration p
 Compte tenu de l’ensemble de ces éléments, les cibles minimales pour cet indicateur, exprimées en euros par trains-kilomètres, ont été maintenues par rapport aux prévisions antérieures du PAP 2026 pour les années 2026 à 2028. Pour 2029, la cible minimale est de 16,7 euros par trains-kilomètres.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 #### INDICATEUR
 
@@ -1569,7 +1538,6 @@ La ponctualité terminus est définie comme le pourcentage des trains arrivant a
 Sources des données : SNCF Voyageurs et SNCF Voyageurs Océan
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1613,7 +1581,6 @@ Compte tenu de ces éléments, les cibles minimales des années 2027 et 2028 ont
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 #### INDICATEUR
 
@@ -1662,7 +1629,6 @@ Source des données : SNCF Voyageurs et SNCF Voyageurs Océan
 Une meilleure planification des périodes concernées par les problématiques de givre et d’adhérence a été mise en place depuis 2024 (cf. justification des cibles de l’indicateur 4.3). La ligne Paris – Clermont Ferrand bénéficie également d’un plan de prévention des grands retards depuis le premier trimestre 2024, suite à une série de très grands retards (jusqu’à 7h) en fin d’année 2023 et début 2024. Une locomotive de secours est désormais installée à Nevers et permet de limiter les retards très importants en cas de défaillance du matériel sur la ligne. Cette locomotive de secours, bien que ne permettant pas d’éviter un retard de plus de 30 min, permet de limiter fortement ces grands retards sur la ligne, en divisant parfois par deux le retard final.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 Une baisse du pourcentage de trains en grand retard a été observée en 2024 (9,3 %) par rapport à 2023 (11,2 %). Une légère augmentation est constatée pour 2025 (9,8 %). Le premier semestre 2026 a été marqué par une hausse importante des grands retards, principalement imputable aux épisodes climatiques exceptionnels et à une recrudescence des perturbations externes d’exploitation (accidents de personnes, intrusions sur les emprises ferroviaires, actes de malveillance, interventions des services de secours ou des forces de l’ordre).
 
@@ -1681,7 +1647,6 @@ Un nouvel accord conclu le 16 juin 2023, étendu par arrêté du 16 août 2023 e
 Enfin, les partenaires sociaux se sont engagés, par le protocole d’accord du 19 avril 2017 sur les congés de fin d’activité, à ouvrir une négociation sur la modernisation des dispositifs. Ces négociations ont toutefois été différées, notamment en raison de la réforme des retraites. L’accord conclu le 16 juin 2023 prévoit que les partenaires sociaux s’engagent à conclure un nouvel accord modernisant les dispositifs.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 #### INDICATEUR
 
@@ -1713,7 +1678,6 @@ Par ailleurs, le report de l’âge légal de départ en retraite (loi du 14 avr
 Les cibles de 2026 à 2029, qui prennent en compte les effets du décalage de l’âge de départ à la retraite et de la suspension de la réforme des retraites par la loi de financement de la sécurité sociale pour 2026, prévoient une stabilisation des taux à 98 % de taux de conducteurs embauchés et 30 % pour les jeunes conducteurs.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1749,7 +1713,6 @@ Les cibles de 2026 à 2029, qui prennent en compte les effets du décalage de l�
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 <!-- tableau id=p055-t136 pages=55 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -1781,7 +1744,6 @@ Les cibles de 2026 à 2029, qui prennent en compte les effets du décalage de l�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t236 pages=56 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -1807,7 +1769,6 @@ Les cibles de 2026 à 2029, qui prennent en compte les effets du décalage de l�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t152 pages=57 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -1837,7 +1798,6 @@ Les cibles de 2026 à 2029, qui prennent en compte les effets du décalage de l�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p058-t236 pages=58 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -1858,7 +1818,6 @@ Les cibles de 2026 à 2029, qui prennent en compte les effets du décalage de l�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t152 pages=59 -->
 - **Titre** : RESSOURCES AFFECTÉES NON PLAFONNÉES
@@ -1883,7 +1842,6 @@ Les missions conduites par les bénéficiaires de ces taxes sont décrites dans 
 Le rendement prévisionnel de la redevance hydraulique repose sur les hypothèses du contrat d’objectif et de performance (COP) conclu entre VNF et l’État en décembre 2023.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1931,7 +1889,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t521 pages=62 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -1944,7 +1901,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 ## Justification au premier euro
 
@@ -1984,7 +1940,6 @@ Action Sous-action
 01 Routes : aménagement et modernisation 01-01 Routes : aménagement
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 |  |  | 01-02 | Routes : modernisation |
@@ -2042,7 +1997,6 @@ Action Sous-action
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t114 pages=65 -->
 | 42-02 › 42-03 › 43-01 › 43-02 › 43-04 | Subvention Voies navigables de France (VNF) › Soutien et contrôle du transport fluvial › Infrastructures portuaires › Entretien des ports › Pénibilité portuaire | 42-02 › 42-03 › 43-01 › 43-02 › 43-04 | Subvention à Voies navigables de France (VNF) › Soutien et contrôle du transport fluvial › Infrastructures portuaires › Entretien des ports › Pénibilité portuaire |
@@ -2078,7 +2032,6 @@ Le programme 203 bénéficie du rattachement de fonds de concours dont le montan
 Par ailleurs, les recettes affectées à la Société des grands projets (SGP) et à Voies navigable de France (VNF) ainsi que la part des recettes affectées à l’Agence de financement des infrastructures de transport de France (AFITF) qui sont directement versées aux maîtres d’ouvrages permettent un montant total de dépenses prévisionnel estimé à 17,1 Md€ en 2027. Ce montant total et sa décomposition par type de dépense (investissement, régénération, entretien, exploitation, etc.) et par mode de transport peut être représenté par le schéma ci-après (CP, montants en M€). Ce schéma contient également les moyens dédiés à la politique des transports qui ne relèvent pas du P203 et de ses opérateurs : programme 869 « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle », action 08 « Personnels œuvrant pour les politiques de transport » du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables », programme 198 « Régimes sociaux et de retraite des transports terrestres », programmes du budget annexe « Contrôle et exploitation aériens ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits AFITF* et [AFITF] correspondent respectivement aux prévisions de dépense en paiement direct et en fonds de concours de l’AFITF. Les crédits [CT] et [SNCF] correspondent respectivement aux prévisions de dépense en fonds de concours des collectivités territoriales et de la SNCF. Les dépenses supportées par des programmes autres que le 203 sont indiquées en italique. Pour la SGP, il s’agit du projet de budget 2027 de septembre 2026.
 
@@ -2099,7 +2052,6 @@ Les crédits AFITF* et [AFITF] correspondent respectivement aux prévisions de d
 53 M d’AE et 46 M€ de CP sont transférés du programme 203 au programme 162 « Interventions territoriales de l’État » en application de la décision de regroupement des crédits destinés à la reconstruction du territoire de Mayotte, frappé par le cyclone Chido en décembre 2024, au sein de l’action « Refondation de Mayotte » du programme 162. Ces crédits correspondent au financement d’acquisitions foncières et de travaux préliminaires pour le nouvel aéroport de Mayotte.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2143,7 +2095,6 @@ Sous réserve des derniers avenants qui seront effectivement signés, les engage
 - 7,91 Md€ qui seront financés par l’Agence de financement des infrastructures de transport de France (AFITF) et versés, par voie de fonds de concours, au programme 203.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 Le tableau suivant présente les montants en part État contractualisés et ceux connus à date pour les avenants non signés.
 
@@ -2198,7 +2149,6 @@ Sur le périmètre des financements du P203, 3,6 Md€ d’AE ont été engagée
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 La loi du 28 février 2017 de programmation relative à l’égalité réelle outre-mer institue les plans et les contrats de convergence. Les plans constituent des outils de planification à long terme, sur 10 à 20 ans, les contrats de convergence et de transformation (CCT) étant les outils de contractualisation et de programmation de moyen terme d’une durée maximale de six ans. Ils se sont substitués, à partir de 2019, aux contrats État-région outre-mer (Guadeloupe, Martinique, Mayotte, La Réunion, Guyane) ainsi qu’aux contrats de développement (Saint-Pierre et Miquelon, Wallis et Futuna, Polynésie française). La Nouvelle-Calédonie n’est pas concernée à ce jour par ce dispositif. Comme pour les CPER, le volet mobilité de ces contrats est financé par les fonds de concours versés par l’AFITF au programme 203.
 
@@ -2223,7 +2173,6 @@ L’État a conclu le 7 octobre 2013 le contrat de partenariat avec le groupemen
 Ce groupement a constitué la « Société de la Rocade L2 de Marseille » (SRL2) pour exécuter le contrat. D’une durée de 30 ans, ce contrat comprend la conception et la construction de la totalité de la L2 Nord ainsi que l’ensemble des travaux nécessaires à l’achèvement de la L2 Est. Le partenaire privé, maître d’ouvrage, est également en charge de l’entretien et de la maintenance de la totalité de l’itinéraire, l’exploitation restant de la responsabilité de la direction interdépartementale des routes (DIR) Méditerranée.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 L’ensemble de l’infrastructure est en service depuis le 25 octobre 2018.
 
@@ -2261,7 +2210,6 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 MARCHÉ DE PARTENARIAT / RÉALISATION DES CENTRES D’ENTRETIEN ET D’INTERVENTION (CEI) DU RÉSEAU ROUTIER NATIONAL NON CONCÉDÉ
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 En application de la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales, l’État a transféré aux départements près de 18 000 km de routes nationales d’intérêt local. Ce transfert de près des deux tiers du réseau routier national non concédé a conduit à une réorganisation en profondeur des services routiers de l’État selon une logique d’itinéraires, avec la création de onze directions interdépartementales des routes (DIR).
 
@@ -2282,7 +2230,6 @@ En application de la loi n° 2019-816 du 2 août 2019 relative aux compétences 
 Au 1er janvier 2024, cinq centres d’entretien et d’intervention sont transférés à des départements, en application de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi « 3DS »). Ce transfert a pour effet d’annuler la part des redevances de fonctionnement concernant ces cinq CEI. Le contrat de partenariat public privé a ainsi fait l’objet d’un avenant signé le 22 décembre 2023 qui acte ce principe.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 ##### Objectifs de performance assignés au partenaire privé
 
@@ -2308,7 +2255,6 @@ Outre le programme fonctionnel, et en cohérence avec la procédure « haute qua
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2344,7 +2290,6 @@ Les restes à payer fin 2026 du programme 203 sont évalués à 8,1 Md€. Ce mo
 - aux contrats pluriannuels concernant le financement des déficits des trains d’équilibre du territoire (TET).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 75 -->
 
 ### Justification par action
 
@@ -2382,7 +2327,6 @@ Le développement et l’aménagement des infrastructures du réseau routier nat
 Les volets routiers des CPER concernent des opérations localisées à l’échelle des territoires : déviation d’agglomération ou de villages, augmentation de capacité sur des sections limitées. Conformément à la priorité donnée aux mobilités décarbonées, le volet routier des CPER 2023-2027 dispose de moyens inférieurs à ceux de la génération précédente.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 En 2027, la prévision de financement de la sous-action par les fonds de concours de l’AFITF et des collectivités territoriales pour l’aménagement du réseau s’élève à 402 M€. Cette dotation est supérieure de 11 M€ à la prévision réalisée dans le PAP 2026 (391 M€).
 
@@ -2437,14 +2381,12 @@ La modernisation du réseau routier non concédé fait l’objet d’une ambitio
 - la mise aux normes environnementales (la lutte contre le bruit, le rétablissement des continuités écologiques et la protection de la ressource en eau) ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 - l’adaptation et la résilience au changement climatique ;
 
 - le partage de la voirie entre usagers, notamment pour les voies réservées. En 2027, la prévision de financement de la sous-action pour la modernisation du réseau s’élève à 68 M€, supérieure de 8 M€ à la prévision réalisée dans le PAP 2026 (60 M€ d’AE). Comme pour les opérations des CPER, elle a également vocation à être cofinancée par les collectivités territoriales.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (6,9 %)
 
@@ -2486,7 +2428,6 @@ En 2027, les opérations d’entretien, de réparation et de renouvellement du r
 - A75 Nord et Sud en Auvergne-Rhône-Alpes et Occitanie ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 - A16 Nord, A21 Nord et RN2 Nord en Hauts-de-France ;
 
@@ -2553,7 +2494,6 @@ Au-delà de la priorité accordée à l’entretien du réseau existant, la viab
 En parallèle, l’optimisation de l’usage du réseau existant est au cœur des préoccupations et constitue une troisième priorité qui se concrétise principalement à travers des mesures de partage de la voirie dans les grandes zones urbaines, telles que le développement de voies dédiées aux transports collectifs et au covoiturage. Elle comprend également la régulation du trafic et l’amélioration des services d’information par Bison futé pour les usagers, visant à fluidifier la circulation et à réduire les embouteillages.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, l’État vise à une gestion exemplaire du réseau routier sur le plan environnemental. Le réseau contribue à la décarbonation des transports, en réduisant l’empreinte carbone de ses infrastructures routières à travers la modernisation et l’aménagement du réseau, tout en adaptant son parc de véhicules utilisés pour les interventions.
 
@@ -2591,7 +2531,6 @@ L’action 05 « Transport routier » correspond à des missions des services de
 Le ministère chargé des Transports porte la régulation économique, sociale et environnementale du secteur des transports routiers à travers son activité normative et ses missions de régulation et de contrôle. Il accompagne également les acteurs du secteur pour répondre aux objectifs d’une mobilité durable et adaptée aux besoins de la population et de l’économie, en particulier en matière de transition énergétique. Il veille à la compétitivité du pavillon français, dans un contexte de forte concurrence, et à l’attractivité des métiers afin de pallier le déficit de conducteurs qui est constaté, tant dans le transport de voyageurs que de marchandises. Un plan d’actions a été élaboré et plusieurs chantiers sont ouverts afin, notamment, de renforcer les modes d’accès à la profession (ouverture de nouvelles filières de formation), de réduire les délais de délivrance des titres ou d’améliorer les conditions de travail. Soutien et contrôle du transport routier (sous-action 05-02)
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 7,1 M€ d’AE et de CP sont prévus en 2027 pour cette sous-action, soit un montant supérieur de 1,1 M€ à celui de la loi de finances pour 2026 (6 M€).
 
@@ -2618,7 +2557,6 @@ Un total de 161,9 M€ d’AE et de CP est prévu en 2027, qui se décline de la
 - 1,9 M€ d’AE et de CP pour le dispositif assuré par la caisse autonome de retraites complémentaires et de prévoyance du transport qui octroie un complément de pension aux salariés partis à la retraite avec un nombre insuffisant de trimestres pour bénéficier d’une pension complète du régime général ainsi que le remboursement des trimestres manquants aux salariés sortant d’un congé de fin d’activité.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (68,5 %)
 
@@ -2653,7 +2591,6 @@ L’essentiel des crédits de l’action 30 sont versés à SNCF Réseau et SNCF
 L’équilibre recherché entre performance financière et qualité de l’infrastructure ferroviaire se traduit dans les contrats de performance signés entre l’État et SNCF Réseau d’une part et l’État et SNCF Gares & Connexions d’autre part. Les deux sociétés filiales du groupe SNCF consacrent en effet des niveaux d’investissements historiquement hauts, avec des montants supérieurs à 3 Md€ par an consacrés à la régénération ferroviaire et près d’1 Md€ par an d’investissements dans les gares, tout en établissant une trajectoire d’amélioration de la performance financière du gestionnaire d’infrastructure. Un apport complémentaire a été versé à cet effet à SNCF Réseau, d’un montant de 390 M€ en 2025 et de 561 M€ en 2026, en mobilisant les résultats du groupe SNCF. Pour l’année 2027, cet apport complémentaire devrait s’élever à 825 M€, permettant à l’entreprise de dépasser 3,7 Md€ d’investissements de régénération et de modernisation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 Cette ambition financière s’est traduite très concrètement dans le projet de nouveau contrat de performance entre SNCF Réseau et l’État pour 2024 à 2033 mis à la consultation le premier juin 2026 auprès des autorités organisatrices et des entreprises ferroviaires. Il prévoit ainsi la hausse de 50 % à compter de 2028 des investissements en faveur de la régénération et de la modernisation du réseau ferré avec 1,5 Md€2028 supplémentaires dès 2028 pour un montant total de 4,5 Md€2028 par an.
 
@@ -2686,7 +2623,6 @@ La prévision de fonds de concours en provenance de l’AFITF s’établit à 40
 SNCF Réseau perçoit des redevances pour l’usage des infrastructures qu’il gère, qui sont affectées au financement de ses activités d’exploitation, d’entretien, de renouvellement et de modernisation du réseau. Parmi ces redevances, la redevance d’accès est en grande partie acquittée par l’État dans le cadre des sous-actions 30-02 et 30-03.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 Au total, 3,102 Md€ en AE et en CP sont prévus en 2027 (2,994 Md€ en loi de finances pour 2026) pour ces redevances d’accès :
 
@@ -2719,7 +2655,6 @@ Cette sous-action prévoit le reversement à SNCF Réseau par le biais d’un fo
 En accord avec la trajectoire du projet de contrat de performance pour la régénération et la modernisation du réseau, la prévision de rattachement de fonds de concours pour la sous-action 30-06 en 2027 est de 1 419 M€ d’AE et de CP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 #### ACTION (8,8 %)
 
@@ -2765,7 +2700,6 @@ Le Gouvernement poursuit sa politique de soutien à l’exploitation du fret fer
 - d’un soutien aux autoroutes ferroviaires, comme l’autoroute ferroviaire alpine (AFA).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 La Commission européenne a approuvé, le 7 juin 2024 le renouvellement jusqu’en 2028 du régime d’aides à l’exploitation des services réguliers de transport combiné, instauré en 2003. Les opérateurs percevront en 2027 la subvention au titre des trafics réalisés en 2026. Par ailleurs, pour les services de wagon isolé, qui s’avèrent essentiels pour certains secteurs industriels (chimie, sidérurgie, nucléaire), la France a obtenu la reconduction jusqu’en 2030 de l’approbation du régime d’aide par la Commission européenne le 18 juillet 2025. Pour ce dernier cas, les opérateurs percevront en 2026 une avance sur la subvention relative aux trafics 2027 et le solde de l’aide relative aux trafics 2026. Les concours financiers franco-italiens à l’autoroute ferroviaire alpine ont permis de soutenir entre 2003 et 2023, année d’éboulement sur la ligne, le report modal du transport de marchandises dangereuses de la route vers le rail sur des wagons spécifiques. Les États français et italien se sont engagés à poursuivre leur soutien à l’autoroute ferroviaire alpine et ont obtenu l’approbation d’un régime d’aide par la Commission européenne. Un montant de 3 M€ d’AE est prévu en 2027 pour une année d’exploitation de l’AFA.
 
@@ -2782,7 +2716,6 @@ L’État veille à la prise en compte des objectifs des politiques publiques de
 Autres services et compensations ferroviaires (sous-action 31-05) 5,5 M€ de CP sont prévus en 2027 pour financer le déficit d’exploitation de la ligne ferroviaire Perpignan-Figueras.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 #### ACTION (5,6 %)
 
@@ -2822,7 +2755,6 @@ Les fonds de concours versés par l’AFITF pour l’entretien et le développem
 Un montant de 249,7 M€ en AE et en CP est prévu en 2027 pour la subvention pour charges de service public (SCSP) au profit de l’établissement public VNF au titre du PLF 2026, soit un montant identique à celui de la loi de finances pour 2026.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Cette subvention, qui s’ajoute aux moyens dégagés par l’opérateur sur ses ressources propres dont la redevance hydraulique, permet à VNF d’exercer les missions de gestion du domaine public fluvial qui lui sont confiées par l’État.
 
@@ -2859,7 +2791,6 @@ Les fonds de concours versés par l’AFITF pour la modernisation et le dévelop
 - aux opérations non conventionnées dans ces contrats pour les ports qui relèvent de l’État. En 2027, il est notamment prévu un financement exceptionnel de 12 M€ d’AE et de 3 M€ de CP de travaux de rénovation des infrastructures pour le port de Saint-Pierre-et-Miquelon, à parité avec le ministère chargé des outre-mer. Ces crédits complètent les financements inscrits dans le CCT de Saint-Pierre-et-Miquelon.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 Les grands ports maritimes (GPM) ont, depuis la réforme portuaire de 2008, un rôle d’aménageur (projets d’aménagement du foncier, de conservation du patrimoine et d’amélioration des dessertes des ports). En application de la stratégie nationale portuaire, mise à jour début 2025, les investissements soutenus par l’État dans les GPM permettent d’accélérer les transformations en cours. Les priorités d’investissements portent sur :
 
@@ -2882,7 +2813,6 @@ Les crédits prévus en 2027 pour l’entretien des ports s’élèvent à 67,5 
 Le Gouvernement s’est engagé à participer au financement du régime conventionnel de pénibilité pour la branche ports et manutention portuaire à hauteur de 20 M€ par an sur 20 ans à compter de 2026 pour les deux compartiments UNIM (Union nationale des industries de la manutention) et UPF (Union des ports de France), afin d’accompagner significativement le financement par les partenaires sociaux de nouveaux droits de ce régime. Le PLF 2027 confirme et reconduit cet engagement de 20 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t197 pages=90 -->
 - **Titre** : ACTION 44 – Transports collectifs et mobilités actives
@@ -2913,7 +2843,6 @@ L’État participe également au financement de ces infrastructures par voie de
 En Île-de-France, les enjeux concernent le désengorgement et l’amélioration des réseaux de transports urbains existants. Les financements à mobiliser en 2027 permettront de lancer ou de poursuivre la réalisation d’opérations inscrites au volet mobilité 2023-2027 de l’avenant au contrat de plan État-région. Ce contrat prévoit des engagements de l’État à hauteur de 2,6 Md€ consacrés aux transports en commun sur un total de 7,5 Md€ d’investissements tous financeurs. Ces projets de transports collectifs régionaux sont réalisés sous la maîtrise d’ouvrage d’Île-de-France Mobilités, de la RATP ou de SNCF Réseau. En 2027, les financements mobilisés permettront notamment la modernisation des RER avec l’adaptation d’infrastructures à l’arrivée de nouveaux matériels roulant, la poursuite de la réalisation du RER E et des travaux d’aménagement de la gare de Val de Fontenay.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 Hors Île-de-France, l’AFITF apporte les financements des projets engagés à partir de 2024 du quatrième appel à projets pour les transports collectifs en site propre et des pôles d’échanges multimodaux pour la période 2021-2025 ainsi que des financements pour le soutien au développement des projets de cars express.
 
@@ -2948,7 +2877,6 @@ Il est prévu en 2027 une enveloppe de 8,3 M€ d’AE et de CP, identique à ce
 Une enveloppe de 5,1 M€ d’AE et de CP est prévue en 2027, identique à celle prévue en loi de finances pour 2026. Cette sous-action porte les frais de fonctionnement courants de la DGITM (déplacements, matériel, formations métier, stagiaires et apprentis métier, colloques, publications etc.) et de ses services techniques centraux : le service technique des remontées mécaniques et des transports guidés (STRMTG) et le centre d’études des tunnels (CETU).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 La prévision 2027 d’attributions de produits pour les prestations réalisées par ces deux services techniques centraux s’élève à 1,85 M€ en AE et en CP pour cette sous-action 47-02, soit un montant identique à celui prévu pour 2026.
 
@@ -2965,7 +2893,6 @@ Concernant la cybersécurité, suite aux nombreuses attaques de ces derniers moi
 31,4 M€ d’AE et de CP sont prévus en 2027 pour les subventions versées à l’ART (17 M€) et à l’EPSF (14,4 M€), qui permettent le fonctionnement de ces organismes, soit un montant en augmentation de 2,7 M€ par rapport à la loi de finances pour 2026 (28,7 M€). Cette augmentation bénéficiera pour 2 M€ à l’ART et pour 0,7 M€ à l’EPSF.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 #### ACTION (3,1 %)
 
@@ -3005,7 +2932,6 @@ Dépenses d’investissement (titre 5) Il est notamment prévu :
 Ces dépenses comprennent les frais et indemnités liés à des fins ou des renouvellements de concession notamment en outre-mer, dont des provisions dans le cadre des engagements du Protocole de Matignon pour La Réunion. Une enveloppe est également prévue pour le fonds de compensation des nuisances aériennes (FCNA), mise en place suite au maintien de l’aéroport de Nantes-Atlantique.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, cette sous-action comprend le dispositif d’accompagnement des effets de la réforme des retraites pour les personnels navigants. 5 M€ d’AE et de CP sont programmés en 2027 dans le cadre des mesures de compensation prévues compte tenu de la spécificité des personnels navigants au regard de la mesure de recul de limite d’âge.
 
@@ -3032,7 +2958,6 @@ Le soutien aux lignes d’aménagement du territoire est estimé en 2027 à 39,8
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3066,7 +2991,6 @@ Le soutien aux lignes d’aménagement du territoire est estimé en 2027 à 39,8
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t151 pages=96 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3088,7 +3012,6 @@ Le soutien aux lignes d’aménagement du territoire est estimé en 2027 à 39,8
 Il est procédé à une correction technique du plafond d’emplois de la Société des grands projets (SGP) à hauteur de +88 ETPT, de sorte à aligner le plafond d’emplois de référence pour 2026, avant application du schéma 2027, avec celui qui figure en budget rectificatif de la SGP. Elle porte ainsi le plafond d’emplois de la SGP en début d’année 2027, avant application du schéma d’emploi, à 1 048 ETPT, plafond à partir duquel sera ensuite appliqué un schéma d’emplois de -46 ETP en 2027, avec effet plein en année 2027, traduisant ainsi l’objectif d’atteindre un niveau moyen annuel d’emplois de l’établissement de 1 002 ETPT en fin de gestion.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 ## Opérateurs
 
@@ -3125,7 +3048,6 @@ Depuis le Plan de relance de 2020 un financement budgétaire venant de la missio
 En 2025, la conférence « Ambition France Transports » qui a réuni une soixantaine d’experts des mobilités, parlementaires, élus locaux ou représentants de fédérations professionnelles ou d’usagers, a proposé de conforter le rôle de l’Agence en consolidant ses ressources dans la durée et en « inscrivant les financements des transports dans un cadre pluriannuel, prévisible et stable ». Le projet de loi cadre relatif au développement des transports présenté par le Gouvernement a repris cet objectif. Il prévoit des lois de programmation qui déterminent :
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 - les modalités du financement des investissements, notamment les ressources qui devraient y être associées ;
 
@@ -3171,7 +3093,6 @@ Le budget initial 2027 de l’Agence sera voté en décembre 2026 en tenant comp
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 <!-- tableau id=p099-t178 pages=99 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3212,7 +3133,6 @@ Il est prévu en 2027 une contribution de la mission « Relance » d’environ 0
 L’Établissement public de sécurité ferroviaire (EPSF), créé par la loi n° 2006-10 du 5 janvier 2006 relative à la sécurité et au développement des transports, est l’autorité nationale de sécurité ferroviaire française, au sens des directives européennes. Chargé de délivrer et de contrôler les autorisations d’exploiter des services ferroviaires en France, il est la clé de voûte du système de sécurité, vérifiant que chaque entreprise agit conformément à son système de gestion de la sécurité.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3249,7 +3169,6 @@ Concernant les ressources 2027 de l’EPSF, la subvention pour charges de servic
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3279,7 +3198,6 @@ La loi n° 2023-1269 du 27 décembre 2023 relative aux services express régiona
 ##### État d’avancement et coût d’objectif du GPE
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 La réalisation du réseau de métro du GPE par la SGP est en cours avec les prolongements Nord et Sud de la ligne 14 qui ont été inaugurés en juin 2024 et une mise en service qui devrait s’échelonner entre 2026 et 2031 pour les autres lignes. La SGP prévoit une mise en service du premier tronçon de la ligne 18 entre Massy-Palaiseau et Saclay à la fin de l’année 2026. En raison de difficultés rencontrées lors des essais de la ligne 15 Sud (entre Pont de Sèvres et Noisy Champs), la SGP prévoit désormais une mise en service à l’automne 2027 pour la ligne 15 Sud. Concernant les lignes 16 et 17, dont le système de transport est commun avec celui de la ligne 15 Sud, une première mise en service est désormais prévue à l’automne 2028 sur un linéaire réduit allant de Saint-Denis Pleyel à la gare du Blanc-Mesnil (ligne 16) et au Bourget Aéroport (ligne 17). Une deuxième mise en service est ensuite prévue à l’automne 2029 sur un linéaire élargi jusqu’à Noisy-Champs (ligne 16) et Parc des Expositions (ligne 17). Un plan d’action conçu avec l’appui d’experts externes a été mis en œuvre pour surmonter ces difficultés, mais son déploiement a nécessité plus de temps que prévu en raison notamment de l’ampleur du projet et de sa sophistication. Sur les autres sections de lignes du GPE, les travaux de génie civil et d’aménagement des tunnels et des gares se sont poursuivis en 2025 et début 2026, avec notamment le début du creusement des tunneliers sur les lignes 15 Ouest et Est dont la mise en service est prévue à ce stade fin 2031.
 
@@ -3310,7 +3228,6 @@ En application du décret n° 2010-756 du 7 juillet 2010, la Société des grand
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 Concernant les missions de la SGP en dehors de l’Île-de-France, la SGP continuera de contribuer à la phase de préfiguration des dossiers pour obtenir le statut de SERM. Pour ceux qui auront obtenus le statut de SERM, elle pourrait également intervenir, sur décision ministérielle et à la demande des collectivités territoriales, les années suivantes, après l’obtention du statut de SERM, pour contribuer à la phase de réalisation des SERM.
 
@@ -3344,7 +3261,6 @@ Le total des plafonds de taxes affectées pour la SGP augmente dans le projet de
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3374,7 +3290,6 @@ Voies navigables de France (VNF) gère le réseau de voies navigables de l’Ét
 Créé par la loi du 24 janvier 2012, VNF est un établissement public administratif né de la fusion des services de navigation de l’État et de l’établissement public industriel et commercial VNF. Il est le gestionnaire unique de la plus grande partie du réseau fluvial navigable français. Son siège est à Béthune, son réseau opérationnel se compose de sept directions territoriales. Son conseil d’administration, composé de dix-sept membres comprenant des représentants de l’État, des personnalités qualifiées et des représentants du personnel définit la politique de VNF mise en œuvre par son directeur général.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 L’État a signé le 22 décembre 2023 avec l’établissement la première actualisation du contrat d’objectifs et de performance (COP) d’une durée de dix ans, comprenant une trajectoire financière pour la période 2023-2032.
 
@@ -3403,7 +3318,6 @@ Outre le financement par l’État de VNF par la subvention pour charges de serv
 Un montant de 249,7 M€ en AE et en CP est prévu pour la SCSP au profit de VNF au titre du PLF 2027, soit un montant identique à celui de la loi de finances pour 2026.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -3430,7 +3344,6 @@ Un montant de 249,7 M€ en AE et en CP est prévu pour la SCSP au profit de VNF
 # PROGRAMME 205 : Mer, pêche et aquaculture
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3461,7 +3374,6 @@ Face aux défis croissants liés au changement climatique, à l’érosion de la
 \1. La sécurité maritime avec pour objectif la préservation de la vie humaine et la protection de l’environnement. Pour répondre en enjeux de sécurité maritime (plus de 20 000 demandes d’interventions de secours en mer annuellement), la modernisation des Centres régionaux opérationnels de surveillance et de sauvetage (CROSS) sera poursuivie dans le cadre de la mise en œuvre effective du projet CROSS Nouvelle Génération en 2027. Elle permettra d’améliorer l’efficacité des missions de surveillance de la navigation et de sauvetage en mer qu’assurent ces centres.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 Dans le domaine de la signalisation maritime, la modernisation de la flottille des baliseurs arrive à son terme et va permettre une plus grande efficience avec des navires plus polyvalents, mieux adaptés et plus écologiques, avec notamment la livraison en 2027 du baliseur côtier pour St Malo - Granville. Sur le bâti de la signalisation maritime, la résorption de la dette technique sera l’une des priorités de l’exercice 2027.
 
@@ -3480,7 +3392,6 @@ S’agissant de la préservation de la ressource halieutique, les efforts menés
 ##### 6. Une action performante et modernisée
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 Le budget 2027 permet de poursuivre la modernisation et la transformation de l’administration de la mer par la mise en œuvre du projet « Administration de la mer 2027 » et la rénovation en profondeur des outils numériques dans le cadre de la stratégie numérique, données et Intelligences Artificielle de la DGAMPA. Ce vaste chantier concerne l’ensemble de l’administration de la mer, en centrale et en services déconcentrés, dans l’hexagone et en outre-mer. Il vise à moderniser et à développer des systèmes d’information et d’exploitation plus performants de la donnée maritime afin de faciliter les démarches des usagers (armateurs, marins, ports, pêcheurs, aquaculteurs, plaisanciers, etc.) et d’apporter un appui renforcé aux politiques publiques de la mer. Grâce à l’utilisation de données satellitaires et de l’intelligence artificielle ces outils sont également mis au service des missions de contrôle et de police en mer que coordonne la DGAMPA, optimisent l’effort des moyens de l’État en mer et appuient la régulation et la planification des activités en mer.
 
@@ -3511,7 +3422,6 @@ Le budget 2027 permet de poursuivre la modernisation et la transformation de l�
 ##### INDICATEUR 3.3 : Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3532,7 +3442,6 @@ Le DCS se compose de 27 unités littorales des affaires maritimes (ULAM) (6 en o
 Le DCS est également composé de deux centres opérationnels : le CNSP (cf. objectif 3), et le centre d’appui au contrôle de l’environnement marin (CACEM). Ce dernier assure la coordination des moyens de contrôle engagés sur une mission de surveillance de l’environnement marin. Il assure également la veille juridique et le rapportage des missions.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3571,7 +3480,6 @@ Il s’agit d’un indicateur de contexte calculé selon les recommandations de 
 La cible >98 constitue un seuil admis en dessous duquel, s’il se maintient sur deux années successives, un processus global d’évaluation du dispositif de recherche et de sauvetage doit être mis en œuvre.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 #### INDICATEUR
 
@@ -3619,7 +3527,6 @@ Source des données :
 - Sous-indicateurs 1-3-1 - Niveau de sécurité sur la flotte domestique : taux de prescriptions sur contrôles majeurs : DGAMPA à partir des données du système d’informations décisionnel GINA (enregistrement des visites de sécurité des navires sous pavillon français).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 - Sous-indicateurs 1-3-2 - Prévention des pollutions par les navires : taux de réalisation des contrôles environnementaux : extraction du nombre de contrôles au titre des directives (UE) 2019/883 et 2016/802 dans la base de données de l’Agence Européenne de Sécurité Maritime (EMSA)
 
@@ -3669,7 +3576,6 @@ Mode de calcul : Le nombre de missions rapportées est la somme de toutes les mi
 La part de contrôle environnement marin est le ratio entre le nombre de contrôles auxquels ont participé les agents du DCS et le nombre total de contrôles effectués rapportés au CACEM.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3692,7 +3598,6 @@ Ces mesures visent à :
 - Développer les activités maritimes dont le centre de décision effectif est situé sur le territoire français. S’agissant de l’enseignement maritime, les marins du commerce, de la plaisance professionnelle, de la pêche et des cultures marines sont formés dans le cadre de la formation initiale ou professionnelle par les établissements d’enseignement professionnel maritime, à savoir l’École nationale supérieure maritime (ENSM) pour les navigants - ingénieurs, et les douze lycées professionnels maritimes (LPM) et les organismes de formation publics et privés agréés notamment en outre-mer. L’enseignement maritime répond pleinement à sa vocation d’enseignement professionnel en favorisant la bonne insertion des élèves sur le marché général de l’emploi. La formation maritime permet aux jeunes de trouver un emploi embarqué ou à terre. L’enseignement professionnel maritime initial suit la politique nationale de l’enseignement professionnel afin de garantir une meilleure employabilité aux élèves et de renforcer la lisibilité de l’offre de certification, en cohérence avec les évolutions des diplômes professionnels de l’éducation nationale. L’offre de formation sur le littoral est construite en concertation avec l’ensemble des acteurs locaux de la formation initiale, rectorats et Régions notamment, en réponse aux besoins exprimés par les représentants des professions maritimes. La promotion d’une formation maritime de qualité est ainsi au cœur de la dynamique en faveur de l’emploi maritime mais aussi des efforts en faveur de la sécurité maritime et de l’environnement marin. Il s’agit :
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 - De faire évoluer les filières de formation afin de former les élèves à la protection de l’environnement et des ressources, de mieux garantir la sécurité et la sûreté des gens de mer, des navires, de la mer et du littoral. Ces modifications interviennent conformément aux exigences fixées par les conventions internationales (Convention STCW sur les normes de formation des gens de mer, de délivrance des brevets et de veille et Convention STCW-F sur les normes de formation du personnel des navires de pêche, de délivrance des brevets et de veille) récemment amendées ;
 
@@ -3738,7 +3643,6 @@ Mode de calcul : Parmi les élèves inscrits en dernière année d’un cycle d�
 Commentaires :
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 L’indicateur, défini selon les mêmes principes que ceux du dispositif national interministériel Inserjeunes (DEPP et DARES), mesure le taux d’anciens élèves des établissements maritimes en emploi 6 mois après la fin de leur formation initiale. Cet indicateur prend en considération les élèves ayant poursuivi leurs études après l’obtention d’un premier diplôme.
 
@@ -3776,7 +3680,6 @@ Source des données : Direction générale des affaires maritimes, de la pêche 
 Mode de calcul :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 - Sous-indicateur n° 1 : recensement du nombre de marins (titulaires d’un titre professionnel maritime) français et communautaires affiliés à l’Établissement national des invalides de la marine (ENIM, le régime spécial des marins) (hors étrangers et hors territoires d’outre-mer) employés sur les navires de commerce de plus de 100 unités Universal Measurement System (UMS, unité de mesure de volume d’un bateau pour les plus grands navires effectuant des voyages internationaux) battant pavillon français immatriculés au registre métropolitain et au registre international français, chiffre fourni par les statistiques issues du système d’information maritime produites par la DGAMPA. Il ne s’agit que des marins au commerce, c’est-à dire qu’il n’est pas fait état ici des marins dont les navires sont exploités en navigation côtière et portuaire, ni des marins de la plaisance professionnelle.
 
@@ -3805,7 +3708,6 @@ Cette dynamique exerce une pression croissante sur le marché du travail, les ma
 Sous-indicateur 2.2.4_ Jauge brute de la flotte de commerce sous pavillon français : Comme expliqué ci-dessus, la croissance de la flotte explique celle de la jauge. La jauge peut cependant être décorrélée du nombre de navires selon le type d’entrées en flotte : petits ou grands navires.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 #### OBJECTIF 3 – Mieux contrôler les activités de pêche
 
@@ -3841,7 +3743,6 @@ Mode de calcul : cet indicateur reprend l’ensemble des inspections en mer et a
 Le taux de réalisation est calculé en se basant sur l’expression de besoin de contrôle validée en comité de pilotage de contrôle des pêches pour les contrôles au débarquement et au comité de la fonction garde-côte pour les contrôles en mer.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 Construction de l’indicateur : Les objectifs nationaux de contrôle de l’activité des navires de pêche sont révisés tous les ans en procédant à une analyse de risque fondée sur les espèces sensibles, les données disponibles par navire de l’année précédente et la disponibilité des moyens de contrôle et d’inspection.
 
@@ -3894,7 +3795,6 @@ Cet indicateur vise à refléter le bon ciblage des contrôles, en se basant sur
 L’atteinte de cette cible à 60 % constituerait déjà un niveau satisfaisant car la réalisation de cet indicateur est dépendante d’une part de la bonne adéquation du plan de contrôle avec les réalités du terrain et d’autre part des situations et conditions réelles de contrôle rencontrées dans l’année par les unités. Or, ces deux éléments sont soumis à de nombreux aléas.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 #### INDICATEUR
 
@@ -3927,7 +3827,6 @@ L’indicateur 3.3. est le ratio entre la cible des contrôles décidée en comi
 .
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3980,7 +3879,6 @@ L’indicateur 3.3. est le ratio entre la cible des contrôles décidée en comi
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t236 pages=123 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -4037,10 +3935,8 @@ L’indicateur 3.3. est le ratio entre la cible des contrôles décidée en comi
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t236 pages=125 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -4064,7 +3960,6 @@ L’indicateur 3.3. est le ratio entre la cible des contrôles décidée en comi
 Les taxes affectées relevant du domaine maritime s’inscrivent dans la contribution apportée par l’État aux acteurs du secteur et viennent en complément des crédits budgétaires dédiés aux politiques publiques portées par le programme 205. À ce titre, le société nationale de secours en mer (SNSM) est affectataire de la taxe annuelle sur les engins maritimes à usage personnel (TAEMUP) et de la taxe sur l’énergie mécanique du vent, qui viennent compléter la subvention versée par le programme. Le comité national et les comités régionaux des pêches maritimes et des élevages marins sont affectataires de la taxe sur l’énergie mécanique du vent pour le financement de projets concourant au développement durable de la pêche et des élevages marins.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4096,7 +3991,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t151 pages=127 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4109,7 +4003,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4150,7 +4043,6 @@ Le périmètre du programme 205 est stable entre les exercices 2026 et 2027. Il 
 ##### MESURES DE PÉRIMÈTRE
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 Un transfert en base a été opéré entre 2026 et 2027 du programme 205 vers le programme 217 d’un montant total de 2,98 M€ en AE et CP se déclinant ainsi :
 
@@ -4159,7 +4051,6 @@ Un transfert en base a été opéré entre 2026 et 2027 du programme 205 vers le
 - 0,10 M€ en provenance de l’action 5 lié à la prise en charge du support numérique des utilisateurs du site de St Malo par la DNUM du pôle ministériel.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -4209,7 +4100,6 @@ Un transfert en base a été opéré entre 2026 et 2027 du programme 205 vers le
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -4238,7 +4128,6 @@ Un transfert en base a été opéré entre 2026 et 2027 du programme 205 vers le
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4269,7 +4158,6 @@ Elle organise la réception des alertes de détresse et la coordination de la re
 Toutes natures de crédits confondues, les crédits de l’action 1 se ventilent ainsi entre les sous-actions :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4286,7 +4174,6 @@ L’Armement des Phares et Balises (APB) assure l’ensemble des opérations de 
 Le budget de fonctionnement de l’APB (3,8 M€ en AE et 4.4 M€ en CP environ) représente des dépenses liées à l’exploitation des navires, aux prestations des sociétés de classification indispensable au renouvellement du permis de navigation, à la formation du personnel, aux achats et remplacements de matériels de protection individuelle ainsi qu’aux dépenses de fonctionnement du siège de l’APB situé à Quimper. Cette ligne de crédits porte également les dépenses de fonctionnement des services locaux des Phares et Balises de métropole et d’outre-mer qui permettent le fonctionnement et le maintien en conditions opérationnelles de plus de 8 000 aides à la navigation maritime. Ces crédits couvrent l’achat de carburants pour les navires APB et de matériel pour l’entretien et la réparation courante (feux autonomes, feux LED, bouées et pièces détachées de bouées, chaînes, équipements électriques et électroniques, bois, métaux, béton, équipements de protection…). Également, ils contribuent à l’entretien des ateliers techniques, l’acquisition des moyens de fonctionnement (compresseurs, chariots élévateurs de transport, véhicules techniques, etc.). Ils couvrent également les frais d’hébergement et de logement associés à la formation des agents.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 Des accords-cadres de fourniture de matériels sont également conclus par l’administration centrale afin de bénéficier de conditions tarifaires plus avantageuses et de mener une politique technique d’harmonisation des matériels. Ils sont exécutés par les services du littoral afin de prendre en compte les aspects opérationnels inhérents à ces achats. Il s’agit notamment des marchés de fournitures de chaînes, de pièces détachées de bouées, de systèmes de cartes électroniques, d’équipements de gestion d’énergie, de sources lumineuses nouvelles générations. En 2027, une enveloppe sera spécifiquement consacrée à la poursuite du remplacement des soubassements à mercure des phares par des systèmes innovants ou à la soutenance de l’AMI pour le phare du Créac’h.
 
@@ -4313,7 +4200,6 @@ La modernisation des systèmes d’information, le maintien en condition opérat
 Pour ce qui concerne l’APB, ces crédits sont destinés en premier lieu aux travaux de gros entretiens (carénage, rénovation motorisation, travaux sur installations hydrauliques, etc.), interventions nécessaires pour éviter des traitements curatifs plus coûteux pouvant impliquer des immobilisations prolongées des baliseurs et plates-formes de chantier.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 En second lieu, le plan de modernisation des affaires maritimes présente un volet important en matière de moyens nautiques de l’APB. Les crédits affectés aux aides à la navigation couvrent le financement des opérations lourdes de rénovation du parc de bouées, de réparation des édifices vétustes (en béton ou structure métallique), de verdissement ou renouvellement des installations d’énergie, de modernisation du système d’automatisme et de remplacement de pièces de structures. À noter que généralement le transfert ou la reconversion d’objets patrimoniaux (phares, feux, maisons-phares) impliquent des travaux préalables de préservation de leur état. Cette reconversion coûteuse s’inscrit dans une stratégie de valorisation visant à favoriser le partage et la conservation des ouvrages historiques (grands phares du littoral).
 
@@ -4334,7 +4220,6 @@ En 2027, ces crédits porteront également des dépenses de rénovation de l’�
 Les capitaineries sont dotées de capacités techniques hétérogènes et parfois inadaptées à la conduite de leurs missions. En la matière, les infrastructures des capitaineries n’avaient pas fait l’objet d’investissement au cours des dernières années avant le transfert de compétence à la DGAMPA, en 2022. La situation technique (matériels en avarie, obsolètes ou inadaptés), fait l’objet d’un effort financier en 2027 pour lancer les investissements de mise à niveau et mettre en place des contrats de maintien en condition opérationnelle correspondant.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Polmar Terre : 2,56 M€ en AE et CP
 
@@ -4375,7 +4260,6 @@ Cette dépense correspond principalement à la contribution annuelle de la DGAMP
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 Le programme finance les personnels des structures de formation secondaire maritime (CAP-BAC professionnel BTS) dispensée dans les 12 lycées professionnels maritimes (LPM) ainsi que dans les centres agréés en outre-mer. Ces structures préparent essentiellement aux métiers de la pêche, des cultures marines et du transport maritime. Elles proposent des formations professionnelles secondaires : CAP en 2 ans et baccalauréats professionnels maritimes en 3 ans, et des formations de l’enseignement supérieur court : BTS en 2 ans et classes de mise à niveau pour entrer en BTS, réservées aux élèves qui ne détiennent pas au préalable un baccalauréat maritime). La formation supérieure est assurée au sein de l’école nationale supérieure maritime (ENSM), opérateur du programme, qui prépare principalement aux carrières d’officier de la marine marchande et délivre le titre d’ingénieur. Le programme porte par ailleurs une action sociale et médicale en faveur des marins et futurs marins. Des bourses d’enseignement sont versées à certains élèves des LPM.
 
@@ -4394,7 +4278,6 @@ L’École nationale supérieure maritime (ENSM), unique opérateur du programme
 Des crédits sont destinés aux opérations de communication vis-à-vis des marins concernant les titres et formations. Les titres des marins délivrés doivent être revalidés tous les 5 ans, et 50 000 titres sont délivrés chaque année, avec une tendance à la hausse à la suite de l’évolution des obligations liées à la convention internationale de l’organisation maritime internationale, notamment l’incorporation du secteur de la pêche. Un processus de numérisation des titres a été initié dans le cadre de la simplification des démarches administratives dans les secteurs maritimes (Comité interministériel de la mer de 2014) et permet de ne plus avoir recours à l’imprimerie nationale, qui était chargée de l’édition des titres. La prochaine étape de modernisation consistera en la dématérialisation du processus de délivrance des titres. Dans le cadre d’une convention pluriannuelle, le financement du centre de consultations médicales maritimes (CCMM) permet de mettre à disposition un service permanent et gratuit pour les navigants, de consultations et d’assistance télé-médicales pour tout navire en mer. Le CCMM assure pour la France, depuis 1983 (environ 3 000 téléconsultations réalisées), une prestation d’assistance, le plus souvent par satellite, avec transmission d’images, d’électrocardiogrammes et de vidéos. La réponse médicale est assurée en continu par les médecins dont l’activité est dédiée au CCMM aux heures ouvrables, par le médecin régulateur du SAMU aux autres moments et, si besoin, par le médecin d’astreinte. Divers praticiens sont régulièrement sollicités pour formuler des avis spécialisés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 Le service de santé des gens de mer (SSGM) a la responsabilité de délivrer les certificats d’aptitude pour embarquer. Il assure la médecine de santé au travail des marins. Les crédits permettent le fonctionnement du SSGM, organisé en 44 points de consultations sur le littoral métropolitain et des Outre-mer, chaque équipe couvrant un secteur plus ou moins étendu en fonction du nombre de marins et des distances à parcourir. Ces crédits servent également à l’achat de tests et de matériels médicaux. Des crédits sont prévus pour la maintenance du système d’information médical du SSGM.
 
@@ -4415,7 +4298,6 @@ La formation initiale des marins est dispensée par les lycées professionnels m
 Des crédits (0,09 M€ en AE et CP) sont également destinés à la formation continue des personnels des LPM (dans les domaines techniques, évolutions de la réglementation, soutien à l’organisation de formateurs internes pour encourager le travail en réseau dans le cadre des stages obligatoires prévus au référentiel des baccalauréats professionnels maritimes). Des crédits (0,70 M€ en AE et CP) sont également employés pour subventionner les établissements offrant une formation maritime secondaire agréée en l’absence de LPM, en collaboration avec les établissements publics des ministères de l’éducation nationale et de l’agriculture et des écoles associatives privées et les dispositifs existants. Ils sont essentiels pour renforcer la formation maritime dans les régions ultramarine où cinq établissements accueillent un peu moins de 300 élèves. à Mayotte, à la Réunion, à la Martinique, à la Guadeloupe et depuis la rentrée 2024 en Guyane avec l’ouverture d’un CAP maritime. La création d’un Bac Pro maritime en Polynésie française a eu lieu à la rentrée scolaire 2026. D’autres projets d’ouverture de formation maritime sont en projet.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 Des établissements d’enseignement maritime agréés en métropole sont également concernés par cette action (écoles de formation maritime privées des Sables d’Olonne et de l’île D’Yeu et lycée de la mer et du littoral de Bourcefranc).
 
@@ -4451,7 +4333,6 @@ Des subventions sont destinées aux associations d’accueil des marins dans les
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 Le transport maritime est une activité confrontée à une concurrence internationale particulièrement vive. Dans sa volonté de soutenir cette activité, l’État s’est assigné un triple objectif à travers les aides budgétaires à la flotte de commerce :
 
@@ -4486,7 +4367,6 @@ Les crédits de l’action 3 sont ainsi consacrés (i) aux dispositifs de soutie
 Le pays bénéficie d’un écosystème maritime intégré et compétitif, avec des acteurs leaders mondiaux (chantiers navals, armateurs, énergies marines renouvelables, propulsion vélique, etc.), offrant un avantage pour innover et industrialiser des solutions décarbonées. Ces investissements s’inscrivent dans la feuille de route nationale de décarbonation du maritime, tout en renforçant la compétitivité industrielle française sur des marchés porteurs comme les navires propres ou les infrastructures portuaires durables. Ils sont permis par les revenus additionnels perçus par la France du fait de l’intégration du transport maritime au système d’échange de quotas carbone européens depuis 2024.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 Toutes natures de crédits confondues, les crédits de l’action 3 se ventilent ainsi entre les sous-actions :
 
@@ -4509,7 +4389,6 @@ Ils incluent également des actions internationales ou centralisées pour le con
 ##### Systèmes d’information « Contrôle des navires » : 0,25 M€ en AE et CP
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 Les navires professionnels, de commerce ou de pêche doivent être conformes aux normes internationales, européennes et nationales édictées en matière de sécurité, d’habitabilité et de prévention des pollutions marines. Pour répondre aux exigences de l’UE, le programme s’appuie sur des technologies qui facilitent l’accès à des données de qualité sur le niveau de sécurité sur la flotte domestique (taux de prescriptions sur contrôles majeurs) et sur la prévention des pollutions par les navires (taux de réalisations des contrôles environnementaux) : GINA. Cet outil numérique est essentiel pour le suivi et le contrôle efficaces des navires sous pavillon français.
 
@@ -4540,7 +4419,6 @@ La compagnie générale maritime et financière (CGMF) est une société en char
 Selon l’Organisation maritime internationale, le transport maritime représente près de 3 % des émissions de gaz à effet de serre au niveau mondial, un ordre de grandeur comparable à celui du transport aérien international. Le transport maritime international s’est doté d’une trajectoire de décarbonation au niveau international, au sein de l’Organisation Maritime Internationale (OMI) qui a adopté en juillet 2023 une stratégie révisée de réduction des émissions de gaz à effet de serre, visant l’atteinte de la neutralité carbone (zéro émission nette de GES) du transport maritime international autour de 2050. Au niveau national, la navigation maritime côtière vise également la neutralité en 2050. Ces trajectoires impliquent une accélération du déploiement de solutions de décarbonation.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 Depuis 2024, le transport maritime est également intégré au système européen d’échange de quotas carbone (EU-ETS), ce qui permet de générer de nouveaux revenus au niveau national. Cette intégration à l’EU-ETS a motivé la décision du CIMER 2025, actant la mobilisation d’une partie des crédits additionnels pour la décarbonation du maritime. Ces crédits ont permis le lancement d’un appel à projet opéré par l’ADEME en 2026 et visant au déploiement de solutions de décarbonation à bord de navires, dans les ports, et au sein des chantiers et équipementiers, mais aussi à soutenir la recherche académique française en la matière. Un renouvellement de ces dispositifs est donc souhaité pour 2027, afin d’améliorer la performance du transport maritime et d’accélérer le développement de navires bas carbone, tout en s’appuyant sur l’ensemble de la chaîne de valeur maritime française pour cette décarbonation (ports, chantiers, équipementiers, énergéticiens).
 
@@ -4551,7 +4429,6 @@ Le secteur maritime fait face au défi d’investissement pour sa décarbonation
 En 2027, la dotation de 41,20 M€ en AE et 27,36 M€ en CP permettra de financer différents projets visant à renforcer la décarbonation des transports maritimes et à améliorer la compétitivité de notre économie, ainsi que les CP au titre notamment de l’appel à projets « Aides à l’investissement pour la décarbonation du transport et des services maritimes » lancé par l’ADEME en 2026.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,2 %)
 
@@ -4583,7 +4460,6 @@ Le dispositif de contrôle et de surveillance s’articule autour de deux compos
 L’ensemble de ces moyens nautiques assure des missions de surveillance et contrôle des pêches (60 % de l’activité), selon une réglementation européenne très évolutive et prégnante, ainsi que d’autres missions de surveillance (environnement marin, navigation, activités de plaisance) et prévention des pollutions, assistance et sauvetage en mer (40 % de l’activité). Le dispositif a évolué ces dernières années dans le cadre du plan de modernisation AM2027. D’une manière générale, l’ensemble des contrôles est organisé par ciblage grâce à deux centres opérationnels : le centre national de surveillance des pêches (CNSP) et le centre d’appui au contrôle de l’environnement marin (CACEM). Une start-up d’État travaille à la réalisation d’un tel système basé sur l’analyse de données numériques (Projet « MonitorFish - MonitorEnv »). L’outil de rapportage des activités des unités du DCS y contribue également (« RapportNav »).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 Comme explicité dans la justification au premier euro de l’action 1 du présent programme, les crédits POLMAR terre (3,7 M€) précédemment imputés sur cette action sont désormais portés par l’action 1.
 
@@ -4612,7 +4488,6 @@ Les dépenses d’investissement relatives au dispositif de contrôle et de surv
 En second lieu, les investissement permettent l’entretien et l’acquisition des moyens nautiques. En effet, afin d’assurer le meilleure efficience du DCS et du contrôle des activités d’aquaculture, il est nécessaire d’assurer un suivi et un renouvellement au fil de l’eau des patrouilleurs, vedettes et semi-rigides qui équipent l’ensemble des unités du littoral hexagonal et ultra-marins. Cela représente en moyenne 4 moyens nautiques qui seront remplacés ou qui feront l’objet d’une remise en état total.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,1 %)
 
@@ -4641,7 +4516,6 @@ Elle contient également une partie du financement de la démarche de transforma
 \4. La transformation de l’organisation, en intégrant les nouvelles façons de concevoir un système d’information, notamment les méthodes de design et d’agilité, l’organisation en mode produit ainsi que la montée en compétence des agents et cadres en matière de numérique, avec le projet de transformation de l’organisation numérique de la DGAMPA concrétisé en 2025 ; 5. Le développement de dispositifs d’innovation numérique, permettant d’aider les métiers à faire émerger des idées innovantes et pertinentes, et à les développer en tant que de besoin, reprenant et poursuivant les initiatives existantes.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 Cette action porte également les crédits de fonctionnement du bureau enquête accident (BEA–mer) qui réalise les enquêtes techniques sur les évènements de mer et préconise des recommandations afin de renforcer la sécurité́ maritime.
 
@@ -4676,7 +4550,6 @@ Cette dotation permet au BEA Mer d’assurer son fonctionnement technique : mat�
 ##### Dépenses communes au programme : 0,50 M€ en AE et CP
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits financent les dépenses immobilières des services déconcentrés ainsi que le renouvellement de la flotte de véhicule.
 
@@ -4708,7 +4581,6 @@ Les objectifs de l’action 7 relative aux secteurs de la pêche et de l’aquac
 Le programme finance ainsi l’acquisition de connaissances scientifiques et de données qui conditionnent la mise en œuvre de cette politique commune, ainsi que les moyens spécifiques au contrôle des pêches en matière de systèmes d’information. Il participe également de la volonté accrue de renforcer la souveraineté alimentaire de la France en matière de produits de la pêche et de l’aquaculture, à travers l’accompagnement des filières.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 149 -->
 
 La mise en œuvre de la politique des pêches maritimes et de l’aquaculture est ainsi soutenue par un outil financier européen, le Fonds européen des affaires maritimes, de la pêche et de l’aquaculture (FEAMPA), dont le ministère chargé de la politique des pêches maritimes et de l’aquaculture est autorité de gestion.
 
@@ -4729,7 +4601,6 @@ Afin de mener les études scientifiques et collecter des données, la DGAMPA s�
 Ces crédits permettent à la DGAMPA, en tant qu’autorité de gestion, de prendre en charge un ensemble de dépenses de maîtrise d’ouvrage relative à l’exécution du FEAMPA. Cette ligne de dépense porte également la SCSP à hauteur (3,70 M€) versée à FranceAgriMer (FAM) au titre du concours apporté par cet établissement au ministère en charge de la mer et de la pêche.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Systèmes d’information pêche et aquaculture (SIPA) : 6,62 M€ en AE et CP
 
@@ -4760,7 +4631,6 @@ Sur cette ligne émargent les crédits destinés à indemniser la filière impac
 Il s’agit des contreparties nationales (CPN) du FEAMPA avec une enveloppe qui prend en compte le dernier remaquettage du FEAMPA, le paiement des corrections financières FEAMPA et des intérêts d’emprunt FAM au titre du FEAMPA.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 151 -->
 
 Le FEAMPA s’inscrit dans le cadre financier pluriannuel 2021-2027. Le cadre proposé combine de nouveaux instruments avec des programmes modernisés qui visent à concrétiser efficacement les priorités de l’UE et à répondre aux nouvelles difficultés.
 
@@ -4785,7 +4655,6 @@ Le FEAMPA s’inscrit dans le cadre financier pluriannuel 2021-2027. Le cadre pr
 Le ministère chargé de la Mer et de la Pêche met en œuvre la planification maritime dans une approche de gestion intégrée de la mer et du littoral, en application des directives cadre européennes relatives au milieu marin (DCSMM) et à la planification maritime (DCPM). Cette planification se met en œuvre à deux niveaux. Au niveau national, la Stratégie nationale pour la mer et le littoral (SNML) définit les grandes orientations et les priorités, ces dernières étant la décarbonation des activités maritimes, la protection de la biodiversité, le développement durable de l’économie maritime et le bien-être des populations. Au niveau des façades maritimes ou des bassins maritimes (outre-mer), les documents stratégiques de façades (DSF) ou les documents stratégiques de bassin représentent le vecteur de la déclinaison territoriale et opérationnel de la SNML. Ces documents, au nombre de huit, ont été coconstruits, notamment au travers de phases de concertation importantes, avec les différents usagers de la mer, qui se sont traduites en métropole par un débat public inédit. Ces documents de planification sont soumis à une évaluation environnementale préalable, confiées à des bureaux d’études spécialisées. La planification maritime revêt aujourd’hui une importance stratégique, à la fois pour respecter les objectifs de transition énergétique en France, qui passent en partie par le développement de l’éolien en mer mais aussi pour atteindre les objectifs de création de zones de protection fortes pour la biodiversité en mer, qui ont donné lieu à des annonces du Président de la République à l’occasion du 3e sommet des Nations Unies pour l’océan, à Nice (UNOC) en juin 2025. En lien avec les ministères chargés de l’environnement et de l’énergie, le ministère met en œuvre une refonte des outils de spatialisation des données, notamment avec le site GéoLittoral. Le CEREMA apporte son appui à la DGAMPA et aux services déconcentrés. La DGAMPA travaille par ailleurs à structurer le suivi de la mise en œuvre des actions prévues par la SNML et les documents de planification, qui suppose le développement de nouveaux outils informatiques. Les travaux à venir sur la simplification du processus de planification et la révision annoncée des directives cadres européennes précitées supposeront également l’établissement de bilans et la mobilisation d’expertises juridiques. Le ministère porte également des actions de soutien à des projets internationaux participant à une meilleure connaissance et plus grande protection des océans, à l’instar du projet Mercator qui permet une modélisation numérique de l’océan. Le ministère suit et apporte son soutien à différents projets concourants à l’amélioration de la connaissance de l’économie maritime et à soutenir l’innovation maritime.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLF – PAP – Budget général / Budget annexe -->
 
 Quant à la navigation de plaisance maritime et fluviale et aux loisirs nautiques, le ministère chargé de la Mer et de la Pêche met en place des outils de connaissance du secteur et adapte la réglementation pour le développement de cette filière. L’impact économique de la filière nautique est important pour l’ensemble du territoire : au niveau industriel, la France est le premier constructeur de bateaux de plaisance en Europe et le second au niveau mondial. Elle est le premier constructeur mondial de voiliers. La plaisance, tant privée que professionnelle, est une activité́-clé pour les régions littorales telles que PACA, Bretagne, Nouvelle-Aquitaine et aussi pour les Outre-mer, en particulier aux Antilles. Compte tenu de l’étendue de notre littoral, il s’agit d’une activité économique essentielle et créatrice d’emploi (45 000 emplois directs, 150 000 emplois indirects).
 
@@ -4804,7 +4673,6 @@ Toutes natures de crédits confondues, les crédits de l’action 8 se ventilent
 Ces crédits supportent les besoins de fonctionnement relatifs à la mise en œuvre de la planification maritime. Plaisance et littoral : 0,88 M€ en AE et CP
 
 <!-- p. 153 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 153 -->
 
 Des crédits sont alloués à la gestion de la base du questionnaire pour l’examen des permis plaisance, au financement de brochures et des campagnes d’information relatives à la sécurité́ des activités nautiques et à l’actualité règlementaire, ainsi que la participation aux manifestations de ce secteur (salons nautiques). Ces crédits servent également à disposer de données fiables sur la filière (observatoire des ports de plaisance et de l’accidentologie).
 
@@ -4825,7 +4693,6 @@ Ces crédits concernent le fonds d’intervention maritime (FIM) et visent à co
 Ces crédits concernent le plan tourisme et visent à couvrir les engagements passés auprès du CEREMA, établissement chargé de la mise en œuvre de ce dispositif.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4875,7 +4742,6 @@ Les crédits d’intervention destinés à l’ENIM en 2027 s’élèvent à 5,2
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 155 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -4897,7 +4763,6 @@ Les crédits d’intervention destinés à l’ENIM en 2027 s’élèvent à 5,2
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -4920,7 +4785,6 @@ L’année 2027 est une année importante pour l’ENSM à la fois dans l’abou
 Malgré des défis structurels et humains, l’ENSM mise sur des projets ambitieux comme la filialisation de la formation continue et l’alignement avec la vision Hydro 2040.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t151 pages=157 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4964,7 +4828,6 @@ La prévision de SCSP 2027 est en hausse de 2 M€ pour revenir à sa trajectoir
 # PROGRAMME 113 : Paysages, eau et biodiversité
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4991,7 +4854,6 @@ Dans un contexte de fortes contraintes budgétaires, le budget 2027 préserve un
 La gestion durable de la ressource en eau intègre les mesures prévues à la suite des Assises de l’eau, la finalisation du programme national d’action sur les nitrates, le suivi des projets de territoire pour la gestion de l’eau et des problématiques de gestion quantitative de l’eau.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 161 -->
 
 Le plan eau lancé en 2023 qui vise une gestion plus résiliente et plus sobre de l’eau face aux tensions quantitatives et aux dégradations de la qualité des eaux poursuit sa mise en œuvre. Ce cadre de référence aura vocation à être enrichi en 2027 par de nouvelles propositions sur les volets gouvernance, financement et état de la ressource émanant des conférences « L’eau dans nos territoires » pour une vision partagée des politiques de l’eau.
 
@@ -5018,7 +4880,6 @@ La politique du paysage financée par le programme 113 repose sur 3 volets : le 
 ##### INDICATEUR 2.4 : Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5061,7 +4922,6 @@ Fichier de rapportage diffusé aux Préfets et aux Agences qui comprend les indi
 - Paiement AE
 
 <!-- p. 163 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 163 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5114,7 +4974,6 @@ Mode de calcul : Nombre de SAGE approuvés par arrêté préfectoral ou interpr�
 DCE-Invertébrés : La tendance globale orientée à la baisse de cet indicateur (71,8 % en 2025 et 74,9 % en 2024) ne permet pas de mettre en avant les progrès réalisés grâce aux mesures sur l’amélioration de l’état écologique des masses d’eau mises en œuvre dans le cadre des SDAGE. À noter que la valeur absolue de l’indicateur n’est pas représentative de l’état écologique de l’ensemble des masses d’eau, d’autres paramètres entrant en compte dans l’évaluation de l’état.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLF – PAP – Budget général / Budget annexe -->
 
 DCE-Ammonium : L’augmentation d’environ 1 % à l’échelle de la France hexagonale entre 2024 et 2025 reste dans les fluctuations attendues en lien avec les variations de conditions environnementales. Les facteurs les plus impactants par rapport à l’indice 2024 concernent les bassins les plus représentés en nombre de stations, soit par un gain dans la proportion d’atteinte du bon état pour le paramètre ammonium, soit par l’augmentation du nombre de stations considérées. Cette faible évolution s’explique par l’amélioration de la connaissance des milieux du fait du renforcement de la surveillance depuis la précédente évaluation, notamment par la mise en place du réseau de contrôles opérationnels.
 
@@ -5137,7 +4996,6 @@ Les diagnostics récents font apparaître une dégradation préoccupante de l’
 - La police de l’eau et de la nature, qui permet de prévenir et d’agir au-delà du seul réseau des aires protégées. Les résultats des contrôles présentent cependant chaque année un taux de retour à la conformité en baisse.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 165 -->
 
 #### INDICATEUR
 
@@ -5184,7 +5042,6 @@ Sous-indicateur 2.1.1 : « Évolution de l’abondance des oiseaux communs, cat�
 L’indicateur apporte des données objectives sur l’évolution de la présence des oiseaux dans les milieux agricoles et forestiers. Il correspond à la moyenne des taux de variations de ces populations d’oiseaux rapporté à l’année 1989 (base 100). Il est issu de la base Suivi Temporel des Oiseaux Communs (STOC), fondée sur un mode de collecte directe sur le terrain (environ un million d’observateurs). Étant donné l’hétérogénéité spatiale de répartition des points d’écoute, l’indicateur peut être calculé au maximum au niveau régional, mais perd de sa robustesse à des niveaux plus fins. L’indicateur correspond au taux de variations des populations d’oiseaux rapporté à l’année 1989.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -5233,7 +5090,6 @@ L’évolution du taux de couverture national s’explique par des créations ou
 Autre levier d’action : L’article 243 de la loi de finances institue à compter de l’année 2024 la « dotation de soutien aux communes pour les aménités rurales ». Elle permet de faire évoluer l’ancienne dotation budgétaire de soutien aux communes pour la protection de la biodiversité, dite « dotation biodiversité ». Les modalités de calcul de la dotation précisée dans le décret n° 2024-721 du 6 juillet 2024 prévoient notamment une bonification pour la protection forte. Ce dispositif doit notamment inciter les collectivités à s’engager dans la contribution aux réseaux de ZPF qui pourront être labellisées dans le cadre du dispositif de reconnaissance au cas par cas.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 167 -->
 
 #### INDICATEUR
 
@@ -5266,7 +5122,6 @@ Pour l’année 2025, le pourcentage de retours à la conformité reste en-deç�
 L’appropriation du plan de contrôle (grandement resserré et simplifié) devrait permettre d’améliorer les résultats de l’indicateur, comme le montre déjà cette deuxième année de mise en œuvre.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -5303,7 +5158,6 @@ L’appropriation du plan de contrôle (grandement resserré et simplifié) devr
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 169 -->
 
 <!-- tableau id=p169-t236 pages=169 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -5330,7 +5184,6 @@ L’appropriation du plan de contrôle (grandement resserré et simplifié) devr
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p170-t152 pages=170 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -5370,7 +5223,6 @@ L’appropriation du plan de contrôle (grandement resserré et simplifié) devr
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 171 -->
 
 <!-- tableau id=p171-t236 pages=171 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -5400,12 +5252,10 @@ Le plafond annuel des redevances des agences de l’eau a été relevé de +150 
 Ces évolutions s’inscrivent par ailleurs dans le prolongement de la réforme de la fiscalité affectée aux agences de l’eau entrée en vigueur le 1er janvier 2025, qui vise à mieux prendre en compte les enjeux de pollution et de raréfaction de la ressource. Elle renforce le signal-prix sur les prélèvements et les pollutions, favorise une meilleure performance des services d’eau et d’assainissement et contribue au rééquilibrage de la charge entre les différentes catégories de redevables.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLF – PAP – Budget général / Budget annexe -->
 
 Les autres taxes affectées plafonnées voient leur plafond stabilisé en 2027 par rapport à 2026. Les taxes affectées non plafonnées présentent des rendements identiques en 2026 et 2027.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 173 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5435,7 +5285,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p174-t151 pages=174 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -5460,7 +5309,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 175 -->
 
 ## Justification au premier euro
 
@@ -5490,7 +5338,6 @@ Les subventions pour charges de service public versées aux opérateurs seront m
 Il n’est prévu aucune évolution de la maquette budgétaire entre 2026 et 2027.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p176-t136 pages=176 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -5508,7 +5355,6 @@ Ressources minérales non énergétiques : Depuis janvier 2026, la sécurité de
 Refondation de Mayotte : Il est prévu un transfert de 0,32 M€ AE=CP sur le programme 162 Interventions territoriales de l’État (PITE) pour le volet biodiversité / restauration des milieux.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 177 -->
 
 ### Dépenses pluriannuelles
 
@@ -5546,7 +5392,6 @@ Refondation de Mayotte : Il est prévu un transfert de 0,32 M€ AE=CP sur le pr
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -5578,7 +5423,6 @@ Refondation de Mayotte : Il est prévu un transfert de 0,32 M€ AE=CP sur le pr
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 179 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5610,7 +5454,6 @@ Refondation de Mayotte : Il est prévu un transfert de 0,32 M€ AE=CP sur le pr
 Hors fonds de concours, le montant des restes à payer sortants 2025 est sensiblement en hausse par rapport aux restes à payer 2024 (179 M€ contre 155 M€ fin 2024). Cette hausse résulte pour l’essentiel des restes à payer pour les projets soutenus par le fonds vert biodiversité.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5649,7 +5492,6 @@ La politique du paysage du Gouvernement met en œuvre les principes de la Conven
 - Mettre en œuvre des actions de sensibilisation auprès des élus, des collectivités, de l’enseignement supérieur pour former au projet de territoire, garant d’un paysage de qualité, à travers notamment la valorisation d’actions exemplaires ou d’évènements dédiés à la valorisation des paysages. Cette action permet en outre d’appuyer et soutenir les professionnels du paysage, notamment les écoles supérieures de paysage ;
 
 <!-- p. 181 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 181 -->
 
 - Assurer la diffusion et le respect de la réglementation de la publicité extérieure auprès des collectivités locales, ainsi qu’encourager et accompagner les collectivités à élaborer un règlement local de publicité (à travers la relance d’un appel à projet et l’organisation d’un séminaire national avec les professionnels du secteur).
 
@@ -5668,7 +5510,6 @@ La politique des sites et des Grands Sites de France est conduite avec un soutie
 Depuis la ratification par la France en 1975 de la Convention du patrimoine mondial, 56 biens français sont inscrits sur la liste du patrimoine mondial, dont 7 au titre des biens naturels et 2 biens mixtes qui relèvent du ministère chargé de la transition écologique. L’inscription des « Plages du Débarquement, Normandie, 1944 » et des « Forteresses royales capétiennes du Languedoc » ont été entérinées lors de la 48e session du Comité du patrimoine mondial, en juillet 2026. En plus du suivi des candidatures, les priorités portent sur le suivi des biens inscrits, avec une attention particulière portée à la conservation et à la bonne gestion des sites face aux menaces actuelles et potentielles, notamment les impacts du changement climatique. Cette action est mise en place avec l’aide de partenaires comme l’Association des biens français du Patrimoine mondial (ABFPM) et le comité français de l’Union internationale pour la conservation de la nature (UICN).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,3 %)
 
@@ -5707,7 +5548,6 @@ Ces dépenses recouvrent les activités transverses de la direction générale d
 Ces crédits sont destinés au règlement des contentieux attribués au programme (sites, publicité, eau et biodiversité), provisionnés dès lors que la probabilité de condamnation de l’État est supérieure à 50 %. Les contentieux européens et certains contentieux des mines ne sont pas budgétisés sur le programme 113 en raison de leur caractère interministériel et de leur montant.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 183 -->
 
 #### ACTION (94,0 %)
 
@@ -5745,7 +5585,6 @@ Au titre de la politique de préservation de la biodiversité, cette action vise
 La France met en œuvre une stratégie complète pour la préservation de son littoral et de ses milieux marins compte tenu de la surface de son espace maritime, de la richesse de premier plan de sa biodiversité et de son effet d’atténuation du changement climatique. La SNB 2030 comprend des mesures spécifiques pour la protection des écosystèmes marins, la gestion durable des ressources et l’accompagnement des activités humaines. Les actions engagées couvrent un large éventail, allant de la lutte contre les déchets plastiques à la protection des récifs coralliens et des cétacés, en passant par l’extension des aires marines protégées et le renforcement de leur ambition.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLF – PAP – Budget général / Budget annexe -->
 
 La directive-cadre « stratégie pour les milieux marins » (DCSMM) vise le bon état écologique des eaux marines, en intégrant les enjeux écologiques et les activités humaines. Elle est un des deux fondements de la planification maritime, qui s’est traduite à l’automne 2025 par l’adoption des deux premiers volets des documents stratégiques de façades maritimes. La révision du volet opérationnel de ces documents sera initiée en 2027. En particulier, le plan d’actions traduira les efforts soutenus déployés pour la gestion du domaine public maritime naturel, la connaissance des milieux marins, la préservation des espèces marines et la lutte contre les pollutions dans un contexte de déploiement progressif de l’éolien en mer. Ces travaux s’appuient sur divers partenaires comme l’IFREMER et l’OFB, notamment pour surveiller et évaluer l’état écologique des eaux marines. La mesure de la SNB 2030 qui vise à l’extension et au renforcement qualitatif du réseau des aires marines protégées (AMP), couvrant en janvier 2026 33,5 % des eaux marines sous juridiction (métropole et outre-mer), entre dans le cadre de la stratégie nationale des aires protégées pour 2030. En 2027, les travaux de consolidation du réseau se poursuivront, avec notamment la poursuite des analyses de risque pour les activités de pêche de porter atteinte aux objectifs de conservation des sites Natura 2000, conformément aux directives Habitats-Faune-Flore et Oiseaux. Ces travaux s’appuient notamment sur un projet FEAMPA dédié. Des subventions sont également prévues dans le cadre de projets du programme européen LIFE (notamment le projet Life Espèces marines mobiles lancé en 2024 pour une durée de 7 ans et le Life Adapto+ piloté par le Conservatoire du littoral de 2024 à 2029).
 
@@ -5760,7 +5599,6 @@ Enfin, pour se préparer à la lutte contre les pollutions marines majeures, le 
 Au titre de la politique de l’eau, l’action vise à assurer le bon état écologique des milieux aquatiques en liant préservation des milieux et satisfaction des usages de l’eau. Le programme 113 porte ainsi la politique tant du grand cycle de l’eau (cycle « naturel ») que du petit cycle (assainissement). Il finance la mise en œuvre du plan Eau, notamment les actions relatives à la sobriété des usages de l’eau et à l’optimisation de la disponibilité de l’eau. La déclinaison territoriale du plan par les services de l’État a été engagée : installation de guichets uniques sur la réutilisation des eaux non conventionnelles, émergence d’une gouvernance de l’eau adaptée aux enjeux sur certains sous-bassins orphelins de SAGE ou de PTGE, accompagnement local des filières économiques, accompagnement des collectivités en tension ou ayant connu des ruptures d’alimentation en eau potable... Le financement du plan Eau, intervient dans le cadre des 12es programmes d’intervention des agences de l’eau et s’appuie également sur la réforme de la fiscalité de l’eau. Ces crédits concourront également à la feuille de route captages publiée en 2025. Cette dernière prévoit une protection renforcée des captages d’eau potable, par le financement des études nécessaires, de l’animation territoriale et de la mise en œuvre des plans d’actions, notamment via des mesures agroenvironnementale et climatique et des aides à la conversion à l’agriculture biologique. Dans le cadre de la directive cadre sur l’eau (DCE), les usages de l’eau sont encadrés par la surveillance de l’équilibre quantitatif et qualitatif des ressources en eau et par la police de l’eau, adossée à la simplification des procédures d’autorisations. La rédaction des textes communautaires, le pilotage de la mise en œuvre des directives (y compris la production de documents/outils de cadrage par exemple en termes de surveillance), le rapportage à la Commission européenne sont imputés sur cette action. L’outil réglementaire constitue un des volets des plans de gestion pris au titre de la DCE, en complément de l’action des agences de l’eau (interventions financières, système de redevances). Le programme 113 poursuivra le financement du développement de plusieurs outils numériques qui permettront de rationaliser et de sécuriser la gestion de données et la mise en œuvre de volets importants de la politique de l’eau (captages d’eau potable, prélèvements, assainissement, SISPEA) et, à terme, permettre des économies de moyens.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 185 -->
 
 Des travaux structurants pour la connaissance des milieux humides, en particulier pour faire avancer les inventaires et la cartographie nationale prédictive aboutiront à la mise à disposition d’outils de connaissance partagée. La dimension « outre-mer » de cette connaissance est un enjeu tout particulier pour plusieurs années à venir. Le plan national en faveur des milieux humides, plan d’application de la SNB, prévoit des objectifs de restauration de milliers d’hectares de zones humides. L’État a par ailleurs engagé un vaste plan national d’action pour la restauration de la continuité écologique des cours d’eau qui doit être poursuivi. Le projet de plan national « Agir pour restaurer la nature » en application du règlement européen pour la restauration de la nature va renforcer, dans son volet aquatique, les besoins d’actions sur les cours d’eau et leurs annexes, au-delà des programmes de mesures élaborés dans les bassins au titre de la DCE, et sur des milieux humides particuliers comme les tourbières et les habitats Natura 2000.
 
@@ -5775,7 +5613,6 @@ Outre la poursuite de la mise en œuvre de la SNB 2030, les priorités porteront
 - La poursuite du développement d’un réseau cohérent et résilient d’aires protégées pérennes et bien gérées (dont sites Natura 2000), avec l’objectif phare de protéger 10 % du territoire national sous protection forte d’ici 2030. La stratégie nationale pour les aires protégées 2030 (SNAP) guide ces efforts au travers de plans d’actions national et territoriaux. Le réseau actuel d’aires protégées couvre 33 % du territoire national et 6,2 % en zones de protection forte. Près de 600 nouveaux projets d’aires protégées et de zones de protection forte à mettre en œuvre sont identifiés dans ces plans. Une évaluation intermédiaire des progrès accomplis vis-à-vis des objectifs de la SNAP à horizon 2030 est en cours et va permettre d’ajuster ces plans d’actions. Il en ressort déjà qu’en complément du développement du réseau d’aires protégées, un des enjeux sera de renforcer l’efficacité de la gestion des aires protégées existantes (dont adaptation aux effets du changement climatique) et leur intégration dans les territoires, ce qui nécessite des moyens supplémentaires de fonctionnement (salaires des gestionnaires, animation nationale et territoriale) et d’investissement. Les parcs nationaux (PNx) et les réserves naturelles nationales (RNN) sont des outils clés, avec des financements pour leur gestion en expansion (fonctionnement et investissement). Les conservatoires d’espaces naturels (CEN) gèrent un vaste réseau de sites remarquables, contribuant à la protection des espèces et habitats ;
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLF – PAP – Budget général / Budget annexe -->
 
 - La restauration des écosystèmes : la restauration des continuités écologiques (trame verte et bleue, trame noire) se poursuivra en 2027 pour répondre aux objectifs du RRN et de la SNB 2030 (celle-ci vise à éliminer 100 % des obstacles ou « points noirs » prioritaires identifiés par les régions). Afin de renforcer la politique de gestion durable de la forêt et l’atteinte des objectifs de la SNB via les missions d’intérêt général (MIG), la poursuite du financement de la cotutelle sur l’ONF sera poursuivi, à titre principal la MIG Biodiversité ;
 
@@ -5788,7 +5625,6 @@ Outre la poursuite de la mise en œuvre de la SNB 2030, les priorités porteront
 Le programme 113 finance des actions transversales en appui à la mise en œuvre de projets transversaux prioritaires de la direction de l’eau et de la biodiversité aux fins de l’accompagnement de la transition écologique (appui à la filière émergente du génie écologique, soutien d’études prospectives, etc.). Il porte également la police de l’eau et de la nature avec la réalisation des contrôles, au titre de la directive 2024/1203 du 11 avril 2024 relative à la protection de l’environnement par le droit pénal, ainsi que la directive 2024/3019 du 27 novembre 2024 relative au traitement des eaux résiduaires urbaines que les États membres doivent transposer dans leur droit national en 2027. L’exercice de la police de l’eau comprend les contrôles effectués par les services de l’État, les analyses des rejets (en particulier aux sorties des stations d’épuration), le suivi des pollutions ainsi que la fourniture de matériels d’analyses et de contrôle, ainsi que la prise et la mise à jour des actes administratifs régissant les projets soumis à la loi sur l’eau et donc à la nomenclature IOTA. Plusieurs procédures contentieuses européennes sont en cours à l’encontre de la France pour mauvaise application de la directive eaux résiduaires urbaines (DERU) et de la directive nitrates. Le renforcement de l’exercice de la police de l’eau et de la nature et la volonté d’accroître la collaboration entre autorités administratives et judiciaires dans ce domaine vont nécessiter une amélioration de l’outil de rapportage des contrôles (interopérabilité, développement d’outils numériques de terrain). L’État pilote aussi, via l’OFB, et finance en partie sur le programme 113, le système d’information sur l’eau (SIE). Enfin, l’État finance les systèmes d’information permettant à l’ensemble des services instructeurs de gérer, de manière homogène et dans les délais appropriés, les procédures des projets soumis à la nomenclature IOTA.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 187 -->
 
 ##### 5. Opérateurs : 125 014 528 € AE = CP
 
@@ -5797,7 +5633,6 @@ Les politiques de l’eau et de la biodiversité reposent notamment sur les opé
 Fonds de concours : Les projets financés via fonds de concours portent désormais essentiellement sur les contributions des agences de l’eau dans le cadre d’opérations de restauration de la continuité écologique des cours d’eau et les contributions de l’Office français pour la biodiversité au titre du financement de travaux issus des contributions prévues dans le plan Écophyto. Les rattachements prévus en 2027 s’élèvent à 0,25 M€ en AE et 1 M€ en CP.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5868,7 +5703,6 @@ Fonds de concours : Les projets financés via fonds de concours portent désorma
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 189 -->
 
 Les crédits versés aux opérateurs depuis le budget général représentent une partie significative du financement global des opérateurs du programme 113 (48 % en AE et 46 % en CP au PLF 2027).
 
@@ -5887,7 +5721,6 @@ Les prévisions de dépenses de transferts du programme 113 aux opérateurs pour
 - L’Office national des forêts (ONF) pour 19,3 M€ en AE et CP, au titre des missions d’intérêt général (MIG) Biodiversité (17,65 M€), DOM (0,415 M€) et RENECOFOR (1,22 M€), dont les montants sont reconduits à l’identique en 2027 ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLF – PAP – Budget général / Budget annexe -->
 
 - L’Institut national de l’information géographique et forestière (IGN) pour 1,1 M€ en AE et CP, au titre des subventions pour la production de l’OCS GE et la Géoplateforme, ainsi que de la reconduction annuelle du financement de l’observatoire des forêts. Les contrats de quasi-régie financés par le programme 113 sont exclus de ces montants ;
 
@@ -5918,7 +5751,6 @@ Les prévisions de dépenses de transferts du programme 113 aux opérateurs pour
 - Les écoles d’enseignement supérieur agricole et vétérinaire pour 0,26 M€ en AE et 0,27 M€ en CP, comprenant notamment la poursuite du projet de recherche sur la brucellose chez les bouquetins ainsi que les financements résultant de la révision des CPO de l’ENSP Versailles et de l’Institut Agro, site d’Angers.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 191 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5963,7 +5795,6 @@ Concernant les prévisions d’emplois hors-plafond, celles-ci s’élèvent pou
 - 305 ETPT sur conventions d’opérations fléchées, contre 272 ETPT en 2026, en hausse notamment sous l’effet de la montée en puissance de projets financés sur conventions et du démarrage de nouveaux projets en 2027, en particulier à l’OFB, ainsi que de projets européens ou territoriaux dans les parcs nationaux, les agences de l’eau et au Conservatoire du littoral ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLF – PAP – Budget général / Budget annexe -->
 
 - 68 ETPT de volontaires de service civique (VSC) contre 79 ETPT en 2026, en diminution globale malgré la reprise des recrutements et le maintien d’un volume important de VSC à l’OFB ;
 
@@ -5974,7 +5805,6 @@ Concernant les prévisions d’emplois hors-plafond, celles-ci s’élèvent pou
 - 1 ETPT sur conventions de recherche, notamment de type CIFRE, contre 3 ETPT en 2026.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 193 -->
 
 ## Opérateurs
 
@@ -6007,7 +5837,6 @@ L’action des agences est encadrée par des programmes pluriannuels d’interve
 Présidé par le préfet coordonnateur de bassin conformément à l’article 153 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale, chaque conseil d’administration est composé de 34 membres (auxquels s’ajoutent 3 représentants de la Corse pour l’Agence de l’eau Rhône-Méditerranée-Corse) représentant en nombre égal l’État et ses établissements publics, les collectivités territoriales ainsi que les usagers dits « économiques » (professionnels) et « non-économiques » (associatifs), auxquels s’ajoutent une personne qualifiée et un représentant du personnel.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLF – PAP – Budget général / Budget annexe -->
 
 Les agences de l’eau sont également engagées dans une démarche de performance. Ainsi, en parallèle de leurs 12es programmes d’intervention (2025-2030), des contrats d’objectifs et de performance (COP) sur cette même période (2025-2030) ont été adoptés par les CA des agences de l’eau fin 2025 et signés à l’été 2026. Le souhait de conforter les agences dans le paysage des politiques de l’eau et de la biodiversité a été à l’origine d’un plan de mutualisations inter-agences validé en 2018, regroupant 14 thématiques, qui couvrent l’ensemble des activités des agences. Les objectifs de l’« acte 2 » de ce plan rénové a été validé début 2025, et la révision des mandats des 14 chantiers est en cours pour poursuivre la dynamique engagée, en renforçant l’efficacité et en associant davantage la tutelle à certains chantiers. Cette démarche a pour ambition de renforcer l’efficience des six établissements, de consolider leur modèle, et, d’optimiser les moyens consacrés aux missions communes exercées par les six agences tout en maintenant les spécificités des bassins et les prérogatives décisionnelles des directeurs généraux. Il s’agit non seulement de mettre en commun les bonnes pratiques entre agences mais également de renforcer leurs expertises et de dégager de nouvelles marges de manœuvre. À ce jour, le chantier le plus abouti est celui de la direction des systèmes d’information et des usages numériques (DSIUN), visant notamment à un système d’information commun aux six agences. Perspectives 2027
 
@@ -6036,7 +5865,6 @@ En 2027, les agences de l’eau poursuivront la mise en œuvre de leurs 12es pro
 La mise en œuvre du plan eau et des 12es programmes s’accompagne de la réforme de la fiscalité de l’eau, qui vise à renforcer les principes pollueur-payeur et préleveur-payeur, permettant un rééquilibrage entre usagers de l’eau (modification de la redevance pour prélèvement). Par ailleurs, il est mis fin aux redevances de pollution domestique et de modernisation des réseaux de collecte et créé trois nouvelles redevances de consommation d’eau potable, de performance des services d’eau potable et d’assainissement, pour renforcer l’incitation des services publics d’eau et d’assainissement plus performants. Cette réforme a pris effet au 1er janvier 2025.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t151 pages=195 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6077,7 +5905,6 @@ Dans le cadre du plan France Relance, en 2027, certaines agences devraient conti
 Les prévisions d’emplois hors plafond des agences de l’eau s’établissent pour 2027 à hauteur de 23 ETPT, au même niveau qu’en 2026. Ces ETPT comprennent 19 ETPT d’apprentis, 1 ETPT de contrat CIFRE et 3 ETPT de contrats sur projets fléchés (projet LIFE Adapt’Est, chargé de projet Gouvernances locales de l’eau, dans le cadre de l’adaptation au changement climatique).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLF – PAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CELRL - Conservatoire de l'espace littoral et des rivages lacustres
 
@@ -6094,7 +5921,6 @@ Les objectifs du Conservatoire du littoral sont fixés par plusieurs documents, 
 En cohérence avec le COP, la stratégie d’intervention 2015-2050 du CELRL, dont la version actualisée a été validée par le conseil d’administration en juin 2026, fixe les orientations à long-terme de l’intervention du CELRL, présente ses principes méthodologiques et l’ancre dans les territoires en déclinant ses objectifs dans des documents cartographiques. Elle réaffirme notamment la poursuite de la participation du CELRL à la conservation du tiers littoral naturel, sa contribution à la constitution d’un réseau de sites naturels et son rôle dans l’accompagnement des collectivités littorales dans les projets d’adaptation.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 197 -->
 
 ##### Perspectives 2027
 
@@ -6117,7 +5943,6 @@ En 2027, l’action du Conservatoire continuera à s’inscrire dans les straté
 L’articulation entre les deux démarches est désormais explicite : la mesure 4 du PNACC-3, consacrée à la protection de la population face aux conséquences du recul du trait de côte et à l’adaptation de l’aménagement des territoires exposés, prévoit parmi ses actions l’actualisation de la SNGITC et l’accompagnement de sa déclinaison locale. Elle prévoit également le développement de solutions d’adaptation fondées sur la nature et la renaturation de certains espaces littoraux. Les actions conduites par le CELRL en matière de maîtrise foncière, de recomposition spatiale, de restauration des milieux naturels côtiers et de solutions fondées sur la nature s’inscrivent ainsi dans une politique publique d’adaptation antérieure au PNACC 3, désormais confortée et articulée avec celui-ci par la SNGITC 2025-2030.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p198-t151 pages=198 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6167,7 +5992,6 @@ En 2027 depuis le programme 113 il est également prévu d’allouer 0,5 M€ en
 (1) LFI et LFR le cas échéant Le plafond d’emplois de l’établissement au PLF 2027 est de 178 ETPT, constant par rapport à la LFI 2026. Le schéma d’emplois associé est nul en 2027.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 199 -->
 
 Concernant les prévisions de 32 ETPT d’emplois hors plafond en 2027 (contre 28 en 2026), l’établissement prévoit notamment 0,5 ETPT de conventions CIFRE (comme en 2026), 5 ETPT d’apprentis (comme en 2026), 6,5 ETPT de volontaires de service civique (5 ETPT en 2026) et 20 ETPT sur convention après appels à projet (17 ETPT en 2026), avec les projets Baies Algues vertes Bretagne, ADAPTO+, Manabas, et divers projets ponctuels outre-mer.
 
@@ -6204,7 +6028,6 @@ L’EPMP exerce notamment les fonctions d’organisme unique de gestion collecti
 - suivi et accompagnement des démarches territoriales visant à concilier gestion quantitative de l’eau, activités agricoles et préservation des milieux, notamment dans le bassin de la Sèvre Niortaise et du Mignon. Gouvernance et pilotage stratégique
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLF – PAP – Budget général / Budget annexe -->
 
 Le conseil d’administration (CA), composé de 45 membres répartis en cinq collèges – État et ses établissements publics (17 membres), collectivités territoriales et leurs groupements (11), usagers et organismes intéressés (11), personnes qualifiées (5) et représentant du personnel (1) –, est présidé par le préfet coordonnateur des actions de l’État pour le Marais poitevin. Deux commissions consultatives éclairent ses travaux dans les domaines de la gestion opérationnelle des niveaux d’eau et de la répartition des prélèvements d’eau destinés à l’irrigation agricole. Le contrat d’objectifs et de performance (COP) 2023-2025, adopté par le conseil d’administration le 7 mars 2023 et signé le 27 juin 2024, a constitué le cadre stratégique de l’établissement pour cette période. Il a notamment conforté les priorités relatives à la gestion quantitative de la ressource en eau, à la préservation des milieux humides et de la biodiversité ainsi qu’à l’adaptation au changement climatique et au risque de sécheresse. Au-delà de cette période, l’EPMP poursuit la mise en œuvre de ces orientations et le renforcement de ses coopérations avec les acteurs du territoire, notamment le Parc naturel régional du Marais poitevin et l’Office français de la biodiversité, auquel il est lié par une convention de rattachement.
 
@@ -6239,7 +6062,6 @@ Enfin, l’EPMP poursuivra son rôle de coordination des interventions en faveur
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 201 -->
 
 La subvention pour charges de service public (SCSP) allouée à l’Établissement public du Marais poitevin (EPMP) en PLF 2027 demeure constante à 573 k€ par rapport à la LFI 2026. Par ailleurs l’établissement perçoit une contribution annuelle à son fonctionnement de l’agence de l’eau Loire-Bretagne, qui complète les recettes globalisées de l’établissement, d’un montant minimal de 0,5 M€.
 
@@ -6265,7 +6087,6 @@ La subvention pour charges de service public (SCSP) allouée à l’Établisseme
 ##### Missions
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLF – PAP – Budget général / Budget annexe -->
 
 Créé le 1er janvier 2020 par la loi n° 2019-773 du 24 juillet 2019, l’Office français de la biodiversité (OFB) est un établissement public à caractère administratif, placé sous la tutelle des ministres chargés de l’environnement et de l’agriculture. L’établissement contribue, s’agissant des milieux terrestres, aquatiques et marins, à la surveillance, la préservation, la gestion et la restauration de la biodiversité, ainsi qu’à la gestion équilibrée et durable de l’eau en coordination avec la politique nationale de lutte contre le réchauffement climatique. L’article L. 131-9 du code de l’environnement décline ses missions avec notamment :
 
@@ -6296,7 +6117,6 @@ Il s’articule autour de quatre orientations stratégiques (concourir à la pr�
 ##### Perspectives 2027
 
 <!-- p. 203 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 203 -->
 
 L’OFB poursuivra la mise en œuvre de son COP, avant le bilan à mi-parcours prévu en 2028.
 
@@ -6332,7 +6152,6 @@ Quelques projets liés à des projets de rénovation de réseaux d’eau en outr
 L’OFB dispose depuis sa création en 2020 d’une subvention pour charges de service public (SCSP) du programme 113. Cette SCSP s’élève à 114,35 M€ au PLF 2027, montant stable par rapport à la LFI 2026. L’OFB devrait par ailleurs recevoir en 2027 des transferts à hauteur de 1,15 M€ en AE et 1,43 M€ en CP. Ils comprennent principalement 1 M€ en AE = CP au titre de la contrepartie nationale au programme européen LIFE Espèces marines mobiles (2024-2030) et 0,1 M€ en AE = CP au titre du programme LIFE PosiCare (2026-2031). S’y ajoutent 0,13 M€ en CP au titre des financements liés à la DCE / ENRC, correspondant à l’expertise et à l’appui de l’OFB pour la mise en œuvre de la directive-cadre sur l’eau et l’évaluation de l’état des eaux, ainsi que 0,15 M€ en CP au titre des dispositifs Viz’EAU / Oquadeau, dans le cadre des outils et données sur l’eau et des financements Écophyto et 50 k€ (AE=CP) pour le travail sur la délimitation des zones à enjeux micropolluants dans le cadre de la mise en œuvre de la DERU2. Est également prévue une subvention de 1,1 M€ depuis le programme 206 afin de financer des actions liées à la police sanitaire de la faune sauvage (0,2 M€), des actions liées au suivi et à la lutte contre la brucellose dans les populations sauvages du massif du Bargy (Haute-Savoie), du massif des Aravis (Savoie et Haute Savoie) et des massifs adjacents (0,2 M€) et enfin des actions liées à la surveillance épidémiologique des maladies animales d’intérêt vétérinaire et médical et des effets non intentionnels des produits phytosanitaires dans les populations d’animaux sauvages (réseau dit SAGIR) pour 0,7 M€.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLF – PAP – Budget général / Budget annexe -->
 
 Hors budget général, l’OFB est également financé par une contribution annuelle des agences de l’eau prévue par l’article 135 modifié de la loi de finances pour 2018, dont le montant est compris entre 417,6 M€ et 464,6 M€ depuis 2025. Le montant de la contribution pour 2026 a été fixé à hauteur de 417,89 M€, stable par rapport à 2025.
 
@@ -6377,7 +6196,6 @@ Les prévisions d’emplois hors plafond de l’établissement pour 2027 s’él
 ##### Missions
 
 <!-- p. 205 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 205 -->
 
 Institués par la loi n° 60-708 du 22 juillet 1960, les onze parcs nationaux sont des espaces protégés créés pour sauvegarder un patrimoine naturel, culturel et paysager exceptionnel. Ces établissements publics représentent un outil privilégié pour contribuer à la conciliation entre les activités humaines et la protection des espaces naturels d’exception. Ils sont les outils territoriaux privilégiés de la mise en œuvre de la stratégie nationale biodiversité (SNB 2030). Les parcs nationaux couvrent environ 8 % du territoire national, représentent ainsi plus du tiers des aires protégées terrestres en France. Ils sont des acteurs incontournables de la stratégie nationale aires protégées (SNAP) en contribuant très significativement à l’atteinte des objectifs de protection forte des milieux terrestres et marins. Les missions fondamentales des parcs nationaux sur leur territoire sont les suivantes : 1. Produire, valoriser et diffuser les connaissances sur les patrimoines au service d’une gestion efficace et d’une meilleure préservation : les parcs nationaux contribuent à des programmes nationaux et internationaux axés sur l’acquisition et la diffusion de connaissances.
 
@@ -6400,7 +6218,6 @@ Les parcs nationaux poursuivront leur implication dans la mise en œuvre de stra
 - Lutte contre l’orpaillage illégal, enjeu majeur du parc amazonien de Guyane ;
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLF – PAP – Budget général / Budget annexe -->
 
 - Promotion d’un tourisme durable et de nombreuses actions d’éducation à l’environnement et de sensibilisation des publics, notamment les scolaires ;
 
@@ -6444,7 +6261,6 @@ En PLF 2027, le montant des subventions pour charges d’investissement prévues
 Hors budget général, l’article 137 modifié de la loi de finances initiale pour 2018 a instauré un financement annuel par l’OFB en faveur des parcs nationaux, dans le cadre d’une fourchette comprise depuis 2026 entre 63 M€ et 79,7 M€. Cette contribution financière est fixée par un arrêté ministériel renouvelé chaque année. En 2026, le montant a été fixé à 76,81 M€.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 207 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -6483,7 +6299,6 @@ Les parcs nationaux prévoient également 4 ETPT mis à disposition, dont 2 ETPT
 # PROGRAMME 159 : Expertise, information géographique et météorologie
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -6512,7 +6327,6 @@ L’action 12 porte la SCSP de l’Institut national de l’information géograp
 Dans le cadre de la politique nationale d’information géographique, l’IGN produit des données descriptives du territoire pour appuyer le pilotage des politiques publiques. Sa stratégie s’inscrit dans le cadre de son COP 2025-2029.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 211 -->
 
 L’IGN poursuit l’élaboration de référentiels de données nationaux, notamment une description de l’occupation du sol à grande échelle de nouvelle génération (OCS GE) et une couverture en données Lidar à haute densité (HD), dont la production s’appuie largement sur des méthodes d’intelligence artificielle (IA). L’IGN a aussi collaboré aux travaux préparatoires menés par le Secrétariat général pour la planification écologique (SGPE) au titre du programme France Nation Verte, notamment avec le déploiement de la Géoplateforme, infrastructure nationale de référence ouverte et mutualisée pour l’hébergement, le partage et la valorisation des données géolocalisées. Avec l’ouverture du site cartes.gouv.fr, elle met à disposition de l’ensemble des acteurs publics un bouquet de services numériques permettant d’accéder à des données de référence riches, de créer des espaces de partage, et de développer des services de croisement et d’analyse. La convention de financement Jumeau France 2030 permettra de développer les initiatives de jumeaux numériques du territoire.
 
@@ -6541,7 +6355,6 @@ L’action 15 finance deux organismes de recherche : l’Université Gustave Eif
 Grand établissement depuis septembre 2025, l’UGE est un établissement public à caractère scientifique, culturel et professionnel de nature pluridisciplinaire qui remplit des missions de formation, de recherche et d’appui aux politiques publiques, en particulier au croisement des thématiques des villes et des mobilités. Son projet scientifique interroge les déterminants et leviers vers la sobriété et la frugalité, la sûreté et la résilience des villes et des mobilités, la justice et l’équité au sein des territoires, et analyse les trajectoires de transition. Une mission d’animation et de structuration de la communauté scientifique nationale lui est confiée, notamment dans le cadre des programmes et équipements prioritaires de recherche (PEPR) de France 2030.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLF – PAP – Budget général / Budget annexe -->
 
 L’UGE coordonne l’Alliance PIONEER, labellisée en 2024 « université européenne » par l’Union Européenne, qui rassemble 10 établissements partenaires en Europe, complémentaires dans le domaine des sciences sociales et des sciences de l’ingénieur, et proposant tous des formations liées aux villes de demain.
 
@@ -6568,7 +6381,6 @@ Le Centre scientifique et technique du bâtiment (CSTB) est un établissement pu
 ##### INDICATEUR 4.1 : Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- p. 213 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 213 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6595,7 +6407,6 @@ Cet objectif traduit la capacité de Météo-France à valoriser ses capacités 
 L’indicateur 1.1.3. mesure ainsi la production des équipes de recherche et correspond aux normes usuelles de la bibliométrie. Il est un reflet des efforts déployés par Météo-France dans le domaine de la recherche et de l’innovation. L’indicateur 1.2.3. illustre les efforts menés par Météo-France pour répondre aux attentes des divers acteurs économiques en tenant compte de l’explosion des nouveaux supports de communication (Internet, mobile, etc.) qui transforment la structure du marché de l’information.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -6658,7 +6469,6 @@ Il faut toutefois se garder de comparaisons quantitatives, compte tenu des grand
 L’IGN veille à la stabilité de cet indicateur car le ratio actuel est déjà significatif pour un établissement qui réalise principalement des recherches finalisées. En effet, les publications ne sont pas les seules productions des chercheurs, qui contribuent également à un grand nombre de projets de recherche partenariaux (ANR, H2020, Projets de recherche et développement structurants pour la compétitivité, etc.), à des développements de prototypes recherche ou R&D, ou à de la valorisation de leurs travaux. Quand le nombre de publications est plus bas, cela signifie qu’ils ont davantage œuvré aux processus de recherche et d’innovation, ce qui répond à ses missions en la matière. C’est pourquoi la cible doit rester supérieure mais proche de 1.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 215 -->
 
 Sous-indicateur 1.1.3
 
@@ -6715,7 +6525,6 @@ L’indicateur est calculé par le ratio suivant :
 La méthode de calcul du taux de ressources propres a évolué comparée aux années précédentes et est exprimée sur la base des recettes encaissées en comptabilité budgétaire et non plus en comptabilité générale.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 1.2.2
 
@@ -6750,7 +6559,6 @@ Avec le référentiel à grande échelle (RGE), l’inventaire forestier nationa
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 217 -->
 
 Précisions méthodologiques
 
@@ -6797,7 +6605,6 @@ Deux sous-indicateurs traduisent directement la performance atteinte en distingu
 - la qualité intrinsèque de la prévision numérique (sous-indicateur 3.1.2), déterminante pour l’ensemble des prestations de prévision, quels que soient les utilisateurs visés.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLF – PAP – Budget général / Budget annexe -->
 
 Depuis 2024, les données des modèles de prévision numérique sont accessibles en temps réel sur le portail des données publiques de l’État et réutilisables gratuitement.
 
@@ -6839,7 +6646,6 @@ L’indicateur exprimé en pourcentage mesure la concordance entre les fréquenc
 L’accès des citoyens à l’information environnementale constitue un droit, reconnu notamment par la convention d’Aarhus. Plus généralement, l’information environnementale est devenue un outil essentiel pour la définition, la mise en œuvre et l’évaluation des politiques publiques en matière environnementale. Son essor constitue une condition indispensable à la participation des citoyens à la gestion de l’environnement. La mise à disposition d’une information précise et pertinente ainsi que des explications qui permettent de la comprendre est en effet de plus en plus considérée comme un outil indispensable permettant aux citoyens et la société civile en général (entreprises, consommateurs, associations, syndicats) de connaître leur environnement, d’orienter leurs décisions ayant un impact sur l’environnement et d’intervenir dans l’orientation des politiques publiques. L’accès à une information fiable, indépendante, est un prérequis à un équilibre entre les pressions agissant sur l’environnement et les mesures prises pour y répondre.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 219 -->
 
 Grâce à son positionnement transversal, le CGDD contribue à donner une perspective globale à l’action du ministère de la transition écologique et de la cohésion des territoires. Il pilote notamment le dialogue environnemental sur les choix et priorités politiques à travers le conseil national de la transition écologique. Il assure le secrétariat du conseil de défense écologique. Il est chargé de la supervision générale des données du ministère. Il élabore et diffuse de nombreuses publications, dans deux grandes familles de collections : Datalab, pour faire état des connaissances à un instant donné (données et chiffres-clés) et Théma, pour rendre compte de travaux d’études et d’expertise. Il publie également différents rapports, guides pratiques et documents techniques.
 
@@ -6878,7 +6684,6 @@ Mode de calcul :
 Nombre de pages vues par les utilisateurs (hors robot et hors interne ministère)
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -6923,7 +6728,6 @@ Nombre de pages vues par les utilisateurs (hors robot et hors interne ministère
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 221 -->
 
 <!-- tableau id=p221-t236 pages=221 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -6949,7 +6753,6 @@ Nombre de pages vues par les utilisateurs (hors robot et hors interne ministère
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p222-t152 pages=222 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -6979,7 +6782,6 @@ Nombre de pages vues par les utilisateurs (hors robot et hors interne ministère
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 223 -->
 
 ## Justification au premier euro
 
@@ -6999,7 +6801,6 @@ Nombre de pages vues par les utilisateurs (hors robot et hors interne ministère
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -7043,7 +6844,6 @@ Le programme LiDAR HD, sur une période allant de 2021 à 2028, déploie une tec
 Le tableau couvre le coût de la fin de vie des supercalculateurs actuels et le coût des prochains supercalculateurs. Cela inclut la consommation électrique, la maintenance et l’investissement pour les infrastructures, le système de stockage et les systèmes informatiques & réseau périphériques. Le coût du prochain supercalculateur est estimé à 406 M€ et la fin du financement des supercalculateurs actuels est à 86,8 M€. Le marché de renouvellement des calculateurs a été notifié en juillet 2026. 227 M€ ont été engagés sur ce marché en 2026.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 225 -->
 
 <!-- tableau id=p225-t130 pages=225 -->
 |  |  |
@@ -7096,7 +6896,6 @@ Le tableau couvre le coût de la fin de vie des supercalculateurs actuels et le 
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -7119,7 +6918,6 @@ Le tableau couvre le coût de la fin de vie des supercalculateurs actuels et le 
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 227 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -7151,7 +6949,6 @@ Le tableau couvre le coût de la fin de vie des supercalculateurs actuels et le 
 Le programme 159 se compose principalement de subventions pour charges de service public (SCSP) versées aux établissements. L’évaluation des engagements non-couverts par des paiements au 31 décembre ne tient donc compte que des crédits du Commissariat général au développement durable (CGDD). La totalité des restes à- payer au programme sera donc constituée d’engagements sur l’action 10.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -7179,7 +6976,6 @@ Par ailleurs, le CGDD met en œuvre le Plan national pour des achats durables (P
 Il déploie également l’affichage environnemental des produits de consommation courante dans le cadre de l’article 2 de la loi 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, notamment en portant la start-up d’État Écobalyse. Son financement permet de développer un calculateur gratuit et accessible en ligne pour calculer le coût environnemental des produits textiles et alimentaires, ainsi que pour les meubles. Des travaux sont également en cours pour calculer le coût environnemental d’objets du quotidien tels que les meubles, la décoration ou les jouets avant un élargissement à l’ensemble des produits dans les années à venir.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 229 -->
 
 Le CGDD soutient les associations qui agissent pour accompagner les acteurs économiques vers une transition écologique, par exemple dans le domaine de la consommation et de l’alimentation durables, ou encore pour la prise en compte des enjeux environnementaux dans les métiers et compétences.
 
@@ -7200,7 +6996,6 @@ Il assure la coordination pour le pôle ministériel de la programmation et des 
 Il participe au pilotage et à la coordination des acteurs du pôle ministériel dans les volets recherche de plans nationaux, par exemple : Ecophyto II+, Pollinisateurs, plan national santé-environnement, plan national d’adaptation au changement climatique et est conduit dans ces cadres à financer en complément des actions. Il pilote le programme de recherche ITTECOP sur les interactions entre infrastructures, territoires, écosystèmes et paysages. Il participe, aux côtés d’autres acteurs publics nationaux, aux travaux des partenariats européens de recherche du programme Horizon Europe, par exemple Biodiversa+, driving urban transition (DUT), Water4all ou plus récemment a contribué au lancement de Forest et OneHealth/antibioresistance.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLF – PAP – Budget général / Budget annexe -->
 
 Il coordonne la participation française à plusieurs instances intergouvernementales liant sciences et politique pour les sujets climat, océan, biodiversité :
 
@@ -7225,7 +7020,6 @@ Il a co-élaboré à la feuille de ministérielle du numérique et de l’intell
 Il mobilise les acteurs volontaires publics et privés dans la mobilisation des données au service de l’adaptation au changement climatique avec des actions telles que :
 
 <!-- p. 231 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 231 -->
 
 - la mise en œuvre de l’action n° 51 du Plan national d’adaptation au changement climatique de juin 2025 « Mobiliser les solutions d’intelligence artificielle au service de l’adaptation au changement climatique »
 
@@ -7244,7 +7038,6 @@ Le CGDD suit les choix stratégiques des ministères en référence aux Objectif
 À ce titre, il anime la mise en œuvre de la feuille de route de la France pour l’Agenda 2030 et assure le pilotage éditorial du site Agenda 2030 et son animation en s’appuyant sur la communauté des acteurs engagés. Il pilote la transformation écologique de l’État (administration centrale, services déconcentrés et établissements publics) au travers du dispositif interministériel Services publics écoresponsables, qui est une Politique prioritaire du Gouvernement. Des travaux d’actualisation de la circulaire sont en cours en 2026, pour aligner les cibles de décarbonation en 2030 sur la Stratégie nationale bas-carbone - SNBC-3 - et pour prendre en compte l’adaptation au changement climatique.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLF – PAP – Budget général / Budget annexe -->
 
 Il est chargé du portage des enjeux de la planification écologique dans les territoires. À ce titre, il encourage la mobilisation des collectivités, renforce l’articulation des dispositifs ministériels, propose des cadres méthodologiques (comme la méthode d’estimation des émissions de GES des projets territoriaux) et des dispositifs multi-acteurs et assure l’animation de réseaux. Il porte un programme d’accompagnement des territoires engagés en matière de transition écologique, à travers COMETE, la COMmunauté Écologie et Territoire, et les contrats pour la réussite de la transition écologique, en faveur d’une approche intégrée de la transition écologique, collaborative et évaluative des projets de territoire. Il développe les outils de prise en compte de la transition écologique dans la comptabilité des collectivités, notamment la budgétisation verte.
 
@@ -7276,7 +7069,6 @@ La SCSP contribue à la réalisation des missions et des activités de l’étab
 - promouvoir et faciliter des modes de gestion des territoires qui intègrent l’ensemble des facteurs environnementaux, économiques et sociaux ;
 
 <!-- p. 233 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 233 -->
 
 - accompagner les acteurs publics et privés dans la transition vers une économie sobre en ressources et décarbonée, respectueuse de l’environnement et équitable ;
 
@@ -7305,7 +7097,6 @@ Le CEREMA pilote « Le programme national ponts » dans le cadre de l’appui en
 L’année 2026 voit le démarrage d’un nouveau programme Ponts, avec un financement de 50 M€ .
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (15,9 %)
 
@@ -7337,7 +7128,6 @@ Les données OCS-GE permettent de fournir un outil homogène de mesure des progr
 Pour faciliter l’intermédiation avec les utilisateurs, l’IGN assure l’hébergement et la diffusion de différentes données et leur mise à disposition des professionnels et du grand public, via la Géoplateforme, et son site cartes.gouv.fr qui remplace le Géoportail en 2026. L’ambition est de permettre aux porteurs de politiques publiques et aux collectivités locales qui le souhaitent, de bénéficier très simplement de fonctionnalités avancées pour diffuser leurs « géodonnées » et s’ouvrir à des communautés contributives.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 235 -->
 
 L’Observatoire des forêts françaises, lancé en juillet 2023 et géré par l’IGN, est porté par cinq grands acteurs du domaine : l’IGN, l’Office national des forêts (ONF), le Centre national de la propriété forestière (CNPF), France Bois Forêt et l’Office français de la biodiversité (OFB). Il constitue un centre de partage et de production de données indispensables pour le pilotage des forêts françaises, en rassemblant les expertises et les connaissances des différents acteurs. Destiné aux professionnels et au grand public, son site en accès libre (https ://observatoire.foret.gouv.fr) propose une information de référence sur les grands enjeux actuels, ainsi que des cartes et des services innovants pour la connaissance et la gestion des forêts à l’échelle des territoires dans le contexte de changement climatique.
 
@@ -7354,7 +7144,6 @@ L’IGN s’est donné comme objectif de renforcer sa capacité à rendre les av
 Pour atteindre l’objectif d’accroître l’efficience en matière d’entretien des données géographiques souveraines, depuis 2020 le schéma directeur de recherche et technologies (SDRT) de l’IGN se focalise plus fortement sur les technologies de localisation, de collecte, de traitement de masse et de « géovisualisation » des données, les méthodes automatiques de production, d’intégration ou de contrôle, et les dispositifs collaboratifs. En outre, le travail sur les technologies de l’intelligence artificielle se renforce. Les agents de Géodata Paris qui participent à des activités de recherche sont placés dans cinq centres de compétences (Géodésie et métrologie dimensionnelle, Télédétection, photogrammétrie, imagerie et vision par ordinateur, SIG, Cartographie et analyse spatiale, Technologie des systèmes d’information, Information forestière). Ces derniers s’assurent de la bonne conduite des avancées disciplinaires sur le plan technologique et du maintien des ressources humaines et de l’expertise, en particulier sur les disciplines rares ou en tension.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (37,2 %)
 
@@ -7392,7 +7181,6 @@ Cette sous-action correspond à la mission principale de l’opérateur Météo-
 Cette sous-action comprend toutes les activités de Météo-France destinées à l’amélioration des techniques d’observation, de la connaissance et de la modélisation de l’atmosphère et de ses interactions avec les autres milieux et les activités humaines, à des fins de prévision météorologique, d’étude et de production de scenarios climatiques.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 237 -->
 
 Dans le domaine de la météorologie, où des progrès en matière de prévision se fondent sur des progrès de la science, la recherche est une nécessité. Deux axes de progrès majeurs existent à cet égard :
 
@@ -7411,7 +7199,6 @@ Ainsi, pour répondre aux enjeux météo-climatiques et aux attentes sociétales
 \1. Mieux prévoir les phénomènes extrêmes en progressant dans la connaissance et l’anticipation de ces phénomènes et de leurs impacts dans un contexte de changement climatique. Les moyens mis en œuvre pour y parvenir portent sur l’assimilation de nouvelles données d’observations (satellitaires, etc.), la généralisation de la prévision probabiliste et la valorisation de l’intelligence artificielle ; 2. Mieux représenter notre environnement avec, d’une part, des systèmes de modélisation intégrés et partagés entre prévision et climat, d’autre part, une prévision fine sur les sites à enjeux (aéroport, ville, montagne, etc.). Cet objectif nécessite de mieux comprendre notre système Terre et les interactions entre ses différentes composantes (atmosphère, surface continentale, océan, cryosphère) ; 3. Anticiper les architectures de calcul de demain en adaptant et préparant les outils de modélisation aux exigences des futures évolutions technologiques en matière de calcul intensif. Dans cette optique, le cœur des modèles devra être refondé dans le cadre d’une coopération européenne ; 4. Mieux répondre aux besoins des acteurs publics et privés œuvrant dans les secteurs météo-sensibles (énergie, aviation, agriculture, transports, défense, etc.) en contribuant à la valorisation des prévisions météorologiques et climatiques destinés aux décideurs ; 5. Renforcer la dynamique de coopérations nationales et internationales, dans une logique de complémentarité optimisée, en lien avec le Centre européen de prévisions météorologiques à moyen terme (CEPMMT).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (15,2 %)
 
@@ -7447,7 +7234,6 @@ Les travaux cherchent à répondre à la demande accrue de durabilité, de gesti
 Sur des sujets tels que les risques sismiques ou les inondations, l’UGE étudie en particulier le comportement des sols, des roches et des fondations, ainsi que les effets des séismes. Cela concerne par exemple les fondations d’éoliennes ou d’ouvrages géothermiques, le traitement et le réemploi des sols, la réponse des sols aux séismes et la conception d’ouvrages capables de résister à ces sollicitations. Les travaux visent à observer et diagnostiquer les sols, les sous-sols et les infrastructures sans les dégrader. Cela peut ainsi servir à détecter des anomalies, caractériser le sous-sol ou surveiller l’état d’ouvrages de génie civil.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 239 -->
 
 L’UGE développe des outils de monitoring multi-échelle des territoires — air, eau-énergie-sol, biodiversité, réseaux techniques — combinant instrumentation, nanotechnologies, vidéo-mesure, intelligence artificielle et jumeaux numériques pour alimenter la décision publique.
 
@@ -7480,7 +7266,6 @@ Les travaux menés à l’Université Gustave Eiffel comportent également un im
 Les travaux s’intéressent aussi aux pollutions et nuisances sur l’environnement, avec l’enjeu de les caractériser finement, de les cartographier et d’en permettre le suivi. Ils portent ainsi sur la pollution des sols et des eaux (macro-déchets, micro-plastiques, PFAS, résidus médicamenteux), les capteurs avancés à base de nanotubes de carbone pour la qualité de l’eau, les cartographies dynamiques de la pollution atmosphérique et sonore, ou encore l’évaluation du bruit environnemental.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Énergie et transition énergétique
 
@@ -7525,7 +7310,6 @@ Sur les enjeux d’adaptation au changement climatique, les travaux du CSTB vise
 Il s’agit ici de veiller à la déclinaison concrète des différentes thématiques à l’échelle des projets. La transformation du parc existant, au travers des projets de rénovation, concentre la plupart des enjeux.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 241 -->
 
 Les travaux de recherchent accompagnent la massification et la fiabilisation des projets de rénovation, en traitant plusieurs dimensions :
 
@@ -7564,7 +7348,6 @@ Le CSTB doit être un accélérateur des transformations du secteur du bâtiment
 - Adaptation au changement climatique : quantification des nouvelles sollicitations, réponses et résilience ;
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLF – PAP – Budget général / Budget annexe -->
 
 - Consommation de ressource : durée de vie en service, intégration de matière recyclée, réemployabilité, référentiels de caractérisation permettant le développement de filières locales… ;
 
@@ -7573,7 +7356,6 @@ Le CSTB doit être un accélérateur des transformations du secteur du bâtiment
 - Maîtrise des risques sanitaires.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 243 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7612,7 +7394,6 @@ Le CSTB doit être un accélérateur des transformations du secteur du bâtiment
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p244-t151 pages=244 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7632,7 +7413,6 @@ Le CSTB doit être un accélérateur des transformations du secteur du bâtiment
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 245 -->
 
 ## Opérateurs
 
@@ -7663,7 +7443,6 @@ Les états financiers des opérateurs (budget initial 2026 par destination pour 
 Depuis 2023, le CEREMA a installé la nouvelle gouvernance, issue de la mise en application de la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale. L’établissement public est administré par un conseil d’administration composé de quatre collèges comprenant au total trente-cinq membres : le premier constitué de représentants de l’État ; le second constitué de représentants des collectivités territoriales et de leurs groupements adhérents au CEREMA ; le troisième constitué de personnalités qualifiées ; et le quatrième constitué de représentants du personnel. Pour les sujets d’ordre stratégique, le conseil d’administration s’appuie sur un conseil stratégique constitué à parts égales de représentants de l’État et d’élus représentant les collectivités territoriales. Ces dernières sont également présentes, aux côtés des services déconcentrés de l’État, au sein de comités d’orientations territoriaux, permettant d’adapter l’activité au plus près des besoins des acteurs des territoires.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t178 pages=246 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7703,7 +7482,6 @@ La subvention pour charges de service public (SCSP) allouée au CEREMA au titre 
 Les montants relatifs à des dépenses d’intervention s’inscrivent dans le cadre d’opérations confiées à l’établissement. La totalité des financements bénéficiant à l’établissement n’est pas retracé dans ce tableau car ceux-ci font l’objet de conventions et d’actions contingentes.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 247 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7738,7 +7516,6 @@ Son cadre juridique et économique est fixé par le décret modifié n° 2011 - 
 L’IGN s’est engagé dans une transformation profonde de son modèle économique et de son positionnement, en ouvrant intégralement ses bases de données (2021) et en se plaçant au cœur d’un écosystème de coopération (administrations, collectivités…) et d’innovation (Intelligence artificielle, 3D, Cloud…). La période à venir pourrait voir croître le besoin de données descriptives du territoire actualisées afin de relever le défi du changement climatique ou de se protéger face aux tensions internationales mouvantes. Dans ce contexte, l’IGN apparaît essentiel à la souveraineté nationale et va devoir adapter les capacités mobilisées en réponse aux besoins croissants de données et d’outils numériques associés, tout en optimisant ses processus pour maîtriser ses coûts d’intervention et respecter les contraintes budgétaires. Pour ce faire, l’Institut s’est organisé pour intégrer les dernières avancées technologiques (comme avec l’Intelligence Artificielle - IA), pour élargir ses sources d’information (mise en place d’un comité des commanditaires de couvertures aériennes et spatiales image dans le cadre d’une démarche de mixte technologique des sources), et pour favoriser les communs numériques et le partage de gouvernance et d’effort avec d’autres organismes en matière de données relatives au territoire, tout en améliorant sa résilience face aux risques cyber grandissants.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLF – PAP – Budget général / Budget annexe -->
 
 Cette démarche stratégique a fait l’objet de nombreuses concertations avec les tutelles de l’établissement et les partenaires pour aboutir à la signature d’un nouveau Contrat d’objectifs et de performance (COP) couvrant la période 2025-2029.
 
@@ -7757,7 +7534,6 @@ L’IGN va démarrer le programme Geomaps 3 au bénéfice du ministère des Arm�
 L’IGN collabore avec des collectivités pour coproduire et entretenir des données géographiques. Face à la richesse des données publiques et aux multiples initiatives numériques, un effort de mutualisation et de coordination est nécessaire pour garantir la souveraineté nationale. L’IGN a créé en octobre 2025 une Fabrique de la donnée territoriale. Cette démarche réunit acteurs locaux et nationaux autour de projets communs, avec la Géoplateforme comme outil central. Un collectif permettra de définir les priorités, déployer les projets et mobiliser des financements. Certaines solutions seront établies par l’État comme socles réglementaires, telles que la Base Adresse Nationale (BAN) ou le portail des énergies renouvelables. L’IGN intensifiera son rôle de pivot de la donnée territoriale grâce à la Géoplateforme et au site cartes.gouv.fr. Ce dernier permet à tous d’accéder à des cartes et données thématiques, de contribuer à leur enrichissement, d’analyser les territoires et de prendre des décisions éclairées grâce aux géodonnées publiques. Cette infrastructure ouverte et mutualisée permet l’hébergement, la mise à jour collaborative et le partage des données géographiques. Après quelques années de développement, la Géoplateforme est maintenant entrée dans sa phase d’exploitation et accueille les données de nombreux partenaires, avec un nombre de requêtes en croissance.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 249 -->
 
 La carte numérique « Plan IGN », visualisable notamment sur smartphone doit constituer une alternative à celle de Google ou d’Apple. Ce fond de plan propose une description du territoire plus représentative de sa richesse, conforme à la culture nationale et garante de la liberté des utilisateurs. Depuis 2024, l’IGN met à disposition une application gratuite pour smartphone « Cartes IGN », qui compte plus de deux millions d’utilisateurs.
 
@@ -7796,7 +7572,6 @@ Géodata Paris réalise des recherches en sciences géographiques et dans le dom
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLF – PAP – Budget général / Budget annexe -->
 
 La subvention pour charges de service public (SCSP) allouée à l’IGN au titre du programme 159 « Expertise, information géographique et météorologie » s’élève à 102,1 M€ en AE=CP en PLF 2027.
 
@@ -7826,7 +7601,6 @@ Les montants relatifs à des dépenses d’intervention s’inscrivent dans le c
 Météo-France, établissement public à caractère administratif, a pour mission d’élaborer et de fournir, en matière de météorologie et de climat, des services adaptés aux besoins des pouvoirs publics, de l’aéronautique, des entreprises et du grand public, afin de leur permettre de gérer les risques en matière de sécurité des personnes et des biens, de mieux organiser et adapter leurs activités et d’anticiper les impacts du changement climatique. Il exerce les attributions de l’État en matière de sécurité météorologique des personnes et des biens. À ce titre, il participe, dans le cadre de la réglementation en vigueur et, s’il y a lieu, de conventions, aux missions des services chargés en métropole et en outre-mer de la prévention des risques de toute nature, en mettant notamment en œuvre la vigilance météorologique pour l’information et l’alerte des populations sur les phénomènes météorologiques à risque. Il exerce auprès de ces services un rôle d’expertise dans les domaines de sa compétence.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 251 -->
 
 Il contribue, par ses informations et son expertise apportées à l’État, à l’élaboration des politiques publiques en matière de changement climatique. Il répond aux besoins du ministère chargé de la défense dans les domaines de la météorologie et du climat. Il assure le service météorologique de la navigation aérienne, dans le respect de la réglementation en vigueur et des conventions conclues avec la direction générale de l’aviation civile.
 
@@ -7853,7 +7627,6 @@ La gouvernance de l’établissement comprend :
 - le président-directeur général est choisi parmi les membres du conseil d’administration. Il est nommé pour quatre ans (cf. article 6 du décret).
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLF – PAP – Budget général / Budget annexe -->
 
 - Un comité scientifique consultatif « dont les membres sont nommés par le ministre chargé des transports, assiste l’établissement pour la mise en œuvre de la mission de recherche et de développement » (cf. article 3 du décret).
 
@@ -7897,7 +7670,6 @@ Le montant des crédits programmés relatifs au renouvellement des capacités de
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 253 -->
 
 Le montant de la subvention pour charges de service public (SCSP) à Météo-France issue du programme 159 est fixé à 238,5 M€ en PLF 2027, en baisse de 11 % par rapport à la LFI 2026. Cette baisse s’explique par un effet de tendanciel dans le financement du renouvellement du supercalculateur.
 
@@ -7923,7 +7695,6 @@ Le montant de la subvention pour charges de service public (SCSP) à Météo-Fra
 # PROGRAMME 181 : Prévention des risques
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -7950,7 +7721,6 @@ Le programme 181 porte principalement la contribution de l’État au budget de 
 Le programme 181 porte également les actions relatives à la prévention et la gestion des déchets et au développement de l’économie circulaire (prévention, valorisation et traitement), afin de réduire notre consommation de ressources vierges ce qui est à la fois un enjeu environnemental et un enjeu de souveraineté.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 257 -->
 
 Parmi les autres objectifs figurent la réduction des pollutions, générées par certaines pratiques de production ou de consommation, et la bonne gestion de la fin de vie des produits, notamment dans un contexte où la pollution plastique devient mondiale.
 
@@ -7983,7 +7753,6 @@ Les actions qui contribuent à la prévention des risques portée par le program
 ##### INDICATEUR 3.2 : Prévision des inondations
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8020,7 +7789,6 @@ Précisions méthodologiques
 Les données reposent sur le nombre total brut de contrôles.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 259 -->
 
 Les effectifs de l’inspection sont les ETPT déclarés par l’ensemble des services déconcentrés (essentiellement DREAL, DRIEAT en Île-de-France, DEAL, DAAF outre-mer et DD(ETS)PP) et dans les statistiques d’activités annuelles de l’inspection des installations classées. Ces ETPT comprennent l’ensemble des temps de travail des agents techniques de l’inspection. Les nouveaux agents en cours de commissionnement sont affectés d’un coefficient 0,6.
 
@@ -8051,7 +7819,6 @@ La mobilisation des équipes reste forte et s’amplifie encore, avec l’intég
 Le ministère de l’environnement évalue ou veille à faire évaluer en amont la dangerosité et l’impact des substances et produits chimiques puis définit et met en œuvre, le cas échéant, des mesures d’interdiction ou de restriction d’usage de certaines substances. S’agissant des déchets, il veille, d’une part, à développer la prévention et le recyclage, en particulier par la création de filières de traitement de produits en fin de vie, et d’autre part, à maîtriser les impacts du traitement des déchets.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLF – PAP – Budget général / Budget annexe -->
 
 Afin de limiter l’exposition des personnes, des biens et de l’environnement aux risques et aux nuisances liés aux produits et déchets, le ministère de l’environnement dispose de plusieurs moyens d’action, parmi lesquels :
 
@@ -8094,7 +7861,6 @@ En 2025, l’indicateur efficacité du fonds économie circulaire affiche une fo
 Entre 2020 et 2024, il était calculé comme la somme des nouveaux tonnages de déchets non dangereux non inertes orientés vers le recyclage et la valorisation au détriment du stockage. Depuis 2025, l’indicateur, dans une acception plus large, inclut les effets de l’ensemble des actions de l’ADEME en matière de prévention (réemploi/réparation, tarification incitative, gestion de proximité des biodéchets, réemploi emballages et gaspillage alimentaire), de valorisation matière (compostage centralisé, désemballage/déconditionnement, déchèteries pour professionnels, déchets des entreprises, centres de tri DAE, équipements de valorisation matière ainsi que des appels à projet recyclage de l’ADEME) et de valorisation énergétique (méthanisation et installations de CSR).
 
 <!-- p. 261 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 261 -->
 
 Sur la base de cette nouvelle méthodologie, le fonds Économie circulaire a permis d’orienter vers la prévention, le recyclage et la valorisation 1 739 kTonnes de déchets au détriment du stockage.
 
@@ -8113,7 +7879,6 @@ Les actions menées au titre de cette politique se déclinent et s’inscrivent 
 Les crédits de l’action 14 - fonds de prévention des risques naturels majeurs (FPRNM) constituent la principale source de financement pour accompagner ces actions portées notamment par les collectivités territoriales dans le cadre des programmes d’action et de prévention des inondations (PAPI), des stratégies territoriales pour la prévention des risques en montagne (STePPRiM) ou du plan séismes Antilles (PSA) en Martinique et Guadeloupe. Par ailleurs, pour le risque d’inondation, l’État assure la surveillance d’un réseau de plus de 23 600 km de cours d’eau et a mis en place un dispositif de prévision des crues assuré par le réseau Vigicrues qui regroupe le service central Vigicrues (SCV), service à compétence nationale rattaché à la DGPR et les services de prévision des crues et unités d’hydrométrie dans les services déconcentrés de l’État sur les territoires.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -8152,7 +7917,6 @@ L’élaboration d’un PAPI est à l’initiative des collectivités : le rôle
 Les inondations étant le risque naturel ayant généré le plus de dommages (30,2 Md€ de dommages assurés pour un total de 61,2 Md€ sur la période 1982-2024 pour le régime de catastrophes naturelles), la sensibilisation croissante des élus à agir face aux risques d’inondations a justifié une évolution croissante de cet indicateur. L’objectif reste de couvrir tous les TRI par un PAPI, d’où l’objectif fixé à 100 % pour 2028. Toutefois, il convient de rappeler que l’élaboration d’un PAPI relève de la seule responsabilité des collectivités concernées et que certaines d’entre elles ne souhaitent pas formaliser leur action dans le cadre d’un programme tel qu’un PAPI. Les services de l’État poursuivent leur effort pour inciter les collectivités non couvertes à se doter de tels plans.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 263 -->
 
 #### INDICATEUR
 
@@ -8193,14 +7957,12 @@ Lors des épisodes orageux plus difficilement prévisibles en termes d’intensi
 2024 : L’année entière a été marquée par des crues exceptionnelles sur toutes les régions de l’hexagone, à la suite de plusieurs tempêtes notables, de nombreuses dépressions actives et de phénomènes orageux intenses. Les vigilances de niveau rouge publiées ont été 2 fois plus élevées que celles publiées en 2023 (année déjà record), et 4 fois plus élevées que la moyenne des 18 dernières années. Près de 80 % des jours de l’année 2024 ont été placés en vigilance aux crues. Les équipes du réseau Vigicrues se sont mobilisées en continu pour apporter les éléments d’anticipation nécessaires.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLF – PAP – Budget général / Budget annexe -->
 
 Cette année fut aussi marquée par un suivi particulier du niveau de la Seine et de ses affluents à l’occasion des JOP de Paris 2024, en lien avec les organisateurs de la cérémonie d’ouverture et des épreuves se déroulant dans la Seine.
 
 2025 : L’année 2025 se situe globalement dans la moyenne des 19 années passées en termes de nombre de jours de vigilance. Deux épisodes de crues exceptionnelles sont tout de même venus ponctuer l’année avec deux cours d’eau en vigilance rouge : la Vilaine en Bretagne et l’Hérault en Occitanie. De façon générale, les épisodes de crues de l’année ont touché principalement un large arc Atlantique-Manche ainsi que le pourtour méditerranéen (33 départements concernés sur l’année). Le taux de non détection reste très faible (0,5 %), ce qui démontre tout l’intérêt de ce dispositif.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 265 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -8253,7 +8015,6 @@ Cette année fut aussi marquée par un suivi particulier du niveau de la Seine e
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p266-t236 pages=266 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -8279,7 +8040,6 @@ Cette année fut aussi marquée par un suivi particulier du niveau de la Seine e
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 267 -->
 
 <!-- tableau id=p267-t152 pages=267 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -8315,7 +8075,6 @@ Cette année fut aussi marquée par un suivi particulier du niveau de la Seine e
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p268-t236 pages=268 -->
 - **Titre** : RESSOURCES AFFECTÉES NON PLAFONNÉES
@@ -8328,7 +8087,6 @@ Cette année fut aussi marquée par un suivi particulier du niveau de la Seine e
 La taxe annuelle sur les engins maritimes à usage personnel (TAEMUP) a pour objet de faire contribuer les usagers de la mer disposant de matériels de loisir à la préservation du milieu marin et à la gestion responsable de leurs équipements en fin de vie. Dans cette logique, elle est en partie affectée à la filière de responsabilité élargie du producteur (REP) relative aux navires de plaisance et de sport hors d’usage (NPSHU). Elle est également affectée au Conservatoire du littoral, à la collectivité territoriale de Corse et aux organismes de secours et de sauvetage en mer agréés.
 
 <!-- p. 269 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 269 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8363,7 +8121,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p270-t301 pages=270 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -8396,7 +8153,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 271 -->
 
 ## Justification au premier euro
 
@@ -8418,7 +8174,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -8471,7 +8226,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Le projet GUNenv propose aux pétitionnaires, services des préfectures et inspecteurs de l’environnement (environ 4 500 agents en tout) un outil numérique permettant un dépôt en ligne des dossiers, une transmission automatique aux services instructeurs et contributeurs, ainsi qu’un applicatif unique pour l’instruction. Cet outil central pour les inspecteurs de l’environnement permet également la préparation et la mise en ligne d’un certain nombre de documents qui contribuent à l’information des citoyens sur les risques et les nuisances environnementales (interconnexion avec le site Géorisques). Il permet ainsi des gains d’efficacité dans le traitement des demandes et permet aussi, pour les ICPE, de faciliter la réalisation d’inspections supplémentaires.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 273 -->
 
 Le chantier structurant sur la dématérialisation des projets de modification des installations (ICPE, IOTA, travaux miniers), qui permet aux porteurs de projet de gagner du temps et à l’administration de gagner en efficience dans l’instruction des dossiers, s’est achevé début mars 2026. Une nouvelle version de l’API de GUNenv a été mise en service en début d’année 2026 afin de mieux répondre au besoin de partage de données au sein du ministère et avec d’autres parties prenantes. Son enrichissement se poursuit.
 
@@ -8511,7 +8265,6 @@ La DGPR tiendra compte des travaux réglementaires concernant le régime d’enc
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLF – PAP – Budget général / Budget annexe -->
 
 Pour ce qui concerne les actions 10 et 14 du programme 181, les montants renseignés dans le cadre des CPER proviennent d’une enquête effectuée auprès des DREAL en janvier 2026.
 
@@ -8545,7 +8298,6 @@ En ce qui concerne les CPER 2015-2020 de l’ADEME, le taux d’engagement en fi
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 275 -->
 
 <!-- tableau id=p275-t309 pages=275 -->
 - **Titre** : Contrat de convergence et de transformation 2024-2027
@@ -8576,7 +8328,6 @@ Ces crédits concernent essentiellement des études et travaux de prévention de
 Pour l’ADEME, tous les contrats de convergence et de transformation ont donné lieu à un avenant de prolongation d’un an sur 2023. Dans le cadre des CCT 2019-2023, les engagements de l’ADEME en 2023 sont de 8,3 M€. À fin
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLF – PAP – Budget général / Budget annexe -->
 
 2024, le montant engagé est de 64 M€, soit un taux d’exécution de 101 %. Ce taux d’exécution supérieur à 100 % s’explique par un dépassement de l’enveloppe contractualisée dans la contribution de l’ADEME aux CCT de Mayotte et la Réunion. Près de 72 % des engagements concernent le fonds économie circulaire, suivi des approches territoriales (environ 13 % des AE). En matière de crédits de paiement, le taux d’exécution à fin 2025 était de 62 %. Son estimation à fin 2026 comprend un taux de paiement prévisionnel de 70 % à cette échéance et un solde d’engagements à couvrir jusqu’en 2030.
 
@@ -8612,7 +8363,6 @@ Totaux 1 575 599 011 87 210 984 84 723 482 2 367 749 421
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 277 -->
 
 ### Justification par action
 
@@ -8643,7 +8393,6 @@ Elle participe également à l’action gouvernementale en matière de santé-en
 Cette action finance également le copilotage (aux côtés du ministère chargé de la santé) du plan interministériel sur les substances per- ou polyfluoroalkylées (PFAS) d’avril 2024, ainsi que des actions de prévention et de réduction du bruit, des nuisances lumineuses et des risques liés au développement de nouvelles applications ou technologies.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le cadre de la lutte contre le gaspillage et à l’économie circulaire, cette action porte aussi des mesures de réduction de la production de déchets et de développement de leur valorisation, notamment à travers l’encadrement des filières à responsabilité élargie des producteurs (REP). La DGPR assure par ailleurs l’instruction des « transferts transfrontaliers de déchets » et le développement ainsi que le maintien en conditions opérationnelles des SI associés (et notamment la plateforme dématérialisée « Trackdéchets »). Ces actions s’accompagnent, en amont, de politiques de sensibilisation pour favoriser l’éco-conception des produits et faciliter l’information des consommateurs. L’action finance également des évaluations de la dangerosité et de l’impact des substances et produits chimiques pour aider à définir les modalités d’encadrement de la mise sur le marché ou de l’usage de certains produits.
 
@@ -8678,7 +8427,6 @@ La prévision de recettes est de 4 700 000 € et concerne l’attribution de pr
 Concernant la prévention du bruit, les crédits de fonctionnement sont nécessaires au titre de la mise en œuvre de la directive bruit, qui impose l’élaboration tous les 5 ans de cartes de bruit (prochaine échéance : juin 2027) puis de plans de prévention du bruit dans l’environnement (prochaine échéance : juin 2029). Les crédits permettent notamment aux services déconcentrés de financer les frais de mise en publicité de ces documents. Les crédits permettent également aux mêmes services de réviser les classements sonores des voies, qui définissent les obligations en matière d’isolation acoustique à proximité des voies routières et ferrées, et qui doivent régulièrement être mis en cohérence avec les nouvelles cartes de bruit, et l’évolution des trafics et/ou des infrastructures.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 279 -->
 
 Sous réserve de l’homologation métrologique des appareils et de l’adoption des évolutions législatives nécessaires d’ici fin 2026, l’année 2027 pourrait également voir la montée en puissance du déploiement des premiers radars sonores. La DGPR pilote le projet, en lien avec les collectivités intéressées et les fabricants français de ces matériels innovants. Des crédits seront nécessaires pour accompagner les collectivités dans la prise en main de ces équipements (ex : élaboration de guides).
 
@@ -8703,7 +8451,6 @@ Enfin, des crédits sont également nécessaires au titre de la contribution au 
 Les crédits dédiés à la prévention du recyclage et de l’économie circulaire visent à répondre aux objectifs du code de l’environnement, et notamment ceux issus de la loi relative à la lutte contre le gaspillage et à l’économie circulaire. Les mesures prises participent aux contrôles des établissements de traitement des déchets, en mettant un accent particulier – conformément au Programme Stratégique de l’Inspection – sur la lutte contre les filières et sites illégaux de gestion des déchets. La mise en œuvre du nouveau règlement européen sur les transferts transfrontaliers des déchets va par ailleurs permettre de renforcer la dématérialisation de la gestion et de l’instruction des demandes d’import et d’export de déchets. Des crédits sont nécessaires pour sensibiliser à l’adoption des bons gestes relatifs au tri des biodéchets.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLF – PAP – Budget général / Budget annexe -->
 
 Concernant la traçabilité des déchets dangereux et/ou polluants organiques persistants (POP), la dématérialisation des bordereaux de suivi est obligatoire depuis 2022 a été réalisée par le biais de l’outil numérique « Trackdéchets », quant au registre national des déchets, terres excavées et sédiments (RNDTS), les acteurs peuvent depuis 2022 remplir leurs obligations à travers différents types d’interconnexion. Les compléments de développements menés récemment s’adressent à la fois aux déclarants avec l’amélioration continue des fonctionnalités et aux personnes habilitées des administrations publiques via un accès encadré aux données pour des finalités d’inspection ou d’observations statistiques. Par ailleurs, une fusion des deux outils au sein d’une même plateforme informatique a été opérée afin de simplifier les processus déclaratifs pour les utilisateurs. Ces outils demandent des évolutions pour en améliorer l’usage et la sécurité conformément à la politique de sécurité SSI du ministère. Des crédits sont également nécessaires pour financer la consultation des parties prenantes sur les projets de réglementation relatifs à l’économie circulaire.
 
@@ -8718,7 +8465,6 @@ Par ailleurs, une écoute permanente des milliers d’utilisateurs de ces outils
 Prévention des risques technologiques : Le coût de fonctionnement des PPRT est évalué à 292 k€ en AE et 939 k€ en CP pour 2027. Les crédits sont consacrés à la concertation autour des sites à risque (commissions de suivi de site (CSS) de la loi du 30 juillet 2003). Au total, près de 400 CSS ont été progressivement mises en place. Ces crédits contribuent également à l’accompagnement des riverains particuliers dans la réalisation des travaux de renforcement des logements prescrits par les PPRT approuvés. Les marchés passés dans ce cadre rendent actuellement 10 100 logements éligibles à ce dispositif sur un total d’environ 10 700 logements. Ces crédits peuvent également se répartir sur le titre 6, lorsque le titulaire du marché d’accompagnement est une entreprise ou une collectivité. L’ensemble des PPRT civils ont été approuvés, dont le dernier en 2025 : 377 PPRT sont en vigueur. 33 PPRT ont par ailleurs été abrogés depuis le début du dispositif (chiffres au 1er août 2026).
 
 <!-- p. 281 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 281 -->
 
 ##### Surveillance de marché des produits à risque et autres activités liées au risque technologique accidentel :
 
@@ -8743,7 +8489,6 @@ L’agence nationale de sécurité sanitaire de l’alimentation, de l’environ
 Un complément de subvention d’un montant de 230 000 € est également prévu au titre du soutien au Green Data for Health (GD4H), action phare du PNSE4 visant à mieux mobiliser et valoriser les données en santé-environnement. Le BRGM, en appui aux services de la DGPR, contribue à différentes études d’accompagnement de la politique de prévention des risques liés aux sols pollués et des risques chroniques et technologiques qui mobilisent la plus grande partie de la subvention pour charges de service public : préparation de la mise en œuvre de la future directive sur les sols, mise en œuvre de la directive sur les déchets de l’industrie extractive, normalisation internationale, méthodes de prélèvement et d’analyse des laboratoires, notamment PFAS ou amiante, surveillance des eaux souterraines, valorisation des terres excavées polluées, mise à jour de la base de données ActiviPoll (corrélations entre activités et polluants potentiels), publication d’une base de données relative à la qualité des sols urbains, dispositifs de surveillance des sols, études exploratoires de prise en compte de la biodiversité dans les études de sites et sols pollués. Le BRGM intervient également dans le domaine « santé environnement et économie circulaire » et mobilise à ce titre ses ressources afin de couvrir, par exemple, les actions relatives à la cartographie des affleurements d’amiante ainsi que les travaux de modélisation de la pollution des sols à la chlordécone. En outre, l’expertise du BRGM s’inscrit également dans le cadre du déploiement de l’économie circulaire avec des travaux attendus sur la gestion et l’utilisation des terres excavées non polluées et sur la modélisation des impacts environnementaux liés à la réutilisation de matériaux alternatifs issus du BTP.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p282-t192 pages=282 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8786,7 +8531,6 @@ Plan de prévention des risques technologiques : La loi du 30 juillet 2003 prév
 ##### Risques technologiques
 
 <!-- p. 283 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 283 -->
 
 ##### Plan de prévention des risques technologiques :
 
@@ -8819,7 +8563,6 @@ Il s’agit par ailleurs de poursuivre le financement des travaux de la platefor
 Outre un enjeu de santé-environnement, il s’agit de favoriser la compétitivité de l’industrie en sécurisant les innovations et en soutenant la filière française de laboratoires BPL (bonnes pratiques de laboratoires).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLF – PAP – Budget général / Budget annexe -->
 
 Une subvention est également versée à Santé Publique France pour financer la mise en œuvre de son programme national de biosurveillance (et notamment assurer la mise en œuvre de l’étude Albane).
 
@@ -8834,7 +8577,6 @@ Ponctuellement des actions d’expertise confiées au CEREMA, à l’Université
 Dans le domaine des risques technologiques, le budget alloué correspond principalement aux subventions des secrétariats permanents pour la prévention des pollutions industrielles (SPPPI) mis en place pour favoriser la concertation autour des sites à risque. 13 SPPPI sont actifs. Par ailleurs, des subventions sont attribuées à des associations jouant un rôle majeur dans la diffusion et l’appropriation de la culture du risque, telle l’association AMARIS (association nationale des collectivités pour la maîtrise des pollutions et risques industriels) ou encore le GICPER dans le cadre du Plan Logistique Industrie Sécurité pour développer des outils visant à accompagner la mise en œuvre des évolutions réglementaires engagées après l’accident industriel de Lubrizol et Normandie Logistique ainsi que dans le cadre de la mise à jour des guides techniques pour la prévention parasismique des installations industrielles .. La convention sur les effets transfrontaliers des accidents industriels d’Helsinki entre également dans ce cadre.
 
 <!-- p. 285 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 285 -->
 
 #### ACTION (2,0 %)
 
@@ -8872,7 +8614,6 @@ Le développement de la connaissance scientifique des risques, (notamment à cli
 - la poursuite de la réalisation ou de la révision des plans de prévention des risques naturels (PPRN) ;
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLF – PAP – Budget général / Budget annexe -->
 
 - la finalisation de la réalisation de travaux de réduction de la vulnérabilité via un accompagnement des collectivités ou à destination des particuliers.
 
@@ -8903,7 +8644,6 @@ Pour cette action, la prévision de recette pour 2027 est de 320 000 € en AE e
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 287 -->
 
 <!-- tableau id=p287-t154 pages=287 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT COURANT
@@ -8948,7 +8688,6 @@ Les dépenses sont consacrées à la réalisation des missions obligatoires de l
 - d’assurer la vigilance crues sur tout le territoire métropolitain (soit 120 000 km environ de cours d’eau à la fin du projet « Vigicrues 2030 » contre les 23 600 km représentés par les principaux cours d’eau actuellement surveillés). Si 2025 a donné lieu au lancement de la première phase de conception des outils et méthodes, les années 2026 et 2027 constituent une étape importante, avec d’importants travaux de modélisation, de développements numériques et d’adaptation des pratiques opérationnelles à conduire ;
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLF – PAP – Budget général / Budget annexe -->
 
 - d’animer des programmes de recherche et de développements opérationnels avec divers laboratoires et partenaires scientifiques et techniques. Des crédits sont également consacrés à l’adaptation des appareils de mesure du réseau VIGICRUES aux nouvelles exigences techniques en matière de collecte et de transmission des données.
 
@@ -8983,7 +8722,6 @@ La subvention de l’ONF est revalorisée en AE/CP pour 2027, pour conforter l�
 (Pour mémoire : une partie de la subvention pour charges de service public attribuée à l’INERIS dans le cadre de l’action 13 du programme 181, couvre les besoins dans les domaines des cavités souterraines par des études sur leur évolution et leur détection, l’information et les méthodes de prise en compte de ces risques dans l’urbanisme et l’aménagement, ainsi que l’évaluation et la maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol).
 
 <!-- p. 289 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 289 -->
 
 <!-- tableau id=p289-t193 pages=289 -->
 - **Titre** : 2. DÉPENSES D’INVESTISSEMENT
@@ -9015,7 +8753,6 @@ SUBVENTIONS POUR CHARGES D’INVESTISSEMENT PRÉVENTION DES RISQUES HYDRAULIQUES
 Les crédits prévus sont dédiés au financement de la modernisation des moyens d’observation de la pluie (jouvence – renouvellement - des radars et stations de mesure in situ de Météo-France) qui contribuent, notamment, à la production de la vigilance crues.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p290-t154 pages=290 -->
 - **Titre** : 3. DÉPENSES D’INTERVENTION
@@ -9065,7 +8802,6 @@ Financement à Météo-France (équipements et expertises) : Les crédits prévu
 ##### Accompagnement du troisième cycle de la directive inondation :
 
 <!-- p. 291 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 291 -->
 
 Les crédits prévus contribuent à l’accompagnement et au suivi de l’élaboration des outils et méthodes des risques d’inondation dans le cadre du 3e cycle relatif à la directive inondation. Ils sont également consacrés au développement de la mise en œuvre de la politique de gestion des inondations via un soutien financier apporté à plusieurs partenaires et associations (CEPRI, Cerema, ANEB…). Étude sur les submersions marines pour le développement de la connaissance :
 
@@ -9093,7 +8829,6 @@ Les crédits prévus financent notamment plusieurs conventions en cours avec le 
 L’État prend les mesures nécessaires pour que la sécurité des personnes et des biens et la protection de l’environnement soient assurées après l’exploitation minière, en particulier en cas de disparition de l’ancien exploitant. Basée sur le triptyque « anticipation, prévention et traitement », l’action de l’État vise à limiter le plus possible les conséquences éventuelles des anciennes exploitations minières sur la sécurité des personnes, des biens et de l’environnement, en surveillant régulièrement les anciens sites miniers, en gérant les installations hydrauliques de sécurité transférées à l’État par les anciens exploitants à la fin des concessions minières et, si nécessaire, en supprimant les risques miniers résiduels par des travaux de mise en sécurité (comblement de cavités, création d’exutoires empêchant la remontée de nappes d’eau, dépollution des sols, captage de gaz de mine par exemple). Lorsque la suppression des risques n’est pas possible ou trop coûteuse, des mesures de nature à prévenir les conséquences dommageables pour les personnes ou les biens peuvent être mises en œuvre comme, par exemple, l’expropriation des bâtiments d’habitation ou encore l’installation de dispositifs de surveillance ou l’interdiction d’accès à certains sites. En cas de disparition ou de défaillance de l’ancien exploitant minier, l’État est, de par l’article L. 155-3 du code minier, le garant de la réparation des dommages dûs aux anciennes activités minières (travaux de réparation ou indemnisation). L’État répond ainsi à une demande forte de prévention et de réparation des dommages auprès du grand public.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLF – PAP – Budget général / Budget annexe -->
 
 L’État assume également directement certaines des obligations qui incombaient à l’ancien établissement public Charbonnages de France, conformément aux dispositions du décret n° 2007-1806 du 21 décembre 2007.
 
@@ -9114,7 +8849,6 @@ L’action est coordonnée au niveau central par le service des risques technolo
 Depuis 2006, le BRGM est chargé, au travers d’un département dédié, la direction de la prévention et de la sécurité minière (DPSM), d’assurer – pour le compte de l’État – les missions de surveillance des anciens sites miniers, de gestion des installations hydrauliques de sécurité, et de maîtrise d’ouvrage déléguée des travaux de mise en sécurité.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 293 -->
 
 <!-- tableau id=p293-t167 pages=293 -->
 - **Titre** : 1. DÉPENSES DE FONCTIONNEMENT DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
@@ -9148,7 +8882,6 @@ Le détail de l’action de GEODERIS figure dans la partie « opérateurs ».
 DPSM- fonctionnement : La direction de la prévention et de la sécurité minière (DPSM), créée en 2006 au sein du BRGM, assure, pour le compte de l’État, des missions opérationnelles d’après-mine, notamment à travers les activités de surveillance, de prévention et de mise en sécurité des sites miniers. La subvention allouée à la DPSM finance les activités de surveillance des anciens sites miniers, de maintien opérationnel du réseau de surveillance, de gestion des installations hydrauliques de sécurité, du système d’information après-mine, des archives minières, la fourniture du renseignement minier et la fonction d’appui à l’après-mine (personnels, moyens logistiques et techniques).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLF – PAP – Budget général / Budget annexe -->
 
 Les activités de la DPSM ont été étendues au cours des années en conséquence de l’arrêt des travaux miniers et de la disparition des exploitants – publics ou non - (Charbonnages de France, Salsigne, Bassin Ferrifère Lorrain, Mines de potasse d’Alsace (MDPA)). Depuis 2017, de nouvelles surveillances lui ont été ou seront transférées, du fait de la fin des concessions dites « perpétuelles ». Cet accroissement de la charge, qui est tendancielle du fait des renonciations progressives des opérateurs miniers à leurs concession, et l’augmentation des coûts de l’énergie se traduisent par une revalorisation progressive de la subvention pour charges de service public de l’opérateur, qui est ainsi portée à 27,82 M€ pour 2027 Les charges de surveillances opérationnelles peuvent se subdiviser en trois domaines :
 
@@ -9183,7 +8916,6 @@ L’activité après-mine et les crédits nécessaires à sa conduite sont éval
 En fonction de l’étude des aléas miniers, et plus généralement de la survenue de désordres ayant une cause minière, il peut apparaître nécessaire d’exproprier des maisons d’habitations menacées par des risques inhérents aux anciennes exploitations minières. L’article L. 174-6 du code minier prévoit que l’État peut exproprier les biens exposés à des risques miniers menaçant gravement la sécurité des personnes lorsque les moyens de sauvegarde et de protection des populations s’avèrent plus coûteux que l’expropriation. Les principales expropriations ont été réalisées, notamment à la suite de l’inventaire national des aléas « mouvements de terrains », au début des années 2000. Ceci a nécessité de mobiliser un montant d’indemnisation de plusieurs dizaines de millions d’euros. Dans les prochaines années, le nombre d’immeubles concernés sera vraisemblablement limité, de l’ordre de quelques habitations (2 à 3 nouvelles procédures d’expropriations totales ou partielles lancées chaque année).
 
 <!-- p. 295 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 295 -->
 
 <!-- tableau id=p295-t192 pages=295 -->
 - **Titre** : 3. DÉPENSES D’INTERVENTION
@@ -9214,7 +8946,6 @@ Les travaux de mise en sécurité réalisés par la Direction de la prévention 
 - des besoins nouveaux liés à l’inventaire des dépôts de déchets de l’industrie extractive, engagé en 2010 pour répondre aux exigences de la directive 2006/21/CE. Depuis les premières études rendues en 2014, des besoins de travaux pour la gestion et la mise en sécurité d’anciens dépôts de déchets de l’industrie extractive ont été identifiés sur plusieurs sites (Pontgibaud, Sentein, Giat, Saint-Martin-la-Sauveté, Mirabel, Abbaretz, etc.). Ces travaux visent, d’une part, à assurer la stabilité de ces dépôts, d’autre part à prévenir ou limiter leur impact sur le milieu naturel en captant et traitant les eaux de ruissellement et/ou d’infiltration.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLF – PAP – Budget général / Budget annexe -->
 
 Les coûts des travaux de mise en sécurité sont en nette augmentation. D’une part, les désordres et dégâts miniers ont tendance à augmenter : les conditions climatiques (précipitations importantes par exemple) peuvent favoriser l’apparition de fontis ou augmenter les risques de débourrage des anciens puits. Par ailleurs, les travaux de mise en sécurité réalisés au moment de la cessation d’activité ou en réponse à des dégâts vieillissent et peuvent nécessiter des reprises. D’autre part, la réévaluation des besoins opérationnels à la suite de l’élaboration des plans de conception de travaux ou d’audits des vieillissements d’ouvrage (gestion de la remontée de la nappe des Grès du Trias inférieur (GTi) dans le bassin houiller lorrain, sécurisation des puits du bassin houiller du Nord-Pas-de- Calais, jouvence des stations de relevage des eaux dans le bassin houiller du Nord-Pas-de-Calais afin de prévenir les inondations, travaux de rénovation de la station de dépollution des eaux dans la vallée de l’Orbiel) conduit souvent à un renchérissement. Elle inclut également le nécessaire financement de travaux imprévus et urgents en raison de l’apparition de désordres (par exemple fontis ou crevasses impactant des voies de circulation ou des équipements publics)).
 
@@ -9227,7 +8958,6 @@ Ce règlement impose pour :
 - les puits de pétrole inactifs, puits temporairement bouchés et puits définitivement bouchés et abandonnés : la réalisation d’un inventaire des ouvrages à août 2025, la quantification des émissions de méthane de chaque puits qui nécessite la réalisation de mesures ponctuelles, puis la définition et la mise en œuvre de mesures d’atténuation. En 2027, l’action se concentrera sur l’identification des puits à boucher en priorité compte tenu de leurs émissions, comparées au seuil d’intervention défini par l’étude du coût environnemental du bouchage.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 297 -->
 
 #### ACTION (77,1 %)
 
@@ -9257,7 +8987,6 @@ En 2027 celle-ci s’élève à 1 716 M€ en autorisations d’engagement (AE) 
 Précédemment, le financement par le programme 181 était intégralement apporté sous forme de subvention pour charges de service public (SCSP), en AE=CP. Désormais, il est prévu qu’à terme, seul le budget de moyens (comprenant la masse salariale et les dépenses de fonctionnement et d’investissement liés à la gestion de l’agence, de ses locaux et de ses personnels) soit financé par SCSP, le budget de politique publique, dit budget incitatif, ayant vocation à être financé par une dotation d’intervention dont le montant d’AE correspondra aux autorisations d’engagement budgétées par l’agence. Toutefois, ce changement de modalités budgétaires nécessite un rattrapage technique en AE de 863 M€, destiné à couvrir les paiements (CP) d’engagements pris avant 2026, selon les anciennes modalités. Le solde, soit 852 M€, correspond aux AE consacrées aux interventions financées sur le budget incitatif de l’agence ainsi qu’à son budget de moyens. En CP (1 129 M€), ce calibrage de la subvention pour charges de service publique permettra à l’ADEME de réaliser les paiements programmés en 2027 sur ses engagements passés, sur son fonctionnement et sur les premiers paiements liés aux engagements 2027 (paiements qui se poursuivront comme usuellement sur les années suivantes).
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLF – PAP – Budget général / Budget annexe -->
 
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance du programme 181 pour 2027.
 
@@ -9287,7 +9016,6 @@ L’exercice 2026 a vu le début de la mise en œuvre du 6e contrat d’objectif
 - maintenir le niveau d’engagement de l’INERIS dans le tissu européen de la recherche.
 
 <!-- p. 299 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 299 -->
 
 #### ACTION (13,5 %)
 
@@ -9321,7 +9049,6 @@ Les principaux axes de financement des crédits FPRNM concernent :
 - les plans d’actions portés par les collectivités locales, pour les études et actions de prévention des risques naturels notamment celles s’inscrivant dans les programmes d’actions de prévention des inondations (PAPI), les stratégies territoriales pour la prévention des risques en montagne (STePRiM) et les plans d’actions et de prévention des cavités (PAPRICA) ;
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLF – PAP – Budget général / Budget annexe -->
 
 - les études et travaux de mise aux normes sismiques des bâtiments publics dans le cadre du plan séisme Antilles (PSA) ;
 
@@ -9347,7 +9074,6 @@ Les principaux axes de financement des crédits FPRNM concernent :
 Prévision de recettes en attribution de produits relative à cette action
 
 <!-- p. 301 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 301 -->
 
 Pour 2027, la prévision de recettes provenant de l’attribution de produits (ADP) « Communication interfilières » 23-2-2-00304 est programmée sur l’action 14 à hauteur de 1 000 000 €.
 
@@ -9386,7 +9112,6 @@ Campagnes de prévention : Les crédits prévus permettent de financer les campa
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLF – PAP – Budget général / Budget annexe -->
 
 La subvention pour charges de service public programmée sur l’action 14 au bénéfice du BRGM contribue à l’évolution et la modernisation du portail d’information GEORISQUES, qui informe le public et les collectivités sur leur exposition aux risques naturels majeurs et permet l’accès en open data aux données sur les risques naturels.
 
@@ -9424,7 +9149,6 @@ TRANSFERTS AUX MÉNAGES Études et travaux de réduction de la vulnérabilité p
 Les crédits prévus sont dédiés au financement des études et travaux de réduction de la vulnérabilité pour les biens à usage d’habitations imposés par un PPRN approuvé, ou identifiés par un diagnostic dans le cadre d’un PAPI ou s’inscrivant dans le cadre du plan séisme Antilles (PSA).
 
 <!-- p. 303 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 303 -->
 
 Ce dispositif de financement est destiné à inciter à la réalisation des mesures nécessaires pour réduire la vulnérabilité des personnes et des biens dont la situation, au regard des risques encourus, n’appelle pas de mesures de protection collective ou d’acquisition ou d’expropriation préventive, ou qui ne sont pas éligibles au financement d’une telle mesure.
 
@@ -9453,7 +9177,6 @@ Ces crédits sont dédiés au soutien financier des actions de prévention/prote
 - le financement des études et actions de prévention des risques naturels terrestres (mouvements de terrain, chutes de blocs, avalanches), pouvant s’inscrire dans le cadre d’une « stratégie pour la prévention des risques en montagne » (STePRiM) ou d’un programme d’actions de prévention des risques cavités (PAPRICA). La priorité est donnée aux opérations s’inscrivant dans une démarche globale de prévention des risques, et ayant fait l’objet d’une analyse coût-avantages qui en démontre la pertinence.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Acquisitions ou expropriations de biens et relogement portés par les collectivités
 
@@ -9491,7 +9214,6 @@ Cette action s’inscrit notamment dans le troisième plan national d’adaptati
 La part du coût lié au retrait gonflement des argiles (RGA) dans le régime d’indemnisation des catastrophes naturelles dit « régime Cat Nat » était de 25 à 35 % entre 2010 et 2016. Elle a atteint 70 % sur les cinq dernières années (soit environ 1,1 Md€ par an). La sécheresse de 2022 a coûté à elle seule plus de 3,5 milliards d’euros aux assureurs et généré un résultat technique négatif de 1,8 milliard du côté de la Caisse centrale de réassurance (CCR).
 
 <!-- p. 305 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 305 -->
 
 Avec le changement climatique, la sinistralité induite par le RGA devrait s’accentuer avec une augmentation de la fréquence des sécheresses intenses. Certaines études suggèrent ainsi une augmentation de la sinistralité de 60 % en 2050 par rapport au climat actuel.
 
@@ -9525,7 +9247,6 @@ Catégorie Autorisations d’engagement
 Crédits de paiement
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p306-t114 pages=306 -->
 |  |  |  |
@@ -9542,7 +9263,6 @@ TRANSFERTS AUX MÉNAGES
 Les transferts aux ménages sont ainsi évalués à 15 M€ d’AE et 4 M€ de CP pour l’année 2027.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 307 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9590,7 +9310,6 @@ Les transferts aux ménages sont ainsi évalués à 15 M€ d’AE et 4 M€ de 
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLF – PAP – Budget général / Budget annexe -->
 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
@@ -9612,7 +9331,6 @@ Les transferts aux ménages sont ainsi évalués à 15 M€ d’AE et 4 M€ de 
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 309 -->
 
 ## Opérateurs
 
@@ -9629,7 +9347,6 @@ L’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) a ét
 L’État, au travers de l’ADEME renforce également son action en faveur de la décarbonation de l’industrie, notamment via l’appel d’offres « Grands Projets Industriels de Décarbonation » (AO GPID), et en faveur de la production d’hydrogène décarboné, dispositifs financés respectivement par les programmes 134 « Développement des entreprises et régulations » et 345 « Service public de l’énergie ». L’établissement contribue en outre à la décarbonation du secteur maritime, en accompagnant le développement de solutions permettant de réduire les émissions liées au transport maritime.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLF – PAP – Budget général / Budget annexe -->
 
 L’ADEME opère plusieurs mesures du fonds d’accélération de la transition écologique dans les territoires (fonds vert), en faveur du recyclage des friches polluées et des territoires d’industrie.
 
@@ -9691,7 +9408,6 @@ L’exercice 2027 verra la poursuite de la mise en œuvre du contrat d’objecti
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 311 -->
 
 Le financement de l’ADEME par l’État sera constitué en 2027 de dotations budgétaires sur le programme 181 « Prévention des risques ». À la date de rédaction de ce document, celles-ci s’élèveront à 1 716 M€ en AE et 1 136 M€ en CP, avant mise en réserve. Cette programmation en AE ≠ CP a été mise en place en 2026 afin d’améliorer l’information du Parlement.
 
@@ -9702,7 +9418,6 @@ En CP (1 136 M€), ce calibrage du financement permettra à l’ADEME de réali
 Le niveau des AE pour le budget incitatif, qui détermine le volume de projets soutenus par l’ADEME en 2027, est prévu à hauteur de 742 M€. Sa répartition entre les différents programmes sera arrêtée lors du vote du budget initial par le conseil d’administration de l’agence fin 2026, et sous réserve des évolutions éventuelles lors du débat parlementaire. Concernant le plan de relance, la subvention octroyée à l’Agence pour faire face aux décaissements des aides accordées dans le cadre du plan France Relance devrait représenter environ 59 M€, auxquels s’ajouteront 66 M€ estimés à date au titre du fonds décarbonation de l’industrie géré en compte de tiers.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLF – PAP – Budget général / Budget annexe -->
 
 L’activité de soutien liée au fonds vert sera financée par des crédits de l’État dédiés versés selon le rythme d’avancement des projets financés.
 
@@ -9743,7 +9458,6 @@ Les principales missions de GEODERIS sont les suivantes :
 - Assistance aux DREAL(s) pour l’analyse des risques et la détermination des mesures de mise en sécurité nécessaires en cas d’exploitant défaillant ou disparu ou de concession renoncée ;
 
 <!-- p. 313 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 313 -->
 
 - Établir ou évaluer les dispositifs de surveillance des sites à risques ;
 
@@ -9788,7 +9502,6 @@ Au-delà de certaines des missions historiques du GIP en voie d’achèvement, d
 Participation de l’opérateur au plan de relance Sans objet
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p314-t178 pages=314 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9833,7 +9546,6 @@ Le montant des recettes pris en compte dans le budget s’élève donc à 6 096 
 (1) LFI et LFR le cas échéant Les personnels de GEODERIS sont des personnels mis à disposition par le BRGM et l’INERIS contre remboursement. Ces emplois sont comptabilisés dans les effectifs de ces derniers.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 315 -->
 
 #### OPÉRATEUR INERIS - Institut national de l'environnement industriel et des risques
 
@@ -9872,7 +9584,6 @@ La gouvernance est constituée :
 L’exercice 2026 a vu le début de mise en œuvre du 6e contrat d’objectifs et de performance (COP) de l’INERIS, COP qui couvre la période 2026-2030. Cette mise en œuvre se poursuivra en 2027.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le cadre du COP 2026/2030, l’Institut déploie son expertise dans trois thématiques, déclinées en 13 activités-clés. Métier « historique » de l’Ineris, la maîtrise des risques à l’échelle d’un site industriel ou d’un territoire demeure un axe structurant de ses activités. L’étude des dangers des substances, ainsi que de leur impact sur la santé humaine et la biodiversité et les risques associés, en est le deuxième pilier, aujourd’hui porté par une dynamique sociétale forte. L’Institut a enfin choisi, pour répondre aux enjeux d’avenir, de consacrer une part importante de ses travaux aux risques liés à la mise en œuvre de la transition énergétique et de l’économie circulaire
 
@@ -9912,7 +9623,6 @@ L’Ineris contribue à trois projets sur l’hydrogène initiés dans le cadre 
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 317 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -9936,7 +9646,6 @@ L’Ineris contribue à trois projets sur l’hydrogène initiés dans le cadre 
 # PROGRAMME 174 : Énergie, climat et après-mines
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -9967,7 +9676,6 @@ Les dispositifs d’aides à l’acquisition de véhicules propres (bonus), qui 
 Pour la production d’énergie décarbonée, le programme 174 soutiendra en 2027 la poursuite du développement de l’éolien en mer, qui participe directement à l’atteinte des objectifs français en matière de développement des énergies à faibles émissions. Le financement par le programme 174 des études environnementales, juridiques et financières relatives à l’implantation de l’éolien en mer concernera plus particulièrement les campagnes de levée de risque relative à l’appel d’offre n° 10 de 8 à 10 GW dans les zones prioritaires de la cartographie établie à la suite du débat public mené en 2024 sur les 4 façades maritimes de France hexagonale.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 321 -->
 
 En matière de maîtrise de la demande énergétique, l’année 2027 sera marquée par la seconde année de l’entrée en vigueur de la sixième période du dispositif des certificats d’économies d’énergie (CEE), dans un contexte de hausse des obligations et de renforcement de la lutte contre la fraude. Le Pôle national CEE (PNCEE) poursuivra sa montée en puissance avec un effectif porté à 44 agents fin 2026, incluant des renforts spécialisés dans le numérique et la lutte contre la fraude.
 
@@ -9984,7 +9692,6 @@ Les contrôles visant à vérifier la conformité des véhicules aux réglementa
 - l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), dont la présentation est rattachée au PAP du programme 181, qui finance la subvention pour charges de service public de l’établissement.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -10013,7 +9720,6 @@ Les contrôles visant à vérifier la conformité des véhicules aux réglementa
 ##### INDICATEUR 3.2 : Impact de l'usage du chèque énergie sur l’indicateur de précarité énergétique
 
 <!-- p. 323 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 323 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -10050,7 +9756,6 @@ Source des données : Services des données et études statistiques (SDES) du Co
 La réduction des émissions de CO2/km des voitures particulières neuves entre 2024 et 2025 s’établit à -5 gCO2/km, contre -2,7 gCO2/km entre 2024 et 2023. La poursuite des dispositifs de soutien — fiche standardisée CEE, leasing social, renforcement des aides CEE pour les véhicules utilitaires légers dans le cadre du plan d’électrification — combinée aux incitations fiscales au verdissement des entreprises (réforme des avantages en nature en 2025 et taxe incitative sur les grandes flottes), ainsi qu’à la réduction progressive des écarts de coûts totaux entre véhicules thermiques et électriques au bénéfice de ces derniers, devrait permettre de maintenir cette dynamique.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -10092,7 +9797,6 @@ Les cibles ont été définies au regard des parts de marché observées et des 
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 325 -->
 
 #### INDICATEUR
 
@@ -10130,7 +9834,6 @@ Le développement de la chaleur d’origine renouvelable et de récupération co
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -10149,7 +9852,6 @@ L’État a fixé comme mission à l’ADEME de financer des opérations permett
 - des facteurs résultant de décisions relatives à la gestion du Fonds chaleur pour accélérer le déploiement des projets de chaleur renouvelable et de récupération dans les territoires, avec la montée en puissance des « Contrats Chaleur Renouvelable » territoriaux (qui permettent de soutenir des projets de moindre taille financés au forfait) et la systématisation de la démarche « EnR’Choix » visant à optimiser le recours aux énergies renouvelables et de récupération (en vue d’optimiser l’usage de la biomasse notamment). Les cibles 2027-2029 reflètent l’efficience attendue au regard de l’évolution de la nature des projets financés et du pilotage du dispositif.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 327 -->
 
 #### INDICATEUR
 
@@ -10196,7 +9898,6 @@ Méthode de calcul : Cet indicateur relatif au suivi des économies d’énergie
 Les cibles 2027-2029 s’appuient sur une baisse annuelle de la consommation d’énergie finale hors soutes internationales (France continentale) de 17 TWh/an en moyenne sur la période 2023-2029, en cohérence avec le scénario de référence de la SNBC 3.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie
 
@@ -10231,7 +9932,6 @@ Mode de calcul : Ratio entre le nombre de chèque utilisés (données fournies p
 Le taux d’utilisation du chèque énergie est calculé comme une part du nombre total de chèques émis. Il est supérieur à 80 % depuis plusieurs années grâce à une meilleure connaissance du dispositif par les bénéficiaires, mais aussi aux améliorations apportées en matière d’information (intégration au bouquet France service depuis 2024), de simplification et d’automatisation du dispositif. La part importante de bénéficiaires ayant choisi la pré-affectation automatique de leur chèque énergie (49 % en 2026) permet d’améliorer le taux d’utilisation.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 329 -->
 
 Pour la campagne 2026, le taux d’utilisation devrait se situer autour de 88 %, avec :
 
@@ -10262,7 +9962,6 @@ La réalisation 2024 n’est pas encore connue.
 L’un des principaux indicateurs de la précarité énergétique définis par l’Observatoire national de la précarité énergétique (ONPE) est fondé sur le taux d’effort énergétique (TEE). Ce taux d’effort énergétique est le ratio des dépenses d’énergie dans le logement sur le revenu du ménage. Les ménages en précarité énergétique au sens du TEE sont ceux qui appartiennent aux 30 % des ménages les plus modestes et dont le TEE dépasse 8 %. La part des ménages en précarité énergétique est estimée annuellement par le Commissariat général au développement durable (CGDD) à l’aide du modèle « Prometheus » de microsimulation de la facture énergétique des ménages. En 2023, le chèque énergie (hors chèque exceptionnel) a permis de diminuer l’indicateur de précarité énergétique de -1,3 point. À budget constant, on peut estimer que cette baisse sera du même ordre de grandeur en 2024 et 2025.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -10311,7 +10010,6 @@ L’un des principaux indicateurs de la précarité énergétique définis par l
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 331 -->
 
 <!-- tableau id=p331-t236 pages=331 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -10358,7 +10056,6 @@ L’un des principaux indicateurs de la précarité énergétique définis par l
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 333 -->
 
 <!-- tableau id=p333-t236 pages=333 -->
 - **Titre** : RESSOURCES AFFECTÉES NON PLAFONNÉES
@@ -10383,7 +10080,6 @@ L’article 5-1 du décret n° 2000-361 du 26 avril 2000 relatif à la taxe et a
 Le produit du tarif d’accompagnement de la TINB-E est réparti selon les modalités prévues à l’article L. 542-11-1 du code de l’environnement entre les départements, les communes et les établissements publics de coopération intercommunale sur les territoires desquels est situé le laboratoire souterrain de recherche de l’ANDRA (centre de Meuse / Haute-Marne à Bure) ou un centre de stockage en couche géologique profonde. Le solde est reversé aux groupements d’intérêt public (GIP) constitués en vertu de l’article L. 542-11 du code de l’environnement.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10440,7 +10136,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 337 -->
 
 <!-- tableau id=p337-t557 pages=337 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -10455,7 +10150,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p338-t151 pages=338 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -10481,7 +10175,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 339 -->
 
 ## Justification au premier euro
 
@@ -10515,7 +10208,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -10541,7 +10233,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 341 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -10577,7 +10268,6 @@ Les restes à payer au 31 décembre 2026 sont estimés à 248 M€. Ils prennent
 - des retraits d’engagements à effectuer d’ici la fin de l’exercice 2026 notamment sur les campagnes des chèques énergie antérieures à 2025 et leurs frais de gestion.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -10622,7 +10312,6 @@ L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) fait l’o
 Cette ligne correspond à la contribution de la France au dialogue entre les pays producteurs et les pays consommateurs d’énergie (Forum international de l’énergie), au fonctionnement de l’Agence de l’énergie nucléaire (AEN), de l’Agence internationale de l’énergie (AIE) et de l’Agence internationale pour les énergie renouvelables (IRENA).
 
 <!-- p. 343 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 343 -->
 
 ##### La sécurisation des barrages et les concessions hydroélectriques : 2,625 M€ en AE=CP
 
@@ -10651,7 +10340,6 @@ Cette ligne finance principalement les études techniques, environnementales, ju
 - des études sur la planification du développement des énergies renouvelables terrestres ;
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLF – PAP – Budget général / Budget annexe -->
 
 - des travaux de modélisation nécessaires à l’élaboration d’un plan de développement des infrastructures hydrogène, conformément au projet de stratégie nationale hydrogène révisée.
 
@@ -10693,7 +10381,6 @@ Cette action porte les crédits destinés au financement du chèque énergie et 
 Depuis 2025 (art. 173 de la loi de finances pour 2025), l’attribution du chèque énergie s’appuie sur les paramètres fiscaux du ménage et sur le croisement du numéro de compteur d’électricité et du numéro fiscal du titulaire du contrat de fourniture d’électricité pour éviter l’attribution de deux chèques pour un même logement. Les foyers qui ne sont pas identifiés automatiquement dans ce cadre peuvent déclarer leur numéro fiscal et leur numéro de point de livraison (PDL) sur une plateforme en ligne ou par courrier pour demander leur chèque énergie.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 345 -->
 
 Cette réforme a conduit à une baisse transitoire du nombre des bénéficiaires pour les deux premières années de mise en œuvre (4,4 M en 2025 et 4,9 M en 2026 vs. 5,5 M en 2023 et 2024). Le gouvernement anticipe une hausse progressive du nombre de bénéficiaires identifiés pour les prochaines campagnes qui permettra de revenir à des niveaux proches des années précédentes, avec une hypothèse de 5,1 M de bénéficiaires en 2027.
 
@@ -10718,7 +10405,6 @@ En plus des crédits d’intervention, s’ajoutent 39,2 M€ en AE et CP de fra
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (19,1 %)
 
@@ -10752,7 +10438,6 @@ Depuis 2009, l’État finance la structure de liquidation des Mines de potasse 
 Le déstockage des déchets mercuriels et phytosanitaires sur le site de Stocamine s’est terminé en 2017, avec 95 % des déchets mercuriels retirés. Les expertises menées entre 2018 et 2020 ont conclu qu’un déstockage supplémentaire présenterait des risques supérieurs aux bénéfices attendus. En janvier 2021, a été prise la décision de procéder au confinement définitif sans déstockage complémentaire. À la suite de cette décision, une nouvelle procédure d’autorisation de confinement, avec enquête publique, a abouti à un arrêté préfectoral en septembre 2023. Après une suspension des travaux par le juge des référés en novembre
 
 <!-- p. 347 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 347 -->
 
 2023, annulée en février 2024 par le Conseil d’État estimant l’urgence des travaux caractérisée, le tribunal administratif de Strasbourg a confirmé en juin 2025 la légalité de l’arrêté autorisant le stockage définitif des déchets.
 
@@ -10791,7 +10476,6 @@ Cette action est organisée autour de cinq axes stratégiques afin d’appréhen
 - comprendre de manière approfondie les mécanismes et les effets du réchauffement climatique et de la pollution atmosphérique. Diffuser et exploiter l’ensemble des connaissances portant sur le sujet. Également, mobiliser les citoyens sur ces enjeux et préparer les populations aux risques nouveaux liés au changement climatique et à la pollution atmosphérique ;
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLF – PAP – Budget général / Budget annexe -->
 
 - mobiliser l’ensemble de la société internationale sur les enjeux et les solutions à apporter face au changement climatique et à la pollution atmosphérique ;
 
@@ -10824,7 +10508,6 @@ Afin de lutter contre l’utilisation frauduleuse de ce dispositif par certaines
 Cette ligne budgétaire permet chaque année de financer au niveau national des travaux, études et actions contribuant à la mise en œuvre du plan national de réduction des émissions de polluants atmosphériques (PREPA). Elle permet également de financer des partenariats et des actions de communication en appui à la politique publique en faveur de la qualité de l’air. La ligne finance notamment plusieurs réseaux de surveillance de l’impact de la qualité de l’air sur les écosystèmes (Biosurveillance des retombées atmosphériques métalliques par les mousses – BRAMM, réseau national de suivi à long terme des écosystèmes forestiers – RENOCOFOR) nécessaires au rapportage européen, ainsi que des travaux menés au sein de la Commission économique pour l’Europe des Nations-Unies (UNECE). Plans de protection de l’atmosphère (PPA) : 2,6 M€ en AE et en CP
 
 <!-- p. 349 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 349 -->
 
 Les PPA sont mis en œuvre par les préfets dans les agglomérations de plus de 250 000 habitants ou dans les zones où des dépassements des seuils européens ont été observés ou risquent de l’être. Le financement de cette ligne permettra, en 2027, les actions suivantes :
 
@@ -10849,7 +10532,6 @@ La DGEC finance les études et recherches réalisées par l’Union technique de
 En 2027, les financements portent sur des conventions d’études et de tierce expertise pour anticiper les évolutions technologiques, appuyer le Centre national de réception des véhicules (CNRV) pour la délivrance des réceptions communautaires, contribuer aux programmes européens de tests des performances environnementales et sécuritaires des véhicules légers et lourds, accompagner les évolutions du contrôle technique et élargir le certificat de conformité électronique à des nouvelles catégories de véhicules. Location de centres de contrôle technique des véhicules : 295 k€ en AE et en CP
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLF – PAP – Budget général / Budget annexe -->
 
 La location des centres de contrôles techniques est indispensable pour réaliser les opérations de réceptions de véhicules qui sont réalisées dans des installations privées dans le cadre de conventions. Le nombre de réceptions réalisées chaque année, qui dépend directement des demandes des particuliers et des professionnels, est désormais de l’ordre de 26 000 par an.
 
@@ -10876,7 +10558,6 @@ En 2027, en plus de l’élaboration des inventaires d’émissions de GES et de
 - projections tendancielles d’émissions de polluants atmosphérique (scénario AME), de façon cohérente avec les activités de projections pour évaluer, au-delà des obligations internationales et européennes de rapportage, l’efficacité des politiques publiques climatiques déployées en application des mesures de qualité de l’air, et répondre aux obligations de rapportage de la Commission européenne pour le 15 mars 2027 ;
 
 <!-- p. 351 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 351 -->
 
 - production d’une analyse des facteurs explicatifs des évolutions des émissions de GES dans certains secteurs pour déterminer les leviers ayant le plus contribué à la réduction des émissions et ainsi évaluer l’impact de certains politiques climatiques ;
 
@@ -10900,7 +10581,6 @@ En 2027, en plus de l’élaboration des inventaires d’émissions de GES et de
 Cette action permet d’assurer le financement des dépenses de fonctionnement de la direction générale de l’énergie et du climat (frais de mission et de représentation, formation interne, informatique, contentieux).
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10938,7 +10618,6 @@ Cette action permet d’assurer le financement des dépenses de fonctionnement d
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 353 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 353 -->
 
 <!-- tableau id=p353-t151 pages=353 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -10958,7 +10637,6 @@ Cette action permet d’assurer le financement des dépenses de fonctionnement d
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -10997,7 +10675,6 @@ L’ANDRA est placée sous la tutelle des ministères chargés de l’énergie, 
 Trois enjeux majeurs structurent le contrat d’objectifs et de performance actuel : (i) apporter aux pouvoirs publics les moyens de prendre les décisions relatives aux filières de gestion des déchets, en application du Plan national de gestion des matières et déchets radioactifs (PNGMDR) 2022-2026, (ii) organiser l’ANDRA pour passer d’une maîtrise d’ouvrage de conception à une maîtrise d’ouvrage de réalisation de Cigéo et engager les travaux préalables, et (iii) maintenir un haut niveau de performance de l’Agence en matière de sûreté nucléaire et d’environnement, de santé et de sécurité, de responsabilité sociétale, de dialogue et de concertation, de satisfaction des clients de l’ANDRA, producteurs de déchets, et de maîtrise des coûts. Perspectives 2027
 
 <!-- p. 355 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 355 -->
 
 Concernant le projet Cigéo (stockage en Meuse/Haute-Marne des déchets radioactifs de haute et de moyenne activités à vie longue), l’ANDRA poursuivra en 2027 ses actions de recherche, conception industrielle et travaux préalables à la construction du centre , en tant que maître d’ouvrage. Les dix-huit prochains mois devraient être marqués par les jalons/opérations suivantes :
 
@@ -11020,7 +10697,6 @@ Concernant l’exploitation et la surveillance des centres de stockage, l’ann�
 L’élaboration du 6e PNGMDR (plan national de gestion des matières et déchets radioactifs) pour la période 2027-2031 a fait l’objet d’un débat public. Le PNGMDR structurera les jalons pour la suite selon les différentes catégories de déchets, et notamment les déchets sans filière. Enfin, l’ANDRA poursuivra sa contribution aux projets européens de recherche et développement (R&D), notamment le programme EURAD2 dont elle assure la coordination. Ce programme conjoint (EJP ou European Joint Program), regroupant plus de vingt pays européens et une centaine d’organismes, vise à mutualiser l’effort européen de R&D autour du stockage géologique profond.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p356-t151 pages=356 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11055,7 +10731,6 @@ Pour 2027, la subvention pour charges de service public s’élèvera à 3,2 M�
 Les besoins de financement Cigéo via les tarifs « recherche » et « conception » sont précisés dans le chapitre se rapportant aux « taxes affectées ».
 
 <!-- p. 357 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 357 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11089,7 +10764,6 @@ En vertu de l’article 2 du décret n° 2004-1466 du 23 décembre 2004 relatif 
 L’agence est placée sous la double tutelle du ministre chargé des mines et du ministre chargé du budget. Son conseil d’administration comprend, outre son Président, un représentant du ministre chargé des mines, un représentant du ministre chargé du budget, un représentant du ministre chargé de la sécurité sociale, un représentant du ministre chargé du logement, ainsi qu’un représentant de chacune des cinq fédérations syndicales des anciens mineurs et ardoisiers et quatre personnes désignées en raison de leur compétence en matière économique et sociale. Le directeur de l’énergie ou son représentant dispose d’une fonction de commissaire du Gouvernement.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLF – PAP – Budget général / Budget annexe -->
 
 L’agence assure également, depuis le 1er avril 2012, la gestion de l’action sanitaire et sociale (ASS) du régime spécial de sécurité sociale dans les mines ainsi que la politique de vacances et de loisirs au profit des anciens mineurs de et leurs ayants droit. Le financement des dépenses correspondantes (prestations, masse salariale et fonctionnement) est assuré principalement par un transfert du régime minier de sécurité sociale (32,1 M€ au budget initial 2026). Les dépenses et les recettes afférentes à la gestion de l’ASS ne sont donc pas retracées dans les tableaux ci-après. Les effectifs correspondants (117 ETPT au BI 2026) ne figurent pas non plus dans le tableau des emplois en PLF de l’opérateur.
 
@@ -11120,7 +10794,6 @@ Les dépenses d’intervention 2027 sont évaluées à 182,3 M€, en baisse de 
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 359 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -11144,7 +10817,6 @@ Les dépenses d’intervention 2027 sont évaluées à 182,3 M€, en baisse de 
 # PROGRAMME 345 : Service public de l'énergie
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -11169,7 +10841,6 @@ Les obligations de service public assignées aux entreprises du secteur de l’�
 - soutenir le développement de l’injection de biométhane ;
 
 <!-- p. 363 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 363 -->
 
 - financer la péréquation tarifaire dans les territoires de Saint-Martin et Saint-Barthélemy ;
 
@@ -11196,7 +10867,6 @@ Avec le développement de la production d’électricité renouvelable intermitt
 Les dispositions sociales pour les consommateurs mettent en œuvre des protections associées à la fourniture d’électricité et de gaz à destination des ménages en situation de précarité énergétique. Il s’agit principalement de la contribution des fournisseurs au fonds de solidarité logement, et de l’application des protections associées au chèque énergie.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, pour accélérer la décarbonation de certaines industries et participer au développement de la filière, le Gouvernement a lancé la première tranche en décembre 2024 de son dispositif de soutien à la production d’hydrogène décarboné et a lancé la deuxième tranche de ce dispositif mi-2026. Celui-ci permettra de réduire le différentiel de coût entre celle-ci et la production d’hydrogène fossile.
 
@@ -11225,7 +10895,6 @@ Enfin, pour accélérer la décarbonation de certaines industries et participer 
 ##### INDICATEUR 3.2 : Prix de clearing de l'appel d'offres effacements (AOE) contractualisé pour l'année par le gestionnaire du réseau public de transport public d'électricité (€/MW)
 
 <!-- p. 365 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 365 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -11264,7 +10933,6 @@ Les données pour l’année 2024 sont issues des analyses publiées par RTE dan
 Les cibles pour 2026 à 2029 sont calculées à partir du tendanciel de la production renouvelable et des cibles de production pour chaque filière, inscrites dans la PPE 3 à horizon 2030.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -11313,7 +10981,6 @@ Les cibles pour l’éolien terrestre et le photovoltaïque sont tirées des val
 La « rémunération de référence moyenne des nouveaux contrats de soutien pour le photovoltaïque – AO » est calculée comme la moyenne pondérée par la puissance des tarifs des lauréats des appels d’offres PV sur bâtiment, petit PV sur bâtiment, PV au sol, PV issus de l’appel d’offre technologiquement neutre et PV en ZNI désignés dans l’année considérée. Les chiffres des années 2023 et 2024 ont été recalculés sur la base de cette méthode de calcul dans le Rapport annuel de performance 2025, plus pertinente que la précédente (qui n’était pas pondérée par la puissance) et repris dans le présent document.
 
 <!-- p. 367 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 367 -->
 
 La « rémunération de référence moyenne des nouveaux contrats de soutien pour l’éolien terrestre - AO » est calculée comme la moyenne pondérée par la puissance des tarifs des lauréats de l’appel d’offres éolien terrestre en métropole continentale et des lauréats éolien terrestre de l’appel d’offre neutre technologiquement en métropole continentale désignés dans l’année considérée.
 
@@ -11346,7 +11013,6 @@ Deux parcs flottants de 230 à 280 MW chacun ont été attribués en décembre 2
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -11381,7 +11047,6 @@ L’indicateur se base sur les données relevées par les gestionnaires de rése
 Les prévisions des quantités de biométhane injecté pour les années 2026 à 2029 sont fondées sur la capacité de production des installations en service, les contrats d’obligation d’achat signés ainsi que l’estimation de la probabilité de réalisation des projets. Ces prévisions s’inscrivent dans un contexte d’accélération de la dynamique de nouveaux projets depuis 2023, du fait de la publication de l’arrêté tarifaire du 10 juin 2023. La publication de cet arrêté, offrant un cadre tarifaire plus incitatif que le précédent, faisait suite à la baisse drastique du volume de contrats signés les années précédentes, qui remettait en question la possibilité d’atteindre les objectifs de production de biométhane fixés par la PPE. Ces prévisions tiennent compte par ailleurs du basculement du guichet tarifaire vers une procédure d’appel d’offres simplifié annoncé fin juin 2026 et prévu début 2027 : ce basculement s’accompagnera d’un abaissement du plafond d’éligibilité au tarif, de 25 GWh/an actuellement à moins de 19,5 GWh/an, et d’une réduction à due proportion de la cible annuelle de contractualisation. Par ailleurs, la trajectoire d’incorporation de biométhane relative au nouveau dispositif de certificats de production de biogaz (CPB) a été prise en compte (0,8 TWh en 2026 ; 3,1 TWh en 2027 ; 6,5 TWh en 2028) dans les prévisions de volume total de biométhane injecté à compter de 2026.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 369 -->
 
 #### INDICATEUR
 
@@ -11424,7 +11089,6 @@ Les capacités d’effacement de consommation électrique se divisent en deux gr
 Les capacités d’effacement explicites certifiées ainsi que les capacités d’effacement implicite développées peuvent être consultées sur le site internet de RTE (https ://www.services-rte.com/fr/visualisez-les-donnees-publiees-par-rte/titulaire-des-perimetres-certifi.html)
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLF – PAP – Budget général / Budget annexe -->
 
 Le volume des capacités d’effacement explicite lauréates des appels d’offres effacements (AOE) et de l’Appel d’offres flexibilités décarbonées (AOFD) sont inclus dans le volume des capacités d’effacement explicite certifiées pour développer les capacités d’effacement explicite. L’AOFD porte uniquement sur l’année 2025 et le premier semestre 2026. Les AOE de 2023 et 2024 ont sélectionné des capacités pour des contrats pluriannuels qui s’étendent au maximum jusqu’à la fin de l’année 2032 et la fin de l’année 2033.
 
@@ -11466,12 +11130,10 @@ Le prix de clearing correspond au niveau de rémunération prévisionnel perçu 
 La rémunération perçue dépend aussi de la valorisation de la capacité, puisque le soutien reçu par le lauréat est égal à la différence du prix de clearing et de la valeur du Prix de référence des écarts en capacités (PREC). Une hypothèse d’inflation de clearing de 1 % par an a été prise en compte pour les AOE 2025 à 2029.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 371 -->
 
 En complément, une cible relative au prix de clearing de l’appel d’offres flexibilités décarbonées (AOFD) contractualisé pour l’année 2025 et le premier semestre 2026 par le gestionnaire du réseau public de transport public d’électricité est défini en 2025 et 2026 à 60 000 €/MW. Le plafond a été fixé à 65 000 €/MW par la décision de la Commission européenne (SA.107352) du 21 décembre 2023 concernant l’organisation du nouvel appel d’offre flexibilités décarbonés (AOFD) et évolue à l’inflation à compter de 2025. Le montant de 60 000 €/MW a été fixé en août 2024 dans le cahier des charges de l’AOFD.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -11541,7 +11203,6 @@ En complément, une cible relative au prix de clearing de l’appel d’offres f
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 373 -->
 
 <!-- tableau id=p373-t310 pages=373-374 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -11607,10 +11268,8 @@ En complément, une cible relative au prix de clearing de l’appel d’offres f
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 375 -->
 
 <!-- tableau id=p375-t236 pages=375 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -11629,7 +11288,6 @@ En complément, une cible relative au prix de clearing de l’appel d’offres f
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p376-t152 pages=376 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -11649,7 +11307,6 @@ En complément, une cible relative au prix de clearing de l’appel d’offres f
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 377 -->
 
 <!-- tableau id=p377-t236 pages=377 -->
 - **Titre** : RESSOURCES AFFECTÉES NON PLAFONNÉES
@@ -11662,7 +11319,6 @@ En complément, une cible relative au prix de clearing de l’appel d’offres f
 Depuis le 1er août 2025, le financement de la péréquation tarifaire dans les zones non interconnectées au réseau métropolitain continental est assuré par l’affectation aux opérateurs électriques chargés d’une mission de service public dans ces zones d’une fraction d’accise sur les énergies, perçue sur l’électricité et les combustibles et modulée en fonction des coûts de cette péréquation.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -11691,7 +11347,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 379 -->
 
 ## Justification au premier euro
 
@@ -11735,10 +11390,8 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 381 -->
 
 ### Dépenses pluriannuelles
 
@@ -11765,7 +11418,6 @@ Dans son sixième rapport annuel, le comité évalue le coût total des engageme
 - le photovoltaïque post-moratoire (entre 16 et 31,1 Md€). Le soutien à la production de biométhane représente de son côté entre 19 et 22 Md€ d’engagements à fin 2024, soit environ 13 à 16 % du total.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLF – PAP – Budget général / Budget annexe -->
 
 Enfin, selon le comité, entre 60 et 114 Md€ d’engagements, soit entre 53 % et 68 % du total, restent à payer dans les années à venir selon une chronique qui, eu égard aux dates d’engagements et à la durée des contrats, s’étale jusqu’en 2051 (bien que marginalement après 2044). Les montants déjà payés entre le début des années 2000 et fin 2024 s’élèvent quant à eux à 53 Md€.
 
@@ -11782,7 +11434,6 @@ Au-delà de l’évaluation des engagements signés jusqu’au 31 décembre 2024
 À la suite des modifications apportées au projet de PPE 3 au cours de l’année 2025, la modélisation actualisée des coûts de soutien public à la production d’énergie renouvelable conduit finalement à estimer que le montant cumulé des CSPE au titre de la PPE 3 s’établirait entre 80,3 et 117,3 Md€2024 dans un scénario de prix bas, de 28,4 et 52,5 Md€2024 dans le scénario de prix médian, et entre -34,7 et -26,5 Md€2024 dans le scénario de prix haut. La répartition par filière de production soutenue est la suivante (extrait de la PPE3) :
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -11816,7 +11467,6 @@ Les crédits de paiement correspondant aux autorisations d’engagement antérie
 S’agissant des crédits de paiement associés aux autorisations d’engagement nouvelles prévues en 2027, un montant de 60 M€ doit être versé en 2028 au titre du radar destiné à compenser les contraintes militaires. Par ailleurs, les installations relevant de la deuxième tranche du mécanisme de soutien à l’hydrogène décarboné, dont l’engagement est prévu en 2027, devraient être mises en service au-delà de 2029.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 385 -->
 
 ### Justification par action
 
@@ -11846,7 +11496,6 @@ Le surcoût résultant de l’application de ces contrats correspond à la diff�
 Au 31 décembre 2025, le parc éolien terrestre français atteint une puissance de 24,1 GW. Au cours de l’année 2025, 1,4 GW ont été raccordés. La puissance nouvellement raccordée de l’éolien terrestre est en légère augmentation par rapport à 2024. La différence entre l’augmentation du parc entre fin 2024 et 2025 (+0,6GW) et la puissance raccordée dans l’année (+1,4GW) s’explique par le démantèlement de certains parcs arrivés en fin de vie. La puissance des projets éolien terrestre en file d’attente de raccordement s’élève à 13,6 GW. Ces projets ne sont toutefois pas nécessairement bénéficiaires d’un contrat de soutien et ne seront pas tous menés à leur terme ; le taux de chute pourrait ainsi être important.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLF – PAP – Budget général / Budget annexe -->
 
 La troisième programmation pluriannuelle de l’énergie fixe un objectif de 31 GW en service en 2030 et une fourchette de 35 à 40 GW en 2035 en métropole continentale.
 
@@ -11867,7 +11516,6 @@ En 2027, il est prévu d’attribuer de l’ordre de 10 GW de nouveaux projets, 
 Dans sa délibération du 15 juillet 2026, la CRE évalue les charges prévisionnelles au titre de 2027 à 1 306,7 M€ pour l’éolien en mer. En intégrant l’impact du décalage d’un mois par rapport à l’année civile du paiement des charges aux opérateurs (-13,2 M€), les crédits inscrits sur la sous-action « Éolien en mer » s’élèvent ainsi à 1 293,5 M€ pour 2027.
 
 <!-- p. 387 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 387 -->
 
 #### SOUS-ACTION
 
@@ -11892,7 +11540,6 @@ Selon la délibération de la Commission de régulation de l’énergie du 15 ju
 La puissance de la filière biogaz pour la production d’électricité devrait s’élever à 0,4 GW en 2026, stable par rapport à 2025. L’énergie produite par la filière biogaz stagne également, à 2,2 TWh en 2027.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLF – PAP – Budget général / Budget annexe -->
 
 La CRE évalue les charges prévisionnelles au titre de 2027 à 855,1 M€ pour les bio-énergies. En intégrant par ailleurs, les reliquats au titre des années 2025 et antérieures (+22,3 M€) ainsi que l’impact de du décalage d’un mois par rapport à l’année civile du paiement des charges aux opérateurs (-8,2 M€), les crédits inscrits sur la sous-action « Bio-énergies » s’élèvent à 869,1 M€ pour 2027.
 
@@ -11929,7 +11576,6 @@ Total 1 294 890 941 1 294 890 941 0 0
 Dans sa délibération en date du 15 juillet 2026, la Commission de régulation de l’énergie indique, sur la base des déclarations des fournisseurs de gaz naturel, que 25 fournisseurs ont prévu d’acheter 16,2 TWh de biométhane provenant de 933 installations en 2027, pour un coût d’achat total de 2 051,9 M€. Le coût d’achat unitaire moyen prévisionnel de l’énergie produite est de 126,4 €/MWh, soit une augmentation de +2,3 €/MWh par rapport au coût d’achat unitaire prévu pour 2026 (124,1 €/MWh).
 
 <!-- p. 389 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 389 -->
 
 Sur la base des déclarations des fournisseurs de gaz naturel, la CRE, dans sa délibération du 15 juillet 2026, évalue les charges prévisionnelles au titre de 2027 à 1 373,3 M€ pour le soutien au biométhane injecté dans les réseaux. En intégrant par ailleurs, les reliquats au titre des années 2025 et antérieures (-2,4 M€), l’impact du décalage d’un mois par rapport à l’année civile du paiement des charges aux opérateurs (-36,0 M€) ainsi que les effets de la réforme visant à modifier le soutien en passant d’un soutien par arrêté tarifaire à un soutien via appel d’offres simplifié (-40 M€), les crédits inscrits sur la sous-action « Soutien à l’injection de biométhane » s’élèvent à 1 294,9 M€ pour 2027.
 
@@ -11958,7 +11604,6 @@ Plus précisément, les charges liées à la production d’électricité dans l
 - des surcoûts de production d’électricité à partir des installations appartenant aux opérateurs historiques. Les surcoûts de production supportés par EDF Systèmes énergétiques insulaires (EDF SEI), Électricité de Mayotte (EDM) et Eau et Électricité de Wallis-et-Futuna (EEWF) et donnant lieu à compensation sont calculés comme l’écart entre le coût de production « normal et complet pour le type d’installation de production considérée dans cette zone » et la part production du tarif réglementé de vente. Le coût de production normal et complet est calculé annuellement à partir des coûts constatés dans la comptabilité appropriée des opérateurs ;
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLF – PAP – Budget général / Budget annexe -->
 
 - des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques, qu’ils relèvent de l’obligation d’achat (arrêtés tarifaires et appels d’offre) ou du gré à gré, sous le contrôle de la Commission de régulation de l’énergie. Les surcoûts d’achat sont calculés comme l’écart entre le prix auquel le fournisseur historique achète l’électricité à un producteur tiers et la part « production » du tarif réglementé de vente ;
 
@@ -11991,7 +11636,6 @@ Plus précisément, la sous-action « Soutien à la transition énergétique dan
 - le coût des études prévues par la programmation pluriannuelle de l’énergie : absence de charges en 2027.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 391 -->
 
 En déduisant sur cette sous-action l’impact de la réforme du financement de la péréquation tarifaire, la CRE évalue, dans sa délibération du 15 juillet 2026, les charges prévisionnelles au titre de 2027 à 14,2 M€ pour le soutien à la transition énergétique dans les collectivités de Saint-Martin (9,9 M€) et Saint-Barthélemy (4,3 M€). En intégrant l’impact du décalage d’un mois par rapport à l’année civile du paiement des charges aux opérateurs (-1,2 M€), les crédits inscrits sur la sous-action « Soutien à la transition énergétique dans les ZNI » s’élèvent ainsi à 13,0 M€ pour 2027.
 
@@ -12026,7 +11670,6 @@ La cogénération désigne le processus de production simultanée de chaleur et 
 Cette action assure également la compensation des coûts au titre des autres moyens thermiques, notamment le gaz de mine.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -12059,7 +11702,6 @@ Cette dépense correspond au financement des appels d’offres pluriannuels de 2
 Pour l’année 2027, les charges prévisionnelles pour la mise en œuvre des contrats d’effacement déclarées par Réseau de transport d’électricité (RTE) et retenues par la CRE dans sa délibération du 15 juillet 2026 s’élèvent à 91,6 M€. Elles correspondent à une estimation prévisionnelle du budget de contractualisation concernant l’année 2027 au titre des appels d’offres « Effacement » des années 2023 et 2024. En intégrant l’impact du décalage d’un mois par rapport à l’année civile du paiement des charges aux opérateurs (+3,9 M€), les crédits inscrits sur la sous-action « Soutien aux effacements » s’élèvent ainsi à 95,6 M€ pour 2027.
 
 <!-- p. 393 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 393 -->
 
 #### ACTION (0,4 %)
 
@@ -12092,7 +11734,6 @@ Les charges prévisionnelles au titre de l’année 2027 évaluées par la CRE p
 En application de l’article L. 124-5 du code de l’énergie, les fournisseurs d’électricité et de gaz naturel doivent proposer à leurs clients bénéficiant des tarifs sociaux ou du chèque énergie, et équipés d’un compteur communicant Linky ou Gazpar, un accès à leurs données de consommation, exprimées en euros. Pour l’électricité, cet affichage doit être en temps réel. Les coûts correspondants sont compensés, dans la limite d’un montant unitaire maximal par ménage fixé par arrêté du ministre chargé de l’énergie. Les charges prévisionnelles au titre de l’année 2027 évaluées par la CRE pour l’accès aux données de consommation d’énergie s’élèvent à 3,6 M€. En intégrant par ailleurs, les reliquats au titre des années 2025 et antérieures (+0,1 M€) ainsi que l’impact du décalage d’un mois par rapport à l’année civile du paiement des charges aux opérateurs (-0,3 M€), les crédits inscrits sur la sous-action « Dispositif d’affichage déporté de la consommation d’énergie » s’élèvent à 3,4 M€ pour 2027.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -12123,7 +11764,6 @@ Total 13 537 917 13 537 917 0 0
 Cette action assure le financement de frais divers associés aux missions de service public de l’énergie. Ces frais, détaillés ci-dessous, représentent une dépense totale évaluée à 13,5 M€ en 2027. Au sein de cette action, les deux sous-actions : 15.01 – Frais financiers et gestion des contrats et 15.02 – Frais d’intermédiation représentent respectivement un montant de des charges prévisionnelles positives de 115,6 M€ et 0,6 M€. Du fait, cependant, du montant de charges prévisionnelles négatives de la sous-action 15.03 – Compléments de prix liés à l’accès régulé à l’électricité nucléaire historique (-102,7 M€), les crédits nets inscrits pour l’action 15 sont s’élèvent à 13,5 M€ en 2027.
 
 <!-- p. 395 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 395 -->
 
 #### SOUS-ACTION
 
@@ -12148,7 +11788,6 @@ Les frais supportés par l’entreprise EEX au titre de la mise aux enchères de
 Au global, les crédits inscrits pour cette sous-action s’élèvent ainsi à 610 267 € pour 2027.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLF – PAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -12181,7 +11820,6 @@ Si l’ensemble des dispositifs d’aides ont pris fin au plus tard en 2024 sur 
 En plus du paiement de la dernière mensualité des charges à compenser en 2026 (2,9 M€), l’action intègre, à ce titre, 11/12e des 362 k€ de reliquats antérieurs à 2025, évalués par la CRE dans sa délibération du 15 juillet 2026, au titre de l’amortisseur électricité 2023-2024. Des régularisations pourront également intervenir en 2027 au titre de la gestion des boucliers collectifs gaz et électricité opérés par l’ASP.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 397 -->
 
 #### SOUS-ACTION
 
@@ -12200,7 +11838,6 @@ Le bouclier tarifaire institué par la loi de finances pour 2022 pour les consom
 L’ensemble des mesures exceptionnelles de protection des consommateurs de gaz (bouclier tarifaire individuel et collectif) a pris fin en 2024. La prévision de dépense sur la sous-action 17.02 reste toutefois positive en 2027 à hauteur de 1,0 M€. Cette dépense correspond uniquement au paiement en janvier 2027 de la dernière mensualité des charges à compenser 2026, aucun reliquat pour le gaz au titre des années 2025 et antérieures n’ayant été pris en compte par la CRE dans sa délibération du 15 juillet 2026.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (11,2 %)
 
@@ -12225,7 +11862,6 @@ La stratégie nationale hydrogène révisée en 2025 prévoit que le mécanisme 
 # PROGRAMME 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -12258,7 +11894,6 @@ Le programme poursuit les priorités suivantes :
 - œuvrer en faveur de l’égalité entre les femmes et les hommes.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 401 -->
 
 Par ailleurs, le pôle ministériel est engagé dans une réorganisation profonde de l’organisation de son administration centrale pour gagner en lisibilité et en impact. Cette réorganisation doit notamment permettre de :
 
@@ -12289,7 +11924,6 @@ La réforme comprend trois volets cohérents :
 ##### INDICATEUR 2.1 : Index égalité femmes-hommes
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12302,7 +11936,6 @@ Par ailleurs, dans la continuité de la démarche « services publics écorespon
 En 2026, un plan de transformation écologique ministériel actualisé a été déployé au sein de chaque service et établissement public. Il reprend les mesures de la circulaire susmentionnée en ciblant 16 actions prioritaires telles que l’identification des postes les plus émetteurs de gaz à effet de serre, le remplacement de toutes les chaudières au fioul d’ici à 2029, la poursuite du verdissement de la flotte automobile, la diminution des déplacements, une offre de restauration collective plus durable, une politique achats en faveur de l’économie circulaire, l’allongement de la durée de vie des équipements numériques ou encore des actions en faveur de la sobriété en eau. Ce plan d’actions dessine une trajectoire jusqu’en 2028 dont on peut souligner notamment certaines réussites en 2026 telles que la mise à jour d’un plan de mobilité ministériel augmenté de fiches méthodologiques et de ressources, le lancement d’un appel à projets sur la sobriété en eau qui a permis de financer des projets innovants, le développement et la mise en œuvre d’une stratégie ministérielle achats responsables dans le cadre de la labellisation « Relations fournisseurs et achats responsables » du pôle ministériel. L’atteinte des objectifs de ce plan dépend fortement de la pleine mobilisation des agents comme ambassadeurs du développement durable. En 2024 l’intégralité des cadres supérieurs ont été formés à la transition écologique. Depuis 2025, ces formations sont ouvertes à tous les agents via la plateforme Mentor.
 
 <!-- p. 403 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 403 -->
 
 #### INDICATEUR transversal *
 
@@ -12348,7 +11981,6 @@ Les hausses constatées entre 2026 et 2029 s’expliquent par une augmentation d
 Pour mémoire, la surface de ces locaux était de 146 619 m² en 2024 puis 146 358 m² en 2025. La cible de 129 121 m² fixée pour 2028 prend en compte le décalage de l’opération de densification de la tour Séquoia qui interviendra dorénavant après 2028. Il permet de satisfaire l’objectif d’une réduction de 12,5 % en 5 ans de la surface des locaux de l’administration centrale.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Accompagner la politique d'égalité entre les femmes et les hommes
 
@@ -12395,7 +12027,6 @@ L’index égalité affiche une hausse de 3 points en 2025 (85 points contre 82 
 Les actions entreprises pour améliorer l’accès des femmes aux emplois dirigeants auront un impact très progressif, et plutôt à moyen ou long terme car elles nécessitent l’augmentation du nombre de femmes ingénieurs et notamment ingénieurs des ponts, des eaux et des forêts (IPEF) dans les ministères très techniques. Par conséquent, les cibles 2026 à 2029 sont volontairement prudentes à cause de l’insuffisance actuelle du vivier de femmes pouvant accéder à des emplois dirigeants et de l’extrême sensibilité de l’indicateur 5 (10 plus hautes rémunérations) qui varie d’une année sur l’autre en fonction des mutations.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 405 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -12435,7 +12066,6 @@ Les actions entreprises pour améliorer l’accès des femmes aux emplois dirige
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p406-t136 pages=406 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -12471,7 +12101,6 @@ Les actions entreprises pour améliorer l’accès des femmes aux emplois dirige
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 407 -->
 
 <!-- tableau id=p407-t236 pages=407 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -12501,7 +12130,6 @@ Les actions entreprises pour améliorer l’accès des femmes aux emplois dirige
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p408-t152 pages=408 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -12537,7 +12165,6 @@ Les actions entreprises pour améliorer l’accès des femmes aux emplois dirige
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 409 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -12566,7 +12193,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -12595,7 +12221,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 411 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -12640,7 +12265,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -12689,7 +12313,6 @@ Pour 2027, le plafond d’emplois intègre l’impact des transferts entrants su
 Pour 2027, le plafond d’emplois intègre l’impact des transferts sortants suivants (-7 ETPT) :
 
 <!-- p. 413 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 413 -->
 
 - le transfert de 6 ETPT depuis l’action 22 « personnels transférés aux collectivités territoriales » vers le programme 212 « Soutien de la politique de la défense » du ministère des armées destiné au financement des postes vacants des ouvriers des parcs et ateliers mis à disposition dans le cadre de la création du service des infrastructures de la défense (SID) ;
 
@@ -12722,7 +12345,6 @@ Les sorties et les entrées sont exprimées en ETP (hors action 22 « Personnels
 Les flux figurant dans la colonne « primo recrutements » correspondent aux recrutements par voie de concours externes, de contrats et de mobilités interministérielles ou entre fonctions publiques. Les hypothèses de flux ne tiennent pas compte des changements de catégorie d’emplois (concours interne, liste d’aptitude, examen professionnel, etc.), et excluent également les « recrutements » effectués dans le cadre de mesures de transfert et de périmètre entrants.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLF – PAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -12774,7 +12396,6 @@ Les flux figurant dans la colonne « primo recrutements » correspondent aux rec
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 415 -->
 
 Les éléments présents dans le tableau de répartition par service sont indicatifs. En effet, la répartition entre services régionaux et services départementaux dépend d’une décision qui relève des préfets de région en tant que responsables des budgets opérationnels de programme.
 
@@ -12841,7 +12462,6 @@ Les autres services ou entités comprennent les effectifs :
 - de la Commission nationale de débat public (CNDP) ;
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLF – PAP – Budget général / Budget annexe -->
 
 - de l’Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA) ;
 
@@ -12884,7 +12504,6 @@ Les autres services ou entités comprennent les effectifs :
 Hors dépenses d’action sociale individuelle, la ligne « Prestations sociales et allocations diverses » intègre notamment une prévision de dépenses de 8,9 M€ au titre du versement de l’allocation d’aide au retour à l’emploi pour 1 200 bénéficiaires ainsi qu’une dépense supplémentaire de 0,25 M€ pour la mobilisation du forfait mobilités durables. Sur cette ligne, l’écart important entre la LFI 2026 et le PLF 2027 s’explique par l’imputation budgétaire des dépenses liées à la mise en place de la nouvelle protection sociale complémentaire. Les dépenses correspondantes sont désormais imputées en tant que cotisations sociales, contrairement à l’ancien dispositif qui donnait lieu à une participation forfaitaire mensuelle de l’employeur et était imputée en qualité de prestation sociale. Par ailleurs, en application de l’article 10-III de la loi n° 2009-1291 du 26 octobre 2009 relative au transfert aux départements des parcs de l’équipement et à l’évolution de la situation des ouvriers des parcs et ateliers, les collectivités territoriales remboursent à l’État les charges de personnel des ouvriers des parcs et ateliers (OPA) mis à leur disposition dans le cadre de ce transfert. Ces sommes sont remboursées sous forme de fonds de concours rattachés aux crédits de personnel du programme 217. À compter du 1er janvier 2026, 113 OPA sont mis à disposition des collectivités territoriales. Ils feront l’objet d’un remboursement de leur masse salariale à hauteur de 6,7 M€.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 417 -->
 
 <!-- tableau id=p417-t182 pages=417 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -12928,7 +12547,6 @@ La rubrique « Rebasage de dépenses au profil atypique – hors GIPA » compren
 La rubrique « Autres dépenses de personnel » comprend l’augmentation des dépenses liées aux heures supplémentaires des agents d’exploitation à hauteur de 0,45 M€, la prise en charge des clauses de réexamen des personnels concernés pour 2 M€, une enveloppe de 4,1 M€ pour couvrir l’impasse budgétaire liée au processus de décentralisation du réseau routier national issu de la loi 3DS et une augmentation prévisionnelle de 3 M€ relatives aux cotisations vieillesse des contractuels. Conformément au décret n° 2025-86 du 30 janvier 2025 prévoyant une hausse progressive de la contribution employeur à la Caisse nationale de retraites des agents des collectivités locales (CNRACL) entre 2025 et 2028, des dépenses supplémentaires, estimées à 1 M€, sont prévues pour couvrir le paiement des cotisations des agents détachés des deux autres versants de la fonction publique, ces dépenses étant imputées en hors CAS pensions sur le programme 217.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p418-t214 pages=418 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -12959,7 +12577,6 @@ Pour 2027, aucune mesure catégorielle n’est financée sur le programme 217.
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 419 -->
 
 ### Dépenses pluriannuelles
 
@@ -12997,7 +12614,6 @@ Totaux 298 534 530 112 181 722 75 883 874 193 577 531
 La majeure partie des restes à payer relève des engagements établis sur près de vingt ans au titre des indemnités à verser en cas de résiliation anticipée du bail emphytéotique (BEA) pour la rénovation de l’Arche, signé en septembre 2014, ou du crédit-bail pour l’achat de la Tour Séquoia, signé en juin 2015. L’évaluation des engagements non couverts par des paiements au 31/12/2026 prend ainsi en compte les retraits d’engagements réalisés en 2026 pour actualiser les montants de ces éventuelles indemnités, lesquels dépendent de la durée séparant l’éventuelle résiliation du terme du BEA ou du crédit-bail ou du BEA. Ces retraits d’engagements en 2026 sont ainsi estimés à 4,6 M€ pour le BEA et 16,9 M€ pour le crédit-bail. Le montant des engagements non couverts diminue donc chaque année. L’évaluation des restes à payer à couvrir au 31 décembre 2026 s’élève à 437,2 M€. L’échéancier ci-dessus précise le rythme de mobilisation des CP nécessaires à la couverture de ces engagements.
 
 <!-- p. 421 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 421 -->
 
 ### Justification par action
 
@@ -13042,7 +12658,6 @@ Les 5 210,03 ETPT portés par l’action exercent des activités de nature trans
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLF – PAP – Budget général / Budget annexe -->
 
 Cette sous-action est pilotée par la direction des affaires juridiques (DAJ) du pôle ministériel, qui peut s’adjoindre le concours d’avocats dans des dossiers nécessitant une représentation par avocat, un conseil sur des technicités spécifiques ou pour la réalisation d’expertises.
 
@@ -13097,7 +12712,6 @@ Cette sous-action s’inscrit dans l’objectif d’exemplarité et de fonctionn
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 423 -->
 
 Cette sous-action revêt une double finalité : 1. Élaborer et piloter la politique foncière et immobilière du pôle ministériel :
 
@@ -13145,7 +12759,6 @@ Les loyers marchands et charges inscrits en fonctionnement permettront le paieme
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLF – PAP – Budget général / Budget annexe -->
 
 La sous-action 4 : « Services numériques - Fonctionnement des infrastructures et évolution des systèmes d’informations » porte l’ambition numérique du pôle ministériel, pionnier dans le lancement d’une transformation numérique d’ampleur de métiers fortement marqués par l’innovation, proches des préoccupations du citoyen et au cœur des priorités de l’action publique. Les projets de transformation numérique sont centrés sur les utilisateurs, les usagers comme les parties prenantes (entreprises, associations, citoyens) sur le champ des politiques publiques ministérielles. La priorité est donnée à la dématérialisation et à la simplification des procédures administratives, à la cybersécurité, à la convergence vers des outils interministériels ou au recours à des applications du marché et à la préservation de la souveraineté de l’État.
 
@@ -13164,7 +12777,6 @@ Ce domaine regroupe :
 - la protection de l’information et la sécurisation des systèmes d’informations et des accès au réseau virtuel nomade ;
 
 <!-- p. 425 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 425 -->
 
 - le financement des accès aux réseaux de données privés, internet, aux outils de conférences électroniques et aux intelligences artificielles génératives souveraines ;
 
@@ -13189,7 +12801,6 @@ Il s’agit :
 - de poursuivre la dématérialisation des processus dans le cadre du SI financier en cohérence avec les actions et projets interministériels du SI financier de l’État (la troisième phase concerne les factures et engagements juridiques) et de la direction des achats de l’État, et d’améliorer les capacités de pilotage des opérateurs en mettant au point des procédures et des outils permettant de tirer un meilleur parti des données financières existantes ;
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLF – PAP – Budget général / Budget annexe -->
 
 - de développer des SI stratégiques notamment pour la gestion des connaissances et la gestion des archives, ce projet s’inscrivant dans une dynamique interministérielle d’archivage électronique.
 
@@ -13227,7 +12838,6 @@ La restauration collective revêt un caractère prioritaire dans le cadre de la 
 - l’accompagnement de services confrontés à des situations d’urgence, ce qui peut nécessiter le recours à des psychologues.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 427 -->
 
 Les prestations d’action sociale et comités locaux d’action sociale (CLAS) regroupent différentes prestations ayant trait :
 
@@ -13291,7 +12901,6 @@ La dotation permet le financement des dépenses suivantes :
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits de cette sous-action sont destinés à contribuer au financement d’actions visant à structurer, coordonner et consolider les réseaux associatifs aux niveaux international, national, régional ou local.
 
@@ -13332,7 +12941,6 @@ Au niveau national, les actions financées s’inscrivent dans les objectifs sta
 - associations qui contribuent efficacement et régulièrement à l’information des citoyens et à leur participation à un débat public ouvert et de qualité dans le domaine de la transition écologique et énergétique et dans les domaines de la préservation de la biodiversité, de la gestion des risques, des mobilités durables et de la lutte contre le réchauffement climatique. Au niveau international, il s’agit essentiellement de renforcer l’association de la société civile à l’action européenne du pôle ministériel et d’animer le débat national sur les dossiers européens relevant de leur compétence respective.
 
 <!-- p. 429 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 429 -->
 
 Dans le domaine de l’appui et soutien des intérêts français pour l’action internationale, la dotation finance les contributions obligatoires versées aux organisations internationales entrant dans le champ de compétence du pôle ministériel.
 
@@ -13374,7 +12982,6 @@ Le montant attendu en 2027 de fonds de concours et d’attributions de produits 
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLF – PAP – Budget général / Budget annexe -->
 
 Pour 2027, les personnels œuvrant pour les politiques de transport représentent un total de 8 625,50 ETPT.
 
@@ -13419,7 +13026,6 @@ Pour 2027, les personnels œuvrant pour les politiques du programme « Affaires 
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 431 -->
 
 Pour 2027, les personnels œuvrant pour la politique de l’eau et de la biodiversité représentent un total de 3 200,46 ETPT.
 
@@ -13458,7 +13064,6 @@ Pour 2027, les personnels œuvrant pour les politiques du programme Urbanisme, t
 Pour 2027, les personnels œuvrant pour la politique de la prévention des risques représentent un total de 3 394,34 ETPT.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p432-t167 pages=432 -->
 - **Titre** : ACTION 18 – Personnels relevant de programmes d'autres ministères
@@ -13488,7 +13093,6 @@ Cette action permet d’identifier les personnels affectés dans les services tr
 L’« effet décentralisation » sur le plafond autorisé d’emplois (PAE), c’est-à-dire les ETPT retirés du PAE ministériel au titre des droits d’option exprimés en 2026, des départs définitifs en cours d’année 2026, etc. n’est pas pris en compte à ce stade. Un amendement gouvernemental permettra d’ajuster le plafond d’emplois de l’action 22 lors du débat budgétaire afin de tenir compte des différents mouvements liés aux services transférés, à l’exercice du droit d’option et aux ajustements en fonction de la réalité constatée dans les transferts.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 433 -->
 
 #### ACTION (2,4 %)
 
@@ -13532,7 +13136,6 @@ Elle organise des débats publics et des concertations préalables et veille à 
 La CNDP mène une activité de conseil auprès des maîtres d’ouvrage et des autorités publiques sur toute question relative à la participation du public tout au long de l’élaboration d’un plan, programme ou projet. Elle peut émettre tous avis et recommandations à caractère général ou méthodologique de nature à favoriser et développer la participation du public.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLF – PAP – Budget général / Budget annexe -->
 
 La CNDP, par mesure d’optimisation de ses coûts de fonctionnement, est adossée aux services support du ministère en charge de l’écologie.
 
@@ -13571,7 +13174,6 @@ Au sein des crédits de la CNDP doivent être distingués :
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 435 -->
 
 L’Autorité de contrôle des nuisances aéroportuaires (ACNUSA) a été créée par la loi n° 99-588 du 12 juillet 1999 modifiée par la loi n° 2010-788 du 12 juillet 2010 portant engagement national pour l’environnement. Elle a des missions normatives et consultatives. Elle est aussi dotée d’un pouvoir de sanction à l’encontre des personnes morales et/ou physiques ne respectant pas les règles de protection environnementale sur et autour des aéroports. Les poursuites sont engagées par les agents de l’État assermentés à cet effet (police de l’environnement). L’ACNUSA comprend un collège de 10 membres. Leur mandat est de six ans, non révocable, non renouvelable. Son président est ordonnateur des dépenses.
 
@@ -13596,7 +13198,6 @@ Ce poste permet à l’ACNUSA de remplir le rôle qui lui a été confié par la
 Les notes, études et analyses sont des expertises qui constituent un investissement permettant de faire avancer les connaissances et rendre les conseils, avis et recommandations au Parlement et au Gouvernement de plus en plus précis.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,8 %)
 
@@ -13633,7 +13234,6 @@ Les crédits de la CRE sont destinés à couvrir ses dépenses dans les 4 domain
 Les activités de la CRE se sont particulièrement développées depuis sa création et s’intensifient depuis quelques années au vu du contexte économique et environnemental. Les dépenses directement liées à son activité représenteront en 2026, 20 % des crédits du budget de fonctionnement. Ces crédits de fonctionnement permettent notamment de réaliser les études et les enquêtes liées à la surveillance des marchés de l’électricité et du gaz ainsi que les études communes réalisées avec les autres régulateurs européens. Une partie de ces audits est remboursée, en application de la loi n° 2015-992 du 17 août 2015 - art. 169 modifiant l’article L. 134-18 du code de l’énergie, par les entreprises régulées (objectif poursuivi au moins : 1 M€ en AE et en CP).
 
 <!-- p. 437 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 437 -->
 
 Les dépenses liées à l’activité concernent aussi les activités européennes de la CRE qui joue un rôle central dans les instances européennes pour la définition des règles du marché européen de l’énergie (250 k€ en AE et CP). Sont notamment prévus 130 k€ au titre des contributions à divers organismes européens de régulation de l’énergie (crédits d’intervention).
 
@@ -13668,7 +13268,6 @@ Outre les crédits inscrits au budget général de l’État, la CRE perçoit :
 - des frais de missions d’expertise et de coopération technique estimée à 150 k€. La CRE développe depuis 2017 son activité de coopération technique. Elle y consacre environ 200 jours/hommes par an, soit environ 1 % de ses ressources en expertise. La CRE contribue ainsi à la diffusion de l’expertise technique française. Toutes les missions de coopération donnent lieu à une indemnisation de l’expertise de ses agents mis à disposition comme des frais de gestion engagés (de 580 à 790 € par jour).
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (1,7 %)
 
@@ -13688,7 +13287,6 @@ Outre les crédits inscrits au budget général de l’État, la CRE perçoit :
 Pour 2027, les personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique représentent un total de 576,52 ETPT.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 439 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -13725,7 +13323,6 @@ Les crédits de paiement versés au titre des subventions pour charges d’inves
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p440-t151 pages=440 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -13746,7 +13343,6 @@ Les crédits de paiement versés au titre des subventions pour charges d’inves
 Les opérateurs rattachés au programme 217 se voient attribuer un schéma d’emplois nul pour 2027, après un schéma d’emplois de -4 ETPT annuellement de 2023 à 2025. Ainsi, les plafonds d’emplois inscrits au PLF 2027 s’élèvent respectivement à 307 ETPT pour l’ENPC et 181 ETPT pour l’ENTPE, soit un total de 488 ETPT. Les emplois hors plafond sont financés par des ressources propres et leur évolution est directement corrélée aux résultats de chaque établissement en matière de développement de leurs financements propres.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 441 -->
 
 ## Opérateurs
 
@@ -13767,7 +13363,6 @@ Dans le champ des formations, au-delà du diplôme d’ingénieur, elle dispense
 En tant qu’école formant aux enjeux de la transition écologique, l’ENPC a coordonné avec AgroParisTech et l’Institut national des études territoriales (INET) la conception et la réalisation du module sur la transition écologique du tronc commun de formation destiné aux futurs hauts fonctionnaires. Elle a plus récemment conçu et réalisé deux modules sur Mentor, la plateforme de formation en ligne pour les agents de la fonction publique d’État : le module « Mobiliser les travaux du GIEC dans sa pratique professionnelle », disponible depuis fin octobre 2023, et le module « Mon métier d’agent public face à l’urgence écologique », disponible depuis mai 2026 et qui s’inscrit dans le cadre du plan de transformation écologique de l’État lequel rend obligatoire la formation à la transition écologique de tous les agents d’ici fin 2027.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 PLF – PAP – Budget général / Budget annexe -->
 
 L’ENPC, poursuit également son développement international. Elle est partenaire de 73 universités réparties dans 34 pays sur 4 continents. 43 accords de double diplôme dans le cadre de la formation d’ingénieur ont été conclus avec les universités de 25 pays. La poursuite d’un double-diplôme permet aux étudiants sélectionnés d’effectuer une partie de leur cursus dans l’université partenaire, et de bénéficier ainsi d’une formation biculturelle sanctionnée par la délivrance simultanée de deux diplômes reconnus à la fois dans leur pays d’origine et dans leur pays d’accueil. L’accueil d’étudiants étrangers contribue au rayonnement de l’ingénierie française et à la reconnaissance, à l’international, de son excellence. Au niveau européen, l’École est membre fondateur de l’université européenne EELISA (European Engineering Learning Innovation and Sciences Alliance) qui réunit 10 établissements d’enseignement supérieur dans 7 pays européens. Elle a également conclu 32 accords bilatéraux Erasmus+ dans 17 pays européens.
 
@@ -13804,7 +13399,6 @@ Les perspectives 2027 de l’ENPC sont les suivantes :
 - Mettre en œuvre le schéma pluriannuel de stratégie immobilière (SPSI) 2026-2030 approuvé lors de la séance du conseil d’administration du 12 mars 2026.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 443 -->
 
 <!-- tableau id=p443-t151 pages=443 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13836,7 +13430,6 @@ En PLF 2027, le montant prévisionnel de la SCSP est de 31,93 M€. À noter que
 L’ENPC devrait par ailleurs percevoir 0,34 M€ du programme 150 en 2027 pour le financement de contrats doctoraux.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -13878,7 +13471,6 @@ L’École nationale des travaux publics de l’État (ENTPE) a pour missions l�
 - des transports et des mobilités. L’école assure la formation initiale et continue d’ingénieurs, de cadres et de docteurs possédant des compétences scientifiques, techniques et générales les rendant aptes à exercer des fonctions de direction, d’encadrement, d’expertise, d’étude, d’administration, de recherche ou d’enseignement. Elle mène conjointement ses missions de formation et de recherche en privilégiant une approche interdisciplinaire. Elle contribue à la formation initiale et continue tout au long de la vie et à la formation à la recherche et par la recherche, y compris par la voie de l’alternance. Elle contribue en particulier à la formation initiale et continue des cadres du ministère chargé du développement durable et peut participer à la formation initiale et continue des fonctionnaires territoriaux. Dans les domaines relevant de sa compétence, elle conduit des actions de coopération au plan européen et international ainsi qu’avec les entreprises, les collectivités territoriales et d’autres acteurs socio-économiques.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 445 -->
 
 L’école délivre actuellement un diplôme d’ingénieurs (Ingénieur TPE), un diplôme de bachelor valant grade de licence en science et ingénierie intitulé « Transition Écologique et Territoire », le doctorat dans 3 écoles doctorales du site de Lyon Saint-Étienne, des diplômes de master sur 8 mentions différentes, des diplômes qui lui sont propres (Mastères Spécialisés, Master of Science).
 
@@ -13921,7 +13513,6 @@ L’ENTPE a obtenu de nombreux financements dans le cadre des différents appels
 Par ailleurs, l’ENTPE a obtenu de nombreux financements dans le cadre des différents appels à projets (CPER, fonds vert et programme 348). Dans le cadre du SPSI 2024-2028 validé en conseil d’administration du 24 juin 2025, l’ENTPE poursuit la réhabilitation de ses bâtiments datant de 1975 et adapte le campus aux nouveaux usages. Les co-financements obtenus dans le cadre du Contrat de Plan État Région 2021-2027 permettent une première phase ambitieuse avec une enveloppe de 10 M€ mais dont le coût total passera à 12,3 M€, et qui se répartit de la façon suivante :
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLF – PAP – Budget général / Budget annexe -->
 
 - Ministère chargé de l’écologie : 2,8 M€ ;
 
@@ -13954,7 +13545,6 @@ La création d’une zone d’infiltration des eaux pluviales provenant de la to
 Le montant de subvention pour charges de service public (SCSP), au titre du PLF 2027, s’élève à 24,83 M€, en augmentation de 0,15 M€ par rapport à la LFI 2026. Ce niveau de SCSP permettra notamment à l’école de mener à bien ses missions de recherche et d’enseignement et d’honorer ses dépenses de personnel qui représentent un peu plus des 2/3 du total de ses dépenses. À noter également que pour évoluer vers une plus grande autonomie vis-à-vis de sa SCSP, l’école met en œuvre une stratégie de développement de ses ressources propres.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 447 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -13980,7 +13570,6 @@ Les emplois hors plafond s’élèveront à 50 ETPT. Financés par des ressource
 # PROGRAMME 380 : Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -14001,7 +13590,6 @@ En outre, le Gouvernement a souhaité renforcer l’articulation du Fonds vert a
 En 2027, le soutien en faveur de l’adaptation au changement climatique sera à nouveau renforcé dans le Fonds vert, avec une enveloppe dédiée à hauteur de 500 M€ en AE et le renforcement de la prise en compte des enjeux d’adaptation dans l’ensemble des mesures. La rénovation énergétique et l’adaptation des bâtiments publics locaux, incluant le confort d’été, continuera d’être encouragée en donnant la priorité aux établissements scolaires et avec une contribution au financement de l’adaptation des bâtiments de l’État. L’adaptation de la forêt sera particulièrement soutenue. Enfin, et pour plus d’efficacité, le soutien du Fonds vert sera recentré sur ses priorités et en faveur des collectivités présentant des vulnérabilités au changement climatique et dont les moyens financiers sont les plus réduits.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 451 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -14018,7 +13606,6 @@ En 2027, le soutien en faveur de l’adaptation au changement climatique sera à
 ##### INDICATEUR 3.1 : Surface de friches recyclées par million d'euros dépensé
 
 <!-- p. 452 -->
-<!-- entete-page: 452 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14051,7 +13638,6 @@ Un ratio de 4 signifie qu’un euro de subvention permet de financer un projet d
 La prépondérance de la mesure « recyclage foncier » dont les montants moyens de projets sont particulièrement élevés, exerçait une forte incidence sur le taux de financement moyen, tirant mécaniquement ce dernier vers le bas. Afin de neutraliser cet effet de structure et de disposer d’un indicateur plus représentatif de l’effet de levier réel du programme, il a été décidé, en 2026, d’introduire pour le PAP 2027 un effet de levier calculé hors friches. La nature même de la subvention accordée aux opérations de recyclage foncier diffère des autres mesures du Fonds vert : il ne s’agit pas d’une subvention d’entraînement destinée à mobiliser des cofinancements supplémentaires, mais d’une « subvention d’équilibre » venant combler le déficit structurel d’opérations de dépollution, démolition, et viabilisation particulièrement onéreuse. Cette cible a pour but d’accélérer la transition écologique des territoires, en contribuant principalement aux financements complémentaires et nécessaires dans la mise en œuvre des projets des collectivités. L’objectif global de 25 % du coût total de mise en œuvre des projets, encourage la mobilisation de co-financements, et ce dans un contexte de mise en cohérence avec les dotations dédiées à l’investissement des collectivités.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 453 -->
 
 #### OBJECTIF 2 – Rénovation énergétique
 
@@ -14080,7 +13666,6 @@ Méthodologie : Une étude thermique est exigée comme pièce justificative pour
 La cible retenue en 2027 est la même qu’en 2026 soit une réduction moyenne de 45 % de la consommation d’énergie finale sur l’ensemble des projets soutenus. Le seuil d’éligibilité des dossiers demeurera fixé à 40 % d’économies d’énergie pour les bâtiments tertiaires en métropole.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Qualité du cadre de vie
 
@@ -14109,7 +13694,6 @@ L’atteinte de la cible traduit l’efficience de la dépense en matière de re
 Une hausse du ratio traduit une augmentation de la superficie recyclée pour le même montant et un meilleur rendement des dépenses. Le maintien ou la baisse du ratio traduira des opérations de recyclage plus complexes, nécessitant un investissement financier plus élevé à superficie équivalente. Cette évolution est probable : d’une part, les terrains les plus contraints prennent plus de temps à être traités alors que dans les premières années du Fonds vert, les interventions ont porté en priorité sur les friches immédiatement mobilisables et, d’autre part, les projets présentent des surfaces plus petites car portant majoritairement sur des projets immobiliers et moins sur des opérations d’aménagement. Néanmoins, cette évolution pourrait impliquer de meilleurs bénéfices en matière de lutte contre les pollutions, de restauration des sols (renaturation par exemple) et de qualité de vie pour les habitants. Par ailleurs, plusieurs facteurs de crises, principalement l’augmentation des coûts de l’énergie impactant le coût des transports et des matériaux, ainsi que les difficultés du secteur du logement pourront également expliquer cette légère contraction de l’effet de levier du Fonds vert s’agissant du recyclage foncier. La cible de 3,5 hectares par million d’euros investis est cohérente avec l’objectif cible fixé en 2026 qui a été atteint et intègre les conséquences de la crise énergétique.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 455 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -14146,7 +13730,6 @@ Une hausse du ratio traduit une augmentation de la superficie recyclée pour le 
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p456-t236 pages=456 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -14171,7 +13754,6 @@ Une hausse du ratio traduit une augmentation de la superficie recyclée pour le 
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 457 -->
 
 <!-- tableau id=p457-t152 pages=457 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -14197,7 +13779,6 @@ Une hausse du ratio traduit une augmentation de la superficie recyclée pour le 
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -14227,7 +13808,6 @@ Une hausse du ratio traduit une augmentation de la superficie recyclée pour le 
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 459 -->
 
 ### Dépenses pluriannuelles
 
@@ -14259,7 +13839,6 @@ Une hausse du ratio traduit une augmentation de la superficie recyclée pour le 
 Conformément aux exécutions passées du programme, l’estimation des CP au-delà de 2029 intègre la prise en compte d’un taux de chute évalué à 3 %.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -14296,7 +13875,6 @@ En 2025, 1 233 dossiers ont été acceptés sur la mesure rénovation énergéti
 -85 % des projets de rénovation en métropole soutenus incluent au moins une opération d’isolation de l’enveloppe du ou des bâtiments (murs, planchers ou toiture) ; -72 % des projets incluent un changement de système de chauffage et plus de la moitié de ces projets permettent une sortie des énergies fossiles (216 projets avec remplacement d’une chaudière au fioul et 248 570 projets avec remplacement d’une chaudière au gaz). -48 dossiers ont été acceptés au titre de la nouvelle sous-mesure visant l’amélioration du confort d’été.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 461 -->
 
 Compte tenu des besoins d’investissement pour la rénovation des bâtiments qui demeurent importants pour répondre aux objectifs fixés aux organismes publics par la directive européenne sur l’efficacité énergétique (DEE) du 13 septembre 2023, le Fonds vert continuera de soutenir fortement les collectivités territoriales pour la mise en œuvre de leurs projets de rénovation énergétique. Dans la continuité des orientations mises en œuvre depuis 2024, l’intégration de la dimension adaptation au changement climatique dans les projets se poursuivra en 2027 et les critères d’éligibilité et de priorisation des dossiers seront adaptés si nécessaire afin d’orienter les soutiens du Fonds vert vers les projets répondant aux objectifs de la directive européenne sur l’efficacité énergétique (DEE) du 13 septembre 2023. Le soutien à la rénovation énergétique des bâtiments publics locaux sera consacré en priorité aux écoles. Par ailleurs, en 2027, cette mesure sera complétée par une contribution au financement des projets de rénovation énergétique et d’adaptation des bâtiments publics de l’État. Ceci permettra d’apporter un soutien complémentaire aux actions engagées via les deux programmes dédiés à l’entretien (P723) et à la performance (P348) des bâtiments de l’État.
 
@@ -14313,7 +13891,6 @@ L’effet recherché via la mesure d’aide aux maires bâtisseurs était de rel
 Compte tenu de la contrainte budgétaire 2026, cette mesure n’a pas été renouvelée. En 2027, seuls des crédits de paiement seront mobilisés, associés aux opérations de logements retenues en 2025.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (50,8 %)
 
@@ -14344,7 +13921,6 @@ Le Fonds vert permet d’accélérer la réduction de la vulnérabilité des ter
 L’augmentation de la température est plus rapide dans les zones de montagne, induisant une évolution défavorable des risques naturels. Dans ce contexte, le Fonds vert apporte un soutien financier pour permettre aux collectivités de montagne d’assurer les actions de prévention des risques en montagne, en particulier des risques d’origines glaciaire et périglaciaire, amplifiés par le changement climatique. Les territoires de montagne sont également concernés par les avalanches, les crues torrentielles et les mouvements de terrain qui peuvent être renforcés par le changement climatique.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 463 -->
 
 Le soutien financier concerne des opérations d’amélioration de la connaissance et de la compréhension des phénomènes en jeu, du suivi de l’évolution d’un aléa naturel sur un site de montagne ou de la mise en place de nouvelles mesures de prévention ou de protection, particulièrement des habitations.
 
@@ -14365,7 +13941,6 @@ Les actions éligibles à cette mesure permettent aux collectivités, aux servic
 Le changement climatique et l’élévation du niveau de la mer ont pour conséquence d’accentuer le recul du trait de côte en France hexagonale, en Corse et dans les territoires ultramarins. Face à ce défi, le Fonds vert accompagne les collectivités pour concevoir et mettre en œuvre une trajectoire d’adaptation de la bande côtière, dans le cadre de la Stratégie nationale de gestion intégrée du trait de côte adoptée par décret n° 2026-803 du 20 août 2026 (SNGITC).
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLF – PAP – Budget général / Budget annexe -->
 
 Le Fonds vert finance les actions des collectivités inscrites au décret n° 2022-750 listant les communes dont l’action en matière d’urbanisme et la politique d’aménagement doivent être adaptées au recul du trait de côte.
 
@@ -14390,7 +13965,6 @@ En 2026, la nécessité de végétaliser/renaturer les villes, pour que les espa
 La mesure « Agir pour la biodiversité » est une mesure implémentée en 2026. Elle contribue à la mise en œuvre de la Stratégie Nationale Biodiversité, et permet de financer des projets en anticipation du futur Plan National de Restauration de la Nature.
 
 <!-- p. 465 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 465 -->
 
 Cette mesure comprend deux volets : un axe lié à la connaissance, finançant la mise en œuvre d’Atlas de la Biodiversité Communale (ABC), un autre lié au financement d’actions concrètes de restauration des écosystèmes dégradés.
 
@@ -14423,7 +13997,6 @@ Les dépenses de système d’information sont destinées à financer :
 Des actions de communication sont prévues en 2027 pour faciliter l’accès aux informations utiles aux porteurs de projet du Fonds vert et valoriser les projets réalisés et leur impact écologique.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (13,7 %)
 
@@ -14454,7 +14027,6 @@ Pour 2027, compte tenu notamment de la contrainte budgétaire et de l’impact d
 Le Fonds vert poursuit le soutien au recyclage des friches existant depuis le plan de relance. Il participe à répondre aux objectifs de maîtrise de l’étalement urbain, de revitalisation urbaine et, par conséquent, de limitation de la consommation des espaces naturels, agricoles et forestiers (trajectoire du « zéro artificialisation nette » - ZAN - notamment) et de sobriété foncière.
 
 <!-- p. 467 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 467 -->
 
 Cette mesure s’adresse aux porteurs de projets publics ou privés développant des opérations d’aménagement (ou immobilières) portant sur le recyclage de friches dont les bilans économiques restent déficitaires après prise en compte de toutes les autres subventions publiques et mobilisation des autres leviers d’équilibre. Les crédits financent notamment des études pré-opérationnelles, des acquisitions foncières, des travaux de démolition ou de dépollution, relatifs à l’action de recyclage d’une friche, de sorte à combler tout ou partie du déficit constaté.
 
@@ -14479,7 +14051,6 @@ La mesure permet de soutenir des projets d’investissements industriels structu
 Une liste de chaîne de valeur à cibler en priorité a été établie (notamment, dans une logique de bonne articulation avec d’autres dispositifs de soutien tels que France 2030, Fonds Chaleur, etc.) et comprend notamment :
 
 <!-- p. 468 -->
-<!-- entete-page: 468 PLF – PAP – Budget général / Budget annexe -->
 
 - Bioéconomie pour le développement de produits biosourcés (chanvre, lin, laine, bois, paille, bioéconomie marine, chimie, etc.) ;
 
@@ -14510,7 +14081,6 @@ Pour 2027, compte tenu notamment de la contrainte budgétaire et de l’impact d
 ##### Soutien à la transition et à la planification écologique des activités et des espaces maritimes et littoraux
 
 <!-- p. 469 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 469 -->
 
 Depuis la création de la mesure « soutien à la transition et à la planification écologique des activités et des espaces maritimes et littoraux », le Fonds Vert accompagne les investissements en faveur de la transition écologique et de l’adaptation au changement climatique des activités et des espaces maritimes et littoraux.
 
@@ -14547,7 +14117,6 @@ Pour 2027, compte tenu notamment de la contrainte budgétaire et de l’impact d
 # PROGRAMME 235 : Sûreté nucléaire et radioprotection
 
 <!-- p. 472 -->
-<!-- entete-page: 472 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -14572,7 +14141,6 @@ Le programme 235 soutient la mise en œuvre des politiques correspondant aux mis
 - contribuer, par ses travaux d’analyse, de mesurage et de dosage ainsi que par ses activités d’expertise, de recherche et de formation, au maintien d’un haut niveau de compétences en matière de sûreté nucléaire et de radioprotection et concourir à l’amélioration constante des connaissances scientifiques et techniques dans ces domaines ;
 
 <!-- p. 473 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 473 -->
 
 - assurer une veille permanente en matière de radioprotection sur le territoire national et contribuer à la surveillance radiologique de l’environnement et des personnes exposées aux rayonnements ionisants ainsi qu’au recueil et à l’analyse de données dosimétriques concernant la population générale, les travailleurs et les patients, y compris en cas d’accident nucléaire ;
 
@@ -14593,7 +14161,6 @@ La présentation d’emploi de ces crédits est réalisée, dans le cadre de la 
 - L’appui aux pouvoirs publics
 
 <!-- p. 474 -->
-<!-- entete-page: 474 PLF – PAP – Budget général / Budget annexe -->
 
 L’ASNR apporte son appui technique aux services de l’État qui, dans leurs domaines d’intervention respectifs (environnement, santé, travail, alimentation…) ont à prendre en compte des risques liés aux rayonnements ionisants. Cet appui technique repose sur l’expertise des services de l’ASNR et sur l’ensemble des moyens techniques dont elle dispose (capacités métrologiques, bases de données, outils de simulation...). Cet appui technique concerne également le domaine de la sûreté et de la radioprotection des activités et installations intéressant la défense. Pour l’ensemble de ces actions, des conventions cadre bilatérales seront élaborées.
 
@@ -14608,7 +14175,6 @@ L’ASNR apporte son appui technique aux services de l’État qui, dans leurs d
 ##### INDICATEUR 2.1 : Production scientifique de l’Autorité de sûreté nucléaire et de radioprotection (ASNR)
 
 <!-- p. 475 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 475 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14633,7 +14199,6 @@ Les demandes d’autorisations, d’enregistrement, d’agrément ou d’habilit
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 PLF – PAP – Budget général / Budget annexe -->
 
 Précisions méthodologiques
 
@@ -14683,7 +14248,6 @@ Dans les prochaines années, l’ASNR aura à se positionner sur des dossiers à
 - de Cadarache et de Saclay Dans le domaine du nucléaire de proximité, plusieurs arrêtés et décisions de l’ASN appelés par les décrets de transposition de la directive n° 2013/59/Euratom du Conseil du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l’exposition aux rayonnements ionisants, fixent le cadre de son action. L’ASNR va poursuivre ses travaux sur l’adaptation du régime de l’autorisation, tout en considérant les évolutions nécessaires à introduire dans les régimes de la déclaration et de l’enregistrement pour prendre en considération le retour d’expérience acquis. Enfin, afin de faciliter ses échanges avec les assujettis, l’ASNR doit engager la refonte de sa plateforme de téléservices, pour en améliorer sa sécurité, sa fiabilité et son ergonomie.
 
 <!-- p. 477 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 477 -->
 
 #### OBJECTIF 2 – Développer l’excellence de la recherche au niveau européen et international dans le domaine de la sûreté nucléaire et de la radioprotection
 
@@ -14731,7 +14295,6 @@ Source des données :
 - pour le nombre de chercheurs : ASNR
 
 <!-- p. 478 -->
-<!-- entete-page: 478 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -14766,7 +14329,6 @@ Numérateur : Montant total des contrats de recherche européens détenus par l�
 Dénominateur : Montant total des crédits du programme dédiés à la recherche
 
 <!-- p. 479 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 479 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -14803,7 +14365,6 @@ Dénominateur : Montant total des crédits du programme dédiés à la recherche
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p480-t236 pages=480 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -14833,7 +14394,6 @@ Dénominateur : Montant total des crédits du programme dédiés à la recherche
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 481 -->
 
 <!-- tableau id=p481-t152 pages=481 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -14869,7 +14429,6 @@ Dénominateur : Montant total des crédits du programme dédiés à la recherche
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -14905,7 +14464,6 @@ En 2025, la création du programme 235 « Sûreté nucléaire et radioprotection
 Ce montant correspond au transfert au CEA de la part des charges de fonctionnement annuelles de l’installation CABRI financées par l’ASNR jusqu’au transfert de l’installation.
 
 <!-- p. 483 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 483 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -14954,7 +14512,6 @@ Par ailleurs, le schéma d’emplois de l’ASNR est nul en 2027 (voir ci-après
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 PLF – PAP – Budget général / Budget annexe -->
 
 Le tableau est présenté sur le périmètre complet de l’ASNR comprenant les fonctionnaires et contractuels de droit public, les salariés de droit privé et les contrats à durée déterminée (notamment doctorants et post-doctorants dans le cadre des activités de formation par la recherche). Les prévisions au 31/12/2027 correspondent à la stabilité du schéma d’emploi pour 2027. Le renouvellement annuel des CDD doctorants et post-doctorants représente environ 55 mouvements (sorties et entrées, ces dernières étant considérées comme des primo-recrutements). Concernant les effectifs permanents, les départs en retraite mais également les mobilités des agents publics et les départs de salariés représentent chaque année de 110 à 130 mouvements entrées/sorties.
 
@@ -14992,7 +14549,6 @@ La ventilation par service est présentée suivant une approche fonctionnelle (c
 - Les ETPT localisés à l’étranger sont un agent mis à disposition à l’Agence internationale de l’énergie atomique (AIEA), l’autre agent est le représentant permanent de l’ASNR auprès de la maison Irène et Joliot Curie à Bruxelles.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 485 -->
 
 <!-- tableau id=p485-t177 pages=485 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -15024,7 +14580,6 @@ Les effectifs affectés à la gestion des ressources humaines représentent 2,3 
 Ils sont en légère hausse par rapport à l’année précédente (2,2 %). En effet la présence au sein de l’ASNR de personnels de statuts différents dont les règlementaires légaux et conventionnels sont très différents engendre de façon pérenne une complexité en matière RH, ce qui requiert des moyens renforcés pour leur gestion.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p486-t151 pages=486 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -15084,7 +14639,6 @@ Depuis l’intégration des dépenses de personnel dans Chorus, la répartition 
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 487 -->
 
 Les montants inscrits dans la ligne « autres » de la rubrique « débasage de dépenses au profil atypique » portent principalement sur le montant destiné aux ruptures conventionnelles (-1,1 M€), suite à la constatation de moindres départs dans le contexte de la fusion qu’anticipé, et l’intéressement (-1,7 M€).
 
@@ -15107,7 +14661,6 @@ Les coûts moyens indiqués dans le tableau ci-dessus correspondent aux coûts c
 Il n’est pas prévu de mesure catégorielle nouvelle pour l’ASNR en 2027.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p488-t151 pages=488 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -15130,7 +14683,6 @@ Les données du tableau ci-dessus concernent l’ASNR :
 - Les données logements concernent le périmètre de droit public. Les prestations équivalentes pour les salariés de droit privé sont prises en charge par le CSA, qui est financé sur enveloppe T2.
 
 <!-- p. 489 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 489 -->
 
 ### Dépenses pluriannuelles
 
@@ -15174,14 +14726,12 @@ Le reste à payer prévisionnel au 31 décembre 2026 est estimé à 147,5 M€. 
 - 13,8 M€ au titre des coûts de site, notamment les frais d’hébergement des sites de Fontenay aux Roses et de Cadarache, les frais de gardiennage et de la maintenance multitechnique ;
 
 <!-- p. 490 -->
-<!-- entete-page: 490 PLF – PAP – Budget général / Budget annexe -->
 
 - 7,4 M€ correspondant à la reprise, dans Chorus, de l’emprunt bancaire contracté pour l’acquisition du bâtiment 33 à Fontenay aux Roses, dont les échéances s’étendent jusqu’au 2035.
 
 - 7.3 M€ relatifs aux contrats d’infogérance et de tierce maintenance applicative des systèmes d’information.
 
 <!-- p. 491 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 491 -->
 
 ### Justification par action
 
@@ -15213,7 +14763,6 @@ Ces crédits sont en hausse de +2,0 M€ par rapport à la LFI 2026 en raison de
 Ils sont destinés au financement des dépenses liées au plafond d’emplois (2 025 ETPT) et celles hors plafond d’emplois (50 alternants, stagiaires).
 
 <!-- p. 492 -->
-<!-- entete-page: 492 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (31,0 %)
 
@@ -15251,7 +14800,6 @@ Les crédits dédiés à ces différentes missions représentent 116,8 M€ en A
 - Expertiser : L’ASNR expertise, en appui à ses missions de contrôle et d’autorisation, la sûreté des installations nucléaires civiles à chaque étape de leur cycle de vie, de leur conception à leur démantèlement.
 
 <!-- p. 493 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 493 -->
 
 Par ailleurs, l’ASNR évalue les risques liés à l’usage des rayonnements ionisants pour la santé humaine et l’environnement. Elle participe à la veille permanente en matière de radioprotection, notamment par la surveillance radiologique de l’environnement. Cette surveillance repose sur des réseaux de télédétection et des stations de prélèvement, complétée par des expertises et des mesures spécifiques réalisées dans les laboratoires fixes basés principalement sur le site du Vésinet. L’ASNR gère également l’inventaire des sources de rayonnements ionisants.
 
@@ -15286,7 +14834,6 @@ S’agissant des installations nucléaires :
 S’agissant des petits réacteurs modulaires, l’ASNR procèdera à l’instruction et à l’expertise des dossiers de demande d’autorisation de création des INB ALPHA (développée par STELLARIA qui comprendra un atelier de production de sel combustible et un réacteur à vocation expérimentale) et Fermi (qui contiendra le réacteur modulaire Jimmy). En matière de nucléaire de proximité et de radioprotection, l’ASNR poursuivra les instructions et expertises relatives aux nouveaux médicaments radiopharmaceutiques, elle engagera également, dans le domaine de la radiothérapie, l’instruction du projet FRATHEA (Flash RAdiation THerapy Électron Acceleration) porté par l’Institut Curie. Dans le cadre de sa contribution aux politiques publiques, l’ASNR pilotera l’élaboration du 5e plan national Radon.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 PLF – PAP – Budget général / Budget annexe -->
 
 Par ailleurs, cette action porte également les dépenses dites support et notamment celles liées à l’informatique, la communication, la formation ainsi que le fonctionnement courant et la logistique. En outre, la mise en œuvre de l’ASNR nécessite le déploiement de travaux d’ordre organisationnel, , mais également en matière informatique pour assurer une convergence des système ainsi que la prise en compte du nouveau cadre budgétaire (tant en recettes qu’en dépenses) qui se traduit notamment par l’engagement d’une démarche de bascule de l’intégralité de l’activité financière de l’entité dans le système d’information financière de l’État (Chorus). Au titre des dépenses dédiées de la recherche dans le domaine des risques nucléaires et radiologiques
 
@@ -15305,7 +14852,6 @@ Dans le domaine de la sûreté nucléaire, les programmes de recherche tiennent 
 . Dans le domaine des déchets radioactifs, les recherches réalisées par l’ASNR sont largement structurées autour des enjeux d’expertise relatifs au projet CIGEO, dédié au stockage géologique de déchets radioactifs de haute activité et de moyenne activité à vie longue. Ces travaux de recherche reposent largement sur la réalisation d’activités expérimentales dans le laboratoire de recherche souterrain de l’IRSN situé à Tournemire (Aveyron) et portent sur l’évaluation des performances hydrauliques des dispositifs de scellement, des interactions entre les matériaux du stockage et les transferts de gaz ou bien encore des dispositifs de surveillance du stockage. Parmi les projets de recherche en cours, l’ASNR participe au projet ANCHORS qui contribue à l’évaluation de la sûreté après fermeture d’un stockage géologique. Ce projet s’inscrit dans le cadre du partenariat européen EURAD-2 (2024-2029), qui rassemble les acteurs de la recherche sur la gestion des déchets radioactifs. L’ASNR coordonne également le projet PALLAS, mis en œuvre dans ses laboratoires à Tournemire et Fontenay aux Roses et qui vise à disposer d’une plateforme expérimentale pluridisciplinaire pour mener des programmes de R&D permettant d’évaluer des solutions technologiques innovantes pour la surveillance dans un milieu représentatif du stockage géologique. Le domaine des effets sur les personnes des rayonnements ionisants concerne aussi bien :
 
 <!-- p. 495 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 495 -->
 
 - les expositions chroniques (ou répétées) de la population, par les actes médicaux ou l’exposition au radon, et de certains professionnels (nucléaire, médical, personnel navigant). La recherche sur les effets associées à ces expositions s’exprime principalement au travers d’études épidémiologiques ;
 
@@ -15324,7 +14870,6 @@ S’agissant enfin des études et recherches sur les aléas naturels, les travau
 Les activités de l’ASNR en appui aux pouvoirs publics sont programmées au moyen de conventions pluriannuelles et de protocoles annuels liant l’ASNR aux Ministères ou directions ministérielles qui sollicitent son appui technique. L’ASNR fournit un appui technique au délégué à la sûreté nucléaire et à la radioprotection pour les activités et installations intéressant la défense (DSND). Cet appui technique, auprès des services d’expertise placés auprès du DSND et en charge de l’évaluation de la sûreté des systèmes nucléaires militaires et des installations nucléaires de base secrètes (INBS), prend la forme de contribution d’expertise disciplinaire dans différents domaines techniques tels que la criticité, la neutronique, l’incendie, les matériaux. En 2027, l’activité portera sur les réexamens de sûreté des installations en service et des navires à propulsion nucléaire, sur les dossiers de démantèlement des installations arrêtées et sur les projets de nouvelles installations notamment dans le domaine de la propulsion navale.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 PLF – PAP – Budget général / Budget annexe -->
 
 Dans le domaine de la radioprotection des personnes et de l’environnement, l’ASNR apporte son appui aux directions ministérielles disposant d’attributions en la matière. Ainsi, l’ASNR assure, en lien avec le ministère chargé du travail, la gestion et l’exploitation des données résultant des mesures de l’exposition des travailleurs aux rayonnements ionisants. Elle participe également au recensement et à la mise à disposition du public des données concernant les anciens sites miniers d’uranium (base de données MIMAUSA) au profit de la DGPR ou bien encore à la surveillance de la radioactivité dans les denrées alimentaires au profit de la DGAL. L’ASNR intervient également auprès de la Direction générale de la santé sur des sujets aussi variés que le radon, le contrôle radiologique des eaux de consommation humaine, les dispositifs médicaux mettant en œuvre des rayonnements ionisant ainsi que la gestion de crise.
 
@@ -15359,7 +14904,6 @@ En 2027, les principales dépenses de fonctionnement au titre des missions relat
 Au titre de l’appui aux pouvoirs publics, les natures de dépenses engagées sont comparables aux dépenses relatives au contrôle et à l’expertise (cf. ci-dessus).
 
 <!-- p. 497 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 497 -->
 
 Au titre du support, les principales dépenses de fonctionnement concernent :
 
@@ -15380,7 +14924,6 @@ Pour ce qui concerne le support aux activités opérationnelles, les investissem
 Par ailleurs, l’ASNR apporte un soutien à des actions conduites par des associations ou d’autres organismes dans le champ de ses missions. Il en est ainsi notamment pour les actions développées par l’ANCCLI (Association nationale des comités et commissions locales d’information). L’ASNR organise également sur ses crédits de fonctionnement, la conférence annuelle des CLI et alloue aussi des subventions à des organisations ou à des organismes, internationaux notamment, participant au contrôle de la sûreté nucléaire et de la radioprotection. Parmi les crédits d’intervention prévus pour 2027, les transferts au bénéfice des CLI et de l’ANCCLI s’élèvent à 1,3 M€ en AE et en CP.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (0,5 %)
 
@@ -15407,7 +14950,6 @@ Ces actions portent des subventions notamment pour l’ANDRA afin de poursuivre 
 # PROGRAMME 362 : Ecologie – mise en extinction du plan de relance
 
 <!-- p. 500 -->
-<!-- entete-page: 500 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -15422,7 +14964,6 @@ L’objectif de ce programme, déployé initialement au sein de la mission « Pl
 Dans un contexte où les enjeux environnementaux et climatiques sont majeurs pour notre agriculture, il importe également d’accélérer la transition de notre modèle agricole vers des systèmes plus résilients au service de notre souveraineté alimentaire, notamment dans le cadre du plan protéines. La demandes pour des produits locaux, qui se retrouve dans le développement d’une alimentation saine, sûre, durable, de qualité et locale dans les cantines scolaires des petites communes, ou encore au travers des projets alimentaires territoriaux (PAT), n’a fait que confirmer ce besoin. L’effort d’investissement dans le renouvellement des agroéquipements ainsi que sur le secteur forestier vise à contribuer à une modernisation et une transformation durable du secteur ainsi qu’à la réduction de la pollution. Une attention particulière est enfin portée sur l’élevage et le bien-être animal.
 
 <!-- p. 501 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 501 -->
 
 Le renforcement de la performance environnementale et sociale du secteur agricole s’étend aux activités de pêche et de culture marine, avec des mesures spécifiques intégrées à une action dédiée à la mer. Celle-ci vise également à soutenir le développement de solutions vertueuses dans l’ensemble des dimensions du développement durable, par une action ciblée sur la modernisation d’infrastructures et d’équipements portuaires ainsi que la flotte de navires des affaires maritimes.
 
@@ -15441,7 +14982,6 @@ Au regard de l’état d’avancement de certains dispositifs d’investissement
 ##### INDICATEUR 2.1 : Économie d’énergie attendue
 
 <!-- p. 502 -->
-<!-- entete-page: 502 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -15469,7 +15009,6 @@ Source des données : Le suivi de cet indicateur est devenu « sans objet » dep
 L’objectif présenté ci-dessous permet de suivre l’un des axes forts du Programme 362 « Écologie – mise en extinction du plan de relance » : réduire l’empreinte énergétique de l’État ou des collectivités. La rénovation thermique des bâtiments publics financée par le programme 362 permet de réduire la consommation énergétique de bâtiments de l’État sur le territoire, en luttant contre leur obsolescence, le tout en adéquation avec les orientations de la politique immobilière de l’État, les schémas directeurs immobiliers régionaux et les schémas pluriannuels de stratégie immobilière (SPSI) des administrations centrales et déconcentrées. Mise en œuvre à compter de 2021, la mesure est en voie de finalisation. Les derniers travaux sont en phase de réception avec des paiements résiduels à réaliser. Plus de 4 000 projets avaient été sélectionnés par le Premier ministre lors de la conférence nationale de l’immobilier public du 14 décembre 2020. Au 31 décembre 2025, la consommation cumulée associée à cet objectif s’élève à 2,65 Md€ en AE et 2,61 Md€ en CP.
 
 <!-- p. 503 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 503 -->
 
 #### INDICATEUR
 
@@ -15501,7 +15040,6 @@ Dans le cadre du volet écologique du Plan de relance, 4 214 projets de rénovat
 Au 1er septembre 2026, près de 99 % des projets de rénovation énergétique ont achevé leurs travaux. Ils représentent une économie de près de 578 GWhef/an, qui se traduit par des réductions de la facture énergétique des bâtiments et, ainsi, un allègement de ces postes de dépenses pour les ministères et opérateurs concernés. L’objectif initial est dépassé, avec une économie finale qui équivaut à l’énergie annuelle consommée par une ville de plus de 130 000 habitants en termes de consommation domestique (chauffage, ventilation, climatisation, eau chaude, éclairage et électroménager).
 
 <!-- p. 504 -->
-<!-- entete-page: 504 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -15524,7 +15062,6 @@ FdC et AdP attendus
 LFI 2026 PLF 2027
 
 <!-- p. 505 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 505 -->
 
 <!-- tableau id=p505-t236 pages=505 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -15550,7 +15087,6 @@ LFI 2026 PLF 2027
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -15584,7 +15120,6 @@ Le fonctionnement du programme a vocation à reposer sur l’hypothèse d’une 
 Aucune évolution de la maquette n’est prévue pour 2027 sur le programme.
 
 <!-- p. 507 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 507 -->
 
 ### Dépenses pluriannuelles
 
@@ -15624,7 +15159,6 @@ La prévision des engagements non couverts par des paiements est fondée sur une
 Aucune ouverture de crédits n’est présentée sur le programme 362 « Écologie – mise en extinction du plan de relance » sur la période 2027-2029. Les crédits de paiement non consommés en 2026 ont vocation à être reportés sur 2027 afin de couvrir les restes-à-payer du programme.
 
 <!-- p. 509 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 509 -->
 
 ### Justification par action
 
@@ -15653,7 +15187,6 @@ Rénovation énergétique et réhabilitation lourde des logements sociaux : L’
 Une enveloppe de 15 M€ a par ailleurs été programmée dans le cadre d’un dispositif spécifique à l’Outre-mer. La cible de 40 000 logements locatifs sociaux à réhabiliter a été largement atteinte, avec 50 800 logements financés hors dispositif spécifique à l’Outre-mer. Les décaissements restants à honorer en 2027 sont estimés à près de 25 M€ de CP, et seraient financés par transfert de crédits du programme 362 « Écologie – mise en extinction du plan de relance » vers le programme 135 « Urbanisme, territoires et amélioration de l’habitat ». Cette prévision d’emploi pourra évoluer en fonction de la consommation effective de 2026 et du niveau des reports 2026 sur 2027.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p510-t167 pages=510 -->
 - **Titre** : ACTION 02 – Biodiversité, lutte contre l'artificialisation
@@ -15676,7 +15209,6 @@ Ce dispositif, sous la responsabilité de l’ADEME, vise à la dépollution des
 La totalité des AE (69 M€) de la mesure ont été engagées en 2021 et 2022. Les décaissements se sont élevés à 36 M€ entre 2021 et 2025, et un versement de 10,7 M€ est prévu en 2026. Une partie des projets de financement des travaux de dépollution se soldera en 2027. Un versement de 7 M€ en 2027 devraient permettre d’assurer le financement des échéances correspondantes.
 
 <!-- p. 511 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 511 -->
 
 ##### Biodiversité sur les territoires : 5,66 M€ en CP en 2027
 
@@ -15703,7 +15235,6 @@ Réseaux d’eau et modernisation des stations d’assainissement : 11,11 M€ d
 Cette mesure vise à soutenir la modernisation des réseaux d’adduction d’eau potable, la mise aux normes des stations de traitement des eaux usées, la rénovation des réseaux d’assainissement, la gestion des eaux pluviales ainsi que des opérations relatives au traitement et à la valorisation des boues.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 PLF – PAP – Budget général / Budget annexe -->
 
 La majorité des opérations financées est désormais achevée. Des opérations demeurent néanmoins en cours de finalisation et continueront à donner lieu à des décaissements en 2027. La prévision de consommation de CP en 2027 au titre des versements aux agences de l’eau est estimée à 7 M€.
 
@@ -15728,7 +15259,6 @@ Sur cette enveloppe, 138 projets d’investissement de grande taille (plus de 3 
 Soutien à la chaleur bas-carbone des entreprises industrielles : Pour encourager le développement de la part des énergies renouvelables dans la consommation énergétique des entreprises industrielles, une enveloppe est dédiée au soutien à des projets d’installation de chaudières biomasse, via des aides à l’investissement et au fonctionnement. Cette mesure permet ainsi de favoriser l’utilisation par l’industrie de chaleur issue de la biomasse, en substitution à de la chaleur issue d’énergies fossiles. Près de 45 projets d’installations de chaudière biomasse bénéficient d’une aide à l’investissement dont la gestion a été confiée à l’ADEME. La fin des décaissements est prévue pour 2032. 14 projets sont lauréats d’une aide au fonctionnement sur 15 ans à partir de la mise en service de leur installation biomasse.
 
 <!-- p. 513 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 513 -->
 
 La prévision de décaissement en 2027 s’établit à 85,4 M€ de CP pour l’ensemble des dispositifs dédiés à la décarbonation de l’industrie financés dans le cadre de ce programme. Au regard du mode de financement des ressources du programme en 2027, qui dépendra exclusivement de reports entrants, les montants de décaissements affichés constituent une prévision et seront susceptibles d’évoluer en fonction des besoins en crédits recensés au global sur les autres dispositifs du programme. Ces prévisions de décaissements pourront également évoluer en fonction des consommations effectives de 2026 et du niveau des reports 2026 sur 2027.
 
@@ -15763,7 +15293,6 @@ Les 504 M€ en AE alloués en 2021 et 2022 à l’action 4 se répartissent sur
 La prévision de décaissement s’élève à 17 M€ en 2027 et porte notamment sur les échéances de projets financés sur le Dispositif ORPLAST. Ces échéances seront couvertes par l’ADEME sans besoin de CP en 2027.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 PLF – PAP – Budget général / Budget annexe -->
 
 Modernisation des centres de tri/recyclage et valorisation des déchets : 28,3 M€ de CP en 2027 274 M€ ont été consacrés à l’accompagnement de la modernisation des centres de tri publics et privés, du développement de la valorisation des biodéchets en biogaz renouvelable ou en matière fertilisante de qualité et d’accélération de la production d’énergie à partir de combustibles solides de récupération (CSR), déchets non recyclables préparés pour la valorisation énergétique.
 
@@ -15802,7 +15331,6 @@ Les projets alimentaires territoriaux (PAT) sont des projets collectifs ayant po
 Favoriser le développement de jardins partagés : 1,05 M€ Cette mesure vise à encourager le développement de l’agriculture urbaine, des jardins urbains ou partagés, avec comme objectif de multiplier par cinq le nombre de jardins partagés sur le territoire en particulier en zone péri- urbaine et urbaine. Deux volets déclinent cette mesure, l’un exécuté par les services déconcentrés et l’autre exécuté par l’Agence nationale pour la rénovation urbaine (ANRU).
 
 <!-- p. 515 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 515 -->
 
 Dans les quartiers concernés par le Nouveau programme national de renouvellement urbain (NPNRU), les crédits sont gérés par l’ANRU. Ce volet contribue au dispositif « quartiers fertiles » de l’ANRU et finance des projets pour la création de nouveaux jardins partagés ou le soutien au développement de jardins existants.
 
@@ -15825,7 +15353,6 @@ Verdissement des ports et de la flotte : 16 M€ pour 2027 Verdissement des gran
 L’accélération des investissements en faveur de la transition écologique de la place portuaire française bénéficie depuis 2021 d’une enveloppe globale de 175 M€, qui permet d’intervenir en cofinancement des ports, des collectivités territoriales et de l’Union européenne. Il s’agit de renforcer la compétitivité économique des ports par l’adaptation de leur offre de service à un modèle à plus grande qualité environnementale. Ainsi, cette mesure a permis dès 2021 de soutenir le développement d’infrastructures de report modal, de l’électrification des quais et la création de points d’avitaillement en GNL et hydrogène. Ces actions continueront à être déployées en 2027, au regard de la durée usuelle de tels travaux d’investissement, un besoin de 16 M€ serait nécessaire et ce pour la dernière année.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p516-t167 pages=516 -->
 - **Titre** : ACTION 07 – Infrastructures et mobilité vertes
@@ -15844,7 +15371,6 @@ Les 49,5 M€ de crédits dédiés à la résilience des réseaux électriques g
 Le bilan des engagements et les prévisions de réalisation sont les suivants :
 
 <!-- p. 517 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 517 -->
 
 ##### Modernisation des CROSS :
 
@@ -15885,7 +15411,6 @@ L’action Énergie et technologies vertes vise à positionner la France à la p
 ##### Stratégie hydrogène - projets européens : 68,2 M€ pour 2027
 
 <!-- p. 518 -->
-<!-- entete-page: 518 PLF – PAP – Budget général / Budget annexe -->
 
 Le dispositif Projet Important d’Intérêt Européen Commun (PIIEC) sur l’hydrogène permet de financer la part des dépenses des industriels relatives à des travaux de recherche et de développement, à des premiers déploiements industriels et à des coûts d’infrastructures énergétiques. Le décaissement des CP dépend de l’avancée des discussions avec la Commission européenne sur l’instruction et la validation des projets notifiés par la France.
 
@@ -15916,7 +15441,6 @@ Cette action de soutien à la modernisation industrielle et au renforcement des 
 - d’autre part, le développement et renforcement des compétences de la filière nucléaire (27,57 M€ en AE engagées en 2021). Il s’agit de soutenir les initiatives de formation et d’excellence de la filière dans les métiers critiques, comme le soudage. Cette action permet de préserver les gestes techniques nécessaires à la bonne exploitation des installations nucléaires et de poursuivre les efforts de reconstitution et de développement des compétences des entreprises de la filière. Cette mesure a fait notamment l’objet d’un AAP « Renforcement des compétences de la filière nucléaire » opéré par Bpifrance. Par ailleurs, un dispositif de bourse d’études au mérite, pour des jeunes en formation initiale (BTS, BAC Pro et CAP), déployé par l’association de la filière nucléaire « Université des métiers du nucléaire (UMN) », complète ce volet (2,43 M€ en AE engagées en 2022).
 
 <!-- p. 519 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 519 -->
 
 Le programme devrait se terminer en 2027, avec des besoins de CP prévisionnels estimés par Bpifrance à 0,91 M€.
 
@@ -15941,7 +15465,6 @@ La dotation régionale d’investissement du programme 362 aide les régions à 
 # PROGRAMME 386 : Forêt
 
 <!-- p. 522 -->
-<!-- entete-page: 522 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -15966,7 +15489,6 @@ La stratégie gouvernementale en matière forestière, qui s’appuie en particu
 - mieux valoriser la ressource bois. Cet objectif est évalué par l’évolution de l’indicateur « Récolte de bois rapportée à la production biologique » et par l’indicateur « Taux de bois contractualisés en forêts domaniales » ;
 
 <!-- p. 523 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 523 -->
 
 - poursuivre la prévention des risques (restauration des terrains en montagne, protection du cordon dunaire, incendies), dont la fréquence tend à s’accroître avec les manifestations de plus en plus prégnantes du changement climatique.
 
@@ -15985,7 +15507,6 @@ La stratégie gouvernementale en matière forestière, qui s’appuie en particu
 ##### INDICATEUR 2.2 : Taux de bois contractualisés en forêts domaniales
 
 <!-- p. 524 -->
-<!-- entete-page: 524 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -16032,7 +15553,6 @@ Sources des données : ministère de l’agriculture, de l’agro-alimentaire et
 L’indicateur « Part des surfaces des forêts des collectivités relevant du régime forestier aménagées » permet d’observer l’évolution de la surface des forêts des collectivités dotées d’un document d’aménagement ou d’un règlement type de gestion (RTG) applicable ou transmis au propriétaire pour accord.
 
 <!-- p. 525 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 525 -->
 
 Il atteint 96,5 % des surfaces des forêts publiques en 2025. La surface gérée aménagée continue à progresser conformément à l’objectif de gestion durable des forêts publiques fixé par le code forestier La modification des orientations nationales d’aménagement et de gestion (ONAG), permettant de maintenir un document de gestion durable (DGD) applicable en cas de crise massive, permet d’atteindre les objectifs définis dans le PAP. Cette modification des ONAG a en effet ouvert de nouvelles possibilités d’adaptation des aménagements en cas de crise massive et contribue ainsi à limiter l’impact négatif de ces crises sur ce sous-indicateur dans les agences les plus concernées en facilitant le maintien d’un DGD applicable pour les forêts touchées.
 
@@ -16067,7 +15587,6 @@ Les surfaces dotées d’un DGD ont fortement augmenté grâce à l’action ter
 De manière générale les prévisions faites à partir du COP 2022-2026 du CNPF portent sur une augmentation supplémentaire de la surface en forêt privée de 30 000 ha sous DGD chaque année. Cet objectif de progression sera maintenu pour les années 2027, 2028 et 2029.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 PLF – PAP – Budget général / Budget annexe -->
 
 Cependant cet indicateur sera analysé aux regards des recommandations faites par la mission confiée à l’IGEDD et au CGAAER sur l’évaluation du COP du CNPF portant sur la période 2022-2026 et les perspectives du prochain COP 2027-2031.
 
@@ -16106,7 +15625,6 @@ Les données de base sont collectées et traitées par l’IGN lors de l’inven
 Les politiques forestières ont aujourd’hui pour but principal d’adapter la forêt au changement climatique, et de dynamiser la filière bois en renouvelant les forêts concernées et en favorisant l’augmentation des prélèvements destinés à l’approvisionnement et au fonctionnement économique de la filière forêt-bois, en particulier grâce à une mise en gestion des parcelles jusqu’à présent sous-exploitées.
 
 <!-- p. 527 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 527 -->
 
 Les impacts du changement climatique se sont amplifiés ces dernières années sur la forêt française. Ces impacts se traduisent par une baisse de croissance des arbres, notamment suite aux sécheresses et canicules répétées, aux incendies et aux crises sanitaires (nématode du pin depuis novembre 2025) induisant une hausse très sensible des phénomènes de dépérissement, allant jusqu’à la mortalité des arbres en forêt.
 
@@ -16143,14 +15661,12 @@ Source : Volumes vendus collectés mensuellement par la direction générale de 
 L’indicateur permet de suivre l’évolution de la part des volumes de bois issus des forêts domaniales vendus sous forme de contrats d’approvisionnement rapportée à l’ensemble des volumes de bois des forêts domaniales vendus par l’ONF (y compris la part des bois vendus sur pied).
 
 <!-- p. 528 -->
-<!-- entete-page: 528 PLF – PAP – Budget général / Budget annexe -->
 
 Le plan d’action élaboré début 2022 pour atteindre l’objectif fixé par l’État dans le cadre du contrat État-ONF 2021-2025 (75 % des bois issus des forêts domaniales vendus en contrat d’approvisionnement) a été mis en œuvre par l’ONF. Il a permis de dépasser les objectifs intermédiaires des années précédentes et de poursuivre la progression en 2024 (68,3 %). Pour mémoire, la cible de 75 % initialement fixée a été revue à la baisse compte tenu des conditions d’exploitation difficiles pendant l’hiver 2025 et du contexte d’atonie du marché du bois construction et du secteur du bâtiment en général pour s’établir à 66,1 % en 2025. En 2026, la prévision est estimée à 69 % et 67 % en 2027.
 
 Les cibles pour les années ultérieures sont à déterminer dans le cadre du prochain contrat État-ONF 2026-2030.
 
 <!-- p. 529 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 529 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -16196,7 +15712,6 @@ Les cibles pour les années ultérieures sont à déterminer dans le cadre du pr
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p530-t136 pages=530 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -16238,7 +15753,6 @@ Les cibles pour les années ultérieures sont à déterminer dans le cadre du pr
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 531 -->
 
 <!-- tableau id=p531-t236 pages=531 lignes="LFI 2026|PLF 2027|Prévision indicative 2028|Prévision indicative 2029" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2026, 2027, 2028 ET 2029
@@ -16261,7 +15775,6 @@ Les cibles pour les années ultérieures sont à déterminer dans le cadre du pr
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p532-t152 pages=532 lignes="LFI 2026|PLF 2027" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2026 ET 2027
@@ -16289,7 +15802,6 @@ Les cibles pour les années ultérieures sont à déterminer dans le cadre du pr
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 533 -->
 
 <!-- tableau id=p533-t236 pages=533 -->
 - **Titre** : RESSOURCES AFFECTÉES NON PLAFONNÉES
@@ -16301,7 +15813,6 @@ Les cibles pour les années ultérieures sont à déterminer dans le cadre du pr
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -16320,7 +15831,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc ») en 2027, le montant pris en compte dans le total 2027 correspond au dernier chiffrage connu (montant 2026 ou 2025); si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 535 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 535 -->
 
 <!-- tableau id=p535-t151 pages=535 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS D'ÉTAT (5)
@@ -16337,7 +15847,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -16367,7 +15876,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 537 -->
 
 ##### ÉVOLUTION DU PÉRIMÈTRE DU PROGRAMME
 
@@ -16382,7 +15890,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -16411,7 +15918,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 539 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -16441,7 +15947,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -16483,7 +15988,6 @@ Le régime forestier comprend la gestion foncière, la surveillance générale, 
 ##### Subventions pour charges de service public AE = 150 400 000 € CP 150 400 000 €
 
 <!-- p. 541 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 541 -->
 
 #### SOUS-ACTION
 
@@ -16522,7 +16026,6 @@ Cette sous-action finance les autres concours de l’État versés à l’ONF. L
 ##### AE = 36 193 500 € CP 38 809 000 €
 
 <!-- p. 542 -->
-<!-- entete-page: 542 PLF – PAP – Budget général / Budget annexe -->
 
 Cette sous-action finance les actions de prévention et de protection des forêts contre les incendies. Elle intègre les crédits portés jusqu’en 2026 par la planification écologique et utilisés aux mêmes fins.
 
@@ -16557,7 +16060,6 @@ Les crédits sont notamment consacrés à la création et aux gros travaux d’e
 Cette sous-action finance les dépenses liées au classement de forêts en forêts de protection, notamment les frais d’enquêtes publiques et de géomètres.
 
 <!-- p. 543 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 543 -->
 
 Ce classement constitue un outil majeur de protection durable de la vocation forestière des sols. En 2027, les crédits permettront notamment de poursuivre les procédures concernant des forêts présentant des enjeux écologiques, récréatifs ou sociaux importants, en particulier dans les espaces périurbains.
 
@@ -16594,7 +16096,6 @@ L’année 2027 doit être celle de la signature d’un nouveau contrat d’obje
 Cette sous-action finance la dotation budgétaire de l’État à destination de l’Institut technologique Forêt cellulose bois construction (FCBA), centre technique de la filière forêt-bois placé sous la double tutelle des ministères chargés des forêts et de l’industrie.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 PLF – PAP – Budget général / Budget annexe -->
 
 Ces crédits concourent au financement d’actions de recherche, développement et innovation, de normalisation, de métrologie, ainsi que des actions de veille et de diffusion de l’information. Ces actions contribuent au développement et à la compétitivité de la filière ainsi qu’à la valorisation des ressources forestières et des usages du bois.
 
@@ -16629,7 +16130,6 @@ Cette sous-action, créée à partir de 2027, finance le développement des outi
 Les crédits permettront principalement d’engager, via l’Institut national de l’information géographique et forestière (IGN), une campagne d’acquisition de données LiDAR haute définition sur cinq ans (2027-2031), destinées à améliorer le suivi des peuplements forestiers et à accompagner l’évolution des modes de gestion des forêts publiques. D’autres actions au bénéfice d’outils structurants pour l’information forestière sont également financées, en particulier l’Observatoire des forêts françaises.
 
 <!-- p. 545 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 545 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16662,7 +16162,6 @@ Cette sous-action finance le soutien aux industries de transformation du bois po
 En 2027, comme en 2026, les crédits demandés correspondent aux seuls paiements des restes à payer des dossiers retenus au titre des appels à projets lancés et engagés les années précédentes en faveur d’investissements en matière d’équipements productifs liés à la fabrication de produits bois, à la production de chaleur et au séchage du bois d’œuvre : Industrialisation Performante des Produits Bois (IPBB) et Biomasse Chaleur pour l’Industrie du Bois (BCIB).
 
 <!-- p. 546 -->
-<!-- entete-page: 546 PLF – PAP – Budget général / Budget annexe -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16697,7 +16196,6 @@ Cette sous-action finance les actions en faveur de la connaissance, du renouvell
 Ces crédits permettent la mise en œuvre de l’inventaire forestier outre-mer, notamment par l’acquisition de données et la mise en place de dispositifs d’observation ; le soutien aux projets de boisement et de reboisement destinés notamment à restaurer les écosystèmes, stabiliser les bassins versants et le trait de côte et développer les plantations forestières ; et le soutien à la structuration et à la modernisation de la filière bois en Guyane.
 
 <!-- p. 547 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 547 -->
 
 ##### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16706,7 +16204,6 @@ Ces crédits permettent la mise en œuvre de l’inventaire forestier outre-mer,
 ##### AE = 7 000 000 € CP 4 883 048 €
 
 <!-- p. 548 -->
-<!-- entete-page: 548 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -16744,7 +16241,6 @@ Ces crédits permettent la mise en œuvre de l’inventaire forestier outre-mer,
 - ADEME : Les transferts depuis le programme 386 correspondent aux restes à payer versés à l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) pour la mise en œuvre de la planification écologique, en particulier sur les dispositifs de l’aval- bois
 
 <!-- p. 549 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 549 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -16780,7 +16276,6 @@ Ces crédits permettent la mise en œuvre de l’inventaire forestier outre-mer,
 Le plafond d’emplois des opérateurs du programme passe de 8 320 à 8 318 ETPT sous l’effet de l’impact sur 2027 de l’application d’un schéma d’emplois de -3 ETP au titre du CNPF.
 
 <!-- p. 550 -->
-<!-- entete-page: 550 PLF – PAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -16815,7 +16310,6 @@ Le contrat d’objectifs et de performance (COP) 2022-2026 s’organise autour d
 Perspectives 2027 2027 est une année charnière pour le CNPF en raison de la signature d’un prochain contrat d’objectifs et de performance (COP) pour la période 2027-2031. Dans un contexte marqué par des manifestations de plus en plus prégnantes du changement climatique et des risques biotiques et abiotiques qui y sont associés, il est attendu du CNPF qu’il dynamise la mise en gestion durable de la forêt privée, qu’il poursuive son appui aux propriétaires forestiers privés dans l’adaptation des forêts au changement climatique et dans son atténuation et son engagement en faveur de sylvicultures plus résilientes et respectueuses d’une gestion durable. Les réflexions autour de services écosystémiques apportés par les forêts et la sécurisation des itinéraires de compensation carbone doivent aussi participer à la valorisation des compétences du CNPF.
 
 <!-- p. 551 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 551 -->
 
 <!-- tableau id=p551-t217 pages=551 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16852,7 +16346,6 @@ Au titre du programme 206 « Sécurité et qualité sanitaires de l’alimentati
 Au titre du programme 386 « Forêt » : la subvention pour charges de service public allouée au CNPF par le programme 386, destinée à couvrir ses dépenses de fonctionnement et de personnel, s’élève à 16,6 M€. Elle était précédemment prise en charge par le programme 149 « Agriculture et alimentation ».
 
 <!-- p. 552 -->
-<!-- entete-page: 552 PLF – PAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -16892,7 +16385,6 @@ L’Office national des forêts (ONF) est un établissement public à caractère
 L’ONF est administré par un conseil d’administration composé de 30 membres. Son champ d’action est défini par le Code forestier (articles D.222-5 à D.222-10 du code forestier).
 
 <!-- p. 553 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 553 -->
 
 Le pilotage stratégique de l’établissement pour 2027 s’articulera autour des orientations définies dans le contrat 2026-2030 en cours d’élaboration, articulées autour des problématiques suivantes :
 
@@ -16956,7 +16448,6 @@ L’année 2027 sera marquée par la mise en œuvre du nouveau contrat État-ONF
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 PLF – PAP – Budget général / Budget annexe -->
 
 Au titre du programme 113 « paysages, eau et biodiversité » : il est reconduit à l’identique les montants des trois missions d’intérêt général : MIG Bio 17,65 M€ MIG DOM 415 k€ et MIG RENECOFOR 1,22 M€. Elles sont engagées à 100 % et font l’objet d’un paiement de 80 %. S’ajoutent aux CP les 20 % restants de l’année 2026.
 
@@ -16989,7 +16480,6 @@ Au titre du programme 386 « Forêt », les financements apportés à l’ONF so
 Au titre du programme 181 « prévention des risques », 5,4 M€ sont versés à l’Office national des forêts dans le cadre de la prévention des risques naturels (risques en montagne, risques d’incendie de forêt et de submersion marine), avec un volet important dédié à l’expertise et à la prévention des risques d’origine glaciaire et périglaciaire.
 
 <!-- p. 555 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 555 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

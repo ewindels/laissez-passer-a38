@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -144,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## AIDE PUBLIQUE AU DÉVELOPPEMENT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -163,7 +161,6 @@ La loi du 4 août 2021 entérine les priorités thématiques et géographiques f
 - la dimension partenariale de l’aide est renforcée : avec les pays partenaires, mais aussi avec les acteurs non-étatiques, via notamment un doublement en volume des fonds d’APD transitant par les organisations de la société civile entre 2017 et 2022. Le dispositif Initiatives des OSC (I-OSC) géré par l’AFD, principal canal par lequel transite l’APD mise en œuvre par les acteurs de la société civile, atteindra 150 M€ en autorisations d’engagement en 2022. La dimension partenariale est également renforcée avec les collectivités territoriales, avec les acteurs du volontariat et de la recherche, avec les diasporas et avec le secteur privé, acteurs clé de l’Agenda 2030.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Aide publique au développement Mission 9 -->
 
 La mise en œuvre de cette politique repose en particulier sur les crédits budgétaires de la mission interministérielle « Aide publique au développement » qui regroupe les crédits des deux principaux programmes concourant à cette politique : le programme 110 « Aide économique et financière au développement », mis en œuvre par le ministère de l’Économie, des Finances et de la Relance (MEFR), et le programme 209 « Solidarité à l’égard des pays en développement », mis en œuvre par le ministère de l'Europe et des Affaires étrangères   (MEAE). En outre, à partir de 2022, la mission comprendra un troisième programme : le programme 370 « Restitution des "biens mal acquis" » afin de mettre en œuvre le mécanisme, créé par la loi du 4 août 2021, de restitution des avoirs issus du recel et blanchiment de corruption et de détournement de fonds publics aux populations victimes, via des actions de développement dans le pays concerné.
 
@@ -185,7 +182,6 @@ Les crédits d’aide multilatérale permettent quant à eux de participer à l�
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -214,7 +210,6 @@ Cet indicateur rapporte le montant des frais généraux (dépenses de personnel,
 Le Contrat d’Objectifs et de Moyens (COM) entre l’État et l’AFD pour 2017-2019 fixait un plafond de 70 % pour le coefficient d’exploitation de l’Agence en moyenne sur les 3 années. Le nouveau COM 2020-22 accentuera l’accent mis sur la maîtrise des frais généraux du groupe AFD avec une cible de 62 % en moyenne sur la période conventionnelle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aide publique au développement Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -252,7 +247,6 @@ Le Contrat d’Objectifs et de Moyens (COM) entre l’État et l’AFD pour 2017
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -277,7 +271,6 @@ Le Contrat d’Objectifs et de Moyens (COM) entre l’État et l’AFD pour 2017
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Aide publique au développement Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -315,7 +308,6 @@ Le Contrat d’Objectifs et de Moyens (COM) entre l’État et l’AFD pour 2017
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -348,7 +340,6 @@ Afin d’allouer une aide mieux ciblée sur les priorités géographiques et sec
 Le programme 110, dont les crédits s’élèvent pour 2022 à 3 213 712 000 € en AE et 1 862 035 176 € en CP, traduit ces objectifs généraux de l’APD en trois actions, intégrant les spécificités économiques et financières de l'action du MEFR. Il présente notamment la particularité de concentrer une part importante de crédits destinés à des institutions multilatérales de développement (action 1 « Aide économique et financière multilatérale » pour 1 866,2 M€ en AE et 1 260,1 M€ de CP) ainsi qu’au financement des annulations de dette bilatérales et multilatérales, décidées parfois il y a plusieurs années (action 3 « Traitement de la dette des pays pauvres » pour 170,0 M€ en AE et 109,4 M€ de CP). Il comprend également des crédits d’aide bilatérale (action 2 « Aide économique et financière bilatérale » pour 1 177,5 M€ en AE et 492,5 M€ en CP), notamment des crédits de bonification visant à abaisser le coût des prêts de l’Agence française de développement (AFD) pour les pays emprunteurs, axe important de l’aide bilatérale française.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement PRÉSENTATION STRATÉGIQUE Programme n° 110 17 -->
 
 Au niveau multilatéral, les principales contributions à des fonds généralistes concernent l’Association internationale de développement (AID) et le Fonds africain de développement (FAD), qui sont respectivement les guichets de financement concessionnel de la Banque mondiale et de la Banque africaine de développement. Ils incluent également des fonds sectoriels liés au climat comme le Fonds Vert pour le Climat et le Fonds pour l’environnement mondial (FEM)). Les reconstitutions de l’AID, du FAD et du Fonds vert pour le climat ont été engagées en 2020 sur une période triennale et représentent 55,3 % des crédits de paiement (CP) du programme en 2022. Afin d’aider les pays bénéficiaires à faire face à la crise actuelle, les représentants des pays donateurs de l’AID ont par ailleurs décidé d’avancer d’une année la vingtième reconstitution de l’AID (AID-20), qui interviendra dès 2022 au lieu de 2023.
 
@@ -373,7 +364,6 @@ Dans le contexte de la hausse des moyens consacrés à l’aide publique au dév
 1/ L’évaluation de l’aide publique au développement en France repose à ce jour sur trois unités au sein du ministère de l’Économie, des Finances et de la Relance, du ministère de l’Europe et des Affaires étrangères, et de l’Agence française de Développement. Ce système dispose de marges d’amélioration, en matière de transparence, d’indépendance, de capitalisation et de contrôle. La loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales prévoit ainsi la création d’une commission d’évaluation de l’aide publique au développement.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 2/ La maquette et les objectifs du programme, refondus lors du PLF 2020 afin de mieux valoriser les priorités thématiques et géographiques du CICID, ont été enrichis d’indicateurs dédiés au suivi des priorités de politiques publiques telles que la santé ainsi qu’à l’efficience de l’aide sur le plan bilatéral.
 
@@ -398,7 +388,6 @@ Dans le contexte de la hausse des moyens consacrés à l’aide publique au dév
 ### INDICATEUR 2.3 Frais de gestion du programme 110
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -448,7 +437,6 @@ La répartition géographique de chaque institution s’établit comme suit :
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -487,7 +475,6 @@ Aussi, le coût-État calculé pour une année donnée (à partir des montants d
 Le contrat d’objectifs et de moyens (COM) 2020-2022 entre l’AFD et l’État confirme l’objectif de concentration à hauteur de 85 % du coût pour l’État des financements de l’AFD  (prêts et dons) à destination de l’Afrique, du Proche-Orient et Moyen-Orient. L’indicateur 1.2. décline cet objectif de concentration pour l’activité de prêts uniquement, qui est usuellement moins concentrée sur les pays pauvres prioritaires, donc sur l'Afrique, que l’activité de dons. Il est retenu une cible à 70 % pour 2022 et 2023.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 21 -->
 
 ### INDICATEUR 1.3 – Part des ressources subventionnées des fonds multilatéraux qui sont affectées aux priorités thématiques du CICID
 
@@ -547,7 +534,6 @@ L’indicateur « Santé », créé en PLF 2021, rapporte le montant des resso
 [^1]: [1] Voir le rapport conjoint des Banques multilatérales de développement sur la finance verte pour l’année 2018 intitulé « Joint report on multilateral development banks’ climate finance »
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -582,7 +568,6 @@ Cet indicateur rapporte le montant de prêts octroyés par le groupe AFD dans le
 Le contrat d’objectifs et de moyens (COM) 2020-2022 de l’AFD, en cours de finalisation, confirme l’objectif que 50  % des financements de l’Agence doivent être à co-bénéfices climat (en incluant Proparco). Cet indicateur et la cible de 50 % qui lui est associée déclinent cet objectif pour l’activité de prêts. La part des prêts avec un co-bénéfice climat peut fluctuer légèrement autour de cette cible.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 23 -->
 
 ### OBJECTIF
 
@@ -625,7 +610,6 @@ Par ailleurs, l’indicateur rapporte le montant d’APD générée pendant l’
 La prévision 2022 et 2023 de baisse de cet indicateur prend donc en compte l’impact de ces deux facteurs.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Capacité des fonds multilatéraux à mener avec succès des projets compatibles avec la réalisation de leurs objectifs de développement
 
@@ -672,7 +656,6 @@ Depuis 2020, cet indicateur, initialement calculé sur les résultats de la Banq
 L’objectif pour 2022 et 2023 a été revu à la hausse à 80 % par rapport au PLF 2021 (73 %) suite à une mise à jour des données provenant du Fonds africain de développement et du Fonds international de développement agricole (la méthodologie adoptée est désormais plus en ligne avec celle des autres fonds). Cet objectif est à la fois réaliste et ambitieux alors que la France manifeste son souhait de voir les fonds multilatéraux de développement améliorer l’efficacité de leurs processus et de leurs projets.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Aide économique et financière au développement Programme n° 110 25 -->
 
 ### INDICATEUR 2.3 – Frais de gestion du programme 110
 
@@ -703,7 +686,6 @@ A noter enfin qu’une part importante des frais de gestion ici calculés et aff
 L’indicateur est stable dans le temps et reflète la volonté de la France ainsi que de plusieurs autres actionnaires de modérer le budget administratif des fonds multilatéraux de développement. Dans le cadre de la volonté du gouvernement d'une aide plus transparente et efficace, avec pour objectif une redevabilité accrue sur les résultats des projets, il apparaît nécessaire de maintenir les frais de gestion sur le canal multilatéral a un niveau relativement faible, soit aux environs de 10 % des engagements annuels de l’institution.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -732,7 +714,6 @@ L’indicateur est stable dans le temps et reflète la volonté de la France ain
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 27 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -759,7 +740,6 @@ L’indicateur est stable dans le temps et reflète la volonté de la France ain
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p028-t226 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -778,7 +758,6 @@ L’indicateur est stable dans le temps et reflète la volonté de la France ain
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Aide économique et financière au développement Programme n° 110 29 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -805,7 +784,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -823,7 +801,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -861,7 +838,6 @@ Totaux 1 862 035 176 1 652 222 704 1 205 901 944 6 931 124 984
 Compte-tenu de nombreux engagements pluriannuels du programme 110 (fonds multilatéraux pour lesquels les engagements portent généralement sur trois ans, nature pluriannuelle des projets mis en œuvre par l’aide bilatérale, bonifications pour les prêts aux États étrangers de l’Agence française de développement), le montant annuel des crédits de paiement (CP) n’est jamais égal au montant annuel des autorisations d’engagement (AE). Pour un certain nombre d’engagements, les paiements s’étalent sur plusieurs années, ce qui explique les besoins de CP relatifs à des AE antérieures à l’année considérée.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p032-t178 pages=32-33 -->
 - **Titre** : Prévision de couverture sur les prochains exercices des engagements restant à couvrir au 31 décembre 2021 (hors opération concernant la Facilité financière internationale pour la vaccination (IFFIm)) (en millions d’euros)
@@ -928,10 +904,8 @@ Compte-tenu de nombreux engagements pluriannuels du programme 110 (fonds multila
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -961,7 +935,6 @@ Ces différentes participations et contributions permettent d'aider efficacement
 De plus, la France accorde des prêts à certaines institutions internationales à des taux concessionnels, par exemple au FRPC (Fonds fiduciaire pour la réduction de la pauvreté et pour la croissance) du FMI, à l‘Association internationale de développement (AID), guichet concessionnel de la Banque mondiale ou encore au Fonds vert pour le climat.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 Pour soutenir plus directement certaines de ses priorités, la France cofinance avec les institutions multilatérales certaines initiatives communes. Ainsi, dans le cadre de la présidence française du G7, lors du sommet de Biarritz du 24 au 26 août 2019, la France s’est engagée à cofinancer des actions en faveur de l’entrepreneuriat des femmes en Afrique et de la mobilisation des ressources intérieures dans les pays en développement.
 
@@ -1002,7 +975,6 @@ La contribution du ministère au CMI sur la période juillet 2021- juin 2024 ser
 La France s’était engagée dans le cadre de la 18ème  reconstitution de l’Association internationale de développement (AID) à hauteur de 1,3 Md€, ce qui incluait un prêt concessionnel de l'AFD d'un montant de 800 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les bonifications d’intérêt versées par l’État à l’AFD au titre de la présente ligne ont pour objet de neutraliser le coût pour l’AFD de ce prêt de 800 M€, décaissé en 2018. Le coût budgétaire, étalé sur toute la durée de vie du prêt, est de 383,16 M€. Le besoin de CP pour 2022 est de 14,18 M€.
 
@@ -1031,7 +1003,6 @@ Cette initiative multilatérale doit associer l’ensemble des institutions sout
 Dans le cadre de la présidence française du G7, une contribution de la France à des initiatives en faveur de l’inclusion numérique financière des femmes en Afrique a été annoncée en juillet 2019. La France a annoncé une contribution de
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 25 M$ sur la période 2020-2022 à plusieurs initiatives complémentaires (infrastructures, recherche, réglementation) pour améliorer l’égalité femmes hommes sur le sujet. Les fonds concernés sont les suivants :
 
@@ -1052,7 +1023,6 @@ L’Initiative pour favoriser l’accès des femmes au financement en Afrique, b
 Le mécanisme financier d’AFAWA proposé par la Banque africaine de développement (BAfD) propose de garantir un portefeuille de prêts à des PME dirigées par des femmes africaines, accompagné d’une assistance technique aux banques commerciales et autres intermédiaires financiers opérant en Afrique qui octroient ces prêts.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le fonds africain de garantie (AGF – African Guarantee Fund), institution dont la France est actionnaire via le groupe AFD, aux côtés d’autres agences de développement européennes et de la BAfD mettra en œuvre un mécanisme de partage des risques avec la BAfD, les bailleurs partenaires et les banques privées africaines.
 
@@ -1083,7 +1053,6 @@ Le FMI a établi neuf centres régionaux d'assistance technique, dont trois au M
 Créé à Beyrouth (Liban) en 2004, le METAC dessert quatorze pays du Maghreb, du Moyen-Orient et d’Asie centrale (Afghanistan, Algérie, Djibouti, Égypte, Irak, Jordanie, Liban, Libye, Maroc, Soudan, Syrie, Territoires palestiniens (Cisjordanie et Gaza), Tunisie, Yémen). Après avoir contribué au financement de ce centre à hauteur de 1 M€ sur la période 2008-2010, puis 1,8 M€ sur 2011-2015, la France a engagé une contribution de 2 M€ au titre de la phase 2016-2020 pour laquelle le champ géographique du METAC a été étendu à l’Algérie, au Maroc, à la Tunisie et à Djibouti. La zone couverte par le METAC est prioritaire pour la France et fait l’objet d’une attention politique renforcée depuis le début de la crise des réfugiés. Les priorités de la nouvelle phase V dont l’engagement sera de 2  M€ et qui débutera en janvier 2022, sont très alignées avec les priorités françaises : le genre et le climat seront mieux transversalisés et 60 % des financements seront alloués aux États fragiles.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 Le montant de 0,4 M€ de CP pour 2022 correspond au versement de la première tranche, initialement prévue en 2021 mais reportée en 2022 suite aux économies liées aux restrictions de voyages dues à la pandémie.
 
@@ -1118,7 +1087,6 @@ Des contributions à des organismes régionaux de type GAFI sont en cours de né
 En réponse à l’appel du 4 juillet 2019 des ministres du G7 et du G5 Sahel chargés de la coopération et du développement économique à soutenir la mobilisation des ressources intérieures, la France a décidé de renforcer son action bilatérale (voir action 2 du programme) et multilatérale en la matière. La France s’est engagée à ce titre auprès des fonds suivants :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 1.Revenue Mobilisation Trust Fund du FMI (RMTF) : 3,5 M€ en CP
 
@@ -1149,7 +1117,6 @@ Un engagement a été réalisé pour 3 M€ en 2020 avec un premier décaisseme
 La LoGRI est un programme multi-donateurs porté par le Centre international pour la fiscalité et le développement (International Center for Tax and Development - ICTD), également soutenu par la Fondation Bill et Melinda Gates et les agences publiques de coopération et de développement norvégienne et allemande (Norwegian Agency for Development Cooperation – Norad ; Gesellschaft für Internationale Zusammenarbeit - GIZ), visant à renforcer la collecte de revenus des collectivités locales dans les pays à faible revenu, notamment en Afrique subsaharienne. L’objectif de la LoGRI est de contribuer à remédier aux faiblesses des taxes foncières à travers le continent et de stimuler et d'encourager une utilisation étendue de taxes foncières plus efficaces, via le soutien aux réformes et le développement de la recherche en la matière.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 Ce programme permet d’étendre et d’approfondir les travaux menés par l’ICTD dans le cadre d’un précédent programme, l'Initiative africaine pour la taxe foncière (African Property Tax Initiative - APTI), mis en place avec le soutien de la Fondation Bill et Melinda Gates dès 2017.
 
@@ -1178,7 +1145,6 @@ Les négociations pour la septième reconstitution du FEM, qui porte sur la pér
 En vue de la prochaine reconstitution du Fonds sur la période 2023-2026, une enveloppe de 325  M€ en AE est ouverte en PLF 2022. Cette enveloppe permettra de couvrir une éventuelle augmentation de la contribution française, si une telle augmentation devait être décidée. En effet, la France souhaite que le FEM devienne le principal fonds multilatéral dédié à la thématique de l’environnement et en particulier à la biodiversité, qui prendra une ampleur croissante dès 2021, notamment du fait d'échéances politiques de grande ampleur.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Fonds pour les pays les moins avancés ( LDC Fund ) : 20,0 M€ en AE et 10 M€ en CP
 
@@ -1207,7 +1173,6 @@ Suite à l’annonce du président de la République lors du Sommet du G7 à Bia
 La contribution française comprend une partie don pour 1 238 M€, financée à la fois par le Fonds de solidarité pour le développement (FSD) et par le programme 110, un montant de 419,28 M€ de CP étant prévu sur le programme 110 en 2022. La contribution française comprend également un prêt très concessionnel de 310 M€ dont les bonifications d’intérêts sont également portées par le programme 110. Pour rappel, lors de la contribution précédente, un prêt avait également été accordé pour 285 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 #### Bonifications des prêts de l’AFD au Fonds vert pour le climat : 16,2 M€ en CP
 
@@ -1234,7 +1199,6 @@ Le Fonds d’adaptation, administré par la Banque Mondiale et devenu opération
 Lors du sommet du G8 de juillet 2008, les chefs d’État et de gouvernement ont approuvé la création de fonds d’investissement pour le climat, dont le Fonds pour les technologies propres (Clean Technologies Fund - CTF), administré par la Banque mondiale. A cette occasion, la France s’est engagée à contribuer à hauteur de l’équivalent en euros de 500 M$, cette contribution prenant la forme, d’une part, d’un prêt très concessionnel réalisé pour le compte et au risque de l’État par l’AFD et, d’autre part, d’un apport de projets par l’AFD (à hauteur de 200 M$). Le prêt d’un montant de 203 M€ (équivalent de 300 M$ à la date de l’engagement) et d’une durée de 20 ans dont 10 ans de différé du remboursement du principal, a été versé fin 2010. Le taux d’intérêt du prêt est fixé à 0,75 %, ce qui traduit le haut niveau de concessionnalité consenti au Fonds pour les technologies propres. Les bonifications d’intérêt versées par l’État à l’AFD au titre de la présente ligne ont pour objet de neutraliser le coût pour l’AFD de ce prêt. Le coût budgétaire total, étalé sur toute la durée de vie du prêt, a été initialement évalué à 135 M€ (somme engagée en 2009), puis ramené à 76 M€ en raison de conditions de financement de l’AFD très favorables (les AE non utilisées ont été annulées en 2011). Le besoin de CP pour 2022 est de 4,21 M€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les statuts de ce fonds prévoyaient son extinction dès lors que « l’architecture de la finance climat serait effective », ce qui est désormais le cas aux yeux de la France, du fait du lancement du Fonds vert pour le climat en 2015. Aucune nouvelle contribution française au CTF n’est donc envisagée.
 
@@ -1265,7 +1229,6 @@ La quinzième reconstitution (FAD-15) pour la période 2020-2022, a permis une a
 La France a annoncé une contribution de 537 M$ au FAD-15 entièrement en dons. Les priorités françaises ont bien été prises en compte dans le cadre de ces négociations avec notamment le renforcement de l’action en faveur du Sahel
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 (+65 % d’augmentation par rapport au cycle précédent) et un accroissement significatif de la part des financements contribuant à la lutte contre le changement climatique (cible à 40 % des financements).
 
@@ -1290,7 +1253,6 @@ En 2020, le FIDA a soutenu 45 projets et programmes (dont 4 nouveaux) dans 24 pa
 Conformément aux promesses faites par le président de la République lors du One Planet Summit en janvier 2021, la France a annoncé en février 2021 lors de la dernière réunion de la 12e reconstitution des ressources du FIDA (FIDA-12, 2022-2024) une augmentation de 50 % de la contribution française (soit 106 M$). La contribution sera versée annuellement en trois fois. En tenant compte de la couverture de change, la contribution française a été optimisée et sera de 85,6 M€. Le premier décaissement interviendra en 2022 pour un montant de 28,54 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -1322,7 +1284,6 @@ Le programme 110 contribue également au renforcement des capacités des pays b�
 Par ailleurs, conformément aux engagements pris par la France lors de la Conférence ministérielle de l’Organisation mondiale du commerce (OMC) de Doha, le Programme français de renforcement des capacités commerciales (PRCC), cogéré par l’AFD et cofinancé par le ministère de l’Économie, des Finances et de la Relance, et par le ministère de l’Europe et des affaires étrangères est le principal outil d’aide bilatérale de la France pour l’aide au commerce. Les projets, identifiés par les agences de l’AFD et les services économiques [1], en lien avec les pays bénéficiaires, permettent par des dons de renforcer les capacités commerciales de ces États (par exemple par la création d’indications géographiques ou la mise aux normes sanitaires d’une unité de production).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 47 -->
 
 Cette action retrace également les crédits destinés au Fonds français pour l'environnement mondial (FFEM), qui cofinance dans les pays émergents et en développement des projets particulièrement innovants liés à la prévention du changement climatique, la protection de la biodiversité et la gestion des eaux internationales.
 
@@ -1357,7 +1318,6 @@ Enfin, dans la continuité du Conseil présidentiel du développement du 17 déc
 Certaines actions bilatérales financées par le programme 110 sont mises en œuvre par l’Agence française de développement (AFD) et par Natixis pour le compte de l'État.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 #### Rémunération de l'Agence française de développement (AFD) : 7,0 M€ en AE=CP
 
@@ -1392,7 +1352,6 @@ Les crédits concernés par cette ligne servent principalement à rémunérer le
 Compte-tenu du montant significatif de l’enveloppe des Prêts du Trésor (programme 851 « Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France») et même s’il n’y a pas de proportionnalité exacte entre le montant de l’enveloppe des Prêts et celui du coût total des évaluations de l’année, un nombre important de projets de prêts laisse prévoir un nombre conséquent d’évaluations préalables et missions d’appui à effectuer. La demande de crédits pour 2022 s’élève à 0,60 M€ (AE=CP), comme l’année précédente.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 49 -->
 
 #### 2 – RECHERCHE INNOVATION EVALUATION (AE : 4,2 M€ et CP : 4,2 M€)
 
@@ -1429,7 +1388,6 @@ Les AE ont fortement progressé ces dernières années, du fait de la croissance
 Le besoin de CP (260 M€) est en hausse par rapport à 2021 (220 M€) en raison de l’augmentation des AE engagées depuis 2019.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 2 – AIDES BUDGETAIRES GLOBALES (AE= CP : 60,0 M€)
 
@@ -1458,7 +1416,6 @@ Les montants demandés en 2022 accompagnent l’accélération des décaissement
 La coopération technique avec le continent africain constitue une priorité de la coopération technique française, dans la continuité du Sommet sur le financement des économies africaines (mai 2021), et à l’occasion du Sommet Afrique-France de Montpellier (prévu pour octobre 2021). Le financement de dispositifs complémentaires élaborés à la suite de ces deux sommets pourra mobiliser un montant maximum de 14,4 M€ en AE=CP en 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 51 -->
 
 #### Experts techniques internationaux (ETI) : 10,0 M€ en AE= CP
 
@@ -1493,7 +1450,6 @@ La mise en place du mécanisme de compensation représente un effort supplément
 En réponse à l’appel du 4 juillet 2019 des ministres du G7 et du G5 Sahel chargés de la coopération et du développement économique à soutenir la mobilisation des ressources intérieures, la France renforce son action bilatérale comme multilatérale (déjà détaillée dans l’action n°1 du programme) pour la gouvernance financière en Afrique subsaharienne. Les pays les moins avancés (PMA) africains, en particulier au Sahel, ont des besoins particulièrement importants en matière de mobilisations de leurs ressources intérieures. La France s’est engagée à appuyer l’initiative fiscale d’Addis-Abeba et à soutenir les efforts en faveur de la mobilisation des ressources intérieures et le renforcement des capacités des administrations des pays partenaires. Au niveau national, la stratégie interministérielle sur la mobilisation des ressources intérieures et le plan d’investissement stratégique pour le développement (PISD), qui lui est adossé, présentent les grandes orientations et les priorités sectorielles de la France sur ce sujet sur 2020-2023. Ils ont vocation à guider les projets de l’AFD et d’Expertise France et servent de cadre de supervision de la coopération française en matière de mobilisation des ressources intérieures, avec une approche fondée sur les résultats et la redevabilité des actions des opérateurs.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En 2022, il est prévu un financement de 6 M€ en AE et 19 M€ en CP, qui seront mis en œuvre par Expertise France et l’AFD avec une répartition équilibrée qui sera déterminée sur la base des projets afin de maximiser l'impact du financement public.
 
@@ -1522,7 +1478,6 @@ Il est prévu un engagement de 5 M€ jusqu’en 2026 avec un décaissement de 
 Clermont-Ferrand a acquis depuis plusieurs décennies une expertise reconnue internationalement sur les questions d’économie du développement, grâce à la présence du CERDI (Centre d’études et de Recherche sur le
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 53 -->
 
 Développement International), unité mixte de recherche rattachée au CNRS et à l’Université-Clermont-Auvergne (UCA), qui délivre le Master maîtrise d’ouvrage pour le développement (MODEV), ainsi qu’à la FERDI (Fondation pour les Etudes et Recherches sur le Développement International).
 
@@ -1561,7 +1516,6 @@ La stratégie 2019-2022 du FFEM, adoptée par son comité de pilotage fin 2018, 
 - Le cycle de vie des produits, les pollutions et les déchets.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le FFEM a été reconstitué lors de la loi de finances 2019 pour la période 2019-2022 à hauteur de 120 M€ d'AE. Le besoin de CP pour 2022 est de 30 M€ de CP.
 
@@ -1593,7 +1547,6 @@ Les accords de consolidation donnant lieu à l’annulation des créances porté
 Cette action comprend également les crédits destinés à compenser le coût, pour les institutions multilatérales, des annulations de dette décidées en particulier à la réunion des ministres des finances du G8 de Londres (juin 2005), de manière à ce que leurs moyens d'action en faveur du développement soient pleinement maintenus.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1626,7 +1579,6 @@ La France participe pleinement à la mise en œuvre de l'initiative PPTE, dont e
 Pour les pays non éligibles à l'initiative PPTE, la France peut également leur accorder des traitements de dette, conformément à l'approche d'Évian adoptée en 2003 par le Club de Paris. Celle-ci consiste, pour les pays confrontés à une dette non soutenable, en un traitement de la dette au cas par cas permettant de rétablir la viabilité de la dette. Ce traitement peut consister en un rééchelonnement non-concessionnel ou comporter des annulations de dette, selon l’analyse de la soutenabilité de la dette du pays concerné.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dette multilatérale
 
@@ -1663,7 +1615,6 @@ Lors de la dix-neuvième reconstitution de l’AID (AID-19), les montants corres
 De plus, du fait de l’avancée de la reconstitution de l’AID-20 d’une année (le 19ème cycle de l’AID étant raccourci d’un an), le calendrier et les paiements au titre de la compensation d’annulation de dettes envers l’AID seront revus à cette occasion et un nouvel engagement devra être réalisé dès 2022 pour couvrir les deux dernières années du 20ème cycle. Le montant à engager est estimé à environ 170 M€.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 57 -->
 
 #### Compensation des annulations de la dette multilatérale des Pays pauvres très endettés (PPTE) envers le Fonds africain de développement : 28,1 M€ de CP
 
@@ -1686,7 +1637,6 @@ Comme lors de chaque cycle de reconstitution, lors de la quinzième reconstituti
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1709,7 +1659,6 @@ La dotation de l’Agence transitera par le compte d’affectation spéciale "Pa
 Les crédits du présent programme permettent d’honorer les engagements du programme 110 "Aide économique et financière au développement" et du programme 853. En conséquence, les objectifs structurants et les indicateurs de performance correspondants sont communs à ceux des programmes 110 et 853. Ils sont donc intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 Renforcement des fonds propres de l'Agence française de développement PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 365 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1734,7 +1683,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1767,7 +1715,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 Renforcement des fonds propres de l'Agence française de développement JUSTIFICATION AU PREMIER EURO Programme n° 365 63 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1783,7 +1730,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Renforcement des fonds propres de l'Agence française de développement Programme n° 365 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1812,7 +1758,6 @@ Les crédits du présent programme permettent d’honorer les engagements du pro
 Les crédits sont ouverts et seront consommés en AE = CP sans nécessiter d’échéancier de CP pluriannuels.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 Renforcement des fonds propres de l'Agence française de développement JUSTIFICATION AU PREMIER EURO Programme n° 365 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1862,7 +1807,6 @@ Symétriquement, ces prêts seront remboursés de façon anticipée par l’Agen
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1891,7 +1835,6 @@ Le directeur général de la mondialisation, de la culture, de l’enseignement 
 Le projet annuel de performance 2022 s’inscrit dans le cadre défini par le rapport annexé à la loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales, le «  cadre de partenariat global », qui renouvelle les objectifs, la méthode et le pilotage de l’aide publique au développement française. Il maintient un effort important sur la composante de l’aide-projet mise en œuvre par l’AFD, tout en renforçant d’autres instruments du programme 209 au service de priorités claires (santé, éducation, égalité entre les femmes et les hommes, fragilités et crises, sécurité alimentaire, biodiversité et climat) et des pays les plus vulnérables, en particulier en Afrique  : aide humanitaire, contributions volontaires de la France à un certain nombre de fonds multilatéraux (dont le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme, l’Alliance du Vaccin GAVI, le Partenariat mondial pour l’Éducation), conduite de projets par les ambassades sur le terrain via les fonds de solidarité pour les projets innovants (FSPI), fonds de soutien à la coopération décentralisée et aux organisations de la société civile (le CICID fixe l’objectif d’un doublement entre 2017 et 2022).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement PRÉSENTATION STRATÉGIQUE Programme n° 209 69 -->
 
 Le budget 2022 est marqué par les éléments clés suivants :
 
@@ -1916,7 +1859,6 @@ Les crédits du programme 209 permettront à la France de poursuivre son action 
 La France promeut une politique partenariale de développement qui reconnaît le rôle et la complémentarité de l’ensemble des acteurs impliqués dans la politique de développement et de solidarité internationale. Elle mobilise à cet effet les collectivités territoriales, les organisations de la société civile et le secteur privé. En cohérence avec les conclusions du CICID de février 2018 et avec l’objectif fixé par la loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales, les crédits du programme 209 alloués pour soutenir les projets initiés par les ONG françaises et internationales et les acteurs de la coopération décentralisée et du volontariat sont en hausse pour le PLF 2022. Entre 2017 et 2022, les fonds transitant par les organisations de la société civile et ceux destinés au soutien à l’action extérieure des collectivités territoriales seront doublés en volume. La France soutient le volontariat international d’échange et de solidarité qui permet aux associations de mobiliser des ressources humaines au bénéfice de leurs partenaires ou directement sur leurs projets de terrain.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### 3/ Porter les priorités stratégiques françaises dans l’aide au développement européenne
 
@@ -1933,7 +1875,6 @@ Dans le contexte de la hausse des moyens consacrés à l’aide publique au dév
 ### Depuis la Déclaration de Paris (2005) et les Forums de haut niveau d’Accra (2008) et de Busan (2011) sur l’efficacité de l’aide, la France a consolidé le système de redevabilité de sa politique de développement afin d’en renforcer le
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement PRÉSENTATION STRATÉGIQUE Programme n° 209 71 -->
 
 pilotage et l’appropriation par les pays partenaires. Elle transmet chaque année au Comité d’aide au développement (CAD) de l’OCDE les données statistiques de l’APD française, qui font foi au plan international. Elle publie depuis 2016 les données relatives au suivi des projets bilatéraux mis en œuvre par le MEAE et l’AFD sur un portail unique (https://afd.opendatasoft.com/page/accueil/) selon les standards de l’Initiative Internationale pour la Transparence de l’Aide (IITA), à laquelle elle a adhéré en 2016. La loi de programmation relative au développement solidaire et à la lutte contre les inégalités mondiales va au-delà de cet objectif en prévoyant la mise en place d’une base de données unique ouverte, d’ici au 4 août 2022, regroupant l’ensemble des informations relatives à l’APD bilatérale et multilatérale de la France.
 
@@ -1958,7 +1899,6 @@ pilotage et l’appropriation par les pays partenaires. Elle transmet chaque ann
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2011,7 +1951,6 @@ Chaque indicateur se calcule comme suit :
 - L’APD en don-projet déclarée par l’AFD
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 73 -->
 
 - L’APD bilatérale déclarée par le MEAE sur le P209
 
@@ -2044,7 +1983,6 @@ Les crédits pour le climat, l’adaptation et l’atténuation (marqueurs de Ri
 La France s'engage avec détermination en faveur de la mise en œuvre irréversible de l'Accord de Paris et le rehaussement de l'ambition pour le climat. Dès 2015, la France a pris l’engagement de mobiliser en 2020 5  Md€ de financements pour l’action climatique dans les pays en développement, dont 1,5 Md€ consacrés à l’adaptation. En 2020, le président de la République a relevé et prolongé cet engagement, le portant à 6  Md€ par an de 2021 à 2025, dont un tiers pour l’adaptation. Cet engagement porte sur les financements publics bilatéraux (AFD, FFEM, FASEP, Prêts du Trésor) et multilatéraux (fonds concessionnels des BMD, fonds verticaux pour le climat et l’environnement). Le groupe AFD a pris l’engagement que 50 % de ses financements présentent des co-bénéfices climat, ce qui devrait se traduire dans les prochaines années par une augmentation de la part d’APD marquée «  climat », au fur et à mesure des décaissements. Le groupe AFD assurera également une activité « 100 % compatible avec l'Accord de Paris » : ses interventions seront cohérentes avec les trajectoires d'un développement bas carbone et résilient des pays partenaires et en particulier l'absence d'effets à long terme qui « verrouillerait » les pays partenaires sur une trajectoire carbonée. L’ensemble de ces engagements devraient ainsi porter la part des crédits du P209 pour le climat, l’adaptation et l’atténuation (marqueurs de Rio) à hauteur de 18,5 % en 2022.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Sous-indicateur 1.1.3. : « Part des crédits bilatéraux pour l’éducation »
 
@@ -2065,7 +2003,6 @@ Si l'action de la France en matière de santé s’opère essentiellement au niv
 Pour apporter un appui supplémentaire aux pays les plus démunis face à cette crise, des moyens complémentaires ont été redirigés vers le continent africain par le MEAE, notamment à travers son Centre de crise et de soutien, le ministère de l’Économie, des Finances et de la Relance, le ministère de l’Enseignement Supérieur, de la Recherche et de l’Innovation (MESRI) ou encore le ministère des Solidarités et de la Santé (MSS). L’ensemble de ces engagements se traduiront en APD allouée au secteur de la santé dans les années à venir. Dès lors, on peut ainsi estimer que la part des crédits bilatéraux pour la santé sera stable sur la période 2021-2022, et s’établira à 17,1  % en 2022. Cette légère diminution (-0,4 %) résulte d’un effet en trompe-l’œil, conséquence directe de la forte hausse des crédits bilatéraux du P209 (+27 % entre 2021 et 2022) en lien avec la recommandation du CICID de 2018, rappelée dans la loi de programmation, de concentrer les efforts de l’aide publique au développement sur le canal bilatéral.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 75 -->
 
 ### INDICATEUR 1.2 – Part des crédits multilatéraux du programme et des taxes dédiés aux priorités sectorielles du CICID
 
@@ -2118,7 +2055,6 @@ Périmètre : contributions multilatérales sur le P209 (hors FED) et FSD.
 Face à l’augmentation des fragilités dans le monde, la France renforce son action dans les pays en crise, en sortie de crise et en situation de fragilité. Dans ce contexte, elle s’est engagée à accroître ses contributions multilatérales pour les agences humanitaires de l'ONU, dans le cadre de la cible de 500 millions d’euros consacrés à l’aide humanitaire en 2022. En 2021, 114 millions d’euros d’APD multilatérale devraient être alloués par la France au secteur «  Crises et fragilité » (+3 M€ par rapport à la prévision initiale), soit 14,5 % des crédits multilatéraux, dont 26,4 millions d’euros par le biais de la Facilité de l’UE en faveur des réfugiés en Turquie (FRIT) et 45 millions d’euros via le Haut-Commissariat des Nations unies pour les Réfugiés (HCR). En 2022, la poursuite des engagements multilatéraux en faveur de la stabilité internationale et de la réponse aux fragilités devrait porter l’APD multilatérale à 156 millions d’euros, soit 12,4 % des crédits multilatéraux. Cette diminution en proportion (-2,1 % par rapport à la prévision actualisée 2021) s’explique par une forte hausse du volume global des crédits multilatéraux (dont FSD), qui devraient passer de 785 millions d’euros en 2021 à 1,3 milliard d’euros en 2022, supérieure à celle attendue pour les crédits alloués aux crises et fragilités (+43 millions d’euros par rapport à 2021).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Sous-indicateur 1.2.2. : « Part des crédits multilatéraux pour l’éducation »
 
@@ -2145,7 +2081,6 @@ Précisions méthodologiques
 Les pays prioritaires correspondent à la liste de 19 pays définis par le CICID de février 2018.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 77 -->
 
 Sous-indicateur 1 : « Part des crédits du programme et des taxes destinées à des pays prioritaires »
 
@@ -2180,7 +2115,6 @@ En 2021, 27,9 % des crédits bilatéraux et multilatéraux du programme 209 et 
 Points d’attention d’ordre méthodologique : la part des crédits multilatéraux dirigée vers les pays prioritaires (17 % estimés en 2021) est calculée sur la base de données limitées. Elle est fortement dépendante des décaissements du Fonds mondial de lutte contre le SIDA, la tuberculose et le paludisme (FMSTP), qui représente plus de la moitié (53 %) des crédits multilatéraux du P209 (hors FED) et du FSD, et dirigés à hauteur de 21  % (données 2019) vers nos pays prioritaires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -2219,7 +2153,6 @@ L’indicateur 2.1 (Part de l’APD bilatérale française transitant par la soc
 Paradoxalement, l’évolution rapide de la trajectoire conduit néanmoins l’indicateur prévisionnel en 2021 à accuser un recul plus marqué en raison de la hausse considérable de l’APD bilatérale totale. Ceci ne contredit pas cependant l’évolution prévue des montants alloués aux organisations de la société civile qui devrait atteindre la cible CICID établie pour 2022 (620 M€).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 79 -->
 
 La trajectoire 2017-2022 devait permettre à cette aide bilatérale d’atteindre 560 M€ en 2021, la trajectoire déjà observée depuis laissant penser que l’aide transitant par les OSC pourrait atteindre 575 M€ cette année. La réponse française à la crise sanitaire et à ses conséquences s’est en effet en partie appuyée sur les OSC. A titre d’exemple, 20 millions d’euros ont ainsi été dégagés de manière additionnelle dans le cadre de la lutte contre la Covid-19 au profit des OSC, et de manière plus large, l’initiative «Santé en Commun» mise en œuvre par l’AFD, consacre également le rôle des organisations de la société civile comme acteurs de mise en œuvre de l’aide publique au développement.
 
@@ -2272,7 +2205,6 @@ Dans ce cadre, outre les appels à projets géographiques et thématiques, la DA
 - En 2021, le renforcement du programme de labellisation EXPE-CT, a donné lieu à 32 labellisations de collectivités territoriales. Ces labellisations, qui contribuent à la visibilité et la promotion de l’expertise territoriale française, donneront lieu à des missions d’experts en 2021/2022, lesquelles déboucheront sur des projets de coopération décentralisée dès le début de l’année 2022.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 - Le nouvel appel à projets "Clés en main", inauguré fin 2020, a généré depuis son lancement, l’intérêt de nombreuses collectivités territoriales qui ont profité de l’effet de mutualisation pour s’engager dans des projets de coopération décentralisée dont les effets seront visibles dès 2022.
 
@@ -2320,7 +2252,6 @@ Sources des données : Expertise France
 Il s'agit ici uniquement des données concernant Expertise France.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 81 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2341,7 +2272,6 @@ La création du sous-indicateur 2.3.2 induit un changement méthodologique avec 
 Les prévisions 2021 (100 M€) et 2022 (134 M€) correspondent aux objectifs plancher fixés à Expertise France dans son Contrat d’Objectifs et de Moyens (COM), qui dote l’établissement d’un mécanisme de compensation des pertes engendrées par les projets stratégiques mais non rentables, financés par l’UE, en contrepartie d’un effet de levier fixé à 1/18. 1€ de compensation financée par l’État français devra générer 18€ de contrats européens confiés à Expertise France.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -2381,7 +2311,6 @@ De nombreuses incertitudes pèsent sur les prévisions de décaissement du FED, 
 En outre, il convient de rappeler que la programmation du FED fonctionne de manière pluriannuelle : les stratégies pays définies pour la période 2014-2020 se déclinent par des programmes d'actions annuels (PAA), déclinaison opérationnelle des programmes indicatifs nationaux. Les PAA sont un recueil de projets dans un ou plusieurs secteurs de concentration, chaque projet ayant une durée distincte (36-48 mois en moyenne) et son propre calendrier de décaissement. Les versements peuvent de ce fait être irréguliers d’une année sur l’autre sans que des conséquences politiques puissent en être tirées.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 83 -->
 
 ### Sous-indicateur 3.1.1. : « Part des versements du FED dans les pays prioritaires de la France »
 
@@ -2414,7 +2343,6 @@ En 2021, la part des versements du FED pour le sujet égalité femmes-hommes dev
 Parmi les versements réalisés en 20215, on peut noter le soutien à la santé sexuelle et reproductive, le soutien aux organisations des droits des femmes ou encore le planning familial. Les premiers pays bénéficiaires sont le Soudan du Sud, le Burkina Faso, le Cameroun et le Bénin.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l'égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### Sous-indicateur 3.1.6. : « Part des versements du FED pour la santé »
 
@@ -2457,7 +2385,6 @@ En ce qui concerne la prévision actualisée en 2021, cette hausse (passage de 7
 En ce qui concerne la prévision en 2022, le chiffre de 7,13 % met en relief un retour vers la trajectoire plus classique du C2D et vers un montant comparable au chiffre de 2021 (plus de 300 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Solidarité à l'égard des pays en développement Programme n° 209 85 -->
 
 ### INDICATEUR 4.2 – Frais de gestion du programme 209
 
@@ -2497,7 +2424,6 @@ Les frais de gestion sur le canal multilatéral diffèrent en fonction des agenc
 En 2021, la part des versements du FED pour ses frais de gestion devrait atteindre 4 %, chiffre stable par rapport aux prévisions 2021. Ces frais sont appelés à diminuer à mesure de la clôture des programmes du FED et de la mise en œuvre opérationnelle à partir de janvier 2022, du nouvel instrument d'action extérieure de l'UE, le NDICI – Europe dans le monde, qui opère la fusion d'une dizaine d'instruments européens de financement du développement, dont le FED.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2528,7 +2454,6 @@ En 2021, la part des versements du FED pour ses frais de gestion devrait atteind
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Solidarité à l'égard des pays en développement Programme n° 209 87 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2557,7 +2482,6 @@ En 2021, la part des versements du FED pour ses frais de gestion devrait atteind
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l'égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p088-t226 pages=88 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2579,7 +2503,6 @@ En 2021, la part des versements du FED pour ses frais de gestion devrait atteind
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2615,7 +2538,6 @@ En 2021, la part des versements du FED pour ses frais de gestion devrait atteind
 Le plafond d’autorisation des emplois du programme 209 pour l’année 2022 (1 458 ETPT) reste stable par rapport à 2021.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2662,7 +2584,6 @@ Les personnels relevant des catégories LOLF G3 « CDD et volontaires internatio
 A titre indicatif, sur le périmètre ministériel, la consommation de la catégorie G3 s’élevait en 2020 à 1  806 ETPT à l'étranger (soit 74 % du total des G3) et à 645 ETPT en administration centrale (26 % du total).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2695,7 +2616,6 @@ Les 1 458 ETPT du plafond d'emplois du programme 209 sont regroupés au sein de 
 - du réseau des « Alliances françaises », établissements de droit local, dans lesquels le MEAE affecte des agents expatriés ou VI : pour en assurer la direction et/ou dispenser des cours de français et encadrer des activités culturelles.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - des quelques experts techniques mis à la disposition des institutions des pays partenaires encore rattachés au MEAE, la plupart d’entre eux relevant désormais des opérateurs.
 
@@ -2732,7 +2652,6 @@ Le montant de la contribution employeur au compte d'affectation spéciale (CAS) 
 Le montant prévu au titre du versement de l'allocation d'aide au retour à l'emploi (ARE) est de 2,1  M€ pour un nombre prévisionnel de 132 bénéficiaires.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 93 -->
 
 <!-- tableau id=p093-t166 pages=93 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -2778,7 +2697,6 @@ Le glissement vieillesse-technicité (GVT) solde est évalué à 1,22 M€. Il 
 Les autres variations des dépenses de personnel s’élèvent à 1,2 M€. Elles comprennent principalement les crédits nécessaires à la couverture de l’extension en année pleine de l’effet change prix sur les indemnités de résidence à l’étranger (connu en juillet 2021) ainsi qu’une estimation de l’effet prix pour 2022 sur les rémunérations des ADL et les indemnités de résidence à l’étranger. L’économie prévisionnelle générée par la suppression de l’indemnité exceptionnelle de compensation de la CSG (IECSG) en application du décret n°2015-492 du 29 avril 2015 est de 0,04 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les autres variations comprennent également les prestations sociales et allocations diverses de catégorie 23 à hauteur de 0,11 M€ correspondant au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État conformément au décret n°2021-1164 du 8 septembre 2021.
 
@@ -2827,7 +2745,6 @@ Le coût d’entrée prévisionnel des G5 est supérieur au coût de sortie pré
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 95 -->
 
 Les données relatives aux mesures catégorielles figurent dans la justification au premier euro du programme 105, pour l'ensemble des programmes au périmètre ministériel.
 
@@ -2836,7 +2753,6 @@ Les données relatives aux mesures catégorielles figurent dans la justification
 Les éléments de l'action sociale ministérielle sont présentés dans le projet annuel de performance du programme n°105 de la mission "Action extérieure de l'État".
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2867,7 +2783,6 @@ Les éléments de l'action sociale ministérielle sont présentés dans le proje
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 97 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2899,7 +2814,6 @@ Les instruments bilatéraux de réponse aux urgences humanitaires (Fonds d’urg
 Les interventions peuvent être mises en œuvre par le ministère ou par des opérateurs (Agence française de développement, Canal France International, Expertise France, France Volontaires International, CIRAD et Institut de recherche pour le développement) sous la forme de dons-projets, ou par d’autres canaux et instruments tels que les organisations de la société civile, le volontariat international ou encore la coopération décentralisée.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p098-t150 pages=98 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2954,7 +2868,6 @@ Il s’agit essentiellement de bourses de stage destinées à des ressortissants
 - une immersion dans une institution française (Barreau de Paris, Cour de Cassation, Conseil d’État).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 99 -->
 
 En 2022, une hausse de 0,5 M€ par rapport à l’enveloppe 2021 a été entérinée afin de renforcer le nombre de bourses délivrées pour assister à des formations dans différentes écoles (ENA, ENFIP, ENM, IRA). L’enveloppe globale de 6,3 M€ dédiée aux bourses permettra de soutenir ces filières avec un objectif de 100 bourses en 2022, accompagné d’une clause de revoyure.
 
@@ -2989,7 +2902,6 @@ Association loi de 1901, la French-African Foundation est une structure qui a po
 Ces Young leaders sont appelés à jouer un rôle important et à porter de nouvelles perspectives dans les relations franco-africaines. En 2021, une première contribution de 490 000 € a permis de soutenir le passage à l’échelle de ce programme, en lien avec l’AFD qui est co-financeur (550k€) ainsi que le secteur privé (450k€). Une nouvelle contribution à hauteur de 0,49 M€ en 2022 permettra de pérenniser cette action.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p100-t159 pages=100 -->
 - **Titre** : Opération budgétaire « Moyens attribués aux établissements partenaires » : 87 987 523 € en AE et 57 966 398 € en CP
@@ -3019,7 +2931,6 @@ En 2022, les moyens alloués à l'opérateur répondent à cette typologie avec,
 Enfin, pour la première année en PLF, les crédits en faveur d’Expertise France incluent les moyens dédiés à l’Initiative précédemment positionnés sur le Fonds de Solidarité pour le Développement et faisant partie intégrante de l’engagement français auprès du Fonds mondial de lutte contre le sida, la tuberculose et le paludisme. En 2022, ces moyens s’élèvent à 40,4 M€ en AE et 11,6 M€ en CP et s’inscrivent pleinement dans les engagements français au titre du Fonds mondial de lutte contre le sida, la tuberculose et le paludisme.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 101 -->
 
 2/ Canal France International :  7 620 946 € en AE=CP
 
@@ -3050,7 +2961,6 @@ A titre d’exemple, les projets suivants seront mis en œuvre en 2022 :
 L’Institut Pasteur (IP), fondation de droit privé à but non lucratif, contribue à la prévention et au traitement des maladies, en priorité infectieuses, par la recherche, l’enseignement, et des actions de santé publique.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Présent dans 25 pays sur tous les continents, le Réseau International des Instituts Pasteur (RIIP ou Pasteur Network) est une communauté de 32 instituts de recherche unis par des valeurs et des missions communes, soutenant à la fois des collaborations bilatérales et multilatérales à l'échelle du réseau. De par son histoire et le rôle particulier de l'IP au sein du réseau, le RIIP est le fer de lance de la France dans le domaine de la recherche mondiale en santé. Implanté en particulier au cœur de nombreuses zones d’endémie, il assure un rôle majeur de sentinelle face aux émergences infectieuses (Covid-19, Ebola, peste) en matière de recherche scientifique, de services de santé publique et de formation. Ainsi, parmi les 32 institutions parties, 18 sont Centres de référence des virus respiratoires ou Centres collaborateurs OMS.
 
@@ -3071,7 +2981,6 @@ Le projet Coopération et « monde d’après » vise la co-production d’an
 L’aide-projet est composée des crédits de don-projet de l’AFD, de crédits à destination des ONG ainsi que des crédits du Fonds de solidarité prioritaire (FSP), auxquels s’ajoute la rémunération de l’AFD (isolée bien qu’intrinsèquement liée à la brique aide-projet).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 103 -->
 
 <!-- tableau id=p103-t120 pages=103 -->
 | Aide projet | AE | CP |
@@ -3099,7 +3008,6 @@ Le Fonds « Paix et résilience » (Minka) de l’AFD, créé en 2017 et doté d
 L’ambition concernant les fonds transitant par les ONG a également été relevée, conformément à l’objectif fixé par le CICID de les doubler entre 2017 et 2022. Le dispositif Initiatives des OSC (I-OSC) géré par l’AFD (97,8 M€ en 2019, 110 M€ en 2020 en AE et 130 M€ en 2021) est le principal canal par lequel transite l’APD mise en œuvre par les acteurs de la société civile (à peu près le quart du montant total des 320 M€ en 2017 d’APD qui transite via les ONG). Il a été complété en 2021 par le lancement d’un fonds de soutien aux organisations féministes de 120  M€ sur 3 ans, qui mobilisera le don-projet de l’AFD ainsi que les crédits du FSPI.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En outre, un Fonds innovation pour le développement est mis en œuvre par l’AFD depuis 2020 à hauteur de 15  M€ pour une durée de trois ans sur le programme 209, en complément de financements émargeant sur le P110. Pour honorer cet engagement, 5 M€ ont été programmés en 2021, et le seront de nouveau en 2022.
 
@@ -3136,7 +3044,6 @@ Une catégorie spécifique de projet dit PISCCA (Projets Innovants des Société
 La montée en puissance du FSPI depuis 2017 répond au souhait exprimé par le ministre de mettre cet instrument au service de l’engagement du MEAE en faveur du développement et de la politique d’influence.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 105 -->
 
 Cette montée en puissance s’est traduite par un élargissement de la liste des pays éligibles, qui sont passés de 82 en 2020 à 89 en 2021. Cette liste est en cours de réexamen afin de préparer l’appel à projets 2022.
 
@@ -3173,7 +3080,6 @@ Les projets de coopération en sécurité intérieure et en sécurité civile s�
 - participer à l’accroissement de la résilience des États et de leurs populations en cas de chocs exogènes (catastrophes d’origine naturelle ou humaine, attentat terroriste, etc...).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Ils portent sur la lutte contre le crime organisé et le trafic de stupéfiants, la formation de la police, le renforcement capacitaire en matière de police technique et scientifique, la lutte contre le terrorisme et la sécurité civile dans plusieurs zones géographiques (Afrique centrale et de l’Ouest, Caraïbes, Afrique du Nord) : trois projets régionaux sont consacrés à la sécurité intérieure et quatre projets (dont trois régionaux) portent sur la sécurité civile.
 
@@ -3210,7 +3116,6 @@ En complément de l’Initiative en faveur des pays pauvres très endettés (IPP
 Afin de redonner aux pays en développement endettés des marges de manœuvres budgétaires pour faire face à la crise de la Covid-19, le G20 et le Club de Paris ont agréé le 15 avril 2020 un moratoire temporaire sur le service de la dette, dont la durée a par la suite été prorogée jusqu’au 31 décembre 2021. Cette Initiative de suspension du service de la dette (ISSD), adoptée sous une forte impulsion française, prévoit donc la suspension et le report du paiement du service de la dette bilatérale dû aux créanciers publics officiels entre le 1er mai 2020 et le 31 décembre 2021, pour 73 pays pauvres éligibles au guichet concessionnel de la Banque mondiale (AID) et l’Angola (PMA). L’ensemble des pays africains titulaires de C2D y sont éligibles.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 107 -->
 
 Ce moratoire a d’ores et déjà entraîné plusieurs reports d’échéances depuis mai 2020 ainsi que leur étalement sur la période 2022-2024. A ce jour, les reports totalisent 166,5 M€ du C2D Cameroun ; 19,4 M€ du C2D République démocratique du Congo ; 31,4 M€ du C2D Guinée Conakry, 112,5 M€ du C2D Côte d'Ivoire et 56 M€ d’arriérés de paiements rééchelonnés au Congo.
 
@@ -3248,7 +3153,6 @@ Au Cameroun, où les tensions de trésorerie sont fortes, l’échéance d’oct
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’enveloppe dédiée à la gestion et sortie de crise pourra être abondée en cours d’année grâce à l’enveloppe de 22,6 M€ provisionné dans la rubrique « Partenariats en matière d’ODD » afin de répondre aux situations de crise en cours de gestion.
 
@@ -3275,7 +3179,6 @@ Le FUH est un instrument souple et réactif, caractérisé par une capacité de 
 La montée en puissance des cellules de gestion administrative et financière et d'audit-évaluation permet au COHS de gérer des budgets en augmentation croissante dans le respect des critères de transparence et de redevabilité. En application des recommandations issues de l’évaluation stratégique du FUH, le COHS poursuit l’adaptation de son dispositif pour renforcer sa gestion et son efficacité dans un contexte d’augmentation des crédits : poursuite de la structuration des procédures internes ; renforcement du dispositif RH en centrale et en poste ; cartographie des risques et accompagnement des partenaires ; changement de la dénomination du FUH en FUHS (Fonds d’urgence humanitaire et de stabilisation) pour inclure la stabilisation ; renforcement du pilotage budgétaire ; adaptation des méthodes de travail et réflexion sur de nouvelles modalités de financement et d’intervention.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 109 -->
 
 ### B / Une montée en puissance dans le cadre de la rénovation de la politique française d’aide publique au développement
 
@@ -3296,7 +3199,6 @@ L’enveloppe destinée à la zone ANMO comprendra le Fonds pour les victimes de
 En outre, comme chaque année, le CDCS allouera une enveloppe d’au moins 5  M€ pour soutenir des actions de déminage (dépollution, sensibilisation, gestion des stocks, formation), conformément aux engagements de la France dans le cadre de la convention d’Ottawa. Cette enveloppe bénéficiera principalement à la zone ANMO (Irak, Syrie, mais aussi Yémen), où les besoins en matière de déminage demeurent importants, mais également à l’Afrique, notamment pour des actions de formation, ainsi qu’à d’autres régions en fonction des besoins exprimés.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’augmentation des crédits permettra d’accroître la réponse française aux crises dans des zones qui restent encore, faute de moyens, insuffisamment investies, en particulier : la crise des Rohingyas au Bangladesh et en Birmanie, la dégradation de la situation à Haïti, la crise humanitaire au Venezuela ou encore la situation de crise prolongée en Ukraine.
 
@@ -3321,7 +3223,6 @@ Proposition PLF
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 111 -->
 
 Zone géographique
 
@@ -3351,7 +3252,6 @@ La stratégie de la France en matière d’assistance alimentaire est coordonné
 Outil souple et réactif, l’AAP permet de réagir aussi bien à des situations d’urgence que d’agir sur le plus long terme, pour restaurer les moyens d’existence (cheptel, intrants, outils, etc.) des populations touchées par des crises, ou de traiter les causes de la malnutrition chronique. Contribuant ainsi à la mise en œuvre du nexus entre action humanitaire et développement, l’AAP de la France privilégie des modalités visant une plus grande efficacité de l’aide : identification des besoins, ciblage des bénéficiaires, allocation de l’aide sous forme financière et non plus en nature, approvisionnement sur les marchés des pays en développement offrant un débouché pour les producteurs agricoles locaux, formation et soutien à la reprise de l'agriculture et de l'élevage, et renforcement de la coordination avec les États bénéficiaires et les partenaires humanitaires.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les pays prioritaires de la coopération au développement française bénéficient d'au moins 50 % de l'Aide alimentaire programmée. L’AAP est mise en œuvre par le canal d’organisations internationales (très majoritairement le Programme alimentaire mondial, mais aussi l’UNRWA, l’UNICEF, la FAO, l’OIM, ONU Femmes, etc.) et celui du CICR et d’organisations de la société civile (25 % des financements en 2020). Enfin, 80 % des financements contribuent par ailleurs à l’égalité de genre (CAD1 de l’OCDE).
 
@@ -3380,7 +3280,6 @@ Le contrat d'objectifs et de performance de l’opérateur poursuivra ainsi quat
 L’augmentation des moyens projetée sur le Volontariat s’inscrit en cohérence avec la loi de programmation pour le développement solidaire et la lutte contre les inégalités mondiales (LOPDSLIM), promulguée en juillet 2021. Elle permettra de poursuivre la dynamique de relance des dispositifs de volontariat, gérés par le Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 113 -->
 
 En 2022 les crédits seront répartis de la manière suivante :
 
@@ -3411,7 +3310,6 @@ Créé en 1986 au profit du Secrétaire d’État pour le Pacifique sud, aujourd
 Les moyens du Fonds Pacifique avaient cependant fortement décru au fil du temps : sa dotation, qui était proche de 5 M€ à l’origine et était encore de près de 3 M€ en 2008, a été ensuite fortement réduite, passant à environ 1,5 M€ entre 2014 et 2019. Dans un contexte régional qui a évolué, avec un regain d’intérêt des grandes puissances, principalement en raison de l’influence croissante de la Chine, et un réengagement des principaux pays de la zone, il était apparu nécessaire d’inverser cette tendance. A partir de l’exercice 2020, la dotation du Fonds Pacifique a ainsi bénéficié d’une forte revalorisation, en revenant à son niveau de la fin des années 2000 à hauteur de 3  M€. Le Fonds Pacifique sera une nouvelle fois doté de 3 000 000 € en AE=CP en PLF 2022, soit un montant stable par rapport à 2021.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Trois thématiques prioritaires sont recherchées dans les appels à projets et la sélection de ceux qui bénéficient de ses financements : lutte contre le changement climatique et prévention des risques de catastrophes, sécurité sanitaire et alimentaire, développement économique et création d’emplois. La problématique santé, qui est une priorité constante dans la sélection des projets, prendra certainement une place accrue en 2022 pour contribuer à la lutte contre les pandémies.
 
@@ -3436,7 +3334,6 @@ b) de nouvelles modalités d’action, avec l’intermédiation d’associations
 - l’Appel à propositions pour des programmes de coopération décentralisée « clés en main ». La DAECT a lancé en 2020 et 2021 cet appel à propositions destiné à permettre la participation de collectivités territoriales françaises à des programmes de coopération décentralisée préparés et portés par des associations ou des GIP regroupant, exclusivement ou partiellement, des collectivités territoriales françaises. Les projets retenus continueront d’être déployés en 2022 et une nouvelle campagne sera ouverte en 2022. La prévision de dépenses est estimée à 1 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 115 -->
 
 - programme « volontaires de l’AECT pour les ODD ». La DAECT a placé la jeunesse et le volontariat international au cœur de ses priorités depuis plusieurs années à travers les travaux menés au sein de la CNCD et les sept éditions des appels à projets « Jeunesse ». Grâce à cet investissement et à la mobilisation d’un large champ de partenaires, le volontariat international a gagné en visibilité auprès des collectivités territoriales, des projets innovants ont été menés et le nombre de volontaires engagés dans l’AECT a significativement augmenté. La DAECT passera à une nouvelle étape en confiant à France Volontaires la conception et la mise en œuvre d’un ou plusieurs programmes impliquant les collectivités territoriales dans un dispositif s’inspirant des programmes « clés en main ». Cette proposition fait écho aux recommandations formulées par le collège des collectivités territoriales de France Volontaire lors du processus de consultation autour des évolutions de l’opérateur. La prévision de dépenses est estimée à 0,7 M€.
 
@@ -3473,7 +3370,6 @@ La DAECT a ainsi mis en place une dynamique volontariste de soutien aux collecti
 Les contributions aux organisations internationales et aux fonds multilatéraux de développement permettent à la France de renforcer son influence dans le système multilatéral, d’y défendre ses intérêts et de promouvoir la gouvernance des biens publics mondiaux, en adéquation avec les priorités de son action extérieure.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le MEAE contribue par son expertise technique aux débats et activités de l’ONU et des organisations du système des Nations Unies, de la Banque mondiale, des banques régionales de développement et d’enceintes informelles telles que le G7, le G20 ou le groupe Utstein. Il met en œuvre une politique d’influence et participe à la définition et au pilotage d’initiatives multilatérales, en assurant une articulation étroite entre le niveau décisionnel et l’action de terrain.
 
@@ -3510,7 +3406,6 @@ La France contribue également aux fonds dits « verticaux », comme le Parten
 Traduction d’un engagement pris par la France, la mise à disposition de la Maison de la Francophonie a fait l’objet d’une convention entre l’Organisation internationale de la Francophonie (OIF) et l’État, signée à Québec le 18 octobre 2008 et entrée en vigueur le 1er septembre 2009. Cette convention prévoit la mise à disposition des locaux pour une durée de cinquante ans et peut être prorogée pour une durée équivalente par accord entre les parties. La société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État, a acquis l’immeuble auprès de l’État pour 59  M€ en septembre 2008, l’a aménagé et le loue à l’État (MEAE), qui le met à la disposition de l’OIF.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 117 -->
 
 Le précédent contrat de location a pris fin le 31 mars 2020. Le nouveau bail a été conclu pour une durée ferme de dix ans, prenant effet le 1er avril 2020, pour finir le 31 mars 2030.
 
@@ -3539,7 +3434,6 @@ Depuis 2020, année du cinquantenaire de la signature du traité fondateur de la
 Les 20 et 21 novembre 2021, le Président de la République se déplacera à Djerba en Tunisie pour le XVIIIe Sommet de la Francophonie, initialement prévu en 2020 mais reporté d'un an en raison du contexte sanitaire .
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Conformément au barème des contributions statutaires adopté à Erevan, la France versera, en 2022, une contribution statutaire à l’OIF à hauteur de de 15 828 202 €.
 
@@ -3574,7 +3468,6 @@ La France contribuera de même à l’organisation des grandes échéances qui s
 Outre ses financements accordés à la Francophonie multilatérale, la France contribuera par ailleurs en 2022 à la mise en œuvre de plusieurs projets francophones d’envergure, notamment l’inauguration de la « Cité internationale de la langue française » à Villers-Cotterêts et l’organisation du séminaire de haut niveau de valorisation de la langue française et de la diversité linguistique à Bruxelles (en lien avec les conclusions du « Groupe de travail pour la diversité linguistique et la langue française au sein des institutions européennes », présidé par le Professeur Christian Lequesne).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 119 -->
 
 <!-- tableau id=p119-t147 pages=119 -->
 - **Titre** : Opération budgétaire « Contributions multilatérales » : 786 396 579 € en AE=CP
@@ -3615,7 +3508,6 @@ Avec un montant de 180 494 788 € pour 2022, ces contributions sont en augmen
 i/ Le respect du droit international humanitaire (DIH) et la préservation de l’espace humanitaire : l’augmentation de nos contributions s’inscrit dans le prolongement de l’Appel à l’action humanitaire, lancé par la France et l’Allemagne en septembre 2019 au titre de l’Alliance pour le multilatéralisme, et dans le cadre de l’organisation de plusieurs événements internationaux importants (réunions ministérielles au CSNU en juillet 2021 et en marge du segment de haut niveau de l’AGNU en septembre 2021, forum humanitaire européen en janvier 2022 dans le cadre de la PFUE).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le Comité International de la Croix-Rouge (CICR) est un partenaire essentiel dans ce contexte, eu égard à sa capacité de dialogue avec l’ensemble des parties aux conflits, permettant de disposer d’un allié dans les domaines de la promotion du respect du DIH et des principes humanitaires. L’augmentation de nos financements permet de peser sur les choix et orientations stratégiques de l’organisation, tout en renforçant notre dialogue politique concernant les principaux théâtres d’opération humanitaire, alors que le CICR est parfois le seul acteur humanitaire international présent (cf. Haut-Karabagh par exemple).
 
@@ -3638,7 +3530,6 @@ Dans ce contexte, les contributions volontaires au Bureau de coordination des af
 Le rôle d’ONU Femmes est fondamental, dans un contexte d’aggravation des inégalités entre les femmes et les hommes, évoqué le 30 juin dernier par le Président de la République à l’occasion du Forum Génération Égalité. Après un lancement à Mexico en mars 2021, le Forum Génération Égalité, initié par ONU Femmes et co-présidé par la France et le Mexique, s’est tenu à Paris du 30 juin au 2 juillet 2021. Il a réuni des chefs d’État et de gouvernement et des dirigeants d’Organisations internationales, ainsi que des représentants de la société civile, de la jeunesse et du secteur privé pour prendre des engagements concrets en matière d’égalité entre les femmes et les hommes.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 121 -->
 
 La France compte parmi les 15 pays qui contribuent le plus au budget d’ONU Femmes. Sa contribution volontaire a presque doublé, s’établissant à 5 605 000 € en 2022.
 
@@ -3665,7 +3556,6 @@ L’essentiel des contributions volontaires à l’UNESCO est pour l’instant f
 Un montant de 2 M€ sera versé en faveur de l’UNOPS, dans le cadre du soutien au Fonds fiduciaire qui sera lancé à Marseille en novembre 2021 lors du Forum des deux rives et qui sera placé sous la présidence du Président de la République.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Santé mondiale
 
@@ -3692,7 +3582,6 @@ Le premier Hub a été annoncé le 21 juin 2021, par le DG de l’OMS, et les pr
 A ce stade, une vingtaine de partenaires ont exprimé leur intérêt à contribuer au transfert de technologie (académiques, entreprises spécialisées dans le tech transfer, biotech en phase 1 de leur vaccin, etc.). Le financement de la création d’un Hub en Afrique du Sud est évalué par l’OMS à hauteur de 40 M€ de juillet 2021 à décembre 2022. La France apportera un soutien décisif, qui lui permettra de mettre en œuvre une de ses principales priorités dans le contexte de la réponse à la Covid-19 et de favoriser une approche permettant le renforcement de l’accès équitable et le développement de capacités de production locales autonomes dans les pays africains.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 123 -->
 
 Cette première contribution se décomposera en une contribution à l’OMS et une autre contribution au Medecines Patent Pool, qui est un des acteurs clés du projet de hub de transfert de technologies ARNm.
 
@@ -3717,7 +3606,6 @@ Compte tenu de l’impératif de soutien aux politiques de développement, notam
 Le renforcement du rôle des coordonnateurs résidents intervient dans le cadre de la réforme du système de développement des Nation Unies (SDNU) lancée par le Secrétaire général, dont le but est d’améliorer l’efficacité collective des équipes-pays des Nations Unies pour mieux soutenir la mise en œuvre de l’Agenda 2030. La contribution française permet notamment de donner aux coordonnateurs résidents les moyens de mener la coordination des activités des agences des Nations Unies sur le terrain et de renforcer le dialogue avec les autorités du pays hôte. Cette réforme repose largement sur des contributions volontaires. La contribution française au PNUD pour 2022 est 2 M€.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 B) Jeunes Experts Associés - Fonds fiduciaires : 3 945 064 € en AE=CP
 
@@ -3763,7 +3651,6 @@ L’augmentation de 600 000 euros en 2022 répond à la hausse des recrutements
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 125 -->
 
 ### I/ Éducation
 
@@ -3790,7 +3677,6 @@ En 2022, la France versera 78 M€ au PME sur le P209, correspondant au premier
 Dans le cadre du Forum génération égalité, co-organisé par la France, le Mexique et ONU Femmes en juin 2021, la France a pris la tête d’une coalition d’action en faveur des droits à la santé sexuelle et reproductive et s’est engagée à financer le dialogue pour l’avortement sécurisé à hauteur de 5 M€ sur 5 ans.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le dialogue pour l’avortement sécurisé s’est constitué au lendemain de l’élection américaine de 2017 pour favoriser les synergies entre les acteurs voulant œuvrer pour le renforcement des systèmes de santé sexuelle et reproductive et favoriser un écosystème favorable à la réalisation du droit à l’avortement. Il se compose d’États (Pays-Bas, Suède, Danemark) et d’acteurs de la société civile (AmplifyChange, Ipas, MSI Reproductive Choices, Children Investment Fund fondation).
 
@@ -3809,7 +3695,6 @@ Afin de réduire ce déficit de financement, la présidence française du G7 a p
 Ce programme permettra de débloquer en cinq ans près de deux milliards d’euros au profit de dizaines de milliers d’entreprises dirigées par des femmes, sur la base d’un financement appuyé sur divers instruments (garanties, prises de participation dans le Fonds africain de garantie, assistance technique). Le programme 209 assume la contribution française à la partie « assistance technique » du dispositif, à hauteur de 25 M$ sur la période 2020-2024, soit une contribution annuelle en euros de 4,5 M€. Un premier décaissement a été réalisé en 2020 au « Gender Equality Trust Fund » de la BAfD en charge du déploiement du volet « assistance technique » du programme. La BAfD, en partenariat avec l’African Guarantee Fund (AGF), prévoit d’accompagner jusqu’à 12 institutions financières ainsi que d’accroître les connaissances financières et managériales d’environ 1 250 femmes entrepreneures. En 2021, la France continuera d’honorer son engagement en faveur du programme AFAWA, en contribuant à nouveau à hauteur de 4,5  M€ au dispositif d’assistance technique du programme. Le suivi de ce dispositif sera assuré par plusieurs ambassadrices de l’initiative AFAWA, dont fait partie la chanteuse franco-béninoise Angélique Kidjo, membre du Conseil présidentiel pour l’Afrique. Le fonds d’assistance technique est opérationnel depuis 2021 et l’accord apportant la garantie de la France et des Pays-Bas à la BAfD sera signé d’ici fin 2021.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 127 -->
 
 ### Fonds Mondial pour les Survivant(e)s de Violences Sexuelles liées aux Conflits : 2 620 000 €
 
@@ -3830,7 +3715,6 @@ La totalité des 6 Md€ des deux premières tranches a été engagée et contr
 Sur le plan humanitaire, le programme le plus important financé par la Facilité est le Filet de sécurité de sociale d’urgence (Emergency Social Safety Net – ESSN), qui accorde une allocation de base (entre 120 et 155 livres turques, soit environ 20 €, par mois et par bénéficiaire), sous la forme d’un versement mensuel sur une carte électronique, à plus de 1,8 millions de bénéficiaires. Doté d’un budget d’1,34 milliard d’euros, ce programme est depuis 2020 mis en œuvre par Fédération internationale des Sociétés de la Croix-Rouge et du Croissant-Rouge, qui a pris le relais du Programme alimentaire mondial. Il court jusqu’en mars/avril 2022. Sur le terrain, le Croissant-rouge turc (Kızılay) est l’opérateur. S’y ajoute depuis juillet 2021 un soutien complémentaire (C-ESSN) de 250 livres turques par personne pour les foyers bénéficiaires de ESSN les plus vulnérables (mères célibataires, handicapés, personnes à charge), qui doit bénéficier à 445 000 personnes ; ce soutien est mis en œuvre par le ministère turc de la Famille et de la Sécurité sociale et, sur le terrain, par Kızılay. La FRiT est le plus grand projet humanitaire de toute l’histoire de l’UE.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le programme de transfert de liquidités conditionné à l’éducation (Conditional Cash Transfer for Education project (CCTE)), mis en œuvre par l’UNICEF, représente le deuxième programme phare de la FRiT. D’un total de 854  M€ sur les deux tranches, ce programme vise à soutenir l’intégration des enfants réfugiés syriens dans le système scolaire national, à travers une incitation financière accordée à la famille lorsque les enfants assistent régulièrement aux cours (685 000 bénéficiaires). Le programme prévoit également une composante de protection de l’enfance.
 
@@ -3849,7 +3733,6 @@ A l’occasion du lancement de l’Alliance, le Président de la République a d
 Le MEAE est membre du Comité de pilotage de Tropisco, qui est une initiative de production cartographique sur les 3 bassins tropicaux initiée lors du One Planet Summit du 11 janvier 2021. En effet, le CNES et le CESBIO ont mis au point une méthode unique au monde permettant de suivre la déforestation de la zone tropicale en « temps réel » et de produire des cartographies et des mesures de déforestation tous les 15 jours. L’outil proposé s’appuie sur les images des satellites européens Copernicus Sentinel-1, et permet de doter notre pays d’une capacité de surveillance indépendante de la déforestation. Les données mises à disposition par Sentinel-1 sont accessibles aux pays membres et organisations internationales liées à l’Alliance pour la préservation des forêts tropicales et humides. La phase de réalisation du projet est actuellement en cours et d’ores et déjà financée. En revanche son extension et son déploiement en 2022 nécessitera un budget estimé à 1 M€. Le MEAE propose de contribuer au projet à hauteur de 200 000 € en 2022.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 129 -->
 
 ### Plan Méditerranée exemplaire (PAMEX) : 2 000 000 €
 
@@ -3870,7 +3753,6 @@ Lancée en septembre 2015 à New York à l’initiative de la Norvège dans le c
 L’initiative cible six pays d’Afrique Centrale (République Démocratique du Congo, Gabon, République du Congo, Cameroun, République centrafricaine et Guinée Equatoriale) et dispose d’un fonds avec un engagement de 497,5 M$ d’ici 2024 (dont 360 M$ apportés par la Norvège). La France a rejoint CAFI dès son lancement avec un financement à hauteur de 3 M€. Elle a renouvelé sa contribution au fonds fiduciaire en 2019 (3 M€ via le FSD) et en 2020 pour un montant de 3 M€ affecté à la RDC. La participation de la France à CAFI constitue, avec l’engagement de l’AFD dans des projets bilatéraux en faveur de la préservation des forêts du bassin du Congo, l’un des piliers qui assoit son leadership dans le cadre de l’Alliance pour les forêts tropicales lancée le 23 septembre 2019 par le Président de la République à la suite du G7 de Biarritz. La contribution de la France de 3 M€ en 2021 permettra de soutenir les projets du Cameroun, de la République centrafricaine et de la Guinée équatoriale. Avec cette nouvelle contribution de 3 M€ en 2022, la France poursuit son engagement clé dans CAFI pour un montant total de 30 M€ (50/50 MEAE et AFD), devenant le 3e contributeur après la Norvège et l’Allemagne et devant le Royaume Uni, les Pays-Bas, l’UE et la République de Corée.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Groupe d’experts intergouvernemental sur l’évolution du climat (GIEC) : 1 500 000 €
 
@@ -3899,7 +3781,6 @@ Le fonds a pour objectif de :
 Le fonds se donne pour objectif de réunir 500 millions de dollars US sur 10 ans. Une contribution française de 3  M€ a été annoncée par le Président de la République lors du 5ème Sommet France-Océanie en juillet 2021. Une première tranche a été versée en 2021 et 1 M€ seront versés en 2022.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 131 -->
 
 ### CGIAR : 4 000 000 €
 
@@ -3930,7 +3811,6 @@ L’excellence des projets financés a permis d’attirer en 2019 et en 2020 un 
 La France est le 1er contributeur de l’Union européenne et 2e donateur historique du Fonds mondial de lutte contre le SIDA, la tuberculose et le paludisme après les États-Unis. Elle a, par la mobilisation du Président de la République, directement contribué au succès de la 6e conférence de reconstitution des ressources du Fonds qui s'est tenue à Lyon les 9 et 10 octobre 2019, et a permis de réunir 14 milliards USD pour la période 2020-2022. Pour la France, les engagements suivants ont été pris pour le triennum 2020-2022 :
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - une contribution portée à 1,296 Mds €, soit une hausse de 216 M€ (+20 %) ;
 
@@ -3955,7 +3835,6 @@ Le Medicines Patent Pool (MPP) est une organisation de droit suisse, fondée et 
 Une contribution directe au MPP a été décidée suite à l’annonce présidentielle en faveur d’ACT-A du Sommet pour la santé mondiale de Rome organisé en mai 2021 dans le cadre du G20. Celle-ci vise à contribuer en 2021 et 2022 aux différents piliers d’ACT-A : traitements, diagnostics, systèmes de santé, vaccins (y compris dons de doses), ainsi que le soutien au renforcement des capacités de production. C’est dans ce contexte que la France soutiendra le MPP à hauteur de 15 M€ en 2022 (en plus de 5 M€ versés en 2021).
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 133 -->
 
 Cette contribution permettra de développer l’action du MPP sur les transferts de technologie nécessaires à la production de biosimilaires, vaccins inclus, en œuvrant par :
 
@@ -3984,7 +3863,6 @@ Ce soutien se matérialise à travers un appui aux structures suivantes, pour la
 2/ Lutter contre les flux financiers illicites et l’évasion fiscale (300 000 € en 2022) : le Forum Mondial (hébergé par l’OCDE) lutte contre l’évasion fiscale (contribuables, entreprises) par l’échange de renseignements fiscaux entre pays. L’initiative Afrique du Forum Mondial apporte de l’assistance technique pour l’amélioration des normes de transparence fiscale ainsi que le recouvrement des sommes non déclarées. Elle est à l’origine en 2015 de la Déclaration de Yaoundé, engagement politique panafricain en faveur d’une intensification de la coopération fiscale pour combattre les flux financiers illicites. Le MEAE contribuera pour un montant de 1,5 million d’euros sur trois ans à l’Initiative Afrique. En 2020, la contribution du MEAE a été de 150 000 €, en 2021 elle s’est élevée à 350 000 €, et en 2022 celle-ci s’élèvera à 300 000 €.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 3/ Coordonner les acteurs internationaux de la mobilisation des ressources domestiques (100 000 €). Issue de la volonté des pays du G20, la Plateforme de collaboration sur les questions de fiscalité (« Platform for collaboration on Tax », PCT), regroupe les quatre principales organisations de coopération fiscale (OCDE, FMI, Banque Mondiale et PNUD) pour en accroître les synergies. Le MEAE financera cette plateforme pour des activités sur demande du comité de pilotage de l’initiative à hauteur de 300 000€ sur trois ans. En 2021, la contribution du MEAE s’est élevée à 200 000 € et 100 000 € sont prévus pour 2022.
 
@@ -4018,7 +3896,6 @@ Alors que l’effort contributif de la France s'élevait à 24,3 % dans le cadr
 Contrairement à d’autres programmes de développement multilatéraux, les contributions des États membres de l’UE au FED sont obligatoires. Le montant de l’enveloppe globale et les clefs contributives sont négociés, pour chaque FED, dans le cadre d’un accord intergouvernemental entre les 28 États membres (désormais 27 après le Brexit). Les appels de fonds de la Commission européenne et la Banque européenne d’investissement (BEI) interviennent trois fois par an, sur la base d’un échéancier et d’un plafond budgétaire proposés par la Commission et adoptés par le Conseil à la majorité qualifiée. Les appels à contribution se fondent sur des prévisions de dépenses établies par la Commission en octobre de l’année n-1 et susceptibles d’être revues en cours d’année, dans la limite du plafond. Une fois la décision adoptée, le paiement est obligatoire. Au cours des dernières années, la France a plaidé avec ses partenaires pour une amélioration des prévisions de décaissements du FED, le lissage des appels de fonds afin d'en limiter les fluctuations.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 135 -->
 
 Les engagements de la Commission européenne et de la Banque européenne d'investissement pour des programmes du 11ème FED se sont clôturés définitivement le 31 décembre 2020. Néanmoins, du fait de la pluriannualité de la programmation du FED, les contributions des États membres au 11ème FED devraient a priori s'étendre jusqu'en 2028 selon les dernières estimations de la Commission.
 
@@ -4037,7 +3914,6 @@ Les engagements de la Commission européenne et de la Banque européenne d'inves
 La Commission européenne a présenté en juin 2018 un projet de règlement pour le cadre financier 2021-2027, alors que le CFP (2014-2020) et le 11ème FED arrivaient à échéance fin 2020. Elle a proposé une restructuration majeure des instruments d’action extérieure, au nom de la cohérence, de la simplification et de l’efficacité, notamment la fusion de la plupart des instruments existants (FED, ICD géographique et thématique, IEV) au sein d’un instrument global.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 De ce fait, en 2021, le FED a été fusionné dans l’Instrument de voisinage, de développement et de coopération internationale (Neighbourhood, Development and International Cooperation Instrument (NDICI)), instrument unique de voisinage, coopération au développement et coopération internationale de l’UE, financé entièrement par le budget de l’UE. Le règlement NDICI est entré en vigueur le 14 juin dernier (rétroactivement depuis le 1er janvier 2021). Ce nouvel instrument, nommé « NDICI - Europe dans le monde » (« Global Europe » en anglais), sera doté de 79,5 Mds  € sur sept ans, durée du cadre financier pluriannuel (CFP) 2021-2027. Le pilier géographique du NDICI restera le plus important en termes de volume, l’Afrique subsaharienne (au moins 29,2 Mds€) et le voisinage (au moins 19,3 Mds€) étant les régions les mieux dotées. Cette refonte de l’aide européenne prévoit également une montée en puissance des instruments financiers (mixage et garanties) à travers la mise en place d’une plateforme dédiée, le Fonds Européen de Développement Durable élargi (FEDD+).
 
@@ -4071,7 +3947,6 @@ Plus précisément pour l’année 2022, la contribution française était initi
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 137 -->
 
 <!-- tableau id=p137-t160 pages=137 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4086,7 +3961,6 @@ Plus précisément pour l’année 2022, la contribution française était initi
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Solidarité à l'égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4120,7 +3994,6 @@ Le P 209 prévoit un transfert à Campus France de 8,7 M€ afin de financer à
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 Solidarité à l'égard des pays en développement JUSTIFICATION AU PREMIER EURO Programme n° 209 139 -->
 
 <!-- tableau id=p139-t140 pages=139 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4149,7 +4022,6 @@ Le P 209 prévoit un transfert à Campus France de 8,7 M€ afin de financer à
 ### MINISTRE CONCERNÉ : JEAN-YVES LE DRIAN, MINISTRE DE L'EUROPE ET DES AFFAIRES ÉTRANGÈRES
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Solidarité à l'égard des pays en développement Programme n° 370 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4178,7 +4050,6 @@ Ce programme sera doté au fur et à mesure de l’encaissement du produit de la
 De telles actions de développement ne seront pas comptabilisées en aide publique au développement dans les déclarations effectuées par la France à l’Organisation de coopération et de développement économique (OCDE). Elle rejoint ainsi les quelques pays (États-Unis, Suisse) ayant mis en place des dispositions comparables.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Restitution des "biens mal acquis" Programme n° 370 143 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4203,7 +4074,6 @@ De telles actions de développement ne seront pas comptabilisées en aide publiq
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Restitution des "biens mal acquis" Programme n° 370 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4232,7 +4102,6 @@ De telles actions de développement ne seront pas comptabilisées en aide publiq
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Restitution des "biens mal acquis" Programme n° 370 145 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4248,7 +4117,6 @@ De telles actions de développement ne seront pas comptabilisées en aide publiq
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Restitution des "biens mal acquis" Programme n° 370 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4275,7 +4143,6 @@ De telles actions de développement ne seront pas comptabilisées en aide publiq
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Restitution des "biens mal acquis" Programme n° 370 147 -->
 
 ### JUSTIFICATION PAR ACTION
 

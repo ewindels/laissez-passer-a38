@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNCA.doc 30/09/05 08:53 -->
 
 # Projet de loi de finances
 
@@ -102,12 +101,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Conseil et contrôle de l’État -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Conseil et contrôle de l’État -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -121,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Conseil et contrôle de l’État -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -149,7 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Conseil et contrôle de l’État -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -186,14 +181,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 # Programme 165 :
 
 # Conseil d’État et autres juridictions administratives
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -228,7 +221,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -261,7 +253,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -288,7 +279,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -321,7 +311,6 @@ Action n°05 (4,28%)
 Action n°06 (22,82%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ### Présentation du programme
 
@@ -386,7 +375,6 @@ Le programme est structuré en 6 actions :
 Cette action recouvre l’ensemble de l’activité contentieuse du Conseil d’Etat.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 Le Conseil d’Etat est l’échelon suprême de la juridiction administrative, chargée de juger les litiges entre les particuliers et l’administration.
 
@@ -439,7 +427,6 @@ Les tribunaux administratifs sont composés d’un président, de présidents de
 Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### Action n° 04 : Fonction consultative
 
@@ -480,7 +467,6 @@ Cette action retrace l’activité des services administratifs placés auprès d
 d’appel et des tribunaux administratifs et chargés de la gestion des personnels, des moyens de fonctionnement, d’informatique et d’investissement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 De plus, les services de documentation et de bibliothèque, aussi bien ceux du Conseil d’Etat que ceux des cours administratives d’appel et des tribunaux administratifs, sont également rattachés à cette action.
 
@@ -515,7 +501,6 @@ La maîtrise des délais de jugement constitue la préoccupation majeure de la j
 La réalisation de cet objectif sera mesurée, degré de juridiction par degré de juridiction, grâce au suivi de l’évolution d’indicateurs de délais et d’ancienneté du stock.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 <!-- tableau id=p018-t097 pages=18 -->
 - **Titre** : Indicateur n° 1 : Délai prévisible moyen de jugement des affaires en stock.
@@ -567,7 +552,6 @@ Devant les tribunaux administratifs, l’importance de l’augmentation du conte
 - Mode de calcul : Nombre de dossiers enregistrés depuis plus de deux ans divisé par le nombre total de dossiers en stock en fin d’année.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 - Explications : Cet indicateur est destiné à prendre la mesure de l’ancienneté du stock, l’objectif, à terme, étant qu’aucune affaire ne soit jugée dans un délai supérieur à 2 ans sauf quand ce délai ne peut être respecté pour des raisons indépendantes des juridictions (question préjudicielle posée à une autre juridiction pour la résolution du litige, mesure d’expertise délicate, allongement anormal du délai d’instruction lié à l’attitude des parties).
 
@@ -617,7 +601,6 @@ Le respect de cet objectif sera mesuré, pour chaque niveau de juridiction, grâ
 - Sources des données : Les données sont issues de l’infocentre des juridictions administratives.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 - Mode de calcul : Part des décisions des cours administratives d’appel, rendues sur des recours contre les décisions des tribunaux administratifs, donnant une satisfaction partielle ou totale au requérant.
 
@@ -672,7 +655,6 @@ Nombre d’affaires réglées par les tribunaux administratifs au cours de l’a
 - Explications : Dans les tribunaux administratifs, un très gros effort de productivité a été réalisé depuis plusieurs années, grâce notamment au développement des procédures à juge unique (60 % des décisions rendues), au recrutement d’assistants de justice et à l’amélioration de l’outil informatique ; il est désormais difficile de demander aux magistrats d’accroître encore le nombre de dossiers traités, sauf à courir le risque que les dossiers les plus lourds soient négligés au profit des dossiers les plus faciles.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 <!-- tableau id=p021-t097 pages=21 -->
 - **Titre** : Indicateur n° 2 : Nombre d’affaires réglées par agents de greffe.
@@ -697,7 +679,6 @@ Nombre d’affaires réglées par les tribunaux administratifs au cours de l’a
 - Explications : Dans les tribunaux administratifs et les cours administratives d’appel, beaucoup d’agents de greffe sont polyvalents et remplissent plusieurs missions, dont certaines seulement ont un caractère juridictionnel ; compte tenu de l’imbrication des fonctions , le ratio est calculé en prenant en considération l’ensemble des agents de greffe affectés dans ces juridictions, quand bien même ils n’exerceraient pas des tâches de greffe stricto sensu mais des tâches liées au fonctionnement général de la juridiction (accueil, budget, documentation, secrétariat du président, etc).
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ## Projet annuel de performances :
 
@@ -737,7 +718,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### Éléments sur les effets de structure
 
@@ -786,7 +766,6 @@ Le montant de la cotisation employeur à la Caisse nationale d’allocations fam
 - Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 44,81 M€ en 2006.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### PRINCIPALES MESURES CATÉGORIELLES
 
@@ -841,7 +820,6 @@ En 2004, 20 979 affaires ont été traitées par les cours administratives d’a
 [^1]: 1 Nombre d’affaires traitées en données nettes des séries et des affaires de reconduite à la frontière.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 3- Fonction juridictionnelle des tribunaux administratifs. La fonction juridictionnelle des tribunaux administratifs retrace l’ensemble de l’activité contentieuse des 37 tribunaux administratifs. En 2006, 1337 ETP travaillés seront affectés à cette fonction, soit 675 agents de greffe et 662 magistrats.
 
@@ -892,7 +870,6 @@ Cette fonction soutien regroupe également l’ensemble des dépenses d’inform
 Le montant total des prestations sociales et allocations diverses prises en charge par l’État (hors Famille) est estimé en 2006, à 983 429 € :
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 Prise en charge des trajets domicile-travail : 394 309 €
 
@@ -944,7 +921,6 @@ L’action sociale de la juridiction administrative est traitée par le ministè
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### Ventilation des effectifs
 
@@ -990,7 +966,6 @@ Ces ETP sont constitués de 4 ETP travaillés de membres du Conseil d’Etat exe
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1040,7 +1015,6 @@ Ces ETP sont composés de 662 ETP travaillés de magistrats et de 675 ETP travai
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### DÉPENSES D’IMMOBILIER
 
@@ -1097,7 +1071,6 @@ Les dépenses d’investissement affectées à la fonction juridictionnelle des 
 1(1) Il s’agit du montant qui devra être acquitté en 2006, correspondant à 20% du montant total d’acquisition ; en effet, le règlement a été étalé sur trois ans.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1145,7 +1118,6 @@ Les règles de décompte des ETPT sur cette fonction sont les suivantes :
 - Les 13 autres membres de la section du rapport et des études sont affectés pour partie seulement à cette action puisqu’ils sont parallèlement affectés soit en section administrative, soit à la Section du Contentieux.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ###### Les effectifs affectés à l’activité « expertise » :
 
@@ -1189,7 +1161,6 @@ En 2006, 588 ETP travaillés seront affectés à cette action, soit 230 agents e
 - Dans chaque cour, le greffier en chef et le secrétaire du président de la cour administrative d’appel sont affectés à la fonction soutien à hauteur de ½ ETP travaillé chacun. Les agents chargés du budget, les correspondants informatiques, les documentalistes, les personnels d’accueil, les agents chargés de la maintenance et les chauffeurs participent à l’action soutien à hauteur de près de 66 ETP travaillés d’agents de greffe par cours administrative d’appel. Au total, ce sont 74 ETP travaillés d’agents de greffe qui seront affectés à l’action soutien en 2006.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ###### Les effectifs des tribunaux administratifs classés en action « soutien »
 
@@ -1235,7 +1206,6 @@ L’activité constatée en 2004 étant la suivante :
 - 254 592 affaires en stock,
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 - 167 946 affaires réglées, la dépense en frais de justice par affaire, pour l’année 2004, est évaluée à environ 9 € pour les entrées et les affaires en stock, et à environ 20,52 € pour les affaires réglées.
 
@@ -1276,7 +1246,6 @@ dont coût des réseaux (0,8M€).
 ###### Projets :0,5 M €
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1318,7 +1287,6 @@ Les dépenses d’investissement affectées à l’action soutien regroupent les
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1349,7 +1317,6 @@ administrations de l’État et des collectivités
 Soutien
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -1406,7 +1373,6 @@ Les dépenses d’investissement immobilier du Conseil d’Etat sont reventilée
 Les dépenses d’investissement relatives aux véhicules et mobiliers des cours administratives d’appel et des tribunaux administratifs sont reventilées sur les actions juridictionnelles des cours administratives d’appel et des tribunaux administratifs, l’action consultative et l’action études, expertise et services rendus aux administrations de l’État et des collectivités en fonction des effectifs (ETPT) de magistrats et d’agents de greffe affectés à ces actions.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 165 : Conseil d’État et autres juridictions administratives -->
 
 De la même manière, les dépenses d’investissement relatives aux véhicules et mobiliers du Conseil d’Etat sont reventilées sur l’action juridictionnelle du Conseil d'Etat, l’action consultative et l’action études, expertise et services rendus aux administrations de l’État et des collectivités en fonction des effectifs (ETPT) de membres et d’agents du Conseil d’Etat affectés à ces actions.
 
@@ -1417,14 +1383,12 @@ Les frais de justice de l’action soutien sont répartis sur les actions juridi
 Enfin, les dépenses de mise en jeu de la responsabilité de l’Etat sont réparties sur les actions juridictionnelles du programme au prorata du volume d’affaires en stock depuis plus de 2 ans dans chaque niveau de juridiction.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 # Programme 126 :
 
 # Conseil économique et social
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1449,7 +1413,6 @@ Enfin, les dépenses de mise en jeu de la responsabilité de l’Etat sont répa
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1472,7 +1435,6 @@ Enfin, les dépenses de mise en jeu de la responsabilité de l’Etat sont répa
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 <!-- tableau id=p042-t131 pages=42 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1493,7 +1455,6 @@ Enfin, les dépenses de mise en jeu de la responsabilité de l’Etat sont répa
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1543,7 +1504,6 @@ En recettes, les fonds budgétaires, retirés par ordonnances de paiement, qui s
 En dépenses, le montant des opérations décidées par le Président du Conseil économique et social après visa des Questeurs.
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 ##### Objectifs et indicateurs
 
@@ -1584,7 +1544,6 @@ L’association des principales organisations de la société civile est ci-apr�
 - Sources des données : CES.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 <!-- tableau id=p045-t097 pages=45 -->
 - **Titre** : Indicateur n° 2 : Etre un lieu d’échange et de dialogue
@@ -1642,7 +1601,6 @@ Pour ce qui concerne la participation des membres aux travaux de l’assemblée,
 - Sources des données : CES vvv.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 <!-- tableau id=p046-t097 pages=46 -->
 - **Titre** : Indicateur n° 2 : Assiduité aux réunions
@@ -1672,7 +1630,6 @@ Les données indiquées au titre de 2004 recouvrent la mandature 1999-2004.
 - Sources des données : CES.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 ## Projet annuel de performances :
 
@@ -1711,7 +1668,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 Les dépenses liées aux conseillers évoluent en fonction de la valeur du point fonction publique. Il en va de même pour les dépenses de personnel ; le nombre d’agents du CES est globalement stable depuis 20 ans malgré une forte évolution de son activité. Le montant des dépenses consacrés au fonctionnement courant, qui représentent moins de 10% du budget du CES, est sans changement depuis 2001. Les crédits d’investissement permettront d’achever en 2006 la rénovation et la modernisation du 3ème étage du bâtiment Perret.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 126 : Conseil économique et social -->
 
 ### Justification par action
 
@@ -1739,14 +1695,12 @@ Les dépenses liées aux conseillers évoluent en fonction de la valeur du point
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 # Programme 164 :
 
 # Cour des comptes et autres juridictions financières
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1777,7 +1731,6 @@ Les dépenses liées aux conseillers évoluent en fonction de la valeur du point
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1806,7 +1759,6 @@ Les dépenses liées aux conseillers évoluent en fonction de la valeur du point
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 <!-- tableau id=p052-t131 pages=52 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1829,7 +1781,6 @@ Les dépenses liées aux conseillers évoluent en fonction de la valeur du point
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1856,7 +1807,6 @@ Action n°03 (8,75%)
 Action n°04 (23,73%)
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ### Présentation du programme
 
@@ -1913,7 +1863,6 @@ Le champ de contrôle des comptes publics comprend tous les comptes des comptabl
 La Cour est l’organe qui assure par la voie du juridictionnel, la régularité des comptes publics. Cette mission est complétée par une appréciation de la sincérité, de la fiabilité et de l’image fidèle des comptes publics dans les missions de certification que lui a dévolues l’article 58 de la loi organique relative aux lois de finances du 1er août 2001. Par ailleurs et de plus en plus, elle apprécie la qualité de la gestion pour ce qui concerne l’ensemble des comptes publics, et notamment des comptes des établissements publics nationaux, pour lesquels il n’est pas prévu de mission de certification.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 Les chambres régionales et territoriales des comptes jugent, dans leur ressort, les comptes de tous les comptables publics des collectivités territoriales, des établissements publics locaux, des établissements publics spécialisés ainsi que de la plupart des hôpitaux publics. Elles vérifient la régularité des comptes et examinent la manière dont ont été effectuées les diligences minimales auxquelles les comptables publics sont tenus. 41.085 comptabilités relèvent de la compétence obligatoire des chambres régionales et territoriales des comptes.
 
@@ -1956,7 +1905,6 @@ Depuis 2005, les membres des juridictions financières sont appelés à assurer 
 ##### Action n° 04 : Soutien aux activités des juridictions financières
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 Cette action regroupe les activités d’état major assurées par le Premier président assisté du secrétariat général de la Cour des Comptes et pour certaines de ses attributions par le procureur général.
 
@@ -2004,7 +1952,6 @@ Dans le même temps, les masses financières relevant du contrôle des CRTC ont 
 Pour l’Etat, l’indicateur relatif à la masse financière certifiée, ne vaut que pour l’avenir. La certification, nouvelle mission qui incombe à la Cour, a été fixée par la LOLF, à compter de l’année 2006.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ###### Source des données : Cour des Comptes.
 
@@ -2054,7 +2001,6 @@ Les premières données, relatives à l’année 2006, seront disponibles dans l
 ###### Source des données : Cour des Comptes.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ###### Objectif n° 3 (du point de vue du citoyen et de l’usager) : S’assurer que l’information des responsables nationaux et locaux ainsi que des citoyens sur la gestion et le fonctionnement des organismes publics est de qualité.
 
@@ -2105,7 +2051,6 @@ La fonction paie est en cours d’évolution avec l’introduction d’un nouvea
 Enfin un outil automatisé de comptabilité de coût et de gestion de masse salariale est en cours d’expérimentation.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 <!-- tableau id=p059-t107 pages=59 -->
 - **Titre** : Indicateur n° 1 : Poids de la masse salariale de la fonction soutien par rapport à la masse salariale globale des juridictions financières
@@ -2140,7 +2085,6 @@ Le poids de la fonction soutien sera calculé en rapportant le coût de la fonct
 Toutes les dépenses de fonctionnement, autres que celles de personnel, ainsi que l’intégralité des dépenses d’investissement sont affectées à la fonction soutien.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ## Projet annuel de performances :
 
@@ -2181,7 +2125,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 La LOLF a confié à la Cour des Comptes la mission de certifier, à compter de 2006, les comptes de l’Etat. L’évolution des missions nécessite la création de 20 postes supplémentaires. Par ailleurs, la Cour des comptes ne participe plus à la mission de certification des comptes des organismes payeurs des dépenses du FEOGA, 5 postes sont donc restitués à ce titre (3 postes de catégorie A et 2 postes de catégorie B). Enfin, les personnels mis à disposition des juridictions financières par le Ministère de l’Economie, des finances et de l’industrie représentent  401 ETPT en 2006 (100 postes de catégorie A, 176 postes de catégorie B et 125 postes de catégorie C).
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 - Structure, coût moyen et ancienneté
 
@@ -2216,7 +2159,6 @@ Le PLF 2006 a été construit avec l’hypothèse d’une valeur du point de fon
 L’impact des nouvelles cotisations à la Caisse nationale d’allocations familiales (CNAF) et au fonds national d’aide au logement (FNAL) s’élèvera, en 2006, à 2,94 M€.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 Par ailleurs, la contribution employeur au programme « Fonctionnaires civils et militaires relevant du code des pensions civiles et militaires de retraite et allocations temporaires d’invalidité » du compte d’affectation spéciale des pensions s’élèvera à 34,43M€.
 
@@ -2267,7 +2209,6 @@ Pour les magistrats de la Cour des Comptes, le GVT dépasse 5% en raison d’une
 La situation des magistrats des chambres régionales et territoriales des comptes est assez similaire mais les indices sont légèrement inférieurs et la promotion notamment au grade de président de section est soumise à des quotas plus stricts, le GVT dépasse 4%.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 <!-- tableau id=p063-t135 pages=63 -->
 - **Titre** : Effectifs et activité des services
@@ -2314,7 +2255,6 @@ Action 04 : Soutien aux activités des juridictions financières
 51%
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ###### Répartition des ETPT par action
 
@@ -2356,7 +2296,6 @@ Le montant des crédits de fonctionnement (hors personnel) a été arrêté à 1
 La dotation de 1,7 M€ de CP de crédits d’investissement n’intègre pas l’utilisation d’une proportion du produit des actifs immobiliers réalisés par les juridictions financières sur le compte d’affectation spéciale retraçant les opérations immobilières de l’Etat.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ### Justification par action
 
@@ -2409,7 +2348,6 @@ Le contrôle externe et indépendant de la régularité et de l’efficacité de
 - 114 agents de catégorie A
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 - 140 agents de catégorie B
 
@@ -2461,7 +2399,6 @@ Les crédits de fonctionnement du programme sont intégralement affectés à l�
 De plus, en exécution, la Cour disposera de crédits correspondant à la rémunération de services rendus  au titre du commissariat aux comptes des comptes de l’ONU. Ces crédits permettront de financer, notamment, l’ensemble des opérations menées à ce titre aux bureaux de l’audit externe à New York et à Genève.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -2511,7 +2448,6 @@ S’agissant des crédits de la Cour, les principales opérations d’investisse
 o le ravalement de la Cour d’honneur du Palais Cambon, o la climatisation de la Grand ‘chambre , o les travaux de sécurité des  installations électriques. S’agissant des travaux à financer dans les CRTC dont l’Etat est propriétaire les travaux à réaliser porteront sur un parc immobilier de 45 000m² ce qui porte à 15,55€/m2 le coût d’entretien du patrimoine immobilier.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 <!-- tableau id=p068-t125 pages=68 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2527,7 +2463,6 @@ o le ravalement de la Cour d’honneur du Palais Cambon, o la climatisation de l
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2554,7 +2489,6 @@ Conseil et expertise
 Soutien aux activités des juridictions financières
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 164 : Cour des comptes et autres juridictions financières -->
 
 <!-- tableau id=p070-t130 pages=70 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique

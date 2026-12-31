@@ -111,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sécurités
 
@@ -125,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +152,6 @@ Au cours d’une année marquée par les attentats de Carcassonne, Trèbes, Pari
 La gendarmerie a notamment renforcé son engagement aux côtés des services spécialisés du renseignement et a pris sa place dans les différentes instances de coordination de la lutte anti-terroriste (cellule Al-lât, EMAP et CPO). Grâce à son maillage territorial unique et sa présence sur le terrain, elle a participé à l’identification de menaces imminentes et à la collecte de renseignements pertinents, y compris dans les espaces aériens, maritimes et numériques.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 9 -->
 
 En sus des interventions de l’unité Recherche, Assistance, Intervention, Dissuasion (RAID) et du travail d’enquête des équipes de la direction centrale de la police judiciaire (DCPJ), le service central du renseignement territorial (SCRT) de la police nationale, ainsi que l’ensemble des services de sécurité générale, ont apporté leur contribution quotidienne dans le cadre désormais rénové du plan national de prévention de la radicalisation (PNPR).
 
@@ -183,7 +180,6 @@ La réunion du comité interministériel de la sécurité routière (CISR) le 9 
 La délégation à la sécurité routière (DSR) a ainsi été pleinement mobilisée autour des champs d’action majeurs identifiés par le CISR : l’engagement de chaque citoyen en faveur de la sécurité routière, la protection de l’ensemble des usagers de la route et le recours aux nouvelles technologies au service de la sécurité routière.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Le bilan statistique de l’année 2018 marque une rupture par rapport aux résultats des années précédentes. Selon les estimations provisoires de l’observatoire national interministériel de la sécurité routière (ONISR), 3 503 personnes auraient perdu la vie sur les routes de métropole et de l’outre-mer, soit 181 décès de moins qu’en 2017 (-4,9 %). En métropole, 3 259 personnes seraient décédées, ce qui représenterait 189 personnes de moins qu’en 2017, soit une diminution de 5,5 %. La mortalité passerait pour la première fois sous le seuil de 2013 (3 269 tués, minimum atteint jusque-là). Les blessés hospitalisés, les blessés et les accidents corporels seraient également en baisse (respectivement de - 24,8 %, - 5,4 % et - 4,8 %).
 
@@ -204,7 +200,6 @@ Par ailleurs, la mission historique du groupement d’intervention du déminage 
 Plusieurs grands projets d’équipement ont été poursuivis en 2018 par la sécurité civile, notamment la mise en place du système d’alerte et d’information des populations (SAIP) dont l’objectif est de créer un réseau d’alerte performant et résistant remplaçant l’ancien réseau national d’alerte (RNA), et au-delà, d’ouvrir de nouvelles fonctionnalités en matière d’information des populations.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Sécurités Mission 11 -->
 
 La DGSCGC continue de développer l’outil i-CatNat, permettant la dématérialisation des procédures de reconnaissance de l’état de catastrophe naturelle qui constitue déjà un gain significatif en terme d’efficience pour l’ensemble des acteurs concernés : communes, préfectures, DGSCGC et autres départements ministériels.
 
@@ -253,7 +248,6 @@ La DGSCGC a poursuivi son action de soutien de l’action des sapeurs-pompiers e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurités Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIF MSB.3 : (P176.4/P152.4) Renforcer l'efficacité dans la lutte contre l'insécurité routière
 
@@ -288,7 +282,6 @@ La DGSCGC a poursuivi son action de soutien de l’action des sapeurs-pompiers e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -335,7 +328,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -389,7 +381,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Sécurités Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -464,10 +455,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurités Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 176 -->
 
 # Police nationale
 
@@ -484,7 +473,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -513,7 +501,6 @@ Les performances des services opérationnels et de soutien de la police national
 Dans le cadre de cette trajectoire d’emplois, 3 376 incorporations en écoles d’élèves gardiens de la paix ont été réalisées en 2018, pour 2 732 sorties d’écoles. Celles-ci recouvrent notamment l’affectation de 2 078 gardiens de la paix à la préfecture de police de Paris et de 400 gardiens de la paix au sein des services de la sécurité publique.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Police nationale Programme n° 176 19 -->
 
 Au-delà de ces renforts humains, les résultats de performance de la police nationale ont été confortés par la nouvelle doctrine d’action et d’allocation des moyens amorcée en 2018.
 
@@ -544,7 +531,6 @@ La DGSI inscrit désormais ses activités dans le cadre fixé par le plan d’ac
 Les services de police judiciaire sont restés mobilisés contre la menace terroriste avec 180 dossiers d’enquêtes en cours de traitement en décembre 2018, ainsi qu’une progression de 800 % sur l’année des demandes de déréférencement de contenus sur internet.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Le service central du renseignement territorial (SCRT), ainsi que l’ensemble des services de sécurité générale, ont apporté leur contribution quotidienne dans le cadre désormais rénové du plan national de prévention de la radicalisation (PNPR) présenté en février 2018. 4 604 individus étaient suivis en décembre 2018 par le SCRT. Les formations relatives à la lutte contre le terrorisme (prévention de la radicalisation et gestion des situations d’attentats) se trouvent désormais intégrées à la formation initiale des gardiens de la paix, dispensée par les écoles de police.
 
@@ -575,7 +561,6 @@ La police nationale entend ainsi poursuivre la réduction des missions d’assis
 La police nationale s’est par ailleurs engagée dans la simplification de la procédure pénale à droit constant dans le cadre d’un groupe de travail réunissant le ministère de l’intérieur et le ministère de la justice. Les travaux ont, entre autres, porté sur la simplification de la procédure de la garde à vue et du formalisme des procès-verbaux, notamment dans le cadre de la gestion des gardes à vue, ainsi que sur le traitement des procédures simplifiées. La police nationale a par ailleurs pleinement contribué à l'élaboration du projet de loi de programmation pour la justice 2018-
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Police nationale Programme n° 176 21 -->
 
 2022, dont certaines mesures sont issues de la feuille de route de la police nationale (notamment la forfaitisation de certains délits, l'harmonisation et l'extension des techniques d'enquête et des techniques spéciales d'enquête, la simplification de l'habilitation des officiers de police judiciaire et l'extension des pouvoirs des agents de police judiciaire).
 
@@ -606,7 +591,6 @@ L’objectif d’amélioration des parcours de carrière des fonctionnaires de p
 Au total, 28 M€ ont été consacrés à la mise en œuvre en 2018 du protocole du 11 avril 2016.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Police nationale Programme n° 176 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -647,7 +631,6 @@ Au total, 28 M€ ont été consacrés à la mise en œuvre en 2018 du protocole
 ### INDICATEUR 5.1 Taux de disponibilité technique des véhicules
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -698,7 +681,6 @@ Sources des données :
 Les données sont fournies par le SSMSI. Elles concernent la France entière et sont issues de la base STIC-FCE 4001 (ensemble des index) et plusieurs acteurs concourent au résultat global (police, gendarmerie).  Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -741,7 +723,6 @@ La collecte des données, réalisée au niveau de chaque direction active de la 
 Les données concernent l’ensemble du territoire national.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 25 -->
 
 ### INDICATEUR 2.2 Lutte contre les filières, l'économie souterraine et les profits illicites
 
@@ -804,7 +785,6 @@ Mode de calcul :
 -indicateur 2.3.3. « taux de signalisation papillaire » : nombre de prélèvements papillaires « individus » effectués par les policiers / nombre de personnes MEC.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.4 Recentrage des forces sur leur coeur de métier
 
@@ -870,7 +850,6 @@ Source des données : remontées trimestrielles DCSP et préfecture de police de
 Mode de calcul :  somme des délais d'interventions entre 18h et 6h / nombre d'interventions effectuées.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -905,7 +884,6 @@ A l’avenir, le recentrage des forces autour de leur cœur de métier se poursu
 -désengager les forces de sécurité de la réalisation des procurations électorales au sein des établissements pénitentiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Indicateur 2.5 « Taux d'engagement des effectifs sur le terrain »
 
@@ -950,7 +928,6 @@ En 2018, cet indice est égal à 1, autrement dit le nombre d'heures mises au pr
 En 2018, les unités CRS ont été mobilisées sur de nombreuses opérations de maintien de l'ordre (évacuation de Notre-Dame-des-Landes, attentats dans l’Aude, manifestations des gilets jaunes) et d’appui à la police aux frontières avec l’ouverture d’un nouveau vecteur d’immigration dans le sud-ouest, diminuant corrélativement l’engagement des unités en prévention de proximité. A titre d’illustration, en 2018, 41,50 % de l’activité des CRS a été consacrée à des missions d’ordre public contre 40,80 % l’an passé, ce qui se traduit par la réduction de près de 300 000 heures passées en prévention de proximité (-10,30 %).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 29 -->
 
 Ce retour vers des missions de souveraineté entraîne dès lors une baisse des missions d'appui aux forces de sécurité de proximité mais permet ainsi à ces dernières d'assurer leurs missions quotidiennes de lutte contre la délinquance ciblée sans interférence.
 
@@ -1009,7 +986,6 @@ Mode de calcul :  évolution du nombre d’infractions d’alcoolémie entre l�
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Police nationale Programme n° 176 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -1048,7 +1024,6 @@ L’indice d’efficacité du dépistage des stupéfiants a été supérieur à 
 Ces évolutions interviennent dans un contexte opérationnel marqué par la diffusion généralisée des analyses salivaires prévues par la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé. Destiné à remplacer les analyses sanguines plus contraignantes en termes de procédure, le dispositif mis en place en 2017 a vocation à faciliter les actions de dépistage des forces de l’ordre.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Police nationale Programme n° 176 31 -->
 
 ### OBJECTIF N° 5
 
@@ -1073,7 +1048,6 @@ Cet indicateur reflète la performance des ateliers automobiles mutualisés ou n
 En 2018, le taux de disponibilité des véhicules s’élève à 92,29 %, soit 1,17 point de moins que l’an passé. Cette diminution observée en 2018 s'explique, d’une part, par l’intensité de l’activité opérationnelle et d’autre part, par l’allongement de l’âge moyen des véhicules. Ces deux facteurs combinés conduisent à une usure prématurée des moyens mobiles. Pour y remédier la police nationale s’est engagée dans un vaste plan de renouvellement de la flotte. En 2019, il est ainsi prévu de commander 3 000 véhicules neufs.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1130,7 +1104,6 @@ Consommations sur le titre 4 : -302
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 33 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1177,7 +1150,6 @@ Consommations sur le titre 4 : -302
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1223,7 +1195,6 @@ Consommations sur le titre 4 : -302
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 35 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1283,7 +1254,6 @@ Consommations sur le titre 4 : -302
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Police nationale Programme n° 176 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p036-t341 pages=36 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -1322,7 +1292,6 @@ Consommations sur le titre 4 : -302
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Police nationale Programme n° 176 37 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1346,7 +1315,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1395,7 +1363,6 @@ En titre 2, les crédits du projet de loi de finances 2018 d’un montant initia
 Après amendements, le total des crédits de titre 2 ouverts en LFI s’est élevé à 9 369 517 608 € (en AE=CP), soit une augmentation de 2 % par rapport à la LFI 2017 (9 187 973 232 €).
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 39 -->
 
 Hors titre 2, le PLF 2018 qui s'élève à 1 476 323 123 € en AE et 1 190 201 031 € en CP a été minoré de 3 921 736 € en AE et CP au titre de l'amendement n° II-24 du 20 novembre 2017 afin de gager les mesures nouvelles décidées en débat.
 
@@ -1438,7 +1405,6 @@ Les crédits hors titre 2 du programme 176 « Police nationale » ont été modi
 -le décret n° 2018-929 du 29 octobre 2018 portant virement de crédits pour un montant de 218 000 € en AE uniquement à destination du programme 303 « Immigration et asile » au titre de l’impact des systèmes d’information européens sur les systèmes d’information nationaux ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 -le décret n° 2018-1087 du 04 décembre 2018 portant virement de crédits :
 
@@ -1481,7 +1447,6 @@ Ce fonds de concours bénéficie essentiellement de versements de fonds europée
 La hausse du montant des crédits recouvrés sur ce fonds de concours est également liée au développement des opérations menées par les services de la police en renfort de FRONTEX dans le cadre de la crise migratoire en méditerranée (4,33 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 41 -->
 
 #### « Participation des partenaires publics et privés aux actions de formation et de lutte contre l’insécurité »
 
@@ -1534,7 +1499,6 @@ Sur le hors titre 2, le montant initial de la réserve de précaution en 2018 é
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p042-t286 pages=42 -->
 - **Unité** : (en ETPT)
@@ -1568,7 +1532,6 @@ Les corrections techniques tiennent compte :
 - du mode de calcul de l’impact des schémas d’emplois de 2017 et 2018 sur 2018 pour lesquels les mois moyens d’entrées et de sorties sont arrondis à une seule décimale (-36 ETPT) ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 43 -->
 
 - de la consommation d’ETPT des apprentis en 2018 décomptés dans le plafond d’emplois mais ne figurant pas dans le schéma d’emplois (+15 ETPT par rapport à 2017) ;
 
@@ -1604,7 +1567,6 @@ Les corrections techniques tiennent compte :
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1651,7 +1613,6 @@ Les emplois excédentaires en 2018 seront compensés en gestion 2019 par un durc
 Note méthodologique : La répartition des emplois par service réalisée en PLF repose sur la répartition constatée au RAP N-2, en considérant que la structure de la répartition des emplois est stable. Elle peut être modulée de réorganisations connues par anticipation ou d’éventuels renforts d’effectifs fléchés.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 45 -->
 
 L’année 2018 est la première année de mise en œuvre du plan quinquennal de recrutement voulu par le Gouvernement de 10 000 emplois pour la mission « Sécurités » répartis en fonction des missions prioritaires définies : lutte contre le terrorisme, lutte contre l’immigration irrégulière et traite des êtres humains, lutte contre la délinquance quotidienne et rapprochement police/population, lutte contre la criminalité organisée, notamment la cybercriminalité, et la transparence de la vie publique. La hausse des ETPT en administration centrale s’explique notamment par le renforcement des services de renseignement.
 
@@ -1703,7 +1664,6 @@ La catégorie « Services à l’étranger » regroupe les effectifs de la direc
 Nombre d’apprentis pour l’année scolaire 2017-2018 469
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 469 apprentis ont travaillé à la police nationale sur la période du 1 er septembre 2017 au 31 août 2018. Au 31 décembre 2018, la police nationale comptait 442 apprentis pour une consommation annuelle moyenne de 166 ETPT.
 
@@ -1750,7 +1710,6 @@ Le montant de la cotisation employeur à la caisse nationale d’allocations fam
 Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) a été de 18,2 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 47 -->
 
 <!-- tableau id=p047-t154 pages=47 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -1806,7 +1765,6 @@ Le glissement vieillesse technicité négatif s’est établi quant à lui à - 
 Le montant de cette ligne s’élève à 8,4 M€. Elle correspond aux dépenses liées au contentieux de l’ASA en 2018. Le montant est supérieur de 0,9 M€ au montant prévu en LFI.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - La catégorie « Autres variation de dépenses de personnel » :
 
@@ -1855,7 +1813,6 @@ La ligne « Autres » d’un montant de 79,1M€ comprend les variations constat
 Ces coûts moyens intègrent les mesures catégorielles mises en œuvre en 2018. Les données prises en compte pour les coûts moyens d’entrée et de sortie en PLF 2018 correspondent à un coût moyen constaté en 2016.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 49 -->
 
 <!-- tableau id=p049-t127 pages=49 -->
 | En € | Coût d'entrée CAS compris | Coût global CAS compris | Coût de sortie CAS compris |
@@ -1918,7 +1875,6 @@ Les dépenses et réductions de recettes suivantes sont exclues du calcul des co
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En 2018, le coût des mesures catégorielles s’est élevé à 30,9 M€ HCAS, dont 28 M€ au titre du protocole du 11 avril 2016 pour la valorisation des carrières, des compétences et des métiers dans la police nationale. Les mesures suivantes sont également intervenues en 2018 :
 
@@ -1935,7 +1891,6 @@ En 2018, le coût des mesures catégorielles s’est élevé à 30,9 M€ HCAS, 
 Le protocole Parcours professionnels, carrières et rémunérations (PPCR) a fait l’objet d’un décalage d’un an. Les revalorisations prévues en 2018, estimées à 35,1 M€ HCAS, ont été reportées en 2019.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 51 -->
 
 <!-- tableau id=p051-t151 pages=51 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -1984,7 +1939,6 @@ Les dépenses se répartissent ainsi :
 -au titre de l’aide à l’insertion des personnes handicapées, 130 actions ont été financées sur 2018 contre 86 en 2017, ce qui représente une progression de 51,17 % (0,18 M€ en AE et 0,17 M€ en CP de plus 7 680 € en AE et en CP ont été imputés sur le titre 5 (mise aux normes dans un commissariat en termes de travaux).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le montant du budget consacré à ces actions en 2018 s’élève à 8,78 M€ en AE et  9,17 M€ en CP,  dont 45 970 € de CP consommés à tort sur le titre 6.
 
@@ -2026,7 +1980,6 @@ Des dépenses ont été réalisées en 2015 et 2016 pour la préparation du proj
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 53 -->
 
 <!-- tableau id=p053-t126 pages=53 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2080,7 +2033,6 @@ Parallèlement, le SIRH DIALOGUE 1 nécessite d’être maintenu en condition op
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### GAINS DU PROJET
 
@@ -2123,7 +2075,6 @@ L’opération de Saint Louis correspond à la construction d’un hôtel de pol
 L’opération de Meaux comprend la construction d’une annexe des services de la sécurité publique pour 257 agents et d’un cantonnement de CRS de 155 chambres. Les bâtiments, de plus de 8 810 m² de surface hors œuvre nette (SHON), ont été livrés en septembre 2008 pour un coût global de 63 M€ TTC. La LOA est conclue jusqu’en 2026.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 55 -->
 
 <!-- tableau id=p055-t114 pages=55 lignes=AE|CP -->
 |  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
@@ -2162,7 +2113,6 @@ L’opération de Meyzieu concerne la construction d’un commissariat de police
 L’opération de Saint Cyr au Mont-d’Or, d’une surface totale de 1 962 m² de SHON, comprend 50 chambres pour la partie résidence, 2 salles de 30 places (modulables) et un amphithéâtre de 50 places pour la partie formation. Le coût global est de 14,5 M€ TTC La notification du contrat est intervenue en mai 2006 et le bâtiment a été livré en avril 2008. La LOA est conclue jusqu’en 2026.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p056-t114 pages=56 lignes=AE|CP -->
 |  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
@@ -2213,7 +2163,6 @@ L’opération de Mulhouse, dont le coût global est de 83,2 M€, correspond à
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 57 -->
 
 Les subventions pour charge de service public (SCSP) attribuées à l’école nationale supérieure de la police (ENSP) et l’institut national de police scientifique (INPS) ont fait l’objet d’une majoration en début d’exercice afin de sécuriser leur trajectoire financière.
 
@@ -2232,7 +2181,6 @@ La dotation en fonds propres de 0,80 M€ en AE et CP correspond au versement de
 Par ailleurs, un montant négatif de 365 k€ a été imputé à tort sur la catégorie 32 pour le paiement de pénalités sur des opérations de constructions immobilières.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p058-t161 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2268,7 +2216,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2283,7 +2230,6 @@ Les restes à payer s’élèvent fin 2018 à 1 027 M€, contre 814 M€ fin 20
 - 20 M€ de restes à payer concernant le lancement de marchés de construction en 2018 (notamment HP de Béziers, HP d’Annemasse, HP de Bourgoin-Jallieu) : des tranches fonctionnelles ont été crées par anticipation en fin de gestion 2018 en prévision des dépenses attendues en 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2319,7 +2265,6 @@ Les effectifs CRS, sécurité publique et préfecture de police figurent à titr
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police. Dans le reste du territoire, les effectifs des services du renseignement territorial de la sécurité publique y concourent également.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 61 -->
 
 <!-- tableau id=p061-t162 pages=61 -->
 - **Titre** : ACTION N° 02 Sécurité et paix publiques
@@ -2356,7 +2301,6 @@ Elle mobilise à titre principal les effectifs de la sécurité publique, les un
 Elle participe également à la politique transversale « Sécurité routière », retracée dans un document de politique transversale (DPT), et dont le délégué interministériel à la sécurité routière est chef de file.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’action n° 03 « Sécurité routière » regroupe 6 522 ETPT. Ces effectifs sont composés de :
 
@@ -2396,7 +2340,6 @@ Par convention, la totalité des effectifs de la police aux frontières (PAF) es
 368 € consommés en AE et en CP en 2018 correspondent à des erreurs d’imputation pour des dépenses de nettoyage et de fluides.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 63 -->
 
 <!-- tableau id=p063-t162 pages=63 -->
 - **Titre** : ACTION N° 05 Missions de police judiciaire et concours à la justice
@@ -2429,7 +2372,6 @@ L’action n° 06 « Commandement, ressources humaines et logistique » (14 948 
 L’ensemble des moyens de fonctionnement et d’équipement mutualisés entre les actions du programme figurent au sein de l’action n° 06 : crédits immobiliers, crédits informatiques, programmes logistiques nationaux, formation, gestion des ressources humaines et financières, action sociale et en faveur de l’accompagnement des personnels.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La sous-action « Commandement, études et coopération internationale » rassemble les fonctions d'état-major (commandement, organisation des services, prospective) et les activités de coopération internationale (hors domaine judiciaire qui relève de l’action n° 05). Elle réunit la direction de la coopération internationale mutualisée entre la police et la gendarmerie nationales. Elle inclut également les activités du cabinet du directeur général de la police nationale, de l'inspection générale de la police nationale (IGPN - audits, études et procédures disciplinaires).
 
@@ -2462,7 +2404,6 @@ Ces dépenses se répartissent entre les dépenses de fonctionnement autres que 
 Les subventions pour charges de service public sont allouées à l’école nationale de la police nationale (ENSP) pour un montant total de 23 210,7 k€ en AE et CP, ainsi qu’à l’institut national de la police scientifique (INPS) pour un montant total de 8 246 k€ en AE et CP.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 65 -->
 
 Les crédits de soutien comprennent notamment :
 
@@ -2499,7 +2440,6 @@ Les congés bonifiés intègrent cette sous-unité de budgétisation « déplace
 L’activité opérationnelle des services de police est restée à un niveau élevé notamment du fait d’un emploi soutenu des compagnies républicaines de sécurité en fin d’année 2018 qui ne pouvait être anticipé.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Par ailleurs, les frais de changement de résidence (10,39 M€ en AE et 10,21 M€ en CP) sont alloués aux agents mutés, changeant de résidence administrative, et consécutivement, de résidence familiale. Plusieurs facteurs sont pris en compte pour le calcul de cette indemnité dont principalement le kilométrage et la situation familiale. L’exécution 2018 est légèrement inférieure à l’exécution 2017 car, compte tenu des élections professionnelles, une seule campagne de mobilité a été organisée en 2018.
 
@@ -2542,7 +2482,6 @@ Les dépenses consacrées aux moyens d’intervention et de protection des force
 -6,3 M€ de matériels de maintien de l’ordre (casques et effets pare-coups, boucliers MO et poignées lacrymogènes) dont 1,1 M€ en fin de gestion 2018 pour renforcer la protection des unités ou remplacer les matériels détériorés durant les manifestations ;
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 67 -->
 
 -1 M€ pour la commande de 12 041 paires de menottes (besoins écoles et services) ;
 
@@ -2591,7 +2530,6 @@ Il s’agit principalement des dépenses de maintien en condition opérationnell
 Les dépenses exécutées sont supérieures à la prévision de dépense, initialement budgétée sur le titre 5 et exécutée par le comptable sur le titre 3.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ce montant comprend la part du loyer de fonctionnement du contrat relatif au plan de vidéo-protection de Paris (PVPP) sur lequel s’adosse le plan zonal de vidéo-protection (PZPP) qui couvre en partie le territoire de l’agglomération parisienne (hors Paris). En 2018, 19,81 M€ en  AE et 15,28 M€ en CP ont été exécutés au titre du plan.
 
@@ -2638,7 +2576,6 @@ La fédération sportive de la police nationale (FSPN), l’association des poli
 D’autres subventions, pour un montant total de 0,43 M€ en AE et 0,39 M€ en CP, ont été versées à divers associations.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 69 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : 31,46 M€ EN AE ET EN CP
 
@@ -2683,7 +2620,6 @@ Ces dépenses incluent les opérations d’investissements de la direction gén�
 Plusieurs opérations immobilières d’envergure ont été livrées en 2018 : le relogement des services de police de Lyon 8ème au sein de l’immeuble Bataille, la construction des HP de Saint-Amand-les-Eaux et du Mans, l’extension et la rénovation du cantonnement CRS de Pondorly et la rénovation de l’HP 13.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 En 2018, le report en 2019 de l’opération de réhabilitation de l’hôtel de police (HP) d’Angers a permis d’augmenter les enveloppes de dotations déconcentrées, telles que le programme zonal de maintenance immobilière (PZMI), et de financer des opérations nouvelles prêtes à être engagées en 2018.
 
@@ -2720,7 +2656,6 @@ Les crédits 2018 ont permis ainsi l’acquisition de 2 755 véhicules légers d
 Le solde des dépenses (0,10 M€ en AE et 0,11 M€ en CP) correspond à des erreurs d’imputation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Police nationale Programme n° 176 71 -->
 
 ### DÉPENSES D’ÉQUIPEMENTS : 3,02 M€ EN AE ET 3,10 M€ EN CP
 
@@ -2768,7 +2703,6 @@ A noter que certaines dépenses prévues initialement sur du titre 3 ont été e
 -des subventions pour un montant total de 21 429 € en AE et CP versées par la direction centrale de la police judiciaire au « Maritime Analysis and Operations Centre – Narcotics ». Il s’agit des contributions de la France au centre opérationnel d’analyse du renseignement maritime pour les stupéfiants (lutte contre le trafic de stupéfiants par voie maritime) ;
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Police nationale Programme n° 176 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 -le remboursement des crédits qui ont été rattachés au fonds de concours « Participation de l’union européenne au fonctionnement de la police nationale » pour un montant de 114 553 € suite à l’abandon du projet par la BSPP ;
 
@@ -2805,7 +2739,6 @@ Le montant consommé de 0,80 M€ en AE et CP correspond au versement de crédit
 Cette opération est conduite par l’opérateur RMN-GP par le biais d’une convention de mandat, en lien avec les services du ministère de l’intérieur. Elle s’inscrit dans le cadre plus large de la rénovation du musée du Grand Palais pour un montant de 21,67 M€ HT. La date prévisionnelle de fin de l’opération est fixée à janvier 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 73 -->
 
 ## OPÉRATEURS
 
@@ -2842,7 +2775,6 @@ Après retraitement des erreurs d’imputation, 31 877 k€ ont été dédiés a
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2885,7 +2817,6 @@ L'exécution d'emplois de l'ENSP progresse à hauteur de 14 ETPT entre 2017 et 2
 - de la fiabilisation par l'opérateur de la cartographie de ses emplois, menée en fin d'année 2018 et début d'année 2019, qui a donné lieu à la comptabilisation de 4 ETPT supplémentaires. Le programme a ainsi réduit la vacances de ses emplois, qui est passée de 21 fin 2017 à 7 fin 2018.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 75 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2916,7 +2847,6 @@ Les formations statutaires et obligatoires dans le cadre des avancements et prom
 L'ENSP a également ouvert 6 stages de management communs aux différents corps de la police nationale. 42 membres du corps des gradés et gardiens de la paix et 51 personnels administratifs y ont participé.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 ### Des formations partenariales inscrites dans la police de sécurité du quotidien et le continuum de sécurité
 
@@ -2945,7 +2875,6 @@ S'agissant des processus de gestion, la dématérialisation des opérations comp
 Compte tenu de son étendue, le parc immobilier de l'ENSP fait l'objet d'une attention soutenue de la part des équipes en charge de son fonctionnement ainsi que des services techniques et financiers impliqués dans la programmation de sa modernisation. Les opérations immobilières sur le site de Cannes-Ecluse bénéficient notamment d'une dotation spéciale de 1 M€ en 2018, qui est reconduite en 2019.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 77 -->
 
 La rénovation des réseaux et des structures d'hébergement ainsi que les études relatives à la sécurisation de l'école ont été poursuivies sur le site de Cannes-Ecluse.
 
@@ -2985,7 +2914,6 @@ Il fixe pour l'école les objectifs suivants :
 Le programme 147 « Politique de la ville » a par ailleurs versé un transfert de 13 000 € à l’opérateur pour le financement des deux classes préparatoires intégrées pour le compte de l’agence nationale pour la cohésion sociale et l’égalité.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -3036,7 +2964,6 @@ En fiscalité fléchée, figurent 10 k€ reçus par l’établissement au titre
 Afin de permettre une comparaison entre les charges présentées dans le compte financier 2018 et dans les budgets initiaux 2018 et 2019, le montant de taxe sur les salaires exécutés par l'ENSP en 2018 (1 139 k€) a été réintégré par le responsable de programme aux charges de personnel du compte de résultat 2018.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 79 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3087,7 +3014,6 @@ La forte progression des activités de recherche en 2018 a été financée par l
 Le département de la recherche est regroupé sur le site de Saint-Cyr au Mont d'Or.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 #### Soutien et logistique :
 
@@ -3142,7 +3068,6 @@ Solde budgétaire (déficit)    (D2 = B - C) 1 559 249
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 81 -->
 
 #### S'agissant des dépenses :
 
@@ -3182,7 +3107,6 @@ Les recettes propres fléchées correspondent aux financements de l'agence natio
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p082-t126 pages=82 -->
 - **Unité** : (en milliers d’euros)
@@ -3228,7 +3152,6 @@ L'écart entre l'exécution d'emplois 2018 et le plafond d'emploi (prévisions 2
 L’institut national de police scientifique (INPS), régi par les articles L. 413 et R. 413-27 à R. 413-54 du code de la sécurité intérieure, est un établissement public à caractère administratif sous tutelle du ministre de l’intérieur. Il regroupe les cinq laboratoires de police scientifique (LPS) de Lille, Lyon, Marseille, Paris et Toulouse, tous dotés d’une compétence nationale, ainsi qu’un service central localisé à Écully (Métropole de Lyon). Ces implantations lui permettent de concilier expertise et proximité.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 83 -->
 
 Expert personne morale agréé par la Cour de cassation, l’INPS est habilité à la réalisation des identifications par empreintes génétiques et accrédité pour la grande majorité des dossiers qu’il rend, notamment pour l’ensemble de son activité en génétique et analyse de traces papillaires. Couvrant la totalité du champ des disciplines criminalistiques, il a pour mission d’effectuer les examens et analyses scientifiques et techniques demandés par les autorités judiciaires et les services de police et de gendarmerie dans un cadre pénal. Prestataire de services, l’INPS est dépendant et contraint par les réquisitions et ordonnances de commissions qui lui sont adressées. L’INPS contribue à la réalisation de l’action n° 05 « Missions de police judiciaire et concours à la justice » du programme.
 
@@ -3249,7 +3172,6 @@ En moyenne, l’activité de l’INPS en 2018 équivaut à un résultat analytiq
 - pour les accréditations : L’ensemble des accréditations obtenues et de celles imposées par la décision-cadre de l’Union européenne du 30 novembre 2009 ont été maintenues. S’agissant de l’objectif d’accréditation en toxicologie sécurité routière, la phase de validation des méthodes est finalisée, ou en cours de finalisation, selon les laboratoires.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 ### Un opérateur mobilisé autour de projets forts et complémentaires de modernisation
 
@@ -3293,7 +3215,6 @@ Au mois de juin 2018 a débuté la prise en charge progressive par le SCPTS de l
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 85 -->
 
 Après correction des erreurs d’imputation, l’INPS a bénéficié d’une SCSP de 8 246 k€, d’un transfert de 250 k€ (transitant par le programme pour le compte de l’agence de gestion et de recouvrement des avoirs saisis et confisqués) et de 100 k€ de dotations en fonds propres.
 
@@ -3338,7 +3259,6 @@ Le montant des « Autres produits » réalisés en 2018 à hauteur de 6 040 k€
 L’écart par rapport au prévisionnel s’explique pour partie par la hausse d’activité, mais également par les investissement réalisés (les charges de fonctionnement comprenant la dotation aux amortissement) et les annulations de factures réalisées.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3387,7 +3307,6 @@ Les dépenses de fonctionnement ont progressé de plus de 10 % du fait notamment
 Les dépenses ont eu pour objet le financement de kits d'analyses en biologie sur des crédits européens du fonds pour la sécurité intérieure.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3444,7 +3363,6 @@ Le BR n°2 a permis d'intégrer aux recettes de l'établissement:
 - une subvention de 250 k€ de l'AGRASC (qui a transité par le programme 176) accordée au titre de sa participation à l'augmentation des capacités analytiques dans le domaine de la biologie génétique pour la délinquance de masse. Cette somme vient en remboursement partiel de matériels analytiques en biologique acquis en 2017.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Police nationale Programme n° 176 OPÉRATEURS PLR 2018 -->
 
 L’INPS a par ailleurs bénéficié d’une dotation fonds propres du programme 176 à hauteur de 100 k€, destinée au remplacement d’équipements défectueux (installation électrique de secours et serveur informatique).
 
@@ -3484,7 +3402,6 @@ S'agissant des autres financements publics, le décalage avec les prévisions pr
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Police nationale Programme n° 176 89 -->
 
 <!-- tableau id=p089-t149 pages=89 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3508,7 +3425,6 @@ S'agissant des autres financements publics, le décalage avec les prévisions pr
 Les emplois de L’INPS étant couverts par le plafond d’emplois du programme 176, les prévisions pour 2018 ne correspondent pas à un plafond d’emplois spécifique, mais à un objectif de référence indicatif, initialement construit sur la base des effectifs physiques. Suivant cette unité de mesure, l’exécution 2018 serait inférieure de 17 effectifs à la prévision. L’INPS s’engagera dans des travaux de fiabilisation de la prévision et de l’exécution de son plafond d’emplois.
 
 <!-- p. 91 -->
-<!-- entete-page: PROGRAMME 152 -->
 
 # Gendarmerie nationale
 
@@ -3524,7 +3440,6 @@ Les emplois de L’INPS étant couverts par le plafond d’emplois du programme 
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3547,7 +3462,6 @@ Malgré les mouvements sociaux exceptionnels qui ont marqué la fin d’année, 
 - après deux années consécutives de baisse (2015 et 2016), les atteintes aux biens qui avaient enregistré une faible augmentation en 2017 (+0,9 %) enregistrent un net recul en 2018 (-4,1 %). Cette évolution se ressent dans l’ensemble des agrégats, et tout particulièrement sur les cambriolages (-8,1 %) et les vols à main armée (-22,5 %).
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Gendarmerie nationale Programme n° 152 93 -->
 
 Le taux d’élucidation des atteintes aux biens augmente de +0,7 point en 2018, après avoir déjà augmenté de +1,6 point en 2017, ce qui témoigne du dynamisme et de l’efficacité des unités opérationnelles. Au cours des deux dernières années, 99 groupes criminels organisés itinérants ont été démantelés par l’office central de lutte contre la délinquance itinérante (OCLDI), dont 49 en 2018, aboutissant à l’emprisonnement de 249 malfaiteurs.
 
@@ -3576,7 +3490,6 @@ Dans le domaine de la sécurité routière, la gendarmerie continue de combattre
 En matière de sûreté ferroviaire, l’année 2018 a été marquée par le développement des patrouilles conjointes avec la SUGE en régions Île-de-France, Auvergne-Rhône-Alpes, PACA et dans les Hauts-de-France.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Au-delà de cette mission, l’action de la gendarmerie sur l’ensemble des réseaux de transports en commun de surface a permis de relever 2 513 faits d’atteintes volontaires à l’intégrité physique (+5 %) et 17 000 faits d’atteintes aux biens (chiffre identique à 2017). Enfin, résolument engagée dans les trois dimensions, la gendarmerie nationale préside depuis le 1 er janvier 2018 le réseau européen des polices maritimes et fluviales AQUAPOL.
 
@@ -3601,7 +3514,6 @@ Au titre d’un partenariat européen, une compagnie de 120 élèves-gendarmes a
 - la réforme du cursus de l’enseignement supérieur du 2nd degré permet désormais à 80 officiers supérieurs de suivre une scolarité de haut niveau (école de guerre mais aussi l’ENA, HEC, écoles d’ingénieurs). La gendarmerie a mis en place en 2018 un parcours doctorant, ouverts à l’ensemble des corps militaires de l’institution, visant à accompagner et valoriser l’engagement des militaires dans des formations d’expertise. L’année 2018 a été celle de la préparation de la gendarmerie à la mise en place d’un nouveau système de solde informatisé, constitué sur la base éprouvée du système d’information des ressources humaines de la gendarmerie (Agorha). L’ensemble de la chaîne RH a été impliqué, depuis le militaire jusqu’au sommet de l’institution, en passant par les échelons de saisie, lesquels ont été soumis à un important effort de formation pour garantir le bon fonctionnement du module « Agorha solde » dès le 1er janvier 2019. Enfin, les principaux objectifs en matière d’investissements ont été atteints, avec l’achat de plus de 2 900 véhicules et le lancement des opérations immobilières prévues (plan d’urgence immobilier).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Gendarmerie nationale Programme n° 152 95 -->
 
 ### L’innovation participative et la transformation numérique au service du gendarme et des usagers
 
@@ -3637,7 +3549,6 @@ La volonté d’apporter une réponse rapide aux femmes victimes de violences s�
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gendarmerie nationale Programme n° 152 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### OBJECTIF 5 Optimiser l’emploi des ressources
 
@@ -3654,7 +3565,6 @@ La volonté d’apporter une réponse rapide aux femmes victimes de violences s�
 ### INDICATEUR 6.2 Nombre de jours OPEX
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3699,7 +3609,6 @@ Mode de calcul Sous-indicateur 1.21 = nombre annuel de faits constatés par la g
 Sources des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3734,7 +3643,6 @@ Pour l’exercice 2018, la gendarmerie affiche un bilan positif en matière d’
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 99 -->
 
 Commentaires techniques
 
@@ -3781,7 +3689,6 @@ Commentaires techniques
 Périmètre National (métropole, outre-mer, gendarmeries spécialisées).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Mode de calcul Sous-indicateur 2.31 = nombre annuel de cambriolages constatés pour lesquels au moins un transport a été réalisé aux fins d’investigations de police technique et scientifique (PTS) rapporté au nombre annuel de cambriolages constatés. Sous-indicateur 2.32 = nombre annuel de prélèvements biologiques réalisés sur des mis en cause rapporté au nombre annuel de personnes mises en cause dans le cadre des infractions relevant de l’article 706-55 du code de procédure pénale. Sous-indicateur 2.33 = nombre annuel de relevés décadactylaires réalisés sur des mis en cause hors délits routiers au regard du nombre de personnes mises en cause dans le cadre de crimes et délits non routiers.
 
@@ -3835,7 +3742,6 @@ Source des données Direction générale de la gendarmerie nationale (DGGN), mis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 101 -->
 
 Commentaires techniques
 
@@ -3860,7 +3766,6 @@ Le nombre de personnes mises en cause pour trafic ou revente de produits stupéf
 Le nombre de procédures diligentées en matière d'aide à l'entrée, à la circulation et au séjour irrégulier des étrangers est en baisse en 2018 (- 19,6 %). La tendance à la hausse, amorcée en 2016 et largement confirmée en 2017, semble s’inverser. Néanmoins, il convient de noter que le nombre de mis en cause demeure élevé, démontrant que ce type d’infractions est très largement le fait d’équipes de passeurs plus que des initiatives isolées. Ainsi, 11 filières d’immigration irrégulière ont été démantelées par la gendarmerie en 2018 (contre 12 en 2017), dont 9 en métropole et 2 en outre-mer. La majorité des procédures est, comme en 2017, également réalisée par la métropole (plus de 3 procédures sur 4 en 2018), tandis que Mayotte, principal département d’outre-mer concerné par l’immigration irrégulière, a du faire face à une profonde crise diplomatique avec les Comores. En effet, durant plusieurs mois, les Comores ont refusé de réadmettre leurs ressortissants arrivés illégalement sur le sol français. La gendarmerie a donc prioritairement contribué à la gestion du stock (+28 % d’ESI interpellés), plus qu’à la lutte contre les filières de passeurs. En outre, le traitement des passeurs à Mayotte est spécifiquement confié à la police aux frontières (PAF) présente sur l’île (directives Parquet). En métropole, la lutte contre les passeurs est une mission de premier ordre pour la gendarmerie, dans le cadre plus général du dispositif de contrôle des flux migratoires qu’elle met en œuvre sur l’ensemble du territoire. Ainsi, l’évolution des procédures d’aide à l’entrée et au séjour est contrastée selon les territoires, illustrant les évolutions des points d’entrée des flux migratoires sur le territoire national en 2018 : ainsi, alors que les Alpes-Maritimes connaissent une baisse de 65 % des interpellations de migrants et de 72 % de procédures à l’encontre des passeurs, les Hautes-Alpes connaissent, elles, une augmentation de 55 % des interpellations de migrants et de 114 % de procédures établies à l’encontre de passeurs. Enfin, il convient de préciser que l’interpellation des passeurs repose sur des dispositifs opérationnels s’appuyant sur l’action combinée de la gendarmerie départementale, de la gendarmerie mobile et de la réserve opérationnelle. Or, la gendarmerie mobile ayant été spécialement engagée sur deux missions de longue haleine (NDDL et le référendum en Nouvelle-Calédonie) et l’ensemble des composantes de la gendarmerie ayant été engagé sur le mouvement des « gilets jaunes » au cours des deux derniers mois de l’année, l’efficacité de ces dispositifs a été moindre qu’espérée.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La valeur estimée des avoirs criminels appréhendés en 2018 par les militaires de la gendarmerie est de 257,16 M€, en hausse de 21,8 %. Ils l’ont été au travers de 16 855 opérations de saisie remontées à l’administration centrale (+16,84 % par rapport à 2017). Que ce soit en valeur ou en nombre d’opérations recensées, les fortes disparités observées entre formations administratives et entre groupements de gendarmerie départementale amènent le premier constat d’une considérable perte en ligne des données statistiques, notamment pour les saisies de faible valeur (moins de 20 000 €). Fiabiliser la remontée statistique par l’automatisation du recueil des données reste un objectif prioritaire de 2019. Par typologies d’infractions, la délinquance économique reste la première motivation de saisie (60 % en valeur) avec une augmentation sensible des résultats dans la lutte contre la fraude et le travail illégal (35,33 M€). Deuxième agrégat, la lutte contre les produits stupéfiants, avec 15,86 M€, est néanmoins en nette diminution par rapport aux exercices antérieurs en ne représentant plus que 6,17 % du total des avoirs criminels appréhendés. Les enquêtes sur les trafics doivent se voir donner des objectifs en matière de captation des avoirs criminels, objectifs qui pourront être atteints en étoffant, le plus tôt dans la procédure, son volet patrimonial. De même, au regard de la capitalisation des monnaies virtuelles au niveau mondial, il paraît crucial que la gendarmerie investisse plus intensément, par la formation et le développement d’une doctrine, la captation des nouveaux patrimoines immatériels, au premier rang desquels les crypto-monnaies.
 
@@ -3873,7 +3778,6 @@ La gendarmerie se maintient dans sa cible avec un taux de 94,8 % de scènes de c
 Le volume des missions périphériques enregistre une diminution de 20,5 % en 2018. Le taux des missions périphériques sur l’activité opérationnelle totale est de 3,2 % (-0,9 point). Les cibles fixées en 2018 (en baisse) pour cet indicateur sont atteintes. L’année 2018 n’étant pas une année électorale, la mission périphérique « Procurations » affiche une baisse de 98,3 % (soit - 486 130 actes).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 103 -->
 
 La « feuille de route », ayant pour objectif de recentrer les forces sur le cœur de métier, a permis l’adoption de près de 425 mesures depuis sa création.
 
@@ -3910,7 +3814,6 @@ NB : rupture statistique liée au passage de SEDNA à Pulsar GM en 2018. Le pass
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3961,7 +3864,6 @@ Mode de calcul Nombre annuel de tués dans le cadre d’accidents de la circulat
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 105 -->
 
 ### INDICATEUR 4.2 Indice d'efficacité du dépistage d'alcoolémie sur les accidents corporels dus à l'alcool
 
@@ -4004,7 +3906,6 @@ Sources des données Direction générale de la gendarmerie nationale (DGGN), mi
 Compétente sur 800 000 kms de routes et déployée sur l’ensemble du territoire, la gendarmerie nationale joue un rôle majeur pour la sécurité des conducteurs, des transports de marchandises et des voies de circulation, s’inscrivant dans le cadre de la sécurité des mobilités. Dans la lutte contre l’insécurité routière, la GN s'attache à optimiser son action opérationnelle en l’appuyant sur une analyse spatio-temporelle de l'accidentalité et des commissions d’infractions génératrices d’accidents. En 2018, les unités de la GN se sont notamment attachées à renforcer leur présence sur les zones les plus accidentogènes du réseau secondaire, dont les axes limités à 80km/h. Cette année encore les conduites sous l’empire d’un état alcoolique représentent la principale cause d’accidents sur la route en zone gendarmerie, avant l’inattention et la vitesse.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Indicateur n° 4.1
 
@@ -4049,7 +3950,6 @@ Source des données
 Service de l’achat des équipements et de la logistique de la sécurité intérieure (SAELSI)
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 107 -->
 
 ### INDICATEUR 5.2 Taux de vacance moyen des logements
 
@@ -4096,7 +3996,6 @@ En 2018, les contraintes budgétaires imposent l’optimisation des dépenses au
 Le taux de disponibilité des véhicules reste stable par rapport aux années antérieures (93,1 %), à un niveau permettant de satisfaire les besoins opérationnels des unités. Ce chiffre résulte d'une part du maintien des investissements consentis dans le renouvellement du parc automobile, maintenant le kilométrage et l’âge moyen du parc à niveau satisfaisant, et d'autre part à une chaîne MCO auto (centre de soutien automobile de gendarmerie (CSAG) et secrétariat général pour l’administration du ministère de l’intérieur (SGAMI)) performante.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Gendarmerie nationale Programme n° 152 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Indicateur n° 5.2
 
@@ -4131,7 +4030,6 @@ NB : rupture statistique liée au passage de SEDNA à Pulsar GM en 2018. L’int
 Source des données Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et de la performance (MPP).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Gendarmerie nationale Programme n° 152 109 -->
 
 ### INDICATEUR 6.2 Nombre de jours OPEX
 
@@ -4184,7 +4082,6 @@ Le nombre de jours OPEX augmente sensiblement pour atteindre 17 996  jours-genda
 Le maintien de cet investissement concrétise le concours apporté par la gendarmerie nationale à l’action extérieure de la France en matière de stabilisation de pays en crise, de retour à l’État de droit, de respect des droits de l’Homme, de sécurité des représentants et ressortissants et de défense des intérêts économiques nationaux à l’étranger. Cette participation aux opérations extérieures contribue à la sécurité intérieure de la France et de l’Europe.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4235,7 +4132,6 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 111 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4278,7 +4174,6 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p112-t237 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4320,7 +4215,6 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 113 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4378,7 +4272,6 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Gendarmerie nationale Programme n° 152 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p114-t317 pages=114 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -4417,7 +4310,6 @@ Le maintien de cet investissement concrétise le concours apporté par la gendar
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Gendarmerie nationale Programme n° 152 115 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -4443,7 +4335,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4490,7 +4381,6 @@ Pour le titre 2, deux amendements sont venus modifier le titre 2 du PLF 2018 pou
 Pour le hors titre 2 , le PLF 2018 de 1 606,9 M€ en AE et 1 351,2 M€ est minoré de 4,5 M€ en AE et en CP au titre de l’amendement n° II-24 du 20 novembre 2017 afin de gager par des économies complémentaires toutes les dépenses nouvelles. La loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018 fixe le budget hors titre 2 de la gendarmerie nationale à 1 602,4 M€ en AE et 1 346,7 M€ en CP.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 117 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4535,7 +4425,6 @@ Autres mouvements : - 44,8 M€ en AE et - 13,1 M€ en CP
 - pour - 13 480 € en CP à destination du programme 2016 « Conduite et pilotage des politiques de l’intérieur », au financement du label diversité AFNOR ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - pour - 71 015 € en AE et en CP à destination du programme 176 « Police nationale », au financement des élections professionnelles du ministère de l'intérieur ;
 
@@ -4594,7 +4483,6 @@ L’écart de 23,7 M€ s’explique par des perceptions de crédits supplément
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 119 -->
 
 Pour le titre 2, la réserve de précaution s’élevait à 36 391 389 € en début de gestion (soit 0,5 % des crédits ouverts en LFI) dont 19 881 812 € au titre des crédits HCAS et 16 509 577 € au titre des crédits du CAS Pensions.
 
@@ -4646,7 +4534,6 @@ La loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 po
 La catégorie d’emplois « Officiers » comprend également les officiers hors gendarmerie.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La consommation du plafond d’emplois en 2018 est de 99 251 ETPT (cf. colonne 5). Elle intègre 255 ETPT d’apprentis. Ces derniers sont inclus dans le plafond d’emplois de la LFI 2018. En revanche, ils ne sont pas intégrés dans le schéma d’emplois. La réalisation 2018 comprend également une correction des effectifs de +172 ETP suite au passage à Agorha solde (aucune incidence sur le plan RH et neutre budgétairement).
 
@@ -4687,7 +4574,6 @@ La colonne « Corrections techniques » prend en compte :
 - - 85 ETPT de mesure de périmètre en LFI dans la mesure où ces EFFEX au profit du CEA ont été réalisés en gestion 2017 et régularisés dans le plafond d’emplois de la LFI en 2018 ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 121 -->
 
 - +59 ETPT au profit du CEA correspondant aux EFFEX effectués en gestion 2018 et régularisés dans le plafond d’emplois de la LFI en 2019 ;
 
@@ -4736,7 +4622,6 @@ Les sorties ont été globalement moins nombreuses que prévues, essentiellement
 Pour les catégories de personnels administratifs et techniques, les prévisions d’entrées intègrent le plan de substitutions d’emplois de personnels militaires par des personnels civils à raison de 300 ETP pour l’année 2018.Ce plan de substitution a été fait, en 2018, à parité au profit des personnels civils (150) et des corps militaires de soutien (150).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Entrées réalisées en 2018
 
@@ -4795,7 +4680,6 @@ Dans la ligne « Autres » relative à la réalisation 2018 exprimée en ETPT fi
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 123 -->
 
 Cette répartition tient compte des règles suivantes :
 
@@ -4848,7 +4732,6 @@ Dans la rubrique « Cotisations et contributions sociales », les taux appliqué
 - contribution employeur ouvriers de l’État pour le FSPOEIE : 34,63 %.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p124-t154 pages=124 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4910,7 +4793,6 @@ La ligne « Autres » de la catégorie « Autres variations des dépenses de per
 - la variation de la dépense liée à la réserve opérationnelle (- 46,2 M€ par rapport à la dépense exécutée 2017 de 101,67 M€) ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 125 -->
 
 - la revalorisation de la solde forfaitaire des volontaires en 2018 (+0,98 M€) ;
 
@@ -4964,7 +4846,6 @@ La variation des coûts d’entrée et de sortie des personnels administratifs s
 La hausse des coûts d’entrée, par rapport aux prévisions du PLF, s’explique pour les officiers et les sous-officiers par une modification de la méthode de calcul : initialement calculés sur la base de coûts d’entrée des seuls primo-entrants, ces coûts sont dorénavant basés sur les coûts d’entrées de l’ensemble des entrées.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Coûts d’entrée, de sortie et global HCAS détaillés par catégorie (en €) :
 
@@ -4997,7 +4878,6 @@ Les coûts moyens d’entrée et de sortie des différentes catégories de perso
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 127 -->
 
 27,9 M€ ont été dépensés pour les mesures catégorielles statutaires, indiciaires et indemnitaires contre 31,5 M€ prévus en LFI.
 
@@ -5036,7 +4916,6 @@ Agorha Solde, mis en production au 1er janvier 2019, permet à la gendarmerie de
 - les opérations de comptabilité et de restitutions budgétaires.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p128-t130 pages=128 -->
 | Année de lancement du projet | 2014 |
@@ -5089,7 +4968,6 @@ Les gains qualitatifs du projet Agorha Solde correspondent aux gains métiers (s
 Le projet NEOGEND s’inscrit dans le plan de modernisation de la sécurité intérieure décidé par le ministre de l’intérieur et mis en œuvre par et pour les forces de sécurité intérieure. Ce projet vise à fournir prioritairement aux unités opérationnelles des forces de sécurité des solutions numériques sécurisées de mobilité.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 129 -->
 
 Ce projet poursuit les objectifs suivants :
 
@@ -5140,7 +5018,6 @@ Date de signature des documents contractuels : 19 décembre 2007
 Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Coût total de l’opération sur la durée du contrat : 91 M€ courants
 
@@ -5197,7 +5074,6 @@ Date de signature des documents contractuels : 18 juillet 2008
 Durée du contrat : 30 ans à compter de la mise à disposition du bien immobilier
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 131 -->
 
 Coût total de l’opération sur la durée du contrat :  139,3 M€ courants
 
@@ -5246,7 +5122,6 @@ Partenaire : Sathonay Camp Services SAS
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### AOT-LOA / AOT DE MULHOUSE - CONSTRUCTION D'UNE CASERNE DE GENDARMERIE
 
@@ -5292,7 +5167,6 @@ Partenaire : SA HLM ERILIA
 Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 133 -->
 
 <!-- tableau id=p133-t114 pages=133 lignes=AE|CP -->
 |  |  | 2016 et avant › Prévision | 2016 et avant › Consommation | 2017 › Prévision | 2017 › Consommation | 2018 › Prévision | 2018 › Consommation | 2019 › Prévision | 2020 › Prévision | 2021 et après › Prévision |
@@ -5306,7 +5180,6 @@ Modification du contrat : le contrat n'a pas été modifié depuis sa signature
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p134-t161 pages=134 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5342,7 +5215,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 135 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5383,7 +5255,6 @@ Le paiement du reste à payer à fin 2018 devrait s'échelonner comme suit :
 La mise en place de la gestion pluriannuelle des AE sur le fonctionnement courant depuis 2016 impacte fortement le niveau des restes à payer. Ce constat a donné lieu à une demande d’évolution fonctionnelle de Chorus en août 2018. Malgré la formalisation d’un cahier des charges présenté lors du 10 ème cycle des évolutions Chorus, le P152 reste dans l’attente d’un outil de suivi adapté. En effet, pour garantir la soutenabilité des programmations à venir, il est nécessaire de suivre les engagements juridiques par millésime. Or, certains engagements, comme les baux, peuvent impacter le reste à payer sur neuf années de gestion. Ainsi, le suivi qui en découle (environ 14 000 baux) ne doit pas relever uniquement de tableaux Excel.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5428,7 +5299,6 @@ Aucune dépense HT2 n’a été exécutée sur cette action. La consommation aff
 L’action n° 02 regroupe les dépenses de personnels concourant aux missions de sécurité routière (10 037 ETPT). Les dépenses de personnels sont ventilées sur l’ensemble des actions du programme.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 137 -->
 
 <!-- tableau id=p137-t162 pages=137 -->
 - **Titre** : ACTION N° 03 Missions de police judiciaire et concours à la justice
@@ -5471,7 +5341,6 @@ Les dépenses de fonctionnement (titre 3) regroupent le fonctionnement courant l
 Après retraitement des erreurs d’imputation, les dépenses de fonctionnement s’élèvent à 1 370 044 795 € en AE et 1 199 561 014 € en CP. Aucune subvention pour charges de service public n’a été versée.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### FONCTIONNEMENT COURANT LIE A L'AGENT (232,13 M€ en AE et 236,03 M€ en CP)
 
@@ -5520,7 +5389,6 @@ Le fonctionnement des moyens mobiles est lié à l'emploi des véhicules du parc
 La prévision initiale était de 21,08 M€ en AE et CP. L'écart constaté de 2,78 M€ en AE et de 2,84 M€ en CP est lié à la mobilisation renforcée des escadrons compte tenu de la situation générale en matière d'ordre public.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 139 -->
 
 ### Prestations de service (1,56 M€ en AE et 1,58 M€ en CP)
 
@@ -5565,7 +5433,6 @@ La prévision initiale était de 36,71 M€ en AE et 51,90 M€ en CP. L'écart 
 La prévision initiale était de 31,68 M€ en AE et 11,68 M€ en CP. L'écart de - 24,53 M€ en AE et - 3,42 M€ en CP s’explique par un rééquilibrage avec la ligne Telecom T3 pour les AE (financement NEOGEND) et la ligne Maintenance applicative T3 pour les CP, ainsi que par la non consommation de la réserve de précaution sur ce poste de dépenses.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Applications T3 (3,74 M€ en AE et 2,59 M€ en CP)
 
@@ -5612,7 +5479,6 @@ La dépense de carburant des hélicoptères s’élève à 2,62 M€ en AE et en
 Maintien en condition opérationnelle aéronautique (21,05 M€ en AE et 19,88 M€ en CP) La prévision initiale était de 22,36 M€ en AE et 21,03 M€ en CP.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 141 -->
 
 ### CONTRIBUTIONS A DIVERS ORGANISMES (1,32 M€ en AE et en CP)
 
@@ -5669,7 +5535,6 @@ La prévision initiale était de 1 M€ en AE et 1,83 M€ en CP. L’écart en 
 La prévision initiale était de 1,40 M€ en CP. L’écart en AE (+7,70 M€) et en CP (+1,35 M€) s’explique par un rééquilibrage entre les titres au sein des dépenses SIC entre les différents postes de dépenses.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Informatique T5 (1,61 M€ en AE et 1,10 M€ en CP)
 
@@ -5704,7 +5569,6 @@ Par rapport à une prévision nulle en AE et en CP, 0,91 M€ en AE et 1,57 M€
 1 M€ en AE et 5,04 M€ en CP ont été prévus pour une consommation de 1,15 M€ en AE et 6,92 M€ en CP. L’écart en CP s’explique par un ajustement du calendrier de facturation de l’achat de l’EC145.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Gendarmerie nationale Programme n° 152 143 -->
 
 <!-- tableau id=p143-t151 pages=143 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5737,7 +5601,6 @@ Ces dépenses s'élèvent à 9,95 M€ en AE et 6,37 M€ en CP pour une prévis
 Après retraitement des erreurs d’imputation, aucune dépense d’opérations financières n’a été réalisée.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Gendarmerie nationale Programme n° 152 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p144-t162 pages=144 -->
 - **Titre** : ACTION N° 05 Exercice des missions militaires
@@ -5751,7 +5614,6 @@ Après retraitement des erreurs d’imputation, aucune dépense d’opérations 
 L’action n° 05 regroupe l’ensemble dépenses de personnel relatives aux missions de nature militaire (1 905 ETPT), accomplies par la gendarmerie en tant que force armée, sur le territoire national comme à l’étranger, notamment sur les théâtres d’opérations extérieures. Elle recouvre une grande variété de services dans le domaine de la défense et de la sécurité nationale : protection des intérêts français à l’étranger, missions de prévôté, sécurité de certains points d’importance vitale utilisés par les forces armées, protection permanente des institutions assurant la continuité de l’État, participation à des opérations de gestion de crise sous commandement militaire. Les dépenses de personnel font l’objet d’une ventilation sur l’ensemble des actions du programme.
 
 <!-- p. 145 -->
-<!-- entete-page: PROGRAMME 207 -->
 
 # Sécurité et éducation routières
 
@@ -5767,7 +5629,6 @@ L’action n° 05 regroupe l’ensemble dépenses de personnel relatives aux mis
 <!-- /sommaire -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5802,7 +5663,6 @@ Le CISR du 9 janvier 2018 a retenu 18 mesures qui s’articulent essentiellement
 - Au niveau local, la mobilisation s’effectue sous la responsabilité du préfet de département qui préside le comité départemental de sécurité routière et coordonne les services de l’État. Son action est facilitée par la mise en place d’un nouveau document général d’orientations (DGO) pour la période 2018-2022 sur la base des orientations définies au niveau national (risque routier professionnel, conduite sous l’emprise de l’alcool et des stupéfiants, public jeunes et publics seniors) complétées en fonction des enjeux locaux. Co-signé par l’État et les collectivités territoriales, ce document définit les orientations locales et traduit la mobilisation des acteurs en faveur de la sécurité routière pour quatre ans. A partir de ce document, est élaboré annuellement le plan départemental d’actions de sécurité routière (PDASR) pour le volet sensibilisation, prévention et communication. Ce plan bénéficie, dans le cadre d’un dialogue de gestion biannuel, de moyens budgétaires au titre du programme 207. Est également élaboré le plan départemental des contrôles routiers (PDCR), qui a vocation à guider et à optimiser l’action des forces de l’ordre dans leur mission de contrôle de l’application du code de la route par les usagers et de constatation des infractions et délits routiers.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Sécurité et éducation routières Programme n° 207 147 -->
 
 ### Protéger l’ensemble des usagers de la route
 
@@ -5823,7 +5683,6 @@ Cette politique volontariste a permis de recueillir en 2018, des résultats enco
 Selon les estimations provisoires de l'ONISR, 3 503 personnes auraient perdu la vie sur les routes de métropole et de l’Outre-mer, soit 181 décès de moins qu'en 2017 (-4,9 %).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Sécurité et éducation routières Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 En métropole, 3 259 personnes seraient décédées, ce qui représenterait 189 personnes de moins qu’en 2017, soit une diminution de 5,5 %. La mortalité passerait pour la première fois sous la barre de 2013 (3 268 tués, minimum atteint jusque-là). Les blessés hospitalisés, les blessés et les accidents corporels seraient également en baisse (respectivement -24,8 %, -5,4 % et -4,8 %).
 
@@ -5840,7 +5699,6 @@ Les résultats définitifs seront connus au printemps 2019 et déclinés selon l
 ### INDICATEUR 2.1 Délai d’attente moyen aux examens et coût unitaire d'obtention du permis de conduire
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 149 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5873,7 +5731,6 @@ Les premières estimations de l’accidentalité routière en 2018 établies par
 Après un meilleur résultat en 2017 par rapport à 2016 (484 piétons tués en 2017 contre 559 piétons tués en 2016), les estimations de la mortalité par catégorie d’usagers permettent d’observer en 2018, une légère inflexion de la mortalité piétonne (475 tués estimés). En 2018, La mortalité automobiliste représente la moitié de la mortalité routière avec 1 647 tués estimés, ce qui représente une baisse par rapport à l’année précédente (1 767). La mortalité cycliste en 2018 est en baisse par rapport à l’année précédente (167 contre 173 tués), mais est toujours supérieure aux 147 tués de 2013. La mortalité motocycliste diminue de 7 % en 2018, par rapport à l’année précédente, soit 49 motocyclistes tués en moins en 2018. En revanche, la mortalité cyclomotoriste augmente de 14 % entre 2017 et 2018. Elle reste néanmoins inférieure à celle enregistrée en 2010 (-45 % depuis 2010).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La mortalité des jeunes de 18-24 ans baisse cette année et affiche un résultat de près de 22 % inférieur à celui de 2013. La mortalité des personnes âgées de 65 ans ou plus, après une forte hausse depuis 2013, termine en baisse de 2 % en 2018 par rapport à 2017, enregistrant une baisse similaire à celle constatée en 2016-2017.
 
@@ -5915,7 +5772,6 @@ Indicateur 2.1.1 « Délai d'attente moyen annuel pour un candidat entre sa prem
 Source des données :  les données sont extraites du système d’information «Aurige . ICER». Cet outil permet aux inspecteurs du permis de conduire d’y relater, en temps réel, l’ensemble de leurs activités relevant du domaine du permis de conduire. Mode de calcul : * Les délais moyens affichés tiennent compte de l’évolution réglementaire intervenue en 2013 qui permet aux candidats de se présenter au bout de 7 jours et non plus 14 jours. Les valeurs communiquées en 2015 et 2016 étaient calculées selon l’ancienne réglementation. * Remarque : le délai médian est de 42 jours en 2018.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Sécurité et éducation routières Programme n° 207 151 -->
 
 Indicateur 2.1.2 « Coût unitaire d'obtention du permis de conduire pour l'administration relevant du ministère chargé de la sécurité routière »
 
@@ -5946,7 +5802,6 @@ Ainsi, alors que le nombre de places d’examens proposées n’a cessé de prog
 L’objectif fixé dans la loi de 45 jours en délais moyens semble difficilement atteignable, et ce, quels que soient les moyens déployés. En effet, le délai moyen d’attente d’une place d’examen au permis de conduire après un échec est calculé entre 7 jours et un an et est donc tributaire de la volonté même du candidat, qui ne souhaite parfois pas se représenter immédiatement pour des raisons personnelles (il poursuit ses études à l’étranger) ou financières (il ne dispose pas immédiatement des ressources nécessaires pour compléter sa formation). Les quelques candidats qui font le choix d’attendre plus de 9 mois après un échec pour passer l’examen influencent très défavorablement les délais, biaisant ainsi la perception des délais d’attente.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Sécurité et éducation routières Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 En lieu et place du délai moyen, il serait davantage pertinent de suivre l’évolution du délai médian, qui est le délai en dessous duquel la moitié des candidats attend une place d’examen après un échec à l’épreuve pratique du permis de conduire. C’est ce que préconise le rapport de la mission parlementaire «Vers un permis de conduire plus accessible et une éducation routière renforcée » remis le 12 février 2019.
 
@@ -5961,7 +5816,6 @@ Le montant des dépenses prises en compte est en hausse par rapport à 2017 (+2,
 Cette hausse du coût du permis s’explique également par la diminution du nombre de permis toutes catégories délivrés, depuis 2016 (1,009 million en 2016 ; 1,007 million en 2018). Cette diminution résulte notamment de la baisse du taux de réussite constaté qui est passé de 61,56 % en 2015 à 57,71 % en janvier 2018.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 153 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6004,7 +5858,6 @@ Cette hausse du coût du permis s’explique également par la diminution du nom
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6041,7 +5894,6 @@ Cette hausse du coût du permis s’explique également par la diminution du nom
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 155 -->
 
 <!-- tableau id=p155-t237 pages=155 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6079,7 +5931,6 @@ Cette hausse du coût du permis s’explique également par la diminution du nom
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et éducation routières Programme n° 207 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6132,7 +5983,6 @@ Cette hausse du coût du permis s’explique également par la diminution du nom
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Sécurité et éducation routières Programme n° 207 157 -->
 
 <!-- tableau id=p157-t269 pages=157 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -6151,7 +6001,6 @@ Cette hausse du coût du permis s’explique également par la diminution du nom
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6205,7 +6054,6 @@ Au cours de la gestion 2018, sont intervenus les mouvements réglementaires suiv
 -décret n° 2018-1122 du 12 décembre 2018 portant répartition des crédits ouverts et annulés par la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018 : - 1 194 877 € en AE et en CP.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 159 -->
 
 Le montant des fonds de concours rattachés en cours de gestion 2018 s’est élevé à 216 € en AE et en CP.
 
@@ -6240,7 +6088,6 @@ Les crédits de la réserve de précaution initiale se sont élevés à 1,19 M�
 Les crédits de la réserve de précaution ont été annulés par la loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p160-t161 pages=160 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6276,7 +6123,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 161 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6289,7 +6135,6 @@ Ces restes à payer se ventilent ainsi :
 Ils seront réglés en 2019.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6332,7 +6177,6 @@ Des délégations de crédits sont faites aux responsables des BOP régionaux du
 L’organisation de dialogues de gestion à mi-parcours et en fin de gestion permet de procéder à un bilan des actions locales de l’année N, d’identifier les actions en projet pour l’année N+1 et de prendre connaissance d’éléments du contexte local.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 163 -->
 
 Les crédits attribués dans ce cadre permettent de renforcer le pilotage et les synergies entre les échelons déconcentrés, ainsi que de financer les études réalisées localement en complémentarité avec les travaux pilotés au niveau national.
 
@@ -6383,7 +6227,6 @@ Ont été financés :
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les dépenses d’investissement relevant de l’action n° 01 s’élèvent à 25 219 € en AE. Elles correspondent à l’acquisition de deux véhicules pour l’administration centrale.
 
@@ -6429,7 +6272,6 @@ Plusieurs études menées dans le cadre de l’appel à projets ont également f
 D’autres conventions d’études ont également été signées, mais concernant des problématiques liées à la vitesse, elles ont été imputées sur le programme 751 « Structures et dispositifs de sécurité routière ».
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 165 -->
 
 ### Soutien au programme : 65 878 € en AE et en CP
 
@@ -6478,7 +6320,6 @@ Face à la remontée du sentiment d’insécurité routière, la stratégie de c
 -faire partager une nouvelle règle sociale, selon laquelle « l’inacceptable n’est plus acceptable ».
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les objectifs ont été servis par cinq grands axes :
 
@@ -6515,7 +6356,6 @@ Les autres dépenses liées à la communication nationale correspondent aux opé
 -études pré et post-campagnes de communication ; - évaluation globale de la politique de sécurité routière par l’intermédiaire de sondages d’opinion ou baromètres ; - études ou sondages en appui des actions de communication.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 167 -->
 
 ### Actions locales et partenariats : 4 210 741 € en AE et 4 230 013 € en CP
 
@@ -6552,7 +6392,6 @@ En 2018, une délégation a également été effectuée au profit des services d
 Après correction, les dépenses d’investissement relevant de l’action n° 02 s’élèvent à 127 562 € en AE et CP. Elles correspondent à l’achat de matériel comme les simulateurs de conduite pour la mise en œuvre des plans départementaux d’actions de sécurité routière. Dans le cadre d’un dispositif de maison de sécurité itinérante, une semi-remorque aménagée et accessible aux personnes à mobilité réduite a également été financée.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p168-t136 pages=168 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6600,7 +6439,6 @@ Après rationalisation au niveau national des critères d’octroi, des subventi
 Les données ci-dessus ne tiennent pas compte des erreurs d’imputation comptable commises en gestion 2018 ni de l’impact des retraits d’AE opérés après clôture d’engagements juridiques antérieurs à 2018. Elles ne tiennent pas compte non plus du fait que 1 000 302 euros en AE ont été affectés sans être engagés sur des tranches fonctionnelles dédiées à la réalisation de travaux dans des centres d’éducation routière.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 169 -->
 
 Après correction des erreurs d’imputation, le montant des dépenses relevant de l’action n° 03 s’élève à 17 363 741 € en AE et à 16 628 430 € en CP.
 
@@ -6647,7 +6485,6 @@ Lors de l'élaboration du PAP, l'ensemble des crédits destinés à ces opérati
 Cependant, des services déconcentrés ont financé à hauteur de 416 092 € en AE et 503 406 € en CP sur du fonctionnement des études et des prestations liées à la conduite d’opérations de rénovation et de construction des centres d’examen.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les dépenses liées à la construction et à la rénovation de centres d’examens font l’objet d’une présentation à la rubrique « coûts synthétiques » ci-dessous.
 
@@ -6699,7 +6536,6 @@ Après correction, le montant des dépenses d’investissement relevant, en 2018
 Lors de l'élaboration du PAP, l'ensemble des crédits destinés aux opérations de fonctionnement a été budgété en titre 3. Néanmoins, certains de ces crédits ont servi à l’achat de véhicules de service, ce qui relève du titre 5.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 171 -->
 
 #### Construction et rénovation des centres d’examen du permis de conduire : 1 101 762 € en AE et 875 836 € en CP
 
@@ -6745,7 +6581,6 @@ La dotation versée à la CDC lors de la mise en place de ce dispositif de cauti
 Après correction des erreurs d’imputation, aucune dépense d’opérations financières n’est intervenue en 2018.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et éducation routières Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -6826,10 +6661,8 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Sécurité et éducation routières Programme n° 207 173 -->
 
 <!-- p. 175 -->
-<!-- entete-page: PROGRAMME 161 -->
 
 # Sécurité civile
 
@@ -6845,7 +6678,6 @@ Lors de l’élaboration du PAP, l’ensemble des crédits destinés à ces opé
 <!-- /sommaire -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6864,7 +6696,6 @@ L’activité opérationnelle du groupement des moyens nationaux terrestres a é
 La posture opérationnelle du groupement opérationnel du déminage (GID), renforcée après les attentats du 13 novembre 2015, a été maintenue en 2018.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 177 -->
 
 L’activité de sécurisation reste très soutenue. Les démineurs sont ainsi intervenus sur la sécurisation de l’ensemble des grands événements, tels que la Ryder Cup, le Tour de France, l’évacuation de la ZAD de Notre-Dame-des-Landes, la sécurisation de « l’itinérance mémorielle » du Président de la République, la braderie de Lille, l’Euro de handball féminin, le mouvement dit des « gilets jaunes » et divers événements locaux comme les marchés de Noël. Les missions de sécurisation (voyages officiels, visites de sécurité) constituent également une activité importante avec 779 interventions (369 voyages officiels). Les démineurs ont connu une activité cette année encore en nette augmentation en matière de lutte antiterroriste, notamment sur les attentats de Trèbes et de Strasbourg. Ils ont été régulièrement sollicités pour intervenir aux côtés des forces d’intervention et les services enquêteurs de la DGPN, de la DGGN et de la DGSI. Sur les 3 250 demandes d’intervention, la majorité concerne des levées de doute sur colis et objets suspects, dont 51 sur des engins réels, 40 sur des leurres et 79 dans le cadre d’assistance à perquisition dont 26 se sont avérées positives. La formation au risque explosif de services spécialisés du ministère de l’intérieur (RAID, BRI, GIGN) est désormais une mission pérenne du GID. La mission historique du GID demeure importante. Les centres de déminage du GID ont encore augmenté le tonnage de munitions collectées, issues des trois derniers conflits (11 500 demandes, 439 tonnes de munitions collectées et 375 tonnes détruites) et ont participé à plusieurs chantiers de destruction de munitions industrielles. Les démineurs sont également intervenus à l’étranger, pour effectuer un chantier de dépollution pyrotechnique en Guinée Conakry pour le compte de l’Union Européenne. Pour faire face à cette activité, le GID a poursuivi le renforcement de ses capacités avec 32 nouveaux démineurs recrutés et formés en 2018.
 
@@ -6875,7 +6706,6 @@ Dans le domaine Nucléaire, Radiologique, Biologique et Chimique (NRBC) les inve
 Les travaux de consolidation de la structuration réglementaire de la capacité nationale d’intervention à bord des-navires (CAPINAV), co-pilotés par la direction générale et l’état-major de la marine, ont abouti à des instructions interministérielles.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité civile Programme n° 161 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Au titre de sa mission de gestion des crises, la DGSCGC a poursuivi son travail d’animation des services des préfectures. Dans un cadre interministériel, elle a notamment édité le guide de l’ « Organisation de la Réponse de Sécurité Civile (ORSEC) Nombreuses Victimes » avec son volet attentat. Elle a également optimisé l’organisation et le fonctionnement de la cellule interministérielle de crise.
 
@@ -6896,7 +6726,6 @@ Dans ce cadre, une attention particulière est portée à la coopération transf
 Près de 400 actions ont ainsi été menées à l’international au cours de l’année 2018 (bassin méditerranéen, pays du Golfe, Afrique subsaharienne, pays de l’Association des nations de l’Asie du Sud-Est (ASEAN), Communauté des pays andins, Chine…). De manière complémentaire, la France a participé à plusieurs exercices cofinancés par la Commission européenne et a organisé un exercice en Algérie, en étroite coopération avec les autorités de protection civile nationales et les pays du partenariat méditerranéen.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 161 Sécurité civile 179 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6921,7 +6750,6 @@ Près de 400 actions ont ainsi été menées à l’international au cours de l�
 ### INDICATEUR 4.1 Taux d'adhésion des SDIS à l'infrastructure complémentaire Acropole-Antarès
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6969,7 +6797,6 @@ Malgré les températures élevées, la réserve en eau des sols suivie par Mét
 En outre, le nombre d’épisodes venteux ayant été réduit, le danger météorologique feux de forêts est resté limité (le cumul des secteurs classés en risques très sévères s’établit à une centaine, il est de 390 en moyenne).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 181 -->
 
 La valeur du sous-indicateur « proportion de feux rapidement traités, moins de 5 ha parcourus » apparaît élevé puisqu’il s’établit à près de 96 %.
 
@@ -7011,7 +6838,6 @@ Commentaires techniques
 Source des données :  Groupement des Moyens Aériens, sous-direction des moyens nationaux Mode de calcul : Numérateur : Nombre d’alertes tenues Dénominateur : Nombre d’alertes demandées
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7044,7 +6870,6 @@ Commentaires techniques
 Source des données : Les données sont collectées par le biais d’un compte rendu mensuel de l’activité de recherche, d’identification, de collecte et de destruction des munitions anciennes des centres et antennes de déminage.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Sécurité civile 183 -->
 
 Mode de calcul : (tonnage collecte – tonnage détruit +variation de stock) / stock initial détenu – stock initial détenu (recensement de la masse de munitions anciennes stockées dans les dépôts des centres de déminage) ;
 
@@ -7082,7 +6907,6 @@ Second sous-indicateur : Interventions sur objets suspects dans les délais des 
 Actuellement de fortes contraintes pèsent sur les sites de destructions de munitions historiques dont peut disposer le GID pour traiter le stock des munitions récupérées sur le territoire français. En effet depuis 2016, la DGSCGC a perdu la quasi-totalité de ses accès aux terrains de destructions des camps militaires à l'exception d’une zone sur Sissonne (sur laquelle la DGSCGC est exploitante) et très ponctuellement sur le camp de tir de Captieux sur lesquels des campagnes de destructions de gros tonnage peuvent être organisées. Ces accès ont, en grande partie, été perdus, à la suite du changement de réglementation régissant le régime de la destruction des munitions « historiques » désormais assimilées à des déchets et relevant de ce fait des ICPE (rubrique 2793-3 de la nomenclature). Pour remédier à cette situation, la DGSCGC a entamé une politique de recherche de terrain et d’aménagement visant à acquérir une autonomie vis-à-vis du ministère des armées et à avoir un maillage territorial de « petits » terrains de destruction (capacité 30 kg d’explosif maximum par tir) et quelques « gros » terrains dont la capacité de destruction permet de se débarrasser des munitions à fort rendement d’explosif (bombe d’aviation ou très gros obus d’artillerie). La mise en place de cette politique se heurte à des délais longs pour obtenir l’autorisation d’exploiter les terrains considérés comme des ICPE.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité civile Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 3.2
 
@@ -7111,7 +6935,6 @@ Source des données : Recensement des données par la direction des sapeurs-pomp
 Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS sont raccordés à l'INPT, soit un taux d’adhésion de 93,28 %. Une fin de déploiement en métropole est prévue en 2020 pour les derniers départements.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 185 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7158,7 +6981,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS 
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7197,7 +7019,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS 
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 187 -->
 
 <!-- tableau id=p187-t237 pages=187 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7240,7 +7061,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7282,7 +7102,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 189 -->
 
 <!-- tableau id=p189-t138 pages=189 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -7339,7 +7158,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS 
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p190-t138 pages=190 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -7350,7 +7168,6 @@ Le déploiement d’ANTARES évolue favorablement. Au 31 décembre 2018, 88 SIS 
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 161 Sécurité civile 191 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -7374,7 +7191,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité civile Programme n° 161 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p192-t148 pages=192 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -7387,7 +7203,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 193 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7434,7 +7249,6 @@ Pour le titre 2, trois amendements sont venus modifier le titre 2 du PLF 2018 po
 - le dernier amendement (n° II-544 du 1er novembre 2017) majore le titre 2 HCAS de 449 350 € au titre du paiement des indemnités pour services en campagne (ISC) allouées aux personnels des formations militaires de la sécurité civile (FORMISC), mobilisés dans le cadre de la saison cyclonique exceptionnelle qu’a connu la France en 2017.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Pour le hors titre 2, deux amendements sont venus modifier le hors titre 2 du PLF 2018 pour la sécurité civile pour un montant de - 1 230 273 € en AE et en CP :
 
@@ -7483,7 +7297,6 @@ Les fonds de concours s’élèvent à 15 370 472 € dont :
 - -7 000 € d’annulation pour remboursement au département du Loiret des crédits non utilisés pour les victimes d’inondation ;
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 195 -->
 
 - 55 000 € au titre des participations diverses à l’acquisition des moyens et au fonctionnement des services opérationnels de la sécurité civile ;
 
@@ -7539,7 +7352,6 @@ L’intégralité des crédits encore gelés à l’issue de ce dégel a été a
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p196-t139 pages=196 -->
 - **Unité** : (en ETPT)
@@ -7583,7 +7395,6 @@ Prévu en LFI, le transfert en ETPT sortant d’un personnel technique, depuis l
 Le schéma d’emplois présenté en LFI prévoyait 35 créations d’emplois dans le cadre du renforcement de la capacité sécuritaire de la sécurité civile (+31 démineurs) et du renouvellement de la flotte aérienne (+4 personnels techniques). Ce schéma d’emplois a été respecté malgré des difficultés de recrutement rencontrées pour 5 démineurs sur les 31 prévus. 3 personnels techniques et 2 personnels administratifs ont été recrutés en lieu et place.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 197 -->
 
 Sont intervenues en 2018 sur le programme 161, 463 sorties pour une prévision de 413 et 498 entrées pour une prévision de 448. Ces écarts peuvent notamment s’expliquer pour les personnels civils par l’intégration dans le rapport annuel de performance de l’ensemble des flux réalisés, dont les concours et les résultats de CAP. Pour les personnels militaires, la baisse du nombre d’entrées et de sorties constatée résulte d’un taux de renouvellement plus faible des recrutements des volontaires de l’armée de terre (VDAT).
 
@@ -7624,7 +7435,6 @@ L’effectif global du programme s’établit à 2 436 ETP (hors apprentis) au 3
 Sont comptabilisés dans la rubrique « Autres » les personnels des services délocalisés de la sécurité civile (unités d’instruction et d’intervention de la sécurité civile, centres de déminage, base d’avions et bases hélicoptères, établissements de soutien opérationnel et logistique).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p198-t136 pages=198 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -7659,7 +7469,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 25
 L’indicateur de gestion des ressources humaines du programme est porté par le programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État ».
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 199 -->
 
 <!-- tableau id=p199-t138 pages=199 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -7729,7 +7538,6 @@ Le montant de l’allocation pour le retour à l’emploi exécuté au titre de 
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’indemnité dite de garantie individuelle de pouvoir d’achat (GIPA), prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 25 agents relevant du programme 161 pour un coût exécuté de 8 745 €.
 
@@ -7774,7 +7582,6 @@ La ligne « dont autres » de la rubrique « Autres variations des dépenses de 
 - la différence de la prise en charge de sapeurs-pompiers professionnels entre 2018 et 2017 pour un montant de - 0,02 M€ ;
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 201 -->
 
 - la variation du versement de l’indemnité spéciale de sujétion à l’étranger entre 2018 et 2017 pour - 0,30 M€ ;
 
@@ -7816,7 +7623,6 @@ Pour les personnels relevant du corps d’encadrement et d’application, le co�
 Le coût moyen global hors CAS pensions du programme, toutes catégories d’emplois confondus, s’élève à 53 219 €.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p202-t136 pages=202-203 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -7854,7 +7660,6 @@ Le coût moyen global hors CAS pensions du programme, toutes catégories d’emp
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 203 -->
 
 L’enveloppe catégorielle exécutée en 2018, représente pour les personnels affectés sur le programme au titre des mesures statutaires et indemnitaires, 1 970 088 € en hors CAS pensions. L’enveloppe catégorielle prévue en PLF était de 2 985 436 €, soit une différence de 1 015 348 € en raison principalement du report en 2019 de la mise en œuvre du protocole parcours professionnels, carrières et rémunérations (PPCR).
 
@@ -7897,7 +7702,6 @@ Les mesures concernant les personnels actifs de la police nationale affectés su
 - la majoration de l’indemnité de sujétion spéciale police (ISSP), prévue en LFI à hauteur de 100 433 €, a été exécutée pour un montant de 90 427 €.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les mesures concernant les personnels militaires de la sécurité civile gérées par le ministère des armées s’élèvent à 78 052 €. Hormis la mise en œuvre du protocole PPCR, quatre mesures étaient prévues en PLF :
 
@@ -7950,7 +7754,6 @@ Le ministère de l’intérieur dispose de deux réseaux radios majeurs :
 - l’INPT (infrastructure nationale partageable des transmissions) à usage des forces de sécurité et de secours (police nationale, SDIS, SAMU…), des préfectures et d’autres utilisateurs (armées, pénitentiaire, service des routes).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 205 -->
 
 L’INPT est composée de différents réseaux de télécommunications, dont ANTARES qui est le réseau de la sécurité civile. Le programme ANTARES a ainsi pour objectif de fournir les bases d’une modernisation nationale des systèmes d’information des différents services concourant aux missions de sécurité civile. Le réseau mis en place par l’État constitue des « autoroutes de l’information » sur la base desquelles pourront se développer différents systèmes d’information : réseau national d’alerte des populations, systèmes d’alerte et de gestion de crise, interfaces SAMU/SDIS, etc. Le crédit-bail finançant l’acquisition du cœur du réseau ANTARES a été soldé en 2016.
 
@@ -7995,7 +7798,6 @@ L’obsolescence programmée de certains composants de l’INPT a induit la néc
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La modernisation de l’INPT lancée en 2015, qui a augmenté la durée de vie du projet ANTARES, et l’extension du réseau à l’outre-mer, qui n’était initialement pas prise en compte dans le calcul de la durée de vie du projet, ont contribué à l’actualisation indiquée.
 
@@ -8028,7 +7830,6 @@ Le coût du SAIP a été évalué en 2008 à 78 M€. Ce projet a été divisé 
 La dotation initiale en AE, à hauteur de 44,7 M€, a permis de financer la partie logicielle ainsi que le déploiement d’une partie des sirènes de la vague 1. Ces AE ont globalement été consommées entre 2013 et 2018. Une deuxième enveloppe de 23 M€ pour le SAIP et de 1,4 M€ pour le MCO du SAIP en AE est prévue en 2019.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 207 -->
 
 <!-- tableau id=p207-t130 pages=207 -->
 | Année de lancement du projet | 2008 |
@@ -8069,7 +7870,6 @@ Le projet SAIP a pour objectif de doter la France d’un système d’alerte et 
 Le gain se retrouve à la fois du côté du citoyen qui sait alors faire face au danger, mais également du côté des services de secours, dont le travail est facilité par les bons comportements des citoyens.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p208-t161 pages=208 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8105,7 +7905,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 +reports 2017 +mouvements réglementaires +FDC +ADP +fongibilité asymétrique +LFR
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 209 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8134,7 +7933,6 @@ Le poids important des restes à payer du programme s’explique, d’une part, 
 A cela s’ajoute, pour l’année 2018, le lancement du marché d’acquisition des avions, dont l’échéancier court jusqu’en 2023.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8170,7 +7968,6 @@ A cela s’ajoute, pour l’année 2018, le lancement du marché d’acquisition
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 211 -->
 
 ### Entretien du réseau national d’alerte (10 403 € en AE et 13 812 € en CP)
 
@@ -8206,7 +8003,6 @@ Les dépenses liées à la conduite d’actions de diffusion de la culture du ri
 Les dépenses correspondent à la consommation de carburant nécessaire à la mise en œuvre des 26 avions et 35 hélicoptères qui constituent la flotte de la sécurité civile. La fourniture du carburant pour les avions comme pour les hélicoptères est assurée par le service des essences des armées (SEA) à la base de Nîmes et dans les bases locales (hélicoptères). Les dépenses 2018 sont en baisse d’environ un quart (25,7 %) par rapport à celles de 2017. Elles ont été à peu près égales en montant s’agissant des hélicoptères dont l’activité est relativement constante d’une année sur l’autre avec 16 500 missions de secours. En revanche pour les avions, 2018 a constitué une année de basse intensité avec 5 460 heures de vol contre 9 164 en 2017, année à l’activité particulièrement forte. La concentration des heures de vol pendant la période de lutte contre les feux de forêt est l’explication de cette très forte variation :  1 112 heures de vol ont été nécessaires en 2018 pour assurer cette mission soit près de cinq fois moins qu’en 2017. Le prix moyen constaté a été de 0,74 € pour les hélicoptères et 1,08 € pour les avions. Cette différence s’explique par les conditions particulières de fourniture à la base de sécurité civile (BSC) à Nîmes. Éloignée des points de stockage du SEA, l’emplacement de la BSC sur la plate-forme aéroportuaire ne lui permet pas en outre de s’approvisionner au point de livraison impliquant un transport qui renchérit le coût du carburant.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Au final, l’effet prix et l’effet volume pour les carburants avions se neutralisent et la consommation est globalement conforme à la prévision.
 
@@ -8241,7 +8037,6 @@ La moindre consommation de crédits s’explique par les retards dans la mise en
 En application de la loi de modernisation de la sécurité civile du 13 août 2014, l’État prend en charge la mobilisation de ses propres moyens ainsi que l’engagement des moyens publics ou privés extérieurs au département, dès lors qu’ils sont été mobilisés par le représentant de l’État. La dépense en titre 3 correspond aux situations où la DGSCGC a pris en charge directement les frais des services engagés, la majeure partie de la dépense est exécuté en titre 6.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 213 -->
 
 Activités liées à la gestion de crises (26 431 € en AE et 24 965 € en CP) (erreurs d’imputations) Il s’agit d’engagements provisionnels pour lesquels des demandes de créations d’engagements juridiques ont été demandées dans l’application CHORUS. Ces engagements ont été créés avec une action erronée (dépenses normalement imputées sur l’action n° 14). Ces erreurs concernent la restauration pour l’année 2018 du COGIC et les cours d’anglais pour les agents du COGIC.
 
@@ -8269,7 +8064,6 @@ Dans l’immédiat après crise, et afin de répondre rapidement aux besoins des
 Ces dépenses concernent la partie investissement des acquisitions de matériels NRBC (deux unités mobiles de décontamination (UMD), un appareil portatif de contrôle de contamination (AP4C) et un spectromètre infra-rouge). Ces acquisitions doivent permettre la mise en conformité des capacités de la DGSCGC avec le contrat général interministériel NRBCE arrivant à échéance fin 2019. En PLF, la dépense avait été budgétée en titre 5, mais elle a été majoritairement exécutée en titre 3.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### SAIP Investissement (2 487 546 € en AE et 4 290 646 CP)
 
@@ -8313,7 +8107,6 @@ Le montant effectivement dépensé est très supérieur à ce qui avait été an
 Des subventions ont été versées à cinq organismes pour la mise à disposition des expertises métiers en matière de gestion de crise/ prévention des risques (formation, RETEX, sensibilisation, planification) en ce qui concerne les risques littoral et portuaire, climatiques, industriels et sismiques : CEDRE (centre de documentation, de recherche et d’expérimentations sur les pollutions accidentelles des eaux), CEPRI (centre européen de prévention du risque inondation), INERIS (institut national de l’environnement industriel et des risques), AFPS (Association française du génie parasismique).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 215 -->
 
 Par ailleurs, le SHOM (service hydrographique et océanographique de la marine) a bénéficié de deux subventions : l’une dans le cadre du Projet HOMONIM afin d’améliorer la vigilance vagues submersion opérée par Météo France pour des visées de sécurité civile sur les littoraux de la métropole et de l’outre-mer ; l’autre dans le cadre de la mise à disposition de l’ensemble des observations issues du réseau RONIM (réseau d’observation du niveau de la mer) en France métropolitaine au profit du CENALT (Centre d’Alerte aux Tsunamis).
 
@@ -8343,7 +8136,6 @@ L’action n° 12 « Préparation et interventions spécialisées des moyens nat
 Elle recouvre les crédits nécessaires à leur préparation opérationnelle et à leur emploi. Pour 2018, les priorités s’inscrivent dans la continuité des années précédentes et portent sur la mise en œuvre de trois leviers d’action : le développement des synergies entre moyens nationaux, l’adaptation de la carte et des doctrines d’emplois des moyens nationaux et le développement des partenariats. Le plan d’équipement va se poursuivre, avec notamment la commande en 2018 de six avions multi-rôles dont le premier sera livré en 2019.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’action n° 12 est structurée en cinq sous-actions représentatives des différentes catégories d’interventions opérationnelles qui concourent à la politique interministérielle de sécurité civile :
 
@@ -8370,7 +8162,6 @@ L’action n° 12 est structurée en cinq sous-actions représentatives des diff
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 217 -->
 
 ### Maintenance des aéronefs (30 454 747 € en AE et 62 391 597 € en CP)
 
@@ -8405,7 +8196,6 @@ Fonctionnement courant des sites délocalisés des moyens nationaux (8 822 337 �
 Ce poste comprend les dépenses en habillement des ForMiSC. Il s’agit principalement de pourvoir à l’équipement ou au renouvellement des équipements de protection individuelle. Au regard de l’intensité de la saison des feux de forêt 2018, l’effort à consentir a été moins important, permettant de mieux anticiper le renouvellement des équipements individuels des ForMiSC nécessaires aux autres types d’interventions. Les délais de mise en place des supports juridiques et la livraison ont toutefois entraîné une sous-consommation en CP.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Réserve nationale fonctionnement (926 874 € en AE et 909 393 € en CP)
 
@@ -8450,7 +8240,6 @@ Ces crédits sont utilisés pour les travaux préventifs et curatifs, les mises 
 Ces crédits regroupent l'ensemble des obligations de l'occupant, hors entretien courant et loyers budgétaires. L’essentiel des dépenses porte sur les fluides, mais elles incluent également les dépenses de nettoyage et de sécurisation (alarme, vidéosurveillance…). L’effort réalisé dans la sécurisation des sites en 2016 et 2017 dans le cadre du Pacte de Sécurité est la cause d’une augmentation pérenne des coûts de fonctionnement induits (frais de maintenance notamment) et un dépassement des crédits en CP prévus en PLF. Il est très nettement inférieur à la prévision en AE.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 219 -->
 
 ### Immobilier des sites délocalisés des moyens nationaux (1 026 889 € en AE et 571 688 € en CP)
 
@@ -8502,7 +8291,6 @@ Ces crédits ont été consacrés au financement des projets immobiliers de la s
 Ces crédits servent également à l'entretien lourd, géré par les contrôleurs immobiliers de la DGSCGC (réfection de toitures, remplacement de portes de hangar…). Sur le site de Corbas, la découverte d’une pollution des sols a également entraîné du retard et va générer des surcoûts en 2019 (262 k€).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Entretien courant des bâtiments (275 761 € en AE et 467 893 € en CP)
 
@@ -8563,7 +8351,6 @@ Il s’agit du solde des matériels achetés en 2017 pour assurer le déploiemen
 Une partie des colonnes de renfort dédiées à IRMA a été mal imputée (elles ont vocation à s’imputer sur l’action n° 11).
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 221 -->
 
 ### ESCRIM (38 730 € en AE et 56 598 € en CP)
 
@@ -8607,7 +8394,6 @@ Le ministère de l’intérieur contribue également au financement de l’écol
 Il finance également le régime d’indemnisation des sapeurs-pompiers volontaires (RISP), géré par la caisse des dépôts et consignations, qui vise à indemniser l’invalidité permanente et le décès en service des sapeurs-pompiers volontaires et participe, avec les SDIS, au financement de la nouvelle prestation de fidélisation et de reconnaissance (NPFR), qui est la prestation de fin de service des mêmes sapeurs-pompiers volontaires.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8646,7 +8432,6 @@ En 2018, comme lors des dernières années, cette ligne a été renforcée par r
 Le dépassement de la prévision inscrite en PLF s’explique par la résorption des retards de paiement des années précédentes. Les délais de facturation des SDIS, ainsi que les problèmes de trésorerie rencontrés à la fin des années 2016 et 2017 avaient en effet générés un retard important. Par ailleurs, ces dépenses connaissent une hausse tendancielle, les compétences spécifiques apportées par ces personnels n’ayant pas d’équivalence au sein des autres catégories de personnel.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 223 -->
 
 <!-- tableau id=p223-t128 pages=223 -->
 - **Titre** : Les 77 mises à disposition de personnels se répartissent de la manière suivante :
@@ -8687,7 +8472,6 @@ Les dépenses de fonctionnement du service interdépartemental de la protection 
 Pensions, prestations rattachées et indemnités aux victimes d’accidents (sapeurs-pompiers volontaires et anciens agents de la défense passive) (26 167 € en AE et en CP) Les ascendants de sapeurs-pompiers volontaires décédés en service commandé alors qu’ils étaient à leur charge bénéficient d’une allocation spécifique. En 2018, 26 167 € en AE et en CP ont été versés en titre 3 au lieu d’être versé en titre 6.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p224-t151 pages=224 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8726,7 +8510,6 @@ Versements à l’ANSC (1 750 000 € en AE et en CP ) (erreurs d’imputations,
 Le FAI, instauré en 2002, a été remplacé par la DSIS² créée par l’article 17 de la loi du 27 décembre 2016 relative aux sapeurs-pompiers professionnels et aux sapeurs-pompiers volontaires. Le FAI n’est plus doté en crédits de paiements depuis 2017. Ainsi 481 934 € d’engagements juridiques obsolètes relatifs au FAI ont été clôturés en 2018. Le toilettage des bases dans le progiciel CHORUS a vocation à se poursuivre en 2019.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 225 -->
 
 Pensions, prestations rattachées et indemnités aux victimes d’accidents (sapeurs-pompiers volontaires et anciens agents de la défense passive) et secours aux ascendants (12 152 918 € en AE et en CP), prestations de fidélisation et reconnaissance (3 400 000 € en AE et en CP) Ces dispositifs ont été l’objet d’une budgétisation estimative en PLF :
 
@@ -8769,7 +8552,6 @@ Ces dépenses correspondent à une subvention versée à la RATP dans le cadre d
 Dotation en fonds propres au profit de l’ENSOSP (2 295 939 € en AE et en CP) 2 295 939 € ont été versés au titre de la participation de l’État au remboursement du capital de l’emprunt contracté par l’ENSOSP pour financer la construction de son implantation à Aix-en-Provence.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p226-t175 pages=226 -->
 - **Titre** : ACTION N° 14 Fonctionnement, soutien et logistique
@@ -8814,7 +8596,6 @@ De manière générale, le poids de ces dépenses dépasse largement ce qui avai
 - la volonté de ne pas budgéter largement les dépenses de fonctionnement courant afin de privilégier au contraire les dépenses métiers (subventions, fonctionnement opérationnels et investissement) et d’encourager les bonnes pratiques ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 161 Sécurité civile 227 -->
 
 - le dépassement des crédits prévus en PLF s’explique notamment par le poids important de certaines dépenses de fonctionnement courant directement impactées par l’activité opérationnelle et notamment les frais de déplacements des services centraux (0,67 M€) et les péages autoroutiers de l’ensemble de la direction (0,450 M€).
 
@@ -8864,7 +8645,6 @@ Dépenses informatiques mutualisées et logiciels de moyens généraux (169  887
 Un véhicule 8 places a été acquis au bénéfice des services centraux.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Sécurité civile Programme n° 161 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p228-t151 pages=228 -->
 - **Titre** : DÉPENSES D’INTERVENTION

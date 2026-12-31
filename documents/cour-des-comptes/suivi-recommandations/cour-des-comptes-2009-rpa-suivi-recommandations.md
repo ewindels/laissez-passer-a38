@@ -149,7 +149,6 @@ La Cour est en effet l’objet d’interrogations de plus en plus nombreuses sur
 Ainsi, la Cour s’est engagée dans une démarche beaucoup plus systématique. Depuis 2005, elle consacre un tome particulier du rapport public annuel au résultat de certaines de ces investigations spécifiques de « suivi ». Elle choisit pour ce faire des thèmes qui ont déjà donné lieu à publication, en repartant des recommandations qu’elle a exprimées, ou à d’autres communications, notamment les référés par lesquels le Premier président signale aux ministres eux-mêmes, au terme des enquêtes et contrôles, les constats et critiques les plus importants.
 
 <!-- p. 7 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ###### Mais il n’était pas produit périodiquement d’analyse globale de la nature des suites qui avaient été données à ses observations ou recommandations.
 
@@ -186,7 +185,6 @@ Ce faisant, la Cour ne se singularisera pas parmi les institutions supérieures 
 2) La Cour des comptes française préside un groupe de travail de l’INTOSAI  chargé de définir les principes généraux de transparence et de responsabilité applicables par les ISC en matière de compte rendu de leurs activités, de leur fonctionnement et de leurs résultats.
 
 <!-- p. 9 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 et de la contribution de l’ISC à l’amélioration de la gestion publique est plus délicate. Les pratiques en vigueur au plan international relèvent de méthodologies variées : enquêtes de satisfaction auprès des entités contrôlées ou du Parlement, impact dans les medias, évaluation de l’impact financier des contrôles… Parmi ces méthodes disparates, et parfois controversées, les suites données aux recommandations de l’ISC demeurent le critère de performance le plus solide, et le taux de suivi de ces recommandations, un indicateur de résultat cohérent avec la mission de contrôle des ISC.
 
@@ -231,7 +229,6 @@ Le ministère chargé du budget a entrepris la mise au point d’un référentie
 ###### La Cour a recommandé qu’il soit mis fin aux insuffisances de crédits en LFI, dont il résulte en particulier d’importants reports de charges.
 
 <!-- p. 12 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Si certaines améliorations peuvent être constatées, grâce à un calibrage plus satisfaisant de plusieurs dotations, la Cour a encore relevé en 2008 de nombreux cas de sous-estimations manifestes des crédits ouverts en loi de finances ; ce fut le cas notamment sur les missions défense, régimes sociaux et de retraites, Outre-mer, ville et logement, sécurité et agriculture.
 
@@ -272,7 +269,6 @@ Dès lors, les marges de manœuvre dont ils disposent pour piloter leurs program
 La distinction n’est pas encore faite de manière suffisamment affirmée entre les opérations budgétaires et les opérations de trésorerie, celles-ci devant se limiter aux  emprunts et aux dettes financières de l’Etat. De même, toutes les obligations juridiques qui incombent à l’Etat doivent être retracées dans les comptes budgétaires. La Cour a recommandé en particulier que soient ouvertes en loi de finances initiale les autorisations d’engagement correspondant à la réalité des engagements de l’Etat au 31 décembre de l’année écoulée.
 
 <!-- p. 14 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’opération d’apurement des dettes de l’Etat à l’égard de l’agence centrale des organismes de sécurité sociale (ACOSS) mise en œuvre en 2007, pour un montant de 5,1 Md€, a constitué une entorse majeure à ces principes.
 
@@ -317,7 +313,6 @@ Le premier compte général de l’Etat entièrement élaboré conformément aux
 En certifiant les comptes de l’exercice 2006, la Cour avait choisi d’accompagner la mise en œuvre de cette réforme sans précédent, plutôt que d’en sanctionner l’inachèvement par un refus ou une impossibilité de certifier.
 
 <!-- p. 17 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Elle a pris une part active aux travaux conduits sur le référentiel applicable à l’Etat, dans le cadre du comité des normes de comptabilité publique. Ces travaux ont notamment abouti à l’entrée en vigueur de deux nouvelles normes en 2007, relatives aux méthodes comptables, changements d’estimations comptables et corrections d’erreurs, et aux évènements postérieurs à la clôture des comptes.
 
@@ -352,7 +347,6 @@ Les travaux réalisés au cours des missions finales ont conduit la Cour à tran
 ###### 3) Au stade des missions finales, la Cour ne porte pas d’appréciation sur la tenue par l’administration des engagements pris au terme du précédent exercice, mais se prononce sur la régularité, la sincérité et l’image fidèle des comptes eux-mêmes.
 
 <!-- p. 19 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 116 consistaient en des demandes de modification du compte général de l’Etat (ajustement des montants comptabilisés ou reclassements de compte à compte au sein d’un même poste des états financiers) et 39 concernaient des demandes de modification de l’information financière fournie en annexe. 96 observations d’audit signalaient par ailleurs des incertitudes sur les montants comptabilisés et 20 relevaient des limitations à l’étendue possible des vérifications de la Cour en raison par exemple des insuffisances des systèmes d’information.
 
@@ -403,7 +397,6 @@ En revanche, les progrès accomplis sur les autres réserves formulées dans la 
 4) Deux réserves émises sur les comptes de 2006 (« le compte des opérations de la Coface effectuées avec la garantie de l’Etat » et « la section des fonds d’Epargne centralisés à la Caisse des dépôts et consignations ») ont été rassemblées au sein d’une même réserve sur les comptes de 2007.
 
 <!-- p. 21 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Plusieurs réserves résultent par ailleurs de désaccords sur l'application faite par l’administration du référentiel normatif applicable à l'Etat, par exemple pour :
 
@@ -452,7 +445,6 @@ Si ces recommandations ne sont pas toutes d’une égale importance, leur nombre
 ###### ***
 
 <!-- p. 23 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’acte de certification émis chaque année ne constitue que le point d’aboutissement d’un processus continu et permanent, dont la poursuite est étroitement dépendante du degré de priorité que confère l’administration dans son ensemble à la conduite de la réforme comptable. Aussi la logique d’accompagnement dans laquelle a choisi de se situer la Cour, la prise en compte du contexte de la réforme et l’octroi à l’administration d’une période de transition pour en achever la mise en œuvre n’ont-ils de sens que s’ils permettent d’entretenir la dynamique d’enrichissement et de fiabilisation des états financiers engagée jusqu’à présent.
 
@@ -481,7 +473,6 @@ La Cour a pu observer au cours de ses missions intermédiaires en 2008 que la pr
 La poursuite de la réforme comptable peut s’appuyer sur le déploiement progressif de Chorus. Les fonctionnalités de l’outil apporteront des améliorations très sensibles en matière d’enrichissement et de fiabilisation des comptes, de nature à répondre aux préoccupations soulevées par la Cour.
 
 <!-- p. 25 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 A cet égard, nous devrons renouveler les efforts pour adapter les processus aux évolutions induites par Chorus, en matière, notamment, de réglementation comptable, de documentation des procédures, de constitution d'un chemin de révision informatique, de structuration des points de contrôle ou de mise en place d'un infocentre. C'est une conséquence assumée de la démarche progressive qui a été choisie, mais sur laquelle je souhaite insister compte tenu de la charge de travail qu'elle suppose pour les équipes.
 
@@ -512,7 +503,6 @@ Cet examen a conduit à mettre en évidence nombre de dispositions qui correspon
 5) Bien entendu, les recommandations de la Cour ne supposent pas uniquement pour leur mise en œuvre des mesures législatives : des mesures tarifaires (par exemple pour les marges réglementées des pharmaciens ou les tarifs des médicaments dits de la liste en sus) sont parfois recommandées et ont été en l’occurrence décidées pour 2009. C’est pourquoi la Cour a déjà examiné à partir d’un pointage systématique les suites données aux recommandations de ses précédents rapports, quels que soient leurs supports juridiques. Comme l’indique le RALFSS de 2008, un tel suivi est facilité par l’obligation faite au Gouvernement de transmettre chaque année au Parlement un rapport sur les suites données aux recommandations des précédents RALFSS. Les difficultés méthodologiques exposées dans l’insertion du RALFSS de 2008 (pages 398 et 399), notamment pour apprécier le degré de correspondance entre une recommandation et une mesure, restent d’ailleurs valables ici.
 
 <!-- p. 27 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 1. Plusieurs dispositions de la loi de financement de la sécurité sociale pour 2009 font suite à des recommandations précises
 
@@ -551,7 +541,6 @@ L’analyse de la Cour relative aux transferts réalisés entre assurance-maladi
 9) Recommandation n° 57, p.394. 10) RALFSS de 2008, insertion relative au « financement des dépenses de santé : répartition et transferts de charge entre contributeurs depuis 1996 », pages 165 à 192. 11) Recommandation n° 23, p. 192 du RALFSS précité.
 
 <!-- p. 29 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Dans un premier temps, « l’autorité de contrôle des assurances et le fonds mentionné à l’article L. 862-112 transmettent chaque année, avant le 1-er juin, les données nécessaires à l’établissement des comptes des organismes. Ensuite, et sur cette base, le Gouvernement établit un rapport faisant apparaître notamment l’évolution du montant des primes ou cotisations, du montant des prestations afférentes à la protection, du montant des impôts, taxes et contributions qu’ils acquittent et de leur rapport de solvabilité ».
 
@@ -582,7 +571,6 @@ Il prévoit que les propositions transmises chaque année par l’Union national
 ###### 16) RALFSS de 2008, p.91 à 113, recommandation n° 15 p. 113.
 
 <!-- p. 31 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### 2. – Certaines dispositions législatives répondent à des orientations plus générales formulées par la Cour.
 
@@ -617,7 +605,6 @@ Il dispose en effet que l’Etat arrête un "taux prévisionnel d'évolution des
 20) Le 3° (au 1-er alinéa du nouvel article L 137-15) exclut ces indemnités de l’assiette de la nouvelle taxe. Il convient cependant de préciser que certaines indemnités, notamment pour un licenciement hors plan de sauvegarde de l’emploi, sont soumises à cotisation au-delà d’un seuil (six fois le plafond, dans ce cas-ci). L’article 26 de la loi de financement soumet désormais à cotisation dès le premier euro les indemnités de départ supérieures à un million d’euros (souvent qualifiées de parachute doré). 21) Le montant total des pertes de cotisations avait été estimé (au taux de droit commun) à plus de 500 M€ pour les indemnités de départ en retraite et à environ 3 Md€ pour les indemnités de licenciement. 22) RALFSS de 2007, pages 286 à 306.
 
 <!-- p. 33 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Certaines dispositions visent à donner plus d’efficience à la politique familiale.
 
@@ -650,7 +637,6 @@ Parmi les six mesures qui résultent directement de recommandations précises de
 Au-delà de la mise en œuvre de ces recommandations précises, la Cour relève fort justement que des mesures adoptées en LFSS pour 2009 répondent aux objectifs visés par ses recommandations, avec des modalités de mise en œuvre parfois un peu différentes. Vous relevez notamment que la mise en œuvre du forfait social à l’article 13 de la LFSS 2009 s’inspire de la recommandation de la Cour sur l’élargissement de l’assiette des prélèvements sociaux.
 
 <!-- p. 35 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Nous tenons à vous préciser que la mesure adoptée en LFSS pour 2008 concernant les stocks options et les actions gratuites ne se limitait pas à la taxation des plus-values d’acquisition : l’article 13 de la LFSS pour 2008 a créé une contribution de l’employeur de 10% sur la valeur de l’action gratuite ou de l’option, acquittée au moment de l’attribution et s’ajoutant à une nouvelle contribution salariale de 2,5% sur la plus-value.
 
@@ -695,7 +681,6 @@ Pour limiter le coût des allègements généraux, la Cour avait suggéré d’a
 Elle remarquait également que les allègements bénéficiaient pour l’essentiel à des activités tertiaires, notamment la grande distribution, non soumises directement à la concurrence internationale pour lesquelles ils constituaient un véritable effet d’aubaine.
 
 <!-- p. 39 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### 2) Pour ce qui est des allègements ciblés, des réformes récentes, portant principalement sur les allègements ciblés sur les territoires la Cour souhaitait un réexamen d’ensemble.
 
@@ -728,7 +713,6 @@ La loi TEPA du 21 août 2007 en faveur du travail, de l’emploi, et du pouvoir 
 ###### 27) A l’exception des entreprises situées dans les nouvelles zones franches globales d’activités créées par la loi, qui bénéficient de seuils d’exonération plus élevés.
 
 <!-- p. 41 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### A plusieurs reprises, la Cour a souligné la nécessité d’une meilleure évaluation.
 
@@ -773,7 +757,6 @@ De ce fait, les positions défendues par la Cour sur le ciblage du dispositif de
 Si l’existence de trappes à bas salaires n’est actuellement pas clairement avérée, il est très probable qu’un accroissement de la dégressivité du barème par une réduction massive du point de sortie du dispositif de 1,6 SMIC à 1,3 SMIC, tel qu’évoqué par la Cour, fasse apparaître de façon très significative de telles trappes.
 
 <!-- p. 43 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### Sur une limitation des allègements aux entreprises de moins de 20 salariés ou à un certains secteurs d’activité
 
@@ -810,7 +793,6 @@ Par ailleurs, la loi n° 2008-1258 du 3 décembre 2008 en faveur des revenus du 
 ###### Les réformes des dispositifs d’exonérations zonées se sont attachées, comme le note la Cour, à leur donner plus de cohérence.
 
 <!-- p. 45 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les mesures de rationalisation des exonérations ciblées intervenues à l’occasion de lois récentes, du projet de loi de financement et du projet de loi de finances pour 2009 permettent de recentrer les exonérations sur les plus bas salaires, pour lesquels l’élasticité de la demande de travail à son coût est la plus élevée. Ces évolutions ont notamment été faites pour les dispositifs dans les zones de revitalisation rurales (ZRR) et seront poursuivies concernant les dispositifs d’exonérations dans les départements d’outre-mer et dans les zones franches urbaines (ZFU). Ainsi le projet de loi de finances pour 2009 a prévu de plafonner le niveau de salaire ouvrant droit aux exonérations dans les ZFU à 2,4 SMIC en 2009, 2,2 SMIC en 2010 et 2 SMIC en 2011. Par ailleurs, le mécanisme de sortie progressive est supprimé et son application limitée à 5 ans. Les économies attendues de cette réforme sont de 104 millions d’euros pour 2009.
 
@@ -861,7 +843,6 @@ Conformément aux recommandations de la Cour et aux conclusions du « Grenelle d
 ###### 28) Sénat - Annexe au rapport d’information n° 255 de M. Dassault - 21 février 2007.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Des expérimentations de contrats uniques d’insertion ont été engagées sur la base des dispositions de la loi de finances pour 2007, de la loi du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale et de la loi du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat,. Elles concernaient douze départements en juillet 2008.
 
@@ -928,7 +909,6 @@ Dans ce référé, la Cour indiquait que les choix essentiels de la nouvelle lé
 En outre, afin de diversifier les moyens de dépistage, jusqu’alors centrés sur les contrôles urinaires, de nouveaux procédés seront expérimentés, par exemple le « passeport biologique » qui permet un suivi des analyses sanguines. Cette recherche d’efficacité concerne aussi l’agence, soucieuse d’organiser des contrôles plus ciblés que les anciennes procédures, trop administratives.
 
 <!-- p. 52 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Enfin, le ministère a confirmé son intention de relancer la prévention du dopage, en soutien de l’action des fédérations sportives, et surtout sa volonté prioritaire de développer la recherche appliquée, avec le lancement d’un « appel à projets » auprès des organismes scientifiques.
 
@@ -963,7 +943,6 @@ En février 2008, la ministre chargée de la santé avait annoncé une redéfini
 Le premier PNNS avait été doté d’un comité stratégique qui avait cessé d’être réuni dès 2003 ; le comité de pilotage qui lui avait succédé n’avait été officialisé et doté d’un règlement intérieur qu’en 2005. Le comité de pilotage du nouveau PNNS est réuni presque mensuellement depuis février 2007 et ses travaux sont devenus plus substantiels. Toutefois, ni la direction générale des collectivités locales ni la direction générale du travail n’y ont nommé de représentants ; il conviendrait donc que les sièges réservés à ces derniers soient pourvus ou supprimés.
 
 <!-- p. 54 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La coordination interministérielle ne s’était déroulée qu’au sein du comité de pilotage, où les représentants d’intérêts économiques du secteur privé étaient ainsi pris à témoin des divergences entre ministères ; des réunions appropriées écartent désormais ce risque. Toutefois, le « Comité interministériel de la politique nutritionnelle française » inscrit dans le second PNNS et annoncé lors de son lancement n’a pas été créé ; le conseil national de la santé publique, qui réunit non pas les ministres mais leurs administrations centrales, en tient lieu.
 
@@ -1000,7 +979,6 @@ Dans le cadre du premier PNNS, l’article L. 2133-1 du Code de la santé publiq
 Le code de la santé publique régit désormais les conventions et les liens unissant certaines professions de santé aux entreprises ; la DGS a instauré des déclarations publiques d’intérêts par les membres de diverses instances de son ressort. Il lui reste à contrôler ces déclarations pour leur conférer une utilité pratique, ce qu’elle prévoyait d’organiser fin 2008. La réglementation sur les cumuls d’activités a été rappelée à ses fonctionnaires, rappel utile à en juger par l’afflux de questions ensuite posées par eux. Le ministère a fait établir en 2007 un rapport sur « l’indépendance et la valorisation de l’expertise venant à l’appui des décisions en santé publique », accompagné de recommandations dont deux groupes de travail ont entrepris l’examen mi-2008. La publication des déclarations d’intérêts reste à généraliser.
 
 <!-- p. 56 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DE LA SANTÉ, DE LA JEUNESSE, DES SPORTS ET DE LA VIE ASSOCIATIVE
 
@@ -1047,7 +1025,6 @@ Par une étude déclenchée à l’été 2007 par l'enquête de la Cour, l’Eta
 ###### 29) Cofiroute n'en fait pas partie.
 
 <!-- p. 59 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### 1.1 – Le ministre chargé des transports avait, d’une part, annoncé sa volonté de récupérer les excès de recettes perçus lors de la hausse précédente
 
@@ -1080,7 +1057,6 @@ Au premier semestre 2008, les recettes de péage ont progressé respectivement d
 30) Source: rapports semestriels 2008 publiés sur internet. 31) Source: communiqué de presse d’août 2008. 32)  Tous véhicules confondus pour le groupe. 33) Sanef et SAPN, hors A14.
 
 <!-- p. 61 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### 1.2 - Le ministre chargé des transports avait, d’autre part, assuré qu'il serait mis fin à la pratique du "foisonnement".
 
@@ -1129,7 +1105,6 @@ La direction générale des infrastructures, des transports et de la mer (DGITM)
 Le système d’indexation n’a pas été revu. La direction générale des infrastructures, des transports et de la mer (DGITM) l’envisage d’autant moins qu’elle estime légitime que les péages augmentent avec le coût de la vie et qu’elle cautionne le taux de base, contrairement à la direction
 
 <!-- p. 63 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF), qui partage l’analyse de la Cour.
 
@@ -1164,7 +1139,6 @@ Telle est la mise au point liminaire qu'il me paraissait essentielle de vous app
 ##### ***
 
 <!-- p. 65 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 1 – Sur la remise en cause de la pratique du foisonnement et la non-compensation de la baisse des remises aux poids-lourds
 
@@ -1199,7 +1173,6 @@ Sur ce point très sensible, il convient de rappeler la position des sociétés 
 En outre, les mécanismes contractuels, et tout particulièrement les clauses tarifaires, d'une part ne prévoient pas la possibilité d'une éventuelle récupération de cet effet d'aubaine, et d'autre part laissent explicitement aux concessionnaires toute liberté dans l'application de leurs dispositifs commerciaux. Ceci contribue à expliquer d'ailleurs la difficulté du concédant, maintes fois évoquée et regrettée par la Cour, à obtenir les informations correspondantes homogènes et fiabilisées à l'échelle du secteur, qui permettraient de chiffrer précisément l'effet d'aubaine en question.
 
 <!-- p. 67 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### 1.1.C – Sur les recettes prétendument trop élevées perçues sur les années 2006 et 2007 et sur le premier semestre 2008, toutes causes confondues.
 
@@ -1244,7 +1217,6 @@ S'il est exact que le dispositif contractuel en vigueur prévoit la liberté de 
 Je rappelle à ce stade qu'un contrôle par l'administration des recettes des concessionnaires ex-post, que souhaiterait la Cour au travers de ses développements, serait précisément incompatible avec la qualification de concession, et pourrait être assimilé à une forme de régie. Il ne manquerait pas non plus de déclencher de la part des concessionnaires, des demandes de compensation de la moindre
 
 <!-- p. 69 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### décroissance du trafic, ce qui serait contraire au principe de la concession et que l’administration ne saurait accepter ;
 
@@ -1289,7 +1261,6 @@ S'agissant plus globalement de la réforme du système de fixation des péages a
 Il n'en demeure pas moins que sans attendre la finalisation de ce chantier de clarification et sur la seule base des dispositions contractuelles d'ores et déjà contenues dans les cahiers des charges de concessions, l'autorité concédante veille à ce qu'aucun prélèvement indu de péages ne soit désormais prélevé sur l'usager au titre du foisonnement.
 
 <!-- p. 71 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DE L’ÉCONOMIE, DE L’INDUSTRIE ET DE L’EMPLOI
 
@@ -1336,7 +1307,6 @@ Il est à noter d’ailleurs que, jusqu'à ce que la Cour des Comptes conteste l
 Les recettes de péages perçues sont donc parfaitement conformes aux cahiers des charges, compte tenu de l’encadrement des tarifs qui figurent dans leurs clauses tarifaires. Aucune recette n’est ainsi perçue « en excès » puisqu’il s’agit de la stricte application des contrats.
 
 <!-- p. 73 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Les Sociétés regrettent, à cet égard, que la Cour, méconnaissant le sens et la portée des concepts juridiques les plus communs, de même que la réalité des faits, fasse référence à un « enrichissement sans cause » alors que – précisément du fait des contrats de concession – les conditions juridiques et matérielles de l’enrichissement sans cause ne sont pas réunies au cas précis.
 
@@ -1383,7 +1353,6 @@ Cette modération a conduit à neutraliser l’effet dénommé « foisonnement �
 ###### Une telle neutralisation temporaire ne signifie aucunement que les Sociétés aient « renoncé au foisonnement », comme l’écrit la Cour, alors qu’il demeure tout à fait possible en droit, en application de leur cahier des charges.
 
 <!-- p. 75 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 En outre, dans le contexte économique délicat de l’été 2008, les sociétés concessionnaires ont accepté de répondre positivement aux demandes de l’Etat tendant à augmenter les rabais consentis aux transporteurs pour atténuer les effets de l’augmentation du prix du gazole. Ce geste commercial exceptionnel, ponctuel et temporaire était justifié exclusivement par la conjoncture économique et était sans rapport aucun avec la réforme de l’abonnement CAPLIS, contrairement à ce que semble inférer la Cour.
 
@@ -1430,7 +1399,6 @@ Ce principe de stabilité contractuelle était au cœur de la valorisation des s
 ###### La parfaite rationalité et même la légitimité de telles solutions n'apparaît pas dans ces conditions avec évidence.
 
 <!-- p. 77 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### ***
 
@@ -1487,7 +1455,6 @@ Ainsi, il n’est pas acceptable de faire référence à une soi-disant règle d
 ###### Il en est de même des soi-disant notions de « tarif pour un tronçon » et de « tarif kilométrique » pour un trajet. Ces notions n’ont pas de fondement contractuel et ne figurent dans aucun texte.
 
 <!-- p. 79 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Les remises accordées aux poids-lourds ne relèvent pas des règles tarifaires mais de la politique commerciale d’ESCOTA. Elles respectent strictement les limites fixées par la réglementation, et au moment de leur mise en œuvre elles n’avaient pas été compensées.
 
@@ -1562,7 +1529,6 @@ Alors que depuis l’origine, le produit des entrées et des ventes de bronzes a
 ###### La Cour notait que l’établissement avait été assujetti en 1998 à l’impôt sur les bénéfices en retenant comme assiette les seules activités commerciales – c’est-à-dire pour l’essentiel les ventes de bronzes et non pas le résultat global de l’ensemble de ses activités qui tient compte du déficit des activités non lucratives. Elle notait que cette situation paradoxale méritait d’être réexaminée.
 
 <!-- p. 83 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Le ministre du budget a reconnu le bien fondé de l’observation de la Cour et a indiqué que ses services avaient accepté de régulariser la situation au titre des exercices 2005 et 2006 à ce titre un somme de 1,9 M€ sera restituée au musée Rodin en 2009.
 
@@ -1583,7 +1549,6 @@ Le ministre du budget a précisé que la loi de finances pour 2009 prévoit l’
 Cependant, les efforts financiers de l’Etat ne dispenseront pas les responsables du musée de s’attacher à contenir les charges de l’établissement et à mieux valoriser les bâtiments et les collections, notamment en améliorant les conditions d’accueil du public et en optimisant les tarifs d’entrée, en développant le recours au mécénat et en recherchant constamment des acquéreurs potentiels de bronzes.
 
 <!-- p. 85 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DE LA CULTURE ET DE LA COMMUNICATION
 
@@ -1640,7 +1605,6 @@ L’annonce par le conseil d’administration du 28 novembre 2008 d’un allège
 Météo France a mené en 2007 et 2008 un exercice de réflexion stratégique associant largement les personnels qui a visé à dégager des orientations à dix ans (2017). Le conseil de modernisation des politiques publiques du 12 décembre 2007 a annoncé l’allégement progressif des implantations départementales de Météo France. A l’issue de la concertation, le conseil d’administration de l’établissement le 28 novembre 2008 a retenu
 
 <!-- p. 88 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ###### les orientations suivantes :
 
@@ -1679,7 +1643,6 @@ La Cour estimait essentiel que le niveau d’investissement reste élevé afin q
 Dans un contexte budgétaire contraint qui pèsera sur l’évolution de la subvention pour charges de service public, l’accroissement des redevances aéronautiques et des recettes commerciales ne permettra pas de compenser l’évolution des dépenses du fait de l’alourdissement sensible de certaines charges (cotisations au compte d’affectation spéciale « Pensions », impôt sur les sociétés et taxe professionnelle auxquels Météo France échappait auparavant). Aussi les projections financières font-elles apparaître une situation dégradée qui ne serait compensée que par un prélèvement cumulé sur le fonds de roulement d’une dizaine de millions d’euros d’ici à 2011, correspondant à la quasi-totalité des
 
 <!-- p. 90 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### réserves constituées par l’établissement au cours des dernières années, et ceci sans prendre en compte le financement des opérations d’investissement exceptionnelles.
 
@@ -1716,7 +1679,6 @@ L'autre projet est de grande envergure. Dans le cadre des orientations stratégi
 ###### * * *
 
 <!-- p. 92 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 Météo-France est un organisme essentiel à la mise en œuvre des politiques du ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire (MEEDDAT). En effet, les besoins en prévisions météorologiques, en analyse et en suivi du changement climatique ont été profondément renouvelés par les exigences renforcées de la protection de l'environnement et de  la lutte contre le changement climatique, par la nécessité de renforcer nos efforts pour maîtriser l’étalement urbain, la ville et les transports, ainsi que par la demande croissante de sécurité de nos concitoyens. L’excellence de Météo-France sur ces champs est de tout premier plan à l'échelle européenne et internationale. L'intégration européenne de l'établissement est très forte, permettant de mututaliser les travaux de recherche et des moyens techniques de haut niveau comme les satellites de météorologie de l'organisation internationale européenne EUMETSAT ou les prévisions du Centre européen de prévision météorologique de moyen terme (CEPMMT). En outre, Météo-France est impliqué dans de nombreux contrats européens dans le cadre du septième programme cadre pour la recherche et le développement.
 
@@ -1751,7 +1713,6 @@ Cette nouvelle organisation introduit la notion de territoires, composés de deu
 Cette nouvelle organisation, rendue possible par la modernisation des techniques de prévision, d’observation et de transmission de l’information, permettra de faire face aux nouveaux enjeux et aux contraintes économiques. Elle se fera sans réduction des services rendus aux collectivités locales et aux usagers, tout particulièrement en matière de sécurité des personnes et des biens. Ses conséquences sociales seront cependant importantes. Elle fait par ailleurs l’objet de nombreuses interrogations des élus dans le contexte des évolutions climatiques en cours, même si les développements techniques engagés par l’établissement permettront de renforcer les missions de service public de l’établissement.
 
 <!-- p. 94 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Elle s’inscrit dans le cadre de la décision du Comité de modernisation des politiques publiques de décembre 2007 de faire évoluer l’organisation territoriale de l’établissement « dans le sens d’un allègement progressif de ses implantations départementales compte tenu des évolutions techniques ».
 
@@ -1810,7 +1771,6 @@ Un contrôle ultérieur de l’Institut de France, achevé par la Cour en janvie
 L'adoption par le Parlement de la loi de programme du 18 avril 2006 pour la recherche a permis de mieux préciser le statut de l’Institut et des académies, définis comme des « personnes morales de droit public à statut particulier placées sous la protection du Président de la République ». Un décret du 11 mai 2007 portant règlement général souligne que l’Institut de France est « garant des intérêts communs et respectifs » des académies, ce qui va dans le
 
 <!-- p. 97 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### sens de la préconisation par la Cour d’une plus grande communauté de gestion.
 
@@ -1845,7 +1805,6 @@ Un audit effectué en 2007 par un cabinet extérieur a conduit la commission adm
 37) Par exemple, pour un immeuble situé dans le 16ème arrondissement, une décote comprise selon les appartements  entre 16 % et 27 %. 38) Au 19 février 2008, ils s’élevaient pour l’Institut et les académies à 406 M€, dont 317 M€ étaient gérés par des établissements financiers.
 
 <!-- p. 99 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Elle prévoit que les établissements financiers chargés de la gestion des portefeuilles dans le cadre de « fonds dédiés » seront remis en concurrence tous les trois ans et devront rendre compte tous les mois de leur gestion au directeur des services financiers, qui définit les objectifs à suivre, ainsi que le rendement minimum à réaliser. En outre, la charte fixe des règles particulières pour la gestion de la trésorerie : la part de chaque organisme de placement ne peut dépasser une proportion maximale, les obligations doivent être souscrites en euros et dans la limite d’un plafond, et les acquisitions d’actions sont prohibées. Conformément aux recommandations de la Cour, ces orientations visent donc à ne confier les placements qu’à des gestionnaires extérieurs pour les « fonds dédiés » et à circonscrire le placement de la trésorerie à des SICAV monétaires.
 
@@ -1878,7 +1837,6 @@ Cette décision demeurait irrégulière au regard du code du domaine de l’Etat
 L’Institut a accompli sous l’impulsion de son chancelier des progrès incontestables en matière de formalisation de ses procédures (règlement général, règlement financier, règlement budgétaire et comptable) et de suivi de ses opérations (patrimoine immobilier, placements financiers). Toutefois, le fait d’être désormais totalement placé depuis la loi de programme du 18 avril 2006 en dehors du champ des institutions publiques de contrôle - à la seule exception de la Cour des comptes -, doit l’amener à intensifier les contrôles portant sur la performance de la gestion et sur la maîtrise des risques, afin d’apporter toutes les garanties nécessaires à l’ensemble de ceux qui participent au financement de ses activités, et notamment de ses nombreux donateurs : cette orientation doit passer par la mise en place d’un dispositif de contrôle interne indépendant des services administratifs et financiers, ainsi que d’un contrôle externe élargi (performance de la gestion financière, gestion des délégations de service public, certification des comptes, etc.).
 
 <!-- p. 101 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 ###### RÉPONSE DU CHANCELIER DE L’INSTITUT DE FRANCE
 
@@ -1913,7 +1871,6 @@ Les conservations des hypothèques employaient en 2007 un total de 5 200 agents 
 ###### Le ministre a fait part de son intention de mettre fin au statut actuel.
 
 <!-- p. 103 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Le ministre a fait part aux cadres de la DGFIP de son intention de remplacer le statut actuel des conservateurs des hypothèques par un statut d’emploi clarifié et rénové au terme des opérations de fusion de la direction générale, c'est-à-dire à compter de 2012.
 
@@ -1958,7 +1915,6 @@ Les observations de la Cour sur l’organisation du réseau conservent toute leu
 La Cour mentionnait la grande densité du réseau (354 postes), qui comporte des conservations de taille très différente. Elle constatait que les écarts de flux d’activité peuvent atteindre 1 à 3 entre des conservations situées dans une même ville. La Cour notait que la direction générale n’avait pas mené d’études sur la taille optimale d’un service de conservation, non plus que sur celle d’un réseau.
 
 <!-- p. 105 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
@@ -1987,7 +1943,6 @@ La Cour recommandait qu’un schéma immobilier des juridictions parisiennes soi
 Le palais de justice de l’île de la Cité dispose aujourd’hui d’une surface de 111 00 m² dont près de 91 000 m2 sont affectés au ministère de la justice (juridictions, administration pénitentiaire, auxiliaires de justice) et 20 000 m2 environ au ministère de l’intérieur (préfecture de police). Les surfaces affectées à la justice sont regardées comme très exiguës et en mauvais état. C’est pourquoi ont été menées en 1995 des études qui ont conduit, après de multiples débats, à projeter la construction d’un nouveau tribunal de grande instance sur le site de la zone Tolbiac. Ce projet créerait une superficie nouvelle de 100 000 m² pour un coût dépassant 150 M€. Un établissement public particulier spécialement dédié à la réalisation du projet, l’établissement public du palais de justice de Paris (EPPJP), a été créé en février 2004, alors même que peu auparavant avait été constituée l’agence de maîtrise d’ouvrage des travaux du ministère de la justice (AMOTMJ) dont la mission était précisément de conduire les grands projets du ministère.
 
 <!-- p. 107 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Aujourd’hui, la construction d’un nouveau bâtiment pour le tribunal de grande instance continue de soulever de très nombreuses oppositions, tant des avocats et des riverains que de la mairie de Paris.
 
@@ -2020,7 +1975,6 @@ Sa pertinence juridique et administrative a d’ailleurs été confirmée par le
 Ce montage a très vite fait ses preuves et un choix de scénario d’implantation du nouveau TGI, issu d'un consensus entre les acteurs du monde judiciaire, a pu être approuvé par le conseil d’administration dès juillet 2004, avec d’abord une alternative - les sites hospitaliers ou la ZAC Paris-Rive-Gauche - puis, début 2005, un choix arrêté sur le site de Tolbiac. Les éléments de cadrage de la programmation du projet ont ensuite été approuvés par le conseil d’administration le 14 juin 2006.
 
 <!-- p. 109 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### 2. Des évènements intervenus tardivement ont ralenti le projet
 
@@ -2061,7 +2015,6 @@ Par ailleurs, il convient de noter que la mission de « réaménagement des loca
 La Chancellerie a donc mis au point un schéma immobilier actualisé en faveur des juridictions parisiennes. Cette mission de réaménagement, liée à la mise en œuvre du projet de nouveau palais, est d’une toute autre nature que « l'amélioration technique et fonctionnelle des juridictions implantées » sur le site de l'actuel palais, tâche confiée au service immobilier du palais de justice de Paris qui relève de l'administration centrale. La mission de réaménagement confiée à l’agence ne pourra donc être assurée qu’après le déménagement du TGI.
 
 <!-- p. 111 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ###### 5. La décision d’une éventuelle suppression de l’établissement public est liée à la décision sur la poursuite du projet et à une modification de l’organisation de la fonction immobilière du ministère.
 
@@ -2110,7 +2063,6 @@ Quelques progrès ont été enregistrés notamment en matière de choix des publ
 ###### De nombreux efforts ont été engagés sur ce plan à partir de 2007.
 
 <!-- p. 114 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### On note en particulier la mise en place de comités éditoriaux qui se réunissent tous les six mois et associent tant le siège que les délégations régionales, dont le rôle d’éditeur reste important.
 
@@ -2147,7 +2099,6 @@ En outre, le coût futur de ces prestations a été estimé en 2008 entre 1,2 et
 Dans ces conditions, une analyse préalable plus précise des besoins des usagers, ainsi qu’une réflexion approfondie sur les orientations stratégiques de l’établissement, restent toujours nécessaires avant de déployer pleinement ce dispositif.
 
 <!-- p. 116 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
@@ -2194,7 +2145,6 @@ A cet égard, l’office travaille avec une société de conseil spécialisé da
 S’il est vrai que l’outil budgétaire et comptable dont l’office est actuellement doté ne porte pas toutes les fonctionnalités dédiées à ce type contrôle, il n’en demeure pas moins que l’office s’efforce de développer et approfondir, d’ores et déjà, des outils et des pratiques vertueuses qu’il me paraît important de souligner.
 
 <!-- p. 118 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 En tout premier lieu, il importe de rappeler que le protocole de modernisation signé au mois de mars 2008 avec le Ministère de l’Économie, de l’industrie et de l’emploi constitue le cadre structurant de l’optimisation de nos procédures budgétaires et comptables (pilotage de la masse salariale, centralisation des paiements TVA, fiabilisation du patrimoine, paiement par carte bleue,..)
 
@@ -2247,7 +2197,6 @@ Ce projet répond à une évolution sociétale assez récente mais de plus en pl
 39) Les lycéens pour s’orienter lisent d’abord des brochures et des guides (52 %) ou se tournent vers la presse, les médias, ou encore internet (50 %) avant même de discuter avec les enseignants (42 %), leurs parents (41 % la mère, 26 % le père), des amis (35 %) les exposants présents dans les salons sur les études et les métiers (35 %), les conseillers d’orientation (32 %) ou enfin avec d’autre membres de leur famille (22 %). Lorsqu’ils ont ce premier recours aux médias, les lycéens utilisent surtout internet (86 %). 30 % plébiscitent tout de même la presse spécialisée et seulement 12 % la télévision, 6 % la presse locale, 4 % la presse nationale et 1 % la radio nationale (extraits de l’enquête CSA).
 
 <!-- p. 120 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 ###### des questions de plus en plus pointues. C’est aussi le constat effectué par les COP qui voient leur travail, plus difficile, valorisé de ce fait.
 
@@ -2302,7 +2251,6 @@ Seule variable, le taux des questions après consultation de la FAQ (foire aux q
 ###### 41) Idem.
 
 <!-- p. 122 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Cet impact de la Foire aux questions traduit la pertinence du modèle qui exploite les questions posées et leurs réponses pour mettre en avant les informations les plus fréquemment recherchées : à l’avenir, ces questions seront accessibles depuis l’ensemble des pages du site grâce à des liens contextuels, ce qui devrait encore réduire le taux de questions par rapport aux consultations de la FAQ, et permettre ainsi la généralisation du service à l’ensemble du territoire.
 
@@ -2351,7 +2299,6 @@ Le contrôle de la Cour sur la caisse « Les congés spectacles » a donné lieu
 ###### * * *
 
 <!-- p. 124 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 La Cour observait qu’en l’absence d’une caisse spécialisée, les intermittents du spectacle percevraient directement leurs indemnités à l’issue de chaque contrat sous la forme d’indemnités compensatrices de congé payé, comme c’est le cas pour les travailleurs intérimaires et pour bien d’autres salariés employés par des contrats à durée déterminée de courte durée.
 
@@ -2388,7 +2335,6 @@ En janvier et en juin 2008, la caisse a versé  respectivement 4,7 millions d’
 Au lieu de percevoir celles-ci à la fin de chaque contrat, comme dans le régime de droit commun des contrats de travail de courte durée, les intermittents ne les recevaient qu’après un délai moyen de sept mois lorsque le dispositif fonctionnait normalement. On constatait dans de nombreux cas des délais de paiement très excessifs, ou même la perte pure et simple des droits des bénéficiaires. Plus d’un an après la fin de chaque période annuelle se terminant le 31 mars, plus de 16 % des bases salariales déclarées par les employeurs au cours de cette période n’avaient encore donné lieu à aucun paiement d’indemnité, et près d’un tiers des intermittents rémunérés n’avaient fait parvenir aucune demande d’indemnité. Le taux définitif de non-paiement après cinq ans dépassait 8 % du total des indemnités théoriquement dues, soit seize millions d’euros par an.
 
 <!-- p. 126 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 En octobre 2007 et en février 2008, des versements complémentaires d’un montant total de 8,3 millions d’euros ont été effectués aux intermittents ayant effectué une demande de congé, pour tenir compte des droits à indemnités correspondant aux périodes d’emploi connues de la caisse mais non mentionnées sur leurs demandes. En novembre 2007, une lettre de relance a été adressée à ceux qui n’avaient pas encore envoyé leur demande. En outre, à partir de 2008, les intermittents n’ont plus à joindre à leur demande les certificats d’emploi ou les bulletins de salaire reçus de leurs employeurs. Ces mesures sont de nature à réduire les délais de paiement liés à l’interposition de la caisse et les cas de non-paiement définitif, mais non à les faire entièrement disparaître, l’objectif de la caisse étant de limiter ces non-paiements à 3 ou 4 % au mieux de la masse totale des indemnités, au lieu de 8 %.
 
@@ -2415,7 +2361,6 @@ Il m’est apparu en effet indispensable de mesurer les conséquences que ces pr
 ###### Les conclusions de cette mission sont attendues par le Gouvernement courant janvier 2009. Je ne manquerai pas de vous en tenir informé ainsi que les suites qui leur seront données.
 
 <!-- p. 128 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL D’ADMINISTRATION DE LA CAISSE DES CONGÉS SPECTACLES
 
@@ -2456,7 +2401,6 @@ LA CAISSE DES CONGÉS SPECTACLES 137
 - Le Conseil d’administration a accepté en 2007 la proposition d’Audiens de régulariser les cotisations de retraites complémentaires de certains techniciens de la production audiovisuelle de 1996 à 2001 et ce, bien que ces cotisations aient été prescrites. Les déclarations nominatives complémentaires et le versement des cotisations correspondantes, parts patronale et salariale, ont été adressés à Audiens en janvier 2008 et un complément en juin. Ils ont été validés par les experts désignés par Audiens. La Caisse n’a pas envisagé de demander aux salariés le remboursement de la part salariale qu’elle a versée en leur nom. La régularisation des points complémentaires et des retraites a été effectuée par Audiens en mai et juin 2008 auprès des salariés concernés qui ont donc été remplis de leurs droits. Le litige avec Audiens ne portait plus que sur les majorations de retard et les frais de gestion exposés par celui-ci. Audiens a fait récemment une proposition de règlement amiable acceptée par la Caisse, ce qui met fin au différend.
 
 <!-- p. 130 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ###### * Fonctionnement de la Caisse
 
@@ -2507,7 +2451,6 @@ Ce texte a ainsi précisé les catégories d’emploi (assistants de gestion, co
 Les observations de la Cour sur la non-conformité des modalités de calcul de l'indemnité de résidence et du supplément familial de traitement aux textes applicables de la fonction publique, ont également été prises en considération.
 
 <!-- p. 133 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Ces modifications réglementaires, qui interviennent dans le contexte de la création du nouvel opérateur unique de l’emploi résultant de la fusion de l’ANPE et des Assédic, devraient permettre de préparer sur des bases plus claires le futur régime indemnitaire, de ses personnels, tout en assurant une sécurité juridique indispensable aux agents qui auraient opté pour leur maintien dans le statut actuel des agents de l’ANPE.
 
@@ -2528,7 +2471,6 @@ La Cour analysait, dans ce rapport de 2007 remis au Sénat, la géographie prior
 42) Rapport d'information fait au nom de la commission des finances n° 71 (2007-2008) par M. le Sénateur Philippe DALLIER - 7 novembre 2007. 43) Découpage en zones urbaines sensibles (ZUS), zones de redynamisation urbaine (ZRU), zones franches urbaines (ZFU).
 
 <!-- p. 135 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### La Cour avait critiqué le caractère figé de la géographie prioritaire et recommandait que celle-ci soit actualisée dans une logique de concentration des moyens sur les territoires les plus en difficulté.
 
@@ -2559,7 +2501,6 @@ GESTION DES CRÉDITS DE LA POLITIQUE DE LA VILLE 145
 En dépit de ces évolutions, la Cour a constaté que les subventions aux associations restent versées tardivement, car les décisions des comités partenariaux État/collectivités territoriales concernant l’attribution de ces subventions sont prises au cours de l’exercice, défaut d’anticipation qui retarde les versements.
 
 <!-- p. 137 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DU LOGEMENT ET DE LA VILLE
 
@@ -2624,7 +2565,6 @@ DES FRANÇAIS D'OUTRE-MER 151
 ###### * * * La Cour avait suggéré que la nouvelle direction des finances publiques prenne, si nécessaire, le relais de l'agence pour la liquidation des dernières instances
 
 <!-- p. 141 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Une réduction significative des effectifs de l'ANIFOM, passés de plus de 1200 agents en 1978 à 82 fin 1997 a été constatée. L'intervention de la loi du 23 février 2005, qui prévoyait d'ultimes réparations, notamment la restitution des sommes prélevées sur les indemnisations en remboursement des prêts de réinstallation consentis aux personnes rapatriées avant 1970, a retardé l'effectivité de la mesure.
 
@@ -2659,7 +2599,6 @@ La Cour avait adressé le 8 mars 2007 au ministre chargé de l'industrie, du com
 ###### La SEMA a réalisé d’abord un recentrage complet de ses missions sur l’information et la promotion des métiers d’art au niveau national à destination des professionnels et des jeunes.
 
 <!-- p. 143 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 Elle a engagé des actions dans ce sens : création d’un annuaire officiel des métiers d’art, création de commissions sur la qualité et l’export, de concert avec les ministères concernés (artisanat, culture et emploi) et les organisations professionnelles représentatives. Elle assure désormais une mission effective de veille et d’information sur l’ensemble des métiers d’art, grâce à son centre de ressources et son site Internet entièrement remanié.
 
@@ -2700,7 +2639,6 @@ En revanche, l’affirmation de la SEMA comme tête du réseau des métiers d’
 Enfin et surtout le niveau des ressources propres de la SEMA demeure très faible. Il a certes augmenté entre 2006 et 2007, mais il ne représente que 14,2 % du montant des subventions de la DCASPL en 2007. La baisse programmée des subventions de l’Etat va contraindre, selon les recommandations de la Cour, la SEMA soit à trouver rapidement de nouvelles ressources, soit à diminuer drastiquement ses effectifs.
 
 <!-- p. 145 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ###### Deux récentes décisions du secrétaire d’Etat au commerce et à l’artisanat notifiées par la DCASPL à l’association vont avoir une influence déterminante sur le devenir de la SEMA :
 
@@ -2737,7 +2675,6 @@ Concernant les actions à venir de la SEMA, la part des financements de l’Etat
 Dans le même temps, s’appuyant sur deux audits et sur les premières observations de la Cour des Comptes, une profonde réforme de sa gestion a été entreprise par la Société d’Encouragement aux Métiers d’Art se traduisant notamment par la mise en place de la comptabilité analytique, d’un contrôle de gestion interne et de procédures organisationnelles, la
 
 <!-- p. 147 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ###### réduction de 30% de ses frais de fonctionnement et le quadruplement du montant des recettes de ses partenariats.
 
@@ -2766,7 +2703,6 @@ Dans son référé du 6 janvier 2006, la Cour a constaté que l’exercice de ce
 La quinzaine de textes réglementaires, pris entre 2006 et 2008 pour l'application de la loi du 2 août 2005 précitée, a modifié le cadre dans lequel s’exerce la tutelle sur les CCI. C'est donc dans ce contexte nouveau que la Cour a examiné en 2008 les suites données aux recommandations de son précédent contrôle.
 
 <!-- p. 149 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ###### La Cour a constaté que les réformes de la tutelle, faites entre 2005 et 2008, avaient pris en compte bon nombre des observations convergentes de la juridiction et des autres corps de contrôle mais des difficultés de diverse nature empêchent que l’exercice de la tutelle des CCI tire profit de la réforme engagée depuis 2005.
 
@@ -2793,7 +2729,6 @@ En matière financière, la Cour avait recommandé en 2006 que les textes compta
 toutes ces raisons, la tutelle ne dispose pas des moyens d'exercer pleinement sa fonction. La conciliation entre la contrainte que constitue toute tutelle sur des établissements publics et le respect du principe de spécificité des CCI, « administrées par des dirigeants d’entreprise élus », demeure difficile, comme le
 
 <!-- p. 151 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 ###### montrent les réticences du réseau à passer avec l'Etat des contrats d'objectifs.
 
@@ -2826,7 +2761,6 @@ Les règles comptables et budgétaires régissant les CCI, aujourd’hui fixées
 ###### Pour éviter d’avoir à procéder à des élections avant le renouvellement général, la date d’installation des chambres issues de ces rapprochements a été généralement fixée au moment du renouvellement général de 2009.
 
 <!-- p. 153 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Néanmoins cinq décrets de fusion (créant cinq chambres et supprimant treize chambres) ont déjà été pris et dix fusions sont programmées créant dix chambres et supprimant vingt-quatre chambres. Par ailleurs, des modifications de schémas directeurs sont en cours pour créer quatre nouvelles chambres (et en supprimer douze).
 
@@ -2865,7 +2799,6 @@ L'Institut national de l'origine et de la qualité (INAO), établissement public
 Le législateur a introduit une hiérarchisation des modes de valorisation des produits agricoles, fusionné les entités chargées de la gestion des signes de la qualité et de l’origine et adapté les structures de l’INAO à ses nouvelles missions.
 
 <!-- p. 156 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 a) Trois modes de valorisation sont désormais consacrés par la loi du 5 janvier 2006 : les « signes d’identification de la qualité et de l’origine » (SIQO), les « mentions valorisantes » et les « démarches de certification de produits ». L’intervention du législateur a, en outre, limité à cinq les signes d’identification de la qualité et de l’origine : « label rouge, « appellation d’origine  », « indication géographique protégée » (IGP) et « spécialité traditionnelle garantie » (STG), attestent la qualité liée à l’origine ou à la tradition, la mention « agriculture biologique »  attestant la qualité environnementale.
 
@@ -2904,7 +2837,6 @@ Le nouveau dispositif de gestion des signes de la qualité reposant sur les orga
 Le contrat d’objectifs pour 2008-2010 reflète les progrès qui restent à faire. Il demande à l’INAO de raccourcir les délais moyens de reconnaissance d’un produit sous signe d’identification de la qualité et de l’origine, actuellement de 7,5 années pour une appellation d’origine, de 4,5 pour une indication géographique protégée, et de 1,5 année pour un label rouge. Il fixe un objectif de respect des délais par l’INAO qui émet 1200 avis par an sur les documents d’aménagement et d’urbanisme et les autorisations d’installations classées dans sa mission de protection des aires d’appellation d’origine. Il prévoit de diffuser plus largement les informations utiles aux différents acteurs, en particulier auprès du grand public. Il demande aussi qu’une attention particulière soit apportée à la protection des signes et à la coopération internationale contre les usurpations et les détournements de notoriété.
 
 <!-- p. 158 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 Enfin, le contrat prévoit que les résultats de la politique de l’origine et de la qualité devront être évalués de manière plus précise que ce qui a pu être fait jusqu’à présent et reposer sur des bases scientifiques et techniques renforcées, ce qui répond précisément à une recommandation de la Cour.
 
@@ -2943,7 +2875,6 @@ La Cour a sur ce point obtenu partiellement gain de cause, le ministère de l’
 ###### De fait, en 2007, les prêts à l’installation ont représenté 54% des nouveaux prêts et 70% des encours. Le Crédit Agricole reste prédominant en termes de parts de marché, avec près de 83% des nouveaux prêts à l’installation.
 
 <!-- p. 161 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 La Cour relevait par ailleurs le grand nombre d’intervenants dans la gestion des prêts bonifiés, situation qui favorisait une dilution des responsabilités et une perte de maîtrise du dispositif par l’Etat.
 
@@ -2978,7 +2909,6 @@ Les nouvelles conventions Etat-établissements de crédit 2007-2013 prévoient q
 Compte tenu du retard pris dans les audits de certification en cours, les audits de certification concernant les factures des années 2004 à 2006 n’ont pas encore été lancés. Il est à craindre que les audits concernant les nouveaux prêts accordés à partir de 2007 ne démarrent eux aussi avec un certain retard.
 
 <!-- p. 163 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ###### La Cour jugeait confuse la répartition des rôles entre le CNASEA et les services de l’Etat
 
@@ -3009,7 +2939,6 @@ LES PRÊTS BONIFIÉS A L'AGRICULTURE 177
 Ces évolutions, dans un contexte budgétaire contraint, ont conduit le ministère de l’agriculture en 2007 à gérer  la « file d’attente » des demandes de prêts par des ouvertures de crédit successives jusqu’à la toute fin de l’année. Au début de l’année 2008, le ministère a par ailleurs réduit les durées de bonification, opération qui ne peut naturellement pas se répéter tous les ans.
 
 <!-- p. 165 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
@@ -3044,7 +2973,6 @@ Il me semble donc indispensable de procéder, comme le recommande la Cour, à un
 ###### 46) Données transmises par le CNASEA.
 
 <!-- p. 167 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL D’ADMINISTRATION DU CNASEA
 
@@ -3095,7 +3023,6 @@ Les recommandations de la Cour ont été suivies pour l’essentiel. Le code mon
 ###### La loi de modernisation de l’économie du 4 août 2008 crée un comité d’investissement, au sein de la commission de surveillance.
 
 <!-- p. 170 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Les règles alors en vigueur prévoyaient la soumission à un comité des engagements présidé par le directeur général, des seuls projets d’investissement d’engagement en crédits ou en fonds propres, d’un montant égal ou supérieur à 30 M€. En outre, les franchissements de seuil au capital d’une société émettrice échappaient à cet examen. Par ailleurs, ce comité n’était jamais saisi des opérations de gestion de portefeuille telles qu’achat d’actions ou d’obligations même pour des montants particulièrement élevés. Enfin aucun accord, ni même aucune consultation de la Commission de surveillance n’était  nécessaire.
 
@@ -3128,7 +3055,6 @@ La ministre de l’économie des finances et de l’emploi dans sa lettre préci
 Enfin, le directeur général de la CDC a indiqué en décembre dernier lors de l’annonce des nouvelles orientations stratégiques de la Caisse « Elan 2020 », qu’il mettrait en place, à côté de lui, un comité consultatif composé de représentants des principaux partenaires de la Caisse des dépôts et consignations, entreprises, organisations syndicales, ONG, experts, afin de porter un regard extérieur sur l’action de la CDC et de l’évaluer. Ce comité n’a pas encore été institué.
 
 <!-- p. 172 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DE LA CAISSE DES DEPÔTS ET CONSIGNATIONS
 
@@ -3151,7 +3077,6 @@ Soulignant qu'il était urgent de passer à une réforme d'ensemble, la Cour ind
 ###### 47) Les rapports du Sénat n° 27 2007-2008 : la gestion des pensions de l'État, une réforme inaboutie à relancer d'urgence ; Thierry Foucaud, Bertrand Auban, Sénateurs.
 
 <!-- p. 174 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 La Cour considérait que les données enregistrées dans les comptes individuels de retraite (CIR), créés pour assurer le droit à l'information des agents de l'État sur leur retraite et constamment tenus à jour, devaient être utilisées comme base pour le calcul des pensions des fonctionnaires, au lieu de devoir procéder à une « reconstitution de carrière » avant le départ à la retraite. Elle relevait la nécessité d’améliorer l’information.
 
@@ -3184,7 +3109,6 @@ Le service des pensions s'est engagé dans la préparation du dispositif permett
 50) qui concernait les personnes nées en 1949 et en 1956. 51) Le groupement d'intérêt public Info-retraite est l'instance chargée de piloter et de coordonner la mise en œuvre du droit à l'information individuelle des assurés du secteur privé et des agents du secteur public sur leur future retraite dans un contexte inter-régime et d'assurer la collecte des informations et l'établissement des relevés individuels et des estimations indicatives globales. 52) Le service des pensions du ministère du budget a été chargé d'orchestrer l'initialisation puis l'alimentation régulière des comptes. La saisie de l'historique des carrières des agents de la fonction publique d'État est assurée par les ministères employeurs, qui disposent des données nécessaires.
 
 <!-- p. 176 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 ###### - Le renforcement du rôle du service des pensions
 
@@ -3213,7 +3137,6 @@ Au sein même du ministère du budget, des comptes publics et de la fonction pub
 ###### 53) Note du ministre délégué au budget et à la réforme de l'État datée du 15 mars 2007.
 
 <!-- p. 178 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
@@ -3244,7 +3167,6 @@ Deux ans après, la Cour constate que les travaux de la CTC ont été largement 
 ###### * * *
 
 <!-- p. 180 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 ###### Les apports de la loi organique de 2007
 
@@ -3293,7 +3215,6 @@ La nouvelle nomenclature comptable, déclinée en programmes et missions, dans l
 Faute de bien connaître son patrimoine, la collectivité ne pratique toujours pas d’amortissements techniques. Depuis 2000, le module « patrimoine » du logiciel utilisé par le Trésor et la collectivité permet de connaître précisément les immobilisations. Le problème se pose pour les immobilisations antérieures pour
 
 <!-- p. 182 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ###### lesquelles il faudrait faire un inventaire physique des biens amortissables. Pour les terrains et constructions, il n’existe pas de liste précise et chiffrée des immobilisations.
 
@@ -3334,7 +3255,6 @@ Les moyens de l’inspection générale de l’administration (IGA) ne paraissen
 Le chantier des indicateurs de performance a été lancé en 2007. Mais la réflexion en est restée au stade de l’approche méthodologique. Le seul progrès obtenu dans ce domaine est en effet imputable à l’action de l’Etat, qui a fait intégrer au contrat de projet 2008-2013, conformément aux recommandations de la Cour sur l’évaluation, un article 10 consacré à l’évaluation. Cette mission d’évaluation est confiée au comité de pilotage qui fera appel à l’Agence française de développement (AFD) pour réaliser les études d’évaluation concernant les projets, thèmes prioritaires ou volets du contrat de projet.
 
 <!-- p. 184 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ###### RÉPONSE DU MINISTRE DU BUDGET, DES COMPTES PUBLICS ET DE LA FONCTION PUBLIQUE
 
@@ -3369,7 +3289,6 @@ Ainsi, la loi organique du 27 février 2004 a-t-elle été modifiée pour mieux 
 La loi statutaire a également été modifiée afin de mieux soumettre la compétence de la Polynésie française en matière de réglementation de la commande publique au respect des principes de transparence, d’égalité des candidats, de libre accès à la commande publique, d’efficacité et de bon emploi des deniers publics.
 
 <!-- p. 186 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 Pour améliorer la transparence de la vie politique, les conditions et délais dans lesquels s’exerce le choix entre un mandat électif et une fonction publique ont été revues et, plus largement, le régime des incompatibilités et des inéligibilités, afin d’éviter que ne se renouvellent les difficultés du passé.
 
@@ -3448,7 +3367,6 @@ La Cour constatait que le « compte d’emploi annuel » produit par l’ONBF n�
 La Cour prend acte de l’engagement pris par l’ONAC d’établir à compter de 2007 (avec une amélioration prévue en 2008) un compte d’emploi annuel des ressources détaillant les différentes ressources collectées et identifiant les frais de collecte, compte d’emploi qui serait certifié par l’agent comptable principal de l’ONAC.
 
 <!-- p. 191 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ###### La Cour constatait que les ressources du « compte d’emploi annuel » ne comptabilisaient pas le montant total collecté lors des quêtes sur la voie publique du 8 mai et du 11 novembre, mais simplement les recettes nettes conservées par l’ONBF après prélèvements des associations collectrices.
 
@@ -3507,7 +3425,6 @@ Il est indéniable que la préparation des élections locales de mars 2008 a con
 54) Alsace, Aquitaine, Auvergne, Bourgogne, Basse Normandie, Centre, Champagne-Ardenne, Corse, Franche Comté, Haute Normandie, Ile-de-France, Languedoc-Roussillon, La Réunion, Lorraine, Nord-Pas-de-Calais, Pays de la Loire, Poitou Charente, Provence-Alpes-Côte d’Azur.
 
 <!-- p. 195 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 ###### mal définies ou peu exercées, tandis que leur financement s’alourdit et se fragilise.
 
@@ -3554,7 +3471,6 @@ La Cour recommandait la mise en œuvre d’actions volontaristes et convergentes
 Enfin la Cour posait la question de la gouvernance territoriale et des modalités d’organisation du contrôle démocratique de l’action de ces structures. Le développement de l’intercommunalité induit des changements qui renforcent en effet la nécessité de rendre compte de manière complète et transparente à tous les citoyens. Les mécanismes mêmes de la démocratie locale devraient évoluer pour tirer toutes les conséquences d’une réforme devant s’inscrire dans les objectifs d’économie et d’efficience dans l’emploi des fonds publics qui y sont consacrés.
 
 <!-- p. 197 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 ### I - La carte de l’intercommunalité et la pertinence des périmètres
 
@@ -3598,7 +3514,6 @@ En 2005, la Cour avait estimé qu’une action résolue devait être engagée pa
 L’utilisation des dispositions de la loi du 13 août 2004 en ce qui concernait les fusions d’EPCI et l’élargissement des périmètres devait faciliter les évolutions souhaitables, à condition que l’Etat fît preuve d’un plus grand volontarisme. Il était, entre autres, suggéré d’utiliser le levier des financements contractuels : par exemple, l’octroi de financements dans le cadre de contrats d’agglomération pourrait être subordonné à l’existence d’un territoire cohérent. Enfin, la Cour recommandait que des directives claires fussent données aux préfets pour relancer le processus
 
 <!-- p. 199 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ###### de rationalisation et de simplification de la carte de la coopération intercommunale en s’appuyant sur la commission départementale de coopération intercommunale.
 
@@ -3631,7 +3546,6 @@ Tout en saluant les fusions intervenues, on ne peut que regretter que le mouveme
 ###### 55) La communauté urbaine de Nice a été créée le 16 septembre 2008, celle de Toulouse le 24 décembre 2008.
 
 <!-- p. 201 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 ###### Le cas particulier de l’Île-de-France
 
@@ -3672,7 +3586,6 @@ Cependant, les contrôles des chambres régionales des comptes font état, en é
 Si, d’une manière générale, le nombre de syndicats subsistants demeure corrélé avec le nombre des communes sur un territoire, voire avec les contraintes de gestion des services collectifs, il apparaît que la force des situations acquises rend délicate l’action volontariste, dont le ministère de l’intérieur avait pris l’initiative en 2006. Les préfets ont souvent renvoyé au-delà de 2008 la dissolution de syndicats obsolètes, pour la plupart à vocation unique et au budget modeste.
 
 <!-- p. 203 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 La Cour relève que le poids financier des syndicats intercommunaux est considérable, avec près de 21 Md€ de produits de fonctionnement et de ressources d’investissement en 2006, équivalent à celui des régions.
 
@@ -3703,7 +3616,6 @@ La Cour avait souligné en 2005 que le pouvoir fiscal étendu et les dotations i
 Le rapport rappelait aussi que les principes de spécialité et d’exclusivité, inhérents à la qualité d’établissement public des communautés, induisaient que celles-ci ne pouvaient exercer que les activités qui leur étaient dévolues mais qu’a contrario, les communes ne devaient plus intervenir dans les domaines qu’elles avaient transférés. La Cour insistait sur le transfert des moyens comme élément de l’effectivité de l’exercice des compétences et sur le renforcement de la mutualisation des services, garant de la maîtrise des dépenses, notamment de personnel. Parmi ses recommandations, la juridiction mettait en avant la responsabilité de l’Etat, notamment dans le cadre du contrôle de légalité,
 
 <!-- p. 205 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ###### pour faire respecter les principes de spécialité et d’exclusivité, tout en rappelant que l’attribution de la DGF bonifiée n’était justifiée qu’en cas d’exercice effectif des compétences.
 
@@ -3740,7 +3652,6 @@ Les modalités de cette définition ont été très variables : si certaines com
 ###### Le champ d’action communautaire est encore parfois défini de manière très restrictive, avec pour conséquence des actions ponctuelles, faute de véritable projet de développement commun.
 
 <!-- p. 207 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Ainsi, fréquemment, le périmètre des compétences est réduit à cause des compromis nécessaires pour obtenir l’assentiment de certaines communes à la constitution de l’EPCI. Le transfert d’une compétence sur la voirie, limitée à celle des zones d’activité économique, est sans objet ni effet puisque le développement économique fait déjà partie des compétences obligatoirement transférées.
 
@@ -3773,7 +3684,6 @@ Les transferts de compétences doivent s’accompagner du transfert des moyens n
 ###### Les juridictions financières avaient préconisé en novembre 2005 d’accélérer les opérations de mise à disposition des biens. Elles ont relevé de fréquentes difficultés, notamment le retard, voire l’absence, des
 
 <!-- p. 209 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 transferts juridiques des biens nécessaires à l’exercice des compétences. Dans ces cas, les procédures précises prévues par les articles L. 1321-1 et L. 1321-2 du CGCT ont, le plus souvent, été perdues de vue, même s’il peut arriver que ces difficultés trouvent leur origine dans des divergences entre la commune propriétaire et l’établissement public.
 
@@ -3800,7 +3710,6 @@ Les statistiques sur les comptes sont publiées par le ministère chargé du bud
 L’évolution globale des finances des EPCI à fiscalité propre depuis 2003 est retracée à partir des données agrégées des comptes principaux et annexes de ces organismes57, tels que la DGFIP les a transmis à la Cour, à sa demande. 56) Les montants qui suivent sont exprimés « en valeur », c’est-à-dire en euros courants. En revanche les taux d’évolution sont donnés « en volume », après division des taux d’évolution en valeur par celui de l’indice général des prix à la consommation. 57) Elle n’apparaît pas dans toute son ampleur en raison de la réforme de l’instruction budgétaire et comptable M14 faite en 2006, qui a, notamment, modifié l’imputation des subventions d’équipement versées et « débudgétisé » diverses opérations de nature patrimoniale.
 
 <!-- p. 211 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 #### B - Le poids financier croissant de l’intercommunalité à fiscalité propre
 
@@ -3842,7 +3751,6 @@ Les recettes d’investissement des EPCI à fiscalité propre ont augmenté de 2
 ###### 61) Groupements à fiscalité propre et syndicats.
 
 <!-- p. 213 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 #### C - Le financement des EPCI à fiscalité propre nécessite un recours croissant à l’emprunt
 
@@ -3893,7 +3801,6 @@ Au sein des dépenses de fonctionnement, les charges de personnel n’ont, à au
 ###### 63) Les données de 2001 ne sont pas disponibles.
 
 <!-- p. 215 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 ###### Les dépenses d’équipement ont augmenté de manière continue.
 
@@ -3927,7 +3834,6 @@ La croissance du produit des impôts locaux prélevés par les communes et les E
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 Il s’agit là d’un effet partiellement imputable au passage à la taxe professionnelle unique (TPU). Des communes n’ont accepté de devenir membres de communautés d’agglomération, organismes dans lesquels le régime de TPU est obligatoire, ou de faire accepter ce régime par les structures intercommunales dont elles étaient membres qu’à la condition de ne pas perdre le bénéfice de la croissance du produit de cet impôt.
 
@@ -3952,7 +3858,6 @@ Par une circulaire du 16 décembre 2005, a été créé un dispositif propre aux
 ###### La Cour a demandé au ministère de l’intérieur des informations sur le fonctionnement et les résultats de ce réseau en 2007 et 2008. Elle ne les avait pas obtenues à la fin de novembre dernier.
 
 <!-- p. 219 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION _____________________
 
@@ -3981,7 +3886,6 @@ Une très large majorité de la population française vit désormais dans des co
 C’est pourquoi, la Cour émet le souhait qu’à l’occasion des réflexions ouvertes par le Gouvernement sur les collectivités territoriales, en général, et sur l’intercommunalité, en particulier, la question de leur gouvernance soit abordée dans l’esprit de l’article 14 de la déclaration des droits de l’homme et du citoyen qui affirme que « tous les citoyens ont le droit de constater, par eux-mêmes ou leurs représentants, la nécessité de la contribution publique, de la consentir librement, d’en suivre l’emploi, et d’en déterminer la quotité, l’assiette, le recouvrement et la durée ».
 
 <!-- p. 221 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ###### __________________ RECOMMANDATIONS _________________ 1. Parfaire la carte de l’intercommunalité, en :
 
@@ -4106,7 +4010,6 @@ BILAN D'ÉTAPE DE L'INTERCOMMUNALITÉ EN FRANCE 241
 ###### Source : DGCL/DESL
 
 <!-- p. 225 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 <!-- tableau id=p225-t214 pages=225 -->
 - **Titre** : Tableau 3 – Evolution du nombre de syndicats de communes
@@ -4241,7 +4144,6 @@ Concernant les effectifs d’agents employés dans les structures intercommunale
 ###### 66) Emplois occupés par des agents ayant un autre emploi principal dans le reste de l’économie. Les emplois principaux sont ceux pour lesquels les agents consacrent la plus grande fraction de leurs temps de travail.
 
 <!-- p. 229 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 Sur le fond, je souhaite souligner qu’une analyse restreinte aux seuls emplois principaux hors emplois aidés, qui traduit le cœur d’activité des intercommunalités, fait apparaître une progression encore plus notable des effectifs intercommunaux que l’évolution d’ensemble des effectifs (+ 50 %) relevée par la Cour : + 96 % entre 2000 et 2006 (de 100 766 à 197 38867). En parallèle, les effectifs des communes ont augmenté de 99 755 agents, passant de 905 978 à 1 005 733. Il me semble important d’ajouter, en complément des éléments avancés par la Cour, que cette hausse des effectifs est vraisemblablement également en partie la conséquence d’un insuffisant transfert des personnels communaux vers les structures intercommunales en accompagnement des compétences transférées ainsi que d’une insuffisante mise en commun des moyens entre communes et structures intercommunales.
 
@@ -4278,7 +4180,6 @@ Ces thématiques spécifiques au volet territorial, issues notamment de la strat
 ###### Ma deuxième remarque porte sur l’effort financier consacré aux politiques territoriales contractualisées.
 
 <!-- p. 231 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 L’actuelle génération de contrats de projets 2007-2013, bien qu’ayant réduit son budget global à 30 milliards € contre 35 milliards en 2000-2006, n’a pas réduit son appui aux territoires de projets, puisqu’elle consacre une part équivalente aux volets territoriaux, soit 10 % du montant total des CPER, pour un montant de 2,4 Mds €.
 
@@ -4327,7 +4228,6 @@ Pour ce faire, la Cour a conduit en 2007 et 2008, avec sept chambres régionales
 ###### 69) Chambres régionales des comptes de Basse Normandie, du Centre, de Franche Comté, d’Ile de France, de Languedoc Roussillon, de Midi-Pyrénées et de Rhône Alpes.
 
 <!-- p. 234 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ayant abordé la thématique de la prise en charge des personnes âgées70. Le travail des juridictions financières a porté sur une sélection de recommandations choisies en fonction de leur importance et de la rapidité des mises en œuvre qu’on pouvait légitimement attendre des pouvoirs publics.
 
@@ -4366,7 +4266,6 @@ Fin 2008 et dans l’attente de la réforme, le problème du reste à charge pou
 71) Dont les conditions d’organisation sont fixées dans le décret du 25 juin 2004. 72) Une personne en GIR 1 par exemple recevait en moyenne mensuelle 770 euros d’APA, ce qui lui permettait de financer 48 heures d’aide à domicile soit 46 % du temps d’aide nécessaire tel que défini par la grille AGGIR (la grille AGGIR est l’outil permettant d’évaluer l’état de dépendance). 73) Plusieurs propositions ont été avancées : déplafonnement de l’allocation pour les personnes ayant le plus besoin d’aide,  prise en compte du patrimoine dans la fixation du montant de l’aide, dégressivité de l’APA versée en établissement en fonction du revenu.
 
 <!-- p. 236 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ###### Le contrôle des juridictions financières a aussi mis en évidence un reste à charge particulièrement élevé pour les personnes ayant recours à des solutions d’hébergement temporaire.
 
@@ -4411,7 +4310,6 @@ Enfin, il convient de souligner que l’article 125 de la loi de financement de 
 75) Décret n° 2007-661 du 30 avril 2007 76) Décret n° 2007-827 du 11 mai 2007 77) Voir aussi le décret n°2007-573 du 18 avril 2007 78) Art. L 225-20 et s. du code du travail.
 
 <!-- p. 238 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 ###### 4 - Une régulation toujours lacunaire du secteur
 
@@ -4444,7 +4342,6 @@ Les données communiquées par la DREES au 31 décembre 200782 font ressortir un
 82) La DREES a communiqué à la Cour des données sur les capacités installées et les taux d’équipement à partir du fichier national des établissements sanitaires et sociaux (FINESS). Ces données sont provisoires dans l’attente des résultats de l’enquête 2007 sur les établissements (enquête EHPA).
 
 <!-- p. 240 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 <!-- tableau id=p240-t209 pages=240 -->
 - **Titre** : Tableau 1 Evolution des capacités installées d’après les données du Fichier national des établissements sanitaires et Sociaux (FINESS)
@@ -4493,7 +4390,6 @@ Il est aussi à relever que la direction générale de la concurrence, de la con
 83) Cette nécessité de suivi des prix a été fortement mise en exergue par d’autres travaux intervenus depuis lors et, en particulier, un rapport de la mission d’évaluation et de contrôle des lois de financement de la sécurité sociale (MECSS) de l’Assemblée nationale. La Cour avait mis en exergue, dans l’échantillon d’établissements contrôlés, un prix moyen de journée allant de 1050 à 1400 euros par mois  pour des retraites moyennes de 900 à 1000 euros.
 
 <!-- p. 242 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 ###### d’un dispositif public d’information sur les prix en établissements pour personnes âgées devrait être mise à l’étude sans plus tarder.
 
@@ -4524,7 +4420,6 @@ Une nouvelle modification du régime applicable est intervenue depuis lors avec 
 87) Forfait partiel et remboursement hors forfait des médicaments et des produits et prestations remboursables, clapet anti-retour (pour maintenir l’avantage d’une dotation antérieure plus favorable de l’assurance maladie). 88) Le forfait global permet d’éviter les risques de double facturation d’une même prestation à l’assurance maladie (risque qui existe avec le système de forfait partiel, une même prestation pouvant être financée sur la dotation de soins (ONDAM médico social) et sur l’ONDAM soins de ville. 89) Il s’agit d’une nouvelle grille d’analyse des besoins en soins et de calcul des dotations de l’assurance maladie versées aux établissements.
 
 <!-- p. 244 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 alourdir la charge incombant à l’assurance maladie. Au niveau national, la CNSA estime à plus d’un milliard d’euros la charge supplémentaire, répartie entre 2008 et 2012, consécutive au passage à ce nouveau régime de tarification.
 
@@ -4557,7 +4452,6 @@ La Cour a également constaté la multiplication, sur la période récente, de f
 91) Ouverture du levier des prêts locatifs sociaux aux opérations de rénovation d’EHPAD ; institution d’un dispositif de soutien à l’investissement immobilier en EHPAD par l’article 86 alinéa 1er de la loi de financement de la Sécurité sociale pour 2007 sous la forme d’une prise en charge partielle par l’assurance-maladie des intérêts des emprunts contractés pour la réalisation de ces investissements ; ouverture de l’avantage de TVA à taux réduit par l’article 45 de la loi n° 2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale.
 
 <!-- p. 246 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 ###### 2 - La qualité de la prise en charge à domicile : des contrôles insuffisants
 
@@ -4588,7 +4482,6 @@ Pour autant, il est encore trop tôt pour porter une appréciation sur l’effic
 Les dispositifs d’écoute peuvent s’avérer défaillants ; la maltraitance à domicile n’est que très difficilement appréhendée ; la coordination entre Département et services de l’Etat dans le traitement des plaintes devrait être renforcée. Même si des initiatives intéressantes ont été prises. Dans la Drôme, le conseil général et la DDASS travaillent conjointement à la formalisation de procédures communes d’inspection des établissements et de traitement des signalements de maltraitance à domicile. Dans le département de l’Essonne, un dispositif de surveillance et de contrôle des établissements pour personnes âgées (DISCEPA) a été institué en 2005 et permet un traitement commun des plaintes.
 
 <!-- p. 248 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 Les contrôles locaux menés par la Cour et les chambres régionales des comptes ont également fait apparaître des difficultés spécifiques, comme l’existence d’établissements clandestins (cas en Haute Garonne). La maltraitance peut aussi revêtir différentes formes. Une expérimentation menée dans l’Aude sur 14 EHPAD fait apparaître que moins de 40 % des résidents sont dans un état nutritionnel satisfaisant ; près de la moitié sont confrontés à un risque de dénutrition et 15 % sont en état de dénutrition.
 
@@ -4619,7 +4512,6 @@ Pourtant, si cet outil constitue un progrès potentiel, il ne pourra être vraim
 ###### 93) Les PRIAC sont arrêtés par les préfets de région pour 5 ans et actualisés tous les ans.
 
 <!-- p. 250 -->
-<!-- entete-page: 272 COUR DES COMPTES -->
 
 ###### 2 - …ainsi qu’entre le volet médicosocial et le volet sanitaire
 
@@ -4652,7 +4544,6 @@ Au 31 décembre 2007, 1 078 000 personnes bénéficiaient de l’allocation pers
 94) Trois niveaux de labellisation ont été retenus, en fonction de l’étendue des missions et des services offerts, l’objectif étant qu’à terme tous les CLIC soient de niveau 3. A ce niveau de labellisation le plus élevé, le CLIC doit aider à la constitution des dossiers de prise en charge et permet d’actionner les différents services d’aide. 95) Source : DREES, « L’allocation personnalisée d’autonomie et la prestation de compensation du handicap au 31 décembre 2007 », Etudes et résultats, n° 637, mai 2008.
 
 <!-- p. 252 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ###### - Des perspectives financières incertaines :
 
@@ -4693,7 +4584,6 @@ des plans d’aide : ce contrôle est plus ou moins développé selon les dépar
 ###### 97) Cette opération de « regirage » des GIR 4, menée en 2005, a permis de sortir 251 dossiers du dispositif APA soit un taux de 25,3 % des GIR 4 ; 621 personnes âgées sont restées en GIR 4, 101 ont été reclassées en GIR 3 et 19 en GIR 2.
 
 <!-- p. 254 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 Ces disparités de traitement se traduisent financièrement : l’échantillon étudié dans le cadre de l’enquête de suivi montre que le montant mensuel moyen des plans d’aide (tous GIR confondus), attribués pour les bénéficiaires résidant à domicile, varie, par exemple, de 432 € dans le département de la Drôme à 533 € dans le territoire de Belfort en 2006, pour une moyenne nationale de 490 € par mois. L’écart est plus sensible encore en ce qui concerne la participation des bénéficiaires, en particulier pour les dépendances les plus élevées. Autre exemple, la part restant à la charge des bénéficiaires en GIR 1 dans le Territoire de Belfort est de 88 € par mois, de 149 € dans le Calvados et de 156 € en moyenne au niveau national.
 
@@ -4730,7 +4620,6 @@ Comme le suggérait la Cour, une réflexion sur le financement de la dépendance
 98) Ces circuits ont été examinés par la Cour dans son rapport sur la sécurité sociale (pages 73 à 78) en septembre 2008 et dans le cadre de son rapport sur la certification des comptes du régime général (page 72). Elle souligne le caractère « complexe et artificiel » du schéma de comptabilisation retenu.
 
 <!-- p. 256 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 ###### avec les travaux sur le cinquième risque et sur la place de l’assurance dépendance privée.
 
@@ -4765,7 +4654,6 @@ LA PRISE EN CHARGE DES PERSONNES AGÉES DÉPENDANTES 279
 99) Ne sont pas comptabilisés ici les coûts pesant sur l’hôpital, estimés en 2006 lors de la présentation du plan à 400 M€. 100) A coût constant : n’intègre pas les mesures salariales, l’effet prix, ni certaines extensions en année pleine liées à la médicalisation. 101) L’article R 314-170 du CASF prévoit une révision annuelle systématique du GIR Moyen pondéré (GMP) (évaluation de la dépendance moyenne des résidents accueillis) des établissements et l’augmentation des dotations soins chaque fois que la variation du GMP atteint 20 points. 102) GMP > 800 103) Compensation par l’assurance maladie d’une partie des frais financiers des emprunts contractés par les établissements pour moderniser le bâti.
 
 <!-- p. 258 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 ###### Enfin, la place que devra tenir l’assurance dépendance privée reste à définir.
 
@@ -4804,7 +4692,6 @@ Néanmoins, cette évaluation fournit un ensemble d’observations fort utiles, 
 La Cour constate à juste titre les difficultés de coordination des multiples intervenants autour des personnes âgées. Des dispositions ont bien été prises pour faciliter cette coordination. Ainsi, le développement des Groupements de coopération sociale et médico-sociale (GCSMS) a été accéléré par une circulaire DGAS/5D/2007/309 du 3 août 2007. De même, le plan Alzheimer 2008-2012 prévoit la mise en place sur tout le territoire de « maisons pour l’autonomie et l’intégration des malades d’Alzheimer (MAIA) », guichets uniques, lieux d’accueil, d’information et d’orientation de la prise en charge pour les patients et leurs familles. Une expérimentation est prévue en 2009/2010 sur seize sites ; elle prend en compte la diversité des statuts des porteurs de projets (Centre Local d’Information et de Coordination (CLIC), département, groupements de coopération sociale ou médico-social (GCSMS), Maison départementale des personnes handicapées (MDPH), réseaux de santé, associations…) et évaluera les modalités de généralisation de ces MAIA. Au sein de cette structure, un professionnel formé assurera les fonctions de « coordonnateur, gestionnaire de cas », responsable de la prise en charge globale, et sera l’interlocuteur unique de la personne, de son aidant principal et du médecin traitant. Enfin, dans le cadre du cinquième risque, est prévue à terme une généralisation de ce dispositif pour l’ensemble des personnes âgées dépendantes sous forme de maisons départementales de l’autonomie.
 
 <!-- p. 260 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 ###### La diminution du reste à charge
 
@@ -4845,7 +4732,6 @@ Ainsi, il parait important, sans remettre en cause la liberté d’installation 
 L’amélioration de la gouvernance du secteur de l’aide à domicile, caractérisée par un partage de responsabilités insuffisamment lisible sur le champ de l'offre de services entre les départements, compétents pour l'autorisation et la tarification, et les préfets / Direction Régionale du Travail, de l’Emploi et de la Formation Professionnelle (DDTEFP), compétents pour l'agrément y compris l'agrément qualité, dans le cadre du droit d'option ouvert aux services entre les deux régimes juridiques, constitue
 
 <!-- p. 262 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 ###### un enjeu important pour assurer un développement, une qualité de l’offre de services et un maillage du territoire répondant aux besoins des publics en perte d’autonomie.
 
@@ -4886,7 +4772,6 @@ Du fait de ces dispositions, le conventionnement initial touche à sa fin en 200
 Dans cette dernière ligne droite, l’effort de conventionnement a été particulièrement important en ce qui concerne les établissements en budget annexe hospitalier et les unités de soins de longue durée. Toutefois, ces deux strates continuent de présenter un retard par rapport aux autres strates d’établissements, leur taux de conventionnement étant respectivement de 87 % et 76 %. Pour ces deux catégories d’établissements, le retard peut s’expliquer par les difficultés techniques rencontrées s’agissant de l’opération sincérité des comptes (impact à la hausse sur le tarif hébergement) et, plus particulièrement pour les USLD, par la difficulté de lier le calendrier de partition des USLD à celui du conventionnement.
 
 <!-- p. 264 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 Dans les faits, une première page de la réforme de la tarification est tournée avec l’achèvement de la première vague de conventions tripartites : désormais, tous les établissements hébergeant des personnes âgées dépendantes ont internalisé une organisation des soins assortie d’engagements qualitatifs de prise en charge et d’un renfort en personnels soignants.
 
@@ -4927,7 +4812,6 @@ La mise en œuvre des conventions dites de première génération a été orient
 La méthodologie retenue comportait notamment une étude du Centre de recherche pour l'étude et l'observation des conditions de vie (CREDOC) sur la base de laquelle a été élaborée une grille d’aide au conventionnement comportant quatre axes principaux recoupant les secteurs clés de la qualité de la prise en charge en établissement (droit à une prise en charge personnalisée des résidents, garantie de la continuité et de la coordination des soins, développement de l’effort de formation des personnels et lutte contre la maltraitance et promotion des droits des usagers), soit un « socle » d’une quinzaine d’objectifs prioritaires à assigner aux conventions de 2ème
 
 <!-- p. 266 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 ###### génération assortis d’une batterie d’indicateurs que l’Agence nationale de l’évaluation et de la qualité des établissements et services sociaux et médico-sociaux (ANESM) a contribué à étoffer et à rendre plus concrets.
 
@@ -4972,7 +4856,6 @@ La création des ARS répond pleinement aux observations de la Cour. En effet, e
 Comme l’observe justement la Cour, les CLIC, désormais de la compétence des départements, sont inégalement développés. Ils ont cependant vocation à s’intégrer à terme dans des maisons départementales de l’autonomie évoquées ci-dessus, qui assureront l’orientation et la prise en
 
 <!-- p. 268 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 ###### charges de personnes âgées dépendantes de manière homogène sur l’ensemble du territoire.
 
@@ -5009,7 +4892,6 @@ Par ailleurs, les informations présentées dans le programme de qualité et d�
 En ce qui concerne la progression future des dépenses dédiées à la prise en charge des personnes âgées dépendantes, il importe qu’elle permette de répondre à l’évolution des besoins dans le contexte de l’augmentation continue de la durée de la vie humaine, tout en restant compatible avec l’exigence du retour à l’équilibre de l’assurance maladie et des finances sociales dans leur ensemble. Le projet de loi de financement de la sécurité sociale pour 2009 prévoit d’ores et déjà de fait des arbitrages très importants en faveur du secteur médico-social, puisque que la prévision d’évolution des dépenses médico-sociales s’établit à +8,3%, tandis que l’objectif de progression des dépenses ambulatoires et hospitalières est limité à 3,1%. La poursuite de ces redéploiements d’ici à la fin de la présente législature devrait permettre d’atteindre l’essentiel des objectifs du plan « Solidarité – grand âge » en matière de nombre de places d’accueil en établissements et services pour personnes âgées et de qualité de l’encadrement médicalisé dans ces établissements et services. Par ailleurs, il faut noter que les exercices 2006 et 2007 ont vu une consommation incomplète des ressources dévolues au secteur médico-social ne sont pour le moment pas consommées, le reliquat restant néanmoins inscrit dans les comptes de la CNSA.
 
 <!-- p. 270 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 En matière de financement de l’allocation personnalisée d’autonomie, la CNSA contribue aujourd’hui à hauteur d’un tiers à ce financement. Cela signifie que les fonds publics nationaux et locaux ont partagé à parts égales l’effort financier supplémentaire réalisé depuis 2002 en faveur de la compensation de la perte d’autonomie des personnes âgées. Toutefois, la Cour souligne avec raison que la gouvernance financière de la prise en charge de la dépendance doit être améliorée, afin en particulier de préciser la responsabilité des différents contributeurs dans la recherche de l’équilibre futur de cette prise en charge. Cet enjeu essentiel sera naturellement pris en compte dans les décisions que le Gouvernement sera amené à prendre dans les prochains mois. Il convient cependant de reconnaître que la complexité des circuits de financement de la prise en charge de la dépendance est la conséquence d’une part de la nature tout autant sanitaire que sociale de ces dépenses, impliquant par conséquent les concours simultanés de l’assurance maladie et des organismes en charge des politiques sociales en faveur des personnes âgées, et d’autre part du choix confirmé d’organiser ces politiques de façon décentralisée, ce qui requiert la mise en commun de ressources des autorités nationales et départementales.
 
@@ -5036,7 +4918,6 @@ Sur la question du reste à charge financier, vous réitérez votre recommandati
 ###### 2 – Sur la question des modalités de prise en charge des personnes âgées en institution d’hébergement (point I-B), je vous rejoins sur les limites
 
 <!-- p. 272 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 de l’analyse des « taux d’équipement » qui ne saurait être effectuée isolément. Outre l’effort conséquent de création et de « médicalisation » de places engagé avec le plan vieillissement et solidarité, poursuivi et amplifié avec le plan de solidarité grand-âge (7.500 créations de places d’Etablissements d’hébergement pour personnes âgées dépendantes – EHPAD- en 2009), la notion de « taux d’équipement » doit impérativement être appréciée au regard de l’effort global apporté en faveur de l’autonomie (maintien à domicile grâce à l’allocation personnalisée d’autonomie, accueil de jour et hébergement temporaire, service de soins infirmiers à domicile …).
 
@@ -5079,7 +4960,6 @@ Par ailleurs, dans le recensement des dépenses fiscales et des exonérations de
 - En terme de lisibilité des schémas comptables, à la suite d’une concertation approfondie avec les magistrats de la Cour des comptes, le Haut conseil de la comptabilité des organismes de sécurité sociale vient de proposer une simplification du traitement comptable des relations financières entre la CNSA et les régimes d’assurance maladie ; ce nouveau schéma, mis en œuvre dès l’arrêté des comptes de l’exercice 2008, se traduit par l’abandon de l’utilisation des comptes de transfert, à l’origine d’une double comptabilisation des charges et des produits dans les comptes des organismes. L'équilibre global des opérations ne sera pas affecté.
 
 <!-- p. 274 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 4-2. En ce qui concerne la progression future des dépenses dédiées à la prise en charge des personnes âgées dépendantes, il importe qu’elle permette de répondre à l’évolution des besoins tout en restant compatible avec l’exigence du retour à l’équilibre de l’assurance maladie et des finances sociales dans leur ensemble. Le projet de loi de financement de la sécurité sociale pour 2009 prévoit une évolution des dépenses médico-sociales à 8,3%, tandis que l’objectif de progression des dépenses ambulatoires et hospitalières est limité à 3,1%. La poursuite de ces redéploiements d’ici à la fin de la présente législature devrait permettre d’atteindre l’essentiel des objectifs du plan « Solidarité – grand âge » en matière de nombre de places d’accueil en établissements et services pour personnes âgées et de qualité de l’encadrement médicalisé dans ces établissements et services. Par ailleurs, il faut noter que les exercices 2006 et 2007 ont vu une consommation incomplète des ressources dévolues au secteur médico-social ; les réserves ainsi constituées devront permettre de financer les dépenses futures et ainsi de limiter la progression de l’ONDAM médico-social.
 
@@ -5114,7 +4994,6 @@ Dans son Schéma Départemental des Établissements et Services en direction des
 ###### Il est indispensable que les financements de la CNSA permettent de concrétiser rapidement cette programmation, qui répond aux besoins des personnes âgées dépendantes audoises.
 
 <!-- p. 276 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 ###### 3..-..Le renforcement de la politique de prévention, de signalement et de traitement de la maltraitance
 
@@ -5161,7 +5040,6 @@ Je tiens tout d’abord à souligner la pertinence des points mis en exergue par
 En ce qui concerne la qualité des prises en charge à domicile, nous reconnaissons également la nécessité de contrôler avec diligence la qualité des prestations des établissements relevant de la loi du 02/02/2002. Cependant, le fait que le Département ne puisse donner qu’un avis pour l’agrément des prestataires loi Borloo rend, en pratique, plus difficile le contrôle des prestations.
 
 <!-- p. 278 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Certains départements, comme la Drôme, ont privilégié le recours à des prestataires. Néanmoins pour le gré à gré, nous travaillons étroitement avec la FEPEM qui assure des formations de qualité auprès des intervenants directs.
 
@@ -5206,7 +5084,6 @@ LA PRISE EN CHARGE DES PERSONNES AGÉES DÉPENDANTES 301
 ###### Seul l’Etat peut assurer sur le territoire la répartition harmonieuse de moyens suffisants.
 
 <!-- p. 280 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 ###### RÉPONSE DU PRÉSIDENT DU CONSEIL GÉNÉRAL DU TERRITOIRE DE BELFORT
 
@@ -5263,7 +5140,6 @@ Dans le contexte des réformes annoncées et de la dégradation de la situation 
 104) RALFSS 2007, p. 187 et suivantes. A propos des médecins libéraux, la Cour observait que les difficultés étaient liées à une répartition insatisfaisante des effectifs, plus qu’à un déficit de médecins. Elle soulignait également que les dispositifs de régulation étaient inadaptés. Or, certains d’entre eux sont également applicables aux médecins hospitaliers (numerus clausus, examen national classant). 105) Rapport sur la situation et les perspectives des finances publiques 2008, pp. 26-30.
 
 <!-- p. 283 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 La Cour a analysé l’ensemble des outils de gestion des personnels des EPS et le cadre administratif de la GRH hospitalière publique. Elle est également revenue sur les actions qui avaient fait l’objet de recommandations lors de ses précédents travaux
 
@@ -5310,7 +5186,6 @@ L’architecture des instruments et structures permettant de connaître la situa
 107) Les données ultérieures n’ont pas été exploitées par la Cour : la régularisation, sans doute partielle, lors de l’exercice 2006 des reports de charges non mandatées lors des exercices antérieurs leur confère en effet un caractère peu représentatif, alors que les données 2007 n’étaient pas disponibles au moment de l’enquête. 108) Notamment en matière d’absentéisme, où les dernières données disponibles dataient de 2005 pour les personnels des EPS, alors qu’elles remontaient même à 2003 pour la fonction publique de l’Etat, au moment de l’enquête. 109) Ces instruments sont les suivants : statistique annuelle des établissements de santé, statistique des personnels des établissements de santé, répertoire partagé des professionnels de santé, enquête « coûts et carrières », déclarations annuelles de données sociales, tableaux de bord sociaux des ARH. 110) Quatre études d’envergure ont ainsi du être conduites en 2007 et 2008, respectivement sur la reprise d’ancienneté des praticiens hospitaliers ayant une activité libérale, sur la caractérisation des postes vacants de praticiens hospitaliers et de directeurs d’hôpitaux, sur les comptes épargne-temps des praticiens hospitaliers et sur la rémunération de la permanence des soins à l’hôpital. 111) Trois directions d’administration centrale, la DGS, la DREES et la DHOS, une mission dédiée au sein de la DHOS, une agence nationale (l’agence technique de l’information hospitalière), un établissement public national (le CNG).
 
 <!-- p. 285 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 Sur le fond, la connaissance statistique des emplois et des effectifs s’est légèrement affinée, comme l’illustrent les progrès de l’administration dans le suivi des vacances de postes dans les établissements. La qualité de l’information disponible reste cependant insuffisante. Ainsi, la localisation géographique des effectifs est peu opératoire pour la tutelle, tandis que l’appréhension des situations de multi-activité, fréquentes dans le secteur hospitalier, est perfectible.
 
@@ -5343,7 +5218,6 @@ Disposer d’une bonne connaissance de la situation des personnels hospitaliers 
 La Cour appelait à une simplification du cadre statutaire. Elle identifiait en particulier trois « complexités inutiles » : l’existence de trois corps de direction, la trop grande variété des textes applicables au personnel médical et la persistance de statuts locaux. Elle
 
 <!-- p. 287 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 ###### critiquait également les conditions de mise à disposition de directeurs d’hôpitaux au sein de l’administration centrale de l’Etat.
 
@@ -5384,7 +5258,6 @@ L’institution d’un centre national de gestion (CNG), chargé de la gestion s
 ###### 114) Sept procédures étaient ouvertes à la fin du mois d’août 2008, alors que seules deux avaient été engagées entre 1984 et 2002, tandis que deux autres étaient initiées entre 2002 et 2004.
 
 <!-- p. 289 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 D’ores et déjà, il semble que l’utilisation de certains nouveaux instruments à disposition du CNG115 soit insuffisante. Ainsi dans un contexte où la Cour a appelé à amplifier les restructurations hospitalières
 
@@ -5425,7 +5298,6 @@ La Cour estime que l’institution d’agences régionales de santé (ARS) et le
 ###### 119) Article L. 6143-7 du code de la santé publique.
 
 <!-- p. 291 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 L’institution d’un CNG et la réforme de certaines procédures de gestion des personnels de direction et d’une partie des personnels médicaux témoignent d’une volonté de dynamiser la gestion des personnels des EPS. Les évolutions observées ne sont cependant pas toujours à la hauteur des enjeux. Il conviendrait par exemple de faire évoluer la « doctrine d’emploi » de la situation de recherche d’affectation, afin qu’elle soit plus largement utilisée. Par ailleurs,  l’extension du champ de compétences du CNG à l’ensemble des médecins mériterait d’être mise à l’étude.
 
@@ -5476,7 +5348,6 @@ Les obligations de service des praticiens hospitalo-universitaires sont restées
 Ces tableaux sont de plus d’une fiabilité généralement très perfectible. La Cour a cependant noté l’intention du ministère d’intervenir plus fermement à l’avenir, avec le concours du réseau de la direction générale des finances publiques, pour exiger plus de rigueur dans la 121) Source : DHOS. 122) Source : DGAFP. En septembre 2008, les dernières données disponibles remontaient à l’année 2003.
 
 <!-- p. 293 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 production de ces tableaux. Il s’agit en effet d’un sujet central, autour duquel s’articule tout le fonctionnement de l’hôpital. Or, la méconnaissance du temps de travail médical continue d’être un obstacle aux réorganisations internes aux établissements qui auraient dû accompagner l’introduction de la RTT.
 
@@ -5517,7 +5388,6 @@ La politique salariale relative aux personnels de la FPH s’inscrit dans une pe
 125) Jusqu’à cette date, pour tenir compte de la progressivité des créations d’emplois qui ont accompagné la RTT, mais aussi pour financer les mesures dérogatoires d’indemnisation des jours épargnés sur CET ou le paiement d’heures supplémentaires ni rémunérées, ni indemnisées et restant dues aux personnels ou encore financer le remplacement de personnels utilisant leurs droits à congés épargnés, des crédits du fonds pour l’emploi hospitalier ont été répartis entre les établissements et sont venus abonder les provisions qui avaient pu être constituées par les établissements. 126) Cette politique s’est notamment traduite dans les accords salariaux du 21 février 2008 ayant arrêté les principes qui présideront aux négociations salariales de la fonction publique pour la période 2009-2011.
 
 <!-- p. 295 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 ###### formalisée, mieux documentée et recentrée sur des enjeux communs à l’ensemble des personnels des EPS
 
@@ -5568,7 +5438,6 @@ Par ailleurs, des obstacles juridiques sont toujours avancés pour limiter le re
 ###### *
 
 <!-- p. 297 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 La Cour souhaite vivement que la VAE soit étendue au plus vite aux professions qui connaissent les difficultés de recrutement les plus importantes, notamment à la profession infirmière, dans des conditions permettant une large utilisation de ce dispositif. Elle considère qu’il est indispensable d’étudier les moyens de dépasser les difficultés juridiques qui s’opposeraient à son déploiement, ainsi qu’à un plus large recours aux instruments classiques de promotion professionnelle.
 
@@ -5611,7 +5480,6 @@ Aussi, la Cour continuera à suivre avec attention les évolutions des politique
 ###### 134) Source : direction du budget. L’estimation ne concerne que les personnels relevant de la FPH, c’est-à-dire qu’elle n’inclut pas les personnels médicaux.
 
 <!-- p. 299 -->
-<!-- entete-page: 322 COUR DES COMPTES -->
 
 ###### RÉPONSE DE LA MINISTRE DE LA SANTÉ, DE LA JEUNESSE, DES SPORTS ET DE LA VIE ASSOCIATIVE
 
@@ -5652,7 +5520,6 @@ Concernant la suggestion de la Cour d’étendre la compétence du CNG à l’en
 Concernant la suggestion de la Cour d’étendre la compétence du CNG à l’ensemble des médecins, le ministère de la santé indique que cette extension peut être envisagée pour les personnels enseignants et hospitaliers qui relèvent d’une gestion nationale assurée conjointement par les ministères en charge de l’enseignement supérieur et de la santé. En revanche, la centralisation de la gestion des praticiens contractuels actuellement recrutés et gérés par les établissements publics de santé ne paraît pas présenter d’intérêt évident et n’est donc pas envisagée.
 
 <!-- p. 301 -->
-<!-- entete-page: 324 COUR DES COMPTES -->
 
 Il paraît nécessaire de pondérer l’appréciation de la Cour concernant la situation de recherche d’affectation. En effet, à l’époque où le rapport a été élaboré, le CNG n’était en charge de ses missions, et notamment de la procédure de recherche d’affectation, que depuis à peine neuf mois. Depuis lors le nombre de personnels placés en recherche d’affectation a connu une augmentation très conséquente. En effet, il est à ce jour de 20 personnes (6 praticiens et 14 personnels de direction) et il devrait passer à une quarantaine d’ici la fin de l’année après consultation des instances consultatives compétentes pour ces différents corps. Par ailleurs, si l’effectif cible a bien été évalué à 350 personnes, il a également été prévu qu’il ne serait atteint qu’au terme d’une montée en charge sur trois ans (fin 2010).
 
@@ -5693,7 +5560,6 @@ Ces dernières fondent exclusivement l’accès au diplôme sur des temps de for
 Le principe de la VAE se trouve donc limité par le fait qu’une expérience acquise dans l’exercice d’actes effectués illégalement ne peut être prise en compte. Ainsi, même dans le cas où cette expérience serait intervenue sous une couverture légale (par exemple dans le cas de médecins
 
 <!-- p. 303 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 ###### autorisés à exercer dans le champ infirmier), cette validation rencontre l’obstacle lié à la directive sectorielle européenne citée ci-dessus qui ne reconnaît l’accès au diplôme infirmier que par la seule voie de la formation.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -115,7 +114,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -132,7 +130,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Développement agricole et rural Mission 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -165,7 +162,6 @@ La programmation 2014-2020 avait pour objectif de conforter le développement et
 - le bien-être animal.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 En 2021, l’accent a notamment été mis sur l’accompagnement de la sortie du glyphosate, avec quatre actions mises en œuvre :
 
@@ -194,7 +190,6 @@ L'année 2021 a également vu la publication des orientations 2022-2027 du PNDAR
 S'agissant des dépenses, l'exécution budgétaire 2021 du CASDAR est conforme à la programmation effectuée en début d'année, avec 99,5 % de consommation des AE ouvertes, hors crédits issus de la LFR2 positionnés tardivement sur le CAS. La consommation en CP représente 56,26 % des crédits ouverts. Ce niveau de consommation est dû aux effets conjugués de la crise sanitaire, qui a retardé certains travaux scientifiques, et de la préparation des dispositifs du PNDAR 2022-2027, qui a fortement mobilisé les services de l’administration et l’ensemble des acteurs du PNDAR.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Développement agricole et rural Mission 11 -->
 
 Pour ce qui concerne la recette effective du CASDAR elle s’élève en 2021 à 138,4 M€, soit +12,4 M€ par rapport au plafond de dépenses défini en loi de finances initiale. La taxe qui alimente le CASDAR est calculée en fonction du chiffre d'affaires de l'année N-1 des exploitations agricoles. Le chiffre d'affaires de l'agriculture de l'année  N, par essence volatile, n'est estimé par l'INSEE qu'au mois de décembre de l'année N, soit très tardivement par rapport au calendrier d'élaboration du projet de loi de finances. Cet écart explique les différences constatées entre le montant retenu en loi de finances initiale et la réalisation. Afin de prendre en compte cet excédent de recettes, 10  M€ de crédits complémentaires ont été ouverts en fin de gestion 2021.
 
@@ -219,7 +214,6 @@ La mission poursuit deux principaux objectifs :
 - Renforcer le continuum entre recherche et innovation agricole, pour accélérer l’émergence et l’appropriation d’innovations répondant aux enjeux d’une quadruple performance sociale, économique, sanitaire et environnementale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission Équilibre du compte et recettes PLR 2021 -->
 
 ## Équilibre du compte et recettes
 
@@ -239,7 +233,6 @@ La mission poursuit deux principaux objectifs :
 (+ : excédent ; - : charge)
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Développement agricole et rural Mission 13 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -262,7 +255,6 @@ Une demande d’ouverture de crédits a été formulée, à hauteur de 10 M€.
 Cependant, et comme cela avait été anticipé par les deux ministères lors des échanges sur le PLF 2022, ces crédits supplémentaires n’ont pas pu être engagés avant la fin de gestion 2021 compte tenu de leur date de mise tardive à disposition. Ils seront engagés en 2022 pour financer des projets qui répondent aux thématiques prioritaires que sont les mesures préventives ou alternatives à l'utilisation des produits phytosanitaires de synthèse (dont plan d’actions Phosmet), l'adaptation des systèmes de production animale et végétale face aux aléas et au changement climatique (dynamique initiée dans le cadre du Varenne agricole de l'eau et du changement climatique), l’installation-transmission en agriculture, le développement de l’agriculture biologique, le soutien aux zones intermédiaires, le maillage vétérinaire des zones rurales et le soutien à la génétique animale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -296,7 +288,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Développement agricole et rural Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -318,7 +309,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement agricole et rural Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -352,7 +342,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 775 : Développement et transfert en agriculture
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -379,7 +368,6 @@ Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le pro
 A cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Développement et transfert en agriculture Bilan stratégique Programme n° 775 19 -->
 
 Il faut noter :
 
@@ -398,7 +386,6 @@ Il faut noter :
 ##### INDICATEUR 1.1 : Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie », « Anticipation et adaptation aux dynamiques globales de changement " du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -431,14 +418,12 @@ L'indicateur est un pourcentage d'ETP consacrés aux thématiques "Conception et
 L'indicateur passe de 66,9 % en 2017 à plus de 70 % en 2021 ce qui traduit une augmentation de la performance conforme à l'objectif cible du PAP 2021.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Développement et transfert en agriculture Programme n° 775 21 -->
 
 La réalisation provisoire 2021 (70 %) de l'indicateur a été permise par les données communiquées par les organismes bénéficiaires du CASDAR. Les réalisations définitives 2021 ne seront transmises par les mêmes organismes qu'au cours du mois de mai 2022.
 
 L’objectif d’affecter plus de 70 % des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministre en charge de l’agriculture et de l'alimentation, de mobiliser les moyens du programme au service du projet agro-écologique pour la France.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -477,7 +462,6 @@ L’objectif d’affecter plus de 70 % des effectifs financés par le programme
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Développement et transfert en agriculture Programme n° 775 23 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -527,7 +511,6 @@ L’objectif d’affecter plus de 70 % des effectifs financés par le programme
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -567,7 +550,6 @@ L’objectif d’affecter plus de 70 % des effectifs financés par le programme
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Développement et transfert en agriculture Justification au premier euro Programme n° 775 25 -->
 
 ## Justification au premier euro
 
@@ -612,12 +594,10 @@ Les crédits de la LFI 2021 (60 065 400 € en AE et en CP) ont été impactés
 - ouverture de 2 700 000 € en AE et en CP par loi de finances rectificatives n° 2021-1549 du 1er décembre 2021 en AE et en CP pour le financement de projets qui répondent aux thématiques prioritaires du PNDAR (mesures préventives ou alternatives à l'utilisation des produits phytosanitaires de synthèse, l'adaptation des systèmes de production animale et végétale face aux aléas et au changement climatique) ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2021 -->
 
 Ainsi, les ressources disponibles en 2021 pour le programme 775 ont été de 63 280 000 € en AE et de 83 263 509 € en CP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Développement et transfert en agriculture Justification au premier euro Programme n° 775 27 -->
 
 <!-- tableau id=p027-t164 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -651,7 +631,6 @@ Ainsi, les ressources disponibles en 2021 pour le programme 775 ont été de 63 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2021 -->
 
 La part relevant d'appels à projets pluriannuels est de 8,65 M€, soit 34 %.
 
@@ -660,7 +639,6 @@ Le reste relève des programmes annuels dont le solde est payé en année n+1 à
 Les restes à payer sont répartis de la façon suivante :
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Développement et transfert en agriculture Justification au premier euro Programme n° 775 29 -->
 
 ### Justification par action
 
@@ -696,7 +674,6 @@ Les AE non exécutées avant la clôture budgétaire d'un total de 3 047 618€ 
 Ils seront engagés en 2022 pour financer des projets qui répondent aux thématiques prioritaires (mesures préventives ou alternatives à l'utilisation des produits phytosanitaires de synthèse, l'adaptation des systèmes de production animale et végétale face aux aléas et au changement climatique).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2021 -->
 
 Le niveau de reliquat de CP (25 511 739 €) est principalement dû aux projets pluriannuels : en année n seuls 80 % des montants engagés sont versés, les restes des CP étant versés lors du solde, sur remise de justificatifs techniques et financiers.
 
@@ -736,7 +713,6 @@ Les crédits de l’action 1 : « développement et transfert » ont financé
 - 73 787 € pour une action thématique mis en œuvre par la CAPAM (chambre d'agriculture de Mayotte).
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Développement et transfert en agriculture Justification au premier euro Programme n° 775 31 -->
 
 <!-- tableau id=p031-t178 pages=31 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Fonction support
@@ -766,7 +742,6 @@ Il est à noter que la part de la fonctions support sur les crédits du programm
 Le reliquat en AE et en CP au 31/12/2021 sur l’action 02 est principalement dû à la situation sanitaire ayant engendrée une diminution des frais de missions (dont les frais de transports) ainsi que des frais logistiques liés à des séminaires qui ont été remplacés par des visio-conférences.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -808,7 +783,6 @@ Les crédits du programme 775 ont été engagés auprès des opérateurs dans le
 # PROGRAMME 776 : Recherche appliquée et innovation en agriculture
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -835,7 +809,6 @@ Le programme finance les actions de recherche appliquée à travers quatre volet
 - Les appels à projets sont publiés annuellement et portent sur des thématiques de recherche définies par le ministre chargé de l’Agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ils représentent 29 % des dépenses. Ils s’inscrivent dans le cadre de l’action 3.2 - Soutien aux projets d’innovations collaboratives et territoriales du volet agricole du grand plan d’investissement visant à accompagner le développement des filières de produits agricoles, agroalimentaires, de l’aquaculture et de la pêche et accélérer la transformation de ces secteurs. Ces appels à projets sont largement ouverts. Peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture, les bureaux d’études, etc. Les opérations financées sont choisies après évaluation par un jury spécifique ou un conseil scientifique ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Bilan stratégique Programme n° 776 35 -->
 
 - Enfin, 3 % des dépenses du programme 776 soutiennent des « actions d’accompagnement » des programmes pluriannuels portant sur la mise en œuvre des chantiers nationaux du PNDAR, des problématiques d'actualité ou des situations d'urgence.
 
@@ -852,7 +825,6 @@ En 2021, le réseau des instituts techniques agricoles de l’ACTA s’est forte
 La diffusion des travaux et de leurs résultats auprès des agriculteurs, des conseillers agricoles et autres techniciens constitue un enjeu majeur pour rendre concrètes les innovations financées avec l’appui du programme 776. Le réseau a démontré son agilité durant la crise sanitaire en complétant la diffusion papier des publications par des articles dans les médias numériques et l’organisation de formations et journées techniques en visioconférence particulièrement suivies (voir indicateurs 1.2 et 1.3).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 Bilan stratégique PLR 2021 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -865,7 +837,6 @@ La diffusion des travaux et de leurs résultats auprès des agriculteurs, des co
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 37 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -907,7 +878,6 @@ Commentaires techniques
 Les activités de transfert des instituts techniques agricoles prennent des formes variées (formation, colloques, réunions, diffusion écrite, outils,…) et empruntent divers canaux de diffusion. Cet indicateur rend compte de la diffusion d’articles et reflète la capacité du réseau ACTA-ITA à diffuser largement les résultats obtenus via les médias traditionnels et numériques.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -945,7 +915,6 @@ A noter également que le réseau ACTA-ITA a obtenu un financement d’1 M€ d
 La diffusion et l’appropriation des résultats issus des travaux du réseau ACTA-ITA sont des éléments clés pour que leurs travaux aient un impact sur le terrain. En cohérence avec les objectifs du PNDAR, une progression régulière est attendue. En 2021, les publications ont été maintenues à un niveau élevé malgré la crise sanitaire grâce à la montée en puissance de la diffusion via les médias numériques. La part de la diffusion via les médias papiers demeure au même niveau que l’année précédente.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 39 -->
 
 ##### Indicateur 1.3 "Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles"
 
@@ -956,7 +925,6 @@ Du fait de la poursuite de la crise sanitaire tout au long de l’année 2021, l
 De même, la fréquentation des sites internet a dépassé les prévisions, traduisant ainsi le besoin des cibles d’accéder à de l’information qu’elles obtenaient auparavant par des moyens plus traditionnels. Il est possible que la progression des visites sur internet soit plus modeste à l’avenir.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -995,7 +963,6 @@ De même, la fréquentation des sites internet a dépassé les prévisions, trad
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Recherche appliquée et innovation en agriculture Programme n° 776 41 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1045,7 +1012,6 @@ De même, la fréquentation des sites internet a dépassé les prévisions, trad
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1085,7 +1051,6 @@ De même, la fréquentation des sites internet a dépassé les prévisions, trad
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 43 -->
 
 ## Justification au premier euro
 
@@ -1128,14 +1093,12 @@ Les crédits de la LFI 2021 (65 934 600 € en AE et en CP) ont été complété
 - virement de crédits d’un montant de 431 336 € en AE et en CP vers le programme 775 «Développement et transfert en agriculture» du CASDAR pour le maintien du niveau de la dotation de l'appel à projet GIEE (décret de virement n° 2021-830 du 28 juin 2021) ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2021 -->
 
 - ouverture de 7 300 000 € en AE et en CP par loi de finances rectificatives n° 2021-1549 du 1er décembre 2021 en AE et en CP pour le financement de projets qui répondent aux thématiques prioritaires du PNDAR (mesures préventives ou alternatives à l'utilisation des produits phytosanitaires de synthèse, l'adaptation des systèmes de production animale et végétale face aux aléas et au changement climatique) ;
 
 Les crédits ouverts au titre de la gestion 2021 s'élèvent au total à 76,41 M€ en AE et à 128,83 M€ en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1169,7 +1132,6 @@ Les crédits ouverts au titre de la gestion 2021 s'élèvent au total à 76,41 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2021 -->
 
 Le montant du reste à payer au 31/12/2021 s’élève à 66 530 204 € (contre 54,60 M€ en 2020).
 
@@ -1184,7 +1146,6 @@ Outre l’évolution due à l’échéancier de paiement des projets pluriannuel
 - soldes d’une dizaine de programmes annuels et d’action thématiques transversales 2020 (5,2 M€).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 47 -->
 
 ### Justification par action
 
@@ -1220,7 +1181,6 @@ Il convient de noter également un report de paiements, sur 2022, de l’instruc
 - soldes d’une dizaine de programmes annuels et d’action thématiques transversales 2020 (5 091 019 €).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1253,7 +1213,6 @@ Volet D « Dispositif de soutien au test de matériel et démonstrateur » de la
 Le programme 776 ne finance pas de "Subventions pour charges de service public (SCSP)" dédiées aux opérateurs. En 2021, iI n'y a pas eu d'engagement au titre de SCSP, ni de transferts aux entreprises et aux collectivités territoriales. Les montants négatifs indiqués correspondent aux retraits d'engagement sur années antérieures, réalisés sur ces catégories de dépenses.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 49 -->
 
 Dans le cadre des orientations du PNDAR 2014-2020, prolongé en 2021, l'exécution 2021 a été la suivante :
 
@@ -1300,7 +1259,6 @@ Les actions engagées en 2021, en complément des programmes de développement a
 Il s’agit d’une mesure prévue dans le PNDAR 2014-2020 et le contrat d’objectifs de l’ACTA 2014-2020, prolongés en 2021, dont l’objet est de mieux coordonner les travaux conduits sur certaines thématiques prioritaires d’intérêt commun.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2021 -->
 
 Un premier groupe de 5 ATT a été mis en place depuis 2015 au sein du réseau des instituts techniques agricoles :
 
@@ -1329,7 +1287,6 @@ Suite à la baisse des crédits LFI 2021, la programmation des AAP a été rédu
 - « Innovation et partenariat » 4 572 268 € en AE et 3 857 345 € en CP : les travaux menés doivent apporter des résultats ou des outils rapidement transférables vers le développement et la production agricole. Les projets sélectionnés privilégient à la fois le caractère innovant, la capacité à nouer des partenariats structurants pour des thématiques prioritaires pour le secteur agricole (agro-écologie, agriculture biologique, Ecophyto, Ecoantibio). Les opérations financées sont choisies après évaluation par un jury spécifique. Dix projets ont été engagés en 2021 pour
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 51 -->
 
 4 611 851 €. L'exécution en CP de 3 896 928 € correspond à hauteur 2 513 372 € à des seconds versements et soldes de projets lauréats des années antérieures.
 
@@ -1352,7 +1309,6 @@ Il a pour objectif la production de connaissances et de solutions finalisées po
 Pour répondre à une des priorités du Plan Enseigner à produire autrement (EPA2), et accompagner la sortie du glyphosate des exploitations de l’enseignement agricole, un appel à projets interne à l’enseignement agricole "Accompagnement des établissements d’enseignement agricole vers la sortie du glyphosate" a été initié en 2021 avec pour objectif la mise en œuvre de solutions scientifiquement éprouvées pour arrêter définitivement l’usage d’herbicides à base de glyphosate dans les exploitations des établissements d’enseignement agricole toutes filières confondues. L’institut Agro est porteur du projet Glycos’EPA pour un montant de 250 000 €.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2021 -->
 
 La consommation en CP de 4 000 € correspond à un versement d'un solde d'un projet d'année antérieure.
 
@@ -1380,7 +1336,6 @@ L'instruction du solde d'un projet a conduit le bénéficiaire d'une subvention 
 Pour l'exercice 2021, la consommation, hors réfactions, est de 283 504 € en AE (dont un rétablissement de crédit de 3 737 € en AE et en CP) et de 102 070 € en CP. Les CP sur les engagements antérieurs s'élève à 36 496 €.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 53 -->
 
 Les reliquats en AE et en CP sur l’action 02 sont principalement dû :
 
@@ -1413,7 +1368,6 @@ L’exécution de 283 504 € en AE et 102 070 € en CP couvre :
 - les dépenses de formations ou d'études dans le champ du développement agricole et rural permettant une amélioration des missions menées dans le cadre du programme : 8 080 € en AE=CP ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1458,7 +1412,6 @@ Le réalisé en CP comprend également le paiement de second versement et de sol
 L'écart en CP constaté entre la prévision et le réalisé est du i) aux reports d’échéance de solde de conventions de 2021 sur 2022 du fait de la crise sanitaire (travaux des porteurs de projets ralentis) et ii) à un surcroît d’activité, pour l’administration comme pour les bénéficiaires, lié à la préparation des dispositifs du Programme national de développement agricole et rural PNDAR 2022-2027.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 55 -->
 
 - L'INRAE, lauréat en 2021 de projets de développement agricole et rural du programme Semences et sélection végétale ainsi que d'un projet commissionné "Traque aux innovations glyphosate".
 

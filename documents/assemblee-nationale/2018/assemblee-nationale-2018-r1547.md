@@ -46,7 +46,6 @@ Voir le numéro :
 Assemblée nationale :  1516.
 
 <!-- p. 3 -->
-<!-- entete-page: — 3 — -->
 
 <!-- sommaire -->
   - SOMMAIRE ___ Pages AVANT-PROPOS .......................................................................................................... — p. 5
@@ -59,7 +58,6 @@ Assemblée nationale :  1516.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: — 5 — -->
 
 # AVANT-PROPOS
 
@@ -78,7 +76,6 @@ Les quatre mesures présentées au Parlement amplifient la trajectoire suivie pa
 Certains pourraient assimiler le contexte social actuel à une fatalité. Nous y voyons résolument, pour notre part, une opportunité : l’opportunité de garantir à chaque Français la capacité à vivre dignement de son travail ; l’opportunité de donner toute sa force au dialogue quotidien entre les responsables politiques et les citoyens ; l’opportunité, enfin, de retisser le fil d’une cohésion sociale affaiblie par des décennies de mesures et de débats politiques ayant montré leurs limites.
 
 <!-- p. 6 -->
-<!-- entete-page: — 6 — -->
 
 - Cette opportunité trouve une concrétisation immédiate dans les quatre articles du projet de loi portant mesures d’urgence économiques et sociales.
 
@@ -93,7 +90,6 @@ L’article 4, enfin, dans un souci louable de transparence, prévoit la remise 
 * *     *
 
 <!-- p. 7 -->
-<!-- entete-page: — 7 — -->
 
 # COMMENTAIRES D’ARTICLES
 
@@ -122,7 +118,6 @@ Dans le détail, l’exonération prévue à cet article :
 - portera sur les cotisations de sécurité sociale, mais aussi sur la CSG, la CRDS, le forfait social et les contributions et taxes dues au titre de la formation professionnelle et de l’apprentissage.
 
 <!-- p. 8 -->
-<!-- entete-page: — 8 — -->
 
 I.  UNE EXONÉRATION DE PRIME EXCEPTIONNELLE DÉJÀ EXPÉRIMENTÉE PAR LE PASSÉ
 
@@ -153,7 +148,6 @@ Ces exceptions couvrent notamment :
 - les gratifications versées à l’occasion de la remise de la médaille d’honneur du travail ;
 
 <!-- p. 9 -->
-<!-- entete-page: — 9 — -->
 
 - les indemnités assimilées à des dommages et intérêts, par exemple en cas de licenciement.
 
@@ -182,7 +176,6 @@ Cinq dispositifs de primes exceptionnelles ont été appliqués depuis 2006, ren
 Prolongeant l’esprit des dispositifs antérieurs, la nouvelle prime de pouvoir d’achat se distinguera toutefois par l’ampleur de l’exonération sociale et son doublement par une exonération fiscale.
 
 <!-- p. 10 -->
-<!-- entete-page: — 10 — -->
 
 II.  L’EXONÉRATION D’UNE PRIME EXCEPTIONNELLE DE POUVOIR D’ACHAT
 
@@ -213,7 +206,6 @@ Pour ouvrir droit à l’exonération sociale et fiscale, le versement de la pri
 La prime exceptionnelle de pouvoir d’achat, qui pourra être versée à tout salarié quelle que soit sa rémunération, s’accompagnera d’un régime d’exonération spécifique pour les salariés dont la rémunération est inférieure à 3 SMIC annuels (1), soit 3 600 euros nets par mois.
 
 <!-- p. 11 -->
-<!-- entete-page: — 11 — -->
 
 Cette exonération s’appliquera aux primes versées dans la limite de 1 000 euros par bénéficiaire. Si le montant de la prime reste fixé librement par l’entreprise, seule sa fraction inférieure à 1 000 euros entrera donc dans le champ de l’exonération.
 
@@ -248,7 +240,6 @@ Un accord d’entreprise précisera ainsi :
 (1) Sur la base de la durée légale du travail, établie sur un an. (2) Ou présent dans l’entreprise à la date de versement, si cette dernière est comprise entre le 10 décembre 2018 et le 31 décembre 2018.
 
 <!-- p. 12 -->
-<!-- entete-page: — 12 — -->
 
 - les critères de modulation. Cette dernière permettra d’adapter le niveau de la prime à la rémunération et de prendre en compte le cas des salariés embauchés en cours d’année 2018 ou n’effectuant pas un temps plein ;
 
@@ -273,7 +264,6 @@ sera complétée par la contribution supplémentaire à l’apprentissage et la 
 [^31]: 31 décembre 2018 rassemblent la taxe d’apprentissage, la contribution supérieure à l’apprentissage, la contribution au financement du congé individuel de formation, la participation des employeurs de moins de 11 salariés au développement de la formation professionnelle continue et celle des employeurs de plus de 10 salariés. (2) À compter du 1er janvier 2019, la contribution unique à la formation et à l’alternance prendra le relais. Elle
 
 <!-- p. 13 -->
-<!-- entete-page: — 13 — -->
 
 III.  UN GAIN SUBSTANTIEL ET IMMÉDIAT DE POUVOIR D’ACHAT
 
@@ -304,7 +294,6 @@ Les premiers engagements de grandes entreprises, dès le lendemain de l’annonc
 - étendre les possibilités de moduler le montant de la prime selon les paramètres définis par la négociation collective ;
 
 <!-- p. 14 -->
-<!-- entete-page: — 14 — -->
 
 - permettre à un accord de groupe – et non au seul accord d'entreprise – de prévoir le versement et les paramètres de la prime exceptionnelle.
 
@@ -329,7 +318,6 @@ Pour les salariés à temps complet, la durée légale de travail effectif des s
 (1) Articles L. 3121-30, L. 3121-33 et L. 3121-39 du code du travail. Le contingent annuel est fixé par accord ou convention collective au niveau de l’entreprise ou de l’établissement, ou à défaut par la branche. En l’absence d’accord, c’est un plafond supplétif fixé par voie réglementaire de 220 heures qui comble le vide conventionnel. (2) Au-delà du contingent, les heures supplémentaires trouvent impérativement leur contrepartie dans un repos compensateur.
 
 <!-- p. 15 -->
-<!-- entete-page: — 15 — -->
 
 Elles sont toujours décidées, même implicitement, par l’employeur et les salariés ne bénéficient pas d’un « droit aux heures supplémentaires », sauf convention contraire. L’ensemble des salariés et des employeurs soumis à la réglementation de la durée du travail peuvent effectuer des heures supplémentaires, sauf pour les salariés sous convention de forfait en jours (1).
 
@@ -350,7 +338,6 @@ Les heures supplémentaires et complémentaires, après avoir connu un régime f
 (1) La convention de forfait en jours est le document qui formalise une durée du travail différente de la durée légale ou conventionnelle, sur la base d’un forfait en jours sur l’année. Cette durée n’est alors pas comptabilisée en heures mais en jours – au maximum 218 – sur l’année. Le recours à cette convention s’adresse aux cadres disposant d’une autonomie dans l’organisation de leur emploi du temps et aux salariés dont la durée de travail ne peut pas être prédéterminée et qui disposent d’une autonomie dans l’organisation de leur emploi du temps. (2) Article L. 3123-28 du même code. (3) Article L. 3123-20. (4) Article L. 3123-29. (5) Loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat (6) Loi n° 2012-958 du 16 août 2012 de finances rectificative pour 2012
 
 <!-- p. 16 -->
-<!-- entete-page: — 16 — -->
 
 \1.  Les prélèvements sociaux
 
@@ -389,7 +376,6 @@ S’ajoutent à ces cotisations :
 minimale de points.
 
 <!-- p. 17 -->
-<!-- entete-page: — 17 — -->
 
 # b. Les autres prélèvements sociaux
 
@@ -418,7 +404,6 @@ Sans reprendre le détail du dispositif qui a fait l’objet d’un commentaire 
 (1) Loi n° 2007-1223 du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat. (2) http://www.assemblee-nationale.fr/15/pdf/rapports/r1336-tII.pdf
 
 <!-- p. 18 -->
-<!-- entete-page: — 18 — -->
 
 - les heures effectuées au-delà de la période de référence pour les salariés travaillant dans une entreprise ayant mis en place un dispositif d’aménagement du temps de travail ;
 
@@ -439,7 +424,6 @@ Dans le souci d’amplifier les effets sur le pouvoir d’achat, le dispositif p
 (1) Le dispositif « TEPA » était plafonné à 22,1 % ce qui conduisait une exonération partielle dans l’hypothèse où le taux global de cotisations était supérieur, cas qui n’était pas théorique dans le cadre du financement de l’assurance vieillesse complémentaire. (2) Sur le plan juridique, les cotisations de retraite complémentaire seront toujours versées, comme contreparties à la constitution des droits. Les montants correspondants seront donc effacés sur les autres cotisations vieillesse de base portant sur le reste de la rémunération à due concurrence.
 
 <!-- p. 19 -->
-<!-- entete-page: — 19 — -->
 
 A.  UNE ANTICIPATION DE L’EXONÉRATION DE COTISATIONS SOCIALES
 
@@ -468,7 +452,6 @@ Le champ des rémunérations éligibles à l’exonération fiscale est donc, pa
 (1) A l’heure où ces lignes sont écrites, le PLFSS pour 2019 n’a pas été promulgué et est toujours soumis à l’examen du Conseil constitutionnel dans les conditions prévues à l’article 61 alinéa 2 de la Constitution.
 
 <!-- p. 20 -->
-<!-- entete-page: — 20 — -->
 
 L’exonération est toutefois subordonnée au respect de plusieurs conditions :
 
@@ -491,7 +474,6 @@ Prolongeant une démarche engagée dès le début de la législature pour l’am
 (1) L’employeur bénéficie toutefois, en application de ce même V, d’une présomption de bonne foi lorsqu’une période d’au moins douze moins sépare l’élément de rémunération supprimée des nouvelles heures supplémentaires ou complémentaires décidées par l’employeur. (2)  Ces chiffres cités par l’étude d’impact du projet de loi sont à considérer comme un ordre de grandeur compte tenu de leur relative ancienneté (2011). (3) Le coût du dispositif en 2019 serait plus faible (1,1 milliard d’euros) en raison d’un effet de décalage dû à la difficulté pour les entreprises à faire fonctionner l’exonération dans le cadre du prélèvement à la source.
 
 <!-- p. 21 -->
-<!-- entete-page: — 21 — -->
 
 cotisations salariales maladie et chômage de droit commun, le présent article amplifie encore le mouvement de soutien à la rémunération du travail.
 
@@ -512,7 +494,6 @@ L’article 3 a pour objet de ramener en 2019 de 8,3 à 6,6 % le taux de contrib
 (1) Ce chiffre intègre 1,9 milliard d’euros d’exonération fiscale, et  1,9 milliard d’euros d’exonération sociale en tenant compte de la baisse de cotisations votée en PLFSS. (2)  Étude réalisée par la DARES, citée par l’étude d’impact du projet de loi. (3) Le taux d’exonération étant structurellement plus faible – les agents publics s’acquittant d’un taux de cotisations plus faible que les salariés du secteur privé – le gain est d’un ordre un peu plus faible.
 
 <!-- p. 22 -->
-<!-- entete-page: — 22 — -->
 
 Pour 5 millions de retraités, l’augmentation de CSG de 1,7 point subie en 2018 – pour contribuer au financement de la suppression des cotisations salariales d’assurance maladie et d’assurance chômage – serait donc annulée.
 
@@ -533,7 +514,6 @@ Afin de financer ces suppressions, le taux de la contribution sociale générali
 (1) Loi n° 2017-1836 du 30 décembre 2017.
 
 <!-- p. 23 -->
-<!-- entete-page: — 23 — -->
 
 Les différents taux normaux de CSG (après augmentation de 1,7 point par la LFSS 2018)
 
@@ -572,7 +552,6 @@ RFR de 2016. Le montant inscrit au 1° du III de l’article L. 136-8 du code de
 Chaque foyer fiscal est constitué d’un certain nombre de parts, variable selon sa composition. Le revenu imposable est divisé en autant de parts que compte le foyer ; c’est à ce revenu divisé qu’est appliqué le barème progressif (chaque tranche de revenu étant soumise à un taux croissant avec la tranche). Le montant d’impôt par part ainsi obtenu est ensuite multiplié par le nombre de parts, produisant le montant d’impôt dû par le foyer.
 
 <!-- p. 24 -->
-<!-- entete-page: — 24 — -->
 
 le porte à 16 902 euros pour un couple (1). Ces seuils sont majorés outre-mer, plus encore en Guyane que dans les autres départements.
 
@@ -597,7 +576,6 @@ Comme le relève l’exposé des motifs de l’article 11 du projet de loi de fi
 La première partie du présent commentaire reprend, bien logiquement, le commentaire par le rapporteur normal] conduit ainsi à une hausse importante des prélèvements dus, alors que l’accroissement de revenu peut être limité, voire temporaire ; par ailleurs, la hausse de prélèvement s’applique deux ans plus tard alors que les revenus ont pu entretemps se réduire de nouveau ». Si ce phénomène n’a rien de nouveau, son effet a été accru par l’augmentation du taux normal.
 
 <!-- p. 25 -->
-<!-- entete-page: — 25 — -->
 
 Au 31 décembre 2016, dernière date pour laquelle des données sont disponibles, ce sont 3,5 % des retraités du régime général qui, d’une année sur l’autre, se voyaient appliquer le taux normal de CSG (1,9 % passant du taux réduit au taux normal, et 1,6 % du taux nul au taux normal).
 
@@ -612,7 +590,6 @@ Comme le relève l’étude d’impact annexée à l’article 11 du PLFSS 2019,
 - Plus de 350 000 foyers seraient ainsi épargnés chaque année des conséquences d’une augmentation provisoire de leur RFR N–2, dont 130 000 passant du taux nul au taux normal. Le coût pour les administrations de sécurité sociale serait de 350 millions d’euros par an, essentiellement au titre des pensions général de l’article 11 du PLFSS 2019, en première lecture : http://www.assemblee-nationale.fr/15/pdf/rapports/r1336-tII.pdf, pages 107 à 113.
 
 <!-- p. 26 -->
-<!-- entete-page: — 26 — -->
 
 de retraites (330 millions, et seulement 20 pour les autres revenus de remplacement). Le gain moyen serait donc élevé, à hauteur de 928 euros par foyer ; il serait supérieur à 1 000 euros pour plus de 40 % des foyers.
 
@@ -639,7 +616,6 @@ B.  DÉTAILS DU DISPOSITIF JURIDIQUE PROPOSÉ
 (1) https://www.elysee.fr/emmanuel-macron/2018/12/10/adresse-du-president-de-la-republique-du-lundi-10- decembre-2018
 
 <!-- p. 27 -->
-<!-- entete-page: — 27 — -->
 
 Il procède tout d’abord à une rédaction globale du III de l’article L. 136-8 du code de la sécurité sociale dans sa version issue de la LFSS 2019. Cette réécriture ne modifie en rien le fond du droit exposé supra, mais se contente d’actualiser les seuils de RFR applicables en 2019, compte tenu de l’inflation.
 
@@ -662,7 +638,6 @@ En revanche, les augmentations successives du taux de CSG en 1997 (+ 1 point) et
 (1) Les seuils prévus au III bis étant revalorisés suivant l’inflation, comme les seuils prévus au III (III ter nouveau). (2) Articles 127 à 135 de la loi n° 90-1168 du 29 décembre 1990. (3) Article 42 de la loi n° 93-859 du 22 juin 1993. (4) Article 2 de la loi n° 93-1352 du 30 décembre 1993. (5) Respectivement par l’article 94 de la loi n° 96-1181 du 30 décembre 1996 de finances pour 1997 et par l’article 80 de la loi n° 97-1269 du 30 décembre 1997 de finances pour 1998.
 
 <!-- p. 28 -->
-<!-- entete-page: — 28 — -->
 
 quasi-intégralement supprimées, et qui elles étaient déductibles de l’assiette de l’IR (1).
 
@@ -679,7 +654,6 @@ Le tableau suivant récapitule les fractions déductibles et non déductibles de
 (1) La déductibilité a également concerné la CSG sur les revenus du capital, qui n’étaient pourtant pas assujettis aux cotisations sociales. (2) Article 37 de la loi n° 2004-1485 du 30 décembre 2004 de finances rectificative pour 2004. (3) Article 9 de la loi n° 2012-1509 du 29 décembre 2012. (4) Loi n° 2017-1837 du 30 décembre 2017.
 
 <!-- p. 29 -->
-<!-- entete-page: — 29 — -->
 
 FRACTIONS DE CSG DÉDUCTIBLES ET NON DÉDUCTIBLES
 
@@ -713,7 +687,6 @@ Le 1° du III du présent article tire les conséquences de l’introduction d�
 (1) Pour plus de précisions, on se reportera utilement au commentaire de l’article 19 du PLFSS 2019, devenu article 26 de la loi définitivement adoptée, par le rapporteur général : http://www.assemblee-nationale.fr/15/pdf/rapports/r1336-tII.pdf, pages 160 à 189.
 
 <!-- p. 30 -->
-<!-- entete-page: — 30 — -->
 
 - en mentionnant au 3° de l’article L. 131-8 le III bis nouveau de l’article L. 136-8 (a) du 1°) ;
 
@@ -744,7 +717,6 @@ L’article 4 prévoit la remise par le Gouvernement d’un rapport sur la reval
 (1) Loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi.
 
 <!-- p. 31 -->
-<!-- entete-page: — 31 — -->
 
 Il s’agit d’un complément de revenu mensuel versé aux travailleurs modestes (1), qu’ils soient salariés, fonctionnaires ou indépendants. La prime combine les caractéristiques des deux dispositifs qu’elle a remplacés :
 
@@ -771,7 +743,6 @@ Toutefois, des mesures législatives ont d’ores et déjà prévu la possibilit
 (1)  La prime d’activité est plafonnée (« point de sortie ») en fonction de la composition du foyer : 1,3 SMIC pour une personne seule, 1,9 SMIC pour un couple mono-actif sans enfant ou une famille monoparentale avec enfant, et 2,4 SMIC pour un couple biactif avec deux enfants.
 
 <!-- p. 32 -->
-<!-- entete-page: — 32 — -->
 
 - l’article 82 du même PLF prévoyait une revalorisation à partir d’avril 2019 qui se serait traduite par une nouvelle bonification maximale au niveau du SMIC de 20 euros par mois, complétée en 2020 puis 2 021 et 2022 pour atteindre 60 euros supplémentaires au total (1) ; modifié en première lecture au Sénat à l’initiative du Gouvernement, cet article prévoit désormais une nouvelle bonification au 1er janvier 2019 qui pourra servir de fondement législatif à un nouveau décret.
 
@@ -796,7 +767,6 @@ https://www.legifrance.gouv.fr/affichTexte.do?cidTexte=JORFTEXT000037460543&fast
 d’euros supplémentaires lors de l’examen en première lecture au Sénat puis de 2 milliards d’euros lors de l’examen en nouvelle lecture à l’Assemblée nationale.
 
 <!-- p. 33 -->
-<!-- entete-page: — 33 — -->
 
 de « recours à la prestation » et son « impact sur le pouvoir d’achat des ménages modestes ».
 
@@ -807,7 +777,6 @@ Le rapporteur salue le souci de transparence dont procède cet article ; il n’
 La commission des affaires sociales a adopté à l’initiative de M. Boris Vallaud et de ses collègues du groupe Socialistes et apparentés, et avis favorable du rapporteur, un amendement supprimant la mention «, le cas échéant, » qui assortissait les possibles préconisations de réforme du rapport.
 
 <!-- p. 35 -->
-<!-- entete-page: — 35 — -->
 
 <!-- tableau id=p035-t175 pages=35 -->
 - **Titre** : ANNEXE : TEXTES SUSCEPTIBLES D’ÊTRE MODIFIÉS À L’OCCASION DE L’EXAMEN DU PROJET DE LOI

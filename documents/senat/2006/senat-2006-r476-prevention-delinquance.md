@@ -48,7 +48,6 @@ Sénat : 433 et 477 (2005-2006)
 Délinquance et criminalité
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -86,7 +85,6 @@ Délinquance et criminalité
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
   - C. PROTÉGER LES MINEURS DES DOCUMENTS À CARACTÈRE PORNOGRAPHIQUE OU PARTICULIÈREMENT VIOLENT — p. 52
@@ -113,7 +111,6 @@ Délinquance et criminalité
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - CHAPITRE IV DISPOSITIONS FONDÉES SUR L’INTÉGRATION — p. 93
@@ -142,7 +139,6 @@ Délinquance et criminalité
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 <!-- sommaire -->
 - • Article 34 (art. 222-12 à 222-14, 222-24, 222-28, 222-30 et 227-26 du code pénal) Circonstance aggravante pour certaines infractions commises sous l’emprise manifeste d’un produit stupéfiant ou en état d’ivresse manifeste — p. 150
@@ -168,7 +164,6 @@ Délinquance et criminalité
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 <!-- sommaire -->
 - TABLEAU COMPARATIF — p. 197
@@ -179,7 +174,6 @@ Délinquance et criminalité
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 # LES CONCLUSIONS DE LA COMMISSION DES LOIS
 
@@ -196,7 +190,6 @@ La commission a approuvé la place dévolue au maire dans ce domaine ainsi que l
 La commission a insisté d’une manière générale sur la nécessité de donner aux acteurs de la prévention les moyens nécessaires à leur action.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 Elle a donc proposé la création d’un fonds interministériel pour la prévention de la délinquance (article additionnel après l’article 2) destinée à regrouper les financements adaptés.
 
@@ -221,7 +214,6 @@ Enfin, la commission a conforté et complété plusieurs des dispositions du pro
 - en réservant la procédure de l’ordonnance pénale à l’usage simple des stupéfiants, l’usage aggravé devant continuer de relever de la procédure devant le tribunal correctionnel (article 46) ;
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 - en retenant pour la nouvelle procédure de « présentation immédiate devant le juge des enfants aux fins de jugement » une désignation plus conforme à la réalité de ce dispositif, « présentation immédiate devant le tribunal pour enfants » (article 38) ;
 
@@ -230,7 +222,6 @@ Enfin, la commission a conforté et complété plusieurs des dispositions du pro
 La commission a adopté le projet de loi ainsi modifié.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -251,7 +242,6 @@ Ce texte est également marqué du sceau du pragmatisme. Il s’agit d’abord d
 Toutefois, au-delà de l’apparente diversité des mesures proposées, le texte présente une forte cohérence autour de plusieurs lignes directrices. La première tient au rôle dévolu au maire en matière de prévention de la délinquance. Le maire, en effet, au plus près des réalités du terrain, apparaît le mieux à même d’animer et de coordonner l’action dans ce domaine. Le souci de mieux agir contre la délinquance des mineurs constitue l’autre axe fondamental du projet de loi. Face à l’aggravation des faits de violence commis par des délinquants de plus en plus jeunes, les instruments actuels de prévention ou de répression semblent dépassés. Le texte présente à cet égard le mérite d’aborder la question dans ses dimensions sociale, sanitaire, éducative et répressive.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 Relever les défis de la prévention implique la mobilisation et la coordination de tous les acteurs concernés. Si aucune loi ne pourra jamais suppléer le défaut de volonté, ce projet de loi permet de déterminer un cadre d’action clarifié pour favoriser une meilleure synergie des forces.
 
@@ -274,7 +264,6 @@ La commission des affaires sociales s’est également saisie pour avis des arti
 [^1]: 1 Voir la liste des personnes auditionnées en annexe.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 Une première définition de la prévention de la délinquance pourrait être « l’ensemble des mesures non pénales permettant d’empêcher la commission d’infractions », par opposition avec la répression de la délinquance.
 
@@ -301,7 +290,6 @@ La prévention peut revêtir des formes très diverses et intervenir à différe
 Tout d’abord, rappelons que la police administrative est sans doute la première forme juridique et historique de la prévention de la délinquance. Elle doit assurer « le bon ordre, la sûreté, la sécurité et la salubrité publiques », selon l’expression consacrée.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Plus récemment a été développé le concept de prévention situationnelle. Ce vocable recouvre une série de politiques et d’actions qui, en jouant sur la rationalité du délinquant potentiel, vise à rendre difficile, risquée ou inintéressante la commission d’une infraction. La prévention situationnelle agit sur l’ordre matériel en intégrant la prise en considération des motifs et des intentions des auteurs d’infractions et de leur perception des circonstances propices.
 
@@ -326,7 +314,6 @@ Le projet de loi, par la diversité de ses dispositions, combine ces différente
 Une politique de prévention de la délinquance efficace suppose l’intervention d’un grand nombre d’acteurs. De ce constat deux priorités peuvent être dégagées : mobiliser et sensibiliser ces acteurs, d’une part, et coordonner leurs actions selon une stratégie d’ensemble, d’autre part. On parle alors de coproduction de sécurité.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Cette stratégie de coproduction de sécurité a été initiée pour la première fois dans les rapports « Peyrefitte » en 19771 et « Bonnemaison » en 19822. C’est notamment à la suite de ce dernier rapport que les premières politiques territorialisées de prévention de la délinquance ont été développées en s’appuyant notamment sur les conseils communaux de prévention de la délinquance (CCPD), ancêtres des conseils locaux de sécurité et de  prévention de la délinquante créés par un décret du 17 juillet 2002.
 
@@ -349,7 +336,6 @@ Cette fonction de pilote devrait se cristalliser au sein des conseils locaux de 
 [^1]: 1 Rapport du Comité d'études sur la violence, la criminalité et la délinquance présidé par Alain Peyrefitte, Garde des Sceaux, « Réponses à la violence » 1977. 2 Rapport de G. Bonnemaison « Face à la délinquance: prévention, répression, solidarité », Commission des maires sur la sécurité, Rapport au Premier ministre, La Documentation Française 1982. 3 Cette expression est utilisée par M. Jean-Charles Froment, professeur de droit public, dans un article paru dans la semaine juridique (n°16-13 avril 2004).
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Créés en 2002, ces conseils ont connu un succès mitigé. 874 communes s’en sont dotées à ce jour. Toutefois, leur dynamisme est extrêmement inégal. Les auditions de votre rapporteur ont montré que beaucoup ne se réunissaient qu’en assemblée plénière une ou deux fois par an ce qui ne permettaient ni d’échanger des informations, ni de coordonner des actions. Ces structures sont tributaires de la bonne volonté de leurs membres. Seuls les CLSPD dotés d’une formation restreinte, de groupes de travail ou d’une cellule de veille ont une réelle efficacité opérationnelle- soit environ un tiers de ces conseils.
 
@@ -366,7 +352,6 @@ Pour tirer les conséquences de l’extension continue des compétences des gard
 Au cours de son audition, M. Gérard Pelletier, président de l’association des maires ruraux de France, a souligné le caractère désuet du titre de gardes champêtres qui ne reflétait plus la nature du travail de ces agents.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 B. LA PROMOTION DE NOUVEAUX INTERVENANTS
 
@@ -385,7 +370,6 @@ Au 5° de l’article 1er, il est prévu que le département « statue sur l’o
 Le 1° de l’article 2 modifie pour sa part l’article L. 121-2 du code de l’action sociale et des familles. Cet article dispose que dans les zones urbaines sensibles, le département participe à trois types d’actions : des actions d’insertion, des actions dites de prévention spécialisée en direction des jeunes et des familles en rupture et des actions d’animation socio-éducatives. Le projet de loi permettrait au département de participer également « aux actions de prévention de la délinquance ».
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 Il pourrait donc, dans ces quartiers, participer directement à toute forme d’actions de prévention de la délinquance engagées par les autres partenaires.
 
@@ -406,7 +390,6 @@ Cette disposition imposera néanmoins aux autorités organisatrices d’intégre
 Par ailleurs, les articles 46 et 47 du projet de loi renforcent les sanctions pénales en cas d’atteintes au domaine ferroviaire et accroissent la faculté pour les agents des exploitants de transports publics dûment assermentés de constater des infractions à la police des chemins de fer ou des transports.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## 4. Chaque citoyen
 
@@ -433,7 +416,6 @@ Concernant précisément ce service civil volontaire, l’article 14 du projet d
 Les violences à l’école ont pris une ampleur inquiétante. Face à cette tendance lourde, de plus en plus de chefs d’établissement n’hésitent plus à se rapprocher des forces de sécurité intérieure pour élaborer des stratégies de lutte contre la délinquance dans et autour des établissements. 1 Créée par la loi du 18 mars 2003 pour la sécurité intérieure, la réserve de la police nationale permet à des policiers retraités de continuer à remplir, ponctuellement, des missions de soutien à la police nationale. 2 Créé par la loi du 31 mars 2006 pour l’égalité des chances, le service civil volontaire est un label regroupant divers projets d’insertion à destination des jeunes mêlant à la fois une formation professionnelle et une sensibilisation aux valeurs civiques. Il s’effectue à plein temps.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Afin de reconnaître cet état de fait et cette nouvelle préoccupation, le 1° de l’article 9 du projet de loi prévoit d’inscrire dans le code de l’éducation que les écoles, les collèges, les lycées et les établissements d’enseignement supérieur « concourent à l’éducation à la responsabilité civique et participent à la prévention de la délinquance ».
 
@@ -452,7 +434,6 @@ A l’échelon intercommunal, le 6° de l’article 1er dispose que lorsqu’un 
 Ce dispositif comporte toutefois une limite majeure, puisque les maires conserveraient l’intégralité de leur pouvoir de police. M. Michel Teulet, président de la commission de la politique de la ville à l’association des maires d’Ile-de-France a notamment fait part de son scepticisme concernant cette disposition estimant que les intercommunalités ne pourront réellement investir le champ de la prévention de la délinquance que lorsqu’elles disposeront de pouvoirs de police.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Dans les relations entre la commune et le département, deux instruments de coordination sont créés.
 
@@ -477,7 +458,6 @@ Dans chaque département, un plan de prévention de la délinquance serait arrê
 Surtout, le projet de loi prévoit que les actions de prévention conduites par les collectivités territoriales et leurs établissements publics, c’est-à-dire pour l’essentiel les communes, devraient être « compatibles avec le plan de prévention de la délinquance ».
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Les associations d’élus ont fait remarquer qu’il y avait un paradoxe à, d’une part, affirmer le rôle de pilote du maire dans ce domaine et, d’autre part, à le soumettre à un examen de compatibilité.
 
@@ -498,7 +478,6 @@ D’ores et déjà, la loi lui reconnaît un droit à l’information. La loi n�
 Comme ont pu l’indiquer lors de leur audition MM. Jean-Pierre Balduyck, représentant de l’association des maires de France, et Michel Teulet, représentant de l’association des maires d’Ile-de-France, en pratique, certains commissaires ou procureurs ne jouent pas le jeu comme ils le devraient. Néanmoins, un cadre légal existe qui autorise de tels échanges d’informations. La relance des CLSPD par le présent projet de loi devrait contribuer à faire entrer dans les habitudes ces bonnes pratiques nécessaires à l’accomplissement par le maire de sa mission de coordination de la prévention de la délinquance. Il ne s’agit pas de tout lui révéler. Mais, sans information, il ne peut rien faire.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 En revanche, en matière d’action sociale ou éducative, aucun cadre légal n’autorise la transmission d’informations à destination du maire, a fortiori si elles proviennent de professionnels de l’action sociale soumis au secret professionnel ou à une obligation de réserve.
 
@@ -517,7 +496,6 @@ Ces propos ne nient pas les avancées des dernières années. Comme l’a rappel
 Les pratiques ont donc commencé à évoluer dans ce sens. C’est pour accompagner et consolider ces changements que l’article 5 du projet de loi met en place un cadre légal sécurisant et autorisant le partage d’informations.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 ## Cet article autorise le partage d’informations à deux niveaux.
 
@@ -544,7 +522,6 @@ A cet égard, le projet de loi n’oblige nullement à communiquer toutes les in
 D’une manière générale, le dispositif du projet de loi reste très général afin de ne pas appliquer sur l’ensemble du territoire un modèle unique qui ne tienne pas compte de la diversité des situations et des pratiques locales. Il fait appel à la liberté et à la responsabilité de chaque travailleur social. Il laisse également toute leur place aux chartes de déontologie en vigueur qui règlent le détail des modalités du partage de l’information.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Une dernière critique fréquente porte sur le choix du maire au lieu du président du conseil général. Pour de nombreux professionnels de l’action sociale, qui pour une majorité d’entre eux sont des agents du département, le président du conseil général est l’autorité légitime en matière d’action sociale.
 
@@ -563,7 +540,6 @@ Toutefois, dans le souci de rassurer les professionnels de l’action sociale et
 Dans le même souci de fournir au maire des informations utiles à la mise en œuvre d’actions propres, l’article 9 du projet de loi prévoit la transmission obligatoire au maire par l’inspecteur d’académie de la liste des élèves domiciliés dans sa commune qui ont fait l’objet d’un avertissement pour absentéisme. L’absentéisme est presque toujours le signe d’un problème : une mauvaise orientation, des difficultés familiales, un mal être, la délinquance.... Selon M. François Giquel, vice-président de la Commission nationale de l’informatique et des libertés (CNIL), environ 80.000 avertissements sont pris chaque année.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 B. LA MISE EN PLACE D’UN « CONTINUUM DE PRISE EN CHARGE »
 
@@ -582,7 +558,6 @@ L’article 6 permet également au maire de proposer aux parents d’un mineur, 
 Complétant ce dispositif, l’article 7 du projet de loi autoriserait le maire à saisir le juge des enfants afin de demander la mise sous tutelle des prestations familiales. Il pourrait à cette occasion proposer au juge que le professionnel désigné comme coordonnateur dans les conditions prévues à l’article 5 du projet de loi soit également le tuteur aux prestations sociales.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Au cours des auditions de votre rapporteur, la critique selon laquelle ces deux articles du projet de loi créeraient de la confusion, voire des redondances, avec les compétences actuellement dévolues au président du conseil général et au juge des enfants en matière de lutte contre l’absentéisme scolaire ou de carence de l’autorité parentale est revenue à de nombreuses reprises.
 
@@ -605,7 +580,6 @@ S’inscrivant dans une démarche de prévention situationnelle, trois articles 
 L’article 10 réaménage les dispositions légales relatives à la réalisation d’une étude de sécurité publique en amont de projets de construction ou d’aménagement d’une certaine taille. Ce dispositif qui date de 1995 n’est jamais entré en application. Une des raisons était l’impossibilité de définir des normes précises en matière de sécurité publique qui soient reproductibles sur tout type de projet urbain ou architectural.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 Le projet de loi en tire les leçons et modifie l’esprit du dispositif. L’étude de sécurité publique devrait être simplement le moyen d’obliger les aménageurs et constructeurs à engager une réflexion sur les enjeux de sécurité publique de leurs projets.
 
@@ -626,7 +600,6 @@ PRÉVENTION DE LA DÉLINQUANCE
 Depuis plusieurs années déjà, le législateur s’efforce de mieux réprimer les violences conjugales. L’élément déterminant de notre arsenal juridique dans ce domaine a été introduit par le nouveau code pénal (entré en vigueur en 1994) avec l’aggravation des peines pour les infractions commises par le conjoint ou le concubin de la victime.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 A l’initiative du Sénat1, la loi n° 2006-399 du 4 avril 2006 renforçant la prévention et la répression des violences au sein du couple ou commises contre les mineurs, adoptée à l’unanimité des deux assemblées, a renforcé de manière très significative le dispositif pénal par :
 
@@ -647,7 +620,6 @@ Conformément aux orientations données par le garde des sceaux, le taux de rép
 [^1]: 1 Voir les rapports de M. Henri de Richemont au nom de la commission des Lois n° 228 (2004-2005) et n° 160 (2005-2006). 2 Cette fédération regroupe une soixantaine d’associations réparties sur tout le territoire national. 3Part des procédures alternatives et des poursuites devant le tribunal rapportée aux affaires poursuivables. 4 Evry, Paris, Bobigny, Créteil, Nanterre, Pontoise, Versailles.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 En amont, les condamnations pour les infractions comportant la circonstance aggravante des faits commis par le conjoint ou le concubin ont également beaucoup augmenté en dix ans : entre 1994 et 2004, elles sont ainsi passées de 656 à 9.030.
 
@@ -672,7 +644,6 @@ Le présent projet de loi se propose pour sa part de compléter l’œuvre légi
 - la possibilité pour les associations de se porter partie civile en cas de délits de provocation aux crimes ou délits d’agression sexuelle ou commis dans le couple (article 16).
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 Votre commission a observé que le Parlement venait d’adopter, le 4 avril dernier, aux termes de débats approfondis et consensuels la loi renforçant la prévention et la répression des violences au sein du couple et que ce texte n’avait pas alors retenu le principe d’une incrimination spécifique de violences habituelles assortie d’une nouvelle aggravation des peines. Elle vous suggère donc de supprimer la mesure proposée par le projet de loi estimant que les niveaux de sanction actuellement prévus devraient être effectivement prononcés ce qui semble loin d’être le cas.
 
@@ -693,7 +664,6 @@ Votre commission vous soumettra un amendement afin de rappeler explicitement que
 [^1]: 1 Voir les rapports de M. François Zocchetto au nom de la commission des Lois n° 171 (2004-2005) et n° 30 (2005-2006).
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ## III. L’AFFIRMATION DE CERTAINES PRIORITÉS
 
@@ -718,7 +688,6 @@ L’admission de la personne est décidée par le directeur d’établissement c
 - des garanties fondées sur la vérification de l’état du patient : un nouveau certificat médical est établi dans les vingt-quatre heures suivant l’admission par un psychiatre de l’établissement d’accueil différent de celui qui a établi le ou les certificats précédents ; un nouveau certificat est établi dans les trois jours précédant l’expiration des quinze premiers jours de l’hospitalisation –au vu de ce certificat, l’hospitalisation peut être maintenue pour une durée maximale d’un mois ; au delà de cette durée, l’hospitalisation peut être maintenue pour des périodes maximales d’un mois renouvelables selon les mêmes modalités. La levée de l’hospitalisation intervient dès qu’un psychiatre de l’établissement certifie que les conditions de l’internement ne sont plus réunies ;
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 - des garanties fondées sur l’information de l’autorité administrative et judiciaire : dès réception du premier certificat établi dans les vingt-quatre heures suivant l’hospitalisation, le directeur de l’établissement informe le préfet et la commission des hospitalisations psychiatriques ; dans les trois jours de l’hospitalisation, le préfet informe les procureurs de la République près le tribunal de grande instance dans les ressorts dans lesquels la personne réside et est hospitalisée ; les certificats médicaux établis ultérieurement sont adressés au préfet, au procureur de la République et à la commission départementale des hospitalisations psychiatriques ; faute de production de ce certificat, la levée d’hospitalisation est acquise.
 
@@ -735,7 +704,6 @@ La décision de l’autorité administrative est assortie de plusieurs garanties
 L’arrêté préfectoral doit être motivé et énoncer avec précision les circonstances qui ont rendu l’hospitalisation nécessaire. Par ailleurs, dans les vingt-quatre heures suivant l’hospitalisation, le directeur de l’établissement transmet un certificat établi par un psychiatre de l’établissement au préfet et à la commission départementale des hospitalisations psychiatriques1.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Ensuite, la loi prévoit un contrôle systématique du bien fondé de l’hospitalisation : dans les quinze jours, puis un mois après l’hospitalisation et au moins une fois par mois, le psychiatre de l’établissement établit, au vu d’un examen médical, un certificat circonstancié qui confirme ou infirme les observations contenues dans le précédent certificat et précise notamment l’évolution de l’état du malade. Dans les trois jours précédant l’expiration du premier mois, le préfet peut prononcer, après avis motivé d’un psychiatre, le maintien de l’hospitalisation pour une nouvelle durée fixée à trois mois. Au delà, le préfet peut maintenir l’hospitalisation pour des périodes de six mois renouvelables selon les mêmes modalités (article L. 3213-4 du code de la santé publique).
 
@@ -754,7 +722,6 @@ En pratique, ces mesures prennent le plus souvent la forme d’une hospitalisati
 [^1]: 1 Cette commission réunit deux psychiatres, un magistrat désigné par le premier président de la Cour d’appel, deux représentants d’associations agréées respectivement de personnes malades et de familles de personnes atteintes de troubles mentaux, ainsi qu’un médecin généraliste.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 L’auteur de la mesure doit en référer dans les vingt-quatre heures au préfet. Celui-ci statue sans délai et peut alors prononcer une hospitalisation d’office si les conditions en sont réunies. Faute de décisions du préfet dans les quarante huit heures, les mesures provisoires sont caduques.
 
@@ -775,7 +742,6 @@ La mission a relevé trois séries de difficultés liées à la mise en œuvre d
 [^1]: 1 Les hospitalisations sous contrainte représenteraient 13 % environ des entrées en hôpital psychiatrique.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 - Les modalités d’échange des informations entre les DDASS (par lesquels transitent et sont gérés l’ensemble des dossiers d’hospitalisation sans consentement) et les préfectures ne sont pas satisfaisantes. Tel est le cas en particulier dans le cadre des vérifications relatives à la réglementation sur la détention d’armes du fait d’une « résistance culturelle des DDASS à communiquer les informations qu’elles détiennent » ;
 
@@ -792,7 +758,6 @@ Ces observations ont conduit la mission à formuler trois séries de proposition
 - la clarification du rôle des acteurs de terrain. Prenant acte de la place prise par les mesures d’urgence en matière d’hospitalisation d’office et du rôle d’initiative qui revient, en pratique, aux maires, la mission suggère d’accorder au maire la compétence initiale pour prononcer l’hospitalisation d’office, le préfet devant la confirmer dans le délai de soixante-douze heures ;
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 - une meilleure prise en compte des impératifs de sécurité publique en particulier par un contrôle plus rigoureux des sorties d’essai et par la mise en place d’un fichier national automatisé des hospitalisations d’office.
 
@@ -815,7 +780,6 @@ Enfin, le projet de loi corrige une anomalie juridique en appliquant au classeme
 Au cours des auditions de votre rapporteur, les représentants des médecins psychiatres, des (ex)patients en psychiatrie et des amis et familles des malades ont exprimé les préoccupations que leur inspiraient ces dispositions.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Les réserves portent moins sur le fond des mesures que sur le choix de la méthode. En premier lieu, plusieurs des interlocuteurs de votre rapporteur se sont émus de l’insertion de dispositions concernant l’hospitalisation d’office dans un projet de loi portant sur la prévention de la délinquance. Il convient cependant, sur ce point, de lever tout malentendu : la personne placée sous le régime de l’hospitalisation d’office ne doit jamais être assimilée à un délinquant.
 
@@ -838,7 +802,6 @@ Les consommateurs encourent en effet une peine d’un an d’emprisonnement et 3
 [^1]: 1 Initialement prévue à l’article L. 628-1 du code de la santé publique et depuis déplacée aux articles L. 3413-1 à L. 3413-3 du code de la santé publique.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Cependant, le nombre d’injonctions thérapeutiques décidées par les procureurs de la République en 2004, dernière statistique connue, reste limité : 4.568, alors qu’il était de 8.052 en 1997. Ce chiffre apparaissait d’ailleurs déjà très faible au regard des 58.000 interpellations pour usage illicite de stupéfiants intervenues dans le même temps.
 
@@ -861,7 +824,6 @@ L’injonction thérapeutique ne semblant pas en mesure d’intégrer des préoc
 [^1]: 1 Drogue : l’autre cancer ; rapport n° 321 (2002-2003) de la commission d’enquête sur la politique nationale de lutte contre les drogues illicites, Mme Nelly Olin, présidente, M. Bernard Plasait, rapporteur. 2 Circulaire du 12 mai 1987 préconisant l’injonction thérapeutique pour les usagers d’habitude présentant des signes d’intoxication ou déjà interpellés pour des faits analogues ; circulaire du 9 février 1993 visant à généraliser sur l’ensemble du territoire national le recours à l’injonction thérapeutique afin d’insérer l’action de la justice dans une perspective socio-médicale ; circulaire interministérielle du 14 janvier 1993 visant à généraliser le recours à l’injonction thérapeutique pour les usagers de stupéfiants n’ayant pas commis d’autre infraction ; circulaire interministérielle du 28 avril 1995; circulaire du 17 juin 1999.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 - En outre, l’injonction thérapeutique proprement dite n’intervient qu’au stade de l’alternative aux poursuites, alors qu’il serait nécessaire de prévoir une orientation sanitaire ou psychosociale, quelle que soit la sanction pénale par ailleurs, à tout stade de la procédure. La distinction opérée avec les obligations de soin, qui interviennent aux stades sentenciel et postsentenciel, parait à cet égard assez artificielle.
 
@@ -893,7 +855,6 @@ POUR USAGE DE STUPÉFIANTS (MAJEURS ET MINEURS)
 [^1]: 1 Rapport de l’OFDT sous la direction de MM. Michel Setbon, Olivier Guérin, Serge Karsenty et Pierre Kopp.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 - Au regard de ces chiffres, la commission d’enquête sénatoriale avait estimé que l’objectif d’orientation socio-sanitaire –certes louable- s’était avant tout traduit par une diminution de la répression de l’usage de produits stupéfiants, particulièrement dommageable s’agissant des mineurs.
 
@@ -916,7 +877,6 @@ Afin de pallier l’absence de relations entre les magistrats et la DDASS, le pr
 Par ailleurs, l’injonction thérapeutique pourra désormais être prononcée non seulement par le procureur de la République, mais également par le juge d’instruction et le juge des enfants à l’encontre des personnes majeures et mineures mises en examen, ainsi que par la juridiction de 1 Une amende modulable jusqu’à concurrence de 1.500 euros pouvant être prononcée (article 131-13 du code pénal). 2 En complétant les peines complémentaires pouvant être proposées (article 131-14 du code pénal) par une obligation de soins ou d’orientation vers une structure psychosociale.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 jugement, à titre de peine complémentaire ou comme modalité d’exécution d’un sursis avec mise à l’épreuve ou d’un sursis assorti de l’obligation d’accomplir un travail d’intérêt général.
 
@@ -937,7 +897,6 @@ S’inspirant des dispositions du code de la route prévues en matière de condu
 Votre commission vous propose de prévoir des peines complémentaires identiques et remaniées en cas d'usage de stupéfiants aggravé ou de refus de se soumettre à des épreuves de dépistage, et en particulier de supprimer la possibilité de prononcer des permis blancs, c’est-à-dire autorisant la conduite dans un cadre professionnel, par coordination avec les dispositions en vigueur et, a fortiori, puisque l'infraction a été commise dans un cadre professionnel.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 - L’aggravation des sanctions en cas de provocation de mineurs à l’usage ou au trafic de produits stupéfiants
 
@@ -958,7 +917,6 @@ Le projet de loi prévoit également d’étendre le champ d’application de la
 Cette procédure simplifiée uniquement écrite et sans audience, qui ne permet pas le prononcé de peines d’emprisonnement, parait tout à fait adaptée s’agissant d’un contentieux de masse comme l’usage de produits stupéfiants (près de 90.000 interpellations par an).
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 En revanche, votre commission vous propose d’exclure de cette procédure peu pédagogique le délit d’usage de produits stupéfiants lorsqu’il est le fait d’une personne dépositaire de l’autorité publique ou chargée d’une mission de service public.
 
@@ -977,7 +935,6 @@ Il s’agit des violences ayant entraîné une incapacité totale de travail pen
 Votre commission vous propose de supprimer la référence à l’article 222-14 du code pénal, qui parait sans objet, cette infraction constituant déjà une circonstance aggravante.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 - La réintroduction de dispositions sur les « coups d’achat »
 
@@ -1000,7 +957,6 @@ Lors de son audition par votre rapporteur, M. Alain Bauer, président de l’obs
 [^1]: 1 Délinquance des mineurs – « La République en quête de respect », MM. Jean-Pierre Schosteck, président, Jean-Claude Carle, rapporteur, commission d’enquête sur la délinquance des mineurs, rapport du Sénat n° 340, 2001-2002.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 (193.663 sur un total de 800.000 mis en cause). En 2005, les mineurs représentent plus de 30 % des mis en cause pour atteinte aux biens (s’agissant des vols à la tire, des vols de deux roues ou des dégradations de biens publics, ils représentent la moitié des mis en cause).
 
@@ -1017,7 +973,6 @@ Le Conseil constitutionnel avait toutefois précisé que la législation antéri
 [^1]: 1 Conseil constitutionnel, décision n° 2002-461 DC du 29 août 2002.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Tel est donc le cadre constitutionnel dans lequel le législateur peut intervenir.
 
@@ -1032,7 +987,6 @@ En premier lieu, la composition pénale dont votre commission avait pu mesurer l
 Le texte étend en outre les possibilités de contrôle judiciaire aux mineurs de treize à seize ans passibles d’une peine de sept ans d’emprisonnement même si ces derniers n’ont pas fait l’objet de mesures 1 Juger vite, juger mieux ? Les procédures rapides de traitement des affaires pénales, état des lieux, MM. Laurent Béteille, président, François Zocchetto, rapporteur, rapport du Sénat n° 17, 2005-2006.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 éducatives antérieures. Il diversifie également les mesures susceptibles de leur être appliquées dans le cadre du contrôle judiciaire (limitées en l’état du droit au seul placement dans un centre éducatif fermé) (article 37).
 
@@ -1053,7 +1007,6 @@ Le projet de loi prévoit enfin la possibilité de placer en centre éducatif fe
 Certains des magistrats entendus par votre rapporteur ont souligné qu’une réforme d’ensemble de l’ordonnance de 1945 s’imposerait tôt ou tard. En effet, le texte initial a fait l’objet de vingt-trois modifications depuis son adoption et présente désormais une grande complexité. Surtout si, dans le domaine du droit pénal applicable aux mineurs délinquants, la France semblait, en 1945, à l’avant garde des autres nations, elle a pris désormais beaucoup de retard.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 Plusieurs des notions contenues dans l’ordonnance 1945 paraissent obsolètes alors même que les grands principes modernes inspirés des textes internationaux auxquels la France a souscrit (proportionnalité de la sanction, égalité des chances, non discrimination, intérêt supérieur de l’enfant) n’y figurent pas. Mme Cécile Petit, avocat général à la Cour de cassation, ancienne directrice de la protection judiciaire de la jeunesse, a ainsi appelé de ses vœux une véritable charte pour l’enfance, un texte qui soit réellement porteur d’un souffle nouveau.
 
@@ -1076,7 +1029,6 @@ B. LA RÉPRESSION DES CONDUCTEURS ÉTRANGERS
 Le développement des contrôles radars automatisés a permis de réaliser des progrès déterminants dans la lutte contre l’insécurité routière. Toutefois, les conducteurs étrangers « flashés » pour excès de vitesse échappent à la répression, car ils ne paient pas dans leur immense majorité les amendes forfaitaires qui leur sont adressées. Or, près de 15 % des excès de vitesse relevés par les radars automatisés concernent des véhicules immatriculés à l’étranger.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 Les automobilistes étrangers ressentent un sentiment d’impunité, qui est d’autant plus insupportable aux automobilistes français que la généralisation des radars a considérablement renforcé la sévérité et l’efficacité de la répression à leur encontre.
 
@@ -1097,7 +1049,6 @@ D. DES SANCTIONS ADAPTÉES AUX MINEURS
 - Le projet de loi prévoit qu’un stage de responsabilité parentale pourra également être prononcé dans le cadre d’une mesure alternative aux poursuites (article 41-1 du code de procédure pénale).
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Ce stage pourra également être prononcé à titre de peine complémentaire en cas d’atteintes volontaires à l’intégrité de la personne (article 222-45 du code pénal), de mise en danger d’autrui (article 223-18 du code pénal), d’atteintes aux libertés des personnes (article 224-9 du code pénal), de traite des êtres humains, de proxénétisme, de recours à la prostitution de mineurs ou de personnes particulièrement vulnérables et d’exploitation de la mendicité (article 225-20 du code pénal), d’atteintes aux mineurs et à la famille (article 227-29 du code pénal), de recel (article 321-9 du code pénal), d’incitation d’un mineur à boire jusqu’à l’ivresse (article L. 3353-4 du code de la santé publique), et d’infractions à la législation sur les débits de boissons (article L. 3355-3 du code de la santé publique).
 
@@ -1122,7 +1073,6 @@ Par ailleurs, le texte prévoit aussi d’assouplir les conditions applicables a
 Au bénéfice de l’ensemble de ces observations et sous réserve des amendements qu’elle vous soumet, votre commission vous propose d’adopter le projet de loi.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -1149,7 +1099,6 @@ En revanche, le présent article et, de manière générale, le projet de loi n�
 Le 1° de cet article prévoit que le maire concourt par son pouvoir de police à l’exercice des missions de prévention de la délinquance. L’article L. 2211-1 du code général des collectivités territoriales (CGCT) dispose déjà que ce pouvoir de police concourt à l’exercice des missions de sécurité 1 Cette expression est utilisée par M. Jean-Charles Froment, professeur de droit public, dans un article paru dans la semaine juridique (n°16-13 avril 2004).
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 publique. Le maire pourra donc justifier le recours à ces pouvoirs de police en invoquant la prévention de la délinquance. Toutefois, les objectifs de la police municipale fixés par l’article L. 2212-2 du CGCT restent inchangés : « La police municipale a pour objet d’assurer le bon ordre, la sûreté, la sécurité et la salubrité publiques ».
 
@@ -1170,7 +1119,6 @@ A cet égard, votre commission vous soumet un amendement de cohérence suppriman
 [^1]: 1 Décret n° 2002-999 du 17 juillet 2002. 2 Les CLSPD devenant obligatoire pour ces communes, il est nécessaire de passer par la loi en vertu du principe de libre administration des collectivités territoriales.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Il faut remarquer que la coprésidence du CLSPD de Paris constituerait une nouveauté. Le décret du 17 juillet 2002 avait créé à Paris un conseil parisien de sécurité et de prévention de la délinquance. A la différence des CLSPD de droit commun, ce conseil devait être présidé conjointement par le préfet de police, le maire de Paris et le procureur de la République. Le décret n° 2006-665 du 7 juin 2006 relatif à la réduction du nombre et à la simplification de la composition des diverses commissions administratives a abrogé les dispositions relatives au conseil parisien de sécurité et de prévention de la délinquance. Il lui a substitué le conseil départemental de la prévention de la délinquance, d’aide aux victimes et de lutte contre la drogue présidé par les mêmes autorités.
 
@@ -1189,7 +1137,6 @@ Le 6° du présent article prévoit que lorsqu’un établissement public de coo
 [^1]: 1 Art. L. 5211-9-2 du CGCT. 2 Voir le rapport d’information n° 3199 de M. Alain Gest, député, sur l’application de la loi du 13 août 2004, fait au nom de la commission des lois de l’Assemblée nationale (juillet 2006).
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 Ce dispositif comporte toutefois une limite majeure, puisque les maires conserveraient l’intégralité de leur pouvoir de police. Tout en approuvant une telle disposition, votre rapporteur estime que la création d’un CISPD ne prendra une nouvelle dimension que lorsque le président de l’EPCI pourra exercer en propre un pouvoir de police. Toutefois, les auditions conduites par votre rapporteur ont montré qu’une telle évolution n’était pas souhaitée par l’ensemble des associations de maires.
 
@@ -1208,7 +1155,6 @@ Le projet de loi prévoit en effet que les actions de prévention conduites par 
 [^1]: 1 Les articles L. 5215-20 et L. 5216-5 du CGCT disposent respectivement que les communautés urbaines et les communautés d’agglomération exercent de plein droit la compétence relative aux dispositifs locaux de prévention de la délinquance.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 Les associations d’élus ont fait remarquer qu’il y avait un paradoxe à, d’une part, affirmer le rôle de pilote du maire dans ce domaine et, d’autre part, à le soumettre à un examen de compatibilité.
 
@@ -1233,7 +1179,6 @@ Cela signifie que si un département souhaite mener des actions de prévention d
 Ces dispositions et celles de l’article 2 du projet de loi doivent se lire concomitamment. Le 1° de l’article 2 permet au département de participer, dans les zones urbaines sensibles, à des actions de prévention de la délinquance, y compris des actions ne relevant pas obligatoirement de l’action sociale. Enfin, le 2° de ce même article facilite la délégation par le département à une commune de tout ou partie de ses compétences en matière d’action sociale.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Dans ce contexte, la convention prévue au 5° du présent article pourrait être conçue comme une première étape avant une délégation plus complète des compétences aux communes. Votre commission vous soumet un amendement purement rédactionnel.
 
@@ -1260,7 +1205,6 @@ L’article L. 121-2 du code de l’action sociale et des familles dispose que, 
 Le 1° du présent article ajoute à cette liste « les actions de prévention de la délinquance ». Le département pourrait donc, dans ces quartiers, participer à toute forme d’actions de prévention de la délinquance, y compris celles qui ne revêtiraient pas un aspect social.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Par ailleurs, rappelons que l’article premier du projet de loi (5°) tend à faire de la prévention de la délinquance l’un des aspects de l’action sociale dont le département est le principal maître d’œuvre.
 
@@ -1281,7 +1225,6 @@ Par souci de cohérence, votre commission vous soumet un amendement calquant la 
 Votre commission vous propose d’adopter l’article 2 ainsi modifié.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Article additionnel après l’article 2 Création d’un Fonds pour la prévention de la délinquance
 
@@ -1302,7 +1245,6 @@ La création de ce Fonds répond à un triple objectif :
 [^1]: 1 En particulier le comité départemental de sécurité, présidé par le préfet et le procureur de la république, chargé de veiller à la cohérence de l’action des services de l’Etat en matière de sécurité et de suivre l’activité des CLSPD.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Les moyens ainsi identifiés pourraient financer :
 
@@ -1331,7 +1273,6 @@ Le projet de loi complète ce dispositif en prévoyant que « les autorités org
 Ces dispositions viennent consacrer par la loi un état de fait. Les exploitants de transports collectifs de personnes mettent déjà en œuvre, sous l’impulsion des autorités organisatrices de transports, des moyens importants pour renforcer la sécurité des usagers. Ainsi, la RATP a équipé l’ensemble de ces bus de systèmes de vidéosurveillance. La RATP et la SNCF sont autorisées par la loi à disposer de services internes de sécurité1.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Plus généralement, les autorités organisatrices de transports collectifs (bus, tramway ou train) sont désormais quasi-systématiquement associées à la conclusion des contrats locaux de sécurité. Elles participent le cas échéant au conseil local de sécurité et de prévention de la délinquance. Des conventions organisent par exemple les modalités de l’intervention rapide des services de police ou de gendarmerie ainsi que de la police municipale en cas de signalement par un conducteur d’un incident à bord de son véhicule.
 
@@ -1358,7 +1299,6 @@ En effet, le parquet, par le rôle qui lui est reconnu pour décider d’engager
 [^1]: 1 Voir le commentaire de l’article 46 du projet de loi.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Néanmoins, ses responsabilités dans plusieurs procédures précises (contrôle judiciaire et détention provisoire, par exemple) se rattachent directement à la prévention des infractions.
 
@@ -1385,7 +1325,6 @@ Votre commission vous propose d’adopter l’article 4 ainsi modifié.
 [^1]: 1 Loi du 9 mars 2004 portant adaptation de la justice aux évolutions de la criminalité.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 # CHAPITRE II DISPOSITIONS DE PRÉVENTION FONDÉES SUR L’ACTION SOCIALE ET ÉDUCATIVE
 
@@ -1408,7 +1347,6 @@ A ces obstacles juridiques viennent se surajouter les cloisonnements administrat
 Pourtant des avancées ont été constatées ces dernières années. Comme l’a rappelé lors de son audition M. Didier Dubasque, secrétaire national de l’Association nationale des assistants de service social (ANAS), l’image de l’assistant social travaillant seul est complètement dépassée, chaque cas requérant presque toujours plusieurs intervenants. De plus, de nombreux départements ont développé des chartes de confidentialité ou de déontologie définissant les conditions dans lesquelles des informations à caractère secret peuvent être échangées.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 Mais, si ces pratiques sont tolérées par l’autorité judiciaire car elles visent à améliorer la détection des situations graves et la protection des personnes vulnérables, elles restent à la merci d’actions pénales intentées pour non respect du secret professionnel.
 
@@ -1431,7 +1369,6 @@ Le second permettrait la communication au maire d’informations à caractère c
 Afin de faire vivre le partage d’informations, le projet de loi prévoit que le maire est informé lorsque la gravité des difficultés sociales, éducatives 1 Rapport n° 393 (2005-2006)
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 ou matérielles d’une personne ou d’une famille appelle l’action de plusieurs intervenants1. Il permet également au maire de désigner parmi ces professionnels un coordonnateur après consultation du président du conseil général.
 
@@ -1456,7 +1393,6 @@ Dans le souci de rassurer les professionnels de l’action sociale et de renforc
 [^1]: 1 La catégorie des intervenants est plus large que celle des professionnels de l’action sociale. Un enseignant ou un bénévole d’une association est un intervenant, mais n’est pas un professionnel de l’action sociale. Il n’est notamment pas soumis au secret professionnel. Il ne pourrait donc pas être nommé coordonnateur.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 - précisant que le maire et le président du conseil général sont également tenus au secret lorsque des informations confidentielles leur sont transmises de la sorte.
 
@@ -1485,7 +1421,6 @@ La préoccupation exprimée par l’article 5 du projet de loi de permettre le p
 Il aurait également la faculté de proposer au maire de demander à la caisse d’allocations familiales de mettre en place, en faveur de la famille, un dispositif d’aide à la gestion des prestations familiales. Ce dispositif se mettrait en place sans préjudice de la procédure de mise sous tutelle des prestations familiales prévue par l’article L. 552-6 du code de la sécurité sociale.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 Pour permettre à ce conseil d’être un lieu d’écoute où des informations confidentielles pourraient être échangées, l’ensemble des informations échangées en son sein seraient soumises au secret professionnel.
 
@@ -1502,7 +1437,6 @@ L’article L. 141-2 permettrait au maire de proposer aux parents d’un mineur,
 [^1]: 1 A l’exception de celui arrêtant la liste des représentants de l’Etat susceptibles de participer au CDDF. 2 L'article L. 222-4-1 du code de l'action sociale et des familles crée le contrat de responsabilité parentale. Celui-ci est mis en oeuvre par le département en cas d'absentéisme scolaire, de trouble porté au fonctionnement d'une école ou de toute autre difficulté liée à une carence de l'autorité parentale. Ce contrat est proposé par le président du conseil général soit de sa propre initiative, soit sur saisine de l'inspecteur d'académie, du préfet, du chef d'établissement, du directeur des prestations familiales ou du maire. 3 Voir l’exposé général page 28. 4 L’article 9 du projet de loi prévoit la transmission au maire par l’inspecteur d’académie des avertissements adressés aux familles pour absentéisme scolaire.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Un très grand nombre de mairie a déjà mis en place des initiatives de ce genre. Les communes ont le droit au titre de leur compétence générale de développer des actions d’aide à la parentalité. Le projet de loi ne va pas au-delà. Il n’oblige pas les maires à proposer un accompagnement parental.
 
@@ -1529,7 +1463,6 @@ Afin de renforcer la complémentarité de ce nouveau dispositif avec ceux exista
 - à prévoir l’information de l’inspecteur d’académie, du chef d’établissement d’enseignement, du directeur de l’organisme débiteur des 1 D’autant que le département pourra être représenté au sein du conseil pour les droits et devoirs des familles.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 prestations familiales, du procureur de la République et du préfet lorsqu’un accompagnement parental est mis en place. Le projet de loi prévoit uniquement l’information du président du conseil général. Il est apparu judicieux pour votre commission qu’en soient également informées l’ensemble des autorités habilitées à saisir le président du conseil général en vue de la conclusion d’un contrat de responsabilité parentale.
 
@@ -1556,7 +1489,6 @@ Aux termes de l’article L. 552-6 du code de la sécurité sociale, le juge des
 [^1]: 1 Voir le commentaire sous l’article 7 du projet de loi.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 La principale autorité de saisine du juge des enfants est le président du conseil général. La loi n° 2006-396 du 31 mars 2006 pour l’égalité des chances a consacré le rôle central du département en matière de soutien à la parentalité et de lutte contre l’absentéisme scolaire. Il propose aux parents la signature d’un contrat de responsabilité parentale de sa propre initiative ou sur saisine de l’inspecteur d’académie, du maire, du chef d’établissement d’enseignement, du préfet ou du directeur de l’organisme débiteur des prestations familiales.
 
@@ -1577,7 +1509,6 @@ En second lieu, cet article tend à réformer en profondeur la procédure de mis
 [^1]: 1 Voir le rapport n° 393 (2005-2006) de notre collègue André Lardeux au nom de la commission des affaires sociales.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Selon le rapport de la commission des affaires sociales du Sénat, ce transfert vers le code civil est l’occasion de modifier le dispositif de la tutelle aux prestations familiales sur trois points.
 
@@ -1600,7 +1531,6 @@ Un lien peut être fait entre cette saisine et l’article 6 du projet de loi. C
 A l’occasion de cette saisine, le présent article ajoute que le maire pourrait, en sa qualité de président du conseil pour les droits et les devoirs des familles et conjointement avec la caisse d’allocations familiales, proposer au juge des enfants que le professionnel coordonnateur de la commune soit désigné pour exercer la tutelle aux prestations sociales. L’expression « professionnel coordonnateur de la commune » renvoie à l’article 5 du projet de loi qui prévoit la nomination par le maire d’un coordonnateur parmi des professionnels de l’action sociale intervenant auprès d’une même personne. Il ne s’agit pas obligatoirement d’un agent de la commune
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Le projet de loi précise que la désignation du coordonnateur comme tuteur constituent une dérogation au 2° de l’article L. 167-5 du code de la sécurité sociale qui pose le principe de l’agrément des tuteurs.
 
@@ -1623,7 +1553,6 @@ Cet article tend à autoriser le maire à procéder verbalement à un rappel à 
 Comme l’ont indiqué l’ensemble des associations de maires, une grande majorité d’entre eux ont déjà recours à cette pratique qui consiste pour parler familièrement « à remonter les bretelles » en cas d’incivilités ou de petites dégradations. N’importe quelle personne peut d’ailleurs en faire de même.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Dans cet exercice, le maire joue de son autorité morale qui reste très forte, particulièrement dans les villes petites et moyennes. De l’avis de tous, cette pratique est efficace dans un grand nombre de cas, même s’il ne faut bien sûr pas se bercer d’illusion quant à son impact sur des délinquants récidivistes. L’autorité morale du maire est parfois plus immédiatement efficace que celle du juge.
 
@@ -1650,7 +1579,6 @@ Cet article regroupe l’ensemble des dispositions modifiant le code de l’édu
 Les violences à l’école ont pris une ampleur inquiétante. Le logiciel Signa de recensement des phénomènes de violence à l’école a été mis en place à la rentrée scolaire 2001-2002. Il couvre l’ensemble des collèges et lycées publics et des circonscriptions du premier degré. Toutefois, les statistiques sont partielles, certains établissements refusant de recenser l’ensemble des faits de violence.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 Selon ce logiciel, 80.000 incidents ont été signalés en 2004-2005 : les établissements ayant répondu à l’enquête ont déclaré en moyenne 14 incidents. Le nombre moyen de signalements est en légère augmentation par rapport à l’année précédente : + 1 %. Cette petite hausse fait suite à celle beaucoup plus importante (+ 12 %) qui avait été enregistrée en 2003-2004 par rapport à 2002-2003.
 
@@ -1669,7 +1597,6 @@ Votre commission vous soumet un amendement y substituant des actions de formatio
 [^1]: 1 L’article 3 tend également à y associer les régions en leur qualité d’autorité organisatrice de transports collectifs de voyageurs.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 ## 2. Lutter contre l’absentéisme scolaire
 
@@ -1694,7 +1621,6 @@ Toutefois, en pratique, le maire n’a pas toujours les moyens de dresser cette 
 [^1]: 1 L’article L. 131-2 du code de l’éducation dispose qu’un service public de l’enseignement à distance est organisé notamment pour assurer l’instruction des enfants qui ne peuvent être scolarisés dans une école ou dans un établissement scolaire.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Afin de faciliter l’établissement de cette liste, le projet de loi tend à autoriser le maire à mettre en œuvre un traitement automatisé de données à caractère personnel aux fins de recensement des enfants soumis à l’obligation scolaire et d’amélioration du suivi de l’obligation d’assiduité scolaire.
 
@@ -1711,7 +1637,6 @@ L’article L. 131-8 dispose que lorsqu’un enfant manque momentanément la cla
 Les autres motifs sont appréciés par l’inspecteur d’académie. Celui-ci peut consulter les assistantes sociales agréées par lui, et les charger de conduire une enquête, en ce qui concerne les enfants présumés réfractaires. L’inspecteur d’académie adresse un avertissement aux personnes responsables de l’enfant et leur rappelle les sanctions pénales encourues1. C’est notamment le cas lorsque l’enfant a manqué la classe sans motif légitime ni excuses valables au moins quatre demi-journées dans le mois. Selon M. François Giquel, vice-président de la Commission nationale de l’informatique et des libertés (CNIL), environ 80.000 avertissements sont pris chaque année.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 L’inspecteur d’académie saisit le président du conseil général des situations qui lui paraissent justifier la mise en place d’un contrat de responsabilité parentale2 prévu à l’article L. 222-4-1 du code de l’action sociale et des familles.
 
@@ -1728,7 +1653,6 @@ Votre commission des lois vous propose d’adopter l’article 9 ainsi modifié.
 [^1]: 1 L’article R. 624-7 du code pénal puni d’une amende prévue pour les contraventions de 4ème classe « le fait, pour l'un ou l'autre parent d'un enfant soumis à l'obligation scolaire ou pour toute personne exerçant à son égard l'autorité parentale ou une autorité de fait de façon continue, après avertissement donné par l'inspecteur d'académie et mise en oeuvre des procédures définies à l'article R. 131-7 du code de l'éducation, de ne pas imposer à l'enfant l'obligation d'assiduité scolaire sans faire connaître de motif légitime ou d'excuse valable ou en donnant des motifs d'absence inexacts ». 2 Voir le commentaire de l’article 6 du projet de loi.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 # CHAPITRE III DISPOSITIONS TENDANT À LIMITER LES ATTEINTES AUX BIENS ET À PRÉVENIR LES TROUBLES DE VOISINAGE
 
@@ -1755,7 +1679,6 @@ M. Bernard Figiel, président du conseil national de l’ordre des architectes, 
 [^1]: 1 Article 11 de cette loi. 2 Voir en particulier l’étude réalisée par l’IHESI (Institut des hautes études de la sécurité intérieure et actuel INHES) en février 1997 et intitulé « Grands équipements urbains et sécurité ».
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 Quelques principes peuvent guider la réflexion : la visibilité, la lisibilité, le contrôle naturel de l’accès, la territorialité afin de permettre l’appropriation des lieux par les usagers, la socialisation de l’espace afin de favoriser la fréquentation de l’espace…
 
@@ -1778,7 +1701,6 @@ Le droit en vigueur dispose que doivent être précédés d’une étude les pro
 [^1]: 1 La prévention dite situationnelle s’appuie sur l’identification des situations propices à la délinquance et vise à agir sur la rationalité du délinquant potentiel en modifiant, notamment, l’environnement physique.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 Selon les informations recueillies par votre rapporteur, le projet de décret d’application ne devrait rendre obligatoire l’étude de sécurité publique que pour les très grosses opérations d’urbanisme, notamment les établissements recevant du public de première catégorie (capacité d’accueil supérieure à 1.500 personnes). Ce champ relativement restreint ne devrait pas empêcher qu’un dialogue se noue entre les concepteurs et les autorités sur des projets plus petits, mais dont la nature pose des difficultés particulières.
 
@@ -1795,7 +1717,6 @@ De cette nouvelle disposition, on peut comprendre a contrario que, dans tous les
 [^1]: 1 Selon l’article R. 123-2 du code de la construction et de l’habitation, « constituent des établissements recevant du public tous bâtiments, locaux et enceintes dans lesquels des personnes sont admises soit librement, soit moyennant une rétribution ou une participation quelconque ou dans lesquels sont tenues des réunions ouvertes à tout venant ou sur invitation, payantes ou non. Sont considérées comme faisant partie du public toutes les personnes admises dans l’établissement à quelque titre que ce soit, en plus du personnel ». Cela regroupe un très grand nombre d'établissements comme les cinémas, théâtres, magasins (de l'échoppe à la grande surface), bibliothèques, écoles, universités, hôtels, restaurants, hôpitaux...
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 Concernant la commission compétente qui serait amenée à émettre un avis sur l’étude, il pourrait s’agir soit d’une commission ad hoc, soit de la commission consultative départementale de la protection civile compétente en matière de protection contre l’incendie et la panique. Cette question relève du pouvoir réglementaire.
 
@@ -1814,7 +1735,6 @@ En raison de la nature potentiellement sensible de ces études qui peuvent mettr
 Sous réserve d’un amendement rédactionnel, votre commission des lois vous propose d’adopter l’article 10 ainsi modifié.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Article 11 (art. 25, 26, 26-1 et 26-2 de la loi n° 65-557 du 10 juillet 1965) Règles de vote des investissements de sécurité dans les copropriétés
 
@@ -1835,7 +1755,6 @@ Le projet de loi comporte néanmoins une disposition complémentaire par rapport
 [^1]: 1 Voir le compte-rendu des débats de la séance du 3 mai 2006 (débats sur l’article additionnel après l’article 19 A). 2 Voir le rapport n° 3089 (Assemblée nationale-XIIème) de M. Gérard Hamel, député, sur le projet de loi portant engagement national pour le logement.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 La distinction entre les notions de « fermeture totale » et d’ « ouverture matérielle » est subtile, voire obscure. En outre, elle crée des règles différentes de majorité qui ne sont pas de nature à simplifier le fonctionnement des copropriétés.
 
@@ -1868,7 +1787,6 @@ Le 1° du présent article tend à insérer un nouvel article L. 121-4-1 dans le
 Le développement des contrôles radars automatisés a permis de réaliser des progrès déterminants dans la lutte contre l’insécurité routière. Toutefois, les conducteurs étrangers « flashés » pour excès de vitesse échappent à la répression, car ils ne paient pas dans leur immense majorité les amendes forfaitaires qui leur sont adressées (si les accords bilatéraux avec les Etats étrangers permettent de connaître leur adresse). Il n’existe pas encore de conventions permettant l’exécution forcée de ces amendes par les autorités étrangères. Or, près de 15 % des excès de vitesse relevés par les radars automatisés concernent des véhicules immatriculés à l’étranger1.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Les automobilistes étrangers ressentent un sentiment d’impunité, qui est d’autant plus insupportable aux automobilistes français que la généralisation des radars a considérablement renforcé la sévérité et l’efficacité de la répression à leur encontre.
 
@@ -1889,7 +1807,6 @@ En premier lieu, l’infraction commise doit être une contravention mentionnée
 [^1]: 1 Données issues du Comité interministériel de la sécurité routière du 6 juillet 2006.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 En deuxième lieu, l’étranger doit avoir été condamné définitivement, c’est-à-dire que l’avis d’amende forfaitaire majorée a été adressé par lettre recommandée au titulaire du certificat d’immatriculation à son domicile et qu’il n’a pas été procédé, dans le délai de quatre mois à compter de sa date d’envoi, au paiement de l’amende ou à une réclamation. Cette nouvelle procédure ne vaudrait donc que dans les cas où il est possible de connaître l’adresse du titulaire du certificat d’immatriculation.
 
@@ -1912,7 +1829,6 @@ Les articles L. 325-1 à L. 325-13 du code de la route sont relatifs à l’immo
 [^1]: 1 Articles 530 et 530-2-1 du code de procédure pénale.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Le 2° du présent article modifierait l’article L. 325-7 afin de faire passer de quarante-cinq à trente jours le délai à l’expiration duquel les véhicules laissés en fourrière sont réputés abandonnés à compter de la mise en demeure faite au propriétaire d’avoir à retirer son véhicule.
 
@@ -1937,7 +1853,6 @@ Ce dispositif ne bouleverse pas l’équilibre de la législation dans ce domain
 Le 4° du présent article tend à abroger l’article L. 325-10 du code de la route qui dispose que l’autorité dont relève la fourrière n’est pas responsable des dommages subis par les véhicules abandonnés relevant de l’alinéa 4 de l’article L. 325-7, placés dans une fourrière non clôturée et non gardée.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Cet article est en effet devenu sans objet depuis que l’article R. 325-24 du code de la route dispose que les fourrières doivent être clôturées.
 
@@ -1956,7 +1871,6 @@ Le 5° du présent article tend à revenir au texte proposé par le Sénat lors 
 Votre commission des lois vous propose d’adopter l’article 12 sans modification.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Article additionnel après l’article 12 (art. L. 211-11, L. 211-4, L. 215-1, L. 215-2, L. 215-2-1 nouveau,
 
@@ -1987,7 +1901,6 @@ Par conséquent, le projet de loi prévoit qu’en cas de défaut de déclaratio
 [^1]: 1 Un arrêté du ministre de l’intérieur et du ministre chargé de l’agriculture établit la liste des types de chiens relevant de chacune de ces catégories (art. L. 211-12 du code rural).
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 - Le 3° tend à modifier les sanctions pénales applicables en cas d’infractions à la législation sur les chiens dangereux.
 
@@ -2014,7 +1927,6 @@ Enfin, pour permettre une meilleure efficience des peines prononcées, la violat
 Votre commission des lois vous propose d’adopter un article additionnel ainsi rédigé.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 # CHAPITRE IV DISPOSITIONS FONDÉES SUR L’INTÉGRATION
 
@@ -2043,7 +1955,6 @@ Les conditions sont les suivantes :
 [^1]: 1 Articles 4 à 7 de la loi du 18 mars 2003. 2 La réserve civile de la police nationale s’adresse exclusivement aux anciens fonctionnaires actifs de la police nationale, tous grades confondus. Elle permet à ces fonctionnaires retraités de participer ponctuellement aux missions de sécurité intérieure en qualité d’agents publics. Ils interviennent le plus souvent en soutien des forces de sécurité intérieure.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 - ne pas avoir fait l’objet d’une condamnation à une peine correctionnelle ou à une peine criminelle inscrite au bulletin n° 2 du casier judiciaire.
 
@@ -2060,7 +1971,6 @@ S’il accomplit ses missions pendant son temps de travail, il doit, lorsque leu
 Enfin, le 4° du présent article est relatif au régime d’indemnisation des volontaires. Il complète l’article 7 de la loi du 18 mars 2003 pour la sécurité intérieure qui concerne le régime d’indemnisation des réservistes de la police nationale. Le projet de loi tend à étendre exactement aux volontaires du service citoyen de la police nationale le régime applicable aux réservistes de la police nationale. Il pose le principe d’une indemnisation. En outre, pendant la période d’emploi, le volontaire est complètement protégé vis-à-vis de son employeur. Sur ces dispositions, votre commission vous propose un amendement purement rédactionnel.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Selon les informations recueillies par votre rapporteur, l’ensemble de ce dispositif a été inspiré par les violences urbaines de novembre 2005. Au cours de ces évènements, de nombreux habitants se sont regroupés pour essayer de ramener au calme les émeutiers en discutant avec eux. Leur action a contribué directement au retour au calme.
 
@@ -2085,7 +1995,6 @@ Le service civil volontaire est une sorte de label regroupant diverses initiativ
 [^1]: 1 Décret n° 2006-838 du 12 juillet 2006 relatif au service civil volontaire.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Annoncé par le Président de la République dès la fin de la crise des banlieues en novembre 2005, ce dispositif mêle une formation et un accompagnement personnalisé promouvant les valeurs civiques. Il s’appuie sur des expériences lancées depuis deux ans comme les cadets de la République ou le plan « Défense deuxième chance »1.
 
@@ -2104,7 +2013,6 @@ Votre commission des lois vous propose d’adopter l’article 14 sans modificat
 [^1]: 1 Pour plus de détails, voir le rapport n° 210 (2005-2006) de notre collègue Alain Gournac et l’avis n° 211 (2005-2006) de notre collègue Philippe Richert sur l’examen en première lecture du projet de loi pour l’égalité des chances. 2 La suppression de la quasi-totalité des limites d'âge pour accéder à la fonction publique par l’ordonnance n°2005-901 du 2 août 2005 ne rend pas caduc le bénéfice de ce recul de limite d'âge pour les concours pour lesquels les conditions d’âge ont été maintenues en raison d'une période de scolarité au moins égale à deux ans (ENA, EHESP). Le recul de la limite d'âge pour le recrutement aux emplois classés dans la catégorie « active » au sens de l’article L. 24 du code des pensions civiles et militaires de retraite est également possible sauf si des dispositions de même niveau (loi) s'y opposent ou restreignent cette possibilité. Ainsi, le statut des corps d'encadrement et d'application de la police nationale (décret n°2004-1439 du 23 décembre 2004), classé dans la catégorie active de la police nationale, permet de déroger aux dispositions du statut général. L'article 6 du décret du 23 décembre 2004 précise que « la limite d'âge supérieure est reculée du temps passé au titre du service national ainsi que du temps prévu par les dispositions relatives aux charges de famille, sans pouvoir excéder trente-sept ans au 1er janvier de l'année du concours ».
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 # CHAPITRE V DISPOSITIONS RELATIVES À LA PRÉVENTION D’ACTES VIOLENTS POUR SOI-MÊME OU POUR AUTRUI
 
@@ -2127,7 +2035,6 @@ Un tel dispositif a d’ores et déjà été retenu pour les violences commises 
 Le nouvel article 222-14-1 qui, aux termes du présent projet de loi, complèterait l’article 222-14 du code pénal applique aux violences habituelles commises au sein du couple les mêmes quanta de peine que ceux prévus pour les violences habituelles perpétrées à l’encontre des mineurs de quinze ans ou des personnes d’une particulière vulnérabilité.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 <!-- tableau id=p098-t169 pages=98 -->
 - **Titre** : Le tableau suivant permet de mettre en évidence la triple échelle de peine qui serait ainsi instituée selon la nature des infractions.
@@ -2150,7 +2057,6 @@ Votre commission a observé que le Parlement avait adopté, au terme de débats 
 [^1]: 1 Le Gouvernement avait alors donné un avis défavorable à l’amendement tendant à prévoir l’incrimination spécifique des violences habituelles.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Votre commission vous soumet en conséquence un amendement de suppression du 1° et du 2° de cet article.
 
@@ -2169,7 +2075,6 @@ Le suivi socio-judiciaire ne peut excéder dix ans en matière correctionnelle e
 [^1]: 1 En revanche, le suivi socio-judiciaire ne peut pas être ordonné en même temps qu’une peine assortie d’un sursis avec mise à l’épreuve.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 Les obligations du suivi socio-judiciaire qui doivent en principe être initialement fixées par la juridiction de jugement sont mises en œuvre sous le contrôle du juge de l’application des peines. Elles renvoient, d’une part, à celles prévues pour le sursis avec mise à l’épreuve et comportent, d’autre part, des dispositions spécifiques (interdiction de paraître dans certains lieux ; interdiction de rencontrer certaines personnes ; interdiction d’exercer une activité en contact avec les mineurs…). Le suivi socio-judiciaire comporte également des mesures d’assistance similaires à celles du sursis avec mise à l’épreuve (aide sociale et, le cas échéant, aide matérielle). Le suivi socio-judiciaire peut également comprendre une injonction de soins.
 
@@ -2194,7 +2099,6 @@ En réalité le dispositif d’injonction de soins souffre d’une triple faible
 [^1]: 1 L’injonction de soins peut également être prononcée par le juge de l’application des peines au vu d’une nouvelle expertise, en particulier lorsque, après sa condamnation, l’auteur d’une infraction sexuelle reconnaît les faits reprochés et devient ainsi accessible aux soins. 2 En cas de meurtre ou assassinat d’un mineur, précédé ou accompagné de viol, de torture ou actes de barbarie, l’expertise devra être réalisée par deux experts. 3 Celui-ci peut refuser le traitement –en raison du principe du « consentement aux soins » inspiré par l’éthique médicale ainsi que par un souci d’efficacité thérapeutique- mais il s’expose à la mise en exécution de l’emprisonnement prononcé par la juridiction (art. 131-36-4, alinéa 2 du code pénal). En effet, l’inobservation par le condamné des obligations résultant du suivi pourra être sanctionnée par un emprisonnement dont la durée sera initialement fixée par la décision de condamnation. Il appartient au juge de l’application des peines d’ordonner, le cas échéant, l’exécution de cet emprisonnement.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 Tout d’abord, la pénurie de psychiatres dans le secteur public –quelques 800 postes vacants– explique que certains tribunaux de grande instance soient dépourvus de médecins coordonnateurs (dont le nombre total n’est d’ailleurs pas connu).
 
@@ -2215,7 +2119,6 @@ Ensuite, le suivi socio-judiciaire permet de soumettre la personne à plusieurs 
 La loi du 12 décembre 2005 relative au traitement de la récidive a prévu que l’auteur de violences au sein du couple pourrait, d’une part, se voir interdire de résider au domicile du conjoint et, le cas échéant, de paraître dans ce domicile ou à proximité et, d’autre part, faire l’objet d’une prise en charge sanitaire, sociale ou psychologique. Ces dispositions ne peuvent être prises que dans un cadre limité : au titre des mesures alternatives aux poursuites, dans le cadre des mesures de contrôle judiciaire ou de celui du sursis avec mise à l’épreuve.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 Votre commission estime logique d’étendre ce dispositif aux parents violents et vous soumet un amendement en ce sens.
 
@@ -2238,7 +2141,6 @@ Cependant, selon les représentants des associations chargées de la défense de
 - Le II de cet article vise, quant à lui, à compléter l’article 48-5 de la loi du 29 juillet 1881 afin de permettre aux associations actuellement visées par cet article –associations régulièrement déclarées depuis au moins cinq ans à la date des faits dont l’objet social est de combattre les violences ou les discriminations fondées sur le sexe ou d’assister les victimes de ces discriminations– de se porter partie civile pour les délits de provocation concernant les crimes ou délits d’agression sexuelle ou les crimes ou délits commis au sein du couple.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 En l’état du droit, les associations peuvent se porter partie civile pour les délits de provocation à la haine ou à la violence ou à certaines formes de discrimination en raison du sexe, de l’orientation sexuelle ou du handicap.1
 
@@ -2265,7 +2167,6 @@ Dans son rapport sur cette loi au nom de la commission des lois du Sénat, notre
 [^1]: 1 Ces associations peuvent également se porter partie civile s’agissant des délits d’injure et de diffamation en raison du sexe, de l’orientation sexuelle ou du handicap de la personne. 2 L’iman de Vénissieux, Abdelkader Bouziane, avait affirmé en 2004 que le Coran autorisait dans certains cas un musulman à battre sa femme. 3 Voir le rapport n° 49 (1997-1998).
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 La loi du 17 juin 19982 a donc mis en place pour les vidéocassettes, les jeux électroniques ou, plus récemment, les DVD un dispositif quasiment analogue à celui de la loi du 16 juillet 1949 précitée.
 
@@ -2282,7 +2183,6 @@ La commission administrative peut également signaler à l’autorité administr
 [^1]: 1 Depuis le décret n° 90-174 du 23 février 1990, lorsqu’une œuvre cinématographique fait l’objet d’une édition sous forme de vidéogramme destiné à l’usage privé du public, mention doit être faite de façon apparente sur chacun des exemplaires édités et proposés à la location ou à la vente, ainsi que sur leur emballage, des interdictions dont elle a pu faire l’objet lors de la délivrance du visa d’exploitation. 2 Articles 32 à 39. 3 Le ministre de l’intérieur en pratique.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 L’article 35 de la loi du 17 juin 1998 précise que ces interdictions doivent être mentionnées de façon apparente sur chaque unité de conditionnement des exemplaires édités et diffusés
 
@@ -2305,7 +2205,6 @@ Par ailleurs, le projet de loi précise que ces documents devraient comporter, s
 Concernant les autres documents, c’est-à-dire ceux pouvant présenter un danger pour la jeunesse en raison de la place faite au crime, à la violence, à la discrimination ou à la haine raciale, à l’incitation à l’usage, à la détention ou au trafic de stupéfiants, une signalétique distincte, proportionnée en fonction de l’âge des mineurs, serait définie.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Conformément au droit en vigueur, l’autorité administrative continuerait à pouvoir interdire la diffusion de ces documents aux mineurs concernés. Elle conserverait une marge d’appréciation.
 
@@ -2330,7 +2229,6 @@ Selon le droit positif, l’autorité administrative prend ses décisions d’in
 Concernant les sanctions pénales, la définition des infractions et le quantum des peines resteraient quasi-identiques. Toutefois, le non respect des règles en matière de signalétique des documents à caractère pornographique deviendrait un délit puni d’un an d’emprisonnement et de 15.000 euros d’amende. La loi du 17 juin 1998 érigeait cette infraction en simple contravention, renvoyant à un décret en Conseil d’Etat la détermination des sanctions applicables.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 En revanche, le non respect de la signalétique pour les autres documents ne constituerait pas un délit. Cette différence de traitement entre les documents pornographiques et les autres est compréhensible. Autant il est assez facile d’apprécier le caractère pornographique d’un document, autant il est difficile de qualifier et de mesurer la violence d’un document. Votre commission vous soumet un amendement rédactionnel.
 
@@ -2355,7 +2253,6 @@ Le projet de loi prévoit pour ce nouveau délit une peine de deux ans d’empri
 [^1]: 1 Décisions de la cour de cassation du 1er mai 1854 et du 14 novembre 1990.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 - Le III du présent article cherche à renforcer la lutte contre les comportements délictueux dont les mineurs peuvent être victimes par le biais d’Internet en renforçant les moyens d’en réunir les preuves et d’en identifier les responsables.
 
@@ -2382,7 +2279,6 @@ Enfin, comme le prévoit d’ailleurs la procédure prévue pour les opérations
 Par souci de simplification votre commission vous soumet un amendement tendant à insérer le dispositif proposé au paragraphe III du présent article, après l’article 706-47-2 du code de procédure pénale, au titre XIX du code de procédure pénale qui fixe les dispositions communes à la procédure applicable aux infractions sexuelles à la protection des mineurs victimes. Ainsi, il s’appliquerait ipso facto dans le cadre de l’enquête sur infraction flagrante, de l’enquête préliminaire ou des commissions rogatoires sans qu’il soit nécessaire de le mentionner pour chacune de ces procédures.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 Votre commission vous propose en conséquence de supprimer les paragraphes IV et V du présent article.
 
@@ -2411,7 +2307,6 @@ Par ailleurs, la sortie d’essai comporte une surveillance médicale. Elle est 
 Ainsi que l’avait rappelé M. Cyrille Canetti, médecin psychiatre du service médico-psychologique régional de la maison d’arrêt de Fleury-Mérogis lors des auditions publiques organisées le 14 juin par votre commission dans le cadre de la mission d’information sur les mesures de sûreté concernant les personnes dangereuses1, ces sorties d’essai constituent un dispositif utile pour favoriser une réinsertion progressive de la personne tout en maintenant un accompagnement plus ou moins contraignant (en cas de refus de suivre le traitement, le patient peut être hospitalisé de nouveau : de ce fait, la sortie d’essai correspond, en pratique, à une obligation de soins).
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Selon les estimations du rapport sur les problèmes de sécurité liés au régime d’hospitalisation sans consentement établi à l’initiative du ministère de l’intérieur en mai 2004, une partie importante des personnes hospitalisées sans leur consentement sont placées sous le régime de la sortie d’essai (65 % pour les hospitalisations d’office relevant de la préfecture de Paris, la moitié dans les autres départements).
 
@@ -2430,7 +2325,6 @@ Votre commission vous propose d’adopter l’article 18 ainsi modifié.
 [^1]: 1 Les délinquants dangereux atteints de troubles psychiatriques : comment concilier la protection de la société et une meilleure prise en charge médicale ? MM. Philippe Goujon et Charles Gautier, rapporteur, rapport de la commission des Lois n° 420, 2005-2006. 2 Le rapport précité mentionne le cas d’un malade mental en sortie d’essai depuis 1968.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 Article 19 (art. L. 3213-9-1 du code de la santé publique)
 
@@ -2449,7 +2343,6 @@ Une circulaire du ministère de la santé en date du 3 mai 20023 avait précisé
 La position du ministère de la santé se fondait alors, d’une part sur le principe posé par la loi du 27 juin 19905 selon lequel une personne 1 Sur la base d’un arrêté du ministre de la santé du 19 avril 1994 relatif à l’informatisation du suivi des personnes hospitalisées sans leur consentement en raison de leurs troubles mentaux. 2 En outre, chaque décision d’hospitalisation sans consentement supprime la mention de la précédente pour un même individu. 3 Circulaire DGS/6C n° 2002-295. 4 La circulaire du directeur général de la santé précisait également : « Lorsque la demande de consultation prend la forme d’une demande de croisement du fichier des personnes hospitalisées sans leur consentement avec des fichiers de détenteurs d’armes, j’estime que, dans le cadre de la vérification systématique des autorisations de détention d’armes demandées par le ministre de l’intérieur, ce croisement peut être opéré, sous réserve qu’il soit réalisé par vos soins dans le respect du secret professionnel, et que les services de la préfecture n’aient accès qu’aux résultats de ces croisements ». 5 Loi n° 90-527 du 27 juin 1990 relative aux droits et à la protection des personnes hospitalisées en raison de troubles mentaux.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 hospitalisée sans son consentement, en raison de ses troubles mentaux, conserve ses droits et ses devoirs de citoyen, sans que ses antécédents psychiatriques puissent lui être opposés (article L. 3211-5 du code de la santé publique) et, d’autre part, sur la protection du secret professionnel (article 226-13 et 226-14 du code pénal).
 
@@ -2476,7 +2369,6 @@ D’abord, le traitement informatique resterait placé sous l’autorité du min
 En outre, ce fichier ne concernerait que les hospitalisations d’office alors que les actuels fichiers HOPSY couvrent l’ensemble des hospitalisations psychiatriques sans consentement y compris les hospitalisations sur demande d’un tiers.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 Par ailleurs, le projet de loi précise que le fichier ne comprendrait pas « de données à caractère personnel de la nature de celles mentionnées au I de l’article 8 de la loi n°78-17 du 6 janvier 1978 modifiée relative à l’informatique, aux fichiers et aux libertés, autres que celles en rapport avec la situation administrative des personnes ayant fait l’objet d’une hospitalisation d’office ».
 
@@ -2499,7 +2391,6 @@ Le traitement concernant les hospitalisations d’office pourrait ainsi être co
 - dans le cadre de l’instruction des demandes de délivrance ou de renouvellement d’une autorisation d’acquisition ou de détention de matériels de 1ère catégorie (armes à feu et leurs munitions considérées comme matériels de guerre) et de 4ème catégorie (armes à feu dites de défense et leurs munitions)1 ;
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 - dans le cadre de la déclaration de détention d’armes des 5ème et 7ème catégories (armes de chasse et leurs munitions ; armes de tir, de foire ou de salon et leurs munitions).
 
@@ -2528,7 +2419,6 @@ L’hospitalisation d’office peut être décidée par le préfet si, d’une p
 [^1]: 1 Ces distinctions présentent un caractère assez théorique : certaines armes utilisées pour la chasse ou le tir sportif sont classées en 1ère catégorie (armes de guerre) ou en 4ème catégorie (armes de défense).
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Cependant, en pratique, selon les constats du rapport sur les problèmes de sécurité liés à l’hôpital sous contrainte, la procédure d’hospitalisation sur demande d’un tiers est appliquée à des personnes qui relèveraient plutôt de l’hospitalisation d’office compte tenu des risques que leur comportement présente au regard de la sécurité publique. En effet, dans les cas d’urgence en particulier, l’hospitalisation d’office paraît plus lourde à mettre en œuvre que l’hospitalisation sur demande d’un tiers puisqu’elle fait intervenir successivement deux autorités administratives, le maire puis le préfet.
 
@@ -2551,7 +2441,6 @@ Ces deux articles tendent à modifier la procédure applicable aux hospitalisati
 Actuellement, aux termes de l’article L. 3213-1, alinéa 1er du code de santé publique, il appartient aux représentants de l’Etat dans les départements et au préfet de police à Paris de prononcer par arrêté, au vu d’un certificat médical circonstancié, l’hospitalisation d’office dans un établissement habilité des personnes dont les troubles mentaux compromettent la sûreté ou portent gravement atteinte à l’ordre public.
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 Cependant, en cas de danger imminent pour les personnes, attesté par un avis médical ou à défaut par la notoriété publique, le maire et, à Paris, les commissaires de police arrêtent, à l’égard des personnes dont le comportement révèle des troubles mentaux manifestes, toutes les mesures provisoires nécessaires (article L. 3213-2 du code de santé publique). Ces mesures consistent le plus souvent en une hospitalisation d’office.
 
@@ -2572,7 +2461,6 @@ Ces considérations ont conduit, dans le cadre du projet de loi, à proposer de 
 Selon le rapport précité, ce dispositif en deux temps permettrait de mettre la procédure en conformité avec les orientations du Conseil de l’Europe selon lesquelles l’autorité qui enclenche la procédure doit être, dans la mesure du possible, distincte de celle qui la confirme.
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 ## Premier temps : l’initiative du maire (article L. 3213-1)
 
@@ -2597,7 +2485,6 @@ Votre commission vous soumet un amendement tendant à préciser que le préfet d
 En tout état de cause, la mesure devient caduque, si le préfet ne confirme par la mesure, au terme d’une durée de 72 heures.
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 - Deuxième temps : confirmation par le préfet (article L. 3213-2)
 
@@ -2622,7 +2509,6 @@ Par coordination avec les dispositions proposées pour l’hospitalisation d’o
 Votre commission vous propose d’adopter les articles 21 et 22 ainsi modifiés.
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 Article 23 (art. L. 3213-5-1 nouveau du code de la santé publique) Possibilité pour le représentant de l’Etat dans le département
 
@@ -2649,7 +2535,6 @@ Cet article tend à appliquer au classement sans suite les dispositions spécifi
 En vertu de l’article 122-1 du code de procédure pénale, « n’est pas pénalement responsable la personne qui était atteinte, au moment des faits, d’un trouble psychique ou neuropsychique ayant aboli son discernement ou le contrôle de ses actes ». Cette irresponsabilité peut être constatée par la juridiction de jugement et donner lieu à une décision de relaxe (prononcée par le tribunal de police ou le tribunal correctionnel) ou à une décision d’acquittement (prononcée par la cour d’assises). Elle peut aussi avoir été déclarée auparavant par le juge d’instruction (décision de non lieu).
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 Elle peut l’être, enfin, plus en amont encore de la procédure pénale, par le procureur de la République (classement sans suite).
 
@@ -2670,7 +2555,6 @@ Enfin le texte prévoit que ces experts seraient choisis par le préfet sur une 
 Votre commission vous propose d’adopter l’article 24 sans modification.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Article 25 (art. 706-53-5 et 706-53-10 du code de procédure pénale) Renforcement des obligations des personnes inscrites au FIJAIS
 
@@ -2697,7 +2581,6 @@ La réhabilitation a pour effet d’effacer la condamnation ainsi que toutes les
 [^1]: 1 Le juge de l’application des peines statuerait selon la procédure de droit commun, à l’issue d’un débat contradictoire au cours duquel le ministère public présente ses réquisitions et le condamné et, le cas échéant, son avocat font part de leurs observations.
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Contrairement à l’amnistie, elle suppose l’exécution –réelle ou fictive1- de la peine principale.
 
@@ -2726,7 +2609,6 @@ Ainsi, une personne condamnée pour viol à dix ans de réclusion qui commet un 
 [^1]: 1 En vertu de l’art. 133-17 du code pénal, « pour l’application des règles sur la réhabilitation, la remise gracieuse d’une peine équivaut à son exécution ».
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Afin de surmonter ces difficultés le projet de loi prévoit en premier lieu de compléter les articles 133-13 et 133-14 du code pénal afin de doubler les délais de la réhabilitation légale applicables aux personnes –physiques ou morales- lorsqu’elles ont été condamnées pour des faits commis en état de récidive légale.
 
@@ -2743,7 +2625,6 @@ Le maintien des condamnations ayant fait l’objet d’une réhabilitation au bu
 Si, comme le projet de loi le permet, les condamnations demeuraient inscrites au bulletin n° 1 malgré la réhabilitation, la rédaction actuelle du deuxième alinéa de l’article 706-53-10 rendrait irrecevables les demandes tendant à l’effacement des informations contenues dans le fichier des auteurs d’infractions sexuelles. C’est pourquoi la nouvelle rédaction proposée par le projet de loi permet à l’intéressé de demander l’effacement des informations le concernant dans le fichier des auteurs d’infractions sexuelles dès lors qu’il a été réhabilité.
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Le III du présent article prévoit que les nouvelles dispositions proposées en matière de réhabilitation entreraient en vigueur six mois après l’entrée en vigueur du projet de loi. Il s’agit en effet de donner au casier judiciaire les délais nécessaires pour procéder aux adaptations nécessaires.
 
@@ -2768,7 +2649,6 @@ Le projet de loi tend à réformer cette mesure, inadaptée et largement inutili
 Celle-ci fait procéder à un examen médical et à une enquête sur la vie familiale, professionnelle et sociale de l’intéressé.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 - L’article L. 3413-2 du code de la santé publique vise le cas où l’examen médical révèle que la personne est intoxiquée. L’autorité sanitaire lui enjoint alors de se présenter dans un établissement agréé choisi par l’intéressé ou à défaut désigné d’office pour suivre une cure de désintoxication.
 
@@ -2789,7 +2669,6 @@ La DDASS est donc actuellement investie d’un rôle d’orientation et de relai
 - en substituant à la notion de cure de désintoxication celle de mesure de soins. Cette modification paraît tout à fait opportune. En effet, le terme de cure de désintoxication renvoie plus précisément aux usagers de drogues injectables, alors même que le type de drogues consommées a considérablement évolué et renvoie davantage aujourd’hui au cannabis ou aux drogues de synthèse, qui peuvent induire une dépendance plus psychique ;
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 - en supprimant l’enquête sur la vie familiale, professionnelle et sociale de l’intéressé. Cette disposition parait au premier abord plus contestable, puisqu’il paraît difficile de traiter une personne sans connaître son environnement ;
 
@@ -2816,7 +2695,6 @@ Le médecin relais contrôle le déroulement de la mesure. Il informe l’autori
 - Le projet de loi insère enfin un nouvel article L. 3413-4 du code de la santé publique qui prévoit que les modalités d’application des dispositions du présent chapitre seront précisées par décret en Conseil d’Etat.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 ## 3- La position de votre commission
 
@@ -2839,7 +2717,6 @@ Le 1° de cet article complète ainsi tout d’abord l’article L. 3421-1 du co
 - Il prévoit que si cette infraction est commise dans l’exercice ou à l’occasion de l’exercice de ses fonctions, par une personne dépositaire de l’autorité publique ou chargée d’une mission de service public, les peines sont portées à cinq ans d’emprisonnement et 75.000 euros d’amende.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 S’il n’existe pas de définition précise des personnes dépositaires de l’autorité publique, en font notamment partie les militaires, les officiers et agents de police judiciaire, les magistrats, ainsi que les élus.
 
@@ -2860,7 +2737,6 @@ La consommation de produits stupéfiants au travail, longtemps occultée, est au
 Elle a des conséquences extrêmement néfastes sur la qualité du travail, notamment sur les postes dits « à risque » qui nécessitent une vigilance accrue pour assurer sa sécurité et celle des autres, ainsi que sur la motivation et les relations professionnelles. En effet, elle entraîne des modifications de l’état psychique et du fonctionnement cérébral de l’usager, avec des conséquences sur sa perception des choses et sur sa capacité de concentration.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 ## Votre commission vous propose de :
 
@@ -2883,7 +2759,6 @@ Depuis 1982, l’administration américaine peut ainsi réaliser des contrôles 
 - Actuellement, le code du travail offre trois possibilités pour appréhender la toxicomanie au travail : le pouvoir disciplinaire de l’employeur, l’état de santé du salarié toxicomane et la responsabilité générale qui pèse sur l’employeur en matière d’application des règles d’hygiène et de sécurité.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Les effets physiologiques et psychiques associés à la consommation de stupéfiants entraînant des changements de comportement qui peuvent s’avérer problématiques, voire dangereux en milieu professionnel, l’employeur peut, dans le cadre de son pouvoir disciplinaire et selon l’importance et la répétition des faits répréhensibles, prendre à l’égard de la personne considérée soit une sanction, soit une mesure de licenciement.
 
@@ -2896,7 +2771,6 @@ Si l’employeur n’a juridiquement aucun moyen d’exiger un examen particulie
 [^1]: 1 Art. R. 241-49 du code du travail. 2 Art. R. 241-52 du code du travail.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 - Ces dispositions paraissent désormais insuffisantes. Le nouvel article L. 3421-5 du code de la santé publique les renforce donc, tout en les encadrant strictement. Les nouvelles modalités de dépistage de l’usage de produits stupéfiants dans les lieux où s’exerce le transport public de voyageurs doivent donc :
 
@@ -2915,7 +2789,6 @@ Lorsque ces épreuves de dépistage se révèlent positives ou lorsque la person
 Le nouvel article L. 3421-6 du code de la santé publique prévoit en outre que le fait de refuser de se soumettre à ces vérifications est puni de deux ans d’emprisonnement et de 30.000 euros d’amende.
 
 <!-- p. 132 -->
-<!-- entete-page: - 132 - -->
 
 Les personnes physiques coupables de ce délit encourent également les peines complémentaires suivantes :
 
@@ -2942,7 +2815,6 @@ Elle a en outre autorisé la réalisation d’épreuves de dépistage inopinées
 [^1]: 1 La loi n° 99-505 du 18 juin 1999 portant diverses mesures relatives à la sécurité routière dite loi Gayssot a imposé un dépistage systématique des stupéfiants sur tout conducteur impliqué dans un accident mortel de la circulation à des fins épidémiologiques. La loi n° 2001-1062 du 15 novembre 2001 relative à la sécurité quotidienne a en outre prévu un dépistage facultatif sur les conducteurs impliqués dans un accident corporel.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 Cette loi prévoit par ailleurs sensiblement les mêmes peines complémentaires :
 
@@ -2969,7 +2841,6 @@ Votre commission vous propose par amendement :
 - de prévoir un décret en Conseil d’Etat pour encadrer les conditions dans lesquelles interviennent ces analyses, ainsi que cela avait été le cas s’agissant de la loi du 3 février 2003 précitée1, plutôt que de maintenir la seule précision que l’échantillon est conservé dans des conditions adéquates.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 Votre commission vous propose également de revoir entièrement le dispositif relatif aux peines complémentaires proposé par le projet de loi afin de :
 
@@ -2992,7 +2863,6 @@ Votre commission vous propose enfin de compléter, par coordination, les peines 
 [^1]: 1 Le décret n° 2003-293 du 31 mars 2003 relatif à la sécurité routière et modifiant le code de procédure pénale et le code de la route a modifié l’article R. 235-9 : « L'officier ou l'agent de police judiciaire adresse les deux échantillons biologiques prélevés, accompagnés des résultats des épreuves de dépistage, à un expert inscrit sous une rubrique spéciale en toxicologie, sur la liste de la cour d'appel, dans les conditions prévues par l'article R. 32 du code des débits de boissons et des mesures contre l'alcoolisme, ou à un laboratoire de police technique et scientifique. »
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 Le projet de loi insère un alinéa afin de prévoir que ces provocations, lorsqu’elles sont dirigées vers un mineur ou commises dans des établissements d’enseignement ou d’éducation ou dans les locaux de l’administration et aux abords de ceux-ci lors des entrées ou des sorties sont punies de dix ans d’emprisonnement et de 100.000 euros d’amende.
 
@@ -3007,7 +2877,6 @@ De même, l’article 227-18-1 du code pénal prévoit que le fait de provoquer 
 Enfin, l’article 222-39 du code pénal prévoit que la cession ou l’offre illicites de stupéfiants à une personne en vue de sa consommation personnelle sont punies de cinq ans d’emprisonnement et de 75.000 euros d’amende. La peine est portée à dix ans lorsque cette cession ou offre est faite à des mineurs ou dans des centres d’enseignement ou d’éducation ou dans les locaux de l’administration.
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 <!-- tableau id=p136-t099 pages=136 -->
 |  | Droit en vigueur | Projet de loi | Propositions de la commission |
@@ -3028,7 +2897,6 @@ La coexistence de dispositions réprimant la provocation à l’usage et au traf
 Néanmoins, l’insertion de dispositions relatives à la protection des mineurs dans une section du code pénal consacrée à la corruption de mineurs et comprenant la mise en péril de mineurs par la privation de soins, d’éducation, la provocation à la consommation habituelle et excessive d’alcool, la provocation à commettre un crime ou un délit et la répression de la pédopornographie paraît pertinente.
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 Votre commission ne vous proposera donc pas de les déplacer dans le code de la santé publique.
 
@@ -3057,7 +2925,6 @@ Ainsi, la commission d’enquête sénatoriale sur les drogues préconisait déj
 Tout en reconnaissant que cette faiblesse avait pu s’expliquer par la volonté des tribunaux de recourir à la procédure de comparution immédiate (réservée jusqu’à la loi du 9 septembre 2002 aux infractions passibles de sept ans maximum d’emprisonnement) s’agissant d’infractions n’entrant pour certaines pas dans ce champ d’application, la commission d’enquête avait appelé le garde des Sceaux à prendre des mesures énergiques afin de
 
 <!-- p. 138 -->
-<!-- entete-page: - 138 - -->
 
 « relancer » la poursuite de ces infractions, cette difficulté procédurale ayant depuis lors été levée. Force est de constater que la situation n’a pourtant pas évolué.
 
@@ -3084,7 +2951,6 @@ L’actuel article L. 3423-1 du code de la santé publique prévoit que le procu
 Il précise en outre que l’action publique n’est pas exercée à l’égard des personnes qui se conforment au traitement médical prescrit et le suivent jusqu’à son terme. Cet abandon des poursuites intervient également lorsque les personnes se sont soumises depuis les faits de leur propre initiative à une cure de désintoxication ou à une surveillance médicale.
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 Néanmoins, cet abandon de l’exercice de l’action publique n’est automatique que s’il s’agit de la première infraction constatée, le procureur de la République appréciant en cas de réitération son opportunité.
 
@@ -3107,7 +2973,6 @@ La disposition selon laquelle l’abandon des poursuites en cas d’injonction t
 Le nouvel article L. 3423-2 du code de la santé publique introduit par le projet de loi modifie ensuite les dispositions de l’avant-dernier alinéa de l’actuel article L. 3423-1 relatives à la confiscation des plantes et substances saisies, abrogé. Il est désormais prévu que lorsque la conservation des plantes et substances saisies n’apparaît pas nécessaire, il est procédé à leur destruction par un officier de police judiciaire sur la réquisition du procureur de la République. Cette disposition consacre opportunément la pratique de la destruction administrative des substances illicites saisies dans le cadre des enquêtes sur instruction du procureur de la République.
 
 <!-- p. 140 -->
-<!-- entete-page: - 140 - -->
 
 ## La position de votre commission
 
@@ -3132,7 +2997,6 @@ Le projet de loi précise tout d’abord qu’il s’agit alors d’une mesure d
 En outre, il indique que cette mesure peut également s’appliquer au délit consistant à se soustraire à une injonction thérapeutique.
 
 <!-- p. 141 -->
-<!-- entete-page: - 141 - -->
 
 ## Chapitre V Injonction thérapeutique par la juridiction de jugement
 
@@ -3155,7 +3019,6 @@ Votre commission vous propose d’adopter un amendement de coordination.
 Il est déjà prévu que le condamné peut être soumis à des mesures d’examen médical, de traitement ou de soins, même sous le régime de l’hospitalisation. Le projet de loi précise simplement que cette mesure peut consister en une injonction thérapeutique lorsque les circonstances de fait ou de droit font apparaître que le condamné fait usage de stupéfiants ou a une consommation habituelle et excessive de boissons alcooliques.
 
 <!-- p. 142 -->
-<!-- entete-page: - 142 - -->
 
 L’injonction thérapeutique n’est donc plus réservée à l’usage de stupéfiants mais peut également concerner la dépendance à l’alcool, ce qui semble très opportun.
 
@@ -3172,7 +3035,6 @@ Les infractions liées aux produits stupéfiants et entrant dans ce champ d’ap
 Depuis sa création par la loi n° 99-515 du 23 juin 1999, la composition pénale a vu s’étendre son éventail de sanctions : amende, mais aussi dessaisissement de la chose ayant servi à commettre l’infraction ou qui en est le produit, remise de son véhicule, de son permis de conduire ou de chasser, travail non rémunéré, interdiction d’émettre des chèques ou d’utiliser une carte bancaire, interdiction de paraître dans certains lieux ou de rencontrer la victime ou des complices, interdiction de quitter le territoire, obligation d’accomplir à ses frais un stage de citoyenneté, interdiction de paraître au domicile de son ancien compagnon. Il est également prévu l’obligation de suivre un stage ou une formation dans un service ou un organisme sanitaire social ou professionnel pour une durée qui ne peut excéder trois mois dans un délai qui ne peut excéder 18 mois.
 
 <!-- p. 143 -->
-<!-- entete-page: - 143 - -->
 
 - Le 1° de cet article ajoute aux diverses sanctions déjà existantes trois mesures :
 
@@ -3197,7 +3059,6 @@ Votre commission vous propose d’adopter un amendement de précision, puis d’
 [^1]: 1 Infra commentaire de l’article 35 du projet de loi.
 
 <!-- p. 144 -->
-<!-- entete-page: - 144 - -->
 
 Article 31 (art. 495 du code de procédure pénale) Traitement de l’usage de stupéfiants par le biais de l’ordonnance pénale
 
@@ -3222,7 +3083,6 @@ Si les syndicats de police entendus par votre rapporteur se sont félicités de 
 [^1]: 1 C’est-à-dire des infractions à l’obligation de transparence -sur les prix, les limitations éventuelles de la responsabilité contractuelle et les conditions particulières de la vente, les réductions de prix ou un prix promotionnel, l’obligation de prévoir une facturation pour tout achat de produits ou toute prestation de service pour une activité professionnelle, obligation de communication des conditions générales de vente-, mais aussi concernant des pratiques discriminatoires ou abusives. 2 Si le juge estime un débat contradictoire nécessaire ou envisage une peine d’emprisonnement, il renvoie le dossier au ministère public (art. 495-1 du code de procédure pénale).
 
 <!-- p. 145 -->
-<!-- entete-page: - 145 - -->
 
 La commission d’enquête sénatoriale sur la drogue avait préconisé le recours à l’ordonnance pénale pour réprimer l’usage de produits stupéfiants, susceptible selon elle de régler un contentieux de masse (90.000 interpellations par an), alors que la justice pénale apparaît submergée et que la durée moyenne de traitement des affaires pénales ne cesse d’augmenter, aboutissant à une véritable impunité de fait s’agissant de l’usage de stupéfiants.
 
@@ -3245,7 +3105,6 @@ Article 32 (art. 706-32 du code de procédure pénale)
 Cet article tend à simplifier la procédure permettant aux enquêteurs de procéder à des coups d’achat en matière de répression du trafic de stupéfiants.
 
 <!-- p. 146 -->
-<!-- entete-page: - 146 - -->
 
 ## Le droit en vigueur
 
@@ -3272,7 +3131,6 @@ De fait, sont donc soumis à cette nouvelle procédure les crimes et délits de 
 - la tentative (article 222-40 du code pénal).
 
 <!-- p. 147 -->
-<!-- entete-page: - 147 - -->
 
 Or, si ce dispositif a étendu les pouvoirs de la police judiciaire en ne se limitant plus à la lutte contre le trafic de stupéfiants, il a également encadré plus précisément les conditions du recours à cette technique d’enquête. Ces procédures sont ainsi fortement encadrées (articles 706-81 et 706-83 du code de procédure pénale) :
 
@@ -3299,7 +3157,6 @@ Cependant, afin de tenir compte des nouvelles dispositions relatives aux infiltr
 Aux seules fins de constater les infractions d’acquisition, d’offre ou de cession de produits stupéfiants, d’en identifier les auteurs et complices et d’effectuer les saisies, les officiers de police judiciaire et sous leur autorité les agents de police judiciaire peuvent, avec l’autorisation du procureur de la
 
 <!-- p. 148 -->
-<!-- entete-page: - 148 - -->
 
 République ou d’un juge d’instruction saisi des faits qui en avise préalablement le parquet, et sans être pénalement responsables de ces actes :
 
@@ -3324,7 +3181,6 @@ Votre commission vous propose cependant par amendement :
 Votre commission vous propose d’adopter l’article 32 ainsi modifié.
 
 <!-- p. 149 -->
-<!-- entete-page: - 149 - -->
 
 Article 33 (art. 131-35-1, 221-8, 223-18, 222-39, 222-44,
 
@@ -3355,7 +3211,6 @@ Votre commission, outre une coordination rédactionnelle, vous propose de prévo
 Votre commission vous propose d’adopter l’article 33 ainsi modifié.
 
 <!-- p. 150 -->
-<!-- entete-page: - 150 - -->
 
 Article 34 (art. 222-12 à 222-14, 222-24, 222-28, 222-30 et 227-26 du code pénal)
 
@@ -3384,7 +3239,6 @@ Le projet de loi prévoit d’instituer une circonstance aggravante lorsque cert
 - à raison de l'appartenance ou de la non-appartenance, vraie ou supposée, de la victime à une ethnie, une nation, une race ou une religion déterminée ;
 
 <!-- p. 151 -->
-<!-- entete-page: - 151 - -->
 
 - à raison de l'orientation sexuelle de la victime ;
 
@@ -3413,7 +3267,6 @@ Le fait d’avoir commis cette infraction sous l’emprise manifeste d’un prod
 Les peines encourues sont portées à cinq ans d'emprisonnement et à 75.000 euros d'amende lorsque l'infraction est commise sur un mineur de quinze ans par un ascendant légitime, naturel ou adoptif ou par toute autre personne ayant autorité sur le mineur. Les peines sont également portées à cinq ans d'emprisonnement et 75.000 euros d'amende lorsque cette infraction, ayant entraîné une incapacité totale de travail inférieure ou égale à huit jours, est commise dans deux des circonstances aggravantes prévues. Les peines sont portées à sept ans d'emprisonnement et 100.000 euros d'amende lorsqu'elle est commise dans trois de ces circonstances.
 
 <!-- p. 152 -->
-<!-- entete-page: - 152 - -->
 
 Le fait d’avoir commis cette infraction sous l’emprise manifeste d’un produit stupéfiant ou en état d’ivresse manifeste devient donc également une circonstance aggravante.
 
@@ -3448,7 +3301,6 @@ La logique de cette disposition n’apparaissant pas clairement, votre commissio
 - lorsqu'il est commis avec usage ou menace d'une arme ;
 
 <!-- p. 153 -->
-<!-- entete-page: - 153 - -->
 
 - lorsque la victime a été mise en contact avec l'auteur des faits grâce à l'utilisation, pour la diffusion de messages à destination d'un public non déterminé, d'un réseau de télécommunications ;
 
@@ -3483,7 +3335,6 @@ Il prévoit que la commission de cette infraction en état d’ivresse manifeste
 - lorsqu'elles ont entraîné une blessure ou une lésion ;
 
 <!-- p. 154 -->
-<!-- entete-page: - 154 - -->
 
 - lorsqu'elles sont commises par un ascendant légitime, naturel ou adoptif ou par toute autre personne ayant autorité sur la victime ;
 
@@ -3516,7 +3367,6 @@ Il prévoit que la commission de cette infraction en état d’ivresse manifeste
 L’article 122-1 du code pénal prévoit que n’est pas pénalement responsable la personne qui était atteinte, au moment des faits, d’un trouble psychique ou neuropsychique ayant aboli son discernement ou le contrôle de ses actes. Si ce trouble n’a qu’altéré son discernement ou entravé le contrôle de ses actes, la personne demeure punissable, mais la juridiction en tient compte lorsqu’elle détermine la peine et en fixe le régime.
 
 <!-- p. 155 -->
-<!-- entete-page: - 155 - -->
 
 La Cour de cassation a considéré dans un arrêt du 11 mars 1958 que l’aliénation mentale consécutive à l’ivresse était souverainement appréciée par la juridiction de jugement, cette solution paraissant pouvoir être transposée s’agissant de l’usage de produits stupéfiants.
 
@@ -3545,7 +3395,6 @@ Cet article comporte trois dispositions distinctes :
 - le 1°, par coordination avec l’article 38 du présent projet de loi substituant au jugement à délai rapproché la présentation immédiate devant le juge des enfants aux fins de jugement, tend à modifier les termes de l’article 5 de l’ordonnance de 1945 –permettant, en l’état du droit, au procureur de la
 
 <!-- p. 156 -->
-<!-- entete-page: - 156 - -->
 
 République de saisir le tribunal des enfants conformément à la procédure de jugement à délai rapproché– afin de viser la nouvelle procédure ; par coordination avec l’amendement proposé à l’article 38, votre commission vous propose par un amendement de dénommer cette procédure « présentation immédiate devant le tribunal pour enfants » ;
 
@@ -3572,7 +3421,6 @@ En premier lieu, elles prévoient qu’aucune mesure alternative aux poursuites 
 - régularisation de la situation de l’intéressé au regard de la loi ou du règlement ;
 
 <!-- p. 157 -->
-<!-- entete-page: - 157 - -->
 
 - réparation du dommage subi par la victime ;
 
@@ -3595,7 +3443,6 @@ Celui-ci peut entendre l’intéressé ainsi que la victime. Depuis la loi du 9 
 La décision du juge –qui ne peut être qu’une validation ou un rejet de la proposition du parquet sans modification possible– est rendue par voie d’ordonnance. Elle n’est pas susceptible de recours.
 
 <!-- p. 158 -->
-<!-- entete-page: - 158 - -->
 
 Selon le rapport de votre commission consacré aux procédures rapides de traitement des affaires pénales1, le taux d’exécution de la composition pénale oscillerait entre 70 et 90 %, soit un niveau très nettement supérieur à celui obtenu pour les autres mesures pénales. Par ailleurs, le délai d’exécution de la composition pénale apparaît relativement bref : de la date de la première convocation devant le procureur de la République –ou plus généralement, en pratique, devant un délégué du procureur– à la date de la clôture de l’affaire, il s’écoule moins de six mois en moyenne.
 
@@ -3616,7 +3463,6 @@ Votre commission s’interroge sur l’opportunité d’exclure une mesure comme
 [^1]: 1 Juger vite, juger mieux ? Les procédures rapides de traitement des affaires pénales, état des lieux ; mission d’information de la commission des Lois, MM. Laurent Béteille, président et François Zocchetto, rapporteur, rapport du Sénat n° 17, 2005-2006.
 
 <!-- p. 159 -->
-<!-- entete-page: - 159 - -->
 
 Par ailleurs, le procureur de la République pourrait proposer cinq séries de mesures qui ne sont pas actuellement prévues pour les majeurs : l’accomplissement d’un stage de formation civique ; le suivi régulier d’une scolarité ou d’une formation professionnelle, le respect d’une décision antérieure de placement dans une structure d’éducation ou de formation professionnelle habilitée, la consultation d’un psychiatre ou d’un psychologue ; l’exécution d’une mesure d’activité de jour.
 
@@ -3645,7 +3491,6 @@ Cet article modifie l’article 8 de l’ordonnance n° 45-174 du 2 février 194
 - peut avant de se prononcer au fond ordonner à l’égard du mineur mis en examen une mesure de liberté surveillée à titre provisoire en vue de statuer après une ou plusieurs périodes d’épreuve.
 
 <!-- p. 160 -->
-<!-- entete-page: - 160 - -->
 
 - Le projet de loi prévoit en outre la possibilité pour le juge des enfants de prescrire une mesure d’activité de jour. Cette mesure, insérée à l’article 16 ter de l’ordonnance par l’article 39 du projet de loi, consiste en la participation du mineur à des activités d’insertion professionnelle ou scolaire, pendant une période maximale de douze mois.
 
@@ -3678,7 +3523,6 @@ Précisons toutefois que ces mesures ne peuvent s’appliquer aux mineurs âgés
 - le 3° de l’article 36 précise surtout que les mesures d’admonestation ou de remise à parents ne peuvent être ordonnées seules si elles ont déjà été prononcées à l’égard du mineur pour une infraction 1 Ces appellations correspondaient aux centres de l’éducation surveillée qui ont progressivement été abandonnés dans les années 1970.
 
 <!-- p. 161 -->
-<!-- entete-page: - 161 - -->
 
 ## identique ou assimilée au regard des règles de la récidive commise moins d’un an avant la commission de la nouvelle infraction.
 
@@ -3701,7 +3545,6 @@ Elle est d’autant plus opportune qu’elle n’empêche pas de prononcer d’a
 Votre commission vous propose cependant de rectifier par amendement une erreur matérielle, puis d’adopter l’article 36 ainsi modifié.
 
 <!-- p. 162 -->
-<!-- entete-page: - 162 - -->
 
 Article 37 (art. 10-2 et 12 de l’ordonnance du 2 février 1945
 
@@ -3734,7 +3577,6 @@ Les mineurs de seize à dix-huit ans peuvent être, dans le cadre du contrôle j
 - respecter les conditions d’un placement dans un centre éducatif notamment dans un centre éducatif fermé (ce placement ne pouvant être ordonné que pour une durée de six mois et ne pouvant être renouvelé qu’une seule fois par ordonnance motivée pour une durée équivalente).
 
 <!-- p. 163 -->
-<!-- entete-page: - 163 - -->
 
 Le magistrat notifie oralement au mineur les obligations qui lui sont imposées en présence de son avocat et de ses représentants légaux. Il informe également le mineur qu’en cas de non respect de ses obligations, il pourra être placé en détention provisoire.
 
@@ -3759,7 +3601,6 @@ Le texte étend, en deuxième lieu, les conditions d’application du contrôle 
 D’autre part, la disposition selon laquelle seule l’obligation du placement dans un centre éducatif fermé peut être imposée, au titre du contrôle judiciaire, à un mineur de seize ans, serait supprimée. Dès lors le juge pourrait choisir parmi la ou les mesures de contrôle judiciaire actuellement applicables aux mineurs de seize à dix-huit ans.
 
 <!-- p. 164 -->
-<!-- entete-page: - 164 - -->
 
 Cette disposition répond aux préoccupations déjà exprimées par le Sénat à l’occasion de l’examen de la loi d’orientation et de programmation pour la justice en 2002. Il lui avait alors en effet paru paradoxal que les mineurs de treize à seize ans ne puissent être placés en contrôle judiciaire que dans un centre éducatif fermé alors que les mineurs de seize à dix-huit ans pourraient quant à eux continuer à remplir les obligations de leur contrôle judiciaire dans un foyer traditionnel, un centre éducatif renforcé ou un centre de placement immédiat. Cependant, l’amendement adopté par le Sénat, à l’initiative de votre commission, tendant à maintenir les autres modalités du contrôle judiciaire n’avait pas été retenu par la commission mixte paritaire.
 
@@ -3776,7 +3617,6 @@ Votre commission vous soumet deux amendements de coordination et vous propose d�
 [^1]: 1 La détention provisoire n’est possible pour les mineurs âgés de seize ans révolus que dans trois cas : - s’ils encourent une peine criminelle ; - s’ils encourent une peine correctionnelle au moins égale à trois ans ; - s’ils se sont volontairement soustraits aux obligations d’un contrôle judiciaire. Elle n’est possible pour les mineurs de treize à seize ans que dans le premier et le troisième des cas précédents. Enfin, elle est exclue pour les mineurs de moins de treize ans.
 
 <!-- p. 165 -->
-<!-- entete-page: - 165 - -->
 
 Article 38 (art. 13-1 nouveau et art. 14-2 de l’ordonnance du 2 février 1945
 
@@ -3801,7 +3641,6 @@ Cette préoccupation a inspiré, au cours de la dernière décennie, plusieurs m
 [^1]: 1 La loi renforçant la protection de la présomption d’innocence et les droits des victimes avait inséré un art. L. 311-15-1 –abrogé par la loi du 9 mars 2004– dans le code de l’organisation judiciaire afin de prévoir que la composition des audiences pénales était déterminée conjointement par le président du tribunal et le procureur. Jusqu’alors, en l’absence de texte, la composition prévisionnelle relevait principalement du procureur de la République.
 
 <!-- p. 166 -->
-<!-- entete-page: - 166 - -->
 
 8 février 1995 relative à l’organisation des juridictions et à la procédure pénale a institué la convocation par officier de police judiciaire aux fins de mise en examen (décidée sur instruction du procureur de la République, elle permet un rendez-vous rapide devant le juge des enfants pour la mise en examen du mineur ou, depuis la loi du 1er juillet 1996, le jugement du mineur en audience de cabinet).
 
@@ -3820,7 +3659,6 @@ La procédure est en effet soumise à trois conditions :
 - l’infraction commise doit être passible d’une peine d’emprisonnement supérieure ou égale à trois ans en cas de flagrance ou supérieure ou égale à cinq ans dans les autres cas –pour les mineurs de 13 à
 
 <!-- p. 167 -->
-<!-- entete-page: - 167 - -->
 
 16 ans, la peine d’emprisonnement encourue doit être d’au moins cinq ans d’emprisonnement sans qu’elle puisse excéder sept ans ;
 
@@ -3845,7 +3683,6 @@ Le tribunal pour enfants peut aussi, s’il estime que des investigations suppl�
 En 2005, 858 procédures de comparution à délai rapproché ont été mises en œuvre, soit une progression de 27 % par rapport à 2004 – le taux d’utilisation du dispositif étant beaucoup plus important dans les juridictions les plus grandes.
 
 <!-- p. 168 -->
-<!-- entete-page: - 168 - -->
 
 Au regard des dispositions relatives au jugement à délai rapproché, le projet de loi apporte quatre séries de modifications qui ne touchent que les mineurs de 16 à 18 ans et non les mineurs de moins de 16 ans.
 
@@ -3870,7 +3707,6 @@ Compte tenu des commentaires de certains magistrats ou représentants d’associ
 [^1]: 1 Le nombre d’audiences pénales est très variable d’une juridiction à l’autre : le tribunal pour enfants de Paris se réunit tous les jours ainsi que celui de Bobign,y tandis que dans certaines juridictions il ne se réunit qu’une fois par semaine.
 
 <!-- p. 169 -->
-<!-- entete-page: - 169 - -->
 
 Votre commission vous propose d’adopter l’article 38 ainsi modifié.
 
@@ -3903,7 +3739,6 @@ Cet article modifie des dispositions du chapitre III de l’ordonnance du 2 fév
 Auparavant, seuls les mineurs de plus de treize ans pouvaient être condamnés pénalement. Les mineurs de moins de treize ans ne pouvaient faire l’objet que de mesures de protection, d’assistance, de surveillance et d’éducation. Ces mesures éducatives recouvrent des actions très diverses, en particulier l’admonestation, le placement sous le régime de la liberté surveillée, l’action éducative en milieu ouvert (AEMO), permettant à un éducateur d’intervenir auprès d’un mineur et de sa famille à leur domicile, la mesure d’aide ou de réparation ou encore le placement du mineur dans une structure d’hébergement de la protection judiciaire de la jeunesse.
 
 <!-- p. 170 -->
-<!-- entete-page: - 170 - -->
 
 Les sanctions éducatives pouvant être prononcées (et se cumuler pour un même mineur et une même affaire) sont actuellement :
 
@@ -3938,7 +3773,6 @@ Rappelons qu’en cas de non respect par le mineur des sanctions éducatives pro
 - La commission d’enquête du Sénat sur la délinquance des mineurs s’était prononcée en faveur d’un élargissement de la gamme des mesures applicables aux enfants de moins de treize ans, notamment en préconisant qu’une mesure d’éloignement de brève durée, « qui ne serait pas un placement mais une sanction éducative », permette d’effectuer un travail sur le comportement du mineur.
 
 <!-- p. 171 -->
-<!-- entete-page: - 171 - -->
 
 Cette préconisation a donc été retenue par le projet de loi.
 
@@ -3957,7 +3791,6 @@ Il ne parait pas utile de prévoir une limitation du nombre des avertissements s
 [^1]: 1 Avis n° 104 (2005-2006) sur le projet de loi de finances pour 2006 (tome V : Justice-Protection judiciaire de la jeunesse) présenté par M. Nicolas Alfonsi au nom de la commission des Lois du Sénat.
 
 <!-- p. 172 -->
-<!-- entete-page: - 172 - -->
 
 L’intérêt supplémentaire de cette mesure sera d’être portée au casier judiciaire et prise en compte pour la récidive.
 
@@ -3988,7 +3821,6 @@ Cette mesure peut être ordonnée par le juge des enfants (article 8 de l’ordo
 Lorsqu’il prononce une mesure d’activité de jour, le juge des enfants ou le tribunal pour enfants en fixe la durée qui ne peut excéder douze mois et ses modalités d’exercice. Il désigne la personne morale de droit public ou de droit privé, l’association ou le service auquel le mineur est confié.
 
 <!-- p. 173 -->
-<!-- entete-page: - 173 - -->
 
 Un décret en Conseil d’Etat détermine les modalités d’application de la mesure d’activité de jour, notamment s’agissant des conditions dans lesquelles le juge des enfants établit, après avis du ministère public et consultation de tout organisme public compétent en matière de prévention de la délinquance des mineurs :
 
@@ -4015,7 +3847,6 @@ Enfin, le secteur associatif habilité pourra désormais également intervenir d
 Votre commission vous propose d’adopter un amendement de précision puis d’adopter l’article 39 ainsi modifié.
 
 <!-- p. 174 -->
-<!-- entete-page: - 174 - -->
 
 Article 40 (art. 20-7 de l’ordonnance du 2 février 1945) Mesure d’activité de jour face à un ajournement
 
@@ -4038,7 +3869,6 @@ La plupart des jeunes sont accueillis dans le cadre d’un contrôle judiciaire,
 On compte actuellement 17 CEF offrant une capacité de 166 places (pour 133 places occupées au 1er septembre 2006). Fin 2007, cette capacité devrait être portée à 498 places dans 10 CEF publics et 36 associatifs. Le prix de journée est évalué à 550 euros.
 
 <!-- p. 175 -->
-<!-- entete-page: - 175 - -->
 
 Un premier bilan des Centres éducatifs fermés
 
@@ -4059,7 +3889,6 @@ Le placement à l’extérieur –et non placement extérieur- constitue une mod
 [^1]: 1 Mont de Marsan, Beauvais, Valence, Saint-Denis et Sainte Eulalie. 2 Le centre de Lusigny a été retiré en raison de ses difficultés notamment la mise en examen du directeur pour viol sur une éducatrice, l’incendie du centre par les jeunes filles placées en octobre 2004 et de nouveaux épisodes de violence collective en août 2005. En outre, l’étude ne porte que sur 75 des 103 mineurs accueillis durant la période de référence. Le panel se réduit à 28 mineurs s’agissant du bilan pédagogique de leur passage en CEF et repasse à 56 mineurs pour un bilan global à la sortie du dispositif. Enfin, l’indice de satisfaction des parents n’est basé que sur les 22 familles ayant répondu.
 
 <!-- p. 176 -->
-<!-- entete-page: - 176 - -->
 
 Le projet de loi permet donc de placer le mineur sous écrou en centre éducatif fermé. En cas de manquement aux obligations du placement à l’extérieur, il reviendra au juge des enfants d’apprécier la révocation ou non de la mesure et de décider la réincarcération du mineur.
 
@@ -4084,7 +3913,6 @@ A l’expérience, les possibilités de proposer un travail d’intérêt géné
 Aussi, le projet de loi prévoit-il d’élargir le « vivier » des offres en permettant que le travail d’intérêt général puisse être accompli également auprès d’une personne morale de droit privé  dès lors qu’elle serait chargée d’une mission de service public.
 
 <!-- p. 177 -->
-<!-- entete-page: - 177 - -->
 
 A titre d’exemple, une personne condamnée  pour une dégradation dans un autobus pourrait être condamnée à effectuer un travail d’intérêt général dans l’entreprise privée de transport collectif de voyageurs, concernée –qui exerce en effet une mission de service public.
 
@@ -4107,7 +3935,6 @@ S’agissant des majeurs, l’autorité judiciaire ne peut actuellement s’assu
 - en premier lieu, avant la mise en mouvement de l’action publique, dans le cadre des mesures alternatives aux poursuites et de la composition pénale, en particulier, le procureur de la République peut demander à l’auteur des faits de réparer le dommage (article 41-1, 4° et article 41-2 du code de procédure pénale) ;
 
 <!-- p. 178 -->
-<!-- entete-page: - 178 - -->
 
 - en deuxième lieu, au titre d’une condamnation avec un sursis avec mise à l’épreuve, l’auteur des faits peut être tenu de « réparer en tout ou partie, en fonction de ses facultés contributives, les dommages causés par l’infraction, même en l’absence de décision sur l’action civile » (article 132-43 du code pénal). Cette obligation sera vérifiée par le juge de l’application des peines ou le service pénitentiaire d’insertion et de probation ;
 
@@ -4130,7 +3957,6 @@ Le I du présent article, par coordination, ajoute la sanction-réparation aux h
 [^1]: 1 La sanction réparation constituerait ainsi le second cas de peine hybride dans notre code pénal après l’introduction par la loi du 10 juin 1983 de la peine de jour-amende qui présente aussi les caractéristiques d’une peine alternative et d’une peine complémentaire générale.
 
 <!-- p. 179 -->
-<!-- entete-page: - 179 - -->
 
 Votre commission vous propose d’adopter l’article 43 sans modification.
 
@@ -4163,7 +3989,6 @@ Le projet de loi ajoute l’accomplissement d’un stage de responsabilité pare
 - la confiscation de la chose qui a servi ou était destinée à commettre l’infraction ou qui en est le produit ;
 
 <!-- p. 180 -->
-<!-- entete-page: - 180 - -->
 
 - l’interdiction de conduire certains véhicules terrestres à moteur, y compris ceux pour la conduite desquels le permis de conduire n’est pas exigé, pour une durée de trois ans au plus ;
 
@@ -4194,7 +4019,6 @@ Votre commission vous propose par amendement de réintroduire la mention du stag
 5- Le 4° du II de cet article complète l’article 223-18 du code pénal, relatif aux peines complémentaires encourues par les personnes physiques coupables de l’infraction prévue à l’article 223-1, c’est-à-dire le fait d’exposer directement autrui à un risque immédiat de mort ou de blessures de nature à entraîner une mutilation ou une infirmité permanente par la violation manifestement délibérée d’une obligation particulière de sécurité ou de prudence imposée par la loi ou le règlement.
 
 <!-- p. 181 -->
-<!-- entete-page: - 181 - -->
 
 - Actuellement, ces peines sont :
 
@@ -4219,7 +4043,6 @@ Votre commission vous propose par amendement de réintroduire la mention du stag
 - l’interdiction d’exercer une fonction publique ou d’exercer l’activité professionnelle ou sociale dans l’exercice de laquelle l’infraction a été commise ;
 
 <!-- p. 182 -->
-<!-- entete-page: - 182 - -->
 
 - l’interdiction, pour une durée de cinq ans au plus, de détenir ou de porter une arme soumise à autorisation.
 
@@ -4250,7 +4073,6 @@ Néanmoins, cette disposition peut conserver une utilité dans l’hypothèse pa
 - Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale selon les modalités fixées à l’article 131-35-1.
 
 <!-- p. 183 -->
-<!-- entete-page: - 183 - -->
 
 8- Le 7° du II de cet article complète l’article 227-29 du code pénal relatif aux peines complémentaires applicables aux personnes physiques coupables d’atteintes aux mineurs et à la famille.
 
@@ -4279,7 +4101,6 @@ Sont visés le délaissement de mineur, l’abandon de famille, les atteintes à
 - l'interdiction des droits civiques, civils et de famille ;
 
 <!-- p. 184 -->
-<!-- entete-page: - 184 - -->
 
 - l'interdiction définitive ou temporaire d'exercer une fonction publique ou d'exercer l'activité professionnelle ou sociale dans l'exercice ou à l'occasion de l'exercice de laquelle l'infraction a été commise ;
 
@@ -4310,7 +4131,6 @@ Rappelons qu’en vertu de l’article 378-1 du code civil, peuvent se voir reti
 \11. Le 2° du III de cet article complète l’article L. 3355-3 du code de la santé publique, qui prévoit que les personnes coupables de mise en circulation de boissons alcooliques sans déclaration, d’offre à titre gratuit ou la vente de produits pouvant servir à la fabrication de produits alcooliques à des personnes non autorisées, d’ouverture de débits de boissons sans autorisation, de fourniture à des mineurs de moins de seize ans de boissons alcooliques encourent une peine complémentaire d’interdiction des droits civiques, civils et de famille pour une durée d’un an au moins et de cinq ans au plus.
 
 <!-- p. 185 -->
-<!-- entete-page: - 185 - -->
 
 - Le projet de loi ajoute l’obligation d’accomplir un stage de responsabilité parentale.
 
@@ -4331,7 +4151,6 @@ L’article 375 du code civil prévoit que la justice peut décider de mesures d
 L’article 375-2 précise que chaque fois que cela est possible, le mineur doit être maintenu dans sa famille. Dans ce cas, le juge désigne une personne qualifiée pour apporter aide et conseil à la famille, suivre le développement de l’enfant et en faire rapport au juge périodiquement. Le juge peut toutefois subordonner le maintien de l’enfant dans son milieu à des obligations particulières telles que de fréquenter régulièrement un établissement sanitaire ou d’éducation, ordinaire ou spécialisé, ou d’exercer une activité professionnelle.
 
 <!-- p. 186 -->
-<!-- entete-page: - 186 - -->
 
 Le projet de loi précise que la fréquentation d’un établissement peut se faire sous le régime de l’internat.
 
@@ -4360,7 +4179,6 @@ Les prérogatives des gardes champêtres sont donc différentes de celles des po
 Toutefois, bien que n’ayant pas la même qualité, ces deux catégories d’agents ont en pratique des missions et des pouvoirs de police judiciaire qui peuvent être assez proches. En effet, plusieurs textes successifs ont eu pour effet de rapprocher les pouvoirs des gardes champêtres de ceux des policiers municipaux.
 
 <!-- p. 187 -->
-<!-- entete-page: - 187 - -->
 
 Ils sont chargés d’assurer l’exécution des arrêtés de police du maire et de constater par procès-verbaux les contraventions auxdits arrêtés1.
 
@@ -4393,7 +4211,6 @@ La liste des contraventions du code pénal que pourront ainsi constater les agen
 [^1]: 1 Articles L. 2212-5 et L. 2213-18 du CGCT. 2 Voir les articles R. 130-2 et R. 130-3 du code de la route. 3 Article L. 2213-19-1 du CGCT. 4 Voir l’avis n° 214 (2005-2006, Sénat) de M. Jean-René Lecerf, rapporteur au nom de la commission des lois du Sénat.
 
 <!-- p. 188 -->
-<!-- entete-page: - 188 - -->
 
 - l’abandon d’ordures et de déchets (article R. 632-1) ;
 
@@ -4418,7 +4235,6 @@ Néanmoins, votre commission approuve le dispositif du projet de loi pour deux r
 [^1]: 1 Voir l’avis n° 214 (2005-2006, Sénat) de M. Jean-René Lecerf, rapporteur au nom de la commission des lois du Sénat.
 
 <!-- p. 189 -->
-<!-- entete-page: - 189 - -->
 
 Afin de contribuer encore à la modernisation de la police rurale, votre commission vous soumet un amendement rebaptisant les gardes champêtres en « agents de police rurale ».
 
@@ -4439,7 +4255,6 @@ Toutefois, la loi n° 86-1308 du 29 décembre 1986 portant adaptation du régime
 [^1]: 1 En 1369, le roi Charles V avait jugé que « les gardes champêtres (sont) chargés de veiller à la conservation des récoltes ». 2 Il dispose également des agents de surveillance de Paris placés sous l’autorité du préfet de police qui, en vertu de l’article L. 2512-16-1 du CGCT, peuvent constater par procès-verbal les contraventions aux arrêtés de police du préfet de police et du maire de Paris relatifs au bon ordre, à la tranquillité, à la sécurité et à la salubrité sur la voie publique. En revanche, il n’existe pas à Paris de police municipale au sens commun.
 
 <!-- p. 190 -->
-<!-- entete-page: - 190 - -->
 
 Ainsi, aux termes de l’article L. 2512-16 du CGCT, les agents de la ville de Paris chargés d’un service de police, dûment agréés par le procureur de la République et assermentés, sont autorisés à constater par procès-verbal les contraventions aux arrêtés de police du maire de Paris pris dans ces domaines.
 
@@ -4466,7 +4281,6 @@ Ainsi, des dispositions législatives et réglementaires ont été prises pour c
 [^1]: 1 L’agent peut seulement demander au contrevenant de lui présenter un document justifiant son identité. Si cette personne est dans l’impossibilité de le faire ou s’y refuse, l’agent ne peut retenir la personne, sauf si un officier de police judiciaire lui ordonne sans délai de lui présenter sur-le-champ le contrevenant.
 
 <!-- p. 191 -->
-<!-- entete-page: - 191 - -->
 
 - la loi n° 99-505 du 18 juin 1999 portant diverses mesures relatives à la sécurité routière et aux infractions sur les agents des exploitants de réseau de transport public de voyageurs qui a accru les conditions de répression en matière d’infractions commises à l’encontre de ces agents.
 
@@ -4487,7 +4301,6 @@ Cet article dispose que les infractions aux dispositions concernant l’intégri
 [^1]: 1 En application du décret n° 2005-1664 du 28 décembre 2005 relatif à la création de services de police interdépartementaux chargés de la sécurité des personnes et des biens sur les réseaux de transport en commun de voyageurs, le décret n° 2006-186 du 15 février 2006 a créé deux services interdépartementaux respectivement dans le nord et le sud-est de la France.
 
 <!-- p. 192 -->
-<!-- entete-page: - 192 - -->
 
 L’article 73 du décret n° 42-730 du 22 mars 1942 définit ces infractions regroupées en sept catégories. Il s’agit par exemple du fait de déplacer sans autorisation la voie ferrée, le talus ou les clôtures ou de circuler, sans autorisation, dans les parties de la voie ferrée qui ne sont pas affectés à la circulation publique.
 
@@ -4510,7 +4323,6 @@ La faculté pour des agents de l’exploitant de relever l’identité des contr
 [^1]: 1 Voir le rapport n° 209 (1998-1999) de notre ancien collègue Jean-Paul Delevoye au nom de la commission des lois du Sénat en deuxième lecture de cette loi.
 
 <!-- p. 193 -->
-<!-- entete-page: - 193 - -->
 
 Le projet de loi propose un nouveau dispositif tendant à habiliter les agents de l’exploitant à relever l’identité des auteurs de l’ensemble des infractions définies par la loi du 15 juillet 1845 et non plus des simples infractions au titre de transport. Cela inclurait notamment les infractions prévues par le paragraphe II-1°.
 
@@ -4531,7 +4343,6 @@ Sous réserve de quatre autres amendements rédactionnels, votre commission vous
 [^1]: 1 Voir ci-dessus.
 
 <!-- p. 194 -->
-<!-- entete-page: - 194 - -->
 
 Article 47 Extension du champ d’application de la loi du 15 juillet 1845
 
@@ -4560,7 +4371,6 @@ Votre commission des lois vous propose d’adopter l’article 48 ainsi modifié
 [^1]: 1 Voir l’article 46 du projet de loi.
 
 <!-- p. 195 -->
-<!-- entete-page: - 195 - -->
 
 Article 49 (art. L. 2542-1 du code général des collectivités territoriales) Application des dispositions relatives aux pouvoirs de police du maire
 
@@ -4593,7 +4403,6 @@ L’article 50 concerne plus spécifiquement les dispositions relatives au pouvo
 Les dispositions relatives au rôle de coordonnateur du maire en matière de politique de prévention de la délinquance (article premier du projet 1 La quasi-totalité du CGCT est applicable aux communes de Saint-Pierre-et-Miquelon (art. L. 2581-1 du CGCT). Quant aux Terres australes et antarctiques françaises, ce projet de loi n’a pas vocation à s’y appliquer pour des raisons évidentes.
 
 <!-- p. 196 -->
-<!-- entete-page: - 196 - -->
 
 de loi), à la faculté pour le maire de procéder à des rappels à l’ordre (article 8 du projet de loi) et aux pouvoirs des gardes champêtres de constater certaines contraventions mentionnées dans le code pénal (article 46 du projet de loi) sont étendues à ces trois collectivités ultra-marines. Il en va de même en ce qui concerne l’obligation de créer un conseil local de sécurité et de prévention de la délinquance dans les communes de plus de 10.000 habitants.
 
@@ -4618,7 +4427,6 @@ Votre commission des lois vous propose d’adopter l’article 50 sans modificat
 Au bénéfice de l’ensemble de ces observations et sous réserve des amendements qu’elle vous soumet, votre commission vous propose d’adopter le projet de loi.
 
 <!-- p. 197 -->
-<!-- entete-page: - 197 - -->
 
 TABLEAU COMPARATIF
 
@@ -4642,7 +4450,6 @@ TABLEAU COMPARATIF
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 198 - ___ Propositions de la commission ___ -->
 
 conditions fixées par décret. » ; …décret. » ;
 
@@ -4671,7 +4478,6 @@ Art. L. 2215-2. —  Sous réserve des dispositions du code de procédure pénal
 « Art. L. 2215-2. —  (Alinéa sans modification)
 
 <!-- p. 199 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 199 - ___ Propositions de la commission ___ -->
 
 rement des résultats obtenus.
 
@@ -4712,7 +4518,6 @@ Il statue sur l'organisation et le financement des services et des actions sanit
 « Il statue…
 
 <!-- p. 200 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 200 - ___ Propositions de la commission ___ -->
 
 de la délinquance. Pour la mise en œu-vre des actions de prévention de la dé-linquance, une convention entre la com-mune ou l’établissement public de coopération intercommunale intéressé et le département détermine notamment les territoires prioritaires, les moyens com-munaux et départementaux engagés et leur mode de coordination, l’organisation du suivi et de l’évaluation des actions mises en œuvre. » ;
 
@@ -4735,7 +4540,6 @@ Lorsqu'un jugement est interve-nu, le contribuable ne peut se pourvoir en appel 
 « Art. L. 5211-60. —   Lorsqu’un établissement public de coopération in-tercommunale exerce la compétence re-lative aux dispositifs locaux de préven-tion de la délinquance, il peut décider, sous réserve de l’accord de la commune d’implantation, d’acquérir, installer et entretenir des dispositifs de vidéosur-veillance. Il peut mettre à disposition de la ou des communes intéressées du per-sonnel pour visionner les images. »
 
 <!-- p. 201 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 201 - ___ Propositions de la commission ___ -->
 
 Article 2 Article 2
 
@@ -4770,7 +4574,6 @@ Art. L. 121-6. —  Par convention passée avec le département, une com-mune pe
 « Art. L. 121-6. —   Par conven-tion passée avec le département, une commune peut exercer directement tout ou partie des compétences qui, dans le domaine de l’action sociale, sont attri-buées au département en vertu des arti-cles L. 121-1 et L. 121-2.
 
 <!-- p. 202 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 202 - ___ Propositions de la commission ___ -->
 
 Les services départementaux cor-respondants sont mis à la disposition de la commune. La convention précise les conditions financières du transfert.
 
@@ -4799,7 +4602,6 @@ b) Il est ajouté un alinéa ainsi rédigé :
 « La convention précise l'étendue et les conditions financières de la délé-gation. Les services départementaux correspondants sont mis à la disposition de la communauté urbaine. »
 
 <!-- p. 203 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 203 - ___ Propositions de la commission ___ -->
 
 ………………………………………… 4° (nouveau) Le V de l'article L. 5216-5 du code général des collecti-vités territoriales est ainsi modifié :
 
@@ -4824,7 +4626,6 @@ Les crédits du Fonds sont répar-tis entre les départements selon les cri-tèr
 Ces crédits sont délégués au re-présentant de l’Etat dans le départe-ment, qui arrête le montant des dota-tions versées aux communes et établissements publics de coopération intercommunale de son ressort territo-rial, après examen, par les instances territoriales de prévention de la délin-quance définies par décret, du rapport prévu au deuxième alinéa.
 
 <!-- p. 204 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 204 - ___ Propositions de la commission ___ -->
 
 Article 3 Article 3
 
@@ -4855,7 +4656,6 @@ Art. L. 21-1. —  En sus des ser-vices routiers réguliers non urbains d'in-té
 A ce titre, la région décide, sur l'ensemble de son ressort territorial, le contenu du service public de transport régional de voyageurs et notamment les dessertes, la tarification, la qualité du service et l'information de l'usager, en tenant compte du schéma national mul-timodal de services collectifs de trans-port de voyageurs et du schéma régional de transport, dans le respect des compé- tences des départements, des communes et de leurs groupements, de la cohérence et de l'unicité du système ferroviaire dont l'Etat est le garant. Les régions exercent leurs compétences en matière de tarifications dans le respect des prin-cipes du système tarifaire national. Les tarifs sociaux nationaux s'appliquent aux services régionaux de voyageurs.
 
 <!-- p. 205 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 205 - ___ Propositions de la commission ___ -->
 
 2° Après la première phrase du quatrième alinéa de l’article 21-1, il est inséré une phrase ainsi rédigée : « Elle concourt aux actions de prévention de la délinquance et de sécurisation des usa-gers dans ces transports. »
 
@@ -4892,7 +4692,6 @@ a) Au deuxième alinéa de l’article 35, après les mots : « procu-reurs de l
 a) (Sans modification)
 
 <!-- p. 206 -->
-<!-- entete-page: - 206 - -->
 
 <!-- tableau id=p206-t070 pages=206-207 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -4920,10 +4719,8 @@ a) (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: - 207 - -->
 
 <!-- p. 208 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 208 - ___ Propositions de la commission ___ -->
 
 lice associe le maire à la définition des actions de prévention de la délinquance et de lutte contre l'insécurité, et l'in-forme régulièrement des résultats obte-nus.
 
@@ -4952,7 +4749,6 @@ Art. L. 121-6-1. —  Afin de favo-riser l'intervention des services sociaux et 
 Les registres nominatifs créés au titre du recueil d'informations visé à l'alinéa précédent sont tenus dans le res-pect des dispositions de la loi nº 78-17 du 6 janvier 1978 relative à l'informati-que, aux fichiers et aux libertés. Le droit d'accès et de correction des données nominatives est assuré conformément aux dispositions de la loi précitée. Ces données nominatives ne peuvent être consultées que par les agents chargés de la mise en oeuvre de ce recueil et de celle du plan d'alerte et d'urgence visé à l'article L. 116-3. La diffusion de ces données à des personnes non autorisées à y accéder ou leur détournement sont passibles des peines prévues aux articles 226-16 à 226-24 du code pénal.
 
 <!-- p. 209 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 209 - ___ Propositions de la commission ___ -->
 
 Ces informations sont recueillies, transmises et utilisées dans des condi-tions garantissant leur confidentialité et selon des modalités fixées par décret en Conseil d'Etat pris après avis de la Commission nationale de l'informatique et des libertés.
 
@@ -4985,7 +4781,6 @@ Art. 226-13. —  La révélation d'une information à caractère secret par une
 …interventions. Le coordonna- par état ou par profession, soit en raison d'une fonction ou d'une mission tempo-raire, est punie d'un an d'emprisonne-ment et de 15000 euros d'amende.
 
 <!-- p. 210 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 210 - ___ Propositions de la commission ___ -->
 
 communiquées ne peuvent être divul-guées à des tiers sous peine des sanc-tions prévues à l’article 226-13 du code pénal.
 
@@ -5006,7 +4801,6 @@ Art. 226-14. —  L'article 226-13 n'est pas applicable dans les cas où la loi 
 3º Aux professionnels de la santé ou de l'action sociale qui informent le préfet et, à Paris, le préfet de police du caractère dangereux pour elles-mêmes ou pour autrui des personnes qui les consultent et dont ils savent qu'elles dé-tiennent une arme ou qu'elles ont mani- festé leur intention d'en acquérir une.
 
 <!-- p. 211 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 211 - ___ Propositions de la commission ___ -->
 
 Le signalement aux autorités compétentes effectué dans les condi-tions prévues au présent article ne peut faire l'objet d'aucune sanction discipli-naire.
 
@@ -5041,7 +4835,6 @@ DEVOIRS DES FAMILLES
 (Alinéa sans modification)
 
 <!-- p. 212 -->
-<!-- entete-page: - 212 - -->
 
 <!-- tableau id=p212-t070 pages=212 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5068,7 +4861,6 @@ l'article L. 511-1.
 (Alinéa sans modification)
 
 <!-- p. 213 -->
-<!-- entete-page: - 213 - -->
 
 <!-- tableau id=p213-t070 pages=213-215 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5114,10 +4906,8 @@ l'article L. 511-1.
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: - 215 - -->
 
 <!-- p. 216 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 216 - ___ Propositions de la commission ___ -->
 
 Article 9 Article 9
 
@@ -5148,7 +4938,6 @@ Les personnes responsables doi-vent y faire inscrire les enfants dont el-les ont
 « Afin de procéder au recense-ment prévu au premier alinéa du présent article et d’améliorer le suivi de l’obligation d’assiduité scolaire, le maire peut mettre en œuvre un traite-ment automatisé de données à caractère personnel, où sont enregistrées les don-nées à caractère personnel relatives aux enfants en âge scolaire domiciliés dans la commune, qui lui sont transmises par les organismes chargés du versement des prestations familiales ainsi que par l’inspecteur d’académie en application de l’article L. 131-8.
 
 <!-- p. 217 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 217 - ___ Propositions de la commission ___ -->
 
 « Un décret en Conseil d’État, pris après avis de la Commission natio-nale de l’informatique et des libertés, détermine les conditions d’application du précédent alinéa. » ;
 
@@ -5167,7 +4956,6 @@ L'inspecteur d'académie adresse un avertissement aux personnes respon-sables de
 2º Lorsque l'enfant a manqué la classe sans motif légitime ni excuses va-lables au moins quatre demi-journées dans le mois.
 
 <!-- p. 218 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 218 - ___ Propositions de la commission ___ -->
 
 L'inspecteur d'académie saisit le président du conseil général des situa-tions qui lui paraissent justifier la mise en place d'un contrat de responsabilité parentale prévu à l'article L. 222-4-1 du code de l'action sociale et des familles.
 
@@ -5198,7 +4986,6 @@ Il définit également les priorités relatives à l'information, à l'orientati
 Ce plan est élaboré en concerta-tion avec l'Etat, les collectivités territo-riales concernées et les organisations syndicales d'employeurs et de salariés représentatives à l'échelon national ainsi que les organismes mentionnés à l'arti-
 
 <!-- p. 219 -->
-<!-- entete-page: - 219 - -->
 
 <!-- tableau id=p219-t070 pages=219 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5245,7 +5032,6 @@ a) Au premier alinéa, les mots : « entrepris par une collectivité publique
 a) (Sans modification)
 
 <!-- p. 220 -->
-<!-- entete-page: - 220 - -->
 
 <!-- tableau id=p220-t070 pages=220 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5262,7 +5048,6 @@ a) (Sans modification)
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 221 - ___ Propositions de la commission ___ -->
 
 tratif, social et fiscal. » ;
 
@@ -5289,7 +5074,6 @@ d) En cas d'exécution de travaux ou d'utilisation du sol en infraction aux pres
 Toute association agréée de pro-tection de l'environnement en applica-tion des dispositions de l'article L. 252-1 du code rural, peut exercer les droits re-connus à la partie civile en ce qui concerne les faits constituant une infrac-tion aux alinéas premier et second du présent article et portant un préjudice di-rect ou indirect aux intérêts collectifs qu'elle a pour objet de défendre.
 
 <!-- p. 222 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 222 - ___ Propositions de la commission ___ -->
 
 Un décret en Conseil d'Etat fixe les conditions dans lesquelles les asso-ciations visées à l'alinéa précédent pour-ront être agréées. Dans les départements du Bas-Rhin, du Haut-Rhin et de la Mo-selle, la procédure d'agrément est appli-cable aux associations inscrites depuis trois ans au moins.
 
@@ -5326,7 +5110,6 @@ Art. 26. —  Sont prises à la majo-rité des membres du syndicat représen-tan
 2° Après le quatrième alinéa de l’article 26, il est inséré un alinéa ainsi rédigé :
 
 <!-- p. 223 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 223 - ___ Propositions de la commission ___ -->
 
 décisions concernant :
 
@@ -5353,7 +5136,6 @@ Elle ne peut, sauf à l’unanimité des voix de tous les copropriétaires, dé-
 A défaut d’avoir été approuvés dans les conditions de majorité prévues au premier alinéa du présent article, les travaux d’amélioration mentionnés au c ci-dessus qui ont recueilli l’approbation de la majorité des membres du syndicat représentant au moins les deux tiers des voix des copropriétaires présents ou re-présentés peuvent être décidés par une nouvelle assemblée générale, convoquée à cet effet, qui statue à cette dernière majorité.
 
 <!-- p. 224 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 224 - ___ Propositions de la commission ___ -->
 
 Art. 26-1. —  Par dérogation aux dispositions de l’avant-dernier alinéa de l’article 26, l’assemblée générale peut décider, à la double majorité qualifiée prévue au premier alinéa dudit article, les travaux à effectuer sur les parties communes en vue d’améliorer la sécuri-té des personnes et des biens au moyen de dispositifs de fermeture permettant d’organiser l’accès de l’immeuble.
 
@@ -5376,7 +5158,6 @@ Code de la route
 Art. L. 121-4. —  Sauf cas de versement immédiat d'une amende for-faitaire ou d'une amende forfaitaire mi-norée, lorsqu'elles sont respectivement applicables, lorsque l'auteur d'une in-fraction se trouve hors d'état de justifier d'un domicile ou d'un emploi sur le ter-ritoire français ou d'une caution agréée par l'administration habilitée à percevoir les amendes garantissant le paiement éventuel des condamnations pécuniaires encourues, le véhicule ayant servi à commettre l'infraction pourra être retenu jusqu'à ce qu'ait été versée à un compta-ble du Trésor ou à un agent mentionné à l'article L. 130-4 porteur d'un carnet de quittances à souches une consignation dont le montant est fixé par arrêté. La décision imposant le paiement d'une consignation est prise par le procureur de la République, qui est tenu de statuer dans le délai maximum de vingt-quatre heures après la constatation de l'infrac-
 
 <!-- p. 225 -->
-<!-- entete-page: - 225 - -->
 
 <!-- tableau id=p225-t070 pages=225 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5397,7 +5178,6 @@ Art. L. 121-4. —  Sauf cas de versement immédiat d'une amende for-faitaire ou
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 226 - ___ Propositions de la commission ___ -->
 
 retirer son véhicule.
 
@@ -5424,7 +5204,6 @@ Art. L. 325-10. —  La collectivité publique intéressée n'est pas responsabl
 4° L’article L. 325-10 est abro-gé ;
 
 <!-- p. 227 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 227 - ___ Propositions de la commission ___ -->
 
 …………………………………………
 
@@ -5449,7 +5228,6 @@ Si, à l'issue d'un délai franc de garde de huit jours ouvrés, le proprié-tai
 a) Au troisième alinéa du I, le mot « mandaté » est remplacé par le mot « désigné ».
 
 <!-- p. 228 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 228 - ___ Propositions de la commission ___ -->
 
 vues au II de l'article L. 211-25.
 
@@ -5472,7 +5250,6 @@ III. —  Les frais afférents aux opérations de garde et d'euthanasie de l'ani
 Art. L. 211-12, L. 211-13 et L. 213-16. —  Cf. annexe.
 
 <!-- p. 229 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 229 - ___ Propositions de la commission ___ -->
 
 …………………………………………
 
@@ -5495,7 +5272,6 @@ III. —   Une fois la déclaration déposée, il doit être satisfait en perma-
 « IV. —  En cas de constatation de défaut de déclaration de l'animal, le maire ou à défaut le préfet met en de-meure le propriétaire ou le détenteur de celui-ci, de procéder à la régularisation de la situation dans un délai d'un mois au plus. A défaut de régularisation au terme du délai prescrit, le maire ou à défaut le préfet peut ordonner que l'animal soit placé dans un lieu de dépôt adapté à l'accueil et à la garde de celui-ci et peut faire procéder sans délai et sans nouvelle mise en demeure à son euthanasie.
 
 <!-- p. 230 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 230 - ___ Propositions de la commission ___ -->
 
 « Les frais afférents aux opéra-tions de capture, de transport, de garde et d'euthanasie de l'animal dangereux sont intégralement mis à la charge de son propriétaire ou de son détenteur. ».
 
@@ -5532,7 +5308,6 @@ Art. L. 215-2. —  Le fait d'acqué-rir, de céder à titre gratuit ou onéreux
 « Art. L. 215-2. —  I. —  Est puni de six mois d'emprisonnement et de 15.000 euros d'amende le fait d'acqué-rir, de céder à titre gratuit ou onéreux, hormis les cas prévus au troisième ali-néa du I de l'article L. 211-11 ou au troisième alinéa de l'article L. 211-29, d'importer ou d'introduire sur le terri- toriale de Saint-Pierre-et-Miquelon des chiens de la première catégorie men-tionnée à l'article L. 211-12 est puni de six mois d'emprisonnement et de 100 000 F d'amende.
 
 <!-- p. 231 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 231 - ___ Propositions de la commission ___ -->
 
 toire métropolitain, dans les départe-ments d'outre-mer et dans la collectivité territoriale de Saint-Pierre-et-Miquelon des chiens de la première catégorie mentionnée à l'article L. 211-12.
 
@@ -5567,7 +5342,6 @@ Art. L. 215-3. —  Le fait de dres-ser ou de faire dresser des chiens au mordan
 « Art. L. 215-3. —  I. —  Est puni de six mois d'emprisonnement et de 7.500 euros d'amende :
 
 <!-- p. 232 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 232 - ___ Propositions de la commission ___ -->
 
 F d'amende et de la peine complémen-taire de la confiscation du ou des chiens concernés.
 
@@ -5596,7 +5370,6 @@ Art. L. 211-17. —  Cf. annexe.
 « III. —  Les personnes morales, reconnues pénalement responsables dans les conditions prévues à l'arti-cle 121-2 du code pénal des infractions prévues au I encourent les peines sui-vantes :
 
 <!-- p. 233 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 233 - ___ Propositions de la commission ___ -->
 
 « - l'amende, dans les conditions fixées à l'article 131-38 du code pénal ;
 
@@ -5629,7 +5402,6 @@ Art. 131-16. —  Le règlement qui réprime une contravention peut prévoir, lo
 1° L'article 131-16 est complété par un alinéa ainsi rédigé :
 
 <!-- p. 234 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 234 - ___ Propositions de la commission ___ -->
 
 complémentaires suivantes :. .  . .  . .  . . . .  . .  . .  . .  . .  . .  . .  . .. .  . .  . .  . .  . .  .
 
@@ -5660,7 +5432,6 @@ Toute condamnation pour les dé-lits prévus par les 1º à 6º et le dernier al
 Art. 434-41. —  Est punie de deux ans d'emprisonnement et de 30000 euros d'amende la violation, par le condamné, des obligations ou interdic-tions résultant des peines de suspension ou d'annulation du permis de conduire, d'interdiction de conduire certains véhi- cules terrestres à moteur, d'interdiction de paraître dans certains lieux ou de rencontrer certaines personnes, d'obliga-tion d'accomplir un stage, d'interdiction de détenir ou de porter une arme, de re-trait du permis de chasser, d'interdiction d'émettre des chèques ou d'utiliser des cartes de paiement, de fermeture d'éta-blissement ou d'exclusion des marchés publics prononcées en application des articles 131-5-1, 131-6, 131-10, 131-14, 131-16 ou 131-17.
 
 <!-- p. 235 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 235 - ___ Propositions de la commission ___ -->
 
 4° Au premier alinéa de l'article 434-41, après les mots : « retrait du permis de chasser » sont insérés les mots : « d'interdiction de détenir un animal ».
 
@@ -5680,7 +5451,6 @@ Est également puni des mêmes peines le fait, par une personne recevant la noti
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: - 236 - -->
 
 <!-- tableau id=p236-t070 pages=236-237 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5712,10 +5482,8 @@ Est également puni des mêmes peines le fait, par une personne recevant la noti
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: - 237 - -->
 
 <!-- p. 238 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 238 - ___ Propositions de la commission ___ -->
 
 volontariat ou de l'obligation de dispo-nibilité ne sont pas soumises aux dispo-sitions du premier alinéa de l'article 16 du décret du 29 octobre 1936 relatif aux cumuls de retraites, de rémunérations et de fonctions.
 
@@ -5752,7 +5520,6 @@ Art. L. 121-19. —  Cf. annexe.
 « Art. L. 121-20. —  Pour l’accès à un emploi de l’État, des collectivités territoriales, des établissements publics et des entreprises publiques dont le per-sonnel est soumis à un statut défini par la loi ou le règlement, la limite d’âge est reculée d’un temps égal au temps effec-tif de volontariat au titre du service civil volontaire.
 
 <!-- p. 239 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 239 - ___ Propositions de la commission ___ -->
 
 « Ce temps effectif est également pris en compte dans le calcul de l’ancienneté de service exigée pour la promotion interne au sein des trois fonc-tions publiques. »
 
@@ -5795,7 +5562,6 @@ Les deux premiers alinéas de l'ar-ticle 132-23 relatif à la période de sûret
 1° Supprimé.
 
 <!-- p. 240 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 240 - ___ Propositions de la commission ___ -->
 
 « Art. 222-14-1. —  Les violences habituelles commises par le conjoint ou le concubin de la victime ou par le par-tenaire lié à celle-ci par un pacte civil de solidarité sont punies conformément aux dispositions de l’article 222-14. » ;
 
@@ -5826,7 +5592,6 @@ Art. 226-14. —  L'article 226-13 n'est pas applicable dans les cas où la loi 
 1º A celui qui informe les autori-tés judiciaires, médicales ou administra-tives de privations ou de sévices, y compris lorsqu'il s'agit d'atteintes ou mutilations sexuelles, dont il a eu connaissance et qui ont été infligées à un mineur ou à une personne qui n'est pas en mesure de se protéger en raison de son âge ou de son incapacité physi-que ou psychique ;
 
 <!-- p. 241 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 241 - ___ Propositions de la commission ___ -->
 
 2º Au médecin qui, avec l'accord de la victime, porte à la connaissance du procureur de la République les sévices ou privations qu'il a constatés, sur le plan physique ou psychique, dans l'exercice de sa profession et qui lui permettent de présumer que des violen-ces physiques, sexuelles ou psychiques de toute nature ont été commises. Lors-que la victime est mineure, son accord n'est pas nécessaire ;
 
@@ -5849,7 +5614,6 @@ la presse
 Art. 48-5. —  Toute association, régulièrement déclarée depuis au moins cinq ans à la date des faits, se proposant, par ses statuts, de combattre les violen-ces ou les discriminations fondées sur le sexe ou d'assister les victimes de ces discriminations peut exercer les droits reconnus à la partie civile en ce qui concerne les délits prévus par le neu-
 
 <!-- p. 242 -->
-<!-- entete-page: - 242 - -->
 
 <!-- tableau id=p242-t070 pages=242 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5864,7 +5628,6 @@ Art. 48-5. —  Toute association, régulièrement déclarée depuis au moins ci
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 243 - ___ Propositions de la commission ___ -->
 
 disposition à certaines catégories de mi-neurs, en fonction de leur âge.
 
@@ -5901,7 +5664,6 @@ La commission a également qua-lité pour signaler à l'autorité administra-
 « 2° (Sans modification)
 
 <!-- p. 244 -->
-<!-- entete-page: - 244 - -->
 
 <!-- tableau id=p244-t070 pages=244 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -5920,7 +5682,6 @@ La commission a également qua-lité pour signaler à l'autorité administra-
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 245 - ___ Propositions de la commission ___ -->
 
 exemplaires édités et diffusés. phique ayant obtenu le visa prévu à l’article 19 du code de l’industrie ciné-matographique.
 
@@ -5943,7 +5704,6 @@ Les peines encourues par les per-sonnes morales sont :
 - l'amende, suivant les modalités prévues par l'article 131-38 du code pé- nal ;
 
 <!-- p. 246 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 246 - ___ Propositions de la commission ___ -->
 
 - la confiscation prévue par le 8° de l'article 131-39 du code pénal.
 
@@ -5976,7 +5736,6 @@ Art. 60-2. —  Cf. annexe.
 « Art. 706-47-3. —  Dans le but…
 
 <!-- p. 247 -->
-<!-- entete-page: - 247 - -->
 
 <!-- tableau id=p247-t070 pages=247 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6003,7 +5762,6 @@ Art. 60-2. —  Cf. annexe.
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 248 - ___ Propositions de la commission ___ -->
 
 Art. 99-4. —  Pour les nécessités de l'exécution de la commission roga-toire, l'officier de police judiciaire peut procéder aux réquisitions prévues par le premier alinéa de l'article 60-2.
 
@@ -6036,7 +5794,6 @@ La sortie d'essai comporte une surveillance médicale. Sa durée ne peut dépass
 « La décision de sortie men-tionne l’identité du malade, l’adresse de la résidence habituelle ou du lieu de sé-jour du malade, le calendrier des visites médicales obligatoires et s’il en détient, un numéro de téléphone, ainsi que, le cas échéant, la date de retour à
 
 <!-- p. 249 -->
-<!-- entete-page: - 249 - -->
 
 <!-- tableau id=p249-t070 pages=249 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6054,7 +5811,6 @@ La sortie d'essai comporte une surveillance médicale. Sa durée ne peut dépass
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: - 250 - -->
 
 <!-- tableau id=p250-t070 pages=250 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission | Propositions de la commission |
@@ -6074,7 +5830,6 @@ La sortie d'essai comporte une surveillance médicale. Sa durée ne peut dépass
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 251 - ___ Propositions de la commission ___ -->
 
 Article 20 Article 20
 
@@ -6101,7 +5856,6 @@ La demande d'admission est ac-compagnée de deux certificats médicaux datant de
 Le premier certificat médical ne peut être établi que par un médecin n'exerçant pas dans l'établissement ac-cueillant le malade ; il constate l'état mental de la personne à soigner, indique les particularités de sa maladie et la né- cessité de la faire hospitaliser sans son consentement. Il doit être confirmé par un certificat d'un deuxième médecin qui peut exercer dans l'établissement ac-cueillant le malade. Les deux médecins ne peuvent être parents ou alliés, au quatrième degré inclusivement, ni entre eux, ni des directeurs des établissements mentionnés à l'article L. 3222-1, ni de la personne ayant demandé l'hospitalisa-tion ou de la personne hospitalisée.
 
 <!-- p. 252 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 252 - ___ Propositions de la commission ___ -->
 
 …………………………………………
 
@@ -6134,7 +5888,6 @@ Ces arrêtés ainsi que ceux qui sont pris en application des articles L. 3213-2
 (Alinéa sans modification)
 
 <!-- p. 253 -->
-<!-- entete-page: - 253 - -->
 
 <!-- tableau id=p253-t070 pages=253 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |  |
@@ -6155,7 +5908,6 @@ Ces arrêtés ainsi que ceux qui sont pris en application des articles L. 3213-2
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: - 254 - -->
 
 <!-- tableau id=p254-t070 pages=254 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6180,7 +5932,6 @@ Ces arrêtés ainsi que ceux qui sont pris en application des articles L. 3213-2
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 255 - ___ Propositions de la commission ___ -->
 
 Art. L. 3213-7. —  Lorsque les autorités judiciaires estiment que l'état mental d'une personne qui a bénéficié d'un non-lieu, d'une décision de relaxe ou d'un acquittement en application des dispositions de l'article 122-1 du code pénal nécessite des soins et compromet la sûreté des personnes ou porte atteinte, de façon grave, à l'ordre public, elles avisent immédiatement le représentant de l'Etat dans le département, qui prend sans délai toute mesure utile, ainsi que la commission mentionnée à l'article L. 3222-5. L'avis médical mentionné à l'article L. 3213-1 doit porter sur l'état actuel du malade.
 
@@ -6207,7 +5958,6 @@ Art. 706-53-5. —  Toute per-sonne dont l'identité est enregistrée dans le fi
 La personne est tenue, soit au-près du gestionnaire du fichier, par lettre recommandée avec demande d'avis de réception, soit auprès du commissariat de police ou de la gendarmerie de son domicile, par lettre recommandée avec demande d'avis de réception ou en se présentant au service :
 
 <!-- p. 256 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 256 - ___ Propositions de la commission ___ -->
 
 1º De justifier de son adresse une fois par an ;
 
@@ -6232,7 +5982,6 @@ Art. 706-53-10. —  Toute per-sonne dont l'identité est inscrite dans le fichi
 La demande d'effacement est ir-recevable tant que les mentions concer- nées subsistent au bulletin nº 1 du casier judiciaire de l'intéressé ou sont relatives à une procédure judiciaire qui est tou-jours en cours.
 
 <!-- p. 257 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 257 - ___ Propositions de la commission ___ -->
 
 Si le procureur de la République n'ordonne pas la rectification ou l'effa-cement, la personne peut saisir à cette fin le juge des libertés et de la détention, dont la décision peut être contestée de-vant le président de la chambre de l'ins-truction.
 
@@ -6255,7 +6004,6 @@ I. —  (Alinéa sans modification)
 1º Pour la condamnation à l'amende ou à la peine de jours-amende après un délai de trois ans à compter du jour du paiement de l'amende ou du montant global des jours-amende, de l'expiration de la contrainte judiciaire ou du délai de l'incarcération prévue par l'article 131-25 ou de la prescription ac- complie ;
 
 <!-- p. 258 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 258 - ___ Propositions de la commission ___ -->
 
 2º Pour la condamnation unique soit à un emprisonnement n'excédant pas un an, soit à une peine autre que la réclusion criminelle, la détention crimi-nelle, l'emprisonnement, l'amende ou le jour-amende, après un délai de cinq ans à compter soit de l'exécution de la peine, soit de la prescription accomplie ;
 
@@ -6284,7 +6032,6 @@ Art. 133-14. —  La réhabilitation est acquise de plein droit à la personne m
 ................................................................. « Lorsqu’il s’agit d’une condam-nation assortie du sursis, les délais de réhabilitation courent à compter de la date à laquelle la condamnation est non avenue. » ;
 
 <!-- p. 259 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 259 - ___ Propositions de la commission ___ -->
 
 Art. 133-16. —  La réhabilitation produit les mêmes effets que ceux qui sont prévus par les articles 133-10 et 133-11. Elle efface toutes les incapaci-tés et déchéances qui résultent de la condamnation.
 
@@ -6311,7 +6058,6 @@ La demande d'effacement est ir-recevable tant que les mentions concer-nées subs
 Art. 769. —   Il est fait mention sur les fiches du casier judiciaire des peines ou dispenses de peines pronon-cées après ajournement du prononcé de la peine, des grâces, commutations ou réductions de peines, des décisions qui suspendent ou qui ordonnent l'exécution d'une première condamnation, des déci-sions prises en application du deuxième alinéa de l'article 728-4 ou du premier alinéa de l'article 728-7, des décisions de libération conditionnelle et de révo-cation, des décisions de suspension de peine, des décisions qui rapportent ou suspendent les arrêtés d'expulsion, ainsi que la date de l'expiration de la peine et du paiement de l'amende.
 
 <!-- p. 260 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 260 - ___ Propositions de la commission ___ -->
 
 Sont retirées du casier judiciaire les fiches relatives à des condamnations effacées par une amnistie, par la réhabi-litation de plein droit ou judiciaire ou réformées en conformité d'une décision de rectification du casier judiciaire. Il en est de même, sauf en ce qui concerne les condamnations prononcées pour des faits imprescriptibles, des fiches relati-ves à des condamnations prononcées depuis plus de quarante ans et qui n'ont pas été suivies d'une nouvelle condam-nation à une peine criminelle ou correc-tionnelle.
 
@@ -6330,7 +6076,6 @@ Toutefois, si la durée de la fail-lite personnelle ou de l'interdiction est sup
 3° Le septième alinéa (3°) de l’article 769 est abrogé ;
 
 <!-- p. 261 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 261 - ___ Propositions de la commission ___ -->
 
 tion des délais prévus par les articles 728-4 et 728-7 du code pénal calculés à compter du jour où les condamnations doivent être considérées comme non avenues ;
 
@@ -6351,7 +6096,6 @@ Art. 775. —  Le bulletin nº 2 est le relevé des fiches du casier judiciaire 
 2º Les condamnations dont la mention au bulletin nº 2 a été expressé- ment exclue en application de l'article 775-1 ; 3º Les condamnations pronon-cées pour contraventions de police ;
 
 <!-- p. 262 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 262 - ___ Propositions de la commission ___ -->
 
 4º Les condamnations assorties du bénéfice du sursis, avec ou sans mise à l'épreuve, lorsqu'elles doivent être considérées comme non avenues ; toute-fois, si a été prononcé le suivi socio-judiciaire prévu par l'article 131-36-1 du code pénal ou la peine d'interdiction d'exercer une activité professionnelle ou bénévole impliquant un contact habituel avec des mineurs, la décision continue de figurer au bulletin nº 2 pendant la du-rée de la mesure ;
 
@@ -6372,7 +6116,6 @@ Toutefois, si la durée de l'inter-diction, déchéance ou incapacité, pro-nonc
 13º Les condamnations pronon-cées par des juridictions étrangères ;
 
 <!-- p. 263 -->
-<!-- entete-page: - 263 - -->
 
 <!-- tableau id=p263-t070 pages=263 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6394,7 +6137,6 @@ Toutefois, si la durée de l'inter-diction, déchéance ou incapacité, pro-nonc
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 264 - ___ Propositions de la commission ___ -->
 
 joint à une personne ayant fait un usage illicite de stupéfiants, de suivre une cure de désintoxication ou de se placer sous surveillance médicale, il en informe l'autorité sanitaire compétente. Celle-ci fait procéder à un examen médical et à une enquête sur la vie familiale, profes-sionnelle et sociale de l'intéressé.
 
@@ -6431,7 +6173,6 @@ Alinéa supprimé.
 En cas d'interruption du traite-ment, le directeur de l'établissement ou le médecin responsable du traitement en informe immédiatement l'autorité sani-
 
 <!-- p. 265 -->
-<!-- entete-page: - 265 - -->
 
 <!-- tableau id=p265-t070 pages=265 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6490,7 +6231,6 @@ Code pénal Art. L. 131-35-1. —  Cf infra.
 « Les personnes coupables de ce délit encourent également, à titre de peine complémentaire, l’obligation
 
 <!-- p. 266 -->
-<!-- entete-page: - 266 - -->
 
 <!-- tableau id=p266-t070 pages=266-267 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6519,10 +6259,8 @@ Code pénal Art. L. 131-35-1. —  Cf infra.
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: - 267 - -->
 
 <!-- p. 268 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 268 - ___ Propositions de la commission ___ -->
 
 de police judiciaire adjoints font procé-der aux vérifications destinées à établir la preuve de l’usage de produits stupé-fiants.
 
@@ -6551,7 +6289,6 @@ de police judiciaire adjoints font procé-der aux vérifications destinées à �
 « 2° L’annulation du permis de conduire avec interdiction de solliciter la délivrance d’un nouveau permis pen-dant trois ans au plus ;
 
 <!-- p. 269 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 269 - ___ Propositions de la commission ___ -->
 
 « 3° La peine de travail d’intérêt général selon les modalités prévues à l’article 131-8 du code pénal et selon les conditions prévues aux articles 131-22 à 131-24 du même code ;
 
@@ -6582,7 +6319,6 @@ Art. 131-8. —  Cf. infra en face de l’article 42 du projet de loi.
 « 4° La peine de jour-amende dans les conditions fixées aux articles
 
 <!-- p. 270 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 270 - ___ Propositions de la commission ___ -->
 
 131-5 et 131-25 du code pénal ;
 
@@ -6611,7 +6347,6 @@ L'accomplissement du stage donne lieu à la remise au condamné d'une attestatio
 « Les personnes coupables de ce délit encourent également la peine complémentaire d’obligation d’accomplir un stage de sensibilisation aux dangers de l’usage de produits stu-péfiants, selon les modalités fixées à l’article 131-35-1. »
 
 <!-- p. 271 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 271 - ___ Propositions de la commission ___ -->
 
 Code de la route
 
@@ -6636,7 +6371,6 @@ Le II de l’article L. 235-1 est complété par un alinéa ainsi rédigé :
 7° L’obligation d’accomplir, à ses frais, un stage de sensibilisation aux dangers de l’usage des produits stupé-fiants.
 
 <!-- p. 272 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 272 - ___ Propositions de la commission ___ -->
 
 III. —  L'immobilisation du vé-hicule peut être prescrite dans les condi-tions prévues aux articles L. 325-1 à L. 325-3.
 
@@ -6657,7 +6391,6 @@ Le II de l’article L. 235-3 est complété par un alinéa ainsi rédigé :
 4º La peine de jours-amende dans les conditions fixées aux articles 131-5 et 131-25 du code pénal ; 5º L'interdiction de conduire cer-tains véhicules terrestres à moteur, y compris ceux pour la conduite desquels le permis de conduire n'est pas exigé, pour une durée de cinq ans au plus ;
 
 <!-- p. 273 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 273 - ___ Propositions de la commission ___ -->
 
 6º L'obligation d'accomplir, à ses frais, un stage de sensibilisation à la sé-curité routière.
 
@@ -6714,7 +6447,6 @@ De même, l'action publique n'est pas exercée à l'égard des personnes ayant f
 (Alinéa sans modification)
 
 <!-- p. 274 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 274 - ___ Propositions de la commission ___ -->
 
 fiants, lorsqu'il est établi qu'elles se sont soumises, depuis les faits qui leur sont reprochés, à une cure de désintoxication ou à une surveillance médicale, dans les conditions prévues par les chapitres II et IV du titre Ier du présent livre.
 
@@ -6751,7 +6483,6 @@ L'exécution de l'ordonnance prescrivant cette cure se poursuit, s'il y a lieu, 
 « L’exécution de cette ordon-nance se poursuit, s’il y a lieu, après la clôture de l’information, les règles fixées par l’article 148-1 (deuxième à quatrième alinéas) du code de procédure
 
 <!-- p. 275 -->
-<!-- entete-page: - 275 - -->
 
 <!-- tableau id=p275-t070 pages=275 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6772,7 +6503,6 @@ L'exécution de l'ordonnance prescrivant cette cure se poursuit, s'il y a lieu, 
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 276 - ___ Propositions de la commission ___ -->
 
 Code pénal Art. 132-45. —  La juridiction de condamnation ou le juge de l'application des peines peut imposer spécialement au condamné l'observation de l'une ou de plusieurs des obligations suivantes :
 
@@ -6807,7 +6537,6 @@ L’article 41-2 du code de procé-dure pénale est ainsi modifié :
 1º Verser une amende de compo-sition au Trésor public. Le montant de cette amende, qui ne peut excéder le montant maximum de l'amende encou-rue, est fixé en fonction de la gravité des faits ainsi que des ressources et des charges de la personne. Son versement peut être échelonné, selon un échéancier fixé par le procureur de la République, à l'intérieur d'une période qui ne peut être supérieure à un an ;
 
 <!-- p. 277 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 277 - ___ Propositions de la commission ___ -->
 
 2º Se dessaisir au profit de l'Etat de la chose qui a servi ou était destinée à commettre l'infraction ou qui en est le produit ;
 
@@ -6834,7 +6563,6 @@ L’article 41-2 du code de procé-dure pénale est ainsi modifié :
 11º Ne pas rencontrer ou rece-voir, pour une durée qui ne saurait ex- céder six mois, le ou les coauteurs ou complices éventuels désignés par le pro-cureur de la République ou ne pas entrer en relation avec eux ;
 
 <!-- p. 278 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 278 - ___ Propositions de la commission ___ -->
 
 12º Ne pas quitter le territoire na-tional et remettre son passeport pour une durée qui ne saurait excéder six mois ;
 
@@ -6857,7 +6585,6 @@ L’article 41-2 du code de procé-dure pénale est ainsi modifié :
 ...alcooliques. » ;
 
 <!-- p. 279 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 279 - ___ Propositions de la commission ___ -->
 
 Lorsque la victime est identi-fiée, et sauf si l'auteur des faits justifie de la réparation du préjudice commis, le procureur de la République doit égale-ment proposer à ce dernier de réparer les dommages causés par l'infraction dans un délai qui ne peut être supérieur à six mois. Il informe la victime de cette pro-position.
 
@@ -6872,7 +6599,6 @@ Lorsque l'auteur des faits donne son accord aux mesures proposées, le procureur
 Si la personne n'accepte pas la composition pénale ou si, après avoir donné son accord, elle n'exécute pas in-tégralement les mesures décidées, le procureur de la République met en mouvement l'action publique, sauf élé-ment nouveau. En cas de poursuites et de condamnation, il est tenu compte, s'il y a lieu, du travail déjà accompli et des sommes déjà versées par la personne.
 
 <!-- p. 280 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 280 - ___ Propositions de la commission ___ -->
 
 Les actes tendant à la mise en oeuvre ou à l'exécution de la composi-tion pénale sont interruptifs de la pres-cription de l'action publique.
 
@@ -6895,7 +6621,6 @@ Le président du tribunal peut dé-signer, aux fins de validation de la com-posi
 Les modalités d'application du présent article sont fixées par décret en
 
 <!-- p. 281 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 281 - ___ Propositions de la commission ___ -->
 
 Conseil d'Etat. . .  . .  . .  . .  . .  . .  . .  . .  . .  . .  . .  . .  . .
 
@@ -6930,7 +6655,6 @@ Cette procédure n'est pas appli-cable :
 Le ministère public ne peut re-courir à la procédure simplifiée que lorsqu'il résulte de l'enquête de police judiciaire que les faits reprochés au pré-venu sont établis et que les renseigne-ments concernant la personnalité de ce-lui-ci, et notamment ses charges et ses ressources, sont suffisants pour permet-tre la détermination de la peine.
 
 <!-- p. 282 -->
-<!-- entete-page: - 282 - -->
 
 <!-- tableau id=p282-t070 pages=282-283 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -6969,10 +6693,8 @@ Le ministère public ne peut re-courir à la procédure simplifiée que lorsqu'i
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: - 283 - -->
 
 <!-- p. 284 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 284 - ___ Propositions de la commission ___ -->
 
 dents encourent également, à titre de peine complémentaire, l’obligation d’accomplir un stage de sensibilisation aux dangers de l’usage de produits stu-péfiants, selon les modalités fixées à l’article 131-35-1. »
 
@@ -7003,7 +6725,6 @@ Art. 312-13. —  Les personnes physiques coupables de l'une des infrac-tions pr
 4º La confiscation de la chose qui a servi ou était destinée à commettre l'infraction ou de la chose qui en est le
 
 <!-- p. 285 -->
-<!-- entete-page: - 285 - -->
 
 <!-- tableau id=p285-t070 pages=285 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -7022,7 +6743,6 @@ Art. 312-13. —  Les personnes physiques coupables de l'une des infrac-tions pr
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 286 - ___ Propositions de la commission ___ -->
 
 .................................................................
 
@@ -7059,7 +6779,6 @@ Art. 222-13. —  Les violences ayant entraîné une incapacité de travail inf�
 13º Dans un moyen de transport collectif de voyageurs ou dans un lieu destiné à l'accès à un moyen de trans-port collectif de voyageurs.
 
 <!-- p. 287 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 287 - ___ Propositions de la commission ___ -->
 
 « 14° Par une personne agissant en état d’ivresse manifeste ou sous l’emprise manifeste de produits stupé-fiants. » ;
 
@@ -7082,7 +6801,6 @@ Art. 222-14. — Les violences ha-bituelles sur un mineur de quinze ans ou sur u
 Les deux premiers alinéas de l'ar-ticle 132-23 relatif à la période de sûreté sont applicables aux cas prévus aux 1º et 2º du présent article. .................................................................
 
 <!-- p. 288 -->
-<!-- entete-page: - 288 - -->
 
 <!-- tableau id=p288-t070 pages=288 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission | Propositions de la commission | Propositions de la commission |
@@ -7107,7 +6825,6 @@ Les deux premiers alinéas de l'ar-ticle 132-23 relatif à la période de sûret
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 289 - ___ Propositions de la commission ___ -->
 
 Art. 222-30. —  L'infraction dé-finie à l'article 222-29 est punie de dix ans d'emprisonnement et de 150000 euros d'amende :........................
 
@@ -7156,7 +6873,6 @@ délinquante
 Art. 5. —  Aucune poursuite ne pourra être exercée en matière de crime contre les mineurs sans information pré-alable.
 
 <!-- p. 290 -->
-<!-- entete-page: - 290 - -->
 
 <!-- tableau id=p290-t070 pages=290 -->
 |  | Texte en vigueur |  | Texte du projet de loi | Propositions de la commission |
@@ -7184,7 +6900,6 @@ Art. 5. —  Aucune poursuite ne pourra être exercée en matière de crime cont
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 291 - ___ Propositions de la commission ___ -->
 
 l’audition du mineur ou de ses représen-tants légaux. Dans ce dernier cas, l’audition est de droit. Si ce magistrat rend une ordonnance ne validant pas la composition, la proposition devient ca-duque. La décision du juge des enfants, qui est notifiée à l’auteur des faits et à ses représentants légaux et, le cas échéant, à la victime, n’est pas suscepti-ble de recours. Le procureur de la Ré-publique met en mouvement l’action publique, sauf élément nouveau.
 
@@ -7239,7 +6954,6 @@ Art. 8. —  Le juge des enfants ef-fectuera toutes diligences et investiga-tion
 A cet effet, il procédera à une enquête, soit par voie officieuse, soit dans les formes prévues par le chapitre Ier du titre III du livre Ier du code de procédure pénale.
 
 <!-- p. 292 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 292 - ___ Propositions de la commission ___ -->
 
 Dans ce dernier cas, et si l'ur-gence l'exige, le juge des enfants pourra entendre le mineur sur sa situation fami-liale ou personnelle sans être tenu d'ob-server les dispositions du deuxième ali-néa de l'article 114 du code de procédure pénale.
 
@@ -7266,7 +6980,6 @@ Il pourra, avant de se prononcer au fond, ordonner à l'égard du mineur mis en 
 Il pourra ensuite, par ordon-nance, soit déclarer n'y avoir lieu à sui-vre et procéder comme il est dit à l'arti-cle 177 du code de procédure pénale, soit renvoyer le mineur devant le tribu-nal pour enfants ou, s'il y a lieu, devant le juge d'instruction.
 
 <!-- p. 293 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 293 - ___ Propositions de la commission ___ -->
 
 Il pourra également, par juge-ment rendu en chambre du conseil :
 
@@ -7295,7 +7008,6 @@ Il pourra également, par juge-ment rendu en chambre du conseil :
 Dans tous les cas, il pourra, le cas échéant, prescrire que le mineur sera placé jusqu'à un âge qui n'excèdera pas celui de sa majorité sous le régime de la liberté surveillée.
 
 <!-- p. 294 -->
-<!-- entete-page: - 294 - -->
 
 <!-- tableau id=p294-t070 pages=294 -->
 | Texte en vigueur | + | Texte du projet de loi | Propositions de la commission |
@@ -7321,7 +7033,6 @@ Dans tous les cas, il pourra, le cas échéant, prescrire que le mineur sera pla
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 295 - ___ Propositions de la commission ___ -->
 
 application des dispositions de l'article 10 et notamment dans un centre éducatif fermé prévu à l'article 33.
 
@@ -7360,7 +7071,6 @@ Le contrôle judiciaire auquel peuvent être astreints en matière correc-tionne
 « 2° (Alinéa sans modification)
 
 <!-- p. 296 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 296 - ___ Propositions de la commission ___ -->
 
 Art. 11-2. —  Cf. infra.
 
@@ -7387,7 +7097,6 @@ S'il s'agit d'un délit puni de dix ans d'emprisonnement, la durée de la déten
 Lorsque interviennent plusieurs révocations du contrôle judiciaire, la du-rée cumulée de la détention ne peut ex-céder une durée totale d'un mois dans le cas visé au premier alinéa et de deux mois dans le cas visé au deuxième ali-néa.
 
 <!-- p. 297 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 297 - ___ Propositions de la commission ___ -->
 
 …………………………………………
 
@@ -7424,7 +7133,6 @@ Il en est de même de la composi-tion prévisionnelle de ces audiences, sans pr�
 Les décisions prévues au présent article sont prises, après avis de l'as-semblée générale du tribunal, à la fin de l'année judiciaire pour l'année judiciaire suivante, et peuvent, en cas de nécessité,
 
 <!-- p. 298 -->
-<!-- entete-page: - 298 - -->
 
 <!-- tableau id=p298-t070 pages=298-301 -->
 | Texte en vigueur |  | Texte du projet de loi | Propositions de la commission |
@@ -7498,10 +7206,8 @@ Les décisions prévues au présent article sont prises, après avis de l'as-sem
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: - 301 - -->
 
 <!-- p. 302 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 302 - ___ Propositions de la commission ___ -->
 
 neur en matière correctionnelle.
 
@@ -7530,7 +7236,6 @@ Après le troisième alinéa de l’article 20-7 de l’ordonnance du 2 fé-vrie
 Le tribunal pour enfants qui ajourne le prononcé de la mesure éduca-tive ou de la peine peut ordonner à l'égard du mineur, à titre provisoire, son placement dans un établissement public ou habilité à cet effet, une mesure de li-berté surveillée préjudicielle ou une me- sure ou une activité d'aide ou de répara-tion dans les conditions prévues à l'arti-cle 12-1.
 
 <!-- p. 303 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 303 - ___ Propositions de la commission ___ -->
 
 « Lorsque l’ajournement du pro-noncé de la mesure éducative ou de la peine est ordonné, le tribunal pour en-fants peut ordonner au mineur d’accomplir une mesure d’activité de jour. »
 
@@ -7559,7 +7264,6 @@ L'habilitation prévue à l'alinéa précédent ne peut être délivrée qu'aux 
 A l'issue du placement en centre éducatif fermé ou, en cas de révocation du contrôle judiciaire ou du sursis avec mise à l'épreuve, à la fin de la mise en détention, le juge des enfants prend toute mesure permettant d'assurer la continuité de la prise en charge éduca-tive du mineur en vue de sa réinsertion durable dans la société.
 
 <!-- p. 304 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 304 - ___ Propositions de la commission ___ -->
 
 CHAPITRE VIII CHAPITRE VIII
 
@@ -7598,7 +7302,6 @@ I. —  Après le huitième alinéa de l’article 131-3 du code pénal, il est 
 1º L'emprisonnement ; 2º L'amende ; 3º Le jour-amende ; 4º Le stage de citoyenneté ; 5º Le travail d'intérêt général ; 6º Les peines privatives ou res-trictives de droits prévues à l'article 131-6 ; 7º Les peines complémentaires prévues à l'article 131-10.
 
 <!-- p. 305 -->
-<!-- entete-page: - 305 - -->
 
 <!-- tableau id=p305-t070 pages=305 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -7626,7 +7329,6 @@ Le juge de l'application des pei-nes peut, avec l'accord du procureur de la Rép
 Les dispositions du présent arti-cle sont également applicables, sauf si la loi en dispose autrement, aux décisions du juge de l'application des peines concernant les peines de suivi socio-judiciaire, d'interdiction de séjour, de travail d'intérêt général, d'emprisonne-ment avec sursis assorti de la mise à l'épreuve ou de l'obligation d'accomplir un travail d'intérêt général, ou les mesu-res d'ajournement du prononcé de la peine avec mise à l'épreuve. ................................................................
 
 <!-- p. 306 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 306 - ___ Propositions de la commission ___ -->
 
 Article 44 Article 44
 
@@ -7653,7 +7355,6 @@ Art. 131-16. —  Le règlement qui réprime une contravention peut prévoir, lo
 « 9° L’obligation d’accomplir, à ses frais, un stage de responsabilité pa-rentale, selon les modalités fixées à l’article 131-35-1 du code pénal. » ;
 
 <!-- p. 307 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 307 - ___ Propositions de la commission ___ -->
 
 ................................................................ 2° L’article 131-35-1 est ainsi modifié :
 
@@ -7698,7 +7399,6 @@ Art. 223-18. —  Les personnes physiques coupables de l'infraction pré-vue à 
 4º L'annulation du permis de conduire, avec interdiction de solliciter la délivrance d'un nouveau permis pen-dant cinq ans au plus ;.. .  . .  . .  . .  . .  . .
 
 <!-- p. 308 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 308 - ___ Propositions de la commission ___ -->
 
 « 4° ter L’obligation d’accomplir un stage de responsabilité parentale, se-lon les modalités fixées à l’article 131-35-1. » ;
 
@@ -7731,7 +7431,6 @@ Art. 225-20. —  Les personnes physiques coupables des infractions prévues par
 3º L'interdiction de séjour ; 4º L'interdiction d'exploiter, di-rectement ou indirectement, les établis-sements ouverts au public ou utilisés par le public énumérés dans la décision de condamnation, d'y être employé à quel-que titre que ce soit et d'y prendre ou d'y conserver une quelconque participation financière ;
 
 <!-- p. 309 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 309 - ___ Propositions de la commission ___ -->
 
 5º L'interdiction, pour une durée de cinq ans au plus, de détenir ou de porter une arme soumise à autorisation ;
 
@@ -7762,7 +7461,6 @@ Art. 227-29. —  Les personnes physiques coupables des infractions prévues au 
 6º L'interdiction, soit à titre défi-nitif, soit pour une durée de dix ans au plus, d'exercer une activité profession-nelle ou bénévole impliquant un contact habituel avec des mineurs.
 
 <!-- p. 310 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 310 - ___ Propositions de la commission ___ -->
 
 « 7° L’obligation d’accomplir un stage de responsabilité parentale, selon les modalités fixées à l’article 131-35-1. » ;
 
@@ -7803,7 +7501,6 @@ Les personnes coupables des in-fractions prévues à l'alinéa précédent encou
 « 2° Obligation d’accomplir un stage de responsabilité parentale, selon les modalités fixées à l’article 131-35-1 du code pénal. » ;
 
 <!-- p. 311 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 311 - ___ Propositions de la commission ___ -->
 
 2° L’article L. 3355-3 est ainsi modifié :
 
@@ -7840,7 +7537,6 @@ Au deuxième alinéa de l’article 375-2 du code civil, après les mots : « or
 (Sans modification)
 
 <!-- p. 312 -->
-<!-- entete-page: - 312 - -->
 
 <!-- tableau id=p312-t070 pages=312 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -7861,7 +7557,6 @@ Au deuxième alinéa de l’article 375-2 du code civil, après les mots : « or
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 313 - ___ Propositions de la commission ___ -->
 
 République et assermentés, sont autori-sés à constater par procès-verbal les contraventions aux arrêtés de police du maire de Paris pris en application de l'article L. 2512-13, dans les conditions et selon les modalités fixées par décret en Conseil d'Etat. Ils constatent égale-ment par procès-verbal les contraven-tions mentionnées au livre VI du code pénal dont la liste est fixée par décret en Conseil d'Etat, dès lors qu'elles ne né-cessitent pas de leur part d'actes d'en-quêtes et à l'exclusion de celles répri-mant des atteintes à l'intégrité des personnes.
 
@@ -7898,7 +7593,6 @@ En cas de récidive, l'amende sera portée au double et un emprisonnement de tro
 (Alinéa sans modification)
 
 <!-- p. 314 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 314 - ___ Propositions de la commission ___ -->
 
 ainsi que les appareils et le matériel de toute nature servant à l’exploitation ;
 
@@ -7929,7 +7623,6 @@ ainsi que les appareils et le matériel de toute nature servant à l’exploitat
 (Alinéa sans modification)
 
 <!-- p. 315 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 315 - ___ Propositions de la commission ___ -->
 
 2° L’article 23 est ainsi modifié : 2° (Sans modification)
 
@@ -7950,7 +7643,6 @@ c) Il est ajouté un paragraphe II ainsi rédigé :
 « II. —  Outre les pouvoirs qu’ils tiennent de l’article 529-4 du code de procédure pénale, les agents mentionnés au I sont habilités à relever l’identité des auteurs d’infractions mentionnées à ce I pour l’établissement des procès-verbaux y afférents.
 
 <!-- p. 316 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 316 - ___ Propositions de la commission ___ -->
 
 En outre, les auxiliaires contrac-tuels de police seront habilités à relever les contraventions aux dispositions concernant l'arrêt et le stationnement.
 
@@ -7975,7 +7667,6 @@ b) Après le premier alinéa, il est inséré deux alinéas ainsi rédigés :
 « Ils informent de cette mesure, sans délai et par tout moyen, un officier de police judiciaire territorialement compétent. »
 
 <!-- p. 317 -->
-<!-- entete-page: - 317 - -->
 
 <!-- tableau id=p317-t070 pages=317 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -8000,7 +7691,6 @@ b) Après le premier alinéa, il est inséré deux alinéas ainsi rédigés :
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 318 - ___ Propositions de la commission ___ -->
 
 cadre et dans les formes prévues par les lois organiques ou spéciales qui leur sont propres ;
 
@@ -8025,7 +7715,6 @@ La transaction peut également consister en l'exécution, au profit de la commun
 Lorsqu'une de ces contraventions n'a pas été commise au préjudice de la commune mais a été commise sur le ter- ritoire de celle-ci, le maire peut proposer au procureur de la République de procé-der à une des mesures prévues par les articles 41-1 ou 41-3 du présent code. Il est avisé par le procureur de la Républi-que de la suite réservée à sa proposition.
 
 <!-- p. 319 -->
-<!-- entete-page: Texte en vigueur ___ Texte du projet de loi - 319 - ___ Propositions de la commission ___ -->
 
 Les dispositions du présent arti-cle s'appliquent aux contraventions de même nature que les agents de la ville de Paris chargés d'un service de police et les agents de surveillance de Paris sont habilités à constater par procès-verbal conformément aux dispositions des articles L. 2512-16 et L. 2512-16-1 du code général des collectivités territo-riales.
 
@@ -8048,7 +7737,6 @@ II. —  A défaut de paiement im-médiat entre leurs mains, les agents de l'exp
 Si le contrevenant refuse ou se trouve dans l'impossibilité de justifier de son identité, l'agent de l'exploitant en rend compte immédiatement à tout offi-cier de police judiciaire de la police na-tionale ou de la gendarmerie nationale territorialement compétent, qui peut alors lui ordonner sans délai de lui pré-senter sur-le-champ le contrevenant. A défaut de cet ordre, l'agent de l'exploi-tant ne peut retenir le contrevenant. Lorsque l'officier de police judiciaire mentionné au présent alinéa décide de
 
 <!-- p. 320 -->
-<!-- entete-page: - 320 - -->
 
 <!-- tableau id=p320-t070 pages=320-324 -->
 | Texte en vigueur | Texte du projet de loi | Propositions de la commission |
@@ -8118,10 +7806,8 @@ Si le contrevenant refuse ou se trouve dans l'impossibilité de justifier de son
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: - 324 - -->
 
 <!-- p. 325 -->
-<!-- entete-page: - 325 - -->
 
 # ANNEXE AU TABLEAU COMPARATIF
 
@@ -8146,7 +7832,6 @@ Si le contrevenant refuse ou se trouve dans l'impossibilité de justifier de son
 Art. 6, 21 et 23.
 
 <!-- p. 327 -->
-<!-- entete-page: - 327 - -->
 
 ## Code de l’action sociale et des familles
 
@@ -8163,7 +7848,6 @@ Lorsqu'il constate que les obligations incombant aux parents ou au représentant
 1º Demander au directeur de l'organisme débiteur des prestations familiales la suspension du versement de tout ou partie des prestations afférentes à l'enfant, en application de l'article L. 552-3 du code de la sécurité sociale ;
 
 <!-- p. 328 -->
-<!-- entete-page: - 328 - -->
 
 2º Saisir le procureur de la République de faits susceptibles de constituer une infraction pénale ;
 
@@ -8182,7 +7866,6 @@ Dans le cas où la personne mentionnée au précédent alinéa suit ou a suivi u
 Un décret en Conseil d'Etat, pris après avis du Conseil national de l'ordre des médecins, définit les modalités d'application du présent article. Il prévoit notamment les conditions que doivent remplir la délivrance, le renouvellement ou la validation du permis de chasser ou de la licence de tir pour que la présentation de ces documents, au moment de la demande d'autorisation d'acquisition ou de détention, ou de son renouvellement, ou de la déclaration, supplée l'obligation prévue au premier alinéa. Il prévoit également les conditions dans lesquelles le préfet peut vérifier si la personne mentionnée au premier alinéa est ou a été dans le cas mentionné au deuxième alinéa.
 
 <!-- p. 329 -->
-<!-- entete-page: - 329 - -->
 
 ## Code général des collectivités territoriales
 
@@ -8205,7 +7888,6 @@ Art. L. 2212-2. —  La police municipale a pour objet d'assurer le bon ordre, l
 8º Le soin de réglementer la fermeture annuelle des boulangeries, lorsque cette fermeture est rendue nécessaire pour l'application de la législation sur les congés payés, après consultation des organisations patronales et ouvrières, de manière à assurer le ravitaillement de la population.
 
 <!-- p. 330 -->
-<!-- entete-page: - 330 - -->
 
 ## Code pénal
 
@@ -8228,7 +7910,6 @@ Au cours du délai prévu par le présent article, le condamné doit satisfaire 
 Art. 131-23. —  Le travail d'intérêt général est soumis aux prescriptions législatives et réglementaires relatives au travail de nuit, à l'hygiène, à la sécurité ainsi qu'au travail des femmes et des jeunes travailleurs. Le travail d'intérêt général peut se cumuler avec l'exercice de l'activité professionnelle.
 
 <!-- p. 331 -->
-<!-- entete-page: - 331 - -->
 
 Art. 131-24. —  L'Etat répond du dommage ou de la part du dommage qui est causé à autrui par un condamné et qui résulte directement de l'application d'une décision comportant l'obligation d'accomplir un travail d'intérêt général.
 
@@ -8251,7 +7932,6 @@ Art. 131-36-1. —  Dans les cas prévus par la loi, la juridiction de jugement 
 Le suivi socio-judiciaire emporte, pour le condamné, l'obligation de se soumettre, sous le contrôle du juge de l'application des peines et pendant une durée déterminée par la juridiction de jugement, à des mesures de surveillance et d'assistance destinées à prévenir la récidive. La durée du suivi socio-judiciaire ne peut excéder dix ans en cas de condamnation pour délit ou vingt ans en cas de condamnation pour crime. Toutefois, en matière correctionnelle, cette durée peut être portée à vingt ans par décision spécialement motivée de la juridiction de jugement ; lorsqu'il s'agit d'un crime puni de trente ans de réclusion criminelle, cette durée est de trente ans ; lorsqu'il s'agit d'un crime puni de la réclusion criminelle à perpétuité, la cour d'assises peut décider que le suivi socio-judiciaire s'appliquera sans limitation de durée, sous réserve de la possibilité pour le tribunal de l'application des peines de mettre fin à la mesure à l'issue d'un délai de trente ans, selon les modalités prévues par l'article 712-7 du code de procédure pénale.
 
 <!-- p. 332 -->
-<!-- entete-page: - 332 - -->
 
 La décision de condamnation fixe également la durée maximum de l'emprisonnement encouru par le condamné en cas d'inobservation des obligations qui lui sont imposées. Cet emprisonnement ne peut excéder trois ans en cas de condamnation pour délit et sept ans en cas de condamnation pour crime. Les conditions dans lesquelles le juge de l'application des peines peut ordonner, en tout ou partie, l'exécution de l'emprisonnement sont fixées par le code de procédure pénale.
 
@@ -8278,7 +7958,6 @@ Art. 131-39. —  Lorsque la loi le prévoit à l'encontre d'une personne morale
 6º L'interdiction, à titre définitif ou pour une durée de cinq ans au plus, de faire appel public à l'épargne ;
 
 <!-- p. 333 -->
-<!-- entete-page: - 333 - -->
 
 7º L'interdiction, pour une durée de cinq ans au plus, d'émettre des chèques autres que ceux qui permettent le retrait de fonds par le tireur auprès du tiré ou ceux qui sont certifiés ou d'utiliser des cartes de paiement ;
 
@@ -8307,7 +7986,6 @@ Lorsque les prescriptions ont été exécutées avec retard, la juridiction liqu
 Lorsqu'il y a inexécution des prescriptions, la juridiction liquide s'il y a lieu l'astreinte, prononce les peines et peut en outre, dans les cas et selon les conditions prévues par la loi ou le règlement, ordonner que l'exécution de ces prescriptions soit poursuivie d'office aux frais du condamné.
 
 <!-- p. 334 -->
-<!-- entete-page: - 334 - -->
 
 Sauf dispositions contraires, la décision sur la peine intervient au plus tard un an après la décision d'ajournement.
 
@@ -8338,7 +8016,6 @@ Art. 222-8. —  L'infraction définie à l'article 222-7 est punie de vingt ans
 5º ter A raison de l'orientation sexuelle de la victime ;
 
 <!-- p. 335 -->
-<!-- entete-page: - 335 - -->
 
 6º Par le conjoint ou le concubin de la victime ou le partenaire lié à la victime par un pacte civil de solidarité ;
 
@@ -8369,7 +8046,6 @@ Art. 222-10. —  L'infraction définie à l'article 222-9 est punie de quinze a
 4º ter Sur un agent d'un exploitant de réseau de transport public de voyageurs ou toute autre personne chargée d'une mission de service public ainsi que sur un professionnel de santé, dans l'exercice de ses fonctions, lorsque la qualité de la victime est apparente ou connue de l'auteur ;
 
 <!-- p. 336 -->
-<!-- entete-page: - 336 - -->
 
 5º Sur un témoin, une victime ou une partie civile, soit pour l'empêcher de dénoncer les faits, de porter plainte ou de déposer en justice, soit en raison de sa dénonciation, de sa plainte ou de sa déposition ;
 
@@ -8404,7 +8080,6 @@ Art. 222-12. —  L'infraction définie à l'article 222-11 est punie de cinq an
 4º bis Sur le conjoint, les ascendants et les descendants en ligne directe des personnes mentionnées au 4º ou sur toute autre personne vivant habituellement à leur domicile, en raison des fonctions exercées par ces personnes ;
 
 <!-- p. 337 -->
-<!-- entete-page: - 337 - -->
 
 4º ter Sur un agent d'un exploitant de réseau de transport public de voyageurs ou toute autre personne chargée d'une mission de service public ainsi que sur un professionnel de santé, dans l'exercice de ses fonctions, lorsque la qualité de la victime est apparente ou connue de l'auteur ;
 
@@ -8437,7 +8112,6 @@ Les deux premiers alinéas de l'article 132-23 relatif à la période de sûret�
 Art. 222-13. —  Les violences ayant entraîné une incapacité de travail inférieure ou égale à huit jours ou n'ayant entraîné aucune incapacité de travail sont punies de trois ans d'emprisonnement et de 45.000 euros d'amende lorsqu'elles sont commises :
 
 <!-- p. 338 -->
-<!-- entete-page: - 338 - -->
 
 1º Sur un mineur de quinze ans ;
 
@@ -8468,7 +8142,6 @@ Art. 222-13. —  Les violences ayant entraîné une incapacité de travail inf�
 10º Avec usage ou menace d'une arme ;
 
 <!-- p. 339 -->
-<!-- entete-page: - 339 - -->
 
 11º Lorsque les faits sont commis à l'intérieur d'un établissement scolaire ou éducatif, ou, à l'occasion des entrées ou des sorties des élèves, aux abords d'un tel établissement ;
 
@@ -8493,7 +8166,6 @@ Art. 227-18. —  Le fait de provoquer directement un mineur à faire un usage i
 Lorsqu'il s'agit d'un mineur de quinze ans ou que les faits sont commis à l'intérieur d'un établissement scolaire ou éducatif ou, à l'occasion des entrées ou des sorties des élèves, aux abords d'un tel établissement, l'infraction définie par le présent article est punie de sept ans d'emprisonnement et de 150.000 euros d'amende.
 
 <!-- p. 340 -->
-<!-- entete-page: - 340 - -->
 
 Art. 227-18-1. —  Le fait de provoquer directement un mineur à transporter, détenir, offrir ou céder des stupéfiants est puni de sept ans d'emprisonnement et de 150.000 euros d'amende.
 
@@ -8516,7 +8188,6 @@ Les peines sont portées à dix ans d'emprisonnement et 1 000 000 euros d'amende
 Art. 227-23. —  Le fait, en vue de sa diffusion, de fixer, d'enregistrer ou de transmettre l'image ou la représentation d'un mineur lorsque cette image ou cette représentation présente un caractère pornographique est puni de cinq ans d'emprisonnement et de 75 000 euros d'amende.
 
 <!-- p. 341 -->
-<!-- entete-page: - 341 - -->
 
 Le fait d'offrir, de rendre disponible ou de diffuser une telle image ou représentation, par quelque moyen que ce soit, de l'importer ou de l'exporter, de la faire importer ou de la faire exporter, est puni des mêmes peines.
 
@@ -8545,7 +8216,6 @@ Art. 20. —  Sont agents de police judiciaire :
 3º(Abrogé) ;
 
 <!-- p. 342 -->
-<!-- entete-page: - 342 - -->
 
 4º Les gardiens de la paix issus de l'ancien corps des gradés et gardiens de la police nationale nommés stagiaires avant le 31 décembre 1985, lorsqu'ils comptent au moins deux ans de services en qualité de titulaires et ont satisfait aux épreuves d'un examen technique dans des conditions fixées par décret en Conseil d'Etat ou détiennent les qualifications professionnelles permettant l'accès au grade supérieur ;
 
@@ -8576,7 +8246,6 @@ Art. 21. —  Sont agents de police judiciaire adjoints :
 1º quinquies Les militaires servant au titre de la réserve opérationnelle de la gendarmerie nationale ne remplissant pas les conditions prévues par l'article 20-1 ;
 
 <!-- p. 343 -->
-<!-- entete-page: - 343 - -->
 
 2º Les agents de police municipale.
 
@@ -8607,7 +8276,6 @@ Art. 41-1. —  S'il lui apparaît qu'une telle mesure est susceptible d'assurer
 6º En cas d'infraction commise soit contre son conjoint, son concubin ou son partenaire lié par un pacte civil de solidarité, soit contre ses enfants ou ceux de son conjoint, concubin ou partenaire, demander à l'auteur des faits de résider hors du domicile ou de la résidence du couple et, le cas échéant, de s'abstenir de paraître dans ce domicile ou cette résidence ou aux abords immédiats de celui-ci, ainsi que, si nécessaire, de faire l'objet d'une prise en charge sanitaire, sociale ou psychologique ; les dispositions du présent 6º sont également applicables lorsque l'infraction est commise par l'ancien conjoint ou concubin de la victime, ou par la personne ayant été liée à elle par un pacte civil de solidarité, le domicile concerné étant alors celui de la victime.
 
 <!-- p. 344 -->
-<!-- entete-page: - 344 - -->
 
 La procédure prévue au présent article suspend la prescription de l'action publique. En cas de réussite de la médiation, le procureur de la République ou le médiateur du procureur de la République en dresse procès-verbal, qui est signé par lui-même et par les parties, et dont une copie leur est remise ; si l'auteur des faits s'est engagé à verser des dommages et intérêts à la victime, celle-ci peut, au vu de ce procès-verbal, en demander le recouvrement suivant la procédure d'injonction de payer, conformément aux règles prévues par le nouveau code de procédure civile.
 
@@ -8624,7 +8292,6 @@ Art. 60-2. —  Sur demande de l'officier de police judiciaire, intervenant par 
 L'officier de police judiciaire, intervenant sur réquisition du procureur de la République préalablement autorisé par ordonnance du juge des libertés et de la détention, peut requérir des opérateurs de télécommunications, et notamment de ceux mentionnés au 1 du I de l'article 6 de la loi 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique, de prendre, sans délai, toutes mesures propres à assurer la préservation, pour une durée ne pouvant excéder un an, du contenu des informations consultées par les personnes utilisatrices des services fournis par les opérateurs.
 
 <!-- p. 345 -->
-<!-- entete-page: - 345 - -->
 
 Les organismes ou personnes visés au présent article mettent à disposition les informations requises par voie télématique ou informatique dans les meilleurs délais.
 
@@ -8639,7 +8306,6 @@ Dans les trente jours de l'envoi de l'avis invitant le contrevenant à payer l'a
 La réclamation doit être accompagnée de l'avis correspondant à l'amende considérée ainsi que, dans le cas prévu par l'article 529-10, de l'un des documents exigés par cet article, à défaut de quoi elle n'a pas pour effet d'annuler le titre exécutoire.
 
 <!-- p. 346 -->
-<!-- entete-page: - 346 - -->
 
 Art. 706-81. —  Lorsque les nécessités de l'enquête ou de l'instruction concernant l'un des crimes ou délits entrant dans le champ d'application de l'article 706-73 le justifient, le procureur de la République ou, après avis de ce magistrat, le juge d'instruction saisi peuvent autoriser qu'il soit procédé, sous leur contrôle respectif, à une opération d'infiltration dans les conditions prévues par la présente section.
 
@@ -8662,7 +8328,6 @@ Elle mentionne la ou les infractions qui justifient le recours à cette procédu
 Cette autorisation fixe la durée de l'opération d'infiltration, qui ne peut pas excéder quatre mois. L'opération peut être renouvelée dans les mêmes conditions de forme et de durée. Le magistrat qui a autorisé l'opération peut, à tout moment, ordonner son interruption avant l'expiration de la durée fixée.
 
 <!-- p. 347 -->
-<!-- entete-page: - 347 - -->
 
 L'autorisation est versée au dossier de la procédure après achèvement de l'opération d'infiltration.
 
@@ -8685,7 +8350,6 @@ Art. 706-87. —  Aucune condamnation ne peut être prononcée sur le seul fonde
 Les dispositions du présent article ne sont cependant pas applicables lorsque les officiers ou agents de police judiciaire déposent sous leur véritable identité.
 
 <!-- p. 348 -->
-<!-- entete-page: - 348 - -->
 
 Art. 712-6. —  Les jugements concernant les mesures de placement à l'extérieur, de semi-liberté, de fractionnement et suspension des peines, de placement sous surveillance électronique et de libération conditionnelle sont rendus, après avis du représentant de l'administration pénitentiaire, à l'issue d'un débat contradictoire tenu en chambre du conseil, au cours duquel le juge de l'application des peines entend les réquisitions du ministère public et les observations du condamné ainsi que, le cas échéant, celles de son avocat. Si le condamné est détenu, ce débat peut se tenir dans l'établissement pénitentiaire. Il peut être fait application des dispositions de l'article 706-71.
 
@@ -8704,7 +8368,6 @@ Les deuxième et troisième alinéas de l'article L. 121-2 sont applicables dans
 Art. L. 121-4. —  Sauf cas de versement immédiat d'une amende forfaitaire ou d'une amende forfaitaire minorée, lorsqu'elles sont respectivement applicables, lorsque l'auteur d'une infraction se trouve hors d'état de justifier d'un domicile ou d'un emploi sur le territoire français ou d'une caution agréée par l'administration habilitée à percevoir les amendes garantissant le paiement éventuel des condamnations pécuniaires encourues, le véhicule ayant servi à commettre l'infraction pourra être retenu jusqu'à ce qu'ait été versée à un comptable du Trésor ou à un agent mentionné à l'article L. 130-4 porteur d'un carnet de quittances à souches une consignation dont le montant est fixé par arrêté. La décision imposant le paiement d'une consignation est prise par le procureur de la République, qui est tenu de statuer dans le délai maximum de vingt-quatre heures après la constatation de l'infraction.
 
 <!-- p. 349 -->
-<!-- entete-page: - 349 - -->
 
 Le véhicule peut être mis en fourrière si aucune de ces garanties n'est fournie par l'auteur de l'infraction et les frais en résultant sont mis à la charge de celui-ci.
 
@@ -8729,7 +8392,6 @@ Art. L. 211-13. —  Ne peuvent détenir les chiens mentionnés à l'article L. 
 4º Les personnes auxquelles la propriété ou la garde d'un chien a été retirée en application de l'article L. 211-11. Le maire peut accorder une dérogation à l'interdiction en considération du comportement du demandeur depuis la décision de retrait, à condition que celle-ci ait été prononcée plus de dix ans avant le dépôt de la déclaration visée à l'article L. 211-14.
 
 <!-- p. 350 -->
-<!-- entete-page: - 350 - -->
 
 Art. L. 211-16. —  I. —  L'accès des chiens de la première catégorie aux transports en commun, aux lieux publics à l'exception de la voie publique et aux locaux ouverts au public est interdit. Leur stationnement dans les parties communes des immeubles collectifs est également interdit.
 
@@ -8750,7 +8412,6 @@ Art. L. 3212-11. —  Dans chaque établissement est tenu un registre sur lequel
 1º Les nom, prénoms, profession, âge et domicile des personnes hospitalisées ;
 
 <!-- p. 351 -->
-<!-- entete-page: - 351 - -->
 
 2º La date de l'hospitalisation ;
 
@@ -8783,7 +8444,6 @@ Art. L. 3222-1. —  Dans chaque département, un ou plusieurs établissements s
 Art. L. 3222-5. —  Sans préjudice des dispositions de l'article L. 3222-4, dans chaque département une commission départementale des hospitalisations psychiatriques est chargée d'examiner la situation des personnes hospitalisées en raison de troubles mentaux au regard du respect des libertés individuelles et de la dignité des personnes.
 
 <!-- p. 352 -->
-<!-- entete-page: - 352 - -->
 
 Art. L. 3421-1. —  L'usage illicite de l'une des substances ou plantes classées comme stupéfiants est puni d'un an d'emprisonnement et de 3750 euros d'amende.
 
@@ -8810,7 +8470,6 @@ Art. L. 167-5. —  Le décret en Conseil d'Etat qui détermine les modalités d
 2º) les conditions d'agrément des tuteurs et du choix des délégués à la tutelle ;
 
 <!-- p. 353 -->
-<!-- entete-page: - 353 - -->
 
 3º) les conditions dans lesquelles les autorités administratives compétentes contrôlent la gestion des tuteurs aux prestations sociales et le fonctionnement des services chargés de la tutelle aux prestations sociales ;
 
@@ -8835,7 +8494,6 @@ Le juge des enfants pourra, à tout moment jusqu'à l'expiration du délai de mi
 Lorsque, pour l'accomplissement de la mise sous protection judiciaire, le placement d'un mineur de plus de seize ans dans un des établissements désignés à l'article précédent aura été décidé, ce placement ne se poursuivra après la majorité de l'intéressé que si celui-ci en fait la demande.
 
 <!-- p. 354 -->
-<!-- entete-page: - 354 - -->
 
 ## Loi n°75-1278 du 30 décembre 1975, Loi de finances pour 1976
 
@@ -8860,7 +8518,6 @@ La taxe est versée au plus tard à la date de la première projection publique 
 III. Le produit du prélèvement et de la taxe prévus au II ci-dessus est affecte au fonds de soutien a l'industrie cinématographique.
 
 <!-- p. 355 -->
-<!-- entete-page: - 355 - -->
 
 IV. Paragraphe modificateur
 
@@ -8881,7 +8538,6 @@ La liste des films auxquels s'appliquent les dispositions du présent article es
 Un décret fixe les modalités d'application du présent article afin, notamment, d'aménager les procédures d'octroi des décisions d'agrément pour les films de long métrage, de définir les conditions de la spécialisation des salles visées au troisième alinéa et de déterminer les conséquences encourues, par voie d'exclusions temporaires du bénéfice du soutien financier, par les salles non spécialisées dans lesquelles seraient projetés des films pornographiques vises au premier alinéa.
 
 <!-- p. 356 -->
-<!-- entete-page: - 356 - -->
 
 ## Loi n° 78-17 du 6 janvier 1978 relative à l'informatique, aux fichiers et aux libertés
 
@@ -8910,7 +8566,6 @@ II. —  Dans la mesure où la finalité du traitement l'exige pour certaines ca
 7° Les traitements statistiques réalisés par l'Institut national de la statistique et des études économiques ou l'un des services statistiques ministériels dans le respect de la loi n° 51-711 du 7 juin 1951 sur l'obligation, la coordination et le secret en matière de statistiques, après avis du Conseil national de l'information statistique et dans les conditions prévues à l'article 25 de la présente loi ;
 
 <!-- p. 357 -->
-<!-- entete-page: - 357 - -->
 
 8° Les traitements nécessaires à la recherche dans le domaine de la santé selon les modalités prévues au chapitre IX.
 
@@ -8945,7 +8600,6 @@ II. —  Ne sont communicables qu'à l'intéressé les documents administratifs 
 - portant une appréciation ou un jugement de valeur sur une personne physique, nommément désignée ou facilement identifiable ;
 
 <!-- p. 358 -->
-<!-- entete-page: - 358 - -->
 
 - faisant apparaître le comportement d'une personne, dès lors que la divulgation de ce comportement pourrait lui porter préjudice.
 
@@ -8968,7 +8622,6 @@ Cette autorisation vaut approbation des prescriptions d'exploitation établies p
 Un décret en Conseil d'Etat fixe les conditions d'application du présent article, et notamment les catégories de systèmes auxquelles s'appliquent ses dispositions.
 
 <!-- p. 359 -->
-<!-- entete-page: - 359 - -->
 
 ## Loi n° 2003-239 du 18 mars 2003 pour la sécurité intérieure
 
@@ -8989,7 +8642,6 @@ II. —  Les traitements mentionnés au I peuvent contenir des informations sur 
 Ils peuvent également contenir des informations sur les victimes de ces infractions ; ces dernières peuvent toutefois s'opposer à ce que les informations nominatives les concernant soient conservées dans le fichier dès lors que l'auteur des faits a été définitivement condamné.
 
 <!-- p. 360 -->
-<!-- entete-page: - 360 - -->
 
 III. —  Le traitement des informations nominatives est opéré sous le contrôle du procureur de la République compétent qui peut demander qu'elles soient effacées, complétées ou rectifiées, notamment en cas de requalification judiciaire. La rectification pour requalification judiciaire est de droit lorsque la personne concernée la demande. En cas de décision de relaxe ou d'acquittement devenue définitive, les données personnelles concernant les personnes mises en cause sont effacées sauf si le procureur de la République en prescrit le maintien pour des raisons liées à la finalité du fichier, auquel cas elle fait l'objet d'une mention. Les décisions de non-lieu et, lorsqu'elles sont motivées par une insuffisance de charges, de classement sans suite font l'objet d'une mention sauf si le procureur de la République ordonne l'effacement des données personnelles.
 
@@ -9010,7 +8662,6 @@ Art. 23. —  I. —  Sont inscrits dans le fichier des personnes recherchées a
 2° Les obligations ou interdictions visées aux 1°, 2°, 3°, 8°, 9°, 12° et 14° de l'article 138 du code de procédure pénale et à l'article 10-2 de l'ordonnance n° 45-174 du 2 février 1945 relative à l'enfance délinquante ;
 
 <!-- p. 361 -->
-<!-- entete-page: - 361 - -->
 
 3° Les interdictions prononcées en application des dispositions des 1°, 2°, 3°, 6°, 11°, 12°, 13° et 14° de l'article 131-6 du code pénal relatif aux peines alternatives à l'emprisonnement ;
 
@@ -9039,14 +8690,12 @@ Art. 23. —  I. —  Sont inscrits dans le fichier des personnes recherchées a
 II. —  Paragraphe modificateur
 
 <!-- p. 363 -->
-<!-- entete-page: - 363 - -->
 
 # ANNEXES
 
 _____
 
 <!-- p. 365 -->
-<!-- entete-page: - 365 - -->
 
 # ANNEXE 1
 
@@ -9075,7 +8724,6 @@ Assemblée des départements de France
 - M. Jean-Pierre Balduyck, maire de Tourcoing - M. Gérard Hamel, député-maire de Dreux - Mme Geneviève Cerf, responsable du département « administration et gestion communale » - M. Alexandre Touzet, chargé de mission
 
 <!-- p. 366 -->
-<!-- entete-page: - 366 - -->
 
 Association des maires ruraux de France
 
@@ -9106,7 +8754,6 @@ Table ronde des syndicats de police
 ## - M. Eric Mercinier, SNPM-CFTC
 
 <!-- p. 367 -->
-<!-- entete-page: - 367 - -->
 
 ## Gardes champêtres
 
@@ -9143,7 +8790,6 @@ Union nationale des associations de sauvegarde de l’enfance, de l’adolescenc
 ## - M. le professeur Jean-José Bouquier, pédiatre, président
 
 <!-- p. 368 -->
-<!-- entete-page: - 368 - -->
 
 ## Association de femmes
 
@@ -9178,7 +8824,6 @@ Association nationale des assistants de service social (ANAS)
 - M. François Gicquel, vice-président de la CNIL - Mme Anne Debet, commissaire - Mme Sophie Vulliet-Tavernier, directeur des affaires juridiques
 
 <!-- p. 369 -->
-<!-- entete-page: - 369 - -->
 
 ## Mission interministérielle de lutte contre les drogues et les toxicomanies (MILDT)
 
@@ -9197,7 +8842,6 @@ Association nationale des assistants de service social (ANAS)
 - M. Alain Bauer, président de l’Observatoire national de la délinquance, criminologue, président d’AB associates (audits de sécurité) - M. Ramiro Riera, inspecteur général de l’administration, auteur d’un rapport sur les problèmes de sécurité liés aux régimes d’hospitalisation sans consentement
 
 <!-- p. 371 -->
-<!-- entete-page: - 371 - -->
 
 # ANNEXE 2
 

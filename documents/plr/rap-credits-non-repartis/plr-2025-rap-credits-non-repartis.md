@@ -69,7 +69,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Crédits non répartis
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits
 
@@ -108,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 #### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -138,14 +136,12 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # PROGRAMME 551 : Provision relative aux rémunérations publiques
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
 La dotation pour mesures générales en matière de rémunération, ouverte sur le programme 551 « Provision relative aux rémunérations publiques », permet de programmer des crédits de titre 2 dont la répartition ne peut être déterminée précisément au moment du vote de la loi de finances.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Présentation des crédits
 
@@ -193,7 +189,6 @@ La dotation pour mesures générales en matière de rémunération, ouverte sur 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p014-t164 pages=14 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -234,7 +229,6 @@ La dotation pour mesures générales en matière de rémunération, ouverte sur 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 <!-- tableau id=p015-t164 pages=15 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -245,7 +239,6 @@ La dotation pour mesures générales en matière de rémunération, ouverte sur 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -282,7 +275,6 @@ Le programme 551 ne consomme pas de crédits. Les crédits ouverts sur la dotati
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 #### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -312,14 +304,12 @@ En 2025, trois arrêtés de répartition ont annulé un montant de 20,3 M€ :
 # PROGRAMME 552 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
 La dotation pour dépenses accidentelles et imprévisibles, ouverte sur le programme 552, est destinée à faire face à des calamités et des dépenses imprévisibles. Cette provision permet ainsi le financement en dernier recours de dépenses urgentes et nécessaires qui surviendraient en cours de gestion.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ## Présentation des crédits
 
@@ -367,7 +357,6 @@ La dotation pour dépenses accidentelles et imprévisibles, ouverte sur le progr
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p022-t164 pages=22 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -408,7 +397,6 @@ La dotation pour dépenses accidentelles et imprévisibles, ouverte sur le progr
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 <!-- tableau id=p023-t164 pages=23 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -419,7 +407,6 @@ La dotation pour dépenses accidentelles et imprévisibles, ouverte sur le progr
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -460,7 +447,6 @@ Conformément à l’article 11 de la LOLF, les crédits inscrits sur la dotatio
 En gestion 2025, trois opérations de répartition de crédits, pour un montant de 87 M€ en AE et 55,4 M€ en CP, ont été effectuées à partir de la dotation :
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 - Deux mouvements, en janvier et en juin, pour des montants respectifs de 3 M€ et de 40 M€ en AE et en CP au profit du programme 129 « Coordination du travail gouvernemental » rattaché à la mission « Direction de l’action du Gouvernement » et annulation des mêmes montants sur le programme 552 ;
 

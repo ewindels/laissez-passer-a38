@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLF 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -146,7 +142,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2016 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -161,7 +156,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -179,7 +173,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -195,7 +188,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -213,7 +205,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -238,7 +229,6 @@ Enfin, un conseil consultatif des TET est créé, que le secrétaire d’État c
 ### Le présent programme a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire, la part de la compensation relative à la contribution de l’État aux
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 investissements relatifs à la maintenance de régénération du matériel roulant existant relevant du second programme de ce compte d’affectation spéciale.
 
@@ -264,7 +254,6 @@ Pour tenir compte de l’augmentation des coûts d’exploitation des TET, le mo
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -309,7 +298,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 Précisions méthodologiques
 
@@ -349,7 +337,6 @@ Source des données : SNCF
 La future convention entre SNCF Mobilités et l’État n’ayant pas encore été conclue, la prévision pour 2016 et la cible pour 2017 sont soumises à des arbitrages qui ne sont pas encore rendus.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -376,7 +363,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 19 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -401,7 +387,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -416,7 +401,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -431,7 +415,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -466,7 +449,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 La prévision des engagements non couverts par des paiements au 31 décembre 2015 de 19 M€ correspond au reliquat de la facture au titre de 2015 qui sera soldée début 2016, une fois que l’exploitant aura transmis à l’État les comptes attestés d’Intercités. Pour l’année 2016, les modalités conventionnelles pour le versement de la compensation à SNCF Mobilités n’étant pas connues, il est demandé de disposer en 2016 des CP à hauteur des AE nouvelles pour 2016.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -511,7 +493,6 @@ ACTION N° 02 0,4 %
 Conformément à la feuille de route du Gouvernement relative aux trains d’équilibre du territoire en date du 7 juillet 2015, le recours à des compétences extérieures sera renforcé pour augmenter la capacité d’expertise de l’État dans l’exercice de sa compétence d’autorité organisatrice des TET.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p024-t151 pages=24 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -528,7 +509,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 À cet effet, il est ainsi prévu une dotation de800 000€ (contre 200 000 € en LFI 2015).
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -546,7 +526,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -565,7 +544,6 @@ Pour les raisons précédemment évoquées, il est nécessaire d'adapter le serv
 Le confort et la qualité du service, attentes légitimes des voyageurs, sont au cœur des préoccupations du Gouvernement. Facteurs majeurs de l'attractivité de l'offre ferroviaire, ils sont un avantage compétitif à renforcer. Or le parc du matériel roulant des trains d’équilibre du territoire est ancien, les locomotives ayant de 30 à plus de 40 ans de moyenne d’âge, les voitures ayant plus de 35 ans de moyenne d’âge. Seuls les automoteurs ont une moyenne d’âge de l’ordre d’une quinzaine d’années. Ainsi, afin d’assurer le plan de transport prévu par la convention, il a été défini, dans le cadre de la convention, un plan d’investissements pour la régénération du matériel roulant existant à hauteur d’environ 500 M€ pour la période 2011-2015. Ce plan poursuit les opérations de régénération du matériel roulant qui ont été réalisées par SNCF Mobilités avant la signature de la convention. L’État veille tout particulièrement au respect par l’exploitant du rythme d'investissement prévu par la convention. Un nouveau plan d’investissements pour la régénération du matériel roulant est en cours de définition avec SNCF Mobilités dans le cadre du renouvellement à venir de la convention.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 Matériel roulant des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 786 27 -->
 
 Le présent programme 786 a essentiellement vocation à couvrir le financement de la part de la compensation liée à la contribution de l’État aux investissements relatifs à la maintenance de régénération du matériel roulant existant. Il retrace plus précisément en dépenses :
 
@@ -584,7 +562,6 @@ Le Gouvernement s'est également engagé en juillet 2015 à renouveler le matér
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -625,7 +602,6 @@ La future convention entre SNCF Mobilités et l’État n’ayant pas encore ét
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 29 -->
 
 Précisions méthodologiques
 
@@ -638,7 +614,6 @@ Source des données : SNCF Mobilités.
 La future convention entre SNCF Mobilités et l’Etat n’ayant pas encore été conclue, la prévision pour 2016 et la cible pour 2017 ne peuvent être renseignées.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -665,7 +640,6 @@ La future convention entre SNCF Mobilités et l’Etat n’ayant pas encore ét�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 31 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -690,7 +664,6 @@ La future convention entre SNCF Mobilités et l’Etat n’ayant pas encore ét�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -705,7 +678,6 @@ La future convention entre SNCF Mobilités et l’Etat n’ayant pas encore ét�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -720,7 +692,6 @@ La future convention entre SNCF Mobilités et l’Etat n’ayant pas encore ét�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -753,7 +724,6 @@ La future convention entre SNCF Mobilités et l’Etat n’ayant pas encore ét�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -798,7 +768,6 @@ ACTION N° 02 0,2 %
 L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études, de fonctionnement et de missions de conseil juridique, financier ou technique directement liés à l'exercice des responsabilités d'autorité organisatrice pour ce qui concerne l’exploitation des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p036-t151 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE

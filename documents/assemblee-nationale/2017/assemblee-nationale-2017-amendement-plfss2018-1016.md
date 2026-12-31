@@ -66,7 +66,6 @@ b) Le II est ainsi rédigé ;
 1/3
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 13 N° 1016 -->
 
 <!-- tableau id=p002-t086 pages=2 -->
 | Quantité de sucre en kg de sucres ajoutés par hL de boisson | Tarif applicable en euros par hL de boisson |
@@ -100,7 +99,6 @@ Nous souhaitons au contraire favoriser les produits les plus appropriés pour la
 2/3
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 13 N° 1016 -->
 
 La taxe déploiera ainsi deux effets vertueux :
 

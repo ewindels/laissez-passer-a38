@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -182,7 +181,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## TRAVAIL ET EMPLOI
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -213,7 +211,6 @@ Le programme 103 poursuit quant à lui plusieurs objectifs. Il s’agit tout d�
 Le programme 111 a pour objectif l’amélioration des conditions d’emploi et de travail des salariés du secteur concurrentiel (16 millions de personnes), au moyen de plusieurs leviers : la qualité du droit, sa diffusion et le contrôle de sa mise en œuvre, le conseil et l’appui au dialogue social. L’amélioration de la qualité de l’emploi permet de garantir aux salariés des conditions de rémunération et de travail conformes aux normes collectives tout en protégeant leur santé et leur sécurité au travail. Améliorer la qualité des relations du travail, c’est contribuer à l’instauration d’un dialogue social dynamique et équilibré ainsi qu’à la résorption des discriminations, et favoriser l’accompagnement des mutations économiques.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Travail et emploi Mission 9 -->
 
 ### Le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail »
 
@@ -241,7 +238,6 @@ La crise sanitaire et ses conséquences sur la situation économique ont particu
 L’exercice 2022 sera par ailleurs marqué par la poursuite et l’amélioration des mesures déployées dans le champ de l’emploi et de la formation des jeunes. Ces actions permettront, en cette période marquée par de nombreuses mutations, de donner à chaque jeune l’opportunité de trouver un emploi, une formation ou un accompagnement vers l’emploi adapté à ses besoins. La politique en faveur des jeunes reposera sur la poursuite de l’effort engagé en 2020 et en 2021 en faveur de l’insertion des jeunes dans le cadre du plan #1jeune1solution. Si la situation économique s’améliore, il subsiste en effet un grand nombre de jeunes ni en Études, ni en emploi, ni en formation touchés par une inactivité de longue durée. Cette tendance de fond se conjugue à un risque d’afflux de jeunes sur le marché du travail compte-tenu du nombre élevé de jeunes étudiants ayant poursuivi leurs Études l’année dernière, en augmentation par rapport à l’année précédente.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 L’action du ministère s’appuie sur un service public de l’emploi (SPE) constitué d’acteurs aux offres de services complémentaires, présents sur l’ensemble du territoire et travaillant à développer des synergies locales pour atteindre les objectifs communs de la mission : Pôle emploi, les missions locales et les Cap emploi. La mise en place du plan #1jeune1solution annoncé en juillet 2020 a permis de renforcer ces collaborations entre les acteurs du SPE autour du public jeunes fortement affecté par la crise, à travers la mise en place d’objectifs territoriaux partagés entre Pôle emploi et les missions locales. Cette recherche de complémentarité sera amplifiée en 2022, notamment en poursuivant le déploiement du service public d’insertion et de l’emploi (SPIE).
 
@@ -266,7 +262,6 @@ La concertation initiée en 2019 avec les partenaires sociaux, en vue d’identi
 \3. mieux prendre en charge et orienter les salariés vulnérables (exemples : possibilité d’un suivi des travailleurs indépendants par les services de santé au travail ; amélioration des dispositifs de prévention de la désinsertion professionnelle) ;
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE DE LA MISSION Travail et emploi Mission 11 -->
 
 \4. faire évoluer la gouvernance du système de santé au travail (exemple : organiser une meilleure coordination des acteurs : face à leur multiplicité, il s’agit de décloisonner leur action et de mieux articuler leurs responsabilités, afin de répondre à l’ambition d’une réforme réellement efficiente qui garantisse la qualité du service rendu) ;
 
@@ -299,7 +294,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2022 -->
 
 ### OBJECTIF 2 : Dynamiser la négociation collective et améliorer les conditions du dialogue social (P111)
 
@@ -317,7 +311,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -359,7 +352,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -400,7 +392,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 15 -->
 
 <!-- tableau id=p015-t267 pages=15 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -439,7 +430,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -470,7 +460,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Travail et emploi Mission 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2022 | Autorisations d'engagement › FdC et AdP attendus en 2022 | Crédits de paiement › Demandés pour 2022 | Crédits de paiement › FdC et AdP attendus en 2022 |
@@ -509,7 +498,6 @@ S’agissant de l'action de l'inspection du travail, ses services poursuivront e
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -538,7 +526,6 @@ La mise en place du plan #1jeune1solution annoncé en juillet 2020 a permis de d
 - poursuivre le déploiement du Service public de l’insertion et de l’emploi (SPIE) associant État, service public de l’emploi, collectivités territoriales, CAF/MSA, associations et entreprises et par lequel l’ensemble des professionnels de l’insertion coopèrent pour construire, avec les personnes en difficulté, des parcours les plus denses et efficaces possibles. Leur capacité renforcée à travailler ensemble prendra appui sur des solutions numériques et un accompagnement au développement de ces coopérations interprofessionnelles, pour déployer l’accompagnement « sans couture » ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 21 -->
 
 Le renouvellement du cadre conventionnel de l’intervention de la plupart des acteurs du SPE, en particulier Pôle emploi, les missions locales et le réseau des Cap emploi, a permis d’inscrire cette impulsion nouvelle dans les objectifs pluriannuels de chacun de ces réseaux pour la période 2019-2022 et de leur fixer les orientations majeures en termes de politiques publiques pour cette période. Le nouveau cadre de performance 2019-2022 des missions locales a ainsi pour objectif de faciliter le dialogue entre les acteurs, en tenant compte des particularités socioéconomiques territoriales.
 
@@ -555,7 +542,6 @@ Il est également prévu en 2022 de soutenir la mobilisation du réseau des miss
 Le programme 102 continuera également, comme les années précédentes, à porter les allocations de solidarité versées par Pôle emploi. En lien avec son action en faveur des demandeurs d’emploi via le soutien dans leur recherche d’emploi, la construction de leurs projets professionnels ou encore l’acquisition de nouvelles compétences de manière à favoriser leur retour durable à l’emploi, le financement des allocations de solidarité permet d’accompagner les demandeurs d’emplois dans ces différentes démarches. Ces allocations sont notamment l’allocation de solidarité spécifique (ASS), versée aux allocataires de l'allocation d'aide au retour à l'emploi (ARE) arrivés en fin de droits et sous réserve du respect de certaines conditions (durée d'activité salariée, ressources, etc.), ainsi que le dispositif d’indemnisation des intermittents du spectacle qui comprend, en 2022, l’allocation de professionnalisation et de solidarité (APS) et l’allocation de fin de droits (AFD). L’APS est attribuée dans les mêmes conditions que l’allocation d’assurance chômage, mais avec la possibilité d’assimilation supplémentaire d’heures de formation ou de maladie dans le décompte des heures d’activité ouvrant droit à l’allocation. En 2022, une dépense exceptionnellement importante est attendue sur le dispositif de l’APS, en lien avec la fin de l’année blanche pour les intermittents. Environ 9 000 bénéficiaires sont attendus en 2022, parmi les intermittents qui ne parviendront pas à réunir les conditions d’activité pour bénéficier de l’allocation d’aide au retour à l’emploi.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -580,7 +566,6 @@ Si cette stratégie de croissance a été ralentie par les périodes de confinem
 La loi du 14 décembre 2020 relative au renforcement de l'inclusion dans l'emploi par l'activité économique et à l'expérimentation « territoire zéro chômeur de longue durée » contribue également à mobiliser la capacité de croissance des différentes catégories de structures de l’insertion par l’activité économique. La publication des décrets d’application de la loi le 31 août 2021 a constitué une étape majeure dans la mise en œuvre du Pacte d’ambition avec l’entrée en vigueur de la réforme du parcours d’insertion par l’activité économique, le développement de la plateforme de l’inclusion, la création d’un CDI inclusion ouvert aux personnes de plus de 57 ans ou encore l’expérimentation d’un contrat « passerelle » avec l’entreprise, visant à favoriser les sorties de parcours positives des personnes en Atelier et chantier d’insertion (ACI) et en Entreprise d’insertion (EI).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 23 -->
 
 Afin de soutenir la stratégie de croissance de l’IAE, les moyens déployés par l’État ont été significativement augmentés dès l’année 2019 et intensifiés en 2020 et 2021 avec plus d'un milliard d'euros de crédits budgétaires. Le PLF 2022 conforte cette dynamique en assurant le financement de l’IAE à hauteur de 1,3 Md € en autorisations d’engagement et en crédits de paiement.
 
@@ -613,7 +598,6 @@ L’État et l’Association de gestion du fonds pour l'insertion des personnes 
 Ces avancées pour une politique plus inclusive de l’emploi des travailleurs handicapés offrent un environnement plus cohérent de soutien et de valorisation des actions des employeurs en faveur de l’accès des personnes en situation de handicap à un emploi durable et de qualité.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ### Accès à l’emploi des jeunes
 
@@ -652,7 +636,6 @@ En matière d’insertion des jeunes dans l’emploi, l’année 2022 s’inscri
 ### INDICATEUR 3.5 Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -714,7 +697,6 @@ Précisions méthodologiques sur le modèle économétrique (données estimées)
 La performance de Pôle emploi au regard de cet indicateur est appréciée «  à conjoncture et structure de la DEFM constantes » à partir de l’écart entre le niveau observé de l’indicateur et son niveau simulé selon un modèle économétrique. L’appréciation de l’évolution de la performance s’appuie sur un modèle estimé sur le passé permettant de prédire le niveau des retours à l’emploi qui aurait été atteint sous les seuls effets de la conjoncture et de la structure de la DEFM. Les variables prises en compte dans la modélisation retenue reposent sur la saisonnalité, le niveau de chômage observé au sens du BIT, le taux d’évolution de l’emploi et la part des plus de 50 ans parmi les demandeurs d’emploi en catégories A ou B. L’écart entre l’évolution observée de la reprise d’emploi et cette évolution projetée donne alors une estimation de l’évolution de la performance réelle de Pôle emploi. [Ce modèle économétrique sera actualisé afin de mieux prendre en compte les effets de structure de la DEFM et de conjoncture.].
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -765,7 +747,6 @@ Focus "emploi durable":
 Source des données : Pôle emploi - Enquête Panel entrants,
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 27 -->
 
 Champ : France entière,
 
@@ -812,7 +793,6 @@ Champ :
 Ensemble des formations suivies par les demandeurs d’emploi inscrits à Pôle emploi, à l’exclusion des formations de remise à niveau/savoirs de base et remobilisation, qu’elles soient financées par Pôle emploi ou par une autre structure, et quelle que soit la rémunération perçue par le demandeur d’emploi. Les formations de « Remise à niveau » et « (Re)mobilisation » sont identifiées à partir d’une nomenclature CNEFOP / CARIF-OREF (les modalités 4 et 5 de la variable relative à l’objectif du plan de formation sont exclues du champ de cet indicateur).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Calcul de la donnée mensuelle:
 
@@ -866,7 +846,6 @@ Source des données  : Pôle emploi, enquêtes trimestrielles
 Enquête réalisée par mail avec une fréquence hebdomadaire (restitution mensuelle) auprès des demandeurs d’emploi ayant plus de 3 mois d'ancienneté et suivis depuis au moins 2 mois dans la même modalité d’accompagnement et actuellement suivis par Pôle emploi
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 Question posée : « Quel est votre niveau de satisfaction concernant le suivi dont vous bénéficiez ? » avec 4 choix possibles : « très satisfait », « assez satisfait », « peu satisfait », « pas du tout satisfait ».
 
@@ -943,7 +922,6 @@ Comme pour toute enquête de satisfaction, les données sont redressées. Seuls 
 Les orientations et actions stratégiques de Pôle emploi telles que prévues dans la convention 2019-2022, ainsi que les objectifs et cibles associés, doivent être adaptés afin de tenir compte des conséquences de la crise sanitaire et économique.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### OBJECTIF
 
@@ -984,7 +962,6 @@ Les sous-indicateurs « volet jeune » sont nouveaux.
 Source des données  : ASP/DARES (enquête effectuée par voie postale auprès de tous les salariés sortant de contrats aidés au cours de l’année, 6 mois après leur sortie). Pour tenir compte du taux de non-réponse à l’enquête de l’ASP, la DARES procède à un traitement statistique de la non-réponse.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 Mode de calcul :
 
@@ -1036,7 +1013,6 @@ Note  : Sorties prises en compte : salariés restés plus de 3 mois (ACI/EI) ou 
 Remarque  : La série longue a été reprise en 2019 et tient compte des nouvelles règles de comptage des sorties du dispositif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1077,7 +1053,6 @@ Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissan
 Point d'attention: cet indicateur s'inscrit dans le cadre du rapprochement des deux opérateurs Pôle emploi et Cap emploi initié depuis janvier 2020 sur 19 sites pilotes et de la co-construction d'une offre de services commune et intégrée entre ces deux opérateurs, par la mise en place d'un lieu unique d'accompagnement pour les DEBOE au sein des agences de Pôle emploi, en vue de favoriser la mobilisation des expertises réciproques tout au long du parcours de la personne. Cette offre de service intégrée a été élargie à compter de janvier 2021 à l'ensemble des départements qui comptent un site pilotage, puis déployée sur l'ensemble des territoires (y compris ultra-marins) sur le second trimestre 2021.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 Cet indicateur a le même périmètre que celui des indicateurs inscrits dans la convention cadre signée le 4 septembre 2020 entre l’État, Pôle emploi, Chéops, l’Agefiph et le FIPHFP, qui traite de l’accompagnement vers l’emploi des personnes en situation de handicap et de l’appui aux employeurs publics et privés dans leurs recrutements, dans le cadre du rapprochement Pôle emploi-Cap emploi.
 
@@ -1125,7 +1100,6 @@ L'indicateur 3.4 a été modifié lors de la revue des indicateurs du PAP 2020. 
 Par ailleurs, les données relatives au PACEA s'entendent hors Garantie Jeunes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1164,7 +1138,6 @@ L’année 2022 devait être la troisième année de la réforme des entreprises
 En 2021, les effets de la crise économique restent perceptibles ; ainsi, le nombre de sorties en « emploi durable » est plus faible en 2021 qu’en 2020 sur la même période. Le nombre de sorties en formation ou en emploi de transition a sensiblement progressé néanmoins. Le nombre de licenciements pour motif économique et de ruptures conventionnelles a également augmenté en 2021. L’amélioration prévue de la situation économique en 2022 permet d’anticiper une hausse des sorties vers l’emploi durable.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1203,7 +1176,6 @@ En 2021, les effets de la crise économique restent perceptibles ; ainsi, le nom
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1246,7 +1218,6 @@ En 2021, les effets de la crise économique restent perceptibles ; ainsi, le nom
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 37 -->
 
 <!-- tableau id=p037-t226 pages=37 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1266,7 +1237,6 @@ En 2021, les effets de la crise économique restent perceptibles ; ainsi, le nom
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1293,7 +1263,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1324,7 +1293,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 - les dispositifs en faveur de l'accès à l'emploi des jeunes avec le Parcours contractualisé d'accompagnement vers l'emploi et l'autonomie (PACEA) ainsi que la Garantie jeunes dans le cadre du Plan d'investissement dans les compétences (576,86 M€ en autorisations d'engagement et 679,07 M€ en crédits de paiement).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1351,7 +1319,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1388,7 +1355,6 @@ Cette action a également pour objet le financement des allocations de solidarit
 Les dépenses de cette action recouvrent à la fois les dépenses d'intervention que sont la participation financière de l'État aux allocations versées aux demandeurs d'emploi, ainsi que les dépenses de fonctionnement relatives à Pôle emploi (essentiellement le versement de la subvention pour charges de service public).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -1438,7 +1404,6 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 - Les effectifs (nombre d’allocataires mandatés) (1) sont recalculés sous la forme d’une moyenne annuelle afin d’assurer une meilleure cohérence de lecture entre dispositifs. Le chiffre ainsi calculé peut donc différer des flux réellement constatés.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
 ### (A) Allocation de solidarité spécifique (ASS)
 
@@ -1477,7 +1442,6 @@ Le dispositif d’indemnisation des intermittents du spectacle comprend en 2022 
 - le versement de l’allocation de fin de droits (AFD) (0,5 M€). L’AFD est versée depuis le 1er janvier 2009 pour une durée de 2, 3 ou 6 mois et un montant journalier de 30 € par jour.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 En 2022, une dépense exceptionnellement importante est attendue sur le dispositif de l’APS, pour un montant de 94,4 M€, contre moins de 1 M€ les années précédentes. Cette dépense exceptionnelle s’explique par la fin de l’année blanche des intermittents du spectacle à fin décembre 2021. En effet, à l’issue de cette année blanche il est anticipé que de nombreux intermittents ne rempliront pas les conditions d’activité durant l’année nécessaires pour bénéficier d’un droit à l’ARE, et basculeront de fait en APS. Il est ainsi attendu un effectif de 5  526 bénéficiaires en moyenne annuelle, pour un peu plus de 9 000 fins de droit ARE attendues en début d’année 2022.
 
@@ -1512,7 +1476,6 @@ Ces dépenses retracent les frais de gestion facturés par Pôle emploi pour les
 Le montant des crédits prévus pour 2022 est quasi nul et s’élève à 1 920 € en autorisations d’engagement et en crédits de paiement. Ces crédits concernent la seule allocation complémentaire (dont les frais de gestion sont de 5% du montant d’allocation payé, de 0,04 M€ en 2022), la couverture des frais de gestion au titre des autres dispositifs traités par Pôle emploi (cf. tableau ci-dessous) étant retracée dans la partie « Intervention » de la justification au premier euro.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1539,7 +1502,6 @@ Cependant, afin de faire face aux conséquences de la crise sanitaire et notamme
 Le tableau ci-dessous détaille les montants prévisionnels des dispositifs gérés par Pôle emploi pour le compte du ministère en charge de l’emploi.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 47,5 %
 
@@ -1579,7 +1541,6 @@ En 2022, les dispositifs et mécanismes du Fonds d’Inclusion dans l’Emploi s
 Il s’agit pour les personnes se retrouvant éloignés de l’emploi pour lesquelles les actions de formation qualifiante ne constituent pas une solution immédiate ou suffisante, de pouvoir bénéficier d’une mise en situation professionnelle ainsi que d’un accompagnement renforcé.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 Le recours aux Parcours Emplois Compétence est justifié par les résultats obtenus depuis 2018  : recentrés sur la finalité première des contrats aidés, à savoir l’insertion durable dans l’emploi pour les publics les plus en difficulté dans une logique emploi – formation – accompagnement, ils ont démontré un ciblage des publics plus efficace  : au 31 juillet 2021, 36 % étaient des demandeurs d’emploi de très longue durée et 15,5 % issus de quartiers prioritaires de la ville.
 
@@ -1604,7 +1565,6 @@ La réforme des entreprises adaptées, qui s’accompagne d’un effort budgéta
 - Une réaffirmation des entreprises adaptées dans leur rôle d’accompagnement des personnes en situation de handicap vers l’emploi tout en renforçant leur efficience ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Une refonte de leur modèle afin d’assurer plus de mixité des profils dans l’entreprise, un équilibre entre salariés TH engagés dans un parcours de transition professionnelle et les salariés handicapés en CDI, couvert par une aide poste classique: est ainsi introduit un plafond de financement des travailleurs handicapés bénéficiant de l’aide au poste dans l’effectif annuel de l’EA à 75% (pour les EA existants avant le 1er janvier 2019 la mesure a été différée: 85% de l’effectif de l’entreprise en 2021, dégressif jusqu’en 2023) tandis que le plancher d’agrément de l’entreprise est abaissé à 55% de l’effectif salarié annuel ;
 
@@ -1639,7 +1599,6 @@ Les E2C proposent une formation à des personnes de 16 à 26 ans dépourvues de 
 Concernant l’EPIDe, placé sous la double tutelle des ministres chargés du Travail, de l’Emploi et de l’Insertion et de la Cohésion des Territoires, il s’adresse aux jeunes de métropole sans diplôme, sans qualification ou en voie de marginalisation et qui se portent volontaires pour entrer dans le dispositif. Les jeunes retenus par l’EPIDe signent un contrat de volontariat (contrat de droit public) qui leur permet de bénéficier d’une formation comportementale, générale et professionnelle délivrée dans les centres fonctionnant sous le régime de l’internat, gérés et administrés par l’EPIDe. Le contrat est souscrit pour une durée initiale de huit mois et dans la majorité des cas prolongé jusqu’à douze mois.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 Les capacités d’accueil de l’établissement sont renforcées depuis 2015. L’inauguration du 20 e centre de l’EPIDe à Alès- La Grand-Combe est prévu pour le 31 janvier 2022 tandis que le déménagement du centre de Combrée à Avrillé sera achevé en 2023. Les capacités d’accueil devraient être étendues dans les prochaines années grâce aux projets de réhabilitation du site de Lanrodec et d’implantation d’un 21e site en Seine-Saint-Denis. L’adoption d’un nouveau COP est également en cours de discussion pour une programmation 2022-2025
 
@@ -1673,7 +1632,6 @@ Le recrutement, dans le cadre de l’expérimentation, de personnes répondant a
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -1720,7 +1678,6 @@ Un montant de 3 460,88 M€ en autorisations d’engagement et de 3 058,94 M�
 - les exonérations de cotisations sociales en faveur des ateliers et chantiers d’insertion (ACI) à hauteur de 14,92 M€ en autorisations d'engagement et en crédits de paiement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 ### Sous-action
 
@@ -1761,7 +1718,6 @@ Les crédits prévus en 2022 en vue de couvrir les frais de gestion des disposit
 14,0 M€ de subvention d’investissement, en autorisations d’engagement et en crédits de paiements, sont inscrits en PLF 2022 afin de permettre à l'ASP de moderniser ses systèmes d'information dans un contexte où le volume de paiements à réaliser s’est très substantiellement accru. Il s’agit d’accroître la dématérialisation de la gestion des aides, de connecter les SI avec la DSN afin de fluidifier les demandes reçues et de sécuriser l’application "Activité partielle".
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Des éléments complémentaires figurent dans la partie « opérateurs » du projet annuel de performances du programme 154 « économie et développement durable de l’agriculture, de la pêche et des territoires » de la mission « agriculture, pêche, alimentation, forêt et affaires rurales », ainsi que dans la partie « opérateurs » du présent programme.
 
@@ -1772,7 +1728,6 @@ DÉPENSES D’INTERVENTION
 Les crédits prévus pour le financement des entrées en contrats aidés en 2022 s’élèvent à 758,99  M€ en autorisations d’engagement et 504,35 M€ en crédits de paiement. Ils ont été budgétés de manière à permettre de financer 100  000 nouvelles entrées en Parcours Emplois Compétences (PEC) et 45 000 nouvelles entrées en Contrat Initiative Emploi jeunes (CIE jeunes). Ce volume, comme l’an passé, ne tient plus compte des Parcours Emplois Compétences (PEC) prescrits pour l’accompagnement des élèves en situation de handicap, dont le financement est porté par le ministère de l’Éducation nationale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 Pour les 100 000 PEC, le calcul du coût des nouveaux flux d’entrées en 2022 retient un taux de prise en charge de 50 % du SMIC brut pour les PEC en métropole et de 60 % en Outre-Mer. Le coût de ces entrées en parcours emploi-compétences s’élève à 458,99 M€ en AE et 182,27 M€ en CP. Par ailleurs, une fongibilité peut être envisagée entre les différentes enveloppes ce qui peut entraîner une baisse ou augmentation des volumes.
 
@@ -1805,7 +1760,6 @@ Les paramètres suivants ont été retenus pour chaque année :
 Le coût des PEC et CIE jeunes conclus dans le cadre du plan de relance en 2021 sera financé dans le PLF 2022 par le programme 364 « cohésion sociale et territoriale » de la mission « Plan de relance ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Sous-action
 
@@ -1846,7 +1800,6 @@ Elle s’élève à 62,44 M€ en autorisations d’engagement et en crédits 
 L'établissement fait l'objet d'une présentation plus détaillée dans le volet "Opérateurs" du programme 102.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -1889,7 +1842,6 @@ Par ailleurs, le plan d’investissement dans les compétences (PIC) permettra d
 Les dotations pour 2022 constituent un effort exceptionnel de l’État en direction du secteur. Ce sont ainsi 127 330 ETP qui sont financés (soit environ +16 000 aides au poste par rapport à la programmation 2021), permettant d’atteindre l’objectif de 240 000 personnes en IAE fin 2022.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les montants des aides au poste indiqués ci-dessous tiennent compte du fait que les ETTI ont engagé une baisse de 10 % de l’aide au poste dans le cadre du Pacte ETTI. Parallèlement, les coûts unitaires incluent une modulation moyenne de 5% ainsi qu'une revalorisation du niveau du SMIC anticipé comme suit :
 
@@ -1954,7 +1906,6 @@ Les entreprises d’insertion bénéficient d’une aide au poste (article R. 51
 208,92 M€ sont prévus en autorisations d’engagement et en crédits de paiement sont prévus pour les EI.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 - Les entreprises de travail temporaire d’insertion (ETTI)
 
@@ -2009,7 +1960,6 @@ Les personnes de plus de 57 ans en parcours en ACI et en EI bénéficient avec c
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Les « contrats-passerelles »
 
@@ -2064,7 +2014,6 @@ En 2022, 10,19 M€ en crédits de paiement seront dédiés au financement d’
 L’entrée en vigueur, en 2019, de la bascule du crédit d'impôt compétitivité emploi (CICE) en allègements généraux de cotisations sociales a conduit à une revue générale de l’ensemble des dispositifs d’exonérations spécifiques, dont ceux qui bénéficiaient auparavant aux associations intermédiaires (AI) et aux ateliers et chantiers d’insertion (ACI).
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 Pour les AI, ainsi que pour les ACI dont les structures porteuses ne sont pas publiques, cette exonération spécifique a été supprimée à partir du 1er janvier 2019, car le droit commun des allègements généraux devenait globalement plus avantageux. Leur exonération est donc dorénavant compensée à la Sécurité sociale par la voie fiscale.
 
@@ -2113,7 +2062,6 @@ Les montants d’aide au poste déterminés pour l’année 2022 sont les suivan
 Le coût total des aides au poste finançant l’embauche en CDI des salariés dans les entreprises adaptées est estimé à 417,92 M€ en autorisations d’engagement et crédits de paiement en 2022.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 2/ L’aide au poste finançant l’accompagnement par les entreprises adaptées des travailleurs mis à disposition des entreprises du milieu ordinaire dans le cadre de l’article L.8241-2 du Code du travail. Cette aide s’élève à 4 243 €.
 
@@ -2168,7 +2116,6 @@ En nomenclature, cette dépense constitue un transfert aux entreprises.
 6/ Le fonds d’accompagnement à la transformation des entreprises adaptées (FATEA), ayant pour objectif l’appui aux entreprises adaptées dans le contexte de réforme. 9,44 M€ en autorisations d’engagement et crédits de paiement sont consacrés au FATEA en 2022.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 - Les mesures en faveur des personnes handicapées : programmes régionaux pour l’insertion des travailleurs handicapés (PRITH) et aides individuelles.
 
@@ -2205,7 +2152,6 @@ Les missions locales bénéficient d’un financement de l’État à double tit
 La séparation en nomenclature budgétaire des financements de l’activité d’accompagnement des missions locales financée par l’État par deux actions différentes se justifie par le besoin d’un suivi spécifique des crédits liés au PIC. Toutefois, depuis 2019, les crédits versés aux missions locales au titre de la CPO intègrent l’accompagnement de la Garantie Jeunes et sont ainsi globalisés au sein d’une enveloppe unique. Cette globalisation financière tire les conséquences de l’intégration durable de la Garantie jeunes dans l’offre de service des missions locales et favorise le décloisonnement des dispositifs tout en permettant aux missions locales d’avoir davantage de souplesse dans la gestion de leurs crédits qu’elles peuvent affecter librement en tenant compte des coûts engagés au titre des actions d’accompagnement et notamment de la Garantie Jeunes. Cette mesure permet également de simplifier les circuits financiers et d’alléger les charges administratives des missions locales.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Il est à noter qu’en PLF 2022, les crédits financés au titre de PIC prennent en charge l’accompagnement de 100  000 jeunes en garantie jeunes, en cohérence avec la trajectoire pluriannuelle du PIC. L’effort d’accompagnement des 100 000 jeunes supplémentaires est inscrit sur la ligne « Missions locales – CPO », conformément à la globalisation des crédits d’accompagnement des missions locales.
 
@@ -2240,7 +2186,6 @@ Les jeunes en Garantie jeunes bénéficient d’une allocation d’un montant ma
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 Le coût de l’allocation est calculé pour un stock moyen mensuel de 223 114 bénéficiaires, incluant les renouvellements. Le montant total de l’allocation s’élève alors à 808,18 M€. Le stock moyen mensuel est plus élevé que l’objectif de 200 000 jeunes suivis en raison en raison de la montée en charge du dispositif en 2021 (doublement des entrées), qui se traduit par un poids plus important des entrées sur la fin d’année 2021 impactant le stock 2022, ainsi que du fait des renouvellements.
 
@@ -2275,7 +2220,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 La loi n° 2020-1577 du 14 décembre 2020 relative au renforcement de l’inclusion dans l’emploi par l’activité économique et à l’expérimentation « territoire zéro chômeur de longue durée » vient prolonger pour une durée de cinq ans l’expérimentation fixée par la loi n° 2016-231 du 29 février 2016 d’expérimentation territoriale visant à résorber le chômage de longue durée.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Cette expérimentation a pour objet de favoriser la création d’emplois sous forme de contrats à durée indéterminée en faveur des personnes privées durablement d’emploi, dans des entreprises de l’économie sociale et solidaire. Elle vise les personnes privées d’emploi depuis plus d’un an malgré l’accomplissement d’actes positifs de recherche d’emploi, domiciliées depuis au moins six mois sur le territoire d’expérimentation. Elle est mise en place dans soixante territoires, dont les dix territoires habilités dans le cadre de la loi du 29 février 2016 ; l’habilitation des territoires s’effectue sur la base d’un cahier des charges fixé par arrêté du ministre chargé de l’emploi de juin 2021.
 
@@ -2314,7 +2258,6 @@ Sur le programme 102, le Plan d'investissement dans les compétences (PIC) contr
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 ### Le PACEA
 
@@ -2351,7 +2294,6 @@ En PLF 2022, les crédits financés au titre du PIC prennent en charge l’accom
 Le total des crédits inscrits au PLF 2022 au titre du financement des missions locales est de 689,3 M€ en autorisations d’engagement et 596,8 M€ en crédits de paiement pour assurer la mise en œuvre des orientations stratégiques du Gouvernement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Les crédits prévus au PLF 2022 au titre du PIC pour la partie accompagnement de la Garantie jeunes sont de 80 M€ en autorisations d’engagement et 160 M€ en crédits de paiement pour la prise en charge de 100 000 jeunes.
 
@@ -2378,7 +2320,6 @@ Les crédits prévus au PLF 2022 au titre de cette allocation sont de 100 M€ 
 Repérer les publics : le PIC finance la mise en place d’actions de repérage des jeunes décrocheurs qui ne bénéficient actuellement pas de l’accompagnement du service public de l’emploi. Dans cette optique, l’appel à projet «  Repérage » a été lancé en 2019. L’objectif de cet AAP est d’amplifier et structurer les démarches territoriales à visée de repérage et de mobilisation des jeunes (16-25 ans) « NEET » (ni scolarisés, ni en emploi, ni en formation). Cet AAP est national mais décliné régionalement par les D(R)EETS, en concertation avec les autres acteurs du territoire pour prendre en compte les spécificités locales. En 2021, une nouvelle vague de l'AAP a été lancée et de nombreux projets déjà sélectionnés lors de la première vague ont fait l'objet d'un réabondement. L'année 2022 verra la poursuite des versements aux porteurs de projets. Le PLF 2022 prévoit donc 15,21 M€ de CP correspondant à des RAP sur engagements d'années antérieures.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 Le Plan d'investissement dans les compétences chercher à mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées de l'emploi. A ce titre, cela comprend:
 
@@ -2402,7 +2343,6 @@ Le Plan d'investissement dans les compétences chercher à mobiliser au mieux le
 Aucun crédit n'est porté sur le programme 102 au PLF 2022, cette action étant financée par le programme 364 de la mission "Plan de relance".
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -2445,7 +2385,6 @@ L'ASP gère plusieurs dispositifs du programme 102 : les contrats aidés, les al
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 <!-- tableau id=p069-t140 pages=69 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2467,7 +2406,6 @@ L'ASP gère plusieurs dispositifs du programme 102 : les contrats aidés, les al
 La correction technique de -500 ETPT impacte Pôle emploi et est détaillée dans la sous-partie de «  consolidation des emplois de l'opérateur » consacrée à Pôle emploi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -2496,7 +2434,6 @@ Depuis le décret n°2021-459 du 15 avril 2021, le conseil d’administration de
 A la suite de la publication du rapport de la Cour des Comptes relatif à la gestion et au fonctionnement de l’EPIDE, la direction générale de l’établissement s’est engagée, en lien étroit avec ses ministères de tutelles, dans une réflexion globale sur son activité.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 71 -->
 
 Cette réflexion, s’appuyant sur une large consultation de ses agents, a pour objectif la définition d’une feuille de route stratégique pour les années à venir. Ce chantier en cours de finalisation a vocation à être traduit en un contrat d’objectifs et de performance (COP) qui liera l’établissement à ses ministères de tutelle pour la période 2022/2025.
 
@@ -2536,7 +2473,6 @@ L'action de l'EPIDE ne s'inscrit pas dans le cadre du plan de relance.
 Le PLF 2022 prévoit une subvention pour charge de service public (SCSP) de 62,44 M€ sur le programme 102. Le montant total des SCSP prévues sur les programmes 102 et 147 s’élève à  93,66 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2586,7 +2522,6 @@ Conformément à l’article L. 5312-7 du code du travail, l’activité de Pôl
 - la section 4, « fonctionnement et investissement », comporte les charges de personnel et de fonctionnement, les charges financières, les charges exceptionnelles et les dépenses d’investissement.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2022 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 73 -->
 
 L’équilibre des sections 1 et 2 est assuré par des transferts de fonds de l’Unedic et de l’État. Ces sections sont gérées en comptes de tiers et n’ont pas d’impact dans le compte de résultat de Pôle emploi (sections 3 et 4), mis à part les frais de gestion comptabilisés en section 4.
 
@@ -2620,7 +2555,6 @@ Pôle emploi sera également amené à poursuivre le développement des partenar
 Au total, le financement de Pôle emploi par l'État est porté par les programme 102 et 103. Le programme 102 porte la subvention pour charges de service public (SCSP) et des dépenses de transfert correspondant aux diverses allocations pour les demandeurs d'emplois que Pôle emploi gère en compte de tiers et qui sont inscrites dans sa section 2. Le programme 103 porte uniquement des dépenses de transfert correspondant au financement par l'État de dispositifs faisant l'objet de conventions entre l'État et Pôle emploi (contrats de sécurisation professionnelle notamment), des dispositifs gérés pour le compte de l'État (emplois francs) et les dépenses de formation réalisée dans le cadre du plan d'investissement dans les compétences (PIC) qui apparaissent dans la section 3 d'intervention.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2022 -->
 
 Des écarts existent entre le tableau de financement de l'État et le budget initial pour 2021 de l'opérateur :
 
@@ -2664,7 +2598,6 @@ Une baisse de 1 150 ETPT sous plafond est donc prévue en 2022.
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2705,7 +2638,6 @@ Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 
 Le nombre d’EDEC conclus au niveau national est en augmentation, avec une couverture des branches étendue à l’ensemble des secteurs de l’économie (filières du Conseil national de l’industrie, secteur médico-sociale, commerce et services, filière culturelle, transports, projets en lien avec le Plan France Relance ou encore thématiques transversales autour de la transition numérique, intelligence artificielles, etc.). A ce jour, on comptabilise plus de 40 EDEC menés au niveau national, dont plus de 30 financés par le PIC, et de nombreux EDEC territoriaux, avec un objectif de répondre prioritairement aux enjeux de soutien liés à l’emploi nés de la crise sanitaire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de PRÉSENTATION STRATÉGIQUE Programme n° 103 l'emploi 77 -->
 
 En juin 2020 a été lancé un accompagnement des branches professionnelles en termes de diagnostic RH pour évaluer l’impact à court terme de la crise sur les emplois et les compétences. L’objectif de ces diagnostics est de permettre aux branches d’établir rapidement un État des lieux de la situation de leurs entreprises en termes d’emploi et de formation, afin que des actions répondant aux enjeux identifiés puissent être mises en œuvre à brève échéance. En 2021, ces diagnostics ont couvert des secteurs très variés (ensemble des filières industrielles, branches de la filière culturelle, des transports, des services à l’automobile, du commerce de détails et de gros, de la sécurité, des métiers de la restauration, etc.). Leurs premiers résultats et plans d’actions ont été rendus au second trimestre 2021. Ces diagnostics constituent souvent la première action d’un EDEC, permettant ainsi le déploiement de plans d’actions dans un contexte partenarial optimisé et au périmètre d’une filière (par ex, EDEC transport aérien, filière bois, etc.). Ces actions seront poursuivies en 2022 pour appuyer les transformations sectorielles à mener dans cette période de sortie de crise.
 
@@ -2730,7 +2662,6 @@ Les objectifs pour 2022 sont en cours de finalisation avec l’ensemble des Rég
 Les exonérations de cotisations sociales visent à réduire le niveau des prélèvements sociaux pour favoriser la baisse du coût du travail en faveur de l’emploi. Ces dispositifs font l’objet d’une compensation par l’État, notamment sur le programme 103. Les principaux dispositifs portés par ce programme sont liés à l’apprentissage, les aides à la création et à la reprise d’entreprises et les services à la personne.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Les dispositifs d’exonération ont été fortement mobilisés pendant la crise sanitaire liée au Covid-19 portant la dépense à 4,35 milliards d’euros en 2020 et 4,5 milliards estimés en 2021. Cette mobilisation reflète le maintien du dynamisme économique, notamment en matière de créations d’entreprises (dispositif ACRE), d’entrées en apprentissage ou de recours aux services d’aide à domicile exercés par des personnes employées par une association ou une entreprise auprès d’un particulier « fragile », avec une hausse en 2021.
 
@@ -2759,7 +2690,6 @@ Afin de ne pas grever les résultats obtenus en matière d’alternance, et de m
 - la création de deux aides exceptionnelles aux employeurs d’apprentis et de salariés en contrat de professionnalisation. Fixées à 5 000 euros pour un alternant mineur, et à 8 000 euros pour un majeur, quel que soit le niveau de diplôme, ces aides ont permis de maintenir un haut niveau d’attractivité en compensant substantiellement (dans certains cas, la totalité) les coûts de rémunération de l’apprenant. Cette mesure a permis à l’alternance, et en particulier à l’apprentissage, de soutenir l’emploi des jeunes, de se maintenir en tant qu’outil pertinent de recrutement pour les employeurs, en évitant de fragiliser des trésoreries mises à mal par les conditions économiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de PRÉSENTATION STRATÉGIQUE Programme n° 103 l'emploi 79 -->
 
 L’année 2020 s’est donc caractérisée par une augmentation sans précédent du nombre de contrats d’apprentissage (plus de 525 000 contrats ayant été conclus). Cette dynamique s’est accompagnée de la poursuite de l’augmentation du nombre d’organismes de formation déclarant délivrer des formations par apprentissage. Ainsi, fin 2020, ils étaient plus de 2000. Cette forte dynamique s’est maintenue en 2021.
 
@@ -2794,7 +2724,6 @@ Aussi, des travaux ont été lancés par le Gouvernement et France compétences,
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2839,7 +2768,6 @@ Les priorités pour 2020 et 2021 ont été fixées par une instruction du 7 fév
 - la réalisation du plan de contrôle des opérations cofinancées par les fonds européens notamment le Fonds social européen et l’initiative européenne pour la jeunesse ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 81 -->
 
 - le contrôle de la réalisation des actions de formation financées par les organismes gestionnaires de fonds de la formation (Caisse des dépôts et consignations, OPCO, CPIR et FAF de non-salariés) ou par les organismes gestionnaires de fonds publics en portant une attention particulière aux signalements de ces organismes et aux plaintes des particuliers ayant mobilisé leur compte personnel de formation. Cette priorité recentre l’intervention des services sur le contrôle des organismes de formation.
 
@@ -2874,7 +2802,6 @@ Pour ces raisons, la prévision de 2021 a été revue. La prévision 2022 tient 
 Les dispositifs d‘appui aux mutations économiques inscrits dans le programme 103 permettent d’accompagner les démarches des branches professionnelles et des entreprises pour répondre à leurs besoins en matière d’emplois/compétences, à court et à moyen termes, compte tenu notamment des enjeux liés à la transition numérique et écologique et à l’impact de la crise sur les emplois et les compétences. Les engagements de développement de l’emploi et des compétences (EDEC) nationaux ou territoriaux ont ainsi été renforcés depuis 2018 avec un appel à projets du Plan d’investissement dans les compétences dédié au soutien de démarches prospectives innovantes par les branches professionnelles. ils permettent d’apporter un appui technique et financier aux branches et organisations professionnelles, en lien avec leurs opérateurs de compétence, pour réaliser des travaux de prospective, d’ingénierie de formation et de certification, accompagner les TPE PME dans leur stratégie RH et développer des plans d’action opérationnels pour améliorer l’attractivité des métiers, répondre aux tensions de recrutement.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le nombre d’EDEC conclus au niveau national est en augmentation, avec une couverture des branches étendue à l’ensemble des secteurs de l’économie. Ils sont développés dans le cadre des contrats stratégiques de filière du Conseil national de l’industrie (filière automobile, aéronautique, nucléaire, industrie du médicament…), de plans interministériels de soutien aux secteurs en difficulté ou faisant l’objet d’investissement (tourisme, métiers du grand âge et de l’autonomie, emploi agricole et agroalimentaire, Plan très haut débit, Jeux olympiques et paralympiques 2024…), du plan France relance ou de projets développés par les branches professionnelles et leurs opérateurs de compétence. Les EDEC sont également conduits par les services du ministère du travail en région et viennent soutenir les projets des organisations professionnelles dans les territoires.
 
@@ -2891,7 +2818,6 @@ Le dispositif de l'activité partielle est désormais bien connu des entreprises
 Dans le cadre de la crise de la Covid-19, le dispositif d’activité partielle a été la pierre angulaire de la stratégie gouvernementale pour soutenir les entreprises, et notamment les TPE/PME, et préserver les emplois, ainsi qu'en témoigne le niveau et l'évolution en 2020 de l'indicateur 2.2 qui dépasse la cible prévisionnelle de 2 points. L’objectif fixé dans le cadre de la loi de la sécurisation de l'emploi de 2013, peut donc être considéré comme atteint.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 83 -->
 
 Le dispositif de l’activité partielle a été profondément réformé en 2020 dans le cadre de la crise sanitaire et a été complété d’un dispositif de l’activité partielle de longue durée dans le cadre du plan de relance. Il constitue un outil permettant de répondre, pour des territoires et des secteurs d’activité divers, à des situations de crise (sinistre, intempérie ou toute autre circonstance à caractère exceptionnel) et aux difficultés conjoncturelles en jouant un rôle contra-cyclique. Dans le cadre de la crise sanitaire, le dispositif a connu des simplifications qui ont permis un meilleur accès des TPE/PME. Le dispositif est passé d’une logique forfaitaire à une logique proportionnelle visant un reste à charge zéro pour les entreprises et le périmètre des bénéficiaires a été étendu.
 
@@ -2922,7 +2848,6 @@ Le système d'information ne permet pas encore de connaitre avec précision le n
 Le nombre d’EDEC signés avec les organisations professionnelles au niveau national a fortement progressé ces dernières années dans le cadre d’un appel à projets dédié du Plan d’investissement dans les compétences. Cet appel à projets ayant pris fin en juin 2021, le nombre de nouveaux EDEC signés en 2022 devrait baisser alors que plusieurs EDEC devraient se terminer en 2022. Par ailleurs, il est encouragé la signature d’EDEC interbranches, de manière à favoriser les synergies entre branches professionnelles.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 2.2 – Part des entreprises de moins de 50 salariés parmi celles ayant eu recours à l'activité partielle
 
@@ -2975,7 +2900,6 @@ Précision :
 En 2021, la prévision actualisée correspond au nombre de parcours/salariés engagés. Un parcours/salarié engagé est compté lorsqu’un parcours de formation est engagé pour un salarié au titre de l’année de référence.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3004,7 +2928,6 @@ Issue de la loi du 18 janvier 2005, l’obligation de revitalisation (articles L
 Afin de garantir la pleine efficience de ces fonds de revitalisation, l’État a contribué à renforcer l’accompagnement, l’animation et le pilotage autour de ce dispositif, au travers de la diffusion d’outils (guide méthodologique DGEFP/DARES), du déploiement d’un système d’information dédié (SI Revitalisation), dont la version refondue a été déployée à l’été 2021, et de mesures d’appui au pilotage régional. Ainsi, grâce aux actions menées, les entreprises se sont désormais pleinement appropriées le dispositif et les services de l’État ont renforcé la sécurisation de leurs décisions ce dont témoignent le nombre très limité de procédure de revitalisation ayant donné lieu à émission d’un titre de perception.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 3.1 – Taux d'appropriation de la revitalisation par les entreprises
 
@@ -3050,7 +2973,6 @@ Concernant l’émission de titre de perception, les prévisions actualisées po
 La formation professionnelle par la voie de l’alternance facilite l’insertion dans l’emploi des jeunes. C’est la raison pour laquelle son développement est au cœur des priorités gouvernementales. La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a concrétisé cet engagement en renforçant l’attractivité de l’apprentissage et en simplifiant les démarches administratives associées tant pour l’ouverture d’un centre de formation, la création d’une nouvelle certification ainsi que que pour la conclusion d’un contrat d’apprentissage. Par ailleurs, en cette période exceptionnelle, le Gouvernement a renouvelé son engagement envers ce dispositif par la mise en œuvre d'un plan de relance apprentissage articulé autour de plusieurs dispositifs dont l’octroi d’une aide exceptionnelle aux employeurs d’alternants ainsi que la possibilité pour un jeune de débuter une formation en apprentissage jusqu’à six mois avant la conclusion d’un contrat.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 87 -->
 
 ### INDICATEUR 4.1 – Contrats d'apprentissage conclus au 31 décembre de l'année considérée
 
@@ -3090,7 +3012,6 @@ Les mesures du plan de relance ont ainsi eu un effet particulièrement bénéfiq
 La revalorisation de l’aide unique par l’aide exceptionnelle aux employeurs d’apprentis ainsi que le renforcement du dispositif Prépa-apprentissage aura également un effet positif sur le nombre d’apprentis de niveau IV et V. Aussi, un maintien de la cible de l’année précédente paraît envisageable.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 4.2 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
@@ -3127,7 +3048,6 @@ Le taux d’insertion dans l’emploi des salariés bénéficiant d’un contrat
 Toutefois, en raison de la crise sanitaire et des conséquences économiques qu’elle engendre, il apparaît nécessaire de rester prudent sur l’évolution du taux d’insertion des apprentis en 2022. En effet, si les effets du plan de relance se font d’ores et déjà sentir en matière de croissance et d’emploi, l’évolution difficilement prévisible de l’épidémie conduit à maintenir la cible à 75 % pour toutes les catégories d’apprentis. Les projections 2023 autorisent une légère hausse, compte tenu du renforcement des effets attendus du plan de relance.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 89 -->
 
 ### INDICATEUR 4.3 – Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
@@ -3168,7 +3088,6 @@ Les projections 2023 devraient être en légère hausse, compte tenu des effets 
 La formation initiale ou continue est le meilleur atout pour lutter contre le chômage. Les diplômés du supérieur ont près de deux fois plus de chances d’être en emploi que les actifs sans qualification. La formation est également un ferment décisif de la compétitivité, à l’heure où notre pays connaît aujourd’hui, comme l’ensemble des pays de l’OCDE, une ère de transformation sans précédent, marquée par la globalisation des marchés, le développement du numérique, de la robotique et la nécessité d’adapter les modes de production et de consommation à la préservation des ressources naturelles et au réchauffement climatique. Dans ce contexte où la rapidité de l’évolution des métiers menace d’obsolescence les savoir-faire de nombreux actifs et où l’investissement dans les compétences constitue un levier de compétitivité, le gouvernement a décidé de déployer un effort sans précédent dans le cadre d’un Plan d’investissement dans les compétences en cinq ans, de 2018 à 2022.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 L’ambition du Plan d’investissement dans les compétences se traduit par deux défis majeurs :
 
@@ -3231,7 +3150,6 @@ Dénominateur : Nombre de formations au bénéfice des personnes en recherche d
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
 Précisions méthodologiques
 
@@ -3293,7 +3211,6 @@ Numérateur : Nombre de formations certifiantes (tout public),
 Dénominateur : Nombre de formations au bénéfice des personnes en recherche d’emploi,
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Pour le 2 e   sous indicateur :
 
@@ -3349,7 +3266,6 @@ L’expérimentation des emplois francs a été lancée le 1er avril 2018 avant 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
 
 Précisions méthodologiques
 
@@ -3370,7 +3286,6 @@ La montée en charge du dispositif liée à la généralisation des emplois fran
 L’année 2020 a également été marquée par l’entrée en vigueur à compter du 15 octobre jusqu’au 31 mai 2021 des « Emplois francs+», revalorisation temporaire du montant de l’aide versée pour le recrutement d’un jeune de moins de 26 ans dans le cadre du Plan 1 jeune 1 solution. Au 31 juillet, 4 085 « Emplois francs+» ont été signés.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3417,7 +3332,6 @@ L’année 2020 a également été marquée par l’entrée en vigueur à compte
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 95 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3460,7 +3374,6 @@ L’année 2020 a également été marquée par l’entrée en vigueur à compte
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p096-t226 pages=96 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3478,7 +3391,6 @@ L’année 2020 a également été marquée par l’entrée en vigueur à compte
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 97 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3516,10 +3428,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 99 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3556,7 +3466,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 - Le soutien à la création d'entreprises à travers le financement du fonds de cohésion sociale et l'aide aux créateurs ou repreneurs d’entreprise (476,97 M€ en autorisations d'engagement et en crédits de paiement) ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 - Les dispositifs en faveur de la baisse du coût du travail (2 942,13 M€ en autorisations d'engagement et en crédits de paiement au titre des compensations des exonérations de cotisations sociales).
 
@@ -3573,7 +3482,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 101 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3609,7 +3517,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -3636,7 +3543,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 103 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -3669,7 +3575,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3717,7 +3622,6 @@ Les crédits d’intervention destinés à cette sous-action s’élèvent à 44
 - des emplois francs, pour un montant de 387,0 M€ en autorisations d’engagement et un montant de 163,48 M€ en crédits de paiement.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 105 -->
 
 ### 1 - L’appui aux filières, aux branches et aux entreprises
 
@@ -3750,7 +3654,6 @@ Les crédits d’interventions prévus au PLF 2022 pour le financement d’actio
 Afin de répondre en urgence à la crise sanitaire, le FNE-Formation a été adapté afin de renforcer massivement les compétences des salariés placés en activité partielle. En 2022, le FNE-Formation doit permettre de poursuivre l’effort d’accompagnement des parcours de formation, engagé en 2021, pour les salariés places en activité partielle, activité partielle de longue durée, entreprises en mutation ou en reprise ou les salariés des entreprises en difficultés.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’intégralité des crédits dédiés au FNE-Formation sont portés en 2022 par le programme 364 « Cohésion » de la mission « Plan de relance », soit 45,45 M€ en crédits de paiement.
 
@@ -3773,7 +3676,6 @@ Le décret n° 2019-1471 du 26 décembre 2019 a par la suite généralisé le di
 Dans ce contexte de montée en charge progressive, il est prévu en PLF 2022 une dotation de 387,0  M€ en autorisations d’engagement et de 163,48 M€ en crédits de paiement, permettant de couvrir le coût d’environ 36 000 nouveaux contrats en 2022.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 107 -->
 
 ### Sous-action
 
@@ -3824,7 +3726,6 @@ Une dotation de 4 M€ en autorisations d’engagement et en crédits de paieme
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 2- LES ACTIONS EN FAVEUR DU RECLASSEMENT DES SALARIES
 
@@ -3867,7 +3768,6 @@ Cette dépense constitue, en nomenclature, un transfert aux ménages.
 Les cellules d’appui à la sécurisation professionnelle (CASP), qui complètent l’offre de service du contrat de sécurisation professionnelle (CSP), interviennent en amont des licenciements économiques. Elles sont réservées aux entreprises de plus de 50 salariés en redressement ou en liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés dans le cadre d’un plan de sauvegarde de l'emploi (PSE). Ces salariés, dont le licenciement pour motif économique est envisagé, bénéficient le plus en amont possible d’un appui administratif et psychologique et se voient aider à initier leur projet professionnel dès l’annonce du PSE. Le dispositif est géré par Pôle Emploi, à qui l’État rembourse le montant de la rémunération forfaitaire fixée par le prestataire. Ces crédits sont gérés directement par la DGEFP.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 109 -->
 
 Une dotation de 9,9 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2022 pour financer ce dispositif. Cette dotation vise à :
 
@@ -3904,7 +3804,6 @@ Les zones de restructuration de la défense (ZRD) ont été instaurées afin d�
 L’avantage consiste en une exonération de cotisations patronales d’assurance maladie et vieillesse et d’allocations familiales. L’exonération est totale dans la limite de 1,4 SMIC. Au-delà, l’exonération est dégressive et devient nulle pour une rémunération égale ou supérieure à 2,4 SMIC.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’exonération est accordée pendant cinq ans à partir de la date d’implantation ou de création de l’entreprise dans la ZRD. Son montant fait l’objet d’une réduction d’un tiers la quatrième année et de deux tiers la cinquième année de son bénéfice.
 
@@ -3950,7 +3849,6 @@ Dans ce contexte, le programme 103 porte le financement :
 Les crédits de l’action n°2 intègrent enfin la compensation par l’État des missions de service public mises en œuvre par l’Agence nationale pour la formation professionnelle des adultes (AFPA) et Centre INFFO.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 111 -->
 
 <!-- tableau id=p111-t150 pages=111 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3991,7 +3889,6 @@ DÉPENSES DE FONCTIONNEMENT
 L’ordonnance n°2016-1519 du 10 novembre 2016 prise en application de l’article 39 de la loi n° 2015-994 du 17 août 2015 relative au dialogue social et à l’emploi, a prévu la création, au 1 er janvier 2017, d’un établissement public industriel et commercial reprenant, dans un cadre rénové, les missions assurées auparavant par l’Association pour la formation professionnelle des adultes. Depuis la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, cet établissement public intitulé l’Agence nationale pour la formation professionnelle des adultes (AFPA) a intégré la liste des opérateurs de l’État.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 La création de cet établissement public, placé sous la tutelle conjointe des ministres chargés de l’emploi, de la formation professionnelle et du budget, tient à la nécessité pour l’État de pouvoir mieux appuyer ses politiques en faveur de l’emploi grâce à une meilleure coordination entre les acteurs du service public de l’emploi, et doit également permettre d’engager la structure dans un redressement financier durable sur les bases d’un modèle économique pérenne.
 
@@ -4028,7 +3925,6 @@ La tutelle de l’État sur Centre INFFO prend la forme d’une contractualisati
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2022  à 3,83 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 113 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -4065,7 +3961,6 @@ La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir p
 Elle est ciblée sur les entreprises de moins de 250 salariés et sur les apprentis préparant un diplôme ou un titre à finalité professionnelle équivalant au plus au baccalauréat (niveaux 4 et infra ).Versée mensuellement, son montant est fixé à 4 125 € au titre de la première année d’exécution du contrat d’apprentissage, 2 000 € pour la deuxième année et 1 200 € lors de troisième année.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Une dotation de 1 141,45 M€ en autorisations d’engagement et 505,17 M€ en crédits de paiements est prévue au PLF 2022 pour assurer le financement de ce dispositif.
 
@@ -4104,7 +3999,6 @@ Ces écoles proposent à des jeunes de 15 à 18 ans des formations qualifiantes 
 Ce dispositif sera financé à hauteur de 2,84 M€ en autorisations d’engagement et en crédits de paiement dans le cadre du PLF 2022.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
 ### ACTION 53,6 %
 
@@ -4158,7 +4052,6 @@ Une dotation de 602,14 M€ en autorisations d’engagement et en crédits de p
 Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### 2– Les exonérations en zone de revitalisation rurale (ZRR)
 
@@ -4197,7 +4090,6 @@ L’exonération est actuellement accordée, quelles que soient la forme et la d
 - les personnes âgées bénéficiant de la prestation spécifique dépendance - PSD (prestation versée aux personnes dépendantes avant la mise en place de l’allocation personnalisée d’autonomie - APA) ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 - les personnes remplissant la condition de perte d’autonomie requise pour prétendre à l’APA, indépendamment de l’âge et des ressources (GIR 1 à 4).
 
@@ -4232,7 +4124,6 @@ Les salariés concernés sont ceux d’une structure déclarée assurant une act
 - les familles en difficulté bénéficiaires de l'intervention d'un technicien de l'intervention sociale et familiale ou d'une auxiliaire de vie sociale via la caisse d'allocation familiale ou le conseil général.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 L’exonération porte sur l’ensemble des cotisations et contributions dues par les employeurs  : les cotisations dues au titre de la part mutualisée du risque AT-MP (0,84 %), les cotisations d’assurance vieillesse complémentaire (6,01 %) la contribution d’assurance chômage (4,05 %), la contribution au fonds national d’action pour le logement (0,1% sur les salaires plafonnés pour les employeurs de moins de 20 salariés et 0,5% dans les autres cas) et la contribution de solidarité pour l’autonomie (0,3 %).
 
@@ -4275,7 +4166,6 @@ La gestion des crédits affectés au FCS est confiée par mandat à la Banque pu
 La crise économique pourrait provoquer une augmentation du nombre de « créateurs par adaptation ou par nécessité » chez les publics de demandeurs d’emploi de longue durée ou de nouveaux demandeurs d’emploi. Les risques spécifiques auxquels sont exposés ces publics renforcent l’exigence de sécurisation des transitions sociales et professionnelles vers le travail indépendant et de soutien aux entreprises ainsi créées pour renforcer leur taux de pérennité à trois ans. Le Fonds de cohésion sociale constitue un outil privilégié pour assurer cette sécurisation.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 Les crédits prévus en PLF 2022 s’élèvent sur le programme 103 à 29,0 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4312,7 +4202,6 @@ D'autres ressources publiques (issues de la direction générale à la cohésion
 Les crédits prévus en PLF pour 2022, de 2,88 M€ en autorisations d’engagement et en crédits de paiement, servent à financer l’aide versée aux groupements d’employeurs pour l’insertion et la qualification (GEIQ). Ils permettent de financer environ 3 500 aides à l’accompagnement dans le cadre de ce dispositif.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 6 500 bénéficiaires complémentaires seront en outre financés via les crédits issus du Plan d’investissement dans les compétences (PIC). Le développement des GEIQ est en effet favorisé car ces derniers font partie intégrante du champ de l’inclusion par le travail, comme l’insertion par l’activité économique, avec plusieurs avantages :
 
@@ -4367,7 +4256,6 @@ Une dotation de 0,5 M€ en autorisations d’engagement et en crédits de paie
 Ces dépenses constituent un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 - L’aide à la réduction du temps de travail à Mayotte
 
@@ -4407,7 +4295,6 @@ Aucun crédit n'est porté sur le programme 103 au PLF 2021, cette action étant
 Le Premier ministre a présenté le 25 septembre 2017 un grand plan d’investissement ayant vocation à mobiliser 57 Mds€ sur la durée du quinquennat. Le ministère chargé du travail porte la partie du Grand Plan d’investissement dite « plan d’investissement dans les compétences » (PIC) qui vise à favoriser l’intégration des jeunes et le retour des demandeurs d’emploi sur le marché du travail en rehaussant le niveau de qualification. Doté de 13,6 Mds€ sur la période 2018-2022, le PIC doit permettre de former et d’accompagner deux millions de jeunes et demandeurs d’emploi peu ou pas qualifiés, tout en accélérant, par l’investissement, la transformation du système de formation professionnelle continue.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le PIC comporte des actions visant à :
 
@@ -4432,7 +4319,6 @@ Les dispositifs suivants, gérés par Pôle emploi, continueront à être des pi
 - « Valoriser son image professionnelle » (VSI) qui a pour objectif de permettre à un bénéficiaire de travailler la dimension du savoir-être professionnel dans sa démarche d’accès à l’emploi (notamment pour réussir ses entretiens professionnels), de lui permettre de mieux connaître, de développer et/ou valoriser ses propres savoir-être professionnels et in fine, d’être capable à l’appui de méthodes pédagogiques innovantes, d’évoluer avec aisance en milieu professionnel. La cible estimée est de 70 000 bénéficiaires sur l’année 2022.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 L’Agence pour la formation professionnelle des adultes (AFPA) sera aussi un des principaux acteurs du PIC en 2022 via la poursuite du dispositif Prépa Compétences mis en place conjointement avec Pôle emploi, et permettant à ses bénéficiaires (cible de 39 000 en 2022) de suivre un parcours d’entraînement de 32 jours afin de préparer leur entrée en formation. L’AFPA sera également mobilisée sur « Compétences parcours emploi compétences » (PEC), programme de reconnaissance des compétences de salariés inscrits en PEC.
 
@@ -4465,7 +4351,6 @@ A ceci il faut ajouter l’axe relatif à la digitalisation et à la transformat
 - de la démarche pilote de construction de modules digitaux et immersifs d’entraînement aux gestes professionnels ciblés sur 15 métiers/compétences prioritaires du Plan de relance ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Enfin, en 2022, le PIC financera également la rémunération des stagiaires de la formation professionnelle bénéficiaires de trois appels à projets du PIC et de la Prépa Compétences ainsi que leur protection sociale.
 
@@ -4513,7 +4398,6 @@ Le programme 364 financera, en 2022, les dépenses de transformation de la forma
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 Une enveloppe financière globale de 310,25 M€ en autorisations d’engagement et de 96,81 M€ en crédits de paiements est prévue en PLF 2022 sur le programme 103 pour financer l’ensemble de ces actions, à laquelle s’ajoutent les financements fléchés sur le programme 102, le programme 155, ainsi que le programme 364.
 
@@ -4559,7 +4443,6 @@ Au total, ce sont donc 2,71 Mds€ en autorisations d’engagement et 2,70 Mds�
 Aucun crédit n'est porté sur le programme 103 au PLF 2021, cette action étant financée par le programme 364 de la mission "plan de relance".
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -4600,7 +4483,6 @@ Aucun crédit n'est porté sur le programme 103 au PLF 2021, cette action étant
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 <!-- tableau id=p127-t140 pages=127 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -4622,7 +4504,6 @@ Aucun crédit n'est porté sur le programme 103 au PLF 2021, cette action étant
 Compte tenu des besoins en effectifs de l'INTEFP (programme 155), un transfert interne de 2 ETPT est réalisé de Centre Info (programme 103) au profit de l'INTEFP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -4667,7 +4548,6 @@ Le plan d’actions relatif à la mise en œuvre des missions nationales de serv
 - le conseil et l’accompagnement pour l’insertion et l’égal accès à l’emploi des personnes qui en sont le plus éloignées.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 129 -->
 
 Le contrat d’objectif et de performance pour la période 2021-2023, adopté en conseil d’administration, doit permettre de fixer les orientations stratégiques de l’opérateur autour des quatre piliers précités.
 
@@ -4703,7 +4583,6 @@ L'écart entre le montant de la SCSP inscrit en LFI 2021 et celui inscrit au bud
 Les transferts prévus en 2022 correspondent à des actions de formation financées par le PIC et exécutées par l’Agence (Prépa compétences et VAE collectives - validation des acquis d'expérience).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2022 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4750,7 +4629,6 @@ La tutelle de l’État sur Centre INFFO prend la forme d’une contractualisati
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 131 -->
 
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2022 à 3,8 M€ en autorisations d’engagement et en crédits de paiement. L'écart entre le montant de la SCSP inscrite en LFI 2021 et celle figurant dans le compte de résultat est dû à la mise en réserve d'une partie des crédits prévus en LFI 2021.
 
@@ -4794,7 +4672,6 @@ A ce titre, l’opérateur est notamment en charge de :
 - assurer la veille, l’observation et la transparence des coûts et des règles de prise en charge en matière de formation professionnelle, lorsque les prestataires perçoivent un financement public.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2022 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -4823,7 +4700,6 @@ Enfin, l’opérateur devra sur l’exercice 2022 consolider son exercice de ré
 Le PLF 2022 ne prévoit pas de crédit au titre de la participation de l’opérateur France compétences au plan de relance.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2022 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4870,7 +4746,6 @@ Le PLF 2022 prévoit 12 ETPT supplémentaires pour France compétences.  L’au
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4903,7 +4778,6 @@ La concertation initiée en 2019 avec les partenaires sociaux, en vue d’identi
 \3. Mieux prendre en charge et orienter les salariés vulnérables (exemple : possibilité d’un suivi des travailleurs indépendants par les services de santé au travail ; amélioration des dispositifs de prévention de la désinsertion professionnelle).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 137 -->
 
 \4. Faire évoluer la gouvernance du système de santé au travail (exemple : organiser une meilleure coordination des acteurs : face à leur multiplicité, il s’agit de décloisonner leur action et de mieux articuler leurs responsabilités, afin de répondre à l’ambition d’une réforme réellement efficiente qui garantisse la qualité du service rendu) ;
 
@@ -4928,7 +4802,6 @@ Plusieurs chantiers réglementaires se poursuivront par ailleurs sur la santé a
 ### L’action 2 vise à accompagner les actions législatives afin de définir des règles équilibrées conciliant efficacité économique et progrès social puis de les rendre accessibles aux usagers et de veiller à leur pleine application.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 Le site internet « code du travail numérique », a été ouvert au grand public le 1er janvier 2020, avec l’ambition de favoriser l’accès au droit du travail pour tous, en particulier pour les employeurs et les salariés des TPE. Il leur permet de trouver les réponses adaptées à leur situation. Au fur et à mesure des évolutions du droit, notamment pendant la crise sanitaire, le site adapte son contenu et ses services. Le projet va continuer d’évoluer en 2022 pour s’élargir et offrir aux usagers des services répondant toujours à leurs attentes. Outre ces évolutions, en lien avec l’analyse des comportements des usagers et les contenus à faire évoluer ou à créer en fonctions des évolutions du droit en 2022, de nouveaux modèles de document pourront être mis en ligne, ainsi qu’un dossier licenciement, un outil de calcul du préavis de départ à la retraite et le développement du simulateur d’indemnités conventionnelles de licenciement sur quelques branches.
 
@@ -4947,7 +4820,6 @@ Dans le cadre de ses actions pour favoriser le développement du dialogue social
 En 2022, la DGT accompagnera particulièrement la mise en place des nouvelles attributions du CSE en matière environnementale, prévues dans la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets. En application de ces nouvelles dispositions, le CSE sera consulté sur les conséquences environnementales  des décisions de l’employeur tant dans le cadre de ses consultations ponctuelles que de ses consultations récurrentes prévues par le code du travail. La loi prévoit également l’obligation d’inclure dans la base de données économiques et sociales (BDES) des informations relatives aux conséquences environnementales de l’activité de l’entreprise. Enfin, elle élargit les thèmes du stage de formation économique dont bénéficient les membres titulaires du CSE élus pour la première fois, qui porteront désormais aussi sur les conséquences environnementales de l’activité des entreprises.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 139 -->
 
 En matière de financement du dialogue social, l’année 2021 a  notamment été consacrée aux travaux sur l’organisation de la collecte par les URSSAF des contributions conventionnelles de dialogue social, en lien avec la Direction générale de l’emploi et de la formation professionnelle (DGEFP), la Direction de la sécurité sociale (DSS) et l’Agence centrale des organismes de sécurité sociale (ACOSS), qui ont abouti à la publication de l’ordonnance° 2021-797 du 23 juin 2021 relative au recouvrement, à l’affectation et au contrôle des contributions des employeurs au titre du financement de la formation professionnelle et de l’apprentissage.
 
@@ -4968,7 +4840,6 @@ L’ARPE organisera l’élection nationale des représentants des travailleurs 
 Une mission de préfiguration de l’ARPE a été nommée en mai 2021 afin de préciser les modalités d’organisation et de fonctionnement de l’ARPE, son régime financier et son budget prévisionnel. La création effective de l’ARPE est fixée au quatrième trimestre 2021. Sa mission prioritaire sera l’organisation en 2022 de la première élection des représentants des travailleurs de plateformes.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 L'année 2022 sera également consacrée à la poursuite de la mise en œuvre de l’article 104 de la loi n°2018-771 du 05 septembre 2018 sur la liberté de choisir son avenir professionnel, relatif à l’égalité de rémunération entre les femmes et les hommes et à la lutte contre les violences sexuelles et les agissements sexistes au travail. Ce texte, complété par trois décrets d’application adoptés les 08 janvier 2019, 29 avril 2019 et 10 mars 2021, met en œuvre l’Index de l’égalité professionnelle, dispositif visant à conduire les entreprises à assurer une égalité de rémunération entre les femmes et les hommes en trois ans. Ces mesures viennent compléter les mesures préexistantes en matière d’égalité professionnelle entre les femmes et les hommes et font évoluer le droit français en la matière, en passant d’une obligation de moyen à une obligation de résultat. En 2021, l’article 244 de la loi de finances pour 2021 et le décret du 10 mars 2021 relatif aux mesures visant à supprimer les écarts de rémunération entre les femmes et les hommes dans l’entreprise sont venus renforcer les obligations de transparence, notamment pour les entreprises bénéficiant du plan de relance. Ainsi, les entreprises d’au moins 50 salariés bénéficiaires du Plan de relance et ayant obtenu une note à l’Index de l’égalité professionnelle inférieure à 75 points devront d’une part définir des objectifs de progression pour chacun des indicateurs et les publier sur leur site internet, et, d’autre part, publier sur ce même site les mesures adéquates et pertinentes de correction qu’elles ont dû définir par ailleurs. Ces mesures spécifiques concerneront les résultats à l’Index de l’égalité professionnelle publiés par les entreprises en 2022 et devront être mises en œuvre par ces dernières au plus tard le 1er mai 2022. En outre, l’ensemble des entreprises d’au moins 50 salariés doivent, depuis le 1er mai 2021, procéder à une publication de leurs résultats à l’Index de l’égalité professionnelle de manière visible et lisible sur leur site internet, et depuis le 1 er juin 2021, publier non plus seulement la note globale obtenue à l’Index, mais également l’ensemble des indicateurs le composant. Ces nouvelles mesures feront l’objet d’un suivi en 2022. La DGT sera donc particulièrement impliquée en 2022 pour accompagner les entreprises sur leur mise en œuvre et pour en faire le bilan.
 
@@ -4985,7 +4856,6 @@ Le renforcement de l’arsenal juridique se poursuit et les nouveaux outils intr
 En 2022, la DGT poursuivra son travail d’information des entreprises et des salariés sur le droit applicable en cas de détachement sur le territoire national, par la mise à jour régulière du site Internet national unique prévu par les textes européens, et hébergé sur le site du ministère du travail, et par l’élaboration de fiches rendant accessible le contenu des principales conventions collectives de branche dans les secteurs concernés par le détachement. Après la mise en ligne des fiches concernant les conventions collectives de la branche des travaux publics, les travaux sont engagés concernant les branches de la métallurgie, du travail temporaire, des activités agricoles et du bâtiment. Les services centraux et déconcentrés du ministère du travail ont également participé à la campagne de l’Agence Européenne du Travail, relative à l’information des travailleurs détachés sur le droit applicable.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 141 -->
 
 L’objectif est de permettre de lutter contre les abus du recours au travail détaché afin de protéger les travailleurs les plus vulnérables et de garantir l'égalité des droits entre les travailleurs détachés et travailleurs français, en veillant au respect des droits fondamentaux des travailleurs : rémunération, durée du travail, hébergement, sécurité au travail.
 
@@ -5012,7 +4882,6 @@ Concernant les interventions relatives au contrôle de la fraude à l’activit�
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5048,7 +4917,6 @@ Mode de calcul : Le premier sous-indicateur, calculé via les données fournies 
 Le second sous-indicateur calculé via les données fournies par le système d’information WIKI’T, porte sur la part des interventions sur l’égalité professionnelle entre les femmes et les hommes dans les interventions relatives aux priorités nationales (Nombre d’interventions portant sur l’égalité professionnelle entre les femmes et les hommes / Nombre d’interventions sur les priorités de la politique du travail) x 100
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 143 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5087,7 +4955,6 @@ Mode de calcul : Il s’agit de la proportion de temps opérationnel de l’ANAC
 Les données sont extraites de l’outil de gestion analytique du temps Saraweb commun à l’ANACT et aux ARACT.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5126,7 +4993,6 @@ La politique du travail a, de manière constante depuis le début des années 19
 La loi du 5 mars 2014 a réformé en profondeur les règles de représentativité des organisations d’employeurs et le système de financement du dialogue social. Elle a également permis d’initier le chantier de la restructuration des branches, en dotant l’État d’instruments contraignants pour agir sur les branches qui ne sont pas en capacité de négocier.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 145 -->
 
 La loi n°2015-994 du 17 août 2015 relative au dialogue social révise et favorise le développement des institutions représentatives du personnel, notamment dans les PME.
 
@@ -5162,7 +5028,6 @@ Source des données  : DARES
 Mode de calcul : L’indicateur mesure l’importance prise par la négociation collective dans l’élaboration du droit conventionnel.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -5205,7 +5070,6 @@ En outre, le décalage de l’extension des accords de 2018 à 2019 a également
 Alors qu’il était prévu un retour à la normale en 2020, la forte mobilisation des services instructeurs du ministère du travail et du ministère de la santé dans la gestion de l’épidémie de COVID 19 et dans la mise en œuvre de mesures visant à faire face à ses conséquences ont encore impacté le délai de traitement des demandes d’extension en 2020.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 147 -->
 
 Cependant, la DGT a mis en œuvre fin 2020 un plan d’action visant à la résorption du stock d’accords. A cette fin, le nombre de séances de la sous-commission des conventions et accords (22 séances en 2020) afin d’accélérer le processus d’extension des accords en cours a été augmenté.  Les effets positifs de ces mesures sur le délai d’extension des accords se confirmeront en 2022.
 
@@ -5226,7 +5090,6 @@ L’indicateur permet d’apprécier l’action des services de l’inspection d
 En matière de lutte contre les fraudes au détachement, il convient de pouvoir apprécier l’action des services sur le respect du noyau dur du droit du travail français applicable aux prestataires de service détachant des salariés en France (obligations déclaratives, durées maximales du travail et repos, respect des minima légaux et conventionnels de rémunération…). Les manquements sont sanctionnés grâce à un arsenal répressif constamment renforcé depuis 2014.  Le cadre légal du détachement mis en œuvre dans la loi du 10 juillet 2014 visant à lutter contre la concurrence déloyale a été en effet renforcé par la loi du 06 août 2015 pour la croissance, l’activité et l’égalité des chances économiques, et par la loi du 08 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, et enfin la loi du 05 septembre 2018 pour la liberté de choisir son avenir professionnel. Les nouveaux leviers de sanction introduits et complétés par ces textes (amendes administratives, suspensions de la prestation de service international, obligation de vigilance et responsabilité solidaire du donneur d’ordre ou maître d’ouvrage) sont pleinement mobilisés pour lutter contre les fraudes aux règles du détachement. Grâce également à un système d’information crée en 2016 et modernisé en 2019 (SIPSI), ces outils ont notamment permis une réduction des situations de détachements non déclarés, qui empêchaient par le passé tout contrôle effectif des situations de travail. Le cadre légal également mis à jour des dernières évolutions au niveau européen, notamment du principe d’égalité de rémunération, veille à ne pas faire peser des charges administratives inutiles sur le détachement légal essentiel au fonctionnement du marché unique, notamment dans les zones frontalières. Des situations à moindre risque de fraude ont ainsi été exemptées de certaines formalités en 2019, sur le modèle des principaux voisins et partenaires de la France.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### INDICATEUR 4.1 – Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
@@ -5266,7 +5129,6 @@ Sur le plan législatif, la loi du 05 septembre 2018 pour la liberté de choisir
 Les prévisions pour 2021 et 2022 sont ajustées en conséquence et intègrent les objectifs assignés au SIT pour la période 2020 - 2022.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 149 -->
 
 ### INDICATEUR 4.2 – Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
@@ -5294,7 +5156,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 Les cibles pour 2022 et le terme du triennal en 2022 sont ajustées en conséquence et intègrent les objectifs fixés pour la période 2020 - 2022.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5327,7 +5188,6 @@ Les cibles pour 2022 et le terme du triennal en 2022 sont ajustées en conséque
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 151 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5354,7 +5214,6 @@ Les cibles pour 2022 et le terme du triennal en 2022 sont ajustées en conséque
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p152-t226 pages=152 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5372,7 +5231,6 @@ Les cibles pour 2022 et le terme du triennal en 2022 sont ajustées en conséque
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 153 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5404,10 +5262,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 155 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5441,7 +5297,6 @@ Création de l'action 06 pour porter les crédits qui couvriront les dépenses o
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5481,7 +5336,6 @@ La mesure d’audience patronale réalisée à l’été 2021 est suivie, à l�
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 157 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -5539,7 +5393,6 @@ Dans leurs différents cycles, ces projets de mesure de la représentativité mo
 En termes de cadencement, le projet « MARS » présente un rythme de dépenses régulier sur chacune des années du cycle. Durant le cycle 2017-2020, les évolutions marquantes du projet ont été la mise en place du traitement dématérialisé des PV des élections professionnelles au sein des entreprises et les adaptations structurelles liées à la mise en place des CSE instaurés par les ordonnances de 2017.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le système d’information MARS est à présent obsolète ; il a été développé en 2010 pour le 1er cycle et ne répond plus aux nouveaux besoins (notamment assurer le suivi statistique lié à la mise en place des CSE). Il va être refondu durant le cycle 2022-24.
 
@@ -5552,7 +5405,6 @@ Le montant total des projets relatifs aux SI représentativité s’élève à 3
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 159 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5585,7 +5437,6 @@ Au 31 décembre 2021, les engagements non couverts par des paiements, à hauteur
 - 0,73 M€ correspondant aux soldes d'actions engagées par l'administration centrale et les services déconcentrés au titre de l'action 1 "sécurité et santé au travail" ainsi qu'au titre de l'action 3 "Dialogue social et démocratie sociale".
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5626,7 +5477,6 @@ Les crédits de fonctionnement (cat 32) de l'action n°1 sont destinés au verse
 - L'Agence nationale pour l'amélioration des conditions de travail (ANACT), à hauteur de 9,77 M€ en AE et CP. La mission principale de l’établissement est de concevoir, promouvoir et transférer, auprès des acteurs de l’entreprise, et notamment des PME et TPE, des outils et des méthodes permettant l’amélioration des conditions de travail. Les priorités et les objectifs sont définis dans le cadre d’un contrat d’objectifs et de performance (COP) pluriannuel, en fonction de l’évolution des priorités gouvernementales et après concertation des partenaires sociaux. Du fait de sa mission, dès 2021, en 2022 et sur toute sa durée, l’ANACT est un acteur principal de la mise en œuvre du plan santé au travail 4 (PST 4).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 161 -->
 
 Les crédits d'intervention, 6,35 M€ d'AE et 6,05 M€ de CP, permettront de financer les Études destinées à la connaissance des risques professionnels et les interventions du Fonds pour l'amélioration des conditions de travail (FACT).
 
@@ -5678,7 +5528,6 @@ C'est pourquoi il importe de définir des règles équilibrées conciliant effic
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dépenses de fonctionnement
 
@@ -5715,7 +5564,6 @@ La formation des conseillers prud'hommes est assurée par des établissements pu
 La loi du 06 août 2015 pour la croissance, l’activité et l’égalité des chances économiques a créé le statut du défenseur syndical. Il intervient au nom d'une organisation syndicale de salariés ou professionnelle d'employeurs pour assister ou représenter les parties devant les conseils de prud'hommes ou les cours d'appel en matière prud’homale. En janvier 2018, environ 4 881 défenseurs syndicaux ont été inscrits sur les listes arrêtées par les préfets de région (dont 101 défenseurs syndicaux employeurs).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 163 -->
 
 Pour l'année 2022, le montant des dépenses relatives au défenseur syndical est estimé à 3,71 M€ en AE et en CP. Ces crédits permettront de financer :
 
@@ -5759,7 +5607,6 @@ La place croissante accordée à la négociation collective dans l'élaboration 
 Les crédits de fonctionnement de l'action n°3, à hauteur de 2,49 M€ en AE et de 3,82 M€ en CP serviront à financer en 2022 notamment la refonte du système dit « MARS » , permettant de recueillir, traiter et collecter les suffrages recueillis par les organisations syndicales au cours des élections professionnelles organisées dans les entreprises de 11 salariés et plus.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Dépenses d'intervention
 
@@ -5801,7 +5648,6 @@ Son périmètre d'intervention est le suivant :
 L'action 04 "Lutte contre le travail illégal" ne porte pas de crédit. C'est cette action qui sous-tend l'action de l'inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" de la mission "travail et emploi".
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 ### ACTION 20,5 %
 
@@ -5850,7 +5696,6 @@ Ces crédits financent trois postes de dépenses générés par la mise en œuvr
 2 M€ pour un financement exceptionnel du FACT pour des appels à projets supplémentaires liés à la réforme.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -5884,7 +5729,6 @@ Ces crédits financent trois postes de dépenses générés par la mise en œuvr
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 167 -->
 
 <!-- tableau id=p167-t140 pages=167 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -5906,7 +5750,6 @@ Ces crédits financent trois postes de dépenses générés par la mise en œuvr
 Pour 2022, le schéma d'emplois de l'ANACT (seul opérateur du programme) est fixé à 3 ETP supplémentaires pour la mise en œuvre des dispositions de la Loi n°2021-1108 du 02 août 2021, pour le renforcement de la prévention en santé au travail. Une mesure de périmètre de 180 ETPT est également allouée pour porter les emplois des personnels des ARACT, au fur et à mesure de l'intégration de ces dernières à l'ANACT, tel que prévu dans la Loi n°2021-1108 du 02 août 2021, pour le renforcement de la prévention en santé au travail. L'effet conjugué de ces 2 mesures porte son plafond d'emplois à 249 ETPT en 2022.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2022 -->
 
 ## OPÉRATEURS
 
@@ -5945,7 +5788,6 @@ Le Conseil d’administration de l’agence est tripartite. Il comprend des repr
 Les priorités de l'Anact et ses objectifs sont définis dans le cadre de contrats pluriannuels d’objectifs et de performance (COP) en fonction de l'évolution des priorités gouvernementales et après négociation avec les partenaires sociaux membres du conseil d’administration.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2022 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 169 -->
 
 ### 1. Perspectives 2022
 
@@ -5992,7 +5834,6 @@ A cet égard, l’axe pilotage du prochain COP devra notamment conduire :
 Par ailleurs, en 2022 l’Anact jouera un rôle essentiel dans la mise en œuvre du Plan santé au travail 4 (2021 – 2025), document programmatique de la politique de santé au travail qui permet de susciter et de faire converger les initiatives en la matière en mobilisant tous les préventeurs institutionnels publics et privés.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2022 -->
 
 Enfin depuis le printemps 2020,  l’ANACT est un acteur majeur dans l’accompagnement des entreprises face à la crise liée à la Covid-19 et à la reprise d’activité (mise en place de solutions temporaires ou durables de travail à distance, réorganisation du travail et des espaces de travail etc.), avec par exemple le dispositif Objectif reprise dédié aux TPE-PME et la conception et diffusion de nombreuses ressources sur le télétravail et les risques psychosociaux liés au travail à distance (fiches, guides, webinaires, etc.). L’agence poursuivra cette mobilisation en 2022 autant que nécessaire.
 
@@ -6045,7 +5886,6 @@ Pour 2022, le schéma d'emplois de l'opérateur est fixé à 3 ETP supplémentai
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -6072,7 +5912,6 @@ Ce rehaussement des emplois pour l'année 2022 est justifié par la suspension d
 Les agents du ministère sont fortement mobilisés depuis le printemps 2020 par les conséquences de la crise sanitaire sur la situation économique et sociale du pays. En particulier, les services déconcentrés connaissent un surcroît d’activité lié au soutien, à l’accompagnement et à la prévention des défaillances des entreprises. Ils sont pleinement impliqués dans la mise en œuvre du plan de relance et le déploiement plus particulièrement des mesures en faveur des jeunes. C’est pourquoi, le PLF 2022 prévoit un rehaussement de 210 ETPT pour poursuivre durant une année le renforcement des moyens des services déconcentrés liés à la crise.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION STRATÉGIQUE Programme n° 155 173 -->
 
 Par ailleurs, le ministère a été fortement impacté en 2021 par la réforme de l’organisation territoriale de l’État (OTE) qui a vu la création des Secrétariats généraux communs (SGC) destinés à mutualiser les fonctions de soutien au niveau départemental et le transfert des moyens des services de la main d’œuvre étrangère au ministère de l’intérieur.
 
@@ -6103,7 +5942,6 @@ Enfin, hors dépenses de personnel, 5,5 M€ de moyens supplémentaires ont ét
 ### INDICATEUR 3.1 Notoriété des travaux d'Études, statistiques, recherche et évaluation
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6134,7 +5972,6 @@ Les ministères sociaux poursuivent leur politique volontariste en matière d’
 Les référents handicap, nommés dans chaque direction d’administration centrale ou de chaque direction régionale sont en charge du suivi personnalisé des personnes en situation de handicap déclarées. Ils ont également la mission de renseigner et guider tout agent identifié par le service de médecine de prévention qui acceptera cet accompagnement. Cette dernière action pourrait générer des déclarations de reconnaissance de la qualité de travailleurs handicapés grâce à une meilleure compréhension de ce dispositif. Il apparait en effet que certains agents ne connaissent pas les pathologies pouvant être considérées comme « invalidantes » ou « handicapantes ». C’est la raison pour laquelle la DRH a programmé des actions de sensibilisation qui auront  vocation de permettre à chaque agent de mesurer l’intérêt collectif de la déclaration de ses besoins de compensation et d’accès aux dispositifs existants afin d’aboutir à une amélioration du taux de bénéficiaires de l’obligation d’emploi au sein des ministères sociaux.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 175 -->
 
 ### INDICATEUR transversal *
 
@@ -6188,7 +6025,6 @@ Mode de calcul :
 Les bénéficiaires de l’obligation d’emploi, définie aux articles L5212-2 et L5212-3 du code du travail, sont listés aux articles L5212-13 et L5212-15 de ce même code. Le taux d’emploi des bénéficiaires de l’obligation d’emploi est calculé en rapportant les effectifs physiques des bénéficiaires de l’obligation d’emploi rémunérés au 1er janvier de l’année écoulée, à l’ensemble des effectifs physiques rémunérés au 1er janvier de l’année écoulée pour le périmètre des ministères sociaux (santé/solidarités et travail/emploi).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Jusqu’en 2020, ce taux pouvait intégrer des dépenses dites « déductibles » : dépenses liées au handicap donnant lieu à des unités déductibles de l’ensemble de l’effectif.
 
@@ -6221,7 +6057,6 @@ Cet effort a nécessité depuis 2014 un renouvellement d’ampleur des ressource
 Par ailleurs, l’accompagnement du déploiement du travail à distance initié en 2017 se poursuit, notamment pour faciliter toute forme de travail à distance et en mobilité. Les grèves de transport de fin 2019 et surtout la crise sanitaire depuis le printemps 2020 ont considérablement renforcé et légitimé cette orientation.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 177 -->
 
 Ainsi, dès 2020, dans le contexte de la crise sanitaire, les ministères sociaux ont accéléré cette mutation avec un déploiement massif d’équipements nomades permettant d’atteindre un taux de couverture de 95% pour l’administration centrale qui a permis le fonctionnement du ministère durant la période de confinement et de travail à distance. Les infrastructures ont également été renforcées pour permettre un nombre de connexions à distance simultanées passant de 3 000 à 30 000 en l’espace de quelques mois.
 
@@ -6273,7 +6108,6 @@ Le numérateur couvre les coûts internes (titre 2) de support et de soutien aux
 Conformément à la méthodologie interministérielle, le dénominateur est établi depuis plusieurs exercices à partir de l’inventaire des comptes nominatifs de messagerie.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6312,7 +6146,6 @@ Cet indicateur est en cours de redéfinition dans le contexte du nouveau Plan de
 La Direction des achats de l’État (DAE) a soumis à la conférence générale des achats du 27 juin 2019 les résultats du plan triennal sur la performance achat et a proposé d’engager un audit des ministères pour fixer les objectifs d’économies achat selon un plan quadriennal.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 179 -->
 
 Ainsi elle a lancé le Plan des achats de l’État (PAE), dont le comité de pilotage est présidé par le Secrétaire général du gouvernement, qui vise à mieux structurer et professionnaliser la fonction achats dans l’ensemble des ministères et à générer des économies budgétaires substantielles. Les conclusions de l’audit devraient, à la suite d’un décalage dans sa mise en œuvre, déboucher fin 2021 sur un plan d’économie quadriennal.
 
@@ -6360,7 +6193,6 @@ L'indicateur 3.1 est piloté par la Direction de l’animation de la recherche, 
 L’objectif de cet indicateur est de mesurer l’amélioration de la qualité du service offert par le ministère et les opérateurs en matière d’Études et statistiques. L’axe privilégié est la satisfaction des usagers et des citoyens.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 Le choix de cet objectif est induit par la nécessité de développer une politique de mise à disposition d’informations statistiques et d’Études afin de répondre à une demande croissante de connaissances et d’évaluations de la part des décideurs publics et acteurs du monde économique et social. Cette demande est portée par les évolutions du cadre législatif et réglementaire, par les mutations du marché du travail et par l’attention permanente portée à l’efficacité de la dépense publique. Plus largement, une telle politique de mise à disposition de données statistiques et d’Études vise à éclairer le débat public sur les questions du travail, de l’emploi et de la formation professionnelle.
 
@@ -6403,7 +6235,6 @@ L’indicateur, ajouté à la maquette de performance à partir de 2021, renseig
 L’indicateur, ajouté à la maquette de performance à partir de 2021, renseigne sur le nombre de contacts potentiels que les personnes peuvent avoir avec un contenu presse qui parle de la DARES. Il est calculé, pour chacune des retombées presse, à partir de l'audience du support qui publie l’article, et est pondéré par l'espace qu’occupe la retombée dans le support (en premières pages ou en secondes). Il est exprimé en nombre de contacts, car un même individu peut accéder à plusieurs supports. Chaque point de contact potentiel est donc comptabilisé. L’indicateur est calculé par un prestataire externe de référence.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 181 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -6412,7 +6243,6 @@ La prévision concernant le nombre de citations dans un panel de publications es
 Le nouveau site internet de la Dares a été mis en ligne au début de l’année 2021. Grâce à cette refonte, l’accès aux productions a été facilité, contribuant à renforcer la politique de diffusion des Études et données. Cependant, après un pic constaté en 2020 du fait des publications liées à la crise sanitaire, la Dares revoit ses prévisions d’audience à la baisse en 2021. En effet, la hausse prévue du trafic a été retardée par l’intégration tardive du plan de marquage sur le site. De plus, la mise en place de nouvelles règles de collecte et la mise en conformité avec les directives de la CNIL ont également engendré une baisse importante du trafic. À noter néanmoins qu’une exemption de consentement a pu être mise en place à l’été 2021, en lien avec la CNIL, et va permettre la récolte complète de données sur le site. En 2022/2023, il est donc prévu une augmentation de l’audience grâce au renforcement de l’animation éditoriale sur le site internet, une présence renforcée sur les réseaux sociaux et au développement de nouveaux outils facilitant la compréhension des différentes productions (infographies, cartes, contenus vidéos…).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6459,7 +6289,6 @@ Le nouveau site internet de la Dares a été mis en ligne au début de l’anné
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 183 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6504,7 +6333,6 @@ Le nouveau site internet de la Dares a été mis en ligne au début de l’anné
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 <!-- tableau id=p184-t226 pages=184 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6524,7 +6352,6 @@ Le nouveau site internet de la Dares a été mis en ligne au début de l’anné
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 185 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6559,7 +6386,6 @@ La mise en œuvre de la réforme de l’organisation territoriale de l’État (
 Un transfert complémentaire à celui des emplois des services de la main d'œuvre étrangère intervenu le 1 er avril 2021 impactera également le programme 155 en 2022.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -6603,7 +6429,6 @@ En 2021, le programme a été fortement modifié par les transferts liés à la 
 Les transferts sortants impactant les crédits de titre 2 du programme 155 s’élèvent au total à -1  791 298€ (dont -1 249 362 € HCAS et -541 936 € au titre du CAS pensions) pour -33 ETPT.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 187 -->
 
 Les transferts relatifs aux suites de l’OTE représentent -32 ETPT pour un montant de -1 707 979€ :
 
@@ -6649,7 +6474,6 @@ Les transferts sortants impactant les crédits HT2 du programme 155 en 2022 sont
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Le plafond d’emplois de la mission « Travail et emploi » pour 2022 est en hausse de 254 ETPT par rapport à 2021 et passe à 8 058 ETPT.
 
@@ -6709,7 +6533,6 @@ Les entrées prévues en 2022 (hors promotions vers la catégorie d'emplois sup�
 - 625 autres entrées (réintégrations, détachement entrants, etc.).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 189 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -6749,7 +6572,6 @@ La catégorie « Autres » correspond aux élèves inspecteurs du travail en for
 Les effectifs prévisionnels de cette catégorie "autres" sont en diminution, car l’année 2021 intégrait initialement une double promotion d’élèves inspecteurs, en raison du report du concours 2020 de l'inspection du travail, rendu nécessaire par une modification de la nature des épreuves ayant entraîné un délai supplémentaire dans leur organisation. Finalement, la prise en charge financière des élèves admis à l’issue des épreuves du concours 2021 n’interviendra qu’en janvier 2022.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p190-t136 pages=190 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -6802,7 +6624,6 @@ Nombre d'apprentis pour l'année scolaire 2021-2022 :  109,00
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 191 -->
 
 Les taux des contributions employeurs au compte d’affectation spéciale « Pensions » pour 2022 demeurent inchangés par rapport à ceux fixés pour 2020 (74,28 % pour les pensions de retraite des personnels civils, 126,07% pour celles des militaires et 0,32% pour le financement des allocations temporaires d’invalidité).
 
@@ -6856,7 +6677,6 @@ La ligne « autre » des débasages correspond notamment au débasage de la ma
 Il est prévu de verser au titre de l’indemnité de garantie individuelle de pouvoir d’achat (décret n°2008-539 du 6 juin 2008) un montant de 0,64 M€.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### GVT solde
 
@@ -6901,7 +6721,6 @@ Les mesures catégorielles prévues en 2022 s’élèvent à s’élèvent à 1,
 - l’augmentation des promotions d'agents de catégorie C en catégorie B pour un coût estimé à 0,10 M€ hors CAS Pensions.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 193 -->
 
 <!-- tableau id=p193-t136 pages=193 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -6930,7 +6749,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes�
 \5. Le poste Autres correspond majoritairement aux prestations d’action sociale destinées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -6957,7 +6775,6 @@ Les crédits d’action sociale -hors titre 2- se répartissent sur cinq postes�
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 195 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6994,7 +6811,6 @@ Le programme 155 accompagne le déploiement du PIC.
 Dans le cadre de la mise en œuvre du PIC, les crédits de modernisation financent le recours à des prestataires extérieurs principalement pour des missions de conseil ou d'Études. Ces ressources sont notamment mobilisées sur des prestations d’AMO, sur le plan de digitalisation et d’hybridation des formats de formation professionnelle. Les crédits de l’UO Modernisation sont également mis à disposition pour des Études d’impact de dispositifs PIC comme c’est le cas pour une évaluation de la Garantie Jeune.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### Systèmes d’information : 3,52 M€ en AE et 3,44 M€ en CP
 
@@ -7030,7 +6846,6 @@ Pour 2022, au titre de l’évaluation du PIC, la Direction de l'Animation de la
 L’action n°07 permet d’assurer la traçabilité des crédits européens reçus au titre de l’assistance technique du Fonds social européen (FSE).
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 197 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7076,7 +6891,6 @@ L’action n°08 porte, d’une part, les crédits de fonctionnement courant du 
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -7114,7 +6928,6 @@ Une contribution d’un montant maximum de 193 306 € en AE et 193 280 € en 
 L’action n°09 permet de financer les dépenses liées aux systèmes d’information du ministère du travail, de l’emploi et de l’insertion sur le champ des projets applicatifs liés aux politiques publiques et à l’informatique statistique.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 199 -->
 
 <!-- tableau id=p199-t150 pages=199 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7161,7 +6974,6 @@ Les crédits dédiés à l'informatique statistique et pilotés par la DARES s'�
 Le projet de suivi de l’insertion des apprentis et lycéens sortant de formation professionnelle, initié en 2019 et réalisé conjointement avec la Direction de l’évaluation, de la prospective et de la performance (DEPP) du ministère de l’Éducation nationale, de la jeunesse et des sports bénéficie de co-financements provenant du Fonds de transformation de l’action publique (FTAP) et a vocation à être déployé jusqu’en 2022.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 Depuis 2016, la DARES poursuit son effort pour le déploiement de la Déclaration sociale nominative (DSN) qui vient se substituer à certaines modalités de collecte de données existantes.
 
@@ -7201,7 +7013,6 @@ Les dépenses de communication peuvent être réparties en trois catégories :
 - les dépenses relatives à l’organisation de manifestations publiques : elles concernent principalement l’organisation de conférences sur des sujets sociétaux ou des colloques techniques à destination de publics internes ou externes selon les cas. Elles recouvrent également la participation à des salons professionnels.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 ### ACTION 1,3 %
 
@@ -7244,7 +7055,6 @@ Les crédits mobilisés en administration centrale permettent de couvrir deux gr
 - les dépenses destinées aux Études et à la recherche sur le champ des politiques publiques du travail, de l’emploi et de la formation professionnelle : afin d’éclairer le débat économique et social et d’apporter un appui à la conception et à la mise en œuvre des politiques publiques relevant des champs de compétence du ministère, la DARES conduit ou diligente des travaux d’évaluation, d’Études et de recherche, dont certains s’appuient sur des enquêtes statistiques reconnues d’intérêt général. Ces crédits correspondent à des opérations dont la réalisation est, pour tout ou partie, confiée à des équipes de chercheurs ou à des prestataires. La DARES portera notamment en 2022 la nouvelle édition de l’enquête sur les relations professionnelles et les négociations d’entreprise (REPONSE 2023), ainsi que la seconde édition de l’enquête TRACOV permettant de mesurer les impacts concrets de la crise sanitaire actuelle liée à la COVID-19.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### La subvention pour charges de service public au CEREQ : 0,91 M€ en AE et CP
 
@@ -7299,7 +7109,6 @@ En  2022,ces crédits connaissent deux évolutions de périmètre :
 - les crédits d’action sociale des agents du secteur travail transférés en 2021, dans le cadre de la réforme OTE, au Ministère de l’Intérieur pour constituer les secrétariats généraux communs (SGC) sont transférés en base vers les programmes 216 « Conduite et pilotage des politiques de l'intérieur » (465 381€) et 176 (11 620€) pilotés par le ministère de l’Intérieur. Ainsi ne demeure sur le P 155 que l’action sociale hors titre 2 des agents toujours rémunérés sur le programme ;
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 - dans le cadre de la mutualisation des dépenses de fonctionnement réalisées au niveau départemental, les crédits de restauration collective des agents du secteur travail affectés dans les directions départementales interministérielles (DDI) ne sont plus portés par le programme 155 et ont été transférés sur le programme 216 « Conduite et pilotage des politiques de l'intérieur » (1 709 640€).
 
@@ -7335,7 +7144,6 @@ Il convient de signaler que les ministères sociaux ont déposé un dossier de c
 Constitués d'une partie des effectifs de la délégation générale à l'emploi et à la formation professionnelles (DGEFP) et d'une partie des effectifs des services déconcentrés, les effectifs de l'action n° 14 contribuent aux politiques de lutte contre le chômage et l'exclusion durable du marché du travail. Leur nombre est estimé de façon indicative à 11,8 % du plafond d'emplois autorisé pour 2021, soit 939 ETPT annuels.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p204-t160 pages=204 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7386,7 +7194,6 @@ Constitués d'une partie des effectifs de la délégation générale à l'emploi
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 Les effectifs de l'action n° 16 sont les plus nombreux. Ils participent à l'action de l'État en matière de santé et de sécurité au travail, d'amélioration de la qualité et de l'effectivité du droit, de développement du dialogue social et de démocratie sociale, ainsi que de lutte contre le travail illégal. Ils regroupent les effectifs de la direction générale du travail (DGT) et des agents des services déconcentrés notamment les effectifs de l'inspection du travail affectés dans les unités de contrôle. Leur nombre est estimé de façon indicative à 57 % du plafond d'emplois autorisé pour 2021, soit 4 549 ETPT annuels.
 
@@ -7428,7 +7235,6 @@ Les effectifs de l'action n°17 participent, en administration centrale (directi
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### ACTION 10,4 %
 
@@ -7456,7 +7262,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 ### RÉCAPITULATION DES CRÉDITS ET EMPLOIS ALLOUÉS AUX OPÉRATEURS DE L'ÉTAT
 
@@ -7492,7 +7297,6 @@ Le programme 155 verse une subvention de 914 141 € en AE et en CP au CEREQ qui
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 <!-- tableau id=p208-t140 pages=208 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -7514,7 +7318,6 @@ Le programme 155 verse une subvention de 914 141 € en AE et en CP au CEREQ qui
 Compte tenu des besoins en effectifs de l'INTEFP (programme 155), un transfert interne de 2 ETPT est réalisé de Centre Info (programme 103) au profit de l'INTEFP.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2022 Conception gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 209 -->
 
 ## OPÉRATEURS
 
@@ -7550,7 +7353,6 @@ Parallèlement à cette mission structurante, l’INTEFP dispense, en applicatio
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLF 2022 -->
 
 En PLF 2022, la subvention pour charges de service public prévue pour l'INTEFP est de 13,91 M€, identique à celle fixée en LFI 2021.
 

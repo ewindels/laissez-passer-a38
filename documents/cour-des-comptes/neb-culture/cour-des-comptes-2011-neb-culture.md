@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION CULTURE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CULTURE 3 -->
 
 # Mission
 
@@ -48,7 +46,6 @@ errata: []
 ## Programme 224 – Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CULTURE 5 -->
 
 # Sommaire
 
@@ -75,7 +72,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION CULTURE 7 -->
 
 # Synthèse
 
@@ -98,7 +94,6 @@ En 2011 comme en 2010, la mesure consistant à accorder la gratuité d’accès 
 1 Estimation pour 2011 donnée dans le PLF 2012.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### culturel ne fait l’objet d’aucune évaluation et est mentionné de manière très incomplète dans les documents budgétaires.
 
@@ -117,7 +112,6 @@ La fiabilité de l’évaluation des charges à payer, qui reposait jusqu’alor
 Si la programmation des engagements et des paiements à venir selon leur degré d’exigibilité a progressé, les services du ministère ont encore tendance à n’engager des dépenses qu’à hauteur des crédits de paiement dont ils disposent dans l’année, ce qui ne permet pas d’appréhender une convention pluriannuelle ou un projet
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CULTURE 9 -->
 
 ##### d’investissement dans sa globalité ni de s’assurer de sa soutenabilité budgétaire.
 
@@ -138,7 +132,6 @@ Les mesures de maîtrise des effectifs et des dépenses de fonctionnement des op
 En 2011, comme les années précédentes, la mission Culture n’a pas respecté le plafond de crédits fixé dans le cadre des programmations budgétaires triennales, en AE et à un degré moindre en CP, en raison de financements complémentaires en lois de finances rectificatives. De surcroît, les objectifs de maîtrise des dépenses publiques, assignés aux 2 Crédits de paiement nécessaires au cours des exercices suivants pour couvrir les engagements.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ministères et aux opérateurs de l’État, n’ont été que partiellement appliqués à la mission Culture en 2011. Des progrès notables ont, en revanche, été réalisés dans la gestion des emplois et des crédits de masse salariale. D’une manière générale, la gestion des crédits de la mission Culture n’a pas encore été affectée de manière très significative par les contraintes fortes pesant sur le budget de l’Etat.
 
@@ -163,7 +156,6 @@ Les objectifs de performance retenus pour les quatre indicateurs représentatifs
 -Se doter des moyens de quantifier et d’évaluer le mécénat culturel afin de donner une image des dépenses fiscales rattachées à la mission Culture plus exhaustive.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CULTURE 11 -->
 
 # Introduction
 
@@ -192,7 +184,6 @@ Le ministère de la culture et de la communication est chargé de deux missions 
 de la culture », 1 076,5 M€, soit 40,1 % des crédits de la mission ; ce programme regroupe, depuis 2011, l’ensemble des crédits du titre 2 « dépenses de personnel » du ministère qui représentent 634,2 M€ en LFI 2011. La mission Culture se caractérise par l’importance du nombre d’opérateurs qui lui sont rattachées : 76 en 2011.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -215,7 +206,6 @@ A périmètre constant (sur la base de la maquette budgétaire de 2011), la dota
 ##### Les crédits ouverts en autorisations d’engagement (AE) au titre de la mission Culture (3 161,89 M€) ont été supérieurs de 444,51 M€
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CULTURE 13 -->
 
 ##### (+16,3 %) aux dotations accordées en loi de finances initiale (2 717,38 M€), principalement en raison du report de crédits de 2010.
 
@@ -256,7 +246,6 @@ A périmètre constant (sur la base de la maquette budgétaire de 2011), la dota
 ###### Source : Cour des comptes à partir des données du ministère de la culture et de la communication
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 2 - L’exécution des dépenses
 
@@ -277,7 +266,6 @@ La gestion 2011 marque, en revanche, une stabilisation des dépenses en CP, à p
 ##### Alors que la structuration budgétaire des programmes de la mission Culture n’avait pas connu de changements en 2010, la loi de finances initiale pour 2011 a apporté des modifications importantes à la maquette budgétaire3.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CULTURE 15 -->
 
 ##### 1- Le champ de la mission Culture a été restreint par deux transferts de crédits vers d’autres missions.
 
@@ -290,7 +278,6 @@ Par ailleurs, les crédits destinés à financer les loyers privés ou budgétai
 2 - Dans des proportions moindres, le champ de la mission Culture a été élargi en 2011 à la suite du transfert des crédits déconcentrés et des crédits de masse salariale du programme 186-Recherche culturelle et culture scientifique de la mission 3 Elle est en revanche inchangée en 2012.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 interministérielle Recherche et enseignement supérieur (MIRES). Les crédits déconcentrés, d’un montant de 2 M€, ont été inscrits sur une nouvelle action 9 du programme 175-Patrimoines, consacrée à l’archéologie. Les crédits de masse salariale, dont le montant demandé en PLF 2010 atteignait 35,5 M€, sont quant à eux transférés sur l’action n° 7 du programme 224-Transmission des savoirs et démocratisation de la culture.  Les effectifs concourant à ce programme sont également inclus sous le plafond d’emplois de la mission Culture.
 
@@ -299,7 +286,6 @@ Ces transferts renforcent les doutes déjà exprimés par la Cour dans ses préc
 Le ministère de la culture et de la communication réaffirme, dans le cadre de la contradiction avec la Cour, la légitimité et l'utilité du programme 186, dont les actions s'inscrivent, selon lui, pleinement dans son périmètre puisqu’il est chargé d’assurer, en coordination avec le ministère en charge de la recherche, la diffusion au plus large public des connaissances scientifiques et techniques, et des enjeux de société liés au développement des sciences et techniques. Il considère que le transfert vers le programme 186 des crédits et des actions relatifs aux Centres de culture scientifique technique et industrielle (CCSTI), à hauteur de 3,6 M€, a permis d’élargir le périmètre budgétaire du programme et a renforcé sa cohérence et sa légitimité. Il indique que l’architecture budgétaire ne devrait pas être modifiée à l’occasion de la prochaine programmation budgétaire pluriannuelle.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CULTURE 17 -->
 
 Ces observations ne modifient toutefois pas l’appréciation de la Cour, précédemment exposée, sur le manque de cohérence et de pertinence de ce programme qui devrait conduire à réexaminer la question de son maintien lors de la préparation de la prochaine programmation budgétaire pluriannuelle.
 
@@ -312,7 +298,6 @@ Il n’en demeure pas moins que ce regroupement est contraire à l’esprit de l
 Dans sa note d’exécution budgétaire 2010, la Cour avait relevé que le projet annuel de performances pour 2011 se traduisait, du fait de ce regroupement des crédits du titre 2, par une perte d’information financière. Il présente en effet une ventilation des effectifs du ministère par programme très incomplète puisque seuls les effectifs des opérateurs rémunérés sous plafond d’emploi ministériel figurent dans la justification au premier euro des programmes Patrimoines et Création. Les effectifs de l’administration centrale et des services déconcentrés ne font l’objet d’aucune ventilation en fonction des programmes budgétaires auxquelles ils contribuent. En outre, la Cour avait constaté que la méthodologie d’analyse des coûts développée par le ministère reposait sur une base purement déclarative et des clés de répartition non actualisées.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La Cour avait donc recommandé au ministère de faire figurer, dans les documents budgétaires de 2011, tant en prévision qu’en exécution, la répartition des effectifs et de la masse salariale correspondante entre les différents programmes et les différentes actions de la mission Culture et de la mission Médias, livre et industries culturelles en distinguant clairement les emplois en administration centrale, en services à compétence nationale, en services déconcentrés et chez les opérateurs.
 
@@ -323,7 +308,6 @@ Le projet annuel de performances pour 2012 ne comporte pas d’amélioration not
 Interrogé dans le cadre de l’instruction, le ministère indique qu’il privilégie une prévision par grand type de structures (administration centrale, services à compétence nationale, DRAC et établissements publics) et par filière d'emplois plutôt que par programme budgétaire, tant pour sa gestion prévisionnelle des effectifs, des emplois et des compétences que pour répondre aux objectifs fixés dans le cadre de la révision générale des politiques publiques (RGPP). Ces répartitions (structures et filières) qui figurent dans les PAP 2012 et les RAP 2011, sont jugées plus pertinentes pour le pilotage des effectifs et du titre 2 du ministère.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CULTURE 19 -->
 
 S’il peut être pris acte des difficultés du ministère à prévoir précisément la répartition en année N+1 de ses effectifs et de sa masse salariale entre programmes, il importe néanmoins de fournir une information minimale, le cas échéant sur la base des données disponibles lors de l’élaboration du PAP, et, plus généralement, d’améliorer la présentation du coût complet de chaque programme.
 
@@ -338,7 +322,6 @@ Le ministère de la culture et de la communication a poursuivi en 2011 une prati
 En 2011, elles ont concerné l’aide au financement de la cinémathèque française. Un premier transfert de charges a été opéré en LFI pour 2011 pour un montant de 9,8 M€ qui a été abondé en gestion par un deuxième transfert d’un montant identique. Il convient toutefois de relever que ces opérations n’ont pas eu d’impact sur la mission Culture, mais sur la mission Médias, livre et industries culturelles. En effet, compte tenu de l’évolution de la maquette budgétaire intervenue dans le cadre de la loi de finances initiale pour 2011, la subvention pour charges de service public attribuée jusqu’alors sur les crédits de l’action n° 6 « patrimoine cinématographique » du programme 175-Patrimoine (mission Culture) relève depuis 2011 de l’action n° 4 « Industries culturelles » du programme 180-Presse, livre et industries culturelles (mission Médias, livre et industries culturelles).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 En revanche, la Cour relève que de nouveaux transferts de charges concernant la mission Culture ont été opérés dans le cadre de la loi de finances initiale pour 2012 vers le CNC. Ils portent sur le financement de l’Ecole nationale supérieure des métiers de l’image et du son (ENSMIS/FEMIS) jusqu’alors assuré par l’action n° 1 « Soutien aux établissements d’enseignement supérieur et insertion professionnelle » du programme 224-Transmission des savoirs et démocratisation de la culture. Cette débudgétisation représente pour le ministère une moindre dépense estimée à 7,45 M€4.
 
@@ -357,7 +340,6 @@ Le ministère de la culture et de la communication expérimente depuis le 1er ja
 4 Il est à noter qu’un autre transfert de charges, qui concerne la mission Médias, livre et industries culturelles, a été décidé en LFI 2012. Il porte sur les crédits déconcentrés du ministère en faveur du cinéma et son montant estimé s’élève à 3,53 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CULTURE 21 -->
 
 Le document de programmation budgétaire initiale des emplois et des crédits des programmes du ministère (PBI) pour 2011 et les documents prévisionnels de gestion (DPG) établis en 2011 n’ont pas suscité de la part du CBCM d’observations majeures quant à la soutenabilité budgétaire.
 
@@ -374,7 +356,6 @@ Ce constat semble admis par le ministère. Le bilan 2009-2011 de la réforme du 
 Concernant les charges à payer fin 2011, la fiabilité des informations s’est améliorée selon les analyses faites par le CBCM. Cela tient essentiellement au changement de méthode de calcul avec le passage d’une évaluation manuelle sous forme de recensement dans l’outil Orchidée à une détermination automatique dans le progiciel Chorus, pour
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### autant que sont saisies de manière régulière et exhaustive les certifications du service fait.
 
@@ -404,7 +385,6 @@ Si la fiabilité des données relatives aux charges à payer s’est améliorée
 Concernant les restes à payer (montants des autorisations d’engagement qui ont été consommées sans que le service fait soit encore intervenu), le constat dressé par le ministère et le CBCM dans leur bilan 2009-2011 de la réforme du contrôle financier (cf. supra) fait état de faiblesses persistantes qui avaient déjà été relevées par la Cour dans ses précédentes notes d’exécution budgétaire. Le ministère reconnaît :
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CULTURE 23 -->
 
 − avoir « une visibilité insuffisante des besoins de couverture en AE et en CP ainsi que de l’incidence de ces engagements à l’échéance de N+1 ou de N+2, malgré une amélioration réelle dans le domaine des monuments historiques » ;
 
@@ -415,7 +395,6 @@ Concernant la budgétisation en AE ≠ CP, le CBCM a recommandé en 2011 la budg
 S’agissant des projets d’investissement, des divergences d’interprétation sont encore constatées entre le CBCM et les services du ministère sur la notion de « tranche fonctionnelle » définie à l’article 8 de la LOLF, dans le cadre d’une opération d’investissement, comme «  un ensemble cohérent et de nature à être mis en service ou exécuté sans adjonction ». Par habitude, les services du ministère tendent à adapter l’étendue de la tranche fonctionnelle aux moyens en AE dont ils disposent et aux crédits de paiement sur lesquelles ils disposent d’une visibilité suffisante. Cela conduit parfois à découper une opération d’investissement en plusieurs tranches fonctionnelles, seule la première étant mise en œuvre dans l’immédiat. Cette situation concerne notamment les monuments historiques, mais aussi les grands travaux d’investissement au premier rang desquels figurent les grands chantiers culturels. Le CBCM avait ainsi émis en 2011 un avis favorable sur un projet de marché visant à remplacer 13 centrales de traitement d’air du
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Centre Pompidou d’un montant global de près de 30 M€, alors que le ministère ne disposait que de 16,35 M€ d’AE. Une divergence était également apparue sur l’interprétation des tranches conditionnelles du marché public relatif à cette opération. Dans le cadre du comité financier ministériel, un accord est finalement intervenu en février 2012 sur un niveau d’AE de 19,31 M€ correspondant à un ensemble cohérent de travaux.
 
@@ -437,7 +416,6 @@ A la fin de 2011, l’état des restes à payer s’élève pour la mission Cult
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CULTURE 25 -->
 
 Source : Cour des comptes (données du ministère de la culture et de la
 
@@ -456,7 +434,6 @@ Elle devrait être complétée par une évaluation du coût de fonctionnement in
 5 Cf. Rapport public annuel 2012 – Les grands chantiers publics culturels : l’hypothèque budgétaire (p. 231 et suivantes)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### pourront utilement figurer dans les documents relatifs à la prochaine loi de finances initiale.
 
@@ -477,7 +454,6 @@ Les lois de finances rectificatives du 29 juillet et du 29 décembre 2011 ont ma
 Le premier abondement, opéré par la loi de finances rectificative du 29 juillet 2011, a concerné le financement sur le programme 131-Création du projet « Philharmonie de Paris », grand auditorium situé à Paris sur le site de la Villette. Initialement estimé à 203 M€, le coût global du projet a, par la suite, été réévalué à 336,5 M€, soit un dépassement de près de 66 %. Compte tenu de l’accord financier entre les trois financeurs du projet - l’État, la Ville de Paris et la Région Ile-de-
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CULTURE 27 -->
 
 ##### France -, la part incombant à l’Etat est, de ce fait, passée de 92 M€ à 158,3 M€.
 
@@ -494,7 +470,6 @@ La mise en place en gestion, au cours de l’exercice 2011, des AE nécessaires 
 ##### Toutes les AE restant disponibles (145,2 M€) ont été engagée en 2011 et ont été couvertes à hauteur de 39,4 M€ par des CP. Le reste à payer sur le projet « Philharmonie de Paris » à la fin de 2011 est donc de
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### 105,9 M€. Le PLF 2012 prévoit d’allouer 45 M€ de CP au projet de sorte que le reste à payer sur les exercices 2013 et 2014 s’élèverait à 60,9 M€.
 
@@ -511,7 +486,6 @@ L’insuffisance des dotations dans les lois de finances initiales pour 2010 et 
 ##### Ce soutien exceptionnel à l’INRAP en loi de finances rectificative, comme le financement de la Philharmonie de Paris, explique, en raison de son ampleur, le dépassement des objectifs pour 2011 des programmations triennales 2009-2011 et 2011-2013.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CULTURE 29 -->
 
 ##### 2) Les autres modifications de la LFI intervenues en gestion
 
@@ -534,7 +508,6 @@ Selon les données fournies par le ministère6, environ 60 % des reliquats (127,
 6 Issues principalement du document transmis par le ministère au CBCM en vue du report des AE.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 correspondent à des crédits non engagés et non reportables7. Au total, les AE reportables de droit ou faisant l’objet d’une demande de report sur 2012 représentent 148,33 M€, soit 69,3 % des AE non employées en 2011.
 
@@ -562,7 +535,6 @@ Il est relevé une différence de 0,55 M€ entre le montant total du reliquat (
 7 Clôture de tranches fonctionnelles sur exercices antérieurs, annulation d’AE suite à des retraits de réservation de crédits (sur et hors tranches fonctionnelles) et retraits d’AE d’années antérieures sur tranches fonctionnelles.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CULTURE 31 -->
 
 diminuer le montant élevé des restes à payer relatifs aux monuments historiques de 2006-2007, il a fortement réduit ses engagements, donnant la priorité à l’utilisation des crédits de paiement. Cependant alors que les crédits consacrés aux monuments historiques ont été augmentés de 100 M€ en crédits de paiement dans le projet de loi de finances pour 2010 (hors plan de relance), ce qui a permis de se rapprocher du niveau cible de 400 M€ annuels, le ministère n’a pas obtenu une augmentation équivalente des autorisations d'engagement. S’il dispose désormais du bon niveau de crédits de paiement, il déplore une insuffisance d'autorisations d'engagement pour les justifier et pouvoir réellement utiliser lesdits crédits.
 
@@ -575,7 +547,6 @@ Dans le cadre de la NEB 2010, la Cour avait contesté les conditions de mise en 
 La direction générale de la création artistique a rencontré en 2011, en particulier dans les services déconcentrés, des difficultés plus importantes que les années précédentes à faire coïncider les dépenses avec les enveloppes initialement prévues sur le titre 6. Elle a observé notamment un certain allongement des délais de montage d’opérations réalisées en partenariat avec les collectivités territoriales qui a conduit à des glissements, parfois des reports d’une année sur l’autre. Au total, les moindres consommations sur les titres 5 et 6 ont été réutilisées par le responsable de programme pour accorder des compléments de subventions pour charges de service public à des opérateurs pour un
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### montant de 6,4 M€ (AE = CP), soit environ 2 % des subventions annuelles accordées.
 
@@ -614,7 +585,6 @@ La direction générale de la création artistique a rencontré en 2011, en part
 Nota : Un écart entre les données transmises par le ministère et celles provenant d’INDIA LOLF concerne deux annulations de crédits de 996 946 € et de 800 281 € respectivement, liées à des trop-perçus sur fonds de concours. Dans les tableaux ci-dessus, elles ont été prises en compte dans la colonne « mouvements administratifs en gestion » plutôt qu’en déduction des fonds de concours reçus.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CULTURE 35 -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -637,7 +607,6 @@ La levée quasi-intégrale de la réserve de précaution a permis, comme en 2009
 Cette mesure annoncée en 2009 par le Président de la République a pris effet le 4 avril de cette même année. Elle a offert l'accès gratuit aux musées et monuments nationaux aux jeunes de la Communauté européenne âgés de moins de 26 ans, ainsi qu’aux enseignants du premier et de second degré de l'Education nationale. Les modalités de financement varient selon les catégories de bénéficiaires, mais le principe énoncé par le ministère au lancement de la mesure était qu’elle devait être intégralement compensée aux musées et aux monuments concernés, selon un principe de stricte neutralité budgétaire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### La gratuité accordée aux enseignants est prise en charge, également en gestion, par le budget de l’Education nationale et fait l’objet d’un transfert de crédits annuel vers le programme 175-Patrimoines.
 
@@ -664,7 +633,6 @@ Ce mode de financement d’une mesure désormais permanente est contestable. Que
 ##### La Cour relève que cette anomalie dans la construction budgétaire, soulignée dans sa précédente note d’exécution budgétaire, n’a pas été corrigée dans le budget pour 2012, la justification au premier euro ne comportant aucune enveloppe financière relative à cette mesure.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION CULTURE 37 -->
 
 Or si les difficultés à évaluer en LFI le coût de la mesure pouvaient constituer une difficulté au démarrage du dispositif, la direction générale du patrimoine, en concertation avec les opérateurs concernés, est parvenue en 2011 à définir une méthode d’évaluation qui semble donner satisfaction aux parties prenantes. De surcroît, le coût constaté en 2011 est très proche de celui de 2010, ce qui tend à démontrer qu’une enveloppe globale pourrait être demandée en LFI, sans risque d’erreur majeure et conformément à l’article 32 de la LOLF qui dispose : « Les lois de finances présentent de façon sincère l’ensemble des ressources et des charges de l’Etat. Leur sincérité s’apprécie compte tenu des informations disponibles et des prévisions qui peuvent raisonnablement en découler ».
 
@@ -677,7 +645,6 @@ La Cour considère d’une part, que la non-inscription en LFI de la mesure de g
 ##### Recommandation n° 3 : Inscrire en base dans les documents relatifs au budget 2013 les crédits afférents à la prise en charge de la mesure de gratuité des musées et monuments pour les 18-25 ans et les enseignants mise en œuvre depuis avril 2009 dont le coût global peut désormais être déterminé avec une certaine précision et dont rien ne justifie plus son financement en gestion.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 3 - Des mouvements de fongibilité du titre 2 limités
 
@@ -696,7 +663,6 @@ Le plafond d’emplois de la mission Culture a connu en 2011 un changement de p�
 9 Les changements de périmètre qui ont affecté la mission Culture en 2011 (cf. supra) n’ont pas eu d’incidence sur le plafond d’emplois de cette mission, qui est en réalité celui du ministre de la culture et de la communication, puisque la mission Médias, livre et industries culturelles ne se voit pas rattacher d’effectifs et ne comprend pas de crédits du titre 2.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION CULTURE 39 -->
 
 ##### la communication souffrent, de manière récurrente depuis 2007, de deux limites substantielles :
 
@@ -721,7 +687,6 @@ Le plafond d’emplois de la mission Culture a été fixé pour 2011 à 11 124 E
 ##### -63 ETPT transférés à d’autres services de l’État au titre des centres de services partagés (CSP) et services facturiers interministériels en région, dans le cadre de la mise en place de Chorus dans les régions ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 -30 ETPT transférés à l’OPPIC, nouvel opérateur du ministère pour le patrimoine et les projets d’investissement, 32 ETPT au centre des monuments nationaux au titre du transfert de la maîtrise d’ouvrage des monuments historiques appartenant à l’Etat et 16 ETPT à l’établissement public Sèvres – Cité de la céramique qui succède à un service à compétence nationale ;
 
@@ -736,7 +701,6 @@ Le schéma d’emplois prévu au PLF 2012 comporte un objectif (-93 ETP) identiq
 D’une manière générale, tant la détermination du plafond d’emplois en LFI 2011 que la mise en œuvre du schéma d’emplois ministériel au cours de l’année 2011 semblent témoigner d’une plus grande sincérité et d’une meilleure maîtrise. Ce constat corrobore les observations du CBCM sur l’amélioration des instruments et procédures de suivi des effectifs et du titre 2 du ministère en 2011.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION CULTURE 41 -->
 
 #### 2 - Emplois et masse salariale : l’impact budgétaire de la règle du « un sur deux »
 
@@ -766,7 +730,6 @@ L’impact de la règle de non-renouvellement d’un départ à la retraite sur 
 10 La prévision de départs à la retraite est établie par le ministère à partir des départs constatés au cours des trois dernières années appliqués à la population de l’année en cours.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t173 pages=42 -->
 | Exécution du schéma d'emplois en ETP | 2009 | 2010 | 2011 | Triennal 2009-2011 |
@@ -799,7 +762,6 @@ Le ministère indique, même si cette précision n’explique pas la totalité d
 Il convient par ailleurs de mentionner que le ministère a bénéficié au titre de ses schémas d’emplois 2011 et 2012 d’une mesure d’assouplissement de la règle du « 1 sur 2 », aucune suppression d’emploi ne s’appliquant au personnel enseignant dans les écoles d’enseignement supérieur du ministère. Elle a concerné respectivement 22 et 31 emplois.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION CULTURE 43 -->
 
 D’un point de vue financier, la règle du « 1 sur 2 » a permis sur le triennat 2009-2011 une économie sur les crédits du titre 2 de 13,9 M€, dont une partie (46 %) a été redistribuée sous forme de mesures de « retour catégoriel. Le gain net est donc de 6,4 M€ sur la période et représente environ 1 % des dépenses annuelles sur le titre 2.
 
@@ -829,7 +791,6 @@ Afin de caractériser la mission Culture, le ministère a mis en relief plus par
 11 Concernant le retour catégoriel de 2011, la prime « ministre » de 100 €, versée en février 2011 à tous les agents de catégorie B et C, a été retirée de cette enveloppe, ce qui a pour effet de majorer la contribution du ministère à l'économie générée par le "1 sur 2" en 2011 (72 % au lieu de 53 %).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### -pour le programme 175-Patrimoines, de la fréquentation des institutions patrimoniales et architecturales ;
 
@@ -848,7 +809,6 @@ Comme la Cour l’avait précédemment relevé, si les résultats de l’exécut
 ##### L’analyse des résultats de la performance n’est actuellement pas prise en compte au moment des négociations budgétaires.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION CULTURE 45 -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -877,7 +837,6 @@ Le ministère reconnait dans ces conditions que l'annuité 2011 du budget trienn
 Sur la période 2009-2011, l’écart entre les dépenses de la mission et le plafond initial des crédits de la mission est important (cf. tableaux suivants). Le dépassement pour les trois années représente 699,20 M€ en AE (+7,8 %) et 478,59 M€ en CP (+5,9 %).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Le tableau suivant tout d’abord montre qu’en AE la forte baisse des crédits prévue dans la programmation triennale, plus particulièrement en 2011, n’a pas eu lieu puisque les dépenses en 2011 sont supérieures à celles des deux années précédentes.
 
@@ -913,7 +872,6 @@ En CP, les dépenses suivent une évolution comparable à celle prévue dans la 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION CULTURE 47 -->
 
 ###### Source : Cour des comptes à partir des données du ministère de la culture et de la communication
 
@@ -937,7 +895,6 @@ En dépit d’une programmation triennale plutôt favorable, les tableaux suivan
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t173 pages=48 -->
 | En M€ concours) | 2011 | 2012 | 2013 |
@@ -972,7 +929,6 @@ Le budget 2012 se caractérise lui aussi, d’ores et déjà, par une majoration
 La crédibilité de la programmation triennale 2011-2013 des crédits de la mission est donc d’ores et déjà atteinte, comme cela avait été le cas en 2010 s’agissant de la programmation triennale 2009-2011. Le financement de nouveaux grands projets, hors enveloppe programmée, apparaît comme une constante de la mission Culture et explique en partie le dépassement régulier des objectifs de la programmation budgétaire et l’adaptation par voie de conséquence des plafonds annuels de crédits.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION CULTURE 49 -->
 
 ### B - LES DEPENSES FISCALES ET LEUR
 
@@ -993,7 +949,6 @@ En 2011, 28 dispositifs fiscaux, évalués à un coût de 339 M€ dans le PAP 2
 ##### Le nombre de dispositifs a progressé en 2008 avec le rattachement des dépenses fiscales liées à l’audiovisuel et au cinéma en faveur du
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Centre national du cinéma et de l’image animée (CNC) qui étaient jusqu’alors inscrites sur le compte d’affectation spéciale « cinéma, audiovisuel et expression radiophonique locale ». Il s’est stabilisé depuis lors et se situe, selon les années, entre 26 et 28 dispositifs. Certains de ces dispositifs sont récents : 10 dispositifs sur les 28 rattachés en 2011 à la mission Culture ont été instaurés depuis 2005.
 
@@ -1019,7 +974,6 @@ Le coût du dispositif de réduction d’impôt sur les sociétés pour les entr
 (1) Les documents budgétaires pour 2007 ne font pas apparaître de dépenses fiscales au titre du programme qui étaient rattachées au compte d’affectation spéciale « cinéma, audiovisuel et expression radiophonique locale » en faveur du Centre national du cinéma et de l’image animée (CNC). (2)  LFI si les chiffres de l'exécution ne sont pas disponibles (3) Il s’agit du coût global du dispositif et non de la part susceptible d’être rattachée à la mission Source : Cour des comptes à partir des données du ministère de la culture et de la communication
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION CULTURE 51 -->
 
 Pour l’ensemble des dépenses fiscales rattachées à titre principal à la mission et sous réserve des chiffres définitifs qui n’ont pas été communiqués à la Cour, le coût en 2011 (349 M€) devrait être proche de celui observé en 2010 (344 M€).
 
@@ -1052,7 +1006,6 @@ Pour l’ensemble des dépenses fiscales rattachées à titre principal à la mi
 12 Sociétés pour le financement du cinéma et de l'audiovisuel.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 représentent un peu moins de la moitié de la dépense fiscale rattachée à la mission, le PAP ne fournit que des ordres de grandeur et 3 ne font l’objet d’aucune appréciation, parmi lesquels l’exonération des objets d’antiquité, d’art ou de collection, des droits de propriété littéraire et artistiques et des droits de propriété industrielle, au titre de l’impôt de solidarité sur la fortune13.
 
@@ -1071,7 +1024,6 @@ Malgré le nombre élevé de dispositifs mentionnés dans le PAP 2011 de la miss
 13 L’exonération des sommes perçues dans le cadre de l’attribution du prix Nobel ou de récompenses internationales de haut niveau ne paraît pas, pour sa part, justifier d’évaluation. 14 Réduction de l’impôt au titre des sommes consacrées par les entreprises à l’achat d’un trésor national et réduction d’impôt sur les sociétés pour les entreprises ayant effectué des versements en faveur de l’achat de trésors nationaux et autres biens dans le PAP 2011 de la mission Culture, pour un montant de 13 M€, alors que l’ensemble des dépenses fiscales au titre du mécénat est évalué dans les documents budgétaires de 2011 à 1 583 M€. Il apparaît notamment que les réductions d’impôt dont bénéficient les particuliers et les entreprises au titre des dons sont rattachées intégralement à la mission Sport, jeunesse et vie associative, alors qu’une partie des dons, non susceptible d’être évaluée dans l’état actuel de la documentation fiscale, concerne des actions culturelles.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION CULTURE 53 -->
 
 En réponse aux notes d’exécution budgétaire précédentes, le ministère avait indiqué que le département des études, de la prospective et des statistiques avait diligenté, en 2009, une étude visant à évaluer le dispositif du mécénat issu de la loi du 1er août 2003. Les premiers résultats de l’étude devaient être connus courant 2011. Une telle étude, si elle a été menée à terme, devrait fournir au ministère un premier bilan de l’impact du dispositif et une méthode d’évaluation économique des différents volets de la loi.
 
@@ -1084,7 +1036,6 @@ Malgré les observations formulées dans le cadre des précédentes notes d’ex
 culturels spécifiques (programme 175), et déduction sur cinq ans du prix d’acquisition des œuvres originales d’artistes vivants (programme 131).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### C - LA GESTION DES CREDITS DU TITRE 6 : LES
 
@@ -1101,7 +1052,6 @@ L’examen des principaux dispositifs financés par le ministère sur le titre 6
 Il peut donc être observé que les dépenses d’intervention de la mission Culture présentent une faible rigidité, même si le ministère considère que ses dépenses d’intervention, pour l’essentiel consacrées aux structures du spectacle vivant ou des arts plastiques, sont capitales et que des redéploiements et mutualisations les concernant nécessiteraient un temps de négociation et de mise en œuvre particulièrement long. Cette caractéristique devrait, selon la Cour, permettre au ministère de se rapprocher de l’objectif de diminution de 10 % des dépenses.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION CULTURE 55 -->
 
 #### 2 - Le dynamisme des dépenses d’intervention depuis trois ans (2009-2011)
 
@@ -1131,7 +1081,6 @@ Depuis 2009, les crédits du titre 6 de la mission Culture ont progressé de 2 %
 Les dépenses d’intervention du programme 175 -Patrimoines réalisées en 2011 marquent un recul de 4,2 % par rapport à 2010. L’effort a porté sur les opérations de restauration de monuments classés sous maîtrise d’ouvrage des propriétaires (-3,8 %) et sur les subventions en faveur du patrimoine archivistique (- 56 %). D’autres actions ont, en revanche, été préservées : le financement des opérations d’entretien des monuments classés sous maîtrise d’ouvrage des propriétaires, et les subventions en faveur du patrimoine des musées de France.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Concernant le programme 131-Création, les principaux dispositifs ont vu leurs dépenses maintenues à un niveau comparable à celui de 2010. Les dépenses de soutien aux institutions et lieux de création et de diffusion en matière de spectacle vivant, qui constituent les deux tiers de ces dépenses, ont été stabilisées en 2011 à 284,71 M€. Les deux autres types de dépenses d’intervention - soutien aux artistes et équipes artistiques dans le domaine du spectacle vivant et soutien aux institutions et de création et de diffusion en matière d’arts plastiques – ont vu également leurs dépenses stabilisées en 2011, respectivement à 55,18 M€ et 24,62 M€.
 
@@ -1144,7 +1093,6 @@ D’une manière générale, le ministère de la culture et de la communication 
 En conclusion, hors dépenses liées à la Philharmonie de Paris et à périmètre constant, les dépenses du titre 6 de la mission Culture n’ont diminué en 2011 que de 23,4 M€, soit – 2,9 %. Il apparaît donc que le niveau des dépenses d’intervention de la mission Culture au cours de la première annuité d’exécution de la programmation 2011-2013 n’est pas en phase avec l’objectif général de réduction des dépenses d’intervention de l’Etat, hors dépenses de « guichet », de 5 % en 2011.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION CULTURE 57 -->
 
 ### D - LES OPERATEURS RATTACHES A LA
 
@@ -1177,7 +1125,6 @@ Nota : Les données sont présentées hors BNF, Cinémathèque, BPI et CNL trans
 15 Sont pris en compte les seuls emplois sous plafond rémunérés par les opérateurs et concernant les crédits, les subventions pour charges de service public.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Sur la base de la maquette de la mission en 201116, le total des subventions attribuées aux opérateurs a progressé de 10 %, passant de 842,09 M€ à 930,36 M€. Cette progression est moindre sur la période d’exécution de la programmation 2009-2011 puisqu’elle est limitée à 2,2 %.
 
@@ -1192,7 +1139,6 @@ En 2011, les subventions avaient été prévues en LFI pour 2011 à hauteur de 8
 16 Les opérateurs transférés en 2011 vers la mission Médias, livre et industries culturelles – Bibliothèque nationale de France (BNF), Cinémathèque française, Bibliothèque publique d’information (BPI) et centre national du livre (CNL) – ne sont pas pris en compte.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION CULTURE 59 -->
 
 <!-- tableau id=p059-t203 pages=59 -->
 - **Titre** : Evolution des subventions allouées à un échantillon d'opérateurs (CP) - Périmètre constant (en M€)
@@ -1228,7 +1174,6 @@ Les emplois sous plafond des opérateurs sont constitués, d’une part, des emp
 ###### Source : Cour des comptes à partir des données du ministère de la culture et de la communication
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Les évolutions observées depuis 2007 montrent une progression de 351 emplois « État » affectés aux opérateurs (+9 %) et une progression de 616 emplois plafonnés rémunérés par les opérateurs (+4,3 %).
 
@@ -1243,7 +1188,6 @@ Si les rapports annuels de performances (RAP) de la mission Culture présentent 
 17 Opérateur du patrimoine et des projets immobiliers de la culture.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION CULTURE 61 -->
 
 ##### Plus généralement, une analyse globale de l'évolution des emplois des opérateurs pour chaque programme serait utile. Ces améliorations devraient pouvoir être apportées lors de l'élaboration du RAP 2011.
 
@@ -1273,7 +1217,6 @@ Plus globalement, le PAP 2012 établit le plafond d’emplois à 4 194 ETPT, en 
 ##### Le CBCM regrettait dans son visa sur la programmation budgétaire initiale (PBI) pour 2011, d’une part, que les subventions pour charges de
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 service public notifiées aux opérateurs du ministère n’aient pas été diminuées, dans un souci de prudence, du montant de la réserve de précaution pesant sur l’ensemble des crédits du ministère, d’autre part, que ces notifications n’aient pas été transmises au CBCM alors même que leur contenu était susceptible d’influer fortement sur la soutenabilité des dépenses des organismes. Les budgets primitifs, adoptés par les opérateurs, ont néanmoins été établis sur la base de subventions ministérielles diminuées de la réserve de précaution. Le CBCM a également, lors de l’examen des DPG, préconisé un plus grand échelonnement sur l’année des versements au titre des subventions pour charges de service public, afin de le rendre compatible avec les impératifs de gestion de la trésorerie de l’État.
 
@@ -1301,7 +1244,6 @@ En 2011, la mise en réserve des crédits au sein de la mission Culture a finale
 #### dépense
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION CULTURE 63 -->
 
 Dans le cadre de la programmation triennale 2011-2013, les opérateurs sont tenus de réduire de 10 % leurs dépenses de fonctionnement et de 1,5 % leurs emplois au cours de chaque année du triennat, cette règle correspondant à celle du non-renouvellement d’un départ à la retraite sur deux.
 
@@ -1320,7 +1262,6 @@ Par ailleurs, si les lettres de notification des subventions pour charges de ser
 Les mesures de réduction des effectifs et des dépenses de fonctionnement des opérateurs ont été engagées en 2011, selon des principes et à des niveaux variables en fonction des programmes de la mission Culture, mais les résultats sont généralement en deçà des objectifs assignés à l’ensemble des opérateurs de l’État. La documentation de ces mesures au sein du ministère apparaît, de surcroît, insuffisante pour permettre d’apprécier, de manière complète et précise, les efforts accomplis.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Recommandation n° 5 : Afin d’améliorer l’information budgétaire, établir un document de suivi de la mise en œuvre des mesures de réduction des effectifs (et de la masse salariale) et des dépenses de fonctionnement des opérateurs faisant apparaître la base de référence, l’impact de ces mesures, les éventuelles mesures nouvelles positives ou négatives, et les subventions effectivement versées au titre du fonctionnement.
 
@@ -1335,7 +1276,6 @@ Pour les autres opérateurs, qui sont pour la plupart des écoles d'architecture
 ##### Il peut être donné acte au ministère des progrès en cours de réalisation, sous réserve de la signature rapide et effective des 17 contrats d’objectifs en préparation.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION CULTURE 65 -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -1360,7 +1300,6 @@ Recommandation n° 2 : Mettre fin à la pratique récurrente des débudgétisati
 Recommandation n° 3 : Inscrire en base dans les documents relatifs au budget 2013 les crédits afférents à la prise en charge de la mesure de gratuité des musées et monuments pour les 18-25 ans et les enseignants mise en œuvre depuis avril 2009 dont le coût global peut désormais être déterminé avec une certaine précision et dont rien ne justifie plus son financement en gestion.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### Recommandation n° 4 : Se doter des moyens de quantifier et d’évaluer le mécénat culturel afin de donner une image des dépenses fiscales rattachées à la mission Culture plus exhaustive.
 

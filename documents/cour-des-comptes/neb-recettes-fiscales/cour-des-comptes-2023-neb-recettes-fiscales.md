@@ -83,7 +83,6 @@ Les autres recettes fiscales nettes progressent sensiblement : le transfert de l
 [^1]: 1 L’évolution entre 2022 et 2023 est calculée sur le nouveau périmètre des recettes fiscales nettes, hors remboursements et dégrèvements d’impôts locaux. Les évolutions passées sont celles qui ont été publiées par la Cour les années précédentes, et tiennent donc compte des remboursements et dégrèvements d’impôts locaux.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Une exécution très en-deçà des prévisions
 
@@ -130,7 +129,6 @@ La loi de finances de fin de gestion a permis de réajuster les recettes au rega
 L’évolution spontanée des recettes fiscales avait été estimée à -0,3 % en LFI puis +1,4 % en LFG. Elle est finalement négative, de -1,1 % et la moins-value par rapport à la dernière prévision de LFG s’établit à -7,7 Md€. Celle-ci n’est pas liée à l’effet d’un taux de croissance du PIB moins élevé mais est concentrée sur quelques postes. Les encaissements de prélèvement à la source et d’acomptes versés par les indépendants plus faibles qu’attendus, et les moindres recettes de TVA nette auraient pu être davantage anticipés en LFG. Comme les années passées, le cinquième acompte d’IS s’est révélé éloigné des prévisions. Il n’existe pas d’indicateur macroéconomique directement lié à la croissance de l’assiette de l’IS et il est difficile d’anticiper le comportement des entreprises dans le versement de leurs acomptes.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Ces incertitudes font régulièrement du cinquième acompte d’IS le principal responsable des écarts entre les prévisions de fin d’année et l’exécution.
 
@@ -165,7 +163,6 @@ La baisse des recettes fiscales nettes résulte à la fois d’une évolution sp
 Les recettes fiscales nettes se calculent par différence entre les recettes fiscales brutes et les remboursements et dégrèvements d’impôts. Alors qu’auparavant étaient retranchés l’ensemble des remboursements et dégrèvements d’impôts, à compter de 2023, et en cohérence avec la loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques, seuls les remboursements et dégrèvements d’impôts d’État sont retirés des recettes brutes : les remboursements et dégrèvements d’impôts locaux (5,1 Md€ en 2023) sont désormais comptabilisés en dépenses. En 2023, le montant des recettes fiscales brutes a été de 460,2 Md€ et celui des remboursements et dégrèvements d’impôts d’État de 137,3 Md€. Cette note analyse uniquement la prévision et l’exécution des recettes fiscales nettes : d’une part, elles ont plus de sens du point de vue économique que les recettes brutes et, d’autre part, les remboursements et dégrèvements, portés par la mission budgétaire éponyme, font l’objet d’une note d’analyse spécifique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Recettes fiscales de l’État
 
@@ -209,7 +206,6 @@ Source : direction du budget Nota bene : le montant des recettes fiscales nettes
 L’évolution des recettes fiscales nettes au cours d’une année s’analyse selon trois composantes : (i) l’évolution spontanée (à législation constante), qui dépend largement des évolutions de l’activité économique ; (ii) les mesures de hausse ou de baisse des impôts, parmi lesquelles sont distinguées les mesures antérieures à la LFI de l’année, les mesures nouvelles de la LFI et des LFR de l’année ; (iii) les mesures de périmètre et de transfert de ressources entre administrations publiques.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le rendement de tous les grands impôts baisse. Tandis que l’IS est affecté par le ralentissement de la croissance du bénéfice fiscal en 2022, la baisse des recettes d’IR est contenue. La TVA et la TICPE pâtissent de nouveaux transferts : en particulier, l’État perd 10,5 Md€ de TVA supplémentaires dans le cadre de la suppression de la CVAE, si bien que plus de la moitié de cette taxe, dont l’évolution est corrélée au PIB, est affectée à d’autres tiers que l’État. Dès lors, ce dernier voit ses recettes fiscales baisser, alors que le PIB s’accroît en valeur (+6,4 %) et en volume (+0,9 %), situation singulière même si elle n’est pas inédite.
 
@@ -261,7 +257,6 @@ La baisse de -7,4 Md€ des recettes fiscales entre 2022 et 2023 résulte pour m
 Source : direction du budget – Cour des comptes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Les transferts effectués en 2023 accentuent les modifications de structure observées dans les recettes de l’État, avec une baisse de la part de la TVA et une augmentation de celle de l’IS qui est beaucoup plus volatil.
 
@@ -335,7 +330,6 @@ L’évolution de la TICPE est également négative (-2,4 % soit -0,4 Md€) du 
 En contrepartie, la croissance spontanée des prélèvements sur le capital et des impôts sur le patrimoine est dynamique, de même que celle de la TVA (3,0 Md€ soit +3,0 %), qui bénéficie de la vigueur de l’inflation. L’évolution spontanée de l’IR est aussi légèrement positive (+1,1 Md€ soit +1,2 %).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 S’agissant de la TVA, la croissance des emplois taxables est estimée à +5,8 % hors effets de structure6, après +9,4 % pour 2022 et +9,1 % pour 2021. Les emplois taxables sont soutenus par la croissance de la consommation des ménages (+6,1 % en 2023) et de l’investissement (+6,3 %) et aucun effet de structure important n’a été identifié.
 
@@ -373,7 +367,6 @@ UNE NETTE BAISSE DES ENCAISSEMENTS EN 2023
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : croissance spontanée des principaux impôts et du PIB (en %)
 
@@ -425,14 +418,12 @@ D’autres mesures de périmètre affectent également le budget de l’État. L
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- p. 23 -->
 
 [^10]: 10 Conseil des prélèvements obligatoires, « La taxe sur la valeur ajoutée, un impôt à recentrer sur son objectif de rendement pour les finances publiques », février 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Note de lecture* :  une partie des transferts ne reposent pas sur des fractions mais sont figés en niveau, si bien que cela conduit à obtenir des évolutions spontanées différentes entre les sous-secteurs de comptabilité nationale et décorrélées des évolutions macroéconomiques. Dans les lignes « autres transferts » figurent donc des « transferts fictifs » (1,2 Md€ pour la TVA et 0,3 Md€ pour la TICPE) qui sont des mesures « conventionnelles » qui ne constituent en aucun cas des transferts mais permettent d’égaliser les évolutions spontanées et de les rendre cohérentes avec les indicateurs économiques. Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
@@ -493,7 +484,6 @@ UNE NETTE BAISSE DES ENCAISSEMENTS EN 2023
 Le nombre élevé de mesures, leur complexité et les interactions qu’elles impliquent entre les différentes entités publiques témoignent de l’enjeu que représente leur suivi étroit de la part de l’administration et de la nécessité de disposer, en exécution, d’un bilan détaillé de leur impact.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La Cour a recommandé l’année passée de faire figurer le détail des mesures de l’année écoulée dans une annexe au projet de loi de règlement. Cette information avait déjà été partiellement communiquée en 2020, en faisant figurer dans l’exposé général des motifs du projet de loi de règlement pour 2019 un tableau décomposant pour chaque grand impôt la croissance des recettes entre évolution spontanée, mesures nouvelles et mesures de périmètre et de transfert. Ce tableau a été de nouveau introduit dans l’exposé général des motifs du projet de loi de règlement pour 2021. Il a été complété, à compter du PLF 2024, de la mise en ligne d’un fichier donnant l’impact détaillé des mesures nouvelles sur les trois dernières années (2022, 2023 et 2024 en PLF 2024), répondant ainsi aux demandes de la Cour (cf. annexe 1 sur le suivi des recommandations antérieures).
 
@@ -516,7 +506,6 @@ Le contexte économique et géopolitique incertain a conduit le Gouvernement à 
 [^12]: 12 Déflaté par le déflateur du PIB de 5,5 % d’après les comptes trimestriels de l’Insee pour le quatrième trimestre 2023.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Bien que très inférieur à ce qui avait été constaté en 2021, l’écart entre l’exécution et la LFG est important. Il résulte en partie d’un cinquième acompte d’IS largement surestimé en prévision et d’une accélération des demandes de remboursements de TVA, éléments difficiles à anticiper, mais aussi d’autres facteurs qui mériteraient d’être davantage expertisés : rendement de la CRIM, recettes d’IR plus faibles que prévues.
 
@@ -566,14 +555,12 @@ Après ces révisions pendant les débats parlementaires du PLF 2023, les prévi
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- p. 29 -->
 
 [^13]: 13 Une période débutant le 1er juillet 2022 et s’achevant le 30 novembre 2022 ; une période débutant le 1er décembre 2022 et s’achevant le 30 juin 2023 ; une période débutant le 1er juillet et s’achevant le 31 décembre 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Source : ministère de l’économie, des finances et de la souveraineté industrielle et numérique
 
@@ -612,7 +599,6 @@ Ces prévisions ont été revues au cours des débats du PLF puis du vote de la 
 Jusqu’en 2016, l’élasticité des recettes fiscales nettes au PIB était inférieure à la prévision retenue en PLF. Depuis, l’élasticité a souvent été plus haute que les estimations initiales, avec un écart particulièrement marqué en 2017, 2021 et 2022. 2017 et 2021 sont deux années durant lesquelles la croissance a redémarré. En 2023, l’évolution spontanée constatée en exécution est très inférieure à ce qui avait été prévue en LFI et en LFG mais cependant proche des prévisions inscrites en PLF 2023, avant leur relèvement en cours d’année : le PLF anticipait en effet une dégradation spontanée de l’IS (-16,2 %) proche de ce qui a été in fine constaté (-17,9 %).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t152 pages=32 -->
 - **Titre** : Tableau n° 7 :  croissance du PIB en valeur et élasticité des recettes fiscales, en prévision et en exécution, de 2013 à 2023
@@ -679,7 +665,6 @@ Tout d’abord, la mise en œuvre du dispositif de plafonnement des revenus infr
 Des ajustements ont aussi été apportés durant les débats parlementaires aux modalités de transfert de TVA en compensation de la disparition de la CVAE, engendrant des transferts supplémentaires de 0,8 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le coût de la contemporanéisation du crédit d’impôt services à la personne a été révisé en nette baisse : alors que le PLF prévoyait des remboursements et dégrèvements d’IR supplémentaires de 1,7 Md€, le surcoût in fine constaté n’est que de 0,4 Md€, engendrant un surcroît d’IR net de +1,3 Md€. A contrario, le coût du bouclier tarifaire est finalement plus important que prévu, de -1,9 Md€.
 
@@ -702,7 +687,6 @@ Les versements en 2023 de cinquième acompte net d’autolimitation sont positif
 [^14]: 14 Alors que d’habitude, la croissance du bénéfice fiscal N-1 est connue à l’été N, l’administration a opéré une nouvelle lecture des déclarations 2022 : elle estime désormais la croissance du bénéfice fiscal 2022 à +3,5 % alors que les prévisions de LFG s’appuyaient sur une croissance de +2,0 %. 15 Les entreprises qui anticipent une baisse de leurs résultats peuvent réduire leurs versements d’IS en fin d’année.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - Les taxes sur la consommation d’énergie continuent de se contracter
 
@@ -749,7 +733,6 @@ Enfin, la mise en œuvre du dispositif temporaire de plafonnement des revenus in
 [^18]: 18 « Principaux indicateurs mensuels Urssaf à fin décembre 2022 »,
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les transferts jouent globalement positivement, l’affectation de CVAE à l’État dans le cadre de sa suppression (plus de 5 Md€) compensant largement l’impact de la suppression de la taxe d’habitation (-2,8 Md€). La réforme de la contribution à l’audiovisuel public avait entraîné un surcroît de recettes en 2022, avec l’affectation de l’excédent de recettes du compte de concours financiers « Avances à l’audiovisuel public » vers le budget général : ce surcroît de recettes était temporaire, ce qui explique un contrecoup négatif en 2023 de l’ordre de 0,6 Md€.
 
@@ -801,7 +784,6 @@ Par ailleurs, la multiplication des mesures sur les taxes énergétiques ainsi q
 ## Annexes
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t161 pages=42 -->
 - **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exercice budgétaire 2022
@@ -854,7 +836,6 @@ D’autres mesures fiscales jouent négativement sur les recettes d’IR (relèv
 Les prévisions d’impôt sur le revenu ont ensuite été revues en hausse en LFG (90,0 Md€) pour intégrer les données d’encaissement de prélèvement à la source, qui croît fortement sous l’effet du dynamisme de la masse salariale assujettie (+6,2 %) et pour intégrer le moindre coût en 2023 du dispositif de contemporanéisation du crédit d’impôt services à la personne (+1,3 Md€)
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’IR net s’établit au final à 88,6 Md€, soit respectivement 1,2 Md€ de plus que la LFI mais et -1,4 Md€ en-dessous des dernières prévisions de LFG.
 
@@ -937,7 +918,6 @@ Au total, les principales mesures nouvelles sont donc les suivantes :
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : l’impôt sur les sociétés
 
@@ -1003,7 +983,6 @@ L’impôt sur les sociétés s’applique principalement aux sociétés de capi
 Ce bénéfice était imposé en 2017 au taux de 33,33 % (hors PME dont le taux est de 15 % ou de 28 % selon le montant du chiffre d’affaires). La loi de finances pour 2017 a instauré un mécanisme de baisse progressive de l’IS : en 2017, certaines PME ont pu bénéficier d’un taux d’imposition à 28 % au lieu de 33,33 %. Le nombre d’entreprises bénéficiaires du taux à 28 % a été progressivement élargi jusqu’en 2020 où il couvre toutes les entreprises, (sauf les plus petites qui demeurent imposées au taux de 15 %).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Une contribution exceptionnelle, instaurée en 2011 à un taux de 5 % relevé en 2014 à 10,7 %,
 
@@ -1090,7 +1069,6 @@ Comme en 2022, les recettes de TICPE pâtissent d’un fort ralentissement des c
 Au final en exécution, l’évolution spontanée in fine constatée est un peu plus faible que les prévisions initiales, avec une évolution spontanée de -2,4 % pour l’ensemble des administrations publiques comme pour l’État de -2,4 %.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : Tableau n° 18 :   mesures nouvelles et de transfert de TICPE en 2023 (Md€)
@@ -1184,7 +1162,6 @@ La LFI 2023 prévoyait une baisse des recettes de TVA nette affectée à l’Ét
 La prévision de TVA nette a ensuite été revue en hausse à l’occasion de la LFG 2023 (+1,9 Md€), notamment pour intégrer un moindre transfert de 2 Md€ à destination de l’Unedic partiellement contrebalancées par des remontées comptables moins dynamiques que prévues.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les recettes totales de TVA sont in fine proches des prévisions de LFI (+0,5 Md€ de TVA État), mais inférieures aux dernières prévisions de LFG (-1,4 Md€) malgré le ralentissement en fin d’année des rythmes de traitement des demandes de remboursement de crédits de TVA qui ont joué à la hausse sur les recettes de TVA nette. Cet effet sera corrigé en comptabilité nationale et la TVA de comptabilité nationale sera encore plus faible
 
@@ -1263,7 +1240,6 @@ ANNEXES
 Source : documents budgétaires, synthèse Cour des comptes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : les autres recettes fiscales
 
@@ -1322,7 +1298,6 @@ Un seul nouveau contentieux de série a été identifié en 2023 mais les enjeux
 [^20]: 20 Le contentieux précompte comporte un volet fiscal et un volet indemnitaire. Le volet fiscal correspond aux contestations des contribuables sur le dispositif fiscal en lui-même. Les risques associés sont enregistrés en provisions pour litiges fiscaux. Le volet indemnitaire résulte de la responsabilité pour faute de l’État. 21 Contentieux CEDH Waldner : la Cour européenne des droits de l’Homme (CEDH) a en effet jugé en décembre 2023 que l’application d’une majoration, en cas de non-adhésion à un organisme agréé, des revenus passibles d’IR dont les titulaires sont soumis à un régime réel d’imposition, procédait d’une violation du premier protocole à la Convention européenne de sauvegarde des droits de l’Homme.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t185 pages=56 -->
 - **Titre** : Tableau n° 25 :  mesures nouvelles autres RFN (Md€)
@@ -1391,7 +1366,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : recettes budgétaires des autres recettes fiscales nettes depuis 2007 (Md€)
 

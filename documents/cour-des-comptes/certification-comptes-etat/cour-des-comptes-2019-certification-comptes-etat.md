@@ -75,7 +75,6 @@ La contradiction implique que toutes les constatations et appréciations ressort
 La collégialité intervient pour conclure les principales étapes des procédures de contrôle et de publication.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 S’agissant de l’acte de certification, les vérifications sont confiées à des
 
@@ -112,7 +111,6 @@ M. Lefort, secrétaire général, assurait le secrétariat de la chambre du cons
 Fait le 22 avril 2020.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le projet d’acte de certification soumis à la chambre du conseil a été préparé par une formation interchambres présidée par M. Charpy, président de chambre, et composée de MM. Barbé, Guibert, Viola, Laboureix, Mme Périn, MM. Rolland, Dubois, Chailland, Mme Mattéi, M. Giannesini, Mme de Mazières, conseillers maîtres, et M. Guéné, conseiller maître en service extraordinaire.
 
@@ -161,7 +159,6 @@ Le 5° de son article 58 a confié à la Cour des comptes la mission de certifie
 La certification est une opinion écrite et motivée que la Cour formule sous sa propre responsabilité. Elle consiste à collecter les éléments nécessaires à l’obtention d’une assurance raisonnable sur la conformité des comptes de l’État, dans tous leurs aspects significatifs, aux règles et principes comptables qui lui sont applicables.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Pour exprimer cette opinion, la Cour se fonde sur son jugement professionnel et se conforme aux modalités de présentation applicables en matière d’audit d’états financiers. Celles-ci prévoient qu’une certification, assortie d’une ou plusieurs réserves, est formulée si des difficultés significatives – désaccords avec le producteur des comptes ou limitations dans l’étendue des vérifications – sont identifiées et non résolues à l’issue de l’audit. Lorsque les données nécessaires à l’expression d’une opinion ne sont pas disponibles ou que le faible niveau de fiabilité des comptes le justifie, il peut aussi être formulé une impossibilité ou un refus de certifier.
 
@@ -192,7 +189,6 @@ Les états financiers de l’exercice clos sont préparés par le comptable cent
 Le compte général de l’État est accompagné d’un rapport de présentation, qui expose les faits marquants de l’exercice et analyse les comptes de manière synthétique, d’un rapport sur le contrôle interne, qui décrit les actions réalisées au cours de l’exercice pour renforcer la maîtrise des risques financiers, et d’une plaquette de communication financière, qui présente les comptes en quatre pages. Ces documents sont joints, avec le présent acte de certification, au projet de loi de règlement pour l’exercice écoulé. Ils contribuent à informer l’opinion et le Parlement sur le patrimoine et la situation financière de l’État.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’audit des comptes de l’État de l’exercice 2019 et les constats auxquels ils conduisent s’inscrivent dans la continuité de ceux des années précédentes.
 
@@ -279,7 +275,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 \9. S’agissant des matériels militaires, le rapprochement, désormais réalisé par le ministère des armées, entre les quantités retracées dans ses systèmes d’information logistique et celles qui ressortent du suivi comptable réalisé dans Chorus est satisfaisant (§ 65).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 \10. Les travaux conduits depuis 2008 à la direction de la maintenance aéronautique (DMAé) lui ont permis de fiabiliser le prix unitaire de la presque totalité des pièces de rechange entrées en stock, pris en compte dans l’estimation de la valeur de ce dernier (§ 67).
 
@@ -314,7 +309,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 [^2]: 2 Les vérifications menées sur les comptes de l’exercice 2019 ont abouti à plusieurs demandes de correction. L’incidence globale de celles qui n’ont pas été prises en compte figure au § 14 ci-après. D’autres demandes de modification ont, en revanche, été prises en compte (cf. § 141 et 149).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1 - Réserve n° 1 - Les limites générales dans l’étendue des vérifications
 
@@ -333,7 +327,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 \22. La mise en place de Chorus a permis d’automatiser une grande partie des écritures comptables ; l’administration indique que cette démarche se poursuit. Toutefois, les saisies manuelles demeurent fréquentes et sont, par nature, source d’erreurs potentielles. Pour prévenir leur survenance, des contrôles automatiques au sein du progiciel permettent d’alerter les utilisateurs et, dans certains cas, de bloquer la saisie d’écritures erronées. Mais leur introduction dans l’outil n’a pas été précédée d’une analyse systématique des risques relatifs aux enregistrements manuels, désormais retracés dans un état spécifique, notamment de ceux mis en évidence par la réalisation des différents niveaux de contrôle.
 
 <!-- p. 21 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 21 -->
 
 \23. À défaut d’une telle analyse, le risque d'erreurs est d'autant plus élevé que, d'une part, les restitutions maintenant disponibles de toutes les écritures d'origine manuelle ne sont pas pleinement exploitées et que, d'autre part, le nombre d'utilisateurs ayant accès à Chorus est important. Or, si le contrôle des habilitations est désormais opéré de manière satisfaisante, les vérifications destinées à limiter les risques résultant de la réalisation, par une même personne, d'opérations qui relèvent de fonctions distinctes sont encore insuffisantes. L’incertitude qui en résulte ne pourra être levée que si l’outil de contrôle automatique des habilitations, actuellement en phase de test, permet effectivement d’identifier ce type de situations et de les corriger.
 
@@ -346,7 +339,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 \27. Au moment de préparer l’introduction dans Chorus de la comptabilité générale de l’État, intervenue fin 2011, il avait été décidé, pour des raisons de délais et de coûts, de ne pas modifier les applications, dites « remettantes »3, qui produisent une partie des écritures comptables, mais de mettre en œuvre un système d’échange avec Chorus qui assure la traduction des écritures dans un format compatible avec ce nouveau progiciel.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 \28. Ces modalités d’échange n’ont, pour la plupart des applications, pas évolué par la suite, ce qui oblige aujourd’hui encore le producteur des comptes à administrer simultanément deux référentiels comptables – celui utilisé par les applications remettantes et celui dans Chorus – et à gérer des traitements de recodification des écritures de l’un à l’autre, d’autant plus difficiles à suivre qu’ils sont, chacun, régulièrement mis à jour. De plus, le suivi technique quotidien par les comptables locaux de l’intégration dans Chorus des écritures produites par les applications remettantes n’est pas suffisant pour s’assurer de leur bien-fondé.
 
@@ -357,7 +349,6 @@ Cette évolution est positive dans son principe, mais elle ne pourra se poursuiv
 [^3]: 3 Vingt-neuf applications remettantes sont raccordées à Chorus, par exemple Médoc, qui assure le recouvrement des impositions auto liquidées par leurs redevables (comme la TVA), ou Pay, qui gère le paiement des traitements, salaires et accessoires aux fonctionnaires et agents des budgets civils de l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 23 -->
 
 #### L’efficacité du contrôle interne
 
@@ -378,7 +369,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 \34. Les ministères ont poursuivi l'intégration, dans leurs cartes des processus et des risques, des actes opérationnels susceptibles d'avoir une incidence sur les comptes. Plusieurs, comme les ministères financiers et le ministère de l'intérieur, ont élaboré en 2019 une carte unique décrivant les processus et les principaux risques qui s'y attachent ou, tel le ministère des armées, ont mis en place une carte des risques stratégiques. Toutefois :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 - la majorité des administrations disposent toujours de cartes distinctes, qui ne sont parfois pas articulées entre elles, et n'abordent dès lors pas les risques de manière globale. Cela est d'autant plus préjudiciable que les outils disponibles ne permettent pas d'apprécier le niveau de maîtrise des risques sur l'ensemble des processus significatifs des ministères. Ainsi, l'État ne connaît pas le taux d'anomalies qui affectent les opérations effectuées et comptabilisées au titre du processus « Rémunérations » (148 Md€) ;
 
@@ -393,7 +383,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 \35. Les plans d'action ministériels comportent désormais plus souvent une priorisation des mesures envisagées. Ils devraient cependant être plus systématiquement hiérarchisés en fonction des enjeux (dont les montants financiers doivent être indiqués) et des risques, et définir, pour chacun d'eux, des actions plus opérationnelles, moins nombreuses et assorties d'un calendrier. De surcroît, certains risques significatifs restent à couvrir, notamment ceux induits par le parc immobilier, par exemple au ministère de la transition écologique et solidaire.
 
 <!-- p. 25 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 25 -->
 
 \36. Par ailleurs, si la documentation et le suivi du contrôle interne ont continué d'être améliorés en 2019, notamment au ministère de la justice, ils ne portent toujours pas sur l'ensemble des processus significatifs et se limitent encore souvent à apprécier la diffusion des outils de contrôle plutôt qu'à faire le compte-rendu des résultats obtenus et à identifier les axes d'amélioration pour les prochains exercices. Lorsque des taux d'anomalies ont été mesurés, ils révèlent souvent des écarts importants avec les objectifs fixés, voire une dégradation par rapport à l'année précédente, comme dans les ministères financiers, au ministère des affaires sociales et au ministère de l'Europe et des affaires étrangères.
 
@@ -408,7 +397,6 @@ Pour être efficace, le contrôle interne doit par ailleurs répondre à des imp
 \41. De manière générale, les audits financiers transmis à la Cour sont de qualité et peuvent, dans certains cas, être utilisés à l'appui des travaux de certification des comptes. Cependant, ils restent peu nombreux dans l’ensemble des ministères et ne sont pas programmés en fonction d’une approche systématique, hiérarchisée et documentée des risques majeurs identifiés et formalisés dans les cartes des risques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 2 - Réserve n°2 - Les anomalies relatives aux stocks militaires et aux immobilisations corporelles
 
@@ -427,7 +415,6 @@ Il comporte aussi des stocks, d'une valeur nette de 28,3 Md€ (valeur brute de 
 \46. L’inventaire physique des stocks et des matériels par les services du ministère des armées chargés de leur gestion a pour objet de vérifier que les quantités déclarées dans les systèmes d’information logistique sont conformes à la réalité et permettent d’assurer en permanence le maintien en condition opérationnelle des matériels précités.
 
 <!-- p. 27 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 27 -->
 
 \47. Prévu initialement par l’arrêté du 21 février 2012, à la suite des nouvelles directives adoptées par l’état-major des armées, cet inventaire doit intervenir selon un plan biennal dans le cas des matériels et quinquennal dans celui des stocks. Malgré les progrès réalisés, notamment pour recenser les matériels, tous les services gestionnaires concernés ne sont pas encore en mesure de satisfaire à cette obligation.
 
@@ -444,7 +431,6 @@ Or les systèmes d’information logistique de ce service gestionnaire de biens 
 Or, les contrôles effectués par le niveau central de la DMAé, complété par ceux de la direction des affaires financières et du CBCM, offrent une assurance encore insuffisante  sur la fiabilité des données des fichiers d’inventaire ainsi extraits ; en outre, aucun rapprochement de bout en bout, c’est-à-dire depuis les systèmes d’information logistiques locaux et centraux jusqu’à l’enregistrement du montant des achats stockés dans Chorus, n’est réalisé sur la chaîne de production de cette information comptable. La réconciliation de ces deux séries d’informations est d’autant moins assurée qu’il n’est pas possible d’identifier, parmi les flux d’entrée et de sortie de l’exercice, les transferts internes au ministère.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 \52. Fin 2019, l’évaluation des stocks et des matériels militaires ne tient pas toujours compte de manière complète de leur état physique ou des circonstances qui limitent leur utilisation. De plus, dans certains cas, elle n’est pas suffisamment justifiée.
 
@@ -461,7 +447,6 @@ Or, les contrôles effectués par le niveau central de la DMAé, complété par 
 \58. Certaines opérations d'armement sont conduites en coopération avec d'autres États. La gestion de ces projets est, selon le cas, assurée par un organisme international ou par un État qui participe à l’opération.
 
 <!-- p. 29 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 29 -->
 
 Leur comptabilisation est effectuée à partir des appels de fonds réalisés sur les programmes. Faute de présenter une information complète sur l’avancement des travaux et la ventilation des coûts, ces documents ne permettent toujours pas au ministère de déterminer correctement les montants à enregistrer. Il en résulte une incertitude sur la valeur des immobilisations, des encours et des avances inscrites dans les comptes de l’État au titre de ces opérations. Les travaux engagés pour corriger la valeur des encours résultant des opérations précédemment enregistrées devraient permettre de remédier partiellement à cet état de fait.
 
@@ -478,7 +463,6 @@ Leur comptabilisation est effectuée à partir des appels de fonds réalisés su
 \63. De plus, lorsque c’est le cas, la documentation à l’appui des actualisations réalisées est généralement insuffisante et présente des incohérences.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 \64. La Cour n’est pas en mesure de se prononcer avec une assurance raisonnable sur la fiabilité de la valeur d’une part importante du parc immobilier de l’État situé en France.
 
@@ -499,7 +483,6 @@ Les normes comptables de l’État définissent la valeur vénale comme le monta
 - la fiabilité des mesures des surfaces, dont dépendent les évaluations, n’est pas encore complètement assurée, en dépit des efforts constants de l’administration depuis plusieurs exercices ;
 
 <!-- p. 31 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 31 -->
 
 - dans de nombreux cas, les valeurs vénales sont déterminées sur le fondement de données de marché trop anciennes ou insuffisamment comparables, ou minorées selon des règles hétérogènes et peu documentées ;
 
@@ -520,7 +503,6 @@ Les normes comptables de l’État définissent la valeur vénale comme le monta
 \70. De surcroît, le choix fait par l’administration de retenir une comptabilisation globale des sites immobiliers dans Chorus, qui ne permet pas de connaître la valeur de chacun des biens qui les composent ou l’utilisation réelle qui en est faite, l’a conduite depuis 2018 :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - à ne plus suivre en valeur vénale des bâtiments pourtant à usage principal d’habitation ou de bureaux ;
 
@@ -555,7 +537,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 33
 \80. La Cour n’est pourtant pas encore en mesure de se prononcer avec une assurance raisonnable sur l’évaluation, fin 2019, d’une part significative du patrimoine financier de l’État, au titre des participations qu’il contrôle comme de ses autres immobilisations financières.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 \81. L’état d’urgence sanitaire entré en vigueur le 24 mars 2020 a induit une impossibilité pour certaines entités relevant des participations financières de l’État de réunir leur conseil d’administration dans des délais compatibles avec le calendrier de l’arrêté des comptes de l'État. Dès lors, à titre exceptionnel et dérogatoire, la comptabilisation de ces participations4 a été appréciée cette année en se fondant sur les rapports provisoires de commissaire aux comptes chaque fois que les éléments définitifs n’étaient pas disponibles à la date du présent acte.
 
@@ -572,7 +553,6 @@ Faute, selon le cas, d’un retraitement des comptes des principales entités co
 [^4]: 4 À hauteur de 18,5 Md€.
 
 <!-- p. 35 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 35 -->
 
 \85. La Cour dispose d’une assurance limitée sur la fiabilité des comptes de 481 entités représentant, fin 2019, une valeur de 32,5 Md€ à l’actif du bilan de l’État.
 
@@ -597,7 +577,6 @@ Faute, selon le cas, d’un retraitement des comptes des principales entités co
 [^5]: 5 Parmi lesquelles la société de gestion de participations aéronautiques (3,5 Md€) et la caisse centrale de réassurance (2,3 Md€). 6 Les rapports de commissaire aux comptes lorsqu’une certification est prévue, les rapports d’audit interne et les déclarations des organismes en réponse au questionnaire adressé par le producteur des comptes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 \89. Les principaux constats sont les  suivants :
 
@@ -622,7 +601,6 @@ Faute, selon le cas, d’un retraitement des comptes des principales entités co
 Sur le fondement de la convention conclue à cet effet par les deux entités, et qu’il a cosignée, l’État est engagé à se substituer à elles en cas de défaut pour assurer le remboursement à leurs souscripteurs des titres obligataires émis par Bpifrance Financement. Cet engagement est systématiquement mentionné dans les prospectus d’émission visés par l’Autorité des marchés financiers. Cependant, les comptes de l’État ne font toujours pas mention de cet engagement hors bilan explicite, ni de l’encours de la garantie sur laquelle il porte et qui s’établit, fin 2019, à 37,0 Md€.
 
 <!-- p. 37 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 37 -->
 
 #### Les autres immobilisations financières
 
@@ -663,7 +641,6 @@ LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 38
 [^7]: 7 En équivalents temps plein.
 
 <!-- p. 39 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 39 -->
 
 \104. Les vérifications réalisées en 2019 dans six ministères confirment une situation d’ensemble dans laquelle l’efficacité du contrôle interne du processus de rémunération reste inégale d’un ministère à l’autre et n’atteint pas toujours un degré de maturité propre à garantir la fiabilité des actes de gestion auxquels il s’applique. Dans quatre d’entre eux, des progrès significatifs ont été réalisés :
 
@@ -682,7 +659,6 @@ Dans les deux autres ministères audités, la situation n’a pas sensiblement �
 [^8]: 8 Système d'information des ressources humaines de l'Éducation nationale.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 - au ministère de la culture, la situation est inchangée : l’application
 
@@ -701,7 +677,6 @@ RenoiRH mise en service en juin 2018 a permis de fiabiliser les données utilis�
 En ce qui concerne ces derniers, une dette de 2,9 Md€ aurait dû être comptabilisée fin 2019 au titre de la dotation de compensation de la réforme de la taxe professionnelle, le caractère annuel du versement et son montant étant fixés par la loi.
 
 <!-- p. 41 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 41 -->
 
 De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md€9) et SNCF Mobilités (0,5 Md€10) ont été comptabilisées en charges de fonctionnement indirect, alors qu’elles ont la nature de charges d’intervention ; de plus, les engagements pluriannuels correspondants, qui s’élèvent, respectivement, à 23,0 Md€ et 0,2 Md€ fin 2019, ne sont, à tort, pas retracés dans l’annexe aux comptes de l’État.
 
@@ -720,7 +695,6 @@ De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md
 [^9]: 9 Au titre de la régénération du réseau ferré national et des redevances d’accès pour l’utilisation de ses infrastructures. 10 Compensation relative à l’exploitation des services nationaux de transport conventionnés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### Les produits régaliens
 
@@ -735,7 +709,6 @@ De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md
 [^11]: 11 Notamment pour la part correspondant au prélèvement à la source.
 
 <!-- p. 43 -->
-<!-- entete-page: LES MOTIVATIONS DÉTAILLÉES DE LA POSITION 43 -->
 
 \117. Cette situation fait courir un risque élevé d’erreurs dans les comptes et nécessite un contrôle interne renforcé tant à l’égard des traitements mis en œuvre que des données qui en sont l’objet. Elle rend aussi indispensables l’analyse et la justification des enregistrements comptables qui en résultent. Or, en dépit des efforts engagés depuis plusieurs exercices pour décrire les processus de la gestion fiscale et les référentiels de contrôle associés (organigrammes fonctionnels, guides de procédure, référentiels), le contrôle interne n’intègre toujours pas l’ensemble des traitements automatiques ainsi que les procédures d’évaluation des écritures de fin d’exercice.
 
@@ -748,7 +721,6 @@ De même, les subventions versées en 2019 par l’État à SNCF Réseau (2,6 Md
 \121. Enfin, les modalités pratiques d’accès à distance aux pièces justificatives, dispersées jusqu’au niveau le plus déconcentré des services fiscaux, empêchent toujours l’administration centrale de justifier efficacement les comptes et la Cour de réaliser des vérifications probantes.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \122. La Cour relève une incertitude significative sur l’évaluation des créances fiscales à la clôture de l’exercice.
 
@@ -787,7 +759,6 @@ Or, cette dépréciation est déterminée sans que le millésime des créances f
 - ISA 402 « Facteurs à considérer pour l’audit d’une entité faisant appel à une société de services », en l’absence d’externalisation, auprès d’entités tierces, d’aspects significatifs de processus, d’activités ou de fonctions internes à l’État ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 - ISA 510 « Missions d’audit initiales – Soldes d’ouverture », cette norme ayant seulement concerné jusqu’à présent les vérifications spécifiques réalisées en 2006 lors du premier établissement des comptes de l’État et celles réalisées en 2012 lors du passage à Chorus ;
 
@@ -844,7 +815,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 - les fonds sans personnalité juridique ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 - le parc immobilier ;
 
@@ -905,7 +875,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 - aux secrétaires généraux, aux contrôleurs budgétaires et comptables ministériels, au directeur général des finances publiques, à la directrice du budget et aux responsables des missions ministérielles d’audit interne, une synthèse des NEC qui comportait quatre recommandations.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ## B - Les vérifications finales
 
@@ -938,7 +907,6 @@ Par ailleurs :
 \148. L’état d’urgence sanitaire entré en vigueur le 24 mars 2020 a induit, pour certaines entités dont les comptes sont intégrés dans ceux de l’État, une impossibilité de réunir leur conseil d’administration dans le calendrier de l’arrêté des comptes. Dès lors, à titre exceptionnel et dérogatoire cette année, l’audit des participations financières s’est appuyé, dans ces cas, sur les rapports provisoires des commissaires aux comptes.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 \149. Au terme des vérifications sur les comptes de l’exercice 2019, 21 observations d’audit12 ont été formulées, soit 6 de plus que sur les comptes provisoires de l’exercice précédent. L’incidence des 16 observations qui ont conduit à une modification satisfaisante des comptes est la suivante :
 
@@ -1039,7 +1007,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t195 pages=56 -->
 - **Titre** : Le compte de résultat de 2019 (en M€)
@@ -1088,7 +1055,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t195 pages=58 -->
 - **Titre** : Les engagements hors bilan au 31 décembre 2019 (en M€)
@@ -1173,7 +1139,6 @@ LE COMPTE-RENDU DES VÉRIFICATIONS
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ## B - La position de la Cour sur les comptes des exercices 2006 à 2019
 
@@ -1266,7 +1231,6 @@ stocks des ministères civils
 publics n° Réserves sur les comptes de 2010
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Réserves sur les comptes
 

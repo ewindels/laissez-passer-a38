@@ -40,7 +40,6 @@ Le présent document, qui a fait l’objet d’une contradiction avec les destin
 a été délibéré par la Cour des comptes, le 26 septembre 2024.
 
 <!-- p. 2 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 # TABLE DES MATIÈRES
 
@@ -77,7 +76,6 @@ a été délibéré par la Cour des comptes, le 26 septembre 2024.
 <!-- /sommaire -->
 
 <!-- p. 3 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 <!-- sommaire -->
     - 1.6.4 Une indispensable meilleure connaissance de la criminalité associée — p. 31
@@ -114,7 +112,6 @@ a été délibéré par la Cour des comptes, le 26 septembre 2024.
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 <!-- sommaire -->
       - 2.7.1.1 Mobiliser et structurer le renseignement en soutien de la lutte contre le trafic de stupéfiants — p. 56
@@ -148,7 +145,6 @@ a été délibéré par la Cour des comptes, le 26 septembre 2024.
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 <!-- sommaire -->
     - 3.5.4 Un pilotage à renforcer pour mieux coordonner l’ensemble des acteurs — p. 84
@@ -160,7 +156,6 @@ a été délibéré par la Cour des comptes, le 26 septembre 2024.
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 # SYNTHÈSE
 
@@ -183,7 +178,6 @@ La criminalité associée augmente et devient complexe. Coexistent désormais de
 [^1]: 1 Source : « Les niveaux d’usage des drogues illicites en France en 2023 », OFDT, juin 2024
 
 <!-- p. 7 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Au niveau local, les trafiquants exploitent une main-d’œuvre socialement et économiquement fragilisée, tout en pratiquant des formes diverses d’intimidation et de violence à l’encontre des personnes et des biens. Les gains générés par les trafics alimentent une guerre de territoires marquée par des règlements de compte dont le nombre augmente de manière exponentielle. Le pouvoir financier des organisations criminelles alimente en outre la corruption, dont l’essor est redouté, et les activités de blanchiment qui appellent une collaboration étroite avec les polices concernées, au niveau national, européen et international.
 
@@ -206,7 +200,6 @@ Ce chiffre indicatif peut cependant être mis en regard des bénéfices dégagé
 Succédant à l’office central pour la répression du trafic illicite des stupéfiants (OCRTIS), dont les pratiques étaient largement critiquées, l’OFAST a été créé par un décret du 26 décembre 2019, afin d’insuffler une nouvelle dynamique dans la lutte contre le trafic de stupéfiants, y compris dans ses dimensions internationales. Sa composition reflète la logique interministérielle qui a présidé à sa création.
 
 <!-- p. 8 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Consacré chef de file de la lutte contre les narcotrafics, l’office a connu une montée en puissance progressive de ses moyens financiers et humains, avec un doublement de ses effectifs en centrale et une augmentation de son budget de près de 51 %. Cet élan opérationnel s’est traduit par une hausse de l’activité judiciaire impliquant l’OFAST, en particulier par le nombre de co-saisines avec d’autres organismes. L’office a été intégré aux programmes européens et il a noué des partenariats avec les pays impliqués dans la lutte contre le trafic de stupéfiants.
 
@@ -227,7 +220,6 @@ Au niveau local, le dispositif de lutte antistupéfiants peut s’appuyer sur le
 Enfin, les groupes interministériels de recherche (GIR), qui luttent contre la délinquance financière sous toutes ses formes, sont des outils pertinents. Composés de gendarmes, de policiers, d’agents des douanes, des impôts, de l’URSSAF et de l’inspection du travail, ils sont exclusivement chargés de travailler sur le volet patrimonial des trafics. Celui-ci reste insuffisamment traité alors que les GIR disposent d’une réelle capacité d’entrave administrative. Leur rôle dans la lutte contre le trafic de stupéfiants doit être perennisé et renforcé.
 
 <!-- p. 9 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ### Un nouveau plan de lutte contre le trafic de stupéfiants doit formaliser sans délai les axes et priorités d’actions de cette politique
 
@@ -240,7 +232,6 @@ En définitive, les saisies et le nombre de mis en cause n’ont cessé d’augm
 Une stratégie claire doit donc être rapidement formalisée dans un nouveau plan de lutte contre le trafic de  stupéfiants. La lutte contre ce phénomène criminel de grande ampleur appelle un renforcement du pilotage stratégique du même niveau que celui mis en œuvre au cours des dernières années en matière de lutte anti-terroriste.
 
 <!-- p. 10 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ## RECOMMANDATIONS
 
@@ -259,7 +250,6 @@ Recommandation n° 6. (DGPN, DGGN, DGDDI) : Renforcer les moyens de lutte cyber 
 Recommandation n° 7. (DGPN, DGGN, DGDDI, PP, Tracfin) : Formaliser un nouveau plan de lutte contre le trafic de stupéfiants, assorti d’un dispositif de suivi resserré.
 
 <!-- p. 11 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 # INTRODUCTION
 
@@ -280,7 +270,6 @@ Ce rapport traite dans un premier temps de l’évolution de la menace relative 
 [^2]: 2 Rapport coût social des drogues- OFDT 2020. 3 Statista-trafic de drogues « un marché estimé à 3 milliards d’euros en France » 26 mars 2024 et rapport sur le narcotrafic du Sénat
 
 <!-- p. 12 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 # 1 UN PAYS FORTEMENT EXPOSE AUX RISQUES LIES AUX PRODUITS STUPEFIANTS
 
@@ -303,7 +292,6 @@ Enfin la France est frontalière de la Belgique, très important producteur de d
 [^4]: 4 Une « zone de rebond » est une zone qui n’est pas le lieu de production ou de destination d’un produit, mais qui est le lieu où il change de mode de transport. 5 Données OFDT
 
 <!-- p. 13 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 1.1.2 Une zone Antilles-Guyane particulièrement exposée
 
@@ -322,7 +310,6 @@ Ces mesures dissuasives ont conduit à leur tour à une évolution des trafics. 
 [^7]: 7 Le fonctionnement des systèmes LAPI repose sur l'utilisation de caméras haute définition capturant les images des plaques d'immatriculation de véhicules.
 
 <!-- p. 14 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 La recrudescence des trafics de drogues entretient la criminalité locale et la violence dans les territoires ultramarins. La zone Antilles-Guyane enregistre notamment un taux d’homicide sept fois plus important que celui de l’hexagone (7 pour 100 000 habitants contre 1,1 en France continentale), en partie lié aux règlements de compte entre gangs rivaux.
 
@@ -345,7 +332,6 @@ Le fret aérien est utilisé selon deux modalités pour le transport de la coca�
 [^8]: 8 À titre d’exemple, en 2021, 44 tonnes de stupéfiants (dont 26 tonnes de cannabis, 11 tonnes de cocaïne, 2,7 tonnes d’héroïne et 3,5 tonnes d’amphétamines) ont été saisies et détruites par la marine nationale dans les eaux internationales, sans qu’un officier de police judiciaire français ne soit saisi.
 
 <!-- p. 15 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 1.1.4 La France, zone de rebond et de transit
 
@@ -356,7 +342,6 @@ Graphique n° 1 :  La France dans le trafic internationalisé des stupéfiants
 Source : OFAST
 
 <!-- p. 16 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 1.1.5 Une relocalisation de la production et du raffinage en Europe
 
@@ -379,7 +364,6 @@ Dominé jusqu’à la fin du XXème siècle par la résine de cannabis et l’h�
 [^9]: 9 Rapport de la Commission d’enquête du Sénat sur « l’impact du narco-trafic en France et les mesures pour y remédier »- 07 mai 2024. 10 « 1999-2019 : les mutations des usages et de l’offre de drogues en France- vues au travers du dispositif TREND », OFDT.
 
 <!-- p. 17 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 L’évolution des saisies telle qu’elle ressort du graphique ci-dessous constitue une indication de l’évolution de la consommation des différents stupéfiants. Le bilan du premier plan de lutte contre les stupéfiants réalisé lors du comité interministériel en 2021 notait une hausse des saisies pour l’ensemble des produits stupéfiants et soulignait l’augmentation des condamnations intervenues11.
 
@@ -414,7 +398,6 @@ Quels que soient leur âge et leur catégorie professionnelle et sociale, l’ob
 [^11]: 11 Ce bilan présentait un total de 111,9 tonnes de cannabis saisies, en augmentation de 16 % par rapport à 2022, de 26,5 tonnesde cocaïne (+ 102 %), de 1,3 tonnes d’héroïne (+ 16 %) et de 1,5 million de comprimés d’ecstasy/MDMA (+ 18 %). Cette hausse de saisies s’est accompagnée de 164 560 condamnations pour infraction à la législation sur les stupéfiants, dont une majorité (87 %) pour transport, détention, offre, cession, acquisition ou emploi.
 
 <!-- p. 18 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 - des populations aisées, dont la consommation est facilitée par la livraison à domicile, qui se développe parallèlement aux achats sur les réseaux sociaux et les centres d’appel.
 
@@ -436,7 +419,6 @@ Source : Baromètre de santé publique France, exploitation OFDT- EROPP 2023
 Bien qu’on observe un net recul de la consommation chez les jeunes de 17 ans, comme cela était souligné à l’occasion du comité interministériel de lutte contre les stupéfiants du
 
 <!-- p. 19 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 2 mars 2022, « les usages de cannabis restent le fait des jeunes générations » selon l’OFTD. Plus de 30 % des adolescents âgés de 17 ans en avaient déjà consommé en 2022.
 
@@ -457,7 +439,6 @@ Selon l’OFDT, près d’un adulte sur 10 (9,4%) a consommé au moins une fois 
 Comme le relève l’OFDT, l’introduction des traitements de substitution aux opiacés au milieu des années 1990, a entraîné un reflux marqué de la consommation. Cependant, à partir de la seconde moitié des années 2000, les saisies en quantités et en nombre sont reparties à la hausse, attestant de la persistance d’un marché qui reste toutefois peu important par rapport à celui de la cocaïne ou du cannabis. De 2005 à 2023, la proportion d’usagers d’héroïne dans l’année dans la population adulte âgée de 18-64 ans est demeurée presque stable, à hauteur de 0,3 %.
 
 <!-- p. 20 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 En 2022, 0,4 % des jeunes de 17 ans avaient expérimenté l’héroïne contre 1 % en 2014. On constate un même infléchissement sur le niveau d’expérimentation en population générale passant à 1,3 % en 2017, contre 1,5 % en 2014.
 
@@ -484,7 +465,6 @@ Les NPS, conçus en laboratoires et présentant l’apparence de médicaments (c
 [^12]: 12 « les drogues à 17 ans – analyse de l’enquête ESCAPAD 2022 », OFDT.
 
 <!-- p. 21 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 En effet, un produit non classé comme stupéfiant ne pouvant pas être interdit, les producteurs proposent perpétuellement de nouvelles drogues de synthèse, faisant constamment évoluer la composition chimique de certaines molécules, pour ne pas produire de produits classés. Ces évolutions permanentes ont également pour but de de proposer des produits toujours plus puissants, et donc plus dangereux. Actuellement, trois catégories de NPS appellent une vigilance renforcée sur le territoire national : les cannabinoïdes de synthèse, les cathinones de synthèse et les opioïdes de synthèse (cf. liste des principaux stupéfiants en annexe 2).
 
@@ -507,7 +487,6 @@ Par ailleurs certains médicaments, notamment les sédatifs, les analgésiques e
 [^13]: 13 Rapport européen sur les drogues en 2024- Agence de l’Union européenne sur les drogues (EUDA)
 
 <!-- p. 22 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ## 1.3 Un trafic qui s’étend désormais
 
@@ -524,7 +503,6 @@ Néanmoins, cette concentration dans les centres urbains ne doit pas masquer la 
 [^14]: 14 Source : « La forte concentration des infractions à la législation sur les stupéfiants dans un petit nombre de communes en 2022 », SSMSI, 19 juillet 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Marne)15. Cette emprise territoriale globale du trafic est notamment mise en lumière par la cartographie des points de deal16, actualisée régulièrement. Plusieurs villes, telle Montargis, ont été marquées au cours des deux dernières années par l’émergence de points de deal de proximité, qui génèrent en outre une criminalité associée.
 
@@ -543,7 +521,6 @@ L’accroissement de la consommation de stupéfiants s’explique par une plus g
 [^15]: 15 Géographie départementale de la délinquance enregistrée en 2023, Service statistique ministériel de la sécurité intérieure,janvier 2024. 16 Lieux habituels de revente (fixe, mobile, drive) illicite de produits stupéfiants installés sur la voie publique ou dans un lieu privé accessible au public (halls ou cours d’immeubles ou de résidences, parkings, parcs et installations sportives, établissements scolaires). 17 Une enquête en ligne sur les usagers de drogue réalisée en 2021 établit que la drogue a été achetée à 62 % et qu’à hauteur de 35 % les consommateurs ont acquis la cocaïne par livraison à leur domicile, 34 % par l’intermédiaire d’un tiers, 30% par rendez- vous, 21% en se rendant sur un point de deal et 4% par courrier. 18 OFDT : « 1999-2019 les mutations des usages et de l’offre de drogues en France ».
 
 <!-- p. 24 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 1.4.1 Des prix stables pour le consommateur
 
@@ -556,7 +533,6 @@ Graphique n° 6 :  Évolution des prix et teneurs dans les saisies de stupéfian
 Source :OFDT – drogues et addictions -chiffres clés 2022
 
 <!-- p. 25 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 1.4.2 Des stupéfiants plus concentrés, donc plus dangereux
 
@@ -577,7 +553,6 @@ Les micro-réseaux, a priori localisés et circonscrits à quelques individus, p
 [^19]: 19 Rapport de la commission d’enquête du Sénat sur l’impact du narcotrafic en France et les mesures à prendre pour y remédier - 7 mai 2024.
 
 <!-- p. 26 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ###### Le trafic de drogue : une économie parallèle de survie, génératrice de délinquance
 
@@ -594,7 +569,6 @@ L’OFAST constate aussi une logique de « méritocratie criminelle » qui peut 
 [^20]: 20 A Marseille, après une intervention de police en mars 2021, les murs d’une cité ont été recouverts du message suivant : « Nous souhaitons faire passer un message, à tous les locataires de La Savine. Toutes personnes qui souhaite ou envisage de coopérer avec la police, sachez que nous le saurons et nous nuirons à votre vie. Merci de faire attention et de faire les bons choix pour votre sécurité. Nous vivons avec vous tous les jours, eux ne sont que de passage ».
 
 <!-- p. 27 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Certains groupes criminels issus des micro-réseaux présentent ainsi une structuration sophistiquée qui leur permet d’intervenir à tous les niveaux du trafic de stupéfiants, de l’approvisionnement jusqu’au blanchiment des revenus, en passant par l’acheminement dans la zone de consommation, la promotion publicitaire et la distribution finale sur le point de vente ou par livraison à domicile.
 
@@ -611,7 +585,6 @@ Plus largement, le trafic s’intensifie grâce aux outils numériques permettan
 [^21]: 21 Organisation mafieuse marocaine spécialisée dans le trafic de cocaïne et de drogues de synthèse aux Pays-Bas et en Belgique 22 Organisation mafieuse italienne, de la région de Calabre. Selon l’OFAST la ‘Ndrangheta est réputée être le principal broker mondial de ce produit et agit en tant que principal fournisseur en gros pour des distributeurs de niveau intermédiaire basés en Europe.
 
 <!-- p. 28 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ## 1.6 Une augmentation des menaces associées
 
@@ -630,7 +603,6 @@ Le modus operandi révèle une collusion entre les trafiquants et le grand bandi
 Au-delà des meurtres, les services de police ont constaté dès 2017 une augmentation des actions violentes (enlèvements et séquestrations) à l’égard des dockers, maillons essentiels de l’importation de cocaïne en France qui font l’objet de pressions répétées de la part de trafiquants désireux de s’adjoindre leurs services pour des sorties de drogue.
 
 <!-- p. 29 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Enfin, les cas de menaces de mort ou de représailles exercées sur des fonctionnaires français ou européens participant à la lutte contre le trafic de stupéfiants soulèvent des inquiétudes justifiées. Le démantèlement d’un point de deal peut également susciter des réactions violentes et des représailles (guet-apens, fonctionnaires menacés jusque dans leur vie privée, attaques de commissariat).
 
@@ -657,7 +629,6 @@ En France, plusieurs secteurs de l’économie légale sont fortement exposés �
 [^23]: 23 Selon le rapport d’enquête sénatorial sur le narcotrafic en France, la hawala est un moyen simple de transfert immédiat de fonds d’un pays à un autre, utilisé depuis des siècles, notamment par les commerçants dans les pays musulmans, pour éviter l’opération risquée du transport de fonds. Elle consiste, pour un individu (le sarraf) situé dans un pays A, à remettre une somme d’argent à un commerçant (le hawaladar). Celui-ci lui remet un code, et envoie un ordre de virement à son correspondant, le hawaladar du pays B. Le destinataire des fonds, dans le pays B, se présente au hawaladar avec le code en question, transmis par le premier individu, et l’argent lui est transféré.
 
 <!-- p. 30 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Non circonscrit aux frontières françaises, le blanchiment de l’argent issu du trafic de stupéfiants constitue une menace permanente. La détection des réseaux de blanchiment, le suivi des flux à l’international et la saisie des avoirs criminels en France et à l’étranger sont un défi majeur dans la lutte engagée contre les groupes criminels et leur modèle économique. C’est pour y répondre que le ministère chargé de l’économie a annoncé envisager une réforme législative permettant la saisie des avoirs des narco-trafiquants sur le même modèle administratif que celui existant à l’égard des terroristes et consistant à pouvoir geler leurs avoirs pendant une durée de six mois.
 
@@ -674,7 +645,6 @@ Dans certains pays, la corruption atteint parfois un niveau très élevé, avec 
 Les nombreux exemples étrangers, notamment européens conduisent à s’interroger sur l’existence éventuelle d’un tel phénomène en France. Selon un responsable judiciaire interrogé dans le cadre de la commission sénatoriale sur le narco-trafic, l’achat de décisionnaires municipaux et la pénétration au sein des sphères politiques nationales constitue un risque majeur. Cette opinion est partagée par d’autres services spécialisés. À ce jour, les services répressifs ne disposent pas de données permettant d’objectiver une augmentation des faits de corruption d’élus ou de candidats à une élection en lien avec le trafic de stupéfiants. Néanmoins la menace de porosité entre ces groupes criminels et la sphère politique pourrait devenir un enjeu majeur dans la lutte contre les stupéfiants dans les prochaines années.
 
 <!-- p. 31 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 1.6.4 Une indispensable meilleure connaissance de la criminalité associée
 
@@ -693,7 +663,6 @@ Comme l’inspection générale de l’administration l’avait suggéré dans s
 [^24]: 24 La victime, ou l’auteur, ou le commanditaire, doit être reconnue comme un malfaiteur d’envergure ; les faits doivent révéler un objectif avéré d’élimination physique ; le mobile doit être lié à un contentieux au sein de la criminalité organisée, ou à une volonté d’extension de pouvoir ou de territoire, d’affaiblissement d’un groupe criminel adverse, ou bien enfin s’inscrire dans un contexte de représailles ; le mode opératoire doit être caractéristique de celui habituellement utilisé par la criminalité organisée.
 
 <!-- p. 32 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 En tant que chef de file, service opérationnel et service de renseignement, l’OFAST doit être destinataire d’informations précises, afin de disposer en temps réel d’une vision fidèle des trafics et de la criminalité associée dans toutes ses composantes, parmi lesquelles les atteintes graves aux personnes et les atteintes aux biens.
 
@@ -710,7 +679,6 @@ Encore circonscrit à 10 % du territoire, le trafic s’étend et s’est profes
 Le risque de corruption, à tous les niveaux de responsabilités, émerge également comme un élément majeur à prendre en compte dans la lutte antistupéfiants. Enfin le développement de la criminalité associée au trafic impose de pouvoir recueillir des données plus précises afin de renforcer l’analyse du phénomène criminel lié au trafic de stupéfiants.
 
 <!-- p. 33 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 # 2 DE NOMBREUSES STRUCTURES MOBILISEES, UN ACTEUR MAJEUR, L’OFAST
 
@@ -755,7 +723,6 @@ contre les trafics
 Source : Cour des comptes
 
 <!-- p. 34 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ## 2.1 Les services de la direction nationale de la police judiciaire : des implications diverses selon les offices
 
@@ -770,7 +737,6 @@ Source : DNPJ. La SDLC a été remplacée par l’OFAC.
 Les services d’investigation anciennement rattachés à la direction centrale de la sécurité publique (sûretés urbaines et départementales) travaillent également à la lutte antistupéfiants : neuf sûretés départementales autonomes, 42 sûretés départementales et 120 sûretés urbaines disposent ainsi chacune d’une unité des stupéfiants et de l’économie souterraine (USES), pour un total de 942 enquêteurs spécialisés sur cette matière, soit 5,2% du total des 18 146 enquêteurs.
 
 <!-- p. 35 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ## 2.2 La gendarmerie : sections et brigades de recherche
 
@@ -791,7 +757,6 @@ De même, la direction de la sécurité de proximité de l’agglomération pari
 A ce titre, l’action 18 du plan antistupéfiants prévoit un reporting mensuel pour chacune des trois forces (DNSP, DSPAP et DGGN) comptabilisant les opérations anti-stupéfiants, les heures fonctionnaires consacrées à cette lutte et les amendes forfaitaires délictuelles (AFD) relevées.
 
 <!-- p. 36 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ## 2.4 Les douanes
 
@@ -814,7 +779,6 @@ La direction des enquêtes douanières dispose d'une compétence d'exception en 
 La direction des opérations douanières recherche et recueille le renseignement opérationnel et tout particulièrement celui en provenance de source humaine. Elle met en œuvre des modes d'enquêtes complexes nécessitant le recours aux moyens d'assistance technique spécialisés (interceptions de sécurité, opérations de livraisons surveillées et d'infiltration, liaisons avec les services étrangers pour les domaines de sa compétence ou au titre de la technicité de ses services, synergies avec les services douaniers et les services spécialisés des ministères de l'intérieur et de la défense).
 
 <!-- p. 37 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Elle a en charge la maîtrise et l'exécution d'opérations lourdes nécessitant la mobilisation d'effectifs importants sur la durée ou requérant une expertise particulière dans les modes d'interventions en flagrant délit. Elle assure la permanence opérationnelle. Elle dispose d'une division parisienne et d'un réseau de 9 échelons et de 12 antennes.
 
@@ -839,7 +803,6 @@ Les différents services intervenant aux côtés de l’OFAST ne peuvent pas tou
 Le  temps passé par les agents de voie publique de la police nationale (30 842 agents au 1er février 2023) en matière de lutte contre les trafics de stupéfiants est difficile à estimer, les patrouilles étant par définition multi-missions. Le logiciel de saisie d’activité de la police, qui fonctionne sur une base déclarative, comprend deux code d’activité 100 % stupéfiants (code 1094 : opération / contrôle / recherche de stupéfiants et code 3011 relatif au contrôle des stupéfiants) mais est très loin de couvrir toute l’activité de voie publique de lutte contre les stupéfiants puisqu’il écarte par exemple les contrôles dans les parties communes des immeubles, qui fait l’objet d’un code spécifique. A l’inverse, certaines activités (correspondant par exemple au code 3013: contrôle de vitesse avec interception) peuvent donner lieu à une saisie de produits stupéfiants sans être comptabilisées au titre de la lutte contre les trafics.
 
 <!-- p. 38 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Des estimations ne peuvent être élaborées que sur la base de combinaison d’indicateurs qui à eux seuls ne reflètent qu’une partie de l’activité « stupéfiants ». Ainsi en 2023 l’activité codée «opération / contrôle / recherche de stupéfiants » représente 158 734 heures d’activité sur un total de 22 033 095 heures d’activité de voie publique et 85 647 876 heures d’activité totale de la DNSP, soit 0,05 % du potentiel-heures utilisé, soit encore l’équivalent de 99 ETPT sur l’ensemble du territoire national. Si l’on y ajoute d’autres indicateurs d’activité liés aux stupéfiants, mais débordant sur des formes de délinquance non-spécifiquement « stupéfiants », le total monte à 1 087 424 heures, soit 1,27 % du potentiel total. Enfin, le nouvel indicateur prévu au titre du plan stupéfiant n°2 prévoit d’intégrer en plus l’activité « patrouille anti-délinquance » (code 1113), ce qui porterait à 7 465 806 heures l’activité antistupéfiants, soit 8,72 % du potentiel total.
 
@@ -854,7 +817,6 @@ La gendarmerie nationale estime la part d’activité de lutte contre les trafic
 La gendarmerie estime ne pas pouvoir isoler plus avant cette part spécifiquement « stupéfiants » dans son activité globale, et considère que la part de personnes mises en cause pour des affaires liées aux stupéfiants, soit 16,05 % pour l’année 2023, donne une idée plus juste de l’activité antistupéfiants de la gendarmerie départementale. Appliqué aux effectifs de la gendarmerie départementale (65 447 personnels civils et militaires au 1er janvier 2024), ce ratio donne un chiffre de 10 500 personnels affectés à la lutte contre les trafics.
 
 <!-- p. 39 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 2.5.3 La lutte contre les trafics de stupéfiants représente 38 % du volume horaire des douanes
 
@@ -873,7 +835,6 @@ L’impossibilité actuelle de comptabiliser précisément les moyens dédiés �
 Face à une menace croissante, l’Etat a réagi en adoptant le plan national antistupéfiants et en instaurant une juridiction spécialisée à compétence nationale chargée de la très grande criminalité organisée, la JUNALCO.
 
 <!-- p. 40 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ###### La création en 2019 de la la juridiction nationale de lutte contre la criminalité organisée (JUNALCO)
 
@@ -892,7 +853,6 @@ En octobre 2015, les douanes ont découvert sept tonnes de cannabis dans des cam
 [^25]: 25 La JUNALCO est la JIRS de Paris, mais avec une compétence nationale. 26 Le Garde des sceaux a annoncé, fin avril 2024, sa volonté de créer un parquet national de lutte contre la criminalité organisée (PNACO), à l’instar du parquet national financier, ce qui permettrait notamment de résoudre les conflits de compétence.
 
 <!-- p. 41 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Un commandant a été également mis en cause dans des faits datant de 2013, pour des irrégularités en matière de gestion des sources et de livraisons surveillées. Ce dernier est néanmoins resté chef d’une antenne de l’OFAST jusqu’en 202427.
 
@@ -911,7 +871,6 @@ Ce même article 3 prévoit en outre la circulation des informations entre l’O
 [^27]: 27 Il a été muté dans l’intérêt du service en février 2024, à la suite d’une décision judiciaire. 28 L’analyse des documents de politique transversales démontre qu’en plus des douanes pour lesquels ces données apparaissent de manière constante, sont expressément mentionnés à partir de 2017 pour les services de police et de gendarmerie des indicateurs de performance permettant d’évaluer leur implication dans la lutte contre le trafic de stupéfiants.
 
 <!-- p. 42 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 A la différence de la DGSI dont le positionnement en matière de lutte anti-terroriste est consacré dans les textes, la notion de chef de file, revendiquée par l’OFAST, ne figure pas explicitement dans le décret du 26 décembre 2019. Cependant l’ensemble des acteurs conviennent de son rôle, d’ailleurs expressément rappelé dans le premier plan national de lutte contre les stupéfiants.
 
@@ -928,7 +887,6 @@ A la différence de l’OCTRIS, l’OFAST travaille de concert avec ses partenai
 Sa montée en puissance en tant que service de police judiciaire est également sensible dans le nombre d’ouvertures d’informations judiciaires, qui augmente globalement quoique par à-coups, sur la période 2018-2022. D’autres indicateurs judiciaires de l’office tels que le nombre de gardés à vue, le nombre de procédures judiciaires (incluant notamment le nombre d’informations judiciaires) et le nombre personnes écrouées montrent une activité en hausse, avec un saut notable de ces trois indicateurs dès la création de l’OFAST entre 2020 et 2021 (voir graphique ci-dessous).
 
 <!-- p. 43 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 8 :  Quelques indicateurs d’activité judiciaire impliquant l’OFAST
 
@@ -947,7 +905,6 @@ Le pôle renseignement utilise également les moyens de projection offerts par l
 [^29]: 29 L’OFAST compte 5 officiers de liaison étrangers : 2 pour l’Espagne, 2 pour le Maroc et 1 pour le Sénégal. Le service compte également 2 officiers de liaison français. Par ailleurs, douze officiers de liaison « stupéfiants », sont actuellement présents dans les postes diplomatiques. 30 United nations office on drugs and crime.
 
 <!-- p. 44 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 MAOC-N et a permis, par son action de renseignement, l’interception de 6 340 kg de cocaïne sur deux navires.
 
@@ -962,7 +919,6 @@ Source : Cour des comptes d’après données DGPN - Note : données 2022 (finan
 Des échanges avec les pays producteurs ont également été développés afin d’identifier la menace en amont.
 
 <!-- p. 45 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 2.6.3 Une augmentation notable des effectifs, une dimension interministérielle à améliorer
 
@@ -995,7 +951,6 @@ La création de l’OFAST s’est accompagnée de profonds changements en termes
 * CCD : corps de conception et de direction, CC : corps de commandement, CEA : corps d’encadrement et d’application.
 
 <!-- p. 46 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 La mixité des forces a été étendue par l’apport supplémentaire d’effectifs de gendarmerie (18 % des forces de sécurité), positionnés à tous les niveaux de responsabilité, comme l’a relevé l’inspection générale de l’administration31. Les effectifs de douaniers ont été fortement renforcés, passant de un à sept.
 
@@ -1018,7 +973,6 @@ Les neuf détachements (Bayonne, Grenoble, Montpellier, Mulhouse, Nantes, Perpig
 [^31]: 31 Rapport d’avril 2022 sur l’évaluation des offices centraux de police judiciaire. 32 Des chargés de coopération internationale ou de communication, chargés de mission ou chargés de projets technologiques peuvent également être recrutés en tant que contractuels.
 
 <!-- p. 47 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Au niveau territorial, la répartition des effectifs à affecter aux antennes et détachements est effectuée par les administrations partenaires (gendarmerie et douanes) au cours d’échanges entre autorités de gestion (police, gendarmerie, douanes), par l’intermédiaire de la DNPJ.
 
@@ -1056,7 +1010,6 @@ La mixité entre les forces de sécurité intérieure est nettement inférieure 
 Les douanes sont également très peu présentes, alors qu’en région, les antennes et détachements nécessiteraient une forte coordination interministérielle entre les services locaux.
 
 <!-- p. 48 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Bien qu’ils soient rattachés fonctionnellement à l’OFAST, les moyens humains, budgétaires et logistiques alloués à la mise en œuvre des activités des antennes et regroupements dépendent de leur autorité hiérarchique de rattachement. L’OFAST ne dispose d’ailleurs pas de tableau de bord permettant de suivre ces effectifs. L’office indique par exemple, pour le détachement de Montpellier pourtant créé en 2021, qu’il ne parvient pas à connaître les effectifs avant 2023.
 
@@ -1077,7 +1030,6 @@ Enfin, le pôle renseignement (43 ETP) est chargé de recueillir les renseigneme
 Le partage d’informations entre l’OFAST et les autres administrations souffre toutefois encore d’incomplétudes, en particulier vis-à-vis des services de renseignements du premier cercle du ministère des finances.
 
 <!-- p. 49 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ###### 2.6.3.4 Un dispositif de formation insuffisamment utilisé
 
@@ -1104,7 +1056,6 @@ Bien que l’OFAST soit un service à compétence nationale, il ne dispose pas d
 [^33]: 33 Cf le rapport de la Cour sur les moyens alloués aux missions de police judiciaire. 34 Ce BOP, et plus précisément son unité d’œuvre (UO) pour les services centraux, dépend du programme 176 de la police nationale et relève de la mission sécurités.
 
 <!-- p. 50 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Le budget global de l’office comprend la masse salariale, représentant 95 % du total en 2023, les dépenses de fonctionnement, l’armement et les véhicules (gérés par les services supports du ministère), des financements européens35 ainsi qu’une partie du fonds de concours « police » de la MILDECA (cf. infra).
 
@@ -1134,7 +1085,6 @@ La mise en place en 2023 d’outils de gestion complémentaires permettant un su
 [^35]: 35 En 2020, aucun financement européen n’a été perçu en raison d’une part du départ de l’agent disposant des compétences nécessaires en matière de gestion de projets et de financements européens et de la crise sanitaire d’autre part. 36 En 2023, 2 % représentent des heures supplémentaires.
 
 <!-- p. 51 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ###### 2.6.4.2 Les fonds versés par la MILDECA
 
@@ -1149,7 +1099,6 @@ Un grand nombre des projets financés porte sur de l’acquisition de matériels
 [^37]: 37 « Les moyens affectés aux missions de police judiciaire », Cour des comptes, mai 2023.
 
 <!-- p. 52 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 <!-- tableau id=p052-t108 pages=52 -->
 - **Titre** : Tableau n° 4 : Montant du fonds de concours issu du trafic de stupéfiants en M€
@@ -1176,7 +1125,6 @@ Le pourcentage du fonds de concours attribué à la police et perçu par l’OFA
 Pour sa part, le ministère de la justice consacre les crédits qui lui sont attribués par ce fonds à la prévention des consommateurs à risque et à la récidive pour les personnes placées sous main de justice (objectif 4 du plan national de lutte contre les trafics de stupéfiants) et à des séminaires organisés au sein des juridictions avec des acteurs variés, tels que les banques (pour le blanchiment), l’éducation nationale ou des médecins. De nombreux projets servent par ailleurs à doter les juridictions en matériel de visio-conférence.
 
 <!-- p. 53 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 De manière générale, il conviendrait que l’échelon central de l’OFAST dispose d’informations consolidées sur l’ensemble de ses moyens matériels et humains. Ces éléments sont en effet indispensables pour lui permettre d’assurer son rôle de chef de file dans la lutte contre le trafic de stupéfiants.
 
@@ -1195,7 +1143,6 @@ Ce réseau est piloté par la CROSS nationale, située au sein du pôle renseign
 En outre, des CROSS thématiques, portuaires et aéroportuaires ont été instituées afin de mettre en place une coordination propre à ces secteurs.
 
 <!-- p. 54 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Carte n° 1 :  Cartographie du réseau des CROSS
 
@@ -1212,7 +1159,6 @@ D’un effectif dépassant rarement quatre personnes, les CROSS sont encore en p
 Les relations intra-réseau montrent des pratiques de coordination disparates, certaines CROSS mettant systématiquement en copie la CROSS nationale chaque fois qu’une autre CROSS ou antenne est sollicitée, d’autres non. Il serait souhaitable que ces pratique fassent l’objet d’une harmonisation.Un système d’information (« outil des CROSS ») doit également être créé pour fluidifier ce partage de renseignements entre les CROSS entre elles et à destination de la CROSS nationale.
 
 <!-- p. 55 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Une réelle étanchéité existe entre la circulation des informations sur le terrain et celles remontant à l’OFAST central, qui n’a accès qu’aux informations de plus haut niveau. Un projet de doctrine rédigé en 2023 sur les co-saisines et non encore validé à ce jour précise les cas dans lesquels les services de police judiciaire doivent aviser l’OFAST d’une enquête en cours : implication d’une cible d’intérêt prioritaire, d’une compromission d’un agent public ou privé, d’une sortie portuaire ou aéroportuaire, d’un trafic international de stupéfiants, affaire d’envergure dans laquelle intervient la mise en œuvre de techniques spéciales d’enquête complexes (infiltration, substitution, repenti), ou toute affaire susceptible d’avoir un retentissement médiatique relayé au niveau national. Or tous ces cas ont en commun de ne concerner la plupart du temps que des enquêtes d’envergure internationale.
 
@@ -1237,7 +1183,6 @@ Avec un effectif de 200 personnes en 2024, le CITCO a, en matière de stupéfian
 Le CITCO n’a pas, contrairement à l’OFAST, de rôle d’investigation opérationnel Son rôle est d’abord un rôle de déconfliction et de coordination entre services.. Il dispose pour ce faire de bases de données centralisées, en matière de transport aérien mais aussi de location de voitures et d’hôtellerie (ce qui n’existe pas en France).
 
 <!-- p. 56 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Le CITCO est également le point de contact en matière d’octroi de financements européens antidrogues (12 M€ pour 2023) vis-à-vis des différents services, cet octroi se faisant au prorata de la façon dont ces services partagent les informations.
 
@@ -1258,7 +1203,6 @@ Le renseignement occupe une place centrale la lutte contre le trafic de stupéfi
 [^38]: 38 Créée par la loi n° 2007-1443 du 9 octobre 2007, la délégation parlementaire au renseignement (DPR), qui avait initialement, pour seule mission « de suivre l'activité générale et les moyens des services spécialisés à cet effet placés sous l'autorité des ministres chargés de la sécurité intérieure, de la défense, de l'économie et du budget », a vu ses prérogatives sensiblement augmentées par la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale. La loi n° 2015-912 du 24 juillet 2015 relative au renseignement,a augmenté son pouvoir d’information.
 
 <!-- p. 57 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 La stratégie nationale du renseignement (SNR)39 établie et publiée par la commission nationale du renseignement et de la lutte contre le terrorisme (CNRLT) en 2019, soulignait déjà le besoin de renforcement du renseignement pour lutter contre la criminalité organisée.
 
@@ -1277,7 +1221,6 @@ Conscient de l’importance du renseignement criminel, l’OFAST, se distinguant
 [^39]: 39 La stratégie nationale du renseignement, prévue par la loi du 18 décembre 2013, constitue la feuille de route du renseignement. Elle s’adresse aux services spécialisés du renseignement parmi lesquels la DNRED, TRACFIN, la DGSE, la DGSI et aux services de renseignement mentionnés à l’article L. 811-4 du code de la sécurité intérieure. 40 Arrêté du 5 avril 2024 pris en application de l'article L. 861-2 du code de la sécurité intérieure et fixant la liste des services pouvant faire usage d'une identité d'emprunt ou d'une fausse qualité.
 
 <!-- p. 58 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Au sein de la police, le service d’information, de renseignement et d’analyse stratégique sur la criminalité organisée (SIRASCO) a vocation à réaliser des analyses tranversales et à agréger des données sur les agissements de groupes criminels étrangers identifiés. Créé en 2009, le SIRASCO dispose d’antennes territoriales depuis 2013 et est représenté au sein des offices qui n’ont pas, comme l’OFAST, leur propre pôle de renseignement.
 
@@ -1298,7 +1241,6 @@ Recommandation n°4 (CNRLT) : Renforcer la coordination du renseignement crimine
 Destinés à renforcer les services d’enquête saisis, tant les brigades de recherches et d’intervention dépendant de l’office central de lutte contre le crime organisé (OCLCO) que les unités d’investigation crées en septembre 2023 pour lutter contre la criminalité organisée, contribuent à la lutte contre le trafic de stupéfiants. L’apport de ces brigades agissant au profit des services d’investigations apparaît utile.
 
 <!-- p. 59 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ###### 2.7.2.1 L’office central de lutte contre le crime organisé
 
@@ -1321,7 +1263,6 @@ Ses enquêteurs se déplacent sur le territoire national pour apporter « un sou
 Ce dispositif a été adapté par chacune des forces de sécurité : direction générale de la gendarmerie nationale, direction générale de la police nationale et préfecture de police de Paris. Ainsi l’unité d’investigation nationale de la gendarmerie nationale, créée le 18 décembre 2023 et dont la doctrine d’emploi demeure en cours d’élaboration, est entrée par anticipation en fonction, avec les effectifs de la section de recherche de Paris, le 26 septembre 2023. 30 agents, dont des personnels spécialisés en matières financière et cyber, la composent depuis septembre 2024.
 
 <!-- p. 60 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Selon la direction générale de la police nationale, trois critères relatifs à la dégradation sécuritaire d’une circonscription41 président à l’intervention locale de l’UIN. Son action porte à titre principal sur les dossiers de grande délinquance organisée et de manière plus particulière sur les trafics de stupéfiants. Sollicitée par la hiérarchie locale, l’unité n’intervient que de manière temporaire et peut être co-saisie avec le service local par le magistrat instructeur. Son intervention s’achève avec les interpellations envisagées et elle n’a pas vocation à accompagner les enquêteurs locaux dans l’exploitation des pièces d’exécution de la commission rogatoire.
 
@@ -1334,7 +1275,6 @@ Si les premiers résultats de ce nouveau service montrent la pertinence d’une 
 [^41]: 41 L’UIN a vocation à intervenir sur d’autres circonscriptions et quartiers, en fonction de trois critères principaux : • en réaction immédiate à des événements criminels et délictuels locaux graves tels que des règlements de comptes multiples ou des violences urbaines d’ampleur ; • par des remontées d’informations ou de situation de la part des services territoriaux à l’unité ; • par le travail de prospective opéré par l’unité dans l’objectif de mener une action de police judiciaire en réaction à la dégradation progressive de la situation sécuritaire d’une circonscription. 42 Du 20 septembre au 31 janvier et compte tenu des congés de la Toussaint au cours desquels aucun déplacement n’a eu lieu.
 
 <!-- p. 61 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 2.7.3 Des systèmes d’information restant à moderniser
 
@@ -1353,7 +1293,6 @@ Deux cas de figure sont donc possibles :
 -soit la mise en œuvre du FAST est plus complexe et plus longue que prévue, ce qui implique une utilisation prolongée du FNOS. Dans cette hypothèse, ce dernier doit faire l’objet d’une mise en conformité. Une refonte complète de l’outil actuel a en effet déjà été engagée et aurait dû aboutir au cours de l’année 2023. Les travaux portaient notamment sur le développement technique de la future application, la déclaration juridique du nouvel outil et son homologation au regard des règles relatives à la sécurité des systèmes d’information (SSI). S’agissant de la conformité juridique, le FNOS intéresse la sécurité publique et a pour objet la prévention, la recherche, la constatation ou la poursuite des infractions pénales, il doit donc être autorisé par arrêté du ou des ministres compétents, pris après avis motivé et publié de la Commission nationale de l'informatique et des libertés (CNIL) ; - soit le FAST est d’ores et déjà utilisé par les services, il faut donc procéder dans les meilleurs délais à sa mise en conformité légale (publication d’un acte règlementaire et réalisation d’une analyse d’impact pour la protection des données) et abroger l’arrêté portant autorisation du FNOS.
 
 <!-- p. 62 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Ces fichiers étant mis en œuvre conjointement par la police nationale, la gendarmerie nationale et la direction générale des douanes et des droits indirects, il appartient donc à la DGDDI en lien avec le ministère de l’intérieur de procéder à leur mise en conformité légale.
 
@@ -1374,7 +1313,6 @@ Les acteurs participant à la lutte contre le trafic de stupéfiants ont des niv
 L’appréciation du temps dévolu à la lutte contre les stupéfiants par l’OFAST et le CROSS est évidente puisque l’ensemble de leurs agents y participent pleinement. Pour les autres acteurs centraux, une estimation a été établie en fonction des données disponibles (cf. 2.1. supra) et est détaillée ci-dessous. Evaluer le temps que les acteurs périphériques consacrent à la lutte contre les stupéfiants est une entreprise difficile, le manque d’indicateurs consolidés rendant toute projection peu fiable par nature. Le tableau ci-dessous reporte donc, entre parenthèses, les effectifs totaux de ces services.
 
 <!-- p. 63 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 <!-- tableau id=p063-t101 pages=63 -->
 - **Titre** : Tableau n° 5 : Estimation de la part d’activité « stupéfiants » des forces de sécurité intérieure
@@ -1416,7 +1354,6 @@ L’appréciation du temps dévolu à la lutte contre les stupéfiants par l’O
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ###### Précisions méthodologiques :
 
@@ -1431,7 +1368,6 @@ Les BRI, l’UIN et les GIR n’ont pas d’agents spécifiquement consacrés au
 La part de la gendarmerie est obtenue, d’une part, en comptabilisant l’UIN (30 ETPT) et, d’autre part, en appliquant la part horaire d’activité consacrée à la lutte contre les trafics de stupéfiant (10 %) aux effectifs des unités territoriales (65 447 ETPT), soit 6 545 ETPT. De même, la contribution de la douane est calculée en appliquant la part horaire d’activité consacrée à la lutte contre les trafics de stupéfiants (38 %) aux effectifs de la branche surveillance (8 041 ETPT), qui est chargée des missions de lutte contre les trafics sur le terrain.
 
 <!-- p. 65 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 10 :  Répartition par acteur des effectifs consacrés à la lutte contre le trafic de
 
@@ -1472,7 +1408,6 @@ En se limitant aux seules directions directement impliquées dans la lutte contr
 Ainsi, la DGPN chiffre à 793,45 M€ son effort, soit 6 % des crédits de son programme budgétaire, et la DGGN, à 243,71 M€, soit 2 % des crédits ouverts en 2024. Outre la différence notable entre ces deux directions qui investissent un nombre similaire d’agents dans cette lutte, ces montant prennent aussi en compte les actions de prévention, de formation, de contrôle des débits de boisson ou de contrôle des infractions liées à l’alcoolémie et à la législation sur les médicaments. De même, les 754,27 M€ avancés par la DGDDI (44 % de ses crédits) incluent l’effort de lutte contre la contrebande de tabac et contre le financement du terrorisme. Par contre, ils n’intègrent pas les 20,01 M€ consacrés à la mobilisation des outils du renseignement au service des missions douanières.
 
 <!-- p. 66 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Un chiffrage précis de la dépense afférente à la lutte contre les trafics de stupéfiants nécessiterait des indicateurs fiables et précis qui font actuellement défaut. En leur absence, le coût de cette politique peut être estimé à 1,8 Md€.
 
@@ -1489,7 +1424,6 @@ La modernisation des systèmes d’information s’est poursuivie avec l’ouver
 Environ 6 % du total des forces de sécurité (police, gendarmerie, douanes) travailleraient quotidiennement à la lutte contre les trafics de stupéfiants. L’application de ce ratio aux budgets des trois forces donne un coût budgétaire de cette politique estimé à 1,8 Md€.
 
 <!-- p. 67 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 # 3 UNE PRIORITE GOUVERNEMENTALE AUX RESULTATS ENCORE INEGAUX
 
@@ -1510,7 +1444,6 @@ Des seuils plafonds ont été définis au delà desquels l’AFD laisse place à
 L’évolution des AFD en matière de stupéfiants montre une progression régulière.
 
 <!-- p. 68 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 11 : Nombre d’AFD « stupéfiants » relevées
 
@@ -1532,7 +1465,6 @@ L’entrée en vigueur du dispositif a été suivie d’une diminution de moiti�
 Depuis leur généralisation, le nombre d’amendes forfaitaires prononcées augmente progressivement au détriment des procédures traditionnelles. La Préfecture de police indique, d’ailleurs, que le nombre d’AFD dressées pour la consommation de stupéfiants à Paris a augmenté de 76 % entre 2022 et 2023.
 
 <!-- p. 69 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 En dépit des critiques qui ont pu être formulées sur la mise en œuvre de cette procédure43, le faible taux de contestation des AFD « stupéfiants » (2,2 % contre 4,6 % pour l’ensemble des infractions relevées par procès-verbal électronique et 13,6 % pour les AFD routières) tend à confirmer la bonne acceptation sociale de la mesure.
 
@@ -1551,7 +1483,6 @@ En tant que chef de file de la lutte antistupéfiants, l’OFAST a été chargé
 [^43]: 43 Cf. la décision du 31 mai 2023 de la Défenseur des droits recommandant de mettre fin à la procédure d’amende forfaitaire délictuelle.
 
 <!-- p. 70 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Le bilan du plan apparaît mitigé, d’autant que son suivi à haut niveau a été interrompu à l’été 2022.
 
@@ -1570,7 +1501,6 @@ Deux actions du plan national portaient sur l’identification et la lutte contr
 Une première cartographie a été réalisée en décembre 2020 de façon manuelle par les CROSS et continuellement actualisée de la même façon jusqu’à la mise en place en mai 2022, d’un logiciel ad hoc, CARTOFAST. Depuis cette date, l’état de chaque point de deal répertorié peut être actualisé en temps réel par chaque CROSS et par les remontées de terrain des forces de sécurité avec une chaîne de validation où interviennent l’antenne OFAST dont relève la CROSS puis la CROSS nationale. Les directions départementales de la police nationale et les groupements de gendarmerie peuvent également créer dans l’outil des points de deal qui sont ensuite validés selon la même procédure .
 
 <!-- p. 71 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 3.3.1 Une chute de 25 % en deux ans du nombre total de points de deal et des effets immédiats dans les grandes métropoles
 
@@ -1583,7 +1513,6 @@ Source : OFAST
 La baisse est encore plus accusée dans les grandes métropoles (Grenoble, Nantes, Paris, Lyon, Toulouse, Lille, Marseille), avec une chute de 40 % entre le premier trimestre 2021 et le deuxième trimestre 2023.
 
 <!-- p. 72 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 14 :  Evolution du nombre de points de deal sur quelques grandes villes
 
@@ -1600,7 +1529,6 @@ Ce phénomène d’essoufflement peut être expliqué par plusieurs raisons : ma
 Cette stratégie de harcèlement a connu un regain d’activité sous des formes plus spectaculaires depuis la fin de l’année 2023, avec le lancement d’opérations baptisées « place nette », consistant à mobiliser de forts moyens de police et de gendarmerie afin de contrôler les parties communes et les caves d’immeubles, de rechercher des caches d’armes et de stupéfiants, de sécuriser les transports en commun et de procéder le cas échéant à des arrestations. Des opérations de ce type ont eu lieu à Nantes, Saint-Nazaire, Rennes, Montargis, Marseille et dans la métropole lilloise. Ainsi 53 opérations « place nette » ont été entreprises dans l’agglomération parisienne depuis janvier 2024, selon la préfecture de police de Paris, permettant outre l’interpellation de 362 individus, la saisie de 584 kilogrammes de cannabis, de 6,5 kilogrammes de cocaïne, de 1,8 M€ en numéraires et de 47 armes à feu.
 
 <!-- p. 73 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Si cette stratégie de « pilonnage » génère des résultats à court terme et contribue à la sécurisation de l’environnement, elle ne semble pas efficace dans la durée et devrait laisser place à de nouvelles formes d’action plus continues. La police marseillaise a par exemple mis en place fin 2022 une stratégie dite de « présence policière coordonnée » dans laquelle les différents services se relaient en permanence dans les zones touchées par les trafics. Ce type de stratégie pourrait être déployé à plus grande échelle.
 
@@ -1619,7 +1547,6 @@ Cette déclinaison limitée est en contradiction avec la priorité donnée à la
 Le nombre d’agents de la DNPJ spécialisés dans la lutte anti-blanchiment,  répartis entre l’OFAST, l’OCRGDF et l’OCLCIFF, n’a pas suivi le mouvement de renforcement annoncé de la lutte antistupéfiants.
 
 <!-- p. 74 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 15 :   Nombre d’enquêteurs spécialisés dans la lutte anti-blanchiment au sein des
 
@@ -1638,7 +1565,6 @@ La circulaire du 22 mai 2022 souligne la vocation des GIR d’être mis à la di
 [^44]: 44 Rapport d’information déposé en application de l’article 146 du règlement par la commission des finances, de l’économie générale et du plan sur les groupes d’intervention régionaux (GIR) et présenté par M. Marc le Fur, 1er octobre2023.
 
 <!-- p. 75 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 La lutte contre le trafic de stupéfiant est une priorité des GIR, conformément à la recommandation 25 du plan de lutte contre le trafic de stupéfiants. Leur travail sur le blanchiment des trafics, le blanchiment présumé, la non justification de ressources est essentiel.
 
@@ -1651,7 +1577,6 @@ Source : data.gouv.fr Les profits des trafics de stupéfiants sont quasi exclusi
 Fin 2023, 18 GIR étaient placés sous la tutelle de la direction générale de la police nationale et quatre d’entre eux rattachés à la préfecture de police de Paris. 16,35 % de leurs procédures en cours concernaient des faits de trafic de stupéfiants (6 % pour la préfecture de police). Les 15 GIR dirigés par la gendarmerie consacraient 19 % de leurs travaux à des enquêtes portant sur des trafics de stupéfiants. Cette part a cru sensiblement en 2023,  mais elle pourrait encore augmenter. Face à la dégradation de la situation et à l’aggravation du trafic et de la criminalité qui l’accompagne, un GIR a été créé à Nîmes le 2 janvier 2024. Il est composé de quatre fonctionnaires de police, d’un agent des impôts et d’un douanier, dans l’attente de l’affectation de deux militaires de la gendarmerie.
 
 <!-- p. 76 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Lors du comité interministériel de lutte contre les stupéfiants du 28 mai 2021, des marges de progrès étaient mises en évidence, notamment sur le travail d’initiative et l’appui à la détection des trafics.
 
@@ -1676,7 +1601,6 @@ Son atteinte est évaluée par deux indicateurs portant spécifiquement sur la l
 [^45]: 45 Les moyens affectés aux missions de police judiciaire, Cour des comptes, observations définitives, 2023.
 
 <!-- p. 77 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 16 : Suivi des indicateurs budgétaires relatifs à l’objectif « lutter contre la
 
@@ -1745,7 +1669,6 @@ Graphique n° 17 : Répartition des saisies effectuées en 2022 par service et p
 Source : Cour d’après données OFAST. Note : MN : Marine nationale.
 
 <!-- p. 78 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 L’augmentation annuelle des saisies de stupéfiants peut rendre compte autant d’une plus grande efficacité du dispositif répressif que d’une pénétration croissante des stupéfiants en France. Le niveau de saisies de stupéfiants est en revanche un indicateur pertinent pour évaluer l’atteinte financière portée à un groupe criminel.
 
@@ -1764,14 +1687,12 @@ La « doctrine applicable à la réforme de l’organisation et du fonctionnemen
 La préservation des moyens humains dévolus à la lutte contre la criminalité organisée est indispensable à l’atteinte des objectifs en matière de lutte contre les narco-trafics.
 
 <!-- p. 79 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Graphique n° 18 :  Schéma simplifié de l’organisation de la police nationale (2024)
 
 Source : Police nationale, 2024
 
 <!-- p. 80 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 ##### 3.5.3 Des annonces qui doivent être rapidement concrétisées et formalisées dans un plan national
 
@@ -1790,7 +1711,6 @@ L’unité de renseignements « cyberdouane » créé en 2009 consacre par exemp
 Dès août 2020, l’OFAST a créé une cellule « cyber » chargée d’évaluer et d’orienter la diffusion par la CROSS nationale des signalements recueillis par la plateforme d'harmonisation, d'analyse, de recoupement et d'orientation des signalements (PHAROS)46 et de diligenter des enquêtes sur les réseaux de trafiquants recourant au darknet. Le comité interministériel de lutte contre les stupéfiants du 2 mars 2022 soulignait pour la police et la gendarmerie la « nécessité de repenser la riposte opérationnelle qui doit investir davantage les réseaux sociaux » face au développement de ces pratiques.
 
 <!-- p. 81 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Instruit par l’expérience marseillaise de création d’un pôle « cyber » chargé de détecter et de suivre les comptes activés sur les réseaux sociaux par les trafiquants locaux, l’OFAST souhaite développer des compétences pour recueillir du renseignement et utiliser deux dispositifs prévus par le code de procédure pénale : l’enquête sous pseudonyme et le « coup d’achat ».
 
@@ -1805,7 +1725,6 @@ Alors que PHAROS a émis des signalements, aucune donnée n’a pu être communi
 [^46]: 46 PHAROS est une plateforme destinée à traiter tous les contenus illicites publics présents sur Internet ou sur les réseaux sociaux, comptant 50 effectifs, dont aucun n’est spécifiquement chargé de la lutte contre le trafic de stupéfiants.
 
 <!-- p. 82 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Tableau n° 6 :  Signalements réalisés par PHAROS relatifs au trafic de stupéfiants
 
@@ -1836,7 +1755,6 @@ La lutte contre la corruption passe par la mise en place d’une action intermin
 L’intérêt pour les groupes criminels d’accéder aux informations détenues dans les fichiers des services d’investigation les pousse également à repérer la vulnérabilité de jeunes agents, susceptibles d’être fragilisés par une situation particulière ou d’être en situation d’isolement administratif. L’existence d’une dizaine de dossiers révélant la compromission de fonctionnaires de police avec des trafiquant montre la nécessité de pouvoir détecter en amont des consultations illicites de fichiers. L’intelligence artificielle pourrait ici apporter une contribution importante en matière de repérage.
 
 <!-- p. 83 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Enfin, parce qu’ils sont des intervenants directs dans la chaîne logistique internationale, les douaniers sont particulièrement vulnérables. Très peu de cas de corruption ont été identifiés selon la direction générale des douanes et droits indirects. Ce constat est confirmé par un audit de l’inspection des douanes, qui présente cependant cette administration comme ayant une « fragilité systémique » et qui invite à la mise en place de mesures préventives (renforcement de la culture anti-corruption, capitalisation sur l’organisation du travail et détection et traitement des suspicions).
 
@@ -1857,7 +1775,6 @@ La mise en place d’un système harmonisé de sécurisation vidéo des emprises
 Dans son bilan de l’année 2022 le ministère de l’intérieur annonçait que « La douane, le ministère des transports (DGITM), l’OFAST, l’Autorité judiciaire, le Secrétariat général de la mer, et les autorités préfectorales mettent en oeuvre une démarche de sécurisation des plateformes logistiques françaises et particulièrement les terminaux conteneurs. Cette démarche vise à améliorer la protection des enceintes logistiques contre les infiltrations criminelles, tout en renforçant la capacité de contrôle des services douaniers au sein de terminaux portuaires. À cet effet, un plan inédit d’équipements des ports est conduit, visant au déploiement à compter de 2024 de scanners mobiles dans les principaux ports, notamment au Havre, à Marseille, à Dunkerque, à Saint-Nazaire ainsi qu’aux Antilles ».
 
 <!-- p. 84 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Afin de définir une stratégie claire de lutte contre le trafic de stupéfiants, toutes les annonces et les projets évoqués au fil des derniers mois devraient s’inscrire dans un plan national formalisé. A la différence du précédent, ce nouveau plan, pour être mené à bien, devrait être suivi de manière resserrée et porté fortement par les décideurs dans la durée.
 
@@ -1878,7 +1795,6 @@ Ces constats critiques sont partagés par nombre d’observateurs. Ainsi, dans s
 [^47]: 47 Economie de la drogue, nouvelle édition, Editions la découverte Paris 2006.
 
 <!-- p. 85 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 Si la création de l’OFAST, en tant que service opérationnel, a amélioré tant les capacités d’analyse sur l’état de la menace que la coordination des actions, la lutte contre le phénomène criminel généré par le trafic de stupéfiants appelle un renforcement du pilotage stratégique du même niveau que celui mis en œuvre en matière de lutte anti-terroriste.
 
@@ -1899,7 +1815,6 @@ Face à la gravité de la menace que représente la croissance du narcotrafic le
 Si le nouveau plan de lutte contre le trafic de stupéfiants n’a pas encore été finalisé, des annonces importantes ont été faites : il importe de les formaliser et de les hiérarchiser afin de définir une stratégie claire et coordonnée. En effet, le pilotage et la coordination de ces actions au plus haut niveau demeurent un enjeu essentiel de cette politique.
 
 <!-- p. 86 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 <!-- tableau id=p086-t144 pages=86 -->
 - **Titre** : ANNEXES
@@ -1913,7 +1828,6 @@ Si le nouveau plan de lutte contre le trafic de stupéfiants n’a pas encore é
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 #### Annexe n° 1. Glossaire
 
@@ -1964,7 +1878,6 @@ SNRP : service national du renseignement pénitentiaire
 UO : unité d’œuvre
 
 <!-- p. 88 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 #### Annexe n° 2. Liste des principaux stupéfiants
 
@@ -1985,14 +1898,12 @@ Parmi les produits psychoactifs, certains sont d’origine naturelle (comme le c
 On distingue parmi les nouveaux produits de synthèse trois catégories : les cannabinoïdes de synthèse (lesquels sont parfois incorporés dans des produits non classés comme stupéfiants et autorisés à la vente, notamment ceux à base de cannabidiol (CBD), les cathinones de synthèse et les opioïdes de synthèse (dont certains comme la méthadone ou la codéine sont des médicaments détournés de leur usage).
 
 <!-- p. 89 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 #### Annexe n° 3. Exemple de schéma de blanchiment
 
 Source : rapport du Sénat sur le narcotrafic en France – 07 mai 2024.
 
 <!-- p. 90 -->
-<!-- entete-page: L’OFAST ET LES FORCES DE SÉCURITÉ INTÉRIEURE AFFECTÉES À LA LUTTE CONTRE LES TRAFICS DE STUPÉFIANTS -->
 
 #### Annexe n° 4. Organisation des antennes et détachements OFAST
 

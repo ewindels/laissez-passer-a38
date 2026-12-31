@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION JUSTICE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION JUSTICE 3 -->
 
 # Mission
 
@@ -58,7 +56,6 @@ errata: []
 ## Compte de commerce 909 – Régie industrielle des établissements pénitentiaires
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION JUSTICE 5 -->
 
 ## Sommaire
 
@@ -84,7 +81,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION JUSTICE 7 -->
 
 # Synthèse
 
@@ -103,7 +99,6 @@ L’exécution budgétaire présente un solde significatif d’autorisations d�
 De plus, la Cour relève que le solde d’autorisations d’engagement du programme 101-Accès au droit et à la justice, négatif de 63 M€, aurait pu être évité si le ministère, faute de pouvoir les reprendre sous forme d’engagement juridique, avait procédé au recyclage progressif des réservations de crédits dont il a bénéficié en début d’exercice, conformément aux bonnes pratiques budgétaires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 S’agissant plus particulièrement des dépenses de santé des détenus, la Cour observe la réduction progressive du montant de la dette accumulée par le ministère à l’égard des établissements de santé et de l’ACOSS. Cependant, comme en 2010 et les exercices précédents, la budgétisation initiale est systématiquement sous-évaluée, en dépit d’une définition réglementaire des modalités de liquidation des cotisations dues à l’ACOSS et du caractère obligatoire du versement. La couverture complète des montants dus n’est assurée qu’à la faveur de redéploiements internes. La Cour recommande en conséquence d’améliorer la sincérité de la programmation sur ce point.
 
@@ -116,7 +111,6 @@ Il est également relevé des erreurs d’imputations des subventions pour charg
 La Cour a choisi pour l’exercice 2011 de porter une attention particulière sur les opérateurs. Leur poids reste limité au ministère de la justice puisqu’ils représentent moins de 1 % des crédits comme des emplois. Ce poids est du reste en diminution progressive depuis cinq ans. Dans ce contexte néanmoins, deux opérateurs distincts, l’Agence pour l’immobilier de la justice (APIJ) et l’Etablissement public du palais de justice de Paris (EPPJP) exercent des missions identiques, avec des moyens communs et ne diffèrent que par la composition de leurs conseils d’administration. Il est permis de s’interroger sur le maintien assumé d’une coexistence dont il n’est pas démontré qu’elle apporte un gain d’efficience.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION JUSTICE 9 -->
 
 La diminution des dépenses fiscales n’est qu’apparente puisque la suppression de l’application d’un taux de TVA réduit aux prestations d’aide juridictionnelle se traduit par une compensation budgétaire à due concurrence. Il est par ailleurs relevé que les effets incitatifs ou économiques de la dépense fiscale restante, consistant à accorder une franchise de TVA aux avocats dont le chiffre d’affaires ne dépasse pas 41 700 € (contre 32 100€ pour les prestataires de service de droit commun), ne sont pas connus.
 
@@ -127,7 +121,6 @@ La rigidification budgétaire, déjà observée depuis les trois derniers exerci
 Enfin, s’il est noté que toutes les directions à réseau organisent un dialogue de gestion structuré avec les services déconcentrés et que, globalement, les indicateurs de performance reflètent avec fidélité une partie significative de l’activité du ministère, l’articulation entre l’examen des objectifs et des résultats de performance avec la construction budgétaire reste encore faible. Par ailleurs, il serait souhaitable que l’indicateur retenu pour qualifier le programme 107 reflète l’action effective de l’administration pénitentiaire, le taux d’aménagement de peine ne paraissant pas le plus probant en la matière.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -142,7 +135,6 @@ La Cour formule cinq recommandations principales au titre de l’exercice 2011 :
 − Définir un indicateur pertinent reflétant l’action du service pénitentiaire.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION JUSTICE 11 -->
 
 # Introduction
 
@@ -161,7 +153,6 @@ Ce dernier programme est cependant mis en œuvre au plan local par le réseau de
 En 2012, l’organisation du périmètre des programmes connaît également des évolutions sans que le périmètre de la mission elle-même n’évolue. La mission Justice voit ainsi la création du programme 335-Conseil supérieur de la magistrature. Elle traduit dans l’organisation budgétaire du ministère le renforcement de l’indépendance du CSM consacrée par la loi constitutionnelle du 23 juillet 2008 et la loi organique du 22 juillet 2010. Le programme ainsi créé est doté de 3,52 M€ de CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 De plus, conformément à une recommandation de la Cour en ce sens, le nombre de budgets opérationnels de programme rattachés aux programmes 101 et 166 est ramené de 30 à 10 afin de faire globalement coïncider la cartographie budgétaire des services judiciaires avec celle de l’administration pénitentiaire et de la protection judiciaire de la jeunesse. Seule l’Ile-de-France, dotée de deux BOP distincts dans le programme 166, fait exception à ce rapprochement.
 
@@ -176,7 +167,6 @@ La mission finance cinq opérateurs, dont le poids rapporté à celui de la miss
 Le ministère conduit les mutations importantes que sont la réforme de la carte judiciaire, le vote de la loi pénitentiaire et le recentrage des missions de la protection judiciaire de la jeunesse vers l’encadrement des mineurs délinquants. Elles se poursuivent par la restructuration du parc immobilier judiciaire et pénitentiaire (fermeture de 9 000 places vétustes et ouverture de 14 000 nouvelles places) doublée d’un renforcement substantiel des effectifs dédiés à la surveillance des établissements.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE 13 -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -215,15 +205,12 @@ Le ministère conduit les mutations importantes que sont la réforme de la carte
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE 13 -->
 
 [^1]: 1 Extractions issues de Chorus. La consommation négative des AE sur le programme 101 s'explique par un retrait d'AE sur lequel il est revenu p. 27 de la présente note.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 2 - Comparaison 2011 / 2010 et position par rapport à la norme de dépense
 
@@ -242,7 +229,6 @@ Entre 2010 et 2011, plusieurs changements de périmètre, d’inégale importanc
 Le plus significatif concerne le transfert progressif au programme 107-Administration pénitentiaire, de la responsabilité des extractions judiciaires incombant auparavant aux gendarmes et fonctionnaires de police (rattachés à la mission Sécurité). Ce transfert couvre, en 2011, 200 emplois pour un coût en titre 2 de 9,60 M€ et hors titre 2 de 2,54 M€.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION JUSTICE 15 -->
 
 Dans le sens inverse et de manière plus modeste, la réforme de la procédure de naturalisation se traduit par le transfert au programme 307-administration territoriale, de 28 équivalents temps pleins travaillés (ETPT) évalués à 1,19 M€ et d’une dotation hors tire 2 à hauteur de 110 000 €.
 
@@ -261,7 +247,6 @@ Enfin, l’action sociale des auditeurs de justice est rattachée à l’action 
 Le ministère n’a, par ailleurs, connu aucune modification du périmètre des dépenses non prévue au PLF. 2 Instituts médico-légaux et unités médicales judiciaires
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 D’une façon générale, les modifications opérées n’ont d’incidence que sur les budgets concernés mais n’ont pas d’impact sur la dépense totale du budget de l’Etat.
 
@@ -292,7 +277,6 @@ Le ministère a fondé la construction budgétaire 2011 sur la stabilité du nom
 [^3]: 3 En effet, les agents non titulaires non indicés étaient auparavant décomptés en rapportant leur rémunération brute à la valeur moyenne ministérielle brute des ETPT indicés. Ils compteront désormais chacun pour 1 ETPT. Leur rémunération étant, en masse globale, inférieure à la moyenne ministérielle, le calcul sur la base des emplois effectifs entraîne une augmentation mécanique du plafond.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION JUSTICE 17 -->
 
 Le ministère prévoyait par ailleurs un rétablissement de crédits relatif aux avances faites par l’Etat au titre de l’aide juridictionnelle de 13 M€ que la Cour jugeait ambitieux à l’occasion de la NEB 2010.
 
@@ -313,7 +297,6 @@ Le décret n° 2011-810 du 6 juillet 2011 a revu le barème de rétribution de l
 [^5]: 5 Le montant qui s’élevait initialement 8,84 € a été réévalué à 13 € en novembre 2011 et représente environ 2 % du coût moyen d'une mission d'AJ.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 3,9 M€ compte tenu du décalage entre le la naissance du droit et le versement effectif.
 
@@ -340,7 +323,6 @@ Le projet de loi de finances pour 2011 intègre également un débasage de 17 M�
 A la prévision d’exécution 2010 hors CAS ainsi retraitée, étaient ajoutés à titre principal, un schéma d’emploi financé à hauteur de 18,7 M€, des mesures générales pour 4 M€, des mesures catégorielles pour 6,2 M€ et des primes de restructuration de service pour 1 M€ ; 6,2 M€ de titre 2 hors CAS supplémentaires résultaient du transfert au titre des transfèrements judiciaires.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION JUSTICE 19 -->
 
 Enfin, pour tenir compte en particulier de l’évolution du taux du CAS pensions, la dotation correspondante passait de 524 M€ en loi de finances pour 2010 à 583 M€ en 2011.
 
@@ -365,7 +347,6 @@ De plus, la dotation dédiée à l’investissement immobilier pour 2011 a été
 S’agissant du programme 107, la dotation de fonctionnement courant a été fixée à 591,5 M€. La légère hausse constatée par rapport à la
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 LFI 2010 est destinée à couvrir le financement des aménagements de peine (483 placements extérieurs simultanés et 9 933 bracelets en moyenne sur 2011) et la dépense de gestion déléguée. Des mesures d’économies liées au plan de rationalisation des achats et à la passation du marché de gestion déléguée pour Fleury-Mérogis ont été appliquées (3,6 M€).
 
@@ -386,7 +367,6 @@ D’une manière générale, le CBCM a jugé que les documents de programmation 
 S’agissant du titre 2, le CBCM considérait les déterminants généraux de soutenabilité comme bien appréhendés mais émettait un « constat d’alerte particulier » concernant le programme 107-Administration pénitentiaire relatif au fait que la prévision de dépenses excédait les crédits disponibles d’environ 35 M€, après dégel et mesures de gestion, malgré une dotation supplémentaire de 102 M€ par rapport à la LFI 2010.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION JUSTICE 21 -->
 
 Le CBCM émettait une première réserve sur la soutenabilité des frais de justice, malgré une forte réduction des restes à payer sur 2011, en raison principalement du caractère aléatoire des déterminants de la dépense.
 
@@ -407,7 +387,6 @@ Les charges à payer sont principalement concentrées sur deux postes : les frai
 En raison de la montée en puissance des partenariats public-privé sur ses programmes immobiliers (dix établissements pénitentiaires), le ministère de la justice connaît également un montant significatif d’engagements hors bilan qui s’établissaient fin 2010 à 431 M€ (compte tenu notamment de la livraison et de la comptabilisation au bilan de l’Etat de 7 établissements des lots 1 et 2).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 c) Budgétisation en AE / CP
 
@@ -424,7 +403,6 @@ Les dépenses relatives aux opérations immobilières sont, quant à elles, budg
 Les frais de justice sont également budgétés en AE / CP différenciés, eu égard au fait qu’une prescription n’est pas systématiquement suivie d’un paiement au cours de l’exercice. Une telle budgétisation est néanmoins conditionnée par le traitement de ces dépenses dans Chorus. Ces dépenses sont, pour la majorité, payées en flux 46, c’est-à-dire que l’engagement, le service fait et le paiement sont concomitants. En 2011, dans le cadre de la migration sous Chorus, une dotation supplémentaire de 150,8 M€ en AE, a été votée en LFI 2011 afin de couvrir les dépenses de frais de justice des années antérieures, passées en flux 4 dans Chorus, qui nécessitaient, pour être mises en paiement en 2011, la mobilisation d’AE de l’année de décaissement. Il apparaît toutefois, au vu du montant d’AE non consommées et de l’écart réduit existant entre les AE et les CP consommés sur le programme 166, que ces 150 M€ n’ont pas été consommés.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION JUSTICE 23 -->
 
 S’agissant des dépenses du secteur associatif habilité du programme 182-Protection judiciaire de la jeunesse, jusqu’en 2010, la programmation des AE était calculée par rapport à l’activité réalisée de janvier à décembre alors que le montant des CP correspondait aux factures du mois de décembre n-1 et des 11 premiers mois de l’année n. La dotation secteur associatif habilité (SAH) est désormais programmée et gérée en AE = CP, en raison de la généralisation du conventionnement au 12ème des établissements concernés. Ce conventionnement est néanmoins de portée pratique limitée compte tenu du report de la mise en œuvre du principe de la dotation globale de fonctionnement acté par le décret 2011-1967 du 26 décembre 2011.
 
@@ -439,7 +417,6 @@ Les reports de crédits ont concerné en AE :
 − 1,96 M€ de fonds de concours tardifs. De plus, 37,2 M€ correspondant aux crédits de paiement non consommés au cours de la gestion, dans la limite de 3 % des crédits ouverts, ont été reportés. 6 Ce flux dérogatoire dans Chorus repose sur la constitution d’une demande de paiement directe, sans création préalable d’un engagement juridique. Dans le cadre du flux 4, les AE sont consommées lors de la passation de la demande de paiement, concomitamment aux CP.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les lois de finances rectificatives ont, à titre principal, permis d’abonder l’enveloppe d’aide juridictionnelle afin de financer le développement de la présence de l’avocat dès la première heure de la garde à vue. Ainsi, 23,3 M€ ont été transférés de chacun des programmes de la mission Justice vers le programme 101-Accès au droit et à la justice.
 
@@ -454,7 +431,6 @@ La LFR de septembre a, par ailleurs, conduit à l’annulation de 6,31 M€ en A
 Ces mouvements ne mettent pas en évidence, à l’échelle de la mission, d’erreur de budgétisation. Ils contribuent, pour une part, au financement d’autres priorités du budget de l’Etat. Ils traduisent une gestion appropriée des crédits du titre 2 qui a permis, sans faire appel comme par le passé à des crédits supplémentaires votés en urgence, de tenir l’enveloppe budgétaire ouverte en LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION JUSTICE 25 -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -481,7 +457,6 @@ Dans le détail, la consommation des crédits de fonctionnement courant est en d
 Une partie de cette sous-consommation est imputable à la réorganisation de la chaîne de la dépense liée au passage sous Chorus qui, dans sa phase de mise en place, s’est traduite par un ralentissement du traitement des factures. Il en résulte un accroissement sensible des charges à payer sur 2012 qui passent de 8 à 16 M€ sur le fonctionnement courant et s’élèvent à 120 M€ sur les frais de justice (105 M€ en 2010).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La consommation des frais de justice, par rapport à l’exercice 2010, diminue de 7,3 % en AE mais s’accroit de 5,2 % en CP pour s’établir à 475,22 M€ en AE et 492,09 M€ en CP.
 
@@ -500,7 +475,6 @@ b) Programme 107
 La dotation initiale en titre 2 est en progression de 6,54 % par rapport à celle de 2010. Les crédits ouverts en LFI 2011 s’élevaient à 1 809 M€, abondés après dégel total de la réserve, par un virement de crédits de 17 M€ intervenu en décembre 2011 et pris sur le disponible du programme 166-Justice judiciaire.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION JUSTICE 27 -->
 
 Cet écart s’explique principalement par un quota d’heures supplémentaires et des primes de restructuration plus élevées que prévu ainsi que des dépenses de prestations sociales liées aux accidents du travail, accidents de service, maladies professionnelles et capital décès excédant la prévision initiale.
 
@@ -519,7 +493,6 @@ S’agissant de la gestion déléguée, il convient toutefois de préciser que l
 En conséquence, compte tenu de la montée en puissance de la gestion déléguée, un affinement de la méthode d’évaluation des taux d’occupation paraît souhaitable. La Cour relève à ce titre que, pour la construction du triennal 2013-2016, le ministère indique s’appuyer sur des hypothèses tenant compte des taux d’occupation au 1er janvier 2012.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Enfin, l’augmentation des dépenses sur le poste PPP de 64 à 78 M€ est liée à la mise en service de deux nouveaux établissements (Réau et Lille-Annœullin).
 
@@ -540,7 +513,6 @@ La dotation du programme 310 en titre 2 s’élève en 2011 à 100,02 M€. Comp
 La consommation cumulée des crédits du titre 2 des programmes 310 et 213 ressortait en 2010 à 97,99 M€ et s’établit pour 2011 à 99 M€ soit une très légère progression de 1,03 %.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION JUSTICE 29 -->
 
 L’écart des dépenses constatées entre 2010 et 2011 s’explique par l’augmentation de la dépense liée au CAS pensions (+ 1 M€) entre les 2 exercices.
 
@@ -563,7 +535,6 @@ Les dépenses sur crédits affectés à l’accès au droit, à l’aide aux vic
 S’agissant de l’aide juridictionnelle, la dotation initiale en CP s’élevait à 312,30 M€, soit un montant supérieur de 2,65 M€ par rapport au montant consommé en 2010, et en hausse de 68 M€ par rapport à la LFI 2010.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 L’exécuté s’établit à 351,12 M€ soit un excédent de dépense de 38,82 M€ par rapport à la dotation initiale. Cette somme a été financée par le dégel complet de la réserve du programme, par un virement de crédit interne financé par les programmes 310 et 107 à hauteur de 6,60 M€ et par deux dotations en LFR. La première LFR de juillet a permis d’ouvrir 23,34 M€ d’AE/CP entièrement financés par une taxation de la mission. La seconde dotation en LFR de décembre, d’un montant de 5 M€, était gagée sur la contribution de la mission Justice à la couverture du décret d’avance.
 
@@ -578,7 +549,6 @@ Cette hausse s’explique par les effets conjugués de la réforme de la garde �
 [^7]: 7 Réservation de crédits typée « RR » dans Chorus. 8 Ce qui est normal en flux 4 (10% des crédits d’aide juridictionnelle) mais pas en flux 2 (90% restant correspondant aux versements aux CARPA).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION JUSTICE 31 -->
 
 Cependant, le coût de la réforme de la garde à vue s’est révélé moins important que prévu au moment du vote de la loi dont l’évaluation reposait sur la double hypothèse d’une baisse de garde à vue et d’un recours accru à l’avocat. Si le volume des gardes à vue a diminué dans des proportions notables comme envisagé,  le taux de recours à un avocat commis d’office est pour l’instant inférieur à celui prévu. Evalué, au moment du vote, à environ 33 M€ pour une application au 1er juillet, la dépense des CARPA liée aux gardes à vues est passée de 14,8 M€ en 2010 à 27,5 M€ en 2011, pour une application anticipée au 1er avril, soit une progression deux fois moins élevée que prévu.
 
@@ -595,7 +565,6 @@ Le compte de commerce 912 est divisé en deux sections. La première section dé
 [^9]: 9 La contribution pour l’aide juridique résulte de l’article 54 de la LFR du 29 juillet 2011.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La seconde section dénommée « Travail des détenus en milieu pénitentiaire » retrace en recettes le produit du travail des détenus accompli dans les conditions fixées par le code de procédure pénale et en dépenses les versements aux détenus ainsi que les charges afférentes.
 
@@ -620,7 +589,6 @@ Le montant de découvert autorisé a cependant été porté à 23 M€ pour 2012
 [^10]: 10 75 sur la section 1 et 50 sur la section 2 11 Aujourd’hui essentiellement du tabac acheté auprès du buraliste le plus proche de l’établissement et payé directement.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION JUSTICE 33 -->
 
 #### g) CC 909 Régie industrielle des établissements pénitentiaires
 
@@ -647,7 +615,6 @@ L’exercice 2011 reste cependant marqué, pour le CC 909, par le report du pass
 L’autorisation de découvert sur le compte de commerce était fixée à 609 800 € en LFI pour 2011, sans évolution par rapport à 2010. Le niveau de ce découvert n’a pas été atteint au cours de l’année 2011 et n’appelle pas d’observation.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ## II - LE PILOTAGE DES MOYENS ALLOUES A
 
@@ -670,7 +637,6 @@ Conformément au décret du 27 janvier 2005 relatif au contrôle financier au se
 Il convient en revanche de rappeler que l’enregistrement de la subvention pour charges de service public de l’ENM et d’une partie des dépenses de médecine légale en titre 6 au lieu du titre 3 constitue une erreur d’imputation manifeste. Cette erreur révélée après la clôture des comptes n’a pu être corrigée. Il en résulte une surévaluation de l’exécution sur le titre 6 de 66 M€, et une sous évaluation sur le titre 3 à due concurrence.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION JUSTICE 35 -->
 
 #### 2 - La mise en réserve de crédits
 
@@ -705,7 +671,6 @@ Les montants mis en réserves ont donc été réduits à due concurrence de l’
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t215 pages=36 -->
 Réserve Etat exemplaire
@@ -739,7 +704,6 @@ A la date de clôture de l’instruction de la présente NEB, les opérations de
 On rappellera cependant deux points significatifs :
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION JUSTICE 37 -->
 
 − la hausse prévisible des charges à payer sur le titre 3 du
 
@@ -780,7 +744,6 @@ L’évolution du plafond d’emploi du ministère de la justice qui a été exo
 judiciaires du ministère de l’intérieur vers le ministère de la justice pour 200 ETPT ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 − du transfert inverse de 28 ETPT vers le programme
 
@@ -809,7 +772,6 @@ Le poids des opérateurs dans la mission étant relativement restreint, la conso
 Les évolutions des emplois des opérateurs du ministère de la justice entre 2010 et 2011 s’inscrivent dans les exigences de la lettre de cadrage du budget pluriannuel 2011-2013 qui prévoit une réduction de 1,5 % par an. Cette mesure est appliquée aux deux écoles (ENM et ENAP) qui représentent 80 % des emplois.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION JUSTICE 39 -->
 
 Le ministère a consommé ainsi 99 % de son plafond d’emploi, sans changement par rapport aux deux exercices précédents.
 
@@ -840,7 +802,6 @@ De ce fait, l’effet de la mesure demeure assez marginal sur la mission, et l�
 L’impact final du 1 sur 2 se décompose ainsi :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t173 pages=40 -->
 - **Titre** : Mission Justice – 1 sur 2 et retour catégoriel
@@ -869,7 +830,6 @@ Le schéma d’emploi réalisé pour le ministère de la justice est globalement
 S’agissant du programme 166, la création nette d’emploi ressortit à 119 contre 127 prévus malgré une diminution plus faible que prévue du nombre de magistrats et d’agents de catégorie C, compensée par un recrutement plus limité de greffiers.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION JUSTICE 41 -->
 
 S’agissant du programme 107, les écarts par rapport au schéma d’emploi sont relativement limités. Sur 1 289 entrées prévues, 1 238 ont été effectivement réalisées du fait du décalage sur 2012 de la prise en charge de 51 agents. Parallèlement, le nombre de départs en retraite, qui s’établit à 609, est plus faible que la prévision fixée à 701.
 
@@ -892,7 +852,6 @@ La nature des indicateurs de mission est restée stable entre 2010 et 2011.
 S’agissant des services judiciaires, le ministère a fait en sorte de caractériser l’activité à la fois dans son volet civil et dans son volet pénal par deux indicateurs (le délai de traitement des procédures civiles et le taux réponse pénale) qui reflètent correctement l’attente des citoyens et justiciables. En retenant, en matière pénale, l’indicateur de réponse pénale et non pas celui retraçant les délais de traitement, à l’inverse de l’option retenue en matière civile, le ministère a privilégié une approche par politique publique et écarté une démarche strictement comparative, ce qui constitue un choix cohérent et adapté aux enjeux.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 L’indicateur retenu pour le programme 107 (taux d’aménagement de peines) correspond effectivement à une priorité assignée au ministère, et notamment par l’article 84 de la loi pénitentiaire qui élargit les possibilités d’aménagement de peine en créant une procédure simplifiée. Cet indicateur, même emblématique d’une orientation majeure de la politique pénale, reflète cependant une activité qui échappe en grande partie à l’administration pénitentiaire dont le rôle consiste principalement à organiser et faciliter les conditions matérielles des décisions d’aménagement de peine (placement sous surveillance électronique, semi-liberté).
 
@@ -909,7 +868,6 @@ L’objectif d’un taux de réponse pénale à 90 % est ambitieux mais tenable.
 La cible concernant le taux de placement sous surveillance électronique par rapport à son niveau réel au début du triennal est également élevée mais cohérente avec la modification des procédures applicables aux détenus en fin de peine.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION JUSTICE 43 -->
 
 Enfin, la cible d’un maximum de 30 % de taux de récidive ou de réitération des mineurs délinquants est cohérente avec la priorité donnée dans ce domaine à la protection judiciaire de la jeunesse.
 
@@ -924,7 +882,6 @@ Le ministère attribue la faible résorption des délais de traitement à l’au
 D’un point de vue technique, dans plusieurs cas, et notamment pour les indicateurs de mission de la DSJ, la cible du triennal fixée dans le PAP 2009 est modifiée dans le PAP 2010, à la hausse comme à la baisse, sans d’ailleurs qu’il en soit fait mention dans le tableau ; seul un bref commentaire littéral signale que les cibles ont été ajustées. Il semble dans ces conditions que les cibles s’apparentent plus à une prévision révisable qu’à un réel objectif à tenir, ce qui s’éloigne d’une stricte approche par la performance.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 #### 3 - L’articulation entre la budgétisation et la performance
 
@@ -939,7 +896,6 @@ Sur ce schéma, l’objectif (non atteint) de délai de prise en charge des mine
 De la même manière, les résultats décevants du recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle (indicateur P101 – 3.1) ont contribué à la modification de la procédure de recouvrement votée en LFI 2011 mais n’a pas eu d’impact en construction budgétaire. L’effet budgétaire est même plutôt négatif puisque le montant des rétablissements de crédits budgété en 2011 à 12 166-1.1 Délai moyen de traitement des procédures en matière civile ; 166-2.1 Délai moyen de traitement des procédures pénales ; 166-3.3 Taux de mise à exécution des décisions pénales ; 107-3.1 Pourcentage de personnes placées sous écrou et condamnées et bénéficiant d’un aménagement de peine ; 182-1.1 Délai de prise en charge des mineurs délinquants et 101-3.1 Taux de mise en recouvrement des frais avancés par l’Etat au titre de l’aide juridictionnelle. 13 107-5.2 Pourcentage de détenus bénéficiant d’une activité rémunérée ; 182-3.1 Taux d’occupation des établissements ; 101-2.1 Coût de traitement d’une décision d’AJ.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION JUSTICE 45 -->
 
 hauteur de 13 M€ a atteint la moitié de cette somme (6,6 M€), ce qui a mécaniquement été compensé par une dépense budgétaire.
 
@@ -952,7 +908,6 @@ Indirectement, pour la protection judiciaire de la jeunesse, le taux d'occupatio
 Pour autant, tous les programmes conduisent avec leurs BOP un dialogue de gestion interne, mais ce dernier demeure essentiellement un lieu d’échange sur les objectifs et les résultats obtenus ainsi que sur les demandes budgétaires, sans que ces deux éléments soient, au moins en partie, corrélés. L’analyse de la protection judiciaire de la jeunesse est sur ce point caractéristique des l’approche du ministère quand elle indique que : « le dialogue de gestion porte aussi bien sur les moyens consacrés aux services déconcentrés que sur les objectifs et indicateurs de performance » alors qu’on attendrait plutôt que le dialogue de gestion permette de dimensionner les moyens en regard des objectifs et indicateurs de performance.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ## III - ANALYSES SPECIFIQUES DE QUATRE
 
@@ -993,7 +948,6 @@ Les écarts les plus significatifs ont concerné le titre 2 de la DAP, l’aide 
 Les crédits d’aide juridictionnelle prévus dans le cadre de la première programmation triennale diminuaient sensiblement de 2009 à
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION JUSTICE 47 -->
 
 \2011. Cette baisse avait été programmée dans le cadre des réformes envisagées de déjudiciarisation du divorce et de participation des barreaux au financement de l’aide. Ces réformes n’ont pas eu lieu.
 
@@ -1018,7 +972,6 @@ De plus en 2011, l’augmentation du taux de TVA applicable aux dépenses d’ai
 S’agissant du programme 107, l’exécution sur le triennal révèle des écarts entre les dotations prévues et les besoins réels sur les lignes « Santé » et « Fonctionnement courant », compensés par des redéploiements à partir des crédits immobiliers hors PPP et PPP. Comme cela a déjà été souligné dans les NEB 2009 et 2010 ainsi que dans le présent rapport, l’allocation de santé des détenus a depuis plusieurs années, systématiquement fait l’objet d’une sous-budgétisation. Le changement des modalités de calcul de la cotisation ACOSS avait vocation à diminuer le besoin mais son impact est finalement assez limité (8 M€ en 2011).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t173 pages=48 -->
 |  | DAP – Triennal 2009 - 2011 (en M€ de CP) › Annuité 2009 › Santé | DAP – Triennal 2009 - 2011 (en M€ de CP) › Annuité 2009 › Fonction-nement courant | DAP – Triennal 2009 - 2011 (en M€ de CP) › Annuité 2010 › Santé | DAP – Triennal 2009 - 2011 (en M€ de CP) › Annuité 2010 › Fonction-nement courant |
@@ -1051,7 +1004,6 @@ S’agissant du programme 166, des écarts significatifs sont relevés sur le ti
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION JUSTICE 49 -->
 
 <!-- tableau id=p049-t191 pages=49 -->
 |  | Annuité 2011 › Frais de justice | Annuité 2011 › Frais de justice | Total › Frais de justice | Total › Fonction-nement courant |
@@ -1080,15 +1032,12 @@ Par ailleurs, le changement de périmètre lié au transfert de la subvention de
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION JUSTICE 49 -->
 
 [^14]: 14 Un contrôle de la Cour est actuellement conduit sur ce thème à la demande du Parlement.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 #### 2 - L’exercice 2011 au regard du triennal 2011 – 2013
 
@@ -1121,7 +1070,6 @@ Sans revenir sur le détail de l’exécution par rapport à la première année
 L’écart entre les crédits alloués et le budget triennal en AE est imputable pour l’essentiel aux reports de crédits (636 M€ sur 820 M€).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION JUSTICE 51 -->
 
 L’écart d’exécution qui laisse un reliquat de crédits non utilisés de 2,48 Md€ s’explique par :
 
@@ -1159,7 +1107,6 @@ Le ministère n’a pas été en mesure de fournir avant la production des RAP u
 La progression du solde des engagements non couverts par des paiements atteint 80 % entre 2010 et 2012. Cette progression, qui prend en compte les engagements des années antérieures traduit marginalement l’impact des frais de justice sur la gestion budgétaire mais surtout la stratégie de développement des investissements immobiliers en PPP et des contrats de gestion déléguée15. Elle tire en effet essentiellement son origine dans les programmes 166 et 107 sur lesquels se concentrent ces 15 Les restes à payer concernant la gestion déléguée atteignent 1 077 M€ en prévision d’exécution 2012.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 opérations (programmes de construction des palais de justice et des établissements pénitentiaires, marchés de gestion déléguée du fonctionnement des établissements pénitentiaires).
 
@@ -1197,7 +1144,6 @@ Par ailleurs, le nouveau programme immobilier se traduit par l’engagement de 5
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION JUSTICE 53 -->
 
 S’agissant du programme 166, 84,8 % des crédits d’investissement inscrits en 2012 seront dédiés à la liquidation des opérations précédemment engagées.
 
@@ -1216,7 +1162,6 @@ Ce montant passe à 1,95 Md€ en 2011 du fait principalement de l’inscription
 Sans revenir sur la rigidité budgétaire à laquelle ces engagements conduisent, ces montants élevés sont conformes et cohérents avec la politique de rénovation immobilière entreprise par le ministère dans les services judiciaires et pénitentiaires.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### 3 - Appréciation synthétique sur l’usage des documents pluriannuels
 
@@ -1241,7 +1186,6 @@ Par ailleurs les avocats dont le chiffre d’affaires est inférieur à 41 700 �
 La suppression jurisprudentielle d’un dispositif de taux réduit de la TVA conduit mécaniquement à une diminution de la dépense fiscale afférente. Pour la mission Justice, le gain en année pleine est évalué à 44 M€. Il s’agit toutefois d’une économie théorique puisque les dépenses dont il s’agit sont réglées par l’Etat ; c’est ce qui justifie une compensation budgétaire à hauteur de la dépense fiscale abrogée.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION JUSTICE 55 -->
 
 <!-- tableau id=p055-t250 pages=55 -->
 - **Titre** : Mission Justice
@@ -1261,7 +1205,6 @@ La suppression jurisprudentielle d’un dispositif de taux réduit de la TVA con
 Le nouveau taux s’appliquant aux missions d’assistance achevées à compter du 31 décembre 2010, pour les missions rétribuées en 2011 et achevées avant cette date, le taux réduit de 5,5 % a continué à s’appliquer partiellement en 2011. Sur cet exercice, l’impact du changement de taux de TVA applicable aux prestations d’aide juridique toutes missions confondues (aide juridictionnelle, assistance durant la garde à vue, intervention au cours d’une médiation ou d’une composition pénale, assistance à détenu) ressort donc aux montants suivants :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t173 pages=56 -->
 - **Titre** : Règlements définitifs des CARPA en 2010 - 2011
@@ -1286,7 +1229,6 @@ Le but de la mesure est de venir en aide au secteur du conseil juridique. Sous c
 Le dispositif est dans une certaine mesure complémentaire de l’aide juridictionnelle dont l’objectif social se fond avec celui tendant à rendre solvable une clientèle aux revenus modestes. Le lien entre l’objectif poursuivi par la dépense fiscale et ceux du programme est cependant et nécessairement indirect, le soutien aux avocats débutants 16 Le taux de TVA moyen observé en 2010 ressort à un niveau inférieur au taux minimal de 5,5% en raison de l’effet de la seconde dépense fiscale de franchise de TVA pour les avocats dont le chiffre d’affaires est inférieur à 41 700 €.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION JUSTICE 57 -->
 
 n’étant qu’une des modalités d’action permettant de faciliter l’accès au droit.
 
@@ -1315,7 +1257,6 @@ juridictionnelle proprement dite, aide à l’intervention de l’avocat en gard
 du total.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les transferts réalisés à partir de la mission justice sont donc, en volume, essentiellement effectués au profit des ménages compte tenu du poids très majoritaire de l’aide juridictionnelle.
 
@@ -1342,7 +1283,6 @@ Les dépenses d’aide juridictionnelle sont passées de 324 M€ de CP en 2007 
 Après une décrue significative entre 2007 et 2009, les dépenses ont repris une trajectoire de croissance, notamment pour ce qui concerne l’aide à l’intervention de l’avocat dont le montant a plus que doublé en cinq ans.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION JUSTICE 59 -->
 
 La hausse des dépenses s’explique ainsi principalement par la hausse progressive du nombre des admissions (cf. tableau ci-dessous), par l’augmentation de la rétribution des avocats (hausse de 8 % en 2007 de l'unité de valeur) ainsi que par le recours plus important aux gardes à vue, qui sont majoritairement à l’origine des dépenses d’aide à l’intervention de l’avocat17.
 
@@ -1374,7 +1314,6 @@ Les autres dépenses, qui sont presque toutes des dépenses discrétionnaires, o
 [^17]: 17 L’aide à l’intervention de l’avocat intervient à 82% en garde à vue, à 16% au cours d’une procédure disciplinaire visant un détenu et à 2% en matière de médiation et de composition pénale (chiffres 2009). 18 Passé de 31 068 € en 2007 à 34 620 € en 2011
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 La hausse la plus marquée concerne les subventions aux centres départementaux d’accès au droit, dont la dotation a connu une forte hausse en 2008 mais dont le niveau s’est depuis stabilisé. Cette hausse n’est qu’apparente dans la mesure où elle recouvre un changement de périmètre intervenu en 2008. En effet, les CDAD, groupements d’intérêt publics, étaient considérés jusqu’à cette date comme des opérateurs. Leur financement était assuré par une subvention pour charges de service public financée sur le titre 3. Ne répondant pas à la qualité d’opérateurs au sens de la circulaire de la direction du budget du 14 mai 2007, les CDAD ont donc été dotés à partir de 2008 de crédits inscrits sur le titre 6. Rapporté au niveau de 2008, la dotation est en baisse de 8,6 % en 2011.
 
@@ -1397,7 +1336,6 @@ notamment fondée, naturellement, sur la prévision de l’évolution à venir d
 raison de la modification du taux de TVA applicables aux prestations rendues par les avocats dans le cadre de l’aide juridictionnelle ; les crédits n’ont pu être qu’imparfaitement budgétés en raison de l’application anticipés de dispositifs dont l’impact budgétaire est potentiellement significatif et dont tous les effets, même fin 2011, n’ont encore pu être mesurés : la réforme de la procédure de la garde à vue, la mise en place d’une contribution juridique pour l’aide juridictionnelle et de manière subsidiaire, la sortie des droits de plaidoirie du périmètre couvert par l’aide.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION JUSTICE 61 -->
 
 Le budget de l’aide aux victimes, a augmenté de 15,66 % de 2007 à 2010 après avoir connu une progression de + 123 % de 2000 à 2006. En 2011, dans le contexte de la diminution en trois ans de 10 % des dépenses d’intervention, les crédits en faveur de cette action ont diminué de 5,54 % par rapport au budget de 2010. Cette baisse est la traduction pour l’aide aux victimes du coefficient de baisse de 5 % appliqué à toutes les actions du programme 101 hormis les dépenses d’aide juridictionnelle. Dans le cadre de cette diminution des dépenses, les associations qui bénéficient du financement de l’Etat étaient, selon les termes du projet annuel de performance de la mission justice pour 2011, «  appelées à se restructurer, à mutualiser leurs moyens et leurs compétences, et à revoir leur fonctionnement pour maintenir leur performance et leur réactivité ».
 
@@ -1416,7 +1354,6 @@ S’agissant enfin de la dotation relative aux cotisations ACOSS de l’administ
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Comme cela a déjà été souligné dans la première partie de ce rapport consacré à la programmation budgétaire, l’écart existant entre les crédits prévus en LFI et ceux nécessaires du fait de la simple application d’une formule arithmétique caractérise, sur ce point, une insincérité de la programmation à laquelle il doit être mis fin.
 
@@ -1437,7 +1374,6 @@ Seule l’aide juridictionnelle fait l’objet d’un objectif et d’un indicat
 Dans les faits toutefois, l’objectif reste modeste puisqu’il est fixé à 12 %. De plus, les montants budgétés en construction budgétaire n’ont encore jamais été atteints. Néanmoins, afin d’améliorer le niveau des recettes d’aide juridictionnelle, la loi de finances pour 2011 a prévu que les dépenses d’aide juridictionnelle soient désormais recouvrées sur la base des règles de recouvrement régissant les produits divers de l’État, procédure plus simple et rapide.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION JUSTICE 63 -->
 
 Il serait néanmoins erroné de dire que les dépenses du titre 6 n’ont pas fait l’objet de mesure visant à accroître leur pilotage ou en tout cas à contenir la dépense.
 
@@ -1454,7 +1390,6 @@ Enfin, comme cela a été indiqué supra, les autres dépenses d’intervention,
 Enfin, des dispositifs de lutte contre la fraude existent mais demeurent limités. L’article 50 de la loi du 10 juillet 1991 prévoit que le bénéfice de l’aide juridictionnelle est retiré s’il résulte de déclarations ou de pièces inexactes. Il en va de même si la procédure engagée par le bénéficiaire de l’aide a été jugée abusive ou dilatoire ou en cas de retour à meilleure fortune en cours d’instance. Les sommes en jeu donnent alors lieu à recouvrement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Dans ce cadre, certains bureaux d’aide juridictionnelle ont conclu une convention avec la CAF de leur département et peuvent accéder aux données personnelles des allocataires, et notamment leur niveau de ressources. Ces conventions ne sont toutefois pas systématiques.
 
@@ -1479,7 +1414,6 @@ Le ministère de la justice comporte cinq opérateurs de nature différente et d
 Deux d’entre eux assurent une action de formation : l’Ecole nationale de la magistrature (ENM) rattachée au programme 166, et l’Ecole nationale d’administration pénitentiaire (ENAP) rattaché au programme 107, tous deux constituées en établissements publics de l’Etat. Il peut être à cet égard souligné que l’Ecole nationale de la protection judiciaire de la jeunesse n’est pas constituée en opérateur mais en BOP du programme 182-Protection judiciaire de la jeunesse.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION JUSTICE 65 -->
 
 Deux autres opérateurs constitués en établissements interviennent dans le domaine immobilier : l’Agence pour l’immobilier de la Justice (APIJ) et l’Etablissement du palais de justice de Paris (EPPJP). Ces deux opérateurs sont rattachés au programme 310 ce qui constitue une évolution par rapport à l’exercice 2010, l’EPPJP étant précédemment rattaché au programme 166. Le transfert de tutelle budgétaire traduit la mise en commun d’une partie des moyens avec l’APIJ. Comme en 2010, il est permis de s’interroger sur le maintien de deux structures distinctes exerçant des missions identiques, conduisant des projets de nature similaire et qui dépendent désormais de la même tutelle. Enfin, une partie de leurs moyens sont communs et c’est l’EPPJP qui rémunère le personnel de l’APIJ, laquelle, à titre de compensation, rétrocède à l’EPPJP une partie de sa subvention. Ils ne diffèrent au final que par la composition de leur conseil d’administration.
 
@@ -1494,7 +1428,6 @@ b) L’évolution des subventions aux opérateurs
 Le montant des subventions versées aux opérateurs du ministère de la Justice et des libertés a suivi, depuis 2007, la dynamique suivante, hors retraitement lié à l’évolution du périmètre :
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t199 pages=66 -->
 - **Titre** : Evolution des subventions aux opérateurs (CP) - Périmètre courant (en M€)
@@ -1527,7 +1460,6 @@ Origine de l’évolution globale des subventions allouées à périmètre coura
 S’agissant de l’ENM, dans le même esprit, les dépenses de fonctionnement directement rattachables à la formation initiale des auditeurs de justice sont désormais pris en charge par le titre 3 du programme 166. Enfin, le fonds de roulement a été réduit de 4 à 3 mois de fonctionnement, sur un périmètre plus restreint, réduisant encore la subvention pour charges de service public. La subvention 2011 a cependant été évaluée en hausse de 13,88 %, afin de financer les moyens nouveaux nécessaires à la poursuite des réformes de l’ENM (et notamment la création du cycle supérieur d’administration de la justice, le stage à l’étranger des auditeurs de justice, et le nouveau schéma directeur informatique).
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION JUSTICE 67 -->
 
 Par ailleurs, dans le détail, les subventions accordées aux opérateurs n’ayant connu aucune modification substantielle de leur périmètre ou de leur mode de financement sur la période 2007-2011 ressortent aux niveaux suivants :
 
@@ -1551,7 +1483,6 @@ S’agissant de l’EPPJP, des variations significatives à la baisse sont inter
 Il convient par ailleurs de préciser qu’en application du décret n° 2010-43 du 12 janvier 2010, l’APIJ gère directement les personnels et moyens de fonctionnement de l‘Établissement public du palais de justice de Paris (EPPJP), qui lui rembourse les crédits correspondants dans les conditions prévues par une convention de gestion passée entre les deux établissements.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La progression des dépenses de l’ENAP est liée à celle du nombre des agents formés, notamment en formation initiale. En 2010, l’ENAP prévoyait de former environ 6 500 agents. Pour 2011, les prévisions s’établissaient, dans le PAP, à hauteur de 7 150 agents. Par ailleurs, le résultat final de l’exercice 2010 faisait ressortir un déficit de 1,04 M€, minorant d’autant les besoins en dotation et destiné à réduire le fonds de roulement jugé trop élevé (il est passé à cette occasion de 8,2 à 7,1 M€ soit trois mois de fonctionnement).
 
@@ -1577,7 +1508,6 @@ La diminution constatée en 2008 s’explique par le transfert au programme 129 
 La baisse observée en 2010 s’explique par le transfert des ETPT des auditeurs de justice de l’ENM vers le programme 166 ; ils représentaient 29 % des emplois des opérateurs en 2009.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION JUSTICE 69 -->
 
 La très légère baisse constatée en 2011 est imputable à une diminution d’un seul ETPT de l’ENAP.
 
@@ -1608,7 +1538,6 @@ La régulation en gestion du montant total des subventions
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La régulation en gestion du montant total des subventions
 
@@ -1653,7 +1582,6 @@ Le ministère de la justice et des libertés  a mis en œuvre de façon différe
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION JUSTICE 71 -->
 
 *PAP 2012 Les évolutions des plafonds d’emplois des deux écoles (ENM et ENAP) du ministère de la justice s’inscrivent dans les exigences de la lettre de cadrage du budget pluriannuel 2011-2013 qui réduit les emplois des opérateurs de 1,5 % par an.
 
@@ -1676,7 +1604,6 @@ Les opérateurs du ministère contribuent de manière assez marginale à la dém
 Les deux écoles (ENM, ENAP) ne sont dotées d’aucun objectif ni indicateur particulier. La DSJ étudie toutefois la mise en place d’un contrat de performance avec l’ENM. La Cour recommande qu’une démarche similaire soit engagée pour l’ENAP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Il en va de même pour la Mission de recherche droit et justice dont la surface financière ne semble toutefois pas justifier la mise au point d’un indicateur spécifique.
 
@@ -1695,7 +1622,6 @@ En 2010, la Cour avait formulé cinq recommandations :
 \1. Fusionner les programmes 166 et 101 ; 2. Fusionner l’APIJ et l’EPPJP ; 3. Sans préjudice des actions de fond à conduire pour mieux maîtriser la dépense, corriger la sous-budgétisation chronique des dépenses relatives à la santé des détenus à l’aide juridictionnelle aux frais de justice et à certaines dépenses de personnel ; 4. Faire évoluer les indicateurs dans le sens évoqué dans la présente NEB ; 5. Mettre en place un suivi fin des arrêtés ouvrant droit au versement des primes de restructuration.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION JUSTICE 73 -->
 
 Au vu des observations figurant dans la présente NEB les recommandations 4 et 5 peuvent être levées. Les orientations figurant dans la recommandation 4 sont remplacées par celles définies dans la présente NEB et qui ne font pas l’objet d’une recommandation spécifique.
 

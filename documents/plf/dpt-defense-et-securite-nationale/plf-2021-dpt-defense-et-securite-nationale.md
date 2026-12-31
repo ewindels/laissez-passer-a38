@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Défense et sécurité nationale
 
@@ -90,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉFENSE ET SÉCURITÉ NATIONALE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Défense et sécurité nationale DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -120,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -147,7 +143,6 @@ Le Livre blanc sur la défense et la sécurité nationale de 2013 a confirmé la
 La protection permet à l’État d’assurer la sécurité des citoyens, de la société et de la vie économique du pays, pour l’essentiel sur le territoire national dans l’hexagone et les outre-mer. L’intervention donne à la sécurité nationale, en étroite coordination avec nos partenaires européens et avec nos Alliés, la profondeur, la capacité d’adaptation et la mobilité nécessaires à toute stratégie de défense dans le monde du XXI e siècle. Indissociable de ces deux premières fonctions, la dissuasion nucléaire vise à protéger notre pays de toute agression d’origine étatique contre ses intérêts vitaux, d’où qu’elle vienne et quelle qu’en soit la forme.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Défense et sécurité nationale DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 Les citoyens attendent de l’État qu’il soit en mesure de comprendre les évolutions internationales, de préparer et d’orienter les moyens de la défense et de la sécurité intérieure et, autant que nécessaire, d’aider la société française à s’y adapter. C’est ce que permet de faire la fonction connaissance et anticipation, qui a vocation à éclairer les incertitudes qui caractérisent notre environnement stratégique. Les capacités correspondant à la fonction connaissance et anticipation sont utiles à toutes les missions, tant des armées que du dispositif de sécurité intérieure et de sécurité civile.
 
@@ -172,7 +167,6 @@ Aux échelons territoriaux, sous l’autorité du Premier ministre et sous rése
 Un officier général de zone de défense est placé, dans chaque zone de défense, sous l’autorité directe du chef d’état-major des armées. Cet officier général exerce les responsabilités de conseiller militaire du préfet de zone. Dans le cadre des objectifs fixés par ce dernier, il est responsable de la coordination des moyens des trois armées et des services interarmées contribuant à la fonction protection.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 LA POLITIQUE TRANSVERSALE Défense et sécurité nationale DPT 11 -->
 
 Le préfet de zone de défense et de sécurité dispose d’un état-major interministériel de zone de défense et de sécurité qui, en liaison avec les préfets de département, prépare et met en œuvre les mesures concourant à la sécurité nationale, notamment en matière de sécurité civile et de gestion de crise.
 
@@ -233,7 +227,6 @@ OBJECTIF P129-3581 : Améliorer la sécurité et la performance des systèmes d'
 OBJECTIF P178-10022 : Assurer la fonction stratégique intervention
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Défense et sécurité nationale DPT OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE PLF 2021 -->
 
 # AXE 1 : OPTIMISER LA MISE EN ŒUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE
 
@@ -270,7 +263,6 @@ Le terme « activité » comprend les activités relatives à l’emploi des for
 L’entraînement constitue la phase finale de la préparation des forces qui met en synergie des matériels disponibles, une doctrine d'emploi étayée et des soutiens suffisants. La qualification opérationnelle qui en résulte garantit un emploi optimum des forces au chef d’état-major des armées.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE Défense et sécurité nationale DPT 13 -->
 
 Mode de calcul :
 
@@ -313,7 +305,6 @@ La trajectoire définie lors des travaux de la LPM prévoyait un taux moyen d'at
 Alors que l’activité aérienne a connu une hausse en 2020, le seuil d’activité financé en métropole pour 2021 a été abaissé à un niveau plancher de 140 heures pour notamment permettre de répondre aux hausses des coûts de MCO des flottes Tigre, Cougar et Caracal.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Défense et sécurité nationale DPT OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE PLF 2021 -->
 
 ### Marine nationale :
 
@@ -368,7 +359,6 @@ L’annulation de deux exercices majeurs (un exercice avec l’OTAN et un exerci
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE Défense et sécurité nationale DPT 15 -->
 
 Précisions méthodologiques
 
@@ -399,7 +389,6 @@ Source des données  :
 Les données proviennent de l'armée de terre, de la marine nationale et de l'armée de l'air.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Défense et sécurité nationale DPT OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -434,7 +423,6 @@ Hélicoptère d’attaque et reconnaissance : la remontée progressive de l’i
 Porte-avions : l'objectif de DTO est conforme à la programmation des arrêts techniques (AT).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE Défense et sécurité nationale DPT 17 -->
 
 Sous-marins nucléaires d’attaque (SNA) : l'objectif de DTO fixé pour 2020 pour les SNA est légèrement inférieur aux prévisions antérieures en raison de l'augmentation de la durée des arrêts techniques. La DTO est prévue de diminuer en 2021 en raison d'un nombre plus faible de SNA au prorata temporis.
 
@@ -465,7 +453,6 @@ Avions de transport tactique : la performance des avions de transport tactique (
 Hélicoptères air : cette flotte présente des résultats de performance corrects. Néanmoins l'année 2021 est une année avec de nouvelles ambitions. Les efforts devront porter sur la situation logistique et sur la prestation industrielle (chantiers et documents réglementaires).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Défense et sécurité nationale DPT OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE PLF 2021 -->
 
 Avions d’appui opérationnel : cette flotte atteint ses objectifs.
 
@@ -513,7 +500,6 @@ Le taux de réalisation des livraisons valorisées donne le rapport entre le mon
 L’assiette de calcul prenant en compte des jalons spécifiques à chaque année, une moindre performance en N-1 ne préjuge pas de la performance des années suivantes.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE Défense et sécurité nationale DPT 19 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -564,7 +550,6 @@ Le sous-indicateur est calculé à partir de trois données sources :
 - nombre de jours de disponibilité technique non pondérés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Défense et sécurité nationale DPT OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE PLF 2021 -->
 
 MCO aéronautique  :
 
@@ -611,7 +596,6 @@ Source des données  : les organismes bénéficiaires (CNES, CEA).
 [^1]: [1] Service logistique de la marine.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OPTIMISER LA MISE EN OEUVRE DE LA STRATÉGIE DE SÉCURITÉ NATIONALE Défense et sécurité nationale DPT 21 -->
 
 Mode de calcul :
 
@@ -660,7 +644,6 @@ Avec la crise sanitaire, il est probable que le taux de progression des technolo
 La cible fixée pour 2023 (80 %) prend en compte le fait que les études amont ont pour vocation d’explorer des voies technologiques prometteuses, tout en sachant que certaines voies explorées n’aboutiront pas ou nécessiteront un délai supérieur à la prévision initiale. Cette cible résulte dès lors d’un compromis entre une ambition importante et une exploration insuffisante d’innovations risquées mais à fort potentiel.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Défense et sécurité nationale DPT RENFORCER LES CAPACITÉS DE CONNAISSANCE ET D'ANTICIPATION PLF 2021 -->
 
 # AXE 2 : RENFORCER LES CAPACITÉS DE CONNAISSANCE ET D'ANTICIPATION
 
@@ -701,7 +684,6 @@ La crise COVID s’est traduite par un très net ralentissement des inspections 
 Comme chaque année, les sites les plus sensibles (point d’importance vitale – PIV, installation prioritaire de défense – IPD, installations nucléaires intéressant la dissuasion – INID) connaitront un taux d’inspection de 100 %.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 RENFORCER LES CAPACITÉS DE CONNAISSANCE ET D'ANTICIPATION Défense et sécurité nationale DPT 23 -->
 
 La prévision 2021 doit être conservée à 95 % et un taux identique peut également être estimé comme cible 2023. De tels taux restent ambitieux au regard de la charge de travail et des difficultés pour fidéliser les officiers inspecteurs. Leur atteinte nécessitera un effort en ressources humaines significatif et se traduira également par une reconfiguration interne des processus.
 
@@ -745,7 +727,6 @@ La performance de la capacité d’anticipation opérationnelle se maintient à 
 Les principales crises où les armées sont engagées s’inscrivent dans la durée avec une gestion toujours plus internationale (coalition de l’opération Inherent Resolve (OIR) pour Chammal, FINUL au Liban, etc.). Dès lors, les travaux d’anticipation opérationnelle visent à adapter les structures, les dispositifs et l’appui français aux partenaires en fonction des évolutions des menaces et des perspectives politiques pressenties (Irak post-Daesh, mise en place de la force G5 Sahel dans bande sahélo-saharienne (BSS)).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Défense et sécurité nationale DPT RENFORCER LES CAPACITÉS DE CONNAISSANCE ET D'ANTICIPATION PLF 2021 -->
 
 Les crises inopinées ayant un impact sur les opérations ou sur les intérêts nationaux à l’étranger font l’objet de travaux « d’anticipation réactive » dès les premiers signes de dégradation et, outre le suivi de la crise, amènent souvent au renforcement de la posture des forces déployées ou pré-positionnées. Toutes les crises ayant trait aux intérêts français font l’objet d’une vigilance accrue. En conséquence, les travaux de planification des évacuations de ressortissants sont régulièrement mis à jour.
 
@@ -756,7 +737,6 @@ Par ailleurs, les événements météorologiques de toutes natures sont suivis d
 La mission de la DRM est de satisfaire les besoins en renseignement d’intérêt militaire dans les délais, s’agissant des sollicitations prioritaires émanant des hautes autorités, de l’état-major des armées et des forces armées. Elle maintient un taux de réactivité atteignant 90 % dans la durée. Ce taux est confirmé au titre de la prévision actualisée pour 2020, et la même cible est reconduite pour 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OEUVRER EN FAVEUR DE LA PRÉVENTION DES CRISES Défense et sécurité nationale DPT 25 -->
 
 # AXE 3 : OEUVRER EN FAVEUR DE LA PRÉVENTION DES CRISES
 
@@ -802,7 +782,6 @@ Le taux d’engagement pour le 1er trimestre de l’année 2020 est évalué à 
 Comme pour les années précédentes, la prévision initiale pour 2021 est proposée à 90  %. La cible 2023 est également maintenue à ce niveau.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Défense et sécurité nationale DPT OEUVRER EN FAVEUR DE LA PRÉVENTION DES CRISES PLF 2021 -->
 
 ### Sous indicateur 2.1.2 :
 
@@ -841,7 +820,6 @@ Le nombre de dépôt de licences reste à un niveau élevé depuis 2018. Au rega
 Un plan de fiabilisation du SI SIGALE, visant à optimiser son fonctionnement, devrait être effectif sur le deuxième semestre 2020. Par ailleurs, des actions portant sur la simplification du processus d’instruction des licences sont en cours de définition sous l’égide du SGDSN. Elles devraient porter leurs fruits à partir de 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 PROTÉGER LA POPULATION ET LE TERRITOIRE Défense et sécurité nationale DPT 27 -->
 
 # AXE 4 : PROTÉGER LA POPULATION ET LE TERRITOIRE
 
@@ -888,7 +866,6 @@ Les cinq premiers sous-indicateurs mesurent pour chacune des armées, directions
 Ceux-ci prévoient des forces qualifiées et suffisantes, à la fois pour tenir des alertes permanentes et intervenir dans le cadre de la défense du territoire et des missions de service public (recherche et sauvetage, évacuation sanitaire, lutte contre les trafics, etc.).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Défense et sécurité nationale DPT PROTÉGER LA POPULATION ET LE TERRITOIRE PLF 2021 -->
 
 En complément, deux sous-indicateurs mesurent les résultats pratiques :
 
@@ -935,7 +912,6 @@ S’agissant de la couverture des zones de surveillance, la mise en service d'un
 La tenue de la posture permanente de sûreté aérienne (PPS-air) demeure un impératif dont l’armée de l’air s’acquitte pleinement. Le dispositif au sol et l’entraînement des équipages à hauteur de 600 interceptions PPS par an contribuent à cette réussite systématique des interceptions.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PROTÉGER LA POPULATION ET LE TERRITOIRE Défense et sécurité nationale DPT 29 -->
 
 ### SSA :
 
@@ -978,7 +954,6 @@ Sous-indicateur 3 - Temps moyen d’attente d’un appelant = Nombre de secondes
 En raison de la pandémie de Covid-19, le nombre de visites des conseils aux voyageurs atteindra en 2020 un niveau jamais atteint précédemment. En effet, la fréquentation du site a connu une hausse considérable sur le premier semestre (12 000 000 soit 3 000 000 de plus que pendant toute l’année 2019), avec un pic exceptionnel à la mi-mars, période qui correspond à la fois à la fermeture des frontières de nombreux États afin de freiner la propagation du virus et à l’annonce par le président de la République d’opérations de retour des Français se trouvant à l’étranger, ceux-ci étant encouragés à consulter les conseils aux voyageurs. La pandémie a également fait évoluer le classement des fiches-pays les plus consultées (Thaïlande, Italie, Espagne, Maroc, États-Unis et Tunisie), avec une augmentation du nombre de consultations des fiches de l’Italie et de l’Espagne, pays frontaliers très visités par les Français mais aussi très touchés par le virus.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Défense et sécurité nationale DPT PROTÉGER LA POPULATION ET LE TERRITOIRE PLF 2021 -->
 
 Sauf crise majeure comparable à la pandémie, en 2021, la fréquentation devrait revenir à des niveaux plus habituels, légèrement supérieurs à ceux de 2019.
 
@@ -1009,7 +984,6 @@ Sur l’ensemble de la crise, la moyenne d’attente est évaluée à 10 minute
 Pour 2021, une nouvelle amélioration sera recherchée, visant à passer sous le seuil des 20  secondes de temps moyen d'attente. Toutefois, comme l'a démontré la crise sanitaire, cet indicateur pourrait être dégradé, en cas de nouvelles crises majeures.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 PROTÉGER LA POPULATION ET LE TERRITOIRE Défense et sécurité nationale DPT 31 -->
 
 ## OBJECTIF DPT-1933
 
@@ -1068,7 +1042,6 @@ Précisions méthodologiques
 Le calcul de cet indicateur s’appuie sur les données de la main courante informatisée (MCI) (données centralisées depuis janvier 2005) et notamment sur le test d’emploi des personnels 1.3.1.mis au point par l’inspection générale de la police nationale (IGPN) (activités des paragraphes  1 — police de la circulation, 2 — police générale et 3 – assistance).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Défense et sécurité nationale DPT PROTÉGER LA POPULATION ET LE TERRITOIRE PLF 2021 -->
 
 Le système d’information ne permet pas de distinguer le type des emplois. Tous les personnels sont pris en compte dans le nombre d’heures totales d’activité (potentiel horaire utilisé). Dès lors, deux facteurs contribuent à minorer le résultat de l’indicateur : d’une part, l’activité des personnels administratifs, techniques et scientifiques, dont les statuts d’emploi ne les engagent pas sur le terrain, d’autre part, l’obligation pour les policiers de rédiger un volume important d’actes de procédure résultant de la constatation des infractions et de l’élucidation des crimes et délits. Les deux cas de figure impactent l’activité à l’extérieur des locaux.
 
@@ -1116,7 +1089,6 @@ Cet indicateur relatif au renforcement de la sécurité maritime et de la répre
 Le sous-indicateur n° 1 dépend de la mise en place progressive d’un système de ciblage des navires, dont l’efficacité est basée sur le renforcement des contrôles des navires identifiées comme potentiellement les moins conformes aux normes en vigueur et les plus accidentogènes.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 PROTÉGER LA POPULATION ET LE TERRITOIRE Défense et sécurité nationale DPT 33 -->
 
 L’effectivité de la mise en place progressive de ce nouveau mécanisme d’inspection devrait se traduire par un taux accru d’anomalies détectées dans un premier temps (cinq premières années), l’effet incitatif recherché portant au final sur la responsabilisation de l’usager. La correction constatée sur la réalisation 2019 est à mettre sur le compte de la définition plus précise des outils nécessaires au pilotage de ce nouvel indicateur.
 
@@ -1164,7 +1136,6 @@ Direction générale de la gendarmerie nationale (DGGN)
 Les prévisions et la cible ont été déterminées en tenant compte des résultats consolidés obtenus en 2019, des tendances en 2020, et des réalités opérationnelles.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Défense et sécurité nationale DPT PROTÉGER LA POPULATION ET LE TERRITOIRE PLF 2021 -->
 
 Lorsque les escadrons de gendarmerie mobile ne sont pas engagés sur des opérations de maintien de l’ordre public, la gendarmerie nationale agit pour recentrer la gendarmerie mobile sur la production de sécurité dans sa zone de responsabilité :
 
@@ -1224,7 +1195,6 @@ La crise sanitaire a eu pour effet secondaire de diminuer significativement l’
 Sur le premier semestre, les résultats sont globalement conformes aux objectifs (94,5 % d’interventions dans les délais des équipes prépositionnées et 96,5 % d’interventions dans les délais des équipes non-prépositionnés).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 PROTÉGER LA POPULATION ET LE TERRITOIRE Défense et sécurité nationale DPT 35 -->
 
 La prévision 2020 est donc légèrement revue à la baisse concernant le premier sous-indicateur.
 
@@ -1276,7 +1246,6 @@ Modalités de calcul : la valeur de ce sous-indicateur de politique transversale
 Conformément aux conclusions d’une mission d’inspection interministérielle, un projet de refonte de la gouvernance de la sécurité des systèmes d’information de l’État a été initié, associant les ministères et l’ANSSI sous le pilotage du cabinet du Premier ministre. Il a vocation à donner une impulsion forte pour une meilleure prise en compte des problèmes de cybersécurité au sein des ministères et des administrations, par une responsabilisation accrue et une consolidation des enceintes de pilotage. Cette refonte s’accompagnera également d’une actualisation de la politique de sécurité des systèmes d’information de l’État, qui devra mieux tenir compte de l’hétérogénéité des parties prenantes et des évolutions technologiques.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Défense et sécurité nationale DPT PROTÉGER LA POPULATION ET LE TERRITOIRE PLF 2021 -->
 
 Ce chantier ambitieux n’affectera pas négativement la trajectoire de montée en maturité globale en sécurité des systèmes d’information de l’État mais nécessitera cependant un temps d’appropriation et de déploiement justifiant de fait la relative stagnation de l’indicateur dans les années à venir, avant une reprise de la croissance.
 
@@ -1291,7 +1260,6 @@ Cet indicateur se stabilise durablement autour des 95 % conformément aux prév
 - Le déploiement des services de détection au profit des réseaux ministériels s’est poursuivi de manière linéaire.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 INTERVENIR POUR GARANTIR NOS INTÉRÊTS STRATÉGIQUES ET ASSUMER NOS RESPONSABILITÉS INTERNATIONALES Défense et sécurité nationale DPT 37 -->
 
 # AXE 5 : INTERVENIR POUR GARANTIR NOS INTÉRÊTS STRATÉGIQUES ET ASSUMER NOS RESPONSABILITÉS INTERNATIONALES
 
@@ -1336,7 +1304,6 @@ Les maintenances programmées (hors SOCRATE) car toujours reportées en cas de g
 SSA : ratio entre le nombre global d'équipes chirurgicales disponibles et la cible théorique, hors praticiens en formation.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Défense et sécurité nationale DPT INTERVENIR POUR GARANTIR NOS INTÉRÊTS STRATÉGIQUES ET ASSUMER NOS RESPONSABILITÉS INTERNATIONALES PLF 2021 -->
 
 Engagement maximal prévu dans le cadre d’une opération de coercition :
 
@@ -1383,7 +1350,6 @@ La prévision 2021 est maintenue à 75 % (soit 10 points au-dessus du réalisé
 La ressource en équipes chirurgicales (EC) est sous tension pour la situation opérationnelle de référence (SOR) car l'organisation des relèves entraîne une sujétion opérationnelle importante (30 EC projetées par an sur une ressource maximale permettant d’en constituer 41).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 INTERVENIR POUR GARANTIR NOS INTÉRÊTS STRATÉGIQUES ET ASSUMER NOS RESPONSABILITÉS INTERNATIONALES Défense et sécurité nationale DPT 39 -->
 
 Pour l’HEM, le nombre d’EC est suffisant (21 EC projetées nécessaires au pic d’engagement) contrairement à celui des unités médicales opérationnelles dont les capacités sont notamment dégradées par l’absence de 2 groupements médicaux chirurgicaux.
 
@@ -1444,7 +1410,6 @@ Les réalisations de demandes d’opérations ou missions intérieures (MISSINT)
 Source des données  : les données proviennent des états-majors d'armée, des directions et des services.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Défense et sécurité nationale DPT INTERVENIR POUR GARANTIR NOS INTÉRÊTS STRATÉGIQUES ET ASSUMER NOS RESPONSABILITÉS INTERNATIONALES PLF 2021 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1473,7 +1438,6 @@ La sur-sujétion opérationnelle entraine cependant des tensions sur le vivier d
 À l’heure actuelle, les SIC internationaux ne sont pas redondés (UE OPS WAN, FROPS), les INTRACED d’armées sont obsolescents et la migration STCIA V0.5 CD est en cours. Cette situation n’évoluera pas en 2020, mais des démarches techniques sont en cours afin d’améliorer la disponibilité des moyens mis en jeu dans le cadre de la gestion de crise (poursuite des efforts pour la migration STCIA V0.5 CD et déploiement FROPS SIA). Les améliorations de disponibilité devraient apparaître à partir de 2021.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 41 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -1587,10 +1551,8 @@ La sur-sujétion opérationnelle entraine cependant des tensions sur le vivier d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 45 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1636,7 +1598,6 @@ Dans le domaine de la politique de défense et de sécurité nationale, la Const
 - renforcer la sécurité des réseaux et des systèmes d’information de l’État et des services publics.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Au-delà de la permanence de ces missions fondamentales, les activités du SGDSN dans les domaines du renseignement, de la planification, de la prévention et de la gestion des crises contribuent à la maîtrise d’enjeux de sécurité nationale au sens large comme l’illustrent la gestion de la planification Vigipirate, la mise en œuvre d’une politique de sécurité des activités d’importance vitale ou les actions de lutte contre la prolifération des armes nucléaires, radiologiques, biologiques et chimiques.
 
@@ -1661,7 +1622,6 @@ L’agence nationale de la sécurité des systèmes d’information (ANSSI) est 
 Créé le 1er juillet 2020, l'opérateur des systèmes d'information interministériels classifiés (OSIIC) est un service à compétence nationale, produit de la fusion du centre de transmissions gouvernemental (CTG) et de la sous-direction numérique de l'ANSSI. La création de cet opérateur vise à rationaliser les déploiements de moyens classifiés, à optimiser le service rendu au Président de la république et au Gouvernement et à faciliter la convergence technologique des systèmes d’information classifiés déployés. L’OSIIC est chargé de mettre en œuvre et d’assurer la maintenance des moyens de transmission gouvernementaux de commandement et de liaison en matière de défense et de sécurité nationale, notamment le réseau de téléphonie et de messagerie Rimbaud et le réseau intranet Isis. Il participe également à la mise en œuvre des plans gouvernementaux concourant à la continuité de l'État et de l'action gouvernementale. Il assure enfin la fonction de direction des systèmes d'information pour l'ensemble des entités composant le secrétariat général de la défense et de la sécurité nationale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 47 -->
 
 Dans le domaine des enseignements de défense et de sécurité, le secrétaire général de la défense et de la sécurité nationale assure, par délégation du Premier ministre, la tutelle de l’Institut des hautes études de défense nationale (IHEDN). L’Institut national des hautes études de la sécurité et de la justice (INHESJ), placé depuis 2009 au sein des services du Premier ministre, sera dissout au 31 décembre 2020 et ses fonctions d’enseignement seront reprises par l’institut des hautes études du ministère de l’intérieur.
 
@@ -1696,7 +1656,6 @@ Dans le cadre de la mise en œuvre du SNU, la journée défense et mémoire nati
 Le service militaire volontaire (SMV), acteur reconnu de l’insertion socio-professionnelle durable de jeunes français métropolitains et résidants à l’étranger les plus éloignés de l’emploi, a atteint sa maturité et continue de développer, au sein des bassins d’emplois locaux, ses liens avec les acteurs et les financeurs de la formation professionnelle. Il permet aux volontaires de suivre des formations professionnelles qualifiantes et/ou certifiantes, en adéquation avec les besoins des entreprises, favorisant ainsi l’employabilité durable. Allocataire du Fonds social européen (FSE), le SMV sera soumis en 2021 à la certification Référentiel national Qualité (RNQ), gage de l’excellence de son dispositif.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La politique de mémoire du ministère des armées vise à conserver et à transmettre les patrimoines issus des conflits contemporains et à ancrer la cohésion sociale dans la connaissance d'une histoire commune. Elle comprend trois principaux dispositifs, à savoir les actions commémoratives, la mise en valeur du patrimoine mémoriel et les actions pédagogiques et civiques. Après le cycle mémoriel 14-18 qui a permis de mobiliser de nombreux acteurs et publics autour de la mémoire de la première Guerre Mondiale, il importe de maintenir l’intérêt suscité par les actions conduites en faveur du lien armée-Nation, du tourisme de mémoire et de la transmission mémorielle aux jeunes générations. Sont ainsi prévues pour 2021 des commémorations relatives aux poursuites du cycle du 150e anniversaire de la guerre de 1870 (siège de Belfort, hommage à Denfert-Rochereau) et du cycle du 80 e anniversaire de la seconde Guerre Mondiale (combats des forces françaises libres – serment de Koufra du général Leclerc et actions de la résistance intérieure – hommage à Honoré d’Estienne d’Orves) — ainsi que le 30e anniversaire de la guerre du Golfe (opération Daguet).
 
@@ -1729,7 +1688,6 @@ La politique de mémoire des conflits du XXème siècle contribue à renforcer l
 - de la mise en valeur du patrimoine mémoriel qu’elle effectue en entretenant les Hauts lieux de la mémoire nationale et les sépultures de guerre et en développant le tourisme de mémoire.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 49 -->
 
 La politique de mémoire est conçue et conduite, pour le ministère des armées, par la direction des patrimoines, de la mémoire et des archives (DPMA). L’Office national des anciens combattants et victimes de guerre (ONAC-VG) participe à sa mise en œuvre en tant qu’opérateur sur le territoire, chargé notamment d’assurer l’entretien des sépultures de guerre en France métropolitaine, ainsi qu’en Algérie et au Maroc, et des hauts lieux de la mémoire nationale.
 
@@ -1764,7 +1722,6 @@ Le dispositif déployé concerne pour l’essentiel :
 L’exercice 2021 sera également marqué par la modernisation des deux opérateurs de la politique de reconnaissance et de réparation en faveur du monde combattant.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1813,7 +1770,6 @@ Trois établissements publics apportent leur concours à la réalisation du prog
 Créé en 1916, l’ONAC-VG apporte depuis un siècle un soutien moral et matériel aux anciens combattants de toutes les générations du feu, aux victimes de guerre (veuves, orphelins de guerre, pupilles de la Nation, victimes d’actes de terrorisme) et à leurs ayants droits. L’Office veille également à la transmission des valeurs du monde combattant aux jeunes générations. Pour cela, il s’appuie sur un mode de gestion paritaire et sur un maillage territorial composé de 104 services de proximité couvrant l’ensemble des départements métropolitains et ultra-marins ainsi que l’Algérie et le Maroc.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 51 -->
 
 Le nouveau contrat d’objectifs et de performance (COP) d’une durée de 6 ans pour la période 2020 à 2025 a été approuvé par les tutelles et voté par le conseil d’administration le 2 juillet 2020. Il conforte l’ONAC-VG dans un rôle situé au confluent de la société civile et du monde combattant. Il détermine les objectifs pluriannuels, les actions et les moyens de l’établissement, selon 5 axes :
 
@@ -1857,7 +1813,6 @@ Créée en vue de continuer l’œuvre de l’Hôtel royal des Invalides, fondé
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -1888,7 +1843,6 @@ L’action n° 03 couvre la recherche et l’exploitation du renseignement de d�
 Le budget 2021 de la DGSE s’inscrit dans la continuité du PLF 2020, marqué par une hausse importante de la ressource en AE (+ 310 %) et en CP (+ 12,4 %). Fort d’une ressource totale de 1,5 Md€ en AE et 0,4 Md€ en CP, le service poursuit en 2021 ses actions en conformité avec sa stratégie définie en LPM, lui permettant de renforcer et de moderniser son modèle intégré, de garantir sa résilience et sa sécurité et d’accroître ses capacités d’action pour faire face à un monde plus dangereux. L’année 2021 voit en outre se poursuivre les efforts dans le domaine immobilier, avec une nouvelle étape à franchir pour permettre de mener les projets nécessaires aux ambitions stratégiques de souveraineté fondant les trajectoires de programmation militaire.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 53 -->
 
 Dans le prolongement de la LFI 2020, la DRSD bénéficie d’une hausse substantielle de sa ressource en crédits de paiement (CP). Etablie à 18,5 M€ (+13 % par rapport au PLF 2020), elle permettra à la DRSD de faire face à l’évolution des menaces qui, depuis plusieurs années, se sont accrues et diversifiées au-delà de la seule multiplication des actes terroristes. Ce besoin de protection de la sphère défense conduit la DRSD à monter en puissance rapidement pour se transformer et se moderniser en un service de renseignement de temps de crise durable. Cette transformation s’appuie sur des investissements significatifs, notamment pour acquérir des outils de contre-ingérence efficaces et innovants. A cette fin, le service poursuivra en 2021 le développement de sa nouvelle base de souveraineté qui permettra de stocker et d’exploiter le renseignement à partir d’une solution logicielle purement nationale.
 
@@ -1909,7 +1863,6 @@ Leur gestion relève directement de la DGRIS au titre de ses responsabilités en
 La direction générale de l'armement (DGA) assure la tutelle de l'École polytechnique et d’écoles «  spécialisées » : l’Institut supérieur de l’aéronautique et de l’espace (ISAE) issu du rapprochement SUPAERO et ENSICA, l’École nationale supérieure de techniques avancées (ENSTA), l’Ecole nationale supérieure des ingénieurs des études et techniques d’armement (ENSTA Bretagne) et l’Office national d'études et de recherches aérospatiales (ONERA).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ces organismes forment simultanément des ingénieurs militaires des corps de l'armement, quelques officiers pour les armées, et en majorité des ingénieurs civils destinés aux industries de haute technologie, dont celles liées à l'industrie de Défense. L’ONERA participe quant à lui à la recherche dans le domaine aérospatial.
 
@@ -1947,7 +1900,6 @@ Pour réaliser ces missions, un décret du 31 mai 2019 crée l’Institut polyte
 Le programme 146 « Équipement des forces » vise à mettre à disposition des armées les armements et matériels nécessaires à la réalisation de leurs missions. Il concourt par ailleurs au développement et au maintien des savoir-faire industriels français ou européens.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 55 -->
 
 ## Un programme co-piloté
 
@@ -1990,7 +1942,6 @@ En intégrant un rattrapage dû à l’impact de la crise sanitaire du 1er semes
 - pour le système « Commandement et maîtrise de l’Information », elles concernent le troisième et dernier satellite MUSIS, la constellation CERES, 1 775 équipements pour les communications numérisées tactiques et de théâtre (CONTACT), l’intégration de 50 de ces équipements CONTACT sur les véhicules terrestres en dotation hors SCORPION (Programme d’Intégration Contact - PIC), 221 nouveau kits de numérisation pour les systèmes d’information terrestres (SI TERRE), le déploiement du réseau IP de force aéronavale (RIFAN) sur 28 bâtiments, 66 stations Hautes Fréquence MELCHIOR VS2, 30 modules projetables du système d’information des armées (SIA), la modernisation de la téléphonie d’usage général (SYMPHONIE), 2 centres de contrôle local d’aérodrome (CLA), 2 radars «moyenne et basse altitude 3D » (M/BA 3D), un radar rénové « haute et moyenne altitude » (HMA), un radar HMA 3D transportable, 2 radars tactiques 3D GM 200, un radar fixe d’approche, 10 véhicules aériens SDT (système de drone tactique) ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - pour le système de forces « Engagement et combat », la première frégate multi-missions de défense aérienne (FREMM-DA) et l’infrastructure dédiée aux FREMM à Brest, la première rénovation à mi-vie des frégates légères furtives (FLF), les 4 premiers missiles EXOCET MM40 Block 3c, les 20 premiers engins blindés de reconnaissance et de combat JAGUAR, le 60 premiers FARDIER aérolargables, 157 véhicules blindés multi-rôles lourds GRIFFON, 14 pods de désignation laser de nouvelle génération (PDL NG), un second lot de missiles de croisière navals (MdCN) pour BARRACUDA, 19 torpilles lourdes ARTEMIS, 75 postes de tir et 200 munitions du missile moyenne portée (MMP), 12 000 fusils d’assaut (arme individuelle future - AIF), la rénovation à mi-vie de 90 missiles de croisière SCALP, le traitement des obsolescences de 3 avions ATL2, 14 MIRAGE 2000D rénovés, 80 véhicules blindés légers (VBL) régénérés ;
 
@@ -2024,7 +1975,6 @@ Les principales commandes concernent :
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 57 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2057,7 +2007,6 @@ Les principaux objectifs du programme sont :
 La structuration en actions et sous-actions s’inscrit dans une perspective de mise en cohérence entre les domaines capacitaires et interarmées et le domaine organique qui offre le cadre nécessaire à la préparation des forces et à l’exécution budgétaire.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Trois actions majeures (actions 2, 3 et 4) décrivent les crédits des forces terrestres, navales et aériennes. Les actions 1 et 5 décrivent respectivement l'emploi des forces et la logistique interarmées. Enfin, les deux dernières actions ont vocation à identifier les surcoûts des opérations extérieures (action 6) et des missions intérieures (action 7), afin d'améliorer la lisibilité du coût d'emploi de l'outil militaire.
 
@@ -2096,7 +2045,6 @@ Les crédits des actions 6 et 7 sont destinés à financer les dépenses supplé
 Le chef d'état-major des armées (CEMA) est le responsable du programme. Outre ses responsabilités en matière d'emploi opérationnel des armées, il est garant de la cohérence des capacités opérationnelles, et de l’état de préparation des forces. L’état-major des armées et les échelons subordonnés (états-majors d’armée, directions et services) mettent en perspective les différentes problématiques et préparent les décisions. Celles-ci sont prises sous le pilotage du CEMA, par les chefs d’état-major d’armée et les directeurs dans leurs domaines de compétence. Le CEMA décide des questions demandant une cohérence d’ensemble ou un arbitrage. Il s'appuie pour ce faire sur le comité militaire des chefs d'état-major et sur le comité directeur du programme.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 59 -->
 
 Deux opérateurs sont rattachés au P178 :
 
@@ -2161,10 +2109,8 @@ Enfin, dans son domaine de compétence, l’École navale conduit des travaux de
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 61 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2191,7 +2137,6 @@ La politique immobilière : un effort toujours soutenu sur l’amélioration de
 Depuis 2020, le périmètre du programme 212 se concentre principalement sur le financement des infrastructures non opérationnelles. La programmation 2021 correspond en grande partie à la mise en œuvre du plan Famille dans le domaine du logement familial, à la réalisation du plan Hébergement, programme d’investissements ambitieux (1 Md€ sur 2019-2025) pour améliorer le quotidien des jeunes engagés et cadres célibataires, et du plan Lycées (100  M€ d’ici 2025), qui vise à offrir aux jeunes de meilleures conditions d’accueil.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ce sont ainsi 237 M€ qui seront engagés pour la rénovation et la construction d’hébergements destinés aux jeunes engagés et aux cadres célibataires (dont 20 M€ dans le cadre du plan Famille). La programmation 2021 comprend en outre la construction ou restructuration de logements domaniaux mais également le financement des travaux nécessaires à l'installation de l'administration générale et des soutiens communs au profit des bases de défense et la construction ou la rénovation de bâtiments dédiés à la restauration. Parallèlement, les actions relatives au maintien en condition opérationnelle des sites et à la restauration du parc immobilier historique seront poursuivies.
 
@@ -2240,7 +2185,6 @@ L’action n° 11 porte les crédits de pilotage, de soutien et de communicatio
 - le financement du partenariat public privé (PPP) Balard ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 63 -->
 
 - les dépenses de déplacements, de communication et relations publiques des entités d’administration centrale du secrétariat général pour l'administration (SGA) ainsi que les dépenses de fonctionnement des organismes extérieurs de la DRH-MD dans le cadre la politique des ressources humaines.
 
@@ -2271,7 +2215,6 @@ La communication transversale interne et externe du ministère est pilotée par 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -2318,7 +2261,6 @@ Le responsable du programme est le Délégué général pour l’armement. Les o
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 65 -->
 
 Le programme 105 « Action de la France en Europe et dans le monde » réunit une part majeure des moyens dévolus au MEAE pour conduire la politique étrangère de la France, à côté de ceux dédiés à la direction des Français à l’étranger et de l’administration consulaire (DFAE) et à la direction générale de la mondialisation, du développement et des partenariats (DGM).
 
@@ -2349,7 +2291,6 @@ En parallèle, en administration centrale, la direction des affaires stratégiqu
 Par ailleurs, la France essaie de favoriser la présence de ses ressortissants au sein des différentes organisations multilatérales œuvrant en matière de défense et de sécurité civilo-militaire en envoyant des experts nationaux détachés (END) dont les frais de mise à disposition sont imputés sur les crédits du P105.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Enfin, la France dispose de plusieurs représentations permanentes, par exemple, auprès du Comité politique et de sécurité de l’Union européenne (COPS) ou de l’OTAN à Bruxelles, de l’OSCE à Vienne, de la Conférence du désarmement à Genève ou encore de l’ONU à New-York, mais aussi à Vienne et à Genève, qui participent directement à la mise en œuvre de sa politique de sécurité.
 
@@ -2372,7 +2313,6 @@ L’action 6 « Soutien » regroupe les crédits engagés pour couvrir les fra
 Enfin, l’action 7 « Réseau diplomatique » héberge les crédits relatifs à l’action du réseau et notamment des représentations permanentes concernées (OSCE, OTAN, Conférence du désarmement à Genève et le Comité politique et de sécurité à Bruxelles qui regroupent des ETP consacrés à la politique de défense et de sécurité nationale), ainsi que les frais de mission et de représentation associés à ces ETP dans le cadre de cette politique.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 67 -->
 
 ## DIRECTIONS ET SERVICES PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME DÉFENSE ET SÉCURITÉ NATIONALE
 
@@ -2391,7 +2331,6 @@ Le Centre de crise et de soutien (CDCS) du MEAE a vocation à coordonner et à m
 Les 162 ambassades et 16 représentations permanentes du réseau permettent de relayer l’action du MEAE en matière de défense et de sécurité nationale, en accueillant notamment les attachés de défense et d’armement du ministère des armées et les attachés de sécurité intérieure (ASI) du service de coopération technique internationale de police (SCTIP) du ministère de l’intérieur. Mais c’est surtout par l’intermédiaire des représentations permanentes et des délégations françaises que la politique française de défense et de sécurité nationale est exprimée.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p068-t152 pages=68 -->
 - **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
@@ -2426,7 +2365,6 @@ Le programme 209 est articulé autour des actions de coopération bilatérale (a
 Les projets mis en œuvre s'inscrivent dans le cadre plus général de la lutte contre les grands trafics et la criminalité organisée, de la lutte contre le terrorisme, du renforcement des forces de sécurité intérieure au Sahel et de la protection civile.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 69 -->
 
 Depuis 2019 et la fin des projets financés par le Fonds de Solidarité Prioritaire (FSP), la DCSD continue à être bénéficiaire de crédits annuels du P209 au titre du FSPI, avec lesquels elle conduit 13 projets : 4 dans le domaine de la sécurité intérieure et 9 dans celui de la protection civile (5 projets régionaux et 8 bilatéraux) :
 
@@ -2467,7 +2405,6 @@ L'office des Nations unies contre la drogue et le crime (ONUDC) est un organe du
 À la suite des conclusions du Livre blanc sur la défense et la sécurité nationale et du Livre blanc sur la politique étrangère et européenne de la France, la coopération en matière de sécurité intérieure et de sécurité civile, est mise en œuvre depuis 2010 par la direction de la coopération de sécurité de défense (DCSD), laquelle relève de la direction générale des affaires politiques et de sécurité (DGP). Sa mise en œuvre est réalisée par son réseau d’experts techniques internationaux (ETI) et de coopérants militaires, en concertation avec les réseaux propres aux ministères techniques concernés (intérieur…). Selon la nature des projets, la DCSD fait par ailleurs appel aux opérateurs suivants : Expertise France, Campus France et Civipol.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p070-t152 pages=70 -->
 - **Titre** : P205 AFFAIRES MARITIMES
@@ -2503,7 +2440,6 @@ Par ailleurs, la direction des affaires maritimes travaille à la mise en œuvre
 Action 1 : sécurité et sûreté maritime
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 71 -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2539,7 +2475,6 @@ L’action 01 intègre la lutte contre les pollutions générées par les instal
 L’action 09 a pour objet le contrôle de la sûreté nucléaire et de la radioprotection. Assurer la protection des personnes et de l’environnement contre les risques liés aux activités nucléaires nécessite un contrôle efficace, adapté et performant des installations et activités mettant en œuvre ou utilisant des rayonnements ionisants (installations nucléaires de base, transports des matières radioactives, gestion des déchets radioactifs, installations médicales, installations de recherche…). À cette fin, l’Autorité de sûreté nucléaire (ASN), autorité administrative indépendante créée par la loi du 13 juin 2006 relative à la transparence et à la sécurité en matière nucléaire, codifiée au code de l’environnement, assure, au nom de l’État, le contrôle de la sûreté nucléaire et de la radioprotection. Elle contribue à l’information des citoyens. Elle propose ou précise au Gouvernement la réglementation et l’assiste en cas de situation d’urgence radiologique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’action 13 porte la subvention pour charges de service public de l’INERIS à compter de 2021. Elle était précédemment très majoritairement imputée sur l’action 01 du programme décrite plus haut. Créé par le décret n° 90-1089 du 7 décembre 1990, l’Institut national de l’environnement industriel et des risques (INERIS) est un établissement public à caractère industriel et commercial placé sous la tutelle du ministre chargé de l’environnement. L’INERIS intervient sur plusieurs des domaines de compétence de sa tutelle en particulier la prévention des risques technologiques et industriels.
 
@@ -2570,7 +2505,6 @@ Des établissements publics sous tutelle ou co-tutelle du ministère chargé de 
 Le programme 218 intègre l’ensemble des fonctions d’état-major et de pilotage du ministère de l'économie, des finances et de la relance. Il inclut également des fonctions de soutien exercées au bénéfice soit du ministère de l'économie, des finances et de la relance, soit des seuls services centraux. Le responsable du programme 218 est le Secrétaire général du ministère de l'économie, des finances et de la relance.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 73 -->
 
 Le programme 218 « Conduite et pilotage des politiques économiques et financières » contribue à la politique transversale de défense et de sécurité nationale au travers de deux services :
 
@@ -2609,7 +2543,6 @@ S’agissant de la politique transversale de défense et de sécurité nationale
 Le service reçoit de la part des professionnels soumis au dispositif LAB/LFT, listés dans le code monétaire et financier, des informations sur les personnes physiques et morales, rassemble des éléments sur les opérations financières atypiques, procède à des recoupements, exerce des droits de communication auprès des professions déclarantes, interroge les partenaires nationaux ou étrangers, consulte les bases de données.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le service a également une activité de renseignement notamment au travers de l’échange d’informations relatives à des faits qui sont susceptibles de révéler une menace contre les intérêts fondamentaux de la nation en matière de sécurité publique et de sûreté de l’État.
 
@@ -2637,7 +2570,6 @@ Avant 2018, le CCED était rattaché au HFDS et dépendait budgétairement du pr
 Conformément au bleu de la RIM du 17/07/2019, les moyens dévolus au SCN CCED ont été renforcés en PLF 2021, compte tenu des transferts de crédits en base des programmes contributeurs : 152 et 176 (Intérieur), 302 (Douanes) et 310 (Justice). Un transfert de crédits interviendra en gestion pour le programme 144 (Défense). Une montée en charge en termes d'ETP et de masse salariale est également prévue en PLF 2021.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 75 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -2674,7 +2606,6 @@ Le contexte récent d’intensification de la lutte contre le terrorisme illustr
 - enfin, la DGDDI est l’administration en charge du contrôle des mouvements physiques de capitaux entre la France et l’étranger, pays tiers ou États membres de l’UE.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Pour donner de la lisibilité à ses actions concourant à la sécurisation du territoire et à la lutte contre le terrorisme, la DGDDI s’est dotée :
 
@@ -2711,7 +2642,6 @@ Le contrôle des personnes constitue un deuxième levier d’action des services
 La lutte contre le blanchiment d'argent et le financement du terrorisme est une priorité pour la douane. En 2015, la douane a ainsi fait de la LBC-FT le 4ème pilier de la lutte contre la fraude.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 77 -->
 
 Par le biais de la législation sur l'obligation déclarative en matière des transferts physiques de capitaux et l’infraction spécifique de blanchiment douanier (art. 415 du code des douanes), la douane dispose de pouvoir de contrôle et d'interception des sommes et des porteurs d'argent qui lui donnent un rôle central dans le dispostif LBC-FT.
 
@@ -2745,7 +2675,6 @@ L’action 16, intitulée « Veille et sécurité sanitaire », est dédiée à 
 La réponse à la gestion de l'épidémie de Covid-19 s'est inscrite dans un cadre interministériel pour coordonner les actions des centres de crises gouvernementaux et les décisions à mettre en œuvre par les acteurs concernés pour faire face à cette crise. À ce titre, les décisions prises par le comité interministériel de crise (CIC) ont été suivies d'effet par les autorités sanitaires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## Mise en œuvre de mesures de gestion des alertes et des crises
 
@@ -2776,7 +2705,6 @@ La mise en œuvre de la politique de sécurité sanitaire est assurée, sous l�
 Le directeur général de la santé agit en étroite concertation avec d’autres départements ministériels (direction générale de l’alimentation, direction générale du travail, direction générale de la prévention des risques, direction de l’eau, direction générale de la concurrence, de la consommation et de la répression des fraudes, direction des études économiques et de l’évaluation environnementale, etc.) et la caisse nationale d’assurance maladie des travailleurs salariés (CNAMTS). Il s’appuie en outre sur l’expertise du haut conseil de la santé publique, du réseau des centres nationaux de référence, des agences régionales de santé ainsi que celle d’agences de sécurité sanitaire telles que l’ANSM, l’ANSES et plus récemment de Santé publique France.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 79 -->
 
 <!-- tableau id=p079-t152 pages=79 -->
 - **Titre** : P176 POLICE NATIONALE
@@ -2814,7 +2742,6 @@ L'action 4 « Police des étrangers et sûreté des transports internationaux �
 L’action 5 « Missions de police judiciaire et concours à la justice » correspond aux moyens consacrés par la direction centrale de la police judiciaire (DCPJ) en matière de lutte contre le terrorisme.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2839,7 +2766,6 @@ Parallèlement aux missions de surveillance et de protection, la police assure l
 Afin de prévenir la menace terroriste et la conduite à tenir en cas d’attaque, la police, au travers de la DCRFPN, a mis en place des formations articulées autour de la lutte contre le terrorisme et les tueries de masse, le secourisme opérationnel aux victimes et la prévention du sur-attentat. Au 4e trimestre 2019, 5 nouvelles compagnies CRS ont ainsi été recyclées au cours de recentrages opérationnels. En vue de prévenir des actes terroristes, criminels et délinquants, les agents sont également formés à la détection des comportements suspects. Enfin et pour permettre le développement d’une culture de la sécurité élargie à l’ensemble de la société civile, la DCRFPN a mis en place une mallette pédagogique relative à la prévention des risques terroristes destinée aux agents privés de sécurité. D'une durée de 13 heures, la formation est dispensée depuis septembre 2017 au bénéfice de formateurs non policiers (GRETA), qui se chargent en retour de la diffuser auprès de leurs agents privés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 81 -->
 
 - Accompagner le développement de la vidéoprotection
 
@@ -2872,7 +2798,6 @@ Travaillant en coopération avec la DGSI, la DRPJ de Paris, le SCPTS, EUROPOL, I
 Compétente en matière d'enquête numérique, la SDLC fournit un soutien technique et opérationnel aux services impliqués dans la lutte antiterroriste en développant les relations avec les fournisseurs de services sur internet. L'activité de la SDLC vise, notamment, à améliorer la prise en compte par les principaux opérateurs (Apple, Facebook, Google, Microsoft et Twitter) des demandes adressées par les enquêteurs français pour obtenir les données de connexion. La SDLC contribue par ailleurs à la lutte contre la radicalisation sur internet en traitant des signalements de contenus illicites du « web » (228 545 signalements en 2019 toutes catégories infractionnelles confondues), en effectuant une veille proactive et en opérant des mesures de retrait, de blocages et de dé-référencement des contenus faisant l'apologie du terrorisme. Depuis l’entrée en vigueur du dispositif en 2015 et jusqu'au 12 juin 2020, la police a demandé le retrait de 60 984 contenus (photos, textes, vidéos), le blocage de 726 sites et le dé-référencement de 13 521 éléments des moteurs de recherche. Pour faire face à l’augmentation sensible du nombre de signalements recueillis par la plateforme Pharos et optimiser le traitement de ceux-ci, un chantier de modernisation portant sur la refonte de l’application est en cours. Il vise notamment au développement d’outils d’automatisation des recoupements et de redirection vers d’autres plateformes (Thésée). La réflexion porte également sur un module interopérable de constatations sur Internet. Cette refonte s’accompagne par la mise en ligne prochaine d’un nouveau portail de signalement public.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## Une capacité d’action renforcée pour lutter avec efficacité contre le terrorisme
 
@@ -2891,7 +2816,6 @@ En 2019, une application de gestion des contrôles judiciaires (GECOJ) a été m
 Depuis l’été 2018, le pilotage opérationnel de la lutte anti-terroriste est confié à la direction générale de la sécurité intérieure (DGSI). En tant que chef de file, la DGSI organise et anime la réunion hebdomadaire du comité de pilotage opérationnel (COP) et la réunion mensuelle du comité opérationnel stratégique (COS) qui rassemblent tous les acteurs engagés dans la lutte contre le terrorisme.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 83 -->
 
 - les moyens humains :
 
@@ -2914,7 +2838,6 @@ Depuis décembre 2018, le mouvement revendicatif des « gilets jaunes » a ré
 Dans ce contexte, la gestion de l’ordre public a considérablement évolué. Face aux mutations de la gestion de l’ordre public, le nouveau schéma national du maintien de l’ordre, en cours d’écriture, fixera un cadre global rénové de l’emploi des forces de l’ordre et des moyens techniques spécialisés, destiné à adapter et actualiser la gestion de l’ordre public en France. La réflexion s’étend également au SCRT qui a entrepris un ensemble d’actions en vue d’améliorer la prévision des actions de voie publique et de renforcer le suivi des mouvances contestataires (mouvance dite d’ultra-gauche, les animalistes et les antispécistes, le militantisme environnementaliste ainsi que la mouvance d’ultra-droite).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La loi du 10 avril 2019 vise par ailleurs à renforcer le maintien de l'ordre public lors des manifestations en créant le délit de dissimulation du visage dans une manifestation avec troubles à l'ordre public. 299 gardes à vue ont depuis été enregistrés par la sécurité publique pour ce chef. Par ailleurs, 1 597 verbalisations pour participation à une manifestation interdite sur la voie publique (contravention de 4ème classe) ont été rédigées depuis le 23 mars 2019.
 
@@ -2944,7 +2867,6 @@ Les ETPT correspondent principalement à l’activité des personnels de la gend
 Force armée chargée de missions de police et de défense, en France, à l’étranger et au sein des armées, la gendarmerie concourt, en coordination avec les autres acteurs (administrations, opérateurs, collectivités), à la protection du territoire, en remplissant notamment des missions de police administrative et de police judiciaire. Sur près de 95 % du territoire national, elle occupe une place essentielle dans l’organisation du dispositif de sécurité et de défense visant à protéger la France et ses ressortissants, garantir la continuité de l'action de l'État, préserver notre souveraineté et répondre à une crise majeure. Dès lors, la gendarmerie nationale contribue à la défense et à la sécurité nationale sur les axes stratégiques du DPT « Renforcer les capacités de connaissance et d’anticipation », « Protéger la population et le territoire » et « Intervenir pour garantir nos intérêts stratégiques et assumer nos responsabilités internationales ».
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 85 -->
 
 ## Consolider les capacités de connaissance et d’anticipation
 
@@ -2963,7 +2885,6 @@ La nécessité de donner tout son sens à la mission de renseignement au sein de
 Enfin, la gendarmerie travaille au développement et à l’amélioration de ses outils et à la consolidation de leur cadre juridique d’emploi. À ce titre, la nouvelle version du module « Gestion des Sollicitations et des Interventions » (GSI dit module « OPS ») a été déployé au profit de l’ensemble des unités de gendarmerie au cours du premier semestre 2020. En outre, elle aborde, en liaison avec un prestataire privé, la dernière phase de développement de son nouveau module « Gestion de l’Information et Prévention des Atteintes à la Sécurité Publique » (GIPASP dit module « RENS »).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La modernisation de ces outils incontournables respectivement au traitement des interventions opérationnelles pour le premier et au renseignement pour le second permet à l’Institution d’évoluer avec une plus grande efficacité dans ses missions quotidiennes et de mieux faire face aux grands enjeux sécuritaires. En parallèle de ces chantiers techniquement majeurs, la DGGN conduit en lien avec la DLPAJ une refonte juridique des décrets supports de ces applications métiers afin de les adapter aux nouveaux besoins opérationnels tout en prenant en compte les évolutions de la réglementation en matière de protection des données à caractère personnel.
 
@@ -2980,7 +2901,6 @@ La gendarmerie participe également à la sécurité du citoyen au travers de sa
 En complément, le centre de planification et de gestion de crises (CPGC) peut déployer sa composante projetable pour apporter au commandement territorial de la gendarmerie ou aux différentes autorités (administrative, judiciaire, diplomatique et consulaire) son expertise en matière de planification et de conduite d’opérations complexes. L'ancrage dans les territoires constitue un atout essentiel dans la primo-intervention en cas d’actes de malveillance de type terroriste, de crises d'ordre public ou de catastrophes naturelles ou technologiques. En juin 2017, la DGGN a diffusé la doctrine de « Réponse de la Gendarmerie à une Attaque Terroriste », qui permet de mieux cadrer l’action des primo-arrivants et de faciliter l’interface avec les autres services de l’État qui interviennent. La gendarmerie participe également, de manière déterminante, à la protection de sites sensibles, tels que les centres nucléaires de production d'électricité, les emprises relevant de la dissuasion, celles relevant de la souveraineté spatiale française et européenne, les infrastructures portuaires et aéroportuaires majeures et les palais nationaux. Par ailleurs, la gendarmerie assure des escortes de transports sensibles (nucléaires, Banque de France, etc...). Enfin, les capacités de la gendarmerie en matière d'intervention contre-terroriste ont été renforcées (création d'antennes territoriales du GIGN et durcissement des capacités d'action de certains pelotons de surveillance et d'intervention de la gendarmerie au sein du dispositif « PSIG sabre »), afin de répondre pleinement aux objectifs fixés par le schéma national d'intervention. En application du contrat général interministériel rédigé en 2014 sous l'égide du Premier ministre, la gendarmerie a renouvelé ses équipements NRBC dans le but de garantir la continuité de son activité en atmosphère contaminée ou susceptible de l'être. Elle a aussi développé et renforcé ses capacités pour s’adapter à la variété des menaces, notamment dans le cadre de la lutte anti-drones ou contre les cybers menaces.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 87 -->
 
 a) Renforcer la sécurité des sites nucléaires et des convois escortés de matières nucléaires
 
@@ -3011,7 +2931,6 @@ La lutte contre le terrorisme s’étend également aux emprises diplomatiques f
 Elle assure, par ailleurs, après la diffusion en juin 2017 de sa doctrine de réponse opérationnelle à un acte terroriste, la formation continue (par un enseignement à distance) et le contrôle opérationnel (par des mises en situation) des gendarmes face à une attaque meurtrière. L’objectif est de permettre à chacun des militaires de la gendarmerie d’être confronté à une situation lui imposant une prise de décision rapide, tenant compte de l’urgence et de l’analyse du rapport de force.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Dans la lutte contre le terrorisme, la gendarmerie nationale développe sa coopération à l’international, en particulier en assurant la formation d’unités d’intervention étrangères par le GIGN et ses antennes dans les domaines du tir, de l’intervention, de la protection et de l’observation-recherche. Depuis 2018, un officier supérieur est affecté en Côte d’Ivoire, à l’école nationale à vocation régionale (ENVR) destinée à former les cadres des armées étrangères en contre-terrorisme au Sahel.
 
@@ -3038,7 +2957,6 @@ e) Répondre à la menace NRBC
 La gendarmerie poursuit sa montée en puissance en matière de préparation et de gestion d’une crise à caractère NRBC. Après avoir prépositionné ses équipements de protection individuelle de manière stratégique sur le territoire, la gendarmerie a planifié et débuté leur renouvellement, grâce à des crédits du secrétariat général de la défense et de la sécurité nationale (SGDSN).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 89 -->
 
 Elle s’est également dotée d’une « task force » criminalistique NRBC s’appuyant sur les capacités de la cellule nationale NRBC (C2NRBC) et de l’Institut de recherche criminelle de la gendarmerie (IRCGN). Cette «  task force », unique en Europe, a vocation, notamment grâce à l’achat sur crédits SGDSN d’un véhicule d’intervention Biotox-Piratox (VIBP), à réaliser dans une zone contaminée un maximum d’actes criminalistiques et forensiques, afin d’exploiter au plus vite les traces et indices et renseigner les autorités administratives et judiciaires. La C2NRBC et l’IRCGN travaillent à une approche intégrée de levée de doute, d’identification et d’analyse criminelle en milieu dégradé.
 
@@ -3075,7 +2993,6 @@ En matière de participation aux missions multilatérales, la gendarmerie engage
 [1] La chaîne de contre-terrorisme nucléaire est constituée de l’ensemble des unités d’intervention spécialisée de la gendarmerie concourant à la protection physique des installations et matières nucléaires.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p090-t152 pages=90 -->
 - **Titre** : P161 SÉCURITÉ CIVILE
@@ -3118,7 +3035,6 @@ L’activité 2019 du groupement d’intervention du déminage représente 15 3
 La direction générale de la sécurité civile et de la gestion des crises du ministère de l’intérieur exerce une double responsabilité à l’égard des risques majeurs et des secours. Elle intervient à la fois en tant qu’acteur des secours et comme coordonnateur de l’ensemble des partenaires, au nombre desquels les acteurs de la chaîne opérationnelle.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 91 -->
 
 La DGSCGC, au nom de l’État, met à la disposition de la population les moyens nationaux de la sécurité civile, au quotidien ou lors de crises majeures (naturelles, technologiques, terroristes), en métropole comme en outre-mer, en anticipation d’un événement annoncé ou en réaction à une crise inopinée. Les personnels et les moyens nationaux concourent ainsi à la politique transversale de défense et de sécurité nationale notamment par l’action des démineurs (neutralisation d’objets suspects, lutte anti-terroriste, capacité de lutte nucléaire, radiologique, biologique, chimique et explosive (NRBC-E)), des avions, des hélicoptères et des unités d’instruction et d’intervention de la sécurité civile (UIISC) ainsi que la capacité nationale de renfort pour l’intervention à bord des navires (CAPINAV).
 
@@ -3169,7 +3085,6 @@ L’action comporte également la veille des événements de sécurité civile e
 Par ailleurs, elle est activée 2 à 3 fois par an, depuis 2010, dans le cadre des exercices majeurs organisés par le SGDSN. Le dernier exercice de cette envergure a été monté les 27 et 28 novembre 2019, baptisé « Variole 19 » et simulant une crise sanitaire de grande ampleur.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Action n° 12 : Préparation et interventions spécialisées des moyens nationaux
 
@@ -3206,7 +3121,6 @@ Les activités du GID ont représenté en 2019 :
 - 12 073 interventions sur munitions (EOD).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 93 -->
 
 La sous-action n° 5 « Préparation et Intervention des moyens nationaux de soutien » regroupe l’ensemble des personnels et des moyens mis en œuvre, en intervention, par les établissements de soutien opérationnel et logistique. Cette composante essentielle de l’intervention opérationnelle permet ainsi, en sus des autres moyens nationaux d’apporter une réponse adaptée lors du déroulement de crises majeures comme par exemple dans le cadre de l'état d'urgence sanitaire, tout en maximisant le recours aux synergies internes aux moyens nationaux. Cette sous-action porte notamment les dépenses relatives à l’immobilier et la réserve nationale.
 
@@ -3241,7 +3155,6 @@ Enfin, la sous-direction des moyens nationaux (SDMN) de la DGSCGC, par son activ
 Le ministère de l’intérieur est chargé des missions relatives à la sécurité et aux libertés publiques ainsi qu’au bon fonctionnement des institutions locales et de la vie démocratique. Par la permanence de son fonctionnement, son maillage territorial, et sa dimension interministérielle, le réseau préfectoral assure la présence de l’État sur le territoire.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Il exerce ses missions à travers le réseau des préfectures (département, région, zone), des sous-préfectures, des hauts commissariats et des représentations de l’État outre-mer, auquel il revient de mettre en œuvre les politiques publiques de l’État et d’assurer la coordination de ses services déconcentrés sur l’ensemble du territoire sous l’autorité du préfet.
 
@@ -3274,7 +3187,6 @@ L'évaluation financière effectuée repose sur les dépenses de personnel :
 - des préfets, des sous-préfets territoriaux et des directeurs de cabinet, au prorata du temps consacré à la politique de défense et sécurité nationale.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS PAR PROGRAMME Défense et sécurité nationale DPT 95 -->
 
 L'ensemble des dépenses de hors titre 2 afférentes à ces agents sont intégrées dans l'évaluation financière (sur la base d'un coût moyen de fonctionnement et de structure par agent et de l'intégration des frais de représentation propres à chaque profil des fonctions du corps préfectoral, au prorata du temps respectif qu'ils consacrent à la politique de défense et de sécurité nationale).
 
@@ -3285,7 +3197,6 @@ L’estimation 2021 repose sur les hypothèses d’évolution des crédits du pr
 Précision complémentaire  : Une partie de la contribution financière du programme à la politique transversale de sécurité nationale figure également dans le DPT « Sécurité civile ».
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Défense et sécurité nationale DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ## PRÉSENTATION DES PRINCIPALES DÉPENSES FISCALES PARTICIPANT À LA POLITIQUE TRANSVERSALE
 

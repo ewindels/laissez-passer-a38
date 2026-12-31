@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -100,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Solidarité, insertion et égalité des chances
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité, insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -126,7 +123,6 @@ La mission « Solidarité, insertion et égalité des chances », qui porte ces 
 Les crédits du programme étaient en 2015 largement consacrés à financer la partie « activité » du revenu de solidarité active » (RSA-activité) au travers d’une dotation au fonds national des solidarités actives (FNSA). Dans ce cadre, le plan pluriannuel de lutte contre la pauvreté et pour l'inclusion sociale adopté le 21 janvier 2013 et actualisé par la feuille de route du 3 mars 2015 prévoit la revalorisation du montant forfaitaire du RSA de 10 % sur 5 ans (d’ici à 2017) au-delà de l’inflation. Les revalorisations exceptionnelles sont intervenues en septembre 2013, 2014 et 2015 (+2 % par an) sachant que le RSA est également revalorisé de l'inflation prévisionnelle au 1 er janvier de chaque année (à compter de 2016, la revalorisation légale du RSA intervient au 1 er avril sur la base de l’inflation constatée). Ainsi, le Gouvernement s’est constamment engagé pour le soutien du pouvoir d’achat des familles modestes, et dans la lutte contre la pauvreté. L’année 2015 a été marquée par l’important travail fourni pour la mise en place de la prime d’activité au 1er janvier 2016. La prime d’activité, regroupant RSA-activité et prime pour l’emploi, renouvelle profondément le dispositif français de soutien aux travailleurs, en apportant un complément significatif de revenu aux actifs percevant des revenus d’activité modestes et moyens. Bénéficiant d’une large communication publique, de la mise en place rapide d’outils numériques de simulation et d’une procédure simplifiée d’ouverture de droits, la prime d’activité connaît une dynamique très satisfaisante au cours des premiers mois de 2016. Dans le domaine de la politique d’aide alimentaire, la pérennité du système d’aide européenne aux plus démunis est assurée depuis 2014 par la mise en place du nouveau Fonds Européen d’Aide aux plus Démunis (FEAD). Ce fonds structurel garantit des financements européens alloués à la France sur la période 2014-2020 à hauteur de 499,2 M€, complétés d’un cofinancement de la France à hauteur de 15 %, portant le montant global du financement FEAD sur la période à 587,4 M€. La Direction générale de la cohésion sociale a été désignée autorité de gestion de ce nouveau Fonds structurel. La France a été le premier pays européen à obtenir la validation de la Commission européenne sur le programme opérationnel qu’elle a proposé pour la mise en œuvre du Fonds et a obtenu les premiers remboursements de la Commission européenne pour l’achat de denrées en 2015. Grâce à ces moyens qui soutiennent l’activité des grands réseaux associatifs de distribution alimentaire, ce sont plus de 4 millions de personnes qui ont été aidées en 2015. Le programme 304 assure également le financement des structures assurant la protection juridique des majeurs, garantissant aux adultes vulnérables une protection juridique adaptée à leurs besoins. Les schémas régionaux de l’activité tutélaire ont été révisés afin d’adapter et de réguler l’offre de service et d’améliorer les réponses aux besoins des populations concernées. Par ailleurs, la politique de convergence tarifaire des services mandataires s’est poursuivie afin de garantir une répartition au plus juste des ressources disponibles.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité, insertion et égalité des chances Mission 9 -->
 
 Dans le domaine du soutien à la jeunesse vulnérable, des travaux ont été engagés en 2014 et 2015 afin d’améliorer la connaissance de l’activité des Points d’accueil et d’écoute jeunes (PAEJ) complétant les travaux de l’Inspection générale des affaires sociales en 2013 sur les Maisons des adolescents.
 
@@ -141,7 +137,6 @@ Le programme 157 « Handicap et dépendance » représente le programme le plus 
 - Assurer une parité effective dans la sphère publique Pour accélérer la mise en œuvre de cette égalité réelle, la loi n° 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes a défini les objectifs d’une politique intégrée de l’égalité. Première loi cadre pour les droits des femmes, elle doit permettre des avancées importantes en faisant notamment de l’égalité une politique publique transversale impliquant l’ensemble des acteurs publics, en augmentant le niveau d’emploi des femmes et en favorisant le partage des responsabilités parentales, en rendant possible l’égalité des rémunérations et des parcours professionnels, en promouvant la mixité des métiers et l'égalité professionnelle et en protégeant les familles monoparentales victimes d’impayés de pension alimentaire. L’exercice 2015 a par ailleurs été marqué par la poursuite du 4 e plan de prévention et de lutte contre les violences faites aux femmes (2014-2016). Au-delà du renforcement de l’ordonnance de protection dont la durée est prolongée de 4 à 6 mois et du principe de l’éviction du conjoint violent du domicile du couple, la généralisation du dispositif « téléphone grave danger » (TGD) a été lancée au second semestre 2014 pour un déploiement effectif au 31 décembre 2015. La lutte contre le harcèlement et les violences sexuelles a également été renforcée à travers la loi, notamment dans l’armée et les universités.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité, insertion et égalité des chances Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 Les directions support  qui pilotent les moyens des ministères chargés des affaires sociales, de la santé, du sport, de la jeunesse et de la vie associative inscrits sur le programme 124 « Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative » ont poursuivi leur activité en 2015 dans le respect d’une triple exigence :
 
@@ -160,7 +155,6 @@ La loi n°2015-1776 du 28 décembre 2015 relative à l’adaptation de la socié
 S’agissant de la protection juridique des majeurs, cette loi prévoit également des dispositions visant à améliorer les pratiques (extension aux mandataires individuels et aux préposés de l’obligation de remettre le document individuel de prise en charge à chaque majeur protégé), et a renforcé les dispositions encadrant l’activité et la fonction de mandataire judiciaire à la protection des majeurs (mise en place d’une procédure d’appel à candidature fondée sur des critères qualitatifs pour l’agrément des mandataires individuels et encadrement du cumul de l’exercice de la fonction de mandataire selon des modalités différentes). La loi n°2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016 a prévu le transfert du financement de la dotation globale de financement des établissements et services d’aide par le travail (ESAT) du budget de l’État vers l’assurance maladie à compter du 1er janvier 2017. Cette mesure de simplification du périmètre de financement des établissements et services pour personnes handicapées est accompagnée d’une disposition de généralisation de la contractualisation pluriannuelle pour ces établissements en six ans à compter du 1 er janvier 2016. Cette contractualisation, portant sur les objectifs et moyens des établissements, donne un cadre de responsabilité et de confiance aux établissements et porte les ambitions d’évolution de leur offre d’accompagnement. Pour lutter contre la prostitution, les débats se sont poursuivis au Parlement tout au long de l’année en vue de l’adoption d’une proposition de loi visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituées. Cette proposition prévoit plus particulièrement la mise en place d’un parcours de sortie de la prostitution et d’insertion sociale et professionnelle ainsi que d’un fonds de prévention de la prostitution et d’accompagnement des personnes prostituées. Le texte a finalement été adopté définitivement par l’Assemblée nationale le 6 avril 2016.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Solidarité, insertion et égalité des chances Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -202,7 +196,6 @@ S’agissant de la protection juridique des majeurs, cette loi prévoit égaleme
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -247,7 +240,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité, insertion et égalité des chances Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -333,10 +325,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Solidarité, insertion et égalité des chances Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -389,10 +379,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité, insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2015 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Solidarité, insertion et égalité des chances ANALYSE DES COÛTS Mission 17 -->
 
 ## ANALYSE DES COÛTS
 
@@ -411,7 +399,6 @@ La comptabilité d’analyse des coûts est destinée à analyser les coûts des
 La dépense complète de la mission « Solidarité, insertion et égalité des chances » s’élève à 15 676,1 M€. 18,6 % de cette dépense (soit 2 908,6 M€) ont été consacrés aux politiques d’inclusion sociale et de protection des personnes (programme 304), 76,6 % (soit 12 008,7 M€) ont été consacrés aux politiques en faveur des personnes handicapées et dépendantes (programme 157) et 0,3 % (42,1 M€) à la politique pour l’égalité entre les femmes et les hommes (programme 137).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Solidarité, insertion et égalité des chances Mission ANALYSE DES COÛTS PLR 2015 -->
 
 Le programme 304  a bénéficié de 8,4 % des dépenses déversées par le programme 124 (65,0 M€), soit une proportion identique à celle de la LFI (8,4 %). Pour sa part, le programme 157 a bénéficié de 11,6 % des dépenses déversées par le programme 124 (90,3 M€), ce qui correspond à une proportion stable par rapport à la LFI (11,7 %). Enfin, le programme 137 a bénéficié de 2,3 % des dépenses déversées par le programme 124 (17,7 M€), soit une proportion légèrement plus faible que celle de la LFI (2,7%).
 
@@ -426,7 +413,6 @@ Il en découle les variations suivantes entre dépenses directes et dépenses co
 ### COMPARAISON PAR PROGRAMME DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Solidarité, insertion et égalité des chances ANALYSE DES COÛTS Mission 19 -->
 
 ### ANALYSE DES ÉCARTS ENTRE DÉPENSES COMPLÈTES ET CRÉDITS LFI COMPLETS
 
@@ -461,7 +447,6 @@ La dépense complète pour 2015 (42,1 M€) est inférieure de 4,5 M€ à la pr
 La répartition des dépenses déversées par le programme 124 vers les programmes de politiques publiques est globalement stable par rapport aux déversements effectués en LFI 2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Solidarité, insertion et égalité des chances Mission ANALYSE DES COÛTS PLR 2015 -->
 
 Légende : Programme 183 : Protection maladie. Programme 204 : Prévention, sécurité sanitaire et offre de soins. Programme 304 : Inclusion sociale, protection des personnes et économie sociale et solidaire. Programme 157 : Handicap et dépendance. Programme 137 : Égalité entre les hommes et les femmes. Programme 163 : Jeunesse et vie associative. Programme 219 : Sport. Programme 135 : Urbanisme, territoires et amélioration de l'habitat. Programme 177 : Prévention de l'exclusion et insertion des personnes vulnérables. Programme 147 : Politique de la ville. Programme 104 : Intégration et accès à la nationalité française. Programme 303 : Immigration et asile. Programme 102 : Accès et retour à l'emploi. Programme 103 : Accompagnement des mutations économiques et développement de l'emploi. Programme 111 : Amélioration de la qualité de l'emploi et des relations du travail
 
@@ -478,7 +463,6 @@ Cette répartition des ETPT du plafond d’emplois s’est appuyée sur la répa
 On notera que la méthode de calcul des dépenses de personnels, présentées dans la partie Justification au premier euro du programme 124, a été affinée pour le RAP 2015. En RAP, la méthode retenue a consisté à appliquer un coût moyen par catégorie d’agent en administration centrale et en services déconcentrés alors qu’en PAP, la méthode retenue avait consisté à appliquer un coût moyen par catégorie d’agents non différencié entre l’administration centrale et les services déconcentrés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 Solidarité, insertion et égalité des chances ANALYSE DES COÛTS Mission 21 -->
 
 Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler que seule la moitié des dépenses du programme 124 a été déversée sur des programmes du budget de l’État. En effet, l’autre moitié n’a été déversée sur aucun programme du budget général de l’État dans la mesure où ces dépenses ont été consacrées aux politiques de sécurité sociale ainsi qu’aux agences régionales de santé. Il s’agit des dépenses de personnels et de fonctionnement d’une partie des agents des ministères sociaux (de la direction de la sécurité sociale, principalement) qui sont rémunérés par le programme 124, mais qui travaillent à des missions dont le financement relève du projet de loi de financement de la sécurité sociale. Le suivi de la sécurité sociale ne relevant pas du champ de l’État dans le domaine budgétaire, ces dépenses n’ont donc pas pu être déversées sur un programme du budget de l’État. Il en va de même des agents rémunérés par les agences régionales de santé qui concourent au déploiement des politiques d’offre de soins et de suivi de l’ONDAM. Les dépenses de financement des agences régionales de santé n’ont donc pas été déversées (action 17 du programme 124).
 
@@ -530,7 +514,6 @@ Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Solidarité, insertion et égalité des chances Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p022-t324 pages=22 -->
 - **Unité** : (en milliers d’euros)
@@ -551,7 +534,6 @@ Enfin, comme pour la CAC du PLF 2015 et de la LFI 2015, il convient de rappeler 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 Solidarité, insertion et égalité des chances ANALYSE DES COÛTS Mission 23 -->
 
 ### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -579,14 +561,12 @@ La mission « Solidarité, insertion et égalité des chances » comprend quatre
 Programme 137 Le montant des dépenses directes sur le programme 137, à hauteur de 23,5 M€, est quasiment similaire aux coûts (+0,3 % d’écart). Ainsi, les charges calculées ont très peu d’impact. Programme 157 Le programme 157 est un programme sur lequel sont imputés de nombreux dispositifs d’intervention (transferts) dont la gestion est déléguée à la Caisse Nationale d’Allocations Familiales (CNAF) et à l’Agence de Services et de Paiement (ASP). Ce programme comprend 11 912 M€ de dépenses directes et 11 574 M€ de coûts directs. Sur l’exercice 2015, les opérations d’inventaire ont donc diminué les coûts sur ce programme de 338 M€, soit -2,8 %, contrairement à l’exercice 2014 où les opérations d’inventaire avaient augmenté les coûts de 178 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Solidarité, insertion et égalité des chances Mission ANALYSE DES COÛTS PLR 2015 -->
 
 Cette évolution s’explique essentiellement par les opérations de réconciliation entre l’État et les organismes de Sécurité Sociale : les opérations de rattachement à l’exercice relatives à l’AAH et à l’Allocation Supplémentaire d’Invalidité (ASI) ont un fort impact négatif sur les coûts 2015 (-357 M€ pour l’AAH et -11 M€ pour l’ASI, par rapport aux dépenses). À l’inverse, les opérations relatives à l’ASP et les variations relatives aux provisions pour transferts aux ménages augmentent les coûts respectivement de 11 M€ et 20 M€. Toutefois, ce sont les informations relatives aux engagements hors bilan (EHB), figurant à l’annexe du Compte Général de l’État, qui permettent une appréciation globale de ce programme. Les EHB sont les obligations potentielles de l’ État correspondant à des transferts pour lesquels l’ensemble des conditions nécessaires à la constitution du droit du bénéficiaire n’est pas réalisé à la fin de l’exercice ou doit être maintenu sur des périodes postérieures. Ainsi, des EHB d’un montant de 26 518 M€ ont été comptabilisés sur ce programme. Ils concernent principalement les dispositifs AAH (20 330 M€), Garantie de Ressources des Travailleurs Handicapés (GRTH) (3 846 M€) et ASI (2 341 M€).
 
 En 2015, l’EHB relatif à l’AAH a été fiabilisé en intégrant, pour la première fois, les données relatives à la caisse centrale de la mutualité sociale agricole (CCMSA), en plus des données de la CNAF. Programme 304 Le programme 304 est un programme sur lequel sont imputés de nombreux dispositifs d’intervention (transferts). Ce programme comprenant 2 847 M€ de dépenses directes et 2 862 M€ de coûts directs est peu impacté par les charges calculées. Les opérations de réconciliation avec les organismes de sécurité sociale, et plus particulièrement celles concernant le dispositif du Revenu de Solidarité Active (RSA), expliquent l’essentiel des 15 M€ (+0,55 %) d’écart entre coûts et dépenses. Toutefois, les informations contenues dans les engagements hors bilan (EHB) donnent une meilleure appréciation de ce programme, avec 2 283 M€ comptabilisés à ce titre. Suite à l'engagement du Président de la République instaurant la prime d'activité au 1er janvier 2016, l'EHB relatif au Revenu de Solidarité Active (RSA) a été revu à la baisse en passant de 1 859 M€ au 31 décembre 2014 à 7 M€ au 31 décembre 2015. Seul subsiste l'engagement relatif au RSA jeune qui a été maintenu par la réforme. Un nouvel EHB de 2 273 M€ a été intégré dans les comptes de l'État au titre du nouveau dispositif de la prime d'activité qui remplace le RSA activité et la Prime pour l'Emploi (PPE). Cet  engagement a été comptabilisé à ce titre, car les bénéficiaires du RSA activité n'ont pas eu de démarche à effectuer pour bénéficier de ce dispositif sur le premier trimestre 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 304 -->
 
 # Inclusion sociale, protection des personnes et économie sociale et solidaire
 
@@ -605,7 +585,6 @@ En 2015, l’EHB relatif à l’AAH a été fiabilisé en intégrant, pour la pr
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -624,12 +603,10 @@ En France, en 2013, 8,6 millions de personnes vivent en dessous du seuil de pauv
 - l’action partenariale au plus près des territoires et des personnes. Ainsi, plusieurs mesures ont ainsi pu être mises en œuvre à travers les actions du programme 304 : Dans le domaine de l’accès aux droits et aux biens essentiels et de la simplification, les caisses d’allocations familiales (CAF) ont dépassé l’objectif de mise en œuvre de 100 000 « rendez-vous des droits » (234 476 rendez-vous des droits au 31 décembre 2015). En matière de simplification, le simulateur multi-prestations « Mes Aides.gouv.fr » propose une simulation globale des différentes allocations auxquelles peut prétendre une personne, en fonction de sa situation familiale et de son niveau de ressources. La politique de revalorisation des minimas sociaux et des prestations familiales s’est par ailleurs poursuivie en 2015 conformément aux engagements pris par le gouvernement. La loi du 17 août 2015 relative au dialogue social et à l’emploi a ainsi créé la prime d’activité, aide financière à destination des travailleurs modestes, ouvertes aux jeunes actifs dès 18 ans, qui se substitue depuis le 1er janvier 2016 au RSA Activité et à la prime pour l’emploi.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 304 27 -->
 
 En outre, la politique de l’aide alimentaire, qui consiste en premier lieu à répondre aux besoins vitaux des personnes, constitue une priorité car elle offre un point de départ particulièrement efficace pour initier un accompagnement et des démarches d’inclusion. La pérennité du système d’aide européenne aux plus démunis en matière d’aide alimentaire est assurée depuis  2014 par la mise en  place du nouveau fonds européen d’aide aux plus démunis (FEAD) et la sécurisation des financements européens alloués à la France sur la période 2014-2020 (500 M€), complétés par 15 % de financements de l’État, portant le montant global du financement FEAD sur la période à 587,4 M€. Ce fonds permet d’acheter des denrées au travers d’appels d’offres réalisés par France Agrimer, organisme intermédiaire unique, qui intervient pour le compte et au nom du ministère des affaires sociales et de la santé. En complément du dispositif européen, le gouvernement a choisi de financer sur les crédits nationaux du programme 304 les épiceries sociales qui ne peuvent prétendre aux financements européens en raison de l’application du principe de gratuité de distribution des denrées et dont l’action est tout à fait importante pour la solidarité nationale. En 2015, les moyens octroyés ont permis d’assurer la mise à disposition d’une aide alimentaire à environ 4 millions de personnes. S’agissant des autres mesures du plan concourant à la politique d’inclusion sociale, on peut relever : Dans le domaine de l’accès à l’emploi, un objectif dépassé pour la « garantie jeunes » avec 34 172 jeunes en cours d’accompagnement au 31 décembre 2015 (contre 10 000 prévus). On peut également noter une offre d’accompagnement global (protocole national signé par Pôle emploi, l’assemblée des départements de France et le ministère de l’emploi) déclinée dans 83 départements (31 854 demandeurs d’emploi), une prestation de suivi dans l’emploi déployée à titre expérimental depuis le 1 er novembre 2015, ou encore l’expérimentation « contrats aidés-structures apprenantes » mise en œuvre depuis 2015 dans 8 régions. La mise en place du droit réel à une formation qualifiante gratuite pour les demandeurs d’emploi s’est par ailleurs traduite, via le fonds paritaire de sécurisation des parcours professionnels, par l’abondement d’une dotation de 100 heures du compte personnel de formation pour tout demandeur d’emploi afin de permettre d’accéder à une formation qualifiante et certifiante. Dans le domaine de l’hébergement et du logement, 79 départements ont élaboré un « diagnostic à 360° » au 31 décembre 2015 permettant de mieux prendre en compte l’ensemble des situations et de comprendre les dynamiques locales. Le plan triennal de réduction des nuitées hôtelières 2015-2017 prévoit en outre une réduction de 10 000 nuitées consommées annuellement. Pour ce faire, un objectif de 13 000 places en dispositifs alternatifs a été fixé sur trois ans. À la fin du 3e trimestre 2015, les régions annonçaient l’ouverture de 4 004 places, soit 30% de l’objectif. Pour les  personnes en situation de précarité énergétique, le gouvernement a introduit dans le cadre de la loi du 17 août 2015 relative à la transition énergétique la création d’un « chèque énergie ». Le dispositif de garantie des loyers impayés, appelé « Vis@le » est aussi en place depuis janvier 2016. Dans le domaine de l’accès à la santé, la loi de financement de la sécurité sociale 2015 a acté la suppression des franchises et l’application du tiers payant intégral aux bénéficiaires de l’aide au paiement d’une complémentaire santé (ACS) au 1er juillet 2015. La loi de modernisation du système de santé du 17 décembre 2015 généralise quant à elle le tiers payant. Par ailleurs, elle introduit les notions de médiation sanitaire et interprétariat linguistique et l’accès gratuit à la vaccination dans les centres d’examens de santé de l’assurance maladie. Dans le domaine de l’enfance, de la famille et de la réussite éducative, la circulaire du 31 août 2015 précise les orientations en matière d’aide sociale visant à réduire les inégalités scolaires liées à la situation sociale des élèves (augmentation de 20 % des fonds sociaux, création de 150 postes d’assistants de service social). Enfin, dans le domaine de la gouvernance des politiques de solidarité, l’instruction du premier ministre du 16 juillet 2015 traduit la volonté de renforcer la territorialisation du plan, qui se structure au niveau territorial par l’élaboration de plans régionaux contre la pauvreté et pour l’inclusion sociale sous l’égide des préfets de région (21 plans formalisés ou en cours de formalisation). Les États généraux du travail social ont en outre donné lieu à un plan d’action interministériel en faveur du travail social et du développement social présenté le 21 octobre 2015 en conseil des ministres.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ### L’ÉCONOMIE SOCIALE ET SOLIDAIRE
 
@@ -644,7 +621,6 @@ Dans l’ensemble du champ de la lutte contre l’exclusion, la nécessité de f
 En 2015, le programme 304 a porté pour la première fois, en complément des crédits visant à améliorer la qualité des formations en travail social, l’enveloppe des crédits délégués à l’agence de services et des paiements (ASP), afin de simplifier la gestion des sessions de certifications, de rémunérer les membres des jurys des diplômes d’État en travail social et d’assurer la gestion, en phase initiale, de la certification des diplômes de travail social par la voie de la validation des acquis de l’expérience (VAE). L’objectif de long terme, visé au titre de cette action consiste à améliorer la qualité des formations délivrées par les établissements de travail social, qu’il s’agisse du processus de formation en tant que tel, un accent tout particulier étant mis sur l’accompagnement des modalités de professionnalisation des étudiants et des professionnels en parcours de formation, ou qu’il s’agisse de la qualité des certifications attestant de la qualification acquise par les étudiants ayant suivi les différents cursus de formation existants (formation initiale ou continue, VAE, parcours mixtes) permettant d’obtenir un diplôme de travail social.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 304 29 -->
 
 ### LA PROTECTION DES PERSONNES ET L’ACCOMPAGNEMENT DES JEUNES ET DES FAMILLES VULNÉRABLES
 
@@ -657,7 +633,6 @@ Le dispositif de protection juridique des majeurs vise à garantir aux adultes v
 - la quasi-totalité des schémas régionaux de l’activité tutélaire a été révisée. Ces schémas constituent un outil efficace, d’une part, pour adapter et réguler l’offre de service et, d’autre part, pour améliorer les réponses du système de protection juridique aux besoins des populations concernées. Il évite ainsi, grâce à une évaluation précise des besoins territoriaux, un développement incohérent de l’offre par rapport aux besoins. Cette révision va donc permettre de mieux évaluer les besoins, de réguler l’offre et d’accompagner les évolutions nécessaires du secteur de la protection juridique des majeurs. Dans le champ du soutien à la jeunesse vulnérable, des travaux ont été engagés en 2014 et 2015 afin d’améliorer la connaissance de l’activité des points d’accueil et d’écoute jeunes (PAEJ), complétant les travaux de l’Inspection générale des affaires sociales (IGAS) en 2013 sur les maisons des adolescents. Après une enquête menée auprès de plus de 300 PAEJ, qui a démontré l’utilité de ces structures auprès de jeunes présentant des fragilités, notamment d’ordre psychologique, ou dans leurs relations avec leurs familles, un travail de concertation avec les acteurs du secteur a permis en 2015 de commencer à élaborer des préconisations pour optimiser l’organisation et le fonctionnement de ces structures. L’approfondissement du diagnostic de la situation des établissements d’information, de consultation et de conseil familial (EICCF) et de leurs liens avec les autres dispositifs chargés de l’information, l’éducation et l’orientation sur la sexualité et la contraception a été initié par le biais d’une consultation des réseaux associatifs gestionnaires d’EICCF. Sur la base des résultats de l’enquête menée auprès de près de 300 EICCF, des scenarii d’évolution leur ont été présentés afin de recueillir leur avis sur les grandes options tenant au périmètre des missions, aux modes de financement, de pilotage et de contrôle ainsi qu’aux formations et à la reconnaissance des compétences des intervenants.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 <!-- tableau id=p030-t156 pages=30 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -679,7 +654,6 @@ Le dispositif de protection juridique des majeurs vise à garantir aux adultes v
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -719,7 +693,6 @@ Commentaires techniques
 Mode de calcul : L’indicateur mesure la part des bénéficiaires du RSA activité (foyers dont au moins un des membres a un emploi) dont les revenus d’activité sont supérieurs à 150 % du montant forfaitaire du RSA. Pour une personne seule, ce seuil correspond en 2015 (revalorisation du 1 er septembre) à 786 euros de revenu d’activité, soit environ 0,69 SMIC mensuel net. Numérateur : nombre de foyers bénéficiaires du RSA en emploi percevant un revenu d’activité supérieur à 150 % du montant forfaitaire qui leur est applicable (moyenne des 4 trimestres de l’année). Dénominateur : nombre de foyers bénéficiaires du RSA en emploi (moyenne des 4 trimestres de l’année). Source des données : fichiers CNAF
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### INDICATEUR 1.3 Taux de sortie du RSA pour dépassement de ressources
 
@@ -752,7 +725,6 @@ La mise en œuvre du RSA vise à faire du travail le levier majeur pour sortir d
 Pour 2015, le taux de reprise d'activité, quels que soient le salaire ou la durée du contrat, ne progresse pas par rapport à l’année précédente. En moyenne, chaque trimestre et comme en 2014, 7 % des foyers qui ne déclaraient aucun revenu d'activité en déclaraient un le trimestre suivant (contre 6,8 % en moyenne en 2013, et 7,1% en 2012). Cette stagnation ne permet pas de conclure à un réel effet de « levier » permis par le RSA activité, qui a par ailleurs été réformé au 1er janvier 2016.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 33 -->
 
 Le second sous-indicateur permet de mesurer la part des foyers allocataires du RSA sans emploi dont au moins l'un des membres reprenant une activité est une femme. Pour l’année 2015, ce taux s’élève à 31,6 %, soit une valeur proche de la réalisation 2014, qui reste en-deçà des prévisions. Là encore, la difficulté du RSA à favoriser l’activité des femmes a incité à la création de la prime d’activité, prestation qui soutien la bi-activité par une bonification individuelle.
 
@@ -789,14 +761,12 @@ Au dénominateur, on comptabilise les allocataires et conjoints qui bénéficien
 Source des données : fichiers CNAF, MSA, Pôle emploi (Statistiques mensuelles du marché du travail - STMT), DARES
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les bénéficiaires du RSA sans activité ou qui ne tirent de leur activité que des ressources limitées ont droit à un accompagnement social et professionnel adapté à leurs besoins, afin de faciliter leur accès à l’emploi ou de consolider leurs capacités professionnelles. Les bénéficiaires soumis aux droits et devoirs sont tenus de rechercher un emploi ou d’entreprendre des actions en faveur d’une meilleure insertion. Ils bénéficient à cette fin de l’accompagnement d’un référent unique désigné par l’organisme vers lequel le président du conseil général choisit de les orienter, dans le champ soit professionnel, soit social. Lorsqu’il est réalisé par Pôle Emploi ou par un organisme participant au service public de l’emploi, cet accompagnement donne lieu dans des délais variant d’un à deux mois à l'établissement d'un projet personnalisé d’accès à l’emploi, qui précise les engagements réciproques du bénéficiaire et de cet organisme en matière d'insertion professionnelle. Si des difficultés sociales existent, le bénéficiaire devra contracter un « contrat d’engagement réciproque » avec l’autorité chargée de l’accompagnement à dominante sociale. Les mêmes droits et obligations s'appliquent au bénéficiaire et à son conjoint, concubin ou partenaire pacsé, qui signent chacun le projet personnalisé d'accès à l'emploi ou le contrat d'engagement réciproque. L’indicateur 2.1 permet de mesurer l’inscription à Pôle emploi des seuls bénéficiaires adultes qui sont sans activité. Les bénéficiaires en activité (même réduite) ne rentrent pas dans le calcul du taux. Le nombre d’allocataires (ou conjoints) sans activité déclarés et inscrits à Pôle emploi est légèrement supérieur au tiers. En septembre 2015, environ 584 000 allocataires ou conjoints d’allocataires sans activité sont inscrits à Pôle emploi en catégorie A, pour plus de 1 624 000 personnes sans activité déclarée. Dans le double objectif d'améliorer l'accès aux droits sociaux des foyers bénéficiaires du RSA et de veiller au respect de la subsidiarité du RSA par rapport aux autres prestations sociales (ce qui recouvre aussi les indemnités chômage), il a été convenu, dans le cadre de la convention d’objectifs et de gestion conclue entre l’État et la caisse nationale des allocations familiales (CNAF) pour la période 2013-2017, que les caisses d’allocations familiales (mais aussi les caisses MSA) sensibiliseraient désormais les foyers bénéficiaires du RSA à leurs droits potentiels à une indemnisation chômage (allocation de retour à l’emploi et/ou allocation de solidarité spécifique). Pour éviter de renvoyer purement et simplement tous les foyers RSA vers Pôle emploi, dans la mesure où l'indemnisation du chômage implique une inscription sur la liste des demandeurs d'emploi, il a été convenu que les caisses utiliseraient un questionnaire permettant d'identifier qu'une indemnisation du chômage peut être ouverte. Cette démarche doit permettre de diriger vers Pôle emploi que les foyers directement concernés et non tous les foyers percevant du RSA socle. Cette mesure est d'ores et déjà appliquée par les caisses (CAF et CMSA) depuis le début de l'année 2014, avec l'accord de la délégation générale à l’emploi et à la formation professionnelle (DGEFP) et après avoir associé Pôle emploi. Par ailleurs, Pôle emploi a négocié avec l'assemblée des départements de France (ADF) un accord cadre dédié à de nouvelles modalités d'accompagnement global des demandeurs d'emploi, dont les foyers bénéficiaires du RSA. Il s'agit de clarifier et de revoir la répartition des compétences entre les conseils départementaux et les antennes de Pôle emploi en ce qui concerne l'offre d'accompagnement vers l'emploi, d'une part, et l'accompagnement social des publics en difficulté, d'autre part. Au niveau local, 83 départements avaient démarré l’accompagnement global au 31 décembre 2015, soit une progression très importante puisque ce nombre n’était que de 16 au 1 er janvier de cette même année. L'ensemble de ces mesures devrait permettre à terme d'améliorer le taux de retour à l'emploi des foyers bénéficiaires du RSA socle seul mais il apparaît pour le moment difficile de prévoir dans quelles proportions.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 35 -->
 
 ### OBJECTIF N° 3
 
@@ -829,7 +799,6 @@ Cette hausse s’inscrit dans un contexte dégradé de l’adoption internationa
 Dans ce contexte, la Cour des comptes, dans son rapport public de 2014 « L’organisation de l’adoption internationale en France : une réforme à poursuivre » a recommandé aux tutelles de l’AFA d’engager une réflexion sur les missions et les modalités d’intervention de l’agence, en l’inscrivant dans un questionnement plus large sur l’adoption internationale en France et sur l’économie générale de son organisation afin de renforcer son efficacité.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 4
 
@@ -861,7 +830,6 @@ S’agissant du premier sous-indicateur, le taux d’appels décrochés par le S
 Ces résultats positifs montrent à la fois un meilleur ciblage du SNATED par les appelants et donc un meilleur repérage des situations de danger ou de risque de danger pour les mineurs (troisième sous-indicateur). Ils montrent également un réel souci de performance de la part du SNATED et confirment que ce dernier constitue un maillon essentiel du système d’alerte en matière de protection de l’enfance.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 304 37 -->
 
 ### OBJECTIF N° 5
 
@@ -893,7 +861,6 @@ Le financement sous forme de dotation globale a donc permis, grâce à la mise e
 Les résultats sont légèrement en-deçà des prévisions compte tenu des modifications de paramétrage intervenues depuis 2014 et du resserrement des cibles de convergence (10 % au lieu de 20 % précédemment).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -926,7 +893,6 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 39 -->
 
 <!-- tableau id=p039-t256 pages=39 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -955,7 +921,6 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1004,7 +969,6 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1037,7 +1001,6 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1084,7 +1047,6 @@ Les résultats sont légèrement en-deçà des prévisions compte tenu des modif
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 43 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1112,15 +1074,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 43 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p044-t577 pages=44-45 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (6)
@@ -1138,15 +1097,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 304 45 -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1191,7 +1147,6 @@ Le programme 304 regroupe les actions et les crédits contribuant au financement
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 47 -->
 
 Les crédits inscrits en LFI 2015 pour le programme 304 résultent des amendements et taxations intervenus lors des débats parlementaires sur le projet de loi de finances pour 2015 :
 
@@ -1220,7 +1175,6 @@ Les crédits initiaux ouverts en LFI 2015 ont été affectés par différents mo
 - Les crédits LFR 2015-1800 du 29 décembre 2015 : 196 656 604 € en AE et 209 344 974 € en CP.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Un seul mouvement de crédits est venu diminuer les crédits du programme 304 en 2015. Il s’agit du décret de transfert 2015-1600 du 8 décembre 2015 en faveur du Programme 123 « Conditions de vie outre-mer » pour un montant de 400 000 € correspondant à la contribution du ministère des Affaires sociales, de la santé et des droits des femmes à la subvention d’équilibre versée à l’Institut de Formation aux Carrières Administratives Sanitaires et Sociales (IFCASS) par le ministère de l’outre-mer. L’ensemble des mouvements réglementaires et lois de finances rectificatives a conduit à majorer les crédits du programme 304 de + 206 434 573 € en AE et + 219 308 486 € en CP, soit + 8%. Au 31 décembre 2015, le montant des crédits ouverts sur le programme 304 s’est élevé à 2 837 064 441 € en AE et 2 849 938 354 € en CP.
 
@@ -1252,7 +1206,6 @@ La mise en réserve de précaution constituée en 2015 représente, en applicati
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 49 -->
 
 Le recours à la fongibilité a permis d’optimiser la gestion des crédits. Les BOP régionaux Des redéploiements de crédits au sein des BOP régionaux ont été réalisés sur les actions suivantes :
 
@@ -1291,7 +1244,6 @@ FranceAgriMer : 16 527 044 € en AE /  28 765 407 € en CP :
 - 4 560 333 € destinés à l’approvisionnement des épiceries sociales. Ces subventions imputées, sur l’action 14 «aide alimentaire» du programme 304 relèvent uniquement de crédits d’intervention (titre 6).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p050-t161 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1327,7 +1279,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1364,7 +1315,6 @@ L’essentiel des crédits de l’action 11 concerne la contribution de l’Éta
 Les recettes du fonds national des solidarités actives sont notamment constituées du produit de la fraction de la contribution exceptionnelle de solidarité reversé par le fonds de solidarité. L'Etat assure l'équilibre du fonds national des solidarités actives en dépenses et en recettes. En 2015, les crédits d’intervention consommés sur cette action s’élèvent à 2 525 332 457 € en AE = CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### FONDS NATIONAL DES SOLIDARITES ACTIVES (FNSA)
 
@@ -1389,7 +1339,6 @@ Les versements du FNSA aux organismes de sécurité sociale (ACOSS/CNAF et CCMSA
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 53 -->
 
 ### RSA « jeunes actifs »
 
@@ -1410,7 +1359,6 @@ L’article 135 de la loi de finances pour 2010 a posé le principe d’une exte
 Conformément aux dispositions de l’ordonnance n° 2011-1641 du 24 novembre 2011 portant extension et adaptation du revenu de solidarité active au département de Mayotte, le revenu de solidarité active est entré en vigueur à Mayotte le 1er janvier 2012. Toutefois, compte tenu des spécificités de Mayotte, le versement des prestations sociales s’effectue selon des taux adaptés, différents des autres départements. Dans un premier temps, ces prestations ont représenté le quart de leur montant en métropole. Puis elles ont augmenté progressivement, pour atteindre 50 % du montant métropolitain en 2014, cette revalorisation ayant été initiée dès 2013. Elles doivent enfin atteindre le niveau de la métropole d’ici 25 ans. Les versements 2015 du FNSA pour le RSA activité Mayotte se sont élevés à 0,8 M€. Un reliquat de crédits 2014 vient majorer de  0,2 M€ la contribution État. Celle-ci est donc portée à 1 M€ pour une dépense effective de 1,6 M€.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Prime de Noël
 
@@ -1429,7 +1377,6 @@ Une opération de régularisation à hauteur de 40 M€ est inscrite en dépense
 A partir de 2015, le FNSA ne dispose plus d’enveloppe de crédits pour financer des dépenses au titre de l’aide personnalisée de retour à l’emploi (APRE). Les reliquats des années précédentes peuvent cependant être mobilisés.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 55 -->
 
 ### Recettes du FNSA
 
@@ -1467,7 +1414,6 @@ Les recettes du fonds national des solidarités actives sont notamment constitu�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p056-t175 pages=56 -->
 - **Titre** : ACTION N° 12 Economie sociale et solidaire
@@ -1498,7 +1444,6 @@ Compte tenu des erreurs d’imputation constatées sur la catégorie et le titre
 Positionnés auprès des préfets de région, les correspondants régionaux de l’ESS ont pour mission de coordonner les acteurs régionaux de l’ESS, soutenir la chambre régionale de l’ESS (CRESS), développer les relations avec les collectivités territoriales et mobiliser les différents financements idoines. Les correspondants régionaux doivent également coordonner et animer dans la région l’action des services déconcentrés concernés. Ils concourent à l’élaboration des conventions pluriannuelles d’objectifs établies entre l’État et les CRESS et accompagnent le développement de l’économie sociale sur les territoires. Cette mission a été rappelée dans une instruction du 7 juillet 2012 du ministre délégué auprès du ministre de l’économie et des finances chargé de l’économie sociale et solidaire et de la consommation.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 57 -->
 
 Les correspondants régionaux de l’ESS participent à des rencontres nationales du réseau quatre ou cinq fois par an. Une journée a été notamment consacrée aux différentes modalités de financement du secteur de l’économie sociale et solidaire.
 
@@ -1521,7 +1466,6 @@ Initiée à l’issue de l’année européenne de lutte contre la pauvreté et 
 Le montant réel des dépenses d’intervention s’élève à 4 203 068 € en AE et 3 993 068 € en CP après correction des erreurs d’imputation constatées pour un montant total de 2 012 € en AE = CP dont la nature de dépense se rattache à l’action 16. De même, une correction sur la catégorie de produit a été apportée (45 000 € au titre des dépenses d’intervention imputées à tort sur la catégorie de dépense de subventions pour charges de service public).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Économie sociale et solidaire (ESS) : 2 668 892 € en AE et 2 468 892 € en CP
 
@@ -1538,7 +1482,6 @@ L’année 2015 a été marquée par la mise en application à travers l’élab
 Il s’agit des dépenses exécutées au titre des CRESS : gérées par les services déconcentrés dans le cadre de conventions pluriannuelles d’objectifs dans la plupart des régions ou dans le cadre de subventions annuelles pour les autres, ces financements visent à renforcer la structuration des CRESS comme organisations représentatives de l’économie sociale et solidaire dans les territoires. Dans ce cadre, les CRESS se donnent pour mission de développer la reconnaissance de l’économie sociale et solidaire dans les politiques régionales, et d’animer les réseaux d’entreprises de l’économie sociale et solidaire (coopératifs, mutualistes, associatifs…) notamment dans le cadre du mois de l’économie sociale. Elles concourent à recueillir les données statistiques et informatives sur le secteur afin d’alimenter des recherches régionales et nationales dans le cadre de l’Observatoire national de l’économie sociale et solidaire. Certaines participent à la promotion de dispositifs d’emploi et à différentes expériences de développement économique et assurent, dans certaines régions, des missions de service public auprès du secteur.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 59 -->
 
 ### Réserves parlementaires : 273 600 € en AE = CP
 
@@ -1568,7 +1511,6 @@ Les crédits de l’action 13 soutiennent les pratiques innovantes dans le champ
 Le montant des dépenses de fonctionnement s’élève pour 2015 à 162 648 € en AE et 123 930 € en CP. Il s’agit d’un montant versé au cabinet Ernest & Young  (appui SGMAP) visant à créer ou à renforcer une dynamique transversale régionale entre les services de l’État, les collectivités locales et des partenaires privés autour de l'innovation sociale, afin de permettre l'émergence et l'identification des initiatives innovantes sur les territoires concernés ainsi qu’un soutien actif à leur développement (Démarche Agille). La rénovation de la  gouvernance territoriale de la lutte contre les exclusions s’appuie sur la démarche AGILLE : « Améliorer la Gouvernance et développer l’Initiative Locale pour mieux Lutter contre l’Exclusion ». Fin 2015, 17 territoires et notamment des conseils départementaux constituent un panel diversifié de mise en œuvre des politiques de lutte contre la pauvreté. Ce travail en réseau permet aux collectivités de se faire l’écho des difficultés éventuelles de mise en œuvre du plan et de partager leurs initiatives. Par ailleurs, 5 clubs des expérimentateurs ont été mis en place, dont 2 en 2014 et 3 en 2015. Le club des expérimentateurs représente un espace d’échange entre les Conseils départementaux et les services de l’État en vue de favoriser les coopérations interinstitutionnelles sur les territoires. Il a permis de développer des outils concrets d’aide à la mise en œuvre du plan pauvreté : guides méthodologiques (« mise en place d’un guide des solidarités », « gestion des cas complexes »…), cartographie des instances / processus, recueil de pratiques inspirantes sur le travail en réseau et de réfléchir sur les modalités d’usage  du numérique au service des personnes.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p060-t164 pages=60 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1584,7 +1526,6 @@ Le montant des dépenses d’intervention s’élève à 766 250 € en AE = CP.
 - Action 1 : Territorialisation du plan pauvreté avec l’organisation de journées régionales et l’accompagnement de quelques régions dans la démarche de territorialisation du plan · Action 2 : Développement de démarche participative · Action 3 : Animation du club des expérimentateurs · Action 4 : Dispositif AAVA (Atelier d’adaptation à la vie active) · Action 5 : prise en compte des questions de santé dans le cadre de l’accompagnement dans le secteur de l’hébergement · Action 6 : Appui à la mise en place des points conseil budget À noter que cette association bénéficie également d’un financement (200 K€) au titre du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » compte tenu de la transversalité de certaines de ces actions. Mission Régionale d’Information sur l’Exclusion en Rhône Alpes : 33 000 € en AE = CP : 3e année de financement dans le cadre de la convention pluriannuelle d’objectifs conclue en 2013, pour développer une action sur la « Connaissance des situations de pauvreté, de précarité et d’exclusion sociale », à travers laquelle la MRIE souhaite initier deux démarches de croisements des savoirs entre institutions, associations et personnes en situation de précarité sur les thématiques suivantes : l’accompagnement au regard de l’emploi et Placement et précarité. Mouvement National des Chômeurs et des Précaires : 15 000 € en AE = CP qui met en place une action sur l’expression et la représentation collectives et organisées des chômeurs précaires. Les objectifs de cette action sont la lutte contre l’isolement des demandeurs d’emplois, l’accès à la vie et à l’expression collectives et associatives, l’accompagnement vers la connaissance et à l’usage des droits. Par ailleurs, ces crédits ont contribué à l’évaluation du simulateur multi prestations mes-aides (15 000 €). Le simulateur conçu pour apporter une information personnalisée sur l'éligibilité aux prestations sociales permet de connaître directement les montants auxquels pourraient avoir droit les bénéficiaires. L'évaluation de ce simulateur a pour objectif de savoir si, dans une population cible, les personnes ont recours à mes-aides lorsqu'elles ont connaissance de son existence et dans quelles proportions et si la consultation de ce service a bien pour effet d'augmenter le recours aux droits, dans quelles proportions et pour quelles prestations. De plus, une convention a été conclue avec la Fondation agir contre l’exclusion (FACE) dans le cadre de la création d’un fonds d’innovation public/privé pour le développement social (150 000 €). Ainsi, la création d'une fondation placée sous l'égide de FACE, aura vocation à soutenir des actions et programmes qui concourent au développement social des territoires ainsi qu'à définir de tester des indicateurs de retour sur investissement social. Trois objectifs ont été fixés à cette fondation : favoriser le développement social des territoires dans une logique d’investissement social, mobiliser un réseau d'entreprises pour favoriser le développement et l'investissement social, et développer la notion d’investissement social par l’expérimentation
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 61 -->
 
 Enfin, 4 subventions ont été versées au Secours populaire français (12 750 €), à la Maison de l'emploi et de la cohésion sociale de Lozère (15 000 €) pour des projets ponctuels), à Emmaüs Défi (60 000 €) et Association Debout (15  000 €).
 
@@ -1606,7 +1547,6 @@ Le montant total des crédits consommés en 2015 sur l’action 14 s’élève �
 - Fournir des denrées à une population en situation de précarité ou de pauvreté. · Proposer des aliments équilibrés en promouvant les recommandations du Programme national nutrition santé, notamment la consommation de fruits et de légumes mis à disposition. · Saisir l’occasion de la mise à disposition des denrées pour lutter contre l’exclusion : accompagnement social, retour vers l’emploi au travers des chantiers d’insertion. · L’aide alimentaire a pour objet la fourniture de denrées aux personnes les plus démunies. Cette aide est apportée tant par l’Union européenne que par l’État ou toute autre personne morale. Depuis 2015, le financement public de l’aide servie par plusieurs réseaux associatifs d’envergure nationale ainsi que des associations locales en charge de la distribution de denrées, repose sur le fonds européen d’aide aux plus démunis (FEAD), complété par des crédits nationaux portés par le programme 304. Il repose également sur un financement des épiceries sociales par l’État. En effet, les denrées distribuées par le fonds européen d’aide aux plus démunis reposent sur un principe de gratuité, ce qui n’est pas le cas pour celles distribuées dans le cadre du dispositif des épiceries sociales.L’État a donc prévu un financement spécifique pour ces dernières. Des crédits sont aussi délégués aux services déconcentrés chargés de la cohésion sociale pour l’appui à la gestion locale de l’aide alimentaire et au fonctionnement des lieux de distribution.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1643,7 +1583,6 @@ Les crédits exécutés ont permis la mise en œuvre du stockage, du transport, 
 Les achats de denrées dans le cadre du FEAD sont réalisés par FranceAgriMer. Cet établissement public, sous tutelle du ministère de l’Agriculture, réalise les appels d’offre et gère ce dispositif. Les denrées ainsi achetées sont mises à disposition des têtes de réseaux associatives œuvrant dans le champ de l’aide alimentaire, habilitées par le Gouvernement. Pour l’année 2015, le montant des crédits du FEAD s’élèvent globalement à 80,6  M€ dont 68,5 M€ de contribution européenne. L’action 14 du programme 304 intervient dans le cadre du cofinancement de la part nationale du FEAD, à hauteur de 15 %, soit 11,966 M€. Une avance de crédits sur la participation européenne a été réalisée provisoirement à partir de l’action 11 pour un montant de 12 M€ en CP. Ce mécanisme de préfinancement a permis de procéder au solde du paiement des marchés de denrées alimentaires de la campagne 2014.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 63 -->
 
 ### Les épiceries sociales : 7 910 500 en AE = CP
 
@@ -1666,7 +1605,6 @@ Au niveau central, les crédits exécutés à hauteur de 4 489 395 € en AE = C
 En 2015, 154 réserves parlementaires ont été subventionnées sur l’action 14 du programme 304 pour une dépense totale de 925 950 en AE et 927 450 € CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p064-t175 pages=64 -->
 - **Titre** : ACTION N° 15 Qualification en travail social
@@ -1706,7 +1644,6 @@ Aucune dépense de fonctionnement n’est intervenue sur l’action 15 en 2015. 
 Après correction des erreurs d’imputation constatées, la consommation des crédits d’intervention de l’action 15 s’élève en 2015 à 6 005 412 € en AE et 5 968 029 € en CP et se répartit entre les subventions nationales (260 000 € en AE = CP), les subventions déconcentrées (1 582 954 € en AE et 1 568 548 € en CP) et la certification professionnelle (4 162 458 € en AE = CP).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 65 -->
 
 Au niveau national, 260 000 € en AE = CP ont permis le financement à cinq associations afin de mener des actions de soutien et de partenariat notamment auprès du réseau des établissements de formation, la principale association bénéficiant de ce soutien est l’union nationale des associations de formation et de recherche en intervention sociale (UNAFORIS) qui bénéficie d’un soutien financier de 210 000 € dans le cadre d’une convention pluriannuelle d’objectifs. Les autres associations (le Conservatoire national des archives et de l'histoire de l'éducation spécialisée, le CEDIAS, l’Association Française pour le développement de la recherche en Travail social (AFFUTS) et l’Association Internationale pour la Formation, la Recherche et l'Intervention Sociale) ont été soutenues pour un montant global de 50 000 €. Au niveau déconcentré, 1 582 954 € en AE et 1 568 548 € CP ont permis le financement d’actions locales d’appui au développement de la formation et de l’emploi social, dont :
 
@@ -1741,7 +1678,6 @@ Depuis 2015, l’action intègre la prise en charge des dépenses liées aux pro
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les dépenses inscrites en fonctionnement correspondent à des erreurs d’imputation constatées sur la dépense locale. Il s’agit en fait de dépenses d’intervention.
 
@@ -1783,7 +1719,6 @@ Ces crédits ont permis d’améliorer et d’optimiser l’allocation du financ
 - Concernant la « valeur du point service », la hausse constatée entre 2010 et 2015 témoigne de l’augmentation du coût unitaire de gestion des mesures durant cette période. Entre 2014 et 2015, la valeur du point service a progressé de 0,37 % en raison d’une augmentation des budgets des services (2,76 %) plus importante que l’évolution du nombre de points.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 67 -->
 
 Les résultats de l’indicateur 5-1 « Part des services mandataires dont la valeur du point service est inférieure ou supérieure de 10 % à la moyenne nationale »confirment cette analyse. En effet, alors que 17,6 % des services bénéficiaient d’un ratio supérieur à la valeur moyenne nationale majorée de 10 % en 2012, ils sont 13,02 % en 2015. De même, la part des services ayant un ratio inférieur à la valeur moyenne nationale minorée de 10 % est passée de 22,5 % en 2012 à 18,73 % en 2015. Les modalités de financement des services mandataires permettent ainsi d’allouer les ressources de manière objective, rationnelle et équitable.
 
@@ -1818,7 +1753,6 @@ De fait, le poids des mandataires individuels dans le total de la dépense de pr
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ces crédits comprennent des dépenses de contentieux, le financement de l’Agence française de l’adoption ainsi que des crédits exécutés au niveau central.
 
@@ -1858,7 +1792,6 @@ Cette action recouvre principalement le financement local des établissements d�
 Le montant total des dépenses d’intervention sur cette action en 2015 est de 21,9 M€ en AE et en CP, soit un montant supérieur à la prévision LFI qui provient essentiellement de la participation du P304 au financement du dispositif des mineurs isolés étrangers (MIE) qui constitue une nouvelle dépense pour le programme en 2015.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire JUSTIFICATION AU PREMIER EURO Programme n° 304 69 -->
 
 ### Les crédits dépensés au niveau central
 
@@ -1889,7 +1822,6 @@ La France, de même que d'autres États membres de l'Union européenne, accueill
 Enfin, dans le cadre de cette action, des subventions au titre de dossiers de réserves parlementaires ont été versées à hauteur de 1,2 M€ en AE = CP.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les crédits dépensés au niveau déconcentré
 
@@ -1906,7 +1838,6 @@ L’année 2015 a vu se poursuivre le travail de diagnostic de la situation des 
 D’autres dispositifs au niveau déconcentré ont été financés pour un montant de 0,2 M€ en AE = CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OPÉRATEURS Programme n° 304 71 -->
 
 ## OPÉRATEURS
 
@@ -1941,7 +1872,6 @@ Par ailleurs, il convient de signaler des erreurs d’imputation qui expliquent 
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p072-t138 pages=72 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1961,7 +1891,6 @@ Par ailleurs, il convient de signaler des erreurs d’imputation qui expliquent 
 Rappel du schéma d’emplois 2015 en ETP -1
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OPÉRATEURS Programme n° 304 73 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1991,7 +1920,6 @@ La convention d’objectifs et de gestion pour la période 2015-2017 en cours de
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Inclusion sociale, protection des personnes et économie sociale et solidaire Programme n° 304 OPÉRATEURS PLR 2015 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -2052,7 +1980,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 Inclusion sociale, protection des personnes et économie sociale et solidaire OPÉRATEURS Programme n° 304 75 -->
 
 <!-- tableau id=p075-t150 pages=75 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2068,7 +1995,6 @@ Avertissement
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) La prévision 2015 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificatives 2015.
 
 <!-- p. 77 -->
-<!-- entete-page: PROGRAMME 157 -->
 
 # Handicap et dépendance
 
@@ -2086,7 +2012,6 @@ Avertissement
 <!-- /sommaire -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2099,7 +2024,6 @@ Les besoins d’aide à l’autonomie, qu’ils soient liés au handicap ou au g
 - « Droit à compensation », pris en charge par la solidarité nationale. Une place centrale est donnée au projet de vie de la personne handicapée et à l’évaluation de ses besoins qui conditionnent les réponses individualisées qui lui sont apportées. L’action du gouvernement vise à approfondir la dynamique créée par la loi de 2005 afin de permettre aux personnes en situation de handicap de participer pleinement à la vie de la cité. À l’occasion de la conférence nationale du handicap du 11 décembre 2014, le Président de la République a fixé les priorités de la politique du handicap : construire une société plus ouverte aux personnes en situation de handicap; concevoir des réponses et des prises en charge adaptées à la situation de chacun ; simplifier leur vie quotidienne. Par ailleurs, l’année 2015 est marquée par le lancement au niveau de vingt-quatre territoires de la démarche « une réponse accompagnée pour tous », pilotée par Marie-Sophie Desaulle dont l’enjeu réside dans l’évolution des pratiques des différents acteurs (maisons départementales des personnes handicapées -MDPH-, agences régionales de santé, rectorats, conseils généraux, gestionnaires d’établissements) pour une coordination plus étroite, une information mieux partagée, un meilleur suivi et une réévaluation régulière des décisions d’orientation, afin d’améliorer la réponse aux situations complexes. Enfin, différentes mesures de simplification visant à faciliter l’accès aux droits des personnes handicapées en évitant les procédures répétitives et en accélérant les délais de réponse ont été mises en œuvre en 2015. Ces mesures, concernent en particulier l’extension jusqu’à cinq ans, sur décision motivée, de la durée d’attribution de l’allocation pour adultes handicapés (AAH) au titre de l’article L. 821-2 du code de la sécurité sociale (mesure entérinée par le décret n°2015-387 du 3 avril 2015 relatif à la durée d’attribution de l’allocation aux adultes handicapés pour les personnes handicapées subissant une RSDAE), l’allongement de trois à six mois de la durée de validité du certificat médical servant de justificatif aux demandes d’AAH (décret n°2015-1746 du 23 décembre 2015 relatif à la demande déposée en MDPH) et la possibilité pour les directeurs de MDPH de procéder à une délivrance administrative de la carte de stationnement ou la carte d’invalidité pour les personnes âgées en GIR 1 et 2 (article 44 de la loi d’adaptation de la société au vieillissement). La loi du 28 décembre 2015 relative à l’adaptation de la société au vieillissement intègre par ailleurs les différentes dimensions de la prise en compte de l’avancée en âge. La loi vise à anticiper la perte d’autonomie, en la prenant mieux en charge lorsqu’elle survient et à adapter la société au vieillissement. Elle aménage également la gouvernance de cette politique, tant au niveau national que local.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Handicap et dépendance Programme n° 157 79 -->
 
 Outre les modifications législatives, le rapport annexé à la loi présente des projets d’évolutions réglementaires et des chantiers importants ne donnant lieu à aucune modification du droit (« silver économie », plan « métiers » et plan « médicaments » notamment). Certaines de ces dispositions dépassent le champ des personnes âgées et concernent également les personnes handicapées. Cinq textes d’application ont été publiés au Journal officiel (JO) du 31 décembre 2015 : deux décrets, l’un relatif aux prestations minimales d’hébergement en établissement d’hébergement des personnes âgées dépendantes (EHPAD) et l’autre relatif à l’évolution annuelle du tarif hébergement en EHPAD ; deux arrêtés fixant respectivement les taux d’évolution des tarifs des services d’accompagnement et d’aide à domicile (SAAD) et des tarifs des EHPAD non habilités à l’aide sociale pour l’année 2016 et, enfin, l’arrêté fixant le cahier des charges des expérimentations de services polyvalents d ‘aide et de soins à domicile (SPASAD). La politique en faveur de l’autonomie s’appuie également sur de nombreux acteurs au plan interministériel, de nombreux organismes sociaux, les collectivités territoriales et les acteurs associatifs dont le rôle est particulièrement important. Ainsi, les établissements et services accueillant des personnes âgées et des personnes handicapées sont financés sur les crédits de l’objectif national de dépenses d’assurance maladie (ONDAM), dans sa composante médico-sociale, abondés par la caisse nationale de solidarité pour l’autonomie (CNSA). Le recours à cet opérateur permet de rassembler tous les moyens mobilisables au niveau national pour prendre en charge la perte d’autonomie liée au handicap ou à l’âge, veiller à l’égalité de traitement sur le territoire, et développer la prévention et l’anticipation du risque dépendance. Les dépenses publiques en ces domaines sont donc principalement retracées par la loi de financement de la sécurité sociale. Les collectivités territoriales, en premier lieu les conseils départementaux, sont également fortement mobilisées pour répondre aux différents besoins de ces personnes, en fonction de leur âge, de leur degré de handicap ou de perte d’autonomie, de la nature de leurs restrictions en matière de participation à la vie sociale. C’est pourquoi la palette de réponses doit être diversifiée en renforçant les solidarités locales pour une adaptation au plus près des besoins. Enfin, les dépenses de l’État comprennent non seulement les crédits inscrits au programme « Handicap et dépendance » mais également le coût des pensions militaires d’invalidité, des crédits relatifs à l’accompagnement scolaire des enfants handicapés et aux aides aux ateliers protégés, des programmes « Vie scolaire » et « Accès et retour à l’emploi ». Des dépenses fiscales importantes, en outre, poursuivent deux objectifs principaux : soutenir le revenu des personnes handicapées, notamment lorsqu’elles sont engagées dans un parcours professionnel, et compléter la compensation des surcoûts liés au handicap ou à la perte d’autonomie due à l’âge.
 
@@ -2110,12 +2034,10 @@ Au total, l’État, l’assurance maladie, la CNSA et les collectivités territ
 Les crédits du programme 157 contribuent au soutien du revenu des personnes handicapées par le financement de l’allocation aux adultes handicapés (AAH), d’une part, ainsi que par l’aide au poste (garantie de rémunération des travailleurs handicapés, GRTH) destinée à garantir le niveau de rémunération des travailleurs handicapés en établissements et services d’aide par le travail (ESAT), d’autre part. Les crédits du programme contribuent ensuite à leur insertion par le travail, au travers du financement du fonctionnement de ces ESAT, ces crédits devant être transférés à l’assurance maladie au 1er janvier 2017. Ils concourent enfin au fonctionnement des MDPH ainsi que des instituts nationaux des jeunes aveugles et de jeunes sourds (INJA/S). En matière de scolarisation, la rentrée 2015 a été marquée par l’implantation en milieu scolaire ordinaire de dispositifs de scolarisation des jeunes accompagnés par des établissements médico-sociaux (« unités d’enseignement ») sur le modèle de ce qui a été déjà réalisé pour les unités d’enseignement en maternelle pour les enfants atteints d’autisme ou d’autres troubles envahissants du développement (TED) (action du plan autisme 2014-2017).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 L’État participe également au fonctionnement des MDPH dont il est le deuxième contributeur après les conseils départementaux, confirmant ainsi son implication dans un dispositif partenarial d’information, d’accueil et d’orientation qui privilégie les réponses de proximité et qui garantit la participation des personnes handicapées et de leur famille aux prises de décision les concernant. Le maintien des moyens de fonctionnement des MDPH représente un effort significatif légitimé par l’importance de l’activité de ces instances, avec des attentes qualitatives fortes de la part des usagers et des partenaires. La mise en œuvre de mesures d’amélioration des services aux usagers et de simplification des démarches en MDPH demeure une priorité, fortement soutenue par le programme de simplification initié par le gouvernement. Après la diffusion des guides d’aide à la réalisation du suivi en ligne des demandes en 2012 et à la mise en place de la gestion électronique des documents en 2013, réalisée conjointement par la CNSA, la DGCS et le SGMAP, l’expérimentation « IMPACT » (Innover et Moderniser les Processus MDPH pour l’Accès à la Compensation sur les Territoires) lancée en 2014 dans les MDPH du Nord et du Calvados a été poursuivie en 2015. Cette expérimentation a permis de tester des modes innovants de traitement des demandes de prise en charge du handicap, à partir des leviers d’amélioration identifiés pour améliorer les délais de traitement des demandes et le renforcement de la qualité des décisions. Par ailleurs, la DGCS a engagé des travaux visant à moderniser la fabrication des cartes de stationnement afin de permettre une simplification du processus pour les services qui gèrent actuellement la fabrication de ces cartes, tout en améliorant le service rendu à l'usager, ainsi que des travaux visant à créer la « carte mobilité inclusion », personnelle et sécurisée, pour remplacer à terme la carte de stationnement, la carte de priorité et la carte d’invalidité. L'expérimentation « Potentiel Emploi » s'est aussi poursuivie en 2015. Vingt-cinq MDPH sont engagées dans cette démarche d'évaluation de l'employabilité des personnes handicapées, avec l'accompagnement de la CNSA qui a développé à cette fin un système d'informations et du fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP). Initialement expérimentée avec dix MDPH, la démarche a été élargie à quinze MDPH supplémentaires en vue d’une évaluation prévue en 2016. L’allocation aux adultes handicapés (AAH) a par ailleurs été revalorisée de 0,9 % au 1 er septembre 2015 pour atteindre le montant de 807,65 euros par mois. Le travail partenarial destiné à favoriser une harmonisation des pratiques et visant une réduction des disparités territoriales dans l’attribution de cette allocation se poursuit. Un nouvel outil d’accompagnement à disposition des services déconcentrés de l’État siégeant en CDAPH et de l’ensemble des acteurs concernés est en cours d’élaboration. Il regroupera un ensemble de cas pratiques inspirés de faits réels pour faciliter l’appréciation de la situation de la personne en vue de l’attribution de la prestation. Parallèlement, l’accent est mis sur la formation des différents acteurs participant à ce processus. En matière d’accessibilité des logements et de leur adaptation, l’article 73 de la loi de finances initiale n°2014-1654 du 29 décembre 2014 pour 2015 a prolongé le crédit d'impôt sur le revenu au titre des dépenses d'installation ou de remplacement d'équipements spécialement conçus pour les personnes âgées ou handicapées. Ces mesures complètent celles prévues par l’ordonnance n°2014-1090 du 26 septembre 2014 relative à la mise en accessibilité des établissements recevant du public (ERP), des transports publics, des bâtiments d’habitation et de la voirie pour les personnes handicapées qui prévoit, tout d’abord, la mise en place des agendas d’accessibilité programmée (ADAP), outils demandant aux acteurs privés et publics de s’engager sur un calendrier précis et resserré de travaux d’accessibilité, ainsi que sur l’adaptation des normes d’accessibilité pour les ERP et les locaux d’habitation, la voirie et les transports . En matière d’emploi, l’accompagnement des travailleurs handicapés vers l’emploi et dans leur évolution professionnelle est renforcé, notamment par le développement des passerelles entre emploi en milieu protégé et emploi en milieu ordinaire. En particulier, le plan de modernisation du secteur du travail protégé, qui a été présenté en mai 2015, vise à outiller les ESAT afin qu’ils améliorent l’insertion des travailleurs handicapés en milieu ordinaire de travail. L’instruction relative à la campagne budgétaire des ESAT pour l’exercice 2015 a aussi invité les ARS à affiner la cartographie de l’offre par la réalisation d’un état des lieux des projets d’établissement et des pratiques en faveur du repérage et de l’accompagnement des travailleurs handicapés vers et dans l’emploi ordinaire, notamment en lien avec les MDPH, afin d’identifier les besoins de renforcement de cet accompagnement, ainsi que les structures qui peuvent développer un plan d’actions en ce sens.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Handicap et dépendance Programme n° 157 81 -->
 
 Par ailleurs, les travaux sur l’accès aux soins des personnes handicapées ont été initiés en 2015. En particulier, l’instruction N°DGOS/R4/DGCS/3B/2015/313 du 20 octobre 2015 relative à la mise en place de dispositifs de consultations dédiés pour personnes en situation de handicap apporte des éléments de repères pour structurer sur les territoires ces dispositifs qui pourront être portés indifféremment par des établissements de santé ou par des structures d’exercice de soins coordonnés (comprenant notamment les maisons de santé pluri-professionnelles). La réforme de la tarification des établissements et services accueillant des personnes handicapées, portée par une équipe projet dédiée conjointe entre la DGCS et la CNSA, s’est aussi poursuivie en 2015 sur la base de la feuille de route arrêtée fin 2014. Elle vise à adapter le financement des établissements et services médico-sociaux pour que les ressources soient mieux ajustées aux besoins d’accompagnement des personnes concernées. En 2015, avec l’appui d’un groupe technique national, une nomenclature des besoins des personnes en situation de handicap et une nomenclature des prestations directes et indirectes ont été élaborées. Cette première étape permet maintenant de conduire des enquêtes de coût avec un vocabulaire partagé, de conforter des indicateurs de pilotage (tableau de bord), de développer le contrôle interne et de rechercher les liens qui existent entre les besoins des personnes et les prestations servies. Cette nouvelle étape vise à objectiver les coûts et prépare les décisions qui pourront être prises, sur des bases documentées,  pour l’élaboration d’un nouveau modèle tarifaire en matière d’allocation de ressources.
 
@@ -2130,7 +2052,6 @@ La lutte contre la maltraitance des personnes âgées et des personnes handicap�
 Au titre du pilotage, le programme « Handicap et dépendance » finance notamment une participation au fonctionnement des centres régionaux d’étude, d’actions, et d’informations en faveur des personnes en situation de vulnérabilité (CREAI), du centre national d’information sur la surdité (CNIS) et de l’agence nationale de l’évaluation et de la qualité des établissements et services médico-sociaux (ANESM).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2153,7 +2074,6 @@ Au titre du pilotage, le programme « Handicap et dépendance » finance notamme
 INDICATEUR 4.1 Taux d’appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 83 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2198,7 +2118,6 @@ Sous-indicateur 1.2.1. :
 Source des données : enquête CNSA auprès des MDPH.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Mode de calcul : nombre de décisions de renouvellement d’AAH prises au cours de l’année / nombre de demandes de renouvellement d’AAH.
 
@@ -2249,7 +2168,6 @@ Il s’agit d’un sous-indicateur introduit en 2012. La CNSA n’est toutefois 
 - la distinction du nombre de demandes de renouvellement déposées en AAH« L. 821-1 » et en AAH « L. 821-2 » n’est pas disponible en quantité suffisante dans les MDPH, en l’absence de véritable système d’information.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 85 -->
 
 ### SOUS-INDICATEUR 1.2.2
 
@@ -2272,7 +2190,6 @@ En outre, il est probable que la réduction de la durée d’attribution de l’
 Par ailleurs, les réflexions sur la rénovation du pilotage de l’AAH se poursuivent afin de mieux atteindre l’objectif de réduction des disparités territoriales.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -2316,7 +2233,6 @@ En vue d’optimiser le nombre et la qualité des réponses à l'enquête réali
 La réalisation 2015 (19,90 %) connaît une très légère hausse par rapport à 2014, probablement lié à l'augmentation du volume et à la qualité des informations transmises dans le cadre de l’enquête annuelle de performance. L'analyse des données montre que 21 359 (contre 19 767 en 2014) travailleurs handicapés accueillis en ESAT ont été formés dans des ESAT ayant contribué à un des quatre OPCA agréés (ces chiffres ne prennent en compte que les formations organisées par les OPCA agréés, donc hors formations organisées par les ESAT eux-mêmes). UNIFAF, collecteur et gestionnaire des fonds de la formation professionnelle continue des entreprises des branches professionnelles du secteur du travail protégé, confirme avec 972 ESAT contributeurs et 18 929 travailleurs handicapés formés, sa position de principal organisme collecteur agréé sollicité par les ESAT.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 87 -->
 
 <!-- tableau id=p087-t114 pages=87 -->
 | 2015 | UNIFAF | ANFH | OPCALIA | FAFSEA | TOTAL |
@@ -2359,7 +2275,6 @@ Sous-indicateur 3.1.1
 Ce sous-indicateur a pour objet de mesurer la qualité de travailleur des personnes handicapées demandant l’AAH. Concrètement, l’examen des demandes d’AAH doit depuis 2009 être systématiquement couplé avec un examen de la qualité de travailleur handicapé. En cas de reconnaissance de la qualité de travailleur handicapé (RQTH), il pourra alors être proposé à l’allocataire, après un bilan professionnel, un accompagnement personnalisé, coordonné par un référent unique issu de Cap Emploi ou du service public de l’emploi (SPE).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Compte tenu de la diversité des demandeurs de l’AAH et en particulier de la situation des personnes handicapées les plus éloignées de l’emploi (il s’agit notamment des personnes prises en charge dans les établissements médicalisés de type maison d’accueil spécialisée - MAS - et foyer d’accueil médicalisé - FAM - bénéficiaires de l’AAH, des personnes âgées de plus de 60 ans, des personnes titulaires d’une pension d’invalidité de 3 ème catégorie), il convient d’identifier une cible raisonnable intégrant l’existence de ces publics, tout en rendant compte d’une mise en œuvre optimale de la réforme de 2009. De plus, il existe des cas où la personne est déjà bénéficiaire de la RQTH sans être bénéficiaire de l’AAH.
 
@@ -2396,7 +2311,6 @@ Toutefois, le renseignement de ce sous-indicateur n’est pas disponible, le sui
 La croissance des revenus d’activité des bénéficiaires de l’AAH est le signe de leur meilleure insertion professionnelle. L’aménagement des conditions de cumul entre AAH et revenus d’activité doit permettre une amélioration sensible de la situation financière des personnes et une amélioration de l’insertion professionnelle des bénéficiaires de cette allocation, dès lors qu’ils sont effectivement accompagnés vers l’emploi. L’objectif 3 consiste principalement à mettre en cohérence les mesures d’aide au revenu d’existence, à savoir le minimum social qu’est l’AAH, avec l’incitation à l’activité professionnelle. L’indicateur 3.1 « Part des allocataires de l’AAH percevant une rémunération d’activité », au travers de ses quatre sous-indicateurs associés, permet de mesurer le niveau de réussite de cet objectif stratégique.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 89 -->
 
 ### SOUS-INDICATEUR 3.1.1
 
@@ -2421,7 +2335,6 @@ S’agissant de la part des allocataires de l’AAH percevant une rémunération
 Aucune donnée n’est, à ce jour, disponible concernant la part d’allocataires sortant du dispositif d’AAH vers l’emploi ordinaire. Cependant, en raison du nouveau plafond de ressources de l’AAH, issu de la revalorisation de 25 % sur cinq ans, accentué par la revalorisation de 1,75 % de l’AAH en septembre 2013, de 1,3 % en septembre 2014 et de 0,9 % en septembre 2015, soit des dynamiques très fortes par rapport à l’évolution moyenne des salaires, un allocataire sort plus tardivement du dispositif en raison de ses revenus d’activité. Ainsi, l’AAH est cumulable avec un salaire net mensuel d’environ 1 600 € pour une personne seule et d’environ 2 900 € pour un allocataire en couple, sans enfant, dont le conjoint valide ne travaille pas ; si le conjoint valide perçoit un salaire d’environ 1 500 €, l’allocataire peut continuer à percevoir l’AAH et un salaire mensuel dépassant 1 100 €.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 4
 
@@ -2452,7 +2365,6 @@ Limites/biais : Le taux de 78 % réalisé en 2015 s’explique par des effectifs
 La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse du taux des appels traités (c’est-à-dire décrochés et ayant donné lieu à une information ou à une orientation de l’appelant) par la plate-forme nationale d’écoute maltraitance créée le 5 février 2008 dans le cadre du lancement du 3977. INDICATEUR 4.1. La valeur cible a été pratiquement atteinte en 2015 avec un taux d’appels téléphoniques traités par le dispositif d’accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les personnes adultes handicapées de 78 %.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 91 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2507,7 +2419,6 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2554,7 +2465,6 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 93 -->
 
 <!-- tableau id=p093-t237 pages=93 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2587,7 +2497,6 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2638,7 +2547,6 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 95 -->
 
 <!-- tableau id=p095-t245 pages=95 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -2657,7 +2565,6 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2691,15 +2598,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p098-t464 pages=98-99 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -2715,15 +2619,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 99 -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 99 -->
 
 <!-- tableau id=p099-t294 pages=99-100 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (7)
@@ -2742,10 +2643,8 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2792,7 +2691,6 @@ Les crédits en LFI 2015 s'élèvent à 11 591 M€ en LFI 2015. La révision à
 - - 11 291 846 € au titre d'une taxation interministérielle pour gager les mesures prises en cours de débat.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2835,7 +2733,6 @@ Les mouvements intervenus au cours de la gestion 2015 sont détaillés ci-après
 - Abondement du fonds de concours FDCH par la CNSA à hauteur de 5 000 000 € en AE = CP pour les FDCH.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 103 -->
 
 <!-- tableau id=p103-t150 pages=103 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2882,7 +2779,6 @@ La fongibilité des crédits a été utilisée à plusieurs reprises en gestion 
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p104-t161 pages=104 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2918,7 +2814,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 105 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2956,7 +2851,6 @@ Le montant de 634 548 € en AE = CP correspond à du titre 3. Il s’agit d’u
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les crédits relatifs aux maisons départementales des personnes handicapées (MDPH)
 
@@ -2977,7 +2871,6 @@ Lors de la conférence nationale du handicap (CNH) du 11 décembre 2014, le Pré
 Les subventions au titre des réserves parlementaires ont été consommées à hauteur de 482 500 € en AE = CP, soit 122 dossiers instruits.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 107 -->
 
 <!-- tableau id=p107-t175 pages=107 -->
 - **Titre** : ACTION N° 02 Incitation à l'activité professionnelle
@@ -3022,7 +2915,6 @@ Les frais de gestion de 1 073 328 € en AE = CP, fixés dans la convention plur
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les établissements et services d'aide par le travail (ESAT)
 
@@ -3041,7 +2933,6 @@ Les ESAT figurent parmi les structures les plus anciennes du secteur médico-soc
 Les subventions au titre des réserves parlementaires ont été exécutées à hauteur de 24 394 € en AE = CP et ont concerné 8 dossiers.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 109 -->
 
 <!-- tableau id=p109-t175 pages=109 -->
 - **Titre** : ACTION N° 03 Ressources d'existence
@@ -3072,7 +2963,6 @@ La dotation en LFI 2015 au titre de l’AAH s'élevait à 8 513 135 546 € en A
 Cela peut également s’expliquer par le recul de l’âge légal de départ à la retraite, ainsi que par la porosité avec d’autres minima sociaux, en particulier le RSA et l’ASI. L'augmentation des dépenses de prestations constatée entre les années 2014 et 2015 est ainsi de 1,8% pour l'AAH1 et de 7,4% pour l'AAH2 (données CNAF et CCMSA).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Évolution du nombre de bénéficiaires de l'AAH
 
@@ -3106,7 +2996,6 @@ Le nombre d’allocataires de l’AAH relevant du L. 821-1 de moins de 60 ans a 
 L’analyse des disparités départementales montre par ailleurs que l’augmentation relativement importante du nombre d’allocataires de l’AAH « L. 821-2 » (4,61 % en moyenne entre juin 2014 et juin 2015) ne se rencontre pas dans l’ensemble des territoires. Ainsi, dans plus de la moitié des départements, cette augmentation est inférieure à 5 %, et dans 33 d’entre eux, elle est même inférieure à 3 %. En revanche, dans 16 départements, l’augmentation est supérieure à 10 % et dans 8 départements (Val-d’Oise, Landes, Ardèche, Manche, Ille-et-Vilaine, Guyane, Seine-et-Marne, Cote-d-Or), elle est comprise entre 13 % et 18,28 % sur 12 mois.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 111 -->
 
 ### L’amélioration du pilotage de l’AAH (pilotage stratégique)
 
@@ -3127,7 +3016,6 @@ Enfin, dans le cadre de la revue des missions de l’État territorial lancée e
 L’allocation supplémentaire d’invalidité vise à compléter les ressources des bénéficiaires d’une pension d’invalidité ou d’un avantage vieillesse s’ils sont atteints d’une invalidité générale réduisant leur capacité de travail ou de gain des deux tiers. Cette prestation ne bénéficie qu’aux personnes n’ayant pas atteint l’âge légal de départ à la retraite. Elles bénéficient ensuite de l'allocation de solidarité aux personnes âgées (ASPA). Son montant dépend des ressources et de la situation familiale du demandeur, il peut atteindre 4 845 € par an pour une personne seule et 7 995 € par an pour un couple de deux bénéficiaires de l’ASI (données au 1 er avril 2014, date de la revalorisation annuelle des montants). Les plafonds de ressources en-deçà desquels la prestation est servie sont respectivement de 8 424 € et 14 755 €. En 2015, 248 700 000 € en AE = CP ont été consommés, ce qui correspond pratiquement au montant fixé en LFI. Ces ressources ont été supérieures aux dépenses réalisées (242,8 M€) par les organismes de sécurité sociale, qui gèrent le dispositif (CNAMTS et CNAVTS principalement). Parmi ces dépenses, 98 % des crédits ont été consacrés au versement des prestations, soit 238,7 M€. Les crédits restant concernent les frais de gestion des organismes gestionnaires (3,7 M€) et les pertes sur créances d’indus (0,4 M€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Ce versement supérieur aux besoins constatés en 2015, ainsi que l’affectation de TVA prévue à l’article 1 er la loi de finances rectificative pour 2015 du 29 décembre 2015 au titre de l’apurement des créances antérieures à 2015, réduisent la dette de l’État sur ce dispositif. Alors que la dette de l’État s’élevait à 4,6 M€ au 31 décembre 2014, une créance de l’État de 5,3 M€ est constatée fin 2015. Le nombre moyen de bénéficiaires a baissé de près de 2,2 % entre 2014 et 2015. Il faut cependant noter que l’évolution diffère selon les régimes. En effet :
 
@@ -3155,7 +3043,6 @@ Toutefois, il faut envisager de façon prudente la dynamique à la baisse observ
 Le programme 157 concourt à la diversification de l’offre d’accompagnement, en permettant le financement d’un soutien au fonctionnement des instituts nationaux de jeunes déficients sensoriels (sourds, aveugles) dont la DGCS assure la tutelle technique. Ces subventions sont affectées à la rémunération des enseignants.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 113 -->
 
 Des crédits sont également prévus pour le financement du centre national de formation des enseignants intervenant auprès des déficients sensoriels (CNFEDS) de Chambéry qui assure la formation initiale et continue pour les enseignants des établissements publics et privés accueillant les jeunes déficients sensoriels. Erreurs d’imputation : s’agissant de l’action 4, on note une erreur d’imputation entre les actions 1 et 4. Le montant de 140 787 € en AE = CP relatif au dispositif FDCH (action 4) a été imputé au niveau du dispositif MDPH (action 1).
 
@@ -3190,7 +3077,6 @@ La consommation de 15 810 550 € en AE = CP, au titre des subventions pour char
 En 2015, par ailleurs, la dotation a été abondée pour prendre en compte l’impact des concours réservés organisés en application de la loi n°2012-347 du 12 mars 2012 qui a conduit à la nomination au 1 er février 2015 de vingt-cinq enseignants, précédemment contractuels, en qualité de stagiaires dans les corps des enseignants des instituts.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les subventions de dispositifs particuliers
 
@@ -3205,7 +3091,6 @@ Créés par la loi du 11 février 2005, les FDCH s’adressent aux bénéficiair
 Les subventions au titre des réserves parlementaires ont été exécutées à hauteur de 670 770 € en AE = CP et ont concerné 149 dossiers.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 115 -->
 
 <!-- tableau id=p115-t162 pages=115 -->
 - **Titre** : ACTION N° 05 Personnes âgées
@@ -3246,7 +3131,6 @@ La dépense totale après correction des erreurs d’imputation (- 595 445 € e
 - Une erreur d’imputation interne à l’action 5 et pour un montant de 7 500 € en AE = CP correspondant à des crédits dévolus à financer la lutte contre la maltraitance dans le cadre des dépenses d’intervention.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p116-t150 pages=116 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3264,7 +3148,6 @@ La dépense totale après correction des erreurs d’imputation (- 595 445 € e
 Les crédits mobilisés dans le cadre de la lutte contre la maltraitance se sont élevés pour l’année 2015 à 1 696 250 € en AE = CP Ils regroupent les subventions nationales allouées pour le fonctionnement de la Fédération 3977 contre la maltraitance (1 054 000 € en AE=CP) et ceux alloués au réseau de centres de proximité chargés du suivi et de l’accompagnement des situations signalées (642 250 € en AE et en CP). Ce dispositif permet aux personnes victimes ou témoins de maltraitance de s’adresser à une équipe d’écoutants spécialement formés à cette problématique et d’améliorer la connaissance du phénomène de maltraitance. Les antennes, saisies par la plate-forme nationale ou directement sur leur numéro d’appel local, prennent en charge les situations qui leur sont signalées. La réorganisation du dispositif engagée depuis 2013 dans un objectif d’amélioration de la cohérence et de l’efficacité du service offert aux usagers, a été finalisée en septembre 2015, avec le dépôt des statuts de la « Fédération 3977 contre la maltraitance ». Au niveau national : La subvention 2015, attribuée à la Fédération 3977, s’est élevée à 1 054 000 € en AE = CP. La fédération est chargée de l’organisation interne de la plate-forme d’écoute téléphonique et notamment de l’animation, de la formation, de la coordination et du développement de l’ensemble du réseau de proximité. Elle assure également la gestion et l’évolution technique du central téléphonique ainsi que du système d’information dédié et elle définit, en lien avec les centres de proximité (principalement réseau Alma), les modalités opérationnelles de transfert d’information entre la plate-forme nationale et le niveau local en vue du suivi des situations signalées. La fédération exerce également une mission de formation auprès des écoutants et des intervenants du réseau Alma, œuvrant en tant que bénévoles au sein des antennes locales, et veille à l’information du système d’information national dédié aux situations de maltraitance signalées et suivies par ce réseau de proximité. Au niveau local : Chaque centre Alma ou autre partenaire de proximité perçoit une subvention annuelle portée à 7 500 € depuis 2014 (9 000 € l’année de l’ouverture d’une nouvelle antenne) pour les actions envers les personnes âgées et les personnes handicapées. En 2015, un seul département a bénéficié d’une nouvelle prise en charge par un centre local du dispositif national. Ainsi, au 31 décembre 2015, 55 centres assurent le suivi et l’accompagnement pour les situations relevant de 78 départements. Par ailleurs, 8 autres départements bénéficient d’un relai local assuré par un autre opérateur qui perçoit la subvention départementale. Au total, pour l’année 2015, ce sont ainsi 86 départements qui ont perçu la subvention déléguée au titre de ce programme. Toutefois, la Fédération a renforcé son partenariat avec les autorités administratives locales pour les 15 autres départements, qui assurent un relai pour la prise en charge de ces situations (principalement par les services des conseils départementaux), sans toutefois prétendre au versement de la subvention départementale.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 117 -->
 
 De ce fait, au 31 décembre 2015, tous les départements (métropole + Outre-mer, sauf la Guyane et Mayotte) bénéficient d’une prise en charge de proximité. Au total, l’ensemble du réseau de proximité du dispositif 3977 a bénéficié en 2015 d’une subvention de 642 250 € en AE = CP.
 
@@ -3296,7 +3179,6 @@ Au total, 522 707 € en AE = CP ont été consommés au titre des subventions d
 Cette action vise à assurer l’accompagnement de l’ensemble des actions de ce programme, au travers du pilotage et de l’animation d’un grand nombre d’opérateurs, nationaux et locaux, ainsi que le développement d’outils d’observation, d’évaluation et d’études.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Le pilotage et l’animation de ce réseau d’acteurs reposent ainsi sur trois priorités :
 
@@ -3344,14 +3226,12 @@ Enfin, pour le financement du « centre relais téléphonique », dans le cadre 
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 119 -->
 
 ### L’agence nationale de l’évaluation et de la qualité des établissements et services sociaux et médico-sociaux (ANESM)
 
 La participation au financement de l’ANESM s’est élevée à 1 196 000 € en AE = CP, montant en baisse par rapport à l’exercice budgétaire 2014. Succédant au Conseil national de l’évaluation sociale et médico-sociale (CNESMS) par la loi n° 2006-1640 du 21 décembre 2006 de financement de la sécurité sociale pour 2007 et constituée sous forme de groupement d’intérêt public, cette agence est financée par subventions de l’État et de la Caisse nationale de solidarité pour l'autonomie (CNSA) et par les contributions de ses membres. L’ANESM a pour mission de valider ou, en cas de carence, d’élaborer des procédures, des références et des recommandations de bonnes pratiques professionnelles (RBPP), pour les établissements et services sociaux et médico-sociaux (ESSMS). Ces derniers doivent s’appuyer sur ces recommandations pour procéder et faire procéder à l’évaluation de leurs activités et de la qualité des prestations qu’ils délivrent. En 2015, l’ANESM a finalisé 6 RBPP concernant le repérage et l’accompagnement de situations de ruptures dans les parcours des personnes accueillies en centre d‘hébergement et de réinsertion sociale, la prise en compte de la santé des mineurs/jeunes majeurs dans le cadre des établissements ou services de la protection de l’enfance et/ou mettant en œuvre des mesures éducatives, l’évaluation interne des établissements ou services précités, les articulations entre les professionnels intervenant en matière de protection de l’enfance et les professionnels intervenant dans un cadre pénal à l’égard d’un mineur, l’évaluation interne des établissements et services de l’inclusion sociale et enfin, l’adaptation de l’intervention auprès des personnes handicapées vieillissantes. Par ailleurs, l’ANESM a également élaboré en collaboration avec la haute autorité de santé (HAS) un document de liaison d’urgence (DLU). Le DLU est un document synthétique qui permet à tout médecin intervenant en urgence dans l’établissement d’hébergement pour personne âgées dépendantes (EHPAD) ou aux urgences hospitalières une prise en charge optimale médicale d’un résident en EHPAD. Les deux objectifs du DLU sont l’amélioration du transfert des informations essentielles à la qualité et à la sécurité des soins dans les services d’urgence (SU) des résidents, et la réduction du temps de passage des résidents en SU. Ce travail a été effectué en même temps que la fiche points clés « Comment réduire les hospitalisations non programmées des résidents des EHPAD ? » également produit avec la HAS. En vue de la préparation de la phase de renouvellement des autorisations de près de 25 000 établissements et services médico-sociaux en 2017, l’ANESM a également organisé en 2015 des journées d’information et de sensibilisation à destination des ESSMS les plus en difficulté vis-à-vis de la procédure d’évaluation externe. On note une augmentation exponentielle du nombre d’ESSMS ayant réalisé leur évaluation externe au cours des années 2014 et 2015 pour atteindre au 31 décembre 2015, près de 89% des 24 512 ESSMS concernés par la démarche. Par ailleurs, l’ANESM habilite les organismes et les prestataires relevant de l’article D.312-197 du code de l’action sociale et des familles qui procèdent à l’évaluation externe (1314 prestataires habilités au 31 décembre 2015). A ce titre, 129 nouveaux organismes ont reçu une habilitation en 2015 et 90 se sont vus retirés leur habilitation par l’ANESM pour un manquement à leurs obligations. Pour accomplir ces missions, elle peut réaliser des études et faire appel à des intervenants extérieurs. Enfin, l’adossement de l'ANESM à la Haute autorité de santé (HAS) engagé le 1 er octobre 2014 avec la signature par les deux opérateurs d’une convention de services qui permet depuis le 1 er janvier 2015, la fourniture à titre gracieux par la HAS à l’ANESM des opérations de paie des collaborateurs permanents et des experts de l’ANESM, des opérations de réalisation des achats de l’ANESM et des opérations de comptabilité de l’ordonnateur de l’ANESM s’est prolongé en 2015 et s’est concrétisé au début de l’année 2016 par le déménagement de l’ANESM dans les nouveaux locaux de la HAS. En pratique, cette opération a permis à l’ANESM de redéployer trois postes sur la fonction assurant le contrôle des organismes habilités et la promotion de l’évaluation externe, afin de permettre une bonne exécution de la campagne de renouvellement des autorisations.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les centres régionaux d’études, d’actions et d’information en faveur des personnes en situation de vulnérabilité (anciennement « centres régionaux pour l’enfance et à l’adolescence inadaptées ») (CREAI) La dépense en direction des CREAI s’élève à 666 323 € en AE = CP. Ces centres ont pour missions principales :
 
@@ -3374,7 +3254,6 @@ Les centres régionaux d’études, d’actions et d’information en faveur des
 Ce nouveau dispositif a pour objectif principal de permettre à chaque personne confrontée à la surdité (qu’elle soit sourde de naissance ou devenue sourde) et à sa famille d’accéder à une information homogène, fiable et neutre où qu’elle se trouve sur le territoire (mode de communication, appareillage, interlocuteurs de proximité, etc.). La création du CNIS intervient au moment où l’organisation du dépistage de la surdité chez le nourrisson est appelée à se généraliser. Il constituera un maillon fondamental, pour l’accompagnement des familles concernées, en tant que lieu central et d’information de première intention. Le centre national n’a cependant pas vocation à se substituer aux autres dispositifs existants et notamment aux MDPH auxquelles la loi a confié une mission d’information générale des personnes handicapées. Ainsi, en 2015, les crédits ont été consommés à hauteur de 386 400 € en AE = CP.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 121 -->
 
 ### Les associations têtes de réseaux
 
@@ -3387,7 +3266,6 @@ Un montant de 507 778 € en AE=CP a été consommé au titre des subventions na
 - Comité Français de l'International Abilympic Federation qui a été créé pour favoriser l’intégration des personnes handicapées dans les compétitions, représenter la France auprès des instances internationales et organiser du 23 au 27 mars 2016 les 9es International Abilympics réunissant une cinquantaine de pays pour environ 450 candidats. Les Abilympics sont de véritables jeux olympiques des métiers ouverts aux personnes handicapées.
 
 <!-- p. 123 -->
-<!-- entete-page: PROGRAMME 137 -->
 
 # Égalité entre les femmes et les hommes
 
@@ -3405,7 +3283,6 @@ Un montant de 507 778 € en AE=CP a été consommé au titre des subventions na
 <!-- /sommaire -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3430,7 +3307,6 @@ Pour le pilotage de cette politique, le gouvernement a assigné des objectifs ch
 En sa qualité de délégué interministériel aux droits des femmes et à l’égalité entre les femmes et les hommes, le directeur général de la cohésion sociale, responsable du programme, veille à la territorialisation de la politique des droits des femmes, comprenant la formalisation d’une stratégie régionale d’action et l’animation du réseau des directeurs-trices régionaux-ales et des délégué-e-s départementaux-ales aux droits des femmes et à l’égalité entre les femmes et les hommes.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Égalité entre les femmes et les hommes Programme n° 137 125 -->
 
 Pour donner un coup d’accélérateur aux avancées pour l’égalité, la loi n° 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes définit les objectifs d’une politique intégrée de l’égalité. La loi est tout entière consacrée, d’une part, à l’effectivité des droits en renforçant les mécanismes d’application des dispositions existantes et, d’autre part, à l’innovation pour dépasser les situations de blocage et créer des incitations plus fortes pour changer les comportements. Première loi cadre pour les droits des femmes, elle doit permettre des avancées importantes :
 
@@ -3445,7 +3321,6 @@ Pour donner un coup d’accélérateur aux avancées pour l’égalité, la loi 
 - pour protéger les familles monoparentales victimes d’impayés de pension alimentaire, un mécanisme de garantie contre les impayés de pensions alimentaires (GIPA), assuré par les caisses d’allocations familiales (CAF) et les caisses de mutualité sociale agricole (CMSA), a été expérimenté dans vingt départements préfigurateurs à partir du 1er octobre 2014. Cette expérimentation permet de garantir une pension alimentaire minimale par le versement d’une allocation de soutien familial (ASF) différentielle aux personnes créancières de petites pensions alimentaires, c’est-à-dire d’un montant inférieur à celui de l’ASF, même lorsque la pension alimentaire est intégralement versée par le débiteur. Par ailleurs, l’ASF est versée par la caisse dès le premier mois d’impayé de pension alimentaire (au lieu de deux mois consécutifs d’impayés). Enfin, ce dispositif renforce les moyens à la disposition des caisses pour le recouvrement des pensions alimentaires impayées. Suite à un rapport d’évaluation de l’expérimentation, la loi de financement de la sécurité sociale pour 2016 a prévu la généralisation de cette garantie contre les impayés de pensions alimentaires à compter du 1er avril 2016 ;
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Égalité entre les femmes et les hommes Programme n° 137 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 - pour briser le plafond de verre et accélérer l’égal accès des femmes et des hommes dans la haute administration, dans les établissements publics et dans les entreprises publiques, l’obligation de compter 40 % de femmes dans les flux de nominations aux postes de cadres dirigeants de la fonction publique est ramenée de 2018 à 2017. A cette date, les conseils d’administration des grandes entreprises devront comporter 40 % de femmes et l’obligation devra être atteinte en 2020 pour les entreprises de 250 à 499 salariés et ayant plus de 50 M€ de chiffre d’affaires. La place des femmes dans les établissements publics administratifs et industriels et commerciaux de l’État sera aussi renforcée ;
 
@@ -3464,7 +3339,6 @@ Pour donner un coup d’accélérateur aux avancées pour l’égalité, la loi 
 L’ensemble des actions programmées est conduit dans le cadre de partenariats. Les crédits d’intervention du programme « Égalité entre les femmes et les hommes » ont vocation à servir d’effet levier en engageant des acteurs et des financements non seulement nationaux (ministères, institutions de recherche tels que retracés dans le document de politique transversale « Égalité entre les femmes et les hommes ») mais aussi européens, régionaux, départementaux et locaux dans une dynamique d’action pour l’égalité réelle.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Égalité entre les femmes et les hommes Programme n° 137 127 -->
 
 Au titre de son rôle d’animation de cette politique publique, la direction générale de la cohésion sociale (DGCS) coordonne l’intervention des différents acteurs pour la réalisation d’actions dans les champs suivants de son programme budgétaire :
 
@@ -3495,7 +3369,6 @@ Le pilotage du programme 137 est assuré au niveau national par la DGCS. Les dé
 ### INDICATEUR 2.2 Accompagnement offert par les CIDFF
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3536,7 +3409,6 @@ Commentaires techniques
 Source des données : DGCS Mode de calcul :part des crédits du programme 137 par rapport à l’ensemble des crédits consacrés aux expérimentations.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 129 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3565,7 +3437,6 @@ Le but de ces expérimentations était de créer une dynamique territoriale afin
 De nouveaux territoires se sont engagés dans cette démarche en 2015 : Alsace, Basse-Normandie, Champagne-Ardenne, Franche-Comté, Limousin, Lorraine, Pays de la Loire, Picardie, Provence-Alpes-Côte d’Azur.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 L’évaluation finale réalisée en septembre 2015 a permis d’identifier les bénéfices de l’expérimentation en termes d’innovation, de développement de nouveaux partenariats et d’obtention de nouveaux financements. C’est la raison pour laquelle l’expérimentation sera généralisée en 2016.
 
@@ -3603,7 +3474,6 @@ Source des données : rapports d’activité de la FNSF et du CFCV.
 Mode de calcul : le calcul de l’indicateur est basé sur les appels « traitables » et les appels traités : Appels traitables : appels de nature à pouvoir être traités (appels entrants). Appels traités : appels auxquels une personne de la permanence a répondu.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 131 -->
 
 ### INDICATEUR 2.2 Accompagnement offert par les CIDFF
 
@@ -3640,7 +3510,6 @@ Le taux de réponse du CFCV s’élève à 37,12 %, soit une diminution importan
 L’indicateur constitue une moyenne annuelle du nombre de personnes reçues individuellement par les juristes des CIDFF soit 2 519 personnes reçues par juriste en 2015 contre 2 489 en 2014. La légère augmentation de personnes accueillies entre 2014 et 2015 associée à la quasi-stabilité du nombre de juristes des CIDFF explique cette variation à la hausse.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3691,7 +3560,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 133 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3734,7 +3602,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p134-t237 pages=134 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3767,7 +3634,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 135 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3814,7 +3680,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p136-t138 pages=136 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3825,7 +3690,6 @@ L’indicateur constitue une moyenne annuelle du nombre de personnes reçues ind
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 137 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3851,7 +3715,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3900,7 +3763,6 @@ Le PLF 2015 a par ailleurs été majoré des crédits accordés à titre non rec
 Globalement, le P137 a ainsi connu une augmentation de 127 397 € entre le PLF et la LFI 2015.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 139 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3951,7 +3813,6 @@ Puis, par décret n° 2015-1545 du 27 novembre 2015 portant ouverture et annulat
 Suite aux arbitrages interministériels de fin de gestion, le solde de la réserve de précaution a toutefois été dégelé. La réserve de précaution résiduelle au 31 décembre 2015 était ainsi nulle.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p140-t161 pages=140 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3987,14 +3848,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 141 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des restes à payer générées dans le cadre de la gestion du programme 137 reste très faible. Il s'explique soit par le traitement tardif de certaines dépenses dans le système CHORUS soit par le décalage entre l'engagement et les paiements pour des marchés publics qui couvrent deux exercices. Les engagements restant à couvrir à la fin d'un exercice font alors l'objet d'un règlement sur l'exercice suivant.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4026,7 +3885,6 @@ Il existe 54 BAIE sur l’ensemble du territoire en 2015. En fonction des spéci
 En 2015, 784 142 € en AE = CP ont été consacrés au financement des BAIE.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 143 -->
 
 ### Subventions nationales et locales
 
@@ -4051,7 +3909,6 @@ La présente sous-action a pour objectif de favoriser l’accès des femmes aux 
 En 2015, 530 702 € en AE et 501 702 € en CP ont permis de financer des associations œuvrant dans le champ de l’égalité entre les femmes et les hommes dans la vie politique et sociale. Ce montant est en augmentation par rapport à 2014 où il était de  259 103 € en AE et 256 103 € en CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Au niveau national, des associations ont été subventionnées pour un montant de 233 500 € en AE et 204 500 € en CP.
 
@@ -4091,7 +3948,6 @@ Au niveau local, 167 389 € en AE = CP ont permis de subventionner des associat
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 145 -->
 
 Les financements inscrits au titre de l’action 12 portent sur des actions d’information et d’orientation des femmes, sur la prévention, l’accompagnement ainsi que la prise en charge des femmes victimes de violences physiques et sexuelles.
 
@@ -4130,7 +3986,6 @@ Les dépenses relatives aux lieux d’accueil, d’écoute et d’orientation (L
 Ces structures apportent aux femmes victimes de violences conjugales un premier accueil, un soutien psychologique et un accompagnement dans la durée, complémentaire des actions engagées par les accueils de jour.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Les accueils de jour
 
@@ -4161,7 +4016,6 @@ D’autres dépenses ont été imputées au titre du plan, telles que des dépen
 L’exécution globale du plan de lutte contre les violences faites aux femmes s’élève ainsi à 6 973 579 € en AE et 6 926 183 € en CP en 2015 (contre 6 424 161 € en AE et à 6 430 707 € en CP en 2014).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 147 -->
 
 <!-- tableau id=p147-t150 pages=147 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -4206,7 +4060,6 @@ La consommation sur cette action se décompose de la manière suivante :
 - Harcèlement dans les transports. La mise en place d’une campagne nationale de sensibilisation était une des 12 mesures annoncées dans le plan national de lutte contre le harcèlement sexiste et les violences sexuelles présenté le 9 juillet 2015, à l’issue de plusieurs mois de concertations avec les transporteurs et les associations. Cette campagne avait deux objectifs : d’une part marquer avec force le refus des comportements inacceptables, pouvant tomber sous le coup de la loi et aujourd’hui trop souvent banalisés, et d’autre part donner des clés d’action et de réaction à chacun face à ces situations. Le dispositif mis en place était double : une campagne d’affichage pour interpeller sur le sujet du harcèlement sexiste et les violences sexuelles et des outils pédagogiques destinés à construire cette pédagogie de la réaction.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - Violences 25 novembre. Chaque année, à l’occasion de la journée internationale pour l’élimination des violences à l’égard des femmes le 25 novembre, un dispositif de communication est mis en place. Le travail de sensibilisation et d’information demande à être régulièrement poursuivi pour assurer une appropriation par les différentes cibles (grand public, professionnels, témoins, femmes victimes de violences). Cette campagne avait deux objectifs :
 
@@ -4249,7 +4102,6 @@ Pour le service d’accueil, les effets ont été :
 - Le renforcement de la notoriété des thématiques portées par la délégation, des missions et de l’engagement de l’État sur l’égalité femmes-hommes et les droits des femmes.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 149 -->
 
 - L’apport d’un regard nouveau par de jeunes personnes.
 
@@ -4292,7 +4144,6 @@ Au niveau central, la consommation des crédits s’élève à 632 433 € en AE
 - financer l’enquête VIRAGE réalisée par l’Institut d’études démographiques (INED) portant sur les violences faites aux femmes pour la métropole et amorcer le démarrage de cette enquête en outre-mer ;
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - accompagner la mise en place du numéro « Sexualités, contraception, IVG », anonyme et gratuit ouvert 6/7, porté par le Mouvement français pour le planning familial et visant à apporter aux femmes une information claire et objective en matière de santé sexuelle ;
 
@@ -4319,7 +4170,6 @@ Parallèlement à ces expérimentations, des actions ont été financées en mat
 Dans l’objectif de faire progresser de 10 points le taux de femmes entrepreneures en France d’ici 2017, le plan entrepreneuriat a ouvert depuis août 2013 l’accès le plus large possible à tous les dispositifs d’aide à la création et à la reprise d’entreprise. Ce plan mobilise les acteurs territoriaux ainsi que les associations et les banques. Au plan territorial, avec l’impulsion des délégués régionaux, 12 plans d’action régionaux entre l’État, la Caisse des dépôts et les conseils régionaux ont été signés pour le développement de l’entrepreneuriat féminin. Par ailleurs, le ministère a lancé, avec l’Agence pour la création d’entreprises (APCE, nouvellement Agence France Entrepreneurs, « Elles Entreprennent ») le premier site de référence destiné aux femmes qui souhaitent créer ou reprendre leur entreprise. Ce site a pour vocation de rassembler toutes les informations utiles, des témoignages et un observatoire de l'entrepreneuriat féminin.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 151 -->
 
 En outre, un partenariat a été conclu avec deux réseaux bancaires, BNP Paribas et la Fédération nationale des Caisses d’épargne, pour améliorer l'accès des femmes au financement et favoriser leur accompagnement bancaire en fonction de leurs besoins. Des soutiens sont accordés aux principaux acteurs : France Active, Initiative France, Action’elles, Fédération Pionnières, 100.000 entrepreneurs.
 
@@ -4361,7 +4211,6 @@ Un ensemble d’actions sont engagées pour que, d’ici 2025, un tiers des mét
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les crédits imputés en AE et CP en dépenses de fonctionnement l’ont été à tort et correspondent à des dépenses d’intervention.
 
@@ -4392,7 +4241,6 @@ Au total, les crédits dédiés à la lutte contre la prostitution et la traite 
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PROGRAMME 124 -->
 
 # Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 
@@ -4411,7 +4259,6 @@ Au total, les crédits dédiés à la lutte contre la prostitution et la traite 
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4434,7 +4281,6 @@ L’année 2015 a permis de consolider les préalables indispensables à la pour
 Enfin, la gestion rigoureuse des emplois et de la masse salariale a permis, dans un contexte très tendu, de respecter le plafond d’autorisations d’emploi et l’enveloppe de masse salariale votés par le Parlement. Le taux de consommation des crédits de personnel a été optimisé et s’est élevé à 99,94 % des crédits disponibles (après transferts et sans dégel de réserve de précaution).
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la RAPPORT ANNUEL DE PERFORMANCES jeunesse et de la vie associative Programme n° 124 155 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4457,7 +4303,6 @@ Enfin, la gestion rigoureuse des emplois et de la masse salariale a permis, dans
 ### INDICATEUR 3.1 Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4493,7 +4338,6 @@ Commentaires techniques
 Source des données : direction des ressources humaines (DRH) Mode de calcul : les données font l’objet d’un recensement national. Les directions régionales recueillent le nombre de bénéficiaires de l’obligation d’emploi de chaque unité territoriale ainsi que celui de leur siège. L’administration agrège l’ensemble des remontées régionales et collecte les données pour ses propres effectifs. Les bénéficiaires de l’obligation d’emploi sont définis aux articles L.5212-13 et L.5212-15 du code du travail. Les bénéficiaires de l’obligation d’emploi (BOE) sont comptabilisés au 1 er janvier de chaque année. Chaque agent compte pour une unité quelle que soit sa quotité de travail. Le taux d’emploi présenté ici, encore estimatif, est calculé sur l’effectif total rémunéré (effectif physique). Il intègre les dépenses associées donnant lieu à unités déductibles de l’ensemble de l’effectif. Il s’agit du taux d’emploi légal au sens du FIPHFP. Le taux de réalisation 2015 ne pourra être consolidé qu’au deuxième trimestre 2016, lors de la déclaration nationale au FIPHFP.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 157 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4502,7 +4346,6 @@ L’efficience de la gestion RH mesurée par le ratio gérants / gérés constit
 La part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987 en faveur des personnes handicapées constitue le deuxième indicateur présenté. Les résultats provisoires, qui couvrent le périmètre santé / solidarité / sport, jeunesse et vie associative, sont conformes aux prévisions. Ils sont la traduction du maintien d’un effort volontariste en matière d’insertion des travailleurs handicapés, dans un contexte où les caractéristiques de la pyramide des âges et les dispositions liées à la retraite anticipée des agents en situation de handicap, impliquent la plus grande vigilance.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 2
 
@@ -4553,7 +4396,6 @@ Les données relatives aux surfaces sont établies conformément aux règles fix
 A compter de 2014, la mesure de la performance du champ affaires sociales, santé, jeunesse et sport a été élargie au secteur travail-emploi. Les données relatives à la réalisation 2013 ne prennent pas en compte ce nouveau périmètre.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 159 -->
 
 ### INDICATEUR 2.3 transversal Efficience de la fonction achat
 
@@ -4584,7 +4426,6 @@ Le ratio SUN/poste de travail en agences régionales de santé est de 14,1 m², 
 2.3 : en termes d’efficience de la fonction achat, le service des achats de l’État a fixé, pour les ministères sociaux, un objectif triennal de gains achats de 34 M€ pour la période 2013-2015. Les gains achats réalisés pour ce triennal s’élèvent à 28,6 M€, soit 84 % de l’objectif fixé. Ces résultats, qui font des ministères sociaux la deuxième entité ministérielle la plus performante, ont été obtenus grâce à la mobilisation de l’ensemble des directions et services d’administration centrale et déconcentrés.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 3
 
@@ -4615,12 +4456,10 @@ La DREES s’engage à respecter les engagements affichés en cible pour la mise
 La liste des opérations statistiques prises en compte pour l’année 2015 est quasiment identique à celle de 2014 (une seule publication ayant été retirée de la liste, celle relative à « l’enquête sur les bénéficiaires de l’allocation personnalisée d’autonomie (APA) quatrième trimestre »). La mise à disposition des données issues des principales opérations menées par la DREES en 2014 avait été particulièrement satisfaisante ; en effet, la cible avait été atteinte très précisément (moyenne de 0 jour entre la mise à disposition effective des informations statistiques et la prévision de mise à disposition).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 161 -->
 
 En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en reste proche. Cela tient principalement à trois enquêtes qui accusent un retard relativement important par rapport à la prévision initiale : « bénéficiaires de l’allocation personnalisée d’autonomie » pour le second trimestre, «  bénéficiaires de l’aide sociale », et « dépenses d’aide sociale départementale ». A contrario, on peut citer la mise en ligne des « certificats de santé » près de 6 semaines avant la date programmée, grâce notamment à une amélioration du circuit de remontée des données.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4666,7 +4505,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 163 -->
 
 <!-- tableau id=p163-t256 pages=163 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -4708,7 +4546,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4750,7 +4587,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 165 -->
 
 <!-- tableau id=p165-t256 pages=165 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -4790,7 +4626,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p166-t237 pages=166 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4822,7 +4657,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 (*) y.c. FDC et ADP
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 167 -->
 
 <!-- tableau id=p167-t237 pages=167 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4835,7 +4669,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4880,7 +4713,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 169 -->
 
 <!-- tableau id=p169-t138 pages=169 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -4937,7 +4769,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p170-t138 pages=170 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4948,7 +4779,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 171 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4994,7 +4824,6 @@ En 2015, l’écart de -2 jours constaté est en-deçà de la cible mais en rest
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p172-t150 pages=172 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -5039,7 +4868,6 @@ Le décret n°2015-1596 du 7 décembre 2015 concerne le transfert de crédits de
 - Le décret n°2015-1513 du 20 novembre 2015 concerne le transfert, en provenance du programme 129 "Coordination du travail gouvernemental », de 20 066€ en AE et CP au titre du remboursement de certains frais de déplacement.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 173 -->
 
 ### 2) Des décrets d’annulation pour un montant total de -46 544 878 € en AE et -46 654 633 € en CP
 
@@ -5074,7 +4902,6 @@ Ont été obtenus 7 305 239 € en AE et 11 126 342 € en CP en reports de cré
 - 666 667 € en AE et 616 159 € en CP, au titre de l’accompagnement de la réorganisation territoriale, tant en administration centrale (consultants externes) qu’en services déconcentrés (formation des agents, équipements, déplacements…), qui s’inscrit dans le cadre de la mise en œuvre de la loi n°2015-29 du 16 janvier 2015 relative à la délimitation des régions.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5119,7 +4946,6 @@ Aucun dégel n’a eu lieu en gestion. La réserve de précaution HT2 a été mo
 Le solde résiduel de la réserve de précaution (0,09 M€ en AE et 0,11M€ en CP) a été annulé en décembre 2015.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 175 -->
 
 <!-- tableau id=p175-t148 pages=175 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -5160,7 +4986,6 @@ Des corrections techniques, à hauteur de -29 ETPT, ont été introduites afin d
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### RÉPARTITION DES EFFECTIFS
 
@@ -5217,7 +5042,6 @@ La catégorie « Autres » correspond aux élèves en formation initiale à l’
 Les agents en poste dans les services déconcentrés représentent 65% des effectifs du programme 124.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 177 -->
 
 <!-- tableau id=p177-t136 pages=177 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -5296,7 +5120,6 @@ Le montant de la contribution employeur du programme 124 au compte d’affectati
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les 4,5 M€ inscrits sur la ligne « Autres » du poste « Rebasage de dépenses au profil atypique - hors GIPA » correspondent aux montants de l’indemnité de départ volontaire, à l’indemnité différentielle temporaire servie aux agents appartenant à certains corps dans les directions départementales interministérielles (DDI), aux versements indemnitaires non reconductibles effectués en fin d’année au bénéfice des agents du ministère, et enfin à la rémunération des apprentis recrutés dans le cadre du développement de l’apprentissage dans la fonction publique.
 
@@ -5323,7 +5146,6 @@ L’écart constaté entre la LFI 2015 (522,5 M€) et l’exécution (519,9 M�
 L’indemnité dite de garantie individuelle du pouvoir d’achat (GIPA), instituée par le décret n°2008-539 du 6 juin 2008, a été versée en 2015 à 1 282 agents pour un coût de 0,75 M€.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 179 -->
 
 <!-- tableau id=p179-t135 pages=179 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -5378,7 +5200,6 @@ c) Mesures indemnitaires :
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les prestations sociales versées aux agents en 2015 sur les crédits de titre 2 représentent 5,2 M€, dont 0,8 M€ au titre des prestations d’action sociale. L’item « Autres » regroupe notamment les prestations d’action sociale, l’allocation de soutien familial, l’allocation de rentrée scolaire, les allocations d’invalidité temporaire, les prestations culturelles, sportives et de loisirs et les aides aux mères et aux familles.
 
@@ -5430,7 +5251,6 @@ Ce programme, destiné à remplacer une application obsolète, a pour objectif l
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 181 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -5488,7 +5308,6 @@ RenoiRH est le nouveau système d’information (SI) de gestion des ressources h
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p182-t140 pages=182 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5522,7 +5341,6 @@ Depuis 2014 l’intégralité des dépenses est supportée par le programme 124 
 La subvention pour charges de service public initialement destinée au GIP Esther a été versée à Expertise France, établissement créé en 2015 après fusion de plusieurs établissements du secteur de l’expertise technique internationale. Compte tenu du fait que cet établissement n’est pas un opérateur, les crédits qui lui sont versés sont des crédits de titre 6 et n’apparaissent plus dans la catégorie 32.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 183 -->
 
 <!-- tableau id=p183-t161 pages=183 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -5558,7 +5376,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5573,7 +5390,6 @@ En 2015, la DJSCS de Guadeloupe a engagé 0,69 M€, dont 0,5 M€ au titre du r
 Le solde des restes à payer correspond aux engagements pluriannuels informatiques (7 %), aux marchés de statistiques (2 %) ainsi qu’aux contrats pluriannuels, notamment dans les domaines de la formation ou du fonctionnement courant.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 185 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5619,7 +5435,6 @@ La consommation en AE doit être majorée des retraits d’AE sur exercices ant�
 - la réparation et l’entretien des véhicules, matériels et mobiliers.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Pour les services déconcentrés, l’écart entre la prévision inscrite au projet annuel de performance (8,78 M€) et la consommation finale (5,18 M€) en CP est dû au fait que certains crédits sont inscrits en PLF à l’action 10 «Fonctionnement courant » mais sont exécutés sur d’autres actions. Ainsi, par exemple, pour les principales dépenses suivantes :
 
@@ -5667,7 +5482,6 @@ Les services des ministères sociaux sont appelés à recourir à des prestation
 Les frais de justice inscrits sur le programme sont pour l’essentiel constitués de dépenses de contentieux (condamnations de l’État prononcées par le juge au titre de l’action de pilotage de la Sécurité sociale), d’honoraires d’avocats dans le cadre de la protection fonctionnelle des agents et, dans une moindre proportion, de dépenses liées à des accidents causés par ou aux véhicules administratifs.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 187 -->
 
 L’administration centrale a consommé 719 609 € en AE et en CP, dont 575 743 € en frais de protection fonctionnelle. Deux affaires pénales dans lesquelles l’État assure la protection fonctionnelle d’agents mis en cause (« Surirradiés d’Epinal » et « L’hormone de croissance ») représentent à elles seules plus de 80 % des dépenses de l’année.
 
@@ -5712,7 +5526,6 @@ Cette dépense, portée par la direction de la sécurité sociale (DSS), corresp
 Ont en outre été consommés 30 620 € en AE et CP dont 28 000 € au titre des réserves parlementaires.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p188-t162 pages=188 -->
 - **Titre** : ACTION N° 11 Systèmes d'information
@@ -5742,7 +5555,6 @@ Les services bureautiques regroupent les dépenses relatives aux : ·         po
 Les services applicatifs regroupent les fonctions d’étude, de développement et de maintenance des projets et applications en service. Ont été consacrés au soutien des SI ARS 3 080 680 € en AE et 2 893 522 € en CP.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 189 -->
 
 <!-- tableau id=p189-t140 pages=189 -->
 - **Titre** : La consommation par opération budgétaire en AE et CP est présentée dans le tableau ci-dessous  :
@@ -5791,7 +5603,6 @@ Cette action porte l’ensemble des dépenses immobilières des services centrau
 En gestion, elle porte plus largement les dépenses immobilières de l’ensemble de l’administration centrale des trois ministères du champ social. En 2015, dans le cadre du décret n°2015-487 du 28 avril 2015 mettant en œuvre le transfert explicité à l’action n°10, 7 757 974 € en AE et 19 300 864 € et en CP issus du programme 155 ont abondé cette action.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5835,7 +5646,6 @@ Pour les dépenses d’exploitation et entretien immobilier, la réalisation est
 S’agissant de l’administration centrale, la consommation est supérieure en raison des crédits obtenus en gestion 2015 pour permettre l’engagement des marchés de gardiennage et de maintenance multi-technique sur 2 ans ferme. Cette opération a nécessité un doublement des AE soit 5,3 M€ d’AE supplémentaires obtenues au titre des reports.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 191 -->
 
 <!-- tableau id=p191-t150 pages=191 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5873,7 +5683,6 @@ Aussi, bien que cette action en LFI n’ait pas été dotée de crédits, il a �
 Le total des dépenses ainsi imputées s’élève à 1,78 M€ en AE et 1,81 M€ en CP en 2015.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p192-t150 pages=192 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5913,7 +5722,6 @@ Environ 20 % des dépenses en CP ont permis l’organisation de manifestations p
 Environ 20 % des dépenses en CP ont été consacrés à la conception et à la réalisation de campagnes nationales d’information : une campagne interministérielle sur l’accessibilité universelle, la poursuite des actions initiées en 2014 sur l’accessibilité AdA’P (agenda d’accessibilité programmée); une campagne d’information et de valorisation des compétences et des activités des sages-femmes ; une campagne d’information sur le droit des femmes à disposer de leur corps et sur l’interruption volontaire de grossesse (IVG) ; différentes actions de communication s’inscrivant dans le cadre de la loi de santé publique (pacte territoire santé, tiers payant, pertinence des soins).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 193 -->
 
 Ont été en outre consommés par les services déconcentrés près de 0,12 M€ en AE et 0,13 M€ en CP pour des prestations de communication au niveau local.
 
@@ -5958,7 +5766,6 @@ Dans le cadre de l’activité européenne et internationale des ministères soc
 La subvention pour charges de service public d’un montant de 2,74 M€ en AE et CP versée à Expertise France a dû être complétée par une subvention d’équilibre d’un montant de 0,9 M€ en AE et CP à la suite d’une décision prise en réunion interministérielle en date du 16 juin 2015. Un montant total de 3,6 M€ a été versé à Expertise France en 2015. au titre de la subvention pour charges de service public. Toutefois, compte tenu de la réforme de l’organisme intervenue au 1er janvier 2015 les crédits qui lui ont été versés auraient dû apparaître en catégorie de titre 6 (transferts).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p194-t160 pages=194 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -6014,7 +5821,6 @@ Les crédits d'intervention consommés en 2015, d’un montant de 2,69 M€ en A
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 195 -->
 
 Cette action regroupe les dépenses de production de statistiques, études et recherches de l’administration sanitaire et sociale.
 
@@ -6049,7 +5855,6 @@ Les travaux marquants du programme de travail 2015 d’études et de statistique
 Enfin, la valorisation de l’ensemble de ces travaux (publications, diffusion, colloques, séminaires, traductions), en administration centrale et en services déconcentrés, a été financée à hauteur de 0,47 M€ en AE et 0,52 M€ en CP.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Il est précisé que, pour la réalisation de certaines de ces opérations, le ministère bénéficie de crédits rattachés par voie de fonds de concours, notamment en provenance de la caisse nationale de solidarité pour l'autonomie (CNSA) ou de la caisse nationale d’assurance vieillesse (CNAV).
 
@@ -6077,7 +5882,6 @@ Trois thématiques ont particulièrement été développées par la mission rech
 La part majoritaire des dépenses d’intervention des services déconcentrés a été, en 2015, consommée dans le domaine de l’observation de la santé, à hauteur de 0,29 K€ en AE et CP. Le solde, de 0,38 M€ en AE et CP concerne le domaine de la solidarité.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 197 -->
 
 <!-- tableau id=p197-t162 pages=197 -->
 - **Titre** : ACTION N° 17 Financement des agences régionales de santé
@@ -6128,7 +5932,6 @@ Elles ont reçu en 2015 une subvention pour charges de service public (SCSP) à 
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### EFFECTIFS
 
@@ -6171,7 +5974,6 @@ Constitués des personnels mettant en œuvre les politiques pour les droits des 
 l’action 20 s’élèvent à 1,6 % des emplois consommés en 2014, soit 167 ETPT annuels.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 199 -->
 
 <!-- tableau id=p199-t180 pages=199 -->
 - **Titre** : ACTION N° 21 Personnels mettant en œuvre les politiques de la ville, du logement et de l'hébergement
@@ -6217,7 +6019,6 @@ Cette action porte l’ensemble des dépenses de personnel hors masse salariale 
 - les dépenses de mise à disposition de personnels et de gratification des stagiaires.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p200-t126 pages=200 -->
 - **Titre** : EFFECTIFS
@@ -6264,7 +6065,6 @@ En 2015, les dépenses de formation s’élèvent à 3,6 M€ en AE et 3,8 M€ 
 Ont été versés en subvention pour charge de service public 0,2 M€ en AE et CP au centre de ressources, d’expertises et de performances sportives (CREPS) de Poitiers dans le cadre du plan national de formation.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 201 -->
 
 ### Autres dépenses
 
@@ -6290,7 +6090,6 @@ Les crédits s’élèvent à 10,7 M€ en AE et 9,8 M€ en CP. Ils ont permis 
 Ces dépenses correspondent à des subventions à diverses associations culturelles et sportives au titre de l’action sociale pour les services déconcentrés et l’administration centrale.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -6328,7 +6127,6 @@ La réalisation 2015 des subventions pour charges de service public se décompos
 (1) La réalisation 2014 reprend la présentation du RAP 2014. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2015 fait référence aux plafonds votés en Loi de finances initiale 2015 ou, le cas échéant, en Loi de finances rectificative 2015.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 203 -->
 
 <!-- tableau id=p203-t138 pages=203 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -6348,7 +6146,6 @@ La réalisation 2015 des subventions pour charges de service public se décompos
 Rappel du schéma d’emplois 2015 en ETP -100
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6377,7 +6174,6 @@ Pour le financement de leurs interventions directes, les agences régionales de 
 Le pilotage du réseau des ARS est placé sous la responsabilité du Conseil national de pilotage des ARS (CNP). Instance de débat, de réflexion et de décision, le CNP est présidé par le ministre chargé des affaires sociales et de la santé ou par délégation par le secrétaire général des ministères sociaux. Le CNP adresse des orientations et des directives aux ARS pour la mise en œuvre des politiques de santé, approuve les Contrats pluriannuels d’objectifs et de moyens (CPOM), évalue l’action des ARS et valide les instructions qui leur sont données. Le CNP doit également connaître des financements et de leur répartition afin de veiller au  respect de l’objectif de « réduction des inégalités » précisé par la loi HPST. Enfin, le CNP assure le pilotage et l’animation du réseau des ARS.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 205 -->
 
 Différents réseaux (directeurs généraux des ARS, secrétaires généraux, DRH, chefs des services financiers-agents comptables, référents contrôle interne, …) sont également réunis régulièrement, selon les cas, par le secrétariat général des ministères sociaux ou par les directions supports afin de partager les bonnes pratiques en ateliers de travail et d’échanger en séance plénière sur les problématiques communes et sur la mise en œuvre des orientations stratégiques définies par les tutelles ministérielles. Les premiers contrats pluriannuels d’objectifs et de moyens (CPOM) des ARS ont été conclus pour une durée de quatre ans (2010 – 2013) et signés en début d’année 2011. Ils font l’objet d’un suivi annuel qui consiste à tenir avec chaque agence et les membres du Conseil national de pilotage, des réunions portant sur le degré de réalisation des objectifs mentionnés dans les CPOM. La validité des CPOM 2011-2013 a été prolongée d’un an pour couvrir l’année 2014. De nouveaux CPOM couvrant la période 2015-2018 ont été signés par la Ministre à l'été 2015. Ce nouveau contrat introduit plusieurs évolutions par rapport au précédent. Il est recentré sur un nombre limité d’objectifs transversaux issus de la Stratégie Nationale de Santé. Il intègre les stratégies régionales définies par chaque agence pour la mise en œuvre des objectifs communs, traduites dans des plans d’actions annexés au présent contrat. Il comprend un nombre restreint d’indicateurs, communs à l’ensemble des ARS, pour lesquels des cibles nationales chiffrées, ainsi que leur déclinaison régionale, sont fixées. Des indicateurs complémentaires de suivi, sans cible contractuelle, sont également introduits pour permettre d’approfondir l’analyse des résultats obtenus. Ce CPOM s’inscrit dans le contexte de plusieurs réformes structurelles dont la mise en œuvre repose en grande partie sur l’action des agences régionales de santé : le projet de loi de modernisation de notre système de santé, le plan triennal 2015-2017 pour l’efficience et la performance du système de santé, dont les objectifs sont intégrés au contrat, et la nouvelle organisation régionale à compter du 1er janvier 2016. La direction des finances, des achats et des services (DFAS) du ministère des affaires sociales et de la santé a mis en œuvre avec les ARS un dialogue budgétaire et un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires. Les ARS participent pleinement à l’effort de maîtrise de la dépense publique et réduisent, en particulier, leurs coûts de fonctionnement par diverses actions pour lesquelles la DFAS joue un rôle de pilotage et d’appui aux agences.
 
@@ -6390,7 +6186,6 @@ Toutes les ARS ont produit leur schéma pluriannuel de stratégie immobilière (
 La Mission interministérielle en charge du parc automobile de l’État (MIPA), qui appartient au service des achats de l’État (SAE), a adressé début 2015 à tous les ministères une circulaire du Premier ministre datée du 16 février 2015. Cette circulaire a pour objet la mutualisation et l'optimisation de la gestion du parc automobile de l’État et des opérateurs. Elle instaure de nouvelles règles et de nouveaux objectifs à atteindre dans le cadre d'un plan triennal 2015-2017 sur la base de dix mesures à mettre en œuvre. L'objectif est de pouvoir réaliser 150 millions d'euros d’économies sur 3 ans, tous ministères confondus. Parmi ces dix mesures, certaines poursuivent les objectifs fixés depuis 2010 et 2012 comme, par exemple, l'externalisation de l'entretien et de la maintenance des véhicules auprès du prestataire de gestion de flotte de l' UGAP, ou bien, le retrait du parc des véhicules particuliers les plus anciens. Mais la circulaire de 2015 instaure aussi des mesures nouvelles dont les deux plus importantes sont, d'une part, la maîtrise des dépenses de carburant avec une réduction des dépenses en prix et en volume d'au moins 15 % d'ici fin 2017, et, d'autre part, le recours obligatoire au marché d'assurance de l'UGAP pour les véhicules de service et de fonction. Cette circulaire a été communiquée aux agences régionales de santé par une instruction du 21 mai 2015 avec une enquête à renseigner sur l'état de leur parc automobile et sa projection sur 3 ans. Une nouvelle enquête sera menée avant l'été 2016 afin de prendre en considération les impacts de la réforme territoriale de 2015 sur les parcs automobiles, notamment sur les questions de mutualisation des véhicules."
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2015 -->
 
 ### Mutualisation des achats
 
@@ -6444,7 +6239,6 @@ Le département des achats et du développement durable conduit ainsi depuis plu
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2015 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 207 -->
 
 En ce qui concerne l’écart de 29,7M€ entre la LFI (599,4 M€) et la réalisation 2015 (568,1M€)  sur la subvention pour charges de service public se reporter aux commentaires relatifs à l’action 17 du programme 124.
 
@@ -6493,7 +6287,6 @@ Les crédits non consommés ont été redéployés en fin de gestion pour financ
 À noter, une augmentation de l’enveloppe de fonctionnement entre le budget initial et le compte financier 2015 correspondant à une hausse des dépenses de fonctionnement relatives à l’intervention, au passage de provisions et à l’inscription de dépenses de fonctionnement non reconductibles liées notamment à la mise en place de la réforme territoriale et financées en partie par prélèvement sur le fonds de roulement.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLR 2015 -->
 
 La diminution des recettes (autres subventions) et des dépenses d’intervention entre le BI 2015 et le BI 2016 résulte de la création du budget annexe FIR au 1er janvier 2016. Certains crédits d’intervention sont maintenus dans le budget principal. Il s’agit principalement des Plans d’Aide à l’Investissement financés par la CNSA, des crédits relatifs aux centres régionaux pour l’enfance et l’adolescence inadaptées (CREAI) co-financés par la CNSA et par le programme 157 et des dispositifs AGGIR et PATHOS de la CNSA.
 

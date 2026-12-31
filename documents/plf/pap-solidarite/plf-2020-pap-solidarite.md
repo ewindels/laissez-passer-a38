@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Solidarité insertion et égalité des chances
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Solidarité insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -150,7 +147,6 @@ Celle-ci est mise en œuvre depuis 2019 et s’articule autour de cinq engagemen
 - Un parcours de formation garanti pour tous les jeunes ;
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Solidarité insertion et égalité des chances Mission 9 -->
 
 - Assurer l’émancipation sociale par l’activité ;
 
@@ -187,7 +183,6 @@ Cette mesure représente un engagement sans précédent en faveur du pouvoir d�
 En complément, le dispositif de l’emploi accompagné va poursuivre son déploiement. Il vise à compléter les outils en faveur de l’aide au retour ou au maintien dans l’emploi ordinaire de travailleurs handicapés et s’inscrit dans l’objectif majeur du gouvernement de réduire significativement l’écart entre le taux de chômage des personnes handicapées et celui des personnes valides. Ainsi, les crédits dédiés à l’emploi accompagné seront abondés en 2020 pour atteindre près de 10 M€ ; cet abondement permettra notamment de mettre en œuvre les mesures s’inscrivant dans le cadre de la stratégie nationale pour l’autisme, notamment son axe 4 « Promouvoir l’inclusion sociale des adultes » qui prescrit l’amélioration de l’insertion et du maintien en emploi en milieu ordinaire des personnes handicapées souffrant de troubles autistique et ce quel que soit leur lieu de résidence. Cette progression significative des crédits marque l’engagement du Gouvernement, aux côtés des autres co-financeurs du dispositif, en faveur de l’emploi des travailleurs handicapés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Solidarité insertion et égalité des chances Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 S’agissant de la politique de l’égalité entre les femmes et les hommes, elle s’inscrit dans une stratégie internationale et communautaire continue. Au plan national, l’égalité entre les femmes et les hommes a été érigée au rang de grande cause nationale du quinquennat. Le secrétariat d’État chargé de l’égalité entre les femmes et les hommes inscrit son action dans les suites du Comité interministériel de l’égalité entre les femmes et les hommes de 2018 lors duquel chaque ministère s’est engagé autour de trois champs d’intervention prioritaires :
 
@@ -210,7 +205,6 @@ A cet effet, est prévu le regroupement de la partie cohésion sociale des direc
 Ces transformations vont également s’accompagner d’un renforcement de la mutualisation des fonctions support au sein des futurs secrétariats généraux communs (SGC) aux préfectures et aux DDI. Cette réforme concernera bien entendu le programme 124 qui porte aujourd’hui des agents qui ont vocation à rejoindre ces SGC. C’est l’objet du transfert de 246 emplois vers le ministère de l’Intérieur bien prévu dans le PLF 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Solidarité insertion et égalité des chances Mission 11 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -251,7 +245,6 @@ Ces transformations vont également s’accompagner d’un renforcement de la mu
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -294,7 +287,6 @@ Ces transformations vont également s’accompagner d’un renforcement de la mu
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Solidarité insertion et égalité des chances RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 <!-- tableau id=p013-t263 pages=13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -333,7 +325,6 @@ Ces transformations vont également s’accompagner d’un renforcement de la mu
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -390,10 +381,8 @@ Ces transformations vont également s’accompagner d’un renforcement de la mu
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Solidarité insertion et égalité des chances RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Solidarité insertion et égalité des chances Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -408,7 +397,6 @@ Ces transformations vont également s’accompagner d’un renforcement de la mu
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 304 -->
 
 # Inclusion sociale et protection des personnes
 
@@ -427,7 +415,6 @@ Ces transformations vont également s’accompagner d’un renforcement de la mu
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -470,7 +457,6 @@ Le nombre de foyers allocataires de la prime d’activité s’élève à 4,1 mi
 Conformément à l’article 4 de la loi portant mesures d’urgence économiques et sociales, un rapport d’évaluation a été élaboré, et sera remis au Parlement au mois d’octobre, pour analyser les effets de cette réforme de soutien au pouvoir d’achat des travailleurs.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes PRÉSENTATION STRATÉGIQUE Programme n° 304 19 -->
 
 Le numérique ne doit pas être un obstacle à l’accès aux droits. Tel est le sens de la Stratégie nationale pour un numérique inclusif. Il est au contraire un atout pour favoriser l’accès aux droits. La prime d’activité en est une parfaite illustration : soumise à une procédure totalement dématérialisée, son taux de recours en nombre de bénéficaires approche les 80%.
 
@@ -493,7 +479,6 @@ La lutte contre le non recours est un axe important de la politique d’inclusio
 Enfin, le Gouvernement a engagé dès 2018 une concertation nationale visant à étudier les conditions de mise en œuvre d’un revenu universel d’activité en parallèle de la création d’un service public de l’insertion. Une concertation a été ouverte en juin 2019 au sujet de la création de ce revenu universel d’activité et celle sur le service public de l’insertion a été lancée en septembre 2019. En outre, le programme 102 « accès et retour à l’emploi » porté par la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) mettra en œuvre un engagement nouveau de l’État en matière d’accès à l’emploi et d’insertion. L’obligation de formation, le déploiement du parcours d’accompagnement contractualisé vers l’emploi et l’autonomie (PACEA), la montée en charge de l’insertion par l’activité économique (IAE) ainsi que l’essaimage des expérimentations innovantes de retour à l’emploi, partie intégrante de la stratégie pauvreté, sont prévus dans ce programme
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### La stratégie nationale de prévention et de lutte contre la pauvreté
 
@@ -546,7 +531,6 @@ En 2015, on comptait 4,8 millions d’inscriptions dans les structures d’aide 
 Le programme 304 porte la politique d’aide alimentaire, politique qui concourt à la lutte contre la pauvreté et permet d’initier des démarches d’inclusion. Le Fonds européen d’aide aux plus démunis (FEAD) contribue à sa mise en œuvre.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes PRÉSENTATION STRATÉGIQUE Programme n° 304 21 -->
 
 Pour la programmation 2014-2020 du FEAD la France bénéficie d’une enveloppe financière d’un montant total de 587,4 M€ (après l’Italie (788,9 M€) et l’Espagne (662,8 M€)).
 
@@ -575,7 +559,6 @@ Par ailleurs, dans le cadre de la lutte contre les fractures territoriales, soci
 Le programme d’accompagnement à la promotion et la mise en œuvre d’expérimentations sociales dans le champ de l’action sociale sera également poursuivi, permettant d’analyser les processus d’exclusion sociale, d’identifier des leviers pour lutter contre la précarité, de modéliser et diffuser les pratiques innovantes. Ce programme concerne par exemple l’appui aux travaux du Haut Conseil du Travail Social (HCTS) autour de la réflexion sur le numérique et de son ancrage territorial. Toutes ces actions visent à fournir un appui en matière d’ingénierie et à appuyer les services déconcentrés qui sont chargés de l’accompagnement du déploiement de la stratégie sur les territoires.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Enfin, le développement d’outils collaboratifs et d’animation territoriale contribuent aussi à accompagner la mise en œuvre des politiques décentralisées dans le champ de l’inclusion sociale et de la protection des personnes vulnérables.
 
@@ -604,7 +587,6 @@ La loi du 5 mars 2007 portant réforme de la protection juridique des majeurs a 
 Dans cette perspective, une mission interministérielle confiée à Anne CARON-DEGLISE, avocate générale à la Cour de cassation, a proposé des mesures d’évolution du dispositif en septembre 2018. Certaines dispositions ont été inscrites dans la loi n° 2019-222 du 23 mars 2019 de programmation 2018-2022 et de réforme de la justice, d’autres devraient l’être dans la future loi « Grand âge et autonomie » prévue pour 2020. Enfin, l’examen et la mise en œuvre des autres propositions du rapport d’Anne CARON-DEGLISE, y compris celles sur la gouvernance et le pilotage du dispositif aux niveaux national et territorial, devraient être confiés à une nouvelle mission interministérielle, à compter du dernier trimestre 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes PRÉSENTATION STRATÉGIQUE Programme n° 304 23 -->
 
 Dans le cadre de ces travaux, la direction générale de la cohésion sociale (DGCS) a lancé une réflexion sur l’éthique des mandataires judiciaires à la protection des majeurs MJPM, afin d’élaborer un outil national et d’accompagner sa diffusion au premier semestre 2020. Cet outil permettra d’améliorer les prises en charge et les accompagnements, notamment pour les situations complexes, d’interroger et d’harmoniser les pratiques aux niveaux individuel et collectif, d’aider et guider les professionnels au regard des questionnements éthique, de faire connaître le métier de mandataire et la réalité de ce métier complexe, d’améliorer la collaboration et la coordination avec les autres acteurs et de poursuivre la professionnalisation des intervenants tutélaires et valoriser leur profession.
 
@@ -625,7 +607,6 @@ Il existe à l’heure actuelle de grandes disparités entre les territoires dan
 ### Agir le plus précocement possible pour éviter que des enfants se retrouvent en danger et que leurs parents se retrouvent en difficulté
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ### Prévenir les ruptures dans les parcours des enfants accompagnés
 
@@ -654,7 +635,6 @@ Outre la prise en charge de la mise à l’abri, de l’évaluation et de l’or
 Des crédits d’intervention sont également mobilisés pour répondre aux grandes priorités nationales portées par le Gouvernement : il s’agit tant d’appuyer des actions qui accompagnent l’enfant, plus particulièrement dans ses 1000 premiers jours de vie qui sont essentiels pour son développement, et qui soutiennent leurs futurs et jeunes parents que de concrétiser la mobilisation interministérielle nationale dans la lutte contre l’ensemble des formes de violences faites aux enfants (violences intrafamiliales, expositions aux violences numériques, ...).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes PRÉSENTATION STRATÉGIQUE Programme n° 304 25 -->
 
 Enfin, pour répondre aux besoins spécifiques des jeunes les plus fragilisés, différents dispositifs de proximité ont été mis en place par l’État, en lien avec les collectivités territoriales et le monde associatif, notamment les Points d’accueil et d’écoute des jeunes (PAEJ). Des travaux interministériels et partenariaux ont été engagés, à partir de l’automne 2014, pour rénover ce dispositif. Ils ont été prolongés par la stratégie nationale de prévention et de lutte contre la pauvreté qui renforce les crédits de l’État en soutien à ces structures.
 
@@ -677,7 +657,6 @@ Enfin, pour répondre aux besoins spécifiques des jeunes les plus fragilisés, 
 ### INDICATEUR Coût moyen des mesures de protection exercées par les services tutélaires
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -725,7 +704,6 @@ Au numérateur : nombre de couples allocataires de la prime d’activité au tr
 Au dénominateur : nombre de couples bénéficiaires du RSA sans revenu d’activité dans la DTR au trimestre T-1.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 27 -->
 
 Pour l’indicateur 1.1.3 (nouveau) :
 
@@ -772,7 +750,6 @@ Mode de calcul :
 La méthode de calcul de ces indicateurs tient compte d’une moyenne sur quatre trimestres.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Pour l’indicateur 1.2.1 :
 
@@ -835,7 +812,6 @@ Source des données  : fichiers de la Caisse nationale d’allocations familial
 L’objectif, pour la prime d’activité, est inférieur aux réalisations constatées avec le RSA (cet indicateur ayant auparavant pour objet de mesurer le taux de sortie du RSA pour dépassement de ressources) :
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Inclusion sociale et protection des personnes Programme n° 304 29 -->
 
 - le taux de sortie du RSA pour dépassement de ressources ne tenait pas uniquement compte du revenu d’activité. Étaient aussi pris en compte les revenus de remplacement, comme l’allocation de retour à l’emploi, et les prestations et aides sociales. Le dépassement de ressources ne signifiait donc pas nécessairement un retour à l’activité. La mesure du taux de sortie de la prime d’activité pour dépassement de ressources correspond en grande majorité à des reprises d’activité.
 
@@ -877,7 +853,6 @@ Le sous-indicateur (taux d’appels traités par un écoutant du SNATED pour 100
 Le second sous-indicateur permet de mesurer la proportion d’appels reçus par le SNATED qui peuvent donner lieu à une action des conseils départementaux au titre de leur compétence en matière de protection de l’enfance. La prévision a été ajustée à 50% pour 2019. La cible confirme la stabilisation du niveau de cet indicateur.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Inclusion sociale et protection des personnes Programme n° 304 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF mission
 
@@ -911,7 +886,6 @@ Cet indicateur vise à mesurer la politique de convergence tarifaire mise en œu
 Les évolutions des prévisions et des cibles traduisent la poursuite des efforts de rationalisation et de réduction des écarts entre les services les mieux dotés et les moins bien dotés.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -950,7 +924,6 @@ Les évolutions des prévisions et des cibles traduisent la poursuite des effort
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -987,7 +960,6 @@ Les évolutions des prévisions et des cibles traduisent la poursuite des effort
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 33 -->
 
 <!-- tableau id=p033-t226 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1007,7 +979,6 @@ Les évolutions des prévisions et des cibles traduisent la poursuite des effort
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1042,7 +1013,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Inclusion sociale et protection des personnes Programme n° 304 35 -->
 
 <!-- tableau id=p035-t552 pages=35-36 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (5)
@@ -1059,10 +1029,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Inclusion sociale et protection des personnes Programme n° 304 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1099,7 +1067,6 @@ Le revenu de solidarité active (RSA) pour la collectivité territoriale de la R
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1129,7 +1096,6 @@ Le revenu de solidarité active (RSA) pour la collectivité territoriale de la R
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1171,7 +1137,6 @@ La dépense de prime d’activité pour 2020 est estimée à 9,5 Md€. Elle in
 - Les effets en année pleine de la revalorisation exceptionnelle du montant forfaitaire d’août 2018 ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Les effets de la revalorisation de 90 € du bonus individuel à compter du 1er janvier 2019 ;
 
@@ -1213,7 +1178,6 @@ Les crédits de cette action soutiennent les pratiques innovantes dans le champ 
 Ils financent enfin certaines évolutions des systèmes d’information permettant la mise en œuvre des dispositifs financés par le programme 304.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 41 -->
 
 <!-- tableau id=p041-t152 pages=41 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1253,7 +1217,6 @@ L’aide alimentaire est essentiellement assurée par des réseaux associatifs 
 Le programme 304 porte la politique d’aide alimentaire, qui concourt à la lutte contre la pauvreté et permet d’initier des démarches d’inclusion. Le Fonds européen d’aide aux plus démunis (FEAD) contribue à cette politique ; sur la programmation 2014-2020 , la France bénéficie d’une enveloppe totale de 499,3 M€. Le FEAD finance l’achat, le stockage et le transport de denrées alimentaires. Ces fonds sont complétés à hauteur de 15 % par des crédits nationaux, soit 88 M€ sur la période . La France est le premier État membre de l’Union européenne à avoir effectué des appels de fonds en décembre 2015. Elle a été par conséquent le premier État à se faire auditer par la Commission européenne. A la suite d’une interruption des paiements pendant un an, la gestion du programme a fait l’objet d’un renforcement des effectifs, tant chez l’autorité de gestion que chez l’organisme intermédiaire, et le dispositif est en phase de rattrapage avec l’organisation d’appels de fonds plus réguliers parallèles au lancement annuel d’un marché d’achat de denrées pour maintenir l’approvisionnement des associations d’aide alimentaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Au terme de la programmation, la France est le premier pays distributeur de denrées FEAD grâce à un réseau logistique et associatif offrant une distribution homogène sur tout le territoire métropolitain (et une partie de l’outre-mer) à travers plus de 6 000 centres de distribution .
 
@@ -1286,7 +1249,6 @@ Le montant consacré à l’aide alimentaire en 2020 est de 74,5 M€ en AE et 
 - Aide alimentaire déconcentrée : Ces crédits (18,4 M€) visent d’une part la mise en œuvre de la distribution et du transport de l’aide alimentaire dans les conditions d’hygiène et de sécurité réglementaire, l’accueil et l’accompagnement des bénéficiaires (location de locaux, entretien, fluides, matériel, etc.), ainsi que l’achat local de denrées manquantes sur les territoires. La prise en compte de situations spécifiques notamment sur les territoires ultra marins dont une partie n’est pas pourvue en denrées issues du FEAD et qui connaît des situations qualifiées pour certains de « proche de l’urgence humanitaire » associée à la poursuite de la prise en charge globale par l’État de la distribution de denrées alimentaires aux personnes migrantes sur Calais ont conduit le gouvernement a augmenté de manière significative le dispositif déconcentré.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 43 -->
 
 L’ensemble de ces financements contribue à assurer la mise à disposition d’une aide alimentaire à plus de cinq millions de personnes.
 
@@ -1322,7 +1284,6 @@ Depuis 2015, l’action intègre également les dépenses liées au processus de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### QUALIFICATION EN TRAVAIL SOCIAL : 1,2 M€
 
@@ -1364,7 +1325,6 @@ En 2019, les crédits couvrant les dépenses d’indemnisation des membres de ju
 Les crédits de l’action 16 concourent au financement des services mandataires judiciaires à la protection des majeurs et des mandataires exerçant à titre individuel.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 45 -->
 
 Les mesures de protection juridique des majeurs, prononcées par le juge des tutelles, concernent les personnes qui ne sont pas en mesure de pourvoir à leurs intérêts en raison d’une altération médicalement constatée de leurs facultés mentales ou corporelles de nature à empêcher l’expression de leur volonté. La personne chargée d’exécuter la mesure de protection peut être un membre de la famille de la personne protégée ou un mandataire judiciaire à la protection des majeurs (MJPM).
 
@@ -1405,7 +1365,6 @@ Le calcul de la dotation 2020 pour les services repose sur une évolution global
 - des mesures nouvelles à hauteur de 1,7 % qui permettent de tenir compte de l’impact de l’évolution du nombre de mesures sur la valeur du point service tout en poursuivant la réduction des écarts entre les services les plus dotés et les moins dotés. Ainsi, de 2009 à 2018, la part des services ayant une valeur du point service correspondant à la moyenne nationale minorée ou majorée de 10% est passée de 45% à 77,4 %. Par ailleurs, la part des services faisant état d'un point service dont la valeur correspond à la moyenne nationale minorée ou majourée de 20% a fortement diminuée en passant de 25 % à 3,9 %.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Pour les mandataires individuels, la dotation 2020 est de 92,9 M€ et intègre un effet volume de +10 % correspondant à l’évolution estimée du nombre de mesures confiées à cette catégorie d’intervenant.
 
@@ -1451,7 +1410,6 @@ Les crédits de l’action 17 du programme 304 financent principalement :
 Le montant total des crédits s’élève à 176,9 M€ en AE et en CP contre 156,1 M€ en LFI 2019. Cette hausse des crédits de l’action 17 résulte de l’augmentation du nombre de mineurs non accompagnés bénéficiant du dispositif d’accueil et d’orientation.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 47 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
@@ -1486,7 +1444,6 @@ Par ailleurs, la contribution exceptionnelle de l’État aux dépenses d’aide
 Au total, 162 M€ en AE et en CP sont prévus en 2020 au titre des mineurs non accompagnés.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SOUTIEN À DES TÊTES DE RÉSEAUX ASSOCIATIFS
 
@@ -1518,7 +1475,6 @@ Les 4 M€ supplémentaires alloués dans le cadre de la stratégie interminist�
 L’aide à la réinsertion familiale et sociale (ARFS) a été instituée, concomitamment à la mise en place de l’allocation de solidarité pour les personnes âgées (ASPA), par l’article 58 de la loi n°2007-290 du 5 mars 2007 instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale. Elle a par la suite été modifiée par l’article 16 de la loi n°2014-173 du 21 février 2014 de programmation pour la ville et la cohésion urbaine. Cette aide est entrée en vigueur le 1er janvier 2016 avec la publication du décret n°2015-1239 du 6 octobre 2015.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 49 -->
 
 Cette aide financière, versée forfaitairement et annuellement, est destinée à accompagner le rapprochement familial des travailleurs migrants âgés et, plus spécifiquement, de la population des « chibanis », qui partagent leur vie entre leur pays d’origine et des foyers de travailleurs migrants ou résidences sociales en France.
 
@@ -1558,7 +1514,6 @@ Le Gouvernement analyse les différentes propositions formulées par la mission 
 Les crédits de cette action soutiennent la stratégie nationale de prévention et de lutte contre la pauvreté portée par le Gouvernement. Outre les 215 M€ de cette action, il est à noter que 4 M€ issus de la stratégie sont portés par l’action 17 pour renforcer l’action des points d’accueil écoute jeunes (PAEJ).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1618,7 +1573,6 @@ Par ailleurs 40 M€ seront consacrés à des mesures d’investissement social 
 - des subventions d’appui à des associations œuvrant en cohérence avec les objectifs de la stratégie, notamment dans le domaine de l’inclusion sociale et de l’aide alimentaire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes JUSTIFICATION AU PREMIER EURO Programme n° 304 51 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1662,7 +1616,6 @@ Les crédits alloués aux opérateurs de l’État sont constitués :
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Inclusion sociale et protection des personnes Programme n° 304 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p052-t139 pages=52 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -1682,7 +1635,6 @@ Les crédits alloués aux opérateurs de l’État sont constitués :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Inclusion sociale et protection des personnes OPÉRATEURS Programme n° 304 53 -->
 
 ## OPÉRATEURS
 
@@ -1716,7 +1668,6 @@ Le versement prévu à cet organisme pour 2020 s’élève à 2,2 M€.
 Le financement de l’AFA est stable par rapport à la LFI 2019. Compte tenu de ce niveau de financement, le fond de reoulement sera mobiliser pour financer les dépenses stratégiques non renouvelables et permettre au budget de l'opérateur d'être quasiment à l'équilibre en 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Inclusion sociale et protection des personnes Programme n° 304 OPÉRATEURS PLF 2020 -->
 
 La différence de SCSP entre le tableau de financement et lecompte de résultat est liée à l'application de la réserve de précaution.
 
@@ -1737,7 +1688,6 @@ La différence de SCSP entre le tableau de financement et lecompte de résultat 
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 157 -->
 
 # Handicap et dépendance
 
@@ -1755,7 +1705,6 @@ La différence de SCSP entre le tableau de financement et lecompte de résultat 
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Handicap et dépendance Programme n° 157 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1782,7 +1731,6 @@ Le comité interministériel du handicap du 25 octobre 2018 a fixé 5 grandes 
 (ii) la coopération entre les professionnels de l’éducation nationale et du secteur médico-social dans les établissements scolaires est consolidée dans le cadre des dispositions de la loi pour une école de la confiance et se trouve ainsi renforcée au niveau du pilotage, de la gouvernance et des outils, avec notamment la création d’équipes mobiles d’appui médico-social à la scolarisation des élèves en situation de handicap. Ces équipes seront généralisées à la rentrée 2020 ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Handicap et dépendance Programme n° 157 57 -->
 
 (iii) Afin d’assurer le pilotage et l’évaluation du déploiement des mesures, un comité de suivi national de mise en œuvre du service public de l’école inclusive a été mis en place en juillet 2019.
 
@@ -1819,7 +1767,6 @@ Un second cycle de concertation avec les partenaires sociaux, les associations, 
 5, La participation et l’autonomie des personnes par les nouvelles technologies.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Handicap et dépendance Programme n° 157 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Aussi, et plus spécifiquement, la « stratégie nationale pour l’autisme, au sein des troubles du neuro-développement 2018-2022 » est déployée pour assurer le rattrapage du retard important observé en France sur ces prises en charge. Elle s’inscrit dans la stratégie de transformation de l’offre médico-sociale et est axée autour de cinq engagements majeurs :
 
@@ -1862,7 +1809,6 @@ La feuille de route « Grand âge et autonomie » présentée le 30 mai 2018
 S’agissant du handicap comme de la dépendance, la politique menée s’appuie sur de nombreux acteurs au plan interministériel, plusieurs organismes sociaux, les collectivités territoriales et les acteurs associatifs et institutionnels dont le rôle est particulièrement important. Ainsi, les établissements et services accueillant des personnes âgées et des personnes handicapées sont financés sur les crédits de l’objectif national de dépenses d’assurance maladie (ONDAM), dans sa composante médico-sociale, abondés par la Caisse nationale de solidarité pour l’autonomie (CNSA). Le recours à cet opérateur permet de rassembler tous les moyens mobilisables pour prendre en charge la perte d’autonomie liée au handicap ou à l’âge, veiller à l’égalité de traitement sur le territoire, et développer la prévention et l’anticipation du risque dépendance. Les dépenses publiques en ces domaines sont donc principalement retracées par la loi de financement de la sécurité sociale.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Handicap et dépendance Programme n° 157 59 -->
 
 Les collectivités territoriales, en premier lieu les conseils départementaux dont le rôle a été réaffirmé par la loi adaptation de la société au vieillissement (ASV) en tant que chef de file de la politique gérontologique, sont également fortement mobilisées pour répondre aux différents besoins de ces personnes, en fonction de leur âge, de leur degré de handicap ou de perte d’autonomie, de la nature de leurs restrictions en matière de participation à la vie sociale. C’est pourquoi la palette de réponses doit être diversifiée en renforçant les solidarités locales pour une adaptation au plus près des besoins.
 
@@ -1883,7 +1829,6 @@ A l’entrée en vigueur de la mesure, la très grande majorité des bénéficia
 Cette mesure représente un engagement sans précédent en faveur de la lutte contre la pauvreté subie des personnes du fait de leur handicap de plus de deux milliards d’euros sur le quinquennat.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Handicap et dépendance Programme n° 157 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Enfin, en application de l’article 266 de la loi n° 2018-1317 du 28 décembre 2018 de finances pour 2019, les dispositifs de soutien complémentaire aux bénéficiaires de l’AAH (le complément de ressources et la majoration pour la vie autonome) seront simplifiés, à compter du 1er décembre 2019, au profit d’un complément  unique: la majoration pour la vie autonome. La coexistence de deux compléments, dont l’objet est identique et dont les conditions d’attribution sont proches, nuit en effet à la lisibilité de la prestation. Le complément de ressources sera donc supprimé à compter de cette date pour les nouveaux bénéficiaires. La majoration de la vie autonome, qui présente des conditions d’attribution plus larges et qui est attribuée automatiquement par les organismes payeurs, sera maintenue. Les droits des bénéficiaires actuels du complément de ressources seront préservés. Ils pourront continuer d’en bénéficier à compter du 1er décembre 2019 pendant une durée de dix ans, y compris à l’occasion d’une demande de renouvellement,
 
@@ -1900,7 +1845,6 @@ Afin d’offrir un dispositif d’écoute téléphonique adapté aux victimes (p
 La gouvernance de ce dispositif a été progressivement renforcée avec la création de la « Fédération 3977 contre la maltraitance » en février 2014. L’accompagnement de la Fédération sera poursuivi en vue d’optimiser la cohérence et l’efficacité du dispositif, d’améliorer l’articulation entre le niveau national (plate-forme et équipe nationales) et le niveau local (réseau de proximité), d’harmoniser les pratiques locales et de renforcer les relations des antennes avec les autorités administratives et les acteurs locaux.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Handicap et dépendance Programme n° 157 61 -->
 
 Une révision profonde du système d’informations et du rapport d’activité devrait permettre de mieux exploiter les données statistiques issues de l’activité du dispositif. Par ailleurs, de nouveaux supports de communication sont en cours de réalisation (plaquettes, affiches, site internet, réseaux sociaux). Enfin, une nouvelle organisation a été mise en place depuis le second semestre 2017 afin de couvrir l’ensemble des départements et assurer une offre d’écoute et d’accompagnement à tous les appelants, y compris pour ceux relevant de départements sans centre local ou dont le centre local peut s’avérer en difficulté passagère.
 
@@ -1930,7 +1874,6 @@ Enfin, le programme 157 attribue également des subventions aux associations et 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1960,7 +1903,6 @@ Pour un meilleur service aux usagers, il va être complété d’un télé-servi
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 63 -->
 
 Précisions méthodologiques
 
@@ -2011,7 +1953,6 @@ L’insertion professionnelle des personnes handicapées est un élément fondam
 - La garantie de rémunération des personnes handicapées travaillant en ESAT et au sein d’entreprises adaptées par une aide au poste créant une incitation individuelle et la prise en compte de la productivité (GRTH) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - La mobilisation des structures de travail en milieu protégé pour favoriser les sorties vers le milieu ordinaire et offrir une souplesse d’insertion liée à un accompagnement adapté ;
 
@@ -2062,7 +2003,6 @@ Mode de calcul  : nombre de travailleurs handicapés ayant bénéficié d’un 
 Les prévisions pour 2018, 2019 et 2020 (cible) intègrent une montée en charge progressive du nombre de travailleurs handicapés en ESAT qui bénéficient d’une action de formation professionnelle. Cette progression va s’inscrire dans le cadre de la mise en œuvre des deux conventions 2017-2021 conclues avec l’organisme UNIFAF (pour les ESAT associatifs) et l’Association nationale pour la formation permanente du personnel hospitalier – ANFH (pour les ESAT publics). Ces conventions visent tout particulièrement à renforcer la qualité de la démarche de formation (efficience de l’offre, meilleure définition des besoins, accès plus équitable dans les territoires). Par ailleurs, ces conventions définissent des priorités nationales qui visent notamment à faciliter les passerelles avec le milieu ordinaire de travail (en particulier reconnaissance et validation des acquis de l’expérience, bilans de compétences...).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 65 -->
 
 La collecte des organismes paritaires collecteurs agréés (OPCO), en progression constante d’une année sur l’autre en raison notamment d’une augmentation du nombre des ESAT qui cotisent, est de nature à permettre d’accompagner cette montée en charge du nombre de bénéficiaires d’actions de formation.
 
@@ -2096,7 +2036,6 @@ Sous-indicateur 3.1.1
 Source des données  : CNAF, fichier BENETRIM.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Handicap et dépendance Programme n° 157 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Mode de calcul : allocataires de l'AAH percevant des ressources d'activité professionnelle propres en milieu protégé / allocataires de l'AAH de moins de 60 ans.
 
@@ -2131,7 +2070,6 @@ La mesure du niveau de réalisation de cet objectif s’appuie sur l’analyse d
 Les écoutants du 3977 assurent une première écoute de la situation signalée par l’appelant, lui apportent les informations utiles et lui proposent si nécessaire une orientation vers le réseau de proximité, pour un suivi et un accompagnement de la situation à l’échelon local en lien avec les partenaires. La plate-forme nationale et l’ensemble des relais de proximité sont en relation permanente, notamment via un système d’information commun sécurisé qui permet une continuité dans l’accompagnement et le suivi de chaque situation.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Handicap et dépendance Programme n° 157 67 -->
 
 ### INDICATEUR Taux d'appels téléphoniques traités par le dispositif d'accueil téléphonique, de suivi et de traitement des situations de maltraitance envers les personnes âgées et les adultes handicapés
 
@@ -2154,7 +2092,6 @@ Mode de calcul : nombre d’appels traités dans l'année de référence / nomb
 La valeur de 78 % retenue comme cible pluriannuelle constitue une cible élevée. Il n’est donc pas envisagé de fixer une valeur supérieure pour 2019 et 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 69 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2181,7 +2118,6 @@ La valeur de 78 % retenue comme cible pluriannuelle constitue une cible élevé
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2206,7 +2142,6 @@ La valeur de 78 % retenue comme cible pluriannuelle constitue une cible élevé
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 71 -->
 
 <!-- tableau id=p071-t226 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2222,7 +2157,6 @@ La valeur de 78 % retenue comme cible pluriannuelle constitue une cible élevé
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -2263,7 +2197,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p074-t350 pages=74 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -2294,7 +2227,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Handicap et dépendance Programme n° 157 75 -->
 
 <!-- tableau id=p075-t726 pages=75-76 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (4)
@@ -2310,10 +2242,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Handicap et dépendance Programme n° 157 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 77 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2328,7 +2258,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -2355,7 +2284,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 79 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2406,7 +2334,6 @@ Les dépenses d’AAH ici retracées comprennent le financement de l’allocatio
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Conformément aux engagements du Président de la République, l’AAH fait l’objet d’une revalorisation exceptionnelle en deux temps. Son montant à taux plein a été porté à 860€ en novembre 2018 par le décret n° 2018-948 du 31 octobre 2018 relatif à la revalorisation de l’allocation aux adultes handicapés et à la modification du plafond de ressources pour les bénéficiaires en couple. Il sera fixé à 900€ en novembre 2019. Cette mesure constitue un effort de près de 2,5Md€ sur l’ensemble du quinquennat.
 
@@ -2423,7 +2350,6 @@ L’AAH est financée par l’État et versée par les caisses d’allocations f
 La loi du 11 février 2005 a instauré un mécanisme d’intéressement à l’activité professionnelle pour les bénéficiaires de l’AAH. Les modalités de cumul de l’allocation avec des revenus d’activité, précisées par l’article D.821-9 du code de la sécurité sociale, visent à encourager l’accès durable à l’emploi, tout en prenant en compte les variations de revenus des bénéficiaires en activité professionnelle en milieu ordinaire de travail.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 81 -->
 
 Ces règles de cumul, d’abord intégral pendant six mois au maximum à compter de la reprise d’un emploi, puis partiel sans limite dans le temps, facilitent l’emploi des travailleurs handicapés et permettent à ces derniers de cumuler selon des modalités favorables une partie de l’AAH et les revenus d’activité. Le cumul entre AAH et revenu d’activité est ainsi possible jusqu’à un salaire de 1 676€ compte tenu de la revalorisation de novembre 2018 à 860 euros, soit 139% du montant d’un SMIC net au 1er janvier 2019.
 
@@ -2459,7 +2385,6 @@ Le montant de la dotation 2020 pour le financement de l’allocation aux adultes
 - l’impact des autres réformes que celles mentionnées précédemment, mises en œuvre en 2017 et 2018 relatives à la simplification et à l’harmonisation des minimas sociaux. Plusieurs mesures simplifiant les parcours et procédures des bénéficiaires ont été mises en œuvre telles que la refonte des formulaires, l’allongement de la durée de l’allocation pour les personnes présentant un taux d’incapacité permanente égal ou supérieur à 80 % en cas de handicap insusceptible d’évolution favorable, la suppression de l’obligation de liquider l’ASPA pour les bénéficiaires de l’AAH-1 atteignant l’âge légal de la retraite après le 1er janvier 2017 ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - il prend également en compte les effets induits par la rénovation du pilotage de la prestation qui résultera de la création d’une mission nationale de contrôle et d’audit. A cet égard, la secrétaire d’État chargée des personnes handicapées a confié en avril 2019 à l’IGAS la mission de définir les contours possibles de cette mission, avec un focus particulier sur l’AAH, afin de rénover le pilotage de la prestation et d’améliorer le fonctionnement et l’organisation des MDPH.
 
@@ -2484,7 +2409,6 @@ Son montant dépend des ressources et de la situation familiale du demandeur. De
 Les bénéficiaires de l’ASI peuvent également percevoir une l’AAH dite différentielle si le niveau de l’ASI est inférieur au montant de l’AAH. Dans cette hypothèse le montant de l’AAH représente la différence entre le montant plafond de l’AAH et les ressources du bénéficiaire y compris ASI. Ils doivent pour cela présenter un taux d’incapacité permanente au moins égal à 80 % apprécié par la commission des droits et de l’autonomie des personnes handicapées (CDAPH). Les titulaires de l’ASI peuvent également bénéficier depuis 2007 des compléments de l’AAH.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 83 -->
 
 La prévision repose sur une relative stabilité du nombre de bénéficiaires en 2020 tout comme en 2018 et 2019. Au 30 juin 2018 le nombre de bénéficiaires tous régimes confondus s’élevait en moyenne à 72 243 personnes contre 71 632 en moyenne au 30 juin 2019 soit une très légère diminution de 0,8%. Alors que les bénéficiaires diminuaient depuis 2009, cette tendance s’est inversée en 2017 notamment sous l’effet des réformes de retraites reportant l’âge légal de départ à la retraite et donc de sortie du dispositif. Cet effet s’est néanmoins estompé depuis 2017, les relèvements de l’âge légal de départ étant achevés.
 
@@ -2524,7 +2448,6 @@ Le pilotage et l’animation de ce réseau d’acteurs reposent ainsi sur trois 
 - assurer un pilotage par objectifs fixés aux acteurs ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - assurer un pilotage prévisionnel, impliquant d’organiser l’offre de services pour répondre à l’évolution des besoins ; de s’attacher à favoriser l’observation et la recherche dans le domaine de la perte d’autonomie ; de développer une politique de prévention pour à la fois éviter, préparer et mieux prendre en charge les besoins liés à la perte d’autonomie. Certains facteurs de risques – vieillissement, accidents, maladies – peuvent être mieux suivis et analysés ;
 
@@ -2563,7 +2486,6 @@ Une convention cadre entre le ministère des affaires sociales et de la santé e
 - participer à l’organisation des examens en vue de l’obtention des titres et diplômes d’enseignants de déficients sensoriels délivrés par le ministère chargé des personnes handicapées ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 85 -->
 
 - s’impliquer dans la recherche, notamment en matière de pédagogie adaptée, en matière d’application des technologies de l’information et de la communication, d’évolution et d’évaluation des matériels et méthodes ;
 
@@ -2590,7 +2512,6 @@ Au 31 décembre 2018, 1 228 personnes étaient entrées en emploi accompagn�
 La stratégie nationale pour l’autisme au sein des troubles du neuro-développement prévoit en son axe 4 «  promouvoir l’inclusion sociale des adultes » un doublement des crédits affectés aux dispositifs d’emploi accompagné. Ainsi, les crédits dédiés à ce dispositif, portés à 7 M€ en 2019 (+ 2 M€) sont renforcés en 2020 (+ 3 M€) pour atteindre un montant total de 9,92 M€. Cette progression marque l’engagement du Gouvernement, aux côtés des autres co-financeurs du dispositif, en faveur de l’emploi des travailleurs handicapés. L’Association de gestion du fonds pour l’insertion professionnelle des handicapés (AGEFIPH) a ainsi porté son financement de 2  M€ à 4,4 M€ en 2019, tandis que le fonds pour l’insertion des personnes en situation de handicap dans la fonction publique (FIPHFP) mobilise un financement de 1,1 M€ à compter de 2019 (contre 0,6 M€ en 2018).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Les centres régionaux d’études, d’actions et d’informations en faveur des personnes en situation de vulnérabilité - CREAI - (0,625 M€)
 
@@ -2617,7 +2538,6 @@ Un « Conseil scientifique », composé d’experts issus de différentes discip
 La nécessité d’assurer une couverture de services sur l’ensemble du territoire a conduit la Fédération à repenser profondément son organisation afin de pallier les difficultés qu’elle peut rencontrer lors de la création ou du maintien d’un centre de proximité dans chaque département. A ce titre, les centres isolés sont incités à se regrouper avec des centres voisins pour partager et mutualiser leurs compétences et échanger sur leurs actions et leurs pratiques. Quant aux départements ne pouvant pas disposer d’un centre de proximité, la plateforme nationale assure dorénavant l’écoute et l’accompagnement des situations relevant de ces territoires, afin que la même offre soit apportée à tous, quel que soit leur lieu de résidence. Cette activité supplémentaire assurée par la plateforme d’écoute nationale nécessite un renforcement et une réorganisation de l’équipe des écoutants salariés qui justifie un transfert – partiel - des crédits du niveau local au niveau national.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Handicap et dépendance Programme n° 157 87 -->
 
 Cette organisation, dont la mise en place a été achevée courant 2017, permet  d’assurer une couverture de tout le territoire.  Depuis 2018, tous les départements métropolitains et d’outre-mer (à l’exception de la Guyane et de Mayotte) bénéficient par ailleurs d’un relai et d’un suivi, assuré soit par un centre local, soit par la plateforme nationale.
 
@@ -2642,7 +2562,6 @@ L’enveloppe de crédits permettra de soutenir l’action d’associations en 2
 L’enveloppe de crédits permettra de soutenir l’action d’associations en 2020.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Handicap et dépendance Programme n° 157 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2694,7 +2613,6 @@ L’enveloppe de crédits permettra de soutenir l’action d’associations en 2
 Rappel du schéma d’emplois 2020 en ETP
 
 <!-- p. 89 -->
-<!-- entete-page: PROGRAMME 137 -->
 
 # Égalité entre les femmes et les hommes
 
@@ -2712,7 +2630,6 @@ Rappel du schéma d’emplois 2020 en ETP
 <!-- /sommaire -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2745,7 +2662,6 @@ Les dispositifs mis en place depuis deux ans seront renforcés avec notamment la
 Les établissements d'information, de consultation ou de conseil familial (EICCF), services d’accueil et d’orientation locaux, informent et éduquent à l’appropriation des droits en matière de vie affective, relationnelle et sexuelle. Afin de moderniser ce dispositif et de renforcer son réseau d’intervention, une réforme a été co-construite avec les partenaires associatifs et déployée dès la fin 2018.  Elle vise à renforcer et à rendre obligatoires les missions confiées à ces établissements (information sur les droits en matière de sexualité, conduite d’entretiens pré- IVG, promotion de l'égalité entre femmes et hommes) et à améliorer leur visibilité. Ces établissements prennent désormais le nom de : Espaces de vie affective, relationnelle et sexuelle (EVARS).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Égalité entre les femmes et les hommes Programme n° 137 91 -->
 
 La loi n° 2018-703 du 3 août 2018 renforçant la lutte contre les violences sexistes et sexuelles comprend des dispositions visant à créer de nouvelles infractions sur des situations où jusqu’alors aucune sanction ne pouvait être prononcée, telles que le harcèlement dans l’espace public, les raids numériques ou la captation d’images impudiques dans les espaces publics.
 
@@ -2776,7 +2692,6 @@ Pour la première fois, les thématiques relatives aux enjeux de l’égalité f
 Depuis la loi du 4 août 2014 pour l’égalité réelle entre les femmes, la négociation collective relative à l’égalité professionnelle et à la qualité de vie au travail a été renforcée par plusieurs textes relatifs à l’emploi en 2016 et 2017. Ainsi, les négociations de branche et d’entreprise ont fortement évolué en matière d’égalité professionnelle entre les femmes et les hommes :
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - toutes les négociations de branche, quelles que soient leur domaine, doivent avoir pour objet de définir et programmer les mesures permettant de supprimer les écarts de rémunération entre les femmes et les hommes ;
 
@@ -2815,7 +2730,6 @@ Le CIEFH 2018 a retenu une série de mesures visant à transmettre et diffuser l
 ### Depuis 2016, le déploiement du label « Égalité » s’opère dans le contexte d’un rapprochement avec le label « Diversité » et d’une démarche d’exemplarité de l’État, conduisant les ministères à déposer leur dossier de
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Égalité entre les femmes et les hommes Programme n° 137 93 -->
 
 candidature au label « Égalité et Diversité ». En 2019, 106 organismes sont labellisés dont 25 structures publiques et notamment la Ville de Paris, le MAE, les ministères sociaux, le ministère de l’intérieur, les ministères financiers, le ministère de la culture et plusieurs de ses établissements publics et enfin le ministère de l’intérieur. Les ministères des armées, de la justice et de l’agriculture ont également engagé une démarche de labellisation.
 
@@ -2850,7 +2764,6 @@ Enfin, les actions de consultation et d’information sur l’égalité femmes h
 ### ***
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 L’ensemble des actions portées par le programme sont conduites dans le cadre de partenariats. Les crédits d’intervention du programme «Égalité entre les femmes et les hommes» ont vocation à servir de levier en engageant des acteurs et des financements non seulement nationaux (ministères, instituts de recherche) mais aussi européens, régionaux, départementaux et locaux. En effet, l’action en faveur de l’égalité entre les femmes et les hommes relève non seulement du SEEFH mais de l’ensemble des parties prenantes. : de nombreux ministères, des différents échelons de collectivités territoriales, du monde économique et de l’entreprise. Chacun doit être amené à soutenir sur son territoire ou dans ses domaines de compétence les différents axes d’intervention de la politique publique en matière d’égalité entre femmes et hommes. Le document de politique transversal « Politique de l’égalité entre les femmes et les hommes », même s’il ne retrace que les moyens mobilisés par les administrations de l’État en la matière, rend compte de cette politique publique intégrée et multi partenariale.
 
@@ -2877,7 +2790,6 @@ Les déclinaisons locales du programme relèvent des directrices régionales aux
 ### INDICATEUR Développement de la culture de l'égalité
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2904,7 +2816,6 @@ Dans ce cadre, un indicateur permet de suivre les engagements contractuels défi
 L’objectif pour la fin de l’année 2019 est de maintenir un taux de 100 % d’appels traités. À cet effet, un suivi spécifique et régulier a été instauré avec la Fédération nationale solidarité femmes.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux d'appels traités par la permanence téléphonique nationale de référence
 
@@ -2953,7 +2864,6 @@ Un travail est en cours avec la Fondation antionale des CIDFF afin d'améliorer 
 Source  : Fondation nationale des CIDFF – Informations collectées à partir des fiches de renseignement normalisées établies pour chaque personne reçue par les CIDFF et les annexes financières des CIDFF.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 97 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2986,7 +2896,6 @@ Lorsque les caractéristiques du tissu économique et social le justifient, le p
 Les projets menés en 2019 permettront d’accompagner au niveau national et local les mesures présentées lors du CIEFH du 8 mars 2018. Un plan d’action ambitieux pour l’égalité professionnelle y a été présenté. Dix actions sont programmées pour en finir avec les écarts de salaires inexpliqués (9 % au niveau national) et faire progresser l’égalité femmes hommes d’ici 2022.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Égalité entre les femmes et les hommes Programme n° 137 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Les administrations en charge de l’égalité professionnelle et salariale inscrivent leurs actions dans le cadre du dialogue social avec les entreprises et les branches en vue d’une meilleure inclusion sociale, objectif de l’Union européenne.
 
@@ -3024,7 +2933,6 @@ Le second sous-indicateur porte sur la part des crédits du programme 137 dans l
 La culture de l’égalité et la mesure de son impact constituent des enjeux majeurs de la politique publique mise en place par le secrétariat d’État en charge de l’égalité entre les femmes et les hommes. En effet, si  l’égalité en droit entre les femmes et les hommes est acquise, subsistent de nombreux freins à l’égalité réelle. La déconstruction des stéréotypes, la compréhension des phénomènes d’inégalité, l’accompagnement des victimes de violences sexistes et sexuelles constituent des éléments essentiels pour la réussite de cette politique publique.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Égalité entre les femmes et les hommes Programme n° 137 99 -->
 
 Dans ce cadre, la formation des professionnels représente comme un préalable essentiel à l’égalité réelle. Sont principalement concernés : les personnels intervenant auprès des enfants, petite enfance et éducation nationale en particulier, et les personnels médicaux et para médicaux. La sensibilisation de l’ensemble de la population, et plus particulièrement des jeunes, à l’égalité entre les filles et les garçons, entre les femmes et les hommes, doit également être amplifiée.
 
@@ -3053,7 +2961,6 @@ L’indicateur, nouvellement créé, repose principalement sur un état des lieu
 La cible envisagée est doublée au regard de l’état des lieux 2018, ceci correspond aux objectifs importants inscrits dans les engagements du comité interministériel de l’égalité entre les femmes et les hommes (CIEFH) et qui pourront être atteints grâce une stratégie de communication renforcée dans le cadre de la grande cause du quinquennat.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3082,7 +2989,6 @@ La cible envisagée est doublée au regard de l’état des lieux 2018, ceci cor
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 101 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3109,7 +3015,6 @@ La cible envisagée est doublée au regard de l’état des lieux 2018, ceci cor
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Égalité entre les femmes et les hommes Programme n° 137 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p102-t226 pages=102 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3125,7 +3030,6 @@ La cible envisagée est doublée au regard de l’état des lieux 2018, ceci cor
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Égalité entre les femmes et les hommes Programme n° 137 103 -->
 
 ### DÉPENSES FISCALES
 
@@ -3155,7 +3059,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3195,7 +3098,6 @@ La maquette du programme 137 qui a été entièrement renouvelée l'an dernier n
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -3225,7 +3127,6 @@ La maquette du programme 137 qui a été entièrement renouvelée l'an dernier n
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3266,7 +3167,6 @@ Les crédits (3 M€) sont destinés à financer les établissements d’informa
 Le décret n°2018-169 du 7 mars 2018 et l’instruction du 23 août 2018 ont rénové le cadre d’intervention des établissements d’information, de consultation ou de conseil familial (EICCF), inchangé depuis 1967, en actualisant ses missions, dans le respect de son périmètre actuel d'intervention, son mode de financement et sa gouvernance nationale et locale. Les missions de ces établissements s’inscrivent en complémentarité avec les actions menées en matière de santé génésique à l’instar du numéro vert « Sexualité, contraception, IVG » porté par le mouvement français pour le planning familial (MFPF), lancé en septembre 2015 et marqué par une montée en charge rapide.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le financement de ces structures s’effectue dans le cadre d'un agrément préfectoral d'une durée de dix ans et d'une convention pluriannuelle dont le modèle est fixé par arrêté ministériel. À ce jour, un peu plus de 130 EICCF sont agréés. Les EICCF sont désormais dénommés Espaces de vie affective, relationnelle et sexuelle (EVARS) afin de rendre le champ de leurs missions plus visible. Les crédits mobilisés en 2020 comprennent un complément budgétaire de 270 000 € qui permettra de mieux accompagner la réforme mise en place.
 
@@ -3293,7 +3193,6 @@ Les crédits de l’action 21 seront mobilisés à hauteur de 11,2 M€ en AE et
 Au titre de la prise en charge des femmes victimes de violences, le dispositif d’accueil de jour (4,15 M€), primo-accueil inconditionnel, en individuel et en collectif, qui permet notamment de préparer, d’éviter ou d’anticiper le départ du domicile pour les femmes victimes de violences et, le cas échéant, leurs enfants, est conforté au vu de ses besoins croissants. C’est également le cas pour les lieux d’écoute, d’accueil et d’orientation des femmes victimes de violence, pour lesquels 2 M€ en AE et en CP seront consacrés, soit un doublement par rapport à 2019. Ces derniers permettent l’accompagnement spécialisé, dans la durée, de ces femmes et le suivi de leur parcours afin de les aider à rompre le cycle de la violence et trouver les moyens de leur autonomie.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 109 -->
 
 Ces dispositifs feront l’objet en 2020 d’une augmentation globale des crédits de 1,5 M€. Sur certains territoires, des référents départementaux pour les femmes victimes de violences au sein du couple assurent un rôle de coordination au plus près des victimes. Ceux-ci veillent à ce que tout soit mis en œuvre pour un retour à l’autonomie, notamment en réalisant avec les victimes une évaluation de leur situation et en définissant avec elles les démarches à effectuer ou dispositifs à solliciter tout en assurant un suivi ainsi qu’une prise en charge globale dans la durée. L’enveloppe dédiée à ce dispositif (0,1 M€) est revue à la baisse, compte tenu de sa sous-utilisation chronique, et vient conforter les deux dispositifs locaux précités dont les besoins augmentent
 
@@ -3314,7 +3213,6 @@ Enfin, 1,2 M€ seront consacrés au financement de l’allocation financière d
 Les crédits alloués aux subventions nationales permettent, entre autres, de financer des associations œuvrant dans le champ de l’égalité professionnelle (favoriser l’élargissement des choix professionnels et d’orientation des jeunes, favoriser la féminisation des métiers du numérique et de l’audiovisuel, développer l’entrepreneuriat des femmes, accompagner les femmes éloignées du marché de l’emploi), de la culture de l’égalité, de la parité politique ainsi que des études (étude Virage DOM sur les violences faites aux femmes), des prix (prix « Simone Veil » en partenariat avec ministère de l’Europe et des Affaires étrangères) et la diffusion de bonnes pratiques (plate-forme numérique « Égalité femmes-hommes et citoyenneté en actions » dédiée au développement et à la pratique concrète de l’égalité entre les femmes et les hommes par la collecte et la valorisation des initiatives nationales – projet piloté par la Ligue de l’Enseignement sur le site https://www.efhca.com).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 22 19,8%
 
@@ -3366,7 +3264,6 @@ Les crédits du 137 soutiennent la création ou la reprise d’entreprises et d�
 - développer la sensibilisation des jeunes sur la création et la reprise d’entreprise par les femmes ;
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Égalité entre les femmes et les hommes Programme n° 137 111 -->
 
 - sensibiliser les prescripteurs en contact avec le public.
 
@@ -3406,7 +3303,6 @@ Ces actions bénéficient de cofinancements fonds social européen (FSE), géré
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Égalité entre les femmes et les hommes Programme n° 137 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette action finance les dépenses de communication et de sensibilisation.
 
@@ -3423,7 +3319,6 @@ Cette action finance les dépenses de communication et de sensibilisation.
 Le montant des crédits de l’action 23 s’élève à 1 534 357 € en AE et en CP en 2020 destinés à soutenir le développement des initiatives d’information et de sensibilisation portées par l’État ou des associations partenaires.
 
 <!-- p. 113 -->
-<!-- entete-page: PROGRAMME 124 -->
 
 # Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative
 
@@ -3442,7 +3337,6 @@ Le montant des crédits de l’action 23 s’élève à 1 534 357 € en AE et e
 <!-- /sommaire -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3473,7 +3367,6 @@ En second lieu, dans le respect des instructions du Premier ministre du 5 et 12 
 En effet, une réorganisation de très grande ampleur pourrait conduire au regroupement de la partie cohésion sociale des directions régionales de la jeunesse, du sport et de la cohésion sociale (DRJSCS) et des Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE) qui relèvent du ministère du travail (et donc du programme support 155), la même transformation étant transposée au niveau départemental. L’objectif est de créer un nouveau réseau capitalisant les compétences d’insertion sociale et d’insertion professionnelle pour donner corps au service public de l’insertion (SPI). Dans ce cadre, la partie des actuelles DRJSCS portant les missions Jeunesse et Sport est appelée à rejoindre les nouvelles délégations académiques régionales sous l’égide des recteurs au sein du Ministère de l’Education nationale et de la Jeunesse. Les modalités pratiques de mise en œuvre de cette réforme structurelle et les conséquences budgétaires qui en découlent font encore l’objet de discussions entre parties prenantes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION STRATÉGIQUE jeunesse et de la vie associative Programme n° 124 115 -->
 
 Par ailleurs, la mutualisation des fonctions support au sein des futurs secrétariats généraux communs (SGC) aux préfectures et aux DDI va se déployer courant 2020. Les transferts d’effectifs correspondant sont prévus dans le PLF 2020 à hauteur de 246 emplois vers le ministère de l’Intérieur.
 
@@ -3508,7 +3401,6 @@ Enfin, dans un contexte renforcé de maîtrise de la dépense publique et de pou
 ### INDICATEUR Ecart moyen entre les dates de mise à disposition ayant fait l'objet d'un engagement et les dates effectives de mise à disposition de statistiques
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3548,7 +3440,6 @@ Précisions méthodologiques
 Source des données : direction des ressources humaines (DRH)
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 117 -->
 
 Mode de calcul :  le ratio d’efficience de la gestion des ressources humaines correspond au ratio effectifs gérants / effectifs gérés selon le nouveau périmètre santé / solidarités / sport, jeunesse et vie associative / travail et emploi.
 
@@ -3593,7 +3484,6 @@ Source des données : direction des ressources humaines (DRH) / sous-direction d
 Mode de calcul : Les bénéficiaires de l’obligation d’emploi, définie aux articles L5212-2  et L5212-3 du code du travail, sont listés aux articles L5212-13 et L5212-15 de ce même code. Le taux d’emploi des bénéficiaires de l’obligation d’emploi est calculé sur l’effectif physique total rémunéré. Il intègre les dépenses associées donnant lieu à unités déductibles de l’ensemble de l’effectif. Il s’agit du taux d’emploi légal au sens du Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Depuis 2017, les données sont issues du logiciel de gestion des personnels renseigné par chaque gestionnaire, régional ou central. La mission de la diversité et de l’égalité des chances réalise une requête permettant de connaître le taux, dans le calendrier imparti par le FIPHFP. Les données présentées en RAP sont provisoires, et font l’objet d’une consolidation au 30 juin de l’année N+1.
 
@@ -3626,7 +3516,6 @@ Le premier axe de rationalisation est basé sur des réductions des surfaces occ
 Par ailleurs, les ministères sociaux sont actuellement engagés dans la démarche de renouvellement de leur SPSI d’administration centrale qui vise à regrouper les agents sur deux sites domaniaux au lieu des quatre occupés actuellement. En accord avec le ministre de l’action et des comptes publics, le site de Malakoff (ex terrain de l’INSEE) a été retenu et les études sont engagées dans un objectif de livraison du nouvel immeuble en 2025. Les effets de cette relocalisation en termes de surface et de coût de fonctionnement ne seront visibles qu'à partir de cette date.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 119 -->
 
 Outre les économies de loyer et d’entretien courant qui seront générées par la relocalisation des services, l’objectif des ministères sociaux est de rationaliser et de maîtriser les coûts d’exploitation et plus précisément de réduire de manière significative la consommation énergétique en occupant des bâtiments labellisés aux dernières normes énergétiques et environnementales.
 
@@ -3682,7 +3571,6 @@ Le dénominateur est établi à partir de l’inventaire des comptes nominatifs 
 Grâce aux efforts constants de mutualisation engagés notamment par la mise en œuvre du projet Moebius depuis 2016, la réalisation 2018 a été inférieure à la prévision actualisée, et ce malgré des dépenses nouvelles (déploiement du télétravail, fin de la migration à windows 10). La prévision en 2019 fait l’objet d’une actualisation prenant en compte ces résultats 2018.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L’année 2020 sera marquée par la mise en oeuvre d’une nouvelle offre d’accès distant évolutive, nécessitant d’importants travaux de sécurisation dans le domaine de la téléphonie mobile et de la messagerie électronique. L’effort maintenu de mutualisation permet toujours de générer des économies pérennes. De fait, à périmètre constant, la prévision 2020 reste conforme à la cible initiale.
 
@@ -3727,7 +3615,6 @@ Pour les agences régionales de santé , la démarche de renouvellement des SPSI
 Ainsi, le ratio prévisionnel 2019 actualisé prend en compte les dernières informations transmises par les opérateurs. Toutefois, tous les documents n’ayant pas encore été finalisés, les nouveaux chiffres ne sont pas encore connus. Le ratio cible de 2020 pourrait évoluer.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 121 -->
 
 ### INDICATEUR Efficience de la fonction achat
 
@@ -3777,7 +3664,6 @@ secrétariat général des ministères sociaux / DSI / BRHAF pour les SI. Tablea
 secrétariat général des ministères sociaux / DFAS / SGI pour l’immobilier
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -3816,14 +3702,12 @@ Mode de calcul :  une liste d’opérations est établie sur laquelle figurent l
 L’écart est apprécié en moyenne annuelle d’avances (>0) et de retards (<0). L’objectif est rempli lorsque le nombre de jours de retard est conforme aux prévisions. La cible est atteinte lorsqu’il n’y a plus aucun retard constaté (=0).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la OBJECTIFS ET INDICATEURS DE PERFORMANCE jeunesse et de la vie associative Programme n° 124 123 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 En prévision, la cible sera de respecter les engagements affichés pour la mise à disposition des données issues des principales opérations statistiques récurrentes menées par la DREES. Les leviers d’action pour y parvenir sont essentiellement liés à l’amélioration du processus de gestion d’enquête (vigilance accrue dans la tenue des calendriers, automatisation des outils de collecte, optimisation des organisations pour le traitement des données, souci d’équilibre entre gain d’exhaustivité et délais, etc.).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3872,10 +3756,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 125 -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3922,10 +3804,8 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES jeunesse et de la vie associative Programme n° 124 127 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p128-t226 pages=128 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3945,7 +3825,6 @@ En prévision, la cible sera de respecter les engagements affichés pour la mise
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 129 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3983,7 +3862,6 @@ Le premier en terme d'importance concerne les 1 549 emplois ainsi que la masse 
 Ce changement d'imputation donne lieu à une mesure de transfert des crédits de titre 2 du programme 124 à hauteur de 121 086 932 € (83 971 614 € hors CAS Pensions et 37 115 318 € CAS Pensions), au profit du programme
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 219.
 
@@ -4037,7 +3915,6 @@ Le second changement inscrit au PLF consistera à mutualiser les fonctions suppo
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 131 -->
 
 En 2020, les crédits du programme 124 intègrent, à hauteur de - 144 406 735 € en crédits de titre 2 (-100 605 375 € hors CAS Pensions et -43 801 360 € CAS Pensions) et -3 233 559€ en crédits de hors titre 2, les transferts suivants :
 
@@ -4058,7 +3935,6 @@ En 2020, les crédits du programme 124 intègrent, à hauteur de - 144 406 735 �
 - dans le cadre de la fusion de l’inspection générale de la jeunesse et des sports (IGJS) avec l’inspection générale de l’éducation nationale (IGEN) et l’inspection générale de l’administration de l’éducation nationale et de la recherche (IGAENR) : 4 542 050 € (3 318 474 € hors CAS Pensions et 1 223 576 € CAS Pensions), 30 ETPT et 51 000€ en crédits de fonctionnement courant (hors titre 2) en AE et en CP vers le programme 214 « Soutien de la politique de l'éducation nationale »;
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - au titre de la contribution des ministères sociaux à la création des emplois de Hauts commissaires dédiés à la lutte contre la pauvreté :1 849 556 € (1 331 700 € hors CAS Pensions et 517 856 € CAS Pensions), 12 ETPT et 32 200€ en crédits de fonctionnement courant (hors titre 2) vers le programme 354 «Administration territoriale de l’Etat »;
 
@@ -4095,7 +3971,6 @@ En 2020, les crédits du programme 124 intègrent, à hauteur de - 144 406 735 �
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 133 -->
 
 EMPLOIS REMUNERES PAR LE PROGRAMME
 
@@ -4144,7 +4019,6 @@ Les entrées prévues en 2020 (hors promotions vers la catégorie d'emplois sup�
 - 752 autres entrées (réintégrations, détachement entrants, etc.).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4197,7 +4071,6 @@ La catégorie « Autres » correspond aux élèves des métiers sanitaires et 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 135 -->
 
 REPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
 
@@ -4222,7 +4095,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  94
 L’indicateur 11669 du volet performance précise le ratio d'efficience de la gestion des ressources humaines du programme 124.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p136-t136 pages=136 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4246,7 +4118,6 @@ La baisse de la contribution au CAS Pensions entre 2018 et 2019 (-0,7 M€) rés
 Les prestations sociales et allocations diverses sont estimées à 5,7 M€ en 2020, dont 2,4 M€ au titre du versement de l’allocation de retour à l’emploi (ARE).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 137 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -4289,7 +4160,6 @@ Le GVT négatif, économie réalisée au titre de l’écart de rémunération e
 Les mesures de restructurations (0,2 M€) correspondent aux versements prévisionnels de l’indemnité de départ volontaire (IDV) et de la prime d'accompagnement de la réorganisation régionale de l'Etat (PARRE).
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Autres variations des dépenses de personnels
 
@@ -4340,7 +4210,6 @@ Le montant indiqué au titre des mesures catégorielles correspond à la mise en
 Les crédits d’action sociale – hors titre 2 – se répartissent en cinq postes, dont la budgétisation 2020 reste identique à celle de 2019 :
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 139 -->
 
 1.  Le poste « restauration » représente à lui seul près de la moitié du budget de l’action sociale. Il comprend la participation de l’administration aux dépenses de restauration collective pour l’ensemble des agents en administration centrale et déconcentrée ;
 
@@ -4353,7 +4222,6 @@ Les crédits d’action sociale – hors titre 2 – se répartissent en cinq po
 5.  Le poste « autres » correspond majoritairement aux prestations d’action sociale liées à l’insertion professionnelle des agents en situation de handicap.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -4401,7 +4269,6 @@ L'évaluation des engagements non couverts par des paiements au 31 décembre 202
 65% correspondent à des crédits immobiliers, 18% à des crédits liés aux systèmes d'information et 8% à l'action "politique des ressources humaines".
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 141 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4455,7 +4322,6 @@ Depuis la LFI 2018, cette enveloppe est différente en AE et CP sous l’effet d
 Pour les services déconcentrés (D-R-D-JSCS), les crédits de fonctionnement courant de l’action 10 correspondent désormais aux seuls frais d’organisation des sessions de concours dans le cadre de la validation des acquis de l’expérience (VAE) et hors VAE, du secteur social et paramédical.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En effet, l’essentiel des crédits de fonctionnement courant des services déconcentrés a été transféré en deux temps :
 
@@ -4486,7 +4352,6 @@ Ces crédits permettent de financer principalement l’achat de statistiques sur
 Ces crédits couvrent également le recours à des consultants pour le pilotage de la sécurité sociale.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 143 -->
 
 ### ACTION n° 11 3,6%
 
@@ -4533,7 +4398,6 @@ Depuis 2018, les crédits destinés à porter les dépenses informatiques dédi�
 - Services applicatifs (13 M€) : la mise en œuvre de la feuille de route numérique des ministères sociaux initiée en 2018 se poursuivra avec la refonte du SI de contrôle sanitaire des eaux, la montée en puissance du centre de calcul sécurisé (CCS) pour les services statistiques (DREES), la valorisation des données métiers (bigdata, dataviz, opendata). L’incubateur des ministères sociaux accueillera de nouvelles startups d’Etat sur les politiques publiques prioritaires (signalements citoyens pour les maraudes du SIAO/115, Pass’ Préservatifs, Observatoire National de la médecine légale, …). Ces crédits intègrent également les dépenses pour les SI mutualisés des agences régionales de santé (ARS) pour 0,7 M€ en AE et CP.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Services mutualisés (0, 8 M€) : ces crédits regroupent les activités de gouvernance et stratégie, méthodes et qualité, animation des réseaux d’informaticiens territoriaux, etc.
 
@@ -4579,7 +4443,6 @@ Les dépenses immobilières effectuées en administration centrale concernent l�
 #### Les dépenses liées aux loyers et charges locatives
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 145 -->
 
 Les dépenses locatives pour 2020 (59 M€ en AE et 38 M € en CP) comprennent une provision de 50 M€ en AE afin de procéder au renouvellement pour cinq années du bail du site de Mirabeau.
 
@@ -4621,7 +4484,6 @@ Cette action couvre les dépenses de communication des services de l’administr
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les dépenses de communication peuvent être réparties en trois catégories :
 
@@ -4657,7 +4519,6 @@ Cette action regroupe les crédits nécessaires aux missions de coopération et 
 - animer le réseau des conseillers pour les affaires sociales bilatéraux, régionaux et multilatéraux en poste dans les ambassades ou représentations / missions permanentes de la France (auprès de : Union européenne, Organisation des Nations unies, Organisation mondiale de la santé, Organisation internationale du travail).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 147 -->
 
 <!-- tableau id=p147-t152 pages=147 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4701,7 +4562,6 @@ Les crédits d’intervention couvrent le financement d’actions de coopératio
 Cette action regroupe les dépenses liées à la production de statistiques, à la réalisation d’études, de recherches, de travaux de synthèse et de coordination, ainsi qu’aux activités de valorisation de ces travaux (publication, diffusion, colloques, séminaires), dans les domaines de la santé et de la solidarité et réalisées sous l’autorité de la Direction de la recherche, des études, de l’évaluation et des statistiques (DREES).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p148-t192 pages=148 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4738,7 +4598,6 @@ B) Informatique liée à la production statistique
 L’informatique liée aux opérations de statistiques représentera environ 30% de la dépense totale de fonctionnement en 2020. Le développement des opérations informatiques statistiques comporte l’utilisation renforcée des technologies Web ainsi que la mise à disposition d’outils de lancement, de gestion et de suivi des enquêtes. Les crédits se répartissent entre assistance à maîtrise d’ouvrage et maîtrise d’œuvre informatiques, maintenance des systèmes d’information, acquisition et droit d’usage de logiciels informatiques.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 149 -->
 
 ### En 2020, ces crédits permettront notamment de financer :
 
@@ -4788,7 +4647,6 @@ En plus de la subvention versée par l’Etat, les ARS reçoivent, pour leur fon
 Leur budget et leurs missions sont présentés dans la partie « Opérateurs ».
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 18 17,3%
 
@@ -4841,7 +4699,6 @@ Les effectifs de l’action n°19 mettent en œuvre, en administration centrale 
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 151 -->
 
 ### ACTION n° 20 1,0%
 
@@ -4882,7 +4739,6 @@ Les effectifs de l’action n°20 mettent en œuvre, en administration centrale 
 Les effectifs de l’action n°21 mettent en œuvre, en administration centrale et en services déconcentrés, les politiques de la ville, du logement et de l’hébergement. Leur nombre est estimé de façon indicative à 11 % du plafond d’emplois autorisé pour 2020, soit 815 ETPT annuels.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p152-t152 pages=152 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4935,7 +4791,6 @@ Les effectifs de l’action n°22 concourent, en administration centrale et en s
 Cette action regroupe pour l’administration sanitaire, sociale, du sport, de la jeunesse et de la vie associative, l’ensemble des dépenses de personnel suivantes, hors masse salariale :
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 153 -->
 
 - les dépenses de formation et d’action sociale de l’ensemble des personnels rémunérés par le programme 124 ;
 
@@ -4976,7 +4831,6 @@ L’accompagnement dans le cadre des réorganisations territoriales de l’Etat 
 Ces crédits ont vocation à être complétés par un co-financement du Fonds d’accompagnement interministériel des ressources humaines (FAIRH).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5015,7 +4869,6 @@ En PLF 2020, le programme 124 ne finance que les Agences régionales de santé (
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la JUSTIFICATION AU PREMIER EURO jeunesse et de la vie associative Programme n° 124 155 -->
 
 <!-- tableau id=p155-t139 pages=155 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -5037,7 +4890,6 @@ En PLF 2020, le programme 124 ne finance que les Agences régionales de santé (
 Le schéma d'emplois 2020 des Agences régionales de santé (ARS) est de -103 ETP, il se traduira par un impact de - 52 ETPT en 2020.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -5068,7 +4920,6 @@ Les CPOM de troisième génération (2019-2023) seront signés d’ici la fin de
 - ils seront suivis via un nouveau système d’information (« 6PO ») qui permettra également le suivi des programmes nationaux (ex : programme national de réduction du tabagisme) et des projets régionaux de santé. Ainsi, le suivi des CPOM sera directement issu du suivi des plans et programmes, sans ressaisie.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative OPÉRATEURS Programme n° 124 157 -->
 
 Au sein de ces contrats, le partenariat avec les acteurs extérieurs à l’ARS fait l’objet d’une attention particulière, notamment avec l’assurance maladie (développement des CPTS) et avec les conseils départementaux (Protection maternelle et infantile). Le secrétariat général réunit mensuellement l’ensemble des acteurs du réseau des ARS dans le cadre d’un séminaire des directeurs généraux d’ARS. Par ailleurs, un dialogue budgétaire bi-annuel avec les ARS a été mis en œuvre ainsi qu’un contrôle de gestion visant à optimiser la répartition et l’utilisation des crédits budgétaires. Les ARS contribuent pleinement à l’effort de maîtrise de la dépense publique et optimisent leurs coûts de fonctionnement.
 
@@ -5104,7 +4955,6 @@ Le montant de la subvention pour charges de service public (SCSP) du programme 1
 La SCSP a par ailleurs été abattue de 20 M€ correspondant à un prélèvement exceptionnel et non reconductible sur la trésorerie des ARS.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Conduite et soutien des politiques sanitaires sociales du sport de la jeunesse et de la vie associative Programme n° 124 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

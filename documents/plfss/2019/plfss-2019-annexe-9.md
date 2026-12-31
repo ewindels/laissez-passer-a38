@@ -66,7 +66,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: SOMMAIRE -->
 
 ###### Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens
 
@@ -123,7 +122,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF, de la CNAV et de la ca
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
 <!-- p. 7 -->
-<!-- entete-page: Article 4 – Simplification du mode de financement des médicaments remboursés -->
 
 ## III. Aspects juridiques
 
@@ -169,7 +167,6 @@ La mesure aborge l’article L. 221-1-1 du code de la sécurité sociale.
 La mesure est in fine sans impact sur l’ONDAM en 2018 car les réserves du FFIP n’ont pas été mobilisées, en construction, pour le remboursement des médicaments onéreux. Toutefois, elle permet de modifier la contribution de l’assurance maladie au FFIP dès l’année 2018, et a dès lors un impact sur les dépenses d’assurance maladie.
 
 <!-- p. 8 -->
-<!-- entete-page: Article 4 – Simplification du mode de financement des médicaments remboursés -->
 
 <!-- tableau id=p008-t051 pages=8 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 R | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 |
@@ -226,7 +223,6 @@ La mesure est sans impact supplémentaire sur les caisses de sécurité sociale.
 Sans objet.
 
 <!-- p. 9 -->
-<!-- entete-page: Article 4 – Simplification du mode de financement des médicaments remboursés -->
 
 #### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -241,7 +237,6 @@ Aucune information particulière n’est à prévoir.
 Sans objet.
 
 <!-- p. 10 -->
-<!-- entete-page: Article 4 – Simplification du mode de financement des médicaments remboursés -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -266,7 +261,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: Article 4 – Simplification du mode de financement des médicaments remboursés -->
 
 fonds, lesquels sont combinés au sein du périmètre couvert par les états financiers mentionnés au 1° bis du présent article ;
 
@@ -311,7 +305,6 @@ II.-Ce fonds enregistre en recettes :
 ###### 4° Les contributions et remises dues en application de la (abrogé)
 
 <!-- p. 12 -->
-<!-- entete-page: Article 4 – Simplification du mode de financement des médicaments remboursés -->
 
 contribution relative au taux (Lh) mentionnée à l'article L. 138-10 ;
 
@@ -378,7 +371,6 @@ Le taux d’exonération dépend des cotisations salariales assises sur les heur
 La mesure n’aura aucune incidence sur les droits sociaux pour les assurés en matière d’assurance-vieillesse.
 
 <!-- p. 14 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 #### b) Autres options possibles
 
@@ -415,7 +407,6 @@ Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simpl
 Il n’existe pas de règlements ou de jurisprudences s’appliquant spécifiquement à ce sujet ; d’une manière générale, la mesure n’est pas contraire aux règles fixées par les traités ou en découlant.
 
 <!-- p. 15 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 ### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -453,7 +444,6 @@ Pour le secteur privé, l’évaluation est basée sur un taux de recours moyen 
 Sur la base de ces données et de ces hypothèses, le coût global pour les finances publiques est estimé à 1,94 Md€ ; ce coût sera toutefois minoré par un un surcroît de recettes à l’impôt sur le revenu dans la mesure où le volet fiscal de la mesure de 2007 n’est pas reconduit.
 
 <!-- p. 16 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 <!-- tableau id=p016-t051 pages=16 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 | Impact financier en droits constatés (en Md€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 |
@@ -491,7 +481,6 @@ La part des salariés ayant effectué des heures supplémentaires ou complément
 Sur la base des données 2015 de la DARES, le gain moyen par salarié peut être estimé à 199 € par an (avec une rémunération moyenne annuelle brute des heures supplémentaires de 1 756 € en 2015). Cependant, dans certains secteurs comme la construction ou l’information et la communication où le nombre moyen d’heures supplémentaires effectuées est plus important, le gain pourra être supérieur en moyenne à 250 € par an.
 
 <!-- p. 17 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 <!-- tableau id=p017-t059 pages=17 -->
 |  | Rémunération moyenne brute annuelle | Nombre moyen d'heures supplémentaires ou complémentaires rémunérées effectuées (pour ceux qui en font) | Rémunération moyenne brute par heure supplémentaire | Rémunération moyenne brute annuelle des heures supplémentaires | Gain annuel avec une exonération des cotisations salariales au taux de 11,31% |
@@ -541,7 +530,6 @@ Dans la fonction publique territoriale, le taux de recours global est estimé à
 Le gain net annuel par agent dépend des cotisations qui sont exonérées. Pour les fonctionnaires, qui ne sont pas soumis aux cotisations sociales de base sur la rémunération de leurs heures supplémentaires, l’exonération ne porterait que sur la cotisation au régime de retraite additionnel de la fonction publique, ce qui représente 5 % de la rémunération. Pour les contractuels, l’exonération porterait sur les cotisations de retraite de base et complémentaire (IRCANTEC), soit 10,1 % pour une rémunération inférieure au plafond de la sécurité sociale. Le tableau ci-dessous fournit quelques cas-types pour la fonction publique d’État :
 
 <!-- p. 18 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 <!-- tableau id=p018-t098 pages=18 -->
 | Statut de l'agent | Traitement indiciaire brut mensuel | dont heures supplémentaires | Taux d'exonération | Gain mensuel › Gain net pour le salarié | Gain annuel › Gain net pour le salarié |
@@ -587,7 +575,6 @@ Cette mesure aura des impacts sur la branche recouvrement du régime général, 
 La mesure devra être gérée dans le cadre des moyens dont disposent déjà les organismes.
 
 <!-- p. 19 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 ## V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -608,7 +595,6 @@ L’information sera réalisée par le biais des régimes concernés, sous le fo
 Le dispositif sera notamment suivi par la branche du recouvrement et dans le cadre de l’annexe 5 du PLFSS.
 
 <!-- p. 20 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -633,7 +619,6 @@ Le dispositif sera notamment suivi par la branche du recouvrement et dans le cad
 8° Les rémunérations versées aux autres salariés dont la durée du travail ne relève pas des dispositions du titre II du livre Ier de la troisième partie du code du travail ou du chapitre III du titre Ier du livre VII du code rural et de la pêche maritime au titre des heures supplémentaires ou complémentaires de travail qu’ils effectuent ou, dans le cadre de conventions de forfait en jours, les salaires versés en contrepartie des jours de repos auxquels les salariés auront renoncé au-delà du plafond de deux cent dix-huit jours.
 
 <!-- p. 21 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 II.- Le montant de la réduction, prévue au I, de cotisations salariales d’origine légale mentionnées à l’article L. 241-3 du présent code est égal au produit d’un taux fixé par décret et des rémunérations mentionnées au même I, dans la limite des cotisations d’origine légale et conventionnelle dont le salarié est redevable au titre des heures concernées. Elle est imputée sur le montant des cotisations salariales d’origine légale mentionnés à l’article L. 241-3 dues pour chaque salarié concerné au titre de l’ensemble de sa rémunération définie à l’article L. 242-1 pour les périodes au titre desquelles elle est attribuée et ne peut dépasser ce montant.
 
@@ -662,7 +647,6 @@ V.- Les dispositions du présent article ne sont pas applicables lorsque les sal
 VI.- Le cumul de la réduction prévue au présent article avec l’application d’une exonération totale ou partielle de cotisations salariales de sécurité sociale ou avec l’application de taux réduits, d’assiettes forfaitaires ou de montants forfaitaires de cotisations ne peut être autorisé, dans la limite mentionnée au premier alinéa du I, que dans des conditions fixées par décret, compte tenu du niveau des cotisations
 
 <!-- p. 22 -->
-<!-- entete-page: Article 7 - Exonération de cotisations salariales sur le recours aux heures supplémentaires et complémentaires -->
 
 <!-- tableau id=p022-t051 pages=22 -->
 |  | dont sont redevables les salariés concernés. |
@@ -706,7 +690,6 @@ Dans les faits, cela se traduira par l’application d’une réduction constant
 [^1]: 1 Champ Acoss et MSA.
 
 <!-- p. 24 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ###### Exemple de calcul du taux d’exonération 2019 dans le cas d’une entrée en vigueur en deux temps du renforcement des allègements généraux
 
@@ -729,7 +712,6 @@ Néant
 Néant
 
 <!-- p. 25 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p025-t088 pages=25 -->
 - **Titre** : 6. Application de la mesure envisagée dans les collectivités d’outre-mer
@@ -757,7 +739,6 @@ Toutefois, la suppression du CICE et son remplacement par la réduction du taux 
 De plus, les cotisations et contributions dues par l’employeur ou l’apprenti sont par ailleurs calculées sur une base forfaitaire égale à 151,67 fois la rémunération horaire minimale légale, exprimée en pourcentage du SMIC (en fonction de l’année d’apprentissage et de l’âge de l’apprenti), ce pourcentage étant abattu de 11 points en métropole, et de 20 points dans les départements d’outre-mer. Ainsi, pour un apprenti dont la rémunération minimale est de 25 % du SMIC, l’assiette est de 14 %  (soit 25 %-11 %) du SMIC en métropole ; dans les départements d’outre-mer, l’assiette est de 5 %. Cet abattement d’assiette ne s’applique pas, depuis 2014, au calcul des cotisations d’assurance vieillesse de base qui sont calculées sur la base de la rémunération réelle afin de ne pas réduire les salaires pris en compte pour le calcul de la pension, ce qui aurait pour conséquence de diminuer les droits à la retraite des apprentis.
 
 <!-- p. 26 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Tableau 1 : Rémunération minimale en fonction de l’âge de l’apprenti et de de l’année d’apprentissage  et assiettes
 
@@ -797,7 +778,6 @@ Par ailleurs, la loi 2018-771 du 5 septembre 2018 pour la liberté de choisir so
 Les contrats de professionnalisation signés par des demandeurs d’emplois de plus de 45 ans bénéficient d’un allègement de cotisations patronales de sécurité sociale à l’exception des cotisations AT-MP. Pour les contrats de professionnalisation de salariés recrutés par les groupements d’employeurs pour l’insertion et la qualification (GEIQ), l’exonération des cotisations patronales d’AT-MP sur la part de la rémunération inférieure ou égale à 1 SMIC mensuel est applicable pour les demandeurs d’emploi de plus de 45 ans et les jeunes de moins de 26 ans. L’avantage offert par ce dispositif d’exonération sera donc moindre que celui conféré par les allégements généraux renforcés.
 
 <!-- p. 27 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ### 2. Présentation des options d’action possibles et de la mesure retenue
 
@@ -854,7 +834,6 @@ Source : Données ACOSS 2016, Calculs : DSS
 Par ailleurs, la refonte des diverses aides à l’apprentissage (crédit d’impôt, aide au recrutement d’un apprenti, aide TPE pour les apprentis…) de niveau variable et reposant sur des critères différents en une aide unique, prévue par la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, permet de renforcer l’attractivité du recours à l’apprentissage pour les entreprises de moins de 250 salariés sur les premiers niveaux de qualification. Le
 
 <!-- p. 28 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Gouvernement a présenté les contours de cette aide dans le cadre du plan de modernisation de l’apprentissage et a indiqué que le niveau d’aide pourrait être de 6 000 € pour un contrat d’une durée de deux ans (contre en moyenne 4 000€ pour un contrat de deux ans : cf. l’étude d’impact du projet de loi pour la liberté de choisir son avenir professionnel). Le cumul des mesures relatives au régime d’exonération des contrats d’apprentissage des aides versées aux employeurs d’apprentis permettent de renforcer l’incitation à recruter des apprentis.
 
@@ -887,7 +866,6 @@ Les dispositions du code du travail relatives aux exonérations des contrats d�
 Les articles L. 6327-12 à L. 6237-22 du code du travail relatifs aux exonérations applicables aux contrats de professionnalisation sont abrogés.
 
 <!-- p. 29 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p029-t086 pages=29 -->
 - **Titre** : 6. Application de la mesure envisagée dans les collectivités d’outre-mer
@@ -933,7 +911,6 @@ En effet, pour les ACI, l’article 20 de la loi de financement de la sécurité
 [^1]: 1 Le montant socle de l’aide au poste pour les AI et les ACI est respectivement de 1 347 € et 19 897 €, auquel s’ajoute un montant modulé pouvant aller jusqu’à 10 % du montant socle.
 
 <!-- p. 30 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Pour les AI, une exonération spécifique de cotisations patronales de sécurité sociale (hors AT-MP) est appliquée dans la limite de 750 heures par salarié et par an, sans plafond de rémunération. De plus, les AI, quel que soit leur effectif, ne sont pas redevables des contributions au FNAL, ni de la contribution au versement transport (art. L. 2333-64 du code général des collectivités territoriales), ni de la taxe d’apprentissage.
 
@@ -973,7 +950,6 @@ Les AI sont quant à elles potentiellement redevables de la taxe sur les salaire
 [^1]: 1 En 2014, seules 122 AI étaient ainsi redevables de la taxe sur les salaires après application de l’abattement pour le secteur associatif, pour un montant de taxe nette due de 2 M€. Il peut donc être considéré que seules ces AI, ayant une masse salariale suffisamment importante pour être redevable de la taxe sur les salaires après abattement, vont connaître une perte, avec la suppression du CITS, pouvant aller jusqu’à 4% de la masse salariale. 2 En droit, les CDDI signés dans les ACI pourraient éventuellement être assujettis à l’impôt sur les sociétés et donner lieu à du CICE, lorsque les salariés exercent des activités dans les mêmes conditions que les entreprises du secteur marchand, mais cette possibilité n’est que théorique au regard des publics accueillis dans ces structures.
 
 <!-- p. 31 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ###### En tout état de cause, la suppression du CITS au taux de 4 % au profit d’une baisse du taux de cotisation maladie de 6 points et du renforcement des allégements généraux se traduit par un gain net très important pour les structures d’insertion par l’activité économique.
 
@@ -1014,7 +990,6 @@ Les activités exercées au sein des établissements publics d’enseignement et
 [^1]: 1 Les employeurs bénéficient en outre d’une aide au poste dont le montant est fixé régionalement par des arrêtés des préfets de région. Le montant de cette aide ne peut excéder 95 % du montant brut du SMIC par heure travaillée, dans la limite de la durée légale hebdomadaire du travail.
 
 <!-- p. 32 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 En prenant l’assiette des rémunérations inférieures à 2,5 SMIC (soit l’ensemble des bénéficiaires du CUI-CAE), après déduction des aides financières de l’État (dont le taux moyen de prise en charge est de 50 %), le montant du CICE perçu par ces structures est estimé à 13 M€ pour l’année 2018.
 
@@ -1039,7 +1014,6 @@ Enfin, les contrats aidés étant exonérés de taxe sur les salaires, les rému
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Cet alignement permettrait d’harmoniser les dispositifs et serait financièrement plus avantageux au niveau du SMIC en passant d’un taux maximum d’exonération de 30,85 % pour les AI et de 28,70 % pour les ACI, à un taux de 40 % environ pour les allégements généraux, soit un gain de 10 % de la rémunération brute). De plus, il y aura application d’une dégressivité de l’avantage social, qui est la règle générale (les exonérations actuelles applicables aux AI et aux ACI ne sont pas dégressives, mais sont limitées respectivement dans la limite d’une activité inférieure ou égale à 750 h par salarié et par an et dans la limite d’une rémunération égale au SMIC).
 
@@ -1056,7 +1030,6 @@ Pour les AI, les allégements généraux représenteraient en 2019 121 M€, au 
 Les cotisations exonérées dans le cadre de l’exonération spécifique d’une part et des allègements généraux d’autre part ne sont pas identiques. Compte tenu de l’exonération des cotisations d’assurance chômage et de retraite complémentaire du secteur privé en 2019 dans le cadre des allègements généraux, ces derniers deviennent globalement nettement plus avantageux que les exonérations spécifiques au niveau du SMIC, c’est-à-dire pour la quasi-totalité des contrats aidés.
 
 <!-- p. 34 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p034-t050 pages=34 -->
 | Cotisations patronales exonérées (hors TA, TS et PEEC) Maladie (13%) › Famille (3,45% + 1,8%) › Vieillesse (8,55% + 1,9%) › AT-MP (0,84%) › CSA (0,3%) | CUI-CAE 2018 exonérée exonérée non exonérée | AG 2019 exonérée exonérée en partie exonérée exonérée |
@@ -1081,7 +1054,6 @@ Les autres employeurs (représentant 38 % des contrats) étant actuellement excl
 En ce qu’elle modifie les règles d’assujettissement aux cotisations et contributions affectées au financement de la sécurité sociale et l’équilibre financier des régimes, cette disposition a vocation à figurer dans le volet recettes de la loi de financement de la sécurité sociale (3° du B du V de l'article LO. 111-3 du CSS).
 
 <!-- p. 35 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ### 4. Possibilité de codification
 
@@ -1119,7 +1091,6 @@ Actuellement, les entreprises bénéficient d’une exonération des cotisations
 Par ailleurs, outre le bénéfice de la réduction de 1,8 point du taux de cotisations d’allocations familiales pour les rémunérations allant jusqu’à 3,5 SMIC, certaines entreprises bénéficient également du CICE à un taux de 9 % (au lieu de 6 % en métropole en 2018). Ainsi, les barèmes d’exonération opèrent également une distinction selon l’éligibilité au CICE – l’absence d’éligibilité ouvrant droit à des seuils d’exonération majorés.
 
 <!-- p. 36 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p036-t051 pages=36 -->
 | Seuils actuels de salaire horaire brut déterminant le montant de l'exonération (en fonction du SMIC) | + | Pour les employeurs ne bénéficiant pas du CICE | Pour les employeurs bénéficiant du CICE |
@@ -1164,7 +1135,6 @@ Source DSS
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Pour compenser la suppression du CICE et mieux centrer le dispositif d’exonération sur les bas salaires, où l’impact du coût du travail sur la demande d’emploi est la plus importante, la mesure prévoit d’aligner le niveau maximal des exonérations LODEOM sur celui des allégements de droit commun qui seront en vigueur fin 2019, passant de 28,7 % (exonérations LODEOM + réduction de 1,8 point de la cotisation famille) à 40 % (40,4% pour les employeurs de 20 salariés et plus) au niveau du SMIC, soit un gain de 11,3 points permettant de compenser à ce niveau la suppression du CICE.
 
@@ -1201,7 +1171,6 @@ L’inclusion du secteur du bâtiment et des travaux publics dans le barème de 
 − par nature, le coût du travail est la principale charge dans cette activité : l’intensité capitalistique y est plus faible que dans les autres secteurs (47 200 euros par salarié en 2015 en France contre 196 400 euros par salarié dans le secteur non marchand). Le développement de l’emploi dans ce secteur est donc susceptible de réagir fortement à une exonération de cotisations sociales. Or ce secteur concentre 4,8% des effectifs salariés recensés par l’URSSAF en Martinique, 5,3% à la Réunion, 8,3% en Guadeloupe et 11% en Guyane. Il est le deuxième secteur marchand employeur en Guadeloupe et en Guyane après le commerce, et le troisième en Martinique et à la Réunion après le commerce et l’industrie.
 
 <!-- p. 38 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 − d’autre part, le développement de ce secteur, par ses caractéristiques propres comme par son poids dans l’économie ultra-marine (4,6% de la valeur ajoutée en Guadeloupe, 5,3% à la Réunion, 5,5% en Martinique et 8% en Guyane), a un effet d’entraînement sur le reste de l’économie ultra-marine. L’inclusion de ce secteur dans le barème de compétitivité vise cet effet d’entraînement, dans un objectif de développement de la croissance et de l’emploi.
 
@@ -1220,7 +1189,6 @@ S’agissant du choix des secteurs dans le secteur du barème de compétitivité
 En ce qu’elle modifie les règles d’assujettissement aux cotisations et contributions affectées au financement de la sécurité sociale et l’équilibre financier des régimes, cette disposition a vocation à figurer dans le volet recettes de la loi de financement de la sécurité sociale (3° du B du V de l'article LO. 111-3 du CSS).
 
 <!-- p. 39 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ### 4. Possibilité de codification
 
@@ -1266,7 +1234,6 @@ Ces exonérations sont applicables :
 -dans la limite de 65 fois le SMIC horaire (642,20 euros en 2018), par mois et par particulier ou foyer de particuliers,  âgés d’au moins 70 ans, mais non dépendants.
 
 <!-- p. 40 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 L’exonération porte sur l’ensemble de la rémunération brute mensuelle versée à l’aide à domicile. La rémunération est ensuite exonérée au prorata du nombre d’heures d’aide à domicile effectuées auprès du public fragile.
 
@@ -1301,7 +1268,6 @@ Source DSS
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Au-delà de 1,6 SMIC, les employeurs conserveraient, comme dans le droit commun, le bénéfice de la réduction de cotisations d’assurance maladie de 6 points (jusqu’à 2,5 SMIC) et de la réduction de cotisations d’allocations familiales de 1,8 point (jusqu’à 3,5 SMIC).
 
@@ -1347,7 +1313,6 @@ En sont notamment exclus : les coopératives (transformation, conditionnement, c
 Le dispositif TO-DE n’est pas cumulable (simultanément ou successivement) au cours de la même année civile avec une autre exonération totale ou partielle de cotisations patronales. Compte tenu de l'impossibilité de cumuler au cours d'une même année civile et pour chaque salarié concerné, le dispositif TO-DE et les allègements généraux (AG), un mécanisme de renonciation au dispositif TO-DE en faveur des AG est prévu.
 
 <!-- p. 42 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 S’agissant du calcul de l’exonération, celle-ci est totale pour les rémunérations égales ou inférieures à 1,25 fois le montant du SMIC puis linéairement dégressive au-delà jusqu’à s’annuler pour les rémunérations égales ou supérieures à 1,5 SMIC.
 
@@ -1384,7 +1349,6 @@ Ces pertes globales méritent néanmoins d’être relativisées :
 -les cotisations sociales étant déductibles du revenu des entreprises ou des exploitants, la hausse de ces cotisations est à tempérer au regard du total des prélèvements sociaux et fiscaux (réduction de l’assiette de cotisations personnelles des exploitants et de l’impôt) dans un contexte notamment de baisse progressive de l’impôt sur les sociétés.
 
 <!-- p. 43 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Compte tenu de ce qui précède, il est proposé, à compter du 1er janvier 2019, de supprimer les exonérations spécifiques applicables pour l’emploi de travailleurs occasionnels et de demandeurs d’emploi (TO-DE) au profit des allégements généraux de droit commun, dans le cadre de la transformation du CICE en baisse de cotisations sociales et en renforcement des allégements de droit commun. De surcroît, l’ensemble du secteur de la production bénéficiera du renforcement des allègements généraux dès le 1er janvier 2019.
 
@@ -1428,7 +1392,6 @@ Il est rappelé que depuis leur création en 2003, par fusion de plusieurs dispo
 Une compensation de la perte liée au CICE réalisée par une simple baisse de 6 points du taux de la cotisation d’assurance maladie dont s’acquittent les employeurs des trois régimes spéciaux SNCF, RATP et IEG aurait toutefois eu pour effet que cette réduction s’appliquerait à des taux de cotisation d’assurance maladie qui ne sont ni identiques entre eux, ni équivalents à celui du régime général. Or ces écarts ne sont pas totalement commensurables aux différences de couverture ouvertes par l’assurance maladie. En effet, les prestations en espèce (indemnités journalières maladie maternité, pensions d’invalidité) ne sont pas couvertes par ces cotisations (maintien total de rémunération et financement des pensions d’invalidité dans le cadre des régimes spéciaux), ce qui justifie des taux de cotisation d’assurance-maladie inférieurs à celui du régime général pour ces régimes. Toutefois, même à périmètre de prestations comparable, les employeurs de ces régimes s’acquittent globalement de taux de cotisation d’assurance maladie plus faibles que celui qui devrait assurer une neutralité de situation par rapport au régime général1.
 
 <!-- p. 44 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Dans un double objectif de rationalisation et d’équité, il convient donc de faire converger le taux de cotisation d’assurance maladie des entreprises de ces régimes sur celui de droit commun, en déduisant le financement des indemnités journalières maladie et maternité qui est assuré directement par l’employeur ainsi que celui des pensions d’invalidité. Cet alignement sera opéré par voie règlementaire.
 
@@ -1457,7 +1420,6 @@ Cette réduction s’appliquerait aux taux spécifiques propres à ces régimes,
 [^1]: 1 Alors même que les salariés relevant de ces régimes bénéficient de prestations en nature au moins aussi favorables que celles du régime général, et que les branches maladie de ces régimes sont financièrement intégrées à la branche maladie du régime général. 2 Si cette exonération peu lisible (l’exonération de la cotisation d’allocations familiales est déterminée en fonction du montant mensuel de la rémunération : lorsque la rémunération est inférieure ou égale à 1,2 x 169 SMIC, une exonération totale s’applique ; lorsque la rémunération est supérieure à 1,2 x 169 SMIC et inférieure ou égale à 1,3 x 169 SMIC, l’exonération s’applique dans la limite de 50 % ; au-delà d’une rémunération égale à 1,3 x 169 SMIC, l’exonération n’est plus applicable) n’a pas fait l’objet d’une évaluation par la mission IGAS-IGF de revue de dépenses sur les exonérations et exemptions de cotisations sociales spécifiques de juin 2015, le niveau d’alerte est néanmoins considéré comme élevé au regard des indicateurs de pertinence formalisés par la mission, notamment la complexité relative au ciblage des populations concernées. 3 Contre 13 % pour les salariés du régime général. L’écart de 13 % entre ces deux taux correspond au poids des prestations en espèces mentionnées supra dans le total des prestations du régime général.
 
 <!-- p. 45 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 - Application de la réduction du taux de cotisation d’allocation familiale aux régimes spéciaux de la RATP et de la SNCF en contrepartie du relèvement du taux de cotisation d’assurance maladie et de la suppression de l’exonération spécifique de cotisations d’allocation familiale
 
@@ -1494,7 +1456,6 @@ L’article L.241-6-4 est abrogé.
 ###### Départements et Régions d'Outre-mer
 
 <!-- p. 46 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p046-t051 pages=46 -->
 |  |  |
@@ -1579,7 +1540,6 @@ La mise en œuvre en deux temps de l’élargissement du champ des allègements 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -1590,7 +1550,6 @@ La mesure renforce l’attractivité des contrats de formation en alternance en 
 Impact de la mesure (en M€)
 
 <!-- p. 48 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p048-t049 pages=48 -->
 | Pour un apprenti de 16 ans en 1ere année (avec augmentation de la grille de rémunération | législation actuelle - 11 salariés | législation actuelle + 11 salariés | Allégements généraux | Allégements généraux - de 11 salariés |
@@ -1633,7 +1592,6 @@ Comparaison entre le dispositif actuel et les allégements généraux pour un sa
 L’alignement du niveau maximal des exonérations LODEOM sur celui des allégements de droit commun qui seront en vigueur fin 2019, passant de 28,7 % à 40 % (40,4% pour les employeurs de 20 salariés et plus) au niveau du SMIC, soit un gain de 11,3 points, favorisera nettement les salariés proches du SMIC, quel que soit le secteur. Ce gain est en effet supérieur à l’effet de la suppression du CICE, soit 9 points de masse salariale. En outre, pour l’ensemble des employeurs de moins de 11 salariés et pour ceux de 11 salariés et plus appartenant au régime de compétitivité et de compétitivité renforcée, en raison du maintien du taux maximal d’exonération jusqu’à 1,4, ou 1,6 SMIC, les dispositifs envisagés seront plus favorables que les dispositifs actuels jusqu’à ces points d’inflexion. Au global, les nouveaux barèmes proposés conduisent à un gain de l’ordre de 10 M€ pour les employeurs de moins de 11 salariés, tandis que les secteurs qui appartiennent aux régimes de compétitivité ou de compétitivité renforcée ne seront que faiblement affectés par la suppression du CICE (variation globale inférieure à 5 M€), voire réalisent un gain net (+24 M€ pour le secteur de l’hébergement et de la restauration, par exemple). Au global, deux tiers des établissements de moins de 11 salariés verront ainsi le coût du travail diminuer en moyenne de 4,7 % de leur masse salariale par rapport à 2018. Dans les secteurs qui verront au global le niveau des allégements de cotisations baisser par rapport à 2018, tels que l’industrie agroalimentaire, la construction, le transport ou le commerce, la proportion d’établissements gagnants sera néanmoins au moins équivalente à celle des établissements perdants, les établissements de moins de 11 salariés étant en effet relativement nombreux dans ces secteurs. La proportion d’établissements de moins de 11 salariés bénéficiaires de la mesure serait supérieure à 75 % dans les secteurs de la construction, du transport et des industries agroalimentaires, avec des gains moyens supérieurs à 6 % de la masse salariale dans la construction par exemple. Pour les activités de conseil, d’ingénierie, de la finance ou de l’édition, la proportion d’établissements perdants est plus importante et la réduction des aides est proportionnellement plus grande.
 
 <!-- p. 49 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 S’agissant du secteur des services à la personne, les associations seraient surcompensées, compte tenu du taux du CITS à 4 %. De plus, une partie de ces associations ne bénéficient actuellement pas du CITS, dans la mesure où elles ne sont pas redevables de taxe sur les salaires en raison de l’abattement (de plus de 20 000 euros) dont bénéficient ces organismes. Les entreprises, éligibles au CICE, seraient en revanche légèrement sous-compensées, compte tenu du taux du CICE à 6 %. Si au global les employeurs de structures privées à but lucratif verraient ainsi leur situation légèrement améliorée, la mesure conduirait vraisemblablement à des pertes pour les structures dont les rémunérations sont moins concentrées autour du SMIC.
 
@@ -1674,7 +1632,6 @@ Les systèmes d’information et de recouvrement des caisses du régime généra
 [^1]: 1 DARES Résultats n° 57, L’apprentissage en 2016, septembre 2017
 
 <!-- p. 50 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 #### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques
 
@@ -1699,7 +1656,6 @@ Les organismes concernés devront garantir l’information des cotisants concern
 Les dispositifs sont notamment suivis dans le cadre de l’annexe 5 du PLFSS, ainsi que dans le cadre du comité de suivi des aides publiques aux entreprises et des engagements (COSAPE).
 
 <!-- p. 51 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -1728,7 +1684,6 @@ La réduction est également applicable rémunérations des salariés mentionné
 ##### Article L. 241-5 Article L. 241-5 modifié
 
 <!-- p. 52 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 Les cotisations dues au titre des accidents du travail et des maladies professionnelles sont à la charge exclusive des employeurs. Elles sont assises sur les revenus d'activité des salariés tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1.
 
@@ -1769,7 +1724,6 @@ Les dispositions du présent article sont applicables aux revenus d'activité te
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p053-t051 pages=53 -->
 | des mesures d'urgence pour l'emploi et la sécurité sociale. Elles ne sont pas applicables aux revenus d'activité tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 versés par les organismes visés à l'article 1er de la loi n° 90-568 du 2 juillet 1990 relative à l'organisation du service public de la poste et des télécommunications. Le bénéfice des dispositions du présent article ne peut être cumulé avec celui d'une autre exonération totale ou partielle de cotisations patronales de sécurité sociale, à l'exception de la déduction forfaitaire prévue à l'article L. 241-18 et de l'abattement prévu à l'article L. 322-12 du code du travail, ni avec l'application de taux spécifiques, d'assiettes ou montants forfaitaires de cotisations. | d'urgence pour l'emploi et la sécurité sociale. Elles ne sont pas applicables aux revenus d'activité tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1 versés par les organismes visés à l'article 1er de la loi n° 90-568 du 2 juillet 1990 relative à l'organisation du service public de la poste et des télécommunications. Le bénéfice des dispositions du présent article ne peut être cumulé avec celui d'une autre exonération totale ou partielle de cotisations patronales de sécurité sociale, à l'exception de la déduction forfaitaire prévue à l'article L. 241-18 et de l'abattement prévu à l'article L. 322-12 du code du travail, ni avec l'application de taux spécifiques, d'assiettes ou montants forfaitaires de cotisations. |
@@ -1779,7 +1733,6 @@ Les dispositions du présent article sont applicables aux revenus d'activité te
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p054-t051 pages=54 -->
 | Cette exonération s'applique à la fraction des rémunérations versée en contrepartie de l'exécution des tâches effectuées au domicile à usage privatif : (…) | égale au salaire minimum de croissance annuel majoré de 60 %. Ces Cette exonérations s'appliquent à la fraction des rémunérations versée en contrepartie de l'exécution des tâches effectuées au domicile à usage privatif : (…) |
@@ -1793,7 +1746,6 @@ Les dispositions du présent article sont applicables aux revenus d'activité te
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 code de commerce, en cas d'interprétations contradictoires concernant toute autre entreprise ou personne morale appartenant à ce même groupe.
 
@@ -1827,7 +1779,6 @@ I.-En Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ###### 259 du règlement (UE) n°952/2013 du Parlement européen et du Conseil du 9 octobre 2013. ;
 
@@ -1870,7 +1821,6 @@ B.-Pour les entreprises, employeurs et organismes autres que ceux mentionnés au
 1° Le seuil de la rémunération horaire mentionné au deuxième alinéa du A en deçà duquel la rémunération est totalement exonérée de cotisations à la charge de l'employeur est égal au salaire minimum de croissance majoré de 40 %. Le seuil de la rémunération horaire mentionné au même deuxième alinéa du A à partir de laquelle l'exonération devient nulle est égale au salaire minimum de croissance majoré de 200 % ;
 
 <!-- p. 57 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 2° Le seuil de la rémunération horaire mentionné au dernier alinéa du A en deçà duquel la rémunération est exonérée, dans la limite de la part correspondant à une rémunération horaire égale au salaire minimum de croissance majoré de 40 %, est égal au salaire minimum de croissance majoré de 100 %. A partir de ce seuil, la part de la rémunération sur laquelle est calculée l'exonération décroît et devient nulle lorsque la rémunération horaire est égale au salaire minimum de croissance majoré de 200 %.
 
@@ -1898,7 +1848,6 @@ B.- Pour les employeurs, quel que soit leur effectif, relevant des secteurs ment
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 ;
 
@@ -1941,7 +1890,6 @@ Les conditions prévues aux 1° et 2° s'apprécient à la clôture de chaque ex
 Pour les entreprises mentionnées au présent IV, lorsque la rémunération horaire est inférieure ou égale au salaire minimum de croissance majoré de 70 %, le montant de l'exonération est égal au montant des cotisations de sécurité sociale à la charge de l'employeur. Lorsque la rémunération est supérieure à un seuil égal au salaire minimum de croissance majoré de 70 % et inférieure à un seuil égal au salaire minimum de croissance majoré de 150 %, la rémunération est exonérée des cotisations de sécurité sociale à la charge de l'employeur, dans la limite de la part correspondant à une rémunération égale au salaire minimum de croissance majoré de 70 %. A partir
 
 <!-- p. 59 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p059-t051 pages=59-60 -->
 | du seuil égal au salaire minimum de croissance majoré de 150 %, la part de la rémunération sur laquelle est calculée l'exonération décroît et devient nulle lorsque la rémunération horaire est égale au salaire minimum de croissance majoré de 250 %. Par dérogation à l'avant-dernier alinéa du présent IV, pour les employeurs mentionnés au B du III du présent article, la rémunération horaire à partir de laquelle l'exonération devient nulle est égale au salaire minimum de croissance majoré de 350 %. (…) VIII.-Lorsque les exonérations mentionnées aux III et IV sont dégressives, le montant de celles-ci est déterminé par l'application d'une formule de calcul définie par décret. La valeur maximale du coefficient de dégressivité retenu pour cette formule est fixée par décret, dans la limite de la somme des taux des cotisations mentionnées au I pour une rémunération égale au salaire minimum de croissance. | l'exonération décroît et devient nulle lorsque la rémunération horaire est égale au salaire minimum de croissance majoré de 250 %. Par dérogation à l'avant-dernier alinéa du présent IV, pour les employeurs mentionnés au B du III du présent article, la rémunération horaire à partir de laquelle l'exonération devient nulle est égale au salaire minimum de croissance majoré de 350 %. IV. - Le montant de la réduction est calculé chaque année civile, pour chaque salarié et pour chaque contrat de travail, en fonction des revenus d'activité tels qu'ils sont pris en compte pour la détermination de l'assiette des cotisations définie à l'article L. 242-1. Pour les salariés qui ne sont pas employés à temps plein ou qui ne sont pas employés sur toute l'année, la valeur du salaire minimum de croissance prise en compte pour la détermination de l’exonération est celle qui correspond à la durée de travail prévue au contrat au titre de la période pendant laquelle ils sont employés. Pour les plages de revenus sur lesquelles les exonérations mentionnées aux III sont décroissantes, le montant de celles-ci est déterminé par l'application d'une formule de calcul définie par décret. La valeur maximale du taux de l’exonération est fixée par décret, dans la limite de la somme des taux des cotisations mentionnées au I pour une rémunération égale au salaire minimum de croissance. » (…) VIII.-Lorsque les exonérations mentionnées aux III et IV sont dégressives, le montant de celles-ci est déterminé par l'application d'une formule de calcul définie par décret. La valeur maximale du coefficient de dégressivité retenu pour cette formule est fixée par décret, dans la limite de la somme des taux des cotisations mentionnées au I pour une rémunération égale au salaire minimum de croissance. |
@@ -1956,10 +1904,8 @@ Pour les entreprises mentionnées au présent IV, lorsque la rémunération hora
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- p. 61 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 2° La cotisation de la retraite complémentaire obligatoire des salariés versée aux institutions de retraite complémentaire mentionnées à l'article L. 727-2 du présent code ;
 
@@ -1998,7 +1944,6 @@ Les entreprises d'armement maritime sont exonérées de la contribution patronal
 Les entreprises d'armement maritime sont exonérées de la contribution patronale mentionnée à l'article L. 5553-1 du présent code, de la cotisation d'allocations familiales mentionnée à l'article L. 241-6 du code de la sécurité sociale et de la contribution à l'allocation d'assurance contre le risque de privation d'emploi mentionnée à
 
 <!-- p. 62 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- tableau id=p062-t051 pages=62-65 -->
 | l'article L. 5422-9 du code du travail dues par les employeurs, pour les équipages et les gens de mer que ces entreprises emploient, qui sont affiliés au régime d'assurance vieillesse des marins et qui sont embarqués à bord des navires de commerce battant pavillon français affectés à des activités de transport ou à des activités de services maritimes soumises aux orientations de l'Union européenne sur les aides d'Etat au transport maritime, soumises à titre principal à une concurrence internationale. | l'article L. 5422-9 du code du travail dues par les employeurs, pour les équipages et les gens de mer que ces entreprises emploient, qui sont affiliés au régime d'assurance vieillesse des marins et qui sont embarqués à bord des navires de commerce dirigés et contrôlés à partir d'un établissement stable situé sur le territoire français, battant pavillon français ou d'un autre État membre de l'Union européenne, d'un État partie à l'accord sur l'Espace économique européen ou de la Confédération helvétique, et affectés à des activités de transport ou à des activités de services maritimes soumises aux orientations de l'Union européenne sur les aides d'Etat au transport maritime, soumises à titre principal à une concurrence internationale. Le bénéfice des exonérations prévues à l’alinéa précédent est conditionné au fait que les membres de l'équipage des navires sur lesquels des marins sont concernés par l’exonération sont, dans une proportion d'au moins 25 % des ressortissants d'un État membre de l'Union européenne, d'un État partie à l'accord sur l'Espace économique européen ou de la Confédération helvétique. Cette proportion est calculée sur la base de la fiche d'effectif et s’apprécie sur l’ensemble de la flotte composée des navires embarquant au moins un marin pour lequel l’employeur bénéficie de l’exonération prévue au présent article. |
@@ -2038,10 +1983,8 @@ Les entreprises d'armement maritime sont exonérées de la contribution patronal
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 <!-- p. 66 -->
-<!-- entete-page: Article 8 - Mise en oeuvre de la transformation en 2019 du CICE et du CITS en baisse pérenne de cotisations sociales pour les employeurs -->
 
 242-1 du code de la sécurité sociale.
 
@@ -2116,7 +2059,6 @@ Il n'existe pas d'autre option possible.
 Cette mesure a sa place en loi de financement de la sécurité sociale au regard de son impact sur l'équilibre financier du régime concerné, conformément aux dispositions du V de l'article LO. 111-3 du code de la sécurité sociale.
 
 <!-- p. 68 -->
-<!-- entete-page: Article 9 - Prolongation de la durée de l'exonération ACCRE pour les exploitants relevant du micro-bénéfice agricole -->
 
 ## II. Consultations préalables à la saisine du Conseil d’Etat
 
@@ -2166,7 +2108,6 @@ L’article L. 131-6-4 du code de la sécurité sociale doit être modifié.
 ##### Sur la base des données sur les cotisants de 2017, les bénéficiaires de l’exonération JA, relevant du micro-BA, en 2e et 3e années représentent potentiellement 3 200 cotisants par an. Le coût liée à l' exonération d'une année de cotisations représenterait 0,8M€ (estimation CCMSA).
 
 <!-- p. 69 -->
-<!-- entete-page: Article 9 - Prolongation de la durée de l'exonération ACCRE pour les exploitants relevant du micro-bénéfice agricole -->
 
 ##### La variation due à la prolongation de l'exonération ACCRE pour les exploitants relevant du micro-BA aboutirait donc à un coût de :
 
@@ -2219,7 +2160,6 @@ Sans objet.
 Les assurés devront formuler une demande expresse auprès de leur MSA pour  bénéficier de la prolongation de l’exonération.
 
 <!-- p. 70 -->
-<!-- entete-page: Article 9 - Prolongation de la durée de l'exonération ACCRE pour les exploitants relevant du micro-bénéfice agricole -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -2248,7 +2188,6 @@ La mesure devra faire l'objet d'une information aux assurés par la MSA, notamme
 Un suivi du coût de la mesure ne sera pas nécessaire.
 
 <!-- p. 71 -->
-<!-- entete-page: Article 9 - Prolongation de la durée de l'exonération ACCRE pour les exploitants relevant du micro-bénéfice agricole -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -2289,7 +2228,6 @@ L'exonération doit être demandée par l'employeur dans le cas mentionné au 1�
 Pour les travailleurs indépendants mentionnés à l'article L. 613-7, l'exonération de cotisations de sécurité sociale prévue au présent article cesse de s'appliquer, dans des conditions définies par décret, à la date à laquelle ces travailleurs indépendants cessent de bénéficier des régimes prévus aux articles 50-0 et 102 ter du code général des impôts. Le cas échéant, les cotisations de sécurité sociale ayant fait l'objet de cette exonération et dues au titre de la période courant à compter de cette date font l'objet d'une régularisation, dans des conditions définies par décret.
 
 <!-- p. 72 -->
-<!-- entete-page: Article 9 - Prolongation de la durée de l'exonération ACCRE pour les exploitants relevant du micro-bénéfice agricole -->
 
 III.-Le bénéfice de l'exonération mentionnée au I du présent article ne peut être cumulé avec aucun autre dispositif de réduction ou d'abattement applicable à ces cotisations, à l'exception de ceux prévus aux articles L. 613-1 et L. 621-3 du présent code et à l'article L. 731-13 du code rural et de la pêche maritime.
 
@@ -2332,7 +2270,6 @@ Enfin, le mécanisme de lissage de la cotisation pour des revenus proches du mon
 [^1]: 1 Soit 3 923 € pour un PASS fixé à 39 228 € en 2017. 2 Ce mécanisme s’applique pour les revenus d’activité supérieurs à la moitié du seuil de revenus d’activité de 10 % du PASS.
 
 <!-- p. 74 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 ### 2. Présentation des options d’action possibles et de la mesure retenue
 
@@ -2365,7 +2302,6 @@ Dans ces conditions, la cotisation subsidiaire s’avérera en conformité avec 
 Compte tenu des paramètres retenus et notamment de l’effet conjugué des différents mécanismes (renforcement de l’abattement d’assiette, décote de taux progressive et plafonnement), le nombre de redevables devrait être réduit d’un tiers (-20 000). Les redevables actuels seraient également bénéficiaires de la mesure du fait de la réduction du taux de la cotisation et du plafonnement de son assiette.
 
 <!-- p. 75 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 #### b)
 
@@ -2398,7 +2334,6 @@ La mesure relève de la seule compétence de la France.
 Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simple coordination des législations des États membres. Les règles européennes de coordination ne mettent pas en œuvre une harmonisation des régimes nationaux de sécurité sociale. Les États membres demeurent souverains pour organiser leurs systèmes de sécurité sociale.
 
 <!-- p. 76 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 Il est de jurisprudence constante par la CJUE qu’il appartient ainsi à la législation de chaque État membre
 
@@ -2448,7 +2383,6 @@ Néant.
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 P pour impact financier en année pleine et R pour impact en année réelle
 
@@ -2507,14 +2441,12 @@ La mesure s’appliquera à compter de la cotisation due au titre de l’année 
 Néant.
 
 <!-- p. 78 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 #### d) Suivi de la mise en œuvre
 
 Néant.
 
 <!-- p. 79 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 <!-- tableau id=p079-t088 pages=79 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -2525,7 +2457,6 @@ Néant.
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: Article 10 - Rendre plus équitable la cotisation subsidiaire d’assurance maladie -->
 
 d'Etat.
 
@@ -2569,7 +2500,6 @@ L’article 8 de la LFSS pour 2018 a porté le taux normal de CSG sur les pensio
 [^1]: 1 Les revenus de remplacement sont exclus de l’assiette des cotisations sociales définie à l’article L. 242-1 du code de la sécurité sociale. 2 Parmi les revenus de remplacement seules les allocations de chômage bénéficient de l’abattement d’assiette de 1,75 % au titre des frais professionnels. Les contributions à la charge des allocataires de l’assurance chômage peuvent être réduites en tout ou partie si leur prélèvement a pour effet de porter le montant de l’allocation versée en-deçà du montant du SMIC brut.
 
 <!-- p. 82 -->
-<!-- entete-page: Article 11 - Atténuation du franchissement du seuil d’assujettissement de la CSG au taux normal sur les revenus de remplacement -->
 
 <!-- tableau id=p082-t068 pages=82 -->
 - **Titre** : Le tableau ci-dessous retrace l’évolution des prélèvements sociaux applicables aux revenus de remplacement
@@ -2608,7 +2538,6 @@ Cette mesure consiste, pour les personnes exonérées de CSG ou pour les redevab
 Ainsi, les assurés connaissant une hausse ponctuelle de leur revenu bénéficieront de la mesure. Aucun foyer assujetti en 2018 à la CSG au taux de 3,8 % ne remplirait le double critère pour devenir redevable de la CSG à 8,3 % en 2019. Pour ces assurés, le taux de 3,8 % serait maintenu en 2019 et le taux normal ne s’appliquerait qu’en 2020, seulement si le montant de RFR de 2018 reste bien supérieur au seuil. Le gain moyen pour les personnes concernées par la mesure s’élève à 928 €.
 
 <!-- p. 83 -->
-<!-- entete-page: Article 11 - Atténuation du franchissement du seuil d’assujettissement de la CSG au taux normal sur les revenus de remplacement -->
 
 #### b) Autres options possibles
 
@@ -2653,7 +2582,6 @@ Modification des articles L.136-1-2 et  L. 136-8 du code de la sécurité social
 Néant
 
 <!-- p. 84 -->
-<!-- entete-page: Article 11 - Atténuation du franchissement du seuil d’assujettissement de la CSG au taux normal sur les revenus de remplacement -->
 
 <!-- tableau id=p084-t085 pages=84 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
@@ -2704,7 +2632,6 @@ Cette mesure bénéficierait à plus de 350 000 foyers - dont environ 130 000  j
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: Article 11 - Atténuation du franchissement du seuil d’assujettissement de la CSG au taux normal sur les revenus de remplacement -->
 
 <!-- tableau id=p085-t076 pages=85 -->
 - **Titre** : Tableau 2 – Répartition des retraités selon le taux de CSG et la composition du foyer :
@@ -2760,7 +2687,6 @@ La mesure sera gérée dans le cadre des moyens existants.
 La modification des seuils d’assujettissement à la CSG est d’application directe.
 
 <!-- p. 86 -->
-<!-- entete-page: Article 11 - Atténuation du franchissement du seuil d’assujettissement de la CSG au taux normal sur les revenus de remplacement -->
 
 #### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -2775,7 +2701,6 @@ Les organismes concernés devront garantir l’information des assurés concern�
 La mesure n’est pas couverte par un programme de qualité et d’efficience (PQE) annexé au PLFSS susceptible de jouer cet office. Un suivi statistique des sommes assujetties au titre du dispositif concerné sera assuré par l’ACOSS.
 
 <!-- p. 87 -->
-<!-- entete-page: Article 11 - Atténuation du franchissement du seuil d’assujettissement de la CSG au taux normal sur les revenus de remplacement -->
 
 <!-- tableau id=p087-t091 pages=87 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -2822,7 +2747,6 @@ Dans un objectif de simplification administrative, la mesure proposée vise à s
 Dans un souci d’accroître la lisibilité et de renforcer la stabilité de cette contribution, il est proposé de substituer à celle-ci un prélèvement assis sur le chiffre d’affaires, auquel seraient assujettis les organismes complémentaires servant des garanties maladie. Par mesure de simplicité déclarative, le chiffre d’affaires de ces organismes serait constitué des sommes assujetties à la taxe de solidarité additionnelle (TSA) instituée à l’article L. 862-4 du code de la sécurité sociale, à savoir le montant de primes et cotisations d’assurance maladie complémentaire des OC. Le taux proposé est de 0,8 % afin de permettre de dégager un rendement conforme à l’engagement financier de  300 M€, pris par les organismes complémentaires.
 
 <!-- p. 89 -->
-<!-- entete-page: Article 12 – Sécurisation de la participation des organismes complémentaires santé au financement des nouveaux modes de rémunérations -->
 
 Le taux de la contribution sera révisé en cas d’évolution de l’assiette de la contribution qui aboutirait à un écart significatif de rendement par rapport à l’engagement financier de 300 M€ pris par les organismes complémentaires. Un point d’étape sera réalisé sur le rendement de la contribution et la prolongation du dispositif, à l’échéance de l’actuelle convention médiale, soit en 2021.
 
@@ -2853,7 +2777,6 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallè
 La mesure relève de la seule compétence de la France.
 
 <!-- p. 90 -->
-<!-- entete-page: Article 12 – Sécurisation de la participation des organismes complémentaires santé au financement des nouveaux modes de rémunérations -->
 
 #### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -2907,7 +2830,6 @@ Conformément à la convention médicale du 25 août 2016, l’engagement, initi
 ##### P pour impact financier en année pleine et R pour impact en année réelle
 
 <!-- p. 91 -->
-<!-- entete-page: Article 12 – Sécurisation de la participation des organismes complémentaires santé au financement des nouveaux modes de rémunérations -->
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -2960,7 +2882,6 @@ Un décret en Conseil d’Etat viendra préciser les modalités de recouvrement 
 Cette mesure ne nécessite pas de mesures transitoires.
 
 <!-- p. 92 -->
-<!-- entete-page: Article 12 – Sécurisation de la participation des organismes complémentaires santé au financement des nouveaux modes de rémunérations -->
 
 #### c) Modalités d’information des assurés ou cotisants
 
@@ -2971,7 +2892,6 @@ Cette mesure ne nécessite pas de mesures transitoires.
 Le suivi du versement de la contribution de chaque organisme complémentaire pour l’année 2019 sera assuré comme lors des exercices précédents par l’URSSAF d’Ile-de-France et l’assurance maladie obligatoire.
 
 <!-- p. 93 -->
-<!-- entete-page: Article 12 – Sécurisation de la participation des organismes complémentaires santé au financement des nouveaux modes de rémunérations -->
 
 <!-- tableau id=p093-t090 pages=93-94 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -2985,7 +2905,6 @@ Le suivi du versement de la contribution de chaque organisme complémentaire pou
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: Article 12 – Sécurisation de la participation des organismes complémentaires santé au financement des nouveaux modes de rémunérations -->
 
 <!-- p. 95 -->
 
@@ -3014,7 +2933,6 @@ Ces dispositifs sont apparus comme des acteurs de simplification pour la mise en
 De plus, dans le cadre de cette nouvelle gestion de l’impôt sur le revenu, il est essentiel que les déclarations s’effectuent par voie dématérialisée. La simultanéité, au cœur du dispositif, n’est en effet pas envisageable lorsque la déclaration est effectuée par voie papier, les délais postaux de réception de la déclaration puis d’envoi de la notification à l’employeur précisant le montant de salaire à verser étant trop importants. La déclaration dématérialisée joue alors un rôle fondamental.
 
 <!-- p. 96 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 Si les dispositifs à destination des entreprises et associations (TESE, TESA, CEA), ou des jeunes parents (Pajemploi) connaissent des taux de dématérialisation des déclarations sociales avoisinant les 100%, cela est en revanche moins le cas pour le dispositif du CESU, dont une partie des utilisateurs recourent à la version papier.
 
@@ -3035,7 +2953,6 @@ Selon les dispositions de l’article L. 244-2 du code de la sécurité sociale,
 Les erreurs de gestion des courriers recommandés (papier) sont nombreuses : absence de retour de certains accusé-réception (absence totale de preuve de réception), retour d’accusé-réception avec omission de certaines mentions impératives (signature du destinataire manquante ou illisible, accusé-réception signé par une autre personne que celle du véritable destinataire, absence de date…), retour d’accusé-réception portant la mention « pli non distribué – boîte non identifiable ». Ces dysfonctionnements externes à la gestion des procédures par les organismes font porter à ces derniers des risques financiers importants puisqu’ils sont régulièrement mis dans l’impossibilité de justifier de la bonne délivrance de la mise en demeure. De même pour les entreprises, la dématérialisation des mises en demeure sécurise la réception du document et facilite sa diffusion rapide aux services concernés. Cette modalité de réception permet au cotisant redressé de pouvoir mieux gérer une éventuelle contestation devant la commission de recours amiable en réceptionnant plus rapidement les griefs.
 
 <!-- p. 97 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 ### 2. Présentation des options d’action possibles et de la mesure retenue
 
@@ -3070,7 +2987,6 @@ La possibilité de dématérialisation des mises en demeure contribuera à une s
 Les organismes de recouvrement ont déjà la possibilité de diffuser des documents aux cotisants par voie électronique. Elle repose, en général, sur l’accord préalable du cotisant de recevoir des informations et documents selon les modalités qui lui conviennent. Dans le cadre de la mesure proposée, le recueil de l’accord serait étendu aux modalités de diffusion des mises en demeure. Le choix de la modalité préférentielle ne serait pas figé et pourrait être modifié à tout moment dans les préférences du compte cotisant en ligne.
 
 <!-- p. 98 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 Concrètement, plusieurs options alternatives à l’envoi d’un courrier avec accusé de réception seraient offertes au cotisant, en particulier l’envoi par courriel, par message sur le compte cotisant en ligne, ou par lettre recommandée électronique. La mise en demeure serait présentée, quel que soit le canal dématérialisé choisi, sous forme de fichier pdf, non modifiable, présentant toutes les informations nécessaires à la validité de la mise en demeure. A cet égard, la jurisprudence (Cass. soc. 16 novembre 1995) indique que la signature du directeur de l’organisme émetteur n’est pas requise, l’utilisation d’un document électronique ne peut donc conduire à la nullité de la procédure.
 
@@ -3103,7 +3019,6 @@ L’exception à l’obligation de dématérialisation pourrait tout d’abord �
 Il pourrait aussi être envisagé de prévoir une montée en charge progressive de l’obligation de dématérialisation en fonction du montant de cotisations payées. Ce critère paraît toutefois peu pertinent pour apprécier la capacité d’un particulier à réaliser des démarches par voie dématérialisée.
 
 <!-- p. 99 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 #### Dématérialisation des mises en demeure
 
@@ -3146,7 +3061,6 @@ Les articles l. 133-5-6, L. 133-5-8, L. 133-5-10, L. 133-5-12, L. 244-2, L. 531-
 L’article L. 712-3 du code rural et de la pêche maritime est abrogé.
 
 <!-- p. 100 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 <!-- tableau id=p100-t085 pages=100 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
@@ -3193,7 +3107,6 @@ Sans impact.
 Sans impact.
 
 <!-- p. 101 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 #### c) impacts sur l’environnement
 
@@ -3234,7 +3147,6 @@ La dématérialisation de la mise en demeure contribuera à une sécurisation de
 Pour les travailleurs indépendants, des travaux d’ampleur sont engagés entre l’ACOSS et la DGFIP pour la récupération des revenus à partir d’une déclaration fiscale et sociale unifiée transmise sur un seul téléservice à l’horizon 2020 sur le site « impots.gouv.fr ». D’ici 2020, le portail « net-entreprises.fr » dispose de services pour permettre aux travailleurs indépendants de transmettre leurs revenus. Le portail officiel des micro-entrepreneurs « lautoentrepreneur.fr » disposera d’une nouvelle version au troisième trimestre 2018.
 
 <!-- p. 102 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 La dématérialisation des pièces justificatives permettra une plus grande fluidité dans les relations entre les agents en charge du contrôle et les cotisants. Des déplacements sur place aux fins de compulser les pièces justificatives pourront être évités et générer des économies d’échelle non négligeables chaque année.
 
@@ -3271,7 +3183,6 @@ La montée en charge de la dématérialisation fera l’objet d’un suivi régu
 L’ouverture à la dématérialisation de la mise en demeure sera constatée dans les comptes de la branche recouvrement par la très forte diminution des frais postaux qui en est attendue. Un suivi plus spécifique sur l’évolution au regard des risques juridiques liés à l’adressage de la mise en demeure sera réalisé dans le cadre du suivi des contentieux.
 
 <!-- p. 103 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 <!-- tableau id=p103-t088 pages=103 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -3283,7 +3194,6 @@ L’ouverture à la dématérialisation de la mise en demeure sera constatée da
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 ##### Article L. 133-5-8 dans sa version à venir au 1er janvier 2019
 
@@ -3303,7 +3213,6 @@ Toute personne utilisant un des dispositifs simplifiés mentionnés à l'article
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 ##### Article L. 133-5-10 dans sa version à venir au 1er janvier 2019
 
@@ -3342,7 +3251,6 @@ L'organisme procède au prélèvement des sommes effectivement dues par l'employ
 L'employeur qui recourt au dispositif prévu au premier alinéa du présent article est réputé satisfaire à l'obligation de paiement du salaire lorsqu'il a mis à disposition de l'organisme mentionné à l'article L. 133-5-10 la somme correspondante à la rémunération due au salarié. En cas de défaut de paiement par l’employeur
 
 <!-- p. 106 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 <!-- tableau id=p106-t051 pages=106 -->
 | Le montant du prélèvement mentionné au troisième alinéa du présent article tient compte, le cas échéant : 1° Des articles L. 531-8 et L. 531-8-1 ; 2° Des sommes que l'employeur décide d'acquitter sur la base du 1° du B de l'article L. 1271-1 du code du travail, si une convention entre l'organisme mentionné à l'article L. 133-5-10 du présent code et l'organisme ou l'établissement habilité mentionné à l'article L. 1271-10 du code du travail ayant émis le titre spécial de paiement mentionné au B de l'article L. 1271-1 du même code prévoit les modalités de transmission des informations nécessaires à une telle opération ; 3° Du montant des cotisations et contributions sociales prises en charge en application de l'article L. 133-8-3 du présent code ; 4° De toute aide dont dispose l'employeur pour l'emploi de son salarié, si une convention entre l'organisme mentionné à l'article L. 133-5-10 et la personne ayant accordé cette aide prévoit les modalités de transmission des informations nécessaires à une telle opération. | des sommes mentionnées au troisième alinéa, celui-ci est exclu de la possiblité d’utiliser ce dispositif, dans des conditions fixées par décret. Dans ce cas la créance de la rémunération due au salarié est transférée à l’organisme mentionné à l’article L. 133-5-10 qui recouvre les sommes dues selon les règles et sous les garanties et sanctions applicables au recouvrement des cotisations de sécurité sociales assises sur les salaires. Le montant du prélèvement mentionné au troisième alinéa du présent article tient compte, le cas échéant : 1° Des articles L. 531-8 et L. 531-8-1 ; 2° Des sommes que l'employeur décide d'acquitter sur la base du 1° du B de l'article L. 1271-1 du code du travail, si une convention entre l'organisme mentionné à l'article L. 133-5-10 du présent code et l'organisme ou l'établissement habilité mentionné à l'article L. 1271-10 du code du travail ayant émis le titre spécial de paiement mentionné au B de l'article L. 1271-1 du même code prévoit les modalités de transmission des informations nécessaires à une telle opération ; 3° Du montant des cotisations et contributions sociales prises en charge en application de l'article L. 133-8-3 du présent code ; 4° De toute aide dont dispose l'employeur pour l'emploi de son salarié, si une convention entre l'organisme mentionné à l'article L. 133-5-10 et la personne ayant accordé cette aide prévoit les modalités de transmission des informations nécessaires à une telle opération. |
@@ -3354,7 +3262,6 @@ L'employeur qui recourt au dispositif prévu au premier alinéa du présent arti
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 <!-- tableau id=p107-t051 pages=107 -->
 | recommandée de l'autorité compétente de l'Etat invitant l'employeur ou le travailleur indépendant à régulariser sa situation dans le mois. Si la poursuite n'a pas lieu à la requête du ministère public, ledit avertissement est remplacé par une mise en demeure adressée par lettre recommandée à l'employeur ou au travailleur indépendant. Le contenu de l'avertissement ou de la mise en demeure mentionnés au premier alinéa doit être précis et motivé, dans des conditions fixées par décret en Conseil d'Etat. | recommandée de l'autorité compétente de l'Etat invitant l'employeur ou le travailleur indépendant à régulariser sa situation dans le mois. Si la poursuite n'a pas lieu à la requête du ministère public, ledit avertissement est remplacé par une mise en demeure adressée par lettre recommandée ou par tout moyen donnant date certaine à leur réception par l’employeur ou le travailleur indépendant. à l'employeur ou au travailleur indépendant. Le contenu de l'avertissement ou de la mise en demeure mentionnés au premier alinéa doit être précis et motivé, dans des conditions fixées par décret en Conseil d'Etat. |
@@ -3369,7 +3276,6 @@ L'employeur qui recourt au dispositif prévu au premier alinéa du présent arti
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 ##### Article L.712-3 actuel Article L.712-3 modifié
 
@@ -3412,7 +3318,6 @@ Le titre emploi-service agricole ne peut être utilisé qu'en France métropolit
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: Article 13 - Poursuivre la simplification de la déclaration et du recouvrement des cotisations -->
 
 2° Le contrôle mentionné au troisième alinéa du I de cet article du code de la sécurité sociale est celui prévu aux articles L. 724-7 et L. 724-11 ;
 
@@ -3486,7 +3391,6 @@ Les dispositions du présent article sont directement relatives aux modalités d
 Au suprlus, bien que l’impact financier soit limité puisque l’économie générale de la mesure consiste à augmenter le droit pour les demandes intiales et les modifications majeures d’AMM de manière à compenser les pertes générées par la suppression du droit pour les modifications mineures, la compensation est par construction prévisionnelle et ne sera donc, avec certitude, pas intégrale. Ces dispositions auront un effet direct et certain sur les recettes de ces régimes et relèvent donc également du 2° du B du V du même article.
 
 <!-- p. 111 -->
-<!-- entete-page: Article 14 - Simplification de la procédure de dépôt des demandes de modifications mineures d’autorisation de mise sur le marché des médicaments -->
 
 ## II. Consultations préalables à la saisine du Conseil d’Etat
 
@@ -3530,7 +3434,6 @@ Aucun article n’est abrogé.
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: Article 14 - Simplification de la procédure de dépôt des demandes de modifications mineures d’autorisation de mise sur le marché des médicaments -->
 
 ## IV. Evaluation des impacts
 
@@ -3593,7 +3496,6 @@ Néant.
 Cette mesure sera de nature à simplifier les démarches administratives des entreprises de l’industrie pharmaceutique qui sont soumises, pour des modifications de nature administrative, à deux interlocuteurs distincts : la DGFiP  pour le paiement du droit et l’obtention de la quittance, l’ANSM pour les formalités de dépôt de la demande de modification.
 
 <!-- p. 113 -->
-<!-- entete-page: Article 14 - Simplification de la procédure de dépôt des demandes de modifications mineures d’autorisation de mise sur le marché des médicaments -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -3622,7 +3524,6 @@ Les redevables seront informés par la DGFiP en charge du recouvrement de la tax
 Néant
 
 <!-- p. 114 -->
-<!-- entete-page: Article 14 - Simplification de la procédure de dépôt des demandes de modifications mineures d’autorisation de mise sur le marché des médicaments -->
 
 <!-- tableau id=p114-t094 pages=114 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -3634,7 +3535,6 @@ Néant
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: Article 14 - Simplification de la procédure de dépôt des demandes de modifications mineures d’autorisation de mise sur le marché des médicaments -->
 
 versement. A défaut de production de l'attestation de versement à l'appui de son dépôt à l'agence ou en cas de versement d'un montant insuffisant, le dossier de la demande est réputé incomplet.
 
@@ -3689,7 +3589,6 @@ Il aurait pu être envisagé de conserver pour une assiette de la clause de sauv
 La mesure sera de nature à modifier la prise en charge des médicaments par l’assurance maladie. Elle aura ainsi « un effet sur les dépenses de l’année des régimes obligatoires de base », ce qui conformément aux dispositions du C, du V de l’article LO.111-3 du code de la sécurité sociale, justifie leur place en LFSS.
 
 <!-- p. 117 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 ## II. Consultations préalables à la saisine du Conseil d’Etat
 
@@ -3741,7 +3640,6 @@ Sans objet.
 La clause de sauvegarde pour les médicaments ne doit pas se déclencher si les efforts de maîtrise médicalisée et les négociations sur les prix des nouveaux produits onéreux permettent de rendre compatible l’augmentation des dépenses de médicaments avec le niveau retenu pour l’ONDAM.
 
 <!-- p. 118 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 Toutefois, si les dépenses de médicaments hospitaliers continuent à croître à une vitesse rapide, ou s’accélèrent, la clause de sauvegarde relative aux médicaments pourrait se déclencher et jouer pleinement son rôle de mécanisme de rappel.
 
@@ -3794,7 +3692,6 @@ Cette mesure nécessitera d’adapter les systèmes d’information du recouvrem
 La mesure est sans impact supplémentaire sur les caisses de sécurité sociale.
 
 <!-- p. 119 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 ## V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -3815,7 +3712,6 @@ Aucune information particulière n’est à prévoir.
 Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi du respect de l’ONDAM.
 
 <!-- p. 120 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 <!-- tableau id=p120-t084 pages=120 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -3827,7 +3723,6 @@ Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 <!-- tableau id=p121-t051 pages=121 -->
 | III. - Les remises mentionnées à l'article L. 138-13 du présent code ainsi que les contributions prévues au présent article s'imputent sur le chiffre d'affaires au titre duquel elles sont dues. Pour chaque année civile considérée, dans le cas où un médicament relève simultanément ou consécutivement des taux d'évolution (Lv) et (Lh), les chiffres d'affaires mentionnés au I du présent article sont répartis : 1° Pour l'année au titre de laquelle la contribution est due, au prorata des montants remboursés pour ce médicament par les régimes obligatoires d'assurance maladie au titre, respectivement, des 1° et 2° du II ; 2° Pour l'année précédant celle au titre de laquelle la contribution est due, selon la proratisation définie au 1° du présent III, en utilisant de nouveau les montants remboursés au titre de l'année au titre de laquelle la contribution est due. | III. - Les remises mentionnées à l'article L. 138-13 du présent code ainsi que les contributions prévues au présent article s'imputent sur le chiffre d'affaires au titre duquel elles sont dues. Pour chaque année civile considérée, dans le cas où un médicament relève simultanément ou consécutivement des taux d'évolution (Lv) et (Lh), les chiffres d'affaires mentionnés au I du présent article sont répartis : 1° Pour l'année au titre de laquelle la contribution est due, au prorata des montants remboursés pour ce médicament par les régimes obligatoires d'assurance maladie au titre, respectivement, des 1° et 2° du II ; 2° Pour l'année précédant celle au titre de laquelle la contribution est due, selon la proratisation définie au 1° du présent III, en utilisant de nouveau les montants remboursés au titre de l'année au titre de laquelle la contribution est due. |
@@ -3839,7 +3734,6 @@ Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 Chaque contribution due par chaque entreprise redevable est déterminée, à concurrence de 50 %, au prorata de son chiffre d'affaires respectif calculé selon les modalités définies à l'article L. 138-11 et, à concurrence de 50 %, en fonction de la progression de son chiffre d'affaires défini à l'article L. 138-10. Elle est minorée, le cas échéant, des remises versées au titre de l'article L. 138-13. Les entreprises créées depuis moins d'un an ne sont pas redevables de la part de la contribution répartie en fonction de la progression du chiffre d'affaires, sauf si la création résulte d'une scission ou d'une fusion d'une entreprise ou d'un groupe.
 
@@ -3878,7 +3772,6 @@ Les entreprises signataires d'un accord mentionné au premier alinéa du présen
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: Article 15 - Simplifier et homogénéiser les mécanismes de sauvegarde pour les produits de santé -->
 
 <!-- tableau id=p123-t051 pages=123 -->
 | champ des éléments pris en compte pour le calcul de chaque contribution est défini à périmètre constant. | champ des éléments pris en compte pour le calcul de chaque la contribution est défini à périmètre constant. |
@@ -3916,7 +3809,6 @@ Ainsi, le fait de calculer les cotisations sur la base d’une assiette nette co
 En troisième lieu, ce calcul complexe et par étapes conduit en pratique à retarder significativement les opérations de régularisation des cotisations sociales de l’année échue, alors même que le calcul des cotisations dues au titre de l’exercice clos est réalisé en même temps que la détermination du bénéfice net à la fois pour le calcul de l’impôt et celui des prélèvements sociaux. Pourtant, aujourd’hui, c’est seulement lorsque la déclaration de revenus à l’administration fiscale puis à l’administration sociale, qui ne fait que reprendre les éléments déjà pris en compte lors des calculs antérieurs, sont établies, que peut être réalisée la régularisation des cotisations définitives de l’année précédente.
 
 <!-- p. 125 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 - Prolongation de la durée de l’expérimentation sur la modulation des acomptes de cotisations sociales en 2019 des travailleurs indépendants
 
@@ -3948,7 +3840,6 @@ Il s’agit uniquement de préciser les modalités de réalisation du calcul auj
 Cette mesure s’inscrit dans le cadre de la démarche de simplification des démarches des travailleurs indépendants et notamment de la suppression de la Déclaration sociale des indépendants (DSI) annoncée en septembre 2017 par le
 
 <!-- p. 126 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 Premier ministre, qui permettra de reconstituer le revenu net des travailleurs indépendants à partir de leurs déclarations fiscales.
 
@@ -3987,7 +3878,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF, de la CNAV et de la ca
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
 <!-- p. 127 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 ## III. Aspects juridiques
 
@@ -4033,7 +3923,6 @@ Aucun article n’est abrogé.
 Ces mesures de simplification sont construites pour avoir un effet nul sur les prélèvements.
 
 <!-- p. 128 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 <!-- tableau id=p128-t061 pages=128 -->
 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) |
@@ -4086,7 +3975,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 129 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 ## V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -4107,7 +3995,6 @@ Sans objet
 L’article 15 de la LFSS pour 2018 prévoit qu’un rapport d'évaluation, transmis au Parlement, est réalisé par le Gouvernement au terme de l'expérimentation qui est actuellement prévue au 30 juin 2019. Il est proposé de ne pas modifier la date de réalisation de ce rapport.
 
 <!-- p. 130 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 <!-- tableau id=p130-t120 pages=130-131 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -4121,10 +4008,8 @@ L’article 15 de la LFSS pour 2018 prévoit qu’un rapport d'évaluation, tran
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 <!-- p. 132 -->
-<!-- entete-page: Article 16 - Mesures en faveur des travailleurs indépendants (1/2) : clarification des modalités de calcul des cotisations sociales des travailleurs indépendants -->
 
 articles L. 131-6-1, L. 131-6-2 et L. 613-7, ainsi que par leurs dispositions réglementaires d'application dans leur rédaction en vigueur à la date de la publication de la dernière loi de financement de la sécurité sociale.
 
@@ -4165,7 +4050,6 @@ La lutte contre le travail dissimulé a pour finalité de :
 -lutter contre la concurrence déloyale.
 
 <!-- p. 134 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 L’article L. 243-7-7 du CSS, introduit par la LFSS pour 2013, prévoit que le montant du redressement des cotisations et contributions sociales, mis en recouvrement à l'issue d'un contrôle ou dans le cadre d'un redressement opéré en application de l’article L. 243-7-5 du Code précité (exploitation d’un procès-verbal rédigé par un partenaire habilité à lutter contre le travail illégal), est majoré de 25 % en cas de constat de travail dissimulé établi par procès-verbal adressé au procureur de la République.
 
@@ -4202,7 +4086,6 @@ Il est proposé de moduler le montant de la sanction financière prononcée à l
 L’objectif de l’évolution proposée consiste à offrir une réponse graduée, demeurant dissuasive mais proportionnée, dans ce type de cas de dissimulation partielle d’activité salariée.
 
 <!-- p. 135 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 Cette modulation s’appliquerait à une situation bien délimitée de travail dissimulé, une partie importantes des situations d’infraction en demeurant exclue, notamment pour les cas où la majoration de redressement de 40% est appliquée (article L. 243-7-7 du CSS) ainsi que  dans les situations mentionnées à article L. 8224-2 du code du travail (dispositif en bande organisée, faits à l’égard d’une personne dont la vulnérabilité ou l’état de dépendance sont apparents ou connus de l’auteur, recours à des mineurs).
 
@@ -4237,7 +4120,6 @@ Afin d’inciter ces personnes contrôlées à payer les redressements consécut
 -il n’a pas été sanctionné précédemment pour le même type de faits ;
 
 <!-- p. 136 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 -il s’est acquitté du paiement spontané de la dette en principal ou il a présenté un plan d’apurement de
 
@@ -4284,7 +4166,6 @@ L’utilisation des données individuelles de la DSN permettra d’assurer, dans
 L’article 9 de loi de financement de la sécurité sociale pour 2018 a élargi le champ des cotisations et contributions entrant dans le périmètre des exonérations en précisant la liste des cotisations et contributions éligibles au sein de l’article L. 241-13 du CSS. Le périmètre des cotisations et contributions pouvant être remises en cause, tel que défini par l’article L. 133-4-2 du code précité, n’ayant pas été modifié, en cas de constat de travail dissimulé à partir du 1er janvier 2019, les auteurs de l’infraction pourraient continuer à bénéficier des exonérations sur une partie des cotisations et contributions exonérées (CSA, FNAL, assurance chômage et cotisations AGIRC-ARRCO) tout en se voyant notifier une remise en cause des cotisations et contributions de sécurité sociale. Cette distorsion n’a pas de sens dans le cadre de la lutte contre la fraude. Elle obligerait aussi à de complexes calculs d’annulation pour la remise en cause partielle du bénéfice de l’exonération. Il convient donc de prévenir la survenue de cette situation. Par souci de cohérence et d’efficacité en matière de lutte contre la fraude, il est proposé d’étendre la remise en cause des exonérations, dans le cadre de redressements opérés après constat de travail dissimulé, aux cotisations dues hors champ de la Sécurité sociale stricto sensu, dont la contribution solidarité autonomie (CSA), la contribution au fonds national pour l’aide au logement (FNAL), les contributions d’assurance chômage et les cotisaitons à l’AGIRC-ARRCO. Cette extension serait applicable aux exonérations applicables au titre des périodes d’activité courant à compter du 1er janvier 2019.
 
 <!-- p. 137 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 #### b) Autres options possibles
 
@@ -4323,7 +4204,6 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallè
 La mesure relève de la seule compétence de la France.
 
 <!-- p. 138 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 #### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -4373,7 +4253,6 @@ En 2017, ont été comptabilisés au titre des majorations complémentaires de r
 Il est estimé que la mesure pourrait avoir pour effet d’améliorer le recouvrement des créances LCTI, par rapport à des niveaux actuels d’environ 10 %, et revêtira à ce titre un effet positif pour les finances sociales.
 
 <!-- p. 139 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 <!-- tableau id=p139-t065 pages=139 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 P ou R | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 |
@@ -4422,7 +4301,6 @@ En termes de charge administrative pour l’organisme, cette évolution est neut
 Les droits des personnes contrôlées ne seront pas modifiés.
 
 <!-- p. 140 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -4463,7 +4341,6 @@ Les données disponibles mensuellement et annuellement, pour la branche et par o
 Le suivi de l’incitation au paiement ainsi que la majoration relévée en cas de récidive, le suivi se fera dans le cadre de la publication des bilans Acoss annuels su le contrôle et la lutte contre la fraude.
 
 <!-- p. 141 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 <!-- tableau id=p141-t088 pages=141-142 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -4477,7 +4354,6 @@ Le suivi de l’incitation au paiement ainsi que la majoration relévée en cas 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: Article 17 - Modulation des sanctions -->
 
 <!-- p. 143 -->
 
@@ -4508,7 +4384,6 @@ En 2017, un volume de 45,1 Md€ a ainsi été recouvré au profit de ces organi
 [^1]: 1 e du 2° du C du I de l’article L.O. 111-3 du code de la sécurité sociale.
 
 <!-- p. 144 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- tableau id=p144-t051 pages=144 -->
 | Organismes | 2017 | 2016 | Evolution |
@@ -4554,7 +4429,6 @@ Comme ceci a été préconisé dans le rapport établi par un groupe de travail 
 En dépit des évolutions susmentionnées, il apparait que des difficultés de recrutement ont pu être constatées ces dernières années (4,8 candidatures en premier appel pour les postes d’agent comptable étaient dénombrées en moyenne sur les années 2013 à 2015 et près d’un quart des vacances de postes d’agent comptable ont dû faire l’objet d’au moins un deuxième appel entre 2013 et 2015).
 
 <!-- p. 145 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 Ce constat d’une relative désaffection pour le poste d’agent comptable est à relier à l’image éloignée de la réalité que peuvent avoir de la fonction certains des postulants naturels : fonction essentiellement technique centrée sur la comptabilité et les chiffres, mise à l’écart des enjeux stratégiques des organismes, posture en perpétuelle négociation voire opposition.
 
@@ -4581,7 +4455,6 @@ Enfin, en matière recouvrement des cotisations et contributions sociales dues a
 La LFSS pour 2018 a prévu un transfert des éléments comptables bilanciels (créances et dettes) des deux régimes complémentaires vieillesse et invalidité-décès des travailleurs indépendants vers le Conseil de la Protection Sociale des Travailleurs Indépendants (CPSTI) à la date du 1er janvier 2020. Or le CPSTI sera créé au 1er janvier 2019 et dès cette date sera responsable du pilotage de ces régimes. Il convient donc qu’ils soit détenteur des actifs et passifs de ces régimes dès cette date sans passer par le truchement indirect de la caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants qui exerce pour le compte du CPSTI.
 
 <!-- p. 146 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 ### 2. Présentation des options d’action possibles et de la mesure retenue
 
@@ -4614,7 +4487,6 @@ Le Gouverrnement propose le transfert du recouvrement des cotisations et contrib
 En effet, jusqu’au 1er janvier 2016, la caisse maritime d’allocations familiales (Cmaf) assurait le recouvrement des cotisations dues au titre de la famille, du chômage, de la formation professionnelle ainsi que de la CSG et la CRDS, le FNAL, le forfait social, le versement transport, la contribution au dialogue social dues au titre du régime spécial des marins. L’article 16 de la loi de financement pour la sécurité sociale pour 2016 confie à une Urssaf, désignée par le directeur de l’Acoss, la compétence concernant le recouvrement et le contrôle des cotisations. A partir du 1er janvier 2017, c’est donc l’Urssaf de Poitou-Charentes qui est compétente pour assurer les missions liées au recouvrement assuré par la Cmaf jusqu’à cette date.
 
 <!-- p. 147 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 La mesure envisagée viendrait donc compléter ce dispositif en centralisant l’intégralité du recouvrement (excepté pour les COM) auprès d’un organisme spécialisé ayant déjà une connaissance de cette population afin d’approfondir la démarche dans une finalité de simplification et de lisibilité pour les cotisants, tout en garantissant ainsi une expertise adéquate dans le traitement des règles spécifiques du régime.
 
@@ -4639,7 +4511,6 @@ L’intitulé d’un poste doit donner du sens à la fonction, et permettre d’
 La loi sera modifiée afin de prévoir un transfert au 1er janvier 2019 au CSPTI des actifs et passifs attachés aux régimes complémentaires vieillesse et invalidité-décès des travailleurs indépendants.
 
 <!-- p. 148 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 ### 3. Justification de la place en loi de financement de la sécurité sociale
 
@@ -4682,7 +4553,6 @@ L’organisation du code de la sécurité sociale est améliorée en dissociant 
 ##### Aucune.
 
 <!-- p. 149 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- tableau id=p149-t087 pages=149 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
@@ -4730,7 +4600,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 150 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 #### Impact sur les personnes en situation de handicap
 
@@ -4777,7 +4646,6 @@ Sans objet.
 Les relations financières de l’ACOSS avec d’autres organismes seront suivies par un indicateur des programmes de qualité et d’efficience (PQE), annexés au PLFSS, relatif aux conditions de financement de l’agence centrale.
 
 <!-- p. 151 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- tableau id=p151-t088 pages=151 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -4794,7 +4662,6 @@ Les relations financières de l’ACOSS avec d’autres organismes seront suivie
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 Le directeur et le directeur comptable et financier d’un organisme de sécurité sociale conçoivent et mettent en place conjointement un plan de contrôle interne dont l'objet est d'assurer la maîtrise des risques de toute nature, notamment financiers, inhérents aux missions confiées à cet organisme. Ils élaborent et mettent en œuvre les plans d’action permettant de remédier aux déficiences constatées et d’améliorer l’efficience de la gestion des missions de leurs organismes.
 
@@ -4833,7 +4700,6 @@ Le directeur comptable et financier établit, sur la base des résultats des op�
 L'agent comptable Le directeur comptable et financier est personnellement et pécuniairement responsable des opérations effectuées, à l'exception de celles faites sur réquisition régulière du directeur de l'organisme. La réquisition a pour effet de transférer la responsabilité au directeur.
 
 <!-- p. 153 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- tableau id=p153-t051 pages=153 -->
 | Avant d'être installé, l'agent comptable doit fournir en garantie un cautionnement. Les opérations et les contrôles dont il assume la responsabilité sont précisés par décret. Ce décret précise également les conséquences de la mise en oeuvre des articles L. 122-6, L. 122-7, L. 122-8, L. 122-9 et L. 611-11 sur la responsabilité des agents comptables concernés. | La responsabilité personnelle et pécuniaire de l'agent comptable du directeur comptable et financier se trouve engagée dès lors qu'un déficit ou un manquant en deniers ou en valeurs a été constaté, qu'un encaissement n'a pas été effectué, qu'une dépense a été indûment payée ou que, du fait de l'agent comptable du directeur comptabler et financier, l'organisme a dû procéder à l'indemnisation d'un autre organisme ou d'un tiers. Si le préjudice financier est reconnu imputable à un cas de force majeure par l'autorité compétente, la responsabilité pécuniaire de l'agent comptable du directeur comptable et financier ne peut être engagée. Avant d'être installé, l'agent comptable le directeur comptable et financier doit fournir en garantie un cautionnement. Les opérations et les contrôles dont il assume la responsabilité sont précisés par décret. Ce décret précise également les conséquences de la mise en oeuvre des articles L. 122-6, L. 122-7, L. 122-8, L. 122-9 et L. 611-11 sur la responsabilité des agents comptables directeurs comptables et financiers concernés. |
@@ -4845,7 +4711,6 @@ L'agent comptable Le directeur comptable et financier est personnellement et pé
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 d'Etat.
 
@@ -4904,7 +4769,6 @@ La Caisse nationale de l'assurance maladie gère les branches mentionnées aux 1
 8° De gérer les fonds mentionnés aux articles L. 221-1-1, L. 221-1-2 et L. 221-1-3. Elle établit les comptes de ces fonds, lesquels sont combinés au sein du périmètre couvert par les états financiers mentionnés au 1° bis du présent article ;
 
 <!-- p. 155 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 organisent le travail en équipe entre professionnels de santé ;
 
@@ -4957,7 +4821,6 @@ La Caisse nationale d'assurance vieillesse gère la branche mentionnée au 3° d
 5° De proposer, par l'intermédiaire de son conseil d'administration, toute mesure, notamment dans le cadre de l'élaboration du projet de loi de financement de la sécurité sociale, qui lui paraît nécessaire pour garantir dans la durée l'équilibre financier de l'assurance vieillesse
 
 <!-- p. 156 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- tableau id=p156-t051 pages=156 -->
 | Les propositions et les avis qu'elle émet sont rendus publics | du régime général. Les propositions et les avis qu'elle émet sont rendus publics |
@@ -4967,7 +4830,6 @@ La Caisse nationale d'assurance vieillesse gère la branche mentionnée au 3° d
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- tableau id=p157-t051 pages=157-158 -->
 | Article L. 225-1-1 actuel | Article L. 225-1-1 modifié |
@@ -4980,10 +4842,8 @@ La Caisse nationale d'assurance vieillesse gère la branche mentionnée au 3° d
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 <!-- p. 159 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 engagements qui en découlent et les autorisations de prélèvement et de versement données aux caisses du régime social des indépendants. Ces dispositions s'appliquent sans préjudice de l'exercice des activités mentionnées au deuxième alinéa du 2° du présent XVI et du suivi, en 2018 et en 2019, dans les comptes des caisses déléguées pour la sécurité sociale des travailleurs indépendants, des opérations afférentes aux éléments mentionnés ci-dessus. Ces opérations peuvent être directement combinées par les caisses nationales chargées de la gestion des différentes branches du régime général ;
 
@@ -5006,7 +4866,6 @@ Les conditions dans lesquelles s'opèrent ces transferts font l'objet de convent
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: Article 18 - Efficience de la gestion financière des organismes de sécurité sociale -->
 
 223-1 du code de la sécurité sociale attribuent à la caisse de sécurité sociale de Mayotte les dotations dont elle doit disposer pour couvrir les dépenses de chacun desdits régimes au titre de l'exercice, après déduction des recettes de cotisations et contributions sociales de ces mêmes régimes au titre du même exercice.
 
@@ -5077,7 +4936,6 @@ Parallèlement, certains dispositifs sont modifiés afin de tenir compte des all
 -taux de cotisations dans les régimes spéciaux.
 
 <!-- p. 162 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 Les pertes relatives à la bascule de ces populations spécifiques dans le champ des allègements généraux donnent lieu à une compensation à la sécurité sociale par augmentation de la fraction du produit de TVA affectée à la sécurité sociale pour l’ensemble des dispositifs qui étaient compensés jusqu’en 2018. Il s’agit d’opérations de périmètre du budget général vers la sécurité sociale. En cas de surcoût lié à la bascule d’un dispositif anciennement compensé, c’est-à-dire une dépense publique supplémentaire, ce surcoût est également compensé et inclus dans la fractionde TVA.
 
@@ -5110,7 +4968,6 @@ Dans l’attente de l’avancement des travaux sur la révision constitutionnell
 Enfin, il est préconisé de rationaliser les recettes fiscales de la sécurité sociale, en restituant à l’Etat l’ensemble des recettes qui ne sont ni des cotisations sociales ou de la CSG, ni des recettes visant à se substituer à des cotisations, ni des taxes comportementales ou constitutives de leviers directs sur les politiques de sécurité sociale. L’ensemble des recettes qui seraient réaffectées au budget de l’Etat seraient compensées par affectation de TVA.
 
 <!-- p. 163 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 #### Un financement du FIR par la CNSA trop rigide
 
@@ -5147,7 +5004,6 @@ L’exonération totale de cotisations salariales d’assurance chômage a vocat
 [^1]: 1 Article 54 de la loi n°2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel, qui a modifié le financement de l’assurance-chômage défini à l’article L. 5422-9 du code du travail.
 
 <!-- p. 164 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 - Le transfert de recettes à la Caisse d’amortissement de la dette sociale
 
@@ -5195,7 +5051,6 @@ Décomposition de la fraction de TVA affectée à la sécurité sociale (source 
 [^5]: 5 000,00
 
 <!-- p. 165 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 - La compensation des pertes de recettes de la branche vieillesse
 
@@ -5230,7 +5085,6 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallè
 La mesure relève de la seule compétence de la France. Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simple coordination des législations des États membres. Les règles européennes de coordination ne mettent pas en œuvre une harmonisation des régimes nationaux de sécurité sociale. Les États membres demeurent souverains pour organiser leurs systèmes de sécurité sociale.
 
 <!-- p. 166 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 #### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -5253,7 +5107,6 @@ Section 5 du chapitre 5 du titre 4 du libre 2 du code de la sécurité sociale
 Sans objet pour des dispositions financières générales.
 
 <!-- p. 167 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 ## IV. Evaluation des impacts
 
@@ -5300,7 +5153,6 @@ Néant
 Néant
 
 <!-- p. 168 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 #### c) impacts sur l’environnement
 
@@ -5341,7 +5193,6 @@ Néant
 Il n’existe pas de dispositif particulier de suivi. Cette mesure n’est pas couverte par un programme de qualité et d’efficience.
 
 <!-- p. 169 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p169-t090 pages=169 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -5355,7 +5206,6 @@ Il n’existe pas de dispositif particulier de suivi. Cette mesure n’est pas c
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 ;
 
@@ -5406,7 +5256,6 @@ f) A la Caisse nationale de solidarité pour l’autonomie pour les contribution
 ###### 3° bis Le produit des contributions mentionnées au 2° du I de l’article L. 136-8 est versé :
 
 <!-- p. 171 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p171-t051 pages=171 -->
 | 4° La fraction du produit de la taxe mentionnée au b de l'article 1001 du code général des impôts est affectée à la branche mentionnée au 4° de l'article L. 200-2 ; 5° Le produit des contributions mentionnées aux articles L. 137-14, L. 137-18 et L. 137-19 et au deuxième alinéa de l'article L. 137-24 est affecté à la branche mentionnée au 4° de l'article L. 200-2 ; 6° Le produit du droit de licence sur la rémunération des débitants de tabacs mentionné à l'article 568 du code général des impôts est versé à la branche mentionnée au même 1° ; 7° Le produit du droit de consommation sur les tabacs mentionné à l'article 575 du code général des impôts est versé : a) A la branche mentionnée au 1° de l'article L. 200-2 du présent code, pour une fraction correspondant à 99,56 % ; b) Au régime d'allocations viagères des gérants de débits de tabac, pour une fraction correspondant à 0,44 %. 8° Le produit de la taxe mentionnée au I de l'article L. 862-4 perçue au titre des contrats mentionnés au II bis du même article L. 862-4 est affecté au fonds mentionné à l'article L. 862-1. Le produit de cette même taxe perçue au titre des contrats mentionnés au II de l'article L. 862-4 est affecté au fonds mentionné à l'article L. 862-1 à hauteur de l'écart entre ses charges et ses autres produits, selon des modalités fixées par arrêté du ministre chargé de la sécurité sociale. Le solde du produit de la taxe est affecté à la branche mentionnée au 1° de l'article L. 200-2. L'Agence centrale des organismes de sécurité sociale est chargée de centraliser et de répartir entre leurs affectataires le produit des taxes et des impôts mentionnés au présent article. La répartition entre les affectataires est effectuée en appliquant les fractions définies au présent article pour leur valeur en vigueur à la date du fait générateur de ces taxes et impôts. | a) Au fonds mentionné à l'article L. 135-1, pour la part correspondant à un taux de 8,6 % ; b) A la Caisse d'amortissement de la dette sociale, pour la part correspondant à un taux de 0,60 % ; 3° ter Le produit de la contribution mentionnée au III de l'article L. 136-7-1 est ainsi réparti : a) A la branche mentionné au 4° de l'article L. 200-2 pour 18 % ; b) A la branche mentionné au 1° de l'article L. 200-2 pour 82 %. » ; 4° La fraction du produit de la taxe mentionnée au b de l'article 1001 du code général des impôts est affectée à la branche mentionnée au 4° de l'article L. 200-2 ; 5° Le produit des contributions mentionnées aux articles L. 137-14, L. 137-18 et L. 137-19 et au deuxième alinéa de l'article L. 137-24 est affecté à la branche mentionnée au 4° de l'article L. 200-2 ; 6° Le produit du droit de licence sur la rémunération des débitants de tabacs mentionné à l'article 568 du code général des impôts est versé à la branche mentionnée au même 1° ; 7° Le produit du droit de consommation sur les tabacs mentionné à l'article 575 du code général des impôts est versé : a) A la branche mentionnée au 1° de l'article L. 200-2 du présent code, pour une fraction correspondant à 99,56 % ; b) Au régime d'allocations viagères des gérants de débits de tabac, pour une fraction correspondant à 0,44 %. 8° Le produit de la taxe mentionnée au I de l'article L. 862-4 perçue au titre des contrats mentionnés au II bis du même article L. 862-4 est affecté au fonds mentionné à l'article L. 862-1. Le produit de cette même taxe perçue au titre des contrats mentionnés au II de l'article L. 862-4 est affecté au fonds mentionné à l'article L. 862-1 à hauteur de l'écart entre ses charges et ses autres produits, selon des modalités fixées par arrêté du ministre chargé de la sécurité sociale. Le solde du produit de la taxe est affecté à la branche mentionnée au 1° de l'article L. 200-2. L'Agence centrale des organismes de sécurité sociale est chargée de centraliser et de répartir entre leurs affectataires le produit des taxes et des impôts mentionnés au présent article. La répartition entre les affectataires est effectuée en appliquant les fractions définies au présent article pour leur valeur en vigueur à la date du fait générateur de ces taxes et impôts. |
@@ -5416,7 +5265,6 @@ f) A la Caisse nationale de solidarité pour l’autonomie pour les contribution
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p172-t051 pages=172 -->
 | et L. 245-15 ; | L. 245-15 ; Les recettes du fonds sont constituées par une fraction du produit de la contribution sociale généralisée, dans les conditions prévues à l’article L. 131-8. |
@@ -5428,7 +5276,6 @@ f) A la Caisse nationale de solidarité pour l’autonomie pour les contribution
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 1° Sont assujetties à la contribution au taux de 6,2 % les allocations de chômage ainsi que les indemnités et allocations mentionnées au 7° du II de l'article L. 136-2 ;
 
@@ -5489,7 +5336,6 @@ Les seuils mentionnés au présent III sont revalorisés au 1er janvier de chaqu
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p174-t051 pages=174-175 -->
 | 5° A la Caisse d'amortissement de la dette sociale instituée par l'ordonnance n° 96-50 du 24 janvier 1996 relative au remboursement de la dette sociale, pour la part correspondant au taux de 0,60 %, à l'exception de la contribution mentionnée au 3° du I pour laquelle le taux est fixé à 0,30 %. IV bis.-Le produit des contributions mentionnées au 2° du I est versé : 1° Au fonds mentionné à l'article L. 135-1, pour la part correspondant à un taux de 9,3 % ; 2° A la Caisse d'amortissement de la dette sociale, pour la part correspondant à un taux de 0,60 %. V.-Le produit de la contribution mentionnée au III de l'article L. 136-7-1 est ainsi réparti : 1° A la Caisse nationale des allocations familiales, pour 18 % ; 2° Abrogé ; 3° Abrogé ; 4° A la Caisse nationale de l'assurance maladie, pour 82 %. VI.-1. L'Agence centrale des organismes de sécurité sociale est chargée de centraliser et de répartir le produit de la contribution mentionnée au présent chapitre, dans les conditions prévues au présent article. 2. Il en est de même pour les produits recouvrés simultanément aux contributions mentionnées aux articles L. 136-6 et L. 136-7 et pour les produits mentionnés aux I et III de l'article 18 de l'ordonnance n° 96-50 du 24 janvier 1996 précitée. 3. Pour l'application du présent VI, le montant global des contributions et prélèvements sociaux mentionnés à l'article L. 138-21 qui est reversé par l'Etat à l'agence est réparti entre les affectataires de ces contributions et prélèvements au prorata des taux des contributions et prélèvements qui leur sont affectés à la date de leur fait générateur. | 5° A la Caisse d'amortissement de la dette sociale instituée par l'ordonnance n° 96-50 du 24 janvier 1996 relative au remboursement de la dette sociale, pour la part correspondant au taux de 0,60 %, à l'exception de la contribution mentionnée au 3° du I pour laquelle le taux est fixé à 0,30 %. IV bis.-Le produit des contributions mentionnées au 2° du I est versé : 1° Au fonds mentionné à l'article L. 135-1, pour la part correspondant à un taux de 9,3 % ; 2° A la Caisse d'amortissement de la dette sociale, pour la part correspondant à un taux de 0,60 %. V.-Le produit de la contribution mentionnée au III de l'article L. 136-7-1 est ainsi réparti : 1° A la Caisse nationale des allocations familiales, pour 18 % ; 2° Abrogé ; 3° Abrogé ; 4° A la Caisse nationale de l'assurance maladie, pour 82 %. VI.-1. L'Agence centrale des organismes de sécurité sociale est chargée de centraliser et de répartir le produit de la contribution mentionnée au présent chapitre, dans les conditions prévues au présent article, et à l’article L. 131-8. 2. Il en est de même pour les produits recouvrés simultanément aux contributions mentionnées aux articles L. 136-6 et L. 136-7 et pour les produits mentionnés aux I et III de l'article 18 de l'ordonnance n° 96-50 du 24 janvier 1996 précitée. 3. Pour l'application du présent VI, le montant global des contributions et prélèvements sociaux mentionnés à l'article L. 138-21 qui est reversé par l'Etat à l'agence est réparti entre les affectataires de ces contributions et prélèvements au prorata des taux des contributions et prélèvements qui leur sont affectés à la date de leur fait générateur. |
@@ -5509,10 +5355,8 @@ Les seuils mentionnés au présent III sont revalorisés au 1er janvier de chaqu
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- p. 176 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 dernière année, définis au IV de l'article 1417 du code général des impôts, est supérieur ou égal au seuil mentionné au 2° du III de l'article L. 136-8 du code de la sécurité sociale. Elle est recouvrée et contrôlée selon les règles, garanties et sanctions mentionnées pour les mêmes revenus à l'article L. 136-5 du même code.
 
@@ -5554,7 +5398,6 @@ I.-Une section consacrée au financement des établissements ou services sociaux
 \1. La première sous-section est relative aux établissements et services mentionnés aux 1° et 4° de l'article L. 314-3-1 et à ceux du 2° du même article qui accueillent principalement des personnes handicapées, ainsi qu'aux groupes d'entraide mutuelle mentionnés aux articles L. 114-1-1 et L. 114-3. Elle retrace :
 
 <!-- p. 177 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 a) En ressources, une fraction au moins égale à 10 % et au plus égale à 14 % du produit des contributions visées aux 1° et 2° de l'article L. 14-10-4, 6,6 % du produit de la contribution mentionnée au 1° bis du même article L. 14-10-4 ainsi que la part de la contribution des régimes d'assurance maladie, mentionnée au deuxième alinéa du I de l'article L. 314-3, qui est destinée au financement de ces établissements ou services ;
 
@@ -5605,7 +5448,6 @@ La dotation versée à l'agence mentionnée à l'article L. 6113-10 du code de l
 ###### II.-Une section consacrée à la prestation d'allocation
 
 <!-- p. 178 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 \1. Elle retrace :
 
@@ -5664,7 +5506,6 @@ Elle retrace également en charges la subvention mentionnée à l'avant-dernier 
 Sont également retracées en charges les subventions dues à la Caisse nationale d'allocations familiales en application de l'article L. 381-1 du code de la sécurité sociale, lorsque la personne aidée est une personne
 
 <!-- p. 179 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 Avant imputation des contributions aux sections mentionnées aux V et VI, l'ensemble des ressources destinées aux personnes handicapées, soit au titre des établissements et services financés par la sous-section mentionnée au 1 du I, soit au titre de la présente section, doit totaliser 40 % du produit des contributions visées aux 1° et 2° de l'article L. 14-10-4.
 
@@ -5703,7 +5544,6 @@ La Caisse nationale de solidarité pour l'autonomie peut déléguer une partie d
 V.-Une section consacrée au financement des autres dépenses en faveur des personnes handicapées et des personnes âgées dépendantes, qui retrace le financement des autres actions qui entrent dans le champ de compétence de la caisse, au titre desquelles notamment les dépenses d'animation et de prévention, les domaines d'action de la caisse :
 
 <!-- p. 180 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 a) Pour les personnes âgées, ces charges, qui comprennent notamment des concours versés aux départements pour les actions de prévention prévues, respectivement, aux mêmes 1°, 2°, 4° et 6°, pour des montants fixés annuellement par arrêté des ministres chargés de l'action sociale, de la sécurité sociale et du budget, sont retracées dans une sous-section spécifique abondée par une fraction au moins égale à 23,9 % du produit de la contribution mentionnée au 1° bis de l'article L. 14-10-4, ainsi que par une fraction des ressources prévues au a du 2 du I du présent article, fixées par le même arrêté ;
 
@@ -5750,7 +5590,6 @@ b) En charges, le financement des opérations mentionnées au a de l'article L. 
 VIII. – Les sections mentionnées aux IV et V peuvent contribuer au financement du fonds prévu à l’article L. 1435-8 du code de la santé publique pour le soutien à des actions, des expérimentations, des dispositifs ou des structures qui participent à la prise en charge des personnes âgées et handicapées.
 
 <!-- p. 181 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p181-t051 pages=181 -->
 | Code général des impôts | Code général des impôts |
@@ -5768,7 +5607,6 @@ VIII. – Les sections mentionnées aux IV et V peuvent contribuer au financemen
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p182-t051 pages=182 -->
 | Article 1600-0-S actuel |  |
@@ -5780,7 +5618,6 @@ VIII. – Les sections mentionnées aux IV et V peuvent contribuer au financemen
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 <!-- tableau id=p183-t051 pages=183 -->
 | 13° Une dotation de la Caisse nationale de l'assurance maladie destinée à assurer l'équilibre financier de la branche dans les conditions fixées par l'article L. 134-11-1 du code de la sécurité sociale ; 14° Les impôts, taxes et amendes qui sont affectés à la branche ; 15° Toute autre ressource prévue par la loi. | 13° Une dotation de la Caisse nationale de l'assurance maladie destinée à assurer l'équilibre financier de la branche dans les conditions fixées par l'article L. 134-11-1 du code de la sécurité sociale ; 14° Les impôts, taxes et amendes qui sont affectés à la branche ; 15° Toute autre ressource prévue par la loi. |
@@ -5792,7 +5629,6 @@ VIII. – Les sections mentionnées aux IV et V peuvent contribuer au financemen
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: Article 19 – Transfert de recettes entre la sécurité sociale et l’Etat et entre régimes de sécurité sociale -->
 
 ##### M du II de l’article 60 de la loi n° 2016-1917 du
 
@@ -5839,7 +5675,6 @@ Il est proposé d’effectuer une nouvelle et dernière reprise de dette par la 
 -Une reprise de dette nouvelle ne peut avoir pour conséquence d’allonger l’horizon d’apurement de la dette sociale, fixé actuellement à 2024. Cette règle implique que tout nouveau transfert de dette à la CADES soit accompagné des recettes garantissant un apurement en 2024 (cf. décision n° 2010-620 DC du 16 décembre 2010 : « considérant (…) que la loi de financement de la sécurité sociale doit prévoir l'ensemble des ressources affectées au remboursement de la dette sociale jusqu'au terme prévu pour celui-ci ; qu'il appartient au Conseil constitutionnel de vérifier que ces ressources sont suffisantes pour que ce terme ne soit pas dépassé. »). Cette contrainte particulièrement vertueuse du point de vue des finances publiques, oblige à affecter des recettes à l’apurement de la dette, de manière à garantir le remboursement qui est l’objet de la mesure décidée par le législateur et réduisant ainsi automatiquement le niveau d’endettement.
 
 <!-- p. 186 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 -Les recettes affectées à la CADES pour l’apurement de la dette sociale doivent être stables et prévisibles, corollaire de l’obligation mentionnée ci-dessus. De ce point de vue, le Conseil constitutionnel mentionne bien le fait que ces recettes « porte[nt] sur l'ensemble des revenus perçus par les contribuables personnes physiques »1 au titre des conditions de validation de l’affectation d’impositions de toutes natures à la caisse. La fraction de CSG affectée à la CADES peut donc être accrue en contrepartie d’une nouvelle reprise sans risque au regard de la jurisprudence constitutionnelle, et elle constitue même la seule recette de la sécurité sociale susceptible d’être affectée sans risque juridique.
 
@@ -5860,7 +5695,6 @@ NB : l’apurement de la dette restant accumulée à l’ACOSS est réalisé en 
 [^1]: 1 Décision n° 2010-616 DC du 10 novembre 2010 (cons. 3)
 
 <!-- p. 187 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 #### b) Autres options possibles
 
@@ -5903,7 +5737,6 @@ L’article 4 de l’ordonnance n° 96-50 du 24 janvier 1996 relative au rembour
 L’affectation de recettes est néanmoins faite directement dans le code de la sécurité sociale, à l’article L. 131-8 dans sa rédaction résultant du présent projet de loi.
 
 <!-- p. 188 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 #### b) Abrogation de dispositions obsolètes
 
@@ -5957,7 +5790,6 @@ Sans objet
 Sans objet
 
 <!-- p. 189 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -5986,7 +5818,6 @@ Sans objet
 Le suivi de la reprise se fera dans le cadre habituel de tutelle de l’établissement public.
 
 <!-- p. 190 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -6015,7 +5846,6 @@ II ter.-La couverture des déficits cumulés au 31 décembre 2008 des branches m
 Dans le cas où le montant total des déficits cumulés mentionnés à l'alinéa précédent excède 27 milliards d'euros, les transferts sont affectés par priorité à la couverture des déficits les plus anciens et, pour le dernier exercice, dans l'ordre des branches et organismes fixé à l'alinéa précédent.
 
 <!-- p. 191 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 Les montants et les dates des versements correspondants ainsi que, le cas échéant, de la régularisation au vu des montants définitifs des déficits de l'exercice 2008 sont fixés par décret.
 
@@ -6050,7 +5880,6 @@ II sexies. ― La couverture des déficits des exercices 2009 et 2010 de la bran
 II septies.- La couverture des déficits des exercices 2014 à 2018 des branches mentionnées aux 1°, 3° et 4° de l'article L. 200-2 du code de la sécurité sociale et du fonds mentionné à l'article L° 135-1 du même code, déduction faite de la part des déficits des exercices 2014 et 2015 couverte en application du II quinquies du présent article, est assurée par des transferts de la Caisse d'amortissement de la dette sociale à l'Agence centrale des organismes de sécurité sociale dans la limite de 15 milliards d'euros.
 
 <!-- p. 192 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 III.-Dans la limite totale de 3 milliards de francs, la Caisse d'amortissement de la dette sociale verse au cours de l'année 1996 au profit de la Caisse nationale d'assurance maladie et maternité des travailleurs non salariés des professions non agricoles visée à l'article L. 611-1 du code de la sécurité sociale :
 
@@ -6089,7 +5918,6 @@ VI.-La caisse verse le 1er avril 2004 la somme de 1 097 307 635,44 Euros à l'Ag
 VII. ― Sont considérées comme définitives les opérations de produits et de charges dans les comptes clos des branches du régime général et du fonds mentionné à l'article L. 135-1 du code de la sécurité sociale au titre des exercices ayant fait l'objet d'une ou plusieurs mesures de transfert mentionnées au présent article, sous réserve qu'il s'agisse d'opérations réciproques entre ces organismes et qu'aucune disposition législative ne prévoie qu'il s'agit d'acomptes.
 
 <!-- p. 193 -->
-<!-- entete-page: Article 20 - Reprise par la CADES des déficits portés en trésorerie par l’ACOSS -->
 
 <!-- tableau id=p193-t051 pages=193 -->
 | Article 6 actuel | Article 6 modifié |
@@ -6136,7 +5964,6 @@ Une alternative possible aux dispositifs de financement à la qualité via un in
 Dans la vision cible de la réforme de la tarification, des modulations à la qualité interviendront en complément de nouvelles modalités de tarifications, telles que les forfaits pour les pathologies chroniques ou les paiements à l’épisode de soins. Ils ne pourront pas néanmoins à moyen terme couvrir l’ensemble des pathologies et des actes.
 
 <!-- p. 195 -->
-<!-- entete-page: Article 27 - Extension du dispositif de paiement à la qualité des établissements de santé -->
 
 Dans ces conditions, la généralisation d’un financement significatif à la qualité pour l’ensemble des professionnels apparaît indispensable, en complément de ces modulations à la qualité qui porteront sur des pathologies spécifiques et seront introduites progressivement.
 
@@ -6186,7 +6013,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: Article 27 - Extension du dispositif de paiement à la qualité des établissements de santé -->
 
 ## IV. Evaluation des impacts
 
@@ -6239,7 +6065,6 @@ Sans objet
 Modification des chaînes de facturation de l’assurance maladie et implication de différentes administrations dans le cadre du recueil et traitement des indicateurs qualité
 
 <!-- p. 197 -->
-<!-- entete-page: Article 27 - Extension du dispositif de paiement à la qualité des établissements de santé -->
 
 #### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
@@ -6264,7 +6089,6 @@ Sans objet
 Un dispositif de contrôle du contrôle du recueil des indicateurs qualité par les établissements sera mis en place
 
 <!-- p. 198 -->
-<!-- entete-page: Article 27 - Extension du dispositif de paiement à la qualité des établissements de santé -->
 
 <!-- tableau id=p198-t091 pages=198 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -6275,7 +6099,6 @@ Un dispositif de contrôle du contrôle du recueil des indicateurs qualité par 
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: Article 27 - Extension du dispositif de paiement à la qualité des établissements de santé -->
 
 dresse la liste des indicateurs liés à la qualité et la sécurité des soins, fixe les seuils minimaux de résultats requis pour certains indicateurs et prévoit les modalités de calcul de la dotation complémentaire et de la pénalité financière.
 
@@ -6324,7 +6147,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF, de la CNAV et de la ca
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
 <!-- p. 201 -->
-<!-- entete-page: Article 28 - Financement forfaitaire de pathologies chroniques -->
 
 ## III. Aspects juridiques
 
@@ -6374,7 +6196,6 @@ Cet impact de moyen terme est cependant difficile à évaluer, et ce d’autant 
 On peut néanmoins considérer que, dès 2019, la forfaitisation des financements relatifs à certaines activités précédemment financées en T2A permettra de générer une économie pour l’assurance maladie liée au ralentissement de la dynamique de progression de la dépense sur les activités concernées. A titre d’illustration, les dépenses d’assurance maladie consacrées à la prise en charge du diabète et de l’insuffisance rénale chronique ont évolué en moyenne de 2,6% par an pour le diabète et de 2,9% par an pour l’IRC sur la période 2012-2015.
 
 <!-- p. 202 -->
-<!-- entete-page: Article 28 - Financement forfaitaire de pathologies chroniques -->
 
 La dynamique annuelle des dépenses d’hospitalisation sur le champ du diabète et de l’IRC représente un montant de l’ordre de 70 M€. On peut considérer que la mesure proposée permettra, dès 2019, de ralentir cette croissance annuelle de l’ordre de 10%, soit une économie pour l’assurance maladie estimée à 7M€.
 
@@ -6427,7 +6248,6 @@ La mise en place de ces forfaits aura un impact sur les chaines de facturation d
 Sans objet.
 
 <!-- p. 203 -->
-<!-- entete-page: Article 28 - Financement forfaitaire de pathologies chroniques -->
 
 ## V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -6450,7 +6270,6 @@ Sans objet
 Des indicateurs qualité seront mis en place dès 2019, ils devront servir ultérieurement à la modulation des forfaits en fonction des résultats obtenus.
 
 <!-- p. 204 -->
-<!-- entete-page: Article 28 - Financement forfaitaire de pathologies chroniques -->
 
 <!-- tableau id=p204-t091 pages=204-205 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -6468,7 +6287,6 @@ Des indicateurs qualité seront mis en place dès 2019, ils devront servir ulté
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: Article 28 - Financement forfaitaire de pathologies chroniques -->
 
 <!-- p. 206 -->
 
@@ -6517,7 +6335,6 @@ Au total, ce sont donc près de 370 porteurs de projets potentiels qui se sont d
 Les dérogations ouvertes en LFSS pour 2018 visaient cependant essentiellement à promouvoir des modes de financement innovants (financement à l’épisode de soins, paiement en équipes de professionnels…).
 
 <!-- p. 207 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 La concrétisation de la stratégie de transformation du système de santé, annoncée par le Président de la république le 18 septembre, nécessite d’amplifier dès à présent la portée de ces expérimentations  pour permettre aux acteurs qui le souhaitent de s’engager plus franchement dans la transformation de leurs organisations.
 
@@ -6556,7 +6373,6 @@ Le premier frein concerne le statut de la SISA (société interprofessionnelle d
 Cette mesure permet, dans un cadre expérimental, de rémunérer directement la structure pour des activités de prise en charge sanitaire, médico-sociale ou sociale réalisées en équipe. L’expérimentation de paiement en équipe de professionnels de santé en ville (PEPS) est, à titre d’exemple, prévue dès 2019 et s’appuiera sur la dérogation aux articles L. 4041-2 et L. 4042-1 du code de la santé publique encadrant la SISA (pour rémunérer forfaitairement une équipe de professionnels de santé pour le suivi de patients). Il est ainsi nécessaire, dans ce cas, de déroger au cadre actuel de la SISA, et d’élargir son objet. La plupart des candidatures remontées dans le cadre de l’appel à manifestation d’intérêt relatif à l’expérimentation PEPS, publié en mai, s’appuient d’ores et déjà sur des SISA et la dérogation sera indispensable à la mise en œuvre effective des nouveaux modes de rémunération.
 
 <!-- p. 208 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 Ces missions nouvelles des SISA engendreront des dépenses nouvelles pour l’assurance maladie à court terme, mais en permettant des économies à long terme en favorisant le travail en équipe, la libération  du temps médical et l’organisation intégrée des soins.
 
@@ -6583,7 +6399,6 @@ Le transport de patient est, dans certains cas, pris en charge par les établiss
 L’activité libérale des praticiens hospitaliers est soumise à plusieurs conditions dont celle que cette activité s’exerce exclusivement au sein des établissements dans lesquels les praticiens ont été nommés (L. 6154-2 du code de la santé publique).  Il est  proposé de déroger à cette condition pour permettre la réalisation d’une activité libérale « hors les murs » (cabinet de ville, MSP) permettant ainsi d’assurer une présence médicale minimum dans certaines zones / spécialités. La mise en œuvre de cette dérogation pourrait être limitée aux zones sous-denses et conditionnée au respect des tarifs opposables pour garantir l’accessibilité financière de l’activité proposée.
 
 <!-- p. 209 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 Cette évolution permettrait de répondre à une offre de soins non satisfaite à l’heure actuelle sur le territoire et devrait donc se traduire par une nouvelle dépense de prestations à la charge de l’assurance maladie.
 
@@ -6630,7 +6445,6 @@ Modification de l’article L. 162-31-1 du code de la sécurité sociale issu de
 Sans objet.
 
 <!-- p. 210 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 <!-- tableau id=p210-t087 pages=210 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre-mer
@@ -6682,7 +6496,6 @@ P pour impact financier en année pleine et R pour impact en année réelle
 Cette mesure renforcera l’attractivité du dispositif de l’article 51 et permettra d’augmenter le nombre de projets expérimentaux accompagnés dans ce cadre et d’en étendre la portée.
 
 <!-- p. 211 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 #### b) impacts sociaux
 
@@ -6741,7 +6554,6 @@ Evaluation prévue dans chaque cahier des charges des expérimentations.
 Rapport annuel au Parlement prévu par l’article L. 162-31-1 CSS.
 
 <!-- p. 212 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 <!-- tableau id=p212-t083 pages=212 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -6752,7 +6564,6 @@ Rapport annuel au Parlement prévu par l’article L. 162-31-1 CSS.
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 26, L. 162-26-1, L. 162-32-1, L. 165-1, L. 174-1, L. 322-5 et L. 322-5-2 du présent code et aux III, V et VI de l'article 78 de la loi n° 2015-1702 du 21 décembre 2015 de financement de la sécurité sociale pour 2016, en tant qu'ils concernent les tarifs, honoraires, rémunérations et frais accessoires dus aux établissements de santé, centres de santé, professionnels de santé, prestataires de transports sanitaires ou entreprises de taxi ;
 
@@ -6797,7 +6608,6 @@ f) Les articles L. 6154-2 et L. 6154-3, afin de permettre, dans les zones caract
 ###### g) Les articles L. 4041-2 et L. 4042-1, afin de permettre à des sociétés interprofessionnelles de
 
 <!-- p. 214 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 3° Aux règles de tarification applicables aux établissements et services mentionnés à l'article L. 312-1 du code de l'action sociale et des familles.
 
@@ -6830,7 +6640,6 @@ IV.-  Pour les expérimentations mentionnées au I dérogeant à une ou plusieur
 ###### Les expérimentations mentionnées au I dérogeant à une ou plusieurs règles rappelées en II et comportant
 
 <!-- p. 215 -->
-<!-- entete-page: Article 29 - Amplifier la portée du dispositif d’innovation du système de santé (art. 51 LFSS 2018) -->
 
 IV.-Les professionnels intervenant dans le cadre d'une expérimentation prévue au présent article sont réputés appartenir à des équipes de soins, au sens de l'article L. 1110-12 du code de la santé publique.
 
@@ -6885,7 +6694,6 @@ Les taux de cotisations et contributions sociales présentés sous la forme d’
 Seront donc inclus : la contribution sociale généralisé (CSG), la contribution à la réduction de la dette sociale (CRDS), la cotisation d’assurance maladie, la cotisation d’allocations familiales, les cotisations d’assurance vieillesse de base et complémentaire, la cotisation du régime de prestation complémentaire vieillesse (PCV, anciennement « avantage social vieillesse » – ASV), contribution à la formation professionnelle, le cas échéant après prise en charge de certaines cotisations par l’assurance maladie. Un décret précisera le niveau de ce taux global.
 
 <!-- p. 217 -->
-<!-- entete-page: Article 30 - Simplification de l’exercice libéral à titre accessoire pour les médecins remplaçants (régime simplifié des professions médicales) -->
 
 #### Modalités déclaratives
 
@@ -6936,7 +6744,6 @@ Codifié dans un nouvel article L. 642-4-2.
 Aucun article n’est abrogé.
 
 <!-- p. 218 -->
-<!-- entete-page: Article 30 - Simplification de l’exercice libéral à titre accessoire pour les médecins remplaçants (régime simplifié des professions médicales) -->
 
 <!-- tableau id=p218-t071 pages=218 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
@@ -7000,7 +6807,6 @@ Ce coût pour l’assurance maladie est mécaniquement lié à une augmentation 
 ##### P pour impact financier en année pleine et R pour impact en année réelle
 
 <!-- p. 219 -->
-<!-- entete-page: Article 30 - Simplification de l’exercice libéral à titre accessoire pour les médecins remplaçants (régime simplifié des professions médicales) -->
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -7057,7 +6863,6 @@ Un décret d’application sera pris pour une application de la mesure au 1er ja
 Campagne d’information URSSAF et CNAM.
 
 <!-- p. 220 -->
-<!-- entete-page: Article 30 - Simplification de l’exercice libéral à titre accessoire pour les médecins remplaçants (régime simplifié des professions médicales) -->
 
 <!-- tableau id=p220-t090 pages=220-221 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -7073,7 +6878,6 @@ Campagne d’information URSSAF et CNAM.
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: Article 30 - Simplification de l’exercice libéral à titre accessoire pour les médecins remplaçants (régime simplifié des professions médicales) -->
 
 <!-- p. 222 -->
 
@@ -7108,7 +6912,6 @@ La SISA devenant une « société exerçante » au regard de l’activité des A
 Pour clarifier la situation et éviter cet écueil qui pourrait avoir des conséquences au regard de l’attractivité des maisons de santé pour les AMPA concernés, la mesure prévoit que, à l’instar des autres professionnels de santé associés de la SISA, l’activité professionnelles des AMPA libéraux exercée à titre personnel ne constitue pas une recette de la société. Ils continueront donc à facturer en leur nom propre, s’ils exercent en libéral.
 
 <!-- p. 223 -->
-<!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 
 - Le financement de l’activité : facturation par la SISA à l’assurance maladie au titre de l’activité des AMPA salariés
 
@@ -7157,7 +6960,6 @@ La mesure relève de la seule compétence de la France.
 Il n’existe pas de règlements ou de jurisprudences s’appliquant spécifiquement à ce sujet et que d’une manière générale la mesure n’est pas contraire aux règles fixées par les traités ou en découlant.
 
 <!-- p. 224 -->
-<!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 
 ### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -7219,7 +7021,6 @@ Coût ou moindre recette (signe -)
 P pour impact financier en année pleine et R pour impact en année réelle
 
 <!-- p. 225 -->
-<!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -7274,7 +7075,6 @@ Sans objet
 A définir
 
 <!-- p. 226 -->
-<!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 
 #### c) Modalités d’information des assurés ou cotisants
 
@@ -7285,7 +7085,6 @@ A définir
 L’activité des AMPA sera recueillie par les bases de l’assurance maladie.
 
 <!-- p. 227 -->
-<!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 
 <!-- tableau id=p227-t090 pages=227 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -7301,7 +7100,6 @@ L’activité des AMPA sera recueillie par les bases de l’assurance maladie.
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: Article 31 – Etendre l’objet des Sociétés Interprofessionnelles de Soins Ambulatoires (SISA) aux pratiques avancées -->
 
 ##### Code de la sécurité sociale
 
@@ -7342,7 +7140,6 @@ Pour continuer d’approfondir la coordination entre les acteurs du système de 
 Enfin, la mesure permet de maintenir la certificiation des logiciels par la Haute Autorité de santé, sur une base volontaire, et s’accompagne d’une obligation pour les éditeurs de mise à jour de certaines fonctionnalités dans des délais précisés. Une pénalité en cas de manquement à cette certification est introduite. Il s’agit ainsi de s’assurer que les outils des professionnels de santé demeurent à jour des nouvelles fonctionnalités. En parallèle, la mesure conduit à revoir les incitations à recourir à ces logiciels d’aide à la prescription et à la dispensation pour les médecins et les pharmaciens, en confiant aux partenaires conventionnels le soin de prendre en compte cette priorité comme un engagement fort dans l’exercice de leur pratique parmi les critères de la rémunération pour objectif de santé publique.
 
 <!-- p. 230 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 #### b) Autres options possibles
 
@@ -7383,7 +7180,6 @@ La mesure est compatible avec le droit européen. Notamment, elle permet de pren
 Non applicable
 
 <!-- p. 231 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 <!-- tableau id=p231-t087 pages=231 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
@@ -7418,7 +7214,6 @@ Enfin, la transmission d’information de l’assurance maladie vers les profess
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -7473,7 +7268,6 @@ Décret en Conseil d’Etat sur la procédure de pénalité financière applicab
 La mise à disposition des professionnels des informations relatives à leurs patients par l’assurance maladie devra être construite progressivement via des outils dématérialisés à faire évoluer progressivement.
 
 <!-- p. 233 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 #### Modalités d’information des assurés ou cotisants
 
@@ -7484,7 +7278,6 @@ Sans objet.
 La mesure fera l’objet d’un suivi dans le cadre du suivi de l’ONDAM.
 
 <!-- p. 234 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -7517,7 +7310,6 @@ Elle garantit que ces logiciels informent les prescripteurs des conditions spéc
 III. ― La Haute Autorité de santé établit la procédure de certification des logiciels d'aide à la dispensation. Elle garantit que ces logiciels assurent la traduction des principes actifs des médicaments selon leur dénomination commune internationale recommandée par l'Organisation mondiale de la santé ou, à défaut, leur dénomination dans la pharmacopée européenne ou française. Cette procédure comprend également la certification des fonctions relatives à la délivrance des dispositifs médicaux
 
 <!-- p. 235 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 Cette procédure de certification participe à l'amélioration des pratiques de dispensation officinale ou de dispensation par les pharmacies à usage intérieur. Elle garantit la conformité des logiciels d'aide à la dispensation à des exigences minimales en termes de sécurité, de conformité et d'efficience de la dispensation et de la délivrance des dispositifs médicaux et des prestations qui leur sont associées.
 
@@ -7549,7 +7341,6 @@ Ces certifications peuvent être demandées par les éditeurs sont rendues oblig
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 <!-- tableau id=p236-t054 pages=236 -->
 |  | l’article L. 213-1 désignés par le directeur de l’Agence centrale des organismes de sécurité sociale. Les articles L. 137-3 et L. 137-4 sont applicables au recouvrement de la pénalité. Son produit est affecté à la Caisse nationale de l’assurance maladie. En cas de manquement répété à ses engagements, les logiciels concernés peuvent perdre leur certification. |
@@ -7561,7 +7352,6 @@ Ces certifications peuvent être demandées par les éditeurs sont rendues oblig
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 <!-- tableau id=p237-t054 pages=237-238 -->
 | 2° bis Le cas échéant, les conditions tendant à éviter à l'assuré social de payer directement les honoraires aux médecins ; 3° (…) 21° Le cas échéant, le montant et les conditions d'attribution d'une aide à l'utilisation ou à l'acquisition d'un logiciel d'aide à la prescription certifié suivant la procédure prévue à l'article L. 161-38 ; 22° Le cas échéant, des engagements individualisés et la contrepartie financière associée. Ces engagements peuvent porter sur la prescription, la participation à des actions de dépistage, de prévention, la prise en charge de patients atteints de pathologies chroniques, des actions destinées à favoriser la continuité et la coordination des soins, ainsi que toute action d'amélioration des pratiques, de formation et d'information des professionnels. Ces engagements sont distincts de ceux prévus au 23. La contrepartie financière est fonction de l'atteinte des objectifs par le professionnel de santé. Ces engagements et cette contrepartie peuvent être révisés durant la période conventionnelle par les instances conventionnelles compétentes. Ces révisions sont mises en œuvre par décision du directeur général de l'Union nationale des caisses d'assurance maladie ; (…) | 2° bis Le cas échéant, les conditions tendant à éviter à l'assuré social de payer directement les honoraires aux médecins ; (…) 21° Le cas échéant, le montant et les conditions d'attribution d'une aide à l'utilisation ou à l'acquisition d'un logiciel d'aide à la prescription certifié suivant la procédure prévue à l'article L. 161-38 ; 22° Le cas échéant, des engagements individualisés et la contrepartie financière associée. Ces engagements peuvent porter sur la prescription, l’utilisation d’un logiciel d’aide à la prescription certifié suivant la procédure prévue à l'article L. 161-38, la participation à des actions de dépistage, de prévention, la prise en charge de patients atteints de pathologies chroniques, des actions destinées à favoriser la continuité et la coordination des soins, ainsi que toute action d'amélioration des pratiques, de formation et d'information des professionnels. Ces engagements sont distincts de ceux prévus au 23. La contrepartie financière est fonction de l'atteinte des objectifs par le professionnel de santé. Ces engagements et cette contrepartie peuvent être révisés durant la période conventionnelle par les instances conventionnelles compétentes. Ces révisions sont mises en œuvre par décision du directeur général de l'Union nationale des caisses d'assurance maladie ; (…) |
@@ -7576,10 +7366,8 @@ Ces certifications peuvent être demandées par les éditeurs sont rendues oblig
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 <!-- p. 239 -->
-<!-- entete-page: Article 32 - Renforcer l’usage du numérique et le partage d’information pour améliorer la qualité de la prise en charge -->
 
 par le pharmacien ;
 
@@ -7622,7 +7410,6 @@ La mesure prévoit tout d’abord que les contrats de complémentaire santé res
 S’agissant de l’optique, la prise en charge par l’assurance maladie obligatoire, aujourd’hui faible sur l’ensemble des produits remboursés sera concentrée sur les équipements d’optique « 100 % santé ». Aussi, s’agit-il de prévoir par voie législative la possibilité de différentier les bases de remboursement de la sécurité sociale selon que les produits relèvent, ou non, du 100% santé. La mesure permettra notamment de fixer à un faible niveau (quelques centimes d’euros) la base de remboursement des équipements ne relevant pas du 100% santé, pour permettre à la fois de favoriser l’accessibilité générale aux équipements d’optique médicale et assurer la maitrise des dépenses d’assurance maladie.
 
 <!-- p. 241 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 Il est par ailleurs proposé d’instaurer, par voie réglementaire, une obligation pour les audioprothésistes et les opticiens de disposer d’un nombre minimum d’équipements « 100 % santé ». Ce dispositif s’inspirerait de celui prévalant pour les bénéficiaires de la couverture maladie universelle complémentaire (cf. article L. 165-6 du code de la sécurité sociale).
 
@@ -7659,7 +7446,6 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallè
 La mesure relève de la seule compétence de la France.
 
 <!-- p. 242 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 #### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -7706,7 +7492,6 @@ Les impacts attendus pour l’assurance maladie qui découlent des concertations
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 ### 2. Impacts économiques, sociaux, environnementaux, en matière d’égalité entre les femmes et les hommes et sur la jeunesse
 
@@ -7737,7 +7522,6 @@ Par ailleurs, la réforme constitue un projet global d’amélioration de l’ac
 Des actions de prévention destinées aux jeunes sont prévues.  Le dépistage des troubles visuels et auditifs sera renforcé au plus jeune âge, avec la création de trois nouvelles consultations du médecin traitant ou scolaire destinées aux jeunes de 8-9 ans, 11-13 ans et 15-16 ans, prises en charge à 100%. De même, un renforcement de la prévention bucco-dentaire est prévu pour diminuer le recours aux soins prothétiques, grâce à la mise en place d’un examen MT’dents obligatoire pour les enfants de 3 ans.
 
 <!-- p. 244 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 #### Impact sur les personnes en situation de handicap
 
@@ -7786,7 +7570,6 @@ Le décret adaptant le contenu de ces contrats sera modifié conformément au pa
 Les organismes de complémentaires santé souhaitant commercialiser des contrats solidaires et responsables et donc bénéficier des avantages qui y sont attachés devront modifier les garanties qu’ils proposent afin que les contrats souscrits ou renouvelés à partir du 1er janvier 2020 respectent le nouveau cahier des charges des contrats solidaires et responsables. Les contrats de complémentaire santé qui ne respectent pas le nouveau cahier des charges à partir de cette date ne pourront plus bénéficier des avantages fiscaux inhérents à ce type de contrats.
 
 <!-- p. 245 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 Dans le cadre de modifications des contrats visant à une mise en conformité avec le cahier des charges des contrats solidaires et responsables, les articles L. 112-3 du code des assurances, L. 221-5 du code de la mutualité et L. 932-3 du code de la sécurité sociale prévoient l’application d’une procédure simplifiée : la modification de contrat proposée par l’organisme complémentaire est réputée acceptée à défaut d’opposition du souscripteur dans un délai de trente jours.
 
@@ -7809,7 +7592,6 @@ Une campagne de communication publique sera mise en œuvre afin d’informer l�
 Un comité de suivi de la réforme, avec les représentants de l’Etat, de l’assurance maladie obligatoire et de l’assurance maladie complémentaire, sera mis en œuvre afin de suivre notamment l’impact sur les primes d’assurance, l’évolution des garanties des contrats de complémentaire santé, le volume des ventes des équipements du panier 100 % santé et l’évolution des prix des autres équipements. Ce comité s’appuiera sur les travaux des observatoires des prix et de la prise en charge en optique et en audiologie.
 
 <!-- p. 246 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 <!-- tableau id=p246-t088 pages=246 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -7821,7 +7603,6 @@ Un comité de suivi de la réforme, avec les représentants de l’Etat, de l’
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 <!-- tableau id=p247-t051 pages=247 -->
 | de l'organisme peut délivrer une contrainte qui, à défaut d'opposition du débiteur devant le tribunal des affaires de sécurité sociale, comporte tous les effets d'un jugement et confère notamment le bénéfice de l'hypothèque judiciaire. Une majoration de 10 % est applicable aux sommes réclamées qui n'ont pas été réglées aux dates d'exigibilité mentionnées dans la mise en demeure. Cette majoration peut faire l'objet d'une remise. Un décret en Conseil d'Etat définit les modalités d'application des quatre alinéas qui précèdent. | Lorsque la mise en demeure reste sans effet, le directeur de l'organisme peut délivrer une contrainte qui, à défaut d'opposition du débiteur devant le tribunal des affaires de sécurité sociale, comporte tous les effets d'un jugement et confère notamment le bénéfice de l'hypothèque judiciaire. Une majoration de 10 % est applicable aux sommes réclamées qui n'ont pas été réglées aux dates d'exigibilité mentionnées dans la mise en demeure. Cette majoration peut faire l'objet d'une remise. Un décret en Conseil d'Etat définit les modalités d'application du présent article des quatre alinéas qui précèdent. |
@@ -7831,7 +7612,6 @@ Un comité de suivi de la réforme, avec les représentants de l’Etat, de l’
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 les modes de rémunération des activités non curatives des professionnels mentionnés au 1° ;
 
@@ -7864,7 +7644,6 @@ Le remboursement par l'assurance maladie des dispositifs médicaux à usage indi
 Le remboursement par l'assurance maladie des dispositifs médicaux à usage individuel, des tissus et cellules issus du corps humain quel qu'en soit le degré de transformation et de leurs dérivés, des produits de santé autres que les médicaments visés à l'article L. 162-17 et des prestations de services et d'adaptation associées est subordonné à leur inscription sur une liste établie après avis d'une commission de la Haute Autorité de santé mentionnée à l'article L. 161-37. L'inscription est effectuée soit par la description générique de tout ou partie du produit concerné, soit sous forme de marque ou de nom commercial. L'inscription sur la liste peut elle-même être subordonnée au respect de spécifications techniques, d'indications thérapeutiques ou diagnostiques et de conditions particulières de prescription, et d'utilisation d’utilisation et de distribution. L’inscription sur la liste peut distinguer au sein d’une même catégorie de produits ou de prestations plusieurs classes, définies, d’une part, en fonction du caractère primordial du service rendu et, d’autre part, du rapport entre ce service et le tarif ou le prix envisagé. L’une au moins de ces classes a
 
 <!-- p. 249 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 L'inscription sur la liste mentionnée au premier alinéa des produits répondant pour tout ou partie à des descriptions génériques particulières peut être subordonnée au dépôt auprès de l'Agence nationale de sécurité du médicament et des produits de santé, par les fabricants, leurs mandataires ou distributeurs, d'une déclaration de conformité aux spécifications techniques des descriptions génériques concernées. L'inscription de ces produits sur la liste prend la forme d'une description générique renforcée permettant leur identification individuelle. La déclaration de conformité est établie par un organisme compétent désigné à cet effet par l'agence précitée.
 
@@ -7895,7 +7674,6 @@ III. – Les sommes dues en application des dispositions de l’article L. 133-4
 IV. – Le directeur de l’organisme d’assurance maladie compétent peut prononcer à l’encontre du fabricant ou du distributeur, après que celui-ci a été mis en mesure de présenter ses observations, une pénalité financière :
 
 <!-- p. 250 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 ###### 1° D’un montant maximal de 5 % du chiffre d’affaires hors taxe total réalisé en France en cas de méconnaissance des obligations mentionnées au I ;
 
@@ -7932,7 +7710,6 @@ II.-Le tarif de responsabilité mentionné au I peut être fixé à un niveau in
 1° L'ancienneté de l'inscription du produit ou de la prestation associée, ou d'un ensemble de produits et de prestations comparables, sur la liste prévue à l'article L. 165-1 ;
 
 <!-- p. 251 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 nationale de l'assurance maladie ;
 
@@ -7975,7 +7752,6 @@ IV.-Le cadre des conventions mentionnées aux I et II du présent article peut �
 V. – Par dérogation aux dispositions des I et II, le tarif de responsabilité des produits et prestations n’appartenant pas aux classes à prise en charge renforcée définies en application du deuxième alinéa de l’article L. 165-1 peut être fixé par arrêté des ministres en charge de la santé et de la sécurité sociale.
 
 <!-- p. 252 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 <!-- tableau id=p252-t051 pages=252 -->
 | Article L. 165-9 actuel | Article L. 165-9 modifié |
@@ -7986,7 +7762,6 @@ V. – Par dérogation aux dispositions des I et II, le tarif de responsabilité
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 accident, est subordonné à la condition que les opérations d'assurance concernées ne couvrent pas la participation forfaitaire et la franchise respectivement mentionnées au II et au III de l'article L. 160-13 du présent code, qu'elles permettent à l'assuré de bénéficier du mécanisme de tiers payant sur les prestations faisant l'objet de ces garanties, au moins à hauteur des tarifs de responsabilité, et qu'elles respectent les règles fixées par décret en Conseil d'Etat après avis de l'Union nationale des caisses d'assurance maladie et de l'Union nationale des organismes d'assurance maladie complémentaire. Le bénéfice de ces mêmes dispositions est également subordonné à la condition que la mutuelle ou union relevant du code de la mutualité, l'institution de prévoyance régie par le présent code ou l'entreprise d'assurances régie par le code des assurances communique annuellement aux assurés le montant et la composition des frais de gestion et d'acquisition de l'organisme affectés aux garanties destinées au remboursement et à l'indemnisation des frais occasionnés par une maladie, une maternité ou un accident, en pourcentage des cotisations ou primes afférents à ce risque, selon des modalités précisées par arrêté du ministre chargé de la sécurité sociale.
 
@@ -8005,7 +7780,6 @@ Elles prévoient, en outre, la prise en charge totale ou partielle de tout ou pa
 Elles fixent les conditions dans lesquelles peuvent être pris en charge les dépassements tarifaires sur les consultations et les actes des médecins, en distinguant, le cas échéant, ceux des médecins ayant adhéré aux dispositifs de pratique tarifaire maîtrisée prévus par la convention nationale mentionnée à l'article L. 162-5 de ceux des médecins non adhérents. Elles fixent également les conditions dans lesquelles peuvent être sont pris en charge les frais exposés, en sus des tarifs de responsabilité, pour les soins dentaires prothétiques ou d'orthopédie dentofaciale et pour certains dispositifs médicaux à usage individuel admis au remboursement, notamment les dispositifs d'optique médicale et les aides auditives. Ces conditions peuvent comprendre des plafonds de prise en charge distincts par catégorie de prestations notamment ainsi que, s'agissant des soins dentaires prothétiques ou d'orthopédie dentofaciale et de certains dispositifs médicaux à usage individuel, des niveaux minimaux de prise en charge.
 
 <!-- p. 254 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 ##### Code de la santé publique
 
@@ -8030,7 +7804,6 @@ Dans l'année qui suit leur neuvième, leur quinzième, leur dix-huitième, leur
 Les conventions mentionnées aux articles L. 162-5 et L. 162-9 du code de la sécurité sociale déterminent, pour les médecins qualifiés en stomatologie et pour les chirurgiens-dentistes, la nature, les modalités et les conditions de mise en œuvre de cet examen. A défaut de (abrogé)
 
 <!-- p. 255 -->
-<!-- entete-page: Article 33 – Une santé sans frais en optique, aides auditives et prothèses dentaires -->
 
 convention, ou si la convention ne prévoit pas de disposition sur la nature, les modalités et les conditions de mise en œuvre de cet examen et sur la prise en charge des soins consécutifs, ces dernières sont définies par arrêté interministériel.
 
@@ -8097,7 +7870,6 @@ Ce dispositif entraîne ainsi des effets de seuil importants entre les bénéfic
 [^1]: 1 Cf. rapport annuel sur l’aide au paiement d’une complémentaire santé, Fonds CMU, octobre 2017
 
 <!-- p. 257 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 ###### Évolution du reste à payer sur les primes des contrats ACS (reste à charge sur les prix) couvrant une personne (situation au 31 décembre 2016)
 
@@ -8140,7 +7912,6 @@ Elle représentera également une simplification pour l’assuré, qui n’aura 
 Cette réforme sera particulièrement favorable aux personnes âgées qui doivent assumer parfois des niveaux de cotisations de complémentaire santé très élevés. Les dispositions relatives à la couverture complémentaire santé des personnes âgées de soixante-cinq ans prévues aux articles L. 864-1 et L. 864-2 du code de la sécurité sociale introduites par la LFSS pour 2016, qui instauraient les contrats dit seniors dont la mise en œuvre s’est révélée complexe, n’ont donc plus lieu d’être.
 
 <!-- p. 258 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 En outre, la mesure propose d’instaurer un renouvellement automatique de la CMU-c pour les allocataires du RSA. En pratique, la présomption de droit dont ils bénéficient aujourd’hui pour la CMU-c perdurera pour les primo demandes. Par la suite, et tant que les personnes percevront le RSA, leur droit CMU-c sera renouvelé automatiquement à chaque échéance annuelle sans qu’elles aient besoin de produire un dossier. Le renouvellement automatique devra donc s’accompagner de vérifications par la CPAM afin de s’assurer que le bénéficiaire dispose toujours de droits ouverts au RSA. L’assuré sera de plus informé de ce renouvellement et de la possibilité de ne pas en bénéficier ou de changer d’organisme gestionnaire.
 
@@ -8173,7 +7944,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF, de la CNAV et de la ca
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
 <!-- p. 259 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 ## III. Aspects juridiques
 
@@ -8221,7 +7991,6 @@ Les coûts moyens de la CMU-c ont été simulés en faisant l’hypothèse, pour
 Sur la base des différentes simulations réalisées, la mise en place d’une tarification croissante avec l’âge semble la plus pertinente, en ce qu’elle permet de limiter les perdants en moyenne par classe d’âge par rapport à l’existant, tout en contenant le surcoût pour le Fonds CMU à la seule conséquence de l’augmentation du taux de recours des anciens éligibles à l’ACS.
 
 <!-- p. 260 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 Aussi, il est fait l’hypothèse d’une amélioration de 3 points du taux de recours en 2020 pour les anciens éligibles à l’ACS, de 6 points en 2021 et de 9 points en 2022 du fait de l’amélioration intrinsèque de la couverture proposée, du meilleur rapport qualité-prix et de la simplification des démarches.
 
@@ -8260,7 +8029,6 @@ Par ailleurs, s’agissant du volet pensionnés de la mesure, au 31 décembre 20
 L’élargissement du public éligible à la CMU-c permettra aux jeunes qui en seront bénéficiaires d’accéder à une offre de santé sans aucun reste à charge. Si certaines jeunes actuellement bénéficiaires d’un contrat ACS, notamment de type A (le moins protecteur), pourraient avoir à assumer une augmentation modérée de leurs primes, ils bénéficieront toutefois d’une couverture complémentaire bien plus protectrice et donc d’une diminution des restes à charge sur leurs soins.
 
 <!-- p. 261 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 La mesure facilitera aussi l’accès à la complémentaire des jeunes dès lors qu’il sont membres d’un foyer qui perçoit le RSA ou qu’ils bénéficient à titre individuel du RSA.
 
@@ -8299,7 +8067,6 @@ Enfin, les régimes obligatoires de sécurité sociale devront vérifier que les
 Si la mise en place de la réforme pourrait nécessiter un ajustement de la gestion des droits CMU-c de la part des caisses, la mise en place du téléservice et à terme les projets de récupération automatique des données de ressources des bénéficiaires permettront d’instruire de manière plus efficiente les droits CMU-c.
 
 <!-- p. 262 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 ## V. Présentation de la mise en œuvre, du suivi et de l’évaluation
 
@@ -8328,7 +8095,6 @@ Concernant les allocataires du RSA , un courrier de la CPAM ou de la CCMSA leur 
 La mesure est couverte par un programme de qualité et d’efficience (PQE) annexé au PLFSS (Indicateur n°1-3 « Recours à une complémentaire santé pour les plus démunis » Sous-indicateur n°1-3-1 : Nombre de bénéficiaires de la couverture maladie universelle complémentaire).
 
 <!-- p. 263 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -8363,7 +8129,6 @@ Les étudiants bénéficiaires de certaines prestations mentionnées à l'articl
 Un décret en conseil d’Etat fixe les conditions de bénéfice à titre personnel de la protection complémentaire des personnes dont les conditions de rattachement au foyer ont pris fin entre la dernière déclaration fiscale et la demande mentionnée à l’article L. 861-5. Lorsque les conditions de rattachement au foyer prévues par le décret en Conseil d'Etat mentionné au deuxième alinéa du présent article prennent fin entre la date de la dernière déclaration fiscale et la demande mentionnée à l'article L. 861-5, les personnes majeures dont l'âge est inférieur à celui fixé par ce même décret peuvent bénéficier, à titre personnel, de la protection complémentaire dans les conditions définies à l'article L. 861-3, sous réserve d'attester sur l'honneur qu'elles établiront, pour l'avenir, une déclaration de revenus distincte de celle du foyer fiscal auquel elles étaient antérieurement rattachées.
 
 <!-- p. 264 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 ##### Article L. 861-2 actuel Article L. 861-2 modifié
 
@@ -8394,7 +8159,6 @@ Les personnes mentionnées à l'article L. 861-1 ont droit, sans contrepartie co
 3° Des frais exposés, en sus des tarifs de responsabilité, pour les soins dentaires prothétiques ou d'orthopédie dento-faciale et pour les dispositifs médicaux à usage individuel admis au remboursement, dans des limites fixées par arrêté interministériel.
 
 <!-- p. 265 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 La prise en charge prévue au 1° ci-dessus peut être limitée par décret en Conseil d'Etat afin de respecter les dispositions de l'article L. 871-1 et de prendre en compte les avis de la Haute Autorité de santé eu égard à l'insuffisance du service médical rendu des produits, actes ou prestations de santé.
 
@@ -8444,7 +8208,6 @@ Les personnes dont le droit aux prestations définies aux six premiers alinéas 
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p266-t051 pages=266 -->
 | II du présent titre. |  | présent code ou par le livre VII du code rural et de la |
@@ -8456,7 +8219,6 @@ Les personnes dont le droit aux prestations définies aux six premiers alinéas 
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 de santé mentionné à l’article L. 861-3 est renouvelé automatiquement à l’issue d’une période d’un an pour les bénéficiaires du revenu de solidarité active, de l'allocation mentionnée à l'article L. 815-1 ou d'une des allocations mentionnées à l'article 2 de l'ordonnance n° 2004-605 du 24 juin 2004 simplifiant le minimum vieillesse, dès lors qu’ils continuent de bénéficier de l’une de ces allocations. Le montant de leur participation est déterminé, le cas échéant, à chaque renouvellement.
 
@@ -8487,7 +8249,6 @@ Pour les personnes mentionnées à l'article L. 861-1 qui ont choisi d'adhérer 
 Pour les personnes mentionnées à l'article L. 861-1 qui ont choisi d'adhérer à une mutuelle ou de souscrire un contrat auprès d'une institution de prévoyance ou d'une entreprise d'assurance inscrite sur la liste prévue à l'article L. 861-7, l'adhésion ou le contrat, selon l'organisme choisi, prend effet à la date prévue au quatrième alinéa de l’article L. 861-5, sous réserve des autres dispositions de ce même alinéa , sous réserve de l'avant-dernier alinéa de l'article L. 861-5, au premier jour du mois qui suit la date de la décision de l'autorité administrative prévue au troisième alinéa de l'article L. 861-5. Les organismes en cause ne peuvent subordonner l'entrée en vigueur de cette adhésion ou de ce contrat à aucune autre condition ou formalité que la réception du document attestant l'ouverture de leurs droits et, le cas échéant, les éléments nécessaires au
 
 <!-- p. 268 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p268-t051 pages=268 -->
 |  | paiement de la participation mentionnée au 2° de l’article L. 861-1. |
@@ -8499,7 +8260,6 @@ Pour les personnes mentionnées à l'article L. 861-1 qui ont choisi d'adhérer 
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 complémentaire suspend le bénéfice du droit. Il informe également l’interessé que la suspension du droit ne prendra fin qu’à compter du paiement du montant de l’ensemble des participations échues qui n’ont pas été acquittées, affecté d’une majoration forfaitaire de retard.
 
@@ -8532,7 +8292,6 @@ Les organismes mentionnés au b de l'article L. 861-4 peuvent créer un fonds d'
 Le fonds de financement de la protection complémentaire peut employer des agents de droit privé régis par les conventions collectives applicables aux
 
 <!-- p. 270 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p270-t051 pages=270 -->
 |  | personnels de sécurité sociale. |
@@ -8544,7 +8303,6 @@ Le fonds de financement de la protection complémentaire peut employer des agent
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 territorialement compétents. Toutefois, un autre de ces organismes ou l'Agence centrale des organismes de sécurité sociale peut être désigné par arrêté ministériel pour exercer tout ou partie des missions de ces organismes. La taxe est liquidée sur le montant des cotisations émises ou, à défaut d'émission, recouvrées, au cours de chaque trimestre, nettes d'annulations ou de remboursements. Elle est versée au plus tard le dernier jour du premier mois qui suit le trimestre considéré.
 
@@ -8587,7 +8345,6 @@ II bis.-Par dérogation au II, le taux de la taxe est fixé :
 3° A 14 % pour les garanties de protection en matière de frais de santé des contrats d'assurance maladie couvrant
 
 <!-- p. 272 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 4° A 7 % pour les garanties assurant le versement d'indemnités complémentaires aux indemnités journalières mentionnées au 5° de l'article L. 321-1, sous réserve que l'organisme ne recueille pas, au titre de ce contrat, d'informations médicales auprès de l'assuré ou des personnes souhaitant bénéficier de cette couverture et que les cotisations ou primes ne soient pas fixées en fonction de l'état de santé de l'assuré, et à cette seule condition dans le cadre des contrats mentionnés au troisième alinéa du II du présent article, et à 14 % si ces conditions ne sont pas respectées.
 
@@ -8626,7 +8383,6 @@ III.-Les modalités de versement ou d'imputation des remboursements prévus au a
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 en œuvre au titre du b de l'article L. 861-4 ;
 
@@ -8661,7 +8417,6 @@ Sur cette base, le Gouvernement, le fonds mentionné à l’article L. 862-1 ét
 (abrogé)
 
 <!-- p. 274 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p274-t056 pages=274 -->
 | Il est égal à 100 euros par personne âgée de moins de seize ans, à 200 euros par personne âgée de seize à |  |
@@ -8682,7 +8437,6 @@ Sur cette base, le Gouvernement, le fonds mentionné à l’article L. 862-1 ét
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 elle bénéficie, à sa demande :
 
@@ -8722,7 +8476,6 @@ elle bénéficie, à sa demande :
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p276-t053 pages=276 -->
 | l'organisme auprès duquel elle avait souscrit son contrat la proposition de le prolonger pour une période d'un an ou d'en souscrire un nouveau parmi les contrats offerts par cet organisme et sélectionnés dans le cadre de la procédure mentionnée au même article L. 863-6. Ce contrat est proposé au même tarif que celui applicable aux bénéficiaires de l'attestation du droit à l'aide au paiement d'une assurance complémentaire santé avant la déduction opérée au titre de l'article L. 863-2. |  |
@@ -8734,7 +8487,6 @@ elle bénéficie, à sa demande :
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 ##### Article L. 864-2 actuel
 
@@ -8769,7 +8521,6 @@ Peuvent faire l'objet d'une pénalité prononcée par le directeur de l'organism
 (…)
 
 <!-- p. 278 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p278-t051 pages=278 -->
 | Article L. 142-3 (au 1er janvier 2019) | Article L. 142-3 modifié |
@@ -8782,7 +8533,6 @@ Peuvent faire l'objet d'une pénalité prononcée par le directeur de l'organism
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p279-t051 pages=279 -->
 | aux 1° à 4°. | pension, rente ou allocation mentionnés aux 1° à 4°. Pour les personnes mentionnées aux 1° à 3°, qui relèvent d’un règlement européen ou d’une convention internationale de sécurité sociale, les dispositions du premier alinéa s’appliquent dès lors que ce règlement ou cette convention attribue exclusivement à la France la charge d’assurer leur couverture en cas de maladie. Lorsqu’elles ne relèvent d’aucun de ces règlements ou conventions, les dispositions du premier alinéa s’appliquent sous réserve que la prestation visée au 1° et au 3° rémunère une durée d’assurance supérieure ou égale à quinze années. Les enfants mineurs n’exerçant pas d’activité professionnelle et à la charge des personnes mentionnées à l’alinéa précédent bénéficient également de la prise en charge de leurs frais de santé lors de leurs séjours temporaires en France. |
@@ -8796,7 +8546,6 @@ Peuvent faire l'objet d'une pénalité prononcée par le directeur de l'organism
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 jugent appropriées pour garantir la qualité des soins dispensés aux assurés sociaux par les chirurgiens-dentistes, les sages-femmes ou les auxiliaires médicaux et notamment la sélection des thèmes des références professionnelles, l'opposabilité de ces références et ses conditions d'application ;
 
@@ -8849,7 +8598,6 @@ Elles fixent également les modalités d'application du 3°, et notamment les co
 Si elle autorise un dépassement pour les soins visés au 3° de l'article L. 861-3, la convention nationale intéressant les chirurgiens-dentistes fixe le montant maximal de ce dépassement applicable aux bénéficiaires du droit à la protection complémentaire en matière de santé et aux bénéficiaires de l'aide au paiement d'une assurance complémentaire de santé ; à défaut de convention, ou si la convention ne prévoit pas de dispositions spécifiques aux bénéficiaires de cette protection ou de cette aide, un arrêté interministériel détermine la limite applicable à ces dépassements pour les intéressés.
 
 <!-- p. 281 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 dépassement applicable aux bénéficiaires du droit à la protection complémentaire en matière de santé mentionnés l’article L. 861-1 et aux bénéficiaires de l'aide au paiement d'une assurance complémentaire de santé ; à défaut de convention, ou si la convention ne prévoit pas de dispositions spécifiques aux bénéficiaires de cette protection ou de cette aide, un arrêté interministériel des ministres chargés de la santé et de la sécurité sociale détermine la limite applicable à ces dépassements pour les intéressés.
 
@@ -8886,7 +8634,6 @@ L'accord national mentionné au premier alinéa peut décider de maintenir la di
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 matière de santé, prévue à l'article L. 861-3, et de l'aide au paiement d'une assurance complémentaire de santé, mentionnée à l'article L. 863-2, les soins thermaux à des prix n'excédant pas les tarifs forfaitaires de responsabilité mentionnés au 3° de l'article L. 162-39.
 
@@ -8917,7 +8664,6 @@ Les accords nationaux signés par l'Union nationale des caisses d'assurance mala
 ##### Article L. 211-1 actuel Article L. 211-1 modifié
 
 <!-- p. 283 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p283-t051 pages=283-285 -->
 | Les caisses primaires d'assurance maladie assurent la prise en charge des frais de santé et le service des prestations d'assurance maladie, maternité, paternité, invalidité, décès et d'accidents du travail et maladies professionnelles dont bénéficient dans leur circonscription les assurés salariés et non-salariés, ainsi que les autres personnes mentionnées aux 1° et 4° de l'article L. 200-1. | Les caisses primaires d'assurance maladie assurent la prise en charge des frais de santé, et le service des prestations d'assurance maladie, maternité, paternité, invalidité, décès et d'accidents du travail et maladies professionnelles et l’attribution de la protection complémentaire en matière de santé dont bénéficient dans leur circonscription les assurés salariés et non-salariés, ainsi que les autres personnes mentionnées aux 1° et 4° de l'article L. 200-1. |
@@ -8939,10 +8685,8 @@ Les accords nationaux signés par l'Union nationale des caisses d'assurance mala
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- p. 286 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- tableau id=p286-t051 pages=286-288 -->
 | Cette admission est accordée pour une période d'un an. Toutefois le service des prestations est conditionné au respect de la stabilité de la résidence en France, dans des conditions fixées par décret en Conseil d'Etat. Les organismes mentionnés aux articles L. 211-1 et L. 752-4 du code de la sécurité sociale peuvent obtenir le remboursement des prestations qu'ils ont versées à tort. En cas de précarité de la situation du demandeur, la dette peut être remise ou réduite. | et L. 752-4 du code de la sécurité sociale de la caisse primaire d'assurance maladie des travailleurs salariés. Cette admission est accordée pour une période d'un an. Toutefois le service des prestations est conditionné au respect de la stabilité de la résidence en France, dans des conditions fixées par décret en Conseil d'Etat. Les organismes mentionnés aux articles L. 211-1 et L. 752-4 du code de la sécurité sociale peuvent obtenir le remboursement des prestations qu'ils ont versées à tort. En cas de précarité de la situation du demandeur, la dette peut être remise ou réduite. |
@@ -8962,7 +8706,6 @@ Les accords nationaux signés par l'Union nationale des caisses d'assurance mala
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: Article 34 - Amélioration du recours aux dispositifs d’aide à la couverture complémentaire santé -->
 
 <!-- p. 289 -->
 
@@ -8993,7 +8736,6 @@ Le respect de la condition de ressources sera examiné par la Caisse de sécurit
 #### Est ainsi mis en place un dispositif à la fois ciblé sur les populations les plus fragiles et simplifié en gestion, limitant au maximum les pièces justificatives pour les assurés et permettant une gestion accélérée par la caisse de sécurité sociale.
 
 <!-- p. 290 -->
-<!-- entete-page: Article 35 – Exonération du ticket modérateur sur les soins de ville pour les personnes modestes à Mayotte -->
 
 #### b) Autres options possibles
 
@@ -9036,7 +8778,6 @@ Il n’existe pas de règlements ou de jurisprudences s’appliquant spécifique
 Les dispositions concernées relèvent d’ordonnances et ne sont pas codifiées : article 20-11 de l’ordonnance n° 96-1122 du 20 décembre 1996 relative à l'amélioration de la santé publique à Mayotte).
 
 <!-- p. 291 -->
-<!-- entete-page: Article 35 – Exonération du ticket modérateur sur les soins de ville pour les personnes modestes à Mayotte -->
 
 #### b) Abrogation de dispositions obsolètes
 
@@ -9078,7 +8819,6 @@ P pour impact financier en année pleine et R pour impact en année réelle
 Pas d’impact autre que ceux qui découlent d’un point de vue économique des aspects suivants
 
 <!-- p. 292 -->
-<!-- entete-page: Article 35 – Exonération du ticket modérateur sur les soins de ville pour les personnes modestes à Mayotte -->
 
 #### b) impacts sociaux
 
@@ -9125,7 +8865,6 @@ Il n’y a pas de texte d’application nécessaire.
 L’entrée en vigueur de l’exonération de ticket modérateur sera effective au 1er mai 2019 afin de permettre la mise en place de ce dispositif novateur à plusieurs égards (définition de la procédure de contrôle des ressources, création d’une attestation ouvrant droit à l’exonération, formation des agents de la caisse, information des assurés, voire échange de flux de données entre la caisse et la DDFIP).
 
 <!-- p. 293 -->
-<!-- entete-page: Article 35 – Exonération du ticket modérateur sur les soins de ville pour les personnes modestes à Mayotte -->
 
 #### c) Modalités d’information des assurés ou cotisants
 
@@ -9140,7 +8879,6 @@ S’agissant de l’exonération de ticket modérateur les indicateurs de suivi 
 -Les consommations de soins à Mayotte.
 
 <!-- p. 294 -->
-<!-- entete-page: Article 35 – Exonération du ticket modérateur sur les soins de ville pour les personnes modestes à Mayotte -->
 
 <!-- tableau id=p294-t088 pages=294 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -9194,7 +8932,6 @@ Si un dispositif doit être prolongé au-delà d’une année, alors il s’agir
 Le seul recours au dispositif d’urgence sanitaire n’apparait pas approprié dans les cas où la délivrance des soins et des actes de prévention peut se faire selon le droit commun sans mobiliser des moyens humains ou techniques supplémentaires et où la seule levée d’un éventuel frein financier pour les assurés concernés est recherchée afin de garantir un accès immédiat aux traitements.
 
 <!-- p. 296 -->
-<!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 
 ### 3. Justification de la place en loi de financement de la sécurité sociale
 
@@ -9231,7 +8968,6 @@ La mesure nécessite la création d’un nouveau chapitre comportant un article 
 Sans objet
 
 <!-- p. 297 -->
-<!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 
 <!-- tableau id=p297-t085 pages=297 -->
 - **Titre** : c) Application de la mesure envisagée dans les collectivités d’outre mer
@@ -9285,7 +9021,6 @@ Le dispositif permet de lever les éventuels freins financiers à l’accès aux
 Sans objet
 
 <!-- p. 298 -->
-<!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 
 #### Impact sur les personnes en situation de handicap
 
@@ -9332,7 +9067,6 @@ Les assurés seront informés par leur caisse d’assurance maladie. Cette infor
 Chaque prise en charge exceptionnelle fera l’objet d’un suivi par les organismes chargés de la mise en place du dispositif et par la CNAM en cas de coordination du dispositif pour plusieurs régimes d’assurance maladie obligatoire.
 
 <!-- p. 299 -->
-<!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 
 <!-- tableau id=p299-t088 pages=299 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -9346,7 +9080,6 @@ Chaque prise en charge exceptionnelle fera l’objet d’un suivi par les organi
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 
 ###### alinéa de l’article L. 732-4 et à l’avant-dernier alinéa de l’article L. 752-5 du code rural et de la pêche maritime ;
 
@@ -9375,7 +9108,6 @@ Le décret mentionné au premier alinéa détermine les prestations et les assur
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: Article 36 - Gestion et financement des dispositifs de prise en charge exceptionnelle par l’assurance maladie -->
 
 2° La couverture des frais afférents aux vaccinations dont la liste est fixée par arrêté interministériel ;
 
@@ -9448,7 +9180,6 @@ Pour des raisons de cohérence, la mesure proposée modifie l’article L. 160-9
 Une extension de la prise en charge par l’assurance maternité aurait pu être envisagée pour les examens réalisés après l’âge de 6 ans. Néanmoins, elle aurait pu apparaître trop importante au regard des dispositions de droit commun qui prévoient que les enfants ne sont pris en charge au titre de la maternité que pendant la période pendant laquelle en bénéficie la mère, c’est-à-dire 12 jours après l’accouchement (articles L. 160-9 et L. 331-1 du code de la sécurité sociale).
 
 <!-- p. 303 -->
-<!-- entete-page: Article 37 - Modification du calendrier des examens de santé obligatoires des enfants de moins de dix-huit ans -->
 
 ### 3. Justification de la place en loi de financement de la sécurité sociale
 
@@ -9496,7 +9227,6 @@ Sans objet
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: Article 37 - Modification du calendrier des examens de santé obligatoires des enfants de moins de dix-huit ans -->
 
 ## IV. Evaluation des impacts
 
@@ -9547,7 +9277,6 @@ La mesure est sans impact sur l’égalité entre les femmes et les hommes.
 Cette mesure impliquera une adhésion des enfants et adolescents et de leurs familles à cette nouvelle organisation des examens de santé.
 
 <!-- p. 305 -->
-<!-- entete-page: Article 37 - Modification du calendrier des examens de santé obligatoires des enfants de moins de dix-huit ans -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -9582,7 +9311,6 @@ Les familles et enfants seront informés de cette mesure par leur caisse d’ass
 Le suivi de la mise en œuvre de la mesure qui figure dans le programme national de santé publique (PNSP) sera assuré dans le cadre du suivi de ce plan. Pourront être utilisées les données de l’assurance maladie concernant le nombre de consultations survenues au cours de la deuxième semaine de vie, à 11 mois, au cours de la huitième année, entre 11 et 13 ans et entre 15 et 16 ans et prises en charge à 100%.
 
 <!-- p. 306 -->
-<!-- entete-page: Article 37 - Modification du calendrier des examens de santé obligatoires des enfants de moins de dix-huit ans -->
 
 <!-- tableau id=p306-t088 pages=306 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -9599,7 +9327,6 @@ Le suivi de la mise en œuvre de la mesure qui figure dans le programme national
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: Article 37 - Modification du calendrier des examens de santé obligatoires des enfants de moins de dix-huit ans -->
 
 <!-- tableau id=p307-t051 pages=307 -->
 | Article L. 160-14 actuel | Article L. 160-14 modifié |
@@ -9652,7 +9379,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF et de la CNAV, les cons
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
 <!-- p. 309 -->
-<!-- entete-page: Article 38 - Création d’un fonds de lutte contre les addictions liées aux substances psychoactives -->
 
 ## III. Aspects juridiques
 
@@ -9699,7 +9425,6 @@ P pour impact financier en année pleine et R pour impact en année réelle
 Néant
 
 <!-- p. 310 -->
-<!-- entete-page: Article 38 - Création d’un fonds de lutte contre les addictions liées aux substances psychoactives -->
 
 #### b) impacts sociaux
 
@@ -9754,7 +9479,6 @@ Néant
 Un rapport de suivi des actions en cours et, le cas échéant, présentant les conclusions des actions terminées dans l’année sera prévu chaque année Ce rapport annuel identifiera en particulier les projets ayant bénéficié aux populations ultramarines.
 
 <!-- p. 311 -->
-<!-- entete-page: Article 38 - Création d’un fonds de lutte contre les addictions liées aux substances psychoactives -->
 
 <!-- tableau id=p311-t088 pages=311 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -9810,7 +9534,6 @@ En application du C du V de l’article LO. 111-3 du code de la sécurité socia
 Les conseils d’administration de l’ACOSS, de la CNAF, de la CNAV et de la caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants, les conseils de la CNAM, de l’UNOCAM, le conseil central d’administration de la MSA ainsi que la commission AT-MP du régime général ont été saisis pour avis en application des dispositions législatives prévoyant une saisine pour les projets de loi de financement de la sécurité sociale.
 
 <!-- p. 313 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
@@ -9858,7 +9581,6 @@ Cette mesure est source d’économie pour l’assurance maladie. En effet, la m
 De manière plus immédiate, totues choses égales par ailleurs, la vaccination par le pharmacien est source d’économies à travers la réduction des consultations médicales, sans remettre en cause la qualité de la prise en charge. Cette économie peut être estimée à partir de la première campagne vaccinale 2017/2018 de mise en œuvre de la vaccination par le pharmacien d’officine dans deux régions (Auvergne Rhône Alpes et Nouvelle Aquitaine).
 
 <!-- p. 314 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 En se basant sur les 159 139 vaccinations pratiquées par 57 % des pharmaciens dans ces deux régions et sur l’hypothèse d’une augmentation de la participation des pharmaciens, jusqu’à 75 % dans le cadre de la généralisation, le nombre de vaccinations pratiquées par les pharmaciens dans ces deux régions à terme est de 210 000. La population des régions Auvergne-Rhône-Alpes et Nouvelle Aquitaine représente 20,6 % de la population âgée de 65 ans et plus en France entière.
 
@@ -9903,7 +9625,6 @@ La mesure est sans impact environnemental.
 La mesure est sans impact sur l’égalité entre les femmes et les hommes.
 
 <!-- p. 315 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 ### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -9942,7 +9663,6 @@ Le suivi de la mise en œuvre de cette mesure reposera sur les indicateurs de sa
 - adhésion des Français à la vaccination contre la grippe (enquête annuelle baromètre santé).
 
 <!-- p. 316 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -9981,7 +9701,6 @@ Les dispositions du présent article ne s'appliquent pas aux étudiants en méde
 ##### Article L. 5125-1-1 A actuel Article L. 5125-1-1 A modifié
 
 <!-- p. 317 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 <!-- tableau id=p317-t051 pages=317 -->
 | Dans les conditions définies par le présent code, les pharmaciens d'officine : 1° Contribuent aux soins de premier recours définis à l'article L. 1411-11 ; 2° Participent à la coopération entre professionnels de santé ; 3° Participent à la mission de service public de la permanence des soins ; 4° Concourent aux actions de veille et de protection sanitaire organisées par les autorités de santé ; 5° Peuvent participer à l'éducation thérapeutique et aux actions d'accompagnement de patients définies aux articles L. 1161-1 à L. 1161-5 ; 6° Peuvent assurer la fonction de pharmacien référent pour un établissement mentionné au 6° du I de l'article L. 312-1 du code de l'action sociale et des familles ayant souscrit le contrat mentionné au IV ter de l'article L. 313-12 du même code qui ne dispose pas de pharmacie à usage intérieur ou qui n'est pas membre d'un groupement de coopération sanitaire gérant une pharmacie à usage intérieur ; 7° Peuvent, dans le cadre des coopérations prévues par l'article L. 4011-1 du présent code, être désignés comme correspondants au sein de l'équipe de soins par le patient. A ce titre, ils peuvent, à la demande du médecin ou avec son accord, renouveler périodiquement des traitements chroniques, ajuster, au besoin, leur posologie et effectuer des bilans de médications destinés à en optimiser les effets ; 8° Peuvent proposer des conseils et prestations destinés à favoriser l'amélioration ou le maintien de l'état de santé des personnes. Un décret en Conseil d'Etat fixe les conditions d'application des 7° et 8°. | Dans les conditions définies par le présent code, les pharmaciens d'officine : 1° Contribuent aux soins de premier recours définis à l'article L. 1411-11 ; 2° Participent à la coopération entre professionnels de santé ; 3° Participent à la mission de service public de la permanence des soins ; 4° Concourent aux actions de veille et de protection sanitaire organisées par les autorités de santé ; 5° Peuvent participer à l'éducation thérapeutique et aux actions d'accompagnement de patients définies aux articles L. 1161-1 à L. 1161-5 ; 6° Peuvent assurer la fonction de pharmacien référent pour un établissement mentionné au 6° du I de l'article L. 312-1 du code de l'action sociale et des familles ayant souscrit le contrat mentionné au IV ter de l'article L. 313-12 du même code qui ne dispose pas de pharmacie à usage intérieur ou qui n'est pas membre d'un groupement de coopération sanitaire gérant une pharmacie à usage intérieur ; 7° Peuvent, dans le cadre des coopérations prévues par l'article L. 4011-1 du présent code, être désignés comme correspondants au sein de l'équipe de soins par le patient. A ce titre, ils peuvent, à la demande du médecin ou avec son accord, renouveler périodiquement des traitements chroniques, ajuster, au besoin, leur posologie et effectuer des bilans de médications destinés à en optimiser les effets ; 8° Peuvent proposer des conseils et prestations destinés à favoriser l'amélioration ou le maintien de l'état de santé des personnes ; 9° Peuvent effectuer les vaccinations dont la liste est fixée par arrêté du ministre chargé de la santé pris après avis de la Haute Autorité de santé. Un décret en Conseil d'Etat fixe les conditions d'application des 7° et 8°, 8° et 9°. |
@@ -9992,7 +9711,6 @@ Les dispositions du présent article ne s'appliquent pas aux étudiants en méde
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 coordination des soins ;
 
@@ -10047,7 +9765,6 @@ L'Union nationale des caisses d'assurance maladie soumet pour avis à l'Union na
 L'Union nationale des caisses d'assurance maladie soumet pour avis à l'Union nationale des organismes d'assurance maladie complémentaire, avant transmission aux ministres chargés de la santé et de la sécurité sociale, toute mesure conventionnelle ayant pour effet une revalorisation des frais de dispensation ou de la rémunération mentionnés aux 7° et 8° du présent article. Cet avis est réputé rendu au terme d'un délai de vingt et un jours à compter de la réception du texte. Il est transmis à l'Union nationale des caisses d'assurance maladie qui en assure la transmission aux ministres chargés de la santé et de la sécurité sociale chargés de la santé et de la sécurité sociale simultanément à celle de la convention ou de l'avenant comportant la mesure conventionnelle. Le présent alinéa ne s'applique pas lorsque l'Union nationale des organismes d'assurance maladie complémentaire participe aux négociations dans les conditions prévues à l'article L. 162-14-3.
 
 <!-- p. 319 -->
-<!-- entete-page: Article 39 - Généralisation de l’expérimentation portant sur la vaccination antigrippale par les pharmaciens -->
 
 Le Conseil national de l'ordre des pharmaciens est, avant l'approbation, consulté sur les dispositions conventionnelles relatives à la déontologie.
 
@@ -10108,7 +9825,6 @@ La première étape va de l’identification des signes d’alerte jusqu’à un
 En complément de ce repérage, qui doit conduire à une consultation dédiée en soins primaires, les examens médicaux obligatoires dans le cadre du suivi de santé du nourrisson et de l’enfant, et en particulier les visites obligatoires du 9e et 24e mois de l’enfant, prises en charge à 100% par l’assurance maladie et réalisées par un médecin généraliste ou un pédiatre, doivent constituer des moments de recherche de signes d’alertes, en accordant une attention particulière à la communication sociale (interactions sociales, communication non verbales puis verbales) au même titre que la motricité.
 
 <!-- p. 321 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 Le ministère des Solidarités et de la santé a publié les nouveaux modèles du carnet et des certificats de santé de l’enfant. Ils sont entrés en vigueur le 1er avril 2018. Ils ont été mis à jour sur la base des recommandations du Haut Conseil de la Santé Publique (HCSP), afin de tenir compte des avancées scientifiques et des attentes des professionnels de santé et des familles.
 
@@ -10143,7 +9859,6 @@ Ce principe nécessite :
 -des équipes de professionnels libéraux identifiés, labellisés, intervenant de manière complémentaire à la deuxième ligne, et en capacité d’accueillir rapidement les enfants sur prescription pour réaliser les bilans complémentaires prescrits par les recommandations en vue de progresser vers le diagnostic et mettre en œuvre de manière simultanée des interventions précoces.
 
 <!-- p. 322 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 Dans quelques régions, des plateformes diagnostiques sont en cours de structuration et pourraient jouer ce rôle. Il incombera aux agences régionales de santé (ARS) de désigner la structure en charge de ce nouveau rôle de régulation et plateforme par appel à projet. Si, spontanément, le principe d’une responsabilisation d’une structure de deuxième ligne dans l’ensemble de la régulation apparaît le plus simple, il ne pourra être exclu que certains territoires ne disposent pas d’une structure adéquate, ce qui imposera la désignation d’un autre acteur (antenne de centres de ressources autisme, etc.) répondant au cahier des charges.
 
@@ -10180,7 +9895,6 @@ A ce coût des interventions doit être ajouté celui de la coordination par les
 La mesure consiste à créer une prestation organisée par des structures médico-sociales ou sanitaires et réalisée par les professionnels de ville (psychologues, les psychomotriciens et les ergothérapeutes) et de définir les modalités de sa prise en charge par l’assurance maladie. A ce titre, il est proposé de créer un « forfait de bilan et intervention précoce » versé aux structures en charge de l’organisation du parcours des enfants.
 
 <!-- p. 323 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 #### b) Autres options possibles
 
@@ -10234,7 +9948,6 @@ Aucun article n’est abrogé.
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 ## IV. Evaluation des impacts
 
@@ -10278,7 +9991,6 @@ Néant.
 Néant.
 
 <!-- p. 325 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 ### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -10313,7 +10025,6 @@ Néant.
 L’application de cette mesure sera suivie dans l’annexe 3 au PLFSS.
 
 <!-- p. 326 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 <!-- tableau id=p326-t093 pages=326-327 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -10335,10 +10046,8 @@ L’application de cette mesure sera suivie dans l’annexe 3 au PLFSS.
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 <!-- p. 328 -->
-<!-- entete-page: Article 40 - Prise en charge de l’intervention précoce pour l’autisme et les troubles du neuro-développement -->
 
 l'article 9-6 ci-dessous ;
 
@@ -10429,7 +10138,6 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA sont parall�
 Cette mesure relève de la compétence des Etats membres.
 
 <!-- p. 330 -->
-<!-- entete-page: Article 41 - Accélérer la convergence tarifaire des forfaits soins des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
 
 #### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -10477,7 +10185,6 @@ P pour impact financier en année pleine et R pour impact en année réelle
 Cette mesure présente un impact économique important pour le secteur des EHPAD. Les moyens financiers supplémentaires alloués aux établissements sont destinés à accélérer le recrutement de personnels de soins, principalement des aides-soignantes, afin de renforcer plus rapidement la présence de soignants auprès des résidents.
 
 <!-- p. 331 -->
-<!-- entete-page: Article 41 - Accélérer la convergence tarifaire des forfaits soins des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
 
 #### b) impacts sociaux
 
@@ -10534,7 +10241,6 @@ Néant.
 La mise en œuvre de cette mesure sera suivie par la CNSA dans le cadre des campagnes de tarification des EHPAD.
 
 <!-- p. 332 -->
-<!-- entete-page: Article 41 - Accélérer la convergence tarifaire des forfaits soins des établissements d’hébergement pour personnes âgées dépendantes (EHPAD) -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -10589,7 +10295,6 @@ Le cas des associations de traitements, c’est-à-dire des produits utilisés c
 Parallèlement à ces évolutions, la mesure prévoit de modifier la place qui est accordée aux données relatives aux médicaments et produits par notre système de santé en continu. Les travaux de la mission menée par Dominique Polton, Bernard Bégaud et Franck von Lennep (2017) ont ainsi mis en avant la qualité de l’infrastructure de recueil des données en France, et le foisonnement d’initiatives médicales et scientifiques permettant d’améliorer les connaissances sur les médicaments déjà pris en charge. Ces travaux soulignent toutefois que certaines données ne sont pas suffisamment structurées, et dès lors ne peuvent pas être exploitées correctement. Pis, la mission met en évidence le retard pris par la France pour se doter d’une véritable stratégie d’analyse des données en vie réelle. Si, méthodologiquement, les observations produites « en vie réelle » ne peuvent pas remplacer celles issues des études cliniques bien conduites, elles contiennent toutefois des informations importantes, complémentaires à celles des études cliniques, pour s’assurer que les médicaments sont utilisés conformément aux recommandations, et qu’ils ne présentent pas d’effets indésirables ou de toxicités particulières qui n’auraient pas été observées initialement. Pour que ces données soient pleinement utilisées, il convient de mieux définir le cadre de leur recueil.
 
 <!-- p. 334 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 ### 2. Présentation des options d’action possibles et de la mesure retenue
 
@@ -10628,7 +10333,6 @@ Il paraît toutefois possible d’assouplir les règles en vigueur et de permett
 -au moment d’un dépôt de demande de prise en charge auprès des ministres et de la HAS, la commission spécialisée de la HAS (CNEDiMTS) rendra un premier avis rapide indiquant qu’un dispositif peut disposer d’un accès précoce, car il est innovant, est indiqué dans une maladie grave (mettant en jeu le pronostic vital) pour laquelle il n’y a pas d’alternative thérapeutique, et l’efficacité et la sécurité de ce dispositif sont établies au vu des études cliniques fournies ;
 
 <!-- p. 335 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 -dans le cadre de cet avis, un tarif temporaire (net) sera fixé par les ministres pour permettre la prise en charge de ce dispositif avant même la fin de l’évaluation complète de la HAS ; le prix facial sera librement fixé par l’industriel comme pour le mécanisme d’ATU ; le tarif temporaire net sera fixé au regard des règles usuelles de fixation des tarifs (appliquées aux tarifs nets), et lorsque cela est pertinent, des références conventionnelles existantes ;
 
@@ -10657,7 +10361,6 @@ L’introduction de cette mesure est en outre nécessaire pour permettre le suiv
 Plus généralement, la mesure permet également d’adapter les règles de prise en charge des médicaments, le cas échéant au regard des résultats des études de vie réelle menées (ou dès la première prise en charge). Il s’agit pour les ministres chargés de la santé et de la sécurité sociale de pouvoir arrêter des conditions particulières relatives à la prescription ou à l’utilisation des produits, en vue de leur prise en charge. Des dispositions similaires pour les dispositifs médicaux sont déjà en vigueur, et permettent par exemple d’encadrer les prescripteurs pouvant effectuer une première prescription en vue de la prise en charge. La mesure permettra également de limiter certaines durées de prise en charge, lorsqu’il n’est pas justifié que ces prises en charge se prolongent.
 
 <!-- p. 336 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 (8) Préciser les règles de prise en charge de l’homéopathie
 
@@ -10692,7 +10395,6 @@ Il convient de rappeler que l'article 48 du TFUE se limite à prévoir une simpl
 La mesure est compatible avec le droit européen.
 
 <!-- p. 337 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 ### 2. Introduction de la mesure dans l’ordre juridique interne
 
@@ -10734,7 +10436,6 @@ Les autres dispositions de la mesure participent directement à la maîtrise des
 -le meilleur recueil des données en vie réelle doit permettre de favoriser l’efficience des dépenses d’assurance maladie en favorisant notamment le respect des indications de prise en charge. Ce recueil est en outre nécessaire pour la mise en œuvre des dispositions relatives au suivi des indications des dispositifs médicaux disposant d’un accès précoce. À court terme, cette mesure doit participer aux économies liées à l’efficience de la structure de prescription, à hauteur de 30 M€, en permettant des actions plus personnalisées liées au suivi des conditions de prescription. A moyen terme (une fois les premiers résultats connus), la mesure permettra d’enrichir les informations à la disposition des ministres et de la HAS sur les produits de santé pris en charge, et sera susceptible de faire évoluer les conditions de prise en charge, dont les prix ;
 
 <!-- p. 338 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 -la mesure permettant de mieux encadrer les conditions de prise en charge (conditions de prescription, durées de prise en charge) participera également à la maîtrise des dépenses remboursées, le cas échéant après analyse des données en vie réelle, mais également au regard des avis de la HAS. À court terme, l’impact spécifique de cette mesure est estimé à 10 M€.
 
@@ -10781,7 +10482,6 @@ La mesure n’induit pas d’impact sur l’égalité entre les femmes et les ho
 La mesure n’induit pas d’impacts particuliers supplémentaires pour les assurés sociaux s’agissant de démarches ou de formalités administratives.
 
 <!-- p. 339 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -10810,7 +10510,6 @@ Aucune modalité particulière d’information n’est à prévoir.
 Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi de l’ONDAM.
 
 <!-- p. 340 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p340-t090 pages=340 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -10822,7 +10521,6 @@ Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p341-t051 pages=341 -->
 | portées sur la notification. Lorsque la mise en demeure reste sans effet, le directeur de l'organisme peut délivrer une contrainte qui, à défaut d'opposition du débiteur devant le tribunal des affaires de sécurité sociale, comporte tous les effets d'un jugement et confère notamment le bénéfice de l'hypothèque judiciaire. Une majoration de 10 % est applicable aux sommes réclamées qui n'ont pas été réglées aux dates d'exigibilité mentionnées dans la mise en demeure. Cette majoration peut faire l'objet d'une remise. Un décret en Conseil d'Etat définit les modalités d'application des quatre alinéas qui précèdent. | Lorsque la mise en demeure reste sans effet, le directeur de l'organisme peut délivrer une contrainte qui, à défaut d'opposition du débiteur devant le tribunal des affaires de sécurité sociale, comporte tous les effets d'un jugement et confère notamment le bénéfice de l'hypothèque judiciaire. Une majoration de 10 % est applicable aux sommes réclamées qui n'ont pas été réglées aux dates d'exigibilité mentionnées dans la mise en demeure. Cette majoration peut faire l'objet d'une remise. Un décret en Conseil d'Etat définit les modalités d'application des quatre alinéas qui précèdent. |
@@ -10834,7 +10532,6 @@ Le suivi de la mise en œuvre de la mesure sera réalisé dans le cadre du suivi
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 code et inscrites sur la liste prévue au 1° l'article L. 5126-6 dudit code, majoré le cas échéant du montant de la taxe sur la valeur ajoutée et d'une marge dont la valeur est fixée par arrêté des ministres chargés de la santé et de la sécurité sociale prenant en compte les frais inhérents à la gestion et à la dispensation de ces spécialités, est fixé par convention entre l'entreprise exploitant le médicament et le Comité économique des produits de santé conformément à l'article L. 162-17-4 du présent code ou, à défaut, par décision du comité. Il est fixé au plus tard dans un délai de soixante-quinze jours à compter de l'inscription de la spécialité sur la liste prévue au 1° de l'article L. 5126-6 du code de la santé publique ou, lorsque la spécialité figurait sur cette liste préalablement à l'obtention de l'autorisation de mise sur le marché, dans un délai de soixante-quinze jours à compter de l'obtention de cette autorisation. Les ministres concernés peuvent faire opposition conjointe à la décision du comité et arrêtent dans ce cas le tarif de responsabilité dans un délai de quinze jours à compter de cette décision.
 
@@ -10867,7 +10564,6 @@ III. - Lorsque le prix d'achat des spécialités acquitté par l'établissement 
 IV.-La base de remboursement d'une spécialité peut faire l'objet d'un tarif unifié fixé par décision du Comité économique des produits de santé. Dans ce cas, ce tarif unifié est appliqué aux spécialités génériques et à leurs spécialités princeps, aux spécialités biologiques similaires
 
 <!-- p. 343 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p343-t051 pages=343 -->
 | tarif unifié peut être modulé au regard de différences de posologie ou du circuit de distribution de la spécialité, notamment l'importation prévue à l'article L. 5124-13 du code de la santé publique. Lorsqu'un tarif unifié a été fixé pour une spécialité, l'application du III du présent article est effectuée par rapport à ce seul tarif unifié. | et à leurs spécialités biologiques de référence, ainsi qu'à toute spécialité comparable en ce qui concerne les indications ou la visée thérapeutique. Le cas échéant, le tarif unifié peut être modulé au regard de différences de posologie ou du circuit de distribution de la spécialité, notamment l'importation prévue à l'article L. 5124-13 du code de la santé publique. Lorsqu'un tarif unifié a été fixé pour une spécialité, l'application du III du présent article est effectuée par rapport à ce seul tarif unifié. |
@@ -10877,7 +10573,6 @@ IV.-La base de remboursement d'une spécialité peut faire l'objet d'un tarif un
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 sous forme de remise, la différence entre le chiffre d'affaires facturé aux établissements de santé, au titre de la période s'étendant de l'obtention de l'autorisation mentionnée à l'article L. 5121-12 du code de la santé publique à la première date d'inscription au remboursement, minoré le cas échéant des remises mentionnées au II du présent article au titre de cette même période, et celui qui aurait résulté de la valorisation des unités vendues au prix net de référence.
 
@@ -10912,7 +10607,6 @@ Le III du présent article est également applicable lorsque, pour une indicatio
 1° Soit au titre de l'autorisation prévue à l'article L. 5121-12 du code de la santé publique, sans que soit mise en place la prise en charge au titre de l'article L. 162-16-5-2 du présent code ;
 
 <!-- p. 345 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 2° Soit au titre de l'autorisation prévue à l'article L. 5121-12 du code de la santé publique ou au titre de l'article L. 162-16-5-2 du présent code, sans que soit mis en place un remboursement au titre d'une autorisation de mise sur le marché.
 
@@ -10937,7 +10631,6 @@ Pour les indications faisant l’objet d’une compensation mentionnée au prés
 VI.- Lorsqu'un médicament ayant fait l'objet d'un versement de remises au sens du II ou du V est inscrit au remboursement au titre d'une autorisation de mise sur le marché et fait l'objet d'un prix ou d'un tarif fixé par convention avec le Comité économique des produits de santé au titre de l'une ou de plusieurs de ses indications, la convention détermine le prix ou tarif net de référence du médicament au sens de l'article L. 162-18 et, le cas échéant, la restitution consécutive de tout ou partie de la remise versée en application du II ou du V du présent remise versée en application du II du présent article. Le montant de cette restitution résulte de la valorisation des unités vendues, et prises en charge au titre d'une autorisation temporaire d'utilisation ou en application de l'article L. 162-16-5-2 du présent code, au prix ou tarif net de référence, minorée du chiffre d'affaires facturé aux établissements de santé après déduction de la remise prévue au II du présent article, au titre des indications considérées et de l'année civile pour laquelle la remise avait été versée. Le montant de cette restitution ne peut excéder la remise versée en application du II, au titre des indications considérées et de l'année civile pour laquelle la remise avait été versée.
 
 <!-- p. 346 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 VI.- La prise en charge au titre de l'autorisation mentionnée à l'article L. 5121-12 du code de la santé publique est subordonnée, pour chaque indication considérée, au respect des conditions et engagements prévus au même article L. 5121-12. Il peut en outre être mis fin à cette prise en charge selon les mêmes conditions et modalités que celles mentionnées au III de l'article L. 162-16-5-2 du présent code.
 
@@ -10970,7 +10663,6 @@ II. – Les modalités d’application du présent article, et notamment les con
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 l'autorisation temporaire d'utilisation cesse de produire ses effets, être acheté, fourni, pris en charge et utilisé au profit des patients par les collectivités publiques pour une indication répondant à l'une des situations suivantes :
 
@@ -10997,7 +10689,6 @@ charge en application l’article L. 162-16-5-1-1 du présent code, peut, à com
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 III.- A.- Pour chaque indication thérapeutique considérée individuellement, la prise en charge mentionnée au I du présent article dure jusqu'à ce que l'un des événements suivants intervienne :
 
@@ -11038,7 +10729,6 @@ Dans le cas où une demande d'inscription sur la liste mentionnée à l'article 
 C.-Lorsque le laboratoire titulaire des droits d'exploitation de la spécialité n'a pas respecté les différentes conditions de délai relevant du présent III, le Comité économique des produits de santé peut prononcer une pénalité financière selon les modalités prévues à l'article L. 162-17-4 du présent code, dans des conditions fixées par décret en Conseil d'Etat.
 
 <!-- p. 349 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p349-t052 pages=349 -->
 | IV.-Les établissements de santé restent soumis aux obligations relatives au protocole d'utilisation, au recueil d'informations et à la transmission des données de suivi des patients traités prévus au V de l'article L. 5121-12 du code de la santé publique, pour chaque indication considérée, jusqu'à la fin de la prise en charge au titre de l'autorisation mentionnée au même article L. 5121-12 ou au titre de l'article L. 162-16-5-2 du présent code. V.-Les modalités d'application du présent article sont définies par décret en Conseil d'Etat. | D.-Le présent III est notamment applicable aux spécialités disposant ou ayant disposé d’une autorisation temporaire d’utilisation au titre du 1° ou au titre du 2° du I de l’article L. 5121-12 du code de la santé publique, et d’une prise en charge à ce titre. IV.-Les établissements de santé restent soumis aux obligations relatives au protocole d'utilisation, au recueil d'informations et à la transmission des données de suivi des patients traités prévus au V de l'article L. 5121-12 du code de la santé publique, pour chaque indication considérée, jusqu'à la fin de la prise en charge au titre de l'autorisation mentionnée au même article L. 5121-12 ou au titre de l'article L. 162-16-5-2 du présent code. IV. – Le dernier alinéa du I de l’article L. 162-16-5-1-1 est applicable aux prises en charge au titre du présent article. V.-Les modalités d'application du présent article sont définies par décret en Conseil d'Etat. |
@@ -11050,7 +10740,6 @@ C.-Lorsque le laboratoire titulaire des droits d'exploitation de la spécialité
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 ###### 162-17 du présent code et au titre de l’article L. 5123-2 du code de la santé publique.
 
@@ -11073,7 +10762,6 @@ Les médicaments inscrits sur la liste prévue au 1° de l'article L. 5126-6 du 
 L'inscription d'un médicament sur les listes mentionnées aux premier et deuxième alinéas peut, au vu des exigences de qualité et de sécurité des soins mettant en œuvre ce médicament, énoncées le cas échéant par la commission prévue à l'article L. 5123-3 du code de la santé publique, être assortie de conditions concernant la qualification ou la compétence des prescripteurs, l'environnement technique ou l'organisation de ces soins et d'un dispositif de suivi des patients traités.
 
 <!-- p. 351 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p351-t051 pages=351 -->
 | En ce qui concerne les médicaments officinaux et les préparations magistrales, un décret en Conseil d'Etat détermine les règles selon lesquelles certaines catégories de ces médicaments peuvent être exclues du remboursement par arrêté interministériel. | L’inscription peut également être assortie de conditions particulières de prescription, de dispensation ou d’utilisation, notamment de durées de prise en charge. En ce qui concerne les médicaments officinaux et les préparations magistrales, un décret en Conseil d'Etat détermine les règles selon lesquelles certaines catégories de ces médicaments peuvent être exclues du remboursement par arrêté interministériel. |
@@ -11085,7 +10773,6 @@ L'inscription d'un médicament sur les listes mentionnées aux premier et deuxi�
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 caisses d'assurance maladie. En accord, le cas échéant, avec la recommandation temporaire d'utilisation mentionnée ci-dessus et le protocole de suivi mentionné au même article L. 5121-12-1, l'arrêté peut fixer des conditions de prise en charge et comporter l'obligation pour le laboratoire ou le fabricant de déposer, notamment, pour l'indication considérée, une demande d'autorisation de mise sur le marché ou une demande d'inscription du produit ou de la prestation sur les listes mentionnées aux articles L. 162-17 ou L. 165-1 du présent code ou à l'article L. 5123-2 du code de la santé publique. Il peut également comporter l'obligation pour le laboratoire ou le fabricant de mettre en place un suivi particulier des patients. Cet arrêté peut également fixer les conditions de prise en charge d'une catégorie de spécialités pharmaceutiques, produits ou prestations présentant des caractéristiques analogues.
 
@@ -11106,7 +10793,6 @@ Lorsque la spécialité pharmaceutique, le produit ou la prestation n'est inscri
 Si l'arrêté de prise en charge comporte une obligation pour le laboratoire ou le fabricant édictée en application du premier alinéa du présent article et que, passé un délai de vingt-quatre mois après la publication de l'arrêté, cette obligation n'a pas été respectée, le comité économique des produits de santé peut fixer, après que l'entreprise a été mise en mesure de présenter ses observations, une pénalité annuelle à la charge du laboratoire ou du fabricant. Le montant de la pénalité ne peut être supérieur à 10 % du chiffre d'affaires réalisé en France par l'entreprise au titre du dernier exercice clos
 
 <!-- p. 353 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 France par l'entreprise au titre du dernier exercice clos pour le produit considéré ; elle est reconductible, le cas échéant, chaque année.
 
@@ -11137,7 +10823,6 @@ En application des orientations qu'il reçoit annuellement des ministres compét
 1° Le prix mentionné à l'article L. 162-16-5 de ces médicaments, à l'exception de ceux inscrits sur la liste prévue au 1° de l'article L. 5126-6 du code de la santé publique qui ne bénéficient pas d'une autorisation de mise sur le marché et, le cas échéant, l'évolution de ce prix, notamment en fonction des volumes de vente ;
 
 <!-- p. 354 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 2° Le cas échéant, les remises prévues en application des articles L. 138-13, L. 138-19-4, L. 162-18 et L. 162-16-5-1 ;
 
@@ -11180,7 +10865,6 @@ Cette pénalité ne peut être supérieure à 10 % du chiffre d'affaires hors ta
 Son montant est fixé en fonction de la gravité de l'infraction sanctionnée par le retrait de visa de publicité et de l'évolution des ventes des spécialités concernées durant la période définie à l'alinéa précédent.
 
 <!-- p. 355 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 En cas de manquement par une entreprise à un engagement souscrit en application du 4° bis, le comité économique des produits de santé peut prononcer, après que l'entreprise a été mise en mesure de présenter ses observations, une pénalité financière à l'encontre de ladite entreprise.
 
@@ -11229,7 +10913,6 @@ Ces conventions sont conclues entre, d'une part, le comité visé à l'article L
 II. – Pour les  spécialités susceptibles d’être utilisées, au moins en partie, concomitamment ou séquentiellement avec d'autres médicaments, le remboursement par l'assurance maladie des spécialités pharmaceutiques inscrites, au moins pour l’une de leurs indications, sur les listes prévues aux
 
 <!-- p. 356 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p356-t051 pages=356 -->
 | Les remises sont recouvrées par les organismes mentionnés à l'article L. 213-1 désignés par le directeur de l'Agence centrale des organismes de sécurité sociale. Les prix nets, tarifs nets ou coûts nets s'entendent déduction faite de ces remises. Les conventions conclues au titre des spécialités bénéficiant, pour l'une de leurs indications, d'une autorisation mentionnée à l'article L. 5121-12 du code de la santé publique ou d'une prise en charge au titre de l'article L. 162-16-5-2 du présent code n'incluent que des remises portant sur les unités vendues à compter de la signature de la convention. Elles incluent également des prévisions relatives aux volumes de vente, le cas échéant indication par indication, pour les trois prochaines années. Sur la base de ces éléments et après que l'entreprise a été mise en mesure de présenter ses observations, le Comité économique des produits de santé fixe un prix net de référence pour chaque spécialité. Ce prix net de référence est calculé en défalquant les remises mentionnées au premier alinéa du présent article, qui pourraient être dues au titre des trois prochaines années, du prix ou du tarif de remboursement mentionnés aux articles L. 162-16-4, L 162-16-5 ou L. 162-16-6. Les conventions peuvent déterminer un prix net de référence plus bas que celui qui résulterait de l'application du sixième alinéa du présent article. A défaut de convention prévoyant des remises, le prix ou tarif de remboursement tient lieu de prix net de référence. | premier et deuxième alinéas de l’article L. 162-17, aux articles L. 162-22-7 ou L. 162-23-6, ou prises en charge au titre de l’article L. 162-17-2-1, peut être subordonné au versement obligatoire de remises par les entreprises qui exploitent ces spécialités. Les remises peuvent concerner une spécialité ou, le cas échéant, un ensemble de spécialités comparables ou répondant à des visées thérapeutiques similaires. Les remises peuvent notamment prendre en compte au moins l’un des critères prévus aux I ou II de l'article L. 162-16-4 du présent code, appliqué aux prix nets ou aux tarifs nets au sens du quatrième alinéa de l'article L. 162-18. Ces remises sont fixées par convention entre l’entreprise exploitant la spécialité et le Comité économique des produits de santé ou, à défaut, par décision de ce dernier. III.- Les remises sont recouvrées par les organismes mentionnés à l'article L. 213-1 désignés par le directeur de l'Agence centrale des organismes de sécurité sociale. Les prix nets, tarifs nets ou coûts nets s'entendent déduction faite de ces remises. IV.- Les conventions conclues au titre des spécialités bénéficiant, pour l'une de leurs indications, d'une autorisation mentionnée à l'article L. 5121-12 du code de la santé publique ou d'une prise en charge au titre de l'article L. 162-16-5-2 du présent code n'incluent que des remises portant sur les unités vendues à compter de la signature de la convention. Elles incluent également des prévisions relatives aux volumes de vente, le cas échéant indication par indication, pour les trois prochaines années. Sur la base de ces éléments et après que l'entreprise a été mise en mesure de présenter ses observations, le Comité économique des produits de santé fixe un prix net de référence pour chaque spécialité. Ce prix net de référence est calculé en défalquant les remises mentionnées au premier alinéa I et au II du présent article, qui pourraient être dues au titre des trois prochaines années de la prochaine année, du prix ou du tarif de remboursement mentionnés aux articles L. 162-16-4, L 162-16-5 ou L. 162-16-6. Les conventions peuvent déterminer un prix net de référence plus bas que celui qui résulterait de l'application du sixième deuxième alinéa du présent article IV. A défaut de convention ou de décision prévoyant des remises, le prix ou tarif de remboursement tient lieu de prix net de référence. |
@@ -11239,7 +10922,6 @@ II. – Pour les  spécialités susceptibles d’être utilisées, au moins en p
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 ##### Article L. 165-1-4 nouveau
 
@@ -11252,7 +10934,6 @@ II. – Pour les indications faisant l’objet d’une compensation mentionnée 
 III. – Lorsqu'un produit ou une prestation ayant fait l’objet d'un versement de remises au sens du III est inscrit au remboursement au titre de l’article L. 165-1 et fait l’objet d’un prix ou d'un tarif fixé par convention avec le Comité économique des produits de santé au titre de l’une ou de plusieurs de ses indications, la convention détermine le prix ou tarif net de référence du produit ou de la prestation au sens de l’article L. 165-4 et, le cas échéant, la restitution consécutive de tout ou partie de la remise versée en application du II du présent article. Le montant de cette restitution résulte de la valorisation des unités vendues, et prises en charge au titre du présent I, au prix ou tarif net de référence, minorée du chiffre d’affaires facturé aux établissements de santé après déduction de la remise prévue au II du présent article, au titre des indications considérées et de l’année civile pour laquelle la remise avait été versée. Le montant de cette restitution ne peut excéder la remise versée en application du II, au titre
 
 <!-- p. 358 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- tableau id=p358-t051 pages=358-359 -->
 |  | des indications considérées et de l’année civile pour laquelle la remise avait été versée. IV. – Les dispositions de l’article L. 162-16-5-4 sont applicables aux produits et prestations faisant l’objet de la prise en charge mentionnée au I du présent article. |
@@ -11264,10 +10945,8 @@ III. – Lorsqu'un produit ou une prestation ayant fait l’objet d'un versement
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 <!-- p. 360 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 III. ― Une demande au titre du 2° du I n'est recevable que si l'une des conditions suivantes est remplie :
 
@@ -11322,7 +11001,6 @@ Ce recueil d'informations concerne notamment les personnes appartenant à des po
 Pour les médicaments autorisés au titre du même IV, les prescripteurs transmettent à l'agence, à l'expiration de l'autorisation et, le cas échéant, à l'occasion de chaque traités. La nature de ces données est précisée par l'autorisation.
 
 <!-- p. 361 -->
-<!-- entete-page: Article 42 - Renforcer l’accès précoce à certains produits de santé innovants, tout en assurant la pérennité du système de prise en charge -->
 
 Ces autorisations peuvent également être subordonnées par l'Agence nationale de sécurité du médicament et des produits de santé à la mise en place d'un protocole d'utilisation thérapeutique et de recueil d'informations.
 
@@ -11363,7 +11041,6 @@ Le taux de substitution des médicaments génériques peut progresser substantie
 -préciser les cas où la mention « non substituable » est autorisée et demander une justification de cette mention dans chaque cas : pour mieux définir les situations où le recours à cette mention est absolument nécessaire, une liste positive des situations dans lesquelles cette mention est acceptable sera établie par arrêté, après avis de l’ANSM. Il sera par ailleurs demandé à chaque médecin de justifier sur son ordonnance la raison de l’apposition de la mention « non substituable », en cohérence avec les situations précisées dans l’arrêté. Pour faciliter cette opération, le médecin pourra recourir à son logiciel d’aide à la prescription pour l’inscription de cette mention, ainsi que de sa justification (en replacement de l’obligation manuscrite existante actuellement).
 
 <!-- p. 363 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 -rembourser le médicament princeps sur la base du prix du médicament générique : sauf dans le cas où l’absence de substitution est médicalement justifiée (attesté par la mention « non substituable » employée dans les situations listées et justifiée sur l’ordonnance), la mesure conduit à laisser à la charge de l’assuré la différence entre le prix du médicament princeps qu’il souhaite conserver et le médicament générique qu’il refuse. En effet, la stricte équivalence thérapeutique entre ces deux médicaments ne justifie pas que la sécurité sociale continue à supporter un coût plus élevé sans aucun bénéfice supplémentaire pour les patients. La mesure prévoit en outre l’obligation pour le pharmacien de proposer au patient un médicament générique, qui sera pris en charge dans les conditions usuelles, ce qui permet dès lors une information complète du patient et la possibilité pour ce dernier de disposer d’un médicament sans reste à charge particulier.
 
@@ -11390,7 +11067,6 @@ Les conseils d’administration de l’ACOSS, de la CNAF, de la CNAV et de la ca
 Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallèlement été informés du projet de loi.
 
 <!-- p. 364 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 ## III. Aspects juridiques
 
@@ -11436,7 +11112,6 @@ L’article L. 5125-23-4 du code de la santé publique est abrogé.
 L’augmentation d’un point du taux de substitution au sein du répertoire représente une économie théorique moyenne pour l’assurance maladie obligatoire d’environ 17 M€. Sous le double effet d’une augmentation d’environ 10 points du taux de substitution en deux ans, et de la renégociation de la rémunération sur objectifs de santé publique (ROSP) pharmacien, une économie d’au moins 80 M€ est attendue de l’élargissement de l’incitation à la substitution (remboursement sur la base du prix du médicament princeps hors cas médicalement justifié et application plus large du mécanisme « tiers payant contre générique » par les pharmaciens) et du meilleur encadrement du recours à la mention non substituable.
 
 <!-- p. 365 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 Une économie minimale de 100 M€ est par ailleurs attendue grâce à la possibilité de substituer, dans des conditions bien définies, des médicaments de référence par des médicaments hybrides, suite également à une révision de prix de ces médicaments hybrides.
 
@@ -11497,7 +11172,6 @@ Cette mesure ne présente pas d’impact particulier sur les assurés, s’agiss
 Cette mesure nécessitera une adaptation du système d’information des caisses d’assurance maladie, pour intégrer les nouvelles conditions de prise en charge des médicaments du répertoire des génériques.
 
 <!-- p. 366 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 #### c) impacts sur le budget et l’emploi dans les caisses de sécurité sociale et les administrations publiques.
 
@@ -11522,7 +11196,6 @@ Une information des assurés relative aux nouvelles modalités de prise en charg
 Le suivi de la mise en œuvre de la mesure sera réalisée dans le cadre du suivi du respect de l’ONDAM.
 
 <!-- p. 367 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -11555,7 +11228,6 @@ On entend par :
 5° a) Sans préjudice des articles L. 611-2 et suivants du code de la propriété intellectuelle, spécialité générique d'une spécialité de référence, celle qui a la même composition qualitative et quantitative en principes actifs, la même forme pharmaceutique et dont la bioéquivalence avec la spécialité de référence est démontrée par des études de biodisponibilité appropriées. Une spécialité ne peut être qualifiée de spécialité de référence que si son autorisation de mise sur le marché a été délivrée au vu d'un dossier comportant, dans des conditions fixées par voie réglementaire, l'ensemble des données nécessaires et suffisantes à elles seules pour son évaluation. Pour l'application du présent alinéa, les différentes formes pharmaceutiques orales à libération immédiate sont actif sont regardés comme ayant la même composition qualitative en principe actif, sauf s'ils présentent des propriétés sensiblement différentes au regard de la sécurité ou de l'efficacité. Dans ce cas, des informations supplémentaires fournissant la preuve de la sécurité et de l'efficacité des différents sels, esters ou dérivés d'une substance active autorisée doivent être données par le demandeur de l'autorisation de mise sur le marché ;
 
 <!-- p. 368 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 b) Groupe générique, le regroupement d'une spécialité de référence et des spécialités qui en sont génériques. Toutefois, une spécialité remplissant les conditions pour être une spécialité de référence, qui présente la même composition qualitative en substance active, la même composition quantitative en substance active ou, à défaut, une fraction thérapeutique active identique dans les limites prévues à l'annexe I de la directive 2001/83/ CE du Parlement européen et du Conseil du 6 novembre 2001 instituant un code communautaire relatif aux médicaments à usage humain, et la même forme pharmaceutique qu'une spécialité de référence d'un groupe générique déjà existant, et dont la bioéquivalence avec cette spécialité est démontrée par des études de biodisponibilité appropriées, peut aussi figurer dans ce groupe générique, à condition que ces deux spécialités soient considérées comme relevant d'une même autorisation de mise sur le marché globale, définie par voie réglementaire et qu'elles ne présentent pas de propriétés sensiblement différentes au regard de la sécurité ou de l'efficacité. En l'absence de spécialité de référence, un groupe générique peut être constitué de spécialités ayant la même composition qualitative et quantitative en principes actifs, la même forme pharmaceutique et dont les caractéristiques en termes de sécurité et d'efficacité sont équivalentes. Pour l'application du présent b, sont inscrites au répertoire des groupes génériques les spécialités qui se présentent sous une forme pharmaceutique orale à libération modifiée différente de celle de la spécialité de référence, à condition que ces spécialités et la spécialité de référence appartiennent à la même catégorie de forme pharmaceutique à libération modifiée et qu'elles ne présentent pas de propriétés sensiblement différentes au regard de la sécurité ou de l'efficacité ;
 
@@ -11576,7 +11248,6 @@ Pour l'application du présent b, peuvent être inscrits au répertoire des spé
 - n'est pas susceptible d'entraîner des différences significatives en termes d'efficacité thérapeutique ou d'effets indésirables.
 
 <!-- p. 369 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 composition qualitative et quantitative en substance, la même forme pharmaceutique et qui ont une activité thérapeutique équivalente à celle de la spécialité de référence. Les spécialités dont la ou les substances actives sont exclusivement une ou plusieurs substances minérales sont considérées comme ayant une composition qualitative identique dès lors que leur substance active minérale répond aux spécifications des monographies de la pharmacopée, lorsqu'elles existent, et qu'elle n'est pas susceptible d'entraîner des différences significatives en termes d'efficacité thérapeutique ou d'effets indésirables ;
 
@@ -11609,7 +11280,6 @@ Le directeur général de l'agence procède à l'inscription de la spécialité 
 Préalablement à cette commercialisation, le titulaire de l'autorisation de mise sur le marché de la spécialité générique informe le directeur général de l'agence des indications, formes pharmaceutiques et dosages de la spécialité de référence pour lesquels les droits de
 
 <!-- p. 370 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 <!-- tableau id=p370-t051 pages=370 -->
 | Aux seules fins d'en garantir la publicité, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé tient disponible au public la liste des titres de propriété intellectuelle attachés à une spécialité de référence si le titulaire de l'autorisation de mise sur le marché de cette spécialité la lui a communiquée à cet effet. Le laboratoire est seul responsable de l'exactitude des informations fournies. | propriété intellectuelle n'ont pas expiré. Aux seules fins d'en garantir la publicité, le directeur général de l'Agence nationale de sécurité du médicament et des produits de santé tient disponible au public la liste des titres de propriété intellectuelle attachés à une spécialité de référence si le titulaire de l'autorisation de mise sur le marché de cette spécialité la lui a communiquée à cet effet. Le laboratoire est seul responsable de l'exactitude des informations fournies. Pour les spécialités hybrides, il est créé un registre des groupes hybrides comportant les groupes dans lesquels sont regroupés une spécialité de référence et des spécialités qui en sont hybrides. Sont fixées par décret en Conseil d’Etat les conditions d’élaboration de ce registre, et notamment les modalités d’inscription des spécialités dans les groupes hybrides correspondants ou de radiation des spécialités de ces groupes par le directeur général de l’Agence nationale de sécurité des médicaments et des produits de santé. Un arrêté des ministres chargés de la santé et de la sécurité sociale fixe la liste des classes de médicaments pouvant faire l’objet de groupes inscrits sur ce registre. |
@@ -11619,7 +11289,6 @@ Préalablement à cette commercialisation, le titulaire de l'autorisation de mis
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 Lorsque le pharmacien délivre par substitution à la spécialité prescrite une spécialité du même groupe générique, il doit inscrire le nom de la spécialité qu'il a délivrée. Il en est de même lorsque le pharmacien délivre une spécialité au vu d'une prescription libellée en dénomination commune.
 
@@ -11662,10 +11331,8 @@ Dans le cas où il initie un traitement avec un médicament biologique, le presc
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 <!-- p. 373 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 Lorsque le pharmacien d'officine délivre, en application du troisième alinéa de l'article L. 5125-23, de l'article L. 5125-23-3 ou de l'article L. 5125-23-4 du code de la santé publique, une spécialité figurant sur la liste mentionnée au premier alinéa de l'article L. 162-17 autre que celle qui a été prescrite, cette substitution ne doit pas entraîner une dépense supplémentaire pour l'assurance maladie supérieure à la dépense qu'aurait entraînée la délivrance de la spécialité générique ou du médicament biologique similaire le plus cher du même groupe.
 
@@ -11700,7 +11367,6 @@ VII. - Les médicaments dispensés par un pharmacien en application de l'article
 Les médicaments renouvelés par une infirmière ou un infirmier en application du quatrième alinéa de l'article L. 4311-1 du code de la santé publique sont pris en charge par les organismes d'assurance maladie, sous réserve que ces médicaments soient inscrits sur la liste des spécialités
 
 <!-- p. 374 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 <!-- tableau id=p374-t051 pages=374 -->
 | 17 du présent code. Les médicaments dispensés par un pharmacien en application du deuxième alinéa de l'article L. 5125-23-1 du code de la santé publique sont pris en charge par les organismes d'assurance maladie, sous réserve que ces médicaments soient inscrits sur la liste des spécialités remboursables prévue au premier alinéa de l'article L. 162-17 du présent code. | remboursables prévue au premier alinéa de l'article L. 162-17 du présent code. Les médicaments dispensés par un pharmacien en application du deuxième alinéa de l'article L. 5125-23-1 du code de la santé publique sont pris en charge par les organismes d'assurance maladie, sous réserve que ces médicaments soient inscrits sur la liste des spécialités remboursables prévue au premier alinéa de l'article L. 162-17 du présent code. |
@@ -11711,7 +11377,6 @@ Les médicaments renouvelés par une infirmière ou un infirmier en application 
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: Article 43 - Favoriser le recours aux médicaments génériques et biosimilaires -->
 
 <!-- tableau id=p375-t054 pages=375 -->
 | Les établissements de santé | exerçant les activités | exerçant les activités |
@@ -11768,7 +11433,6 @@ Enfin, une dernière option aurait été de modifier les paramètres de calcul d
 Cette mesure a un impact significatif sur les dépenses des régimes obligatoires de base. Elle relève donc du champ de la loi de financement de la sécurité sociale en application du 2° du B du V de l’article LO 111-3 du code de la sécurité sociale.
 
 <!-- p. 377 -->
-<!-- entete-page: Article 44 – Ajustement exceptionnel de la revalorisation des prestations sociales -->
 
 ## II. Consultations préalables à la saisine du Conseil d’Etat
 
@@ -11812,7 +11476,6 @@ Aucun article n’est abrogé.
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: Article 44 – Ajustement exceptionnel de la revalorisation des prestations sociales -->
 
 ## IV. Evaluation des impacts
 
@@ -11858,7 +11521,6 @@ Compte tenu de son effet individuel faible, cette mesure aura un impact limité 
 Compte tenu du faible effet de la mesure sur le montant des prestations concernées, cette mesure aura un impact limité sur leurs bénéficiaires. Par ailleurs, le champ de la mesure, qui inclut l’ensemble des prestations sociales hormis les minima sociaux, conduit à répartir également l’effort de redressement des finances publiques et à préserver la situation des personnes disposant des ressources les plus modestes.
 
 <!-- p. 379 -->
-<!-- entete-page: Article 44 – Ajustement exceptionnel de la revalorisation des prestations sociales -->
 
 #### Impact sur les jeunes
 
@@ -11913,7 +11575,6 @@ Une information sera assurée par les caisses et les services de l’Etat charg�
 Cette mesure fera l’objet d’un suivi par les organismes de sécurité sociale et par la direction de la sécurité sociale dans le cadre des PQE.
 
 <!-- p. 380 -->
-<!-- entete-page: Article 44 – Ajustement exceptionnel de la revalorisation des prestations sociales -->
 
 ## Annexe : prestations relevant de l’article L. 161-25 selon qu’elles sont concernées ou non par la mesure
 
@@ -11968,7 +11629,6 @@ Par ailleurs, le CMG peut également être versé lorsque la famille ou le ména
 En plus du CMG, les parents qui font garder leur enfant bénéficient d’une aide fiscale, sous la forme d’un crédit d’impôt sur le revenu.
 
 <!-- p. 382 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 Actuellement, le barème applicable au CMG1 est le suivant :
 
@@ -12018,7 +11678,6 @@ La mesure consiste à majorer les montants maximum du CMG « emploi direct » et
 [^1]: 1 Depuis 2012, les plafonds de ressources applicables au CMG sont majorés de 40% pour les parents isolés. Le barème présenté ici correspond au cas général (hors majoration).
 
 <!-- p. 383 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 Le niveau de cette majoration du montant maximum de CMG sera fixé par décret. Elle pourrait être égale à la majoration du montant déjà prévue pour les bénéficiaires de l’AAH et les familles monoparentales, soit + 30 %.
 
@@ -12072,7 +11731,6 @@ Le conseil de l’UNCAM et le conseil d’administration de la CNSA ont parallè
 La collectivité territoriale de Saint-Pierre-et-Miquelon a été consultée en application de l’article L. 3444-1 du code général des collectivités territoriales.
 
 <!-- p. 384 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 ## III. Aspects juridiques
 
@@ -12116,7 +11774,6 @@ Aucun article n’est abrogé.
 Il convient de noter qu’à Saint-Pierre-et-Miquelon, les plafonds de ressources du CMG sont déjà majorés pour l’ensemble des allocataires par rapport à ceux de la métropole compte tenu de la cherté de la vie dans ce territoire. S’appliquent également sur ce territoire les majorations spécifiques pour les parents isolés, bénéficiaires de l’AAH et parents en horaires décalés.
 
 <!-- p. 385 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 ## IV. Evaluation des impacts
 
@@ -12160,7 +11817,6 @@ Pour les familles bénéficiant du CMG « emploi direct » pour l’accueil d’
 Ces montants seront revalorisés au 1er avril 2019.
 
 <!-- p. 386 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 Pour les familles bénéficiant du CMG « structure » pour l’accueil d’un enfant en situation de handicap ou ayant par ailleurs un enfant en situation de handicap bénéficiaire de l’AEEH, le gain mensuel après CRDS pourra atteindre jusqu’à :
 
@@ -12210,7 +11866,6 @@ Cette mesure, en facilitant l’accès des familles aux modes d’accueil indivi
 Cette mesure ne nécessite pas de démarche administrative spécifique de la part des assurés mais une information spécifique devra être adressée aux familles dont l’enfant en âge d’être gardé bénéficie de l’AEEH afin qu’elles aient connaissance de cette majoration.
 
 <!-- p. 387 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -12247,7 +11902,6 @@ La mesure vise alternativement :
 Le 3e objectif pourra être mesuré en suivant l’évolution du nombre de familles bénéficiaires de l’AEEH et du CMG.
 
 <!-- p. 388 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 <!-- tableau id=p388-t088 pages=388-390 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -12266,7 +11920,6 @@ Le 3e objectif pourra être mesuré en suivant l’évolution du nombre de famil
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 <!-- tableau id=p390-t392 pages=390 -->
 - **Titre** : Ordonnance n° 77-1102 du 26 septembre 1977 portant extension et adaptation au departement de Saint-Pierre-et-Miquelon de diverses dispositions relatives aux affaires sociales
@@ -12289,7 +11942,6 @@ Le 3e objectif pourra être mesuré en suivant l’évolution du nombre de famil
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: Article 45 - Majoration du montant maximum du complément de mode de garde pour les familles au titre de l’enfant en situation de handicap -->
 
 aux articles L. 821-1 et L. 821-2 du présent code et aux articles L. 5423-1 et L. 5423-2 du code du travail ;
 
@@ -12391,7 +12043,6 @@ Actuellement, le barème applicable au CMG1 est le suivant :
 [^1]: 1 Depuis 2012, les plafonds de ressources applicables au CMG sont majorés de 40% pour les parents isolés. Le barème présenté ici correspond au cas général (hors majoration).
 
 <!-- p. 393 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 <!-- tableau id=p393-t051 pages=393 -->
 | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche | Montant plafond du CMG « structure » en cas de recours à une association ou une entreprise employant une garde à domicile ou en cas de recours à une micro-crèche |
@@ -12425,7 +12076,6 @@ C’est pourquoi il est proposé d’accompagner cette mesure d’avancement en 
 D’autre part, à l’instar du CMG emploi direct à compter de l’année 2019, le CMG structure pourra dans l’avenir être versé en tiers payant, ce qui permettra que l’ensemble des aides à la garde financées par la Branche famille puissent être versées selon cette modalité qui donne aux familles une lisibilité immédiate du coût réel pour elles de l’accueil de leur enfant. La différence avec le CMG « emploi direct » est que la prestation serait versée au gestionnaire et non aux 1 Art. L. 131-1 du code de l’éducation 2 Art. R. 543-2 du CSS allocataires, afin que le gestionnaire impute le montant sur la facture mensuelle des parents, qui serait ainsi nette du CMG auquel a droit le foyer. La mise en œuvre de cette mesure permettra enfin d’accroitre l’effet de levier de cette prestation, la complexité des processus actuels et de leur éclatement ayant pour effet de minorer la perception de la générosité des aides publiques mobilisées. Les parents qui ont recours à un service (service de garde à domicile, micro-crèche, crèche familiale) n’auront plus grâce à cette mesure à avancer les frais du coût de la structure. Cela représentera par rapport à la situation actuelle un gain en trésorerie de deux mois pour les familles, au-delà de la simplification en gestion représentée.
 
 <!-- p. 394 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 Ces mesures seront rendues applicables à Saint-Pierre-et-Miquelon.
 
@@ -12464,7 +12114,6 @@ La mesure relève de la seule compétence de la France.
 Il convient de rappeler que l’article 48 du TFUE se limite à prévoir une simple coordination des législations des États membres. Les règles européennes de coordination ne mettent pas en œuvre une harmonisation des régimes nationaux de sécurité sociale. Les États membres demeurent souverains pour organiser leurs systèmes de sécurité sociale.
 
 <!-- p. 395 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 #### b) La mesure est-elle compatible avec le droit européen, tel qu’éclairé par la jurisprudence de la Cour de justice des communautés européennes (CJUE) : règles relatives à la concurrence, aux aides d’Etat, à l’égalité de traitement, dispositions de règlement ou de directive…et/ou avec celle de la Cour européenne des droits de l’Homme (CEDH) ?
 
@@ -12510,7 +12159,6 @@ Le coût net de la prolongation du CMG à taux plein au-delà des 3 ans de l’e
 Enfin, concernant la mesure CMG « structure » en tiers payant, il est à noter que pour la première année de mise en œuvre, comme les caisses verseront plus rapidement le CMG « structure » aux associations et entreprises puisque les démarches administratives seront simplifiées et dématérialisées, un impact en trésorerie sera à prévoir.
 
 <!-- p. 396 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 <!-- tableau id=p396-t092 pages=396 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 P ou R | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 |
@@ -12549,7 +12197,6 @@ Cette mesure lève donc un frein au recours à l’accueil individuel et partici
 Néant.
 
 <!-- p. 397 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 #### Impact sur les personnes en situation de handicap
 
@@ -12594,7 +12241,6 @@ La mesure relative à l’ARS entrera en vigueur au 1er janvier 2019 et ne se tr
 Compte tenu des délais d’adaptation requis pour les systèmes d’information de la CNAF, de la CCMSA et de l’ACOSS, la mesure de prolongation du CMG à taux plein jusqu’à l’entrée en école pré élémentaire ne pourrait être envisagée qu’à partir de janvier 2020. Compte tenu du fait que les écoles pré élémentaires se doivent, dès la rentrée de septembre 2019, d’accueillir les enfants nés jusqu’au 31 décembre 2019, la mesure n’aurait en tout état de cause pas eu d’impact en 2019.
 
 <!-- p. 398 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 Pour la mesure CMG « structure » en tiers payant, les travaux qui doivent être engagés par la Branche famille débuteront à partir de 2020 et la mesure devrait être opérationnelle en 2022. Dans l’attente, la procédure actuelle de versement aux familles perdurera.
 
@@ -12609,7 +12255,6 @@ Le nombre d’enfants bénéficiaires de la mesure de prolongation du CMG sera s
 Pour la mesure CMG « structure » en tiers payant, un comité de suivi piloté par la DSS et associant la Branche famille sera mis en place.
 
 <!-- p. 399 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -12666,7 +12311,6 @@ II.-Lorsque le ménage ou la personne emploie un assistant maternel agréé, le 
 Lorsque le ménage ou la personne emploie une personne mentionnée à l'article L. 7221-1 du code du travail, le montant mentionné au a du I correspond à une fraction, fixée par décret, des cotisations et contributions sociales, dans la limite d'un plafond par ménage après prise en compte de la déduction prévue au I bis de l'article L. 241-10 du présent code. Le plafond mentionné
 
 <!-- p. 400 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 <!-- tableau id=p400-t051 pages=400 -->
 | au présent alinéa est fixé par décret. Il est revalorisé conformément à l'évolution des prix à la consommation hors tabac, par arrêté du ministre chargé de la sécurité sociale. III.-L'aide mentionnée au b du I est égale à une part, fixée par décret, du salaire net servi et des indemnités mentionnées à l'article L. 423-4 du code de l'action sociale et des familles. Elle est calculée par enfant en cas d'emploi d'un assistant maternel agréé et par ménage en cas d'emploi d'une personne mentionnée à l'article L. 7221-1 du code du travail. Toutefois, le montant versé ne peut excéder un plafond variant en fonction des ressources du ménage, du nombre d'enfants à charge et suivant que cette charge est assumée par une personne seule ou un couple, selon un barème défini par décret. Ce plafond est majoré, dans des conditions prévues par décret : 1° Lorsque la personne seule ou les deux membres du couple ont des horaires de travail spécifiques ; 2° Lorsque la personne seule ou l'un des membres du couple bénéficie de la prestation instituée aux articles L. 821-1 et L. 821-2 du présent code ; 3° Lorsque la charge du ou des enfants est assumée par une personne seule. IV.-Par dérogation aux dispositions du premier alinéa de l'article L. 531-1, le complément de libre choix du mode de garde est également versé, à un montant réduit, pour la garde d'un enfant ayant un âge supérieur à l'âge mentionné à cet article mais inférieur à un âge limite. V.-Un décret détermine les conditions de cumul, pour un même enfant ou plusieurs enfants, des compléments de libre choix du mode de garde versés au titre de modes de garde différents. | au présent alinéa est fixé par décret. Il est revalorisé conformément à l'évolution des prix à la consommation hors tabac, par arrêté du ministre chargé de la sécurité sociale. III.-L'aide mentionnée au b du I est égale à une part, fixée par décret, du salaire net servi et des indemnités mentionnées à l'article L. 423-4 du code de l'action sociale et des familles. Elle est calculée par enfant en cas d'emploi d'un assistant maternel agréé et par ménage en cas d'emploi d'une personne mentionnée à l'article L. 7221-1 du code du travail. Toutefois, le montant versé ne peut excéder un plafond variant en fonction des ressources du ménage, du nombre d'enfants à charge et suivant que cette charge est assumée par une personne seule ou un couple, selon un barème défini par décret. Ce plafond est majoré, dans des conditions prévues par décret : 1° Lorsque la personne seule ou les deux membres du couple ont des horaires de travail spécifiques ; 2° Lorsque la personne seule ou l'un des membres du couple bénéficie de la prestation instituée aux articles L. 821-1 et L. 821-2 du présent code ; 3° Lorsque la charge du ou des enfants est assumée par une personne seule. IV.-Par dérogation aux dispositions du premier alinéa de l'article L. 531-1, le complément de libre choix du mode de garde est également versé, à un montant réduit, pour la garde d'un enfant ayant un âge supérieur à l'âge mentionné à cet article mais inférieur à un âge limite. Toutefois, pour les enfants ayant atteint l’âge limite mentionné au premier alinéa de l’article L. 531-1 entre le 1er janvier et le 31 août de l’année, la prestation demeure versée intégralement. V.-Un décret détermine les conditions de cumul, pour un même enfant ou plusieurs enfants, des compléments de libre choix du mode de garde versés au titre de modes de garde différents. |
@@ -12676,7 +12320,6 @@ Lorsque le ménage ou la personne emploie une personne mentionnée à l'article 
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 <!-- tableau id=p401-t051 pages=401 -->
 | 3° Lorsque la charge du ou des enfants est assumée par une personne seule. Pour la garde d'un enfant qui répond à la condition d'âge mentionnée au IV de l'article L. 531-5, les montants versés sont réduits. L'aide n'est versée que si l'enfant est gardé un minimum d'heures au cours du mois, dans des conditions définies par décret. L'aide est versée par l'organisme débiteur de prestations familiales. Par dérogation au premier alinéa du présent article, le complément de libre choix du mode de garde de la prestation d'accueil du jeune enfant peut être versé au ménage ou à la personne qui recourt, pour assurer la garde d'un enfant, à un établissement d'accueil de jeunes enfants mentionné à l'article L. 2324-1 du code de la santé publique, dont la capacité d'accueil maximale ne dépasse pas un seuil fixé par décret, sous réserve que la tarification appliquée par l'établissement ne dépasse pas un montant horaire maximal fixé par décret. | 3° Lorsque la charge du ou des enfants est assumée par une personne seule. Pour la garde d'un enfant qui répond à la condition d'âge mentionnée au IV de l'article L. 531-5, les montants versés sont réduits dans les conditions prévues audit IV. L'aide n'est versée que si l'enfant est gardé un minimum d'heures au cours du mois, dans des conditions définies par décret. L'aide est versée par l'organisme débiteur de prestations familiales. Par dérogation au premier alinéa du présent article, le complément de libre choix du mode de garde de la prestation d'accueil du jeune enfant peut être versé au ménage ou à la personne qui recourt, pour assurer la garde d'un enfant, à un établissement d'accueil de jeunes enfants mentionné à l'article L. 2324-1 du code de la santé publique, dont la capacité d'accueil maximale ne dépasse pas un seuil fixé par décret, sous réserve que la tarification appliquée par l'établissement ne dépasse pas un montant horaire maximal fixé par décret. Par dérogation aux dispositions du premier alinéa, le complément de libre choix du mode de garde de la prestation d'accueil du jeune enfant peut être versé directement à l’association ou à l’entreprise qui assure la garde de l’enfant, sur demande de la famille bénéficiaire et après l’accord de l’association ou l’entreprise précitée, dans des conditions précisées par décret. |
@@ -12686,7 +12329,6 @@ Lorsque le ménage ou la personne emploie une personne mentionnée à l'article 
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 ##### Ordonnance n° 77-1102 du 26 septembre 1977 portant extension et adaptation au departement de Saint-Pierre-et-Miquelon de diverses dispositions relatives aux affaires sociales.
 
@@ -12749,7 +12391,6 @@ b) L'article L. 531-5 est ainsi rédigé :
 ###### “ III.-L'aide versée au titre de la prise en charge partielle
 
 <!-- p. 403 -->
-<!-- entete-page: Article 46 - Accompagnement de l’abaissement de l’instruction obligatoire à trois ans par les prestations familiales -->
 
 <!-- tableau id=p403-t053 pages=403 -->
 |  |  |
@@ -12809,7 +12450,6 @@ La mesure proposée vise à porter la durée minimale d’arrêt à 8 semaines p
 En outre, les travailleuses indépendantes verront la durée de versement de leurs indemnités journalières augmenter. Un décret interviendra d’ici la fin de l’année pour porter la durée d’indemnisation maximale à 112 jours, soit une durée identique à celle prévue pour les salariés.
 
 <!-- p. 405 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 Pour les exploitantes agricoles bénéficiant de l’allocation de remplacement, il est proposé de supprimer le versement par l’exploitante agricole de la CSG-CRDS afin d’accroître l’attractivité de ce dispositif. Le montant de l’allocation de remplacement sera augmenté d’un montant équivalent à la CSG et à la CRDS, afin de neutraliser son impact pour l’exploitante agricole. Et ces contributions seront précomptées par les caisses de MSA afin que l’exploitante agricole n’ait pas à les reverser.
 
@@ -12844,7 +12484,6 @@ La mesure relève de la seule compétence de la France.
 Cette mesure s’inscrit dans le sens des directives et travaux européens pour une amélioration des droits à congés maternité et parental dans le but de mieux concilier vie professionnelle et familiale tout en facilitant la participation des femmes au marché du travail (directive du parlement européen et du conseil portant modification de la directive
 
 <!-- p. 406 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 92/85/CEE du Conseil concernant la mise en œuvre de mesures visant à promouvoir l’amélioration de la sécurité et de la santé des travailleuses enceintes, accouchées ou allaitantes au travail, travaux en cours sur la directive équilibre entre vie professionnelle et vie privée des parents et aidants).
 
@@ -12884,7 +12523,6 @@ Environ 1600 femmes exploitantes agricoles ont accouché en 2016, parmi les 134 
 Les travailleuses indépendantes sont environ 970 000, tous statuts confondus, en 2017, et on dénombre 16 793 femmes ayant ont touché une allocation de repos maternel en 2017 (y compris conjointes collaboratrices). La durée moyenne d’arrêt au titre du congé maternité s’élève à 68 jours pour les travailleuses indépendantes. Le coût de l’allongement de 74 à 112 jours de la durée de versement maximum des indemnités journalières des travailleuses indépendantes, qui sera effectué par voie règlementaire, est évalué à 37M€, pour un montant journalier fixé à 54€.
 
 <!-- p. 407 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 <!-- tableau id=p407-t051 pages=407 -->
 | Organismes impactés (régime, branche, fonds) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2018 (rectificatif) | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2019 P ou R | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2020 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2021 | Impact financier en droits constatés (en M€) Economie ou recette supplémentaire (signe +) Coût ou moindre recette (signe -) › 2022 |
@@ -12925,7 +12563,6 @@ L’amélioration de la durée d’indemnisation du congé maternité des travai
 Selon le ministère de l'agriculture et de l’alimentation, 30 % des entreprises ou exploitations agricoles étaient, en 2016, dirigées ou codirigées par une femme, contre 8 % en 1970. Le nombre de femmes qui dirigent ou codirigent une entreprise agricole a augmenté de 25 % environ depuis 2005. Par ailleurs, les femmes représentent plus de la moitié des élèves de l'enseignement technique agricole et de l'enseignement supérieur. Si la part des femmes dans les personnes exploitantes agricoles a donc vocation à augmenter encore dans les prochaines années, elles doivent néanmoins faire face à de nombreuses contraintes, notamment relatives à la gestion de l’exploitation pendant une grossesse. Ces évolutions justifient très largement une amélioration du congé maternité pour limiter les effets d’une baisse d’activité et garantir plus de flexibilité dans le choix de l’indemnisation du congé.
 
 <!-- p. 408 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 ### 3. Impacts de la mise en œuvre de la mesure pour les différents acteurs concernés
 
@@ -12962,7 +12599,6 @@ Les organismes conventionnés et les caisses primaires d’assurance maladie, ai
 Un bilan annuel de suivi de la mesure sera demandé à la CNAM et à la MSA.
 
 <!-- p. 409 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -13004,7 +12640,6 @@ I.
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 à l'article L. 241-3. mêmes conditions que celles fixées pour le plafond prévu à l'article L. 241-3.
 
@@ -13041,7 +12676,6 @@ Les montants maximum des indemnités de remplacement et, pour les conjoints des 
 Sans préjudice des dispositions du premier alinéa de l'article L. 161-6, la durée maximale d'attribution des indemnités complémentaires de remplacement est égale,
 
 <!-- p. 411 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 <!-- tableau id=p411-t051 pages=411 -->
 | indemnités complémentaires de remplacement est égale, pour les conjoints qui adoptent ou accueillent un enfant dans les conditions mentionnées au deuxième alinéa du même article, à la moitié de celle prévue en cas de maternité. | pour les conjoints qui adoptent ou accueillent un enfant dans les conditions mentionnées au deuxième alinéa du même article, à la moitié de celle prévue en cas de maternité. |
@@ -13051,7 +12685,6 @@ Sans préjudice des dispositions du premier alinéa de l'article L. 161-6, la du
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 d'infirmité ou de maladie chronique, dans l'impossibilité permanente de se livrer à une activité rémunératrice,
 
@@ -13104,7 +12737,6 @@ L’allocation de remplacement ou les indemnités journalières sont accordées 
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: Article 47 – Harmonisation des modalités d’indemnisation du congé maternité -->
 
 <!-- tableau id=p413-t051 pages=413 -->
 | 161-6 du code de la sécurité sociale, les personnes mentionnées aux 1° et 2°, au a du 4° et au 5° de l'article L. 722-10 bénéficient, sur leur demande et sous réserve de se faire remplacer par du personnel salarié dans les travaux de l'exploitation agricole, d'une allocation de remplacement. Les durées maximales d'attribution de l'allocation sont, sans préjudice des dispositions du premier alinéa de l'article L. 161-6 du code de la sécurité sociale, celles prévues à l'article L. 331-7 du même code. | alinéa de l'article L. 161-6 du code de la sécurité sociale, les personnesassurés mentionnées aux 1° et 2°, au a du 4° et au 5° de l'article L. 722-10 bénéficient, sur leur demande et sous réserve de se faire remplacer par du personnel salarié dans les travaux de l'exploitation agricole, d'une allocation de remplacement ou, des indemnités journalières prévues au deuxième alinéa de l’article L.732-10, attribuées sans condition de durée minimale d’interruption d’activité. Les durées maximales d'attribution de l'allocation de remplacement ou des indemnités journalières sont, sans préjudice des dispositions du premier alinéa de l'article L. 161-6 du code de la sécurité sociale, celles prévues à l'article L. 331-7 du même code. |
@@ -13144,7 +12776,6 @@ Le maintien de règles distinctes pour les travailleurs indépendants et les sal
 Compte tenu de leurs impacts financiers pour l’année à venir ainsi que sur les années ultérieures, les mesures de simplification portant sur les prestations sociales des travailleurs indépendants entrent dans le champ du 2° du C du V de l’article LO. 111-3 du CSS.
 
 <!-- p. 415 -->
-<!-- entete-page: Article 48 - Mesures en faveur des travailleurs indépendants (2/2) : convergence des règles en matière de prestations en espèces vers le régime général -->
 
 ## II. Consultations préalables à la saisine du Conseil d’Etat
 
@@ -13188,7 +12819,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: Article 48 - Mesures en faveur des travailleurs indépendants (2/2) : convergence des règles en matière de prestations en espèces vers le régime général -->
 
 ## IV. Evaluation des impacts
 
@@ -13239,7 +12869,6 @@ Sans objet.
 Mesures de simplification d’accès au droit qui n’engendrent aucune démarche supplémentaire de la part de l’assuré. Elles suppriment pour les travailleurs indépendants en invalidité l’obligation existante aujourd’hui de réalisation d’un examen par le médecin conseil pour l’accès à la retraite pour inaptitude.
 
 <!-- p. 417 -->
-<!-- entete-page: Article 48 - Mesures en faveur des travailleurs indépendants (2/2) : convergence des règles en matière de prestations en espèces vers le régime général -->
 
 #### b) impacts sur les administrations publiques ou les caisses de sécurité sociale (impacts sur les métiers, les systèmes d’informations…)
 
@@ -13268,7 +12897,6 @@ Les caisses primaires assureront l’information nécessaire auprès des travail
 Pas de suivi spécifique.
 
 <!-- p. 418 -->
-<!-- entete-page: Article 48 - Mesures en faveur des travailleurs indépendants (2/2) : convergence des règles en matière de prestations en espèces vers le régime général -->
 
 <!-- tableau id=p418-t088 pages=418 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -13280,7 +12908,6 @@ Pas de suivi spécifique.
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: Article 48 - Mesures en faveur des travailleurs indépendants (2/2) : convergence des règles en matière de prestations en espèces vers le régime général -->
 
 <!-- tableau id=p419-t051 pages=419 -->
 | Article L. 632-1 actuel | Article L. 632-1 modifié |
@@ -13291,7 +12918,6 @@ Pas de suivi spécifique.
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: Article 48 - Mesures en faveur des travailleurs indépendants (2/2) : convergence des règles en matière de prestations en espèces vers le régime général -->
 
 <!-- tableau id=p420-t051 pages=420 -->
 | Article n°20-10-2 (actuel) de l’ordonnance n° 96-1122 du 20 décembre 1996 relative à l'amélioration de la santé publique, à l'assurance maladie, maternité, invalidité et décès, au financement de la sécurité sociale à Mayotte et à la caisse de sécurité sociale de Mayotte | Article n°20-10-2 (modifié) de l’ordonnance n° 96-1122 du 20 décembre 1996 relative à l'amélioration de la santé publique, à l'assurance maladie, maternité, invalidité et décès, au financement de la sécurité sociale à Mayotte et à la caisse de sécurité sociale de Mayotte |
@@ -13334,7 +12960,6 @@ En revanche, aucune disposition ne permet de recouvrer l’indu constitué au ti
 PLFSS 2019 - Annexe 9 • 421
 
 <!-- p. 422 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 Or, si le débiteur perçoit des prestations d’une autre branche, il serait possible d’éviter le recouvrement forcé en appliquant une retenue sur ces prestations, avec une adaptation du rythme de récupération à la situation financière de la personne. Ainsi et à titre d’illustration, un indu généré au titre du remboursement de frais de santé pourrait être plus aisément recouvré par la CAF par retenue progressive sur le versement de prestations familiales.
 
@@ -13375,7 +13000,6 @@ La prise en charge des frais de santé n’entrent pas dans le périmètre des p
 [^422]: 422 • PLFSS 2019 - Annexe 9
 
 <!-- p. 423 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 Ainsi, dans le régime général, l’organisme de sécurité sociale auprès duquel l’indu a été généré pourra, lorsque cet indu n’aura pu faire l’objet d’un recouvrement soit par paiement direct du débiteur, soit par retenue sur prestation versée, demander à un autre organisme de sécurité sociale versant des prestations à ce même débiteur (situation dont l’organisme délégant pourra avoir connaissance par consultation du répertoire national commun de la protection sociale - RNCPS - qui contient l’information sur l’existence ou non de prestations versées à un individu) d’assurer la gestion déléguée du recouvrement des montants indûment versés, par retenue sur les prestations à échoir.
 
@@ -13402,7 +13026,6 @@ Toutefois, l’assurance maladie peut éprouver des difficultés à obtenir de c
 PLFSS 2019 - Annexe 9 • 423 complémentaire (qui serait fixée à 10 % des sommes dues), d’autre part par la possibilité de délivrer une contrainte lorsque le recouvrement amiable s’avère impossible.
 
 <!-- p. 424 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 - Renforcer les dispositifs permettant de lutter contre la fraude
 
@@ -13431,7 +13054,6 @@ Le recouvrement des prestations indûment versées, le versement effectif des so
 [^424]: 424 • PLFSS 2019 - Annexe 9
 
 <!-- p. 425 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 ## II. Consultations préalables à la saisine du Conseil d’Etat
 
@@ -13475,7 +13097,6 @@ Aucun article n’est abrogé.
 PLFSS 2019 - Annexe 9 • 425
 
 <!-- p. 426 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 ## IV. Evaluation des impacts
 
@@ -13512,7 +13133,6 @@ Sans objet.
 [^426]: 426 • PLFSS 2019 - Annexe 9
 
 <!-- p. 427 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 #### b) impacts sociaux
 
@@ -13567,7 +13187,6 @@ La mise en œuvre de la mesure nécessitera :
 PLFSS 2019 - Annexe 9 • 427
 
 <!-- p. 428 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 #### b) Délais de mise en œuvre pratique par les caisses de sécurité sociale ou les cotisants et existence, le cas échéant, de mesures transitoires.
 
@@ -13586,7 +13205,6 @@ L’impact des modifications législatives relatives au recouvrement des indus s
 [^428]: 428 • PLFSS 2019 - Annexe 9
 
 <!-- p. 429 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p429-t114 pages=429 -->
 - **Titre** : Annexe : version consolidée des articles modifiés
@@ -13600,7 +13218,6 @@ L’impact des modifications législatives relatives au recouvrement des indus s
 PLFSS 2019 - Annexe 9 • 429 l'organisme de prise en charge peut récupérer ce montant par retenue sur les versements de toute nature à venir.
 
 <!-- p. 430 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 En cas de rejet total ou partiel des observations de l'intéressé, le directeur de l'organisme d'assurance maladie adresse, par lettre recommandée, une mise en demeure à l'intéressé de payer dans le délai d'un mois. La mise en demeure ne peut concerner que des sommes portées sur la notification.
 
@@ -13631,7 +13248,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 [^430]: 430 • PLFSS 2019 - Annexe 9
 
 <!-- p. 431 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p431-t071 pages=431 -->
 |  |
@@ -13667,7 +13283,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 PLFSS 2019 - Annexe 9 • 431
 
 <!-- p. 432 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p432-t073 pages=432 -->
 |  | l’action sociale et des familles, par l’organisme gestionnaire de ces prestations et avec son accord. Toutefois, suite à cet accord, le recouvrement ne peut être effectué que si l’assuré n’est débiteur d’aucun indu sur les prestations mentionnées au présent alinéa. Ce recouvrement est opéré selon les modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. |
@@ -13695,7 +13310,6 @@ Toutefois, par dérogation aux dispositions des alinéas précédents, la créan
 [^432]: 432 • PLFSS 2019 - Annexe 9
 
 <!-- p. 433 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p433-t071 pages=433 -->
 | ou remise en cas de précarité de la situation du débiteur, sauf en cas de manoeuvre frauduleuse ou de fausses déclarations. | débiteur, sauf en cas de manoeuvre frauduleuse ou de fausses déclarations. Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionnées au premier alinéa, la récupération peut être opérée, sous réserve que l’assuré ne conteste pas le caractère indu et n’opte pas pour le remboursement en un seul versement, par retenue sur les prestations en espèces gérées par les organismes mentionnés à l’article L. 133-4-1 ou sur les prestations mentionnées aux titres IV et V du livre III et au titre I du livre VIII, par l’organisme gestionnaire de ces prestations et avec son accord. Toutefois, suite à cet accord, le recouvrement ne peut être effectué que si l’assuré n’est débiteur d’aucun indu sur les prestations mentionnées au présent alinéa. Ce recouvrement est opéré selon les modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. |
@@ -13707,7 +13321,6 @@ Toutefois, par dérogation aux dispositions des alinéas précédents, la créan
 PLFSS 2019 - Annexe 9 • 433
 
 <!-- p. 434 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p434-t071 pages=434 -->
 |  | modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. |
@@ -13721,7 +13334,6 @@ PLFSS 2019 - Annexe 9 • 433
 [^434]: 434 • PLFSS 2019 - Annexe 9
 
 <!-- p. 435 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 la prestation indûment payée, sauf en cas de fraude ou de fausse déclaration.
 
@@ -13752,7 +13364,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 PLFSS 2019 - Annexe 9 • 435
 
 <!-- p. 436 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p436-t073 pages=436 -->
 |  | par les organismes mentionnés à l’article L. 133-4-1 ou sur les prestations mentionnées aux titres IV et V du livre III et au titre I du présent livre, par l’organisme gestionnaire de ces prestations et avec son accord. Toutefois, suite à cet accord, le recouvrement ne peut être effectué que si l’assuré n’est débiteur d’aucun indu sur les prestations mentionnées au présent alinéa. Ce recouvrement est opéré selon les modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. |
@@ -13778,7 +13389,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 [^436]: 436 • PLFSS 2019 - Annexe 9
 
 <!-- p. 437 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 Un décret détermine le montant au-dessous duquel la prime d'activité indûment versée ne donne pas lieu à répétition.
 
@@ -13823,7 +13433,6 @@ Sauf lorsqu'elles se trouvent dans l'une des situations mentionnées à l'avant-
 PLFSS 2019 - Annexe 9 • 437 dans les conditions fixées au troisième alinéa de l'article L. 162-16-7.
 
 <!-- p. 438 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 Les personnes ayant souscrit un acte d'adhésion, transmis à leur caisse d'assurance maladie, formalisant leur engagement auprès d'un médecin référent dans une démarche qualité fondée sur la continuité et la coordination des soins bénéficient de la procédure de dispense d'avance de frais pour les frais des actes réalisés par ce médecin ou par les médecins spécialistes qui se déclarent correspondants de ce médecin, pour eux-mêmes ou leurs ayants droit.
 
@@ -13854,7 +13463,6 @@ Un décret détermine les modalités du tiers payant permettant aux professionne
 [^438]: 438 • PLFSS 2019 - Annexe 9
 
 <!-- p. 439 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p439-t071 pages=439 -->
 | Il précise notamment, à cet effet, la procédure applicable entre les professionnels de santé et les organismes d'assurance maladie, d'une part, et celle applicable entre les organismes d'assurance complémentaire de santé et les organismes d'assurance maladie, d'autre part. | Il précise notamment, à cet effet, la procédure applicable entre les professionnels de santé et les organismes d'assurance maladie, d'une part, et celle applicable entre les organismes d'assurance complémentaire de santé et les organismes d'assurance maladie, d'autre part. Les dispositions du dernier alinéa de l’article L. 861-3 sont applicables aux relations entre les organismes complémentaires et les organismes d’assurance maladie. |
@@ -13867,7 +13475,6 @@ Un décret détermine les modalités du tiers payant permettant aux professionne
 PLFSS 2019 - Annexe 9 • 439
 
 <!-- p. 440 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p440-t071 pages=440 -->
 | L'article L. 161-1-5 du même code est applicable pour le recouvrement des sommes indûment versées au titre du revenu de solidarité active. Après la mise en œuvre de la procédure de recouvrement sur prestations à échoir, l'organisme chargé du service du revenu de solidarité active transmet, dans des conditions définies par la convention mentionnée au I de l'article L. 262-25 du présent code, les créances du département au président du conseil départemental. La liste des indus fait apparaître le nom de l'allocataire, l'objet de la prestation, le montant initial de l'indu, le solde restant à recouvrer, ainsi que le motif du caractère indu du paiement. Le président du conseil départemental constate la créance du département et transmet au payeur départemental le titre de recettes correspondant pour le recouvrement. La créance peut être remise ou réduite par le président du conseil départemental en cas de bonne foi ou de précarité de la situation du débiteur, sauf si cette créance résulte d'une manœuvre frauduleuse ou d'une fausse déclaration. Un décret en Conseil d'Etat détermine le montant au-dessous duquel le revenu de solidarité active indûment versé ne donne pas lieu à répétition. La créance détenue par un département à l'encontre d'un bénéficiaire du revenu de solidarité active dont le lieu de résidence est transféré dans un autre département ou qui élit domicile dans un autre département est transférée en principal, frais et accessoires au département d'accueil. | l’article L. 133-4-1 du code de la sécurité sociale ou sur les prestations mentionnées aux titres IV et V du livre III et au titre I du livre VIII du code de la sécurité sociale, par l’organisme gestionnaire de ces prestations et avec son accord. Toutefois, suite à cet accord, le recouvrement ne peut être effectué que si l’assuré n’est débiteur d’aucun indu sur les prestations mentionnées au présent alinéa. Ce recouvrement est opéré selon les modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. L'article L. 161-1-5 du même code est applicable pour le recouvrement des sommes indûment versées au titre du revenu de solidarité active. Après la mise en œuvre de la procédure de recouvrement sur prestations à échoir, l'organisme chargé du service du revenu de solidarité active transmet, dans des conditions définies par la convention mentionnée au I de l'article L. 262-25 du présent code, les créances du département au président du conseil départemental. La liste des indus fait apparaître le nom de l'allocataire, l'objet de la prestation, le montant initial de l'indu, le solde restant à recouvrer, ainsi que le motif du caractère indu du paiement. Le président du conseil départemental constate la créance du département et transmet au payeur départemental le titre de recettes correspondant pour le recouvrement. La créance peut être remise ou réduite par le président du conseil départemental en cas de bonne foi ou de précarité de la situation du débiteur, sauf si cette créance résulte d'une manœuvre frauduleuse ou d'une fausse déclaration. Un décret en Conseil d'Etat détermine le montant au-dessous duquel le revenu de solidarité active indûment versé ne donne pas lieu à répétition. La créance détenue par un département à l'encontre d'un bénéficiaire du revenu de solidarité active dont le lieu de résidence est transféré dans un autre département ou qui élit domicile dans un autre département est transférée en principal, frais et accessoires au département d'accueil. |
@@ -13880,7 +13487,6 @@ PLFSS 2019 - Annexe 9 • 439
 [^440]: 440 • PLFSS 2019 - Annexe 9
 
 <!-- p. 441 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 fausse déclaration.
 
@@ -13915,7 +13521,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 PLFSS 2019 - Annexe 9 • 441
 
 <!-- p. 442 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p442-t071 pages=442-443 -->
 | L'article L. 161-1-5 du code de la sécurité sociale est applicable pour le recouvrement des sommes indûment versées. La prescription est interrompue tant que l'organisme débiteur des prestations familiales se trouve dans l'impossibilité de recouvrer l'indu concerné en raison de la mise en œuvre d'une procédure de recouvrement d'indus relevant des articles L. 553-2, L. 821-5-1, L. 835-3 ou L. 845-3 du code de la sécurité sociale, L. 262-46 du code de l'action sociale et des familles ou L. 351-11 du code de la construction et de l'habitation. | code de la sécurité sociale ou sur les prestations mentionnées aux titres IV et V du livre III et au titre I du livre VIII du code de la sécurité sociale, par l’organisme gestionnaire de ces prestations et avec son accord. Toutefois, suite à cet accord, le recouvrement ne peut être effectué que si l’assuré n’est débiteur d’aucun indu sur les prestations mentionnées au présent alinéa. Ce recouvrement est opéré selon les modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. L'article L. 161-1-5 du code de la sécurité sociale est applicable pour le recouvrement des sommes indûment versées. La prescription est interrompue tant que l'organisme débiteur des prestations familiales se trouve dans l'impossibilité de recouvrer l'indu concerné en raison de la mise en œuvre d'une procédure de recouvrement d'indus relevant des articles L. 553-2, L. 821-5-1, L. 835-3 ou L. 845-3 du code de la sécurité sociale, L. 262-46 du code de l'action sociale et des familles ou L. 351-11 du code de la construction et de l'habitation. |
@@ -13928,20 +13533,16 @@ PLFSS 2019 - Annexe 9 • 441
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- p. 442 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 [^442]: 442 • PLFSS 2019 - Annexe 9
 
 <!-- p. 443 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 PLFSS 2019 - Annexe 9 • 443
 
 <!-- p. 444 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 ##### Ordonnance n° 2002-149 du 7 février 2002 relative à l’extension et la généralisation des
 
@@ -13970,7 +13571,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 [^444]: 444 • PLFSS 2019 - Annexe 9
 
 <!-- p. 445 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p445-t071 pages=445 -->
 | Pour le recouvrement des prestations familiales indûment versées, le directeur de l'organisme mentionné au même article 19 peut, dans les délais et selon les conditions fixées par décret, délivrer une contrainte qui, à défaut d'opposition du débiteur devant le tribunal chargé des affaires de sécurité sociale, comporte tous les effets d'un jugement et confère notamment le bénéfice de l'hypothèque judiciaire. Les dispositions du premier alinéa sont applicables aux paiements indus de prestations familiales à compter du 1er janvier 2012. Les dispositions du troisième alinéa ne sont applicables aux retenues mentionnées au premier alinéa et postérieures au 1er janvier 2012 qu'à compter du 1er janvier 2014. Jusqu'au 31 décembre 2013, ces retenues, ainsi que celles mentionnées à l'article 35 de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte et au XXI de l'article L. 549-1 du code de l'action sociale et des familles, ne peuvent excéder un pourcentage déterminé par décret. La créance de l'organisme peut être réduite ou remise en cas de précarité de la situation du débiteur, sauf en cas de manoeuvre frauduleuse ou de fausse déclaration. L'organisme mentionné à l'article 19 de la présente ordonnance est autorisé à abandonner la mise en recouvrement des montants de prestations familiales indûment payés lorsque leur montant est inférieur à une somme fixée par décret. Lorsque le montant de l'allocation de logement est inférieur à une somme fixée par décret, il n'est pas procédé à son versement. | mentionnées aux chapitre Ier et II du titre II de l’ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte, au titre Ier de l’ordonnance n° 2016-160 du 18 février 2016 portant adaptation de la prime d’activité au Département de Mayotte, à l’article L. 433-1 et au deuxième alinéa de l’article L. 434-2 du code de la sécurité sociale. Toutefois, le recouvrement ne peut être effectué que si l’assuré n’est débiteur d’aucun indu sur les prestations mentionnées au présent alinéa. Ce recouvrement est opéré selon les modalités applicables aux prestations sur lesquelles les retenues sont effectuées. Un décret fixe les modalités d’application et le traitement comptable afférant à ces opérations. Pour le recouvrement des prestations familiales indûment versées, le directeur de l'organisme mentionné au même article 19 peut, dans les délais et selon les conditions fixées par décret, délivrer une contrainte qui, à défaut d'opposition du débiteur devant le tribunal chargé des affaires de sécurité sociale, comporte tous les effets d'un jugement et confère notamment le bénéfice de l'hypothèque judiciaire. Les dispositions du premier alinéa sont applicables aux paiements indus de prestations familiales à compter du 1er janvier 2012. Les dispositions du troisième alinéa ne sont applicables aux retenues mentionnées au premier alinéa et postérieures au 1er janvier 2012 qu'à compter du 1er janvier 2014. Jusqu'au 31 décembre 2013, ces retenues, ainsi que celles mentionnées à l'article 35 de l'ordonnance n° 2002-411 du 27 mars 2002 relative à la protection sanitaire et sociale à Mayotte et au XXI de l'article L. 549-1 du code de l'action sociale et des familles, ne peuvent excéder un pourcentage déterminé par décret. La créance de l'organisme peut être réduite ou remise en cas de précarité de la situation du débiteur, sauf en cas de manoeuvre frauduleuse ou de fausse déclaration. L'organisme mentionné à l'article 19 de la présente ordonnance est autorisé à abandonner la mise en recouvrement des montants de prestations familiales indûment payés lorsque leur montant est inférieur à une somme fixée par décret. Lorsque le montant de l'allocation de logement est inférieur à une somme fixée par décret, il n'est pas procédé à son versement. |
@@ -13983,7 +13583,6 @@ Lorsque l’indu notifié ne peut être recouvré sur les prestations mentionné
 PLFSS 2019 - Annexe 9 • 445
 
 <!-- p. 446 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 Tout paiement indu de prestations d'assurance vieillesse ou de l'allocation spéciale pour les personnes âgées est récupéré, sous réserve que l'assuré n'en conteste pas le caractère indu, par retenues sur les prestations ou les allocations à venir, ou par remboursement intégral de la dette en un seul versement si l'assuré opte pour cette solution. A défaut, l'organisme payeur peut, dans des conditions fixées par décret, procéder à la récupération de l'indu par retenues sur les échéances à venir.
 
@@ -14004,7 +13603,6 @@ Tout paiement indu des prestations mentionnées au présent chapitre est récup�
 [^446]: 446 • PLFSS 2019 - Annexe 9
 
 <!-- p. 447 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 Mayotte.
 
@@ -14031,7 +13629,6 @@ Les décisions de la caisse gestionnaire notifiant le recouvrement de l'allocati
 PLFSS 2019 - Annexe 9 • 447
 
 <!-- p. 448 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p448-t071 pages=448 -->
 |  |
@@ -14052,7 +13649,6 @@ PLFSS 2019 - Annexe 9 • 447
 [^448]: 448 • PLFSS 2019 - Annexe 9
 
 <!-- p. 449 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p449-t071 pages=449 -->
 |  | ordonnance, à l’article L. 433-1 et au deuxième alinéa de l’article L. 434-2 du code de la sécurité sociale ” |
@@ -14068,7 +13664,6 @@ PLFSS 2019 - Annexe 9 • 447
 PLFSS 2019 - Annexe 9 • 449
 
 <!-- p. 450 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 8° L'article L. 845-3 est ainsi modifié :
 
@@ -14099,7 +13694,6 @@ c) Au dernier alinéa, les mots : " gérées par les organismes mentionnés à l
 [^450]: 450 • PLFSS 2019 - Annexe 9
 
 <!-- p. 451 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p451-t071 pages=451 -->
 | Article 9-6 actuel | Article 9-6 modifié |
@@ -14112,7 +13706,6 @@ c) Au dernier alinéa, les mots : " gérées par les organismes mentionnés à l
 PLFSS 2019 - Annexe 9 • 451
 
 <!-- p. 452 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 <!-- tableau id=p452-t071 pages=452 -->
 | Loi n° 87-563 du 17 juillet 1987 portant réforme du régime d'assurance vieillesse applicable à Saint-Pierre-et-Miquelon | Loi n° 87-563 du 17 juillet 1987 portant réforme du régime d'assurance vieillesse applicable à Saint-Pierre-et-Miquelon |
@@ -14126,7 +13719,6 @@ PLFSS 2019 - Annexe 9 • 451
 [^452]: 452 • PLFSS 2019 - Annexe 9
 
 <!-- p. 453 -->
-<!-- entete-page: Article 49 - Amélioration du recouvrement de diverses sommes par les organismes de sécurité sociale -->
 
 mentionnés à l'article L. 751-1 ou de Saint-Pierre-et-Miquelon " ;
 
@@ -14203,7 +13795,6 @@ Ce dernier met en avant les impératifs, aux fins de modernisation de la délivr
 Pour que la réforme atteigne ses objectifs, il est nécessaire de disposer d’une déclaration spécifique permettant de récupérer, outre les ressources d’activité qui peuvent être appréhendés par les outils existants mis en place dans le cadre de la déclaration sociale nominative, les revenus de remplacement des personnes amenés à solliciter le bénéfice de prestations sociales.
 
 <!-- p. 455 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 Ces données seront utilisées par les organismes de la sphère sociale dans le cadre de leurs missions de délivrance des prestations, qu’il s’agisse de prestations de sécurité sociale ou versées pour le compte de tiers, Etat ou départements.
 
@@ -14240,7 +13831,6 @@ Par ailleurs, tous les organismes adhérents du RNCPS ne disposent pas dans leur
 [^1]: 1 DREES, Etudes et résultats n° 1058, 2018.
 
 <!-- p. 456 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 - Une vision trop restrictive du périmètre de la base prévue de manière temporaire sur 2019 nécessiterait la mise en place d’un système à deux vitesses, automatisé pour les personnes déjà allocataires, mais déclarative pour 150 000 nouveaux ménages venant solliciter chaque mois leurs droits. Ainsi les ménages ciblés par cette mesure, ceux les plus éloignés du droit, seraient concernés par les démarches les plus lourdes.
 
@@ -14277,7 +13867,6 @@ D’une manière générale, la mesure est compatible avec les règles fixées p
 Dispositions codifiées avec la modification des dispositions existantes du livre premier du code de la sécurité sociale sur la déclaration sociale nominative, du livre deux sur les missions des caisses nationales de sécurité sociale et du livre cinq sur les aides personnelles au logement, ainsi que par la modification du code rural et de la pêche maritime et du code de la construction et de l’habitat.
 
 <!-- p. 457 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 #### d) Abrogation de dispositions obsolètes
 
@@ -14331,7 +13920,6 @@ La modernisation de la délivrance des prestations sociales permettra de répond
 - Renforcer l’accès au droit en limitant le non-recours
 
 <!-- p. 458 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 #### Impact sur les jeunes
 
@@ -14366,7 +13954,6 @@ La modernisation des conditions de délivrance des prestations sociales permettr
 Cf. tableau d’impact économique.
 
 <!-- p. 459 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 ## Annexe : version consolidée des articles modifiés
 
@@ -14403,7 +13990,6 @@ II.- La transmission de la déclaration sociale nominative permet aux employeurs
 II bis. – Tout organisme versant des sommes imposables autres que des salaires transmis via la déclaration prévue au I ainsi que tout organisme versant des prestations sociales, y compris au titre de la protection sociale complémentaire, non imposables, dont la liste est fixée par décret, adresse mensuellement à un organisme désigné par décret une déclaration sociale nominative comportant pour chacune des personnes attributaires de ces sommes et prestations et, après information de celles-ci, les informations relatives à ces versements. Cette déclaration est effectuée par voie électronique selon des modalités fixées chaque année par arrêté des ministres chargés de la sécurité sociale et du budget.
 
 <!-- p. 460 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 Les données de cette déclaration servent uniquement au recouvrement des cotisations, des contributions sociales et de certaines impositions, à la vérification de leur montant, à l’ouverture et au calcul des droits des assurés en matière de prestations sociales ainsi qu’à l'accomplissement par les administrations et organismes destinataires de leurs missions.
 
@@ -14446,7 +14032,6 @@ La Caisse nationale de l'assurance maladie gère les branches mentionnées aux 1
 4°) D'exercer une action sanitaire et sociale et de coordonner l'action sanitaire et sociale des caisses d'assurance retraite et de la santé au travail et des caisses primaires d'assurance maladie ;
 
 <!-- p. 461 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 <!-- tableau id=p461-t051 pages=461 -->
 | 6°) D'exercer un contrôle sur les opérations immobilières des caisses d'assurance retraite et de la santé au travail et des caisses primaires d'assurance maladie, et sur la gestion de leur patrimoine immobilier ; 7°) De mettre en œuvre les actions conventionnelles ; 8° De gérer les fonds mentionnés aux articles L. 221-1-1, L. 221-1-2 et L. 221-1-3. Elle établit les comptes de ces fonds, lesquels sont combinés au sein du périmètre couvert par les états financiers mentionnés au 1° bis du présent article ; 9° De participer au financement des dispositifs qui organisent le travail en équipe entre professionnels de santé ; 10°) De procéder, pour l'ensemble des institutions françaises de sécurité sociale intéressées, avec les institutions étrangères et les autres institutions concernées, au suivi, au recouvrement des créances et au règlement des dettes, à l'exception de celles relatives aux prestations de chômage, découlant de l'application des règlements de l'Union européenne, des accords internationaux de sécurité sociale et des accords de coordination avec les régimes des collectivités territoriales et des territoires français ayant leur autonomie en matière de sécurité sociale ; 11°) (Abrogé) ; 12° De se prononcer sur l'opportunité, pour les organismes mentionnés aux articles L. 211-1, L. 215-1 et L. 752-4 du présent code, de porter les litiges devant la Cour de cassation. La caisse nationale exerce, au titre des attributions énoncées ci-dessus, un pouvoir de contrôle sur les caisses d'assurance retraite et de la santé au travail et primaires d'assurance maladie. Elle exerce également la mission qui lui est confiée au quatrième alinéa de l'article L. 1111-14 du même code. La Caisse nationale de l'assurance maladie publie chaque année un rapport d'activité et de gestion, qui comporte des données présentées par sexe, en particulier sur les accidents du travail et les maladies professionnelles, et des données relatives aux services rendus aux travailleurs indépendants. | 4° bis) De définir les orientations mises en œuvre par les organismes de son réseau en matière de lutte contre le non-recours aux prestations et de simplification des démarches des assurés ; 5°) D'organiser et de diriger le contrôle médical ; 6°) D'exercer un contrôle sur les opérations immobilières des caisses d'assurance retraite et de la santé au travail et des caisses primaires d'assurance maladie, et sur la gestion de leur patrimoine immobilier ; 7°) De mettre en œuvre les actions conventionnelles ; 8° De gérer les fonds mentionnés aux articles L. 221-1-1, L. 221-1-2 et L. 221-1-3. Elle établit les comptes de ces fonds, lesquels sont combinés au sein du périmètre couvert par les états financiers mentionnés au 1° bis du présent article ; 9° De participer au financement des dispositifs qui organisent le travail en équipe entre professionnels de santé ; 10°) De procéder, pour l'ensemble des institutions françaises de sécurité sociale intéressées, avec les institutions étrangères et les autres institutions concernées, au suivi, au recouvrement des créances et au règlement des dettes, à l'exception de celles relatives aux prestations de chômage, découlant de l'application des règlements de l'Union européenne, des accords internationaux de sécurité sociale et des accords de coordination avec les régimes des collectivités territoriales et des territoires français ayant leur autonomie en matière de sécurité sociale ; 11°) (Abrogé) ; 12° De se prononcer sur l'opportunité, pour les organismes mentionnés aux articles L. 211-1, L. 215-1 et L. 752-4 du présent code, de porter les litiges devant la Cour de cassation. La caisse nationale exerce, au titre des attributions énoncées ci-dessus, un pouvoir de contrôle sur les caisses d'assurance retraite et de la santé au travail et primaires d'assurance maladie. Elle exerce également la mission qui lui est confiée au quatrième alinéa de l'article L. 1111-14 du même code. La Caisse nationale de l'assurance maladie publie chaque année un rapport d'activité et de gestion, qui comporte des données présentées par sexe, en particulier sur les accidents du travail et les maladies professionnelles, et des données relatives aux services rendus aux travailleurs indépendants. |
@@ -14456,7 +14041,6 @@ La Caisse nationale de l'assurance maladie gère les branches mentionnées aux 1
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 responsabilité n'est pas attribuée aux organismes locaux ;
 
@@ -14519,7 +14103,6 @@ La caisse nationale des allocations familiales gère la branche mentionnée au 4
 6°) D'assurer le remboursement des indemnités ou allocations versées dans les conditions fixées par l'article L. 331-8 et le II de l'article L. 623-1 du présent code, les articles L. 732-12-1 et L. 742-3 du code rural et le dernier alinéa de l'article 17 de la loi n° 97-1051 du 18 novembre 1997 d'orientation sur la pêche maritime et les cultures marines, ainsi que des frais de gestion afférents au des indemnités, des avantages familiaux et des cotisations et contributions sociales salariales, servie pendant la durée du congé de paternité et d'accueil de l'enfant aux ouvriers sous statut de l'Etat, aux magistrats, aux militaires et aux fonctionnaires visés à l'article 2 de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires ; les modalités de ce remboursement sont fixées par décret ;
 
 <!-- p. 463 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 8°) D'assurer le remboursement, dans la limite du plafond de la sécurité sociale, de la rémunération soumise à cotisation au titre des allocations familiales, déduction faite des cotisations et contributions sociales salariales, versée aux agents bénéficiant des régimes spéciaux de la SNCF, SNCF Mobilités et SNCF Réseau, de la Régie autonome des transports parisiens, des industries électriques et gazières et de la Banque de France, pendant la durée du congé de paternité et d'accueil de l'enfant ; les modalités de ce remboursement sont fixées par décret.
 
@@ -14550,7 +14133,6 @@ I. - L'allocation de logement n'est due, au titre de leur résidence principale,
 2° habitant un logement répondant aux caractéristiques définies en application des premier et deuxième alinéas de l'article 6 de la loi n° 89-462 du 6 juillet 1989 tendant à améliorer les rapports locatifs ;
 
 <!-- p. 464 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 payeur ou un organisme dûment habilité par ce dernier a constaté que le logement ne constitue donc pas un logement décent, au sens des deux premiers alinéas de l'article 6 de la loi n° 89-462 du 6 juillet 1989 précitée, l'allocation de logement n'est pas versée au locataire ou au propriétaire mais est conservée par l'organisme payeur pendant un délai maximal de dix-huit mois. L'organisme payeur notifie au propriétaire le constat établissant que le logement ne remplit pas les conditions requises pour être qualifié de logement décent et l'informe qu'il doit mettre celui-ci en conformité dans le délai maximal précité pour que l'allocation de logement conservée lui soit versée. Durant ce délai, le locataire s'acquitte du montant du loyer et des charges récupérables, diminué du montant des allocations de logement dont il aura été informé par l'organisme payeur, sans que cette diminution puisse fonder une action du bailleur à l'encontre du locataire pour obtenir la résiliation du bail.
 
@@ -14581,7 +14163,6 @@ III. - Si le logement ne répond toujours pas aux caractéristiques mentionnées
 2° L'allocation de logement, le cas échéant recalculée dans le cas où un nouveau loyer est fixé par le juge, peut, à titre exceptionnel, dans des cas fixés par décret, en vue de permettre l'achèvement d'une mise en conformité engagée, de prendre en compte l'action du locataire pour rendre son logement décent par la voie judiciaire ou de prévenir des difficultés de paiement du loyer ou de relogement du locataire, être maintenue par décision de l'organisme payeur et conservée par ce dernier pour une durée de six mois, renouvelable une fois. Durant ce délai, le locataire s'acquitte du montant du loyer et des charges récupérables, diminué du montant des allocations de l'allocation de logement conservée par l'organisme payeur au titre de la période durant laquelle il a été fait application du 2° du présent III est définitivement perdu. Le propriétaire ne peut demander au locataire le paiement de la part de loyer non perçue correspondant au montant de l'allocation conservée.
 
 <!-- p. 465 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 IV. - A chaque changement de locataire, s'il est de nouveau constaté que le logement n'est pas conforme aux caractéristiques mentionnées au 2° du I du présent article, l'allocation de logement n'est pas versée au nouveau locataire ou au propriétaire mais est conservée par l'organisme payeur pour une durée de six mois, éventuellement prolongée par décision de cet organisme, à titre exceptionnel, dans les cas définis par le décret mentionné au 2° du III, pour une durée de six mois. Durant ce délai, le locataire s'acquitte du montant du loyer et des charges récupérables, diminué du montant des allocations de logement dont il aura été informé par l'organisme payeur sans que cette diminution puisse fonder une action du bailleur à l'encontre du locataire pour obtenir la résiliation du bail. Dès que le constat de mise en conformité du logement est établi ou si le logement ne répond toujours pas aux caractéristiques mentionnées au 2° du I du présent article à l'issue de ce délai, il est procédé conformément au dernier alinéa du III.
 
@@ -14606,7 +14187,6 @@ VII. - L'allocation de logement est due à compter du premier jour du mois civil
 Les dispositions prévues à la première phrase de l'alinéa précédent ne s'appliquent pas aux personnes qui, hébergées par un organisme logeant à titre temporaire des personnes défavorisées et bénéficiant de l'aide mentionnée à l'article L. 851-1, accèdent à un logement ouvrant droit à l'allocation de logement, afin d'assurer la continuité des prestations prévue par le second alinéa de l'article L. 552-1. De la même façon, elles ne s'appliquent pas aux personnes dont le logement a fait l'objet d'un arrêté d'insalubrité ou de péril lorsque, dans les conditions définies au premier alinéa de l'article L. 521-2 leurs formes et leurs objets. Par dérogation, cette aide peut être versée si l'ensemble des parts de propriété et d'usufruit du logement ainsi détenues est inférieur à des seuils fixés par décret. Ces seuils ne peuvent excéder 20 %.
 
 <!-- p. 466 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 du code de la construction et de l'habitation, elles reprennent le paiement du loyer ou de toute autre somme versée en contrepartie de l'occupation de ce logement ou lorsqu'elles sont relogées.
 
@@ -14651,7 +14231,6 @@ Les paramètres de calcul de l'allocation sont révisés chaque année au 1er oc
 -le terme constant de la participation personnelle du
 
 <!-- p. 467 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 <!-- tableau id=p467-t051 pages=467 -->
 | Le montant de l'allocation diminue au delà d'un premier plafond de loyer qui ne peut être inférieur au plafond de loyer multiplié par 2,5. Toutefois, cette diminution ne s'applique pas pour les bénéficiaires d'une des allocations mentionnées aux articles L. 821-1 et L. 541-1. Les personnes âgées ou handicapées adultes qui ont passé un contrat conforme aux dispositions de l'article L. 442-1 du code de l'action sociale et des familles, sont assimilées à des locataires pour bénéficier de l'allocation de logement prévue par l'article L. 831-1, au titre de la partie du logement qu'elles occupent. | ménage. Le loyer principal effectivement payé n'est pris en considération que dans la limite du prix licite et de plafonds mensuels fixés par arrêté interministériel. Le montant de l'allocation diminue au delà d'un premier plafond de loyer qui ne peut être inférieur au plafond de loyer multiplié par 2,5. Toutefois, cette diminution ne s'applique pas pour les bénéficiaires d'une des allocations mentionnées aux articles L. 821-1 et L. 541-1. Les personnes âgées ou handicapées adultes qui ont passé un contrat conforme aux dispositions de l'article L. 442-1 du code de l'action sociale et des familles, sont assimilées à des locataires pour bénéficier de l'allocation de logement prévue par l'article L. 831-1, au titre de la partie du logement qu'elles occupent. |
@@ -14661,7 +14240,6 @@ Les paramètres de calcul de l'allocation sont révisés chaque année au 1er oc
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 8° De promouvoir la prévention des accidents du travail des personnes non salariées mentionnées à l'article L. 752-1 ;
 
@@ -14708,7 +14286,6 @@ Ce barème est établi en prenant en considération :
 \2. Les ressources et la valeur en capital du patrimoine du demandeur, lorsque cette valeur est supérieure à 30 000 €, et, s'il y a lieu, de son conjoint et des personnes vivant habituellement à son foyer ; toutefois un abattement est opéré sur le montant des ressources, lorsque le conjoint perçoit des revenus résultant de l'exercice d'une activité professionnelle. Toutefois, pour les bénéficiaires de l'allocation aux adultes handicapés prévue à l'article L. 821-1 du code de la sécurité sociale ou de l'allocation d'éducation de l'enfant handicapé prévue à l'article L. 541-1 du même code, ainsi que pour les demandeurs résidant dans un établissement d'hébergement pour personnes âgées dépendantes ou dans une résidence autonomie mentionnés à l'article L. 313-12 du code de l'action sociale et des familles, la valeur en capital du prise en compte des ressources et de la valeur du patrimoine sont définies par décret ;
 
 <!-- p. 469 -->
-<!-- entete-page: Article 50 - Modernisation de la délivrance des prestations sociales -->
 
 \3. Le montant du loyer ou de la redevance définie par la loi n° 84-595 du 12 juillet 1984 précitée ou des charges de remboursement des prêts contractés pour l'acquisition du logement ou son amélioration, pris en compte dans la limite de plafonds, ainsi que les dépenses accessoires retenues forfaitairement. Le montant de l'aide diminue au-delà d'un premier plafond de loyer qui ne peut être inférieur au plafond de loyer multiplié par 2,5. Toutefois, cette diminution ne s'applique pas pour les bénéficiaires d'une des allocations mentionnées aux articles L. 821-1 et L. 541-1 du code de la sécurité sociale.
 
@@ -14755,17 +14332,14 @@ Le montant de l'aide personnalisée au logement est réduit, pour les bénéfici
 ### 1. CNAM
 
 <!-- p. 471 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 2. CAT-MP
 
 <!-- p. 472 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 3. CNAV
 
 <!-- p. 473 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 4. Cnaf
 
@@ -14784,27 +14358,22 @@ Le montant de l'aide personnalisée au logement est réduit, pour les bénéfici
 ### Le conseil d’administration émet un avis défavorable sur le PLFSS pour 2019
 
 <!-- p. 474 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 5. ACOSS
 
 <!-- p. 475 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 6. CCMSA
 
 <!-- p. 482 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 7. CNDSSTI
 
 <!-- p. 484 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 8. UNCAM
 
 <!-- p. 485 -->
-<!-- entete-page: Avis des caisses -->
 
 ### 9. UNOCAM
 

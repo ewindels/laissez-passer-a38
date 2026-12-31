@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Développement agricole et rural
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### DÉVELOPPEMENT AGRICOLE ET RURAL
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission PRÉSENTATION DU COMPTE PLF 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -110,7 +107,6 @@ Ce compte d’affectation spéciale retrace :
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Développement agricole et rural Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -130,7 +126,6 @@ Ce compte d’affectation spéciale retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2016 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -151,7 +146,6 @@ En l’absence d’une prévision suffisamment fiable du chiffre d’affaires de
 Comme tout compte d’affectation spéciale, le montant des engagements du CASDAR en 2016 sera ajusté tout au long de l’année au niveau des recettes réellement constatées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 RÉCAPITULATION DES CRÉDITS Développement agricole et rural Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -169,7 +163,6 @@ Comme tout compte d’affectation spéciale, le montant des engagements du CASDA
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -185,7 +178,6 @@ Comme tout compte d’affectation spéciale, le montant des engagements du CASDA
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 775 -->
 
 # Développement et transfert en agriculture
 
@@ -203,7 +195,6 @@ Comme tout compte d’affectation spéciale, le montant des engagements du CASDA
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement et transfert en agriculture Programme n° 775 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -226,7 +217,6 @@ Pour la programmation 2014-2020, l’objectif stratégique poursuivi par le prog
 À cet objectif est associé l’indicateur unique suivant : « Pourcentage d'ETP consacrés aux thématiques « conception et conduite de systèmes de production basés sur les principes de l’agro-écologie » et « anticipation et adaptation aux dynamiques globales de changement » du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775 ».
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Développement et transfert en agriculture Programme n° 775 15 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -235,7 +225,6 @@ OBJECTIF 1 Orienter les structures chargées du conseil aux agriculteurs vers le
 INDICATEUR 1.1 Pourcentage d'ETP consacrés aux thématiques "Conception et conduite de systèmes de production basés sur les principes de l'agro-écologie", "Anticipation et adaptation aux dynamiques globales de changement" du Programme national de développement agricole et rural, par les organismes bénéficiaires du programme 775
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement et transfert en agriculture Programme n° 775 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -268,7 +257,6 @@ Mode de calcul : Le numérateur tient compte du nombre d’ETP consacrés par le
 Sources des données : Direction générale de la performance économique et environnementale des entreprises  (DGPE) – Ministère de l’agriculture, de l’agroalimentaire et de la forêt. Les données sont issues du logiciel DARWIN dans lequel les organismes exécutant des programmes pluriannuels cofinancés par le programme 775 inscrivent annuellement les informations concernant leurs programmes prévisionnels et réalisés. Les chambres d’agriculture, l’APCA, Coop de France et les ONVAR renseignent le logiciel DARWIN depuis 2009 sous le contrôle de la DGPE. Les données enregistrées sur la base de données DARWIN permettent au service de calculer le ratio correspondant à l’indicateur.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement et transfert en agriculture Programme n° 775 17 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -277,7 +265,6 @@ La prévision 2015 de l'indicateur est maintenue, de nouvelles données n'ayant 
 L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le programme 775 à des actions en faveur de l’agro-écologie traduit la volonté du ministre en charge de l’agriculture de mobiliser les moyens du programme au service du projet agro-écologique pour la France.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -304,7 +291,6 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement et transfert en agriculture Programme n° 775 19 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -329,7 +315,6 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -344,7 +329,6 @@ L’objectif d’affecter en 2017 plus de 55% des effectifs financés par le pro
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -383,7 +367,6 @@ Le programme 775 est défini en cohérence avec les objectifs du PNDAR, dont les
 Le programme 775 permet ainsi aux différents acteurs du développement agricole et rural d'engager des actions de fond visant à décliner le projet agro-écologique, notamment dans les domaines de la protection des milieux, de la soutenabilité des modes de production ou encore de l'évolution des systèmes d'exploitation et des pratiques techniques vers la double performance économique et environnementale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### PILOTAGE ET ACTEURS
 
@@ -408,7 +391,6 @@ Le ministre en charge de l’agriculture arrête chaque année la répartition d
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 23 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -442,7 +424,6 @@ Totaux 70 553 250 4 284 375
 Les montants indiqués ci-dessus reposent sur une hypothèse de couverture de l’ensemble des restes à payer au 31 décembre 2015 en cours de gestion 2016 et d’une consommation intégrale des crédits de paiement disponibles en 2016. Toutefois, le rythme de la gestion des programmes comporte un risque de report marginal de crédits de paiement en fin d’année qui viendrait impacter l’échéancier des paiements.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -470,7 +451,6 @@ Cette action est structurée en cinq dispositifs :
 - Actions thématiques innovantes Les actions thématiques innovantes permettent de lancer des actions rapides de diffusion de l'innovation ou des campagnes d'information, pour répondre à des situations d'urgence. Ce type d'actions peut être particulièrement utile sur des thématiques d'actualité (ex : réforme de la politique de qualité ou d'origine …) nécessitant la mise en place d'actions rapides.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Développement et transfert en agriculture Programme n° 775 25 -->
 
 <!-- tableau id=p025-t151 pages=25 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -520,7 +500,6 @@ Cette action porte les crédits de fonctionnement afférents à l’action préc
 Les crédits de l’action 2 permettent de couvrir les frais de logistique afférents à la gestion et à la mise en œuvre des programmes et projets (organisation de réunions techniques, logiciels, frais de déplacements d'experts et membres de commissions et de jury, etc.).
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 776 -->
 
 # Recherche appliquée et innovation en agriculture
 
@@ -538,7 +517,6 @@ Les crédits de l’action 2 permettent de couvrir les frais de logistique affé
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche appliquée et innovation en agriculture Programme n° 776 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -579,7 +557,6 @@ Le programme finance les actions de recherche via trois volets :
 - les appels à projets, publiés annuellement, portent sur des thématiques de recherche définies par le ministre chargé de l’agriculture, en tenant compte des besoins des filières professionnelles et des attentes de la société. Ces appels à projets, largement ouverts, représentent 42 % des dépenses. Peuvent notamment y répondre les organismes de recherche, les instituts techniques, les établissements d’enseignement agricole, les chambres d’agriculture et les bureaux d’études. Les opérations financées sont choisies après évaluation par un jury spécifique ou un conseil scientifique.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Recherche appliquée et innovation en agriculture PROJET ANNUEL DE PERFORMANCES Programme n° 776 29 -->
 
 En 2016, quatre appels à projets seront financés : 1- « Recherche technologique pour la compétitivité et la durabilité des filières de la production à la transformation ». Cet appel à projets a pour objectif d’entreprendre et de soutenir des actions ambitieuses en matière de recherche technologique afin d'apporter des solutions innovantes qui répondent aux besoins des secteurs agricoles et agro-alimentaires et facilitent la transition vers la triple performance économique, environnementale et sociale de ces secteurs. Il contribue à renforcer les partenariats entre les instituts techniques agricoles qualifiés, les instituts techniques agro-industriels qualifiés, la recherche publique, le développement agricole, les établissements d’enseignement supérieur et technique agricoles et de nouvelles communautés scientifiques (y compris issues de secteurs de compétence autres que ceux de la recherche agricole) sur des projets qui bénéficieront aux filières agricoles et agro-alimentaires. 2- « Innovation et partenariat ». L’objectif de cet appel à projets est de favoriser l'innovation concourant à la mise en œuvre du projet agro-écologique pour la France et de développer à cet effet des partenariats entre les instituts techniques agricoles, les chambres d’agriculture, les organismes de développement agricole et rural, la recherche publique et les établissements d’enseignement supérieur et technique agricoles. Les travaux conduits dans le cadre de cet appel à projets doivent apporter des résultats ou des outils rapidement transférables vers le développement et la production agricole. 3- « Semences et sélection végétale ». Il s’agit d’un appel à projets spécifique au domaine de la sélection végétale. Il vise à rapprocher le domaine de la recherche des professionnels du secteur des semences, pour fournir ensuite aux entreprises et aux exploitations agricoles un accès rapide aux produits de la recherche, afin de faciliter les évolutions socio-économiques auxquelles l’agriculture française doit faire face. 4- « Expérimentation » mis en œuvre par FranceAgriMer. Conduit sous forme d’appels à projets par filière et d’un appel à projets régionalisé, ce programme comprend des actions d’expérimentation permettant de définir des références et d’appuyer techniquement les filières afin d’améliorer leur performance économique, environnementale et sociale. Le programme d’expérimentation est conduit auprès des filières lait, élevage, viticulture, fruits et légumes, horticulture, cidricole, oléo-protéagineux et céréales.
 
@@ -596,7 +573,6 @@ En complément, le programme 776 soutient des « actions d’accompagnement » d
 ### INDICATEUR 1.1 Part des financements correspondant aux priorités retenues pour l'évolution qualitative
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -626,7 +602,6 @@ La priorité est donnée à la qualité des projets, plutôt qu’à leur volume
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche appliquée et innovation en agriculture Programme n° 776 31 -->
 
 Précisions méthodologiques
 
@@ -649,7 +624,6 @@ Pour les programmes pluriannuels, la démarche « Produisons autrement » et l'o
 Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « nouvelle génération » ont été agréés pour la période 2014-2018 lors d’un appel à projets lancé en 2013. Ces RMT ont commencé à travailler ensemble, notamment sur les questions touchant aux modalités de soutien des projets « Innovation et partenariat ». Le nombre de projets « Innovation et partenariat » associant des RMT devrait donc augmenter. Par ailleurs, une grande majorité (71 %) des projets « Recherche technologique » lauréats associe des UMT. Au vu du résultat 2014, la prévision 2015 est maintenue à 55 % avec une cible 2017 fixée à 57 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -676,7 +650,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -701,7 +674,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p034-t237 pages=34 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -716,7 +688,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -747,7 +718,6 @@ Concernant les appels à projets, les réseaux mixtes technologiques (RMT) « no
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -784,7 +754,6 @@ Le programme 776 finance à la fois des programmes annuels de développement agr
 Pour mémoire, un écart persiste en 2015 entre la dotation disponible en crédits de paiement et celle des autorisations d’engagement : l’évaluation des restes à payer au 31 décembre 2015 intègre l’ensemble des sommes dues sur les projets engagés au 31 décembre 2015 dont le paiement sera effectué sur les années suivantes. Suite à la cessation d’activité de l’Agence de développement agricole et rural (Adar), 6,6 M€ ont été transférés au CAS DAR en 2006 sans les CP associés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -816,7 +785,6 @@ Des actions complémentaires aux activités conduites dans le cadre des programm
 Pour l’ensemble de ces actions, les réalisations annuelles sont suivies par la direction générale de l’enseignement et de la recherche (DGER) dans le cadre d’un dialogue régulier avec chaque institut et/ou le conseil d’orientation scientifique et technique de l’ACTA et enfin par l’analyse systématique du rapport annuel de réalisation présenté pour paiement du solde.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### Appels à projets
 
@@ -845,7 +813,6 @@ Les dossiers retenus sont déclarés lauréats par décision du ministre en char
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Recherche appliquée et innovation en agriculture JUSTIFICATION AU PREMIER EURO Programme n° 776 39 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITÉS AE : 76 546 750 € CP : 76 546 750 €
 

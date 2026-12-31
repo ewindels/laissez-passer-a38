@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -80,7 +79,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Crédits non répartis
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Crédits non répartis Mission 9 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -151,7 +148,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # PROGRAMME 551 : Provision relative aux rémunérations publiques
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -160,7 +156,6 @@ La dotation pour mesures générales en matière de rémunérations, corresponda
 Les crédits totaux ouverts sur ce programme passent de 198,5 M€ en AE et CP en 2021 à 2 423,7 M€ en AE et en CP au cours de l’exercice 2022. Cette évolution est liée à la revalorisation du point d’indice au 1 er juillet 2022 qui a conduit à ouvrir, en loi de finances rectificative, les crédits permettant le financement de cette mesure. Ces crédits ont été ouverts sur le programme 551 compte tenu de la difficulté de définir ex ante la répartition fine du besoin de crédits des programmes ministériels.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 ## Présentation des crédits
 
@@ -195,7 +190,6 @@ Les crédits totaux ouverts sur ce programme passent de 198,5 M€ en AE et CP 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 #### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -236,7 +230,6 @@ Les crédits totaux ouverts sur ce programme passent de 198,5 M€ en AE et CP 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Provision relative aux rémunérations publiques Programme n° 551 15 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -269,7 +262,6 @@ Les crédits totaux ouverts sur ce programme passent de 198,5 M€ en AE et CP 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -318,7 +310,6 @@ Le 1er arrêté a transféré 329,7 M€ vers 45 programmes du budget général
 - le relèvement du minimum de traitement à l’indice majoré 340 (19 M€) ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Provision relative aux rémunérations publiques Justification au premier euro Programme n° 551 17 -->
 
 - la convergence des ratios « pro-pro » pour les catégories B et C (5 M€) ;
 
@@ -349,14 +340,12 @@ Les deux autres arrêtés ont transféré 1 089,5 M€ en AE et en CP vers 30 
 # PROGRAMME 552 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
 Ce programme, créé en application de l’article 7 de la loi organique relative aux lois de finances (LOLF), est une dotation pour dépenses accidentelles, destinée à faire face à des calamités, et pour des dépenses imprévisibles dont la répartition par programme ne peut être déterminée au moment du vote de la loi de finances initiale.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## Présentation des crédits
 
@@ -391,7 +380,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 #### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -432,7 +420,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Dépenses accidentelles et imprévisibles Programme n° 552 23 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -465,7 +452,6 @@ Ce programme, créé en application de l’article 7 de la loi organique relativ
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -504,7 +490,6 @@ En loi de finances initiales pour 2022, le programme 552 a été doté de 424  
 Conformément à l’article 11 de la LOLF, les crédits inscrits sur la dotation pour dépenses accidentelles et imprévisibles dans la loi de finances initiale sont répartis en cours d’année par décret, sur d’autres programmes du budget de l’État, dans la limite des besoins et des crédits ouverts.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Dépenses accidentelles et imprévisibles Programme n° 552 25 -->
 
 En gestion 2022, deux opérations de répartition de crédits au profit du programme 129 « Coordination du travail gouvernemental » rattaché à la mission « Direction de l’action du Gouvernement » ont été effectuées à partir de la dotation : les décrets du 29 mars 2022 et du 19 juillet 2022 ont ainsi ouvert 17,9 M€ en AE et CP.
 

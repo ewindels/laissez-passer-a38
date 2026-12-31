@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Développement agricole et rural
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement agricole et rural Mission Présentation du compte PLF 2023 -->
 
 ## Présentation du compte
 
@@ -120,7 +118,6 @@ Ce compte d’affectation spéciale sert à favoriser et accompagner la transfor
 - en dépenses : les opérations relatives au développement agricole et rural.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Développement agricole et rural Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -147,7 +144,6 @@ Deux thèmes prioritaires ont pour objectif d’apporter une meilleure contribut
 - Développer l’autonomie protéique et azotée de l’agriculture française et des territoires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement agricole et rural Mission Présentation stratégique de la mission PLF 2023 -->
 
 Trois autres thèmes prioritaires ont pour objet d’améliorer la résilience de l’agriculture et des systèmes alimentaires face aux changements globaux et aux aléas biotiques, climatiques et économiques, dans une perspective de double performance économique et environnementale mobilisant les solutions fondées sur la nature, la gestion des régulations naturelles, la génétique, la robotique, etc. et réduisant l’utilisation d’intrants de synthèse :
 
@@ -168,7 +164,6 @@ Les moyens du compte d’affectation spéciale « Développement agricole et ru
 - Le programme 776 pour le volet « Recherche appliquée et innovation en agriculture » : il a pour objectif d’orienter les structures chargées de la recherche appliquée en agriculture vers la conception et la mise à disposition d’innovations finalisées nécessaires à la transition agro-écologique et à mener des projets visant à répondre aux problématiques liées aux enjeux prioritaires définis dans le PNDAR, en particulier contribuant à la reconception des systèmes agricoles classiques et/ou permettant la substitution d’intrants fossiles et de synthèse par des solutions fondées sur les principes de l’agroécologie . Il mobilise principalement le réseau des instituts techniques agricoles (ITA), en incitant les dynamiques inter-instituts, ainsi que l’ensemble des acteurs du continuum « recherche, enseignement et développement » dans le cadre de projets partenariaux.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Développement agricole et rural Mission 11 -->
 
 Deux modalités principales sont retenues pour la mise en œuvre de la mission :
 
@@ -181,7 +176,6 @@ Une attention particulière sera portée à la mise en œuvre d’actions d’an
 Les études de cas et le développement d’une culture de l’impact au niveau des acteurs du CASDAR vont continuer à se développer en 2023. A titre d’illustration, l’adaptation de l’analyse de l’impact sociétal de la recherche (méthode ASIRPA) au CASDAR a permis de mettre en lumière en 2022 une première série d’impacts avérés du CASDAR avec notamment l’impact positif sur la lutte contre le dépérissement de la lavande et du lavandin, l’augmentation des surfaces de grandes cultures en agriculture biologique en Eure-et-Loire et la fourniture d’aliments certifiés AB pour l’élevage de volailles biologiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement agricole et rural Mission Équilibre du compte et évaluation des recettes PLF 2023 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -214,7 +208,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Développement agricole et rural Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -240,7 +233,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement agricole et rural Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -278,7 +270,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Développement agricole et rural Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -304,7 +295,6 @@ Les études de cas et le développement d’une culture de l’impact au niveau 
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement et transfert en agriculture Programme n° 775 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -337,7 +327,6 @@ L’objectif stratégique du programme 775 pour la programmation 2022-2027 est d
 ##### INDICATEUR 1.2 : Nombre d'agriculteurs impliqués dans des groupes en transition agro-écologique (GIEE- 30 000)
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Développement et transfert en agriculture Programme n° 775 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -372,7 +361,6 @@ Sources des données  : La base de données RD-Agri est gérée par l’ACTA. L
 L’état initial (valeur de l’indicateur fin 2020) est connu : 8 000 documents présents sur RD-Agri dont la moitié déposé par le réseau des chambres d’agriculture, les ONVAR et les GIEE. Une estimation provisoire de la valeur de l’indicateur pour 2022 et les années suivantes (+200/an) laisse à penser qu’il pourrait atteindre voir dépasser 4  600 documents fin 2023.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement et transfert en agriculture Programme n° 775 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -403,7 +391,6 @@ Toutefois, la valeur de l’indicateur fin 2021 (30 600) dépasse déjà la cib
 La trajectoire pour 2023 et les années suivantes est réévaluée (+4000/an) en tenant compte de cette dynamique. Elle est cependant fortement dépendante du montant des crédits CASDAR fléchés chaque année sur les appels à projets régionaux « Animation des GIEE ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Développement et transfert en agriculture Programme n° 775 21 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -436,7 +423,6 @@ La trajectoire pour 2023 et les années suivantes est réévaluée (+4000/an) en
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement et transfert en agriculture Programme n° 775 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p022-t226 pages=22 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -475,7 +461,6 @@ La trajectoire pour 2023 et les années suivantes est réévaluée (+4000/an) en
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Développement et transfert en agriculture Justification au premier euro Programme n° 775 23 -->
 
 ## Justification au premier euro
 
@@ -502,7 +487,6 @@ Pour le contrôle de l’utilisation des crédits attribués, il s’appuie sur 
 - le conseil scientifique de l’APCA et d’autres comités scientifiques en tant que de besoin.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -540,7 +524,6 @@ Pour le contrôle de l’utilisation des crédits attribués, il s’appuie sur 
 La majorité des dossiers financés par le programme est payée en deux ans ; à hauteur de 85 % l’année d’engagement et de 15 % l’année suivante
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Développement et transfert en agriculture Justification au premier euro Programme n° 775 25 -->
 
 ### Justification par action
 
@@ -590,7 +573,6 @@ Les crédits de l’action 1 : « développement et transfert » assurent le 
 -4 550 000 € en AE=CP, d’appels à projets régionaux portés par les DRAAF en appui aux GIEE.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement et transfert en agriculture Programme n° 775 Justification au premier euro PLF 2023 -->
 
 #### ACTION (0,1 %)
 
@@ -616,7 +598,6 @@ Les crédits de cette sous-action (74 400 € en AE = CP) financent les action
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Développement et transfert en agriculture Justification au premier euro Programme n° 775 27 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -657,7 +638,6 @@ Les crédits du programme 775 ont été engagés auprès des opérateurs dans le
 ##### MINISTRE CONCERNÉ : MARC FESNEAU, MINISTRE DE L’AGRICULTURE ET DE LA SOUVERAINETÉ ALIMENTAIRE
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -682,7 +662,6 @@ Le financement apporté par le programme 776 permet un effet levier pour décroc
 Par ailleurs, il est nécessaire d’assurer une émulation et une mobilisation de l’ensemble des acteurs du continuum entre recherche, enseignement et développement pour élargir le spectre des innovations, favoriser les collaborations entre ces organismes et les acteurs économiques et ainsi accélérer l’adoption de ces nouvelles connaissances sur le terrain. C’est l’objet des trois appels à projets lancés dans le cadre du programme 776 pour l’obtention de financements pluri-annuels à partir de 2022. Ces appels à projets sont en nombre limité, avec des modalités administratives et financières communes, afin d’assurer leur lisibilité vis-à-vis des acteurs du développement agricole et rural et d’en diminuer les coûts de gestion. Les projets déposés doivent répondent obligatoirement aux enjeux prioritaires définis dans le PNDAR et en priorité à une échelle nationale. L’évaluation des projets est réalisée par des jurys scientifiques et techniques spécifiques et la désignation finale des lauréats par le ministère chargé de l’agriculture sur la base de cette évaluation.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Recherche appliquée et innovation en agriculture Présentation stratégique Programme n° 776 31 -->
 
 Pour le(s) thème(s) du PNDAR dans lesquels ils s’inscrivent, les projets auront pour finalités respectives :
 
@@ -705,7 +684,6 @@ Les programmes annuels et les appels à projets sont complétés par un disposit
 ##### INDICATEUR 1.3 : Audience des actions de diffusion et formation organisées par le réseau des instituts techniques agricoles
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche appliquée et innovation en agriculture Programme n° 776 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -747,7 +725,6 @@ Le taux de succès du réseau ACTA-ITA rapporte le nombre annuel de projets laur
 La subvention prévisionnelle indique la valeur absolue de la somme des subventions prévisionnelles attribuées.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Recherche appliquée et innovation en agriculture Programme n° 776 33 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -799,7 +776,6 @@ Le sous-indicateur 1 correspond à la somme du nombre annuel de participants à 
 Le sous-indicateur 2 correspond à la somme du nombre annuel de visites sur les sites internet animés par les ITA et le nombre de visites sur les webinaires et chaînes vidéos
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche appliquée et innovation en agriculture Programme n° 776 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -808,7 +784,6 @@ Ces indicateurs reflètent la capacité du réseau ACTA-ITA à communiquer direc
 En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière est attendue. Des temps forts de communication proposés par le réseau, en particulier en 2023, soutiendront cette progression. Le réseau ACTA-ITA s’est rapidement adapté à la situation de crise sanitaire en développant une offre de formation en distanciel et de contenus web, ce qui permet d’anticiper une croissance plus rapide que prévue de cet indicateur.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Recherche appliquée et innovation en agriculture Programme n° 776 35 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -841,7 +816,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche appliquée et innovation en agriculture Programme n° 776 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p036-t226 pages=36 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -880,7 +854,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 37 -->
 
 ## Justification au premier euro
 
@@ -897,7 +870,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -924,7 +896,6 @@ En cohérence avec les objectifs du PNDAR 2022-2027, une progression régulière
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 39 -->
 
 ### Justification par action
 
@@ -984,7 +955,6 @@ Le soutien financier apporté par le programme 776 porte sur les actions relevan
 Des actions en accompagnement aux programmes pluriannuels et annuels des instituts techniques agricole peuvent également être mises en œuvre, de manière réactive à des besoins émergents prioritaires ciblés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2023 -->
 
 ##### Appels à projets
 
@@ -1013,7 +983,6 @@ Chaque projet est suivi par un comité de pilotage et fait l’objet en généra
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Recherche appliquée et innovation en agriculture Justification au premier euro Programme n° 776 41 -->
 
 Les crédits dédiés à l’action 1 « Recherche appliquée et innovation » s’élèvent à 65 020 000 € et se répartissent sur les actions suivantes :
 
@@ -1053,7 +1022,6 @@ Le maintien des crédits de la fonction support à 500 000 € en AE = CP perm
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Recherche appliquée et innovation en agriculture Programme n° 776 Justification au premier euro PLF 2023 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

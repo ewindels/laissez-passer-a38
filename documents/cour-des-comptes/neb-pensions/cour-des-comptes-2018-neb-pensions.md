@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## PENSIONS
 
@@ -41,26 +40,22 @@ errata: []
 ##### Programme 743 – Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
 <!-- p. 3 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 3 -->
 
 ###### Graphique n° 1 : Dépense 2018 (CP, en M€)
 
 ###### Graphique n° 2 : Recettes (en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : Dépenses (en M€)
 
 ###### Graphique n° 4 : Répartition de la dépense (en % des CP)
 
 <!-- p. 5 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 5 -->
 
 ###### Graphique n° 5 : Soldes (en M€)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -86,7 +81,6 @@ La section 1 – « Pensions civiles et militaires de retraite et allocations te
 La section 2 – « Ouvriers des établissements industriels de l’État » retrace les dépenses (1 922 M€ en LFI 2018 sur le programme 742) et recettes (évaluées à 1 951 M€ en LFI 2018) au titre des pensions des ouvriers des établissements industriels de l’État et des rentes accident du travail des ouvriers civils des établissements militaires.
 
 <!-- p. 7 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 7 -->
 
 La section 3 – « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace, en dépenses (1863 M€ en LFI 2018 sur le programme 743) et en recettes (évaluées à 1 863 M€ en LFI 2018), les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre des engagements historiques et de reconnaissance de la Nation.
 
@@ -105,7 +99,6 @@ Les recettes se sont élevées à 59 963 M€, contre 60 510 M€ prévus en LFI
 Au total, le rythme de progression des recettes marque en 2018 un net ralentissement (+ 0,5 %) par rapport aux années précédentes (+ 3,2 % en 2017, + 0,9 % en 2016 et + 0,8 % en 2015) en raison du ralentissement de l’augmentation de la masse salariale de l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Un solde cumulé de 6,6 Md€ à fin 2018
 
@@ -122,7 +115,6 @@ Les indicateurs mesurant le coût de gestion des pensions ont été révisés et
 [^1]: 1 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 9 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 9 -->
 
 ##### Soutenabilité budgétaire
 
@@ -143,7 +135,6 @@ Les décrets n° 2018-935 et 2018-936 du 30 octobre 2018 portant sur les obligat
 Le premier concerne les obligations de versement des retenues pour pension et de déclaration afférentes, et les sanctions associées. Le second traduit ces mesures à l’égard de La Poste et institue des pénalités alignées sur le droit commun de la sécurité sociale en cas de défaut d’alimentation des comptes individuels de retraite.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 \2. Confirmer l’objectif du transfert au SRE de la totalité des missions d’instruction des dossiers de demande de liquidation des retraites et d’information pour toutes les administrations et accélérer significativement son calendrier de mise en œuvre (recommandation reformulée).
 
@@ -158,7 +149,6 @@ L'année 2020 devrait représenter une année de confirmation des travaux début
 Les documents budgétaires annexés au projet de loi de finances pour 2019 (PAP de la mission « Pensions » et jaune « Pensions ») ne comportent aucune projection d’évolution du solde du CAS Pensions, y compris pour l’année à venir. De manière générale, le solde cumulé du CAS Pensions ne fait pas l’objet d’une attention particulière, ce dernier étant estimé suffisant pour faire face à une éventuelle dégradation de l’équilibre du compte.
 
 <!-- p. 11 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 11 -->
 
 ##### Les recommandations formulées au titre de la gestion 2018
 
@@ -169,7 +159,6 @@ Recommandation n° 1 : Achever à l’horizon de 2020 le transfert au SRE de la 
 Recommandation n° 2 : Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes (recommandation reconduite).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -188,7 +177,6 @@ Introduction ...................................................................
 ###### 3.1 Le suivi des recommandations formulées au titre de 2017... 45 3.2 Récapitulatif des recommandations formulées au titre de la gestion 2018 ......................................................................... 46
 
 <!-- p. 13 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 13 -->
 
 ## Introduction
 
@@ -205,14 +193,12 @@ La section 2 – « Ouvriers des établissements industriels de l’État » ret
 [^2]: 2 Ces pensions concernent les seuls fonctionnaires titulaires. Les agents non titulaires relèvent pour leur retraite de base du régime général de la sécurité sociale et de l’IRCANTEC pour leur retraite complémentaire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La section 3 – « Pensions militaires d’invalidité et des victimes de guerre et autres pensions » retrace les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre, ainsi que diverses prestations au titre d’engagements historiques et de la reconnaissance de la Nation en application du code des pensions militaires d’invalidité et des victimes de guerre (CPMIVG). Les recettes proviennent pour leur quasi-totalité de subventions du budget général, notamment le programme 169 « Reconnaissance et réparations en faveur du monde combattant3 » de la mission Anciens combattants, mémoire et liens avec la Nation. Les dépenses sont rattachées au programme 743 placé sous la responsabilité du directeur du SRE. Les crédits ouverts en LFI pour 2018 s’élèvent à 1 863 M€ (AE=CP), soit 3,2 % de l’ensemble de ceux du CAS. Ce programme est placé sous la responsabilité du directeur du SRE.
 
 [^3]: 3 Action 01 administration de la dette viagère.
 
 <!-- p. 15 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 15 -->
 
 # 1 Les résultats de l’exercice
 
@@ -240,7 +226,6 @@ L’exécution 2018 s’est achevée pour le CAS Pensions avec un solde positif 
 Comme en 2017, l’excédent d’exécution du compte est moindre que ce qui avait été prévu en LFI (alors que ce n’était pas le cas lors des exercices précédents). Il est à noter que la dégradation du solde d’exécution annuel du CAS par rapport aux prévisions de la LFI avait été pour une large part été anticipée en loi de finances rectificative. L’évaluation des recettes avait notamment été révisée à la baisse de 509 M€.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le rythme de progression des recettes marque en 2018 un net ralentissement (+ 0,5 %) par rapport aux années précédentes (+ 3,2 % en 2017, + 0,9 % en 2016 et + 0,8 % en 2015). Cette progression des recettes tient elle-même au ralentissement de l’augmentation de la masse salariale de l’État, de l’ordre de 1,5 % en 2018 selon les estimations de la Cour4, contre 3,9 % en 2017.
 
@@ -255,7 +240,6 @@ La quasi-totalité des dépenses du CAS correspondant à des dépenses de « gui
 [^4]: 4 Cour des comptes, rapport sur la situation et les perspectives des finances publiques, juin 2018.
 
 <!-- p. 17 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 17 -->
 
 ### 1.2 Les recettes : évaluation initiale, modifications en cours d’exercice et exécution
 
@@ -272,7 +256,6 @@ Les taux de contribution employeur (civils, militaires, allocations temporaire d
 [^5]: 5 L’assiette contributive correspond à la partie de la masse salariale des agents publics dite « indiciée ». Elle comprend les traitements et soldes, les bonifications indiciaires, ainsi que certaines indemnités prises en compte pour le calcul de la pension de retraite, telles que les indemnités de sujétion spéciale de police ou de gendarmerie, l’indemnité mensuelle de technicité versée aux agents relevant des administrations et juridictions financières, etc. 6 Dont les corps de fonctionnaires ont été mis, par ailleurs, en extinction.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le taux de la retenue pour pensions (cotisation salariale) a augmenté de + 0,37 point en 2018 par rapport à l’exercice précédent, conformément à ce qui a été décidé à l’occasion de la réforme des retraites de 2010, afin d’aligner progressivement ce taux sur l’effort contributif des salariés du secteur privé. Assis sur les traitements et éléments de rémunérations « indiciés », il s’est élevé en 2018 à 10,56 %7.
 
@@ -289,7 +272,6 @@ L’estimation des assiettes est plus difficile pour les établissements publics
 [^7]: 7 Article 11 du décret n° 2014-1531 du 17 décembre 2014 relatif au taux des cotisations d’allocations familiales et d’assurance vieillesse de divers régimes de sécurité sociale.
 
 <!-- p. 19 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 19 -->
 
 ###### 1.2.1.1 L’exécution des recettes de la section 1
 
@@ -328,7 +310,6 @@ Les recettes de la section 1 ont été inférieures de 558 M€ aux prévisions 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’écart en recettes provient essentiellement des contributions employeurs (- 562 M€), notamment au titre des fonctionnaires civils de l’État (- 246 M€). Selon la direction du budget, près des ¾ de cet écart sont liés à l’érosion des assiettes ministérielles de cotisations employeurs, plus faibles que prévu en LFI pour 2018. L’évolution de ces assiettes dépend des modalités de réalisation du schéma d’emploi des ministères : choix de gestion sur la répartition entre titulaires et contractuels, et entre catégories A, B et C.
 
@@ -352,7 +333,6 @@ Les recettes en provenance de La Poste ont quant à elles été sous-exécutées
 [^8]: 8 Le taux est fixé de façon à limiter les distorsions de concurrence. Conformément à aux dispositions du b (La Poste) et c (orange SA.) de l’article 30 de la loi n° 90-568 du 2 juillet 1990 modifiée par la loi n° 2016-483 du 20 avril 2016, le taux dit d’équité concurrentielle » « est calculé de manière à égaliser les niveaux de charges sociales et fiscales obligatoires assises sur les salaires entre France Telecom et les autres entreprises du secteur des télécommunications relevant du droit commun des prestations sociales, pour ceux des risques qui sont communs aux salariés de droit commun et aux fonctionnaires de l’État ».
 
 <!-- p. 21 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 21 -->
 
 Enfin, le niveau des recettes de la section 1 n’a été altéré en 2018 ni par des modifications du taux de contribution de l’État au CAS en cours d’année – à la différence de 2009 et de 2013 – ni par des versements du budget général au CAS en provenance de la mission Régimes sociaux et de retraite – à la différence des exercices 2011 et 20129.
 
@@ -382,7 +362,6 @@ S’agissant des cotisations sociales, la prévision supposait une diminution pa
 [^9]: 9 Voir les notes d’analyse de l’exécution budgétaire du CAS Pensions pour les exercices 2011 et 2012.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le taux de la retenue pour pension des personnels ouvriers de l’État, identique à celui des fonctionnaires civils, est passé de 10,29 % en 2017 à 10,57 % en 2018. Le taux de la contribution employeur a été fixé à 34,63 % à compter de 201710.
 
@@ -397,7 +376,6 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 [^10]: 10 Le taux employeur suit depuis le 1er janvier 2012 (décret n° 2011-2079 du 30 décembre 2011) une évolution identique à celle du taux de cotisations employeur d’un salarié non cadre du secteur privé (cotisation employeur vieillesse au régime général, part patronale de la cotisation ARRCO et taux employeur AGFF), qui est fixé à 16,30 % à compter de 2017. 11 Annexe Jaune Pensions du PLF 2019
 
 <!-- p. 23 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 23 -->
 
 ###### 1.2.1.2 L’exécution des recettes de la section 2
 
@@ -419,7 +397,6 @@ Au-delà des cotisations et des contributions d’équilibre de l’État, les a
 En exécution, les recettes ont été supérieures de 19,6 M€ à la prévision initiale. L’écart le plus important concerne les cotisations salariales et patronales (en sur-exécution de 29,4 M€), partiellement compensé par une contribution de l’État inférieure à la prévision.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 1.2.3 Les recettes de la section 3 « Pensions militaires d'invalidité et des victimes de guerre et autres pensions »
 
@@ -449,7 +426,6 @@ La prévision de recettes de la section 3 résulte directement de la prévision 
 Pour 2018, les recettes prévues en LFI s’élevaient à 1 862,7 M€, soit une réduction de 4 % par rapport à 2017. Les prévisions de recettes reflètent ainsi la tendance à la baisse des dépenses du programme 743, du fait de la diminution de la population bénéficiaire.
 
 <!-- p. 25 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 25 -->
 
 ###### 1.2.3.2 L’exécution des recettes de la section 3
 
@@ -485,7 +461,6 @@ Les recettes visant à financer les dépenses de la section 3 sont versées suit
 Deux paramètres interviennent essentiellement dans la budgétisation des crédits : les revalorisations de pensions et les hypothèses d’entrées en paiement et de sorties.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### La revalorisation des pensions
 
@@ -504,7 +479,6 @@ Compte tenu de la prévision du nombre de sorties du régime (55 900 parmi les c
 [^12]: 12 Le CPCMR prévoit également des pensions d’orphelins.
 
 <!-- p. 27 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 27 -->
 
 ###### 1.3.1.2 L’exécution des dépenses du programme 741
 
@@ -539,7 +513,6 @@ Les dépenses de pensions militaires ont été supérieures de 15 M€ à la pr�
 -La sous-estimation des entrées de de pensions de droits directs et indirects de 2018, en particulier des départs à la retraite (10 900 départs estimés en LFI contre 11 800 en exécution), ainsi que la sous-estimation de l’effet en année pleine des entrées de 2017 conduit à une sur-exécution de 22 M€ ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 -L’écart entre les prévisions de dépenses de 2017 au moment de la préparation de la LFI 2018 et l’exécution constatée en 2017 expliquent une sur-exécution de 13 M€ (effet de « reprise en base » ; - La sous-estimation des sorties de pensions de droit direct et indirect en 2017 (19 700 sorties au lieu de 19 300 estimées en LFI) et en 2018 (19 600 sorties contre 19 000 en prévision) conduit à une sous-exécution de 20 M€.
 
@@ -550,7 +523,6 @@ En revanche, les dépenses de pensions civiles ont été inférieures de 33 M€
 S’agissant des entrées en paiement, l’année 2018 est marquée par un écart à la prévision de – 6,0 %, ce qui est plus élevé que la tendance observée sur les exercices précédents. La baisse des départs à la retraite n’a pas été anticipée. En effet, après une forte accélération en 2017, les départs à la retraite ont diminué, en particulier ceux d’avant 62 ans. D’une part, les départs anticipés pour carrière longue ont baissé pour la première fois depuis leur mise en place (- 1 500), leur niveau de 2018 étant en-deçà de celui de 2016. D’autre part, les professeurs des écoles ayant des droits au titre de la catégorie active ont été également moins nombreux à partir (- 1 300, hors départs pour carrière longue). Au total, la baisse se concentre au sein du ministère de l’Éducation nationale (- 2 500 départs), avec toutefois une stabilité des départs pour ancienneté dans la catégorie « sédentaire », et dans une moindre mesure à la Poste (de - 500 à – 600 départs).
 
 <!-- p. 29 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 29 -->
 
 ###### Graphique n° 7 : Prévisions et exécution des entrées en paiement de pensions de droits directs (agents civils)
 
@@ -575,7 +547,6 @@ S’agissant du montant moyen des pensions en stock au 31 décembre 2018, l’au
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 1.3.2.1 La programmation des dépenses du programme 742
 
@@ -596,7 +567,6 @@ Source : Cour des comptes, d’après le Jaune « Pensions » annexé au PLF 201
 [^13]: 13 L’article 39 du décret du 5 octobre 2004 prévoit que les pensions peuvent être payées « sous avances », ce qui permet à un ouvrier de percevoir une allocation provisoire dès le premier jour du mois civil suivant sa cessation de l’activité, dès lors que la mise en paiement de la pension ne peut pas être effectuée à la fin du mois en question.
 
 <!-- p. 31 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 31 -->
 
 Toutefois, la reprise du recrutement d’ouvriers d’État, notamment sur des missions relevant du ministère des Armées, devrait à terme conduire à une augmentation du nombre de pensionnés.
 
@@ -617,7 +587,6 @@ Les revalorisations de pensions d’invalidité ont quant à elles été légèr
 Enfin, les frais facturés par la CDC au titre de sa gestion du FSPOEIE sont, en exécution, légèrement supérieurs au montant prévu en LFI (+ 0,3 M€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### 1.3.3 Les dépenses du programme 743
 
@@ -649,7 +618,6 @@ L’action 1, « Reconnaissance de la Nation », recouvre essentiellement la « 
 [^14]: 14 14,42 € au 1er janvier 2017, puis 14,45 € au 1er avril 2017 (arrêté du 5 novembre 2018), soit une pension brute annuelle de 751,40 € non imposable.
 
 <!-- p. 33 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 33 -->
 
 L’action 2, « Réparation », regroupe les pensions prévues par le code des pensions militaires d’invalidité et victimes de la guerre. La pension militaire d’invalidité (PMI) est égale au produit d’un indice et de la valeur du point d’indice de PMI, l’indice pris en compte dépend du pourcentage d’invalidité et du grade détenu par le militaire lors de sa radiation des contrôles.
 
@@ -672,7 +640,6 @@ Par rapport aux crédits disponibles, les crédits non consommés s’élèvent 
 [^15]: 15 Arrêté du 7 mars 2019 portant report de crédits. Le montant des crédits non reportés est négligeable : 82 566 €. Ils seront annulés en loi de règlement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t206 pages=34 -->
 - **Titre** : Tableau n° 10 :  Crédits disponibles et crédits consommés en 2018 (CP, Md€)
@@ -716,7 +683,6 @@ S’agissant de l’obligation prévue par l’article 21 de la LOLF selon laque
 Source : Cour des comptes
 
 <!-- p. 35 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 35 -->
 
 D’après le projet annuel de performance (PAP) 2019 du CAS Pensions, « le solde cumulé du CAS Pensions prévu en fin d’année 2018 permet d’assurer formellement le respect de l’obligation d’équilibre fixée par l’article 21-II de la LOLF. L’ampleur de ce solde pourrait ainsi inciter à diminuer le taux de contribution employeur afin de rapprocher le compte de l’équilibre.
 
@@ -725,7 +691,6 @@ La direction du budget n’y est pas favorable, et privilégie une stabilité du
 Cette politique de taux repose sur des prévisions de recettes et de dépenses à l’horizon de la loi de programmation des finances publiques qui ne sont pas détaillées dans les documents budgétaires. La direction du budget indique s’appuyer notamment sur les prévisions du conseil d’orientation des retraites (COR). Si les travaux du COR permettent de fournir des informations sur les variations attendues du solde à long terme, sur une période de 60 ans (cf. graphique n° 6), ils sont moins adaptés aux prévisions de court terme et ne peuvent donc suffire à fonder la politique de fixation des taux de contribution de l’État. Par ailleurs, les travaux du COR sont réalisés à législation constante et ne prennent donc pas en compte la réforme annoncée de la fonction publique qui prévoit un recours accru aux contractuels. Il est donc souhaitable que figurent dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS à un horizon de trois à cinq ans et que les hypothèses sous-jacentes soient détaillées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : Évolution des ressources du régime de retraite de la FPE (en Md€)
 
@@ -738,7 +703,6 @@ A législation constante, la soutenabilité à moyen terme et long terme du CAS 
 [^16]: 16 Prévisions établies à législation des retraites constante.
 
 <!-- p. 37 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 37 -->
 
 ###### Graphique n° 10 : Solde du régime de retraite de la FPE (Md€)
 
@@ -751,7 +715,6 @@ Le taux de contribution équilibrant le régime devrait donc augmenter dans un p
 Toutefois ces scénarios ne tiennent pas compte de la volonté du gouvernement, d’une part, d’accroître les effectifs de contractuels qui ne participent pas à ce régime et, d’autre part, d’amplifier la part de la rémunération au mérite, elle aussi non comprise dans la base de calcul des retraites, dans l’attente de la pleine mise en œuvre de la réforme globale visant à créer un régime de retraite universel.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 # 2 La qualité de la gestion
 
@@ -774,7 +737,6 @@ Il est à noter que le format de cet indicateur a changé en 2017, à l’occasi
 [^17]: 17 Le « taux Lépine » est un taux fictif de contribution au CAS Pensions figé à 41,1 %. 18 Cour des comptes, Note d’exécution budgétaire 2015 – CAS Pensions, 2016.
 
 <!-- p. 39 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 39 -->
 
 Le coût de gestion des pensions civiles et militaires de retraite connaît depuis 2016 une tendance à la hausse. Le coût par ressortissant a ainsi légèrement augmenté en 2018 pour le SRE, s’établissant à 16,36 €, contre 16 € en 2017 et 15,78 € en 2016. Cette hausse est liée à l’intégration des effectifs et des coûts salariaux des agents du Service des retraites de l’Éducation nationale mis à la disposition du SRE sur la période 2016-2020 ; aux coûts salariaux du réseau DGFiP et du SRE ainsi qu’aux coûts d’affranchissement.
 
@@ -794,7 +756,6 @@ Le coût de gestion des pensions civiles et militaires de retraite connaît depu
 À terme, le coût de gestion global devrait tendanciellement se rapprocher du coût de gestion imputable aux seuls services de la DGFiP avec la généralisation des comptes individuels de retraite (CIR) et le transfert progressif de la gestion des pensions des ministères employeurs vers le service des retraites de l’État, ce que reflète la prévision pour 2019. La montée en charge de ce transfert se poursuit : au 31 décembre 2018, ¾ des employeurs avaient transféré au SRE la réception de la demande de concession de pension du fonctionnaire et une partie de la relation à l’usager. Toutefois, le différentiel entre le coût de gestion du SRE et le coût de gestion global demeure conséquent (cf. tableau n° 18). L’accélération de la mise en œuvre de cette réforme permettrait d’obtenir l’ensemble des gains de qualité et d’efficience attendus afin de réduire le coût de gestion des pensions. La Cour s’est déjà exprimée à plusieurs reprises sur ce sujet. Dans son rapport public annuel de février 2012, elle rappelait que la logique de la réforme de la gestion des pensions, décidée dans le cadre de la révision générale des politiques publiques en décembre 200719, exigeait que les tâches des services de pensions ministériels soient intégralement transférées au service des retraites de l’État. Dans son rapport public thématique sur les pensions des fonctionnaires publié en octobre 201620, constatant que la réforme avait pris un retard important, la Cour avait formulé une recommandation invitant à confirmer l’objectif de transfert intégral des mission au SRE et à accélérer le calendrier de sa mise en œuvre. La montée en charge de la réforme s’est accélérée en 2018 et devrait se poursuivre lors des deux exercices suivants, l’objectif de transfert intégral d’ici à 2020 apparaissant comme réalisable. Toutefois, compte tenu des enjeux en termes budgétaires, il convient de rester vigilant sur la mise en place de la réforme. Il est donc proposé de reconduire la recommandation correspondante.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 2.2.1.2 Le coût de gestion des pensions civiles et militaires de retraite pour 100 € de pensions versés
 
@@ -814,7 +775,6 @@ Le deuxième indicateur du programme 741 mesurant l’efficience de la gestion, 
 [^19]: 19 Le Conseil de modernisation des politiques publiques du 12 décembre 2007 avait décidé que la suppression progressive des services ministériels devait intervenir en 2010-2011. 20 Cour des Comptes, Rapport public thématique : Les pensions de retraite des fonctionnaires : des évolutions à poursuivre. La Documentation française, octobre 2016, 197 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 41 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 41 -->
 
 Cet indicateur montre une stabilité du coût de gestion des pensions de retraite civiles et militaires. Le transfert en cours vers le SRE des tâches de liquidation des pensions devrait pourtant se traduire par une baisse du coût de gestion global, comprenant les coûts engagés par les ministères employeurs.
 
@@ -837,7 +797,6 @@ En 2018, les prévisions de dépenses en LFI restent été correctement évalué
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ##### 2.2.2 Les indicateurs du programme 742 : une augmentation du coût unitaire de contrôle des liquidations
 
@@ -850,7 +809,6 @@ Le premier objectif du programme 742 correspond à la maîtrise des coûts de la
 Sur le programme 742, le nombre de contrôles de liquidations de pensions effectués par la CDC augmente sensiblement par rapport à 2017 (+ 18 %) mais demeure inférieur à la prévision initiale. Lors de l’instruction, le ministère des finances a attribué ce résultat à la baisse du nombre de dossiers transmis par le ministère des armées. Le coût global du processus de contrôle des liquidations est quant à lui en retrait de 7 % par rapport à la prévision, ce qui traduit l’ajustement des moyens humains à la baisse de l’activité Le coût par dossier s’établit donc à 315 € en 2018, un niveau inférieur à la prévision (320 €) et en baisse par rapport à 2017.
 
 <!-- p. 43 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 43 -->
 
 <!-- tableau id=p043-t194 pages=43 -->
 - **Titre** : Tableau n° 14 : Indicateurs 1 et 2 du programme 742
@@ -886,7 +844,6 @@ Le second objectif du programme 742 vise à optimiser le taux de recouvrement et
 [^21]: 21 Cour des comptes, Les pensions de retraite des fonctionnaires, rapport public thématique, octobre 2016.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### 2.2.2.3 Écart entre la prévision et l’exécution des dépenses
 
@@ -905,7 +862,6 @@ Le troisième objectif du programme 742 consiste à optimiser la prévision de d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 45 -->
 
 # 3 Les recommandations de la Cour
 
@@ -926,7 +882,6 @@ La recommandation est en cours de mise en œuvre. L’objectif d’achèvement e
 L’avancement de la réforme a progressé en 2018, puisqu’à la fin de cette année, 24 employeurs (sur 32) et 875 000 comptes individuels de retraite (CIR) ont intégré le mode en demande directe de pension au SRE. L’exercice 2018 a également été marqué par le déploiement de services retraite en ligne à compter du 1er février 2018, qui permet de compléter et d'activer la centralisation de la relation usager au SRE. En complément de cette numérisation de l’offre, le SRE a mis en place un accompagnement pour tous les publics, concentré en son sein, ainsi qu’un dispositif de communication, conduit tout au long du premier semestre 2018, à destination des DRH, des gestionnaires et des usagers afin de promouvoir le nouveau rôle du SRE et la centralisation de l'expertise retraite.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La montée en charge de la réforme devrait se poursuivre d’ici à fin 2019. Cette période va concentrer les travaux préparatoires avec les employeurs restants et l'accueil dans le nouveau dispositif retraite de 4 ministères et administrations supplémentaires ainsi que la quasi-totalité du MEN-MESR (alors qu’une incertitude subsistait à fin 2017 sur la capacité de ce ministère à mettre en œuvre la réforme dans les délais). Le ministère des Armées devrait également avoir transféré la relation usagers au SRE pour la marine et la gendarmerie.
 
@@ -943,12 +898,10 @@ La Cour formule deux recommandations au titre de l’exercice 2018. La deuxième
 \1. Achever à l’horizon de 2020 le transfert au SRE de la totalité des missions d’instruction des dossiers de demande de liquidation des retraites et d’information pour toutes les administrations (recommandation reformulée).
 
 <!-- p. 47 -->
-<!-- entete-page: COMPTE D’AFFECTATION SPECIALE « PENSIONS » 47 -->
 
 \2. Faire figurer dans les documents budgétaires les projections d’évolution du solde annuel et cumulé du CAS Pensions à un horizon d’au moins trois ans et détailler les hypothèses sous-jacentes (recommandation reconduite).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

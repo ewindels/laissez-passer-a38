@@ -32,7 +32,6 @@ errata: []
 # 2015
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Gestion des finances publiques et des ressources humaines
 
@@ -63,7 +62,6 @@ PIA (en Md€) :
 AE CP
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 3 -->
 
 ###### +0,14 +0,07
 
@@ -110,7 +108,6 @@ dépenses de personnel
 78,32%
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 15,00 Dépenses Budgétaires en CP Dépenses fiscales
 
@@ -168,7 +165,6 @@ des opérateurs
 opérateurs exécutés
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 5 -->
 
 ### Synthèse
 
@@ -179,7 +175,6 @@ La mission Gestion des finances publiques et des ressources humaines (GFPRH), do
 L’exécution budgétaire 2015 se caractérise par de multiples mesures de régulation en cours d’exercice, soit pour allouer des moyens supplémentaires à la mission (l’attribution au programme 302 d’une enveloppe de 5,5 M€ en HT2 au titre de la lutte contre le terrorisme et pour le même motif, la création de 35 emplois pour ce programme), soit pour en retirer au titre du respect de la norme de dépenses de l’État : quatre décrets d’avance ou d’annulation ont réduit de 156,5 M€ en AE et 98,9 M€ en CP les crédits de la mission et la loi de finances rectificative de fin d’année a annulé 2 M€ en AE et 71 M€ en CP (soit au total 1,5% des CP inscrits en LFI)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### La poursuite de la diminution des dépenses en 2015, y compris pour la première fois en titre 2
 
@@ -196,7 +191,6 @@ Le montant des crédits hors titre 2 consommés est inférieur en 2015 de 275 M�
 La baisse de 5,6 % des dépenses de fonctionnement de la DGFiP (1 055,5 M€ en CP) est attribuée à diverses mesures d’économie, notamment sur les frais postaux et d’affranchissement (193,3 M€ en 2015, soit une réduction de 4,9 % par rapport à 2014) et les dépenses immobilières : 61 000 m2 abandonnés en 2015, principalement des locaux pris à bail, pour une économie évaluée en année pleine à 6,8 M€, soit 111,5 €/m2.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 7 -->
 
 En sens inverse, les dépenses de fonctionnement de la Douane sont en augmentation de 4 % en 2015 (170,6 M€ en CP), notamment du fait des actions mises en œuvre dans le cadre du plan de lutte contre le terrorisme. Ce programme a bénéficié d’un abondement de crédits à ce titre par le décret d’avance du 9 avril 2015.
 
@@ -211,7 +205,6 @@ Il y a donc lieu de s’interroger sur la capacité du programme 309 à répondr
 La refonte en cours des instruments budgétaires de la politique immobilière de l’État devra répondre à cette interrogation.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t145 pages=8 -->
 |  |
@@ -232,7 +225,6 @@ Au titre de son contrôle sur l’exécution budgétaire 2014, la Cour avait rec
 \1. Appuyer les schémas d’emplois sur une analyse des effets des réformes structurelles (adaptation des réseaux, modification des structures, modification du périmètre des missions) pour chaque programme (recommandation nouvelle en 2014).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 9 -->
 
 L’administration fait valoir que le lien entre les réformes devant être réalisées sur un exercice et les plafonds d’ETP programmés sur ce même exercice n’est pas mécanique. De plus d’autres objectifs que budgétaires motivent les réformes et d’autres paramètres que les réformes conditionnent la programmation budgétaire.
 
@@ -249,7 +241,6 @@ L’analyse de l’exécution budgétaire en 2015 a montré que des progrès not
 Le périmètre du « ratio d’efficience de la gestion des ressources humaines » inscrit sur le programme 218 est celui de l’ensemble des ministères économiques et financiers et repose sur une enquête menée auprès de l’ensemble des directions des ministères par le secrétaire général, qui a vocation à centraliser l’ensemble de la fonction
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 « ressources humaines » au sein de ces ministères. Cette recommandation n’est pas renouvelée.
 
@@ -270,7 +261,6 @@ Au titre de son contrôle sur l’exécution budgétaire 2015, la Cour renouvell
 Recommandation n° 1 : Appuyer les schémas d’emplois sur une analyse des effets, constatés ou prévisibles, des réformes structurelles mises en œuvre ou à réaliser (adaptation des réseaux, modification des structures, modification du périmètre des missions, évolution de la dématérialisation) pour chaque programme (recommandation de 2014 reformulée).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 11 -->
 
 Recommandation n°2 : Faire converger la typologie des indicateurs de fiscalité des entreprises des programmes 156 et 302.
 
@@ -281,7 +271,6 @@ Recommandation n° 4 : Abaisser les plafonds d’autorisations d’emplois des p
 Recommandation n° 5 : Réexaminer le rattachement de la dépense fiscale DF160302 au programme 204 – Prévention, sécurité sanitaire et offre de soins (recommandation renouvelée).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### Sommaire
 
@@ -308,7 +297,6 @@ Recommandation n° 5 : Réexaminer le rattachement de la dépense fiscale DF1603
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 13 -->
 
 ### Introduction
 
@@ -327,7 +315,6 @@ le programme 302 « Facilitation et sécurisation des échanges » (DGDDI) ;
 -les programmes correspondant à des politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (13 % des crédits de l’ensemble de la mission) :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 le programme 218 « Conduite et pilotage des politiques
 
@@ -344,7 +331,6 @@ responsabilité de la DGAFP, porte les crédits alloués à la formation des fon
 1 Le programme 218 supporte les crédits des directions et services suivants : cabinets ministériels, secrétariat général, directions en charge de missions transversales (direction du budget, direction générale de l’administration et de la fonction publique, agence pour l'informatique financière de l'État, centre interministériel de services informatiques relatifs aux ressources humaines, service des achats de l’État), l’inspection générale des finances (IGF), le contrôle général économique et financier (CGEFI) et plusieurs autres directions et entités : direction des affaires juridiques (DAJ), service commun des laboratoires (SCL), autorité de régulation des jeux en ligne (ARJEL), haut fonctionnaire de défense et de sécurité (HFDS), agence du patrimoine immatériel de l’État (APIE), TRACFIN, médiateur des ministères économiques et financiers.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 15 -->
 
 ## 1 Les dépenses de 2015 et la gestion des crédits
 
@@ -377,7 +363,6 @@ En 2015, comme les deux années précédentes, les engagements et les paiements 
 Si les reports d’autorisations d’engagement et de crédits de paiement ont continué à augmenter en 2015 comme lors des deux exercices précédents, la mission a fait l’objet de mesures significatives d’annulation de crédits par la voie réglementaire (156,5 M€ en AE, 98,9 M€ en CP) et par la loi de finances rectificative de fin d’année (-2,0 M€ en AE, -71 M€ en CP), ramenant l’enveloppe des crédits disponibles à des montants proches des autorisations de la loi de finances initiale.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 1.1.2 La poursuite de la diminution des dépenses en 2015
 
@@ -407,7 +392,6 @@ Tableau n° 2 :  Exécutions comparées entre 2011 à 2015 (à périmètre
 Le fait le plus notable de l’exécution en 2015 est cependant la baisse des dépenses de personnel de la mission, revenues à un montant proche de celui de 2013.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 17 -->
 
 #### 1.2 La programmation des crédits
 
@@ -440,7 +424,6 @@ Tableau n° 3 : Variation des crédits ouverts en LFI par rapport à l'année
 Cette diminution des crédits alloués à la mission se situe dans le prolongement de la tendance antérieure. Compte tenu de l’importance des crédits de T2 alloués et exécutés par cette mission, soit plus des trois quarts des AE et des CP, cette réduction de crédits repose notamment sur l’objectif initial d’une diminution de 2 400 ETP rémunérés.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 1.2.3 La documentation des schémas d’emplois
 
@@ -453,7 +436,6 @@ Malgré ces limites, l’explicitation des schémas d’emploi et de l’évolut
 Cette meilleure documentation des schémas d’emplois est possible car le chiffrage des conséquences des réformes est, au moins partiellement, connu pour les différents programmes :
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 19 -->
 
 Pour  le programme 302 : la suppression de la taxe poids lourds qui avait justifié en 2013 la création de 300 emplois, les emplois économisés en 2015 à la suite de la suppression des taxes sur les spectacles et les appareils automatiques, le plan stratégique « Douane 2018 » qui doit inclure progressivement des regroupements et des spécialisations de bureaux de douane par taxes et la dématérialisation des contributions indirectes avec le programme CIEL.
 
@@ -472,7 +454,6 @@ Les dépenses de titre 2 de la Douane se sont élevées à 1 136,8 M€ pour une
 Cette impasse avait été identifiée dès le début de l’exercice : le document prévisionnel de gestion des crédits et des emplois du programme 302 a fait l’objet d’un avis défavorable du CBCM, tant en ce qui concerne le titre 2 que le HT2. L’écart a été accentué par la création de 35 emplois supplémentaires en gestion liés au plan de lutte anti-terrorisme.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 L’abondement des crédits de T2 sur le programme 302 en cours d’exercice (5,7 M€) est toutefois en diminution par rapport aux exercices antérieurs : 7,5 M€ en 2014, 16 M€ en 2013, 13,5 M€ en 2012.
 
@@ -495,7 +476,6 @@ Ce dispositif a entraîné des conséquences variables selon les programmes, en 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 21 -->
 
 Source : Secrétaire général des ministères économiques et financiers, calculs Cour des comptes
 
@@ -523,7 +503,6 @@ Concernant les crédits de personnel, la loi de programmation pluriannuelle du 2
 Les autres crédits HT2 ont fait l’objet d’une mise en réserve initiale à hauteur de 8 % des crédits ouverts, soit 199,4 M€ en CP, montant porté à 224,5 M€ par des gels complémentaires en cours d’exercice. Les nombreuses mesures de régulation intervenues en cours d’exercice ont été prises sur cette réserve.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t233 pages=22 -->
 - **Titre** : Tableau n° 6 :  Gestion des crédits mis en réserve (HT2)
@@ -545,7 +524,6 @@ Les autres crédits HT2 ont fait l’objet d’une mise en réserve initiale à 
 La mission a fait l’objet d’annulations de crédits par un décret d’annulation du 9 juin 2015 et trois décrets d’avance des 9 avril, 23 octobre et 27 novembre 2015. Au total, les annulations ont atteint 12 M€ en T2 (programme 156). En HT2, elles se sont élevées à 149,5 M€ en AE et 91,9 M€ en CP et ont été partiellement compensées par une attribution de 5 M€ en AE et en CP sur le programme 302 « Facilitation et sécurisation des échanges », pour le financement de matériels de télécommunication et de protection, dans le cadre du plan « anti-terrorisme » (décret d’avance du 9 avril 2015).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 23 -->
 
 <!-- tableau id=p023-t205 pages=23 -->
 - **Titre** : Tableau n° 7 :  Décrets d’avance et d’annulation
@@ -583,14 +561,12 @@ Comme en 2014, la mission a fait l’objet en 2015 de cibles de fin de gestion, 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 L’exécution de la cible est variable selon les programmes. Elle peut varier selon la capacité de chaque responsable de programme de redéployer des crédits en fin d’exercice pour ajuster ses consommations à la cible ou selon l’état d’avancement des projets qui, dans certains cas, n’auraient en toute hypothèse pas pu faire l’objet d’un engagement ou d’un paiement en 2015. En CP, l’exécution est inférieure de 1 % à la cible d’exécution, l’écart variant selon les programmes entre 0,1 % (programme 218) et 2,8 % (programme 309).
 
 Comme en 2014, la principale mesure de régulation de fin d’exercice intervenue en 2015 porte sur le report d’un trimestre de la contribution de l’État au régime d’allocation viagère des débitants de tabacs (RAVGDT), qui n’a pas été versée à la Caisse des dépôts et consignations en décembre 2015. Ce report de charges, qui nécessite l’accord préalable des deux parties à chaque échéance, doit conserver son caractère exceptionnel. Il doit donc être résorbé dès l’exercice 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 25 -->
 
 ## 2 Les grandes composantes de la dépense
 
@@ -619,7 +595,6 @@ Comme en 2013, la consommation des crédits de personnel est inférieure aux mon
 Seul le programme 302 a dépassé, comme les années précédentes, sa dotation en LFI. Son besoin de financement, couvert par un virement de crédits de 5,7 M€ entre les programmes de la mission GFPRH, s’est élevé à 3 M€ au titre des contributions au CAS pensions et à 2,1 M€ au titre des autres dépenses de personnel.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### 2.1.2 Une baisse des dépenses de personnel
 
@@ -661,7 +636,6 @@ Le plafond d’emplois fixé à la mission dans le cadre du plafond d’emplois 
 L’écart entre le nombre d’emplois autorisés et l’exécution s’est accru en 2015 : 2,5 %, contre 2,2 % en 2014, 2,1 % en 2013, 1,7 % en 2012, 1,5 % en 2011.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 27 -->
 
 Comme la Cour l’a déjà noté, le plafond d’emplois ne constitue donc pas l’outil principal de réduction des emplois, qui résulte davantage de la norme de dépense et dans une moindre mesure du schéma d’emplois.
 
@@ -680,7 +654,6 @@ La DGFiP (programme 156), qui a enregistré 248 départs en retraite de plus que
 Le schéma d’emplois de la Douane (programme 302) qui prévoyait initialement la diminution de ses emplois de 250 ETP, a été modifié en début d’année pour permettre le recrutement de 35 emplois au titre de la lutte contre le terrorisme. La prévision de diminution nette d’emplois ainsi corrigée (-215 ETP) a été dépassée en exécution (-233 ETP), en dépit d’un nombre de départs en retraite inférieur à la prévision initiale (490 départs pour une prévision initiale de 515).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le schéma d’emplois du programme 218, qui prévoyait initialement une diminution nette des emplois de 150 ETP, a été ramené à -97 ETP en gestion 2015, pour tenir compte de la sur-exécution du schéma d’emplois en 2014, à la suite de la réorientation du projet ONP. En définitive, la réalisation de ce schéma d’emplois aboutit à une diminution nette des emplois de 121 ETP, dans un contexte de remplacement des effectifs important (808 départs au lieu d’une prévision de 607 et 687 entrées pour une prévision de 457).
 
@@ -703,7 +676,6 @@ Les dépenses du titre 3 de la mission ont poursuivi leur baisse en 2015. Elles 
 Les dépenses de fonctionnement de la DGFiP (1 055,5 M€ en CP) sont en baisse de 5,6 %. Leur diminution est de 15,6 % depuis 2012 (19,4 % hors loyers budgétaires). Cette baisse est attribuée à diverses mesures d’économie, notamment sur les frais postaux et d’affranchissement (193,3 M€ en 2015, soit une réduction de 4,9 % par rapport à 2014) et les dépenses immobilières : 61 000 m2 abandonnés en
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 29 -->
 
 2015, principalement dans le secteur locatif, pour une économie évaluée en année pleine à 6,8 M€, soit 111,5 €/m2.
 
@@ -724,7 +696,6 @@ Les explications de ces écarts sont :
 L’action n° 1 du programme 148 (formation des fonctionnaires et opérateurs) ne prend en charge, au travers des crédits du titre 3 attribués aux IRA, que deux tiers des besoins de formation initiale du corps interministériel des attachés, une partie d’entre eux étant recrutés directement par les ministères de l’éducation nationale et de l’intérieur pour une entrée en fonction immédiate après le concours d’entrée. En outre certains ministères contribuent au financement de la scolarité par rétablissement de crédits auprès du programme 148. Celui-ci ne retrace donc pas non plus de manière exhaustive les contributions de l’État aux dépenses de formation initiale des IRA.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 2.3 Des dépenses d’intervention en diminution
 
@@ -748,7 +719,6 @@ Les dépenses d’intervention de la mission GFPRH (244,3 M€ en AE et CP en 20
 Ce report mis en place en 2014 dans le cadre de la fixation des cibles de fin de gestion avait fait baisser artificiellement le montant des crédits d’intervention du programme 302 pour cet exercice. Sa reconduction en 2015 aboutit au maintien des dépenses du titre 6 de ce programme à un niveau comparable à celui de l’exercice précédent.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 31 -->
 
 #### 2.4 La poursuite de la décrue des dépenses d’investissement
 
@@ -759,7 +729,6 @@ Les crédits sont régionalisés sous l’autorité des préfets de région (RBO
 Dès lors, le Gouvernement tire un bilan mitigé de l’usage fait depuis 2009 du programme 309 qui favorise la mise à niveau des immeubles au regard de la réglementation de sécurité mais n’a pas permis de réaliser les entretiens lourds maintenant leur valeur patrimoniale (maintenance préventive). Une refonte des instruments budgétaires de la politique immobilière de l’État est à l’étude.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La position de la Cour sur cette évolution a été exprimée dans son référé sur le bilan de la politique immobilière de l’État2 qui relève en particulier la nécessité « d’améliorer la connaissance du parc dans ses données physiques, statutaires et techniques » afin de suivre les conséquences éventuelles des insuffisances d’entretien de ce parc.
 
@@ -772,7 +741,6 @@ Le financement budgétaire des opérateurs est concentré sur le programme 148, 
 [^2]: 2 Référé n° 71427 du 30 décembre 2014. https://www.ccomptes.fr/Publications/Publications/Bilan-de-la-politique-immobiliere-de-l-Etat. 3 Ces opérateurs mobilisent une part significative des crédits du programme (36,4 % des CP consommés en 2015).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 33 -->
 
 Programme 148 – financement des écoles de formation des
 
@@ -806,7 +774,6 @@ Les deux dépenses fiscales rattachées à la mission représentent un enjeu bud
 L’objectif de la dépense fiscale DF160302 est d’« inciter les médecins au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables ». Elle relève plutôt du programme 204 – Prévention, sécurité sanitaire et offre de soins de la mission Santé, qui comprend déjà une déduction forfaitaire au titre du groupe III déclarée par les médecins conventionnés (DF 160301), dont l’objectif est également d’« inciter au conventionnement avec la sécurité sociale qui déclare les recettes des contribuables » et qui s’adresse aux mêmes bénéficiaires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Tableau n° 14 : Coût budgétaire estimé des dépenses fiscales rattachées
 
@@ -826,7 +793,6 @@ Tableau n° 14 : Coût budgétaire estimé des dépenses fiscales rattachées
 Comme elle l’a déjà signalé au titre des exercices précédents, la Cour considère que cette dépense fiscale doit être rattachée au programme 204, afin de regrouper dans un même programme les mesures fiscales incitatives en faveur des médecins conventionnés.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 35 -->
 
 ## 3 Régularité, soutenabilité et performance budgétaires
 
@@ -854,7 +820,6 @@ Les restes à payer et les autorisations d’engagement affectées non engagées
 Il n’a pas été identifié d’autorisations d’engagement affectées non engagées depuis plus de deux ans et n’ayant pas donné lieu à un retrait, conformément aux dispositions de l’article 158 du décret GBCP du 7 novembre 2012.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### 3.3 Une démarche de performance amplifiant la segmentation des programmes
 
@@ -869,14 +834,12 @@ Un premier pas avait pourtant été fait vers leur rapprochement  à la suite du
 Des divergence importantes persistent sur les autres indicateurs. Ainsi pour le civisme fiscal, seul est mesuré de manière commune le paiement dans les délais des taxes des professionnels. A l’inverse de la DGFIP, la Douane ne mesure pas le taux de contribuables professionnels respectant leurs obligations déclaratives. La DGDDI mesure le montant des droits redressés tandis que la DGFIP mesure la part des droits redressés qui sont effectivement recouvrés.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 37 -->
 
 Ces deux administrations, fortement engagées dans la fraude fiscale internationale, ne mesurent pas de la même façon leurs résultats. La DGFIP mesure la part de ses contrôles réalisés dans ce domaine. La Douane ne la mesure pas alors qu’en matière de fiscalité indirecte, une part des droits qu’elle recouvre en France sont assis sur des produits mis à la consommation en France après une circulation en suspension de taxes en provenance de l’étranger et que cette procédure est génératrice de fraude internationale importante (TVA, tabacs, spiritueux). La Douane et la DGFIP ne mesurent pas non plus selon une méthodologie unifiée le taux de déclaration et de télépaiement de la fiscalité des entreprises, la DGFIP ayant supprimé cet indicateur en raison de l’obligation légale pour toutes les entreprises d’utiliser les téléprocédures et la DGDDI ayant préféré mettre en avant la dématérialisation du dédouanement où elle est très performante plutôt que la dématérialisation de la fiscalité indirecte où elle n’offre qu’un service actuellement insuffisant, dans l’attente du déploiement de son projet CIEL4. C’est pourquoi, la Cour recommande de faire converger la typologie des indicateurs de fiscalité des entreprises des programmes 156 et 302.
 
 [^4]: 4 L’application CIEL (contributions indirectes en ligne) dématérialisera les procédures déclaratives et le paiement de la fiscalité indirecte collectée par la Douane. Cette application doit entrer en service à l’été 2016 pour les produits viti-vinicoles et les alcools, puis ultérieurement pour les autres contributions indirectes. Le recours à la déclaration électronique pourrait être rendu obligatoire à compter du 1er janvier 2017. Selon une évaluation MAREVA estimée par la DGDDI, ce projet devrait permettre un gain de 225 ETP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ## 4 Les recommandations de la Cour
 
@@ -897,7 +860,6 @@ Cette recommandation est donc reconduite, avec une formulation modifiée.
 L’analyse de l’exécution budgétaire en 2015 a montré que des progrès notables avaient été accomplis dans les prévisions de départ en retraite, nécessairement aléatoires au moment de la préparation des projets annuels de performance. Les écarts observés en 2015 sont en diminution significative et les programmes concernés ont ajusté rapidement leurs entrées et sorties pour réaliser leur schéma d’emplois dans des conditions proches de celles qui avaient été fixées, soit dans le projet de loi de finances, soit en début d’exercice (ajustements des schémas d’emplois des programmes 218 et 302. Cette recommandation n’est pas reconduite en 2015.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE GESTION DES FINANCES PUBLIQUES ET DES RESSOURCES HUMAINES 39 -->
 
 \3. Inclure un indicateur au niveau de la mission lié à la politique de gestion des ressources humaines des ministères économiques et financiers, par exemple l’indicateur 218-5.3 « ratio d’efficience de la gestion des ressources humaines » (recommandation nouvelle en 2014).
 
@@ -914,7 +876,6 @@ Cette recommandation n’est donc pas reconduite en 2015.
 Cette recommandation est renouvelée puisque dans l’annexe « évaluation des voies et moyens » du projet de loi de finances pour 2016, cette dépense fiscale est encore rattachée à la mission GFPRH. La direction du Budget et le secrétariat général des MEF ont pris l’engagement lors des conférences fiscales du PLF 2017 d’avancer sur cette question avec le responsable du programme 204.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2015
 

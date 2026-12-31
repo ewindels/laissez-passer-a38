@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -121,7 +120,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Relations avec les collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -142,7 +140,6 @@ En 2023, le Gouvernement poursuit son effort de relance de l’économie, en mai
 La mission porte encore plusieurs dépenses manifestant le soutien du Gouvernement aux collectivités lors de la crise sanitaire et l’appui à la relance. Le PLF pour 2023 prévoit une ainsi ouverture de crédits de paiement à hauteur de 215 M€ afin de poursuivre les paiements au titre des engagements de DSIL dite « exceptionnelle » pris en 2020 et 2021, dans le cadre de la relance de l’activité.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Relations avec les collectivités territoriales Mission 9 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -179,7 +176,6 @@ Les projets ciblés concernent notamment les domaines d’intervention suivants�
 Ainsi, en 2021, 25,7 % des projets financés par la DETR, la DSIL et la DSID ont contribué directement à la transition écologique. La réalisation de l’indicateur varie selon les dotations : 35 % des subventions attribuées au titre de la DSIL sont allées à des projets concourant à la transition écologique, 22 % pour la DETR et 17 % pour la DSID. Il est par ailleurs à noter qu’à compter de 2023, les dépenses de la DSIL seront cotées dans le budget vert de l’État, avec un objectif de 25 % du total de l’enveloppe dédié à la transition écologique. Le périmètre du budget vert sera élargi aux autres dotations au fur et à mesure de l’appropriation par les préfectures de la nouvelle méthodologie de calcul. La cible à 27,5 %, légèrement supérieure à cette cotation, est donc reconduite pour 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### OBJECTIF 2 : Assurer la péréquation des ressources entre collectivités
 
@@ -209,7 +205,6 @@ Pour les communes, sont prises en compte dans le calcul du potentiel financier a
 Pour les départements, la péréquation verticale inclut la dotation de fonctionnement minimale et la dotation de péréquation urbaine. La péréquation horizontale prend en compte le solde des fonds DMTO et CVAE ainsi que du FSDRIF.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Relations avec les collectivités territoriales Mission 11 -->
 
 ##### Indicateur 2.2 : Volumes financiers relatifs consacrés à la péréquation verticale
 
@@ -261,7 +256,6 @@ Source des données : Cet indicateur est renseigné annuellement par la DGCL.
 Mode calcul : le sous-indicateur relatif à la péréquation horizontale communale correspond au rapport entre la somme des montants versés au titre du fonds de solidarité des communes de la région Île-de-France (FSRIF) et du fonds national de péréquation des ressources intercommunales et communales (FPIC) et la somme des potentiels financiers agrégés de l’ensemble des communes et établissements publics de coopération intercommunale. La progression de cet indicateur par le passé s’expliquait par la montée en puissance du FPIC (150  M€ en2012, 360 M€ en 2013, 570 M€ en 2014, 780 M€ en 2015 et 1 Md€ depuis 2016) et dans une moindre mesure du FSRIF (210 M€ en 2012, 230 M€ en 2013, 250 M€ en 2014,
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission Présentation stratégique de la mission PLF 2023 -->
 
 270 M€ en 2015, 290 M€ en 2016, 310 M€ en 2017 , 330 M€ en 2018 et en 2019, 350 M€ en 2020), dans un contexte de diminution de la DGF de 2014 à 2017.
 
@@ -280,7 +274,6 @@ Pour les régions, la suppression de la CVAE régionale a entraîné la mise en 
 Les modalités de la péréquation régionale ont été revues à compter de 2022 : le FPRR est remplacé par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). L’indicateur actuel devra donc être refondu. Le montant total prélevé au titre de ce nouveau fonds en 2022 est égal à 0,1 % de la fraction de TVA attribuée aux régions en 2021, soit 9,7 M. Les années suivantes, le montant du fonds augmentera de 1,5 % de la dynamique de la fraction de TVA attribuée aux régions.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -318,7 +311,6 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -356,7 +348,6 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Relations avec les collectivités territoriales Mission 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -382,7 +373,6 @@ Les modalités de la péréquation régionale ont été revues à compter de 202
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -407,7 +397,6 @@ Quant aux crédits de l’action n° 9, également créée en 2020 à la suite 
 La compensation des charges supportées par les collectivités territoriales à la suite d’un transfert, d’une création ou d’une extension de compétences est également assurée par le programme 119 au travers des dotations de décentralisation. Les actions n° 2 « dotation générale de décentralisation des communes » (135 M€), n° 4 « dotation générale de décentralisation des départements » (266 M€), n° 5 « dotation générale de décentralisation des régions » (1,2 Md€) et n° 6 « dotation générale de décentralisation - concours particuliers » (266 M€) regroupent ces dotations.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Présentation stratégique Programme n° 119 19 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -426,7 +415,6 @@ La compensation des charges supportées par les collectivités territoriales à 
 ##### INDICATEUR 1.6 : Effet de levier de la DETR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -463,7 +451,6 @@ Source des données  : Préfectures.
 Explications sur la construction de l’indicateur  : Les informations de l’indicateur sont établies à partir d’une comptabilisation du nombre d’opérations subventionnées se situant dans une fourchette de taux de subvention compris entre 20 % et 50 % du montant total du projet. L’objectif fixé est adressé aux préfectures.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -502,7 +489,6 @@ Cet indicateur porte sur le délai séparant la décision de subvention de la fi
 Il était de 23,08 mois en 2021, de 16,94 mois en 2020 et de 18,24 mois en 2019. La hausse des délais constatée en 2021 correspond à l’application d’une nouvelle méthode de calcul pour 2021. Cette méthode se fonde sur le nombre d’opérations soldées et non plus sur le nombre total de subventions attribuées. Le chiffre obtenu est donc plus proche de la réalité mais ne dénote pas nécessairement une dégradation par rapport aux années précédentes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -553,7 +539,6 @@ La fixation de la cible à 3 correspond à la réalisation constatée lors des a
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DPV sur le budget de l’État, des projets d’un montant 3 fois plus élevé sont financés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Objectifs et indicateurs de performance Programme n° 119 23 -->
 
 #### INDICATEUR
 
@@ -608,7 +593,6 @@ Des élections municipales s’étant tenues en 2020, la fixation de la cible à
 Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention accordée par les préfets de région au titre de la DSID sur le budget de l’État, des projets d’un montant 3,5 fois plus élevé sont financés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -661,7 +645,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention acco
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Présentation des crédits et des dépenses fiscales Programme n° 119 25 -->
 
 <!-- tableau id=p025-t226 pages=25 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -692,7 +675,6 @@ Il s’agit d’atteindre l’objectif suivant : pour 1 € de subvention acco
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 ## Justification au premier euro
 
@@ -725,7 +707,6 @@ La dotation titres sécurisés (DTS) est majorée de 4,4 M€ en AE=CP, afin de
 Concernant le BOP 2, il est à noter la disparition des deux dotations exceptionnelles votées en LFI pour 2022, visant à compenser d’une part l’impact pour les départements de la baisse des impôts de production, votée en loi de finances pour 2021, sur le dispositif de compensation péréquée (DCP) et d’autre part l’impact de la baisse des frais de gestion de CVAE/CFE pour les régions. Enfin, différents transferts en base sont prévus pour la DGD des communes, la DGD des départements et la DGD concours particuliers.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 27 -->
 
 <!-- tableau id=p027-t202 pages=27 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -744,7 +725,6 @@ Concernant le BOP 2, il est à noter la disparition des deux dotations exception
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -777,7 +757,6 @@ Concernant le BOP 2, il est à noter la disparition des deux dotations exception
 Une part importante du programme 119 se compose de dotations faisant l’objet d’une exécution équivalente en autorisations d’engagement (AE) et en crédits de paiement (CP) sur l’exercice : il s’agit de l’ensemble des crédits de compensation figurant sur le BOP 2 (DGD des actions n° 2, 4, 5 et 6) mais aussi de dotations du BOP 1, telles que les indemnités des régisseurs de police municipale, la dotation titres sécurisés, la dotation «  protection fonctionnelle », la dotation communale d’insularité et la dotation de soutien aux communes pour la protection de la biodiversité (inscrites à l’action n° 1).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 29 -->
 
 Quatre dotations d’investissement du programme 119, figurant dans les actions n° 1, 3, et 9 font l’objet d’une consommation pluriannuelle et donc différenciée en AE et en CP sur un exercice donné :
 
@@ -794,7 +773,6 @@ En outre, deux dotations exceptionnelles, créées en LFI pour 2022, entraînent
 Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis que les CP ne sont mandatés qu’au fur et à mesure de l’avancement des travaux sur plusieurs années.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -828,7 +806,6 @@ La DPV est répartie au sein d’enveloppes départementales, les préfets allou
 Portée à 100 M€ en 2014 puis 150 M€ depuis 2017, elle sera maintenue à ce niveau en 2023. Les CP ont été portés à 130 M€, contre 133 M€ en 2022, afin de tenir compte de la légère diminution des engagements liée au ralentissement de l’investissement des collectivités au plus fort de la crise sanitaire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 31 -->
 
 ##### DSIL – Dotation de soutien à l’investissement des communes et de leurs groupements (570 M€ en AE et 577 M€ en CP)
 
@@ -855,7 +832,6 @@ L’article 102 de la LFR pour 2004 prévoit que les communes et groupements de 
 Le montant proposé à l’ouverture est stable.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 ##### Dotation communale d’insularité (4 M€ en AE = CP)
 
@@ -880,7 +856,6 @@ Conformément au discours prononcé par le Président de la République le 2 sep
 Compte tenu du rythme d’avancement des travaux et de l’échéancier transmis par la Société publique locale d’aménagement d’intérêt national (SPLA-IN), chargée de mettre en œuvre la rénovation des écoles marseillaises, il est prévu d’ouvrir 30 M€ de CP en 2023.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 33 -->
 
 <!-- tableau id=p033-t156 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -926,7 +901,6 @@ Ainsi, pour les communes et leurs groupements, les transferts de compétences on
 - au titre du transfert à l’Eurométropole de Strasbourg (EMS) de l’entretien, de l’exploitation et de la gestion du domaine public routier national non concédé présent sur son territoire, prévu à l’article 6 de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace (4,9 M€). Ce montant tient notamment compte d’un ajustement du tendanciel évalué à 250 k € par an, du transfert de crédits en direction des programme 203, 217 et 354 à hauteur respectivement de 42 496 €, 10 879 € et 3 874 €, et du transfert en provenance du programme 203 à hauteur de 521 €, ces différents transferts résultant d’ajustements de compensation non pérennes introduits en LFI pour 2022 et n’ayant pas vocation à être reconduits en 2023 ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 - au titre des transferts de monuments historiques (0,6 M€) ;
 
@@ -962,7 +936,6 @@ Par ailleurs, le Gouvernement a, au mois d’octobre 2019, annoncé un plan d’
 En 2022, l’action n° 3 a ainsi été abondée, à titre exceptionnel, de 20 M€ d’AE attribués sous la forme d’une dotation pour soutenir des investissements portés par le conseil départemental de Seine-Saint-Denis en cohérence avec ce plan d’action. 10 M€ d’AE et 10 M€ de CP doivent être versés au département en 2022, tandis que les 10 M€ d’AE restantes seront reportées en 2023, et que 10 M€ de CP doivent également être ouverts en 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 35 -->
 
 <!-- tableau id=p035-t156 pages=35 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -994,7 +967,6 @@ La DGD des départements prend également en compte les mouvements financiers r�
 En 2022, une dotation exceptionnelle de l’État d’un montant de 51,6 M€ a été versée aux départements, afin de compenser les pertes sur le dispositif de compensation péréquée (DCP). Le montant du DCP en année N correspond aux frais de gestion collectés sur le montant N-1 de la taxe foncière sur les propriétés bâties (TFPB). Or, dans le cadre de la baisse des impôts de production, la loi de finances pour 2021 prévoyait une diminution de la TFPB, laquelle affectait mécaniquement les frais de gestion perçus en 2022. Ce dispositif n’est pas reconduit en 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p036-t156 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1034,7 +1006,6 @@ Elle comprend notamment :
 Par ailleurs, en raison d’une baisse des frais de gestion de CVAE et CFE en 2022, liée à la baisse de ces mêmes impôts décidée en LFI 2021, la loi de finances pour 2022 a prévu de créer une dotation exceptionnelle de 107  M€ visant à compenser les pertes de recettes fiscales pour les régions. Ce dispositif n’est pas reconduit en 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 37 -->
 
 Enfin, le montant de crédits ouverts au titre de l’action n° 5 prend également en compte le caractère non pérenne de l’ajustement opéré en en LFI pour 2022 au titre de la compensation aux régions des charges résultant de différentes modifications réglementaires des modalités d’exercice des compétences transférées par la loi du 13 août 2004 précitée en matière de formations sanitaires et sociales. Ce mouvement implique in fine une minoration du montant de l’action n° 5 à hauteur de -245 424 € par rapport à 2022.
 
@@ -1074,7 +1045,6 @@ Ce concours vise également à financer le transfert des ports à toute collecti
 Il convient de prendre en compte le transfert de crédits en direction du programme 217 à hauteur de 76  472 € résultant d’un ajustement de compensation non pérenne introduit en LFI pour 2022 et n’ayant pas vocation à être reconduit en 2023.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 ##### DGD - Concours particulier en faveur des aérodromes (4,4 M€ en AE = CP)
 
@@ -1109,7 +1079,6 @@ Depuis 2021 trois dotations budgétaires ont été créées sur le programme 119
 Le montant proposé à l’ouverture est stable par rapport à la LFI 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Concours financiers aux collectivités territoriales et à leurs groupements Justification au premier euro Programme n° 119 39 -->
 
 ##### Dotation de compensation de la suppression de la taxe d’habitation aux communes et EPCI à fiscalité propre qui avaient institué en 2017 une taxe en vue de financer la gestion des milieux aquatiques et la prévention des inondations (9,3 M€ en AE=CP)
 
@@ -1141,7 +1110,6 @@ En 2023, le montant de cette dotation est fixé à 9,3 M€ en AE=CP.
 Dans la perspective du déconfinement de mai 2020, une mesure de soutien inédite prenant la forme d’un remboursement à hauteur de 50 % des achats de masques effectués par les collectivités, dans la limite d’un prix de référence, a été annoncée par le Premier ministre. Une instruction du 6 mai 2020 a précisé les conditions de mise en œuvre de cette annonce : les achats de masques effectués par les collectivités à destination de leur population générale entre le 13 avril et le 1er juin 2020 ont ainsi été éligibles à ce concours exceptionnel. Ce concours s’est éteint en 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p040-t161 pages=40 -->
 - **Titre** : ACTION 09 – Dotation de soutien à l'investissement local exceptionnelle
@@ -1175,7 +1143,6 @@ Au 31 décembre 2021, la totalité des AE ouvertes avait été engagée, ainsi q
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1202,7 +1169,6 @@ Le programme 122 « Concours spécifiques et administration » est doté d’u
 ##### INDICATEUR 1.1 : Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Concours spécifiques et administration Programme n° 122 43 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1239,7 +1205,6 @@ La cible de l’indicateur pour l’année 2022 est de 12,26 mois et devrait dé
 Afin de tenir compte du temps nécessaire pour compenser le retard pris en raison de la crise sanitaire, la prévision avait été relevée de 8 à 10 mois pour l’année 2022. Il convient de noter que la DGCL mène un travail, en lien avec le CGEDD et les préfectures, visant à cadencer de manière aussi efficiente que possible les différentes étapes préalables à l’indemnisation des collectivités et ainsi à garantir à ces dernières une aide aussi rapide que possible. Parmi d’autres mesures, un décret en Conseil d’État relatif aux dotations de l’État aux collectivités territoriales a été pris en ce sens en octobre 2021 et a précisé le rôle et le délai d’intervention des services de l’État chargés de procéder à l’évaluation des dégâts.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Concours spécifiques et administration Programme n° 122 45 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1276,7 +1241,6 @@ Afin de tenir compte du temps nécessaire pour compenser le retard pris en raiso
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- tableau id=p046-t226 pages=46 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1323,7 +1287,6 @@ Afin de tenir compte du temps nécessaire pour compenser le retard pris en raiso
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Concours spécifiques et administration Programme n° 122 47 -->
 
 ## Justification au premier euro
 
@@ -1341,7 +1304,6 @@ Afin de tenir compte du temps nécessaire pour compenser le retard pris en raiso
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -1373,7 +1335,6 @@ Afin de tenir compte du temps nécessaire pour compenser le retard pris en raiso
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Concours spécifiques et administration Programme n° 122 49 -->
 
 ### Justification par action
 
@@ -1415,7 +1376,6 @@ Cette ligne a successivement hébergé les crédits nécessaires au fonds d’ur
 Depuis 2009, la mission « relations avec les collectivités territoriales » comprend dans l’action 1 du programme 122 une subvention exceptionnelle non pérenne au profit des communes qui sont concernées par la restructuration territoriale des implantations du ministère de la Défense. Le montant des autorisations d’engagement et des crédits de paiement ouverts en loi de finances initiale au titre de cette subvention a été de 5 M€ en 2009, puis de 10 M€ en 2010, 2011 et 2013. Les années précédentes, aucun crédit nouveau n’avait été ouvert au titre de cette subvention. Pour financer les communes subissant les conséquences des dissolutions et transferts d’unités intervenus, des redéploiements internes de crédits étaient effectués en fin de gestion.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2023 -->
 
 Compte-tenu de ce besoin récurrent qui était annuellement financé par fongibilité interne au programme, 300  k€ en autorisations d’engagement et en crédits de paiement sont prévus en 2023.
 
@@ -1455,7 +1415,6 @@ A la suite de la tempête Alex survenue dans les Alpes-Maritimes en octobre 2020
 Les crédits de titre 3 de l’action « Administration des relations avec les collectivités territoriales » consacrés aux dépenses de fonctionnement s’élèvent à 0,60 M€ en autorisations d’engagements et à 0,69 M€ en crédits de paiement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Concours spécifiques et administration Programme n° 122 51 -->
 
 Ils se décomposent en trois postes de dépenses :
 
@@ -1482,7 +1441,6 @@ A la suite du transfert au 1er janvier 2020 vers la nouvelle direction du numér
 Néanmoins les crédits transférés ne permettent d’assurer ni le financement des refontes des systèmes d’information existants ni celui de nouveaux outils informatiques structurants pourtant nécessaires à l’administration, à l’amélioration et à la simplification des relations avec les collectivités. Aussi ces refontes et nouveaux projets sont financés depuis le 1er janvier 2021 par la DGCL. Pour 2023, ces crédits sont estimés à 4 M€ en autorisations d’engagement et à 3,4 M€ en crédits de paiement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Concours spécifiques et administration Programme n° 122 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p052-t156 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1522,7 +1480,6 @@ En outre, par exception, et conformément à l’article 55-1 de la loi organiqu
 Pour 2023, cette indexation représente au total une hausse de +2,424 M€ de la DGC par rapport à la LFI 2022.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Concours spécifiques et administration Programme n° 122 53 -->
 
 ##### 3) Dotation globale de compensation versée à la Polynésie française au titre des services et établissements publics transférés (2 202 451 € en AE = CP)
 
@@ -1549,7 +1506,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 # ANNEXES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Relations avec les collectivités territoriales Annexes Objectifs et indicateurs de résultats des prélèvements sur recettes PLF 2023 -->
 
 ## Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1564,7 +1520,6 @@ En outre, la péréquation assise sur les ressources des collectivités territor
 La loi de finances pour 2020 a procédé à un travail de rationalisation de la péréquation départementale assise sur les droits de mutation à titre onéreux en fusionnant les trois fonds préexistants (fonds de péréquation des DMTO, fonds de solidarité en faveur des départements, fonds de soutien interdépartemental). Cette réforme s’est aussi accompagnée d’un renforcement sensible de la péréquation à destination des départements les plus fragiles, les volumes prélevés passant en effet de 1,54 Md€ en 2019 à 1,68 Md€ en 2020, 1,66 Md€ en 2021 et 1,89 Md€ en 2022.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de résultats des prélèvements sur recettes Relations avec les collectivités territoriales Annexes 57 -->
 
 Dans le contexte de suppression de la CVAE perçue par les régions, la loi de finances pour 2022 a revu les modalités de la péréquation régionale : le fonds de péréquation des ressources régionales (FPRR) a été remplacé par un nouveau fonds de solidarité dont le montant sera assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complétera la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR).
 
@@ -1573,7 +1528,6 @@ La loi organique relative aux lois de finances ne prévoit pas d’obligation de
 Ils disposent néanmoins d’un dispositif de mesure de la performance adapté à leur spécificité, reflétant la manière dont ils sont mis en œuvre par l’administration centrale ou leur capacité à atteindre les objectifs généraux assignés par le législateur.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2023 -->
 
 ## Concours financiers de l'État aux collectivités territoriales
 
@@ -1618,7 +1572,6 @@ Mode de calcul : Les dates indiquées correspondent à la date de mise en ligne
 La cible 2023 reste stable, compte tenu des contraintes et de la difficulté pour réduire ces délais (collecte et traitement de données fournies par les préfectures et d’autres ministères), ainsi que des résultats des années antérieures. Jusqu’en 2020, l’indicateur distinguait la date de mise en ligne de la part forfaitaire et de la part péréquatrice de la DGF. Ces deux parts étant, depuis plusieurs années, mises en ligne conjointement, l’indicateur porte, depuis 2021, sur la mise en ligne de l’ensemble de la DGF. Il convient de rappeler que, en cas de mise en ligne des montants de DGF après le 31 mars, les collectivités disposent d’un délai complémentaire pour l’adoption de leur budget.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 59 -->
 
 ##### OBJECTIF 2 : ASSURER LA PÉRÉQUATION DES RESSOURCES ENTRE COLLECTIVITÉS
 
@@ -1653,7 +1606,6 @@ Au sein de la DGF des départements, la péréquation verticale est assurée par
 Des dispositifs de péréquation horizontale, comme le fonds de péréquation des droits de mutation à titre onéreux des départements (réformé en 2020 et qui regroupe l’ancien fonds DMTO, le fonds de solidarité des départements et le fonds de soutien interdépartemental, pour un montant total prélevé en 2022 de 1 886 M€), le fonds de péréquation de la cotisation sur la valeur ajoutée des entreprises perçue par les départements (pour un montant de 58  M€), le fonds de solidarité des départements de la région d’Île-de-France (pour un montant de 60 M€) sont destinés à répartir les ressources de manière plus équitable.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2023 -->
 
 ##### La péréquation entre les régions
 
@@ -1691,7 +1643,6 @@ La cible pour 2023 est en légère augmentation par rapport à la cible 2022, du
 Le comité des finances locales pourra majorer la progression de ces dotations lors de sa séance du début d’année 2023. L’indicateur relatif à la péréquation verticale régionale a été supprimé en 2021 dans la mesure où les régions ne perçoivent plus de DGF depuis 2018, remplacée par une fraction de TVA.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 61 -->
 
 <!-- tableau id=p061-t196 pages=61 -->
 - **Titre** : INDICATEUR 2.2 : Contribution de la péréquation verticale à la réduction des écarts de richesse mission (du point de vue du citoyen)
@@ -1719,7 +1670,6 @@ S’agissant des communes, il est attendu une légère progression de l’indica
 S’agissant des nouveaux indicateurs départementaux, une progression est également attendue, en raison du choix du CFL, en 2022, de mettre en réserve une partie (191 M€) des sommes prélevées au titre du fonds DMTO, qui n’ont ainsi pas été redistribuées cette année et s’ajoutent aux 58 M€ mis en réserve en 2021 et non encore libérés.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Relations avec les collectivités territoriales Annexes Concours financiers de l'État aux collectivités territoriales PLF 2023 -->
 
 <!-- tableau id=p062-t180 pages=62 -->
 - **Titre** : INDICATEUR 2.3 : Volumes financiers relatifs consacrés à la péréquation horizontale mission (du point de vue du citoyen)
@@ -1754,7 +1704,6 @@ Pour les régions, la suppression de la CVAE régionale a entraîné la mise en 
 Les modalités de la péréquation régionale ont été revues à compter de 2022 : le FPRR est remplacé par un nouveau fonds de solidarité dont le montant est assis sur la dynamique de la fiscalité régionale. Ce fonds, dirigé vers les régions dont les ressources issues de la réforme de la taxe professionnelle sont les plus faibles, complète la fraction de TVA attribuée à chaque région en compensation de la suppression de la CVAE et dont le montant intègre les montants attribués précédemment au titre du FPRR et du fonds national de garantie individuelle des ressources (FNGIR). L’indicateur actuel devra donc être refondu. Le montant total prélevé au titre de ce nouveau fonds en 2022 est égal à 0,1 % de la fraction de TVA attribuée aux régions en 2021, soit 9,7 M. Les années suivantes, le montant du fonds augmentera de 1,5 % de la dynamique de la fraction de TVA attribuée aux régions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Concours financiers de l'État aux collectivités territoriales Relations avec les collectivités territoriales Annexes 63 -->
 
 ##### OBJECTIF 3 : RENFORCER ET ACHEVER LA COUVERTURE DU TERRITOIRE PAR L’INTERCOMMUNALITÉ
 

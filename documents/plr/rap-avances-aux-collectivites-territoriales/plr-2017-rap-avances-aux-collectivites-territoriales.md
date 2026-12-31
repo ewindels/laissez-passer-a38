@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances aux collectivités territoriales
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PRÉSENTATION DU COMPTE PLR 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre des finances et des comptes publics.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2017 ÉQUILIBRE DU COMPTE ET RECETTES Avances aux collectivités territoriales Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -150,7 +146,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -172,7 +167,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2017 RÉCAPITULATION DES CRÉDITS Avances aux collectivités territoriales Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -190,7 +184,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLR 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -205,7 +198,6 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 832 -->
 
 # Avances aux collectivités et établissements publics, et à la Nouvelle- Calédonie
 
@@ -220,14 +212,12 @@ Ce compte de concours financiers est composé de deux sections :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
 Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n° 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -266,7 +256,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -291,7 +280,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 Calédonie 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -309,7 +297,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 (*) y.c. FDC et ADP
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -342,7 +329,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2017 Avances aux collectivités et établissements publics, et à la Nouvelle-JUSTIFICATION AU PREMIER EURO Programme n° 832 Calédonie 19 -->
 
 <!-- tableau id=p019-t161 pages=19 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -377,7 +363,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -403,7 +388,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 Aucune avance n’a été octroyée au titre de l’année 2017. Aucune dépense n’a donc été réalisée en 2017 sur cette action.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 833 -->
 
 # Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
@@ -419,7 +403,6 @@ Aucune avance n’a été octroyée au titre de l’année 2017. Aucune dépense
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 RAPPORT ANNUEL DE PERFORMANCES PLR 2017 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -434,7 +417,6 @@ En 2014, deux actions nouvelles ont été créées pour retracer les décisions 
 Ce programme, dont le directeur général des finances publiques est responsable, est mis en œuvre à l’échelon local, les avances attribuées étant mises à disposition des bénéficiaires par les responsables des directions régionales ou départementales des finances publiques.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, RAPPORT ANNUEL DE PERFORMANCES Programme n° 833 23 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -447,7 +429,6 @@ Ce programme, dont le directeur général des finances publiques est responsable
 ### INDICATEUR 2.1 Taux de versement des avances aux collectivités sur la TICPE (ex Taxe Intérieure des Produits Pétroliers)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -478,7 +459,6 @@ Les circulaires interministérielles des 21 novembre 2006 et 20 janvier 2011 ain
 En 2017, le « Taux de versement des avances aux collectivités sur contributions directes locales » est pour la troisième année consécutive supérieur à 99 %, traduisant ainsi l'investissement de la DGFiP pour respecter ses engagements auprès des collectivités locales.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 25 -->
 
 ### OBJECTIF N° 2
 
@@ -509,7 +489,6 @@ L’article 46 de la loi de finances pour 2006 précise que cette part est vers�
 En 2017, l'indicateur « Taux de versement des avances aux collectivités sur la TICPE » progresse d’un point et demi par rapport à l’année 2016 et retrouve son niveau de 2015. Cette performance traduit ainsi l'investissement de la DGFiP pour respecter ses engagements auprès des collectivités locales.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -535,7 +514,6 @@ En 2017, l'indicateur « Taux de versement des avances aux collectivités sur la
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 27 -->
 
 <!-- tableau id=p027-t256 pages=27 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -557,7 +535,6 @@ En 2017, l'indicateur « Taux de versement des avances aux collectivités sur la
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2017 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -596,7 +573,6 @@ En 2017, l'indicateur « Taux de versement des avances aux collectivités sur la
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -614,7 +590,6 @@ En 2017, l'indicateur « Taux de versement des avances aux collectivités sur la
 (*) y.c. FDC et ADP
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -653,7 +628,6 @@ L’écart de 3,6 Md€ entre les crédits ouverts en LFI pour 2017 et les créd
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 31 -->
 
 <!-- tableau id=p031-t161 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -689,14 +663,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2017 + reports 2016 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant négatif de 14 874 euros de restes à payer, non significatif, provient d’une difficulté de gestion informatique du programme qui chaque année ne peut être corrigée à temps pour l’élaboration du RAP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 33 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -735,7 +707,6 @@ Une partie des recettes fiscales reversées aux collectivités est prise en char
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLR 2017 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -771,7 +742,6 @@ Cette action finance la compensation au profit des départements du transfert de
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les départements bénéficient à compter de 2014 de la totalité de la ressource fiscale perçue par l’État, l’année précédente, au titre des frais de gestion nets de la taxe foncière sur les propriétés bâties. Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement des allocations individuelles de solidarité, notamment le RSA qui a fait l’objet d’une revalorisation exceptionnelle dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale. Ces nouvelles ressources sont réparties entre départements en fonction de critères de péréquation qui sont fonction d’un indicateur de ressources fiscales et financières, du revenu moyen par habitant, du taux de taxe foncière sur les propriétés bâties, ainsi que de la charge liée à la gestion du revenu de solidarité active, de l’allocation personnalisée d’autonomie et de la prestation de compensation du handicap.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2017 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, JUSTIFICATION AU PREMIER EURO Programme n° 833 35 -->
 
 ### ACTION N° 04
 

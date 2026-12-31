@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Défense
 
@@ -43,7 +42,6 @@ errata: []
 ##### Programme 212 – Soutien de la politique de défense
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION DÉFENSE 3 -->
 
 ## Synthèse
 
@@ -58,7 +56,6 @@ Si l’ampleur des annulations subies par la mission Défense se réduit (404 M�
 L’absence de décret d’avance, le calendrier de fin de gestion moins tardif ainsi que la réduction du taux de mise en réserve initiale de 8 à 3 % concourent à une gestion plus respectueuse des principes de la LOLF que les précédents exercices.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -71,7 +68,6 @@ Recommandation n° 2 : (destinataire : ministère des armées) : poursuivre l’
 Recommandation n° 4 : (destinataire : ministère des armées) : poursuivre les travaux de déploiement de la comptabilité analytique et développer l’analyse du coût budgétaire des différentes actions à partir des outils existants.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DÉFENSE 5 -->
 
 ## Sommaire
 
@@ -90,7 +86,6 @@ Introduction ...................................................................
 ###### 3.1 Les dépenses fiscales ............................................................ 47 3.2 Les opérateurs ...................................................................... 50 3.3 L’analyse de la performance ................................................ 54
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -103,7 +98,6 @@ Les quatre programmes de la mission Défense (programmes 144, 146, 178 et 212) r
 Note : Ces montants comprennent les versements au CAS Pensions mais ils excluent les fonds de concours et attributions de produits (FdC/AdP) et les ressources exceptionnelles (REX). Source : Cour des comptes à partir de la LFI
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DÉFENSE 7 -->
 
 À ces programmes s'ajoute le BOP Défense du programme 723 Compte d'affectation spéciale (CAS) Gestion du patrimoine immobilier de l'État et les deux comptes de commerce que gère le ministère des armées (compte de commerce 901 Approvisionnement des armées en produits pétroliers et compte de commerce 902 Exploitations industrielles des ateliers aéronautiques de l'État). Ces comptes font l’objet de notes d’exécution budgétaire qui leur sont propres.
 
@@ -118,14 +112,12 @@ La mission Défense représente 10,6 % des crédits du budget général mais pr�
 [^1]: 1 Les derniers livres blancs ont été publiés en 2008 et 2013 et la revue stratégique de défense et de sécurité nationale, fondant la programmation 2019-2025, a été remise au chef de l’État le 4 décembre 2017. 2 Loi n° 2015-917 du 28 juillet 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense. 3 Loi n° 2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense. 4 Pourcentages des CP exécutés au 31 décembre 2018 en crédits totaux d’une part, en titre 5 d’autre part, pour la mission Défense par rapport à l’ensemble du budget général, hors remboursements et dégrèvements et hors budgets annexes et comptes spéciaux (tous programmes sauf P200, P201, P612 et suivants).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### Graphique n° 2 : Les dépenses de la mission par titres ( % des CP)
 
 Source : Cour des comptes d’après données Chorus
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DÉFENSE 9 -->
 
 # 1 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -144,7 +136,6 @@ Les ressources exceptionnelles prévues lors de la programmation 2018 se limiten
 [^5]: 5 Le Conseil de défense d’avril 2016 a acté la reprise des recrutements, des mesures d’amélioration de la condition du personnel et de renfort capacitaire, sans en prévoir le financement, renvoyé aux lois de finances. 6 Loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019. 7 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022. 8 La mission Défense n’a pas fait l’objet de mesure de transfert ou de périmètre d’impact supérieur à 10 M€ lors de l’élaboration du projet de loi de finances (PLF) 2017. 9 En incluant les REX, l’augmentation des crédits programmés lors de la LFI se monte à 1,7 Md€ entre 2017 (32,7 Md€) et 2018 (34,4 Md€). 10 Ce plafond a été rehaussé à 160 M€ en cours de gestion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 S’agissant des autorisations d’emplois, les trajectoires de programmation à la hausse se confirment avec un schéma d’emploi prévoyant une création nette de 500 ETP en 2018 (hors SIAé et hors opérateurs).
 
@@ -157,7 +148,6 @@ S’agissant des surcoûts OPEX, ce constat est illustré par le graphique n°3 
 [^11]: 11 Limiter le recours aux ressources extrabudgétaires en programmation et supprimer tout recours à ce type de ressources pour assurer l’équilibre du financement de la mission Défense dans les lois de programmation militaire. 12 Ce constat figure dans les notes d’exécution budgétaire de la mission Défense et dans la communication à la commission des finances du Sénat relative aux opérations extérieures de la France entre 2012-2015, où la Cour notait que « l’État dispose d’éléments suffisants pour pouvoir inscrire en loi de finances initiale une dotation qui reflète de manière réaliste et sincère la charge que représentent les OPEX pour la nation au cours de l’année à venir, sauf crise imprévue ». 13 La définition des surcoûts OPEX-MISSINT est rappelée dans l’encadré du §1.2.1 (p.15) de la présente note.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DÉFENSE 11 -->
 
 ##### Graphique n° 3 : Surcoûts OPEX constatés, moyenne glissante des surcoûts OPEX des trois années précédentes et dotation budgétaire prévue en LFI
 
@@ -196,7 +186,6 @@ Ces sous-budgétisations s’inscrivent toutefois dans une trajectoire de « sin
 [^14]: 14 « Provision annuelle au titre des opérations extérieures et des missions intérieures, qui ne comprend pas les crédits de masse salariale inscrits en loi de finances au titre des missions intérieures », selon l’article 4 de la loi n°2018-607 du 13 juillet 2018 relative à la programmation militaire pour les années 2019 à 2025 et portant diverses dispositions intéressant la défense 15 Rapport annexé à la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La dotation budgétaire en crédits de titre 2 (T2) prévue pour les MISSINT a également fait l’objet d’une « sincérisation » dès la programmation 2018, avec une dotation portée à 100 M€16 contre 41 M€ en 2017, ce qui a permis de couvrir intégralement les surcoûts constatés des MISSINT en T2 (100,6 M€).
 
@@ -215,7 +204,6 @@ En excluant les augmentations relatives à la provision OPEX-MISSINT (259 M€) 
 [^16]: 16 Le montant de la provision de T2 destinée à couvrir les indemnités versées au titre des MISSINT figurant en LFI 2018 est de 41 M€. Son augmentation à 100 M€ dès 2018 a été décidée lors de réunions interministérielles tenues les 21 et 22 décembre 2017. 17 Cette augmentation concerne principalement la décision de compensation de la hausse de la CSG (mise en œuvre de l’indemnité compensatrice de la CSG pour 93 M€), ainsi que les conséquences en 2018 de la hausse du point d’indice réalisée en 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DÉFENSE 13 -->
 
 Une part non négligeable de cette augmentation correspond à des décisions déjà prises depuis 2016, telles que les recrutements dans les domaines prioritaires (+ 56 M€ d’impact salarial) et la consolidation de la condition du personnel (+ 49 M€), ainsi qu’à des augmentations des financements programmés pour l’opération stratégique « dissuasion » (+ 176 M€ entre les LFI 2017 et 2018).
 
@@ -234,7 +222,6 @@ L’exécution 2018 des crédits de paiement (CP) de la mission Défense est pr�
 [^18]: 18 Ce montant tient compte des recettes issues de cessions immobilières (RIC). Le montant hors RIC est de + 387 M€, les RIC résultant en une moindre dépense budgétaire. 19 À titre indicatif, le montant cumulé des sous-budgétisations des OPEX-MISSINT entre 2011 et 2018 s’élève à 5,19 Md€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Contrairement aux années précédentes (comparaison avec l’exécution 2017 dans le graphique n°14 en annexe 3), l’exécution 2018 n’a donné lieu à aucun décret d’avance : les ouvertures et annulations de crédits en cours d’exercice ont été réalisées intégralement par la loi de finances rectificative du 10 décembre 201820, dont le solde est nul en raison d’annulations de crédits de montant exactement égal à celui des ouvertures (404 M€ - cf. §1.2.2).
 
@@ -245,7 +232,6 @@ Notes : La colonne « FdC et AdP » représente le total des fonds de concours e
 [^20]: 20 Loi n° 2018-1104 du 10 décembre 2018 de finances rectificative pour 2018.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DÉFENSE 15 -->
 
 Le faible montant des reports de début d’exercice (38,98 M€) contraste avec les reports massifs qui étaient effectués depuis la fin de gestion 2015 et qui avaient finalement été consommés dans les derniers jours de l’exercice 2017 (714 M€ de reports de crédits début 2017).
 
@@ -264,7 +250,6 @@ Ces surcoûts comprennent des crédits de titre 2 (indemnités versées aux mili
 [^21]: 21 Les chiffres de cet encadré correspondent aux données d’exécution au 31/12/2018 communiquées par le ministère des armées lors de la contradiction.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 57,1 M€ pour les MISSINT)22.
 
@@ -283,7 +268,6 @@ L’effet final de ces circuits de financement sur les crédits effectivement ex
 [^22]: 22 La Cour a procédé à une analyse détaillée des déterminants de ces surcoûts dans son rapport d’octobre 2016 Les opérations extérieures de la France, 2012-2015, communication à la commission des finances du Sénat. 23 Aucune dotation budgétaire n’est prévue pour les surcoûts HT2 des MISSINT. 24 Article 4 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale et article 4-1 créé par loi n°2015-917 du 28 juillet 2015.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DÉFENSE 17 -->
 
 En intégrant l’ensemble de ces éléments, l’analyse de l’exécution 2018 prolonge et confirme les constats réalisés en 2017 concernant l’apparente couverture interministérielle des besoins de financements additionnels OPEX-MISSINT.
 
@@ -312,7 +296,6 @@ Ce schéma de financement est présenté dans le tableau n° 1 ci-après.
 [^25]: 25 Décret n° 2018-1066 du 30 novembre 2018 portant virement de crédits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t218 pages=18 -->
 - **Titre** : Tableau n° 1 : Origine des financements ayant permis de couvrir les besoins de financements additionnels OPEX-MISSINT en 2018
@@ -346,7 +329,6 @@ de financements additionnels OPEX-MISSINT sont en forte croissance (174 M€ con
 La compensation intégrale au sein de la mission Défense, par des annulations et reploiements, des ouvertures de crédits nécessaires au financement des OPEX-MISSINT est contraire au principe de financement interministériel figurant à l’article 4 de la LPM 2014-2019 et repris dans la
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DÉFENSE 19 -->
 
 LPM 2019-2025 adoptée par le Parlement en juillet 2018, quatre mois avant la LFR.
 
@@ -378,7 +360,6 @@ Le graphique n°5 ci-dessous compare les modalités de couverture des besoins de
 Note : les montants entourés de pointillés correspondent aux besoins de financements additionnels OPEX-MISSINT. Les montants d’auto-assurance constatés entre 2014 et 2016 constituent des reliquats liés à l’actualisation des surcoûts, dont le montant précis n’est connu qu’en début d’année suivante. Ces ajustements techniques de début d’année ont été précisés par rapport à ceux publiés à l’annexe 2 de la NEB 2017. Source : Cour des comptes à partir des données du ministère des armées.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ce graphique met en évidence la réduction du montant des besoins de financements additionnels OPEX-MISSINT, du fait de la dotation budgétaire plus importante en 2018, ainsi que l’accroissement de la part de l’auto-assurance à partir de 2017 : résiduels en 2015 et 2016, les montants des financements d’auto-assurance au profit de la couverture des besoins de financements additionnels OPEX-MISSINT représentent 5 % de ceux-ci en 2017 et 29 % en 2018. En outre, cette auto-assurance s’étend en 2018 aux crédits hors titre 2 (26 M€ de redéploiements de crédits au sein des programmes 212 et 178).
 
@@ -389,7 +370,6 @@ La comparaison du solde résultant des ouvertures, annulations, reports entrants
 Le graphique n° 6 ci-après indique les montants de crédits de paiement de la mission Défense exécutés durant l’exercice 2018, en excluant le CAS Pensions, les fonds de concours et attributions de produits et autres ressources exceptionnelles et ainsi que les transferts. La comparaison de ce solde (34,24 Md€) avec les crédits ouverts en LFI (34,20 Md€) augmentés des besoins de financements additionnels pour les OPEX-MISSINT (0,58 Md€) met en évidence le montant restant in fine à la charge de la mission Défense, à hauteur de 542 M€, et illustre l’absence de solidarité interministérielle pour la prise en compte des besoins de financements additionnels OPEX-MISSINT.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DÉFENSE 21 -->
 
 ##### Graphique n° 6 : Crédits exécutés de la mission Défense (en CP en M€, hors CAS Pensions, hors AdP/FdC, hors REX et hors transferts) comparés à la LFI augmentée des besoins de financements additionnels OPEX-MISSINT
 
@@ -402,7 +382,6 @@ En revanche, le montant des annulations de crédits de la mission Défense en 20
 Le résultat des arbitrages relatifs à la couverture des besoins de financement additionnels OPEX-MISSINT peut ainsi être apprécié par les deux chiffrages complémentaires que sont le reste à charge de la mission Défense et le montant total des annulations de crédits. Le tableau n°2 ci-après présente leur évolution depuis 2011, en replaçant ces chiffrages dans le contexte de la dotation budgétaire initiale et des besoins de financements additionnels OPEX-MISSINT de chaque exercice. Ces derniers permettent d’apprécier le degré de sincérité de la programmation budgétaire initiale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t305 pages=22 -->
 - **Titre** : Tableau n° 2 : Reste à charge de la mission Défense, montant total des annulations et besoins de financements additionnels OPEX- MISSINT constatés depuis 2011 (en M€)
@@ -424,7 +403,6 @@ Le montant des annulations est également très variable selon les exercices, sa
 Il serait souhaitable que les progrès de sincérité conduisant à des dotations budgétaires OPEX-MISSINT en croissance s’accompagnent de signaux positifs concernant le reste à charge de la mission Défense et le total des annulations subies par les programmes de cette mission.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DÉFENSE 23 -->
 
 #### 1.2.4 Une réserve de précaution réduite, soumise à un pilotage exigeant, et finalement annulée en majeure partie
 
@@ -447,7 +425,6 @@ initiale a été modulée en début de gestion entre les programmes selon les pr
 [^26]: 26 Circulaire 1BE-17-3661 du 29 novembre 2017 relative à la mise en œuvre des mesures visant à assurer le respect en gestion du plafond de dépenses global de la loi de finances initiale pour 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Cette possibilité de « gestion dynamique » a été fortement mobilisée par le programme 178 afin de limiter l’impact opérationnel et contractuel des exigences de gestion de la réserve de précaution. À titre d’exemple, pour l’armée de terre, 29 % des actions initialement gelées (en montant financier) ont été retirées de la réserve entre le premier et le second suivi de gestion, pour un montant équivalent d’actions introduites.
 
@@ -462,7 +439,6 @@ L’utilisation de la réserve résultant de ces arbitrages est synthétisée pa
 [^27]: 27 Tamponné de dégel de 271,68 M€ du 12 novembre 2018, arbitrages rendus fin novembre ayant conduit au décret de virement du 30 novembre 2018 et à l’annulation de 404 M€ en LFR.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DÉFENSE 25 -->
 
 ##### Graphique n° 7 : Utilisation des montants mis en réserve et gelés de la mission Défense (montants en M€ de CP)
 
@@ -513,7 +489,6 @@ rehaussé en cours de gestion à 160 M€) ;
 [^28]: 28 Les crédits HT2 mis en réserve ont été annulés respectivement à hauteur de 74 %, 89 % et 100 % pour les programmes 144, 146, et 212. Ces annulations ont porté sur les AE et les CP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le tableau ci-dessous présente le bilan d’exécution de l’ensemble des ressources exceptionnelles en 2018.
 
@@ -542,7 +517,6 @@ Depuis la LFI 2017, les dépenses relatives à l’entretien des infrastructures
 Toutefois, les dépenses immobilières de la mission Défense qui exigent une programmation de long terme et une certitude de réalisation dans des délais contraints sont peu compatibles avec l’incertitude pesant sur le calendrier et les montants des recettes du CAS Immobilier29.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DÉFENSE 27 -->
 
 Pour mémoire, une clause permettant l’ouverture de crédits interministériels dans le cas où les cibles de programmation ne sont pas atteintes a été prévue par la LPM 2014-201930 et confirmée lors de son actualisation en juillet 201531 mais elle n’a jamais été appliquée.
 
@@ -561,7 +535,6 @@ Le graphique n°8 ci-après, qui présente l’évolution depuis 2014 des montan
 [^29]: 29 Afin de contourner ces difficultés, le ministère avait recouru à une pratique, contestable, de rétablissement de crédits permettant de solder des engagements qui avaient été réalisés sur le hors T2 du P212. Cette pratique a été abandonnée en 2016 à la suite de recommandations de la Cour. 30 Article 3 de la loi n° 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale. 31 Article 2 de la loi n°2015-917 du 28 juillet 2015 actualisant la programmation militaire pour les années 2015 à 2019 et portant diverses dispositions concernant la défense. 32 Ces recettes sont rattachées au programme 178 en tant qu’attributions de produits.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### Graphique n° 8 : Exécution de la mission Défense (en Md€, hors CAS Pensions, hors FdC/AdP, hors REX) comparée aux crédits ouverts en LFI et aux besoins de financements additionnels OPEX-MISSINT
 
@@ -609,7 +582,6 @@ Source : Cour des comptes d’après données ministère des armées
 La comparaison de l’exécution des crédits de la mission Défense doit toutefois être replacée dans le contexte des mécanismes de financement des surcoûts OPEX-MISSINT, dont les besoins de financements additionnels figurent en jaune pâle dans le graphique ci-dessus. Elle doit également être corrigée des effets de périmètre portant sur les fonds de concours/attributions de produits et les transferts (cf. §1.2.1).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DÉFENSE 29 -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -624,7 +596,6 @@ L’exécution 2018 conduit à une augmentation des restes à payer de la missio
 [^33]: 33 Les restes à payer correspondent à la part des engagements ayant donné lieu à consommation d’autorisations d’engagement (AE) mais qui n’ont pas été soldés par des paiements. Ils se calculent donc par la différence entre les AE consommées (sur l’exercice en cours et les exercices antérieurs) et les paiements (CP consommés) effectués sur ces engagements. 34 Selon l’article 17 de la loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022, « le montant de restes à payer, tel que retracé annuellement dans le compte général de l'État annexé au projet de loi de règlement, hors impact des changements de règles de comptabilisation des engagements, ne peut excéder, pour chacune des années 2018 à 2022, le niveau atteint fin 2017 ». 35 La LPM 2019-2025 adoptée le 13 juillet 2018 indique que « la loi de programmation des finances publiques (LPFP) prévoit, en son article 17, une disposition visant à permettre un suivi par le Parlement des restes à payer de l’État. Compte tenu de l’augmentation des engagements prévue sur la période de la LPM, l’évolution du reste à payer du ministère des armées augmente mécaniquement. Pour cette raison, cette disposition programmatique de la LPFP ne contraindra pas les investissements du ministère des armées. »
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t246 pages=30 -->
 - **Titre** : Tableau n° 4 : Montant des restes à payer de la mission Défense
@@ -659,7 +630,6 @@ D’une part, ce chiffrage incite à un suivi régulier des engagements juridiqu
 D’autre part, les restes à payer permettent d’apprécier la soutenabilité budgétaire des engagements car il pourrait exister un risque de rigidification de la gestion si une proportion trop importante des crédits de paiements ouverts annuellement se trouvait captive d’engagements antérieurs.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DÉFENSE 31 -->
 
 Le CBCM rappelle à cet égard que la maîtrise de la soutenabilité doit « reposer sur un pilotage en amont de la dépense, dès l'engagement juridique, et sur la qualité des échéanciers des crédits de paiements associés. »
 
@@ -698,7 +668,6 @@ Note : les ressources futures sont comptabilisées en année de ressource moyenn
 Il est à noter que cette maîtrise du risque de rigidification suppose que les trajectoires de financement de la programmation militaire soient respectées, y compris après la clause de révision de la LPM 2019-2025 prévue en 2021 et au-delà de l’horizon de la loi de programmation des finances publiques 2018-2022. Les révisions des trajectoires de ressources constituent en effet un facteur de risques exogène pour la soutenabilité des dépenses pluriannuelles : en début de programmation 2014-2019, la contraction des crédits d’équipements avait conduit à une telle rigidification des dépenses du programme 146 qu’il avait été nécessaire de renégocier des contrats déjà conclus, au prix de surcoûts massifs36.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### 1.4.2 Un report de charges soumis à un suivi exigeant
 
@@ -719,7 +688,6 @@ Pour autant, le niveau précis du report de charges est soumis à des aléas dif
 [^36]: 36 Ce constat figure dans le référé « la loi de programmation militaire 2014-2019 et les perspectives de la mission Défense » publié le 23 novembre 2017. 37 Le report de charges exclut donc les avances dues et non réglées. 38 Dans la note d’exécution budgétaire 2017, la Cour avait relevé des décalages techniques qui avaient conduit à des ajustements du chiffre final du report de charges. Le ministère des armées et le CBCM ont mené des travaux en 2018 pour remédier à ces difficultés, notamment en permettant l’usage partagé entre les ordonnateurs et le comptable d’une restitution Chorus commune. Le ministère des armées précise que l'outil mis en œuvre en 2018 demande à être reconduit, fiabilisé et étendu.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DÉFENSE 33 -->
 
 La maîtrise d’un ordre de grandeur raisonnable de ce report de charges reste toutefois un objectif de bonne gestion. Le principal levier concerne le niveau des dettes fournisseurs dues à une insuffisance de CP en fin d’exercice, qu’un pilotage fin des échéanciers de paiement associés à la consommation des autorisations d’engagement doit permettre de maîtriser.
 
@@ -732,7 +700,6 @@ Le report de charges de fin 2018, qui détermine les conditions d’entrée dans
 [^39]: 39 « Afin de s’assurer la soutenabilité de la programmation, le ministère s’engage sur une trajectoire prévisionnelle de maîtrise puis de réduction du report de charges qui atteindra, d’ici 2025, son niveau structurel incompressible. Exprimé en pourcentage des crédits hors masse salariale, celui-ci sera ramené à environ 10 % à cet horizon, avec un point de passage d’environ 12 % en 2022 » (rapport annexé à la LPM, p.61). 40 NEB 2017, p.35 : « le montant de l’agrégat « équipement » annoncé dans le rapport annexé au projet de LPM pour 2019 ne présente qu’une hausse relativement réduite (+25 M€) par rapport à la trajectoire prévue en 2016 ».
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t230 pages=34 -->
 - **Titre** : Tableau n° 5 : Reports de charges hors titre 2 de la mission Défense sur 2014 à 2018 et cibles rapportées à la mission Défense hors T2, ventilées par programme budgétaire
@@ -770,12 +737,10 @@ Les programmes 144, 178 et 212 présentent des baisses respectives de leurs dett
 À l’échelle de l’ensemble de la mission Défense, l’augmentation massive des dettes fournisseurs du programme 146 (+ 589 M€, soit + 62 %) prédomine : les dettes fournisseurs retrouvent une évolution à la hausse après avoir décru depuis 2014.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DÉFENSE 35 -->
 
 Au regard de ces tendances, la maîtrise du report de charges en début de programmation 2019-2025 apparaît comme un objectif ambitieux (cf. tableau n°5). La disponibilité effective des crédits d’équipement prévus par la programmation militaire en 2019 et 2020 sera nécessaire pour que le respect des cibles de report de charges ne se réalise pas au détriment de la réponse aux besoins capacitaires des armées.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -792,7 +757,6 @@ En revanche, les crédits relatifs aux études de préparation de l’avenir42 o
 [^41]: 41 Ministère des armées, projet de loi de finance 2018, p.20 42 Le périmètre budgétaire considéré ici pour ces études de préparation de l’avenir est celui des opérations stratégiques Préparation et prospective d’avenir (PPA) et Dissuasion (DIS) du programme 144, dont les études amonts menées par la DGA et les études opérationnelles et technico opérationnelles (EOTO) menées par l’EMA représentent la quasi-totalité : les études amonts et les EOTO hors dissuasion représentent respectivement 95 % et 3 % de l’opération stratégique PPA, le reste des dépenses concernant des travaux pilotés par la DGRIS (en matière d’études, d’observatoires par exemple) et les accords internationaux. Les études amont et les EOTO relatives à la dissuasion nucléaire représentent respectivement 97 % et 3 % de l’opération stratégique Dissuasion du programme 144.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DÉFENSE 37 -->
 
 (-7,1 %)43.  Les crédits exécutés au bénéfice de ces études de préparation de l’avenir sont en baisse de -1 % par rapport à l’exercice 201744.
 
@@ -811,7 +775,6 @@ En prenant en compte l’ensemble des mouvements de gestion, l’exécution du P
 [^43]: 43 Le ministère des armées indique que cet écart résulte d’une évolution de la ressource en cours de gestion, du fait de décrets de transfert du programme 144 vers le programme 192 Recherche et enseignement supérieur en matière économique et industrielle (47 M€ de CP en 2018), qui correspondent à la contribution du ministère des armées aux financements du dispositif RAPID (Régime d'appui aux PME pour l'innovation duale) et au FUI (Fonds unique interministériel) pour les pôles de compétitivité. 44 L’exercice 2017 avait fait l’objet d’une sous-exécution des crédits d’études de - 5.1 %.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 300,3 M€ par rapport aux montants prévus en LFI (10 234,2 M€ d’ouvertures de crédits budgétaires et 66,7 M€ de fonds de concours et attributions de produits prévus). Cette sous-exécution représente 2,9 % des crédits du programme. Elle est encore plus marquée pour les programmes à effet majeur, qui font l’objet d’une sous-exécution de -4,3 %.
 
@@ -826,7 +789,6 @@ Cette année comme l’année passée, la trésorerie des organismes internation
 [^45]: 45 Programmes auxquels la France participe, tels que ceux de l’avion de transport A400M et de l’hélicoptère TIGRE.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DÉFENSE 39 -->
 
 Recommandation n° 2. (destinataire : ministère des armées) : poursuivre l’ajustement des versements de la France à la trésorerie de l’OCCAR aux besoins des programmes en cours de l’organisation.
 
@@ -845,7 +807,6 @@ Le tableau suivant présente l’ensemble des mécanismes internes au P146 perme
 [^46]: 46 Cour des comptes, note d’exécution budgétaire de la mission Défense 2017, encadré p.24
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t218 pages=40 -->
 - **Titre** : Tableau n° 7 : Mécanismes permettant de différer les effets des annulations (en CP, en M€)
@@ -873,7 +834,6 @@ Le programme 178 Préparation et emploi des forces, placé sous la responsabilit
 [^47]: 47 C’est par exemple le cas d’équipements pour des avions de chasse et de simulateurs des missiles moyenne portée.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DÉFENSE 41 -->
 
 L’exécution des crédits du programme 178 en 2018 (8 962,8 M€48) est significativement supérieure à la somme des crédits ouverts en LFI (8 066,9 M€) et des fonds de concours, produits issus de cession et autres attributions de produits attendus (376,5 M€). Cet écart important s’explique par le mécanisme de financement des OPEX-MISSINT, qui conduit à d’importants redéploiements de crédits en cours d’année. Ces modalités de gestion brouillent la lisibilité de la programmation initiale et sa comparaison aux montants exécutés.
 
@@ -896,7 +856,6 @@ déploiement a eu un effet d’éviction sur des commandes liées à l’équipe
 [^48]: 48 Le ministère des armées précise que ce chiffre correspond au montant de la consommation des CP dans le SI Chorus et diffère du montant des paiements réellement effectués par le P178, reportés dans RAP (9 045,6 M€), qui intègre les rétablissements de crédits. 49 Les crédits de maintien en condition opérationnelle des matériels relevant de la dissuasion sont rattachés à l’opération stratégique Dissuasion.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### 2.4 Programme 212
 
@@ -923,7 +882,6 @@ programme 212 (65 M€) par la LFR de décembre 2018, en conséquence du finance
 [^50]: 50 53 % en LFI 2018 et 51 % en exécution 2018. 51 À ces crédits budgétaires s’ajoutent les produits issus des cessions immobilières, dont le détail est donné au paragraphe 1.2.5.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DÉFENSE 43 -->
 
 •une auto-assurance de 9,2 M€ des surcoûts MISSINT HT2, dont 8,3 M€
 
@@ -948,7 +906,6 @@ Par rapport au projet de loi de finances (PLF), la LFI intègre deux amendements
 [^52]: 52 Le ministère des armées indique que plus de la moitié de l’ensemble de son parc de véhicules a plus de neuf ans. 53 Selon le document prévisionnel de gestion (DPG) de février 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Ces amendements portent sur des crédits de titre 2 du programme 212. Ils conduisent à minorer de 87,18 M€ le montant des crédits ouverts au titre de la contribution au CAS Pensions, du fait de la moindre dépense induite par le report d’un an de la mise en œuvre du protocole PPCR. S’agissant des crédits hors CAS Pensions, le coût prévisionnel de l'indemnité de compensation CSG majore les crédits de 92,67 M€ et le report de calendrier PPCR les minore de 87,77 M€, conduisant in fine à une augmentation de 4,90 M€.
 
@@ -981,7 +938,6 @@ L’exécution des crédits de titre 2 a conduit à un excédent important : hor
 [^54]: 54 Cette hausse concerne principalement la décision de compensation de la hausse de la CSG (mise en œuvre de l’indemnité compensatrice de la CSG pour 93 M€), ainsi que les conséquences en 2018 de la hausse du point d’indice réalisée en 2017. 55 Cette augmentation ne concerne que le périmètre des OPEX : concernant les MISSINT, l’augmentation de la dotation budgétaire de T2 de 41 M€ à 100 M€ est intervenue postérieurement à la LFI.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DÉFENSE 45 -->
 
 Selon le ministère des armées, ce montant excédentaire résulte en majeure partie (99 M€) de la sous-réalisation des cibles en effectifs, issue d’un nombre de départs plus important que prévu qui se conjugue avec des difficultés de recrutement de certaines familles professionnelles.
 
@@ -1004,7 +960,6 @@ Outre la difficulté à anticiper l’effet sur la masse salariale des moindres 
 [^56]: 56 Par comparaison, les dépenses de personnel avaient déjà été sous-exécutées en 2017 à hauteur de 88 M€. L’exercice 2016 s’était soldé par une légère sur-exécution (60 M€, soit 0,5 % du T2) et l’exercice 2015 avait été marqué par une insuffisance de T2 de 167 M€ (hors besoins de financements additionnels OPEX-MISSINT). 57 Périmètre ministériel hors SIAé.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 •des encaissements en attributions de produits supérieurs de 15 M€ aux
 
@@ -1027,7 +982,6 @@ Un mouvement de fongibilité asymétrique de 2,5 M€ a également été réalis
 Au 31 décembre 2018, les crédits de personnel du programme 212, hors CAS Pensions, présentaient un reliquat non consommé de 2,8 M€ pour une dépense exécutée de 12 115 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DÉFENSE 47 -->
 
 # 3 AUTRES ÉLÉMENTS EN VUE DE L’ÉVALUATION BUDGÉTAIRE D’ENSEMBLE
 
@@ -1066,7 +1020,6 @@ indemnités versées aux militaires au titre de leur participation aux opératio
 [^58]: 58 La dépense fiscale n° 230605 a été modifiée par amendement en loi de finances 2017: la durée de l'exonération du bénéfice réalisé par les entreprises créées en zone de restructuration de la défense (ZRD) a été augmentée de trois à six ans.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le montant et le nombre des bénéficiaires de ces mesures sont présentés dans le tableau ci-après.
 
@@ -1089,7 +1042,6 @@ Le montant et le nombre des bénéficiaires de ces mesures sont présentés dans
 Le volume des dépenses fiscales de la mission Défense est très limité relativement aux crédits budgétaires, comme en témoigne le graphique ci-après.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DÉFENSE 49 -->
 
 ##### Graphique n° 10 : Dépenses fiscales et budgétaires de la mission (en M€)
 
@@ -1131,7 +1083,6 @@ Source : direction du budget (Tome II Voies et moyens)
 En réponse à la recommandation visant à recenser, estimer et évaluer de façon précise les dépenses fiscales rattachées à la mission Défense, le ministère des armées indique qu’il ne dispose pas des moyens pour évaluer les dépenses fiscales et que cette estimation et cette évaluation ne peuvent être assurées que par les services de la direction de la législation fiscale qui exploitent les déclarations fiscales déposées par les contribuables. En effet, le ministère des armées n’a pas accès aux données fiscales des contribuables.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 La Cour rappelle sa recommandation visant à recenser, estimer et évaluer de façon systématique les dépenses fiscales rattachées à la mission Défense.
 
@@ -1146,7 +1097,6 @@ Les dépenses exécutées au bénéfice de ces opérateurs sont portées par les
 [^59]: 59 Musée de l’air et de l’espace, musée de l’armée et musée national de la marine. 60 École nationale supérieure de techniques avancées Bretagne, École nationale supérieure de techniques avancées Paris Tech, École navale, École polytechnique, Institut supérieur de l’aéronautique et de l’espace.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DÉFENSE 51 -->
 
 ##### Graphique n° 12 : Dépenses exécutées en 2018 pour les opérateurs de la mission Défense (SCSP et dotations en fonds propre)
 
@@ -1191,7 +1141,6 @@ Les dotations en fonds propres présentent une augmentation relative significati
 [^61]: 61 Rapport rendu public le 6 juin 2015.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les effectifs sous plafond restent inférieurs au plafond d’emploi de 6 603 ETPT avec un total de 6 419 ETPT, ce qui représente une hausse de 1,1 % par rapport aux effectifs sous plafond de 2017. Les emplois hors plafond sont en hausse de 4,4 % et atteignent 690,86 ETPT.
 
@@ -1204,7 +1153,6 @@ En 2018, les onze opérateurs de la mission dont le ministère des armées assur
 [^62]: 62 Décret n°2016-1427 du 21 octobre 2016 relatif à l’École navale. 63 Établissement public à caractère scientifique, culturel et professionnel placé sous la tutelle du ministre des armées, constitué sous la forme d'un grand établissement au sens de l'article L. 717-1 du code de l'éducation, en application du décret n° 2018-1158 du 14 décembre 2018 relatif à l'École de l'air.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DÉFENSE 53 -->
 
 <!-- tableau id=p053-t206 pages=53 -->
 - **Titre** : Tableau n° 9 : Périodes couvertes par les contrats d’objectif et de performance des opérateurs de la mission Défense
@@ -1234,7 +1182,6 @@ S’agissant des établissements dont les COP arrivent à échéance en 2019, le
 Enfin, le ministère des armées précise que les travaux visant à doter d’un COP le nouvel opérateur que constituera l’École de l’air en 2020 seront initiés en 2019.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### 3.3 L’analyse de la performance
 
@@ -1253,7 +1200,6 @@ Les dernières adaptations du dispositif, figurant dans le projet annuel de perf
 [^64]: 64 Cour des comptes : La mise en œuvre de la loi organique relative aux lois de finances (LOLF) – novembre 2011
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DÉFENSE 55 -->
 
 Le tableau ci-dessous présente les indicateurs supprimés, modifiés ou ajoutés au PLF 2019 par rapport au PLF 2018.
 
@@ -1266,7 +1212,6 @@ L’indicateur 1.1 « taux de coopération européenne en matière de prospectiv
 Un nouveau sous-indicateur 1.3 « taux de progression du lancement des nouveaux programmes en coopération » a en revanche été ajouté au dispositif de performance du programme 146. Il vise à rendre compte du lancement en réalisation des dix nouveaux programmes que la LPM
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 2019-2025 prévoit de mener en coopération. L’objet de cet indicateur est limité puisqu’il ne quantifie que le lancement de chacun de ces dix programmes mais il permet d’apporter un éclairage sur la mise en œuvre d’un objectif politique important du ministère des armées.
 
@@ -1281,7 +1226,6 @@ Le graphique ci-dessous illustre ces constats en présentant les valeurs des cib
 [^65]: 65 Le nombre de journées de préparation opérationnelle (JPO) indique le nombre de journées financées par le seul budget de l’armée de terre, calculé sur la base d’une FOT à 66 000 hommes en 2015, à 72 000 en 2016 puis à 77 000 hommes à partir de 2017. 66 Cette norme figurant dans la LPM 2014-2019 a été reprise dans la LPM 2019-2025. 67 PAP 2019, p.77
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION DÉFENSE 57 -->
 
 <!-- tableau id=p057-t146 pages=57 -->
 |  |
@@ -1303,7 +1247,6 @@ Ces constats illustrent le décalage important entre les priorités ministériel
 [^68]: 68 115 heures par an et par équipage sur char Leclerc, 100 heures sur les engins blindés roue canon AMX 10 RC ou JAGUAR, 130 heures sur les véhicules blindés de combat d’infanterie VBCI, 1 100 km sur les véhicules blindés de l’avant (VAB) ou leurs successeurs GRIFFON, 110 coups sur les canons CAESAR.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Le dispositif de performance du programme 178 fait l’objet de l’ajout de deux autres sous-indicateurs :
 
@@ -1328,7 +1271,6 @@ musées70. Le ministère des armées justifie cette suppression par un souci d�
 [^69]: 69 Auparavant l’intitulé était « renforcer l'efficience du soutien sur des fonctions cibles pour concentrer la ressource sur le renouvellement des matériels et les opérations ». 70 Musée de l’armée, musée de la marine et de musée de l’air et de l’espace.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION DÉFENSE 59 -->
 
 #### 3.3.2 Une utilisation limitée par des contraintes importantes
 
@@ -1347,7 +1289,6 @@ Ainsi, la perception de la réalité de la performance, nécessairement nuancée
 [^71]: 71 Ainsi, selon le PAP 2019 (p.75), « l’entraînement aux savoir-faire non sollicités en opération ne permet pas d’atteindre les référentiels fixés, ce qui pourrait se traduire à terme par la perte de savoir-faire indispensables, notamment pour la capacité d’entrée en premier. » Le RAP 2017 précise également que « l’activité aérienne étant en grande partie réalisée en opérations, les équipages les plus expérimentés réalisent une activité aérienne bien supérieure à la moyenne alors que celle des équipages en formation leur permet juste d’acquérir les fondamentaux. La progression de ces jeunes pilotes est allongée et leur préparation opérationnelle freinée »
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Des outils d’analyse des coûts en cours de déploiement
 
@@ -1364,7 +1305,6 @@ Cette démarche doit continuer à être encouragée. La Cour maintient donc sa r
 [^72]: 72 MCO terrestre (SIMMT), Administration générale et soutien commun (SCA), « Médecine des Forces » (SSA), Journée Défense Citoyenneté (DSNJ), Service Militaire Volontaire (DSNJ), Direction technique de la DGA. 73 Infrastructure (SID) et organismes de formation. 74 Un exemple d’utilisation des coûts produits par les services pour le pilotage interne concerne l’élaboration des devis pour le MCO terrestre. 75 En réponse à des demandes parlementaires, dans le cadre de contrôles ou au titre des indicateurs de performance, tels que l’indicateur 6.1 relatif à l’efficience de la fonction restauration.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION DÉFENSE 61 -->
 
 Recommandation n° 4. (destinataire : ministère des armées) : poursuivre les travaux de déploiement de la comptabilité analytique et développer l’analyse du coût budgétaire des différentes actions à partir des outils existants.
 
@@ -1387,7 +1327,6 @@ Il n’en reste pas moins que ces efforts de pilotage par la performance à peti
 [^76]: 76 Cour des comptes, la mise en œuvre de la loi organique des lois de finances : un bilan pour de nouvelles perspectives, novembre 2011.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 L’absence de prise en compte de la performance dans les arbitrages interministériels révèle un autre objectif manqué de la LOLF : la responsabilisation des gestionnaires. Les obligations de compte rendu par le dispositif de performance devaient en effet en être la contrepartie. La poursuite des pratiques d’annulations de crédits sans lien avec la performance et de couverture des sous-budgétisations par des ouvertures en gestion décourage les efforts de sincérité et de maîtrise des coûts.
 
@@ -1402,12 +1341,10 @@ Les résultats d’indicateurs doivent être intégrés dans des analyses plus g
 Les commentaires de l’indicateur 4.1 du programme 178 dans le PAP 2019 relatifs à la capacité d’intervention de la marine dans un engagement majeur citent par exemple « les réductions temporaires de capacités affectant les capacités de défense aérienne […], de ravitaillement à la mer ainsi que la disponibilité des ATL2 [avions Atlantique 2] et des hélicoptères Caïman ». Les commentaires relatifs à l’armée de l’air explicitent quant à eux que « l'aptitude de l'armée de l'air à réaliser un engagement majeur sous six mois dépend […] du recours à l'affrètement aérien, de l'utilisation d'avions ravitailleurs alliés, de la capacité à redéployer les forces engagées en gestion de crise et de celle à approvisionner les stocks de munitions. » Ils notent également la contrainte de « disponibilité de certains matériels (avions de transport, M2000D en métropole) » et le « manque d'équipements optionnels avec des stocks objectifs encore non atteints. »
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION DÉFENSE 63 -->
 
 La démarche de performance de la mission Défense doit ainsi, malgré les limites de l’utilisation de ses résultats, continuer à promouvoir une communication factuelle des cibles fixées et résultats atteints, afin de fonder les évaluations nécessaires à l’amélioration de l’action publique.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t191 pages=64-65 -->
 |  | Annexe n° 1 : Liste des abréviations |
@@ -1457,10 +1394,8 @@ La démarche de performance de la mission Défense doit ainsi, malgré les limit
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION DÉFENSE 65 -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 #### Annexe n° 2 : Ouvertures, annulations et reports de la mission Défense entre 2011 et 2018 en comparaison des besoins de financements additionnels OPEX-MISSINT
 
@@ -1504,7 +1439,6 @@ Ouvertures pour OPEX et MISSINT Besoins de financements complémentaires OPEX-MI
 Source : Cour des comptes, d’après données ministère des armées
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION DÉFENSE 67 -->
 
 Le solde des ouvertures et annulations est représenté par la courbe en tirets bleus. Son mouvement traduit l’évolution de la contribution interministérielle à la mission Défense. La courbe rouge correspond aux besoins de financements additionnels des OPEX-MISSINT. En 2014, la mission Défense a contribué aux annulations au profit de la solidarité interministérielle au-delà de la couverture intégrale des besoins de financements additionnels.
 
@@ -1521,7 +1455,6 @@ La direction du budget estime préférable de s’attacher au « reste à financ
 La comparaison entre la courbe rouge et le niveau d’ouvertures OPEX-MISSINT (partie bleu foncé des histogrammes) permet de constater que depuis 2012, les ouvertures de crédits ont toujours permis de couvrir les besoins de financements additionnels OPEX-MISSINT, ce qui n’est plus le cas en 2017 et de manière plus prononcée en 2018, la différence devant être comblée par l’auto-assurance de la mission.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION DÉFENSE 69 -->
 
 #### Annexe n° 3 : Infographies
 
@@ -1538,14 +1471,12 @@ Source : Cour des comptes d’après données ministère des armées
 La comparaison de l’exécution de la mission Défense par rapport à la LFI (graphique n°15) doit être replacée dans le contexte des mécanismes propre à la mission Défense, en tenant compte des besoins de financements additionnels pour les OPEX, des fonds de concours et des attributions de produits (cf. § 1.2.1).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ##### Graphique n° 16 : Plafond d’emplois et exécution (en ETPT pour l’État et ses opérateurs)
 
 Source : Cour des comptes d’après données ministère des armées
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION DÉFENSE 71 -->
 
 ##### Graphique n° 17 : Déclinaison de l’exécution par programme, T2 et CAS Pensions
 

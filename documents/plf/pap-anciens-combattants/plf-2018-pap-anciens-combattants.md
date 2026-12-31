@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Anciens combattants, mémoire et liens avec la nation
 
@@ -112,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -141,7 +138,6 @@ En outre, à la suite des attentats perpétrés sur le territoire national en 20
 Enfin, les actions de promotion et de développement du tourisme de mémoire se poursuivront en 2018, dernière année de la séquence mémorielle 2014-2018 relative au centenaire la Première Guerre mondiale, avec en point d’orgue la célébration de la Victoire du 11 novembre 1918.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Anciens combattants, mémoire et liens avec la nation Mission 9 -->
 
 ### ÉVOLUTION DES CRÉDITS POUR 2018-2020
 
@@ -182,7 +178,6 @@ L’année 2018 verra également la poursuite de la modernisation et de la trans
 - le Conseil National des Communes Compagnon de la Libération (CNCCL), en provenance des services du Premier ministre, intègre la mission « Anciens combattants, mémoire et liens avec la nation ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -209,7 +204,6 @@ L’année 2018 verra également la poursuite de la modernisation et de la trans
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 Anciens combattants, mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -232,7 +226,6 @@ L’année 2018 verra également la poursuite de la modernisation et de la trans
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -260,7 +253,6 @@ L’année 2018 verra également la poursuite de la modernisation et de la trans
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 Anciens combattants, mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -273,7 +265,6 @@ L’année 2018 verra également la poursuite de la modernisation et de la trans
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Anciens combattants, mémoire et liens avec la nation Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ## ANALYSE DES COÛTS
 
@@ -292,7 +283,6 @@ Dans le cadre du PLF 2018, les crédits prévisionnels des programmes relevant d
 - le programme 212 « Soutien de la politique de la défense » de la mission « Défense » est le principal contributeur du soutien de la mission « Anciens combattants, mémoire et liens avec la nation » avec 87,9 %, soit 98,3 M€, des déversements réalisés ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 Anciens combattants, mémoire et liens avec la nation ANALYSE DES COÛTS Mission 15 -->
 
 - les 12 % restants, soit 13,5 M€, sont déversés par le programme 178 « Préparation et emploi des forces » de la mission « Défense ».
 
@@ -334,7 +324,6 @@ Ce déversement représente 0,55 % de l’action 10 « Soutien » du programme 1
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Anciens combattants, mémoire et liens avec la nation Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ### COMMENTAIRES MÉTHODOLOGIQUES
 
@@ -361,7 +350,6 @@ Les crédits sont déversés via une clef ETPT sur l’action 1 « Indemnisation
 L’action 2 « Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale » ne bénéficie pas de déversement du programme 129 « Coordination du travail gouvernemental » car le versement des indemnisations des victimes d’actes de barbarie durant la seconde guerre mondiale est assuré par l’office national des anciens combattants et des victimes de guerre (ONAC).
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 167 -->
 
 # Liens entre la Nation et son armée
 
@@ -379,7 +367,6 @@ L’action 2 « Indemnisation des victimes d’actes de barbarie durant la secon
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -408,7 +395,6 @@ L’action du service national en 2018 s’inscrira dans le cadre de cette nouve
 1Décret n°2017-818 du 5 mai 2017 modifiant diverses dispositions relatives au secrétariat général pour l’administration du ministère de la défense et arrêté du 5 mai 2017 portant organisation de la direction du service national et de la jeunesse – JORFn°0108 du 7 mai 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 PROJET ANNUEL DE PERFORMANCES Liens entre la Nation et son armée Programme n° 167 19 -->
 
 ### Contribuer à relever le défi de l’attractivité
 
@@ -437,7 +423,6 @@ Grâce au projet « MaJDC.fr » mené dans le cadre de la modernisation de l’a
 2Décret n°2016-1376 du 12 octobre 2016 portant diverses dispositions relatives à des commissions administratives consultatives de l’État dans le domaine de la jeunesse et de l’éducation populaire.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -483,7 +468,6 @@ Source des données : les données sont issues des réponses des jeunes Françai
 Explications sur la construction de l’indicateur : en fin de JDC, il est demandé aux jeunes de réagir à l’affirmation : « La JDC m’a donné une meilleure image de la défense et des armées » : les réponses « tout à fait d’accord » et « plutôt d’accord » sont prises en compte au numérateur de l’indicateur. Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Liens entre la Nation et son armée Programme n° 167 21 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -516,7 +500,6 @@ Le BOP DSNJ n’étant constitué que de dépenses « métier » non mutualisés
 La baisse régulière du coût moyen de la JDC constatée depuis 2012 est le résultat d’importants efforts de rationalisation et d’optimisation des moyens ainsi que de l’arrêt du marché secourisme depuis le 1 er janvier 2016.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -543,7 +526,6 @@ La baisse régulière du coût moyen de la JDC constatée depuis 2012 est le ré
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Liens entre la Nation et son armée Programme n° 167 23 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -568,7 +550,6 @@ La baisse régulière du coût moyen de la JDC constatée depuis 2012 est le ré
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -586,7 +567,6 @@ La baisse régulière du coût moyen de la JDC constatée depuis 2012 est le ré
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -605,7 +585,6 @@ La baisse régulière du coût moyen de la JDC constatée depuis 2012 est le ré
 ### REPARTITION PAR OPERATIONS STRATEGIQUES DES CREDITS DU PROGRAMME 167 « LIENS ENTRE LA NATION ET SON ARMEE » EN AUTORISATIONS D’ENGAGNEMENTS ET CREDITS DE PAIEMENT
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p026-t412 pages=26 -->
 - **Titre** : SYNTHÈSE PAR OS ET PAR TITRE (M€)
@@ -639,7 +618,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 27 -->
 
 ### TABLEAU DES FdC-AdP (EN €)
 
@@ -667,7 +645,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -695,7 +672,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -735,7 +711,6 @@ Le budget 2018 repose par ailleurs sur une nouvelle nomenclature budgétaire. En
 Dans une perspective de rationalisation et de simplification de la nomenclature budgétaire, le budget de la JDC est désormais constitué de 3 opérations budgétaires (OB) permettant de distinguer, d’une part, l’ensemble des dépenses liées à l’organisation générale de la journée « défense et citoyenneté » (JDC) et au fonctionnement de la DSNJ et, d’autre part, les dépenses correspondant au déroulement de la JDC elle-même, dépendant directement du nombre de jeunes, ainsi que certaines prestations spécifiques délivrées à cette occasion. Enfin, une OB destinée à porter des dépenses de titre 6 a également été maintenue. Cette dernière ne présente pas de dépenses en 2018 en raison de la fin du versement de la subvention à l’agence nationale de lutte contre l’illettrisme (ANCLI).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### OPÉRATION STRATÉGIQUE : JOURNÉE DÉFENSE ET CITOYENNETÉ
 
@@ -780,7 +755,6 @@ Ces dépenses sont en légère baisse par rapport à 2017 principalement du fait
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 31 -->
 
 ACTION N° 02 65,6 %
 
@@ -823,7 +797,6 @@ La politique de mémoire est conçue et conduite, pour le ministère des armées
 La politique de mémoire est composée de deux opérations stratégiques (OS) « Mémoire » et « Sépultures de guerre et lieux de mémoire » qui distinguent dans des opérations budgétaires (OB) différentes les crédits de titre 3 (dépenses de fonctionnement) et les crédits de titre 6 (dépenses d’intervention).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -864,7 +837,6 @@ Dans le cadre du nouveau protocole défense – éducation nationale, signé le 
 La revue Les chemins de la mémoire, produite à 23 000 exemplaires et disponible sous un format dématérialisé, traite des grands thèmes de l’actualité mémorielle et propose cinq numéros thématiques par an (en 2017 : l’entrée en guerre des États-Unis, l’année 1917, le tourisme de mémoire, l’enseignement de défense, la mémoire européenne) et un hors- série consacré aux opérations extérieures. Le site internet Chemins de mémoire (www.cheminsdememoire.gouv.fr) a par ailleurs été rénové récemment et propose des actualités et de multiples ressources inédites sur le tourisme de mémoire, l’action pédagogique et l’Histoire. La plateforme d’enseignement de défense Educ@def propose des contenus scientifiques référencés sur les sites de l’éducation nationale et de l’enseignement agricole.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Liens entre la Nation et son armée Programme n° 167 33 -->
 
 Enfin, l’implication des jeunes comme acteurs de mémoire a été renforcée dans le cadre de l’action interministérielle « Héritiers de mémoire », conduite par le ministère des armées depuis 2016, et consistant en la réalisation de films documentaires retraçant l’implication de classes d’élèves dans un projet d’enseignement de défense. Cette action nationale inédite sera renouvelée lors de la prochaine année scolaire.
 
@@ -901,7 +873,6 @@ La dotation de cette OB s’élève à 12,16 M€ en AE=CP, soit +0,2 M€ par r
 Les versements prévus en faveur de l’ONAC-VG au titre de sa mission d’entretien et de rénovation des sépultures de guerre et lieux de mémoire en France et en Afrique du Nord s’élèvent à 10,16 M€ (soit +0,2 M€ par rapport à 2017), dont 2,3 M€ consacrés aux travaux d’entretien, 7,2 M€ aux travaux de rénovation, 0,46 M€ aux opérations de valorisation des sites et 0,2 M€ au soutien des travaux de rénovation des monuments aux morts engagés par les communes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 La mise en œuvre du programme pluriannuel des travaux de rénovation, défini dès 2010 pour le cycle du centenaire, s’est accélérée et concerne en priorité les sites funéraires et mémoriels de la Première Guerre mondiale proposée à l’inscription au patrimoine mondial de l’humanité de l’UNESCO, ainsi que les opérations indispensables dans plusieurs hauts lieux de la mémoire nationale (notamment, pour l’année 2018, au CERD-Struthof, au mémorial de la prison de Montluc et au Mont Valérien).
 
@@ -950,7 +921,6 @@ Ce fonds de concours provient du remboursement par la Belgique des dépenses d�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 169 -->
 
 # Reconnaissance et réparation en faveur du monde combattant
 
@@ -969,7 +939,6 @@ Ce fonds de concours provient du remboursement par la Belgique des dépenses d�
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -996,7 +965,6 @@ En outre, hors transfert, les subventions pour charges de service public attribu
 Enfin, le programme 169 financera en 2018 les travaux de modernisation de l’INI, dans le cadre d’un nouveau projet d’établissement qui la conduira à devenir le référent national de la réadaptation et de la réinsertion des blessés de la 4e génération du feu, tout en poursuivant ses missions au profit des anciennes générations de combattants. À ce titre, 800 000 € sont prévus en CP en 2018 (5 M€ d’AE avaient été prévus en 2017 pour la première tranche), l’établissement mobilisant par ailleurs 11,2 M€ sur sa trésorerie pour cette première tranche de l’opération.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant PROJET ANNUEL DE PERFORMANCES Programme n° 169 37 -->
 
 <!-- tableau id=p037-t182 pages=37 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1014,7 +982,6 @@ Enfin, le programme 169 financera en 2018 les travaux de modernisation de l’IN
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1066,7 +1033,6 @@ Le délai de traitement d’un dossier est le délai entre la date de notificati
 - autres : exécution judiciaire et renouvellement pour les dossiers d’ayants-droit, toutes instances des ayants-cause, sauf l’exécution judiciaire.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 39 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1113,7 +1079,6 @@ Limites et biais : L’augmentation du nombre de dossiers traités par télétra
 L’évaluation de la prévision pour 2017 tient compte d’une diminution naturelle du nombre de dossiers de soins médicaux gratuits et d’appareillage à traiter (tant en dossiers simples qu’en dossiers de cures thermales et dossiers soumis à accord préalable). Cette diminution est associée à une légère réduction du nombre d’agents liquidant ces mêmes dossiers. Le nombre de dossiers traités par agent devrait se stabiliser, en raison d’un nombre de dossiers toujours plus complexes et dont le délai d’examen est plus long. Cela nécessite bien souvent un accord préalable des services compétents, les pensionnés vieillissant nécessitant des soins plus lourds, ou des vérifications préalables au règlement plus nombreuses. En outre, le nombre important de dossiers rejetés n’est pas pris en compte pour mesurer la performance des agents.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -1154,7 +1119,6 @@ L’objectif de performance fixé à l’Institution nationale des Invalides (IN
 La population étant relativement stable, l’évolution de cet indicateur a pour origine, d’une part, la variation du nombre de journées de traitement des pensionnaires au titre de leur affection et d’autre part, l’évolution de la prise en charge rendue nécessaire en fonction du degré de handicap des nouveaux entrants augmentant les effectifs dédiés aux patients.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 41 -->
 
 ### INDICATEUR 4.1 Coût de la journée d'un pensionnaire de l'INI
 
@@ -1185,7 +1149,6 @@ L’augmentation prévisionnelle du coût journalier par rapport à la cible ini
 Il est prévu dans le contrat d’objectifs et de performance (COP) 2017-2021 de l’INI, validé le 18 avril 2017 au conseil d’administration de l’établissement, d’assurer le suivi de l’indicateur du coût de la journée au centre des pensionnaires de l’INI, pendant toute la durée du COP. L’établissement s’engage, durant la période, à diminuer les dépenses de personnel et les dépenses de fonctionnement, en prévoyant une économie annuelle de 100 000€ sur les dépenses. La prévision 2018 et la cible 2020 sont donc réalisées conformément aux prévisions de l’indicateur inscrit dans le COP 2017-2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1217,7 +1180,6 @@ Il est prévu dans le contrat d’objectifs et de performance (COP) 2017-2021 de
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 43 -->
 
 <!-- tableau id=p043-t256 pages=43 -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1245,7 +1207,6 @@ Il est prévu dans le contrat d’objectifs et de performance (COP) 2017-2021 de
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1274,7 +1235,6 @@ Il est prévu dans le contrat d’objectifs et de performance (COP) 2017-2021 de
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 45 -->
 
 <!-- tableau id=p045-t256 pages=45 -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -1301,7 +1261,6 @@ Il est prévu dans le contrat d’objectifs et de performance (COP) 2017-2021 de
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p046-t237 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1322,7 +1281,6 @@ Il est prévu dans le contrat d’objectifs et de performance (COP) 2017-2021 de
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
 ### DÉPENSES FISCALES3
 
@@ -1346,20 +1304,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Reconnaissance et réparation en faveur du monde combattant Programme n° 169 47 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 [^4]: 4 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1405,7 +1359,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p050-t398 pages=50 -->
 - **Titre** : Dépenses d’intervention (titre 6) inscrites au PLF 2018 (M€)
@@ -1429,7 +1382,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 51 -->
 
 ### ECHEANCIER DES PAIEMENTS ASSOCIES AUX ENGAGEMENTS PAR OPERATION STRATEGIQUE (EN M€)
 
@@ -1488,7 +1440,6 @@ Les mesures de transferts ci-dessus intègrent :
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1516,7 +1467,6 @@ Les mesures de transferts ci-dessus intègrent :
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1558,7 +1508,6 @@ Le paiement des pensions et de la retraite du combattant est assuré par l’int
 La sous-action 10 recouvre les dépenses relatives au paiement des pensions militaires d’invalidité des victimes de guerre (PMIVG). Ces crédits sont reversés au CAS « Pensions » dont le programme 743 assure le règlement des pensions par l’intermédiaire des centres régionaux des pensions et de la trésorerie générale pour l’étranger.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -1606,7 +1555,6 @@ La dotation inscrite au projet de budget pour 2018 s’élève à 743,9 M€, so
 La dotation prend également en compte l’extension en année pleine des augmentations de 2 points au 1 er janvier 2017 (50 points) et de 2 points au 1er septembre 2017 (52 points), pour un coût estimé à 32,6 M€ et une valeur moyenne du point PMI à 14,40 € en 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 55 -->
 
 <!-- tableau id=p055-t149 pages=55 -->
 - **Titre** : OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
@@ -1661,7 +1609,6 @@ Les conséquences financières de la baisse du nombre de bénéficiaires restent
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 02 5,9 %
 
@@ -1707,7 +1654,6 @@ La sous-action 21 retrace les crédits nécessaires à la prise en charge de ces
 Enfin, depuis 2016, la sous-action prend en compte le remboursement des frais de soins en milieu civil des militaires ayant été reconnus victimes d’une affection présumée imputable au service (APIAS).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 57 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1769,7 +1715,6 @@ Les bénéficiaires de l’appareillage sont les invalides pensionnés atteints 
 La dotation 2018 pour l’appareillage des mutilés (6,5 M€) est en diminution de 1,3 M€ par rapport à la LFI 2017 (7,8 M€). Elle permet de maintenir un niveau de financement de qualité pour des prises en charge de plus en plus lourdes, du fait du vieillissement de cette population, de l'amélioration des techniques et de l’augmentation des coûts de fabrication. Ainsi, la sous-action prend en charge le financement de six à huit prothèses de nouvelle génération (0,5 M€).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 #### Dépenses liées aux frais d’expertise
 
@@ -1834,7 +1779,6 @@ La dotation diminue de 0,5 M€ par rapport à la LFI 2017 (3,2 M€), pour s’
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 59 -->
 
 ### SOUS-ACTION 23 : REMBOURSEMENT DES PRESTATIONS DE SÉCURITÉ SOCIALE AUX INVALIDES
 
@@ -1897,7 +1841,6 @@ Cette dotation tient compte d’un trop versé prévisionnel constitué en 2017 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 03 14,9 %
 
@@ -1942,7 +1885,6 @@ Ce dispositif leur ouvre droit à une majoration légale et, dans la limite d’
 Les organismes mutualistes versent les majorations aux souscripteurs et sont remboursés l'année suivante par l’État.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1991,7 +1933,6 @@ Cette sous-action finance désormais les seuls frais de pèlerinage des familles
 La dotation a été réduite à 0,05 M€ en 2018 (contre 0,11 M€ en 2017) en raison du niveau de dépense effectivement réalisée par l’ONAC-VG à ce titre en 2016.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2044,7 +1985,6 @@ La subvention pour charges de service public (SCSP) de l’ONAC-VG s’élève �
 L’adaptation organisationnelle de l’Office à la suite de l’achèvement du transfert des établissements médico-sociaux et de la modernisation du réseau territorial sera poursuivie en 2018.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2091,7 +2031,6 @@ Cette sous-action, nouvelle, porte la subvention pour charges de service public 
 La présidence du conseil d’administration de l’établissement est assurée, à tour de rôle par le maire de l’une des cinq communes titulaires de la Croix de la libération (Nantes, Grenoble, Paris, Vassieux-en-Vercors, Île de Sein).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2138,7 +2077,6 @@ La dotation de 1,3 M€ correspond à la subvention pour charge de services publ
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 65 -->
 
 ACTION N° 07 0,8 %
 
@@ -2181,7 +2119,6 @@ La dotation 2018 inclut une revalorisation de 100 € de l’allocation de recon
 Le coût de cette mesure est estimé à 0,55 M€ en 2018.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2233,7 +2170,6 @@ La dotation inclut également la subvention au titre des autres mesures en faveu
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 67 -->
 
 <!-- tableau id=p067-t127 pages=67 -->
 - **Titre** : OPÉRATEURS
@@ -2276,7 +2212,6 @@ Le montant total des SCSP versées aux opérateurs du programme 169 s’établit
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2299,7 +2234,6 @@ Rappel du schéma d’emplois 2018 en ETP -6
 À périmètre constant par rapport à la LFI 2017, le plafond d’emplois en équivalents temps plein travaillés (ETPT) des opérateurs du programme diminue, notamment pour l’INI dont le plafond diminue conformément aux orientations fixées par son contrat d’objectifs et de performance (- 6 ETPT). Le plafonds d’emplois de l’ONAC-VG reste stable avant le transfert entrant de 18 ETPT liés à l’intégration du service central des rapatriés au sein de l’Office. Le Conseil national des communes « Compagnon de la Libération », nouvel opérateur rattaché au programme, dispose d’un plafond d’emplois de 14 ETPT.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 69 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2338,7 +2272,6 @@ La période de transition pour la mise en œuvre du nouveau projet d’établiss
 Enfin, l’objectif de performance attribué à l’opérateur INI est la maîtrise des coûts de prise en charge de ses pensionnaires. Le principal indicateur de performance est le coût de la journée d’un pensionnaire de l’INI ; il ne concerne que l’activité hôtelière et thérapeutique au profit des pensionnaires.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p070-t158 pages=70 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2387,7 +2320,6 @@ Les dépenses de rémunérations et de charges sociales (RCS) s’élèvent à 2
 Par ailleurs, d’autres mesures annuelles reconductibles impactent également les RCS (glissement vieillesse technicité, revalorisations générales des grilles, etc.).
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 71 -->
 
 Les dépenses de fonctionnement ont été ajustées à la baisse lors du budget rectificatif n° 1 (-0,025 M€), en corrélation avec les dépenses arrêtées au 31 décembre 2016 et l’activité constatée en 2017. Cette diminution traduit également la volonté de l’établissement de poursuivre la maîtrise de ses dépenses.
 
@@ -2435,7 +2367,6 @@ Les dépenses de personnel devraient représenter 71,1 % des dépenses totales d
 Le niveau historiquement élevé des autorisations d’engagement (AE) relatives aux investissements s’explique par le lancement des travaux de reconfiguration immobilière de l’INI.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p072-t148 pages=72 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2468,7 +2399,6 @@ L’établissement public est notamment chargé de la délivrance des cartes et 
 À la suite de la décision du comité interministériel de modernisation de l’action publique (CIMAP) du 17 juillet 2013 réformant la gestion des prestations en faveur du monde combattant, des victimes de guerre, des rapatriés et des harkis, le paiement de l’allocation de reconnaissance et des autres mesures pérennes en faveur des harkis a été transféré à l’ONAC-VG. Ce transfert est effectif depuis le 29 décembre 2014. Parallèlement, l’Office a repris les activités de l’Agence nationale pour l’indemnisation des Français d’outre-mer (ANIFOM) et celles de la mission interministérielle aux rapatriés (MIR). En outre, le service central des rapatriés (SCR) du ministère de l’intérieur, qui procède à l’instruction des dossiers et à la gestion financière des dispositifs, deviendra, à partir du 1 er janvier 2018, un des pôles spécialisés de l’ONAC-VG. En 2018, aux termes de la réforme engagée en 2014, l’ONAC-VG va donc devenir le pôle unique pour la gestion des prestations en faveur des rapatriés et des harkis. L’ensemble des moyens budgétaires en faveur des harkis et rapatriés sont, quant à eux, retracés depuis le 1er janvier 2014 à l’action 7 du programme 169.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 73 -->
 
 L’ONAC-VG est également chargé de l’instruction des demandes et du paiement des indemnités (rentes viagères ou capital) prévues par les trois dispositifs suivants retracés au programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie durant la Seconde Guerre mondiale »:
 
@@ -2508,7 +2438,6 @@ Les crédits de transfert du programme 169 permettront d’accompagner les resso
 Les crédits relatifs aux indemnités (rentes viagères ou capital) prévues par les trois dispositifs retracés au programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie durant la Seconde Guerre mondiale » s’élèvent à 98,3 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2018 -->
 
 Les crédits du programme 167 permettent d’assurer la poursuite du programme de rénovation et de valorisation des nécropoles de guerre et des hauts lieux de la mémoire nationale et d’en assurer l’entretien courant. Ils permettent également d’apporter un soutien aux communes dans le cadre de la rénovation des monuments aux morts et de financer des actions pédagogiques et des projets mémoriels tels que l’organisation du concours national de la Résistance et de la Déportation. Les transferts en provenance du programme 167 s’élèveront à 10,4 M€ en 2018.
 
@@ -2559,7 +2488,6 @@ Les dépenses de personnel intègrent :
 Les dépenses de fonctionnement prennent en compte les crédits d’entretien et de rénovation des nécropoles et des hauts lieux de la mémoire nationale.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 75 -->
 
 Les dépenses d’investissement portent principalement sur :
 
@@ -2606,7 +2534,6 @@ S’agissant des recettes propres fléchées (10,5 M€), l’Office dispose :
 - des dons et legs.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2018 -->
 
 <!-- tableau id=p076-t144 pages=76 -->
 - **Titre** : Équilibre financier (budget initial 2017) (en milliers d’euros)
@@ -2653,7 +2580,6 @@ L’analyse par enveloppe fait ressortir les éléments suivants :
 - les dépenses d’investissement représentent 2 % des AE et des CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 77 -->
 
 <!-- tableau id=p077-t148 pages=77 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2695,7 +2621,6 @@ Depuis le décret du 13 avril 2017, la tutelle du CNNCL est assurée par le mini
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2018 -->
 
 Le CNCCL bénéficie en PLF 2018 d’une SCSP d’un montant de 1,34 M€. Une mesure en gestion 2018 de 0,3 M€ portera cette subvention à 1,63 M€, en cohérence avec le montant de la SCSP 2017 versée à l’établissement par le ministère des armées visant notamment à permettre le fonctionnement du musée (dépenses de gardiennage et de nettoyage).
 
@@ -2740,7 +2665,6 @@ Le montant de la subvention pour charges de service public (SCSP) inscrit au bud
 Le solde budgétaire est déficitaire de 21 k€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 79 -->
 
 <!-- tableau id=p079-t148 pages=79 -->
 - **Titre** : DÉPENSES 2017 DE L’OPÉRATEUR PAR DESTINATION
@@ -2774,7 +2698,6 @@ Les dépenses par destination reflètent les missions de l’établissement avec
 Le plafond d’emplois de l’établissement (14 ETPT) reste stable, en cohérence avec l’exécution 2016 du plafond d’emplois.
 
 <!-- p. 81 -->
-<!-- entete-page: PROGRAMME 158 -->
 
 # Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -2792,7 +2715,6 @@ Le plafond d’emplois de l’établissement (14 ETPT) reste stable, en cohéren
 <!-- /sommaire -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2825,7 +2747,6 @@ S’agissant de l’indemnisation des victimes de spoliations, il est constaté 
 ### INDICATEUR 1.1 Délai moyen de paiement des dossiers d'indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de OBJECTIFS ET INDICATEURS DE PERFORMANCE barbarie pendant la seconde guerre mondiale Programme n° 158 83 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2865,7 +2786,6 @@ Modalités de calcul : le délai moyen de paiement des dossiers d’indemnisatio
 - délai moyen exprimé en mois entre la date d’émission de la recommandation (CIVS) et la date de transmission par la CIVS de la recommandation au Premier ministre ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 - délai moyen exprimé en mois entre la date de réception de la recommandation (DSAF) et la date de notification à l'ONAC-VG des décisions d’indemnisation ;
 
@@ -2880,7 +2800,6 @@ Les délais moyens constatés sont stables mais difficilement compressibles, com
 Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi que leur report en prévision 2018 puis en cible 2020.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 85 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2907,7 +2826,6 @@ Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2932,7 +2850,6 @@ Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES barbarie pendant la seconde guerre mondiale Programme n° 158 87 -->
 
 <!-- tableau id=p087-t237 pages=87 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2951,7 +2868,6 @@ Toutes ces raisons expliquent la stabilité des résultats depuis 2014, ainsi qu
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### DÉPENSES FISCALES5
 
@@ -2974,7 +2890,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3023,7 +2938,6 @@ Les autorisations d’engagement et les crédits de paiement demandés se répar
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3072,7 +2986,6 @@ La sortie d’un agent de catégorie C est prévue pour 2018, aucune entrée n�
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3139,7 +3052,6 @@ La sortie d’un agent de catégorie C est prévue pour 2018, aucune entrée n�
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 Le rebasage des dépenses au profil atypique comprend l’indemnisation des jours de CET pour 770 € et la prise en compte du rétablissement du jour de carence à hauteur de -1 213 €. Les montants présentés seront susceptibles d’évoluer au regard des décisions qui seront prises par le Gouvernement à l’issue du rendez-vous salarial prévu à l’automne 2017.
 
@@ -3187,7 +3099,6 @@ L’action sociale du programme 158 (en hors titre 2) est également prise en ch
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 93 -->
 
 L’Office national des anciens combattants et victimes de guerre (ONAC-VG) est chargé du paiement des indemnités (capital ou rentes viagères) prévues par les trois dispositifs d’indemnisation du programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale », placé sous la responsabilité du Premier ministre :
 
@@ -3206,7 +3117,6 @@ Pour chaque décision individuelle, négative ou positive, le service instructeu
 Au titre de cette mission, l’ONAC-VG reçoit des services du Premier ministre les crédits nécessaires au paiement des indemnisations, ainsi que des frais de gestion. Ainsi, en 2017, l'ONAC-VG devrait percevoir 98,3 M€ de crédits de titre 6, pour le paiement des indemnisations, et 0,5 M€ pour les frais de gestion (inscrits en catégorie 31) des dossiers d’indemnisation des orphelins. Ces crédits de titre 3 ne sont pas retracés dans le tableau en raison de leur nature (crédits de catégorie 31).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3243,7 +3153,6 @@ Le montant des engagements non couverts par des paiements au 31 décembre 2016s�
 Aucun reste à payer au 31 décembre 2017n’est attendu. Ainsi, l’ensemble des restes à payer au 31 décembre 2016 sera couvert en 2017 et toutes les dépenses engagées au cours de 2017 devraient être payées avant la fin de l’exercice. Ces dépenses correspondent aux indemnisations versées au titre des trois dispositifs réglementaires, aux frais de gestion des dossiers d’indemnisation et aux dépenses de fonctionnement courant.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 95 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3279,7 +3188,6 @@ Les emplois de la CIVS sont les seuls à figurer au programme 158. La gestion ad
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3328,7 +3236,6 @@ Les crédits de fonctionnement s’élèvent à 467 799 € en AE et CP, répart
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 97 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -3361,7 +3268,6 @@ Le coût moyen par recommandation, calculé sur l’ensemble des indemnités all
 Le coût moyen prévisionnel s’élève à 20 000 € par recommandation en raison de dossiers à fort enjeu financier dont l’instruction devrait s’achever et en raison de la levée croissante de parts réservées. Toutefois, le coût moyen traduit mal la grande diversité des patrimoines spoliés et donc, les disparités considérables entre les indemnités accordées. Il est par ailleurs difficile de déterminer la date à laquelle doit arriver à terme l’instruction de dossiers concernant des patrimoines importants, toujours en cours à la commission. De même, il est difficile d’évaluer la date à laquelle les parts réservées vont être levées par les bénéficiaires.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ACTION N° 02 54,0 %
 
@@ -3399,7 +3305,6 @@ Les crédits de fonctionnement concernent exclusivement les frais de gestion et 
 L’ouverture du dispositif par le décret du 27 juillet 2004 a suscité un afflux de demandes d’indemnisation qui ont pris, à plus de 60 %, la forme d’une demande de versement d’un capital. C’est ce qui explique le coût particulièrement élevé supporté les trois premières années de mise en place du dispositif. Toutefois, le versement en capital n’est pas renouvelable et seul pèse ensuite le coût des arrérages des rentes concédées.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 99 -->
 
 <!-- tableau id=p099-t114 pages=99 -->
 | Catégorie de coûts | Destination | Unités d’œuvre | Volume | Coût moyen unitaire annuel | TOTAL |

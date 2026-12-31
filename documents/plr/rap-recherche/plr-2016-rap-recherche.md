@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -145,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Recherche et enseignement supérieur
 
@@ -160,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -175,7 +172,6 @@ Les politiques pour la réussite des étudiants sont au cœur de la stratégie f
 C’est ainsi que plusieurs améliorations ont été apportées en 2016 au portail d’admission post-bac (APB), qui permet aux lycéens qui veulent poursuivre leurs études de se préinscrire en première année d’enseignement supérieur : tutoriels, information sur les taux de réussite, élargissement des vœux, etc. En matière d’orientation, les mesures portées par la loi de 2013 sur l’orientation active ont été approfondies et la spécialisation progressive se met en place à l’occasion de l’accréditation des formations. L’ensemble de ces mesures s’inscrivent dans le développement d’un « continuum BAC +3/-3 ». Le plan national de vie étudiante est également mené à bien pour améliorer le quotidien des étudiants et favoriser leur réussite. Par ailleurs, dans le cadre de l’engagement du Président de la République en faveur de la jeunesse, une réforme des bourses étudiantes a été engagée en 2013 et poursuivie jusqu’en 2016. Cette réforme poursuit un double objectif : améliorer les conditions de vie des étudiants, notamment de ceux contraints de travailler à côté de leurs études dans des conditions défavorables à leur réussite, et aider un plus grand nombre d’étudiants à construire leur parcours de manière autonome. Près de 260 000 étudiants ont bénéficié d’une augmentation de leur bourse dans le cadre de cette réforme, soit plus d’un boursier sur trois. Désormais, tous les échelons de bourse sont rémunérateurs. À l’issue de cette réforme, on compte désormais 700 303 étudiants boursiers en 2016-2017, ce qui porte le taux de boursiers à 36,8 %. Afin de mieux accompagner l’insertion professionnelle des jeunes diplômés, il a été créé l'aide à la recherche du premier emploi (ARPE), mesure issue de la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. Cette aide a été mise en œuvre à la rentrée 2016. L’ARPE permet d'accompagner financièrement la période d'insertion professionnelle qui sépare la sortie des études et l'accès au premier emploi. En 2016, près de 25 000 jeunes diplômés de l’enseignement supérieur, par la voie universitaire ou l’apprentissage ont bénéficié de l’ARPE.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 9 -->
 
 La mission « plan 40 000 » logements étudiants mise en place le13 mai 2013 par le ministère chargé du logement et le ministère chargé de l’enseignement supérieur recense dans un tableau de bord national l’ensemble des opérations réalisées ou mises en chantier la période 2013-2017. Pour cela elle s’appuie sur les préfets de région et les recteurs d’académie qui ont été invités à mettre en place une instance de pilotage afin d’organiser la mobilisation de toutes les parties prenantes du logement étudiant en vue de mutualiser les informations disponibles. Selon la dernière actualisation du tableau de bord national réalisée le 31 mars 2016 ce sont 42 600 places nouvelles qui seront livrées entre le 1er janvier 2013 et le 31 décembre 2017.
 
@@ -192,7 +188,6 @@ La réforme de l’accréditation des formations prévue par la loi de 2013, qui
 L’État veille à accompagner le déploiement des stratégies des établissements au niveau financier, d’une part, avec la création en 2016 de 1000 emplois nouveaux ainsi que le financement des réformes interministérielles, d’autre part, avec des actions portées au niveau national. Au niveau financier, l’État a réformé en 2016 son dispositif de suivi, d’alerte et d’accompagnement, afin de profiter de la réforme territoriale et de faire monter en puissance les services interacadémiques de l’enseignement supérieur en charge du contrôle budgétaire et de légalité. La situation financière s’est globalement améliorée et les établissements ont bénéficié de l’accompagnement de l’IGAENR tout comme des directions, avec plus de 35 audits réalisés à ce jour. Au niveau national, il faut souligner que plusieurs actions ont concerné le numérique avec notamment le développement du GIP FUN-MOOC qui valorise l’offre de cours en ligne des établissements d’enseignement supérieur et assure à la France un positionnement remarqué au niveau international. L’État a animé également un projet de connaissance des coûts afin d’outiller les établissements en matière de pilotage financier (pour la formation continue, la recherche, l’allocation interne des moyens, etc.).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 Une stratégie nationale de recherche mise en œuvre… La stratégie nationale de recherche (SNR), remise au premier ministre le 14 décembre 2015, a été le cadre de référence d’élaboration des contrats d’objectifs et de performance élaborés ces deux dernières années : CNRS et CNES en 2015, Inserm et ANR en 2016. Ses orientations structurent également la programmation de l’Agence nationale de la recherche (ANR). La hausse de son  budget, annoncée le 14 mars 2016 par le Président de la République, a permis de porter son taux moyen de sélection des projets à hauteur de 12,5 %. 801 projets ont ainsi été sélectionnés, soit une augmentation de 20 %. En 2015, le taux de sélection était de 9,7 % pour 667 projets. De plus, en 2016, les cinq programmes d’actions identifiés par la SNR ont été au cœur de l’appel à projets lancé en deux vagues dans le cadre du deuxième programme d’investissements d’avenir sous l’intitulé « Instituts Convergence ». Il vise à structurer quelques sites scientifiques pluridisciplinaires de grande ampleur et de forte visibilité pour mieux répondre à des enjeux majeurs, à la croisée des défis sociétaux et économiques et des questionnements de la communauté scientifique, en rassemblant des compétences de recherche diversifiées avec une vision intégrative pour produire des savoirs nouveaux par la mobilisation conjointe de différentes compétences disciplinaires. Pour la première vague, 36 projets ont été examinés par un jury international et les évaluations de ce dernier ont conduit à sélectionner cinq projets lauréats centrés sur les thématiques suivantes :
 
@@ -207,7 +202,6 @@ Une stratégie nationale de recherche mise en œuvre… La stratégie nationale 
 - l’étude interdisciplinaire des systèmes vivants Les deux premiers projets s’inscrivent également dans les objectifs du plan Agriculture-Innovation 2025, lequel comporte également la mise en place d’un réseau national de l’expertise scientifique et technique sur les sols, ainsi que la construction d’un programme de recherche international « 4 pour 1000 » piloté par l’INRA et le CIRAD sur les sols et le climat. … et complétée par la stratégie nationale des infrastructures de recherche D’autres travaux stratégiques viennent compléter la SNR. En 2016 a ainsi été publiée la mise à jour de la stratégie nationale des infrastructures de recherche, sous la forme d’une feuille de route nationale. Les infrastructures retenues, au nombre de 95, ont des formes et des contenus extrêmement variés, fonctions des modes d'organisation des communautés thématiques qui les portent et des techniques qu'elles mettent en œuvre. Le point commun est d’être un outil ou un dispositif possédant des caractéristiques uniques identifiées par la communauté scientifique utilisatrice comme requises pour la conduite d'activités de recherche de haut niveau. L’une de ces infrastructures, inscrite dans la feuille de route européenne 2016 de ESFRI (European Strategy Forum for Research Infrastructures) comme projet-repère (Landmark), le Ganil, localisé à Caen et copiloté par le CEA et le CNRS, a vu l’inauguration de son nouvel accélérateur linéaire, Spiral2, qui double son potentiel d’expérimentation en physique nucléaire, en particulier pour la recherche sur le noyau atomique et sur les mécanismes des réactions nucléaires. Par ailleurs, une mission a été confiée au président d’IFREMER pour préparer, puis mettre en œuvre une intégration plus étroite des différentes composantes de la flotte océanographique française. Deux autres documents ont fait l’objet de travaux préparatoires en 2016 en vue de publications en 2017 : la stratégie nationale de culture scientifique, technique et industrielle, d’une part, et le livre blanc de l’enseignement supérieur et de la recherche, d’autre part.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 11 -->
 
 ### Une visibilité et une reconnaissance de la recherche publique française confirmées
 
@@ -228,7 +222,6 @@ Le rapport de l’Alliance nationale des Sciences Humaines et Sociales, ATHENA, 
 L’action ministérielle a également été marquée par la préparation et le début de mise en œuvre d’un plan de simplification, avec 50 premières mesures annoncées en avril et 20 mesures complémentaires en décembre. Ces mesures ont pour finalité d’alléger le quotidien de chacun des acteurs (étudiants, enseignants, chercheurs et gestionnaires) et de faciliter les réussites pour contribuer à l’excellence du système français d'enseignement supérieur et de recherche. On pourra citer parmi ces mesures : plus de stagiaires pouvant être encadrés par un enseignant référent, une gestion des chercheurs simplifiée, plus de transparence dans le processus d’évaluation des projets ANR, moins d’enquêtes budgétaires et financières et automatisation des remontées d’information. Enfin, un agenda social, présenté le 6 juillet 2016, a proposé des perspectives concrètes d’amélioration des conditions de travail pour les personnels l’enseignement supérieur et la recherche. Cette démarche a concerné l’ensemble des personnels de l’enseignement supérieur et de la recherche.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -268,7 +261,6 @@ Mode de calcul : les enquêtes génération réalisées par le centre d’étude
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 13 -->
 
 ### OBJECTIF MRA.2 : Accroître la production scientifique des opérateurs de recherche et leur dynamisme autour de la stratégie nationale de recherche (SNR)
 
@@ -313,7 +305,6 @@ Précisions méthodologiques
 L’observation de l’évolution de la position de la France par défi n’est significative que sur des périodes plus étendues que celles permises par le cadre habituel du PAP. En conséquence les tableaux ci-dessous proposent l’observation des valeurs sur des périodes de 5 ans et selon différents périmètres de comparaison : mondial, européen et France-Allemagne-Royaume-Uni.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 <!-- tableau id=p014-t114 pages=14 -->
 | Part mondiale | Unité | 2002 réalisation | 2007 réalisation | 2012 réalisation | 2013 réalisation | 2014 réalisation | 2015 réalisation | 2016 prévision actualisée | 2016 réalisation provisoire |
@@ -363,14 +354,12 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 15 -->
 
 Mode de calcul : un périmètre de revues est sélectionné pour chaque défi dans la base Web of Science enrichie par l’OST pour refléter les dynamiques de la recherche internationale la plus représentative du cœur d'activités dans chaque discipline. La base contient des revues à diffusion internationale pour des travaux de recherche fondamentale, appliquée et translationnelle. Les journaux sélectionnés dans la base avec l'appui des experts du MENESR sont ceux qui sont affiliés aux spécialités scientifiques définies dans la base  et susceptibles, par leur thème, d'alimenter en connaissances nouvelles les acteurs qui portent le défi. Ils permettent de calculer la place et la position de la France dans la recherche internationale intéressant chaque défi, pour un périmètre défini. Pour chaque défi, il s’agit d’observer le potentiel de participation des laboratoires français aux recherches susceptibles d'irriguer le défi en connaissances nouvelles. De ce fait, une même revue peut être sélectionnée dans le périmètre de plusieurs défis. Les périmètres retenus pour décrire les défis étant partiellement recouvrants les indicateurs ne peuvent être directement additionnés ou divisés. De plus, les biais de couverture pouvant être variables d'une discipline à l'autre. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire et ramenés à un même espace de référence, leur comparaison directe doit être considérée avec prudence : c'est l'évolution des indicateurs qui constitue le signal le plus important pour apprécier la place de la France dans les recherches les plus visibles au niveau international. Sources des données : Thomson Reuters-Web of Science, indicateurs OST du HCERES
 
 La présence de la science française au meilleur niveau international se manifeste notamment par sa capacité à publier dans les journaux internationaux les plus renommés et par la visibilité des publications ainsi diffusées. La place et l’influence de la science française dans le monde et dans l’espace européen est mesurée en termes de parts des publications dans les réseaux internationaux de la science par l’indicateur MRA.2.1. Globalement, la montée en puissance de la recherche scientifique dans les grands pays émergents comme la Chine ainsi que la spécialisation de pays européens sur certains domaines de recherche rendent plus difficile, pour la France comme pour les autres pays industrialisés, le maintien de leur part relative dans les revues internationales de référence. Face à la concurrence forte de ces nouveaux partenaires, l’effort de la France en matière de recherche permet de maintenir la part mondiale et européenne des publications scientifiques à haut niveau. La tendance baissière reste cependant conforme à la prévision. Selon les données provisoires, la cible de maintien de la position française dans la production de publications scientifiques est réalisée. L’indicateur MRA.2.2 permet d’observer la place de la recherche française et son évolution, dans la production scientifique mondiale à diffusion internationale relative aux travaux scientifiques susceptibles d'alimenter en connaissances nouvelles l'ensemble des acteurs de chacun des domaines d'intérêt sociétal ("Défi") structurant la stratégie nationale de recherche. De même que ce qui est observé pour la production scientifique dans son ensemble par l’indicateur MRA 2.1, l’indicateur MRA2.2 montre que l’effort de la communauté scientifique française a permis de maintenir le niveau de la part mondiale et européenne des publications scientifiques relatives à chacun des défis sociétaux. La tendance baissière notable observée entre 2002 et 2013 laisse place, depuis 2014, à une période de maintien des parts mondiales et européennes autour des défis de société. Le maintien de la production française ne s’explique pas par un affaiblissement de l’émergence de la puissance scientifique de pays jusque-là peu présents sur cette scène qui, au contraire, accélèrent leur effort, mais bien par l’impulsion donnée au niveau national d’organisation et de soutien aux travaux des équipes de recherche françaises. La structuration de la stratégie nationale de recherche autour de ces défis permet de s’assurer qu’il s’agit bien d’une dynamique d’ensemble. La comparaison par rapport à l’Allemagne et au Royaume-Uni  illustre que, si la part de la production scientifique a notablement progressé par rapport à ces deux grands co-compétiteurs entre 2002 et 2012, elle se maintient au même niveau depuis lors, marquant ainsi les conséquences d’inflexions budgétaires depuis la crise de 2008-2009, le délai de trois années correspondant à la durée classique de financement et de réalisation des projets de recherche. Cette analyse réalisée par défis sociétaux est conforme à la programmation française par défis mise en place en 2014. Pour mémoire, la programmation en Allemagne et au Royaume-Uni est toujours structurée par champs disciplinaires, ce qui rend la comparaison du lien programmation – résultats plus difficile. Dans le domaine « Santé et bien-être » par exemple, la part française se maintient depuis 2012, illustrant la continuité de l’effort réalisé par les trois pays dans ce domaine. La recherche concernant le défi « Sécurité alimentaire et défi démographique » continue à progresser positivement, en liaison avec l’effort de long terme de la France dans ce domaine, tant budgétairement qu’en termes de structuration et dynamisme. Cette croissance de la part de la recherche française s'explique en partie par l'absence d'effort continu de l'investissement du Royaume-Uni dans la recherche en la matière. A l’inverse, la croissance de la part française observée entre 2002 et 2012 pour la moitié des défis (à savoir « Gestion sobre des ressources et adaptation au changement climatique », « Une énergie propre, sûre et efficace », « Stimuler le renouveau industriel », « Société de l’information et de la communication » et « Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents ») laisse place depuis 2015 à un léger effritement. Ceci illustre l’effort plus soutenu de nos partenaires sur ces domaines de recherche.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 La part française de la production scientifique liée au défi « sociétés innovantes, intégrantes et adaptatives » est proportionnellement plus faible que celle des autres défis. En effet, ce défi recouvre des champs disciplinaires plus sensibles à la barrière linguistique, les journaux étant essentiellement anglophones, mais ayant de plus une culture de publication propre qui induit qu'une part de la production scientifique relative au défi ne se fait pas sous forme d'articles publiés dans ces journaux, mais sous forme de chapitres ou d'ouvrages. La part française des publications française couvrant le domaine scientifique de ce défi n’évolue pas comme celle des autres défis : constante de 2002 à 2012, en décroissance significative jusqu’en 2015, puis stabilisé en 2016. Cette tendance s’explique par une diminution du nombre de publications françaises de 17 % dans ce périmètre en 2014 par rapport à 2012. Le Royaume-Uni et l’Allemagne voient également leur nombre de publications diminuer, mais un peu plus tardivement et moins fortement. Le ministère a lancé plusieurs plans d’action dédiés à une amélioration des conditions de recherche des disciplines concernées qui devrait contribuer à inverser à terme cette tendance.
 
@@ -402,7 +391,6 @@ L'espace européen de la recherche (EER) regroupe des politiques communautaires 
 - articule le programme autour de trois grandes priorités : l’« excellence scientifique », la « primauté industrielle » et les « défis sociétaux », cette dernière priorité étant marquée par une interdisciplinarité accrue par rapport au 7e PCRDT.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 17 -->
 
 Si la France a obtenu gain de cause assez souvent dans les phases préparatoires à « Horizon 2020 », notamment sur les règles de participation, ce nouveau programme finance des projets plus orientées sur les phases avales de la recherche et se caractérise par une approche multi-acteurs qui pourraient influencer le niveau de participation des équipes françaises. Dans ce cadre, et après deux années complètes du programme « Horizon 2020 », il peut être observé que :
 
@@ -429,7 +417,6 @@ La dépense intérieure de R&D (DIRD) correspond à la somme des moyens financie
 L’indicateur montre que la part des dépenses intérieures de R&D des entreprises (DIRDE) s’est finalement établie en 2014 à 65,0 de l’ensemble de la dépense intérieure de R&D (DIRD) en données semi-définitives. L’évolution de la DIRD retracée ci-dessus permet d’estimer que la part des dépenses intérieures de R&D des entreprises (DIRDE) par rapport à l’ensemble de la dépense intérieure de R&D (DIRD) s’établirait à 65,1 en 2015. L’objectif d’un ratio de 64,9 pour 2016 pourrait être revu à la hausse. L’objectif retenu pour 2020, d’un ratio de 65 ne semble pas devoir être remis en cause.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -498,12 +485,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 19 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -627,10 +612,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 23 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -740,10 +723,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -764,7 +745,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 Les dépenses complètes de la mission s’élèvent à 28 027 M€, soit un montant supérieur de 7,5 % par rapport aux dépenses directes. Les éléments détaillés de cette évolution sont précisés dans le volet « justification au premier euro » (JPE) des programmes ministériels composant la mission. Certaines évolutions significatives sur le plan de l’analyse des coûts sont cependant expliquées ci-après.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur ANALYSE DES COÛTS Mission 27 -->
 
 L’ensemble des actions de politiques publiques de l’enseignement supérieur et de la recherche des programmes placés sous la responsabilité du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche (MENESR), de même que de manière plus marginale, certaines actions de politiques publiques des autres programmes ministériels de la mission, bénéficient du soutien des actions de pilotage et de support du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ». Ces crédits représentent un total de 2,5 % des dépenses complètes de la mission.
 
@@ -787,7 +767,6 @@ Les actions de politiques publiques du ministère, qui mettent en œuvre les str
 Les dépenses directes 2016 s’élèvent à 324 M€. Les déversements augmentent ces crédits de 3,7 M€. Les règles de ventilation sont fondées sur des données ETPT et masse salariale issues d’enquêtes d’activités de l’année 2016. Le programme « Enseignement supérieur et recherche agricoles » bénéficie d’un déversement de 18 M€ en provenance du programme « Conduite et pilotage des politiques de l’agriculture » correspondant aux moyens de personnel et de fonctionnement consacrés au programme. Ces moyens proviennent de l’administration centrale (11 M€) et des moyens communs du ministère (7 M€). Leur calcul est établi à partir d’enquêtes d’activité propres à chaque origine des moyens.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
 Le programme 142 reçoit également un déversement de 1 M€ en provenance du programme 208 « Sécurité et qualité sanitaires de l’alimentaire » vers l’action 02 « Recherche, développement et transfert de technologie ». Il reflète les prestations de recherche de l’agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Anses) correspondant à la convention passée au titre de l’étude « alimentation totale » et à la masse salariale du laboratoire équin de Dozulé.
 
@@ -802,7 +781,6 @@ Le déversement interne au programme, au titre de l’activité de recherche des
 Les dépenses en provenance du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » restent prépondérantes dans les déversements externes rattachés au programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » : elles représentent 56 % des ventilations externes.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur ANALYSE DES COÛTS Mission 29 -->
 
 ### COMPARAISON PAR PROGRAMME DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -821,7 +799,6 @@ La variation du programme 150 (-7,3 %), dont -14,6 % sur l’action 01 est indui
 Cet écart reflète les situations contrastées entre la prévision et l’exécution des actions concernés au sein du programme 140 « Enseignement scolaire public du premier degré » et du programme 141 en amont de l’élaboration des déversements appropriés vers la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### Programme 186 : Recherche culturelle et culture scientifique
 
@@ -904,10 +881,8 @@ Au RAP 2016, les dépenses complètes du programme sont inférieures de 4 % aux 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur ANALYSE DES COÛTS Mission 31 -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p032-t123 pages=32 -->
 - **Unité** : (en milliers d’euros)
@@ -954,7 +929,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Quoiqu’enregistrant une légère variation à la hausse (+ 1,2 %) par rapport à 2015, les coûts directs demeurent en 2016 inférieurs aux dépenses directes, qui restent stables pour leur part. Compte tenu de ces évolutions contrastées, l'écart entre les coûts directs et les dépenses directes, toujours négatif en 2016, connaît toutefois une importante diminution, de l’ordre de (-) 33 %.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur ANALYSE DES COÛTS Mission 33 -->
 
 ### L'analyse des écarts entre les coûts directs et les dépenses directes
 
@@ -1007,7 +981,6 @@ Il s’agit là de constater l’augmentation des enveloppes de subventions rest
 - d'opérations afférentes aux reversements de fonds à hauteur de (+) 1 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
 En conclusion, le coût de cette politique publique est inférieur à ce que laisse apparaître la comptabilité budgétaire, les dépenses directes comportant une part importante d'investissements, lesquels expliquent près de 90 % de l’écart constaté.
 
@@ -1052,7 +1025,6 @@ Si le montant des dépenses directes reste relativement stable par rapport à 20
 L’écart entre les coûts directs et les dépenses directes, qui demeure positif, enregistre une très importante diminution, de l’ordre de (-) 90 %, par rapport à l’exercice précédent.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur ANALYSE DES COÛTS Mission 35 -->
 
 ### L'analyse des écarts entre les coûts directs et les dépenses directes
 
@@ -1087,7 +1059,6 @@ Les charges à payer, en baisse constante sur les quatre derniers exercices, ne 
 - 0,73 M€ de charges à payer sur la paye.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Recherche et enseignement supérieur Mission ANALYSE DES COÛTS PLR 2016 -->
 
 ### Programme 186 : Recherche culturelle et culture scientifique
 
@@ -1114,7 +1085,6 @@ La constatation de coûts directs inférieurs de près de 170 M€ aux dépenses
 Cette spécificité comptable a été introduite depuis 2014 pour homogénéiser le traitement des fonds de garantie gérés par BPI France Financement, habituellement retracés à l’actif du bilan de l’État dans les immobilisations financières. Ce même retraitement s’élevait à 148 M€ en 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 150 -->
 
 # Formations supérieures et recherche universitaire
 
@@ -1131,7 +1101,6 @@ Cette spécificité comptable a été introduite depuis 2014 pour homogénéiser
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1144,7 +1113,6 @@ L’année 2016 a été marquée par l’élaboration du livre blanc de l’ense
 Depuis l’entrée en vigueur de la loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, les établissements publics d’enseignement supérieur et les organismes de recherche partenaires ont l’obligation de se regrouper afin de coordonner leur offre de formation et leur stratégie de recherche et de transfert (article L. 718-2 du code de l’éducation), selon l’une des trois modalités prévues à l’article L. 718-3 du code de l’éducation : la fusion, la communauté d’université et établissements ou l’association. Fin décembre 2016, six fusions ont été réalisées et quatre sont prévues entre 2017 et 2019 (Clermont Auvergne, Sorbonne Université, Université de Lille, Université Sorbonne Paris Cité). Vingt-et-une communautés d’universités et établissements (COMUE) ont été créées entre les mois de décembre 2014 et début janvier 2016. Enfin, sur cinq sites, l’association a été le vecteur de regroupement privilégié. Afin d’accompagner le pilotage stratégique de ces regroupements, le contrat de site s’est substitué au contrat pluriannuel d’établissement et est désormais le pivot de la relation du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche (MENESR) avec ses opérateurs. En 2016, quatre contrats de site ont été signés dans le cadre de la vague A pour la période 2016-2020 : COMUE Aquitaine, Université Grenoble-Alpes, Université de Lyon et Université fédérale de Toulouse Midi-Pyrénées. Leur caractère stratégique a été renforcé avec la prise en compte au niveau des sites d’éléments de politiques publiques fortes : numérique, amélioration de la vie étudiante, politique RH, internationalisation, articulation avec le PIA dont notamment les résultats des IDEX. Dans le même temps, les volets spécifiques de ces contrats ont été recentrés sur des points d’attention particuliers propres à chaque établissement membre des regroupements. Enfin, l’implication dans l’élaboration de ces contrats des recteurs et des délégations régionales à la recherche et à la technologie(DRRT) a été renforcée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 150 39 -->
 
 Les objectifs de ces contrats de site ont été établis en cohérence avec les objectifs du programme et avec les objectifs des modèles d’allocation des moyens : SYMPA pour les universités et MODAL, utilisé depuis le 1 er janvier 2015 pour les écoles d’ingénieurs.
 
@@ -1157,7 +1125,6 @@ Pour garantir la qualité des diplômes nationaux, le ministère se réfère, au
 Le Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES) a adapté son processus d’évaluation à la procédure d’accréditation. Cette évaluation prend en compte l'ensemble des critères qui concourent à la qualité d'une formation supérieure et l’analyse détaillée de la qualité de l’insertion et du devenir des étudiants diplômés. Après la mise en place du cadre national des formations relatif aux diplômes nationaux de licences et de masters, ainsi que la simplification des intitulés de diplômes avec les nomenclatures des mentions publiées en 2014 supprimant les spécialités et laissant toute latitude aux établissements de préciser l’offre grâce aux parcours-types, l’année 2016 se caractérise par un double achèvement : celui du cadre national de la formation doctorale avec l’arrêté du 25 mai 2016 et la réforme du master. S’agissant du doctorat, l’arrêté du 25 mai 2016 unifie les textes relatifs aux doctorats portant sur les écoles doctorales, la formation doctorale et la délivrance du diplôme et abroge les textes antérieurs.  Il réaffirme que « la formation doctorale est une formation à et par la recherche et une expérience professionnelle de recherche » ; la valorisation du doctorat en vue de l’insertion est également soulignée avec l’affirmation que « les compétences spécifiques acquises au cours de cette formation permettent d'exercer une activité professionnelle à l'issue du doctorat dans tous les domaines d'activités, dans le secteur public aussi bien que privé. » Quant à la réforme du master par la loi du 23 décembre 2016 portant adaptation du deuxième cycle de l’enseignement supérieur français au processus de Bologne (système Licence-Master-Doctorat notamment), elle modifie les modalités de recrutement en master en déplaçant celles-ci au premier semestre de master. Elle rappelle également que le master est une formation déployée sur quatre semestres. Ainsi, si les établissements peuvent mettre un dispositif de recrutement à l’entrée du master, ils sont aussi tenus de conduire les étudiants au terme de la formation jusqu’à la diplomation, sous réserve naturellement des validations intermédiaires selon des modalités qui leur sont propres. Corollaire de cette disposition, les étudiants diplômés d’un diplôme national de licence se voient garantir un accès à un master compte tenu de l'offre de formation existante, de leur projet professionnel et de la compatibilité de la mention du diplôme national de licence obtenu avec les mentions de master existantes selon les modalités précisées par le décret du 25 janvier 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 D’autres évolutions et réformes ont été conduites, en particulier concernant le portail Admission Post-Bac et le développement du numérique dans l’enseignement supérieur. Ainsi, la direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) a poursuivi les évolutions  engagées du portail Admission Post-Bac (APB) qui permet aux lycéens qui veulent poursuivre leurs études de se pré-inscrire en première année d’enseignement supérieur. En 2016, outre la mise en place, en liaison avec l’ONISEP, d’un site informatif sur l’une des filières qui reçoit le plus de candidatures (les activités sportives), des tutoriels ont été mis en ligne au fur et à mesure de la procédure pour la rendre plus lisible et accessible. Les informations disponibles sur les formations existantes et les taux de réussite ont été étendues à l’ensemble des diplômes nationaux. Afin de permettre aux candidats qui postulent sur les quatre mentions de licence les plus demandées d’obtenir une formation correspondant à leur projet personnel et professionnel, ceux-ci doivent désormais diversifier leur choix en formulant des vœux sur l’ensemble des universités de leur région ou académie qui offrent ces formations. En introduisant l’obligation pour tous les bacheliers généraux de candidater sur une licence générale dont les capacités d’accueil permettent habituellement d’accueillir l’ensemble des candidats de l’académie, le nouveau cadre a permis d’augmenter le taux de propositions d’admission pour les nouveaux bacheliers. Le numérique est un enjeu de société majeur, identifié comme tel à travers la feuille de route du gouvernement adoptée le 28 février 2013, ainsi que dans la loi du 22 juillet 2013 qui engage en outre chaque regroupement d’universités et d’établissements d’enseignement supérieur à rendre disponibles certains de leurs enseignements sous forme numérique et à définir une stratégie numérique portée par un vice-président chargé de ces questions et des ressources numériques. La loi pour la république numérique du 7 octobre 2016 renforce l’obligation pour les établissements d’enseignement  supérieur de valoriser les usages du numérique sur l’ensemble des missions qui sont les leurs et notamment les formations tout au long de la vie, la pédagogie et ses innovations. Depuis 2015, la plate-forme France Université Numérique (FUN), constituée sous la forme d’un groupement d’intérêt public (GIP) FUN-MOOC  valorise l’offre des établissements d’enseignement supérieur. En parallèle, le site internet sup-numérique.gouv.fr créé en 2015 présente l’ensemble des modules d’enseignement ou des formations à distance disponibles dans les établissements d’enseignement du supérieur. Il constitue, pour ceux qui veulent apprendre « en ligne », enseigner ou transformer par le numérique leur établissement d’enseignement, un véritable guichet unique dédié à l’enseignement supérieur par le numérique. Ces réformes s’appuient sur un renforcement des moyens humains avec la création de 1 000 emplois supplémentaires en 2016, conformément aux engagements du Président de la République de mettre en place 5 000 emplois sur la durée du quinquennat, dédiés à la réussite des étudiants. III) Le développement de l'accompagnement des établissements au service du renforcement de leur autonomie Le dispositif de suivi, d’alerte et d’accompagnement des établissements mis en œuvre par la DGESIP et la direction des affaires financières(DAF), qui se matérialise par la tenue de 12 comités de pilotage entre 2012 et novembre 2016, a permis de répondre aux situations de crises, par la réalisation de plus de 35 missions et audits par l’Inspection générale de l'administration de l'éducation nationale et de la recherche (IGAENR). Les établissements présentant des difficultés financières sont identifiés et suivis. Pour autant, le dispositif a été rénové en 2016 afin de tirer pleinement parti des conséquences de la réforme territoriale et s’articule maintenant en autour de trois étapes :
 
@@ -1168,7 +1135,6 @@ D’autres évolutions et réformes ont été conduites, en particulier concerna
 - enfin, le comité stratégique composé de l’ensemble des recteurs, de la DGESIP, du DAF et du chef de service de l’IGAENR fait l’objet d’une restitution générale, d’un arbitrage sur les propositions d’interventions réalisées par le comité de pilotage et d’échanges sur l’évolution et la professionnalisation du contrôle dans le cadre de la réforme territoriale (des conférences et formations, y compris en ligne, ont été mises en place en 2016 à destination des contrôleurs budgétaires).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 150 41 -->
 
 Dans le cadre de l’accompagnement des établissements, la mission d’expertise et de conseil (MEC) de la DGESIP assure un soutien auprès des établissements en élaborant des outils méthodologiques et en procédant, dans les cas de situations fragiles, à des diagnostics économiques et stratégiques. A cet effet, rappelons que la MEC pilote un projet de « connaissance des coûts des activités des établissements d'enseignement supérieur et de recherche », en concertation avec la conférence des présidents d’université (CPU) et la conférence des directeurs des écoles françaises d’ingénieurs (CDEFI) et en lien avec les autres directions et services du ministère. Cette méthodologie a été expérimentée à partir du mois d’avril 2015 et jusqu’au début de l’année 2016. L’expérimentation était d’ampleur puisque douze universités et cinq écoles d’ingénieurs s’étaient portées volontaires (notamment les universités de Strasbourg, d’Aix Marseille et l’université Pierre et Marie Curie), soit environ 20 % du budget total de l’enseignement supérieur français. Les résultats de l’expérimentation se sont révélés très positifs : onze établissements ont conduit la démarche à son terme. Cette expérimentation a permis d’obtenir des données de coûts homogènes favorisant notamment les comparaisons entre établissements.
 
@@ -1179,7 +1145,6 @@ La méthodologie de connaissance des coûts des activités est également utilis
 Suite à la signature d’un protocole social en février 2014 identifiant les principales attentes des personnels, un agenda social, dont les conclusions ont été présentées le 6 juillet 2016, a proposé des perspectives concrètes d’amélioration des conditions de travail pour les personnels de l’enseignement supérieur et de la recherche. Cette démarche a concerné l’ensemble des personnels de l’enseignement supérieur et de la recherche. La rénovation des carrières s’inscrit dans le cadre du protocole Parcours professionnels, carrières, rémunérations (PPCR) dans la fonction publique. Ces mesures se traduisent en termes d’amélioration de la rémunération et du déroulement de la carrière au bénéfice de plus de 105 000 personnels enseignants-chercheurs, chercheurs, ingénieurs et des bibliothèques. Les mesures de modernisation et de revalorisation de la carrière se déclinent pour l’ensemble des corps de ces filières en des revalorisations indiciaires, de nouvelles perspectives et une simplification et une amélioration du déroulement de carrière, mesures qui prendront effet progressivement à partir de 2017. Ce plan de rénovation des carrières complète les mesures d’ores et déjà adoptées sous l’égide du ministère de la Fonction publique pour les corps de catégories C et B des deux filières de recherche et formation et des établissements publics scientifiques et technologiques (adjoints techniques et techniciens) et de la filière des bibliothèques (magasiniers et bibliothécaires assistants spécialisés). L’ensemble de ces réformes et évolutions a permis de faire progresser notre système d’enseignement supérieur et de recherche au service des étudiants et de la société. Ainsi, les qualifications de la population augmentent régulièrement, telles que mesurées par l’indicateur d’une classe d’âge diplômée du supérieur, qui atteint 49,2 % en 2015.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 <!-- tableau id=p042-t154 pages=42 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -1210,7 +1175,6 @@ Suite à la signature d’un protocole social en février 2014 identifiant les p
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1249,7 +1213,6 @@ L’indicateur n’est pas un taux d’accès d’une population réelle, qui ne
 La répartition par âge des DUT, BTS et licence est connue mais la répartition par âge pour les autres diplômes ne l'est pas et des répartitions théoriques sont appliquées. Le passage au LMD induit une suppression progressive des DEUG, ce qui conduit à une rupture de série à partir de 2012. Les DEUG intermédiaires validant une L2 ne sont désormais plus pris en compte : avec la mise en œuvre désormais achevée du LMD, leur consistance en tant que diplôme du supérieur n’est plus avérée et leur prise en compte dans les systèmes d’information très hétérogène d’un établissement à l’autre, ce qui rendait l’indicateur fragile. Depuis 2012, la méthodologie a été revue en conséquence. La nouvelle série présente comme l’ancienne un profil en croissance, mais la valeur absolue de l’indicateur est plus faible. Le résultat dépend étroitement de la pyramide des âges pour la tranche 17-33 ans, la révision de la série vient de la prise en compte des pyramides des âges publiées par l’Insee.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p044-t130 pages=44 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -1302,7 +1265,6 @@ Limites et biais connus :
 - Pour les diplômés de BTS, la donnée de réalisation 2011 (90,9 %) a été modifiée sur le RAP 2013. La valeur présentée au PAP 2013 provenait de l’enquête triennale « Génération » réalisée par le CEREQ et présentait le taux d’insertion professionnelle à 3 ans. Les données de réalisation 2011 et 2012 sont issues des enquêtes IVA et IPA.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 - Par ailleurs, les indicateurs relatifs aux diplômés de BTS (IVA/IPA) et de Doctorat (enquête Génération) ne sont pas comparables avec ceux issus des enquêtes de DUT de licence professionnelle et de master. En effet, les dates d’interrogation varient selon l’enquête retenue (respectivement 7 mois, 3 ans et 30 mois après le diplôme). Le processus d’insertion des jeunes diplômés se poursuit tout au long des premières années sur le marché du travail. De plus, les champs d’enquête ne sont pas similaires (limite d’âge, etc.).
 
@@ -1353,7 +1315,6 @@ Abréviations :
 - so : sans objet : données non recueillies.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.3 Formation continue
 
@@ -1399,7 +1360,6 @@ p : provisoire Les révisions apportées pour l'année 2014 font suite aux corre
 Dans la société de la connaissance marquée par un contexte de concurrence internationale de plus en plus forte, l’élévation du niveau de qualification de la population constitue un enjeu majeur et la clé de la croissance économique et de la consolidation de l’emploi. C’est ce qui a conduit le législateur à fixer en 2005 puis à le réaffirmer dans la loi du 22 juillet 2013 l’objectif de porter à 50 % d’une classe d’âge le taux de titulaires d’un diplôme de l’enseignement supérieur (indicateur 1.1). Le défi de la société de connaissance étant réaffirmé en 2015, les propositions pour une Stratégie nationale pour l’enseignement supérieur, présentées au Président de la République puis reprises dans le Livre blanc de l'enseignement supérieur et de la recherche publié en janvier2 017, fixent un objectif de 60 % d’une classe d’âge diplômée de l’enseignement supérieur à l'horizon 2025, Cette politique s'inscrit dans le cadre communautaire stratégique et de coopération « Éducation et formation 2020 ». En 2009, quatre objectifs communs au niveau de l'Union européenne ont été établis pour relever les défis des systèmes d'éducation et de formation d'ici à 2020 : faire de l'apprentissage tout au long de la vie et de la mobilité une réalité, améliorer la qualité et l'efficacité de l'éducation et de la formation, favoriser l'équité, la cohésion sociale et la citoyenneté active et encourager la créativité et l'innovation, y compris l'esprit d'entreprise, à tous les niveaux de l'éducation et de la formation. Dans ce contexte, les objectifs de référence suivants de l'Union européenne ont été fixés pour 2020 en matière d’éducation:
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 - au moins 40 % des personnes âgées de 30 à 34 ans devraient être diplômées de l'enseignement supérieur ;
 
@@ -1422,7 +1382,6 @@ Le pourcentage de titulaires d’un diplôme de master en poursuite d’études 
 Concernant le doctorat, les données disponibles permettent d’établir un taux d’insertion professionnelle à 94 % (valeur 2013). La loi du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche tend notamment à  renforcer cet objectif d’insertion professionnelle quel que soit le contexte d’insertion (recherche privée/publique, enseignement, métiers en dehors des secteurs recherche-enseignement).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Plusieurs actions visent à renforcer le lien entre le monde académique et le monde socio-économique pour favoriser l’insertion professionnelle des étudiants diplômés. Citons en particulier la démarche en termes de compétences qui contribue à donner de l’information sur les aptitudes des diplômés à occuper un poste ; c’est dans cet esprit qu’a été publié début 2015 un référentiel des compétences acquises au terme d’une licence générale ; la lisibilité des formations par le monde économique est également accrue par la nomenclature des mentions de diplômes nationaux publiée en 2014 (45 mentions pour les licences générales, 173 pour les licences professionnelles et 252 pour les masters). Concernant le doctorat, la rénovation du cadre régissant la formation doctorale publiée en 2016 et l’identification des compétences partagées par tous les docteurs devraient améliorer l’intérêt du diplôme pour les futurs employeurs des secteurs publics comme privés pour des fonctions au-delà des domaines de la recherche et de la formation.
 
@@ -1455,7 +1414,6 @@ Mode de calcul :
 Les données sont tirées d’une enquête INSEE auprès des ménages, l'enquête « emploi en continu » : la donnée annuelle est la moyenne des résultats obtenus en continu au cours des quatre trimestres de l’année. La valeur de l’indicateur est un ratio obtenu en divisant le nombre de sortants de formation initiale ayant déclaré avoir suivi des études dans l’enseignement supérieur et ne pas avoir obtenu de diplôme supérieur au baccalauréat (diplôme national ou diplôme d’établissement) par le nombre total de sortants de formation initiale ayant déclaré avoir suivi des études dans l'enseignement supérieur. Dans l’enquête emploi, l’échantillon de sortants ayant interrompu leurs études dans l’enseignement supérieur étant de faible dimension, il est nécessaire de regrouper trois années d’observation afin d’obtenir suffisamment d’individus. Les sortants de formation initiale sont définis comme les jeunes qui déclarent avoir interrompu pour la première fois leurs études l’année précédant celle de l’enquête. En conséquence, les sortants de l’année n ne sont disponibles qu’en mars n+2. Ainsi pour les sortants de l’année 2014 (moyenne des sortants 2013-2014-2015), on mobilise les enquêtes de 2014, 2015 et 2016. Les données définitives de l’enquête de l’année n sont disponibles au troisième trimestre n+4. Par exemple, l’enquête 2013 définitive sera disponible au troisième trimestre 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 Les pondérations actuelles de l’enquête emploi et donc les valeurs qui en sont issues sont provisoires sur les années affichées 2011 (moyenne des sortants  2010-2011-2012 – mobilisant les enquêtes de 2011-2012-2013), 2012 (moyenne des sortants 2011-2012-2013 – mobilisant les enquêtes de 2012-2013-2014) et 2013 (moyenne des sortants 2012-2013-2014 – mobilisant les enquêtes de 2013-2014-2015).
 
@@ -1503,7 +1461,6 @@ La réussite au DUT en deux ans rapporte le nombre d’étudiants ayant obtenu u
 Le champ du taux de réussite en licence en trois ans est constitué des universités françaises (y compris les CUFR et le grand établissement de Lorraine, la Nouvelle Calédonie et la Polynésie française). L'université de Dauphine est en revanche hors champ. Y sont retenus les étudiants entrant pour la première fois en première année de Licence à la rentrée universitaire n-3 (les étudiants ayant pris une inscription parallèle en CPGE ou en DUT sont exclus). La Licence couvre la Licence LMD et la Licence Professionnelle en troisième année et, pour les années plus anciennes, le DEUG, le DEUG IUP, et les anciennes licences. Le taux de réussite en licence en trois ans rapporte le nombre d’étudiants ayant obtenu un diplôme de Licence à la session n au nombre d’étudiants inscrits pour la première fois en première année de Licence à la rentrée universitaire n-3. Les quelques étudiants ayant réussi le diplôme à la session n-1 à l’issue de la deuxième année sont également inclus dans la réussite en 3 ans. Les résultats aux diplômes de la session n sont disponibles en janvier de l’année n+2. La dernière session disponible pour le RAP 2016 est celle de l’année 2015.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le champs du taux de réussite en Master en deux ans est constitué des universités françaises (y compris les CUFR et le grand établissement de Lorraine, la Nouvelle Calédonie et la Polynésie française). Y sont retenus les étudiants  entrant pour la première fois en première année de Master à la rentrée universitaire l’année n-2.  Le Master couvre le Master LMD (y compris le Master Enseignement à partir de l’année 2010-2011), le Master ingénieur, le DEA et le DESS (et en M1 la Maîtrises et la Maîtrise IUP). La réussite en deux ans rapporte le nombre d’étudiants ayant obtenu un diplôme de Master à la session n au nombre d’étudiants inscrits pour la première fois en première année de Master à la rentrée universitaire n-2.
 
@@ -1548,7 +1505,6 @@ Les résultats présentés reprennent les améliorations effectuées pour le PAP
 La loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 affirme l’orientation préférentielle des bacheliers technologiques vers les filières des IUT.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 <!-- tableau id=p051-t114 pages=51 -->
 | Périodicité du suivi de la cohorte | unité › % | 2011 › 2008-2011 | 2012 › 2009-2012 | 2013 › 2010-2013 | 2014 › 2011-2014 | 2015 › 2012-2015 |
@@ -1595,7 +1551,6 @@ En 2015, 41,6 % des nouveaux docteurs ont soutenu leur thèse en moins de 40 moi
 La part des jeunes sortant de l’enseignement supérieur sans diplôme post-bac (indicateur 2.1),après une phase stable entre 2010 et 2012 et une légère hausse en 2013, poursuit l'augmentation en 2014 malgré une démarche volontariste sur la base d’un diagnostic des raisons de l’échec relatif du plan réussite en licence et le renforcement des dispositifs d’orientations. Dans la mesure où les chances de réussite dans les différentes filières de l’enseignement supérieur sont variables en fonction du parcours antérieur de l’étudiant, les lycéens doivent pouvoir prendre conseil et anticiper leurs choix en fonction de leurs goûts et de leurs aptitudes. Ainsi, la circulaire du 18 juin 2013 relative au renforcement du continuum de formation de l'enseignement scolaire à l'enseignement supérieur détaille le dispositif d’orientation active désormais étendu sur la période bac – 3 / bac +3. Par ailleurs, un accès prioritaire est mis en place, en sections de techniciens supérieurs, à l’accueil des bacheliers professionnels et au sein des instituts universitaires de technologie pour les bacheliers technologiques. Des expérimentations sur le conseil en orientation dans cinq académies mis en place à destination notamment des bacheliers professionnels doivent permettent d’identifier les modalités les plus adaptées pour accompagner les futurs bacheliers vers une poursuite d’études la plus adapté à leur capacité et leur projet professionnel.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 La réussite en BTS (sous-indicateur 2.2.1)revient en 2016 au niveau de 2015, après le léger fléchissement de 2014. La réussite est légèrement en baisse pour les bacheliers issus la filière technologique, alors qu’elle est en hausse pour les filières générale et professionnelle. Sur une longue période, la progression est toutefois significative alors que la part des bacheliers non généraux a crû : ainsi, le taux de réussite était de 73,5 % en 2006 alors qu’il atteint 79,8 % en 2016. Dans le même temps, la réussite des bacheliers professionnels a progressé de neuf points. Les efforts engagés, notamment par le dispositif d'orientation anticipée, pour mieux préparer en première ou en terminale les futurs bacheliers professionnels qui souhaitent poursuivre dans l’enseignement supérieur et les accueillir de façon adaptée dans les STS doivent être poursuivis pour favoriser une plus grande réussite de ces bacheliers dans ces parcours.
 
@@ -1608,7 +1563,6 @@ Par ailleurs, la réussite au niveau master (sous-indicateur 2.2.4) s'est tassé
 S’agissant, enfin, de la réussite en doctorat (sous-indicateur 2.2.5) l’objectif de réduction de la durée moyenne de soutenance d’une thèse, lié notamment à l’harmonisation de l’enseignement supérieur en Europe, doit prendre en compte la diversité de situations matérielles et/ou scientifiques dans lesquelles les doctorants préparent leur thèse : travail salarié ou non, charge d’enseignement ou non, spécificité de la recherche inhérente à la discipline. On observe une légère progression des taux de soutenances de thèses pour la part des doctorats obtenus en moins de 52 mois entre 2014 et 2015, en cohérence avec le cadre national et celui des contrats doctoraux dans les établissements d’enseignement supérieur qui préconise une thèse d’une durée de 3 ans. Le nombre de diplômés au plus haut niveau de l’enseignement supérieur augmente donc, après le léger recul entre 2012 et 2014.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 ### OBJECTIF N° 3
 
@@ -1650,7 +1604,6 @@ Commentaires :
 - Concernant les sous-indicateurs de publications, les variations des indicateurs sont généralement lentes dans les pays dont le système scientifique est fortement développé.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - Les citations des publications de ces opérateurs sont considérées comme une mesure de l’impact scientifique de ces publications et l'indice d'impact est reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. La mesure d’une part de la production (cf. l'indicateur précédent) doit être complétée par un indicateur de qualité de cette production. Même si les variations de l'indicateur sont lentes, c'est son évolution au cours du temps qui constitue le signal le plus important. Le changement récent de méthode empêche un calcul d’évolution pertinent.
 
@@ -1683,7 +1636,6 @@ Il s'agit ici de l'indice d'impact relatif à deux ans et pas du nombre de citat
 L’indicateur de performance relatif à la production scientifique (trois premiers sous-indicateurs) doit être analysé en distinguant strictement les évolutions au niveau de l’Europe et celles relatives à l’ensemble du monde. De fait, les données montrent une très légère érosion de la position de la France dans l’espace européen (UE), en ce qui concerne les publications scientifiques, dans un contexte qui devient plus compétitif. En effet, certains pays hier encore peu présents voient leur part de publications internationales augmenter en nombre et en qualité, du fait notamment de leur participation accrue aux programmes internationaux et particulièrement européens. Il faut cependant noter que ce très léger fléchissement est aussi observé s’agissant de l’espace France-Allemagne-Grande-Bretagne, qui représente la plus grande part des publications européennes. Concernant le niveau mondial, la légère érosion observée l’année précédente semble s’estomper, bien qu’il manque le recul nécessaire permettant d’en tirer des conclusions.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 Pour les trois sous-indicateurs, les résultats sont conformes voire supérieures aux prévisions actualisées.
 
@@ -1726,7 +1678,6 @@ Cet indicateur retrace le montant de recette nette générée par les redevances
 Les délais de collecte et de traitement par le service statistique national compétent font que la valeur de l’année n n’est disponible pour analyse qu'au RAP n+2.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Limites et biais connus :
 
@@ -1778,7 +1729,6 @@ En raison du changement de la méthodologie d'enquête pour le secteur public en
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1829,7 +1779,6 @@ Pour approcher la population des étudiants étrangers venus en France spécifiq
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 5.2 Proportion d'étrangers dans les recrutements d'enseignants-chercheurs
 
@@ -1869,7 +1818,6 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 ### INDICATEUR 5.3 Coopération internationale
 
@@ -1905,7 +1853,6 @@ Commentaire :
 L’arrêté ministériel du 6 janvier 2005 a permis d’assouplir sensiblement les conditions dans lesquelles les établissements d’enseignement supérieur français sont habilités à conclure avec leurs homologues étrangers des accords de co-diplômation au niveau doctorat. Au cours de l’année universitaire 2013/2014, 1 693 inscriptions en première année de doctorat ont fait l’objet d’une co-tutelle internationale. L'internationalisation de la recherche est une réalité ancienne, renforcée par la nécessité de trouver des partenaires ayant des complémentarités de plus en plus spécifiques. Les collaborations scientifiques efficaces donnent généralement lieu à des co-publications. Les co-publications sont mesurées ici en compte de présence : le fait de co-signer suppose l’existence d’une relations entre laboratoires co-signataires indépendamment du nombre total de co-signataires. Toutefois, ce mode de décompte interdit d’additionner ou de soustraire différentes valeurs de l’indicateur (création de doubles comptes) et il produit des indicateurs plus susceptibles de fluctuations non significatives. A ce titre, il convient également de souligner la spécificité française. Alors que dans les autres pays de l’Union européenne et du monde, la recherche se fait essentiellement au sein des Universités, en France, la recherche s’effectue dans les laboratoires conjoints des universités et des organismes de recherche.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 <!-- tableau id=p060-t138 pages=60 -->
 - **Titre** : Historique des valeurs de l'indicateur : Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse :
@@ -1947,7 +1894,6 @@ Commentaire :
 Les équipes de recherche des pays de l'Union et des pays associés se coordonnent pour élaborer un projet qui sera soumis à évaluation par la Commission. Les projets sont en concurrence pour chaque programme du PCRD et sélectionnés à la fois pour leur qualité scientifique et leur pertinence sociétale, et selon les priorités politiques fixées pour le programme (y compris l'intégration de partenaires de pays moins avancés scientifiquement). Pour interpréter les résultats, il convient de souligner la spécificité française : alors que dans les autres pays de l’Union européenne et du monde, la recherche se fait essentiellement, voire uniquement dans les universités, en France, la recherche se fait dans les universités et les organismes de recherche. Or, la base utilisée ne permet pas actuellement d’assigner systématiquement les projets à toutes les tutelles des laboratoires impliqués. Dans cette mesure, les variations des indicateurs peuvent être partiellement dues à ces difficultés de repérage.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 <!-- tableau id=p061-t130 pages=61 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -1978,7 +1924,6 @@ Les réalisations 2016 font apparaître de légères variations par rapport à 2
 Les mesures de 2015 relatives à l’accueil des étudiants étrangers (décret du 30 juin 2015 permettant la délivrance du titre de séjour par la préfecture du département où se situe l'établissement quel que soit le lieu de résidence de l'intéressé, circulaire du 3 septembre 2015 conjointe au ministère chargé de l’enseignement supérieur et de la recherche et au ministère de l’Intérieur relatives aux conditions de mise en œuvre de ces guichets uniques, mesure 4 du plan national de vie étudiante prévoyant l’amplification du déploiement des guichets uniques en 2016), avaient été prises pour renforcer l’attractivité du pays vis-à-vis de ces publics. Plus récemment, la loi du 7 mars 2016 sur le droit des étrangers en France vise notamment à améliorer l'accès et le séjour sur le territoire national des étudiants et scientifiques hors Union Européenne. Elle instaure notamment le passeport « talents », titre de séjour valable jusqu’à quatre ans pour le chercheur étranger et sa famille, qui constitue le titre unique ouvert aux chercheurs étrangers. Cette mesure devrait faciliter à terme, les démarches des chercheurs étrangers, dont les doctorants, souhaitant venir en France pour y développer un projet de recherche. Le décret n° 2016-1457 du 28 octobre 2016 mettant en œuvre la loi est encore trop récent pour mesurer son impact sur l’attractivité de la France.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 L’attractivité internationale des établissements d’enseignement supérieur et de recherche est également appréhendée à travers la proportion d’étrangers dans les recrutements d’enseignants-chercheurs (indicateur 5.2). Dans ce domaine, après une légère baisse (-1,5 point) en 2015, un retour au niveau de réalisation de l’année 2014 (14,4 %) est constaté. Comme cela a été indiqué précédemment, la loi du 6 mars 2016 relative aux droits des étrangers en France pourra constituer un signal positif pour les enseignants-chercheurs étrangers.
 
@@ -2014,7 +1959,6 @@ Mode de calcul :
 Est rapporté le nombre de couples domaine-mention licence par établissement (en licence ou en master hors enseignement) présentant un nombre d'inscrits en année terminale inférieur à 50 pour la licence (ou à 30 pour le master) au nombre total de couples domaine-mention licence (ou master hors enseignement). Les étudiants pris en compte sont ceux inscrits en troisième année de licence ou en deuxième année de master hors enseignement (au titre de leurs inscriptions principales).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 En 2015-16, 33,9 % des couples domaine-mention de licence comptaient moins de 50 étudiants et 35,2 % des couples domaine-mention des master comptaient moins de 30 étudiants.
 
@@ -2064,7 +2008,6 @@ Commentaire :
 La mesure de l’accès aux services et ressources documentaires de l’ESR se décline en deux sous-indicateurs. Le premier évalue le nombre d’entrée dans les espaces physiques des bibliothèques par étudiant au cours de l’année ; le second, le nombre de consultations par usager de la documentation électronique acquise et produite par les services documentaires.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Par rapport à l’indicateur utilisé jusqu’au PAP 2015 (« mesure de la disponibilité hebdomadaire des places »), l’objectif est de proposer deux indicateurs à même de rendre compte, de manière complémentaire, de l’évolution des différents usages des bibliothèques.
 
@@ -2123,7 +2066,6 @@ Les données sont saisies par les opérateurs dans le Référentiel Technique ES
 Rappel du périmètre :occupation des salles de cours banalisées et amphithéâtres pour des activités d’enseignement, d’accueil des étudiants, d’examens ainsi que pour tout autre usage comme les colloques, manifestations ou locations. Ne sont pas compris dans le périmètre de cet indicateur les locaux d’enseignement dédiés aux travaux pratiques en raison d’une standardisation complexe.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 Le second sous-indicateur est un ratio qui rapporte au nombre total de sites secondaires, le nombre de ceux qui comptent moins de mille étudiants inscrits. Le seuil de 1 000 étudiants fait référence au schéma de services collectifs de l'enseignement supérieur et de la recherche (décret du 18 avril 2002). La définition du « site secondaire » retenue pour cet indicateur est la suivante : il s’agit d’une  implantation d’un ou plusieurs établissements publics d’enseignement supérieur, dans laquelle est inscrit un étudiant au moins, et qui ne se situe pas dans une agglomération (unité urbaine de l’INSEE) siège d’un établissement public d’enseignement supérieur sous tutelle MESR. Ne sont retenues que les implantations et les effectifs d’étudiants des établissements publics d’enseignement supérieur sous tutelle MESR, ce qui exclut notamment les étudiants de STS et de CPGE. Les effectifs étudiants pris en compte ne concernent que ceux des établissements publics d'enseignement supérieur sous tutelle MESR. Les données de l'année universitaire n-1/n sont disponibles en août de l'année n.
 
@@ -2148,7 +2090,6 @@ Ainsi, la part des mentions à faibles effectifs (inférieur à 50) en licence (
 La rationalisation de l’offre de formation s’est concrétisée avec la disparition des spécialités de master au profit d’un nombre plus faible de parcours types de formation. Contrairement à ce qui était attendu, le nombre de mentions a augmenté. En raison de la disparition des spécialités, la visibilité d’une formation est désormais portée par l’intitulé de la mention et les établissements ont souvent opté (dans la nomenclature) pour des intitulés de mention moins génériques qu’auparavant. Cette augmentation du nombre de mentions a un effet mécanique sur l’augmentation du nombre de mentions à faibles effectifs.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Les effets du nouvel environnement, qui va se mettre en place progressivement, ne pourront être analysés de façon pertinente qu’une fois tous les établissements passés à l’accréditation afin de pouvoir évaluer, à terme, la pertinence des résultats de cet indicateur. La prise en compte des coûts de formation dans l’élaboration des offres devrait entraîner une diminution des mentions à faibles effectifs.
 
@@ -2177,7 +2118,6 @@ Le pourcentage de sites secondaires dont le nombre d'étudiants est inférieur �
 Si chaque établissement détermine librement son offre territoriale de formation dans le cadre d’accréditations accordées par l’État, qui ne comportent pas la mention du site d’enseignement, les établissements sont incités par le ministère, notamment dans le cadre du dialogue contractuel, à la rationalisation de leurs implantations. Cette visée peut se heurter toutefois à l’objectif concurrent d’accroître l’accès à l’enseignement supérieur (et aux universités) des bacheliers qui y renonceraient au regard du coût de l’éloignement. Cette démarche de proximité et de développement est notamment encouragée par la disponibilité de locaux libérés par les ex-IUFM ou par d’autres services publics et que les collectivités locales sont prêtes à mettre à disposition de la formation universitaire pour le développement économique local. Ces dernières ont, en outre, une politique en faveur d’investissements tournés vers la préservation des petits sites, politique déjà actée dans les contrats de projets État-régions (CPER) 2007-2014, mais qui va à l’encontre d’un resserrement significatif de la carte des implantations. À cet égard, les cahiers des charges des CPER 2015-2020 mettent désormais en avant les enjeux de mutualisation des équipements collectifs et de soutenabilité budgétaire de la stratégie patrimoniale, invitant les COMUE à porter des schémas directeurs immobiliers au niveau des sites. Dans le même sens, la mise en place du contrat de site à l’échelle académique voire inter-académique avec l’association à terme des collectivités territoriales doit conduire à mieux réguler cette situation grâce à la définition d’une stratégie de site partagée entre l’ensemble des acteurs. Par ailleurs, dans le cadre du « Plan 40 000 », la mise en œuvre de solutions de logement souvent en proximité des sites principaux pourrait, à terme, être de nature à réduire la question du « coût de l’éloignement » évoqué plus haut, tout en offrant aux étudiants des conditions d’études plus favorables par rapport aux sites isolés, qui souffrent en général d’équipements collectifs moins développés (documentation, restauration, installations sportives, etc.) et d’une vie étudiante moins dynamique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2214,7 +2154,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 69 -->
 
 <!-- tableau id=p069-t256 pages=69 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -2247,7 +2186,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2279,7 +2217,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 71 -->
 
 <!-- tableau id=p071-t256 pages=71 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -2309,7 +2246,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p072-t237 pages=72 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2343,7 +2279,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 (*) y.c. FDC et ADP
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 73 -->
 
 <!-- tableau id=p073-t237 pages=73 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2356,7 +2291,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2400,7 +2334,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 75 -->
 
 <!-- tableau id=p075-t138 pages=75 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -2458,7 +2391,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p076-t164 pages=76 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2469,7 +2401,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 77 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2495,7 +2426,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2544,7 +2474,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 Le montant inscrit au projet de loi de finances (PLF) du programme 150 était de 12 906 753 029 € en AE et 12 792 719 291 € en CP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 79 -->
 
 Les amendements votés dans le cadre de l’examen de la loi de finances qui ont modifié ce montant sont ventilés comme suit :
 
@@ -2579,7 +2508,6 @@ Par décret du 16 novembre 2016, un virement de crédits a été effectué du pr
 Par décret d’avance du 2 juin 2016, une annulation à hauteur de 50 181 605 € en AE en CP  a été imputée sur les crédits HT2 du programme 150 aux fins de contribution à l’équilibre général du financement de dépenses sur le budget général de l’État, notamment au titre du plan d'urgence pour l'emploi. Par décret d'avance du 2 décembre 2016, ont été ouverts des crédits de T2 pour un montant de 1 662 139 € en AE et CP destinés à couvrir le besoin résultant de la revalorisation du point d'indice de la fonction publique ; par le même décret, ont été annulés des crédits HT2 pour un montant de 36 727 141 € en AE et 24 522 498 € en CP, ces crédits servant, notamment, à gager partiellement le financement des politiques mises en œuvre pour la jeunesse et les étudiants sur le programme  231 (ARPE) .
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Décret d’annulation
 
@@ -2626,7 +2554,6 @@ Les crédits de fonds de concours 2016 non consommés, pour un montant de 210 00
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 81 -->
 
 ### Réserve de précaution
 
@@ -2674,7 +2601,6 @@ Le reliquat des crédits de réserve, correspondant à des opérations Campus, a
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p082-t285 pages=82 -->
 - **Unité** : (en ETPT)
@@ -2711,7 +2637,6 @@ Les corrections techniques viennent principalement corriger le plafond d’emplo
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
 
 Le schéma d’emplois réalisé présente un solde positif à +56 ETPT, compte-tenu de l’affectation d’emplois à des opérateurs relevant du titre 2 sur les 1 000 emplois créés en titre 3.
 
@@ -2753,7 +2678,6 @@ Il convient de rappeler, à fin de comparaison avec l’exercice précédent, qu
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p084-t138 pages=84 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2812,7 +2736,6 @@ Il convient de rappeler, à fin de comparaison avec l’exercice précédent, qu
 L’exécution des dépenses est marquée notamment par les transferts de dépenses entre le titre 2 et le titre 3 dans le cadre de l’accession aux RCE 2016 de l’ENI de Metz et de l’ENSC de Clermont -Ferrand (intégrations respectives à l’Université de Lorraine et à SIGMA Clermont), de la réintégration de l’Institut d’administration des Entreprises (IAE) sur le titre 2, et du transfert de la gestion des personnels administratifs d’Agrosup Dijon au bénéfice du programme 142 « Enseignement supérieur et recherche agricoles ». Par ailleurs, la part des créations d’emplois attribués à des établissements relevant du titre 2 est plus importante qu’au cours des exercices précédents ; l’attribution d’emplois aux COMUEs participe de cette situation.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
 <!-- tableau id=p085-t162 pages=85 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2857,7 +2780,6 @@ Fin 2016, les treize contrats de partenariat public-privé faisant l’objet d�
 - quatre en 2013 : Campus innovant de Dijon (université de Bourgogne), Campus prometteur de Clermont-Ferrand (Laboratoire Magma Volcan), campus numérique de l’université européenne de Bretagne et Campus Grand Lille (formation et innovation),
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - un en 2015 pour le Campus Lorrain (construction de l’UFR « Mathématiques – informatique – Mécanique » à Metz),
 
@@ -2902,7 +2824,6 @@ Les redevances sont financées par crédits budgétaires depuis la livraison du 
 En 2016, les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 5,5 M€ en CP ; les frais financiers et de fonctionnement ont été financés à hauteur de 4,9 M€ en AE et CP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 87 -->
 
 <!-- tableau id=p087-t130 pages=87 -->
 - **Titre** : Exécution 2008-2016 (en millions d’euros)
@@ -2955,7 +2876,6 @@ La vétusté des installations du zoo, créé en 1931, a conduit à sa fermeture
 Après une période de travaux démarrée en septembre 2011, le parc zoologique est à nouveau en exploitation depuis 2014.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p088-t130 pages=88 -->
 - **Titre** : Exécution 2008-2016 (en millions d’euros)
@@ -3006,7 +2926,6 @@ Le contrat de partenariat du campus innovant porté par l’université de Bourg
 Cette opération représentant une surface totale de 4 735 m² comprend la rénovation énergétique du bâtiment Mirande, la construction de trois bâtiments (institut Marey / maison de la métallurgie, espace multiplex destiné à la vie étudiante, maison internationale des chercheurs-MIC), ainsi que l’exploitation de la MIC en résidence hôtelière.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
 Les AE mises en place par l’État lors de la signature du contrat s’élèvent à un montant de 24 M€ qui correspond à sa participation (22 M€ sur  un coût  global de l’investissement de 24,8 M€) et au dédit. En outre, l’université a bénéficié de crédits d’ingénierie pour financer les prestations d’assistance à la personne publique durant les études, les travaux et la phase de mise en service à hauteur de 0,2 M€ en AE et CP (dont 0,1 M€ en 2015) ainsi que de de  procédure (indemnités dues aux candidats non retenus) à hauteur de 0,4 M€ (l’AE ouverte en 2011 était de 0,5 M€).
 
@@ -3057,7 +2976,6 @@ Le paiement des redevances a débuté en 2016, les locaux ayant été mis à dis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### CONTRAT DE PARTENARIAT / UNIVERSITE EUROPEENNE DE BRETAGNE (UEB C@AMPUS)
 
@@ -3100,7 +3018,6 @@ Le montant global de l’investissement s’élève à 53,2 M€ HT. Après pris
 La mise à disposition des locaux, prévue de façon échelonnée à partir de mi 2016, a impliqué le versement de redevances dès 2016. Les crédits nécessaires à la couverture les loyers d’investissement se sont élevés à 1 M€ en CP ; les frais financiers et de fonctionnement ont été financés à hauteur de 0,9 M€ en AE et CP.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
 <!-- tableau id=p091-t130 pages=91 -->
 - **Titre** : Exécution 2008-2016 (en millions d’euros)
@@ -3155,7 +3072,6 @@ Le coût global de l’investissement s’élève à 43,67 M€ HT dont 43,15 M�
 La mise à disposition des locaux, prévue en mai 2018, impliquera le versement des redevances à partir de cette date.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p092-t130 pages=92 -->
 - **Titre** : Exécution 2008-2016 (en millions d’euros)
@@ -3202,7 +3118,6 @@ Le contrat de partenariat « recherche – cité scientifique » a été signé 
 Le coût global de l’investissement augmenté du dédit a été couvert en 2016 par une AE sur le programme 150 d’un montant de 39,54 M€. Les frais de procédure sont intégralement payés en 2016 pour un montant de 1,26 M€ en AE et CP. La mise à disposition des locaux, prévue en mai 2019, impliquera le versement des redevances à partir de cette date.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
 - **Titre** : Exécution 2008-2016 (en millions d’euros)
@@ -3254,7 +3169,6 @@ Dans les contrats de projets État régions 2007-2013, prolongés en 2014, le re
 - Volet immobilier universitaire L’axe prioritaire du volet immobilier universitaire des CPER financé à hauteur de 2 121,52 M€ portait sur la modernisation des structures d’enseignement supérieur par la mise au standard international de l’immobilier universitaire (mises en sécurité, réhabilitations de bâtiments existants, développement de locaux accueillant des laboratoires de recherche ou des écoles doctorales) et l’amélioration de l’offre de logements étudiants. L’enveloppe contractualisée par l’État a été arrêtée à mi-parcours à un montant de 2 121,52 M€ dont 1 952,85 M€ sur le programme 150 et 168,67 M€ sur le programme 231.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Fin 2014, au terme des CPER 2007-2014, le montant total d’AE ouvertes est de 1 655 M€ (1 511,7 M€ sur le P150, 126,6 M€ sur le P231 et 16,7 M€ sur le P723 – CAS immobilier), soit un taux d’exécution de 78 %. En 2016, le montant de CP mis en place sur le programme 150, hors fonds de concours, s’élève à 100,64 M€. Au total, de 2007 à 2016, 1 511,7 M€ d’AE et 1 406,64 M€ de CP ont été mis en place sur le programme 150, soit un taux de couverture des AE ouvertes de 93,1 %.
 
@@ -3297,7 +3211,6 @@ TRANSFERTS DE COMPÉTENCE ENTRE L’ÉTAT ET SES OPÉRATEURS
 En 2009, une première vague de 18 établissements, comprenant 17 universités et une université de technologie (UT) a accédé aux responsabilités et compétences élargies. L’année 2010 a été marquée par l’accès à l’autonomie de 38 établissements supplémentaires : 31 universités, 2 UT, 2 écoles normales supérieures (après regroupement des ENS lyonnaises) et 3 instituts nationaux polytechniques. En 2011, 30 établissements supplémentaires ont accédé à l’autonomie : 21 universités, 7 écoles d’ingénieurs, 1 école normale supérieure et l’UT Dauphine. En 2012, 14 établissements ont accédé aux RCE : 8 universités, 4 écoles d’ingénieurs ainsi que l’école des hautes études en sciences sociales et le Collège de France. En 2013, 8 établissements ont accédé à l’autonomie: 3 universités ultramarines, 3 écoles d’ingénieurs ainsi que l’école pratique des hautes études et le CNAM. En 2014, 3 établissements ont accédé à l’autonomie : 2 écoles d’ingénieurs (Ecole centrale de Marseille et l’ENIVL qui a par ailleurs fusionnée avec l’INSA Val de Loire) ainsi que l’ENS de Rennes, nouvel établissement issu de l’ENS de Cachan. En 2015, cinq établissements ont accédé aux responsabilités et compétences élargies : l’ENSIEE, l’ENSAM, l’INSA Rennes, l’ENSC Rennes et, l’ENSNP Blois (fusionné avec l’INSA Centre Val de Loire).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 95 -->
 
 Au 1er janvier 2016, l’ENI de Metz a fusionné avec l’université de Lorraine. Dans le même temps, l’Ecole Nationale Supérieure de Chimie de Clermont-Ferrand (ENSCCF) et l’Institut Français de Mécanique Avancée (IFMA) ont fusionné pour créer l’école d'ingénieurs SIGMA Clermont.
 
@@ -3318,7 +3231,6 @@ L’année 2016 a été marquée par la création de 1000 nouveaux emplois pour 
 Afin de connaître l’utilisation des emplois créés au titre du schéma d’emplois pluriannuel, tant sur la cartographie des postes que sur les missions auxquelles ils se rattachent, le ministère a procédé, sur la période 2013-2016, à une enquête déclarative adressée aux établissements bénéficiaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Le bilan des emplois créés sur la période 2013-2016 est le suivant :
 
@@ -3339,7 +3251,6 @@ MODAL répartit, comme SYMPA, les moyens votés en loi de finances en fonction d
 MODAL 2016 est un modèle de répartition théorique des crédits et des emplois, composé de huit enveloppes dont les montants en crédits sont détaillés ci-dessous. Le calibrage de ces enveloppes a fait l’objet d’un accord de la CDEFI.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
 <!-- tableau id=p097-t155 pages=97 -->
 - **Titre** : Décomposition des crédits par enveloppe (en valeurs relatives et absolues)
@@ -3377,7 +3288,6 @@ LA COMPENSATION DE L’EXONERATION DES DROITS D’INSCRIPTION
 Le dispositif de compensation de l’exonération des droits d’inscription des étudiants boursiers, globalisé dans le modèle SYMPA, était vécu par les opérateurs comme inéquitable car fonction de la position de l’établissement dans SYMPA. Par ailleurs, cette exonération est considérée comme étant un report de charge d’une décision de l’État sur le budget des opérateurs.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Cette moindre ressource liée à l’accueil d’étudiants boursiers a contribué, avec l’évolution dynamique du nombre de ces étudiants, à faire pression sur les moyens de fonctionnement des opérateurs. C’est pourquoi, le gouvernement a engagé une réforme sur 4 ans (2014-2017) qui conduit à compenser les exonérations de droits en fonction de la réalité du nombre d’étudiants concernés, et non plus dans le cadre d’une compensation théorique comme c’était le cas dans le modèle SYMPA. Ainsi, le ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche tient compte des moindres ressources des universités,  liées à l’accueil d’étudiants boursiers dans les établissements, en compensant aux universités l’exonération des droits d’inscription des étudiants boursiers sur critères sociaux et en tenant compte de l’évolution dynamique du nombre de ces étudiants et de l’augmentation des droits d’inscription dans les établissements.
 
@@ -3446,14 +3356,12 @@ Les crédits sont habituellement versés de la façon suivante : 1/3 année n et
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 99 -->
 
 Le montant des subventions pour charges de service public versés par le P150 est de 12 Md€ en AE et de 11,9 Md€ en CP et le montant des dotations en fonds propres est de 302 M€ en AE et 139 M€ en CP. La différence constatée avec le tableau ci-dessus s'explique par le versement de crédits à des bénéficiaires non portés par le P150 (des collectivités territoriales par exemple).
 
 Le montant de la prévision LFI pour la subvention pour charges de service public (11 934 M€) du tableau ci-dessus présente une différence avec le montant voté en LFI (12 034 M€), différence s'expliquant par le vote d’un amendement de 100 M€ de crédits supplémentaires  à l'automne 2016.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p100-t161 pages=100 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3489,7 +3397,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 101 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3512,7 +3419,6 @@ Le reliquat du solde des restes à payer est imputable à des engagements sur cr
 - 1,72 M€ au titre de marchés d’informatique ou de logistique, d'études ou marchés relatifs au déploiement du dispositif de formation numérique, de marchés ou engagements liés à des dispositifs suivis en administration centrale (location de salle...).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3564,7 +3470,6 @@ Les crédits prévus au titre des subventions pour charges de service public pou
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 103 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3614,7 +3519,6 @@ Les 1,9 M€ restants permettent de contribuer au financement du fonctionnement 
 - 4 M€ ont été consacrés au financement des concours aux grandes écoles.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p104-t167 pages=104 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3662,7 +3566,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 - 10 %, soit 3,2 M€, financent le fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont 0,5 M€ sont versés au titre du fonctionnement des écoles normales supérieures (ENS), 0,5 M€ des écoles françaises à l’étranger (EFE), 0,1 M€ pour l’UT Paris-Dauphine, 0,5 M€ pour l’Institut national d’histoire de l’art (INHA), 0,4 M€ pour les Instituts d’études politiques (IEP) incluant 0,3 M€ pour la fondation nationale des sciences politiques (FNSP), 0,3 M€ pour l’école des hautes études en sciences sociales (EHESS), 0,3 M€ pour les observatoires de Paris et de la côte d’azur, 0,2 M€ pour le Muséum national d’histoire naturelle (MNHN). Les 0,35 M€ restants permettent de contribuer au financement du fonctionnement des opérateurs suivants : l’EPHE, l’EN Chartes, l’Institut national des langues et civilisations orientales (INALCO), le Collège de France et l’Institut physique du globe de Paris (IPG).
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 105 -->
 
 - 1 %, soit 0,3 M€, participent au fonctionnement des COMUE dont 0,15 M€ pour la COMUE université fédérale de Toulouse Midi-Pyrénées, et 0,15 M€ pour la COMUE Université Grenoble Alpes.
 
@@ -3714,7 +3617,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -3743,7 +3645,6 @@ Pour information, sur les  64,1 M€ en AE et en CP de crédits distribués en 2
 - les associations non affiliées pour 3,5 M€ soit 426€/étudiant.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
 <!-- tableau id=p107-t162 pages=107 -->
 - **Titre** : ACTION N° 05 Bibliothèques et documentation
@@ -3786,7 +3687,6 @@ Le total des dépenses de SCSP s’élève à 410,3 M€ en AE et en CP. Elles s
 le reste, soit 0,1 M€, finance le fonctionnement de la COMUE université de Toulouse.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Crédits d’accompagnement (8,8 M€)
 
@@ -3809,7 +3709,6 @@ Face aux enjeux, le choix est fait de consolider les réseaux thématiques et de
 - 1,4 M€ au titre du soutien à la formation initiale et continue des personnels L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’information scientifique et technique (IST), notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (CFCB, au nombre de 12) pour 0,7 M€, les unités régionales de formation à l’IST (URFIST, au nombre de 7) pour 0,4 M€. L’ENSSIB est l’opérateur soutien à la formation initiale et continue des personnels. Une subvention de 0,3 M€ lui a été versée en 2016 pour engager la réforme de la formation des conservateurs des bibliothèques. Toutes ces structures, qui fonctionnent en réseaux parallèles, sont engagées dans une démarche de coopération renforcée y compris avec les organismes de recherche, tant sur les programmes de formation que sur les actions de veille scientifique.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 109 -->
 
 - 0,8 M€ au titre du Plan bibliothèques ouvertes + : Le plan national de vie étudiante, le plan « bibliothèques ouvertes + » a été lancé en 2016 afin d’augmenter les plages d’ouverture des bibliothèques universitaires et d’améliorer la qualité des services à destination des étudiants. Un effort particulier a été effectué pour développer l’ouverture en semaine de 19 à 22 heures, le samedi et le dimanche après-midi, ainsi que l’accès pendant les périodes de révision pour les examens, en incitant à la recherche de synergie entre établissements.
 
@@ -3853,7 +3752,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3893,7 +3791,6 @@ TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 Une dotation de 0,4 M€ en AE et CP a été versée aux muséums d’histoire naturelle en région afin de contribuer à la sauvegarde, à la valorisation à la numérisation de leurs collections naturalistes et à leur versement à terme dans l’infrastructure nationale de recherche e-ReColNat.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 111 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -3945,7 +3842,6 @@ Une dotation de 0,02 M€ en AE et CP a été versée aux sociétés savantes. P
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -3994,7 +3890,6 @@ L’action « immobilier » comprend l’ensemble des crédits destinés à fina
 - sur le titre 7 - catégorie 72 : participations financières - dotations en fonds propres - pour les constructions, extensions et/ou réhabilitations de constructions dont la maîtrise d’ouvrage est confiée par l’État à un établissement ou une collectivité territoriale ainsi que les subventions de premier équipement attribuées aux établissements quelle que soit la maîtrise d’ouvrage de la construction.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 113 -->
 
 Au cours de l’exécution de la dépense, des crédits peuvent également être imputés sur le titre 6 – catégories 62, 63 et 64.
 
@@ -4029,7 +3924,6 @@ Les crédits alloués pour les constructions hors CPER (et hors PPP) ont été c
 - sur le titre 3 en fonctionnement général : 0,51 M€ en AE et 0,95 M€ en CP ; ces dépenses correspondent à des frais connexes d’opérations hors CPER dans les académies d’Amiens, Caen, Créteil, Nantes, Strasbourg et Toulouse ainsi qu’au règlement d’un contentieux à Besançon ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - sur le titre 5 : 0,78 M€ en AE et 1,05 M€ en CP pour des opérations réalisées sous maîtrise d’ouvrage de l’État dont :
 
@@ -4070,7 +3964,6 @@ Les crédits ont été consommés à hauteur de 175,65 M€ en AE et 50,46 M€ 
 - opérations réalisées en MOP (campus prometteurs de Nantes, Nice, Clermont-Ferrand - CRBC) : 6,04 M€ en AE et 13,22 M€ en CP.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 115 -->
 
 Par ailleurs, des crédits à hauteur de 28,6 M€ en AE et 1,30 M€ en CP ont été alloués pour des projets Campus réalisés en MOP (Campus innovants de Valenciennes et Cergy-Pontoise, Campus Lorrain – Gestion Management) mais comptabilisés au niveau des BOP locaux dans les dépenses CPER (sous-action 14-02).
 
@@ -4113,7 +4006,6 @@ Les crédits versés à l’établissement public d’aménagement universitaire
 - sur le titre 7 : 4,16 M€ en AE et 19,97 M€ en CP correspondant au financement de la poursuite des travaux de reconstruction et de restructuration du campus de Jussieu (achèvement réhabilitation du secteur Est).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 MISE EN SÉCURITÉ DES ÉTABLISSEMENTS D’ENSEIGNEMENT SUPÉRIEUR HORS JUSSIEU : 15,9 M€ en AE et en CP
 
@@ -4156,7 +4048,6 @@ Trois universités (Clermont I, Poitiers et Toulouse I) ont signé au cours de l
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 117 -->
 
 DEPENSES DE FONCTIONNEMENT COURANT
 
@@ -4205,7 +4096,6 @@ Les crédits prévus sur cette action au titre des subventions pour charges de s
 - 2 %, soit 2,3 M€, assurent le fonctionnement des opérateurs de l’État dont 1,8 M€ pour le CAMPUS France et 0,5 M€ pour l’École des hautes études en santé publique (EHESP).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 -crédits d’accompagnement (37,7 M€), destinés à la poursuite des objectifs suivants :
 
@@ -4252,7 +4142,6 @@ Les crédits prévus sur cette action au titre des subventions pour charges de s
 Une dotation de 2,8 M€ a financé des actions spécifiques concourant au rayonnement de la France universitaire et scientifique, telles que les réseaux de coopération (franco-néerlandaises, franco-péruvienne), des co-financements de projets (projet "PromedSUP", "Réseau d'accompagnateurs pédagogiques").
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 119 -->
 
 <!-- tableau id=p119-t150 pages=119 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4302,7 +4191,6 @@ Ces transferts à hauteur de 17,08 M€ en AE et 17 M€ en CP ont permis de fin
 - 2 M€ pour le fonctionnement des instances (Conférence des directeurs des écoles françaises d’ingénieurs, Conférence des présidents d’université, Association Cocktail…),
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - 1 M€ au titre du financement du protocole d’accord sur l’utilisation des œuvres de l’esprit (SACEM, société des auteurs…),
 
@@ -4351,7 +4239,6 @@ Les crédits prévus au PLF 2016 au titre des subventions pour charges de servic
 - 35 %, soit 57,5 M€, financent le fonctionnement des « autres opérateurs d’enseignement supérieur et de recherche » dont 28,3 M€ sont versés au titre des cinq écoles françaises à l’étranger, 8,2 M€ pour la MSH Paris, 6,8 M€ pour les écoles normales supérieures (ENS), 1,9 M€ pour les Instituts d’études politiques (IEP) incluant 0,7 M€ pour la fondation nationale des sciences politiques (FNSP), 3,4 M€ pour le Collège de France, 0,6 M€ pour l’école des hautes études en sciences sociales (EHESS), 3,1 M€ pour les deux Observatoires, 1,8 M€ pour le Muséum national d’histoire naturelle (MNHN), 1,5 M€ pour l’Institut physique du globe de Paris
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 121 -->
 
 (IPG), 0,5 M€ pour l’UT Paris-Dauphine,  0,5 M€ pour l’EPHE et 0,4 M€ pour l’Institut national des langues et civilisations orientales (INALCO). Les 0,5 M€ restants permettent de contribuer au financement des établissements suivants : l’Institut national d’histoire de l’art (INHA), l’EN Chartes, l’IAE de Paris, le CNAM  et l’ENSSIB Lyon.
 
@@ -4381,7 +4268,6 @@ TANSFERT AUX AUTRES COLLECTIVITES
 0,04 M€ EN AE et CP, dont 0,02 M€ à l’association mondes du tourisme au titre des réserves parlementaires et 0,02 M€ à l’association Interdisciplinaire des doctorants de l'Ouest en confluences pour l’organisation d’un séminaire.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -4414,7 +4300,6 @@ Les données budgétaires présentées dans ce volet sont donc à analyser avec 
 Compte-tenu de ces éléments, seuls les tableaux relatifs aux comptes de résultat et tableaux de financement abrégés présentés dans ce document sont les plus complets. Des écarts peuvent apparaître entre le total des dotations de l’État présenté dans les tableaux de financement de l’État et le montant des dotations inscrites au compte de résultat des établissements. En effet, les procédures et méthodes retenues par les établissements pour l'enregistrement de certaines opérations dans leur comptabilité (rattachement définitif aux exercices comptables de certains produits et charges) expliquent essentiellement ces différences constatées.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 123 -->
 
 En particulier, les montants des subventions, des transferts et dotations en fonds propres sont issus de données internes au MENESR délivrées par le département de l'allocation des moyens de la DGESIP, tandis que le montant des subventions de l’État qui est reporté au compte de résultat est tiré de l'enquête déclarative susmentionnée et portant sur l'exécution budgétaire n-1.  Ces données déclaratives doivent peuvent également recouvrir des recettes issues d'autres ministères que le MENESR.
 
@@ -4447,7 +4332,6 @@ En particulier, les montants des subventions, des transferts et dotations en fon
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -4496,7 +4380,6 @@ Précisions méthodologiques : Sur les 1000 emplois créés en 2016 dans le cadr
 - le solde des transferts T2/T3 a été négatif à hauteur de 28 ETPT. Il concerne le solde des opérations effectuées au cours de l’année 2016 et non-inscrites en LFI (passage RCE et transferts entre établissements RCE et non-RCE), ainsi que la part des créations d’emplois allouées à des opérateurs relevant du titre 2 ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 125 -->
 
 - le solde net prévisionnel est calculé sur la base des soldes de transferts d’emplois qui constituent des plafonds de consommation : il est donc surévalué, par construction, de l’ensemble des postes non consommés.
 
@@ -4531,7 +4414,6 @@ Ensuite, cette « sous-consommation » traduit, pour certains opérateurs, la po
 Les universités et les écoles d’ingénieurs seront par ailleurs susceptibles de mobiliser les emplois jusqu’à présent sous-consommés afin de procéder à la titularisation des agents non titulaires actuellement financés sur les ressources propres dans le cadre de la loi du 12 mars 2012 relative à la mise en œuvre du dispositif d’accès à l’emploi de titulaire et à l’amélioration des conditions d’emplois des agents non titulaires, dont l’application a été prolongée de deux années, soit jusqu’en 2018. Contrairement à ce que semblent indiquer les chiffres des réalisations 2016, les COMUE et les opérateurs de soutien ne se sont pas trouvés en situation de surconsommation. Ils ont en effet bénéficié en cours d’année de transferts d’emplois internes au programme qui ne pouvaient être prévus par la loi de finances initiale.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 ### Emplois « hors plafond État » des opérateurs : financés sur ressources propres, formation continue et recherche
 
@@ -4542,7 +4424,6 @@ Enfin, le ministère sensibilise les établissements à la problématique de rat
 Concernant les contrats aidés, le chiffre présenté reflète les réalisations constatées dans OREMS pour les établissements RCE et l’enquête déclarative des établissements non RCE soit 543 ETPT. Cette réalisation est en augmentation constante depuis ces deux dernières années.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 127 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4649,7 +4530,6 @@ La catégorie affiche une prévision d'exécution globalement satisfaisante des 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 129 -->
 
 Précision méthodologique sur le tableau ci-dessus:
 
@@ -4684,7 +4564,6 @@ Les données sur les inscrits 2015 proviennent des systèmes d'informations du M
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 Le tableau relatif au financement de l’État est renseigné à partir des données d'exécution de la dépense, produites par le département de l'allocation des moyens du MENESR ; les données du compte de résultat et du tableau de financement abrégé sont des données déclaratives produites par les établissements, issues de l'enquête qui leur est adressée pour les RAP. Ces dernières ne sont pas définitives : elles seront affinées dans le cadre de la production du compte financier définitif.
 
@@ -4727,7 +4606,6 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 Au moment de la rédaction de ce volet, les données financières pour l'année 2016 sont provisoires et non examinées par les conseils d'administration. Ceci est notamment dû à la modification du décret n° 2012-1645 relatif à la gestion budgétaire et à la comptabilité publique qui a entraîné le report de la date du vote des comptes financiers.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4782,7 +4660,6 @@ Avertissement
 Suite aux difficultés rencontrées par les établissements dans la présentation des comptes financiers sous format GBCP telles que mentionnées en introduction de ce volet, le choix a été fait de présenter la totalité des dépenses de personnel, de fonctionnement et d'investissement selon une clé de répartition, calculée au regard de la ventilation des dépenses prévues aux budgets initiaux 2016 des établissements.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p132-t147 pages=132 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4833,7 +4710,6 @@ Les écarts constatés entre les tableaux « financement de l’État » et les 
 Les montants présentés au titre de l'enveloppe recherche ne concernent que trois établissements de la catégorie, ce qui explique les faibles montants de cette enveloppe, au regard des données présentées par ailleurs.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 133 -->
 
 <!-- tableau id=p133-t150 pages=133 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4889,7 +4765,6 @@ Au regard du nombre d'établissements constituant la catégorie étudiée, la ve
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 ### Ecoles et formations d'ingénieurs
 
@@ -4947,7 +4822,6 @@ Précisions méthodologiques sur le tableau ci-dessus : cf. partie « Universit�
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 135 -->
 
 Le tableau relatif au financement de l’État est renseigné à partir des données d'exécution de la dépense, produites par le département de l'allocation des moyens du MENESR ; les données du compte de résultat et du tableau de financement abrégé sont des données déclaratives produites par les établissements, issues de l'enquête qui leur est adressée pour les RAP. Ces dernières ne sont pas définitives : elles seront affinées dans le cadre de la production du compte financier définitif.
 
@@ -4994,7 +4868,6 @@ Les taux d'exécution présentés correspondent à la réalisation 2016 rapport�
 Au titre de l'année 2016, la catégorie des écoles d'ingénieurs affiche un résultat positif de près de 28 M€, une capacité d'autofinancement de 63 M€ et un apport au fonds de roulement de 66 M€.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 Les recettes de fonctionnement (produits) s'établissent à 1 079 M€. Le taux d'exécution de ces recettes pour 2016 est de 96 %. Le total des dépenses de fonctionnement (total des charges) s'établit à 1 052 M€. Le taux d'exécution est de 93 %, principalement porté par les dépenses de personnel.
 
@@ -5055,7 +4928,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 137 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -5104,7 +4976,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 75 227 48 594
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 Les montants présentés au titre de l'enveloppe recherche ne concernent que deux établissements de la catégorie, ce qui explique les faibles montants de cette enveloppe, au regard des données présentées par ailleurs.
 
@@ -5162,7 +5033,6 @@ Au regard du nombre d'établissement constituant la catégorie étudiée, la ven
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 139 -->
 
 ### Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -5204,7 +5074,6 @@ La catégorie affiche une prévision d'exécution satisfaisante des charges et d
 Précisions méthodologiques sur le tableau ci-dessus : cf. partie « Universités et assimilés »
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p140-t157 pages=140 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5243,7 +5112,6 @@ Précisions méthodologiques sur le tableau ci-dessus : cf. partie « Universit�
 Le tableau relatif au financement de l’État est renseigné à partir des données d'exécution de la dépense, produites par le département de l'allocation des moyens du MENESR ; les données du compte de résultat et du tableau de financement abrégé sont des données déclaratives produites par les établissements, issues de l'enquête qui leur est adressée pour les RAP. Ces dernières ne sont pas définitives : elles seront affinées dans le cadre de la production du compte financier définitif.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 141 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -5332,7 +5200,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -5357,7 +5224,6 @@ Suite aux difficultés rencontrées par les établissements dans la présentatio
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 143 -->
 
 <!-- tableau id=p143-t123 pages=143 -->
 - **Unité** : (en milliers d’euros)
@@ -5419,7 +5285,6 @@ Les montants présentés au titre de l'enveloppe recherche ne concernent qu'un s
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 Au regard du nombre d'établissement constituant la catégorie étudiée, la ventilation de l'abondement de trésorerie ne peut être présentée en détail. Le choix d'une ventilation uniquement sur la partie « Trésorerie non fléchée » n'est donc pas représentatif de ce qui est présenté au niveau de chaque établissement.
 
@@ -5460,7 +5325,6 @@ Le total des dépenses d'investissement(total des emplois) s'établit à près d
 Bien que la catégorie présente un prélèvement sur fonds de roulement, ce dernier présente une tendance à la baisse : plus faible que celui réalisé en 2015 (-87 %) et moindre que la prévision initiale (prélèvement représentant 5 % du prélèvement initialement prévu).
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 145 -->
 
 Certains taux pourraient toutefois être améliorés, tels que l'exécution des dépenses d'investissement.
 
@@ -5515,7 +5379,6 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 (1) cf. commentaires ci-après
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 Au moment de la rédaction de ce volet, les données financières pour l'année 2016 sont provisoires et non examinées par les conseils d'administration. Ceci est notamment dû à la modification du décret n° 2012-1645 relatif à la gestion budgétaire et à la comptabilité publique qui a entraîné le report de la date du vote des comptes financiers.
 
@@ -5574,7 +5437,6 @@ Suite aux difficultés rencontrées par les établissements dans la présentatio
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 147 -->
 
 <!-- tableau id=p147-t125 pages=147 -->
 - **Unité** : (en milliers d’euros)
@@ -5636,7 +5498,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 30 279
 Au regard du nombre d'établissement constituant la catégorie étudiée, la ventilation de l'abondement de trésorerie ne peut être présentée en détail. Le choix d'une ventilation uniquement sur la partie « Trésorerie non fléchée » n'est donc pas représentatif de ce qui est présenté au niveau de chaque établissement.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p148-t148 pages=148 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5673,7 +5534,6 @@ Le total des dépenses d'investissement(total des emplois) s'établissent à pr�
 La catégorie affiche une prévision d'exécution satisfaisante des charges et des produits pour 2016 (92 % en charges et 98 % en produits).
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 149 -->
 
 <!-- tableau id=p149-t157 pages=149 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5726,7 +5586,6 @@ Le tableau relatif au financement de l’État est renseigné à partir des donn
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5785,7 +5644,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 125
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 151 -->
 
 <!-- tableau id=p151-t150 pages=151 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5837,7 +5695,6 @@ Au regard du compte financier de l'EPAURIF, le prélèvement sur trésorerie non
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 ### Communautés d'universités et établissements
 
@@ -5873,7 +5730,6 @@ L'augmentation du financement constatée à la réalisation 2016 provient :
 - d'une augmentation des actions spécifiques portées par les COMUEs,
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 153 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -5942,7 +5798,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -5962,7 +5817,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 155 -->
 
 <!-- tableau id=p155-t123 pages=155 -->
 - **Unité** : (en milliers d’euros)
@@ -6022,7 +5876,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 19 731
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p156-t148 pages=156 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6043,7 +5896,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 19 731
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 157 -->
-<!-- entete-page: PROGRAMME 231 -->
 
 # Vie étudiante
 
@@ -6060,7 +5912,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 19 731
 <!-- /sommaire -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6089,7 +5940,6 @@ En outre, l’article L. 612-3-1 du Code de l’éducation, issu de la loi relat
 C’est ainsi que les 10 % des jeunes ayant eu les meilleurs résultats au baccalauréat peuvent bénéficier du dispositif « meilleur bachelier » qui vise à récompenser le mérite partout sur le territoire et à lutter contre l’autocensure de certains jeunes dans leur orientation. En 2016, sur 2 621 candidats ayant accepté de participer au dispositif, 941 ont bénéficié d’une proposition d’admission au titre des « 10 % meilleurs bacheliers ».
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 231 Vie étudiante 159 -->
 
 Par ailleurs, dans le cadre de la mesure n° 13 de la stratégie nationale de l'enseignement supérieur (STRANES) consacrée à la réforme de l’orientation lycée-supérieur, une expérimentation a été lancée dans cinq académies (Amiens, Dijon, Nancy-Metz, Nantes et Toulouse) afin de mettre en place un "conseil d’orientation post-secondaire" auprès des lycéens repérés comme ayant formulé des choix d’orientation peu en adéquation à leur profil ou à leur chance de réussite dans la filière visée. Il s’agit notamment des bacheliers professionnels demandant une première année de licence en vœu n° 1, des lycéens ne formulant aucun vœu de poursuite d’études, des bacheliers technologiques ne souhaitant pas poursuivre leurs études en DUT (diplôme universitaire de technologie). Ces différentes mesures s’inscrivent dans un objectif politique de démocratisation de l’accès aux études supérieures. Elles concourent à l’ambition fixée par la STRANES d’atteindre 60 % d’une classe d’âge diplômée de l’enseignement supérieur. Elles confirment la priorité du Gouvernement en faveur de la jeunesse et de l’amélioration des conditions de vie des étudiants dans une période difficile, où la formation est plus que jamais garante d’insertion professionnelle et de contribution au redressement du pays. (ii) La réussite des étudiants mobilise également les crédits budgétaires du programme 231, qui permettent de financer des aides directes et indirectes pour les étudiants qui en ont le plus besoin. Dans le cadre de l’engagement du Président de la République en faveur de la jeunesse, une réforme des bourses étudiantes a été engagée en 2013 et s’est poursuivie jusqu’en 2016. Cette réforme poursuit un double objectif : améliorer les conditions de vie des étudiants, notamment de ceux contraints de travailler à côté de leurs études dans des conditions défavorables à leur réussite, et aider un plus grand nombre d’étudiants à construire leur parcours de manière autonome. Près de 260 000 étudiants ont bénéficié d’une augmentation de leur bourse dans le cadre de cette réforme, soit plus d’un boursier sur trois :
 
@@ -6110,7 +5960,6 @@ En aidant les étudiants issus de classes moyennes, particulièrement concernés
 Afin de mieux accompagner l’insertion professionnelle des jeunes diplômés, il a été créé l'aide à la recherche du premier emploi (ARPE), mesure issue de la loi du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels. Cette aide a été mise en œuvre à la rentrée 2016. L’ARPE permet d’accompagner financièrement la période d'insertion professionnelle qui sépare la sortie des études et l’accès au premier emploi.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Cette aide est réservée aux jeunes titulaires d’un diplôme de l’enseignement supérieur à visée professionnelle qui bénéficiaient d’une bourse, et aux apprentis diplômés de l’enseignement supérieur, sous conditions de ressources équivalentes à celles des boursiers. L’ARPE consiste en une aide financière versée pendant quatre mois maximum. Elle est versée mensuellement au bénéficiaire :
 
@@ -6129,7 +5978,6 @@ Afin de mutualiser les informations statistiques relatives au logement étudiant
 Par ailleurs, plusieurs modifications de la réglementation ont été effectuées pour faciliter la construction et la gestion de résidences pour étudiants, notamment le décret n° 2016-1020 du 26 juillet 2016 relatif aux conventions conclues en application de l’article L. 822-1 (8 e alinéa) du code de l’éducation et fixant les critères d’attribution de certaines catégories de logements destinés aux étudiants qui permet d’harmoniser les modalités et critères d’attribution des logements aux étudiants entre les différents gestionnaires. S’agissant des mesures d’accompagnement des personnes handicapées, les établissements d’enseignement supérieur se voient confier la responsabilité de la mise en œuvre des mesures d’accompagnement des étudiants : accueil, accessibilité des formations, accessibilité du cadre bâti, insertion professionnelle. En application de l’article L.712-6-1 du code de l’éducation, issu de la loi ESR du 22 juillet 2013, le conseil académique de l’université propose au conseil d’administration de l’établissement un schéma directeur pluriannuel en matière de politique du handicap, qui couvre l’ensemble des domaines concernés par le handicap (accompagnement des étudiants et des personnels handicapés, mise en lisibilité et cohérence des formations et des recherches sur le handicap, accessibilité des services). Chaque année, le président de l’établissement présente un rapport d’exécution de ce schéma, assorti d’indicateurs de résultats et de suivi.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 231 Vie étudiante 161 -->
 
 Depuis la loi ESR du 22 juillet 2013, le plan d’accompagnement du ministère chargé de l’enseignement supérieur et de la recherche en direction des établissements d’enseignement supérieur se décline en mesures décidées lors du comité interministériel du handicap du 25 septembre 2013, puis au cours des conférences nationales du handicap du 11 décembre 2014 et du 19 mai 2016. Ces mesures ont pour objectif d’accompagner les établissements pour élaborer et mettre en œuvre le schéma directeur prévu par la loi tout en veillant à poursuivre la sécurisation des parcours des étudiants. À la fin de l’année universitaire 2015-2016, 38 % des universités avaient adopté un schéma directeur handicap alors que seules trois d’entre elles l’avaient fait au début de l'année universitaire précédente. Cette dynamique sera poursuivie, voire amplifiée durant l’année 2017. Le nombre d’étudiants en situation de handicap a augmenté de 177 % depuis 2005. Ils représentent 1,3 % des étudiants dans les universités et leur nombre continue de progresser de plus de 14 % en moyenne chaque année. Enfin, la progression dans les parcours des étudiants handicapés s'améliore et se rapproche de celle de la population générale et les choix d’orientation se diversifient. Dans le domaine de la santé étudiante, les efforts engagés se sont poursuivis pour un meilleur suivi sanitaire des étudiants. À la rentrée universitaire 2016, 26 services (pour 33 universités) se sont constitués en centres de santé. Cette initiative se poursuit : ces centres de santé offrent des prestations alliant le volet préventif au volet curatif et facilitent l’accès aux soins de la population estudiantine, grâce notamment à des consultations de médecine générale gratuites, la possibilité de choisir un médecin traitant au sein du centre de santé et l’accès au parcours de soins coordonné.
 
@@ -6140,7 +5988,6 @@ Les missions et l'organisation des œuvres universitaires procèdent du décret 
 Parallèlement, le réseau des œuvres universitaires développe ses partenariats avec d’autres ministères, le ministère de la culture et de la communication et le ministère de l’agriculture, de l’agroalimentaire et de la forêt qui lui ont confié la gestion (instruction et paiement) des bourses étudiantes relevant de sa responsabilité. Compte tenu de son expertise en matière de gestion des aides directes aux étudiants, le réseau des œuvres universitaires s’est vu confier l’instruction des demandes et le paiement des aides versées aux bénéficiaires de l’aide à la recherche du premier emploi (ARPE). Enfin, il convient aussi de rappeler que, si le programme 231 « Vie étudiante » joue un rôle central en permettant à des jeunes de poursuivre leurs études grâce aux aides directes et indirectes dont il est le support, les dispositifs soutenus par le programme 150 « Formations supérieures et recherche universitaire » concourent également à l’objectif d’égal accès à l’enseignement supérieur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 <!-- tableau id=p162-t154 pages=162 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -6161,7 +6008,6 @@ Parallèlement, le réseau des œuvres universitaires développe ses partenariat
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 163 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6200,7 +6046,6 @@ Commentaires techniques
 Source des données :sous-direction des systèmes d’information et des études statistiques. DGESIP/DGRI-SDSIES. Mode de calcul : nombre d’étudiants dont les parents appartiennent à une catégorie socio-professionnelle suivant un certain type de formation rapporté au nombre total d’étudiants suivant le même type de formation. Le calcul s’effectue sur la France entière, incluant les collectivités d’outre-mer. Les résultats de l’année n sont ceux de l’année universitaire dont deux trimestres sur trois correspondent à l’année n. L’indicateur est construit à partir de données administratives recueillies via le système d’information sur le suivi de l’étudiant (SISE). Il repose sur des informations données par les étudiants eux-mêmes. Sa limite tient donc à la fiabilité des renseignements et à leur effectivité.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.3 Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
@@ -6241,7 +6086,6 @@ Les données pour 2016 sont provisoires. Cet indicateur est calculé à partir d
 On enregistre entre 2015 et 2016, une stabilité de la part des étudiants dont les parents sont ouvriers ou employés aux niveaux licence  et master ainsi qu’une augmentation de la part de ceux inscrits en doctorat. Néanmoins, ces résultats sont à nuancer par l’importance des non réponses de la part des étudiants eux-mêmes . Ainsi, 12 % des étudiants qui sont en licence, n’ont pas renseigné cette rubrique, ils sont plus de 19 % en master et plus de 22 % en doctorat. La progression des inscriptions des bacheliers professionnels dans l’enseignement supérieur a contribué à ce résultat.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 165 -->
 
 Ainsi, sous l’effet de la réforme de la voie professionnelle, la part des bacheliers professionnels qui s’inscrivent immédiatement après l’obtention de leur baccalauréat pour poursuivre des études supérieures sous statut scolaire s’établit à 34,4 % en 2014 ; la majorité d’entre eux intègre une STS (25,4 %) ; 8,4 % d’entre eux s’inscrivent à l’université et seulement 0,6 % en préparation au DUT.
 
@@ -6260,7 +6104,6 @@ Le pourcentage d’étudiants boursiers en CPGE en 2016 est en progression par r
 Un ensemble de mesures conduisant à l’amélioration de cet indicateur a été mis en place. Le ministère chargé de l'enseignement supérieur a demandé aux recteurs d’académie de mobiliser l'ensemble des équipes pédagogiques pour que les lycéens d’origine modeste, dès lors qu’ils en ont les capacités, soient encouragés à émettre des vœux pour une poursuite d’étude en classe préparatoire. Toutes les circulaires de rentrée relatives aux CPGE incitent les proviseurs de lycée à tenir compte, dans le classement des candidatures, des dossiers des lycéens boursiers de l’enseignement scolaire ou susceptibles de l’être dans l’enseignement supérieur. L’application « admission post-bac »
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 permet, en effet, aux chefs d’établissements d’obtenir la liste des candidats boursiers ou susceptibles de le devenir et leur permet ainsi de vérifier si le classement qu’ils opèrent répond à cet objectif.
 
@@ -6298,7 +6141,6 @@ Source des données : CNOUS/CROUS - sous-direction des systèmes d’information
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 167 -->
 
 Commentaires techniques
 
@@ -6332,7 +6174,6 @@ Selon la dernière actualisation du tableau de bord national réalisée le 31 ma
 Indicateur 2-2 : les données de « satisfaction générale  des étudiants pour le logement universitaire et la restauration étudiante » émanent de l’Observatoire de la vie étudiante  (O.V.E.) à partir de l'enquête nationale « conditions de vie des étudiants » L’enquête triennale de l'OVE réalisée en 2016 mesure la satisfaction des étudiants sur plusieurs critères énumérés ci-dessous et notés sur 5. Il n’est retenu ici que la note d’ensemble.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Le dépouillement de cette enquête a donné les résultats suivants :
 
@@ -6382,7 +6223,6 @@ L’évolution des grands postes de charges est la suivante :
 - Les charges de gestion courante augmentent de 14,6 %. Cette hausse est principalement liée à la hausse de dépenses de sécurité (plan Vigipirate, externalisation des équipes de sécurité), à des éléments non récurrents (compensés cependant par des reprises de provisions) et la progression des dépenses de téléphonie.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 169 -->
 
 - Les dépenses d’entretien sont en augmentation de 7,2 % du fait de l'accroissement du parc de logement et du lancement de programmes pluriannuels de maintenance.
 
@@ -6425,7 +6265,6 @@ L’évolution des grands postes de charges est la suivante :
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -6462,7 +6301,6 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 - la promotion du bien être.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 171 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6509,7 +6347,6 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6548,7 +6385,6 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 173 -->
 
 <!-- tableau id=p173-t237 pages=173 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6585,7 +6421,6 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6626,7 +6461,6 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 175 -->
 
 <!-- tableau id=p175-t138 pages=175 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -6673,7 +6507,6 @@ Pour accroître l’impact des actions de prévention, responsabiliser les étud
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -6698,7 +6531,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 177 -->
 
 <!-- tableau id=p177-t147 pages=177 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (3)
@@ -6713,7 +6545,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6762,7 +6593,6 @@ La loi de finances initiale (LFI) du programme 231 a donc inscrit 2 541 920 651 
 Trois arrêtés de reports ont été pris au titre des reports de crédits 2015 autorisés sur la gestion 2016. Un premier arrêté (1er mars 2016) a autorisé le report anticipé d’autorisations d’engagement (AE) affectées et non engagées d’un montant de 1 605 429 € en AE.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 179 -->
 
 Deux autres arrêtés en date du 25 mars 2016 ont autorisé :
 
@@ -6805,7 +6635,6 @@ Compte tenu des rattachements tardifs de certains fonds de concours, un montant 
 Le montant de la réserve de précaution initiale appliquée aux crédits hors titre 2 du programme 231 a été fixé à 184 248 703 € en AE et 179 838 703 € en CP dont 6 532 715 € au titre du réseau des œuvres universitaires (3 617 613 € ont été positionnés sur l’investissement).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Par ailleurs, des reports de crédits ont été mis en réserve une partie de l'année pour être mis à disposition en toute fin d’année budgétaire. La levée de la réserve de précaution à hauteur de 192 643 867 € en AE et 192 937 917 € en CP a permis de financer les aides directes.
 
@@ -6866,7 +6695,6 @@ L’enveloppe contractualisée par l’État pour l’enseignement supérieur s�
 - 99,57 M€ sur le programme 231 (opérations concernant le logement étudiant).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 181 -->
 
 De 2015 à 2016, ce sont, hors fonds de concours, 275,80 M€ en autorisations d’engagement (AE) qui ont été mis à disposition comme suit :
 
@@ -6901,7 +6729,6 @@ Sur l’exercice 2016, les dépenses exécutées (décrites au sein de l’actio
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p182-t161 pages=182 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6937,7 +6764,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 183 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6948,7 +6774,6 @@ En LFI 2016, la dotation d’investissement du réseau des œuvres universitaire
 À compter de 2017, 25,58 M€ resteront à verser au titre des CPER et 25,48 M€ pour le réseau des œuvres.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6997,7 +6822,6 @@ Les crédits de « subventions pour charges de service public » sont les crédi
 Les crédits de « transferts aux ménages » couvrent le dispositif des bourses et aides aux étudiants, les aides spécifiques accordées aux étudiants, et les aides à la mobilité internationale.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 185 -->
 
 L’écart avec la consommation est de 62,5 M€ en AE et 62,4 M€ en CP. Cet écart correspond essentiellement au redéploiement des crédits inscrits sur les autres dispositifs et ayant fait l’objet d’une réserve de précaution levée en fin d’année au profit des bourses et aides complémentaires ainsi qu’à des mouvements budgétaires (fonds de concours : prêts d’honneur, reports de crédits), des mouvements de gestion internes, et des crédits obtenus au titre de la réserve parlementaire pour des associations, mais exécutés sur l’action 3 (16 000 €).
 
@@ -7026,7 +6850,6 @@ N.B. les effectifs observés à une date donnée ne correspondent pas aux effect
 - échelon 0 (*) …………………………… 0 € – échelon 0 bis …................................. 1 008 € – échelon 1 ………………………………. 1 667 € – échelon 2……………………………….. 2 510 € – échelon 3……………………………….. 3 215 €
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - échelon 4……………………………….. 3 920 € – échelon 5………………………….……. 4 500 € – échelon 6…………………………….…. 4 773 € – échelon 7 …....................................... 5 545 € (*) Exonération des droits d’inscription et de sécurité sociale Pour l’année universitaire 2016-2017, les mises en paiement pour le dernier quadrimestre 2016 s’appuient sur un effectif de 690 236 boursiers constaté au 31 décembre 2016, et sur la fusion des échelons 0 et 0 bis. La ventilation s'effectue comme suit :
 
@@ -7053,7 +6876,6 @@ Comme l’aide au mérite, l’aide à la mobilité internationale (AMI) se pré
 Sur le montant de 25,7 M€ inscrits au PAP 2016, 24,19 M€ ont été consacrés à la mobilité. La réserve de précaution pesant sur les AMI à hauteur de 1,54 M€ a été redéployée en gestion au profit des bourses sur critères sociaux et aides complémentaires.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 187 -->
 
 Selon l’enquête annuelle réalisée auprès des établissements, il ressort qu’au titre de l’année 2015 -2016 13 842 étudiants boursiers des cursus licence, master et de formations comparables ont effectué un séjour à l’étranger. Parmi ces étudiants, 7 372 étaient dans un cursus licence ou de niveau comparable et 6 470 dans un cursus master. Les principales destinations sont : le Royaume-Uni, l’Espagne, le Canada, l’Allemagne et les États-Unis. Les aides spécifiques : 44,88 M€
 
@@ -7076,7 +6898,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 Les crédits inscrits en consommation (31 746 €) correspondent à des cordées de la réussite. Ils ont été imputés à tort sur cette action (académie de Nantes).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p188-t162 pages=188 -->
 - **Titre** : ACTION N° 02 Aides indirectes
@@ -7120,7 +6941,6 @@ Les subventions pour charges de service public correspondent, sur cette action, 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 189 -->
 
 DEPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ETAT
 
@@ -7158,7 +6978,6 @@ L’écart entre la prévision et la consommation en AE (0,21 M€) correspond �
 De même en CP, l’écart de 1,37 M€ correspond, au-delà de la réserve de précaution (-0,11 M€),à un mouvement de gestion effectué pour les travaux d’accessibilité de la CIUP (+0,32 M€) et à des dépenses effectuées dans le cadre du CPER (académie de Paris) pour un total de 1,16 M€.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p190-t150 pages=190 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -7215,7 +7034,6 @@ L'écart entre les crédits de prévision LFI et la réalisation est de 13 103 1
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 191 -->
 
 DEPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
@@ -7268,7 +7086,6 @@ TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 Les crédits à hauteur de 336 833 € ont été consommés pour des cordées de la réussite.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 TRANSFERTS AUX AUTRES COLLECTIVITES
 
@@ -7314,7 +7131,6 @@ L’écart constaté entre la prévision et la réalisation s’élève à 7 693
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 193 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -7345,7 +7161,6 @@ DOTATIONS EN FONDS PROPRES
 Les crédits inscrits sont destinés à l’investissement du CNOUS en titre 7. L’écart constaté en AE (0,580 M€) correspond à la réserve de précaution appliquée à la subvention versée à l’opérateur à hauteur de -0,21 M€, ainsi qu’un mouvement en provenance de l’action 02 pour un montant de 0,791 M€. De même en CP, l’écart constaté de -2,619 M€, correspond à la réserve de précaution (-0,210 M€) ainsi qu’à un mouvement en faveur de l’action 02 à hauteur de -2,409 M€.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -7395,7 +7210,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 195 -->
 
 Les chiffres de prévision et de réalisation du nombre d’emploi sous plafond au 31 décembre 2015 ont été actualisés par rapport aux données figurant dans le RAP 2015.
 
@@ -7406,7 +7220,6 @@ Le niveau des ETPT demeure inférieur au plafond d’emplois fixé en 2016 au r�
 Le nombre d’emplois hors plafond se décompose en 161 ETPT emplois aidés et 73 ETPT apprentis.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7430,7 +7243,6 @@ Le réseau des œuvres universitaires et scolaires, principal opérateur du prog
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 197 -->
 
 ### LE PROGRAMME 231 – VIE ÉTUDIANTE: 401,5 M€ EN AE ET 376,5 M€ EN CP.
 
@@ -7467,7 +7279,6 @@ En complément de ces subventions, le réseau a bénéficié des crédits non bu
 - Ministère de l’agriculture, de l’agro-alimentaire et de la forêt : 35,7 M€ pour un budget prévisionnel de 37,1 M€.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -7514,7 +7325,6 @@ En complément de ces subventions, le réseau a bénéficié des crédits non bu
 2.1.    COLLECTIVITÉS LOCALES. L’écart entre la prévision (BI 2016 : 11,6 M€) et la réalisation (Exécution 2016 : 13,9 M€) s’élève à +2,3 M€ et est lié à des recettes supplémentaires accordées par les collectivités locales en matière d’hébergement, de restauration et d’accompagnement social. 2.2.    PARTENARIAT AVEC LES UNIVERSITÉS. L’écart entre la prévision (BI 2016 : 0,8 M€) et la réalisation (Exécution 2016 : 1,5 M€) s’élève à +0,7 M€. 2.3.    UNION EUROPÉENNE. Le réseau a perçu pour1,4 M€ de subventions de l’Union Européenne, soit - 0,5 M€ que prévu.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 199 -->
 
 \3.       LES RESSOURCES PROPRES ET AUTRES : 814,8 M€. Ces produits de fonctionnement comprennent d’une part les ressources propres et d’autre part les ressources affectées. L’écart entre la prévision (BI 2016 : 802,8 M€) et la réalisation s’élève à + 12,0 M€.
 
@@ -7555,7 +7365,6 @@ Les autres recettes de fonctionnement sont d’un montant de 32,5 M€. L’éca
 - Les produits exceptionnels – c/ 77 hors 775 et 777 : l’écart entre la prévision (BI 2016 : 4,9 M€) et la réalisation (19,4 M€) s’élève à +14,5 M€. Il résulte essentiellement du reversement par l’administration fiscale de taxes sur salaires indûment versées par les CROUS.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 ### c) Opérations pour ordre – c/775, 777 et 78 : 99,1 M€.
 
@@ -7596,7 +7405,6 @@ Ces ressources proviennent des universités et des collectivités locales. L’�
 L’augmentation des dettes financières se décompose entre les emprunts contractés par les CROUS, les dépôts de garantie versés par les étudiants à l’occasion de la signature de leur bail et les remboursements de prêts aux personnels dans le cadre de l’action sociale. L’écart entre la prévision (BI 2016 : 44,5 M€) et la réalisation est de -10 M€.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 201 -->
 
 - Les emprunts pour 3,5 M€. L’écart entre la prévision (BI 2016 : 13,4 M€) est de -10,1 M€.
 
@@ -7631,7 +7439,6 @@ En ce qui concerne les investissements, depuis 2013 la politique gouvernementale
 - Réhabilitations :CROUS de Strasbourg : la Gallia ; CROUS de La Réunion : la résidence Conseil général …
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 ### b) Restauration : 51,7 M€.
 
@@ -7686,7 +7493,6 @@ L’écart avec la prévision (BI 2016 : 31,7 M€) s’élève à +56,1 M€. E
 - CNOUS : – 2,9 M€.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 203 -->
 
 Le budget 2016 prévoyait un prélèvement sur le fonds de roulement de 12,2 M€. Le décalage de certaines opérations d’investissements initialement prévues est la raison principale de cette évolution.
 
@@ -7737,7 +7543,6 @@ Le montant des salaires personnels administratifs s’élève à 137,2 M€ (y c
 La réalisation est inférieure de 11,8 M€ à la prévision (BI 2016 : 458,3 M €).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 \2.     LES DÉPENSES DE FONCTIONNEMENT : 491,4 M€ .
 
@@ -7772,7 +7577,6 @@ Les dépenses d’entretien augmentent quant à elles de 2,4 % par rapport à 20
 Pour l’hébergement, il résulte d’une comparaison entre l’ensemble des ressources propres constitué par le chiffre d’affaires, les produits financiers, les produits exceptionnels (hors opérations d’ordre), les reprises sur provisions (hors quote-part reprise au résultat des financements rattachés à des actifs) et les dépenses des personnels administratifs (pensions civiles incluses) et ouvriers, les locations et charges locatives, l’énergie, les fluides, l’entretien courant, les charges de gestion courante, les charges financières, les charges exceptionnelles, les dotations aux amortissements et les provisions sur ressources propres. Le taux de couverture des dépenses par les ressources propres passe de 108,5 % à 108,7 %, très proche de la prévision actualisée du PAP 2017 (108,6 %). Le chiffre d’affaires de l’hébergement a augmenté en 2016 de 3,1 % par rapport à 2015. Cette augmentation est liée à la réhabilitation des résidences traditionnelles (3 050 places) et à l’augmentation du parc (+3 136 places supplémentaires). Parallèlement les dépenses augmentent également, mais dans une moindre mesure que les recettes (+2,8 % entre 2016 et 2015), expliquant ainsi l’amélioration du taux de couverture des dépenses par les ressources propres.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 205 -->
 
 #### 2.2.2. Restauration : 146,2 M€
 
@@ -7803,7 +7607,6 @@ L’écart entre la prévision (BI 2016 : 4,3 M€) et la réalisation s’élè
 L’écart entre la prévision (BI 2016 : 29,9 M€) et la réalisation s’élève à -1,0 M€.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p206-t162 pages=206 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7863,7 +7666,6 @@ Si les comptes 2016 devaient pouvoir être produits en mode GBCP, le réseau des
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Programme n° 231 Vie étudiante 207 -->
 
 <!-- tableau id=p207-t126 pages=207 -->
 - **Unité** : (en milliers d’euros)
@@ -7900,7 +7702,6 @@ En 2016 le nombre d’ETPT sous plafond rémunérés par le réseau a augmenté 
 Par rapport au Budget initial (DPGECP 2016), le nombre d’ETPT exécutés est inférieur de 270 unités.
 
 <!-- p. 209 -->
-<!-- entete-page: PROGRAMME 172 -->
 
 # Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -7917,7 +7718,6 @@ Par rapport au Budget initial (DPGECP 2016), le nombre d’ETPT exécutés est i
 <!-- /sommaire -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7938,14 +7738,12 @@ Le programme 172 constitue un instrument majeur pour le pilotage du système fra
 - enfin, le programme 172 retrace les moyens et dispositifs ministériels (action 1) nécessaires au pilotage du système français de recherche et d’innovation. Ces différents éléments du programme 172 ont un impact déterminant pour les opérateurs de recherche qui en relèvent directement, ainsi que pour les autres organismes de recherche et les universités avec lesquels ils nouent des partenariats stratégiques.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires RAPPORT ANNUEL DE PERFORMANCES Programme n° 172 211 -->
 
 Les objectifs de ce programme sont particulièrement ambitieux et ont été énoncés dans la loi d’orientation sur l’enseignement supérieur et la recherche du 22 juillet 2013, mais aussi dans l’agenda stratégique pour la recherche, le transfert et l’innovation. Le premier des objectifs pour la recherche française reste celui de l’excellence scientifique, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement par le nombre, et surtout la qualité, des publications scientifiques, ainsi que par les prix internationaux et le taux de réussite aux appels d’offre européens et internationaux. Si la montée en puissance de la recherche scientifique dans les grands pays émergents comme la Chine ou la spécialisation de pays européens sur certains domaines de recherche rend plus difficile, pour la France comme pour les autres puissances scientifiques analogues, le maintien de leur part relative dans les revues de référence internationale, l’amélioration de la reconnaissance scientifique des travaux de nos chercheurs, mesurée par les citations à deux ans de leurs publications, et l’amélioration de notre position par rapport aux autres pays industrialisés comparables (Allemagne, Royaume-Uni) restent prioritaires. La France a par ailleurs identifié un nombre limité de grandes priorités scientifiques et technologiques qui lui permettent de relever les défis socio-économiques et environnementaux majeurs auxquels elle doit faire face dans les prochaines décennies et de répondre ainsi à des enjeux vitaux pour la société, l’économie, l’industrie ou l’indépendance énergétique. Dix défis ont été identifiés, en cohérence avec Horizon 2020, dans l’agenda stratégique France-Europe 2020 :
 
 \1. Gestion sobre des ressources et adaptation au changement climatique 2. Une énergie, propre, sûre et efficace 3. Stimuler le renouveau industriel 4. Santé et bien-être 5. Sécurité alimentaire et défi démographique 6. Mobilité et systèmes urbains durables 7. Société de l’information et de la communication 8. Sociétés innovantes, intégrantes et adaptatives 9. Une ambition spatiale pour l’Europe 10. Liberté et sécurité de l’Europe, de ses citoyens et de ses résidents Ces défis se rajoutent au soutien à la recherche pour le progrès de la connaissance, qui constitue en lui-même une priorité majeure et pérenne. La stratégie nationale de recherche (SNR) portée, en décembre 2015, par le Premier ministre a été élaborée autour de ces défis sur la base du travail mené par des groupes d’experts. Elle a en outre été discutée dans le cadre d’une consultation publique, et après avis du Conseil stratégique de la recherche (CSR). Elle se traduit par une hiérarchisation claire des priorités scientifiques et technologiques, en réponse aux grands enjeux que notre pays doit relever. La programmation de l'ANR, les contrats de site conclus avec les regroupements d’établissements et les contrats d'objectifs des organismes négociés depuis 2014 ont intégré les principales orientations de ces priorités scientifiques et technologiques. En vue d’en établir un rapport, l’Office parlementaire pour l’évaluation des choix scientifiques et technologiques (OPECST) a organisé en 2016 trois auditions publiques pour cerner les conditions d’élaboration et le commencement de mise en œuvre de la stratégie nationale de recherche. La contribution de la recherche à l’amélioration de la valorisation et au soutien à l’innovation dans les entreprises est un objectif fondamental du programme, qu’il s’agisse d’accroître la valorisation et le transfert des résultats des laboratoires publics vers les partenaires économiques ou de favoriser directement l’innovation au sein des entreprises. Cette volonté de contribuer à la compétitivité et à la croissance est le fil conducteur des « Investissements d’avenir » dont bénéficient les opérateurs du programme.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7976,7 +7774,6 @@ Les objectifs de ce programme sont particulièrement ambitieux et ont été éno
 ### INDICATEUR 4.2 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 213 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8002,7 +7799,6 @@ Le périmètre de l’indicateur inclut depuis le PAP 2016 les lettres, sciences
 Sous-indicateur « Reconnaissance scientifique » La reconnaissance scientifique est exprimée par l’indice d’impact à deux ans des publications des opérateurs du programme. Cet indice, pour une année n se calcule en divisant la « part mondiale de citations reçues à deux ans par les  publications des opérateurs du programme de l’année n » par « la part mondiale de publications des opérateurs du programme de l’année n ». Lorsque l’indice est supérieur (respectivement inférieur) à 1, les publications des opérateurs du programme ont un meilleur (respectivement moins bon) impact que l’impact moyen des publications de l’ensemble dumonde. Les indicateurs sont calculés en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Par exemple, une publication qui a trois adresses différentes, deux avec des adresses des opérateurs du programme et une d’un opérateur d’un autre programme, contribuera à la production pour le P172 à hauteur de 2/3 et à la production pour un autre programme à hauteur de 1/3. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans la base, l’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications : la valeur en année n est la moyenne des nombres de publications constatés en n, n-1 et n-2. Compte tenu du temps nécessaire pour le recueil des données par le fournisseur, l'identification des adresses et le calcul de valeurs fiables par l’OST, la dernière valeur définitive disponible au moment de la préparation du PAP de l’année n est celle de n-2. Sources des données : Clarivate Analytics, Web of Science, indicateurs OST du HCERES. Observations méthodologiques : Chacun des établissements du programme identifie les articles produits par ses laboratoires dans la base de données de la production scientifique mondiale. La base OST est une sélection qualitative et représentative, mais ne couvre pas la totalité de la production des opérateurs. Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France et les DROM-COM sont ici pris en compte. Une fois ce repérage effectué avec l’ensemble des établissements, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer le périmètre des articles du programme. L’OST calcule les indicateurs à  partir de cette consolidation.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Sous-indicateur « Part des publications …» La base utilisée est une sélection des publications qui privilégie les publications de niveau international, particulièrement utiles notamment pour comparer entre eux des acteurs comparables et pour observer l'évolution de leurs performances au cours du temps.
 
@@ -8033,7 +7829,6 @@ La présence de la science française au meilleur niveau international se manife
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 215 -->
 
 La construction de l’Espace européen de la recherche et son articulation avec la collaboration budgétaire en matière de recherche (programme-cadre « Horizon 2020 ») ont permis un rattrapage scientifique important de certains de ses États membres, favorisant la construction d’infrastructures et la co-signature de publications de travaux de recherche menés conjointement. Ces évolutions, provenant notamment de pays dont les productions scientifiques sont quantitativement nettement moindres que celles de la France, induisent une image de moindre dynamique de la production française, contredite par la progression du nombre absolu de publications françaises. Toutefois, l’implication forte de la recherche française dans les projets collaboratifs avec des partenaires européens, permet de contenir cette tendance.
 
@@ -8070,7 +7865,6 @@ Enfin, si on examine l'évolution de la position de la France dans l'espace euro
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -8102,7 +7896,6 @@ Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalis�
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 217 -->
 
 Commentaires techniques
 
@@ -8123,7 +7916,6 @@ En 2014 (dernière année disponible), le taux de croissance de l’intensité e
 L’intensité en R&D des activités marchandes a augmenté continûment sur la période 2008-2014. Sur la période, la production a été relativement stable (+2,6 %), la DIRDE a pour sa part augmenté fortement de 18,9 %. Le taux de croissance très élevé en 2009 s’explique par un contexte particulier avec, notamment, un PIB en recul et un maintien des activités de R&D du fait de la rigidité à court-terme (moins sensibles au contexte macroéconomique que la production). Le remboursement anticipé de la créance de CIR, dont ont profité les entreprises en 2009 et en 2010, a permis de maintenir globalement l’effort de recherche des entreprises au moment de la crise économique.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8159,7 +7951,6 @@ Commentaires techniques
 La réalisation 2014 prend en compte la totalité des projets du 7 e PCRD, qui est aujourd’hui clos. En revanche, les valeurs 2015, 2016 et 2017 portent sur le programme Horizon 2020, qui est en cours (données mises à jour en octobre 2016). Comme pour les programmes-cadres précédents, le calcul est effectué en cumul du nombre de projets depuis le début du programme. Les indicateurs doivent être considérés avec précaution, car la distribution des projets par pilier du programme cadre et par thématique varie notamment au cours du temps.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 219 -->
 
 Mode de calcul Sous indicateur « Taux de participation » : on observe ici les participations d’équipes françaises affiliées à l’un des opérateurs du programme, dans les projets sélectionnés et financés par le PCRD. Le taux de participation est calculé en divisant le nombre d’équipes affiliées aux opérateurs du programme qui participent aux projets sélectionnés par le nombre total d’équipes de tous pays participant à ces projets. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD, y compris les actions Marie Curie et les bourses du Conseil européen de la recherche.
 
@@ -8184,7 +7975,6 @@ Commentaires techniques
 La réalisation 2014 prend en compte la totalité des projets du 7 e PCRD, qui est aujourd’hui clos. En revanche, les valeurs 2015, 2016 et 2017 portent sur le programme Horizon 2020, qui est en cours. Comme pour les programmes-cadres précédents, le calcul est effectué en cumul du nombre de projets depuis le début du programme. Les indicateurs doivent être considérés avec précaution, car la distribution des projets par pilier du programme cadre et par thématique varie notamment.au cours du temps Mode de calcul : on observe ici le montant total de financement communautaire reçu par les équipes françaises dans les projets sélectionnés et financés par le PCRD. La part de financement pour la France est calculée en divisant le financement reçu par toutes les équipes françaises (et pas seulement celles qui sont affiliées aux opérateurs du programme) par le montant total de financement reçu par tous les pays participant à ces projets. Le cumul est fait sur l'ensemble des contrats signés depuis le début du programme cadre (CE et Euratom), de façon à éviter le risque de fluctuations peu significatives qui pourraient apparaître sur la somme des contrats d'une seule année. Le périmètre des programmes a été élargi aux actions Marie Curie dans un souci d’exhaustivité et de transparence. Source des données : Base eCORDA des projets (Grants) et des réponses aux appels à propositions (Proposals) de la Commission européenne, indicateurs OST du HCERES. Observations méthodologiques : l’indicateur est calculé sur les projets retenus du 7e programme cadre (2007-2013) et sur les premiers projets d’Horizon 2020 (données mises à jour en octobre 2016).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 3.3 Part des articles co-publiés avec un pays membre de l'Union européenne (UE 28) dans les articles des opérateurs du programme
 
@@ -8215,7 +8005,6 @@ Dans ce cadre, et alors que nous n’en sommes encore qu’au début d’Horizon
 - la consolidation, en 2015, des résultats des taux de participation et de coordination des opérateurs du programme dans le cadre des projets européens du 7e PCRDT a reflété un repli, amorcé depuis 2012, de l’implication des équipes françaises dans les dispositifs européens. En effet, malgré des taux de succès supérieurs à la moyenne européenne lorsque les équipes déposent un projet, elles n’en déposent comparativement beaucoup moins que celles des autres grands pays de l’Union Européenne. Dans le cadre du 7e PCRDT, deux raisons principales ont été mises en avant pour expliquer ce phénomène de sous-implication : la complexité administrative du montage et de la gestion des projets européens ainsi que de possibles effets d’éviction et de concurrence avec les actions de la programmation nationale, en particulier celles liées aux investissements d’avenir ;
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 221 -->
 
 - alors qu’Horizon 2020 s’inscrit dans un contexte national et européen renouvelé, la participation des acteurs au programme se caractérise par un grand nombre de candidatures (24 953) manifestant l’intérêt que les équipes lui portent et le travail de mobilisation entrepris par le ministère en lien avec ses acteurs. Les taux de participation et de coordination des opérateurs du programme n’atteignent pas, à ce stade, la moyenne du 7e PCRDT. La baisse du taux de coordination pourrait s’expliquer par une capacité renforcée d’autres acteurs, notamment ceux du programme 150, à coordonner les projets européens. Le taux de sélection (14,7 %) reste stable entre 2015 et 2016. Si ce taux semble accuser une forte baisse par rapport au 7 e PCRDT, il est en réalité le résultat de la forte pression exercée sur les appels à projets d’Horizon 2020, qui a entraîné une baisse très importante des taux de sélection. Dans ce contexte, les déposants français obtiennent le meilleur taux de succès de tous les participants aux programmes d’Horizon 2020. Les résultats constatés en 2015 relatifs aux taux de participation et de coordination des opérateurs du programme dans le cadre des projets européens d’Horizon 2020 s’établissent en deçà des prévisions pour la participation et en ligne avec les prévisions pour la coordination, dans un contexte où l’évolution du programme-cadre en faveur de projets multi-acteurs positionnés plus en aval de la chaîne de l’innovation présente des difficultés pour la participation française. Afin d’améliorer cette participation française au PCRI, le ministère a commandité une « évaluation de politique publique » (EPP) sur ce sujet, permettant d’identifier les leviers et les mécanismes qui inciteront les organismes et les chercheurs à se mobiliser davantage. L’étude a été publiée en juillet 2016 et un plan d’actions visant à renforcer la participation des opérateurs dans Horizon 2020 est en cours d’élaboration par le ministère chargé de l’enseignement supérieur et de la recherche. S’agissant de la part des co-publications avec les pays de l'Union européenne (indicateur 3.3), elle continue de progresser.
 
@@ -8243,7 +8032,6 @@ Nombre de chercheurs de pays tiers accueillis temporairement : nombre de visas s
 Source des données : Taux de chercheurs étrangers dans les recrutements : EPST du programme. Nombre de chercheurs de pays tiers accueillis temporairement : données transmises par le Ministère de l’intérieur.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Observations méthodologiques : Taux de chercheurs étrangers dans les recrutements : le mode de calcul porte sur le flux, mettant en évidence l’évolution. Le périmètre actuel de l’indicateur est limité aux recrutements des chercheurs en EPST. Le périmètre de la population recrutée exclut les lauréats internes des concours des EPST. Le critère de la nationalité de la personne recrutée, seul critère observable, n’est pas entièrement satisfaisant : il inclut un chercheur étranger ayant fait sa thèse en France ; il exclut un français ayant fait sa thèse à l’étranger ou ayant fait sa thèse en France et un post-doc à l’étranger.
 
@@ -8276,12 +8064,10 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 La part des chercheurs étrangers recrutés au sein des EPST ou accueillis temporairement dans les laboratoires (indicateur 4.1) est en progression constante depuis plusieurs années et s’établit en 2016 à 32 %, soit une augmentation de deux points par rapport à la prévision initiale. En revanche, le nombre de chercheurs des pays tiers accueillis entre trois mois et un an au sein des laboratoires de recherche (1951) est en diminution de 11 % en comparaison du constat établi en 2015, ce qui tend à confirmer la nécessité de continuer à faciliter l’accueil des chercheurs étrangers. Des mesures ont été prises dans le cadre de la loi du 22 juillet 2013 sur l’enseignement supérieur et la recherche pour favoriser l’attractivité de la France vis-à-vis des chercheurs étrangers face à la concurrence internationale. Plus récemment, la loi du 7 mars 2016 sur le droit des étrangers en France vise notamment à améliorer l'accès et le séjour sur le territoire national des scientifiques hors Union Européenne.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 223 -->
 
 Elle instaure notamment le passeport « talents », titre de séjour valable jusqu’à quatre ans pour le chercheur étranger et sa famille, qui constitue le titre unique ouvert aux chercheurs étrangers. Cette mesure devrait faciliter à terme, les démarches des chercheurs étrangers souhaitant venir en France pour y développer un projet de recherche. Le décret n° 2016-1457 du 28 octobre 2016 mettant en œuvre la loi est encore trop récent pour mesurer son impact sur l’attractivité de la France. L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche à l’exception du CNES. En 2016, 18,5 % des co-publications des opérateurs du programme sont réalisées avec des partenaires des pays du Sud. Ce chiffre traduit une tendance générale positive dans la mesure où la part de ces co-publications a augmenté de 13,5 % depuis 2014 et que la cible fixée pour 2017 est d’ores et déjà atteinte. Cette tendance traduit l’effort des opérateurs pour orienter leurs activités vers des travaux impliquant davantage les partenaires des pays du Sud, pour développer des programmes inter-établissements, soutenir des équipes des pays du Sud, prendre en compte le triptyque formation-recherche-innovation et structurer leurs actions par des dispositifs de partenariat stabilisés dans la durée.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8322,7 +8108,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 225 -->
 
 <!-- tableau id=p225-t256 pages=225 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -8359,7 +8144,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8395,7 +8179,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 227 -->
 
 <!-- tableau id=p227-t256 pages=227 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -8429,7 +8212,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p228-t237 pages=228 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8464,7 +8246,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 229 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8518,7 +8299,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p230-t281 pages=230 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8537,7 +8317,6 @@ Elle instaure notamment le passeport « talents », titre de séjour valable jus
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 231 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -8561,7 +8340,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8612,7 +8390,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 233 -->
 
 Le montant des crédits inscrits au PLF a été minoré de 19,986 M€ suite au vote par l’Assemblée nationale de plusieurs amendements prévoyant, d’une part, un total de 20 M€ d’économies sur le projet ITER et d’autre part, l’attribution de 0,013 M€ au titre de la réserve parlementaire.
 
@@ -8655,7 +8432,6 @@ Des fonds de concours ont été rattachés par arrêtés en cours de gestion sur
 Par arrêté du 23 décembre 2016 a été annulé un trop perçu de fond de concours pour un montant de 60 520 € en AE et CP.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p234-t138 pages=234 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -8710,7 +8486,6 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 235 -->
 
 Le tableau ci-dessus présente les crédits CPER portés par l’action 1 (y compris collectivités d’outre-mer et contrat de plan interrégional État-régions – CPIER - Vallée de la Seine, impliquant la future région Normandie et l’Île-de-France qui émargent sur cette ligne de crédits). Ces crédits ont bénéficié en cours de gestion 2016 d’un dégel de réserve de précaution de 19,5 M€. La contribution au CPER apportée par les opérateurs du programme est mentionnée ci-dessous. Les enveloppes de crédits sont ouvertes en AE=CP même pour des opérations qui s’articulent essentiellement autour d’équipements scientifiques dont les AE ouvertes sont couvertes en CP de façon « glissante » sur une ou plusieurs années. Cela a pour effet un décalage par rapport à l’année d’ouverture des AE, dans le cas présent l’année 2016. Ce phénomène s’amplifie au cours de l’avancée des CPER, dans la mesure où les dispositifs atteignant leur rythme de croisière, les causes de différentiels entre AE et CP s’accumulent (retard d’opérations, glissement d’un exercice à l’autre des paiements…). Les opérations prévues pour le CPER 2007-2013 s’étant prolongées en 2014, des CP ont encore été exécutés en 2016 pour un montant de 0,2 M€ qui s’ajoutent à ceux figurant dans le tableau ci-dessus qui ne concerne que la génération des CPER 2015-2020.
 
@@ -8771,10 +8546,8 @@ Les investissements réalisés par l’État, les régions, les autres collectiv
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 237 -->
 
 <!-- tableau id=p237-t161 pages=237 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8810,7 +8583,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8821,7 +8593,6 @@ Il s’agit également de couverture en CP de marchés pluriannuels sur l’acti
 Concernant l’évaluation des CP à ouvrir en 2017 et au-delà pour la couverture d’AE engagées à fin 2016, le calcul s’appuie sur les hypothèses de décaissements fournies par l’ANR permettant une couverture des AE ouvertes et sur l’exécution des années précédentes pour les conventions CIFRE ou les CPER.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 239 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8867,7 +8638,6 @@ Concernant l’évaluation des CP à ouvrir en 2017 et au-delà pour la couvertu
 Les données d’exécution font apparaître des écarts importants entre les crédits inscrits en LFI 2016 sur les titres 3 et 6 et les crédits consommés. La nature et donc l’imputation des dépenses de l’action 1 « Pilotage et animation » est en effet un sujet récurrent de questionnement pour certains dispositifs, et depuis la fin de l’exercice 2013 les opérations de transfert direct au bénéfice des opérateurs (budgétés en titre 6) ont été requalifiées en complément de subvention pour charges de service public (exécutés en titre 3). Ces opérations de requalification expliquent l’essentiel des écarts à la LFI. De plus les crédits des équipements scientifiques rattachés au CPER (investissements) sont exécutés en T7 (dotation en capital) quand le bénéficiaire est un opérateur.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Par ailleurs, les consommations d’AE ont été minorées par des annulations d’engagements antérieurs au présent exercice pour un montant de 1,112 M€, les AE ainsi libérées n’étant pas pour autant rendues disponibles. De la même façon, le remboursement d’un trop perçu (0,705 M€) de l’Agence nationale de la recherche et de la technologie (ANRT) au titre de la gestion des CIFRE sont également venus minorer les consommations d’AE et CP, les crédits correspondants étant cependant, dans ce cas, rendus disponibles et ayant donc été consommés à nouveau sur l’exercice. Dans un souci de clarté, les consommations figurant ci-après résultent du bilan de programmation et d’exécution de la direction responsable de programme et rendent donc compte des consommations réelles sans tenir compte des minorations susmentionnées.
 
@@ -8876,7 +8646,6 @@ Par ailleurs, les consommations d’AE ont été minorées par des annulations d
 Instance stratégique pour la recherche Le Conseil stratégique de la recherche, remplaçant le HCST (Haut Conseil de la science et de la technologie), a été créé par la loi du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche. Il propose les grandes orientations de la stratégie nationale de recherche et participe à l'évaluation de leur mise en œuvre. En 2016, cette instance n’a encore pas été véritablement opérationnelle, la consommation de crédits n’est donc pas significative. Observatoire des sciences et des techniques (OST) du Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES) En 2015, le groupement d’intérêt public (GIP) a été dissout et ses missions reprises par le Haut conseil de l’évaluation de la recherche et de l’enseignement supérieur (HCERES) qui intègre désormais l’observatoire des sciences et des techniques. L’observatoire conçoit et produit des indicateurs sur la recherche et le développement et les met à disposition du système français de recherche et d’innovation. En 2016, l’OST du HCERES a bénéficié de 1,258 M€ en AE et 1,248 M€ en CP. Académie des technologies L'Académie des technologies est un établissement public administratif (EPA) de recherche créé dans le cadre de la loi de programme pour la recherche du 18 avril 2006. Elle éclaire le débat public par des propositions et des recommandations pour une meilleure exploitation des technologies, notamment émergentes. L’établissement est présenté au sein du volet « Opérateurs » des projets et rapports annuels de performance. Un montant de 1,298 M€ en AE et en CP lui a été versé en 2016 pour soutenir ses activités. Études Cette enveloppe regroupe les crédits d’études et d’enquêtes menées par la direction générale de la recherche et de l’innovation (analyses des besoins en recherche, identification des opportunités, évaluations des forces et faiblesses du système de recherche et des dispositifs de financement, définition d’ambitions stratégiques, comparaisons internationales, élaboration et calcul d’indicateurs). La dépense exécutée s’élève à 0,446 M€ en AE et 0,480 M€ en CP.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 241 -->
 
 SOUS-ACTION N° 2, ACTION EUROPEENNE ET INTERNATIONALE : 4,179 M€ EN AE ET 4,133 M€ EN CP Les opérations financées au titre de l’action européenne et internationale ont notamment été les suivantes, en CP :
 
@@ -8907,7 +8676,6 @@ Soutien aux programmes de recherche (équipement) dans le cadre des CPER En 2016
 - au financement par le fonds de concours « Transition numérique de l’État et modernisation de l’action publique » issu des Investissements d’avenir du projet Form@ter (0,250 M€).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les subventions récurrentes ont notamment concerné :
 
@@ -8938,7 +8706,6 @@ Les subventions récurrentes ont notamment concerné :
 Cette enveloppe intègre les crédits de fonctionnement des services du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche en charge de l’enseignement supérieur et de la recherche. Ils financent les dépenses de fonctionnement de l’administration centrale et des délégations régionales à la recherche et de la technologie (DRRT), les dépenses de communication et les frais de mission. Fonctionnement du site Descartes Les crédits de fonctionnement et de communication de l’administration centrale du ministère, pour les services en charge de l’enseignement supérieur et de la recherche, sont regroupés sur le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ». Ils financent les moyens nécessaires au fonctionnement du site Descartes (notamment : fluides, gardiennage, nettoyage, chauffage, électricité, etc.), les frais de bureautique (impression, routage, reprographie), les frais de déplacement des services (direction générale de la recherche et de l’innovation – DGRI –, direction générale de l’enseignement supérieur et l’insertion professionnelle – DGESIP –, service de la coordination des stratégies de l’enseignement supérieur et de la recherche commun à la DGESIP et à la DGRI) et du cabinet du Secrétaire d’État à l’enseignement supérieur et à la recherche. Ils ne comprennent pas les dépenses d’investissement, imputées sur le programme 214. Rapportés à l’effectif qu’accueille le site (soit 834 personnes), les crédits représentent, en 2016, environ 7 350 € par agent. Globalement, la dépense exécutée en 2016 pour le fonctionnement du site de la rue Descartes s’élève à 6,536 M€ en AE et 6,135 M€ en CP. Communication Ces dépenses s’élèvent à 2,611 M€ en AE et 2,550 M€ en CP. Elles ont couvert les besoins de fonctionnement interne au ministère (revue de presse, abonnements, veille documentaire…) avec un effort particulier sur l'évolution technologique des modes et des supports d’information et de communication, la poursuite du déploiement de ses stratégies numérique et de présence sur les réseaux sociaux. Ces dépenses ont également couvert les besoins en matière de communication sur les actions conduites par le ministère (campagnes de communication sur « Étudiants Entrepreneurs », « Fête de la science », « l'ARPE », « Les élections des représentants étudiants aux CA des Crous » « Le handicap tous concernés », des actions de promotion sur la vie étudiante ainsi que diverses opérations événementielles conduites en partenariat, comme les salons (les "Rendez-vous de l'emploi"  lors des Rencontres universités-entreprises, le « Salon de l’étudiant » , le « Salon des entrepreneurs ») ou pour le propre compte du ministère avec le plan de Simplification, le plan SHS, la remise de la stratégie sur les infrastructures de recherche,  la conférence "Regards croisés sur l'égalité femmes-hommes dans l'enseignement supérieur et la recherche",  la conférence Open Science, les Journées des arts et de la culture, le concours Erasmus+, le forum « Horizon 2020» ou encore la valorisation des deux volets du dispositif i-Lab (le concours national de création d'entreprises de technologies innovantes et le Prix Pepite). Délégations régionales à la recherche et à la technologie (DRRT) Le budget de fonctionnement des 26 DRRT permet de prendre en charge :
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 243 -->
 
 - les frais de transport et de déplacement (notamment pour les délégués des DOM et des TOM) ;
 
@@ -8971,7 +8738,6 @@ Les crédits d’intervention concernent le transfert de technologie s’inscriv
 Les dépenses couvertes sont principalement des dépenses de fonctionnement et d’investissement dans le cadre de la mission de service public (conseil, diagnostic) effectuée par les structures de diffusion technologique, qu’il s’agisse des Centres de ressources technologiques (CRT), des cellules de diffusion technologique, des plates-formes technologiques ou d’autres formes d’organisation permettant de favoriser le transfert entre la recherche publique et les PME. En 2016 les crédits consacrés à cette action ont été de 9,394 M€ en AE et 9,017 M€ en CP. Comme pour l’équipement scientifique, cette enveloppe a bénéficié d’un abondement en cours d’exercice, par dégel de réserve de précaution, afin de couvrir les engagements liés à la « rallonge » des CPER. Concours de création d’entreprises (iLab) Organisé dans toute la France, ce concours récompense et accompagne les meilleurs projets de création d'entreprises s'appuyant sur des technologies innovantes. Il permet de détecter, de faire émerger et de développer ces projets, qu'ils soient issus directement de la recherche publique ou le fruit d'initiatives privées, grâce à une aide financière et un accompagnement adapté. La dépense s’est élevée en 2016 à 11,629 M€ en AE et 12,466 M€ en CP. Un millésime de concours s’exécute sur plusieurs années et implique un besoin en CP sur la même durée. Soutien aux incubateurs Initiés en 1999, date de lancement des projets « Incubation et capital amorçage des entreprises technologiques », les incubateurs sont actuellement au nombre de 23 en activité, répartis sur l'ensemble du territoire. Les incubateurs sont financés par une subvention destinée à soutenir les activités d’incubation. Les dépenses d’intervention consacrées à ce dispositif se sont élevées en 2016 à 4,298 M€ en AE et 6,062 M€ en CP. Ce dispositif s’exécute sur plusieurs années et la modification récente du rythme de couverture en CP a amené un pic de consommation en 2015 et 2016. SOUS-ACTION N° 7, DISPOSITIFS D’AIDE AUX JEUNES SCIENTIFIQUES  : 52,566 M€ EN AE et 51,916 M€ EN CP Conventions industrielles de formation par la recherche (CIFRE)
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Une convention industrielle de formation par la recherche (CIFRE) a pour objet de cofinancer la formation d’un doctorant recruté par une structure du monde économique établie sur le territoire français. Celle-ci embauche le doctorant pour lui confier une mission de recherche s’inscrivant dans sa stratégie de R&D et qui servira de support à la préparation d’une thèse de doctorat. La mission confiée au doctorant s’inscrit dans le cadre d’une collaboration avec un laboratoire de recherche académique extérieur à l’employeur qui est chargé de l’encadrement scientifique du doctorant. Le doctorant est recruté en contrat à durée indéterminée ou en contrat à durée déterminée de 3 ans avec un salaire brut minimum annuel de 23 484 € (1 957 €/mois). La structure employeur reçoit une subvention de l’État de 14 000 € par an. La gestion de ce dispositif est confiée, par convention annuelle, à une association, l’Association nationale de la recherche et de la technologie (ANRT).
 
@@ -8986,7 +8752,6 @@ La convention annuelle conclue en 2016 avec l’ANRT s’est élevée à 52,566 
 Le nombre de demandes progresse de nouveau depuis deux ans (1 661 en 2016, soit une hausse de 8 % par rapport à 2015) et montre le grand intérêt, tant des entreprises que des jeunes diplômés, pour ce dispositif. Les entreprises ont besoin de « hauts potentiels » bénéficiant de la double culture spécifique aux doctorants CIFRE : académique et monde de l'entreprise. 1 377 nouvelles CIFRE ont été acceptées en 2015. Ce sont 15 % de doctorants CIFRE de plus qu’en 2010, tous domaines confondus, qui sont financés annuellement par ce dispositif. Accueil de chercheurs post-doctorants Le dispositif a été éteint au PLF 2016, conformément à ce qui était prévu.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 245 -->
 
 #### SOUS-ACTION N° 8, RENFORCEMENT DES LIENS ENTRE SCIENCE ET SOCIETE : 3,235 M€ EN AE ET 3,321 M€ EN CP
 
@@ -9021,7 +8786,6 @@ Le ministère a soutenu plusieurs opérations :
 - le soutien aux acteurs nationaux de la CST : association des musées et centres pour le développement de la culture scientifique, technique et industrielle (AMCSTI), association « Science et télévision » (AST), association « Arbre des connaissances », Collectif inter-associatif pour la réalisation d’activités scientifiques, techniques internationales (CIRASTI), Association française d’astronomie (AFA), Planète science, Association française des petits débrouillards (AFPD), Comité international des jeux mathématiques (CIJM), Association pour l’animation mathématique (ANIMAT), Association française pour l’avancement des sciences (AFAS), Noé conservation, association « Elles bougent » ou encore Alliance sciences et sociétés…
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p246-t162 pages=246 -->
 - **Titre** : ACTION N° 02 Agence nationale de la recherche
@@ -9064,7 +8828,6 @@ Les crédits finalement versés à l’ANR en 2016 au titre des dépenses d’in
 - au reversement de crédits issus du programme d’investissement d’avenir (PIA) pour 19,5 M€ (AE et CP).Ce redéploiement est sans impact budgétaire pour l’ANR et correspond à un jeu d’écriture comptable permettant le reversement de crédits issus du programme investissement d’avenir (PIA) afin qu’ils puissent être redéployés vers de nouvelles actions du PIA.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 247 -->
 
 <!-- tableau id=p247-t175 pages=247 -->
 - **Titre** : ACTION N° 11 Recherches interdisciplinaires et transversales
@@ -9120,7 +8883,6 @@ et à 57,926 M€ en CP :
 Des amendements majorants de 2 000 € les crédits de titre 6 de l’action 11 au titre de la réserve parlementaire a par ailleurs donné lieu en définitive à une consommation sur l’action 01.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p248-t162 pages=248 -->
 - **Titre** : ACTION N° 12 Diffusion, valorisation et transfert des connaissances et des technologies
@@ -9174,7 +8936,6 @@ et 149,007 M€ en CP :
 - BRGM : 15,281 M€, – CNRS : 44,226 M€, – CIRAD: 5,475 M€, – IFREMER: 4,494 M€,
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 249 -->
 
 - INED: 2,036 M€, – INRA: 14,856 M€, – INRIA : 16,992 M€, – INSERM: 14,843 M€, – IRD: 30,153 M€, – IRSTEA: 0,649 M€.
 
@@ -9216,14 +8977,12 @@ et à 233,418 M€ en CP :
 - CNRS : 118,439 M€, – CEA : 53,383 M€, – IFREMER : 43,395 M€, – INRIA : 0,300 M€, – IRD :4,800 M€, – IPEV : 13,100 M€.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’écart observé correspond au report sur 2016 du versement de CP 2015, intervenu sur la dotation du CNRS.
 
 Le détail des dépenses exécutées par les opérateurs, par TGIR et par nature, est retracé au tableau ci-dessous :
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 251 -->
 
 <!-- tableau id=p251-t149 pages=251 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9261,7 +9020,6 @@ Le montant des crédits votés en LFI 2016 à destination des opérateurs était
 - BRGM : 9,890 M€, – CEA : 11,706 M€, – CNRS : 321,833 M€, – CIRAD : 24,117 M€, – IFREMER : 31,462 M€, – INED : 5,906 M€, – IPEV : 0,947 M€, – INRA : 138,373 M€, – INRIA : 59,266 M€, – INSERM : 123,695 M€, – IRD : 43,932 M€, – IRSTEA : 8,865 M€.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les crédits finalement versés aux opérateurs en 2016 au titre des dépenses de fonctionnement s’élèvent à 668,889 M€ en AE :
 
@@ -9294,7 +9052,6 @@ Les écarts observés par rapport à la LFI correspondent :
 Le montant de 2,600 M€ en AE et en CP provient d’un redéploiement de la subvention du CIRAD permettant de financer certaines opérations d’investissements de l’opérateur tels que de l’équipement scientifique et informatique (1,5 M€) et des travaux de rénovation sur le site de Montpellier (1,100 M€).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 253 -->
 
 <!-- tableau id=p253-t162 pages=253 -->
 - **Titre** : ACTION N° 15 Recherches scientifiques et technologiques en sciences de la vie et de la santé
@@ -9330,7 +9087,6 @@ L’écart constaté sur le CNRS  s’explique par le décalage sur 2016 du vers
 L’écart observé sur la dotation à GENOPOLE correspond à l’application de la réserve de précaution (0,177 M€ AE=CP)
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p254-t138 pages=254 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9362,7 +9118,6 @@ Le montant des crédits votés en LFI 2016 à destination des fondations de rech
 Le montant des crédits votés en LFI 2016 sur l’action 16 du programme 172 était de 983,255 M€ en AE et en CP (dont 982,613 M€ positionnés sur le titre 3, catégorie 32, et 0,642 M€ sur le titre 6, catégorie 64).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 255 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9414,7 +9169,6 @@ Les écarts constatés s’expliquent par :
 - le redéploiement de crédits issus du programme investissement d’avenir (PIA) vers de nouvelles actions du PIA pour lesquelles le CEA est l’opérateur gestionnaire.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p256-t175 pages=256 -->
 - **Titre** : ACTION N° 17 Recherches scientifiques et technologiques dans le domaine de l'énergie
@@ -9447,7 +9201,6 @@ Le montant des crédits votés en LFI 2016 à destination des opérateurs était
 - BRGM : 0,643 M€, – CEA : 56,360 M€, – CIRAD : 4,041 M€, – CNRS : 267,225 M€,
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 257 -->
 
 - IFREMER : 2,033 M€, – INRA : 20,259 M€, – IRD : 1,797 M€, – IRSTEA :1,003 M€. L’écart constaté sur le CNRS s’explique par le décalage sur 2016 du versement de CP 2015. Un report sur 2017 de CP 2016 est également intervenu sur la dotation du CNRS.
 
@@ -9478,7 +9231,6 @@ Le montant des crédits votés à destination des organisations internationales 
 - à des appels à contribution des organisations internationales supérieurs de 98,003 M€ aux montants votés en LFI et donc couverts par un dégel de la réserve de précaution constituée au programme.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p258-t162 pages=258 -->
 - **Titre** : ACTION N° 18 Recherches scientifiques et technologiques dans le domaine de l'environnement
@@ -9512,7 +9264,6 @@ Les crédits finalement versés aux opérateurs en 2016 au titre des dépenses d
 - BRGM : 23,638 M€, – CEA : 28,180 M€, – CIRAD : 88,126 M€, – CNRS : 230,369 M€,
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 259 -->
 
 - IFREMER : 63,458 M€, – INRA : 467,978 M€, – IRD : 105,637 M€, – IRSTEA : 38,927 M€, – IPEV : 7,081 M€. Les écarts constatés s’expliquent par :
 
@@ -9550,7 +9301,6 @@ Le montant des crédits votés à destination des opérateurs s’élevait à 26
 Le montant des crédits voté en LFI 2016 sur l’action 19 du programme 172 était de 405,095 M€ en AE et en CP (dont 405,840 M€ positionnés sur le titre 3, catégorie 32, et 1,255 M€ sur le titre 6, catégorie 64).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -9583,7 +9333,6 @@ et à 388,507 M€ en CP :
 Le montant des crédits votés en LFI 2016 à destination du CEPREMAP était de 1,255 M€ (AE=CP). Les crédits finalement versés au CEPREMAP en 2016 s’élèvent à 1,155 M€ (AE=CP). Cet écart s’explique par l’application d’une réserve de précaution de 0,100 M€ (AE=CP) sur la dotation du CEPREMAP.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 261 -->
 
 ## OPÉRATEURS
 
@@ -9600,7 +9349,6 @@ Le montant des crédits votés en LFI 2016 à destination du CEPREMAP était de 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -9631,7 +9379,6 @@ Le montant des crédits votés en LFI 2016 à destination du CEPREMAP était de 
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 263 -->
 
 <!-- tableau id=p263-t138 pages=263 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -9654,7 +9401,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -9689,7 +9435,6 @@ Destiné à un plus large public, l’ouvrage Dix questions à … Pierre Feille
 Le séminaire annuel de l’Académie était consacré aux dynamiques entre innovation, croissance et emploi, en prolongement des travaux de la commission Recherche, technologies, innovation, emploi dont le rapport, Innovation ouverte et PME a été voté en décembre.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 265 -->
 
 Cette thématique nourrit également d’autres travaux en cours – notamment sur l’industrie du futur, les industries créatives – ainsi que des actions de sensibilisation autour de la formation professionnelle avec deux colloques organisés en 2016 et 2017 avec les acteurs académiques et industriels.
 
@@ -9729,7 +9474,6 @@ Le fonds de roulement au 31 décembre 2016 s’établit à 1 168 238,48 €.
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -9793,7 +9537,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 267 -->
 
 <!-- tableau id=p267-t175 pages=267 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9848,7 +9591,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p268-t126 pages=268 -->
 - **Unité** : (en milliers d’euros)
@@ -9897,7 +9639,6 @@ Concernant l’AAP 2016, le taux de sélection moyen est de 11,94 % sur l’inst
 Les engagements sur l’AAP s’élèvent à 457,6 M€ en 2016 contre 390,2 M€ en 2015, ce qui représente une hausse de +67,4 M€ (+17,3 %). Au total, 1 257 projets ont donné lieu à un financement en 2016 contre 1 049 en 2015 (+208 projets, +19,8 %).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 269 -->
 
 Les engagements sur le hors AAP s’élèvent en 2016 à 138,5 M€ d’AE contre 137,9 M€ en 2015. Le périmètre du hors AAP regroupe des opérations hors composantes (INCA, Recherche Technologique de Base et Préciput), mais aussi le financement des instituts Carnot issus de la composante 4.
 
@@ -9942,7 +9683,6 @@ La composante 4 « Impact Économique de la Recherche » représente 30,1 % des 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p270-t130 pages=270 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9991,7 +9731,6 @@ Avertissement
 Le compte financier (le comptable) intègre des écritures d’inventaires telles que les charges à payer, charges constatées d’avance qui ne sont pas des opérations budgétaires.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 271 -->
 
 <!-- tableau id=p271-t149 pages=271 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10046,7 +9785,6 @@ Ces recettes s’élèvent à 17,6 M€, en hausse de 2,1 M€ par rapport au BI
 - Des frais de gestion des Investissements d’Avenir prévus au BI à hauteur de 3,5 M€ et s’établissant à 3 M€.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Le total des dépenses 2016, toutes enveloppes confondues hors dotations et provisions, est de 627,8 M€ en autorisations d’engagement, en hausse de 12 % par rapport au BI et en augmentation +11,7 % par rapport à 2015. En crédits de paiement, le total des dépenses s’élève à 585,1 M€  en hausse de 1,4 % par rapport au BI  et de -14 % par rapport à 2015, essentiellement en raison de la baisse des dépenses d’intervention.
 
@@ -10084,7 +9822,6 @@ L’enveloppe d’investissement représente 1.3 M€ en autorisations d’engag
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 273 -->
 
 <!-- tableau id=p273-t126 pages=273 -->
 - **Unité** : (en milliers d’euros)
@@ -10145,7 +9882,6 @@ Dans le cadre du premier Programme d’investissements d’Avenir (PIA1), l’AN
 (1) Sur la base des conventions d’attribution signées du CGI. (2) Reprise des données figurant au PAP 2017. (3) Consommation de l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### Points marquants de l’activité de l’ANR relative à la gestion du programme « Investissements d’avenir »
 
@@ -10186,7 +9922,6 @@ Au plan international, de grands projets nouveaux ont été initiés, plus parti
 Enfin, le BRGM a cherché à inscrire l’ensemble de ses démarches d’ouverture à la société en signant le 09 décembre la Charte nationale d’ouverture à la société civile, conjointement à cinq autres organismes nationaux.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 275 -->
 
 <!-- tableau id=p275-t157 pages=275 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10240,7 +9975,6 @@ Le montant de la subvention pour charges de service public est stable par rappor
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p276-t130 pages=276 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10287,7 +10021,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 277 -->
 
 <!-- tableau id=p277-t148 pages=277 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10340,7 +10073,6 @@ Avertissement
 (1)  Somme des crédits encaissés / consommés par l’opérateur en 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### CEA - Commissariat à l'énergie atomique et aux énergies alternatives
 
@@ -10349,7 +10081,6 @@ COMPTE RENDU D'ACTIVITE SCIENTIFIQUE
 Le CEA a développé pour la technologie FDSOI (Fully depleted silicon on insulator), en partenariat avec STMicroelectronics, un ensemble complet de simulation visant à modéliser les principales étapes du procédé de fabrication puis le comportement électrique des composants. La simulation du procédé de fabrication et la simulation du comportement électrique des transistors FDSOI 14 nanomètres ont été étalonnées. Elles permettent de reproduire les caractérisations électriques dans les gammes de variation des principaux paramètres technologiques. Une équipe commune ST-CEA sur le site de Crolles a fait la démonstration des premiers petits circuits en technologie FDSOI 14 nm en concevant, réalisant et caractérisant des cellules de mémoires SRAM (static random acces memory). Un concept pionnier de génération de contraintes mécaniques dans les canaux des transistors CMOS a été démontré, qui permet au FDSOI de rester dans la course à la miniaturisation au-delà du nœud 10 nanomètres. Le CEA a développé de nouvelles fonctions clés pour de futurs systèmes de communication ultra basse consommation pour l’internet des objets. La technique particulièrement innovante consiste à traiter le signal en fonction de son comportement et non plus selon un mode échantillonné classique. La R&D a porté sur la conception, le développement et la fabrication d’un convertisseur analogique-numérique en technologie FDSOI 28nm. Cette fonction est essentielle pour une réception de signaux radiofréquence, elle est résistante aux brouilleurs dans un système toujours en veille et a été brevetée. Les performances exceptionnelles du convertisseur en termes d’efficacité énergétique ont permis d’obtenir une publication classée dans les 10 meilleures de la conférence VLSI’2015 (2 e conférence derrière l’ISSCC-International solid state circuits conference). Les calculateurs quantiques pourraient un jour résoudre des problèmes jusque-là hors de portée des calculateurs actuels, notamment pour les calculs dont la complexité réside dans la combinatoire. L’enjeu des travaux de R&D est l’évaluation du potentiel des technologies CMOS (complementary oxide semiconductor) pour le traitement de l’information quantique, et le premier objectif était de démontrer un quantum bit de spin dans une technologie FDSOI CMOS. Le CEA a réalisé en 2016 le premier quantum bit de trous dans la technologie nanowire sur SOI (slicon on insulator). Les dimensions de la zone active est de 15nm et le quantum bit est constitué de deux grilles en série de longueur de 30nm et éloignées l’une de l’autre d’environ 35nm. Le projet WEST (Tungsten W in steady state tokamak) a vu son aboutissement en 2016 après quatre années de travaux sur le tokamak Tore Supra. Les principales évolutions ont consisté dans les mises en place d’une couverture entièrement métallique principalement en tungstène (en remplacement des précédents composants en carbone) et d’une bobine de champ permettant de réaliser une configuration divertor similaire à ITER. Le premier plasma de WEST a été obtenu le 14 décembre 2016, démontrant le bon fonctionnement des sous-systèmes et concrétisant un jalon important du CEA. La préparation de la machine se poursuit pour réaliser une première campagne expérimentale au printemps 2017. De nouveaux équipements installés, en 2015, dans les plateformes pour la recherche médicale du CEA, ont produit des premiers résultats en 2016. Au SHFJ (service hospitalier Frédéric Joliot), l’imagerie couplée par résonance magnétique (IRM) et par émission de positrons (TEP) a été exploité pour des premières analyses cliniques dans le cadre de la prise en charge de patients atteints de cancer et de maladies vasculaires, d’une part, et d’enfants atteints d'épilepsie, d’autre part, et de proposer un protocole d’imagerie TEP-IRM optimisé pour les patients atteints de cancer du poumon. La plateforme Illumina X5 de séquençage à haut débit, installée au Centre national de génotypage a permis de réaliser un premier test grandeur nature et de générer 70 génomes complets de bonne qualité en quelques semaines.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 279 -->
 
 <!-- tableau id=p279-t144 pages=279 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10381,7 +10112,6 @@ Concernant le programme 172 :
 - l’écart constaté entre la LFI et la réalisation 2016 sur les transferts (+17 M€) s’analyse par la levée de réserve et le versement de subvention supplémentaire non prévue en LFI sur ITER (+7,9 M€) et sur les TGIR (+9,1 M€). Concernant le programme 190, l’écart constaté entre la LFI et la réalisation 2016 (-29,7 M€) s’analyse par des annulations de crédits disponibles (-13,8 M€) durant l’année et une levée partielle de la mise en réserve (réserve de 21,4 M€ et levée de +5,5 M€ soit -15,9 M€). Un montant de 0,15 M€ a été transféré à l’Institut international de l’énergie nucléaire (I2EN) en vertu d’une convention avec le CEA. La subvention réalisée au titre du programme 191 est conforme à la LFI, en nette diminution par rapport au montant versé en 2015.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -10430,7 +10160,6 @@ En regard d’un état prévisionnel intégrant les activités civiles et milita
 - 36,3 M€ au titre des TGIR financées sur titre 6, en hausse de +5,8 M€ par rapport à 2015 ;
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 281 -->
 
 - 463,3 M€ reçus de l’action 10 du programme 190, en diminution de -5,1 M€ par rapport à 2015 ;
 
@@ -10499,7 +10228,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -10544,7 +10272,6 @@ Par destination, les dépenses se répartissent entre :
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 283 -->
 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -10579,7 +10306,6 @@ L’année 2016 s’inscrit dans la continuité des actions programmées avec de
 Le chantier transversal Filières et Développement Durable a fait l’objet d’une animation et d’une capitalisation particulièrement dynamiques en 2016 avec deux points forts : un ouvrage de synthèse (Développement durable et filières tropicales, Bienabe et al, 2016) co-édité avec l’agence française de développement et les éditions Quae qui rend compte des mutations en cours au sein des filières agricoles tropicales au regard du développement durable ; et une conférence internationale organisée en décembre à Montpellier pour débattre du rôle des filières agricoles dans la mise en œuvre des objectifs du développement durable (ODD) tant au niveau global que local et renforcer les interfaces science-politique.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Les deux actions incitatives, CreSI (Créativité scientifique et Innovation) pour faciliter le développement et l’exploration d’idées nouvelles et ProPIS (Promouvoir les Projets Intégrés) pour  initier et accompagner le montage de grands projets ont été couronnées de succès dès leur premier lancement avec près de 50 projets ou idées proposés. Une douzaine a maintenant rejoint l’incubateur, outil d’accompagnement du Pacte de développement des ressources du Cirad. En Guadeloupe, suite au projet européen Epigénésis, le centre caribéen de recherche et de veille sur les maladies infectieuses animales et zoonotiques devient laboratoire de référence OIE pour la cowdriose, et laboratoire de diagnostic pour la Caraïbe pour l’Influenza aviaire et le virus de la fièvre du Nil Occidental.
 
@@ -10605,7 +10331,6 @@ En début 2016, le Cirad a été évalué. Le rapport du HCERES conforte la plac
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 285 -->
 
 La dotation nette du programme 172 affichée dans le budget initial s’élevait à 128,097 M€ (-2,266 M€ au titre de la mise en réserve) :
 
@@ -10662,7 +10387,6 @@ Par ailleurs, un complément de subvention de 14 000 € a été accordé au CIR
 Le compte de résultat est arrêté avec un montant de produits à 191,805 M€ et un volume de charges à 194,745 M€ présentant un résultat définitif de –2,940 M€ en ligne avec les prévisions du BR1.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Les produits, en diminution par rapport au BI (-6,6 M€, soit -3,3 %), représentent un montant total de 191,8 M€ qui se décomposent comme suit :
 
@@ -10713,7 +10437,6 @@ Les charges, en diminution par rapport au BI (-3,6 M€, soit -1,8 %), représen
 Les charges d’exploitation comprennent les charges de personnel et les charges de fonctionnement.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 287 -->
 
 Les charges de personnel, pour 127,4 M€, sont inférieures de 1,3 M€ par rapport aux prévisions, principalement dues :
 
@@ -10744,7 +10467,6 @@ Au tableau de financement, les ressources à hauteur de 10,8 M€ sont composée
 Les investissements réalisés s’élèvent à 10,7 M€ contre 8,6 M€ au BI. Ils se décomposent en 0,4 M€ d’immobilisations incorporelles, 4,4 M€ d’immobilisations corporelles et 5,9 M€ d’immobilisations financières. L’écart entre la prévision et la réalisation est principalement dû aux mouvements sur les immobilisations financières prévus à hauteur de 2 M€ initialement.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10793,7 +10515,6 @@ Avertissement
 L’écart entre le plafond d’emplois voté au BI et la réalisation (-4ETPT) s’explique notamment par un grand nombre de départs en retraite non prévus initialement. Hors plafond, la sous exécution provient essentiellement du décalage de recrutement des VSC dans les Doms qui devrait se réaliser dans le 1er quadrimestre 2017.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 289 -->
 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -10848,7 +10569,6 @@ En 2016, le CNRS a souhaité bénéficier d’une évaluation de ses activités 
 De fait, les indicateurs de bibliométrie montrent que dans chacun des secteurs disciplinaires ainsi qu’à l’interface ou en association entre plusieurs disciplines, les laboratoires liés au CNRS et partagés avec les établissements d’enseignement supérieur (unités mixtes de recherche) produisent des travaux nombreux et ayant un fort impact dans la communauté scientifique internationale : environ 43  000 publications scientifiques par an, dont près de 60 % issues de collaborations avec des chercheurs ou des équipes implantées à l’étranger. 30 % des quelque 300 chercheurs recrutés annuellement par le CNRS sont de nationalité étrangère. Ces deux données illustrent bien le rayonnement et l’attractivité du CNRS au sein des communautés scientifiques internationales.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### Une politique européenne et internationale très active
 
@@ -10881,7 +10601,6 @@ Dans le domaine des sciences du vivant,  les Journées nationales Innovation en 
 Enfin, en novembre 2016, le CNRS a lancé sa première revue d’information scientifique Carnets de science (vendue dans les Relay et les librairies) destinée au grand public afin de faire découvrir les coulisses de la recherche et donner un sens à la science.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 291 -->
 
 ### Des chercheurs CNRS à l’honneur
 
@@ -10928,7 +10647,6 @@ La subvention pour charges de service public (SCSP) relevant du programme 172 (s
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p292-t130 pages=292 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10986,7 +10704,6 @@ La subvention pour charges de service public (SCSP) relevant du programme 172 (s
 L'écart entre le budget initial 2016 et l'exécution finale porte principalement sur les opérations immobilières. Le montant des autorisations d'engagement indiqué en exécution 2016 (41.483 K€) ne comprend pas le réengagement technique de 78.073 K€ d'AE rendu nécessaire lors de la bascule opérée début 2016. S'agissant de la SCSP, l'écart entre le budget initial et l'exécution correspond à un décalage de versement de la SCSP 2016 dans les premiers jours de 2017.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 293 -->
 
 ### COMPTE-RENDU D’EXECUTION BUDGETAIRE
 
@@ -11017,7 +10734,6 @@ Le volet « dépenses » du budget exécuté se répartit :
 - Agrégat 3 (fonctions support) : 288,056 M€ en AE et 273,715 M€ en CP (8,5 % des dépenses budgétaires) La masse salariale limitative est exécutée à hauteur de 2 103,815 M€, elle représente 65,7 % des dépenses budgétaires totales pour 24 978,0 ETPT réalisés. La masse salariale indicative est arrêtée à 258,442 M€.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Les dépenses budgétaires de fonctionnement et d’investissement non programmé (808,173 M€) se répartissent entre :
 
@@ -11060,7 +10776,6 @@ Les principales dépenses budgétaires réalisées sur les opérations immobili�
 - Quaéro – Orsay (1,710 M€) – 2 100 m² : cette opération a pour but de créer un centre d’envergure européenne dans le domaine des sciences et technologies de la langue, s’appuyant sur les compétences développées au LIMSI depuis 30 ans au sein du département « Communication Homme-Machine » et plus particulièrement dans les groupes « Traitement du Langage Parlé » et « Informations, Langues Ecrites et
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 295 -->
 
 Signées ». Le chantier démarré fin 2015 s’est déroulé pendant toute l’année 2016. La fin des travaux est prévue au 4e trimestre 2017.
 
@@ -11102,7 +10817,6 @@ Signées ». Le chantier démarré fin 2015 s’est déroulé pendant toute l’
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p296-t148 pages=296 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11147,7 +10861,6 @@ L'année 2016 a été marquée par :
 - Le démarrage des activités du laboratoire ISTEM au sein des locaux du CRCT marquant la mise en service effective de ce Centre, avec les premiers programmes de recherche translationnelle (les lancements des essais cliniques de deux projets de greffe à partir de cellules souches embryonnaires sont prévus sur
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 297 -->
 
 2017-2018). Élargissement de l'offre du CRCT avec l'expertise scientifique et clinique d'Istem dans le domaine des cellules souches humaines en proposant l'accès à de nouvelles plates formes (Biocell, automate de criblage à haut débit, etc.),
 
@@ -11192,7 +10905,6 @@ L'année 2016 a été marquée par :
 - Signature de conventions de partenariat avec Gustave Roussy Transfert, Télécom & Management SudParis Entrepreneurs et Scientipôle Capital.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 - Les actions de communication et d'animations autour des plates-formes (séminaires technologiques, démonstrations d'équipements innovants, colloque annuel…),
 
@@ -11244,7 +10956,6 @@ L'année 2016 a été marquée par :
 La SCSP relevant du programme 172, affectée en totalité au compte de résultat s’élève à 2,822 M€, montant quasi similaire à celui de 2015.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 299 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -11293,7 +11004,6 @@ L’écart s’explique par deux opérations pris en compte au niveau du tableau
 - les remboursements de dettes financières : 600 000 euros.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11352,7 +11062,6 @@ Avertissement
 Personnel : L’écart constaté s’explique d’une part par un transfert de poste de charges sur l’activité du CERFE, pour laquelle un poste budgété en 2016 n’a pas été financé en salaire mais en prestation (par la société sous-traitante) et un deuxième recrutement pour le CERFE qui a été annulé. De plus, de manière globale, un certain nombre de recrutements ont été effectués avec un décalage de calendrier par rapport au prévisionnel, en raison de l’absence de candidatures. Il y a eu également quelques départs de personnel non prévus qui n’ont pas pu être remplacés dans leur  continuité.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 301 -->
 
 Il y a eu en 2016, 0,25 ETPT mis à disposition à titre gratuit auprès du GIP Genopole par un autre organisme (INSERM).
 
@@ -11393,7 +11102,6 @@ L’année écoulée a également été importante dans le domaine des infrastru
 Dans le domaine de l’appui aux politiques publiques (APP), 2016 aura vu une attention particulière au programme de collecte et d’analyse des données halieutiques, dans le cadre  de la politique commune de la pêche (PCP) avec la formalisation du plan de travail 2017-2019 auquel l’Ifremer apporte une contribution majeure, notamment sous forme de plus de deux cents jours de campagne à la mer.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 L’Ifremer a lancé une démarche en matière d’éthique. En effet, il se saisit de sujets souvent délicats, au point de rencontre entre connaissance, technologie, politique publique et attente de la société. Il a rejoint en 2015 le comité d’éthique mis en place par le Cirad et l’INRA, afin de partager les réflexions sur des enjeux souvent similaires. Par ailleurs,,dans le sillage des démarches lancées au plan national, l’Ifremer a élaboré sa charte de déontologie et mis en place une démarche interne de sensibilisation et d’accompagnement qui doivent permettre d’assurer encore mieux ses missions, dans le respect des valeurs essentielles de la pratique scientifique.
 
@@ -11442,7 +11150,6 @@ Les données relatives à la SCSP allouée au titre du programme 172 traduisent 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 303 -->
 
 <!-- tableau id=p303-t130 pages=303 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11475,7 +11182,6 @@ Après prise en compte du solde budgétaire et des opérations non budgétaires,
 En 2016, les ressources globales de l’Ifremer se sont élevées à 235,87 M€, et évoluent donc de –1,95 %  par rapport à la prévision 2016 (240,56 M€ après budget rectificatif). Hors opérations internes, ces ressources se sont élevées à 219,22 M€, ce qui traduit une évolution de +1,46 M€ (+0,67 %) entre l’évaluation des ressources potentielles en juin 2016 (date du budget rectificatif) et les ressources comptabilisées au 31 décembre. L’évolution des opérations internes. Même si ces opérations sont sans impact sur le résultat de l’exercice, l’écart entre les données prévisionnelles et exécutées appelle les explications suivantes : Prévu à hauteur de 22,5 M€, mais réalisé à hauteur de 14,56 M€, le poste opérations internes présente donc un écart significatif qui résulte pour l’essentiel de la modification du plan d'amortissement adopté en 2016, de décalages calendaires dans les « mises en service d’immobilisations» et du report de la vente du navire le Suroît.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 L’évolution des ressources consolidées hors opérations internes (+1,46 M€) résulte de la conjonction des données qui suivent :
 
@@ -11522,7 +11228,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 305 -->
 
 <!-- tableau id=p305-t149 pages=305 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11580,7 +11285,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 198
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p306-t126 pages=306 -->
 - **Unité** : (en milliers d’euros)
@@ -11635,7 +11339,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 198
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 307 -->
 
 ### IHEST - Institut des Hautes Etudes pour la Science et la Technologie
 
@@ -11672,7 +11375,6 @@ L’année 2016 a constitué le deuxième exercice pris en compte dans le contra
 - l’Institut National des Hautes Études pour la Sécurité et la Justice pour la période 2016-2018 (20/10/2016).
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 - Un accord cadre a été signé avec l’association ALLISS, le 30 décembre 2015 pour la période 2015-2018. Un avenant conclu le 28 janvier 2016 prévoit l’appui de l’IHEST à la production et à la diffusion d’un Livre Blanc Recherche Sciences Sociétés. Renforcement de la production éditoriale et de la diffusion de contenus
 
@@ -11705,7 +11407,6 @@ Les dépenses de fonctionnement s’élèvent à 1 143 381 € soit 56,17 % des 
 - Les frais de fonctionnement pour l’organisation du symposium des 10 ans, consacré au thème « Science en société : partager les utopies une reconstruction permanente » 27 670 € (2,42 %). Ils recouvrent la réalisation de l’événement d’une durée de deux jours (logistique, communication, valorisation éditoriale et multimédia, prise en charge de prestations techniques, rémunération d’intervenants , commande de notes de synthèse, animation, remboursement d’une partie du traitement de la chargé de recherche en charge de la coordination de la formation).
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 309 -->
 
 Le fonds de roulement correspond à 75 jours de dépenses de l’IHEST soit 2,6 mois de fonctionnement, charges de personnel comprises (contre 78 jours en 2015).
 
@@ -11757,7 +11458,6 @@ Le fonds de roulement correspond à 75 jours de dépenses de l’IHEST soit 2,6 
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11818,7 +11518,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 90 54
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 311 -->
 
 <!-- tableau id=p311-t150 pages=311 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11868,7 +11567,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 90 54
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### INED - Institut national d'études démographiques
 
@@ -11891,7 +11589,6 @@ La production scientifique se maintient à un niveau élevé (1,4 article par ch
 La dimension internationale de l’institut se manifeste sur plusieurs plans : 71 chercheurs étrangers participent à des projets Ined, 26 % des publications sont co-signées avec un chercheur étranger, mobilité entrante (67 accueils temporaires) et sortante (7 séjours de plus d’1 mois dont 2 de plus de 6 mois).
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 313 -->
 
 <!-- tableau id=p313-t157 pages=313 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11943,7 +11640,6 @@ Pour 2016, la dotation de l’État est en légère diminution (par rapport à 2
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### Les dépenses réalisées en 2016
 
@@ -11977,7 +11673,6 @@ Les réalisations relatives aux contrats et soutiens finalisés à l’activité
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 315 -->
 
 <!-- tableau id=p315-t134 pages=315 -->
 - **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -12027,7 +11722,6 @@ Les réalisations relatives aux contrats et soutiens finalisés à l’activité
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p316-t148 pages=316 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12078,7 +11772,6 @@ Les crédits reçus dans le cadre des investissement d’avenir concernent :
 - l’équipement d’excellence DIME-SHS (Données, Infrastructures et Méthode d’enquête en sciences humaines et sociales) par la fondation nationale de sciences politiques).
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 317 -->
 
 ### INRA - Institut national de la recherche agronomique
 
@@ -12110,7 +11803,6 @@ Par ailleurs, l’INRA s’est engagé dans le développement et la mise en œuv
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Considérées dans leur ensemble, les subventions pour charges de service public diminuent de 0,48 M€ par rapport au budget 2016, soit -0,1 %. Elles intègrent les mouvements suivants :
 
@@ -12167,7 +11859,6 @@ S’agissant de la subvention du ministère chargé de l’agriculture, celle-ci
 L’exercice 2016 a vu une nette diminution des charges (achats d’approvisionnement, autres charges de gestion courante) et produits d’exploitation (contrats de recherche, ventes et prestations de service, redevances de propriété, produits des colloques). Concernant le Personnel, l’effet de la revalorisation du point d’indice FP a impacté directement la pension civile. La baisse des effectifs vient pondérer l’effet de cette revalorisation sur les traitements ainsi que celui de la mise en œuvre du PPCR.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 319 -->
 
 La baisse des subventions d’investissement est liée à la diminution des aides versées par l’Union Européenne, des investissements d’avenir et des CPER (contrats plans État Régions).
 
@@ -12211,7 +11902,6 @@ Les évolutions entre le budget initial et l’exécution 2016 relatifs aux char
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p320-t150 pages=320 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12271,7 +11961,6 @@ Dans le tableau détaillant les opérations pour compte de tiers fourni à l’a
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 321 -->
 
 Le plafond des emplois a été globalement respecté par rapport à la prévision. La réalisation 2016 est inférieure de 199 ETPT à la réalisation 2015.
 
@@ -12300,7 +11989,6 @@ Sur le plan national, la stratégie de partenariat avec les universités et éco
 Plus de 4.500 publications Inria ont paru dans des revues et actes de conférences scientifiques internationales en 2016, qui sont maintenant toutes décrites sur l’archive ouverte HAL Inria, avec dans la grande majorité des cas un dépôt du texte intégral.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 En termes de partenariats industriels et de transfert technologique, l'activité a été intense, que ce soit au niveau des grands groupes (discussions avec Renault, Nokia, Safran, Samsung), des PME, ou des start-up avec 8 créations. Une action spécifique de sensibilisation et formation à l’entrepreneuriat et aux startups a été mise en place dans l’institut, ciblant particulièrement les 700 jeunes scientifiques qui quittent chaque année nos équipes (doctorants, post doctorants, ingénieurs de développement…).
 
@@ -12355,7 +12043,6 @@ Sur l’ensemble des dépenses, 132,039 M€ ont été consacrés aux activités
 L’effectif des personnels « sous plafond » a atteint 1 591 ETPT en 2016 pour une prévision au budget initial de 1 632 ETPT. Le plafond en ETP fixé en loi de finances étant pour sa part de 1 793 ETP. Les personnels « hors plafond » représentent 805 ETPT.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 323 -->
 
 Le solde d’exécution budgétaire est négatif : -5,173 M€. Ce solde négatif est moins important que celui prévisionnellement voté au BI 2016 à savoir -8,037 M€ ceci s’expliquant par un moindre niveau d’exécution des dépenses (masse salariale limitative et non limitative ainsi que sur les OIP) par rapport au niveau des recettes encaissées sur la période de 2016.
 
@@ -12409,7 +12096,6 @@ La subvention pour charges de service public a connu une variation de -0,3 % par
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 L’analyse du compte de résultat fait apparaître une variation en charge de 3,29 % entre le budget initial et le compte financier 2016 : d’une part, les charges de personnel ont baissé de 4,486 M€ liées à une diminution de 41 ETPT sous plafond et d’autre part, d’une augmentation de 12,641 M€ des charges de fonctionnement autre que les charges de personnel (avec une hausse des dotations aux amortissements).
 
@@ -12457,7 +12143,6 @@ Par conséquent, la perte est moindre que celle prévue au budget initial 2016.
 L’écart entre l’exécuté et le budget initial est relativement peu important, il porte principalement sur les contrats et soutiens finalisés à l’activité de recherche et de la capacité de l’institut à encaisser les recettes issues de ces contrats. Ce point sur le pilotage budgétaire des contrats de recherche est un élément structurant pour le budget d’Inria et les éléments de progrès tant d’un point de vue organisationnel, outil informatique et processus vont être lancés courant 2017.
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 325 -->
 
 <!-- tableau id=p325-t150 pages=325 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12513,7 +12198,6 @@ L’écart entre l’exécuté et le budget initial est relativement peu importa
 Emplois (ETPT) rémunérés par l’opérateur : Le plafond des emplois est respecté, avec une réalisation de 1591 ETPT sous plafond pour un maximum de 1793 ETPT fixé par la loi de finances. La variation, entre les réalisations 2015 et 2016, montre que la population chercheurs (titulaires et contractuels) connaît une progression de +1,3 % et celle des ITA baisse globalement de 2,9 %, conformément à la politique de maîtrise des effectifs support d’Inria.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Autres emplois (ETPT) en fonction dans l’opérateur : Les emplois mis à disposition par d’autres programmes ou d’autres collectivités ou organismes, se composent de délégations d’enseignants-chercheurs et de mises à disposition entrantes.
 
@@ -12536,7 +12220,6 @@ COMPTE-RENDU D’ACTIVITÉ SCIENTIFIQUE
 L’activité scientifique de l’Inserm pour 2016 s’inscrit dans un cadre renouvelé, composé du contrat d’objectifs 2016-2020, du décret statutaire modifié (publié au JO du 07 aout 2016), et de la première année de mise en œuvre du plan stratégique 2016-2020. Ce cadre participe à la réalisation des objectifs stratégiques et organisationnels de l’institut déclinés dans le plan stratégique 2016-2020, adopté par le CA le 3 décembre 2015, et dans le contrat d’objectifs 2016-2020, validé par le CA le 9 juin et signé le 11 juillet 2016. Ce dernier comporte 6 objectifs : soutenir une recherche intégrée et pluridisciplinaire et produire des connaissances au meilleur niveau ; soutenir le transfert de l’innovation en santé humaine sur le plan économique, clinique et sociétal ; renforcer la visibilité et la gestion des infrastructures ; promouvoir les parcours professionnels et l’attractivité ; contribuer à la stratégie scientifique des sites, optimiser les partenariats et simplifier la gestion au bénéfice de la recherche ; accroître le rôle de l’INSERM dans la construction de l’Espace européen de la recherche (ERA). En 2016, de nombreux partenariats ont également été noués avec le milieu associatif (789 nouveaux contrats en 2016 avec 201 associations et fédérations),les hôpitaux et les Centres de lutte contre le Cancer (CLCC), et les industriels comme Sanofi avec un accord conclu autour du traitement de l’hépatite B (HBV Cure Program). Enfin, une alliance stratégique a été conclue avec Dassault Système pour que l’Inserm, en s’appuyant sur la plateforme 3DEXPERIENCE de Dassault Systèmes, puisse mener ses programmes stratégiques de recherche biomédicale dans les domaines du vieillissement, de la lutte contre le cancer, de la génomique et de l’étude de la flore intestinale. En outre, l’INSERM participe activement aux volets recherche des plans nationaux de santé : cancer (avec la mise en œuvre des mesures du plan cancer 3, en coordination avec l’INCa), Alzheimer (via la Fondation de coopération scientifique pour la recherche sur la maladie d’Alzheimer et les maladies apparentées), maladies rares, obésité. Le Plan France Médecine Génomique 2025 a été remis le 22 juin 2016 au Premier ministre, par le président de l’Inserm. Ce plan ambitieux, piloté et soutenu par l’État, vise à positionner d'ici dix ans, la France dans le peloton de tête des grands pays engagés dans la médecine génomique. Concernant les investissements d’avenir, l’INSERM est impliqué dans les infrastructures nationales en biologie-santé (avec notamment la coordination des biobanques, du réseau de recherche clinique, du laboratoire P4 INSERM-Jean Mérieux à Lyon), dans les instituts hospitalo-universitaires, les cohortes, les Instituts de Recherche Technologique (IRT), démonstrateur pré-industriel et est étroitement associé aux projets portés par les universités (Initiatives d’excellence (IDEX), laboratoires d’excellence (LABEX)) dans les domaines concernant l’institut. A titre d’exemple, en 2016 l’Inserm a mis en place le premier RHU coordonné par l’Inserm, CARMMA (CARdiac & skeletal Muscle alteration in relation to Metabolic diseases and Ageing : role of Adipose Tissue), qui a pour objectif de mieux comprendre le rôle de la sénescence du tissu adipeux dans les comorbidités des pathologies métaboliques. Ce projet bénéficie de 9 M€ en provenance de l’ANR.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 327 -->
 
 L’Inserm poursuit son rôle de leader de la recherche biomédicale française et est reconnu au niveau mondial pour ses résultats en recherche dans le domaine de la santé et de la biologie santé. Ainsi, le classement Top 25 publié le 1er mars 2017 par Reuters/Clarivate qui porte sur « les 25 institutions publiques qui contribuent le plus à faire progresser la science et la technologie dans le monde » a relevé l’Inserm de la 10 e place à la 9e place en 2016. Ce classement est basé sur la mesure du volume et de l’impact des brevets et des publications scientifiques dans 600 organismes publics. Ce classement démontre à nouveau la très grande qualité de la production scientifique de l’Institut et vient renforcer la position de l’Inserm, avec sa filiale Inserm-Transfert, comme leader mondial dans le secteur de l’innovation en santé. Ainsi, en matière de valorisation, l’INSERM et sa filiale INSERM-Transfert participent activement aux projets de SATT (sociétés d’accélération du transfert de technologie) et au projet de CVT (consortium de valorisation thématique) proposé par Aviesan. Le portefeuille de brevets de l’INSERM compte 1 555 familles de brevets actives, 294 déclarations d’invention en 2016 et 168 nouveaux brevets déposés. En outre, l’Inserm encourage les jeunes projets à travers son fonds de maturation qui a aidé 44 projets en 2016.
 
@@ -12577,7 +12260,6 @@ La dotation arbitrée en LFI 2016 s’élevait à 618,5 M€. Elle a été abond
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p328-t130 pages=328 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -12614,7 +12296,6 @@ Les principales tendances observées par nature de dépenses sont les suivantes 
 - Recettes fléchées qui comprennent les contrats de recherche avec tiers publics ou privés, les subventions sur projet ou programme de recherche et le cofinancement des opérations immobilières et équipements : 217,7 M€. La subvention de l’État pour 2016 nette de mise en réserve s’élevait à 612,9 M€ et l’Inserm a perçu 604,9 M€, le complément étant intervenu début 2017. Les ressources propres représentent 239,7 M€, soit 23,4 % de l'ensemble des ressources. Par rapport au budget 2015, les prévisions de ressources propres diminuent nettement pour deux raisons principales : la clôture anticipée et la longue appropriation par les services financiers de la gestion des titres d’avances en recette.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 329 -->
 
 Les recettes contractuelles recouvrent principalement :
 
@@ -12658,7 +12339,6 @@ Les recettes contractuelles recouvrent principalement :
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p330-t114 pages=330 -->
 | Recettes (en milliers d’euros) | Budget initial 2016 | Compte financier (1) 2016 |
@@ -12722,7 +12402,6 @@ Le montant initial de la SCSP était de 608,4 M€ ; mais 8 M€ ont été vers�
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 331 -->
 
 Le contexte démographique pour les cinq prochaines années montre une volumétrie faible de départs des chercheurs comme des ingénieurs et techniciens, notamment pour les années 2016 à 2018. Pour faire face à cette situation, l’Inserm propose de lisser sur la période 2016-2020 les possibilités de recrutements sur la base de la moyenne des départs prévus, soit 60 chercheurs et 75 ingénieurs et techniciens.
 
@@ -12761,7 +12440,6 @@ La logistique dans les îles subantarctiques et le déroulement de certains prog
 La logistique en Arctique s’est déroulée sans encombre, à la satisfaction des responsables des programmes scientifiques.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Après le grand chantier de jouvence à mi-vie du navire océanographique Marion Dufresne en 2015, les campagnes océanographiques ont repris leur cours normal. L’année 2016 a été marquée par l’annonce puis la confirmation du passage du Marion Dufresne à l’opérateur Ifremer à compter du 1 er janvier 2018 pour les missions océanographiques, dans le cadre du regroupement de la flotte océanographique française.
 
@@ -12816,7 +12494,6 @@ Le montant de la SCSP s’élève à 20,630 M€ en 2016, en baisse de 3,8 % par
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 333 -->
 
 Concernant le compte de résultat La différence entre le budget initial et le compte financier tiennent notamment à la comptabilisation en charges et en produits des 2,521 M€ de contribution en nature du CNRS via les mises à disposition de personnel, ainsi que des écritures liées aux amortissements et provisions. Le résultat fortement bénéficiaire est lié à la constatation en comptabilité générale, conformément à la GBCP, de produits encaissés avant le 1er janvier 2016.
 
@@ -12864,7 +12541,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p334-t125 pages=334 -->
 - **Unité** : (en milliers d’euros)
@@ -12924,7 +12600,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 335 -->
 
 <!-- tableau id=p335-t148 pages=335 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12969,7 +12644,6 @@ La réalisation en ETPT correspond à 96 % de la prévision. Les embauches sont 
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 ### IRD - Institut de recherche pour le développement
 
@@ -12999,7 +12673,6 @@ Dans les domaines de la valorisation et d’innovation, 118 conventions de finan
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 337 -->
 
 La sous-réalisation constatée pour la SCSP à hauteur de 42 K€ correspond à une opération de débasage appliquée à chacun des membres du réseau informatique déployé par RENATER au regard de leur consommation réelle. Pour ce qui concerne les autres produits, la sous réalisation est liée à une moindre recette de 1,9 M€ sur contrats de recette, compensée partiellement par des produits calculés supérieurs au montant attendu sur l’exercice.
 
@@ -13048,7 +12721,6 @@ L’écart constaté en dépense de personnel (+1,56 M€ entre le réalisé et 
 S’agissant des charges de fonctionnement, la moindre réalisation de 3,35 M€ découle principalement de moindres dépenses sur contrats de recherche (que traduit par ailleurs la moindre recette  de 1,9 M€ précitée), ou encore la sous-utilisation du fonds d’amorçage mis en pour soutenir le financement des programmes et contrats de recherche (1,074 M€)
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p338-t138 pages=338 -->
 - **Titre** : COMPTE FINANCIER 2016 DE L’EPST
@@ -13105,7 +12777,6 @@ S’agissant des charges de fonctionnement, la moindre réalisation de 3,35 M€
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 339 -->
 
 <!-- tableau id=p339-t126 pages=339 -->
 - **Unité** : (en milliers d’euros)
@@ -13160,7 +12831,6 @@ Ces emplois ne sont pas comptabilisés dans les effectifs affichés ci-dessus. P
 (1) Sur la base des conventions d’attribution signées du CGI.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p340-t128 pages=340 -->
 - **Titre** : En tant que bénéficiaire final PIA 1 (en milliers d’euros)
@@ -13191,7 +12861,6 @@ Au niveau des unités de recherche, il faut noter :
 - La création de l’UMR Territoires (fusion de l’UMR Metafort et du CERAMAC). Par ailleurs, en 2016 Irstea a participé activement à la mission portail numérique pour l’agriculture. Les efforts menés en développement de partenariat, valorisation et transfert ont été reconnus par la re-labellisation Carnot 3 obtenue en 2016. Irstea est ainsi le seul EPST à être Institut Carnot depuis la première vague, sur l’ensemble de son périmètre d’activités.
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 341 -->
 
 <!-- tableau id=p341-t157 pages=341 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -13250,7 +12919,6 @@ La subvention pour charges de service public du programme 172 évolue en raison 
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 Le budget 2016 est le premier budget construit et exécuté au format GBCP ce qui limite l’analyse des évolutions comparées au budget 2015 et appelle à une analyse prudente des écarts.
 
@@ -13296,7 +12964,6 @@ Les SCSP de l’État s’élèvent à 80,53 M€ (contre 80,87 M€ en 2015). L
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2016 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 343 -->
 
 <!-- tableau id=p343-t230 pages=343 -->
 - **Titre** : (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
@@ -13346,7 +13013,6 @@ Elles se composent des :
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p344-t126 pages=344 -->
 - **Unité** : (en milliers d’euros)
@@ -13393,7 +13059,6 @@ La consommation du plafond d’ETPT est arrêtée à 922,5 contre 935,4 ETPT en 
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 345 -->
-<!-- entete-page: PROGRAMME 193 -->
 
 # Recherche spatiale
 
@@ -13410,7 +13075,6 @@ La consommation du plafond d’ETPT est arrêtée à 922,5 contre 935,4 ETPT en 
 <!-- /sommaire -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -13431,7 +13095,6 @@ L’État et le CNES ont mis en œuvre les orientations stratégiques fixées da
 - Mircrocarb, microsatellite d’observation du CO2 atmosphérique, projet sous leadership français. La résolution prise au CA de décembre fait l’objet de réserves à lever en 2017. Cette année 2016 a également vu les lancements des missions ExoMars 2016, Jason 3 et Microscope, et leur début d’exploitation scientifique. En soutien aux filières industrielles, un des principaux objectifs est de maintenir au meilleur niveau les compétences de l’industrie spatiale française et de développer sa compétitivité, afin que celle-ci soit en mesure de satisfaire avec efficience et durablement les besoins des utilisateurs nationaux (y compris pour les besoins régaliens) et européens, et de renforcer ses parts de marché à l’exportation, en particulier dans les domaines des services de lancement, des télécommunications et de l’observation de la Terre. L’industrie française dispose de grands atouts et occupe un rôle central dans l’activité spatiale européenne, la compétition sur ce terrain ayant renforcé son excellence et sa compétitivité. Ce positionnement s’est progressivement imposé comme un élément de la politique spatiale française et européenne, qui permet de disposer à moindres frais d’une industrie compétente et compétitive pour l’ensemble des programmes y compris institutionnels : ce sont les parts des marchés commerciaux conquises par l’industrie spatiale européenne qui contribuent à positionner l’Europe, dont la France (qui concentre l’essentiel des activités dans ce domaine) au premier rang des puissances spatiales. Mais ce modèle économique fortement exportateur recèle en lui-même ses propres menaces, avec une demande publique qui stagne, et une compétition accrue du fait des nouveaux entrants internationaux et du changement des modèles économiques, notamment aux États-Unis d’Amérique, ces concurrents étant le plus souvent largement soutenus par une commande publique inaccessible aux acteurs français. La compétition est également accrue en Europe du fait des politiques spatiales des États qui cherchent à promouvoir des champions nationaux et de l’harmonisation européenne qui peine à spécialiser les industries : beaucoup de fournisseurs européens sont en compétition sur les mêmes marchés très réduits, notamment pour les équipements. Concernant l’aval et les services, le marché des applications, pourtant stratégique pour la filière amont, peine à construire des modèles économiques viables. Dans ce contexte, les politiques industrielles mises en place visent à identifier les technologies et compétences clés, y compris de rupture, et à les développer au moyen des différents programmes de préparation du futur à disposition. Cette démarche se concrétise au travers de l’ensemble de la programmation du CNES, et en particulier par les priorités exprimées et partagées dans le cadre du COSPACE (feuilles de route technologiques et programmatiques de haut niveau, initiatives de structuration et d’accélération des secteurs avals...). En parallèle, le CNES a renforcé début
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Recherche spatiale Programme n° 193 347 -->
 
 2016 son potentiel en matière de prospective et d’analyse des innovations, avec la mise en place de la Direction de l’Innovation, des Applications et de la Science du CNES qui a vocation à mettre en œuvre ces priorités, tant pour la préparation de l’avenir que pour l’aide au développement du secteur aval. En 2016, dans le domaine des systèmes orbitaux, l’ensemble de cette démarche a conduit :
 
@@ -13452,7 +13115,6 @@ Dans le domaine des lanceurs, l’objectif de s’adapter aux évolutions consid
 Le CNES a par ailleurs été le promoteur de rencontres au niveau des chefs d’agences spatiales pour la préparation et la mise en œuvre du volet spatial des COP21 et 22. Le CNES et les autorités marocaines ont ainsi réuni fin 2016, en marge de la COP22, plusieurs chefs d’agence et ministres pour l’élaboration de la déclaration de Marrakech sur l’utilisation des moyens spatiaux dans la lutte contre le changement climatique. En complément des activités du CNES et de l’ESA, le programme 193 alimente également la contribution française à Eumetsat, par le biais d’un pilotage délégué à Météo-France avec la participation du MENESR. Les activités EUMESAT se sont focalisées en 2016 sur le développement des satellites en orbite géostationnaire Meteosat de troisième génération (l’imageur MTG-I et le sondeur MTG-S) et de la seconde génération de satellites polaires (orbite basse) EPS. Le calendrier des deux familles de satellites est tel que les fins des développements et les lancements vont se succéder à courts intervalles : lancements de MTG-I1 début 2021 et de MTG-S1 fin 2022, lancements d’EPS première génération (METOP-C) fin 2018 et d’EPS seconde génération fin 2021 et fin 2022. Par ailleurs le programme optionnel JASON-CS d’altimétrie océanographique, fortement soutenu par la France, devrait aboutir à un lancement en novembre 2020.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 L’ensemble de ces activités a conduit la demande de financement d’Eumetsat à plus que doubler son niveau entre 2014 et 2019. Sur une proposition d’Eutelsat fortement soutenue par la France, le Conseil d’Eumetsat a finalement voté fin 2016 la mise en place d’un mécanisme de lissage budgétaire qui permettra de limiter la contribution française dans les trois prochaines années à un plafond proche de 70 M€ (au lieu de 90 M€).
 
@@ -13476,7 +13138,6 @@ L’ensemble de ces activités a conduit la demande de financement d’Eumetsat 
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 349 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13500,7 +13161,6 @@ Commentaires techniques
 Mode de calcul : Sous-indicateurs « Part française des publications… » La part de publications des opérateurs du programme se calcule en divisant le « nombre de publications de référence internationale des opérateurs du programme » par le « nombre de publications de référence internationale de l'UE 28 » (part européenne), « du monde » (part mondiale) ou de l’espace « France-Allemagne-Royaume-Uni ». Sous-indicateur « Reconnaissance scientifique » La reconnaissance scientifique est exprimée par l’indice de citations à deux ans des publications françaises dans le domaine de la recherche spatiale. Cet indice pour une année n se calcule en divisant la « part mondiale de citations reçues à deux ans par les  publications des opérateurs du programme de l’année n » par « la part mondiale de publications des opérateurs du programme de l’année n ». Lorsque l’indice est supérieur (respectivement inférieur) à 1, les publications de la France ont un meilleur (respectivement moins bon) impact que l’impact moyen des publications du corpus (le monde). Tous les indicateurs sont calculés en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Par exemple, une publication qui a trois adresses différentes, 2 en France et une en Allemagne, contribuera à la production française à hauteur de 2/3 et à la production allemande à hauteur de 1/3. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, on adopte l’usage habituel en bibliométrie de calcul de l’indicateur en moyenne triennale glissante : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. Sources des données : Clarivate Analytics, Web of Science, indicateurs OST du HCERES Limites et biais connus : compte tenu de l’étroitesse du domaine défini et du petit nombre de publications repérées qui en découle, l’indicateur est caractérisé par une certaine instabilité qui doit conduire à une grande prudence d’interprétation des résultats. Deux ans est un laps de temps très court pour mesurer l’impact scientifique d'une publication. Ce délai permet d’avoir un indicateur pour une année relativement récente, mais ne permet pas de rendre compte de l’impact complet des publications. Une fenêtre de citation de 3 à 5 ans permettrait de mesurer plus précisément les impacts. Par construction, l’indice d’impact à 2 ans des publications d’une année donnée n’est constatable qu’avec un décalage de 2 ans. La dernière valeur constatée disponible au moment de la préparation du RAP de l’année n est donc celle de n-2. Toutefois, le passage à une moyenne triennale glissante permet d’indiquer dès le RAP de l’année n une valeur provisoire pour l’année n-1, calculée sur une base incomplète. C’est seulement au RAP de n+1 que peut être fournie la valeur pour l’année n-1, calculée en moyenne triennale glissante. Les indicateurs fournis pour les réalisations sont construits sur 80 % de la production annuelle réelle de l’année, en raison des mises à jour de la base qui se font sur une période de un ou deux ans pour chaque année. Il s’agit donc d’indicateurs semi-définitifs.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 1.2 Chiffre d'affaires à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
@@ -13521,7 +13181,6 @@ La donnée 2016 est provisoire et sera consolidée dans le PAP 2018. Sources des
 Indicateur 1.1 (Production scientifique) La production scientifique française (constatée en 2014, semi-définitive en 2015 et provisoire pour une partie de 2016) croît dans l’absolu, mais on constate une baisse de la part française relative dans la production mondiale. Cette tendance, constatée depuis 2012, est le résultat de la montée en puissance des pays émergents (Chine et Inde notamment). Il conviendra de vérifier que la poursuite de ces publications, la moisson de résultats de la mission Rosetta et les publications permises par les grandes missions comme GAIA (ESA) et par les satellites Sentinel (UE) permettent de consolider la position enviable de la production scientifique française. Il est à noter que les missions prises en compte sont largement internationales, en conséquence elles ne devraient pas changer sensiblement les ratios France/ autres pays. Il faut noter, la bonne tenue de l’indicateur de reconnaissance scientifique, qui se maintient à un très bon niveau, proche de la cible 2017. Indicateur 1.2 (Chiffre d’affaires à l’export) Les bons résultats constatés en 2014 et 2015 s’expliquent par la forte augmentation du chiffre d’affaires Arianespace et celle des ventes à l’export des satellites, notamment dans le domaine de la défense et des télécoms. La situation dans l’industrie des télécoms a été plus tendue en 2016 ; un ralentissement de la croissance du chiffre d’affaires pourrait être constaté à partir de 2017. Sur le marché des lancements, Arianespace a pu réaliser une excellente année 2016 avec onze lancements réussis, dont sept Ariane 5. Le ratio 2016 semble donc se confirmer à une valeur élevée (160 %), qui sera consolidée dans le PAP 2018. Un tel ratio montre la pertinence des politiques publiques de soutien institutionnel à l’industrie spatiale nationale tant sur les plans technique que programmatique et en termes d’infrastructures.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 351 -->
 
 ### OBJECTIF N° 2
 
@@ -13560,7 +13219,6 @@ Sources des données :Arianespace Mode de calcul : l’indicateur s’obtient en
 Le résultat 2016 (indicateur 2.1) est en croissance par rapport au résultat 2015. Le grand nombre de contrats signés par Arianespace est le reflet de la confiance accordée par les clients au lanceur Ariane (soixante-seize vols réussis d’affilée à fin 2016), de la flexibilité de l’offre grâce à la complémentarité de Vega, Soyouz et Ariane, et des difficultés rencontrées par son principal concurrent Space-X (américain) : l’explosion d’un lanceur Falcon 9 sur son pas de tir en septembre 2016 a pu renforcer les doutes de certains clients potentiels sur la fiabilité technique et calendaire de Space X. Ainsi, neuf contrats ont été signés en 2016 pour A5 ECA (sur quatorze accessibles) et six contrats de satellites non GTO représentant deux lancements Soyouz et deux lancements Vega.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Par ailleurs Arianespace a également bénéficié de l’appréciation du dollar par rapport à l’euro. L’ensemble a permis de maintenir des prix de vente plus élevés que la concurrence. On notera qu’onze lancements réussis ont été opérés en 2016 depuis le centre spatial guyanais (CSG), à savoir deux Vega, deux Soyouz et sept Ariane (dont le premier lancement Ariane 5 en orbite MEO). Ces résultats confirment l’excellente disponibilité opérationnelle et la qualité du centre spatial guyanais (CSG) ainsi que la réussite des équipes opérationnelles de l’industrie, d’Arianespace et du CNES. Le coût du kilogramme (indicateur 2.2) lancé augmente légèrement. L’augmentation par rapport à 2015 est due à deux lancements Ariane 5 ECA qui n’ont emporté qu’un satellite GTO chacun, les clients acceptant un prix plus important, et au premier lancement de satellites Galileo par Ariane 5. Les efforts industriels sur les cycles de production Ariane 5 et surtout l’arrivée future d’Ariane 6 devraient permettre d’obtenir progressivement une réduction significative.
 
@@ -13589,7 +13247,6 @@ Sources des données : CNES. Mode de calcul : pour chacun des trois sous-indicat
 Sur les dix projets phares du CNES (Bepi Columbo, Pharao, Venµs, CFOSAT, Merlin, IASI NG, CSO Musis, Taranis, Microscope et Argos – liste issue des projets présentés au CA), la maîtrise des coûts à achèvement est remarquable, avec une augmentation mieux contrôlée que par le passé, inférieure à 1 %. De même, le retard à achèvement moyen de six mois reste tout à fait dans les bonnes pratiques compte tenu de la complexité des programmes pris en compte.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 353 -->
 
 L’amélioration constatée en 2016 traduit la prise en compte de la notification de contrats de dépenses externes et de recettes (Eumetsat) du projet IASI-NG qui a réduit les marges d’incertitude budgétaire. Les prévisions prennent en compte la connaissance actuelle de la situation des projets ainsi que le remplacement de ceux qui sont parvenus à terme (ainsi Athena Fidus a été remplacé par Merlin, Microscope lancé en 2016 qui impactera l’indicateur en 2018). Il est à noter que l’évolution de la réglementation américaine ITAR (International Traffic in Arms Regulations) pèse sur cet indicateur, en rendant obligatoire le remplacement de certains composants dans des programmes scientifiques menés en coopération avec la Chine (CFOSAT en particulier), ce qui a entraîné un surcoût et des délais supplémentaires.
 
@@ -13618,7 +13275,6 @@ On note en 2016 la mise en exploitation de Jason 3. Les paramètres orbitaux de 
 Les revues d’exploitation de ces missions ont une nouvelle fois démontré la très grande satisfaction des utilisateurs, aussi bien pour la défense française (EMA et DGA) que pour le volet civil de Pléiades (notamment via la délégation de service public à Airbus D&S GEO-Intelligence, ex Spot Image).
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 4
 
@@ -13646,7 +13302,6 @@ Satellites de communication et navigation : la progression de cet indicateur ref
 S’agissant des satellites d’observation, le nombre de satellites ou d’instruments en orbite tend à se stabiliser. La bonne dynamique de construction de satellites et de charges utiles réalisés par l’industrie française se poursuit (quatre nouveaux satellites en orbite en 2016). Cependant, elle est compensée par le retrait de service du satellite SPOT 5 et de ses quatre charges utiles, ce qui explique le niveau de l’indicateur réalisé en 2016 inférieur aux prévisions du PAP 2017.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 355 -->
 
 ### OBJECTIF N° 5
 
@@ -13677,7 +13332,6 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 La réalisation du second sous-indicateur est supérieure à la cible mais inférieure à la réalisation 2015, principalement en raison de la montée en puissance d’autres États européens (Allemagne et Royaume-Uni) dans le financement des programmes en coopération. Cette évolution traduit un plus grand partage européen d’une activité spatiale devenue plus mature. La part française reste toutefois supérieure au ratio du PNB français en Europe. Le troisième sous-indicateur montre que la France participe (souvent avec un rôle clé) à la quasi-totalité (95 %) des programmes spatiaux européens, ceux menés par l’ESA comme ceux conduits en coopération bilatérale.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13710,7 +13364,6 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 357 -->
 
 <!-- tableau id=p357-t256 pages=357 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -13739,7 +13392,6 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -13790,7 +13442,6 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 359 -->
 
 <!-- tableau id=p359-t237 pages=359 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -13810,7 +13461,6 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 (*) y.c. FDC et ADP
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -13833,7 +13483,6 @@ La réalisation du second sous-indicateur est supérieure à la cible mais infé
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 361 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13880,7 +13529,6 @@ Le montant inscrit au projet de loi de finances (PLF) du programme 193 était de
 La loi de finances initiale (LFI) a donc inscrit un montant de 1 371 719 890 € en AE et CP au programme 193.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -13935,7 +13583,6 @@ Enfin, les besoins de l’ESA ont été couverts en totalité par un dégel de l
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 363 -->
 
 <!-- tableau id=p363-t161 pages=363 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -13971,7 +13618,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14013,7 +13659,6 @@ La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 
 Cet écart résulte du dégel en fin de gestion de 8,853 M€ allouée à l’action N° 01 (sur un total de 60,331 M€ correspondant au dégel total de la réserve de précaution de l’ESA).
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 365 -->
 
 <!-- tableau id=p365-t162 pages=365 -->
 - **Titre** : ACTION N° 02 Développement de la technologie spatiale au service de l'observation de la terre
@@ -14060,7 +13705,6 @@ La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -14108,7 +13752,6 @@ La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 367 -->
 
 Le montant des crédits votés en LFI était de 134,552 M€ en AE et CP sur l’action N° 04, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
@@ -14152,7 +13795,6 @@ La contribution française a été budgétée à hauteur de 754,143 M€ en LFI 
 Le montant des crédits votés en LFI était de 115,002 M€ en AE et CP sur l’action N° 05, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p368-t150 pages=368 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -14198,7 +13840,6 @@ Le montant des crédits votés en LFI était de 57,501 M€ en AE et CP sur l’
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 369 -->
 
 ### Contribution française
 
@@ -14236,7 +13877,6 @@ La contribution française a été appelée à hauteur de 63,137 M€ :
 La contribution appelée a été couverte par un transfert du programme 193 (action N° 07) pour un montant de 56,732 M€, compété par la mobilisation du fonds de roulement dont disposait la France auprès de l’organisation au 31 décembre 2015, soit 3,605 M€, le solde (2,800 M€) devant être couvert par Météo France sur son propre budget.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -14270,7 +13910,6 @@ Concernant les transferts, il s’agit des contributions françaises à l’agen
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 371 -->
 
 <!-- tableau id=p371-t138 pages=371 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -14293,7 +13932,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP -35
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -14336,7 +13974,6 @@ Schéma d’emplois 2016 en ETP -35
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 373 -->
 
 <!-- tableau id=p373-t130 pages=373 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -14385,7 +14022,6 @@ Au compte de résultat, le total des produits, soit 1 700,660 M€, se répartit
 - une hausse de 54,4 M€ du poste « autres produits » qui est liée d’une part à la perception sur l’exercice 2016 de l’échéance 2017 du produit de cession des titres d’Arianespace (+45 M€) et d’autre part à l’augmentation du montant comptabilisé en production immobilisée de 11,892 M€ à la suite de la prise en compte de la phase B du projet MICROCARB.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2016 -->
 
 2 – Le total des charges, à 1 664,244 M€ (+41,873 M€ soit +2,6 % par rapport au budget initial), se répartit entre :
 
@@ -14412,7 +14048,6 @@ En 2016, les dépenses exécutées au titre du PIA se sont élevées à 59,107 M
 Le CNES, gestionnaire du PIA, n’inscrit en subventions que la part des financements qui lui revient en tant que bénéficiaire final, et à hauteur des dépenses éligibles réalisées sur l’exercice. L’essentiel des encaissements reçus n’est donc comptabilisé qu’en comptes de tiers, conformément aux dispositions des conventions Etat-opérateurs qui instituent les actions du PIA.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 375 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -14461,7 +14096,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p376-t125 pages=376 -->
 - **Unité** : (en milliers d’euros)
@@ -14520,7 +14154,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 75 094 63 020
 Au compte financier, le tableau d’équilibre fait apparaître un prélèvement sur la trésorerie de 46,2 M€ (pour une prévision au dernier budget rectificatif de 67,8 M€). Ce décalage s’explique par une amélioration du solde budgétaire. En effet, les recettes comptabilisées au compte financier sont réalisées avec une plus-value de 16 M€ par rapport au dernier budget rectificatif. Elles correspondent à une augmentation des recettes propres du CNES générée pour l’essentiel par le produit de la vente des titres d’Arianespace, opération intégralement réalisée sur l’année 2016.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Recherche spatiale Programme n° 193 377 -->
 
 <!-- tableau id=p377-t162 pages=377 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14581,7 +14214,6 @@ La différence entre le prévisionnel et le réalisé des ETPT 2016 s’explique
 (1)  Somme des crédits encaissés / consommés par l’opérateur en 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 379 -->
-<!-- entete-page: PROGRAMME 190 -->
 
 # Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
@@ -14598,7 +14230,6 @@ La différence entre le prévisionnel et le réalisé des ETPT 2016 s’explique
 <!-- /sommaire -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -14621,7 +14252,6 @@ Les principales réalisations du CEA pour l’année 2016 sont listées ci-desso
 Dans le domaine du solaire, le CEA a notamment pour mission d’accompagner l’émergence d’une filière industrielle photovoltaïque réellement innovante et économiquement en rupture, qualifiée de premium. À ce titre, le CEA a généré un volume conséquent de cellules hétérojonctions au moyen de la plate-forme Labfab HET implantée à l’Institut National de l’Énergie Solaire (INES). Environ 100 000 cellules ont été produites avec un rendement moyen supérieur à 22 % par cellule solaire. De plus, dans le cadre du projet bilatéral avec le groupe Colas, le CEA a développé des modules pour une chaussée solaire évalués selon les tests les plus contraignants de la norme PV IEC 61215. Dans le domaine des batteries, le CEA a démontré la faisabilité de cellules lithium-soufre cylindriques rigides. Cette technologie encore amont a un fort potentiel, car elle est à faible coût (du fait de l’abondance de soufre), et a potentiellement la capacité de multiplier par trois l'autonomie des voitures électriques. Dans le domaine des réseaux en partenariat avec ALSTOM Grid/GE, le CEA a mis au point des stratégies de contrôle visant à améliorer l’usage de systèmes de stockage dans les réseaux électriques. Un des enjeux est de concevoir un contrôle qui maximise le revenu généré par le service fourni par le système, tout en maximisant ses performances.
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la RAPPORT ANNUEL DE PERFORMANCES mobilité durables Programme n° 190 381 -->
 
 S’agissant du nucléaire, les activités de recherche du CEA visent à :
 
@@ -14646,7 +14276,6 @@ Pour sa part, les thématiques de recherche du CSTB concernent notamment la perf
 Interlocuteur privilégié des pouvoirs publics, le CSTB mobilise également ses recherches au service des priorités gouvernementales. En 2015, l’État a initié trois nouveaux plans concernant le numérique, la qualité de la construction et l’amiante, dans lesquels le CSTB joue un rôle clé. Cette année, le CSTB a poursuivi son implication dans des projets R&D multi-partenariaux, qui associent acteurs publics et privés. Ainsi participe-t-il à l’Institut Efficacity, dédié à la transition énergétique des villes, qui réunit vingt-huit partenaires, industriels et chercheurs. Il est également engagé dans le développement des réseaux intelligents au travers de démonstrateurs Smart Grids en France et en Europe (projets H2020). L’activité à l’international représente en 2016 un tiers de la recherche contractuelle de l’Institut. Ce volume, en croissance, est notamment lié aux missions réalisées dans le secteur des grands ouvrages. Le CSTB exporte son savoir-faire en aérodynamique au service d’infrastructures élancées (ponts, tours).
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 La recherche de l’Institut national de l’environnement industriel et des risques (INERIS) comporte quant à elle une part importante de recherche appliquée, à l’écoute des besoins en appui aux politiques publiques, tout comme des besoins de la société et des industriels. Elle couvre des activités allant d’une recherche amont (comprendre et modéliser les mécanismes à l’origine des phénomènes dangereux) à une recherche finalisée (développer des outils et méthodes pour prévenir leur déclenchement et protéger les populations ou les milieux impactés). Elle s’appuie sur des moyens expérimentaux uniques (laboratoires, essais en grand ou in situ), de la modélisation et des enquêtes de terrain. L’activité de veille prospective visant à identifier les sujets émergents en termes de risques environnementaux a été renforcée. En 2016, les travaux de recherche se sont concentrés en particulier sur les thématiques structurant le nouveau contrat d'objectifs et de performance de l'INERIS pour la période 2016-2020 : transition énergétique et croissance verte, risques émergents ou liés au changement climatique, sites industriels et territoires, substances et milieux (eau, air, sol). Ainsi des recherches ont été menées sur la sécurité des batteries, la bio-raffinerie, le stockage souterrain d'énergie, les nanomatériaux, les perturbateurs endocriniens, la qualité de l'air... Parmi ces travaux, soulignons la modélisation 3D des SVOC (semi-volatiles), étape clé dans la formation des aérosols secondaires, dans le contexte de la prévision de la pollution atmosphérique, les travaux sur la connaissance des expositions pour différents contaminants de l'environnement (exposome), notamment pour les pesticides et les ondes électromagnétiques et l'analyse des poudres et des nanoparticules par LIBS (Laser Induced Breakdown Spectroscopy). En tant que faits marquants, deux unités mixtes de recherche associées à l'INERIS ont fait l'objet d'évaluations par le Haut Conseil de l'évaluation de la recherche et de l'enseignement supérieur (HCERES) : PERITOX en toxicologie prénatale avec l'Université de Picardie Jules Verne et SEBIO en éco-toxicologie avec les Universités de Reims et Le Havre Normandie. L’année 2016 a également vu l’achèvement du projet de recherche BATIRSUR, mené notamment avec ARCELOR et le Centre Technique Industriel de la Construction Métallique (CTICM). Ce projet a conduit à la production d’un guide relatif aux constructions neuves de bâtiments à structures et parois métalliques destinés à être exposés à des risques d’explosion en zone PPRT. Ces conclusions sont également susceptibles d’être utilisées pour des bâtiments éventuellement exposés à des actes de malveillance du même type.
 
@@ -14655,7 +14284,6 @@ La recherche de l’Institut national de l’environnement industriel et des ris
 Dans le domaine de l’aéronautique civile, le programme soutient des recherches à long terme, déterminantes pour les performances environnementales des appareils de nouvelle génération et pour la compétitivité de l’ensemble de la filière aéronautique française. En effet, l’industrie aéronautique se caractérisant par la longueur de ses cycles et l’intensité capitalistique des projets, le marché seul ne peut répondre aux besoins de financement des industriels pour les phases de recherche technologique et de développement. La priorité est donnée aux projets structurants, afin de poursuivre la mutation de la filière aéronautique, dont les entreprises d’équipementiers et fournisseurs deviennent de véritables partenaires techniques dotés de structures de recherche et développement.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la RAPPORT ANNUEL DE PERFORMANCES mobilité durables Programme n° 190 383 -->
 
 <!-- tableau id=p383-t194 pages=383 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -14678,7 +14306,6 @@ Dans le domaine de l’aéronautique civile, le programme soutient des recherche
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14723,7 +14350,6 @@ Mode de calcul : L'impact immédiat des opérateurs du programme se calcule en d
 Observations méthodologiques : Cet indicateur est harmonisé avec les autres programmes de la mission « Recherche et enseignement supérieur ».
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 385 -->
 
 Il permet de mesurer l’influence internationale des publications des opérateurs du programme. Les citations des publications de ces opérateurs par d'autres publications sont en effet considérées comme une indication fiable de l’impact des publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l' « utilité scientifique », au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche, et est utilisé comme tel dans les classements académiques internationaux. En effet la mesure d’une part de la production (cf. indicateur précédent) doit être complétée par un indicateur plus qualitatif afin de prendre en compte un éventuel biais « productiviste » de la part des chercheurs. NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important.
 
@@ -14772,7 +14398,6 @@ Commentaires techniques
 Source des données : Cet indicateur concerne les cinq établissements suivants : le CSTB, l’INERIS, l’IRSN, l’IFSTTAR et IFPEN. Il s’agit du montant annuel des contrats de recherche européens détenus rapporté aux recettes totales de recherche des établissements concernés. Seuls les contrats de recherche européens détenus dans le cadre des 7 eet 8e Programmes cadre de recherche et développement (PCRD) sont comptabilisés, les autres contrats de recherche européens ne sont pas pris en compte ici.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Mode de calcul : Numérateur : Produits totaux des contrats de recherche européens détenus par les établissements pour l’année N (subventions de recherche + part annuelle des contrats de recherche hors investissements). Dénominateur : recettes totales de recherche des établissements concernés hors investissements. Le mode de calcul de cet indicateur a été modifié en 2011. Il ne prend plus en compte la totalité des recettes des instituts de recherche, mais uniquement le total des recettes de recherche (contrats de recherche + subvention pour charges de service public). Les résultats des années antérieures ont été recalculés conformément à cette nouvelle définition.
 
@@ -14809,7 +14434,6 @@ En 2016, cet indicateur est stable par rapport à 2015, mais il s’établit en 
 - L’IFPEN participe actuellement à 12 projets Horizon 2020. En 2016, l’IFPEN a participé à 12 propositions dont 6 ont été acceptées, soit un taux de succès de 50 %. L’IFPEN avait affiché un taux de succès de 60 % en réponse aux appels à propositions 2014 et de 43 % en réponse aux appels à propositions 2015. À noter un nombre de dossiers déposés en croissance pour 2017, avec d’ores et déjà 15 dépôts. L’IFPEN participe à la construction de l’espace européen de la recherche dans les domaines de l’énergie et des transports et est engagé de longue date au sein de différentes structures, notamment des plateformes technologiques. En tant que membre de l’Alliance européenne sur la recherche en énergie (EERA), l’IFPEN contribue à la mise en œuvre du Plan-SET (Plan stratégique européen pour les technologies énergétiques). Il s’est également investi dans de nouveaux partenariats publics-privés, notamment dans les initiatives « Véhicules Verts » (EGVI) et « industries bio-sourcées » (BBI).
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 387 -->
 
 - Pour l’IRSN, les résultats 2016 s’inscrivent en cohérence avec ceux des années précédentes. Ces résultats traduisent, pour une large part, les orientations de l’IRSN retenues depuis plusieurs années et réaffirmées dans son contrat d’objectifs et de performance 2014-2018, visant à inscrire sa recherche dans les programmes et projets menés à l’échelle européenne, tenant compte de l’importance croissante accordée par l’UE au renforcement de la sûreté nucléaire et de la radioprotection. Au-delà de l'objectif affiché, l'IRSN tient à souligner que la variation d'une année sur l'autre peut naturellement découler du rythme des appels à projets et du déroulement des projets en cours.
 
@@ -14837,7 +14461,6 @@ En 2016, cet indicateur est stable par rapport à 2015, mais il s’établit en 
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -14862,7 +14485,6 @@ Sous-indicateurs 2.1.1 et 2.1.2 :
 - L'IRSN vise à déployer en matière de recherche une stratégie partenariale en recourant à des coopérations programmatiques ou thématiques aussi étendues que possible avec les universités et les organismes de recherche nationaux, avec les organismes homologues dans d'autres pays et, lorsque cela paraît utile, avec des industriels. Le déploiement de cette stratégie, dans le champ technique de la sûreté nucléaire et de la radioprotection, reste toutefois conditionné à la nature des thématiques et sujets abordés. Les résultats obtenus sur les deux sous-indicateurs s’inscrivent en cohérence avec les résultats des exercices précédents (en montant et en taux) et avec les engagements pris par l’institut dans son contrat d’objectifs et de performance.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 389 -->
 
 - Le CSTB observe la stabilité de l'activité de recherche sur contrats en 2016. La valeur de l’indicateur 2.1.1 s’établit à 51,2 %, majoré par l'effet de la diminution de la dotation de l'État. Comme annoncé l’an passé, l'activité de recherche collaborative décroît de 25 %, et la perspective reste peu prometteuse. En effet, aucun dossier n’est retenu à l'Agence nationale de la recherche en 2016 et le taux de réussite pour "Horizon 2020" est faible. L'année 2016 est marquée par une très forte augmentation de l’activité de recherche contractuelle (avec partenaires économiques) à +8.8 %. Il s’agit des premiers effets de la définition et la montée en puissance d'un plan d'actions commercial avec les business developers. Il est à noter qu’en 2016, le CSTB n’a pas été retenu pour le label Carnot ; cette perte de label le prive à terme de plus de 2 M€ de financement annuel de son activité de recherche amont.
 
@@ -14894,7 +14516,6 @@ Sous-indicateur 2.1.8 (financement des recherches sur les nouvelles technologies
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -14936,7 +14557,6 @@ Mode de calcul :
 - Changement de méthodologie pour IFPEN concernant la nature des données de base et les modalités de conservation des données.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 391 -->
 
 - Sous-indicateur 4.1.3 : depuis 2013, le périmètre de ce sous-indicateur évolue pour être en phase avec celui du sous-indicateur 4.1.4 relatif à IFPEN. Il mesure désormais, sur l’année écoulée, la somme des produits de prestations et de recherche collaborative réalisés dans le domaine des NTE avec des industriels et des redevances sur procédés et logiciels dans le domaine des NTE reçues des industriels.
 
@@ -14961,7 +14581,6 @@ Sous-indicateur 4.1.4 (ressources propres tirées de la valorisation de la reche
 Les ressources propres tirées de la valorisation de la recherche dans le domaine des NTE sont en diminution en 2016 par rapport à la clôture 2015 et la prévision 2016, en raison du transfert analytique vers le domaine hors NTE de deux programmes de R&I (Cycle de l’eau et Traitement des gaz acides) dans le cadre du COP 2016-2020 : ces deux programmes ont généré 4,6 M€ de produits en 2016 qui ne sont plus pris en compte dans le périmètre des NTE. Cette baisse des ressources propres NTE résultant de ce transfert analytique est partiellement compensée par la progression des produits sur l’activité transport dans un contexte économique favorable pour le secteur automobile (+0.9 M€).
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 5
 
@@ -14986,7 +14605,6 @@ Source des données : IRSN Une mesure annuelle de la satisfaction des clients in
 Sur les 986 livrables produits par l’IRSN à destination des autorités et des pouvoirs publics, 44 insatisfactions ont été exprimées de façon explicite ce qui, en application des modalités de calcul de l’indicateur, conduit à un taux de satisfaction de 95,5 %. Ce taux traduit un très bon niveau de satisfaction.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 393 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15051,10 +14669,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 395 -->
 
 <!-- tableau id=p395-t256 pages=395-396 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -15123,10 +14739,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 397 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15184,10 +14798,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 399 -->
 
 <!-- tableau id=p399-t256 pages=399-400 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -15251,10 +14863,8 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 401 -->
 
 <!-- tableau id=p401-t237 pages=401 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15289,7 +14899,6 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15330,7 +14939,6 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 403 -->
 
 <!-- tableau id=p403-t138 pages=403 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -15341,7 +14949,6 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15413,7 +15020,6 @@ Sur les 986 livrables produits par l’IRSN à destination des autorités et des
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 405 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -15440,7 +15046,6 @@ Les crédits en PLF 2016 ont été impactés par une annulation de crédits de 1
 La réserve parlementaire était constituée de 2 000 € sur l’action 10 et 20 500 € sur l’action 12. Les crédits ont également été augmentés par une mesure de périmètre de 321 M€ pour inclure le financement de l’ensemble des fonds dédiés à la couverture des charges nucléaires de long terme du CEA pour les installations en exploitation ou à l’arrêt au 31 décembre 2009 et aux opérations de démantèlement et assainissement en cours (amendement n°II-53).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -15483,7 +15088,6 @@ Les crédits mis en réserve (réserve initiale et surgel) ont fait l’objet de
 - le décret n° 2016-1652 du 2 décembre 2016 pour un montant en AE de 24 873 203 € et en CP de 25 335 490 €.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 407 -->
 
 <!-- tableau id=p407-t165 pages=407 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -15516,7 +15120,6 @@ Le Centre scientifique et technique du bâtiment (CSTB), non-qualifié « opéra
 Pour l'exécution 2016, les écarts en AE et CP s'expliquent par des REJB qui faussent la consommation en AE sous Chorus, d'une mauvaise imputation de la réserve parlementaire et de certains dossiers de recherche incitative sur Chorus.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p408-t161 pages=408 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -15552,7 +15155,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 409 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -15565,7 +15167,6 @@ En effet, en 2016, 1,3 M€ de restes à payer au titre de l’action 13 « Rech
 Les CP 2017 destinés à couvrir des engagements antérieurs à 2017 sont estimés à 344,16 M€, soit 17,4 % des CP ouverts en LFI 2017, réduisant le montant maximal des engagements non couverts au 31/12/2016 à 195,19 M€.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -15601,7 +15202,6 @@ Les activités de recherche du CEA dans ce domaine visent à développer et à a
 Dans le cadre de la construction de nouvelles installations nucléaires, le financement d'actifs dédiés au démantèlement futur de ces installations est assuré par l'action 10 de ce programme, tandis que le financement des opérations de démantèlement et d'assainissement des installations arrêtées ou en exploitation avant le 31 décembre 2009 relève de l’action 15.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 411 -->
 
 ### Nucléaire civil Consommation 2016 = 411,5 M€
 
@@ -15630,7 +15230,6 @@ Concernant la R&D sur les Réacteurs à neutrons rapides (RNR) sodium, l’anné
 Dans le cadre de la collaboration entre la France et le Japon, le CEA et JAEA développent une nouvelle version du code japonais de simulation SIMMER, du comportement des cœurs de réacteurs RNR-sodium en situations d’accidents graves. Cette nouvelle version doit permettre la simulation des options innovantes d’ASTRID telles que les dispositifs d’atténuation des conséquences de la fusion du cœur, et un calcul de l’ensemble de la séquence accidentelle. La pre - mière version opérationnelle du code SIMMER-V V1.A, a été diffusée par JAEA en juin 2016.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - 2e et 3e génération (18,7 M€)
 
@@ -15669,7 +15268,6 @@ Un deuxième lot de pastilles RNR type ASTRID (~300 pastilles) a été fabriqué
 Les études en soutien à l’ANDRA pour le projet CIGEO et le projet de stockage FAVL se sont poursuivies en 2016.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 413 -->
 
 - Études de scénarios (0,5 M€)
 
@@ -15710,7 +15308,6 @@ Le CENALT (CENtre d’Alerte aux Tsunamis) surveille les forts séismes et les t
 La partie de la subvention pour charges de service public d’IFP Énergies nouvelles (IFPEN) utilisée dans ce domaine s’est élevée à 26,4 M€ en 2016. La baisse des crédits utilisés par rapport au PAP s’explique principalement par le transfert vers les nouvelles technologies de l’énergie (NTE) de la totalité de la recherche fondamentale transverse dans le cadre du nouveau COP 2016 – 2020.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les activités d’FPEN dans ce domaine s'articulent autour de trois axes du COP 2016-2020 : la priorité stratégique « Hydrocarbures responsables », la formation et le soutien aux entreprises innovantes. Les produits de la commercialisation des innovations dans le domaine des hydrocarbures couvrent une grande partie du budget, avec un objectif de couverture totale à horizon 2020.
 
@@ -15747,7 +15344,6 @@ Les principales réalisations de l’année 2016 sont listées ci-dessous.
 Dans le domaine du solaire, le CEA a notamment pour mission d’accompagner l’émergence d’une filière industrielle photovoltaïque réellement innovante et économiquement en rupture, qualifiée de premium, et a, à ce titre, généré un volume conséquent de cellules hétérojonctions au moyen de la plateforme Labfab HET implantée à l’INES. Environ 100 000 cellules ont été produites avec un rendement moyen supérieur à 22 % par cellule solaire. De plus, dans le cadre du projet bilatéral avec Colas, le CEA a développé des modules pour une chaussée solaire évalués selon les tests les plus contraignants de la norme PV IEC 61215.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 415 -->
 
 Dans le domaine des batteries, le CEA a démontré la faisabilité de cellules lithium-soufre cylindriques rigides. Cette technologie encore amont a un fort potentiel, car elle est à faible coût (du fait de l’abondance de soufre), et a potentiellement la capacité de multiplier par trois l'autonomie des voitures électriques. Dans le domaine des réseaux en partenariat avec ALSTOM Grid/GE, le CEA a mis au point des stratégies de contrôle visant à améliorer l’usage de systèmes de stockage dans les réseaux électriques. Un des enjeux est de concevoir un contrôle qui maximise le revenu généré par le service fourni par le système, tout en maximisant ses performances.
 
@@ -15780,7 +15376,6 @@ IFPEN contribue à la démonstration et la mise en place de filières industriel
 Concernant FUTUROL, l’unité de prétraitement à échelle industrielle, implantée sur le site de Tereos de Bucy-le-Long (Aisne) a démarré. Elle permettra de valider les choix technologiques concernant le fractionnement de la matière première végétale.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Dans le domaine de la chimie biosourcée :
 
@@ -15816,7 +15411,6 @@ Le montant des crédits alloués au GIP Cisbio en 2016 est de 409 659 €
 L'État a souhaité mettre en place un dispositif visant à assurer la reprise, le traitement et le conditionnement de sources radioactives scellées usagées de haute activité (notamment le césium 137 et le cobalt 60) tant pour des raisons de protection de l'environnement que de sécurité. D'un point de vue opérationnel, ce dispositif repose sur le groupement d’intérêt public « SOURCES HA », créé en 2009 entre le CEA et la société CISBIO international. L'accompagnement de l'État dans ce domaine se justifie par des raisons d'intérêt général, inhérentes à des exigences environnementales et de santé publique.
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 417 -->
 
 <!-- tableau id=p417-t162 pages=417 -->
 - **Titre** : ACTION N° 11 Recherche dans le domaine des risques
@@ -15850,7 +15444,6 @@ En 2016, les travaux de recherche se sont concentrés en particulier sur les th�
 Parmi ces travaux, soulignons la modélisation 3D des SVOC (semi-volatiles), étape clé dans la formation des aérosols secondaires, dans le contexte de la prévision de la pollution atmosphérique, les travaux sur la connaissance des expositions pour différents contaminants de l'environnement (exposome), notamment pour les pesticides et les ondes électromagnétiques et l'analyse des poudres et des nanoparticules par LIBS (Laser Induced Breakdown Spectroscopy). En tant que faits marquants, deux unités mixtes de recherche associées à l'INERIS ont fait l'objet d'évaluations par le HCERES : PERITOX en toxicologie prénatale avec l'Université de Picardie Jules Verne et SEBIO en éco-toxicologie avec les Universités de Reims et du Havre-Normandie.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### IRSN (Institut de radioprotection et de sûreté nucléaire) Exécution 2016 : 163,9 M€ AE=CP
 
@@ -15873,7 +15466,6 @@ L’IRSN a poursuivi les investissements majeurs associés aux programmes PERFRO
 L’IRSN a également engagé en 2016 les travaux de rénovation du réseau de ventilation de la plate-forme expérimentale GALAXIE sur le site de Cadarache dans laquelle sera mené le programme d’intérêt commun avec Areva, sur l’étude de la mise en suspension de matières radioactives impliquant des feux de solvants. L’objectif de cette rénovation est d’accroître les capacités et l’attractivité des dispositifs expérimentaux, en améliorant la qualité des mesures, notamment celles du débit de ventilation, de la concentration et de la composition des gaz et aérosols transportés (CO2, CO, gaz imbrûlés, suies et simulants de particules radioactives qui seraient mises en suspension en cas de feu).
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 419 -->
 
 Parallèlement, parmi les programmes menés par l’Institut, il convient de noter la tenue en juin 2016 d’un séminaire international sur la rétention du corium en cuve en cas d’accident de fusion du cœur d’un réacteur nucléaire à eau, organisé conjointement par l’IRSN et le JRC (Joint Research Centre de la Commission européenne). Réunissant les principaux acteurs mondiaux de ce domaine – autorités de sûreté, organismes techniques de sûreté et industriels -, ce séminaire a permis de partager les connaissances et les points de vue des 130 participants représentant plus de 60 organismes issus de 20 pays. Il a permis de débattre des principales questions que pose spécifiquement la rétention du corium en cuve. Certaines de ces questions sont actuellement traitées dans le cadre du programme de recherche européen IVMR (In Vessel Melt Retention). Coordonné par l’IRSN, ce programme -d’une durée de 4 ans et réunissant 23 partenaires de 14 pays- vise à développer les connaissances et les outils de calcul permettant de dégager un consensus sur une méthodologie d’évaluation de l’efficacité des mesures de stabilisation et de rétention du corium dans la cuve d’un réacteur à eau.
 
@@ -15892,7 +15484,6 @@ Afin d’optimiser les doses reçues par les patients dans le cadre de l’utili
 En 2016, le programme pluridisciplinaire ROSIRIS, débuté en 2010, a été soumis à un processus d’évaluation. Ce programme a permis d’acquérir de nouvelles connaissances sur les mécanismes d’initiation et de progression des complications des radiothérapies. Ce programme couple la modélisation du dépôt d’énergie au sein de la molécule d’ADN avec des approches expérimentales dédiées. Cette approche pluridisciplinaire permettra de construire les réseaux d’interactions et d’identifier les acteurs importants des effets biologiques observés.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’IRSN a développé deux outils de mesure de la contamination corporelle interne répondant à des besoins jusqu’alors non couverts, pour lesquels il a déposé deux brevets en 2016. Ces outils permettent d’une part une meilleure mesure de la contamination thyroïdienne chez les enfants et d’autre part de réaliser, avec un dispositif portable, des mesures anthroporadiamétriques pour des personnes à mobilité réduite.
 
@@ -15931,7 +15522,6 @@ Le montant total des dépenses réalisées au titre de l’exercice 2016 s’él
 Les activités de l’IRSN en appui à l’ASN s’inscrivent, depuis plusieurs années, dans un contexte d’accroissement de la demande d’expertise avec notamment parmi les sujets les plus importants la mise en service du réacteur EPR, la prolongation de la durée d’exploitation des réacteurs de 900 MWe alors que va débuter leur quatrième visite décennale, la mise en œuvre de l’ensemble des modifications matérielles sur les 58 réacteurs en exploitation prescrites dans le cadre du renforcement de la sûreté suite à l’accident de Fukushima et la généralisation des réexamens de sûreté à l’ensemble des installations du cycle du combustible à laquelle est associée une échéance réglementaire fixée à 2017 (échéance qui s’impose à l’exploitant).
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 421 -->
 
 À ces activités prioritaires d’expertise, s’ajoutent les travaux récurrents menés par l’Institut au titre de son appui à l’ASN tels que le suivi en exploitation des installations, l’analyse du retour d’expérience, les instructions techniques liées à la mise en œuvre des modifications matérielles ou de référentiel d’exploitation des installations, l’examen des régimes dérogatoires ou des situations incidentelles et l’appui à l’inspection.
 
@@ -15966,7 +15556,6 @@ D’autres actions d’expertise ont été poursuivies en 2016, notamment celle 
 L’activité d’appui et de concours techniques au HFDS du MEEM pour ce qui concerne la protection et le contrôle des matières nucléaires, de leurs installations et de leur transport a mobilisé l’IRSN sur l’expertise des dossiers transmis par les opérateurs dans le cadre du processus de mise en conformité de leurs installations à la réglementation applicable (décret PCMNIT et ses arrêtés d’application). Dans ce cadre, l’IRSN a réalisé l’instruction des modifications les plus importantes qui concernent notamment la mise en place de nouveaux moyens de surveillance des établissements et le renforcement de certaines dispositions de protection d’accès aux installations. Par ailleurs, l’examen du dossier de sécurité de l’EPR, dans le cadre du processus d’autorisation de mise en service, a été poursuivi.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Dans le domaine de la sécurité des transports de matières nucléaires, l’IRSN a mis en service au 1 er janvier 2016, une nouvelle application dénommée Mazarine, lui permettant d’assurer ses missions du suivi et de protection contre les menaces pour ces transports.
 
@@ -16001,7 +15590,6 @@ Cette action correspond au soutien financier de l’État aux activités de rech
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 423 -->
 
 ### IFSTTAR (Institut français des sciences et technologies des transports, de l'aménagement et des réseaux) : Exécution 2016 : 83,5 M€ AE=CP
 
@@ -16036,7 +15624,6 @@ Un nouvel enjeu pour les gestionnaires d’infrastructures va bientôt être l�
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p424-t150 pages=424 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -16070,7 +15657,6 @@ Cette action a pour but de favoriser la recherche dans le développement et la m
 L’intervention du ministère de l’environnement prend la forme d’une animation de programmes ministériels et interministériels de recherche et du soutien financier de nouveaux projets jusqu’en 2014, généralement sur une durée pouvant aller jusqu’à 6 ans, ce qui explique le décalage dans le temps entre autorisations d’engagement (ramenées à zéro à partir de 2015 pour les sous-actions 04 à 10) et crédits de paiement.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 425 -->
 
 Cette action continue de financer en 2016 l’Agence nationale de sécurité sanitaire de l’alimentation de l’environnement et du travail (Anses) qui lance des appels à projets dans le cadre du Programme national de recherche Environnement-Santé-Travail (PNREST). Le financement de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) a été ramené à zéro depuis l’année 2015.
 
@@ -16108,7 +15694,6 @@ En 2016, les crédits des programmes de recherche incitative ont servi à financ
 - -la réalisation, l’édition ou l’achat d’ouvrages d’évaluation ou de synthèse.
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p426-t150 pages=426 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -16144,7 +15729,6 @@ Au titre de la participation au financement du soutien au développement de l’
 Cette opération a été permise par l’arrêté du 21 décembre 2016 portant ouverture de crédits de fonds de concours : 270 M€ en AE (et 0 € en CP) (NOR : ECFB1637209A).
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 427 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16199,7 +15783,6 @@ Le programme de recherche 2016 a pris en compte les travaux précédemment lanc�
 Les dépenses d’opérations financières de l’action ont exclusivement pris la forme d’avances récupérables au profit du développement d’aéronefs et d’équipements aéronautiques, notamment un soutien direct de 30 M€ en AE (0 M€ en CP) à Airbus pour l’A350. Ce montant provient du fonds de concours créé pour le financement de l’avance récupérable pour le soutien au programme Airbus A350 à partir des crédits du Programme d’investissements d’avenir.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p428-t175 pages=428 -->
 - **Titre** : ACTION N° 15 Charges nucléaires de long terme des installations du CEA
@@ -16239,7 +15822,6 @@ Les opérations se sont poursuivies en 2016. Elles concernent entre autres :
 Concernant la gestion des colis de déchets et stockages, le CEA contribue au financement du stockage profond CIGEO, réalise des programmes internes de R&D et poursuit ses travaux d’investissement (entreposage DIADEM, rénovation et aménagement de la STEL de Marcoule).
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 429 -->
 
 ## OPÉRATEURS
 
@@ -16281,7 +15863,6 @@ Concernant la gestion des colis de déchets et stockages, le CEA contribue au fi
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p430-t138 pages=430 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -16304,7 +15885,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP -67 -67
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 431 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -16332,7 +15912,6 @@ L'ANSES est rattaché à titre principal au programme 206 « Sécurité et quali
 Au titre du programme 190, l'ANSES a perçu en 2016 une subvention pour charge de service public dans le cadre du programme national de recherche Environnement-santé-travail (PNR EST) d’un montant de 1,5 M€. Comme chaque année, l’ANSES a lancé en 2016 un nouvel appel à projet qui a permis de financer 10 nouveaux projets dont les travaux concernent plus particulièrement les domaines suivants : nuisances sonores, agents chimiques et polluants émergents (perturbateurs endocriniens, pesticides,…), nanoparticules et fibres, agents biologiques et lutte antivectorielle, air, effets du changement climatique, approches sciences humaines et sociales.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p432-t148 pages=432 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16371,7 +15950,6 @@ Le programme 190 assure également le financement (740 M€) des installations e
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 172 / Recherches scientifiques et technologiques pluridisciplinaires .
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 433 -->
 
 ### IFPEN - Institut français du pétrole et des énergies nouvelles
 
@@ -16427,7 +16005,6 @@ Le programme 190 assure également le financement (740 M€) des installations e
 Les recettes issues de la subvention pour charge de service public figurent au budget initial 2016 de l’établissement en prenant en compte la mise en réserve.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 La hausse des amortissements et provisions entre la clôture 2016 et le budget s’explique principalement par les provisions financières comptabilisées en clôture et non prévues en budget 2016 concernant la dépréciation des titres CGG à hauteur de 9,6 M€.
 
@@ -16476,7 +16053,6 @@ Les dépenses d’investissement comprennent 8,8 M€ de production immobilisée
 Le total général de dépenses est présenté hors amortissements et provisions.
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 435 -->
 
 <!-- tableau id=p435-t148 pages=435 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16525,7 +16101,6 @@ Les crédits reçus en 2016 concernent principalement des projets soutenus par l
 (1)  Somme des crédits encaissés / consommés par l’opérateur en 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 ### IFSTTAR - Institut français des sciences et technologies des transports, de l’aménagement et des réseaux
 
@@ -16581,7 +16156,6 @@ Les crédits reçus en 2016 concernent principalement des projets soutenus par l
 (1) soumis à certification du commissaire aux comptes
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 437 -->
 
 <!-- tableau id=p437-t138 pages=437 -->
 - **Titre** : COMPTE FINANCIER 2016 DE L’EPST
@@ -16635,7 +16209,6 @@ Le budget initial de l'Ifsttar a été présenté avec un solde budgétaire à l
 - 2,4 M€ de factures adressées aux bailleurs et clients au dernier trimestre, qui apparaissent bien dans l'outil comptable, mais qui n'ayant pas été encaissées sur l'exercice 2016, ne sont pas comptabilisées dans l'exercice 2016.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 #### Recettes
 
@@ -16685,7 +16258,6 @@ Le portefeuille 2015 comportait 295 contrats pour un montant de 16,9 M€ contre
 Le prélèvement sur trésorerie correspond à la somme du prélèvement sur trésorerie fléchée et du prélèvement sur trésorerie non fléchée.
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 439 -->
 
 <!-- tableau id=p439-t162 pages=439 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16726,7 +16298,6 @@ Une présentation détaillée des actions de recherche menées en 2016 par l’I
 En 2016, l’INERIS a reçu une subvention pour charges de service public du programme 190 de 6 087 k€, soit 286 k€ de moins que le montant LFI (6 373 k€).
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p440-t148 pages=440 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16769,7 +16340,6 @@ La subvention pour charges de service public du programme P190 s’élève à 16
 Le transfert en provenance du P217, destiné à contribuer au remboursement des frais de mission engagés à l'occasion des inspections par les personnels de l'IRSN désignés par la Ministre de l'écologie en qualité d'agents en charge des contrôles relatifs à la sécurité des matières nucléaires, de leurs installations et de leurs transports, n'est pas réalisé en raison de discussions en cours sur l’évolution du mode de financement de cette action. En conséquence sur l'année 2016, les dépenses réalisées à ce titre ont été financées par le P190.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 441 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -16816,7 +16386,6 @@ Depuis l’exercice 2014, les comptes de l’Institut font l’objet d’une cer
 Le résultat de l’exercice 2016 est une perte de 6,4 M€ pour une prévision de bénéfice lors du Budget Initial (BI) de 2,9 M€ soit un écart de -9,3 M€ dont +5,8 M€ d’augmentation des produits et -15,1 M€ d’augmentation des charges.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 ### Produits
 
@@ -16861,7 +16430,6 @@ Les emplois sont exécutés pour 23,5 M€ et sont composés :
 L’ensemble fait varier le fonds de roulement de -9,3 M€, contre la prévision d’un prélèvement de -10 M€ au budget initial 2016.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 443 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -16918,7 +16486,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p444-t125 pages=444 -->
 - **Unité** : (en milliers d’euros)
@@ -16980,7 +16547,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 11 526 38 073
 Le prélèvement sur trésorerie correspond à la somme du prélèvement sur trésorerie fléchée et du prélèvement sur trésorerie non fléchée.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2016 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 445 -->
 
 <!-- tableau id=p445-t148 pages=445 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -17021,7 +16587,6 @@ En 2015 et 2016, l’IRSN a légèrement dépassé le nombre d’emplois qu’il
 (1)  Somme des crédits encaissés / consommés par l’opérateur de 2010 à 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 447 -->
-<!-- entete-page: PROGRAMME 192 -->
 
 # Recherche et enseignement supérieur en matière économique et industrielle
 
@@ -17038,7 +16603,6 @@ En 2015 et 2016, l’IRSN a légèrement dépassé le nombre d’emplois qu’il
 <!-- /sommaire -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -17067,7 +16631,6 @@ En 2016, le gouvernement a poursuivi la phase 3 de la politique des pôles de co
 Au cours des quatre premières années de la phase 3, le Fonds a soutenu 508 projets à hauteur de 377 M€, ce financement ayant été complété par les cofinancements des collectivités territoriales s’élevant à 329 M€. Ces financements publics ont permis l’apport de financements privés (978 M€) pour une assiette globale de dépenses de R&D de 1 684 M€. Les entreprises constituent les deux tiers des partenaires des projets soutenus par le FUI, tandis que les organismes de recherche ou de formation en représentent un tiers. Les PME bénéficient de plus de 40 % des financements accordés.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle RAPPORT ANNUEL DE PERFORMANCES Programme n° 192 449 -->
 
 Une évaluation individuelle des pôles, réalisée en 2016 par un cabinet d’études indépendant, a eu pour but d’analyser les performances de chaque pôle sur la première partie de la phase 3 (2013-2015). Elle montre que la grande majorité des pôles sont sur des trajectoires conformes aux contrats de performance. Fin 2015, ils avaient atteint en moyenne 77 % de leurs objectifs fin 2015, seuls quatre pôles étant sous le seuil de 50 %.
 
@@ -17096,7 +16659,6 @@ Au total, en 2016, 2 848 projets d’innovation portés par des entreprises ont 
 De manière complémentaire, le dispositif d’exonération de charges sociales et fiscales des « jeunes entreprises innovantes » (JEI) permet notamment de diminuer le coût de la main d’œuvre qualifiée affectée à des projets de R&D et d’innovation. Il permet ainsi d’intensifier l’effort de recherche, développement et innovation des jeunes entreprises françaises. Depuis la création du dispositif en 2004, le nombre de bénéficiaires du dispositif a plus que doublé, passant  de 1 300 en 2004 à 3 459 en 2015 (le chiffre de 2016 sera connu au printemps 2017). La loi de finances pour 2017 a prolongé le régime jusqu’au 31 décembre 2019.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### La formation par les écoles du programme
 
@@ -17131,7 +16693,6 @@ Le Groupe des écoles nationales d’économie et de statistique (GENES) est dev
 Poursuivant ses efforts de maîtrise des coûts, le GENES met en œuvre la stratégie visant à asseoir son développement sur des ressources propres issues de la revalorisation des droits de scolarité, de la formation continue, de la facturation des services rendus par le CASD et de la vente d’expertise (Datastorm). Toutes les composantes du Groupe adoptent une stratégie dynamique d’investissement dans la « data science » : l’ENSAE et l’ENSAI en redéployant leurs enseignements et en créant en partenariat des masters dédiés, la formation continue en développant des formations certifiantes, le CREST en recrutant des spécialistes de renommée mondiale et Datastorm en mettant toutes les compétences du groupe au service des entreprises et des administrations.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle RAPPORT ANNUEL DE PERFORMANCES Programme n° 192 451 -->
 
 L’année 2016 a été marquée par la construction du nouveau bâtiment GENES-ENSAE sur le campus de Paris-Saclay, qui hébergera les entités parisiennes du groupe à partir de 2017 et permettra le développement de synergies avec les autres établissements présents sur le campus.
 
@@ -17164,7 +16725,6 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 - le développement de l’innovation qui est recherché par la poursuite de l’objectif n° 3 « Contribuer au développement des entreprises technologiquement innovantes ».
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -17193,7 +16753,6 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 ### INDICATEUR 4.3 Ratio ressources propres sur ressources totales des écoles
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 453 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -17238,7 +16797,6 @@ L’indicateur calculé est la différence entre le taux de croissance de la val
 La phase de développement des pôles de compétitivité, lancée le 9 janvier 2013, a défini des objectifs parmi lesquels l’inflexion vers la mise sur le marché des produits, procédés et services innovants issus des efforts collaboratifs des travaux de R&D.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Les pôles de compétitivité et le financement apporté par le Fonds unique interministériel (FUI) ont permis aux PME et ETI membres d’accroître leurs dépenses de R&D (sans effet d'aubaine), de même que leurs effectifs, notamment l'emploi de chercheurs et d'ingénieurs, et leur chiffre d'affaires. Ces pôles ainsi que le soutien financier du FUI ont aussi favorisé le recours à d’autres mécanismes de soutien public à l’innovation comme le Crédit d’impôt recherche. Une étude de France Stratégie (« Évaluation de la politique des pôles de compétitivité : la fin d’une malédiction ? », janvier 2017) met en évidence un effet levier de l’appartenance aux pôles de compétitivité à partir de 2009 pour les activités de R&D des entreprises, notamment des PME. L’efficacité du dispositif est mesurée par l’indicateur 1.1. Celui-ci est stable sur la période 2011-2014, autour de 0,28 point (après application de la nouvelle méthode de calcul, voir partie « commentaires techniques »). La politique des pôles étant désormais en rythme de croisière, on peut anticiper pour la période 2015-2017 un écart comparable à celui observé ces dernières années, de l’ordre de 0,28.
 
@@ -17275,7 +16833,6 @@ Les ressources propres en recherche comprennent les ressources sur financement p
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 455 -->
 
 Commentaires techniques
 
@@ -17306,7 +16863,6 @@ L’indicateur a vocation à mesurer l’impact de l’intervention des disposit
 Source des données : le calcul est effectué par Bpifrance financement sur la base d'informations fournies par les services statistiques. Mode de calcul : la population des entreprises aidées par un dispositif innovation de Bpifrance financement pour le compte de l’État est stratifiée en fonction de trois critères : l’âge, la taille et le secteur d’activité. En fonction des effectifs des cellules obtenues, un travail est entrepris pour réaliser des regroupements en strates représentatives. Compte tenu du délai de remontée des bilans dans les bases, le taux de croissance, entre les années n-5 et n-2, du CA des entreprises aidées en année n-9 (engagement) par un dispositif innovation de Bpifrance financement est obtenu par la sommation des taux de croissance de chaque strate, pondérés par la part du CA des entreprises de chaque strate dans le total du CA des entreprises aidées par un dispositif innovation de Bpifrance financement mis en place pour le compte de l’État. Le taux de croissance des entreprises similaires est obtenu avec les pondérations visées à l’alinéa précédent, sur la base des taux de croissance de chaque strate d’une population d’entreprises françaises de stratification identique. L’indicateur est égal à la différence entre le taux de croissance de la population « Bpifrance financement » et le taux de croissance de la population des entreprises similaires.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### INDICATEUR 3.2 Taux de pérennité à trois ans des entreprises technologiques aidées par les écoles
 
@@ -17349,7 +16905,6 @@ Source des données : ensemble des écoles du programme sur la base du nombre d�
 Commentaire : cet indicateur est très sensible au mode de calcul des ressources consacrées à l’enseignement d’une année sur l’autre.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 457 -->
 
 ### INDICATEUR 4.2 Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
@@ -17392,14 +16947,12 @@ Indicateur 4.2.1 : le taux d’emploi des diplômés 6 mois après l’obtention
 Indicateur 4.2.2 : le taux d’emploi des diplômés 18 mois après l’obtention du diplôme est resté stable et à un niveau élevé s’approchant d’une situation de plein emploi.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Indicateur 4.2.3 : La part des docteurs employés dans une entreprise ou un établissement industriel un an après l’obtention du doctorat ne s’améliore pas, et le taux de réponse à l’enquête reste faible (moins de 60 %) ce qui rend difficile les analyses. Les indications que l’on peut avoir sur le placement à plus long terme des docteurs suggèrent que la cible de 50 % est bien atteinte au bout de quelques années, mais que les diplômés préfèrent ne postuler en entreprise qu’après une expérience post-doctorale.
 
 Indicateur 4.3 : le montant des ressources propres, toutes activités confondues, a crû dans toutes les écoles du programme. La prévision 2016 est atteinte.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 459 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -17442,7 +16995,6 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -17477,7 +17029,6 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 461 -->
 
 <!-- tableau id=p461-t237 pages=461 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -17515,7 +17066,6 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -17558,7 +17108,6 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 463 -->
 
 <!-- tableau id=p463-t138 pages=463 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -17594,7 +17143,6 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -17621,20 +17169,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 465 -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 465 -->
 
 [^8]: 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -17683,7 +17227,6 @@ Par ailleurs, conformément au souhait exprimé par la commission des finances d
 Le montant de la LFI 2016 s’est élevé à 776 518 020 € en AE et 831 568 057 € en CP.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 467 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -17724,7 +17267,6 @@ Quatre décrets de transferts entrants ont opéré les mouvements suivants :
 - Suite au décret de transfert n° 2016-1589 du 24 novembre 2016, un transfert entrant de 13 000 000 € en AE=CP au titre de la contribution annuelle du ministère de la Défense au FUI dans le cadre du soutien aux projets de recherche et de développement des pôles de compétitivité.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Un décret de virement n° 2016-1643 du 1er décembre 2016 a opéré un virement entrant de 939 603 € en AE et 2 117 090 € en CP, en vue de financer notamment les apprentis du LNE et de l’IMT (coûts de formation et de rémunération).
 
@@ -17771,7 +17313,6 @@ Le montant de la réserve de précaution appliquée au programme a été :
 - le décret d’avance n°2016-1300 du 03/10/2016 portant annulation de crédits à hauteur de 5 000 000 € en AE et 25 000 000 € en CP ;
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 469 -->
 
 - un dégel en date du 25 novembre 2016 à hauteur de 37 124 722 € en AE et 37 924 879 € en CP, notamment pour le versement complémentaire à l’ACOSS pour le dispositif Jeune Entreprise Innovante (JEI) (31 163 364 €), le financement des bourses sociales (445 293 €), un complément de subvention pour charges de service public pour CentraleSupélec (199 173 €) et un complément de dotation d’intervention pour Bpifrance Financement (4 817 627 €).
 
@@ -17817,7 +17358,6 @@ Le taux de consommation se situe à 95,3 %. L'écart en emplois entre réalisati
 - s'agissant du Groupe Mines Télécom, du schéma d'emploi à -3 ETP, des reports de recrutements, plus particulièrement dans les écoles des mines qui sont engagées dans des chantiers de fusion interne très lourds et qui ont connu des primo recrutements d’enseignants inférieurs à ce qui avait été initialement envisagé, des départs non prévus et des difficultés à pourvoir certains postes.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Entre 2015 et 2016, l'évolution de la consommation d'emplois à périmètre constant est de -13 ETPT et traduit :
 
@@ -17866,7 +17406,6 @@ Le nombre de départs en retraite en catégorie A+ s'est avéré plus important 
 Les recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats, qu'ils soient supérieurs ou inférieurs à un an. Toutes catégories confondues, 265 entrées sont intervenues en 2016, dont 233 au titre des recrutements et 32 au titre des autres entrées, soit un écart à la prévision (197 ETP) de 68 ETP, dans un contexte de fortes restructurations dans les écoles.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 471 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -17921,7 +17460,6 @@ Le ratio gérants/gérés de 3 % en exécution est proche de la prévision inscr
 Le ratio des effectifs intégralement gérés (99,5 %) est supérieur à celui prévu dans le PAP 2016 (97,9 %).
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Unités de mesures :
 
@@ -17970,7 +17508,6 @@ La même équipe RH s’occupe de l’ensemble de la gestion des agents rémuné
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 473 -->
 
 La consommation des crédits de titre 2 est stable par rapport à l'exécution 2015. Elle résulte d'une consolidation entre :
 
@@ -18024,7 +17561,6 @@ L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élev�
 - de mesures catégorielles supérieures de 0,05 M€ à la LFI ;
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - Mesures générales :
 
@@ -18068,7 +17604,6 @@ Ces coûts s’entendent charges patronales incluses, hors CAS "Pensions" et hor
 Les coûts afférents aux rémunérations d’activité s’entendent hors charges patronales, hors CAS "Pensions" et hors prestations sociales.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 475 -->
 
 <!-- tableau id=p475-t135 pages=475 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -18123,7 +17658,6 @@ CPER 2015-2020
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Dans le cadre des CPER 2015-2020, les écoles des mines ainsi que l'Institut Mines-Télécom se sont engagés sur leurs fonds propres et pour le compte de l’État dans la réalisation de projets scientifiques et d'investissement immobiliers. L'avancement des projets reste toutefois impacté par la réforme de l'organisation des régions.
 
@@ -18158,7 +17692,6 @@ Dans le cadre des CPER 2015-2020, les écoles des mines ainsi que l'Institut Min
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 477 -->
 
 <!-- tableau id=p477-t161 pages=477 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -18194,7 +17727,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -18215,7 +17747,6 @@ La consommation effective en CP (hors redéploiement PIA de 5 M€) s’élève 
 [^9]: 9 Un redéploiement entre actions du PIA a donné lieu sur l’action 2 du programme 192 à un rétablissement de crédits de 5 M€ (cf. décision du Premier Ministre n° 2016-FISO-01 du 22 novembre 2016) qui ont été annulés en LFR n°2016-1918 du 29/12/2016 pour être ouverts sur le programme 134.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 479 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -18260,7 +17791,6 @@ Les dépenses de fonctionnement regroupent 2 types de dotations :
 - des subventions pour charges de service public (catégorie 32) pour les écoles, opérateurs du programme.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 DÉPENSES DE FONCTIONNEMENT HORS PERSONNEL
 
@@ -18306,7 +17836,6 @@ Le Groupe des Écoles Nationales d'Économie et Statistique (GENES) bénéficie 
 L’École nationale supérieure de création industrielle est un opérateur rattaché au programme 224 « Transmission des savoirs et démocratisation de la culture » du ministère de la culture et de la communication. L’ENSCI a bénéficié d’une subvention de 1 534 501 €.
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 481 -->
 
 <!-- tableau id=p481-t138 pages=481 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -18342,7 +17871,6 @@ Ses crédits d’intervention sont constitués de 5 M€ financés par le Fonds 
 Les dépenses d’opérations financières de la catégorie 72 (dotations en fonds propres) correspondent à la participation financière de l’État aux dépenses d’investissement nécessaires pour l’installation du GENES et de l’IMT sur le campus de Paris Saclay, respectivement à hauteur de 552 000 € en AE et CP pour l’achat de mobiliers et d’équipements informatiques (GENES) et 10 869 800 € en AE pour le lancement des marchés de construction du nouveau bâtiment de l'IMT à Saclay.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p482-t175 pages=482 -->
 - **Titre** : ACTION N° 02 Soutien et diffusion de l'innovation technologique
@@ -18382,7 +17910,6 @@ Le régime fiscal de la taxation au taux réduit des plus-values à long terme p
 Le dispositif participe également à l’attractivité du territoire en attirant les investisseurs internationaux. De plus, en incitant les entreprises à céder des licences, il contribue au développement de l’activité économique et à la création d’emplois. Ainsi, les plus-values résultant de la cession de ces brevets, ou le résultat net de la concession de ces droits, sont imposables au taux réduit de 15 % prévu à l’article 219 du Code général des impôts (CGI), que l’entreprise relève de l’impôt sur le revenu ou qu’elle soit passible de l’impôt sur les sociétés.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 483 -->
 
 Les droits de propriété industrielle faisant l’objet d’une cession ou d’une concession doivent avoir le caractère d’éléments de l’actif immobilisé et ne pas avoir été acquis à titre onéreux depuis moins de deux ans.
 
@@ -18434,7 +17961,6 @@ L’écart entre la LFI 2016 (147 727 069 €) et l’exécution (167 072 267 �
 - du dégel de la réserve de précaution du programme à hauteur de 31 163 364 €.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En septembre 2016, l’ACOSS a revu une première fois ses prévisions 2016 à la hausse faisant apparaître un besoin prévisionnel de 31 163 364 €, financé en gestion 2016 par dégel.
 
@@ -18478,7 +18004,6 @@ Les dépenses d’opérations financières de la catégorie 72 (dotations en fon
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 485 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -18529,7 +18054,6 @@ Depuis 2010, la gestion des aides financières aux projets du FUI est assurée p
 - l’AAP 22 a permis de sélectionner 56 projets émanant de 47 pôles et a bénéficié d’un financement de l’État de 38,4 M€.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Fonds de compétitivité des entreprises (FCE) hors FUI : 100 379 923 € en consommation nette CHORUS correspondant à 120 527 167 € en AE (hors mouvements sur engagements des années antérieures)
 
@@ -18584,7 +18108,6 @@ Ce dispositif spécifiquement consacré au financement des projets de recherche 
 En 2016, 69 projets ont été financés sur le programme 192 sous forme de subventions, pour un montant global de 50 M€. Ces interventions ont été financées à partir d’un transfert de 50 000 000 € en AE en provenance du programme 144 « Environnement et prospective de la politique de défense », suite au décret n°2016-1577du 23 novembre 2016 portant transfert de crédits.
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 487 -->
 
 ### PAIEMENTS
 
@@ -18638,7 +18161,6 @@ Les paiements effectués, d’un montant total de 277 599 280 €, se répartiss
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -18679,7 +18201,6 @@ L’écart constaté entre la LFI 2016 (240 914 259€ en AE et 229 099 259 € 
 - un décret de virement n° 2016-1643 du 1er décembre 2016 en provenance du programme 134, au titre notamment de l’apprentissage, pour 576 000 € en AE et CP au bénéfice de l’IMT.
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 489 -->
 
 <!-- tableau id=p489-t172 pages=489 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
@@ -18728,7 +18249,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP -5 -4
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 Concernant les emplois (hors Centrale Supélec), la réalisation du plafond d'emplois est inférieure à celle de 2015 (-0,9 %, soit -32 ETPT). Les emplois hors plafond restent stables. L’exécution des emplois financés sur le titre 2 baisse de 1 % (-13 ETPT).
 
@@ -18737,7 +18257,6 @@ Le schéma d’emplois (sous plafond)  du programme prévu à hauteur de -5 ETP 
 L’affichage du solde des transferts internes diffère de la prévision du simple fait de la comptabilisation sous plafond ou non des ETPT de Supélec pour l’exercice 2015.
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 491 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -18779,7 +18298,6 @@ La différence entre les montants de la LFI et la réalisation 2016 de la SCSP s
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p492-t130 pages=492 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -18822,7 +18340,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 493 -->
 
 <!-- tableau id=p493-t149 pages=493 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18880,7 +18397,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 8 375
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p494-t126 pages=494 -->
 - **Unité** : (en milliers d’euros)
@@ -18939,7 +18455,6 @@ Les six écoles des mines participent a de nombreux projets dans le cadre des in
 - à l’IDEFI (initiative d’excellence en formations innovantes) FORCCAST.
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 495 -->
 
 Parmi ces projets, certains sont terminés, tels les projets FEM, PLASTELEC et Itération PCB menés dans le cadre du laboratoire d'excellence LaSIPS, laboratoire de recherche et de formation en sciences de l'ingénierie et des systèmes, orienté plus particulièrement vers le développement durable, l'énergie et la santé.Le projet SECLOUD relatif à la recherche d'alimentation de centres de données par des énergies renouvelables (laboratoire d'excellence COMINLABS) a abouti en 2016. Le projet MAGE portant sur la conception de microcontrôleurs à très haute performance énergétique a également été terminé avec succès, ainsi que l'un des projets IFMAS sur la mise au point de nouvelles technologies pour créer des matériaux innovants à partir de ressources végétales locales. Le projet CREAPP (construction d’un bâtiment dédié au centre de formation des apprentis (CFA) et d’un hub créativité) a démarré avec un peu de retard du fait de la réception partielle de l’APD et ensuite des intempéries. Le permis de construire du hub créativité (tranche 2) est en cours d'instruction.
 
@@ -18964,7 +18479,6 @@ Conformément à ses orientations stratégiques, le GENES a pris, depuis sa cré
 L’année 2016 est marquée par la construction du nouveau bâtiment GENES-ENSAE sur le campus de Paris-Saclay qui hébergera les entités parisiennes du groupe à partir de 2017 et permettra le développement de synergies avec les autres établissements présents sur le campus. Ce nouveau bâtiment permettra notamment d’augmenter la capacité de formation initiale de l’ENSAE, le GENES accueillant à ce stade au sein de ses deux écoles plus de 850 élèves, délivrant près de 300 diplômes et formant une quarantaine de doctorants dans ses laboratoires de recherche. Par ailleurs, ce nouveau bâtiment permettra au GENES de pleinement jouer son rôle d’établissement support de l’unité mixte de recherche CREST créé avec le CNRS et l’École Polytechnique qui – par sa taille et la qualité de ses travaux – joue un rôle majeur en matière de recherche scientifique en data science et en sciences économiques et sociales.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 De son côté, ENSAE – ENSAI Formation continue (ex Centre d’Études des Programmes Économiques – CEPE), qui vient de fêter ses 60 ans d’existence, enregistre une très forte progression de son activité depuis plusieurs années aussi bien sur le plan du nombre d’heures stagiaires dispensées que de son chiffre d’affaires. Ces très bons résultats sont notamment tirés par un positionnement historique sur le segment porteur de la datascience et le développement des certificats.
 
@@ -19010,7 +18524,6 @@ L’écart entre le montant de la dotation LFI 2016 et le montant des crédits v
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 497 -->
 
 <!-- tableau id=p497-t180 pages=497 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -19063,7 +18576,6 @@ Concernant les produits, l’analyse des écarts entre le budget initial 2016 et
 - un report du 7e appel relatif à la subvention de l’ANR au titre des travaux du bâtiment de Saclay, compte tenu des délais de versement de l’agence. En effet, la subvention d’investissement versée par l’Agence Nationale de la Recherche (ANR) en 2016 se limite à 17,199 M€, étant rappelé que son évolution est directement conditionnée par des pourcentages d’avancement de travaux fixés dans le cadre de la convention de financement de la construction du bâtiment du GENES – ENSAE sur le campus de Paris Saclay. Le montant des décaissements s’est accéléré en fin d’année 2016 ce qui a conduit au franchissement des seuils de dépenses permettant au GENES de demander un versement complémentaire de 6,640 M€, versement qui a été réalisé par l’ANR au premier trimestre 2017. Ce versement est très attendu car les décaissements liés aux travaux de l’opération de Paris Saclay génèrent des tensions sur la trésorerie du GENES.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 En raison de ces reports, le fonds de roulement et la trésorerie diminuent fortement entre le budget initial et le compte financier 2016.
 
@@ -19111,7 +18623,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 499 -->
 
 <!-- tableau id=p499-t123 pages=499 -->
 - **Unité** : (en milliers d’euros)
@@ -19173,7 +18684,6 @@ Il n’existe pas de décalages importants entre les autorisations d’engagemen
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p500-t174 pages=500 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -19218,7 +18728,6 @@ Le GENES est impliqué dans trois programmes d’investissements d’avenir de l
 - IDEX : les entités parisiennes du GENES doivent déménager sur le campus de Paris Saclay en 2017 ; la livraison du bâtiment devrait intervenir avant la fin du premier trimestre ce qui permettra de faire la rentrée en septembre sur place. Le projet bénéficie d’une enveloppe budgétaire de 47,4 M€ ; le montant des dépenses cumulées à fin 2016 s’établit à 43,31 M€. Aucun prêt ni prise de participation n’ont été réalisés sur ces projets.
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 501 -->
 
 <!-- tableau id=p501-t128 pages=501 -->
 - **Titre** : En tant que bénéficiaire final PIA 2 (en milliers d’euros)
@@ -19253,7 +18762,6 @@ Pour mémoire, la subvention pour charges de service public versée à l’Insti
 Les écarts entre la LFI et la réalisation sur le HT2 sont pour l’essentiel liés à la réserve de précaution pour les SCSP, au décalage entre l’engagement et le paiement pour les dotations en fonds propres (investissement à Saclay), et à un redéploiement de 38 k€ de l’IMT vers le GENES qui a été nécessaire en fin d’année pour les bourses du GENES (ligne « transferts »).
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -19302,7 +18810,6 @@ La sous exécution en investissement résulte principalement de reports de dépe
 Les comptes de l’Institut sont certifiés par un commissaire aux comptes.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 503 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -19368,7 +18875,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 2 501
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 Suite à la réforme statutaire entrée en vigueur au 1 er janvier 2017, les écoles des mines de Saint-Étienne, Alès, Douai, Nantes, et Albi-Carmaux ont intégré l’Institut Mines-Télécom (IMT), grand établissement public à caractère scientifique, culturel et professionnel (EPSCP). Parallèlement l'école nationale supérieure des mines de Paris, tout en conservant son statut d'établissement public administratif (EPA), est rattachée par décret à l'IMT. Cet ensemble forme le "Groupe Mines Télécom".
 
@@ -19424,7 +18930,6 @@ Suite à la réforme statutaire entrée en vigueur au 1 er janvier 2017, les éc
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016.
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 505 -->
 
 ### CONTRIBUTION À LA RÉALISATION DES DÉPENSES D’AVENIR
 
@@ -19465,7 +18970,6 @@ La rationalisation des achats se poursuit (-10 % sur le poste achats et services
 L’actualisation du schéma pluriannuel de stratégie immobilière (SPSI) du LNE est en cours et devrait être finalisée fin 2017.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p506-t157 pages=506 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -19519,7 +19023,6 @@ L’écart entre la LFI 2016 (23 884 996 €) et l’exécution (23 182 547 €)
 La subvention pour charges de service public (SCSP) de 23 183 k€ a été enregistrée au sein du compte financier en SCSP pour 16 609 k€ et en dotation en fonds propres pour 2 296 k€. Le solde, soit 4 277 k€ correspond à des charges d'intervention mais ne figurent pas dans le compte de résultat car elles sont gérées pour comptes de tiers.
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2016 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 507 -->
 
 #### Commentaire du compte de résultat
 
@@ -19556,7 +19059,6 @@ Avertissement
 Le compte de tiers (4 277 k€) se décompose en 2 891 k€ de fonctionnement pour les autres laboratoires nationaux de métrologie, de 934 k€ de subvention d’investissement pour les autres laboratoires nationaux de métrologie, de 2 748 k€ de subvention d’investissement pour le LNE enregistrée en compte de tiers dans l’attente d’être comptabilisée, et de -2 295 k€ correspondant à la partie de subvention d’investissement comptabilisée et engagée par le LNE en 2016 pour investir (poste ressources de l’État du tableau de financement).
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p508-t148 pages=508 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -19577,7 +19079,6 @@ Les emplois sous plafond se sont révélés inférieurs de 2 ETPT au plafond d�
 Le schéma d’emploi n’a pas été totalement respecté en ETP mais il l’a été en ETPT (-5 ETPT par rapport à l’exécution 2015). Le LNE faisant appel à de nombreux chercheurs sous contrat, le nombre d’ETP au 31/12 est fortement impacté par la date d’échéance de ces contrats, ce qui peut amener le LNE à comptabiliser un ETP au 31/12 alors que le contrat se termine le 1er janvier de l’année suivante.
 
 <!-- p. 509 -->
-<!-- entete-page: PROGRAMME 191 -->
 
 # Recherche duale (civile et militaire)
 
@@ -19594,7 +19095,6 @@ Le schéma d’emploi n’a pas été totalement respecté en ETP mais il l’a 
 <!-- /sommaire -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Recherche duale (civile et militaire) Programme n° 191 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -19621,7 +19121,6 @@ Les versements de crédits en 2016 s’élèvent à 166,7 M€, en retrait de 13
 Par ailleurs, compte tenu de la parution tardive du décret de transfert de crédit n° 2016-1702 du 12 décembre 2016, la mesure, prévue en gestion, de virement depuis le programme 146 des crédits nécessaires à la contribution au maintien en condition opérationnelle du réacteur Orphée pour les besoins défense n’a pas pu être réalisée.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Recherche duale (civile et militaire) Programme n° 191 511 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -19630,7 +19129,6 @@ Par ailleurs, compte tenu de la parution tardive du décret de transfert de cré
 ### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Recherche duale (civile et militaire) Programme n° 191 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -19669,7 +19167,6 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 * Les montants fournis par le CNES ne sont pas, à ce jour, arrêtés comptablement.
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 513 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -19716,7 +19213,6 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -19755,7 +19251,6 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 515 -->
 
 <!-- tableau id=p515-t237 pages=515 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -19775,7 +19270,6 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 (*) y.c. FDC et ADP
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -19804,7 +19298,6 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 517 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -19850,7 +19343,6 @@ L’écart entre la prévision et la réalisation (82,6 % pour une prévision in
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p518-t138 pages=518 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -19904,7 +19396,6 @@ Le dégel d’une partie de la réserve (5,6 M€ en AE et CP) a été effectué
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 519 -->
 
 <!-- tableau id=p519-t161 pages=519 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -19940,7 +19431,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -19977,7 +19467,6 @@ En outre, un consortium auquel participe le CEA a lancé le projet Zikavax. Ce p
 Pour le volet NRBC-E, l’effort de recherche a porté sur le développement de solutions technologiques pour la détection, l’identification, et/ou le diagnostic des agents de la menace biologique, dont certaines maladies émergentes et ré-émergentes duales. En parallèle, les actions de recherche concernant les phases de collecte et de préparation des échantillons, ainsi que le développement de méthodes d’analyse biologique se sont poursuivies, en particulier avec le lancement d’une étude relative à l’automatisation et la miniaturisation du traitement d’échantillons bio collectés.
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 521 -->
 
 <!-- tableau id=p521-t150 pages=521 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -20024,7 +19513,6 @@ L’action 2 concerne les recherches réalisées par le CEA sur les thématiques
 -composants-capteurs-communication ; - photonique ; - cyber-sécurité.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p522-t126 pages=522 -->
 | Niveau | Description | AE › LFI | AE › Utilisation | AE › Ecart Utilisation / LFI | CP › LFI | CP › Utilisation | CP › Ecart Utilisation / LFI |
@@ -20061,7 +19549,6 @@ Cyber-sécurité En 2016, des travaux menés ont porté sur le développement de
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 523 -->
 
 <!-- tableau id=p523-t136 pages=523 -->
 - **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
@@ -20103,7 +19590,6 @@ En 2016, la participation de l’État dans le cadre de cette action a permis no
 TELEMAK : démonstrateur technologique à usage dual pour les satellites de télécommunication nouvelle génération, dont le lancement a été décidé en 2015. Ce projet est mené en cohérence avec le programme défense de télécommunications spatiales SYRACUSE IV (anciennement COMSAT NG) utilisant deux satellites. TELEMAK consiste notamment à améliorer les performances des couvertures en bande Ka tout en développant une protection contre les interférences et les agressions, et à sécuriser les développements technologiques en cours sur les charges utiles avec un processeur numérique transparent. Ces pré-développements sont duaux et doivent répondre en particulier au marché croissant des satellites de télécommunication gouvernementaux mais aussi aux programmes commerciaux. Les activités de définition des pré-développements se sont poursuivies en 2016 avec le franchissement de revues de définition préliminaire et de conception détaillée.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 TARANIS : ce projet concerne l’étude du couplage atmosphère-ionosphère lors des épisodes orageux et utilise la plate-forme de microsatellite Myriade. Les activités de développement et de qualification des constituants équipant la charge utile se sont poursuivies malgré la rencontre de certaines difficultés techniques qui sont venues perturber l’avancement de l’assemblage intégration validation (AIV) de la charge utile et par voie de conséquence ont retardé la décision de démarrage des activités d’essais système.
 
@@ -20136,7 +19622,6 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 525 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -20180,7 +19665,6 @@ En simulation numérique, les travaux viennent irriguer plusieurs domaines inté
 Cette action comporte également un volet du programme interministériel de R&D NRBC-E.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p526-t114 pages=526 -->
 | Niveau | Description | AE › LFI | AE › Utilisation | AE › Ecart Utilisation / LFI | CP › LFI | CP › Utilisation | CP › Ecart Utilisation / LFI |
@@ -20208,7 +19692,6 @@ Pour le volet NRBC-E, les priorités de recherche ont concerné la poursuite du 
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 527 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -20233,7 +19716,6 @@ Pour le volet NRBC-E, les priorités de recherche ont concerné la poursuite du 
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Recherche duale (civile et militaire) Programme n° 191 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -20256,7 +19738,6 @@ Comme prévu en LFI, les engagements et versements de crédits au profit du CEA 
 Le décalage en exécution entre AE et CP s’explique par la levée tardive des crédits mis en réserve (5,6 M€) en faveur du CNES (4,4 M€) et du CEA (1,2 M€). Le caractère tardif, par rapport à la date limite d’ordonnancement des dépenses, n’a en effet pas permis d’utiliser les crédits de paiement qui font l’objet d’une demande de report.
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2016 Recherche duale (civile et militaire) OPÉRATEURS Programme n° 191 529 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -20292,7 +19773,6 @@ Le programme 191 finance des actions duales menées par le CEA dans les domaines
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 172 / Recherches scientifiques et technologiques pluridisciplinaires .
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Recherche duale (civile et militaire) Programme n° 191 OPÉRATEURS PLR 2016 -->
 
 ### CNES - Centre national d'études spatiales
 
@@ -20320,7 +19800,6 @@ Le CNES est rattaché à titre principal au programme 193 : « Recherche spatial
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 193 / Recherche spatiale .
 
 <!-- p. 531 -->
-<!-- entete-page: PROGRAMME 186 -->
 
 # Recherche culturelle et culture scientifique
 
@@ -20337,7 +19816,6 @@ Le CNES est rattaché à titre principal au programme 193 : « Recherche spatial
 <!-- /sommaire -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Recherche culturelle et culture scientifique Programme n° 186 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -20366,7 +19844,6 @@ Le ministère de la Culture et de la Communication a été associé par le minis
 Aux côtés du ministère en charge de la Recherche, le ministère de la Culture et de la Communication a soutenu la participation de ses acteurs de la recherche aux programmes et réseaux européens et internationaux et s’est impliqué au sein de l’Initiative de programmation conjointe de recherche « Patrimoine culturel et changement global : un défi pour l’Europe ». Le ministère a ainsi appuyé le portage du projet d’Infrastructure de Recherche dédié aux matériaux du patrimoine « European Research Infrastructure for Heritage Science » (E-RIHS), projet inscrit en 2016 dans la feuille de route nationale et européenne des « Très grandes infrastructures de recherche – TGIR ». Les services et établissements publics du ministère ont contribué à la TGIR « Huma-Num » (relative aux humanités numériques) qui représente la France dans le projet européen « DARIAH » (Digital Research Infrastructure for the Arts and Humanities).
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Recherche culturelle et culture scientifique Programme n° 186 533 -->
 
 Enfin, les résultats de la recherche menée par les structures du ministère de la Culture et de la Communication alimentent une politique d'édition de contenus et donnent lieu à des colloques et à des publications scientifiques, tant papier que numériques. L’information vers la communauté scientifique du ministère et vers les différents réseaux de partenaires en France et à l’étranger est également favorisée par la revue « Culture et Recherche » (un numéro en 2016 : « Patrimoines. Enjeux contemporains de la recherche » et un second préparé fin 2016 pour une parution début 2017 : « Les publics in situ et en ligne »).
 
@@ -20391,7 +19868,6 @@ OBJECTIF 2 Renforcer l'autonomie financière des établissements publics diffusa
 ### INDICATEUR 2.1 Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -20433,7 +19909,6 @@ Mode de calcul : Conformément au contrat de performance de l’établissement, 
 Source des données : Universcience, direction du développement des publics et de la communication.
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche culturelle et culture scientifique Programme n° 186 535 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -20470,7 +19945,6 @@ La forte augmentation du taux de satisfaction du Palais de la découverte (meill
 Enfin, concernant Explora, on relève un fort taux de satisfaction, très supérieur à la moyenne des cinq dernières années (taux de 71 % après retraitement de l’année 2015) mais qui doit toutefois s’apprécier de manière différenciée. Si, à l’instar de 2015, la satisfaction résulte d’une moindre fréquentation et donc d’une augmentation du confort pour les visiteurs, elle est également liée à une bonne perception des expositions de l'année de la part du public.
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ### OBJECTIF N° 2
 
@@ -20499,7 +19973,6 @@ En 2016, le taux de ressources propres (calculé en droits constatés) s’élè
 Sans ces indemnisations, le taux de ressources propres d’Universcience s’élève à 19,6 %, en retrait par rapport à la réalisation 2015 en raison de l’impact sécuritaire sur la fréquentation 2016 et les recettes de billetterie en découlant, d’une moindre réalisation des recettes de concession et d’un décalage de certaines recettes propres à 2017.
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 537 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -20538,7 +20011,6 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -20569,7 +20041,6 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 539 -->
 
 <!-- tableau id=p539-t237 pages=539 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -20606,7 +20077,6 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -20650,7 +20120,6 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 541 -->
 
 <!-- tableau id=p541-t138 pages=541 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -20661,7 +20130,6 @@ Sans ces indemnisations, le taux de ressources propres d’Universcience s’él
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -20712,7 +20180,6 @@ Il convient de préciser par ailleurs que 0,66 M€ ont été prévus au titre d
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 543 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -20759,7 +20226,6 @@ Au titre de la participation ministérielle à différentes mesures d’urgence,
 Enfin, dans le cadre du schéma de fin de gestion, la réserve résiduelle, d’un montant de 0,20 M€ en AE et 449 € en CP, a intégralement été annulée par le décret d’avance n° 2016-1652 du 2 décembre 2016.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p544-t165 pages=544 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -20812,7 +20278,6 @@ Enfin, dans le cadre du schéma de fin de gestion, la réserve résiduelle, d’
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 545 -->
 
 La différence entre la somme des subventions pour charges de service public indiquées dans la partie « Justification au premier euro » (JPE) et celle résultant des fiches opérateurs s’explique par un certain nombre d’erreur d’imputation comptables. Celles-ci sont résumées dans le tableau ci-dessous et explicitées plus largement dans la partie « JPE » :
 
@@ -20830,7 +20295,6 @@ La différence entre la somme des subventions pour charges de service public ind
 Par ailleurs, concernant les données LFI des dotations en fonds propres, l’écart entre la somme indiquée dans la partie « Justification au premier euro » et celle résultant des fiches opérateurs, d’un montant de 285 k€ en AE=CP, correspond aux crédits prévus au titre de l’institut national de l’histoire de l’art (INHA).
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p546-t161 pages=546 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -20866,7 +20330,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 547 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -20877,7 +20340,6 @@ Les crédits de paiements consommés en 2016 pour couvrir des engagements antér
 Les engagements non couverts au 31 décembre 2016 (R6) s’élèvent à 2,84 M€ et s’inscrivent dans la poursuite du recul des engagements non couverts en fin d’exercice, déjà constaté ces dernières années (3,09 M€ fin 2015 contre 3,42 M€ fin 2014 et 4,69 M€ fin 2013). Parmi ceux-ci, la part des restes à payer dont les engagements ont été pris avant 2016 représente 1,03 M€ (soit près de 33 %), ce qui confirme la tendance d’apurement général des dettes du programme. Le reste à payer le plus significatif du programme concerne les dépenses d’investissement d’Universcience, pour un montant total de 1,13 M€.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -20928,7 +20390,6 @@ Il est à noter qu’une dépense de 17 680 € en AE et 14 700 € en CP, corre
 L’activité du LRMH est dédiée à l’étude scientifique des matériaux constitutifs des monuments historiques, de leurs phénomènes d’altération et des techniques utilisées pour les conserver, les restaurer et les mettre en valeur. Sa mission principale est d'apporter une aide aux maîtres d'œuvre des restaurations (architectes en chef et conservateurs des monuments historiques, architectes des bâtiments de France, conservateurs des antiquités et objets d'art), aux maîtres d'ouvrages (conservateurs régionaux des monuments historiques, collectivités territoriales, propriétaires privés), comme aux restaurateurs, pour établir un constat d'état et un diagnostic des altérations observées, proposer les meilleures techniques à mettre en œuvre, définir les conditions de conservation les plus appropriées et enfin, améliorer la connaissance de l'œuvre dans sa composition, ses techniques et son histoire. La consommation des crédits du LRMH s’établit en 2016 à 0,53 M€ en AE et 0,51 M€ en CP. L’écart constaté entre la LFI et l’exécution correspond principalement à l’application de la mise en réserve de précaution. À ces crédits s’ajoutent 17 680 € en AE et 14 700 € en CP exécutés par erreur en catégorie 32 et correspondant à des partenariats avec les universités de Besançon et Paris VI « Pierre et Marie Curie ».
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 549 -->
 
 Le DRASSM est compétent pour l’ensemble des recherches archéologiques nécessitant le recours à la plongée. Il est chargé de la réglementation sur les recherches et les découvertes archéologiques sous-marines ainsi que de la mise en œuvre de la loi sur les biens culturels maritimes. L’exécution supérieure à la LFI en 2016 (1,51 M€ en AE et 1,49 M€ en CP) correspond d’une part à un mouvement de fongibilité des dépenses d’intervention vers les dépenses de fonctionnement et d’autre part, à des délégations complémentaires de crédits en gestion au titre de la perception de fonds de concours (au profit du financement du bateau de recherches du DRASSM, l’André Malraux).
 
@@ -20947,7 +20408,6 @@ Par redéploiement des crédits inscrits en dotation en fonds propres (catégori
 Ainsi 0,83 M€ en AE=CP versés au titre de la recherche patrimoniale ont permis de soutenir le fonctionnement des laboratoires de recherche dans les écoles nationales supérieures d’architecture (ENSA).
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’Institut national d’histoire de l’art (INHA) a été financé pour un montant de 0,26 M€ en AE=CP en 2016 dans le cadre de la réalisation des programmes concernant l’histoire de l’art, les archives de l’archéologie, l’histoire du goût, l’histoire de l’architecture, la mise en place d’outils de recherche et de valorisation des travaux (publications, expositions, outils numériques, etc.). 0,05 M€ en AE et 0,02 M€ en CP versés au titre de la recherche dans les domaines de l’art et de la création ont permis de soutenir la recherche culturelle au sein des écoles nationales d’art. Par ailleurs, certaines dépenses de fonctionnement (catégorie 31) du LRMH (17 680 € en AE et 14 700 € en CP) ont été exécutées par erreur en subvention pour charges de service public, de même que des dépenses d’investissement (18 239 € en CP) et d’intervention (62 211 € en CP). Ces crédits sont justifiés dans les catégories correspondant à la nature réelle de leurs dépenses.
 
@@ -20995,7 +20455,6 @@ Une fois retraitées des dépenses d’investissement exécutées à la suite d�
 L’exécution des crédits d’investissement du C2RMF est conforme à la LFI 2016 après application de la réserve de précaution et réimputation en catégorie 51 des dépenses d’investissement exécutées à tort en catégorie 52. Ces crédits ont notamment permis, outre le financement de l’équipement courant de la structure, de poursuivre les paiements sur l’acquisition d’un lecteur thermoluminescence (0,12 M€ en CP).
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 551 -->
 
 L’exécution des crédits d’investissement du DRASSM est supérieure à la LFI 2016 (0,90 M€ en AE et 1,25 M€ en CP auxquels s’ajoute 0,02 M€ en CP exécuté à tort en catégorie 32). Cette surconsommation s’explique par la fongibilité effectuée à partir des crédits d’intervention (titre 6) ainsi que par la mise à disposition en gestion 2016 des fonds de concours destinés à financer des dépenses d’investissement sur le bateau de recherches du DRASSM, l’André Malraux.
 
@@ -21049,7 +20508,6 @@ Les crédits exécutés ont notamment permis le financement de la subvention de 
 Comme expliqué dans la justification des crédits de fonctionnement (catégorie 31) et d’investissement (catégorie 51), l’écart entre la LFI et l’exécution des crédits d’intervention du DRASSM s’explique par un mouvement de fongibilité destiné à financer d’une part ses dépenses de fonctionnement (notamment du bateau de recherche l’André Malraux) et d’autre part, ses besoins en matière d’équipement courant.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’exécution des crédits d’intervention destinés à la recherche patrimoniale est globalement conforme à la LFI 2016 après application de la réserve de précaution. L’écart résiduel s’explique par le redéploiement d’une partie des crédits de la recherche patrimoniale en faveur du CNRS dans le cadre de partenariats en recherche patrimoniale. Ces crédits, d’un montant total de 0,57 M€ en AE et 0,64 M€ en CP, ont contribué au financement de projets de recherche d’associations et d’établissements publics, au premier rang desquels le projet « monumentalité en cartes postales » avec le musée d’Orsay, mais également au soutien d’éditeurs scientifiques dans le cadre de la valorisation et de la publication de la recherche patrimoniale.
 
@@ -21078,7 +20536,6 @@ Au titre des recherches transversales, on peut citer :
 - l’étude « Repenser la médiation » avec l’université Paris 8 Vincennes ;
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 553 -->
 
 - le projet « Elfe » en partenariat avec l’institut national d’études démographiques (INED) qui constitue la première étude longitudinale française consacrée au suivi des enfants, de la naissance à l’âge adulte, sous l’angle des sciences sociales, de la santé et de l’environnement.
 
@@ -21118,7 +20575,6 @@ Les crédits de fonctionnement de l’action n°03 concernent exclusivement la s
 Le détail de l’activité de cet établissement public est présenté dans le volet « Opérateurs » du rapport annuel de performances.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p554-t150 pages=554 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -21151,7 +20607,6 @@ L’écart entre l’exécution et les crédits inscrits en LFI 2016 s’élève
 - un complément de subvention exceptionnel versé en fin de gestion 2016 à Universcience (+0,83 M€).
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2016 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 555 -->
 
 ## OPÉRATEURS
 
@@ -21190,7 +20645,6 @@ En ce qui concerne les dotations en fonds propres, l’écart entre la prévisio
 Enfin, l’écart entre la prévision LFI et l’exécution 2016 relatif aux crédits d’intervention, d’un montant de 301 k€ en AE et 247 k€ en CP s’explique principalement par le complément de subvention versé, hors accord-cadre, en faveur du CNRS.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2016 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -21228,7 +20682,6 @@ Schéma d’emplois 2016 en ETP -31 -3
 Le plafond d’emploi du programme correspond au plafond d’emploi d’Universcience. Son exécution est détaillée au sein de la fiche opérateur qui lui est consacrée (cf. infra).
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2016 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 557 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -21259,7 +20712,6 @@ La fréquentation globale des espaces d’exposition est de 1 947 000 entrées (
 Enfin, l’exercice 2016 aura été marqué par le passage à la gestion budgétaire et comptable publique (GBCP) et l’adaptation des outils de suivi informatique et de pilotage financier, ce qui a fortement mobilisé les équipes.
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2016 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -21305,7 +20757,6 @@ Au titre des dotations en fonds propres, l’écart constaté entre les crédits
 Par ailleurs, il convient de noter qu’Universcience a bénéficié d’une subvention exceptionnelle de 25 k€, versée par le programme 224 « Transmission des savoirs et démocratisation de la culture », au titre de la mise en œuvre d’un projet de plate-forme d’échanges et de dons des matériels scénographique dits de « seconde vie ».
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2016 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 559 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -21372,7 +20823,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2016 -->
 
 Compte-tenu des difficultés rencontrées par l’opérateur au niveau de son système d’information financier lors de la bascule au format GBCP, ce dernier n’a pas été en mesure de fiabiliser totalement, s’agissant des dépenses de fonctionnement, sa consommation d’AE en 2016. Le montant ici inscrit (AE=CP) demeure ainsi indicatif et susceptible d’être ajusté en fonction des travaux de suivi qui seront menés au cours de l’exercice 2017.
 
@@ -21431,7 +20881,6 @@ Les dépenses globales s’élèvent 133 608 k€ contre 138 074 k€ prévus en
 Les dépenses de personnel sont restées, modulo quelques ajustements à la hausse (+0,53 M€), stables sur l’exercice 2016.
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2016 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 561 -->
 
 Les dépenses de fonctionnement ont, pour leur part, baissé de 2,9 M€ par rapport à la prévision du BI. Cela s’explique par la contraction des opérations suivantes :
 
@@ -21477,7 +20926,6 @@ Enfin, les dépenses d’investissement se sont élevées à 15 657 k€ contre 
 <!-- /tableau -->
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p562-t148 pages=562 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -21514,7 +20962,6 @@ Ces éléments se réfèrent aux budgets engagés par Universcience en tant que 
 L’écart entre le montant prévisionnel de crédits à recevoir en 2016 et le montant effectivement perçu correspond à des décalages de paiements prévus initialement sur années antérieures. La consommation réalisée correspond à l’ensemble des charges liées aux différents projets, comprenant les crédits des investissements et les achats de biens et services directement réalisés par Universcience, y compris les parts financées dans le cadre du PIA (hors masse salariale de l’ordre de 8 M€ pour le cumul à fin 2016 – dont 6,5 M€ non financés par le PIA). Les montants indiqués correspondent aux consommations réalisées au titre des années budgétaires considérées, 2016 constituant la dernière année pour ces actions.
 
 <!-- p. 563 -->
-<!-- entete-page: PROGRAMME 142 -->
 
 # Enseignement supérieur et recherche agricoles
 
@@ -21531,7 +20978,6 @@ L’écart entre le montant prévisionnel de crédits à recevoir en 2016 et le 
 <!-- /sommaire -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Enseignement supérieur et recherche agricoles Programme n° 142 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -21550,7 +20996,6 @@ L'ENSP de Versailles, les ENSAP de Lille et de Bordeaux et l'INSA Centre Val de 
 Enfin, l’expérimentation, consistant à organiser et faire fonctionner le brevet de technicien supérieur agricole (BTSA) suivant les principes et exigences du processus de Bologne (semestre, ECTS, UE, etc.), a été poursuivie pour une extension future.
 
 <!-- p. 565 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles RAPPORT ANNUEL DE PERFORMANCES Programme n° 142 565 -->
 
 Concernant la recherche et le transfert de technologie, les enjeux mondiaux de sécurité alimentaire et d’approvisionnement en eau, le réchauffement climatique et les exigences sanitaires et environnementales croissantes rendent nécessaires l’évolution des systèmes agricoles et alimentaires et le soutien au développement durable des territoires ruraux. L’ensemble du réseau des établissements d’enseignement supérieur, de recherche, et de développement agricoles est mobilisé pour contribuer à la mise en œuvre du projet agroécologique pour la France. Il s’agit notamment de développer un nouveau modèle agricole alliant une triple performance économique, écologique et sociale, mais également d’assurer et renforcer les missions d’innovation et de transfert des établissements publics de l’enseignement technique agricole dans le cadre du plan « enseigner à produire autrement ».
 
@@ -21573,7 +21018,6 @@ Enfin, la modernisation du pilotage des établissements d’enseignement supéri
 L’ensemble de ces efforts se traduit, encore une fois en 2016, par des indicateurs globalement satisfaisants. Le taux de publication en appui aux politiques publiques a atteint sa cible et le taux d’insertion à 6 mois des diplômés progresse.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Enseignement supérieur et recherche agricoles Programme n° 142 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -21590,7 +21034,6 @@ OBJECTIF 1 Former des ingénieurs, des vétérinaires et des paysagistes répond
 ### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l'appui aux politiques publiques
 
 <!-- p. 567 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement supérieur et recherche agricoles Programme n° 142 567 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -21630,7 +21073,6 @@ Commentaires techniques
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Commentaires techniques
 
@@ -21665,7 +21107,6 @@ Mode de calcul: les publications sont comptabilisées selon différentes catégo
 Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques se stabilise.
 
 <!-- p. 569 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 569 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -21704,7 +21145,6 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -21735,7 +21175,6 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 <!-- /tableau -->
 
 <!-- p. 571 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 571 -->
 
 <!-- tableau id=p571-t237 pages=571 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -21765,7 +21204,6 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 (*) y.c. FDC et ADP
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -21809,7 +21247,6 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 <!-- /tableau -->
 
 <!-- p. 573 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 573 -->
 
 <!-- tableau id=p573-t138 pages=573 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -21828,7 +21265,6 @@ Après une baisse durant les années 2013 et 2014, l’indicateur relatif à la 
 <!-- /tableau -->
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES10
 
@@ -21861,7 +21297,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^11]: 11 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 575 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 575 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -21914,7 +21349,6 @@ L'écart entre le PLF et la LFI s'explique par :
 - annulation de crédits de 750 765 € en AE et de 690 438 € en CP par le décret n° 2016-1652 du 2 décembre 2016 portant sur des crédits mis en réserve initiale du programme.
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### S’agissant du titre 2, les mouvements de crédits intervenus en gestion sont les suivants :
 
@@ -21957,7 +21391,6 @@ Les crédits de titre 2 n’ont pas fait l’objet d’opérations de surgel ou 
 <!-- /tableau -->
 
 <!-- p. 577 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 577 -->
 
 <!-- tableau id=p577-t126 pages=577 -->
 - **Unité** : (en ETPT)
@@ -22003,7 +21436,6 @@ Dans le cadre de la priorité gouvernementale donnée à l’enseignement et à 
 Il convient de noter que la catégorie « A techniques » comprend également des enseignants-chercheurs dont le corps d’appartenance (par exemple les ingénieurs de l’agriculture et de l’environnement ou encore les ingénieurs des ponts, des eaux et des forêts) ne permet pas de les rattacher à la catégorie « Enseignants ».
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### SORTIES RÉALISÉES EN 2016
 
@@ -22047,7 +21479,6 @@ Les 44 ETPT imputés dans la catégorie « Autres » correspondent également à
 Les 29 ETPT affectés sur l'action 02 – « Recherche, développement et transfert de technologie » exercent des missions de développement technologique, de coopération et de formation par la recherche hors du périmètre des missions des établissements d'enseignement supérieur agricole.
 
 <!-- p. 579 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 579 -->
 
 <!-- tableau id=p579-t138 pages=579 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -22109,7 +21540,6 @@ Des allocations d'aide au retour à l'emploi ont été versées à hauteur de 0,
 En 2016, le montant total des dépenses de personnel (hors CAS Pensions) est de 136,4 M€, soit une augmentation de 2,6 % par rapport à l'exécution 2015 retraitée.
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La ligne « Autres » de la catégorie « Débasage de dépenses au profil atypique » correspond à une minoration des dépenses par des rétablissements de crédits.
 
@@ -22155,7 +21585,6 @@ Le protocole Parcours professionnels, carrières et rémunérations (PPCR) se tr
 La mise en œuvre du RIFSEEP (régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel) a représenté 0,05 M€.
 
 <!-- p. 581 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 581 -->
 
 Les autres mesures catégorielles ont été gérées suivant des orientations communes pour l'ensemble des programmes du ministère comportant des dépenses de personnel (programmes 142, 143, 206 et 215). En 2016, elles ont constitué pour le programme 142 une dépense de 0,58 M€ correspondant, pour l'essentiel, à la poursuite de mesures engagées les années précédentes :
 
@@ -22202,7 +21631,6 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 CPER 2015-2020
 
@@ -22232,7 +21660,6 @@ Dans le cadre des contrats de plan État-Région 2015-2020, l’ENVA a bénéfic
 <!-- /tableau -->
 
 <!-- p. 583 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 583 -->
 
 <!-- tableau id=p583-t161 pages=583 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -22268,7 +21695,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -22287,7 +21713,6 @@ L'estimation de 10,2 M€ d'AE non couverts par des paiements au 31 décembre 20
 - la poursuite de la rénovation des bâtiments à l’ENSP pour 0,4 M€.
 
 <!-- p. 585 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 585 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -22333,7 +21758,6 @@ Ces crédits ont permis de financer des actions de formation professionnelle con
 Ces crédits ont été versés pour le fonctionnement des douze établissements d’enseignement supérieur publics, qui ont accueilli environ 10 000 étudiants à la rentrée 2016, ainsi que pour celui de l’Institut agronomique, vétérinaire et forestier de France (IAVFF). L'année 2016 est marquée par la mise en œuvre des mesures en vigueur dans le cadre de l'état d'urgence, soit environ 0,75 M€ de dépenses exceptionnelles.
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Organisation des concours de recrutement des étudiants : AE =1 097 420 € CP =1 097 420 €
 
@@ -22378,7 +21802,6 @@ Les étudiants de l’enseignement supérieur agricole ont bénéficié de deux 
 \1.   Les bourses sur critères sociaux : 13 015 440 € en AE = CP Les bourses sur critères sociaux sont gérées depuis la rentrée scolaire 2015 par le CNOUS avec application des critères nationaux relatifs au barème et aux montants versés. L'année 2016 a été marquée par l'annonce du Premier ministre, le 11 avril, de la fusion des échelons 0 et 0bis (induisant le versement effectif d'une bourse sur critère sociaux à tous les éligibles) et la mise en place de l'aide à la recherche du premier emploi (ARPE) pour accompagner l'insertion professionnelle des jeunes diplômés. À cela s'est ajoutée l'évolution des aides au mérite dont les modalités ont été revues depuis l'entrée en vigueur de la loi n° 2014-1170 du 13 octobre 2014 d'avenir pour l'agriculture, l'alimentation et la forêt.
 
 <!-- p. 587 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 587 -->
 
 Le ministère en charge de l'agriculture, tout comme celui en charge de l'enseignement supérieur et de la recherche, compense partiellement aux établissements les exonérations de frais d'inscription découlant de l'attribution de bourses sur critères sociaux. Le nombre de bénéficiaires des bourses sur critères sociaux et des aides d’urgence, à la rentrée 2016, s’élève à 3 630 étudiants. 48 % d'entre eux sont à l'échelon 0bis (exonération de frais d'inscription, de sécurité sociale et versement de 1 009 € de bourse) et 20 % touchent plus de 3 500 € (échelons 4 à 7).
 
@@ -22413,7 +21836,6 @@ Par traité international, la France s’est engagée à doter annuellement le s
 L'exécution 2016 a été marquée par l’amplification de la menace d’attentat avec la réaffectation de crédits vers la sécurisation des campus et bâtiments (clôtures, vidéosurveillance, etc.) pour 0,7 M€ Le reste des crédits a permis d’engager des travaux de mise en sécurité (réhabilitation de bâtiments, électricité, alarmes incendie), de mise aux normes sanitaires (réseaux d’assainissement notamment) ou d’accessibilité dans les autres établissements.
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les CP ont permis de couvrir des autorisations d’engagement ouvertes en 2016(4,2 M€) et de solder des opérations engagées antérieurement.
 
@@ -22451,7 +21873,6 @@ Les moyens versés à l’IRSTEA ont servi au soutien d’activités de recherch
 L’exécution des crédits inscrits en LFI a été intégrale, soit 22,03 M€.
 
 <!-- p. 589 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 589 -->
 
 ### L’Institut national de la recherche agronomique (INRA) : AE = 1 338 598 € CP = 1 338 598 €
 
@@ -22496,7 +21917,6 @@ Afin de stimuler l’innovation, en application de la loi n°2006-11 du 5 janvie
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » (ACTA/ACTIA) du rapport annuel de performance de ce programme.
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -22529,7 +21949,6 @@ L’écart entre la LFI 2016 et la réalisation 2016 s’explique par la mise en
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 591 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 591 -->
 
 <!-- tableau id=p591-t138 pages=591 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -22554,7 +21973,6 @@ Schéma d’emplois 2016 en ETP
 Les éléments concernant le schéma d'emploi pour 2016 seront transmis ultérieurement par la DGER, et seront présentés dans le PAP 2018.
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -22605,7 +22023,6 @@ Le financement 2016 de l’ACTA par le programme 776 s’élève à 5,96 M€ en
 <!-- /tableau -->
 
 <!-- p. 593 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 593 -->
 
 Les écarts constatés entre la LFI 2016 et son exécution s’expliquent essentiellement par l’annulation de crédits sur le programme 142.
 
@@ -22652,7 +22069,6 @@ L’écart entre le compte financier et le tableau de financement de l’État s
 (1) cf. commentaires ci-après
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -22706,7 +22122,6 @@ L'IRSTEA est rattaché à titre principal au programme 172 – Recherches scient
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) La prévision 2016 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificatives 2016 (3) Selon les informations fournies dans le RAP du programme chef de file pour cet opérateur 172 / Recherches scientifiques et technologiques pluridisciplinaires .
 
 <!-- p. 595 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 595 -->
 
 ### Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -22746,7 +22161,6 @@ La mise en œuvre de la loi n°2014-1170 du 13 octobre 2014 d’avenir pour l’
 Les écarts constatés entre la LFI 2016 et son exécution s’expliquent essentiellement par l’annulation de crédits sur le programme 142. L’évolution constatée entre l’exécution 2015 et celle de 2016 sur les dotations en fonds propres s’explique par l’activation du CPER 2015-2020 en 2015 notamment par l’engagement d’AE auprès de l’ENVA, opération non renouvelée en 2016. Les établissements constatent en SCSP les subventions octroyées dans le cadre de la compensation de l’exonération des droits de scolarité des étudiants boursiers, la subvention pour le CAS pension, la subvention pour le soutien à la recherche. De plus, le montant inscrit en financement de l’actif par l’État ne correspond pas nécessairement au montant des CP notifié : ils comptabilisent des subventions reçues les années précédentes en fonction de la réalisation des opérations.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -22795,7 +22209,6 @@ Un décalage temporel est constaté dans la perception des recettes issues des c
 La diminution des ressources propres entre le BI 2016 et le CF 2016 en situation patrimoniale provient du fait qu'en budget initial les établissements ont continué à intégrer les prestations internes dans leur tableau de situation patrimoniale alors qu'en compte financier conformément aux règles édictées (décret 2012 GBCP) elles en ont été exclues. Ces prestations internes retracées en compte de classe 1 s'élèvent à environ 4,3 M€ au compte financier 2016.
 
 <!-- p. 597 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 597 -->
 
 ### Tableau de financement agrégé 2016
 
@@ -22846,7 +22259,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 598 -->
-<!-- entete-page: 598 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
 ### Dépenses par destination 2016
 
@@ -22898,7 +22310,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 6 194
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 599 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 599 -->
 
 <!-- tableau id=p599-t164 pages=599 -->
 - **Titre** : Le tableau plus haut reproduit devrait apparaître de la façon suivante. Les informations n'ont pas pu y être intégrées en raison d'un problème technique.
@@ -22953,7 +22364,6 @@ Le solde budgétaire, fortement excédentaire, constate pour partie l’opérati
 <!-- /tableau -->
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p600-t174 pages=600 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -22996,7 +22406,6 @@ Le solde budgétaire, fortement excédentaire, constate pour partie l’opérati
 (1)  Somme des crédits encaissés / consommés par l’opérateur en 2015 au titre des différents projets auxquels il participe (qu’il en soit le coordinateur ou non). Ces chiffres sont repris des PAP 2017. (2) Prévision du montant des crédits encaissés / consommés par l’opérateur en 2016. Ces chiffres sont repris des PAP 2017. (3) Crédits réellement reçus / consommés par l’opérateur pendant l’année 2016 (entre le 01/01/2016 et le 31/12/2016).
 
 <!-- p. 601 -->
-<!-- entete-page: PLR 2016 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 601 -->
 
 ### INRA - Institut national de la recherche agronomique
 

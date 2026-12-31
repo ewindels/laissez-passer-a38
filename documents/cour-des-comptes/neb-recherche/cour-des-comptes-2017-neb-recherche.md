@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Recherche et Enseignement supérieur
 
@@ -55,12 +54,10 @@ errata: []
 ###### Programme 231 – Vie étudiante
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 3 -->
 
 ## Synthèse
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 22
 
@@ -69,7 +66,6 @@ errata: []
 - CEA - CIRAD - CNES - CNRS - IFP Énergies nouvelles - IFREMER - INRA - INRIA - INSERM - Institut Mines-Télécom - IRD - IRSN - Réseau des œuvres universitaires et scolaires - Universités et assimilés
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 5 -->
 
 #### Les principales données de la mission
 
@@ -82,7 +78,6 @@ La MIRES compte, en 2017 15 dépenses fiscales rattachées à ses programmes à 
 À ces financements, il convient d’ajouter les crédits extrabudgétaires des programmes d’investissements d’avenir (PIA), chiffrés par la Cour, dans son rapport thématique de juin 2013 relatif au financement public de la recherche, à une moyenne d’1 Md€ par an, pour le seul PIA 1, sur la période 2012-2020. Les derniers chiffres disponibles pour les PIA 1 et 2 au titre de 2017 confirment cet ordre de grandeur et font état, pour les actions rattachées à la mission, d’environ 867 M€ de dépenses directes annuelles auxquelles s’ajoutent 356,14 M€ de rémunération annuelle des dotations non consommables, soit un total de ressources annuelles d’environ 1,22 Md€.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -105,7 +100,6 @@ b) Des pratiques budgétaires hétérodoxes
 Les règles de gestion fixées par la LOLF ont été respectées dans l’ensemble. On relève toutefois le constat récurrent d’une interprétation contestable, par le responsable du programme 191 - Recherche duale (civile et militaire), de l’article 95 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Les subventions pour charges de service public (SCSP) d’opérateurs de l’État, même si elles peuvent s’inscrire dans un pilotage stratégique pluriannuel, ne sauraient être considérées comme des dépenses inéluctables et obligatoires au sens du droit budgétaire. Une inflexion positive semble toutefois se dessiner pour la budgétisation 2018, dont la Cour cherchera à obtenir confirmation lors de ses diligences conduites sur la gestion budgétaire.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 7 -->
 
 c) Une information financière à consolider et dont le partage n’est
 
@@ -130,7 +124,6 @@ Par ailleurs, les études d’impact sur le CIR doivent se poursuivre, afin de b
 [^1]: 1 40 391 logements réalisés sur la période 2013-2017, source MESRI
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 f) Un manque de transparence dans l’emploi des crédits destinés
 
@@ -151,7 +144,6 @@ Les principales critiques effectuées par la Cour sur la démarche de performanc
 Après avoir examiné l’exécution de l’exercice 2016, la Cour avait formulé sept recommandations relatives à la soutenabilité, dont elle attendait une mise en œuvre par les gestionnaires de la mission. Le tableau ci-dessous en présente le suivi par la Cour.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 9 -->
 
 <!-- tableau id=p009-t187 pages=9 -->
 | Recommandation | Mise en œuvre | Suites réservées |
@@ -170,7 +162,6 @@ Après avoir examiné l’exécution de l’exercice 2016, la Cour avait formul�
 Après avoir examiné l’exécution de l’exercice 2017, la Cour formule les recommandations suivantes, au titre des principes du droit budgétaire, de la qualité de l’information financière et de l’efficience de la gestion. Leurs intitulés comprennent mention, entre parenthèses, de l’année de gestion correspondant à leur première occurrence dans la NEB, ainsi que d’une astérisque indiquant leur reprise au référé du Premier président au ministre de l’action et des comptes publics du 19 juillet 2017 relatif aux recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la loi de finances pour 2018.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Recommandation n° 1 (2013*) : veiller, dans les meilleurs délais, à ce que les documents prévisionnels de gestion soumis au visa du CBCM en début d’exercice n’anticipent pas le dégel de la réserve de précaution.
 
@@ -191,7 +182,6 @@ Recommandation n° 8 (2016) : poursuivre le travail de fiabilisation des créanc
 Recommandation n° 9 (2015) : achever dans les meilleurs délais les études d’impact des dépenses fiscales du programme 192 et supprimer les mesures caractérisées par un chiffrage minime ou inexistant.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 11 -->
 
 ## Sommaire
 
@@ -214,7 +204,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 85 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 86
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -233,7 +222,6 @@ La recherche, contrairement aux années précédentes, bénéficie, elle aussi, 
 [^2]: 2 11,89 Md€ au titre du PIA 1 et 2,94 Md€ au titre du PIA 2. Le PIA 3, dans le cadre de la mission Investissements d’avenir dont l’exécution budgétaire est analysée séparément ajoute, à compter de 2017, 5,9 Md€ en AE au profit de l’enseignement, de la recherche et de sa valorisation.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 13 -->
 
 Cette tendance haussière du budget de l’enseignement supérieur et de la recherche se poursuit en LFI 2018, ainsi que l’illustre le graphique ci-dessous, avec, en CP, une progression de 2,7 % des crédits votés, avec + 0,7 % au titre de l’enseignement supérieur et + 4,4 % pour la recherche.
 
@@ -248,7 +236,6 @@ CP 17-18
 Source : Cour des comptes d’après les LFI 2016 et 2017. Note : la détermination des crédits de la recherche se fait par agrégation des crédits des programmes 172, 193, 190, 191, 186 dans leur totalité, et des programmes 150 (action 17), 192 (actions 2 et 3) et 142 (action 2), conformément à une convention adoptée par la Cour dans son rapport de 2013 sur le financement public de la recherche. L’effet de périmètre observé en LFI 2016 sur les crédits du programme, qui intégraient en action 15 un ressaut important pour financer les charges nucléaires de long terme des installations du CEA, ne nécessite plus de retraitement, ces crédits étant de même niveau en LFI 2017.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -269,7 +256,6 @@ Les transferts prévus au PLF affectent marginalement l’équilibre général d
 [^3]: 3 Aucune mesure de périmètre significative n’est intervenue en cours de gestion. Les seules mesures de périmètre affectant les programmes 150 et 231 ont été prévues en LFI et se montent à -1,50 M€ en AE=CP pour les deux programmes.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 15 -->
 
 <!-- tableau id=p015-t214 pages=15 -->
 - **Titre** : Tableau n° 1 : Exécution des crédits en 2017 (en M€)
@@ -314,7 +300,6 @@ Les transferts prévus au PLF affectent marginalement l’équilibre général d
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au cours de la discussion parlementaire, un amendement AN II-121 a minoré les crédits inscrits sur la mission afin de garantir le respect de la norme de dépense sous-jacente au projet de loi de finances 2017 : les crédits du programme 150 ont ainsi été réduits de 2 M€ sur le dispositif jeune entreprise universitaire (JEU), ceux du programme 231 de 34 M€ sur les crédits de l’Aide à la recherche du premier emploi (ARPE). Ce même amendement a minoré de 11,5 M€ les crédits du programme 193 destinés à EUMETSAT, de 11,08 M€ ceux du programme 190, de 6 M€ les crédits du programme 192, de 3 M€ ceux du programme 186 et de 1 M€ les crédits du programme 142.
 
@@ -329,7 +314,6 @@ Sur le programme 150, les CP votés en LFI 2017 excèdent de 333,8 M€ les cré
 [^4]: 4 Les subventions pour charge de service public des établissements passés aux RCE incluent les crédits de masse salariale qui sont donc inclus dans le titre 3 et non le titre 2.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 17 -->
 
 Sur le programme 231, les CP votés en 2017 excèdent de 201,3 M€ ceux votés en LFI 2016. Cette différence repose notamment sur la prévision de la dynamique des dépenses liées aux aides aux étudiants (+66,4 M€) et la mise en œuvre de deux mesures spécifiques concernant les aides directes : la monétisation de l’ensemble des échelons de bourses sur critères sociaux (BCS) (+ 25,6 M€) et la création de l’aide à la recherche du premier emploi (ARPE) pour 58 M€5.
 
@@ -350,7 +334,6 @@ La prévision de dépense qui sous-tend la budgétisation LFI intégrait, pour l
 [^5]: 5 5 L’aide à la recherche du premier emploi avait initialement été budgétée pour un montant de 92 M€. Un amendement parlementaire a minoré la ressource de 34 M€. 6 Source : MESRI
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 « parcours professionnels, carrières et rémunérations » - PPCR, et régime indemnitaire tenant compte des fonctions, des sujétions, de l'expertise et de l'engagement professionnel - RIFSEEP).
 
@@ -363,7 +346,6 @@ Les contributions aux OSI et TGIR internationales, de même que les dépenses li
 [^7]: 7 Les dotations et contributions aux très grandes infrastructures de recherche (TGIR) internationales augmentent de +4,5 M€, tandis que celles visant les organisations scientifiques internationales progressent de +125 M€, notamment pour European spallation source - ESS (+47 M€ en AE et +28 M€ en CP) et l’agence spatiale européenne (ESA, +79,3 M€). Ces chiffres tiennent compte de l’amendement qui est venu minorer de 11,5 M€ les crédits destinés à l’organisation pour l’exploitation des satellites météorologiques (EUMETSAT), afin de garantir le respect de la norme de dépense sous-jacente au projet de loi de finances 2017.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 19 -->
 
 2017, de « passer-outre » aux refus de visa, par le CBCM, des décisions attributives de subvention aux OSI.
 
@@ -384,7 +366,6 @@ S’agissant de la présentation des dépenses de subventions versées aux organ
 [^8]: 8 Amendement n°II-121 du 18 novembre 2016 voté à l'Assemblée nationale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Recommandation n° 3 (recommandation nouvelle, 2017): identifier précisément les dépenses obligatoires et les dépenses inéluctables du programme 191 ; la Cour ayant constaté que le document prévisionnel de gestion 2018 veille d’ores et déjà à intégrer cette logique.
 
@@ -403,7 +384,6 @@ S’agissant des crédits de paiement, les modifications constatées ont amené 
 -Une baisse de 40 % de la dotation destinée au Fonds unique interministériel qui passe de 125,5 M€ à 75 M€. Toutefois, la lettre plafond avait prévu le dégel de la mise en réserve dès le début de gestion 2017 à hauteur de 20 M€ en CP, pour porter le montant total des CP disponibles en gestion à 95 M€ ;
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 21 -->
 
 -Une diminution de 15 % de la dotation destinée au Fonds de compétitivité des entreprises (FCE) hors FUI qui est passée de 57,9 M€ à 49,2 M€.
 
@@ -422,7 +402,6 @@ La loi de finances pour 2017 a acté le transfert, intervenu en gestion en 2016,
 La dotation 2017 du programme 142 a été construite sur une augmentation de 641 250€ en AE et en CP par rapport à la LFI 2016, correspondant principalement à l’extension en année pleine des mesures relatives à l’évolution des bourses (aides au mérite, fusion d’échelon, montée en charge de l’aide à la recherche du premier emploi).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 1.1.2.9 Recherche culturelle et culture scientifique
 
@@ -445,7 +424,6 @@ Les modalités de constitution de la réserve de précaution pour les programmes
 [^9]: 9 Dont 93 500 € de majoration en AE et CP, à la suite de deux amendements au PLF. 10 Contrats de projets État-régions, subvention aux incubateurs, concours I-Lab et subvention à l’ANRT pour les bourses CIFRE.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 23 -->
 
 Les modalités de constitution de la réserve de précaution des autres programmes n’ont pas spécifiquement évolué en 201713. Pour le programme 150, la méthode de mise en réserve forfaitaire sur les crédits destinés aux opérateurs a été reconduite. Cette dérogation revient à exonérer les opérateurs de l’essentiel de leur effort en matière de réserve puisque l’application des règles de droit commun issues de la circulaire du 24 août 2016 auraient conduit à une réserve de près de 250 M€14.
 
@@ -454,7 +432,6 @@ Concernant les opérateurs du programme 150, la Cour avait relevé l’année de
 [^11]: 11 La circulaire relative à la gestion budgétaire et comptable publique des organismes et des opérateurs de l’État pour 2016 (n° 2B2O-15-3028 du 20 août 2015 avait conduit à exclure les dépenses d’investissement de l’assiette de référence, pour le calcul du taux de gel applicable aux subventions pour charge de service public (SCSP) des opérateurs. 12 Les taux retenus par l’exposé général des motifs du PLF 2016, maintenus en 2017, sont de 0,5% des autorisations d’engagement (AE) et des crédits de paiement (CP) ouverts sur le titre 2, et de 8,0% des AE et CP ouverts sur les autres titres du budget de l’Etat. 13 Application des taux normés (0,5 % et 8 %) modulés selon la destination des crédits (notamment la proportion de rémunération de personnel par les opérateurs). 14 Le montant de la SCSP inscrite au titre des financements des opérateurs du programme 150 représente 12 488 MD€. En appliquant par hypothèse le taux réduit « titre 2 » 0,5 % à 80 % de cette somme, et le taux normal aux 20 % restants, on obtient un montant de 250 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 On relève par ailleurs que le MTES notifie les SCSP allouées à certains de ses opérateurs15 de recherche en mentionnant un montant de crédits mis en réserve, ce qui tend à suggérer à tort que ces montants peuvent être pris en compte dans les prévisions d’exécution.
 
@@ -469,7 +446,6 @@ S’agissant de l’Institut national de recherche en sciences et technologies p
 [^15]: 15 Cas par exemple du CEA, de l’IFPEN ou de l’IFSTTAR. 16 Pour le CNOUS, la réserve est portée en 2018 à 0,5 % sur les crédits correspondants à la masse salariale de l’opérateur et 5 % sur les autres crédits (source : MESRI).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 25 -->
 
 ###### 1.2.1.2 Les mouvements de fongibilité asymétrique
 
@@ -486,7 +462,6 @@ Pour le programme 150, le montant de fonds de concours et d’attribution de pro
 [^17]: 17 Ces FDC s’élèvent : pour le programme 150, à 1,47 M€ en AE et 19,38 M€ en CP (cette différence s’expliquant par le fait qu’il s’agit de crédits finançant des opérations CPER pour lesquelles les AE ont été ouvertes antérieurement) ; pour le programme 231, à 10,54 M€ en AE et 9,98 M€ en CP (ils proviennent pour un tiers d’opérations CPER et pour 2/3 du remboursement du capital de prêts d’honneur attribués à certains étudiants, remplacés depuis 2008 par des produits bancaires garantis par l’État) ; pour le programme 172, à 1,6 M€ en AE=CP correspondant à des projets de recherche européens et au paiement de frais d’organisation de la conférence de Paris sur le climat de 2015 ; pour le programme 186, à 1,27 M€ en AE et 1,6 M€ en CP. Le programme 142 n’est concerné par aucun fonds de concours ni attribution de produits. 18 PAP 2017 p. 105
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ##### 1.2.2 Les mouvements effectués par voie réglementaire ou législative
 
@@ -507,7 +482,6 @@ S’agissant du programme 191, les mesures intervenues en gestion 2017 ont été
 Suite à l’annulation partielle de la réserve 2016 (décret n°2016-1652 du 2 décembre 2016 ; 7,8 M€ en AE et en CP annulés sur le P191), la réserve restante (5 608 872 €) a été engagée dans CHORUS en gestion 2016. Le paiement nécessitait une dérogation à la date limite d’ordonnancement, qui a été rejetée par la direction du budget. En outre, compte tenu de la parution tardive au JORF, le 14/12/2016, du décret n° 2016-1702 de transfert de 0,3 M€ en AE=CP en provenance du programme 146 destiné au versement de la part du ministère de la défense, 19 À titre de comparaison, environ 150 M€ de crédits annulés au titre des deux décrets d’avance de juin et octobre 2016. En 2015, environ 175 M€ d’AE et 218 M€ de CP avaient été annulés à la faveur de trois décrets (deux décrets d’avance en avril et octobre, et un décret d’annulation en juin).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 27 -->
 
 dans la contribution financière exceptionnelle des utilisateurs de neutronographie, pour le maintien de la disponibilité du moyen d’essai ORPHEE20, le dossier n’a pu être engagé en 2016. Pour les raisons évoquées ci-avant, et compte tenu de la limite de 3 % prévue par la LOLF, les crédits en CP ont été reportés (pour un montant de 5 402 242 €).
 
@@ -526,7 +500,6 @@ En considérant les deux décrets de juillet et celui de novembre, environ 1,5 %
 [^20]: 20 ORPHEE est un réacteur nucléaire de recherche du centre CEA de Saclay. Il est essentiellement destiné à fournir des faisceaux de neutrons pour les besoins de la recherche fondamentale. 21 74,05 M€ en AE et 62,05 M€ en CP, montants alors déjà nettement inférieurs à ceux de 2015 (188,52 M€ en AE et 196,40 M€ en CP).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 On note enfin qu’à rebours du décret d’avance de novembre, la deuxième loi de finances rectificative (LFR) pour 2017 n° 2017-1775 du 28 décembre 2017, a ouvert 50,8 M€ (contre 75 M€ envisagés en PLFR) en AE et en CP, sur les crédits hors titre 2 du programme 172. Des annulations modestes (100 652 € en AE et CP) ont également été opérées sur le programme 142. Les ouvertures ne traduisent toutefois pas une insuffisance des moyens disponibles en fin de gestion, mais s’inscrivent dans le cadre d'un redéploiement de crédits au titre du PIA23.
 
@@ -535,7 +508,6 @@ On note enfin qu’à rebours du décret d’avance de novembre, la deuxième lo
 En ce qui concerne les programmes recherche du MESRI, comme les années précédentes, les insuffisances de financement pour les contributions appelées par des organismes et infrastructures internationaux (OSI et TGIR internationales) ont pu être comblées en mobilisant une partie de la réserve, après mise en œuvre d’une procédure lourde de passer outre au refus de visa d’engagement opposé par le CBCM au ministère24. Il est à noter à cet égard que la contribution à l’organisation EUMETSAT, dont la dotation au titre du programme 193 avait été diminuée de 11,5 M€ par amendement lors du débat parlementaire, n’a pu être honorée qu’en mobilisant une contribution propre de Météo France et un dégel partiel de la réserve de précaution du programme, intervenu dès le mois de mars 2017, à hauteur de 22,4 M€ en AE et CP. Le caractère artificiel des mises 22 Programmes 192 du MEFI (8,9 % des CP votés en LFI), 191 du ministère des Armées (10,4 % des CP), 190 du ministère de la transition écologique et solidaire (MTES) avec 4,7 % des CP et 186 du ministère de la culture (4,3 % des CP). 23 Redéploiements en provenance des actions, opérées par l'agence de l'environnement et de la maîtrise de l'énergie (ADEME), « Véhicule du futur » (pour 40 M€) et « Démonstrateurs » (pour 10,8 M€), vers l'action « Equipex » portée par l'agence nationale de la recherche (ANR). Par ailleurs, 10,8 M€ ont été redéployés sans rétablissement de crédits, entre les actions « instituts pour la transition énergétique » et « sûreté nucléaire », toutes deux opérées par l’ANR. 24 Cette procédure, se déroulant entre le 13 janvier et le 9 mars 2017, a porté sur une série d’engagements, parmi lesquels : la contribution de la France à l’organisation européenne pour la recherche nucléaire (CERN), à hauteur de 160,37 MCHF ; la contribution à au centre européen pour les prévisions météorologiques à moyen terme (CEPMMT), pour 6,51 M£ ; et un ensemble de contributions libellées en €, à hauteur de 121,53 M€ se répartissant entre les organismes suivants : observatoire européen austral (ESO), pour 31,73 M€ ; European synchrotron radiation facility (ESRF), pour 25,45 M€ ; institut Max von Laue Paul Langevin (ILL), pour 29,54 M€ ; European spallation source (ESS) pour 47,13 M€ (en AE) ; laboratoire européen de biologie moléculaire (LEBM), pour 16,38 M€ ; et conférence européenne de biologie moléculaire (EMBC), pour 3,04 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 29 -->
 
 en réserve de tels crédits est une nouvelle fois confirmé par le schéma de financement nécessaire en gestion 2017 pour honorer l’engagement. La réserve du programme 231 a fait l’objet d’un gel complémentaire pour financer la mise en œuvre du PPCR sur le programme 172, à hauteur de 13,6 M€ suite à la parution au printemps 2017 des grilles de corps de fonctionnaires spécifiques à la recherche, complémentaires à celles validées en octobre 2016. Ce montant est intégré en budgétisation 2018 dans les subventions pour charges de service public (SCSP) des opérateurs.
 
@@ -558,7 +530,6 @@ Contrairement aux années précédentes, il n’a pas été fait recours en fin 
 Pour le programme 142, la NEB 2015 indiquait qu’un report de charges de 1,16 M€, reliquat de la « dette » accumulée par l’État envers les établissements d’enseignement supérieur agricole privé, au titre de la période 2003-2009, demeurait début 2015, dont la résorption n’avait pas été prévue dans la budgétisation 2015 (mais dont une fraction de 0,27 M€ avait été résorbée en fin d’exercice 2015, par dégel de la réserve). Ce sujet avait fait l’objet de la recommandation n° 4 : « Décider et construire un schéma de résorption des reports de charges récurrents, liés aux établissements d’enseignement supérieur agricole privé sur le programme 142 ». Au 31 décembre 2016, cette dette s’élevait encore à 280 384 € en AE et 711 653 € en CP. Ce reliquat de dette a pu être apuré au cours de la gestion 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Reports du programmes 150
 
@@ -573,7 +544,6 @@ La comparaison des exécutions 2016 et 2017 montre une progression plus forte qu
 Dans le cas du programme 190, cette progression se rattache au dernier versement de 270 M€ de CP effectué par voie de fonds de concours dans le cadre du financement public du programme A350 (cf. ci-après point 2.6 « Les programmes d’investissement d’avenir »). S’agissant du programme 172, outre l’augmentation générale de la budgétisation en LFI, l’effet observé tient au non renouvellement des reports de CP massifs observés sur ce programme lors des gestions précédentes. La procédure dite de « CP pilotés », qui consistait à consommer des AE en reportant, pour plusieurs dizaines de M€ les CP correspondants, était rendue possible par la mobilisation astucieuse des importants volumes de trésorerie disponible en fin d’année dans les comptes de certains opérateurs. Elle biaisait toutefois l’appréciation du respect de la norme de dépenses en CP. Son interruption fin 2017 participe donc d’une évolution bénéfique à la sincérité et à la lisibilité des données d’exécution budgétaire, même si elle se traduit en première occurrence par un ressaut apparent du niveau de dépenses.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 31 -->
 
 <!-- tableau id=p031-t246 pages=31 -->
 - **Titre** : Tableau n° 2 : Comparaison des exécutions 2016 et 2017 (CP)
@@ -616,7 +586,6 @@ La LPFP 2014-2019 a décliné la norme de dépense, hors charge de la dette et p
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Au titre des effets de périmètre, on relève une importante évolution intervenue en LFI 2016 sur le programme 190, dont le périmètre a été élargi pour inclure l’ensemble des fonds dédiés à la couverture des charges nucléaires de long terme du CEA pour les installations en exploitation ou à l'arrêt au 31 décembre 2009 ; et le financement des opérations de démantèlement et assainissement en cours (+271 M€ en provenance du compte d’affectation spéciale Participations financières de l’État). L’exécution 2017 inclut enfin, par rapport à la norme établie en LPFP, un important volume de fonds de concours sur le programme 190, dans le cadre du programme de financement de l’A350 (+ 270 M€).
 
@@ -625,7 +594,6 @@ Hors effets de périmètre et fonds de concours, l’écart de l’exécution pa
 25 Explications du MESRI de l’écart entre la LFI et la LPFP : - Sur le P150, les crédits de titre 2 s’écartent de -84 M€ en raison du passage d’établissements au régime des « responsabilités et compétences élargies » (RCE). La masse salariale du HT2 s’est en revanche accru par rapport à la cible de la LPFP en raison, d’une part, du relèvement du point d’indice de la fonction publique de 0,6% en juillet 2016, puis de 0,6% en février 2017 et, d’autre part, de la sous-estimation en LPFP du coût du PPCR et des transferts en RCE. Cette augmentation est également liée à la mesure dite « démographie étudiante » de 100 M€ en LFI 2017. Les crédits de fonctionnement ont moins diminué que prévu (-42 M€) à la suite de l’annulation en LFI 2016 de la mesure d’économie dite de « contribution au redressement des comptes publics » de 100 M€ prévue dans la LPFP. - Sur le P231, l’accroissement des crédits alloués aux bourses sur critères sociaux par rapport à la LPFP procède de la fusion des échelons 0/0bis et de l’abandon du tendanciel des mesures d’économies prévues dans la LPFP, en particulier le contrôle d’assiduité. Sur les autres directes, l’écart s’explique par la création de l’ARPE en 2016 (58 M€) et la sous-estimation dans la LPFP du coût lié à la mise en œuvre de l’aide au mérite. Concernant les crédits alloués au réseau au titre de la SCSP, l’écart procède de la mise en œuvre des mesures salariales (relèvement du point d’indice, PPCR) et de la remise à niveau des crédits dédiés au logement (titre 7).
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 33 -->
 
 la fin de la gestion 2017, ce qui a mécaniquement augmenté d’autant l’exécution du programme 172.
 
@@ -652,7 +620,6 @@ Le montant des restes à payer du programme 142 s’établit à 10,72 M€ au 31
 S’agissant du programme 191, il convient de rappeler l’impact du contexte de fin de gestion 2016 sur l’exécution 2017 du programme 191. A ce titre, il convient de relever que les deux derniers dossiers de versements aux CNES et CEA sur la gestion 2016, respectivement d’un montant de 4,42 M€ en AE=CP et 1,19 M€ en AE=CP, sont parvenus au visa a priori du CBCM postérieurement à la date du 9 décembre 2016, échéance ultime fixée par le calendrier interministériel relatif à la fin de gestion.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Dans ses avis n°5186 et 5187 du 15 décembre 2016, le DCB du CBCM a demandé au service gestionnaire de bien vouloir soumettre sans délai une demande de dérogation auprès du comptable assignataire ACSIA (agence comptable des services industriels de l’armement) afin que soit autorisé par la direction du budget le versement.
 
@@ -667,7 +634,6 @@ Les enjeux sont ceux identifiés dans le cadre des précédentes notes d’exéc
 À court et moyen terme, la tension chronique sur le dispositif des aides directes aux étudiants représente un enjeu de qualité et de sincérité de la prévision. Comme l’année précédente mais dans une moindre mesure, un risque de dérapage subsiste concernant le programme 231. En effet, les crédits prévisionnels alloués aux aides directes aux étudiants n’ont pas couvert en 2017 les besoins prévisionnels et ont nécessité le dégel de la réserve de précaution. Cette tension sur le programme 231 risque de perdurer dans les années qui suivent avec l’afflux dans l’enseignement supérieur d’un nombre encore plus élevé d’élèves26. En 2017, la prévision 26 506 000 étudiants en 2015 sont entrés dans l’enseignement supérieur, 571 000 sont prévus en 2025, source, éducation.gouv.fr : https://cache.media.enseignementsup-recherche.gouv.fr/file/2017/15/2/NI5_avril2017_749152.pdf d’exécution conduisait à un besoin de crédits supplémentaires de 148 M€ selon de le DPG, qui ont été très largement financés par la réserve de précaution.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 35 -->
 
 ###### 1.4.2.1 Les engagements hors bilan liés au financement du plan de construction de 40 000 nouveaux logements étudiants engendrent des risques budgétaires à long terme
 
@@ -694,7 +660,6 @@ Entre le 31 décembre 2014 et le 31 décembre 2015, selon les chiffres figurant 
 [^27]: 27 Cour des comptes, Rapport public annuel 2015, p. 453. 28 Jaune opérateurs de l’État, p.119. Les chiffres 2017 n’ont pas encore été communiqués. 29 Sous réserve de la confirmation de la direction du budget.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Recommandation n° 4 (nouvelle, 2017) : définir une méthode de comptabilisation des engagements hors bilan unique et en imposer la mise en œuvre aux CROUS. En réaliser la synthèse au niveau du CNOUS et l’intégrer au suivi de l’opérateur par le MESRI, notamment dans le contrat d’objectifs.
 
@@ -705,7 +670,6 @@ Après les refus successifs du CBCM, en 2015 et 2016, de viser les décisions at
 À plus long terme, les engagements envers l’ESA ont fait l’objet d’une reprogrammation à moyen terme (PMT) significative à la suite du conseil d’administration du CNES de décembre 2017. Sur le fondement d’hypothèses de contributions françaises fortement revues à la hausse au titre des exercices 2018-2020 (contributions annuelles dépassant 1 Md€), le ministère anticipe une limitation du déficit cumulé de financement à un maximum de 393 M€, ce pic étant atteint fin 2018, contre 746 M€ en 2021 dans la version précédente de la PMT. Une résorption complète du déficit serait atteinte dès 2020. Cette orientation est en rupture avec les années précédentes, qui privilégiaient un lissage de l’effort financier conduisant à repousser toujours davantage l’apurement en renvoyant l’effort budgétaire à l’après 2020 (cf. schéma ci-dessous).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 37 -->
 
 ###### Graphique n° 2 : évolution prévisionnelle des transferts en LFI vers
 
@@ -730,7 +694,6 @@ Le CBCM, saisi d’un projet d’avenant à la convention de mandat entre le min
 [^30]: 30 Concernant le programme 231, les conventions conclues annuellement entre le MESRI et le CNOUS pour la gestion de certains dispositifs (aides spécifiques, aide à la
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Le contrôle a, in fine, fait remarquer que le tableau de comparaison des coûts faisait apparaître un surcoût moyen de 333 K€ sur les trois ans de la convention et un surcoût de 749 K€ sur la seule 3ème année. Ces constatations conduisent à mettre exergue la non soutenabilité budgétaire d’un maintien du taux de gestion à 2 % pour la suite des relations entre le CNOUS et le ministère.
 
@@ -747,7 +710,6 @@ Il ressort de l’examen des pièces transmises qu’il s’agit pour l’Etat d
 recherche du premier emploi, aide à la mobilité en master et aides aux apprenants de la grande école du numérique) ne prévoient aucun frais de gestion. Ceux-ci sont intégrés dans le montant de la subvention pour charges de service public versée chaque année au réseau.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 39 -->
 
 En gestion 2017, un dépassement significatif de la prévision budgétaire a également été constaté concernant le dispositif des jeunes entreprises innovantes.
 
@@ -760,7 +722,6 @@ Le financement de cette impasse a pu être réalisé par redéploiement interne 
 Les éléments recueillis sur l’appréciation de l’efficacité du dispositif JEI sont, à ce stade, plutôt convergents dans un sens positif. Compte tenu de cette dynamique constatée sur les dépenses, la question peut donc se poser d’un rebasage de l’enveloppe ou d’une restructuration du dispositif pour en réguler la montée en charge avec, par exemple, l’option d’un rétablissement de la dégressivité qui existait jusqu’à l’entrée en vigueur de la loi de finances pour 2014.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -781,7 +742,6 @@ La proportion des dépenses de personnel des opérateurs dans le programme 150 e
 Source : PAP, RAP et données MESRI
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 41 -->
 
 ###### 2.1.1.2 Un suivi mobilisant une multiplicité d’outils
 
@@ -800,7 +760,6 @@ Comme l’a déjà relevé la Cour32, le plafond d’emplois est une donnée non
 [^31]: 31 Contrôleurs budgétaires académiques placés auprès des recteurs. 32 L’autonomie financière des universités : une réforme à poursuivre, communication à la commission des finances du Sénat, juin 2015, 47 p., disponible sur www.ccomptes.fr. 33 Plafond d’emplois de la mission (source : LFI) : 259352 ; plafond d’emplois des opérateurs passés aux RCE : 143427 (source : MESRI).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 « établissement » correspondant aux emplois financés sur ressources propres.
 
@@ -831,7 +790,6 @@ Sous cette réserve, on observe depuis 2012 une augmentation du plafond d’auto
 Depuis 2013, le total des emplois sous et hors plafond des opérateurs diminue pour la plupart des programmes, à l’exception des programmes 150 et 172, mais aussi du 192. L’augmentation des effectifs s’explique en partie par des changements de périmètre intervenus en 2015 pour les programmes 172 et 19234.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 43 -->
 
 S’agissant du programme 191 (recherche duale), les plafonds d’emplois applicables à ses opérateurs relèvent d’autres programmes (172 pour le CEA et 193 pour le CNES).
 
@@ -865,7 +823,6 @@ Concernant le programme 150, la LFI 2017 a prévu la création de 1000 emplois e
 [^34]: 34 Sur le programme 192, en raison du rattachement du laboratoire national de métrologie ; sur le programme 172, du fait du rattachement en 2015 d’environ 4 500 ETPT de la direction des applications militaires du CEA.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 SCSP , titre 3), dont 345 au titre de la politique de site. 50 emplois ont été affectés aux établissements dont la masse salariale relève du titre 2.
 
@@ -884,7 +841,6 @@ Sur l’année 2017, les établissements passés aux RCE ont consommé au total 
 Le tableau ci-dessous détaille l’impact de ces mesures pour les programmes du MESRI.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 45 -->
 
 ###### Tableau n° 9 : impact des mesures générales et catégorielles appliquées en 2017, sur les dépenses de personnel des opérateurs du
 
@@ -917,7 +873,6 @@ Cette étude a été effectuée conformément à l’article 5 de la convention 
 Il s’agit de la première phase d’évaluation ayant notamment pour objectif de dresser un premier bilan de l’efficacité et de l’impact direct du programme « Nano 2017 » et de mettre au point une méthodologie permettant d’évaluer l’impact global du programme (c’est-à-dire également les retombées indirectes et induites) qui pourra être appliquée dans une seconde phase d’évaluation. Cette dernière a vocation à se dérouler après la fin du programme à horizon fin 2018-2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -948,7 +903,6 @@ La cartographie des aides directes de ce programme a sensiblement évolué depui
 [^35]: 35 comptes budgétaires 61, 62, 63 et 64, source Chorus 36 compte 61, source Chorus
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 47 -->
 
 À la différence de 2016, les crédits inscrits en LFI ont largement couvert les dépenses d’aides directes. L’écart par rapport à la LFI est inversé (+ 21,3 M€) 37 par rapport à 2016 (68M€). L’écart positif repose notamment sur un effectif réel de boursiers inférieur aux prévisions38 ainsi que sur la mise en œuvre des dispositions de la circulaire 2017 sur les modalités d’attribution des bourses selon lesquelles les dépôts de dossiers de bourses après le 31 octobre ne feraient plus l’objet de paiements rétroactifs3940. Le surdimensionnement de l’ARPE est aussi la cause d’un écart positif entre prévision et exécution. L’ARPE avait été mis en place à la rentrée 2016 et son coût (25 M€) n’avait pu être anticipé en LFI, ce dispositif est en phase d’ajustement.
 
@@ -961,7 +915,6 @@ L’exécution des crédits de titre 6 des deux programmes41 montre, par rapport
 [^37]: 37 Données Choruset CBCM 38 MESRI, réponse au questionnaire : « le PAP 2017 a été construit pour une dépense fondée sur un effectif prévisionnel de 694 066 boursiers pour le 1er semestre 2017 et de 708 432 au second semestre 2017. Le nombre de boursiers constatés à la fin août 2017 étaient de 679 671 et de 698 420 au 31 décembre 2017 ». 39 Circulaire 2017-059 du 11 avril 2017 sur les modalités d’attribution des bourses d’enseignement supérieur sur critères sociaux, des aides au mérite et à la mobilité internationale, annexe 5, point 3 de la circulaire. 40 Le montant du report de charges des bourses et autres aides communiqué lors de la conférence technique et confirmé dans le DPG est de 30 601 497 €, là où il était habituellement de 45 à 50 M€. Ces reports de charges se ventilent de la manière suivante : dossiers traités avant le 31/12/2017 et dossiers nouveaux supposés mis en paiement après le 01/01/18 (source : CBCM). 41 Ces crédits sont versés à l’ANR, à des associations ou fondations de recherche médicale et portent également les contributions françaises aux OSI ainsi qu’au projet international ITER et à la société civile GENCI (grand équipement national de calcul intensif).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### 2.3.2.2 La mise en œuvre du plan d’apurement des engagements anciens de l’ANR
 
@@ -978,7 +931,6 @@ Un redéploiement de fin de gestion à hauteur de 353 K€ a permis de couvrir l
 Concernant les dépenses discrétionnaires, l’exécution a été supérieure de 20 % à la LFI 2017. Ce dépassement s’explique par les effets deux dispositifs non programmés en loi de finances :
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 49 -->
 
 -Le fonds de concours NANO, rattaché au programme 192 mais financé par la Caisse des dépôts et consignations au titre du programme d’investissements d’avenir ; - Le dispositif « Régime d’appui pour l’innovation duale » (RAPID), financé par transfert en provenance du P 144 « Environnement et prospective de la politique de défense ».
 
@@ -1004,7 +956,6 @@ Concernant le programme 150 : Les dépenses d’investissement du titre 5 (19,2 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Pour le programme 231, les dépenses d’investissement (titres 5 et 7) représentent également une faible part (4% des AE et CP) (données chorus) du programme principalement constitué d’aides directes aux étudiants (83 % des AE et CP). La totalité des crédits d’investissements sont des crédits CPER.
 
@@ -1032,7 +983,6 @@ Au 31 décembre 2017 les versements effectués au titre du Plan Campus sont dét
 [^42]: 42 Cour des comptes, rapport public annuel 2018 p.387. 43 Source : source senat.fr, dossier législatif du PLF2018
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 51 -->
 
 Deux vagues de CPER ont été mises en œuvre.
 
@@ -1062,7 +1012,6 @@ Depuis 2008, des crédits pour un montant de 7,5M€ sont inscrits en loi de fin
 Source : MESRI- réponse aux questions complémentaires
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### 2.5 Le financement des opérateurs
 
@@ -1081,7 +1030,6 @@ Plusieurs évolutions ont eu lieu en 2017 :
 [^44]: 44 Source « Jaune » opérateurs et données MESRI 45 Aix-Marseille, Lorraine, Paris VI, Grenoble Alpes, Strasbourg, Bordeaux, Lyon I, Montpellier, Toulouse III, Paris XI, Paris VII, Nantes, Paris V, Clermont Auvergne, Rennes I 46 source : CBCM
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 53 -->
 
 -l’accession aux responsabilités et compétences élargies (RCE) au 1er janvier 2017 de la COMUE de Lyon et de la COMUE de Lille ; - la fusion de l’ENSCI Limoges et l’université de Limoges ; - la fusion des universités de Clermont-Ferrand I et II.
 
@@ -1104,7 +1052,6 @@ En dehors des crédits alloués dans le cadre des 1000 dernières créations d�
 [^47]: 47 .Source : données LFI, jaunes opérateurs 2017 et 2018)
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les crédits d’investissement (titre 7) du réseau des œuvres universitaires avaient été réduits de 46 M€ en 2016 en raison du renoncement à prélever le fonds de roulement du CROUS de Paris48. En 2017, les crédits d’investissements sont rétablis en AE et en CP (50 M€ en CP).
 
@@ -1121,7 +1068,6 @@ Les constats faits dans le rapport public consacré au bilan de l’autonomie fi
 [^48]: 48 Le fonds de roulement du CROUS de Paris s’élevait à 45,1 M€ fin 2016 (source : NEB 2016-2017) 49 L’autonomie financière des universités : une réforme à poursuivre, op. cit.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 55 -->
 
 ###### 2.5.2.2 Le suivi des crédits alloués
 
@@ -1136,7 +1082,6 @@ Le MESRI indique en 2017 ne pas disposer du recul nécessaire pour analyser la f
 [^50]: 50 Réponse à la Cour sur le suivi de la recommandation n° 6 de la NEB 2015.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Recommandation n° 7 (2013*) : assurer la traçabilité de l’utilisation des crédits extrabudgétaires et des bénéficiaires finaux de ces crédits.
 
@@ -1155,7 +1100,6 @@ La Cour relève la démarche du MESRI pour la connaissance des coûts des opéra
 [^51]: 51 SIFAC : logiciel de gestion financière utilisée par une grande majorité des établissements bénéficiant des RCE sur notre programme.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 57 -->
 
 ###### 2.5.2.4 Des outils d’alerte
 
@@ -1181,7 +1125,6 @@ Le dernier comité de pilotage du dispositif de suivi, d’alerte et d’accompa
 [^52]: 52 OREMS : Outil de remontées des emplois et de la masse salariale. 53 Ce constat est provisoire dans la mesure où il a été réalisé en observant les comptes financiers 2015 et 2016, les budgets rectificatifs 2017 et les budgets initiaux 2018. En juin prochain, l’organisation d’un nouveau COPIL permettra d’affiner la liste au regard des données exécutées 2017 et des budgets rectificatifs 2018.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les difficultés rencontrées par les opérateurs peuvent être de plusieurs origines :
 
@@ -1192,7 +1135,6 @@ L’année 2015 avait été marquée par un nombre d’opérateurs en déficit s
 La Cour avait noté, l’année dernière, que dans leur rapport conjoint consacré à la situation financière des universités, l’IGF et l’IGAENR avaient proposé en 2015 une méthode pour déterminer le niveau de fonds de roulement de ces opérateurs. Or, à l’issue du prélèvement opéré sur l’exercice 2015, des informations recueillies par les contrôleurs budgétaires académiques avaient été retenues par le MENESR, qui avait donné aux rectorats l’instruction de ne pas les communiquer à la direction du budget. Le CBCM notait à ce sujet que « la mise en œuvre de [la] méthodologie [d’analyse des fonds de roulement] a malheureusement été incomplète, les rectorats n’ayant pas été autorisés à mettre à disposition des CBR les données comptables détaillées indispensables à cette analyse ». Ce sujet, qui avait été mentionné dans la NEB précédente, a encore peu évolué depuis 2015. La Cour rappelle donc encore qu’il est contraire aux principes d’une saine gestion budgétaire que des informations relatives à la situation financière d’opérateurs de l’État soient ainsi retenues sur le fondement d’une instruction donnée par le seul responsable de programme et que l’information financière ne circule pas correctement entre les opérateurs et les différentes tutelles.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 59 -->
 
 ###### 2.5.2.5 Un suivi nécessaire des regroupements universitaires
 
@@ -1209,7 +1151,6 @@ La Cour a précédemment relevé la situation alarmante du Muséum national d’
 [^54]: 54 Les trois universités de Lille ont reçu 1 M€ en 2016 et 1 M€ en 2018, loin des 1.1 M€ que l’on obtient si l’on retient une dotation de 17 € par étudiant (66 000 étudiants). 55 Cour des comptes, Rapport public annuel 2017, Tome I. Le Muséum national d’histoire naturelle : une mutation inachevée, une institution fragilisée par le zoo de Vincennes, p. 667-708. La Documentation française, février 2017, 760 p., disponible sur www.ccomptes.fr
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 La situation de l’établissement reste préoccupante. En effet, les recettes sont inférieures aux prévisions, aussi bien en ce qui concerne le parc zoologique, le musée de l’Homme, la location d’espaces ou les recettes liées aux conventions de recherche. A l’inverse, la réduction des dépenses de fonctionnement de d’investissement n’a pas suffi à rétablir l’équilibre. Cette fragilité a pesé sur la trésorerie de l’établissement. Des points sur la prévision d’atterrissage à fin 2017 ont été réalisés par le SCBCM avec la DAF et l’agent comptable de l’établissement en vue de l’information des tutelles. C’est dans ce contexte que la fin de gestion a pu être sécurisée par le versement en décembre par le MESRI d’un complément de subvention pour charges de service public de 2,6 M€ sous forme d’avance sur la SCSP 2018. La Cour constate que son analyse et ses alertes antérieures sur les difficultés du MNHN sont toujours d’actualité et réitère les préconisations qu’elle a formulées dans le rapport annuel 2017 pour la mise en œuvre des mesures de redressement du MNHN.
 
@@ -1222,7 +1163,6 @@ Concernant les opérateurs de la recherche, la gestion 2017 a été principaleme
 Certains des opérateurs financés par le programme 190 sont caractérisés par des problématiques budgétaires et financières particulières. Ainsi, le MTES signale le cas de l’institut français des sciences et technologies des transports, de l'aménagement et des réseaux (Ifsttar), créé par fusion en 2011 de l'institut national de recherche sur les transports et leur sécurité (Inrets) et du laboratoire central des ponts et chaussées (LCPC). La SCSP allouée par le programme 190 n’a plus retrouvé son niveau de 2011. D’autre part, le MTES indique que l’institut a dû faire face aux mauvaises conditions dans lesquelles s’est déroulé le déménagement de son siège et de ses installations parisiennes vers le site de Marne-la-Vallée, avec de fortes incidences sur le plan financier et sur l’activité de ses installations de recherche, ainsi qu’une difficulté, pour l’établissement, à se positionner sur certains appels à projets. D’importants travaux sur la dalle d’essais et sur la climatisation des laboratoires sont par exemple programmés en 2018.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 61 -->
 
 Sont également signalées par le ministère les difficultés budgétaires rencontrées par le CEA du fait de la nécessité de renouvellement de l’outil de R&D nucléaire56. Le CEA est également confronté à des dépenses nouvelles inévitables, comme la prise en compte de la réforme de la contribution au service public de l’électricité (+8 M€ par an) et le renforcement des mesures de sûreté et de sécurité. Enfin, le ministère rappelle que le résultat opérationnel de l’IFP Énergies nouvelles57 a été clôturé chaque année en déficit de 3 %, avec toutefois une légère amélioration en 2016 et en prévision 2017, étant précisé pour cette dernière année que le retour à l’équilibre est consécutif entre autres à la levée de réserve de la SCSP du programme, pour un montant de 1,8 M€.
 
@@ -1239,7 +1179,6 @@ Concernant les emplois, le plafond en ETPT des opérateurs est en hausse par rap
 [^57]: 57 Ancien institut français du pétrole.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 - Deux titularisations dans le cadre du dispositif Sauvadet (loi du 12 mars 2012 relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels) ;
 
@@ -1262,7 +1201,6 @@ Conformément à la réglementation en vigueur, les opérateurs du programme ont
 Si quatre établissements (AgroParisTech, Montpellier SupAgro, ONIRIS et l’École Nationale Vétérinaire de Toulouse) connaissent une situation financière avec un résultat positif relativement significatif, cinq présentent un équilibre précaire (AgroCampus Ouest, AgroSup Dijon, Bordeaux Sciences Agro, l’Ecole Nationale Supérieure de Paysage de Versailles et l’Ecole Nationale Supérieure de Formation de l’Enseignement Agricole avec un résultat inférieur à 20 K€) et trois sont en déficit
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 63 -->
 
 (VetAgroSup, l’École Nationale du Génie de l’Eau et de l’Environnement de Strasbourg et l’École Nationale Vétérinaire d’Alfort) dont un établissement faisant l’objet d’un plan de redressement (VetAgroSup).
 
@@ -1279,7 +1217,6 @@ Dans l’immédiat, cette situation dégradée est à nuancer au regard de la tr
 Sur le programme 186, enfin, le contrat de performance entre l’État et Universcience, arrivé à échéance fin 2014, a été renouvelé le 24 avril 2017, près de deux ans après la nomination d’un nouveau président le 25 juin 2015. Le nouveau contrat couvre la période 2017-2019, période marquée par la poursuite des efforts en vue du renouvellement et développement des offres permanente et événementielle, mais aussi par d’importants projets immobiliers de rénovation des bâtiments, notamment à la Cité des sciences et de l’industrie.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### 2.6 Les programmes d’investissement d’avenir (PIA)
 
@@ -1302,7 +1239,6 @@ Des redéploiements de crédits ont bénéficié à des actions relevant de la M
 [^58]: 58 Crédits des programmes 421 - Soutien des progrès de l'enseignement et de la recherche et 422 - Valorisation de la recherche. Sur les neuf objectifs de la mission, deux concernent la valorisation de la recherche (pour 3 Md€) et quatre l’enseignement supérieur (pour 2,9 Md€).
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 65 -->
 
 ###### 2.6.2.2 L’utilisation contestable des fonds de concours : le financement du programme A 350XWB
 
@@ -1317,7 +1253,6 @@ Ce projet n’a plus d’incidences sur le programme 190 au-delà du dernier ver
 [^59]: 59 Cour des comptes, Rapport public thématique : Le programme d’investissements d’avenir, une démarche exceptionnelle, des dérives à corriger, La Documentation française, décembre 2015, 187 p., disponible sur www.ccomptes.fr
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Tableau n° 16 : Chronologie définitive des engagements et des
 
@@ -1348,7 +1283,6 @@ La MIRES compte 22 dépenses fiscales : 15 lui sont rattachées à titre princip
 [^61]: 61 Selon les dernières estimations disponibles (PLF 2018). L’estimation pour 2015 était de 9,35 Md€.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 67 -->
 
 ###### Graphique n° 3 : poids du CIR et des dépenses fiscales de la MIRES dans l’ensemble des dépenses rattachées au budget de l’État (en M€)
 
@@ -1379,7 +1313,6 @@ Le crédit d’impôt en faveur de la recherche (CIR), deuxième dépense fiscal
 Créé en 1983 et réformé de 2004 à 2008, il s’agit du dispositif le plus important d’incitation des entreprises à accroître leur effort de recherche et développement. Depuis la réforme de 2004, qui a introduit une part en volume dans le calcul du CIR, le nombre d’entreprises déclarantes et le montant de la créance ont fortement augmenté. La réforme de 2008 a instauré un dispositif uniquement en volume et sans plafond avec un taux de 30 % pour la plupart des entreprises. Cinq ans après cette réforme, la Cour avait analysé, à la demande de la commission des finances de l’Assemblée nationale, l’évolution et les conditions de maîtrise du crédit d’impôt en faveur de la recherche (CIR) dans un rapport remis le 31 juillet 201362.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### 2.7.2.1 Un coût croissant, au chiffrage plus robuste
 
@@ -1390,7 +1323,6 @@ Après avoir relevé, au titre des exercices 2011 à 2012, les incertitudes et l
 [^62]: 62 Communication à la commission des finances de l’Assemblée nationale au titre de l’article 58-2 de la LOLF, Rapport sur l’évolution et les conditions de maîtrise du crédit d’impôt recherche (CIR), 265 p., juillet 2013, disponible sur www.ccomptes.fr. 63 Mise en place en 2015 pour les déclarations concernant les dépenses 2014, elle reste facultative et ne concerne à ce stade que 64 % des 25 500 déclarants annuels.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 69 -->
 
 <!-- tableau id=p069-t156 pages=69 -->
 |  |
@@ -1409,7 +1341,6 @@ Les études d’impact les plus abouties ont été reprises dans un rapport de s
 [^64]: 64 Par des précisions méthodologiques relatives à l’indicateur 2.3 du programme 172 « Mesures de l’impact du crédit d’impôt recherche » et par la création d’un second sous-indicateur, relatif à l’accroissement de l’intensité en R&D (secteurs marchands). 65 Rapport de synthèse, Développement et impact du crédit d’impôt recherche : 1983-2011, MENESR/DGRI, avril 2014.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Des études complémentaires, sur données postérieures à 2009 (intégrant les effets de la réforme du dispositif), restent donc nécessaires. Une nouvelle étude d’impact du CIR a été lancée par le MESRI en 2015. Elle devrait être finalisée au premier semestre 2018, permettre d’inclure un plus grand nombre d’années après la réforme de 2008, et étudier également l’impact sur l’innovation des entreprises. Le ministère a également contribué à la rédaction de l’appel à projet de recherche de juin 2016 de la Commission nationale d’évaluation des politiques d’innovation (CNEPI) pour « Évaluer les effets du crédit d'impôt recherche ». Trois sujets d’étude retenus devraient donner lieu à publication courant 2018.
 
@@ -1426,7 +1357,6 @@ Comme la Cour l’avait souligné dans la NEB 2016, des études spécifiques ont
 [^66]: 66 Ce qui signifie qu’un euro de CIR reçu par les entreprises est investi dans des dépenses de recherche supplémentaires. 67 Ce qui signifie qu’un euro de CIR reçu par les entreprises est investi dans des dépenses de recherche supplémentaires allant au-delà de la simple addition : il y a effet multiplicateur.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 71 -->
 
 Il convient de souligner le fait que la taxation au taux réduit des plus-values à long terme provenant des produits de cession et de concession de brevet n’a toujours pas fait l’objet d’une étude d’impact.
 
@@ -1437,7 +1367,6 @@ Recommandation n° 9 (2015) : achever dans les meilleurs délais les études d�
 [^68]: 68 Note DGE pour le ministre n° 000374 du 15 avril 2016 69 Exonération des sociétés unipersonnelles d’investissement à risque (SUIR_IS) ; exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement ; imputation sur le revenu global du déficit provenant des frais de prise de brevet et de maintenance ; exonération des dividendes perçus par l’associé unique d’une société unipersonnelle d’investissement à risque (SUIR_IR) ; exonération des plus-values de cession : d’actions ou de parts de sociétés agréées pour la recherche scientifique ou technique – de titres de sociétés financières d’innovation conventionnées. 70 Exonération des sociétés unipersonnelles d’investissement à risque (SUIR_IS) ; exonération totale ou partielle des bénéfices réalisés par les entreprises participant à un projet de recherche et de développement et implantées dans une zone de recherche et de développement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -1454,7 +1383,6 @@ Plusieurs observations circonscrites méritent, cependant, d’être formulées 
 Le CBCM a été conduit à émettre des avis en régularisation sur des projets de notifications prévisionnelles de subventions pour charges de service public et de dotations en fonds propres qui avaient été adressés aux opérateurs pour leur permettre d’élaborer leurs budgets initiaux de 2018, sans avoir été adressés à l’avis préalable du contrôle budgétaire.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 73 -->
 
 A l’occasion de l’examen de demandes de paiement, au cours du dernier trimestre, les services du CBCM ont identifié un certain nombre d’actes attribuant des dotations en fonds propres (31 notifications et arrêtés y afférents pour un montant total de 6,95 M€) qui n’avaient pas été soumis à l’avis et au visa du contrôle budgétaire.
 
@@ -1475,7 +1403,6 @@ Une réunion interministérielle du 20 juillet 2017 a confirmé la volonté du G
 Cette réunion interministérielle a confirmé la cession à terme des quatre sites franciliens d’AgroParisTech (Claude Bernard, Maine, Massy et Grignon) et, au vu de l’avancement des négociations sur la cession de Claude Bernard, modifié les conditions d’utilisation de la provision constitué sur le PIA ramenée à 58,2 M€, mobilisables en cas de risque de retard de cession ou de moins-value sur les cessions de Maine, Massy et Grignon.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 Le CBCM a visé, le 28 août 2017, la convention relative au financement apporté par l’Etat à l’opération AgroParisTech / INRA sur le Campus urbain Paris-Saclay dans le cadre d’un contrat de partenariat public-public, avec les observations suivantes :
 
@@ -1490,7 +1417,6 @@ Ces ouvertures d’AE non couvertes en CP ne constituent pas une entorse aux pri
 L’annonce par le Président de la République, en 2017, de la création d’un nouveau Fonds innovation amène à poser la question de son articulation avec les dispositifs d’ores et déjà mis en œuvre au titre du programme 192. Ce fonds a vocation à être alimenté par le produit de cessions de participations de l’État pour soutenir des innovations dites de rupture et conduirait une politique d’interventions à hauteur du produit financier annuel résultant de cet apport en capital. Une substitution complète de ce nouveau fonds au programme budgétaire aurait à être appréciée notamment au regard d’un risque éventuel de débudgétisation. Une substitution intégrale ne semble pas envisagée à ce stade ce qui devrait amener à évaluer le risque inverse de potentiels effets d’interférences entre les dispositifs portés par le programme budgétaire 192 et ceux qui seraient financés par le fonds innovation. Ces effets éventuels seraient à analyser d’autant plus finement qu’un niveau de contrainte budgétaire forte s’applique d’ores et déjà, ainsi qu’il a déjà été relevé supra, sur les mécanismes – comme les JEI – financés sur crédits budgétaires.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 75 -->
 
 ### 3.2 La démarche de performance
 
@@ -1507,7 +1433,6 @@ La difficulté de construire une démarche de performance cohérente et pertinen
 De façon générale également, ainsi que la Cour l’a déjà relevé, l’élaboration des projets et rapport annuel de performance (PAP/RAP) des différents programmes mobilise des ressources administratives importantes. Celles-ci avaient été évaluées à environ 558 jours-agents en 2014, pour les seuls programmes relevant du MESRI. Une actualisation de ces données figure ci-après pour certains programmes. Il ressort au demeurant que ces moyens servent à produire des informations dont l’intérêt s’avère parfois limité. Ainsi, le volet comptabilité d’analyse des coûts (CAC) s’apparente à un exercice formel, consistant à déverser les crédits des actions ou programmes supports sur des actions de politiques publiques, sur la base de clés le plus souvent budgétaires, sans réelle signification en termes d’analyse de coût. De même la justification au premier euro se heurte à une limite dès lors que la majeure partie des crédits est exécutée sous la forme de subventions pour charge de service public. Pour ces subventions, la ventilation entre actions a peu de sens et conduit uniquement à rendre compte de la façon dont ont été « ventilées » les SCSP dans Chorus.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### 3.2.2 Pertinence des indicateurs de performance au niveau de la mission
 
@@ -1516,7 +1441,6 @@ Cinq indicateurs sont mis en exergue au niveau de la mission : quatre sont des i
 -des indicateurs de diplomation et d’insertion professionnelle des jeunes diplômés, les données pour ce dernier reposant toutefois sur des enquêtes triennales, ce qui limite de fait la pertinence des restitutions annuelles prévues par la loi de finances (en pratique « sans objet » ou « ND » depuis 2013, date de la dernière enquête dont les résultats soient disponibles) ; - un indicateur de production scientifique permettant de situer, sur l’ensemble des opérateurs de la mission, la place relative de la recherche française dans le monde et au sein de l’Union européenne ; - un indicateur de performance bibliométrique, limité par le fait que l’évolution de la position de la France n’est significative que sur des périodes plus étendues que celles permises par le cadre habituel du PAP ; les documents budgétaires y remédient en proposant des séries temporelles de résultats remontant à l’année 2002 ; - un indicateur permettant d’apprécier le succès relatif des opérateurs de la mission dans les projets financés par le programme-cadre pour la recherche et le développement technologique (PCRDT) de l'Union européenne ; - un indicateur permettant d’estimer la part des dépenses de R&D effectuée par les entreprises en France ainsi que son évolution tendancielle à la hausse, notamment sous l’effet des incitations fiscales prévues à cet effet.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 77 -->
 
 ##### 3.2.3 Analyse de l’utilité interne et externe des principaux indicateurs des programmes
 
@@ -1537,7 +1461,6 @@ Les principales limites de la démarche relèvent de différents niveaux. On rel
 [^71]: 71 À titre d’exemple, l’indicateur « Mesure de la réussite étudiante » (numéro 2.2) du programme 150 agrège désormais six types de données ventilées auparavant en plusieurs indicateurs : « réussite à l’examen de BTS », « Réussite en licence », « Réussite en master ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 - l’absence d’indicateurs mesurant certains objectifs prioritaires du Gouvernement : c’est en particulier le cas s’agissant des créations d’emploi dans l’enseignement supérieur. Si le MESRI attribue des financements au titre de ces créations, aucun indicateur ne permet de mesurer où et dans quelles proportions ces financements donnent lieu à des créations d’emplois nouveaux. Les données d’enquêtes disponibles à cet égard et présentées supra tendent d’ailleurs à montrer que la totalité des créations annoncées n’a pas été réalisée. De même, la mise en place des politiques de site ne s’est accompagnée de la création d’aucun indicateur permettant de mesurer la performance des structures nouvelles financées (ComUE, regroupements universitaires). Les indicateurs ne rendent pas compte de la juxtaposition et de l’évolution des différentes sources de financement provenant de l’État (PIA, CPER, subventions) ;
 
@@ -1548,7 +1471,6 @@ Les principales limites de la démarche relèvent de différents niveaux. On rel
 [^72]: 72 Pour le programme 231, l’objectif « développer le suivi de la santé des étudiants » est assorti d’un indicateur unique mesurant la part des étudiants ayant effectué une visite individuelle aux services de médecine universitaire.
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 79 -->
 
 ###### Les programmes finançant la recherche
 
@@ -1565,7 +1487,6 @@ Le volet performance des programmes 172 et 193 se veut, d’après le MESRI, des
 Le ministère souligne en outre l’importance des publications de la sous-direction des systèmes d’information et des études statistiques (SIES) qui s’appuient sur certains des indicateurs des PAP et RAP : « Repères et références statistiques sur les enseignements, la formation et la recherche » ; « L’état de l’enseignement supérieur et de la recherche ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Force est donc de constater la diversité des documents qu’il convient de consulter pour comprendre les enjeux, objectifs et résultats de la politique nationale de recherche. Il en résulte une claire difficulté pour les PAP et RAP, à rendre compte à eux seuls de ces différentes dimensions. Par ailleurs, on peut émettre des doutes sur la facilité d’appréhension de certains indicateurs clés, tels ceux de bibliométrie, notamment s’agissant des indices d’impact et de citation. Ces derniers sont en effet d’une lecture peu intuitive en première analyse. À propos de ces indicateurs, qui concernent également les programmes finançant l’enseignement supérieur, on peut également regretter une insuffisante adéquation entre les outils utilisés et l’objectif de la mesure effectuée. Ces indicateurs sont en effet issus d’une source unique, la base anglo-saxonne « Web of science » commercialisée par la société Thomson Reuters, dont les données sont retraitées par l’Observatoire des sciences et techniques. Or cette base de données, sauf exceptions, ne recense pas la production en langue française, alors même que celle-ci est recensée par divers outils tels que la base « Persée ».
 
@@ -1578,7 +1499,6 @@ L’appareil de performance est exploité, d’après le MESRI, tout au long de 
 Cela étant, ces programmes, comme pour le reste de la mission, s’exécutent principalement par le biais d’opérateurs, au cas particulier les organismes de recherche et l’ANR. Dans ce cadre, le levier principal d’action est constitué par les contrats d’objectifs conclus avec les opérateurs dans une logique pluriannuelle. Celle-ci fixe les grandes orientations scientifiques des établissements mais entend aussi encourager les mécanismes qui permettent de rendre plus efficaces l’utilisation des crédits publics (répartition des moyens à la performance ou encore mise en œuvre d’une gestion des ressources humaines dynamique). Les lettres de missions aux dirigeants d'organismes complètent ce dispositif de pilotage. Elles partagent, avec les contrats d’objectifs, le principe d’une combinaison objectifs/indicateurs permettant la mesure de l’efficacité des mécanismes de pilotage. Les indicateurs nécessairement spécifiques retenus dans les contrats précités, notamment pour les opérateurs relevant du programme 17273, doivent néanmoins être mis en cohérence avec ceux retenus au niveau du programme. Ces derniers s’inscrivent dès lors dans une relative et nécessaire stabilité d’exercice en exercice et notamment depuis le début du triennal 2015-2017, l’année 2018 confirmant la maquette en vigueur. Cette cohérence, rendue possible en systématisant la reprise, dans les contrats d’objectifs de chaque opérateur, d’objectifs et d’une partie des indicateurs associés du programme de rattachement, permet notamment, d’après le MESRI, de garantir la qualité du renseignement agrégé au niveau du programme et d’assurer la comparabilité entre opérateurs.
 
 <!-- p. 81 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 81 -->
 
 Au demeurant, la redéfinition des orientations stratégiques d’un établissement, l’évolution de l’allocation de ses ressources et les réformes visant à améliorer son service reposent sur une approche matricielle. Celle-ci croise non seulement les objectifs et indicateurs relevant du programme de rattachement, mais aussi, et peut-être davantage, les critères et jalons spécifiques à un établissement ou à un sous-ensemble d’établissements. En pratique, c’est donc avant tout la négociation contractuelle qui est le moment privilégié pour s’interroger sur la manière dont l’établissement assume l’intégralité de ses missions, décider la mise en œuvre d’orientations nouvelles ou renouvelées et clarifier le cas échéant sa trajectoire et son positionnement.
 
@@ -1589,7 +1509,6 @@ Comme le montrent les exemples des programmes 190, 142, 192 et 191, la préparat
 [^73]: 73 Une corrélation forte entre les objectifs du programme et ceux des opérateurs va de soi pour le programme 193, qui est mono-opérateur, mais est difficile à construire pour le programme 172, du fait de son caractère pluridisciplinaire.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Au titre du programme 190, 44 jours-agents sont mobilisés afin de produire le RAP, dont 15 au titre du seul volet performance, 7 au titre de la présentation stratégique, 10 au titre de la justification au premier euro (JPE) et 12 pour le volet opérateurs. Ce programme a vu sa maquette de performance évoluer en 201774. Elle est en revanche stabilisée pour 2018. En terme d’utilité de l’appareil de performance pour le pilotage interne, le ministère souligne que l’articulation entre le couple objectif/indicateur et le budget du programme se fait dans les deux sens. Certains indicateurs retracent l’activité passée de l’opérateur et donc l’emploi des fonds du programme, comme l’indicateur 3.1 « Maîtrise du déroulement de certains grands projets du CEA », tandis que d’autres entendent mesurer la capacité des opérateurs à développer des ressources complémentaires à celles apportées par le programme75.
 
@@ -1600,7 +1519,6 @@ Le responsable de programme, à l’instar des programmes recherche du MESRI ana
 [^74]: 74 Deux objectifs ont été renommés ; des indicateurs ont été fusionnés, déplacés et supprimés. 75 Par exemple l’objectif 2 « Développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche » s’appuie sur deux indicateurs : l’indicateur 2.1 « part des contrats passés avec les industriels et les partenaires dans les ressources des instituts de recherche » et l’indicateur 2.2 « part des ressources apportées aux opérateurs par les redevances sur titre de propriété intellectuelle ».
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 83 -->
 
 En termes d’utilité interne, le cas de l’IFPEN montre un exemple d’utilisation du suivi d’un objectif (en l’occurrence celui visant à développer les recherches partenariales entre acteurs publics et entre acteurs publics et privés et valoriser les résultats de la recherche) pour engager une action corrective au bénéfice de l’établissement, suivie et explicitée dans son contrat de performance77. Il s’agit, dans le cas particulier cité par le responsable de programme, d’un redéploiement pragmatique de la stratégie et des priorités de l’établissement devant l’échec, mesuré par l’indicateur, d’une action entreprise.
 
@@ -1611,7 +1529,6 @@ S’agissant des indicateurs de performance, aucune modification n’a été op�
 L'objectif n°1 « Former des ingénieurs, des vétérinaires et des paysagistes répondant aux besoins des milieux économiques, formés aux pratiques de la recherche et ouverts sur l’international », avec pour indicateur « Taux d’insertion des diplômés dans les 12 et 24 mois »  est décliné dans les Contrats d'Objectifs et de Performance (COP) des établissements publics d'enseignement supérieur agricole et les contrats 76 Ainsi, dans le cadre de la performance du programme 190, l'IFSTTAR est suivi par trois indicateurs : la production scientifique ; la part des financements européens dans les ressources totales de recherche ; la part des contrats passés avec les industriels et les partenaires dans les ressources. Et les indicateurs du contrat d’objectif qui s’y réfèrent sont les suivants : l'indicateur 10-A relatif au nombre de publications par chercheur ; l'indicateur 13-A relatif au nombre de projets de recherche déposés en réponse aux appels à projets européens ; l'indicateur 11-B relatif au nombre de contrats d'expertise publique et privée. 77 Les actions de l’établissement concernant le déploiement industriel du captage et du stockage géologique du CO2 ne se sont pas développées et n’ont pas été reconduites dans le contrat d’objectifs et de performance entre l’État et l’opérateur pour la période 2016-2020.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 avec les établissements d'enseignement supérieur privé, avec une adaptation aux secteurs de formation/emplois de chacune de ces écoles (taux d'insertion à 12 et 24 mois, pourcentage de diplômés ayant suivi au moins un semestre de formation à l'étranger...). Une revue de ces indicateurs est effectuée lors des entretiens stratégiques annuels chaque été (opérateurs de l’État) ou lors des rendez-vous réguliers de suivi du contrat (écoles privées sous contrat avec le ministère).
 
@@ -1620,7 +1537,6 @@ Concernant le programme 192 et s’agissant des services du secrétariat génér
 S’agissant du programme 191, le nombre de jours-agents consacrés à l’élaboration du RAP est estimé à une dizaine pour ce qui concerne la Délégation générale à l’armement. L’indicateur de performance de ce programme (« améliorer la qualité et l’orientation des programmes de recherche civile répondant à des besoins de défense ») n’a pas évolué en 2017. Aucune évolution n’est prévue pour 2018.
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 85 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1641,7 +1557,6 @@ Après avoir examiné l’exécution de l’exercice 2016, la Cour avait formul�
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ### 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017
 
@@ -1662,14 +1577,12 @@ Recommandation n° 6 (2016) : poursuivre la mise en œuvre régulière du plan d
 Recommandation n° 7 (2013*) : assurer la traçabilité de l’utilisation des crédits extrabudgétaires et des bénéficiaires finaux de ces crédits.
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 87 -->
 
 Recommandation n° 8 (2016) : poursuivre le travail de fiabilisation des créances du CIR et achever les études sur son impact économique, lancées en 2015 sur données postérieures à 2009.
 
 Recommandation n° 9 (2015) : achever dans les meilleurs délais les études d’impact des dépenses fiscales du programme 192 et supprimer les mesures caractérisées par un chiffrage minime ou inexistant.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Mesures de périmètre et mouvements effectués par voie législative ou réglementaire au cours de
 
@@ -1688,7 +1601,6 @@ Source : MESRI, réponse au questionnaire de la Cour
 ###### Programmes sous responsabilité du MESRI
 
 <!-- p. 89 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 89 -->
 
 <!-- tableau id=p089-t206 pages=89 -->
 - **Titre** : Programme 150 :
@@ -1721,7 +1633,6 @@ Source : MESRI, réponse au questionnaire de la Cour
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 <!-- tableau id=p090-t207 pages=90 -->
 - **Titre** : Programme 231 :
@@ -1749,7 +1660,6 @@ Source : MESRI, réponse au questionnaire de la Cour
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 91 -->
 
 <!-- tableau id=p091-t203 pages=91 -->
 - **Titre** : Programme 172 :
@@ -1781,7 +1691,6 @@ Source : MESRI, réponse au questionnaire de la Cour
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t211 pages=92 -->
 - **Titre** : Programme 193 :
@@ -1815,7 +1724,6 @@ Le programme 190 a été concerné en 2017 par :
 - un rattachement de fonds de concours de 270 000 000 € en CP pour la participation au financement du soutien au développement de l’A350 (pour la dernière année) ;
 
 <!-- p. 93 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 93 -->
 
 - une dotation en AE et CP de 85 568 € pour le financement de l’apprentissage dans la fonction publique de l’Etat par le décret n°2017-1129 du 30 juin 2017 ;
 
@@ -1856,7 +1764,6 @@ Le programme 142 a été concerné en 2017 par des mouvements sur les crédits h
 - décret d’avance n° 2017-1182 du 20 juillet 2017 annulant 6,58 M€ en AE et 6,57 M€ en CP ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 - décret d’avance n°2017-1639 du 30 novembre 2017 annulant 121 188 € en AE.
 
@@ -1885,7 +1792,6 @@ Pour les raisons évoquées ci-avant, et dans la limite autorisée de 3% de la L
 [^78]: 78 ORPHEE est un réacteur nucléaire de recherche du centre CEA de Saclay. Il est essentiellement destiné à fournir des faisceaux de neutrons pour les besoins de la recherche fondamentale.
 
 <!-- p. 95 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 95 -->
 
 ###### Programme 192 :
 
@@ -1900,7 +1806,6 @@ Le décret d’avance de juillet a annulé 57,4 M€ de CP et 72,4 M€ d’AE (
 Une fongibilité asymétrique de 1,7 M€ ainsi qu’un virement de 1,0 M€ ont été effectués au mois de décembre pour financer les surcoûts liés au dispositif JEI, dispositif dont la dépense est difficile à évaluer compte tenu de l’incertitude sur le nombre de bénéficiaires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : échéancier des crédits CPER 2015-2020
 
@@ -1922,7 +1827,6 @@ La couverture en CP des AE mises en place au titre des opérations inscrites dan
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 97 -->
 
 ##### Annexe n° 3 : Les dépenses fiscales de la MIRES
 
@@ -1959,7 +1863,6 @@ La LFI pour 2013 a introduit deux modifications du dispositif :
 - la suppression des taux majorés de 40 % la première année et 35 % la deuxième année ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 - la création du « crédit d’impôt en faveur de l’innovation », extension du dispositif du CIR, qui permet aux PME de prendre en compte dans l’assiette de leur CIR certaines dépenses d’innovation dans la limite de 400 000 € par an avec un taux applicable de 20 %. La dépense fiscale y afférente est rattachée à titre principal au programme 192. Le PLF 2017 estime la dépense à 108 M€ en 2015 et le PLF 2018 constate une augmentation de son coût à un montant de 173 M€ pour 2016, 176 M€ pour 2017 et une estimation de 180 M€ pour 2018.
 
@@ -1978,7 +1881,6 @@ La Cour avait relevé, au titre des exercices 2011 et 2012, les incertitudes li�
 Comme le montre le tableau ci-après, les projets de loi de finances PLF N ajustent systématiquement les prévisions au titre des deux millésimes N-1 et N-2.
 
 <!-- p. 99 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 99 -->
 
 ###### Tableau n° 20 : évolution de la dépense fiscale liée au CIR dans les
 
@@ -2008,7 +1910,6 @@ Les PLF 2015 à 2018 ont confirmé les nouveaux ordres de grandeur cible estimé
 De tels ajustements des prévisions s’expliquent par l’actualisation des données relatives aux créances fiscales ainsi qu’aux clés de leur consommation par les bénéficiaires (cf. point c) ci-après).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ###### Tableau n° 21 : évolution des créances et dépenses fiscale du CIR
 
@@ -2050,7 +1951,6 @@ Tableau n° 22 :  montants de créances retenus en PLF 2018
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 101 -->
 
 <!-- tableau id=p101-t204 pages=101 -->
 - **Titre** : Tableau n° 23 : clés de consommation des créances, par millésime
@@ -2088,7 +1988,6 @@ Les prévisions de CIR du PLF 2018 sont ainsi construites sur les hypothèses su
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Sur ce fondement, le coût budgétaire du CIR est obtenu en appliquant à chaque millésime de créance la clé de consommation ci-dessus de manière à ce que 97,2 % de la créance de CIR soit consommée de N+1 à N+6, soit :
 
@@ -2115,7 +2014,6 @@ L’évolution tendancielle à la hausse de la prévision de coût du CIR pour l
 En prospective, aucune évolution particulière n’est attendue par la DLF en termes de prochains chiffrages concernant les millésimes 2017 et 2018, autre qu’une continuation de l’augmentation à un rythme régulier de la créance de CIR qui est supposée suivre la croissance du produit intérieur brut.
 
 <!-- p. 103 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 103 -->
 
 ###### 3. Les autres programmes de la mission
 
@@ -2124,7 +2022,6 @@ Les développements relatifs aux dépenses fiscales du programme 192 ont été d
 S’agissant du programme 142, il convient de souligner, concernant l’exonération des revenus patrimoniaux des établissements publics scientifiques, d’enseignement et d'assistance pour leurs revenus fonciers agricoles et mobiliers prévue à l’article 206-5 du code général des impôts (n° 300201), que cette dépense fiscale, très ancienne (remontant à 1948), n'est pas chiffrée. Le nombre de bénéficiaires n'a pas pu être déterminé par la DGFIP. Ces difficultés de suivi devraient conduire à interroger les raisons mêmes de la pérennité de ce dispositif.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : Suivi financier et redéploiements de crédits
 
@@ -2137,7 +2034,6 @@ L’ANR est l’opérateur principal des actions PIA rattachées à la MIRES. El
 Le suivi des crédits est effectué conjointement par les ministères responsables de programme, le SGPI et les opérateurs gestionnaires. Chaque convention passée avec les bénéficiaires sélectionnés dans le cadre des appels à projet, fait l’objet d’un suivi propre.
 
 <!-- p. 105 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 105 -->
 
 ###### 2. Les enveloppes de crédits extrabudgétaires au profit d’actions rattachées à la MIRES 3.
 
@@ -2171,7 +2067,6 @@ Concernant la MIRES, l’essentiel des mouvements concerne des actions rattaché
 a) Détail des redéploiements :
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Avec 68,8 M€, les montants de redéploiement sur actions MIRES relevant du MESRI diminuent encore en 201779.
 
@@ -2204,7 +2099,6 @@ Depuis 2013, près de 150 M€ de crédits extrabudgétaires ont donné lieu à 
 [^79]: 79 Contre 148,5 M€ en 2016 246 M€ en 2015 (dont 81 M€ de dotations consomptibles (DC) et 165 M€ de dotations non consomptibles (DNC))
 
 <!-- p. 107 -->
-<!-- entete-page: MISSION INTERMINISTÉRIELLE RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR 107 -->
 
 <!-- tableau id=p107-t217 pages=107 -->
 - **Titre** : Tableau n° 27 : mouvements de rétablissements de crédits (programmes MIRES sous responsabilité MENESR, 2013-2017
@@ -2228,7 +2122,6 @@ Le tableau ci-après fournit les données d’exécution disponibles au 30/11/20
 La DNC est présentée pour information. Hormis quelques actions du PIA, la ressource mobilisable est strictement constituée des DC et intérêts de DNC, calculés sur toute la durée de vie des programmes. Le taux de conventionnement, rapporté à la ressource mobilisable correspond aux conventions passées par les opérateurs (principalement l'ANR) avec les porteurs et partenaires. Les décaissements, dont le taux est rapporté à la ressource mobilisable, sont présentés hors transferts de DNC.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 <!-- tableau id=p108-t204 pages=108 -->
 - **Titre** : Tableau n° 28 : suivi financier du PIA (périmètre MIRES)
@@ -2282,7 +2175,6 @@ de 50 K€ par établissement. Le solde a fait l’objet d’une répartition se
 [^80]: 80 Sont assimilées aux universités le CUFR Mayotte ainsi que l’INU Jean-François Champollion. 81 Sont prises en compte les inscriptions principales en diplômes nationaux et en préparation de concours, y compris les étudiants relevant des ESPE. Les étudiants en doctorat, les étudiants inscrits dans des formations délivrant des diplômes d’université (DU), les étudiants inscrits parallèlement en CPGE ou en convention avec un institut catholique ne sont pas inclus dans le périmètre retenu. Seuls les effectifs en formation initiale (100%) et en apprentissage (50%) sont pris en compte. Ces effectifs ont fait l’objet d’échanges avec la CPU et la CDEFI 82 La catégorie « autres » est composée, de manière non exhaustive, par les ENS, IEP, et autres grands établissements : CNAM, EPHE… Elle n’intègre pas les COMUE(s).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 - 5 M€ pour la politique de site : sur la base de la dotation cible, chaque regroupement s’est vu allouer une enveloppe de 200 K€ ;
 
@@ -2343,7 +2235,6 @@ L’indemnité compensatrice de la hausse de la contribution sociale généralis
 Les modalités de compensation sont en cours d’élaboration. Elles devraient s’appuyer sur les consommations de masse salariale 2017 et de janvier 2018 remontées par l’outil OREMS.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t202 pages=112 -->
 - **Titre** : Annexe n° 6 : Opérateurs RCE en déficit, période 2011-2016

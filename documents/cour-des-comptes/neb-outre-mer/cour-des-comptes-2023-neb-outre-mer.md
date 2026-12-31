@@ -78,7 +78,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - IV - LES CRÉDITS CONSACRÉS AUX JEUNES DE 15 À 25 ANS — p. 60
@@ -179,7 +178,6 @@ Au cours de la troisième année de mise en œuvre de l’expérimentation relat
 [^1]: 1 Montants exprimés en AE au PLF 2023 tels que repris par le document de politique transversale (DPT) outre-mer. 2 Volume de crédits post-LFG. 3 Conduisant notamment à une exonération du compte-rendu de gestion n°1).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Malgré une amélioration de l’exécution du programme 123 Conditions de vie outre-mer, les deux programmes de la mission restent soumis à des difficultés majeures et récurrentes.
 
@@ -250,7 +248,6 @@ Pour l’exercice 2023, la mission présente un montant exécuté de 3,14 Md€ 
 Source : Cour des comptes d’après Chorus
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’action de l’État en outre-mer est portée par 101 programmes budgétaires relevant de 32 missions du budget général auxquels s’ajoutent des prélèvements sur recettes (PSR). Celle-ci s’élève en 2023 à 20,9 Md€ en AE et à 22,2 Md€ en CP. Les crédits de la mission ne constituent toutefois que 11,47 % de l’effort budgétaire total de l’État dans ces territoires.
 
@@ -333,7 +330,6 @@ Par ailleurs, le programme 123 connaît une mesure de périmètre de 3,72 M€ a
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 À périmètre courant, les crédits affectés à la mission outre-mer évoluent faiblement, de 1,15 % en AE et 0,69 % en CP soit respectivement 30,36 M€ et 17,12 M€ ; les augmentations de crédits entre la LFI 2022 et le PLF 2023 sur le P123 étant compensées (61 M€ en AE et 43,3 M€ en CP) par les réductions apportées au P138 (- 30,5 M€ en AE et -26,2 M€ en CP).
 
@@ -365,7 +361,6 @@ Treize amendements ont modifié les crédits de la mission Outre-mer dont neuf p
 Au total, en LFI 2023, les crédits de la mission Outre-mer représentent une augmentation de 1,99 % en AE et 2,13 % en CP par rapport aux crédits inscrits au PLF 2023.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Par rapport aux crédits votés en LFI 2022, la mission Outre-mer voit ses crédits augmenter globalement de 3,17 % en AE et de 2,84 % en CP bien que ceux ( en AE et en CP) du programme 138 reculent légèrement de près de 1,5% .
 
@@ -386,7 +381,6 @@ La mission connait une évolution tendancielle de ses dépenses pour 255,08 M€
 [^4]: 4 Mise en œuvre conjointement avec la direction du budget depuis 2021, cette méthode permet d’adaper la prévsion de CP à partir de la réalité de la consommation des engagements juridiques des années précédentes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### décomposition des hypothèses de programmation de la mission (en M€)
 
@@ -407,7 +401,6 @@ Sur le P123, les dépenses nouvelles, exceptionnelles ou pérennes, s’élèven
 Sur le P138, 10 M€ permettent de compenser la hausse du GNR pour les entreprises et l’augmentation des moyens du service militaire adapté (SMA) pour 12,8 M€, destinés à la poursuite des projets initiés en 2022 (nouvelle compagnie à Mayotte et à Hao, en Polynésie française).
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t185 pages=19 -->
 - **Titre** : décomposition des crédits de la mission ( CP en M€)
@@ -439,7 +432,6 @@ Au contraire de l’année 2022, le document prévisionnel de gestion des emploi
 Comme en 2022, les crédits de la mission Outre-mer pour 2023 se caractérisent par une sous-budgétisation des crédits disponibles au titre de la LFI, et, paradoxalement, par une sous-consommation des AE et des CP disponibles en fin de gestion. Ce volume de crédits sous-consommé représente 13 % des crédits disponibles pour le programme 123 et 2 ,3 % pour le programme 138.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### de la LFI à l’exécution des AE 2023 (en M€)
 
@@ -452,7 +444,6 @@ Source : Cour des comptes, d’après Chorus
 Les crédits consommés en 2023 pour les deux programmes composant la mission s’élèvent à 3 140,37 M€ en AE et 2 979,60 M€ en CP, soit 421,73 M€ en AE et 437,07 M€ en CP au-dessus des crédits votés en LFI contre, respectivement, 193,69 M€ en AE et 254,09 M€ en 2022. Pour autant, en fin de gestion, les crédits non consommés représentent 197,20 M€ en AE et 170,40 M€ en CP. Compte-tenu des apurements d’engagements juridiques anciens effectués en cours d’année, les crédits non consommés s’élèvent à 121,8 M€ en AE. En ce qui concerne les CP, sur les 170,4 M€ non consommés, 24,2 M€ destinés à financer les dépenses liées aux exonérations de cotisations de charges sociales, n’ont pu être consommés en l’absence d’AE correspondants.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 #### A - D’importants mouvements intervenus par voies législatives et réglementaires
 
@@ -490,7 +481,6 @@ Le taux d’exécution des crédits pour le P123 présente en 2023 un recul par 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 1 - La réserve
 
@@ -522,7 +512,6 @@ La réserve relative au titre 2 n’a pas fait l’objet d’un dégel. Celle co
 [^5]: 5 Tamponné de surgel n° 08 du 23 mai 2023.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### 2 - Les reports
 
@@ -549,7 +538,6 @@ Pour le programme 138, les reports s’élevaient à 38,64 M€ en AE et 26,25 M
 [^6]: 6 En application du III de l’article 15 de la loi organique relative aux lois de finances (LOLF), les AE et CP rattachés par voie de fonds de concours non consommés sont reportables de droit. Les CP ouverts par rattachement de fonds de concours ne sont pas soumis à la règle de plafonnement des reports à 3 % des crédits initiaux. En outre, ils ne sont pas pris en compte dans le calcul de la limite de 3 % des crédits inscrits sur le programme à partir duquel le report est calculé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### 3 - Les transferts de crédits et la loi de finances de fin de gestion
 
@@ -582,7 +570,6 @@ Les transferts de crédits, d’un montant net de 521,02 M€ en AE et 532,19 M�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 <!-- tableau id=p025-t114 pages=25 -->
 | Référence | Mouvements | Mouvements | Mouvements | Objet du transfert |
@@ -628,7 +615,6 @@ Au sein du programme 123, les principaux écarts résultent d’augmentation des
 Sur le programme 138, les principaux écarts de consommation concernent l’action 1 – soutien aux entreprises pour 89 M€ par rapport à 2022 en raison de l’actualisation du coût de la compensation des exonérations de charges sociales et l’action 2 – aide à l’insertion et à la qualification professionnelle qui a augmenté de 28,19 M€ en AE par rapport à la gestion 2022. Cette évolution est principalement le fait de l’activité du SMA (+ 26 M€ en AE).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Le rythme de consommation mensuelle des crédits marque une stabilisation depuis 2021, confirmée en 2023, en raison de la mise en œuvre de certaines mesures (brique en allègement, relèvement des seuils de soumission au visa et mise à disposition de 90 % des crédits dès le 2 janvier).
 
@@ -663,7 +649,6 @@ Source : Cour des comptes d’après Chorus
 Le programme 123 a été particulièrement affecté par la gestion de la crise de l’eau à Mayotte, pour laquelle des moyens supplémentaires ont dû être mobilisés dès le mois d’août par le responsable de BOP, notamment au titre du fonds exceptionnel d’investissement
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 (11,1 M€) et par le fléchage de 10,5 M€ sur l’enveloppe allouée au titre du contrat de convergence et de transformation sur des opérations urgentes et prioritaires. Pour répondre à l’urgence de ces dépenses liées à l’achat, à l’acheminement et à la distribution d’eau en bouteille et d’autres matériels de potabilisation de l’eau, la LFFG a majoré les crédits du programme 123 à hauteur de 63,30 M€ en AE et 52 M€en CP complétés par 11,3 M€ isuss du dégel de la réserve de précaution. Au 31 décembre 2023, les dépenses engagées à ce titre s’élèvent à 15,37 M€ au niveau central, et 6,4 M€ engagés par la préfecture de Mayotte pour l'achat, la distribution d'eau et pour les actions réalisées par les formations militaires de la sécurité civile.
 
@@ -690,7 +675,6 @@ Au total, le montant des crédits non consommés en regard des crédits disponib
 [^7]: 7 Loi n° 2022-1499 du 1er décembre 2022 de finance rectificative pour 2022.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le caractère significatif de cette sous-consommation indique que les efforts dans le pilotage de la gestion de la mission Outre-mer doivent être encore améliorés et maintenus.
 
@@ -703,7 +687,6 @@ Ces situations induisent des demandes de reports sur 2024 pour 64,40 M€ en AE 
 [^8]: 8 Ces crédits non consommés correspondent notamment, pour 45 M€ à la gestion de la crise de l'eau à Mayotte, pour 10,9 M€ au 3ème versement prévu pour le gouvernement de Nouvelle et à la seconde tranche de la dotation prévue en 2023 pour la collectivité territoriale de Guyane pour 20 M€. 9 Ce montant comprend : - 34 M€ de crédits de fonds de concours qui n'ont pas été consommés par le SMA ; - 24,2 M€ de CP ouverts en LFFG sans les AE correspondantes, et qui n'ont donc pu être utilisés ; - 10 M€ ouverts par amendement dans la LFI 2023 pour financer un dispositif d'aide aux utilisateurs de GNR non mis en œuvre en 2023 ; - 7 M€ non consommés par le SMA sur les crédits HT2 de la LFI ; - 5,8 M€ de crédits de titre 2, dont 1 M€ de réserve non dégelée, soit 3 % des crédits de titre 2 disponibles ; - 3,1 M€ pour solder le montant versé à BPI dans le cadre d'une convention signée en 2023. - 2,2 M€ non consommés sur différents postes de dépenses, dont 1,5 M€ sur l'aide au fret ; - 1 M€ correspondant à l'amendement voté dans le cadre de la LFI 2023 pour financer l'organisation de concours de la fonction publique en outre-mer, qui n'a pu être mise en œuvre en 2023.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t138 pages=29 -->
 - **Titre** : reports de crédits sur 2024 en M€
@@ -734,7 +717,6 @@ Enfin, la DGOM indique que deux dépenses initialement prévues en 2023 ont ét�
 - le troisième versement de 10,9 M€ au gouvernement de Nouvelle-Calédonie.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### III - L’analyse de l’évolution de la dépense et de ses composantes
 
@@ -781,7 +763,6 @@ Les dépenses d’intervention représentent près de 90 % des dépenses de la m
 L’examen de la consommation des crédits traduit la rigidité des dépenses de la mission face à l’évolution de paramètres exogènes à l’action de l’État, au moins à très court terme (croissance, emploi, démographie et mobilité de la population).
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Selon la nomenclature de la direction du budget10, les dépenses les plus rigides, dites « de guichet », correspondent à des transferts automatiques dès lors que le bénéficiaire remplit les conditions définies par les textes. La maîtrise de ces dispositifs est donc subordonnée à la modification des paramètres législatifs ou réglementaires qui régissent le niveau et les conditions d’ouverture des droits aux prestations. Ces dépenses de guichet s’opposent aux dépenses dites « discrétionnaires », qui permettent a priori un pilotage annuel plus fort.
 
@@ -796,7 +777,6 @@ L’année a été marquée par une progression des effectifs accordés au titre
 [^10]: 10 Cf. Rapport économique, social et financier pour 2015, pages 76 à 78. 11 Ligne budgétaire unique, politique contractuelle, actions sanitaires, sociales, éducatives, culturelles et sportives, secours d’urgence et actions de sécurité civile, fonds exceptionnel d’investissement, prêts de l’agence française de développement. 12 Depuis 2012, une convention de gestion entre les ministères de l’intérieur et des outre-mer encadre la gestion des personnels du ministère des outre-mer, gérés par le programme 216 pour les crédits de titre 2. 13 A compter de 2021, le périmètre du programme 354 Administration territoriale de l'État comprend les emplois et la masse salariale de la filière préfectorale portés jusqu’en 2019 par le programme 307 Administration territoriale. Les emplois du programme 354 sont dédiés aux services déconcentrés de l’État en région et en département. Les services départementaux regroupent les membres du corps préfectoral, les directeurs départementaux interministériels et leurs adjoints, les effectifs des préfectures, des sous-préfectures, des secrétariats généraux communs ainsi que les représentations de l’État dans les collectivités d’outre-mer. 14 Le Service militaire adapté (SMA) est un dispositif militaire d’insertion socioprofessionnelle au profit des jeunes ultra-marins, de 18 à 25 ans, éloignés de la qualification et du marché de l’emploi. Les bénéficiaires peuvent intégrer le dispositif soit pour des contrats de courte durée (6 mois à 12 ans), auquel cas ils sont appelés « volontaires stagiaires », soit pour des durées plus longues (jusqu’à 5 ans) pour les « volontaires techniciens ».
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t138 pages=32 -->
 - **Titre** : évolution du plafond d’emplois et des effectifs en ETPT depuis 2017
@@ -820,7 +800,6 @@ S’agissant des volontaires stagiaires, les difficultés sont récurrentes et b
 S’agissant des cadres, les vacances observées sur certains postes s’expliquent par le turnover important, les personnels civils et militaires étant recrutés pour des durées de deux à trois ans, et par des tensions sur le marché du travail pour certaines spécialités.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ###### évolution entre 2017 et 2023 des effectifs en ETPT programmés et exécutés de la mission
 
@@ -863,7 +842,6 @@ Les dépenses de personnel du SMA (hors CAS Pensions) sur le programme 138 ont, 
 [^15]: 15 En raison du manque de fiabilité des informations sur Chorus, le décompte des emplois ne distingue depuis cette année que les trois catégories de personnels suivantes : cadres militaires, personnels civils et volontaires techniciens.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### facteurs d’évolution de la masse salariale de 2022 à 2023 (en M€, hors CAS)
 
@@ -880,7 +858,6 @@ Les dépenses de fonctionnement s’élèvent à 119,9 M€ en AE et 106,6 M€ 
 La sur-exécution concerne principalement l’action 2 – Aide à l’insertion et à la qualification professionnelle du programme 138, ainsi que les actions 1 – Logement, 2 – Aménagement du territoire et 6 – Collectivités territoriales du programme 123.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 Elle s’explique en partie par la gestion de la crise de l’eau à Mayotte (21,3 M€ en AE et 10,5 M€ en CP de dépenses de fonctionnement imputées à l’action 6 du programme 123), ainsi que par l’incidence de l’inflation et le rattachement de 20 M€ en AE et CP de fonds de concours au profit du SMA (action 2 du programme 138). Néanmoins, un écart important persiste sur l’action 2 du programme 123, dont l’exécution ressort depuis plusieurs années à plus de 6 M€, et pour laquelle il avait été prévu une enveloppe de seulement 1,1 M€ en LFI. Le risque d’une insincérité de prévision, relevé depuis plusieurs années par la Cour16, demeure.
 
@@ -914,7 +891,6 @@ Les travaux du SMA au sein du programme 138 concentrent 80 % des investissements
 [^16]: 16 Cour des comptes, Notes d’exécution budgétaire, 2020, 2021 et 2022. 17 Notamment la construction de l’Ensemble Alimentation Loisirs (EAL) en Guyane, la réhabilitation du parc de logements domaniaux en Martinique, la réhabilitation des bâtiments hébergements à Hiva OA en Polynésie française, et la rénovation des VRD à La Réunion. Des retards dans la livraison des véhicules légers et lourds d’instruction à la conduite de matériel destinés au SMA, dus à l’allongement des délais de fabrication des usines de production automobile, expliquent également la sous-consommation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Bien que minoritaires au sein de la mission, les dépenses d’investissement sur le programme 123 sont sous-évaluées depuis plusieurs années18, particulièrement pour ce qui concerne l’action 2 – Aménagement du territoire. L’année 2023 ne fait pas exception à ce constat. Certes, sur l’ensemble du programme 123, les crédits de paiement affichent une sous-exécution à hauteur de 8 M€. Mais ce résultat s’explique par la non-consommation de 12 M€ de crédits dus au report des travaux de rénovation du lycée de Wallis-et-Futuna, imputés à l’action 6 – Collectivités territoriales. S’agissant de l’action 2 en revanche, l’écart entre le prévisionnel et l’exécuté s’élève à 1,8 M€ en AE et 3,8 M€ en CP, soit respectivement +150 % et + 760 % de sur-exécution.
 
@@ -944,7 +920,6 @@ Selon l’Insee, l’indice des prix à la consommation en décembre 2023 était
 [^18]: 18 Cf. notes d’exécution budgétaire de la Cour des comptes à partir de 2021. En 2022, l’exécution s’élevait à 5,27 M€ en AE et 8,53 M€ en CP, contre une prévision en LFI de 2,42 M€ et 0,48 M€. 19 Note de conjoncture de l’Insee, « La désinflation en bonne voie », décembre 2023.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 Au sein de la mission Outre-mer, la hausse des prix se ressent sur les dépenses de personnel (2 M€ de mesures indemnitaires21), les dépenses de fonctionnement (impact de la hausse des coûts, notamment de construction, sur la réhabilitation des logements) ainsi que les dépenses d’investissement, soit au total un peu moins de 10 % des crédits de la mission.
 
@@ -969,7 +944,6 @@ Par ailleurs, en 2023, et compte tenu du rythme de consommation des crédits « 
 [^20]: 20 Insee Flash Guadeloupe, « Les prix à la consommation augmentent de 0,5 % en novembre et de 4,2 % sur un an », décembre 2023. 21 Plus précisément, les cadres militaires et civils et les volontaires du SMA ont bénéficié des revalorisations de droit commun mises en place dans la fonction publique en réponse à l’inflation, décomposées comme suit : prime pouvoir d'achat exceptionnelle : 1 223 636 € ; augmentation du point d'indice : 612 559 € ; relèvement des bas de grilles : 93 166 € ; garantie individuelle de pouvoir d'achat : 75 137 € ; augmentation de la prise en charge patronale du pass Navigo : 1 989 €.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t151 pages=38 -->
 - **Titre** : consommation des crédits du plan de relance inscrits sur le programme 123 (en M€)
@@ -997,7 +971,6 @@ Le montant des reports de crédits de 2022 sur 2023 s’est élevé à 56,76 M�
 Fin 2023, le montant des reports demandé est estimé à 116,07 M€ d’AE et 164,62 M€ de CP sur l’ensemble de la mission Outre-mer. Sur le programme 123, ils concernent essentiellement la dernière tranche de l’aide exceptionnelle au gouvernement de Nouvelle-Calédonie et les crédits restant à engager pour la gestion de la crise de l’eau à Mayotte. Un report des AE affectées non engagées sur la tranche fonctionnelle dédiée aux travaux de rénovation du lycée de Wallis-et-Futuna demeure à nouveau. Sur le programme 138, 24,2 M€ de CP n’ont pu être consommés en raison d’un montant insuffisant d’AE ouverts en loi de finance de fin de gestion pour financer les exonérations de cotisations sociales. Des reports importants de crédits sur fonds de concours et d’AENE au titre du SMA existent également.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 <!-- tableau id=p039-t138 pages=39 -->
 - **Titre** : reports de crédits de 2023 sur 2024 (en M€)
@@ -1039,7 +1012,6 @@ Ils sont quasi-intégralement assurés par le programme 123 – Conditions de vi
 [^22]: 22 Exceptionnellement, les impayés au 31/12/2022 s’affichaient à 0,4 M€ de CP, les crédits du plan de relance ayant été mobilisés de façon dérogatoire à hauteur de 40,7 M€ pour les réduire. Néanmoins, ces crédits ont dû être restitués en 2023, conduisant à un niveau de dépenses exigibles comparable aux exercices précédents.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t199 pages=40 -->
 - **Titre** : évolution des restes à payer (RAP) entre 2022 et 2023 par programme (en M€)
@@ -1058,7 +1030,6 @@ La DGOM explique cette évolution par le choix de prioriser la consommation de C
 Ce niveau de restes à payer traduit des difficultés de calibrage des projets et une insuffisante suppression périodique des engagements juridiques n’ayant pas vocation à aboutir à un paiement (soit que les opérations aient été achevées à moindre coût, soit qu’elles n’aient pas été mises en œuvre). Par ailleurs, le caractère pluriannuel des opérations d’investissement ne saurait pleinement justifier la situation, puisque c’est l’objectif même de la comptabilité en AE et CP que d’en maîtriser la gestion : « L’autorisation d’engagement permet de contrôler la dépense au moment de son commencement et d’en maîtriser les impacts potentiellement pluriannuels ». Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique a prévu ces modalités afin de permettre au Parlement d’encadrer de façon efficace l’ensemble des engagements contractés par les gestionnaires au nom de l’État. Le recueil des règles de comptabilité budgétaire de l’État indique que « la bonne application des règles de consommation des AE et CP est un enjeu majeur de l’exécution d’un budget et de son pilotage ; elle se fonde sur le respect des critères de qualité de la comptabilité budgétaire que sont la réalité , la justification, la présentation et la bonne information, la sincérité, l’exactitude, l’exhaustivité, la non-compensation, l’imputation et le rattachement à la bonne période comptable et au bon exercice ». L’article 15-1 de la LOLF dispose que « les crédits ouverts (…) au titre d’une année ne créent aucun droit au titre des années suivantes. » Pour autant, les AE consommées peuvent produire leurs effets au-delà de l’année de leur engagement. Il en résulte la nécessité de programmer les dépenses de sorte que les consommations d’AE restent compatibles avec les disponibilités de CP sur l’ensemble des exercices concernés. À cet égard, la DGOM signale que depuis deux ans, les besoins en CP sont systématiquement calculés à partir des clefs d’écoulement des années précédentes lors des travaux de préparation du PLF. L’emploi de cette méthode devrait en théorie améliorer le pilotage de la mission et éviter l’accumulation des restes à payer.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 ###### évolution de l’exécution des CP et des restes à payer (en M€) sur le programme 123
 
@@ -1108,7 +1079,6 @@ Source : Cour des Comptes d’après Chorus et DGOM.
 La DGOM a lancé, depuis 2019, un processus de nettoyage des engagements juridiques devenus inactifs (opérations abandonnées ou sous-réalisées à solder). L’exercice 2023 traduit un effort renouvelé, avec des apurements atteignant 95 M€, soit une augmentation de 60 % par rapport à 2022. Un groupe de travail associant la direction du budget, le responsable de programme et le CBCM a permis de programmer plusieurs opérations de nettoyage, dont le pilotage, qui prévoit déjà la communication d’états mensuels par BOP, a été resserré cette année avec un contrôle trimestriel du stock historique d’engagements non soldés. Deux campagnes de finalisation automatique des engagements les plus anciens (2011-2014) n’ayant fait l’objet d’aucun mouvement depuis 2019 ont eu lieu, permettant de réduire de moitié les restes à payer sur ce périmètre, pour un total de 40,7 M€ d’annulations et 9,7 M€ de recyclages accordés.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### répartition des restes à payer du programme 123 par année d’origine de l’engagement juridique (en M€)
 
@@ -1165,7 +1135,6 @@ Les résultats demeurent cependant contrastés selon les territoires ; les apure
 La présentation du budget vert a pour objectif d'évaluer les efforts budgétaires de l’État pour atteindre les objectifs nationaux et internationaux de la France, en particulier l'accord de
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 Paris sur le climat, dans le cadre duquel la France s'est engagée à réduire ses émissions de gaz à effet de serre de 40 % en 2030 (par rapport à 1990) pour viser la neutralité carbone en 2050.
 
@@ -1191,7 +1160,6 @@ L’incidence négative des dépenses fiscales provient essentiellement de l’e
 [^23]: 23 La cotation de cette action a été affinée à l’occasion du PLF 2024 : désormais, il est fait la distinction entre les crédits qui financent la construction de logements, et les crédits qui financent la rénovation d’habitat existant. La cotation défavorable n’est appliquée qu’à la partie liée à la construction de nouveaux logements, tandis qu’une cotation positive (85 % neutre, 15 % favorable) est appliquée aux dépenses de rénovation.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t151 pages=44 -->
 - **Titre** : impact environnemental des dépenses fiscales de la mission outre-mer (en Md€)
@@ -1209,7 +1177,6 @@ Le caractère peu explicite et l’exogénéité des informations sous-jacentes 
 [^24]: 24 Cour des Comptes, Note d’exécution budgétaire 2021, avril 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1238,7 +1205,6 @@ Au 31 décembre 2023, les restes à payer s’élevaient à 2,2 Md€, un niveau
 La consommation des crédits sur le programme 123 s’est élevée à 101 % des AE et 106 % des CP prévus en LFI, mais 87 % des AE et 91 % des CP disponibles. Pour rappel, le programme a bénéficié de mouvements en cours de gestion (reports, transferts, virements) à hauteur de 39,6 M€ d’AE et 26,5 M€ de CP, ainsi que de 115,3 M€ d’AE et 102 M€ de crédits ouverts en loi de finances de fin de gestion en réponse à la crise de l’eau à Mayotte. Cet évènement avait par ailleurs nécessité de mobiliser dès l’été 11,1 M€ sur le fonds exceptionnel d’investissement (action 7) et 10,5 M€ sur les contrats de convergence et de transformation (action 2).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### répartition des CP consommés par action sur le programme 123
 
@@ -1335,7 +1301,6 @@ Les transferts aux collectivités territoriales constituent logiquement l’esse
 [^25]: 25 En effet, de même que pour la brique « logement » supra, les sous-exécutions constatées en AE sur l’action 2 s’expliquent par les « minorations techniques » dues aux retraits d’engagements juridiques d’années antérieures, à hauteur de 20,5 M€ en 2023.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Les nouveaux contrats de convergence et de transformation (CCT)
 
@@ -1388,7 +1353,6 @@ La première vague de contrats, lancée en 2021 et achevée en 2023, a concerné
 [^26]: 26 Financée par un transfert partiel (18,1 M€ en AE et 15 M€ en CP) en provenance du programme 138 et par un dégel des crédits mis en réserve sur le programme 123.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### F - Action 7 – Insertion et coopération régionale
 
@@ -1441,7 +1405,6 @@ Le programme 138 Emploi outre-mer a été doté en LFI 2023 de 1 765,2 M€ en A
 Le programme 138 se compose de quatre actions d’un poids très inégal. L’action 1 Soutien aux entreprises totalise en effet plus de 84 % des crédits consommés en 2023 (et 80,3 % des crédits ouverts en LFI) au titre du programme et près de 69,2 % de la mission Outre-mer – en augmentation relative de près de 6 points par rapport à 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### répartition des CP consommés par action sur le programme 138
 
@@ -1532,7 +1495,6 @@ En tout état de cause, les dépenses de l’action 1 du programme 138 ne sont p
 Par ailleurs, la dernière réunion de concertation d’octobre est, selon la DGOM, « essentielle car elle permet notamment d’élaborer un schéma de fin de gestion qui prend en compte les dernières dépenses et les projections actualisées ». Cette réunion pourrait également permettre d’affiner encore les prévisions budgétaires de l’année N+1 et, le cas échéant, de les ajuster pour présenter un projet de loi de finances plus près des dépenses attendues qui ne manqueront pas, faute de prévisions fiables, d’être corrigées en cours d’exercice, mais dans une probable moindre mesure. Dans sa réponse à la Cour, la DGOM indique souscrire totalement à cette proposition mais rappelle que la prise en compte de la prévision d’automne de l’Urssaf interviendrait dès lors après l’examen du PLF au Parlement et ne pourrait être effective que par un amendement gouvernemental. La DGOM conclue sa réponse en précisant qu’« il reviendra[it] donc à la direction du budget de prendre cette initiative ».
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### B - Action 2 - Aide à l’insertion et à la qualifications professionnelle
 
@@ -1602,7 +1564,6 @@ Les dépenses prévues pour l’action 4 en PLF s’établissaient à 24,3 M€ 
 [^29]: 29 Cour des comptes, Les dépenses du cabinet du ministre des outre-mer, mai 2021.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Dotée finalement de 34,3 M€ en AE et 31,85 M€ en CP, l’action 4 connaît une très importante sous-consommation de ses crédits à hauteur de 48,85 % en AE et 48,11 % en CP.
 
@@ -1668,7 +1629,6 @@ Au-delà des indicateurs de performance, la DGOM, par l’intermédiaire du bure
 La direction du budget porte une appréciation mitigée sur la qualité de ces indicateurs considérant que la plupart ne permet pas d’obtenir une visibilité sur l’efficacité des dispositifs mis en œuvre. Ce constat est partagé par la Cour qui relève que certains indicateurs ne paraissent ni pertinents, ni précis, comme ceux relatifs à la fluidité du parc de logements sociaux.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ### IV - Les crédits consacrés aux jeunes de 15 à 25 ans
 
@@ -1715,7 +1675,6 @@ LES POLITIQUES PUBLIQUES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t069 pages=62 -->
 |  |
@@ -1740,7 +1699,6 @@ Ce choix est critiquable à plusieurs titres. D’abord, l’État demeure l’a
 L’analyse de l’exécution 2023 de la mission Outre-mer se fonde sur les données du tome II Voies et Moyens annexé au PLF 2023 rédigé par la direction de la législation fiscale (DLF) et sur les données du projet annuel de performances (PAP) rédigé par la DGOM. Dans sa réponse, la DLF suggère de recourir au Tome II Voies et Moyens annexé au PLF 2024 qui reprend sa nouvelle présentation des dépenses fiscales sur la TVA.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### dépenses fiscales et budgétaires de la mission en 2023 (Md€)
 
@@ -1852,7 +1810,6 @@ Source : Tomes II Voies et Moyens annexés au PLF 2015 à 2024
 L’écart important constaté entre prévisions au PLF 2023 et au PLF 2024 pour 1,47 Md€ selon la DLF s’explique, « par les réformes de la fiscalité locale au titre desquelles, les collectivités locales se sont vues compenser des pertes de recettes par l’attribution d’une fraction de TVA33, cette fraction ne revenant plus à l’État lui-même ». Les dépenses fiscales indiquées ne correspondent ainsi plus aux diminutions de recettes de TVA mais à l'impact restant à la charge de l’État après transferts aux collectivités territoriales. Toujours selon la DLF, les fractions de TVA supplémentaire qui auraient été affectées à ces tiers en l'absence de dépenses fiscales n'ont pas d'impact sur les ressources de l’État. Ainsi, la dépense n° 710103 (niveau des taux de TVA en Guadeloupe, Martinique et à la Réunion) évaluée à 3,5 Md€ au PLF 2023 est réduite à 1,43 Md€ au PLF 2024.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Les documents budgétaires montrent également que les réalisations de dépenses fiscales ont augmenté de 45 % entre 2013 et 2022 malgré un infléchissement de la tendance entre 2021 et 2022 (- 903 M€). L’écart entre prévisions et réalisations devient négatif pour la première fois en 2022, les réalisations 2022 étant inférieures de 16 % aux prévisions initiales en raison de l’application des nouvelles dispositions relatives à la TVA mentionnées supra.
 
@@ -1909,7 +1866,6 @@ La direction de la législation fiscale estime nécessaire d’introduire une d�
 [^35]: 35 Cet impact est estimé à hauteur de 2,4 ETP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 - taux de 2,10 % applicable à certaines opérations relatives au logement social outre-mer qui sont éligibles soit aux prêts locatifs sociaux, soit au crédit d’impôt sur les sociétés en faveur de l’investissement dans les logements neufs outre-mer (dépense fiscale n° 710110).
 
@@ -1972,7 +1928,6 @@ Le taux de rotation de Ladom est calculé ci-dessus sans tenir compte des emploi
 Les subventions de l’État se répartissent entre subvention pour charges de service public, relevant du titre 3, et crédits de transferts exécutés, relevant du titre 6. Le ministère des outre-mer consacre au financement de Ladom plusieurs enveloppes budgétaires réparties entre les deux programmes de la mission, au titre de l’action 2 –Aide à l’insertion et à la qualification professionnelle du programme 138 (7,31 M€ en AE et CP versés pour subvention pour charges de service public et, au titre des transferts, 18,01 M€ versés en AE et 13,05 versés en CP) et de l’action 3 –Continuité territoriale du programme 123 (30 M€ versés en AE et CP au titre des transferts). A ces montants s’ajoute la subvention versée par fonds social européen (FSE) d’un montant de 18,41 M€ en 2023, dont seuls 5,35 M€ ont été effectivement perçus.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t157 pages=70 -->
 - **Titre** : évolution de l’exécution des financements de LADOM (CP en M€)
@@ -2044,7 +1999,6 @@ En décembre 2019, le ministère des outre-mer, par le transfert de 17,5 M€ ef
 Ce fonds a fait l’objet d’une évolution en 2022, à la suite des remarques de la Cour puisque les versements se font désormais en deux fois : un premier versement correspondant à une avance sur présentation d’un appel de fonds établi par l’AFD, dans la limite de 60 % des dépenses prévisionnelles, et un second versement en septembre sur présentation d’un appel de fonds actualisé appuyé d’une facture. Cette évolution du mode de versement des crédits s’apparente de fait à des subventions versées sur projets.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 En 2023, le montant total des AE du FOM a été engagé à l’issue des différents comités de pilotage (27 mars, 12 juillet et 8 novembre) soit 9,97 M€. Toutefois, le montant versé en CP se monte lui à 2,7 M€ au titre de l’année 2023 et du premier trimestre 2024.
 
@@ -2117,7 +2071,6 @@ En 2023, la politique de l’État en outre-mer est assurée par 101 programmes 
 Source : Cour des comptes d’après DPT2023, PLF et LFI 2023, DGOM et Chorus
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La Cour avait souligné dans son rapport public thématique de mai 202238 la faible lisibilité et les incohérences qui obéraient l’utilité du document de politique transversale (DPT) notamment dans le cadre du débat budgétaire. Des améliorations sensibles, depuis le DPT 2022, permettent de nuancer aujourd’hui ce constat.
 
@@ -2156,7 +2109,6 @@ gestion rigoureuse des fonds européens FSE+ dès l’exercice 2024 (recommandat
 ## Annexes
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -2217,7 +2169,6 @@ ANNEXES
 - Cour des comptes, observations définitives, Les interventions de l’Agence française de développement en outre-mer, 14 décembre 2023, https://www.ccomptes.fr/fr/publications/les-interventions-de-lagence-francaise-de-developpement-afd-en-outre-mer
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- tableau id=p080-t153 pages=80 -->
 - **Titre** : Annexe n° 2 :  suivi des recommandations formulées au titre de l’exécution budgétaire 2022
@@ -2244,7 +2195,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : soutenabilité budgétaire de la mission Outremer : les restes à payer
 
@@ -2301,7 +2251,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : trajectoire budgétaire des contrats de convergence et de transformation (CCT) pour la période 2024-2027
 

@@ -69,7 +69,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - ANNEXES — p. 53
@@ -94,7 +93,6 @@ L’exercice 2022 est caractérisé par une hausse significative des mouvements 
 Alors que la consommation des crédits de la mission se caractérisait, depuis 2016 par une certaine stabilité, voire une sous-exécution, la tendance s’est inversée en 2021 et en 2022. Pour la deuxième année consécutive, la consommation des crédits est supérieure à la prévision, portée par des dépenses de personnel et de fonctionnement plus élevées qu’anticipé, tandis que la budgétisation des dépenses d’investissement demeure perfectible. Au total, les crédits disponibles en 2022, soit 10,24 Md€ en CP, ont été consommés à hauteur de 10,11 Md€, soit un taux d’exécution de 98,6 % pour la mission.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 À périmètre constant, la dépense réalisée en 2022 est en hausse de 67,9 M€ (+ 0,7 %) par rapport à 2021, et sur-exécutée (+ 1,1 %) par rapport aux crédits ouverts en LFI.
 
@@ -157,7 +155,6 @@ La mission se compose de trois programmes. Deux programmes opérationnels de pol
 [^2]: 2 Intitulé ministère de l’économie, des finances et de la relance entre le 6 juillet 2020 et le 20 mai 2022, celui-ci a pris le nom de ministère de l’économie, des finances et de la souveraineté industrielle et numérique depuis le décret du 20 mai 2022. 3 Hors transferts d’ETPT en gestion et mouvement d’ETPT en loi de finances rectificative. 4 Les emplois et la masse salariale de la DITP, de la DGAFP et du CISIRH sont transférés du programme 218 au programme 368 Conduite et pilotage de la transformation et de la fonction publiques, créé par la LFI 2022 et rattaché à la mission Transformation et fonction publiques. La même mission accueille désormais les crédits hors titre 2 du CISIRH et les crédits hors titre 2 de la DITP. Ces crédits sont respectivement rattachés au programme 148 Fonction publique et au programme 349 Transformation publique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Par ailleurs, le programme 218 – Conduite et pilotage des politiques économiques et financières5 dont la responsable est la secrétaire générale du MEFSIN, correspond aux politiques de pilotage ou de coordination à dimension interministérielle ou à des fonctions de soutien sur le périmètre ministériel (8,9 % des CP de la mission ouverts en LFI pour 2022). Il regroupe les crédits de plusieurs directions et services d’état-major du MEFSI, dont certains pilotent des chantiers interministériels (Chorus et Portail Chorus Pro pour l’AIFE).
 
@@ -253,7 +250,6 @@ En 2022, la mission a connu plusieurs évolutions de périmètre, liées au tran
 À périmètre constant, les crédits ouverts en LFI pour 2022 (9,99 Md€ en CP) sont stables par rapport à la LFI pour 2021 (- 25 M€, soit - 0,3 %). L’évolution tendancielle négative (- 111,3 M€), imputable en quasi-totalité au programme 156 dont 77,3 M€ d’économies structurelles, est quasiment compensée par les mesures nouvelles programmées (+ 89,3 M€). Ces dernières comportent des dépenses exceptionnelles pour le programme 156 (98,0 M€), au titre de la progression des dépenses de titre 2, ainsi que de nouvelles dépenses à hauteur de 71,9 M€ réparties sur l’ensemble de la mission.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : décomposition des hypothèses de programmation de la mission GFP (en M€)
 
@@ -268,7 +264,6 @@ Selon les données fournies par les responsables de programme de la mission, la 
 Les mouvements de crédits infra-annuels à l’échelle de la mission connaissent une hausse significative entre 2021 et 2022. Hors lois de finances rectificatives (LFR), ils s’élèvent à 255,1 M€ en AE et 216,3 M€ en CP, en croissance de 44 % par rapport à l’exercice précédent. Ils représentent 2,2 % des crédits votés en LFI, contre 1,5 % en 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 ###### Graphique n° 4 : de la LFI 2022 à l’exécution (en CP, en M€)
 
@@ -281,7 +276,6 @@ Les programmes sont concernés par des décrets de transfert et de virement, ain
 [^6]: 6 L’article 65 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022 a autorisé 46 programmes du budget général, dont les programmes 156, 218 et 302, à dépasser la limite de report de 2020 à 2021 de 3 % des crédits hors titre 2 ouverts en LFI à hauteur des crédits ouverts en LFI et en LFR. 7 Arrêtés du 25 octobre, du 6 décembre et du 14 décembre 2022portant répartition de crédits du programme 551. 8 Hors compte d’affectation spéciale Pensions.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 À l’inverse, des crédits ont été transférés depuis le programme 156 vers le programme 112 – Impulsion et coordination de la politique d’aménagement du territoire relevant de la mission Cohésion des territoires au titre de la contribution annuelle de la DGFiP au réseau France Services (4,63 M€ en CP)9.
 
@@ -296,7 +290,6 @@ Les crédits non consommés de la mission s’élèvent à 191,3 M€ en AE et 1
 [^9]: 9 Les programmes 156 et 302 sont également concernés par des transferts de crédits vers le programme 129 Coordination du travail gouvernemental au titre de la mise en œuvre par la DINUM de prestations informatiques croisées entre entités administratives (1,64 M€ pour le programme 156). 10 Crédits des missions « Plan de relance » et « Investir pour la France de 2030 ». 11 Ce taux est appliqué à l’ensemble des programmes dont les crédits sont mobilisables car ne portant pas sur des dépenses de prestations sociales selon un dispositif reconduit en 2023 avec un relèvement du taux de réserve de droit commun à 5 %. 12 Le COM signé par la DGDDI ne prévoit aucun taux de mise en réserve dérogatoire. 13 Le COM prévoit également un allègement du cycle de conférences budgétaires et le transfert de crédits du titre 2 vers le hors titre 2 en fin de gestion au titre de la fongibilité asymétrique (50,0 M€ en 2022). 14 Le surcoût des dépenses de fluides généré par la défaillance d’un fournisseur d’électricité (dépense exceptionnelle évaluée à environ 26 M€ en AE et 10,5M € en CP) a justifié pour partie le déblocage intégral des crédits mis en réserve pour le programme 156. 15 Dont 11,6 M€ du fonds de concours distribuant une subvention du programme Europ’act au titre de l’activité de certification des fonds européens de la DGFiP.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 Au total, les crédits disponibles en 2022, soit 10,24 Md€ en CP, ont été consommés à hauteur de 10,11 Md€, soit un taux d’exécution de 98,6 % pour la mission.
 
@@ -313,7 +306,6 @@ Les reports obtenus par arrêtés17 s’établissent pour la mission à 147,7 M�
 [^16]: 16 Règlement d’une indemnité à un fournisseur d’électricité (15 M€) et campagne de communication « État-employeur » (1,2 M€) pour le programme 218 ; marchés aéronautiques pour le programme 302. 17 Arrêtés du 20 janvier 2023, du 6 février 2023 et du 10 mars 2023. 18 L’article 140 de la loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 autorise 40 programmes du budget général, dont le programme 218, à dépasser le plafond de report de 3 % des crédits hors titre 2 ouverts en LFI 2022, dans la limite d’un montant total de reports de 5% des crédits ouverts.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Comme les années précédentes et à périmètre courant, compte tenu du poids des dépenses de personnel dans la mission (83,0 % des CP consommés en 2022), l’écart entre AE consommés et dépenses effectives en CP est limité (103,7 M€).
 
@@ -377,7 +369,6 @@ Source : Cour des comptes
 [^19]: 19 La direction du budget souligne qu’une partie des mesures générales exécutées était prévue en LFI 2022 à hauteur de 5,7 M€.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 À périmètre courant, les dépenses de personnel réalisées sont en diminution depuis 2018 (- 27,2 M€ soit - 3 %). Bien qu’en baisse sur la période 2018-2022 (- 39,1 M€ soit - 20 %), les dépenses de fonctionnement augmentent de 20,8 M€ (+ 1,4 %) entre 2021 et 2022. Il en est de même pour les dépenses d’investissement, en croissance de 9,9 M€ (+ 7,3 %) entre 2021 et 2022, tandis que les dépenses d’intervention baissent de 19,1 % (- 19,0 M€).
 
@@ -396,7 +387,6 @@ Les dépenses informatiques de la DGDDI (68,9 M€, en croissance de 25 % par ra
 [^20]: 20 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, Investir davantage, gérer autrement, avril 2019. 21 FRANCE SESAME est un projet interministériel (ministère de l’Économie, des Finances et de la Souveraineté industrielle et numérique, ministère de l’Agriculture et de l’Alimentation, ministère de la Transition écologique) porté par la DGDDI, qui vise à créer une plateforme de services numériques permettant, pour l’ensemble des acteurs de l’écosystème portuaire (opérateurs économiques, administrations en charge des différents contrôles, etc.), de fluidifier le passage aux frontières et d’en améliorer la lisibilité.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Dans ses appréciations de l’exécution de la mission, le CBCM mentionne les dépenses de
 
@@ -417,7 +407,6 @@ Néanmoins à périmètre constant, les dépenses de personnel réalisées sont 
 [^22]: 22 Y compris 20,3 M€ de rétablissements de crédits.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 ###### Graphique n° 8 : Facteurs d'évolution de la masse salariale de 2021 à 2022 (hors CAS Pensions, en CP, en M€)
 
@@ -430,7 +419,6 @@ S’agissant du programme 302, les crédits consommés sur le titre 2 (1 256,7 M
 [^23]: 23 Les revalorisations du point Fonction publique et de l’indice minimum ainsi que la hausse mécanique de la Garantie individuelle pouvoir d’achat - GIPA du fait de la progression de l’indice des prix sur la période de référence, n’avaient pas été programmées en LFI 2022 24 Le glissement vieillesse technicité positif correspond à l’augmentation de la rémunération individuelle de l’ensemble de la population considérée. Le glissement vieillesse technicité négatif exprime le tassement de la masse salariale dû au départ d’une population au salaire plus élevé que celle qui la remplace.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Enfin, pour le programme 218, les dépenses de personnel exécutées (481,2 M€) sont stables à périmètre constant par rapport à 2021 (+ 0,8 M€). L’écart d’exécution avec la LFI est négatif (- 7,5 M€ soit - 1,5 %), en raison d’un schéma d’emplois exécuté négatif (- 5,72 M€ hors CAS Pensions). Ces économies réalisées n’ont permis de compenser qu’une partie des dépenses supplémentaires liées aux mesures générales (4,33 M€) et catégorielles (2,13 M€) suite aux réformes salariales décrites supra et des dépenses atypiques supérieures à la prévision (indemnisations de jours CET, prestation sociale complémentaire, etc.).
 
@@ -458,7 +446,6 @@ Pour le programme 156, les sorties (6 685 ETP) ont été plus importantes que pr
 [^25]: 25 Incluant 15 ETP relevant du périmètre du programme 368, soit une cible de + 66 ETP sur le périmètre du programme 218 en 2022
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Pour le programme 302, le schéma d’emplois 2022 hors transferts s’établit à + 19 ETP, soit la réalisation de 767 entrées et 748 sorties, dont 561 départs en retraites. La DGDDI termine donc l’exercice 2022 avec 14 ETP de moins que prévu en LFI, l’écart entre les entrées prévues et réalisées (- 83 ETP soit - 10 %) étant plus important que celui des sorties (- 69 soit - 8 %).
 
@@ -479,7 +466,6 @@ Les programmes de la mission agissent également sur la gestion des examens et c
 Au total, le nombre d’emplois supprimés sur la mission (- 1 549 ETP) est inférieur aux années précédentes à périmètre courant. La diminution des effectifs de la mission depuis plusieurs années représente une contribution importante à l’évolution de l’emploi public au sein de l’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : effectifs supprimés sur la mission entre 2016 et 2022 à périmètre courant (en ETP)
 
@@ -513,7 +499,6 @@ Le secrétariat général du MEFR précise que les PLF pour 2022 et 2023 intègr
 [^26]: 26 La rubrique « Autres » comprend les services à compétence nationale, les directions spécialisées, les écoles de formation (permanents et stagiaires) ainsi que les agents mis à disposition.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Si les créations d’emplois sont détaillées27, la Cour constate que les hypothèses de suppressions d’emplois sont expliquées par des « gains de productivité, notamment liés à la dématérialisation et à l’optimisation des processus métier », qui mériteraient d’être précisés. S’agissant du programme 218, le SG MEFSIN indique partager l’objectif d’une meilleure documentation du schéma d’emplois dont la mise en œuvre est prévue, « là où cela est possible », pour le PAP annexé au PLF pour 2024.
 
@@ -526,7 +511,6 @@ L’application de l’article 11 de la loi de programmation des finances publiq
 [^27]: 27 « Poursuite du renforcement des contrôles sur le e-commerce, montée en puissance des brigades situées aux points d’entrée sur le territoire pour y renforcer la lutte contre les trafics, intégration des contrôles sur les marchandises à la frontière ou à l’intérieur du territoire ». 28 Afin d’atteindre un niveau plus granulaire de justification et d’affichage, y compris en interne, des résultats liés au schéma d’emploi, la DGFiP entend renforcer ses outils de contrôle de gestion et de datavisualisation à partir de 2023. 29 1 657 ETPT ont été supprimés sur la mission entre le PLF et la LFI pour 2022 (au titre de l’article 11 et de la suppression des apprentis du décompte du plafond d’emploi) : 1 330 ETPT sur le programme 156, 117 sur le programme 302 et 210 ETPT sur le programme 218.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : plafond d’emplois et exécution 2018-2022 ( mission GFP, périmètre courant, ETPT)
 
@@ -561,7 +545,6 @@ Sur le programme 156, les dépenses de fonctionnement s’élevaient à 876,6 M�
 [^30]: 30 Nouveau réseau de proximité, plan de transformation numérique et de résorption de la « dette technique », développement du paiement de proximité, mise en place d’un fonds dédié à l’amélioration des conditions de vie au travail doté de 10M€, conformément à l’accord relatif à la reconnaissance de l’engagement des agents et des transformations (28 octobre 2021)
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Sur le programme 302, les dépenses de fonctionnement s’élevaient à 182,8 M€ en LFI pour 2022, en hausse de 20,16 M€ par rapport à la LFI pour 2021 (soit + 12,4 %). En exécution, les dépenses de fonctionnement sont supérieures à la prévision de 35,6 M€, à 218,4 M€ soit + 19,5 %. Cet écart est lié à plusieurs facteurs : l’inflation sur les fluides (+ 10,7 M€), des dépenses de fonctionnement informatiques plus importantes en raison du passage d’une partie des dépenses initialement budgétées en investissement en dépenses de fonctionnement (+ 28,1 M€ soit + 96 %, v. infra) ainsi qu’une hausse de 6 M€ des mises à disposition tardive des droits de douane à l’Union européenne (v. infra).Sur le programme 218, les dépenses programmées en LFI pour 2022 (344,0 M€) sont inférieures de 9,1 M€ à celle prévues en LFI pour 2021 – 2,6 %) à périmètre courant, mais sont en augmentation de 21,6 M€ à périmètre constant. Les dépenses exécutées se sont élevées à 374,1 M€, en hausse de 18,2 M€ à périmètre constant. Le programme 218 sur-exécute ses crédits de fonctionnement de 30,1 M€, soit 9 % des dépenses programmées. L’écart constaté, en particulier dans le champ « métiers » (+ 26,6 M€), a pour facteurs les coûts de maintenance du SI Chorus et l’exécution sur le titre 3 de crédits initialement budgétés sur le titre 5 (v. infra), ainsi qu’une augmentation des dépenses énergétiques.
 
@@ -576,7 +559,6 @@ Malgré la diminution des crédits ouverts, l’exécution des dépenses d’inv
 [^31]: 31 Réforme NRP, relocalisation de certains services, opérations immobilières d’envergure de rénovation, de désamiantage et de réhabilitation. 32 Mise en œuvre des chantiers informatiques définis dans le COM : stabilisation de la « dette technique matérielle », modernisation des applications anciennes, financement de projets de transformation numérique. 33 Acquisition d’une licence perpétuelle SAS, acquisition de nouveaux serveurs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le montant des crédits d’investissement du programme 302 inscrits en LFI augmente de 16,6 M€ entre 2021 et 2022 (+ 36,3 %), afin de financer des dépenses dans les domaines immobilier (8,6 M€), informatique (11,44 M€)34 et de la surveillance. En dépit de cette hausse, la sous-exécution des dépenses se creuse : elle atteint - 45,0 M€ en AE (- 63,5 % par rapport à la prévision) et - 35,0 M€ en CP (- 56,3 %). Les facteurs de cette sous-exécution sont similaires aux exercices précédents : mauvaise répartition prévisionnelle des crédits informatiques entre titre 3 et titre 5, reports de plusieurs investissements dans les moyens de surveillance.
 
@@ -612,7 +594,6 @@ Source : Cour des comptes Note : pour le programme 28, seule la répartition ent
 [^34]: 34 Refonte du système d’information dédié à la lutte contre la fraude, « frontière intelligente » du SI Brexit, mise en œuvre du paquet TVA e-commerce, projet France Sesame, projet 3D.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 #### E - Un retour à la normale des dépenses d’intervention après la crise sanitaire
 
@@ -633,7 +614,6 @@ Les charges à payer, qui résultent des engagements ayant donné lieu à la con
 [^35]: 35 Dispositif d’aide financière porté par le programme 302. Les récipiendaires de cette aide sont d’anciens fonctionnaires de l’État (douaniers ou non) qui se sont distingués au service de la France ou leurs ayants droits. Ce dispositif est désormais fermé. 36 Décret n° 2018-561 du 29 juin 2018 portant création d'une remise transitoire en faveur des débitants de tabac.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t133 pages=32 -->
 - **Titre** : Tableau n° 3 : charges à payer par programme (en M€)
@@ -668,7 +648,6 @@ Ces évolutions des charges à payer et des restes à payer correspondent à des
 Compte tenu des éléments généraux de cadrage disponibles et de l’objectif imparti à chacun des deux contrats pluriannuels d’objectifs et de moyens de la DGFiP et de la DGDDI, aucun risque de non soutenabilité n’est identifié pour les programmes de la mission.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ### V - Une incidence des dépenses sur l’environnement à mieux appréhender
 
@@ -683,7 +662,6 @@ Par ailleurs, aucun des trois programmes de la mission ne comporte d'indicateur 
 [^37]: 37 Le budget vert est élaboré par le commissariat général au développement durable (CGDD) par la direction du budget (DB), la direction de la législation fiscale (DLF) et la direction générale du Trésor. 38 Rapport sur l’impact environnemental du budget de l’État, octobre 2022, partie D. 39 Avec un effort de réduction des émissions de gaz à effet de serre, une démarche de sobriété énergétique pour un montant de plus de 1,5 M € en 2022, un appel à projets ministériel intitulé « Tous acteurs de Bercy vert » et une transformation de la fonction Achats prenant en considération les enjeux environnementaux. 40 Rapport sur l’impact environnemental du budget de l’État, octobre 2022, partie G.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -712,7 +690,6 @@ Depuis mars 2020, la trajectoire budgétaire et les modalités de transformation
 [^41]: 41 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, Septembre 2022.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### A - La poursuite de la transformation du réseau territorial selon le calendrier prévu
 
@@ -751,7 +728,6 @@ D’autre part, la DGFiP mène onze des 54 « grands projets numériques de l’
 [^44]: 44 Ces indemnités couvrent aussi bien les restructurations résultant du déploiement du nouveau réseau de proximité, que des relocalisations, ou l’accompagnement des agents dont l’emploi est supprimé. 45 337 biens locatifs (représentant 87 000 m²) et 15 biens domaniaux (représentant 7 000 m²) 46 Objectif I-B : Accélérer la transformation numérique au service des agents, des usagers et des partenaires. 47 Les projets majeurs en ce domaine sont les suivants : PAYSAGE, PILAT, CFVR, GMBI, NRP, RocSP, Foncier innovant et FICOBA 3. 48 Notamment pour l’acquisition d’une licence perpétuelle SAS permettant l’exploitation de la version actuelle et des versions antérieures sans limite de durée.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 71 M€ en CP (88,4 M€ en AE) au titre de la gestion 2022. La DGFiP a notamment renforcé le budget alloué à la valorisation des données, avec près de 9 M€ consacrés au projet APIM-Datalake49 et 4,7 M€ au projet Foncier Innovant50. Les dépenses informatiques sont également orientées vers des projets de modernisation de la relation aux usagers (4,2 M€ alloués au projet GMBI - Gérer mes biens immobiliers) et l’amélioration des échanges entre administrations. À ce titre, les crédits consacrés au portail commun aux URSSAF, à la DGDDI et à la DGFiP (PortailPro) ont également augmenté en 2022 pour s'établir à 3,7 M€.
 
@@ -803,7 +779,6 @@ La Cour recommande de ne pas reproduire un tel déficit d’articulation. En par
 [^54]: 54 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, Septembre 2022. 55 Qualité et proximité des services, Transformation numérique, Qualité de vie au travail et motivation, Moderniser, simplifier la gestion fiscale, Relation de confiance et lutte contre la fraude, Fonction comptable et conseil aux décideurs. 56 Inspection générale des finances, Bilan du contrat d'objectifs et de moyens de la direction générale des finances publiques pour la période 2020-2022, septembre 2022. 57 Part des contrôles ciblés par Intelligence Artificielle (IA) et data mining.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### II - Programme n° 302 - Facilitation et sécurisation des échanges
 
@@ -840,7 +815,6 @@ En outre, ce contrat reste assez différent de celui signé par la DGFiP. Si cha
 [^58]: 58 La maquette de performance du programme 302 a été revue en 2022 avec trois sous-indicateurs créés (quantités de tabacs saisies, nombre de constatations réalisées sur les flux de fret express et postal, cas d’usage menés dans le projet valorisation des données) et cinq sous-indicateurs supprimés, dont quatre relevait de l’objectif « améliorer l’efficacité de la collecte et des contrôles en matières douanières et fiscales. 59 Les mises à disposition tardives des droits de douane au profit de l’UE et les intérêts de retards afférents ont été versés jusqu’en 2020 inclus au moyen du prélèvement sur recettes au profit de l'UE (PSRUE). Elles ont fait l’objet d’une mesure de périmètre en LFI pour 2021, conduisant à leur rebudgétisation sur le programme 302. 60 La Douane a pris des engagements de bonne gestion financière (étude sur le réseau comptable, etc.).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### B - L’impact de l’évolution des missions et du réseau de la Douane sur les emplois du programme 302
 
@@ -901,7 +875,6 @@ Depuis 2017, la décision de porter le prix moyen du paquet de cigarettes à 10 
 [^62]: 62 Prévu par l’article 184 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 (modifié par l’article 161 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 qui a ajouté la TICPE aux impôts transférés à la DGFiP), ce transfert concerne 11 impositions transférées à la DGFiP entre 2019 et 2026. Parmi celles-ci figurent la TGAP (en 2019 et 2020), la TVA sur les produits pétroliers (en 2021), les accises sur les tabacs et alcools (en 2024) ainsi que la TICPE (en 2025). Ce transfert représente 82 des 85,1 Md€ perçus par la DGDDI (données 2019). En loi de finances pour 2023, une révision du périmètre a validé le transfert des amendes judiciaires au 1er avril 2023, le report du transfert de la TICPE à 2025 et des restes à recouvrer au 1er janvier 2026. 63 Un transfert sortant de 8 ETPT vers l’ANDV a également eu lieu en 2022, ainsi qu’un transfert entrant de 18 ETPT en provenance de la DGCCRF (programme 134), au titre de la mission de de contrôle des opérateurs de vente volontaires. Au total, 12 M€ de crédits de titre 2 (dont CAS Pensions) ont été transférés hors du P302. 64 En 2022, le prix moyen est de 10,15 €. En 2023, la trajectoire haussière reprend pour atteindre 10,65 €.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : crédits d’intervention de la mission et des aides aux débitants de tabac
 
@@ -944,7 +917,6 @@ Enfin, si le SG MEFSIN n’a pas adopté de contrat d’objectifs et de moyens, 
 [^66]: 66 Au sein du programme 218, 2 164 candidatures ont été enregistrées pour 330 lauréats, soit un taux de sélectivité de 15,2 %. Par comparaison, toute catégorie confondue, la fonction publique d’État a vu en 2020 pour ses concours externes 37 600 lauréats pour 437 100 inscrits (8,6 %). 67 Celui-ci est composé de quatre axes stratégiques : « renforcer la performance globale du ministère et du secrétariat général », « placer ses bénéficiaires au centre de l’action du secrétariat général », « accroître la lisibilité et l’agilité du secrétariat général » et « développer une identité partagée et faciliter la vie des agents ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### A - Des dépenses énergétiques imprévues
 
@@ -989,7 +961,6 @@ DAJ, l’AIFE et la DAE, a pour objectif de simplifier la gestion des acheteurs 
 [^71]: 71 Depuis 2013, les 45 centres ministériels ont été regroupés en 18 sites.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1018,7 +989,6 @@ La seconde dépense fiscale (DF n° 710109 « Exclusion de la base d’impositio
 [^72]: 72 Article 199 quater B du code général des impôts. 73 La DGFiP note une augmentation du nombre de foyers fiscaux bénéficiaires : 231 382 entreprises en 2021, 205 955 en 2020, 186 142 en 2019. 74 La DF n° 730225 Exclusion de la TVA des marges commerciales postérieures à la fabrication ou à l'importation des tabacs manufacturés, a été modifiée en DF n° 710109 Exclusion de la base d'imposition des marges commerciales sur la distribution de tabac en Guadeloupe, en Martinique et à la Réunion en 2020. 75 Article 298 sexdecies du code général des impôts.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En conséquence, le coût global de ces dépenses fiscales a connu une augmentation significative ces quatre dernières années, passant de 166 M€ en 2019 à 218 M€ en 2022. Malgré cela, aucune des deux dépenses fiscales n’a fait l’objet d’une évaluation en 2022 ou d’une fiabilisation du mode de calcul de leur coût.
 
@@ -1062,7 +1032,6 @@ La dépense totale est composée à hauteur de 96 % de dépenses budgétaires : 
 [^77]: 77 En 2021, la dépense totale avait déjà été supérieure à celle de 2020 à périmètre constant après retraitement des transferts.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : dépense budgétaire et fiscale - 2014-2022 (périmètre courant, en Md€)
 
@@ -1090,7 +1059,6 @@ Source : Cour des comptes
 ## Annexes
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

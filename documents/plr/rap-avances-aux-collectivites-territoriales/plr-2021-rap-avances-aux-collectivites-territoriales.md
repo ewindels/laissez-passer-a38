@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission Présentation du compte PLR 2021 -->
 
 ## Présentation du compte
 
@@ -137,7 +135,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Équilibre du compte et recettes Avances aux collectivités territoriales Mission 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -166,7 +163,6 @@ Ce compte de concours financiers est composé de trois sections :
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission Équilibre du compte et recettes PLR 2021 -->
 
 ##### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -190,7 +186,6 @@ Ce compte de concours financiers est composé de trois sections :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -228,7 +223,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -256,7 +250,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -293,7 +286,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -314,7 +306,6 @@ Placé sous la responsabilité du Directeur général du Trésor, ce programme e
 Le programme 832 n’a pas été sollicité en 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Avances aux collectivités et établissements publics, et à la Nouvelle-Présentation des crédits et des dépenses fiscales Programme n° 832 Calédonie 17 -->
 
 ## Présentation des crédits
 
@@ -359,7 +350,6 @@ Le programme 832 n’a pas été sollicité en 2021.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -409,7 +399,6 @@ Le programme 832 n’a pas été sollicité en 2021.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 19 -->
 
 ## Justification au premier euro
 
@@ -448,7 +437,6 @@ Le programme 832 n’a pas été sollicité en 2021.
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p020-t164 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -482,7 +470,6 @@ Le programme 832 n’a pas été sollicité en 2021.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Avances aux collectivités et établissements publics, et à la Nouvelle-Justification au premier euro Programme n° 832 Calédonie 21 -->
 
 ### Justification par action
 
@@ -521,7 +508,6 @@ Aucune avance n’a été octroyée au titre de l’année 2021.
 Aucune avance n’a été octroyée au titre de l’année 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLR 2021 -->
 
 #### ACTION
 
@@ -555,7 +541,6 @@ Aucune avance n’a été octroyée au titre de l’année 2021.
 # PROGRAMME 833 : Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -590,7 +575,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Objectifs et indicateurs de performance Programme n° 833 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -625,7 +609,6 @@ Ces résultats sont issus d'une enquête annuelle auprès des services de chaque
 Cet indicateur reste à un niveau très élevé en 2021, 93,23 %, malgré les incidences sur l’organisation du travail au sein de la DGFiP inhérentes à la crise sanitaire Covid-19 (confinement, absences des personnels, déploiement du télétravail) et la restructurations des postes comptables.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF
 
@@ -656,7 +639,6 @@ Le nombre des avances hors délai résulte d’une enquête annuelle auprès des
 Malgré les incidences de la crise sanitaire sur l’organisation du travail au sein de la DGFiP et la restructuration des postes comptables, cet indicateur demeure à un niveau très élevé en 2021 (98,04 %).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Présentation des crédits et des dépenses fiscales Programme n° 833 27 -->
 
 ## Présentation des crédits
 
@@ -703,7 +685,6 @@ Malgré les incidences de la crise sanitaire sur l’organisation du travail au 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -742,7 +723,6 @@ Malgré les incidences de la crise sanitaire sur l’organisation du travail au 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Présentation des crédits et des dépenses fiscales Programme n° 833 29 -->
 
 <!-- tableau id=p029-t222 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -780,7 +760,6 @@ Malgré les incidences de la crise sanitaire sur l’organisation du travail au 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -823,7 +802,6 @@ L’ouverture en LFI, chaque année, de ces 3 Md€ a pour but de disposer d’
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 31 -->
 
 <!-- tableau id=p031-t164 pages=31 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -857,7 +835,6 @@ L’ouverture en LFI, chaque année, de ces 3 Md€ a pour but de disposer d’
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -903,7 +880,6 @@ Une description des principaux prélèvements sur fiscalité est présentée au 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 33 -->
 
 #### ACTION
 
@@ -942,7 +918,6 @@ L’action finance également une compensation versée au département de Mayott
 Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2013 entre l’État et les collectivités territoriales, les départements bénéficient à compter de 2014 de la totalité de la ressource fiscale perçue par l’État, l’année précédente, au titre des frais de gestion nets de la taxe foncière sur les propriétés bâties.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLR 2021 -->
 
 Ce transfert contribue à assurer aux départements les ressources pérennes et suffisantes nécessaires au financement de la revalorisation exceptionnelle du RSA dans le cadre du plan de lutte contre la pauvreté et pour l’inclusion sociale, et plus généralement des allocations individuelles de solidarité.
 
@@ -976,7 +951,6 @@ Jusqu’en 2020, les ressources fiscales dynamiques correspondaient aux frais de
 A compter de 2021, dans le cadre de la suppression de la TH prévue par la loi de finances pour 2020, les frais de gestion perçus au titre de cette taxe et revenant aux régions sont remplacés par une dotation de l’État au profit de ces collectivités. Le montant de cette dotation (300 M€ environ) est égal au montant des frais de gestion de TH perçu en 2020 par chaque région.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 départements, communes, établissements et divers organismes Avances sur le montant des impositions revenant aux régions, Justification au premier euro Programme n° 833 35 -->
 
 Le montant de ces ressources fiscales dynamiques (frais de gestion de CFE et de CVAE) est directement corrélé à l’évolution moyenne des impôts locaux auxquels se rapportent les frais de gestion.
 
@@ -999,7 +973,6 @@ Ces nouvelles ressources sont réparties entre les régions au prorata de ce que
 # PROGRAMME 834 : Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de Covid-19
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1028,7 +1001,6 @@ Ce programme, sous la responsabilité du directeur général des finances publiq
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Objectifs et indicateurs de performance Programme n° 834 39 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1075,7 +1047,6 @@ Cet objectif vise à suivre le remboursement des avances de DMTO (Droits de muta
 L’objectif de la mise à disposition rapide d’avances remboursables de DMTO est de permettre aux départements et collectivités concernés de faire face à la baisse momentanée de leurs recettes de DMTO du fait de la crise sanitaire liée à la Covid-19.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Objectifs et indicateurs de performance PLR 2021 -->
 
 Indicateur 1.1 Taux de consommation des crédits au 31/12/2020 et au 30/08/2021
 
@@ -1090,7 +1061,6 @@ Le taux de remboursement cumulé 2020/2021 des crédits, calculé pour 2021, s�
 Le montant total à rembourser constaté fin 2021 est de 54,9 M€, soit 13.11 % du total des avances versées, sachant que les remboursements peuvent être opérés jusqu’en 2024. Dans ce cadre, le taux de remboursement au 31/12/2022 sera fonction des remboursements réellement constatés en 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les Présentation des crédits et des dépenses fiscales conséquences économiques de l'épidémie de covid-19 Programme n° 834 41 -->
 
 ## Présentation des crédits
 
@@ -1125,7 +1095,6 @@ Le montant total à rembourser constaté fin 2021 est de 54,9 M€, soit 13.11�
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1166,7 +1135,6 @@ Le montant total à rembourser constaté fin 2021 est de 54,9 M€, soit 13.11�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les Présentation des crédits et des dépenses fiscales conséquences économiques de l'épidémie de covid-19 Programme n° 834 43 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1188,7 +1156,6 @@ Le montant total à rembourser constaté fin 2021 est de 54,9 M€, soit 13.11�
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1221,7 +1188,6 @@ Le montant total à rembourser constaté fin 2021 est de 54,9 M€, soit 13.11�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Justification au premier euro Programme n° 834 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1255,7 +1221,6 @@ Le montant total à rembourser constaté fin 2021 est de 54,9 M€, soit 13.11�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 + reports 2020 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 

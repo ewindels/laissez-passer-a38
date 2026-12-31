@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Remboursements et dégrèvements
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -120,7 +117,6 @@ De manière similaire, le programme « Remboursements et dégrèvements d'impôt
 En 2014, la cible de l'indicateur 1.1 « taux de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux » a été nettement dépassée. Par ailleurs, l'exécution 2014 s'est soldée pour le programme 201 par un niveau de remboursements et de dégrèvements quasiment en ligne avec le montant prévisionnel inscrit en LFI (+ 49 M€ par rapport à la prévision de la LFI).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Remboursements et dégrèvements Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -144,7 +140,6 @@ En 2014, la cible de l'indicateur 1.1 « taux de réclamations contentieuses rel
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -172,7 +167,6 @@ En 2014, la cible de l'indicateur 1.1 « taux de réclamations contentieuses rel
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Remboursements et dégrèvements Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -200,7 +194,6 @@ En 2014, la cible de l'indicateur 1.1 « taux de réclamations contentieuses rel
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 200 -->
 
 # Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
@@ -218,7 +211,6 @@ En 2014, la cible de l'indicateur 1.1 « taux de réclamations contentieuses rel
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -241,7 +233,6 @@ Il convient de noter que pour le programme 200 « Remboursements et dégrèvemen
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -282,7 +273,6 @@ En raison de leur spécificité, les remboursements de crédit de TVA effectués
 Cet indicateur mesure l'ancienneté, exprimée en jours, des demandes de remboursement de crédit de TVA non imputable ayant fait l'objet d'un remboursement total ou partiel dans un délai strictement supérieur à 30 jours.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 1.3 Taux de réclamations contentieuses en matière d’IR et de contribution à l’audiovisuel public traitées dans le délai d’un mois
 
@@ -319,7 +309,6 @@ L'objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jour
 Au cours de l’année 2014, l’indicateur a connu une évolution en deux temps. Après avoir dépassé le seuil de 90 % entre janvier et mai 2014, le niveau de l’indicateur a légèrement diminué à partir du mois de juin 2014 (taux de 89,64 % au 30 juin), cette tendance s’étant confirmée au cours du second semestre (taux de 89,07 % au 30 septembre et de 89,05 % au 31 décembre). Le respect de cet indicateur de performance dont la finalité est de permettre aux usagers de bénéficier de leurs droits le plus rapidement possible afin de ne pas pénaliser leur trésorerie, est assuré.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 17 -->
 
 Le niveau satisfaisant de l’indicateur témoigne de la poursuite de la mobilisation des services en dépit du nombre important de demandes de remboursement de crédit de TVA traitées.
 
@@ -365,7 +354,6 @@ Les taux indiqués correspondent aux parts de crédits de TVA ayant eu un impact
 - en restitution au titre des excédents remboursés (figurant au programme 200).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 <!-- tableau id=p018-t155 pages=18 -->
 - **Titre** : Pour mémoire, la chronique des recouvrements des soldes bruts d’impôt sur les sociétés est mentionnée dans le tableau suivant :
@@ -402,12 +390,10 @@ Dans ce contexte, la cible 2015, fixée à 96,62 %, est en légère hausse (+ 0,
 S’agissant des seules données relatives à l’IR, 97,14 % des réclamations ont été traitées dans le délai de 30 jours, ce bon résultat étant légèrement inférieur à celui enregistré fin décembre 2013 (97,36 %). Dans un contexte de baisse du flux contentieux (-7,6 % par rapport à 2013), on constate une légère décroissance du nombre de réclamations traitées (-8,0 % entre 2013 et 2014), ce qui permet toutefois de couvrir quasiment le flux (taux de couverture de 99,3 %). Dans le même temps, le flux gracieux, en hausse sensible (environ +3,4 %), représente une charge toujours plus importante pour les services. Les charges ouvrant droit à réduction ou crédit d’impôt demeurent en 2014, comme en 2013, le premier motif de dégrèvements en nombre d’affaires (23,5 % du total) et en montants dégrevés (20 % environ).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 19 -->
 
 Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamations ont été traitées dans le délai de 30 jours (98,47 % en 2013), dans un contexte de baisse du flux contentieux (-1,2 %). Le nombre de réclamations traitées, en baisse de -1,4 % permet de couvrir le flux. Le flux gracieux est en retrait par rapport à 2013 (-0,9 %). La non-détention d’un poste de télévision est demeuré le premier motif de dégrèvements, en nombre de dossiers (39,1 %) et en montants dégrevés (40 % environ).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -468,10 +454,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 21 -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p022-t256 pages=22-23 lignes="Prévision LFI 2014|Consommation 2014" -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -528,10 +512,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 23 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -587,10 +569,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p026-t256 pages=26-27 lignes="Prévision LFI 2013|Consommation 2013" -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -644,10 +624,8 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -671,7 +649,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 (*) y.c. FDC et ADP
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 200 29 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -694,7 +671,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -755,7 +731,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -770,7 +745,6 @@ Pour ce qui concerne les données afférentes à la CAP, 98,58 % des réclamatio
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p032-t161 pages=32 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -806,14 +780,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer négatifs qui apparaissent dans le tableau ci-dessus sont le contrecoup des restes à payer positifs constatés en fin de gestion 2012 en raison de l’absence de rapprochement de pièces dans l’outil Chorus en cours de gestion 2012. En effet, les autorisations d’engagement devraient être égales aux crédits de paiement. Toutefois, compte-tenu de la mise en place de l’application Chorus au 1 er janvier 2012, les autorisations d’engagement 2012 ont exceptionnellement été supérieures aux crédits de paiement. Cet écart lié à la bascule informatique a eu pour contrepartie des crédits de paiement en 2013 supérieurs aux autorisations d’engagement, et conserve des conséquences pour l’année 2014 également.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -856,7 +828,6 @@ La cible a été rehaussée en LFR II pour 2014 à partir des données constaté
 Le dépassement de la cible de LFR II pour 2014 s’explique par la comptabilisation en fin d’année de remboursements de deux créances de reports en arrière de déficit qui n’étaient pas attendus.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 35 -->
 
 ### Sous-action 11-02 : Taxe sur la valeur ajoutée
 
@@ -895,7 +866,6 @@ La cible a été rehaussée en LFR II 2014 sur la base de la dépense exécutée
 L’exécution s’établit finalement au-delà de la cible inscrite en LFR II 2014 (+40 M€), une entreprise ayant opéré une correction importante en fin d’année.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p036-t162 pages=36 -->
 - **Titre** : ACTION N° 12 Remboursements et dégrèvements liées à des politiques publiques
@@ -942,7 +912,6 @@ De manière générale, la réduction d’impôt exceptionnelle au titre de l’
 L’augmentation sensible de la dépense entre 2013 et 2014 résulte de la création de deux dispositifs donnant lieu à des remboursements comptabilisés dans cette deuxième sous-action, le prélèvement forfaitaire obligatoire (restitué pour la partie qui excède l’impôt dû) et le crédit d’impôt pour la compétitivité et l’emploi pour les versements en faveur des entreprises individuelles.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 37 -->
 
 Plus précisément, le total de la sous-action augmente de manière sensible entre 2013 et 2014 compte tenu, notamment, des effets suivants :
 
@@ -993,7 +962,6 @@ Pour mémoire, l’exécution 2014 se décompose de la façon suivante :
 De manière générale, la création du CICE a eu pour effet d’augmenter les parts restituées des crédits d’impôt au détriment des parts imputées, cette évolution étant particulièrement sensible pour le crédit d'impôt prêt à taux zéro (remboursements de 613 M€ en 2014 contre seulement 83 M€ en 2013).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Sous- action 12-04 : Taxe intérieure sur les produits pétroliers
 
@@ -1039,7 +1007,6 @@ In fine, l’exécution est 25 M€ en-deçà de la prévision de la LFR II 2014
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 39 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1094,7 +1061,6 @@ Le niveau initial de la cible de la LFI 2014 a été fixé à 2 967 M€, cette 
 - d’un remboursement anticipé à 833 Md€ pour ce qui concerne le contentieux « précompte mobilier ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La prévision a été revue à 2 209 M€ dans le cadre de la LFR I 2014, pour tenir compte de la révision de l’estimation des remboursements des droits afférents au contentieux OPCVM, cette cible reposant notamment sur les hypothèses suivantes :
 
@@ -1147,7 +1113,6 @@ La prévision de la LFI 2014 (578 M€) a été établie à partir de l’estima
 La prévision a été revue à la hausse à 620 M€ en LFR I 2014 compte tenu du dynamisme observé des dépenses.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 41 -->
 
 La cible a été maintenue entre la LFR I 2014 et la LFR II 2014.
 
@@ -1198,7 +1163,6 @@ La dépense 2014 se décompose de la façon suivante :
 - dépense totale de 287 M€ au titre des dépenses autres que celles afférentes aux deux contentieux susvisés.
 
 <!-- p. 43 -->
-<!-- entete-page: PROGRAMME 201 -->
 
 # Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
@@ -1216,7 +1180,6 @@ La dépense 2014 se décompose de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1235,7 +1198,6 @@ Il convient de noter que, pour le programme 201 « Remboursements et dégrèveme
 ### INDICATEUR 1.1 Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1272,7 +1234,6 @@ Dans ce contexte, la cible 2015, fixée à 96,8 %, est en légère hausse par ra
 Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauvaise gestion des déménagements constituent toujours le premier motif de dégrèvement (57 % en nombre de dossiers et 59 % en montants dégrevés).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1319,7 +1280,6 @@ Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauv
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 47 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1358,7 +1318,6 @@ Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauv
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p048-t237 pages=48 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1379,7 +1338,6 @@ Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauv
 (*) y.c. FDC et ADP
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 201 49 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1402,7 +1360,6 @@ Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauv
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1439,7 +1396,6 @@ Les erreurs d’affectation à la suite d’une non-déclaration ou d’une mauv
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 51 -->
 
 <!-- tableau id=p051-t161 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1475,14 +1431,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer négatifs qui apparaissent dans le tableau ci-dessus sont le contrecoup des restes à payer positifs constatés en fin de gestion 2012 en raison de l’absence de rapprochement de pièces dans l’outil Chorus en cours de gestion 2012. En effet, les autorisations d’engagement devraient être égales aux crédits de paiement. Toutefois, compte-tenu de la mise en place de l’application Chorus au 1er janvier 2012, les autorisations d’engagement 2012 ont exceptionnellement été supérieures aux crédits de paiement. Cet écart lié à la bascule informatique a eu pour contrepartie des crédits de paiement en 2013 supérieurs aux autorisations d’engagement, et conserve des conséquences pour l’année 2014 également.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1537,7 +1491,6 @@ In fine, l’exécution s’inscrit légèrement en-deçà de la prévision de L
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p054-t193 pages=54 -->
 - **Titre** : ACTION N° 02 Taxes foncières
@@ -1578,7 +1531,6 @@ Cet écart résulte des effets cumulés de l’augmentation du dégrèvement moy
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 55 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1622,7 +1574,6 @@ L’action a finalement été exécutée à hauteur de 3 556 M€, soit 133 M€
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 La prévision du PLF 2014 (405 M€) a été établie à partir de l’estimation révisée de la dépense 2013 (420 M€), en retenant une évolution spontanée de -3,6 %.
 

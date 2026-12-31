@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Immigration, Asile et Intégration
 
@@ -73,7 +72,6 @@ P. 104 P. 303 Total mission
 Source : Cour des comptes
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 3 -->
 
 ## Synthèse
 
@@ -88,7 +86,6 @@ Le programme 303 - Immigration et asile a représenté 75 % des crédits de la m
 En début d’année 2021, le responsable de programme évoquait une possible mobilisation de la réserve de précaution du programme 303, afin de faire face à des dépenses supplémentaires de l’allocation pour demandeurs d’asile. Cette appréciation laissait présager l’enclenchement d’une mécanique budgétaire récurrente depuis 2017 au moins : la sous-budgétisation de l’ADA, et la mobilisation de la réserve des deux programmes pour y faire face. Chaque année depuis 2017, la Cour recommande en conséquence de revoir la budgétisation de la mission, sur la base d’une évaluation sincère des dépenses liées à l’accueil des demandeurs d’asile.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Toutefois, dès le mois de mai, l’hypothèse d’un dépassement de la budgétisation a été démentie par le rythme d’exécution de l’allocation. Ce retournement de tendance est à attribuer principalement à un nombre plus faible de demandeurs d’asile par rapport prévisions utilisées en LFI. Ainsi, 103 011 demandes (dont 89 026 premières demandes) ont été déposées à l’Ofpra, alors que 132 800 étaient prévues en LFI.
 
@@ -101,7 +98,6 @@ En cours d’exécution, les dépenses d’hébergement d’urgence du programme
 La mission Plan de relance (programme 363) devait également contribuer à développer les capacités d’hébergement à hauteur de 2 000 places, qui s’ajouteraient aux 4 000 précédemment évoquées dans les dispositifs de préparation au retour (DPAR), les CAES et les centres provisoires d’hébergement (CPH, financés par le programme 104). La dotation budgétaire pour ce faire était de 36,6 M€ d’AE et de 18,5 M€ en CP ; en fin d’année, 28,7 M€ en AE et 10,8 M€ en CP ont été exécutés sur le programme 363, et les crédits non consommés ont été demandés en report pour 2022.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 5 -->
 
 L’offre totale d’hébergement aura atteint 115 000 places à la fin de l’année 2021, correspondant à la cible fixée en LFI mais avec le renfort des créations financées par le plan de relance.
 
@@ -118,21 +114,18 @@ Enfin, le montant des dépenses supplémentaires et des économies liées à la 
 [^1]: 1 En dehors des créations de places prévues sur 2021 et reportées en 2022
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 D’autres économies ont été réalisées sur le fonctionnement des centres de rétention administrative (- 2,4 M€), en raison d’une réduction de la capacité d’accueil, afin de respecter notamment la distanciation sociale, et l’éloignement, dans le contexte du maintien des restrictions de circulation transfrontalière (- 5,4 M€). Enfin, un surcoût de 2,9 M€ lié au renforcement des dispositifs sanitaires dans les Hauts-de-France, a été identifié.
 
 Comme les années précédentes, les fonds de concours européens et britanniques ont participé au financement des projets de la mission : 59,4 M€ ont été rattachés, et 33,4 M€ ont été consommés. En 2021, le reliquat des corrections décidées sur les comptes 2017-2018 (9,4 M€) a été réglé, soldant ainsi le désaccord avec la Commission européenne.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 7 -->
 
 # Recommandation
 
 \1. Poursuivre le développement des capacités du dispositif national d’accueil des demandeurs d’asile, la simplification de ses types d’hébergement et l’homogénéisation de leurs modalités de tarification et de financement, afin d’améliorer le taux d’hébergement des demandeurs et de réduire les effets de report sur les structures d’hébergement de droit commun financées par le programme 177 (recommandation reconduite). (DGEF)
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -168,7 +161,6 @@ Comme les années précédentes, les fonds de concours européens et britannique
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 9 -->
 
 <!-- sommaire -->
 - Chapitre III. Moyens consacrés par l’état à la politique de l’immigration, de l’asile et de l’intégration — p. 49
@@ -181,7 +173,6 @@ Comme les années précédentes, les fonds de concours européens et britannique
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 11 -->
 
 ## Introduction
 
@@ -192,7 +183,6 @@ Les dépenses de la mission représentent 0,4 % du total des dépenses nettes4 d
 [^2]: 2 La prise en charge des mineurs non accompagnés relève de la compétence des conseils départementaux au titre de l’aide sociale à l’enfance. Elle a fait l’objet d’observations publiques de la Cour des comptes dans un référé adressé au Premier ministre en date du 8 octobre 2020. 3 Les directions régionales de l’économie, de l’emploi, du travail et des solidarités et les directions d’outre-mer participent également à la mise en œuvre de la politique de l’asile. 4 Hors remboursements et dégrèvements – situation mensuelle budgétaire au 31 décembre 2021.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 # Chapitre I. Analyse de l’exécution budgétaire
 
@@ -213,7 +203,6 @@ a. Une budgétisation prudente de l’allocation des demandeurs d’asile
 L’action 2 « garantie de l’exercice du droit d’asile », représente près de 67,5 % des crédits de la mission en AE et 69,3 % en CP. L’allocation pour demandeurs d’asile en constitue la dépense la plus importante. Elle est versée aux demandeurs d’asile pendant toute la durée de la procédure d’instruction de leur dossier, y compris en cas de recours devant la Cour nationale du droit d’asile (CNDA). La budgétisation de l’ADA a beaucoup évolué ces dernières années. Ainsi, un rebasage de 112 M€ avait été réalisé en LFI 2020 par rapport à la LFI 2019, pour un montant total de l’allocation prévu à hauteur de 447 M€ (+ 33%) qui n’avait pourtant pas suffi à couvrir les dépenses réalisées en 2020, qui s’étaient élevées à 485 M€ (hors frais de gestion attribués à l’Ofii).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 13 -->
 
 L’augmentation de l’ADA s’est poursuivie en LFI 2021, mais à hauteur de 1,5 % par rapport à la LFI 2020, la dotation étant finalement portée à 454,7 M€.
 
@@ -230,7 +219,6 @@ Les crédits pour l’hébergement représentent l’autre grand poste de dépen
 [^5]: 5 Le système d’asile européen garantit l’examen des demandes, mais par un seul Etat membre. Si la France n’en est pas responsable, la personne doit quitter le territoire pour se rendre dans le pays concerné.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 1 000 évoquées précédemment, pour la mise en œuvre de l’orientation directive des demandeurs d’asile.
 
@@ -247,7 +235,6 @@ L’autre programme de la mission a connu une certaine stabilité en LFI 2021 pa
 Les dispositifs en faveur de l’intégration des étrangers (action 15) ont également connu une augmentation de plus de 3 % par rapport à 2020, avec 32,8 M€ en AE et CP. En revanche, la budgétisation de la subvention pour l’Office français de l’immigration et de l’intégration (Ofii) a reculé de 2,5 % sur la même période, pour s’établir à 238 M€ en AE et CP.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 15 -->
 
 #### B. Un risque de dépassement de l’allocation pour demandeurs d’asile et de l’hébergement d’urgence identifié en début de gestion mais non réalisé
 
@@ -264,7 +251,6 @@ Enfin, la gestion des fonds européens était identifiée comme élément de ris
 Dès le début de l’année 2021, et comme en 2020, des incertitudes pesaient donc sur le niveau d’exécution du programme 303. Toutefois, la situation devait sembler plus favorable au responsable de programme qu’en février 2020, dans la mesure où il n’a pas évoqué la nécessité de mobiliser également la réserve du programme 104, pour l’ADA.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le CBCM a estimé que la prévision des dépenses du programme 303 présentait une « insoutenabilité subie » et a donc rendu un avis favorable avec réserve. Il a invité le ministère à poursuivre la recherche d’économies susceptibles de financer les dépassements probables. Ce risque ne s’est toutefois pas concrétisé pendant l’année, et l’allocation pour demandeurs d’asile, a été exécutée en deçà de sa budgétisation  (cf 1.3). Deux réunions de compte rendus de gestion ont donc été programmées pour suivre l’évolution du programme.
 
@@ -285,7 +271,6 @@ Le programme 104 a également bénéficié de reports pour un montant de 12 M€
 La circulaire budgétaire du 10 novembre 2020 relative au lancement de la gestion 2021 a imposé un taux de 4 % de mise en réserve, applicable aux deux programmes de la mission. Elle a autorisé une différenciation de ce taux selon les programmes, tenant compte du degré de contrainte de leurs dépenses. Une modulation du taux, à 1,6 %, pouvait également être effectuée pour les subventions pour charge de service public (SCSP). La circulaire a précisé que les AE et les CP mis en réserve ne devaient pas être considérés comme disponibles.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 17 -->
 
 Comme en 2020, la mise en réserve initiale s’est réalisée à l’échelle de la mission, afin d’alléger son poids sur les dépenses inéluctables. 41,2 M€ en AE et 44,9 M€ en CP ont été réservés sur le programme 303, correspondant à un taux de respectivement 3,1 % et 3,2 %. Pour le programme 104, les montants étaient de 24,5 M€ en AE et en CP, soit un taux de 5,7 %.
 
@@ -298,7 +283,6 @@ Les taux de réserve ont également été appliqués différemment au sein des d
 Source : Cour des comptes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La mission devait bénéficier de fonds de concours abondés principalement par les fonds européens, qui ont fait suite au fonds asile, migration et intégration (FAMI).
 
@@ -317,7 +301,6 @@ Le tableau n°1 détaille par action et pour chacun des programmes la LFI 2021 e
 L’action 2 « Garantie de l’exercice du droit d’asile » rattachée au programme 303 présente une exécution inférieure à la LFI de 69,2 M€ en AE et 47,4 M€ en CP en raison principalement des moindres dépenses réalisées au titre de l’allocation pour demandeurs d’asile (- 14,3 %). Les dépenses d’hébergement d’urgence s’élèvent à 414,1 M€ en CP soit + 20,3 M€ par rapport à la LFI en raison de la situation ultramarine (hausse des demandes d’asile à Mayotte et Guyane qui entraîne de fortes tensions en matière d’hébergement, paiement de nuitées d’hôtel dans les régions PACA et Occitanie en raison d’une configuration du parc d’hébergement encore mal adaptée au profil des demandeurs d’asile et à la prise en charge des ressortissants afghans dans le cadre de l’opération « Apagan 6»).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 19 -->
 
 L’action 3 « lutte contre l’immigration irrégulière » est en sous-exécution de 4,5 % en AE (-5,9 M€) et 8,8 % en CP (- 11,3 M€). Les dépenses relatives à l’éloignement sont moindres en raison de la fermeture des frontières de pays de retour, notamment les pays du Maghreb en raison de la crise sanitaire. À l’inverse, les dépenses de prise en charge sanitaire des personnes retenues sont supérieures aux crédits inscrits en LFI.
 
@@ -340,7 +323,6 @@ Pour le programme 104, l’écart le plus important entre la prévision et l’e
 [^6]: 6 L’opération Apagan est une opération d’évacuation de ressortissants organisée par les forces armées françaises, et notamment l’armée de l’air et de l’espace, à la suite de la prise de Kaboul par les talibans en août 2021.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t176 pages=20 -->
 | Action | + | Titre | Sous Unité de budgétisation |  | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › CP | écart exéc/LFI 2021 en % › CP |
@@ -368,7 +350,6 @@ Pour le programme 104, l’écart le plus important entre la prévision et l’e
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 21 -->
 
 <!-- tableau id=p021-t176 pages=21 -->
 | Action | Action | Action | Titre | Sous Unité de budgétisation | Sous Unité de budgétisation | LFI 2021 › AE | LFI 2021 › CP | Exécution 2021 › AE | Exécution 2021 › CP | écart exéc/LFI 2021 en % › AE | écart exéc/LFI 2021 en % › CP |
@@ -399,7 +380,6 @@ La mission ne porte pas directement des dépenses de personnel, mais finance deu
 Le graphique ci-dessous illustre la prépondérance des dépenses d’intervention au sein de la mission.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Exécution des crédits de la mission par titre de 2017 à 2021 (CP, en Md€)
 
@@ -424,7 +404,6 @@ Les principales dépenses de fonctionnement de la mission concernent le fonction
 [^7]: 7 Le fonctionnement hôtelier comprend les prestations nécessaires ay fonctionnement des structures (restauration, blanchisserie, maintenance préventive et curative des locaux, sécurité incendie, entretien immobilier des lieux de rétention) et également les
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 23 -->
 
 Les frais d’éloignement des migrants, notamment ceux relatifs au marché « billetterie », ont continué à être impactés par la crise sanitaire (22 M€ de dépenses en 2021 contre 41 M€ en 2019). L’augmentation de 3,6 M€ entre les exécutions 2020 et 2021 résulte des dépenses de l’action « soutien » (principalement les besoins complémentaires de l’Administration numérique pour les étrangers en France (ANEF)8. Le programme 104 porte également les dépenses de fonctionnement courant de la sous-direction de l’accès à la nationalité française.
 
@@ -448,7 +427,6 @@ L’année 2021 a été marquée par le rattrapage des retards pris en 2020 au t
 frais d’interprétariat, de délivrance des laisser-passer consulaires, et frais d’assignation à résidence. 8 Une grande partie des dépenses liées aux développements, à la maintenance et à l’hébergement des différents systèmes d’information de la DGEF est portée par le programme 216 – Police nationale après le transfert de 32,7 M€ en 2020. 9 Notamment 140 places d’un nouveau CRA à Lyon, à Bordeaux (140 places) et de celui d’Olivet, près d’Orléans (90 places).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 3. La prépondérance des dépenses d’intervention
 
@@ -483,15 +461,12 @@ La progression des dépenses discrétionnaires de 3,5 % entre 2020 et 2021 est p
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 25 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 [^10]: 10 L’ATA est une allocation de solidarité versée par Pôle emploi aux bénéficiaires de la protection subsidiaire pendant toute la durée de leur protection ainsi qu’aux apatrides (dite ATA groupe 1). L’ATA a été supprimée à partir du 1er septembre 2017 par le décret n°2017-826 du 5 mai 2017. Aussi, seules les personnes percevant ce minimum social avant le 1er septembre 2017 continuent à en bénéficier jusqu’à l’extinction de leurs droits.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 25 -->
 
 Source : réponses DGEF
 
@@ -502,7 +477,6 @@ La crise sanitaire a continué à freiner plusieurs dépenses de la mission du f
 En 2020, le montant des surcoûts occasionnés par la crise sanitaire à hauteur de 18 M€, principalement dû à l’achat d’équipements de protection individuels dans les centres d’hébergement et au paiement de primes exceptionnelles aux agents des associations et opérateurs (10,6 M€), avait été plus que compensé par les économies de fonctionnement de l’Ofpra et des activités d’éloignement (total de 26,6 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 En 2021, le montant des dépenses supplémentaires et économies liées à la crise sanitaire n’a pas atteint le niveau constaté en 2020. Malgré tout, la crise sanitaire a eu des conséquences financières sur les dépenses en lien avec la lutte contre l’immigration irrégulière : surcoût de 2,9 M€ lié au renforcement des dispositifs sanitaires dans les Hauts-de-France engendré par la fermeture des frontières ; réduction de 2,4 M€ du coût de fonctionnement des centres de rétention en raison de la réduction de la capacité d’accueil (1 201 places occupées pour une capacité immobilière de 1 719 places en métropole) afin de respecter les règles de distanciation et également une réduction des dépenses liées à l’activité d’éloignement (- 5,35 M€ en 2021 contre 19,1 M€ en 2020).
 
@@ -521,7 +495,6 @@ Le montant des charges à payer11 à la clôture de la gestion 2021 s’établit
 [^11]: 11 Les charges à payer se définissent comme des engagements juridiques pris pour lesquels le service fait a été constaté mais le paiement n’est pas encore intervenu.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 27 -->
 
 #### B. La soutenabilité budgétaire à moyen terme : les restes à payer et reports d’AE sur 2022
 
@@ -540,7 +513,6 @@ Ces crédits incluent une provision de 20 M€ en CP pour couvrir un éventuel d
 [^12]: 12 Les restes à payer correspondent au solde des engagements juridiques, ayant donné lieu à consommation d’AE mais n’ayant pas donné lieu à consommation des CP correspondant au 31 décembre de l’année concernée. 13 L’estimation des restes à payer sur les deux programmes de la mission dans le PAP 2022 s’élevait à 327,8 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 S’il apparaît, à la fin du premier semestre 2022, que le dépassement pour l’ADA ne se réalisera pas, la provision serait utilisée pour la création de 4 900 places d’hébergement (3 400 places en centres d’accueil pour demandeurs d’asile et 1 500 places en centres d’accueil et d’examen des situations). Cette mécanique suppose donc qu’au moment même où le nombre de demandeurs d’asile dépasse la prévision, les efforts de création de places d’hébergement du programme 303 soient suspendus. Les besoins sont pourtant d’ores et déjà supérieurs aux possibilités offertes par le dispositif national d’accueil des demandeurs d’asile, comme le montre le recours aux hébergements de droit commun.
 
@@ -555,7 +527,6 @@ Pour mettre en œuvre ces mesures, les effectifs de l’Ofii progressent de 1,6 
 [^14]: 14 La mise en place d’un contrat d’intégration républicaine adapté à Mayotte faisait partie des recommandations figurant dans le rapport public thématique de mai 2020 « l’entrée, le séjour et le premier accueil des personnes étrangères ».
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 29 -->
 
 # Chapitre II. Points d’attention par programme
 
@@ -576,7 +547,6 @@ Après l’étape des guichets uniques, ce sont les agents de l’Ofpra qui inst
 Les enregistrements des demandes d’asile ont progressé tout au long de l’année avec un point culminant en septembre (12 276 demandes) en raison de l’enregistrement des ressortissants afghans dans le cadre de l’opération Apagan. L’Afghanistan représentait en 2021, comme en 2020, le premier pays de provenance des demandeurs d’asile. Avec plus de 16 000 demandes déposées et 15 % du total, les Afghans sont largement en tête des pays demandeurs.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t269 pages=30 -->
 - **Titre** : Tableau n° 5 : Évolution 2021/2020 des 10 premiers pays pour la demande d’asile
@@ -603,7 +573,6 @@ La crise sanitaire a rendu difficile l’éloignement des personnes sous procéd
 Lorsque les demandes en procédure Dublin n’ont pas pu faire l’objet d’un transfert dans les délais réglementaires à l’État membre responsable, elles sont requalifiées en procédure normale ou accélérée et sont instruites par l’Ofpra. En 2021, ces requalifications se sont élevées à 23 682, contre 25 900 en 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 31 -->
 
 ##### 2. L’amélioration des capacités décisionnelles de l’Ofpra et de la CNDA
 
@@ -620,7 +589,6 @@ Sans prendre en considération les mineurs, 50 74816 personnes ont obtenu, par l
 [^15]: 15 49 325 dossiers au 31/12/2021 selon des données provisoires contre 84 655 au 31 décembre 2020. 16 Soit un taux de décision favorable rendue en 2021 par l’Ofpra de 25,5 %, et de 22 % par la CNDA, y compris pour les demandes déposées les années précédentes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t206 pages=32 -->
 - **Titre** : Tableau n° 6 : Évolution de la demande d’asile et de l’attribution de la protection internationale
@@ -645,7 +613,6 @@ D’après le ministère de l’intérieur, le renforcement des procédures de c
 L’orientation régionale présentée dans le nouveau schéma national d’accueil des demandeurs d’asile et d’intégration des réfugiés (SNADAR) pour la période 2021-2023, a été déployée en 2021. Elle permet de mieux répartir sur le territoire les demandeurs d’asile, pour soulager le dispositif d’accueil en Île-de-France, qui concentre près de la moitié des demandes. Les demandeurs orientés vers les logements disponibles dans d’autres régions ne touchent pas le montant additionnel de l’ADA, ce qui a donc un effet sur la dépense d’allocation.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 33 -->
 
 En 2021, 16 000 personnes ont ainsi été orientées vers d’autres régions métropolitaines (hors Corse), permettant d’augmenter sensiblement le nombre de demandeurs d’asile hébergés dans le dispositif national d’accueil (DNA). En 2022, cette dynamique se poursuivra avec l’objectif d’orienter 1 600 personnes par mois (19 200 dans l’année).
 
@@ -656,7 +623,6 @@ Confirmant ses prévisions de dépassement formulées en février 2021, le respo
 Cette prévision s’appuyait sur la hausse du nombre de premières demandes en guichet unique par rapport à 2020, sur la diminution du nombre de décisions de l’Ofpra, et sur la mise en œuvre de la décision du 12 mars 2021 du Conseil d’État Mme Mubirigi, qui impose l’élargissement du bénéfice des aides matérielles octroyées aux demandeurs d’asile à Mayotte. Cette prévision de dépassement apparaissait néanmoins pessimiste au regard du taux d’exécution de l’ADA fin avril. Le responsable de programme lui-même, en même temps qu’il anticipait un dépassement « plafond » de l’ADA, évoquait la possibilité d’une dépense « plancher » à 440 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Mme Alice-Doîs Mubirigi, est entrée à Mayotte avec son fils de 11 ans et a fait une demande d’asile le 24 juillet 2019. Cette dernière a été rejetée par l’Ofpra par une décision du 27 avril 2020, décision contestée par Mme Mubirigi devant la Cour nationale du droit d’asile.
 
@@ -673,7 +639,6 @@ Les projections ont été très différentes lors du deuxième compte rendu de g
 La dépense d’ADA s’est finalement élevée à 389,6 M€ en 2021, soit 65,1 M€ de moins que prévu en LFI, confirmant ainsi la tendance perceptible dès la fin du premier semestre.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 35 -->
 
 #### B. Des dépenses d’hébergement en progression
 
@@ -688,7 +653,6 @@ Le développement des capacités du parc d’hébergement et sa rationalisation 
 Par circulaire en date du 15 janvier 2021, le ministre de l’intérieur rappelait aux préfets de département et de région la nécessité d’augmenter les capacités d’hébergement et de poursuivre la simplification du parc. Il s’agissait ainsi de redéfinir la prise en charge dans une logique de parcours à trois niveaux : l’entrée dans le dispositif, l’hébergement « socle » et la préparation à la sortie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t194 pages=36 -->
 - **Titre** : Tableau n° 8 : Les différents dispositifs d’hébergement
@@ -707,7 +671,6 @@ Par circulaire en date du 15 janvier 2021, le ministre de l’intérieur rappela
 Lors des réunions de gestion, le besoin de financement supplémentaire des CADA a été confirmé, et devait permettre la modularité des hébergements. Ces travaux devaient transformer des places initialement prévues pour des familles en places adaptées aux personnes isolées et améliorer ainsi le taux d’occupation. Les dépenses, en AE et CP, se sont finalement stabilisées à 327,7 M€.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 37 -->
 
 Lors du CRG1 de mai, le responsable de programme a fait valoir de nouveaux besoins en hébergement d’urgence, supérieurs à ceux déjà exprimés en février. Cette actualisation tenait compte du financement de places à Mayotte (350 places supplémentaires) et en Guyane (800 places supplémentaires) au titre du plan outre-mer, et de dépenses pour les anciens CHUM en Île de France.
 
@@ -724,7 +687,6 @@ Le plan de relance a permis de financer, en fin d’année 2021, 1 035 places de
 Le programme 177 - Hébergement, parcours vers le logement et insertion des personnes vulnérables finance les structures d’hébergement d’urgence auxquelles s’applique le principe d’inconditionnalité de l’accueil, y compris des demandeurs d’asile, des étrangers déboutés, ainsi que des bénéficiaires de la protection internationale.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En septembre, deux réunions interministérielles ont été organisées pour améliorer la fluidité de l’hébergement d’urgence et renforcer l’accès au logement des demandeurs d’asile. Elles ont été l’occasion d’un état d’avancement de la refonte du système d’information des services intégrés de l’accueil et de l’orientation (SIAO).
 
@@ -737,7 +699,6 @@ Recommandation n°  1 (DGEF) : Poursuivre le développement des capacités dispo
 [^17]: 17 Source : enquête de 2021 restituée dans une réponse à la question parlementaire n° 9 dans le cadre du PLF 2022 ; la DIHAL dans ses réponses au questionnaire pour la réalisation de la NEB Cohésion des territoires a fait quant à elle référence à une enquête flash réalisée auprès des structures d’hébergement en juin 2020, qui faisait état de 7 032 demandeurs d’asile et de 4 987 bénéficiaires de la protection internationale.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 39 -->
 
 ##### 3. La sous-exécution des dépenses liées à la lutte contre l’immigration irrégulière
 
@@ -762,7 +723,6 @@ Le deuxième indicateur permet d’apprécier si les places d’hébergement dé
 Pour ces deux indicateurs, la crise sanitaire a diminué les sorties des lieux d’hébergement, ce qui explique la différence à la baisse par rapport aux prévisions. A cet égard, la situation des bénéficiaires de la protection internationale fait l’objet d’une attention particulière pour faciliter leur accès au logement (objectif de 14 000 logements en 202118) et à l’emploi. Le déploiement en 2022 du programme AGIR (accompagnement global individualisé pour les réfugiés) devrait amplifier les efforts engagés en 2021 sur ces deux volets.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’objectif 2 sur la réduction du délai de traitement de la demande d’asile représente l’enjeu principal en terme budgétaire, du fait de ses conséquences sur le versement de l’ADA.
 
@@ -779,7 +739,6 @@ Malgré le recrutement des 150 officiers de protection précédemment évoqué, 
 [^18]: 18 Circulaire du 18 février 2021 des ministres déléguées chargées du logement et de la citoyenneté aux DREAL et aux préfets de région. 19 La prévision actualisée fait état d’un nombre de décisions à rendre de 153 165. 20 307,9 jours pour le délai d’instruction en procédure normale et 188,5 jours pour le délai en procédure accélérée (données provisoires).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 41 -->
 
 ###### performance du programme a été modifiée en 2021, avec un nouvel indicateur pour l’objectif 2, portant sur le taux de transfert des demandeurs d’asile placés sous procédure Dublin.
 
@@ -796,7 +755,6 @@ Enfin, l’objectif 3 « améliorer l’efficacité de la lutte contre l’immig
 En gestion 2011, le programme 104 a été exécuté à hauteur de 443,1 M€ en AE et 442,3 M€ en CP y compris les fonds de concours.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t193 pages=42 -->
 - **Titre** : Tableau n °9 :  Évolution des dépenses du programme 104 (M€)
@@ -825,7 +783,6 @@ L’année 2021 est marquée par une reprise d’un rythme soutenu de prescripti
 Le nombre de CIR signés en 2021 est en hausse avec 108 909 CIR signés soit + 1,4 % par rapport à 2019, après une année 2020 fortement impactée par la crise sanitaire (-26,7 % entre 2019 et 2020). En 2021, les étrangers primo-arrivants ont été convoqués au fil de l’eau, l’Ofii n’ayant pas cumulé de retard lié à la crise sanitaire en 2020. Pour les bénéficiaires d’une protection internationale, les convocations sont anticipées, après un délai de convocation moyen de 30 jours entre l’obtention du statut et la convocation pour la signature du CIR. Les taux de signature du CIR lié à l’asile progresse en 2021 (32,3 % du total des CIR signés en 2021), deuxième motif après le motif familial (50,9 %).
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 43 -->
 
 Les formations linguistiques et civiques sont se déroulées normalement au cours de l’année 2021. Elles ont été marquées par un nombre de prescriptions identique à celui de 2019 (51 700). Le taux d’atteinte du niveau A1 évalué en fin de formation par les formateurs est en hausse de 2,6 points par rapport à 2019 à 76,4 %. Globalement, l’Ofii a dépensé près de 97 M€ pour assurer les formations civiques et linguistiques en 2021 soit + 49,7 % par rapport à 2019.
 
@@ -842,7 +799,6 @@ En PLF 2021, la maquette de performance du programme 104 n’a pas été modifi�
 La réalisation de l’objectif 1 est mesurée par deux indicateurs et trois sous-indicateurs :
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 - l’efficience de la formation linguistique dans le cadre du CIR », qui est l’indicateur de la mission,
 
@@ -853,7 +809,6 @@ La réalisation de l’objectif 1 est mesurée par deux indicateurs et trois sou
 Un nouvel indicateur mesurant le taux de sortie positive en emploi ou en formation des bénéficiaires de la protection internationale a été introduit dans le PAP 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 45 -->
 
 Concernant le second objectif, « améliorer l’efficacité du traitement des dossiers de naturalisation », deux indicateurs sont mesurés : le délai moyen d’instruction des décisions positives et le délai moyen d’instruction des décisions négatives. Ces indicateurs rendent compte du niveau de performance de la chaîne de traitement des dossiers des préfectures (décisions défavorables traitées au niveau local) à l’administration centrale (décisions favorables instruites par les préfectures mais prononcées au niveau central). Les prévisions 2021 ont été ajustées à la hausse pour les décisions positives (400 jours au lieu de 350) et à la baisse pour les décisions négatives (180 jours au lieu de 190). Elles tiennent compte de l’augmentation du flux de dossiers et de l’impact de la crise sanitaire sur l’activité des plateformes.
 
@@ -870,7 +825,6 @@ Le ministère de l’intérieur s’est engagé dans la sécurisation de ses pro
 Les comptes 2018-2019 ont été acceptés par la Commission européenne qui les a apurés partiellement en décembre 2021. La demande de remboursement initiale était de 119,2 M€, auxquels se soustraient les corrections suite aux audits internes (5,5 M€ de FAMI et 5,9 M€ de FSI) soit 107,8 M€. Dans sa lettre d’apurement partiel des comptes, la Commission européenne a retenu 9,3 M€ de corrections complémentaires.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### B. L’exécution 2021 des fonds de concours
 
@@ -901,7 +855,6 @@ Le tableau ci-dessous détaille l’exécution 2021 des fonds de concours.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 47 -->
 
 En 2021, la mission a bénéficié de 18,2 M€ en AE/CP de crédits britanniques (7,7 M€ de reports 2020 et 10,5 M€ de crédits 2021). Le Royaume-Uni a versé 10,5 M€ au titre de son engagement financier pour la période 2021-2022. Ces crédits sont destinés principalement à financer des centres d’accueil et d’examen de situation dans les Hauts-de-France (9,3 M€) et des dispositifs de retour volontaires dans les pays d’origine (1,1 M€ pour un dispositif dédié à l’accompagnement des migrants comportant un hébergement, des soins médicaux et des informations pour les accompagner au mieux) et 0,1 M€ au titre des actions de communication destinées aux migrants présents dans le Calaisis afin de les dissuader de s’engager dans une traversée maritime dangereuse vers le Royaume-Uni.
 
@@ -916,14 +869,12 @@ C’est la raison pour laquelle on constate un écart important (49,6 M€ en CP
 La gestion de la programmation 2014-2020 du FAMI s’étend du 1er janvier 2014 au 31 décembre 2023. La dotation initiale du FAMI pour la France et pour la période 2014-2020 était de 265,5 M€. Cette dotation a été augmentée par la Commission européenne suite à la révision à mi-parcours, à des abondements spécifiques et après la prise en compte des engagements de la France pour la relocalisation et la réinstallation, pour s’élever à 570,7 M€. A ce jour, le montant versé par la Commission européenne à la France pour le FAMI s’élève à 340,7 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 80 dossiers seront contrôlés d’ici la fin de la programmation. Ils feront l’objet d’une demande de remboursement auprès de la Commission européenne, sous réserve de l’éligibilité de leurs dépenses. De nombreux audits ont été organisés pendant la programmation, menés par la CICC (2015, 2017, 2020), la Commission européenne (2017), la Cour des comptes (2018), et la Cour des comptes européenne (2021).
 
 Suite à l’interruption des paiements en 2019, la transmission des comptes à la Commission européenne a subi des retards : envoi des comptes 2018-2019 en octobre 2021 au lieu de février 2020, et des comptes 2019-2020 en décembre 2021 au lieu de février 2021. Les comptes 2020-2021 devraient être transmis dans les délais réglementaires, soit au début de l’année 2022.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 49 -->
 
 # Chapitre III. Moyens consacrés par l’état à la politique de l’immigration, de l’asile et de l’intégration
 
@@ -956,7 +907,6 @@ Pour le financement de leurs dépenses de personnel et de fonctionnement, l’Of
 Pour le programme 303, les crédits prévus en LFI 2021 pour l’Ofpra s’élèvent à 92,84 M€ et sont en très légère augmentation
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 (+ 1,17 M€) par rapport à la LFI 2020, sans commune mesure avec la progression de la LFI 2020 par rapport à la LFI 2019 (+ 21,1 M€).
 
@@ -979,7 +929,6 @@ Les montants des subventions 2022 prévus pour l’Ofii et l’Ofpra sont respec
 En 2021, l’Ofii a bénéficié de 18,04 M€ en provenance du programme 104 et de fonds européens à travers les fonds FAMI. 388,6 M€ ont été également transférés du programme 303 à l’Ofii au titre de la prise en charge de l’allocation pour demandeur d’asile (ADA) dont 5,17 M€ au titre des frais de gestion de cette allocation. La gestion de l’ADA est assurée par l’Ofii et son versement aux bénéficiaires par l’Agence de service et de paiement (ASP).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 51 -->
 
 <!-- tableau id=p051-t216 pages=51 -->
 - **Titre** : Tableau n ° 12 : Financement apporté à l’Ofii par le budget de l’État (en M€)
@@ -1007,7 +956,6 @@ Le COP de l’Ofpra couvrant la période 2021-2023, quant à lui, est en cours d
 Le graphique ci-dessous illustre le renforcement des moyens des opérateurs, en lien avec l’impact de la crise migratoire. Ainsi, entre 2012 et 2021, leurs effectifs globaux prévus en LFI ont progressé de 70,3 % soit une moyenne de 7 % par an. Quant à l’exécution des effectifs, entre 2012 et 2021, la progression a été de 71,4 %, particulièrement du fait des effectifs de l’Ofpra qui ont plus que doublé en dix ans. L’Ofii a connu une progression de 42,1 % sur la même période.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Plafond et exécution des emplois des opérateurs (en ETPT) 2012-2022
 
@@ -1036,7 +984,6 @@ En LFI 2021, les effectifs de l’Ofpra s’élèvent à 1 003 ETPT soit -2 ETPT
 [^21]: 21 Pour mettre en œuvre le décret n° 2018-385 du 23 mai 2018 portant expérimentation de certaines modalités de traitement des demandes d’asile en Guyane, l’Ofpra avait bénéficié de moyens supplémentaires à hauteur de 10 emplois contractuels. Ce dispositif a été pérennisé par le décret n° 2019-1329 du 9 décembre 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 53 -->
 
 <!-- tableau id=p053-t194 pages=53 -->
 - **Titre** : Tableau n°13 :  Plafond et schéma d’emplois de l’Ofpra
@@ -1069,7 +1016,6 @@ Depuis plusieurs années, l’Ofpra bénéficie de création de postes en nombre
 Le plafond d’emplois de l’Ofii s’élève à 1 168 ETPT en LFI 2021 comme en LFI 2020. Il a été exécuté à hauteur de 1 156,6 ETPT pour l’année 2021. Comme l’Ofpra, l’Ofii a bénéficié d’une augmentation régulière de son plafond d’emplois afin de pouvoir remplir les nouvelles missions qui lui ont été assignées (contrôle de l’ADA ; armement des équipes mobiles et des centres d’accueil et d’examen des situations et la mise en œuvre des mesures décidées lors du comité interministériel à l’intégration du 5 juin 2018).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 L’écart de 11,4 ETPT entre LFI et exécution s’explique notamment par un fort turn-over en 2021, année durant laquelle des agents titulaires, des agents en CDI et des personnels détachés (50 ETPT) ont été remplacés majoritairement par des contractuels.
 
@@ -1082,28 +1028,24 @@ Les graphiques ci-dessous illustrent sur cinq ans l’évolution de la consommat
 Jusqu’à 2020, les crédits inscrits en LFI ont été en-deçà des besoins de financement constatés. Malgré des rebasages de la LFI sur le programme 303, des besoins complémentaires devaient être couverts par la levée de la totalité des crédits gelés de la mission et par l’ouverture de crédits complémentaires dans le cadre d’un décret d’avance ou d’une loi de finances rectificative. Après que la gestion 2020 se soit conclue quasiment au niveau prévu par la LFI dans le contexte de la crise sanitaire mais à la faveur de multiples effets de sens contraire qui se sont compensés, la gestion 2021 est la première depuis 2016 qui ne nécessite pas un schéma de fin de gestion exigeant afin de couvrir des besoins initialement sous-estimés. Il convient de saluer ce résultat.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 55 -->
 
 ###### LFI et exécution 2017-2021 (AE, en Md€)
 
 Source : Cour des comptes
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### LFI et exécution 2017-2021 (CP, en Md€)
 
 Source : Cour des comptes
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION IMMIGRATION, ASILE ET INTÉGRATION 57 -->
 
 # Annexes
 
 Annexe 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB ............................................58 Annexe 2 : Suivi des recommandations formulées au titre de l’exécution budgétaire 2021 ..............................................................................................59
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### Annexe 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

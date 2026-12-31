@@ -55,7 +55,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 3 -->
 
 ## Synthèse
 
@@ -76,7 +75,6 @@ Le contrôleur budgétaire et comptable ministériel (CBCM) a, pour la deuxième
 Le programme 112 a contribué aux annulations (hors réserve, de 12,91 M€ en AE et 17,54 M€ en CP, dont 2,75 M€ sur le titre 2), et le programme 162 a été concerné par un « surgel » de 18,85 M€ en CP en fin d’année. Ces mesures de régulation budgétaire prenaient acte de consommations inférieures aux prévisions qui ne résultaient pas de mesures d’économie structurelles (hormis sur le dispositif des pôles d’excellence rurale, pour lesquels le versement des CP a été décalé dans le temps par optimisation des délégations de crédit).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Les dispositifs d’intervention (titre 6), qui représentent près de 90 % des crédits de la mission, n’ont pas connu d’évolution significative en 2014. Il s’agit de dispositifs discrétionnaires, quoique s’inscrivant pour beaucoup dans un cadre contractuel, avec des engagements longs, des niveaux de reports très importants (supérieurs aux CP ouverts en LFI sur le programme 162) et des restes à payer élevés. L’année 2014 constitue une année de transition entre les CPER 2007-2013 (avec le maintien d’engagements à un niveau élevé) et les CPER 2015-2020, qui devraient être signés en 2015.
 
@@ -93,7 +91,6 @@ La fusion s’effectue dans des conditions globalement satisfaisantes (avec nota
 Les dépenses fiscales représentent davantage que les crédits budgétaires de la mission. Elles sont relatives aux deux tiers à des dispositifs en faveur de la Corse, qui ne sont pas pilotés par le CGET et devraient faire l’objet d’une évaluation. La principale mesure relative aux zones de revitalisation rurale (ZRR) devrait faire l’objet d’une révision en 2015.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -119,7 +116,6 @@ Le dispositif de performance ne constitue pas un instrument de pilotage, interne
 La Cour avait formulé en 2013 cinq recommandations. La recommandation n° 1, consistant pour le programme 112 à adopter un programme et un budget qui n’anticipent pas la levée d’une partie de la réserve de précaution, n’a pas été mise en œuvre en 2014. Par ailleurs, le CGET partage la recommandation n° 2 de la Cour sur le non- rattachement de certaines dépenses fiscales mais ne pilote pas ce rattachement. Enfin, trois recommandations (n° 3, 4 et 5) sont pleinement ou partiellement mises en œuvre ou devraient l’être en 2015.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### Les recommandations formulées au titre de la gestion 2014
 
@@ -134,7 +130,6 @@ La Cour formule ou réitère les recommandations suivantes, relatives au program
 \4. Mettre en service Chorus pour la gestion des subventions des dispositifs qui relevaient de l’Acsé.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 7 -->
 
 ## Sommaire
 
@@ -161,7 +156,6 @@ La Cour formule ou réitère les recommandations suivantes, relatives au program
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -176,7 +170,6 @@ Le programme 162 – Interventions territoriales de l’État (PITE), dont le re
 Ainsi, si le programme 112 s’inscrit véritablement dans une logique d’aménagement du territoire, le PITE a été mis en place pour répondre à des situations jugées exceptionnelles. Ce programme est d’ailleurs dérogatoire à la loi organique du 1er août 2001 relative aux lois de finances (LOLF) : il regroupe quatre actions de nature différente qui sont fonctionnellement rattachées à quatre ministères différents, financées par un prélèvement « en base » sur les programmes contributeurs.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 9 -->
 
 ##### 2 - L’élargissement du périmètre du programme 112 à la suite de la création du CGET
 
@@ -195,7 +188,6 @@ Les dépenses fiscales rattachées à la mission, qui concernent uniquement le p
 Par ailleurs, l’effort de l’État en matière d’aménagement du territoire ne se réduit pas aux moyens alloués à la mission Politique des territoires. Le document de politique transversale (DPT) Aménagement du territoire annexé au projet de loi de finances (PLF) pour 2014 recense ainsi 33 programmes, au sein de 15 missions, concourant à la politique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 La politique d’aménagement du territoire bénéficie également de crédits européens importants (de près de 2 Md€ en CP en 2014).
 
@@ -234,7 +226,6 @@ Le rôle du CGET, comme auparavant la DATAR, est présenté comme central : il �
 [^1]: 1 Le DPT ne comptabilise que les principales dépenses fiscales concourant à la politique transversale – l’ensemble des dépenses fiscales rattachées au programme 112 n’y figure pas.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 11 -->
 
 ##### 4 - L’absence de fonds de concours en provenance de l’AFITF en 2014, partiellement compensée par des reports élevés
 
@@ -259,7 +250,6 @@ Pour cette raison notamment, les deux programmes se caractérisent par l’impor
 Les écarts entre les crédits ouverts en LFI 2014 et les crédits disponibles s’expliquent principalement par les reports de crédit de 2013 (qui représentent 5 % des AE et 20 % des CP ouverts en LFI) et par des annulations de crédit, à hauteur de 32,83 M€ en AE et 38,33 M€ en CP. Sur le programme 112, l’écart s’explique également par les transferts vers et en provenance du programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Tableau de synthèse des crédits initiaux, des mouvements de
 
@@ -304,7 +294,6 @@ Les écarts entre les crédits ouverts en LFI 2014 et les crédits disponibles s
 La légère augmentation des crédits ouverts sur le programme 112 en 2014 par rapport à 2013 s’explique par l’augmentation des crédits de titre 2 et 3 résultant de l’intégration des dépenses du SGCIV et de l’Acsé – les crédits de titre 6 ouverts étant en baisse sur les deux programmes. Les crédits disponibles de la mission sont en baisse significative par rapport à 2013, en raison des annulations de crédit sur le programme 112 et de l’absence de fonds de concours entrant sur le PITE.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 13 -->
 
 En exécution, la consommation d’AE est nettement inférieure aux crédits disponibles et en baisse d’environ 22 % par rapport à 2013– évolution qui s’explique par la baisse des AE de titre 6. En revanche, compte tenu d’un « surgel » de 18,85 M€ sur le PITE, la quasi-totalité des CP effectivement disponibles ont été consommés. Ces CP exécutés sont quasiment stables par rapport à 2012 et 2013.
 
@@ -325,7 +314,6 @@ Le regroupement s’effectue en plusieurs étapes. N’ayant pas pu être intég
 Afin d’assurer une continuité de gestion, la gestion du personnel et du fonctionnement courant de l’ex-SGCIV (notamment la paie) a été assurée par le secrétariat général des ministères chargés des affaires sociales (SG MAS) en début d’année. Une convention de juillet 2014 a encadré les conditions de cette gestion, ainsi que le calcul du montant du décret de transfert sur le programme 124 en remboursement de ces dépenses (« rétro-transfert »). Deux conventions de juin 2014 ont également précisé les conditions de gestion des dépenses de l’Acsé (aucun transfert n’ayant été opéré sur le titre 3 en 2014).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La LFI 2015 a reporté l’extinction de l’Acsé et le transfert complet du solde de sa masse salariale, de ses emplois et de ses dépenses de fonctionnement, initialement prévue au 31 décembre 2014, d’un an.
 
@@ -342,7 +330,6 @@ En 2014, pour la deuxième année consécutive, le CBCM a donné un avis défavo
 Les deux programmes financent essentiellement des dispositifs d’intervention avec des engagements sur plusieurs années, induisant des restes à payer significatifs et compliquant la programmation initiale. Le PAP 2014 prévoyait ainsi que 80 % des CP du programme 112 ouverts en
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 15 -->
 
 2014 (hors titre 2) financeraient des AE antérieures à 2014. Le suivi des CP associés aux AE semble toutefois être satisfaisant.
 
@@ -363,7 +350,6 @@ Les deux programmes ont à nouveau bénéficié en 2014 de reports très importa
 [^2]: 2 L’article 69 de la LFI 2014 exonère les deux programmes du respect du plafond de 3 % prévu par la LOLF.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Sur le programme 112, les reports de 2013 sur 2014 correspondent en AE pour l’essentiel à la moindre annulation de la réserve de précaution 2013 (9,79 M€) afin de financer la prise à bail des locaux du CGET et d’autres frais d’emménagement. En CP, ils concernent surtout le dispositif des PER (crédits bloqués en fin d’année en raison de la trésorerie importante constituée à l’ASP). Les demandes de 2014 sur 2015 visent à reporter en AE une partie des crédits non engagés en 2014 pour la revitalisation des centres-bourgs et sur la section générale libre d’emploi du FNADT, et en CP, à nouveau, sur les PER. La Cour relève toutefois que la demande de report de 5 M€ d’AE au titre du FNADT ne devrait pas être satisfaite, celle-ci correspondant à des dossiers instruits en 2014 mais non engagés en l’absence de décision politique.
 
@@ -387,7 +373,6 @@ Les reports de 2013 sur 2014 du PITE sont essentiellement constitués de reports
 La LFI 2014 prévoyait le rattachement au PITE de 30 M€ en AE et 25 M€ en CP de fonds de concours en provenance de l’AFTIF (soit les montants reçus en 2013), afin de financer les projets d’infrastructures de transport du PEI Corse. Le programme n’a toutefois in fine bénéficié d’aucun rattachement nouveau. En accord avec l’agence, le ministère de l’intérieur a renoncé au possible versement de 10 M€ de CP, les besoins en CP étant couverts par les reports. L’absence de rattachement nouveau a ainsi permis de diminuer le stock de fonds de concours à reporter, avec un reliquat d’environ 9 M€. En revanche, le non-rattachement d’AE nouvelles a retardé la mise en œuvre de certains projets.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 17 -->
 
 ##### 3 - Une réserve 2014 entièrement annulée et un « surgel » en fin d’exercice sur le programme 162
 
@@ -406,7 +391,6 @@ Ces mesures de régulation budgétaire, qui ne résultaient pas de mesures d’�
 [^3]: 3 Un transfert entrant de 1,15 M€ en CP a également eu lieu dans le cadre de la mise en œuvre du financement de l’opération de rétablissement du caractère maritime du Mont Saint-Michel, dont les modalités ont été arbitrées en 2011.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 5 - Une utilisation de la fongibilité limitée
 
@@ -423,7 +407,6 @@ Par ailleurs, l’intégration de l’Acsé au CGET a soulevé des difficultés 
 [^4]: 4 La modification du référentiel d’activité du programme 112 a également eu pour objet de permettre le suivi de la mise en œuvre des CPER 2015-2020. 5 Cette recommandation concerne des dispositifs d’intervention financés par le programme 147, et non par le programme 112.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 19 -->
 
 #### D - L’exécution 2014 dans le budget triennal 2013-2015
 
@@ -467,7 +450,6 @@ Les dépenses de la mission demeurent en 2014 principalement des dépenses d’i
 Les dépenses de personnel (titre 2) du programme 112 sont les seules dépenses de cette nature de la mission Politique des territoires. Elles correspondent aux effectifs du CGET.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 1 - Une année de transition dans le transfert de la masse salariale et des emplois
 
@@ -484,7 +466,6 @@ Les contractuels représentent environ la moitié du personnel rémunéré par l
 [^6]: 6 La création du CGET se traduit en revanche par une évolution de la structure par catégorie des agents titulaires (davantage d’agents A + et A et moins d’agents B et C).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 21 -->
 
 ##### 3 - Une sous-exécution du plafond d’emploi et des dépenses de titre 2
 
@@ -525,7 +506,6 @@ Le plafond d’emploi du programme 112 avait été construit sur la base d’une
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Rapportées à l’effectif du CGET, le nombre d’entrées et sorties demeure important. Si la création du CGET ne s’est pas traduite par des départs massifs 7 , il doit stabiliser son recrutement et résoudre les problèmes de vacance que connaissait la DATAR relevé auparavant par la Cour. Le nombre d’agents mis à disposition, notamment à titre gratuit, souligné auparavant par la Cour, demeure important (36 agents mis à disposition auprès du CGET, dont 7 font l’objet d’un remboursement – à l’inverse, 4 agents du CGET mis à disposition, dont un contre remboursement).
 
@@ -553,7 +533,6 @@ Les dépenses de fonctionnement (21,5 M€ AE et 11,5 M€ CP en 2014) recouvren
 [^7]: 7 Seulement huit agents ont justifié leur départ par la création du CGET.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 23 -->
 
 L’amendement en LFI 2014 a transféré 1,83 M€ de dépenses de catégorie 31 sur le programme 112 – somme calculée à partir du virement réalisé en 2010 sur le programme 124 pour le fonctionnement du SGCIV, supérieure à l’estimation du coût 2013 du service (1,57 M€). Le « rétro-transfert » sur le programme 124 s’est élevé à 1,05 M€.
 
@@ -579,7 +558,6 @@ L’implantation en secteur locatif à Saint-Denis, dans les locaux partiellemen
 Les dépenses de fonctionnement du PITE demeurent marginales. Leur diminution par rapport à l’exécution 2013 et la prévision de la LFI 2014 s’explique par la correction d’erreurs d’imputation.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### C - Les dépenses d’intervention
 
@@ -621,7 +599,6 @@ La mission ne compte aucune dépense de guichet ou réglementée. Elle ne compre
 Depuis 2012, les CP sur le titre 6 sont stables. En revanche, après une augmentation entre 2012 et 2013, les AE sont en très net recul en
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 25 -->
 
 2014 (- 27,1 % sur la mission). Cette diminution des AE ne s’explique pas par des évolutions structurelles des dispositifs visant à réaliser des économies, mais par des économies conjoncturelles liées à leur stade de mise en œuvre, et, sur le PEI Corse, par l’absence de fonds de concours.
 
@@ -659,7 +636,6 @@ En ce qui concerne le programme 112, la volonté affichée d’« optimiser » l
 Sur le PITE, il n’a pas été décidé de financer d’action nouvelle. Les reports de CP sur le PEI Corse ont permis de financer les actions engagées, mais certains projets d’infrastructure de transport ont été retardés. Le lancement du troisième plan chlordécone n’a été acté qu’en juillet 2014, ce qui explique une faible exécution sur l’action 8. Enfin, la faible consommation de l’action 2 (Eau et agriculture en Bretagne)
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 (12 M€ d’AE disponible en AE et CP, hors surgel) s’explique par l’attentisme des agriculteurs vis-à-vis de la nouvelle politique agricole commune 2014-2020 et par le financement de transactions pour éteindre des contentieux avec des collectivités territoriales (dont le coût était difficilement évaluable) inférieures au montant ouvert par report.
 
@@ -686,7 +662,6 @@ Dans les faits, la tutelle de l’AFII est restée en 2014 principalement assur�
 [^8]: 8 L’AFII, qui est sous double tutelle CGET – auparavant DATAR – et direction générale du Trésor, est également rattachée au programme 134 – Développement des entreprises et du tourisme, qui est le programme chef de file. Aucun emploi n’est imputé sur le programme 112.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
 
 #### F - Les dépenses fiscales
 
@@ -728,7 +703,6 @@ Le CGET affirme n’assurer le suivi que de 10 de ces dépenses fiscales – il 
 Hors Corse, la principale dépense fiscale est l’exonération des bénéfices des entreprises nouvelles dans les ZRR. La mission parlementaire d’information conduite sur les ZRR 9 et le rapport 9 Rapport d’information déposé par MM. Calmette et Vigier au nom de la commission du développement durable et de l’aménagement du territoire de l’Assemblée nationale sur les zones de revitalisation rurale, octobre 2014.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 d’évaluation de corps d’inspection ministériels10 rendu sur le même sujet en 2014 ont conclu à la difficulté d’évaluer l’efficacité des mesures en faveur de l’activité et de l’emploi dans les ZRR, mais recommandaient la prorogation de la mesure portée par le programme 112 et une révision du zonage. L’exonération, qui ne devait s’appliquer qu’aux entreprises créées ou reprises jusqu’au 31 décembre 2014, a été prorogée jusqu’au 31 décembre 2015, dans l’attente d’évolutions prévues en 2015.
 
@@ -753,7 +727,6 @@ Enfin, l’élaboration et la présentation du DPT Aménagement du territoire n�
 [^10]: 10 Inspection générale de l’administration, Conseil général de l’environnement et du développement durable, Conseil général de l’alimentation, de l’agriculture et des espaces ruraux, Inspection générale des affaires sociales, Évaluation du dispositif de revitalisation rurale (ZRR), juillet 2014.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 29 -->
 
 ##### 2 - Le dispositif de performance ne constitue pas un instrument de pilotage
 
@@ -780,7 +753,6 @@ Les restes à payer en fin d’année demeurent élevés (ils représentent plus
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Il n’existe pas de risque significatif sur la soutenabilité de la mission, à l’exception de l’action PEI Corse du PITE. Celle-ci fait l’objet de 217 M€ de restes à payer fin 2014, et des risques pèsent sur le rattachement de nouveaux fonds de concours en provenance de l’AFITF (20 M€ AE et 10 M€ CP sont prévus en LFI 2015), alors même que des engagements (non juridiquement contraignants) peuvent être pris très en amont. Dans ce contexte, la Cour souligne la nécessité de sécuriser le financement des engagements pris sur le PEI Corse.
 
@@ -799,7 +771,6 @@ La recommandation n° 1 consistant pour le programme 112 à adopter un programme
 À l’inverse, les recommandations relatives à la révision du dispositif de performance du programme 112 (n° 4), le renforcement du suivi et contrôle de la programmation et de l’exécution (n° 5) et la mise en œuvre d’un outil de suivi du personnel (n° 3), sont pleinement ou partiellement mises en œuvre, ou devraient l’être en 2015.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->
 
 #### B - Les recommandations formulées au titre de la
 

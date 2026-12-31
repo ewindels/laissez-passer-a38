@@ -124,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Outre-mer
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -143,7 +142,6 @@ Ces moyens ont permis d’accompagner principalement :
 - L’insertion professionnelle des jeunes. En 2024, l’État a poursuivi son engagement relatif à l’insertion professionnelle des jeunes à travers plusieurs dispositifs comme le service militaire adapté (SMA), les actions portées par LADOM dont les cadres d’avenir. Les moyens du SMA, dispositif militaire d’insertion socioprofessionnelle destiné aux jeunes volontaires les plus éloignés de l’emploi au sein des outre-mer français, représentent 303 M€ de CP dont 200 M€ de dépenses de personnels. Les crédits dédiés à la politique nationale de la continuité territoriale gérés par L’agence de l’outre-mer pour la mobilité (LADOM) ont été augmentés par rapport à 2023 pour la mise en œuvre des décisions du comité interministériel des outre-mer (CIOM) de juillet 2023.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 - L’accompagnement et la gestion de crises majeures. L’année 2024 a été marquée par de nombreuses crises sociales, environnementales et humanitaires. Les crédits du ministère des outre-mer sont intervenus pour accompagner la gestion de la crise de l’eau à Mayotte (par report de crédits 2023), pour indemniser les victimes du cyclone Belal (15 M€), pour accompagner le redressement de l’économie néo-calédonienne (70 M€). Au-delà de ces crédits, le ministère est intervenu aussi à travers la mobilisation des jeunes volontaires stagiaires du service militaire adapté régulièrement mobilisés dans le cadre de la gestion de ces crises. Vu l’exécution et la consommation budgétaire, l’année 2024 s’est caractérisée par le dégel intégral des réserves de précaution en matière de CP et l’abondement en loi de finances de fin de gestion de 33 M€ de CP. Au global, l’exécution 2024 se traduit par une consommation de 98 % des AE et des CP.
 
@@ -184,7 +182,6 @@ Si l’indicateur = 0 : le taux de croissance de l’emploi salarié dans les en
 Si l’indicateur est < 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est inférieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -222,7 +219,6 @@ Source des données : Logiciel d’administration et de gestion outre-mer nouvel
 Ces résultats sont recueillis par l’état-major du SMA grâce à LAGON, système d’information métier de référence déployé dans les unités du SMA. Les données sont saisies par les régiments responsables de l’archivage des pièces justificatives. Chaque unité du SMA (sept au total) répond de manière obligatoire aux échéances fixées (soit 100 %). Si les conditions d’insertion du volontaire ne sont pas connues, alors celui-ci est comptabilisé comme non inséré par le SMA.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 Sous-indicateur 2.1.1 et 2.1.2 « Taux d’insertion des volontaires stagiaires du SMA en fin de contrat »
 
@@ -264,7 +260,6 @@ Explications sur la construction de l’indicateur
 Sous-indicateur 1.1.1 « Délai d’attente pour l’attribution d’un logement social » : l’indicateur est calculé pour les départements d’outre-mer (Guadeloupe, Guyane, Martinique, La Réunion), hors Mayotte pour le moment en raison de son adhésion trop récente au SNE. Il mesure la rapidité de satisfaction de la demande. Il est fondé sur la moyenne pondérée des quatre territoires entre le nombre de ménages logés et l’ancienneté de la demande.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur 1.1.2 « Pression de la demande sur le logement social » : l’indicateur est calculé pour les départements d’outre-mer (Guadeloupe, Guyane, Martinique et La Réunion) hors Mayotte. Il mesure le ratio de satisfaction de la demande.
 
@@ -287,7 +282,6 @@ Le second sous-indicateur, mesurant la pression de la demande de logement social
 Les dynamiques engagées évoluent favorablement en Guyane et à La Réunion, au contraire de la Guadeloupe et de la Martinique : la tension sur l’offre locative sociale s’accroît en effet sur ces deux derniers territoires, et est particulièrement sensible en Martinique, où l’on compte en moyenne 7,93 demandeurs pour un logement attribué contre 5,42 demandeurs pour un logement attribué en Guadeloupe.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -321,7 +315,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -359,7 +352,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -409,7 +401,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 138 : Emploi outre-mer
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -434,7 +425,6 @@ L’amélioration de la qualification professionnelle des actifs ultramarins rep
 - du dispositif expérimental « cadres d’avenir » dont le périmètre d’expérimentation a été étendu en 2024 à Saint-Pierre-et-Miquelon et à la Guyane et qui permet à des jeunes de se voir accompagner financièrement durant leurs études en mobilité en échange d’un engagement à revenir travailler dans leur territoire d’origine.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -449,7 +439,6 @@ L’amélioration de la qualification professionnelle des actifs ultramarins rep
 ##### INDICATEUR 2.2 : Taux d'insertion professionnelle des jeunes ayant bénéficié d'une mesure de formation professionnelle en mobilité, 6 mois après la sortie de la mesure
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -490,7 +479,6 @@ Si l’indicateur = 0 : le taux de croissance de l’emploi salarié dans les en
 Si l’indicateur est < 0 : le taux de croissance de l’emploi salarié dans les entreprises d’outre-mer exonérées de cotisations sociales au titre d’une année est inférieur au taux de croissance global de l’emploi salarié outre-mer ou au taux de croissance de l’emploi salarié des entreprises analogues de métropole.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -511,7 +499,6 @@ Les mesures d’exonérations de cotisations patronales de sécurité sociale ou
 Le ralentissement de la croissance peut expliquer en partie le fait que la cible fixée pour 2024 n’ait pas été atteinte. Par ailleurs, la Guadeloupe et la Martinique ont subi des baisses de fréquentation dans le secteur de l’hébergement/restauration et La Réunion et la Martinique ont connu des baisses dans le secteur de la construction, ce qui a contribué également à une réalisation 2024 moins bonne que la réalisation 2023
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Lutter contre l'exclusion du marché du travail des publics les plus éloignés de l'emploi par des actions de formation professionnelle adaptées
 
@@ -551,7 +538,6 @@ La performance en termes d’insertion de volontaires stagiaires sur l’année 
 Il conviendra cependant de prendre en compte la situation complexe (champs économiques et sociaux) des territoires de Mayotte et de Nouvelle Calédonie pour aborder avec prudence l’atteinte des objectifs 2025. L’insertion des volontaires féminines s’est révélée plus difficile, au même titre que les volontaires masculins, à la suite des crises rencontrées par les outre-mer. A noter par ailleurs la part de plus en plus significative de jeunes femmes dans des filières traditionnellement plus masculines (ex : agent de prévention et de sécurité, travaux publics).
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 #### INDICATEUR
 
@@ -589,7 +575,6 @@ Sont comptabilisés dans le public « Jeunes », les bénéficiaires de 16 à mo
 Après avoir connu une forte progression en 2022, à la suite de la sortie de crise sanitaire liée à la Covid-19, avec un marché du travail particulièrement dynamique, le taux d’insertion professionnelle des jeunes observé en 2024 revient au niveau de 2021, avec une légère progression pour l’ensemble des bénéficiaires âgés de 16 à 25 ans inclus qui atteint 67,8 %. Ce taux reste stable par rapport à celui de 2023 (67,2 %). Quant au taux d’insertion des jeunes bénéficiaires féminines en 2024, il s’élève à 69,5 %, un chiffre similaire à celui observé en 2021 et en 2023 (70 %).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -636,7 +621,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -675,7 +659,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p026-t152 pages=26 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -718,7 +701,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS
 
@@ -766,7 +748,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t136 pages=28 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -814,7 +795,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t136 pages=29 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -843,7 +823,6 @@ Après avoir connu une forte progression en 2022, à la suite de la sortie de cr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -874,7 +853,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 Non-applicabilité provisoire de la TVA en Guyane et à Mayotte (710105) L’absence d’application de la taxe sur la valeur ajoutée (TVA) dans le département guyanais trouve son origine dans l’article 2 du décret n° 48-543 du 30 mars 1948 portant introduction dans le département de la Guyane de la législation et de la réglementation relatives aux taxes sur le chiffre d’affaires et aux contributions indirectes qui disposait qu’était provisoirement différée l’application des taxes sur le chiffre d’affaires. À ce jour, la TVA demeure non applicable dans la collectivité.
 
@@ -893,7 +871,6 @@ Les produits concernés par ces exonérations sont les matériels d’équipemen
 Abattement sur les bénéfices dans les zones franches d’activité nouvelle génération (ZFANG) (210322) Dans un objectif de soutien économique à des entreprises implantées dans certaines zones de natures très diverses, le code général des impôts (CGI) a instauré depuis 1996 plusieurs dispositifs d’allègements fiscaux consistant essentiellement en des exonérations d’impôt sur les bénéfices de ces entreprises ou d’abattements sur les bénéfices que ces dernières peuvent réaliser.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 L’article 4 de la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer a instauré un mécanisme d’abattement sur les bénéfices, codifié à l’article 44 quaterdecies du CGI et octroyé aux petites et moyennes entreprises établies dans les DROM.
 
@@ -904,7 +881,6 @@ Au regard de l’existence de divers dispositifs « zonés » entraînant une pe
 Les principales améliorations du dispositif étaient sa pérennisation, sa simplification tenant notamment à la disparition de zones géographiques particulières sur le territoire desquelles les entreprises pouvaient bénéficier de taux majorés ainsi que le retrait de la condition tenant à une contribution à la formation professionnelle pour bénéficier du régime. Le dispositif s’accompagne d’un volet en matière de fiscalité directe locale détaillé au programme 123, les entreprises éligibles bénéficiant également d’abattements en matière de cotisation foncière des entreprises (CFE), de cotisation sur la valeur ajoutée des entreprises (CVAE) et de taxe foncière sur les propriétés bâties (TFPB).
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ## Justification au premier euro
 
@@ -947,7 +923,6 @@ Dix amendements ont modifié les crédits du programme en 2024 (l’ensemble de 
 Amendement de chiffres Sénat n° II-1180 adopté le 9 décembre 2023 : majoration de 0,5 M€ en AE et en CP, en vue de mettre en place à titre expérimental une extension du dispositif « Cadres d’avenir » aux formations proposées à l’étranger. Amendement de chiffres Sénat n° II-1181 adopté le 7 décembre 2023 : majoration de 10 M€ en AE et en CP, en vue de financer dans les DROM un dispositif de soutien aux investissements des entreprises en matière d’usage durable de l’eau dans les processus de production.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 Amendement de chiffres AN n° II-2592 adopté le 30 octobre 2023 : majoration de 2 M€ en AE et en CP, en vue d’abonder des fonds de soutien dédiés aux jeunes entrepreneurs ultramarins, afin de rendre la création et l’installation d’entreprises en Outre-mer attractive.
 
@@ -982,7 +957,6 @@ Amendement de chiffres AN n° II-491 adopté le 23 octobre 2023 : majoration de 
 Les décrets de transfert et de virement intervenus au cours de l’exercice ont minoré les crédits du programme de 2,32 M€ en AE et en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 Par ailleurs, le décret n° 2024-124 du 21 février 2024 a annulé 3,92 M€ de crédits en AE et en CP, tandis que la loi n° 2024-1167 de finances de fin de gestion pour 2024 du 6 décembre 2024 a ouvert 55,62 M€ de crédits en AE et 26,23 M€ en CP, et a annulé 1,23 M€ de crédits en AE et en CP au titre du titre 2.
 
@@ -1028,7 +1002,6 @@ Les rattachements au titre de l’exercice se sont élevés à 56,74 M€ en AE=
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 La réserve de précaution était de 154,62 M€ en AE=CP sur les crédits HT2 et de 1,05 M€ en AE=CP sur les crédits T2. L’intégralité de cette réserve a fait l’objet d’un dégel, intervenu dans le cadre de la fin de gestion.
 
@@ -1074,7 +1047,6 @@ Par ailleurs, l’exercice de pré-liquidation de la paye de décembre 2024 ayan
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -1118,7 +1090,6 @@ L’écart à la LFI de -384,58 ETPT est dû en majeur partie à une sous-consom
 L’écart entre les réalisations 2024 et 2023 est de +325,42 ETPT. Il s’explique par l’augmentation des ETPT de volontaires (+294,5 ETPT) et une augmentation des ETPT de militaires résultant en partie du schéma d’emploi (+6) et pour le reste du décalage entre dates d’entrée et dates de sortie des militaires au moment du plan annuel de mutation.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t150 pages=38 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS A PERIMETRE CONSTANT
@@ -1163,7 +1134,6 @@ Compte tenu de la spécificité des volontaires stagiaires qui constituent les b
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t141 pages=39 -->
 - **Unité** : (en ETP)
@@ -1195,7 +1165,6 @@ Le plafond d’emplois du programme 138 correspond uniquement à celui du SMA. L
 Pas d’apprenti sur les années scolaires 2023-2024 et 2024-2025.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -1228,7 +1197,6 @@ L’effectif gérant est stable par rapport à l’exercice précédent.
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 <!-- tableau id=p041-t308 pages=41 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -1272,7 +1240,6 @@ Les facteurs d’évolutions en 2024 sont liés aux déterminants habituels de l
 Ainsi, l’impact du schéma d’emplois global s’élève à 0,95 M€ pour une prévision de 1,83 M€ en LFI. Cette situation est principalement due à la sous-réalisation du schéma d’emplois des volontaires techniciens en 2024 du fait du gel de crédits de 3,9 M€ en T2 de février 2024.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 Les mesures catégorielles prévues à hauteur de 6,76 M€ se sont élevées à 4,96 M€ compte tenu de différents aléas de gestion (cf. paragraphe « mesures catégorielles »).
 
@@ -1318,7 +1285,6 @@ Les rebasages correspondent à l’indemnisation des jours de CET (990 €). Les
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 Les mesures catégorielles se sont élevées à 4,96 M€ pour une prévision de 6,76 M€ (soit -1,8 M€). Les principaux écarts par rapport aux prévisions initiales s’expliquent par :
 
@@ -1333,7 +1299,6 @@ Les mesures catégorielles se sont élevées à 4,96 M€ pour une prévision de
 Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée par le programme 212 « Soutien à la politique de défense » de la mission « Défense ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1361,7 +1326,6 @@ Le programme 138 ne supporte pas l’action sociale du SMA. Celle-ci est portée
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t171 pages=45 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1397,12 +1361,10 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 L’essentiel des dépenses du programme s’exécutent l’année de leur engagement. Par exception, quelques dispositifs ont vocation à s’exécuter sur plusieurs exercices, et ont ainsi généré des restes à payer à hauteur de 94,32 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 Il s’agit principalement des dépenses du service militaire adapté (62,63 M€), des dépenses liées à la formation en mobilité, à l’insertion et à la qualification professionnelle (20,14 M€) ainsi que celles liées aux dispositifs de soutien aux économies locales (11,02 M€).
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ### Justification par action
 
@@ -1443,7 +1405,6 @@ Ce dispositif de compensation auprès des organismes sociaux représente près d
 La dotation initiale de 1 539,18 M€ allouée en loi de finances à ce dispositif de compensation a dû être abondée en fin de gestion pour répondre à l’évolution des hypothèses de dépenses établies par les caisses de sécurité sociale. Un dégel de la réserve gouvernementale et des redéploiements ont été opérés au sein du programme afin de permettre des versements complémentaires de fin de gestion ; en sus, des crédits supplémentaires ont été ouverts en loi de finances de fin de gestion (LFG) de décembre 2024. Au total, 1 605,45 M€ ont permis de compenser les dépenses 2024 auprès des organismes de recouvrement des cotisations en outre-mer. Ce financement s’est décliné comme suit :
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t180 pages=48 -->
 | Organismes | AE/CP versés |
@@ -1494,7 +1455,6 @@ Ainsi, les prévisions des organismes de sécurité sociale pour 2024 ont été 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ##### DISPOSITIF D’ACTIVITÉ PARTIELLE EN NOUVELLE-CALEDONIE (23,2 M€ EN AE ET EN CP)
 
@@ -1547,7 +1507,6 @@ Au titre de la participation au soutien de la Nouvelle-Calédonie, la mission ou
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### SERVICE MILITAIRE ADAPTE (122,56 M€ EN AE ET 102,70 M€ EN CP)
 
@@ -1566,7 +1525,6 @@ Elles représentent 52,01 M€ en AE et 49,84 M€ en CP, soit 70 % des dépense
 Le SMA met en œuvre 91 formations réparties dans 12 familles professionnelles (métiers de la terre et de la mer, du bâtiment et des travaux publics, de la mécanique et du travail des métaux, de la maintenance, des transports et de la logistique, de la gestion administrative des entreprises, de la sécurité, du commerce, de l’hôtellerie-restauration, des services, de l’action culturelle et sportive, de la remobilisation vers l’emploi ou du numérique). Afin de maintenir une forte employabilité des bénéficiaires, le SMA poursuit sa politique d’adaptation des formations professionnelles offertes en fonction des besoins du secteur économique local et en développant les formations menant à un titre professionnel. Cette politique implique une mise aux normes permanente des filières et le recours à l’externalisation pour certains pans des formations dispensées.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 - de dépenses d’alimentation : 11,49 M€ en AE et 11,39 M€ en CP Ces dépenses ont permis de financer les prestations d’alimentation au profit de près de 5783 ETPT du SMA (cadres et volontaires). L’augmentation des dépenses d’alimentation s’explique par la hausse du nombre d’ETPT en 2024 ainsi que celle de l’inflation des denrées alimentaires en outre-mer.
 
@@ -1591,7 +1549,6 @@ Elles représentent 21,00 M€ en AE et 21,02 M€ en CP, soit 30 % des dépense
 - les locations immobilières : 14,33 M€ en AE et 14,39 M€ en CP Cette dépense a permis de financer 927 baux destinés à l’hébergement des agents civils et militaires d’encadrement. La tendance légèrement haussière de la dépense est liée à l’augmentation du nombre de baux contractés du fait de situations familiales différentes des encadrants ainsi qu’à la revalorisation annuelle des loyers et d’une forte tension sur le marché de la location dans les outre-mer. Cependant dans certains outre-mer tel que la Nouvelle-Calédonie, la renégociation des baux a permis de diminuer le montant des locations immobilières.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses d’investissement : AE : 49,56 M€ - CP : 31,59 M€
 
@@ -1626,7 +1583,6 @@ Ces deux projets, complexes dans leur définition et dans le montage des marché
 Des crédits ont été engagés notamment pour le réaménagement d’un bâtiment destiné au recrutement des volontaires à Cayenne (0,85 M€), pour réaliser des diagnostics du quartier de Saint-Jean en Guyane (0,65 M€), pour sécuriser l’entrée du quartier Suacot à La Réunion (0,39 M€), pour la réhabilitation d’un foyer destiné aux volontaires à Koumac en Nouvelle-Calédonie (0,36 M€) et la réhabilitation de deux villas domaniales en Guadeloupe (0,24 M€).
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 - Travaux d’entretien lourd : 9,39 M€ en AE et 9,24 M€ en CP Ces crédits ont été engagés notamment pour la réhabilitation d’un pôle pédagogique à Mayotte (3 M€), la rénovation du réseau de voirie et réseaux divers (VRD) en Martinique (1,3 M€) et à la Réunion (0,69 M€), la rénovation partielle des bâtiments en Nouvelle-Calédonie (0,61 M€), la déconstruction d’un stand de tir en Polynésie (0,59 M€), et la réhabilitation d’un bâtiment hébergement stagiaires en Guyane (0,53 M€).
 
@@ -1665,7 +1621,6 @@ En 2024, 1 766 nouvelles mesures de formation professionnelle ont été engagée
 - L’activité PMFP 2024 au départ de la Martinique est en baisse de -13 % par rapport à 2023.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans la continuité des travaux engagés depuis plusieurs années, LADOM a signé le 25 avril 2024 un nouvel accord-cadre avec France Travail pour la période 2024-2026. Sur la base du retour d’expérience de la mise en œuvre de l’accord cadre précédent, le recentrage des deux opérateurs sur leurs compétences a été confirmé, à savoir :
 
@@ -1704,7 +1659,6 @@ En 2024, Mayotte a consommé 0,05 M€ en AE=CP sur le passeport mobilité.
 - Passeport mobilité formation professionnelle aux îles Wallis et Futuna : 0,32 M€ en AE et 0,14 M€ en CP La mise en œuvre du PMFP est effectuée par le Service de l’Inspection du Travail et des Affaires Sociales (SITAS) en partenariat avec LADOM pour les jeunes en formations professionnelles hors territoire (hexagone, Nouvelle-
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 Calédonie, etc.) avec possibilité de prise en charge des frais de déplacement, des frais de formation, d’aide financière mensuelle ou d’aide à l’installation.
 
@@ -1737,7 +1691,6 @@ A Wallis-et-Futuna, ce dispositif est inscrit dans le cadre du CCT 2024-2027. Au
 Wallis-et-Futuna a engagé et payé des crédits essentiellement pour :
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 - La prise en charge de la 2de promotion de formation des enseignants au Diplôme Universitaire (DU) LCOA : 0,06 M€ en AE et 0,03 M€ en CP ;
 
@@ -1768,7 +1721,6 @@ Au 31 décembre 2024, la consommation s’établit à 0,05 M€ en AE et 0,02 M�
 Le programme vise à promouvoir, en faveur des collectivités ultramarines susmentionnées où le besoin d’un programme de formation de cadres est reconnu, la formation de cadres intermédiaires et supérieurs pour soutenir le développement économique et social de ces collectivités. Les étudiants sont sélectionnés pour effectuer une formation de l’enseignement supérieur en mobilité dans l’hexagone dans une filière d’études conduisant à l’exercice d’une profession dans un secteur d’activité en lien avec le diplôme obtenu. Le programme prévoit un encadrement et des soutiens financiers dont la durée est limitée à cinq années. En contrepartie, les étudiants s’engagent à retourner dans leur territoire de départ à l’issue de leurs études afin d’y exercer leur activité professionnelle pendant une fois et demie la durée pendant laquelle l’étudiant aura bénéficié du programme, dans la limite minimale de trois ans et maximale de cinq ans. La finalité du programme, au-delà de l’expérimentation, est que les étudiants diplômés mettent à profit les compétences acquises durant le cursus de formation en mobilité au bénéfice du développement économique et social de leur territoire. Par ailleurs, ce programme a également pour objet de répondre à la dégradation de la situation démographique dans les territoires expérimentateurs.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 - Subvention de 3 parcours de formation à la gestion des fonds européens dans les universités de Mayotte, de la Réunion et des Antilles : 0,08 M€ en AE et 0,03 M€ en CP
 
@@ -1787,7 +1739,6 @@ Pour l’accompagnement pédagogique tout au long du parcours de formation et le
 Le montant total du financement pour 2024 s’est élevé à 0,35 M€ en AE et 0,33 M€ en CP pour une consommation à hauteur de 0,31 M€ en AE et 0,21 M€ en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 - Cadres en Guadeloupe : 0,01 M€ en CP Dans le cadre de l’extension du dispositif en Guadeloupe, un marché a été passé avec LADOM en 2023. En 2024, aucun engagement n’a été fait, mais 0,01 M€ de CP ont été payés, liés à des engagements antérieurs.
 
@@ -1820,7 +1771,6 @@ Le SITAS a consommé 0,38 M€ en AE et 0,39 M€ en CP pour le dispositif « Ca
 La subvention pour charge de service public à LADOM a été revalorisée de +33 % entre 2023 et 2024 (+2,5 M€) afin de permettre à LADOM de mettre en œuvre son plan de transformation Horizon 2027 et de mettre en œuvre les nouveaux dispositifs d’aides découlant du CIOM 2023.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 Pour faire face au projet d’ampleur « LADOM 2024 », le plafond d’emploi de LADOM est passé de 127 ETP à 140 ETP en 2024.
 
@@ -1846,7 +1796,6 @@ L’agence nationale pour la formation professionnelle des adultes a bénéfici�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t157 pages=60 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -1883,7 +1832,6 @@ Les dépenses réalisées sur cette action représentent 82 % des AE et 90 % des
 Les dépenses courantes des deux entités du ministère des outre-mer : le cabinet du ministre des outre-mer et la direction générale des outre-mer (DGOM) consistent pour l’essentiel en dépenses de fournitures et matériels de bureau, frais de mission et de déplacements, documentation, frais de communication et de représentation.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -1929,7 +1877,6 @@ La mission outre-mer reste en charge essentiellement de ses immobilisations inco
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 Seuls 34 % des AE et 50 % des CP alloués en LFI au financement de cette action ont été consommés. La réserve de précaution du début d’exercice, augmentée d’un surgel en gestion, a nécessité une révision de la programmation. Les crédits dégelés et rendus disponibles en toute fin de gestion ont fait l’objet de redéploiements au sein du programme, permettant notamment de contribuer au règlement de la compensation des exonérations de cotisations.
 
@@ -1960,7 +1907,6 @@ Au total, sur les 5 dernières années, 65,44 M€ ont été mobilisés pour le 
 En 2024, les crédits du ministère n’ont pas été mobilisés exceptionnellement pour le prêt de développement outre-mer en raison de la non reconduction de la convention liant l’État et BPI France. Une nouvelle convention sera signée en 2025.
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 Un versement de 3,1 M€ de CP a toutefois été réalisé en 2024, constituant le solde de l’enveloppe PDOM au titre des années antérieures.
 
@@ -1987,7 +1933,6 @@ Dans la poursuite des actions conduites sur la période 2021-2023, avec 515 proj
 - de la mise en place d’une cellule d’appui à distance aux associations territoriales des Outre-Mer (appui en matière d’expertise des projets de création de petites entreprises par les personnes en situation de précarité et des projets portés par les structures de l’ESS en recherche de solutions d’investissement) et d’accompagnement local au développement de projets à impact social et environnemental tels que « L’Incubateur Engagé pour La Réunion de Demain » (IERD), porté par France Active Réunion (répond aux enjeux d’un accès durable à l’eau et de la préservation des milieux naturels et de la biodiversité sur la côte ouest de la Réunion) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 - du renforcement de France Active dans les territoires ultramarins, avec notamment le développement des implantations nouvelles de 2023, en Guyane et en Guadeloupe ;
 
@@ -2016,7 +1961,6 @@ L’Économie Sociale et Solidaire (ESS) joue un rôle central dans les territoi
 La convention signée en août 2024 a permis d’engager 0,82 M€ pour ces opérations, pour lesquelles 80 % de CP soit 0,66 M€ ont été versés. Au titre de la convention de 2023, 0,12 M€ ont soldé l’engagement en cours.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 ##### Soutien à l’export, événements et autres aides aux entreprises : AE : 1,72 M€ - CP : 2,01 M€
 
@@ -2033,7 +1977,6 @@ La nouvelle convention signée pour 2024 a mobilisé 1 M€ en AE et 0,8 M€ en
 Enfin, l’agence a également conduit une animation spécifique lors du salon Vivatech du 22 au 25 mai 2024, afin de donner de la visibilité aux innovateurs et starts-up d’outre-mer ; le partenariat noué à ce titre avec Business France a donné lieu à une convention de 0,1 M€ sur lesquels 0,04 M€ en CP ont été versés en 2024.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2080,7 +2023,6 @@ Enfin, l’agence a également conduit une animation spécifique lors du salon V
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t140 pages=67 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2097,7 +2039,6 @@ Enfin, l’agence a également conduit une animation spécifique lors du salon V
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2122,7 +2063,6 @@ Le projet stratégique de LADOM s’articule donc autour de trois grands objecti
 LADOM s’est dotée en 2024 d’un nouvel outil informatique, DROM’Connect, qui intègrera d’ici la fin du 1er trimestre 2025, l’ensemble des dispositifs portés par l’agence. Son déploiement complet conduira à la simplification des procédures et des démarches, tant pour les demandeurs que pour les agents de LADOM. Il sera complété d’une digitalisation complète au cours de l’année 2025 qui devrait permettre à LADOM de s’interfacer par le biais d’API à d’autres systèmes d’information.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 - Adapter son organisation au service de l’exercice de ses missions
 
@@ -2143,7 +2083,6 @@ Un premier accord-cadre entre LADOM et Pôle Emploi a été signé le 14 septemb
 L’axe 1 de cet accord prévoit la nécessité d’adapter l’accompagnement des demandeurs d’emploi ultramarins tout au long de leur parcours de formation en mobilité, notamment par l’adaptation des achats de formation de France Travail aux spécificités des parcours en mobilité Dans le cadre du nouvel accord-cadre, LADOM ne reverse plus de contribution financière à France Travail. Jusqu’à cette date, une contribution forfaitaire de 2,2 M€ avait été allouée pour participer au financement des dépenses transférées en 2022 et 2023, incluant notamment les frais pédagogiques. En 2024, France Travail a transmis à LADOM un bilan détaillé des dépenses engagées durant cette période, faisant apparaître un coût réel de 1,26 M€. En conséquence, France Travail a procédé au reversement du différentiel d’un montant de 0,96 M€ à LADOM en 2024, correspondant à l’ajustement nécessaire à la suite de l’évaluation précise des charges supportées. L’intégralité de la rémunération des stagiaires du PMFP est assurée par France Travail ainsi que la quasi-totalité des frais pédagogiques (exception faite des coûts pédagogiques de l’IFCASS et de l’AFPA dans le cadre de sa mission de service public en Nouvelle-Calédonie). Avec la suppression de ce reversement et ce transfert de charges, LADOM réduit son intervention de 0,65 M€ et continue néanmoins d’assurer son accompagnement des bénéficiaires en mobilisant les crédits du programme 138 pour financer les aides à l’installation (AE 2024 = 0,99 M€ et CP 2024 = 0,98 M€), les allocations complémentaires de mobilité (AE 2024 = 1,50 M€ et CP 2024 = 2,22 M€) ainsi que le cofinancement de certaines aides individuelles à la formation (AIF) de la compétence de France Travail (AE 2024 = 0,03 M€).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette évolution s’inscrit dans une logique de rationalisation budgétaire et de recentrage des missions de l’agence.
 
@@ -2180,7 +2119,6 @@ Le coût de ces nouvelles mesures est estimé à 9,0 M€ sur l’exercice 2024 
 Pour finir, un financement supplémentaire de 2,5 M€ a été acté pour financer le relèvement du plafond d’emploi de 127 à 140 ETPT. Ainsi, le coût des nouvelles mesures (9,0 M€), le rebasage de l’ACT (10 M€) et les charges associées à leur déploiement (2,5 M€) portent les dépenses 2024 liées aux décisions actées lors du CIOM 2023 à un total de 21,5 M€. En parallèle, les financements alloués à LADOM ont été augmentés de 14,33 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -2226,7 +2164,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t151 pages=72 -->
 - **Titre** : TRESORERIE
@@ -2280,7 +2217,6 @@ Au 31 décembre 2024, le solde de trésorerie est de 16,05 M€, en augmentation
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t151 pages=73 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -2342,7 +2278,6 @@ Au 31 décembre 2024, le solde de trésorerie est de 16,05 M€, en augmentation
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t254 pages=74 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -2367,7 +2302,6 @@ Au 31 décembre 2024, le solde de trésorerie est de 16,05 M€, en augmentation
 # PROGRAMME 123 : Conditions de vie outre-mer
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2390,7 +2324,6 @@ L’année 2024 s’est caractérisée par de nombreuses crises climatiques et s
 L’effort du programme 123 à destination des collectivités locales est resté particulièrement important à travers des dotations spécifiques. En tout elles ont bénéficié de 173 M€ en AE au titre de subventions d’équilibre. Les COROM signés en 2022 et en 2023 se sont poursuivis et une nouvelle génération 2024 s’est traduite par la signature de 9 nouveaux contrats, permettant à ces communes dont la situation financière est en tension de bénéficier du soutien de l’État de façon contractualisée. Enfin, l’État accompagne les collectivités territoriales dans l’accès au financement bancaire à travers les prêts bonifiés de l’agence française de développement (AFD) et du soutien opérationnel avec des prestations d’ingénieries.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 L’année 2024 se caractérise par une consommation des AE de 97 % et des CP à hauteur de 98 %.
 
@@ -2405,7 +2338,6 @@ L’année 2024 se caractérise par une consommation des AE de 97 % et des CP à
 ##### INDICATEUR 2.1 : Taux de réalisation des projets d'investissement du programme 123
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2449,7 +2381,6 @@ N2 = Nombre de relogements de demandeurs au cours de l’année n (hors mutation
 L’objectif n° 1 « mieux répondre au besoin de logement social » permet de mesurer la demande et la tension sur le parc social ultramarin, ainsi que l’efficacité des réponses apportées via l’indicateur n° 1.1 « fluidité du parc de logements sociaux ».
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 Ce dernier mesure l’efficacité socio-économique de la politique de logement des populations ultramarines les plus modestes et la qualité de service rendu aux administrés. Il se décompose en deux sous-indicateurs.
 
@@ -2489,7 +2420,6 @@ Modalité de calcul  :
 Taux de réalisation par projet : N1/N2 (%)
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 N1 = CP consommés entre N et N+3
 
@@ -2518,7 +2448,6 @@ N2 = nombre de projets prévu sur les CCT
 S’agissant du taux d’avancement des projets financés par le fonds exceptionnel d’investissement (FEI), l’indicateur évolue à la baisse par rapport à 2023 (52 % contre 57 % en 2023) et est inférieur à la cible 2024. Concernant les contrats de convergence et de transformation, sur les 570 projets initialement prévus, seuls 361 ont fait l’objet d’un début d’exécution en 2024, soit un taux de 63 %. Ce taux est en baisse par rapport au résultat de 2023 (74 %) qui concernait uniquement les projets de la première génération de CCT 2019-2022 prolongée d’un an en 2023 dont plus du quart n’était pas initié à fin 2023, et est également inférieur à la cible 2024 (67 %).
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2581,7 +2510,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2636,7 +2564,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t430 pages=83 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -2661,7 +2588,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t157 pages=84 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2704,7 +2630,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t136 pages=85 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -2754,7 +2679,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t136 pages=86 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2765,7 +2689,6 @@ S’agissant du taux d’avancement des projets financés par le fonds exception
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -2810,7 +2733,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t489 pages=89-90 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2828,7 +2750,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t277 pages=90 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (5)
@@ -2851,7 +2772,6 @@ Les trois départements et régions d’outre-mer où la taxe sur la valeur ajou
 La combinaison de ces divers facteurs a amené le législateur à instaurer des taux de TVA plus faibles que sur le territoire hexagonal (le taux normal est actuellement fixé à 8,5 % par rapport au taux de 20 % existant en France hexagonale – soit une différence de 11,5 points – tandis que le taux réduit général dans les DROM est de 2,1 % en lieu et place des taux de 10 % et 5,5 % sur le territoire hexagonal).
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 Ces taux réduits permettent de compenser les handicaps structurels que ces trois départements connaissent. Ils permettent aux entreprises de proposer leurs biens et leurs services à un prix global moins élevé du fait du différentiel de taux existant, d’une part et, ils préservent le pouvoir d’achat des populations ultramarines, d’autre part.
 
@@ -2874,7 +2794,6 @@ Après avoir créé des mécanismes d’exonération d’impôt sur les sociét�
 Parallèlement, une réduction d’impôt sur le revenu des personnes physiques au titre des investissements productifs réalisés dans les départements, collectivités d’outre-mer et en Nouvelle-Calédonie a été instaurée dans le cadre de la loi de finances pour l’année 2001 (régime dit de « défiscalisation »), ce dispositif pouvant s’accompagner d’un mécanisme de rétrocession d’une partie de l’avantage fiscal octroyé à l’investisseur. Les montages financiers effectués dans le cadre de ce dispositif sont traditionnellement réalisés par l’intermédiaire de « cabinets de montage en défiscalisation ». Ce régime a fait l’objet de plusieurs réformes successives.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 Le législateur a instauré, dans le cadre de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014, un crédit d’impôt sur les bénéfices, qui bénéficie directement aux entreprises qui réalisent des investissements productifs neufs dans les départements d’outre-mer (le régime de défiscalisation restant seul applicable dans les collectivités d’outre-mer et en Nouvelle-Calédonie).
 
@@ -2893,7 +2812,6 @@ Ce dispositif a pour objectif de compenser les différences de prix à la consom
 Les plafonds de réfaction à compter des revenus perçus en 2019, sont fixés à 2 450 € dans les départements de la Martinique, de la Guadeloupe et de La Réunion et à 4 050 € dans ceux de la Guyane et de Mayotte.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 Réduction d’impôt au titre du logement (110210) Dans une optique de soutien au secteur du logement ultramarin dans son ensemble, le législateur avait instauré une réduction d’impôt sur le revenu au titre des opérations d’acquisition ou de construction de biens neufs destinés à l’affectation à la résidence principale. Ce dispositif est sorti de vigueur le 31 décembre 2017.
 
@@ -2910,7 +2828,6 @@ Par ailleurs, à l’instar du régime adopté en matière d’investissement pr
 Afin d’assurer le fléchage de l’aide fiscale vers l’opérateur de logements sociaux (office public d’habitations à loyer modéré, sociétés d’économie mixte…), le législateur a instauré un crédit d’impôt au titre des opérations d’acquisition dans le cadre de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014 bénéficiant immédiatement aux opérateurs économiques et faisant l’objet d’un remboursement si son montant excède le montant de l’impôt dû (le dispositif de défiscalisation restant applicable pour les opérations immobilières situées dans les collectivités d’outre-mer). Le crédit d’impôt prévu à l’article 244 quater X du CGI, instauré par la loi de finances pour 2014, s’applique à l’acquisition ou construction de logements sociaux neufs, ainsi qu’à la réhabilitation de logements achevés depuis plus de vingt ans, avec ou sans acquisition préalable, afin de leur permettre d’acquérir des performances techniques, énergétiques et environnementales voisines de celles des logements neufs ou permettant leur confortation contre le risque sismique ou cyclonique. Dans le cadre de la loi de finances pour 2024, la condition de location géographique à l’égard des travaux de rénovation et de réhabilitation a été supprimée. Le périmètre, auparavant limité aux opérations menées dans les Quartiers prioritaires de la politique de la ville (QPV), a ainsi été étendu aux opérations conduites hors de ces quartiers. Enfin, le dispositif de réduction d’impôt prévu à l’article 244 quater Y du CGI, instauré par la loi de finances pour 2022, s’applique aux investissements réalisés dans le secteur du logement social réalisés dans les COM hors Saint-Martin et en Nouvelle-Calédonie par des entreprises soumises à l’impôt sur les sociétés à compter du 1er janvier 2022, et à compter du 7 mai 2022 s’agissant des investissements réalisés à Saint-Martin.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 L’ensemble de ces outils constitue un important levier pour le financement des opérations portant notamment sur le logement social en outre-mer et ont permis la réalisation d’importants programmes de construction (à titre d’exemple, le soutien financier de l’État au secteur immobilier par l’attribution d’aides notamment fiscales a permis de financer la construction et la réhabilitation de près de 40 000 logements sociaux sur les cinq dernières années, soit une moyenne de 8 000 logements par an).
 
@@ -2941,7 +2858,6 @@ Le département de Mayotte se caractérise par une situation cadastrale dégrad�
 Dans ce cadre, plusieurs dispositifs destinés à faciliter la régularisation des situations de propriété ont été instaurés dans le cadre de la loi n° 2017-1775 du 28 décembre 2017 de finances rectificative pour 2017 sont actuellement en vigueur à Mayotte.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 D’une part, la première transmission à titre gratuit portant sur un bien immobilier situé dans le département et postérieure à la reconstitution des titres de propriété afférents à ce bien immobilier bénéficie d’une exonération si le titre de propriété fait l’objet d’une reconstitution avant le 31 décembre 2025. Ce dispositif est détaillédans les documents budgétaires sous le numéro 520128.
 
@@ -2964,12 +2880,10 @@ Le régime des zones franches d’activité nouvelle génération (ZFANG) dont l
 Ce régime a été pérennisé et les taux applicables à compter des impositions dues au titre de l’année 2019 sont plus importants que les taux au titre de la dernière année avant l’entrée en vigueur de la réforme.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces divers dispositifs sont destinés à ne pas faire peser une charge trop importante sur l’outil de production ultramarin.
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 ## Justification au premier euro
 
@@ -3020,7 +2934,6 @@ Vingt-cinq amendements ont modifié les crédits du programme en 2024, l’ensem
 Amendement de chiffres Sénat n° II-1122 adopté le 7 décembre 2023 : majoration de 15 M€ en AE et en CP, en vue de renforcer l’appui de l’État auprès du syndicat mixte « Les Eaux de Mayotte » (LEMA), dans le cadre de la crise de l’eau à Mayotte.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 Amendement de chiffres Sénat n° II-1124 adopté le 9 décembre 2023 : majoration de 0,5 M€ en AE et en CP, en vue d’accroître la contribution du ministère des outre-mer au financement des investissements indispensables de l’agence territoriale de santé de Wallis-et-Futuna.
 
@@ -3043,7 +2956,6 @@ Amendement de chiffres Sénat n° II-35 adopté le 7 décembre 2023 : majoration
 Amendement de chiffres AN n° II-3557 adopté le 2 novembre 2023 : majoration de 2 M€ en AE et en CP, en vue de soutenir les associations du secteur sanitaire et social dans les territoires d’Outre-mer.
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 Amendement de chiffres Sénat n° II-36 adopté le 7 décembre 2023 : majoration de 3 M€ en AE et de 1 M€ en CP, en vue d’aider les communes et les intercommunalités de Polynésie française en renforçant leurs moyens en ingénierie financière.
 
@@ -3093,7 +3005,6 @@ Amendement de chiffres AN n° II-786 adopté le 15 décembre 2023 : majoration d
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -3133,7 +3044,6 @@ Par ailleurs, le décret n° 2024-124 du 21 février 2024 a annulé 74,88 M€ d
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -3159,7 +3069,6 @@ Les rattachements au titre de l’exercice se sont élevés à 12,63 M€ en AE=
 La réserve de précaution était de 154,73 M€ en AE et de 71,22 M€ en CP. Dans le cadre de la fin de gestion, 65,28 M€ d’AE et l’intégralité des CP (71,22 M€) de cette réserve ont fait l’objet d’un dégel.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 Le dégel de ces crédits a notamment permis :
 
@@ -3234,10 +3143,8 @@ Le dégel de ces crédits a notamment permis :
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3282,7 +3189,6 @@ Le dégel de ces crédits a notamment permis :
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t171 pages=105 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3318,7 +3224,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant des engagements non couverts par des paiements au 31 décembre 2024 s’élevait à 2 355,68 M€. Il progresse de 181,61 M€ par rapport à 2023.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 Le reste à payer constaté fin 2023 a été résorbé au cours de la gestion 2024 de 452,73 M€. Cette évolution a été le fait, pour partie, de retraits d’engagements sur certaines anciennes opérations à hauteur de 60,96 M€. Sur ces opérations clôturées, 5,57 M€ ont été autorisés au recyclage. Pour le reste, l’évolution du reste à payer résulte des paiements réalisés.
 
@@ -3335,7 +3240,6 @@ La gestion 2024 a généré 636,95 M€ de restes à payer « nouveaux », soit 
 \2. les consommations de CP qui ont augmenté sur les EJ antérieurs (453 M€ en 2024 contre 429 M€ en 2023) afin de solder les opérations.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ### Justification par action
 
@@ -3376,7 +3280,6 @@ La gestion 2024 a généré 636,95 M€ de restes à payer « nouveaux », soit 
 Après neutralisation des retraits d’engagements des années antérieures, et correction des erreurs d’imputation relevées sur le programme, les crédits exécutés en 2024 au titre de cette action s’élèvent à 269 700 622 € en AE et 171 943 822 € en CP.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Accession à la propriété : AE : 2,29 M€ - CP : 1,92 M€
 
@@ -3405,7 +3308,6 @@ Les 2 947 logements sociaux financés en 2024 se décomposent comme suit :
 - 85 Logements-foyers (maisons relais, résidences sociales, personnes âgées).
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t140 pages=109 -->
 - **Titre** : Tableau comparatif du nombre de logements financés par territoire
@@ -3436,7 +3338,6 @@ Cette légère hausse de 3 % de la construction masque néanmoins des difficult�
 L’année 2024 a permis le financement de 2 282 logements au titre de l’amélioration du parc locatif social. Ce résultat est inférieur à celui de l’exercice 2023 (2 997 logements), du fait principalement d’une position d’attente des bailleurs quant à la mise en place du crédit d’impôt à la réhabilitation en outre-mer.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Études et manifestations : AE : 1,40 M€ M€ - CP : 1,78 M€
 
@@ -3459,7 +3360,6 @@ Enfin, Chido, le plus violent cyclone que Mayotte ait connu depuis 90 ans, a dé
 En accompagnement des projets de construction ou de réhabilitation de logements sociaux, des actions d’aménagement urbain sont entreprises par les collectivités territoriales et les opérateurs d’aménagement, compétentes en la matière. Au vu de l’ampleur des besoins, l’État accompagne ces politiques, au travers notamment de sa participation aux Fonds régionaux d’aménagement foncier et urbain (FRAFU) créés par l’article 31 de la loi d’orientation pour l’outre-mer du 13 décembre 2000 pour répondre aux problématiques de production de terrains viabilisés et de réduction du coût du foncier aménagé, et au soutien de l’opération d’intérêt national en Guyane.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Le ministère des outre-mer participe en outre, sous forme de subventions, au cofinancement des opérations de rénovation urbaine menées dans le cadre de l’Agence nationale pour la rénovation urbaine (ANRU), ainsi qu’à l’accompagnement des collectivités dans leurs projets de développement territorial et d’aménagement urbain (ORT, action cœur de ville, petites villes de demain…).
 
@@ -3487,7 +3387,6 @@ Par ailleurs, une convention à hauteur de 0,08 M€ en AE et en CP avec SOLIHA 
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t157 pages=112 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -3534,7 +3433,6 @@ A fin 2024, les principales opérations engagées sont :
 - Commune de Terre-de-Haut : réalisation d’une piscine en eau de mer.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 ##### CCT de Guyane : AE = 1,75 M€ - CP = 2,21 M€
 
@@ -3613,7 +3511,6 @@ A fin 2024, le taux d’engagement du CCT est de 9 %. Ces engagements tardifs n�
 - Développement international des entreprises ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 - Conférence des acteurs français de l’aérien sur le bassin géographique Antilles Guyane des 3 et 4 octobre 2024 ;
 
@@ -3686,7 +3583,6 @@ A fin 2024, le taux d’engagement du CCT de Saint-Martin est de 9 %. Les autori
 ##### CCT des îles Wallis et Futuna : AE = 2,59 M€ - CP = 2,25 M€
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 A fin 2024, la consommation relative au CCT serait de 2,59 M€ en AE et 2,25 M€ en CP au titre du contrat. Parmi les actions financées figurent :
 
@@ -3745,7 +3641,6 @@ Les autorisations d’engagement de 2024 ont été mobilisées à hauteur de 3,9
 - TUBUAI - Travaux urgents de sectorisation du réseau AEP et de renouvellement des compteurs individuels.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, deux opérations de la programmation 2024 ont été engagées avant le 31 décembre 2024 sur des AE anticipées 2025 pour un montant de 0,17 M€ :
 
@@ -3784,7 +3679,6 @@ Comme pour les CCT, le contrat de développement de Nouvelle-Calédonie 2017-202
 Sur le plan de la gouvernance, les modalités de programmation des dossiers ont été perturbées au cours du second semestre 2024, suite aux émeutes de mai et l’instruction de quelques dossiers d’engagement FCDEV qui n’ont pas pu être engagés en raison des procédures réglementaires applicables. Le rythme de consommation des AE sur l’année est ainsi tout à fait atypique, se concentrant essentiellement sur juillet, août, octobre, et décembre.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 ##### OPÉRATIONS NON CONTRACTUALISÉES (94,93 M€ EN AE ET 58,78 M€ EN CP)
 
@@ -3819,7 +3713,6 @@ Sur l’exercice 2024, 0,2 M€ ont été fléchés dans le cadre du partenariat
 L’appel à projet a permis d’engager en fin d’année les projets auprès du CNRS, de French Tech Guyane, de l’institut Pasteur, de la Canopée des sciences et de Guyane Développement Innovation, en finançant notamment l’application cartographique des acteurs de l’innovation. L’intégralité des paiements ont pu être versés et les restes à payer de 2023 ont également pu être résorbés.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Études et évaluation : AE : 3,27 M€ - CP : 2,36 M€
 
@@ -3850,7 +3743,6 @@ Actions en faveur de l’environnement : AE : 7,57 M€ - CP : 6,90 M€ Les cr�
 - L’Initiative française pour les récifs coralliens (IFRECOR) qui mobilise plusieurs conventions :
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 - La Polynésie française a consommé au titre de l’IFRECOR 0,12 M€ en AE et 0,15 M€ en CP pour financer les trophées Toa Reef 2024 ainsi que la cérémonie dans la perspective de l’Année de la Mer et de la conférence des Nations unies sur l’Océan qui se tiendra à Nice en 2025 ;
 
@@ -3886,7 +3778,6 @@ Les dépenses en faveur de l’observatoire des prix, des marges et des revenus 
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### L’agence pour le développement rural et l’aménagement foncier : AE : 1,23 M€ - CP : 1,23 M€
 
@@ -3929,7 +3820,6 @@ Ces projets s’inscrivent dans le cadre des régimes d’aide activés par l’
 - Développement de l’alimentation locale, projets partenariaux, promotion, évènements de promotion, démarches de traçabilité, les investissements dans le secteur de la production primaire et en faveur des PME actives dans la transformation et la commercialisation des produits agricoles ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 - Promotion de l’agro-écologie avec les investissements dans le secteur de la production primaire et en faveur des PME actives dans la transformation et la commercialisation des produits agricoles ;
 
@@ -3960,7 +3850,6 @@ Au titre du plan eau Mayotte 2024-2027, un financement a été alloué à hauteu
 Aux îles Wallis et Futuna, 0,30 M€ en AE et 0,50 M€ en CP ont été mobilisés pour financer plusieurs projets dont les études et travaux complémentaires requis pour le quai de Leava et des expertises techniques.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 A La Réunion, 1,34 M€ en AE et 1,36 M€ en CP ont été consommés en complément des crédits du CCT pour co-financer le groupe d’intérêt public Centre Sécurité Requin (GIP-CSR) ou encore l’association AEROTECH.
 
@@ -4000,7 +3889,6 @@ En termes de CP, les remontées de factures ont permis de régler la somme de 0,
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t157 pages=123 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -4046,7 +3934,6 @@ L’aide à la continuité territoriale, sur le périmètre de LADOM, a augment�
 La Réunion est la principale zone de mobilisation de l’ACT, avec 35 811 bons réalisés en 2024, contre 32 978 en 2023, 28 257 en 2022, 5 158 en 2021 et 50 en 2020.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p124-t127 pages=124 -->
 | ÉVOLUTION ACTIVITÉ 2023/2024 | GUADELOUPE | GUYANE | MARTINIQU E | REUNION | MAYOTT E | TOTAL |
@@ -4098,7 +3985,6 @@ Les CP se sont élevés à 18,6 M€, soit 2,8 M€ de plus qu’en 2023. Cette 
 - l’allocation d’un aller-retour supplémentaire la première année, modulé selon le quotient familial, représentant 1,4 M€.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t113 pages=125 -->
 | ÉVOLUTION ACTIVITÉ 2023/2024 | GUADELOUPE, ST-MARTIN, ST-BARTHELEMY | GUYAN E | MARTINIQU E | REUNIO N | MAYOTT E | TOTA L |
@@ -4137,7 +4023,6 @@ Le dispositif PMSP, qui prévoit la prise en charge des billets aller-retour par
 Les paiements s’établissent en 0,2 M€ pour 433 mesures, soit une légère augmentation par rapport à 2023 (0,16 M€ pour 375 mesures). S’agissant du rapatriement de corps, 3 mesures ont été réalisées et payées en 2024 pour un montant de 1 307 €.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 - Cadres d’avenir
 
@@ -4172,7 +4057,6 @@ Le passeport mobilité a bénéficié en 2024 à 812 étudiants, 223 adultes en 
 Enfin, aux îles Wallis et Futuna, le total des dépenses s’est élevé à 1,10 M€ en AE et 1,09 M€ en CP. Les tableaux ci-dessous détaillent la consommation et le nombre de bénéficiaires pour Îles Wallis et Futuna.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 <!-- tableau id=p127-t128 pages=127 -->
 | Consommation au 31/12/2024 | AE | CP |
@@ -4214,7 +4098,6 @@ Pour la desserte aérienne des Îles Wallis et Futuna , 2,28 M€ en AE et 1,88 
 Dans le cadre de la délégation de service public inter-île, le Territoire a mis à disposition son Twin – Otter 300 au profit d’Air Loyauté. Celui-ci prévoit notamment une participation financière de Îles Wallis et Futuna aux premières visites majeures de maintenance. L’État a décidé de contribuer au financement des frais de maintenance en versant au Territoire, la somme de 0,25 M€ en AE et en CP.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 En raison de la crise calédonienne, l’unique liaison aérienne du Territoire vers l’extérieur (Nouvelle-Calédonie - Wallis) s’est retrouvée déficitaire dans le sens WLS-NOU. Face à cette situation, et dans le but de garantir des liaisons à leur niveau pré-crise (soit 2 à 3 vols hebdomadaires), l’État sur initiative du Préfet a décidé de compenser financièrement le déficit d’exploitation du transporteur (ACI). Une convention entre l’État et ACI a donc été signée le 22 juillet 2024, pour une première expérimentation et pour fixer le montant de la compensation de l’État à 0,02 M€. Ce montant a été revue à la hausse en passant à 0,03 M€ en AE=CP, car les taux de remplissage des 2 rotations supplémentaires étaient inférieures aux estimations basses du transporteur. Par ailleurs, 0,04 M€ en AE et en CP ont été dépensés à Saint-Pierre-et-Miquelon pour une étude de la desserte aérienne.
 
@@ -4255,7 +4138,6 @@ Dans le cadre de la préparation budgétaire 2024, un effort spécifique a été
 - 0,65 M€ en AE=CP en Guadeloupe ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 - 0,07 M€ en AE=CP pour Saint-Martin et Saint-Barthélemy ;
 
@@ -4298,7 +4180,6 @@ Dans le cadre de la préparation budgétaire 2024, un effort spécifique a été
 Après neutralisation des retraits d’engagements des années antérieures, et correction des erreurs d’imputation relevées sur le programme, les crédits exécutés en 2024 au titre de cette action s’élèvent à 21 901 764 € en AE et 19 471 658 € en CP.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### AIDES SOCIALES (1,99 M€ EN AE ET 2,02 M€ EN CP)
 
@@ -4327,7 +4208,6 @@ Le Contrat social comprend comme dispositifs : des aides aux personnes âgées, 
 Cette dotation a permis de financer des dispositifs de proximité à destination de la population de l’archipel et notamment les médiations citoyennes, le volet social des opérations de lutte contre l’habitat indigne, les dispositifs d’accompagnement social et d’accès au droit ainsi que l’insertion des jeunes les plus défavorisés. En 2024, l’accent a été mis sur le développement des sports de nature pour un montant total de 0,3 M€ avec notamment l’achat de petits équipements ou l’organisation de diverses manifestations.
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 ##### Autres interventions dans le domaine sanitaire et social et le soutien aux associations
 
@@ -4374,7 +4254,6 @@ Une partie de ces financements a été accordée après instruction au niveau lo
 - Soit des conventions annuelles telles que « Le mouvement associatif » (0,07 M€ en AE=CP).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CULTURE, JEUNESSE ET SPORTS (6,42 M€ EN AE ET 5,29 M€ EN CP)
 
@@ -4419,7 +4298,6 @@ Le ministère a également soutenu d’autres projets socioculturels, dont :
 - le versement de 0,14 M€ en AE et de 0,72 M€ en CP pour la 2e tranche pour la convention d’études préalables relative à la création d’un mémorial national des victimes de l’esclavage.
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 ##### Éducation, jeunesse et sports : AE : 2,45 M€ - CP : 1,85 M€
 
@@ -4460,7 +4338,6 @@ En outre, en 2024, dans le cadre des JOP, le ministère des outre-mer a contribu
 Le ministère des outre-mer finance un programme de soutien à la production audiovisuelle et de podcasts natifs (depuis 2024) en attribuant des subventions aux sociétés de production et associations. En 2024, 0,20 M€ (en AE) ont ainsi été consacrés au secteur audiovisuel. Ces crédits ont favorisé la production de 23 documentaires, fictions et podcasts natifs principalement consacrés aux thématiques culturelle, historique, environnementale et d’actualité des outre-mer.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t167 pages=134 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Collectivités territoriales
@@ -4501,7 +4378,6 @@ Le ministère des outre-mer finance un programme de soutien à la production aud
 Après neutralisation des retraits d’engagements des années antérieures, et correction des erreurs d’imputation relevées sur le programme, les crédits exécutés en 2024 au titre de cette action s’élèvent à 388 984 327 € en AE et 351 730 720 € en CP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 ##### DOTATIONS AUX COLLECTIVITÉS TERRITORIALES (338,01 M€ EN AE ET 297,19 M€ EN CP)
 
@@ -4530,7 +4406,6 @@ Pour rappel, cette dotation, prévue au IV de l’article 181 de la loi organiqu
 - Lycée des Îles Wallis et Futuna : AE : 1,10 M€ - CP : 0,37 M€ Versée en application de la loi statutaire du 29 juillet 1961, l’enseignement de second degré étant demeurée une compétence de l’État aux Îles Wallis et Futuna , cette dotation est destinée à l’entretien du lycée d’État des Îles Wallis et Futuna. Créé en 1993, son état est aujourd’hui dégradé et l’établissement ne peut plus accueillir dans des conditions de confort et de sécurité les élèves de l’île.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le cadre des travaux de réhabilitation qui y sont menés, une tranche fonctionnelle été mise en place de manière à sécuriser la dotation de 16 M€ accordée en 2021. Sur la tranche fonctionnelle, le Vice-rectorat a consommé 1,11 M€ en AE et 0,39 M€ en CP en 2024. Ces montants sont supérieurs à ceux affichés par CHORUS (1,10 M€ en AE et 0,38 M€ en CP), en raison d’une erreur d’imputation du poste 1 de l’EJ 1512740148 relatif aux études géotechniques.
 
@@ -4563,7 +4438,6 @@ Autre composante de l’aide à la reconversion de l’économie polynésienne, 
 En 2024, le Haut-commissariat de la République en Polynésie française a apporté une attention soutenue au pilotage de ces projets d’investissements structurants portés par le Pays. 87 des 119 opérations engagées entre 2022 et 2024 (soit 73 %) ont fait l’objet d’un commencement d’exécution. En 2024, 45,98 M€ de CP ont été versés au Pays pour financer ces opérations, en progression de 14 % par rapport à 2023 (40,30 M€ décaissés l’an dernier).
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 \3. Subventions de fonctionnement : AE : 193,18 M€ - CP : 185,38 M€ Les principales subventions sont les suivantes :
 
@@ -4586,7 +4460,6 @@ Introduit par amendement à la loi de finances pour 2021 avec une enveloppe de 3
 Au cours de la gestion 2024, plusieurs dispositifs COROM se sont superposés, issus de la date de signature des contrats. Ainsi, les communes de Sada (Mayotte) et de Sainte-Rose (Guadeloupe), dont la durée des contrats courait sur la période 2022-2024, ont bénéficié respectivement d’une dernière subvention annuelle en 2024 de 0,4 M€ et de 0,8 M€. Dans le cadre du projet de loi de finances 2024, le Gouvernement a décidé de lancer une nouvelle génération de contrats en complément de la poursuite de la génération lancée en 2023 (8 M€ en CP pour chacune des générations). Sur la base de critères prenant en compte le niveau de dégradation de leur situation financière et de leur implication dans le dispositif, les contrats des communes de Pointe-à-Pitre (Guadeloupe), Fort-de-France (Martinique) et Iracoubo (Guyane) conclus dans le cadre de l’expérimentation en 2021 ont été reconduits pour 3 années sur critères. Ces trois communes complètent la sélection de 4 nouvelles communes retenues dans le cadre de l’appel à candidature effectué en 2024. Au total, sur la deuxième vague de sélection pour la période 2023-2025, le dispositif COROM porte sur 19 communes sélectionnées dont 16 communes qui ont déjà signé un contrat, les 3 autres devraient le faire début 2025. En 2024, 9 contrats ont été signés.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 Le détail des consommations, en AE et en CP, figure dans le tableau ci-dessous. Un écart de 0,8 M€ est toutefois relevé entre les chiffres CHORUS et les chiffres de ce tableau en raison d’un rétablissement de crédits de -0,8 M€ pour la commune de Sainte-Rose en Guadeloupe.
 
@@ -4607,7 +4480,6 @@ L’ADECAL est une association créée le 20 janvier 1995 dont les membres de dr
 En sa qualité de membre adhérent au groupement, l’État a par ailleurs alloué une subvention afin d’accompagner le GIP « Maison de l’Étudiant de la Nouvelle-Calédonie » dans la mise en œuvre d’actions au profit des étudiants, contribuant ainsi, en partenariat avec les collectivités locales, à la prise en charge de dépenses de fonctionnement de cette structure.
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 ##### AUTRES DOTATIONS (50,97 M€ EN AE ET 54,54 M€ EN CP)
 
@@ -4636,7 +4508,6 @@ Sur la dotation classique du FSOM, les crédits exécutés suite aux décisions 
 - Nouvelle Calédonie : 0,27 M€ en CP pour les collectivités suite aux fortes intempéries de 2022 ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 - Polynésie française : 0,23 M€ en AE et 0,17 M€ en CP pour les collectivités suite aux intempéries de décembre 2023 et février 2024.
 
@@ -4669,7 +4540,6 @@ Les consommations par territoire ont été les suivantes :
 Mayotte a dû faire face en 2023 à une sécheresse majeure durant la saison sèche 2023-2024 provoquant une grave pénurie d’eau. Pour répondre à cette crise et accompagner la collectivité et les populations sinistrées, l’État a déployé dès 2023 d’importants moyens pour assurer l’approvisionnement en eau potable de l’archipel qui se sont poursuivis jusqu’en février 2024. Dans ce cadre, 16,27 M€ en AE et 28,86 M€ en CP ont été consommés en 2024 pour des opérations de potabilisation de l’eau et de distribution de bouteilles d’eau à l’ensemble de la population.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 De plus, 12 M€ en AE et 4 M€ en CP ont été consommés pour le contrat d’accompagnement renforcé du syndicat « Les eaux de Mayotte » qui a été signé le 6 septembre 2024. Ce contrat défini les mesures destinées à assurer une situation financière équilibrée et pérenne de LEMA et un retour du service public de l’eau et de l’assainissement pour la période 2024-2027.
 
@@ -4692,7 +4562,6 @@ Le programme 123 a permis de financer en 2024 les actions de LCOI suivantes (lis
 - Volet social : organisation d’une première action de sensibilisation d’envergure sur le Maroni à travers la Golden-Cup, un tournoi de football afin de sensibiliser les jeunes à la question de l’orpaillage illégal.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Travaux divers d’intérêt local : AE : 0,23 M€ - CP : 0,23 M€
 
@@ -4735,7 +4604,6 @@ L’École d’apprentissage maritime de la Réunion (EAMR) propose depuis 1967 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 Après neutralisation des retraits d’engagements des années antérieures, et correction des erreurs d’imputation relevées sur le programme, les crédits exécutés en 2024 au titre de cette action s’élèvent à 573 124 € en AE et 675 224 € en CP.
 
@@ -4762,7 +4630,6 @@ La réalisation au 31 décembre 2024 s’établit ainsi à 0,57 M€ en AE et 0,
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t167 pages=144 -->
 - **Titre** : ACTION 08 – Fonds exceptionnel d'investissement
@@ -4801,7 +4668,6 @@ En 2024, les crédits d’intervention du fonds ont été renforcés : le total 
 Comme les années précédentes, les dotations inscrites en loi de finances initiale ont en partie été redéployées au sein du programme pour cofinancer des projets prioritaires ultramarins. Ainsi, le FEI a fait contribué à des cofinancements du CCT 2024-2027 au titre du plan eau de Mayotte 2024-2027 (18,33 M€), et au titre du volet « sports » (6,20 M€).
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 Au sein du programme, plusieurs autres projets spécifiques ont été financés à hauteur de 7,44 M€, par redéploiement au titre de l’action 4 pour le Mémorial national des victimes de l’esclavage en Guadeloupe (3,22 M€), l’action 6 pour le quai de Leava aux îles Wallis et Futuna (2 M€) et pour le Contrat de redynamisation des sites de défenses (CRSD) ainsi qu’un complément pour la commune d’HAO en Polynésie Française (1,70 M€).
 
@@ -4812,12 +4678,10 @@ A noter qu’à la suite du passage du cyclone BELAL, une enveloppe de 5 M€ a 
 Sur l’ensemble des outre-mer, 126 opérations (dont les opérations de constructions scolaires à Mayotte) ont bénéficié d’une subvention du Fonds exceptionnel d’investissement, pour un montant total d’engagement de 103,40 M€. En diminution de 13,28 M€ par rapport à 2023, la consommation des crédits de paiement s’élève à 56,34 M€, soit un niveau inférieur aux crédits ouverts en loi de finances initiale. Enfin, il convient de signaler que 46 opérations cofinancées par le FEI depuis sa mise en place en 2009 ont été achevées au cours de l’année 2024.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 Liste des projets engagés en 2024 par territoire et communes bénéficiaires :
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t666 pages=148 -->
 - **Titre** : ACTION 09 – Appui à l'accès aux financements bancaires
@@ -4829,7 +4693,6 @@ Liste des projets engagés en 2024 par territoire et communes bénéficiaires :
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 <!-- tableau id=p149-t157 pages=149 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -4873,7 +4736,6 @@ La SOGEFOM est un fonds de garantie qui, sur la sollicitation des banques, peut 
 Suite aux événements de mai 2024 en Nouvelle-Calédonie, la SOGEFOM a été choisie pour porter le dispositif de garantie bancaire de l’État en vue d’inciter les banques locales à accorder des prêts pour soutenir la trésorerie des entreprises et financer la reconstruction du territoire. Pour assumer une démultiplication historique de sa production de garantie, couplée à une forte augmentation de son taux de risque (fragilisation des contreparties en contexte de crise), la SOGEFOM a eu besoin de dotations complémentaires importantes pour couvrir le déploiement de ce dispositif.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 Ainsi, en complément des 3 M€ d’AE et CP versés à la SOGEFOM en début d’année pour préserver son potentiel d’engagement à activité constante, 40 M€ d’AE et CP supplémentaires ont été versés à la SOGEFOM pour le déploiement de son offre renforcée de garantie en Nouvelle-Calédonie. Cette dotation permettra de garantir plus de 250 M€ de prêts aux TPE/PME de Nouvelle-Calédonie sur les exercices 2024-2026.
 
@@ -4898,7 +4760,6 @@ La pérennisation du dispositif des COROM en 2024 a conduit à poursuivre le fin
 La loi de finances 2024 a notifié 23,26 M€ en AE et 21,50 M€ en CP pour le FOM. Néanmoins, les annulations de crédits du printemps 2024 ont diminué le FOM de 6 M€ en AE et 5 M€ en CP. Après déduction de ces annulations et de la rémunération de l’AFD, 16,32 M€ en AE ont été inscrits à la lettre de cadrage 2024 AFD-DGOM, comme crédits disponibles pour autoriser des appuis. Finalement, 15,82 M€ ont été autorisés au bénéfice de 46 appuis à l’issue des trois comités de pilotage de 2024. Le reliquat de 0,50 M€ s’explique par un appui prévu qui a finalement été abandonné en toute fin d’année. Ils seront remobilisés sur un autre appui en 2025.
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 Par rapport à 2022, le ticket moyen des projets autorisés augmente, atteignant 0,34 M€, contre 0,23 M€ en 2023. Cette augmentation s’explique notamment par l’autorisation du recrutement de 12 assistants techniques de long terme (1 à 2 ans), appui en moyenne plus coûteux que les AMO et les études. L’écart-type des montants autorisés reste élevé, avec un maximal de 1,5 M€ et un minimal de 0,05 M€.
 
@@ -4913,7 +4774,6 @@ La loi de finances 2023 avait notifié 3,76 M€ en AE pour l’initiative Kiwa.
 [^1]: [1] Rapport d’observations définitives de novembre 2023 sur Les interventions de l’Agence française de développement dans les outre-mer, recommandation 3 : « Établir un bilan annuel des actions sectorielles distinguant l’outre-mer et les pays tiers, en commençant par l’élaboration d’un modèle de rapport d’activité en outre-mer commun aux agences, reprenant notamment les grands secteurs d’intervention (eau, santé, éducation, énergie, déchets, etc…) et consolidable au niveau du département OCN ».
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4982,6 +4842,5 @@ La loi de finances 2023 avait notifié 3,76 M€ en AE pour l’initiative Kiwa.
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2024, leur réalisation 2023 est sans objet.

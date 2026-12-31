@@ -31,14 +31,12 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
 # AGENCES DE L’EAU
 
 <!-- p. 3 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- sommaire -->
 - SOMMAIRE I. Présentation générale — p. 5
@@ -57,7 +55,6 @@ errata:
 \6. Agence de l’eau Seine-Normandie……………………………………………………………104
 
 <!-- p. 5 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Présentation générale
 
@@ -78,7 +75,6 @@ Les redevances des agences de l’eau sont des recettes fiscales perçues auprè
 Il est à noter que les deux principales redevances des agences de l’eau, la redevance pour pollution domestique et la redevance pour modernisation des réseaux de collecte qui génère environ 1,7 milliards d’euros par an, seront réformées d’ici la fin des 11es programmes pour mieux prendre en compte le principe pollueur-payeur ; en parallèle, les primes pour performance épuratoire seront supprimées.
 
 <!-- p. 6 -->
-<!-- entete-page: Agences de l'eau -->
 
 Par ailleurs, afin de diversifier et d’élargir les redevances des agences de l’eau à la biodiversité terrestre, les agences de l’eau perçoivent depuis 2020 le produit de la redevance cynégétique et du droit de timbre associé (précédemment perçus par l’ONCFS),  ce qui fait des agences de l’eau le principal opérateur percevant des taxes dans le champ de l’eau et de la biodiversité (en cohérence avec les recommandations d’un rapport IGF-CGEDD). Le plafond de redevances perçu par les agences de l’eau a été en parallèle augmenté de +51,62 M€ (qui correspond au montant des redevances cynégétiques et du droit de timbre au titre de l’année 2019), passant ainsi de 2,105 milliards d’euros à 2,157 milliards d’euros.
 
@@ -101,7 +97,6 @@ Les 11es programmes pluriannuels d'intervention des agences de l’eau 2019-2024
 - un recentrage des interventions sur les actions de connaissance, de planification, de gouvernance et de solidarité territoriale vis-à-vis principalement des territoires ruraux, dans le cadre du « petit cycle de l’eau » (usages domestiques) ;
 
 <!-- p. 7 -->
-<!-- entete-page: Agences de l'eau -->
 
 - la poursuite et le renforcement des interventions en faveur de la préservation des milieux aquatiques, de la biodiversité et des milieux marins, autrement dit le « grand cycle de l’eau ». Celles-ci poursuivent l’objectif de reconquête du bon état des eaux, fondement des textes communautaires relatifs à la politique de l’eau. Seront par conséquent prioritaires les projets contribuant à l’adaptation au changement climatique, à la lutte contre l’érosion de la biodiversité, à la prévention des impacts de l’environnement sur la santé.
 
@@ -114,7 +109,6 @@ Pour autant, les agences de l’eau doivent continuer à contribuer à la maîtr
 À la demande et avec l’appui de leur ministère de tutelle, les agences de l’eau ont engagé une démarche ambitieuse de mutualisations inter-agences. Un plan d’actions inter-agence a été validé en 2018. Il regroupe 36 chantiers de mutualisations inter-agences, dont le plus structurant d'entre eux, celui de direction des systèmes d'information et des usages numériques qui doit porter un système d'information unique aux six agences, doit leur permettre de répondre aux exigences accrues en matière de rendre-compte.
 
 <!-- p. 8 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Bilan d'activité de l'année 2019
 
@@ -139,7 +133,6 @@ En préambule, l’année 2019 est la première année de mise en œuvre des 11e
 Les engagements relatifs aux interventions s’élèvent en 2019 à 1 965,53 M€ (contre 2 116,6 M€ prévus), soit un taux d’exécution de 92,9 % des prévisions initiales. En 2018, dernière année de mise en œuvre du 10e programme, ces engagements atteignaient 2 518,3 M€. Cependant, cette comparaison est délicate compte tenu du fait que les modalités d’intervention ont évolué et que la première année de mise en œuvre d’un programme est globalement moins dynamique que la dernière. Aussi, les interventions réalisées qui sont inférieures aux prévisions initiales concernent notamment les agences de l’eau Adour-Garonne (-32 M€), Loire-Bretagne (-34 M€), Rhin-Meuse (-7 M€) et Rhône Méditerranée Corse (-76 M€). Les agences Artois-Picardie et Seine-Normandie ont atteint leurs prévisions. Rappelons que le changement de méthode de comptabilisation du reversement au budget de l’Etat du dépassement du plafond de redevances entre le budget initial et le compte financier, explique certains écarts entre les prévisions et les réalisations des interventions pour Loire-Bretagne (13,8 M€ M€) et Rhin-Meuse (0,6 M€), qui avaient inscrit ce montant en AE et en CP dans leur BI alors qu’il apparait en dépenses extra budgétaires dans leur comptes financiers (comme également les agences Artois-Picardie, 11 M€, et Seine-Normandie, 0,1 M€).
 
 <!-- p. 9 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les interventions d’un montant global d’AE de 1 965,5 M€, se répartissent donc de la manière suivante :
 
@@ -172,7 +165,6 @@ Les interventions d’un montant global d’AE de 1 965,5 M€, se répartissent
 Les paiements des interventions, quant à eux, sont constitués à la fois des versements relatifs au 11e programme et de ceux relatifs aux programmes antérieurs. En 2019, ils atteignent 1 932,1 M€ (contre 2 129,1 M€ prévus), soit un taux d’exécution de 90,7 %.
 
 <!-- p. 10 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les crédits de paiements spécifiques aux interventions, également inférieurs à la prévision, sont répartis suivant les domaines comme suit :
 
@@ -191,22 +183,18 @@ Les crédits de paiements spécifiques aux interventions, également inférieurs
 - les projets non réalisés selon le calendrier prévisionnel, du fait notamment de dossiers engagés à la fin des 10es programme sans avoir le degré de maturité nécessaire pour donner lieu à paiements dès l’année suivante, et s’écartant ainsi des clefs de paiement utilisées pour établir les prévisions de décaissements. A ces paiements relatifs aux subventions accordées et aux opérations sous maîtrise d’ouvrage agence, s’ajoutent les décaissements des aides octroyées sous la forme d’avances remboursables, à la fois au cours du 11e programme et des programmes antérieurs, à hauteur de 175,1 M€, tous domaines confondus. Les tableaux 1, 2, 3 et 4 (ci-après) présentent la synthèse des engagements du 11e programme et des paiements relatifs au 11e programme et aux programmes antérieurs, ainsi que l’état des restes à payer et à décaisser sur le programme en cours et les programmes antérieurs.
 
 <!-- p. 11 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## TABLEAU 1 – Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 12 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## TABLEAU 2 – Equilibre financier pluriannuel (crédits de paiements) – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 13 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## TABLEAU 3 – Suivi des engagements et des paiements relatifs au 11e programme en cours au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 14 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## TABLEAU 4 – Synthèse des paiements des programmes antérieurs au 11e programme au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -233,19 +221,16 @@ TABLEAU 4 – Synthèse des paiements des programmes antérieurs au 11e programm
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 1-4/ Recettes de redevances encaissées
 
 Le montant total des redevances encaissées par les agences de l’eau en 2019 s’élève à 2,207 Md€ (dont écrêtement reversé au budget de l’Etat de 45,1 M€ et hors majorations pour retard/défaut de paiement ou de déclaration de 2,7 M€ - voir paragraphe 2-1 Recettes). Il se répartit entre six types de redevances : -Les redevances pour pollution et collecte fondées sur les usages domestiques de l’eau, -Les redevances pour pollution et collecte fondées sur les usages industriels de l’eau, -Les redevances pour pollution liées aux activités d’élevage, -Les redevances pour pollutions diffuses, -Les redevances pour prélèvement sur la ressource en eau, -Les redevances pour autres usages de la ressource en eau. En premier lieu, les redevances pour pollution et collecte issues des usages domestiques de l’eau représentent la grande majorité des recettes perçues par les agences de l’eau. Elles s’élèvent à 1,583 Md€ en 2019 et constituent ainsi 71,7 % du total des redevances collectées. La deuxième source de recettes pour les agences de l’eau provient, quant à elle, des redevances perçues pour prélèvement sur la ressource en eau. Fondées sur six usages différents de la ressource en eau (alimentation en eau potable, irrigation, alimentation d’un canal, refroidissement industriel, hydroélectricité et autres usages économiques), les redevances « Prélèvement » encaissées au titre de l’année 2019 sont estimées à 395,88 M€ et représentent ainsi 17,93 % de la totalité des ressources perçues par les agences de l’eau. Les redevances pour pollutions diffuses, perçues par les agences de l’eau auprès des acheteurs de produits phytopharmaceutiques ou de semences traités au moyen de ces produits, atteignent, quant à elles, 139,22 M€ en 2019. Elles se caractérisent par un doublement de leur rendement par rapport à 2018. S’agissant des redevances pour pollution et collectées basées sur des usages industriels de l’eau, elles s’élèvent à 73,12 M€ de redevances encaissées en 2019 et représentent 3,31 % de l’ensemble des recettes perçues par les agences de l’eau. Le montant global des redevances pour autres usages de la ressource en eau, lesquelles regroupent des redevances pour protection du milieu aquatique, stockage en période d’étiage ou encore obstacle sur cours d’eau, est, quant à lui, de 12,85 M€ pour l’année 2019. 97 % de ces recettes proviennent de la redevance pour protection du milieu aquatique. Par ailleurs, l’année 2019 a également été marquée par un reversement d’une fraction des redevances perçues par les agences de l’eau au budget général de l’Etat. Cet écrêtement résulte de l’abaissement, instauré par la loi de finances pour 2018 du plafond de redevances affectées aux agences de l’eau à 2,105 Md€ (hors chasse). Il est calculé sur la base du total des redevances encaissées par les agences de l’eau au 23 décembre 2019 hors charges de régularisation et majorations, à savoir 2,150 Md€ et s’élève ainsi à 45,15 M€ pour l’année 2019. Enfin, les majorations de redevances pour retard de déclaration et/ou de paiement sont estimées à 2,76 M€ pour l’année 2019. Elles se décomposent, entre les agences de l’eau, de la manière suivante : 0,363 M€ pour l’agence de l’eau Adour-Garonne, 0,062 M€ pour Artois-Picardie, 0,290 M€ pour Loire-Bretagne, 0,240 M€ pour Rhin-Meuse, 0,528 M€ pour Rhône-Méditerranée-Corse et 1,272 M€ pour Seine-Normandie. Note bene : Ces montants ne peuvent pas être comparés à ceux de 2018 (jaune 2020), les données fournies étaient en effet en émissions et non en encaissement.
 
 <!-- p. 16 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## TABLEAU 5 – Suivi des redevances encaissées – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 17 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 2. LA SITUATION FINANCIERE DES AGENCES DE L’EAU 2-1/ Recettes
 
@@ -258,7 +243,6 @@ Les recettes globales s’élèvent à 2 179 M€ pour l’année 2019, soit un 
 - les encaissements des redevances pollution et collecte domestiques, principales recettes des agences, globalement supérieurs aux prévisions.
 
 <!-- p. 18 -->
-<!-- entete-page: Agences de l'eau -->
 
 Par ailleurs, mises à part ces recettes budgétaires, certaines opérations non budgétaires font l’objet d’encaissements, détaillés ci-après :
 
@@ -277,7 +261,6 @@ Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 2 10
 - une partie des charges dues au prélèvement à la source de décembre n’ont pas été décaissées au cours de l’exercice, comme également la taxe sur les salaires de décembre payée sur janvier, - des variations de cotisations suite au changement de statut de contractuels à titulaires pour certains agents en cours d’année (comme suite à leur réussite aux concours réservés, mis en œuvre dans le cadre du processus de déprécarisation dit « Sauvadet »), du fait que ces agents titularisés ne perçoivent pas la totalité des primes liées à leur fonction la première année en raison de leur statut de stagiaire, - des départs volontaires de certains agents ayant réussi le concours de déprécarisation (évoqué supra) ont engendré des vacances sur certains postes sur une longue durée au cours de l’année 2019. Enfin, la baisse des dépenses de personnel de 2018 à 2019 n’est pas proportionnelle à celle des effectifs, étant donné les mesures d’accompagnement à la mobilité du personnel mises en œuvre, l’augmentation du nombre de jours de congés indemnisés, la hausse des indemnités de transport et de la cotisation Pôle emploi, le versement d’indemnités de licenciement et d’indemnités compensatrices de hausse de la CSG, une progression significative des pensions civiles liée au nombre croissant de fonctionnaires, ainsi que le vieillissement régulier de la population qui accentue l’effet du glissement vieillesse technicité (GVT). Evolution des effectifs des agences de l’eau S’agissant des effectifs, les agences de l’eau participent à l’objectif global de réduction des effectifs des emplois publics. Les données présentées ci-après correspondent à l’exécution sur la période 2013-2019. Elles tiennent compte d’un correctif technique lié à la mise à disposition de quelques agents des agences de l’eau auprès de l’ONEMA intégrée en 2017 à l’AFB (devenant OFB en 2020). Le plafond d’autorisations d’emplois au titre de l’année 2019 a été établi en loi de finances pour 2019 à 1 576 ETPT auxquels se sont ajoutés 5 ETPT (correctif pour agents mis à disposition de l’AFB), et le schéma d’emplois a été fixé à -40 ETP.
 
 <!-- p. 19 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p019-t088 pages=19 -->
 | Six agences de l’eau | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 |
@@ -295,7 +278,6 @@ Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 2 10
 - les charges de régularisation, principalement constituées de remboursements de redevances suite à des réductions ou des annulations de redevances sur exercices antérieurs, difficilement estimables et maîtrisables, se sont avérées inférieures aux prévisions, notamment pour l’Agence de l’eau Rhône Méditerranée Corse (-4,3 M€). En effet, l’impact de ces reversements, aléatoires de par leur nature, peut être considérable sur l’enveloppe fonctionnement, notamment avec la loi NOTRe, certains redevables ont changé, ce qui induit des remboursements de redevances. De plus, certaines agences ont réalisé des dépenses moins importantes que prévues (informatiques et de maintenance par exemple) et d’autres ont dû différer des décaissements sur 2020 du fait de factures parvenues trop tardivement n’ayant pas pu être payées avant la clôture de l’exercice. A l’inverse, le report de factures reçues fin 2018 et décaissées début 2019 (formation et électricité pour l’AERM) a pu augmenter d’autant les dépenses de fonctionnement de l’année. A noter que les agences font des efforts constants en matière de réduction des dépenses de fonctionnement, via la mise en ligne des dossiers des instances et la multiplication des réunions en visioconférences par exemple. Par ailleurs, les travaux de mutualisations inter agences ont accru le nombre de déplacements des agents, principalement des services informatiques et ressources humaines, d’une part, et, d’autre part, le déploiement de RIVAGE (plateforme de dépôts de demandes d’aides) a généré de nouvelles dépenses, notamment pour une prestation de centre d’appels. Aussi, si certains chantiers de mutualisations inter agences mis en œuvre génèrent d’ores et déjà des économies, d’autres engendrent des dépenses importantes à court terme notamment pour les prestations et développements informatiques, les déplacements, etc. (dans un objectif de gain à moyen terme). Enfin, le taux de réalisation de l’enveloppe « investissement » de 65,0 % en AE et 63,4 % en CP, traduit un niveau de CP en 2019 de 13 M€ en 2019, contre 20,5 M€ prévus et 15,4 M€ en 2018. Cette sous-exécution concerne principalement les investissements informatiques et immobiliers. Elle est due aux évènements intervenus en cours d’année suivants :
 
 <!-- p. 20 -->
-<!-- entete-page: Agences de l'eau -->
 
 - la révision du projet lié à la refonte et à la modernisation de l’applicatif de gestion des aides (SIGA pour AEAG), les agences Adour-Garonne, Artois-Picardie et Seine-Normandie devant se raccrocher au progiciel de Rhin-Meuse (RIVAGE). Cette décision répond à la mutualisation d’une application de gestion prévue en inter agences ;
 
@@ -322,7 +304,6 @@ Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 2 10
 La situation patrimoniale traduit l’exécution du budget 2019 en comptabilité générale, soit en droits constatés, à la fois en charges et produits et en emplois et ressources ainsi que les incidences sur le fonds de roulement des établissements. Aussi, les dépenses prévisionnelles des six agences de l’eau (y compris les dotations aux amortissements de 23 M€ et les investissements, dont les avances) étaient de 2,591 Md€. Elles ont été exécutées à hauteur de 2,327 Md€ (dont 15,4 M€ de dotations aux amortissements), soit 89,8 % des budgets initiaux répartis en 4 masses. L’analyse des écarts entre les prévisions et les réalisations des charges de personnel et des dépenses de fonctionnement a d’ores et déjà été abordée précédemment dans le cadre des crédits de paiement. Par ailleurs, compte tenu des différences entre le périmètre des enveloppes budgétaires de « personnel », « fonctionnement » et « intervention » et celui des masses « personnel », « fonctionnement » et « intervention » en comptabilité générale, la comparaison s’avère délicate. Notamment, les taxes sur les salaires sont incluses dans l’enveloppe budgétaire de personnel alors qu’elles sont intégrées dans la masse fonctionnement en droits constatés. De même, la contribution à l’AFB et l’ONCFS comptabilisée dans les interventions en dépenses budgétaires apparaît en fonctionnement en comptabilité générale. Toutefois, les justificatifs des sous-exécutions des dépenses sont équivalents à ceux détaillés supra.
 
 <!-- p. 21 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les recettes totales (dont les reprises sur amortissements de 8,1 M€, contre 1,1 M€ prévus) sont, quant à elles, supérieures aux prévisions initiales, soit de 2,502 Md€ (contre 2,450 Md€ prévus). Cet écart s’explique principalement par des redevances perçues (2,200 Md€) supérieures aux prévisions (2,174 Md€) et des remboursements d’avances de 263,64 M€, contre 255,17 M€ prévus initialement. Ainsi, le résultat global de l’exercice 2019 (+100,39 M€) est excédentaire pour la neuvième année consécutive (contre -161,27 M€ prévus). Les résultats respectifs de chacune des agences de l’eau s'établissent comme suit :
 
@@ -359,7 +340,6 @@ Les recettes totales (dont les reprises sur amortissements de 8,1 M€, contre 1
 - Adour-Garonne : 55,84 M€ - Artois-Picardie : 111,55 M€ - Loire-Bretagne : 16,42 M€ - Rhin-Meuse : 28,38 M€ - Rhône-Méditerranée-Corse : 147,36 M€ - Seine-Normandie : 158,94 M€ Compte tenu des engagements réalisés au cours de cette première année de mise en œuvre du 11e programme et de ceux du 10e programme, particulièrement élevés des dernières années, le niveau de trésorerie supérieur à celui initialement prévu fin 2019 permettra de faire face aux crédits de paiement à venir et aux versements d’avances remboursables.
 
 <!-- p. 22 -->
-<!-- entete-page: Agences de l'eau -->
 
 En effet, les restes à payer fin 2019, à la fois issus des engagements du 11e programme (1 252,4 M€) et de ceux des programmes antérieurs (2 486,8 M€) s’élèvent à un total de l’ordre de 3 739,2 M€, indépendamment des restes à décaisser sur les avances remboursables de 240 M€ (52,1 M€ issus du 11e programme et 187,9 M€ des programmes antérieurs). Ainsi, ces restes à payer sur les engagements pluriannuels de l’ordre de 3,7 Md€ sont couverts à environ 25 % par le fonds de roulement. Les 3 tableaux (6,7 et 8) ci-après illustrent les données 2019 relatives aux recettes et dépenses budgétaires, aux décaissements et encaissements non budgétaires, et à la situation patrimoniale des 6 agences.
 
@@ -391,7 +371,6 @@ En effet, les restes à payer fin 2019, à la fois issus des engagements du 11e 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p023-t108 pages=23 -->
 - **Titre** : - TABLEAU 7 : Equilibre financier annuel (source : MTES/DGALN/DEB/ATAP2)
@@ -422,7 +401,6 @@ En effet, les restes à payer fin 2019, à la fois issus des engagements du 11e 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p024-t121 pages=24 -->
 - **Titre** : - TABLEAU 8 : Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
@@ -485,7 +463,6 @@ En effet, les restes à payer fin 2019, à la fois issus des engagements du 11e 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 3. LE BILAN D’ACTIVITE ET LES RESULTATS ATTEINTS EN 2019
 
@@ -513,7 +490,6 @@ En réponse aux orientations nationales, la stratégie de mise en œuvre de la p
 Le suivi de l’état des milieux aquatiques est mis en œuvre à travers les programmes de surveillance issus de la directive cadre européenne sur l’eau (DCE) de chaque bassin hydrographique et de la directive cadre stratégie pour le milieu marin (DCSMM). Ce sont des programmes collectifs de production de données émanant des services déconcentrés de l’État et des établissements publics. Les agences de l’eau sont producteurs de données sur l’eau et sur les milieux marins et gestionnaires de réseaux de surveillance de la qualité des eaux naturelles aux côtés de l’AFB (OFB à compter du 1er janvier 2020), établissement public chargé du pilotage et de la mise en œuvre des systèmes nationaux d’information sur l’eau, la biodiversité et les milieux marins, et des DREAL.
 
 <!-- p. 26 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les redevances et les mesures de rejets de pollution, à travers notamment la mise en place de l’auto surveillance sur les stations d’épuration et les réseaux d’assainissement, constituent une source d’informations à disposition de l’agence de l’eau. Ces données permettent d’évaluer les pressions sur les milieux aquatiques dues aux pollutions et aux prélèvements d’eau.
 
@@ -542,7 +518,6 @@ De manière synthétique, le bilan 2019 de leurs contrats d’objectifs et de pe
 -le démarrage dynamique des 11es programmes d’intervention 2019-2024 qui a très fortement mobilisé les équipes, notamment au travers du travail de pédagogie mis en œuvre auprès des partenaires pour expliciter les nouvelles priorités des modalités d’intervention ;
 
 <!-- p. 27 -->
-<!-- entete-page: Agences de l'eau -->
 
 -le lancement des travaux préparatoires à la révision des schémas directeurs d’aménagement des eaux (SDAGE) et des programmes de mesures (PDM), et particulièrement la formalisation des états des lieux, dans un contexte de tension croissante autour des enjeux relatifs à l’eau ; - la participation active à l’élaboration des mesures de la deuxième séquence des assises de l’eau et leur déclinaison dans les bassins (appels à projets, séminaires, …) ; - le travail technique engagé sur la refonte des redevances pour pollution domestique et modernisation des réseaux de collecte ; - la mise en œuvre du suivi du plafond annuel de redevances et du reversement du dépassement au budget général de l’Etat. En effet, l’abaissement du plafond de redevances affectées aux agences de l’eau, introduit par la loi de finances pour 2018 et effectif à compter de l’année d’activité 2019, a affecté la gestion des redevances par les services des agences. Il a notamment conduit à une diminution des taux appliqués à certaines redevances et ce afin d’éviter un dépassement trop important du plafond de recettes imposé aux agences de l’eau et par voie de conséquence, un reversement trop conséquent au budget général de l’Etat. Les agences de l’eau ont ainsi, au travers de la baisse des taux votée par leurs instances de bassin, contribué à l’objectif ; - l’aboutissement du déploiement de l’outil informatique nécessaire à la mise en œuvre réussie du suivi comptable conforme aux dispositions du décret relatif à la gestion budgétaire et comptable publique ; - la mobilisation forte dans la mise en œuvre du plan de mutualisations inter agences. Ainsi, en 2019, les chantiers de mutualisation ont pleinement débuté avec l'élaboration de mandats sur chaque thématique permettant de définir plus spécifiquement leur feuille de route. Le chantier le plus emblématique, car structurant pour l'ensemble des métiers des agences de l'eau, est celui de direction des systèmes d'information et des usages numériques commune aux six agences de l’eau. Ce chantier a fait l'objet d'une phase de préfiguration qui s'est achevée au printemps avec l'établissement d'un rapport de préfiguration. Ce rapport pose les jalons de la future structure et le détail du fonctionnement de la direction commune et les relations avec les différentes agences de l'eau ont progressivement été définis dans le courant de l'année 2019. 2019 a par ailleurs été une période d'intense communication en direction des agents pour préparer cette évolution organisationnelle. Par ailleurs, la rationalisation des achats des agences s’est accentuée en 2019, avec l’élaboration d’un état des lieux préalable à l'élaboration d'une politique achat commune et la professionnalisation des acheteurs publics. En ce qui concerne la surveillance, les agences ont préparé entre autres des marchés visant à mutualiser sur quatre bassins les pratiques et les marchés de surveillance de paramètres physico-chimiques, sur le biote poisson ; sur tous les bassins les activités d’audits de prestataires en charge des prélèvements et des analyses ; et sur trois bassins les pratiques et les marchés d’inventaire des poissons dans les estuaires de la façade atlantique, de la Manche et de la mer du Nord. Ces quelques exemples n'épuisent pas la liste des avancées des agences en terme de mutualisation mais en donnent quelques illustrations.
 
@@ -553,14 +528,12 @@ Concernant plus spécifiquement la mise en œuvre des politiques d’interventio
 À la suite de l’adoption en 2011 par la France de son premier plan national d’adaptation au changement climatique (PNACC), les sept bassins métropolitains se sont dotés de plans de bassin d’adaptation au changement climatique. Ces derniers mettent l’accent sur les enjeux liés à la baisse prévisible des débits des cours d’eau et de la recharge des nappes. Ils encouragent ainsi la sobriété des usages et le recours aux solutions fondées sur la nature, telles que l’aménagement des bassins versants et la restauration des zones humides - pour favoriser l’infiltration de l’eau et le ralentissement dynamique lors de crues - et la désimperméabilisation des territoires urbains denses - pour gérer la pluie à la source et lutter contre les îlots de chaleur urbains. La bonne prise en compte de l’adaptation au changement climatique est un enjeu majeur sur l’ensemble des bassins. Ainsi, c’est près de 53 % des subventions accordées dans le cadre des programmes d’interventions des agences de l’eau qui sont y consacrées.
 
 <!-- p. 28 -->
-<!-- entete-page: Agences de l'eau -->
 
 -Qualité et richesse des milieux aquatiques Les agences de l’eau accompagnent techniquement et financièrement des porteurs de projets qui souhaitent restaurer la fonctionnalité des milieux aquatiques. Le bon fonctionnement physique des cours d’eau permet de lutter contre les pollutions en augmentant leur capacité d’autoépuration – leur capacité à améliorer la qualité chimique et hydrobiologique de l’eau – et permet aussi de favoriser le bon développement de la faune et de la flore aquatiques ou riveraines. En ce sens, en 2019, les agences de l’eau ont participé à la restauration de 4113 km de cours d’eau, ce qui représente environ 5 fois la longueur du Rhône ou encore 6 fois celle de la Garonne. La restauration de milieux aquatiques passe également par la restauration de la continuité écologique des cours d’eau. De nombreux barrages ou seuils ont été construits par le passé et entraînent des effets néfastes sur la qualité de l’eau (ils conduisent à un ralentissement important des écoulements souvent synonyme de réchauffement de l’eau et de diminution de son oxygénation, de développement d’algues, diminuant également les capacités d’autoépuration des cours d’eau) mais aussi sur la biodiversité en empêchant la libre circulation des poissons notamment et donc en limitant l’accès aux habitats dont ils ont besoin pour accomplir leur cycle de vie. Ainsi, les agences de l’eau luttent pour la restauration de la continuité écologique en rendant franchissables certains ouvrages. En 2019, elles ont pu aider au franchissement de 353 ouvrages sur le territoire métropolitain. Les agences de l’eau portent également une attention particulière aux zones humides qui ont des fonctions essentielles pour le vivant dans sa globalité (hydrologiques pour recevoir, stocker et restituer l’eau, physiques et biogéochimiques, car ces milieux sont des filtres naturels et écologiques favorisant le développement d’un écosystème riche, tant pour la faune que pour la flore). En 2019, elles ont contribué à préserver 45 887 ha de zones humides (33 609 ha d’entretien, 10 730 ha de restauration et 1548 ha d’acquisition), ce qui correspond à l’équivalent de 65 553 terrains de football.
 
 -Réduction des pollutions domestiques La protection de l’environnement passe aussi par la prévention des pollutions. Pour reconquérir le bon état des masses d’eau, les agences de l’eau concentrent leurs efforts, dans les 11es programmes d’interventions, sur une réduction significative des pressions domestiques et le traitement des eaux usées et pluviales. En ce sens, les collectivités sont incitées, par les aides que les agences leurs octroient, à favoriser les actions de lutte contre les pollutions domestiques et pluviales par la construction, réhabilitation et aménagement de stations de traitement des eaux usées, par la création de réseau de transfert pour transférer une pollution collectée vers un ouvrage de traitement ou encore par la réhabilitation des réseaux de collecte des eaux usées et mise en séparatif des réseaux eaux pluviales/eaux usées. A titre d’exemple, les agences ont aidé 259 stations de traitement des eaux usées sur l’année 2019. Par ailleurs, pour préserver les usages, les agences financent aussi des projets permettant de limiter les rejets dans la nature. Ces travaux sont particulièrement nécessaires par temps de pluie, quand les eaux usées et pluviales chargées de polluants entrent dans les réseaux de collectes. Elles privilégient les techniques alternatives, dites vertes, et les travaux de désimperméabilisation ou renaturation des sols. En 2019, elles ont contribué à désimperméabiliser ou déraccorder du réseau public d’assainissement 185 ha, soit l’équivalent de 264 terrains de football.
 
 <!-- p. 29 -->
-<!-- entete-page: Agences de l'eau -->
 
 -Soutien aux territoires les plus fragiles Les agences de l’eau assurent une mission de solidarité avec les territoires ruraux dans le cadre de la solidarité urbain-rural. Les territoires ruraux sont confrontés à des difficultés spécifiques vis-à-vis de la gestion de l’eau. Les coûts d’infrastructure notamment en matière d’assainissement et d’eau potable sont plus élevés du fait de l’étalement de l’habitat, et inversement, leurs ressources financières sont généralement plus faibles. Dans ce cadre, les agences de l’eau octroient des aides spécifiques pour notamment la production de l’eau potable et la sécurisation de sa distribution ou encore pour le remplacement des canalisations en PVC relarguant du chlorure de vinyle monomère (qui est un agent cancérogène). En 2019, elles ont engagé près de 254 M€ sur le renouvellement des installations d’eau potable et d’assainissement auprès des collectivités situées en zones de revitalisation rurale. Cette solidarité entre les territoires urbains et ruraux s’illustre également par les contrats de progrès que les agences encouragent. Le contrat de progrès, mis en place à la suite des Assises de l’eau, est un outil de gestion et de protection des milieux aquatiques contractualisé entre l’agence et « des collectivités de taille moyenne qui disposent d’une capacité d’autofinancement réelle, mais qui font face à un retard d’investissement trop lourd », qui vise à améliorer et maintenir l’état écologique des cours d’eau, par la mise en œuvre d’actions ciblées. En 2019, 1 717 contrats de progrès ont été signés par les agences de l’eau.
 
@@ -573,7 +546,6 @@ Les 11èmes programmes confirment l’engagement des agences de l’eau en mati�
 Les agences de l’eau interviennent sur la réduction des pollutions diffuses agricoles en finançant des projets portés par des collectivités ou des usagers du monde agricole. Elles financent d’une part, des mesures individuelles aux exploitants agricoles (mesures agro-environnementales et climatiques (MAEC), aides à l’agriculture biologique, aides aux investissements, aides au conseil stratégique) – pour certaines qui rentrent dans le cadre du programme Ecophyto régional de 30 M€ qu’elles financent et d’autre part des mesures collectives (aides à l’animation, aides aux filières). Certaines agences financent également des mesures de lutte contre le ruissellement et l’érosion des sols. Ces aides ont vocation à convertir les agriculteurs vers des pratiques agricoles plus respectueuses de l’environnement, réduire l’utilisation d’intrants et se diriger vers une agriculture plus pérenne. En 2019, les agences ont engagé 142 M€ en faveur des aides individuelles octroyées aux agriculteurs (dont 125 M€ réalisé en 2019 pour l’agriculture biologique) ce qui dépasse l’objectif initial de 128,5 M€. L’effort consenti par les agences pour accompagner la transition écologique du monde agricole est très conséquent et s’accentue avec les 11èmes programmes.
 
 <!-- p. 30 -->
-<!-- entete-page: Agences de l'eau -->
 
 Les agences concentrent leurs actions sur les zones à enjeux prioritaires telles que les aires d’alimentation de captage d’eau potable, les zones nouvellement classées vulnérables ou encore les masses d’eau superficielles dégradées par l’impact des pratiques agricoles. En 2019, 926 captages dits « prioritaires » identifiés dans le SDAGE ont reçu un financement des agences de l’eau pour la mise en œuvre d’un plan d’action, soit 30 de plus que prévus par la cible.
 
@@ -584,12 +556,10 @@ Les agences concentrent leurs actions sur les zones à enjeux prioritaires telle
 Les agences de l’eau accompagnent des porteurs de projets afin de réduire ces pressions, notamment en limitant le rejet de polluants à la source (par le changement des pratiques agricoles ou la mise en place d’une gestion intégrée des eaux pluviales par exemple) pour éviter qu’ils se déversent dans les eaux littorales. Les agences de l’eau financent également des actions de surveillance des eaux littorales – au titre de la DCSMM, contribuant à accroitre la connaissance et favoriser les actions pertinentes de préservation à opérer.
 
 <!-- p. 31 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## TABLEAU 6 : Bilan des contrats d’objectifs 2019 des agences de l’eau (extraction de certains indicateurs)
 
 <!-- p. 33 -->
-<!-- entete-page: Agences de l'eau -->
 
 # Données propres à chaque agence
 
@@ -610,7 +580,6 @@ Le schéma directeur d’aménagement et de gestion des eaux (SDAGE) 2016-2021 a
 Les impacts attendus du changement climatique dans le grand sud-ouest de la France sur la quantité et la qualité de la ressource en eau, sur la biodiversité et les milieux aquatiques, sur les usages multiples sont inquiétants. En 2050, sur le bassin Adour-Garonne il est attendu une augmentation de la température de l’air de 2°C, une baisse des débits des rivières de -20 % à -40 % ou encore un déficit entre besoins et ressource en eau de surface de 1,2 milliard de m3.  Face à l’urgence climatique, le comité de bassin a voté son plan d’adaptation au changement climatique le 2 juillet 2018.
 
 <!-- p. 34 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le siège de l’Agence de l’eau Adour-Garonne est à Toulouse. L’agence compte quatre autres implantations dans le bassin : Bordeaux, Brive, Rodez et Pau. Le comité de bassin a créé 7 commissions territoriales (Adour, Charente, Côtier-littoral, Dordogne, Garonne, Lot, Tarn-Aveyron).
 
@@ -627,7 +596,6 @@ Les engagements relatifs aux interventions s’élèvent en 2019 à 247,1 M€ (
 - 109,5 M€ (contre 137 M€ prévus) dans le domaine 3 « mesures territoriales de gestion de l’eau et de la biodiversité », soit 12,5 % du 11e programme, et dont 38,7 M€ (contre 33 M€ prévus) pour la restauration et gestion des milieux, - 18,6 M€ (contre 16 M€ prévus) pour les primes à la performance épuratoire, soit 28,2 % des prévisions sur six ans ; Globalement, l’année 2019 se caractérise par un taux d’exécution à hauteur d’environ 14,6 %, du montant total des interventions programmées sur les 6 années du 11e programme 2019-2024 sachant que les écarts aux prévisions proviennent principalement de la construction initiale du budget avec une dotation supérieure à la moyenne annuelle du 11e programme la première année pour répondre progressivement aux demandes d’aides qui n’avaient pas pu être satisfaites en 2018 et tenir compte des besoins restant très importants en début de programme. En matière de lutte contre la pollution, les engagements ont été réalisés à hauteur de 87 % des prévisions rectifiées, en baisse par rapport à 2018. A souligner cependant que les engagements consacrés à l’assainissement domestique (Lignes Programme 11, 12 et 15) ont été exécutés à 99 % et répondent à la priorité 2019-2024 donnée à l’amélioration des performances des systèmes de traitement sur les secteurs prioritaires identifiés par les SDAGE et leurs programmes de mesures au regard des enjeux d’atteinte du bon état des masses d’eau pour la période 2019-2024. Toutefois, les aides relatives à la gestion des eaux pluviales (4,96 M€ contre 16 M€ prévus), aux activités économiques (11,8 M€ contre 14 M€ prévus) et à la lutte contre les pollutions d’origine agricole (31,9 M€ contre 39 M€ prévus) ont été sous-exécutées. Les interventions en faveur de la ressource en eau et de la restauration des milieux ont été réalisées à 94 % des prévisions rectifiées. A noter que désormais, les aides attribuées pour la gestion quantitative de 11,65 M€, prennent en compte la nouvelle instruction gouvernementale du 7 mai 2019 sur les projets de territoire pour la gestion de l’eau (PTGE) et atteignent 38 % des prévisions rectifiées. Cependant, les aides destinées à la protection de la ressource en eau (10,4 M€ contre 4 M€ prévus), réalisées à hauteur de 259 % des prévisions rectifiées du fait d’importants projets structurants, ont nécessité un abondement depuis la LP 21 à hauteur de 6,3 M€. En matière d’eau potable (17,9 M€ contre 16 M€ prévus), le taux d’exécution de 112 % répond activement à l’objectif des Assises de l’eau prévoyant que les captages prioritaires disposent d’un plan d’actions d’ici fin 2021. Les engagements relatifs à la restauration et la gestion des milieux, à hauteur de 38,7 M€ contre 33 M€ prévus, ont été réalisés à 117 % des prévisions rectifiées et poursuivent leur dynamique. A ces interventions sous forme de subventions ou sous maîtrise d’ouvrage agence, consommant des AE, s’ajoutent les aides octroyées sous forme d’avances remboursables d’un montant négligeable en 2019 (324 767 € tous domaines d’intervention confondus).
 
 <!-- p. 35 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 1-2/ Paiements relatifs aux interventions
 
@@ -638,22 +606,18 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 - une hausse de 28 % des moyens dédiés à la lutte contre la pollution par rapport à 2018 (soit +31,13 M€), principalement liée à la lutte contre la pollution agricole (+594 %) et la lutte contre la pollution des activités économiques (+20 %) ; l’exécution particulièrement élevée des CP dédiés à « lutte contre la pollution agricole » est la conséquence du mécanisme des conventions de mandat vis-à-vis de l’ASP. En effet, la consommation de CP effectuée en 2019 provient du rattrapage des exercices précédents, suite au traitement des restitutions décalées du fait de l’instruction tardive en 2017 et 2018 des dossiers d’aides (CAB et MAEC) par les DDT (absence d’outil) ; . un niveau global de dépenses dans le domaine de la ressource en eau et des milieux, exécutées à 98%, également en hausse (+2 %), liée notamment à une croissance significative des CP liés à la protection de la ressource (+20 %) et à la gestion quantitative (+16 %),suite aux appels à projets, avec une consommation de la LP 21 à hauteur de 71 %. Les tableaux 1, 2, 3 et 4 (ci-après) présentent la synthèse des engagements du 11e programme et des paiements relatifs au 11e programme et aux programmes antérieurs, ainsi que l’état des restes à payer et à décaisser sur le programme en cours et les programmes antérieurs.
 
 <!-- p. 36 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Adour-Garonne au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 37 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 2 : Equilibre financier pluriannuel (crédits de paiements) de l’agence de l’eau Adour-Garonne – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 38 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 3 : Suivi des engagements et des paiements relatifs au 11e programme en cours de l’agence de l’eau Adour-Garonne au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 39 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme de l’agence de l’eau Adour-Garonne au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -680,7 +644,6 @@ Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## SITUATION FINANCIERE 2-1/ Recettes
 
@@ -697,7 +660,6 @@ Les recettes globales s’élèvent à 287,4 M€ pour l’année 2019, soit un 
 Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 311,8 M€. Elles ont globalement été réalisées à 97 % des prévisions initiales, compte tenu du changement de méthode de comptabilisation de l’écrêtement figurant en CP dans le BI et en opérations non budgétaires dans le compte financier. L’enveloppe « intervention » à hauteur de 288,2 M€ en crédits de paiement a fait l’objet d’un exposé détaillé dans la partie précédente (Cf. 1-2/). S’agissant de l’enveloppe « personnel », exécutée à hauteur de 96,5 % en AE et 96 % en CP, elle atteint 18,24 M€ en CP en 2019, contre 19 M€ prévus et 17,9 M€ en 2018. A noter que les mesures d’accompagnement à la mobilité ont été exécutées à 48 %. Concernant l’enveloppe « fonctionnement », consommée à hauteur de 86,4 % en AE et 88,7 % en CP des budgets initiaux, après correction de la comptabilisation de l’écrêtement de 8,7 M€ dans cette enveloppe en BI, elle s’élève à 3,2 M€ en CP en 2019, contre 3,6 M€ prévus recalculé hors écrêtement. Malgré des dépenses inéluctables liées aux remboursements de déplacements des membres des instances plus importants les années d’élaboration de programme ou de SDAGE (+61 % en 2019), des frais de déplacement liés au personnel en hausse de 20% suite aux chantiers de mutualisation, on observe une diminution des postes formation, fournitures et maintenance du matériel informatique, renouvellement de licences. Enfin, le taux de réalisation de l’enveloppe « investissement » de 53,5 % en AE et 76,7 % en CP, traduit un niveau de CP en 2019 de 2,2 M€ en 2019, contre 2,8 M€ prévus. Cette sous-exécution est due en grande partie à la décision de revoir le projet dédié à la refonte et la modernisation de l’application de gestion des aides (SIGA), initialement prévu au BI 2019. En effet, dans le cadre d’une démarche mutualisée, les agences Adour Garonne, Artois Picardie et Seine Normandie, ont décidé de réorienter leur propre projet sur la base du progiciel retenu par l’agence Rhin Meuse. Rappelons ici que l’agence Adour Garonne est pilote du volet harmonisation des pratiques sur la gestion des aides. En complément des dépenses budgétaires présentées ci-dessus, les opérations non budgétaires suivantes font l’objet de décaissements :
 
 <!-- p. 41 -->
-<!-- entete-page: Agences de l'eau -->
 
 - les avances remboursables versées au titre des aides octroyées sous cette forme, d’un montant de 16,6 M€ (contre 16,2 M€ prévus initialement) ;
 
@@ -716,7 +678,6 @@ Ainsi, la variation de trésorerie fait l’objet d’un prélèvement de 0,7 M�
 Le prélèvement sur le fonds de roulement, quant à lui, s’établit à 6,3 M€ (contre 17,7 M€ prévus). Cet écart à la prévision traduit des recettes supérieures à ce qui était attendu et des dépenses moindres, comme cela a été exposé précédemment. Au 31 décembre 2019, le fonds de roulement s’élève à 145 M€, soit 5,4 mois de dépenses. Ce niveau de fonds de roulement encore conséquent (146,5 M€ fin 2018) doit être rapproché du niveau des restes à payer sur les engagements pris par l’agence en fin de 10e programme et de ceux de la première partie du 11e qui seront progressifs. Les restes à payer à la fin de l’exercice 2019 sont issus de l’exécution des autorisations d’engagement des années antérieures et de de celles de l’année en cours, déduction faite des crédits de paiement (CP) 2019. Ils sont de l’ordre de 530 M€ fin 2019. Aussi, il convient de rappeler qu’au cours des derniers exercices de fin de 10e programme, des engagements importants avaient été initiés, du fait de nombreux appels à projets lancés depuis 2016 et des moyens importants déployés en 2018, tels que la reprogrammation d’AE dans un contexte bien spécifique de dernière année du 10e programme. Le début du 11e programme s’inscrit dans la stratégie financière prévue avec des engagements moins importants en début de programme permettant la baisse du niveau global des restes à payer. En effet, en 2019, les restes à payer en avances et subventions diminuent de l’ordre de 12 % par rapport à ceux de 2018. Ainsi, le fonds de roulement restant stable permet de continuer d’assurer une couverture des restes à payer à un niveau atteignant 27 %, soit en hausse comparativement aux 24 % de 2018. En effet, il permettra de faire face non seulement à la montée en puissance des engagements présagés à compter du milieu de programme ainsi qu’à sa révision prévue à l’horizon 2021. Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et dépenses budgétaires, aux décaissements et encaissements non budgétaires, et à la situation patrimoniale de l’agence.
 
 <!-- p. 42 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p042-t099 pages=42 -->
 - **Titre** : - Autorisations budgétaires annuelles (source : MTES/DGALN/DEB/ATAP2)
@@ -773,12 +734,10 @@ Le prélèvement sur le fonds de roulement, quant à lui, s’établit à 6,3 M�
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## - Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 44 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## BILAN D’ACTIVITE ET RÉSULTATS ATTEINTS PAR L’AGENCE
 
@@ -799,7 +758,6 @@ Les aides de l’agence de l’eau Adour-Garonne ont contribué au taux de 50 % 
 -Réduction des pollutions domestiques L’agence de l’eau accompagne les collectivités en consacrant 35 % de ses aides en 2019 sur des investissements de dépollution des eaux usées domestiques. Sur cette même année, 16 stations de traitement des eaux usées ont été aidées.
 
 <!-- p. 45 -->
-<!-- entete-page: Agences de l'eau -->
 
 Par ailleurs, l’agence soutient les travaux qui visent à préserver les usages spécifiques de l’eau- eau potable, baignade, conchyliculture, pêche à pied.- qui ont un effet direct sur les pollutions en traitant et en limitant les rejets dans l’environnement. Dans ce cadre-là, l’Agence privilégie les techniques alternatives (telles que les noues par exemples) et les travaux de désimperméabilisation ou renaturation des sols. En 2019, 3,9 ha de surfaces ont été désimperméabilisées ou déraccordées du réseau public d’assainissement (proche de 5 ha prévu initialement). Cela correspond à la restauration de près de 7 terrains de football au total.
 
@@ -818,7 +776,6 @@ L’agence Adour-Garonne, qui souhaite adapter au mieux les pratiques agricoles 
 Le montant total des redevances encaissées par l’agence de l’eau Adour-Garonne s’élève en 2019 à 286,80 M€, en repli de -6,4 M€ par rapport aux redevances émises en 2018. Cette baisse résulte principalement d’une diminution des recettes issues des redevances pollution et collecte domestique (-15,6 M€). Elle est, néanmoins, compensée par une augmentation du rendement des redevances pour prélèvement sur la ressource en eau (+12,2 M€ par rapport à 2018) et pour pollutions diffuses (+7,9 M€) Les autres redevances apparaissent, quant à elles, stables ou en léger recul. Il convient également de souligner qu’une petite partie des redevances collectées par l’agence de l’eau Adour-Garonne a été reversée au budget général de l’Etat à hauteur de 8,8 M€  au titre du plafonnement des taxes affectées des agences de l’eau. Par ailleurs, le taux de redevables ayant recours à la télédéclaration s’élève à 89 % en 2019 ; un ratio conforme à la cible figurant dans le contrat d’objectif et de performance (COP) de l’agence de l’eau Adour-Garonne. Cette dernière continue également de conduire une politique ambitieuse en matière de contrôle fiscal. A titre d’exemple, 7,2 % du montant total des redevances encaissées ainsi que 15 % des dossiers instruits ont fait l’objet d’un contrôle fiscal en 2019. Ces deux chiffres sont supérieurs aux objectifs énoncés dans le COP de l’agence de l’eau.
 
 <!-- p. 46 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Pilotage de l’établissement et fonctions support
 
@@ -841,7 +798,6 @@ L’agence participe à l’ensemble de chantiers de mutualisation initiés en 2
 - le développement des accords de partenariat (ex. avec l’Agence française de développement). En matière de données, l’objectif est d’harmoniser les pratiques d’administration, de gestion des données et des référentiels au sein des agences de l’eau dans le contexte de définition à moyen terme (fin 2024) d’un système d’information mutualisé. Ce projet sur les données et les référentiels s’engage en étroite relation avec le projet de DSI unique, en donnant aux représentants des métiers la responsabilité de la réflexion sur la gestion future de leurs données et des référentiels dans le SI unique. En 2019, un état des lieux partagé sur les pratiques de surveillance, va permettre d’identifier par la suite des scénarios de convergence entre les bassins.
 
 <!-- p. 47 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 2. Agence de l’eau Artois-Picardie
 
@@ -866,7 +822,6 @@ Le comité de bassin Artois-Picardie s’appuie sur 3 commissions permanentes et
 Le siège de l’agence de l’eau est à Douai. L’agence comporte deux autres implantations à Boulogne et à Amiens.
 
 <!-- p. 48 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## MISE EN ŒUVRE DES DÉPENSES D’INTERVENTION A FIN 2019
 
@@ -893,7 +848,6 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 - 7,5 M€ (contre 9 M€ prévus) dans le domaine 1, - 37,7 M€ (contre 42,7 M€ prévus) dans le domaine 2, - 31,8 M€ (contre 31,6 M€ prévus) dans le domaine 3, dont 19,7 M€ (contre 13,9 M€ prévus) pour la restauration et gestion des milieux, - 18,5 M€ pour les primes à la performance épuratoire (contre 18,5 M€ prévus),
 
 <!-- p. 49 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 19,6 M€ pour la contribution à l’AFB et l’ONCFS (contre 20,9 M€ prévus), sont comptabilisées dans les interventions. Par ailleurs, ils se répartissent entre subventions (85,9 M€), interventions directes de l’agence (7,04 M€) et dépenses spécifiques liées aux redevances et aux interventions (2,59 M€). Les niveaux les plus élevés de paiements portent sur les destinations « Installations de traitement des eaux usées domestiques & assimilées - traitements » (12,30 M€), « Installations de traitement des eaux usées domestiques & assimilées – réseaux » (16,39 M€), ainsi que :
 
@@ -904,22 +858,18 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 - « Amélioration de la qualité du service d’eau potable » avec 8,32 M€ principalement dédiés à l’amélioration et la sécurisation de l’eau potable distribuée (6,65 M€) et les économies d’eau et la recherche de fuites (1,62 M€). A ces paiements relatifs aux subventions accordées et aux opérations sous maîtrise d’ouvrage agence, s’ajoutent les décaissements des aides octroyées sous la forme d’avances remboursables, à la fois au cours du 11e programme et des programmes antérieurs, à hauteur de 35,8 M€, tous domaines d’interventions confondus. Les tableaux 1, 2, 3 et 4 (ci-après) présentent la synthèse des engagements du 11e programme et des paiements relatifs au 11e programme et aux programmes antérieurs, ainsi que l’état des restes à payer et à décaisser sur le programme en cours et les programmes antérieurs.
 
 <!-- p. 50 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Artois-Picardie au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 51 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 2 : Equilibre financier pluriannuel (crédits de paiements) de l’agence de l’eau Artois-Picardie – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 52 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 3 : Suivi des engagements et des paiements relatifs au 11e programme en cours de l’agence de l’eau Artois-Picardie au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 53 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme de l’agence de l’eau Artois-Picardie au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -944,7 +894,6 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## SITUATION FINANCIERE 2-1/ Recettes
 
@@ -959,7 +908,6 @@ Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 130,
 - les aides sous forme d’avances versées (35,83 M€), - l’avance de trésorerie destinée à l’agence de l’Eau Rhône-Méditerranée Corse (10 M€), - le reversement de la redevance pour pollutions diffuses perçue pour le compte des autres agences (157,43 M€), - l’écrêtement des redevances (19,49 M€), - les opérations liées aux conventions de mandats pour la lutte contre la pollution d’origine agricole (8,67 M€).
 
 <!-- p. 55 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## 2-3/ Soutenabilité budgétaire
 
@@ -993,7 +941,6 @@ Au vu des recettes et dépenses budgétaires présentées ci-dessus, l’exercic
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p056-t111 pages=56 -->
 - **Titre** : - Equilibre financier annuel (source : MTES/DGALN/DEB/ATAP2)
@@ -1025,12 +972,10 @@ Au vu des recettes et dépenses budgétaires présentées ci-dessus, l’exercic
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## - Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 58 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## BILAN D’ACTIVITE ET RÉSULTATS ATTEINTS PAR L’AGENCE
 
@@ -1049,7 +994,6 @@ Les aides de l’agence de l’eau Artois-Picardie ont contribué à l’atteint
 -Qualité et richesse des milieux aquatiques . En 2019, l’agence a restauré plus de 53 km de cours d’eau, sur les 8 000 km de cours d’eau du bassin, en agissant sur la mise en défense des berges, en réalisant des aménagements favorables aux habitats piscicoles ou encore en luttant contre les espèces invasives. Elle a largement dépassé sa prévision initiale de 10 km de cours d’eau restaurés. Par ailleurs, elle a également agi sur la restauration de la continuité écologique en rendant franchissable 16 ouvrages placés en liste 2. L’agence intervient aussi dans le domaine des zones humides avec pour objectif de préserver la biodiversité et de maintenir sur ces territoires, des activités d’agriculture et d’élevage respectueuses de l’environnement. Ainsi, elle a participé à l’entretien et à la restauration de 5 294,9 ha de zones humides et a fait l’acquisition de 258,7 ha. Au total, 5 553 ha de zones humides ont été préservés pour un objectif initial de 4 550 ha.
 
 <!-- p. 59 -->
-<!-- entete-page: Agences de l'eau -->
 
 -Réduction des pollutions domestiques L’agence contribue aux actions des collectivités territoriales et des industriels, notamment en les soutenant techniquement et financièrement dans la création et l’amélioration de branchements sur le réseau d’assainissement ou encore dans le déraccordement de surfaces imperméabilisées. En 2019, près de 68 ha ont été désimperméabilisés ou déraccordés du réseau public d’assainissement, dont 28,3 ha au titre des collectivités et 39,6 ha au titre des industriels.
 
@@ -1074,7 +1018,6 @@ Elle agit également pour garantir une alimentation continue et sécurisée en e
 Le montant total des redevances encaissées par l’agence de l’eau Artois-Picardie est de 142,9 M€ en 2019, en baisse de 12,6 % (-20,6 M€) par rapport au total des redevances émises lors de l’année 2018. Cette diminution traduit notamment la baisse de la pression fiscale décidée par l’agence suite à la baisse du plafond des taxes affectées aux agences de l’eau. Un reversement d’environ 19,4 M€ au budget général de l’Etat a été fait en 2019 du fait du dépassement du plafond des taxes affectées. Plus en détail, le rendement des redevances pour pollution et collecte domestique ainsi que des redevances pour prélèvement sur la ressource en eau sont en recul, respectivement de -14,9 M€ et de -0,6 M€. Cette diminution est compensée par la forte augmentation, sur le bassin Artois-Picardie, du produit de la redevance pour pollutions diffuses qui a été multiplié par 2,5, passant de 10,8 M€ en 2018 à 25,5 M€ en 2019 du fait de l’anticipation, par les redevables, de la hausse à venir de la taxe. Le produit des redevances fondées sur des usages divers de la ressource (redevance pour obstacle sur cours d’eau, protection du milieu aquatique et stockage en période d’étiage) s’élève en 2019 sur le bassin Artois-Picardie à 0,79 M€. Par ailleurs, le recours à la télédéclaration continue d’augmenter au sein du bassin Artois-Picardie. Elle concerne en 2019 93,42 % des redevables. Ce ratio est supérieur aux préconisations figurant dans le COP de l’agence de l’eau Artois-Picardie. S’agissant des contrôles fiscaux, ils ont porté en 2019 sur 17,69 % du montant total des redevances perçues et 15,10 % du total des redevables et ont ainsi rempli les exigences mentionnées dans le contrat d’objectif et de performance de l’agence de l’eau.
 
 <!-- p. 60 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Pilotage de l’établissement et fonctions support
 
@@ -1097,7 +1040,6 @@ En matière de fonctions juridiques, l’objectif est d’harmoniser les pratiqu
 - élaborer des outils juridiques communs aux 6 agences.
 
 <!-- p. 61 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 3. Agence de l’eau Loire-Bretagne
 
@@ -1124,7 +1066,6 @@ Le siège de l’agence de l’eau est à Orléans. L’agence a cinq délégati
 Le niveau total des engagements 2019 de l’agence s’élève à 350,9 M€, contre 488,7 M€ en 2018, en baisse de 28 %. Soulignons ici qu’après des années 2016 à 2018 marquées par une nette reprise des aides suite à la révision à mi-parcours du 10e programme destinée à dynamiser les engagements par des taux de subvention plus élevés, l’année 2019 retrouve un rythme d’engagement en correspondance avec le niveau de recettes, la trésorerie disponible et la nécessaire maîtrise des restes à payer. Le taux global d’engagement des interventions de cette première année du 11e programme fin 2019 atteint 94,5 % par rapport au budget rectificatif effectué en cours d’année. S’agissant d’une première année de programmation, ce résultat est satisfaisant du fait d’un démarrage timide en début d’année en raison de la transition entre les deux programmes, accompagnée d’une période de communication des nouvelles modalités auprès des maîtres d’ouvrage, matérialisée par les « Rencontres de l’eau » réalisées dans les six régions en mars 2019, et d’une accélération sensible dès la deuxième moitié de l’année.
 
 <!-- p. 62 -->
-<!-- entete-page: Agences de l'eau -->
 
 Globalement les taux de réalisation de cette première année de 11e programme se répartissent de la manière suivante en fonction des domaines d’intervention :
 
@@ -1145,7 +1086,6 @@ La montée en puissance des aides octroyées pour la restauration et la gestion 
 Par ailleurs, 23 dossiers pour environ 0,4 M€ d’aides ont été retenus dans le cadre de l’appel à projets pour l’accompagnement des « Plans Nationaux d’Actions sur les espèces menacées (PNA) » dans le cadre des aides en faveur de la biodiversité. De plus, les aides relatives à la gestion quantitative de la ressource demeurent en 2019 à un niveau stable de 12,9 M€ engagés. Toutefois, l’engagement de tranches de travaux de réserves de substitution prévus dans le contrat territorial de gestion quantitative (CTGQ) de la Sèvre-Niortaise ne s’est pas concrétisé compte tenu des difficultés à faire aboutir les dossiers soumis à de multiples contentieux. Cette situation explique le faible montant engagé sur cette thématique.
 
 <!-- p. 63 -->
-<!-- entete-page: Agences de l'eau -->
 
 Enfin, les engagements dans le domaine de l’eau potable à hauteur de 10,23 M€, sont au niveau de l’enveloppe dédiée à cette ligne qui ne constitue pas un axe prioritaire des interventions des agences de l’eau pour les 11es programmes. Les opérations accompagnées concernent majoritairement la sécurisation de l’alimentation en eau et le remplacement de conduite en PVC relarguant du chlorure de vinyle monomère.
 
@@ -1168,27 +1108,22 @@ Le niveau global des paiements des interventions, constitués à la fois des ver
 - Enfin, les dépenses liées aux missions sont en baisse de l’ordre de 2 M€ de 2018 à 2019 du fait de l’optimisation des dépenses sur les marchés de surveillance sous maîtrise d’ouvrage agence et des économies réalisées suite aux orientations du 11e programme (notamment la division par deux du coût du soutien aux réseaux départementaux de surveillance des masses d’eau). Les actions de mutualisations inter agences devraient permettre de poursuivre dans cette voie de maîtrise des dépenses liées aux missions.
 
 <!-- p. 64 -->
-<!-- entete-page: Agences de l'eau -->
 
 A noter que l’agence de l’eau Loire-Bretagne ne verse pas de primes à la performance épuratoire. Il convient également de préciser que la maquette financière du 11e programme de l’agence ne prévoit pas de dotation sous forme d’avance remboursables à l’exception d’1 M€ par année à titre conservatoire en vue d’éventuelles attributions d’aides d’urgence (remboursable en un an). Seules des avances octroyées au cours du 10e programme ont fait l’objet de décaissements non budgétaires en 2019 à hauteur de 12,3 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Loire-Bretagne au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 66 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 2 : Equilibre financier pluriannuel (crédits de paiements) de l’agence de l’eau Loire-Bretagne – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 67 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 3 : Suivi des engagements et des paiements relatifs au 11e programme en cours de l’agence de l’eau Loire-Bretagne au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 68 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme de l’agence de l’eau Loire-Bretagne au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -1213,7 +1148,6 @@ A noter que l’agence de l’eau Loire-Bretagne ne verse pas de primes à la pe
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## SITUATION FINANCIERE
 
@@ -1242,7 +1176,6 @@ S’agissant de l’enveloppe « personnel », exécutée à hauteur de 98,5 % e
 - des avances versées à l’ASP ;
 
 <!-- p. 70 -->
-<!-- entete-page: Agences de l'eau -->
 
 - du reversement de suite au dépassement du plafond des taxes affectées au budget général de l’Etat de 16,9 M€. 2-3/ Soutenabilité budgétaire
 
@@ -1286,7 +1219,6 @@ Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p071-t129 pages=71 -->
 - **Titre** : - Equilibre financier annuel (source : MTES/DGALN/DEB/ATAP2)
@@ -1316,12 +1248,10 @@ Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## - Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 73 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## BILAN D’ACTIVITE ET RÉSULTATS ATTEINTS PAR L’AGENCE
 
@@ -1344,7 +1274,6 @@ Les aides de l’agence de l’eau Loire-Bretagne contribuent à l’atteinte du
 -Soutien aux territoires les plus fragiles En 2019, 44,1 M€ ont été engagés sur le renouvellement des installations d’eau potable et d’assainissement auprès des collectivités situées en zone de revitalisation rurale (ZRR) (soit 11 M€ de plus que prévu). De plus, 228 contrats de progrès ont été signés auprès de collectivités de taille moyenne faisant l’objet d’un retard d’investissement.
 
 <!-- p. 74 -->
-<!-- entete-page: Agences de l'eau -->
 
 -Réduction des pollutions industrielles L’agence propose des solutions de financement aux entreprises pour réduire, par un traitement ou par une technologie propre, les pollutions dues aux micropolluants. Par exemple, pour diminuer les pollutions organiques et bactériologiques, le 11ᵉ programme prévoit des aides bonifiées aux 80 établissements industriels identifiés prioritaires. En 2019, 6 M€ d’euros d’aides ont été allouées pour réduire les pollutions, soit 31% des crédits prévus, et 95 opérations ont été menées.
 
@@ -1363,7 +1292,6 @@ Par ailleurs, l’agence de l’eau incite les collectivités et les activités 
 Pour l’année 2019, le total des redevances encaissées par l’agence de l’eau Loire-Bretagne s’élève à 349,9 M€, en diminution de 10,6 M€ (-3%) par rapport au total des redevances émises lors de l’année 2018. Cette baisse découle essentiellement de la baisse de la pression fiscale faisant suite à la baisse du plafond des taxes affectées. Plus en détail, les redevances encaissées en 2019 pour pollution et collecte domestiques s’élèvent respectivement à 254,1 M€ et 67,5 M€. Elles apparaissent en très légère augmentation par rapport à 2018 (+0,8 M€ pour les redevances pour pollution et collecte domestique et +0,6 M€ pour les redevances pour prélèvement sur la ressource en eau). Les redevances pour pollutions diffuses (+4,5 M€) et pour autres usages de la ressource en eau (+2,2 M€) connaissent, quant à elles, une hausse plus prononcée, comparativement à l’année 2018. Par ailleurs, 92 % des redevables de l’agence de l’eau Loire-Bretagne ont eu recours en 2019 à la télédéclaration ; chiffre supérieur à la valeur cible fixée dans le COP de l’agence de l’eau. Enfin, 258 redevables ont vu leur déclaration, communiquées au titre des années d’activité 2017 et 2018, faire l’objet d’un contrôle en 2019.
 
 <!-- p. 75 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Pilotage de l’établissement et fonctions support
 
@@ -1380,7 +1308,6 @@ L’agence participe à l’ensemble de chantiers de mutualisation initiés en 2
 - Les données : un état des lieux partagé sur les pratiques de surveillance, va permettre d’identifier par la suite des scénarios de convergence entre les bassins.
 
 <!-- p. 76 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 4. Agence de l’eau Rhin-Meuse
 
@@ -1411,7 +1338,6 @@ Le siège de l’agence de l’eau Rhin Meuse est près de Metz.
 Les engagements relatifs aux interventions s’élèvent en 2019 à 137,7 M€ (contre 144,4 M€ prévus), soit un taux d’exécution de 95 % des prévisions initiales. Ils atteignaient 152,1 M€ en 2018, comparaison à relativiser néanmoins entre une dernière année de programme et une première année de programme. Soulignons ici que l’année 2019 a été marquée par une forte mobilisation de l’agence et de ses interlocuteurs dans le déploiement des nouvelles politiques d’aides portées par le 11e programme. Les interventions d’un montant global d’AE de 121,2 M€ (hors contributions à l’AFB et l’ONCFS de 16,5 M€), se répartissent ainsi de la manière suivante :
 
 <!-- p. 77 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 9,6 M€ (12,1 M€ prévus) dans le domaine 1 « actions de connaissance, de planification et de gouvernance », soit 14,7 % des dotations totales prévues sur 6 ans ;
 
@@ -1430,7 +1356,6 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 - 7,8 M€ (contre 11,9 M€ prévus) dans le domaine 1, - 48,9 M€ (contre 42,9 M€ prévus) dans le domaine 2, - 41,2 M€ (contre 59 M€ prévus) dans le domaine 3, dont 17,5 M€ (contre 21,5 M€ prévus) pour la restauration et gestion des milieux, - 14,1 M€ pour les primes à la performance épuratoire (14 M€ prévus),
 
 <!-- p. 78 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 16,5 M€ pour la contribution à l’AFB et l’ONCFS (16,5 M€ prévus), sont comptabilisées dans les interventions. L’exécution en-deçà des prévisions s’explique principalement par :
 
@@ -1439,22 +1364,18 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 - les redditions de comptes spécifiques aux conventions de mandat auprès de l’ASP n’ont pas été transmises, les CP n’ont donc pas pu être consommés. Il convient toutefois de souligner que suite à la transmission de la balance générale des comptes au 15 décembre par l’ASP, des charges à payer ont pu être comptabilisées au titre de l’exercice 2019 pour un montant de 10,7 M€. Les crédits de paiement « budgétaires » seront quant à eux consommés sur l’exercice 2020. A ces paiements relatifs aux subventions accordées et aux opérations sous maîtrise d’ouvrage agence, s’ajoutent les décaissements des aides octroyées sous la forme d’avances remboursables, à la fois au cours du 11e programme et des programmes antérieurs, d’un montant négligeable de 241 235 €, tous domaines d’intervention confondus. Les tableaux 1, 2, 3 et 4 (ci-après) présentent la synthèse des engagements du 11e programme et des paiements relatifs au 11e programme et aux programmes antérieurs, ainsi que l’état des restes à payer et à décaisser sur le programme en cours et les programmes antérieurs.
 
 <!-- p. 79 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhin-Meuse au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 80 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 2 : Equilibre financier pluriannuel (crédits de paiements) de l’agence de l’eau Rhin-Meuse – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 81 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 3 : Suivi des engagements et des paiements relatifs au 11e programme en cours de l’agence de l’eau Rhin-Meuse au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 82 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme de l’agence de l’eau Rhin-Meuse au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -1481,7 +1402,6 @@ Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## SITUATION FINANCIERE 2-1/ Recettes
 
@@ -1510,7 +1430,6 @@ Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 145,
 Au vu du niveau des recettes et dépenses budgétaires présentées précédemment, le solde budgétaire excédentaire de l’année 2019 se situe à hauteur de 10,8 M€, contre un solde déficitaire prévu initialement de 6 M€.
 
 <!-- p. 84 -->
-<!-- entete-page: Agences de l'eau -->
 
 La situation patrimoniale, tenant compte des charges (y compris les dotations aux amortissements et provisions et les charges à payer pour l’ASP de 10,7 M€), à hauteur de 157,6 M€ et des produits (intégrant les redevances émises pour un montant de 160,3 M€), d’un total de 163,8 M€, présente un bénéfice comptable de 6,2 M€, contre un déficit prévu de 4 M€. La capacité d’autofinancement atteint 7,4 M€ pour investir ou accorder des avances remboursables aux bénéficiaires d’aides. Après prise en considération des ressources (retours d’avances) et des emplois (dépenses d’investissement et versements d’avances remboursables), la variation du fonds de roulement est en augmentation de 17,3 M€. Le niveau du fonds de roulement fin 2019 s’établit ainsi à 49,7 M€, soit 3,8 mois de dépenses. La variation de trésorerie, quant à elle, après prise en compte de l’excédent budgétaire et des financements et besoins, constitue un abondement de 17,7 M€, contre 5,7 M€ prévus. Ainsi, le niveau de trésorerie atteint 28,37 M€ à la fin de l’année 2019. Les restes à payer s’élèvent eux à 242 M€ fin 2019, et demeurent relativement stables. Cette stabilisation est le résultat des dialogues devenus réguliers avec les bénéficiaires dont les restes à payer sont supérieurs à 0,8 M€. Ces échanges avec les services techniques et administratifs permettent de balayer l’ensemble des opérations en cours, d’accélérer certains paiements et de clôturer des dossiers. En outre, les plans de suivi de la caducité et de la prescription quadriennale des conventions d’aides permettent également de mieux maitriser le stock des restes à payer ainsi que leur qualité. Ces RAP sont couverts à hauteur d’environ 20,5 % par le fonds de roulement de l’établissement. Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et dépenses budgétaires, aux décaissements et encaissements non budgétaires, et à la situation patrimoniale de l’agence.
 
@@ -1542,7 +1461,6 @@ La situation patrimoniale, tenant compte des charges (y compris les dotations au
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p085-t108 pages=85 -->
 - **Titre** : - Equilibre financier annuel (source : MTES/DGALN/DEB/ATAP2)
@@ -1572,12 +1490,10 @@ La situation patrimoniale, tenant compte des charges (y compris les dotations au
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## - Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 87 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## BILAN D’ACTIVITE ET RÉSULTATS ATTEINTS PAR L’AGENCE
 
@@ -1600,7 +1516,6 @@ Cette dynamique est également portée à travers les différents appels à proj
 -Réduction des pollutions domestiques Les investissements des collectivités en faveur de la réduction des pollutions domestiques n’ont pas faibli en 2019, et 42 stations de traitement des eaux usées ont été aidées.
 
 <!-- p. 88 -->
-<!-- entete-page: Agences de l'eau -->
 
 De plus, en 2019, près de 27 ha ont été désimperméabilisées ou déraccordées du réseau public d’assainissement, alors que l’objectif initial était de 4,5 ha. L’agence contribue ainsi fortement à développer la « ville perméable » qui s’appuie sur une gestion intégrée de l’eau de pluie dans les projets d’aménagement urbain de toute taille.
 
@@ -1621,7 +1536,6 @@ Le montant total des redevances encaissées par l’agence de l’eau Rhin-Meuse
 L’agence de l’eau s’adapte au contexte d’évolution de ses missions et de son environnement selon les orientations définies dans son projet d’établissement « AERM 2022 » visant à définir un nouvel équilibre des missions/moyens/organisation, notamment dans ses nouvelles directions des achats et du patrimoine, direction de la connaissance, de la planification, du programme et des politiques d’intervention et de la direction des aides et de l’action territoriale
 
 <!-- p. 89 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le plafond d’emploi de l’agence pour 2019, 171,3 ETPT a été respecté avec une exécution à 167,3 ETPT.
 
@@ -1634,7 +1548,6 @@ L’objectif du groupe en charge de la communication est de renforcer la visibil
 L’expertise technique est une compétence stratégique des agences qui garantit notamment un rôle de conseil auprès de leurs interlocuteurs mais également d’expertise forte dans le cadre de la planification de la gestion de l’eau. La mutualisation permet une veille sur les évolutions, le renforcement d’une expertise les sujets à enjeux, au profit des politiques et des orientations et prospectives nationales nécessaire face aux défis à venir.
 
 <!-- p. 90 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 5. Agence de l’eau Rhône-Méditerranée Corse
 
@@ -1663,7 +1576,6 @@ Le siège de l’agence de l’eau est à Lyon, et l’agence dispose de délég
 Les engagements relatifs aux interventions s’élèvent en 2019 à 442,2 M€ (contre 519 M€ prévus), soit un taux d’exécution de 85,2 % des prévisions initiales. Cette première année de mise en œuvre du 11e programme se traduit par des engagements relativement modestes, en matière d’interventions, ce qui est relativement habituel pour une première année de programme. Sur cette année, l’agence a passé beaucoup de temps à présenter et expliquer auprès de ses interlocuteurs les priorités d’intervention beaucoup plus sélectives, et à négocier et finaliser un nombre significatif de contrats qui se concrétiseront par des opérations durant les prochaines années. Aussi, la comparaison à l’année 2018 (589,6 M€), qui montre une forte baisse s’avère délicate. En effet, les prévisions de la première année de 11e programme (430 M€ pour les subventions et primes) sont en deçà des engagements de 2018 (509,8 M€) et un sous engagement des aides aux interventions (355,1 M€ sur les subventions et primes), principalement sur les domaines de la lutte contre les pollutions et de la gestion des milieux est observé. Les interventions d’un montant global d’AE de 369,54 M€ (hors contributions à l’AFB et l’ONCFS d’un montant de 72,62 M€), se répartissent donc de la manière suivante :
 
 <!-- p. 91 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 34,5 M€ (35,3 M€ prévus) dans le domaine 1 « actions de connaissance, de planification et de gouvernance », soit 16,2 % des dotations totales prévues sur 6 ans ;
 
@@ -1684,7 +1596,6 @@ Enfin, concernant les primes, la sous-consommation s’explique en partie par l�
 Les paiements des interventions, constitués à la fois des versements relatifs aux aides des programmes en cours et antérieurs, atteignent 460,2 M€ (contre 539,9 M€ prévus), soit un taux d’exécution de 85,2 % en 2019. Les crédits de paiements spécifiques aux interventions, également inférieurs à la prévision, sont répartis selon les domaines comme suit :
 
 <!-- p. 92 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 30,2 M€ (contre 36,4 M€ prévus) dans le domaine 1, - 134,4 M€ (contre 164,6 M€ prévus) dans le domaine 2, - 158,4 M€ (contre 196,4 M€ prévus) dans le domaine 3, dont 52 M€ (contre 70 M€ prévus) pour la restauration et gestion des milieux, - 64,6 M€ pour les primes à la performance épuratoire (contre 70 M€ prévus), - 72,6 M€ pour la contribution à l’AFB et l’ONCFS (contre 72,5 M€ prévus), sont comptabilisées dans les interventions. Cette sous-consommation relativement importante traduit 3 éléments principaux :
 
@@ -1703,22 +1614,18 @@ Les paiements des interventions, constitués à la fois des versements relatifs 
 - enfin la particularité de la méthode de gestion des paiements dans le cadre des conventions de mandat. Ainsi, en 2019, les CP prévus pour la reddition des comptes étaient de 53,7 M€. Or, les CP de reddition de comptes comptabilisés en 2019 sont de 32,2 M€. L’écart de 21,5 M€ vient donc peser sur la consommation des CP, qui ne peut avoir lieu qu’une fois que l’ASP a fourni les justificatifs des acomptes versés, destinés en majorité aux aides agricoles dans le cadre des plans de développement rural (PDRR). A ces paiements liés aux subventions accordées et aux opérations sous maîtrise d’ouvrage agence, s’ajoutent les décaissements relatifs aux aides octroyées sous la forme d’avances remboursables, au cours du 11e programme et des programmes antérieurs, d’un montant de 3,7 M€, tous domaines d’intervention confondus. Les tableaux 1, 2, 3 et 4 (ci-après) présentent la synthèse des engagements du 11e programme et des paiements relatifs au 11e programme et aux programmes antérieurs, ainsi que l’état des restes à payer et à décaisser sur le programme en cours et les programmes antérieurs.
 
 <!-- p. 93 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Rhône-Méditerranée-Corse au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 94 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 2 : Equilibre financier pluriannuel (crédits de paiements) de l’agence de l’eau Rhône-Méditerranée-Corse – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 95 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 3 : Suivi des engagements et des paiements relatifs au 11e programme en cours de l’agence de l’eau Rhône-Méditerranée-Corse au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 96 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme de l’agence de l’eau Rhône-Méditerranée-Corse au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -1745,7 +1652,6 @@ Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## SITUATION FINANCIERE
 
@@ -1762,7 +1668,6 @@ Les recettes globales s’élèvent à 537,1 M€ pour l’année 2019, soit un 
 Les dépenses budgétaires totales (CP) de l’année 2019 s’élèvent à 501 M€. Elles ont globalement été réalisées à 85,5 % des prévisions initiales. L’enveloppe « intervention » à hauteur de 460,2 M€ en crédits de paiement a fait l’objet d’un exposé détaillé dans la partie précédente (Cf. 1-2/). S’agissant de l’enveloppe « personnel », exécutée à hauteur de 98,7 % en AE et en CP, elle atteint 25,9 M€ en CP en 2019, contre 124,5 M€ prévus et 122,6 M€ en 2018. A noter que les prévisions initiales de la masse salariale, lors de l’élaboration du budget, ont été établies sans connaissance précise des plafonds d’emploi, donc avec des incertitudes relatives à ces derniers mais aussi au GVT (glissement vieillissement technicité) et à l’impact sur le budget du nombre de fonctionnaires présents dans les effectifs de l’agence. Par ailleurs, l’année 2019 est caractérisée, en termes de masse salariale, par des mesures contribuant à son accroissement, comme un vieillissement régulier des agents qui accentue l’effet du GVT, la hausse plus importante que prévue de la pension civile (cotisation retraite des personnels fonctionnaires) et de celle des indemnités transport et de la cotisation pôle emploi, alors que d’autres favorisent sa diminution comme la baisse des effectifs pour atteindre le plafond d’emploi fixé par la tutelle, la défection d’un apprenti et les difficultés de recrutement qui n’ont pas permis d’atteindre l’objectif initial de recrutement Concernant l’enveloppe « fonctionnement », consommée à hauteur de 69,8 % en AE et 68,9 % en CP du budget initial, elle s’élève à 10,7 M€ en CP en 2019, contre 15,6 M€ prévus initialement et 16,9 M€ en 2018. L’écart à la prévision s’explique principalement par les charges de régularisation essentiellement constituées de remboursements de redevances suite à des réductions ou des annulations de redevances sur exercices antérieurs, difficilement estimables et maîtrisables, inférieures aux prévisions de 4,3 M€. En effet, l’impact de ces reversements, aléatoires de par leur nature, peut être considérable sur l’enveloppe fonctionnement, notamment avec la loi NOTRe, qui induit des changements de redevables et donc des remboursements de redevances. Enfin, le taux de réalisation de l’enveloppe « investissement » de 66,9 % en AE et 63,6 % en CP par rapport au budget rectificatif, traduit un niveau de CP de 4,1 M€ en 2019, contre 6,5 M€ prévus au BR et 2,5 M€ en 2018. Cette sous-exécution concerne principalement les investissements immobiliers. En effet, elle est la conséquence du retard des travaux lancés en 2019 dans les locaux de la délégation de Marseille (acquis en 2018 et payés en 2019), en raison de la découverte, en cours d’exécution de la prestation, d’une nouvelle zone d’amiante qui a nécessité des travaux supplémentaires, ayant induit le report du lancement des 4 autres lots de travaux De plus, des difficultés administratives, incombant au titulaire du lot désamiantage, ont également retardé le paiement des travaux prévu en 2019. En complément des dépenses budgétaires présentées ci-dessus, les opérations non budgétaires suivantes font l’objet de décaissements :
 
 <!-- p. 98 -->
-<!-- entete-page: Agences de l'eau -->
 
 - les avances remboursables versée à hauteur de 3,7 M€ en forte baisse par rapport à 2018 (15,2 €) et inférieures aux prévisions de 10 M€. Cette sous consommation est due à des décisions d’attribution d’avances remboursables légèrement plus faibles que prévues mais surtout du fait de leur engagement à près de 80 % lors de la dernière commission des aides de décembre 2019. Ces versements étant effectués en totalité lors du démarrage de l’opération, le délai n’a pas permis de réaliser ces décaissements en fin d’année.
 
@@ -1777,7 +1682,6 @@ Au vu des recettes budgétaires supérieures aux prévisions mais également des
 - d’une très forte sous consommation des CP, principalement sur l’enveloppe intervention. Le résultat comptable de l’exercice est un bénéfice de 46,1 M€. La capacité d’autofinancement s’élève à 45,8 M€, et s’avère très supérieure aux prévisions (de -78 M€ au BR), du fait notamment des décaissements nettement inférieurs aux prévisions. L’apport au fonds de roulement atteint ainsi, après prise en compte des ressources et des emplois, 70,7 M€. Le niveau de fonds de roulement fin 2019 est de 266,7 M€ (contre 133,7 M€ prévus), soit environ 6 mois de dépenses, à comparer aux prévisions 2019 de 133,7 M€. Le niveau final des restes à payer (RAP) au 31 décembre 2019 est de 1 039 M€ (dont 759,1 M€ au titre des programmes antérieurs), en baisse de 82 M€ par rapport aux RAP fin 2018. En effet, au cours de l’année 2019, les crédits de paiement ont été supérieurs aux engagements de l’année, ce qui a diminué le niveau des RAP de 19,7 M€ et des dégagements ont été réalisés à hauteur de 62,3 M€. Ces dégagements correspondent aux soldes d’autorisations d’engagement qui n’ont pas consommé de crédits de paiement, donc non utilisées et ainsi annulées. Il convient donc ici de souligner qu’en complément des aides traditionnellement soldées en retrait du montant initial, l’agence a engagé un travail considérable de solde des opérations engagées, soit soldées en l’état des versements déjà effectués ou en retrait sur le 9e programme, soit achevées, mais dont la convention avait été soldée techniquement et non comptablement. Les dégagements 2019 sur les aides sont ainsi les plus forts constatés de la dernière décennie. Ce résultat montre une démarche de bonne de gestion des restes à payer de l’établissement. Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et dépenses budgétaires, aux décaissements et encaissements non budgétaires, et à la situation patrimoniale de l’agence.
 
 <!-- p. 99 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p099-t099 pages=99 -->
 - **Titre** : - Autorisations budgétaires annuelles (source : MTES/DGALN/DEB/ATAP2)
@@ -1836,12 +1740,10 @@ Au vu des recettes budgétaires supérieures aux prévisions mais également des
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## - Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 101 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## BILAN D’ACTIVITE ET RÉSULTATS ATTEINTS PAR L’AGENCE
 
@@ -1862,7 +1764,6 @@ Les résultats inscrits ci-dessous le sont à titre d’illustration et ne refl�
 -Soutien aux territoires les plus fragiles En 2019, le montant engagé par l’agence de l’eau Rhône-méditerranée-Corse pour les collectivités en ZRR s’est élevé à 43,7 M€. Elle a subventionné environ 300 opérations. On peut également noter que l’agence a aidé 140 contrats de progrès au sein de son bassin.
 
 <!-- p. 102 -->
-<!-- entete-page: Agences de l'eau -->
 
 -Réduction des pollutions industrielles En 2019, l’agence a accordée 14,3 M€ d’aides pour la lutte contre les pollutions industrielles pour 159 opérations. Elle a par ailleurs préparé en 2019 la mise en place d’opérations sectorielles à large échelle sélectionnées grâce à un appel à initiative et a signé pour la poursuite d’opérations multisectorielles à une échelle locale.
 
@@ -1883,7 +1784,6 @@ Dans une démarche d’amélioration en continu confirmée par le maintien en 20
 En 2019, l’agence a saturé son plafond d’emplois avec une exécution de 331,8 ETPT.
 
 <!-- p. 103 -->
-<!-- entete-page: Agences de l'eau -->
 
 En 2019, dans le cadre de l’adaptation des agents à leurs missions, 4,74 journées par agent ont été consacrées à la formation, ce qui illustre particulièrement l’engagement de l’AERMC, la moyenne de l’ensemble des agences étant de 3,6 journées par agent.
 
@@ -1892,7 +1792,6 @@ En outre, l’agence participe à l’ensemble de chantiers de mutualisation ini
 A terme, l’intégralité du processus de paie et de gestion administrative sera prise en charge par l’agence sur site et un correspondant paie et gestion administrative assumera des fonctions de proximité dans chacune des agences. Durant l’année 2019, une étude a dressé un état des lieux des pratiques de saisie de la paie afin d’identifier les convergences et les divergences entre agences. Ce travail doit aboutir à la définition d’une procédure de paie cible a été testée par un site pilote en 2020.
 
 <!-- p. 104 -->
-<!-- entete-page: Agences de l'eau -->
 
 # 6. Agence de l’eau Seine-Normandie
 
@@ -1913,7 +1812,6 @@ Le changement climatique devrait augmenter de 2°C l’eau de surface, réduire 
 Le siège de l’agence de l’eau est à Nanterre, et l’agence dispose d’implantations également à Sens, Châlons-en-Champagne, Compiègne, Rouen, Hérouville-Saint-Clair (Caen). La mission littorale auparavant située à Honfleur a été transférée depuis 2017 à Hérouville-Saint-Clair.
 
 <!-- p. 105 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## MISE EN ŒUVRE DES DEPENSES D’INTERVENTION A FIN 2019
 
@@ -1934,27 +1832,22 @@ Les paiements des interventions, quant à eux, constitués des versements relati
 - 28,9 M€ (contre 35,9 M€ prévus) dans le domaine 1, - 238,3 M€ (contre 256,9 M€ prévus) dans le domaine 2, - 150,8 M€ (contre 178,8 M€ prévus) dans le domaine 3, dont 59,7 M€ (contre 51,2 M€ prévus) pour la restauration et gestion des milieux, - 77,8 M€ pour les primes à la performance épuratoire (contre 89,3 M€ prévus),
 
 <!-- p. 106 -->
-<!-- entete-page: Agences de l'eau -->
 
 - 106,4 M€ pour la contribution à l’AFB et l’ONCFS (contre 120,1 M€ prévus), sont comptabilisées dans les interventions. Les crédits de paiement de subventions ont été consommés à hauteur de 405,13 M€ du fait notamment qu’une partie des projets prévus pour être réalisés fin 2019 ne l’a pas été. De plus, après analyse des années d’engagement des conventions ayant donné lieu à des paiements en 2019, l’effet de la fin du 10e programme apparaît. En effet, des dossiers ont été engagés sans avoir le degré de maturité nécessaire pour donner lieu à paiement dès l’année suivante, s’écartant ainsi des clefs de paiement utilisées pour établir les prévisions de décaissements. Ce phénomène explique le faible taux de paiement en 2019 des conventions engagées en 2018 et pour lesquelles seulement 43 % des montants engagés ont été payés au bout de deux ans. Toutefois, il convient de noter le bon niveau des paiements des aides en matière agricole, au titre desquelles l’agence a versé 30 M€ à l’ASP en 2019, ainsi que dans le domaine de la gestion des milieux (eau potable : 54,8 M€ contre 30,2 M€ prévus, restauration et gestion des milieux : 59,7 M€ contre 51,2 M€). A ces paiements relatifs aux subventions accordées et aux opérations sous maîtrise d’ouvrage agence, s’ajoutent les décaissements des aides octroyées sous la forme d’avances remboursables, au cours des 11e et programmes antérieurs, à hauteur de 109,5 M€, tous domaines d’intervention confondus, en diminution de 30 M€ par rapport aux versements 2018. Le volume des avances versées reste inférieur au niveau prévu du fait notamment que le dynamisme des opérations aidées concerne plus particulièrement la lutte contre les pollutions diffuses, la protection des captages et les milieux aquatiques, thématiques qui ne bénéficient pas d’avances. En effet, les aides attribuées, à la fois sous forme de subventions et d’avances, sont destinées aux stations d’épuration, réseaux d’assainissement et à la gestion des eaux pluviales, et sont en retrait. Les tableaux 1, 2, 3 et 4 (ci-après) présentent la synthèse des engagements du 11e programme et des paiements relatifs au 11e programme et aux programmes antérieurs, ainsi que l’état des restes à payer et à décaisser sur le programme en cours et les programmes antérieurs.
 
 <!-- p. 107 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 1 : Suivi du plafond pluriannuel des dépenses (autorisations d’engagement) de l’agence de l’eau Seine-Normandie au titre des 11e programmes d’intervention – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 108 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 2 : Equilibre financier pluriannuel (crédits de paiements) de l’agence de l’eau Seine-Normandie – Réalisations 2019_Prévisions 2020-2024 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 109 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 3 : Suivi des engagements et des paiements relatifs au 11e programme en cours de l’agence de l’eau Seine-Normandie au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
 <!-- p. 110 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme de l’agence de l’eau Seine-Normandie au 31 décembre 2019 (en euros) (source : MTES/DGALN/DEB/ATAP2)
 
@@ -1981,7 +1874,6 @@ Tableau 4 : Synthèse des paiements des programmes antérieurs au 11e programme 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## SITUATION FINANCIERE 2-1/ Recettes
 
@@ -1998,7 +1890,6 @@ Ces niveaux d’exécution aboutissent à la constitution d’un solde budgétai
 111
 
 <!-- p. 112 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le résultat comptable est de 64 M€, et l’apport au fonds de roulement s’établit alors à 99 M€, après prise en compte des emplois (investissements et versements d’avances) et des ressources (retours d’avances). Ainsi, le fonds de roulement atteint 262,7 M€ fin 2019, soit 4 mois de dépenses. Le cumul des décalages entre engagements et paiements, précédemment exposé qui conduit au niveau de trésorerie élevé fin 2019, contribue également à l’encours important des restes à payer, liés pour l’essentiel aux subventions, de l’ordre de 1 Md€, tous programmes confondus. Plus de la moitié proviennent du 10e programme d’intervention et 30 M€ des programmes antérieurs. Les restes à payer spécifiques aux conventions avec l’Agence de services et de paiement (ASP) s’élèvent à 120,6 M€. Notons que les restes à payer hors interventions représentent 34 M€. Un plan d’apurement des restes à payer est en cours afin de traiter notamment les plus anciennes conventions, qui ne donneront probablement pas lieu aux paiements attendus, et de parvenir ainsi à une meilleure estimation des restes à payer effectifs de l’agence. Au regard des décaissements mensuels réalisés par l’agence, de l’ordre de 54,5 M€ toutes enveloppes confondues (personnel, fonctionnement, investissement, interventions), le niveau de trésorerie fin 2019 représente 2,9 mois d’activité. Notons enfin que l’agence devra, à l’horizon d’un ou deux ans, faire face à une dépense majeure (de l’ordre de 50 M€) pour l’acquisition d’un immeuble destiné à loger son siège et sa direction territoriale Seine francilienne, avant de pouvoir bénéficier du produit de la vente de son immeuble actuel de Nanterre. Les 3 tableaux ci-après illustrent les données 2019 relatives aux recettes et dépenses budgétaires, aux décaissements et encaissements non budgétaires, et à la situation patrimoniale de l’agence.
 
@@ -2032,7 +1923,6 @@ Le résultat comptable est de 64 M€, et l’apport au fonds de roulement s’�
 112
 
 <!-- p. 113 -->
-<!-- entete-page: Agences de l'eau -->
 
 <!-- tableau id=p113-t143 pages=113 -->
 - **Titre** : - Equilibre financier annuel (source : MTES/DGALN/DEB/ATAP2)
@@ -2068,14 +1958,12 @@ Le résultat comptable est de 64 M€, et l’apport au fonds de roulement s’�
 113
 
 <!-- p. 114 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## - Agrégats financiers issus de la situation patrimoniale (source : MTES/DGALN/DEB/ATAP2)
 
 114
 
 <!-- p. 115 -->
-<!-- entete-page: Agences de l'eau -->
 
 ## BILAN D’ACTIVITE ET RÉSULTATS ATTEINTS PAR L’AGENCE
 
@@ -2102,7 +1990,6 @@ En 2019, 603 km de cours d’eau ont été restauré et 93 ouvrages en liste 2 o
 115
 
 <!-- p. 116 -->
-<!-- entete-page: Agences de l'eau -->
 
 Des entreprises s’engagent auprès de l’Agence à réduire leur impact sur l’environnement, et c’est notamment le cas de la SNCF. Un contrat de partenariat « Eau et Climat » a été signé pour 5 ans et permettra à la SNCF de travailler avec l’agence afin de réduire ses activités pouvant impacter les milieux aquatiques et humides. Dans le cadre du chantier de régénération caténaire, elle a par exemple préservé et restauré une zone humide sur le site de Brétigny notamment.
 
@@ -2125,7 +2012,6 @@ L’agence de l’eau s’adapte au contexte d’évolution de ses missions et d
 116
 
 <!-- p. 117 -->
-<!-- entete-page: Agences de l'eau -->
 
 Le plafond d’emploi de l’agence pour 2019, fixé à 392,8 ETPT, a été respecté avec une exécution à 382,1 ETPT.
 

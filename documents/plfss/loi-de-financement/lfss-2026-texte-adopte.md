@@ -47,7 +47,6 @@ Assemblée nationale : 1re lecture : 1907, 1999, 2057 et 2049. Commission mixte 
 Sénat : 1re lecture : 122, 131, 126 et T.A. 23 (2025-2026). Commission mixte paritaire : 162 et 163 (2025-2026). Nouvelle lecture : 193, 205 et T. 28 (2025-2026). .............................................................................................................................................
 
 <!-- p. 3 -->
-<!-- entete-page: – 3 – -->
 
 # Article liminaire
 
@@ -88,7 +87,6 @@ Au titre de l’année 2025, sont rectifiés :
 ;
 
 <!-- p. 4 -->
-<!-- entete-page: – 4 – -->
 
 <!-- tableau id=p004-t161 pages=4 -->
 - **Titre** : 2° Les prévisions de recettes, les prévisions de dépenses et le tableau d’équilibre des organismes concourant au financement des régimes obligatoires de base de sécurité sociale ainsi qu’il suit :
@@ -123,7 +121,6 @@ Au titre de l’année 2025, sont rectifiés :
 <!-- /tableau -->
 
 <!-- p. 5 -->
-<!-- entete-page: – 5 – -->
 
 # Article 3
 
@@ -150,7 +147,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 « Art. L. 115-10. – Les organismes de recouvrement mentionnés aux articles L. 213-1 et L. 752-1 du présent code et à l’article L. 723-3 du code rural et de la pêche maritime communiquent au président du tribunal de commerce ou au président du tribunal judiciaire compétent, sans que s’y oppose le secret professionnel, le montant des créances dues par un cotisant dépassant un plafond.
 
 <!-- p. 6 -->
-<!-- entete-page: – 6 – -->
 
 « Un décret fixe les modalités d’application du présent article, notamment la périodicité de cette communication ainsi que le montant mentionné au premier alinéa. » ;
 
@@ -181,7 +177,6 @@ III. – Le code rural et de la pêche maritime est ainsi modifié :
 2° À l’article L. 725-6, la référence : « L. 725-5 » est remplacée par la référence : « L. 725-3-2 ».
 
 <!-- p. 7 -->
-<!-- entete-page: – 7 – -->
 
 IV. – Du 1er janvier 2026 au 31 décembre 2028, les directeurs des organismes des régimes de base de sécurité sociale chargés du recouvrement peuvent donner mandat au directeur départemental ou régional des finances publiques qui préside une commission de créanciers publics pour prendre, inscrire, gérer et réaliser les sûretés et les garanties accordées par les débiteurs dont cette commission examine la situation.
 
@@ -206,7 +201,6 @@ II. – Après l’article L. 724-7-2 du code rural et de la pêche maritime, il
 I. – La sous-section 2 de la section 5 du chapitre III du titre II du livre Ier du code de commerce est ainsi modifiée :
 
 <!-- p. 8 -->
-<!-- entete-page: – 8 – -->
 
 1° À l’article L. 123-49-1, après le mot : « maritime, », sont insérés les mots : « à l’exception de celles mentionnées à l’article L. 123-49-3 du présent code, » et les mots : « même code » sont remplacés par les mots : « code rural et de la pêche maritime » ;
 
@@ -235,7 +229,6 @@ b) Sont ajoutés des 1° et 2° ainsi rédigés :
 « Art. L. 123-49-3. – Les inscriptions d’informations et les dépôts de pièces au registre national des entreprises sollicités à l’occasion de demandes d’immatriculation, d’inscriptions modificatives et de radiations sont validés, pour les entreprises mentionnées au 6° de l’article L. 123-36, par la direction générale des finances publiques lorsque ces entreprises répondent cumulativement aux critères suivants :
 
 <!-- p. 9 -->
-<!-- entete-page: – 9 – -->
 
 « 1° Elles n’emploient pas de personne affiliée à un régime de sécurité sociale en France ;
 
@@ -268,7 +261,6 @@ b) Le dernier alinéa est ainsi modifié :
 - les trois dernières phrases sont ainsi rédigées : « Une commission professionnelle peut être saisie par le demandeur dont l’affiliation a été refusée. Cette commission comprend des représentants des artistes auteurs de chacune des branches professionnelles, désignés par le conseil d’administration de l’association mentionné à l’article L. 382-2. Elle donne un avis sur l’affiliation du demandeur. » ;
 
 <!-- p. 10 -->
-<!-- entete-page: – 10 – -->
 
 2° L’article L. 382-2 est ainsi modifié :
 
@@ -293,7 +285,6 @@ a) Le premier alinéa est remplacé par huit alinéas ainsi rédigés :
 b) Au second alinéa, les mots : « de chaque organisme agréé » sont supprimés ;
 
 <!-- p. 11 -->
-<!-- entete-page: – 11 – -->
 
 3° L’article L. 382-3-2 est ainsi modifié :
 
@@ -322,7 +313,6 @@ II. – Le IV de l’article 23 de la loi n° 2017-1836 du 30 décembre 2017 de 
 3° L’avant-dernière occurrence du mot : « du » est remplacée par le mot : « le » ;
 
 <!-- p. 12 -->
-<!-- entete-page: – 12 – -->
 
 4° Est ajoutée une phrase ainsi rédigée : « Le présent article est applicable à l’ensemble des cotisations dues ainsi qu’aux droits et obligations afférents, y compris ceux qui se rapportent à des périodes antérieures au 1er janvier 2019. »
 
@@ -343,7 +333,6 @@ I. – L’article L. 722-7-1 du code rural et de la pêche maritime, dans sa r�
 II. – La perte de recettes pour les organismes de sécurité sociale résultant du I est compensée, à due concurrence, par la majoration de l’accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
 
 <!-- p. 13 -->
-<!-- entete-page: – 13 – -->
 
 # Article 10
 
@@ -370,7 +359,6 @@ La section 1 bis du chapitre Ier du titre IV du livre II du code de la sécurit�
 « Art. L. 241-3-3. – Les entreprises d’au moins trois cents salariés mentionnées à l’article L. 2242-2-1 du code du travail sont soumises à un malus sur les cotisations à la charge de l’employeur dues au titre de l’assurance vieillesse et de l’assurance veuvage en l’absence de négociation sur l’emploi, le travail et l’amélioration des conditions de travail des salariés expérimentés ou, à défaut d’accord, d’un plan d’action annuel destiné à favoriser l’emploi des salariés expérimentés.
 
 <!-- p. 14 -->
-<!-- entete-page: – 14 – -->
 
 « Le malus est déterminé par voie réglementaire, en fonction des efforts constatés dans l’entreprise en faveur de l’emploi des seniors ainsi que des motifs de sa défaillance, sur la base de critères clairs. »
 
@@ -409,7 +397,6 @@ b) Le IV est ainsi rétabli :
 « 4° Les produits mentionnés au 3° du même II ;
 
 <!-- p. 15 -->
-<!-- entete-page: – 15 – -->
 
 « 5° Les produits, rentes viagères et rentes d’épargne mentionnés au 4° du même II. »
 
@@ -434,7 +421,6 @@ Le V du même article L. 862-4 et le premier alinéa de l’article L. 862-5 du 
 II. – Le produit de la contribution prévue au I du présent article est affecté à la branche mentionnée au 1° de l’article L. 200-2 du code de la sécurité sociale.
 
 <!-- p. 16 -->
-<!-- entete-page: – 16 – -->
 
 III. – Le présent article entre en vigueur le 1er janvier 2026.
 
@@ -459,7 +445,6 @@ II. – La perte de recettes pour les organismes de sécurité sociale résultan
 I. – À titre expérimental, jusqu’au 31 décembre 2028, par dérogation au I de l’article L. 731-15 du code rural et de la pêche maritime, les chefs d’exploitation ou d’entreprise agricole peuvent opter pour que leurs cotisations et contributions sociales soient calculées sur la base d’une estimation de leurs revenus professionnels de l’année en cours, sous réserve d’une régularisation fondée sur les revenus professionnels définitifs constatés dans les conditions prévues à l’article L. 136-4 du code de la sécurité sociale et à l’article L. 731-14 du code rural et de la pêche maritime.
 
 <!-- p. 17 -->
-<!-- entete-page: – 17 – -->
 
 II. – Un décret définit les conditions de mise en œuvre de l’expérimentation prévue au I du présent article. Il détermine notamment le délai dans lequel les chefs d’exploitation ou d’entreprise agricole doivent formuler l’option mentionnée au même I avant sa prise d’effet, la durée minimale de validité de cette option ainsi que les conditions de sa reconduction et de sa dénonciation.
 
@@ -488,7 +473,6 @@ b) Le second alinéa est complété par les mots : « du présent code » ;
 II. – À la fin du C du IV de l’article 93 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025, les mots : « entre le lendemain de la promulgation de la présente loi et le 31 décembre 2027 » sont remplacés par les mots : « à compter du lendemain de la promulgation de la présente loi ».
 
 <!-- p. 18 -->
-<!-- entete-page: – 18 – -->
 
 III. – Le I s’applique aux dispositions, aux cessions, aux conversions ou aux mises en location réalisées à compter du 15 février 2025.
 
@@ -517,7 +501,6 @@ II. – Le b du 1° du I entre en vigueur à la date de l’entrée en vigueur d
 III. – La perte de recettes pour les organismes de sécurité sociale résultant du 2° du I et du II est compensée, à due concurrence, par la création d’une taxe additionnelle à l’accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
 
 <!-- p. 19 -->
-<!-- entete-page: – 19 – -->
 
 # Article 19
 
@@ -542,7 +525,6 @@ I. – Au premier alinéa du I de l’article L. 241-18-1 du code de la sécurit
 II. – Le I est applicable aux revenus d’activité versés au titre des périodes d’emploi courant à compter du 1er janvier 2026.
 
 <!-- p. 20 -->
-<!-- entete-page: – 20 – -->
 
 # Article 22
 
@@ -569,7 +551,6 @@ b) À l’avant-dernier alinéa, les mots : « relevant du dispositif mentionné
 B. – Le VIII de l’article L. 241-13 est ainsi rétabli :
 
 <!-- p. 21 -->
-<!-- entete-page: – 21 – -->
 
 « VIII. – Le présent article est applicable à Mayotte sous réserve des adaptations suivantes :
 
@@ -594,7 +575,6 @@ D. – L’article L. 752-3-2 est complété par un VIII ainsi rédigé :
 III. – L’article 28-7 de l’ordonnance n° 96-1122 du 20 décembre 1996 relative à l’amélioration de la santé publique, à l’assurance maladie, maternité, invalidité, décès et autonomie, au financement de la sécurité sociale à Mayotte et à la caisse de sécurité sociale de Mayotte est abrogé.
 
 <!-- p. 22 -->
-<!-- entete-page: – 22 – -->
 
 IV. – Le maintien des réductions proportionnelles des taux des cotisations d’assurance maladie et d’allocations familiales applicables sur les rémunérations au titre desquelles l’employeur bénéficie de l’exonération prévue à l’article L. 752-3-2 du code de la sécurité sociale s’applique à Mayotte sous réserve des adaptations suivantes :
 
@@ -617,7 +597,6 @@ VI. – La perte de recettes pour les organismes de sécurité sociale résultan
 À l’article L. 731-14-1 A du code rural et de la pêche maritime, après la référence : « L. 731-14 », sont insérés les mots : « du présent code et à l’article L. 136-4 du code de la sécurité sociale » et, après la référence : « L. 722-1 », sont insérés les mots : « du présent code ».
 
 <!-- p. 23 -->
-<!-- entete-page: – 23 – -->
 
 # Article 25
 
@@ -648,7 +627,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 1° À la seconde phrase des articles L. 138-4 et L. 245-5-1 A et à la seconde phrase du premier alinéa de l’article L. 245-5-5, la date : « 1er mars » est remplacée par la date : « 1er octobre » ;
 
 <!-- p. 24 -->
-<!-- entete-page: – 24 – -->
 
 2° L’article L. 138-10 est ainsi modifié :
 
@@ -677,7 +655,6 @@ c) Le premier alinéa du III est ainsi rédigé :
 d) Les IV à X sont remplacés par vingt-trois alinéas ainsi rédigés :
 
 <!-- p. 25 -->
-<!-- entete-page: – 25 – -->
 
 « D. – Le chiffre d’affaires servant d’assiette à la contribution de base s’entend déduction faite des remises mentionnées à l’article L. 138-9 accordées par les entreprises ainsi que des ventes ou reventes à destination de l’étranger, à l’exclusion de toutes autres remises mentionnées aux articles L. 162-16-5-1-1, L. 162-16-5-1-2, L. 162-16-5-2, L. 162-17-5, L. 162-18, L. 162-18-1, L. 162-18-2 et L. 162-22-7-1 et à l’article 62 de la loi n° 2021-1754 du 23 décembre 2021 de financement de la sécurité sociale pour 2022.
 
@@ -698,7 +675,6 @@ d) Les IV à X sont remplacés par vingt-trois alinéas ainsi rédigés :
 « 3° Celles bénéficiant d’une autorisation ou d’un cadre de prescription compassionnelle prévus aux articles L. 5121-12 et L. 5121-12-1 du code de la santé publique et de la prise en charge correspondante ;
 
 <!-- p. 26 -->
-<!-- entete-page: – 26 – -->
 
 « 4° Celles bénéficiant d’une prise en charge au titre de l’article L. 162-16-5-1-2 du présent code ;
 
@@ -717,7 +693,6 @@ d) Les IV à X sont remplacés par vingt-trois alinéas ainsi rédigés :
 « E. – Le montant total dû par chaque entreprise au titre de la contribution supplémentaire et de la contribution prévue aux articles L. 138-10 à L. 138-16 ne peut excéder 10 % de son chiffre d’affaires en France métropolitaine, en Guadeloupe, en Guyane, en Martinique, à La Réunion, à Saint-Barthélemy et à Saint-Martin, au cours de l’année civile considérée, au titre des spécialités mentionnées au A du présent III, sans exclusion de celles mentionnées au B, après déduction des remises mentionnées aux articles L. 162-16-5-1-1, L. 162-16-5-1-2, L. 162-16-5-2, L. 162-17-5, L. 162-18, L. 162-18-1, L. 162-18-2 et L. 162-22-7-1 et à l’article 62 de la loi n° 2021-1754 du 23 décembre 2021 précitée, à l’exclusion de toutes autres remises mentionnées à l’article L. 138-9 du présent code.
 
 <!-- p. 27 -->
-<!-- entete-page: – 27 – -->
 
 « F. – Les entreprises redevables de la contribution supplémentaire qui, en application des articles L. 162-16-4, L. 162-16-4-1, L. 162-16-5 et L. 162-16-6, ont conclu avec le Comité économique des produits de santé une convention en cours de validité au 31 décembre de l’année civile au titre de laquelle la contribution supplémentaire est due et conforme aux modalités définies par un accord conclu, le cas échéant, en application du premier alinéa de l’article L. 162-17-4 peuvent reverser la totalité du montant de cette contribution supplémentaire dont ils sont redevables sous la forme d’une remise.
 
@@ -728,7 +703,6 @@ d) Les IV à X sont remplacés par vingt-trois alinéas ainsi rédigés :
 « V. – A. – En cas de déclarations des contributions de base, additionnelle et supplémentaire manifestement erronées, l’organisme chargé du recouvrement des contributions fixe, en vue d’une taxation d’office, les chiffres d’affaires retenus pour le calcul de ces contributions par tous moyens, notamment en fonction des versements effectués au titre des exercices antérieurs ou des bases de données disponibles, notamment les données de remboursement de l’assurance maladie ou toute autre base de données.
 
 <!-- p. 28 -->
-<!-- entete-page: – 28 – -->
 
 « B. – Lorsque les déclarations des contributions de base, additionnelle et supplémentaire n’ont pas été produites dans les délais prescrits ou ont donné lieu à la taxation d’office prévue au A du présent V, l’organisme chargé du recouvrement des contributions met une majoration forfaitaire à la charge de l’entreprise redevable. Pour chaque contribution due, la majoration forfaitaire est égale à 0,05 % du chiffre d’affaires hors taxes retenu pour le calcul des contributions de base, additionnelles et supplémentaires et, dans le cas d’un retard de déclaration, par période de quinze jours de retard. Les majorations forfaitaires peuvent être cumulatives, sans pouvoir être inférieures à 50 000 euros ni supérieures à 100 000 euros.
 
@@ -745,7 +719,6 @@ III. – L’article L. 5121-18 du code de la santé publique est ainsi modifié
 IV. – Sous réserve des décisions de justice passées en force de chose jugée, sont validés les montants de la contribution mentionnée à l’article L. 138-10 du code de la sécurité sociale notifiés aux entreprises qui en sont redevables pour les années 2021 à 2024 par les organismes chargés de leur recouvrement en application du II de l’article L. 138-15 du même code, en tant qu’ils seraient contestés sur le fondement des décisions prises en application des articles L. 138-10 et L. 138-11 dudit code pour apprécier le dépassement du seuil de déclenchement de la contribution et pour fixer son assiette, aux motifs tirés, d’une part, de l’intégration des remises mentionnées à l’article L. 138-9 du même code dans le chiffre d’affaires pris en compte pour le calcul de la contribution par les entreprises redevables et, d’autre part, de l’absence de déduction de l’assiette de la contribution lorsque la différence entre le chiffre d’affaires d’une entreprise et le montant de ces remises à l’exclusion de toutes autres remises mentionnées au même article L. 138-9, est négative.
 
 <!-- p. 29 -->
-<!-- entete-page: – 29 – -->
 
 V. – Sous réserve des décisions de justice passées en force de chose jugée, sont validés les montants de la contribution mentionnée à l’article L. 245-6 du code de la sécurité sociale dus par les entreprises qui en sont redevables pour les années 2014 à 2024, en tant qu’ils seraient contestés sur le fondement de la prise en compte du chiffre d’affaires incluant l’ensemble des remises versées par les laboratoires, à l’exclusion des remises mentionnées à l’article L. 138-9 du même code.
 
@@ -766,7 +739,6 @@ XII. – La perte de recettes pour les organismes de sécurité sociale résulta
 XIII. – La perte de recettes pour les organismes de sécurité sociale résultant de l’exclusion des spécialités de référence dont le prix est inférieur à un seuil de l’assiette de la contribution supplémentaire est compensée à due concurrence par la majoration de l’accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
 
 <!-- p. 30 -->
-<!-- entete-page: – 30 – -->
 
 # Article 29
 
@@ -787,7 +759,6 @@ Après l’article L. 138-10 du code de la sécurité sociale, il est inséré u
 « V. – Le produit de la taxe est affecté à la Caisse nationale de l’assurance maladie et inscrit en recettes du régime général. »
 
 <!-- p. 31 -->
-<!-- entete-page: – 31 – -->
 
 # Article 30
 
@@ -818,7 +789,6 @@ I. – Le II de l’article L. 138-12 du code de la sécurité sociale, dans sa 
 2° Il est ajouté un 3° ainsi rédigé :
 
 <!-- p. 32 -->
-<!-- entete-page: – 32 – -->
 
 « 3° À concurrence de 20 %, en fonction du lieu de production des médicaments que l’entreprise exploite, importe ou distribue au sein du montant total remboursé par l’assurance maladie défini au même I.
 
@@ -855,7 +825,6 @@ b) Le III est ainsi modifié :
 - au début, sont ajoutés deux alinéas ainsi rédigés :
 
 <!-- p. 33 -->
-<!-- entete-page: – 33 – -->
 
 « III. – Les remises conventionnelles prévues aux I et II sont versées par les entreprises de manière provisionnelle, à parts égales, chaque trimestre de l’année civile au titre de laquelle elles sont dues, pour un montant cumulé représentant 95 % du montant dû aux organismes mentionnés à l’article L. 213-1 au titre de l’antépénultième année civile.
 
@@ -880,7 +849,6 @@ A. – Pour les remises dues au titre de l’année 2025, la somme des versement
 1° De 75 % le 1er juin 2026 ;
 
 <!-- p. 34 -->
-<!-- entete-page: – 34 – -->
 
 2° De 25 % le 1er septembre 2026.
 
@@ -909,7 +877,6 @@ Après le I de l’article 1613 bis du code général des impôts, il est insér
 L’article L. 137-27 du code de la sécurité sociale est ainsi modifié :
 
 <!-- p. 35 -->
-<!-- entete-page: – 35 – -->
 
 1° Après le 2°, il est inséré un alinéa ainsi rédigé :
 
@@ -938,7 +905,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 « II. – A. – Le plafond mentionné au I du présent article est porté à 40 % du prix fabricant hors taxes :
 
 <!-- p. 36 -->
-<!-- entete-page: – 36 – -->
 
 « 1° Pour les spécialités génériques définies au a du 5° de l’article L. 5121-1 du code de la santé publique et pour les spécialités de référence définies au même a dont le prix de vente au public est identique à celui des autres spécialités du groupe générique auquel elles appartiennent ;
 
@@ -961,7 +927,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 « Toutefois, les plafonds prévus au présent article ne s’appliquent pas pendant la durée de validité d’un accord de bonnes pratiques commerciales, agréé par le ministre chargé de la sécurité sociale, conclu entre les organisations représentatives des établissements de vente en gros de spécialités pharmaceutiques et celles des pharmaciens d’officine. »
 
 <!-- p. 37 -->
-<!-- entete-page: – 37 – -->
 
 II. – Le I entre en vigueur le 1er janvier 2026. Il est applicable aux contrats de fourniture de spécialités pharmaceutiques remboursables conclus ou renouvelés après cette date et, s’agissant des contrats en cours d’exécution, à l’expiration d’un délai de trois mois à compter de la date de leur prise d’effet.
 
@@ -986,7 +951,6 @@ a) Le 1° est ainsi modifié :
 - à la fin du deuxième alinéa, le taux : « 63,25 % » est remplacé par le taux : « 58,35 % » ;
 
 <!-- p. 38 -->
-<!-- entete-page: – 38 – -->
 
 - à la fin de l’avant-dernier alinéa, le taux : « 20,93 % » est remplacé par le taux : « 24,77 % » ;
 
@@ -1025,7 +989,6 @@ f) Le 5° est remplacé par des 5° et 5° bis ainsi rédigés :
 « b) À la branche mentionnée au 1° du même article L. 200-2 pour 34 % ; »
 
 <!-- p. 39 -->
-<!-- entete-page: – 39 – -->
 
 2° Au premier alinéa de l’article L. 137-14, les mots : « des allocations familiales » sont remplacés par les mots : « d’assurance vieillesse et de la Caisse nationale de l’assurance maladie » ;
 
@@ -1060,7 +1023,6 @@ c) Après les mots : « recouvrement des », il est inséré le mot : « autres 
 2° Le 3° du III de l’article L. 725-3 est abrogé.
 
 <!-- p. 40 -->
-<!-- entete-page: – 40 – -->
 
 VI. – À la fin de la première phrase du B du VI de l’article 6 de la loi n° 2022-1616 du 23 décembre 2022 de financement de la sécurité sociale pour 2023, l’année : « 2025 » est remplacée par l’année : « 2027 ».
 
@@ -1089,7 +1051,6 @@ b) Le II est ainsi rédigé :
 « 2° Aux salariés des entreprises mentionnées aux 3°, 6° et 7° de l’article L. 5424-1 du même code qui ne sont pas affiliés à un régime spécial mentionné à la section 1 du chapitre Ier du titre Ier du livre VII du présent code, y compris les employeurs qui ne sont pas soumis à l’obligation mentionnée au 1° du présent II ;
 
 <!-- p. 41 -->
-<!-- entete-page: – 41 – -->
 
 « 3° Aux salariés affiliés aux régimes spéciaux de sécurité sociale des marins, des mines et des clercs et employés de notaires ;
 
@@ -1108,7 +1069,6 @@ b) Le II est ainsi rédigé :
 II. – À la seconde phrase du VII de l’article L. 741-16 du code rural et de la pêche maritime, les mots : « de la déduction forfaitaire prévue à l’article L. 241-18 » sont remplacés par les mots : « des déductions forfaitaires prévues aux articles L. 241-18 et L. 241-18-1 et des réductions de taux prévues aux V et VI de l’article 40 de la loi n°     du      de financement de la sécurité sociale pour 2026 ».
 
 <!-- p. 42 -->
-<!-- entete-page: – 42 – -->
 
 III. – À l’avant-dernier alinéa du VII de l’article 130 de la loi n° 2006-1771 du 30 décembre 2006 de finances rectificative pour 2006, les mots : « de la déduction forfaitaire prévue à l’article L. 241-18 » sont remplacés par les mots : « des déductions forfaitaires prévues aux articles L. 241-18 et L. 241-18-1 ».
 
@@ -1125,7 +1085,6 @@ VI. – Le taux de la cotisation d’allocations familiales fixé en application
 1° Les rémunérations sur lesquelles l’employeur bénéficie d’une réduction dégressive de cotisations patronales spécifique dont le bénéfice n’est pas cumulable avec la réduction générale dégressive unique prévue à l’article L. 241-13 du même code et qui n’excèdent pas, sur l’année, un montant, fixé par décret, compris entre 3,5 fois le montant du salaire minimum de croissance applicable au 31 décembre 2023 et 3,5 fois le salaire minimum de croissance en vigueur ;
 
 <!-- p. 43 -->
-<!-- entete-page: – 43 – -->
 
 2° Les rémunérations des salariés mentionnés au 3° de l’article L. 5424-1 du code du travail affiliés à un régime mentionné à la section 1 du chapitre Ier du titre Ier du livre VII du code de la sécurité sociale, sur lesquelles l’employeur ne bénéficie pas de la réduction générale dégressive unique prévue à l’article L. 241-13 du même code et qui n’excèdent pas un montant, fixé par décret, compris entre 3,3 fois le montant du salaire minimum de croissance applicable au 31 décembre 2023 et 3,3 fois le montant du salaire minimum de croissance en vigueur.
 
@@ -1148,7 +1107,6 @@ Après le 2° du III de l’article L. 613-6-1 du code de la sécurité sociale,
 I. – Au 1° du II de l’article L. 131-7 du code de la sécurité sociale, dans sa rédaction résultant du a du 2° du III de l’article 18 de la loi n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025, les mots : « aux articles L. 241-13 et L. 241-17 » sont remplacés par les mots : « à l’article L. 241-13 ».
 
 <!-- p. 44 -->
-<!-- entete-page: – 44 – -->
 
 II. – À la fin de la première phrase du 1° de l’article L. 5134-31 du code du travail, les mots : « , sans qu’il soit fait application des dispositions de l’article L. 131-7 du code de la sécurité sociale » sont supprimés.
 
@@ -1183,7 +1141,6 @@ Le II de l’article L. 613-6-1 du code de la sécurité sociale est ainsi modif
 2° Au 2°, le montant : « 7 500 euros » est remplacé par le montant : « 15 000 euros ».
 
 <!-- p. 45 -->
-<!-- entete-page: – 45 – -->
 
 TITRE II
 
@@ -1218,7 +1175,6 @@ II. – Après le II septies de l’article 4 de l’ordonnance n° 96-50 du 24 
 « II octies. – A. – La couverture des déficits cumulés des exercices 2021 à 2024 de la branche mentionnée au 3° de l’article L. 200-2 du code de la sécurité sociale et de l’exercice 2024 de la branche mentionnée au 1° du même article L. 200-2 est assurée par des transferts de la Caisse d’amortissement de la dette sociale à l’Agence centrale des organismes de sécurité sociale, dans la limite de 15 milliards d’euros.
 
 <!-- p. 46 -->
-<!-- entete-page: – 46 – -->
 
 « Ce montant est affecté à la couverture des déficits de ces branches, au prorata des montants respectifs des déficits cumulés des exercices 2021 à 2024 pour la branche mentionnée au 3° dudit article L. 200-2 et du déficit de l’exercice 2024 pour la branche mentionnée au 1° du même article L. 200-2.
 
@@ -1246,7 +1202,6 @@ Sont habilités en 2026 à recourir à des ressources non permanentes afin de co
 Est approuvé le rapport figurant en annexe à la présente loi décrivant, pour les quatre années à venir (2026 à 2029), les prévisions de recettes et les objectifs de dépenses par branche des régimes obligatoires de base de sécurité sociale ainsi que l’objectif national de dépenses d’assurance maladie.
 
 <!-- p. 47 -->
-<!-- entete-page: – 47 – -->
 
 TROISIÈME PARTIE
 
@@ -1273,7 +1228,6 @@ III. – Au plus tard trois mois avant le terme de l’expérimentation, le Gouv
 1° L’accès effectif des victimes à la prise en charge intégrale des actes ;
 
 <!-- p. 48 -->
-<!-- entete-page: – 48 – -->
 
 2° L’effet de la mesure sur la santé physique et psychique des victimes ;
 
@@ -1300,7 +1254,6 @@ Le titre VI du livre Ier du code de la sécurité sociale est ainsi modifié :
 1° Le chapitre II est complété par une section 15 ainsi rédigée :
 
 <!-- p. 49 -->
-<!-- entete-page: – 49 – -->
 
 « Section 15
 
@@ -1327,7 +1280,6 @@ I. – Le code de la santé publique est ainsi modifié :
 « Art. L. 3111-2-1. – Sous réserve d’une recommandation préalable en ce sens de la Haute Autorité de santé, la vaccination contre la grippe est obligatoire, sauf contre-indication médicale reconnue, pour les personnes résidant dans l’un des établissements mentionnés au I de l’article L. 313-12 du code de l’action sociale et des familles pendant la période épidémique.
 
 <!-- p. 50 -->
-<!-- entete-page: – 50 – -->
 
 « Un décret en Conseil d’État, pris après avis de la Haute Autorité de santé, définit les conditions de mise en œuvre de cette obligation. » ;
 
@@ -1350,7 +1302,6 @@ c) Avant le dernier alinéa, sont insérés des II et III ainsi rédigés :
 « La même obligation s’applique au personnel des établissements de santé et des établissements ou services sociaux et médico-sociaux mentionnés à l’article L. 312-1 du même code assurant l’accueil, la prise en charge ou l’accompagnement d’enfants ainsi qu’au personnel des établissements d’accueil des enfants de moins de six ans, au sens de l’article L. 2324-1 du présent code. Un décret en Conseil d’État, pris après avis de la Haute Autorité de santé, établit la liste des professions, des établissements et services et des activités soumis à cette obligation, compte tenu des risques particuliers encourus, en cas d’exposition à la rougeole, par les personnes immunodéprimées et les jeunes enfants.
 
 <!-- p. 51 -->
-<!-- entete-page: – 51 – -->
 
 « Tout élève ou étudiant d’un établissement préparant à l’exercice de professions figurant sur la liste établie par le décret en Conseil d’État mentionné aux premier ou deuxième alinéas du présent III doit être immunisé contre la rougeole.
 
@@ -1377,7 +1328,6 @@ d) Au début du dernier alinéa, est ajoutée la mention : « IV. – » ;
 « III. – Les dépenses afférentes aux centres de vaccination habilités en application du I du présent article sont prises en charge par le fonds mentionné à l’article L. 1435-8, sans qu’il soit fait application des dispositions du code de la sécurité sociale et du code rural et de la pêche maritime relatives à l’ouverture du droit aux prestations couvertes par les régimes de base, au remboursement de la part garantie par l’assurance maladie, à la participation de l’assuré aux tarifs servant de base aux remboursements ainsi qu’à la participation forfaitaire mentionnée à l’article L. 160-13 du code de la sécurité sociale.
 
 <!-- p. 52 -->
-<!-- entete-page: – 52 – -->
 
 « IV. – Selon des modalités définies par décret, la Caisse nationale de l’assurance maladie peut négocier, pour le compte des établissements, organismes et collectivités territoriales habilités, les conditions d’acquisition des vaccins destinés à être administrés dans les centres de vaccination et qui sont inscrits sur la liste prévue au premier alinéa de l’article L. 162-17 du code de la sécurité sociale. » ;
 
@@ -1396,7 +1346,6 @@ II. – La section 8 du chapitre II du titre VI du livre Ier du code de la sécu
 III. – Le premier alinéa de l’article L. 174-16 du code de la sécurité sociale est ainsi modifié :
 
 <!-- p. 53 -->
-<!-- entete-page: – 53 – -->
 
 1° La deuxième occurrence du mot : « et » est remplacée par le signe : « , » ;
 
@@ -1417,7 +1366,6 @@ I. – Après le 4° du II de l’article L. 162-58 du code de la sécurité soc
 II. – Le présent article entre en vigueur le 1er octobre 2026.
 
 <!-- p. 54 -->
-<!-- entete-page: – 54 – -->
 
 # Article 57
 
@@ -1448,7 +1396,6 @@ b) Est ajoutée une phrase ainsi rédigée : « Le rapport comprend une analyse 
 À la fin de la seconde phrase du II de l’article 68 de la loi n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025, les mots : « trois régions » sont remplacés par les mots : « quatre régions, dont une collectivité régie par l’article 73 de la Constitution ».
 
 <!-- p. 55 -->
-<!-- entete-page: – 55 – -->
 
 # Article 60
 
@@ -1475,7 +1422,6 @@ b) Au 6°, après la référence : « L. 162-5-2 », sont insérés les mots : �
 3° La première phrase du premier alinéa de l’article L. 162-5-14 est ainsi modifiée :
 
 <!-- p. 56 -->
-<!-- entete-page: – 56 – -->
 
 a) Les mots : « aux actes effectués dans le cadre de la » sont remplacés par les mots : « à l’activité de » ;
 
@@ -1504,7 +1450,6 @@ II. – Le code de la santé publique est ainsi modifié :
 « 2° Respecter les tarifs opposables ;
 
 <!-- p. 57 -->
-<!-- entete-page: – 57 – -->
 
 « 3° Participer, dans des conditions fixées par le contrat, à des actions définies par l’agence régionale de santé en matière d’accès aux soins, de permanence et de continuité des soins ainsi que de coordination des soins ;
 
@@ -1531,7 +1476,6 @@ II. – Le code de la santé publique est ainsi modifié :
 « Art. L. 6323-6. – Une structure spécialisée en soins immédiats non programmés est une structure sanitaire de proximité :
 
 <!-- p. 58 -->
-<!-- entete-page: – 58 – -->
 
 « 1° Assurant, en fonction de l’offre de soins présente sur le territoire ou en complémentarité avec celle-ci à titre principal, des missions relatives à la prise en charge des soins immédiats non programmés relevant de la médecine ambulatoire lorsque le pronostic vital et fonctionnel du patient n’est pas engagé ;
 
@@ -1542,7 +1486,6 @@ II. – Le code de la santé publique est ainsi modifié :
 « Les professionnels de santé membres de la structure spécialisée élaborent et signent un projet de prise en charge des soins non programmés compatible avec les orientations des schémas régionaux de santé mentionnés à l’article L. 1434-2 du présent code et précisant leur intégration dans l’organisation territoriale des soins. Ils sont également tenus de participer au service d’accès aux soins mentionné à l’article L. 6311-3 et à la permanence des soins mentionnée à l’article L. 6314-1, dans des conditions fixées par décret. Le projet de prise en charge des soins non programmés est agréé par l’agence régionale de santé et par l’organisme gestionnaire de régime de base d’assurance maladie.
 
 <!-- p. 59 -->
-<!-- entete-page: – 59 – -->
 
 « Les professionnels de santé exerçant au sein de la structure spécialisée le déclarent à l’agence régionale de santé et aux organismes gestionnaires de régime de base d’assurance maladie territorialement compétents.
 
@@ -1565,7 +1508,6 @@ IV. – Le 3° du II entre en vigueur le 1er juillet 2027.
 Au 1° du A du I de l’article L. 133-4 du code de la sécurité sociale, après la référence : « L. 162-22-3, », est insérée la référence : « L. 162-22-19, ».
 
 <!-- p. 60 -->
-<!-- entete-page: – 60 – -->
 
 # Article 63
 
@@ -1596,7 +1538,6 @@ b) Les mots : « du b » sont remplacés par les mots : « des b et c » ;
 II. – Le directeur général de l’Union nationale des caisses d’assurance maladie engage, dans un délai de deux mois à compter de la promulgation de la présente loi, des négociations conventionnelles en vue de conclure un avenant à l’accord conventionnel interprofessionnel relatif aux structures de santé pluriprofessionnelles et un avenant à l’accord prévu à l’article L. 162-32-1 du code de la sécurité sociale afin de définir les participations des structures de soins relevant de ces accords au réseau des maisons « France santé » et les rémunérations auxquelles elles sont éligibles dans ce cadre.
 
 <!-- p. 61 -->
-<!-- entete-page: – 61 – -->
 
 III. – Le directeur général de l’Union nationale des caisses d’assurance maladie engage, dans un délai de six mois à compter de la promulgation de la présente loi, des négociations conventionnelles en vue de conclure un avenant à l’accord conventionnel interprofessionnel en faveur du développement de l’exercice coordonné et du déploiement des communautés professionnelles territoriales de santé afin de prévoir les modalités de soutien de ces communautés aux structures du réseau « France santé ».
 
@@ -1617,7 +1558,6 @@ Après l’article L. 1411-6-4 du code de la santé publique, il est inséré un
 « Art. L. 1411-6-5. – Les femmes âgées de quarante-cinq ans à soixante-cinq ans bénéficient d’une consultation longue prise en charge par l’assurance maladie et destinée à les informer et à repérer les éventuels facteurs de risques au moment de la ménopause.
 
 <!-- p. 62 -->
-<!-- entete-page: – 62 – -->
 
 « Les conditions de prise en charge de cette consultation sont prévues par les conventions mentionnées aux articles L. 162-5 et L. 162-9 du code de la sécurité sociale. Cette consultation est réalisée à tarif opposable. »
 
@@ -1648,7 +1588,6 @@ Le chapitre IV du titre VI du livre III de la quatrième partie du code de la sa
 « Les avis mentionnés au présent article sont réputés émis en l’absence de réponse dans un délai de trois mois. »
 
 <!-- p. 63 -->
-<!-- entete-page: – 63 – -->
 
 # Article 68
 
@@ -1683,7 +1622,6 @@ La sous-section 3 de la section 3 du chapitre III du titre II du livre VII du co
 « Les missions du service du contrôle médical des régimes agricoles de protection sociale sont exercées par leurs praticiens conseils. Ceux-ci peuvent déléguer, sous leur responsabilité, la réalisation de certains actes et de certaines activités au personnel du contrôle médical disposant de la qualification nécessaire. Lorsque ces délégations concernent des auxiliaires médicaux, lesdites missions sont exercées dans la limite de leurs compétences prévues par le code de la santé publique. Lorsque, dans le cadre de ces délégations, des auxiliaires médicaux rendent des avis qui commandent l’attribution et le service de prestations, elles s’exercent dans le cadre d’un protocole écrit.
 
 <!-- p. 64 -->
-<!-- entete-page: – 64 – -->
 
 « Les conditions d’application du présent article sont définies par voie réglementaire. »
 
@@ -1706,7 +1644,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 « Art. L. 161-36. – Les établissements de santé mentionnés à l’article L. 162-22 sont tenus d’assurer, pour les personnes mentionnées à l’article L. 160-1 du présent code et à l’article L. 251-1 du code de l’action sociale et des familles, la transmission par voie électronique des documents nécessaires, d’une part, à la prise en charge des soins, des produits et des prestations et, d’autre part, à la mise en œuvre du tiers payant par les organismes d’assurance maladie. Ils sont également tenus de transmettre à l’organisme d’assurance maladie complémentaire de l’assuré les documents nécessaires à la détermination de la part des dépenses prises en charge par cet organisme.
 
 <!-- p. 65 -->
-<!-- entete-page: – 65 – -->
 
 « En retour, l’organisme d’assurance maladie complémentaire communique à l’établissement, par voie électronique, aux fins d’information du patient et de facturation, la part des dépenses qu’il prend en charge et dont il assure le paiement à l’établissement. » ;
 
@@ -1733,7 +1670,6 @@ a) Le premier alinéa est remplacé par trois alinéas ainsi rédigés :
 « 1° Par un an à compter de la réalisation de l’acte ou de la consultation, pour les actes et les consultations externes mentionnés à l’article L. 162-26 ;
 
 <!-- p. 66 -->
-<!-- entete-page: – 66 – -->
 
 « 2° Par un an à compter de la fin de la prestation d’hospitalisation mentionnée au 1° des articles L. 162-22-3 et L. 162-23-1. » ;
 
@@ -1758,7 +1694,6 @@ c) Après la même troisième phrase, sont insérées deux phrases ainsi rédig�
 d) Après le mot : « membres », la fin de l’avant-dernière phrase est ainsi rédigée : « qui ne les facturent plus. » ;
 
 <!-- p. 67 -->
-<!-- entete-page: – 67 – -->
 
 2° Au premier alinéa du II de l’article L. 6145-9, la référence : « L. 174-2-1 » est remplacée par la référence : « L. 162-27 ».
 
@@ -1787,7 +1722,6 @@ L’article L. 162-22-3 du code de la sécurité sociale est complété par un a
 « Les modalités de facturation des actes des praticiens hospitaliers exerçant une activité libérale et les catégories déterminées au 2° du présent article tiennent compte des honoraires des praticiens et des moyens humains, notamment médicaux, mis en œuvre pour la prise en charge des patients dans les établissements mentionnés au a de l’article L. 162-22. »
 
 <!-- p. 68 -->
-<!-- entete-page: – 68 – -->
 
 # Article 75
 
@@ -1812,7 +1746,6 @@ Après le VIII de l’article L. 162-1-7 du code de la sécurité sociale, sont 
 « Cette adaptation est engagée à la demande du directeur général de l’Union nationale des caisses d’assurance maladie, des ministres chargés de la santé et de la sécurité sociale ou des conseils nationaux professionnels et des commissions compétentes pour chaque profession. La procédure applicable est définie par voie réglementaire.
 
 <!-- p. 69 -->
-<!-- entete-page: – 69 – -->
 
 « VIII ter. – Avant le 31 décembre de chaque année, un avenant à la convention mentionnée à l’article L. 162-5 est négocié afin de déterminer les tarifs afférents aux actes et aux prestations ayant fait l’objet d’une nouvelle hiérarchisation au cours de l’année. »
 
@@ -1837,7 +1770,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 « Art. L. 162-23-14. – Les établissements de santé exerçant les activités mentionnées aux 1°, 2° et 4° de l’article L. 162-22 sont intéressés financièrement à l’efficience et à la pertinence des soins qu’ils délivrent ou des prescriptions des professionnels de santé exerçant en leur sein.
 
 <!-- p. 70 -->
-<!-- entete-page: – 70 – -->
 
 « En fonction des résultats obtenus par les établissements au regard des objectifs fixés au niveau national ou régional, qui peuvent être exprimés en volume ou en taux d’évolution et qui sont mesurés à partir d’indicateurs relatifs à l’efficience et à la pertinence des soins et des prescriptions, le directeur général de l’agence régionale de santé peut leur :
 
@@ -1856,7 +1788,6 @@ I. – Le code de la sécurité sociale est ainsi modifié :
 « Au terme de cette période, si l’établissement réalise toujours un volume d’actes, de prescriptions ou de prestations supérieur à l’objectif fixé ou si leur évolution n’est pas conforme à l’évolution attendue, le directeur général de l’agence régionale de santé peut, en tenant compte des caractéristiques du territoire de santé mentionné à l’article L. 1434-9 du code de la santé publique et de l’établissement et après que celui-ci a été mis en mesure de présenter ses observations, lui infliger la pénalité financière mentionnée à l’article L. 162-23-14 du présent code.
 
 <!-- p. 71 -->
-<!-- entete-page: – 71 – -->
 
 « La décision du directeur général de l’agence régionale de santé est prise après avis de l’organisme local d’assurance maladie et de la conférence régionale de la santé et de l’autonomie mentionnée à l’article L. 1432-4 du code de la santé publique.
 
@@ -1885,7 +1816,6 @@ c) Les trois derniers alinéas sont supprimés.
 II. – La seconde phrase du premier alinéa de l’article L. 6122-5 du code de la santé publique est supprimée.
 
 <!-- p. 72 -->
-<!-- entete-page: – 72 – -->
 
 III. – Le présent article entre en vigueur le 1er janvier 2026, à l’exception des 3° et 6° et des a et c du 7° du I ainsi que du 2° de l’article L. 162-23-14 et du deuxième alinéa de l’article L. 162-23-14-1 du code de la sécurité sociale, qui entrent en vigueur le 1er janvier 2027.
 
@@ -1910,7 +1840,6 @@ a) Après le 3°, il est inséré un alinéa ainsi rédigé :
 « Les indemnités journalières sont servies, à l’expiration d’un délai déterminé par décret, pendant une période d’une durée maximale fixée par décret, calculée de date à date. Cette durée maximale ne peut être plus courte que la période mentionnée au 1° de l’article L. 323-1 du code de la sécurité sociale. Dans le cas d’une interruption suivie d’une reprise du travail, la période court à nouveau dès le jour où la reprise du travail a atteint au moins une durée minimale fixée par décret. » ;
 
 <!-- p. 73 -->
-<!-- entete-page: – 73 – -->
 
 b) L’avant-dernier alinéa est ainsi modifié :
 
@@ -1943,7 +1872,6 @@ e) Il est ajouté un alinéa ainsi rédigé :
 a) Au premier alinéa, les mots : « ou par la sage-femme » sont remplacés par les mots : « , par la sage-femme ou par le chirurgien-dentiste » ;
 
 <!-- p. 74 -->
-<!-- entete-page: – 74 – -->
 
 b) Sont ajoutés trois alinéas ainsi rédigés :
 
@@ -1968,7 +1896,6 @@ b) Après le même deuxième alinéa, il est inséré un alinéa ainsi rédigé 
 « L’indemnité journalière est payée pendant la période d’incapacité temporaire de travail jusqu’à soit la guérison complète, soit la consolidation de la blessure, soit le décès, soit l’expiration de la durée maximale mentionnée au deuxième alinéa au terme de laquelle l’incapacité est réputée permanente, ainsi que dans le cas de rechute ou d’aggravation prévu à l’article L. 443-2. » ;
 
 <!-- p. 75 -->
-<!-- entete-page: – 75 – -->
 
 c) Le troisième alinéa est complété par une phrase ainsi rédigée : « La durée maximale mentionnée au deuxième alinéa du présent article n’est pas applicable au versement de cette indemnité. »
 
@@ -1999,7 +1926,6 @@ L’article 9 de l’ordonnance n° 77-1102 du 26 septembre 1977 portant extensi
 2° Au dix-septième alinéa, la référence : « L. 323-5 » est remplacée par la référence : « L. 323-6 » ;
 
 <!-- p. 76 -->
-<!-- entete-page: – 76 – -->
 
 3° Il est ajouté un alinéa ainsi rédigé :
 
@@ -2030,7 +1956,6 @@ Après l’article L. 162-1-24 du code de la sécurité sociale, il est inséré
 « 5° Il ne peut être utilisé pour contrôler ou évaluer les actions des utilisateurs.
 
 <!-- p. 77 -->
-<!-- entete-page: – 77 – -->
 
 « Le financement alloué consiste en un intéressement lié aux économies en matière de dépenses d’assurance maladie réalisées par le recours à ce système.
 
@@ -2053,7 +1978,6 @@ I. – Le code de la santé publique est ainsi modifié :
 « Le montant maximal de la pénalité à l’encontre des professionnels de santé est fixé à 2 500 euros par manquement constaté, sans pouvoir excéder 10 000 euros par an.
 
 <!-- p. 78 -->
-<!-- entete-page: – 78 – -->
 
 « Le montant de la pénalité est fixé en fonction de la gravité du manquement et du nombre de manquements imputables au même auteur déjà constatés durant une période déterminée.
 
@@ -2072,7 +1996,6 @@ I. – Le code de la santé publique est ainsi modifié :
 « Les modalités d’application des articles L. 1111-15-1 et L. 1111-15-2 et du présent article sont définies par décret en Conseil d’État, notamment la nature des informations et les durées prises en compte, les règles et délais de procédure et les modes de calcul des pénalités financières. »
 
 <!-- p. 79 -->
-<!-- entete-page: – 79 – -->
 
 II. – Le code de la sécurité sociale est ainsi modifié :
 
@@ -2095,7 +2018,6 @@ c) Au troisième alinéa, les mots : « que le prescripteur n’a pas consulté 
 « La pénalité est recouvrée par l’organisme local d’assurance maladie compétent. Les huitième et avant-dernier alinéas du I de l’article L. 114-17-2 sont applicables au recouvrement de cette pénalité. Le produit de celle-ci est affecté à la Caisse nationale de l’assurance maladie. La décision prononçant cette pénalité peut être contestée devant le tribunal judiciaire spécialement désigné en application de l’article L. 211-16 du code de l’organisation judiciaire.
 
 <!-- p. 80 -->
-<!-- entete-page: – 80 – -->
 
 « Les modalités d’application du présent article, notamment la nature des informations et les durées prises en compte, les règles et délais de procédure et les modes de calcul de la pénalité financière, sont définies par décret en Conseil d’État. »
 
@@ -2118,7 +2040,6 @@ B. – Les pharmacies à usage intérieur des établissements de santé désign�
 La nouvelle dispensation d’un médicament non utilisé ne peut intervenir qu’après que les patients recevant initialement le traitement concerné ont été préalablement informés des modalités de cette nouvelle dispensation et sous réserve qu’ils ne s’y soient pas expressément opposés.
 
 <!-- p. 81 -->
-<!-- entete-page: – 81 – -->
 
 C. – Le présent I s’applique à l’ensemble des médicaments remboursables par l’assurance maladie qui peuvent être dispensés une nouvelle fois par une pharmacie à usage intérieur participant à l’expérimentation.
 
@@ -2141,7 +2062,6 @@ II. – Le code général de la propriété des personnes publiques est ainsi mo
 « 12° Les cessions de produits nécessaires à la protection de la population face aux menaces sanitaires graves acquis par l’établissement public mentionné à l’article L. 1413-1 du code de la santé publique, à la demande du ministre chargé de la santé en application de l’article L. 1413-4 du même code, dont la valeur unitaire n’excède pas un seuil fixé par décret, à des établissements publics de santé ou médico-sociaux, à des établissements publics de l’État, à des collectivités territoriales, à leurs groupements et à leurs établissements publics ou à des catégories d’organismes ou de structures chargés d’une mission de service public et figurant sur une liste fixée par décret. Le cessionnaire ne peut procéder à la cession à titre onéreux des produits ainsi alloués, à peine d’être exclu du bénéfice du présent 12°. Les cessions ne peuvent avoir pour effet de diminuer la capacité des pouvoirs publics à mobiliser les moyens sanitaires nécessaires pour assurer la protection des populations face aux menaces sanitaires graves. » ;
 
 <!-- p. 82 -->
-<!-- entete-page: – 82 – -->
 
 2° La vingt-neuvième ligne du tableau du second alinéa de l’article L. 5511-4 et la vingt-cinquième ligne du tableau du second alinéa de l’article L. 5711-2 sont ainsi rédigées :
 
@@ -2168,7 +2088,6 @@ B. – Le V est ainsi rédigé :
 « 1° Sur présentation d’une prescription libellée en dénomination commune qui peut être respectée par la délivrance d’une spécialité figurant au sein d’un groupe biologique similaire mentionné à l’article L. 5121-1 du même code ;
 
 <!-- p. 83 -->
-<!-- entete-page: – 83 – -->
 
 « 2° Ou pour laquelle la spécialité prescrite ou délivrée appartient à un groupe biologique similaire.
 
@@ -2193,7 +2112,6 @@ A. – La première phrase est ainsi modifiée :
 3° Après les mots : « médicament générique, », sont insérés les mots : « hybride ou biologique similaire, » ;
 
 <!-- p. 84 -->
-<!-- entete-page: – 84 – -->
 
 4° Après le mot : « existe », la fin est ainsi rédigée : « des médicaments génériques, hybrides ou biologiques similaires dans le groupe concerné dont le prix est supérieur ou égal, respectivement, à celui du princeps, de la spécialité de référence ou du médicament biologique de référence. » ;
 
@@ -2214,7 +2132,6 @@ C. – Les II à IV entrent en vigueur le 1er septembre 2026.
 I. – Le code de la sécurité sociale est ainsi modifié :
 
 <!-- p. 85 -->
-<!-- entete-page: – 85 – -->
 
 1° Au 6° du II de l’article L. 162-16-4, les mots : « européens présentant une taille totale de marché comparable » sont remplacés par les mots : « présentant des caractéristiques de marché comparables » ;
 
@@ -2237,7 +2154,6 @@ I. – La section 1 du chapitre IV du titre Ier du livre III du code de l’acti
 « Art. L. 314-2-4. – I. – Par dérogation à l’article L. 314-7, les établissements et les services mentionnés au 2° du I de l’article L. 312-1 accompagnant des mineurs ou des jeunes adultes en situation de handicap et faisant l’objet d’une orientation de la commission mentionnée à l’article L. 241-5 bénéficient d’une dotation globale de financement dont la part principale prend en compte notamment leur capacité autorisée, les modalités d’accueil proposées ainsi que les besoins d’accompagnement et, le cas échéant, de soins des personnes accompagnées. La part principale peut être modulée en fonction de l’activité réalisée et de l’atteinte d’objectifs relatifs à la qualité de l’accompagnement et à la coopération avec les partenaires éducatifs, sanitaires, sociaux ou médico-sociaux. À la part principale peuvent s’ajouter des financements complémentaires définis dans le contrat mentionné à l’article L. 313-12-2.
 
 <!-- p. 86 -->
-<!-- entete-page: – 86 – -->
 
 « II. – Afin de déterminer le montant de la dotation globale de financement mentionnée au I du présent article, chaque établissement ou service transmet à la Caisse nationale de solidarité pour l’autonomie et à l’agence régionale de santé compétente les données nécessaires à son calcul, dans des conditions fixées par décret.
 
@@ -2256,7 +2172,6 @@ IV. – Les deux dernières phrases de l’article L. 314-7-1 du code de l’act
 V. – Dans des conditions fixées par décret, les établissements et services mentionnés au 2° du I de l’article L. 312-1 du code de l’action sociale et des familles accompagnant des mineurs ou des jeunes adultes en situation de handicap et faisant l’objet d’une orientation de la commission mentionnée à l’article L. 241-5 du même code transmettent à la Caisse nationale de solidarité pour l’autonomie et à l’agence régionale de santé compétente, en 2026, les informations permettant d’estimer le montant de la part principale et de la modulation prévues à l’article L. 314-2-4 dudit code.
 
 <!-- p. 87 -->
-<!-- entete-page: – 87 – -->
 
 # Article 91
 
@@ -2281,7 +2196,6 @@ b) Le dernier alinéa est complété par les mots : « et à l’article L. 313-
 « L’autorité de tarification notifie à la personne gestionnaire les manquements et les faits de nature à justifier l’engagement de la procédure de sanction ainsi que la sanction financière encourue. Elle informe la personne de la possibilité de présenter ses observations, écrites ou orales, dans un délai qui ne peut être inférieur à trente jours. À l’expiration du délai fixé, l’autorité de tarification peut prononcer une sanction financière.
 
 <!-- p. 88 -->
-<!-- entete-page: – 88 – -->
 
 « Pour les établissements mentionnés aux I et II de l’article L. 313-12, la commission mentionnée à l’article L. 314-9 est consultée lorsque la procédure de sanction est ouverte à la suite d’un désaccord entre la personne morale ou physique gestionnaire et l’autorité de tarification portant sur l’évaluation du niveau de perte d’autonomie, l’évaluation des besoins en soins requis par les résidents ou les données médicales concourant aux résultats de ces évaluations. Le cas échéant, le directeur général de l’agence régionale de santé ou le président du conseil départemental motivent leur décision de ne pas suivre l’avis de la commission.
 
@@ -2300,7 +2214,6 @@ b) Le dernier alinéa est complété par les mots : « et à l’article L. 313-
 « Art. L. 314-15. – Constitue un manquement passible d’une amende administrative, dont le montant ne peut excéder 5 000 € pour une personne physique ou morale, le fait de ne pas fournir les données requises par les services numériques en santé en méconnaissance de l’obligation mentionnée au dernier alinéa de l’article L. 312-9.
 
 <!-- p. 89 -->
-<!-- entete-page: – 89 – -->
 
 « Les manquements sont constatés par les agents de la Caisse nationale de solidarité pour l’autonomie et de l’agence régionale de santé dans des conditions prévues par décret. Lorsque les manquements persistent à la suite d’une procédure de mise en demeure, l’amende est prononcée. Son montant tient compte du caractère réitéré des manquements.
 
@@ -2323,7 +2236,6 @@ Le II de l’article 43 de la loi n° 2021-1754 du 23 décembre 2021 de financem
 « II. – Afin de contribuer au financement du coût des mesures de revalorisations salariales, dans les établissements et services sociaux et médico-sociaux à but non lucratif accueillant des personnes âgées ou des personnes en situation de handicap, résultant de l’accord de branche du 4 juin 2024 relatif à l’extension du Ségur dans le cadre de la politique salariale en lien avec la négociation sur la convention collective unique étendue dans le secteur sanitaire, social et médico-social privé à but non lucratif, agréé par un arrêté du 25 juin 2024 dans les conditions mentionnées à l’article L. 314-6 du code de l’action sociale et des familles, la Caisse nationale de solidarité pour l’autonomie verse aux départements une aide forfaitaire annuelle de 85 millions d’euros. Les modalités de la répartition de cette aide entre départements, qui tient compte du nombre de places et des taux d’encadrement par les personnels concernés par lesdites mesures de revalorisations salariales dans ces établissements et services, sont précisées par décret.
 
 <!-- p. 90 -->
-<!-- entete-page: – 90 – -->
 
 « III. – A. – Le I du présent article est applicable à compter du 1er novembre 2021.
 
@@ -2350,7 +2262,6 @@ I. – L’article L. 461-1 du code de la sécurité sociale est ainsi modifié 
 « Si seule la condition tenant au délai de prise en charge n’est pas remplie, la maladie désignée dans un tableau de maladies professionnelles peut être reconnue d’origine professionnelle, après avis d’au moins deux médecins conseils recueilli dans des conditions fixées par décret, lorsqu’il est établi qu’elle est directement causée par le travail habituel de la victime. L’avis des médecins conseils s’impose à la caisse. » ;
 
 <!-- p. 91 -->
-<!-- entete-page: – 91 – -->
 
 3° Au sixième alinéa, après le mot : « une », sont insérés les mots : « condition tenant à la durée d’exposition ou à la liste limitative des travaux » ;
 
@@ -2379,7 +2290,6 @@ b) Le III est ainsi modifié :
 - au premier alinéa, après le mot : « permanente », sont insérés les mots : « professionnelle au sens du deuxième alinéa de l’article L. 434-1 A » ;
 
 <!-- p. 92 -->
-<!-- entete-page: – 92 – -->
 
 - aux 1° et 3° et à la première phrase des deux derniers alinéas, après le mot : « permanente », il est inséré le mot : « professionnelle » ;
 
@@ -2406,7 +2316,6 @@ II. – Le code de la sécurité sociale est ainsi modifié :
 1° Au premier alinéa de l’article L. 581-3, après le mot : « termes », sont insérés les mots : « échus et » ;
 
 <!-- p. 93 -->
-<!-- entete-page: – 93 – -->
 
 2° Au premier alinéa de l’article L. 581-6, les mots : « , dans la limite de deux années à compter de la demande de recouvrement, » sont supprimés.
 
@@ -2441,7 +2350,6 @@ II. – Le code général de la fonction publique est ainsi modifié :
 1° Au dernier alinéa de l’article L. 326-14, après le mot : « adoption », sont insérés les mots : « ou du congé supplémentaire de naissance » ;
 
 <!-- p. 94 -->
-<!-- entete-page: – 94 – -->
 
 2° À la fin du second alinéa de l’article L. 515-2, les mots : « ou du congé d’adoption » sont remplacés par les mots : « , du congé d’adoption ou du congé supplémentaire de naissance » ;
 
@@ -2472,7 +2380,6 @@ III. – L’article L. 9 du code des pensions civiles et militaires de retraite
 « d) De l’un des congés ou du travail à temps partiel pour raison de santé, accidents de services et maladies professionnelles mentionnés aux chapitres II et III du titre II du livre VIII dudit code ;
 
 <!-- p. 95 -->
-<!-- entete-page: – 95 – -->
 
 « e) De l’un des congés prévus aux articles L. 621-1 et L. 651-1 du même code ;
 
@@ -2497,7 +2404,6 @@ IV. – Le code rural et de la pêche maritime est ainsi modifié :
 « Lorsque le remplacement ne peut pas être effectué, une indemnité journalière forfaitaire leur est attribuée sous réserve qu’ils cessent tout travail sur l’exploitation ou dans l’entreprise agricole pendant toute la période d’indemnisation.
 
 <!-- p. 96 -->
-<!-- entete-page: – 96 – -->
 
 « L’allocation de remplacement ou les indemnités journalières sont attribuées pour la même durée que l’indemnité journalière mentionnée à l’article L. 331-8-1 du code de la sécurité sociale.
 
@@ -2530,7 +2436,6 @@ b) Le 7° est ainsi modifié :
 - après le mot : « salariales », sont insérés les mots : « due aux ouvriers de l’État, aux magistrats de l’ordre judiciaire, aux militaires et aux fonctionnaires relevant des employeurs mentionnés à l’article L. 2 du code général de la fonction publique » ;
 
 <!-- p. 97 -->
-<!-- entete-page: – 97 – -->
 
 - après la première occurrence du mot : « enfant », sont insérés les mots : « , du congé supplémentaire de naissance » ;
 
@@ -2559,7 +2464,6 @@ d) Après la section 4 du même chapitre Ier, est insérée une section 4 bis ai
 « Art. L. 331-8-2. – L’indemnité journalière mentionnée à l’article L. 331-8-1 ne peut être cumulée avec les dispositifs suivants :
 
 <!-- p. 98 -->
-<!-- entete-page: – 98 – -->
 
 « 1° L’indemnité journalière mentionnée à l’article L. 321-1 ;
 
@@ -2592,7 +2496,6 @@ a) Le 1° est complété par les mots : « ou du congé supplémentaire de naiss
 b) Au 2°, après la référence : « L. 623-1 », est insérée la référence : « , L. 623-2 » ;
 
 <!-- p. 99 -->
-<!-- entete-page: – 99 – -->
 
 10° Le chapitre III du titre II du livre VI est ainsi modifié :
 
@@ -2621,7 +2524,6 @@ b) À l’article L. 1225-6, après la référence : « L. 1225-4-3 », est ins�
 c) Après la section 3, est insérée une section 3 bis ainsi rédigée :
 
 <!-- p. 100 -->
-<!-- entete-page: – 100 – -->
 
 « Section 3 bis
 
@@ -2644,7 +2546,6 @@ c) Après la section 3, est insérée une section 3 bis ainsi rédigée :
 « Art. L. 1225-46-4. – Le salarié ne peut exercer aucune autre activité professionnelle pendant la durée du congé.
 
 <!-- p. 101 -->
-<!-- entete-page: – 101 – -->
 
 « Art. L. 1225-46-5. – En cas de décès de l’enfant ou de diminution importante des ressources du foyer, le salarié a le droit de reprendre son activité avant le terme prévu du congé supplémentaire de naissance.
 
@@ -2673,7 +2574,6 @@ c) Le 7° septies est complété par les mots : « à l’occasion de l’adopti
 d) À la fin du 7° octies, les mots : « ou d’une adoption » sont remplacés par les mots : « , d’une adoption ou d’un congé supplémentaire de naissance » ;
 
 <!-- p. 102 -->
-<!-- entete-page: – 102 – -->
 
 2° Au second alinéa de l’article 20-6, les mots : « et d’adoption » sont remplacés par les mots : « d’adoption et de congé supplémentaire de naissance » ;
 
@@ -2696,7 +2596,6 @@ VIII. – La section 4 quater du chapitre II du titre Ier de l’ordonnance n° 
 IX. – Les articles L. 631-1, L. 631-3, L. 631-8 et L. 631-9 du code général de la fonction publique sont applicables aux agents des administrations parisiennes dans leur rédaction résultant de la présente loi.
 
 <!-- p. 103 -->
-<!-- entete-page: – 103 – -->
 
 X. – Le présent article est applicable pour les enfants nés ou adoptés à compter du 1er janvier 2026 ainsi que pour les enfants nés avant cette date dont la naissance était censée intervenir à compter de cette date.
 
@@ -2727,7 +2626,6 @@ I. – Le code des pensions civiles et militaires de retraite est ainsi modifié
 « Art. L. 86. – Par dérogation au C du III de l’article L. 161-22 du code de la sécurité sociale, le titulaire d’une pension militaire qui perçoit des revenus professionnels ou de remplacement de l’un des employeurs mentionnés à l’article L. 86-1 du présent code peut cumuler intégralement sa pension et ces revenus dans la limite d’un plafond annuel égal à la somme, pour l’année considérée, du tiers du montant brut de sa pension et de la moitié du minimum fixé au a de l’article L. 17. Lorsqu’un excédent est constaté, la pension est réduite à due concurrence.
 
 <!-- p. 104 -->
-<!-- entete-page: – 104 – -->
 
 « Par dérogation au premier alinéa du présent article, peuvent entièrement cumuler leur pension servie avec les revenus professionnels et de remplacement :
 
@@ -2752,7 +2650,6 @@ II. – Le code rural et de la pêche maritime est ainsi modifié :
 3° L’article L. 732-39, dans sa rédaction résultant de la loi n° 2025-199 du 28 février 2025 de financement pour la sécurité sociale pour 2025, est ainsi rédigé :
 
 <!-- p. 105 -->
-<!-- entete-page: – 105 – -->
 
 « Art. L. 732-39. – Le service d’une pension de vieillesse liquidée au titre du régime institué au présent chapitre est subordonné à la cessation définitive de l’activité non salariée agricole.
 
@@ -2779,7 +2676,6 @@ II. – Le code rural et de la pêche maritime est ainsi modifié :
 « Par dérogation au premier alinéa du présent article, les articles L. 732-39 et L. 732-40, dans leur rédaction résultant de la loi n°     du      de financement de la sécurité sociale pour 2026, sont applicables aux assurés qui entrent en jouissance de leur première pension servie au titre du régime des non-salariés des professions agricoles à compter du 1er janvier 2027. »
 
 <!-- p. 106 -->
-<!-- entete-page: – 106 – -->
 
 III. – Le code de la sécurité sociale est ainsi modifié :
 
@@ -2808,7 +2704,6 @@ d) Après la première phrase du IV, est insérée une phrase ainsi rédigée : 
 « 2° Pour les assurés relevant du régime d’assurance vieillesse des personnes non salariées des professions agricoles, à la cessation de l’activité non salariée agricole dans les conditions prévues aux articles L. 732-39 et L. 732-40 du code rural et de la pêche maritime ;
 
 <!-- p. 107 -->
-<!-- entete-page: – 107 – -->
 
 « 3° Pour les fonctionnaires civils et militaires, à la radiation des cadres prévue à l’article L. 3 du code des pensions civiles et militaires de retraite.
 
@@ -2835,7 +2730,6 @@ d) Après la première phrase du IV, est insérée une phrase ainsi rédigée : 
 « Le présent 3° n’est pas applicable à la pension servie par un des régimes mentionnés aux 1° à 5° de l’article L. 161-22-1-2 aux assurés mentionnés aux mêmes 1° à 5°.
 
 <!-- p. 108 -->
-<!-- entete-page: – 108 – -->
 
 « III. – A. – Une pension de vieillesse personnelle servie au titre d’un régime légal ou rendu légalement obligatoire, de base ou complémentaire, peut être cumulée avec une activité professionnelle dans les conditions suivantes :
 
@@ -2854,7 +2748,6 @@ d) Après la première phrase du IV, est insérée une phrase ainsi rédigée : 
 « B. – Les revenus professionnels et de remplacement perçus à l’occasion de l’exercice d’une activité d’intérêt général ou concourant à un service public ne sont pas pris en compte pour l’application du A du présent III, selon des conditions d’âge, de durée, de plafond ou de lieu d’exercice de l’activité professionnelle fixées par décret en Conseil d’État.
 
 <!-- p. 109 -->
-<!-- entete-page: – 109 – -->
 
 « C. – Par dérogation au A du présent III, peuvent cumuler entièrement leur pension avec les revenus professionnels et de remplacement :
 
@@ -2881,7 +2774,6 @@ d) Après la première phrase du IV, est insérée une phrase ainsi rédigée : 
 « 4° Des titulaires d’une pension militaire prévue à l’article L. 6 du code des pensions civiles et militaires de retraite ;
 
 <!-- p. 110 -->
-<!-- entete-page: – 110 – -->
 
 « 5° Des titulaires de pensions civiles et militaires ou d’une solde de réforme allouées pour invalidité. » ;
 
@@ -2912,7 +2804,6 @@ a) Au début, les mots : « Toutefois, le » sont remplacés par les mots : « L
 b) Après le mot : « réglementaire », la fin est supprimée.
 
 <!-- p. 111 -->
-<!-- entete-page: – 111 – -->
 
 V. – Le e bis du 1° de l’article 5 de la loi n° 87-563 du 17 juillet 1987 portant réforme du régime d’assurance vieillesse applicable à Saint-Pierre-et-Miquelon est ainsi rédigé :
 
@@ -2945,7 +2836,6 @@ a) Le 1° est ainsi rédigé :
 « b) Le 1° du II n’est pas applicable ;
 
 <!-- p. 112 -->
-<!-- entete-page: – 112 – -->
 
 « c) Au A du III :
 
@@ -2976,7 +2866,6 @@ VIII. – L’article 138 de la loi n° 2004-806 du 9 août 2004 relative à la 
 2° À la fin du second alinéa, les mots : « au 8° de l’article L. 161-22 du code de la sécurité sociale ou auxquels s’applique l’article L. 84 du code des pensions civiles et militaires de retraite » sont remplacés par les mots : « dans un décret pris en Conseil d’État ».
 
 <!-- p. 113 -->
-<!-- entete-page: – 113 – -->
 
 IX. – L’article 87 de la loi n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025 est ainsi modifié :
 
@@ -3007,7 +2896,6 @@ b) Le b du même 2° est ainsi modifié :
 - après le mot : « code », sont insérés les mots : « et au second alinéa du II de l’article 9 de la loi n° 91-1407 du 31 décembre 1991 modifiant et complétant les dispositions du code rural et de la loi n° 90-85 du 23 janvier 1990 relatives aux cotisations sociales agricoles et créant un régime de préretraite agricole » ;
 
 <!-- p. 114 -->
-<!-- entete-page: – 114 – -->
 
 - après le mot : « précitée », sont insérés les mots : « et du b de l’article 1123 et de l’article 1125 du code rural dans leur rédaction antérieure à la loi n° 90-85 du 23 janvier 1990 complémentaire à la loi n° 88-1202 du 30 décembre 1988 relative à l’adaptation de l’exploitation agricole à son environnement économique et social » ;
 
@@ -3032,7 +2920,6 @@ b) Le second alinéa est supprimé ;
 5° Au premier alinéa du IV de l’article L. 732-63, les mots : « accomplie à titre exclusif ou principal, » sont supprimés.
 
 <!-- p. 115 -->
-<!-- entete-page: – 115 – -->
 
 II. – À la première phrase du premier alinéa du B du VIII de l’article 87 de la loi n° 2025-199 du 28 février 2025 de financement de la sécurité sociale pour 2025, les mots : « de l’article L. 732-54-3 » sont remplacés par les mots : « des articles L. 732-54-2, L. 732-54-3 et L. 732-63 ».
 
@@ -3065,7 +2952,6 @@ c) Sont ajoutés cinq alinéas ainsi rédigés :
 « 2° Des périodes pendant lesquelles les fonctionnaires ont été placés en congé de maladie statutaire ainsi que des périodes comptées comme périodes d’assurance dans un ou plusieurs autres régimes obligatoires au titre de la maladie, de la maternité et de l’incapacité temporaire ;
 
 <!-- p. 116 -->
-<!-- entete-page: – 116 – -->
 
 « 3° Des périodes d’assurance validées en application des articles L. 381-1 et L. 381-2 du code de la sécurité sociale et des périodes pendant lesquelles les fonctionnaires, les magistrats et les militaires remplissaient les conditions d’affiliation à l’assurance vieillesse du régime général mentionnées aux mêmes articles L. 381-1 et L. 381-2, mais étaient affiliés à un régime spécial ;
 
@@ -3090,7 +2976,6 @@ c) Sont ajoutés quatre alinéas ainsi rédigés :
 « 1° De certaines périodes d’assurance validées en application de l’article L. 351-3 ou de dispositions légales ou réglementaires ayant le même objet, applicables à des régimes obligatoires de base d’assurance vieillesse, selon les conditions propres à chacun de ces régimes ;
 
 <!-- p. 117 -->
-<!-- entete-page: – 117 – -->
 
 « 2° Des périodes d’assurance validées en application des articles L. 381-1 et L. 381-2 et des périodes pendant lesquelles les fonctionnaires, les magistrats et les militaires vérifiaient les conditions d’affiliation à l’assurance vieillesse du régime général mentionnées aux mêmes articles L. 381-1 et L. 381-2, mais étaient affiliés à un régime spécial ;
 
@@ -3111,7 +2996,6 @@ IV. – Le B du VIII de l’article 87 de la loi n° 2025-199 du 28 février 202
 « S’agissant de la retraite anticipée pour carrière longue prévue à l’article L. 732-18-1 du code rural et de la pêche maritime, dans sa rédaction antérieure à la présente loi, les droits à pension sont appréciés, pour les pensions prenant effet à compter du 1er septembre 2026, dans les conditions prévues à l’article L. 351-1-1 du code de la sécurité sociale dans sa rédaction résultant de la loi n°     du      de financement de la sécurité sociale pour 2026. »
 
 <!-- p. 118 -->
-<!-- entete-page: – 118 – -->
 
 V. – Le présent article s’applique aux pensions prenant effet à compter du 1er septembre 2026. Le I est applicable à compter de la même date aux assurés relevant de la Caisse nationale de retraites des agents des collectivités locales ainsi qu’à ceux relevant du régime des pensions des ouvriers des établissements industriels de l’État, dans des conditions déterminées par décret en Conseil d’État.
 
@@ -3148,7 +3032,6 @@ b) Le second alinéa est remplacé par neuf alinéas ainsi rédigés :
 a) À la fin du 4°, les mots : « en 1963 » sont remplacés par les mots : « entre le 1er janvier 1963 et le 31 mars 1965 » ;
 
 <!-- p. 119 -->
-<!-- entete-page: – 119 – -->
 
 b) À la fin du 5°, les mots : « en 1964 » sont remplacés par les mots : « entre le 1er avril 1965 et le 31 décembre 1965 » ;
 
@@ -3189,7 +3072,6 @@ III. – Le XXIV de l’article 10 de la loi n° 2023-270 du 14 avril 2023 de fi
 a) Après le mot : « trimestre », la fin de la seconde phrase est ainsi rédigée : « au 1er janvier 2025 puis au 1er janvier 2027. » ;
 
 <!-- p. 120 -->
-<!-- entete-page: – 120 – -->
 
 b) Est ajoutée une phrase ainsi rédigée : « À compter du 1er janvier 2028, cette durée est égale à la durée mentionnée au 6° de l’article L. 161-17-3 du code de la sécurité sociale. » ;
 
@@ -3228,7 +3110,6 @@ b) Est ajoutée une phrase ainsi rédigée : « À compter du 1er janvier 2028, 
 « e) À cinquante-trois ans pour ceux nés entre le 1er avril et le 31 décembre 1975 ;
 
 <!-- p. 121 -->
-<!-- entete-page: – 121 – -->
 
 « f) À cinquante-trois ans et trois mois pour ceux nés en 1976 ;
 
@@ -3267,7 +3148,6 @@ b) Est ajoutée une phrase ainsi rédigée : « À compter du 1er janvier 2028, 
 « 1° À soixante ans pour ceux nés avant le 1er septembre 1963 ;
 
 <!-- p. 122 -->
-<!-- entete-page: – 122 – -->
 
 « 2° À soixante ans et trois mois pour ceux nés entre le 1er septembre 1963 et le 31 décembre 1963 ;
 
@@ -3306,7 +3186,6 @@ IV. – Le 1° de l’article 5 de la loi n° 87-563 du 17 juillet 1987 portant 
 2° Les sept derniers alinéas du c sont ainsi rédigés :
 
 <!-- p. 123 -->
-<!-- entete-page: – 123 – -->
 
 « 166 trimestres pour les assurés nés entre le 1er janvier 1963 et le 30 septembre 1965 ;
 
@@ -3335,7 +3214,6 @@ VI. – Le présent article s’applique aux pensions prenant effet à compter d
 VII. – Dans un délai de six mois à compter de la promulgation de la présente loi, le Gouvernement remet au Parlement un rapport détaillé sur la situation actuelle des pensions de retraite à Mayotte, qui porte en particulier sur les modalités d’une accélération de la convergence vers le droit commun.
 
 <!-- p. 124 -->
-<!-- entete-page: – 124 – -->
 
 TITRE II
 
@@ -3360,7 +3238,6 @@ III. – Le montant de la dotation des régimes obligatoires d’assurance malad
 IV. – Le montant de la dotation des régimes obligatoires d’assurance maladie pour le financement de l’Agence nationale de sécurité du médicament et des produits de santé, mentionnée à l’article L. 5311-1 du code de la santé publique, est fixé à 143,69 millions d’euros pour l’année 2026.
 
 <!-- p. 125 -->
-<!-- entete-page: – 125 – -->
 
 V. – Le montant de la dotation des régimes obligatoires d’assurance maladie pour le financement de la Haute Autorité de santé, mentionnée à l’article L. 161-37 du code de la sécurité sociale, est fixé à 69,97 millions d’euros pour l’année 2026.
 
@@ -3379,7 +3256,6 @@ XI. – Le montant de la dotation des régimes obligatoires d’assurance maladi
 XII. – Le montant de la dotation des régimes obligatoires d’assurance maladie pour le financement de l’Agence nationale du développement professionnel continu, prévue à l’article L. 4021-6 du code de la santé publique, est fixé à un maximum de 215,87 millions d’euros pour l’année 2026.
 
 <!-- p. 126 -->
-<!-- entete-page: – 126 – -->
 
 XIII. – Les montants des dotations octroyées aux entités mentionnées aux I à XI du présent article peuvent être complétés par le versement de sommes fixées par arrêté des ministres chargés de la santé et de la sécurité sociale, dans le respect d’un plafond correspondant à la réalisation du sixième sous-objectif de l’objectif national de dépenses d’assurance maladie mentionné à l’article 109.
 
@@ -3409,7 +3285,6 @@ Pour l’année 2026, l’objectif de dépenses de la branche Maladie, maternit�
 I. – Le montant de la contribution de la branche Accidents du travail et maladies professionnelles du régime général de la sécurité sociale au financement du Fonds d’indemnisation des victimes de l’amiante est fixé à 387 millions d’euros au titre de l’année 2026.
 
 <!-- p. 127 -->
-<!-- entete-page: – 127 – -->
 
 II. – Le montant de la contribution de la branche Accidents du travail et maladies professionnelles du régime général de la sécurité sociale au financement du Fonds de cessation anticipée d’activité des travailleurs de l’amiante est fixé à 374 millions d’euros au titre de l’année 2026.
 
@@ -3434,7 +3309,6 @@ Pour l’année 2026, l’objectif de dépenses de la branche Famille de la séc
 Pour l’année 2026, l’objectif de dépenses de la branche Autonomie de la sécurité sociale est fixé à 43,6 milliards d’euros.
 
 <!-- p. 128 -->
-<!-- entete-page: – 128 – -->
 
 Délibéré en séance publique, à Paris, le 16 décembre 2025.
 
@@ -3443,7 +3317,6 @@ La Présidente,
 Signé : YAËL BRAUN-PIVET
 
 <!-- p. 129 -->
-<!-- entete-page: – 129 – -->
 
 ANNEXE
 
@@ -3460,7 +3333,6 @@ Le déficit s’établirait à 19,4 milliards d’euros en 2026, en tenant compt
 D’ici 2029, le déficit atteindrait 23,7 milliards d’euros : la progression des dépenses resterait tendanciellement forte malgré la montée en charge des mesures d’économies passées tandis que celle des recettes ne suffirait pas à stabiliser le déficit. La branche
 
 <!-- p. 130 -->
-<!-- entete-page: – 130 – -->
 
 Maladie concentrerait l’essentiel du déficit à moyen terme, notamment du fait de la progression structurelle de ses dépenses.
 
@@ -3482,7 +3354,6 @@ L’hypothèse de croissance du produit intérieur brut (PIB) retenue pour 2026 
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: – 131 – -->
 
 II. – Prévisions des recettes, dépenses et soldes des régimes de base et du Fonds de solidarité vieillesse (FSV)
 
@@ -3519,7 +3390,6 @@ II. – Prévisions des recettes, dépenses et soldes des régimes de base et du
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: – 132 – -->
 
 <!-- tableau id=p132-t122 pages=132 -->
 - **Titre** : Recettes, dépenses et soldes du Fonds de solidarité vieillesse
@@ -3560,7 +3430,6 @@ IV. – Écarts à la loi n° 2023-1195 du 18 décembre 2023 de programmation de
 Les écarts entre les prévisions de dépenses des régimes de base de sécurité sociale et des organismes concourant à leur financement pour les années 2023 à 2027 figurant dans la loi n° 2023-1195 du 18 décembre 2023 de programmation des finances publiques (LPFP) pour les années 2023 à 2027 et celles décrites dans la présente annexe sont retracés dans le tableau suivant :
 
 <!-- p. 133 -->
-<!-- entete-page: – 133 – -->
 
 Révisions des dépenses, régimes de base de sécurité sociale
 
@@ -3584,7 +3453,6 @@ Pour 2026, l’effet en base de cette hausse des dépenses serait atténué par 
 En cumul, les écarts entre les prévisions de dépenses des régimes de base de sécurité sociale selon la LPFP, avant la ventilation des 6 milliards d’euros d’économies devant être réalisées du fait du dispositif de revues de dépenses, et celles décrites dans la présente annexe s’élèvent à 2,1 milliards d’euros de dépenses supplémentaires en 2025. Toutefois, cette tendance s’inverserait dès 2026, avec un écart cumulé de -0,3 milliard d’euros sur cette année et de -2,1 milliards d’euros en 2027. En ventilant les 6 milliards d’euros d’économies attendues dans le champ des régimes de base de sécurité sociale au prorata de la part de chaque sous-secteur, l’écart serait de l’ordre de 6 milliards d’euros en 2026 et de 14 milliards d’euros en 2027.
 
 <!-- p. 134 -->
-<!-- entete-page: – 134 – -->
 
 Vu pour être annexé au projet de loi adopté par l’Assemblée nationale le 16 décembre 2025.
 

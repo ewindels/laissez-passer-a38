@@ -102,7 +102,6 @@ Programme 161 – Intervention des services opérationnels
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -125,7 +124,6 @@ La consommation des CP ouverts progresse en montant ainsi qu’en taux. L’exé
 Le retard persistant dans la consommation des AE, notamment en matière d’investissements, a permis l’annulation de crédits pour un montant total de 19,02 M€ tant en AE qu’en CP.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SECURITE CIVILE 5 -->
 
 Tant la facturation des recettes au titre du remboursement des prestations effectuées au profit de tiers  que le recouvrement des sommes conventionnellement dues restent perfectibles.
 
@@ -146,7 +144,6 @@ A l’issue de l’examen  des conditions d’exécution du budget 2012, la Cour
 -Recommandation n°4 : poursuivre les progrès dans la facturation des recettes et dans le recouvrement des contributions des SDIS au financement de l’infrastructure nationale partageable des transmissions (INPT).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -167,7 +164,6 @@ Recommandation n° 1 : Fusionner les programmes de mission Sécurité civile et 
 [^1]: 1 Y concourent également des programmes gérés par les ministères chargés : - de l’écologie et du développement durable (trois programmes) ; - des affaires sociales (un programme) ; - de l’agriculture (un programme) ; - de l’intérieur (pour un programme relevant de la mission Administration générale et territoriale de l’Etat).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SECURITE CIVILE 7 -->
 
 #### 2 - Masses budgétaires par programme
 
@@ -217,15 +213,12 @@ Ces crédits représentent près de 45 % de ceux du budget général alloués à
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SECURITE CIVILE 7 -->
 
 [^2]: 2 Après constatation de l’ensemble des mouvements ayant affecté les crédits initiaux.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Données Chorus-  Tableau Cour des comptes
 
@@ -236,7 +229,6 @@ Par nature, la mission Sécurité civile est marquée par l’aléa des sinistre
 [^3]: 3 Crédits LFI majorés du solde des mouvements de toute nature ainsi que des fonds de concours et des attributions de produits
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SECURITE CIVILE 9 -->
 
 S’agissant plus particulièrement de l’année 2012, celle-ci doit être regardée comme une année de basse intensité opérationnelle, avec des superficies de forêt brulées en recul5 et aucune catastrophe majeure.
 
@@ -255,7 +247,6 @@ Le montant des CP consommés augmente de 417,62 M€ à 444,52 M€, soit + 6,4 
 [^4]: 4 Ainsi, la sous-direction des moyens nationaux (d’un effectif d’une quarantaine d’agents, hors personnel affecté dans les sites délocalisés), qui supervise l’engagement des moyens aériens, doit piloter le remplacement de la composante « Trackers » de ces mêmes moyens d’ici à l’horizon 2016 et devrait, en toute logique, se voir confier le pilotage du projet de déménagement (également à l’échéance de fin 2016) de la base aérienne de la sécurité civile (BASC) de Marignane (Bouches-du-Rhône) à Nîmes (Gard), annoncé par le ministre de l’intérieur en janvier 2013. 5 Les superficies des feux sont en diminution de 11,7 % en 2012 par rapport à 2011 et de 58 % par rapport à la moyenne décennale (source DGSCGC, fiche « Bilan des feux de forêts en 2012 »).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les écarts constatés entre les crédits ouverts en LFI et ceux disponibles (+ 66,23 M€ en AE et + 14,79 M€ en CP) résultent de reports de crédits (+ 66,14 M€ en AE et + 17,98 M€ en CP) , d’autres mouvements (transferts, décret d’avance, pour + 2,95 M€ en AE et pour – 0,33 M€ en CP), de fonds de concours et d’attribution de produits (pour 16,16 M€ en AE et en CP), atténués par des annulations de crédits en AE et en CP d’un montant de 19,02 M€.
 
@@ -289,7 +280,6 @@ Dans un périmètre de mission inchangé par rapport à 2011, les crédits allou
 La programmation budgétaire initiale soumise à l’avis du contrôleur budgétaire et comptable ministériel (CBCM) prévoyait, comme condition d’équilibre, l’emploi des crédits mis en réserve ainsi que le bénéfice de reports importants pour les deux programmes de la mission.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SECURITE CIVILE 11 -->
 
 Tout en rappelant que l’emploi des crédits mis en réserve ne pouvait être tenu pour acquis et que la consommation des crédits devait être prévue dans la limite des crédits disponibles hors réserve, le CBCM a émis un avis favorable à cette programmation.
 
@@ -315,7 +305,6 @@ Données CBCM (avis sur les documents prévisionnels de gestion du 17 février 2
 Pour parvenir à l’équilibre, la programmation budgétaire initiale postulait donc, ab initio, l’emploi des crédits de la réserve de précaution, tant pour les dépenses de rémunération (titre 2) que pour d’autres dépenses (hors titre 2). Or l’équilibre budgétaire initial ne saurait être établi en postulant la mobilisation de la réserve de précaution, qui doit conserver son caractère d’ultime assurance pour faire face à des aléas exceptionnels6. A fortiori pour une mission dont une part significative des dépenses dépend d’aléas, les dépenses prévisibles pour faire face aux aléas courants (évaluées sur la base de celles d’une année « moyenne ») devraient être financées sans faire appel aux crédits mis en réserve, précisément pour financer l’exceptionnel.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Recommandation n° 2 : Ne pas adopter un document prévisionnel de gestion (DPG) qui anticipe la levée totale ou partielle de la réserve de précaution.
 
@@ -324,7 +313,6 @@ Pour parvenir à cet objectif, la Cour recommande que les conséquences budgéta
 [^6]: 6 Comme prescrit par la circulaire du Premier ministre du 14 janvier 2013 relative aux règles pour une gestion responsable des dépenses publiques. 7 Ainsi les crédits des postes « emploi des colonnes de renfort », et « crédits d’extrême urgence » ont été inscrits en LFI, selon la DGSCGC, sur la base de « provisions calculées en 2009 à partir de la consommation moyenne des cinq années précédentes ». Bien que 2012 ait été une année de basse intensité opérationnelle, les crédits exécutés ont excédé de 72 % ceux prévus en programmation initiale pour les crédits d’extrême urgence et de 16 % ceux prévus pour les colonnes de renfort (données DGSCGC). 8 Données communiquées par la DSCGC.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SECURITE CIVILE 13 -->
 
 Recommandation n°3 : Actualiser l’évaluation des coûts opérationnels selon la nature et l’ampleur des sinistres et utiliser cette évaluation  tant pour la programmation budgétaire que pour la maîtrise de son exécution.
 
@@ -349,7 +337,6 @@ La mission a bénéficié en 2012 d’importants reports (66,15 M€ d’AE et 1
 [^9]: 9 Les reports de 2010 à 2011 s’élevaient à 64,27 M€ d’AE et à 24,43 M€ de CP. ).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le report des CP sur le programme 161- Intervention des services opérationnels (16,06 M€10), au-delà du plafond de 3 % des crédits initiaux fixé  par la LOLF 11, demandés pour l’acquisition d’un avion de liaison « Pilatus », l’acquisition, par le ministère de la défense, d’un hélicoptère polyvalent de type « Dauphin » ainsi que pour régler à ce ministère des prestations aéronautiques menées pour le compte de la DGSCGC12, a été autorisé par un arrêté du 29 mars 2012.
 
@@ -378,7 +365,6 @@ Les reports d’AE de 2011 à  2012 avaient pour origine :
 [^10]: 10 Hors report de fonds de concours (données CHORUS). 11 En son article 15-II.2°. 12 Les acquisitions d’hélicoptères pour la sécurité civile ainsi que les contrats de maintenance en condition opérationnelle sont gérés par le ministère de la défense pour le compte de la DGSCGC. 13 Autorisés par arrêté du 29 mars 2012 portant report de crédits, pour les AE ne provenant pas de fonds de concours
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SECURITE CIVILE 15 -->
 
 Selon la DGSCGC, ces « glissements » sont dus à la moindre disponibilité des budgets, à la complexité des projets ainsi qu’à la multiplicité des acteurs concernés.
 
@@ -397,7 +383,6 @@ Recommandation n° 3 : - Poursuivre les progrès dans la facturation des recette
 [^14]: 14 Arrêté du 31 janvier 2012, relatif au montant des contributions financières des services d’incendie et de secours au fonctionnement de l’infrastructure nationale partageable des transmissions pour l’année 2012
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 3 - Des transferts croisés avec le ministère de la défense
 
@@ -420,7 +405,6 @@ Par décret d’avance du 30 novembre 2012, le programme 161-Intervention des se
 [^15]: 15 Programmes 146 – Equipement des forces et 178 - Préparation et emploi des forces. 16 Des programmes 178 – Préparation et emploi des forces et 212 – Soutien à la politique de défense, vers le programme 161- Intervention des services opérationnels.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SECURITE CIVILE 17 -->
 
 - la hausse corrélative des cotisations au compte d’affectation spéciale - Pensions (pour 0,5 M€).
 
@@ -451,7 +435,6 @@ Données CHORUS – Tableau Cour des comptes
 Des crédits de titre 2 ne sont ouverts que sur le programme 161-Intervention des services opérationnels. En raison de leur forte consommation, aucune fongibilité asymétrique n’était possible.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Si des mouvements budgétaires ont été opérés, notamment en fin de gestion, ils ont porté sur des redéploiements de crédits au sein d’une même action, sans que le responsable des programmes n’ait à recourir à la fongibilité, que ce soit pour traduire des choix de gestion ou pour faire face à des contraintes budgétaires.
 
@@ -474,7 +457,6 @@ Le schéma d’emplois a été réalisé dans les conditions suivantes :
 [^17]: 17 Equivalent temps plein travaillé. 18 Selon la DGSCGC, « les flux d’entrée et de sortie inscrits au PAP 2012 retraçaient des mouvements externes. Les 486 entrées et 509 sorties exécutées en 2012 regroupent les mouvements internes et externes ».
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SECURITE CIVILE 19 -->
 
 - rattachement de la division immobilière de la DGSCGC à la direction de l’évaluation de la performance et des affaires financières et immobilières (DEPAFI) du ministère (- 6 ETPT) ;
 
@@ -495,7 +477,6 @@ Ce plafond d’emplois autorisés n’a pas été complètement utilisé, l’é
 [^19]: 19 159,39M€ pour 2451 ETPT, soit un coût moyen, charges comprises, de 65 030 € par ETPT.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Au terme de l’exercice 2012, les dépenses de personnel auront progressé de 4 % entre 2011 et 201220, malgré un effectif en diminution de 0,3 %21.
 
@@ -521,7 +502,6 @@ Ces dépenses couvrent, à titre principal :
 - pour le programme 128 – Coordination des moyens de secours : la participation au financement du centre régional d’alerte aux tsunamis pour l’atlantique nord et la méditerranée (CRATANEM), la subvention de fonctionnement de l’ENSOSP, les charges de fonctionnement de 20 De 155,67 M€ à 161,85 M€ (données CHORUS). 21 Hors contribution au CAS – Pensions, la progression est de 3,2 %, de 113,7 M€ en 2011 à 117,3 M€ en 2012 (données : direction du budget)
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SECURITE CIVILE 21 -->
 
 l’INPT et la mise à disposition du ministère de l’intérieur de sapeurs-pompiers des SDIS ainsi que de la BSPP ;
 
@@ -540,7 +520,6 @@ Les dépenses d’intervention représentent près de 25 % (110,64 M€ en CP) d
 Ces crédits, rassemblés au sein du programme 128 – Coordination des moyens de secours couvrent les sommes versées au titre des colonnes de renfort, des actions de prévention des feux de forêt et des aides d’extrême urgence, la subvention à la BSPP, les pensions et les prestations rattachées versées au titre du régime d’indemnisation des sapeurs-pompiers volontaires (RISP), la subvention au fonds d’aide à l’investissement zonal des SDIS (FAI) ainsi que la subvention au service interdépartemental de la protection civile (SIPC) de la préfecture de police.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t224 pages=22 -->
 - **Titre** : Evolution 2010 – 2012 des dépenses d’intervention comptabilisées sur le titre 6  du programme 128 – Coordination des moyens de secours de la mission Sécurité civile – en €
@@ -569,7 +548,6 @@ Données CBCM pour 2012 (*) Données DGSCGC
 Ces dépenses sont en croissance de près de 11 % par rapport à 2011 (99,89 M€ exécutés en 2011).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SECURITE CIVILE 23 -->
 
 Les dépenses «de guichet » constituées par les crédits d’extrême urgence et ceux dédiés aux colonnes de renfort ont augmenté de plus de 40 %22, malgré les moindres aléas rencontrés en 2012.
 
@@ -592,7 +570,6 @@ La mission Sécurité civile est concernée par deux dépenses fiscales ayant un
 La première, d’un montant non significatif, est l’exonération de droits des successions des sapeurs-pompiers décédés lors d’opérations de secours (article 796-1-8° du code général des impôts - CGI -). 22 De 3,14 M€ en 2011 à 4,41 M€ en 2012 (données DGSCGC). 23 Ainsi, les subventions au titre du fonds d’aide à l’investissement zonal des SDIS (FAI) auront progressé de 3,3 % % de 12,63 M€ en 2011 à 13,05 M€ en 2012. 24 Données CHORUS. 25 Composées de 35,37 M€ d’AENE sur grands projets pour le programme 128-Coordination des moyens de secours, ainsi que de 11,65 M€ d’AENE et 15,7 M€ d’AE mises en réserve en 2011reportées pour le programme 161- Intervention des services opérationnels (données DGSCGC).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La seconde, évaluée dans le PLF 2012 à 20 M€, est l’exonération d’impôt sur le revenu des vacations et des avantages retraite versées aux sapeurs-pompiers volontaires (art. 81-29° du CGI). Cette dépense fiscale, sous-évaluée au regard des estimations évoquées par la Cour pour des dépenses fiscales de nature similaire26, a été réévaluée lors du PLF 2013 à 45 M€.
 
@@ -609,7 +586,6 @@ Enfin, cette exonération, qui porte également sur les prélèvements sociaux31
 [^26]: 26 Dépense fiscale au titre de l’exonération d’impôt sur le revenu des rémunérations des militaires réservistes (Cour des comptes, Rapport public annuel 2011) 27 Plus du tiers des sapeurs-pompiers professionnels (13 500 sur 40 500) sont également engagés comme sapeurs-pompiers volontaires (données DGSCGC). 28 Cf. p.51 et suivantes. 29 Le SSSM regroupe 11 800 professionnels de santé dont 95 % sont des volontaires. Parmi ceux-ci 78 % des médecins sont des praticiens libéraux et plus de 65 % des infirmiers sont des infirmiers hospitaliers (données DGSCGC, annuaire statistique 2012). 30 Défini à l’article 1417 du CGI 31 En application des dispositions des articles 11, 12, 13 et 15-4 de la loi du 3 mai 1996 relative à au développement du volontariat dans le corps des sapeurs-pompiers.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SECURITE CIVILE 25 -->
 
 ### F - Le concours d’un établissement, l’ENSOSP, n’ayant pas la qualité d’opérateur
 
@@ -626,7 +602,6 @@ Le projet est toutefois suspendu en attente de la décision sur  le statut jurid
 [^32]: 32 Donnée Chorus - « Suivi de la consommation des CP par axes d’analyse » 33 Donnée Chorus – « Suivi de la consommation des CP par axes d’analyse » 34 Nucléaire, radiologique, bactériologique, chimique et explosif
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## III - Régularité, performance, soutenabilité
 
@@ -647,7 +622,6 @@ S’agissant de la nouvelle mesure de la performance, la suppression des indicat
 - ainsi, l’indicateur 2.2 du programme 161 – Intervention des services opérationnels qui mesure le taux d’engagement opérationnel des
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SECURITE CIVILE 27 -->
 
 UIISC, en rapportant l’effectif en opération à l’effectif en astreinte, restitue imparfaitement l’efficience de la gestion au regard du coût complet de fonctionnement des unités, en ne prenant pas en compte les coûts annexes résultant des fonctions administratives ou support ainsi que l’incidence des indisponibilités liées à la formation, aux congés ou aux récupérations ;
 
@@ -662,7 +636,6 @@ Parmi les nouveaux indicateurs adoptés, ceux relatifs au ratio de dépenses hor
 [^35]: 35 En moyenne, durant les 10 dernières années, 13 130 ha ont été touchés par le feu dans les départements méditerranéens, pour 3 430 ha (20% des surfaces affectées) dans les départements du sud-ouest. Mesuré sur la période estivale, ce ratio est de 12,5 % (données DGSCGC). 36 L’indicateur révèle que le ratio augmente entre 2010 et 2011 de 88% pour les « Canadairs » et se stabilise en 2012 à 9 points au-dessus de l’objectif visé (25% pour un objectif de 16 %). Ce ratio progresse de 55% pour les « Trackers » et se stabilise 7 points au-dessus de l’objectif (19% pour 12 %). Le ratio afférent aux « Dash 8 », après avoir fortement augmenté, retrouve un niveau compatible avec l’objectif fixé (10%). Pour sa part, celui afférent au « Beech » reste à un niveau inférieur à l’objectif fixé (3,3 % pour un objectif de 8,5%).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 S‘agissant des indicateurs reconduits, les objectifs poursuivis ne sont pas tous atteints37.
 
@@ -699,7 +672,6 @@ La décroissance (- 7,6%) des restes à payer de la mission Sécurité civile t�
 [^37]: 37 Le taux d’adhésion des SDIS à l’infrastructure Antares/INPT (indicateur 2.2 du programme 128) a été réalisé conformément à l’objectif de 70 %. L’indicateur (1.2 du programme 128) de maîtrise des incendies afin qu’ils ne dépassent pas 5 hectares a été réalisé à 94% pour un objectif de 96%. L’indicateur de mobilisation des colonnes de renfort pendant la campagne « saison feux » (indicateur 1.1 du programme 128) est de 0,03 pour les colonnes préventives (pour un objectif, le plus faible possible, fixé à 0,15) et de 0,13 pour les colonnes curatives (pour un objectif, le plus faible possible, fixé à 0,05). 38 Telle que résultant de la loi de programmation des finances publiques 2011-2014 n°2010-1645 du 28 décembre 2010. 39 Définis comme le solde des engagements passés (éventuellement au titre d’exercices antérieurs), non apurés par des crédits de paiement.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SECURITE CIVILE 29 -->
 
 Toutefois, compris dans les restes à payer, les charges à payer augmentent, de 9,7 M€ (en 2011) à 11,65 M€ (en 2012), notamment pour les dépenses d’investissement  (passant de moins de 0,02 M€ à 0,95 M€) et les dépenses de fonctionnement du programme 128 –Coordination des moyens de secours (en croissance de 1 M€).
 
@@ -720,7 +692,6 @@ Au titre de 2011, Cour avait formulé deux recommandations :
 S’agissant de la première recommandation, tout en prenant note de l’indication selon laquelle la fusion des programmes est envisagée et qu’une proposition en ce sens serait incluse dans le PLF 2014, la Cour renouvelle sa recommandation.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 S’agissant de la seconde recommandation, elle ne peut être regardée comme ayant porté tous ses effets. Elle est reformulée afin d’inclure explicitement les retards dans le recouvrement des contributions des SDIS au financement de l’infrastructure nationale partageable des transmissions.
 

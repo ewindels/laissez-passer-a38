@@ -2491,14 +2491,12 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 ##### ANNEXE 3 : NOTE D’ANALYSE DU PEREN
 
 <!-- p. 129 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Pôle d’Expertise de la Régulation Numérique PEReN
 
 ## RAPPORT D’ANALYSE DES SYSTÈMES ALGORITHMIQUES DU PASS CULTURE
 
 <!-- p. 130 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Table des matières
 
@@ -2546,7 +2544,6 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 <!-- /sommaire -->
 
 <!-- p. 131 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 <!-- sommaire -->
   - Calcul approximatif de l'événement "l'utilisateur a vu la recommandation" — p. 36
@@ -2564,7 +2561,6 @@ Sept tables de données ont été transmises par la SAS. Elles contiennent entre
 <!-- /sommaire -->
 
 <!-- p. 132 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 # Résumé
 
@@ -2593,7 +2589,6 @@ Dans l’étude nous nous sommes penchés sur les données de la période d’oc
 Les modèles de classement et d’extraction ainsi que du code permettant d’interagir avec ces modèles a également été mis à notre disposition via une instance JupyterLab.
 
 <!-- p. 133 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Des 23vues34 Metabase (outil permettant d’éditer et visualiser des tableaux de bords) ont également été partagées3: quelques vues sur le pilotage général du pass et des vues spécifiques à la recommandation.
 
@@ -2610,7 +2605,6 @@ Les données fournies par le pass Culture concernant l’expérience utilisateur
 L'analyse des données d'usage montre que les sessions des utilisateurs sont très courtes en général3: 47% des sessions durent moins de 5 minutes.
 
 <!-- p. 134 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 La durée des sessions est calculée en prenant la différence temporelle entre le premier et le dernier événements disponibles pour chaque session. Cette mesure est approximative et la présence de valeurs aberrantes relativise3la précision des durées présentées ici.
 
@@ -2621,7 +2615,6 @@ Parmi les illustrations clefs sur les usages de l’application, nous pouvons in
 - Plus de 703% des évènements sont liés à la fonctionnalité de recherche.
 
 <!-- p. 135 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 - La majorité des consultations d’offres (613%) se fait via la recherche
 
@@ -2630,19 +2623,16 @@ Parmi les illustrations clefs sur les usages de l’application, nous pouvons in
 1 Note de lecture3: les diagrammes circulaires de ce rapport se lisent du centre vers l’extérieur. Dans cet exemple, 793% des évènements dans l’application dont on peut attribuer l’origine (i.e. l’utilisateur a consenti au pistage au sein de l’application) sont des consultations d’offres (ConsultOffer), et parmi elles, 613% viennent de la fonctionnalité de recherche (search).
 
 <!-- p. 136 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 - La part des évènements et clics depuis la page d’accueil (23Home34) est stable.
 
 <!-- p. 137 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 - Quelques tendances3se dégagent sur la période : la recherche diminue légèrement, tandis que d’autres évènements comme le partage et la mise en favori augmentent légèrement également.
 
 - La part des différents évènements en fonction de la durée de la session ne change pas significativement. La qualité et la granularité des données ne permettent pas d’aller plus loin dans l’analyse.
 
 <!-- p. 138 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Commentaires sur les données disponibles
 
@@ -2667,7 +2657,6 @@ Pour l’éditorialisation, des listes d’offres sont composées manuellement p
 2 Voir par exemple la page d’accueil de l’application web du pass Culture https://passculture.app/accueil.
 
 <!-- p. 139 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 d’accueil thématiques (e.g. cinéma, musique) sous la forme de carrousels d’offres. Le choix d’afficher ces carrousels peut être fait de manière programmatique, sur la base de critères d’âge par exemple.
 
@@ -2676,7 +2665,6 @@ Capture d'écran de la page d’accueil – utilisateur non authentifié, applic
 Pour la recommandation, il n’y a pas besoin de composer la liste manuellement car elle est automatiquement générée par l’algorithme en fonction de l’utilisateur. Ce type de recommandation est utilisé à la fois sur les pages d’accueil (comme l’éditorialisation) mais également sur les pages d’offres (comme 23offres similaires34). Dans ce dernier cas, les recommandations sont faites sur la base de l’offre présentée sur la page et d’une personnalisation utilisateurs.
 
 <!-- p. 140 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Capture d'écran des recommandations en bas d’une page offre – utilisateur non authentifié,
 
@@ -2695,7 +2683,6 @@ Le catalogue du pass Culture comprend plus de 100 millions d’offres
 3 Une offre correspond à un produit culturel associé à une modalité ou un lieu de consommation.
 
 <!-- p. 141 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 d’23items34 (produits culturels génériques, e.g. le titre d’un livre). Le processus de recommandation fait un tri parmi toutes ces offres pour n’en proposer que 40 à l’utilisateur sur l’application, et ce en quelques secondes au maximum. Pour atteindre ce nombre avec ce niveau de performance, la recommandation se fait au moyen de plusieurs filtres.
 
@@ -2726,7 +2713,6 @@ Chaque tour utilise des caractéristiques propres aux objets qu’elles représe
 4 23Two-tower model34, décrit plus en détail sur https://www.hopsworks.ai/dictionary/two-tower-embedding-model (en anglais)
 
 <!-- p. 142 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Pour projeter les deux types d’objets dans un même espace, le modèle utilise des données d’interaction entre items et utilisateurs, typiquement les clics et les réservations.
 
@@ -2784,7 +2770,6 @@ chaque arbre de l'ensemble est entraîné séquentiellement pour corriger l'erre
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ici.
 
@@ -2847,7 +2832,6 @@ lequel il se trouve),
 7 IRIS ou 23Îlots Regroupés pour l'Information Statistique34, voir https://www.insee.fr/fr/metadonnees/definition/c1523. 8 Variable qui ne peut prendre que deux valeurs distinctes (e.g. 23vrai34 et 23faux34).
 
 <!-- p. 144 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Les données pré-entraînées
 
@@ -2882,7 +2866,6 @@ On peut cependant remettre en question le dernier encodage qui se base sur la co
 9 https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2 10 https://huggingface.co/sentence-transformers/clip-ViT-B-32
 
 <!-- p. 145 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ## Analyse du catalogue d’offres
 
@@ -2891,21 +2874,18 @@ On peut cependant remettre en question le dernier encodage qui se base sur la co
 Le catalogue est très largement dominé par le livre papier (843% des offres), et dans une moindre mesure la musique (153% des offres). Ceci s'explique en partie par le fait que pour un livre donné, en moyenne près de 60 offres sont disponibles dans différentes librairies (la médiane se situe à 3 offres par livre et, pour les titres les plus populaires, plus de 2000 offres peuvent être recensées).
 
 <!-- p. 146 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Les réservations sont également principalement faites pour des livres papier (713% des réservations, 183% pour les seuls mangas). Les films (au cinéma ou en VOD, 153%) et la musique (enregistrée ou live, 73%) sont aussi des postes de réservations importants.
 
 On notera aussi la part non négligeable de réservations dédiées à l'achat de "matériel" (créatif ou musical, 33%). Cette part monte à près de 113% si l’on s’intéresse au montant dépensé et non au simple nombre de réservations. Cela s’explique par le fait que le prix moyen de l’achat d’un instrument sur la plateforme est de 165 euros, bien au-delà des prix moyens des autres catégories.
 
 <!-- p. 147 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 La part du spectacle dans les réservations est très faible (0,63%).
 
 Pour ce qui est des recommandations, il semble que la partie "diversification" du modèle joue son rôle car elles présentent une répartition plus homogène que les réservations à travers les différentes catégories. On remarquera la forte proportion de contenu numérique (livre numérique, VOD, téléchargement et streaming musical, musée virtuel, presse en ligne, etc.) dans ces recommandations.
 
 <!-- p. 148 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Exploration du catalogue
 
@@ -2920,7 +2900,6 @@ A l'autre extrémité du spectre, les catégories LIVRE et MUSIQUE_ENREGISTREE s
 On notera aussi le fait que plus de 20% des offres INSTRUMENT et BEAUX_ARTS ont été réservées sur la période de l’étude alors qu'elles représentent respectivement 60k et 110k offres. Ceci est sans doute à mettre en lien avec la performance du matériel créatif sur la plateforme. De manière surprenante, le catalogue d'instruments est très peu exploré par la recommandation avec seulement quelques dizaines d'offres recommandées au moins une fois.
 
 <!-- p. 149 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Performance de la recommandation
 
@@ -2959,7 +2938,6 @@ MUSEE, stages en ligne pour PRATIQUE_ART) tirent une part conséquente (majorita
 D’un autre côté, l'offre "physique", toutes catégories confondues (billetterie, matériel, livres), tire moins de 5% de ses réservations de la recommandation.
 
 <!-- p. 150 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ###### Offres virtuelles ou physiques
 
@@ -2990,7 +2968,6 @@ En effet, un utilisateur pourrait être plus à même de réserver une offre rec
 Comme le modèle est entraîné pour optimiser les réservations et qu’il prend en compte le prix des offres, il n’est donc pas étonnant que les offres gratuites soit surreprésentées dans la recommandation.
 
 <!-- p. 151 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 # Diagnostics et préconisations
 
@@ -3009,7 +2986,6 @@ Par exemple, le type des offres est souvent absent et est remplacé par le lieu 
 23physique34. Enfin le nombre de modalités de la catégorie 23lieux3de consommation 4 est significativement grand par rapport au nombre de modalités des autres catégories.
 
 <!-- p. 152 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Recourir à une métrique plus généralisable
 
@@ -3028,7 +3004,6 @@ La prise en compte des lieux à un grain aussi fin rend impossible toute analyse
 [^11]: 11 Cet article de recherche présente la notion de true diversity https://arxiv.org/abs/2001.01296 (en anglais).
 
 <!-- p. 153 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Piloter via des métriques simples
 
@@ -3049,7 +3024,6 @@ Pour piloter les choix algorithmiques et éditoriaux au sein de l’application,
 L'A/B testing, (ou test fractionné), est une méthode expérimentale utilisée pour comparer deux versions d'un même élément (généralement une page web ou une application mobile) afin de déterminer celle qui génère les 23meilleurs34 résultats selon l’objectif poursuivi (e.g. le taux de conversion ou le temps de session) auprès d'un échantillon représentatif d'utilisateurs.
 
 <!-- p. 154 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### État des lieux des pratiques
 
@@ -3076,7 +3050,6 @@ Par exemple, dans le cadre du système de recommandations, une telle politique p
 coordonnées géographiques de l’utilisateur, gratuité de l’offre – à l’aune de la conversion, ou encore de tester des suggestions d’amélioration comme avoir des algorithmes différenciés par catégories.De la même manière concernant les pratiques éditoriales elle pourrait être utilisée pour contrôler la performance (à l’aune de la diversification, ou de la conversion) de certains carrousels et faire un choix éclairé sur ceux qui sont mis en avant.
 
 <!-- p. 155 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ## Éditorialisation
 
@@ -3091,14 +3064,12 @@ L’éditorialisation propose 2,6 fois moins de contenu gratuit que la recommand
 1,4 fois plus que la recherche.
 
 <!-- p. 156 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Les offres consommées
 
 Quant aux catégories d’offres consommées via l’éditorialisation, le cinéma (vente à distance, cartes) est très représenté : il représente 513% des réservations pour l’éditorialisation, contre seulement 6,13% pour la recommandation et 133% pour la recherche. Par comparaison, ces parts sont de32,13%, 32,73% et 0,933% pour le musée.
 
 <!-- p. 158 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Exploration des performance de certaines pages d’accueil
 
@@ -3113,7 +3084,6 @@ En l’absence d’A/B testing généralisé, ces observations de performance so
 - La home 23Fashion Week34 a été vue plus de 200 000 fois malgré un taux de conversion extrêmement faible (0,023%, soit plus de dix fois moins que la home principale). Ces 200 000 vues ont eu lieu sur une semaine, ce qui indique une utilisation massive puisque cela correspond à la moitié du rythme de la home générale.
 
 <!-- p. 159 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 - Les homes thématiques (cinéma, lecture, musique) affichent des performances respectivement 20, 10 et 4 fois supérieures à celles de la home principale, mais sont au moins 10 fois moins montrées.
 
@@ -3138,7 +3108,6 @@ Par défaut, le seuil est fixé à 2 réservations ou 25 consultations d'offres,
 Notons que dans le cas des utilisateurs qui n’ont pas consenti au pistage sur l’application, seul le modèle cold start est utilisé pour générer des recommandations, faute de données.
 
 <!-- p. 160 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Analyse du temps du cold start
 
@@ -3167,7 +3136,6 @@ Dans les deux cas, le score de diversification moyen est plus faible pour le col
 Ces résultats différents pour les 15-17 ans ne sont pas surprenants, ces derniers ayant moins d’ancienneté et donc de réservations, et encore moins de réservations payantes compte tenu de leur budget limité. Le cold start prend donc une place plus importante dans leur bref temps d'utilisation. Le meilleur taux de conversion chez les plus jeunes utilisateurs peut aussi s’expliquer par le fait qu'ils ont moins de pratiques culturelles personnelles établies et s'identifient plus facilement aux produits populaires.
 
 <!-- p. 161 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Pour les 18-20 ans,  contrairement à ce qu'aurait pu faire croire l'analyse de la période du cold start, il semble qu'il compte tout de même pour la moitié des recommandations vues sur la plateforme. Le modèle personnalisé est toutefois bien plus efficace avec un taux de conversion presque 9 fois supérieur et un impact légèrement plus positif sur le plan de la diversification.
 
@@ -3194,7 +3162,6 @@ Cela pourrait au contraire engager l’utilisateur davantage avec l'application3
 A noter que ces informations supplémentaires pourraient non seulement aider le modèle de sélection à trouver des offres pertinentes mais aussi renseigner sur la diversification apportée par ces offres (étant données les pratiques culturelles existantes) et aider le modèle de classement.
 
 <!-- p. 162 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ###### Retours d’utilisateurs au fil du temps
 
@@ -3221,7 +3188,6 @@ Ainsi le modèle de cold start ne serait utilisé que pour pallier la déficienc
 Il est possible également de chercher à augmenter l’engagement en utilisant différents ressorts ludiques. Par exemple, le recours à des badges pour récompenser la réservation d’un type d’offre, les quiz ou autres défis en tout genre (e.g. code QR à scanner) sont autant de moyens de cerner les intérêts des utilisateurs et augmenter l’utilisation de l’application afin d’améliorer la recommandation ou encore la diversification.
 
 <!-- p. 163 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ## Les problématiques du modèle de classement
 
@@ -3250,7 +3216,6 @@ Il serait avantageux d'utiliser deux modèles différents puis de combiner les p
 Cela permettrait de mener des analyses plus poussées de comparaison des probabilités prédites par le modèle en production avec la distribution effective des événements (via une étude de la calibration du modèle
 
 <!-- p. 164 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 12 par exemple). On pourrait également comparer la
 
@@ -3279,7 +3244,6 @@ Dans certains cas donc, le modèle estime à tort que certaines recommandations 
 [^12]: 12 Présentation sur le concept de calibration de modèle disponible sur https://www.tidyverse.org/blog/2022/11/model-calibration/ (en anglais).
 
 <!-- p. 165 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Inversement, le modèle omet certaines recommandations qui ont bien été vues par l’utilisateur. C’est le cas notamment à chaque fois que l’utilisateur parcourt un carrousel de recommandations mais ne clique sur aucune de ses offres.
 
@@ -3294,7 +3258,6 @@ Les résultats de cette analyse montrent que la position géographique absolue d
 Si l’on approfondit l’analyse en s’intéressant aux seuils de décision utilisés dans l’arbre du modèle, on observe que les positions des utilisateurs autour de Paris prédominent. Cela signifie que le modèle accorde en retour une importance toute particulière aux
 
 <!-- p. 166 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ###### utilisateurs basés à Paris. Toutes choses égales par ailleurs, le modèle fait un tri différent des offres selon que l’utilisateur est à Paris ou en province. Tout cela peut sans doute s’expliquer par la prévalence des données 23parisiennes34 dans les données d’entraînement du modèle, du simple fait de la densité d’utilisateurs supérieure en région
 
@@ -3315,7 +3278,6 @@ l'éditorialisation parfois gérée à l'échelle locale avec des chargés de te
 L'analyse après croisement des bases de données sur les utilisateurs, les offres et les réservations montre des taux de réservation via la recommandation, l'éditorialisation et la recherche très proches entre les départements ou niveau de ruralité.
 
 <!-- p. 167 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### La consommation d’offres numériques
 
@@ -3337,7 +3299,6 @@ La consommation d'offres numériques représente environ 15% de la consommation 
 Les données sont non-significatives (car trop peu d’effectifs) sur certains territoires ultramarins (e.g. Saint-Pierre-et-Miquelon, Saint-Martin) et justifient certaines valeurs limites. Ces territoires ne donnent pas lieu à une consommation particulièrement prononcée d’offres numériques.
 
 <!-- p. 168 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 ### Les déplacements entre départements
 
@@ -3378,7 +3339,6 @@ De même, la catégorie 23Musique enregistrée34 bénéficie d’une synchronisa
 [^13]: 13 Il s’agit des couples3: 01-69, 04-13, 07-26, 08-51, 09-31, 23-87, 27-76, 32-31, 39-25, 43-42, 48-34, 70-25, 77-75, 78-75, 81-31, 82-31, 91-75, 92-75, 93-75, 94-75, 95-75
 
 <!-- p. 169 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Pour le reste des catégories, fournir tous les détails correspondant aux offres mises en ligne est à la charge de l’offreur.
 
@@ -3407,7 +3367,6 @@ Le modèle d’extraction utilise le rayon comme caractéristique. Or cette vale
 Une notion de genre existe aussi pour la musique (via le champ offer_type_label) et le cinéma (via le champ movie_genres) mais ces champs ne sont pas utilisés par le modèle.
 
 <!-- p. 170 -->
-<!-- entete-page: Rapport d’analyse des systèmes algorithmiques du pass Culture – PEReN - 02/05/2024 -->
 
 Il serait intéressant d'utiliser ces champs ainsi que d‘étiqueter d'autres types d'offres avec une notion similaire (e.g. le théâtre) et voir si cela contribue à l'amélioration du modèle.
 

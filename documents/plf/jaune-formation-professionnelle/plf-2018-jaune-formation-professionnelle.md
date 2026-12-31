@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -112,14 +111,12 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 5 -->
 
 # PREMIÈRE PARTIE
 
 ## Les orientations, crédits et lois de finances
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 ## 1. Les orientations de la politique de formation professionnelle en France et dans l’Union européenne
 
@@ -150,7 +147,6 @@ Depuis la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisa
 Le CPA est un compte qui est ouvert pour chaque personne qui débute sa vie professionnelle et qu’elle gardera jusqu’à sa retraite. C’est un droit universel qui concerne tous les actifs, quel que soit leur statut. Ainsi, seront concernés d’ici 2020 les salariés du secteur privé, les agents publics, les agents consulaires, les travailleurs indépendants, les demandeurs d’emploi. Les droits sont attachés à la personne : quels que soient les changements d’emploi ou de statut, le CPA suit la personne et elle conserve ses droits.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 7 -->
 
 La mise en œuvre du CPA a permis de porter une attention particulière pour certains publics avec la mise en œuvre de nouveaux droits :
 
@@ -181,7 +177,6 @@ Proposé par cinq opérateurs nationaux – Pôle emploi, l’association pour l
 Comme pour le CPF, le CEP affiche une nette progression en passant de 732 195 bénéficiaires de conseil en évolution professionnelle en 2015 à 1 541 544 en 2016. La très grande majorité de ces bénéficiaires sont des personnes en recherche d’emploi (89,5 %). Les prestations mobilisées sont essentiellement un appui à l’élaboration et à la validation du projet professionnel, la réalisation de diagnostics de situation professionnelle et l’ingénierie financière.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 L’ensemble des travaux de mise en œuvre opérationnelle relatifs au CEP et au CPF ont été menés en concertation avec les acteurs impliqués : utilisateurs, organismes paritaires agréés (OPCA et Fongecifs), représentants des missions locales, des Régions, de l’APEC et de Pôle emploi, organismes de formation, entreprises.
 
@@ -212,7 +207,6 @@ Ainsi, malgré la baisse de l’obligation légale de financement pour les entre
 Par ailleurs, pour ces structures, le mécanisme individualisé de conventionnement avec l’État permettant de tenir compte de leurs spécificités et de leurs performances de gestion, initié en 2012  dans un cadre triennal a été renouvelé sur la période 2015-2017. Cette deuxième génération de COM a permis de poursuivre les efforts de rationalisation des coûts de gestion et d’information des structures avec une réduction de ces coûts d’environ 50 M€ (soit 10%) de 2014 à 2016, dans un contexte de mise en œuvre de réforme (création du CPF, réforme de la collecte). Pour 2018, un avenant reconduisant d’un an la Convention d’objectifs et de moyens est en cours de négociation avec les OPCA, dans l’attente de la réforme de la formation professionnelle.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 9 -->
 
 ##### 1.1.4. Formation des demandeurs d’emploi : une compétence décentralisée, une contribution forte des partenaires sociaux et un effort d’investissement de l’État lancé en 2018
 
@@ -243,7 +237,6 @@ Le Premier ministre a présenté le 25 septembre 2017 un grand plan d’investis
 Sur le champ de la mission Travail et Emploi, ce plan d’investissement dans les compétences sera d’une part axé sur la formation des demandeurs d’emploi faiblement qualifiés : un million d’actions de formations seront financées en leur direction sur la durée du quinquennat, auxquelles il faut ajouter les actions de formations ouvertes à distance (FOAD) non ciblées spécifiquement sur le public faiblement qualifié.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 Il est d’autre part prévu la formation et l’accompagnement d’un million de jeunes faiblement qualifiés : actions de formation, actions de préparation aux dispositifs d’alternance (de façon à maximiser l’efficacité de ces derniers), Garantie Jeunes, Accompagnement Intensif Jeunes.
 
@@ -276,7 +269,6 @@ Dans ce contexte, la Commission (DG emploi) a lancé en juin 2016, une initiativ
 D’ici 2018 sont notamment prévus : une proposition visant à revoir les compétences clé (4e trimestre 2017), une éventuelle révision du cadre européen de référence pour l’assurance de la qualité (CERAQ) et du système européen de crédit d’apprentissages (ECVET) pour l’enseignement et la formation professionnels, une initiative en faveur des compétences et des emplois numériques (fin 2016), une proposition relative à la révision du cadre EUROPASS et une initiative concernant le suivi des diplômés.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 11 -->
 
 Par ailleurs le rythme des travaux en cours s’accélère dont la promotion de toutes les possibilités d’apprentissage par le travail et sur le lieu de travail avec la validation de l’apprentissage non formel et informel, le soutien accru à la mobilité des apprenants et la poursuite des efforts de modernisation avec le soutien aux enseignants et aux formateurs. Cette priorité accordée par l’Union européenne aux thématiques de la formation professionnelle et de l’apprentissage tout au long de la vie, a été renforcée en 2017 à l’occasion de la publication de la proposition de Socle des droits sociaux le 26 avril 2017. Cette proposition intègre une Recommandation de la Commission européenne et une proclamation institutionnelle composée de 20 principes, dont le premier principe consacre le droit de « toute personne à une éducation, une formation et un apprentissage tout au long de la vie inclusifs et de qualité, afin de maintenir ou d’acquérir des compétences lui permettant de participer pleinement à la société et de gérer avec succès les transitions sur le marché du travail ».
 
@@ -289,7 +281,6 @@ Un ensemble d’initiatives menées au niveau européen et au niveau national vi
 La ministre du travail a adressé une lettre de mission à M. Jean Arthuis, ancien ministre et député européen, pour identifier les freins à la mobilité à partir des expérimentations menées et des propositions en cours de l’IGAS, dans l’objectif de porter à 15 000 le nombre d’apprentis mobiles d’ici 2022. Des propositions sont attendues en particulier sur l’adaptation du cadre juridique, des référentiels et des outils pédagogiques et sur la valorisation de la mobilité.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 ## 2. Le financement par l’État (mission Travail et Emploi) de la formation professionnelle et de l’apprentissage en 2016
 
@@ -330,7 +321,6 @@ L’État a financé en 2016 un plan exceptionnel de formation de 500 000 person
 Ce plan a été prolongé sur l’année 2017, avec le financement de 200 000 formations supplémentaires par rapport au socle 2015. A compter de 2018, cet effort en faveur de la formation des personnes en recherche d’emploi sera intégré au Grand plan d’investissement, qui a été présenté par le Premier ministre le 25 septembre 2017.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 13 -->
 
 Ces plans sont mis en œuvre, d’un point de vue opérationnel, par les Régions et par Pôle Emploi : ce sont ces acteurs qui effectuent les achats de formation au bénéfice des demandeurs d’emploi et qui réalisent donc, au sens de la comptabilité nationale, la dépense finale au bénéfice de ce public.
 
@@ -367,7 +357,6 @@ Il finance aussi les dépenses liées à la rémunération du régime public des
 Il finance enfin deux programmes de formation professionnelle à destination de publics spécifiques, le programme « Compétences-clés » et le programme « Actions adaptées aux besoins des personnes illettrées et des personnes sous main de justice », sur le territoire de Mayotte. Sur ce territoire, ces deux programmes sont toujours de la compétence de l’État car la loi du 5 mars 2014 relative à la formation, à l’emploi et à la démocratie sociale n’y est pas applicable. Cette compétence sera décentralisée au 1er janvier 2018 dans le cadre de l’application du code du Travail à Mayotte à cette même date.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 ##### Systèmes d’informations de la formation professionnelle
 
@@ -400,7 +389,6 @@ La ressource régionale pour l’apprentissage est composée :
 -d’une part dynamique, qui correspond au solde des recettes de taxe d’apprentissage restant après le versement de la part fixe. La répartition régionale de cette part dynamique est faite, dans une logique de péréquation, selon des critères prenant en compte les disparités régionales dans les versements de la taxe d’apprentissage mais également l’évolution des effectifs régionaux d’apprentis inscrits dans les centres de formations d’apprentis et les sections d’apprentissage et leur répartition dans les formations conduisant aux premiers niveaux de qualification (niveaux IV et V) et celles de niveau supérieur (post-baccalauréat).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 15 -->
 
 La part fixe de la ressource régionale pour l’apprentissage est versée via le programme 787 du CAS, « Répartition régionale de la ressource régionale consacrée au développement de l’apprentissage », tandis que sa part dynamique est versée via le programme 790, « Correction financière des disparités régionales de taxe d’apprentissage et incitations au développement de l’apprentissage ».
 
@@ -447,7 +435,6 @@ L’effort financier de l’État doit aussi être mesuré au regard des dépens
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Programme 102 Financement de la formation professionnelle et de l'apprentissage - Crédits budgétaires de la mission Travail et Emploi en M€ | Éxécution 2016 › AE | Éxécution 2016 › CP | LFI 2017 › AE | LFI 2017 › CP | PLF 2018 › AE | PLF 2018 › CP | Variation 2017/2018 › CP | Variation 2017/2018 › % |
@@ -508,7 +495,6 @@ place un portail numérique, des comptes CPA accessibles à chacun depuis un esp
 80 M€ en AE et en CP.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES Formation professionnelle 17 -->
 
 ##### x Au 1er janvier 2017, un nouvel établissement public est créé afin de reprendre les missions de service public
 
@@ -535,7 +521,6 @@ compétences transférées par la loi du 5 mars 2014 relative à la formation pr
 entreprises aux mutations économiques et aux restructurations. Plusieurs dispositifs qui bénéficient auparavant chacun d’une enveloppe budgétaire spécifique seront désormais regroupés au sein d’une dotation globalisée, ceci afin de permettre aux services déconcentrés du ministère de renforcer l’approche intégrée de leur offre de service RH à destination des TPE et des PME.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Formation professionnelle LES ORIENTATIONS, CRÉDITS ET LOIS DE FINANCES PLF 2018 -->
 
 ##### Le financement par l’État de l’apprentissage : synthèse
 
@@ -573,14 +558,12 @@ Par ailleurs, l’État a mis en place plusieurs dispositifs d’aides à destin
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 19 -->
 
 # DEUXIÈME PARTIE
 
 ## La dépense nationale pour la formation professionnelle continue et l’apprentissage
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 ## 1. La dépense nationale pour la formation professionnelle continue et l’apprentissage en 2015
 
@@ -609,7 +592,6 @@ Le 1er janvier 2015, une profonde réforme de la formation professionnelle conti
 [^1]: 1 Suite à la disponibilité de nouvelles données et à la non prise en compte des dépenses directes des entreprises, le niveau de la dépense de formation a été révisé par rapport à la publication sur « La dépense nationale pour la formation professionnelle continue et d’apprentissage en 2014 ». En 2014, le montant de la dépense sans les dépenses directes des entreprises est de 25 334 millions d’euros, soit un montant inférieur de 6 284 M€ (dont 6 281 M€ correspondant à la dépense directe des entreprises).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 21 -->
 
 ##### Les financeurs de la formation continue et de l’apprentissage
 
@@ -661,7 +643,6 @@ Les Opca ont ainsi déboursé, pour les personnes en recherche d’emploi, 106 M
 [^4]: 4 Appels à projets mis en place par la loi du 24 novembre 2009 relative à l’orientation et à la formation tout au long de la vie qui a créé le FPSPP. Ces projets peuvent être entièrement financés par le FPSPP ou cofinancés par les Opca et le FPSPP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 Depuis le 1er janvier 2015, le Compte Personnel de Formation est en place. Il a permis notamment de cofinancer 239 000 formations pour des personnes en recherche d’emploi. C’est le FPSPP qui acquitte ce nouveau canal de financement. En 2015, le FPSPP a non seulement cofinancé les heures acquises au titre du DIF conservées par les actifs mais a permis d’abonder les formations engagées à hauteur de 100 heures : 121 M€6 ont été ainsi versées à Pôle Emploi et aux Régions, les deux principaux financeurs de formation pour les personnes en recherche d’emploi.
 
@@ -709,7 +690,6 @@ La dépense pour les dispositifs ciblés sur les jeunes représente 30,6% de la 
 [^8]: 8 La formation doit être qualifiante, concerner un métier en tension et avoir été prescrite dans le cadre du projet personnalisé d’accès à l’emploi (PPAE).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 23 -->
 
 #### 1.3. La dépense des Régions progresse
 
@@ -755,7 +735,6 @@ De même, les dépenses relatives aux stages de formation à destination des per
 [^9]: 9 Il s’agit de deux aides versées par les régions aux employeurs embauchant un apprenti. Leur montant est d’au moins 1 000 euros par an et par apprenti. La « prime à l’apprentissage », versée par chaque année de cycle, concerne les entreprises de moins de 11 salariés concluant des contrats d’apprentissage. La « prime à l’apprentissage pour le premier ou nouvel apprenti » concerne les entreprises employant jusqu’à 249 salariés et n’est versée qu’une seule année. Les deux dispositifs se cumulent pour les entreprises de moins de 11 salariés. Mis en place le 1er janvier 2014, ils s’inscrivent dans la continuité de l’indemnité compensatrice forfaitaire, supprimée fin 2013, qui était versée quelle que soit la taille de l’entreprise et par chaque année de cycle. A ces deux aides s’ajoutent d’autres aides destinés aux employeurs comme, par exemple, la formation des maîtres d’apprentissage. 10 Pour les dispositifs ciblés sur les jeunes et les personnes en recherche d’emploi, le montant des coûts pédagogiques des stages de formation financés par les Régions est net des financements du FPSPP vers les Régions au titre des heures acquises CPF et de l’abondement exceptionnel de 100 heures, soit 46,2 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 #### 1.4. Une poursuite de la décentralisation de la formation vers les Régions
 
@@ -798,7 +777,6 @@ Outre son intervention directe dans la formation continue, l’État a égalemen
 [^13]: 13 Il s’agit de conventions de formation avec le fonds national de l’emploi (dotation globale déconcentrée), de la politique contractuelle de formation et de la gestion prévisionnelle des emplois et des compétences.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 25 -->
 
 <!-- tableau id=p025-t133 pages=25 -->
 - **Titre** : En millions d’euros (M€)
@@ -832,7 +810,6 @@ En 2015, les dépenses de fonctionnement en faveur des agents hospitaliers conti
 [^15]: 15 Seule la dépense de fonctionnement est prise en compte pour comparer les quantités de formation afin de neutraliser les écarts de salaire entre les différentes fonctions publiques. Les frais de fonctionnement incluent la rémunération des formateurs en face-à-face pédagogique, l’achat de matériel, le coût des structures, les frais d'administration générale (suivi des dossiers, gestion des rémunérations), les frais d'information, de conseil ou d'ingénierie en formation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 ##### Tableau 5. Dépense des fonctions publiques pour leurs agents
 
@@ -865,7 +842,6 @@ Les coûts pédagogiques financés par Pôle emploi baissent de 5,1 %. La diminu
 [^16]: 16 Les montants versés par le FPSPP à Pôle Emploi dans le cadre du compte personnel de formation, soit 75,2 M€, et destinés aux formations qualifiantes n’ont pas été pris en compte dans le calcul des dépenses de Pôle Emploi car ils ont déjà été comptabilisés avec la dépense des entreprises. Ces montants ont été estimés à 30 M€ pour les AFC et à 45,2 M€ pour l’AIF.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 27 -->
 
 ##### Graphique 3. Composantes de la dépense de formation de l’Unédic et de Pôle emploi
 
@@ -882,7 +858,6 @@ Les fonds alloués à l’apprentissage des jeunes sont en recul mais compensés
 Dans un contexte de hausse du chômage, l’effort de formation en faveur des personnes en recherche d’emploi est en hausse. Les financements des entreprises (via les Opca et les appels à projet du FPSPP) pour ce public poursuivent leur croissance de façon soutenue et atteignent 0,82 Md€. La contribution des entreprises a plus que doublé par rapport à 2008 et atteint 16,7 % de la dépense totale pour ce public.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 ##### Tableau 6. Dépense globale par public bénéficiaire
 
@@ -944,7 +919,6 @@ Dans un contexte de hausse du chômage, l’effort de formation en faveur des pe
 [7] Delort A., Mesnard O. (2015), « La dépense nationale pour la formation professionnelle continue et l’apprentissage en 2012 : baisse de la dépense en faveur des jeunes », Dares Analyses n° 014, février.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 29 -->
 
 ### Encadré 1
 
@@ -983,7 +957,6 @@ La dépense dénommée « en faveur des demandeurs d’emploi » dans les public
 Les actifs occupés du secteur privé regroupent les salariés et non-salariés en emploi dans le privé. Les  agents du secteur public regroupent les salariés des trois fonctions publiques (d'État, hospitalière et territoriale). La fonction publique d'État comprend les agents titulaires et non titulaires des ministères (à l’exception des enseignants chercheurs, maîtres d’internat et surveillants d’externat compte tenu de la spécificité de leur emploi) et les militaires. À partir de 2013, les agents hospitaliers comprennent les médecins. Pour les actifs occupés, sont également prises en compte les formations dites post-scolaires qui concernent des étudiants salariés qui reviennent à l’université après une interruption significative dans le cours de leurs études ou bien qui y accèdent pour la première fois après une expérience professionnelle.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 ## Encadré 2
 
@@ -1024,7 +997,6 @@ Pour les autres dispositifs de formation, une contribution obligatoire est toujo
 [^17]: 17 Il était de 0,9% pour les entreprises de 10 salariés ou plus avant la réforme de la formation professionnelle continue.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE Formation professionnelle 31 -->
 
 Par ailleurs, pour le FPSPP, le principe d’une contribution annuelle équivalente à 0,15 % de la masse salariale pour les entreprises de 10 à 49 salariés et à 0,2 % pour celles de 50 salariés ou plus est mis en place. Les OPCA ont ainsi collecté, au titre de l’exercice 2015, 813 millions d’euros pour le compte du FPSPP18. Cette contribution annuelle dépendant de la taille de l’entreprise se substitue au taux de contribution qui était fixé chaque année par la loi entre 5 % et 13 % et selon laquelle le FPSPP devait recevoir un prélèvement sur l’ensemble des sommes dues au titre de l’obligation légale de formation (pour l’historique, voir encadré 3 de [7]). Au final, la contribution totale versée aux Opca par les entreprises de 10 salariés ou plus est de 1 % (tableau A). Sa décomposition selon les différents dispositifs varie suivant la taille des entreprises. De plus, des contributions supplémentaires (conventionnelles ou volontaires) peuvent être versées par les entreprises aux Opca.
 
@@ -1077,7 +1049,6 @@ Le fonds social européen (FSE) intervient en complément de financements nation
 [^18]: 18 Selon le rapport d’activité du FPSPP de l’année 2015
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Formation professionnelle LA DÉPENSE NATIONALE POUR LA FORMATION PROFESSIONNELLE CONTINUE ET L’APPRENTISSAGE PLF 2018 -->
 
 ## Encadré 3
 
@@ -1140,14 +1111,12 @@ Les chiffres de l'année 2015 sont susceptibles d'être révisés à la marge lo
 À la suite de l’actualisation d’un certain nombre de données - certaines dépenses ont été réévaluées à l'aide des données définitives ou recalculées - et de la non-prise en compte des dépenses directes des entreprises,  la dépense globale a été révisée par rapport à la publication sur « La dépense nationale pour la formation professionnelle et l’apprentissage en 2014 ». Au total, la dépense de l’année 2014 est révisée à la baisse de 6 284 M€
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 33 -->
 
 # TROISIÈME PARTIE
 
 ## Les financeurs de la formation professionnelle
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ## 1. Le financement des Régions
 
@@ -1189,7 +1158,6 @@ En 2016, les Régions (hors Guadeloupe et Guyane) ont consacré 5,53 Md€ à la
 Les dépenses de formation professionnelle continue (hors Guadeloupe et Guyane) constituent en 2016 le poste de dépenses le plus important (41,2 %), et davantage encore suite à la loi du 5 mars 2014, qui confie aux Régions la prise en charge de publics spécifiques (personnes sous main de justice, personnes en situation d’illettrisme, etc.). Les dépenses consacrées à l’apprentissage représentent aussi une part très importante des dépenses (35,5 %). Les dépenses pour les établissements de formations sanitaires, sociales et artistiques occupent également une part importante (20,2 %) dans les dépenses de formation depuis la décentralisation de ces formations en 2005. Les dépenses affectées à l’accueil, l’information et l’orientation concernent surtout – pour plus de la moitié – les subventions liées à l’activité des missions locales.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 35 -->
 
 <!-- tableau id=p035-t132 pages=35 -->
 - **Titre** : Evolution de la structure des dépenses de formation des Régions : 2007-2016 (en %)
@@ -1238,7 +1206,6 @@ La structure des dépenses consacrées à la formation professionnelle varie ass
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### 1.1.2. Les dépenses des Régions pour la formation professionnelle continue
 
@@ -1284,7 +1251,6 @@ En 2016, la plus grande partie des financements destinés aux stages pour les pe
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 37 -->
 
 ##### 1.1.3. Les dépenses des Régions pour l’apprentissage
 
@@ -1325,7 +1291,6 @@ En 2016, 68,8 % des dépenses des Régions (hors Guadeloupe) pour l’apprentiss
 En 2016, 80,4 % des dépenses pour les établissements de formations sanitaires, sociales et artistiques concernent les formations sanitaires et 19,2 % les formations sociales. Seules quelques Régions sont intervenues dans le domaine des formations artistiques (Bretagne, Normandie, La Réunion et Martinique) et dans celui des formations sportives (Bourgogne-Franche-Comté, Bretagne Provence-Alpes-Côte d’Azur et Martinique).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p038-t141 pages=38 -->
 - **Titre** : Dépenses des Régions en faveur des établissements de formations sanitaires, sociales et artistiques en 2016 (en milliers d’euros)
@@ -1358,7 +1323,6 @@ En 2016, 80,4 % des dépenses pour les établissements de formations sanitaires,
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 39 -->
 
 ## 2. Les entreprises et les partenaires sociaux
 
@@ -1400,7 +1364,6 @@ Le calcul des pondérations des données 2483 destiné à compenser les formulai
 [^19]: 19 Le taux de participation financière (TPF) correspond aux dépenses déductibles : dépenses internes, dépenses externes (conventions avec des organismes), rémunérations des stagiaires et versements aux OPCA ; le tout rapporté à la masse salariale.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### L’évolution de la participation
 
@@ -1417,7 +1380,6 @@ Depuis 1974 on observe nettement quatre grandes périodes quant aux évolutions 
 Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de redressement qui prend mieux en compte les petites entreprises et augmente leur poids. Cela a pour effet de rectifier le taux de participation financière moyen à la baisse, puisque, leur taux de participation est moindre que celui des plus grandes entreprises, tandis que les montants en valeur absolue sont mieux évalués.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 41 -->
 
 ##### La nature des dépenses
 
@@ -1447,7 +1409,6 @@ En 2014, la hausse du volume des dépenses transitant par les OPCA cesse. Les ve
 (2)Versement à un organisme collecteur agréé au titre de la professionnalisation, au bénéfice du fonds paritaire de sécurisation des parcours professionnels et imputés sur le plan de formation (loi du 24 novembre 2009 et arrêté du 18 janvier 2010). Les versements au FPSPP imputés sur le plan sont déclarés par les entreprises. Les autres versements imputés sur la professionnalisation et le CIF sont versés par les OPCA.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### La participation selon la taille des entreprises
 
@@ -1474,7 +1435,6 @@ Source : Exploitation des déclarations fiscales des employeurs n°24-83, Céreq
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 43 -->
 
 ##### La participation selon les secteurs d’activité économique
 
@@ -1527,7 +1487,6 @@ Les taux de participation financière continuent de varier fortement d’un sect
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 2.2. L’activité des organismes collecteurs paritaires agréés et des instances de régulation
 
@@ -1550,7 +1509,6 @@ Les OPCA ont comptabilisé, en 2016, une collecte globale (collecte légale, con
 Données provisoires 2016
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 45 -->
 
 Données provisoires 2016 - Source DGEFP-SDPFC
 
@@ -1574,7 +1532,6 @@ Activité 2016 des organismes collecteurs paritaires agréés sur la collecte l�
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### 2.2.1. L’activité des Opca agréés au titre du plan de formation des employeurs de 50 à moins de 300 salariés
 
@@ -1611,7 +1568,6 @@ La loi du 5 mars 2014 a permis la mise en place d’un nouveau système de verse
 - 0,40 % de la masse salariale brute annuelle pour les entreprises de plus de 300 salariés et plus.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 47 -->
 
 Pour tous les employeurs, le versement à un Opca est le seul mode libératoire.
 
@@ -1653,7 +1609,6 @@ Données provisoires 2016 - Source DGEFP-SDPFC
 Si seuls les OPCA assurent désormais le rôle de collecteur, les modalités de calcul de cette part n’est pas modifiée : les OPCA collectent la contribution due par les entreprises employant des salariés titulaires d’un contrat de travail à durée déterminée, quelle que soit leur taille, et calculée sur la base de 1 % de la masse annuelle des salaires des titulaires de CDD. Ces fonds sont destinés au financement du congé individuel de formation, de bilan de compétences et de validation des acquis de l'expérience et des actions de formation réalisées dans le cadre du compte personnel de formation de salariés ou d’anciens titulaires de CDD.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### La collecte
 
@@ -1703,7 +1658,6 @@ Données provisoires 2016 - Source DGEFP-SDPFC
 ##### La contribution conventionnelle existait avant la réforme du 5 mars 2014 mais elle n’était pas chiffrable et n’apparaissait pas dans les états statistiques et financiers
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 49 -->
 
 ##### 2.2.9. L’activité des Opca agréés au titre des contributions volontaires
 
@@ -1750,7 +1704,6 @@ Par ailleurs, la loi confie désormais au FPSPP le financement des heures acquis
 Le FPSPP contribue au développement de la formation des entreprises de moins de 10 salariés par des versements complémentaires aux OPCA calculés en fonction de la part de ces entreprises parmi les adhérents de l’organisme.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 L’organisme contribue également au financement de la formation des entreprises de 10 à 49 salariés en assurant auprès des OPCA le versement d’une part des excédents perçus par le FPSPP.
 
@@ -1791,7 +1744,6 @@ Les engagements financiers du FPSPP et du FSE se sont élevés entre 360M€ à 
 [^20]: 20 Au 30 juin 2016
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 51 -->
 
 ##### Le déroulement de la péréquation
 
@@ -1808,7 +1760,6 @@ Entre 2012 et 2015, le FPSPP a également pris en charge, en application d’acc
 Le fonds paritaire a versé à ce titre entre 47 M€ et 100 M€ depuis 2012 (cf. tableau ci-dessous). Aux termes de l’annexe financière 2017, le FPSPP s’est en outre engagé à prendre en charge 100M€ au titre du dispositif, l’État prenant également en charge une enveloppe de 100M€ également.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### - Les affectations résultant de l’application de la loi du 5 mars 2014
 
@@ -1843,7 +1794,6 @@ L’article 8 de la loi n° 2014-891 du 8 août 2014 de finances rectificative p
 Les entreprises peuvent s’acquitter de la taxe d’apprentissage dont elles sont redevables totalement ou partiellement en exposant des dépenses exonératoires. Sont considérées comme dépenses libératoires au titre du « Quota », le concours financier obligatoire au centre de formation d’apprentis (CFA) ou à la section d’apprentissage (SA) formant l’apprenti employé par l’entreprise assujettie, les concours financiers à certaines écoles d’entreprises.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 53 -->
 
 Les dépenses exonératoires au titre du « Hors quota » sont notamment les subventions aux établissements assurant des formations initiales professionnelles et technologiques en dehors du cadre de l’apprentissage, les frais de stage en milieu professionnel, les dons en nature aux établissements de formation etc.
 
@@ -1874,7 +1824,6 @@ L’année de collecte 2016 exposée dans le présent document constitue la prem
 Les données statistiques présentées ci-après relatives à la campagne de collecte 2016 se rapportent aux versements opérés en 2016 par les entreprises assujetties au titre des salaires payés en 2015 par l’intermédiaire des OCTA. Au 31 juillet 2017, 44 ont renseigné les états de collecte et de répartition ; les données relatives à la collecte 2016 sont donc partielles.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### 2.3.3. La collecte et la répartition de la taxe d’apprentissage
 
@@ -1935,7 +1884,6 @@ Ventilation du « Quota » au titre de la collecte 2016 de la taxe d’apprentis
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 55 -->
 
 Ventilation du « Hors Quota » au titre de la collecte 2016 de la taxe d’apprentissage
 
@@ -2007,7 +1955,6 @@ Ventilation de la CSA au titre de la collecte 2016
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 2.4. L’Unédic
 
@@ -2018,7 +1965,6 @@ L’UNEDIC contribue financièrement à l’accès des demandeurs d’emploi à 
 En 2016, 1,265 Md€ a été versé au titre de l’AREF hors cotisations sociales. Le nombre de d’entrées en indemnisation au titre de l’AREF s’est élevé, pour l’année 2016, à 412 151 pour la France entière.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 57 -->
 
 ## 3. Les employeurs publics pour leurs agents
 
@@ -2056,7 +2002,6 @@ La formation professionnelle regroupe les actions de formation continue, les pr�
 [^21]: 21 Avant 2008, les formations obligatoires prévues par le statut étaient auparavant incluses dans la catégorie « formation continue ». Il est donc malaisé de comparer les formations initiale et statutaire ainsi que les formations continue et professionnelle dans la mesure où l’enquête Formation auprès des ministères ne permet pas de chiffrer séparément les formations obligatoires prévues par le statut.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : Évolution des dépenses de formation statutaire et professionnelle entre 2014 et 2015
@@ -2116,7 +2061,6 @@ La formation professionnelle regroupe les actions de formation continue, les pr�
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 59 -->
 
 <!-- tableau id=p059-t158 pages=59 -->
 - **Titre** : Dépenses de formation statutaire et professionnelle(1), hors ministères de l’enseignement, de 2005 à 2015 (en Md€)
@@ -2149,7 +2093,6 @@ La cotisation versée au CNFPT par les collectivités territoriales et leurs ét
 [^22]: 22 INSEE, données SIASP au 31 décembre 2014, retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT. 23 D’après la synthèse des bilans sociaux des collectivités territoriales au 31 décembre 2013, document élaboré par la direction générale des collectivités locales (DGCL) et le CNFPT.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Il convient de souligner que le produit de la cotisation de formation des fonctionnaires territoriaux sert également, à financer à hauteur de 25,5 M€ par an, des missions qui s’imposent au CNFPT bien qu’elles ne relèvent pas du domaine de la formation. Il s’agit :
 
@@ -2192,7 +2135,6 @@ Cette tendance à la baisse des formations dites « payantes » est contrebalanc
 Ces formations ont progressé de 90 % entre 2015 et 2016.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 61 -->
 
 En 2016, le taux - plafond de la cotisation a été ramené par le législateur de 1 % à 0,9 % amputant de plus de 30 millions d’euros les recettes de cotisation perçues entre 2015 et 2016. L’établissement a fait le choix de maintenir un niveau d’activité stable entre 2015 et 2016 en dépit de cette baisse de ressources.
 
@@ -2227,7 +2169,6 @@ L’Association Nationale pour la Formation permanente du personnel Hospitalier 
 -0.6% de leur masse salariale pour le financement des études promotionnelles.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Sont concernés par ces cotisations obligatoires, 2 381 établissements employant plus d’un million d’agents. Les dépenses relevant des deux cotisations obligatoires, le CFP, la VAE et les bilans de compétences ; et le FMEP, s’élèvent, pour la première à près de 58 798 K€ et pour la seconde à près de 176 393 K€.
 
@@ -2252,7 +2193,6 @@ S’agissant du DPC des personnels médicaux (médecins, odontologistes et pharm
 En 2016, l’ANFH compte 609 établissements publics de santé adhérents au DPC médical et a financé plus de 40 700 départs pris en charge au titre de l’agrément du DPC médical, en hausse de 16 % par rapport à 2015, pour un montant total de charges de 28 352 K€.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 63 -->
 
 ## 4. Les financements européens
 
@@ -2279,7 +2219,6 @@ Les versements au titre du FSE représentent 33,04 % des versements opérés à 
 Pour la période 2014-2020, la France bénéficie d’un montant total de fonds structurels de 16 milliards d’euros. Sur ce total, les financements FSE alloués à la France s’élèvent à 5,995 milliards d’euros répartis entre 32 programmes opérationnels. Sur ce montant, 1,927 milliard d’euros relèvent des PO FEDER-FSE pour lesquels les conseils régionaux sont autorités de gestion (au sens de l’article 125 du règlement (UE) n° 1303/2013).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 |  |  | FSE | IEJ | Total FSE+IEJ |
@@ -2336,7 +2275,6 @@ L’État gère un montant de 4,284 Md€ mis en œuvre au travers :
 Le programme national « Emploi et Inclusion en métropole »  comprend 4 axes stratégiques d’intervention : axe 1 (Accompagner vers l’emploi les demandeurs d’emploi et les inactifs, soutenir les mobilités professionnelles et développer l’entrepreneuriat), axe 2 (Anticiper les mutations et sécuriser les parcours professionnels), axe 3 (Lutter contre la pauvreté et promouvoir l’inclusion) et l’axe 4 (assistance technique).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 65 -->
 
 Un peu plus de 1,3 Md€ (34 % du montant du programme  emploi et inclusion restent gérés par l’État) sont alloués aux 127 Organismes intermédiaires (O.I) via des conventions de subventions globales. Les principaux O.I sont d’une part les 79 conseils départementaux disposant d’une dotation en gestion déléguée de 519 M€ et d’autre part les Plans Intercommunaux pour l’Insertion et l’Emploi (PLIE) qui disposent d’une enveloppe de l’ordre de 200 M€. Pôle emploi est le troisième organisme intermédiaire avec une dotation à hauteur de 175 M€. Le Fonds paritaire de sécurisation des parcours professionnels (FPSPP) dispose quant à lui de 155 M€ de dotation.
 
@@ -2353,7 +2291,6 @@ Avec une enveloppe de 270 M€ répartie sur 13 territoires éligibles, le volet
 -le service militaire adapté géré par le Régiment du service militaire adapté dans les DOM ; - l’accompagnement renforcé des Missions locales et autres opérateurs ; - le repérage et l’accueil des jeunes décrocheurs mis en œuvre par les GIP académiques.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Les principales évolutions par rapport à la période de programmation précédente (2007-2013) sont les suivantes :
 
@@ -2386,7 +2323,6 @@ Le programme Erasmus+ éducation, de formation appuie et complète l'action des 
 Erasmus+ est doté de 14,7 milliards d’euros à l’échelle européenne sur 7 ans (2014-2020), soit une augmentation de 40 % par rapport à la période précédente. Pour la France, le GIP agence Europe Erasmus+ France / Education Formation, situé à Bordeaux, gère les actions de ce programme.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2018 LES FINANCEURS DE LA FORMATION PROFESSIONNELLE Formation professionnelle 67 -->
 
 Le programme prévoit des actions par public et par niveau de diplôme : l’enseignement supérieur (niveaux I, II et III), la formation professionnelle (apprentis et élèves de niveaux IV et V ainsi que les stagiaires de la formation professionnelle), l’enseignement scolaire et l’éducation des adultes. Les publics de la formation professionnelle sont donc pris en compte au sein des trois secteurs. En 2016, 15 821 mobilités ont été financées pour les apprenants de la formation professionnelle et 2 145 pour les enseignants, 12 459 mobilités de stage pour les étudiants de l’enseignement supérieur et 326 pour l’éducation des adultes.
 
@@ -2415,7 +2351,6 @@ Dans le cadre d’Erasmus+, sont élaborés des outils favorisant la constructio
 -de réaliser un guide d’évaluation des compétences transversales ; - de formaliser une méthodologie de partenariats territoriaux pour réussir l’entrée en alternance ; - d’élaborer un module sur la détection de l’illettrisme à l’attention des conseillers d’orientation et des DRH (http://www.anlci-elearning.com).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formation professionnelle LES FINANCEURS DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 - EPALE : l’Agence est le service national d’assistance d’EPALE, plateforme multilingue rassemblant plus de 15 000 professionnels qui ont partagé en 2016 11 500 ressources. EPALE fait l’objet d’un financement européen spécifique, cofinancé par la DGEFP en 2017 à hauteur de 20 % soit 60 000 € (https://ec.europa.eu/epale/fr).
 
@@ -2456,14 +2391,12 @@ Dans le cadre d’Erasmus+, sont élaborés des outils favorisant la constructio
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 69 -->
 
 # QUATRIÈME PARTIE
 
 ## Les interventions en matière de formation professionnelle
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ## 1. Les dispositifs
 
@@ -2492,7 +2425,6 @@ Dans le secteur marchand, 288 700 nouveaux contrats d’apprentissage ont été 
 L’augmentation des entrées dans le secteur privé en 2016 repose sur les embauches d’apprentis en formation de niveau bac+2 ou plus (+5,7 %) et les entreprises de 10 salariés et plus (+3,7 %), contrairement à la hausse de 2015 tirée essentiellement par les recrutements d’apprentis préparant un diplôme de niveau V dans les entreprises de moins de 10 salariés (-1,3 % en 2016 contre +4,0 % en 2015) en lien avec la mise en place de l’aide TPE jeunes apprentis. La part des entrées pour préparer un diplôme de niveau IV et V diminue depuis 10 ans : 62 % des nouveaux apprentis du secteur privé préparent un CAP (niveau V) ou un baccalauréat professionnel (niveau IV) en 2016 contre 84 % en 2005. Les entreprises de moins de 10 salariés sont les principaux employeurs d’apprentis avec 55 % des nouveaux contrats. Dans le secteur public non industriel et commercial, les entrées en apprentissage ont fortement augmenté (+19,7 %) en 2016 pour s’établir à 13 400. Les embauches ont surtout augmenté dans les services de l’État, les établissements publics locaux d'enseignement et les établissements publics administratifs de l’État sous l’impulsion des décisions prises lors de la conférence sociale de juillet 2015. Les collectivités territoriales restent tout de même les premières utilisatrices de l’apprentissage dans le secteur public (39 %), même si leur part a baissé.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 71 -->
 
 Le secteur public recrute plus souvent des jeunes filles (51 % contre 34 % dans le privé). Les apprentis recrutés dans le secteur public sont aussi plus âgés et plus qualifiés que dans le secteur privé (Tableau 5). 32 % des apprentis embauchés dans le secteur public ont plus de 22 ans contre 18 % des apprentis du secteur privé. Seuls 14 % des nouveaux apprentis n’ont aucun diplôme ni titre professionnel (32 % dans le privé) et 31 % sont diplômés de l’enseignement supérieur (20 % dans le privé). La hausse des recrutements concerne d’ailleurs principalement des apprentis majeurs préparant un diplôme du supérieur.
 
@@ -2542,7 +2474,6 @@ Le secteur public recrute plus souvent des jeunes filles (51 % contre 34 % dans 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### Les employeurs utilisateurs des contrats d'apprentissage dans le secteur privé*
 
@@ -2589,7 +2520,6 @@ Champ : secteur privé ; France entière.
 Source : Dares, base de données issue du système Ari@ne de gestion informatisée des contrats d'apprentissage et tableau de bord des politiques de l’emploi et de la formation professionnelle.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 73 -->
 
 ##### 2. Le contrat de professionnalisation
 
@@ -2610,7 +2540,6 @@ Champ : France entière.
 Source : Dares-base de données issu du système Extrapro de gestion informatisée des contrats de professionnalisation, remontées OPCA.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p074-t126 pages=74 -->
 - **Titre** : Les bénéficiaires de contrats de professionnalisation
@@ -2658,7 +2587,6 @@ Source : Dares-base de données issu du système Extrapro de gestion informatis�
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 75 -->
 
 <!-- tableau id=p075-t114 pages=75 -->
 - **Titre** : Les employeurs utlisateurs des contrats de professionnalisation
@@ -2703,7 +2631,6 @@ Pour les contrats d’apprentissage, le décompte des nouveaux contrats enregist
 Pour les contrats de professionnalisation, le décompte des nouveaux contrats enregistrés s’appuie jusqu’en 2008 sur le décompte des flux des nouveaux contrats enregistrés par les services déconcentrés de l’État et sur l'exploitation partielle des conventions d'embauche. A partir de 2009 le décompte se fonde sur le système Extrapro de gestion informatisée des contrats de professionnalisation. Depuis 2012 des difficultés techniques ont affecté les dépôts automatisés de fichiers des OPCA au sein de cette application. Des remontées mensuelles des organismes paritaires agréés (OPCA) ont été mises en place pour pallier ces difficultés. Comme le système Extrapro garde une forte couverture des contrats signés (en 2016, Extrapro couvrait environ 93% des remontées des OPCA), il reste utilisé pour l’analyse statistique des caractéristiques des bénéficiaires, des employeurs et des formations.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### 1.1.2. Les actions de formation des Conseils régionaux en faveur des jeunes en insertion professionnelle
 
@@ -2744,7 +2671,6 @@ En 2016, 205 230 jeunes de moins de 26 ans ont bénéficié d’une formation co
 En 2016, 261 940 stagiaires ont suivi une formation commandée et financée par les Conseils régionaux. Parmi ces stagiaires rémunérés, la moitié (50,3 %) sont des jeunes de moins de 26 ans. Cette part des jeunes est très variable suivant les régions. Elle est de 40,9 % en Normandie, contre plus des deux tiers (69,2 %) en Ile de France.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 77 -->
 
 <!-- tableau id=p077-t141 pages=77 -->
 - **Titre** : Entrées en formation commandées et rémunérées (ou avec prise en charge de la protection sociale) par les Conseils régionaux, Ensemble et jeunes de moins de 26 ans en 2016
@@ -2794,7 +2720,6 @@ Parmi les 426 291 jeunes accueillis pour la première fois par les missions loca
 [^24]: 24 « Not in Education, Employment or Training » (jeunes qui ne sont pas étudiants, ne suivent pas une formation et n'occupent pas un emploi)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 - 15,6 % étaient issus de « quartiers politique de la ville » (QPV) ;
 
@@ -2831,7 +2756,6 @@ Aussi, depuis le 1er janvier 2017, le PACEA, qui s’inscrit dans le cadre du co
 [^25]: 25 En préfiguration du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA), cet indicateur agrégeait le nombre de jeunes bénéficiant d’un contrat d’insertion dans la vie sociale (CIVIS), de la Garantie jeunes (GJ), d’une délégation de projet personnalisé d’accès à l’emploi (PPAE) ou de l’accord national interprofessionnel des jeunes décrocheurs (ANI « jeunes décrocheurs ») 26 Articles L. 5131-3 à 6 et R. 5131-4 à 25 du code du travail .
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 79 -->
 
 Chaque phase fait l’objet, en amont, d’objectifs et d’un plan d’action défini avec le jeune, et à son terme d’une évaluation en vue de mesurer l’atteinte des objectifs et la progression du jeune vers l’accès à l’emploi et à l’autonomie. Un jeune intégrant un PACEA peut se voir accorder, en fonction de sa situation et de ses besoins pendant le parcours, le bénéfice d’une allocation ne pouvant excéder 480,02 euros par mois et 1 440,06 euros par an27. Elle est versée pendant les périodes durant lesquelles le bénéficiaire ne perçoit ni une rémunération au titre d'un emploi ou d'un stage, ni une autre allocation.
 
@@ -2868,7 +2792,6 @@ La Garantie jeunes se compose :
 [^27]: 27 Montants plafonds au 1er septembre 2017. 28 Rapport sur le modèle économique des missions locales pour l’insertion professionnelle et sociale des jeunes – IGAS- Novembre 2016 – 2016-061R
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 La Garantie jeunes est construite autour d’un partenariat de territoire entre l’État, les collectivités territoriales, notamment les départements, les acteurs de l’insertion de la santé, du logement, de la jeunesse, de la solidarité, de la formation et de la justice, et des entreprises en amont et tout au long du parcours du jeune qui concourent collectivement au repérage des jeunes et à leur accompagnement. Ce partenariat peut se structurer au sein des commissions locales de suivi de la Garantie jeunes qui sont garantes du bon déroulement des parcours.
 
@@ -2907,7 +2830,6 @@ En 2016, les crédits d’accompagnement dévolus aux missions locales se sont �
 La dépense au titre de l’allocation s’est quant à elle établie à 174,26 M€ en AE et en CP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 81 -->
 
 Pour l’année 2017, la LFI prévoit un coût pour l’État de 498,54 M€ en autorisations d’engagement et 420,10 M€ en crédits de paiement. Il se décline comme tel :
 
@@ -2947,7 +2869,6 @@ Les écoles sont fédérées à l’échelon national par l’association Résea
 En 2016, 6 916 jeunes sont sortis des E2C, parmi eux 62 % (soit 4 293 jeunes) ont trouvé une sortie positive après l’accompagnement post parcours (55 % à la sortie de l’école). Parmi ces sorties positives, 24 % sont en formation qualifiante ou diplômante, 21 % en contrat de travail non aidé, 11 % en alternance et 6 % en contrat aidé.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 L’âge moyen des bénéficiaires est de 20,5 ans. Le public des écoles est à parité, 50 % femmes/50 % hommes. 35 % des jeunes sont issus des QPV. 88 % des jeunes accueillis n’ont pas de niveau V validé et 62 % n’ont aucune expérience professionnelle.
 
@@ -2978,7 +2899,6 @@ La conclusion d’un nouveau contrat d’objectifs et de performance pour la pé
 L’établissement dispose d’un siège national et de 18 centres implantés dans 15 régions de France métropolitaine. Afin de permettre l’accès des jeunes à ce type d’accompagnement sur l’ensemble du territoire, deux centres sont programmés dans le Sud de la France (Occitanie). Un centre supplémentaire a ouvert ses portes à Toulouse au mois d’avril 2017 pour 60 volontaires. Un vingtième centre, prévu dans le Gard, doit venir compléter cette couverture territoriale dans les prochains mois. Il n’existe pas de centre en outre-mer du fait de l’existence du service militaire adapté (SMA).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 83 -->
 
 En 2016, l’EPIDE offrait 2 655 places (contre 2085 en 2014) et a intégré 3 469 volontaires. En 2017, ce sont 2715 places qui sont proposées (incluant le 19ème centre).
 
@@ -3006,7 +2926,6 @@ En 2016, l’âge moyen des bénéficiaires est de 19,5 ans. L’EPIDE accueille
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### c. Moyens humains et financiers
 
@@ -3051,7 +2970,6 @@ Simultanément, la mise en place d’une nouvelle organisation de la Direction g
 En 2018, il conviendra d’assurer la mise en place des nouveaux centres de l’EPIDE et de piloter le nouveau contrat d’objectifs et de performance prévu pour la période 2018-2020.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 85 -->
 
 ##### 1.1.5. « Déclic pour l’action »
 
@@ -3076,7 +2994,6 @@ En 2018, l’ouverture du programme aux jeunes sous-main de justice, notamment e
 Il convient enfin de signaler que la problématique de l’accueil des jeunes réfugiés dans le programme sera expertisée.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 1.2. Les salariés
 
@@ -3113,7 +3030,6 @@ Les chances d’accès selon le sexe varient toujours avec la taille des entrepr
 [^29]: 29 Les données ci-dessous concernent l’accès dans le cadre du plan de formation (initiative de l’employeur) et l’accès dans le cadre du DIF (initiative du salarié).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 87 -->
 
 <!-- tableau id=p087-t132 pages=87 -->
 - **Titre** : Répartition des stagiaires et taux d’accès à la formation par sexe et taille d'entreprises en 2014
@@ -3138,7 +3054,6 @@ Taux d’accès à la formation selon la catégorie de salarié et la taille d'e
 Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### Évolution du taux d’accès et de la durée moyenne des formations 1974-2014
 
@@ -3155,7 +3070,6 @@ Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Cére
 Comme rappelé supra suite à l’entrée en vigueur de la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale, l’activité des OPCA a été modifiée durant l’année 2015. En effet, avec la réforme de la collecte (instauration de la collecte unique, fin de l’obligation du plan de financement pour les grandes entreprises) et la mise en œuvre du compte personnel de formation (CPF), les montants financiers disponibles et les modalités de financement au titre des différents dispositifs ont été profondément impactés. Ainsi, alors que les collectes conventionnelles et volontaires étaient auparavant intégrées dans les sections financières relatives au plan de formation et à la professionnalisation, celles-ci font depuis le 1er janvier 2015 l’objet de deux sections comptables distinctes. Seule une comparaison entre l’année 2015 et l’année 2016 est donc possible, celle-ci devant toutefois s’apprécier au regard de la temporalité de la réforme, l’année 2015 ayant été une année de déploiement.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 89 -->
 
 La comptabilisation des actions de formation et des bénéficiaires de ces actions est rendue complexe par la possibilité de plus en plus large d’opérer des cofinancements sur plusieurs sections comptables pour un dispositif unique ou bien d’utiliser plusieurs dispositifs qui s’imbriquent les uns dans les autres.
 
@@ -3182,7 +3096,6 @@ Les entreprises de 11 à 49 salariés ont bénéficié de la prise en charge tot
 -9 millions d’heures-stagiaires concernant 431 747 salariés s’inscrivant dans des plans de formation d’entreprises. Les objectifs de ces actions de formation sont en majorité des actions d’adaptation, de développement, d’acquisition, d’entretien ou de perfectionnement des compétences ; - 984 122 heures-stagiaires concernant 37 778 bénéficiaires de dispositifs tels que le CIF, les bilans de compétence, la VAE, le CPF, la période ou le contrat de professionnalisation. - 53 249 heures-stagiaires concernant 1 443 personnes privées d’emploi ; - 1 254 heures-stagiaires concernant 93 bénévoles du mouvement coopératif, associatif ou mutualiste et personnes en service civique.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### Il ressort de l’examen des actions de formation toutes catégories prises en charge que l'action dure en moyenne 54
 
@@ -3213,7 +3126,6 @@ La durée moyenne financée par action est de 353 heures pour le contrat de prof
 Parmi les salariés bénéficiaires d’une période ou d’une action de professionnalisation, 31% sont âgés de 35 à 44 ans ; 39 % sont des ouvriers.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 91 -->
 
 ##### 1.2.3. Le compte personnel de formation (CPF) dans les OPCA
 
@@ -3251,7 +3163,6 @@ Données provisoires 2016 - Source ESF – exploitation DGEFP
 Les formations en CIF sont généralement de longue durée (32,8 % ont une durée supérieure à 800 heures et inférieure à 1199 heures) et conduisent à 45 % à un diplôme d'État et 37 % à un titre ou diplôme homologué.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p092-t130 pages=92 -->
 - **Titre** : CIF-CDI : durée de la formation en 2016
@@ -3288,7 +3199,6 @@ Les salariés bénéficiaires d'un congé de bilan de compétences sont principa
 Les différents dispositifs financés au profit d'anciens titulaires de CDD sont en baisse par rapport à 2015 pour deux dispositifs : -10 % pour le CIF, -11 % pour la validation des acquis de l’expérience. En revanche, ils sont en hausse pour deux autres dispositifs : +8 % pour le bilan de compétences, +7 % pour la formation hors temps de travail.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 93 -->
 
 <!-- tableau id=p093-t130 pages=93 -->
 - **Titre** : CIF-CDD : nombre de demandes par dispositif en 2016
@@ -3330,7 +3240,6 @@ Données provisoires 2016 - Source ESF – exploitation DGEFP
 Comme évoqué supra, les OPCA suivent désormais la collecte et l’emploi des montants versés au titre des contributions conventionnelles et légales dans des sections financières distinctes.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### L’intervention des Opca au titre des contributions conventionnelles
 
@@ -3353,7 +3262,6 @@ Il ressort de l’examen des actions de formation toutes catégories prises en c
 Pour les bénéficiaires, plus de 48 % sont issus d'entreprises de plus de 300 salariés. Les employés bénéficient en priorité de ces formations (36 %), mais il n’y a pas de catégorie d’âge prépondérante dans l’accès aux formations financées par cette section financière.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 95 -->
 
 ##### 1.2.6. Les actions de formation du Fonds national pour l’Emploi
 
@@ -3380,7 +3288,6 @@ Dans le cadre de l’accord national interprofessionnel du 8 décembre 2015 et d
 Le FPSPP a passé deux appels à projet en 2016 afin de sélectionner les OPCA financeurs de ces formations en Métropole et dans les DOM. De nouveaux OPCA ont répondu à cet appel à projet. Il s’agit de : FAFSEA, Intergros et ANFA.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Le bilan physico-financier fait apparaître un montant d’engagement de près de 76 M€ pour 2016 contre 110 M€ en 2015.
 
@@ -3389,7 +3296,6 @@ Source : FPSPP
 Source : FPSPP
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 97 -->
 
 La durée moyenne des formations s’est élevée à 224 heures pour un coût moyen de 2 963 € contre 244 heures et un coût moyen de 3 064 € en 2015 :
 
@@ -3398,7 +3304,6 @@ Source : FPSPP
 Source : FPSPP
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 1.3. Les agents publics
 
@@ -3438,7 +3343,6 @@ La formation statutaire des agents de l'État regroupe la formation obligatoire 
 [^30]: 30 Avant 2008, les formations obligatoires prévues par le statut étaient incluses dans la catégorie « formation continue ». Il est donc malaisé de comparer les formations initiale et statutaire ainsi que les formations continue et professionnelle dans la mesure où l’enquête Formation auprès des ministères ne permet pas de chiffrer séparément les formations obligatoires prévues par le statut.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 99 -->
 
 Hors ministères de l’enseignement, le nombre moyen de jours de formation statutaire atteint 4,7 jours en 2015.
 
@@ -3483,7 +3387,6 @@ La durée moyenne des actions de formation professionnelle, hors ministères de 
 Au ministère des Affaires étrangères, elle est plus importante (7,2 jours) que dans les autres ministères en raison de la prédominance des formations linguistiques dont la durée est plus longue.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p100-t140 pages=100 -->
 - **Titre** : Évolution de la formation continue/professionnelle(1) hors ministères de l’enseignement de 2005 à 2015
@@ -3527,7 +3430,6 @@ Pour 2011, les ministères de l’enseignement n’étaient pas en mesure de tra
 [^31]: 31 En 2015, la formation continue représente 82 % du volume de la formation professionnelle (en % du nombre de jours), hors ministères de l’enseignement.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 101 -->
 
 Pour 2012, ils ont pu répondre pour la première fois à l’enquête annuelle Formation de la DGAFP. Ils ont transmis, dans ce cadre, des statistiques sur la formation statutaire ainsi que sur la formation professionnelle des enseignants du premier et du second degrés mais correspondant aux années scolaires 2012/2011 et 2013/2012. En parallèle, les remontées habituelles sur la formation professionnelle ont été fournies à la DGAFP.
 
@@ -3558,7 +3460,6 @@ Le DIF est mobilisé à l’initiative de l’agent et avec l’accord de l’ad
 En 2015, 6 469 personnes ont utilisé leur DIF dans les ministères totalisant 20 219 journées de formation. Hors ministères de l’enseignement, le nombre de jours de formation en 2015 s’établit à 18 997, soit une baisse de 17,6 % par rapport à 2014. Sur ce champ, le nombre de stagiaires ayant bénéficié du DIF s’établit quant à lui à 5 788 en 2015 contre 7 423 en 2014 (-22,0 %).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Cette baisse s’expliquerait par une prise en compte plus stricte des règles d’attribution des formations éligibles au DIF qui doivent notamment rentrer dans le cadre du plan de formation.
 
@@ -3605,7 +3506,6 @@ Adopté par le conseil d’administration le 30 mars 2016, le projet 2016 - 2021
 [^32]: 32 Une formation en intra est selon l’AFNOR, une « formation qui regroupe les salariés d’une même collectivité dans une action. Elle peut être dispensée par des personnes de la collectivité ou par des dispensateurs de formation. » 33 Une formation en union est une formation conçue et réalisée à la demande mutualisée des collectivités d’un même territoire et organisée au plus près du lieu de travail des agents de ce territoire. 34 Disponible sur son site internet www.cnfpt.fr
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 103 -->
 
 Ces engagements se traduisent par 8 priorités pour le CNFPT pour la période 2016 - 2021 :
 
@@ -3660,7 +3560,6 @@ Enfin, le CNFPT accompagne des collectivités dans l’élaboration et la réali
 En 2016, l’activité en jour/formation/stagiaire (JFS) s’est élevée à 2 576 304 JFS et en jours de formation à 209 770 JF.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p104-t129 pages=104 -->
 - **Titre** : Evolution du nombre de jours de formation (JF) de 2008 à 2016
@@ -3691,7 +3590,6 @@ En résumé, l’activité 2016 du CNFPT en JFS s’est répartie par types de f
 Source : rapport d’activité 2016 du CNFPT
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 105 -->
 
 Cette répartition est le fruit d’une forte recomposition de l’offre de formation de l’établissement depuis la loi du 19 février 2007 qui a profondément revu les obligations et objectifs de la formation professionnelle des agents de la FPT : à la suite de cette loi, les formations initiales (hors police municipale et agents de catégorie A+) ont été remplacées par les formations d’intégration et de professionnalisation (premier emploi, encadrant, tout le long de la carrière). Cela a impliqué un développement de la formation continue, des formations d’intégration et de professionnalisation au détriment des formations initiales et de perfectionnement.
 
@@ -3735,7 +3633,6 @@ Ces évolutions règlementaires se sont traduites dans la répartition des stagi
 Plus globalement, on constate que l’accès à l’offre de formation du CNFPT est cohérent avec la répartition des agents par type de collectivités. Ainsi, en 2016, les communes et les centres communaux d’action sociale (CCAS) représentent 59,1 % dans l’activité en JFS du CNFPT alors même que les communes et les CCAS représentent 61,3 % des effectifs de la fonction publique territoriale (au 31 décembre 2014).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 <!-- tableau id=p106-t129 pages=106 -->
 - **Titre** : Répartition de l’activité de formation par type de collectivité en JFS pour l'année 2016
@@ -3780,7 +3677,6 @@ A l'inverse, la création de la formation d'intégration pour les agents de cat�
 Enfin, le CNFPT veille à une répartition équilibrée de son activité en direction des agents des différentes filières de la FPT : c’est le cas pour l’ensemble des filières sauf pour la filière technique (en dépit de la hausse de 31,4 % sur la période 2008 / 2016 de son activité en direction de cette filière) et sauf pour la filière police municipale qui est astreinte à des obligations règlementaires plus fortes en matière de formation professionnelle initiale et continue.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 107 -->
 
 <!-- tableau id=p107-t129 pages=107 -->
 - **Titre** : Répartition de l’activité de formation par filière (titulaires) en JFS pour l’année 2016
@@ -3817,7 +3713,6 @@ Concernant la gestion du plan de formation continue, les établissements relevan
 La totalité des établissements relevant de la FPH doit obligatoirement cotiser à l’ANFH pour l’enveloppe CFP-BC-VAE et pour le fonds mutualisé pour les études promotionnelles. Sont donc appelés « établissements cotisants », l’ensemble des établissements relevant de la fonction publique hospitalière. Est appelé « stagiaire » dans le tableau ci-dessous, tout agent en formation (un stagiaire peut effectuer plusieurs départs en formation).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### Chiffres clés concernant la formation des agents relevant de la fonction publique hospitalière en 2016
 
@@ -3877,7 +3772,6 @@ Avec un total de plus de 25,9 millions d’heures en 2016, le volume d’heures 
 [^18]: 18 813 2 524
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 109 -->
 
 La catégorie C représente la part la plus importante des départs en formation, stable par rapport à 2015 avec 40 % des départs en 2016 (pour les établissements adhérents à l’ANFH). Dans le cadre du plan de formation, 141 339 départs déclarés relevant du DPC ont été enregistrés, soit un taux de départ de 24,8 % au niveau national.
 
@@ -3917,7 +3811,6 @@ En 2016, à l’instar des années précédentes,75 % des financements ANFH acco
 Ces 18 119 études promotionnelles financées par l’ANFH et l’AP-HP sont à compléter par les études promotionnelles financées sur l’enveloppe dédiée au plan de formation par les employeurs publics hospitaliers hors AP-HP non adhérents à l’ANFH.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 1.4. Les professions non salariées
 
@@ -3944,7 +3837,6 @@ L’article L.6331-48, modifié par la loi n° 2012-958 du 16 août 2012 - art. 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 111 -->
 
 Globalement, les Fonds d’assurance formation de non-salariés ont décidé de prendre en charge 196 348 actions de formation (soit 5 % de plus qu’en 2015) soit un coût total de 187,3 millions d’euros.
 
@@ -3969,7 +3861,6 @@ Comme en 2015, moins de la moitié (46 %) des personnes en recherche d’emploi 
 [^35]: 35 Les données sont potentiellement sous-estimées pour la Région Hauts-de-France
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Les stages durent 3,8 mois en moyenne. La baisse de 0,6 mois par rapport à 2015 s’explique par un effet de structure et non par une baisse de la durée de formation à commanditaire donné. En effet, la forte hausse de la part des formations commandées par Pôle emploi, plus courtes que celles des Régions, a mécaniquement entraîné une baisse de la durée moyenne en 2016.
 
@@ -3988,7 +3879,6 @@ Cette approche sur l’ensemble de l’année peut être complétée par une pho
 En 2016, 94 % des personnes en recherche d’emploi qui suivent un stage de formation professionnelle sont rémunérées (voir paragraphe sur La rémunération pendant la formation), soit une hausse de 3 points par rapport à 2015. Cette hausse s’explique par la hausse des formations commandées par Pôle emploi pour lesquelles les stagiaires sont tous rémunérés. Les 6 % restants n’ont pas été rémunérés pendant leur formation, mais seulement pris en charge au titre de la protection sociale par l’État ou les régions. 69 % des stagiaires sont rémunérés par Pôle emploi pendant leur stage au titre de l’AREF, de la rémunération de fin de formation (RFF), de la RFPE ou de l’allocation de sécurisation professionnelle (ASP) (pour les bénéficiaires de contrat de sécurisation professionnelle (CSP)). Les stagiaires qui n’ont pas été rémunérés par Pôle emploi peuvent percevoir, en tant que « stagiaires de la formation professionnelle », une rémunération du régime public de stage (RPS), versée par l’État ou par les régions (article L.6341-7 du code du travail). 23 % des stagiaires entrés en formation en 2016 ont ainsi perçu la RPS. Environ 2 % des stagiaires ont perçu une allocation du régime de solidarité.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 113 -->
 
 <!-- tableau id=p113-t153 pages=113 -->
 - **Titre** : Caractéristiques des personnes en recherche d’emploi entrées en formation en 2015 et en 2016
@@ -4061,7 +3951,6 @@ pas comptées dans les formations commandées par les Opca.
 Formation professionnelle
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 115 -->
 
 ##### 1.5.2. Les actions de formation
 
@@ -4109,7 +3998,6 @@ En 2016, 576 243 stagiaires ont bénéficié d’une formation commandée par le
 Les modalités d’intervention de Pôle emploi en matière de formation professionnelle ont évolué pour tenir compte d’une part, de celles du Fonds paritaire de sécurisation des parcours professionnel (FPSPP) dans le cadre de la réforme de la formation professionnelle de novembre 2009, d’autre part du renforcement du rôle des Régions et des apports de la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 La convention tripartite État – Unédic – Pôle emploi 2015-2018 donne notamment pour mission à Pôle emploi d’améliorer l’accès à la formation des demandeurs d’emploi. A ce titre, il mobilise l’ensemble des dispositifs de formation disponibles, quel qu’en soit le financeur, et prend en charge, en complémentarité, des aides individuelles à la formation ou des actions de formation collectives. Cette complémentarité s’est particulièrement illustrée en 2016 dans le cadre du plan « 500 000 formations supplémentaires », qui a conduit les Conseils régionaux à déléguer à Pôle emploi 63% des places de formation pour lesquelles ils bénéficiaient d’un financement de l’État. Pour accompagner les transitions professionnelles, le conseil en évolution professionnelle (CEP) est mis en œuvre par Pôle emploi. Tout demandeur qui souhaite bénéficier d’un CEP y a accès, tout au long de son parcours.
 
@@ -4126,7 +4014,6 @@ L’accès à l’offre généraliste de Pôle emploi s’organise en trois serv
 Pôle emploi contribue également aux travaux conduits par les observatoires régionaux de l’emploi et de la formation (OREF) et à l’élaboration, dans le cadre de la loi du 5 mars 2014, des contrats de plan régionaux de développement des formations et de l’orientation professionnelles (CRDFOP) qui ont pour objet d’analyser les besoins à moyen terme du territoire régional en matière d’emplois, de compétences, et de qualifications, et de programmer des actions de formation professionnelle. Il assure également l’articulation avec les dispositifs financés par les conseils généraux ou toute autre collectivité publique et par les organismes paritaires (OPCA, FONGECIF…).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 117 -->
 
 Enfin, Pôle emploi rémunère les demandeurs d’emploi stagiaires de la formation professionnelle, lorsqu’ils ne bénéficient pas de l’allocation d’aide au retour à l’emploi (ARE) et qu’ils suivent une de ses actions de formation conventionnées (AFC) ou préalables au recrutement (AFPR) ou préparation opérationnelle à l’emploi (POE) ou Aides Individuelles à la Formation (AIF).
 
@@ -4149,7 +4036,6 @@ Les actions de formations conventionnées (AFC) achetées par Pôle Emploi visen
 - Formation dite « préparation à la qualification », s’adressant aux publics pour lesquels une formation certifiante n’est pas immédiatement accessible. Elle permet au stagiaire d’acquérir des compétences complémentaires à la formation initiale, dans une action de formation préparatoire à une formation certifiante ou à un contrat de professionnalisation ;
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 - Formation dite « professionnalisante», visant à donner les compétences et techniques qui permettent au stagiaire d’être opérationnel sur un poste précis, en intégrant notamment, les compétences sociales transverses à la plupart des métiers et/ou les habilitations, certificats, etc. rendus obligatoires pour l’exercice de certains métiers. Les actions de formation conventionnées présentent des périodes en centre de formation et des périodes de stage en entreprise, ces dernières étant obligatoires pour les formations certifiantes. Sauf dérogation, les périodes de stage en entreprise ne peuvent excéder 30 % de la durée totale de la formation. Une phase d’évaluation de la formation pourra inclure des bilans intermédiaires pour faire le point sur les acquis des stagiaires et mettre en œuvre, le cas échéant, le soutien pédagogique nécessaire. Le suivi du devenir des stagiaires sera assuré par le prestataire à 3 mois et à 6 mois après la fin de la formation. Les marchés AFC 2014 arriveront à échéance courant 2018.
 
@@ -4213,7 +4099,6 @@ Les actions de formations conventionnées (AFC) achetées par Pôle Emploi visen
 Source : Pôle emploi
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 119 -->
 
 <!-- tableau id=p119-t144 pages=119 -->
 - **Titre** : Tableau 2 : Formations suivies par les demandeurs d’emploi (tous financeurs)*
@@ -4257,7 +4142,6 @@ En 2016, Pôle emploi a versé 22,5 M€ au titre de l’ASS-F.
 En 2011, le Gouvernement et le FPSPP ont décidé de créer un nouveau dispositif, la rémunération de fin de formation (R2F), destiné à assurer un revenu de remplacement aux demandeurs d’emploi suivant une formation dont la durée excède celle de leur droits à indemnisation au titre de l’assurance chômage. Cette aide est attribuée selon certaines conditions (la formation doit être qualifiante et concerner un métier en tension). Le montant attribué dans le cadre de la R2F est égal au dernier montant journalier de l’ARE formation (AREF), de l’ASR ou de l’ATP perçu par l’intéressé à la date d’expiration de ses droits à cette allocation et dans la limite de 652,02 € par mois. Cette aide est cofinancée par l’État et le FPSPP. Ce dispositif a été reconduit les années suivantes.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Pôle emploi a versé 180 M€ aux bénéficiaires de la R2F en 2016 au titre des formations prescrites.
 
@@ -4305,7 +4189,6 @@ Les montants des rémunérations sont fixés par décret, la dernière revaloris
 Dans ce cadre, en 2015, l’État a versé environ 3,97 M€ et les Conseil Régionaux 518 M€, ce qui a permis de financer plus de 628 000 mois de rémunération.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 121 -->
 
 #### 1.6. Les publics spécifiques
 
@@ -4341,7 +4224,6 @@ Les données chiffrées ci-dessus, autres que celles relevant de l’Agefiph, on
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ## 2. La sécurisation des parcours
 
@@ -4378,7 +4260,6 @@ Les acteurs de l’orientation sont notamment :
 -les institutions en charge de l’orientation des demandeurs d’emploi : l’acteur privilégié reste Pôle emploi (ainsi que les structures avec lesquelles il a une convention de partenariat renforcé, notamment les Cap emploi et les Missions locales). Ce rôle a été confirmé par la loi du 24 novembre 2009 transférant à Pôle emploi les psychologues du travail de l’Association pour la Formation Professionnelle des Adultes (AFPA) qui intervenait sur le champ de l’orientation.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 123 -->
 
 -les institutions en charge de l’orientation des actifs occupés : l’APEC, spécialisé dans l’accompagnement des cadres, mais en termes de volume les principaux interlocuteurs en matière d’orientation professionnelle des actifs restent les organismes paritaires collecteurs agrées au titre du congé individuel de formation (OPACIF), notamment les FONGECIF. Ces derniers, à la suite de l’ANI du 5 décembre 2003 repris par la loi du 4 mai 2004, ont vu leur mission d’accompagnement et d’appui au projet des salariés se renforcer. Depuis 2007, les OPACIF ont structuré une offre de services en direction des salariés qui repose en premier lieu sur une analyse de la demande et l’accès à l’information, mais également sur l’appui à l’élaboration du projet professionnel, l’ingénierie de parcours, la définition d’un plan d’actions et l’accompagnement à sa mise en œuvre.
 
@@ -4395,7 +4276,6 @@ En 2017, on dénombre 1 541 544 bénéficiaires d’un CEP pour les niveaux 2 et
 Source : Rapport CNEFOP CEP 2017
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 La coordination des différents opérateurs au sein du SPRO doit faire l’objet d’une dynamisation et d’un pilotage régional sous l’impulsion des CREFOP. L’articulation entre le niveau national et le niveau régional est également à améliorer afin que le conseil en évolution professionnelle se déploie ave la même qualité sur tous les territoires
 
@@ -4428,7 +4308,6 @@ Institués dans chaque région, les CARIF constituent un réseau d’opérateurs
 Suite à la fusion des régions, plusieurs modèles émergent concernant la mise en place des nouveaux CARIF-OREF au sein des régions qui ont fusionné : fusion des anciennes structures CARIF-OREF, absorption d’une structure par l’autre, volonté de recentrer la future structure sur les missions prévues dans le CPER ou encore volonté d’internalisation au sein du conseil régional.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 125 -->
 
 Le financement des CARIF-OREF est assuré de manière prédominante par des fonds provenant des contrats de plan entre l’État et la région renégociés en 2014 pour la période 2015-2020. Les autres financements correspondent généralement, soit à des projets spécifiques financés par l’État ou la Région, soit à des projets au titre du FSE. Les Régions restent les premiers financeurs de ces structures.
 
@@ -4445,7 +4324,6 @@ Répartition des emplois liés aux missions d’information
 Source : Rapport d’activité du Réseau des Carif-Oref (RCO) 2015
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Les CARIF ont également une mission d’accompagnement à la professionnalisation des acteurs du SPRO, qui s’exerce notamment par l’organisation de réunions d’information et d’échanges de bonnes pratiques, ou la production d’information sur site dématérialisé. Le Réseau des CARIF-OREF (RCO) a produit un document en février 2016 relatif à l’offre de coopération et professionnalisation inter acteurs des CARIF-OREF. Les thèmes relatifs aux actions collectives d’information, aux échanges de bonnes pratiques, et aux sessions de professionnalisation (modules de formation) sont par exemple l’appui à la VAE, le CPF, l’illettrisme, etc. Sur cette mission précise, le périmètre d’actions des CARIF est très différent en fonction des Régions et varie selon les orientations définies par les instances de gouvernance régionales.
 
@@ -4458,7 +4336,6 @@ Les OREF contribuent à l'observation, l'analyse et la prospective sur les évol
 Par ailleurs, certains CARIF-OREF portent également le secrétariat permanent des CREFOP. Ce rôle permet de faciliter le dialogue entre les différents acteurs du quadripartisme en l’outillant notamment grâce aux travaux de l’observatoire.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 127 -->
 
 Répartition des emplois liés aux missions d’études/observation
 
@@ -4477,7 +4354,6 @@ Conformément aux articles L.335-5 et L.335-6 du code de l’éducation, les cer
 -Certifications sur demande : le système est ouvert à des organismes de toute nature, dès lors qu’ils satisfont aux critères fixés à l’article R335-18 du code de l’éducation dont le respect est examiné par la commission nationale de la certification professionnelle (CNCP).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Pour instruire les dossiers et émettre un avis sur les demandes d’enregistrement à destination du ministre en charge de la formation professionnelle, la CNCP s’appuie sur un secrétariat national, au sein duquel la plupart des chargés de mission ont notamment des tâches d’instruction des dossiers et d’accompagnement des organismes de certification.
 
@@ -4514,7 +4390,6 @@ Le RNCP est aussi depuis 2010, le support du cadre national de référence fran�
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 129 -->
 
 ##### 2.2.2. La certification professionnelle au ministère chargé de l’emploi
 
@@ -4549,7 +4424,6 @@ Pour la première année, une enquête auprès des entreprises ayant recruté un
 -les titres professionnels assurent aux entreprises de recruter des salariés opérationnels : pour 90 % des entreprises, les certifiés recrutés ont su s’adapter rapidement aux exigences du poste occupés.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 2.3. La validation des acquis de l’expérience
 
@@ -4584,7 +4458,6 @@ En 2016, le nombre de candidats présentés à un titre du ministère en charge 
 (1) Les données du ministère de l'enseignement supérieur et de la recherche sont provisoires pour 2016. (2) Les données de l'année 2016 du ministère de l’agriculture ne prennent en compte que les candidats aux diplômes de l’enseignement technique. Les données des diplômes d’enseignement supérieur ne sont pas encore disponibles. Les évolutions entre 2015 et 2016, et entre 2010 et 2016 doivent être interprétées avec prudence. Lorsqu'on ne prend en compte que les candidats aux diplômes de l’enseignement technique, le nombre de candidats recevables en 2015 est de 767, et le nombre de candidats présentés de 347. (3) En 2015 la méthode de calcul du nombre de certifications complètes délivrées au ministère de l’emploi a changé. En effet, les centres AFPA utilisant désormais le même système d’information que les autres centres agréés (Valce), seule cette source est utilisée. L'évolution entre 2010 et 2016 doit être interprétée avec prudence. (4) Les données du ministère de la jeunesse et des sports ne sont pas disponibles pour 2010. (5) Les données du ministère de la culture ne sont plus disponibles depuis 2014.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2018 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 131 -->
 
 <!-- tableau id=p131-t128 pages=131 -->
 - **Titre** : Nombre de certifications complètes délivrées
@@ -4626,14 +4499,12 @@ Au niveau national, les ministères de l’éducation nationale et de l’enseig
 Afin de disposer de données homogènes pour les divers ministères certificateurs, la Dares collecte chaque année auprès des différents ministères des données agrégées sur les candidats, ventilées selon un nombre restreint de caractéristiques sociodémographiques.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2018 LES ORGANISMES DE FORMATION Formation professionnelle 133 -->
 
 # CINQUIÈME PARTIE
 
 ## Les organismes de formation
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2018 -->
 
 ## 1. Les prestataires de formation continue en 2014
 
@@ -4666,7 +4537,6 @@ En 2013, sur près de 25 millions de stagiaires formés, plus de 21 millions ont
 [^36]: 36 Sont concernés ici l’ensemble des organismes de formation professionnelle continue, qu’il s’agisse de leur activité principale ou secondaire. A noter qu’ici la formation est prise dans une acception très large : les actions de bilans de compétences et de prestation d’orientation et d’accompagnement sont intégrées dans le périmètre considéré. 37 Les heures-stagiaires sont le cumul des heures suivies par chaque stagiaire.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2018 LES ORGANISMES DE FORMATION Formation professionnelle 135 -->
 
 #### 1.4 Les salariés sont les principaux bénéficiaires des formations
 
@@ -4689,7 +4559,6 @@ Les organismes considérés comme des organismes de formation continue sont ceux
 [^38]: 38 La durée de formation présentée ici correspond au nombre d’heures de formations suivies par les stagiaires une année donnée rapporté au nombre de stagiaires. Il ne s’agit donc pas de la durée moyenne de formation pour un stagiaire mais du nombre d’heures de formation moyen suivi une année donnée, une formation pouvant se dérouler sur plusieurs années civiles.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2018 -->
 
 <!-- tableau id=p136-t146 pages=136 -->
 - **Titre** : Tableau 1 : Les organismes de formation et leur chiffre d’affaires en 2014
@@ -4722,7 +4591,6 @@ Source : Bilans pédagogiques et financiers ; traitement Dares.
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2018 LES ORGANISMES DE FORMATION Formation professionnelle 137 -->
 
 <!-- tableau id=p137-t132 pages=137 -->
 - **Titre** : Tableau 3 : Nombre de stagiaires et heures-stagiaires en 201339
@@ -4746,7 +4614,6 @@ Source : Bilans pédagogiques et financiers ; traitement Dares.
 [^39]: 39 Les données physiques de 2014 (nombre d’heures et nombre de stagiaires) seront disponibles prochainement.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2018 -->
 
 ## 2. Les principaux prestataires
 
@@ -4779,7 +4646,6 @@ En 2016, les heures de pré-qualification ont représenté un total de 2,8 milli
 Tableau 1 : Nombre de stagiaires entrés en formation et nombre d’heures de formation dispensées en 2015 et 2016
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2018 LES ORGANISMES DE FORMATION Formation professionnelle 139 -->
 
 Tableau 2 : Nombre de stagiaires entrés en formation et nombre d’heures de formation dispensées en 2015 et 2016 par dispositif
 
@@ -4807,7 +4673,6 @@ Tableau relatif au coût de revient de l’heure
 [^1]: [1] Le coût de revient est un coût complet économique national.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2018 -->
 
 #### 2.2. Le Conservatoire national des arts et métiers (CNAM)
 
@@ -4834,7 +4699,6 @@ En 2015, les établissements secondaires publics sont regroupés au sein de 152 
 Le réseau national des Greta a accueilli 491 000 stagiaires pour un volume global de 48,1 millions d’heures-stagiaires. En un an, le nombre des heures-stagiaires a diminué de 6 %, moins rapidement toutefois que le nombre de stagiaires (-8 %), ce qui provoque un léger allongement de la durée moyenne de stage, tendance qui se confirmerait en 2016 (98 heures en 2015, 103 en 2016 contre 96 en 2014). Avec un chiffre d'affaires de 475 millions d’euros en 2015, les produits financiers générés par l’activité des Greta diminuent aussi de 6 %, entraînés par le recul de la commande privée (-12 %), mais aussi par une très légère baisse (-1 %) des financements publics. En 2016, le chiffre d'affaire serait à nouveau en progression de 4 %, toujours tiré par la dépense publique.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2018 LES ORGANISMES DE FORMATION Formation professionnelle 141 -->
 
 Cette perte d'activité enregistrée en 2015 vient à rebours des premiers effets de la crise économique de 2008 qui a entraîné un développement du chiffre d'affaires des Greta (+12 % entre 2008 et 2014, +5 % en euros constants) tiré par la commande publique et stoppé l'érosion des effectifs stagiaires et des heures stagiaires. En 2015, la part des fonds publics dans le financement des actions de formation continue des Greta atteint 60 % (62 % en 2016), soit 10 points de plus qu'en 2008. Les fonds publics financent en particulier la formation continue des demandeurs d’emploi qui constituent un public cible des Greta. Les fonds privés proviennent des entreprises et des organismes paritaires collecteurs agréés dans le cadre du financement de la formation continue, ainsi que de l'autofinancement des bénéficiaires des prestations.
 
@@ -4881,7 +4745,6 @@ Les flux financiers en provenance de commanditaires privés ont reculé partout,
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2018 -->
 
 ##### Définitions
 
@@ -4902,14 +4765,12 @@ Un stagiaire peut être compté autant de fois que de participations à des acti
 ##### Pour en savoir plus : http://eduscol.education.fr/
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2018 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 143 -->
 
 # SIXIÈME PARTIE
 
 ## Le contrôle de la formation professionnelle
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### L’État exerce un contrôle administratif et financier auprès des acteurs de la formation professionnelle (employeurs, organismes de formation et organismes collecteurs des fonds de la formation professionnelle et de la taxe d’apprentissage).
 
@@ -4928,7 +4789,6 @@ Le champ du contrôle de la formation professionnelle porte principalement sur l
 * Les 20,18 Md€ représentent l’ensemble des flux financiers contrôlables au sein des différentes structures. Ainsi un euro versé par un employeur à un OPCA qui l’utilise pour acheter une formation à un organisme de formation est comptabilisé 2 fois. La première comme contribution reçue par l’OPCA et la seconde comme produit perçu par l’organisme de formation. Source : Système d’information des services régionaux de contrôle.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2018 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 145 -->
 
 Ce périmètre prend en compte la réforme de la formation professionnelle instituée par la loi du 5 mars 2014 qui tend à responsabiliser les principaux acteurs dans l’usage des fonds de la formation. La loi modifie notamment les obligations des employeurs qui doivent dorénavant verser une contribution unique à un organisme collecteur agréé et peuvent par ailleurs financer directement des actions de formation. Le contrôle de la contribution unique et de son utilisation relève des services de l’État qui peuvent ainsi vérifier que la contribution a bien été versée à un organisme agréé. De plus, les services peuvent contrôler que les actions de formation financées par la contribution ont été réalisées par les employeurs ou par des organismes de formation.
 
@@ -4965,7 +4825,6 @@ Les contrôles s’exercent dans le cadre d’une procédure contradictoire pré
 Le contrôle des opérations cofinancées par le Fonds social européen fait l’objet d’une procédure contradictoire spécifique (cf. point 2.3).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ## 2. Programmes de contrôles et bilans
 
@@ -4996,7 +4855,6 @@ Source : Système d’information des services régionaux de contrôle.
 Enfin, l’activité de contrôle génère une activité de traitement du contentieux qui constitue une part significative de l’activité des services (cf. point 2.4).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2018 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 147 -->
 
 #### 2.1. Contrôle des acteurs de la formation professionnelle
 
@@ -5027,7 +4885,6 @@ S’agissant du contrôle de la participation des employeurs au développement d
 Source : Système d’information des services régionaux de contrôle.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 S’agissant du contrôle des prestataires de formation, les services ont relevés des dysfonctionnements dans 404 contrôles.
 
@@ -5056,7 +4913,6 @@ Ces contrôles spécifiques ont été intégrés dans les plans de contrôle de 
 L’action devrait s’achever en fin d’année 2017. Un bilan définitif, et portant sur les trois années de mise en œuvre, sera réalisé. D’ores et déjà, il a été relevé l’efficacité de cette action, tant dans l’objectif de régularisation des non-conformités constatées que dans le travail de coordination des différents corps de contrôles intervenants.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2018 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 149 -->
 
 ##### Organismes formant à la sécurité privée
 
@@ -5075,7 +4931,6 @@ En 2016, 14 159 dossiers ont été déposés dans les services. 11 694 ont été
 Il est à noter que 6 534 organismes ont été rendus caducs au 1er janvier 2017 pour ne pas avoir adressé à l’administration leur bilan annuel retraçant leur activité de dispensateur de formation ou du fait de l’absence d’activité.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 #### 2.2. Contrôle de la contribution supplémentaire à l’apprentissage (CSA)
 
@@ -5125,7 +4980,6 @@ Aussi, la progression de la collecte au cours des années 2014, 2015 et 2016 sou
 Les contrôles terminés en 2016 ont donné lieu à 48 décisions préfectorales de versement au comptable public pour un montant total de 963 763 euros.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2018 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 151 -->
 
 #### 2.3. Contrôle d’opérations cofinancées par le Fonds social européen
 
@@ -5146,7 +5000,6 @@ Des irrégularités ont été relevées pour 61 opérations, soit une proportion
 Source : rapport final de contrôle de la CICC
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 Par ailleurs, 2 opérations dans le cadre de l’initiative pour l’emploi des jeunes (IEJ) et 3 contrôles d’opérations cofinancées par le Fonds européen d’ajustement à la mondialisation (FEM) portant sur 105 602 757,76 € ont été menées à la demande de la CICC dont 4 par la mission de l’organisation des contrôles et 1 par un SRC.
 
@@ -5175,7 +5028,6 @@ En effet, la sanction avait vocation à s’appliquer alors même qu’à l’is
 À noter également un jugement de tribunal administratif, favorable à l’administration, rendu en 2016 dans le domaine du contrôle des opérations cofinancées par le Fonds social européen (FSE).
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2018 LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 153 -->
 
 ## 3. Les évolutions récentes en matière de contrôle de la formation professionnelle
 
@@ -5200,7 +5052,6 @@ Par ailleurs, pour sécuriser le financement des actions et dans un souci de cla
 Le contrôle de ces parcours sera applicable selon ces nouvelles modalités en 2017.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Formation professionnelle LE CONTRÔLE DE LA FORMATION PROFESSIONNELLE PLF 2018 -->
 
 ##### La mise en œuvre du décret qualité
 
@@ -5219,7 +5070,6 @@ Enfin, conformément à l’article R. 6316-2 du code du travail, les financeurs
 Pour aller plus loin : Focus qualité des actions de formation professionnelle disponible sur le site : http://www.centre-inffo.fr/telechargement-focus-qualite.html.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 155 -->
 
 # ANNEXES
 
@@ -5254,7 +5104,6 @@ Formation professionnelle
 ANNEXES
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 157 -->
 
 ## 2. Principaux textes publiés depuis septembre 2016
 
@@ -5299,7 +5148,6 @@ Décret n° 2016-1878 du 26 décembre 2016 relatif aux dates et aux modalités d
 ##### Décret n° 2016-1856 du 23 décembre 2016 portant fixation du taux de la cotisation obligatoire versée par les collectivités territoriales et leurs établissements publics pour la formation des bénéficiaires des contrats d'accompagnement dans l'emploi
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Formation professionnelle ANNEXES PLF 2018 -->
 
 ##### Décret n° 2016-1721 du 13 décembre 2016 fixant les critères de prise en charge par les organismes paritaires collecteurs agréés des dépenses des établissements privés à but non lucratif habilités à recevoir des boursiers nationaux ou reconnus par l'État
 
@@ -5350,7 +5198,6 @@ Arrêté du 28 juillet 2017 fixant le montant des acomptes à verser aux fonds d
 Arrêté du 26 avril 2017 fixant les montants à verser aux fonds de l'assurance formation de non-salariés au titre de la contribution visée au troisième alinéa de l'article L. 6331-48 du code du travail afférente à l'année 2016 conformément aux articles L. 6331-50, L. 6331-51 et L. 6331-52 du code du travail
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 159 -->
 
 ##### Arrêté du 18 avril 2017 modifiant l'arrêté du 16 janvier 2017 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (PEMEP)
 
@@ -5405,7 +5252,6 @@ Arrêté du 20 février 2017 portant désignation de la mission du service du co
 ##### Arrêté du 26 janvier 2017 relatif au titre professionnel de couvreur-zingueur
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Formation professionnelle ANNEXES PLF 2018 -->
 
 ##### Arrêté du 25 janvier 2017 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (SYNTEC)
 
@@ -5452,7 +5298,6 @@ Arrêté du 20 février 2017 portant désignation de la mission du service du co
 ##### Arrêté du 11 janvier 2017 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (CRA Ile-de-France)
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 161 -->
 
 ##### Arrêté du 11 janvier 2017 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (CRMA Ile-de-France)
 
@@ -5491,7 +5336,6 @@ Arrêté du 22 décembre 2016 portant accord du ministre chargé de la formation
 ##### Arrêté du 16 décembre 2016 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (CMAR Pays de la Loire)
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Formation professionnelle ANNEXES PLF 2018 -->
 
 Arrêté du 16 décembre 2016 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme paritaire agréé pour la prise en charge du congé individuel de formation en application des articles R. 6333-8 et R. 6332-20 du code du travail (FONGECIF Rhône-Alpes)
 
@@ -5526,7 +5370,6 @@ Arrêté du 16 décembre 2016 portant accord du ministre chargé de la formation
 ##### Arrêté du 15 décembre 2016 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (ACTA BTP PACA)
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 163 -->
 
 ##### Arrêté du 15 décembre 2016 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (ADEFPA)
 
@@ -5563,7 +5406,6 @@ Arrêté du 16 décembre 2016 portant accord du ministre chargé de la formation
 ##### Arrêté du 15 décembre 2016 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (BTP-TA Bretagne)
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Formation professionnelle ANNEXES PLF 2018 -->
 
 ##### Arrêté du 15 décembre 2016 portant accord du ministre chargé de la formation professionnelle sur la dévolution des biens d'un organisme collecteur de la taxe d'apprentissage en application de l'article L. 6242-9 du code du travail (MIS'APPRENTISSAGE)
 
@@ -5608,7 +5450,6 @@ Arrêté du 16 décembre 2016 portant accord du ministre chargé de la formation
 Arrêté du 18 novembre 2016 portant habilitation d'un organisme mentionné à l'article L. 6332-1 du code du travail à collecter les versements des entreprises donnant lieu à exonération de la taxe d'apprentissage et à les reverser aux établissements autorisés à les recevoir (OPCA TRANSPORTS ET SERVICES)
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 165 -->
 
 ##### Arrêté du 18 novembre 2016 portant habilitation d'un organisme à collecter les versements des entreprises donnant lieu à exonération de la taxe d'apprentissage et à les reverser aux établissements autorisés à les recevoir (INTERGROS)
 
@@ -5657,7 +5498,6 @@ Arrêté du 18 novembre 2016 portant habilitation d'un organisme mentionné à l
 ##### Arrêté du 21 septembre 2016 portant habilitation d'un organisme à collecter les versements des entreprises donnant lieu à exonération de la taxe d'apprentissage et à les reverser aux établissements autorisés à les recevoir (INTERGROS)
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Formation professionnelle ANNEXES PLF 2018 -->
 
 ##### Arrêté du 15 septembre 2016 modifiant l'arrêté du 22 décembre 2015 relatif aux conditions de délivrance du titre professionnel du ministère chargé de l'emploi
 
@@ -5706,7 +5546,6 @@ Décret n° 2017-790 du 5 mai 2017 relatif à la reconnaissance de l'acquisition
 ##### Arrêté du 29 mars 2017 portant report de crédits (Mission « Financement national du développement et de la modernisation de l’apprentissage »)
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 167 -->
 
 ##### Arrêté du 21 novembre 2016 portant approbation de la convention constitutive du groupement d'intérêt public « Grande Ecole du numérique »
 
@@ -5729,7 +5568,6 @@ Arrêté :
 Arrêté du 11 juillet 2017 constatant le montant du droit à compensation prévu à l'article 27 de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale des charges nettes résultant pour les régions des transferts de compétences intervenus le 1er janvier 2015
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Formation professionnelle ANNEXES PLF 2018 -->
 
 ## 3. Principales instances de la formation professionnelle
 
@@ -5770,7 +5608,6 @@ De même, la loi n° 2014-288 du 5 mars 2014 relative à la formation profession
 Son périmètre d’intervention couvre, outre les champs de l’emploi et de la formation professionnelle, les problématiques connexes de l’orientation professionnelle et de la nécessaire coordination des politiques et des acteurs sur ces champs. Plus précisément, la CREFOP intervient sur la répartition des fonds de la taxe d’apprentissage non affectés par les entreprises, sur les listes des formations éligibles au compte personnel de formation et la désignation des opérateurs régionaux au titre du compte personnel de formation
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 169 -->
 
 Il a pour mission d’organiser, au plan régional, la concertation entre les acteurs des politiques d’emploi, de formation et d’orientation professionnelles pour coordonner leurs actions et optimiser les ressources sur le territoire, notamment par la mise en cohérence des programmes de formation dans la région et au moyen du CPRDFOP (contrat de plan régional de développement des formations et de l’orientation professionnelles).
 
@@ -5781,7 +5618,6 @@ Enfin, il émet un avis notamment sur le projet de carte régionale des formatio
 Sa composition réunit les principaux acteurs en Région de l’emploi, notamment, l’État, le conseil régional, les partenaires sociaux, et les autres principaux acteurs des politiques de l’emploi, de la formation et de l’orientation professionnelles.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Formation professionnelle ANNEXES PLF 2018 -->
 
 ## 4. Sources et méthodes statistiques
 
@@ -5810,7 +5646,6 @@ Le suivi des stagiaires de la formation professionnelle Les données sur la form
 -de Pôle emploi, qui gère la rémunération des stagiaires indemnisés par l’assurance chômage, des stagiaires non indemnisés percevant la rémunération des formations de Pôle emploi (RFPE) et de ceux qui bénéficient du régime de solidarité ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 171 -->
 
 -de l’agence de services et de paiement (ASP), qui gère la rémunération ou la protection sociale des stagiaires non indemnisés par l’assurance chômage suivant une formation commandée par l’État ou par la région (hors cas cités ci-dessous), ou par un autre commanditaire (par exemple, les formations financées par l’Agefiph) ; - des régions Auvergne, Bretagne, Haute-Normandie, Picardie et Poitou-Charentes, qui ont internalisé la rémunération de leurs stagiaires ; - de la région Pays-de-la-Loire pour les stagiaires qui bénéficient de la protection sociale (celle-ci est gérée par l’Urssaf) ; - de l’Afpa, qui rémunère, pour le compte de la Corse, ses stagiaires non indemnisés par l’assurance chômage ; - de la Guadeloupe qui délègue la gestion de la rémunération à l’EPA Guadeloupe Formation ; - de la Guyane qui verse une indemnité de formation au lieu de la rémunération ; - de Pôle emploi Martinique qui verse la rémunération aux stagiaires pour le compte de la région.
 
@@ -5839,7 +5674,6 @@ Les exonérations de cotisations sociales La principale source est constituée d
 -Le compte des Greta et les chiffres clés du Cnam, pour les subventions qu’ils perçoivent de l’État au titre de la formation professionnelle continue.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Formation professionnelle ANNEXES PLF 2018 -->
 
 -Les états statistiques que l’ASP transmet à la DGEFP, pour la rémunération des stagiaires FNE et des agréments nationaux ou déconcentrés.
 
@@ -5882,7 +5716,6 @@ Le Compte de l'éducation Élaboré par la Direction des Études, de la Prospect
 Aucune condition juridique particulière n’est imposée pour exercer une activité de formation professionnelle continue. Néanmoins, outre le respect d’une comptabilité et d’une réglementation spécifiques, les organismes de formation sont soumis à certaines obligations administratives dont la déclaration d’activité et le bilan pédagogique et financier (articles L.6351-1 et L.6352-11 du nouveau code du travail).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 173 -->
 
 Depuis 2003, chaque organisme réalisant effectivement des actions de formation professionnelle, de bilan de compétences, de validation des acquis de l’expérience visées à l’article L.6313-1 du code du travail doit souscrire une déclaration d’activité. Il effectue cette déclaration dès la conclusion de la première convention ou du premier contrat de formation professionnelle avec des tiers. La déclaration devient caduque si aucune activité de formation n’a été déclarée. S’il souhaite de nouveau réaliser des actions de formation, il doit procéder à une nouvelle déclaration d’activité et apparaître en tant que nouvel organisme de formation. La déclaration d’activité remplace la déclaration d’existence. Qu’il exerce son activité de formation continue à titre principal, à titre accessoire ou en situation de sous-traitance, tout prestataire doit établir chaque année un bilan pédagogique et financier. Les bilans pédagogiques et financiers comportent trois parties. La première sert à identifier l’organisme. La deuxième aborde son activité annuelle sous l’aspect financier. Elle renseigne d’une part sur les ressources qui résultent de conventions de formation avec des commanditaires privés ou publics ou de contrats avec des particuliers ; elle renseigne d’autre part sur les charges de l’organisme. La troisième partie concerne les stagiaires accueillis et les heures de formation.
 
@@ -5903,7 +5736,6 @@ Chaque entreprise est tenue de déposer en double exemplaire auprès des service
 Tous les bordereaux sont intégralement saisis. Leur fiabilité est contrôlée. Ils sont ensuite exploités par le CEREQ.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Formation professionnelle ANNEXES PLF 2018 -->
 
 Outre les dépenses de formation des entreprises, les résultats élaborés annuellement au niveau national portent sur quatre indicateurs : le taux de participation financière, la proportion de salariés ayant bénéficié de stages, l’effort physique de formation (nombre d’heures-stagiaires divisé par le nombre de salarié) et la durée moyenne des stages. Ils sont produits selon cinq classes de tailles (de 10 à 19 salariés, 20 à 49 salariés, 50 à 499 salariés, 500 à 1 999 salariés et plus de 2 000 salariés) et par secteurs d'activité économique (NAF 60 et NAF 17).
 
@@ -5936,7 +5768,6 @@ Heures-stagiaires Le nombre total d'heures-stagiaires se calcule comme le produi
 Coût de fonctionnement Somme des montants versés aux organismes de formation pour la réalisation d'actions de formation, au cours des douze derniers mois considérés (année civile ou campagne), hors rémunération des stagiaires.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 175 -->
 
 ## 5. Glossaire des principaux sigles
 
@@ -5949,12 +5780,10 @@ BCA : Bilan de compétences approfondi Biaf : Bordereau individuel d’accès à
 Caces : Certificat d’aptitude à la conduite en sécurité CAE : Contrat d’accompagnement dans l’emploi CAE-DOM : Contrat d’accès à l’emploi-DOM CAF : Contrat accompagnement formation CAI : Contrat d’accueil et d’intégration Carif : Centre d’animation, de recherche et d’information sur la formation CBC : Congé de bilan de compétences CCREFP : Comité de coordination régionale de l’emploi et de la formation professionnelle CDAPH : Commission des droits et de l’autonomie des personnes handicapées CDEI : Commission départementale de l’emploi et de l’insertion CDIAE : Conseil départemental de l’insertion par l’activité économique CDPI : Contrat de développement professionnel intérimaire
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Formation professionnelle ANNEXES PLF 2018 -->
 
 CDTD : Centre de distribution de travail à domicile CDVA : Conseil du développement de la vie associative CEC : Contrat emploi consolidé Cedefop : Centre européen pour le développement de la formation professionnelle CEP : Contrat d’études prospectives CES : Contrat emploi solidarité Cése : Comité économique et social européen Ceséda : Code de l’entrée et du séjour des étrangers et du droit d’asile CESR : Conseil économique et social régional CET : Compte épargne temps CEP : Conseiller en évolution professionnelle CFA : Centre de formation d’apprentis CHSCT : Comité d’hygiène, de sécurité et des conditions de travail CIBC : Centre interinstitutionnel de bilan de compétences CICC : Commission interministérielle de coordination de contrôle sur les Fonds structurels CIE : Contrat initiative emploi CIF : Congé individuel de formation CIF-CDD : Congé individuel de formation de contrat à durée déterminée CIO : Centre d’information et d’orientation Cipi : Contrat d’insertion professionnelle intérimaire Cippa : Cycle d’insertion professionnelle par alternance Civis : Contrat d’insertion dans la vie sociale CJCE : Cour de justice des communautés européennes CNCP : Commission nationale de la certification professionnelle CNE : Conseil national de l’emploi CNFPT : Centre national de la fonction publique territoriale CNFPTLV : Conseil national de la formation professionnelle tout au long de la vie CNI : Certificat de navigation sur internet Cnil : Commission nationale de l’informatique et des libertés Code : Comité départemental de l’emploi COE : Conseil d’orientation pour l’emploi COM : Contrat d’objectifs et de moyens Copacif : Comité paritaire des congés individuels de formation Copafor : Comité national paritaire pour la coordination et le développement de la formation professionnelle continue des salariés de l’artisanat Copire : Commission paritaire interprofessionnelle régionale pour l’emploi Cotorep : Commission technique d’orientation et de reclassement professionnel CPC : Commissions paritaires consultatives CPE : Commissions paritaires de l’emploi CPF : Compte personnel formation CPNE : Commission paritaire nationale pour l’emploi CPNEFP : Commission paritaire nationale de l’emploi et de la formation professionnelle CPNFP : Comité paritaire national de la formation professionnelle CPRDFP : Contrat de plan régional de développement des formations professionnelles CQP : Certificat de qualification professionnelle CRDS : Contribution au remboursement de la dette sociale CRIS : Cellules régionales interservices CSG : Contribution sociale généralisée CTP : Contrat de transition professionnelle CUIO : Cellule universitaire d’information et d’orientation CVAE : Congé pour validation des acquis de l’expérience
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 177 -->
 
 #### D
 
@@ -5965,7 +5794,6 @@ EA : Entreprise adaptée EAO : Enseignement assisté par ordinateur ECTS : Syst�
 FAF : Fonds d’assurance formation FCIL : Formation complémentaire d’initiative locale FCOS : Formation continue obligatoire de sécurité FDI : Fonds départemental pour l’insertion Feader : Fonds européen agricole pour le développement rural Feder : Fonds européen de développement régional FEF : Fondation européenne pour la formation FEM : Fonds européen d’ajustement à la mondialisation FEP : Fonds européen pour la pêche FER : Fonds européen des réfugiés FESS : Formation économique, sociale et syndicale FFP : Fédération de la formation professionnelle FGIE : Fonds de garantie pour les structures d’insertion par l’économique FI : Formation intégrée FIPHFP : Fonds pour l’insertion des personnes handicapées dans la fonction publique FNAL : Fonds national d’aide au logement FNDMA : Fonds national de développement et de modernisation de l’apprentissage FNE : Fonds national de l’emploi FOAD : Formation ouverte et/ou à distance Fongecif : Fonds pour la gestion du congé individuel de formation Fongefor : Association de gestion du fonds national de gestion paritaire de la formation professionnelle continue Fore : Formations ouvertes et ressources éducatives FPC : Formation professionnelle continue FPSPP : Fonds paritaire de sécurisation des parcours professionnels FPTLV : Formation professionnelle tout au long de la vie FRAFP : Fonds régional de l’apprentissage et de la formation professionnelle
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Formation professionnelle ANNEXES PLF 2018 -->
 
 #### FSE : Fonds social européen G
 
@@ -5988,7 +5816,6 @@ Pacte : Parcours d’accès aux carrières de la fonction publique territoriale,
 RAC : Régime d’assurance chômage RAEP : Reconnaissance des acquis de l’expérience professionnelle RGPP : Révision générale des politiques publiques RFPE : Rémunération formation de Pôle emploi RLH : Reconnaissance de la lourdeur du handicap RMA : Revenu minimum d’activité RMI : Revenu minimum d’insertion RNCP : Répertoire national des certifications professionnelles
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2018 Formation professionnelle ANNEXES 179 -->
 
 RQTH : Reconnaissance de la qualité de travailleur handicapé RSA : Revenu de solidarité active RSP : Régime public de rémunération des stagiaires (ou Rémunération des stagiaires du régime public) S
 

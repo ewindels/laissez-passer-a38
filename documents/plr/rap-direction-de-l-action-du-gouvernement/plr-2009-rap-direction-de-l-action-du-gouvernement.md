@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -85,7 +84,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Direction de l’action du Gouvernement Mission 7 -->
 
 ### MISSION
 
@@ -96,7 +94,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 9
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Direction de l’action du Gouvernement Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -131,7 +128,6 @@ En application du livre blanc sur la défense et la sécurité nationale, le SGD
 Enfin, durant l’année 2009, la DSAF a poursuivi les travaux préparatoires à la mise en œuvre de la plate-forme de gestion commune entre les services relevant du programme 129 et certaines autorités administratives indépendantes relevant du programme « Protection des droits et libertés ». Cette plate-forme de gestion appelée « Centre de services partagés » (CSP) sera  effective à partir du 1er janvier 2011 avec le déploiement au sein des services du Premier ministre du progiciel CHORUS.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -169,7 +165,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -228,10 +223,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 11 -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Direction de l’action du Gouvernement Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -285,14 +278,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Direction de l’action du Gouvernement 13 -->
 
 <!-- p. 14 -->
 
 # PROGRAMME 129
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental Programme n° 129 15 -->
 
 ### PROGRAMME 129
 
@@ -311,7 +302,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -324,7 +314,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Sous la responsabilité du secrétaire général du Gouvernement, le programme 129 « coordination du travail gouvernemental » regroupe les crédits destinés aux fonctions d’état-major, de prospective et de stratégie, de coordination sectorielle et de soutien assurées par les services du Premier ministre, ainsi que les subventions versées aux ordres nationaux. L’ambition de ce programme est double : soutenir efficacement le Premier ministre dans l’exercice de ses fonctions de direction de l’action du Gouvernement et relever les défis de la modernisation de l’Etat en intensifiant la culture de performance dans le périmètre des services du Premier ministre. A cette fin, sept objectifs ont été fixés au projet annuel de performance pour 2009. L’analyse des résultats de chacun de ces objectifs se décline en adoptant tour à tour les points de vue du contribuable, de l’usager et du citoyen. Du point de vue du citoyen, les progrès sont notables. Le taux d’exécution des lois promulguées depuis le début de la législature est supérieur à 84%. Il traduit une meilleure coordination interministérielle. Cette mobilisation se poursuit en 2010. La réactivité du service d’information du Gouvernement (SIG) qui a privilégié, en cours d’année, la diffusion par Internet d’une part importante de la communication gouvernementale, a permis une croissance du nombre de visiteurs des sites gouvernementaux supérieure à celle de la population internaute française. La progression de la réalisation du plan gouvernemental de lutte contre la drogue souligne le rôle d’impulsion et de coordination dévolu à la mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT). Enfin, l’Ordre de la Libération, dans son objectif de transmission de la mémoire de la Libération, a réalisé 44 activités au profit de la jeunesse en 2009 et prépare résolument le passage de témoin à l’association des communes « Compagnons de la Libération » qui a pour objet d’assurer la pérennité des traditions de l'Ordre de la Libération et de conserver la mémoire des Compagnons disparus. Du point de vue du contribuable, les acteurs du programme ont poursuivi leurs efforts en matière de rationalisation de la dépense publique et de recherche de pistes d’économies (mutualisation, politique d’achat, dématérialisation des actes). L’efficience de la gestion des décorations par la Grande Chancellerie s’est encore améliorée en 2009. Le nombre de dossiers traités par ETP d’agent traitant augmente pour la troisième année consécutive. Du point de vue de l’usager, il convient de souligner l’accroissement significatif du taux des publications du centre d’analyse stratégique (CAS) présentées dans les délais. La qualité des travaux du CAS et des organismes qui lui sont rattachés est mise en relief par la croissance du nombre de visiteurs de leurs sites Internet et par le taux de satisfaction des abonnés à la note de veille du CAS. La réalisation de l’objectif assigné au secrétariat général de la défense et de la sécurité nationale (SGDSN), bien qu’en progression par rapport à 2008, est légèrement inférieure aux prévisions. La création en juillet 2009 de l’agence nationale de la sécurité des systèmes d’information permet, par des moyens accrus, d’améliorer de façon pérenne la sécurité des systèmes d’information de l’Etat. Plus globalement, il convient de souligner la convergence de l’ensemble des acteurs du programme vers une plus grande appropriation de la démarche de performance. L’engagement du SGAE sur un objectif stratégique au PAP 2010 est à cet égard exemplaire. Afin de valoriser le travail accompli et dans la continuité des améliorations réalisées les années précédentes, le projet annuel de performances pour 2011 s’attachera à stabiliser le dispositif existant tout en recherchant à rendre compte de façon plus précise de la performance de chacun des acteurs.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -367,7 +356,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 ### INDICATEUR 7.2 Transmission de la mémoire de la Libération
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -404,7 +392,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 <!-- tableau id=p019-t254 pages=19 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -437,7 +424,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -473,7 +459,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -507,7 +492,6 @@ Sous la responsabilité du secrétaire général du Gouvernement, le programme 1
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -531,7 +515,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -572,7 +555,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -619,7 +601,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -679,7 +660,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p026-t162 pages=26 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -690,7 +670,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -714,7 +693,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -756,7 +734,6 @@ Action n°14 (0,30%)
 Action n°15 (8,59%)
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -781,7 +758,6 @@ ACTION n° 14 : Ordre de la Libération
 ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxicomanie
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -802,7 +778,6 @@ Commentaires techniques
 Les données sont établies par le secrétariat général du Gouvernement. Elles résultent d’un suivi de l’application des lois vérifiable par tous en temps réel dans la rubrique « application des lois » du site internet Légifrance. Au cours de la période de référence (de juin 2007, début de la XIIIème législature, au 30 juin 2009), 86 lois (hors lois de ratification et lois constitutionnelles) ont été promulguées. 57 d’entre elles appelaient des décrets d’application. Les dispositions dont l’application a été expressément différée par le législateur au-delà du 31 décembre 2009 ne sont pas comptabilisées à ce stade. Précisions méthodologiques : Cet indicateur vise à mesurer le taux d’exécution des lois promulguées depuis le début de la législature, en tenant compte du délai raisonnable de six mois entre la promulgation d’une loi et la publication des décrets d’application. Les résultats correspondent au quotient suivant : Nombre de décrets d’application des lois promulguées entre le début de la 13ème législature et le 30 juin N qui sont effectivement publiés entre le début de la 13ème législature et le 31 décembre de l’année N divisé par le nombre total de décrets nécessaires à l’application des lois promulguées entre le début de la 13ème législature et le 30 juin de l’année N. D’après les conventions de décompte retenues par le secrétariat général du Gouvernement, le numérateur est composé du nombre total de ces mesures effectivement mises en œuvre par la voie de décrets parus au Journal Officiel de la République française entre juin 2007 et le 31 décembre 2009, soit 692 mesures. Le dénominateur est composé du nombre total de mesures analysées comme nécessaires à l’application des lois promulguées entre le début de la XIIIe législature et le 30 juin 2009, soit 822 mesures. Le taux d’application des lois au 31 décembre 2009 est de 84,18%. Perspectives d’amélioration : La programmation des décrets d’application systématiquement établie à la publication d’une loi permet d’identifier les consultations obligatoires et les ministères responsables de l’élaboration des textes. Elle fait apparaître des engagements de calendrier pris par ces derniers. Un outil de programmation développé par le secrétariat général du Gouvernement permet sur cette base une gestion dynamique du suivi des textes, et notamment l’anticipation des échéances et la prévention de l’apparition de retards. Un classement des résultats par lois et par ministère est établi lors des bilans d’exécution semestriels. Ces bilans sont portés à la connaissance de chaque ministère et transmis aux assemblées. Cette « mise sous tension » a permis depuis le début de la législature d’améliorer les résultats obtenus, qui ne pourront qu’être affectés dans la prochaine période par l’importance des chantiers réglementaires qu’implique la mise en œuvre des lois adoptées postérieurement au 30 juin 2009. Des actions n’en sont pas moins engagées pour progresser encore dans les phases de recueil de contreseings, où des ajustements semblent souhaitables.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 ### INDICATEUR 1.2 : Taux d’exécution des lois promulguées au cours de la dernière session parlementaire
 
@@ -827,7 +802,6 @@ Le premier indicateur mesure les progrès accomplis pour continuer à mettre en 
 Le second indicateur, à caractère « glissant », permet de mesurer le résultat obtenu dans l’application des lois les plus récentes. 13 textes de lois sur 28 sont devenus pleinement applicables. Plusieurs lois appelant un grand nombre de mesures d’application ont reçu presque tous les textes d'application prévus. La loi n°2008-1330 du 17 décembre 2008 de financement de la sécurité sociale pour 2009, la loi n°1425 du 27 décembre 2008 de finances pour 2009 et la loi n°2008-1443 du 30 décembre 2008 de finances rectificative pour 2008 affichent respectivement un taux d’application de 91%, 85% et 94%.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 2 : Améliorer l’information du citoyen sur les actions du Gouvernement
 
@@ -854,7 +828,6 @@ Cela s’explique d’abord par la progression modérée de la population intern
 Différentes campagnes lancées ou coordonnées par le SIG en début d’année 2009 sur Internet ont reçu un accueil extrêmement favorable. Il s’agissait notamment des campagnes concernant : les mesures sociales exceptionnelles ; la baisse des impôts pour les foyers modestes ; le versement d'une prime exceptionnelle de 150 euros ; le versement d'une prime de 200 euros aux bénéficiaires du RSA ; ou encore le doublement du prêt à taux zéro.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 Suite à ces retours très positifs, le SIG a décidé, lorsque cela était pertinent, de réorienter sa politique de communication en privilégiant la diffusion par Internet. Ainsi les campagnes liées au plan de relance ou celles relatives à la pandémie grippale se sont appuyées sur ce type de support.
 
@@ -890,7 +863,6 @@ Commentaires techniques
 Numérateur : dépenses immobilières d'investissement (dépenses de travaux d'investissement suivant la nomenclature comptable) / d'exploitation (dépenses externes telles que définies dans la nomenclature des schémas pluriannuels de stratégie immobilière – SPSI – hors loyers, charges et taxes : nettoyage des locaux, maintenance, menues réparations, entretien des espaces verts, énergie, gardiennage) par m². Dénominateur : surface utile brute (surface intérieure des bâtiments suivant la définition donnée par le MINEFE dans le guide méthodologique SPSI). Source : division du patrimoine et de la logistique de la DSAF (les données sont issues du système d'information Accord-Lolf pour les dépenses et de l'outil Autocad pour les surfaces). Périmètre de mesure : il s'agit ici des 14 bâtiments de la campagne initiale des SPSI en 2006, dont la gestion relève de la DSAF, auxquels s'ajoutent 2 bâtiments entrés dans le périmètre en 2007 et 2008 (59, avenue de Ségur et 7, rue Saint Georges). Les dépenses d'investissement ne concernent que les bâtiments domaniaux. Par ailleurs, les sites pris en compte sont ceux dont les dépenses immobilières sont impactées sur l'action 10 « soutien » du programme 129. Concernant les dépenses d'exploitation, la réalisation est conforme à la prévision.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Quant aux opérations d'investissement programmées pour l'année 2009, elles se sont déroulées principalement au dernier trimestre : – mise aux normes de la cuisine de l'hôtel de Matignon ; – restauration des salons du rez-de-chaussée de l'hôtel Matignon ; – restauration du portail de l'hôtel Gouffier de Thoix.
 
@@ -929,7 +901,6 @@ Cet indicateur n’est pas représenté dans le PAP 2010.
 Depuis la mise en place de cet indicateur, les cibles sont définies à partir de données de benchmarking sur les dépenses en immobilier parisien de bureau haut de gamme qui datent de 2005 (source : note France Domaine / IPD du 12 octobre 2006). Entre le 2e trimestre 2005 et le 2e trimestre 2009, l'augmentation des coûts relatifs à l'immobilier peut être estimée à environ 15 % au vu d'indices de référence du secteur (BT01, index des travaux de bâtiment tous corps d'état, ou IRL, indice de référence des loyers). La référence initiale de 160 €/m² SUB en dépenses annuelles immobilières d'investissement et de fonctionnement ne tient pas compte de cette évolution. Le résultat 2009 de 164 €/m² SUB sur le périmètre concerné ici est donc à considérer également au regard de cette évolution.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 En investissement, le ratio relevé pour 2009 de 51,88 €/m² SUB reflète la poursuite des opérations de remise en état et de mise aux normes des bâtiments domaniaux et de leurs installations.
 
@@ -961,7 +932,6 @@ Commentaires techniques
 En liaison avec les ministères concernés, le plan gouvernemental a été préparé, au cours du premier semestre 2008, par la mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT). Comportant 44 objectifs répartis sur 5 champs d’action, ce plan a été validé par le Gouvernement en juillet 2008 et lancé au cours du second semestre 2008, les premières mesures étant effectives début 2009. La MILDT, conformément à sa mission, impulse et coordonne la mise en œuvre des actions prévues par ce plan dans chaque champ en veillant au respect de la programmation initiale. A cet effet, elle réunit 3 fois par an le comité permanent comprenant les représentants de chacun des ministres concernés afin de faire le point sur la réalisation des mesures. Parallèlement, des comités de pilotage par grands axes stratégiques se tiennent régulièrement tout au long de l'année et donnent lieux à l’actualisation du taux de réalisation du plan. Sources des données : La MILDT fournit les données à partir des documents suivants :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 - les relevés de décisions du comité interministériel de lutte contre la drogue et la toxicomanie et de prévention des dépendances, ainsi que ceux des comités permanents ;
 
@@ -986,7 +956,6 @@ Commentaires techniques
 Numérateur : nombre de publications du Centre d’analyse stratégique (y compris le Centre d’études prospectives et d’informations internationales) et des organismes qui lui sont rattachés (Conseil de l’emploi, des revenus et de la cohésion sociale, Conseil d’orientation pour l’emploi, Conseil d’orientation des retraites, Conseil d’analyse économique et Conseil d’analyse de la société) produites dans les échéances fixées par l’autorité à l’origine de la saisine ou par leur programme de travail. Dénominateur : nombre total des publications produites durant l'exercice. Le suivi des publications (rapports, recommandations et avis) est centralisé au niveau de la direction générale du Centre d’analyse stratégique, qui assure un rôle de coordination à l’égard des organismes qui lui sont rattachés.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 ### INDICATEUR 5.2 : Diffusion électronique des travaux du CAS et des organismes rattachés
 
@@ -1016,7 +985,6 @@ En 2009, le nombre de rapports réalisés dans les délais impartis s’est éle
 La prévision 2009 de fréquentation des sites Internet du Centre d’analyse stratégique et des organismes qui lui sont rattachés, établie à 300 000 visiteurs uniques, a été largement atteinte et dépassée avec un niveau réalisé de 523 679 visiteurs uniques.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 S’agissant plus particulièrement du site du Centre d’analyse stratégique, dont seule la fréquentation était prise en compte dans le calcul de l’indicateur en 2008, il a considérablement élargi son public en 2009 avec un nombre de visiteurs uniques qui est passé de 139 256 à 183 409 (soit une augmentation de 31,7%). Cet intérêt croissant paraît lié notamment à l’augmentation des pages dédiées sur le site aux colloques et manifestations (à retenir en 2009, notamment, le colloque « Nouveau monde, nouveau capitalisme » en janvier, le colloque « Les mots de la crise » en avril, le colloque « Une société numérique solidaire » en mai, le colloque « Droits et libertés de la société numérique » en juin, le séminaire « Numérique : investir aujourd’hui pour la croissance de demain » en septembre ou encore l’atelier « Droit à l’oubli numérique » en novembre). OBJECTIF n° 6 : Améliorer la sécurité des systèmes d’information de l’Etat
 
@@ -1045,7 +1013,6 @@ Les inspections conduites par l'agence nationale de la sécurité des systèmes 
 La création de l'ANSSI en juillet 2009, le renforcement rapide de sa capacité de conseil et d'expertise, la parution prévue début 2010 du Référentiel général de sécurité, qui imposera à toutes les autorités administratives des règles de sécurisation de leurs systèmes d'information, ainsi que, notamment, la création d'un observatoire de la sécurité des systèmes d’information (SSI) dans chacune des sept zones de défense, achevée fin 2009 par le ministère de l'intérieur, devraient permettre une progression plus rapide de l'indicateur d'ici 2 à 3 ans.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 ### OBJECTIF n° 7 : Contribuer au devoir de mémoire et de reconnaissance de la Nation
 
@@ -1090,7 +1057,6 @@ Commentaires techniques
 Sources des données : Les données sont fournies par le Musée de l’Ordre de la Libération. Modalités de calcul : Le calcul est un décompte des activités pédagogiques organisées au profit de la jeunesse, celles-ci s’entendant comme l’ensemble des groupes d’étudiants et des groupes scolaires ou parascolaires, depuis l’école primaire jusqu’au lycée, ayant pu bénéficier des services de l’Ordre de la Libération. Perspectives d’amélioration : S’agissant de la mission de transmission de la mémoire de la Libération, l’Ordre, en collaboration avec les communes « Compagnon de la Libération », va réaliser en 2010 des livrets sur « Paris compagnon » dont les frais seront pris en charge par la mairie de Paris. Enfin, l’année 2010 revêtira une importance particulière pour l’Ordre de la Libération car elle verra de nombreuses commémorations dont les 70 ans de l’appel du 18 juin et de la création de l’Ordre, le 40e anniversaire du décès du général De Gaulle et 120e anniversaire de sa naissance.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1113,7 +1079,6 @@ L’ensemble de ces activités est développé en liaison étroite avec l’asso
 Afin de préparer efficacement et harmonieusement le passage de témoin entre l’Ordre et le futur Conseil National constitué des cinq villes compagnons, l’Ordre de la Libération associe, depuis de nombreuses années, chacune des cinq villes à l’ensemble de ses activités. Ainsi, depuis vingt ans, l’assemblée générale de l’association des cinq communes « Compagnon de la Libération » se tient chaque année, par rotation, dans une ville différente. De même, trois réunions techniques annuelles sont pilotées à tour de rôle par l’une des villes « Compagnon », elles sont destinées à examiner en détail les engagements futurs. Enfin, le représentant de la ville pilote pour l’année considérée participe désormais aux séances du Conseil de l’Ordre de la Libération.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1168,7 +1133,6 @@ Précisions méthodologiques
 Les crédits de titre 2 ont été consommés à hauteur de 131 969 500 €, pour un montant en loi de finances initiale de 124 104 563 €.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les crédits ouverts en LFI ont évolué ainsi :
 
@@ -1201,7 +1165,6 @@ Les crédits ouverts en LFI ont évolué ainsi :
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 <!-- tableau id=p043-t162 pages=43 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1230,7 +1193,6 @@ Répartition des effectifs : La consommation d'emplois du programme 129 en 2009 
 - 653 ETPT en contractuels. Sorties réalisées en 2009 : Les sorties réalisées en 2009 s'élèvent à 350 ETP, dont 18 départs en retraite. Entrées réalisées en 2009 : Les entrées réalisées en 2009 s'élèvent à 498 ETP. Une partie de ces flux s'explique par les nombres importants de détachements entrants et sortants traditionnellement observés dans les services du Premier ministre. A ce premier élément d'explication s'ajoute le phénomène d'entrées importantes sur l'action 10, lié à la réforme de l'administration territoriale et la prise en charge des chargés de mission des secrétariats généraux aux affaires régionales (57 entrées en 2009) et des plateformes d'appui à la gestion des ressources humaines (67 entrées en 2009). Il est précisé en second lieu que le rattachement de nouvelles structures dès le début de gestion 2009 a engendré un nombre important de prises en charge (57 entrées). Enfin, le remaniement ministériel du mois de juin 2009 a eu un effet sur les entrées réalisées sur le programme. En effet, ce remaniement a conduit à la prise en charge de l'ensemble des personnels nécessaires au cabinet du ministre de l'Espace rural et de l'aménagement du territoire, du secrétaire d'État au développement de la région capitale, et à la transformation du secrétariat d'État en charge des relations avec le Parlement en ministère de plein exercice (58 entrées en 2009). Il est précisé que les chiffres d’entrées et de sorties ne tiennent pas compte du recrutement des 105 occasionnels employés un mois en moyenne, essentiellement pendant la période estivale.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1281,7 +1243,6 @@ Répartition des effectifs : La consommation d'emplois du programme 129 en 2009 
 L’effectif du programme comporte une majorité de personnels titulaires (65 %). Les actions 01 « Coordination du travail gouvernemental » et 11 « Stratégie et prospective » s’écartent de cette valeur moyenne. En effet, la forte proportion de personnels contractuels tient au fait que l’ensemble de ces services recherche des compétences extrêmement ciblées, liées à l’objet des missions qui leur sont confiées. Par ailleurs, les personnels contractuels exercent des fonctions en majorité dans des métiers pour lesquels n’existe pas de filière organisée au sein de la fonction publique, notamment les métiers de la communication, de la publication et de l’informatique de haut niveau. Une grande partie des membres de cabinets sont également des contractuels dont le contrat prend fin avec la cessation des fonctions du cabinet. La répartition par catégorie fait apparaître un taux de A+ et A en retrait par rapport aux années antérieures, du fait du départ de la Direction du développement des médias et de la Direction générale de l’administration et de la fonction publique. Ce taux reste cependant relativement élevé (22 %), en raison des activités de conception relevant des services du Premier ministre.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 Seule l’action 10 « Soutien » comporte un fort taux de personnels de catégorie C (45 %), compte tenu du regroupement sur cette action des agents en charge des fonctions support.
 
@@ -1335,7 +1296,6 @@ Ratios gestionnaires / effectifs gérés Effectifs gérés
 Il est à préciser que les effectifs gérants ne consacrent pas l'intégralité de leur temps à ces seules fonctions (notamment pour la fonction pilotage et politique des compétences). Par ailleurs, l'effectif réel géré est supérieur au chiffre indiqué en raison des mises à disposition et des collaborateurs ce qui explique les différences entre les taux mentionnés ci-dessus et ceux figurant dans la partie relative aux objectifs et indicateurs de performance.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p046-t130 pages=46 -->
 - **Titre** : Effectifs inclus dans le plafond d’emplois Effectifs hors plafond d’emplois
@@ -1391,7 +1351,6 @@ Les hausses de la valeur du point fonction publique au 1er juillet 2009 (+0,5 %)
 - le GVT positif est estimé à 633 743 € - le GVT négatif est estimé à 234 340 €
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 Par conséquent, le GVT solde en 2009 est de 399 403 €.
 
@@ -1441,7 +1400,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1481,7 +1439,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 Le ratio a été calculé avec les chiffres de l'action 10 (DSAF) et de l'action 11 (CAS). En effet, cet indicateur n'est pas tenu en 2009 par le SGDN. Quant au SGAE, le coût de l'équipement bureautique est supporté par le programme 218 "Conduite et pilotage des politiques économiques et financières".
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 <!-- tableau id=p049-t184 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1525,7 +1482,6 @@ En 2009, la consommation de crédits de paiement du programme 129 « Coordinatio
 Les dépenses de titre 2, d'un montant de 131 969 500 €, ne portent que sur des engagements 2009.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p050-t143 pages=50 -->
 - **Titre** : Hors dépenses de personnel, les dépenses des services se répartissent comme indiqué ci-après.
@@ -1562,7 +1518,6 @@ Les engagements de titre 3 non liquidés concernent principalement :
 2,9 M€ - l’acquisition d’équipements du centre de transmission mobile gouvernemental : 2 M€ - le développement d’un logiciel de phonie sécurisée : 1,5 M€ - la mise aux normes de la cuisine de l’hôtel de Matignon : 1,1 M€ - la création du portail France.fr : 0,2 M€ - la création d’une plateforme interministérielle de contenus vidéos : 1,1 M€ - l’acquisition de matériels portant sur la lutte contre les trafics : 0,8 M€
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1596,7 +1551,6 @@ La consommation en titre 2 s’est élevée à 46 385 467 € pour une dotation 
 Un décret de transfert n°2009-1314 du 27 octobre 2009 relatif aux nouvelles structures a abondé le plafond de 55 ETPT. Le reste du déficit en ETPT a été couvert par le décret de transfert n°2009-978 du 20 août 2009 relatif à la prise à charge des SGAR, abondant ainsi le plafond du programme de 150 ETPT.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1614,7 +1568,6 @@ Un décret de transfert n°2009-1314 du 27 octobre 2009 relatif aux nouvelles st
 - Service d’information du Gouvernement Les crédits ouverts en loi de finances initiale pour 2009, pour couvrir l'exécution des dépenses de fonctionnement du Service d'information du Gouvernement au titre de ses missions traditionnelles, se sont élevés à 22,237 M€ en AE et CP, pour une dotation au PAP 2009 de 22,482 M€ en AE et CP. La dotation effective après application de la réserve de précaution a été de 21,276 M€ en AE et CP. Cette dotation a atteint en fin d'exercice le montant de 26,520 M€ en AE et 25,722 M€ en CP, cette augmentation ayant été le fait de : - des reports de fonds de concours, d'un montant de 0,01 M€ en AE et 0,25 M€ en CP ; - un fonds de concours de 0,723 M€ en AE et CP, correspondant à un partenariat de gestion avec la Commission européenne, portant sur la communication sur l'Europe. L'ensemble des crédits provenant de fonds de concours sont issus de la Commission européenne, et correspondent à un partenariat de gestion pour la communication sur l'Europe : - un abondement en CP de 1,032 M€, à partir des crédits reportés par arrêté au niveau du programme, pour couvrir des dépenses de fin de gestion ; - des abondements de crédits en provenance des autres actions du programme 129, pour un montant total de 2,126 M€ en AE et 0,056 M€ en CP ; - un décret pour dépenses accidentelles et imprévisibles, d'un montant de 2,385 M€ en AE et CP, relatif au financement de la campagne d'information sur le Grand Paris. La consommation des crédits de titre 3 s'est élevée en fin d'exercice à : - 23,138 M€ en AE, faisant ainsi apparaître une sous-consommation d'AE correspondant à des actions dont la programmation a été reportée sur l'exercice 2010 ; - 22,258 M€ en CP, dont 2,004 M€ portant sur des engagements antérieurs à 2009, faisant apparaître une sous-consommation de CP, résultant du débordement sur le calendrier de l'exercice suivant de plusieurs actions. En effet, un montant de 4,249 M€ de consommation d'AE 2009 n'a pas fait l'objet de paiements en 2009. Ces reports de charges seront notamment couverts par le report de fonds de concours perçus en 2009. L'exécution des dépenses de fonctionnement, en plus des paiements effectués sur engagements antérieurs, est globalement répartie selon les postes suivants : - Études et sondages : 2,204 M€ en AE et 2,094 M€ en CP - Analyse de l'opinion et des médias : 0,862 M€ en AE et 0,767 M€ en CP - Observatoire expression publique : 0,03 M€ en AE et 0,012 M€ en CP - Actions de communication et partenariats : 17,001 M€ en AE et 15,804 M€ en CP - Communication de crise : 0,277 M€ en AE et 0,129 M€ en CP
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 -Mission relations extérieures : 0,052 M€ en AE et 0,052 M€ en CP - Supports d'information (actions Web) : 2,261 M€ en AE et 1,209 M€ en CP - Revues de presse et logistique : 0,227 M€ en AE et 0,86 M€ en CP - Administration générale : 0,225 M€ en AE et 0,101 M€ en CP Il est enfin à noter que des retraits d’engagements juridiques ont été effectués en cours de gestion, pour un montant de 0,37 M€.
 
@@ -1644,7 +1597,6 @@ Les crédits d’intervention de l’action 01 « Coordination du travail gouver
 - enfin, le SIG a également consommé des crédits de titre 6, pour un montant de 0,1 M€ en AE et CP, correspondant au versement d’une subvention de fonctionnement au centre d’accueil de la presse étrangère. Il est à préciser par ailleurs qu’un montant de 0,3 M€ en AE et CP a été consommé sur l’action 01 suite à une erreur d’imputation, cette dépense relevant en principe de l’action 15.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p054-t147 pages=54 -->
 - **Titre** : ACTION n° 02 : Coordination de la sécurité et de la défense
@@ -1673,7 +1625,6 @@ Les crédits d’intervention de l’action 01 « Coordination du travail gouver
 Fonctionnement opérationnel de réseaux sécurisés : 5.956 K€ en AE et 6.206 K€ en CP ont été consacrés au fonctionnement des réseaux sécurisés nationaux Rimbaud et ISIS, ainsi qu’au réseau SATCOM-NATOWIDE (réseau OTAN). Les engagements relatifs à la modernisation et au déploiement des réseaux RIMBAUD et ISIS ont été supérieurs à ceux prévus au PAP. Prévention des risques NRBC : 632 K€ en AE et 596 K€ CP ont été dépensés dans les différents projets d’études menés dans le domaine des risques nucléaires, radiologiques, bactériologiques et chimiques (NRBC). La réalisation 2009 est relativement conforme à la prévision. Sécurité des systèmes d’information : 4.298 K€ en AE et 3.733 K€ en CP ont financé les études et projets de développement dans le domaine de la sécurité des systèmes d’information, et en particulier au profit des systèmes d’information de l’Etat. Un effort particulier a pu être initié en liaison avec la création en 2009 de la nouvelle agence nationale de la sécurité des systèmes d’information (ANSSI). Actions spécifiques dans le domaine de la défense et de la sécurité nationale : 3.974 K€ et 3.414 K€ ont financé des actions spécifiques du SGDN, et notamment interministérielles, dans ce domaine. La réalisation 2009 est conforme à la prévision. Dépenses Immobilières : les dépenses liées aux locaux occupés par le SGDN ont représenté 2.038 K€ en AE et 1.260 K€ en CP. Les engagements 2009 ont été supérieurs aux prévisions du fait de la notification de contrats pluriannuels de maintenance, et notamment de génie climatique (550 K€). La réalisation de travaux conduits en 2009 a subi des aléas et retards entraînant une sous-consommation des CP. Le loyer budgétaire acquitté par le SGDN (436K€ en AE et en CP) a été conforme à la prévision. Dépenses Informatiques : 1.025 K€ en AE et 658 K€ en CP ont été consacrés aux dépenses de renouvellement, de fonctionnement et de maintenance des réseaux et terminaux informatiques non spécifiques. La dépense réalisée a été relativement conforme à la programmation en PAP. Autres dépenses de fonctionnement courant : 4.754 K€ en AE et à 4.282 K€ en CP ont été consommées pour les dépenses de fonctionnement courant autre que celles immobilières et informatiques. Ce poste comprend notamment des fournitures et services, tels que les frais de télécommunication, les frais de déplacement du personnel et les dépenses d’action sociale (à titre principal la participation aux frais du restaurant inter administratif). La consommation de crédits de paiement a été conforme aux prévisions du PAP. En revanche, le niveau des engagements a été sous-estimé principalement en raison de la notification en 2009 de nouveaux contrats pluriannuels.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1697,7 +1648,6 @@ La dotation des fonds spéciaux s’élevait à 48 899 692 € en AE et CP au PA
 Prévention des risques NRBC : Les dépenses d’équipement dans ce domaine, principalement pour les besoins du détachement central interministériel d'intervention technique (DCI), s’établissent à 2.077 K€ en AE et 810 K€ en CP. Le programme DCI a rencontré des difficultés techniques de réalisation ; les livraisons attendues n’ont par conséquent pas eu lieu comme prévu, ce qui explique la sous-consommation des CP. Transmissions et réseaux sécurisés : Les dépenses d’investissement dans ce domaine s’élèvent à 6.777 K€ en AE et 3.884 K€ en CP. Le volume des engagements a été relativement conforme aux prévisions. Le volume des paiements, en revanche, est nettement inférieur à la prévision du PAP. En effet, l’achèvement de la réalisation du projet SIMS relative à la modernisation du système interministériel d’interconnexion des messageries sécurisées de l’Etat prévu en 2009 n’a abouti que début 2010. De même, les développements prévus du réseau intranet interministériel sécurisé ISIS ont rencontré des difficultés techniques. De plus, plusieurs livraisons liées au réseau Rimbaud n’ont pu être effectuées dans les délais prévus. Enfin, certains paiements prévus en titre 5, tel que l’acquisition de logiciels spécifiques, ont été effectués en titre 3. Sécurité des systèmes d’information : 4.693 K€ en AE et 3.052 K€ en CP ont été consommés en vue de l’acquisition de matériels techniques de sécurisation des systèmes d’information. Le besoin de renforcement de la sécurité des systèmes d’information de l’Etat au moyen de chiffreurs de nouvelle génération explique l’augmentation des engagements et des paiements dans ce domaine par rapport au PAP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Autres dépenses immobilisées : 1.617 K€ en AE et 2.064 K€ en CP ont financé le programme pluriannuel de rénovation des locaux du SGDN et l’acquisition de matériels informatiques. Enfin, 44 K€ de CP ont été consommés pour les besoins d’installation du coordonnateur national du renseignement. Programmes interministériels : 19.597 K€ en AE et 21.244 K€ en CP ont été consacrés au financement par le SGDN de projets interministériels relatifs aux capacités techniques interministérielles et au développement de produits de sécurité informatique. A cet effet, 16,67 M€ en AE et 18,849 M€ en CP ont été transférés au ministère de la défense, maître d’œuvre de ces projets. Les AE transférées sont inférieures au montant prévu en raison du retard pris dans le programme de développement de produits de sécurité informatique. Cette ressource a permis d’engager dès 2009 des projets programmés dans le cadre de la montée en puissance de l’Agence nationale de sécurité des systèmes d’information (ANSSI).
 
@@ -1726,7 +1676,6 @@ Subvention OSEO : 250 K€ de CP ont été versés en 2009 à l’opérateur OSE
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 ### EFFECTIFS
 
@@ -1753,7 +1702,6 @@ La dotation de l’action « Coordination de la politique européenne » est com
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### EFFECTIFS
 
@@ -1775,7 +1723,6 @@ La consommation en titre 2 s’est élevée à 35 234 029 € pour une dotation 
 -A+ : 48 - A : 83 - B : 66 - C : 235 - Contractuels : 91 Le décret de transfert n°2009-978 du 20 août 2009 relatif à la prise à charge à hauteur des SGAR a abondé ainsi le plafond de 150 ETPT.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1797,7 +1744,6 @@ La dotation de l’action 10 « Soutien » a évolué en cours de gestion 2009 p
 - le fonctionnement logistique La consommation des crédits destinés au fonctionnement logistique (notamment l'entretien immobilier), s'élève à 12 605 305 € en AE. Les paiements s'élèvent quant à eux à 12 015 564 € en 2009. La dotation destinée à l'accomplissement de ces dépenses au moment du PAP 2009, d'un montant de 10 577 696 € en AE et 9 977 280 € en CP, a ainsi été dépassée. En effet, ont été conduites de nombreuses opérations d'entretien et de petits travaux immobiliers (notamment pour l'aménagement du site du 35, rue Saint Dominique). Ont ainsi été consommés 2 568 907 € en AE et et 3 095 107 € en CP au titre de l'entretien immobilier. De plus, le renouvellement du marché de nettoyage a été effectué selon une forme différente de celle envisagée au moment de la préparation du PLF, occasionnant un besoin d'AE plus important, de 960 000 €. Le poste de dépenses relatif au nettoyage a donc conduit à une consommation globale en 2009 de 2 493 351 € en AE et 1 191 748 € en CP. Enfin, certaines dépenses imprévues, liées à l'activité du cabinet du Premier ministre ont conduit à une consommation en forte augmentation. Il s'agit notamment des frais engendrés à l'occasion de la présentation de la réforme de l'administration territoriale de l'État et du sommet franco-russe. Il est à noter enfin que l'action 10 a procédé au remboursement de prestations prises en charge par d'autres programmes, pour un montant de 224 907 € en AE et CP. Il s'agit notamment du remboursement de travaux d'impression effectués à partir des crédits du programme 210 « Conduite et pilotage de la politique du sport, de la jeunesse et de la vie associative », au profit du Haut commissariat à la Jeunesse, et du remboursement de frais liés à l'occupation des locaux par la MILDT, pris en charge par le programme 124 « Conduite et soutien des politiques sanitaires et sociales ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - le fonctionnement automobile La dotation prévue au PAP a été entièrement consommée en AE, pour un montant de 2 392 119 €. Le dépassement par rapport à la dotation du PAP s'élève à 217 119 € en AE. En CP, la consommation atteint un montant de 2 087 891 €. La dotation prévue au PAP a ainsi été dépassée de 634 512 €. Ont été consommés 700 567 € en AE et 686 087 € en CP pour les prestations de locations de véhicules courte et longue durée et 710 141 € en AE et 480 245 € en CP au titre des prestations de courses individuelles en taxi. Il convient également de préciser que la DSAF a remboursé, à partir des crédits de l'action 10, certaines dépenses d'entretien des véhicules, prises en charge par le programme 218 « Conduite et pilotage des politiques économique et financière », pour un montant de 212 620 € en AE et en CP.
 
@@ -1824,7 +1770,6 @@ La dotation de l’action 10 « Soutien » a évolué en cours de gestion 2009 p
 Concernant les prises à bail, la dotation du PAP 2009, d'un montant de 8 682 980 € en AE et 4 611 511 € en CP, comprenait le renouvellement du bail du 18, rue Vaneau (siège de la DSAF). Le renouvellement de cet engagement, budgété pour trois ans, ayant été repoussé à l'année 2010, les AE budgétées ont fait l'objet d'un gel au niveau du programme. La consommation s'élève donc à 6 026 228 € en AE. La dotation de CP a été consommée à hauteur de 5 427 385 €, et traduit l'importance de la hausse annuelle des loyers. Il est à noter également que les crédits de l'action 10 ont remboursé le loyer, pris en charge sur le programme 124 « Conduite et soutien des politiques sanitaires et sociales », de l'immeuble abritant le Haut commissariat aux solidarités actives, à la pauvreté et à la jeunesse, pour un montant de 319 741 € en AE et CP.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 - les frais de représentation La consommation 2009 des frais de représentation s'élève à 1 152 400 € en AE et 1 153 705 € en CP, pour une dotation au PAP 2009 de 1 063 248 € en AE et CP. Cette dotation a donc été légèrement dépassée. Ce niveau de consommation s'explique par le rattachement des nouvelles structures postérieurement à l'élaboration du PAP 2009.
 
@@ -1839,7 +1784,6 @@ Concernant les prises à bail, la dotation du PAP 2009, d'un montant de 8 682 98
 - la contribution au fonds d’insertion des personnes handicapées dans la fonction publique La dotation consacrée au paiement de la contribution au fonds d'insertion des personnes handicapées dans la fonction publique était, dans le PAP 2009, d'un montant de 200 000 €. La DSAF ayant assuré également le paiement de la contribution au titre des effectifs relevant du SGDN et du CAS, un mouvement de crédits entre actions du programme 129 a été effectué pour couvrir cette dépense. Ainsi, l'action 11, pour 27 282 € en AE et CP, et l'action 2, pour 48 776 € en AE et CP, ont abondé l'action 10, au titre de la quote-part de chaque action. Le montant global du paiement de la contribution s'est élevé en 2009 à 326 691 € en AE et CP. Au 31 décembre 2009, le programme 129 compte 27 travailleurs handicapés, dont 3 ont été recrutés ou reconnus handicapés en 2009.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - les réparations civiles et frais de justice La consommation 2009 des réparations civiles et frais de justice s'élève à 131 378 € en AE et CP, pour une provision initiale de 200 000 € en AE et CP. Cette consommation correspond aux honoraires d'experts ou d'huissiers, au paiement des honoraires des défenseurs commis à la défense des agents publics, au règlement des indemnités, dommages-intérêts ou astreintes auxquels l'État est condamné, ainsi qu'au versement des frais de justice et des intérêts légaux, pour l'ensemble des services du Premier ministre.
 
@@ -1859,7 +1803,6 @@ Les crédits d'investissement ont couvert :
 - les achats de véhicules automobiles La dotation prévue au PAP 2009 pour les achats de véhicules était de 100 000 € en AE et en CP. Cette dotation a fait l'objet d'un complément de 302 000 € en AE et de 431 432 € en CP, afin de prendre en charge le coût des véhicules commandés fin 2008 mais dont le paiement avait été reporté en 2009, et pour équiper les nouvelles structures non prévues au PAP 2009. Ces crédits ont ainsi été consommés de la façon suivante : - 61 097 € ont été consommés en AE et en CP, pour procéder à l'aménagement d'un remorqueur acquis en 2008 ; - 325 797 € d'engagements juridiques ont été réalisés pour l’achat de véhicules en 2009. La consommation de CP liée à l'achat de véhicules s'est élevée à 470 335 € (dont 144 538 € au titre de commandes passées en 2008). Sur les 10 véhicules commandés en 2009, 7 véhicules concernent le renouvellement du parc automobile. Par ailleurs, 4 véhicules acquis en 2009 ont été affectés aux structures nouvelles non prévues au PAP 2009.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 63 -->
 
 - les achats de mobilier et matériels de bureau Un montant de 270 000 € en AE et CP a été prévu au PAP 2009 pour procéder aux achats de mobilier et matériel de bureau. 185 000 € en AE ont été affectés et des engagements juridiques ont été réalisés pour 133 089 €. Les paiements ont donné lieu à une consommation de 218 641 €, dont 93 169 € au titre de commandes antérieures à 2009.
 
@@ -1868,7 +1811,6 @@ Les crédits d'investissement ont couvert :
 - l’investissement informatique Dans le PAP 2009, la dotation consacrée à l'investissement informatique était de 3 079 000 € en AE et 1 715 000 € en CP. Les dépenses d'investissement informatique ont porté notamment sur : - les matériels informatiques et de télécommunications, à hauteur de 344 028 € d’engagements juridiques et 448 381 € de CP consommés : ont été réalisés l'achat de matériels d'infrastructure, pour un montant de 55 674 € en AE et
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 101 533 € en CP, et l'achat de postes informatiques fixes et portables, pour 292 326 € en AE et 346 848 € en CP ; - l'acquisition de logiciels a donné lieu à des engagements juridiques pour 98 261 €, et une consommation de CP pour 96 139 €. Il est à noter que les crédits destinés à la refonte de l'application SOLON, dont le montant était estimé à 800 000 € en AE et 300 000 € en CP dans le PAP 2009, n'ont pas été consommés, le marché lié à cette opération n'ayant pu être notifié en 2009. En revanche, une opération spécifique a été lancée en 2009, qui consiste au déploiement d'une version supérieure du système d'exploitation des postes de travail. 98 261 € en engagements juridiques ont été consacrés à cette opération. Le montant de 96 139 € de consommation de CP correspond au développement de l'application « Varenne 5 » de gestion des archives ; - la rénovation du système de téléphonie fixe, dont le PAP 2009 prévoyait une dotation de 800 000 € en AE et 100 000 € en CP, a été reportée en 2010. Seul le réaménagement du local de répartition téléphonique et du matériel le composant, au sein de l'hôtel Matignon, a été effectué, pour un montant de 84 716 € en AE et CP ; - les opérations de câblage et d'extension du réseau informatique, dotées dans le PAP 2009 de 395 000 € en AE et 345 000 € en CP, ont donné lieu à une consommation plus réduite. En effet, les travaux liés à la sécurisation des locaux abritant les matériels réseau seront achevés en 2010. De plus, certains projets de câblage entre sites distants ont été reportés. Par conséquent, la consommation de crédits 2009 s'élève uniquement à un montant d'engagements juridiques de 18 922 €, correspondant à la mise en conformité du réseau informatique sur le site de l'hôtel de Cassini ; - l'équipement en vidéosurveillance sur « Internet Protocol » du site de Matignon, initialement provisionné d'un montant de 300 000 € en AE et 230 000 € en CP, a donné lieu à une affectation de 150 000 €, la notification du marché étant retardée, les spécifications techniques s'avérant plus complexes que prévues ; - une opération de sécurisation menée en urgence a donné lieu à une affectation d'un montant de 90 000 € en AE, un engagement juridique de 84 999 € et une consommation de CP pour 24 558 €. Par conséquent, les dépenses d'investissement informatique ont conduit en 2009 à des engagements juridiques pour un montant cumulé de 630 926 € et des paiements pour 653 794 €. ACTION n° 11 : Stratégie et prospective
 
@@ -1886,7 +1828,6 @@ En 2009, les dépenses de personnel de l’action 11 « Stratégie et Prospectiv
 La sous-consommation constatée au regard de la dotation en LFI 2009 connaît deux explications majeures : - Contrairement à ce qui avait été prévu initialement, le Conseil de l’emploi, des revenus et de la cohésion sociale n’a pas effectué de recrutement en 2009, tandis que les personnels qui ont quitté l’institution au cours de l’année n’ont pas été remplacés. Cette situation particulière a eu un fort impact sur la masse salariale. En effet, alors que la programmation initiale laissait envisager pour cet organisme une dépense de titre 2 d’un montant de 0,74 M€, sa consommation ne s’est établie qu’à 0,26 M€. - Parallèlement, le bon fonctionnement du Centre d’analyse stratégique et des organismes qui lui sont rattachés implique, du fait de leurs missions particulières, un turn-over important des chargés de mission. Or, le décalage dans le temps entre les entrées et les sorties a dégagé un disponible de plus de 0,70 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 65 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1918,7 +1859,6 @@ Les dépenses d’immobilier se sont élevées en totalité à 3,36 M€, dont 2
 Les dépenses d’informatique et télécommunications représentent un montant global de 380 K€. En 2009, les demandes de matériels informatiques et de télécommunications n’ont pas été aussi importantes que prévues (moins 90 K€), en raison notamment du report sur 2010 du changement du dispositif de téléphonie fixe pour le CEPII.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les dépenses de services sont également inférieures à la prévision (78 K€ contre 179 K€), car le marché pour l’hébergement du site Internet du CEPII n’a pas pu être passé en 2009. Les dépenses de logiciels sont quant à elles en hausse par rapport à la prévision (147 K€ contre 85 K€), en raison, notamment, de la conclusion d’un marché relatif au remplacement d'une application destinée à faire bénéficier au CEPII de l'apport de l’outil Customer Relationship Management (CRM).
 
@@ -1948,7 +1888,6 @@ En 2009, les dépenses exécutées de titre 6 pour l’action 11 « Stratégie e
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 67 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1982,7 +1921,6 @@ Le PAP 2009 prévoyait une subvention pour charges de service public à la Grand
 Le PAP 2009 prévoyait une subvention pour charges de service public à la Chancellerie de la l’Ordre de la Libération d’un montant de 1 077 949 € en autorisations d’engagement et en crédits de paiement. En LFI, les crédits ouverts au titre des ordres s’élevaient à 1 070 739 € en AE et en CP. Après application de la réserve de précaution en début d’année et abondement de 200 000 € en cours de gestion, le montant des crédits disponibles, et versés à l’Ordre, s’élève à 1 253 172 € en AE et CP. Des éléments complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performance.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p068-t147 pages=68 -->
 - **Titre** : ACTION n° 15 : Mission interministérielle de lutte contre la drogue et la toxicomanie
@@ -2010,7 +1948,6 @@ Les crédits de titre 2, d’un montant en LFI de 1 793 574 €, ont été dépe
 En 2009, tous types de dépenses confondus et hors fonds de concours et crédits de personnel (figurant au BOP « soutien »), les crédits inscrits au BOP MILDT se sont élevés après mouvements d'annulation (réserves de précaution) et rattachements à 29 108 143 euros en Autorisations d'Engagement et 32 055 011 euros en Crédits de Paiement. Le principal mouvement de rattachement concerne la campagne de communication de la MILDT sur le cadre légal réalisée en fin d'année 2009, pour laquelle 4 millions d'euros en Autorisations d'Engagement avaient été rattachés au programme en 2008. Pour la réalisation de cette campagne, 3 millions d'euros en CP ont été reportés par arrêté en début de gestion 2009. Par ailleurs, un million d'euros en AE ont abondé l’action 10 par un mouvement de fongibilité depuis l’action 02. Les dépenses de fonctionnement concernent : - le fonctionnement courant de la structure : frais liés à l'occupation des locaux, frais de déplacement, de représentation, de documentation, auxquels vient s'ajouter le remboursement de deux personnels, agents de la Caisse Primaire d'Assurance Maladie, mis à disposition. En 2009, ce poste s'est élevé à 2,9 millions d'euros. - les crédits de fonctionnement liés à l’action de coordination en matière de lutte contre la drogue, prestations réalisées par les ministères (Intérieur, Justice, Douane, Éducation Nationale, Recherche, Santé, Défense, Affaires Étrangères, Travail) intervenant pour le compte de la MILDT dans le cadre de l'Interministérialité. Initialement prévus pour 7,9 millions d'euros, la consommation des crédits s'est élevée en 2009 à 6,5 millions d'euros du fait de la non réalisation de certains projets.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 69 -->
 
 -les subventions pour charges de service public accordées aux deux groupements d’intérêt public (l’Observatoire Français des Drogues et Toxicomanies – l'OFDT – et le Centre Interministériel de Formation Anti-Drogue – le CIFAD ) : 3,7 millions d'euros. La différence entre le montant des subventions pour charges de service public accordées et le montant figurant dans FARANDOLE est due à une erreur d’imputation.
 
@@ -2042,7 +1979,6 @@ Un peu moins d'un tiers des crédits de la MILDT est consacré aux dépenses d'i
 - Au niveau déconcentré (CP) : Dans les départements, des chefs de projet déclinent sous l’autorité des préfets, dans leurs plans départementaux de lutte contre les drogues, les orientations du plan gouvernemental et veillent à l’effet levier de leurs crédits. Pour la mise en œuvre de ces plans, assortie d’objectifs et d’indicateurs permettant d’évaluer la pertinence des actions locales au regard de la baisse des consommations et des trafics, une enveloppe de 12 millions d’euros a été consacrée en 2009 à laquelle s'ajoutent 1,7 millions d'euros de crédits de titre 3, portant l'enveloppe allouée aux chefs de projets à 13,7 millions d'euros. La totalité de cette enveloppe a été utilisée.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -2095,12 +2031,10 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 71 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2009 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2152,7 +2086,6 @@ La LFI prévoyait 1 070 719 € auxquels ont été soustraites la taxation inter
 Les ressources propres sont composées de 5 016 € de revenus de VMP et de 45 000 € de reversement de 1% des entrées du Musée de l’Armée avec qui l’Ordre de la Libération a signé une convention en 2009. Les autres ressources sont composées de dons et legs, pour 296 920 €, de particuliers et de sociétés reçus suite au mécénat lancé en début d’année. L’apport au fond de roulement est en fait destiné aux travaux de rénovation du Musée de l’Ordre de la Libération.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 73 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2198,7 +2131,6 @@ Dépenses de personnel : La masse salariale a été utilisée à hauteur de 79,4
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2009 -->
 
 ### COMPTE FINANCIER 2009 DE L’OPÉRATEUR
 
@@ -2251,7 +2183,6 @@ Le Centre Interministériel de Formation Antidrogue (CIFAD) permet la diffusion 
 Le CIFAD est financé à plus de 95 % par une dotation de la MILDT. Une part minime de son budget provient des subventions locales ou européennes. L'ensemble de ses effectifs est mis à disposition par les ministères membres du groupement (Intérieur, santé, douane, affaires sociales, justice).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 75 -->
 
 En 2009, 78 % des actions du CIFAD ont concerné la réduction de l'offre (lutte contre le trafic) et 22 % des actions ont été menées en faveur de la réduction de la demande. GRANDE CHANCELLERIE DE LA LÉGION D’HONNEUR
 
@@ -2301,7 +2232,6 @@ Au titre de l'année 2009, l'écart entre le montant en LFI et la réalisation r
 Le montant des ressources 2009 (subvention de 4 200 000 € pour charges de service public couvrant les dépenses d’investissement allouée par le compte d’affectation spécial « Gestion du patrimoine immobilier de l’État ») se répartit en 3 700 000 € pour l’entretien des bâtiments et 500 000 € destinés à l’extension des maisons d’éducation.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2009 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2348,7 +2278,6 @@ Pour 2009, la différence entre le montant net de la dépense et le montant pré
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 77 -->
 
 ### COMPTE FINANCIER 2009 DE L’OPÉRATEUR
 
@@ -2405,7 +2334,6 @@ En investissement, les dépenses ont été moins importantes que prévues de -65
 Cette ventilation par destination correspond à la traduction de la comptabilité analytique de l’IHEDN.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2009 -->
 
 <!-- tableau id=p078-t137 pages=78 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2459,7 +2387,6 @@ Les subventions de l’État, outre la subvention pour charges de service public
 La différence entre la prévision de 6 886 K€ et l’exécution de 6 875 K€, soit -11 K€, s’explique par un nombre d’auditeurs étrangers moins important que prévu (-54 K€) mais aussi par la contribution pour le CESD et celle du MINDEF qui n’ont pas été inscrites au budget prévisionnel (+43 K€).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 79 -->
 
 Les « ressources propres et autres » concernent les ventes de prestations de service et les recettes diverses. La différence entre la prévision de 799 K€ et l’exécution de 619 K€, soit -180 K€, s’explique par :
 
@@ -2509,7 +2436,6 @@ Les « ressources propres et autres » concernent les ventes de prestations de s
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLR 2009 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2546,7 +2472,6 @@ En 2009, l'OFDT a moins recouru aux achats d'études et de prestations qu'en 200
 En 2009, les ETPT hors plafond ont augmenté de 0,33 compte tenu du transfert d'un agent par la MILDT à partir de septembre et des projets supplémentaires financés.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 81 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2691,7 +2616,6 @@ BUDGET, COMPTES PUBLICS, FONCTION PUBLIQUE ET REFORME DE L’ETAT
 BUDGET, COMPTES PUBLICS, FONCTION PUBLIQUE ET REFORME DE L’ETAT
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p082-t171 pages=82 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -2736,7 +2660,6 @@ Modalités de déversement
 L'action 10 « Soutien » comprend les dépenses de personnels, de fonctionnement et d'investissement dédiées au soutien du programme, la rémunération des secrétaires généraux pour les affaires régionales ainsi que les chargés de mission (nouveau) et les agents des plates-formes de gestion des ressources humaines (nouveau). Le déversement le plus important (84,5 %) étant au profit de l'action 01 « Coordination du travail gouvernemental » qui regroupe les crédits (hors fonctions supports) des cabinets relevant du Premier ministre, du Secrétariat général du Gouvernement et du service d'information du Gouvernement.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 83 -->
 
 Les dépenses de l'action « Soutien » sont déversées suivant les règles suivantes :
 
@@ -2759,7 +2682,6 @@ En préalable il faut prendre en compte l'écart de 4,68 M€ entre les crédits
 - S'agissant de l'action 15 « MILDT » l'écart (+2,3 M€ ) provient d'une recette de fonds de concours (produits des cessions de biens confisqués dans le cadre de la lutte contre les produits stupéfiants) très supérieure aux prévisions, permettant ainsi l'acquisition de matériels spécifiques pour les services de l'État luttant contre le trafic de drogue.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p084-t143 pages=84 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2803,7 +2725,6 @@ Les modalités de déversements externes sont différentes de celles figurant au
 - « Protection des droits et libertés » : au titre du soutien immobilier, RH, logistique, informatique de plusieurs autorités administratives indépendantes (clé : ETPT, surfaces, nombre de postes informatiques et téléphoniques). A l'inverse, le programme 129 « Coordination du travail gouvernemental » bénéfice du soutien du programme 309 « Entretien des bâtiments de l'État » au titre des dépenses d'entretien immobilier (celles relevant du propriétaire). Enfin, un déversement croisé entre la mission « Défense » et le programme 129 action 02 « Coordination de la sécurité et de la défense » agrège le déversement entrant de 22,85 M€ au titre des programmes interministériels d'investissement et le déversement sortant de 6,5 M€ au titre des fonds spéciaux (clé : dépense réelle constatée).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 85 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2843,7 +2764,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -2872,7 +2792,6 @@ L'écart avant déversement entre les dépenses constatées en 2009 et les coût
 # PROGRAMME 306
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 Présidence française de l’Union européenne Programme n° 306 89 -->
 
 ### PROGRAMME 306
 
@@ -2888,7 +2807,6 @@ L'écart avant déversement entre les dépenses constatées en 2009 et les coût
 <!-- /sommaire -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Présidence française de l’Union européenne Programme n° 306 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2913,14 +2831,12 @@ Le dispositif déconcentré de gestion déléguée qui a été retenu a permis u
 Les comptes-rendus de gestion établis par les ministères sont à cet égard très représentatifs de la qualité du dialogue établi avec le SGPFUE, dans un contexte général de pragmatisme et de recherche de l’efficacité.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 306 Présidence française de l’Union européenne 91 -->
 
 Par ailleurs, la mutualisation d’un certain nombre de dépenses dans le cadre de « services communs » mis en place par le SGPFUE a permis une homogénéisation et une plus grande efficacité de ces actions, en même temps que des économies d’échelle, qu’il s’agisse de la sécurité, de la communication ou de l’accueil des délégations.
 
 En résumé, la création du programme 306, dont l’existence est limitée aux lois de finances pour 2008 et 2009, a permis de mettre en place une organisation efficace et un financement exhaustif et transparent de la PFUE.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Présidence française de l’Union européenne Programme n° 306 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2963,7 +2879,6 @@ En résumé, la création du programme 306, dont l’existence est limitée aux 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 Présidence française de l’Union européenne CRÉDITS DU PROGRAMME Programme n° 306 93 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2998,7 +2913,6 @@ En résumé, la création du programme 306, dont l’existence est limitée aux 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Présidence française de l’Union européenne Programme n° 306 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p094-t236 pages=94 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3022,7 +2936,6 @@ En résumé, la création du programme 306, dont l’existence est limitée aux 
 (*) y.c. FDC et ADP
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Présidence française de l’Union européenne CRÉDITS DU PROGRAMME Programme n° 306 95 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3054,7 +2967,6 @@ En résumé, la création du programme 306, dont l’existence est limitée aux 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Présidence française de l’Union européenne Programme n° 306 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3070,7 +2982,6 @@ En résumé, la création du programme 306, dont l’existence est limitée aux 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 306 Présidence française de l’Union européenne 97 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3083,7 +2994,6 @@ ACTION n° 02 : Manifestations correspondant à l’initiative propre de la Pré
 ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3110,7 +3020,6 @@ ACTION n° 03 : Activités interministérielles ("Biens collectifs")
 En 2009, le programme a été doté uniquement en crédits de paiement afin de couvrir les engagements pris en 2008 pendant la présidence française du 1er juillet au 31 décembre 2008. Un arrêté de report a permis d'ouvrir 2,672 M€ en AE afin de couvrir les engagements qui n'avaient pu être enregistrés avant la fin de gestion 2008. Au 31 décembre 2009, l'ensemble des engagements pris au titre de la présidence française ont été enregistrés, ont fait l'objet d'un paiement et ont été soldés. Les retraits d’engagement opérés ayant été supérieurs aux engagements, la consommation des AE apparaît négative. L’ensemble de la dépense définitive imputée sur le programme 306 en 2008 et 2009 s’établit donc à 146 495 604 €.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 99 -->
 
 <!-- tableau id=p099-t180 pages=99 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3145,7 +3054,6 @@ En 2009, le programme a été doté uniquement en crédits de paiement afin de c
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3179,7 +3087,6 @@ La consommation totale des crédits de paiement de l’action 1 en 2008 et 2009 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 101 -->
 
 La France s’est inscrite dans la tradition qui veut que chaque Présidence aménage le bâtiment du Conseil à Bruxelles. Les dépenses d’un montant de 104 317 € correspondent à l’achat, par notre Représentation Permanente auprès de l’Union européenne, du mobilier des bureaux « Présidence » de l’étage du Conseil européen (canapés, tables, bancs et lampes). ACTION n° 02 : Manifestations correspondant à l’initiative propre de la Présidence française
 
@@ -3204,7 +3111,6 @@ La France s’est inscrite dans la tradition qui veut que chaque Présidence am�
 La consommation totale des crédits de paiement de l’action 2 en 2008 et 2009 pour l’ensemble de la présidence française s’élève à 101 717 622 €, soit un montant supérieur aux prévisions en LFI 2008 et 2009 de 20 328 638 €. Au regard du surcroît d’activités liées aux crises internationales (notamment Géorgie et crise financière), mais également au programme de travail très chargé des institutions européennes, lié à la fin de la législature du Parlement européen et de la mandature de la Commission européenne, de nombreuses réunions supplémentaires ont dû être organisées, contribuant à expliquer l’écart constaté entre les prévisions du PAP 2008 et le RAP 2008. La consommation des crédits de l’action 2 aurait ainsi pu être bien inférieure si les circonstances politiques et les crises internationales n’avaient pas conduit la Présidence de l’Union à organiser des évènements non programmés initialement. Par ailleurs, une partie des dépenses imputées sur l’action 2 aurait dû l’être sur l’action 1 (cf. commentaire de l’action 1), ce qui explique le dépassement de la dotation initiale en LFI. Le nombre d’évènements de l’action 2 s’est élevé à environ 350. Ont été financées notamment les manifestations suivantes : les deux conseils européens informels à Bruxelles, le Sommet de Paris pour la Méditerranée, la conférence sur les services sociaux européens, la conférence ministérielle sur l’égalité professionnelle, la conférence Alzheimer, le forum des villes « après Leipzig, la ville durable et solidaire au quotidien », l’exposition sur l’Europe et l’Outre-mer, la conférence euro-africaine sur la migration et le développement, la conférence sur les grandes infrastructures de recherche, le 40ème anniversaire de l’Union Douanière, le séminaire sur l’agenda méditerranéen de la formation professionnelle, le colloque EUROFI « priorités européennes et propositions de l’industrie des services financiers », la conférence sur la cohésion territoriale et sur l’avenir de la politique communautaire de cohésion, le séminaire sur la sécurité d’approvisionnement énergétique de l’Europe, le séminaire Culture, médias, économie en Europe, les Assises de l’innovation, les journées européennes du développement, les Etats généraux du multilinguisme et la fête des langues, et beaucoup d’autres.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Présidence française de l’Union européenne Programme n° 306 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p102-t150 pages=102 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3246,7 +3152,6 @@ La PFUE avait, parmi ses objectifs, de mobiliser les différents types d’acteu
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 306 Présidence française de l’Union européenne 103 -->
 
 La consommation totale des crédits de paiement de l’action 3 en 2008 et 2009 pour l’ensemble de la présidence française s’élève à 19 914 888 €, soit un montant supérieur aux crédits ouverts en LFI 2008 et 2009 de 911 160 €. Cet écart s’explique notamment par une erreur d’imputation sur l’action 3 au lieu de l’action 2. Sans cette erreur d’imputation, l’exécution de l’action 3 aurait été nettement inférieure à la dotation en LFI. Le SGPFUE, via les services du Premier Ministre, a engagé 14 186 734 €, auxquels s’ajoutent la dotation du SGAE et du SGDN (1 516 896 €). Les dépenses de l’action 3 ont principalement financé la sécurité (système d’accréditation SIGA, 2 265 589 €), la communication (site Internet, 705 746 € ; les produits promotionnels, 4 920 487 € ; la scénographie du bâtiment du Conseil à Bruxelles, 1 325 778 € ; la coopération avec les maisons d’édition, 809 167 €), et l’accueil des délégations étrangères en France au cours du second semestre 2008 (2 744 133 €). A ces dépenses, s’ajoutent quelques marchés complémentaires et les dotations du SGAE et du SGDN. Pour son fonctionnement courant, le SGPFUE a engagé environ 400 000 €.
 
@@ -3265,7 +3170,6 @@ La dépense correspond à l’achat d’un dispositif électronique de gestion s
 # PROGRAMME 308
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 Protection des droits et libertés Programme n° 308 105 -->
 
 ### PROGRAMME 308
 
@@ -3283,7 +3187,6 @@ La dépense correspond à l’achat d’un dispositif électronique de gestion s
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Protection des droits et libertés Programme n° 308 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3296,7 +3199,6 @@ La dépense correspond à l’achat d’un dispositif électronique de gestion s
 Le programme 308 « protection des droits et libertés » rassemble dix autorités administratives indépendantes et la commission nationale consultative des Droits de l’Homme. Il a été créé en 2009, afin de conforter la cohérence  de ces autorités administratives indépendantes dont les crédits étaient auparavant inscrits au programme 129. Le programme 308 visait, en 2009, quatre objectifs principaux : - défendre et protéger efficacement les droits et les libertés ; - favoriser l’accessibilité de tous au droit ; - accélérer le déploiement de la TNT ; - améliorer la communication sur les principes de la loi informatique et libertés pour permettre aux citoyens une meilleure connaissance de leurs droits en matière de protection des données personnelles. L’analyse des résultats du programme sur l’année 2009 se décline en adoptant tour à tour le point de vue du citoyen, du contribuable et de l’usager. Du point de vue du citoyen, le pourcentage d’entre eux s’estimant suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant a connu une forte progression qui illustre l’efficacité de la commission nationale de l’informatique et des libertés (CNIL) dans son rôle d’information de la population. Du point de vue du contribuable, la haute autorité de lutte contre les discriminations et pour l’égalité (HALDE) a réorganisé sa direction des affaires juridiques pour faire face à l’augmentation importante du nombre de réclamations dont elle est saisie. Par cette action, combinée à l’extension de son réseau de correspondants locaux, la HALDE a augmenté son efficience pour le traitement des réclamations. La cible de son indicateur de performance est d’ores et déjà dépassée. Du point de vue de l’usager, les résultats peuvent apparaître, en première approche, plus contrastés. Leur analyse montre cependant des progrès encourageants. Ainsi, les résultats relatifs au délai moyen d’instruction des dossiers de la commission de déontologie de la sécurité (CNDS), de la commission nationale de contrôle des interceptions de sécurité (CNCIS) et du Médiateur de la République nécessitent une analyse différenciée. Pour la CNDS, les résultats sont en progression par rapport à 2008 mais inférieurs aux prévisions. Ils sont la conséquence de la volonté de la commission d’épurer son stock des dossiers les plus anciens. Pour la CNCIS, les résultats, en ligne avec les prévisions sans être en progression, s’expliquent par la nature même de l’activité de la CNCIS pour laquelle la qualité d’instruction des dossiers ne peut être dégradée au profit de la seule rapidité de traitement. S’agissant du Médiateur, dont l’objectif est de favoriser l’accessibilité de tous au droit, le délai moyen d’instruction des dossiers est réduit de plus de vingt jours. Les résultats du Médiateur sont à souligner car ils interviennent alors que le nombre de saisines ne cesse d’augmenter et qu’un nouveau pôle dédié aux questions relatives au domaine de la santé a été créé en 2009. Enfin, le conseil supérieur de l’audiovisuel poursuit son programme d’extension de la couverture de la télévision numérique terrestre et prépare le passage des premières régions au « tout numérique ». Au moment de l’établissement du PAP en 2009, il n’avait pas été possible, du fait de la spécificité des entités constituant le programme, d’établir une véritable stratégie d’ensemble. Pour autant, la réflexion s’est poursuivie et a permis, au PAP 2010, l’expression d’une stratégie soucieuse de la préservation des spécificités et engagée au service des citoyens, des usagers et des contribuables.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 308 Protection des droits et libertés 107 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3319,7 +3221,6 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 ### INDICATEUR 4.1 Pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3352,7 +3253,6 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 308 Protection des droits et libertés 109 -->
 
 <!-- tableau id=p109-t254 pages=109 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -3381,7 +3281,6 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3432,7 +3331,6 @@ OBJECTIF 4 Améliorer la communication sur les principes de la loi informatique 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 308 Protection des droits et libertés 111 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3454,7 +3352,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p112-t236 pages=112 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3494,7 +3391,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 308 Protection des droits et libertés 113 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3543,7 +3439,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Protection des droits et libertés Programme n° 308 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p114-t137 pages=114 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -3554,7 +3449,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 308 Protection des droits et libertés 115 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3590,7 +3484,6 @@ Action n°06 (2,11%)
 Action n°07 (1,48%)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Protection des droits et libertés Programme n° 308 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3611,7 +3504,6 @@ ACTION n° 06 : Autres autorités indépendantes
 ACTION n° 07 : Sécurité et protection des libertés
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 117 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3653,7 +3545,6 @@ Le calcul du délai moyen d’instruction par dossier est le suivant :
 Numérateur : somme des durées d’instruction de chaque dossier traité dans l’année (soit pour l’année 2009, 1 761 mois) Dénominateur : Nombre de dossiers traités dans l’année (soit 153 pour 2009)
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Perspectives d’amélioration : La CNDS souhaite pouvoir faire évoluer au PAP 2011 son indicateur de performance afin de mieux rendre compte de son efficience en retenant comme indicateur le nombre de dossiers traités par an et par ETPT d’agents traitant. Sous-indicateur 2 : « délai moyen d’instruction des demandes d’interception adressées en urgence absolue à la CNCIS »
 
@@ -3682,7 +3573,6 @@ Le nombre de réclamations a connu une progression d’environ 20 % en 2009 par 
 La cible pour 2011 est de 10 000 réclamations traitées, elle devrait être revue à la hausse lors du prochain projet annuel de performance afin de rendre mieux compte de la réalité actuelle du nombre de réclamations reçues et de la plus grande capacité de traitement des dossiers par la HALDE.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 119 -->
 
 ### LA CNDS
 
@@ -3713,7 +3603,6 @@ En effet, compte tenu de la nature des dossiers sur lesquels la Commission est a
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -3736,7 +3625,6 @@ Commentaires techniques
 Le sous-indicateur porte sur le pourcentage de la population métropolitaine situé dans des zones desservies par la TNT. Il est obtenu en divisant le nombre d’habitants susceptibles de recevoir la TNT en mode hertzien par le nombre d’habitants recensés par l’INSEE. Ce calcul est fondé sur des prévisions de couverture radioélectrique effectuées à l’aide de l’outil de planification de fréquences « Chirplus » (LS Telcom). Perspectives d’amélioration : Afin de rendre compte plus précisément de l’atteinte de l’objectif du CSA en matière de déploiement de la TNT dans les territoires ultra-marins, il pourrait être envisagé de compléter l’indicateur en incluant les territoires ultra-marins (« déploiement de la TNT sur le territoire français ») et de créer un nouveau sous-indicateur mesurant le pourcentage de population outre-mer ayant accès à la TNT.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 121 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3769,7 +3657,6 @@ Au cours de l’année 2009, le Conseil supérieur de l’audiovisuel a continu�
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Protection des droits et libertés Programme n° 308 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 4 : Améliorer la communication sur les principes de la loi informatique et libertés pour permettre aux citoyens une meilleure connaissance de leurs droits en matière de protection des données personnelles
 
@@ -3790,12 +3677,10 @@ Le chiffre de 37% indiqué pour la réalisation 2009 est issu d’une enquête d
 A l’instar de l’année 2008, le pourcentage de citoyens qui s’estiment suffisamment informés de leurs droits en matière de protection des informations personnelles les concernant a substantiellement augmenté et atteint, en 2009, 37%. L’analyse des résultats de l’étude réalisée par la société IFOP souligne que les jeunes de 18 à 24 ans déclarent davantage se sentir informés de leurs droits (47%). A l’inverse les deux tiers des 35-49 ans (64%) estiment ne pas se sentir bien informés. Seuls les cadres et professions libérales ont le sentiment d’être majoritairement informés (51%), ce qui les distinguent fortement des employés (34%) et des ouvriers (32%). Le sentiment d’information est encore plus faible parmi les habitants des communes rurales (28%).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 308 Protection des droits et libertés 123 -->
 
 Ces résultats témoignent de l’efficacité croissante de l’action de communication de la CNIL qui s’exerce dans le cadre de ses missions régaliennes, notamment celles conférées par la loi d’août 2004 qui concourent à une présence renforcée auprès des citoyens et en conséquence à une meilleure information de la population quant à leurs droits. En effet, la CNIL a engagé depuis quelques années un important travail de vulgarisation des contenus. A ce titre, l’émission hebdomadaire « le droit d’info » sur France Info, consacrée aux problématiques de protection de la vie privée, à laquelle la CNIL participe depuis 3 ans, contribue sans doute aussi à la hausse de ces résultats. A noter également en 2009, des actions de communication à l’initiative de la secrétaire d'Etat chargée de la prospective et du développement de l'économie numérique autour de la notion de droit à l’oubli qui a mis sur le devant de la scène médiatique des sujets liés à la vie privée. L’écart entre la prévision de 28%, confirmée à mi-année, et cette réalisation est notable, mais il était difficilement prévisible au regard de la constance relative des résultats obtenus sur la période 2004 – 2007. En effet, si au titre de l’année 2008, une hausse sensible avait été constatée, celle-ci avait été attribuée d’une part à des actions de communication renforcées mais également à une actualité dense autour des sujets de compétences de la CNIL. Les résultats du sondage 2009 semblent démontrer que le pourcentage de citoyens s’estimant suffisamment informés de leurs droits, constaté en 2008, n’était pas lié à une situation ponctuelle mais correspond bien à un processus de hausse tendancielle. On peut toutefois constater que l’année 2009 a été également très riche en actualité sociale et politique autour des sujets « Informatique et Libertés ». A l’aune de ces résultats et de leur analyse, les prévisions pourraient être corrigées à la hausse pour prendre en compte cette tendance si elle se confirme, tout en maintenant une certaine prudence, compte tenu des éléments de contexte rappelés ci-dessus.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3846,7 +3731,6 @@ Précisions méthodologiques
 Les crédits de titre 2 du programme 308 ont été consommés à hauteur de 42,272 M€, soit près de 97 % des crédits ouverts en LFI.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 125 -->
 
 <!-- tableau id=p125-t125 pages=125 -->
 - **Titre** : La consommation des crédits de titre 2 en 2009 est répartie comme suit :
@@ -3901,7 +3785,6 @@ Les crédits de titre 2 du programme 308 ont été consommés à hauteur de 42,2
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 La consommation des ETPT s’est élevée à 611 pour un plafond de 636 (soit 96 %), répartie de la manière suivante :
 
@@ -3948,7 +3831,6 @@ Ainsi le solde des 23 créations d’emplois se répartit de la manière suivant
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 127 -->
 
 <!-- tableau id=p127-t139 pages=127 -->
 - **Titre** : Répartition en % au sein de programme 308
@@ -3996,7 +3878,6 @@ La répartition par catégories de titulaires fait ressortir un taux de catégor
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p128-t155 pages=128 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -4054,7 +3935,6 @@ La répartition par catégories de titulaires fait ressortir un taux de catégor
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 129 -->
 
 ### MESURES GÉNÉRALES
 
@@ -4106,7 +3986,6 @@ Le montant de la contribution de l’employeur au compte d’affectation spécia
 Les dépenses d’accidents de service, de travail et de maladies professionnelles sont négatives en 2009 sur le programme 308. En effet, le CSA a effectué des BRADO (bordereaux récapitulatifs des annulations de dépenses à opérer) correspondant au remboursement des CPAM (Caisses primaires d’assurance maladie) de la rémunération versée aux agents absents pour maladie ou accident du travail.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le montant des BRADO étant supérieur aux dépenses effectuées sur cette ligne (soit 1 539 €), seul un montant négatif apparaît. COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -4150,7 +4029,6 @@ L’indicateur a été réalisé avec les données chiffrées des autorités adm
 Il est à préciser que : - la réalisation 2008 ne comprend que les données du Médiateur et de la CNIL ; - la prévision 2009 comprend les données du Médiateur, du CSA et de la HALDE ; - la réalisation 2009 comprend les données du Médiateur, de la CNIL, de la HALDE et du CGLPL.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 131 -->
 
 <!-- tableau id=p131-t184 pages=131 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4200,7 +4078,6 @@ Le Médiateur de la République a consommé un montant global de 5 688 299 €, 
 Concernant la Commission nationale de l'informatique et des libertés, la consommation de CP s'est élevée à 4 661 054 €. La consommation a concerné des engagements antérieurs à 2009 pour 48 041 €, et des engagements 2009 pour 4 613 013 €.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le Conseil supérieur de l'audiovisuel a consommé 499 434 € de CP au titre des engagements antérieurs à 2009, et 16 027 665 € au titre des engagements 2009. Le solde des engagements non liquidés en 2009 s'élève pour le CSA à 14 429 269 €, et se décomposent comme suit :
 
@@ -4227,7 +4104,6 @@ Les consommations de CP des services suivants ne portent que sur des engagements
 - 30 060 € pour la Commission consultative du secret de la défense nationale. Le montant total des engagements non couverts par des paiements au 31 décembre 2009 s’élève à 16 240 516 €. Ce montant est expliqué en grande partie par les engagements du CSA. Les autres engagements non liquidés concernent essentiellement des dépenses n’ayant pu être payées avant la date de clôture des ordonnancements (dépenses de fonctionnement payables à terme échu, remboursement de mises à disposition de titre 3, etc.) par les entités suivantes : Médiateur de la République, CNIL, HALDE, CGLPL, CNDS et CNCDH.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 133 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4273,7 +4149,6 @@ Les moyens budgétaires de 2009 sont en baisse de 5% par rapport à 2006 alors m
 Le montant des crédits inscrits dans la LFI a été abondé en cours d'exercice de 849 840 € (dont 649 840 € correspondent au transfert de la MIDISS - Mission pour le développement de la Médiation, de l'Information et du Dialogue pour la Sécurité des Soins et 200 000 €, à un report croisé de crédits en provenance du programme Santé qui accueillait la MIDISS en 2008). 500 000 euros de gain de loyer ont permis, durant l’année 2009, d’une part de prendre en charge le différentiel de dépense constaté lors du transfert de la MIDISS vers le P3S (Pôle Santé et Sécurité des Soins) et, d’autre part, de rendre plus de 300 000 euros au budget de l’État en fin d’exercice.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les dépenses de fonctionnement des services du Médiateur de la République se répartissent comme suit : - Dépenses d’immobilier et frais liés aux locaux : 1 934 599 € en CP - Indemnités versées aux délégués du Médiateur de la République : 1 239 700 € en CP - Dépenses liées à l’informatique : 386 337 € en CP - Remboursement des agents mis à disposition : 506 027 € en CP - Dépenses de fonctionnement courant : 1 481 703 € Les personnels du Pôle Santé et Sécurité des Soins (ex MIDISS) sont remboursés à la Haute Autorité de Santé (HAS) en titre 3, ce qui explique la forte progression des dépenses totales de 2008 à 2009.
 
@@ -4300,7 +4175,6 @@ La consommation de crédits de titre 5 correspond principalement à des dépense
 En matière de recrutement, la CNIL définit un plan annuel qui lui permet de mieux maîtriser l’utilisation des crédits alloués, dont la variable principale est la prise en compte de nouveaux effectifs (ETPT). La commission nationale de l’informatique et des libertés compte en 2009 un plafond d’emploi ETPT de 126 agents contractuels (132 postes) soit une augmentation de 12% par rapport à 2008. Ces contractuels sont majoritairement des personnels d’encadrement, de haut niveau, qui ont une expertise très pointue dans des domaines spécifiques (juristes spécialisés en matière de police et de justice, à l’international également et experts en veille technologique).
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 135 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4316,7 +4190,6 @@ En matière de recrutement, la CNIL définit un plan annuel qui lui permet de mi
 Bien qu’un fonds de concours à hauteur de 600 000 € ait été prévu en LFI, il est à signaler qu’aucun rattachement n’a été réalisé au cours de l’exercice budgétaire 2009. La CNIL veille tout particulièrement à la définition éclairée de son budget prévisionnel, en déterminant le plus en amont possible ses besoins. Ainsi, en matière de fonctionnement, il s’agit d’estimer des enveloppes budgétaires préalables pour les activités particulièrement consommatrices (immobilier, informatique, ressources humaines, communication et documentation). Cet exercice d’analyse préalable présente l’avantage d’anticiper les évolutions budgétaires et de contrôler les dépenses. En outre la CNIL veille à la maîtrise de l’exécution de son budget par une surveillance régulière en cours et en fin d’année. La remise en cause des contrats existants et la passation de marchés publics contribuent également à faire baisser le coût de certaines activités. Par domaines de dépenses, le budget de fonctionnement présente des caractéristiques tendancielles : les dépenses d’immobilier incluant les travaux représentent 56 % du budget, 17 % des dépenses regroupent le fonctionnement courant (voyages, téléphone, fournitures, mobilier…), 12 % des dépenses sont générées par les coûts de fonctionnement de l’informatique, la communication et la documentation respectivement  5 % chacune. Concernant l’immobilier, le principal poste de dépenses correspond aux loyers et aux charges locatives qui ont progressé sur la période 2007-2009. Le loyer, qui est en effet indexé sur l’indice du coût de la construction, a augmenté de 9 % en 2009. De nombreux travaux ont été par ailleurs menés pour aménager les locaux et optimiser les conditions de vie des personnels (climatisation, mises aux normes). Ces aménagements intérieurs ont également favorisé l’augmentation de la capacité d’accueil des agents de la Commission et ainsi l’optimisation du ratio d’occupation des sols. Le poste correspondant aux dépenses de fonctionnement courant est stable d’une année sur l’autre. Contrairement au poste précédent pour lequel la maîtrise de l’évolution est délicate, les dépenses de fonctionnement courant offrent de meilleures opportunités : maîtrise du coût des déplacements, souscription à de nouveaux forfaits de téléphonie plus avantageux, passation des marchés publics permettant une baisse des coûts souvent significative. Les dépenses informatiques concernent surtout les développements et la maintenance (51 %) et dans une moindre mesure les matériels (28 %) et les réseaux (21 %). Au cours de l’année 2009, les principales réalisations informatiques ont visé le développement des services à l’usager et au citoyen notamment par le biais d’un extranet dédié aux correspondants informatique et libertés et par la dématérialisation des formalités préalables. Les dépenses de communication se répartissent en deux grands domaines : les travaux d’impression à hauteur de 62 % avec notamment d’importants chantiers comme le guide des collectivités locales et « mon quotidien » et la surveillance presse et audiovisuel qui représente 24 % du total auxquels s’ajoutent la réalisation d’une enquête de satisfaction et un sondage de notoriété de la CNIL. Les dépenses du service de la documentation en 2009 ont regroupé principalement les charges de sous-traitance induite par le développement du nouveau site web de la CNIL mis en service au cours du second semestre ainsi que les abonnements aux revues et publications.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p136-t150 pages=136 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4362,7 +4235,6 @@ Le montant de la dotation disponible du titre 2 s’est élevé in fine à 19 25
 Le montant de la dotation disponible hors titre 2 s’est élevé in fine à 30 503 684 € en AE et 16 708 684 € en CP résultant notamment, outre les fonds de concours (56 301 €), du dégel de la réserve de précaution au niveau des AE (1 376 705 €) et d’une dotation complémentaire allouée (723 295 €) soit au total 2,1 M€ pour permettre au Conseil de faire face à l’accélération du déploiement de la TNT. En ce qui concerne les CP, une dotation complémentaire de 1,2 M€ a été allouée au titre du report de crédits du programme 129. En outre, dans le cadre de l’accélération du déploiement de la TNT, 0,5 M€ supplémentaires ont été alloués par dégel de la réserve de précaution. Le Conseil a consacré en 2009 près de 32% de ces crédits à l’exercice de ses missions essentielles confiées par le législateur (régulation, innovation technologique), dont 25% au déploiement de la TNT. Les dépenses liées à l’immobilier ont représenté 43,6% des crédits, les dépenses informatiques 4,3% et les autres dépenses de fonctionnement 21,3%. Les dépenses relatives à la formation et aux dépenses d’action sociale représentent 2,3% des crédits.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 137 -->
 
 <!-- tableau id=p137-t250 pages=137 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4397,7 +4269,6 @@ Au regard de la dotation LFI de la HALDE (5 548 272 €), le budget a été réa
 Catégorie A+ 6 Catégorie A 59 Catégorie B 8 Catégorie C 6
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4413,7 +4284,6 @@ Catégorie A+ 6 Catégorie A 59 Catégorie B 8 Catégorie C 6
 Les principales dépenses obligatoires que sont le loyer et les charges associées qui représentent un montant de 2 046 985 €, dont 175 074 € ont été remboursés par la maison de la cohésion sociale suite à son hébergement lors de l’année 2008. Les dépenses de fonctionnement courant telles que l’énergie, la téléphonie, les achats de fournitures diverses ont représenté un coût pour 2009 de 477 115 €. Les achats divers tels que les abonnements, mobiliers informatiques nécessaires au bon fonctionnement des services représentent un coût de 484 966 €. La HALDE fait appel à des prestataires extérieurs afin d’assurer l’animation et la gestion du 08 1000 5000, numéro de téléphone à coût partagé, la gestion du courrier, de la logistique et de l’accueil et du standard. En effet, les gains ainsi réalisés en matière d’emplois permettent un redéploiement des postes à la direction juridique, afin qu’un maximum de dossiers puissent être traités. Ce poste représente un coût annuel de 652 258 €. Lors de l’exercice 2009, les crédits dédiés à la communication s’élèvent à 841 105 € et ont notamment servi à des actions d’affichages dans la ville de Paris en fin d’année 2009. Les principales actions de cette année sont : - un flash info mis en place pour informer les parlementaires ; - une campagne d’information auprès des collectivités territoriales pour valoriser les « bons réflexes » à avoir pour la GRH ; - une opération de terrain menée à Bordeaux en octobre 2009 pour accompagner une signature de partenariat avec la ville de Bordeaux ; - une campagne d’affichage sur les panneaux publicitaires dans le réseau Insert (petits commerces des villes) ; - des programmes courts produits pour être diffusés par France 3, France 4, LCP. Le poste concernant les différentes actions judiciaires, dont les médiations s’élèvent à 173 000 €. Pour le poste étude, le montant des crédits 2009 soit 174 601 € correspond aux actions suivantes : - le rapport « bilan de la politique de gestion des ressources humaines menées par les sociétés nationales de programme afin de lutter contre les discriminations et de mieux refléter la diversité de la société française », réalisé avec le concours de l’IGAS, de l’inspection générale des affaires culturelles et de l’Institut Nationale d’Études Démographiques, pour un montant de 32 000 euros TTC, remis au Parlement le 23 décembre 2009 ; - une étude en groupement de commande avec le ministère de l'Intérieur sur le discernement et les actions en quartiers sensibles ; - une étude accès des lauréats concours attachés territorial ; - une étude sur la diversité et le ressenti des discriminations ; - la confection d’une revue de littérature orientation scolaire sur le critère genre (en groupement de commande avec l'ACSE) ; - une revue de littérature orientation scolaire sur le critère origine (en groupement de commande avec l'ACSE). D’autre part, la HALDE a mis en place des actions à caractère social au bénéfice de son personnel telles que les titres de restauration ou des actions aux bénéfices des enfants des agents de la HALDE. Les crédits dédiés à ce pote de dépense représentent 207 054 €.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 139 -->
 
 La formation des agents de la HALDE pour 2009 représente un montant de 61 768 €. La HALDE, depuis 2007, permet à un certain nombre de stagiaire de venir se former en son sein : l’enveloppe pour 2009 dédiée aux gratifications représente un montant de 65 000 € pour 45 stagiaires.
 
@@ -4450,7 +4320,6 @@ Ce poste représente notamment une subvention versée à l’institut régional 
 S’agissant des effectifs, la consommation du plafond d’emplois s’établit à 17,6 ETPT. Un poste vacant n’a été occupé qu’à compter du 1er octobre 2009. La situation administrative d’un contrôleur, recruté à titre permanent en 2008, ne lui a pas permis d’occuper ce poste, ce qui a entraîné sa nomination comme collaborateur occasionnel. S’agissant des crédits de rémunération des collaborateurs occasionnels, 14 ont été nommés au 31/12/2009. Leur recrutement devrait se poursuivre en 2010.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4491,7 +4360,6 @@ Les dépenses correspondent à l’acquisition de matériels liés à l’instal
 - Commission nationale consultative des droits de l’homme (CNCDH) Le plafond d’emplois de la CNCDH a été consommé à hauteur de 6,01 ETPT, et la dotation de crédits à hauteur de
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 308 Protection des droits et libertés 141 -->
 
 367 821 €. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4523,7 +4391,6 @@ Les dépenses correspondent à l’acquisition de matériels liés à l’instal
 - Commission consultative du secret de la défense nationale (CCSDN) Comme en 2007 et 2008, l'ensemble des personnels de la CCSDN est rémunéré par leur administration d'origine. Les crédits de titre 2, consommés à hauteur de 89 788 € pour une dotation au PAP de 130 000 €, permettent le paiement des indemnités mensuelles du président et du secrétaire général de la CCSDN. Ces crédits sont également destinés à couvrir, si la nécessité se présentait, les collaborations occasionnelles auxquelles la CCSDN pourrait recourir. En 2009, la CCSDN n’a eu recours à aucune collaboration.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Protection des droits et libertés Programme n° 308 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Commission nationale de déontologie de la sécurité (CNDS) Les crédits de titre 2 de la CNDS, d'un montant de 422 000 € au PAP 2009, ont été intégralement consommés. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4542,7 +4409,6 @@ Les dépenses correspondent à l’acquisition de matériels liés à l’instal
 - Commission nationale de déontologie de la sécurité (CNDS) Les crédits consacrés à la CNDS s'élevaient dans le PAP 2009 à 362 583 € en AE et CP. Ces crédits ont été consommés à hauteur de 305 207 € en AE et 288 039 € en CP. La sous-consommation d'AE s'explique par l'abandon du projet de déménagement de la CNDS, dans l'attente du vote de la loi organique relative au Défenseur des droits.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 143 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4622,7 +4488,6 @@ Sécurité et protection des libertés
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2009 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -4670,7 +4535,6 @@ Modalités de déversement
 Le programme 308 « Protection des droits et libertés » ne comprend pas d'action dédiée au soutien. Il n'y a aucun déversement interne au sein du programme ni de déversement externe au profit d'autres programmes.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 308 Protection des droits et libertés 145 -->
 
 Cependant, le programme 308 bénéficie d'un soutien de l'action 10 du programme 129 « Coordination du travail gouvernemental ». Les actions concernées sont :
 
@@ -4691,7 +4555,6 @@ En préalable, il est à noter un écart de - 1,5 M€ entre le PLF 2009 et les 
 - s'agissant de l'action 05 « Contrôleur général des lieux de privation de liberté », l'écart de -0,76 M€ provient essentiellement d'une moindre consommation en dépenses de personnel (-0,6 M€), avec un poste vacant pendant 9 mois ainsi que la montée en puissance progressive du recrutement des collaborateurs occasionnels.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Protection des droits et libertés Programme n° 308 ANALYSE DES COÛTS PLR 2009 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

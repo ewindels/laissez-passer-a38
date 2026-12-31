@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -93,7 +92,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2008 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -104,7 +102,6 @@ Le compte retrace :
 - en recettes : les remboursements d’avances correspondant au produit de la taxe instituée à l’article 1011 bis du code général des impôts, déduction faite des frais d’assiette et de recouvrement et du montant des intérêts sur les avances.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -137,7 +134,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -153,7 +149,6 @@ Le compte retrace :
 Le barème du dispositif de bonus-malus a été initialement calibré de façon à atteindre l’équilibre budgétaire. La hausse du prix des carburants au premier semestre de l’année 2008 combinée aux effets de la crise économique a accentué les effets de substitution en faveur des véhicules peu polluants et peu coûteux. Ces effets de substitution se sont traduits par une forte baisse des achats de véhicules éligibles au malus. Le nombre des véhicules immatriculés en 2008 émettant plus de 160g/km est passé de 500 302 en 2007 à 287 218 en 2008, entraînant ainsi des recettes inférieures au niveau initialement prévu.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -175,7 +170,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 Avances au fonds d’aide à l’acquisition de véhicules propres PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -189,7 +183,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances au fonds d’aide à l’acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2008 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -207,7 +200,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 871
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 15 -->
 
 ### PROGRAMME 871
 
@@ -221,7 +213,6 @@ AVANCES AU TITRE DU PAIEMENT DE L’AIDE À L’ACQUISITION DE VÉHICULES PROPRE
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -254,7 +245,6 @@ En 2008, la capacité d'émissions unitaires de CO2 des voitures particulières 
 Le dispositif de bonus-malus a été calibré, avant la hausse du prix des carburants et la crise économique, pour être budgétairement neutre ; or il apparaît déficitaire. Calculé sur la base des seules immatriculations de 2006, c’est-à-dire avant tout effet de la mesure, le dispositif aurait rapporté au budget de l’État 91 € par véhicule. Sur les immatriculations des onze premiers mois de 2007, intégrant donc le début de la reprise des prix des carburants, la mesure aurait rapporté au budget de l’ordre de 62 € par véhicule. Les seules substitutions liées à l’effet bonus-malus devaient ramener le dispositif à l’équilibre financier. Ainsi, le renforcement de l’effet du prix du pétrole et de la crise économique concomitants à la mise en place du signal prix spécifique que représente le bonus-malus peut expliquer que les prévisions aient été dépassées. Cela entraîne finalement un déficit de près de 139 € par véhicule entre février et décembre 2008, en éliminant l'effet du mois de janvier perturbé par l’anticipation du malus. Dans un contexte économique difficile, ces dispositifs ont également permis à la France de stabiliser en 2008 les ventes de véhicules neufs à - 0,7 % par rapport à 2007.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPORT ANNUEL DE PERFORMANCES Programme n° 871 17 -->
 
 ### OBJECTIF n° 1 : Orienter les choix des consommateurs vers des véhicules peu polluants
 
@@ -289,7 +279,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio indiqué correspond à 
 Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part des voitures particulières neuves émettant moins de 130 g de CO2/km dans les immatriculations totales, s’élevant respectivement à 2 000 549 unités en 2006 et 2 064 543 en 2007 (source : MEEDDAT / CGDD / Observatoire statistique des transports à partir du Fichier central des automobiles)
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -322,7 +311,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres CRÉDITS DU PROGRAMME Programme n° 871 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -340,7 +328,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -354,7 +341,6 @@ Mode de calcul : Pour les années 2006 et 2007, le ratio correspond à la part d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 871 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -379,7 +365,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de véhicules propres
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -400,7 +385,6 @@ ACTION n° 01 : Avances au titre du paiement de l’aide à l’acquisition de v
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 871 23 -->
 
 <!-- tableau id=p023-t173 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -428,7 +412,6 @@ Le montant total des CP versés mensuellement en fonction des besoins de paiemen
 Lors de la signature de la convention relative à la gestion du Fonds d’aide à l’acquisition de véhicules propres passée entre le MEEDDAT et le CNASEA, la totalité des AE ouvertes en LFI 2008 ont été engagées. Ces AE auraient dû être engagées au fur et à mesure du versement des CP. Il sera donc nécessaire de procéder en 2009 à des désengagements d’AE à hauteur de 27 509 185 €, les paiements de 2009 étant couverts par les AE de la LFI 2009.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances au titre du paiement de l’aide à l’acquisition de véhicules propres Programme n° 871 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -462,7 +445,6 @@ Les résultats enregistrés marquent cependant une évolution relative important
 # PROGRAMME 872
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 27 -->
 
 ### PROGRAMME 872
 
@@ -476,7 +458,6 @@ AVANCES AU TITRE DU PAIEMENT DE LA MAJORATION DE L’AIDE À L’ACQUISITION DE 
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -509,7 +490,6 @@ Une zone « intermédiaire » est exonérée de bonus et de malus. Elle concerne
 Pour ce qui concerne le « superbonus » objet du programme n°872, le CNASEA a traité 37 000 dossiers en 2008, pour un nombre total de bonus instruits en 2008 de 685 000. Ainsi, 5,4 % des dossiers de bonus se sont accompagnés de la mise au rebut de véhicules âgés de plus de 15 ans.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction RAPPORT ANNUEL DE PERFORMANCES simultanée d’un véhicule de plus de quinze ans Programme n° 872 29 -->
 
 ### OBJECTIF n° 1 : Retirer du marché les véhicules les plus polluants
 
@@ -526,7 +506,6 @@ Nous reprenons ci-dessous les indicateurs définis au projet annuel de performan
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -559,7 +538,6 @@ Nous reprenons ci-dessous les indicateurs définis au projet annuel de performan
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction CRÉDITS DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -577,7 +555,6 @@ Nous reprenons ci-dessous les indicateurs définis au projet annuel de performan
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -591,7 +568,6 @@ Nous reprenons ci-dessous les indicateurs définis au projet annuel de performan
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction RAPPEL DE LA PRÉSENTATION DU PROGRAMME simultanée d’un véhicule de plus de quinze ans Programme n° 872 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -616,7 +592,6 @@ Le programme 872 retrace les opérations liées aux avances accordées au Fonds 
 ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -637,7 +612,6 @@ ACTION n° 01 : Avances au titre du paiement de la majoration de l’aide à l�
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction JUSTIFICATION AU PREMIER EURO simultanée d’un véhicule de plus de quinze ans Programme n° 872 35 -->
 
 <!-- tableau id=p035-t173 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -665,7 +639,6 @@ Le montant total des CP versés mensuellement en fonction des besoins de paiemen
 Lors de la signature de la convention relative à la gestion du fonds d’aide à l’acquisition de véhicules propres passée entre le MEEDDAT et le CNASEA, la totalité des AE ouvertes en LFI 2008 ont été engagées (27,3 M€). Ces AE auraient dû être engagées au fur et à mesure du versement des CP au CNASEA. Il sera donc nécessaire de procéder en 2009 à des désengagements d’AE à hauteur de 16 117 946 €.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances au titre du paiement de la majoration de l’aide à l’acquisition de véhicules propres en cas de destruction simultanée d’un véhicule de plus de quinze ans Programme n° 872 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ### JUSTIFICATION PAR ACTION
 

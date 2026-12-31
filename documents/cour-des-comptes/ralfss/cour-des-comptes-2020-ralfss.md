@@ -60,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - Avis de la Cour sur la cohérence du tableau patrimonial au 31 décembre 2019 — p. 95
@@ -129,7 +128,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - II - Des simplifications à conduire dans l’intérêt des bénéficiaires — p. 263
@@ -207,7 +205,6 @@ La préparation du rapport est assurée, au sein de la Cour, par la chambre char
 Trois principes fondamentaux gouvernent l’organisation et l’activité de la Cour ainsi que des chambres régionales et territoriales des comptes, donc aussi bien l’exécution de leurs contrôles et enquêtes que l’élaboration des rapports publics : l’indépendance, la contradiction et la collégialité.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’indépendance institutionnelle des juridictions financières et
 
@@ -254,7 +251,6 @@ Les réponses sont publiées à la suite du rapport. Elles engagent la seule res
 Ont participé au délibéré : M. Moscovici, Premier président, MM. Morin, Andréani, Terrien, Charpy, Gautier, Mme Pappalardo, présidents de chambre, MM. Perrot, Barbé, Bertucci, Tournier, Mme Darragon, MM. Courtois, Diricq, Lefebvre, Ténier, Lair, Mme Trupin, MM. de Gaulle, Guibert, Guaino, Mme Carrère-Gée, MM. Guédon, Thornary, Mousson, Guéroult, Mmes Bouygard, Vergnet, MM. Feller, Viola, Le Mer, Rousselot, Laboureix, Glimet, de Nicolay, Mmes Latare, Dardayrol, MM. Rabaté, de la Guéronnière, Brunner, Berthomier, Potton, Vallernaud, Miller, Saudubray, Rolland, Cabourdin, Mme Dujols, M. Chatelain, Mmes Bouzanne des Mazery, Soussia, MM. Basset, Fulachier, Soubeyran, Mmes Coudurier, Faugère, MM. Belluteau, Appia, Mme Fontaine, MM. Strassel, Homé, Drouet, Dubois, Chailland, Mmes Toraille, Latournarie-Willems, MM. Kruger, Giannesini, Mmes Hamayon, Riou-Canals, MM. Levionnois, de Puylaroque, Duboscq, Oseredczuk, Feltesse, Sciacaluga, Mme Lemmet-Severino, MM. Carcagno, Sitbon, Boullanger, Michelet, Colin de Verdière, Champomier, Houdebine, Bonnaud, Bichot, Mme Delétang, MM. Savy, Thomas, conseillers maîtres, MM. Guégano, Guéné, Mme Prost, MM. Carnot, Baert, Pelé, Autran, Saint-Paul, conseillers maîtres en service extraordinaire.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ont été entendus :
 
@@ -285,7 +281,6 @@ C’est dans cette perspective que ce rapport s’attache successivement1 :
 [^1]: 1 À l’exception du chapitre I, les différents chapitres se fondent sur des travaux d’instruction antérieurs à la survenance de la crise sanitaire, dont les conséquences ne sont donc pas analysées à travers le présent rapport.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### - à mesurer l’impact des conséquences de la crise sanitaire sur les
 
@@ -326,7 +321,6 @@ Or, au regard des prévisions du projet de loi de financement pour 2021, le mont
 [^3]: 3 Ainsi que du régime de retraite des exploitants agricoles.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Une trajectoire de désendettement à reprendre
 
@@ -363,7 +357,6 @@ Il devrait viser une efficacité et une sélectivité accrues des dépenses, tou
 [^6]: 6 Extrait de : Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, juin 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Tirer les enseignements d’une décennie de régulation des dépenses
 
@@ -400,7 +393,6 @@ La Cour avait noté en 20177 que ce sont des réformes dans de multiples domaine
 [^7]: 7 Cour des comptes, L’avenir de l’assurance maladie, rapport public thématique, novembre 2017, La documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Trois enquêtes illustrent à nouveau la nécessité de conduire des actions continues et méthodiques concernant un spectre large de domaines, en utilisant le maximum de leviers, organisationnels, financiers ou de gestion du risque. Conduites pour l’essentiel avant que se déclare l’épidémie de covid-19, elles procèdent à des bilans des politiques conduites dans des domaines différents :
 
@@ -439,7 +431,6 @@ L’enquête conduite par la Cour montre des chevauchements entre les différent
 [^10]: 10 Cour des comptes, « Dix ans d’évolution des systèmes de soins et de prises en charge des dépenses de santé en Europe », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La simplification de ces dispositifs et une répartition plus nette des responsabilités entre l’administration centrale et les ARS sont indispensables pour améliorer l’efficacité de l’action publique et en réduire le coût de gestion.
 
@@ -472,7 +463,6 @@ La plupart des régimes de retraite comportent des mécanismes de solidarité in
 La Cour constate que les minima de pension ont vu leur finalité se transformer et leur poids dans le total des pensions versées se réduire, en raison notamment de leur indexation sur l’inflation plutôt que sur l’évolution des salaires. Droit individuel acquis en contrepartie des cotisations payées pendant la carrière professionnelle et conçu historiquement pour augmenter la retraite de salariés ayant une carrière complète, le minimum contributif bénéficie principalement aujourd’hui à des personnes ayant des carrières à temps partiel ou incomplètes. Il ne garantit plus que la pension totale servie à un retraité ayant eu une carrière complète au Smic soit égale à 85 % du Smic, ce qui était l’objectif qui lui était fixé par la loi portant réforme des retraites du 21 août 2003. Les minima de pension ne garantissent pas non plus que le niveau des pensions servies dépasse, dans tous les cas, le minimum vieillesse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Parmi ses autres constats, la Cour relève la complexité des dispositifs de minima. Leur interdépendance conduit à ce qu’en pratique, au 31 décembre 2018, en raison d’insuffisances de coordination entre régimes de retraite, près d’un demi-million de personnes ayant pris leur retraite et éligibles potentiellement au minimum contributif servi par le régime général, voient leurs dossiers rester durablement en suspens, situation susceptible de priver certaines d’entre elles, malgré des versements d’acomptes, d’une partie d’une ressource mensuelle qui est en moyenne d’environ 130 euros. Elle note enfin l’absence d’application par les régimes de retraite de la fonction publique de la règle d’écrêtement, à laquelle ils sont pourtant soumis par la loi.
 
@@ -511,7 +501,6 @@ Deux enquêtes complémentaires sont consacrées respectivement au recouvrement 
 [^12]: 12 Cour des comptes, Certification des comptes du régime général de la sécurité sociale – exercice 2019, 19 mai 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Approfondir les réorganisations des branches de prestations pour améliorer la qualité de la gestion en maîtrisant les coûts
 
@@ -562,7 +551,6 @@ La conduite de ces multiples évolutions, stratégiques pour son avenir, exigera
 \2. Accroître la robustesse des trajectoires tracées par l’annexe B de la loi de financement de la sécurité sociale en les adossant à une analyse des principales variables (épidémiologie, gains de productivité, innovation, évolution des comportements de consommation de soins, évolutions démographiques), ainsi qu’à la définition et à la programmation des actions à engager et à conduire pour en assurer le respect tout en préservant et améliorant la qualité des soins (ministère chargé des affaires sociales).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \3. Améliorer la qualité et la rigueur des évaluations des gains d’efficience figurant à l’annexe 7 des lois de financement de la sécurité sociale et constatés au titre du dernier exercice clos (ministère chargé des affaires sociales).
 
@@ -609,7 +597,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \16. Mobiliser l’ensemble des outils de gestion du risque, en les associant à des objectifs rehaussés d’économies dans les dépenses de dispositifs médicaux en ville et à l’hôpital (Cnam).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### TROISIÈME PARTIE
 
@@ -660,7 +647,6 @@ RÉCAPITULATIF DES RECOMMANDATIONS
 \30. Définir un socle obligatoire de coopérations interbranches nationales et locales, couvrant notamment les fonctions support, la mesure de la productivité et le déploiement d’outils communs de gestion de la relation client afin de promouvoir des parcours communs pour les assurés et allocataires (ministère chargé de la sécurité sociale et caisses nationales du régime général).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Chapitre XI Le réseau des Urssaf : un élargissement continu des missions, de nombreux chantiers inaboutis
 
@@ -709,7 +695,6 @@ En 2020, la sécurité sociale connaîtra un déficit inédit, lié aux impacts 
 [^14]: 14 Cour des comptes, La situation financière de la sécurité sociale en 2019 : l’interruption d’une longue séquence de retour à l’équilibre, La Documentation française, juin 2020, 60 p., disponible sur www.ccomptes.fr. 15 À la suite du présent chapitre, sont présentés, en application des dispositions de l’article LO. 132-3 du code des juridictions financières, les avis de la Cour sur la cohérence des tableaux d’équilibre et du tableau patrimonial de la sécurité sociale relatifs à l’exercice 2019, soumis à l’approbation du Parlement dans le PLFSS 2021.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### I - Un déficit sans précédent en 2020
 
@@ -750,7 +735,6 @@ Source : Cour des comptes, d’après les données du projet de loi de financeme
 En 2020, le déficit du régime général et du FSV augmenterait ainsi de 42,5 Md€ par rapport à 2019. Toutes les branches du régime général ainsi que le FSV seraient en déficit. La hausse du déficit se concentre sur la branche maladie et, dans une moindre mesure, sur la branche vieillesse (tableau n° 1). Leurs déficits s’établiraient respectivement à 29,8 Md€ et à 7,8 Md€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t210 pages=44 -->
 - **Titre** : Tableau n° 1 : soldes 2020 du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
@@ -803,7 +787,6 @@ La crise sanitaire a bouleversé les hypothèses économiques des lois financiè
 Selon les prévisions du PLFSS 2021, les recettes du régime général et du FSV se contracteraient de 5,0 % en 2020 par rapport à 2019 (tableau n° 3). En montant, elles reculeraient de 20,2 Md€ par rapport à 2019, et de 27,3 Md€ par rapport à la prévision de la LFSS 2020.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t210 pages=46 -->
 - **Titre** : Tableau n° 3 : recettes du régime général et du FSV (LFSS 2020 et PLFSS 2021, en Md€)
@@ -848,7 +831,6 @@ Au total, le nombre de salariés pour lesquels une demande d’indemnisation au 
 [^18]: 18 Hors dotations nettes aux provisions pour dépréciation de créances. 19 Articles L. 5122-4 et L. 5422-10 du code du travail. 20 Article L. 136-8 du code de la sécurité sociale. 21 Dares, Situation sur le marché du travail au 15 septembre, 17 septembre 2020.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Le renforcement du dispositif d’activité partielle
 
@@ -889,7 +871,6 @@ Les circonstances économiques pourraient justifier, le cas échéant, un montan
 [^23]: 23 Décret n° 2020-73 du 31 janvier 2020 portant adoption de conditions adaptées pour le bénéfice des prestations en espèces pour les personnes exposées au coronavirus. 24 En tant que revenu de remplacement, les indemnités journalières ne sont pas assujetties aux cotisations sociales, mais à la CSG au taux de 6,2 %.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### Le report du versement des prélèvements sociaux sans demande préalable dans le cadre de la crise sanitaire
 
@@ -926,7 +907,6 @@ Le tableau ci-après détaille les effets des mesures nouvelles en recettes ayan
 [^27]: 27 Il s’agit de la partie de la soulte versée par les employeurs du régime spécial de retraite des industries électriques et gazières (IEG) au titre de l’adossement de ce régime à la branche vieillesse du régime général en 2005 (pour un montant à l’époque de 3,06 Md€), et gérée depuis lors par le FRR pour le compte de la Cnav. Avant la loi du 7 août 2020, le versement de la soulte (plus-values et intérêts capitalisés compris) devait être étalé sur plusieurs années à partir de 2020. 28 Selon le PLFSS 2021, la baisse de l’activité et la prise en charge à 100 % par l’assurance maladie obligatoire de certaines dépenses conduiraient à 2,2 Md€ de moindres dépenses des organismes complémentaires santé en 2020. 29 Contrairement à ceux dont sont redevables les employeurs de salariés, les prélèvements sociaux des travailleurs indépendants sont collectés par la voie d’appels provisionnels, sur la base des revenus professionnels déclarés précédemment, puis régularisés l’année suivante une fois connus les revenus définitifs. À cet égard, si les revenus 2020 s’avèrent finalement supérieurs, des régularisations auront lieu en 2021 avec un effet favorable sur les recettes de la sécurité sociale de 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t206 pages=52 -->
 - **Titre** : Tableau n° 4 : effet des mesures nouvelles sur les produits du régime général et du FSV (PLFSS 2021, en Md€)
@@ -984,7 +964,6 @@ La 3e LFR 2020, adoptée en juin 2020, instaure trois mesures exceptionnelles d�
 [^30]: 30 Indépendamment de la réduction d’office précitée de 50 % du montant de revenu sur la base duquel sont calculées les cotisations provisionnelles exigibles en 2020. 31 Tourisme, hôtellerie, restauration, sport, culture, transport aérien et événementiel. Sont également concernés les secteurs dont l’activité dépend de ces derniers et qui ont subi une baisse importante de chiffre d’affaires. 32 Décret n° 2020-1103 du 1er septembre 2020.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### Une accélération des dépenses concentrée sur celles relevant de l’Ondam
 
@@ -1041,7 +1020,6 @@ Ce surcroît de dépenses dans le champ de l’Ondam par rapport à la LFSS 2020
 [^34]: 34 Le Gouvernement s’est engagé en novembre 2019 à augmenter à ce titre de 1,5 Md€ les dépenses de l’Ondam entre 2020 et 2022, une première hausse de 0,3 Md€ intervenant en 2020.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 - 2 Md€ de dépenses diverses, dont 1,5 Md€ pour les tests effectués dans les laboratoires de biologie médicale de ville et 0,5 Md€ d’autres dépenses (frais de distribution de masques dans les pharmacies, prise en charge à 100 % des téléconsultations, etc.).
 
@@ -1082,7 +1060,6 @@ Les prestations de retraite, qui représentent près de 95 % des dépenses de la
 [^36]: 36 Ainsi que de la suppression de la possibilité de versement en capital des rentes peu élevées (article 83 de la LFSS 2020). 37 Article 81 de la LFSS 2020.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 b) Des dépenses de la branche famille à nouveau en hausse du fait principalement de la revalorisation de l’allocation
 
@@ -1121,7 +1098,6 @@ En 2020, les déficits anciens déjà transférés à la Cades continueront à �
 [^42]: 42 En dehors de la branche AT-MP, dont l’équilibre est assuré sur le moyen terme sans financement externe. 43 Il s’agit du solde (résultat) excédentaire de la Cades, que cette dernière affecte au remboursement des emprunts qu’elle a contractés pour financer les déficits qui lui ont été transférés. 44 Voir décret n° 2020-1074 du 19 août 2020.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 En revanche, les déficits les plus récents, avant prise en compte de la reprise de dette par la Cades votée dans la loi relative à la dette sociale et à l’autonomie du 7 août 2020, sont portés par l’Acoss, qui les finance par des emprunts de court terme (moins de 12 mois). D’environ 15 Md€ fin 2016, à la suite du dernier transfert de dette intervenu cette même année, leur montant s’élevait déjà à 25,6 Md€ fin 2019. Compte tenu du montant du déficit du régime général (hors AT-MP) et du FSV pour 2020 prévu par le PLFSS 2021, il atteindrait 69,7 Md€ fin 2020. Comme la Cades va reprendre d’ici la fin 2020 16,4 Md€ de dette de la branche maladie et du FSV, l’Acoss financerait fin 2020 53,3 Md€ de dette sociale.
 
@@ -1159,7 +1135,6 @@ La hausse considérable des besoins de financement du régime général et du FS
 [^45]: 45 La fréquence élevée des refinancements de la dette de l’Acoss – pour chaque euro de besoin de financement, l’Acoss a fait appel en 2019 plus de huit fois en moyenne au marché pour le couvrir – expose celle-ci à des difficultés pour trouver la liquidité au moment voulu sur les marchés financiers. Cela peut prendre la forme d’une difficulté soit à lever le montant nécessaire à un moment donné si les marchés monétaires sont provisoirement inopérants, en période de stress financier intense par exemple, soit, si les liquidités sont provisoirement peu abondantes, à lever les fonds à un coût acceptable. 46 Décret n° 2020-327 du 25 mars 2020 portant relèvement du plafond des avances de trésorerie au régime général de sécurité sociale, en application de l’article LO. 111-9-2 du code de la sécurité sociale. 47 Décret n° 2020-603 du 20 mai 2020 portant relèvement du plafond du recours aux ressources non permanentes des régimes obligatoires de base de sécurité sociale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### L’accroissement des émissions d’emprunts par l’Acoss à la suite du déclenchement de la crise sanitaire
 
@@ -1201,7 +1176,6 @@ Cette nouvelle reprise de dette conduira à porter à près de 400 Md€ le mont
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 La reprise de 31 Md€ de déficits antérieurs à 2020 vise en premier lieu 16,2 Md€ de déficits de la branche maladie du régime général et 9,9 Md€ de déficits du FSV49. Afin d’alléger la trésorerie de l’Acoss, qui leur accordait des avances avant la crise sanitaire, elle concerne aussi les déficits passés des régimes de retraite des non-salariés agricoles et des fonctionnaires territoriaux et hospitaliers (CNRACL), à hauteur respectivement de 3,6 Md€ et de 1,2 Md€.
 
@@ -1238,7 +1212,6 @@ Selon le PLFSS 2021, le déficit du régime général et du FSV se réduirait de
 [^52]: 52 Fin 2019, le « culot » du FRR, c’est-à-dire ses actifs financiers après déduction des prélèvements annuels restant à verser à la Cades et de la soulte des IEG due à la Cnav (voir infra), s’élevait à 17,6 Md€ en valeur de marché. 53 À l’exception de la partie de cette contribution assise sur les jeux.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t210 pages=66 -->
 - **Titre** : Tableau n° 8 : trajectoire pluriannuelle du PLFSS 2021 et écarts à la trajectoire de la LFSS 2020 (2020-2024)
@@ -1292,7 +1265,6 @@ Lors de la présentation des conclusions du « Ségur de la santé », le 21 jui
 [^54]: 54 Ce montant a été revu à la hausse dans le PLFSS 2021 à 8,8 Md€ pour neutraliser l’impact à la baisse des revalorisations sur les allègements de charge dont bénéficient les établissements privés lucratifs et non lucratifs. Ces mouvements sont neutres du point de vue des comptes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Selon le PLFSS 2021, les dépenses supplémentaires liées au « Ségur de la santé » s’élèveraient à 1 Md€ en 2020 au titre de la revalorisation de 90 euros intervenue à partir du 1er septembre 2020 pour les sages-femmes et les personnels non médicaux des établissements de santé et des Ehpad. En 2021, les dépenses supplémentaires atteindraient 7,9 Md€, dont 5,8 Md€ pour les revalorisations salariales et 1,7 Md€ pour le soutien à l’investissement. En 2022, 2 Md€ de dépenses supplémentaires correspondraient pour l’essentiel à l’achèvement des revalorisations salariales.
 
@@ -1327,7 +1299,6 @@ Ainsi, si l’activité économique revient en 2022 à son niveau de 2019 dans l
 [^55]: 55 Dans son avis relatif aux projets de lois de finances et de financement de la sécurité sociale pour 2021 publié le 21 septembre 2020, le Haut Conseil des finances publiques estime « que la prévision d’activité pour 2020 est prudente et, à l’inverse, que l’ampleur du rebond prévu pour 2021 est volontariste ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 <!-- tableau id=p070-t222 pages=70 -->
 - **Titre** : Tableau n° 9 : prévisions de croissance et de perte d’activité en volume par rapport aux scénarios d’avant-crise pour la France (2020-2022, en %)
@@ -1372,7 +1343,6 @@ L’ampleur potentielle des pertes pérennes de recettes peut être illustrée p
 [^56]: 56 L’activité potentielle est le niveau d’activité soutenable, sans tension sur les facteurs de production, notamment sur les prix et sur les salaires. Sa croissance correspond à la croissance potentielle, égale à celle des facteurs de production disponibles (travail et capital), majorée de la contribution du progrès technique. 57 Cf. Cour des comptes, Rapport sur la situation et les perspectives de finances publiques, juin 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Si elle se confirmait, cette hypothèse de perte de PIB potentiel conduirait à une perte durable de 8 Md€ de recettes au-delà de 2021 par rapport au scénario d’avant-crise et, ce faisant, à une dégradation d’un montant identique du solde du régime général et du FSV58.
 
@@ -1405,7 +1375,6 @@ En définitive, la crise sanitaire pourrait susciter des pertes pérennes de rec
 En l’absence de dépôt par le Gouvernement d’un projet de loi de financement rectificative pour 2020, comprenant une nouvelle trajectoire financière pluriannuelle, la formation des soldes des branches du régime général et du FSV au titre des années 2020 à 2023 ne pouvait être appréciée par le Parlement lorsqu’il a adopté la loi du 7 août 2020 relative à la dette sociale et à l’autonomie, qui prévoyait la reprise par la Cades de 92 Md€ de déficits prévisionnels au titre de ces mêmes années.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La trajectoire prévisionnelle de l’annexe B du PLFSS 2021 fait toutefois apparaître que cette provision de 92 Md€ ne suffirait pas à couvrir les déficits du régime général et du FSV (hors branche AT-MP) au titre des années 2020 à 2023. En effet, le montant agrégé de ces déficits atteindrait près de 122 Md€. Si l’on ajoute par ailleurs le déficit attendu pour 2024, soit près de 20 Md€, ce sont près de 142 Md€ de dettes supplémentaires qui devraient être amortis par la Cades, soit près de 50 Md€ au-delà du montant provisionné dans la loi du 7 août 2020.
 
@@ -1434,7 +1403,6 @@ En l’absence de mesures nouvelles en recettes, pour que la sécurité sociale 
 [^60]: 60 Pour 2019, le solde structurel du régime général et du FSV pouvait être évalué à environ -2,5 Md€. Voir Cour des comptes, La situation financière de la sécurité sociale en 2019 : l’interruption d’un cycle de retour à l’équilibre. La Documentation française, juin 2020, 60 p., disponible sur www.ccomptes.fr. 61 Variation du PIB potentiel, lui-même défini comme le niveau d’activité soutenable, sans tension sur les facteurs de production, notamment sur les prix et sur les salaires. 62 Bien que l’atteinte de l’Ondam ait requis la réalisation annuelle, selon le ministère chargé de la sécurité sociale, de l’ordre de 3 à 4 Md€ d’économies par rapport à l’évolution tendancielle des dépenses d’assurance maladie.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Un retour durable de la sécurité sociale à l’équilibre financier nécessite de ramener l’évolution de ses dépenses, par un effort continu, en deçà de la croissance potentielle. Par rapport aux années précédentes, cet effort devrait être d’autant plus important que la crise sanitaire réduirait durablement le niveau de l’activité ou celui de la croissance potentielle. Au regard de la place des dépenses des régimes obligatoires de base de sécurité sociale et du FSV dans l’ensemble des dépenses publiques – en 2019, elles ont atteint 509,7 Md€, soit 38 % du total des dépenses publiques et 21 % du PIB –, il s’agit là d’un enjeu essentiel pour l’évolution du solde et de l’endettement des administrations publiques prises dans leur globalité.
 
@@ -1465,7 +1433,6 @@ Au-delà de son impact sur 2020, la crise sanitaire pourrait avoir une empreinte
 67 « Les indemnités journalières : des dépenses croissantes pour le risque maladie, une nécessaire maîtrise des arrêts de travail » in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, La Documentation française, disponible sur www.ccomptes.fr. 68 « Les transports programmés dans les secteurs sanitaire et médico-social : des enjeux à mieux reconnaître, une régulation à reconstruire », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, La Documentation française, disponible sur www.ccomptes.fr. 69 « Le virage ambulatoire du système de santé : de nouvelles transformations à engager, en ville comme à l’hôpital », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr. 70 « La fixation du prix des médicaments : des résultats significatifs, des enjeux toujours majeurs d’efficience et de soutenabilité, un cadre d’action à fortement rééquilibrer », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, La Documentation française, disponible sur www.ccomptes.fr. 71 « Les activités chirurgicales : restructurer l’offre de soins pour mieux assurer la qualité des prises en charge », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Avant la crise sanitaire, l’Acoss, du fait de la répétition attendue de déficits jusqu’en 2023, était appelée à financer des montants croissants de dette par des emprunts de court terme, avec des risques de refinancement de plus en plus significatifs. La crise sanitaire a rendu indispensable un transfert massif de dettes à la Cades, par la loi du 7 août 2020, afin d’allonger la maturité des emprunts. Pour permettre ce transfert sans affecter de ressources supplémentaires à la Cades, l’extinction de cette dernière a été repoussée de 2024 à 2033.
 
@@ -1506,7 +1473,6 @@ Sous certaines observations portant sur leur présentation et sur la fiabilité 
 [^72]: 72 Le terme de combinaison désigne la consolidation des comptes d’entités qui n’ont pas de liens capitalistiques entre elles, mais qui entretiennent des relations suffisamment étroites pour justifier l’établissement de comptes communs dans lesquels sont éliminées leurs opérations réciproques.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ### I - Avis de la Cour sur la cohérence des tableaux d’équilibre pour l’exercice 2019
 
@@ -1541,7 +1507,6 @@ Depuis l’instauration de la protection universelle maladie (Puma) en 2016, le 
 En 2019, le régime général a enregistré un déficit de 0,4 Md€, contre un excédent de 0,5 Md€ en 2018, tandis que le déficit du FSV s’est réduit de 1,8 Md€ en 2018 à 1,6 Md€ en 2019. Au total, le sous-ensemble constitué par le régime général et le FSV a dégagé un déficit de 1,9 Md€, après un déficit de 1,2 Md€ en 2018.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t212 pages=84 -->
 - **Titre** : Tableau n° 10 : tableau d’équilibre du régime général de sécurité sociale au titre de 2019 (en Md€)
@@ -1600,7 +1565,6 @@ Cette liste n’a pas été mise à jour à la suite de la suppression, à compt
 [^74]: 74 Le régime agricole (Mutualité sociale agricole) se dédoublant en un régime agricole des salariés et un régime agricole des non-salariés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 La dégradation du solde du régime général et de l’ensemble des régimes obligatoires de base de sécurité sociale en 2019 par rapport à 2018 doit être relativisée. En effet, 0,6 Md€ de produits de remises dues par les entreprises pharmaceutiques au titre de l’autorisation temporaire d’utilisation (ATU) de certains médicaments et post-ATU ont été enregistrés à tort dans les comptes de l’exercice 2020 de la branche maladie du régime général75. Si ces remises avaient été intégrées, comme elles l’auraient dû, aux recettes de l’exercice 2019, le déficit du régime général et du FSV se serait établi à 1,3 Md€ en 2019, soit un niveau identique ou presque à celui de 2018. De ce fait, le déficit de l’ensemble des régimes obligatoires de base de sécurité sociale et du FSV se serait établi à 1,1 Md€, soit un montant réduit par rapport à 2018.
 
@@ -1633,7 +1597,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 \4. une partie de la taxe sur les salaires a été affectée par la direction de la sécurité sociale, en l’absence de disposition législative, à la compensation des exonérations de cotisations de retraite complémentaire, ce qui a amélioré le solde de la branche vieillesse de 153 M€ et dégradé d’autant celui de la branche maladie, sans incidence sur les soldes du régime général et de l’ensemble des régimes obligatoires de base (cf. C-3 infra) ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 \5. les réserves formulées par la Cour sur les comptes du régime
 
@@ -1682,7 +1645,6 @@ En revanche, elle n’a pas remis en cause le fait générateur des produits cor
 [^77]: 77 L’annexe 9 du PLFSS 2020 mentionnait que cette mesure visait à proposer des facilités de paiement et n’avait pas d’impact sur les produits de l’exercice 2019.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 De plus, les avenants signés aux conventions conclues en 2019 portent sur le même objet que ces dernières, dont ils reprennent les caractéristiques essentielles78. Ils n’exonèrent pas les entreprises du montant initialement dû et la décote de 3 % de ce dernier s’appuie sur les éléments de calcul et les droits acquis en 2019.
 
@@ -1719,7 +1681,6 @@ In fine, ces mouvements ont amélioré le solde de la branche vieillesse de 153 
 [^79]: 79 La LFSS 2019 a prévu que la branche vieillesse assume l’équilibre financier de la compensation des exonérations de cotisations de retraite complémentaire et que l’écriture de produit ou de charge nécessaire à l’équilibrage de la compensation des exonérations de contributions d’assurance-chômage soit répartie entre les branches maladie et vieillesse selon une clé fixée par un arrêté. 80 Contrairement à celui de l’Assemblée nationale, le régime de retraite du Sénat n’est pas intégré au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale. 81 Régimes gérés par la Caisse des dépôts et consignations, à l’exception de la CNRACL, ainsi que le régime de retraite de la Banque de France.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t219 pages=92 -->
 - **Titre** : Tableau n° 13 : synthèse des opinions exprimées par les auditeurs externes sur les états financiers de l’exercice 2019 des régimes obligatoires de base et du FSV82
@@ -1759,7 +1720,6 @@ Dans les branches maladie et AT-MP, les dispositifs de contrôle interne conserv
 [^83]: 83 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2019, mai 2020, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Dans un contexte marqué, pour la branche famille, par une forte hausse du nombre de foyers allocataires de la prime d’activité (+ 1,4 million en 2019) à la suite des mesures d’urgence économique et sociale de fin 2018, les erreurs qui affectent les prestations versées ont continué à s’accroître. Ainsi, les indus et rappels non détectés au bout de neuf mois par les dispositifs de contrôle interne ont atteint 5,7 Md€. Ils équivalent à un cinquième des montants versés pour la prime d’activité, et à un sixième des montants pour le RSA.
 
@@ -1800,7 +1760,6 @@ Le périmètre du tableau patrimonial est moins étendu que celui de la loi de f
 Le tableau patrimonial au 31 décembre 2019 présenté ci-après figure à l’annexe A visée à l’article 2 du projet de loi de financement de la sécurité sociale pour 2021 soumis à l’approbation du Parlement.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 ###### Tableau n° 14 : tableau patrimonial au 31 décembre 2019
 
@@ -1827,7 +1786,6 @@ En 2019, les capitaux propres se sont améliorés de 15,6 Md€ (après 11,6 Md�
 [^84]: 84 Ces derniers n’ont toutefois pas pour objet de compenser les résultats déficitaires des régimes et du FSV relatifs au même exercice. La Cades a pour mission d’amortir la dette sociale qui lui a été transférée. Son résultat mesure donc sa capacité à réduire son endettement propre. Créé pour concourir au financement à long terme des régimes de retraite de base, le FRR verse annuellement 2,1 Md€ à la Cades entre 2011 à 2024 en application de la loi de financement de la sécurité sociale pour 2011. La loi du 7 août 2020 relative à la dette sociale et à l’autonomie prévoit, au-delà de 2024, un versement annuel de 1,45 Md€ du FRR à la Cades, sans limitation de durée et donc implicitement jusqu’à l’extinction du fonds.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 L’endettement financier net de la sécurité sociale, qui correspond à la différence entre le passif85 et l’actif financiers86, atteint 74,6 Md€ au 31 décembre 2019. Pour la quatrième année consécutive, il se réduit (de 12,1 Md€ par rapport à fin 2018). Cette réduction recouvre :
 
@@ -1860,7 +1818,6 @@ En application du 2° du VIII de l’article LO. 111-3 du code de la sécurité 
 [^89]: 89 À la suite de la suppression de l’ex-régime social des indépendants au 1er janvier 2018, la CNDSSTI gère la protection sociale de base des travailleurs indépendants non agricoles pour le compte des branches maladie et vieillesse du régime général de sécurité sociale jusqu’au 31 décembre 2019. À compter du 1er janvier 2020, cette protection est assurée directement par les branches précitées du régime général, la CNDSSTI étant dissoute.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Elle formule néanmoins l’observation suivante :
 
@@ -1887,7 +1844,6 @@ AVIS DE LA COUR SUR LA COHÉRENCE DU TABLEAU PATRIMONIAL AU 31 DÉCEMBRE 2019
 [^94]: 94 Dont les missions ont, depuis lors, été confiées au conseil de normalisation des comptes publics (CNoCP).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 \5. comme les années précédentes, les titres de participation, inscrits initialement en immobilisations par les entités détentrices, sont reclassés en valeurs mobilières et titres de placement, pour un montant de 3,5 Md€95 (3,2 Md€ en 2018). Si ces actifs ne répondent pas strictement à la définition comptable des valeurs mobilières de placement96, ce reclassement permet de présenter l’ensemble des actifs financiers à une même rubrique (« Actif financier »).
 
@@ -1922,7 +1878,6 @@ La Cour formule, ainsi, la recommandation suivante :
 Comme les années précédentes, les faiblesses constatées dans les dispositifs de contrôle interne et les difficultés d’ordre comptable, relevées par la Cour dans les branches et l’activité du recouvrement du régime général et par les commissaires aux comptes pour certains des autres régimes entrant dans le champ des tableaux d’équilibre et du tableau patrimonial, continuent d’affecter la fiabilité des données comptables intégrées à ces documents.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 <!-- tableau id=p104-t226 pages=104 -->
 - **Titre** : Annexe - liste des régimes (hors régime général) intégrés au tableau d’équilibre de l’ensemble des régimes obligatoires de base de sécurité sociale, présentés par branche98
@@ -1982,7 +1937,6 @@ Ce bilan souligne les acquis, à préserver, d’une régulation financière (I)
 [^99]: 99 Cour des comptes, « L’objectif national de dépenses d’assurance maladie, une construction et une exécution fragiles », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ### I - La régulation des dépenses de santé par l’Ondam, des acquis à préserver
 
@@ -2019,7 +1973,6 @@ Le Parlement vote non seulement l’objectif de dépenses global, mais égalemen
 [^101]: 101 Créé juridiquement en 2012, le fonds n’a été doté qu’à partir de 2014. Cf. chapitre V « Les financements par dotation aux établissements de santé (Migac et Fir) : une simplification nécessaire » du présent rapport. 102 Cf. Cour des comptes, « Le virage ambulatoire du système de santé, de nouvelles transformations à engager, en ville comme à l’hôpital », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr. 103 Cf. chapitre IV « Les groupements hospitaliers de territoire : un bilan en demi-teinte, une réforme à poursuivre » du présent rapport. 104 Comparés par la part de l’hospitalisation dans la dépense courante de santé, sur 26 pays, seules la Grèce, la Pologne et l’Autriche présentent un poids de l’hospitalisation plus important que celui de la France (31,6 %), contre par exemple 27,5 % pour l’Allemagne ou 21,9 % pour la Suède.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t211 pages=112 -->
 - **Titre** : Tableau n° 15 : dépenses constatées par sous-objectif depuis 2010 (Md€)
@@ -2062,7 +2015,6 @@ En conséquence, la structure de l’Ondam s’est légèrement modifiée au cou
 En six ans, le taux de progression de l’Ondam a été ramené de 3 % en 2010 à 1,8 % en 2016. Ce ralentissement, dans un contexte financier dégradé, a été facilité par la décélération de l’inflation, ramenée en moyenne à 1,1 % entre 2010 et 2019, contre 1,7 % durant la décennie précédente.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 Alors même qu’avec des taux de progression beaucoup plus élevés, il n’avait jamais été respecté entre 1997 et 2009107, le niveau de l’Ondam fixé chaque année en loi de financement de la sécurité sociale n’a plus été dépassé en exécution entre 2010 et 2019. Durant cette période, le comité d’alerte sur l’évolution des dépenses d’assurance maladie, qui doit saisir les ministres de tout risque sérieux de dépassement de l’Ondam supérieur à 0,5 %108, n’a jamais eu l’occasion de le faire109. En 2020, le comité d’alerte n’a pas jugé utile, lors de son avis rendu le 30 mai, de notifier une alerte justifiant l’engagement de la procédure de mesures de redressement, puisqu’il avait été informé par un courrier des ministres chargés de la santé et des comptes publics en date du 20 mai de l’intention du Gouvernement de proposer à l’occasion de la prochaine loi de financement une rectification à la hausse de l’Ondam pour 2020 afin d’intégrer les dépenses supplémentaires dues à la crise sanitaire.
 
@@ -2087,7 +2039,6 @@ Par ailleurs, alors que jusqu’en 2013, les dépenses de soins de ville étaien
 [^110]: 110 Les deux sous-objectifs relatif au secteur médico-social, correspondant aux versements annuels faits par l’assurance maladie à la Caisse nationale de solidarité pour l’autonomie, ne sont pas, par construction, susceptibles d’être dépassés en fin d’exercice. 111 Les déficits des établissements publics de santé représentaient 875 M€ en 2017 et 660 M€ en 2018. Les résultats 2019 ne seront disponibles qu’à la fin 2020, en raison du report à septembre de la date de clôture de leurs comptes, motivée par la crise sanitaire.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ##### 3 - Un desserrement en fin de période
 
@@ -2118,7 +2069,6 @@ Source : Cour des comptes, données Insee
 DCS : dépense courante de santé. Source : OCDE
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 ##### 2 - Un haut niveau de prise en charge
 
@@ -2157,7 +2107,6 @@ L’évolution tendancielle des soins de ville est calculée en prolongeant la c
 [^115]: 115 Notamment, Cour des comptes, La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2016 et octobre 2018 ; La Sécurité sociale – la situation financière de la sécurité sociale en 2018, juin 2019 ; La Documentation française, disponibles sur www.ccomptes.fr.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 L’évolution tendancielle des soins hospitaliers n’est pas calculée comme celle des soins de ville par une approche statistique, en raison d’éléments exogènes116 difficilement prévisibles, qui ont un impact sur la progression annuelle. La méthode se fonde sur une estimation de la progression prévisionnelle des charges hospitalières, à laquelle sont ajoutées les mesures nouvelles, pour déboucher sur une évolution tendancielle de 4 % en 2018, puis 3,4 % en 2019.
 
@@ -2190,7 +2139,6 @@ Au total, il est difficile d’identifier la part des économies attendues effec
 L’Ondam est un agrégat de dépenses, qui est construit sur la base de données comptables, et non statistiques. Même s’il n’a pas une finalité comptable, il est essentiel que son suivi d’une année sur l’autre ne soit pas faussé par l’application de traitements comptables discutables, comme ceux que la Cour a pu avoir l’occasion de relever.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 C’est le cas notamment de mauvaises prises en compte de faits générateurs des dépenses et d’exercices de rattachement des dépenses et des recettes en atténuation de ces dernières. La Cour a ainsi constaté que les résultats 2019 de la branche maladie avaient été minorés à tort par l’absence de rattachement à cet exercice de produits à recevoir de remises versées par les laboratoires pharmaceutiques, ce qui a majoré à hauteur de 680 M€ le niveau de l’Ondam exécuté et augmente d’autant le déficit 2019 de la branche maladie, et à l’inverse rendra plus aisé le respect de l’objectif au titre des exercices suivants durant lesquels les remises auront effectivement été versées et seront donc déduites des dépenses.
 
@@ -2227,7 +2175,6 @@ La loi organique relative à la dette sociale et à l’autonomie du 7 août 202
 [^120]: 120 Article L. 314-3 du code de l’action sociale et des familles : « Le financement de celles des prestations des établissements et services mentionnés à l'article L. 314-3-1 qui sont à la charge des organismes de sécurité sociale est soumis à un objectif de dépenses. Cet objectif est fixé chaque année par arrêté des ministres chargés de la sécurité sociale, de l'action sociale, de l'économie et du budget […] ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 #### Une régulation variable selon les secteurs
 
@@ -2266,7 +2213,6 @@ Source : Cour des comptes d’après données CEPS et GERS, France métropolitai
 [^122]: 122 Cf. chapitre VI « La régulation des dépenses de dispositifs médicaux : des actions de maîtrise à accentuer » du présent rapport.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ##### 2 - Des degrés de régulation différents des secteurs de l’hospitalisation et des soins de ville.
 
@@ -2303,7 +2249,6 @@ Le rythme des négociations menées par l’assurance maladie avec les différen
 [^126]: 126 Les lettres sont utilisées pour calculer le tarif des prestations des libéraux, chaque acte étant affecté d’un coefficient qui, appliqué à la valeur de la lettre clé, détermine son tarif. Introduit par la loi de financement de la sécurité sociale pour 2000, le système des lettres clé flottantes consistait à faire fluctuer la valeur des lettres clé en fonction de l’évolution des remboursements. Sur fond de dissensions entre l’État et l’assurance maladie, il n’a pas pu fonctionner comme mode global de régulation et a été abrogé par la loi de financement pour 2003.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 Les revalorisations, accordées à l’occasion de la signature
 
@@ -2336,7 +2281,6 @@ L’annexe 1, en revanche, présente le programme de qualité et d’efficience 
 [^129]: 129 La révision du 23 juillet 2008 a introduit à l’article 34 de la Constitution une nouvelle catégorie de normes financières intitulées lois de programmation des finances publiques. 130 La partie II de cette annexe, intitulée « Ondam et besoins de santé publique », ne fournit pas une analyse des besoins, mais des informations sur la politique et les outils de financement de la politique de prévention. 131 Cf. PLFSS 2020, annexe 1 « Programme de qualité et d’efficience maladie ». 132 Objectif n° 1 : assurer un égal accès aux soins ; objectif n° 2 : développer la prévention ; objectif n° 3 : améliorer la qualité de la prise en charge par le système de soins ; objectif n° 4 : renforcer l’efficience du système de soins et développer la maîtrise médicalisée des dépenses ; objectif n° 5 : garantir la viabilité financière de la branche maladie.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Cette situation, où le champ du débat législatif annuel est circonscrit au vote de mesures financières et à la fixation des objectifs pour l’année suivante, polarise les débats sur le niveau de progression annuelle de l’Ondam, et non pas sur l’efficacité ou l’efficience des dépenses. Face à des tensions observées dans certains segments du système de santé, le niveau global des taux a ainsi été rehaussé en 2018 et 2019 de 0,2 point par rapport à celui fixé par la trajectoire des finances publiques 2018-2022, comme si aucune marge d’efficience n’était par ailleurs mobilisable.
 
@@ -2365,7 +2309,6 @@ Source : programme de qualité et d’efficience (PQE) assurance maladie 2020, p
 [^134]: 134 La prévention de la iatrogénie médicamenteuse, c’est-à-dire des effets indésirables liés à la prise de médicaments ou des interactions dangereuses entre médicaments, constitue un des enjeux majeurs de santé publique.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : taux global de chirurgie ambulatoire
 
@@ -2396,7 +2339,6 @@ Tout en maintenant un encadrement annuel, global et sectoriel, de la dépense pa
 [^136]: 136 Cour des comptes, Garantir l’avenir de l’assurance maladie, rapport public thématique, novembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 ###### Quelques thématiques de qualité et d’efficience des soins récemment documentées
 
@@ -2463,7 +2405,6 @@ La Cour formule ainsi les recommandations suivantes :
 \3. améliorer la qualité et la rigueur des évaluations des gains d’efficience figurant à l’annexe 7 des lois de financement de la sécurité sociale et constatés au titre du dernier exercice clos (ministère chargé des affaires sociales) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 \4. accroître la contribution des soins de ville à l’effort de régulation des dépenses de santé, en mettant en place un dispositif permettant de compenser un dépassement des objectifs (ministère chargé des affaires sociales, Cnam).
 
@@ -2494,7 +2435,6 @@ Les dépenses de prestations familiales (I) ont été stabilisées en euros cour
 [^139]: 139 Définies par l’article L. 511-1 du code de la sécurité sociale. 140 Outre les prestations légales, les aides publiques versées par la branche famille comprennent également les prestations d’action sociale (cf. chapitre VIII du présent rapport), les aides au logement et les minima sociaux, dont le barème tient compte de la taille de la famille. L’État verse également un supplément familial de traitement aux fonctionnaires et des bourses scolaires. Enfin, des allègements d’impôt sur le revenu sont consentis aux familles. Cf. Cour des comptes, « Les aides publiques aux familles », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 ### I - Les prestations familiales : des dépenses stabilisées, une redistribution accrue
 
@@ -2532,7 +2472,6 @@ La part des dépenses de prestations familiales au sein de l’ensemble des pres
 [^141]: 141 Les Caf versent également, parmi les prestations légales, des aides au logement (16,9 M€ en 2018) et des minima sociaux pour compte de tiers, c’est-à-dire de l’État et des départements (26,9 Md€ en 2018). Les aides d’action sociale (5,5 Md€ en 2018, cf. chapitre VIII) ne font pas partie des prestations légales. Source : programmes de qualité et d’efficience annexés aux projets de loi de financement de la sécurité sociale et comptes combinés de la branche famille.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Alors qu’il constituait la mission historique de la branche famille, le service des prestations familiales représente en 2019 moins de la moitié des prestations légales servies par la branche.
 
@@ -2567,7 +2506,6 @@ Le montant de la sous-indexation de la BMAF par rapport à l’inflation depuis 
 [^143]: 143 Données Insee et états financiers combinés de la branche famille, calculs Cour des comptes. 144 Insee Première n° 1789, calculs Cour des comptes (données 2019 provisoires). 145 Données Insee, calculs Cour des comptes. 146 La BMAF sert de base de calcul à toutes les prestations familiales, qui sont exprimées en pourcentage de celle-ci. Elle est réévaluée au 1er avril depuis 2012. 147 Indice des prix à la consommation hors tabac. 148 Soit un écart de 2,6 % au total au bout de 4 ans, appliqué à un montant de prestations annuelles de 31,3 Md€.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 #### Une baisse des prestations liées à la petite enfance et un effort en faveur des familles les moins aisées
 
@@ -2610,7 +2548,6 @@ En deuxième lieu, les dépenses d’allocation de base et de prime à la naissa
 [^151]: 151 Avant 2015, elle était versée au septième mois de grossesse. 152 Cnaf, « Bilan de la Prepare », E-ssentiel n° 183 (2018).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 L’allocation de base de la prestation d’accueil du jeune enfant (Paje), qui était jusqu’alors servie à un taux unique, a été scindée en un taux plein et un taux partiel de 50 % à compter du 1er avril 2014, et son montant a été gelé153. Il a ensuite été abaissé de 8,5 % pour les enfants nés à compter du 1er avril 2018 à 169,02 euros mensuels pour le taux plein (contre 184,62 euros jusqu’alors), et à 84,51 euros (contre 92,31 euros) pour le taux partiel. Pour un enfant à charge, le plafond de ressources a été abaissé de 30 027 euros en 2017 à 26 923 euros en 2020 pour le taux plein et de 35 872 euros à 32 165 euros pour le taux partiel pour les enfants nés à compter du 1er avril 2018. Près de 160 000 familles, soit 10 % des bénéficiaires potentiels avant réforme, ont ainsi perdu le bénéfice de cette prestation ou sont passées du taux plein au taux partiel du fait de cette modification des conditions de ressources.
 
@@ -2641,7 +2578,6 @@ L’allocation de soutien familial (ASF – 1,8 Md€)158 s’adresse aux person
 [^155]: 155 Elles sont versées à toutes les familles ayant au moins deux enfants (un seul dans les départements et régions d’outre-mer ) de moins de 20 ans à charge. Le montant mensuel des allocations familiales à taux plein est de 131,95 euros pour deux enfants et de 301 euros pour trois enfants depuis le 1er avril 2020. 156 171,74 euros par mois au 1er avril 2020 et 257,63 euros pour le complément familial majoré. 157 Au 1er avril 2020 : 369,95 euros par enfant de 6 à 10 ans, 390,35 euros par enfant de 11 à 14 ans, 403,88 euros par enfant de 15 à 18 ans. 158 115,99 euros par mois par enfant au 1er avril 2020 pour un enfant élevé par un seul parent. 159 132,61 euros par mois au 1er avril 2020. À ce montant de base s’ajoutent des compléments fonction du degré de handicap dont le montant peut aller jusqu’à 1125,29 euros par mois.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 ##### 3 - Un ciblage accru sur les familles à faible revenu
 
@@ -2676,7 +2612,6 @@ Les différentes mesures prises depuis 2013 (concernant les prestations familial
 [^163]: 163 Soit une dépense supplémentaire estimée à 340 M€ par an à l’issue de sa montée en charge. 164 Voir circulaires DSS/SD2B/2013/11 du 19/03/2013 et DSS/SD2B/2018/81. 165 LFSS 2017. 166 Cour des comptes, « Les aides publiques aux familles », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, septembre 2017, La Documentation française, disponible sur www.ccomptes.fr. 167 Comprenant les prestations familiales ainsi que les majorations familiales des minima sociaux et le quotient familial.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 ### II - Les réformes des retraites depuis 1993 : un frein à la hausse des dépenses, des efforts inégalement répartis
 
@@ -2727,7 +2662,6 @@ En 2018, les dépenses de retraite s’élevaient à 13,8 % du PIB (324,9 Md€)
 [^169]: 169 Conseil d’orientation des retraites, Perspectives des retraites en France à l’horizon 2030, novembre 2019. Ensemble des dépenses de retraite obligatoire de base et complémentaire, y compris les dépenses de gestion et d’action sociale, et hors notamment les dépenses au titre du minimum vieillesse ou allocation de solidarité aux personnes âgées (Aspa) qui représentaient 3,2 Md€ en 2018 (voir le chapitre VII sur les minima de pension de retraite).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : dépenses de retraite rapportées au PIB avec et sans les réformes des retraites de base depuis 1993
 
@@ -2756,7 +2690,6 @@ Source : données OCDE
 Les dépenses publiques de retraite rapportées au PIB ne sont cependant pas directement comparables entre les pays. Outre les différences de situation démographique, la nature même des dépenses publiques de retraite peut différer selon les pays : les retraites publiques constituent un socle minimal de droits dans certains pays (comme au Royaume-Uni et aux Pays-Bas où elles sont complétées par des retraites privées professionnelles ou individuelles) – leur montant en part de PIB y est plus faible – alors que, pour d’autres, elles sont élevées car elles constituent la quasi-totalité des revenus des plus de 65 ans (à l’image de l’Italie et de la France où les retraites publiques comprennent les retraites professionnelles obligatoires Agirc-Arrco).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 L’indexation sur les prix rend les dépenses de retraite rapportées au PIB sensibles au rythme de croissance de l’économie : plus la croissance est forte et plus les salaires augmentent par rapport aux prix, ce qui contribue à freiner les dépenses de retraite en part de PIB. Les dépenses de retraite en part de PIB en 2040 se situeraient entre 13,1 et 14,1 % selon les scénarios de croissance retenus par le Cor dans ses projections de juin 2019.
 
@@ -2787,7 +2720,6 @@ La plupart des pays européens, le Japon et le Canada ont, depuis le début des 
 [^175]: 175 T. Debrand, A.-G. Privat, L’impact des réformes de 1993 et de 2003 sur les retraites : une analyse à l’aide du modèle de microsimulation Artemis, Ined/Cnav, 2005. 176 H. Martin, Impact des réformes de 2010 à 2015 sur les masses financières des régimes de retraite, Drees, décembre 2016. 177 Hors les pensions de réversion versées aux personnes veuves. 178 Rapport sur les pensions de retraite de la fonction publique (« Jaune pensions »), annexé au projet de loi de finances pour 2020. 179 Rapport sur les pensions de retraite de la fonction publique (« Jaune pensions »), annexé au projet de loi de finances pour 2011. 180 Cor, Panorama des systèmes de retraite en France et à l'étranger, octobre 2016.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Augmenter les âges de la retraite. Différentes mesures ont été
 
@@ -2824,7 +2756,6 @@ Selon la Drees185, le recul des âges légaux de la retraite (âge minimum et â
 [^182]: 182 Par exemple pour la réforme de 2014, C. Duc, « Analyse de l’impact sur les affiliés des différentes réformes menées depuis 2010 », Drees, décembre 2016. 183 T. Debrand et A.-G.Privat, Ined/Cnav, 2005, op. cit. 184 H. Martin, Drees, décembre 2016, op. cit. 185 H. Martin, Drees, décembre 2016, op. cit.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 12,2 Md€ à horizon 2040, soit alors du même ordre que l’allongement de la durée d’assurance. Le recul des âges légaux de la retraite contribuerait ainsi aux économies de dépenses liées à toutes les réformes depuis 2010 à hauteur de 80 % en 2020, mais seulement un tiers en 2040.
 
@@ -2857,7 +2788,6 @@ Source : H. Martin, « Impact des réformes de 2010 à 2015 sur les masses finan
 [^190]: 190 P. Aubert et C. Duc, « Les conséquences des profils individuels des revenus d’activité au long de la carrière sur le niveau des pensions de retraite », Économie et Statistique n° 441–442, Insee, 2011.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 ###### Les baisses de rendement des régimes complémentaires
 
@@ -2888,7 +2818,6 @@ En moyenne, de 2013 à 2015, près d’une personne sur trois autour de 60 ans n
 [^195]: 195 Décret du 2 juillet 2012. 196 L’allongement de la durée d’assurance réduit en outre le nombre des personnes éligibles au dispositif. 197 Programme de qualité et d’efficience retraite, annexe au PLFSS 2020. 198 « Partir plus tôt à la retraite : des dispositifs nombreux et inégalement justifiés, une redéfinition nécessaire », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Cette mesure a accru les dépenses d’invalidité, d’autant que, dans la plupart des régimes, les pensions d’invalidité sont transformées en pensions de retraite à l’âge minimum légal. Selon la Drees199, entre 125 000 et 150 000 personnes supplémentaires par an bénéficieraient à partir de 2017 d’une pension d’invalidité entre 60 et 62 ans (8 % de cette classe d’âge), occasionnant un surcoût de 1,2 à 1,5 Md€ par an. Parallèlement, environ 80 000 personnes supplémentaires (5 % de la classe d’âge) seraient allocataires de l’un des trois principaux minima sociaux (revenu de solidarité active socle, allocation de solidarité spécifique et allocation adulte handicapé), pour un supplément d’allocations de l’ordre de 600 M€ par an, réévalué par la Cour200, sur la classe d’âge 60-64 ans, à 710 M€.
 
@@ -2925,7 +2854,6 @@ La réforme de 2003 visait à stabiliser jusqu’en 2020 le ratio entre durée d
 [^204]: 204 Direction générale du Trésor, document n° 7 de la séance du Cor du 19 octobre 2016. 205 Les analyses suivantes sont reprises notamment des dossiers de la Drees n° 9, décembre 2016, « Quel effet des réformes en matière d’équité entre les générations ? », et du rapport annuel du Cor de juin 2019. 206 Voir Y. Dubois et A. Marino, « Le taux de rendement interne du système de retraite français : quelle redistribution au sein d’une génération et quelle évolution entre générations ? », Économie et Statistique n° 481-482, Insee, 2015.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 Les évolutions au fil des générations de la durée de retraite (différence entre l’espérance de vie de chaque génération et son âge moyen de départ à la retraite) rapportée à la durée de vie (ou espérance de vie) permettent d’apprécier cette notion d’équité introduite en 2003.
 
@@ -2968,7 +2896,6 @@ Le montant moyen des pensions rapporté au revenu moyen d’activité, ou taux d
 [^207]: 207 L’effet négatif lié aux entrées plus tardives dans l’emploi et à la précarisation des carrières l’emportant sur l’effet positif des réformes. 208 Ici, rapport entre la moyenne des pensions (rapportées au salaire moyen par tête ou SMPT), perçues sur l’ensemble de la durée de retraite, à la moyenne des revenus d’activité (rapportés au SMPT), perçus sur l’ensemble de la carrière.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Les plus jeunes générations seraient ainsi désavantagées à l’aune de cet indicateur, en raison surtout des effets de la réforme de 1993. Les réformes ultérieures auraient des effets contrastés. Le prolongement des carrières pour certains assurés leur permet d’accumuler davantage de droits à retraite, ce qui tend in fine à augmenter le taux de remplacement. À l’inverse, le dispositif des carrières longues, en permettant des départs anticipés et donc un allongement de la durée de retraite, les derniers accords Agirc-Arrco ou encore le décalage de la date de revalorisation des pensions contribuent à diminuer le taux de remplacement moyen.
 
@@ -3013,7 +2940,6 @@ Si le dispositif des carrières longues, créé en 2003, est ouvert à tous et c
 [^211]: 211 Cour des comptes, Les régimes spéciaux de retraite de la RATP, de la SNCF et des industries électriques et gazières, communication à la commission des affaires sociales de l’Assemblée nationale, 16 juillet 2019, disponible sur www.ccomptes.fr. 212 Le gel du point d’indice dans la fonction publique ou la hausse de la part des primes dans la rémunération des fonctionnaires se traduisent alors par de moindres dépenses de retraite. 213 Cour des comptes, « Partir plus tôt à la retraite : des dispositifs nombreux et inégalement justifiés, une redéfinition nécessaire », in La sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 Selon la Drees215, l’application des règles de retraite des salariés du secteur privé aux fonctionnaires nés en 1958216 aurait des effets marqués sur l’âge de départ à la retraite : 62 % pourraient bénéficier du taux plein au même âge, 27 % plus tard (les catégories actives) et 11 % plus tôt (surtout des femmes bénéficiant de majorations de durée d’assurance pour enfants). L’impact sur le montant des pensions serait faible en moyenne mais variable selon les assurés. Sous l’hypothèse de salaires nets inchangés lors du passage aux règles du secteur privé (avec le taux de cotisation moyen Agirc-Arrco), la pension moyenne des fonctionnaires diminuerait de 0,5 %, mais 52 % verraient leur pension tous régimes cumulée sur le cycle de vie augmenter, notamment parmi ceux dont la part des primes dans la rémunération est importante, et 48 % la verraient diminuer.
 
@@ -3044,7 +2970,6 @@ Bien que les femmes aient plus souvent de faibles salaires que les hommes, les r
 [^218]: 218 Les salaires de début de carrière étant moins valorisés que ceux de fin de carrière du fait de l’écart entre l’évolution des salaires et celle des prix. 219 I. Bridenne et C. Brossard, « Les effets de la réforme de 1993 sur les pensions versées par le régime général », Retraite et société n° 54, Cnav, 2008. 220 C. Duc, H. Martin et J. Tréguier, « Les réformes des retraites menées entre 2010 et 2015 : effets sur la situation des assurés, les dépenses des régimes et l’équité », Études et Résultats n° 985, Drees, décembre 2016. 221 Il est passé, pour les pensions de droits directs hors majorations pour trois enfants, de 55 % en 2005 à 62 % en 2017 pour les résidents en France. En tenant compte de tous les droits directs et de la réversion, il est passé de 70 % en 2005 à 75 % en 2017, et devrait continuer d’augmenter pour atteindre 80 % vers 2025 et se stabiliser à près de 90 % à partir de 2040.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ###### Graphique n° 21 : effets pour la génération 1980 des principales mesures des réformes des retraites de 2010 à 2015 sur la durée moyenne de la retraite, la pension moyenne relative et la pension moyenne cumulée sur le cycle de vie
 
@@ -3071,7 +2996,6 @@ Les réformes menées en France depuis 1993 dans le domaine de la retraite ont c
 [^222]: 222 C. Duc, H. Martin et J. Tréguier, « Les réformes des retraites menées entre 2010 et 2015 : effets sur la situation des assurés, les dépenses des régimes et l’équité », Études et Résultats n° 985, Drees, décembre 2016.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 La maîtrise des dépenses de retraite a toutefois conduit à des transferts de charge vers d’autres prestations sociales (chômage, invalidité, minima sociaux), atténuant les économies sur les dépenses publiques.
 
@@ -3106,7 +3030,6 @@ La loi du 26 janvier 2016 relative à la modernisation de notre système de sant
 [^223]: 223 Cf. Cour des comptes, « Les coopérations hospitalières », in La sécurité sociale, septembre 2011, La Documentation française, disponible sur www.ccomptes.fr ; et plus récemment dans l’étude d’impact préalable à la loi du 26 janvier 2016 (p. 97) : seules 116 fusions d’établissements avaient été réalisées entre 1995 et 2012 et 39 communautés hospitalières de territoire étaient recensées en 2013. De même, parmi les 600 groupements de coopérations sanitaires, seule une vingtaine était porteurs d’autorisations de soins aboutissant à des coopérations structurantes. 224 Article 107 de la loi n° 2016-41 du 26 janvier 2016 de modernisation de notre système de santé.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Par une enquête de terrain auprès d’établissements et l’analyse inédite de la totalité des projets médicaux partagés des GHT225, la Cour a cherché à vérifier la capacité des GHT à répondre à ces objectifs. Les résultats de l’enquête font apparaître les difficultés des GHT à atteindre les objectifs assignés par la loi, dessinant ainsi un bilan en demi-teinte de ces regroupements, dont les causes sont exogènes aux GHT (I). Sans une modification substantielle de son cadre juridique, cette réforme restera largement empêchée (II).
 
@@ -3137,7 +3060,6 @@ Source : Cour des comptes d’après les données Diamant, pour les 135 GHT déf
 [^226]: 226 De plus, la moitié des GHT comprennent un établissement ou service médico-social public, et la moitié comprennent un établissement public de santé mentale. 227 C’est-à-dire les établissements, personnes morales, assurant une activité de médecine et/ou de chirurgie et/ou d’obstétrique (MCO) et en excluant les établissements assurant exclusivement une activité de soins de suite et de réadaptation (SSR) et/ou de soins de longue durée (SLD). Ce décompte ne tient pas compte des GHT à orientation psychiatrique. Données actualisées au 1er janvier 2020.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 En termes de capacité d’hospitalisation, 66 GHT disposent de moins de 1 000 lits et places228. En ne prenant en compte que les seules activités de médecine, chirurgie et obstétrique, 32 GHT disposent de moins de 500 lits et places et réalisent moins de 50 000 séjours par an, alors que 15 GHT ont plus de 2 000 lits et places pour une activité de plus de 130 000 séjours par an. Ainsi, l’activité réunie des 10 GHT de plus petite taille représente moins de 40 % de l’activité totale d’un GHT comme celui des Bouches-du-Rhône.
 
@@ -3184,7 +3106,6 @@ Ainsi, pour ce qui concerne la prise en charge des pathologies graves et urgente
 [^232]: 232 Typologie comprenant, en complément des activités MCO et de psychiatrie, les soins de suite et de réadaptation (SSR), les soins de longue durée pratiqués dans des unités dédiées (USLD) et l’hospitalisation à domicile (HAD). 233 On compte chaque année en France en moyenne 150 000 AVC et 80 000 infarctus du myocarde. Environ 10 % des victimes décèdent dans l’heure qui suit et le taux de mortalité à un an est de 15 % (source : Inserm).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 <!-- tableau id=p182-t327 pages=182 -->
 - **Titre** : Tableau n° 17 : UNV et cardiologie interventionnelle dans les GHT
@@ -3221,7 +3142,6 @@ De plus, d’ici à 2040, certains territoires seront confrontés à une forte h
 [^238]: 238 Ce décompte ne tient pas compte des GHT situés en Ile-de-France, des 2 GHT psychiatriques, des 6 GHT fusionnés et des GHT situés dans des métropoles (par exemple : GHT Rhône-Centre, GHT de la Vienne). 239 Il s’agit du nombre de décès au cours de l'année d'individus âgés de moins de 65 ans, sur la population totale des moins de 65 ans (données Insee). 240 C’est particulièrement le cas pour les GHT de Centre-Bretagne, Rance-Émeraude, Centre-Manche, Cotentin, Douaisis, Artois-Ternois, Nord-Yonne, les trois GHT de l’Oise, le GHT Ouest-Hérault ou le GHT Moselle-Est. 241 Dans l’ordre de criticité croissante de l’indicateur d’évolution de la densité médicale entre 2007 et 2016 : l’Ain, l’Eure, la Mayenne, la Seine-et-Marne, la Dordogne, le Gers, la Creuse, le Cher, l’Indre et l’Yonne (source : Ordre national des médecins, Atlas de la démographie médicale pour 2016). 242 M. Chassang et A. Gautier, Les maladies chroniques, avis du Conseil économique, social et environnemental, juin 2019.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Poitou-Charentes et Picardie. À l’inverse, en Ile-de-France ainsi que dans les ex-régions Nord-Pas-de-Calais et Rhône-Alpes, territoires où la proportion des moins de 39 ans est d’ores et déjà la plus forte, la densité en médecins spécialistes progressera fortement, alors que l’augmentation de l’âge moyen des habitants sera faible. C’est donc dans les territoires les plus jeunes et les moins exposés à l’évolution des maladies chroniques que la démographie médicale en spécialistes va le plus progresser entre 2020 et 2040. Si la création des GHT ne peut résoudre à elle seule les problèmes de démographie médicale, laisser perdurer des groupements de taille réduite, non adossés à un centre hospitalier important, notamment en Lorraine, en Poitou-Charentes ou en Picardie, ne permettra pas de préparer activement le phénomène de transition épidémiologique243 que représentent les maladies chroniques. Ces GHT resteront exposés à des difficultés durables en termes de recrutement médical et de maintien des activités de proximité et de référence.
 
@@ -3246,7 +3166,6 @@ Sur le plan médicotechnique, rares sont les initiatives visant à rassembler de
 [^245]: 245 L’analyse des modes de collaboration mis en œuvre au sein des GHT a nécessité la définition d’une méthodologie spécifique par la Cour, en l’absence d’outil préexistant. La méthode retenue a consisté à analyser les 1 902 filières de soins (soit 1 560 filières cliniques et 342 filières médico-techniques) identifiées dans 129 PMP, en affectant à chaque filière un modèle-type de collaboration. 246 Fusion d’équipes ou d’établissement, pôles inter-établissements, regroupement d’activités. 247 Les pôles inter-établissements constituent l’outil de coopération le plus intégratif à la disposition des GHT. Ils visent à la mise en œuvre du PMP par la création d’un pôle transversal réunissant les ressources et les activités d’unités fonctionnelles ne relevant pas des mêmes établissements. Le chef de pôle a autorité fonctionnelle sur les équipes médicales, soignantes, administratives et d'encadrement du pôle inter-établissements. Il organise le fonctionnement du pôle et l'affectation des ressources humaines en fonction des nécessités et des lieux de réalisation de l’activité.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 Dans la plupart des cas, les causes de cet attentisme sont externes aux GHT et ont à la fois une dimension juridique, financière, technique et statutaire. Le manque de ressources médicales constitue un facteur de blocage omniprésent.
 
@@ -3279,7 +3198,6 @@ En termes d’orientations stratégiques, les GHT ont souvent tenté d’apporte
 [^249]: 249 Comité interministériel de la performance et de la modernisation de l’offre de soins hospitaliers. 250 GHT Nord-Ardennes, Sud-Bretagne, Nord-Essonne, 77 Nord, Haute-Saône et Paris-psychiatrie neurosciences. 251 Les GHT Rance-Émeraude et GHT de la Vienne.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Du fait de ces orientations, la création des GHT n’a pas conduit à une plus forte mutualisation des plateaux techniques les plus coûteux. Ainsi en 2014, l’hospitalisation publique comptait 3 338 salles d’interventions chirurgicales réparties au sein de 454 sites hospitaliers254. Entre 2014 et 2018, le nombre de salles a diminué de 0,7 % par an et le nombre de sites hospitaliers détenteur d’un bloc opératoire a diminué 1,2 % par an. Cependant, en incluant l’activité d’obstétrique, le nombre d’établissements publics disposant d’un bloc opératoire n’a pas varié ainsi que le nombre d’établissements publics disposant d’une unique salle d’intervention chirurgicale (26 établissements)255.
 
@@ -3316,7 +3234,6 @@ Compte tenu de la complexité de la gouvernance des GHT et des lourdeurs entraî
 [^256]: 256 Anglicisme désignant l’éventail des cas médicaux et chirurgicaux traités par un établissement de santé. 257 Ces évolutions concernent uniquement les activités hospitalières retracées dans le PMSI (hors actes et consultations externes). 258 Constat fondé sur l’étude des transports de patients hospitalisés entre établissements de santé. 259 Cette simplification est cependant soumise à des textes d’application qui sont en préparation depuis la fin de l’année 2019. 260 La direction commune constitue, sur le plan juridique, un mécanisme statutaire qui permet de confier à un directeur la responsabilité et la conduite de l’ensemble des établissements sanitaires du GHT.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 Les directions communes, source d’efficience dans la gestion administrative, permettent en effet de mieux valoriser le rôle des GHT auprès des élus et de favoriser la prise de décisions intégratives, cohérentes et compatibles avec les objectifs de la réforme261. Cette voie doit être encouragée.
 
@@ -3345,7 +3262,6 @@ Certains GHT sont allés au-delà, en apportant une aide ciblée aux équipes ho
 [^264]: 264 L’article 35 de la loi du 24 juillet 2019 érige le principe de la responsabilité territoriale vis-à-vis de la population partagée avec professions libérales, rassemblées au sein des communautés professionnelles territoriales de santé (CPTS). 265 Amorcé au début des années 2000, le développement de chaînes d’hôpitaux en Allemagne a conduit à de nombreuses fusions et acquisitions d’hôpitaux. Ces chaînes présentent pour caractéristique commune une unité managériale qui définit la gouvernance, les normes, protocoles et procédures, et gère souvent les fonctions centralisées (approvisionnement, logistique, back-office). En revanche, chaque site du groupe est administré par une équipe locale avec délégation de décision dans les conditions définies par le conseil d’administration du siège.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 Enfin, quelques GHT ont pu déployer une réponse territoriale plus
 
@@ -3380,7 +3296,6 @@ L’épidémie de covid-19 ne saurait masquer le phénomène de transition épid
 [^266]: 266 Dans son rapport relatif à l’offre de soins des CHU, la Cour avait déjà formulé une recommandation en ce sens (Cour des comptes, Le rôle des CHU dans l’offre de soins, communication à la commission des affaires sociales du Sénat, novembre 2018, disponible sur www.ccomptes.fr).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 Les expériences internationales, notamment en Amérique du Nord, montrent l’intérêt d’un accompagnement volontariste du patient, qui nécessite non le recours à des plateaux techniques spécialisés en proximité, mais un fort niveau d’expertise médicale spécialisée (par exemple : cardiologues, endocrinologues, neurologues) au plus près des patients. Ainsi, dans le cadre du programme Medicare, a été développé aux États-Unis un modèle de soins conçu pour cibler les patients à haut risque en termes de maladies chroniques grâce à une coordination des soins ciblée, une éducation thérapeutique des patients et une gestion proactive de la maladie267.
 
@@ -3441,7 +3356,6 @@ Pour remédier aux défauts de ces financements (I), la Cour propose leur remise
 [^269]: 269 Néanmoins, il n’a pas toujours été possible d’isoler les Merri dans l’exploitation des données. 270 Cour des comptes, Le rôle des CHU dans l’enseignement supérieur et la recherche médicale, communication à la commission des affaires sociales du Sénat, décembre 2017, disponible sur www.ccomptes.fr.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 ### I - Un système de financement devenu illisible
 
@@ -3480,7 +3394,6 @@ Comme la dotation Migac, le Fir est réparti entre régions par arrêtés.
 Il regroupe essentiellement des crédits de l’assurance-maladie, constituant à eux seuls un des cinq sous-objectif de l’Ondam, et, de manière plus marginale, de l’État et de la caisse nationale de solidarité pour l’autonomie ainsi que des crédits issus de divers fonds préexistants (fonds national de prévention, d’éducation et d’information sanitaire, fonds de lutte contre le tabac).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 ###### Les cinq missions éligibles à des financements du Fir273
 
@@ -3525,7 +3438,6 @@ L’analyse détaillée des aides à la contractualisation montre par ailleurs q
 [^274]: 274 Notamment celles finançant la permanence des soins, les équipes de liaison en addictologie, les équipes mobiles de gériatrie. 275 Circulaire n° DGOS/R5/2011/315 du 1er août 2011 relative au guide de délégation des dotations finançant les aides à la contractualisation. 276 Données de l’applicatif « harmonisation et partage d’information » (Hapi). L’applicatif Hapi permet de disposer d’une information détaillée sur les montants notifiés au titre des Migac et du Fir pour la période 2014-2018 (bénéficiaires, enveloppes, modes de délégation, missions, régions, montants notifiés, total des aides à la contractualisation, y compris celles définies nationalement, etc.).
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 #### Une gestion des dotations devenue très complexe
 
@@ -3556,7 +3468,6 @@ Les autres financements Mig non modélisés sont calculés le plus souvent sur d
 [^282]: 282 Les explications figurant sur les fiches Mig mises en ligne sur le site internet du ministère de la santé sont souvent trop succinctes pour expliciter les modèles sous-jacents. 283 Comme des durées moyennes de séjour (DMS) plus longues. 284 Dont la part des patients en situation de soins urgents (SU), bénéficiaires de l’aide médicale d’État (AME), de la couverture maladie universelle complémentaire (CMUC) ou d’une aide au paiement d’une assurance complémentaire de santé (ACS) dans la patientèle totale. 285 Leur évaluation a été entreprise par un groupe de travail créé en octobre 2016. 286 La dotation Migac précarité versée aux Hospices civils de Lyon a été inférieure de plus de 900 000 euros à la dotation modélisée en 2016. 287 S’agissant de la Mig « Équipes hospitalières de liaison en addictologie » (EHLSA), le guide de contractualisation indiquait que le coût moyen de fonctionnement d’une équipe s’élevait à 390 000 euros sans que ce calcul constitue une modélisation de la mission. Les vérifications faites par la Cour sur un panel d’établissements montrent pour 2018 qu’aucun d’entre eux n’a reçu une telle somme (à peine plus de 40 000 euros pour le CH de Versailles par exemple).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 Enfin, en l’absence de modalités de calcul établies sur des bases incontestables, les montants des dotations peuvent parfois être ajustés pour répondre aux besoins financiers d’établissements ou à des sollicitations locales.
 
@@ -3606,7 +3517,6 @@ Au sein du Fir, les associations représentent en 2019 près de 29 % des attribu
 Des disparités importantes sont enfin observables selon les territoires tant pour les crédits récurrents que pour les crédits non reconductibles d’une année sur l’autre.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ###### Carte n° 1 : montant par habitant 2014-2019 des dotations régionales Migac et Fir, hors crédits non reconductibles (en €)
 
@@ -3635,7 +3545,6 @@ Lorsque la situation financière d’un établissement ne laisse pas d’autre c
 [^290]: 290 Dont 258 M€ de dotation complémentaire versée au titre de 2018 au printemps 2019. 291 La même analyse pourrait être conduite s’agissant d’autres dotations, comme les dotations annuelles de financement destinées à la psychiatrie ou aux soins de suite. À titre d’illustration, le CHU de la Martinique a bénéficié de près de 125 M€ de crédits non reconductibles entre 2016 et 2018 au titre de la dotation annuelle de financement pour la psychiatrie.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 Si de nombreux critères sont pris en compte pour sélectionner les établissements soutenus (soldes intermédiaires de gestion, indicateurs financiers, plans prévisionnels de trésorerie, etc.), le montant des aides versées n’est pas normé et se fait sans lien direct avec le Comité pour la performance et la modernisation de l’offre de soins (Copermo), dont le rôle est pourtant souvent cité dans les plans de retour à l’équilibre.
 
@@ -3674,7 +3583,6 @@ Il paraîtrait plus justifié de réserver l’utilisation de la dotation Migac 
 [^292]: 292 Dans ce mode de délégation, il est fait masse des crédits délégués les années précédentes, sans distinction entre les missions, à charge pour les ARS d’en déterminer les critères d’allocation. 293 Par exemple la Mig I04 « Les équipes de cancérologie pédiatrique ».
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Outre une extension des marges de manœuvre des ARS, cette meilleure articulation avec le niveau régional aurait pour effet de simplifier drastiquement l’allocation des ressources au niveau national.
 
@@ -3729,7 +3637,6 @@ Pour accompagner certains de leurs projets d’investissement, les établissemen
 [^296]: 296 Auxquels il convient d’ajouter par ailleurs les fonds délégués dans le cadre du FMESPP (fonds de modernisation des établissements de santé publics et privés), soit 230 M€ en 2018.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 Or, le suivi par les ARS des investissements réalisés par les établissements de santé est très insuffisant. Celles-ci reconnaissent d’ailleurs que certaines aides peuvent financer des opérations dont le dimensionnement a été réduit sans que l’aide ait été ajustée au montant actualisé, ou des équipements totalement amortis, voire des immobilisations vendues ou encore des investissements finalement non encore réalisés. Très souvent, les pièces justificatives se limitent à un simple arrêté de notification fixant le montant de la dotation ou un courrier signé du ministre, sans état des immobilisations ni contrats d’emprunts297.
 
@@ -3772,7 +3679,6 @@ Ces constats tendent à confirmer la persistance de certaines pratiques pouvant 
 [^299]: 299 Exemples : le financement sur le Fir, en 2016, du surcoût lié à l’intégration au sein d’un CHU des personnels issus d’établissements de santé privés non lucratifs, à hauteur de 900 000 euros, alors que le volume de l’enveloppe n’a été justifié par aucun décompte ou relevé relatif au nombre et à la qualification des personnels intégrés ; une ARS ne dispose pas des factures des équipements achetés par un CHU, via une subvention du Fir en 2018 de 1,2 M€, dans le cadre d’un appel à projet régional ; une autre n’a pu justifier le versement sur le Fir, en 2017, de 450 000 euros à un établissement en vue de l’acquisition de logiciels de dépenses-recettes-paye. 300 Cour de discipline budgétaire et financière, arrêt du 23 avril 2019, Agence régionale de santé Nouvelle-Aquitaine, n° 233-808.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 #### Améliorer la transparence des financements
 
@@ -3809,7 +3715,6 @@ La Cour note également que, depuis 2012, il n’existe plus de rapport spécifi
 [^302]: 302 Article L. 162-22-19 du code de la sécurité sociale.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -3850,7 +3755,6 @@ Malgré un léger ralentissement de la dépense, sa croissance reste nettement s
 [^303]: 303 Cf. Cour des comptes, « Les dispositifs médicaux : une dépense non maîtrisée », in Rapport sur l’application des lois de financement de la sécurité sociale, septembre 2014, La Documentation française, disponible sur www.ccomptes.fr. 304 Cour des comptes, L’Agence nationale de sécurité des médicaments et des produits de santé (ANSM), communication à la commission des affaires sociales du Sénat, novembre 2019, disponible sur www.ccomptes.fr.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 ###### Avertissement : l’impact de la pandémie de covid-19
 
@@ -3885,7 +3789,6 @@ Dans les établissements de santé, les dispositifs médicaux, y compris les éq
 [^307]: 307 Toutefois, il n’existe pas de détail sur une partie de la dépense (près de 750 M€ de remboursements ne sont pas repris dans le système national de données de santé). 308 Glucomètres, capteurs de glucose implantés, pompes à insuline externes, seringues, etc. 309 Il peut s’agir d’équipements lourds (scanners, imagerie à résonance magnétique – IRM), de logiciels à fin diagnostique ou thérapeutique, etc.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 Les établissements sociaux et médico-sociaux jouissent de la même liberté de négociation. Pour les établissements d’hébergement pour personnes âgées dépendantes (Ehpad), un arrêté fixe la liste des dispositifs pris en charge dans le cadre de leurs tarifs journaliers de soins311. La Cour a estimé que la dépense de dispositifs médicaux par les Ehpad était de l’ordre de 0,25 Md€ en 2018.
 
@@ -3920,7 +3823,6 @@ La hausse de la prévalence de certaines pathologies et l’amélioration de leu
 [^313]: 313 Sur le champ du régime général et incluant les sections locales mutualistes. 314 Les prix de ces dispositifs médicaux sont restés globalement stables sur cette période, contrastant avec ce que l’on observe pour le médicament. 315 Source : infocentre DGFiP. 316 Bioprothèses valvulaires (TAVI), implants vasculaires et articulaires du genou. 317 Cnam, cartographie médicalisée des dépenses de santé, 12 juin 2019, disponible sur www.ameli.fr.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Le virage ambulatoire, qui conduit à réaliser en ville des actes traditionnellement hospitaliers, sert souvent à expliquer la dynamique de la dépense de dispositifs médicaux en ville318, qui, entre 2010 et 2018, a progressé plus vite qu’à l’hôpital319. Toutefois, d’autres facteurs, comme les maladies chroniques déjà évoquées (diabète, apnée du sommeil notamment), contribuent à cette croissance, sans lien direct avec un transfert de prise en charge de l’hôpital vers la ville320. Faute d’études, il est difficile d’évaluer avec certitude l’impact du virage ambulatoire.
 
@@ -3943,7 +3845,6 @@ Le secteur se distingue par ses canaux de distribution multiples. Les dispositif
 [^323]: 323 Le secteur industriel représentait en 2018 de l’ordre de 55 000 emplois pour un chiffre d’affaires un peu en deçà de 10 Md€. 324 Le commerce de détail emploie 52 000 salariés, les pharmacies 118 000. 325 Il s’agit de la mise à disposition des patients d’une turbine qui envoie un flux d'air continu dans les voies aériennes supérieures via un masque porté durant la nuit. 326 Le nombre de prestataires actifs (facturant des prestations à l’assurance maladie) est estimé à 2 690 par l’assurance maladie. D’après la fédération des prestataires de santé à domicile (Fedepsad), en incluant les activités de détail, ils facturent des prestations à hauteur de 4,2 Md€ par an.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ### II - Une régulation accrue mais toujours insuffisamment efficace
 
@@ -3976,7 +3877,6 @@ Pour fixer le tarif, le CEPS prend en compte l’avis de la CNEDiMTS relatif à 
 [^330]: 330 Il peut également fixer des prix de cession, qui correspondent au prix maximal de vente du fabricant au distributeur, de manière à préserver les marges des distributeurs. 331 Les dispositifs médicaux consommés en ville ne font l’objet d’aucune participation de l’assuré (« franchise ») et sont, dès lors qu’ils sont admis au remboursement (en cas de « service attendu » évalué comme suffisant par la Haute Autorité de santé), remboursés à hauteur d’un taux unique de 60 % de leur tarif de responsabilité (contre 15 % à 65 % pour les médicaments en fonction du service médical rendu), et à hauteur de 100 % pour les prothèses oculaires et faciales, orthoprothèses et véhicules pour handicapés. 332 Par exemple, pour les tire-laits maternels, les restes à charge représentant une dépense d’environ 66 M€ en 2017, ont été annulés, après intervention de l’assurance-maladie complémentaire, par l’introduction d’un prix maximal de vente égal au tarif. 333 En particulier, la loi de financement de la sécurité sociale pour 2017 a introduit de nouveaux critères de révisions des prix (ancienneté du produit, tarifs des produits comparables, coûts nets et prix internationaux des produits, volumes de vente et montants remboursés, etc.) et ouvert la possibilité de conditionner le remboursement au versement de remises, qui peuvent désormais faire référence aux volumes de vente. 334 Depuis les orientations ministérielles du 17 août 2016.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 L’avis de la CNEDiMTS doit comporter également des données de la population cible pour l’usage du dispositif, qui, associées le cas échéant aux prévisions de l’industriel sur les volumes des ventes, permettraient au comité d’évaluer l’impact financier de la prise en charge du dispositif. Selon le CEPS, cette population cible n’est toutefois pas toujours estimée par la CNEDiMTS, ou l’est parfois de manière rétroactive ou trop large (apnée du sommeil, escarres).
 
@@ -4003,7 +3903,6 @@ Les mêmes difficultés concernent la « charte (…) de la promotion des dispos
 [^339]: 339 Le nombre de dossiers de tarification passant de 205 en 2014 à 275 en 2018, soit une hausse de 34 %. 340 M. Philippe Bouyoux a été nommé le 17 juin 2020, son prédécesseur ayant quitté ses fonctions le 17 juillet 2019. 341 26 pour l’accord de 2011 contre un seul pour celui du médicament en 2015, à travers le syndicat le Leem des entreprises du médicament. Y figurent, outre les fabricants, les prestataires, les distributeurs, les pharmaciens et certaines professions de santé (orthoprothésistes, orthésistes).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 En incluant le délai d’évaluation de la HAS, les délais d’instruction dépassaient 700 jours en 2016, loin des 180 jours prévus par les textes réglementaires342. À partir de 2017, ces délais ont été en nette réduction : ils atteignaient 190 jours en 2018, dont 94 jours s’agissant de la partie relevant du comité pour une cible de 80 jours 343.
 
@@ -4034,7 +3933,6 @@ Par ailleurs, les descriptions des lignes génériques sont censées faire l’o
 [^345]: 345 Soit 82 % des dispositifs du titre I (DM pour traitements, aides à la vie, aliments et pansements) et 59 % de ceux du titre III (DM implantables, implants et greffons tissulaires d'origine humaine), correspondant aux principaux postes de dépenses de la liste des produits et prestations. 346 Cas où le fabricant inscrit son produit au titre d’une ligne générique pour bénéficier du prix de vente fixé pour celle-ci, alors que le produit ne respecte pas la définition de la ligne générique et est ainsi indûment vendu à prix plus élevé. 347 En raison notamment de l’insuffisance des moyens du CEPS. Ainsi, un audit réalisé en 2017 relève que « parmi les 1 500 références du Titre II Chapitre 7 [orthoprothèses], près de la moitié n’est plus en adéquation avec les techniques actuelles de conception des appareillages » (audit réalisé par KPMG à la demande de l’Union française des orthoprothésistes). 348 Pour un même ensemble homogène, un nombre important de descriptions (par exemple 230 descriptions pour les pansements) peuvent appeler des révisions s’étalant durant plusieurs années, notamment lorsque le CEPS et la CNEDiMTS tardent à se coordonner. C’est le cas des orthèses et des orthoprothèses qui ont fait l’objet de travaux de la HAS en 2012, toujours inaboutis.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 Cour à recommander dès 2014 la mise en œuvre d’une procédure allégée. Enfin, des révisions uniquement tarifaires peuvent être négociées par le CEPS sans que le ministère chargé de la santé et des affaires sociales ne révise concomitamment les conditions de prise en charge, ce qui limite l’impact des modifications tarifaires et complique la relation avec les fabricants et distributeurs349.
 
@@ -4065,7 +3963,6 @@ Une gestion plus active de la liste « en sus », comme le préconisait déjà l
 [^356]: 356 Il a été prévu par la loi n° 2019-774 du 24 juillet 2019 relative à l'organisation et à la transformation du système de santé, mais sa mise en œuvre est retardée. 357 Comme par exemple les robots médicaux et chirurgicaux ou les logiciels d’analyse de radiographies. 358 « L’écart au tarif indemnisable » (ETI) permet aux établissements de santé de conserver la moitié de la réduction de tarif obtenue auprès des fabricants, l’autre moitié étant perçue par l’assurance maladie. 359 Cette situation semble découler, pour certains dispositifs, d’une dissymétrie entre des acheteurs hospitaliers très nombreux et des vendeurs en faible nombre, voire en situation de monopole. Ces derniers seraient alors en position de force et pourraient aisément imposer leurs prix. 360 La direction générale de l’offre de soins et la direction de la sécurité sociale n’ont ainsi porté depuis 2016 qu’une seule demande d’étude de faisabilité de réintégration dans les tarifs de séjours (pour les stents coronaires).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 #### Une régulation financière à relancer et à réorienter
 
@@ -4108,7 +4005,6 @@ Note : Ce graphique compare la participation des principales catégories de disp
 [^366]: 366 Les produits de ces remises acquittées par les fabricants ou distributeurs, assis sur le chiffre d’affaires des dispositifs médicaux concernés, sont déduits des montants remboursés par l’assurance maladie obligatoire dans le cadre de l’Ondam, ce qui minore le coût supporté par cette dernière au titre de chaque dispositif consommé. 367 De 2015 à 2020, les dispositifs médicaux ont contribué à 15 % de l’effort programmé d’économies sur les produits de santé, tout en représentant 24 % de ces dépenses.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ###### Les remises conventionnelles sur les dispositifs médicaux
 
@@ -4143,7 +4039,6 @@ La méthode actuelle pour organiser les baisses de prix repose sur l’annonce a
 [^369]: 369 Ces actions ont été concentrées sur les pompes à insuline et bandelettes glycémiques, la nutrition orale et les pansements. 370 Définie par l’inspection générale des affaires sociales dans le rapport qu’elle y a consacré en 2010, cette notion englobe toutes « actions mises en œuvre pour améliorer l’efficience du système de santé, c’est-à-dire le rapport entre sa qualité et son coût », en particulier les actions de « maîtrise médicalisée » et de lutte contre la fraude.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 Cette méthode, peu propice à la prévisibilité du chiffre d’affaires pour les fabricants et prestataires de dispositifs médicaux, a conduit par deux fois, en 2016 et 2018, à la rupture des discussions avec les représentants des prestataires de dispositifs médicaux à domicile371. La dernière « crise des prestataires »372 a contribué en 2019 à la non-atteinte des objectifs d’économies relatifs aux soins de ville.
 
@@ -4174,7 +4069,6 @@ Une mise en œuvre ordonnée de la trajectoire pluriannuelle par le CEPS et l’
 [^376]: 376 À la différence du mécanisme prévu pour les médicaments, cette clause n’est pas assortie d’une possibilité d’exonération par le recours à des clauses conventionnelles. 377 Le calcul de la contribution théoriquement due est plus aisé sur un nombre limité de fournisseurs de dispositifs implantables que sur 2 690 prestataires à domicile actifs. 378 Ce dernier représente un objectif important d’économies (1,6 Md€ de 2018 à 2020). 379 La direction générale de l’offre de soins recensait le 21 février 2018, devant la mission d’évaluation et de contrôle de la sécurité sociale de l’Assemblée nationale, 160 groupements d’achat pour 135 groupements hospitaliers de territoire, « de taille [encore] trop modeste pour [produire] les effets escomptés ». 380 Cette tarification vise à prendre en compte les impacts d’un produit sur l’organisation des soins (réduction des durées de séjour, des ré-hospitalisations évitables, etc.). 381 Que la Cour, dans des travaux antérieurs (Les achats hospitaliers, communication à la commission des affaires sociales du Sénat, 2017, disponible sur www.ccomptes.fr), évaluait à 300 M€ sur trois ans.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 #### Vers une meilleure prise en compte de l’efficience et de la pertinence dans le mécanisme de tarification
 
@@ -4203,7 +4097,6 @@ Les traitements de l’apnée de sommeil par pression positive continue386 conna
 [^385]: 385 Les concentrateurs concentrent l’oxygène présent dans l’air pour le délivrer au patient ; le traitement à l’oxygène liquide a recours à une source d’oxygène livrée au domicile du patient. 386 Il s’agit de la mise à disposition des patients d'une turbine qui envoie un flux d'air continu dans les voies aériennes supérieures via un masque porté durant la nuit. 387 La Haute Autorité de santé estime qu’une utilisation du dispositif inférieure à quatre heures par nuit est insuffisante.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 #### Une « gestion du risque » à mieux cibler vers les prescriptions atypiques
 
@@ -4238,7 +4131,6 @@ Enfin, si la détection de fraudes nécessite des enquêtes approfondies, il app
 [^391]: 391 Ces contrats (article L. 162-30-2 du code de la sécurité sociale) sont conclus pour une durée de cinq ans entre les établissements, les agences régionales de santé et l’assurance maladie dans le but d’améliorer les pratiques et l’organisation de l’offre de soins. 392 La Cnam indique que les motifs de fraude les plus fréquents sont des facturations de dispositifs devenus inutiles du fait d’une hospitalisation (37 %), de dispositifs non conformes à la délivrance (30 %) et portant sur des produits non délivrés (18 %).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4295,7 +4187,6 @@ Existant en France comme dans d’autres pays, les minima de pension des régime
 [^393]: 393 Dispositifs de solidarité au « sens strict » comprenant également les majorations de durée d’assurance au titre des enfants et pour compenser des périodes de non-emploi (chômage, etc.), les majorations de pension pour trois enfants et plus et les départs anticipés (hors carrières longues).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ### I - Minima de pension et minimum vieillesse, une articulation à améliorer
 
@@ -4348,7 +4239,6 @@ Il s’agit donc d’un mécanisme unique. Le montant du minimum, même si son b
 Comme la majorité des pays, la France a fait le choix d’un système à deux volets, avec des minima de pension servis par la plupart des régimes de retraite pour améliorer le niveau des pensions les plus basses, et un minimum vieillesse, comme filet de sécurité, servi sans considération des activités professionnelles des personnes.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ###### Le minimum vieillesse
 
@@ -4387,7 +4277,6 @@ Initialement, la logique poursuivie par le Mico, principal dispositif de minima 
 [^396]: 396 Cette durée augmente au fil des générations pour atteindre 43 ans (172 trimestres) à partir de la génération 1973. 397 Notamment au titre de l’inaptitude, qui comprend les invalides. 398 Cette coexistence n’a pas été remise en cause à l’occasion des discussions préparatoires au projet de réforme des retraites, ni par le projet lui-même.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ###### Des majorations de droits substantielles pour leurs bénéficiaires
 
@@ -4424,7 +4313,6 @@ Les bénéficiaires ont généralement des durées faibles dans le régime qui l
 Pour certains travailleurs à faibles revenus d’activité, les minima de pension ne leur permettent pas d’avoir au total des ressources supérieures au minimum vieillesse, contrairement à l’objectif fixé initialement au Mico.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 Lorsque la pension de base portée au Mico, augmentée de la retraite complémentaire, reste inférieure au minimum vieillesse et que les autres revenus du ménage sont faibles, l’Aspa peut en conséquence être versée en complément. Ainsi, en 2016, 9,0 % des retraités bénéficiaires d’un minimum de pension dans leur régime principal402 percevaient également l’Aspa (dont 5,7 % parmi les femmes et 19,8 % parmi les hommes).
 
@@ -4457,7 +4345,6 @@ Les « coups de pouce » donnés au Mico majoré403 de 2004 à 2008 ont permis d
 [^403]: 403 La majoration du Mico a été instaurée en 2004, fonction du nombre de trimestres cotisées au titre des périodes d’activité. La condition pour en bénéficier est aujourd’hui de justifier d’au moins 120 trimestres cotisés dans les régimes de base obligatoires. 404 Article 4 de la loi : « La Nation se fixe pour objectif d’assurer en 2008 à un salarié ayant travaillé à temps complet et disposant de la durée d’assurance nécessaire pour bénéficier du taux plein un montant total de pension lors de la liquidation [y compris régimes complémentaires] au moins égal à 85 % du Smic net lorsqu’il a cotisé pendant cette durée sur la base du Smic ».
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 Ce n’est cependant plus le cas pour les générations qui partent actuellement à la retraite405. Ainsi, la pension totale nette d’un retraité né en 1956 et assujetti au taux réduit de CSG est de 81,4 % du Smic net après une carrière complète et à temps plein au Smic.
 
@@ -4506,7 +4393,6 @@ Pour les non-salariés agricoles ayant été chefs d’exploitation pendant au m
 [^406]: 406 Smic brut minoré des cotisations obligatoires dues au titre des régimes des salariés agricoles (1 206,44 euros au 1er janvier 2020, contre 1 217,88 euros pour le Smic net).
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 <!-- tableau id=p264-t198 pages=264 -->
 - **Titre** : Tableau n° 22 : Principales différences entre le Mico et le Miga
@@ -4552,7 +4438,6 @@ Un retraité né en 1958, ayant cotisé au régime général (50 trimestres) et 
 [^408]: 408 Lorsque le montant total des pensions, avant application du minimum, est un peu inférieur au plafond de l’écrêtement, une prolongation d’activité dans un autre régime n’augmente pas le montant total des pensions y compris minimum (hors surcote). L’écrêtement pourrait être lissé pour favoriser davantage la prolongation d’activité.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 COUR DES COMPTES -->
 
 Enfin, ces trois minima de pension dépendent de la durée d’assurance selon des modalités différentes qui présentent des effets de seuil. Pour le Miga, un barème linéaire en référence à la durée requise pour le taux plein, comme pour le Mico et la PMR, serait plus lisible et éviterait un effet de seuil à 15 années de service. Dans le cas du Mico, la distinction entre durée validée et durée cotisée complexifie le barème ; par ailleurs, le seuil de 120 trimestres cotisés, qui représente environ les trois quarts409 d’une carrière complète cotisée, crée un effet de seuil qui pourrait être lissé à coût inchangé par un barème progressif.
 
@@ -4593,7 +4478,6 @@ Parmi les pensions liquidées en 2017, 37,0 % étaient potentiellement éligible
 [^410]: 410 Le dispositif de ressources mensuelles (DRM) a vocation à se substituer à terme à l’EIRR. Des travaux sont en cours pour évaluer la trajectoire de passage d’un outil à l’autre. 411 Dès que l’assuré remplit la condition de subsidiarité, si le montant théorique du Mico dépasse 15 % du minimum entier majoré (105,38 euros par mois au 1er janvier 2020), une avance est versée afin d’éviter une rupture de ressources. Ce dispositif n’existe pas pour la PMR, dont les montants versés aux retraités sont plus faibles.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 COUR DES COMPTES -->
 
 ###### Tableau n° 23 : attribution et versement du Mico, à la fin de l’année
 
@@ -4640,7 +4524,6 @@ Il est donc indispensable que les régimes de retraite développent l’informat
 [^414]: 414 Luc Masson, Gwennaël Solard, Profiter de la retraite le plus longtemps possible motive les départs encore plus que par le passé, Études et Résultats, Drees, n° 1042, décembre 2017.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -4685,7 +4568,6 @@ Les dépenses d’action sociale de la branche famille ont fortement augmenté e
 [^415]: 415 Au-delà des crédits du Fnas, l’action sociale des Caf peut bénéficier de ressources complémentaires (remboursements de prêts, participations familiales, subventions des partenaires) qui majorent les crédits du Fnas : cet ensemble constitue les dépenses d’action sociale (6,08 Md€ en 2018). 416 En 2019 (données provisoires), les dépenses de la Paje (qui relève du champ des prestations légales) ont atteint 11,25 Md€ dont 0,94 Md€ au titre des allocations versées pendant le congé parental, 5,53 Md€ au titre du complément mode de garde – assistante maternelle, 0,29 Md€ au titre du complément mode de garde – employé à domicile et 0,56 Md€ au titre du complément mode garde – structures (source : rapport de la commission des comptes de la sécurité sociale de septembre 2019).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 COUR DES COMPTES -->
 
 ###### L’action sociale, un cadre de gestion spécifique et méconnu
 
@@ -4726,7 +4608,6 @@ Deux grands secteurs, à la croissance soutenue, concentrent 82 % des dépenses 
 - l’accueil des jeunes enfants de 0 à 6 ans : 60 % des dépenses (3,65 Md€, +27 % depuis 2013), dont 2,47 Md€ de dépenses de prestation de service unique (PSU), finançant le fonctionnement des établissements d’accueil du jeune enfant (crèches pour l’essentiel) ;
 
 <!-- p. 276 -->
-<!-- entete-page: 276 COUR DES COMPTES -->
 
 - le temps libre des enfants et de la famille : 22 % des dépenses (1,35 Md€, +22,6 % depuis 2013), dont 1,1 Md€ au titre des prestations de service (+33 % depuis 2013, principalement dans le périscolaire (accueils de loisirs), du fait de la réforme des rythmes scolaires).
 
@@ -4763,7 +4644,6 @@ Parallèlement, l’État s’est désengagé, depuis la loi de finances pour 20
 [^420]: 420 Cette mesure globale mélange des processus largement industrialisés sans passage en commission, qui constituent la majorité des montants versés (aide aux vacances, etc.) à une myriade de petites aides (secours, aides à l’équipement, etc.) de faible montant et dont le traitement requiert un nombre élevé d’interventions non standardisées. Leur coût complet de gestion intégrant le coût d’intervention d’un travailleur social et celui d’un examen en commission est donc au moins égal, pour de nombreuses aides, au montant effectivement versé au bénéficiaire. 421 La lettre-réseau n° 2019-051 du 3 juillet 2019 « doctrine nationale des interventions sociales de la branche Famille : pour un renouveau du travail social des Caf ». 422 L’indécence du logement et l’accompagnement des familles bénéficiaires du RSA majoré ne figurent donc pas dans ce socle national et les Caf doivent veiller à ne pas consacrer plus de 20 % du temps de travail social à ces actions.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 COUR DES COMPTES -->
 
 ##### 2 - Le soutien aux centres sociaux
 
@@ -4804,7 +4684,6 @@ Le conseil d’administration d’une Caf peut désigner en son sein une ou plus
 [^423]: 423 Ainsi, durant la Cog 2013-2017, ce fonds a permis d’expérimenter le dispositif des « Promeneurs du Net » dans quelques départements, pour ensuite le généraliser à l’échelle nationale. Des travailleurs ou animateurs sociaux (les « Promeneurs du Net ») assurent une présence à finalité éducative sur internet : ils entrent en contact et créent des liens avec les jeunes sur les réseaux sociaux, ils peuvent apporter de l’information, accompagner des projets, prendre en charge des difficultés ou détecter une situation préoccupante. 424 Selon l’article L. 212-2 du code de la sécurité sociale, le conseil d’administration de la Caf est composé de 24 membres dont quatre représentants des associations familiales désignés par l’Udaf. En 2018, neuf Caf étaient présidées par un représentant de l’Udaf.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 Usuellement, chaque Caf dispose d’une commission d’action
 
@@ -4841,7 +4720,6 @@ Afin d’améliorer la prévision budgétaire et d’ajuster les dépenses aux b
 [^427]: 427 Dans son Rapport de certification des comptes 2019 du régime général de la sécurité sociale, publié en mai 2020 (La Documentation française, disponible sur www.ccomptes.fr), la Cour a formulé une réserve sur le dispositif national de contrôle interne des prestations extra-légales d’action sociale. 428 À partir de la « crise » budgétaire du Fnas.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 Depuis 2001, les moyens de l’action sociale (essentiellement du personnel, 7 264 ETP au titre de 2019430) étaient principalement identifiés dans un budget d’action sociale distinct du budget de gestion administrative, qui concernait les prestations légales. Les crédits affectés à la gestion de l’action sociale étaient inclus dans la dotation locale d’action sociale. À compter de 2020, l’ensemble des dépenses de personnel et de fonctionnement de chaque Caf est regroupé dans un budget commun de gestion. Cela permettra une vision consolidée des effectifs des Caf et devrait faciliter le suivi et les arbitrages en matière de ressources humaines.
 
@@ -4874,7 +4752,6 @@ L’augmentation des dépenses consacrées au financement de la PSU (+27 % depui
 [^431]: 431 Se répartissant entre : 31 700 par création nette (56 600 créations brutes pour 24 800 suppressions) de places en établissements d’accueil de jeunes enfants en équipements relevant de la prestation de service unique (PSU) ; 24 700 par création nette de places en micro-crèches relevant de la prestation d’accueil du jeune enfant (Paje), donc non financées par le Fnas ; 6 100 par augmentation de la fréquentation en équipements PSU. 432 Cour des comptes, L’accueil des enfants de moins de trois ans : une politique ambitieuse, des priorités à mieux cibler, rapport publique thématique, novembre 2013 (La Documentation française, disponible sur www.ccomptes.fr). Ce constat reste inchangé, comme le montre le rapport Igas-IGF (2017) sur les dépenses d’accueil du jeune enfant : l’accueil collectif en établissement d’accueil de jeunes enfants PSU est le plus fortement subventionné (89 % du coût total, contre 75 % pour l’accueil par une assistante maternelle), alors même qu’il constitue le mode de garde le plus coûteux (1 482 euros/mois en établissement d’accueil de jeunes enfants, contre 1 142 euros/mois pour le recours à une assistante maternelle pour une garde à temps plein), même sans prendre en compte les coûts d’investissement.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 ###### Graphique n° 33 : évolution comparée des financements et des capacités d’accueil
 
@@ -4903,7 +4780,6 @@ Les fortes dépenses dans les départements les plus dotés pourraient notamment
 [^435]: 435 Le taux de couverture est la capacité théorique d'accueil par les modes d'accueils formels (crèches et micro-crèches, assistants maternels) pour 100 enfants de moins de trois ans sur un territoire donné. 436 Données départementales Insee (effectifs 0-4 ans). 437 Parmi les 30 Caf dont la dépense en 2013 à ce titre était la plus élevée, 19 d’entre elles ont en 2018 une dépense par enfant dont l’écart à la médiane (en moyenne +415 euros) s’est accru par rapport à 2013 (+359 euros). Parmi les 30 Caf dont la dépense par enfant au titre de la politique d’accueil des jeunes enfants était la moins élevée en 2013, 24 d’entre elles ont en 2018 une dépense par enfant dont l’écart à la médiane (en moyenne -207 euros) s’est accru par rapport à 2013 (-65 euros).
 
 <!-- p. 286 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 ###### Carte n° 2 : les aides au titre de l’accueil des jeunes enfants (par enfant par département) en 2018
 
@@ -4936,7 +4812,6 @@ Le contrat enfance jeunesse (CEJ) passé avec les acteurs locaux constituait jus
 [^441]: 441 Programme de qualité et d’efficience « famille », annexe du PLFSS 2020, p. 37 et 86.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 Les modalités d’intervention de l’offre ont été rénovées dans le cadre du déploiement des nouvelles conventions territoriales globales (CTG) signées entre la Caf et les collectivités partenaires. À compter de 2020, pour simplifier la gestion pour les partenaires et réduire les écarts de financement des services aux familles, la prestation de service enfance-jeunesse est remplacée par un bonus « territoire CTG ». Une enveloppe destinée à la petite enfance est prévue en 2022 à hauteur de 769 M€. Ainsi, un établissement d’accueil du jeune enfant pourra être financé, en complément de la PSU, par le bonus « territoire CTG » (financement forfaitaire par place d’établissement d’accueil du jeune enfant) et, s’il remplit les conditions, par les bonus « mixité sociale » et « inclusion handicap ». Pour les établissements d’accueil de jeunes enfants uniquement, le bonus « territoire CTG » prend en compte le potentiel financier par habitant et le niveau de vie par habitant afin de soutenir les collectivités les moins riches. Un forfait pour le développement des nouvelles offres de services est également prévu selon un barème national et les financements des services existants d’un même territoire seront harmonisés.
 
@@ -4971,7 +4846,6 @@ La Cnaf a enfin engagé la construction d’un indicateur des tensions locales p
 [^443]: 443 Si le fonctionnement de ces derniers n’est pas optimisé, la Caf peut demander au porteur de projet souhaitant s’implanter sur le territoire d’adapter son projet, voire décider de ne pas le soutenir.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 Dans un contexte de baisse de la natalité française depuis 2015, cet indicateur pourrait être modulé par la prospective démographique, dès lors que la décision d’ouvrir des places d’accueil emporte des conséquences financières à moyen et long termes.
 
@@ -5002,7 +4876,6 @@ Les modifications successives des rythmes scolaires entre 2013 et 2018444 ont co
 [^444]: 444 L’obligation d’une semaine scolaire de quatre jours et demi dans le premier degré, introduite en 2013 puis assouplie en 2014, a été supprimée en 2017. 445 14 663 accueils collectifs de mineurs destinés à 0,8 million d’enfants en septembre 2012, 24 574 centres accueillant 2,6 millions d’enfants en septembre 2015. 446 Le nombre de places ouvertes en périscolaire hors mercredi est passé de 960 245 en 2012/2013 à 2 598 802 en 2017/2018, alors que les places ouvertes le mercredi en accueil périscolaire se sont réduites sur la même période de 807 861 à 368 524. 447 Cour des comptes, Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements publics, septembre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 L’intervention de la branche a été ainsi une réponse à des décisions qui lui ont été entièrement extérieures. Ses financements sont de surcroît versés sans ciblage particulier des territoires ou des publics. L’opportunité de l’intervention de la branche famille dans le champ éducatif, extra- et périscolaire, se pose et s’étend d’ailleurs au cofinancement des actions portées par les contrats locaux d’accompagnement scolaire (Clas) financés par les Caf à hauteur de près de 31 M€ en 2018. Les Clas, qui concernent 200 000 enfants, ont des points communs et des liens fréquents avec les nombreux autres dispositifs visant la réussite des enfants menés dans le cadre de la politique de la ville ou de l’éducation prioritaire : programmes de réussite éducative (PRE), réseaux d’éducation prioritaire (REP et REP+), cité éducative, etc.
 
@@ -5071,7 +4944,6 @@ Le versement des prestations par les caisses du régime général est affecté d
 [^449]: 449 En application de l’article LO. 132-2-1 du code des juridictions financières, qui couvre aussi l’activité de recouvrement (réseau des Urssaf). Voir Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2019, La Documentation française, mai 2020, 146 p., disponible sur www.ccomptes.fr. 450 Contrôles automatisés intégrés aux modalités de déclaration et aux systèmes d’information, supervisions internes aux services ordonnateurs qui gèrent les prestations et contrôles des agences comptables (directions comptables et financières). 451 Voir Cour des comptes, La lutte contre les fraudes aux prestations sociales, communication à la commission des affaires sociales du Sénat, septembre 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 ### I - Les erreurs affectant les prestations sociales :
 
@@ -5112,7 +4984,6 @@ Les erreurs liées aux propres opérations des Caf et non corrigées au bout de 
 [^452]: 452 Notamment les allocations familiales (12,6 Md€ en 2019) et la prestation d’accueil du jeune enfant (11,2 Md€). 453 Aides au logement (16,3 Md€ en 2019), allocation aux adultes handicapés (AAH, 10,4 Md€) et prime d’activité (9,4 Md€). 454 Revenu de solidarité active (RSA, 10,9 Md€ en 2019).
 
 <!-- p. 302 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 <!-- tableau id=p302-t210 pages=302 -->
 - **Titre** : Tableau n° 24 : erreurs définitives affectant les prestations versées par les caisses du régime général de sécurité sociale
@@ -5149,7 +5020,6 @@ Enfin, pour la branche vieillesse, les erreurs affectant les attributions de pen
 [^455]: 455 Par commodité, ces quatre catégories sont désignées dans les développements qui suivent sous le terme de « professionnels de santé ». 456 Remboursements d’actes, de séjours, de prestations ou de biens de santé. 457 Classification commune des actes médicaux (CCAM) pour les actes techniques, nomenclature générale des actes professionnels (NGAP) pour les autres actes médicaux ainsi que les actes paramédicaux, nomenclature des actes de biologie médicale (NABM), conventions avec les transporteurs sanitaires et les taxis conventionnés, règles de la tarification à l’activité (T2A) pour les séjours en établissement de santé. 458 Voir Cour des comptes, « Les indemnités journalières : des dépenses croissantes pour le risque maladie, une nécessaire maîtrise des arrêts de travail », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 Une part prépondérante des erreurs a une origine interne aux caisses de retraite. Environ 60 % des erreurs concernent les éléments de la carrière professionnelle pris en compte pour calculer les droits à la retraite ; une autre cause fréquente d’erreurs est la prise en compte de ressources erronées pour l’attribution des pensions de réversion et du minimum vieillesse (allocation de solidarité aux personnes âgées). Ces erreurs ont le plus souvent un effet durable, jusqu’au décès du bénéficiaire. Ainsi, la Cnav estime que les erreurs affectant les retraites attribuées en 2019 auront une incidence de 1,1 Md€ sur la durée moyenne de versement des prestations concernées.
 
@@ -5186,7 +5056,6 @@ En effet, les erreurs qui affectent certaines prestations (ou droits) ne sont pa
 [^461]: 461 Selon l’Insee, 27,8 ans pour les femmes et 23,4 ans pour les hommes.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 COUR DES COMPTES -->
 
 ##### 1 - L’absence totale de mesure pour certaines prestations
 
@@ -5223,7 +5092,6 @@ Ainsi, les erreurs définitives qui affectent le règlement des séjours factur�
 [^466]: 466 Contrairement aux révisions de droit, qui ont un effet rétroactif, les révisions de service modifient lorsqu’il y a lieu le montant des prestations, à la suite de changements de la composition et des ressources du foyer, uniquement à partir du moment où elles interviennent. La Cnav mesure les erreurs qui affectent les seules révisions de service ayant conduit à modifier le montant de la prestation. Or, l’absence de modification de ce dernier est aussi une source d’erreurs. 467 Par exemple, la facturation d’actes infirmiers qui respectent le plafond d’actes facturables par patient et par jour, mais qui comportent des actes plus nombreux ou coûteux que ceux réellement effectués.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 COUR DES COMPTES -->
 
 Pour combler ces lacunes, il conviendrait que la Cnam effectue des contrôles approfondis sur des échantillons de factures et de séjours choisis de manière aléatoire. À défaut, elle pourrait redresser sur un plan statistique les résultats des contrôles mis en œuvre dans le cadre de la lutte contre les fraudes, qui sont ciblés sur certaines caractéristiques des facturations ou de l’activité des professionnels468 et des établissements de santé469.
 
@@ -5254,7 +5122,6 @@ Alors que les conventions d’objectifs et de gestion (Cog) entre l’État et l
 [^473]: 473 À comparer à 6 700 dossiers d’allocataires ayant perçu des prestations au cours de la période concernée pour la mesure des erreurs affectant les prestations versées par les Caf du fait de données déclaratives erronées et à 9 400 retraites nouvellement attribuées ou ayant fait l’objet d’une révision de droit. 474 L’estimation de la valeur de l’indicateur reposant sur l’échantillonnage, plus la taille de l’échantillon est réduite, plus l’intervalle de confiance dans lequel est placée la vraie valeur avec une probabilité de 95 % est large. Ainsi, pour 2019, l’incidence des erreurs liées au règlement des frais de santé en facturation directe, estimée pour 2019 à 1,0 Md€ en valeur centrale, était comprise entre 0,8 et 1,2 Md€ avec une probabilité de 95 %.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 COUR DES COMPTES -->
 
 <!-- tableau id=p310-t210 pages=310 -->
 - **Titre** : Tableau n° 26 : principaux risques d’erreur insuffisamment couverts par les dispositifs de contrôle interne en 2019
@@ -5294,7 +5161,6 @@ Mais, loin de se réduire, les erreurs qui affectent les prestations n’ont ces
 Ainsi, entre 2016 et 2019, la proportion de pensions de retraite nouvellement attribuées ou révisées et affectées d’une erreur de portée financière a augmenté d’un tiers, de 11,5 % à 15,3 %, et la portée financière des erreurs a doublé, de 0,9 % à 1,8 % du montant des prestations. Compte tenu de l’origine principalement interne des erreurs, cette évolution traduit une dégradation de la qualité de la production des caisses de retraite.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 COUR DES COMPTES -->
 
 S’agissant des erreurs affectant les données déclarées par les bénéficiaires des prestations versées par les Caf non corrigées 24 mois après leur versement, leur montant représentait en 2018 4,9 % de celui des prestations versées, soit 3,4 Md€, contre 2,9 % et 2,0 Md€ en 2014.
 
@@ -5331,7 +5197,6 @@ S’agissant des branches maladie et AT-MP, les facturations de frais de santé 
 En revanche, les ordonnances de prescriptions médicales dématérialisées restent l’exception. En l’absence de prescription dématérialisée, les facturations peuvent s’écarter de manière injustifiée des prescriptions : les ordonnances papier peuvent être réutilisées plusieurs fois, notamment auprès de pharmacies, ou de fournisseurs, donner lieu à l’ajout de fausses prescriptions ou fournir le prétexte à des facturations d’actes, de prestations ou de biens fictifs ou surfacturés. Le déploiement, le cas échéant obligatoire, de la prescription dématérialisée conditionne ainsi pour une grande part la réduction des erreurs de facturation, notamment frauduleuses, au détriment de l’assurance maladie.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 COUR DES COMPTES -->
 
 Or, à ce jour, l’assurance maladie propose un dispositif de prescription dématérialisée uniquement pour les transports de patients en ambulance ou en véhicule sanitaire léger, qui reste peu utilisé477. Elle achève par ailleurs d’expérimenter la dématérialisation des prescriptions des médicaments et d’une partie des dispositifs médicaux. D’ici 2022, elle entend néanmoins proposer des solutions de dématérialisation couvrant la totalité des actes (notamment de soins infirmiers et de masso-kinésithérapie et de biologie), des prestations et des biens prescrits. Ce calendrier apparaît ambitieux au vu des réalisations actuelles. En tout état de cause, il ne préjuge pas du développement de l’usage par les médecins libéraux et les établissements de santé des nouveaux services qui leur seront proposés.
 
@@ -5358,7 +5223,6 @@ Enfin, l’utilisation des données du DRM permettra aux Caf de détecter des re
 [^481]: 481 Avec une exception : l’allocation de soutien familial aux personnes isolées. 482 Qui a remplacé en novembre 2019 la couverture maladie universelle complémentaire. 483 Cour des comptes, « Les pensions d’invalidité : une modernisation indispensable au service d’un accompagnement renforcé des assurés », in La Sécurité sociale – rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr. 484 L’enjeu est moindre pour l’attribution des pensions d’invalidité : pour déterminer les salaires des 10 meilleures années civiles entrant dans leur calcul, les CPAM se fondent sur les salaires reportés aux comptes de carrière qui ouvrent des droits à la retraite. 485 En cas de chômage, les revenus d’activité sont abattus ou neutralisés pour la détermination des ressources à prendre en compte pour la plupart des prestations.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 COUR DES COMPTES -->
 
 ##### 3 - Automatiser les processus de gestion
 
@@ -5399,7 +5263,6 @@ Dans l’ensemble des caisses du régime général, les coordonnées bancaires c
 [^487]: 487 Ces règles consistent notamment en des interdictions de cumul ou en des plafonds de facturation de certains actes médicaux ou paramédicaux. 488 Comme la base nationale des données patrimoniales, utile pour vérifier l’existence, l’affectation et la propriété des biens immobiliers support des aides au logement. 489 Ainsi les montants d’indemnités journalières, de pensions d’invalidité et des rentes AT-MP.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 COUR DES COMPTES -->
 
 ##### 2 - Renforcer les supervisions et les contrôles internes aux services
 
@@ -5434,7 +5297,6 @@ De fait, les actions de contrôle qui visent plus particulièrement ces risques 
 [^491]: 491 La règle générale est une présence d’au moins 180 jours sur une année civile. 492 Voir Cour des comptes, La lutte contre les fraudes aux prestations sociales, communication à la commission des affaires sociales du Sénat, septembre 2020, disponible sur www.ccomptes.fr.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 COUR DES COMPTES -->
 
 Au regard des éléments d’information disponibles, seulement 4 % au plus des infirmiers libéraux – profession pour laquelle les montants de préjudices détectés au titre de fraudes sont les plus élevés – font l’objet chaque année de contrôles, au demeurant de portée variable.
 
@@ -5491,7 +5353,6 @@ Entre 2009 et 2011, les Caf et la plupart496 des CPAM qui avaient un ressort inf
 [^494]: 494 Voir Cour des comptes, « La relation de service des caisses de sécurité sociale avec les assurés à l’ère numérique : des transformations à amplifier », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2019, p. 377-414, La Documentation française, disponible sur www.ccomptes.fr. 495 En application de l’article R. 134-4 du code des juridictions financières, la mission nationale de contrôle et d’audit des organismes de sécurité sociale de la direction de la sécurité sociale a concouru à cette enquête, notamment pour les déplacements dans six Caf (Bouches-du-Rhône, Gironde, Hautes-Alpes, Orne, Val d’Oise et Var), sept CPAM (Bouches-du-Rhône, Gironde, Hautes-Alpes, Loire-Atlantique, Loir-et-Cher, Moselle, Val d’Oise), trois Carsat (Aquitaine, d’Auvergne et Sud-Est), la caisse commune de sécurité sociale de Lozère, ainsi que trois directions régionales (Île-de-France, Paca-Corse et Pays de la Loire) et cinq échelons locaux (Bouches-du-Rhône, Gironde, Hautes-Alpes, Lozère et Val d’Oise) du service médical de l’assurance maladie. 496 Dix CPAM ont conservé un ressort infra-départemental : quatre dans le département du Nord et deux dans le Pas-de-Calais, les Pyrénées-Atlantiques et la Seine-Maritime.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : les réseaux de caisses des branches de prestations
 
@@ -5520,7 +5381,6 @@ Le réseau de la Cnam (71 208 ETPMA et 189,6 Md€ de prestations légales en 20
 [^498]: 498 Les CDD représentaient en 2018 3 % des effectifs (ETPMA) dans les branches maladie/AT-MP, 2 % dans la branche retraite et plus de 7,5 % dans la branche famille. 499 Dépenses encadrées par les conventions d’objectifs et de gestion avec l’État (dépenses de personnel, autres dépenses de fonctionnement et investissements). 500 Les Carsat relèvent de deux caisses nationales, la Cnav et la Cnam.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 COUR DES COMPTES -->
 
 Le réseau de la Cnaf (34 301 ETPMA et 62,5 Md€ de prestations
 
@@ -5565,7 +5425,6 @@ Sous l’effet du développement des services en ligne, du fort recul des visite
 [^502]: 502 En 2017, les Caf du Pays basque et du Seignanx et de Béarn et Soule ont fusionné.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 COUR DES COMPTES -->
 
 D’après les analyses des caisses nationales du régime général, en France métropolitaine, la totalité de la population pouvait accéder en moins de 30 minutes en voiture à un point d’accueil de la sécurité sociale ou à une maison de services au public. La densité des lieux d’accueil du public n’est pas corrélée à la taille du ressort géographique des caisses, mais est fonction de la superficie et de la population des bassins de vie à desservir.
 
@@ -5592,7 +5451,6 @@ Sauf en cas de reconstruction d’un nouveau siège associé à un regroupement 
 [^506]: 506 Ainsi, la CPAM de Moselle, issue de la fusion en 2010 des caisses de Metz, Thionville et Sarreguemines, a conservé ces trois sites principaux, ainsi que ceux de Sarrebourg et Forbach. Ils ont été spécialisés par processus métier, au terme de dix ans d’ajustements, à l’exception de certaines fonctions support demeurées en multi-sites.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 COUR DES COMPTES -->
 
 Dans la branche retraite, la production était historiquement assurée par les sièges. Dans la seconde moitié des années 2000, elle a été déconcentrée dans des agences locales dans l’objectif déclaré de rapprocher le service de ses usagers, qui pourtant ne les fréquentent principalement qu’au seul moment de la préparation de leur départ à la retraite. L’émiettement de la production, la perte de compétence sur certaines opérations (régularisations de carrière), la difficulté à affecter un cadre technique à chaque agence et les charges de loyers ont suscité dans un second temps un resserrement du nombre d’agences. La Cnav a pour objectif que chaque agence, au moins une par département, soit dotée de 9 à 15 conseillers-retraite. Toutefois beaucoup sont plus petites, dans des départements urbains comme ruraux.
 
@@ -5627,7 +5485,6 @@ Trois types de mutualisation peuvent être distingués : des missions nationales
 [^510]: 510 Selon l’Insee, la France est passée de 66,1 à 66,3 millions d’habitants entre fin 2014 et fin 2019, soit une hausse de 0,4 %. La population de 32 départements sur 101 a baissé, à hauteur de 1 % au plus. Dans 35 départements, elle a augmenté d’au moins 0,5 % ; dans 12 départements, de 1 % à 1,5 % ; en Guyane et à Mayotte de plus de 3 %.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 COUR DES COMPTES -->
 
 <!-- tableau id=p334-t210 pages=334 -->
 - **Titre** : Tableau n° 27 : effectifs participant aux activités mutualisées en 2019 (en ETP)
@@ -5675,7 +5532,6 @@ mutualisés dans le cadre national511 ou régional512 sont dotés d’objectifs 
 [^511]: 511 Au nombre de quatre : aide médicale d’État, capitaux décès, plateforme de délestage durable, paie. 512 Au nombre de huit : rentes AT-MP ; invalidité ; plateformes de service employeurs et assurés (deux plateformes) ; numérisation des feuilles de soins ; recours contre tiers ; relations internationales ; oppositions.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 COUR DES COMPTES -->
 
 Dans l’ensemble des branches, les mutualisations concernent assez peu les droits et prestations, en dehors de ceux qui comptent des effectifs réduits de bénéficiaires et dont les compétences des équipes peuvent être difficiles à maintenir :
 
@@ -5712,7 +5568,6 @@ Les Caf et CPAM ayant des activités qui dépassent leur ressort territorial ou 
 Quand les mutualisations d’activités ont une incidence importante sur l’activité de la caisse, la comparaison habituelle entre les moyens engagés et la taille et les caractéristiques du fichier des assurés ou des allocataires (nombre d’allocataires pondérés513 par ETP pour les Caf, dépenses de gestion rapportées au nombre de bénéficiaires consommant pondérés514 pour les CPAM) perd de son sens.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 COUR DES COMPTES -->
 
 Seuls les processus du programme « Tram » de l’assurance maladie font l’objet de tableaux de bord de suivi harmonisés et complets. Seule la Cnam a, s’agissant de Tram, fait coïncider les objectifs chiffrés assignés aux caisses locales515, avec le périmètre redéfini de leurs missions.
 
@@ -5749,7 +5604,6 @@ Si les caisses départementales de petite taille ont été soumises à de moindr
 [^518]: 518 Les indemnités versées aux administrateurs par les quatre branches, y compris formation et équipements informatiques des syndicats (sauf pour la Cnav), se sont élevées à 22,5 M€ en 2019.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 COUR DES COMPTES -->
 
 ##### 1 - Des caisses de petite taille plutôt préservées des diminutions d’effectifs
 
@@ -5797,7 +5651,6 @@ Les caisses locales, tout particulièrement les Caf et les CPAM à maille dépar
 [^519]: 519 Comme celles des Alpes-de-Haute-Provence, du Jura, de la Meuse ou du Cher. 520 Vosges, Loir-et-Cher, Ariège. 521 Ardennes, Haute-Saône. 522 Cantal, Corrèze, Creuse, Landes, Haute-Loire, Lot, Haute-Marne, Hautes-Pyrénées, Haute-Vienne, qui bénéficient de 425 ETP mutualisés sur les 2 295 mutualisés de 2018. 523 Pas-de-Calais, Bouches-du-Rhône et, dans une moindre mesure, Gironde. 524 En 2019, selon l’Insee, le département le plus peuplé (le Nord) comptait 34 fois plus d’habitants que celui qui en avait le moins (La Lozère). Le 20ème département le plus peuplé (La Réunion) en avait trois fois plus que 20ème le moins peuplé (Orne). 525 En France métropolitaine, 7,6 % de la population était couverte par la CMU-C en 2018, soit de 3 % en Haute-Savoie à 14,8 % en Seine-Saint-Denis ; outre-mer, le niveau le plus élevé était atteint à La Réunion, avec 35,7 % (source : Fonds CMU-C). Les titulaires du RSA bénéficient de droit de cette aide.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 COUR DES COMPTES -->
 
 Le poids de chaque caisse dans la charge d’activité globale des branches varie grandement. Ainsi, un quart de l’activité526 se concentre dans quelques très grandes caisses (neuf CPAM, huit Caf et deux caisses de retraite) et, à l’autre extrémité, un quart est assumé par un grand nombre de petites caisses : 54 CPAM, 55 Caf et cinq Carsat. Cette disparité a pour corollaire celle du nombre d’agents, comme le montre le tableau ci-après.
 
@@ -5840,7 +5693,6 @@ Les caisses de taille plus importante ont des coûts de coordination interne plu
 [^528]: 528 Charges de gestion courante rapportées au nombre d’allocataires pondérés ou bénéficiaires consommant pondérés des CPAM. 529 La Carsat Rhône-Alpes et la Cnav Île-de-France.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 ##### 2 - Une qualité de service inégale
 
@@ -5877,7 +5729,6 @@ Malgré son rattachement à la direction de la Cnam en charge du réseau, le ser
 [^532]: 532 Par le passé, les déclarations annuelles papier de données sociales étaient saisies afin de reporter les salaires à la fois aux comptes des assurés pour ouvrir des droits à la retraite et aux comptes des employeurs pour calculer les taux de cotisation AT-MP. 533 L’organisation territoriale de l’activité de fixation des taux de cotisation AT-MP se concentre : depuis 2018, elle est structurée en six inter-régions, comporte un dispositif d’entraide entre caisses et s’accompagne du partage de compétences d’expertise. 534 La désimbrication des fonctions support, notamment de l’informatique, constituera cependant un point d’attention.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 COUR DES COMPTES -->
 
 Malgré des progrès récents, ce mode d’organisation, lié à l’attachement des médecins conseils à l’indépendance de leur pratique, ne facilite pas le travail en commun avec les services administratifs des CPAM. Le service médical a pris un retard important par rapport à ces dernières dans le développement d’une culture du reporting et du management par objectif. Le déploiement du nouvel outil informatique de gestion des activités du service médical, du projet « missions, organisation et performance » du service médical et du système de management intégré, qui couvre ce dernier, doit contribuer à améliorer ses performances.
 
@@ -5914,7 +5765,6 @@ La baisse des effectifs permanents des branches, prévue par les conventions ave
 L’ampleur de l’effort attendu de réduction d’effectifs accentue les interrogations sur le bien-fondé de la permanence du schéma d’organisation en vigueur des réseaux de caisses locales.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 #### Rééquilibrer plus fortement la charge d’activité et consolider les métiers et les expertises
 
@@ -5955,7 +5805,6 @@ Ces déséquilibres plaident en faveur d’un transfert plus ample de segments d
 [^536]: 536 Voir chapitre IX.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 À cette fin, il convient que les caisses nationales transfèrent des autorisations d’emplois « libérées » par des départs à la retraite à ces autres caisses. Dans la branche famille, le « jumelage » optionnel entre deux caisses, aujourd’hui peu développé, pourrait amorcer cette évolution. Dans l’ensemble des branches, la mise en œuvre d’une gestion prévisionnelle des emplois, des compétences et des organisations à cinq et dix ans est indispensable, comme la Cour l’a recommandé537, afin d’orienter les choix de recrutement et de formation, appréhendés au niveau des territoires.
 
@@ -5992,7 +5841,6 @@ Le regroupement au sein de chaque réseau, dans un cadre interdépartemental, de
 [^539]: 539 À propos des difficultés des caisses générales de sécurité sociale, multi-branches, voir Cour des comptes, « Les caisses de sécurité sociale en Guadeloupe, en Guyane et en Martinique : un redressement impératif », in La Sécurité sociale – Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, La Documentation française, disponible sur www.ccomptes.fr. 540 La condition de classement en zone de revitalisation rurale de toutes les communes a été supprimée. 541 Gestions budgétaire et comptable, suivi de la contractualisation et de la performance globale, pouvoir adjudicateur, obligations de l’employeur et gouvernance locale (conseils et conseils d’administration). Les fonctions de pilotage et d’aide au pilotage liées à la personnalité morale représentent respectivement 10 % et 8,5 % des ETP des CPAM et des Caf. Dans les plus petites caisses des deux réseaux, elles mobilisent en moyenne 24 ETP par CPAM et 15 ETP par Caf.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 Par rapport aux actuelles caisses départementales de petite taille, qui représentent plus de la moitié des caisses des réseaux de la Cnaf et de la Cnam, les nouvelles structures auraient des équipes de production de taille suffisante et conserveraient une diversité de missions et d’enjeux restant attractive pour de futurs recrutés. Le cas échéant, elles pourraient être mises en réseau, dans le cadre régional, avec d’autres caisses.
 
@@ -6037,7 +5885,6 @@ Depuis 2018, les opérations immobilières des bâtiments communs aux branches d
 [^542]: 542 Organisme de droit privé créé en 1969, il négocie et conclut en tant que fédération d’employeurs les conventions collectives nationales et assure d’autres missions d’intérêt commun aux organismes du régime général. 543 Un quart des CPAM et des Caf n’avaient pas adhéré au marché mutualisé de fourniture d’électricité en 2018, ni 16 % des CPAM au marché mutualisé des titres-restaurant (contre 6 % des Caf et aucune Carsat). 544 La branche maladie finance et suit les opérations concernant l’ensemble des CGSS et 24 unions immobilières. La Cnav fait désormais de même pour les Carsat.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 COUR DES COMPTES -->
 
 ##### 2 - La mutualisation de données
 
@@ -6072,7 +5919,6 @@ Cette redéfinition doit permettre de redéployer plus largement les activités 
 Enfin, il convient de réexaminer les prérogatives des conseils d’administration des caisses locales au vu de la réalité d’un encadrement de plus en plus étroit de l’exercice de leurs missions par les outils, les procédures et les objectifs définis ou mis à leur disposition par les caisses nationales.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 COUR DES COMPTES -->
 
 La Cour formule ainsi les recommandations suivantes :
 
@@ -6115,7 +5961,6 @@ L’extension à venir du périmètre de ses missions représente un nouveau dé
 [^548]: 548 Cour des comptes, Simplifier la collecte des prélèvements versés par les entreprises, rapport public thématique, La Documentation française, juillet 2016, 273 p., disponible sur www.ccomptes.fr. 549 Cour des comptes, Rapport de certification des comptes du régime général de sécurité sociale, exercice 2019, La Documentation française, mai 2020, 146 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 ### I - Une place de plus en plus centrale dans la collecte des prélèvements sociaux
 
@@ -6142,7 +5987,6 @@ LE RÉSEAU DES URSSAF : UN ÉLARGISSEMENT CONTINU DES MISSIONS, DE NOMBREUX CHAN
 Lecture : Cesu : Chèque emploi service universel ; Tese : Titre emploi service entreprise ; CEA : Chèque emploi associatif ; CNFE : centre national firmes étrangères ; CNTFS : centres nationaux de gestion des prélèvements sociaux des travailleurs frontaliers exerçant en Suisse. Note : à la différence des centres nationaux, les centres spécialisés assurent la gestion de certaines catégories de cotisants de manière mutualisée entre plusieurs Urssaf, mais sans atteindre le niveau national. Source : Cour des comptes, à partir de données transmises par l’Acoss
 
 <!-- p. 362 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 En 2019, le réseau des Urssaf a procédé à la collecte de 357,5 Md€ de prélèvements sociaux552 auprès de 9,5 millions de cotisants, dont 2,1 millions d’employeurs de salariés, 3,5 millions de travailleurs indépendants et 3,4 millions de particuliers employeurs. L’Urssaf Île-de-France assurait à elle seule la collecte d’environ un tiers de ces prélèvements et les quatre plus grandes Urssaf553 de près des deux tiers. Au-delà de l’hétérogénéité du tissu économique local, la centralisation croissante dans le cadre national de la collecte des prélèvements sociaux des entreprises de grande taille contribue à expliquer cet état de fait (voir II – C – infra).
 
@@ -6188,7 +6032,6 @@ Désormais, seule reste hors du périmètre des Urssaf la collecte des cotisatio
 [^556]: 556 Dans le cadre de l’Isu, la responsabilité juridique de la collecte relevait du RSI, certaines tâches essentielles étant cependant confiées au réseau des Urssaf, avant que cette responsabilité devienne conjointe aux deux réseaux en 2017. 557 Article 13 de la LFSS 2016. La collecte était auparavant déléguée par le RSI à des mutuelles et à un groupement d’assurance. 558 Soit les personnes affiliées à la Caisse nationale des barreaux français (CNBF) et celles affiliées aux régimes d'assurance vieillesse et invalidité-décès des professions libérales énumérées à l’article L. 640-1 du code de la sécurité sociale.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 ##### 2 - L’unification progressive de la collecte des prélèvements sociaux des employeurs de salariés
 
@@ -6239,7 +6082,6 @@ Recommandé par la Cour562, le transfert aux Urssaf d’ici 2022 de la collecte 
 [^560]: 560 Voir Cour des comptes, La Mutualité sociale agricole, rapport public thématique, La Documentation française, mai 2020, 162 p., disponible sur www.ccomptes.fr. 561 Il s’agit des cotisations de retraite des régimes dont l’ensemble des assurés relèvent d’un seul employeur (dont la RATP), des cotisations de retraite des régimes comptant moins de 500 employeurs redevables et acquittant globalement moins de 500 M€ de cotisations par an (principalement des régimes de retraite fermés, dont celui des mines) et la cotisation supplémentaire de retraite sur les émoluments et honoraires des notaires. 562 Voir le rapport précité sur la collecte des prélèvements versés par les entreprises. 563 Bien que prévue par la LFSS 2007, la délégation aux Urssaf du contrôle des cotisations de retraite complémentaire n’a jamais été appliquée.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 Dans le régime Agirc-Arrco, les droits à la retraite complémentaire des salariés sont fonction du montant des cotisations déclarées par leurs employeurs. Pour sécuriser les droits à la retraite, l’Agirc-Arrco recalcule les cotisations par salarié à partir notamment de leurs données de rémunération déclarées par la déclaration sociale nominative (DSN). Ces opérations de fiabilisation, essentielles à l’exactitude des droits des salariés au regard des cotisations, doivent impérativement être préservées.
 
@@ -6272,7 +6114,6 @@ En matière de contrôle des entreprises, la Cour a recommandé d’harmoniser l
 [^566]: 566 Sachant cependant que le premier acte juridique engageant le recouvrement forcé des créances est plus précoce pour la DGFiP et la DGDDI que pour les Urssaf. 567 Cour des comptes, La fraude aux prélèvements obligatoires, communication au Premier ministre, novembre 2019, 201 p., disponible sur www.ccomptes.fr.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 ### II - Des gains d’efficacité à mobiliser dans le cadre de l’organisation actuelle de la collecte
 
@@ -6320,7 +6161,6 @@ Depuis 2011, les Rar des artisans-commerçants s’améliorent graduellement et 
 [^568]: 568 Les taxations d’office désignent les prélèvements établis à titre provisionnel, sur la base des dernières rémunérations connues affectées d’une majoration, pour les cotisants n’ayant pas produit de déclaration avant la date limite. Le montant dû est régularisé si le cotisant transmet plus tard une déclaration, à moins qu’il ne règle la taxation d’office.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 ###### Graphique n° 34 : taux de restes à recouvrer à 15 mois au niveau national par catégorie de travailleur indépendant, y compris et hors taxations d’office (en %)
 
@@ -6359,7 +6199,6 @@ Un projet de transformation du système d’information cœur de métier intitul
 [^570]: 570 Cour des comptes, « Les caisses de sécurité sociale en Guadeloupe, en Guyane et à la Martinique : un redressement impératif », in Rapport sur l’application des lois de financement de la sécurité sociale, octobre 2018, p. 355-391, La Documentation française, disponible sur www.ccomptes.fr. 571 Avant cela, un premier projet avait été lancé en 2010, avant d’être rapidement interrompu pour laisser la place à un projet commun avec le RSI, lui-même abandonné en 2013.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Après une réorientation dès 2015572, le coût de ce projet, initialement sous-estimé, a été fortement réévalué. Sur le champ des seules dépenses sous-traitées573, le coût du projet est ainsi passé de 124 M€ d’après le plan de transformation du SI recouvrement de décembre 2015 à 163 M€ d’après la Cog État-Acoss 2018-2022 ; ce montant n’a pas été révisé depuis lors.
 
@@ -6398,7 +6237,6 @@ Le seuil à partir duquel une entreprise ayant plusieurs établissements a l’o
 [^574]: 574 Audit par l’Acoss de la gestion des incidents majeurs de production, juillet 2019. 575 Décret n° 2017-858 du 9 mai 2017.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 En contrepartie, la collecte des près de 340 000 comptes de
 
@@ -6431,7 +6269,6 @@ Note : à l’exception des centres Cesu (Saint-Étienne) et Pajemploi (Le Puy-e
 [^578]: 578 En 2019, les fonctions d’encadrement représentaient selon les Urssaf entre 7 et 12 % des effectifs.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 Malgré un recours très large aux outils de communication à distance, la multiplicité et la spécialisation inégale des sites dans les Urssaf compliquent le pilotage des activités par les responsables régionaux. Le maintien dans tous les départements de sites de production, qui se consacrent notamment à la gestion courante des comptes cotisants des employeurs privés, devrait ainsi être reconsidéré. Cette évolution des sites de production n’aurait pas de conséquence sur la situation actuelle d’un accueil physique des cotisants dans tous les départements.
 
@@ -6466,7 +6303,6 @@ S’agissant des irrégularités sur assiettes déclarées, outre la limitation 
 [^583]: 583 Du fait notamment de biais statistiques, dont l’absence de correction des biais de détection des irrégularités par les inspecteurs et contrôleurs chargés des contrôles sur pièces et sur place, ces estimations doivent être tenues pour des minima. 584 Ainsi que le suggère la littérature économique empirique. Voir pour une revue de littérature récente : James Alm, « What Motivates Tax Compliance? » [Quels sont les déterminants du consentement au prélèvement ?], Journal of Economic Surveys, vol. 33, n° 2, 2019, p. 353-388.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Sous réserve d’une fiabilité accrue des déclarations, les contrôles sur pièces et sur place de la situation des cotisants pourraient alors être plus nettement orientés vers la répression du travail dissimulé, à l’encontre de cotisants aux pratiques frauduleuses et dont le consentement au prélèvement n’aura pu être obtenu par d’autres moyens.
 
@@ -6501,7 +6337,6 @@ Cette fiabilisation bénéficierait aussi à la détermination des droits aux re
 [^588]: 588 Fiabilisation de la réduction générale de cotisations patronales ; rapprochement entre assiettes individuelles et agrégées ; rapprochement entre assiettes plafonnées et rémunérations individuelles pour la fiabilisation des droits à la retraite de base (Cnav). 589 Soit la somme en valeur absolue des redressements mis à la charge des cotisants et des restitutions en leur faveur.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 La généralisation par les Urssaf de contrôles automatisés de cohérence à grande échelle sur les données de la DSN par salarié apparaît donc indispensable. Le niveau des appels supplémentaires de cotisations qu’effectue Agirc-Arrco, soit environ 1 Md€ par an, afin d’assurer l’adéquation du montant des salaires sur lesquels sont assises les cotisations avec celui des salaires ouvrant des droits à retraite, atteste l’importance de cet enjeu financier, non seulement pour les retraites complémentaires à la suite du transfert de la collecte des cotisations aux Urssaf en 2022, mais aussi pour les branches du régime général elles-mêmes (155,9 Md€ de cotisations patronales et salariales des entreprises du secteur privé en 2019).
 
@@ -6538,7 +6373,6 @@ La rénovation des sites internet du réseau des Urssaf doit à cet égard être
 [^594]: 594 Pour le paramétrage ou l’ajout de nouveaux salariés au logiciel de paie. 595 Les données agrégées pourraient être reconstituées automatiquement à partir des données individuelles, préalablement à leur intégration au SNV2.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 La LFSS 2018 prévoyait par ailleurs la création d’un site internet destiné à présenter l’ensemble des instructions et circulaires relatives aux allègements et réductions de prélèvements sociaux596. La mise en ligne de ce site internet, initialement prévue le 1er janvier 2019, interviendrait au mieux courant 2020. Au-delà, l’ensemble des règles applicables aux prélèvements sociaux mériterait d’être rassemblé dans un recueil en ligne, sur le mode du Bulletin officiel des finances publiques (BOFiP).
 
@@ -6591,7 +6425,6 @@ Cette évolution permettrait, comme la Cour l’a recommandé599, d’accroître
 [^597]: 597 En métropole en 2018, 122 des 589 agents affectés à la réponse téléphonique étaient en CDD, avec un taux de rotation de 265 % (contre 18 % pour les agents en CDI). 598 En 2018, sur 116 accueils physiques, seuls 78 % proposaient uniquement un accueil sur rendez-vous et 25 % un espace en libre-service. 599 Voir la communication au Premier ministre précitée relative à la fraude aux prélèvements obligatoires.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 À cet égard, entre 2015 et 2019, les effectifs affectés aux contrôles ont globalement diminué (de 1 679 à 1 585 ETPMA). En leur sein, ceux dévolus aux contrôles d’assiette sur pièces ont augmenté (de 177 à 194), ceux consacrés aux contrôles d’assiette sur place ont baissé (de 1 205 à 1 096) et ceux affectés aux actions de LCTD ont été simplement préservés (passant de 297 à 295). Ces évolutions ont pu amoindrir celle du montant total des redressements, toutes actions de contrôle confondues, qui a stagné à 1,3 Md€ par an entre 2015 et 2018, avant d’augmenter à 1,4 Md€600 en 2019.
 
@@ -6624,7 +6457,6 @@ Au-delà, préalablement à la mise en œuvre d’une saisie conservatoire, il c
 [^602]: 602 Articles L. 8222-1 à L. 8222-5 code du travail. 603 Article L. 133-1 du code de la sécurité sociale. 604 Article L. 133-4-9 du code de la sécurité sociale. 605 En application de la loi du 23 octobre 2018 relative à la lutte contre la fraude, les inspecteurs du recouvrement peuvent désormais consulter le fichier des comptes bancaires (Ficoba), celui des contrats de capitalisation et d’assurance vie (Ficovie), la base nationale des données patrimoniales (BNDP) et la base des données relatives à la vente de biens immobiliers (Patrim).
 
 <!-- p. 386 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS __________
 
@@ -6663,7 +6495,6 @@ La Cour formule ainsi les recommandations suivantes :
 AAH  ............ Allocation aux adultes handicapés Acoss ............ Agence centrale des organismes de sécurité sociale AC ................ Artisans-commerçants ACS  ............. Assurance complémentaire santé Agirc  ........... Association générale des institutions de retraite des cadres ALD  ............ Affection de longue durée AME  ........... Aide médicale de l’État ANI .............. Accords nationaux interprofessionnels ANSM  ......... Agence nationale de sécurité du médicament et des produits de santé API ............... Allocation de parent isolé APLD  .......... Activité partielle de longue durée Arrco  ........... Association des régimes de retraite complémentaire ARS  ............. Agence régionale de santé ASF .............. Allocation de soutien familial Aspa  ............ Allocation de solidarité aux personnes âgées Atih .............. Agence technique de l’information sur l’hospitalisation AT-MP  ........ Accidents du travail - maladies professionnelles ATU  ............ Autorisation temporaire d’utilisation AVC ............. Accident vasculaire cérébral AVPF ........... Assurance vieillesse des parents au foyer BMAF .......... Base mensuelle des allocations familiales BNDP  .......... Base nationale des données patrimoniales BOFiP  ......... Bulletin officiel des finances publiques CANSSM ..... Caisse autonome nationale de sécurité sociale dans les mines CAQES  ....... Contrat d’amélioration de la qualité et de l’efficience des soins Cavimac  ...... Caisse d’assurance vieillesse, invalidité et maladie des cultes CCA  ............ Contrôles comptables d’assiette CCAM  ......... Classification commune des actes médicaux CCMSA  ...... Caisse centrale de la mutualité sociale agricole CCSS  ........... Commission des comptes de la sécurité sociale
 
 <!-- p. 390 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 CEA ............. Chèque emploi associatif Cesu ............. Chèque emploi service universel CEJ  .............. Contrat enfance jeunesse CEPS ............ Comité économique des produits de santé CNEDiMTS . Commission nationale d’évaluation des dispositifs médicaux et des technologies de santé CHU  ............ Centre hospitalier universitaire CMG ............ Complément de libre choix du mode de garde CMU-C  ....... Couverture maladie universelle complémentaire Cnaf .............. Caisse nationale des allocations familiales Cnam  ........... Caisse nationale de l’assurance maladie Cnav  ............ Caisse nationale d’assurance vieillesse CNAVPL  .... Caisse nationale d’assurance vieillesse des professions libérales CNBF  .......... Caisse nationale des barreaux français CNC  ............ Conseil national de la comptabilité CNDS  .......... Comité de normalisation des données sociales CNDSSTI  .... Caisse nationale déléguée pour la sécurité sociale des travailleurs indépendants CNFE ........... Centre national firmes étrangères CNIEG  ........ Caisse nationale des industries électriques et gazières CNMSS  ....... Caisse nationale militaire de sécurité sociale CNoCP  ........ Conseil de normalisation des comptes publics CNRACL  .... Caisse nationale de retraites des agents des collectivités locales CNSA  .......... Caisse nationale de solidarité pour l’autonomie CNTFS ......... Centres nationaux de gestion des prélèvements sociaux des travailleurs frontaliers exerçant en Suisse CPAM  ......... Caisse primaire d’assurance maladie CPOM  ......... Contrat pluriannuel d’objectifs et de moyens CPRP-RATP  Caisse de prévoyance et de retraite du personnel de la RATP CPRP-SNCF  Caisse de prévoyance et de retraite du personnel de la SNCF CPTS  ........... Communauté professionnelle territoriale de santé CRCF ........... Régime de retraite de la Comédie française CRDS  .......... Contribution pour le remboursement de la dette sociale CROP  .......... Régime de retraite de l’Opéra national de Paris CRPCEN  ..... Caisse de retraite et de prévoyance des clercs et employés de
 
@@ -6678,7 +6509,6 @@ LISTE DES ABRÉVIATIONS
 CSG  ............. Contribution sociale généralisée CSIS  ............ Conseil stratégique des industries de santé DCGDR ....... Directions régionales de l’assurance maladie DCS .............. Dépense courante de santé DGCS ........... Direction générale de la cohésion sociale DGDDI......... Direction générale des douanes et droits indirects DGFiP  ......... Direction générale des finances publiques DGOS  ......... Direction générale de l’offre de soins DM ............... Dispositifs médicaux DMS ............. Durées moyennes de séjour DNEF ........... Direction nationale d’enquêtes fiscales DOM  ........... Département d’outre-mer Drees  ........... Direction de la recherche, des études, de l’évaluation et des statistiques DRM ............ Dispositif de ressources mensuelles DSN  ............ Déclaration sociale nominative DSS  ............. Direction de la sécurité sociale EHLSA ........ Équipes hospitalières de liaison en addictologie Ehpad  .......... Établissement d’hébergement pour personnes âgées dépendantes EIR  .............. Échantillon inter-régimes de retraités ELSM  .......... Échelons locaux du service médical de l’assurance maladie ENIM ........... Établissement national des invalides de la marine ESMS ........... Établissements et services médico-sociaux ETP .............. Équivalent temps plein ETPMA ........ Équivalent temps plein en moyenne annuelle Fatiacl .......... Fonds de l’allocation temporaire d’invalidité des agents des collectivités locales Fedepsad ...... Fédération des prestataires de santé à domicile FCAT ........... Fonds commun des accidents du travail Fcata ............. Fonds commun des accidents du travail agricole Ficoba  ......... Fichier des comptes bancaires Ficovie ......... Fichier des contrats de capitalisation et d’assurance vie Fir ................. Fonds d’intervention régional FMESPP....... Fonds de modernisation des établissements de santé publics et privés FRR .............. Fonds de réserve pour les retraites
 
 <!-- p. 392 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 FSPOEIE ...... Fonds spécial des pensions des ouvriers des établissements industriels de l’État FSV .............. Fonds de solidarité vieillesse GHT ............. Groupement hospitalier de territoire HAD ............. Hospitalisation à domicile HAS ............. Haute Autorité de santé HCAAM....... Haut conseil pour l’avenir de l’assurance maladie HCFP ........... Haut Conseil des finances publiques Igas ............... Inspection générale des affaires sociales IGF ............... Inspection générale des finances Ircantec......... Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques LFSS ............ Loi de financement de la sécurité sociale LPFP ............ Loi de programmation des finances publiques LPPR ............ Loi de programmation pluriannuelle de la recherche M€ ................ Million d’euros MCO ............ Médecine-chirurgie-obstétrique Md€ .............. Milliard d’euros MDPH .......... Maison départementale des personnes handicapées MSA ............. Mutualité sociale agricole NABM  ........ Nomenclature des actes de biologie médicale NGAP .......... Nomenclature générale des actes professionnels OCDE .......... Organisation de coopération et de développement économiques OGD ............. Objectif global de dépenses médico-sociales Ondam .......... Objectif national des dépenses d’assurance maladie PCG .............. Plan comptable général Paerpa .......... Parcours de santé des personnes âgées en risque de perte d’autonomie Patrim  .......... Base des données relatives à la vente de biens immobiliers PIB ............... Produit intérieur brut PL ................. Professions libérales PLFSS .......... Projet de loi de financement de la sécurité sociale PMSI ............ Programme de médicalisation des systèmes d’information PSU .............. Prestation de service unique Ralfss  .......... Rapport sur l’application des lois de financement de la sécurité
 
@@ -6737,7 +6567,6 @@ Dans le contexte de déploiement des communautés pluriprofessionnelles territor
 En effet, dans l’objectif d’améliorer la fluidité des parcours de soins, notamment en ce qui concerne les transitions ville/hôpital, il est primordial de trouver la bonne articulation entre les CPTS et les GHT, qui apparaissent, grâce à leurs projets médicaux, comme le bon niveau pour nouer des partenariats avec les CPTS. L’évolution des besoins de prises en charge de la population comme la nécessaire efficience dans l’utilisation des ressources, notamment médicales, montrent l’importance de l’organisation d’une réponse graduée et structurée sur l’ensemble des territoires.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 Or, on constate actuellement une grande diversité dans la structuration des GHT, la densité de leur maillage territorial et leur articulation avec les établissements médico-sociaux. Ainsi, fin 2019, si le GHT métropolitain moyen couvre une population de 472 000 habitants pour une superficie de 4 340 km2, cette moyenne agrège une grande diversité de situations. En effet, 40 % des GHT ont un périmètre infra-départemental, 30 % départemental et 30 % supra-départemental. Ils sont composés de 2 à 20 établissements, et l’intégration des établissements médico-sociaux (ESMS) demeure marginale, concernant essentiellement les EHPAD.
 
@@ -6768,7 +6597,6 @@ Concernant la fiabilité de nos indicateurs, si la Cnam a pris en compte les rem
 Enfin, l’Assurance compte parmi ses actions prioritaires celle d’accroître la capacité de ses systèmes d’information à prévenir et détecter automatiquement les erreurs, dans un contexte où les temps de traitement doivent être rapides et où la volumétrie des actes à contrôler rend matériellement impossible un contrôle humain d’une envergure et d’une profondeur suffisantes. Ainsi, des actions structurelles fortes de modernisation de nos outils et de nos systèmes d’information ont été engagées. Des projets majeurs de nature à fiabiliser la liquidation des remboursements de frais de santé (Météore et Arpège notamment) intègrent ainsi, ab initio, des objectifs de maitrise des risques. Je tiens à préciser qu’il s’agit de projets informatiques dont les calendriers sont déjà très resserrés et qui, au regard de leur technicité et des risques systémiques qu’ils comportent, nécessitent d’être conduits dans des conditions optimales afin d’assurer leur réussite et ne pourraient prendre le risque d’être accélérés plus encore.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 Je souhaiterais enfin préciser quelques points qui ne me semblent pas donner une représentation adéquate de la situation. La Cour note ainsi que malgré des progrès récents, le service médical a pris un retard important par rapport aux CPAM dans le développement d’une culture du reporting et du management par objectif. Or, il me paraît important de souligner la mise en place par le service médical d’un dispositif de contrôle interne unifié ainsi que l’évolution de son système d’information (projet MATIS sur la gestion des indemnités journalières) qui facilitera sa gestion et son reporting.
 
@@ -6795,7 +6623,6 @@ Pour répondre aux enjeux que la Cour identifie concernant les organismes de pet
 La mise en place de caisses interdépartementales paraît en décalage avec les ambitions de présence territoriale, non seulement en terme opérationnel (maillage des accueils) mais aussi institutionnel. Par ailleurs, au-delà du problème de principe d’un éloignement territorial, engager un nouveau cycle de fusions de caisses serait une démarche coûteuse et complexe qui n’apporterait pas de réponse rapide aux problèmes concrets que rencontrent les organismes de petite taille, en termes d’accès aux expertises rares notamment. Sur ce champ, la branche privilégie la voie des coopérations régionales.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 Je tiens enfin à insister sur le fort attachement de la Cnam à une organisation départementale de ses structures, maillage indispensable pour assurer un service public de proximité.
 
@@ -6838,7 +6665,6 @@ rappelée. Ses résultats montrent qu’un effort significatif a été réalisé
 S’agissant de l’accueil du jeune enfant, première politique publique soutenue par le Fonds national d’action sociale, le tableau dressé par la Cour montre le ralentissement du flux de créations de places de crèches cofinancées par des collectivités locales ou des employeurs et l’essor dans les dernières années des microcrèches aux tarifs libres, sans cofinanceur, payées par les familles elles-mêmes aidées par le complément mode de garde. Cette situation est liée à un contexte plus tendu pour les finances locales qui tend à favoriser ce secteur moins régulé. Ce phénomène ne nous semble cependant pas remettre en cause les mérites du modèle de la Psu, dont la Cour montre d’ailleurs dans un encadré les importants effets redistributifs.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 Les inégalités territoriales que souligne la Cour sont réelles. Elles mériteraient cependant d’être revues dans leur présentation. En effet, en n’intégrant dans les dépenses que les seuls crédits d’action sociale, la Cour met uniquement en lumière l’apport de la Branche en matière d’accueil collectif, l’accueil individuel étant financé par le Fnpf. Dès lors, en l’état, les inégalités mises en exergue sont plus le reflet des écarts dans la structure de l’offre d’accueil que dans l’implication financière de la branche au profit des 0-3 ans.
 
@@ -6877,7 +6703,6 @@ La Cnaf a par ailleurs pour objectif dans le cadre de la Cog de développer la c
 Enfin, et au-delà du programme d’évaluation existant qui permet de mesurer régulièrement les effets de nos dispositifs, l’obtention de meilleures données de pilotage constitue l’une des trois dimensions essentielles du programme de refonte du système d’information de l’action sociale (programme Omega).
 
 <!-- p. 408 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 ###### Recommandation 24
 
@@ -6918,7 +6743,6 @@ Resserrer les réseaux de caisses locales en créant, notamment dans les territo
 La Cnaf est défavorable à la création de caisses interdépartementales pour plusieurs raisons :
 
 <!-- p. 410 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 - La départementalisation des Caf n’a été achevée que fin 2017 avec la fusion des Caf de Pau et de Bayonne ; la Cnaf veut désormais capitaliser sur un réseau totalement aligné sur la maille départementale.
 
@@ -6943,7 +6767,6 @@ Cette recommandation concerne principalement l’allocation de soutien familial,
 L’article L. 122-9 du code de la sécurité sociale prévoit le cas de figure dans lequel l’organisme déléguant conserve la responsabilité des
 
 <!-- p. 412 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 <!-- tableau id=p412-t154 pages=412 -->
 |  |
@@ -6981,7 +6804,6 @@ Depuis 2018, les interruptions de services n’ont eu que de faibles répercussi
 Enfin, l’Acoss relève que l’ensemble des mesures prises pour la maîtrise du système d’information a été éprouvé, dans le cadre de la crise sanitaire : en près d’une semaine, plus de 12 000 salariés ont été mis en situation de télétravailler, permettant d’assurer la continuité de la production, y compris sur la téléphonie, permettant de faire face à des afflux massifs de cotisants sur les sites internet comme sur les plates-formes téléphoniques.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 ###### Concernant la rationalisation à poursuivre de l’organisation et des moyens
 
@@ -7014,7 +6836,6 @@ Au-delà, la recherche de l’efficience de la dépense immobilière gagnerait �
 La proposition de remettre en cause la présence de sites de production sans « conséquence sur la situation actuelle d’un accueil physique des cotisants dans tous les départements » est contradictoire avec les assertions relatives à une « taille critique » : réduire certains sites à l’accueil du public aboutirait précisément à des sites comprenant encore moins de personnel. Par ailleurs, le niveau de complexité des situations prises en charge le plus souvent en accueil physique dans le cadre de rendez-vous suppose une maîtrise des activités de gestion de production :
 
 <!-- p. 416 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 apporter une réponse satisfaisante aux usagers dans le cadre de rendez-vous peut supposer de recourir à des collaborateurs maîtrisant les transactions réalisées dans le cadre de la production.
 
@@ -7059,7 +6880,6 @@ Ce projet n’appelle pas d’observations particulières de ma part. La MSA sou
 La MSA poursuit les travaux de fiabilisation de l’EIRR (Echanges inter-régimes de retraite), et elle étudiera un dispositif d'amélioration de l'information pour les assurés ne liquidant pas leur pension à taux plein.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 COUR DES COMPTES -->
 
 ###### RÉPONSE DU DIRECTEUR GÉNÉRAL DU GIE AGIRC-ARRCO
 
@@ -7100,6 +6920,5 @@ L’Agirc-Arrco aura à cœur de mettre au service de ce projet son expérience 
 Compte tenu de l’importance de ses ressources humaines actuellement affectées à l’encaissement/ recouvrement et à la fiabilisation DSN, le régime Agirc-Arrco sera particulièrement attentif aux conséquences et aux perspectives du projet pour les salariés concernés. Des investissements informatiques et humains importants ont été réalisés. Ils doivent être capitalisés au bénéfice de projets et d’autres acteurs de la protection sociale pour permettre de fiabiliser les données.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 COUR DES COMPTES -->
 
 Enfin, l’Agirc-Arrco entend pleinement jouer dans le schéma cible son rôle de co-traitant de l’Acoss dans le respect du champ de responsabilité de chacun des organismes, d’une part en participant aux opérations de fiabilisations de la DSN aux côtés des équipes des Urssaf et d’autre part en exerçant pleinement ses responsabilités de contrôle des opérations de recouvrement des cotisations ainsi confiées à l’opérateur Acoss.

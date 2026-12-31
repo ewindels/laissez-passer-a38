@@ -26,7 +26,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 ## ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -41,7 +40,6 @@ errata:
 ###### Rapport d’activité – septembre 2022
 
 <!-- p. 3 -->
-<!-- entete-page:  3 -->
 
 ## Sommaire
 
@@ -79,14 +77,12 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Rapport d’activité 2021 – 2022 de l’APE -->
 
 « L’État actionnaire est l’acteur le mieux positionné pour stabiliser le capital d’entreprises stratégiques et souveraines, contribuer à des structurations ou restructurations majeures de filières, soutenir des entreprises viables dans des transitions délicates, accompagner les entreprises dans leur développement mais aussi dans leurs grandes transformations et conduire des opérations de consolidation complexes »
 
 ###### Bruno Le Maire, ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
 <!-- p. 5 -->
-<!-- entete-page:  5 -->
 
 ## Avant-propos
 
@@ -99,7 +95,6 @@ Notre indépendance énergétique passe aujourd’hui par trois leviers : la s
 Protéger les Français, c’est aussi prendre la mesure des enjeux climatiques. Les entreprises à participations publiques, chacune dans leur secteur (énergie, télécoms, transport terrestre et aérien etc.), ont un rôle déterminant à jouer dans la transition énergétique. L’État a ainsi réhaussé son niveau d’exigences environnementales vis-à-vis de ces entreprises. L’APE a ainsi élaboré une
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Rapport d’activité 2021 – 2022 de l’APE -->
 
 Charte RSE afin d’inciter les entreprises du portefeuille à se doter d’engagements clairs, d’une feuille de route RSE ambitieuse et suivie par la gouvernance, et à inclure des critères extra-financiers de rémunération des dirigeants.
 
@@ -110,7 +105,6 @@ Présent dans plus de 80 entités, l’État actionnaire s’inscrit ainsi dans 
 Bruno Le Maire, ministre de l’Économie, des Finances et de la Souveraineté industrielle et numérique
 
 <!-- p. 7 -->
-<!-- entete-page:  7 -->
 
 ## Quatre questions au Commissaire aux participations de l’État
 
@@ -141,7 +135,6 @@ Par ailleurs, la guerre russe en Ukraine, depuis février 2022, est venue accent
 - la disruption numérique et technologique qui bouleverse également profondément les marchés et les modèles d’activités des entreprises.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ample cartographie du marché des nouvelles mobilités. Le positionnement des différentes sociétés du portefeuille permet d’identifier de potentiels rapprochements ou consolidations et d’envisager des partenariats avec des acteurs extérieurs.
 
@@ -164,7 +157,6 @@ En matière de cybersécurité, il s’agit de déterminer les enjeux clefs de l
 ###### Très présente dans le secteur des transports, de la mobilité et de l’automobile, l’APE dispose ainsi d’une
 
 <!-- p. 9 -->
-<!-- entete-page:  9 -->
 
 ## Principales participations de l’État
 
@@ -228,7 +220,6 @@ Au sein de chaque secteur, la taille des cercles est proportionnelle à la part 
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Missions et doctrine
 
@@ -283,7 +274,6 @@ qui accélèrent considérablement la transformation des modèles économiques�
 ###### ENCOURAGER l’exemplarité en matière de rémunération, d’égalité et de responsabilité sociale et environnementale.
 
 <!-- p. 13 -->
-<!-- entete-page: Panorama général 13 -->
 
 ## Impacts de la guerre en Ukraine sur le portefeuille de l’État actionnaire
 
@@ -300,7 +290,6 @@ Les entreprises les plus exposées au marché russe ont rapidement pris des mesu
 Les entreprises du portefeuille de l’APE ont également subi les impacts indirects de la guerre. En tant que premier consommateur industriel d’électricité en France, le groupe SNCF a été touché par
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### Ukraine, alors que neuf lancements Soyouz étaient encore à effectuer en 2022.
 
@@ -311,7 +300,6 @@ Le groupe SNCF, dont les échanges avec la Russie sont historiquement faibles, s
 Après avoir suspendu leurs activités en Russie, certaines entreprises ont cédé les activités concernées, lorsque cela était possible. Le conseil d’administration de
 
 <!-- p. 15 -->
-<!-- entete-page: Panorama général 15 -->
 
 ## L’APE face aux enjeux d’indépendance énergétique
 
@@ -344,7 +332,6 @@ En France, la consommation finale d’énergie s’est élevée en 2020 à 1 6
 La crise sanitaire a provoqué un ralentissement de l’activité économique mondiale. La reprise économique engendrée par la levée progressive des restrictions a été plus rapide que prévu. Ceci a généré un décalage entre l’offre et la demande d’énergie et donc une augmentation des prix dès la mi-2021, qui s’est poursuivie début 2022. Ces facteurs ont conduit à une hausse inédite des prix de l’électricité, notamment sur le marché européen.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### français et européen ainsi qu’au remplissage des stocks de gaz pour l’été 2022.
 
@@ -369,7 +356,6 @@ Lors de son discours de politique générale le 4 juillet 2022, la Première m
 Depuis, l’embargo européen sur le charbon et le pétrole russe et la baisse constante des exportations de gaz russe placent les pays européens, et notamment la France, dans une situation énergétique délicate et inédite. La France doit au demeurant faire face, dans le même temps, à des tensions sans précédent sur la disponibilité de ses installations de production nucléaire. Engie, principal importateur de gaz en France, a contribué à diversifier les origines géographiques de l’approvisionnement
 
 <!-- p. 17 -->
-<!-- entete-page: Panorama général 17 -->
 
 ## Responsabilité sociale, sociétale et environnementale
 
@@ -392,7 +378,6 @@ Afin que ces attentes soient relayées auprès des entreprises, un dialogue rég
 (ii)  Plus spécifiquement, l’APE a précisé ses attentes en matière de réduction des émissions de gaz à effet de serre. L’objectif est de s’assurer que la stratégie des entreprises et les moyens associés sont compatibles avec l’Accord de Paris. Il est notamment attendu que les entreprises mesurent leur empreinte carbone de manière exhaustive (émissions directes et indirectes), se fixent des objectifs de réduction de leurs émissions – pour les émetteurs les plus significatifs, en cohérence avec l’Accord de Paris –,
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ##### La performance RSE du portefeuille APE
 
@@ -411,7 +396,6 @@ Avec 100 % des entreprises cotées et des grandes entreprises non cotées du p
 Pour atteindre cet objectif, la démarche RSE de l’APE repose sur 4 piliers : (i) renforcer le dialogue actionnarial sur les enjeux RSE avec les entreprises du portefeuille, (ii) poursuivre la démarche de formation et sensibilisation des collaborateurs de l’APE sur les enjeux RSE, (iii) assurer le suivi des performances RSE du portefeuille, (iv) accompagner les entreprises et contribuer au partage des meilleures pratiques. Afin d’accélérer sur ce dernier point, début juin 2022, l’APE a lancé un groupe de partage de bonnes pratiques : le cercle des directeurs RSE de l’APE.
 
 <!-- p. 19 -->
-<!-- entete-page: Panorama général 19 -->
 
 ## Gouvernance et nominations
 
@@ -452,7 +436,6 @@ Parmi les 20 premières sociétés du portefeuille, 11 d’entre elles ont une 
 2  –  La loi n° 2019-486 du 22 mai 2019, dite loi PACTE, a habilité le Gouvernement à transposer la directive UE 2017/828 du 17 mai 2017, modifiant la directive 2007-1936 en vue de promouvoir l’engagement à long terme des actionnaires (SRD II). L’ordonnance n° 2019-1234 du 27 novembre 2019 complétée par le décret n° 2019‑1235 du même jour a transposé la directive 2007/36/CE.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ##### La nomination des dirigeants et administrateurs
 
@@ -471,7 +454,6 @@ La capacité à identifier et recruter les profils d’administrateurs les plus 
 1  –  Hors administrateurs élus par les salariés actionnaires, les élus, les personnalités qualifiés, et participants au conseil qui n’ont pas de statut d’administrateur. Les 300 représentants de l’État comprennent les représentants de l’État au sens de l’article 4 de l’ordonnance du 20 août 2014, les administrateurs proposés par l’État et les administrateurs nommés par décret.
 
 <!-- p. 21 -->
-<!-- entete-page: Panorama général 21 -->
 
 ## Organisation
 
@@ -528,7 +510,6 @@ Regroupées en quatre directions de participations, les équipes en charge du su
 ###### Énergie
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## 83 entités relevant du périmètre de l’Agence des participations de l’État
 
@@ -541,7 +522,6 @@ n TRANSPORTS Aéroport de Bordeaux – Mérignac Aéroport de la Réunion – Ro
 n INDUSTRIE Airbus Group SE Chantiers de l’Atlantique Civipol Dassault Aviation Défense Conseil International (DCI) GIAT Industries KNDS NV La Monnaie de Paris Naval Group Odas Renault SA Safran SNPE SOGEPA Sofema TechnicAtome Thales n SERVICES ET FINANCE Arte France Bpifrance EPIC Casino d’Aix-les-Bains Consortium de réalisation (CDR) Dexia France Médias Monde France Télévisions IN Groupe La Française des Jeux (FDJ) La Poste Orange Radio France Semmaris Société de prise de participation de l’État (SPPE) Société pour le logement intermédiaire (SLI)
 
 <!-- p. 23 -->
-<!-- entete-page: Panorama général 23 -->
 
 ###### n ENTITÉS DANS LESQUELLES L’ÉTAT DÉTIENT UNE SEULE ACTION
 
@@ -554,7 +534,6 @@ Ainsi par exemple, seule l’entité de tête de la SNCF est mentionnée alors q
 Par ailleurs, la liste comprend les participations détenues via une holding transparente dont la totalité du capital est détenu par l’État (ex. KNDS NV détenue via GIAT Industries)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Chiffres clés
 
@@ -585,7 +564,6 @@ Frais de gestion de l’APE. Ils ont représenté en 2021 près de 10,35 M€. 
 Les 20 premières entreprises du portefeuille employant plus de 4 000 salariés rassemblaient un effectif global d’environ 1,66 million de collaborateurs en 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: Panorama général 25 -->
 
 41 %
 
@@ -630,7 +608,6 @@ Montant des dividendes reçus par l’État actionnaire en 2021 dont 916 M€ e
 ###### Nucléaire de 50 M€ ; – rachat auprès de l’EPIC Bpifrance de 15 513 760 actions EDF (soit 0,48 % du capital d’EDF) pour 117 M€.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Faits marquants
 
@@ -641,7 +618,6 @@ Montant des dividendes reçus par l’État actionnaire en 2021 dont 916 M€ e
 18 août 2021 : Orano et les électriciens allemands PreussenElektra, RWE, ENBW et Vattenfall ont signé le 18 août 2021 un ensemble de contrats pour un montant total de plus d’ 1 Md€ concernant le retour de l’intégralité des déchets radioactifs allemands encore entreposés au sein de l’usine Orano La Hague après le retraitement de 5 310 tonnes de combustibles usés dans cette même usine de 1977 à 1991. Conformément aux clauses prévues dans les contrats, les déchets issus du retraitement doivent être retournés en Allemagne. Plus de 97 % du total de la radioactivité a d’ores et déjà été renvoyé. Après concertation entre les électriciens allemands et Orano, avec l’accord des autorités allemandes et françaises, le reliquat de déchets sera retourné sous forme de déchets vitrifiés de haute activité et d’emballages de transport usagés d’éléments combustibles d’ici 2024.
 
 <!-- p. 27 -->
-<!-- entete-page: Panorama général 27 -->
 
 15 septembre 2021 : L’Australie annonce renoncer au programme relatif à la fourniture de 12 sous-marins par Naval Group qui devait lier les deux parties jusqu’en 2040. Cette résiliation inattendue, fondée sur un revirement stratégique du client et non sur une mauvaise performance de Naval Group, suscite une mobilisation sans précédent de l’entreprise afin d’en limiter l’impact. Il s’agit en premier lieu des personnels jusqu’ici impliqués sur le programme, tant en France qu’en Australie. Par ailleurs, l’annonce par la Grèce en avril 2022 de l’achat de trois frégates de défense et d’intervention confirme la capacité de Naval Group à remporter des contrats à l’export sur des programmes complexes. Enfin, les accords signés en juin 2022 entre les deux parties permettant une compensation financière versée par l’Australie au titre de la résiliation viennent refermer ce chapitre.
 
@@ -652,7 +628,6 @@ Montant des dividendes reçus par l’État actionnaire en 2021 dont 916 M€ e
 8 novembre 2021 : Eramet a annoncé la relance de la construction de son usine de lithium en Argentine, qu’elle contrôlera à 50,1 %, en partenariat avec le groupe sidérurgique chinois Tsingshan, qui en détiendra 49,9 %, visant une production annuelle de 24 000 T de lithium pour sa première phase, soit 500 000 véhicules électriques environ, à partir de début 2024. Le projet avait été mis sous cocon en avril 2020 dans le contexte de la crise sanitaire. La taille du gisement permet d’envisager des extensions ultérieures selon les souhaits des deux partenaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport d’activité 2021 – 2022 de l’APE -->
 
 1er décembre 2021 : Gain de l’appel d’offre pour le renouvellement de la concession d’Antalya de 2027 à 2051 par un groupement formé par TAV Airports (51 %), membre du Groupe ADP, et Fraport (49 %). Le loyer total de la concession est de 7,25 Md€ (hors TVA), dont 25 % (1,8 Md€) d’avance. L’investissement, visant à augmenter les capacités de l’aéroport d’Antalya à 80 millions de passagers par an (soit plus du double des capacités actuelles), est estimé à environ 765 M€.
 
@@ -665,7 +640,6 @@ Montant des dividendes reçus par l’État actionnaire en 2021 dont 916 M€ e
 24 février 2022 : Nouveau décret statutaire de la RATP, qui modernise le fonctionnement et la gouvernance de la RATP. Ce décret prévoit notamment une réduction de la taille du conseil d’administration de 27 à 15 membres (pour son prochain renouvellement en 2024).
 
 <!-- p. 29 -->
-<!-- entete-page: Panorama général 29 -->
 
 5 avril 2022 : EDF annonce le succès de son augmentation de capital d’un montant de plus de 3,150 Md€ avec maintien du droit préférentiel de souscription, à laquelle l’État a souscrit à hauteur de sa quote-part de 83,88 % du capital de la société, soit environ 2,7 Md€. L’État contribue ainsi, en tant qu’actionnaire avisé de long terme, à sécuriser la situation financière d’EDF et sa capacité de financement à court et moyen terme, et permet à l’entreprise de poursuivre sa stratégie de développement rentable dans le cadre de la transition énergétique.
 
@@ -676,7 +650,6 @@ Montant des dividendes reçus par l’État actionnaire en 2021 dont 916 M€ e
 21 juin 2022 : Eramet a signé la cession de sa filiale Aubert & Duval, un des leaders mondiaux des aciers de hautes performances, des superalliages, du titane et de l’aluminium, et un fournisseur stratégique pour la filière aéronautique, à un consortium composé d’Airbus, Safran et Tikehau Ace Capital. L’opération avait été annoncée le 22 février 2022 et devrait être finalisée d’ici la fin de l’année. Dans le cadre de cette opération, l’État met en place une action spécifique dans Aubert & Duval afin de protéger les actifs et activités sensibles de cette entreprise au titre de la défense nationale.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Gestion du portefeuille
 
@@ -715,7 +688,6 @@ En termes de répartition sectorielle de la valeur, la prédominance du secteur 
 Engie 6 313 M€ Eramet 773 M€ ADP 6 055 M€
 
 <!-- p. 31 -->
-<!-- entete-page: Panorama général 31 -->
 
 ##### Participations de l’État dans les entreprises cotées au 30 juin 2022
 
@@ -765,7 +737,6 @@ négative de la valorisation du portefeuille coté sur la période (-5,8 % vs.
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ##### Une gestion adaptée du portefeuille, marquée par la crise sanitaire et la guerre russe en Ukraine
 
@@ -792,7 +763,6 @@ L’État a enfin acquis 10 % du capital d’Orano auprès de la banque Natixi
 Le secteur des matières premières a également été impacté par la crainte du ralentissement économique (-4,0 % pour l’indice sectoriel européen entre le 30 juin 2021 et 30 juin 2022). Eramet, en fort rebond (+80,1 %), a bénéficié des perspectives d’évolution des prix des minerais et alliages de manganèse et du nickel dans un contexte de fort intérêt des investisseurs pour les métaux de la transition énergétique.
 
 <!-- p. 33 -->
-<!-- entete-page: Panorama général 33 -->
 
 ##### Évolution du portefeuille coté de l’APE comparé au CAC 40 depuis janvier 2021
 
@@ -867,7 +837,6 @@ Le secteur aéronautique, enfin, qui représente 29,2 % de la valeur du portef
 ###### juin-22
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport d’activité 2021 – 2022 de l’APE -->
 
 <!-- tableau id=p034-t143 pages=34 -->
 - **Titre** : Figure  6. Composition sectorielle du portefeuille coté
@@ -894,7 +863,6 @@ Fortes de cette situation exceptionnelle, les entreprises du portefeuille de l�
 L’État a en outre renouvelé son choix, opéré depuis 2015 – à l’exception de l’année 2018 – de recevoir le versement des dividendes versés par EDF en actions à hauteur de 1,2 Md€ en 2021.
 
 <!-- p. 35 -->
-<!-- entete-page: Panorama général 35 -->
 
 <!-- tableau id=p035-t138 pages=35 -->
 - **Titre** : Figure  7. Dividendes perçus par l’État des entreprises cotées et non cotées du portefeuille (Md€)
@@ -929,7 +897,6 @@ Ce chiffre se décompose en un rendement du dividende de +1,5 % en moyenne pou
 ###### * Entre le 31 décembre 2018 et le 30 juin 2022
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Synthèse des comptes combinés (2021) de l’État actionnaire
 
@@ -966,7 +933,6 @@ La crise sanitaire a continué à affecter de façon significative le secteur de
 Ainsi pour le secteur aéronautique, depuis la mise à l’arrêt brutale du transport aérien au printemps 2020, la reprise du trafic en France et dans le monde se fait au rythme de l’évolution des mesures de restriction à la mobilité applicables dans chaque pays (confinements, quarantaines, fermetures de frontières, etc.) en fonction de l’évolution de la pandémie et notamment de la propagation des nouveaux variants du Covid-19. Au 31 décembre 2021, le trafic passager du groupe ADP est en hausse de +37,2 % par rapport à la même période en 2020 et à 45,6 % du niveau du trafic 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: Panorama général 37 -->
 
 ###### Enjeux stratégiques
 
@@ -1007,7 +973,6 @@ décembre 2019 l’État et les Régions ont la faculté de lancer des appels d�
 - ouverture en décembre 2023 pour les transports ferroviaires conventionnés (transports régionaux, trains d’équilibre du territoire), les transporteurs conventionnés (TER, INTERCITES), les Régions ou l’État devront organiser un appel d’offres à la fin des différents contrats d’exploitation ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport d’activité 2021 – 2022 de l’APE -->
 
 - ouverture progressive à la concurrence
 
@@ -1046,7 +1011,6 @@ et Île-de-France Mobilités (IDFM) couvrant la période 2021-2024 a été sign�
 contrat de performance pour la période 2021-2030 qui fixe les grands axes stratégiques poursuivis qui permettront le développement durable du mode ferroviaire, sur la base d’un modèle économique soutenable. Celui-ci vise à augmenter la part modale du train en accroissant les trafics ferroviaires de voyageurs et de marchandises et à maximiser les avantages socio-économiques qu‘offre le train : un haut niveau de sécurité, des gains de temps et des dessertes au cœur des villes, une faible empreinte écologique. Plusieurs indicateurs rendront compte de la performance générale attendue sur le réseau ferré national. Pour atteindre ces objectifs, SNCF Réseau et l’État veilleront conjointement à l’amélioration de la qualité de service offerte à tous les clients, la réalisation d’un effort durable de rénovation et de modernisation du réseau et un retour à l’équilibre des cash-flows assuré à partir de 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: Panorama général 39 -->
 
 ###### 1 Md€ d’encours, à travers de nouvelles levées de fonds.
 
@@ -1075,7 +1039,6 @@ L’État a participé à Ace Aéro Partenaires à hauteur de 200 M€, dont 5
 ###### Le 1er juin 2021, les trois ports de l’axe Seine, à savoir les grands ports maritimes
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport d’activité 2021 – 2022 de l’APE -->
 
 du Havre, de Rouen et le port autonome de Paris, ont fusionné en un établissement unique pour devenir le « Grand port fluvio-maritime de l’Axe Seine », aussi dénommé Haropa Port. À cette date, il constitue le premier port de France et le cinquième port nord-européen, de dimension mondiale.
 
@@ -1108,7 +1071,6 @@ Le 4 mai 2021, les opérations de financements et de reconstitution des fond
 Les comptes des groupes Areva et Orano sont enregistrés par la méthode de l’intégration globale dans les états financiers combinés. Ces opérations ont par conséquent été neutralisées
 
 <!-- p. 41 -->
-<!-- entete-page: Panorama général 41 -->
 
 ##### Données chiffrées des comptes combinés de l’État actionnaire
 
@@ -1158,7 +1120,6 @@ Le chiffre d’affaires du secteur Energie a augmenté de 16,7 Md€, soit 24�
 Le chiffre d’affaires du secteur Transports (domaines aérien, ferroviaire, autoroute et maritime) a augmenté de 5,9 Md€ sur l’exercice, soit 15 %. Cette amélioration est due essentiellement aux impacts du ferroviaire, en particulier SNCF, dont le chiffre d’affaires a augmenté sur la période de 4,8 Md€ (passant ainsi de 30,0 Md€ en 2020 à 34,7 Md€ en 2021). Cette hausse s’explique tout d’abord par une reprise de l’activité SNCF Voyageurs – TGV Intercités (Longue distance), suite à une année 2020 fortement marquée par la crise sanitaire, mais reste très en deçà de la performance 2019 (-31 % du trafic) du fait notamment des mesures prises sur le 1er semestre 2021 (e.g., 3e confinement). Par ailleurs, Geodis, sa filiale spécialisée en logistique, a réalisé une très bonne performance sur 2021, conduisant à modifier sensiblement l’équilibre des activités au sein du portefeuille SNCF.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport d’activité 2021 – 2022 de l’APE -->
 
 rapport à l’exercice précédent, passant de -6,8 Md€ en 2020 à 9,0 Md€ en 2021. Cette évolution est liée à une amélioration de l’ensemble des indicateurs financiers : hausse de l’EBITDA, plus-values sur cession d’actifs, notamment du groupe Ermewa par la SNCF (+1,1 Md€), reprises de provisions (vs. dotations sur 2020), amélioration du résultat financier et du résultat des sociétés intégrées par mise en équivalence (en particulier Renault et Engie).
 
@@ -1215,7 +1176,6 @@ Les investissements du groupe EDF se sont élevés à 20,0 Md€ (18,6 Md€ en
 ###### Au total, le résultat net de l’ensemble combiné est en nette augmentation par
 
 <!-- p. 43 -->
-<!-- entete-page: Panorama général 43 -->
 
 Ils sont essentiellement constitués par des dépenses d’investissements chez SNCF Réseau au titre des infrastructures ferroviaires pour un montant de 5,4 Md€. Il s’agit d’investissements de régénération du réseau (renouvellements de voies, déploiement de la fibre optique, signalisation et commande centralisées réseau) et de conformité du réseau et de développement en cours (EOLE, CDG Express, projets régionaux de développement). À noter également l’acquisition et la rénovation de matériel ferroviaire et routier pour 1,1 Md€ et des investissements chez Gares et Connexions (0,9 Md€) liés aux travaux de modernisation et d’accessibilité des gares, aux projets régionaux de développement financés par le contrat Plan-État-Région et au projet EOLE.
 
@@ -1268,7 +1228,6 @@ Autres
 La stabilité de la dette financière nette est la résultante de plusieurs effets qui se compensent : une solide capacité d’autofinancement (+25,9 Md€) et des produits résultant des plans de cession des titres de participation, notamment des groupes EDF et SNCF, avec la cession d’Ermewa, qui compensent les investissements nets des subventions de la période (26,4 Md€) et une augmentation du besoin en fonds de roulement de 5,4 Md€.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### Figure 15. Variation de capitaux propres
 
@@ -1360,7 +1319,6 @@ Les capitaux propres part du groupe s’élèvent à 133,3 Md€ au 31 décem
 # ÉNERGIE
 
 <!-- p. 49 -->
-<!-- entete-page: Panorama sectoriel – Énergie 49 -->
 
 Depuis février 2022, la guerre russe en Ukraine a mis au premier plan les enjeux d’indépendance et de souveraineté énergétiques. En France, la situation a accentué l’enjeu de diversification des approvisionnements en gaz et conforte le choix français d’un mix de production d’électricité décarbonée s’appuyant à la fois sur le parc nucléaire d’EDF et sur le développement d’une production d’origine renouvelable. Le nucléaire, qui a représenté 69 % de la production électrique française en 2021, continuera en effet à jouer un rôle majeur dans le mix de production d’électricité, comme en témoigne l’annonce en février 2022 par le Président de la République du lancement d’un nouveau programme nucléaire, avec la construction de six réacteurs nucléaires EPR2 et une option pour huit réacteurs additionnels. De même, la croissance des énergies solaire et éolienne au cours des dernières années a contribué à une augmentation forte de la part des renouvelables dans la production d’électricité, passée de 14 % en 2010 à 23,4 % en 2020 selon les chiffres de l’Agence internationale de l’énergie (AIE), dont la moitié environ correspond à l’hydroélectricité, et cette croissance sera amenée à s’accélérer dans les années à venir.
 
@@ -1377,7 +1335,6 @@ S’agissant d’Engie, plusieurs étapes majeures ont été franchies au cours 
 Plusieurs jalons importants ont également été franchis par les entreprises de la filière nucléaire française. Ainsi, la construction par Areva d’un réacteur nucléaire EPR à Olkiluoto en Finlande (projet OL3) a franchi une nouvelle étape déterminante, après le chargement du combustible nucléaire dans le réacteur (mars 2021) et la première réaction nucléaire en chaîne (décembre 2021), avec la
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### edf.fr
 
@@ -1420,7 +1377,6 @@ La fin de l’année 2021 a toutefois été marquée par la découverte de phén
 Par ailleurs, le Gouvernement a mis en place deux mesures exceptionnelles destinées à limiter les effets de la hausse des prix de l’électricité sur les consommateurs en 2022 : un bouclier tarifaire et une augmentation de 20 TWh du volume
 
 <!-- p. 51 -->
-<!-- entete-page: Panorama sectoriel – Énergie 51 -->
 
 ###### rte-france.com
 
@@ -1463,7 +1419,6 @@ L’année 2021 a été une année record en matière de niveau d’investisseme
 RTE a publié le 25 octobre 2021 son étude sur l’évolution du système électrique intitulée « Futurs énergétiques 2050 », afin d’éclairer les décisions du Gouvernement sur les stratégies nécessaires pour sortir des énergies fossiles, atteindre la neutralité carbone en 2050 et respecter les objectifs de l’Accord de Paris.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### enedis.fr
 
@@ -1506,7 +1461,6 @@ La phase de déploiement massif du compteur Linky s’est achevée, avec 34,26 m
 ###### * Fédération nationale des collectivités concédantes et régies
 
 <!-- p. 53 -->
-<!-- entete-page: Panorama sectoriel – Énergie 53 -->
 
 ###### framatome.com
 
@@ -1547,7 +1501,6 @@ Framatome s’inscrit dans le plan Excell du groupe EDF, qui vise à permettre �
 * Framatome communique sur un EBITDA de 576 M€ en 2021. L’écart s’explique par un traitement différent de certains événements non récurrents et par certains ajustements interentreprises.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### orano. group/fr
 
@@ -1582,7 +1535,6 @@ L’EBITDA 2021 bénéficie des effets induits par la progression du chiffre d�
 Le groupe vise, pour l’année 2022, un retour à une dynamique de développement telle que prévue avant la pandémie, avec un chiffre d’affaires proche de 4 Md€, un taux de marge d’EBITDA sur chiffre d’affaires compris entre 23 % et 26 % et un cashflow net positif. Orano compte bénéficier du regain d’intérêt constaté à l’échelle mondiale pour l’énergie nucléaire (qui est considérée comme stable et décarbonée) dans la lutte contre le réchauffement climatique, qui se manifeste notamment par la hausse récente des cours de l’uranium, de la conversion et de l’enrichissement.
 
 <!-- p. 55 -->
-<!-- entete-page: Panorama sectoriel – Énergie 55 -->
 
 ###### sa.areva.com
 
@@ -1607,7 +1559,6 @@ La prochaine étape attendue pour le projet OL3 est la génération régulière 
 Les équipes d’Areva SA sont pleinement mobilisées pour la réussite de ce projet.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### engie.com
 
@@ -1646,7 +1597,6 @@ Pour 2022, Engie prévoit une nette croissance de sa performance financière, av
 Sur le plan des résultats financiers, l’exercice 2021 a été porté par la sortie de crise sanitaire, l’environnement de prix de l’énergie élevés et la bonne performance opérationnelle, notamment des actifs nucléaires.
 
 <!-- p. 57 -->
-<!-- entete-page: Panorama sectoriel – Énergie 57 -->
 
 ###### eramet.com
 
@@ -1689,7 +1639,6 @@ En Nouvelle-Calédonie, face aux nombreux défis internes et externes, la mise e
 Pour 2022, Eramet a revu sa prévision d’EBITDA à la hausse, autour de 1,6 Md€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### groupe-lfb.com
 
@@ -1746,7 +1695,6 @@ D’autres enjeux attendent la filière à moyen terme, comme celui de la transi
 Autre axe de développement pour Airbus, Safran, mais aussi pour Thales et KNDS, les activités au profit du secteur de la défense sont portées par  le contexte récent. Il s’agit pour ces sociétés de proposer des
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### airbus.com
 
@@ -1785,7 +1733,6 @@ Airbus est par ailleurs pleinement engagé dans la décarbonation, enjeu straté
 Avec 10,2 Md€ de chiffre d’affaires (20 % du CA), Airbus Defence & Space est l’un des leaders mondiaux d’activités allant des aéronefs de combat, de transport, de mission et de ravitaillement aux satellites civils et militaires.
 
 <!-- p. 63 -->
-<!-- entete-page: Panorama sectoriel – Industrie 63 -->
 
 ###### safran-group.com
 
@@ -1828,7 +1775,6 @@ Safran participe également aux initiatives de soutien du plan aéronautique ann
 Dans le domaine militaire, Safran participe avec l’allemand MTU Aero Engines (via la co-entreprise EUMET GmbH) et l’espagnol ITP à la motorisation du programme de Système de Combat Aérien Futur (SCAF). Le secteur Défense est un axe majeur de développement pour toutes les
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### thalesgroup.com
 
@@ -1867,7 +1813,6 @@ Enfin, les objectifs 2022 sont ambitieux avec un ratio de book-to-bill encore su
 Les excellents résultats dans le domaine Défense & Sécurité continuent de tirer la croissance du groupe avec 8 des 14 lignes de produit qui enregistrent une croissance à deux chiffres, avec une marge d’EBIT solide, et de nouvelles opportunités de croissance liées à l’évolution des technologies de défense (nouvelle surveillance
 
 <!-- p. 65 -->
-<!-- entete-page: Panorama sectoriel – Industrie 65 -->
 
 ###### group.renault.com
 
@@ -1908,7 +1853,6 @@ Pour 2022 et suite aux événements en Ukraine, Renault a annoncé viser l’att
 Le marché de l’automobile reste en proie à des enjeux profonds de transformation, notamment liés aux nouvelles exigences environnementales avec le passage accéléré au véhicule électrique, le développement de la voiture connectée
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### naval-group.com
 
@@ -1941,7 +1885,6 @@ En France, le Suffren, premier des six sous-marins nucléaires d’attaque du pr
 Naval Group poursuit son plan de transformation « Naval 2025 » destiné à accroître la performance de l’entreprise, notamment en matière de santé, de sécurité et d’environnement, de qualité d’exécution et de satisfaction des clients.
 
 <!-- p. 67 -->
-<!-- entete-page: Panorama sectoriel – Industrie 67 -->
 
 ###### chantiers-atlantique.com
 
@@ -1982,7 +1925,6 @@ Au total, malgré la crise qui a continué à toucher le secteur de la croisièr
 Les Chantiers travaillent activement à la transition vers des navires plus respectueux de l’environnement, avec l’utilisation de carburants moins émetteurs de polluants atmosphériques ou l’installation à Saint-Nazaire d’un prototype de voile Solid Sail / AeolDrive, solution de propulsion vélique pour les grands navires.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### knds.com
 
@@ -2021,7 +1963,6 @@ KNDS est le systémier intégrateur leader de cette industrie en Europe, disposa
 En 2021, le groupe a réalisé des résultats remarquables avec un chiffre d’affaires de 2,6 Md€, en progression de 8 % par rapport à l’année précédente. Le retour sur le devant de la scène du combat terrestre, y compris en Europe, est susceptible de nourrir une demande importante pour les produits de KNDS dans les prochaines années.
 
 <!-- p. 69 -->
-<!-- entete-page: Panorama sectoriel – Industrie 69 -->
 
 ###### technicatome.com
 
@@ -2060,7 +2001,6 @@ Par ailleurs, sur le programme Barracuda, les essais relatifs à la chaufferie d
 Afin de mener à bien ses travaux industriels au bénéfice de la propulsion nucléaire, dans les conditions de sécurité et opérationnelles que la permanence de la force de dissuasion exige, TechnicAtome s’appuie sur des compétences rares qu’il s’emploie à préserver. Pas moins
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### eurenco.com
 
@@ -2089,7 +2029,6 @@ Après une année 2020 marquée par une performance entachée par la crise sanit
 Placée en 2013 sous le contrôle du groupe GIAT Industries (détenu à 100 % par l’État), la société a mené un plan stratégique de refondation passant par des investissements industriels majeurs afin de moderniser et sécuriser l’outil industriel. La société a poursuivi ses efforts visant à lui assurer un niveau de profitabilité soutenable après avoir rétabli l’équilibre financier en 2017. GIAT Industries et SNPE sont des holdings qui mènent essentiellement des opérations de défaisance et gèrent les passifs, en particulier environnementaux, issus des activités passées de ces sociétés.
 
 <!-- p. 71 -->
-<!-- entete-page: Panorama sectoriel – Industrie 71 -->
 
 ###### monnaiedeparis.fr
 
@@ -2150,7 +2089,6 @@ Enfin, la constitution du grand pôle financier public au sein de la Caisse des 
 La Française des Jeux a connu une très bonne année, avec un rebond de la croissance à son niveau précédant la crise du Covid-19 , une digitalisation accrue de ses activités et de nouveaux jalons sur sa stratégie de diversification, avec le gain de contrats de loterie au Canada.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### bpifrance.fr
 
@@ -2177,7 +2115,6 @@ Bpifrance a également été placée au cœur des grands plans d’investissemen
 Bpifrance a enfin poursuivi le déploiement de sa feuille de route stratégique avec les plans de transformation de l’économie : plan French Fab, plan Touch, plan Climat, plan Deeptech.
 
 <!-- p. 75 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 75 -->
 
 ###### groupelaposte.com
 
@@ -2212,7 +2149,6 @@ Enfin, La Poste, en 2021, et La Banque Postale, début 2022, ont adopté le sta
 En 2021, La Poste a réalisé un chiffre d’affaires de 34,6 Md€, un résultat d’exploitation de 3,4 Md€ et un résultat net de 2,1 Md€. L’année a été marquée par la poursuite des tendances de long terme affectant le modèle économique du groupe : recul du courrier (-2,4 % en volume sur l’année), croissance des activités de colis express de GeoPost (2,8 milliards de colis distribués), et résultats récurrents en progression à La Banque Postale.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### orange.fr
 
@@ -2249,7 +2185,6 @@ Enfin, Orange Espagne et MasMovil ont signé un accord ferme portant sur le regr
 Orange a également poursuivi le développement et le plan de valorisation de ses  infrastructures. Orange Concessions, qui porte les infrastructures fibre en zone rurale en France, en partenariat à 50/50 avec le consortium d’investisseurs CDC/CNP/EDF Invest, est opérationnelle depuis novembre 2021. De même, la société Totem, regroupant les tours de téléphonie françaises
 
 <!-- p. 77 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 77 -->
 
 ###### groupefdj.com
 
@@ -2284,7 +2219,6 @@ FDJ a développé en 2021 une nouvelle offre à destination des particuliers, av
 FDJ s’est également étendue à l’international avec le déploiement d’un service de gestion d’offre de paris sportifs en points de vente et en ligne au Canada.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### dexia.com
 
@@ -2315,7 +2249,6 @@ Pour remplir cette mission, trois objectifs principaux, qui forment le cœur du 
 Le plan de résolution repose sur la vente des franchises commerciales viables et le portage à maturité des actifs résiduels. Dexia respecte les engagements de cessions pris dans le cadre de ce plan avec, en 2019 et en 2020, la fermeture de sa succursale à Madrid et la vente de la filiale allemande du groupe (Dexia Kommunalbank Deutschland) et la poursuite d’un programme de cessions d’actifs appelé « Remedial Deleveraging Plan » (RDP). Ces actions ont contribué à réduire la taille de son bilan de 357 Md€ à fin 2012 (dont 36 Md€ d’actifs commerciaux) à 98,7 Md€ fin 2021.
 
 <!-- p. 79 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 79 -->
 
 ###### francetelevisions.fr
 
@@ -2358,7 +2291,6 @@ Comme les autres entreprises du secteur, France Télévisions est associée aux 
 Face à la crise sanitaire imposant la fermeture des lieux culturels et l’annulation des spectacles, France Télévisions a lancé le 1er février 2021 une nouvelle chaine de télévision éphémère,
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### radiofrance.fr
 
@@ -2395,7 +2327,6 @@ Le chantier de réhabilitation de la Maison de la Radio s’est poursuivi en 202
 La stratégie portée par Radio France ces dernières années a permis de rencontrer de nouveaux publics. Alors que les jeunes ont tendance à délaisser la radio (les 13-29 ans sont 15 % de moins à écouter la radio sur les quatre dernières années), ils sont 18 % de plus à écouter les antennes de Radio France. Il en est de même sur les communes rurales et les agglomérations de - de 20 000 habitants où le marché de la radio perd 4 % d’auditeurs sur quatre ans tandis que Radio France en gagne 7 %, grâce aux  1,9 million d’auditeurs quotidiens de France bleu.
 
 <!-- p. 81 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 81 -->
 
 ###### pro.arte.tv
 
@@ -2438,7 +2369,6 @@ Ce projet stratégique a naturellement été nourri et conforté par les nouveau
 L’audience linéaire a ainsi établi un nouveau record en Allemagne avec 1,3 % (soit +8 % par rapport à 2020) et a très légèrement dépassé, en France, son précédent record historique établi en 2020 (avec 2,93 % de part d’audience, contre 2,86 % l’année précédente).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### francemediasmonde.com
 
@@ -2477,7 +2407,6 @@ RFI, notamment à travers le déploiement du projet Afrikibaaru, opéré à part
 24 en espagnol, avec le passage de 12 heures à 24 heures de diffusion quotidienne à l’occasion de son quatrième anniversaire, à budget constant grâce à une politique de rediffusion astucieuse et à la simplification technique permise par une diffusion 100 % en espagnol. Elle propose désormais une nouvelle matinale, davantage d’éditions d’information, de magazines, de reportages et de débats. Ce développement permet à France 24 en espagnol de proposer à ses téléspectateurs une offre d’information équivalente à celles de France 24 en français, en anglais et en arabe et de conforter sa place dans le paysage audiovisuel latino-américain où ses audiences sont solides ;
 
 <!-- p. 83 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 83 -->
 
 ###### rungisinternational.com
 
@@ -2512,7 +2441,6 @@ La société a poursuivi son plan « Rungis 2035 » pour densifier le march�
 L’activité à l’international a retrouvé son niveau pré-crise sanitaire, avec le développement d’un hub agro-logistique à Abu Dhabi et le développement d’un réseau de marchés de gros en Arabie Saoudite.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### ingroupe.com
 
@@ -2569,7 +2497,6 @@ Le trafic du groupe ADP a atteint 160 millions de passagers en 2021, soit 46�
 Les cinq aéroports régionaux du portefeuille de l’APE (31 millions de passagers en 2019 soit 15 % du trafic national) ont été lourdement affectés par la crise et dans des proportions similaires. Le trafic total des cinq aéroports a chuté de 68 % en 2020 (contre 69 % pour Paris Aéroport). Le rebond en 2021 a été de +30 % (contre +27 % pour Paris Aéroport). Enfin, le trafic des aéroports régionaux est marqué par
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### parisaeroport.fr
 
@@ -2614,7 +2541,6 @@ ADP a présenté son plan stratégique 2022-2025 en février 2022 aux investis
 S’agissant du développement international du groupe, le groupement formé par TAV Airports (51 %), membre du Groupe ADP, et Fraport (49 %) a remporté, en décembre 2021, l’appel d’offres
 
 <!-- p. 89 -->
-<!-- entete-page: Panorama sectoriel – Transports 89 -->
 
 ###### airfranceklm.com
 
@@ -2653,7 +2579,6 @@ L’intervention de l’État français à cette opération a fait l’objet d�
 Les différentes mesures de soutien de l’État se sont accompagnées d’engagements du groupe, incluant la mise en œuvre d’un plan de transformation, amorcé dès l’été 2020. L’ambition du groupe est double : le
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### sncf.com
 
@@ -2686,7 +2611,6 @@ Le 6 juin 2022, un nouveau contrat de performance a été signé par l’État e
 Au 1er janvier 2022, l’État a achevé la reprise de 35 Md€ de dette de SNCF Réseau, conformément à la réforme ferroviaire de 2018, permettant de poursuivre le désendettement du groupe et de diminuer substantiellement ses frais financiers. En complément, le groupe SNCF poursuit ses plans de performance avec l’objectif de générer à fin d’année 2022 des flux de trésorerie positifs, ainsi qu’un programme de cessions d’actifs non stratégiques. Ainsi, la société Ermewa (location de wagons et de conteneurs-citernes) a été cédée en 2021 et la société Akiem (location et maintenance de locomotives) est en cours de cession.
 
 <!-- p. 91 -->
-<!-- entete-page: Panorama sectoriel – Transports 91 -->
 
 ###### ratp.fr
 
@@ -2719,7 +2643,6 @@ La filiale RATP DEV a poursuivi son développement avec des contrats structurant
 RATP Solutions Ville, filiale nouvellement créée pour développer l’activité dans les services urbains, a remporté (en partenariat) ses deux premiers contrats majeurs avec la concession du réseau de fibre optique du Grand Paris Express et celle du réseau de froid de la Ville de Paris. Enfin, outre le lancement de la nouvelle application « Bonjour RATP », RATP poursuit sa stratégie de développement d’une offre de service MaaS (Mobility as a Service) et l’intégration de Mappy.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### haropaports.com
 
@@ -2754,7 +2677,6 @@ Le conseil de surveillance a approuvé le projet stratégique du nouvel établis
 En 2021, le chiffre d’affaires de l’établissement public unique augmente de presque 4 % entre 2020 et 2021, s’établissant à 352 M€. Les droits de ports de l’ensemble passent de 130,6 M€ à 139,1 M€ et les recettes domaniales de 183 M€ à 191 M€. Ayant réalisé un excédent brut d’exploitation de 126 M€, HAROPA Port présente une trésorerie nette de 120,5 M€ à fin 2021.
 
 <!-- p. 93 -->
-<!-- entete-page: Panorama sectoriel – Transports 93 -->
 
 ###### marseille-port.fr
 
@@ -2787,7 +2709,6 @@ En 2021, le GPMM a vu son activité se redresser avec un trafic total qui a prog
 Le chiffre d’affaires du GPMM est en hausse de 12 % par rapport à 2020 à 163,2 M€, portée par la croissance des droits de ports de +16 % (85,8 M€) et celle des redevances domaniales qui progressent de +6,5 % (56,1 M€). L’excédent brut d’exploitation s’établit à 44,4 M€ en hausse de +26 % par rapport à 2020. La dette financière nette s’élève à 129 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ###### dunkerque-port.fr
 
@@ -2816,7 +2737,6 @@ La dérégulation du transport maritime consécutive à la crise sanitaire et l�
 Le chiffre d’affaires 2021 du GPMD est en progression de +7,4 % à 84,2 M€, porté par la croissance des droits de ports de +13,4 % par rapport à 2020 (à 38,5 M€), les redevances domaniales restant stables à 37,1 M€ (+1,7 %). L’excédent brut d’exploitation progresse de +13 % à 39 M€. La dette financière nette s’élève à 21 M€, en baisse de plus de 30 %.
 
 <!-- p. 95 -->
-<!-- entete-page: Panorama sectoriel – Transports 95 -->
 
 ###### www.sftrf.fr www.atmb.com
 
@@ -2875,7 +2795,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Annexe 1 Participations directes de l’État
 
@@ -2950,10 +2869,8 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: Annexes 99 -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Annexe 2 Gouvernance
 
@@ -2987,7 +2904,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 ###### * Société cotée
 
 <!-- p. 101 -->
-<!-- entete-page: Annexes 101 -->
 
 <!-- tableau id=p101-t242 pages=101-104 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3083,7 +2999,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport d’activité 2021 – 2022 de l’APE -->
 
 <!-- tableau id=p104-t549 pages=104 -->
 | Services & finance |  |  |
@@ -3098,7 +3013,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: Annexes 105 -->
 
 <!-- tableau id=p105-t131 pages=105-114 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3362,10 +3276,8 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rapport d’activité 2021 – 2022 de l’APE -->
 
 <!-- p. 115 -->
-<!-- entete-page: Annexes 115 -->
 
 ## Annexe 3 Rémunérations 2021 des dirigeants des entreprises cotées
 
@@ -3397,10 +3309,8 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport d’activité 2021 – 2022 de l’APE -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexes 117 -->
 
 <!-- tableau id=p117-t125 pages=117 -->
 | Entreprise | Rémunéra-tion fixe annuelle au titre de l'exercice 2021 | Rémunération variable › Montant maximal | l'exercice 2021 | Rémunération variable l'exercice 2021 › Montant attribué | au titre de l'exercice 2021 › Critères d'attribution | Rémunéra-tion excep-tionnelle au titre de 2021 | Indem-nité de départ | Clause de non con-currence | Régime de retraite supplé-mentaire | Montant attribué d'actions de perfor-mance au cours de l'exercice 2021 | Rémunéra-tions › Adminis-trateurs au titre de l'exercice 2021 |
@@ -3422,7 +3332,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 (1) Lors de sa réunion du 17 février 2021, le Conseil d’administration a décidé, après réitération de l’engagement de la Présidente à renoncer à l’application sur l’exercice 2021 de l’augmentation de sa rémunération fixe à 220 000 euros approuvée par le Conseil d’administration du 19 février 2020, de fixer la rémunération fixe annuelle brute de la Présidente à 200 000 euros au titre de ses fonctions.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport d’activité 2021 – 2022 de l’APE -->
 
 <!-- tableau id=p118-t229 pages=118 -->
 - **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2022
@@ -3462,7 +3371,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: Annexes 119 -->
 
 <!-- tableau id=p119-t235 pages=119 -->
 | Entreprises La Banque Postale | Prénom Bertrand | Nom Cousin | Fonction membre du directoire | Rémunération attribuée en 2022 Part variable (montant Total Fixe maximal (montant versé en maximal) 2023) 430 000 20 000 450 000 | Rémunération attribuée en 2022 Part variable (montant Total Fixe maximal (montant versé en maximal) 2023) 430 000 20 000 450 000 | Rémunération attribuée en 2022 Part variable (montant Total Fixe maximal (montant versé en maximal) 2023) 430 000 20 000 450 000 |
@@ -3498,7 +3406,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 (2) N’inclut pas la rémunération versée au titre de ses fonctions dans le groupe La Poste.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Annexe 5 Principales opérations conduites par l’APE depuis 2012
 
@@ -3539,7 +3446,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 - augmentation de capital Holding SP pour 4,2 M€ (décembre)
 
 <!-- p. 121 -->
-<!-- entete-page: Annexes 121 -->
 
 <!-- tableau id=p121-t235 pages=121-123 -->
 |  | Cessions par l’État | Principales augmentations de capital, souscriptions à des instruments de quasi fonds propres et prises de participations |
@@ -3614,12 +3520,10 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: Annexes 123 -->
 
 ###### * Opérations jusqu’au 30 juin 2022
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Annexe 6 Recettes et emplois du CAS PFE
 
@@ -3645,7 +3549,6 @@ Les concessions de l’autoroute et du tunnel restent toutefois déséquilibrée
 ###### *au 30 juin 2022
 
 <!-- p. 125 -->
-<!-- entete-page: Annexes 125 -->
 
 <!-- tableau id=p125-t141 pages=125 -->
 - **Titre** : Emplois
@@ -3706,7 +3609,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 ###### e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1°, ainsi qu’aux c) et d) du présent 2°.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Annexe 7 Féminisation des instances de gouvernance
 
@@ -3748,7 +3650,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Annexes 127 -->
 
 ##### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2022 (50 entreprises)
 
@@ -3792,7 +3693,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport d’activité 2021 – 2022 de l’APE -->
 
 <!-- tableau id=p128-t125 pages=128 -->
 | Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
@@ -3849,7 +3749,6 @@ Notas :
 ###### Exclues : SOFEMA, Sofresa, SNCM, SIMOSELLE, Chemins de fer du Luxembourg, AREA,Dassault Aviation, Casino Aix les bains, Airbus DS Holding, Airbus DS Geo, GEAST, Nexter, Safran Ceramics, Arianegroup SAS, Solinter holding
 
 <!-- p. 129 -->
-<!-- entete-page: Annexes 129 -->
 
 ## Annexe 8 Effectifs par entreprise et par secteur
 
@@ -3880,7 +3779,6 @@ Notas :
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ## Annexe 9 L’équipe dirigeante
 
@@ -3913,7 +3811,6 @@ Il représente ou représentera l’État aux conseils d’administration d’ED
 Stéphanie Besnier est représentante de l’État aux conseils d’administration d’Engie, Air France-KLM, Orange et Safran. Elle est titulaire d’un diplôme d’études approfondies (DEA), ancienne élève de l’école polytechnique (1997), diplômée de l’école nationale supérieure des Ponts et Chaussées.
 
 <!-- p. 131 -->
-<!-- entete-page: Annexes 131 -->
 
 de sous-directeur en charge du financement international des entreprises. De janvier à mai 2012, Charles Sarrazin a en outre occupé au sein du cabinet du Premier ministre les fonctions de conseiller économie, finances et entreprises.
 
@@ -3940,7 +3837,6 @@ Romain Valenty a débuté son parcours professionnel en 2007 à l’Autorité de
 Entre janvier 2015 et août 2017, il a exercé, toujours au sein de la direction générale du Trésor, les fonctions
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport d’activité 2021 – 2022 de l’APE -->
 
 ##### Vincent Le Biez
 
@@ -3969,7 +3865,6 @@ Claire Vernet-Garnier a notamment pris part à la structuration et à l’exécu
 Gustave Gauquelin est diplômé de Sciences Po Paris, de la Freie Universität de Berlin et ancien élève de l’ENA.
 
 <!-- p. 133 -->
-<!-- entete-page: Annexes 133 -->
 
 ##### Céline Fornaro
 

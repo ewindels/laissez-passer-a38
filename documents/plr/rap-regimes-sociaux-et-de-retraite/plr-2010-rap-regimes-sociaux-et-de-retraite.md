@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -85,7 +84,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite Mission 7 -->
 
 #### MISSION
 
@@ -96,7 +94,6 @@ Bilan de la deuxième année de la programmation pluriannuelle 8
 Récapitulation des crédits 9
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Régimes sociaux et de retraite Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2010 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -113,7 +110,6 @@ La mission regroupe les principales subventions versées par l’État à des r�
 - des régimes et dispositifs spécifiques qui assurent la couverture vieillesse dans une entreprise (SNCF, RATP) ou dans une profession (marins, dispositifs de préretraite des chauffeurs routiers). Le budget 2010 de la mission « régimes sociaux et de retraite » est le deuxième à être exécuté dans le cadre des nouvelles règles instaurées par la réforme de 2008 des régimes spéciaux de la SNCF et de la RATP. Cette réforme a modifié, entre autres, les règles de revalorisations des pensions. En effet, elles étaient jusqu’en 2008 indexées sur les mesures salariales de l’entreprise. Elles sont revalorisées depuis 2009 selon la règle de droit commun, c'est-à-dire par application d’une indexation sur l’inflation. La revalorisation des pensions a ainsi été de 0,9% au 1er avril 2010 (1,2% d’inflation prévisionnelle minorée d’une correction de - 0,3% au titre de l’année 2009). L’exercice 2010 prolonge la tendance observée en 2009 quant aux premiers changements de comportements induits par la réforme, principalement à la SNCF. En effet, la fin des retraites d’office a conduit à un mouvement de décalage des départs : seule près de la moitié des agents SNCF en mesure de partir à la retraite en 2010 l’ont effectivement fait. Le nombre de départs en retraite a cependant connu une augmentation en 2010 en raison du rattrapage des départs qui avaient été reportés en 2009.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -144,7 +140,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Régimes sociaux et de retraite Mission RÉCAPITULATION DES CRÉDITS PLR 2010 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -180,7 +175,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 RÉCAPITULATION DES CRÉDITS Mission Régimes sociaux et de retraite 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -211,7 +205,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 198
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres Programme n° 198 13 -->
 
 #### PROGRAMME 198
 
@@ -228,7 +221,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -243,7 +235,6 @@ Le programme n° 198 « Régimes sociaux et de retraite des transports terrestre
 -de régimes de retraite dont la structure démographique souffre d’un déséquilibre structurel (SNCF, RATP) ou de régimes de retraite en cours d’extinction (régimes de retraite d’anciens agents des chemins de fer et des transports urbains d’Afrique du Nord et d’outre-mer) ; - de professions bénéficiant d’un congé de fin d’activité (FONGECFA/AGECFA) ou de compléments de pension (CARCEPT - conducteurs routiers). L'objectif de l'intervention de l'État est d’assurer l’équilibre des régimes de retraite concernés ainsi que de contribuer au financement des dispositifs du congé de fin d'activité (CFA) et des compléments de pension ouverts afin de prendre en compte les conditions de travail spécifiques des conducteurs routiers. En tant que garante de la bonne utilisation des deniers publics, l’administration doit veiller à la bonne gestion de ces régimes particuliers par les Caisses de retraite et les organismes concernés. Cette préoccupation s’exprime au travers des différents indicateurs de performance mis en œuvre dans le cadre du programme. La situation économique et les réformes des régimes de retraite de la SNCF et de la RATP qui sont entrées en vigueur le 1er juillet 2008 (décret n° 2008-639 du 30 juin 2008 modifié pour le régime SNCF et décret n° 2008-637 du 30 juin 2008 modifié pour le régime RATP) ont évidemment des incidences sur les indicateurs. On observe à ce titre que le nombre  d'embauches en contrepartie des départs de salariés en CFA ainsi que celui des départs en retraite des agents de la SNCF et de la RATP recommencent à augmenter. Le résultat des indicateurs dans lesquels interviennent ces composants doit être interprété en tenant compte de ce contexte. Les autres indicateurs montrent le succès de la gestion rigoureuse des caisses de retraite.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres RAPPORT ANNUEL DE PERFORMANCES Programme n° 198 15 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -268,7 +259,6 @@ Le programme n° 198 « Régimes sociaux et de retraite des transports terrestre
 #### INDICATEUR 3.3 Taux de récupération des "indus"
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -311,7 +301,6 @@ Le programme n° 198 « Régimes sociaux et de retraite des transports terrestre
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 17 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -346,7 +335,6 @@ Le programme n° 198 « Régimes sociaux et de retraite des transports terrestre
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Régimes sociaux et de retraite des transports terrestres Programme n° 198 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p018-t236 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -364,7 +352,6 @@ Le programme n° 198 « Régimes sociaux et de retraite des transports terrestre
 (*) y.c. FDC et ADP
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres CRÉDITS DU PROGRAMME Programme n° 198 19 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -405,7 +392,6 @@ Le programme n° 198 « Régimes sociaux et de retraite des transports terrestre
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Régimes sociaux et de retraite des transports terrestres Programme n° 198 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -429,7 +415,6 @@ Action n°04 (13,67%)
 Action n°05 (4,31%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 198 Régimes sociaux et de retraite des transports terrestres 21 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -454,7 +439,6 @@ ACTION n° 04 : Régime de retraite du personnel de la RATP
 ACTION n° 05 : Autres régimes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -485,7 +469,6 @@ Il convient de souligner que les contreparties d'embauche ne constituent pas le 
 L'évolution de la situation économique et ses répercussions sur l'ensemble du transport routier ont permis une augmentation d'environ 10 points des recrutements totaux par rapport à 2009. Les embauches de jeunes conducteurs grâce au CFA ont augmenté en 2010 en rattrapant presque le niveau de 2008. Ces variations n’ont toutefois pas eu d’effet sur le ratio d'embauches de jeunes conducteurs liées au CFA, ratio qui reste stable depuis 2007.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 23 -->
 
 #### OBJECTIF n° 2 : Contribuer à l’équilibre du régime de retraite de la SNCF, avec un objectif d’efficacité de gestion
 
@@ -538,7 +521,6 @@ Le ratio rapporte les indus ordonnancés entre juin 2008 et juillet 2009 (6,68 M
 Sur la seule année 2010, la caisse a ouvert des procédures de recouvrement d’indus pour un total de 7,64 M€. Sur cette somme, 6,8 M€ ont été recouvrés dont 6 M€ au titre d’indus nés au cours de 2010.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Régimes sociaux et de retraite des transports terrestres Programme n° 198 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -585,7 +567,6 @@ Commentaires techniques
 Cet indicateur rapporte les frais de personnel (coûts directs) au nombre de liquidations effectuées sur l'année.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 198 Régimes sociaux et de retraite des transports terrestres 25 -->
 
 #### INDICATEUR 3.3 : Taux de récupération des "indus"
 
@@ -614,7 +595,6 @@ Les coûts de gestion se sont élevés à 6,59 M€ en 2010, soit à un niveau i
 La conjugaison des variations des charges et du nombre de dossiers traités en 2010 aboutit à une baisse de 3,1% du coût unitaire à un niveau nettement inférieur aux prévisions.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -639,7 +619,6 @@ La conjugaison des variations des charges et du nombre de dossiers traités en 2
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 27 -->
 
 <!-- tableau id=p027-t184 pages=27 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -677,7 +656,6 @@ La conjugaison des variations des charges et du nombre de dossiers traités en 2
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -719,7 +697,6 @@ Le tableau suivant explique le passage des hypothèses retenues pour la loi de f
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 29 -->
 
 Le tableau suivant compare le compte de résultat prévisionnel du PAP 2010 avec celui résultant de l’exécution 2010, les données sont antérieures à l’arrêt des comptes et doivent donc être considérées comme provisoires.
 
@@ -759,7 +736,6 @@ Le tableau suivant compare le compte de résultat prévisionnel du PAP 2010 avec
 Les crédits inscrits sur cette action représentent une dotation d’équilibre calculée notamment sur la base de prévisions démographiques et concernent exclusivement les charges de retraite de la Caisse de retraite du personnel de la RATP. Cette dotation est versée selon un calendrier mensuel préétabli pour des montants correspondant le plus précisément possible aux besoins de la caisse. La dotation budgétaire 2010 de la Caisse de retraite du personnel de la RATP n'intégrait aucune perspective d'adossement. A signaler que les versements de fin d'année ont fait l'objet d'une demande d'ajustement émanant de la caisse RATP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Régimes sociaux et de retraite des transports terrestres Programme n° 198 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p030-t154 pages=30 -->
 - **Titre** : Le tableau suivant compare le compte de résultat prévisionnel du PAP 2010 avec celui résultant de l’exécution 2010. Régime de retraite des agents RATP en M€
@@ -801,7 +777,6 @@ Les crédits inscrits sur cette action représentent une dotation d’équilibre
 Les crédits destinés aux pensions garanties des anciens agents de chemins de fer et de transport d'Afrique (Afrique du Nord, Niger-Méditerranée, réseau franco-éthiopien) ainsi que pour les autres régimes également en extinction (chemin de fer de La Mure et Transports en commun de la région lyonnaise) sont calculés sur la base de prévisions démographiques et versés selon un calendrier trimestriel préétabli mais pour des montants correspondant le plus précisément possible aux besoins des différentes caisses. Figurent également dans l'action 5 les compléments de pension de la CARCEPT ainsi que les congés de fin d'activité des conducteurs du transport routier de marchandises et de voyageurs.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Régimes sociaux et de retraite des transports terrestres JUSTIFICATION AU PREMIER EURO Programme n° 198 31 -->
 
 <!-- tableau id=p031-t155 pages=31 -->
 - **Titre** : Pour l'ensemble des régimes de l'action 5, les dépenses ont été inférieures aux prévisions de la LFI comme l’indique le tableau suivant :
@@ -833,7 +808,6 @@ Pour ce qui concerne le dispositif de fin d’activité des conducteurs routiers
 # PROGRAMME 197
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins Programme n° 197 33 -->
 
 #### PROGRAMME 197
 
@@ -854,7 +828,6 @@ Pour ce qui concerne le dispositif de fin d’activité des conducteurs routiers
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -893,7 +866,6 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 #### INDICATEUR 2.2 Taux de restes à recouvrer au 31/03 de l’exercice n+1
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -930,7 +902,6 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -959,7 +930,6 @@ A compter de 2011, afin de restituer plus clairement la performance du régime, 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 37 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -975,7 +945,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Régimes de retraite et de sécurité sociale des marins Programme n° 197 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p038-t236 pages=38 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -995,7 +964,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins CRÉDITS DU PROGRAMME Programme n° 197 39 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1038,7 +1006,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Régimes de retraite et de sécurité sociale des marins Programme n° 197 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1059,7 +1026,6 @@ Action n°01 (100,00%)
 Action n°03 (0,00%)
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 197 Régimes de retraite et de sécurité sociale des marins 41 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1070,7 +1036,6 @@ ACTION n° 01 : Pensions de retraite des marins
 ACTION n° 03 : Action sanitaire et sociale des marins
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1115,7 +1080,6 @@ Cet indicateur a été supprimé dans le PAP 2011.
 Source des données : ENIM
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 43 -->
 
 #### INDICATEUR 1.3 : Délai moyen de traitement des aides financières individuelles aux marins et à leurs familles (secours)
 
@@ -1172,7 +1136,6 @@ Source des données : ENIM
 Mode de calcul : La méthode de calcul utilisée est celle préconisée dans la circulaire de la direction du budget N°2CM2P-09-3004 du 23 avril 2009 relative au projet de loi de finances pour 2010 : volet « performance » des projets annuels de performance. L’indicateur est le rapport du nombre de gestionnaires (effectifs gérants, en ETP) sur les effectifs gérés, en effectif physique. Cet indicateur a été supprimé dans le PAP 2011.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1198,7 +1161,6 @@ Il s’agit donc du taux de recouvrement brut, directement lisible dans les comp
 Source des données : ENIM
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 197 Régimes de retraite et de sécurité sociale des marins 45 -->
 
 #### INDICATEUR 2.2 : Taux de restes à recouvrer au 31/03 de l’exercice n+1
 
@@ -1221,7 +1183,6 @@ Source des données : ENIM
 En matière de recouvrement l’ENIM a mis en place un certain nombre de mesures pour améliorer ses performances : traitement automatisé des chèques, utilisation plus fréquente du retrait de rôle… Cependant en raison des délais impliqués par ces indicateurs (taux de recouvrement global à 1 an et 3 mois, taux de recouvrement au 31/03 de l’exercice n+1), les résultats 2010 ne sont pas encore connus ; ils seront expliqués dans le PAP 2012.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1245,7 +1206,6 @@ En matière de recouvrement l’ENIM a mis en place un certain nombre de mesures
 Les dépenses et produits constatés au 30 septembre 2010 ont permis d’établir une prévision d’exécution qui a servi de base à la demande du versement de décembre de la subvention. Le montant global demandé pour équilibrer le résultat prévisionnel d’exploitation de l’établissement était de 778 418 247 €, le montant versé a été réduit à 767 418 247 € pour prendre en compte le trop perçu de 11 M€ versé en remboursement des exonérations de charges sociales accordées en faveur du secteur de la pêche (tamponné n° 50 du 4 novembre 2010).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 47 -->
 
 <!-- tableau id=p047-t184 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1285,7 +1245,6 @@ Les dépenses et produits constatés au 30 septembre 2010 ont permis d’établi
 Les AE et les CP mis à disposition du programme 197 ont été intégralement consommés au cours de l’année civile.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1326,7 +1285,6 @@ L’exécution 2010 a enregistré une dépense de pensions de retraite de 1 073,
 [^1]: 1 : en rapportant les effectifs dédiés aux effectifs totaux. Coût des personnels du centre des pensions (CDP) ; 50% des personnels du centre national de liquidation des rôles d’équipage (CNLRE) et coûts du personnel support de l’action dans les autres services de l’ENIM (prorata du poids des personnels dédiés à l’action sur l’effectif total). 2 et 3 : prorata des dépenses totales selon le poids des personnels de l’action sur l’effectif total.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins JUSTIFICATION AU PREMIER EURO Programme n° 197 49 -->
 
 Il est à noter que le montant de la régularisation 2009, versée en 2010, de la compensation vieillesse à la charge de l’ENIM (6,8 M€) a été plus élevé que les autres années (en général inférieur à 1 M€). Le montant total des dépenses de l’action 1, y compris les frais de gestion, s’élève à 1 099,76 M€. En ce qui concerne les recettes, le montant des cotisations salariales et contributions patronales (actions 1 et 3) s’est élevé à 113,05 M€, en diminution par rapport au montant 2009 (123,04 M€) s’expliquant en partie par la diminution du nombre de marins et plus probablement par la diminution du nombre de jours taxés, donnée non encore disponible à ce jour. Parallèlement, le montant de la compensation vieillesse est passé de 212 M€ à 165 M€, notamment en raison de la suppression progressive de la compensation spécifique. Le montant des recettes s’élevant à 1 100,05 M€, y compris la subvention d’un montant de 748,22 M€, le résultat d’exploitation est en excédent de 0,29 M€. ACTION n° 03 : Action sanitaire et sociale des marins
 
@@ -1358,7 +1316,6 @@ Dans le PAP 2010, les frais supports de l’action 3 étaient intégrés dans l�
 [^1]: 1 en rapportant les effectifs dédiés aux effectifs totaux, incluant les personnels support. 2 et 3 : prorata des dépenses totales selon le poids des personnels de l’action sur l’effectif total
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Régimes de retraite et de sécurité sociale des marins Programme n° 197 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p050-t150 pages=50 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1381,7 +1338,6 @@ Le montant total de ces différentes aides a été de 2,1 M€ en 2010.
 Les trois plus gros postes sont : les indemnités maternité représentent 62 aides pour un montant de 0,4 M€, les aides pour maladies hors navigation (826 dossiers) 0,35 M€ et les aides pour frais d’obsèques (280 dossiers) un montant de 0,28 M€ auxquelles s'ajoutent les prestations supplémentaires d'action sociale : en effet, les métiers de la mer, et particulièrement ceux de la pêche, restent marqués par une fréquence élevée des accidents du travail. Pour aider les gens de mer à surmonter ces situations, l’ENIM sert aux marins et à leurs familles des secours ordinaires ou d’urgence, des secours pour frais d’obsèques ou des aides pour fournitures et appareillages ou assistance ménagère. L’ENIM sert également aux marins handicapés des primes de fin de rééducation en vue de leur reclassement ainsi que des aides techniques pour les aider à mieux vivre leur handicap dans leur environnement quotidien.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 51 -->
 
 ## OPÉRATEURS
 
@@ -1412,7 +1368,6 @@ La budgétisation des crédits versés à l’ENIM prévoyait une part de foncti
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2010 fait référence aux plafonds votés en Loi de finances initiale 2010 ou, le cas échéant, en Loi de finances rectificative 2010.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2010 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1468,7 +1423,6 @@ La budgétisation des crédits versés à l’ENIM prévoyait une part de foncti
 (1) votés
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins OPÉRATEURS Programme n° 197 53 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -1506,7 +1460,6 @@ Le régime de sécurité sociale des marins géré par l’Établissement nation
 - le risque vieillesse, assuré par la Caisse de retraites des marins (régie par le code des pensions de retraite des marins), en partie équilibrée par l’Etat. Par ailleurs, l’ENIM exerce une action sanitaire et sociale en direction du monde maritime : il sert des prestations extralégales aux marins, pensionnés et ayants droit, et subventionne des institutions sociales du monde maritime œuvrant dans les domaines de l’amélioration des conditions de vie des gens de mer et de la prévention des risques liés à leur activité. L’ENIM (caisse générale de prévoyance et caisse de retraites des marins) est enfin en charge du recouvrement des cotisations des marins et armateurs. La gouvernance du régime a été modifiée par le décret n° 2010-1009 du 30 aout 2010 et alignée sur le droit commun des établissements publics administratifs. L’article 8 de ce décret prévoit la réalisation d’une convention d’objectifs et de gestion (COG) entre le régime et ses trois tutelles, qui n’en disposaient pas en 2010. Les travaux préparatoires à cette première COG devraient débuter en 2011.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Régimes de retraite et de sécurité sociale des marins Programme n° 197 OPÉRATEURS PLR 2010 -->
 
 Le tableau ci-dessous détaille la répartition de la subvention versée par l’État entre les dépenses de pensions et celles d’action sociale. Il indique de surcroît le montant de la subvention versée par le régime général pour financer l’action prévoyance des marins :
 
@@ -1554,7 +1507,6 @@ Les dépenses de fonctionnement se sont maintenues.
 En recettes, le montant s’élève à 1 650,57 M€, entraînant un résultat d’exploitation positif de 0,29 M€. Il correspond au résultat d’exploitation vieillesse.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 55 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1611,7 +1563,6 @@ Action sanitaire et sociale des marins
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Régimes de retraite et de sécurité sociale des marins Programme n° 197 ANALYSE DES COÛTS PLR 2010 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1649,7 +1600,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Les crédits de fonctionnement des services des affaires maritimes inscrits sur le programme «Sécurité et affaires maritimes» (et plus spécifiquement les crédits de formation, d’informatique courant et d’entretien) se déversent pour partie vers le programme «Régimes de retraite et de sécurité sociale des marins», au prorata des ETP affectés aux services des affaires maritimes et travaillant pour le compte de l’opérateur ENIM. Le montant du déversement est légèrement supérieur à la prévision établie en LFI 2010 (438 178 € en prévision). Pour rendre compte de l’exécution du programme «Régimes de retraite et de sécurité sociale des marins», le déversement en provenance du programme «Sécurité et affaires maritimes» a été réparti sur les actions 1 et 3 au prorata des dépenses de fonctionnement de ces actions sur les dépenses de fonctionnement total (92% pour l’action 1 et 8% pour l’action 3).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 Régimes de retraite et de sécurité sociale des marins ANALYSE DES COÛTS Programme n° 197 57 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1674,7 +1624,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 195
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Régime de retraite des mines, de la SEITA et divers Programme n° 195 59 -->
 
 #### PROGRAMME 195
 
@@ -1691,7 +1640,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1704,7 +1652,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 Les régimes spéciaux de retraite concernés par ce programme ont pour caractéristique commune d’être en rapide déclin démographique. Certains sont quasiment éteints. Cette situation spécifique conduit l’État à leur verser des subventions afin de préserver leur équilibre. Les subventions portées par ce programme constituent ainsi l’expression de la solidarité nationale envers les bénéficiaires de ces différents régimes. En 2010, les subventions versées aux régimes de retraite se sont ainsi élevés à 1.151,2 M€, soit un niveau supérieur aux crédits ouverts en loi de finances initiale d’environ 40 M€ en raison de cessions immobilières réalisées par le régime des Mines pour un montant plus faible que prévu. Ces crédits supplémentaires ont été ouverts par la loi n°2010-1658 de finances rectificatives pour 2010. En raison de ce financement par la solidarité nationale, l’État demande aux organismes chargés de leur gestion une action efficace réalisée à un coût maîtrisé, mesurée notamment au travers des indicateurs de performance du programme. Afin de mesurer les progrès réalisés, la méthodologie de la plupart de ces indicateurs a été uniformisée au sein de la mission « Régimes sociaux et de retraite » en adoptant les méthodes définies par la direction de la sécurité sociale pour les indicateurs cibles communs des organismes de sécurité sociale. En 2010, les objectifs de performance ont été, pour la plupart des indicateurs, atteints voire dépassés. Lorsque les résultats sont inférieurs aux prévisions fixées dans le projet annuel de performances pour 2010, les indicateurs concernés traduisent néanmoins une amélioration de la performance par rapport aux années passées. Cette performance doit être soulignée dans un contexte de diminution tendancielle du nombre de bénéficiaires qui conduit, en raison de la présence de coûts fixes, à rendre plus exigeante l’atteinte des cibles déterminées à l’horizon 2011.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 RAPPORT ANNUEL DE PERFORMANCES Programme n° 195 Régime de retraite des mines, de la SEITA et divers 61 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1721,7 +1668,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 #### INDICATEUR 2.1 Taux de récupération des indus et trop versés
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1751,7 +1697,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 63 -->
 
 <!-- tableau id=p063-t254 pages=63 lignes="Prévision LFI 2010|Consommation 2010" -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -1777,7 +1722,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1822,7 +1766,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 Régime de retraite des mines, de la SEITA et divers CRÉDITS DU PROGRAMME Programme n° 195 65 -->
 
 <!-- tableau id=p065-t236 pages=65 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1840,7 +1783,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 (*) y.c. FDC et ADP
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Régime de retraite des mines, de la SEITA et divers Programme n° 195 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1883,7 +1825,6 @@ Les régimes spéciaux de retraite concernés par ce programme ont pour caracté
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 195 Régime de retraite des mines, de la SEITA et divers 67 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1916,7 +1857,6 @@ Action n°07 (0,05%)
 Action n°09 (0,00%)
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Régime de retraite des mines, de la SEITA et divers Programme n° 195 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1935,7 +1875,6 @@ ACTION n° 07 : Versements liés à la liquidation de l’ORTF
 ACTION n° 09 : Contributions exceptionnelles au compte d’affectation spéciale "Pensions"
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régime de retraite des mines, de la SEITA et divers 69 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1977,7 +1916,6 @@ Source des données : caisse des dépôts
 Mode de calcul : l’indicateur rapporte l’ensemble des frais de fonctionnement au total des prestations et des cotisations émises.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Régime de retraite des mines, de la SEITA et divers Programme n° 195 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 #### INDICATEUR 1.3 : Rapport entre la rémunération versée par l’Etat et la masse des prestations servies (régime SEITA)
 
@@ -2004,7 +1942,6 @@ La rémunération de l’APC correspond à la facture totale pour ce régime (y 
 Pour ce qui concerne le coût des primo-liquidations, la performance de l’Association pour la Prévoyance Collective (APC) atteint la cible prévue pour 2010. Ce n’est pas le cas de la caisse des dépôts dont la performance est nettement supérieure (+13%) aux résultats de 2009 et dépasse légèrement la cible 2011. Cet écart découle directement de la diminution du nombre de dossiers. Il est en effet impossible de maintenir le niveau de performance compte tenu de la baisse tendancielle du nombre d’actes qui conduira mécaniquement à une hausse de leur coût unitaire. En effet, l’activité de liquidation reste la tâche la plus complexe du processus retraite et nécessite un volant de moyens qui ne peut descendre en dessous d’un certain seuil. Dès lors, dans des régimes fermés comme ceux des mines et de la SEITA où le nombre de liquidations diminue chaque année, la tendance à long terme de l’indicateur ne peut, dans une certaines mesure, être que haussière. Pour ce qui relève du coût de gestion, les deux organismes atteignent ou dépassent leur cible. Ce constat est particulièrement important pour la caisse des dépôts dont la rémunération est fixée jusqu’en 2011 dans le cadre de la convention d’objectifs et de gestion du régime minier.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 195 Régime de retraite des mines, de la SEITA et divers 71 -->
 
 #### OBJECTIF n° 2 : Optimiser le taux de recouvrement
 
@@ -2032,7 +1969,6 @@ Pour la Retraite des Mines, le ratio rapporte le montant recouvré dans l’ann�
 Pour le régime de retraite des Mines, les trop-versés correspondent le plus souvent à des prestations servies postérieurement au décès du titulaire. Or, la retraite des Mines est caractérisée par une forte population de retraités résidents à l’étranger (19%) pour lesquels le délai de connaissance des décès est plus long qu’en France. Le nombre de décès enregistrés par le régime minier est supérieur à celui des admissions, le Régime Minier se caractérise par une proportion croissante des veuves (elles y seront majoritaires aux alentours de 2020). Pour les pensions de réversion, il est plus délicat de récupérer les éventuels trop-versés après décès, faute de connaître les héritiers. Dans ces conditions de démographie et de localisation, le nombre de trop-versés a tendance à augmenter d’une année sur l’autre. Pour contrer cette tendance, une enquête d’existence est diligentée chaque année pour les résidents à l’étranger et le versement de la pension est suspendu dès la présomption du décès. A titre d’information, les indus recouvrés en 2010 portaient pour 30 % sur des contrats en cours et pour 70 % sur des contrats annulés. Pour le régime de la SEITA, les enjeux financiers sont plus limités du fait de la petite taille de la population des bénéficiaires.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2062,7 +1998,6 @@ Pour le régime de retraite des Mines, les trop-versés correspondent le plus so
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2010 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 73 -->
 
 <!-- tableau id=p073-t184 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2100,7 +2035,6 @@ Pour le régime de retraite des Mines, les trop-versés correspondent le plus so
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2144,7 +2078,6 @@ Le tableau suivant compare les hypothèses retenues lors de l’élaboration du 
 Résultat : -84,9 M€
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2010 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 75 -->
 
 Les charges du régime sont légèrement supérieures aux prévisions notamment du fait d’un important remboursement au titre de 2009 de la compensation démographique généralisée qui explique la progression du poste « autres charges techniques ». Les recettes du régime hors subvention sont inférieures aux prévisions compte tenu de cessions immobilières inférieures aux objectifs. Le conseil d’administration du régime n’a en effet pas souhaité lancer un nouveau programme de cessions immobilières en 2010. Les sommes enregistrées (27,1 M€) correspondent à des ventes signées en 2009 et réalisées en 2010. La subvention versée par l’État progresse de 46 M€ par rapport aux dotations LFI. Le régime a bénéficié d’une ouverture de 40 M€ en LFR pour 2010 destinée à équilibrer les résultats de ce trois dernières années dont le niveau découle directement des produits de cessions encaissés. Le solde, 6 M€,  provient de la fongibilité réalisée sur le programme. La gestion 2010 conduit à un déficit de 85 M€. Il est rappelé à ce titre que la subvention versée par l’État au régime n’est pas une subvention d’équilibre. Les principales données physique (hors invalides) de la gestion 2010 sont les suivantes
 
@@ -2179,7 +2112,6 @@ Les charges du régime sont légèrement supérieures aux prévisions notamment 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Régime de retraite des mines, de la SEITA et divers Programme n° 195 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 Au 31 décembre 2010, le régime comptait 9 741 pensionnés dont 6 983 de droits directs. Le tableau suivant détaille les écarts entre les hypothèses de la loi de finances pour 2010 et les résultats quasi finaux de la gestion (les comptes 2010 ne sont pas encore arrêtés). Régime de retraite des salariés SEITA en M€
 
@@ -2219,7 +2151,6 @@ Au 31 décembre 2010, le régime comptait 9 741 pensionnés dont 6 983 de droits
 Le régime comptait 5 bénéficiaires au 31 décembre 2010.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2010 Régime de retraite des mines, de la SEITA et divers JUSTIFICATION AU PREMIER EURO Programme n° 195 77 -->
 
 <!-- tableau id=p077-t147 pages=77 -->
 - **Titre** : ACTION n° 04 : Caisse des retraites des régies ferroviaires d’outre-mer

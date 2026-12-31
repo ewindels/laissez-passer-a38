@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -159,7 +158,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur Mission 9 -->
 
 #### MISSION
 
@@ -170,7 +168,6 @@ Présentation de la programmation pluriannuelle 10
 Récapitulation des crédits 16
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -197,7 +194,6 @@ La Mission interministérielle « recherche et enseignement supérieur » (MIRES
 - la loi Libertés et responsabilités des universités (LRU) du 10 août 2007 avec en particulier le passage des universités aux responsabilités et compétences élargies et l’inscription de la mission d’insertion professionnelle des étudiants parmi les grandes missions des établissements d’enseignement supérieur. Ces réformes ont vocation à s’appliquer à l’ensemble des formations et établissements d’enseignement supérieur. De fait, de nombreuses écoles dépendant de ministères autres que le MESR participent à des PRES ou ont demandé l’application des compétences élargies. Le regroupement des écoles d’agronomie, et bientôt de statistiques, sous le statut de grand établissement (établissement à caractère scientifique, culturel et professionnel - EPSCP), permet de créer de toutes nouvelles dynamiques entre établissements et de tirer parti des leviers offerts par les compétences élargies. On observe également que le dialogue contractuel, qui structurait la relation de l’État aux universités et que la loi LRU a conduit à rénover et à rendre obligatoire pour tous les EPSCP, est un modèle se généralisant à tous les établissements d’enseignement supérieur.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Recherche et enseignement supérieur 11 -->
 
 Cette dynamique transversale aux différents ministères vise notamment :
 
@@ -218,7 +214,6 @@ Cette dynamique transversale aux différents ministères vise notamment :
 - l’ensemble des opérateurs de la MIRES apporte un appui important aux politiques publiques en matière de transport et de développement durable, d’agriculture, de santé ou de défense, intégrant largement le volet recherche du « Grenelle de l’environnement ». L’attractivité du système français d’enseignement supérieur et de recherche et le développement du partenariat entre la recherche publique et la recherche privée sont le fil conducteur de nombreuses réformes menées ces dernières années et des différentes actions des programmes « Investissement d’avenir » dont l’enseignement supérieur et la recherche sont les principaux bénéficiaires avec 22 milliards d’euros. Les actions correspondantes des « Investissements d’avenir » permettront à la fois un approfondissement de cette politique et un renforcement très substantiel de la compétitivité de la recherche et de l’enseignement supérieur de notre pays. S’agissant de l’attractivité, les réformes entreprises au titre de la loi d’orientation et de programme pour la recherche et de la LRU, ainsi que les dispositifs qui les accompagnent ont pris en compte le souci de renforcer l’attractivité de l’enseignement supérieur français dans le cadre notamment des pôles de compétitivité et des PRES ou encore des RTRA qui comportent généralement une dimension formation. L’attractivité de l’enseignement supérieur français est également au centre de l’opération Campus, laquelle a permis de sélectionner douze sites majeurs, comprenant des universités et écoles regroupées le plus souvent dans des PRES. Les actions inscrites dans le programme « Investissements d’avenir » (laboratoires d’excellences, instituts hospitalo-universitaires, instituts de recherche technologique, initiatives d’excellence) ont tous un caractère très affirmé, lié à l’attractivité et l’objectif de faire émerger des sites majeurs sont réunis formation initiale et continue, recherche, innovation et développement économique. La réforme du crédit d’impôt recherche de 2008 procède également de cette objectif d’attractivité du territoire national et de ses territoires.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 La politique publique de recherche française vise également à promouvoir le renforcement de la recherche privée, notamment par des projets partenariaux (Instituts Carnot, pôles de compétitivité…), mais surtout à travers le crédit d’impôt recherche. Cet objectif s’inscrit également dans le cadre des engagements de la stratégie de Lisbonne et des recommandations issues des états généraux de l‘industrie. Les actions prévues dans les « Investissements d’avenir » doivent permettre de changer de dimension pour la valorisation de la recherche publique par la création de sociétés régionales d’accélération et de transfert de technologie et de réaliser de véritables clusters de recherche technologique (instituts de recherche technologiques - IRT et instituts d’excellence d’énergie décarbonées - IEDD). Le rôle majeur de l’enseignement supérieur et de la recherche dans la croissance économique et les politiques de relance se traduit par une réelle priorité au sein du budget de l’État ; elle a pour corollaire une attente accrue à l’égard de la MIRES et de ses opérateurs dans la mise en œuvre des politiques de modernisation de l’État menées dans le cadre de la révision générale des politiques publiques : dynamisation de la gestion des ressources humaines des organismes et des universités dans le cadre du plan carrière, de la répartition des moyens entre universités et entre unités de recherche davantage fondée sur la performance, de la simplification de la gestion des unités mixtes de recherche (UMR) par délégation globale de gestion, de la rationalisation des circuits de financement du soutien public à la recherche en entreprise, de la meilleure connaissance des coûts de l’enseignement supérieur et de la recherche, de l’optimisation des fonctions support au sein des établissements d’enseignement supérieur et de recherche.
 
@@ -247,7 +242,6 @@ La mission interministérielle « Recherche et enseignement supérieur » reste 
 - l’accroissement des autres dépenses de personnels.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Recherche et enseignement supérieur 13 -->
 
 Il est à noter que le secteur de l’enseignement supérieur et de la recherche connaît une stabilité de ses effectifs entre 2010 et 2013. S’agissant des autres crédits de paiement consacrés à l’enseignement supérieur, un nouvel effort conséquent en faveur des universités et des étudiants est par ailleurs prévu à l’horizon 2013, - avec une augmentation des moyens allouées aux universités afin de conforter l’autonomie des universités,, accompagner la dévolution du patrimoine immobilier et favoriser la réussite des étudiants.
 
@@ -266,7 +260,6 @@ Il est à noter que le secteur de l’enseignement supérieur et de la recherche
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2011 -->
 
 <!-- tableau id=p014-t148 pages=14 -->
 - **Titre** : Indicateur : Taux d'insertion professionnelle des jeunes diplômés
@@ -310,12 +303,10 @@ Cet indicateur agrégé porte sur la France entière. L’évolution au cours du
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Recherche et enseignement supérieur 15 -->
 
 Cet indicateur porte sur les programmes 150, 172, 187 et 190 qui regroupent la totalité des opérateurs de recherche dont la participation au PCRD (programme cadre de recherche et développement) est significative. L’évolution au cours du temps constituant le signal le plus important, ce sont les données réalisées qui sont présentées ici.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -402,10 +393,8 @@ Cet indicateur porte sur les programmes 150, 172, 187 et 190 qui regroupent la t
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Recherche et enseignement supérieur 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS PLF 2011 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -465,14 +454,12 @@ Cet indicateur porte sur les programmes 150, 172, 187 et 190 qui regroupent la t
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2011 RÉCAPITULATION DES CRÉDITS Mission Recherche et enseignement supérieur 21 -->
 
 <!-- p. 22 -->
 
 # PROGRAMME 150
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire Programme n° 150 23 -->
 
 #### PROGRAMME 150
 
@@ -493,7 +480,6 @@ Cet indicateur porte sur les programmes 150, 172, 187 et 190 qui regroupent la t
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Formations supérieures et recherche universitaire Programme n° 150 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -514,7 +500,6 @@ La compétition internationale impose à l’ensemble des États européens de f
 La production des connaissances scientifiques au meilleur niveau international se caractérise désormais par l’entrée en concurrence directe d’acteurs très dynamiques tant au niveau européen que mondial. Cette intensité de la compétition mondiale dans laquelle se situe la recherche française lui impose d’améliorer encore davantage les performances du programme dans ce domaine. Les cibles retenues au niveau des indicateurs du programme pour la recherche universitaire traduisent cette volonté. Les mesures prises ces dernières années dans le cadre notamment de la loi de programmation pour la recherche et celles qui le seront en 2011, dans le cadre des investissements d’avenir, devraient permettre de les réaliser.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 150 Formations supérieures et recherche universitaire 25 -->
 
 L’effort de regroupement et de mise en cohérence des différents établissements proches dans le cadre des pôles de recherche et d’enseignement supérieur doit notamment y contribuer, en permettant une mise en synergie des équipes de recherche.
 
@@ -527,7 +512,6 @@ Différents indicateurs du programme traduisent les efforts assignés aux établ
 Outre les différents leviers d’action principaux déjà cités, en appui des différents objectifs précédemment mentionnés, d’autres leviers permettent d’agir sur l’ensemble des objectifs : La revalorisation de la situation des personnels Sur le fondement du rapport de la Commission relative à l’avenir des personnels de l’université présidée par Rémy Schwartz, remis le 8 juillet 2008 à la ministre de l’enseignement supérieur et de la recherche, de nombreuses mesures de nature à revaloriser les métiers de l’enseignement supérieur afin d’en améliorer l’attractivité et de diffuser la culture du résultat ont été mises en place. Il s’agit en particulier d’un ambitieux « plan carrières » dont toutes les mesures sont opérationnelles depuis septembre 2009 : nouvelles conditions statutaires et de classement des enseignants-chercheurs qui améliorent nettement le niveau de rémunération des jeunes maîtres de conférences et accélèrent le déroulement de carrière des professeurs, création de la prime d'excellence scientifique qui reconnaît l'investissement des enseignants-chercheurs et des chercheurs dans l'activité de recherche, évolution des taux de promotion, augmentation des crédits consacrés à la politique indemnitaire pour les personnels BIATOS, amélioration de la situation des personnels d’encadrement. L’amélioration des conditions matérielles d’exercice des missions Le chantier sur les conditions d’exercice des missions d’enseignement et de recherche de l’université doit permettre aux personnels de bénéficier de meilleures conditions matérielles de travail qui contribueront à améliorer l’attractivité et l’efficacité de l’enseignement supérieur et de la recherche universitaire. L’opération Campus permet ainsi, grâce à l’affectation du produit de la vente d’actions d’EDF et du complément de financement apporté dans le cadre des investissements d’avenir, de financer 10 opérations de rénovation de grande envergure bénéficiant à plusieurs établissements par site. Afin de maximiser l’effet de ces crédits, les opérations retenues sont ciblées et répondent à un cahier des charges qui garantit que l’effort accompli en matière immobilière sert des projets d’enseignement supérieur et de recherche qui permettront de donner à ces sites une visibilité internationale et d’améliorer les performances globales du programme. L’autonomie accrue des établissements La loi relative aux libertés et aux responsabilités des universités adoptée en 2007 vise à renforcer les marges de manœuvre des établissements en les dotant d’un budget global incluant les rémunérations de personnel jusqu’ici versées par l’État, en assouplissant les modalités de recrutement et de gestion des personnels et en facilitant les partenariats (fondations, mécénat). Les établissements, au plus près des réalités du terrain, auront ainsi en mains tous les leviers pour conduire les stratégies les plus adaptées à leur contexte afin d’améliorer leurs performances. La loi a par ailleurs renforcé la gouvernance des établissements afin de mettre leurs responsables en situation de tirer pleinement profit de ces marges de manœuvre. D’ici 2012, la totalité des 85 universités seront passées aux compétences élargies. La mise en œuvre effective de la loi se fait à un rythme soutenu : en 2009, 18 universités ont bénéficié du nouveau régime ; 33 universités et 6 établissements d’enseignement supérieur supplémentaires ont disposé d’une autonomie renforcée à compter du 1er janvier 2010 ; 24 universités et 7 établissements d’enseignement supérieur supplémentaires en disposeront au 1er janvier 2011. Au total, 75 universités, soit 90 % d’entre elles seront ainsi autonomes trois ans après le vote de la loi. Des crédits ont été par ailleurs consacrés dès 2008 à la requalification des emplois des établissements pour les doter des compétences nécessaires à la prise en charge des nouvelles responsabilités. L’administration centrale a été réorganisée début 2009, réduisant ses tâches de gestion, et développant ses capacités de pilotage, d’évaluation et prévention des risques. Les rectorats jouent également un rôle accru en matière de contrôle budgétaire et de légalité. Au-delà du transfert de masse salariale, et dans une logique d’expérimentation, 2011 sera la première année de transfert de la compétence immobilière pour quelques établissements. L’allocation des moyens aux établissements d’enseignement supérieur Un nouveau dispositif d’allocation des moyens mis en place dès 2009, et ajusté en 2010, organise une répartition des dotations entre établissements, plus équitable, et qui incite à l’amélioration des performances. En fondant le financement à l’activité sur le nombre d’étudiants présents, il conduit les établissements à attirer davantage de bacheliers dans l’enseignement supérieur. En fondant le financement de la recherche sur le nombre d’enseignants chercheurs publiant à un haut niveau, il répartit les moyens de recherche à proportion de l’intensité de l’activité de recherche. Les critères de performance permettent notamment, en matière de recherche, de financer davantage les universités qui bénéficieront des meilleures évaluations de l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES). En matière de formation, la répartition du financement en fonction de la performance se fondera notamment sur les évaluations des formations réalisées par l’AERES, sur la réussite en licence en tenant compte de la valeur ajoutée par les établissements au regard des antécédents scolaires des étudiants, et sur l’insertion professionnelle. L’adaptation de la procédure contractuelle Le programme est exécuté par des opérateurs aux statuts variés (universités, grands établissements, écoles …) liés à l’État par des contrats quadriennaux. C’est donc essentiellement par le biais des engagements pris par les établissements dans ce cadre que les objectifs du programme sont déclinés opérationnellement. Depuis une quinzaine d’années, la procédure contractuelle a considérablement évolué. Elle permet, sur la base d’un bilan établi par l’établissement et d’une évaluation réalisée désormais par l’AERES, de définir des objectifs répondant à la fois aux enjeux stratégiques de l’établissement et aux priorités de l’État. En le rendant obligatoire désormais pour les établissements publics à caractère scientifique, culturel et professionnel, la loi relative aux libertés et responsabilités des universités a consacré l’intérêt que représente le contrat en tant qu’outil permettant de s’assurer que les marges de manœuvre offertes aux établissements seront utilisées pour réaliser des objectifs contribuant aux performances du programme. La discussion contractuelle évolue en ce sens et dans le cadre désormais du nouveau dispositif d’allocation des moyens : elle devient plus stratégique c’est-à-dire qu’elle porte sur un nombre restreint d’objectifs relatifs aux résultats finaux attendus, tient compte de l’évaluation, et précise davantage les cibles accompagnant les objectifs fixés aux établissements. Cette évolution s’appuie sur l’acquis de l’expérience développée jusqu’à présent en matière de contractualisation, et qui a notamment permis la mise en place du LMD puis le resserrement et la mise en cohérence de l’offre de formation, la mise en place de politiques de site communes à plusieurs établissements en matière de recherche et de formation, et l’articulation de la recherche avec la formation doctorale. L’ensemble des objectifs et des indicateurs évoqués dans la présentation stratégique du programme sont commentés plus précisément ci-après. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Formations supérieures et recherche universitaire Programme n° 150 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 <!-- tableau id=p026-t631 pages=26-27 -->
 |  |  |
@@ -570,10 +554,8 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 150 Formations supérieures et recherche universitaire 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -603,7 +585,6 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 150 Formations supérieures et recherche universitaire 29 -->
 
 <!-- tableau id=p029-t254 pages=29 -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -629,7 +610,6 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -657,7 +637,6 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 150 Formations supérieures et recherche universitaire 31 -->
 
 <!-- tableau id=p031-t254 pages=31 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -683,7 +662,6 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -709,7 +687,6 @@ Outre les différents leviers d’action principaux déjà cités, en appui des 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 150 Formations supérieures et recherche universitaire 33 -->
 
 #### DÉPENSES FISCALES1
 
@@ -749,7 +726,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -809,7 +785,6 @@ Action n°14 (11,32%)
 Action n°15 (10,72%)
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 150 Formations supérieures et recherche universitaire 35 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -824,7 +799,6 @@ Les opérateurs de ce programme sont principalement les établissements publics 
 Les trois premières (actions 1 à 3) déclinent la nouvelle architecture des formations dans le cadre de la construction de l’espace européen de l’enseignement supérieur. Les établissements d’enseignement supérieur se sont engagés dans un passage progressif à l’architecture européenne «L.M.D» qui devrait concerner l’ensemble des formations supérieures à l’horizon 2010, respectant ainsi l’engagement pris par la France lors de la «déclaration de Bologne» (1999). Toutes les universités ont basculé en «L.M.D» en septembre 2006. Les sept actions relatives à la recherche universitaire (actions 6 à 12) miroitent intégralement avec celles du programme «Recherches scientifiques et technologiques pluridisciplinaires» (programme 172) en raison de la mixité à la base des activités de recherche conduites en commun entre universités et organismes de recherche au sein des UMR. Deux actions spécifiques concernent les bibliothèques (action 5) et la diffusion des savoirs (action 13). Deux actions transversales portent l’une (action 14) sur l’immobilier (constructions, équipement, maintenance, sécurisation, entretien et fonctionnement courant des bâtiments) et l’autre (action 15) sur les activités dites de « support ». Enfin, une action spécifique (action 4) regroupe l’ensemble des crédits destinés aux établissements d’enseignement supérieur privés. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ACTION n° 01 : Formation initiale et continue du baccalauréat à la licence
 
@@ -857,7 +831,6 @@ ACTION n° 14 : Immobilier
 ACTION n° 15 : Pilotage et support du programme
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 150 Formations supérieures et recherche universitaire 37 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -868,7 +841,6 @@ ACTION n° 15 : Pilotage et support du programme
 Accueillant un public hétérogène, issus des baccalauréats généraux, technologiques ou professionnels, les cursus relevant du cycle licence doivent contribuer de façon décisive à l’objectif qu’à terme 50 % d’une classe d’âge soit titulaire d’un diplôme de l’enseignement supérieur. Ils ont une double vocation : assurer une formation professionnelle répondant à un besoin d’embauche à un niveau de technicien supérieur ou d’encadrement intermédiaire, d’une part ; permettre une poursuite d’études en cycle master pour les étudiants qui s’orientent vers des fonctions d’encadrement supérieur ou de recherche, d’autre part. Les indicateurs relatifs à l’origine des étudiants (notamment en fonction du baccalauréat obtenu), au déroulement des études et à leur issue permettent de mesurer l’efficacité de ces cursus en matière d’égalité des chances, de réduction des taux d’échec, d’insertion professionnelle des diplômés et d’accès au cycle master. Dans ce contexte, la revalorisation du cycle licence qui accueille au total 1.200.000 étudiants (dont 900.000 dans les universités, IUT inclus) constitue un enjeu majeur. Prenant appui sur les recommandations émises par les comités de suivi de la licence et de la licence professionnelle, le Plan pluriannuel pour la réussite en licence (2008-2012), lancé par la ministre de l’enseignement supérieur et de la recherche en décembre 2007, a pour objectif de renforcer l’attractivité de ce cycle de formation et d’en faire un cursus de réussite débouchant sur un diplôme doublement qualifiant, tant pour la poursuite d’études que pour l’insertion professionnelle. Le Plan Licence s’organise autour de trois grands principes : 1- Généraliser l’orientation active et permettre les réorientations, notamment par une spécialisation progressive des études et la mise en œuvre de passerelles à différentes étapes des cursus. 2- Développer la professionnalisation en élargissant le champ des compétences acquises. 3- Renforcer l’encadrement pédagogique afin de mieux prendre en compte la diversité des étudiants et de mettre en place, notamment grâce à la désignation d’enseignants référents et à la constitution d’équipes pédagogiques homogènes et permanentes, un accompagnement individualisé de chacun. Ces principes sont au cœur du cahier des charges de l’offre de formation pour le cycle licence, qui constitue le document de référence tant pour l’évaluation par l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES) que pour le dialogue contractuel conduisant à l’habilitation des formations concernées. Le financement du plan pour la réussite en licence représentera un effort cumulé de 730 M€ sur la période 2008-2012. Ces moyens supplémentaires sont en particulier destinés à accompagner la mise en œuvre de l’orientation active, la rénovation de la licence et de son encadrement ainsi que la rénovation de la carte des formations courtes professionnalisées qui sont appelées à accueillir en leur sein un plus grand nombre de bacheliers technologiques et professionnels. L’offre de formation initiale et continue doit être bien entendu définie en cohérence avec les besoins de la nation et des différents secteurs économiques et sociaux. A cet effet, l’inscription de toutes les formations universitaires au Répertoire national des certifications professionnelles impose aux universités de décliner désormais leurs formations non seulement en termes d’acquisition de savoirs mais aussi en termes de compétences. La généralisation du processus d’évaluation interne et externe doit enfin permettre de garantir la qualité des formations quant aux acquis et compétences nécessaires à la poursuite d’études et à l’insertion professionnelle.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### ACTION n° 02 Formation initiale et continue de niveau master
 
@@ -877,7 +849,6 @@ Accueillant un public hétérogène, issus des baccalauréats généraux, techno
 Le cursus master assure la formation des cadres supérieurs nécessaires au développement social, économique, scientifique et culturel du pays, en leur dispensant à la fois un enseignement scientifique de haut niveau et une spécialisation professionnelle qui garantit leur employabilité. Il s’agit donc de constituer une offre de formation étroitement liée aux mondes de la recherche et de l’entreprise, lisible et attractive au niveau national et international. En particulier, toute formation menant au diplôme national de master doit répondre, dans ses contenus et méthodes d’enseignement, à un double objectif, avec le même souci d’excellence dans les deux cas : préparer les étudiants qui s’engageront dans les études doctorales à une pratique de recherche exigeante, d’une part ; leur offrir un parcours menant à une qualification et à une insertion professionnelle de cadre supérieur, d’autre part. A ce niveau de l’enseignement supérieur, l’identification, la consolidation et la valorisation différenciées de pôles de compétences sur le territoire conduisent à encourager les partenariats et à inciter aux regroupements et aux rapprochements fonctionnels d’établissements, mais également à favoriser la mobilité internationale, la création de formations conjointes avec les établissements étrangers et la reconnaissance mutuelle des diplômes. Enfin, la qualité des formations doit être garantie par la mise en place de processus d’évaluation interne et externe. Le cursus de master correspond à 120 crédits européens au-delà de la licence et le diplôme de master ne peut être délivré qu’après validation de l’aptitude à maîtriser au moins une langue vivante étrangère. Ce diplôme relève d’une habilitation nationale fondée sur une évaluation périodique, effectuée par l’AERES, en lien avec le dialogue contractuel et sur les compétences scientifiques reconnues dans l’établissement. Depuis la rentrée 2006, toutes les universités ont décliné leurs formations selon ce nouveau schéma, démontrant ainsi l’intérêt qu’elles ont trouvé dans une approche qui accroît leurs marges d’initiative pédagogique. Depuis 2007, la phase II du LMD vise à améliorer encore la lisibilité des cursus, à conforter les politiques de site, à renforcer la professionnalisation des établissements pour constituer des pôles de compétence attractifs et reconnus sur le plan international. Avec l’intégration des IUFM dans les universités et l’exigence d’un master pour les métiers de l’enseignement, les universités mettront en œuvre à la rentrée 2010 des formations adaptées qui se conjuguent avec la préparation des candidats aux différents concours (professorat des écoles, CAPES et agrégation). L’architecture européenne des diplômes (LMD) a vocation à s’appliquer à l’ensemble des formations de l’enseignement supérieur de notre pays, dès lors que celles-ci sont fondées sur l’acquisition de savoirs scientifiques  et que leur qualité est reconnue par l’État, garant de la valeur des diplômes. Cela concerne les universités, comme les grandes écoles, en particulier les écoles d’ingénieurs et les écoles de commerce et de gestion, qui sont soumises à une évaluation périodique menée par des commissions spécialisées. En ce qui concerne les disciplines médicales (médecine, odontologie, maïeutique) et pharmaceutiques, leur intégration dans le schéma LMD est désormais engagée puisque la réforme de la première année des études de santé prendra effet à la rentrée universitaire 2010. Elle exige de concilier d’une part les principes de souplesse, d’ouverture et d’autonomie institués par le  processus de Bologne, d’autre part l’exigence d’une formation conforme aux directives européennes, conduisant à la délivrance d’un diplôme d’État autorisant l’exercice d’une profession réglementée. S’agissant des formations des écoles d’ingénieurs qui délivrent un titre conférant par ailleurs le grade de master, l’un des principaux objectifs du LMD est de favoriser leur collaboration avec d’autres établissements d’enseignement supérieur, en particulier les universités, dans le cadre d’une politique de site. Ces écoles délivrent également des diplômes de master qui complètent les formations d’ingénieurs, en les ouvrant notamment sur la recherche et en privilégiant la voie de l’habilitation conjointe entre écoles et universités, ou « cohabilitation », grâce à la constitution d’une équipe de formation commune et d’enseignements communs s’adressant à une même promotion d’étudiants. Par ailleurs, les écoles d’ingénieurs peuvent, en complément de leurs filières traditionnelles, créer de nouveaux cursus de master conçus spécifiquement pour les étudiants étrangers, afin de développer leur attractivité internationale Concernant les écoles supérieures de commerce et de gestion, la commission d’évaluation des formations et diplômes de gestion est compétente pour se prononcer sur les demandes de visas de diplômes par l’État et pour évaluer, le cas échéant, les masters proposés. Le haut niveau de formation tant sur le plan professionnel que sur le plan académique doit être garanti. A ce titre, l’évaluation s’attache particulièrement à l'appréciation de la production scientifique en sciences de gestion des enseignants de ces écoles. ACTION n° 03 Formation initiale et continue de niveau doctorat
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 150 Formations supérieures et recherche universitaire 39 -->
 
 2,7 %
 
@@ -890,7 +861,6 @@ Le ministère chargé de l’enseignement supérieur soutient financièrement le
 - l’Union Des Établissements d'Enseignement Supérieur Catholique (UDESCA), - la Fédération d’Écoles Supérieures d’Ingénieurs et de Cadres (FESIC), - l’Union des Grandes Écoles Indépendantes représente l’enseignement privé laïc dispensé au sein d’écoles d’ingénieurs et de commerce-gestion, - l’Union des nouvelles facultés libres (UNFL) qui regroupe également les facultés libres de Paris affiliées à l’Association Pour la Promotion de l’Enseignement Supérieur Libre (APPESL). Par ailleurs, le ministère finance des établissements « non affiliés », dont des écoles de journalisme, d’architecture, de communication. 59 établissements d’enseignement supérieur privés, érigés en associations « loi 1901 » ou en fondations, reçoivent ainsi une subvention annuelle de fonctionnement de la part de l’État, qui a pour objectif de promouvoir une formation de qualité, conforme aux missions du service public. En 2010 et pour la 1ère année ces établissements entrent progressivement dans un processus contractuel avec l’État, ce qui permettra d’apprécier et de valoriser les performances de ces établissements en matière de formation et de recherche, et de stimuler les partenariats avec les universités.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### ACTION n° 05 Bibliothèques et documentation
 
@@ -907,7 +877,6 @@ Face aux perspectives ouvertes par le décryptage des génomes et à l’enjeu m
 Cette action concerne les recherches scientifiques et technologiques en mathématiques, sciences et technologies de l’information et de la communication (STIC), micro et nanotechnologies, et se fait en synergie avec les organismes de recherche dans les mêmes domaines. Elle a pour but de développer des recherches fondamentales ainsi que leurs applications à différents secteurs économiques, notamment en informatique, télécommunications et multimédia. Dans le domaine des mathématiques et des STIC, un effort particulier est engagé sur les interactions avec les autres disciplines scientifiques, pour lesquelles la modélisation et la simulation jouent un rôle de plus en plus prépondérant. Parmi les grandes orientations scientifiques actuelles du domaine, on notera le développement des nanosciences, des recherches concernant l’interaction homme-machine, l’indexation multimédia, les systèmes enfouis, la sécurité des systèmes informatiques, le traitement interactif des grandes masses de données, la mise au point de grilles de calcul, enfin les nouvelles interfaces des mathématiques avec les autres disciplines. Les applications attendues dans le domaine des technologies sont toujours aussi importantes du fait de la miniaturisation des composants et de leur capacité intégrative dans des systèmes de plus en plus complexes. Ces développements reposent sur des plateformes de recherche technologique associant les industriels de la micro-électronique, le CEA/LETI et les universités. Leur contribution à l’efficience de la politique de valorisation et surtout au maintien d’une industrie européenne compétitive est fondamentale.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 150 Formations supérieures et recherche universitaire 41 -->
 
 #### ACTION n° 08 Recherche universitaire en physique, chimie et sciences pour l’ingénieur
 
@@ -928,7 +897,6 @@ Cette action concerne les programmes de recherche de géochimie, géophysique, a
 Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les enjeux et les évolutions des sociétés ainsi que les relations qu’elles entretiennent avec leurs environnements physique et social d’un point de vue spatial et temporel. L’effort de structuration des SHS est une priorité qui suppose une articulation entre la politique des établissements d’enseignement supérieur et les organismes (CNRS, INED), et donc une politique active de contractualisation. Pour accomplir leurs missions de recherche, les SHS doivent, en effet, s’appuyer non seulement sur des bibliothèques, mais aussi sur des banques de données statistiques, iconiques, visuelles, linguistiques, des centres de ressources documentaires, d’archivage et de diffusion des données. L’un des instruments privilégiés de cette dynamique est la création des maisons des sciences de l’homme (MSH) pour développer les synergies entre les équipes, favoriser l’émergence de projets originaux, répondre aux exigences d’une participation à l’espace européen de la recherche tout en préservant une réelle implication locale. Le progrès de la connaissance repose, tout autant que sur l’existence de territoires disciplinaires solidement balisés, sur l’ouverture des frontières entre les savoirs par le développement de l’interdisciplinarité. ACTION n° 12 Recherche universitaire interdisciplinaire et transversale
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 8 %
 
@@ -951,7 +919,6 @@ Bourgogne, centre de ressources à vocation nationale (édition, formation, docu
 Cette action regroupe les moyens financiers et humains que l’Etat consacre à la politique immobilière des établissements d’enseignement supérieur (hors les 5 Mds€ dédiés à l’opération campus), dont l’objectif principal est de disposer d’un patrimoine de qualité, respectant les normes de sécurité et répondant aux besoins induits par les activités d’enseignement et de recherche. Cette politique doit s’appuyer sur une connaissance approfondie du parc immobilier, une bonne maîtrise de sa gestion et une meilleure utilisation. Pour cela, les établissements sont amenés à élaborer un schéma directeur immobilier qui fournit à la fois un diagnostic de l’état de leur patrimoine, de son utilisation et de ses insuffisances au regard de la politique de formation et de recherche et une vision prospective des opérations à entreprendre pour améliorer la qualité et l’adéquation aux besoins. Il constitue un outil essentiel de pilotage et de dialogue pour les établissements sur le développement, l’amélioration et l’entretien du parc immobilier bâti et non bâti : constructions, restructurations, maintenance, logistique immobilière (locations, entretien et fonctionnement courants) et mise en sécurité de locaux et espaces extérieurs. Les diagnostics techniques permettent, pour leur part, d’appréhender l’état du parc immobilier universitaire et d’estimer les moyens nécessaires à sa remise à niveau par le biais d’une programmation pluriannuelle. Associées à des indicateurs portant sur la qualité du pilotage de la gestion immobilière, ces informations constituent des éléments importants de la démarche contractuelle dont l’objectif est d’inciter les établissements à mener une politique immobilière performante garantissant une amélioration de l’état du patrimoine et une optimisation des coûts de logistique immobilière. Ces schémas sont également un outil d’évaluation du coût des travaux nécessaires à la mise aux normes des locaux notamment en termes de sécurité incendie ou de réglementation relative à la santé publique dans le cas de présence d’amiante et plus particulièrement pour les interventions permettant de lever des avis défavorables émis par les commissions de sécurité. Par ailleurs, ces schémas, en conduisant à un diagnostic de l’utilisation des locaux, doivent favoriser une pratique de mutualisation. L’effort d’optimisation du patrimoine bâti fait l’objet d’une évaluation à partir de l’indicateur « taux d’occupation des locaux » qui dans son périmètre actuel mesure l’utilisation des locaux d’enseignement. Les crédits consacrés à la politique immobilière financent :
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 150 Formations supérieures et recherche universitaire 43 -->
 
 - des opérations inscrites aux contrats de projets État-région (CPER) 2007-2013 destinés à améliorer la qualité (mises en sécurité lourdes, réhabilitations, …) et l’adéquation des locaux aux besoins induits par la mission d’enseignement supérieur et recherche universitaire (notamment la construction ou l’extension de locaux accueillant des laboratoires de recherche ou des écoles doctorales), ce qui correspond à une modernisation des structures d’enseignement supérieur par une mise au standard international ;
 
@@ -982,7 +949,6 @@ Cette action comprend notamment les moyens consacrés :
 GRH des établissements) pour une gestion performante des établissements, une maîtrise de la cohérence entre leurs objectifs à atteindre et l’allocation de leurs ressources ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 - à accroître la dimension internationale de l’enseignement supérieur (notamment les bourses de mobilité, les dotations aux établissements dans le cadre des relations contractuelles) ;
 
@@ -991,7 +957,6 @@ GRH des établissements) pour une gestion performante des établissements, une m
 - aux technologies de l’information et de la communication pour mettre en place dans les établissements des services numériques pour l’ensemble des activités et services. Enfin, cette action permet de financer les dépenses des personnels affectés auprès de la Direction générale de l’enseignement supérieur et de l’insertion professionnelle (DGESIP) ainsi que les dépenses de fonctionnement de celle-ci.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 45 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1010,7 +975,6 @@ La cible, inscrite dans la loi d’orientation et de programme pour l’avenir d
 - les plates-formes d’insertion professionnelle, outil supplémentaire au service de l’accès à l’emploi des diplômés, favorisent un travail en commun du monde professionnel et des milieux académiques, en particulier pour la définition de l’offre de formation ; elles ont également pour fonction de caractériser l’environnement socio-économique des établissements d’enseignement supérieur en exploitant les différentes informations produites au niveau local.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 1.1 : Pourcentage d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur
 
@@ -1054,7 +1018,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 47 -->
 
 Précisions méthodologiques
 
@@ -1078,7 +1041,6 @@ Précisions méthodologiques
 Ce pourcentage est obtenu en calculant, pour chaque âge, le rapport du nombre de lauréats à la population totale de cet âge et en faisant la somme de ces taux par âge (indicateur synthétique), sur une tranche d'âge allant de 17 à 33 ans. La donnée millésimée n intègre les lauréats de la session de diplômation de l’année n. Elle n’est disponible qu’en décembre n+1 et communiquée au RAP de n+ 1. Cet indicateur couvre un périmètre différent et sensiblement plus étroit que l’indicateur 1.1, qui prend en compte les DEUG et les formations d’ingénieurs, mais aussi les formations relevant d’autres ministères. Les diplômes retenus ici sont les brevets de techniciens supérieurs, les diplômes universitaires de technologie ainsi que tous les diplômes délivrés dans les universités en fin de cursus L (y compris licences professionnelles), M ou D (y compris DU).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Limites et biais connus Cet indicateur conjoncturel mesure le taux de diplômés d'une population fictive. Un taux de diplômés pour une véritable génération ne peut être calculé annuellement : il serait fourni par un recensement de la population. Il peut rester des doubles comptes de diplôme. Tous les diplômés pour un niveau d'étude sont recensés ici. Les différents taux ne peuvent être sommés puisque les étudiants des niveaux les plus élevés ont pour la plupart déjà obtenu un autre diplôme du supérieur. Source des données : DGESIP-DGRI/SD-SIES Commentaires Pour les niveaux DUT, BTS et licence, les cibles fixées expriment, en cohérence avec l’objectif de porter 50% d’une classe d’âge à un diplôme de l’enseignement supérieur, à la fois la volonté d’accroître le taux de poursuite d’études des bacheliers technologiques (cibles BTS et DUT) et d’augmenter le taux des sorties au niveau bac+3. Historique des données
 
@@ -1106,7 +1068,6 @@ La construction de l’espace européen de l’enseignement supérieur permet d�
 - un renouvellement des méthodes pédagogiques, se traduisant par la généralisation des groupes de petite taille, un suivi individualisé du travail personnel et par le développement du contrôle continu qui favorise la progression de l’étudiant.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 49 -->
 
 #### INDICATEUR 2.1 : Jeunes sortant de l’enseignement supérieur sans diplôme post-bac
 
@@ -1151,7 +1112,6 @@ Les données sont tirées d'une enquête INSEE auprès des ménages, l'enquête 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Précisions méthodologiques
 
@@ -1186,7 +1146,6 @@ Précisions méthodologiques
 Le champ du premier sous-indicateur est celui des étudiants (enseignement public universités et assimilés) inscrits en 1ère année de licence (Licence, licence bi-disciplinaire, licence IUP, licence professionnelle, licence pluridisciplinaire, licence cursus LMD), de DEUG, d’un DUT ou d’un autre diplôme de fin de premier cycle l'année n-3/n-2. Le principe est de dénombrer, parmi les étudiants diplômés en licence (ancienne licence, licence IUP, licence professionnelle, licence cursus LMD) l'année n, ceux qui étaient inscrits à l'université en L1 l'année N-3 et qui ont donc obtenu leur licence en trois ans (un licencié en 3 ans à la session 2009, inscrit en L3 en 2008-2009 était primo-inscrit en 2006-2007).
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 51 -->
 
 Le dénombrement n’est donc pas réalisé par le biais d’un suivi de cohortes mais s’effectue par un appariement sur l'identifiant national étudiant (INE) du fichier des diplômés en L3 l'année n avec celui des inscrits en année n-3. Tous les diplômés en licence n'ont pas suivi l'intégralité d'un cursus L à l'université, ils peuvent aussi provenir de DUT, de BTS ou de CPGE. Les réorientations n’étant pas intégrées dans le calcul, un étudiant ayant sa licence en 3 ans ne sera pas comptabilisé dans le numérateur s'il n'était pas inscrit à l'université la 1re année. Source des données : DGESIP-DGRI/SD-SIES Commentaires Diverses mesures ont été prises depuis 2008 dans le cadre du plan pluriannuel pour favoriser la réussite en licence. Si le premier sous-indicateur permettra d’apprécier globalement l’efficacité à terme de ce plan, le second permettra de mesurer spécifiquement celle des mesures prises pour lutter contre un taux d’abandon actuellement élevé en première année. Historique des valeurs
 
@@ -1237,7 +1196,6 @@ Les valeurs de réalisation sont disponibles en juillet de l'année n+1 pour les
 Le chiffrage 2008 est fourni à titre indicatif. En effet, lors de l’édition 2009 de l’enquête sur les écoles doctorales, l’interrogation sur les docteurs portait sur l’année universitaire, elle porte désormais sur l’année civile. Aussi, pour cet indicateur nouveau, la cible 2013 sera précisée au PAP 2012 en fonction de la donnée 2010.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Limites et biais connus
 
@@ -1268,7 +1226,6 @@ Précisions méthodologiques
 L’indicateur est un ratio obtenu en rapportant pour l’année universitaire n-1/n le nombre de diplômés en formation continue en année n au nombre total de diplômés en année n des établissements observés (universités et assimilés), étant précisé que les diplômes propres des établissements ne sont pas retenus dans ce calcul. Pour les données relatives aux diplômés de formation continue (numérateur), qui proviennent des services de formation continue des établissements, on recourt à ’enquête relative au « Bilan des actions de formation continue par les établissements publics d’enseignement supérieur ». Cette enquête, qui couvre un champ beaucoup plus large, n’est lancée qu’en mai n+1, en sorte que la valeur de l’indicateur pour l’année n n’est disponible qu’au RAP de n+1 Sources des données : DGESIP-DGRI/SD-SIES Commentaire On observera que l’évolution de l’indicateur peut être défavorable du fait d’une évolution plus favorable au dénominateur qu’au numérateur. Mais, quoi qu’il en soit, l’augmentation linéaire du nombre des diplômés en formation continue devrait se poursuivre au cours des prochaines années malgré un déplacement des usagers vers les formations courtes non diplômantes observé ces dernières années et alors même que les Pôles emploi ne financent plus les formations universitaires (baisse de 12 % des demandeurs d’emplois dans ce type de formations). Aussi est-il intéressant de mettre en regard de la valeur du ratio calculé l’évolution de la donnée primaire du numérateur (effectifs des diplômés en formation continue). Historique des valeurs et données primaires
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 53 -->
 
 <!-- tableau id=p053-t120 pages=53 -->
 |  | Unité | Réalisation 2004 | Réalisation 2005 | Réalisation 2006 | Réalisation 2007 | Réalisation 2008 |
@@ -1335,7 +1292,6 @@ Le premier sous-indicateur est calculé en faisant la somme des bénéficiaires 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### OBJECTIF n° 4 : Accroître l’attractivité internationale
 
@@ -1359,7 +1315,6 @@ Précisions méthodologiques
 On rapporte le nombre d’étudiants étrangers (non titulaires d’un baccalauréat français) inscrits dans des diplômes équivalents au cursus Master hors santé (ou, selon le cas, dans des diplômes équivalents au cursus doctorat) à l’ensemble des inscrits de ces mêmes formations. Le même ratio est calculé, pour complément d’information, sur le périmètre plus limité des étudiants étrangers ressortissants de pays membres de l’OCDE (les valeurs présentées prennent en compte le champ OCDE actualisé). Source des données : DGESIP/DGRI-SD-SIES
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 55 -->
 
 Limites et biais connus Pour mieux cerner la population des étudiants étrangers venus en France spécifiquement pour faire des études, on se limite aux seuls étudiants étrangers non titulaires d'un baccalauréat français. Les évolutions de l’indicateur peuvent être perturbées par une modification du périmètre de calcul. Par exemple, l’intégration des IUFM dans les universités en 2009 a eu pour effet mécanique de faire diminuer la proportion d’étrangers en augmentant le nombre porté au dénominateur. Commentaires On notera que les évolutions de l’indicateur résultent soit des variations démographiques de la population de référence au dénominateur, soit des variations propres de la population observée au numérateur. Ces dernières sont non moins intéressantes par conséquent que les évolutions du ratio dans un contexte international où la compétition entre universités est accrue et où de nouveaux pays prennent une place grandissante. Les effectifs utilisés au numérateur pour le calcul du ratio sont donc mentionnés en enrichissement de l’historique des valeurs de l’indicateur. Historique des valeurs L’historique ci-dessous présente les données redressées sur un même périmètre (neutralisation des effets de structures dus à l’intégration des IUFM)
 
@@ -1404,7 +1359,6 @@ Précisions méthodologiques
 Il s’agit du recensement des premières inscriptions en doctorat pour une thèse en cotutelle, réalisé par l’école doctorale d’accueil. Ce recensement est effectué en fonction de trois paramètres : le nom de l’établissement de rattachement principal de l’école doctorale ; le pays partenaire pour la cotutelle ; le secteur disciplinaire dans lequel s’inscrit la cotutelle de thèse. Source des données : DGESIP/DGRI-SD-SIES Commentaires L’arrêté ministériel du 6 janvier 2005 a permis d’assouplir sensiblement les conditions dans lesquelles les établissements d’enseignement supérieur français sont habilités à conclure avec leurs homologues étrangers des accords de co-diplomation au niveau doctorat. La cible de croissance ambitieuse, fixée en escomptant un impact positif de la rénovation de la réglementation, est d’ores et déjà en passe d’être atteinte. Historique des valeurs
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 | Nombre d’inscriptions annuelles de doctorants en cotutelle valeur annuelle 546 926 internationale de thèse *Données complémentaires et synthèse graphique - Réalisé 2006 Total Avec pays membres EES Réalisé 2006 | unité de mesure › Nombre d’inscriptions annuelles de doctorants en cotutelle valeur annuelle 546 926 internationale de thèse *Données complémentaires et synthèse graphique - Réalisé 2006 Total Avec pays membres EES Réalisé 2006 | périodicité de mesure › Nombre d’inscriptions annuelles de doctorants en cotutelle valeur annuelle 546 926 internationale de thèse *Données complémentaires et synthèse graphique - Réalisé 2006 Total Avec pays membres EES Réalisé 2006 | 2004 réalisé › Nombre d’inscriptions annuelles de doctorants en cotutelle valeur annuelle 546 926 internationale de thèse *Données complémentaires et synthèse graphique - Réalisé 2006 Total Avec pays membres EES Réalisé 2006 | 2005 réalisé › Nombre d’inscriptions annuelles de doctorants en cotutelle valeur annuelle 546 926 internationale de thèse *Données complémentaires et synthèse graphique - Réalisé 2006 Total Avec pays membres EES Réalisé 2006 | 2006 réalisé › 1155* 1153 1227 Avec autres pays européens non-membres de l’EEES | 2007 réalisé › 1155* 1153 1227 Avec autres pays européens non-membres de l’EEES | 2008 réalisé › 1155* 1153 1227 Avec autres pays européens non-membres de l’EEES | 2009 réalisé › 1328 Avec pays Hors Europe |
@@ -1473,7 +1427,6 @@ Précisions méthodologiques
 L’indicateur rapporte le nombre d’enseignant-chercheurs de nationalité étrangère recrutés dans l’année à l’ensemble des enseignants-chercheurs recrutés sur la même période. Il est donc centré sur les flux de recrutement et non les stocks : il s’agit de mesurer la part d’enseignants-chercheurs de nationalité étrangère parmi les enseignants-chercheurs recrutés par concours dans l’année. Sont concernés les maîtres de conférences recrutés en application de l’article 26-1-1 du décret n°84-431 du 6 juin 1984 et les professeurs des universités recrutés en application des articles 46-1à 46-4 du même décret. Source : DGRH A1-1 Biais et limites Le périmètre de la population des professeurs d’université inclut la population des anciens maîtres de conférences. Si l’on exclut cette population, la part de professeurs d’université de nationalité étrangère recrutés dépasse le tiers des enseignants-chercheurs recrutés en 2009. L’indicateur, tel qu’il est construit, ne renseigne pas sur les parcours antérieurs au recrutement : les informations disponibles ne permettent pas d’identifier, par exemple, la nationalité du doctorat qui donnerait cependant une vision plus fine des phénomènes de mobilité internationale de ces personnels. Commentaires Cet indicateur qui préexistait au PAP 2010 (cf. indicateur 10.1) a été renuméroté et intégré au présent objectif afin d’assurer une lecture de l’attractivité du système sur l’ensemble des champs financé par le programme 150, formations supérieures, d’une part, recherche universitaire d’autre part.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 57 -->
 
 <!-- tableau id=p057-t154 pages=57 -->
 - **Titre** : Historique des valeurs 1- Part d'enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année
@@ -1531,7 +1484,6 @@ Afin que la documentation devienne un élément majeur d’attractivité dans l�
 - le développement des ressources dans le cadre d’une organisation cohérente par l’intégration des bibliothèques de composantes dans le service de documentation et par l’élaboration de plans de développement des collections ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - la mise en œuvre de systèmes d’information documentaire, donnant accès à l’ensemble des ressources électroniques disponibles ;
 
@@ -1580,7 +1532,6 @@ Précisions méthodologiques
 Cet indicateur consiste à diviser le nombre d’entrées totales en bibliothèques par le nombre de lecteurs inscrits. Ce ratio mesure donc le nombre moyen d’entrées par lecteur inscrit. La valeur définitive de l’année N est fournie au RAP de N+1. Source des données : DGESIP-DGRI A4 – Mission  de l’information scientifique et technique et du réseau documentaire Commentaires
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 59 -->
 
 Cet indicateur mesure le taux d’usage de la bibliothèque par lecteur, dans le cadre limitatif de l’accueil du public sur place. Les bibliothèques universitaires, au même titre que certains grands équipements publics, ont réussi depuis plusieurs années à fidéliser leurs lecteurs. Cependant, le développement de l’accès à distance pour les usagers, qui est un autre des axes de la politique des bibliothèques universitaires, joue en sens contraire de la fréquentation comptabilisée à travers les entrées : les usagers n’ont plus besoin de se déplacer et ont ainsi accès aux ressources électroniques des bibliothèques dans le cadre d’une «fréquentation » non comptabilisable. Ce biais pèse de manière défavorable sur le numérateur du ratio. Un autre biais pèse sur le dénominateur (et accessoirement sur le numérateur) : celui de la démographie étudiante, dont les évolutions peuvent influer sur le ratio de manière exogène Historique des valeurs
 
@@ -1605,7 +1556,6 @@ Cet objectif conjoint deux dynamiques qui, en matière de financement public et 
 - structurer le niveau doctorat autour de pôles d’excellence en recherche associant écoles et universités, - mieux organiser les politiques de site en incitant aux coopérations entre établissements et en rassemblant les forces plutôt qu’en les dispersant, - renforcer la lisibilité et la cohérence de l’offre de formation, de façon à éviter notamment, sauf cas particuliers, les formations à très petits effectifs (indicateur 6.1). L’optimisation de la gestion implique un changement de culture de la part des établissements sur différents plans : une démarche d’amélioration de la qualité de la gestion doit être fondée sur une véritable évaluation ; l’accroissement des libertés et responsabilités des établissements a pour corollaire le renforcement de l’évaluation interne et externe ; parallèlement à la mise en place d’une évaluation externe indépendante réalisée par l’Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES), chaque établissement doit s’engager dans une démarche d’autoévaluation désormais mesurée dans les contrats ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - le renforcement de la capacité des établissements à générer des ressources propres (indicateur 6.2) permettra de donner sens au concept d’autonomie financière tout en leur octroyant une souplesse budgétaire ; le nouveau système d’allocation des moyens tient d’ailleurs compte des efforts de valorisation au sens large effectués par l’établissement ;
 
@@ -1636,7 +1586,6 @@ On rapporte le nombre de couples domaine-mention licence par établissement (en 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 61 -->
 
 #### INDICATEUR 6.2 : Part des ressources propres liées à des prestations de services sur les recettes totales des établissements
 
@@ -1668,7 +1617,6 @@ Précisions méthodologiques
 L’indicateur est un ratio qui rapporte au nombre total de sites secondaires, le nombre de ceux qui comptent moins de mille étudiants inscrits. Le seuil de 1000 étudiants fait référence au schéma de services collectifs de l'enseignement supérieur et de la recherche (décret du 18 avril 2002). La définition du « site secondaire » retenue pour cet indicateur est la suivante : il s’agit d’une implantation d’un ou plusieurs établissements publics d’enseignement supérieur, dans laquelle est inscrit un étudiant au moins, et qui ne se situe pas dans une agglomération (unité urbaine de l’INSEE) siège d’un établissement public d’enseignement supérieur sous tutelle MESR. Ne sont retenues que les implantations et les effectifs d’étudiants des établissements publics d’enseignement supérieur sous tutelle MESR, ce qui exclut notamment les étudiants de STS et de CPGE. L'Ile-de-France et les COM sont exclus des dénombrements. La répartition territoriale de l'offre d'enseignement supérieur dans ces régions relève en effet de problématiques particulières Limites et biais connus Certains étudiants des sites secondaires sont comptabilisés au titre d’une unité administrative d'inscription (UFR, IUT, école...) du site siège. Mais on observe que cette modalité d’inscription est réversible d’une année à l’autre, entraînant des variations par conséquent non significatives. L’indicateur est particulièrement sensible aux effets de seuil (1000 étudiants) et d’une manière défavorable en période de baisse tendancielle de la démographie étudiante. L’indicateur a connu en 2008 une modification des modes de collecte des données de base qui a conduit à prendre en compte trois sites secondaires non comptabilisés auparavant et induit une réévaluation de la prévision 2009 et de la cible. Source des données : DGESIP/DGRI-SD-SIES Commentaires De façon générale, il convient de rappeler que chaque établissement détermine sa propre politique en matière d’offre territoriale de formation, et que les habilitations qui sont accordées par l’État ne comportent pas la mention du site d’enseignement. C’est donc dans le cadre de la politique contractuelle que la direction générale pour l’enseignement supérieur et pour l’insertion professionnelle peut effectuer une évaluation sous cet angle de cette offre et encourager les établissements à rationaliser leurs implantations universitaires, de manière à permettre une réelle complémentarité entre les différents sites existants dans chaque région, ceci dans la perspective d’une stabilisation du maillage universitaire. Par ailleurs, la contribution financière des collectivités territoriales à des investissements de développement (ouverture de départements d’IUT) ou visant à conforter (vie étudiante) ces petits sites, actée dans les contrats de projets État-région 2007-2013 peut faire obstacle à un resserrement significatif de la carte des formations. Enfin, on remarquera que l’objectif de conduire 50% d’une classe à un diplôme d’enseignement supérieur peut éventuellement entrer en tension avec l’objectif d’un resserrement de la carte des implantations des établissements.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p062-t145 pages=62 -->
 | Historique des données | unité | réalisé 2006 | réalisé 2007 | réalisé 2008 | réalisé 2009 |
@@ -1698,7 +1646,6 @@ Périmètre : occupation des salles de cours banalisées et amphithéâtres pour
 La qualité de la science française se manifeste par sa capacité à produire des connaissances de niveau international. Pour fortifier à cet effet la recherche universitaire financée sur le programme 150, différents leviers sont mobilisés. La loi LRU donne à l’université la liberté indispensable pour être plus réactive dans la compétition mondiale de la connaissance. D’autre part, le nouveau système d’allocation des moyens en usage depuis 2009 qui répartit les crédits et les emplois sur les 2 volets formation et recherche, raisonne leur attribution non seulement sur l’activité mais aussi sur la performance, de façon à inciter les universités à l’amélioration de leurs résultats : les conclusions de l’évaluation (par l’agence d’évaluation de la recherche et de l’enseignement supérieur (AERES)) consolident cette modalité de répartition qui a pour conséquence une forte modulation des financements en fonction des résultats. Cette politique conduira à renforcer les points forts du dispositif de recherche universitaire, avec pour conséquences l’émergence de grands sites pluridisciplinaires visibles dans la compétition internationale, la consolidation des points forts des sites de taille moyenne et la spécialisation des autres sites sur des « niches scientifiques ». Cette fortification des sites de recherche universitaire est aussi un des effets attendus du développement des PRES. Par ailleurs, pour mieux reconnaître l’engagement des enseignants-chercheurs et des chercheurs dans l’activité de recherche, la prime d’encadrement et de recherche (PEDR), qui distingue les enseignants-chercheurs ayant un investissement particulier en recherche et formation doctorale, évolue en une prime d’excellence scientifique (PES) créée par décret en juillet 2009. La PES sera attribuée non plus dans le cadre d’un concours national, mais par les établissements eux-mêmes, au plus près de la réalité de l’activité et en cohérence avec la stratégie scientifique de chaque établissement. Enfin, la promotion de la qualité scientifique, à travers l’institut universitaire de France (IUF) est renforcée. Cet institut permet à ses membres juniors et seniors sélectionnés par un jury international (environ 500 membres en 2009 contre 300 antérieurement et 650 à compter de 2010) de poursuivre leurs travaux de recherche dans leurs établissements avec une décharge de service d’enseignement et des crédits de fonctionnement supplémentaires. La prime d’excellence scientifique sera attribuée de plein droit aux enseignants-chercheurs distingués au titre de l’IUF. Deux indicateurs bibliométriques mesurent la part de la science française par rapport au reste du monde. Dans un contexte de concurrence directe avec de nouveaux acteurs au niveau européen et surtout au niveau mondial, des pays de l’Asie tels que la Chine et l’Inde, le maintien de la part des publications de référence internationale des opérateurs du programme (indicateur 7.1) constituera en soi un bon résultat ; par ailleurs la reconnaissance scientifique des opérateurs (indicateur 7.2) de ce programme, mesurée par un indice de citation, apprécie la visibilité à l’international de ces publications. Au-delà de l’approche bibliométrique, le dynamisme des équipes de recherche universitaires peut également être apprécié dans leur évaluation par l’AERES préalablement à la contractualisation avec l’établissement (indicateur 7.3).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 63 -->
 
 #### INDICATEUR 7.1 : Production scientifique des opérateurs du programme
 
@@ -1719,7 +1666,6 @@ Précisions méthodologiques
 La part de publications des opérateurs du programme se calcule en divisant le « nombre de publications de référence internationale des opérateurs du programme » par le « nombre de publications de référence internationale de l'UE 27 (part européenne), de l’espace France/Allemagne/Grande-Bretagne (nouveau périmètre d’observation), du monde (part mondiale) ». Ce calcul est en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur sera calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n étant alors la moyenne des valeurs constatées en n, n-1 et n-2. NB : compte tenu du temps nécessaire pour le recueil des données, l'identification des adresses (cf. infra) et le calcul de valeurs fiables, la dernière valeur définitive disponible au moment de la préparation du RAP de l’année n est celle de n-1 Sources des données : base de données Thomson Reuters-Institute for Scientific Information, indicateurs OST. Commentaires Cet indicateur permet de mesurer la place prise par la production de publications par les opérateurs du programme dans la production européenne ou mondiale. Pour pallier les problèmes du mauvais adressage des articles dans la base, chacun des établissements du programme identifie chacune de ses publications dans la base de données maintenue par l’OST. Une fois ce repérage terminé, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer l'ensemble des publications du « méta-établissement » constitué par l'ensemble des opérateurs du programme. Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France métropolitaine sont pris en compte.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 L’introduction d’un nouveau sous-indicateur au dénominateur resserré sur la production du triangle France/Allemagne/Grande-Bretagne, pays caractérisés par la maturité de leur recherche, permet de cibler l’observation du positionnement des opérateurs du programme en neutralisant l'augmentation des publications des pays émergents et en le contextualisant avec des pays comparables. NB : les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important. Historique des valeurs
 
@@ -1759,7 +1705,6 @@ Précisions méthodologiques
 Cet indicateur permet de mesurer l’influence internationale des publications des opérateurs du programme. Mode de calcul L'impact immédiat des opérateurs du programme se calcule en divisant la « part mondiale de citations à deux ans des publications de référence internationale des opérateurs du programme » par « la part mondiale de publications de référence internationale des opérateurs du programme ». Ce calcul est en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur sera calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n étant alors la moyenne des valeurs constatées en n, n-1 et n-2. Disponibilité : il convient de noter que la mesure de cet indicateur impose un délai de deux années supplémentaires par rapport au précédent (indicateur de production). D'une manière générale la mesure d'un impact, quel qu'il soit, nécessite un délai minimal d'observation. Ici, par construction (citations recueillies à 2 ans), la valeur définitive de l'indicateur n'est disponible pour l'année n qu'au RAP de l'année n+2. Limites et biais connus : toutes les citations n'ont pas la même valeur. Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utiles notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps. Certains opérateurs du programme peuvent avoir des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France métropolitaine sont pris en compte. La base de données bibliographiques utilisée recense les publications parues dans une sélection de journaux scientifiques d'audience internationale. Le calcul est limité pour l'instant aux sciences de la matière et de la vie, incluant les mathématiques. Pour pallier les problèmes du mauvais adressage des articles dans la base, chacun des établissements du programme identifie chacune de ses publications dans une base de données maintenue par l’OST. Une fois ce repérage terminé, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer l'ensemble des publications du méta-établissement constitué par l'ensemble des opérateurs du programme. La mesure de la part de la production scientifique des établissements du programme dans les disciplines relevant du domaine des sciences humaines et sociales (SHS) nécessite un travail structurel. En effet, l’absence à ce jour d’univers de référence international comparable à celui qui existe pour les sciences de la matière et de la vie ne permet pas de renseigner dans l’immédiat un indicateur de performance global. La fondation européenne de la science (ESF), à l’initiative de la France, a lancé un plan d’action pour la création d’une base de données européenne des SHS, sur lequel l'OST s'appuiera pour proposer des indicateurs complémentaires. Sources des données : base de données Thomson Reuters-Institute for Scientific Information, indicateurs OST. Commentaires Les citations qui sont faites aux publications de ces opérateurs par d'autres publications sont considérées comme une indication fiable de l'intérêt qu'ont eu les publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l' «utilité scientifique», au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. En effet la mesure d’une part de la production (cf. l'indicateur précédent) doit être complétée par un indicateur d'impact de la qualité de cette production, sauf à induire une dérive productiviste de la part des chercheurs. NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important. Historique des valeurs
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 65 -->
 
 <!-- tableau id=p065-t287 pages=65 -->
 |  | unité de mesure | périodicité de mesure | Résultat 2002 | Résultat 2003 | Résultat 2004 | Résultat 2005 | Résultat 2006 | Résultat 2007 |
@@ -1783,7 +1728,6 @@ Précisions méthodologiques
 Mode de calcul L’indicateur prend en compte les enseignants-chercheurs des équipes évaluées par l’AERES sur la base d’une production scientifique qui ne se limite pas à la publication (cf. définition AERES). En ce qui concerne le 1er sous-indicateur, le nombre d’enseignants-chercheurs «produisants» est rapporté au nombre total des enseignants-chercheurs dans les équipes évaluées. En ce qui concerne le 2nd sous-indicateur le nombre d’enseignants-chercheurs dans les unités classées A+ est rapporté au nombre total des enseignants-chercheurs, dans les équipes évaluées. Pour les deux sous-items, les valeurs sont révisées après chaque vague d’évaluation préliminaire à la contractualisation. Les valeurs de réalisation sont disponibles à clôture de la campagne d’évaluation AERES des établissements concernés par la vague en cours de contractualisation, soit ¼  environ de la population totale par vague Limites et biais connus Les données (dénominateur et numérateur) n’incluent pas l’ensemble de la population d’enseignants-chercheurs. Seuls sont pris en compte les enseignants-chercheurs appartenant à une équipe de recherche évaluée par l’AERES dans le cadre des contrats quadriennaux des établissements d’enseignement supérieur et de recherche. La qualité collective des unités de recherche (notation) n’étant pas exactement la résultante de la somme des qualités de productions scientifiques individuelles (nombre de «produisants»), des différences peuvent s’observer entre sous-items. Enfin, si la détermination du nombre d’enseignants-chercheurs « produisants » résulte d’une méthodologie explicite pour chaque secteur scientifique, la notation des unités de recherche (A+, A, B, C) est fondée sur une appréciation globalisante. Source des données : DGESIP/AERES Commentaires L’introduction de cet indicateur permet d’évaluer de façon explicite le dynamisme des équipes de recherche à travers deux prismes interdépendants et correspondants au deux sous-indicateurs décrits plus haut. Plus le taux d’enseignants chercheurs «produisants» est fort dans un établissement (premier sous-indicateur), plus la proportion d'unités de recherche classées A+ est importante et donc la part d'enseignants chercheurs dans des unités de recherche A+ est élevée (deuxième sous-indicateur). Le point de départ sera entièrement connu en 2011 seulement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### OBJECTIF n° 8 : Améliorer le transfert et la valorisation des résultats de la recherche
 
@@ -1804,7 +1748,6 @@ Précisions méthodologiques
 Le pourcentage est obtenu en divisant la recette nette des contrats de recherche concernés par la ressource recherche totale. Cet indicateur est calculé à partir d’enquêtes auprès des institutions concernées, car il impose de séparer précisément dans les comptes mêmes des opérateurs les ressources de recherche des ressources d’enseignement. Les délais de collecte et de traitement par le service statistique national compétent font que la valeur de l’année n n’est disponible qu’au RAP n+2. Limites et biais connus La variation de l’indicateur peut résulter non seulement de la variation de la recette observée au numérateur, qui est en elle-même significative, mais aussi de celles des autres recettes avec lesquelles elle est cumulée au dénominateur.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 67 -->
 
 <!-- tableau id=p067-t143 pages=67 -->
 - **Titre** : Source des données : DGRI-DGESIP /SD-SIES Historique des valeurs de l’indicateur
@@ -1910,7 +1853,6 @@ Précisions méthodologiques
 Mode de calcul Le pourcentage est obtenu en divisant la recette nette des contrats de recherche concernés par la ressource recherche totale. Cet indicateur est calculé à partir d’enquêtes auprès des institutions concernées, car il impose de séparer précisément dans les comptes mêmes des opérateurs les ressources de recherche des ressources d’enseignement. Les délais de collecte et de traitement par le service statistique national compétent font que la valeur de l’année n n’est disponible qu’au RAP n+2.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Limites et biais connus La variation de l’indicateur peut résulter non seulement de la variation de la recette observée au numérateur, qui est en elle-même significative, mais aussi de celles des autres recettes avec lesquelles elle est cumulée au dénominateur. Source des données : DGRI-DGESIP / SIES Historique des valeurs de l’indicateur
 
@@ -1964,7 +1906,6 @@ Limites et biais connus La variation de l’indicateur peut résulter non seulem
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 69 -->
 
 #### OBJECTIF n° 9 : Consolider l’Europe de la recherche
 
@@ -1981,7 +1922,6 @@ La construction de l’espace européen de la recherche décidée par les Chefs 
 - la mise au point d’un cadre juridique européen pour les infrastructures de recherche européennes. L’action des présidences successives est donc désormais inscrite dans ce cadre et, durant sa présidence du second semestre 2008, la France a grandement contribué à l’avancée de ces initiatives, notamment en inscrivant la démarche du Conseil dans une perspective de long terme. C’est en effet sous présidence française que le Conseil compétitivité a adopté la «vision 2020» de l’EER qui définit l’horizon à atteindre pour résoudre la fragmentation du dispositif de recherche européen. Cette vision met résolument l’accent sur la dimension politique de la construction de l’EER et replace les États membres au cœur du processus d’orientation et de mise en cohérence des stratégies nationales de recherche. Par ailleurs, la question de la gouvernance de l'EER, qui constitue l’un des deux piliers du «processus de Ljubljana», n’a pas encore fait l’objet de débats approfondis. Elle va être le chantier prioritaire des prochaines présidences. Deux indicateurs permettent de mesurer l’intensité de l’engagement des laboratoires français dans la construction de l’espace européen de la recherche. Le premier, concernant le « taux de présence » intègre deux indicateurs antérieurement distingués ; la participation aux projets sélectionnés par le programme-cadre européen pour la recherche et le développement (sous-indicateur 9.1.1), qui traduit simplement l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité et la coordination de ces projets sélectionnés (sous-indicateur 9.1.2) qui marque une prééminence dans la conception et la conduite du projet. Quant aux publications écrites en collaboration (indicateur 9.2), elles marquent la capacité à construire des synergies scientifiques de qualité au niveau européen.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 9.1 : Taux de présence des opérateurs du programme dans les projets financés par le PCRD de l’Union Européenne
 
@@ -2021,7 +1961,6 @@ Précisions méthodologiques
 Mode de calcul Nombre de publications produites par les opérateurs en collaboration avec un pays de l’UE 27/nombre de publications des opérateurs. Comme il est d’usage en bibliométrie,  les données seront calculées sous forme de moyenne triennale, afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline (la valeur indiquée en année n étant alors la moyenne des valeurs constatées en n, n-1 et n-2). Source des données :Thomson Reuters-Institute for Scientific Information, indicateurs OST. Commentaires
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 150 Formations supérieures et recherche universitaire 71 -->
 
 Les collaborations scientifiques efficaces donnent généralement lieu à des publications co-signées (co-publications).Les co-publications sont mesurées ici en compte de présence : car le fait de co-signer suppose l’établissement d’un « lien » entre les laboratoires co-signataires, indépendamment du nombre total de laboratoires co-signataires. Toutefois, ce mode de décompte interdit d’additionner ou de soustraire différentes valeurs de l’indicateur (création de doubles comptes), et il produit des indicateurs plus susceptibles de fluctuations non significatives – il doit donc être interprété avec prudence. Historique des valeurs
 
@@ -2032,7 +1971,6 @@ Les collaborations scientifiques efficaces donnent généralement lieu à des pu
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2060,7 +1998,6 @@ Les collaborations scientifiques efficaces donnent généralement lieu à des pu
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 73 -->
 
 <!-- tableau id=p073-t143 pages=73 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -2111,7 +2048,6 @@ Ce tableau comprend à la fois les personnels continuant à relever du Titre 2 e
 Le plafond d’emplois du programme est fixé à 24 485 ETPT. A structure constante, c'est-à-dire avant transferts, l’évolution du plafond d’emplois, +166 ETPT, correspond à une mesure de correction technique afin de prendre en compte l’impact du passage à CHORUS sur le décompte des emplois des agents non indiciés, sans impact réel sur les emplois.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 A structure courante, le plafond d’emplois varie de -29 028 ETPT ; cette évolution est principalement imputable à la poursuite de la mise en œuvre de la LRU et au passage aux responsabilités et compétences élargies d’une nouvelle vague d’établissements au 1er janvier 2011 (cf. infra).
 
@@ -2154,7 +2090,6 @@ En application de la loi n°2007-1199 du 10 août 2007 relative aux libertés et
 A ce transfert, s’ajoute une mesure de périmètre de 27 ETPT (1 enseignant du second degré, 22 enseignants-chercheurs, 3 personnels administratifs et 1 personnel des bibliothèques) consécutive au rattachement à compter de la rentrée 2010 de l’Institut français d’urbanisme à l’université de Paris Est - Marne La Vallée, cette dernière ayant accédé aux RCE en janvier 2009. La mise en œuvre du contrat doctoral
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 75 -->
 
 La mise en œuvre du contrat doctoral prévu par le décret n°2009-464 du 23 avril 2009 conduit à transférer à l’ensemble des établissements d’enseignement supérieur les emplois correspondant aux allocataires de recherche. En effet, ce sont ces établissements d’enseignement supérieur qui procèderont à l’avenir aux recrutements des bénéficiaires d’un contrat doctoral et les rémunéreront sur le budget de chaque établissement. Le présent projet de loi de finances enregistre donc, en plus des contrats doctoraux des établissements RCE, le transfert en année pleine de la cohorte entrante 2010 des contractuels doctorants et, à la date d’effet de la rentrée universitaire 2011, de la cohorte entrante 2011 affectés aux autres établissements. A ce titre, le plafond d’emplois du programme est impacté de -589 ETPT (-465 ETPT au titre de l’année 2010 et -124 ETPT au titre de l’année 2011. Ce transfert d’ETPT sera complété en 2012 à hauteur de 344 ETPT, correspondant à l’impact sur 2012 du transfert des effectifs à la rentrée 2011.
 
@@ -2177,7 +2112,6 @@ Les personnels imputés sur le titre 2 de ce programme sont des personnels titul
 Les sorties, estimées à 3 764 en 2011, comprennent les prévisions de départs à la retraite, de décès, de démissions, les accès à d’autres corps, les détachements ou les disponibilités ainsi que les sorties de cohorte des contractuels doctorants (1 139 ETP) et des élèves de l’ENS de Cachan (352 ETP).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le nombre de départs à la retraite prévus en 2011 est de 1 684 pour les personnels relevant du titre 2 en 2010 (hors établissements RCE 2009 et 2010). 1 - Les personnels non enseignants 762 départs à la retraite de personnels non enseignants sont prévus durant l’année 2011, soit 3,52% des effectifs. 3,55% des personnels IATOSS et de bibliothèque pourraient partir à la retraite chaque année d’ici à 2013, soit en moyenne à effectif constant, 768 départs estimés par an.
 
@@ -2237,7 +2171,6 @@ Les effectifs de la rubrique « autres » correspondent :
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 77 -->
 
 La répartition des ETPT entre les différentes actions du programme « Formations supérieures et recherche universitaire » a été réalisée à partir de l’imputation des personnels sur les actions indiquée par les établissements d’enseignement supérieur dans le cadre de l’enquête relative au contrôle national des emplois de l’enseignement supérieur 2010.
 
@@ -2269,7 +2202,6 @@ La répartition des ETPT entre les différentes actions du programme « Formatio
 Le montant total hors CAS Pensions de 1 094,10 M€ figurant dans le tableau ci-dessus correspond au nouveau périmètre du titre 2 du programme 150, après consolidation de toutes les mesures de transfert, et notamment le transfert de crédits entre le titre 2 et le titre 3 pour les établissements d’enseignement supérieur ayant accédé depuis 2009 et accédant en 2011 aux responsabilités et compétences élargies, en application de la loi n°2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités (LRU).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Pour la valorisation des coûts d’entrée et de sortie, les indices retenus sont respectivement, pour chaque catégorie, les indices moyens auxquels s’opèrent les recrutements et les indices moyens détenus par les personnels partant en retraite.
 
@@ -2303,7 +2235,6 @@ Le montant des dépenses de personnel du titre 2 du programme s’élève, avant
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 79 -->
 
 #### GVT
 
@@ -2334,7 +2265,6 @@ Les mesures de transfert entre titres du programme 150 : Le PLF 2011 reste marqu
 Le dispositif des contrats doctoraux dont le recrutement est assuré par les établissements d’enseignement supérieur représente, hors établissements RCE, un transfert de crédits du titre 2 vers le titre 3 du programme de 12,68 M€ au titre de la cohorte 2010 ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 3,36 M€ au titre de la cohorte 2011, un mouvement complémentaire sera réalisé dans le cadre du PLF 2012. Transfert de l’Institut Français d’Urbanisme (IFU) à l’Université de Marne-la-vallée :
 
@@ -2375,7 +2305,6 @@ L’évolution de la dépense du CAS Pensions civiles entre 2010 et 2011 (+ 42,9
 - à la Caisse nationale d’allocations familiales (taux 5,4%) est de 85,12 M€ ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 81 -->
 
 - au Fonds national d’aide au logement (FNAL) est de 8,43 M€, (taux de 0,5%, dont 0,1% pour la rémunération sous plafond de sécurité sociale et 0,4% pour la rémunération déplafonnée). Les prestations sociales inscrites sur le programme concernent le congé de longue durée, le capital - décès, l’allocation d’invalidité temporaire, la prise en charge des trajets domicile travail et les allocations de retour à l’emploi.
 
@@ -2405,7 +2334,6 @@ Elles représentent, en structure courante 2011, un montant de 30,86 M€. A tit
 Quatre contrats de partenariat public-privé ont été conclus dans le domaine de compétence du ministère de l’enseignement supérieur et de la recherche. Les trois premiers portent sur la construction de nouveaux bâtiments universitaires au bénéfice des universités Paris IV Sorbonne, Paris VII Diderot et Versailles Saint Quentin en Yvelines. Ils ont été signés le 24 juillet 2009 pour les deux premiers et le 20 novembre 2009 pour le troisième. Le quatrième, porté par le Muséum National d’Histoire Naturelle et signé le 24 février 2010, porte sur la rénovation du parc zoologique de Vincennes. Dans ces opérations, l’État s’engage pour un investissement global de 270 M€, auquel s’ajoutent des subventions de 22 M€ au titre des CPER 2007-2013, au bénéfice de ces établissements. Dans le cas de Paris IV, le contrat, d’une durée de 28 ans, porte sur la reconstruction du site de la rue Francis de Croisset dans le 18ème arrondissement de Paris. Il s’agit de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt. L’opération s’élève à un montant d’investissement de 66 M€ (y compris 12 M€ de crédits CPER) et sera achevée à la rentrée universitaire 2013. Il s’agit d’un contrat de partenariat dont les redevances seront financées par le budget du ministère de l’enseignement supérieur et de la recherche Le programme fonctionnel comprend la démolition des bâtiments existants et la construction en deux phases du nouveau bâtiment de 21.000 m². 8 amphithéâtres dont un amphithéâtre de 500 places, une bibliothèque de 4.500 m², un ensemble sportif de 1.500 m², un important pôle de musicologie et une cafétéria composent les parties significatives du programme. Programmation 2008-2013 (En Millions d’Euros) :
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p082-t164 pages=82 -->
 |  | Nature | 2008 | 2009 | 2010 | 2011 | 2012 | 2013 |
@@ -2449,7 +2377,6 @@ Le contrat de partenariat de l’Université de Versailles-Saint-Quentin porte s
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
 
 #### CONTRAT DE PARTENARIAT / MUSÉUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
@@ -2477,7 +2404,6 @@ Outre les quatre projets mentionnés ci-dessus, les autres projets programmés p
 - les crédits d’investissement PPP du programme 150. En 2009, l’Université de Toulouse 2 Le Mirail a bénéficié d’une autorisation d’engagement de 1,42 M€. L’Université Paris Dauphine devrait, pour ce qui la concerne, bénéficier de tels crédits d’ingénierie au titre de l’exercice 2010. Les études menées par les établissements grâce à ces financements se traduisent notamment par la production des évaluations préalables prévues à l’article 2 de l’ordonnance n°2004-559 du 17 juin 2004 sur les contrats de partenariat. La première évaluation préalable ainsi produite a été déposée à la mission d’appui aux PPP en juillet 2010.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -2523,7 +2449,6 @@ Dans les contrats de projets État régions 2007-2013, le renforcement de l’ef
 - l’amélioration et le développement de l’offre de logements en faveur des étudiants. Depuis 2008, les financements de l’État sont inscrits à la fois sur le présent programme mais également sur le programme 231 pour les opérations relevant de la vie étudiante (logements étudiants). De 2007 à 2010, ce sont au total 1 075,2 M€ en autorisations d’engagement (AE) et 577,65 M€ de crédits de paiement (CP) qui ont été ouverts comme suit :
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
 -programme 150 : 990,3 M€ en AE et 519,65 M€ en CP (dont 125,1 M€ en AE et 98,1 M€ en CP au titre du plan de relance de l’investissement public) ; - programme 231 : 84,9 M€ en AE et 58,0 M€ en CP (dont 17 M€ en AE et 11,4 M€ en CP au titre du plan de relance de l’investissement public). Le taux d’exécution global en AE du volet immobilier des CPER 2007-2013 sur les deux programmes sera de 50,6 % fin 2010. En 2011, après transfert d’une part des crédits prévus pour l’exécution des CPER des DOM (6,66 M€ en AE et 0,67 M€ en CP), il est prévu d’ouvrir 130,7 M€ d’AE se répartissant en 116,5 M€ sur le P150 et 14,2 M€ sur le P231. Un montant de CP de 173,1 M€ est ouvert (156,4 M€ sur le P150 et 16,6 M€ sur le P231).
 
@@ -2538,7 +2463,6 @@ L’accession aux responsabilités et compétences élargies des établissements
 l’impact des mesures prises dans le cadre des négociations salariales :
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 La revalorisation de la valeur du point prévue en 2010, soit 0,5 % au 1er juillet 2010 a pour effet de faire évoluer la masse salariale des établissements RCE 2009 et 2010 de 14,13 M€ dont 7,76 M€ hors CAS pensions et 6,37 M€ au titre du CAS pensions.
 
@@ -2561,19 +2485,16 @@ Une grande partie des moyens hors titre 2 (1,9Md€ - hors PES et hors contrats 
 - la prise en compte de la charge des services interuniversitaires lorsqu’elle est assumée par une seule université. Les moyens répartis sont ceux fixés en crédits et en emplois par la loi de finances
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 87 -->
 
 Les emplois calculés par le modèle comprennent les emplois de titulaires enseignants-chercheurs, enseignants et personnels administratifs et techniques (BIATOSS) délégués aux établissements. Les crédits répartis par le modèle reprennent le périmètre de la totalité des moyens dédiés avant 2009 à la dotation globale de fonctionnement (DGF) et à la dotation contractualisée ainsi que les crédits de la recherche universitaire. Le nouveau périmètre du système inclut par ailleurs les crédits correspondants à la prime d’excellence scientifique (PES) qui remplace la prime d’encadrement doctoral et de recherche (PEDR). Il englobe également le financement du nouveau contrat doctoral, qui se substitue progressivement depuis la rentrée universitaire 2009 aux allocations de recherche et monitorats : le transfert des crédits correspondants, inscrits jusque là sur le titre 2 du budget de l’État, vers le titre 3 a été initié à partir du 1er septembre 2009 pour la première cohorte des bénéficiaires et consolidé dans le projet de loi de finances 2010. Il comprend enfin les moyens supplémentaires accordés par la loi de finances qui financent le Plan « licence », ainsi que des crédits supplémentaires accompagnant la mise en place du modèle d'allocation des moyens. Le modèle gère séparément les emplois et les crédits. L’établissement se voit attribuer distinctement des emplois et des crédits. La masse salariale correspondant à la rémunération des personnels titulaires (enseignants-chercheurs, enseignants, BIATOSS) n’est pas répartie par le modèle. A l’instar des établissements passés aux responsabilités et compétences élargies le 1er janvier 2009 et le 1er janvier 2010, la masse salariale de ceux y accédant au 1er janvier 2011 sera fixée à l’issue d’une concertation conduite par le ministère avec chacune des universités concernées. D’autres crédits ne sont pas répartis par le modèle d’allocation des moyens car ils répondent à des logiques spécifiques : crédits de mise en sécurité et d’accessibilité ; allocations de recherche non contractualisées (allocations sur thématiques prioritaires, de coopération internationale, pour l’accueil de normaliens ou de polytechniciens) ; enveloppe performance négociée dans le cadre du renouvellement du contrat quadriennal ; actions spécifiques diverses. Ces crédits continuent donc d’être notifiés spécifiquement et s’ajoutent aux crédits répartis par le modèle. Les moyens sont répartis par le modèle en fonction, d’une part, de l’activité, et d’autre part, de la performance des établissements. Les crédits disponibles sont répartis en deux enveloppes principales, enseignement et recherche, qui se décomposent chacune en deux sous-enveloppes « activité » et « performance ». La part « activité » représente au total 80% des moyens répartis, masse salariale comprise, et la part « performance » 20%. Les moyens disponibles dans l’enveloppe activité/enseignement sont distribués au prorata du nombre d’étudiants présents aux examens de licence et de master, pondérés selon la discipline et en tenant compte du nombre de boursiers. Les moyens disponibles dans l’enveloppe activité/recherche sont répartis au prorata du nombre d’enseignants-chercheurs publiants, au sens de l’agence d’évaluation de la recherche et de l’enseignement supérieur (AERES), pondérés selon les domaines de recherche. Les moyens disponibles dans l’enveloppe performance/enseignement sont répartis en fonction de la valeur ajoutée des établissements en matière de réussite en licence et du nombre de diplômés de master. Les moyens disponibles dans l’enveloppe performance/recherche sont répartis en fonction de la notation des unités de recherche effectuée par l’AERES, pondérés selon les domaines de recherche, et en fonction du nombre de docteurs, pondéré selon les domaines de recherche. Une enveloppe spécifique répartit les crédits du Plan Licence en fonction du nombre d’étudiants en licence, avec un coefficient plus important pour ceux ayant obtenu leur baccalauréat en retard et une prise en compte de la qualité du projet de l’université.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Enfin, une enveloppe est réservée pour financer les compensations versées le cas échéant pour emplois manquants au regard de la dotation en emploi calculée par le modèle pour chaque établissement. Ces modalités de répartition des moyens initiées par la loi de finances en 2009 ont abouti à positionner, à l’initialisation du système, chaque établissement par rapport à sa dotation de référence 2008. C’est ainsi que, lorsque le modèle attribue à un établissement une dotation supérieure à sa dotation de référence, l’établissement est alors considéré comme « au-dessous » du modèle. Il doit en effet bénéficier d’une dotation calculée au regard de son activité et de sa performance supérieure à celle qui lui avait été attribuée en 2008. Il bénéficie alors d’une plus forte augmentation de ses moyens, permettant le rééquilibrage, que l’établissement considéré comme « au-dessus » du modèle qui voit ses moyens progresser, mais de manière moins importante. Ainsi en 2009, la progression des crédits des établissements situés dans cette dernière catégorie a été limitée aux crédits qui leur étaient alloués au titre du Plan licence et du Plan carrières. Et en 2010, alors que la progression moyenne de toutes les universités se situe à 6% par rapport à 2009, les progressions sont comprises entre 3,7% et 13,8%. Des mécanismes appropriés garantissent, en crédits comme en emplois, un passage progressif de la dotation actuelle de l’établissement à la dotation calculée par le modèle. Au niveau des crédits, le nouveau dispositif a garanti tout d’abord le maintien en 2010 d’un niveau de subvention au moins égal à celui de 2009 à périmètre identique. Ainsi, toutes les universités dont la dotation 2009 était supérieure à celle attribuée par le modèle en 2010 se sont vu maintenir la différence sous la forme d’une enveloppe particulière appelée « excédent d’initialisation ». De la dotation actuelle à la dotation calculée par le modèle :
 
 A l’inverse, pour les universités qui voyaient leurs moyens calculés progresser très substantiellement, les augmentations de crédits entre 2009 et 2010 ont été plafonnées à 12% (hors contrats doctoraux non fléchés).
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
 Comme pour les crédits, le nouveau dispositif d’allocation des moyens garantit en emplois un passage progressif de la situation actuelle de l’établissement aux résultats du modèle : tous les emplois manquants par rapport à la dotation déterminée par le modèle ont fait l’objet d’une compensation unitaire de 25.000 € en 2010. La dynamique du modèle permettra d’adapter le financement accordé aux variations du poids relatif des établissements dans l’activité et la performance de l’ensemble des établissements En matière de crédits, en 2010, chaque établissement s’est donc vu au moins garantir le maintien de sa dotation antérieure et l’incrément de 75 % à 100% des moyens supplémentaires dédiés au Plan Licence et à la compensation de la mise en place de l’équivalence horaire entre TD et TP. Par la suite, la dotation des établissements calculée par le modèle pourra varier en fonction du poids relatif de l’établissement dans l’activité et la performance globales de l’ensemble des établissements. Les augmentations de crédits calculées par le modèle viendront se déduire de l’excédent d’initialisation (pour les établissements en disposant) jusqu’à sa disparition, hormis en cas d’amélioration de la performance relative de l’établissement par rapport à celle de l’ensemble des établissements. Celle-ci s’ajoutera alors à la dotation. Pour 2010, les crédits répartis par le modèle l’ont été intégralement à proportion des indicateurs nationaux d’activité et de performance. Au-delà de ces crédits calculés, les établissements de la vague de contractualisation dite « D » ont reçu une part de crédits négociée dans le cadre des discussions contractuelles actuellement conduites. Pour 2011 de même, les établissements de la vague dite « A » recevront une part de crédits négociée dans le cadre des discussions contractuelles.
 
@@ -2582,7 +2503,6 @@ Comme pour les crédits, le nouveau dispositif d’allocation des moyens garanti
 Au total, 102 M€ supplémentaires ont été répartis entre toutes les universités en 2010 par le nouveau modèle d’allocation des moyens. En 2009, ces moyens complémentaires étaient de 117 M€. A titre de comparaison, en 2006, 2007 et 2008, les augmentations de moyens s’étaient établies, tous établissements confondus, respectivement à +10,4 M€, +9,4 M€ et +27,4 M€. Les moyens nouveaux 2009 et 2010 ont donc été sans commune mesure avec ceux des années précédentes. En 2011, cet effort sera poursuivi dans le cadre des mesures nouvelles au titre du Plan Licence et de la politique contractuelle, représentant un effort supplémentaire de 61,3 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p090-t173 pages=90 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2622,12 +2542,10 @@ Au total, 102 M€ supplémentaires ont été répartis entre toutes les univers
 - du solde entre les autorisations d’engagement et les crédits de paiement prévus en PLF 2011 : (4) - (7) soit + 207.716.637 euros.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
 Ce solde de 1.670.093.102 euros se décompose comme suit. 838.320.429 euros au titre du financement des contrats de partenariat public-privé : le montant cumulé des ouvertures d’AE s’élève au 31/12/11 à 867,388 M€ ; celui des ouvertures de crédits de paiement est de 29,067 M€ ; le solde nécessitera une couverture en CP au cours des exercices futurs ; 613.942.860 euros au titre des CPER 2000-2006 et 2007-2013 : l’échéancier théorique du besoin en termes de couverture en CP pour la génération des contrats de projets 2007-2013 présente un solde non couvert de 492,30 M€, compte tenu des ouvertures de crédits réalisées en LFI, en LFR 2009 au titre du plan de relance 2009 et des ouvertures prévues au PLF 2011 (total de 1.106,82 M€ d’AE et 676,10 M€ de CP). Cette prévision devra nécessairement être actualisée en fonction du rythme effectif des opérations ; pour ce qui relève de l’exercice de contractualisation 2000-2006, les autorisations d’engagement non couvertes représentent 121,64 M€ ; 140.591.456 euros  représentant le besoin de couverture en crédits de paiement des autorisations d’engagement qui devraient être mises en place au titre de l’établissement public du campus de Jussieu au 31 décembre 2011 ; 77.238.357 euros au titre des opérations de constructions ou de réhabilitation ne relevant pas de l’exercice de contractualisation ; il s’agit notamment du financement de l’opération de relogement de la Maison, des sciences de l’homme de Paris (MSH) et de l’école des hautes études en sciences sociales (EHESS) dans le bâtiment « Le France », des opérations de reconstruction de l’école supérieure de chimie de Mulhouse, de l’Institut national d’histoire de l’art (INHA) et d’opérations à Toulouse et au Mans. Les prévisions de ventilation des crédits de paiement sur les années 2010 et suivantes prennent en compte d’une part les prévisions d’engagement des travaux (Jussieu, constructions hors CPER, contrats de partenariat ou plan de mise en sécurité), d’autre part un échéancier théorique pour la génération des contrats de projets 2007-2013 qu’il faudra nécessairement actualiser en fonction du rythme effectif des opérations et enfin, le solde des engagements non couverts en crédits de paiement pour les CPER 2000-2006.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2673,7 +2591,6 @@ Au titre de l’année universitaire 2008-2009, 832.140 étudiants étaient insc
 - autres crédits de fonctionnement alloués aux opérateurs (659,7 M€), répartis comme suit : a- établissements dont la dotation est calculée par le modèle d'allocation des moyens (650,7 M€) 650,7 M€ sont destinés à être alloués aux universités à titre de dotation de fonctionnement pour le financement de la formation initiale et continue de niveau licence. Cette dotation est calculée par le nouveau système d’allocation des moyens (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée « Coûts synthétiques transversaux »). Ces moyens comprennent notamment les crédits dévolus au déploiement du plan pour la réussite en licence qui augmentent de 41,3 M€ en 2011.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
 Ce plan a pour objectif de faire de la licence un diplôme national qualifiant d’insertion ou de poursuite d’études, de diviser par deux le taux d’échec en première année en 5 ans et permettra à terme, d’atteindre l’objectif de 50% d’une classe d’âge titulaire d’un diplôme de l’enseignement supérieur. Concrètement, il se traduit par des mesures visant :
 
@@ -2703,7 +2620,6 @@ Ce plan a pour objectif de faire de la licence un diplôme national qualifiant d
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p094-t173 pages=94 -->
 - **Titre** : EFFECTIFS
@@ -2739,7 +2655,6 @@ Au titre de l’année universitaire 2008-2009, 600.000 étudiants étaient insc
 - autres crédits de fonctionnement alloués aux opérateurs (491,4 M€), répartis comme suit : a- établissements dont la dotation est calculée par le modèle d'allocation des moyens (367,3 M€) 367,3 M€ sont destinés à être alloués aux universités et écoles d’ingénieurs à titre de dotation de fonctionnement pour le financement de la formation initiale et continue de niveau master. Cette dotation est calculée par le nouveau système d’allocation des moyens (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée « Coûts synthétiques transversaux »). b - établissements « hors modèle » (109 M€) 109 M€ sont attribués aux établissements dont la dotation de fonctionnement est calculée en dehors du modèle d’allocation des moyens, notamment la Fondation Nationale des Sciences Politiques et les autres instituts d’études politiques de province, les Écoles Normales Supérieures, l’École des Hautes Études de Santé Publique, l’Institut National de l’Histoire de l’Art, le Conservatoire National des Arts et Métiers, l’université de technologie en sciences des organisations et de la décision de Paris-Dauphine, Supélec … c - actions spécifiques (15,1 M€) 15,1 M€ d’actions spécifiques sont prévus en 2011, notamment :
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 95 -->
 
 - 10 M€ prévu au titre des remboursements de frais de stages IUFM de l’année antérieure ;
 
@@ -2783,7 +2698,6 @@ Ces crédits destinés à la formation initiale et continue de niveau doctorat b
 - autres crédits de fonctionnement alloués aux opérateurs (65,40 M€), répartis comme suit : a - établissements dont la dotation est calculée par le modèle d'allocation des moyens (58,7 M€) 58,7 M€ sont destinés à être alloués aux universités à titre de dotation de fonctionnement pour le financement de la formation initiale et continue de niveau doctorat. Cette dotation est calculée par le nouveau système d’allocation des moyens (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée « Coûts synthétiques transversaux »). b - établissements « hors modèle » (6,7 M€)
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 6,7 M€ sont attribués aux établissements dont la dotation de fonctionnement est calculée en dehors du modèle d’allocation des moyens, notamment au Muséum National d’Histoire Naturelle, aux observatoires, à l'université de technologie en sciences des organisations et de la décision de Paris-Dauphine, à Supélec …
 
@@ -2823,7 +2737,6 @@ Les transferts aux autres collectivités correspondent aux subventions versées 
 - 10 M€ de transfert du programme 139 enseignement privé du premier et second degré de la mission interministérielle Enseignement scolaire ; ces crédits sont destinés à la formation des maîtres de l’enseignement privé, prise en charge par les fédérations de l’enseignement supérieur privé à partir de 2011 ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
 - 5 M€ au titre de la démarche de contractualisation. L’année 2010 constitue l’aboutissement de la démarche de contractualisation entre l’État et les établissements d’enseignement supérieur privés, à l’issue d’une concertation avec les quatre fédérations d’établissements privés :
 
@@ -2832,7 +2745,6 @@ Les transferts aux autres collectivités correspondent aux subventions versées 
 - La part fixe est basée sur les effectifs d’étudiants inscrits en formation initiale dans des formations débouchant sur des diplômes nationaux, habilités ou visés par le MESR (à l’exception des filières FLE et en apprentissage). Pour 2010, une augmentation de 5% de la dotation versée en 2009 a été attribuée à chaque établissement.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - Le financement à la performance s’inscrit dans le cadre d’un dialogue et prend en compte les actions inscrites au contrat ainsi que l’engagement de l’établissement à répondre aux objectifs stratégiques de manière qualitative selon cinq critères principaux :
 
@@ -2875,7 +2787,6 @@ Les transferts aux autres collectivités correspondent aux subventions versées 
 Les dépenses de fonctionnement courant s’élèvent à 1,2 M€ en AE et en CP. Elles concernent le financement du droit de prêt, instauré par la loi du 18 juin 2003 et auquel les bibliothèques de l’enseignement supérieur sont soumises.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 99 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -2888,7 +2799,6 @@ Les crédits prévus au PLF 2011 au titre des subventions pour charges de servic
 - montée en charge de la bibliothèque scientifique numérique (BSN) (6,4 M€) Le projet BSN a pour objectif majeur de permettre à l’ensemble des acteurs de l’enseignement supérieur et de la recherche d’accéder, sous forme numérique, à une offre de ressources scientifiques éditées abondante, de qualité et répondant aux standards internationaux. Cette offre doit constituer un indispensable instrument de travail pour tous les chercheurs et les étudiants du territoire. A ce titre, la BSN intervient sur les axes suivants : acquisition de ressources, numérisation du patrimoine scientifique (notamment le programme Persée), archives ouvertes (notamment HAL), circulation et valorisation de la production scientifique, préservation des données numériques à long terme (avec le CINES). Un comité de pilotage a été mis en place en 2010, dans lequel sont représentées les universités, les organismes de recherche, ainsi que le ministère de la culture et de la communication. Il est épaulé par un comité technique ad hoc. Sont concernés pour cette action le catalogage, dont l’opérateur national est l’ABES pour 2,6 M€ ; les groupements de commande portés par l’ABES pour 1,6 M€ ; les licences nationales pour 1,7 M€ (crédits destinés à améliorer les modalités d’accès aux ressources scientifiques numériques) ; PERSEE (portail d’accès à de grandes revues scientifiques numérisées en sciences humaines et sociales) pour 0,5 M€.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - soutien à la formation initiale et continue des personnels (3,6 M€) L’objectif d’accompagner l’émergence de nouvelles compétences en matière d’IST, notamment autour du numérique, nécessite d’organiser les structures régionales et nationales de formation des professionnels de l’information et de la documentation. Ainsi, cette action finance les centres de formation aux carrières des bibliothèques (CFCB, au nombre de 12), les unités régionales de formation à l’IST (URFIST, au nombre de 7) ou l’ENSSIB. Toutes ces structures, qui fonctionnent en réseaux séparés, auront à engager une coopération renforcée y compris avec les organismes de recherche, tant sur les programmes de formation que sur les actions de veille scientifique. Un portail commun d’accès aux programmes de formation sera rendu public à la fin de l’année 2010.
 
@@ -2924,7 +2834,6 @@ Les crédits prévus au PLF 2011 au titre des subventions pour charges de servic
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 101 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -2946,7 +2855,6 @@ Cette action concernait en 2009 870 unités de recherche (soit 33,5% des unités
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p102-t173 pages=102 -->
 - **Titre** : EFFECTIFS
@@ -2979,7 +2887,6 @@ Cette action concernait, en 2009, 201 unités de recherche (soit 7,7 % des unit�
 - autres crédits de fonctionnement alloués aux opérateurs (35,4 M€), répartis comme suit : a - établissements dont la dotation de fonctionnement est calculée par le modèle d'allocation des moyens La mise en œuvre progressive du nouveau système d’allocation des moyens (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée « Coûts synthétiques transversaux ») se traduit par l’attribution aux établissements concernés de 28,2 M€ au titre du calcul de la subvention de fonctionnement. (hors contrats doctoraux et PES) b - établissements « hors modèle » 1,8 M€ sont attribués aux établissements dont la dotation est effectuée en dehors du modèle d’allocation des moyens : il s’agit de crédits de fonctionnement pour les Écoles normales supérieures (ENS), l’École supérieure d’électricité
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 103 -->
 
 (SUPELEC), l’Institut d’optique théorique et appliquée (IOTA), l’Université de technologie de Paris-Dauphine et le Centre national des arts et métiers (CNAM). c - actions spécifiques 5,4 M€ d’actions spécifiques sont prévus en 2011 dont notamment :
 
@@ -3021,7 +2928,6 @@ Cette action concernait, en 2009, 201 unités de recherche (soit 7,7 % des unit�
 Cette action concernait en 2009, 445 unités de recherche (soit 17,1% des unités de recherche des opérateurs du programme 150) rassemblant 13.126 enseignants chercheurs et chercheurs (21,5%) et 6.134 autres personnels (29,9%) pour 172 030 étudiants. 23,2% de ces unités de recherche étaient associées à un organisme de recherche. Elles occupaient 1 346 005 m² soit 39,2% des surfaces recherche des opérateurs du programme. 60 écoles doctorales s’appuyaient sur ces unités de recherche permettant l’accueil de 12 842 doctorants. (NB : les données 2010 ne seront, par construction, disponibles qu’en 2011) L’année 2011 est l’année de renouvellement des contrats quadriennaux des 44 établissements de la vague A (2011-2014), répartis sur les régions Aquitaine, Midi-Pyrénées, Languedoc-Roussillon, Rhône-Alpes, dont 22 Universités. L’ensemble des établissements de cette vague rassemblaient en 2009, pour cette action, 125 unités de recherche dont 91 sont liées à un organisme de recherche, 4 077 enseignants chercheurs et chercheurs, 2 001 personnels ITA et IATOS pour 48 828 étudiants dont 3 884 doctorants (inscrits 2008-2009) répartis sur 17 écoles doctorales.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les crédits prévus au PLF 2011 au titre des subventions pour charges de service public pour cette action, s’élèvent à 453,4 M€ en autorisations d’engagement et en crédits de paiement. Ils s’analysent en :
 
@@ -3051,7 +2957,6 @@ Les crédits prévus au PLF 2011 au titre des subventions pour charges de servic
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 105 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3090,7 +2995,6 @@ Les crédits prévus au PLF 2011 au titre des subventions pour charges de servic
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3116,7 +3020,6 @@ Cette action concernait en 2009, 99 unités de recherche (soit 3.8% des unités 
 - autres crédits de fonctionnement alloués aux opérateurs (20,60 M€), répartis comme suit : a - établissements dont la dotation de fonctionnement est calculée par le modèle d'allocation des moyens La mise en œuvre du système d’allocation des moyens. (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée «Les Coûts synthétiques transversaux » se traduit par l’attribution aux établissements concernés de 11,9 M€ au titre du calcul de la subvention de fonctionnement (hors contrats doctoraux et PES) b - établissements « hors modèle » 6 M€ sont attribués aux établissements dotés hors du système d’allocation des moyens au titre de la dotation contractuelle de ces établissements, tels que les Observatoires, l’Institut de Physique du Globe, les Écoles normales supérieures (ENS) et le Muséum national d’Histoire naturelle (MNHN). c - actions spécifiques
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
 2,7 M€ d’actions spécifiques sont prévus en 2011 dont notamment :
 
@@ -3162,7 +3065,6 @@ Cette action concernait en 2009 987 unités de recherche (soit 38% des unités d
 - crédits de masse salariale (730,2 M€) consacrés au financement des rémunérations des établissements passés aux compétences élargies, des contrats doctoraux et à la prime d’excellence scientifique.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - autres crédits de fonctionnement alloués aux opérateurs (86,6 M€), répartis comme suit : a - établissements dont la dotation de fonctionnement est calculée par le modèle d'allocation des moyens La mise en œuvre du système d’allocation des moyens. (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée « Coûts synthétiques transversaux » se traduit par l’attribution aux établissements concernés de 34,4 M€ au titre du calcul de la subvention de fonctionnement (hors contrats doctoraux et PES) b - établissements « hors modèle » 48,1 M€ sont attribués aux établissements dont la dotation est effectuée en dehors du modèle d’allocation des moyens, tels que la Fondation Maison des sciences de l’homme (FMSH), l’École pratiques des hautes études (EPHE), l’École des hautes études en sciences sociales (EHESS), les écoles françaises à l’étranger, les instituts d’études politiques, Paris-Dauphine et le Muséum national d’Histoire naturelle (MNHN). c - actions spécifiques 4,1 M€ d’actions spécifiques sont prévus en 2011 dont notamment :
 
@@ -3203,7 +3105,6 @@ Cette action concernait en 2009 987 unités de recherche (soit 38% des unités d
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 109 -->
 
 #### DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3231,7 +3132,6 @@ L’année 2011 est l’année de renouvellement des contrats quadriennaux des 4
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p110-t159 pages=110 -->
 - **Titre** : EFFECTIFS
@@ -3267,7 +3167,6 @@ Les crédits prévus au titre des subventions pour charges de service public de 
 - autres crédits de fonctionnement alloués aux opérateurs (48,9 M€), répartis comme suit : a – établissements d’enseignement supérieur et de recherche (1,28 M€) Le ministère de l’enseignement supérieur et de la recherche assure un soutien récurrent à nombre d’établissements d’enseignement supérieur dans le cadre des contrats quadriennaux signés entre l’État et chacun de ces établissements. Pour l’année 2010, 53 universités et établissements d’enseignement supérieur et de recherche ont bénéficié de financements pour la valorisation du patrimoine scientifique et la diffusion de la culture scientifique et technique dans le cadre de leur contrat d’établissement pour un montant total de 1,28 M€, dont 1 M€ attribué dans le cadre du système d’allocation des moyens et 0,28 M€ attribués aux établissements dont la dotation est calculée hors modèle d’allocation des moyens. b- musées scientifiques nationaux (45,49 M€) Le ministère de l’enseignement supérieur et de la recherche exerce la tutelle sur les musées de sciences. Il s’agit principalement des musées scientifiques nationaux et des muséums d’histoire naturelle en région (bénéficiant pour la plupart de l’appellation Musée de France) qui disposent d’un vaste patrimoine sur lequel ils appuient leur activité de diffusion des savoirs, voire de recherche pour les plus importants d’entre eux. L’action du ministère consiste à valoriser le patrimoine scientifique, technique et naturel et à accompagner les grands projets des établissements. Le Muséum national d’histoire naturelle (MNHN) : 12,66 M€
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 111 -->
 
 Le contrat 2009-2012 signé avec cet établissement prévoit d’allouer sur cette action une subvention courante de fonctionnement de 9,56 M€ par an. Par ailleurs, 1,5 M€ sont alloués au MNHN pour compenser la perte de ressources propres induite par la gratuité d’accès aux collections permanentes des musées scientifiques nationaux pour les jeunes de moins de 26 ans, et, 1,6 M€ pour compenser le manque de recettes provisoire lié à la fermeture du Parc zoologique de Paris. Le Muséum a reçu, sur l’ensemble des sites payants à Paris et en région, 2 429 682 visiteurs en 2008 et 1 768 768 visiteurs en 2009 (la baisse de fréquentation s’explique par la fermeture du parc zoologique fin 2008). Les éléments sur l’activité du Muséum figurent dans le volet opérateurs du programme 150.
 
@@ -3290,7 +3189,6 @@ Le contrat d’établissement du CNAM prévoit un soutien financier au Musée de
 Les crédits ouverts au titre des dépenses d’intervention, d’un montant de 0,02 M€, sont destinés au financement de sociétés savantes.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p112-t151 pages=112 -->
 - **Titre** : ACTION n° 14 : Immobilier
@@ -3336,7 +3234,6 @@ L’action « immobilier » comprend l’ensemble des crédits destinés à fina
 - catégorie 31 : les dépenses de fonctionnement, principalement pour des frais connexes à des opérations de construction dont la maîtrise d’ouvrage est assurée par l’État ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 113 -->
 
 - catégorie 32 : les subventions pour charges de service public (masse salariale, maintenance et logistique immobilière) ainsi que les subventions pour les opérations de mise en sécurité incendie et de mise en conformité (au sens des remises aux normes, y compris certaines dépenses réalisées par l’établissement public du campus de Jussieu) ;
 
@@ -3375,7 +3272,6 @@ Les crédits de masse salariale imputés en dépenses de fonctionnement s’él�
 Le montant en dépenses de fonctionnement consacrés au financement de la maintenance et logistique immobilière s’élève à 434,14 M€ en AE et en CP qui se répartissent comme suit : a- crédits de maintenance et logistique immobilière alloués aux établissements dont la dotation est calculée par le modèle d’allocation des moyens : 363,32 M€ en AE et en CP Ces crédits concernent les universités et les écoles d’ingénieurs dont la dotation globalisée est calculée par le modèle d’allocations des moyens. b- crédits de maintenance et logistique immobilière alloués « hors modèle » : 51,52 M€ en AE et en CP
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Ces crédits sont versés à des établissements non couverts par le modèle comme les écoles normales supérieures, les instituts d’études politiques, les établissements à vocation d’enseignement supérieur et de recherche, les établissements à vocation principale de recherche, les écoles françaises à l’étranger. c- actions spécifiques en matière de maintenance et logistique : 19,3 M€ en AE et en CP Ces crédits concernent essentiellement les charges locatives. Ils sont destinés à soutenir les établissements qui sont amenés à recourir à des locations quand ils ne disposent pas de surfaces suffisantes, notamment de façon provisoire lors d’une restructuration. DESAMIANTAGE, REHABILITATION ET MISE EN SECURITE DE JUSSIEU : 174,87 M€ en AE et 123,81 M€ en CP En application des préconisations du rapport de Monsieur Bernard Larrouturou sur l’immobilier parisien, un établissement public d’aménagement universitaire de la région Île-de-France (EPAURIF) est en cours de création et sera opérationnel d’ici fin 2010. Pour ne pas créer un établissement supplémentaire, l’EPAURIF est constitué à partir de l’EPCJ et se substitue à l’établissement public d’aménagement universitaire (EPAU) créé en 2006 mais qui n’a jamais eu d’existence opérationnelle. Il sera chargé de mettre en œuvre le schéma d’implantation immobilière et d’assurer des missions de maîtrise d’ouvrage concernant les établissements publics placés sous la tutelle du ministre chargé de l’enseignement supérieur et situés en Île-de-France. Ce nouvel établissement, l’EPAURIF, assurera la continuité des missions qu’exerçait l’EPCJ pour le campus de Jussieu et l’îlot Cuvier. Il poursuivra le chantier de Jussieu, notamment les travaux de restructuration des secteurs Est et Ouest, et prendra en charge les locations extérieures permettant le relogement provisoire des activités pendant les travaux. Les besoins d’engagement pour le campus de Jussieu sont évalués pour 2011 à 167,73 M€, et les besoins en crédits de paiements à 116,67 M€. Aux crédits finançant le chantier du campus de Jussieu, s’ajoute le budget de fonctionnement de l’EPAURIF d’un montant de 7,14 M€. Il correspond à la somme des moyens de fonctionnement prévus pour les deux établissements dont il est issu : l’EPCJ et l’EPAU. Les dépenses de fonctionnement représentent 72,84 M€ en AE et en CP ; elles permettent de prendre en charge notamment les dépenses de locations, de désamiantage et de fonctionnement de l’EPCJ. Les dépenses d’opérations financières s’élèvent à 102,03 M€ en AE et 50,97 M€ en CP ; elles correspondent aux opérations de reconstruction et de restructuration du campus et de l’îlot Cuvier.
 
@@ -3388,7 +3284,6 @@ Malgré l’effort financier important de l’État déjà réalisé en faveur d
 Une dizaine d’universités se sont déclarées candidates au transfert de la propriété du patrimoine appartenant à l’État dans le cadre fixé par l’article 32 de la loi n° 2007-1199 du 10 août 2007 relative aux libertés et responsabilités des universités (loi LRU) codifié sous l’article L.719-14 du code de l’éducation. Le ministère en charge de l’enseignement supérieur a proposé à neuf d’entre elles d’entamer une démarche de réflexion préalable à la dévolution ; il s’agit des universités d’Avignon, Clermont 1, Cergy-Pontoise, Marne-la-Vallée, Paris 2, Paris 6, Poitiers, Toulouse 1 et, dans un cadre juridique spécifique, de Corte. La dévolution concernera en priorité les universités expérimentatrices selon un calendrier respectant le rythme de préparation de chacune et autorisant un temps plus long pour les cas les plus complexes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 115 -->
 
 #### CONTRATS DE PLAN ETAT REGIONS 2000-2006 ET CONTRATS DE PROJETS 2007-2013 : 116,495 M€ en AE et 190,072 M€ en CP
 
@@ -3399,7 +3294,6 @@ La description des moyens destinés aux crédits contractualisés a été prése
 - Institut national d’histoire de l’art (INHA) : La deuxième tranche de rénovation du quadrilatère Richelieu prévoit, pour l’enseignement supérieur, l’installation des bibliothèques de recherche de l’INHA et de l’école nationale des Chartes dans le quadrilatère Richelieu. Elle a fait l’objet d’une convention de mandat de maîtrise d’ouvrage entre l’État et l'établissement public de maîtrise d’ouvrage des travaux culturels du ministère de la Culture (EMOC) en 2006, modifiée par avenant en 2009.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - Contrats triennaux « Strasbourg capitale européenne » : En 2011, l’exécution des contrats triennaux « Strasbourg ville européenne » successifs (comprenant la restructuration de la bibliothèque nationale universitaire de Strasbourg - BNUS) sera poursuivie notamment par l’engagement des opérations prévues au contrat 2009-2011, signé le 17 septembre 2009 entre l’État, la ville, la communauté urbaine de Strasbourg, la région Alsace et le département du Bas-Rhin, et pour lequel la participation de l’État est de 26 M€.
 
@@ -3421,7 +3315,6 @@ Hors « opération campus », les projets programmés pour être réalisés dans
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 117 -->
 
 <!-- tableau id=p117-t160 pages=117 -->
 - **Titre** : EFFECTIFS
@@ -3462,7 +3355,6 @@ Les crédits prévus sur cette action au titre des subventions pour charges de s
 - autres crédits de fonctionnement alloués aux opérateurs (313 M€) qui sont répartis entre : a - établissements dont la dotation est calculée par le modèle d'allocation des moyens 125,7 M€ sont destinés à être alloués aux établissements à titre de dotation de fonctionnement pour le financement de diverses actions relevant du pilotage de l’établissement. Cette dotation est calculée par le système d’allocation des moyens (Cf. supra : La présentation du nouveau système d’allocation des moyens dans la partie intitulée « Les Coûts synthétiques transversaux »). b - établissements « hors modèle » 36 M€ sont attribués aux établissements dont la dotation est effectuée en dehors du modèle d’allocation des moyens, essentiellement au profit de l’Agence de mutualisation des universités et établissements –AMUE- (10 M€), des instituts d’études politiques, des écoles normales supérieures et des différents grands établissements d’enseignement supérieurs (CNAM, EHESS, Collège et Institut de France principalement). c - actions spécifiques (151,3 M€) L’appui au pilotage du système universitaire : 112,6 M€ Une enveloppe de 60 M€ dite de « bonus contractuel » est mobilisée dans le cadre de la politique contractuelle : l’attribution d’un bonus de crédits au moment du renouvellement du contrat permet de conforter l’accord entre le ministère et l’établissement sur les orientations stratégiques de son activité pour la durée du nouveau contrat. Une enveloppe de 2,9 M€ est mobilisée pour renforcer les capacités de gouvernance, de pilotage et de gestion de l’activité universitaire, une enveloppe de 1,4 M€ pour le fonctionnement des chancelleries des rectorats. Cette action finance également le développement des technologies de l’information et de la communication pour un montant de 28,6 M€. Il s’agit du développement des réseaux et matériels, en particulier le réseau RENATER (9,8 M€) : les postes de dépenses sont, outre le financement du GIP RENATER, le fonctionnement et l’équipement du Centre informatique national CINES (4,9 M€) qui à compter de 2009 a pris en charge le coût de fonctionnement et de l’installation du nouveau supercalculateur et le financement du Grand Équipement National de Calcul Intensif (GENCI) à hauteur de 3,5 M€. Mais il s’agit également du financement d’actions spécifiques destinées au développement des technologies informatiques liées à la recherche et plus généralement des usages des TIC (10,4 M€). De cette action relèvent également les crédits destinés à soutenir les centres d’initiation à l’enseignement supérieur pour un montant de 1,5 M€. La vocation des CIES est en effet d’assurer aux moniteurs une offre de formation les préparant à l’exercice du métier d’enseignant-chercheur (10 jours de formation annuelle prévoyant notamment la mise en place d’ateliers-projets destinés à la diffusion de la culture scientifique). Enfin une enveloppe de 18,2 M€ est consacrée au financement de diverses mesures :
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - remboursement aux établissements des charges sociales supportées provisoirement au titre des heures complémentaires (loi TEPA) (9,3 M€) ;
 
@@ -3481,7 +3373,6 @@ Dans le cadre de la mise en œuvre de la loi « libertés et responsabilités de
 L’action sociale en faveur des personnels de l’enseignement supérieur concerne essentiellement la participation aux frais de restauration et l’aide au logement. L’accroissement de la dimension internationale de l'enseignement supérieur : 3,8 M€
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 119 -->
 
 2,8 M€ sont consacrés à des actions destinées notamment à soutenir la mobilité et les échanges internationaux des étudiants, des enseignants et des chercheurs, à développer de formations vers l’international ou encore le soutien à la mise en œuvre de projets communautaires et multilatéraux. 1,0 M€ est destiné à l’International Council for Science (ICSU), correspondant à la participation de la France à des instances de recherche internationales.
 
@@ -3498,7 +3389,6 @@ L’action sociale en faveur des personnels de l’enseignement supérieur conce
 Les dépenses d’intervention sur cette action s’élèvent à 4,2 M€ au titre des relations internationales. Elles comprennent également la contribution du ministère de l’enseignement supérieur et la recherche au financement du dispositif « Jeunes Entreprises Universitaires » pour 5 M€ destiné à favoriser la création d’entreprises par les étudiants ou par toute autre personne impliquée dans les travaux de recherche des établissements d’enseignement supérieur, en accordant les mêmes avantages fiscaux que ceux dont bénéficient les « jeunes entreprises innovantes » exerçant une activité nouvelle et dont les dépenses en matière de R&D s’élèvent à au moins 15% des charges de l’entreprise. Par ailleurs, 0,8 M€ sont destinés à renforcer les capacités de gouvernance, de pilotage et de gestion du système universitaire (Conférence des présidents d’université et l’association Conférence Permanente -Conseil National des Universités).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -3538,7 +3428,6 @@ Parallèlement à cette enquête, des travaux sont en cours pour enrichir et fia
 Les comptes agrégés de chaque catégorie d’opérateurs font l’objet d’une présentation distincte sous forme de tableaux et graphiques dans la suite du document budgétaire.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 121 -->
 
 Selon les résultats de l’enquête, l’ensemble des opérateurs du programme 150 devrait disposer en 2010 d’un montant global de ressources de plus de 13 Mds€, dont 8,6 Mds€ seront financés par les subventions du ministère de l’enseignement supérieur et de la recherche.
 
@@ -3673,7 +3562,6 @@ Universités
 70%
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Part de chaque catégorie d’opérateur dans les recettes du budget prévisionnel 2010
 
@@ -3786,7 +3674,6 @@ Universités
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 123 -->
 
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
@@ -3799,7 +3686,6 @@ Universités
 - Les emplois relatifs aux contrats aidés Les ETP rémunérés par les opérateurs sur les contrats aidés ont été identifiés et représentent 276 ETP. Ils étaient auparavant comptabilisés hors-plafond État rémunérés par les établissements.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p124-t150 pages=124 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
@@ -3816,7 +3702,6 @@ Universités
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (4)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. du tableau des emplois voté par le conseil d’administration. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 125 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3853,7 +3738,6 @@ Le groupement d’intérêt public Agence Europe Éducation formation France (an
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p126-t131 pages=126 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3910,7 +3794,6 @@ Le groupement d’intérêt public Agence Europe Éducation formation France (an
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 127 -->
 
 <!-- tableau id=p127-t137 pages=127 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3944,7 +3827,6 @@ L’Académie des sciences d’outre-mer (ASOM), est un établissement public à
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -4004,7 +3886,6 @@ L’Académie des sciences d’outre-mer (ASOM), est un établissement public à
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 129 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4050,7 +3931,6 @@ Le GIP, créé par arrêté en 1994 pour 7 ans, a été prorogé à 2 reprises p
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -4110,7 +3990,6 @@ Le GIP, créé par arrêté en 1994 pour 7 ans, a été prorogé à 2 reprises p
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4151,7 +4030,6 @@ L’Amue est un groupement d’intérêt public (GIP) créé en 1992 dont la con
 - de servir de support aux établissements souhaitant mener dans leur domaine de compétences des actions communes.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p132-t144 pages=132 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4195,7 +4073,6 @@ L’Amue est un groupement d’intérêt public (GIP) créé en 1992 dont la con
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 133 -->
 
 <!-- tableau id=p133-t126 pages=133 -->
 - **Titre** : Recettes – Budget prévisionnel 2010
@@ -4247,7 +4124,6 @@ L’Amue est un groupement d’intérêt public (GIP) créé en 1992 dont la con
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### AUTRES ÉTABLISSEMENTS À VOCATION D’ENSEIGNEMENT SUPÉRIEUR ET DE RECHERCHE
 
@@ -4276,7 +4152,6 @@ Il s’agit des établissements ci-après :
 - l’École nationale supérieure Louis Lumière qui dispense une formation à finalité professionnelle pour le cinéma.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 135 -->
 
 - le Centre informatique national de l’enseignement supérieur (CINES), établissement public national situé à Montpellier. Cet établissement, placé sous la tutelle du ministre chargé de l'enseignement supérieur et de la recherche, assure pour le compte des établissements publics d'enseignement supérieur et, dans la mesure de ses moyens, des organismes de recherche, un service informatique dans les domaines du calcul numérique intensif, de l'exploitation des bases de données d'information et de documentation, notamment celles utilisées dans le secteur des bibliothèques, de l'expertise et de la formation en matière de réseaux informatiques nationaux et internationaux et en matière de technologies associées. L’articulation de l’activité des opérateurs avec les actions du programme
 
@@ -4324,7 +4199,6 @@ La tutelle des grands établissements est assurée directement par la ministre c
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -4357,7 +4231,6 @@ La tutelle des grands établissements est assurée directement par la ministre c
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 137 -->
 
 <!-- tableau id=p137-t126 pages=137 -->
 - **Titre** : Recettes – Budget prévisionnel 2010
@@ -4481,7 +4354,6 @@ Personnel
 Répartition des recettes des autres établissements à vocation d’enseignement supérieur et de recherche par origine
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Autres établissements à vocation
 
@@ -4556,7 +4428,6 @@ autres
 Répartition des dépenses des autres établissements à vocation d’enseignement supérieur et de recherche par destination
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 139 -->
 
 Autres établissements à vocation
 
@@ -4633,7 +4504,6 @@ Cette catégorie regroupe six établissements. Les quatre premiers, qui sont des
 L’Institut de Physique du Globe de Paris (IPGP), créé en 1921, est un établissement public à caractère scientifique, culturel et professionnel (EPSCP), qui a le statut de grand établissement au sens de l'article L 717-1 du code de l’éducation. Ses missions sont l'observation et l'étude des phénomènes naturels, la recherche, l'enseignement, et la diffusion et la valorisation des connaissances dans le domaine des sciences physiques de la terre. L’IPGP a également la responsabilité de cinq observatoires dont trois observatoires volcanologiques en Guadeloupe, à la Martinique et à la Réunion).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### Muséum national d'histoire naturelle
 
@@ -4648,7 +4518,6 @@ L’institut national d’histoire de l’art (INHA), créé en juillet 2001, es
 L'Observatoire de Paris est un centre de recherches en astronomie et en astrophysique localisé sur 3 sites (Paris, Meudon, Nançay). Doté du statut d'établissement public à caractère scientifique, culturel et professionnel, c’est un grand établissement au titre de l’article L.717-1 du code de l’éducation.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 141 -->
 
 Il remplit trois missions fondamentales :
 
@@ -4677,7 +4546,6 @@ Créée au début des années 60 à l’initiative de Fernand Braudel, la Fondat
 L’activité de ces établissements est rattachée dans le cadre du programme 150 aux actions relatives à la formation initiale et continue de niveau Master (action 2) et de niveau Doctorat (action 3), aux actions de recherche universitaire 5, 6, 8, 10, 11, 12 ainsi qu’à l’action 13 « diffusion des savoirs ». Les actions transversales du programme (immobilier, pilotage et support du programme) comportent également des crédits destinés à ces établissements.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### Les liens avec la tutelle ministérielle
 
@@ -4721,7 +4589,6 @@ La tutelle de ces établissements est exercée directement par le niveau minist�
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 143 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -4793,7 +4660,6 @@ Ressources Exécution
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Répartition des dépenses des autres établissements à vocation principale de recherche par nature
 
@@ -4897,7 +4763,6 @@ Etat 64% Réalisé 2009
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 145 -->
 
 <!-- tableau id=p145-t126 pages=145 -->
 - **Unité** : (En milliers d’euros)
@@ -4989,7 +4854,6 @@ Recherche
 La Bibliothèque universitaire des langues et civilisations (BULAC) est un groupement d’intérêt public porté par neuf établissements : le Centre national de la recherche scientifique, les universités Paris I Panthéon-Sorbonne, Paris III Sorbonne-Nouvelle, Paris IV Sorbonne, Paris VII Denis Diderot, l’École pratique des hautes études, l’École des hautes études en sciences sociales, l’École française d'Extrême-Orient et l’Institut national des langues et civilisations orientales. La convention constitutive du groupement a été approuvée en septembre 2003. Un représentant du ministre chargé de l’enseignement supérieur et un représentant du ministre chargé de la recherche siègent au conseil d’administration de ce groupement. La BULAC rassemble  vingt-trois entités documentaires, réparties sur quinze sites à Paris et en proche banlieue, qui composent le noyau initial de la future bibliothèque dont le nouveau bâtiment devrait ouvrir en 2011. La BULAC est en effet partie intégrante du Pôle des langues et civilisations du monde, qui doit réunir sur la ZAC Paris-Rive-Gauche la majorité des acteurs et des moyens consacrés en Île-de-France à l’orientalisme, en termes de documentation, d’enseignement et de recherche. La bibliothèque des langues orientales, service interétablissements de coopération documentaire a été intégrée dans la BULAC en juin 2010.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p146-t320 pages=146 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5033,7 +4897,6 @@ La Bibliothèque universitaire des langues et civilisations (BULAC) est un group
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 147 -->
 
 <!-- tableau id=p147-t126 pages=147 -->
 - **Titre** : Recettes – Budget prévisionnel 2010
@@ -5089,7 +4952,6 @@ La Bibliothèque universitaire des langues et civilisations (BULAC) est un group
 (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### CAMPUS FRANCE - AGENCE DE PROMOTION DES FORMATIONS ET DES ÉCHANGES ÉDUCATIFS ET SCIENTIFIQUES (EGIDE + CAMPUS FRANCE)
 
@@ -5122,7 +4984,6 @@ Les chancelleries sont des EPA nationaux, prévus à L. 222-2 du code de l’éd
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 149 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -5194,7 +5055,6 @@ Ressources Exécution
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -5231,7 +5091,6 @@ Ressources Exécution
 Le Collège de France est un grand établissement placé sous la tutelle directe du ministre chargé de l’enseignement supérieur. Il est régi par le décret n° 90-909 du 5 octobre 1990. Institution singulière en France, sans équivalent à l'étranger, le Collège de France occupe une situation à part dans la recherche fondamentale et l'enseignement supérieur français. Le Collège de France n'est en effet ni une université, ni une grande école. Il ne transmet pas à des étudiants un savoir acquis à partir de programmes définis et ne prépare à aucun diplôme. L’article 3 de ses statuts précise qu’il « a pour mission de contribuer au développement et au progrès de la science et de la culture, de promouvoir la recherche et d’en diffuser les résultats par des enseignements, des missions et des publications. » S'il est voué la recherche fondamentale, le Collège a en outre l'obligation de diffuser les résultats de cette recherche dans le cadre d'un enseignement particulier. Les professeurs sont tenus d'enseigner « le savoir en train de se faire ». Ainsi, le renouvellement des chaires se fait en fonction des derniers développements de la science, l'intitulé de la chaire créée définissant la nouvelle thématique de recherche. Les cours du Collège sont ouverts à tous, sans inscription préalable. Les 52 chaires de professeurs titulaires couvrent un vaste ensemble de disciplines : mathématiques, étude des grandes civilisations, physique, chimie, biologie, médecine, philosophie, sociologie, économie, préhistoire, archéologie, histoire, linguistique… Il appartient également au Collège de France de promouvoir la recherche et la pensée française à l’étranger. Le Collège est donc largement ouvert à l’international et développe de nombreux partenariats en ce sens. Un cinquième de ses professeurs est ainsi aujourd’hui d’origine étrangère. Les titulaires de la chaire européenne et de la chaire internationale sont renouvelés chaque année.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 151 -->
 
 <!-- tableau id=p151-t170 pages=151 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5282,7 +5141,6 @@ Le Collège de France est un grand établissement placé sous la tutelle directe
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p152-t144 pages=152 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5346,7 +5204,6 @@ Le Collège de France est un grand établissement placé sous la tutelle directe
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 153 -->
 
 <!-- tableau id=p153-t316 pages=153 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -5385,7 +5242,6 @@ De façon générale, les missions dévolues aux écoles d’ingénieurs sont le
 - la diffusion de l’information scientifique et technique ;
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 - la coopération internationale. On note, ces dernières années, une forte ouverture à l’international sous forme d’échanges d’enseignants, d’étudiants et de conventions avec les établissements étrangers, ainsi qu’une implication renforcée des activités recherche. La formation initiale sous statut d’apprenti a également connu un certain essor ces dernières années. L’articulation avec les actions du programme
 
@@ -5435,7 +5291,6 @@ Les liens entre les établissements et le ministère relèvent essentiellement d
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 155 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -5455,7 +5310,6 @@ Les liens entre les établissements et le ministère relèvent essentiellement d
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p156-t157 pages=156 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5497,7 +5351,6 @@ Les liens entre les établissements et le ministère relèvent essentiellement d
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 157 -->
 
 <!-- tableau id=p157-t126 pages=157 -->
 - **Titre** : Recettes (RCE + non RCE) – Budget prévisionnel 2010
@@ -5554,7 +5407,6 @@ Les liens entre les établissements et le ministère relèvent essentiellement d
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Répartition des dépenses des écoles et formations d’ingénieurs par nature
 
@@ -5667,7 +5519,6 @@ Etat 46%
 51%
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 159 -->
 
 Ecoles d'ingénieurs RCE
 
@@ -5743,7 +5594,6 @@ Réalisé 2009
 Répartition des dépenses des écoles et formations d’ingénieurs par destination
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Ecoles d'ingénieurs
 
@@ -5846,7 +5696,6 @@ Réalisé 2009
 Les cinq Écoles françaises à l’étranger (EFE) sont des établissements publics à caractère scientifique, culturel et professionnel (EPSCP). A l’exception de l’école française d’Extrême-Orient, ces écoles ont leur siège à l’étranger (Athènes, Rome, Le Caire, Madrid).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 161 -->
 
 #### Les missions
 
@@ -5861,7 +5710,6 @@ L’activité des EFE relèvent principalement de l’action 11 « Recherche uni
 Les cinq écoles sont placées sous la tutelle directe du ministre chargé de l’enseignement supérieur.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p162-t144 pages=162 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -5916,7 +5764,6 @@ Les cinq écoles sont placées sous la tutelle directe du ministre chargé de l�
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 163 -->
 
 <!-- tableau id=p163-t126 pages=163 -->
 - **Titre** : Recettes – Budget prévisionnel 2010
@@ -5982,7 +5829,6 @@ Personnel
 Répartition des recettes des écoles françaises à l’étranger par origine
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Ecoles françaises à l'étranger
 
@@ -6081,7 +5927,6 @@ Recherche
 44%
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 165 -->
 
 <!-- tableau id=p165-t137 pages=165 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6106,7 +5951,6 @@ Au titre du programme 150, les activités des ENS relèvent de l’action 02 « 
 Les ENS sont placées sous la tutelle de la ministre chargée de l’enseignement supérieur. Celles d’Ulm et Cachan relèvent de deux décrets du 26 août 1987 dont la révision est engagée; un décret statutaire relatif à la nouvelle ENS de Lyon est entré en vigueur au 31 décembre 2009. Chaque ENS conclut un contrat quadriennal avec le ministère en charge de l’enseignement supérieur. Cet engagement permet de fixer les objectifs en termes d’offre de formation, de diversification des parcours, d’ouverture internationale, de développement et de rayonnement de l’école. Les deux ENS d’Île-de-France ont signé en 2010 leur contrat pour la période 2010-2013. La nouvelle ENS lyonnaise négociera un nouveau projet à la rentrée 2010, à l’issue de son évaluation par l’AERES.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p166-t220 pages=166 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6146,7 +5990,6 @@ Les ENS sont placées sous la tutelle de la ministre chargée de l’enseignemen
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 167 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -6208,7 +6051,6 @@ Les ENS sont placées sous la tutelle de la ministre chargée de l’enseignemen
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p168-t126 pages=168 -->
 - **Titre** : Recettes (RCE + non RCE) – Budget prévisionnel 2010
@@ -6238,7 +6080,6 @@ Les ENS sont placées sous la tutelle de la ministre chargée de l’enseignemen
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 169 -->
 
 <!-- tableau id=p169-t126 pages=169 -->
 - **Titre** : Recettes (RCE) – Budget prévisionnel 2010
@@ -6308,7 +6149,6 @@ Réalisé 2009
 25%
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Ecoles normales supérieures RCE
 
@@ -6429,7 +6269,6 @@ de l'Etat
 51%
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 171 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6511,7 +6350,6 @@ Recherche
 #### Réalisé 2009
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Ecoles normale supérieures RCE
 
@@ -6579,7 +6417,6 @@ L’Établissement public d’aménagement universitaire de la région Île-de-F
 L’EPAURIF est chargé de mettre en œuvre le schéma directeur francilien d’implantation des activités d’enseignement supérieur et de recherche proposé par le comité des recteurs d’Île-de-France, d’assister les établissements sur leurs problématiques immobilières et notamment leurs plans de regroupement et de réaliser, le cas échéant, les opérations dont ils ne demandent pas la maitrise d’ouvrage. L’EPAURIF a aussi pour mission d'assurer, à la suite de l’EPCJ, dans un périmètre annexé à son statut (c’est à dire le campus de Jussieu et l’« îlot Cuvier ») tout ou partie des missions de maîtrise d'ouvrage des opérations de désamiantage, de mise en sécurité, de réhabilitation, de construction et d'aménagement d'immeubles appartenant à l'État, y compris d'immeubles affectés, mis à disposition ou attribués à titre de dotation à des établissements publics de l'État. En dehors de ce périmètre géographique, l'établissement est chargé de prendre à bail et d'aménager, le cas échéant, les locaux de substitution nécessaires à la réalisation des travaux. L'établissement est responsable de la sécurité dans les enceintes et locaux qui, pour l’exercice des missions qui lui incombent, cessent provisoirement d'être à la disposition des usagers. Il a pleine autorité sur le déroulement du chantier.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 173 -->
 
 L'établissement assure, en liaison avec les établissements d'enseignement supérieur et de recherche, l'information du public, des personnels et des étudiants sur le déroulement des travaux. L’articulation avec les actions du programme
 
@@ -6617,7 +6454,6 @@ Le ministère alloue à l’EPAURIF les crédits d’investissement inscrits en 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p174-t131 pages=174 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -6713,7 +6549,6 @@ Prévisionnel
 2010
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 175 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -6788,7 +6623,6 @@ Prévisionnel 2010
 L’Établissement public du musée du Quai Branly (EPMQB) est un établissement public national à caractère administratif, placé sous la tutelle conjointe des ministres chargés de l'enseignement supérieur, de la recherche et de la culture. Aux termes de ses statuts (décret n°2004-1350 du 9 décembre 2004), l'EPMQB est chargé de donner leur juste place, dans les institutions muséographiques et scientifiques françaises, aux collections nationales d'œuvres représentatives des arts et des civilisations d'Afrique, d'Asie, d'Océanie et des Amériques et aux connaissances scientifiques qui s'y rapportent. Il comprend deux départements : celui du patrimoine et des collections et celui de la recherche et de l’enseignement. A cet égard, il concourt à l'éducation, à la formation et à la recherche scientifique fondamentale et appliquée dans les domaines de l'histoire, de l'histoire de l'art, de l'archéologie, de l'ethnologie et de la muséographie, notamment en organisant, avec les établissements publics d'enseignement supérieur et de recherche, une formation dispensée auprès ou autour de ses collections.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p176-t144 pages=176 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -6824,7 +6658,6 @@ Les IEP ont pour objet de former en cinq ans des cadres supérieurs des secteurs
 Les crédits des IEP sont imputés, au sein du programme 150 « Formations supérieures et recherche universitaire », sur les actions 2 (formation initiale et continue de niveau master), 3 (formation initiale et continue de niveau doctorat)
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 177 -->
 
 et 11 (recherche en sciences sociales) ainsi que, au sein du programme 231 « Vie étudiante », sur l’action 3 « Aides médicales et socio-éducatives », couvrant les activités relatives à la santé des étudiants et celles des associations culturelles et sportives. Les actions transversales du programme 150 (immobilier, pilotage et support du programme) comportent également des crédits destinés à ces établissements. Les liens avec la tutelle ministérielle
 
@@ -6864,7 +6697,6 @@ Leurs activités de formation, de recherche et de documentation font l’objet, 
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -6924,7 +6756,6 @@ Leurs activités de formation, de recherche et de documentation font l’objet, 
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 179 -->
 
 Répartition des dépenses des instituts d’études politiques par nature
 
@@ -6999,7 +6830,6 @@ autres
 8%
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7072,7 +6902,6 @@ Recherche
 Réalisé 2009
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 181 -->
 
 <!-- tableau id=p181-t137 pages=181 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7118,7 +6947,6 @@ Cette catégorie est composée de groupements d’intérêt public dont sont mem
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -7178,7 +7006,6 @@ Cette catégorie est composée de groupements d’intérêt public dont sont mem
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 183 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7218,7 +7045,6 @@ RENATER est un groupement d’intérêt public (GIP) relevant du code de la rech
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -7290,7 +7116,6 @@ Ressources Exécution
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 185 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -7320,7 +7145,6 @@ Cette catégorie regroupe les quatre-vingt deux universités (lui sont égalemen
 Afin de rapprocher l’université du monde de l’emploi, la loi de 2007 relative aux libertés et responsabilités des universités a ajouté à ses missions classiques de formation et de recherche une nouvelle mission : l’orientation et l’insertion professionnelle. Les universités sont des établissements publics à caractère scientifique, culturel et professionnel (EPSCP) régis par les livres VI et VII du code de l’éducation. Ces établissements chargés du service public de l’enseignement supérieur disposent de l'autonomie pédagogique et scientifique, administrative et financière. Ils sont dotés d’organes dirigeants élus, prennent des décisions créatrices de droit engageant leur responsabilité, disposent d’un patrimoine propre, ont un budget distinct de celui de l’État, peuvent agir en justice, et détiennent des prérogatives de puissance publique. Ces établissements publics sont soumis à la tutelle de l’État et aux règles de la comptabilité publique. Le président d'université par ses décisions, le conseil d'administration par ses délibérations, le conseil scientifique ainsi que le conseil des études et de la vie universitaire par leurs avis assurent l'administration de l'université. Les universités sont pluridisciplinaires et doivent être habilitées par le ministre chargé de l’enseignement supérieur à délivrer des diplômes nationaux. Elles définissent leur politique de formation, de recherche et de documentation dans le cadre des orientations nationales et dans le respect de leurs engagements contractuels avec l’État. Le Centre universitaire de formation et de recherche du Nord-Est Midi-Pyrénées Jean-François Champollion est un établissement public administratif (EPA) autonome doté de la personnalité morale et de l’autonomie financière. Il a pour mission de dispenser en formation initiale un enseignement supérieur généraliste et professionnel. Il peut conduire des activités de recherche et assurer des missions de formation continue. Il organise des formations préparant aux divers diplômes nationaux délivrés par les universités. Les trois établissements de documentation sont également des EPA. L'agence bibliographique de l’enseignement supérieur (ABES) recense et localise les fonds documentaires des bibliothèques dans le but de faciliter l’accès aux catalogues bibliographiques, aux bases de données ainsi qu’aux documents ; elle veille à la normalisation du catalogage et de l’indexation, édite sur tout support les produits dérivés des catalogues. Le centre technique du livre de l'enseignement supérieur (CTLES) et la bibliothèque nationale et universitaire de Strasbourg (BNUS) assurent la collecte, la gestion, la conservation et la communication des livres et documents d’intérêt patrimonial et scientifique qui lui sont confiés en dépôt notamment par les universités. L’articulation avec les actions du programme
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 L’activité des Universités (et du CUFR) se déploient, au sein du programme « Formations supérieures et recherche universitaire », sur l’ensemble des actions (hormis l’action 4 relative aux établissements d’enseignement supérieur privé), ainsi que sur l’action 3 du programme « Vie étudiante » (santé des étudiants et activités associatives, culturelles et sportives). L'ABES, le CTLES et la BNUS œuvrent dans le cadre des actions 5, 13 et 15 du programme « Formations supérieures et recherche universitaire ». Les liens avec la tutelle ministérielle
 
@@ -7368,7 +7192,6 @@ La politique contractuelle s'inscrit désormais au cœur de la relation entre l'
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 187 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -7388,7 +7211,6 @@ La politique contractuelle s'inscrit désormais au cœur de la relation entre l'
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p188-t131 pages=188 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -7433,7 +7255,6 @@ La politique contractuelle s'inscrit désormais au cœur de la relation entre l'
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 189 -->
 
 <!-- tableau id=p189-t126 pages=189 -->
 - **Titre** : Recettes (RCE + non RCE) – Budget prévisionnel 2010
@@ -7490,7 +7311,6 @@ La politique contractuelle s'inscrit désormais au cœur de la relation entre l'
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Répartition des dépenses des universités et assimilés par nature
 
@@ -7603,7 +7423,6 @@ Etat
 #### Prévisionnel 2009
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 191 -->
 
 Autres subventions et
 
@@ -7677,7 +7496,6 @@ Réalisé 2009
 Répartition des dépenses des établissements des universités et assimilés par destination
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLF 2011 -->
 
 Universités
 
@@ -7786,7 +7604,6 @@ Réalisé 2009
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire ANALYSE DES COÛTS Programme n° 150 193 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7925,7 +7742,6 @@ DU PREMIER DEGRÉ
 DU PREMIER DEGRÉ
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Formations supérieures et recherche universitaire Programme n° 150 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p194-t168 pages=194 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -7973,7 +7789,6 @@ Les règles de déversement sont les suivantes : la ventilation interne au progr
 - l’action « Bibliothèques et documentation », - l’action « Immobilier », - l’action « Pilotage et support du programme ».
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2011 Formations supérieures et recherche universitaire ANALYSE DES COÛTS Programme n° 150 195 -->
 
 L’action « Bibliothèques » comprend les crédits et les emplois consacrés par l’État aux développements des ressources documentaires et à l’amélioration de leur accessibilité pour les étudiants, ainsi qu’à la mise à disposition des ressources d’information scientifique les plus récentes, et de niveau international, pour les chercheurs. Les crédits de l’action « Bibliothèques » sont ventilés :
 
@@ -7986,7 +7801,6 @@ L’action « Bibliothèques » comprend les crédits et les emplois consacrés 
 Afin de reconstituer la dépense prévisionnelle complète du programme, des crédits en provenance d’autres programmes de la mission « Recherche et enseignement supérieur » (MIRES) et de la mission « Enseignement scolaire » (MIES) sont déversés sur le programme « Formations supérieures et recherche universitaire » d’un montant net respectif de 333 M€ et 2 709 M€.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Formations supérieures et recherche universitaire Programme n° 150 ANALYSE DES COÛTS PLF 2011 -->
 
 La dépense complète du programme a été reconstituée de la façon suivante :
 
@@ -7999,7 +7813,6 @@ La dépense complète du programme a été reconstituée de la façon suivante :
 # PROGRAMME 231
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2011 Programme n° 231 Vie étudiante 199 -->
 
 #### PROGRAMME 231
 
@@ -8020,7 +7833,6 @@ La dépense complète du programme a été reconstituée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Vie étudiante Programme n° 231 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8033,12 +7845,10 @@ La dépense complète du programme a été reconstituée de la façon suivante :
 Permettre à chacun un égal accès aux études supérieures, une même chance de réussite dans la filière de son choix, est l’un des objectifs que le ministère chargé de l’enseignement supérieur s’est fixé depuis trois ans. Afin de progressivement atteindre les objectifs liés à la stratégie de Lisbonne, la réussite des étudiants, leur préparation à une insertion durable, leur confiance en l’avenir ont été privilégiés. Ces facteurs précités sont étroitement liés à leurs conditions de vie et d’études. Dans cette perspective, le ministère a engagé une démarche pluriannuelle de rénovation de la politique de la vie étudiante. Les domaines des aides sociales, du logement, de la santé et de l’accompagnement des étudiants handicapés ont été prioritairement traités depuis trois ans. Un premier bilan d’étape de la réforme des aides sociales aux étudiants peut d’ores et déjà être établi deux ans après sa mise en œuvre. Au regard des objectifs annoncés de simplification du système d’aides et d’une plus grande équité, des éléments très positifs peuvent être soulignés. Tout en demeurant principalement fondé sur une logique d’aide complémentaire à celle que la famille est en mesure d’apporter à l’étudiant, le dispositif des aides est désormais beaucoup plus lisible. Il est construit autour du socle de base que sont les bourses sur critères sociaux et d’aides complémentaires  justifiées par des conditions de mérite au sens académique ou de poursuite d’études dans le cadre d’une mobilité internationale. Les bourses sur critères sociaux sont attribuées en fonction d’une part des ressources et des charges des parents ou du tuteur légal appréciées par rapport à un barème national et d’autre part de points de charge dont les critères d’attribution ont été réduits à deux : l’éloignement entre le domicile et le lieu d’études et le nombre d’enfants à charge. Cette lisibilité accrue du dispositif est confortée par l’affirmation du rôle de guichet unique confié aux centres régionaux des œuvres universitaires et scolaires (CROUS) en matière d’aides sociales aux étudiants. Le dispositif est également plus juste : le 6ème échelon de bourse sur critères sociaux, créé au 1er janvier 2008, bénéficie désormais aux 108 000 étudiants les plus défavorisés; près de 60 000 nouveaux boursiers en 2009-2010 par rapport à 2007-2008, provenant principalement des classes moyennes à revenus modestes, sont rentrés dans le dispositif d’aides grâce à l’augmentation significative du plafond de ressources maximal nécessaire pour l’obtention de l’échelon 0. Le mérite académique est reconnu tout au long des études dans l’ensemble des filières. L’année 2011 verra la poursuite de la mise en place progressive du versement d’un dixième mois de bourse comme cela a été souhaité par le Président de la République. Cette mesure, qui s’est traduite par le versement d’un demi mois supplémentaire en septembre 2010, sera mise en place pour l’année 2011-2012. Elle est la conséquence de l’allongement de l’année universitaire, que l’ensemble  des universités a retenu en juin 2010, ce qui est une garantie de leur engagement à tout mettre en œuvre, par de meilleures conditions d’accueil des étudiants, pour une plus grande réussite étudiante. Parallèlement le nouveau dispositif d’aides d’urgence constitué par le fonds national d’aide d’urgence (FNAU) à la rentrée 2008, et dont la gestion a été également confiée aux CROUS dans un souci de bonne réactivité, a su prendre le relais des anciens dispositifs d’allocations d’études et d’allocation unique d’aide d’urgence pour répondre à la fois aux étudiants, qu’ils soient boursiers ou non, qui rencontrent momentanément de graves difficultés et peuvent prétendre à une aide ponctuelle ou ceux qui doivent faire face à des difficultés plus spécifiques comme la rupture familiale, la situation d’indépendance avérée.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 231 Vie étudiante 201 -->
 
 En revanche le système de prêts bancaires garantis par l’État, qui a complété l’architecture du système d’aides, n’a encore rencontré qu’un intérêt mesuré auprès des étudiants, mais sa montée en charge devrait  permettre de faire évoluer les mentalités des étudiants et les encourager à recourir à cette opportunité supplémentaire qui leur est offerte. S’agissant des aides indirectes, l’État maintient son effort financier. Le développement et l’amélioration du logement étudiant restent une priorité nationale concrétisée par les moyens affectés dans les CPER et au titre du plan de relance de l’économie. Les opérations de réhabilitation et de construction de logement social étudiant ont ainsi connu une véritable montée en charge. Le parc des logements gérés par les CROUS comptera ainsi, à la rentrée 2010, 161 500 chambres, soit 2 980 chambres supplémentaires livrées. L’objectif fixé par le plan Anciaux d’une capacité d’accueil de 185 000 places d’ici 2016 se rapproche donc de plus en plus. Bien entendu, parallèlement d’autres formes de logement sont exploitées : la transformation de bâtiments militaires en logements sur une partie des terrains libérés par le ministère de la Défense mais aussi des formules de logement, en dehors des résidences universitaires, comme la colocation ou la cohabitation intergénérationnelle. Par ailleurs, l’effort de l’État affiché dans le domaine de la santé s’est traduit par l’actualisation du cadre règlementaire d’intervention des services universitaires et interuniversitaires de médecine préventive et de promotion de la santé, avec la publication du décret n°2008-1026 du 7 octobre 2008 et par le doublement des moyens alloués à ces services dès 2008. L’enquête nationale lancée auprès des SUMPPS (services universitaires de médecine préventive et de promotion de la santé) au printemps 2009 afin d’obtenir une photographie consolidée de leurs moyens et activités, qui sera renouvelée régulièrement, pourra éclairer, tant les universités que le MESR, sur les problématiques de santé rencontrées par les étudiants et fournira des données de nature épidémiologique sur cette population aux besoins spécifiques. Dans un souci d’égal accès à l’enseignement supérieur, l’accompagnement des étudiants handicapés demeure également une priorité d’autant que depuis l’entrée en vigueur de la loi du 11 février 2005 pour «l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées », les établissements d’enseignement supérieur se voient confier la responsabilité de la mise en œuvre des mesures d’accompagnement des étudiants : accueil, accessibilité, aides diverses, mesures complémentaires apportées par les associations. Bien entendu, l’effort gouvernemental apporté en matière d’accessibilité des locaux est maintenu au PLF 2011. Le CNOUS (Centre National des Œuvres Universitaires et Scolaires) et les CROUS (Centres Régionaux des Œuvres Universitaires et Scolaires) sont les principaux opérateurs de ce programme  intervenant tant sur le champ des aides sociales, du logement, de la restauration que de l’action culturelle et du soutien à l’engagement étudiant. Le prochain contrat d’objectifs du CNOUS, qui sera signé à la fin de l’année 2010, confirmera le renforcement  des liens avec les universités partenaires, notamment dans le cadre des PRES, mais aussi engagera le réseau dans une démarche d’évaluation des actions conduites pour améliorer sa performance et son professionnalisme. Parallèlement, le réseau des œuvres tend à développer un rôle de mandataire pour le compte d’autres ministères tels que le ministère de l’Éducation nationale ou celui de la Culture et de la Communication qui ont décidé de confier, dès la rentrée 2009, l’instruction, voire le paiement de bourses et aides diverses spécifiques à leur propre champ ministériel. Le programme 231 n’est pas le seul à concourir à l’objectif d’égal accès à l’enseignement supérieur, même s’il joue un rôle primordial en permettant à des jeunes, grâce aux aides directes et indirectes dont il est le support, de poursuivre des études auxquelles ils seraient contraints de renoncer sans l’existence de ces aides. En effet, des actions développées par le programme 150 « formations supérieures et recherche universitaire » comme le plan « réussite en licence », et bien entendu l’ensemble du dispositif d’orientation active y concourent également largement.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Vie étudiante Programme n° 231 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 <!-- tableau id=p202-t151 pages=202 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -8058,7 +7868,6 @@ En revanche le système de prêts bancaires garantis par l’État, qui a compl�
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 203 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8089,7 +7898,6 @@ En revanche le système de prêts bancaires garantis par l’État, qui a compl�
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -8118,7 +7926,6 @@ En revanche le système de prêts bancaires garantis par l’État, qui a compl�
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 205 -->
 
 <!-- tableau id=p205-t237 pages=205 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -8140,7 +7947,6 @@ En revanche le système de prêts bancaires garantis par l’État, qui a compl�
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### DÉPENSES FISCALES3
 
@@ -8176,7 +7982,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 207 -->
 
 <!-- tableau id=p207-t137 pages=207 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
@@ -8203,7 +8008,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Vie étudiante Programme n° 231 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -8230,7 +8034,6 @@ Action n°03 (3,02%)
 Action n°04 (4,28%)
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 231 Vie étudiante 209 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -8261,7 +8064,6 @@ ACTION n° 03 : Santé des étudiants et activités associatives, culturelles et
 ACTION n° 04 : Pilotage et animation du programme
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Vie étudiante Programme n° 231 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -8292,7 +8094,6 @@ baccalauréat, quelle que soit la filière d’enseignement supérieur choisie d
 Cette action concerne essentiellement le logement étudiant, la restauration universitaire, le réseau des œuvres universitaires et scolaires étant un des principaux acteurs de la politique du logement étudiant et de la restauration universitaire :
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 231 Vie étudiante 211 -->
 
 - La restauration universitaire poursuit une mission de service public et de santé publique en offrant des prestations équilibrées à prix réduit. A ce titre, elle intéresse l’ensemble de la communauté universitaire et contribue à la qualité de vie sur les sites. Les étudiants issus de tous les milieux ont la possibilité de prendre un repas pour un prix unitaire de 3 € (prix du ticket à la rentrée 2010). Le réseau des œuvres universitaires et scolaires sert près de 55 millions de repas par an.
 
@@ -8303,7 +8104,6 @@ Cette action concerne essentiellement le logement étudiant, la restauration uni
 La santé des étudiants constitue une dimension importante de l’intégration et de la réussite universitaires. Il convient donc d’assurer dans les meilleures conditions possibles le suivi sanitaire de la population étudiante, incluant une approche médico-psycho-sociale. Le ministère chargé de l’enseignement supérieur s’efforce d’apporter des réponses aux difficultés d’adaptation et de santé que les étudiants peuvent rencontrer au cours de leur scolarité. A cet effet, les services universitaires ou interuniversitaires de médecine préventive et de promotion de la santé (SUMPPS), dont les missions ont été actualisées par un décret en 2008, prennent une part de plus en plus active dans la réalisation de campagnes de prévention et d’éducation sanitaire portant sur le SIDA, les MST, le tabagisme et autres toxicomanies, la contraception, dans la diffusion de l’information dans les domaines de la nutrition et de la diététique. Qui plus est, les SUMPPS conduisent des actions visant à favoriser l'adaptation des étudiants en situation de difficultés psychologiques et proposent des prestations, individuelles (consultations médico-psychologiques…) ou collectives, de prise en charge du stress, de l’anxiété et de l’isolement. Les SUMPPS sont obligatoirement chargés d’effectuer, au cours des trois premières années d’études dans l’enseignement supérieur de l’étudiant, un examen de prévention, d’assurer une visite médicale au profit des étudiants, de contribuer au dispositif d’accompagnement et d’intégration des étudiants handicapés dans l’établissement et enfin d’exercer un rôle de veille sanitaire, de conseil et de relais dans le cadre de programmes de prévention et de plans régionaux en santé publique. L’intégration et la réussite des étudiants handicapés passent par la mise en œuvre de moyens permettant d’assurer de meilleures conditions d’accueil et un suivi personnalisé de ces étudiants. Les travaux de mise en accessibilité des locaux, tant dans les établissements d’enseignement supérieur que dans les résidences et les restaurants universitaires, se poursuivent. Par ailleurs, le temps des études doit être aussi celui de l'enrichissement de la personnalité et de l'exercice autonome de la citoyenneté. Ainsi, il est important d’aider les étudiants à devenir acteurs de la vie culturelle universitaire en accompagnant notamment leurs projets artistiques. Des établissements ont créé des services culturels chargés à la fois de proposer des activités culturelles et artistiques sur le site même de l’université, mais aussi de faciliter l’accès aux institutions culturelles locales grâce à une politique de partenariat. De même, il convient de susciter l’engagement des étudiants dans la vie associative et démocratique des établissements d’enseignement supérieur et des CROUS et de les encourager à y consacrer du temps. La ministre de l’enseignement supérieur et de la recherche a, dans le cadre de la deuxième phase du chantier « condition de vie étudiante », souhaité dynamiser la vie associative et mieux reconnaitre l’engagement étudiant. A cette fin, un travail a été conduit avec la conférence des présidents d’université et les principales associations d’étudiants pour rappeler les principes directeurs du développement de la vie associative, préciser les modalités, et mieux identifier et faire connaitre les bonnes pratiques en la matière. Par ailleurs, dans le cadre de la mise en œuvre de la loi sur le service civique, le ministère chargé de l’enseignement supérieur a rédigé un décret d’application sur la valorisation dans les cursus de formations supérieures de l’engagement étudiant. Ce décret devrait être publié à la rentrée prochaine. Enfin, les établissements d’enseignement supérieur sont dotés de service d’activités physiques et sportives et d’associations sportives qui offrent une palette d’activités collectives ou individuelles et encouragent les étudiants à développer les pratiques sportives. Afin de mener à bien ces actions, les établissements d’enseignement supérieur, comme le réseau des œuvres universitaires et scolaires, disposent de crédits du ministère chargé de l’enseignement supérieur qui sont regroupés sur cette action. ACTION n° 04 Pilotage et animation du programme
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Vie étudiante Programme n° 231 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 4,3 %
 
@@ -8314,7 +8114,6 @@ Les moyens de cette action sont ceux du réseau des œuvres universitaires et sc
 - de l'observatoire de la vie étudiante (OVE) : cette instance, adossée au CNOUS, a pour mission de donner une information aussi complète et aussi détaillée que possible sur les conditions de vie des étudiants et sur leur rapport avec le déroulement des études, de manière à éclairer la réflexion politique et sociale et aider la prise de décisions.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 213 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8323,7 +8122,6 @@ Les moyens de cette action sont ceux du réseau des œuvres universitaires et sc
 Les études statistiques montrent que les chances de réussite pour l’enfant sont corrélées à la situation économique de sa famille. En France métropolitaine et dans les DOM, l’origine sociale des étudiants français évolue très peu d’une année sur l’autre. Les étudiants des catégories socio-professionnelles les plus favorisées continuent à être plus fortement représentés : toutes formations confondues, 30 % des étudiants ont des parents cadres supérieurs ou exerçant des professions intellectuelles supérieures alors que ces catégories socio-professionnelles ne représentent que 11 % de la population totale ; en revanche, seulement 10,7% d’étudiants sont enfants d’ouvriers, ces derniers représentant 25% de la population totale. Ce phénomène est accentué dans les classes préparatoires aux grandes écoles où environ la moitié des étudiants est issue des catégories sociales les plus favorisées. Ainsi, en classe préparatoire aux grandes écoles (CPGE), 49,3 % des élèves ont des parents cadres ou exerçant une profession libérale alors que le pourcentage d’enfants d’ouvriers s’élève à 5,7%. La répartition des étudiants par classes socio-professionnelles est plus conforme à celle de la société dans les sections de techniciens supérieurs où les élèves sont majoritairement issus de milieux ouvriers (20,5 %) alors que les enfants de cadres représentent 15,2 %. Les enfants de professions intermédiaires se répartissent de manière plus homogène sur les différentes filières, même s’ils ont tendance à s’orienter un peu plus vers les STS ou les universités de technologie et les INP. La poursuite d’études longues à l’université est davantage le fait de jeunes dont les parents sont cadres supérieurs ou exercent une profession libérale: leur part passe de 29,1 % en cursus licence à 35,7 %, 6% en master et à 38,1% en doctorat ; inversement, alors que les enfants d’ouvriers représentent 12 % des étudiants inscrits à l’université les trois premières années d’études, cette part se situe à 7,4 % en master et à 4,4% en doctorat. Permettre la réussite de tous les étudiants, quelle que soit la situation économique de leur famille, constitue donc un objectif prioritaire. Le système d’organisation des formations (LMD) concourt à cet objectif par la souplesse apportée notamment au niveau de la licence, en évitant en particulier les orientations trop précoces qui réduisent les chances de réussite des étudiants issus de milieux modestes n’ayant  pas toujours une connaissance suffisante du système universitaire. Le plan « réussite en licence » participe directement au principe d’égalité des chances puisqu’il s’agit de faire du cursus licence un cursus de réussite universitaire pour tous. Le plan s’organise autour de trois principes : le développement de l’orientation active, de la professionnalisation et le renforcement de l’encadrement afin de mieux prendre en compte la diversité des étudiants. L’orientation active est une démarche globale de quatre séquences : l’information, la préinscription, le conseil et l’admission une cinquième séquence peut éventuellement y être ajoutée, la réorientation Ainsi tout élève de classe terminale qui envisage de poursuivre des études à l’université doit pouvoir bénéficier de la part des établissements d’une aide à l’orientation, sur le fondement de laquelle il pourra choisir sa voie en pleine connaissance de cause. La mise en œuvre d’une politique d’orientation active s’appuie sur la diffusion d’une bonne information concernant notamment les taux de réussite et les débouchés des différentes formations ainsi que sur la délivrance de conseils aux élèves qui souhaitent s’engager dans des études supérieures, en particulier à l’université. Par ailleurs, les actions mises en œuvre pour favoriser l’ouverture sociale des formations longues - formations universitaires ou de grandes écoles, mais surtout CPGE et grandes écoles- s’appuient sur le tutorat pour favoriser l’accompagnement des lycéens issus de milieux modestes  vers l’enseignement supérieur.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Ainsi, la labellisation accordée dans le cadre des « Cordées de la réussite », partenariats entre un ou plusieurs établissements d’enseignement supérieur, d’une part, des lycées à classes préparatoires et des lycées ou collèges, d’autre part, met l’accent sur les actions de tutorat assurées par des étudiants, sur la base du volontariat, au bénéfice de lycéens ou d’étudiants de CPGE. Dès novembre 2008, 100 cordées ont été labellisées sur l’ensemble du territoire, par le ministère de  l’enseignement supérieur et de la recherche et le secrétariat d’état à la politique de la ville. A la rentrée 2009, quarante-deux cordées supplémentaires se sont ajoutées au dispositif. Le nombre de cordées labellisées est porté à 250 pour 2010 avec un objectif de 300 pour 2011.
 
@@ -8360,7 +8158,6 @@ Précisions méthodologiques
 Le calcul s’effectue sur la France entière, incluant les collectivités d’outre mer. Les résultats de l’année n sont ceux de l’année universitaire dont 2 trimestres sur 3 correspondent à l’année n. L’indicateur est construit à partir de données administratives recueillies via le système d’information sur le suivi de l’étudiant (SISE). Il repose sur des informations données par les étudiants eux-mêmes. Sa limite tient donc à la fiabilité des renseignements et à leur effectivité. Source des données : Sous-direction des systèmes d’information et des études statistiques. DGESIP/DGRI. Commentaires : On constate globalement une évolution positive de cet indicateur. Si une stabilisation de la valeur de l’indicateur au niveau L est enregistrée et serait imputée à une baisse du taux de réussite des bacheliers notamment ceux issus de parents employés et ouvriers, on assiste à une augmentation des valeurs des indicateurs pour les niveaux M et D, et donc à la poursuite des études longues qui traduit un allongement de la durée des études de ces étudiants. Les effets de la politique volontariste menée par le Gouvernement pour aider les jeunes issus des milieux défavorisés et des classes moyennes à revenus modestes devront continuer à faire évoluer ces indicateurs à la hausse. Le plan licence, l’orientation active, les cordées de la réussite, l’accompagnement plus personnalisé des étudiants au moyen notamment du tutorat jouent également un rôle prépondérant : ces dispositifs contribuent à la démocratisation de l’accès à l’enseignement supérieur mais aussi à la réduction des taux d’abandon et d’échec qui sont plus nombreux chez les jeunes issus de milieu défavorisé.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 215 -->
 
 #### INDICATEUR 1.3 : Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
@@ -8398,7 +8195,6 @@ Grâce à ses 615 points de restauration (restaurants gérés ou agréés, café
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Précisions méthodologiques
 
@@ -8435,7 +8231,6 @@ Précisions méthodologiques
 Périmètre des recettes et des dépenses pour l’hébergement et la restauration : (1) : l’hébergement limité à la gestion directe par les CROUS : Sont retenus pour les recettes : l’ensemble des ressources propres constitué par le chiffre d’affaires, c’est-à-dire essentiellement les loyers et le déplafonnement de l’ALS, les produits financiers, les produits exceptionnels (hors 776 et 777). Sont retenus pour les dépenses : la masse salariale des personnels ouvriers et administratifs y compris les pensions civiles, les locations et charges, l’énergie, les fluides, l’entretien courant, les charges de gestion courantes, financières, exceptionnelles, les dotations aux amortissements et les provisions sur ressources propres. (2) : la restauration : Sont retenus pour les recettes : l’ensemble des ressources propres constitué par les repas étudiants, non étudiants et exceptionnels, les produits financiers, les produits exceptionnels (hors 776 et 777).
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 217 -->
 
 Sont retenus pour les dépenses : la masse salariale des personnels ouvriers et administratifs y compris les pensions civiles, les dépenses de denrées, boissons, l’énergie, les fluides, l’entretien courant, les charges de gestion courantes, financières, exceptionnelles, les dotations aux amortissements et les provisions sur ressources propres. Source des données : CNOUS/CROUS Commentaires : En ce qui concerne le logement, le taux de couverture des dépenses par les ressources propres devrait continuer à progresser et atteindre 96,8% en 2013. Les prévisions tiennent compte de l’augmentation du nombre de places et des réhabilitations nouvelles. La réhabilitation entraîne une hausse de recettes de 75 € par mois (qui correspond à l’augmentation du loyer liée au déplafonnement de l’ALS et à l’amélioration du confort) sur une période de 7 mois et une baisse de 130 € par mois (loyer moyen avant réhabilitation) sur 2 mois liée à la fermeture pour réhabilitation Malgré la hausse prévisionnelle des fluides, des charges locatives, de la taxe foncière et de l’entretien courant, cet indicateur devrait continuer à progresser, les recettes étant évaluées à la hausse. Pour ce qui est de la restauration, le chiffre d’affaires de la restauration a progressé de 0,6% entre 2008 et 2009. Cette hausse est liée à l’augmentation des tarifs (+1,8%), l’activité connaissant un léger recul suite aux mouvements de grève de 2009. L’objectif est d’augmenter l’activité de 1% en 2010, puis de la stabiliser les années suivantes. La baisse de l’activité ajoutée à la hausse des charges a entraîné une baisse du taux de couverture des dépenses par les ressources propres en 2009 (57,2%). L’objectif est de retrouver un taux de couverture de 58% en 2013. Les prévisions sont basées sur une hausse de l’activité de 1% en 2010, puis sur la stabilisation de l’activité les années suivantes. Ces variations sont appliquées aussi bien sur les recettes que sur les dépenses de denrées. Elles sont également effectuées en tenant compte de l’augmentation du prix du ticket de 10 centimes d’euro et des autres tarifs de 2,5%, mais aussi de l’augmentation du coût des denrées de 2% par an, des fluides de 4% par an et des taxes. OBJECTIF n° 3 : Développer la prévention dans le domaine de la santé
 
@@ -8456,12 +8251,10 @@ Précisions méthodologiques
 Les résultats de l’année n sont calculés par rapport à l’année universitaire dont deux trimestres sur trois correspondent à l’année n. Source des données : DGESIP – L’enquête est effectuée auprès des services de médecine préventive et de promotion de la santé des universités. Elle ne prend pas en compte les étudiants inscrits dans les CPGE et les STS. Commentaires : Les résultats pour l’année 2009 permettent de proposer une actualisation de la prévision pour 2010.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 L’augmentation de la dotation de fonctionnement des services universitaires de médecine préventive qui a accompagné la refonte des missions des SUMPPS par le décret du 7 octobre 2008 a eu un effet direct sur l’activité de ces derniers. Les cibles, au vu du résultat de l’année 2009, sont revues à la hausse : 35 % en 2013. La politique de communication menée par les services permet de mieux faire connaître leur activité. De plus, des efforts importants sont réalisés, en relançant les étudiants par divers moyens, pour que l’écart entre le nombre d’étudiants convoqués au bilan de prévention et le nombre d’étudiants reçus soit le moins important possible.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 219 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8513,7 +8306,6 @@ L’augmentation de la dotation de fonctionnement des services universitaires de
 Les éléments d’explication relatifs aux contrats de projet Etat-régions 2007-2013 sont fournis au sein du programme 150 « Formations supérieures et recherche universitaire ». Il est à noter que l’identification sur le programme 231 des travaux relevant du logement étudiant ne s’est opérée qu’en 2008. A ce titre, les opérations immobilières mises en place avant 2008 sur le volet logement étudiant continuent d’être imputées sur le programme 150.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 221 -->
 
 <!-- tableau id=p221-t173 pages=221 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8549,7 +8341,6 @@ Les éléments d’explication relatifs aux contrats de projet Etat-régions 200
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. En 2010, seuls les crédits des contrats de projet Etat-régions sont inscrits pour des montants où les AE diffèrent des CP, selon un échéancier prévisionnel sur trois années : 25% des crédits de paiement couvrent les autorisations d’engagement ouvertes en année n, 50% les AE de l’année n-1 et le solde les AE de l’année n-2
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8593,7 +8384,6 @@ Cette catégorie de dépenses regroupe les crédits destinés aux dispositifs d�
 Les bourses sur critères sociaux se répartissent en 7 échelons auxquels correspond un montant de bourse, sauf pour le premier, dit « échelon 0 », qui ne rend éligible qu’à l’exonération des droits d’inscription et de la cotisation sécurité sociale étudiante. La réforme des aides effectuée à la rentrée 2008 a dépassé son objectif d’introduire plus de 50 000 boursiers dans le dispositif, puisque 567 119 boursiers sont recensés pour l’année universitaire 2009-2010, contre 473.346 boursiers pour l’année universitaire 2007-2008, année précédant la mise en œuvre de la réforme.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 223 -->
 
 Dans le prolongement de cette réforme, le projet de loi de finances pour 2011 prévoit les crédits budgétaires nécessaires à l’instauration progressive d’un 10ème mois de bourse. Le gouvernement a en effet décidé, compte tenu de l’allongement de l’année universitaire pour un nombre croissant d’étudiants, en raison de la mise en œuvre du « LMD », du développement des stages, et de l’impact du « Plan Licence », d’améliorer de façon très significative l’accompagnement des étudiants en instaurant un 10ème mois de bourse dont la mise en œuvre s’échelonnera sur les années universitaires 2010-2011 et 2011-2012. Cela se traduit par le versement d’un demi-mois supplémentaire au cours de l’année universitaire 2010-2011. Le deuxième demi-mois sera versé au cours de l’année universitaire 2011-2012, une fois que les engagements des universités sur la durée de l’année universitaire auront été tenus. La mise en place d’un dixième mois de bourse permet ainsi de lever les obstacles sociaux à la réussite des étudiants et constitue un accompagnement social, complétant efficacement le « Plan licence ». Le projet de loi de finances 2011 prévoit par ailleurs un transfert de 2,5 M€ vers le programme 148 « Fonction publique » relevant du ministère du travail, de la solidarité et de la fonction publique afin de consolider le financement de l’allocation pour la diversité dans la fonction publique créé depuis le 1er septembre 2007, parallèlement à la suppression des bourses de service public du ministère de l’enseignement supérieur et de la recherche. Pour le premier semestre 2011, la dépense prévisionnelle est basée sur un effectif de boursiers de 574 619 au titre de l’année universitaire 2010-2011, calculé sur la base des effectifs constatés durant l’année universitaire 2009-2010 et de l’impact de la masterisation. Celle-ci conduit à une augmentation prévisionnelle de 7500 boursiers à la rentrée 2010 dans la mesure où les étudiants préparant les concours enseignants doivent être titulaires d’un master préalablement à leur entrée en fonctions. Ces étudiants en master peuvent également bénéficier des aides au mérite s’ils sont boursiers sur critères sociaux et figurent parmi les lauréats de licence. Cet effectif prévisionnel est ventilé suivant la répartition constatée lors de l’année universitaire 2009-2010, soit :
 
@@ -8602,7 +8392,6 @@ Dans le prolongement de cette réforme, le projet de loi de finances pour 2011 p
 - échelon 0 (*) ……………………… 0 € - échelon 1 ……………………………….. 1 525 € - échelon 2……………………………….. 2 298 € - échelon 3……………………………….. 2 945 € - échelon 4……………………………….. 3 590 € - échelon 5……………………………….. 4 122 € - échelon 6……………………………….. 4 370 € (*) Exonération des droits d’inscription et de sécurité sociale En tenant compte du décalage de charges lié au chevauchement de l’année universitaire sur deux exercices budgétaires, la dépense prévisionnelle de bourses sur critères sociaux pour le 1er semestre 2011 (janvier à août 2011 - année universitaire 2010-2011) s’élève à 997,92 M€. Ce montant comprend également - la dépense au titre du 4ème terme de bourse pour les étudiants boursiers qui ne peuvent rentrer chez eux durant les vacances universitaires (par exemple, les boursiers ultramarins), estimée à 10,49 M€, - le coût du complément transport versé aux étudiants boursiers franciliens devant s’élever à 9,54 M€.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Pour l’année universitaire 2011-2012, la dépense prévisionnelle se base sur une hypothèse de stabilité des effectifs. Toutefois, pour le premier trimestre, soit de septembre à décembre 2011, il est tenu compte des dossiers de demandes de bourses dont l’instruction à l’issue de l’année civile n’est pas achevée pour des raisons techniques (dossiers incomplets, justificatifs non fournis par le demandeur ou en attente de production). En conséquence, les bourses correspondantes ne seront mises en paiement qu’au début du 2ème trimestre, soit sur l’exercice budgétaire suivant. Les hypothèses de mise en paiement pour le second semestre s’appuient donc sur un effectif de boursiers de 556 719 se ventilant comme suit :
 
@@ -8627,7 +8416,6 @@ Ce fonds, géré par le réseau des œuvres universitaires et scolaires, permet 
 - des aides ponctuelles en faveur des étudiants, qu’ils soient boursiers ou non, rencontrant momentanément de graves difficultés. Ces aides mobilisent un quart du fonds environ. Le montant maximal d’une aide ponctuelle est de 1.525 €;
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 225 -->
 
 - des aides annuelles accordées aux étudiants rencontrant des difficultés pérennes et dont la situation ne peut pour autant donner lieu à une bourse sur critères sociaux faute de remplir les conditions d’attribution. Ces aides mobilisent trois quarts du fonds. Le montant de l’aide annuelle correspond à l’un des échelons de bourses sur critères sociaux. Sur le premier semestre 2010, il ressort que 71 % des bénéficiaires de l’aide annuelle se concentrent sur les échelons 5 et 6. ACTION n° 02 : Aides indirectes
 
@@ -8653,7 +8441,6 @@ Ce fonds, géré par le réseau des œuvres universitaires et scolaires, permet 
 Dans le cadre de la subvention pour charges de service public versée par l’Etat au réseau des œuvres, 248,2 M€ en AE et CP sont destinés à financer les dépenses relatives à la gestion du logement et de la restauration universitaires, selon la répartition suivante. Les rémunérations des personnels : 154,1 M€ 128,0 M€ sont affectés aux dépenses de fonctionnement du réseau des œuvres et à la rémunération des personnels ouvriers des CROUS qui assurent le fonctionnement des résidences et des restaurants universitaires ; les rémunérations des personnels administratifs des CROUS mobilisent 26,1 M€. Le logement et la restauration étudiants : 91,6 M€ ; Le réseau est un des principaux acteurs en matière de politique de logement étudiant et intervient notamment dans la mise en œuvre du plan Anciaux en participant au financement des réhabilitations et en assurant le premier équipement des nouveaux logements. Parallèlement, le réseau poursuit ses actions de réhabilitation, de modernisation et de mise aux normes d’hygiène et de sécurité des restaurants universitaires à raison de deux grosses structures par an. 19,95 M€ sont consacrés à ces travaux. En 2011, seront prioritairement poursuivies les opérations en cours de réalisation. S’agissant du logement, sont prévues la réhabilitation de la résidence Roberval à Compiègne (200 places), la résidence Nodier à Besançon (99 places), la cité des Peupliers à Caen (114 places). Sont prévues les constructions suivantes : 200 places à la résidence ilot des Poiriers à Villetaneuse, 150 places à la résidence Saint-Nicolas au Havre, 200 places au village modulaire Plateau du Moulon…
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Par ailleurs, est prévue la réhabilitation du restaurant du Port à bateaux à Amiens et celle du restaurant Grand Bouloie à Besançon. Autres dépenses liées aux aides indirectes : 2,5 M€ ; Enfin, 2,5 M€ sont prévus pour l’informatique du réseau des œuvres universitaires et scolaires et pour la formation des personnels du CNOUS et des CROUS affectés aux achats de restauration et de logement.
 
@@ -8689,7 +8476,6 @@ Les crédits prévus au titre des transferts aux autres collectivités s‘élè
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 227 -->
 
 <!-- tableau id=p227-t156 pages=227 -->
 - **Titre** : EFFECTIFS
@@ -8721,7 +8507,6 @@ Les crédits prévus au titre des transferts aux autres collectivités s‘élè
 Les crédits de fonctionnement de cette action s’élèvent à 3,28 M€. 2,78 M€ en AE et en CP, sont destinés au paiement des cotisations URSSAF et aux rentes versées par l’État pour la réparation des accidents du travail survenus aux étudiants bénéficiant des dispositions du titre IV du Code de la sécurité sociale. Une part importante des dépenses concerne les cotisations URSSAF pour les stages effectués par les étudiants. Ceux-ci connaissent un fort développement dans la mesure où ils favorisent l’insertion professionnelle des jeunes. Ces stages sont obligatoirement intégrés à un cursus pédagogique comme le précise l'article 30 de la loi n°2009-1437 du 24 novembre 2009 relative à l'orientation et à la formation tout au long de la vie qui modifie l'article 9 de la loi n°2006-396 du 31 mars 2006 pour l'égalité des chances. Il existe deux taux de cotisation, dont le montant pour 2009-2010 s’établit à 5 € pour les étudiants des établissements d’enseignement technique et à 1 € pour les étudiants inscrits dans des établissements d’enseignement général. Le coefficient de revalorisation applicable aux rentes a été fixé à 1,009 au 1er avril 2010. 0,5 M€ est destiné au financement du dispositif des « cordées de la réussite ». Les actions mises en œuvre pour favoriser l’ouverture sociale des formations longues - formations universitaires, mais surtout des classes préparatoires aux grandes écoles et de grandes écoles, s’appuient sur le tutorat pour favoriser l’accompagnement des lycéens issus de milieux modestes vers l’enseignement supérieur. Ainsi, la labellisation accordée dans le cadre des cordées de la réussite, partenariats entre un ou plusieurs établissements d’enseignement supérieur, d’une part, des lycées à classes préparatoires et des lycées ou collèges, d’autre part, met l’accent sur les actions de tutorat assurées par des étudiants, sur la base du volontariat, au bénéfice de lycéens ou d’étudiants de CPGE. Dès novembre 2008, 100 cordées ont été labellisées sur l’ensemble du territoire, par le ministère de  l’enseignement supérieur et de la recherche et le secrétariat d’état à la politique de la ville. A la rentrée 2009, quarante-deux cordées supplémentaires se sont ajoutées au dispositif. Le nombre de cordées labellisées est porté à 250 en 2010 avec un objectif de 300 pour 2011. Ces cordées proposent des actions diversifiées incluant tutorat, accompagnement scolaire mais aussi culturel et, si possible, des solutions d’hébergement formant ainsi des réseaux de solidarité entre les divers niveaux d’enseignement.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -8738,7 +8523,6 @@ Les subventions pour charges de service public, d’un montant de 51,42 M€ en 
 - des aides au financement de dispositifs structurels et collectifs nécessaires à l’accompagnement des études : acquisition de matériel et de logiciels adaptés, mise en accessibilité de la documentation dans les bibliothèques, périphériques de travail…. En outre, une dotation de 19,4 M€ est destinée à financer les travaux immobiliers d’accessibilité dans les établissements d’enseignement supérieur ainsi que dans les restaurants et résidences universitaires des CROUS et de la Cité internationale universitaire de Paris (rampes d’accès, automatisation d’ouverture des portes, installation d’ascenseurs, pose d’appareils sanitaires adaptés…). 2,37 M€ sont destinés aux activités culturelles. Il s’agit des actions menées dans le domaine culturel par le réseau des œuvres universitaires et scolaires. Ce sont 28,5 ETPT qui sont affectés à la gestion des activités culturelles pour 2010.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 229 -->
 
 <!-- tableau id=p229-t189 pages=229 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8772,7 +8556,6 @@ Le montant des transferts aux autres collectivités de cette action s’élève 
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8793,7 +8576,6 @@ Cette action regroupe les crédits :
 - de fonctionnement du CNOUS (Observatoire de la vie étudiante (OVE) inclus) pour un montant de 11,2 M€
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 231 Vie étudiante 231 -->
 
 ## OPÉRATEURS
 
@@ -8826,7 +8608,6 @@ Cette action regroupe les crédits :
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2011 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8849,7 +8630,6 @@ Le réseau des œuvres, principal opérateur du programme « Vie Étudiante », 
 L’activité du réseau des œuvres universitaires et scolaires s’exerce principalement dans deux domaines : le logement et la restauration des étudiants. Le logement étudiant
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 231 Vie étudiante 233 -->
 
 Sans en être l’unique acteur, le réseau des œuvres universitaires est le principal opérateur de la mise en œuvre de la politique gouvernementale dans le domaine du logement étudiant. Le fonctionnement de l’activité hébergement est essentiellement financé par les ressources propres des CROUS.
 
@@ -8884,7 +8664,6 @@ En 2009, le taux de couverture des dépenses par les ressources propres a augmen
 #### La restauration universitaire
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2011 -->
 
 En 2009, le chiffre d’affaires de la restauration s’est élevé à 185,1M€, (+ 0,6% par rapport à l’exercice précédent). Cette légère hausse des recettes est liée à l’augmentation des tarifs et masque une baisse de l’activité due notamment aux mouvements de grève étudiante en début d’année. La moitié des CROUS voit leur chiffre d’affaires diminuer. Pour 2010, les prévisions ont été révisées sur la base d’une reprise de l’activité de 1%, l’objectif étant de retrouver le taux de fréquentation de 2008. Malgré tous les efforts déployés par les établissements, le taux de couverture des dépenses par les ressources propres baisse de 58,6% en 2008 à 57,3% en 2009 (personnels administratifs compris). La raison principale en est la baisse du nombre de repas servis mais également la forte augmentation des charges. En 2010, le taux de couverture (rémunérations des personnels administratifs incluses) devrait retrouver son niveau de 2008 en raison d’une part, d’une augmentation prévisible de la fréquentation - confirmée par les chiffres des quatre premiers mois de l’exercice -, d’autre part, d’une hausse des tarifs. De plus, de nouvelles actions seront menées dès la rentrée 2010 pour mener une politique d’achat plus performante en matière de denrées alimentaires. En ce qui concerne l’investissement de 2010, le réseau des œuvres, sans compter l’apport d’éventuels d’autres financeurs, consacrera 30 M€ à la rénovation des restaurants universitaires : 18 M€ provenant de la subvention pour charges de service public versée par l’État et 12 M€ des ressources propres. Si le logement et la restauration constituent ses missions principales, le réseau des œuvres intervient cependant de façon conséquente dans la gestion des bourses. Toutefois, il n’y a d’incidence financière directe dans les dépenses et ressources du réseau que, d’une part, pour la gestion des aides telles que :
 
@@ -8914,7 +8693,6 @@ En 2009, le chiffre d’affaires de la restauration s’est élevé à 185,1M€
 * Pour la LFI 2010, la baisse des crédits de l’action n°3 est due à la non prise en compte des 4,75 M€ prévus pour les travaux d’accessibilité dans les restaurants et les résidences universitaires des CROUS.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 231 Vie étudiante 235 -->
 
 ** NB : en 2010, en plus des subventions du MESR (programme 231) et du ministère chargé du Plan de relance (26,9M€ en AE et 16,7 M€ en CP), le réseau des œuvres universitaires a reçu 78,55M€ de subventions d’autres ministères (principalement Ministère de l’Education nationale, Ministère des Affaires étrangères, Ministère de la Culture et Ministère de l’Outre-mer)
 
@@ -8957,7 +8735,6 @@ En 2009, le chiffre d’affaires de la restauration s’est élevé à 185,1M€
 Le chiffre d’affaires prévu en 2010 s’élève, tous domaines confondus, à 594,76 M€ soit 83,6% de l’ensemble des ressources propres en soulignant que les activités d’hébergement et de restauration génèrent à elles seules 587,15 M€. Seules ces dernières ressources qui représentent les deux activités essentielles de production des CROUS sont analysées ci-après : L’hébergement, avec 377,59 M€ réalise 64,3% de ce chiffre d’affaires ; entre l’exécution 2009 et la prévision 2010, il augmente de 8,1%; ces recettes supplémentaires proviennent d’une part de l’extension du parc (161 500 places prévues en 2010 contre 158 520 en 2009) d’autre part, de l’augmentation modérée des tarifs (1,36% en moyenne). En 2009, le loyer moyen d’une chambre non rénovée de 9 m2 était de 138 € (82 € en loyer résiduel pour un étudiant boursier, aide au logement déduite) et de 220 € (107 euros en loyer résiduel pour un étudiant boursier, aide au logement déduite) pour une chambre rénovée de même surface. Pour un studio entre 16 et 22 m2, il faut compter, aides au logement non déduites, en moyenne 324 € dans une ville comme Tours et le loyer varie de 350 € à Paris à 190 € pour Nantes. Les loyers des logements conventionnés sont limités à la hausse de l’indice de référence des loyers (IRL), pour les logements non conventionnés, ils sont fixés par les établissements après avis de leur conseil d’administration. Les efforts de rénovation entrepris par les CROUS depuis plusieurs années ont permis de revaloriser les redevances et de bénéficier de recettes supplémentaires générées par l’allocation de logement social (ALS) perçue directement par les CROUS. Au titre de la restauration, les CROUS prévoient dans leur budget 2010 un chiffre d’affaires de 209,56 M€. Compte tenu de la hausse des tarifs et d’un effort de maîtrise des charges, le taux de couverture devrait s’établir à un niveau équivalent à celui de 2008 soit 58,6%. Les autres recettes de fonctionnement, d’un montant de 62,74 M€ sont en nette augmentation par rapport à 2009 (12,19M€). Cette hausse est due à l’intégration des opérations d’ordre (produits issus de la neutralisation des amortissements, quote-part des subventions d’investissement virée au résultat de l’exercice, reprises sur provisions) pour un montant de 51,52M€. Le solde (11,22 M€) provient des revenus procurés par des locations, des commissions versées par les pays étrangers pour l’accueil de leurs boursiers, des placements de trésorerie et des intérêts de fonds placés en comptes de dépôt. Ces deux derniers postes sont en nette régression par rapport à 2009 compte tenu de la baisse des fonds placés et de la chute des taux d’intérêt.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2011 -->
 
 #### LES RESSOURCES « AFFECTEES » : 39,65 M€
 
@@ -8984,7 +8761,6 @@ Elles proviennent essentiellement d’une part, du ministère de l’enseignemen
 - le ministère de l’Éducation nationale pour les étudiants en master suivant une formation permettant de se préparer aux concours de recrutement de l’enseignement : 25,2 M€
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 231 Vie étudiante 237 -->
 
 - le ministère des Affaires étrangères pour l’accueil des étudiants étrangers, boursiers du gouvernement français (BGF) : 34,12 M€ ;
 
@@ -9015,7 +8791,6 @@ Les subventions allouées par l’État concernent le financement des dépenses 
 Parmi les recettes propres d’investissement, il faut noter l’augmentation des emprunts contractés par les CROUS (20,74 M€ en 2010 contre 13,47 M€ en 2009) et la comptabilisation pour 31,6 M€ des dépôts de garantie versés par les étudiants à l’occasion de la signature de leur bail, ces dépôts n’étaient pas constatés en recettes jusqu’à présent.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2011 -->
 
 #### LES AUTRES SUBVENTIONS ET DOTATIONS : 22,45 M€
 
@@ -9053,7 +8828,6 @@ Ces dépenses concernent toutes les rémunérations, salaires et cotisations des
 - les traitements (66,8 M€) dont 4,7 M€ au titre de la part ouvrière des pensions civiles, - les indemnités (11,6 M€) - les autres charges sociales (19,4M€) - les charges pension civile part patronale, RAF et IRCANTEC (38,8 M€)
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 231 Vie étudiante 239 -->
 
 - les autres charges de personnels (0,8M€) Les personnels administratifs sont répartis dans les différentes actions en fonction de leur relation avec la finalité des actions auxquelles ils contribuent. Les personnels du CNOUS sont rémunérés sur l’action 4; la masse salariale des fonctionnaires affectés dans les CROUS se répartit à concurrence de 13,77% pour l’action 1, 22,67% pour l’action 2, 0,68% pour l’action 3 et 62,88% pour l’action 4. Il faut souligner qu’en raison de la centralisation des paiements des pensions civiles par le CNOUS, les crédits relatifs à ces cotisations et contributions sont affectés en totalité sur l’action 4. Les personnels ouvriers (9 990 ETP en 2010) concourent aux activités d’hébergement et de restauration. Ils sont en conséquence presque tous regroupés dans l’action 2 (278,6 M€). Quelques personnels ouvriers exercent des fonctions administratives, culturelles, informatiques et d’accueil ; ils sont alors regroupés dans les actions correspondant à leur activité, essentiellement l’action 4 (6,5 M€). La masse salariale des personnels ouvriers financée à 80 % sur les budgets des établissements, s’élève à 115,5M€ pour l’activité « hébergement » et à 163,1 M€ pour la « restauration ». Elle se répartit de la façon suivante :
 
@@ -9070,7 +8844,6 @@ Le réseau des Œuvres Universitaires assure la gestion et le versement :
 Elles comprennent principalement l’hébergement et la restauration. Les dépenses d’hébergement prévues au budget 2010 des CROUS s’élèvent à 288,53 M€ ; elles incluent les charges d’amortissement sur ressources propres (36,7 M€) et les constitutions de provisions (14,26 M€).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2011 -->
 
 Les principaux postes de dépenses de fonctionnement sont :
 
@@ -9099,7 +8872,6 @@ Outre les frais de fonctionnement du CNOUS (OVE compris) et des services centrau
 - soit au titre du passeport mobilité (7,3 M€), - soit au titre de son activité internationale pour les étudiants étrangers, boursiers du gouvernement français pris en charge par le Ministère des Affaires étrangères (34,1 M€), et pour les étudiants étrangers, boursiers de leur gouvernement avec lesquels le CNOUS passe des conventions (38,9 M€). Le coût de la gestion d’un boursier revient au CNOUS à 46 €, toutes charges comprises.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 231 Vie étudiante 241 -->
 
 Elle inclut en 2010 les charges d’amortissement pour un montant de 9 M€.
 
@@ -9134,7 +8906,6 @@ Hormis quelques prêts au personnel administratif, les investissements de l’ac
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Vie étudiante Programme n° 231 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p242-t163 pages=242 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9152,7 +8923,6 @@ Hormis quelques prêts au personnel administratif, les investissements de l’ac
 (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 231 Vie étudiante 243 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9235,7 +9005,6 @@ L’ÉDUCATION NATIONALE
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Vie étudiante Programme n° 231 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p244-t126 pages=244 -->
 |  |  |
@@ -9273,7 +9042,6 @@ Afin de reconstituer la dépense prévisionnelle complète du programme 231 « V
 # PROGRAMME 172
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 247 -->
 
 #### PROGRAMME 172
 
@@ -9294,7 +9062,6 @@ Afin de reconstituer la dépense prévisionnelle complète du programme 231 « V
 <!-- /sommaire -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9317,7 +9084,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 - enfin, le programme retrace les moyens de pilotage du système français de recherche et d’innovation ainsi que les dispositifs ministériels. L’ensemble de ces éléments confère donc au programme un rôle stratégique pour la recherche française. Ainsi s’explique le caractère transversal des objectifs qui lui sont assignés. Le premier des objectifs pour la recherche française doit rester celui de l’excellence scientifique dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement à travers les publications. Si le développement de la recherche dans les grands pays émergents, comme la Chine, rendra difficile pour la France, comme pour les autres pays industrialisés, le maintien de sa part relative dans les revues de référence internationale, l’amélioration de la reconnaissance scientifique des travaux de nos chercheurs, mesurée par les citations à deux ans qu’obtiennent leurs publications, et le maintien de notre position par rapport aux autres pays industrialisés comparables (Allemagne, Royaume-Uni) demeurent des objectifs du programme. Le second critère de la performance de notre recherche réside dans sa capacité à se mobiliser sur les nouveaux enjeux de la recherche, et notamment sur les priorités définies dans le cadre de la stratégie nationale de recherche et d’innovation. Cette mobilisation vers des projets novateurs et dans les champs prioritaires de la SNRI est révélatrice de la réactivité du système et demeure un objectif transversal pour le programme. L’excellence et la réactivité qui porteront témoignage de la vitalité de notre recherche ne sont pas des objectifs à viser seulement pour eux-mêmes dans la perspective du progrès des connaissances fondamentales : ils doivent être également poursuivis dans la perspective de la construction d’une économie de la connaissance, où la recherche est au service des enjeux de la société, de la croissance de l’emploi et de la richesse nationale. Aussi la contribution de la recherche à l’amélioration de la valorisation et au soutien à l’innovation dans les entreprises est-elle un autre objectif fondamental du programme, qu’il s’agisse de l’atteindre par la valorisation et le transfert des résultats de la recherche des laboratoires publics, ou par l’accroissement de l’innovation dans les entreprises. Cette volonté de contribution à la compétitivité et à la croissance est le fil conducteur des « Investissements d’avenir » dont devraient bénéficier les opérateurs du programme. Enfin, dernier objectif transversal du programme qu’il convient de mentionner, le développement de la recherche nationale doit s’inscrire résolument dans l’Espace européen de la recherche, que la France a contribué à relancer dans le cadre de sa présidence européenne en 2008. Il importe que se confirme dans le cadre du 7ème programme cadre de recherche et développement (PCRD) lancé en 2007, l’implication des équipes françaises dans les programmes cadres de l’Union, dont témoignent leurs bons résultats aux appels à projets européens sur la période récente. Par ailleurs les opérateurs de ce programme participent à l’effort de modernisation de l’État et de ses opérateurs mené dans le cadre de la révision générale des politiques publiques. La rationalisation de la programmation et la tarification des TGIR, l’optimisation des fonctions supports et la simplification de la gestion des unités mixtes de recherche avec les universités, la dynamisation de la gestion des carrières sont parmi les principaux axes de cette modernisation. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires PROJET ANNUEL DE PERFORMANCES Programme n° 172 249 -->
 
 <!-- tableau id=p249-t362 pages=249 -->
 |  |  |
@@ -9345,7 +9111,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9372,7 +9137,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 251 -->
 
 <!-- tableau id=p251-t254 pages=251 -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -9395,7 +9159,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9420,7 +9183,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 253 -->
 
 <!-- tableau id=p253-t254 pages=253 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -9443,7 +9205,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p254-t237 pages=254 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9461,7 +9222,6 @@ Le programme joue un rôle central au regard des enjeux de la politique national
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 255 -->
 
 #### DÉPENSES FISCALES5
 
@@ -9490,7 +9250,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p256-t137 pages=256 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -9519,7 +9278,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 257 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9570,7 +9328,6 @@ Action n°13 (5,58%)
 Action n°14 (9,72%)
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -9593,7 +9350,6 @@ La première finalité du programme est d’œuvrer au pilotage du système fran
 - de développer le système d’information de la mission interministérielle. Le programme est mis en œuvre sur ce volet par les directions d’administration centrale compétentes et par les acteurs institutionnels associés. La seconde finalité du programme est le développement de recherches scientifiques et technologiques de niveau mondial qui couvrent l’ensemble des champs du savoir en vue de produire des connaissances pouvant déboucher sur de nouvelles applications technologiques. Les évolutions rapides des disciplines, une compétition internationale élargie avec notamment la montée en puissance de pays émergents comme la Chine et l’Inde et la circulation croissante des chercheurs exigent une adaptation vigoureuse du système français de recherche et d’innovation pour répondre à ces défis. Sur ce volet, le programme est mis en œuvre par des établissements publics de recherche (CNRS, CEA civil, INSERM, INRIA, INED), des fondations (Instituts Pasteur Lille, Paris et Institut Curie) et des groupements d’intérêt public (Institut Paul Émile Victor – IPEV, Génopole, Agence nationale de la recherche sur le SIDA – ANRS) dont les ressources proviennent principalement d’une subvention pour charges de service public qui leur est allouée par l’État. Le programme finance également les moyens destinés aux très grandes infrastructures de recherche (TGIR) et les contributions de la France aux organisations de recherche internationales comme le Centre européen de recherche nucléaire (CERN). Outre l’excellence scientifique, l’ensemble des acteurs institutionnels du programme poursuit le but commun de faire évoluer la lisibilité et l’attractivité du dispositif de recherche français, dans un cadre européen d’abord, mais plus généralement au niveau mondial, en favorisant les partenariats avec la recherche universitaire et les autres établissements de recherche plus finalisés. Le pilotage des opérateurs sur les objectifs stratégiques du programme est assuré dans le cadre des contrats quadriennaux conclus entre l’État et les établissements du programme.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 259 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -9622,7 +9378,6 @@ ACTION n° 13 : Grandes infrastructures de recherche
 ACTION n° 14 : Moyens généraux et d’appui à la recherche
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -9637,7 +9392,6 @@ L’administration centrale du ministère chargé de la recherche élabore la po
 L’ouverture internationale dans le domaine de la recherche, le développement de partenariats scientifiques et la mise en place progressive d’un « Espace européen de la recherche » (EER) sont des enjeux essentiels qui exigent une politique ambitieuse. La construction de l’EER est une dimension structurante de l’évolution du dispositif national de recherche. Elle se réalise notamment à travers la mise en œuvre des programmes cadres de l’UE. Le lancement du 7e PCRD a été l’occasion du renforcement, sous l’égide du ministère, du réseau des points de contact nationaux (PCN) sur les différents programmes prévus, afin notamment de favoriser la participation des équipes françaises. La politique internationale en matière de recherche et de technologie du ministère se développe selon un axe de coopération géographique et un axe de priorités thématiques qui correspond aux grands enjeux de la recherche mondiale. La coopération géographique vise à créer et renforcer des réseaux d’excellence et s’adresse en particulier à l’ensemble des pays ayant un niveau de recherche comparable (UE, OCDE). L’accent est mis également sur une coopération accrue avec les pays émergents qui seront les grands partenaires de demain (Brésil, Mexique, Afrique du Sud) et avec les pôles d’excellence déjà actifs en Chine et en Inde. Pour la mise en œuvre de ses missions générales à travers des actions spécifiques, le ministère finance divers dispositifs ciblés décrits ci-après.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 261 -->
 
 #### Conventions industrielles de formation par la recherche (CIFRE)
 
@@ -9660,7 +9414,6 @@ Le ministère entend développer les réseaux implantés sur le territoire regro
 Au total, entre 2000 et 2009 ces incubateurs ont accompagné 2 611 projets d’entreprise ayant abouti à fin 2009 à 1.611 créations d’entreprise.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 Fin 2008, 84% des entreprises (soit 1.059 sur les 1 204 créées entre 2000 et 2008) étaient toujours en activité, totalisant environ 5.000 emplois en équivalent temps plein, soit un effectif moyen d’environ 5 emplois par entreprise. Un audit en 2009 a permis de vérifier l’évolution du fonctionnement des incubateurs et d’établir un panorama de l’incubation en France. Les incubateurs sont financés à hauteur de 7 M€/an par le ministère chargé de la recherche, soit 35% de leur besoin en financement complété, notamment, par les régions (23%) et l’Union européenne (FSE ou FEDER) qui contribue pour 14,5%. La valorisation et le transfert de technologie
 
@@ -9673,7 +9426,6 @@ Le soutien à l’innovation suppose également que les entreprises, particuliè
 Le financement de la recherche sur projets permet de favoriser l'excellence scientifique, en apportant un soutien particulier aux meilleures équipes et aux projets les plus innovants et les plus ambitieux. Mécanisme très répandu dans de nombreux pays étrangers et facteur de dynamisme pour explorer les frontières de la science, ce mode de financement s’adapte tant à la recherche fondamentale qu'à la recherche finalisée, qu'elle soit conduite dans la sphère publique ou en partenariat public-privé. Ce financement a bénéficié d’une remarquable évolution au cours de ces 10 dernières années au moins pour ce qui concerne la part publique de ces financements, tant au niveau national qu’à celui de l’Union européenne. Un saut quantitatif a été franchi avec la création en 2005 de l’Agence nationale de la recherche (ANR), qui a bénéficié depuis de moyens significatifs. L’ANR oriente son action vers les établissements publics de recherche et les entreprises, en France comme à l’étranger, dans le cadre d’une double mission : produire de nouvelles connaissances en cohérence avec les priorités nationales définies en matière de recherche et favoriser les interactions entre laboratoires publics et laboratoires d'entreprise en développant les partenariats.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 263 -->
 
 Dans ce contexte, son budget d’intervention finance deux grandes catégories d’opérations :
 
@@ -9692,7 +9444,6 @@ Dans ce contexte, son budget d’intervention finance deux grandes catégories d
 Face aux perspectives ouvertes par le décryptage des génomes et à l’enjeu majeur que constitue l’impact prévisible des changements à l’échelon mondial sur les espèces vivantes, la priorité en sciences de la vie est la mise en œuvre d’une biologie des systèmes intégrés permettant de mieux comprendre le fonctionnement unitaire du vivant. Elle implique une approche fonctionnelle, littéralement physiologique, avec, en particulier, l’étude des mécanismes d’intégration à toutes les échelles du vivant, depuis la molécule jusqu’à l’écosystème complexe.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 Les recherches scientifiques en sciences de la vie constituent aussi un facteur essentiel du développement d’applications dans les domaines des biotechnologies, du biomédical et de la santé et de leurs interfaces avec la recherche clinique et le monde hospitalier. Les modalités d’action sont centrées sur le développement d’une approche pluridisciplinaire des objets de recherche, sur les partenariats scientifiques, en particulier avec la recherche universitaire, et sur l’ouverture vers la valorisation médicale et industrielle. Les opérateurs principaux de cette action sont le CNRS, l’INSERM, les Instituts Pasteur et Curie ainsi que les centres anticancéreux et les différents groupements d’intérêt public de recherches en génomique ou sur le SIDA et les hépatites virales (ANRS). Cette action prend aussi en compte les recherches du CEA en sciences de la vie qui font appel aux mêmes techniques d’intégration à toutes les échelles du vivant et utilisent les spécificités des technologies nucléaires (marquage isotopique et imagerie par RMN ou TEP…). Il s’agit des programmes « technologies nucléaires pour la santé et les biotechnologies » et « radiobiologie-toxicologie nucléaire ». Cette action inclut enfin les contributions de la France aux organisations scientifiques internationales du domaine : Centre européen de biologie moléculaire (CEBM), Laboratoire européen de biologie moléculaire (LEBM), Centre international de recherche sur le cancer (CIRC). Le recours aux Très Grandes Infrastructures de Recherche et à la mise en place de réseaux nationaux et internationaux est appelé à se développer. ACTION n° 06 Recherches scientifiques et technologiques en mathématiques, sciences et techniques de l’information et de la communication, micro et nanotechnologies
 
@@ -9705,7 +9456,6 @@ Cette action concerne les recherches scientifiques et technologiques en mathéma
 Cette action concerne la recherche scientifique et technologique en physique, chimie et sciences pour l’ingénieur et se réalise en liaison avec la recherche universitaire dans les mêmes domaines. Elle a pour but tout autant le développement des connaissances sur les lois fondamentales dans les sciences de la matière que leur application dans le domaine de l’ingénierie des nouveaux matériaux et des interfaces avec la biologie. Elle prépare les ruptures technologiques de demain. Elle a également pour vocation d’irriguer les autres domaines scientifiques par la mise en œuvre de nouveaux concepts et par la mise au point d’une instrumentation de plus en plus élaborée. L’opérateur principal de cette action est le CNRS. Ces recherches sont également conduites dans les laboratoires du CEA (DSM et DRT) et les écoles d’ingénieurs. Cette action privilégie le développement des partenariats avec le milieu industriel, dans un souci d’innovation et de valorisation de résultats de la recherche. ACTION n° 08 Recherches scientifiques et technologiques en physique nucléaire et des hautes énergies
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 265 -->
 
 6,6 %
 
@@ -9716,7 +9466,6 @@ Cette action concerne les programmes de physique nucléaire et des hautes énerg
 Cette action concerne les programmes de recherche de géochimie, géophysique, astronomie, astrophysique et les recherches fondamentales sur les problèmes environnementaux. De manière croissante, les différentes disciplines coopèrent pour comprendre le fonctionnement d’écosystèmes à partir des problématiques transversales du développement durable liées à l’évolution climatique, aux risques naturels, à la dynamique de la biosphère continentale, à la biodiversité, à l’hydrologie et aux phénomènes de pollution générés par une pression anthropique de plus en plus forte. Il s’agit plus globalement de comprendre et de modéliser le fonctionnement du système « Terre », du centre de la planète jusqu’au comportement de l’écorce terrestre. En sciences de l’univers, les enjeux des prochaines décennies sont de répondre aux grandes questions sur la nature de la matière noire et de l’énergie noire, de décrire la formation et l’évolution des premières étoiles, galaxies et trous noirs et de caractériser les exoplanètes, ouvrant ainsi la voie à de futures recherches en exobiologie. Les principaux opérateurs du programme sont le CNRS (avec en son sein l’Institut national des sciences de l’Univers - INSU) et l’Institut polaire Paul-Emile Victor (IPEV), spécialisé dans la mise en œuvre des activités de recherche sur le continent Antarctique et l’Océan arctique. Le CEA est également bénéficiaire de cette action de par ses recherches fondamentales sur l’énergie relatives au climat et à l’astrophysique. Cette action inclut également les contributions françaises aux projets scientifiques internationaux dans le domaine de l’astronomie, principalement liés à l’instrumentation comme l’Observatoire européen austral (European Southern Observatory - ESO). Elle a largement recours aux Très Grandes Infrastructures de Recherche pour toutes les observations : Astronomie, Astrophysique, Océanographie, Ecologie et Biodiversité. La TGIR « Flotte océanographique » est en cours de réorganisation. ACTION n° 10 Recherches scientifiques en sciences de l’homme et de la société
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 6,1 %
 
@@ -9727,7 +9476,6 @@ Les sciences humaines et sociales (SHS) sont indispensables pour comprendre les 
 Parce que les problèmes et les nouvelles connaissances apparaissent le plus souvent aux interfaces entre disciplines étant donné la nature de plus en plus complexe des objets scientifiques, il n’existe plus de continent disciplinaire de la science qui soit isolé des autres. Tous les secteurs de la science ont besoin des connaissances et des méthodes produites par les autres disciplines pour progresser dans leur propre domaine. La dynamique interdisciplinaire est donc une des grandes caractéristiques de la science du XXIème siècle, qui reste cependant profondément structurée sur son socle disciplinaire. La définition d’objectifs ambitieux accompagnée de politiques incitatives adaptées est nécessaire afin de polariser l’activité des communautés scientifiques distinctes sur des sujets communs et pour leur offrir un cadre de travail correspondant à une approche pluridisciplinaire qui est souvent la source de grandes applications technologiques innovantes. On observe aujourd’hui que la réponse aux grands défis sociétaux s’accompagne nécessairement par une capacité à décloisonner les champs disciplinaires. Cela est tout particulièrement vrai pour les sciences de la vie, l’environnement et l’ingénierie. Dans les domaines de l’énergie et du nucléaire, cette action comprend notamment les moyens du CEA consacrés à l’enseignement et à la formation via l’INSTN (Institut national des sciences et techniques nucléaires) et à la diffusion de la culture scientifique et technique. Elle fait également l’objet d’une attention particulière dans le contrat d’objectifs du CNRS, signé à l’automne 2009 ; une part significative des moyens distribués par les Instituts du CNRS devra être orientée vers des actions pluridisciplinaires.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 172 Recherches scientifiques et technologiques pluridisciplinaires 267 -->
 
 #### ACTION n° 12 Diffusion, valorisation et transfert des connaissances et des technologies
 
@@ -9744,7 +9492,6 @@ Les liens entre la science et la technologie tendent à se renforcer dans la rec
 Cette action concerne les moyens particuliers que les opérateurs de recherche doivent mettre en œuvre pour gérer et pour administrer le processus de production des connaissances et des technologies à tous les niveaux d’échelle des institutions. Ils viennent en appui à l’activité de recherche pour fortifier son efficacité et sa performance, sans se confondre avec elle. Cette action représente les coûts indirects qui ne sont pas a priori imputables à un domaine particulier.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9767,7 +9514,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 269 -->
 
 Précisions méthodologiques
 
@@ -9788,7 +9534,6 @@ Précisions méthodologiques
 Mode de calcul : l'impact immédiat des opérateurs du programme se calcule en divisant la « part mondiale de citations à deux ans des publications de référence internationale des opérateurs du programme » par « la part mondiale de publications de référence internationale des opérateurs du programme ». Ce calcul est en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. Les valeurs de réalisation 2008 et 2009 en tiennent compte ainsi que la valeur fixée pour la cible 2013. Sources des données : Thomson Reuters, indicateurs OST Observations méthodologiques : cet indicateur permet de mesurer l’influence internationale des publications des opérateurs du programme. Les citations qui sont faites aux publications de ces opérateurs par d'autres publications sont en effet considérées comme une indication fiable de l'intérêt qu'ont eu les publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l' « utilité scientifique », au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. En effet la mesure d’une part de la production (cf. l'indicateur précédent) doit être complétée par un indicateur d'impact de la qualité de cette production, sauf à induire une dérive productiviste de la part des chercheurs. NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important. Limites et biais connus : toutes les citations n'ont pas la même valeur. Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps. Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France métropolitaine sont pris en compte. La base de données bibliographiques utilisée recense les publications parues dans une sélection de journaux scientifiques d'audience internationale. Le calcul est limité pour l'instant aux sciences de la matière et de la vie, incluant les mathématiques. Pour pallier les problèmes du mauvais adressage des articles dans la base, chacun des établissements du programme identifie chacune de ses publications dans une base de données maintenue par l’OST. Une fois ce repérage terminé, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer l'ensemble des publications du méta-établissement constitué par l'ensemble des opérateurs du programme. La mesure de la part de la production scientifique des établissements du programme dans les disciplines relevant du domaine des sciences humaines et sociales (SHS) nécessite un travail structurel. En effet, l’absence à ce jour d’univers de référence international comparable à celui qui existe pour les sciences de la matière et de la vie ne permet pas de renseigner dans l’immédiat un indicateur de performance global. La fondation européenne de la science (ESF), à l’initiative de la France, a lancé un plan d’action pour la création d’une base de données européenne des SHS, sur lequel l'OST s'appuiera pour proposer des indicateurs complémentaires. Disponibilité : il convient de noter que la mesure de cet indicateur impose un délai de deux années supplémentaires par rapport au précédent (indicateur de production). D'une manière générale la mesure d'un impact, quel qu'il soit, nécessite un délai minimal d'observation. Ici, par construction (citations recueillies à 2 ans), la valeur définitive de l'indicateur n'est disponible pour l'année n qu'au RAP de l'année n+2.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 1.3 : Efficience de la production scientifique : indice de coût d’une publication à bonne visibilité internationale
 
@@ -9811,7 +9556,6 @@ Par construction (citations recueillies à 2 ans), la valeur de l’indicateur n
 Accroître le dynamisme des équipes de recherche est un objectif essentiel dans un univers où la compétition internationale est un facteur déterminant de la qualité de la production scientifique, et où la recherche conduite par les laboratoires publics doit faire montre d’une réactivité accrue par rapport aux priorités de la stratégie nationale. Un indicateur permet d’apprécier le dynamisme des laboratoires des organismes de recherche : il s’agit du rapport entre le financement sur projets et le financement récurrent (indicateur 2.1), qui fournit une indication significative du rôle moteur que joue désormais le mécanisme des appels à projets dans l’évolution des recherches. Etape majeure de la réforme de l’architecture du système français de recherche et d’innovation, la stratégie nationale de recherche et d’innovation (SNRI) vise à augmenter la lisibilité de la politique scientifique française, façonner un environnement favorable à la créativité et l’innovation, mobiliser le potentiel humain, considérer l’espace européen de la recherche comme le cadre naturel d’action. Elle entend fournir à tous un outil stratégique pour orienter leurs choix et leurs pratiques face aux grands enjeux sociétaux et économiques.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 271 -->
 
 La stratégie nationale de recherche et d’innovation fixe un cadre de référence des priorités de recherche pour les quatre prochaines années. Deux nouveaux indicateurs entendent mesurer son impact, d’une part en termes de bibliographie (indicateur 2.2) et d’autre part, dans l’orientation même des projets de recherche (indicateur 2.3) retenus au titre du programme blanc (non thématique, dédié aux projets évalués sur les seuls critères d’originalité et d’excellence) de l’Agence nationale de la recherche.
 
@@ -9835,7 +9579,6 @@ Précisions méthodologiques
 Mode de calcul : l’indicateur présente deux évaluations du rapport entre le « financement sur projets » au numérateur et le « financement récurrent » au dénominateur, ratio à ne pas confondre avec la part du financement sur projet dans le financement total des laboratoires. Au numérateur sont additionnées les tranches annuelles de crédits de paiement versés à l’établissement par l’ANR (hors préciput, et hors, le cas échéant, frais de gestion des structures supports et hors, le cas échéant, crédits redistribués à d’autres organismes) ou par l’UE dans le cadre du PCRD. Deux dénominateurs sont envisagés. Le premier est limité au périmètre des dotations de fonctionnement des laboratoires, dites de base, financées sur subvention pour charge de service public (SCSP, agrégat 1 du cadre budgétaire des EPST) hors crédits de programmation interne des opérateurs, hors crédits destinés aux équipements exceptionnels, hors dotations à répartir et hors, le cas échéant, crédits redistribués à d’autres organismes partenaires. Le second reprend les chiffres précédents majorés des crédits de personnel des laboratoires (titulaires et non titulaires) financés en tout ou partie sur SCSP (retraités des hausses de cotisation aux pensions civiles). Source des données : comptes financiers et budgets des EPST des programmes 172 et 187. Observations méthodologiques : cet indicateur a été construit en lien avec l’objectif politique du développement de la recherche sur projets porté notamment par la loi de programme de 2006 qui crée l’ANR. Cet objectif concerne au premier chef les EPST dont la subvention récurrente a vocation à couvrir l’ensemble des besoins de leur activité. Ce n’est pas le cas des EPIC dont la dotation annuelle ne couvre que partiellement ces besoins et qui doivent donc structurellement pour équilibrer leurs budgets, obtenir des financements complémentaires sur ressources propres. Aussi a-t-on opté pour un champ d’observation circonscrit aux EPST des deux programmes 172 et 187. Les unités de recherche de ces établissements se voient allouer chaque année en début d’exercice un volume de crédits de fonctionnement et d’équipement prélevés sur la SCSP de l’organisme et destinés à couvrir les besoins courants de leur activité de recherche : c’est cette enveloppe qui constitue ce qu’on appelle communément la « dotation de base » ou le « financement récurrent » des laboratoires. Elle est identifiable dans le budget primitif des EPST comme indiqué ci-dessus dans les modalités de calcul de l’indicateur. Ce « financement récurrent » est susceptible d’être complété par un financement sur projets de l’ANR et du PCRD. Le premier ratio tend donc à mesurer les équilibres entre dotation récurrente et financement sur projet du point de vue des laboratoires, qui ne gèrent pas directement les dépenses de personnel sur subvention et ne peuvent arbitrer directement entre dépense de personnel et dépense de fonctionnement sur ces crédits. Le second ratio mesure cet équilibre du point de vue de l’opérateur qui maîtrise l’ensemble de ses dépenses de personnel. A cet égard, il faut noter que le second ratio est susceptible de varier de manière non significative en fonction des évolutions exogènes de ces rémunérations liées notamment à celles de la fonction publique en général NB : par construction, la donnée du numérateur étant peu volatile, l’indicateur est très élastique aux variations des financements en provenance de bailleurs de fonds externes (UE, ANR). On doit souligner à cet égard que le financement sur projets via l’ANR atteint un palier en 2008 et que le financement UE baisse en 2007, année de transition entre 6ème et 7ème PCRD. On peut donc considérer que l’année 2008 est une bonne référence pour l’indicateur.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 2.2 : Part des publications des opérateurs de la mission relevant des thématiques prioritaires définies par la Stratégie nationale de recherche et d’innovation (SNRI)
 
@@ -9874,7 +9617,6 @@ Mode de calcul : nombre de projets relevant des thématiques SNRI / nombre de pr
 Les organismes de recherche du programme construisent un socle de production de connaissances qui doit être un réservoir d’innovation irriguant notre économie. La culture de la valorisation et du transfert des savoirs et des technologies doit se renforcer au sein de la recherche publique pour raccourcir le cycle de l’innovation. L’indicateur 3.1 mesure le développement de cette culture de la valorisation chez les opérateurs du programme : il permet une appréciation qualitative de la pertinence des brevets déposés en fonction des redevances qu’ils génèrent. Il faut souligner que la valeur de cet indicateur subira à partir de 2011 une baisse sensible liée à la fin de validité de droit de brevets qui assuraient la majorité de revenus de licences du CNRS ces dernières années (Taxotère). De nouveaux brevets à très fort potentiel sont déjà identifiés dans le domaine médical notamment, et devraient pouvoir compenser cet effet autour de 2015, ceci dépendant de la mise sur le marché des produits correspondants. L’indicateur 3.2 complète cette approche mesurant financièrement l’intensité du transfert des laboratoires de recherche vers les entreprises.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 273 -->
 
 Les entreprises de leur côté sont incitées symétriquement à se mobiliser dans le développement de l’innovation. Le principal instrument d’incitation à la recherche en entreprise est le crédit d’impôt recherche, dépense fiscale rattachée au programme 172 : son effet de levier financier est mesuré par l’indicateur 3.3.
 
@@ -9909,7 +9651,6 @@ Précisions méthodologiques
 Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalisée (ou la prévision de recette, selon le cas) du fait de contrats de recherche passés avec une entreprise française ou étrangère, publique ou privée par la recette nette totale réalisée (ou la prévision de recette, selon le cas). Source des données : comptes financiers et budget des opérateurs. Observations méthodologiques : La variation de l’indicateur peut résulter non seulement de la variation de la recette de contrats de recherche passés avec des entreprises (au numérateur) mais aussi de celles des autres recettes avec lesquelles elle est cumulée au dénominateur. Les ressources des contrats prises en compte sont celles en provenance du tiers, à l’exclusion de toute subvention publique obtenue sur justification dudit contrat de recherche conclu avec l’entreprise, même si ladite subvention publique transite par le tiers industriel. Toutes les formes juridiques d’entreprises sont prises en compte, y compris les entreprises dont l’Etat est actionnaire majoritaire ; les contrats passés avec des organisations fédérant des entreprises sont aussi pris en compte dès lors qu’elles agissent pour le compte de leurs mandants, et que ce sont ces derniers qui sont les bénéficiaires réels des résultats de la recherche. L’évolution de cet indicateur permet ainsi de qualifier globalement l’efficacité du lien recherche entre sphère économique et recherche publique, par la capacité de la recherche publique à mobiliser des ressources privées pour son financement.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 3.3 : Dépenses de R&D privée supplémentaires par euro de crédit d’impôt recherche
 
@@ -9934,7 +9675,6 @@ L'Espace européen de la recherche (EER), conçu au sens large, regroupe des pol
 - patrimoine, culture, changement climatique et sécurité. Six thèmes supplémentaires ont été identifiés par le Groupe de Haut Niveau pour la Programmation Conjointe (GPC) en vue d’un lancement ultérieur.
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 275 -->
 
 En parallèle, une évaluation à mi-parcours du 7ème PCRD est attendue pour l’automne 2010. Elle marquera le lancement de la réflexion sur le prochain programme. La simplification administrative en est déjà un des enjeux majeurs qui a donné lieu à de premiers échanges entre la Commission, le Conseil et le Parlement européen. La France a joué un rôle précurseur dans ce débat et a présenté, dès le début de l’année 2010, une contribution contenant cinquante propositions pour améliorer la gestion d’un programme dont les acteurs français risquent de se désengager au profit des instruments nationaux. Trois indicateurs permettent de mesurer l’intensité de l’engagement des laboratoires français dans la construction de l’EER. Les deux premiers concernent les seuls opérateurs du programme. La participation aux projets sélectionnés par le programme-cadre européen pour la recherche et le développement (indicateur 4.1.1) traduit simplement l’existence de collaborations européennes pour la réalisation de projets de recherche de qualité et l’intérêt des équipes à candidater à ces appels d’offre. Mais la coordination de ces projets sélectionnés (indicateur 4.1.2) marque une prééminence dans la conception et la conduite du projet. Quant aux publications écrites en collaboration (indicateur 4.2), elles marquent la capacité à construire des synergies scientifiques de qualité. Le troisième indicateur élargit l’observation au-delà des opérateurs du programme à l’ensemble des équipes françaises : la part de financement du PCRD attribuée à des équipes françaises mesure de façon synthétique et intégratrice la position de la France dans les programmes européens par comparaison avec les autres pays membres.
 
@@ -9956,7 +9696,6 @@ Précisions méthodologiques
 Mode de calcul : Taux de participation : on observe ici les participations d’équipes françaises dans les projets sélectionnés et financés par le PCRD. Le taux de participation est calculé en divisant le nombre d’équipes affiliées aux opérateurs du programme qui participent aux projets sélectionnés par le nombre total d’équipes de tous pays participant à ces projets. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD considéré, y compris les actions Marie Curie, People et Ideas. Taux de coordination : on observe ici le nombre de projets sélectionnés et financés par le PCRD coordonnés par une équipe française affiliée à l’un des opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par une équipe affiliée aux opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD considéré, y compris les actions Marie Curie, People et Ideas. Le périmètre des programmes a été élargi à ces dernières dans un souci d’exhaustivité et de transparence. Ce changement se traduit par une évolution significative des valeurs. La valeur cible sera revue en conséquence ultérieurement lorsque les données du 7ème PCRD seront stabilisées. Source des données : bases du PCRD de la Commission, indicateurs OST. Observations méthodologiques : les programmes de l’Union européenne sont mis en œuvre par des appels à propositions successifs, dont les résultats sont affichés par la Commission dans une base de données des propositions déposées et retenues. La Commission fournit également dans un deuxième temps une base des contrats qu’elle passe, mais avec un certain délai nécessaire à la négociation et à la passation de ces contrats. Jusqu’en 2007, l’indicateur est calculé à partir de la base des contrats passés depuis le début du 6ème PCRD (2002-2006). A partir de 2008 les indicateurs sont calculés d’abord avec la base des propositions retenues dans le 7ème PCRD (2007-2013), éventuellement corrigée dans un deuxième temps par les informations provenant de la base des contrats du 7ème PCRD. Les données fournies par les services de la Commission sont validées, calibrées et structurées par l’OST (Observatoire des sciences et des techniques) et agrégées sans double compte. Le périmètre des programmes a été élargi aux actions Marie Curie, People et Ideas dans un souci d’exhaustivité et de transparence.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 4.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme
 
@@ -9989,7 +9728,6 @@ Mode de calcul : on observe ici le montant total de financement communautaire re
 L’accroissement de la mobilité des chercheurs vers l’enseignement supérieur vise à intensifier la diffusion des questions et des résultats de la recherche, dont l’université au niveau des formations doctorales est un des lieux majeurs.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 277 -->
 
 L’accroissement de la mobilité des chercheurs vers l’entreprise vise à intensifier le transfert des connaissances et des compétences acquises dans les laboratoires publics vers la sphère économique. Ce transfert multiforme peut être approché sous divers angles (cf. objectif 3). L’approche par la mobilité des personnes proposée se heurte à une difficulté de mesure. L’instrument adéquat serait une enquête auprès de toutes les entreprises sur les recrutements de personnes en provenance des établissements publics de recherche, enquête qui n’est plus réalisée et à laquelle il n’est pas envisageable de substituer une enquête sur les flux sortants vers l’entreprise de tous les établissements publics ayant une mission de recherche. La mesure retenue par défaut pour documenter l’indicateur est donc partielle.
 
@@ -10024,7 +9762,6 @@ L’activité de recherche est aujourd’hui de plus en plus internationalisée 
 - rendre lisible et coordonnée la politique internationale de recherche et d’innovation ;
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 - promouvoir l’EER comme cadre de déploiement, à l’international, de la politique de recherche et d’innovation ;
 
@@ -10045,7 +9782,6 @@ Précisions méthodologiques
 Mode de calcul : nombre de chercheurs étrangers recrutés dans l’année / nombre total des recrutements de l’année. Source des données : EPST. Observations méthodologiques : antérieurement au PAP 2009, le calcul était fait sur le stock. Le nouveau mode de calcul opère sur le flux, avec un résultat plus significatif des évolutions. Le périmètre actuel de l’indicateur est limité aux recrutements des chercheurs en EPST. Le critère de la nationalité de la personne recrutée, seule observable, n’est pas entièrement satisfaisant : il inclut un chercheur étranger ayant fait sa thèse en France ; il exclut un français ayant fait sa thèse à l’étranger ou ayant fait sa thèse en France et un post-doc à l’étranger.
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 279 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10083,7 +9819,6 @@ Mode de calcul : nombre de chercheurs étrangers recrutés dans l’année / nom
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p280-t128 pages=280 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -10100,7 +9835,6 @@ Les contrats de projets Etat région (CPER) signés à la fin de l’année 2006
 Le principe de ces contrats consiste à structurer fortement la recherche et la diffusion technologique en direction des PME en région pour favoriser la compétitivité. C’est ainsi que la part du financement Etat (projets, équipements de recherche et transfert) affectée à des projets liés à des pôles de compétitivité est particulièrement élevée. Deux régions ont un taux supérieur à 75%; 6 régions ont un taux compris entre 50% et 75% et 4 entre 25 et 50%. A la différence du précédent CPER où les projets de recherche avaient été expertisés au fur et à mesure de l’exécution, tous les projets susceptibles d’être inscrits ont été expertisés préalablement et seuls ceux ayant reçu un avis favorable ont été inscrits. Le financement sur les programmes 172, 187 et 193, s’établit à 638,900 M€ à comparer, à périmètre constant, avec les 304,000 M€ du CPER précédent. Les engagements des organismes s’élèvent à 242,400 M€ contre 168,000 M€ pour le précédent contrat de plan. Ils couvrent, pour plus d’un tiers, des dépenses de construction. Les organismes du programme 172 (CEA, CNRS, INSERM, INRIA) constituent les contributeurs les plus importants (157,700 M€) avec un engagement à hauteur de plus de 85 M€ pour le CNRS. Le CEA, avec plus de 18,000 M€, bénéficie pour la première fois des CPER. Les engagements directement inscrits sur le programme 172, qui s’établissent à 395,033 M€ sur 2007-2013, se répartissent en 96,936 M€ pour le financement des structures labellisées de transfert et de diffusion technologique, 27,955 M€ pour la diffusion de la culture scientifique et technique et 270,142 M€ pour le financement de programmes de recherche et de développement technologique. En 2008, un montant global de 39,825 M€ a été consommé en AE pour la partie des CPER relevant des interventions ministérielles (action 1 du programme), grâce, notamment, à une progression significative du financement des programmes de recherche (enveloppe de 28,000 M€ en 2008 contre 23,000 M€ en 2007). Le financement des programmes de recherche a été transféré en cours de gestion à l’Administration centrale, après avoir été assuré par l’ANR en 2007. L’Agence garde néanmoins la gestion des crédits de paiement sur les engagements qu’elle a pris les années précédentes. Pour plusieurs régions et à titre expérimental, la DGRI a pris la décision de déléguer en partie ces crédits au préfet en gestion. Les AE engagées en 2009 comprenaient les crédits CPER de 2009 et le Plan de relance (PRE). Ils se décomposent en 34,419 M€ au titre des opérations structurantes de recherche (sous-action 3), 10,037 M€ pour le transfert de technologie (sous-action 6), et  3,305 M€ pour les actions de diffusion de culture scientifique et technique (sous-action 8). En 2010, les AE se répartissent entre 27,33 M€ destinés à la sous-action 3, 10,03 M€ à la sous-action 6 et 3,21 M€ pour la sous-action 8, soit 45,57 M€, auxquels s’ajoutent 32,432 M€ au titre des CPER relevant des organismes de recherche. En 2011, les AE demandées au titre de la sous-action 3 sont de 25,149 M€, au titre de la sous-action 6, 8,996 M€ et au titre de la sous-action 8, 4,591 M€. Les CP à couvrir après 2011 sur les engagements 2010 représentent 10% du montant de la sous-action 3, soit 38,736 M€, auxquels s’ajoutent 21,22 M€ au titre des CPER relevant des organismes de recherche.
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 281 -->
 
 #### AUTRES GRANDS PROJETS
 
@@ -10109,7 +9843,6 @@ Le principe de ces contrats consiste à structurer fortement la recherche et la 
 La France est membre de plusieurs organisations internationales dans le secteur de la recherche, dont les activités sont détaillées dans les actions 5, 6, 8, 9 et 10 ci-dessous. Les budgets de ces organisations pour 2011 étant en cours de discussion, les contributions de la France prévues dans le présent document ont une valeur indicative, et évolueront en fonction des contributions réellement appelées. La France concourt à l’élaboration et au contrôle des budgets des organisations internationales, en veillant à leur adéquation aux besoins réels et à nos propres capacités financières contributives, ainsi qu’à la justification au premier euro de ces contributions internationales.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p282-t173 pages=282 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10149,12 +9882,10 @@ La France est membre de plusieurs organisations internationales dans le secteur 
 - pour 51,9 M€ aux autres engagements pluriannuels sur le programme (convention avec l’ANRT, CPER, etc…)
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 283 -->
 
 Elle est inférieure de 38,7 M€ à la situation au 31 décembre 2010 du fait du versement du solde des crédits du Grenelle ayant fait l’objet d’engagements en 2009 et en 2010 (32 M€) et de la fiabilisation des engagements comptables basculés des anciennes applications dans Chorus (6,7 M€).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -10193,7 +9924,6 @@ Ces crédits (1,245 M€) financent le soutien à l’Observatoire des sciences 
 L'Académie des technologies est un établissement public administratif (EPA) de recherche créé dans le cadre de la loi de programme pour la recherche du 18 avril 2006. Devenu opérateur principal, l’établissement est présenté au volet opérateurs de ce PAP. La subvention versée en 2010 est abondée pour atteindre en 2011 le montant de 1,482 M€. Elle inclut la création d’un emploi. Etudes
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 285 -->
 
 Cette enveloppe regroupe les crédits d’études et d’enquêtes (0,900 M€ en 2011), menées par la Direction générale de la recherche et de l’innovation (analyses des besoins en recherche, identification des opportunités, évaluations des forces et faiblesses du système de recherche et des dispositifs de financement, définition d’ambitions stratégiques, comparaisons internationales, élaboration et calcul d’indicateurs).
 
@@ -10228,7 +9958,6 @@ Le programme 172 participe à hauteur de 0,800 M€ au fonctionnement des 26 Dé
 La procédure d'accueil de post-doctorants permet de recruter de jeunes docteurs, français ou étrangers, dans le cadre d’un contrat dont la durée ne peut excéder 18 mois, menant un projet de recherche soutenu par un laboratoire public et favorisant leur insertion professionnelle. Le coût moyen unitaire mensuel chargé d’un post-doctorant est de 2.927,83 €. Le montant de la dotation à inscrire au PLF résulte du produit du coût du salaire mensuel chargé par le nombre de « mois contrats » à payer dans l'année. Ce coût prend en compte la taxe sur les salaires résiduelle de certains EPIC (BRGM, IRSN, IFREMER, CEA, CIRAD).
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Cette taxe sur les salaires résiduelle résulte du régime de la TVA calculée sur les subventions versées par le ministère, qui détermine le régime fiscal applicable à chacun des établissements. En 2011, comte tenu des redéploiements en faveur l’ANR (+65 ETP permanents) et de l’administration centrale du MESR (+10 ETP sur le programme 150 destinés à la pérennisation des DRRT, chefs de département et experts CIR à la DGRI), le stock s’établit à 368 supports contractuels. Une mesure de remboursement aux opérateurs des personnels mis à disposition de la DGRI, initiée en 2009 et poursuivie en 2010, devrait impacter les crédits consacrés à ce dispositif en gestion. La dotation destinée au financement des « post-doc » s’élève à 13,465 M€ en 2011.
 
@@ -10271,7 +10000,6 @@ Le dispositif de financement et de conventionnement de projets financés dans le
 Les recherches dans le domaine des sciences du vivant (biologie, santé et agronomie) s’appuient sur des infrastructures et des équipements coûteux et sophistiqués, mutualisés dans des structures communes de type plates-formes technologiques. Les missions du GIS « Coordination des Plates-formes en Sciences du Vivant », incluent la coordination des différentes actions d’investissement sur les plates-formes lesquelles trouveront un relai dans les actions 1 du programme « Equipements d’excellence » et 5 du programme « Pôles d’excellence » des « Investissements d’avenir ». La budgétisation de ce dispositif s’élève à 5,166 M€.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 287 -->
 
 #### L’Institut des hautes études scientifiques (IHES)
 
@@ -10300,7 +10028,6 @@ Cette dotation d’un montant de 1,000 M€ en 2011 est destinée à financer de
 Les crédits d’intervention relatifs au transfert de technologie s’inscrivent dans la génération de contrats de projets Etat-Régions (CPER) 2007-2013 qui a prévu une enveloppe globale de 95,936 M€ sur 7 ans au titre de ces actions. Ils s’élèvent pour 2011 à 8,996 M€ (soit -1,570 M€). Les dépenses couvertes sont principalement des dépenses de fonctionnement et d’investissement dans le cadre de la mission de service public (conseil, diagnostic) effectuée par les structures de diffusion technologique, qu’il s’agisse des Centres de ressources technologiques (CRT), des Cellules de diffusion technologique, des Plates-formes technologiques ou d’autres formes d’organisation pour favoriser le transfert entre la recherche publique et les PME.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Mutualisation de la valorisation
 
@@ -10323,7 +10050,6 @@ Depuis 1999, date de lancement des projets « Incubation et capital amorçage de
 Les CIFRE constituent des contrats à durée déterminée de trois ans basés sur des projets de recherche et de développement confiés à des doctorants (Bac+5) travaillant avec une équipe de recherche extérieure. La gestion de ce dispositif est confiée, par convention annuelle, à l’Agence nationale de la recherche technique (ANRT) qui est une association. Il est prévu la signature de 50 conventions supplémentaires en 2011, soit 1.250 conventions en 2011. Le calcul du coût total théorique se fonde sur la prise en compte du poids respectif sur l’année N de chacune des campagnes de recrutements, celles des années antérieures (N-1, N-2, N-3) et celle de l'année N. Compte tenu du rythme de signature des CIFRE nouvelles au cours de l'année, avec une forte concentration vers la fin de l'année, le poids moyen des recrutements nouveaux est estimé en moyenne à 3,25 mois sur l'année N. Corollairement, une convention CIFRE ayant une durée de 36 mois, les recrutements effectués les années N - 1 et N - 2 pèsent intégralement (12 mois) sur l'année N et les recrutements faits en N-3 pour 8,75 mois en moyenne sur l'année N. Cette modélisation est celle utilisée par l'ANRT dans ses prévisions budgétaires. Il convient de retrancher du coût budgétaire théorique un montant correspondant à l'attrition des bénéficiaires de conventions CIFRE. Leur sortie du dispositif avant le terme normal est évaluée par l’ANRT à 11,9% des conventions en cours (hors conventions nouvelles). Il faut enfin ajouter la prise en charge des frais de gestion de l’ANRT (salaires, frais généraux, frais d’animation et de formation), qui représentent 4% du coût budgétaire théorique (attrition déduite). L’aide mensuelle versée à l'entreprise partenaire dans le cadre des conventions CIFRE a été ramenée de 1.417,67 € (soit 17.000,00 € annuels) à 1.166,67 € (soit 14.000,00 € annuels) à compter des conventions signées en 2009, à la suite de la réforme du crédit impôt recherche (CIR) de 2008. La dotation inscrite au projet de loi de finances pour 2011 s’établit à 53,523 M€ représentant le montant total de la convention annuelle à passer avec l’ANRT. Sous action n° 8 Renforcement des liens entre science et société : 4,591 M€
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 289 -->
 
 #### Actions de diffusion de la culture scientifique et technique (CST)
 
@@ -10371,7 +10097,6 @@ La subvention totale versée à l’ANR d’un montant de 771,853 M€ en autori
 La majeure partie des crédits versés à l’ANR, soit 751,853 M€, correspond à des crédits d’intervention permettant de financer notamment les appels à projets mis en place par l’agence. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p290-t151 pages=290 -->
 - **Titre** : ACTION n° 05 : Recherches scientifiques et technologiques en sciences de la vie, biotechnologies et santé
@@ -10415,7 +10140,6 @@ L’EMBL (European molecular Biology Laboratory, ou EMBL) est financé par 20 pa
 La Conférence européenne de biologie moléculaire (European molecular Biology Conference, ou EMBC), organisation intergouvernementale créée en 1970, regroupe 27 Etats membres et coordonne un programme d'activité, dit « Programme général », visant à développer l'excellence de la recherche européenne en sciences du vivant. Il peut s'ajouter à ce programme général des projets dits « Projets spéciaux », financés uniquement par certains membres. Le programme général est mis en œuvre par l'EMBO (European molecular biological Organization, ou EMBO), « bras exécutif » de l'EMBC et regroupant les scientifiques les plus éminents en la matière ; il se répartit en 4 grands sous-ensembles : les bourses post-doctorales et de courte durée (destinées à faciliter la mobilité mondiale des chercheurs européens et la venue en Europe de chercheurs non européens), les cours, conférences et ateliers (cours pratiques pour l'introduction de nouvelles technologies et le développement d'échanges scientifiques), le programme de soutien aux jeunes chercheurs indépendants (les candidats sélectionnés des pays membres reçoivent généralement un prix de 15.000 €, payé par leur pays d'origine, et sont insérés dans un réseau animé par l'EMBO) et le programme d'information électronique (développement d'outils performants de recherche sur l'information biologique). La contribution française à l’EMBC-EMBO est exigible au 31 janvier au plus tard. Elle a été appelée à hauteur de 2,464 M€ pour 2010, soit 14,7473% du budget voté de l’Organisation (17,553 M€, -2,1%). Pour 2011, le budget prévisionnel de l’Organisation est projeté à 17,620 M€ et la part française maintenue à 14,7473%, soit un transfert de 2,526 M€ au PLF 2011.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 291 -->
 
 #### Centre international de Recherches sur le Cancer (CIRC) : 1,080 M€
 
@@ -10426,7 +10150,6 @@ L'objectif du CIRC, dont le Siège se situe à Lyon, est de promouvoir la collab
 L'Institut Pasteur de Paris (IPP) est une fondation privée à but non lucratif dont la mission est de contribuer à la prévention et au traitement des maladies, en priorité infectieuses, par la recherche, l'enseignement, et des actions de santé publique. Le budget courant voté (compte de résultat prévisionnel) de l’IPP (incluant les Instituts Pasteur du Réseau international) pour 2010 s’élève à 230,800 M€ (+0,7%). Le budget consolidé (compte de résultat et budget d‘investissement) est de 307,500 M€ (+15,0%), et tient compte de la poursuite des travaux du Centre de Biologie intégrative des Maladies émergentes (BIME) et de l’important programme de rénovation en cours (bâtiments Duclaux et Guérin). Les prévisions de revenus des activités propres de l’Institut sont révisées à la baisse pour 2010 (-9,1%). Cette tendance, prévisible, se concentre sur les redevances industrielles du fait de la tombée dans le domaine public du diagnostic HIV en Europe. Certains contrats de licence, dont Biorad, ne sont d’ailleurs plus honorés aux Etats-Unis. Le budget 2010 a été approuvé à hauteur de 307,500 M€ (+15,0%) par le Conseil d’administration du 16 décembre 2009 : 230,800 M€ (+0,9%) au compte de résultat (112,700 M€ de charges de personnel, 86,500 M€ de fonctionnement courant, 15,600 M€ de provisions et amortissements et 16,000 M€ de restes à payer) et 76,700 M€ (+98,2%) au tableau de financement (8,100 M€ de dépenses d’équipement, 13,000 M€ de travaux courants et 55,600 M€ de travaux exceptionnels notamment lié au futur Centre de biologie intégrative des maladies émergentes, BIME). La contribution à l’IPP était de 57,954 M€ en LFI 2010. Il est reconduit au PLF 2011.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Le Réseau international des Instituts Pasteur (RIIP) : 7,993 M€
 
@@ -10461,7 +10184,6 @@ Créé en 1982 et transformé en fondation reconnue d’utilité publique en 199
 - et le programme Alzheimer, dont le volet « recherche » intègre la détermination des causes génétiques de la maladie.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 293 -->
 
 Il continue en outre d’assurer la conservation et la distribution internationale d’échantillons d’ADN provenant de diverses populations ethniques à travers le monde. Le budget 2010 du Centre a été approuvé à hauteur de 5,931 M€ (-11,5%) par le Conseil d’administration du 15 décembre 2009, certaines recettes contractuelles de 2009 n’étant pas reconduites. Les prévisions de dépenses se déclinent à hauteur de 3,507 M€ sur les programmes scientifiques (59,2%) et de 2,356 M€ sur le fonctionnement courant et le budget travaux (39,7%). La contribution au CEPH est reconduite au PLF 2011 à hauteur de 1,955 M€.
 
@@ -10501,7 +10223,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 #### Transferts aux Fondations et Associations : 0,581 M€ Centre international de Rencontres Mathématiques (CIRM) : 0,391 M€
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le CIRM est dédié à l’accueil de rencontres dans le domaine des mathématiques et leurs interactions (physique théorique, informatique…), et organise à ce titre des séminaires pouvant accueillir jusqu’à 60 personnes en proposant un environnement adapté et reconnu de très haut niveau (salles de conférences, outils informatiques, bibliothèque, hébergement). Unité mixte placé sous la responsabilité conjointe du CNRS et de Société mathématique de France (SMF), le CIRM, crée en 1970, est un des grands instruments de la recherche en mathématiques en France. Il est essentiellement financé par le ministère chargé de la Recherche et le CNRS mais reçoit également des financements de la ville de Marseille, du Conseil général des Bouches du Rhône et du Conseil régional de Provence-Alpes-Côte d’Azur. Au-delà de cette mission traditionnelle, le Centre est engagé dans un processus de diversification de ses activités (Ecoles thématiques, projets « Research in pairs », cours de niveau doctoral...) et veille à leur coordination avec les autres grands instruments des mathématiques ; cette coordination est en effet appelée à se renforcer, tant au niveau national qu'au niveau européen. Dans le cadre des changements intervenus dans l'Enseignement supérieur et la Recherche, la place du CIRM comme élément essentiel d'un réseau national de recherche en mathématiques est appelée à devenir encore plus importante. Il en va de même de sa fonction de lieu privilégié d'interface avec les autres disciplines. La dotation au CIRM était de 0,391 M€ en LFI 2010. Elle est reconduite au PLF 2011.
 
@@ -10532,7 +10253,6 @@ Centre de l’UNESCO, le CIMPA est une association internationale (loi de 1901),
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 295 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -10566,7 +10286,6 @@ Afin de coordonner la mise en œuvre des engagements français dans le cadre de 
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -10597,7 +10316,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 L’Organisation européenne (anciennement « Conseil européen », d’où l’acronyme) pour la Recherche nucléaire (CERN), a été instituée par Convention internationale ratifiée le 29 septembre 1954 par les 12 Etats membres fondateurs (Belgique, Danemark, France, Grèce, Italie, Norvège, Pays-Bas, Allemagne, Royaume-Uni, Suède, Suisse et Yougoslavie). Depuis octobre 2007 les États membres du CERN sont au nombre de vingt. En tant que contributeurs au budget de l'organisation, ils disposent d'un siège et d'une voix au Conseil qui définit tous les grands programmes. Le CERN utilise un ensemble d’accélérateurs linéaires et circulaires et de détecteurs de particules. L’organisation du CERN repose sur le Conseil des Représentants des États membres, responsable en dernier ressort de toutes les décisions importantes. Il est assisté dans sa tâche par deux comités, l’un chargé des questions scientifiques, l’autre des problèmes financiers. Chaque État membre est représenté par deux délégués officiels au Conseil (un représentant des autorités de son pays, un représentant des milieux scientifiques nationaux). Chaque État membre dispose d'une seule voix et la plupart des décisions se prennent à la majorité simple, même si, en pratique, le Conseil cherche à atteindre un consensus aussi large que possible. Le CERN emploie un peu moins de 2.500 personnes à plein temps. Il accueille en outre environ 6.500 scientifiques (représentant 500 universités et plus de 80 nations, soit près de la moitié de la communauté mondiale dans ce domaine) qui se succèdent pour effectuer leurs expériences. Les Etats hôtes (France et Suisse) se sont engagés à verser une contribution spéciale de 77,000 MFCH pour les nouvelles activités scientifiques de la période 2008-2011, dont 49,400 MFCH pour la France. La contribution spéciale de la France est complétée par une contribution spéciale supplémentaire de 17,100 MFCH en nature sur la même période, via le CNRS et le CEA. La contribution française est à verser en deux fois : 50% au 10 février et 50% au 10 juin. En 2010, le budget du CERN approuvé par le Conseil du 18 décembre 2009 est de 1.128,828 MFCH (soit 1.112,153 MFCH de contributions ordinaires des Etats membres et 16,675 MFCH de contributions spéciales des Etats hôtes). La France a versé 184,710 MFCH (173,310 MFCH de contribution ordinaire pour une part de 15,6261%, et 11,400 MFCH de contribution spéciale), soit un total de 114,428 M€ au taux de change moyen FCH / € de 0,7100.
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 297 -->
 
 Pour 2011, le budget de l’Organisation devrait être arrêté à 1.191,100 MFCH (dont 1.097,200 MFCH de contributions ordinaires des Etats membres et 29,100 MFCH de contributions spéciales des Etats hôtes). La contribution française devrait s’élever à 180,345 MFCH au total (contribution ordinaire de 165,053 MFCH, contribution spéciale de 14,800 MFCH soit 122,635 M€ au PLF 2011. ACTION n° 09 : Recherches scientifiques et technologiques en sciences de la terre, de l’univers et de l’environnement
 
@@ -10637,7 +10355,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 L’Observatoire européen austral (European southern Observatory, ou ESO) est la première organisation intergouvernementale pour l’astronomie en Europe. L’ESO met à la disposition des astronomes des installations scientifiques à la pointe du progrès et l’ESO emploie environ 700 personnes. Il est soutenu par l’Allemagne, l’Autriche, la Belgique, le Danemark, l’Espagne, la Finlande, la France, l’Italie, les Pays-Bas, le Portugal, la République Tchèque, le Royaume-Uni, la Suède et la Suisse. Le siège (comprenant les centres scientifiques, techniques et administratifs de l’organisation) se trouve à Garching, près de Munich en Allemagne. L’ESO dispose également d’un centre à Santiago du Chili et gère trois sites exceptionnels d’observation dans le désert chilien de l’Atacama : La Silla, Paranal et Chajnantor. A La Silla, l’ESO exploite plusieurs télescopes de tailles intermédiaires parmi lesquels le plus performant des « chasseurs » d’exoplanètes de faible masse. Sur le Mont Paranal (2.600 mètres d’altitude) se situe le VLT (Very large Telescope), observatoire astronomique le plus avancé au monde dans le domaine visible du spectre de la lumière ; ce site est également équipé de l’interféromètre du VLT et des télescopes VST (VLT Survey Telescope) et VISTA (Visible and infrared Survey Telescope for Astronomy) dédiés à de grands relevés de l’Univers. Le troisième site, sur le plateau de Chajnantor (5.000 mètres d’altitude) situé près de San Pedro de Atacama, accueille le télescope submillimétrique APEX et un gigantesque réseau d’antennes submillimétriques de 12 mètres (ALMA) y est en construction en collaboration avec l’Amérique du Nord, l’Asie du Sud-Est et le Chili. Début décembre 2009, l'ESO a donné son feu vert à une étude préliminaire pour la construction de l’E-ELT (European extremely large Telescope), télescope géant de 42 mètres de diamètre qui observera dans le visible et le proche infrarouge. Les premières lumières de ce télescope, plus grand « œil sur le ciel » au monde, seraient attendues en 2017. Le budget 2010 de l’Observatoire a été  approuvé par le Conseil en décembre 2009 à 131,105 M€, dont 22,524 M€ (part de 17,1801%) pour la France. Pour 2011, la contribution prévisionnelle est évaluée à 22,524 M€ au PLF 2011.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Centre européen de Prévisions météorologiques à moyen Terme (CEPMMT) : 6,852 M€
 
@@ -10669,7 +10386,6 @@ Le CEPMMT (European Centre for Medium-Range Weather Forecasts, ou ECMWF), créé
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 299 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -10707,7 +10423,6 @@ Le CEPREMAP est né en 1967 de la fusion de deux Centres, le CEPREL et le CERMAP
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -10752,7 +10467,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 301 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -10814,10 +10528,8 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 303 -->
 
 <!-- tableau id=p303-t140 pages=303 -->
 - **Titre** : Description succincte des opérations relevant du périmètre ministériel PLF 2011 (AE=CP)
@@ -10855,7 +10567,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 Afin que la France retrouve une puissance de calcul compatible avec son rang de puissance industrielle, et suite aux conclusions du Comité interministériel pour la société de l'information (CISI) du 11 juillet 2006, le Gouvernement a décidé la mise en place d'un Grand Equipement national pour le Calcul intensif (GENCI), sous la forme d'une société civile initialement détenue à 50% par l'Etat, 20% par le CEA, 20% par le CNRS et 10% par les Universités (représentées par Strasbourg). Le financement par GENCI concerne l'investissement dans les matériels lourds supercalculateurs, à l'exclusion des autres dépenses à la charge des maîtrises d'œuvre (CEA, CNRS, Centre informatique national de l’enseignement supérieur -CINES) relatives au fonctionnement, fluides, maintenances, immobilier et petit équipement. Par ailleurs, les évolutions technologiques prévisibles rendent les investissements rapidement obsolètes et posent le principe de leur renouvellement dans un délai compris entre 4 et 6 ans. La nécessité de disposer de supercalculateurs plus importants (dits « de capabilité ») a conduit l'Union européenne a proposer une coopération européenne, complétant l'infrastructure française. Les discussions sur cette question font l'objet du projet « Prace » (Partnership for advanced Computing in Europe), pour lequel mandat a été donné à GENCI de représenter la France ; un accord de principe a été signé le 17 avril 2007 et un projet de phase préparatoire proposé lors du dernier appel d'offres du 7ème PCRDT. Le coût anticipé est d’environ 500,000 M€ sur 5 ans, la France souhaitant être partenaire principal avec, à terme, un budget de l'ordre de 20 ,000 à 25,000 M€ par an. Le lancement du projet « Prace » a été décidé par la réunion de 60 représentants de 14 pays européens au Centre de recherches de Jülich les 29 et 30 janvier 2008. Ce projet construit les fondations d’une future infrastructure européenne de calcul intensif. Pour 2011, les moyens totaux de GENCI sont prévus à hauteur de 29,000 M€ : 17,800 M€ pour les « moyens nationaux » et 11,200 M€ pour le lancement de « Prace ». Les perspectives d’investissement pour les ressources nationales sont limitées en 2010 : capacité électrique et climatique en limite de capacité pour le Centre de Calcul Recherche et Technologie (CCRT) et l'Institut du Développement et des Ressources en Informatique Scientifique (IDRIS), achat d’une machine pour le projet « Prace » possible au plus tôt en 2011 (achèvement nécessaire du très grand Centre de Calcul, ou TGCC, au CEA, programmé dans le projet « Prace »). L'INRIA est devenu, fin juillet 2009, le 5ème associé (1% des parts). La contribution directe de l’Etat (49% des moyens totaux de GENCI) est de 14,210 M€ au PLF 2011. ACTION n° 14 : Moyens généraux et d’appui à la recherche
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p304-t354 pages=304 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -10879,7 +10590,6 @@ Afin que la France retrouve une puissance de calcul compatible avec son rang de 
 Il est prévu, dans le cadre des subventions pour charges de service public aux opérateurs du programme, un montant de 498,723 M€ en autorisations d’engagement et crédits de paiement (307,020 M€ pour le CNRS ; 115,433 M€ pour l’INSERM ; 57,453 M€ pour l’INRIA ; 5,756 M€ pour l’INED ; 12,169 M€ pour le CEA ; 0,892 M€ pour l’IPEV) au PLF 2011. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 305 -->
 
 ## OPÉRATEURS
 
@@ -10921,7 +10631,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 La prévision 2010 reprend les plafonds d’emplois par opérateur tels que retracés au projet annuel de performance pour 2010, soit 68.307 ETP en LFI 2010 pour l’ensemble des programmes 172 (48.678 ETP) 187 (17.212 ETP) et 193 (2.417 ETP) relevant du ministère de l’Enseignement supérieur et de la Recherche, auxquels s’ajoutent les plafonds d’emplois des anciens opérateurs secondaires du programme 172 : Académie des technologies, Génopole, IHEST et OST qui avaient été votés par les conseils d’administration des établissements mais qui n’étaient pas intégrés dans le PAP 2010 pour un total de 85 ETP. Compte tenu de cet ajustement, la prévision 2010 du plafond d’emplois des opérateurs relevant de l’ensemble des programmes du ministère s’élève à 68.392 ETP dont 48 763 ETP pour le programme 172. Sur le périmètre ministériel, les emplois consolidés sous plafonds d’opérateurs s’élèvent à 68.396 ETP au PLF 2011, soit +4 ETP. Cette variation nette recouvre :
 
@@ -10950,7 +10659,6 @@ La prévision 2010 reprend les plafonds d’emplois par opérateur tels que retr
 - Académie des technologies : +1 ETP. Pour mémoire, la répartition du dispositif post-doctoral en 2010 était de 443 contrats au total, dont 430 pour les opérateurs relavant du MESR et 13 pour certains opérateurs (INRETS, LCPC, IRSN) relevant du MEEDDM. En 2011, compte tenu des suppressions de contrats post-doctoraux prévues aux programmes 172 (-58 ETP) et 187 (-17 ETP), la répartition initiale retient 368 contrats (355 ETP sous plafonds d’emplois d’opérateurs relevant du MESR, 13 ETP sous plafonds d’emplois d’opérateurs relevant du MEEDDM). Les emplois hors plafonds reconduisent la réalisation de 2009 (rapport annuel de performance pour 2009) pour chaque opérateur du programme.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 307 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10986,7 +10694,6 @@ L'Académie des technologies est la plus jeune des Académies françaises. Cré�
 Le compte de résultat prévisionnel de l’Académie des technologies pour 2010 a été voté par son Conseil d’administration réuni le 15 décembre 2009 à hauteur de 1,436 M€ en produits et 1,452 M€ en charges, soit un résultat net légèrement déficitaire (-0,016 M€). Les prévisions de recettes se répartissent entre la subvention du ministère de l’Enseignement Supérieur et de la Recherche, pour 1,171 M€, les ressources propres, pour 0,250 M€ (soit 0,200 M€ provenant du MESR dans le cadre d’un contrat d’étude et 0,050 M€ de financement récurrent du CNRS en application de la convention de partenariat signée le 20 mars 2007 pour une durée de 4 ans) et les produits financiers, estimés à 0,015 M€. Les charges de personnel couvrent essentiellement les rémunérations de 6,5 ETP (5 ETP sous plafond d’emplois et 1,5 ETP hors plafond), pour 0,338 M€. Les charges de fonctionnement s’élèvent à 1,114 M€, dont 1,073 M€ pour le fonctionnement courant et 0,041 M€ de dotations aux amortissements. Le fonctionnement courant recouvre la programmation académique, pour 0,702 M€ (travaux institutionnels des instances, actions en partenariat, action internationale, communication et publications), et le fonctionnement général proprement dit, pour 0,371 M€ (loyer versé au Grand Palais, remboursement de mise à disposition, prestations sous contrat) mais dont la majeure partie relève néanmoins de la « vie académique ».
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 En marge du compte de résultat prévisionnel voté par le Conseil d’administration, le budget d’investissement retracé au tableau de financement est destiné à l’acquisition de matériel et de logiciel informatique et de biens mobiliers, pour 0,025 M€ (soit la capacité d’autofinancement dégagée par l’établissement).
 
@@ -11039,7 +10746,6 @@ A structure constante, la subvention à l’Académie des technologies est port�
 (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 309 -->
 
 #### ANR - AGENCE NATIONALE DE LA RECHERCHE (ANR)
 
@@ -11058,7 +10764,6 @@ Agence de financement de projets de recherche créée le 9 février 2005 sous la
 - des actions plus ciblées (« actions annuelles »), visant notamment au développement du partenariat public-privé et au soutien des dynamiques locales en matière de recherche et développement. Les programmes fonctionnant par AAP relèvent de 6 axes thématiques (« Biologie et santé » ; « Ecosystèmes et développement durable » ; « Energie durable et environnement » ; « Sciences et technologies de l’information et de la communication » ; « Sciences humaines et sociales » ; « Ingénierie, procédés et sécurité »). Il faut ajouter un 7ème axe (« Non thématique») qui comprend les programmes « Blancs » (371 projets financés en 2009), le programme « Jeunes chercheurs et jeunes chercheuses » (152 projets financés) et le programme « Chaires d’excellence » (15 projets financés). Au regard de la programmation 2008, 18 programmes sont entièrement nouveaux. En 2009, l’ANR a donc lancé 58 appels à projets dont 14 étaient ouverts à l’international. Au total, 6 036 dossiers ont été soumis par des équipes de recherche (5 856 en 2008) qui ont été examinés par 14.430 experts extérieurs (dont 5.160 experts internationaux). Les projets sont financés sur une durée moyenne de 3 ans. L’aide moyenne par projet est passée de 483.000 € en 2008 à 487.400 € en 2009. A l’issue du processus de sélection, 1 334 projets ont été retenus. Le taux de sélection moyen s’établit à 23% (comme en 2008). Les taux de réussite par axe thématique varient dans une fourchette comprise entre 22% et 28,1% (entre 20,4% et 28,6% en 2008). Le taux moyen par bénéficiaire s’élève à 167.000 € (158.000 € en 2008). L’ANR continue d’évoluer vers une concentration de ses financements sur un nombre plus limité de projets et de partenaires afin d’accroître le montant d’aide versée, et ainsi constituer un véritable effet de levier en faveur de la recherche. Les engagements au titre des programmes financés par l’ANR en 2009 ont bénéficié à 82% au secteur public (80,2 % en 2008) dont 53,6 % pour les principaux organismes de recherche, 24,2% pour les universités et 18% pour le secteur privé (entreprises, fondations, associations) contre 19,8 en 2008. La part des financements consacrés à la recherche fondamentale continue à progresser pour atteindre 66,4% en 2009 contre 65,6% en 2008. La loi de finances rectificative pour 2010 du 9 mars 2010 a ouvert 35,000 Md€ de crédits sur le budget de l’Etat destinés à financer des investissements d’avenir. 21,900 Md€ seront dédiés à l’Enseignement supérieur et à la Recherche. L’ANR a été désignée comme le principal opérateur des actions de ce programme et gèrera à ce titre 17,900 Md€. Elle recevra à la fois des fonds consommables par les bénéficiaires finaux et des fonds non consommables, conservés pour produire intérêts. Elle est chargée de la mise en œuvre des actions au titre de l’emprunt national en ce qui concerne les appels à projets et la gestion des fonds pour le compte de l’Etat et du reversement aux bénéficiaires finaux. Toutes ces évolutions confortent l’ancrage de l’ANR dans le paysage de la recherche français et sa reconnaissance, tant par les équipes de recherche qui présentent des dossiers de andidature que de la communauté scientifique dans son ensemble, comme le montre le nombre croissant d’experts étrangers siégeant dans les instances de sélection de l’ANR.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p310-t144 pages=310 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11092,7 +10797,6 @@ Désormais présenté sous la forme d’un budget unique, qui succède ainsi aux
 - 10 responsables scientifiques (soit 1 par Comité) ;
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 311 -->
 
 - 6 coordonnateurs administratifs ;
 
@@ -11127,7 +10831,6 @@ Désormais présenté sous la forme d’un budget unique, qui succède ainsi aux
 - 325,840 M€ et 40,4% pour « Non thématique et SHS » ;
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 - 65,400 M€ et 8,1% pour « Biologie-Santé (BS) » ;
 
@@ -11183,7 +10886,6 @@ Le PLF 2011 prévoit une dotation globale de 771,853 M€ (-68,000 M€, -8,1%).
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 313 -->
 
 <!-- tableau id=p313-t131 pages=313 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11234,7 +10936,6 @@ Le PLF 2011 prévoit une dotation globale de 771,853 M€ (-68,000 M€, -8,1%).
 L’ANR est le principal opérateur intermédiaire chargé de la gestion des crédits des programmes d’investissements d’avenir : sur les 35 Md€ ouverts par la loi de finances rectificatives n°2010-237 du 9 mars 2010, 18,9 Md€ transitent par l’ANR, dont 15,9 Md€ de dotations non consommables et 3 Md€ de dotations consommables.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p314-t152 pages=314 -->
 - **Titre** : L’ANR assurera la gestion des fonds suivants :
@@ -11272,7 +10973,6 @@ L’Agence nationale de recherches sur le sida et les hépatites virales (ANRS) 
 - de répartir les moyens qui lui sont apportés par l'Etat entre les organismes publics de recherche, les laboratoires universitaires, les établissements hospitaliers, les industriels et les organismes privés ;
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 315 -->
 
 - de tenir à jour une information permanente à la disposition de tous sur l'état d'avancement des recherches et sur les moyens qui leur sont consacrés ;
 
@@ -11306,7 +11006,6 @@ L’Agence nationale de recherches sur le sida et les hépatites virales (ANRS) 
 Le budget 2010 de l’ANRS s’inscrit dans la continuité des importants travaux d’aménagement et de réorganisation de ses locaux engagés fin 2009, et dans le prolongement de ses investissements informatiques. Il s’élève à 50,152 M€ en 2010 (+4,668 M€, +10,3%) : 50,082 M€ (+4,648 M€, +10,2%) pour la section de fonctionnement (compte de résultat) et 0,070 M€ (+0,020 M€, +40,0%) pour la section d’investissement (tableau de financement). Les financements de l’Etat, comptabilisés pour 41,522 M€, représentent 82,8% des recettes. La SCSP relevant du programme 172 est prise en compte à hauteur de 39,612 M€ (+0,300 M€, +0,8%), montant notifié au PLF 2010. Son relèvement traduit le soutien du MESR aux programmes « Génomique » et « Vaccin » (pour 0,200 M€) et le développement de la thématique « Recherche en SHS » (pour 0,100 M€). La convention du ministère des Affaires étrangères et européennes est ramenée à 1,410 M€ (-0,090 M€,   -6,0%) alors même que le nombre de projets relevant de la sphère du ministère de la Santé s’est fortement accru. Grâce à la recherche active de financements extérieurs, les ressources propres, à 4,388 M€, sont en progression significative (+2,706 M€, +160,9%) et représentent 8,7% des financements. Comme prévu en 2009, l’ANRS concrétise des projets de grande ampleur en sciences sociales et en santé publique (projets « KABP », « Vespa 2 », « Migrants et Coquelicot » notamment). La prévision de produits spécifiques (participations financières d’industriels et de laboratoires de recherche étrangers aux essais thérapeutiques de l’ANRS) est reconduite à 2,800 M€. L’année 2010 marquera le début de la phase opérationnelle du projet « NEAT » (0,825 M€, dont 0,800 M€ proviennent de contrats passés avec les industriels). Les soldes de subventions antérieures, inemployées lors des exercices antérieurs, sont pris en compte à hauteur de 1,600 M€ (+1,300 M€, +433,3%). Enfin, l’ANRS prévoit un montant de reprises sur provisions de 2,642 M€ (+0,459 M€, +21,0%), soit 5,3% des financements. Elles sont destinées intégralement au solde des factures de surcoûts hospitaliers, au fur et à mesure de leur échéance de règlement par l’Agence. Deviennent éligibles, en 2010, les surcoûts de 23 essais terminés.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 La quasi intégralité des crédits ouverts (50,082 M€, soit 99,9%) est positionnée en 1ère section qui recouvre à la fois le fonctionnement administratif de l’Agence et les dépenses d’intervention (ou « subventions extérieures ») finançant, par redistribution, les appels d’offres relatifs aux programmes fédérés en Actions coordonnées (AC). Les dépenses de fonctionnement s’élèvent à 4,747 M€ (+0,490 M€, +11,5%). Elles recouvrent les dépenses de personnel, pour 0,933 M€ (soit 0,063 M€ de taxe sur les salaires et 0,870 M€ de rémunérations et charges sociales) et le fonctionnement général de l’Agence, pour 3,814 M€. Les charges de personnel et de fonctionnement courant représentent 2,794 M€ (+20,8%) et 5,6% du budget total et intègrent notamment :
 
@@ -11335,7 +11034,6 @@ La quasi intégralité des crédits ouverts (50,082 M€, soit 99,9%) est positi
 A structure constante, la subvention pour charges de services public inscrite sur l’enveloppe de crédits du programme est reconduite à 39,612 M€. L’ANRS bénéficie d’une mesure de transfert de 4 emplois (+3 ETP en régularisation du tableau des emplois annexé à son budget 2010 voté, +1 ETP en relèvement autorisé de son plafond pour 2011 ; +0,276 M€ en année pleine) à partir des EPST, portant ainsi son plafond d’emplois à 12 ETP au PLF 2011. A structure courante, la subvention du GIP est ainsi prévue à 39,888 M€ au PLF 2011.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 317 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -11387,7 +11085,6 @@ A structure constante, la subvention pour charges de services public inscrite su
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p318-t137 pages=318 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11416,7 +11113,6 @@ Créé par l’ordonnance constitutive du 18 octobre 1945, le CEA a vu son statu
 - la mission d’enseignement et d’encadrement de thèses (INSTN), le CEA s’impliquant fortement dans la transmission du savoir et la formation par la recherche dans ses domaines d’expertise en promouvant la recherche de partenariats avec les établissements d’enseignement supérieur. Concernant le secteur du nucléaire civil, le CEA a comme objectif stratégique de répondre aux nouveaux défis d’ordre scientifique, technique ou socioéconomique (optimisation technico-économique par les industriels, acceptabilité de l’électronucléaire par les citoyens), notamment dans les domaines de gestion à long terme des déchets nucléaires, de démantèlement et d’assainissement des anciennes installations nucléaires et de l’acquisition des connaissances des effets sur l’homme et sur l’environnement des rayonnements ionisants. En 2009, de nouvelles priorités ont été assignées à l’établissement en matière de développement de filières industrielles performantes dans les énergies nouvelles. À plus long terme, la stratégie de recherche du CEA prépare l’émergence de générations futures de réacteurs (« génération IV ») de nature à satisfaire durablement les besoins énergétiques du pays tout en préservant l’environnement. Elle s’inscrit dans un cadre de développement de partenariats français, européens ou étrangers avec les organismes de recherche, les universités et les industriels (346 dépôts de brevets, 2.203 dossiers d’invention en vigueur en portefeuille, 97 entreprises créées dans le secteur des hautes technologies depuis 1984, 65 unités mixtes de recherche avec les grands organismes de recherche et d’enseignement supérieur). La stratégie du CEA repose sur le développement de partenariats français, européens ou étrangers qui associent les autres organismes de recherche, les établissements d’enseignement supérieur et les industriels.
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 319 -->
 
 Le CEA est partie prenante des alliances nationales qui coordonnent la recherche française dans les domaines de l’énergie (ANCRE), des sciences de la vie et de la santé (AVIESAN), des sciences et techniques numériques (ALLISTENE) et des sciences de l’environnement (ALLENVIE). Créée au sein du CEA, l'Agence ITER France (AIF) est en charge de la gestion de la contribution française, de l'accueil de l'organisation internationale sur le site de Cadarache, de la préparation du site, de l'élaboration des dossiers de sécurité et de sûreté et du démantèlement de l’installation à la fin de son exploitation. Le 5 juillet 2006, le CEA a signé avec l’Etat un contrat d’objectifs sur la période 2006-2009, qui couvre l’ensemble de ses activités civiles. Ce contrat renforce et étend les missions du CEA à la recherche sur les énergies non émettrices de gaz à effet de serre, au premier rang desquelles l’énergie nucléaire. Un nouveau contrat de performance est à ce jour en cours de négociation entre l’organisme et ses tutelles pour une durée de quatre ans. Il prendra en compte les conclusions de l’évaluation conduite par l’AERES ainsi que les conclusions de l’audit conduit en matière de RGPP.
 
@@ -11456,7 +11152,6 @@ Le CEA est partie prenante des alliances nationales qui coordonnent la recherche
 #### Etat prévisionnel des recettes et des dépenses (EPRD) voté pour 2010 du CEA civil
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 Sur le périmètre de l’ensemble des activités du CEA, l’EPRD 2010 présente un solde de gestion négatif (retracé sur la seule composante civile), à -18,700 M€ : 4.238,100 M€ de recettes (ressources ; +344,000 M€, +8,8%) et 4.256,800 M€ de dépenses (emplois ; +362,700 M€, +9,3%). La hausse des ressources résulte pour l’essentiel des crédits notifiés dans le cadre du Plan de relance 2009-2010 (pour 51,500 M€), des financements externes pour les activités civiles et défense (+87,500 M€, +11,0%), des fonds dédiés au démantèlement des installations civiles et défense (+138,400 M€, +24,4%). Le budget civil s’établit à 2.568,000 M€ en ressources (+262,900 M€ ; +11,4%) et à 2.586,700 M€ en emplois (+281,600 M€ ; +12,2%), et dégage un solde de gestion prévisionnel négatif : -18,700 M€, du aux servitudes afférentes au TGCC (Très grand centre de calcul). Reconduisant l’effectif moyen budgété (EMB) global au niveau de celui inscrit à l’EPRD 2009 (soit 11.220), il est construit sur la base des éléments suivants :
 
@@ -11473,7 +11168,6 @@ Sur le périmètre de l’ensemble des activités du CEA, l’EPRD 2010 présent
 - le PMLT couvrant la période 2009-2023 de la Direction des applications militaires (DAM). Les financements de l’Etat recouvrent la subvention dite « civile » (1.030,900 M€ au PLF 2010 : 500,600 M€ du MESR, 495,300 M€ pour le MEEDDM et 35,000 M€ du ministère de la Défense), et un transfert spécifique représentant la contribution directe de l’Etat au projet ITER, pour 61,900 M€. L’évolution de la subvention civile entre la LFI 2009 et le PLF 2010 (+29,000 M€ arrondis) se décline comme suit : +19,100 M€ (+4,0%) sur la subvention récurrente du programme 172 (programmes du CEA, pour 10,000 M€ ; ajustement des crédits de l’action 13 « TGIR », pour 9,100 M€), 0,100 M€ sur la dotation afférente aux post-doctorants ministériels du MESR relevant du programme 172 (20 contrats notifiés en année pleine, contre 22 en 2009), +10,000 M€ sur la subvention du programme 190 (principalement positionnés sur l’action 2 « Nouvelles technologies de l’énergie »). Bien qu’en retrait (+15,0% affichés à l’EPRD 2009), la progression des recettes externes prévisionnelles, à 831,000 M€, reste soutenue (+59,900 M€, +7,8%), le dividende AREVA affecté au « budget recherche » étant reconduit à 84,500 M€. Les principales variations proviennent des partenaires industriels du secteur du nucléaire (268,200 M€, +5,8% ; accords de coopération relatifs aux réacteurs et à leur sûreté, aux combustibles nucléaires, à la maîtrise des risques et aux programmes de systèmes futurs), des autres partenaires industriels (177,300 M€, +12,9%), aux fonds dits « ministériels » (142,100 M€, +11,1% ; ANR, OSEO Innovation, Fonds de compétitivité des entreprises) et de l’Union européenne (69,300 M€, +24,4%). Conformément à la règle d’affectation (fixée à la création du Fonds de démantèlement en 2001, le solde du dividende (104,000 M€) est affecté au financement du Fonds dédié civil. Les recettes des fonds dédiés aux activités de démantèlement et d’assainissement (civil et défense) sont inscrites à hauteur de 590,900 M€ : 318,800 M€ provenant du Fonds dédié civil (+88,100 M€, la progression du budget des opérations tenant compte des opérations de mise à l’arrêt du réacteur « Phenix » et de la prise en charge du coût de main d’œuvre des personnels affectés aux missions du Fonds, pour 34,000 M€), et 272,100 M€ provenant du Fonds dédié défense (+17,600 M€ pour les opérations de mises à l’arrêt définitif, de démantèlement, de reprise et de conditionnement des déchets sur l’usine UP 1 de Marcoule), montant conforme au contrat 2005-2010 signé avec la maîtrise d’œuvre en octobre 2006. L’effectif physique engagé du CEA prévu fin 2010 s’établit à 16.008 agents au total : 11.276 pour les unités civiles (stabilité) et 4.732 (+252) pour les unités Défense. Pour l’ensemble du CEA, l’effectif moyen budgété (EMB) annuel est prévu à hauteur de 15.952 (+252 par rapport au budget 2009) :
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 321 -->
 
 - 11.220 pour les UC (stabilité), soit 11.046 ETPT en regard d’un plafond d’emplois arrêté à 11.637 ETP au projet annuel de performance pour 2010 ;
 
@@ -11488,7 +11182,6 @@ Sur le périmètre de l’ensemble des activités du CEA, l’EPRD 2010 présent
 - programme « NRBC » (lutte contre le terrorisme nucléaire, radiologique, biologique et chimique) : 11,000 M€ (-0,100 M€, -0,9%). Compte tenu des dépenses spécifiques prévues dans le cadre du Plan de relance 2009-2010 (45,500 M€), du projet « CRATANEM » (1,800 M€) et du TGCC (27,300 M€), les dépenses du périmètre « Programmes » ainsi élargi sont comptabilisées à 1.300,200 M€.. Dans le domaine de l’Energie, la plus forte progression se focalise sur le sous- segment « Nouvelles technologies pour l’énergie » (+35,4%, après +46,9% en 2009) dont les recherches s’inscrivent dans le cadre du « Grenelle de l’Environnement » (hydrogène et piles à combustible, projet de création d’une société civile chargée de prendre le relais du CEA pour la démonstration industrielle d’une filière de biocarburants de 2ème génération « BTL » à Bure-Saudron, photovoltaïque, stockage et rationalisation énergétique) et s’appuient sur l’implication du CEA dans les pôles de compétitivité « Tenerrdis » (Rhône-Alpes »), « Capenergies » (Provence-Alpes-Côte d’Azur et Corse) et « S2E2 » (Centre). S’agissant du sous-segment « Grands outils du développement nucléaire » (+5,2%), le cadrage financier 2010 de la DEN prévoit le lancement de la contractualisation pour l’approvisionnement nourricier du « Réacteur Jules Horowitz » suite aux premiers résultats des opérations de qualification menées en 2009. La réduction du volume financier du sous-segment « Systèmes industriels nucléaires du futur » (-9,8%) tient compte de l’arrêt de la centrale « Phénix » mais prévoit le lancement de l’étude APS du projet « Astrid » (« Advanced Sodium technological Reactor for industrial Demonstration »), étape-clé pour disposer de la démonstration des atouts d’un réacteur de 4ème génération, et les compléments à l’étude de faisabilité du réacteur expérimental à neutrons rapides refroidis au gaz « Allegro ». Hormis le sous-segment « Recherche fondamentale » (-0,9%), les activités de recherche dans le domaine des TIS poursuivent leur développement sous l’effet de la montée en puissance du programme national « Nano-Innov » qui concerne les sous-segments « Technologies des systèmes numériques » (+15,3%) et « Micro-nanotechnologies » (+2,0%), avec un objectif d’implantation des Centres d’intégration de Saclay (RTRA « Digitéo » au sein du pôle de compétitivité « System@tic ») et de Grenoble (sur le campus « Minatec ») en 2010. Considéré comme rentré dans une phase de maturité scientifique et technique, les moyens consacrés au programme interministériel « NRBC » sont reconduits et les nouveaux projets seront soumis à un réexamen annuel. Il s’attachera à mobiliser les ministères concernés et le SGDN sur les perspectives de transferts technologiques pour certaines innovations en détection et identification. Hors Plan de relance, les moyens affectés aux TGIR et TGE (77,500 M€, +11,8%), où le CEA représente la France (souvent aux côtés du CNRS) dans les instances de pilotage de ces infrastructures nationales ou internationales, sont globalement conformes à ceux retracés au PLF 2010. Certaines opérations du périmètre ministériel (« Xfel » et « Fair », « ICOS/IAGOS », « Prace ») et le TGCC sont regroupés sous l’intitulé « Autres TGE d’accueil » (soit 6,000 M€ globalisés).
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 Les dépenses d’enseignement et de formation (30,800 M€, +10,4%) regroupent les contrats de thèse financés partiellement ou totalement par le CEA (effectif moyen de doctorants rémunérés ou cofinancés prévu à hauteur de 1.032, contre 864 en 2009 et 769 en 2008) et le budget de fonctionnement de l’Institut national des sciences et techniques nucléaires (INSTN ; 114 salariés du CEA), établissement d’enseignement supérieur placé sous la tutelle des ministères chargés de l’Enseignement supérieur et de l’Industrie. Les dépenses de démantèlement et d’assainissement s’élèvent à 651,000 M€ (+8,5%), couvertes par les deux Fonds dédiés et la subvention de l’Etat pour ce qui concerne la masse salariale, les nouvelles installations de service et les coûts de support. La progression des dépenses (+89,800 M€, +16,0%) recouvre les priorités suivantes :
 
@@ -11509,7 +11202,6 @@ Les dépenses d’enseignement et de formation (30,800 M€, +10,4%) regroupent 
 Votée à hauteur de 992,366 M€ en LFI 2010, la subvention civile globalisée des ministères chargés de la Recherche et de l’Ecologie s’élève à 1.007,300 M€ au PLF 2011 (+14,934 M€, +1,5%), à structure constante, répartie entre les programmes 172 (MESR : 474,910 M€, soit -25,001 M€ et -5,0%) et 190 (MEEDDM : 532,390 M€, soit +39,935 M€ et +8,1%). S’agissant de la subvention du programme 172, le PLF 2011 retient une évolution des ressources nettes du CEA (+9,499 M€) destinée à couvrir la progression normée de la masse salariale, le soutien aux programmes et l’entretien du patrimoine, ainsi que des mesures d’économie portant à la fois sur les TGIR relevant de l’action 13 (-2,000 M€), justifiée par une amplification de la tarification envers les usagers des infrastructures de recherche telle que préconisée par la révision générale des politiques publiques et la prise en compte de l’évolution de la charge fiscale de l’établissement (-32,500 M€ ; application du décret n° 2007-566 du 16 avril 2007 procédant à la refonte des règles de déduction à la TVA, les subventions de l’Etat sans lien direct étant désormais hors champ), suite à la révision du coefficient de déduction de la TVA, désormais plus favorable à l’établissement. S’agissant de la subvention du programme 190, le PLF 2011 retient une évolution des ressources nettes affectées aux programmes scientifiques du CEA (+7,435 M€) destinée au soutien aux programmes dans le domaine de l’énergie, une mesure d’économie au titre de la TVA récupérable (-32,500 M€), équivalente à celle prévue au programme 172, et la dotation de la nouvelle action 15 (« Charges nucléaires de long terme des installations du CEA ») du programme, identifiant désormais les moyens dédiés au Fonds dédié aux activités de démantèlement et d’assainissement des installations nucléaires civiles (+65,000 M€) par redéploiement de crédits permis par l’économie fiscale globale. A structure courante, la subvention civile globalisée des ministères chargés de la Recherche et de l’Ecologie s’élève à 1.196,300 M€ au PLF 2011 (+203,934 M€, +20,6%), répartie entre les programmes 172 (MESR : 517,410 M€, soit +17,499 M€ et +3,5%) et 190 (MEEDDM : 678,890 M€, soit +186,435 M€ et +37,9%).
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 323 -->
 
 Les importantes mesures de périmètre concernent l’inscription, en recettes du budget de l’Etat, du montant du dividende AREVA traditionnellement budgété au budget propre du CEA civil à hauteur de 189,000 M€, recouvrant le financement du Fonds dédié civil (pour 104,000 M€ à l’EPRD 2010, conformément au règlement financier en vigueur de celui-ci) et le soutien au budget de recherche (soit le solde, pour 85,000 M€) et leur budgétisation. Elle est inscrite à parité entre les programmes 172 (+42,500 M€) et 190 (+42,500 M€) pour ce qui concerne le soutien au budget de recherche, et en totalité sur le programme 190 (+104,000 M€) pour ce qui concerne les moyens du Fonds dédié civil. Les crédits du Fonds sont ainsi retracés à hauteur de 169,000 M€ (soit 65,000 M€ redéployés par économie fiscale équivalente et 104,000 M€ de budgétisation de la fraction du dividende AREVA antérieurement affectée au Fonds) à l’action 15 du programme 190, nouvellement créée. Complétant la subvention récurrente du programme 172, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme reconduit la répartition de 2010, soit 20 contrats (240 « mois post-docs ») et 0,723 M€ retracé au tableau de financement de l’Etat. Pour information, le CEA continuera de porter auprès de l’Agence ITER-France la contribution de l’Etat au projet ITER, reconduite à titre prévisionnel à 61,900 M€ (titre 6) au PLF 2011.
 
@@ -11543,7 +11235,6 @@ Les importantes mesures de périmètre concernent l’inscription, en recettes d
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11597,7 +11288,6 @@ Dans le cadre des programmes d’investissements d’avenir financés par les cr
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 325 -->
 
 #### CNRS - CENTRE NATIONAL DE LA RECHERCHE SCIENTIFIQUE (CNRS)
 
@@ -11612,7 +11302,6 @@ Le Centre national de la recherche scientifique est un EPST placé sous la tutel
 - recentrer la direction du Centre sur la vision stratégique, l’anticipation et l’animation des Instituts. Ainsi, 3 Pôles transverses vont être créés pour éviter la fragmentation de la recherche. Ces pôles exerceront ainsi la mission d’intégration scientifique à partir de trois thèmes porteurs : « Le développement durable au service de l’homme » ; « Origine et maîtrise de la matière, nanosciences et nanotechnologies » ; « La société en réseau ». Enfin le CNRS est présent dans l’ensemble des 5 alliances thématiques créées en 2009 et 2010 : AVIESAN (sciences de la vie), ANCRE (énergie), ALLISTENE (informatique), ALLENVI (environnement) et ATHENA (sciences humaines et sociales).
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p326-t144 pages=326 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11655,7 +11344,6 @@ Le budget primitif pour 2010 s’inscrit à la fois dans la réforme organisatio
 - poursuite d’une politique des ressources humaines attractive et dynamique dans le cadre du « Plan Carrières 2009-2011 » présenté par la ministre de l’Enseignement supérieur et de la Recherche le 20 octobre 2008 : mise en place de 80 nouvelles chaires CNRS-universités en 2010 (stratégie scientifique commune visant au co-recrutement de maîtres de conférences, accueillis en délégation au CNRS pour 5 ans renouvelables avec décharge des 2/3 de leurs services d’enseignement et l’octroi d’une dotation de fonctionnement et d’une prime), recrutement de 415 chercheurs (400 concours, 11 accueils en détachement, 4 titularisations de chercheurs handicapés) sur 432 postes libérés (325 retraites et 107 autres départs, 17 postes étant redéployés vers la campagne IT), recrutement par concours de 600 ingénieurs et techniciens
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 327 -->
 
 (505 retraites, 194 autres départs, 17 postes redéployés de la compagne chercheurs, réserve de 60 postes pour réintégrations et de 56 postes pour titularisation de personnels handicapés), montée en régime de la prime d’excellence scientifique et refonte des critères de modulation de la prime de participation à la recherche scientifique (PPRS) ;
 
@@ -11682,7 +11370,6 @@ Le budget primitif pour 2010 s’inscrit à la fois dans la réforme organisatio
 - de transferts d’emplois au 1er janvier 2010 (-4 ETP, soit -4,00 ETPT) vers les programmes 129 (-3 ETP chargés de mission transférés près les Secrétaires généraux des affaires générales [SGAR] ; -0,233 M€) et 150 (-1 ETP gageant la création du poste de chef de service [SSRI] au MESR ; -0,127 M€). Comparé aux 607,182 M€ inscrits au budget primitif de 2009, le montant des ressources propres 2010 apparaît en léger retrait (605,927 M€ ; -1,254 M€ ; -0,2%) et reconduit les grandes tendances observées sur le second semestre
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 2009 tout en se situant en retrait des ultimes prévisions de la DM 2 (rappel : 699,293 M€) qui prenait toutefois en compte un changement de méthode de comptable (systématisation des droits constatés sur les subventions d’investissement, dont l’impact était estimé à environ 25,000 M€ sur l’exercice 2009). Dans le détail, par origine de financement, elles recouvrent :
 
@@ -11703,7 +11390,6 @@ Le budget primitif pour 2010 s’inscrit à la fois dans la réforme organisatio
 - les TGE intégrés au sein des Instituts car pilotés par eux (LNCMP, LOA, ILE/ILI, CDS, RESIF-EPOS, KM3/EMSO, LSST, flotte océanographique) ;
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 329 -->
 
 - les réseaux de plates-formes technologiques, également pilotés et financés par les Instituts (RMN, Centrales nanotechnologiques, Ecotrons, Grilles nationale de production, réseau national « Celphedia »). Les crédits ventilés sur les groupes de disciplines (GD) s'élèvent à 541,734 M€ (+9,5%) en privilégiant les GD :
 
@@ -11726,7 +11412,6 @@ Le budget primitif pour 2010 s’inscrit à la fois dans la réforme organisatio
 - et les opérations immobilières (en cours ou nouvelles), pour 76,407 M€ en AE (61,038 M€ en 2009). La programmation immobilière prend en compte un volume important d’opérations en cours, pour 76,367 M€ en AE et 25,575 M€ en CP et ne prévoit qu’une seule opération nouvelle en 2010 (contre 9 en 2009) : l’extension du Laboratoire national des champs magnétiques pulsés (Toulouse), pour 0,040 M€ en AE et en CP. Sur le volet immobilier, la réduction des CP au budget primitif est à mettre en lien avec les reports de crédits non consommés issus de la gestion 2009 et à inscrire en DM 1 pour 2010, suite à la comptabilisation désormais systématique des subventions d’investissement en « droits constatés » (crédits ouverts en contrepartie sur l’exercice pour la totalité du montant notifié, indépendamment de la planification annuelle des dépenses). Perspectives 2011
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 A structure constante, la SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 2.523,320 M€ (+20,578 M€, +0,8%) au PLF 2011. Cette évolution intègre - l’extension en année pleine du relèvement du point fonction publique intervenue au 1er juillet 2010 (+4,701 M€), - le relèvement du taux de cotisation employeur aux pensions civiles et à l’allocation temporaire d’invalidité porté à 65,72% au 1er janvier 2011 (+29,383 M€), - le financement de mesures catégorielles ciblées (+11,467 M€ : poursuite de la tranche 2011 du « Plan Carrières 2009-2011 », nouvel espace statutaire de la catégorie B relative aux 4.057 techniciens de la recherche concernés) - ainsi qu’une réduction des dépenses (-24,972 M€ : TGIR, fonctionnement courant et rendu de crédits au titre du « Plan de relance de l’investissement public 2009-2010 ») s’inscrivant dans la norme générale d’économies de fonctionnement applicable aux opérateurs de l’Etat. Les crédits budgétés sur l’action 13 du programme au titre des TGIR sont portés à 186,923 M€ (+47,115 M€), sous le double effet de l’extension du périmètre des opérations (+51,615 M€, par redéploiement de crédits entre actions du programme), désormais mises en cohérence avec la budgétisation propre du CNRS, et d’une économie (-4,500 M€) justifiée par une amplification de la tarification envers les usagers des infrastructures de recherche telle que préconisée par la révision générale des politiques publiques. A structure courante, la SCSP pour 2011 est ramenée à 2.523,044 M€ (+20,302 M€ et +0,8%) sous l’effet d’une mesure de transfert d’emplois entre opérateurs du programme (-4 emplois statutaires de niveau ingénieur d’études de 1ère classe : -4 ETP, soit -4,0 ETPT et -0,276 M€), au 1er janvier 2011. En gage partiel du relèvement autorisé du plafond d’emplois de l’ANR (+65 ETP), de l’attribution de contrats post-doctoraux supplémentaires à l’INRIA (+15 ETP) et d’une mesure de transfert d’emplois vers le programme 150 (+10 ETP) concernant les DRRT et les responsables fonctionnels au sein de la DGRI, la répartition du dispositif post-doctoral relevant de l’action 1 du programme est réduite en 2011 pour le CNRS (-62 contrats, -62 ETP en année pleine). Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme s’établit ainsi à 128 contrats pour 2011, soit 1.536 « mois post-docs » et 4,467 M€. Le plafond d’emplois de l’établissement est ainsi ramené de 28.740 ETP en 2010 à 28.674 ETP en 2011  (-66 ETP).
 
@@ -11752,7 +11437,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 331 -->
 
 <!-- tableau id=p331-t123 pages=331 -->
 - **Unité** : (en milliers d’euros)
@@ -11806,7 +11490,6 @@ Genopole, constitué depuis le 20 février 2002 sous la forme d’un groupement 
 - en favorisant la mise en place de plates-formes technologiques ainsi que le transfert et la valorisation de la recherche ;
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 - en contribuant à la mise en place d’enseignements de haut niveau en génomique, thérapie génique, et bioinformatique ; en participant à l’animation scientifique du site d’Evry, du centre de l’Essonne et plus généralement de l’Ile-de-France et en apportant son soutien au développement d’infrastructures au sein de ce site. Parc d’innovation centré sur les sciences du génome, Genopole rassemble en un même lieu 2.180 personnes, réparties au sein de 21 laboratoires académiques, de 17 plate-formes mais aussi de 67 entreprises dont Genopole a soutenu la création, le développement ou l’implantation sur le site.
 
@@ -11828,7 +11511,6 @@ Voté par le Conseil d’administration du 8 janvier 2010, le budget s’établi
 - les achats de biens et de services extérieurs, pour 3,842 M€ (+0,027 M€, +0,7%), en augmentation par l’intégration des charges de locations immobilières relatives à l’Institut de Biologie systématique et synthétique (ISBB), fondé en 2009, et l’essentiel des dépenses d’animation scientifique et industrielle ;
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 333 -->
 
 - la rémunération des autres prestataires extérieurs (études comptables et juridiques, publications diverses, actions thématiques incitatives de Genopole ou ATIGE s'adressant à des chercheurs statutaires et visant la réalisation de projets de recherche s'inscrivant dans les domaines d'intérêt de Genopole : génomique, post-génomique, bio-informatique, bio-physique…), pour 2,818 M€. ;
 
@@ -11870,7 +11552,6 @@ La subvention de Genopole est reconduite au PLF 2011 à hauteur de 3,000 M€. L
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -11913,7 +11594,6 @@ L’IHEST est un établissement public administratif institué par le décret n�
 - l'économie de la recherche et de l'innovation ;
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 335 -->
 
 - la philosophie, l’éthique, l’histoire des idées et des sciences ;
 
@@ -11941,7 +11621,6 @@ Approuvé par le Conseil d’administration du 25 novembre 2009, le budget prév
 A structure constante, la subvention de l’IHEST est reconduite au PLF 2011 à hauteur de 1,639 M€. Compte tenu du relèvement du plafond d’emplois (+2 ETP, soit +2,00 ETPT) autorisé pour 2010, le PLF 2011 prévoit une mesure équivalente de transfert d’emplois à partir des EPST, au 1er janvier 2011 (+0,167 M€). A structure courante, la subvention est ainsi arrêtée à 1,805 M€ au PLF 2011, le plafond d’emplois de l’Institut étant porté de 8 ETP à 10 ETP.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p336-t163 pages=336 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11974,7 +11653,6 @@ Depuis le décret n° 86-382 du 12 mars 1986, l’Institut national d’études 
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 337 -->
 
 #### Budget primitif voté pour 2010 de l’INED
 
@@ -11985,7 +11663,6 @@ En progression par rapport à l’exercice 2009, le budget primitif 2010 (21,735
 - l’attribution de 4 primes d’excellence scientifique (PES) supplémentaires dont l’objet est de valoriser l’excellence et la performance au sein des EPST en récompensant les meilleurs chercheurs (+0,024 M€, soit 4 attributions budgétées au montant annuel moyen de 6.000 €). Ces dispositions sont complétées par une dotation spécifique de 0,400 M€ destinée à assurer la sécurisation et la modernisation du système d’information des ressources humaines (SIRH) ainsi que par le financement d’une chaire mixte dans le cadre de la mise en œuvre du nouveau dispositif entre les organismes de recherche et les universités (+0,040 M€). La répartition du dispositif post-doctoral relevant du programme 172 est reconduite à 1 contrat pour 2010 (0,035 M€), soit 12 « mensualités post-docs ». Compte tenu de la forte croissance des ressources propres, la part des SCSP dans le budget primitif de l’organisme est ramenée de 87,4% en 2009 à 75,1% pour 2010. Les ressources propres sont estimées à 5,403 M€ (+3,131 M€, +137,8%). Les co-financements du projet « ELFE » (Etude longitudinale française depuis l’enfance, suivi d’une cohorte de 20.000 enfants de la naissance à l’age adulte) » viennent abonder la ligne « Subventions sur projet ou programme de recherche » (5,253 M€ au total) à hauteur de 3,253 M€. Les autres ressources contractuelles ou finalisées proviennent principalement du PCRDT et de l’ANR (programme « Blanc », appels à projet « Réaménager les ménages », « MAFE », « TéO » et « Census » notamment). Les recettes issues de la valorisation de l’activité de recherche s’établissent à 0,135 M€ (+0,025 M€, +22,7%), les autres subventions et produits à 0,015 M€ (-0,017 M€, -53,1%). Les charges de personnel sont estimées à 14,493 M€ et représentent 66,7% du budget 2010. Elles se répartissent entre 12,560 M€ de masse salariale limitative (+0,566 M€, +4,7%) pour 195,0 ETPT (159,7 titulaires et 35,3 non titulaires) et 1,933 M€ de masse salariale indicative (53,0 ETPT financés intégralement sur ressources propres, dont 27 ETPT supplémentaires liés à la mise en œuvre du projet « ELFE »). Les charges de fonctionnement et d’investissement annuel s’élèvent à 7,242 M€ (+2,067 M€, +39,9%). Cette forte augmentation est essentiellement liée à la mise en œuvre du projet « ELFE ».
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 En complément du relèvement de la masse salariale indicative, les augmentations respectives des lignes « Formation permanente » (+0,018 M€, +18,6%) et « Actions sociales » (+0,043 M€, +20,5%) doivent permettre à tous les agents de bénéficier des actions de formation, des prestations de l’Association d’action et d’entraide sociale, et de la restauration. Les crédits alloués pour la sécurisation des systèmes d’information (soit 0,400 M€) sont ventilés entre les services informatique d’une part, patrimoine, logistique et prévention d’autre part. Des économies substantielles sont réalisées sur les dépenses d’investissement annuel, à 0,799 M€ (-0,219 M€), le remboursement de l’emprunt contracté lors de l’achat des locaux arrivant à son terme. Elles ne représentent dès lors plus que 3,7% du budget, contre 5,7% en 2009. Aucune opération d’investissement pluriannuelle n’a été programmée par l’établissement.
 
@@ -12030,7 +11707,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 16,3
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 339 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12063,7 +11739,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 16,3
 Régi par le décret n° 85-831 du 2 août 1985, l’Institut national de recherche en informatique et en automatique (INRIA) est placé sous la double tutelle des ministères en charge de l’Industrie et de la Recherche. Le texte de base est le décret du 2 août 1985. Jouant un rôle fédérateur au sein de la communauté scientifique dans le domaine des recherches fondamentales et appliquées des sciences et technologies de l'information et de la communication (STIC), l’INRIA a pour mission d'entreprendre des recherches fondamentales et appliquées, de réaliser des systèmes expérimentaux, d'organiser des échanges scientifiques internationaux, d'assurer le transfert et la diffusion des connaissances et du savoir-faire, de contribuer à la valorisation des résultats des recherches, de participer, notamment par la formation, à des programmes de coopération pour le développement, d'effectuer des expertises scientifiques et de contribuer à la normalisation. Dans le cadre de 7 grands défis prioritaires du nouveau « Plan stratégique 2008-2012 », 151 équipes-projets se sont vu confier des objectifs scientifiques très focalisés, au sein des 8 Centres de recherche régionaux (Rocquencourt, Rennes, Sophia-Antipolis, Grenoble, Nancy, Bordeaux, Lille et Saclay). Parmi ces équipes, 121 sont communes avec les différents partenaires de l’INRIA (CNRS, universités, grandes écoles). Le Plan stratégique 2008-2012 énonce les défis scientifiques et technologiques à relever et précise les contributions de l’INRIA aux pôles d’excellence nationaux. Il marque également la volonté de l’Institut de s’inscrire dans une politique active de partenariats académiques et industriels, et réaffirme sa place au sein de l’Espace européen de la recherche. Partenaire du monde industriel avec la priorité de favoriser le transfert et la création d'entreprises (environ 80) notamment par sa filiale INRIA-Transfert, promoteur de quatre fonds d'amorçage, l’INRIA a développé d'importantes relations internationales (participation à plus de 100 actions du PCRDT, membre du Consortium ERCIM -European Research Consortium for Informatics and Mathematics- regroupant 17 organismes de recherche européens). L’INRIA s’est impliqué, ainsi que le prévoyait son contrat d’objectifs 2006-2009, dans le développement des Pôles de compétitivité, notamment ceux à vocation mondiale. Les collaborations avec les meilleures équipes mondiales et l’accueil de  nombreux jeunes scientifiques étrangers ont été amplifiés, et les actions de coopération portent prioritairement sur l'Asie et l'Amérique du Nord. Au cours de la dernière période, l’INRIA a infléchi ses grandes lignes d’action pour s’aligner sur la stratégie nationale de recherche et d’innovation et prendre en compte les récentes évolutions du paysage français, dont celui des STIC. Ces inflexions se sont traduites par la signature d’un accord cadre CPU-INRIA en décembre 2009 et par la signature d’une quarantaine de conventions de partenariat avec des établissements d’enseignement supérieur et de recherche. Par ailleurs, la création d’un Institut des sciences informatiques et de leurs interactions (INS2I) au sein du CNRS a permis de poser les conditions nécessaires à une meilleure coordination en matière de sciences informatiques au niveau national. Un comité de concertation a ainsi été créé entre le CNRS et l’INRIA avec l’objectif d’harmoniser les modes de fonctionnement de ces deux organismes de recherche nationaux avec les établissements d’enseignement supérieur. L’INRIA joue un rôle de premier plan dans l’animation de l’alliance des sciences et technologies du numérique (ALLISTENE), qui regroupe la CDFI (Conférence des directeurs d’écoles et formations d’ingénieurs), le CEA, le CNRS, la CPU (Conférence des présidents d’université), l’INRIA et l’Institut Télécom.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p340-t347 pages=340 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12092,7 +11767,6 @@ Régi par le décret n° 85-831 du 2 août 1985, l’Institut national de recher
 Le budget 2010 de l’INRIA témoigne à la fois de l’engagement de l’Etat dans le domaine des STIC et du dynamisme de l’établissement. Voté à 220,116 M€ (+20,826 M€, +10,5%) hors produits et charges calculés, le budget maintient et amplifie même le rythme déjà relevé des budgets 2008 et 2009 (respectivement : +10,606 M€ et +12,813 M€). Le budget 2010 est financé à hauteur de 166,567 M€ (76,4%) par les SCSP relevant du programme 172. La SCSP récurrente inscrite sur l’enveloppe des crédits du programme 172 et notifiée au PLF 2010 s’élève à 163,531 M€ (+8,640 M€ par rapport à la LFI 2009, +5,6%). Sa progression courante intègre le financement du relèvement du taux global de cotisation aux pensions civiles et à l’allocation temporaire d’invalidité (part employeur portée de 60,76% à 62,47% au 1er janvier 2010 : +0,724 M€) et par un relèvement de 0,5% du point fonction publique programmée au 1er juillet 2010 à 55,4253 € (+0,621 M€).
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 341 -->
 
 Dans la continuité du « Plan carrières 2009-2011 » présenté le 20 octobre 2008, la subvention prévoit également 3 mesures intéressant la situation des personnels :
 
@@ -12115,7 +11789,6 @@ Dans la continuité du « Plan carrières 2009-2011 » présenté le 20 octobre 
 - la création de 30 emplois statutaires au 1er octobre 2010 (+7,50 ETPT).
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 Cette dernière mesure traduit une priorité très marquée en faveur de l’Institut, conformément aux engagements pris dans le contrat quadriennal. Les nouvelles affectations concerneront d’abord les trois nouveaux Centres de Bordeaux, Lille et Saclay. La progression de la masse salariale limitative(+6,710 M€, +6,2%) est conforme aux mesures notifiées au PLF 2010. L’évolution prévisionnelle des dépenses de personnel hors plafond (+6,109 M€, +23,0%) suit celle des ressources propres sur contrats de recherche. En 2010, l’INRIA prévoit d’accueillir 44 enseignants-chercheurs en délégation. Les charges de fonctionnement et d’investissement annuel s’élèvent à 54,878 M€. Les moyens de l’agrégat 1 s’élèvent à 17,873, reconduisant les dotations du budget 2009 (17,876 M€). En marge des moyens répartis par le Centre (14,538 M€), une enveloppe de 3,335 M€ est identifiée pour les actions thématiques transverses. Au sein de l’agrégat 2, les lignes « Moyens scientifiques communs des unités » (4,390 M€), « Valorisation de la recherche » (2,525 M€), « Information scientifique et technique (IST) et communication » (4,683 M€) constituent les principaux postes de dépenses. S’agissant de l’agrégat 3, il convient de souligner la minoration de la ligne « Gros travaux », à 0,681 M€ (-0,279 M€, -12,0%). Conséquence de l’ouverture de l’antenne parisienne du CRI Paris-Rocquencourt, la ligne « Locations » est portée à 2,548 M€ (+1,402 M€, +122,3%). L’enveloppe consacrée aux opérations d’investissement programmé progresse à 16,863 M€ (+6,118 M€) et représente 7,7% des crédits ouverts (contre 5,4% en 2009), en lien avec l’avancement des opérations déjà initiées. Parallèlement, le montant des autorisations d’engagement est ramené de 17,272 M€ à 11,707 M€ (soit 5,565 M€ ; -32,2%) en raison du choix fait par l’établissement de ne pas lancer de nouvelles opérations immobilières et de concentrer ses ressources sur celles en cours dans les nouveaux centres de Bordeaux, Lille et Saclay, ainsi que sur les unités de Grenoble et Rennes. Le budget inscrit les opérations immobilières suivantes : la poursuite des opérations « DigiteoLabs» et « PCR-I » sur le site de Saclay (4,093 M€), la poursuite des travaux d’extension des locaux des Centres de recherche de Rennes et de Grenoble (respectivement : 2,020 M€ et 0,981 M€), l’équipement des nouveaux locaux de Rennes (0,514 M€), l’acquisition d’un second bâtiment pour l’Unité de Lille (3,315 M€), le lancement des travaux de construction à Bordeaux (3,239 M€).
 
@@ -12126,7 +11799,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 164,
 - les extensions en année pleine du relèvement du point fonction publique intervenue au 1er juillet 2010 et des créations d’emplois statutaires inscrites en LFI 2010 (+1,791 M€ et +22,50 ETPT au tableau des emplois du futur budget primitif pour 2011), - le relèvement du taux de cotisation employeur aux pensions civiles et à l’allocation temporaire d’invalidité porté à 65,72% au 1er janvier 2011 (+1,463 M€), - le financement de mesures catégorielles ciblées (+0,615 M€ : poursuite de la tranche 2011 du « Plan Carrières 2009-2011 », nouvel espace statutaire de la catégorie B relative aux 213,1 techniciens de la recherche concernés) - ainsi qu’une réduction des dépenses (-2,959 M€ : fonctionnement courant et rendu de crédits au titre du « Plan de relance de l’investissement public 2009-2010 ») s’inscrivant dans la norme générale d’économie de fonctionnement applicable aux opérateurs de l’Etat. Les crédits budgétés sur l’action 13 du programme au titre des TGIR (soit 0,290 M€) correspondent à la participation de l’INRIA (1%) au budget 2011 de la société civile GENCI (reconduit à 29,000 M€ au total : 17,800 M€ pour la composante « moyens nationaux » et 11,200 M€ pour le programme européen « Prace »).
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 343 -->
 
 L’évolution du plafond d’emplois de l’INRIA (+15 ETP) s’explique par l’attribution de contrats post-doctoraux supplémentaires. Les crédits correspondants aux 102 contrats (1.224 « mois post-docs ») répartis en 2011 (soit 3,560 M€) sont inscrits sur l’action 1 du programme au tableau du financement de l’Etat. Le plafond d’emplois de l’établissement est ainsi porté de 1.779 ETP en 2010 à 1.794 ETP en 2011.
 
@@ -12181,7 +11853,6 @@ L’évolution du plafond d’emplois de l’INRIA (+15 ETP) s’explique par l�
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p344-t150 pages=344 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12218,7 +11889,6 @@ Créé en 1964, l’INSERM est un établissement public à caractère scientifiq
 - assurer cohérence et efficacité des actions dans le cadre de l’Alliance nationale pour les sciences de la vie et de la santé.
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 345 -->
 
 <!-- tableau id=p345-t157 pages=345 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12245,7 +11915,6 @@ Créé en 1964, l’INSERM est un établissement public à caractère scientifiq
 Le budget primitif 2010 de l’Institut national de la santé et de la recherche médicale (INSERM) traduit la nouvelle organisation mise en place sous forme de 10 Instituts thématiques et s’établit à 742,587 M€ (+27,575 M€, +3,9%). Le budget 2010 est financé à hauteur de 536,587 M€ (soit 72,3 %, contre 73,1% en 2009) par les SCSP relevant du programme 172. Le montant de la subvention récurrente relevant du programme 172 inscrite au PLF 2010 s’établit à 534,842 M€ (+15,781 M€, +3,0%). Elle intègre la hausse du taux de cotisation aux pensions civiles et de l’allocation temporaire d’invalidité (ATI) porté à 62,47% au 1er janvier 2010 (+3,016 M€) et la revalorisation du point fonction publique (+0,5%) programmée au 1er juillet 2010, dont la valeur annuelle pondérée sera portée à 55,4253 € (+2,607 M€). Dans la continuité du « Plan Carrières » 2009, l’établissement bénéficie de 116 attributions supplémentaires de primes d’excellence scientifique (PES) au taux moyen de 6.000 € (+0,696 M€) et d’une enveloppe destinée à favoriser les campagnes de recrutement chercheurs et les possibilités de promotions par l’amélioration de la structure des emplois (+1,300 M€). La mesure transversale aux EPST de réduction de l’emploi statutaire intervenue au 1er juillet 2009 (-24 ETP ITA, soit - 12,0 ETPT et -0,424 M€ en 2009) se traduit par une extension en année pleine au PLF 2010 (-12,0 ETPT et -0,431 M€). Enfin, dans le cadre de la mise en place de chaires mixtes avec l’université, l’établissement bénéficie du financement de 20 chaires mixtes (+0,791 M€). Une mesure relative aux moyens d’intervention des Instituts nationaux vient également abonder les crédits de fonctionnement de l’établissement (+7,000 M€). La subvention relevant du programme 172 et correspondant à la répartition du dispositif post-doctoral ministériel est ramenée à 1,745 M€, soit 50 contrats ou 600 « mensualités post-docs ». Les ressources propres progressent (206,000 M€ ; +13,490 M€ ; +7,0%) après une augmentation (+37,510 M€ et +24,2%) affiché au budget primitif 2009.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 Les financeurs ayant les contributions en forte progression sont :
 
@@ -12254,7 +11923,6 @@ Les financeurs ayant les contributions en forte progression sont :
 - les associations et fondations (35,350 M€ contre 26,950 M€ en 2009, soit +8,4%) dont l’ARC, en raison d’une réorganisation du mode de notification de ses aides, qui versera désormais intégralement ses contributions auprès de l’INSERM quelque soit l’objet de la dépense. En revanche, on note une diminution des produits financiers (0,620 M€, contre 3,400 M€ en 2009 ; -81,8%) et des dons et legs (0,340 M€, contre 0,850 M€ en 2009 : -60,0%). La masse salariale totale est de 489,785 M€, et se décompose en dépenses limitatives (404,285 M€, pour un plafond d’emplois de 5.854,1 ETPT rémunérés totalement ou partiellement sur subventions de l’Etat : 5.083,1 titulaires et 771,0 non titulaires) et indicatives (85,500 M€, pour 2.191,3 ETPT rémunérés exclusivement sur ressources propres). Le plafond d’emplois proposé pour 2010 est conforme à celui arrêté au projet annuel de performance pour 2010 et exprimé, lui, en ETP (8.035,5 ETP, dont 6.200,0 ETP sous plafond). La progression des dépenses limitatives (+1,9%) repose notamment sur la hausse du taux de cotisation patronale aux pensions civiles et à l’allocation temporaire d’invalidité (porté de 60,76% à 62,47%), l’augmentation du point Fonction publique et le « Plan Carrières » 2010. Les campagnes 2010 ont porté sur 84 recrutements de chercheurs statutaires (10 DR et 74 CR) et 108 recrutements ITA (dont 8 dans le cadre de l’intégration des personnes souffrant de handicap). En termes d’accueil, l’INSERM développe ses CDD post-doctorants sur ressources propres et les « contrats chercheurs 3/5 ans » mais maintient au niveau actuel les contrats d’accueil pour hospitaliers et universitaires ainsi que les financements des doctorants « région » et des chercheurs étrangers. L’évolution des dépenses de personnel indicatives (85,500 M€, soit +8,500 M€) est en lien direct avec le niveau des recettes contractuelles. Il convient de noter que l’évolution du budget de formation est tient compte de la rémunération des doctorants de l’Ecole de l’INSERM. Les dépenses de fonctionnement et d’investissement annuels s’élèvent à 237,302 M€ (+6,827 M€ ; +3,0%). Leur progression prend en compte la part de la SCSP dédiée aux moyens d’intervention des Instituts nationaux (+7,000 M€). S’agissant de l’agrégat 1 (195,994 M€ dont 94,126 M€ de SCSP et 101,868 M€ sur RP ; +4,0%), l’institut finance les unités, mais les crédits alloués permettront également de soutenir de nouvelles formations de recherche, dont 4 centres de recherche créés suite, notamment, aux évaluations de l’AERES. Hors soutien des unités, seront également soutenues les actions incitatives programmées (dont « Avenir » : 90 projets, pour 4,400 M€), les interventions scientifiques des ITMOs (3,900 M€), les dépenses d’infrastructures (13,000 M€), l’acquisition d’équipements (2,500 M€), le renouvellement du fonds de maturation et le financement de certaines opérations pour un montant global de 4,750 M€ (l’Institut clinique de la souris à Strasbourg, la plateforme d’expérimentation pré-clinique « Mircen », les infrastructures de recherche de l’Institut Gustave Roussy et les participations aux RTRA et RTRS). S’agissant de l’agrégat 2 (18,909 M€ dont 14,315 M€ sur SCSP et 4,594 M€ sur RP ; -9,6%), la diminution résulte du transfert de certaines actions pilotées par les Instituts, via les unités, au niveau de l’agrégat 1 (activités de recherche sur la grippe A/H1N1, projets du fonds de maturation…). La ligne « Animation et partenariats scientifiques » regroupe les budgets de fonctionnement et une partie des budgets d’animation des ITMOs (3,100 M€). Enfin, pour l’agrégat 3 (22,399 M€, dont 22,184 M€ sur SCSP et 0,215 M€ sur RP ; +6,4%), l’effort financier portera sur les moyens informatiques avec la dématérialisation des processus administratifs, l’extension des fonctionnalités du système d’information dédié aux RH vers les laboratoires, la rédaction assistée et gestion automatisée du suivi des marchés publics et le déploiement du système d’information décisionnel. Les opérations d’investissement programmé (15,500 M€) font l’objet d’une programmation 2010 de 58,037 M€ en AE et 15,500 M€ en CP (soit 6,000 M€ sur SCSP et 9,500 M€ sur RP ; + 44,9%). Dans le cadre des CPER 2007-2013 seront poursuivies les opérations suivantes :
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 347 -->
 
 - Toulouse (Cancéropôle) ;
 
@@ -12271,7 +11939,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 - l’extension en année pleine du relèvement du point fonction publique intervenue au 1er juillet 2010 (+0,944 M€), - le relèvement du taux de cotisation employeur aux pensions civiles et à l’allocation temporaire d’invalidité porté à 65,72% au 1er janvier 2011 (+5,786 M€), - le financement de mesures catégorielles ciblées (+4,103 M€ : poursuite de la tranche 2011 du « Plan Carrières 2009-2011 », nouvel espace statutaire de la catégorie B relative aux 1.074,5 techniciens de la recherche concernés) - ainsi qu’une réduction des dépenses (-7,952 M€ : fonctionnement courant et rendu de crédits au titre du « Plan de relance de l’investissement public 2009-2010 ») s’inscrivant dans la norme générale d’économie de fonctionnement applicable aux opérateurs de l’Etat. L’INSERM émargera désormais à l’action 13 du programme au titre des TGIR (+0,500 M€) pour le financement du Réseau européen des centres d’investigation clinique, inscrit sur la « feuille de route » des TGIR retenues par le MESR. A structure courante, la SCSP pour 2011 est portée à 556,755 M€ (+22,913 M€ et +4,3%) sous le double effet d’une mesure de transfert d’emplois entre opérateurs du programme (-2 emplois statutaires de niveau ingénieur d’études hors classe : -2 ETP, soit -2,0 ETPT et -0,167 M€) au 1er janvier 2011, et au portage de la part dévolue au MESR pour la mise en œuvre du plan national « Cancer 2 » (+19,700 M€). En gage partiel du relèvement autorisé du plafond d’emplois de l’ANR (+65 ETP), d’une part, et d’une mesure de transfert d’emplois vers le programme 150 (+10 ETP) concernant les DRRT et les responsables fonctionnels au sein de la DGRI, la répartition du dispositif post-doctoral relevant de l’action 1 du programme est réduite en 2011 pour l’INSERM (-11 contrats, -11 ETP en année pleine). Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme s’établit ainsi à 39 contrats pour 2011, soit 468 « mois post-docs » et 1,361 M€. Le plafond d’emplois de l’établissement est ainsi ramené de 6.200 ETP en 2010 à 6.187 ETP en 2011 (-13 ETP).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p348-t147 pages=348 -->
 - **Titre** : BUDGET PRÉVISIONNEL 2010 DE L’EPST
@@ -12324,7 +11991,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 349 -->
 
 <!-- tableau id=p349-t137 pages=349 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12343,7 +12009,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 L’IPEV est un groupement d’intérêt public (GIP) composé de 9 membres : ministère de l’Enseignement supérieur et de la Recherche, ministère des Affaires étrangères, CNRS, IFREMER, CEA, TAAF, Météo-France, CNES, Expéditions polaires françaises (EPF). La convention constitutive du GIP et ses modifications successives ont été approuvées par les ministres chargés de la Recherche et du Budget. La mission principale de l’IPEV est de mettre en œuvre des programmes scientifiques dans les régions polaires et subpolaires des deux hémisphères. Agence de moyens et de compétences au service des laboratoires de recherche nationaux, l’IPEV offre des moyens humains, logistiques, techniques et financiers nécessaires au développement de la recherche française dans ces régions. Chaque année, un appel d’offre est lancé auprès de la communauté scientifique pour des programmes de recherche à partir de quatre thèmes (terre et espace, vie et environnement, hommes et sociétés, océanographie) et de trois régions (Arctique, Antarctique, Subantarctique). Les projets sont sélectionnés en fonction de leur intérêt scientifique et de leur faisabilité sur le terrain. L’Institut soutient et met en œuvre en moyenne 65 projets scientifiques par an ainsi qu’une dizaine de campagnes océanographiques à bord du « Marion Dufresne ». Pour répondre à ces missions, l’IPEV dispose de 6 bases scientifiques permettant d’offrir de bonnes conditions de travail aux équipes de recherche. Des moyens terrestres, aériens et maritimes permettent également d’assurer la desserte des bases. La plupart de ces activités scientifiques et technologiques s’effectuent dans le cadre de collaborations internationales. La mise en œuvre des programmes de l’Année Polaire Internationale (API) a permis de renforcer des collaborations existantes ou d’en créer de nouvelles autour des questions relatives aux Pôles Nord et Sud. Près du quart des projets labellisés par le bureau international de l’API avaient une composante française. Certains d’entre eux ont eu un retentissement international important. Depuis le début des années 2000, les deux principaux enjeux pour l’IPEV ont consisté à exploiter de façon optimale les deux très grandes infrastructures que sont la station continentale antarctique « Concordia » et le navire océanographique  « Marion Dufresne II ». Objet d’une collaboration à parité entre la France et l’Italie, la station « Concordia » est la 3ème base permanente sur le plateau continental Antarctique. Son exploitation a permis le lancement de programmes de recherche comme la reconstitution des climats du passé, l’étude de la composition chimique des basses et hautes couches de l’atmosphère, la mise en place d’observatoires des sciences de la planète ou l’analyse du comportement humain en milieu confiné. En 2009, 13 programmes ont été soutenus, 59 scientifiques ont séjourné sur cette base continentale pour un total de 2.045 jours. Malgré deux mois de désarmement du navire océanographique « Marion Dufresne II » en 2009, les programmes océanographiques clés confiés à l’IPEV (études de paléoclimatologie et réalisation de missions d’observation) ont été réalisés.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p350-t144 pages=350 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12384,7 +12049,6 @@ Le budget 2010 de Institut Polaire Français Paul-Emile Victors’élève à 28,
 - les moyens généraux d’appui à la recherche (3,671 M€, +3,6%) qui se concentre sur la participation du CNRS pour la mise à disposition de personnel à hauteur (0,146 M€, +6,7%).
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 351 -->
 
 La section de fonctionnement (25,502 M€ ; +1,961 M€, soit + 8,3% par rapport à l’EPRD 2009) englobe les frais de fonctionnement du siège ainsi que le support logistique et technique des différentes activités menées au sein des bases terrestres et des navires. Les dépenses d’exploitation du navire océanographique « MD II » sont estimées à 9,097 M€ (+1,382 M€, +17,9%) sous le double effet d’un abondement des recettes et de l’aboutissement de négociations entre l’armateur et l’affréteur du navire conduisant à une baisse des coûts d’affrètement (-1,300 M€ environ). Il est donc prévu une utilisation optimale durant les 217 jours annuels alloués au « MD II ». La section d’investissement (3,124 M€ ; +0,319 M€, +11,4%), est principalement ciblée sur :
 
@@ -12435,7 +12099,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme est reconduite à 22
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12469,7 +12132,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme est reconduite à 22
 L’Observatoire des sciences et des techniques (OST) est un groupement d’intérêt public (GIP) constitué depuis le 13 avril 1990. Il associe l’Etat, représenté par le ministère chargé de la Recherche, le ministère chargé des Affaires étrangères, le ministère chargé de la Défense, le ministère chargé de l’Industrie et le ministère chargé de l’Equipement, le Commissariat à l’énergie atomique (CEA), le Centre de coopération internationale en recherche agronomique pour le développement (CIRAD), le Centre national des études spatiales (CNES), le Centre national de la recherche scientifique (CNRS), l’Institut national de recherche agronomique (INRA), l’Institut national de la santé et de la recherche médical (INSERM), l’Institut de recherche pour le développement (IRD), l’Association nationale de la recherche et de la technologie (ANRT) et la Conférence des présidents d’université (CPU). L’OST est chargé de la conception et de la production d’indicateurs quantitatifs relatifs aux activités scientifiques, technologiques et d’innovation, et de leur interprétation en termes de position de la France dans l’Europe et dans le monde grâce à la constitution et au maintien d’une base de données. En se fondant sur ces indicateurs, le groupement réalise des études sur les activités de recherche et d’innovation et en assure la publication, la diffusion et la valorisation, directement ou en coproduction avec ses partenaires. Enfin, l’OST contribue  au progrès des connaissances et  au développement de la recherche sur les méthodologies de la production de ce type d’indicateurs, sur les conditions de leur pertinence et de leur fiabilité ainsi que sur les analyses stratégiques ou prospectives qu’ils permettent de réaliser. Il participe également à des initiatives européennes et internationales ainsi qu’à des actions de formation.
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 353 -->
 
 <!-- tableau id=p353-t144 pages=353 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12492,7 +12154,6 @@ Le budget 2010 du GIP s’élève à 2,845 M€ pour 2010, équilibré en recett
 A structure constante, la subvention de l’OST est portée 0,998 M€ au PLF 2011 (+0,308 M€), et consolide ainsi le complément exceptionnel de financement notifié au GIP pour 2010. Compte tenu du relèvement du plafond d’emplois (+3 ETP, soit +32,00 ETPT) autorisé pour 2011, le PLF 2011 prévoit une mesure équivalente de transfert d’emplois à partir des EPST, au 1er janvier 2011 (+0,248 M€). A structure courante, la subvention du MESR est ainsi arrêtée à 1,245 M€ au PLF 2011, le plafond d’emplois de l’OST étant porté de 22 ETP à 25 ETP.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p354-t137 pages=354 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12508,7 +12169,6 @@ A structure constante, la subvention de l’OST est portée 0,998 M€ au PLF 20
 (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires ANALYSE DES COÛTS Programme n° 172 355 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -12597,7 +12257,6 @@ SOUTIEN DE LA POLITIQUE DE
 L’EDUCATION NATIONALE
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p356-t184 pages=356 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -12636,7 +12295,6 @@ L’EDUCATION NATIONALE
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires ANALYSE DES COÛTS Programme n° 172 357 -->
 
 #### OBSERVATIONS
 
@@ -12679,7 +12337,6 @@ Action « Pilotage et animation » :
 Les crédits d’études et de prospective, de l’action européenne et internationale, de soutien à la recherche et de support du programme (hors les moyens de fonctionnement du site Descartes) sont ventilés au prorata des moyens affectés à la recherche dans les programmes de la MIRES placés sous la responsabilité du MESR (hors actions support de ces programmes), soit les programmes « Recherches scientifiques et technologiques pluridisciplinaires » (ventilation interne), « Formations supérieures et recherche universitaire », « Recherche dans le domaine de la gestion des milieux et des ressources » et « Recherche spatiale » (ventilation externe) ;
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 ANALYSE DES COÛTS PLF 2011 -->
 
 Les crédits de fonctionnement du site Descartes, qui bénéficient à la fois à la recherche et à l’enseignement supérieur, sont ventilés au prorata du poids budgétaire (hors actions support) des programmes du MESR, soit les programmes « Recherches scientifiques et technologiques pluridisciplinaires » (ventilation interne), « Formations supérieures et recherche universitaire », « Recherche dans le domaine de la gestion des milieux et des ressources », « Recherche spatiale » et « Vie étudiante » (ventilation externe) ;
 
@@ -12708,7 +12365,6 @@ La ventilation de ces actions est interne au programme ; elle s’applique, d’
 Dans une première étape, les dépenses de l’action « Moyens généraux et d’appui à la recherche » sont ventilées vers les autres actions du programme exécutées par les opérateurs ; dans une seconde étape, les dépenses de l’action « Grandes infrastructures de recherche » (abondées d’une partie des dépenses de l’action précitée) sont elles-mêmes ventilées vers les actions « opérateurs » restantes du programme. Pour cet exercice, les déversements sont ventilés au prorata des moyens affectés par action.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2011 Recherches scientifiques et technologiques pluridisciplinaires ANALYSE DES COÛTS Programme n° 172 359 -->
 
 Dans ces conditions, la budgétisation des subventions aux opérateurs du programme s’effectue en dépenses directes prévisibles et l’analyse des coûts permet de présenter parallèlement une maquette en dépenses complètes prévisibles par action.
 
@@ -12743,7 +12399,6 @@ Dans ces conditions, les crédits budgétaires du programme après ventilation d
 # PROGRAMME 187
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 361 -->
 
 #### PROGRAMME 187
 
@@ -12764,7 +12419,6 @@ Dans ces conditions, les crédits budgétaires du programme après ventilation d
 <!-- /sommaire -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -12793,7 +12447,6 @@ Ils permettent à la France de jouer un rôle de premier plan en Europe et dans 
 Ils apportent un appui scientifique à la mise en œuvre des politiques communautaires : directive cadre sur l’eau, directive stratégie pour le milieu marin, politique maritime intégrée, politique agricole commune, politique commune des pêches, réglementations sur l’évaluation et l’enregistrement des substances chimiques (REACH, pesticides), protection et restauration des sols, gestion des risques d’inondation, certifications environnementales etc. Les opérateurs s’impliquent dans le processus européen de programmation conjointe, avec l’inscription du thème agriculture et changement climatique piloté par la France et la contribution à l’émergence de nouveaux thèmes (recherche marine, eau). Ils participent également, dans leurs domaines, au programme cadre de recherche et développement ainsi qu’à l’élaboration de la liste des infrastructures de recherche européennes (European Strategy Forum on Research Infrastructures).
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources PROJET ANNUEL DE PERFORMANCES Programme n° 187 363 -->
 
 Ils sont acteurs de premier plan dans la mise en œuvre des orientations du Grenelle de l'environnement et du Grenelle de la mer pour la biodiversité, l’agriculture, la santé et l’environnement (écotoxicologie), l’adaptation au changement climatique et l’énergie (stockage du CO2, énergies marines), l’observation de l’environnement et des écosystèmes, la mise en réseau des sciences marines et en outre-mer, et la prévision océanographique. Ils répondent aux demandes de recherche sur des thématiques et finalités exprimées dans l’article 19 de la loi sur la mise en œuvre du Grenelle de l’environnement.
 
@@ -12820,7 +12473,6 @@ Les objectifs donnés aux opérateurs sont déclinés dans les contrats pluriann
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12843,7 +12495,6 @@ Les objectifs donnés aux opérateurs sont déclinés dans les contrats pluriann
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 187 Recherche dans le domaine de la gestion des milieux et des ressources 365 -->
 
 <!-- tableau id=p365-t254 pages=365 -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -12862,7 +12513,6 @@ Les objectifs donnés aux opérateurs sont déclinés dans les contrats pluriann
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -12883,7 +12533,6 @@ Les objectifs donnés aux opérateurs sont déclinés dans les contrats pluriann
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 187 Recherche dans le domaine de la gestion des milieux et des ressources 367 -->
 
 <!-- tableau id=p367-t254 pages=367 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -12902,7 +12551,6 @@ Les objectifs donnés aux opérateurs sont déclinés dans les contrats pluriann
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p368-t237 pages=368 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -12915,7 +12563,6 @@ Les objectifs donnés aux opérateurs sont déclinés dans les contrats pluriann
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 187 369 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -12954,7 +12601,6 @@ Action n°07 (4,16%)
 Action n°08 (19,89%)
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -12987,7 +12633,6 @@ Les opérateurs du programme 187 « Recherche dans le domaine de la gestion des 
 - trois actions transversales qui concernent la valorisation et l’expertise, les très grandes infrastructures de recherche et la gestion de la recherche par les établissements.
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 187 371 -->
 
 Au-delà du cadrage annuel budgétaire des activités des opérateurs de ce programme et d’un suivi régulier qui s’opère notamment lors de la préparation de leurs conseils d’administration, le pilotage par objectifs stratégiques se traduit aussi par des contrats pluriannuels entre l’État et ces établissements, précisant les objectifs prioritaires visés. Ils complètent le volet performance de ce programme. Les indicateurs associés permettent d’en suivre annuellement la réalisation. Le responsable de la performance globale du programme est le directeur général pour la recherche et l’innovation. RÉCAPITULATION DES ACTIONS
 
@@ -13008,7 +12653,6 @@ ACTION n° 07 : Grandes infrastructures de recherche
 ACTION n° 08 : Moyens généraux et d’appui à la recherche
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -13027,7 +12671,6 @@ La finalité de l’action est de faire évoluer les modes de production vers la
 Les connaissances produites devront permettre de transformer les rapports entre les divers acteurs socio-économiques, professionnels, publics et décideurs, pour définir une nouvelle approche du partage des usages des ressources et des milieux en vue d’en assurer une gestion durable. Il s’agit de concilier biens publics et productions marchandes dans une optique multifonctionnelle et respectueuse de chacun, de gérer des processus de développement local diversifiés, d’aider les acteurs à organiser de nouveaux arbitrages pour l’occupation de l’espace et l’accès aux ressources. Pour mieux évaluer l’impact des mesures de gestion actuelles ou prévisibles, les opérateurs du programme renforceront le réseau de gestion des données d’observation des ressources, des milieux et des usages, développeront l’information économique, amélioreront les diagnostics sur l’état de l’exploitation et l’évolution des ressources. A titre d’exemple, une nouvelle gouvernance de l’eau devrait permettre de concilier décentralisation et solidarités financières, sociales, environnementales aux diverses échelles de temps, notamment à moyen-long terme.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 187 373 -->
 
 #### ACTION n° 04 Recherches scientifiques et technologiques sur l’alimentation, ses produits et leurs effets sur le bien-être
 
@@ -13044,7 +12687,6 @@ La finalité de l’action est de maîtriser les éléments constitutifs de la n
 Cette action regroupe les activités conduites par les opérateurs pour diffuser et partager les connaissances avec chacun des acteurs qui peuvent en tirer bénéfice. Elle consiste tout d’abord à diffuser les connaissances nouvelles acquises au sein de la communauté scientifique nationale et internationale. Elle s’exerce notamment dans les différents niveaux de transfert du savoir, depuis l’école primaire jusqu’à l’Université et à la formation par la recherche, par la participation à l’enseignement et à des actions de sensibilisation et d’animation, à des expositions, permanentes ou temporaires, à des journées portes ouvertes. L’ouverture des laboratoires à l’accueil de chercheurs européens et d’autres pays du monde, juniors et seniors, contribue également au rayonnement de la France. A cet égard, les acteurs du programme affirment leur responsabilité particulière vis-à-vis des pays moins favorisés.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 L’action vise à apporter aux décideurs publics, collectivités, représentants de l’État, ministères, les connaissances les plus récentes, selon une approche intégrant l’ensemble des éléments pertinents de la chaîne des causes et des effets. L’expertise collective, dont la pratique sera développée, permettra de remplir au mieux ces conditions et offrira un cadre de réponse pertinent aux acteurs du programme. Par leurs questionnements, notamment au travers de contrats de collaboration, les professionnels concernés par les activités du programme apportent leur concours à la définition de nouveaux objets de recherche, et, en retour, bénéficient des réponses qu’une communauté scientifique bien structurée peut leur offrir. Cette réponse prend de multiples formes : expertises spécifiques, transferts de savoir-faire, licences d’exploitation, formation concertée par la recherche. La prise de brevets et de certificats d’obtention végétale, tout comme la participation aux réflexions sur la normalisation européenne, protège le savoir-faire français. La production de guides à usage des professionnels, de manuels techniques et de publications dans des revues spécialisées participe également de cette action. ACTION n° 07 Grandes infrastructures de recherche
 
@@ -13057,7 +12699,6 @@ La finalité de l’action est de mettre à disposition de la communauté scient
 Cette action concerne les moyens particuliers que les opérateurs de recherche doivent mettre en œuvre pour gérer et pour administrer le processus de production des connaissances et des technologies à tous les niveaux d’échelle des institutions. Ils viennent en appui à l’activité de recherche pour fortifier son efficacité et sa performance, sans se confondre avec elle. Cette action représente les coûts indirects qui ne sont pas a priori imputables à un domaine particulier.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 187 375 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13080,7 +12721,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Précisions méthodologiques
 
@@ -13101,7 +12741,6 @@ Précisions méthodologiques
 Mode de calcul : l'impact immédiat des opérateurs du programme se calcule en divisant la "part mondiale de citations à deux ans des publications de référence internationale des opérateurs du programme" par "la part mondiale de publications de référence internationale des opérateurs du programme". Ce calcul est en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. Les valeurs de réalisation 2008 et 2009 en tiennent compte ainsi que la valeur fixée pour la cible 2013. Sources des données : Thomson Reuters, indicateurs OST Observations méthodologiques : cet indicateur permet de mesurer l’influence internationale des publications des opérateurs du programme. Les citations des publications de ces opérateurs par d'autres publications sont en effet considérées comme une indication fiable de l'intérêt qu'ont eu les publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l'"utilité scientifique", au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche. En effet la mesure d’une part de la production (cf l'indicateur précédent) doit être complétée par un indicateur d'impact de la qualité de cette production, sauf à induire une dérive productiviste de la part des chercheurs. NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 187 377 -->
 
 Limites et biais connus : toutes les citations n'ont pas la même valeur. Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Seule une partie des citations est décomptée et l'indice d'impact est, en ce sens, une mesure indirecte de l'utilité scientifique des publications, utile notamment pour comparer entre eux des acteurs comparables et observer l'évolution de leurs performances au cours du temps. Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France sont pris en compte. La base de données bibliographique utilisée recense les publications parues dans une sélection de journaux scientifiques d'audience internationale. Le calcul est limité pour l'instant aux sciences de la matière et de la vie, incluant les mathématiques. Pour pallier les problèmes du mauvais adressage des articles dans la base, chacun des établissements du programme identifie chacune de ses publications dans base de données maintenue par l’OST. Une fois ce repérage terminé, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer l'ensemble des publications du méta-établissement constitué par l'ensemble des opérateurs du programme. La mesure de la part de la production scientifique des établissements du programme dans les disciplines relevant du domaine des sciences humaines et sociales (SHS) nécessite un travail structurel. En effet, l’absence à ce jour d’univers de référence international comparable à celui qui existe pour les sciences de la matière et de la vie ne permet pas de renseigner dans l’immédiat un indicateur de performance global. La fondation européenne de la science (ESF), à l’initiative de la France, a lancé un plan d’action pour la création d’une base de données européenne des SHS, sur lequel l'OST s'appuiera pour proposer des indicateurs complémentaires. Disponibilité : il convient de noter que la mesure de cet indicateur impose un délai de deux années supplémentaires par rapport au précédent (indicateur de production). D'une manière générale la mesure d'un impact, quel qu'il soit, nécessite un délai minimal d'observation. Ici, par construction (citations recueillies à 2 ans), la valeur définitive de l'indicateur n'est disponible pour l'année n qu'au RAP de l'année n+2. OBJECTIF n° 2 : Contribuer à l’amélioration de la compétitivité des filières économiques associées par le transfert et la valorisation des résultats de la recherche
 
@@ -13123,7 +12762,6 @@ Précisions méthodologiques
 Mode de calcul : le sous-indicateur « Produit des redevances sur brevets, COV, logiciels et licences rapporté aux dépenses liées aux frais de propriété intellectuelle » est un ratio. Au numérateur figure le produit des redevances ; au dénominateur figure le total des dépenses externes des opérateurs liées aux frais de propriété intellectuelle (dépôt, recherche d‘antériorité, maintien). Le ratio est calculé sous forme de moyenne triennale glissante : la réalisation 2008 est la moyenne des années 2006 à 2008. Source des données : les données sont extraites par les opérateurs de leurs systèmes de gestion et agrégées par le coordinateur du programme. Observations méthodologiques : les données sont hors taxes.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Limites et biais connus : cet indicateur ne prend pas en compte les coûts internes des opérateurs liés à la valorisation.
 
@@ -13161,7 +12799,6 @@ Mode de calcul : l'indicateur totalise le nombre de rapports réalisés et trans
 Un seuil sera fixé pour la prise en compte d'un rapport dans le calcul de l'indicateur. Le cas échéant, une segmentation en deux sous-indicateurs sera proposée. Source des données : Les opérateurs et l'OST pour la validation et l'intégration des données
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 187 379 -->
 
 Observations méthodologiques : les données de base se réfèrent à la typologie des activités élémentaires des unités de recherche du groupe EREFIN (Évaluation de la recherche finalisée). Sont prises en compte les activités de mise à disposition de connaissances et de ressources pour les pouvoirs publics correspondant à la catégorie C 3 du tableau 1 EREFIN 7 « Résultats pour les pouvoirs publics ». Le signal recherché est la variation plus que la valeur absolue. Dans une première période elle traduira l’importance des commandes d’expertise formalisées, telles que décrites dans la charte nationale de l'expertise, et la mise en place du suivi par les opérateurs. La prévision 2010 est vraisemblablement un minimum. Limites et biais connus : la nature des indications agrégées présente une forte hétérogénéité d’un établissement à l’autre, car deux grands types de rapports d’expertise coexistent : des expertises courtes, produites rapidement par quelques experts, et des « expertises collectives » mobilisant plus d’intervenants sur des délais sensiblement plus longs. L’indicateur présente toutefois une robustesse acceptable dans la mesure où la donnée de base est renseignée par l'établissement, consolidée et validée par l'OST. La production de l'indicateur est adossée à la constitution d'une base de données documentaire. La valeur de l'indicateur pour l'année n correspondra à des données validées de l'année n-2 et à une estimation pour l'année n-1. OBJECTIF n° 4 : Contribuer au développement du Sud par le partenariat scientifique et technologique
 
@@ -13182,7 +12819,6 @@ Précisions méthodologiques
 Mode de calcul : cet indicateur est un ratio. Au numérateur figure le nombre d’articles des opérateurs écrits en collaboration avec un pays du Sud : au dénominateur figure le nombre total d’articles publiés par les opérateurs. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. La valeur fixée pour la cible 2013 en tient compte. Source des données : Thomson Reuters, indicateurs OST Observations méthodologiques : cet indicateur permet de mesurer la part des publications des opérateurs du programme en co-publication avec des partenaires des pays du Sud. La liste des pays retenue est la liste des bénéficiaires de l’aide publique au développement définie par le CAD (Comité de l’aide au développement de l’OCDE). Elle figure dans le programme « Solidarité à l’égard des pays en développement » de la mission interministérielle « Aide publique au développement ». Chacun des établissements du programme identifie les articles produits par ses laboratoires dans la base de données de la production scientifique internationale pour les sciences de la matière et de la vie. La base OST est une sélection qualitative et représentative. Il ne s’agit donc pas du simple reflet de la totalité de la production des opérateurs. Une fois ce repérage effectué avec l’ensemble des établissements, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer le périmètre des articles du programme. L’OST calcule alors la part des articles produits en co-publication avec des pays du Sud parmi les articles produits par les opérateurs du programme.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### OBJECTIF n° 5 : Participer activement à la construction de l’Europe de la recherche
 
@@ -13208,7 +12844,6 @@ Mode de calcul :
 Taux de participation : on observe ici les participations d’équipes françaises dans les projets sélectionnés et financés par le PCRD. Le taux de participation est calculé en divisant le nombre d’équipes affiliées aux opérateurs du programme qui participent aux projets sélectionnés par le nombre total d’équipes de tous pays participant à ces projets. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD considéré, y compris le programme « Marie Curie », dédié à la promotion de carrière de chercheurs. Taux de coordination : on observe ici le nombre de projets sélectionnés et financés par le PCRD coordonnés par une équipe française affiliée à l’un des opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par une équipe affiliée aux opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD considéré, y compris les actions Marie Curie. Le périmètre des programmes a été élargi à ces dernières dans un souci d’exhaustivité et de transparence. Ce changement se traduit par une évolution significative des valeurs. Source des données : bases du PCRD de la Commission, indicateurs OST. Observations méthodologiques : les programmes de l’Union européenne sont mis en œuvre par des appels à propositions successifs, dont les résultats sont affichés par la Commission dans une base de données des propositions déposées et retenues. La Commission fournit également dans un deuxième temps une base des contrats qu’elle passe, mais avec un certain délai nécessaire à la négociation et à la passation de ces contrats. Jusqu’en 2007, l’indicateur est calculé à partir de la base des contrats passés depuis le début du 6ème PCRD (2002-2006). A partir de 2008 les indicateurs sont calculés d’abord avec la base des propositions retenues dans le 7ème PCRD (2007-2013), éventuellement corrigée dans un deuxième temps par les informations provenant de la base des contrats du 7ème PCRD. Les données fournies par les services de la Commission sont validées, calibrées et structurées par l’OST (Observatoire des sciences et des techniques) et agrégées sans double compte. L’introduction dans le périmètre des actions Marie Curie doit être prise en compte dans l’interprétation des données.
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 187 381 -->
 
 #### INDICATEUR 5.2 : Part des articles co-publiés avec un pays membre de l’Union européenne (UE 27) dans les articles des opérateurs du programme
 
@@ -13225,7 +12860,6 @@ Précisions méthodologiques
 Mode de calcul : nombre de publications produites par les opérateurs en collaboration avec un pays de l’UE 27/nombre de publications des opérateurs. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. La valeur fixée pour la cible 2013 en tient compte. Source des données : Thomson Scientific Institute for Scientific Information, indicateur OST. Observations méthodologiques : les collaborations scientifiques efficaces donnent généralement lieu à des publications co-signées (co-publications). Les co-publications sont mesurées ici en compte de présence (c'est-à-dire que lorsqu’un laboratoire français et un laboratoire européen sont associés à une publication, on comptabilise une unité), car le fait de co-signer suppose l’établissement d’un « lien » entre les laboratoires co-signataires, indépendamment du nombre total de laboratoires co-signataires. Toutefois, ce mode de décompte interdit d’additionner ou de soustraire différentes valeurs de l’indicateur (création de doubles comptes), et il produit des indicateurs plus susceptibles de fluctuations non significatives – il doit donc être interprété avec prudence.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -13267,7 +12901,6 @@ Mode de calcul : nombre de publications produites par les opérateurs en collabo
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources JUSTIFICATION AU PREMIER EURO Programme n° 187 383 -->
 
 #### Les contrats de projets État-région (CPER) 2007-2013
 
@@ -13278,7 +12911,6 @@ Les contrats de projets État-régions signés à la fin de l’année 2006 et a
 Le principe de ces contrats consiste à structurer fortement la recherche et la diffusion technologique en direction des PME en région pour favoriser la compétitivité. C’est ainsi que la part du financement État (projets, équipements de recherche et transfert) affectée à des projets liés à des pôles de compétitivité est particulièrement élevée. Deux régions ont un pourcentage consacré aux pôles de compétitivité supérieur à 75%, six régions ont un taux compris entre 50% et 75% et quatre régions entre 25 et 50%. Les engagements des organismes du programme 187 s’élèvent à 85,106 M€, dont plus de la moitié est assurée par l’INRA.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p384-t173 pages=384 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -13314,7 +12946,6 @@ Le principe de ces contrats consiste à structurer fortement la recherche et la 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources JUSTIFICATION AU PREMIER EURO Programme n° 187 385 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -13359,7 +12990,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -13394,7 +13024,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources JUSTIFICATION AU PREMIER EURO Programme n° 187 387 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -13431,7 +13060,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 Il est prévu, dans le cadre des subventions pour charges de service public aux opérateurs du programme inscrites pour 2011, un montant de 169,610 M€ en autorisations d’engagement et crédits de paiement (102,057 M€ pour l’INRA ; 8,427 M€ pour le CEMAGREF ; 29,324 M€ pour l’IRD ; 16,844 M€ pour le CIRAD ; 2,720 M€ pour l’IFREMER ; 10,237 M€  pour le BRGM). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p388-t151 pages=388 -->
 - **Titre** : ACTION n° 06 : Diffusion, valorisation et transfert des connaissances et des technologies
@@ -13478,7 +13106,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 Il est prévu, dans le cadre des subventions pour charges de service public aux opérateurs du programme inscrites pour 2011, un montant de 51,841 M€ en autorisations d’engagement et crédits de paiement (5,000 M€ pour l’IRD ; 46,841 M€ pour l’IFREMER).
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources JUSTIFICATION AU PREMIER EURO Programme n° 187 389 -->
 
 <!-- tableau id=p389-t139 pages=389 -->
 - **Titre** : Le détail des grandes infrastructures de recherche pour l’IRD et l’IFREMER est indiqué dans le tableau ci-dessous :
@@ -13517,7 +13144,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 Il est prévu, dans le cadre des subventions pour charges de service public aux principaux opérateurs du programme inscrites pour 2011, un montant de 247,639 M€ en autorisations d’engagement et crédits de paiement (134,767 M€ pour l’INRA ; 8,539 M€ pour le CEMAGREF ; 43,863 M€ pour l’IRD ; 23,788 M€ pour le CIRAD ; 25,500 M€ pour l’IFREMER ; 11,182 M€  pour le BRGM). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -13555,7 +13181,6 @@ Il est prévu, dans le cadre des subventions pour charges de service public aux 
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. La prévision 2010 reprend les plafonds d’emplois par opérateur tels que retracés au projet annuel de performance pour 2010, soit 68.307 ETP en LFI 2010 pour l’ensemble des programmes 172 (48.678 ETP) 187 (17.212 ETP) et 193 (2.417 ETP) relevant du ministère de l’Enseignement supérieur et de la Recherche, auxquels s’ajoutent les plafonds d’emplois des anciens opérateurs secondaires du programme 172 : Académie des technologies, Génopole, IHEST et OST qui n’étaient pas intégrés dans le PAP 2010 pour un total de 85 ETP. Compte tenu de cet ajustement, la prévision 2010 du plafond d’emplois des opérateurs relevant de l’ensemble des programmes du ministère s’élève à 68.392 ETP. Sur ce même périmètre, les emplois consolidés sous plafonds d’opérateurs s’élèvent à 68.396 ETP au PLF 2011, soit +4 ETP.
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 391 -->
 
 Cette variation nette recouvre :
 
@@ -13574,7 +13199,6 @@ Cette variation nette recouvre :
 - BRGM : +14 ETP (emplois permanents). Pour mémoire, la répartition du dispositif post-doctoral en 2010 était de 443 contrats au total, dont 430 pour les opérateurs relavant du MESR et 13 pour certains opérateurs (INRETS, LCPC, IRSN) relevant du MEEDDM. En 2011, compte tenu des suppressions de supports prévues aux programmes 172 (-58 ETP) et 187 (-17 ETP), la répartition initiale retient 368 contrats (355 ETP sous plafonds d’emplois d’opérateurs relevant du MESR, 13 ETP sous plafonds d’emplois d’opérateurs relevant du MEEDDM). Les emplois hors plafonds reconduisent la réalisation de 2009 (rapport annuel de performance pour 2009) pour chaque opérateur du programme.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -13597,7 +13221,6 @@ Créé par le décret du 23 octobre 1959, le BRGM est un établissement public i
 - acquérir, traiter et mettre à disposition, les données géologiques référencées. L'ENAG (Ecole nationale d’application des géosciences), école du BRGM à Orléans, accueille sa 1ère promotion d’élèves à la rentrée 2010. S’adressant aux titulaires d'un master ou d'un diplôme d'ingénieur, elle a pour vocation de former des spécialistes en géosciences de haut niveau, aptes à intégrer les grands groupes miniers et à aider les Etats à définir des stratégies nationales de gestion des ressources minérales. L'originalité de cette formation, sur 18 mois dont 6 mois en entreprise, est de mettre l'accent à la fois sur la gouvernance des ressources (droit, économie, gestion) et sur l'excellence en géosciences (géologie, géotechnologies).
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 393 -->
 
 <!-- tableau id=p393-t144 pages=393 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -13636,14 +13259,12 @@ Créé par le décret du 23 octobre 1959, le BRGM est un établissement public i
 Le compte de résultat prévisionnel d’exploitation du BRGM, approuvé par le Conseil d’administration du 9 décembre 2009, retrace 141,862 M€ en produits et 140,408 M€ en charges. L’excédent prévisionnel d’exploitation couvrira l’intéressement des personnels, à distribuer en fin d’exercice. Dans le cadre de la mission « après mines », une mesure de relèvement du plafond d’emplois de l’établissement (15 ETP, sur un total de 103) est prévue au PLF 2010 afin de permettre le remplacement, par recrutement en CDI, de personnels mis à disposition par l’ANGDM et partant en retraite. La SCSP prévue sur l’enveloppe de crédits du programme 187 s’établit à 56,486 M€ TTC au PLF 2010 (+0,057 M€ ; +0,1%) et comptabilisée à 47,417 M€. Elle finance les volets « Recherche et développement » (pour 29,137 M€) et « Service public » (pour 18,280 M€), couvrant ainsi respectivement 64,1% et 40,5% de ces dépenses. La subvention relevant du programme 172 s’élève à 0,125 M€ TTC en 2010, soit 0,105 M€ HT (3 contrats ou 36 « mensualités post-docs »). Au titre du programme «  après mines », le BRGM bénéficie d’une subvention spécifique relevant du programme 181 (action 11) du MEEDDM, inscrite en produits à hauteur de 26,270 M€ (soit 31,420 M€ TTC). Les crédits de l’action 11 sont comptabilisés à hauteur de 32,190 M€ HT au total, et relèvent :
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 - de la catégorie 3.2 (SCSP, dite « fonctionnement du DPSM ») qui regroupe la gestion des installations et équipements de sécurité, ainsi que la prise en charge technique de l’ « après mines » ;
 
 - de la catégorie 5.1 (convention, dite « travaux de mise en sécurité »). Les autres ressources, globalisées pour 68,070 M€ (-1,830 M€, -2,6%), regroupent les co-financements qui, en complément des SCSP, contribuent à la couverture des volets « Recherche et développement » et « Service public », et les produits des activités de service qui financent intégralement la section « Activités de service ». S’agissant des activités de R&D, la croissance des ressources propres, à 16,200 M€ (+1,100 M€, +7,3%) s’explique, comme en 2008 et 2009, par la progression de la contribution de l’Union européenne et des agences, l’abondement « Carnot » étant notamment porté à 2,400 M€ (+0,994 M€, +70,7%). Les co-financements des activités de service public se révèlent également en forte augmentation, à 26,850 M€ (+4,250 M€, +18,8%) et traduisent une mobilisation importante de ressources contractuelles dont le MEEDDM est partenaire (actions d’expertise pour le compte de l’Etat dans les domaines des eaux souterraines, des risques naturels, des sites pollués et des déchets, diffusion des systèmes d’information environnementaux). La participation du MEEDDM prend la forme, depuis 2009, de dotations (en CP) inscrites en projet de loi de finances sur les programmes 113 (« Urbanisme, paysages, eau et biodiversité »), 159 (« Information géographique ») et 181 (« Prévention des risques »), considérées comme recettes contractuelles du fait de leur origine conventionnelle. Les produits issus des activités de service suivent une évolution inverse et sont ramenés de 26,100 M€ à 19,100 M€ (-7,000 M€, -26,8%). Cette diminution contraste avec les budgets précédents (+20,0% en 2008 ; +27,9% en 2009) et s’explique par la fin des projets de type FED/SYSMIN et de grands projets industriels dans le secteur minier (environ la moitié du chiffre d’affaires 2009). Toutefois, l’établissement prévoit une reprise de financements européens significatifs dans les domaines de la bonne gouvernance des ressources minérales et des infrastructures géologiques à l’horizon 2011-2012. Les activités de service menées à l’étranger (soit 15,000 M€) ne représentent plus que 78,5% en 2010, contre 82,8% en 2009 ; elles se répartissent entre l’Afrique (47%), le Moyen-orient (19%) et l’Asie (15%). Les charges structurelles, à 91,898 M€ (+3,955 M€, +4,5%), regroupent les dépenses de fonctionnement de l’établissement au sens large : achats, services extérieurs, impôts et taxes, et charges de personnel. Les charges de personnel, à 66,900 M€ hors taxe sur les salaires (+3,500 M€, +5,5%), représentent 47,6% des charges d’exploitation (contre 45,1% du budget 2009) compte tenu des recrutements programmés dans le cadre du programme « après mines » et de la participation de l’employeur au coût de la nouvelle mutuelle « santé » obligatoire. Le nombre d’emplois sous plafond inscrit au PAP 2010 a été relevé (+15 ETP) afin d’intégrer le remplacement de départs en retraite des personnels mis à disposition par l’ANGDM dans le cadre de la mission « après mines ». S’y ajoute l’effectif de doctorants et post-doctorants, soit 29 ETP en moyenne annuelle. Les charges de fonctionnement s’élèvent à 24,998 M€ et bien que globalement stables (+0,455 M€ ; +1,9%), les évolutions des programmes BRGM et du programme « après mines » se révèlent sensiblement différentes : +0,855 M€ (+4,2%) pour le premier, -0,400 M€ (-9,3%) sur le second. Parmi les facteurs de variation sont identifiés la contraction du budget de communication (hausse exceptionnelle en 2009, année du cinquantenaire du BRGM) et la croissance des services extérieurs liés à l’externalisation de certaines fonctions. Les charges opérationnelles regroupent les dépenses liées aux activités de recherche et représentent 43,510 M€, contre 47,542 M€ en 2009 (-4,032 M€, -8,5%). Cette diminution est pour l’essentiel corrélée à la baisse des charges de l’activité de service, prévues à 5,300 M€ (-4,300 M€, -44,8%) et des programmes de recherche scientifique, à 6,720 M€ (-0,588 M€, -8,0%). Les dépenses liées aux opérations de service public, à 7,500 M€, sont ainsi les seules à progresser (+0,996 M€, +15,3%). L’évolution des charges relatives au programme « après mines », à 23,990 M€ (-0,078 M€, -0,6%), est à rapprocher des opérations de maintenance et de gros entretien sur des installations de sécurité, de suppressions de coûts de surveillance (sites de Chessy et Saint-Bel) et de consommations d’énergie plus faibles qu’attendu pour les stations de relevage des eaux du Nord. Les dotations, à 5,000 M€, concernent les amortissements (pour 6,380 M€), les dotations « après mines » (pour 0,120 M€) et les reprises prévues en cours d‘exercice (-1,500 M€). Perspectives 2011
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 395 -->
 
 La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 55,910 M€ (-0,576 M€ et -1,0%) au PLF 2011, sous l’effet de la réduction des dépenses (-0,872 M€) en application des normes transversales d’économie de fonctionnement décidées pour l’Etat et ses opérateurs. Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme 172 reconduit la répartition de 2010, soit 3 contrats (36 « mois post-docs ») et 0,125 M€ retracé au tableau de financement de l’Etat. Dans le cadre de la mission « après mines » confiée au BRGM par les pouvoirs publics, le plafond d’emplois sera relevé (+14 ETP) à hauteur des recrutements prévus sous contrats à durée indéterminée en remplacement de personnels mis à disposition par l’ANGDM (Agence nationale de garantie des droits des mineurs) partant en retraite en 2011.
 
@@ -13697,7 +13318,6 @@ Le compte de résultat ci-annexé retrace les opérations d’exploitation, fina
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p396-t234 pages=396 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13730,7 +13350,6 @@ Le Centre national du machinisme agricole, du génie rural et des eaux et forêt
 - faire évoluer la gestion pour servir l’ambition scientifique et technologique de l’établissement. Le CEMAGREF participe, depuis février 2010, à ALLENVI (alliance pour l'environnement), dont l’objet est de contribuer à faire de la France l'un des acteurs de référence des sciences et technologies de l'environnement et de l'alimentation au sein de l'espace européen de la recherche. Les 12 membres fondateurs d’ALLENVI sont le BRGM, le CEA, le CEMAGREF, le CIRAD, le CNRS, la CPU, l'Ifremer, l'Inra, l'IRD, le LCPC, Météo-France et le Muséum national d'histoire naturelle.
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 397 -->
 
 <!-- tableau id=p397-t144 pages=397 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -13765,7 +13384,6 @@ Le Centre national du machinisme agricole, du génie rural et des eaux et forêt
 Le budget primitif du CEMAGREF pour 2010 s’élève à 109,931 M€ (contre 102,953 M€ en 2009), en progression significative (+6,8%). S’appuyant sur l’évaluation de l’établissement réalisée par l’AERES en 2008, l’établissement s’est engagé dans une démarche ambitieuse, articulée autour de 3 domaines d’excellence : les eaux, les écotechnologies et les territoires. Le budget 2010 est financé à hauteur de 78,997 M€ par les SCSP relevant des programmes 142, 172 et 187. La subvention du programme 187 relevant du MESR est comptabilisée à hauteur de 54,989 M€ (contre 53,183 M€ en LFI 2009). Elle intègre la hausse du taux de cotisation aux pensions civiles et à l’allocation temporaire d’invalidité (ATI) porté à 62,47% au 1er janvier 2010 (+0,501 M€) et le relèvement (+0,5%) du point Fonction publique prévu au 1er juillet 2010, dont la valeur annuelle pondérée est portée à 55,4253 € (+0,433 M€). Dans la continuité du « Plan Carrières » 2009, l’établissement bénéficie de 6 attributions supplémentaires de primes d’excellence scientifique (PES) au montant moyen de 6.000 € (+0,036 M€) et d’une enveloppe destinée à favoriser les possibilités de promotions par l’amélioration de la structure des emplois (+0,078 M€). La mesure transversale aux EPST de réduction de l’emploi statutaire inscrite en LFI 2009 (-7 ETP ITA au 1er juillet 2009) se traduit par une réduction des ETPT statutaires prévisionnels pour 2010 (-3,50 ETPT et -0,126 M€). Enfin, dans le cadre de la mise en place de chaires mixtes avec l’université, l’établissement bénéficie du financement de 2 chaires (+0,079 M€). Par ailleurs, dans la perspective du schéma pluriannuel de stratégie immobilière, une enveloppe de crédits (+0,700 M€) est dédiée aux travaux d’études et à la réalisation d’un diagnostic complet et d’une programmation décennale des travaux d’entretien et de maintenance de la valeur du patrimoine immobilier.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme 172 s’établit à 15 contrats pour 2010, soit 180 « mois post-docs » et 0,524 M€. La SCSP inscrite au programme 142, sous la responsabilité du MAAP, s’élève à 23,485 M€ (identique à 2009). Les ressources propres (30,934 M€) progressent de 20,80% par rapport au budget initial de 2009 (25,606 M€). 28,113 M€ (25,6% du budget ; +26,2% par rapport à 2009) proviennent de contrats et des soutiens finalisés à l’activité de recherche ; 2,196 M€ (2,0% du budget ; +1,5%) sont issus des produits de l’activité de recherche et des prestations de services ; 0,626 M€ (0,6% du budget ; -46,4%) d’autres subventions et produits. Par rapport à 2009, la progression des ressources propres au budget 2010 est significative s’agissant des subventions d’investissement (notamment dans le cadre de certains CPER, dont Rhône-Alpes pour 2,500 M€), du label « Carnot » (1,800 M€), des financements de l’ONEMA (3,800 M€) et du MEEDDM (1,100 M€) ainsi que des appels à projets de l’ANR (estimés à 5,000 M€). La masse salariale totale qui s’élève à 79,243 M€ (72,0% des crédits ouverts au budget) pour 1.270,8 ETPT, est répartie de la façon suivante : 70,174 M€ en agrégat 1 (activités des UR) ; 1,532 M€ en agrégat 2 (actions communes); 7,537 M€ en agrégat 3 (fonctions support). Un montant de 70,506 M€ (contre 68,915 M€ en 2009) pour 1.037,7 ETPT (922,4 titulaires et 115,3 non titulaires) est financé en tout ou partie par les SCSP ; 8,736 M€ pour 233,1 ETPT (chiffre évaluatif, susceptible d’ajustement en cours d’exercice) sont financés intégralement sur ressources propres. Par convention, les vacataires et les accueils en délégation sont présentés hors tableau d’effectifs. Les dépenses de fonctionnement et d’investissement annuels s’élèvent à 26,613 M€. Sur l’agrégat 1, la dotation de soutien de base accordée aux unités de recherche est augmentée (19,365 M€, contre 18,458 M€ en 2009). Un soutien ciblé sera attribué à des projets précis tels que le « Programme sur et pour le développement régional » (PSDR), les actions d’ingénierie écologique, le programme « Eaux et territoires », les actions du GIS Complexité, le programme de recherche commun sur les systèmes irrigués « PCSI » avec le CIRAD et l’IRD, le réseau européen « Alternet ». Les crédits attribués à l’agrégat 2 (1,951 M€, contre 1,781 M€ en 2009) comprennent la valorisation de la recherche (0,243 M€), l’information scientifique et technique (0,711 M€), les échanges internationaux (0,133 M€), la formation permanente (0,715 M€). Enfin, l’augmentation des crédits dédiés à l’agrégat 3 (5,297 M€, contre 4,112 M€ en 2009) se justifie par l’ajustement de la dotation d’action sociale (0,720 M€), l’augmentation des moyens informatiques communs (1,408 M€), la contribution FIPHP (0,200 M€), des constructions et gros travaux immobiliers (3,945 M€) et les moyens de la Direction générale (2,254 M€). Les opérations d’investissement programmé (4,075 M€) sont en grande partie destinées à des investissements lourds pluriannuels immobiliers, pour certaines inscrites dans le cadre des CPER (notamment Rhône-Alpes). Les financements des OIP concernent notamment le renforcement des moyens consacrés aux grands équipements scientifiques (0,200 M€), la finalisation du schéma pluriannuel de stratégie immobilière (0,700 M€), la rénovation du patrimoine immobilier (1,000 M€), des opérations relevant des CPER (1,000 M€).
 
@@ -13774,7 +13392,6 @@ Complétant la subvention récurrente, la répartition du dispositif post-doctor
 La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 55,811 M€ (+0,908 M€ et +1,7%) au PLF 2011. Cette évolution intègre - l’extension en année pleine du relèvement du point fonction publique intervenue au 1er juillet 2010 (+0,154 M€), - le relèvement du taux de cotisation employeur aux pensions civiles et à l’allocation temporaire d’invalidité porté à 65,72% au 1er janvier 2011 (+0,959 M€), - le financement de mesures catégorielles ciblées (+0,326 M€ : poursuite de la tranche 2011 du « Plan Carrières 2009-2011 », nouvel espace statutaire de la catégorie B relative aux 132,2 techniciens de la recherche concernés), - une réduction des dépenses (-0,530 M€ : fonctionnement courant et rendu de crédits au titre du « Plan de relance de l’investissement public 2009-2010 ») en application des normes transversales d’économie de fonctionnement décidées pour l’Etat et ses opérateurs. Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme 172 reconduit la répartition de 2010, soit 15 contrats (180 « mois post-docs ») et 0,524 M€ retracé au tableau de financement de l’Etat.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 399 -->
 
 <!-- tableau id=p399-t147 pages=399 -->
 - **Titre** : BUDGET PRÉVISIONNEL 2010 DE L’EPST
@@ -13827,7 +13444,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 55,8
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p400-t137 pages=400 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13846,7 +13462,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 55,8
 Le CIRAD est un établissement public à caractère industriel et commercial placé sous la cotutelle du ministère chargé de la Recherche et du ministre de la Coopération et du Développement par le décret n° 84-429 du 5 juin 1984. Le CIRAD a pour mission de contribuer au développement rural des régions chaudes par des recherches et des réalisations expérimentales dans les secteurs agricoles, forestiers et agroalimentaires. Il est chargé de participer à la formation de français et d’étrangers à la recherche et par la recherche et d’assurer la diffusion de l’information scientifique et technique au profit du développement. Il apporte son concours à l’élaboration de politiques publiques en matière de développement, au sud comme au nord. L’activité du CIRAD privilégie la recherche en partenariat et s’articule autour de 6 axes prioritaires définis dans son Plan stratégique : une agriculture écologiquement intensive, les bioénergies, une alimentation accessible, diversifiée et sûre, les risques infectieux, la réduction des inégalités et de la pauvreté, la gestion durable des espaces ruraux. L’établissement compte 46 unités de recherche rattachées à 3 Départements scientifiques (« Systèmes biologiques » ; « Performances des systèmes de production et de transformation tropicaux » ; « Environnements et sociétés »). Le CIRAD intervient dans plus de 50 pays du monde (Afrique et Océan indien, Amérique du Sud et Caraïbes, Asie et Pacifique Sud) et a défini sa stratégie géopartenariale en s’appuyant sur des dispositifs de recherche structurants. L'Outre-Mer français représente une part importante de son activité, le Centre contribuant au développement économique par l'appui à l'agriculture locale et la conduite d’activités scientifiques à vocation internationale dans l’ensemble des DOM-COM (Guadeloupe, Guyane française, Martinique, Mayotte, Nouvelle-Calédonie, Polynésie française et Réunion). La recherche d’une collaboration plus étroite entre le CIRAD et l’INRA, élargie à 4 établissements d’enseignement supérieur (Montpellier SupAgro, Ecole nationale vétérinaire de Toulouse, Agro-Campus Ouest et Agro-ParisTech) s’est traduite par la mise en place, en mai 2009, d’un Consortium national pour l'agriculture, l'alimentation, la santé animale et l'environnement. Baptisé Agreenium, ce consortium, au statut d’établissement public de coopération scientifique (EPCS), a pour mission de renforcer les capacités d’action de la recherche et de la formation agronomique française au niveau international. Le Plan stratégique de l’établissement, approuvé par le Conseil d’administration du 18 décembre 2007, a servi de base au contrat d’objectifs 2008-2011, signé le 6 novembre 2008. Ce contrat retient 4 grands domaines d’actions : l’ambition d’une science partagée en réponse aux défis « des Suds », une production scientifique diversifiée et de qualité, une recherche agronomique nationale ouverte sur l’Europe et le reste du monde, une organisation et des moyens ajustés aux nouveaux défis. Parmi les indicateurs de suivi du contrat, figurent tous les indicateurs du programme 187. Les bilans annuels d’exécution du contrat, font état d’une progression des indicateurs et de résultats conformes aux objectifs cibles. Enfin, le CIRAD est membre fondateur de deux alliances de recherche : ANCRE, alliance nationale de coordination de la recherche pour l’énergie, et ALLENVI, alliance pour l’environnement, respectivement créées en 2009 et 2010.
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 401 -->
 
 <!-- tableau id=p401-t144 pages=401 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -13881,7 +13496,6 @@ Le CIRAD est un établissement public à caractère industriel et commercial pla
 L’EPRD 2010, voté par le Conseil d’administration de l’établissement du 10 décembre 2009, est consolidé à hauteur de 215,490 M€ en recettes (+11,029 M€, +5,4%) et 214,016 M€ en dépenses (+9,555 M€, +4,7%). Le compte de résultat est à l’équilibre (203,016 M€, soit +6,955 M€ et +3,5%), et les opérations en capital retracent un apport prévisionnel au fonds de roulement de 1,474 M€ (soit 12,474 M€ de ressources pour 11,000 M€ en emplois). Le budget 2010 est financé à hauteur de 130,490 M€ (+2,000 M€ ; +1,6%) par la SCSP récurrente relevant du programme 187, qui intègre une mesure nouvelle de soutien aux unités et structures du Centre (+2,000 M€ pour les charges de fonctionnement, les rémunérations et les frais d’expatriation). La subvention relevant du programme 172 et correspondant à la répartition du dispositif post-doctoral ministériel s’établit à 0,331 M€, soit 9 contrats ou 108 « mensualités post-docs ». L’ensemble des financements du MESR représente 61,1% des recettes totales (hors CAF), contre 63,2% au budget 2009 retraité suite à la filialisation des activités de Palmelit. Hors capacité d’autofinancement dégagée par l’établissement (1,474 M€), les ressources propres sont estimées à 76,695 M€ (+5,815 M€ et +8,2%) : 74,695 M€ au volet « Produits » du compte de résultat (+4,815 M€, +6,9%) et 2,000 M€ de ressources au tableau de financement (+1,000 M€, +100,0%) où elles sont complétées (comme pour les exercices précédents) par un report de crédits inutilisés les années précédentes, à hauteur de 6,500 M€ (+2,100 M€). Les produits des conventions et marchés sont estimés à 44,465 M€ sur la base des contrats signés en 2008 et 2009, soit un niveau identique à la réalisation de 2008 (44,212 M€). La mise en place d’une base de données sur les conventions en coûts complets permettra à l’établissement, courant 2010, d’avoir une vision prospective de ces contrats.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 En termes de contributeurs, on constate une diminution des moyens issus du FSE compensée par une augmentation des contrats européens. Les autres recettes contractuelles sont inscrites à hauteur de 7,151 M€ (+0,786 M€, +12,3%). Les produits financiers sont inscrits au même niveau que 2009 (3,000 M€, contre 3,060 M€). Les charges de personnel, qui incluent les rémunérations des agents, les frais d’expatriation ainsi que les charges sociales et fiscales, s’établissent à 128,083 M€ (+3,271 M€ ; +2,6%) et 63,1% des charges de fonctionnement (contre 63,7% en 2009). Leur évolution significative est en lien direct avec la croissance du nombre d’allocataires de recherche (96, soit +27 par rapport à l’EPRD 2009). L’effectif prévisionnel d’agents est de 1.941 ETPT : 1.756 ETPT sous plafond (financés intégralement ou pour partie sur SCSP sous plafond) et 185 ETPT hors plafond (20 CDD sur ressources contractuelles, 96 allocataires de recherche CIRAD et 69 coopérants sous contrat Vie ou VCAT). Le CIRAD a transféré à sa filiale PalmElit ses activités de semence de palmier en 2009. Les EPRD 2009 (retraité) et 2010 tiennent compte de ce nouveau périmètre. Les autres charges de fonctionnement, à 74,933 M€ (contre 71,249 M€ en 2009, soit +5,2%), recouvrent notamment les frais d’expatriation, reconduits au niveau du réalisé 2008, soit 7,300 M€, les frais de co-traitance (en légère réduction : 27,665 M€, contre 27,857 M€ en 2009), la sous-traitance et les services extérieurs (13,078 M€, soit -12,3%) et les dotations aux amortissements et provisions (en légère progression : 13,970 M€, contre 13,200 M€ en 2009). L’enveloppe consacrée aux investissements est portée à 11,000 M€ (+2,600 M€, soit +31,0%) et représentent 5,1% des dépenses prévisionnelles totales. Elle est principalement financée par la fraction de la SCSP du MESR dédiée au budget d’investissement (pour 2,500 M€, soit -0,500 M€ par rapport à 2009) et la réinscription de CP disponibles sur exercices antérieurs (pour 6,500 M€, soit +2,100 M€). En ligne avec son contrat d’objectifs, le CIRAD identifie les priorités suivantes :
 
@@ -13913,7 +13527,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 128,
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 403 -->
 
 <!-- tableau id=p403-t144 pages=403 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -13963,7 +13576,6 @@ La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 128,
 Institué par le décret n° 84-428 du 5 juin 1984, l’Institut français de recherche pour l’exploitation de la mer (IFREMER) est un établissement public industriel et commercial placé sous la tutelle conjointe du ministère de l’Enseignement supérieur et de la Recherche, du ministère de l’Écologie, de l’Énergie, du Développement durable et de la Mer ainsi que du ministère de l’Alimentation, de l’Agriculture et de la Pêche.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 Institut national de recherches marines, l'IFREMER contribue, par ses travaux et expertises, à la connaissance des océans et de leurs ressources, à la surveillance du milieu marin et littoral et au développement durable des activités maritimes. A ces fins, il conçoit et met en œuvre des outils d'observation, d'expérimentation et de surveillance, et met à la disposition de la communauté scientifique 4 navires hauturiers et 3 navires côtiers, ainsi que leurs systèmes sous-marins opérationnels. L'IFREMER est présent dans 26 implantations réparties sur tout le littoral métropolitain et dans les DOM-COM. L'Institut est structuré en 5 centres (Boulogne, Brest, Nantes, Toulon et Tahiti) et d'une vingtaine de stations rattachées à ces centres. Divisés en programmes pluridisciplinaires, 6 grands thèmes ont été créés et couvrent la totalité des activités de recherche et d'étude, de développement technologique, de surveillance, d'expertise et de valorisation de l’Institut. Sont pris en compte les nouveaux enjeux de durabilité comme la gestion écosystémique des pêches, la gestion intégrée des zones côtières et le développement de nouveaux services comme l'océanographie opérationnelle côtière. Un nouveau Contrat d’objectifs 2009-2012 a été négocié entre l’établissement et ses tutelles et a été approuvé par son Conseil d’administration du 18 juin 2009. Des indicateurs sont associés aux objectifs afin de quantifier à l’attention des tutelles et du Conseil d’administration les résultats atteints dans le cadre du contrat. Ces indicateurs rendent compte de la spécificité de l’activité de l’établissement, en particulier en ce qui concerne la programmation scientifique et la flotte océanographique. Ils contribuent également à rassembler les données nécessaires à l’élaboration des indicateurs du programme. L’IFREMER est membre fondateur de l’Alliance pour l’environnement (ALLENVI). Par ailleurs, l’institut a adhéré aux PRES Université Nantes-Angers-Le Mans et Guyane. L’IFREMER participe avec les 3 autres opérateurs de la flotte océanographique (CNRS-INSU, IPEV et IRD) au projet de création à l’automne 2010 d’une unité mixte de service chargée d’élaborer la programmation des navires et équipements lourds et de coordonner la politique d’investissement de ses membres.
 
@@ -14002,14 +13614,12 @@ Institut national de recherches marines, l'IFREMER contribue, par ses travaux et
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 405 -->
 
 #### Etat prévisionnel des recettes et des dépenses (EPRD) voté pour 2010 de l’IFREMER
 
 L’EPRD 2010 de l’IFREMER, voté par son Conseil d’administration du 3 décembre 2009, est consolidé à hauteur de 248,708 M€ en recettes (+10,545 M€ et +4,4%) et 247,928 M€ en dépenses (+5,370 M€, +2,2%). Le compte de résultat est à l’équilibre (227,544 M€, soit +9,223 M€ et +4,2% par rapport à l’EPRD 2009), et les opérations en capital retracent un apport prévisionnel de 0,780 M€ au fonds de roulement de 0,780 M€ (21,164 M€ en ressources du tableau de financement et 20,384 M€ en emplois). Le budget 2010 est financé à hauteur de 159,103 M€ par les SCSP relevant des programmes 154, 172, 181, 187, 206 et 315. La progression du compte de résultat prévisionnel repose à la fois sur une augmentation des SCSP (comptabilisées pour 142,407 M€, soit +2,8%) et des perspectives de ressources contractuelles favorables (prévision de 44,937 M€, soit +21,1%), les opérations internes s’élevant à 40,200 M€ (39,700 M€ de dotations aux amortissements et 0,500 M€ de valeur nette comptable des éléments d’actifs sortis du patrimoine). La subvention du programme 187 relevant du MESR est comptabilisée à hauteur de 134,483 M€ (+3,054 M€, +2,3%) au compte de résultat prévisionnel. Sa progression tient notamment compte du coût des mesures en faveur des personnels fonctionnaires de l’établissement (environ 70) : relèvement du taux de cotisation aux pensions civiles et de l’allocation temporaire d’invalidité au 1er janvier 2010 (62,47% au global ; +0,043 M€) et revalorisation du point Fonction publique prévue au 1er juillet 2010 (+0,5%) dans le cadre de l’accord salarial 2009-2011 (+0,035 M€). Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme 172 s’établit à 4 contrats pour 2010, soit 48 « mois post-docs » et 0,148 M€. La SCSP inscrite au programme 113 (« Protection de l’environnement et prévention des risques »), sous la responsabilité du MEEDDM, s’élève à 1,477 M€ (+13,6%). Les SCSP inscrites aux programmes 154 (« Economie et développement durable de l’agriculture, de la pêche et des territoires ») et 206 (« Sécurité et qualité sanitaire de l’alimentation ») placés sous la responsabilité du MAAP, s’élèvent globalement à 6,299 M€. Hors amortissements, à 40,200 M€ (-2,500 M€ et -5,9%), les ressources propres sont estimées à 48,625 M€ (7,140 M€ et +17,2%) : 44,937 M€ au volet « Produits » du compte de résultat (+7,845 M€ et 21,2% par rapport à l’EPRD 2009) et 3,688 M€ au tableau de financement (-0,705 M€ et -16,1%). L’estimation des ressources contractuelles, totalisées à 28,671 M€ (-0,976 M€ et -3,3%) se répartissent de la façon suivante, par origine de financement : ANR (2,010 M€, contre 1,830 M€ en 2009 ; +0,180 M€), Etat (6,570 M€, contre 5,140 M€ en 2009 ; +1,430 M€), Union européenne et autres organismes internationaux (15,570 M€, contre 13,660 M€ en 2009 ; +1,910 M€), secteur privé (4,521 M€ ; essentiellement le contrat Petrobas/Sanba associant l’IFREMER à l’Institut universitaire européen de la mer ou IUEM, l’Université de Lisbonne et Petrobas). Le solde des recettes d’exploitation se compose de subventions diverses, pour 15,816 M€ (+8,806 M€, +125,6%), des produits financiers, pour 0,045 M€ et des produits de gestion courante, pour 0,406 M€ (+3,7%).
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 Complétant la SCSP du programme 187 affectée au tableau de financement, à hauteur de 14,776 M€ (-0,683 M€, - 4,4% par rapport à 2009), les ressources d’investissement d’origine contractuelle ou conventionnelle s’établissent à 3,688 M€ (-16,0%). Les principales ressources contractuelles d’investissement concernent :
 
@@ -14022,7 +13632,6 @@ Complétant la SCSP du programme 187 affectée au tableau de financement, à hau
 La SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 147,584 M€ (-0,795 M€ et -0,5%) au PLF 2011.
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 407 -->
 
 Cette évolution intègre le financement des mesures salariales générales de la fonction publique (+0,076 M€ : extension du relèvement du point fonction publique décidé au 1er juillet 2010, taux de cotisation employeur aux pensions civiles et à l’allocation temporaire d’invalidité porté à 65,72% au 1er janvier 2011) pour les 71 ETP de l’établissement sous statut général de la fonction publique de l’Etat, ainsi qu’une réduction des dépenses (-0,872 M€) en application des normes transversales d’économies de fonctionnement décidées pour l’Etat et ses opérateurs Les crédits budgétés sur l’action 7 du programme au titre des TGIR sont portés à 46,841 M€ sous l’effet de l’extension du périmètre des opérations (+4,641 M€, par redéploiement de crédits entre actions du programme), en cohérence avec la budgétisation propre de l’IFREMER. Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme 172 reconduit la répartition de 2010, soit 4 contrats (48 « mois post-docs ») et 0,148 M€ retracé au tableau de financement de l’Etat.
 
@@ -14073,7 +13682,6 @@ Cette évolution intègre le financement des mesures salariales générales de l
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p408-t162 pages=408 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -14098,7 +13706,6 @@ Etablissement de recherche placé sous la tutelle des ministères chargés de la
 - la conception de systèmes agricoles innovants avec de nouveaux modes de production et de gestion de l’espace agricole tenant compte des enjeux du développement durable. Le contrat et le document d’orientation s’achevant en 2009, un nouveau document d’orientation pour la période 2010-2020 a été élaboré, discuté avec les ministères de tutelle et soumis au Conseil d’administration du 18 juin 2010. Ce document décline les enjeux globaux du 21ème siècle ainsi que les défis scientifiques et technologiques pour la recherche agronomique. Il propose par ailleurs une organisation de l’établissement pour accompagner ces nouvelles orientations.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 409 -->
 
 <!-- tableau id=p409-t144 pages=409 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -14145,7 +13752,6 @@ L’exercice 2010 est une année de transition pour l’INRA puisque les actuels
 - le relèvement du taux de cotisation aux pensions civiles et de l’allocation temporaire d’invalidité (porté à 62,47% au 1er janvier 2010 ; +4,187 M€), - la revalorisation du point fonction publique (+0,5%) prévue au 1er juillet 2010 (+3,581 M€), - l’extension en année pleine des suppressions d’emplois de titulaires inscrites en LFI 2009 (rappel : -46 ITA au 1er juillet 2009) qui se traduit par une réduction des ETPT statutaires prévisionnels pour 2010 (-23,0 ETPT et -0,827 M€),
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 - la consolidation des mesures du « Plan carrières » 2009 partiellement réparties post LFI 2009 (+1,021 M€), - la répartition du « Plan carrières » 2010 (9,000 M€ inscrits au PLF au total), qui prévoit 95 attributions supplémentaires de prime d’excellence scientifique au montant annuel moyen de 6.000 € (+0,570 M€), - un nouvel abondement de crédits destinés à améliorer la pyramide des emplois et fluidifier les carrières (+0,395 M€), - le financement de 14 chaires mixtes INRA-universités (+0,553 M€), - la participation de l’INRA au financement des charges collectives de l’ « Alliance Agro » par une mesure spécifique dédiée au renforcement de la « part chercheur » (+2,000 M€), - ainsi qu’une augmentation des crédits d’investissement (+1,000 M€) afin de permettre la construction d’observatoires de recherche en environnement et la mise au point de nouveaux outils pour suivre à grande échelle des cohortes de population, caractériser leur comportement alimentaire et ses conséquences sur leur santé à long terme. Complétant la subvention récurrente, la répartition du dispositif post-doctoral ministériel relevant de l’action 1 du programme 172 s’établit à 45 contrats, soit 540 « mois post-docs » et 1,571 M€. La subvention du MAAP relevant du programme 142 « Agriculture, pêche, forêt et affaires rurales » s’établit à 2,933 M€ en LFI 2010. L’ensemble des SCSP finance les crédits ouverts « nets » à hauteur de 80,2%. Les ressources propres de l’Institut s’élèvent à 161,318 M€ et sont, comme dans la plupart des EPST, essentiellement constituées des contrats et conventions de recherche, à hauteur de 110,783 M€ (contre 81,433 M€ en 2009). Les contrats et subventions finalisés à l’activité de recherche représentent toujours l’essentiel des ressources propres (68,7%), et 13,6 % du budget total (contre 10,5% au budget 2009). L’ANR se place au 1er rang des financeurs, suivie des collectivités territoriales (26,960 M€, contre 16,320 M€ en 2009) et de l’Union européenne (24,000 M€, contre 18,880 M€ en 2009). Ces 3 financeurs représentent 74,0% des prévisions de recettes liées aux contrats de recherche contre 63,1% des prévisions de recettes sur contrat en 2009. Les recettes issues de produits de l’activité de recherche représentent 36,911 M€, soit 22,8% des ressources propres ; leur augmentation (+2,900 M€, soit +8,5%) est essentiellement due aux redevances correspondant au développement de la technologie CMS OGU, reçues chaque année, et l’accroissement des parts de marché des hybrides de Colza CMS OGU. Les autres ressources, prévues à hauteur de 8,624 M€ (-2,009 M€, soit -18,9%), recouvrent principalement les produits financiers et exceptionnels (-32,0%). La masse salariale totale est de 574,940 M€ (+21,793 M€, +3,9%) et représente 70,7% des crédits ouverts, pour 10.230,8 ETPT annuels : 542,773 M€ pour 9.489,8 ETPT sous plafond (8.273,0 titulaires et 1.216,8 non titulaires), et 32,167 M€ (+6,367 M€) pour 741,0 ETPT non titulaires financés intégralement sur ressources propres. Les emplois sous plafond font l’objet en 2010 d’ajustements (-32 ETPT) en raison de l’extension en année pleine des suppressions d’emplois de titulaires (ITA) inscrites en LFI 2009 (-46 ITA au 1er juillet 2009) qui se traduit par une réduction des ETPT statutaires prévisionnels pour 2010 (-23 ETPT) et la limitation à 45 contrats (-9 ETPT) du dispositif post-doctoral ministériel. Les dépenses de fonctionnement et d’investissement annuels s’élèvent à 212,742 M€ et sont adossées aux SCSP à hauteur de 104,812 M€, et à 107,812 M€ au titre des ressources propres. Ces moyens concernent à raison de 69,4% les activités conduites par les unités de recherche (agrégat 1), de 8,0% les actions communes (agrégat 2) et 24,6% les fonctions support (agrégat 3). Doté de 147,647 M€ (+16,6% par rapport à 2009), l’agrégat 1 concerne, à hauteur de 125,270 M€ (+13,7%), le fonctionnement des 14 Départements de recherche et, à travers eux, les unités de recherche et d’expérimentation. S’agissant de la subvention globale de l’Etat, les crédits consacrés au soutien de base des unités s’établissent à 36,520 M€. Cette dotation est complétée par une enveloppe spécifique de 5,015 M€ (« Provision à répartir aux Départements ») destinée à amplifier la prise en compte des performances des unités. La dotation consacrée aux actions incitatives programmées (AIP) s’élève à 7,791 M€ et financera prioritairement :
 
@@ -14156,7 +13762,6 @@ L’exercice 2010 est une année de transition pour l’INRA puisque les actuels
 - des financements de projets déjà engagés (pour 2,891 M€).
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 411 -->
 
 Les crédits attribués à l’agrégat 2 s’élèvent à 17,007 M€ (+0,504 M€ soit +3,1%), l’INRA souhaitant renforcer sa politique de soutien à la maturation de projets de recherche. L’enveloppe dédiée à la « Valorisation » est en légère progression, à 6,596 M€. Enfin, la diminution des crédits ouverts en agrégat 3, à 48,088 M€ (-1,053 M€, soit -2,1%) est due principalement à une baisse du coût de l’entretien et des infrastructures des bâtiments. La ligne « Action sociale » (11,542 M€), progresse soit +0,486 M€. L’investissement programmé (26,249 M€) permet de financer des opérations immobilières (23,674 M€) et les moyens informatiques communs (2,365 M€). Les opérations immobilières les plus importantes concernent Jouy-en-Josas (construction du bâtiment Micalis), Bordeaux (Pôle forêt), Nancy (plateforme écosystème), Angers-Nantes (campus du végétal), Rennes (Pôle biologie) et les Antilles (opérations « AgroEcotrop »).
 
@@ -14188,7 +13793,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p412-t238 pages=412 -->
 - **Unité** : (en milliers d’euros)
@@ -14235,7 +13839,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 413 -->
 
 #### IRD - INSTITUT DE RECHERCHE POUR LE DÉVELOPPEMENT (IRD)
 
@@ -14276,14 +13879,12 @@ L’institut de recherche pour le développement (IRD) est un EPST placé sous l
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 #### Budget primitif voté pour 2010 de l’IRD
 
 Les priorités pour 2010, mises en avant par l’IRD, se sont articulées autour notamment de l’émergence de sa fonction d’agence de moyens au travers de l’Agence inter-établissements de recherche pour le développement (AiRD). Le budget primitif de l’Institut de recherche pour le développement (IRD) pour 2010 s’élève à 231,188 M€ (contre 224,813 M€ ; +6,375 M€, soit +2,8%). Le budget 2010 est financé à hauteur de 202,618 M€ (soit 87,6% contre 88,9% en 2009) par les SCSP relevant des programmes 187 et 172. Le montant de la subvention récurrente inscrite au PLF 2010 s’établit à 202,409 M€ (+4,094 M€ et +2,1%). Elle intègre la hausse du taux de cotisation aux pensions civiles et à l’allocation temporaire d’invalidité (ATI) porté à 62,47% au 1er janvier 2010 (+0,958 M€) et le financement du point Fonction publique, dont la valeur annuelle pondérée est portée à 55,4253 € (+0,834 M€). Dans la continuité du « Plan Carrières » 2009, l’établissement bénéficie de 39 attributions supplémentaires de primes d’excellence scientifique (PES) au taux moyen de 6.000 € (+0,234 M€) et d’une enveloppe destinée à favoriser les possibilités de promotions par l’amélioration de la structure des emplois (+0,124 M€). La mesure transversale aux EPST de réduction de l’emploi statutaire intervenue au 1er juillet 2009 (-8 ETP ITA, soit - 4,0 ETPT et -0,142 M€ en 2009) se traduit par une extension en année pleine au PLF 2010 (-4,0 ETPT et -0,144 M€). Enfin, dans le cadre de la mise en place de chaires mixtes avec l’université, l’établissement bénéficie du financement de 3 chaires mixtes (+0,119 M€). Deux mesures viennent également abonder les crédits de fonctionnement et TGIR de l’établissement : moyens d’intervention de l’AiRD (+0,500 M€), remise à niveau des crédits TGIR consacrés aux moyens navals (+1,195 M€). La subvention relevant du programme 172 et correspondant à la répartition du dispositif post-doctoral ministériel est maintenue à 0,209 M€, soit 6 contrats ou 72 « mensualités post-docs ». L’ensemble des financements du MESR représente 87,6% des recettes totales, contre 88,9% au budget voté pour 2009. Les ressources propres représentent 28,570 M€ et continuent d’augmenter (+14,3%). Les recettes sur contrats de recherche avec tiers publics ou privés (25,000 M€) représentent 10,8% des financements, et semblent désormais stabilisées en structure (10,2% en 2009). Comme les années précédentes, ces recettes proviennent de l’ANR, du MAEE (Fonds de solidarité prioritaire, FSP) et du 7ème PCRDT. Les recettes prévisionnelles liées aux actions de l’AiRD sont estimées à 5,000 M€. Les ressources diverses sont également en augmentation (3,570 M€, contre 2,100 M€ en 2009). Les redevances pour brevets et licences devraient apporter des ressources propres substantielles à partir de 2010 grâce aux revenus attendus de licences comme Nutriset et certains produits logiciels. La masse salariale totale est de 162,762 M€, pour 2.137,0 ETPT (contre 2131,1 ETPT en 2009), du fait de l’augmentation du nombre de personnels sur contrats ou conventions de recherche.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 415 -->
 
 Les dépenses de personnel se répartissent entre 158,712 M€ de masse salariale limitative et 4,050 M€ de masse salariale indicative. Les dépenses de personnel représentent 70,4% des crédits ouverts, contre 71,4% au budget primitif 2009. Le tableau des emplois distingue 2.037,0 ETPT sous plafond et 100,0 ETPT hors plafond. Il est conforme à celui inscrit au PLF 2010 (2.122,6 ETP). Dans le cadre d’un recentrage plus net vers la fonction d’agence souhaité par le MAEE et le MESR à l’occasion du Comité interministériel de la coopération internationale et du développement (CICID), une mesure de transfert de supports d’emplois (-10 ETP non valorisés en crédits au 1er janvier 2010, soit -10,00 ETPT) vers l’ANR est effectuée. Les dépenses de personnel limitatives (+2,121 M€, soit +1,4%) prennent en compte les mesures salariales mentionnées précédemment : En termes de recrutement, 39 recrutements de chercheurs par concours externes (3 DR 2 et 36 CR2) et 13 recrutements par concours d’ingénieurs et de techniciens sont programmés, sur la base des départs en retraite connus. Enfin, l’enveloppe des indemnités d’expatriation est maintenue à 28,100 M€ pour favoriser l’affectation des chercheurs statutaires au Sud. La masse salariale indicative (intégralement financée sur ressources propres), à 4,050 M€, progresse de 4,7%. Elle est identifiée au sein des agrégats 1 (pour 3,500 M€) et 2 (pour 0,550 M€). Comme chaque année, l’IRD inscrit, hors agrégats, une provision pour hausse des rémunérations, qui est portée à 0,500 M€ pour 2010. Les dépenses de fonctionnement et d’investissement annuels s’élèvent à 66,151 M€ (+3,4%) et traduisent les priorités affichées par l’établissement pour 2010. En agrégat 1, les crédits budgétés pour les unités de recherche et de service, à 25,803 M€, se répartissent entre le soutien de base (7,929 M€), les actions finalisées (1,345 M€), les frais d’accueil (1,000 M€), les crédits incitatifs (1,230 M€) et les dépenses sur conventions de recherche (14,300 M€). Au sein de l’agrégat 2, doté de 21,744 M€, l’établissement se mobilise dans son rôle de fonction d’agence. Ainsi, en plus de la dotation ministérielle permettant de renforcer la capacité d’intervention de l’AiRD (+0,500 M€), l’organisme consacre 0,431 M€ de crédits par redéploiement interne à l’Agence et développe de nouveaux outils de partenariats tels que les unités mixtes internationales (UMI) et les laboratoires mixtes internationaux (0,410 M€). Un montant de 1,300 M€ est ainsi dédié aux réseaux de partenariats, portant à la fois sur les lignes « Contribution aux partenariats » (notamment pour l’AiRD) et « Animation scientifique ». Les postes de dépenses les plus importants sont les moyens navals (4,200 M€), le soutien et la formation des communautés scientifiques du Sud (4,710 M€) et les relations internationales (3,041 M€). Une enveloppe de crédits incitatifs (pour 0,527 M€) est positionnée en dotation à répartir (0,615 M€). Enfin, sont inscrits en agrégat 3 (doté de 18,603 M€) les crédits consacrés aux systèmes d’information (4,200 M€) et aux moyens généraux des services territoriaux (4,550 M€) et centraux (7,727 M€). Les opérations d’investissement programmé (2,275 M€, soit +1,875 M€) recouvrent notamment les TGIR (budget annuel des moyens navals, identifié à l’action 7 du programme 187). L’établissement s’implique également dans la constitution de plates-formes scientifiques et technologiques structurantes. Un appel d’offres sera lancé par l’AiRD sur des instruments tels que :
 
@@ -14298,7 +13899,6 @@ Les dépenses de personnel se répartissent entre 158,712 M€ de masse salarial
 - la plate-forme génomique du Centre de Dakar (Sénégal). Une enveloppe de 0,400 M€ est d’ores et déjà dédiée à ces plates-formes et 0,490 M€ de ressources internes sont positionnés en dotation à répartir pour ajuster les besoins en grands équipements scientifiques en cours de gestion 2010. Enfin, l’aménagement de locaux pour l‘opération « Campus numérique » du Centre de France Nord (Bondy) implique l’inscription de 0,680 M€ de crédits en agrégat 3. Perspectives 2011
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 OPÉRATEURS PLF 2011 -->
 
 A structure constante, la SCSP inscrite sur l’enveloppe de crédits du programme s’établit à 203,009 M€ (+0,987 M€ et +0,5%) au PLF 2011. Cette évolution intègre :
 
@@ -14341,7 +13941,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources OPÉRATEURS Programme n° 187 417 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -14375,7 +13974,6 @@ A structure constante, la SCSP inscrite sur l’enveloppe de crédits du program
 (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -14458,7 +14056,6 @@ Moyens généraux et d’appui à la recherche
 Moyens généraux et d’appui à la recherche
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2011 Recherche dans le domaine de la gestion des milieux et des ressources ANALYSE DES COÛTS Programme n° 187 419 -->
 
 <!-- tableau id=p419-t184 pages=419 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -14500,7 +14097,6 @@ L’action « Moyens généraux et d’appui à la recherche » concerne les moy
 La ventilation interne du programme s’applique, d’une part, à l’action « Grandes infrastructures de recherche » et, d’autre part, à l’action « Moyens généraux et d’appui à la recherche ».
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche dans le domaine de la gestion des milieux et des ressources Programme n° 187 ANALYSE DES COÛTS PLF 2011 -->
 
 Dans une première étape, les dépenses de l’action « Moyens généraux et d’appui à la recherche » sont ventilées vers les autres actions du programme ; dans une seconde étape, les dépenses de l’action « Grandes infrastructures de recherche » (abondées d’une partie des dépenses de l’action précitée) sont elles-mêmes ventilées vers les actions restantes du programme. Pour cet exercice, les déversements sont ventilés au prorata des moyens affectés par action.
 
@@ -14541,7 +14137,6 @@ Dans ces conditions, les crédits budgétaires du programme après ventilation p
 # PROGRAMME 193
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2011 Recherche spatiale Programme n° 193 423 -->
 
 #### PROGRAMME 193
 
@@ -14562,7 +14157,6 @@ Dans ces conditions, les crédits budgétaires du programme après ventilation p
 <!-- /sommaire -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche spatiale Programme n° 193 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -14581,7 +14175,6 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 #### INDICATEUR 1.2 Reconnaissance scientifique des opérateurs du programme
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 193 Recherche spatiale 425 -->
 
 #### INDICATEUR 1.3 Chiffre à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
@@ -14606,7 +14199,6 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 #### INDICATEUR 5.1 Taux de présence des projets européens dans les projets financés par le CNES
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14643,7 +14235,6 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 193 Recherche spatiale 427 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -14678,7 +14269,6 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p428-t237 pages=428 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -14693,7 +14283,6 @@ La stratégie du programme est mise en œuvre pour l’essentiel par son opérat
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 193 Recherche spatiale 429 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -14729,7 +14318,6 @@ Action n°06 (6,93%)
 Action n°07 (2,81%)
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche spatiale Programme n° 193 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -14750,7 +14338,6 @@ ACTION n° 06 : Moyens généraux et d’appui à la recherche
 ACTION n° 07 : Développement des satellites de météorologie
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 193 Recherche spatiale 431 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -14769,7 +14356,6 @@ Cette action concerne les programmes spatiaux d’observation de la Terre. Elle 
 Cette action concerne les programmes spatiaux de télécommunications et de navigation - localisation - synchronisation. Elle a pour but de préparer, de développer et de tester des technologies et des systèmes spatiaux destinés à des utilisations opérationnelles ; les domaines en question possèdent un caractère dual très affirmé. L’effort technologique entrepris permet également de renforcer la position de notre industrie sur le seul marché spatial commercial viable aujourd’hui, à savoir celui des télécommunications. Les activités de télécommunications peuvent être conduites sous l’égide de l’ESA ou au niveau national ; actuellement, la principale activité est le développement de la plate-forme « Alph@bus ». Le programme européen « Galiléo » de navigation-localisation-synchronisation, mené jusqu’ici conjointement par l’ESA et l’Union européenne, marque l’implication de cette dernière dans ce domaine. En mai 2007, la Commission européenne a proposé que le programme « Galiléo » soit entièrement financé par l’Union européenne, jusqu’à la fin de la phase de déploiement des satellites, ce que le Conseil et le Parlement européen ont accepté.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche spatiale Programme n° 193 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### ACTION n° 04 Maîtrise de l’accès à l’espace
 
@@ -14796,7 +14382,6 @@ Cette action concerne le fonctionnement général du CNES et les investissements
 Cette action concerne la subvention pour la contribution française aux programmes de satellites météorologiques développés par l’organisation européenne des satellites de météorologie (EUMETSAT), où Météo-France représente la France. Ces opérations d’investissement lourdes sont ainsi partagées entre l’ensemble des pays européens. Les moyens mis en place le sont en coordination à l’échelle mondiale, principalement avec nos partenaires américains et japonais, ce qui permet d’avoir accès aux données recueillies par les satellites de ces derniers. Après la première génération de satellites en orbite géostationnaire, « Meteosat » 1 à 7 (le premier satellite a été lancé en 1977, le dernier en 1997), une nouvelle génération a été mise en service avec « MSG 1 », lancé en 2002, dont un exemplaire récurrent « MSG 2 » a été lancé fin 2005. Cette nouvelle génération permet à l’Europe de disposer d’une imagerie en orbite géostationnaire au meilleur niveau mondial ; les données issues de « MSG » ont un impact majeur sur l’amélioration des prévisions effectuées, notamment à très courte échéance. Le lancement de la 3ème génération de satellites de météorologie (MTG) a été acté à l’occasion du conseil ministériel de l’ESA en novembre 2008 à La Haye, et souscrit par les Etats membres pour un montant de 926 M€ aux conditions économiques 2008. Le satellite « Metop », qui fait partie d’un système conjoint avec la NOAA (Agence météorologique et océanographique américaine) de satellites en orbite basse polaire, devrait encore renforcer la capacité de l’Europe dans ce domaine. Le taux de contribution de la France aux programmes obligatoires d’EUMETSAT est fixé à environ 15 %, suivant la clé de répartition au prorata des PNB.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14837,7 +14422,6 @@ Précisions méthodologiques
 Mode de calcul : afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, l’indicateur est calculé en moyenne triennale glissante comme il est d’usage en bibliométrie : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. Les valeurs de réalisation 2008 et 2009 en tiennent compte ainsi que la valeur fixée pour la cible 2013.
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 193 Recherche spatiale 435 -->
 
 Sources des données : ISI-Thomson Scientific, indicateurs OST. Limites et biais connus : même remarque que pour l’indicateur précédent. .
 
@@ -14872,7 +14456,6 @@ Précisions méthodologiques
 Sources des données : Arianespace Mode de calcul : le marché « ouvert » est celui accessible à Arianespace et à au moins un concurrent ; en sont exclus les clients captifs des autres lanceurs (satellites gouvernementaux américains, russes, chinois, japonais essentiellement). Cet indicateur est construit à partir du nombre de contrats de lancement obtenus dans l’année considérée. Limites et biais connus : La valeur de l’indicateur en 2008, particulièrement haute, traduit  les problèmes techniques rencontrés par la concurrence. (*) Pour des raisons de confidentialité commerciale liée aux contrats en cours de négociation, les prévisions 2010 et 2011 ne peuvent être diffusées.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 2.2 : Coût moyen du lancement de satellites par le lanceur Ariane 5
 
@@ -14918,7 +14501,6 @@ Sources des données : multi sources collectées par le CNES Mode de calcul : pr
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 193 Recherche spatiale 437 -->
 
 Précisions méthodologiques
 
@@ -14943,7 +14525,6 @@ Sources des données : décompte effectué par le CNES Mode de calcul : décompt
 Un programme spatial complet doit associer nos partenaires européens, en particulier l’Union européenne. L’indicateur retenu permet de mesurer le degré d’intégration de ce principe dans les activités du CNES.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 5.1 : Taux de présence des projets européens dans les projets financés par le CNES
 
@@ -14962,7 +14543,6 @@ Précisions méthodologiques
 Sources des données : CNES La base des données est le plan à moyen terme (PMT) du CNES. On entend par projets européens les projets auxquels contribuent des organisations européennes (ESA, EUMETSAT, Union européenne,…) ou des Etats européens (Italie, Allemagne, Belgique, Suède…). Mode de calcul : le premier sous-indicateur calcule le ratio (budgets alloués aux programmes menés en coopération avec un pays ou une organisation européenne) / (budget total du CNES). Le second calcule le ratio (budget CNES de ces programmes en coopération) / (budget total de ces programmes en coopération). Le troisième calcule le ratio (budget total des programmes spatiaux européens auxquels la France contribue) / (budget total des programmes spatiaux européens).
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 439 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -15009,7 +14589,6 @@ Sources des données : CNES La base des données est le plan à moyen terme (PMT
 Lors de la Conférence ministérielle de l’ESA du 27 mai 2003, tenue à Paris, la France s’est engagée à maintenir sur son budget national une contribution à l’Agence de 685,000 M€ par an jusqu’en 2010.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le budget propre de l’Agence couvre l’ensemble de ses activités :
 
@@ -15044,7 +14623,6 @@ Le budget propre de l’Agence couvre l’ensemble de ses activités :
 - fonctionnement général : 23,481 M€ (dont 21,857 M€ au titre du budget général). Les arriérés de contribution française s’établiraient à 450,611 M€ fin 2010 : 325,622 M€ de dette arrêtée à fin 2009 auxquels s’ajoute le déficit de couverture (soit 124,989 M€) de 2010 sur la base d’une contribution française programmée à 809,989 M€ en 2010.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 441 -->
 
 #### Perspectives 2011
 
@@ -15065,7 +14643,6 @@ Le plan à moyen terme (PMT) des programmes ESA pour la période 2008-2020, mis 
 La subvention pour charges de service public versée au CNES relevant du programme 193 s’élève à 599,033 M€ pour l’année 2011 et est répartie entre 6 actions. Les programmes financés qui apparaissent dans le « PMT multilatéral » du CNES sont présentés dans la partie opérateurs.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p442-t173 pages=442 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -15097,7 +14674,6 @@ La subvention pour charges de service public versée au CNES relevant du program
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 443 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -15144,7 +14720,6 @@ Il est prévu au PLF 2011 un montant de 101,588 M€ en autorisations d’engage
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15192,7 +14767,6 @@ Il est prévu au PLF 2011 un montant de 102,722 M€ en autorisations d’engage
 Il est prévu, sur la subvention pour charges de service public inscrite pour le CNES en 2011, un montant de 27,090 M€ en autorisations d’engagement et de crédits de paiement.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 445 -->
 
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances de ce programme.
 
@@ -15242,7 +14816,6 @@ Il est prévu, sur la subvention pour charges de service public inscrite pour le
 #### Contributions françaises aux organisations internationales
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Agence spatiale européenne (ESA) : 346,884 M€
 
@@ -15282,7 +14855,6 @@ Il est prévu, sur la subvention pour charges de service public inscrite pour le
 Il est prévu au PLF 2011 un montant de 97,962 M€ en autorisations d’engagement et de crédits de paiement. Les éléments de justification figurent dans la partie « Grands projets transversaux » du projet annuel de performances de ce programme.
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 447 -->
 
 <!-- tableau id=p447-t151 pages=447 -->
 - **Titre** : ACTION n° 06 : Moyens généraux et d’appui à la recherche
@@ -15327,7 +14899,6 @@ Il est prévu au PLF 2011 un montant de 24,303 M€ en autorisations d’engagem
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -15352,14 +14923,12 @@ Le budget prévisionnel d’EUMETSAT a été révisé pour le Conseil d’admini
 montée en puissance du programme « MTG » sur la période 2010-2012 ; dates de lancement de « MSG-3 » et de « Metop-B » reportées de 2010 à 2012 ; révision du planning des activités de développement de « MTG », la disponibilité du 1er satellite glissant de 2015 à 2016 ;
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 193 Recherche spatiale 449 -->
 
 approbation, par le Conseil d’administration de février 2010, d’enveloppes à hauteur de 64,000 M€ pour le programme « Jason 3 » (France : 20%) et de 2.419,000 M€ pour « MTG ». Dans ce contexte de re-planification des activités d’EUMETSAT à long terme, la contribution française pour 2011 a été évaluée à 44,240 M€ par Météo-France (ce montant intègre la marge estimée sur la programmation financière théorique de l'Organisation : décalages de programmes, priorités traduites au budget, séquençage  des phases d'études et de réalisation industrielle...). Elle sera couverte par :
 
 les crédits de titre 6 prévus au sein du programme, soit 39,220 M€ au PLF 2011 (+6,010 M€ par rapport à la LFI 2010) ; la participation de Météo-France sur son budget propre, à hauteur de 2,830 M€ ; la mobilisation de « reliquats France » disponibles au budget de l’Organisation, pour 2,190 M€.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -15390,7 +14959,6 @@ Les transferts correspondent aux contributions de la France à l’ESA et à EUM
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. Le plafond d’emplois consolidé du programme s’établit à 2.417 ETP au PLF 2011, en reconduction du plafond d’emplois du CNES prévu en LFI 2010 (projet annuel de performance pour 2010). La prévision des emplois hors plafonds du CNES consiste en la reconduction de la réalisation de 2009 (rapport annuel de performance pour 2009).
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 193 Recherche spatiale 451 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -15439,7 +15007,6 @@ Le CNES est un établissement public industriel et commercial placé sous la tut
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2011 -->
 
 #### Etat prévisionnel des recettes et des dépenses (EPRD) voté pour 2010 du CNES
 
@@ -15458,7 +15025,6 @@ En conformité avec l’actualisation du PMT pour la période 2009-2015, présen
 - sur le thème « Sécurité et défense » (294,500 M€, soit 23,4%), la préparation au lancement d’ « Hélios II », l’entrée en phase de réalisation de « CSO-Musis » et la poursuite des 2 satellites « Pléiades ». La subvention globale de l’Etat s’établit à 749,033 M€ au PLF 2010, soit 584,033 M€ relevant du programme 193 et 165,000 M€ sur le programme 191.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 193 Recherche spatiale 453 -->
 
 S’agissant de la contribution française à l’ESA elle est programmée à hauteur de 718,696 M€ dans l’EPRD initial pour l’année 2010. Le compte de résultat prévisionnel retrace un résultat net déficitaire (-23,400 M€). Un prélèvement sur le fonds de roulement retracé au tableau de financement est effectué à hauteur de ce montant. La forte diminution du compte de résultat (-169,566 M€ pour les produits, -146,166 M€ pour les charges) s’explique par un recul significatif des recettes contractuelles, à 381,398 M€ (-137,396 M€, soit -26,5%). La part de la subvention globale de l’Etat affectée au fonctionnement est significativement relevée, à 528,836 M€ (+56,128 M€). Les recettes de fonctionnement (ventes et prestations, produits d’exploitation, produits financiers et exceptionnels, opérations internes) sont comptabilisées à 1.321,430 M€ (-11,4% par rapport au budget initial de 2009) Les SCSP, globalisées pour 749,033 M€, se répartissent entre :
 
@@ -15467,7 +15033,6 @@ S’agissant de la contribution française à l’ESA elle est programmée à ha
 - 220,197 M€ (soit 31,9%, contre 36,0% en 2009) pour le financement des dépenses en capital, au tableau de financement abrégé. Cette répartition est susceptible d’ajustement en gestion, notamment en fonction de l’évolution des projets retenus dans le périmètre de la production interne immobilisée (PII), dont le volume est prévu à 172,549 M€ (-52,524 M€ par rapport à 2009). Les autres subventions d’exploitation (80,475 M€, +1,4%) recouvrent quasi exclusivement la nouvelle convention ESA-CNES (2009-2013) relative au maintien en conditions opérationnelles du CSG. Le passage de l’EPRD 2010 à l’annuité 2010 du PMT relatif au programme spatial national s’établit de la manière suivante : charges de personnel (203,055 M€ ; compte de résultat) + autres dépenses de fonctionnement (965,290 M€, hors amortissements ; compte de résultat) + mise en réserve de crédits (28,080 M€ ; compte de résultat) + dépenses d’investissement (34,836 M€ d’immobilisations acquises durant l’exercice et 25,920 M€ de TVA sur projet sortant de la PII pour mise en service ; tableau de financement) = 1.257,181 M€. L’ensemble des dépenses de fonctionnement (charges d’exploitation, charges financières, charges exceptionnelles et opérations d’ordre, impôt sur les bénéfices) sont budgétées à 1.344,830 M€ (-9,8% par rapport au budget initial de 2009). Le transfert ESA, d’un montant de 685,000 M€, porte le PMT multilatéral à 1.942,181 M€ pour 2010. L’effectif annuel moyen est de 2.386 ETP (contre 2.400 en EPRD 2009), soit 1.825 cadres (+35) et 561 non cadres (-49). L’insuffisance d’autofinancement (IAF, égale au résultat comptable : -23,400 M€) se décline sur les opérations en capital retracées au tableau de financement (988,726 M€ en ressources et 1.012,126 M€ en emplois), dont la programmation se solde par une réduction du fonds de roulement équivalente (-23,400 M€). Le tableau de financement abrégé retrace les opérations en capital (ensemble des ressources en capital de l’année, et l’emploi qui en est fait), dont les effets patrimoniaux sont décrits dans les comptes du bilan. Les dépenses d’investissement inscrites à l’EPRD 2010 (34,836 M€, contre 41,992 M€ en 2009), traduit le fléchissement des investissements programmés en Guyane (travaux de sécurisation de la base, lancement plan de réhabilitation du patrimoine immobilier hors base dont la rénovation complète des 109 villas Koualis, affectées aux salariés du CSG) et au Centre spatial de Toulouse. Comptabilisées HT lorsqu’elles relèvent du régime de la PII, les dépenses externes donnant lieu ensuite à immobilisations, à la sortie de ce régime, sont grevées rétroactivement de TVA, à hauteur de 25,920 M€ (contre 16,275 M€ en 2009). Sur la base d’une contribution française estimée à 718,696 M€ en 2010 (sous-consommation budgétaire de plusieurs programmes ESA constatée en 2009, notamment « ExoMars », « FLPP » et « EOEP », et qui se répercute sur la programmation pluriannuelle) la dette française à l’égard de l’ESA serait mécaniquement portée à 393,568 M€. Pour information, la première décision modificative au budget 2010 a été approuvée par le Conseil d’administration du 6 juillet 2010. Bien que réduit, le résultat comptable prévisionnel reste déficitaire (de -28,875 M€ en EPRD à -19,765 M€ en EPRD1) et la variation du fonds de roulement négative (de -23,400 M€ en EPRD à -14,320 M€ en EPRD1). Le prélèvement sur le fonds de roulement correspond ainsi aux excédents dégagés sur les exercices précédents.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2011 -->
 
 La révision du PMT des programmes de l’ESA présentée conjointement au 1er modificatif budgétaire à l’EPRD 2010 révise la contribution appelée pour 2010 à hauteur de 809,989 M€. Au 31 décembre 2010, le montant cumulé des arriérés de contribution s’établirait à 450,611 M€.
 
@@ -15484,7 +15049,6 @@ L’année 2011 marquera la 1ère année du prochain Contrat pluriannuel Etat-CN
 - 86,613 M€ (7%) correspondant à la TVA non déductible, la taxe sur les salaires et les indemnités de fin de carrière. Par ailleurs le PMT actualisé des programmes ESA pour la période 2008-2020 retient un appel à contribution de 804,359 M€ en 2011. En regard d’un transfert (titre 6) à l’ESA porté à 755,000 M€ au PLF 2011, le cumul des arriérés de contribution française serait ainsi porté à 499,970 M€ à fin 2011 (contre 325,622 M€ fin 2009 et 450,611 M€ prévus fin 2010). Cette évolution est toutefois compatible avec l’objectif d’apurement de cette dette à l’horizon fin 2015 car le niveau des appels à contribution est très variable d’une année sur l’autre et sera amené à diminuer au-delà de l’année 2011. Pour mémoire, dans le cadre des dépenses dites du « Grand emprunt national », la loi n° 2010-237 du 9 mars 2010 de finances rectificatives pour 2010 a ouvert une enveloppe de 500,000 M€ destinée au CNES (programme « Projets thématiques d’excellence », action 03 « Espace ») afin de financer (i) les études et démonstrateurs technologiques pour préparer la mise au point des futurs lanceurs « Ariane 6 » et (ii) des projets de satellites déterminants pour le savoir faire et la compétitivité de la filière française, choisis après avis du Commissariat général à l’investissement, sur le fondement notamment de leur utilité économique et sociale. Enfin, la Direction de la législation fiscale a répondu favorablement (mars 2010) à la demande du CNES relative à l’exonération de la TVA sur la mise en service de la partie « bord » (satellite, lanceur) du projet « Pléiades » (TVA rémanente à payer lors de la mise en service et neutralisée artificiellement, pour un montant estimé et non couvert de 83,400 M€ au total en programmation 2011-2012). En revanche, la TVA exigible sur la mise en service du segment sol reste à la charge du CNES (estimation de 17,000 M€, répartis sur 2011 et 2012).
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2011 OPÉRATEURS Programme n° 193 Recherche spatiale 455 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -15538,7 +15102,6 @@ L’année 2011 marquera la 1ère année du prochain Contrat pluriannuel Etat-CN
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Recherche spatiale Programme n° 193 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p456-t137 pages=456 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15563,7 +15126,6 @@ Dans le cadre des programmes d’investissements d’avenir financés par les cr
 - des projets de satellites déterminants pour le savoir-faire et la compétitivité de la filière française, choisis après avis du commissaire général à l’investissement, sur le fondement notamment de leur utilité économique et sociale. La convention entre l’Etat et le CNES publiée au Journal officiel du 5 août 2010 apporte des précisions sur la mise en œuvre de cette action.
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 193 Recherche spatiale 457 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -15638,7 +15200,6 @@ Développement des satellites de météorologie
 Développement des satellites de météorologie
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Recherche spatiale Programme n° 193 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p458-t184 pages=458 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -15679,7 +15240,6 @@ La ventilation interne du programme s’applique à l’action n°6 « Moyens g�
 Dans ces conditions, la budgétisation des subventions au CNES s’effectue en dépenses directes prévisibles et l’analyse des coûts permet de présenter parallèlement une maquette en dépenses complètes prévisibles par action.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 193 Recherche spatiale 459 -->
 
 #### FONCTIONS DE SOUTIEN EXTERNE ET MODALITES DE VENTILATION DES CREDITS
 
@@ -15716,7 +15276,6 @@ Dans ces conditions, les crédits budgétaires du programme après ventilation p
 # PROGRAMME 190
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 461 -->
 
 #### PROGRAMME 190
 
@@ -15741,7 +15300,6 @@ Dans ces conditions, les crédits budgétaires du programme après ventilation p
 <!-- /sommaire -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -15758,7 +15316,6 @@ Le périmètre couvert par le programme 190, « Recherche dans les domaines de l
 - au sein du réseau scientifique et technique du MEEDDM animé par la responsable de programme, regroupant l’ensemble des organismes (établissements, services et centres techniques) qui préparent et mettent en œuvre, à travers leurs compétences propres, les politiques publiques portées par le MEEDDM (transport, construction, gestion du patrimoine naturel). D’une façon transversale, ce programme est complété par des investissements d’avenir dans le domaine du nucléaire d’une part et dans celui de la construction aéronautique d’autre part. Dans le domaine nucléaire, il s’agit notamment du programme ASTRID de conception d’un prototype industriel de réacteurs à neutrons rapides refroidi au sodium. Les investissements d’avenir portent aussi sur la création d’instituts d’excellence pour les énergies décarbonées du futur et sur les démonstrateurs et plateformes technologiques en énergies renouvelables, chimie verte, véhicules du futur et économie circulaire. Dans l’ensemble, le programme est marqué par une forte priorisation des programmes de recherche tant sur les crédits incitatifs que sur ceux menés par les opérateurs et par une optimisation délibérée des moyens. Le rapprochement de l’INRETS et du LCPC au sein d’un nouvel établissement public à caractère scientifique et technique couvrant les champs de la mobilité et du génie civil doit permettre une gestion plus efficiente des compétences et outils de recherche. La création du nouvel EPST permet également le développement de nouvelles synergies, le renforcement des recherches sur l’évolution des transports et de leurs infrastructures. Il doit par ailleurs épauler les acteurs économiques français dans la compétition mondiale.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PROJET ANNUEL DE PERFORMANCES Programme n° 190 463 -->
 
 Le programme ne présente pas d'inflexion de stratégie en matière de recherche dans le nucléaire civil. Il prévoit le financement des recherches sur les optimisations du parc de production nucléaire (allongement de la durée de vie des réacteurs, amélioration du taux de combustion....) et sur les étapes de l'amont du cycle (extraction, enrichissement), ainsi que sur l'aval du cycle, notamment sur les perspectives industrielles de la séparation – transmutation des déchets radioactifs au titre du dossier (prévu par la loi du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs) qui sera remis aux pouvoirs publics en 2012. Concernant la préparation des systèmes nucléaires du futur dits de 4ème génération, le programme prévoit les moyens permettant d'accompagner le développement d’un réacteur à neutrons rapides refroidi au sodium, qui représente la filière française de référence sur laquelle le CEA travaille, tout en maintenant le gaz comme filière alternative. La stratégie de recherches dans les nouvelles technologies de l'énergie (NTE) a pour objectifs d'accompagner, par un effort de R&D sur des secteurs à forts enjeux énergétiques (transports et bâtiment), le développement d'une filière industrielle qui soit performante d'un point de vue technologique et compétitive au plan économique. Les recherches financées portent sur les principaux domaines suivants : le solaire, l'hydrogène et les piles à combustible, les batteries, notamment pour les véhicules, les biocarburants de 2ème génération et les carburants de synthèse, les technologies de captage et stockage de CO2. Le programme collabore en outre avec les agences, l’ADEME en particulier, à des dispositifs interministériels sur des sujets à fort enjeu, le programme de recherche et d’innovation dans les transports terrestres (Predit) dans le domaine des transports et le programme de recherche sur l'énergie dans le bâtiment (PREBAT) dans celui de l’énergie dans le bâtiment. Dans ces domaines, le programme constitue également un relais de valorisation et de diffusion des résultats de recherche vers les milieux professionnels. La recherche et développement de l’aéronautique est centrée sur des recherches à long terme, déterminantes pour les performances environnementales des appareils de nouvelle génération et la compétitivité de l’ensemble de la filière aéronautique française. L’industrie aéronautique se caractérise par la longueur de ces cycles et l’intensité capitalistique des projets, ce qui ne permet pas au seul marché de répondre aux besoins de financement des industriels pour les phases de recherche technologique et de développement ; l’intervention de l’Etat, au titre du programme 190, vise à compenser cette contrainte et la priorité sera concentrée sur les projets les plus structurants, afin notamment de poursuivre la mutation de la filière aéronautique dont les entreprises d’équipementiers et fournisseurs deviennent de véritables partenaires techniques dotés de structures de R&D d’autre part. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -15778,7 +15335,6 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLF 2011 -->
 
 <!-- tableau id=p464-t053 pages=464 -->
 | Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables | Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables |
@@ -15799,7 +15355,6 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 465 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15844,10 +15399,8 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 467 -->
 
 <!-- tableau id=p467-t254 pages=467-468 -->
 - **Titre** : 2011 / CRÉDITS DE PAIEMENT
@@ -15888,10 +15441,8 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 469 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -15933,10 +15484,8 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 471 -->
 
 <!-- tableau id=p471-t254 pages=471-472 -->
 - **Titre** : 2010 / CRÉDITS DE PAIEMENT
@@ -15976,10 +15525,8 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 190 473 -->
 
 <!-- tableau id=p473-t237 pages=473 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -16000,7 +15547,6 @@ Le programme ne présente pas d'inflexion de stratégie en matière de recherche
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### DÉPENSES FISCALES8
 
@@ -16025,7 +15571,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^8]: 8 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 9 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 190 475 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -16058,7 +15603,6 @@ Action n°14 (8,61%)
 Action n°15 (12,66%)
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -16075,7 +15619,6 @@ Au plan scientifique, la volonté du ministère de tirer le meilleur parti possi
 - l’énergie : énergie nucléaire, nouvelles technologies de l’énergie, véhicules du futur - la construction aéronautique - la constitution d’instituts d’excellence sur les énergies décarbonnées. Le Commissariat général au développement durable (CGDD) et la direction générale de l’énergie et du climat (DGEC) participent aux instances de gouvernance du fonds de soutien aux démonstrateurs de recherche pour les nouvelles technologies de l’énergie (NTE) qui permettra de valider les technologies encore en développement, les réalisations de systèmes ou de prototypes. Le MEEDDM cherche à renforcer la diffusion des résultats de recherche vers les acteurs locaux, collectivités locales et société civile, et à renforcer l’expression des besoins de recherche à partir d’expériences concrètes. Au plan professionnel, les secteurs économiques de l'énergie, de l'environnement, de la construction (bâtiment, infrastructures), de l'aménagement, des services de transports, des constructeurs de véhicules, etc., sont des partenaires exigeants dans la définition des thématiques de recherche. Leur principale préoccupation reste celle de la pénétration des innovations technologiques dans des milieux parfois très éclatés comprenant de très nombreuses
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 190 477 -->
 
 PME, notamment celles permettant des économies de matières premières ou d'énergie, ainsi que la réduction des émissions de gaz à effet de serre.
 
@@ -16086,7 +15629,6 @@ Le pilotage du programme est assuré par la direction de la recherche et de l'in
 - des agences d’objectifs et de moyens : l’ADEME et l’ANSéES - des organismes de recherche et d’expertise : Certains de ces organismes sont rattachés à ce programme chef de file : l’IFP énergies nouvelles établissement public à caractère industriel et commercial (EPIC) pour l‘action 10, l’IRSN, établissement public à caractère industriel et commercial (EPIC) pour l’action 11, le Laboratoire central des Ponts et Chaussées (LCPC) et l’Institut national de recherche sur les transports et leur sécurité (INRETS), établissements publics à caractère scientifique et technologique (EPST), pour l’action 12. Le rapprochement de l’INRETS et du LCPC au sein d’un nouvel établissement public à caractère scientifique et technique couvrant les champs de la mobilité et du génie civil doit permettre une gestion plus efficiente des compétences et outils de recherche ainsi que le développement de nouvelles synergies, afin de renforcer les recherches sur l'évolution des transports et de leurs infrastructures et d'épauler les acteurs économiques français dans la compétition mondiale. D’autres organismes sont des opérateurs rattachés à d’autres programmes chef de file : le programme 172 pour le CEA et le programme 181 pour l’INERIS. Leurs contrats quadriennaux permettent d'arrêter les priorités de recherche, fournissant le cadre d'un suivi de l'activité par objectifs et indicateurs de l'activité des laboratoires et des équipes de recherche. Ils disposent chacun d'un conseil scientifique intervenant sur la programmation des recherches de l'établissement. La DGAC (sous direction de la construction aéronautique de la direction du transport aérien), s'appuie sur deux acteurs : l'Office national d'études et de recherches aérospatiales (ONERA) pour ce qui concerne une part de sa recherche « amont » et OSEO pour le soutien aux petites et moyennes entreprises innovantes, nombreuses parmi les équipementiers.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### Modalités de gestion du programme
 
@@ -16105,7 +15647,6 @@ ACTION n° 14 : Recherche et développement dans le domaine de l’aéronautique
 ACTION n° 15 : Charges nucléaires de long terme des installations du CEA
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 190 479 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -16116,7 +15657,6 @@ ACTION n° 15 : Charges nucléaires de long terme des installations du CEA
 La stratégie énergétique de la France repose sur deux orientations : maîtriser la demande d'énergie, disposer d'un mix énergétique diversifié en maintenant l'option nucléaire ouverte et en développant la recherche, en particulier, celle sur les énergies renouvelables telle que définie dans la loi de programme du 13 juillet 2005 et s'appuie sur un effort important de recherche scientifique et technologique. Cette politique a été confortée par la loi du 3 août 2009 de programmation relative à la mise en oeuvre du Grenelle de l'environnement qui place la lutte contre le changement climatique, et donc le développement d'énergies non émettrices de gaz à effet de serre au premier rang des priorités. La politique de recherche dans l'énergie conduite par le programme a pour objectif de maintenir la France comme acteur de premier rang mondial dans le secteur nucléaire civil et des hydrocarbures (parapétrolier) et d’améliorer sa position dans les nouvelles technologies de l'énergie (énergies renouvelables, hydrogène, technologies et procédés de stockage et de production d'énergie). Cette ambition implique des ruptures technologiques d’importance et, dans le cadre budgétaire actuel, un recentrage sur les priorités essentielles. Dans le domaine du nucléaire civil, le programme finance des recherches qui sont conduites par le CEA afin de poursuivre l’amélioration de la sécurité et de la compétitivité des réacteurs actuels de deuxième et troisième génération, d'optimiser et de simplifier les étapes de l'amont du cycle (enrichissement) et de poursuivre les travaux sur l'aval du cycle (traitement des combustibles usés et gestion des déchets radioactifs), et ce en réponse aux besoins de R&D des industriels. Il vise également à préparer les systèmes nucléaires (réacteurs et combustibles) du futur, dits de quatrième génération, sources de progrès dans l'utilisation des ressources et dans la gestion des déchets radioactifs. La priorité est donnée au développement d'une filière de réacteur rapide refroidi au sodium tout en maintenant l’option d’une filière de réacteur au gaz. Le projet ASTRID (conception d'un prototype industriel de réacteur à neutrons rapides refroidi au sodium de 4ème génération à l'horizon 2020) s'inscrit dans ce cadre et fait l'objet d'un financement par le programme 329 « Nucléaire de demain » de l'emprunt national. Le présent programme finance enfin le développement de grands outils parmi lesquels le réacteur de recherche Jules Horowitz en cours de construction (dont une partie du financement provient également du programme 329 indiqué ci-dessus) et le programme simulation (développement de codes de calcul, exploitation de maquettes critiques). L'article 9 de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010 a modifié la dénomination du Commissariat à l'énergie atomique, ce dernier devenant le Commissariat à l'énergie atomique et aux énergies alternatives. Ce changement de nom prend acte du fait que l'établissement est aujourd'hui l'un des premiers organismes national de recherche pour le développement d'énergies non émettrices de gaz à effet de serre avec le nucléaire (qui représente le coeur de ses activités) et les nouvelles technologies de l'énergie (solaire, hydrogène et piles à combustible, technologies de stockage de l'électricité, biomasse pour la production de biocarburants de 2ème et 3ème génération). Les hydrocarbures représentent et continueront de représenter dans les prochaines décennies plus des deux tiers des formes d’énergie utilisées dans le monde. En France, si le développement d’un important programme nucléaire a réduit la part des hydrocarbures dans le bilan énergétique national, la disponibilité et le coût du pétrole et du gaz naturel conservent néanmoins une incidence directe sur l’économie du pays, les transports dépendant encore à 98% du pétrole. La recherche et développement de l’IFP Energies nouvelles s’inscrit dans une perspective de développement durable, mettant l’accent sur la sécurité des approvisionnements (priorité stratégique « réserves prolongées ») ainsi que, sur l'efficacité énergétique et environnementale (priorités stratégiques « véhicules économes » et « raffinage propre ») . Concernant les nouvelles technologies de l'énergie, l'effort de recherche s’intensifie sur le développement des énergies renouvelables telles que le solaire photovoltaïque, la production de biocarburants de deuxième génération et de carburants de synthèse, des techniques et énergies propres plus respectueuses de l'environnement (hydrogène, production d'énergies à partir des énergies fossiles en y associant par exemple des technologies de captage et stockage de CO2), ainsi que, sur l'amélioration des technologies d'utilisation de l'énergie notamment dans le domaine des transports. C’est aussi afin de souligner leur contribution au développement des nouvelles technologies de l’énergie que l’IFP a changé de dénomination et devient IFP Energies nouvelles depuis l’entrée en vigueur de la loi portant engagement national pour l’environnement (dite loi Grenelle 2). En vertu des dispositions du décret n° 2006-797 du 6 juillet 2006, IFP Énergies nouvelles est un établissement public de l’État à caractère industriel et commercial sous la tutelle du ministère de l’écologie, de l’énergie, du développement durable et de la mer (Direction générale de l’énergie et du climat). ACTION n° 11 Recherche dans le domaine des risques
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 16,6 %
 
@@ -16127,19 +15667,16 @@ Cette action a pour but de développer la connaissance des risques industriels t
 Cette action correspond au soutien financier de l’Etat aux activités de recherche appliquée de trois instituts de recherche : deux opérateurs, le Laboratoire central des Ponts et Chaussées (LCPC) et l’Institut national de recherche sur les transports et leur sécurité (INRETS), et le Centre scientifique et technique du bâtiment (CSTB). Leurs programmes de recherche mettent l’accent sur la prévention du changement climatique et l’adaptation à ses effets ainsi que la mise en œuvre du Grenelle de l’environnement, dans les domaines des transports, de la construction et de l’aménagement. Les deux EPST vont fusionner au 1er janvier 2011. Les trois instituts de recherche ont dû mieux cerner leur priorité de recherche, dans le contexte d’économies budgétaires. Le LCPC, créé par le décret n°98-423 du 29 mai 1998, est un établissement public à caractère scientifique et technologique. Le contrat quadriennal 2010-2013 a fait évoluer l’équilibre des axes de recherche qui structurent son activité : la maintenance des infrastructures et des ouvrages existants (routiers, ferroviaires, barrages, centrales de production...) ; la maîtrise des impacts sur l'environnement, la sécurisation des ouvrages et des sites en priorité ainsi que le rôle de l'infrastructure dans la sécurité ou l'optimisation des usages des infrastructures urbaines. La vulnérabilité du territoire aux aléas météorologiques (canicule, sécheresse, précipitations accrues, forts coups de vent,..) présente un enjeu fort sur la stabilité et la résistance des bâtiments, des infrastructures, des digues, des centrales de production énergétique. Cela nécessite de nouvelles connaissances, notamment pour mieux asseoir les expertises ou le déclenchement d'alertes. L’établissement travaille avec plusieurs pôles de compétitivité, en Pays de Loire (PGCE) et en Île-de-France (Advancity). L'INRETS, créé par le décret n°85-984.du 18 septembre 1985, est un établissement public à caractère scientifique et technologique qui met en œuvre, conformément à son nouveau contrat d'objectifs, des priorités thématiques en lien étroit avec celles du développement durable : - améliorer les conditions de la mobilité grâce aux systèmes embarqués, et à l'interopérabilité des systèmes ; - réduire la dépendance vis à vis du pétrole, dans le cadre du plan véhicules propres et économes ; - traiter l'insécurité routière comme problème de santé publique. Il renforcera son activité dans le cadre des suites du Grenelle de l'environnement, d’une part sur le développement de technologies innovantes pour le transport ferroviaire, d’autre part sur l’optimisation des systèmes de gestion de trafic pour lequel il bénéficie d’une dotation spécifique. Il travaille avec plusieurs pôles de compétitivité, en région Rhône-Alpes (LUTB), Ile-de-France (Moveo, Advancity) et Nord-Pas-de-Calais (I-Trans). Le CSTB, créé par le code de la construction et le décret n°88-1146 du 21 décembre 1988, est un établissement public à caractère industriel et commercial. Il participe à la mise en œuvre du Grenelle de l'environnement avec deux axes de recherche principaux : « s’adapter au changement climatique » et « préserver la santé et l’environnement tout en stimulant l'économie ». Ce programme de recherche s'appuie sur les quatre champs d'action du contrat quadriennal en cours : - ville durable : les conditions de développement des villes, quartiers et bâtiments durables (éco-quartiers) ; - bâtiment propre et efficace : pouvoir construire rapidement des bâtiments à énergie positive et aboutir à une réduction par un facteur 4 de la consommation d'énergie dans les bâtiments existants ; - bâtiment et maîtrise des risques : approche systémique de gestion intégrant les différents types de risques ; - construction et évolution sociétale : qualité des ambiances et des usages au regard du vieillissement et efficacité du process de construction et de gestion au regard de l'évolution des métiers. Il bénéficie d'une enveloppe particulière dans le cadre du Grenelle de l'environnement pour des travaux sur l'intégration de briques technologiques pour le bâtiment. Il est membre de plusieurs pôles de compétitivité Advancity (ville et mobilité durables), Systematic et Moveo en région Île de France, Tenerrdis en Rhône-Alpes, SCS en PACA. ACTION n° 13 Recherche partenariale dans le développement et l’aménagement durable
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 190 481 -->
 
 3,9 %
 
 Cette action a pour but de favoriser la recherche dans le développement et l’aménagement durables par le biais des programmes incitatifs de recherche menés par le MEEDDM et des agences de financement subventionnées par le ministère. Ses objectifs généraux sont soit d’éclairer les pouvoirs publics sur des sujets émergents pour lesquels les communautés de recherche sont à créer, ce à quoi ils contribuent, soit d’anticiper le lancement de programmes de l’ANR, soit enfin d’aborder des sujets qui ne sont pas retenus par l’ANR. L’intervention du MEEDDM consiste notamment en l’animation et le soutien financier à des programmes interministériels de recherche :
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 -Le programme de recherche et d’innovation dans les transports (PREDIT) est une plate-forme qui associe les ministères chargés de la recherche, de l'industrie, des transports et de l'environnement et trois agences, l’ANR, l’ADEME et OSEO, dont le secrétariat est hébergé par le MEEDDM. Le programme de recherche vise à favoriser des systèmes de transport économiquement et socialement plus efficaces, plus économes en énergie, plus respectueux de l'homme et de l'environnement et plus sûrs. Le PREDIT 4 (2008-2012) comporte six priorités de recherche qui font chacune l’objet d’appelles à projets à partir des travaux d’un comité scientifique : énergie et environnement, qualité des systèmes de transport, mobilités dans les régions urbaines, logistique et transports de marchandises, compétitivité de l'industrie des transports, politiques de transport. Une attention particulière est apportée à la complémentarité avec les pôles de compétitivités et à la liaison avec les sujets retenus dans le cadre du Programme cadre de recherche et développement (PCRD) de l’UE , ainsi qu’aux actions de valorisation. - Dans le domaine de la construction, le programme de recherche et d’expérimentation sur l’énergie dans le bâtiment (PREBAT), en cours de renouvellement et le programme « concevoir et construire pour un développement durable » (C2D2), lié au Réseau génie civil urbain (RGCU), soutiennent premièrement, des recherches sur les outils pluridisciplinaires, les techniques et les méthodes d'évaluation de la ville comme système (structure, infrastructures, services), deuxièmement, des approches complexes fondées sur la modélisation pour comprendre et analyser les impacts écologiques, climatiques et énergétiques des villes et leurs interactions réciproques, troisièmement, des recherches pré-compétitives à caractère technologique permettant de rapprocher la recherche industrielle et les attentes des maîtres d'ouvrage dans les domaines des matériaux pour les adapter au changement climatique et à la gestion-maintenance des réseaux, et enfin, des recherches portant sur des sujets précis issus des préoccupations de la profession ou impliquant des expérimentations, notamment en matière de préservation des ressources naturelles et énergétiques. - Dans les domaines de l’urbanisme et des territoires, plusieurs programmes sont relatifs aux thématiques « milieu urbain, territoire et société ». Le plan urbanisme construction architecture (PUCA) a été réorganisé, en 2007, en huit programmes finalisés traitant des villes et de leur gouvernance, des bâtiments et territoires durables, des services urbains, des enjeux climatiques et sociaux de l'urbain et du rurbain. Le programme de recherche « milieu urbain territoire et société » sert à répondre à la préoccupation sociétale de l’habitat et du cadre de vie. D’autres programmes : « changement global », « risques, santé, environnement », « biodiversité », « écotoxicologie », « problématique des OGM », ont été lancés à l’issue du Grenelle de l’environnement, afin de limiter les conséquences environnementales négatives des activités humaines, de faciliter la mise en place des dispositifs à destination du changement climatique et plus largement d’éclairer les politiques publiques en matière d’environnement. Le programme finance également deux agences qui lancent des appels à projets auprès des différents laboratoires scientifiques : - L’ANSéS est devenue opérationnelle au 1er juillet 2010. Conformément à l’article L.1313-1 du code de la santé publique, elle contribue à assurer la sécurité sanitaire humaine dans les domaines de l'environnement, du travail et de l'alimentation. L’ANSéS est ainsi chargée d’évaluer, de prévenir et de protéger contre le risque global grâce à une expertise pluridisciplinaire en santé publique. Le programme de recherche « environnement santé », créé par le ministère en 1998 et transféré à l’AFSSET, est poursuivi par l’ANSéS et constitue l’essentiel des crédits versés par ce programme. Les appels à propositions de recherche et la valorisation des résultats de recherche doivent permettre d’apporter les connaissances nécessaires à l’évaluation du risque sanitaire environnemental et fournir ainsi un appui aux politiques de prévention et de précaution. - L’ADEME créée par la loi n° 90-1130 du 19 décembre 1990, est une agence d’objectifs qui soutient les recherches conduites par ces bénéficiaires et s’attache à promouvoir la valorisation des résultats, au travers du financement d’opérations de démonstration technologique. Les recherches mises en œuvre ont une composante technologique importante dans le but de favoriser la compétitivité des entreprises, notamment les petites et moyennes industries du secteur de l’environnement : les deux tiers des financements de recherche de l’ADEME vont aux entreprises et le dernier tiers aux laboratoires publics. Toutes les actions de recherche soutenues par l'ADEME correspondent à des thématiques prioritaires du Grenelle Environnement.
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 190 483 -->
 
 #### ACTION n° 14 Recherche et développement dans le domaine de l’aéronautique civile
 
@@ -16152,7 +15689,6 @@ L’activité du secteur de la construction aéronautique civile est caractéris
 2) Le soutien aux développements de programmes aéronautiques : financement des développements de nouveaux programmes d’avions de transport public, d’avions d’affaires, d’avions légers, d’hélicoptères, de moteurs, d’équipements structuraux ou de bord ; le dispositif d’aide utilisé est celui des avances remboursables. Le secteur bénéficie en outre de l’intervention des investissements d’avenir et en particulier du programme « Recherche dans le domaine de l’aéronautique ». Par ailleurs, des actions de coopération internationale favorisent la présence de l’aviation civile française sur les marchés internationaux et apportent des travaux français orientés vers la production de normes industrielles dans le secteur.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 L’activité du secteur de l’aéronautique civile, caractérisée à partir d’indicateurs du Groupement des industries françaises aéronautiques (GIFAS, constructeurs), se traduit par un chiffre d’affaires en croissance depuis 2000 de 14 351 M€ à 22 730 M€ pour le secteur et à un solde de la balance commerciale en croissance de 7 823 M€ à 14 400 M€ pour l’ensemble de l’industrie aérospatiale. Les emplois de ce même secteur ont dépassé le seuil de 12 000 dès 2008. L’évolution des parts de marché d’Airbus sur le marché des avions de plus de 100 places est relativement stable au-dessus de 50 %, mais il convient de noter la percée de plusieurs autres constructeurs depuis 2003. ACTION n° 15 Charges nucléaires de long terme des installations du CEA
 
@@ -16161,7 +15697,6 @@ L’activité du secteur de l’aéronautique civile, caractérisée à partir d
 La loi n° 2006-739 du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs a instauré à son article 20 un dispositif de sécurisation des charges nucléaires de long terme. On entend par charges nucléaires de long terme les dépenses liées au démantèlement et à l'assainissement des installations nucléaires, les dépenses de traitement du combustible usé, de gestion des déchets radioactifs. Afin, de prévoir le financement de ces charges, l'article 20 de la loi du 28 juin 2006 susmentionnée prévoit que tout exploitant nucléaire constitue un portefeuille d'actifs dédiés dans un délai de 5 ans à compter de la publication de la loi. Le CEA en tant qu'exploitant nucléaire est soumis à ces exigences législatives. L'action 15 « Charges nucléaires de long terme des installations du CEA » retrace les crédits du programme concourant à la couverture des charges nucléaires de long terme du CEA pour les installations en exploitation ou à l'arrêt au 31 décembre 2009 et au financement des opérations de démantèlement et assainissement en cours.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 190 485 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -16202,7 +15737,6 @@ Précisions méthodologiques
 Cet indicateur est harmonisé avec les autres programmes de la mission « recherche et enseignement supérieur ». Il exprime l’impact sur la recherche internationale des connaissances produites par les établissements du programme.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Les établissements de recherche suivants sont pris en compte dans cet indicateur : CSTB, INRETS, LCPC, INERIS, IRSN, IFP Énergies nouvelles. La valeur donnée durant l’année n est la valeur moyenne du nombre de citations recueillies au cours des années n-2 et n-3 par articles publiés l’année n-3 (le nombre de citations recueillies par articles publiés en 2007 est donc disponible en 2010). La réalisation 2009 correspond aux articles publiés en 2007 ; les réalisations 2008 et 2007, aux articles publiés en 2006 et 2005. Les réalisations 2008 et 2009 seront communiquées dans le RAP 2011. Mode de calcul : part des citations à deux ans des articles produits par les instituts de recherche dans les citations mondiales dans les domaines concernés (%) divisée par la part des publications de ces instituts dans les publications mondiales dans les domaines concernés (%), pour l’ensemble des disciplines relevant de leurs activités. La valeur donnée durant l’année n est la valeur moyenne du nombre de citations recueillies au cours des années n-2 et n-3 par articles publiés l’année n-3. Source des données : Institute for Scientific Information, indicateur OST. Limite et biais connus : La base est une sélection qualitative des publications des opérateurs et non le reflet de la totalité de leur production scientifique : elle ne prend pas en compte les sciences humaines et sociales, les publications de rang B, les communications… Certains opérateurs peuvent avoir des laboratoires implantés à l’étranger dont la production scientifique n’est pas prise en compte. Commentaires : Les évolutions de l’indicateur sont lentes. C’est son évolution sur le long terme, notamment en comparaison avec les résultats d’acteurs comparables, qui constitue le signal le plus important.
 
@@ -16240,7 +15774,6 @@ Précisions méthodologiques
 Cet indicateur concerne les six établissements suivants : le CSTB, l’INERIS, l’INRETS, l’IRSN, le LCPC et l’IFP Énergies nouvelles. Il s’agit du montant annuel des contrats de recherche européens détenus rapporté aux recettes totales de recherche des établissements concernés. Seuls les contrats de recherche européens détenus dans le cadre du 7ème PCRD sont comptabilisés, les autres contrats de recherche européens ne sont pas pris en compte ici. Mode de calcul :
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 190 487 -->
 
 Numérateur : Produits totaux des contrats de recherche européens détenus par les établissements pour l’année N (Subventions de recherche + part annuelle des contrats de recherche. hors investissements) Dénominateur : recettes totales de recherche des établissements concernés hors investissements Sources de données : CSTB, INERIS, INRETS, IRSN, LCPC, IFP Énergies nouvelles Commentaires : Le mode de calcul de cet indicateur a été réformé pour 2011. Il ne prend plus en compte la totalité des recettes des instituts de recherche, mais uniquement le total des recettes de recherche (contrats de recherche + subvention pour charges de service public). Les résultats des années antérieures ont été recalculés conformément à cette nouvelle définition. La prévision 2010 PAP 2010 n’est donc pas comparable aux autres valeurs. OBJECTIF n° 2 : Développer les recherches partenariales
 
@@ -16272,7 +15805,6 @@ Sources des données : les programmes de recherche concernés relèvent du MEEDD
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 <!-- tableau id=p488-t113 pages=488 -->
 |  | Unité | 2008 Réalisation | 2009 Réalisation | 2010 Prévision PAP 2010 | 2010 Prévision actualisée | 2011 Prévision | 2013 Cible |
@@ -16290,7 +15822,6 @@ Précisions méthodologiques
 Mode de calcul des 2 premiers sous- indicateurs : A compter de 2011, il s’agit du montant annuel des contrats de recherche détenus, (dont contrat ANR, contrats européens, contrats avec des agences) rapporté aux recettes totales de recherche de ces organismes (contrats de recherche + subvention pour charges de service public). À ce sous-indicateur est associé un autre sous-indicateur : part des contrats de recherche avec les partenaires « économiques ». Sources des données : organismes (CSTB, LCPC, INRETS, INERIS, IRSN). Mode de calcul des 4 sous- indicateurs suivants concernant le CEA dans le nucléaire : sur l’année écoulée et pour les segments concernés par l’action LOLF (grands outils pour le développement du nucléaire ; systèmes industriels nucléaires du futur ; optimisation du nucléaire industriel actuel) : montant des recettes provenant des industriels concernés (contrats de collaboration, redevances sur licences) rapporté au coût des programmes (coûts directs uniquement). Le concept de partenaire recouvre les organismes de recherche, français ou étrangers, qui participent au financement des recherches du CEA (sont en revanche exclus les dispositifs d’aides européens ou français). Si le financement de ces organismes peut provenir de fonds publics, la prise en compte des « partenaires » dans l’indicateur fournit une indication utile, au même titre que les industriels, sur l’utilité et la qualité des recherches menées par le CEA. Concernant la France, le principal partenaire est l’Institut de radioprotection et de sûreté nucléaire (IRSN). Les segments d'activités du CEA et leur dénomination ayant évolué dans le budget 2010 de l'établissement, la chronique des séries du PAP 2011 ne peut pas être comparée avec celle du PAP 2010. Ces évolutions  de périmètre s'expliquent par les principaux objectifs suivants : (i) améliorer la visibilité des activités de recherches, (ii) renforcer la cohérence entre l'intitulé des segments d'activités et la réalité des recherches menées et (iii) tenir compte des évolutions dans les objectifs de recherches. En conséquence, la chronique des séries a été recalculée afin d'assurer la cohérence entre les PAP 2010 et 2011. Analyse par segment : chaque segment agrège plusieurs activités aux dynamiques différentes. Ils comprennent en particulier des projets d'installation dont l'évolution du financement dans le temps est liée aux projets, entraînant des fluctuations fortes du taux de recettes externes. Ceci est particulièrement notable pour le futur réacteur de recherche Jules Horowitz dans le segment des grands outils pour le développement du nucléaire. Il convient de souligner que les prévisions 2011 et les valeurs cibles 2013 des différents segments d'activités indiquées ci-dessus sont basées sur la demande budgétaire du CEA présentée aux ministères de tutelles dans le cadre de l'élaboration en cours du contrat de performance avec l'Etat sur la période de 2010-2013 pour les activités civiles de l'établissement. Elles ne tiennent pas compte des arbitrages sur le budget triennal de 2011-2013, arbitrages qui induisent une revue des programmes du CEA et, donc, des prévisions et valeurs cibles des indicateurs de performances associés. Dans ce contexte, les prévisions et les valeurs cibles seront révisées dans le PAP 2012 en cohérence avec les financements prévus pour le CEA pour ce qui concerne ses activités de recherche dans le nucléaire civil. Sources des données : organisme (CEA) Mode de calcul du sous-indicateur 7 : part du financement des industriels dans le domaine des hydrocarbures. Montant des prestations hors NTE et des redevances divisé par les charges de R&D couvrant ce domaine Sources des données : IFP énergies nouvelles Mode de calcul du sous-indicateur 8 : Dans chaque case du tableau de résultat de l’indicateur, le premier chiffre correspond au résultat du CEA et le deuxième à celui de l’IFP. Compte tenu des différences de structure de ces deux établissements, il n’est pas possible de faire une synthèse de ces résultats. CEA : montant des recettes provenant des industriels concernés (contrats de collaboration, redevances sur licences) rapporté au coût des programmes (coûts directs uniquement). L'indicateur couvre l'ensemble des activités NTE du CEA (solaire, hydrogène et piles à combustibles, batteries, biomasse). Il est fixé une valeur cible de 35% dans la mesure où l'on peut s'attendre à un engagement croissant des industriels dans ces recherches dont il est prévu une augmentation des dépenses dans les prochaines années. En effet, ces recherches qui sont de court terme, à vocation technologique, et qui concernent des activités en croissance (solaire, batteries,...) intéressent au premier chef les industriels en répondant à leurs besoins. Par ailleurs, on peut douter du développement des NTE en l'absence d'une participation croissante des industriels quant à leur financement. Le niveau de la valeur cible est volontairement ambitieux par rapport à la prévision 2010. IFP : part du financement des industriels dans le domaine des NTE. Montant des prestations NTE divisé par la dotation NTE et les prestations NTE
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 190 489 -->
 
 Source de données : CEA et IFP énergie nouvelles OBJECTIF n° 3 : Accroître, par la recherche, la compétitivité et la sécurité nucléaire sur l’ensemble du cycle
 
@@ -16317,7 +15848,6 @@ Sources des données : CEA OBJECTIF n° 4 : Soutenir par la recherche, le dével
 Choix de l’objectif : Le développement de nouvelles énergies et l'amélioration de l'efficacité énergétique et environnementale passent par le financement des recherches sur les nouvelles technologies de l’énergie (NTE) réalisées par le CEA et IFP Énergies nouvelles. La stratégie de recherche sur les NTE est déclinée dans les contrats d’objectifs de ces deux organismes en cours de négociation. Choix de l’indicateur : Le degré d’atteinte de cet objectif est mesuré par un indicateur portant sur la valeur et la pertinence, du point de vue des industriels, de la recherche conduite dans le domaine des NTE. La part des brevets déposés dans le domaine des NTE par le CEA et IFP Énergies nouvelles constitue un élément d’appréciation de l’impulsion donnée par l’État et les crédits publics à l’industrie dans ce secteur.
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 4.1 : Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP
 
@@ -16343,7 +15873,6 @@ Mode de calcul :
 Les leviers d’action : - le contrat d’objectifs de l’IRSN, - le futur comité d’orientation de la recherche en sûreté nucléaire et en radioprotection.
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 190 491 -->
 
 Le choix de l’objectif : Il convient de s’assurer que l’IRSN maintienne un haut niveau d’expertise technique grâce à ses activités de recherche afin de développer les connaissances et les outils nécessaires au progrès de la maîtrise des risques. Ses résultats doivent servir au mieux les activités d’expertises. Le choix de l’indicateur : L’indicateur de satisfaction des services de l’État et des autorités de sûreté permet d’apprécier la qualité des prestations. Il s’inscrit dans la démarche qualité de l’Institut. L’indicateur est donc un composite centré sur la satisfaction des « clients » de l’IRSN.
 
@@ -16367,7 +15896,6 @@ Source des données : IRSN Une enquête (sous forme de questionnaire) est réali
 Choix de l’objectif : Cet objectif est rattaché à l’action « Recherche et développement dans le domaine de l’aéronautique civile ». Au cours des 30 dernières années, l’État a soutenu le développement de la construction aéronautique civile française en accompagnant les projets des industriels jugés novateurs au plan technologique et susceptibles de connaître des succès commerciaux. Des avances remboursables ont été allouées pour le développement de programmes innovants d’avions de transport, de moteurs, d’avions d’affaire ou légers, d’hélicoptères ou d’équipements qui permettent notamment d’améliorer encore les performances environnementales du transport aérien. La France présente ainsi aujourd’hui, seule dans le monde avec les Etats-Unis, la plus large palette de produits aéronautiques. Cet investissement public a contribué à hisser l’industrie aéronautique française aux premiers rangs mondiaux. L’évolution du nombre d’aéronefs, d’équipements ou de moteurs commercialisés par les industriels français constituent de bons indicateurs de la réussite de la politique menée. Il faut néanmoins noter le temps de latence entre le versement d’une avance récupérable et le constat des succès en termes de remboursement ; l’avance est versée au moment du développement du produit dont la durée de commercialisation peut être, selon sa catégorie, de deux à quatre décennies. Choix des indicateurs : Les remboursements des avances récupérables sont directement corrélés aux livraisons effectives des aéronefs, moteurs ou équipements concernés. L'indicateur permet donc d'illustrer, depuis le début de la mise en œuvre du dispositif d'avances récupérables, le succès global des programmes soutenus par ce biais par la direction générale de l'aviation civile. Cet indicateur peut, dans des phases de versements importants sur des grands programmes du type de l'A380 ou, pour les années à venir, de l'A350XWB, subir un certain fléchissement.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 6.1 : Taux de remboursement cumulé en euro constants des avances remboursables allouées depuis la mise en oeuvre de ce dispositif au profit de la construction aéronautique civile
 
@@ -16402,7 +15930,6 @@ Commentaires :
 Cet indicateur représente la performance du remboursement des avances récupérables des plus grands programmes aéronautiques, par rapport au remboursement attendu, à la même échéance, au moment du lancement des programmes. Il évalue à la fois la pertinence des prévisions de marché effectuées au moment de la signature des protocoles/conventions de financement, mais aussi le succès, ou l'insuccès de ces programmes, parfois liés à des aléas technologiques, industriels, économiques, sans qu'il soit évidemment possible d'établir l'influence relative de ces deux facteurs. Les services de la DGAC n'ont aucun levier pour faire évoluer cet indicateur à court terme. Les prévisions faites au moment de la signature remontent quelquefois à plus de 30 ans et les prévisions à très long terme ne peuvent être considérées comme totalement fiables. Compte tenu de la nature de l’indicateur, dont le résultat constitue en lui-même une comparaison entre une prévision (effectuée ab initio, au moment de la signature des conventions) et une réalisation, la détermination d’une cible n’apparaît pas pertinente.
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 493 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -16445,7 +15972,6 @@ Cet indicateur représente la performance du remboursement des avances récupér
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -16454,7 +15980,6 @@ Cet indicateur représente la performance du remboursement des avances récupér
 Le programme « Recherche dans le domaine de l’énergie, du développement et de l’aménagement durables » est mis en œuvre d’une part avec des personnels de l’administration centrale et des services déconcentrés qui ne sont pas rattachés directement à ce programme et d’autre part avec le personnel des instituts de recherche (INRETS, LCPC, CSTB, CEA, IRSN, INERIS, IFP Energies nouvelles) et des agences d’objectifs (ANSES, ADEME). Le faible nombre des agents recensés en administration centrale et en services déconcentrés, inférieur à 200 et la diversité des statuts parmi ces agents rendraient inefficiente la gestion de ces personnels au sein d’un seul programme.
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 495 -->
 
 <!-- tableau id=p495-t173 pages=495 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -16490,12 +16015,10 @@ Le programme « Recherche dans le domaine de l’énergie, du développement et 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant du solde des engagements non couverts au 31/12/2009 prend en compte l’évolution du périmètre du programme 190 résultant de la fusion avec le programme 189 « Recherche dans le domaine des risques et des pollutions » et le programme 188 « Recherche dans le domaine de l’énergie » et atteint 448 714 695 €. Les engagements dans le domaine de la construction aéronautique (action 14) y participent à hauteur de 346,4 M€. 50,3 M€ correspondent à des engagements pris auprès de l’ADEME et de l’ANSéS (ex AFSSET) antérieurement à 2006 et ne devraient pas faire l’objet de paiements. Dans ces conditions, ces engagements seront à déduire des « Prévision du solde des engagements non couverts par des CP au 31/12/2011 ».
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Des opérations engagées avant le 31.12.2007 doivent être apurées pour 1,0 M€. Elles sont déduites des « Prévision du solde des engagements non couverts par des CP au 31/12/2011 ». Il est à noter que sur la demande d’AE 2011 s’élevant à 1 335 036 461€, 1 213 043 051 € sont versés en AE=CP, principalement au titre de la subvention pour charge de service public.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 497 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -16525,7 +16048,6 @@ Au titre de cette action, les recherches sont assurées par le CEA et l’IFP En
 Le montant de subvention publique prévu au PLF 2011 pour le CEA est de 430M€ pour ses activités de recherche technologiques dans le domaine du nucléaire civil soit 84 % de la dotation du CEA au titre de l’action 10. Les activités de recherche du CEA visent à développer et à apporter des solutions technologiques à l’industrie nucléaire afin qu'elle maintienne sa place au premier rang mondial, à concevoir et à évaluer de nouvelles générations de systèmes (réacteurs et combustibles dits de « 4ème génération ») et à améliorer les réponses quant aux préoccupations du public en matière de sécurité et sur le plan environnemental (notamment pour la gestion des déchets radioactifs). Le CEA conduit également un programme important de modernisation de ses installations nucléaires de support à ses activités de recherche. Par ailleurs, dans le cadre de la construction de nouvelles installations nucléaires, le financement d'actifs dédiés pour ces installations, conformément aux dispositions de la loi du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs notamment de son article 20, est assuré par l'action 10 de ce programme, (se reporter à l’action 15 pour le financement des opérations de démantèlement et d'assainissement  des installations arrêtées ou en exploitation avant le 31/12/2009). Dans ce contexte, les crédits prévus pour 2011 participent au financement des quatre segments d'activités ci-dessous du CEA pour le nucléaire. Le périmètre et la dénomination de ces segments ont évolué depuis le PAP 2010 et ne peuvent donc pas faire l'objet d'une comparaison. Ces évolutions ont plusieurs objectifs : (i) améliorer la visibilité des activités de recherches, (ii) renforcer la cohérence entre l'intitulé des segments d'activités et la réalité des recherches menées et (iii) tenir compte des évolutions dans les objectifs de recherche. Grands outils pour le développement du nucléaire Ce segment finance le développement des grands outils qui sont nécessaires aux activités de recherches. Il comprend le Réacteur de recherche Jules Horowitz (RJH) et le programme de simulation. Concernant le RJH, les crédits prévus en 2011 couvrent les dépenses de construction conformément au plan de financement actualisé du projet, en complément des crédits dédiés aux dépenses d'avenir (cf. convention de gestion signée entre l'Etat et le CEA publiée au Journal Officiel en date du 20 juillet 2010). Le RJH, qui est en cours de construction au centre de Cadarache, sera dédié aux études sous irradiation des combustibles et des matériaux pour les différentes générations de réacteurs nucléaires (générations actuelles 2 et 3 ; systèmes nucléaires du futur). En outre, il assurera une part importante de la production européenne de radioéléments pour le secteur médical, et ce dans un contexte de rareté de l'offre. Le programme de simulation comprend le développement et la qualification de logiciels de calcul et l'utilisation de maquettes critiques pour la conception des coeurs des réacteurs notamment en soutien au programme ASTRID (conception d'un prototype industriel de réacteur à neutrons rapides refroidi au sodium de 4ème génération). Le programme de simulation permet d'explorer des domaines pour lesquels les expérimentations sont généralement difficiles et lourdes, et donc de réduire la durée des études et les investissements. Il représente un domaine dans lequel il est nécessaire de renforcer la capacité du CEA. Systèmes industriels nucléaires du futur Ce segment finance les recherches sur le développement des systèmes nucléaires (réacteurs, combustibles) de 4ème génération. Les recherches menées ont pour objet de fournir aux pouvoirs publics en 2012 un dossier complet d'évaluation sur les perspectives industrielles des filières de nouvelle génération (réacteur, séparation et transmutation des déchets radioactifs). Plus particulièrement, ce segment finance la R&D sur la filière de réacteur rapide refroidi au sodium (filière de référence pour les réacteurs de 4ème génération) dans le cadre du programme ASTRID dont le financement est assuré par les crédits dédiés aux dépenses d'avenir (le projet de convention de gestion est en cours de finalisation), les recherches sur la filière de réacteur rapide à gaz (alternative à la filière sodium), sur les combustibles et la sûreté, et une activité de veille sur les autres filières de 4ème génération. Il finance également les recherches sur l'aval du cycle notamment sur la séparation – transmutation en réacteur des éléments radioactifs les plus toxiques en lien avec les recherches sur les réacteurs de 4ème génération. Enfin, il couvre les programmes de recherche amont « recherche scientifique et technologique de base » qui  portent sur les  matériaux, la chimie séparative et les fluides complexes. Optimisation du nucléaire industriel actuel Ce segment finance trois types d'activités de recherches du CEA qui sont menées pour le compte des industriels du nucléaire, à savoir : (i) le maintien de  la compétitivité de l'industrie nucléaire française au plan mondial en répondant à ses besoins de R&D notamment en ce qui concerne l'amélioration des performances des réacteurs actuels (durée de vie, taux de combustion, sûreté et sécurité...), (ii) l'amélioration des procédés d'extraction de l'uranium et de séparation isotopique avec notamment comme enjeux la réduction des impacts environnementaux et des coûts, (iii) l'optimisation du fonctionnement des usines de traitement / recyclage des combustibles usés et la réalisation des études sur le conditionnement des déchets (colis) pour l'aval du cycle actuel. Démantèlement – Assainissement Ce segment finance notamment la construction et la rénovation d'installations nucléaires de service, qui sont indispensables aux activités de recherche du CEA. Les crédits prévus en 2011 permettent ainsi d'assurer le financement des travaux prévus sur ces installations : par exemple, AGATE (traitement des effluents liquides) ; MAGENTA (magasin de matières) ; DIADEM (entreposage de déchets), etc.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 499 -->
 
 2 - Efficacité énergétique et environnementale de l’industrie du raffinage et de la pétrochimie, sécurité des approvisionnements Bénéficiaire IFP énergies nouvelles : AE = CP = 55,8 M€ Les activités menées par IFP Energies nouvelles pour l’efficacité énergétique et environnementale de l’industrie du raffinage et de la pétrochimie, la sécurité des approvisionnements, s’articulent autour de deux priorités stratégiques du contrat d'objectifs État-IFP 2006-2010 : - concevoir et développer de nouveaux procédés de raffinage et de pétrochimie propres et à haute efficacité permettant de tirer le maximum de carburants et de bases pétrochimiques à partir de chaque baril produit (part des dépenses totales : 61,3 M€ ; part de la dotation : 20 M€ ; part des recettes hors dotation : 41,3 M€) ; - renouveler les ressources et accroître la production des hydrocarbures en rendant accessibles les pétroles "à haut contenu technologique" dont seul le développement permettra de repousser le pic de production et de satisfaire les besoins énergétiques croissants - notamment dans les secteurs des transports et de pétrochimie pour lesquels le pétrole est aujourd'hui difficilement substituable - jusqu'à l'arrivée à maturité des nouvelles technologies de l'énergie (part des dépenses totales : 51,2 M€ ; part de la dotation : 22,9 M€ ; part des recettes hors dotation : 28,3 M€). L'ensemble de ces travaux de recherche appliquée s'appuie sur une analyse prospective permanente des domaines scientifiques et technologiques relatifs à l'énergie et sur une recherche exploratoire de haut niveau  (part des dépenses totales : 15,2 M€ ; part de la dotation : 15,2 M€) visant à développer les connaissances qui permettront de lever les verrous scientifiques liés à la mise en œuvre des technologies émergentes qui constitueront les innovations de demain. Ainsi, les recherches conduites par IFP Energies nouvelles dans ces domaines s'inscrivent pleinement dans le champ des préconisations du Grenelle de l'environnement et renforcent, par l'innovation, la compétitivité des filières industrielles existantes dans les domaines des hydrocarbures (parapétrolier, constructeurs, équipementiers, etc.) tout en mettant l'accent sur une meilleure efficacité énergétique et environnementale des filières concernées : exploration-production, raffinage-pétrochimie (carburants). Enfin, la diffusion des savoirs IFP Energies nouvelles sera renforcée via sa double mission de formation et d'information. IFP School - partie intégrante de IFP Energies nouvelles - (part des dépenses totales : 18,7 M€ ; part de la dotation : 11,6 M€ . part des recettes hors dotation : 7,1 M€) poursuivra son ouverture internationale et son appui à l'industrie en consolidant l'excellence du recrutement de ses étudiants, en adaptant, de manière permanente, son offre de formation et en déployant une politique ambitieuse d'essaimage vers les pays présentant un fort intérêt pour les industries des hydrocarbures et de l'automobile. En outre, les actions d'expertises et d'information seront développées en soutien des politiques publiques et mises au service des citoyens tout en contribuant au rayonnement scientifique et technique français à l'international. Les ressources propres hors dotation (redevances, licences, appels à projets, etc.) liés à ces activités sont de 64,9 M€. Les dépenses diverses (dont notamment, Mission information, Gestion des participations, fonctions supports) sont de 51,0 M€). Au final, le montant total prévisionnel des dépenses s'élève à 197,4 M€, celui des recettes hors dotation à 141,6 M€ et celui de la dotation budgétaire à 55,8 M€.
 
@@ -16538,7 +16060,6 @@ Ce domaine recouvre des actions de recherche menées par le CEA et par l’IFP E
 Concernant les nouvelles technologies de l'énergie (NTE), le programme participe au financement des activités de recherche technologique du CEA dont la stratégie consiste principalement à se concentrer sur deux secteurs consommateurs d'énergie fossile (le bâtiment et les transports), en s’appuyant sur ses domaines de compétences (nucléaire, micro et nanotechnologies, matériaux) afin de les appliquer notamment au solaire photovoltaïque, aux procédés d'électrification des véhicules et de stockage de l'électricité (batteries, piles à combustible). Dans ce cadre, le CEA privilégie la levée des verrous technologiques (innovation sur les matériaux et les procédés), le développement d'une approche systémique des applications énergétiques (entre le véhicule, le bâtiment et les objets nomades), la mise en place de plateaux techniques ouverts à d'autres acteurs de recherche et aux industriels, ainsi que, la réalisation de démonstrateurs. Les crédits prévus en 2011 financent les efforts de recherche dans les domaines principaux ci-dessous en cohérence avec les demandes des pouvoirs publics dans les NTE :
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 -la production d'électricité par voie photovoltaïque avec l'extension de l'Institut National de l'Energie Solaire (INES) à Chambéry. L'INES a vocation à regrouper les compétences françaises dans l'énergie solaire (Centre national de recherche scientifique (CNRS), Centre scientifique et technique du bâtiment (CSTB), Université de Savoie) et à disposer de la taille critique suffisante sur le plan européen (en termes de chercheurs et d'installations) pour accompagner le développement d'une filière industrielle nationale. Les recherches qui sont réalisées au sein de l'INES visent, en particulier, à augmenter les rendements de conversion des cellules photovoltaïques, à développer des procédés de production plus économiques et à réduire les contraintes liées au caractère intermittent et aléatoire de la production. Elles portent ainsi sur les technologies photovoltaïques dites « couches minces » et « hétérojonctions ». Les recherches sont menées en étroite coopération avec les industriels du secteur ; - les batteries pour véhicules, l'objectif étant de contribuer à la mise en place d'une filière industrielle de production et de recyclage de batteries via des plates-formes technologiques (STEEVE). Ces recherches sont menées en étroite coopération avec les constructeurs d'automobiles ; - l'hydrogène et son utilisation dans les piles à combustible notamment pour les transports. L'objectif est de préparer la mise en place à terme d'une filière hydrogène complète traitant les aspects de production, de stockage et d'utilisation. Le CEA s'attache à développer en priorité des micropiles pour des applications nomades qui représentent des débouchés à fort potentiel ; - la biomasse via le développement de technologie de gazéification à haute température (bois et paille) pour la production de biocarburants dit de 2ème génération. Le CEA conduit une activité de recherche sur l'amélioration des procédés de gazéification et apporte des innovations en vue d'améliorer les rendements énergétiques dans ce domaine. Dans ce cadre, il assure la maîtrise d'ouvrage du projet de démonstrateur industriel de production de biocarburants de 2ème génération à Bure pour lequel il est prévu que la phase d'études soit achevée fin 2010 – début 2011. Par ailleurs, le CEA réalise une activité de recherches à caractère horizontal sur l'utilisation de nouveaux matériaux (nanomatériaux) qui profite à l'ensemble de sa recherche dans les NTE. En effet, les nanomatériaux peuvent apporter en effet des améliorations dans les performances des produits et systèmes énergétiques (piles à combustible, batteries lithium-ion, solaire photovoltaïque).
 
@@ -16547,7 +16068,6 @@ Concernant les nouvelles technologies de l'énergie (NTE), le programme particip
 Les efforts de recherche menés par IFP Energies nouvelles dans le domaine des nouvelles technologies de l’énergie (NTE) s'articulent autour de trois priorités stratégiques du contrat d'objectifs État-IFP 2006-2010, encore en vigueur, dans l’attente du nouveau contrat : - la maîtrise des émissions de CO2 via le développement de technologies de captage, de transport, d'injection et de stockage du CO2 qui permettront la production d'énergie propre pour l'industrie : centrales thermiques, raffineries, complexes sidérurgiques, cimenteries, etc.(part de la dotation : 28,3 M€) ; - la diversification des sources d'énergie : production de biocarburants de première et deuxième génération, production de carburants de synthèse à partir de gaz naturel et de charbon, production d'hydrogène, mais aussi utilisation de ces carburants alternatifs à faibles émissions de Gaz à Effet de Serre (GES) dans les transports. Cette priorité vise à desserrer la dépendance quasi-exclusive des transports au pétrole (près de 98 %), tout en luttant contre la pollution globale avec le développement de filières énergétiques au bilan CO2 plus favorable (part de la dotation : 30,0 M€); - la priorité « véhicules économes » qui regroupe les recherches de IFP Energies nouvelles pour réduire la consommation et les émissions des véhicules en innovant sur le couple moteur/carburant conventionnel, en concevant des motorisations alternative dédiées à des carburants peu carbonés (gaz naturel, hydrogène, etc.) ou aux biocarburants et en développant des véhicules hybrides thermiques/ électriques (part de la dotation : 38,6 M€). Dans les domaines « CO2 maîtrisé », « carburants diversifiés », le Contrat d’Objectifs État-IFP prévoit un doublement de son effort de recherche et développement sur 2006-2010, d'ores et déjà atteint en 2008. Sous l'impulsion du Grenelle de l'Environnement, IFP Energies nouvelles a accru encore de 20 % ses efforts de R&D dans ces deux domaines pour atteindre plus de 65 M€ en 2010. Ainsi, globalement, plus de 50 % des travaux de R&D de IFP Energies nouvelles sera dédié en 2011 aux nouvelles technologies de l'énergie (priorités stratégiques « CO2 maîtrisé », « carburants diversifiés » et « Véhicules économes »).
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 501 -->
 
 <!-- tableau id=p501-t150 pages=501 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -16573,7 +16093,6 @@ L'État a souhaité mettre en place un dispositif visant à assurer la reprise, 
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16592,7 +16111,6 @@ Deux établissements publics sont bénéficiaires des subventions versées au ti
 La subvention de charge de service public prévue pour l’INERIS en 2011 est stable par rapport à la LFI 2010. Hors opérations liées au Grenelle de l’environnement, l’INERIS recevra 5,8 M€ pour la poursuite de ses activités de recherche sur les effets biologiques des substances chimiques sur le système endocrinien, les processus de transfert des contaminants dans tous les milieux (air, eau, sol), les  approches pluridisciplinaires de recherche sur les nanoparticules, la mise au point de méthodes prédictives permettant de quantifier les propriétés d’explosivité et d’inflammabilité des substances chimiques, la connaissance des phénomènes dangereux (explosion, dispersion de toxiques), le développement de la maîtrise des risques associés aux nouvelles technologies de l’énergie (hydrogène, biomasse, …), la résilience des organisations (fiabilité et adaptation des organisations dans le temps) et l’identification d’indicateurs de risque pour une meilleure prise des décisions, la phénoménologie des instabilités géologiques par des approches pluridisciplinaires couplées. Il  développe des méthodologies d’évaluation des risques adaptées au captage, transport et stockage à long terme du CO2 et les applique sur des sites pilotes. L’INERIS accompagne également l’innovation industrielle et environnementale pour un développement durable par la maîtrise des risques dans les secteurs émergents comme la méthanisation de la biomasse et de ses déchets, le développement des bioraffineries et biocarburants de seconde génération, le développement de nouvelles technologies de stockage d’énergie électrique par batteries ou piles à lithium/ion ou lithium/polymère pour les véhicules électriques ou encore l’accompagnement en sécurisation des postes de travail et de certification des opérateurs des grands sites français d’intégration des nanotechnologies (Grenoble, Saclay, et Toulouse). Cette dernière action s’inscrit dans le programme national « NanoInnov » au sein duquel l’INERIS collabore avec le CEA, le CNRS, et plusieurs acteurs industriels pour l’évaluation des risques liés à la recherche et au développement de procédés mettant en œuvre des nanotechnologies. Depuis 2006, le Groupement européen d’intérêt économique « Eu-Vri » (European virtual Institute for Integrated Risk Management), dont l’INERIS est membre fondateur, permet à l’institut de mener des projets innovants dans le domaine de la maîtrise des risques émergents. L’INERIS favorise la recherche partenariale dans le cadre de projets collaboratifs de grande ampleur tels que la plateforme STEEVE sur la sécurité des batteries pour les véhicules électriques, développée avec le CEA, le CNRS, l’Université de Picardie Jules Verne et les industriels de l’automobile. Au titre du volet « Recherche » du Grenelle de l’environnement, l'INERIS coordonne le Pôle national applicatif en toxicologie et écotoxicologie prévu par l’article 37 de la loi « Grenelle 1 » et lancé début 2009. Il réunit autour de l’INERIS, l’université de technologie de Compiègne, l’Université de Picardie Jules Vernes et l’Institut polytechnique Lasalle Beauvais. En incitant la recherche partenariale, le transfert des technologies et l’émergence de start-ups innovantes, ce pôle doit augmenter les connaissances permettant de répondre aux attentes des pouvoirs publics et des entreprises pour la mise en oeuvre de la réglementation européenne REACH. L’INERIS recevra à ce titre pour l’exercice 2011 une dotation renouvelée de 2,5 M€ en AE et en CP dont 80 % sont reversés aux partenaires du pôle. Le pôle abrite également un centre de référence pour le développement et la validation des méthodes alternatives aux essais sur animaux pour l’évaluation des dangers des produits chimiques (ANIMEX), qui doit être opérationnelle dès 2011.
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 503 -->
 
 #### IRSN (Institut de radioprotection et de sûreté nucléaire) : AE = CP = 213 394 609 €
 
@@ -16611,7 +16129,6 @@ L’augmentation du volume de l’activité d’appui aux pouvoirs publics résu
 Les activités de l’IRSN en appui à l’ASN s’inscrivent, depuis plusieurs années, dans un contexte d’accroissement de la demande d’expertise. Compte tenu des besoins de flexibilité du financement des actions d’expertise (dont le plan de charge dépend fortement des projets portés par les exploitants nucléaires), les ministères de tutelle de l’Institut ont souhaité la mise en place, dès 2011, d’une redevance versée à l’IRSN par les exploitants nucléaires. Cette redevance concerne spécifiquement des dossiers déposés par les exploitants nucléaires à l’ASN et faisant l’objet d’une saisine de l’IRSN par l’ASN. Le rôle des différents acteurs, ASN, IRSN et exploitants, reste inchangé, conformément aux fondements juridiques édictés dans la loi relative à la transparence et à la sécurité en matière nucléaire (TSN) du 13 juillet 2006 et déclinés dans les textes d’application, notamment le décret relatif aux installations nucléaires de base (INB) et au contrôle, en matière de sûreté nucléaire, du transport de substances radioactives du 2 novembre 2007. Ainsi une partie des activités d’appui à l’ASN fera l’objet d’un financement par la redevance, l’autre partie restant financée à partir des moyens affectés à l’axe 3. Certaines actions feront l’objet d’une régulation renforcée, en concertation avec l’ASN. Les objectifs prioritaires concernant les installations en fonctionnement ou en cours de construction seront maintenus ainsi que le respect des exigences portées par la loi TSN, notamment les réexamens de sûreté décennaux des INB. Par ailleurs, l’accroissement souhaité de la capacité d’expertise sur les pratiques d’exploitation ainsi que sur les démarches de sûreté mises en œuvre dans le domaine du nucléaire de proximité, actuellement en développement du fait du recours croissant à l’utilisation de sources radioactives dans les domaines industriels, médical ou de la recherche, sera revu en regard des priorités édictées par les enjeux de sûreté associés.
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Axe 4 - Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (16,7 M€) La programmation des activités de défense de l’IRSN pour les années 2011 à 2013 s’inscrivent dans un contexte de stabilité de la demande. Les objectifs prioritaires correspondants sont les suivants : - poursuivre à moyens sensiblement constants, son expertise des systèmes nucléaires militaires et des Installations nucléaires de base secrètes (INBS) pour le compte du Délégué à la sûreté nucléaire de défense ; - maintenir les missions de concours et d’appui technique relatives à la protection et au contrôle des matières nucléaires, à la protection des installations nucléaires et au transport de matières radioactives et fissiles, à l’égard des actions de malveillance ; - poursuivre ses missions de concours et d’appui technique pour l’application, en France, des traités internationaux de lutte contre la prolifération des armes de destruction massive. Compte tenu des moyens alloués et de l’objectif de réduction des coûts de fonctionnement, un ajustement des actions réalisées dans ce domaine devra toutefois être réalisé. ACTION n° 12 : Recherche dans le domaine des transports, de la construction et de l’aménagement
 
@@ -16635,7 +16152,6 @@ Axe 4 - Sûreté nucléaire et radioprotection des activités de défense, contr
 Deux opérateurs sont bénéficiaires de ces subventions de charges de service public : le LCPC et l’INRETS. Dans le cadre des décisions du conseil de modernisation des politiques publiques, le processus de rapprochement du LCPC et de l'INRETS doit aboutir début 2011. Le nouvel établissement public à caractère scientifique et technique créé couvrira les champs de la mobilité et du génie civil. Cette fusion permettra une gestion plus efficiente des compétences et outils de recherche et le développement de nouvelles synergies, afin de renforcer les recherches sur l'évolution des transports et de leurs infrastructures et d'épauler les acteurs économiques dans la compétition mondiale. Le décret statutaire du futur établissement n’ayant pas encore été signé, la préparation du PLF a été faite sur la base de deux subventions distinctes. Laboratoire central des ponts et chaussées (LCPC) : AE = CP = 45 798 843 €
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 505 -->
 
 La dotation globale prévue pour le LCPC est en progression de 0,9 M€ par rapport à la LFI 2010. La principale variation entre les subventions 2010 et 2011 réside dans la prise en compte par l’État des dépenses occasionnées par le transfert du siège commun sur le futur site du pôle scientifique et technique Paris-Est à Marne-La-Vallée. Cet accroissement concerne également l’INRETS. Tout en conservant ses capacités de recherche, le LCPC entend contribuer aux efforts d'économie principalement sur les dépenses des unités supports qui diminueront de 0,8 M€ sur la période 2011-2013, mais également sur les dépenses de fonctionnement des unités de recherche qui seront aussi réduites de 0,5 M€. Les économies porteront notamment sur les consommations de fluides ou les déplacements. L’activité du LCPC est en premier lieu fondée sur les priorités exprimées lors du Grenelle de l'environnement, en second lieu sur l'attente de nouveaux progrès en matière de sécurité routière et dans la prévention ou la protection contre les risques naturels. Ces orientations majeures sont inscrites dans le contrat d'objectifs 2010-2013 entre le LCPC et l'État en cours de signature. Les priorités retenues pour les quatre années qui viennent ont pour objectif global de contribuer à promouvoir la ville durable autour de trois thématiques.
 
@@ -16646,7 +16162,6 @@ La dotation globale prévue pour le LCPC est en progression de 0,9 M€ par rapp
 - Sécuriser la route et moderniser les infrastructures de transport (15,11 M€) La contribution du LCPC portera principalement sur : - l’automatisation du dialogue entre le véhicule et son environnement (état de la chaussée, conditions météo, géométrie de la route), - l’identification et la cartographie des secteurs dangereux (bases de données), - des aides à la conduite renforcées, - un outillage plus puissant de mesure des trafics, - une meilleure connaissance de la dynamique des deux roues motorisés et de l’impact des poids lourds sur la sécurité routière et les infrastructures. Dans le même temps, le LCPC développera son activité sur le secteur des transports guidés (trains, tramways, trams-trains, ..) afin de fournir aux gestionnaires et opérateurs concernés des solutions techniques et méthodologiques innovantes relevant notamment de : - l’optimisation de la maintenance des lignes de voyageurs et de fret, - la mise aux niveaux de service souhaités des infrastructures neuves ou existantes, - la mise au point de techniques adaptées à un développement durable des réseaux.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Dans le cadre de ses recherches, le LCPC entend développer, dans les secteurs où elle est utilisable, la modélisation numérique pour prédire le comportement des ouvrages et celui des matériaux à petite ou très petite échelle, et réduire ainsi les domaines d'expérimentations lourdes et coûteuses.
 
@@ -16655,7 +16170,6 @@ Dans le cadre de ses recherches, le LCPC entend développer, dans les secteurs o
 La dotation globale de l'INRETS s'élève à 44 068 889 € dont 1,25 M€ au titre du Grenelle de l'environnement. Cette dotation est stable par rapport à la LFI 2010. L’INRETS s’engage, comme tous les opérateurs de l’État, dans l’objectif général d’amélioration de sa performance. L'atteinte de cet objectif passe par une amélioration de la productivité de l'institut (amélioration du ratio activités des unités de recherche rapportées aux dépenses totales de l'institut) et par une redéfinition des dépenses de fonctionnement dans un double souci d’économie et d’écoresponsabilité. En ce qui concerne notamment les frais de mission financés sur la subvention, l’objectif est une réduction annuelle de 3 %. La subvention permet de couvrir les dépenses de fonctionnement de l’institut déployé sur 5 sites y compris un loyer pour le site de Satory et celui de Marne-la-Vallée, dans l'attente de l'implantation sur le nouveau site en 2012 (bâtiment Bienvenüe) et les dépenses des programmes de recherche. L’INRETS bénéficie d’une mesure de transfert de 0,07 M€ en provenance du programme 172 « Recherche scientifiques et technologiques pluridisciplinaires » pour financer la mise en œuvre de la prime d’excellence scientifique. Les domaines d’intervention en matière de recherche de l’INRETS sont répartis sur trois axes : Axe I : Mobilité, environnement, énergie (11,54 M€) : - domaine I-1 : Mobilités et territoires, - domaine I-2 : Organisation des transports, politiques publiques, évaluation, - domaine I-2 : Énergie et impacts environnementaux. Axe II : Qualité, sécurité et optimisation des systèmes de transport (21,37 M€) : - domaine II-1 : Technologies de l’information et de la communication, - domaine II-2 : L’usager, acteur du système de transport, - domaine II-3 : Optimisation de l’exploitation et de l’usage des réseaux. Axe III : Transport et santé (9,83 M€) : - domaine III-1 : Impact des transports sur la santé publique, - domaine III-2 : Actions et politiques de sécurité routière, - domaine III-3 : Biomécanique pour le confort et la protection des usagers. Ces orientations stratégiques sont déclinées dans le contrat d'objectifs 2010-2013 entre l'INRETS et l'État en cours de signature. Au titre du Grenelle de l'environnement, l'INRETS est engagé à hauteur de 1,25 M€ par an, pour une période de quatre ans, dans le projet VERONESE relatif à l'optimisation de l'exploitation des réseaux routiers et ferroviaires. Ce projet est conçu comme une action amont, destinée à : - produire les connaissances méthodologiques et technologiques nécessaires au développement de systèmes innovateurs ; - organiser, à l’intérieur et à l’extérieur de l’INRETS, la transversalité entre équipes, entre modes de transports et entre champs disciplinaires ; - mobiliser sur le sujet la communauté scientifique et technique en développant notamment des outils mutualisables. Après l'année 2009, durant laquelle l'accent a été mis sur les investissements nécessaires au développement d'équipements mutualisés, les crédits du projet VERONESE permettront en 2011 de poursuivre le rééquilibrage engagé en 2010 en faveur : - des actions de recherche liées au projet. Ces actions, pour certaines conduites en collaboration avec le LCPC, concernent entre autres la conception des infrastructures et le développement de la route automatisée, l'éco-conduite, le renouveau des approches de modélisation pour l'exploitation des réseaux ferroviaires au niveau régional, national et européen ;
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 507 -->
 
 -de la constitution et de la structuration de bases de données sur la gestion du trafic qui doivent être mises en relation avec les données disponibles notamment en matière de mobilité ou d'environnement ; - du développement des chaires mixtes avec les universités dans les régions Nord Pas de Calais, Rhône-Alpes et Ile de France. Les crédits du projet permettront également de développer l'accueil de stagiaire et de doctorants sur des thématiques du projet VERONESE.
 
@@ -16672,7 +16186,6 @@ La dotation globale de l'INRETS s'élève à 44 068 889 € dont 1,25 M€ au ti
 Le Centre scientifique et technique du bâtiment (CSTB) est un établissement public industriel et commercial (EPIC), doté de l’autonomie financière et placé sous l’autorité du Ministère de l'Écologie, de l'Énergie, du Développement durable et de la Mer. Le CSTB n’est plus considéré comme un opérateur de l’État depuis 2010. Cet EPIC percevra en 2011 une subvention inférieure à 3,9 % à celle de la LFI 2010. Très mobilisé sur l'efficacité énergétique des bâtiments, le CSTB est un acteur important pour relever les défis identifiés par le Grenelle de l'environnement, tant sur les bâtiments existants que sur les bâtiments neufs, notamment pour une atteinte plus rapide des objectifs de réduction des émissions de gaz à effet de serre. Il est notamment chargé d'intervenir sur l'intégration en sous-ensembles fonctionnels des briques technologiques pour le bâtiment, et pour la validation des innovations devant permettre la généralisation des bâtiments à énergie positive. Le CSTB est labellisé Carnot, il répond aux appels d’offre de l’ANR et de l’ADEME. Il est également fortement impliqué au plan européen dans le 7ème PCRD européen. Pour la période 2011/2013, la recherche du CSTB (21,749 M€) s’articule autour de six objectifs de recherche, déclinés en 6 programmes de recherche. Ces objectifs synthétisent les priorités de recherche définies dans le cadre du Grenelle de l'Environnement notamment : « lutter contre le changement climatique » et « préserver santé et environnement tout en stimulant l’économie ». Les programmes de recherche sont les suivants : - « Du quartier à la ville durable » qui vise à apporter aux collectivités locales et aux opérateurs urbains des méthodes et outils pour un développement urbain durable ; - « Bâtiments durables » dont l’objectif et de savoir construire, gérer et réhabiliter des bâtiments durables tout au long de leur cycle de vie ; - « Usages - Santé - Confort » qui ambitionne de réduire les impacts de l’environnement urbain et du bâtiment sur la santé et améliorer le confort face à des exigences environnementales et des usages en mutation ; - « Maîtrise des risques » qui vise à réduire les vulnérabilités du bâtiment pour garantir la sécurité des usagers et de l'ouvrage face aux différents risques ; - « Mutations de la filière construction » qui a pour objectif d’analyser les modes de fonctionnement, proposer des processus innovants indispensables à la réalisation des engagements du Grenelle de l'environnement ; - « Simulation et outils numériques » qui a pour objectif de développer et adapter les outils numériques au service de la construction durable. Au titre du Grenelle de l’environnement, le CSTB souhaite notamment renforcer les actions de soutien à l’innovation dans le secteur du bâtiment autour de la création d’un centre de références des bâtiments du Grenelle, développer un dispositif d’intégrabilité des innovations du Grenelle et la création d’une plate-forme publique d’ingénierie pédagogique (1,25 M€).
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p508-t151 pages=508 -->
 - **Titre** : ACTION n° 13 : Recherche partenariale dans le développement et l’aménagement durable
@@ -16705,7 +16218,6 @@ L’ANSéS a repris les missions, les moyens et le personnel de l’Agence fran�
 Le rôle de l’ADEME est double : animateur et orienteur de recherches dans ses domaines d’intervention que sont les énergies renouvelables, l’air, l’efficacité énergétique et le bruit. En confiant à l’ADEME la gestion du fonds de soutien aux démonstrateurs de recherche sur les nouvelles technologies de l’énergie puis celle des actions « démonstrateur d’énergie renouvelables et chimie verte » et « véhicule du futur »
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 509 -->
 
 du programme d’investissements d’avenir, l’Etat a conforté sa mission d'agence d'objectifs en matière de recherche finalisée, notamment sur les nouvelles technologies de l'énergie. En ce qui concerne les activités financées par la subvention du programme 190 pour 2011, la priorité sera donnée au lancement : - d’un appel à projets de recherche sur les politiques et dispositifs de soutien à l’innovation, compatible avec le « facteur 4 » ; - d’un appel à projet sur la valorisation chimique du CO2, afin notamment d’améliorer le bilan économique des opérations de captage, transports et stockage géologique du CO2 ; - d’un appel à projet sur la métrologie et les impacts sanitaires des polluants atmosphériques émergents. Comme les années précédentes, l’ADEME s’attachera à soutenir les entreprises afin de favoriser l’émergence de produits et services innovants et d’accompagner le développement de nouveaux marchés.
 
@@ -16733,7 +16245,6 @@ Afin de faciliter la lecture des projets 2011, la description des programmes inc
 ##### Recherche sur les transports (AE : 2 861 249 € et CP : 4 214 382 €)
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 La DRI assume le secrétariat permanent du PREDIT 4. Un budget est consacré à l’animation générale du programme pour le système d’information commun, des actions de veille scientifique et technologique et des actions de diffusion et valorisation communes aux six ministères et agences qui portent le PREDIT. Des appels à propositions de recherche (APR) ainsi que le financement de nouvelles étapes des projets de recherche en cours et des actions de valorisation sont prévus en 2011 : - actions d’évaluation, de valorisation et d’animation et la préparation d’un appel à propositions sur l’évaluation des impacts environnementaux des transports pour 2012 ; - appel à propositions sur la gestion de crise et des perturbations engageant la sécurité et la qualité des transports ; - actions d’évaluation, de valorisation et d’animation de la recherche en matière de mobilité périurbaine ; - financement de nouvelles étapes des projets de recherche « INNOFRET » et des enquêtes « Marchandises en ville » ; - appel à propositions sur le thème localisation – mobilité – énergie. Ces crédits ont également vocation à soutenir les actions de coopération internationale menées par la DRI dans le domaine des transports terrestres : la coopération bilatérale franco-allemande DEUFRAKO, la collaboration bilatérale franco-californienne CALFRANCE, des projets initiés dans le cadre de l’Eranet transport et notamment de l’Eranet+ Electromobilité, le programme incitatif multilatéral soutenu par la Commission européenne auquel participent une dizaine de pays européens. La DRI finance également avec ces crédits des actions d’appui à la recherche dans les services techniques centraux sur la thématique des transports.
 
@@ -16746,7 +16257,6 @@ En 2011, en lien avec le Grenelle de l’environnement, trois actions de recherc
 Cette thématique recouvre les programmes pilotés par la DRI et ceux pilotés par la DGALN (PUCA). Trois programmes feront l’objet de financement de la part de la DRI en 2011. - Le programme « Participation des ONG au pilotage de la recherche et de l’expertise », qui répond à un engagement du Grenelle de l’environnement entamera sa deuxième année d’expérimentation, au moyen d’un appel à propositions spécifique. - Un nouvel APR sera lancé, dans le cadre du programme de recherche sur les paysages et le développement durable (PDD), sur les paysages urbains et périurbains dans la ville durable, sur la fonctionnalité des paysages dans la dynamique économique des territoires et enfin sur la gestion écologique du paysage contribuant aux trames vertes et bleues. - Pour répondre aux engagements du Grenelle de l’environnement, un nouveau programme de recherche sera initié sur les questions de la consommation durable et d’accompagnement au changement des modes de vie et de consommation.
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 511 -->
 
 Le PUCA développe, depuis sa création en 1998, des programmes de recherche incitative, de recherche-action, d’expérimentation et apporte son soutien à l’innovation et à la valorisation scientifique et technique sur chacun des trois thèmes rassemblés dans son intitulé. Une publication régulière des annales de la recherche urbaine, et la diffusion d'ouvrages complètent les actions de valorisation. Les programmes et actions 2011 seront regroupés en deux plans d’action gouvernementaux : « ville durable » et « cohésion sociale ». Dans le domaine de la ville durable, les actions vont concerner notamment les thématiques suivantes : « La fabrique du bien commun : des normes techniques aux normes de services en Europe », « URBAN NET : étalement urbain, gouvernance urbaine, adaptation au changement climatique et espaces verts et ouverts », « Enjeux spatiaux du développement universitaire : mixité fonctionnelle versus zoning ». Le volet « cohésion sociale » prévoit des recherches sur la réduction de la précarité énergétique ou le vieillissement de la population et l’habitat.
 
@@ -16767,7 +16277,6 @@ En 2011, il est prévu : - un appel à projet dans le cadre du programme « Acti
 Compte tenu de la montée en puissance au sein du MEEDDM de dynamiques relatives à la création de valeur par les entreprises à partir de préoccupations environnementales dans une logique de croissance verte (Grenelle de l’environnement, Grenelle de la mer, pôles de compétitivité « écotechnologies » labellisés en mai 2010, développement des filières vertes, mise en œuvre du plan d’applications satellitaires), en 2011, il est prévu de soutenir la démarche collaborative engagée avec les pôles de compétitivité, la mise en œuvre des actions décidées dans le cadre du Grenelle de la mer pour le « navire du futur » et la mise en œuvre du plan d’applications satellitaires initié par le ministère en 2010. De plus, la DRI développe une action d’évaluation des projets selon des critères de développement durable. Dans la continuité du programme sur la ville post-carbone, de nouveaux axes de recherches prospectives seront engagés, toujours à l'échelle des régions urbaines, d'une part sur l'adaptation au changement climatique, et d'autre part sur les impacts des nouvelles technologies, Des travaux sur la préfiguration en 2011 d'un programme sur « les changements de modes de vie et les évolutions démographiques vers une société durable en 2050 » sont prévus.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p512-t311 pages=512 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -16791,7 +16300,6 @@ Depuis 2007, il a été décidé de ne plus financer de nouveaux projets et de c
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 513 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16813,7 +16321,6 @@ Le montant des crédits en faveur de la recherche amont de l’aéronautique civ
 -amélioration des rendements des turbomoteurs ; - augmentation des taux de dilution ; - aubes en composite ; - architecture plus électrique de l’ensemble propulsif ; - turbine basse-pression simplifiée à rendement augmenté ; - amélioration de la combustion. - recherche sur les futurs carburants aéronautiques.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Les nouveaux développements technologiques soutenus contribueront de manière prépondérante à l’atteinte des objectifs fixés au transport aérien par le Grenelle de l’environnement. Les domaines techniques suivants, contribuant à l’atteinte de ces objectifs et non couverts par le programme d’investissement d’avenir, seront prioritaires pour un soutien au titre de l’intervention du présent programme 190 en 2011 : - compréhension des interactions aviation-atmosphère ; - réduction de la traînée grâce à l’amélioration de la conception aérodynamique ; - architectures et configurations innovantes et intégration motrice optimisée ; - méthodes de conception et procédés de fabrication respectueux de l’environnement ; - technologies spécifiques hélicoptères (pales à haut rendement, vibrations et acoustique) ; - sûreté et sécurité des vols (protections contre effets foudre et givrage…) ; - recherche sur les futurs carburants aéronautiques.
 
@@ -16835,7 +16342,6 @@ Les dotations sous forme d’opérations financières sont destinées à finance
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 190 515 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -16852,7 +16358,6 @@ Les dotations sous forme d’opérations financières sont destinées à finance
 Dans le cadre de la mise en oeuvre de l'article 20 de la loi n° 2006-739 du 28 juin 2006 de programme relative à la gestion durable des matières et déchets radioactifs, il est notamment prévu une convention cadre entre l'Etat et le CEA, en cours de signature permettant de couvrir l’intégralité des charges nucléaires de long terme du CEA pour les installations en exploitation ou à l'arrêt au 31 décembre 2009 et d’assurer le financement des opérations de démantèlement et assainissement en cours. Parmi les actifs qui entrent dans la composition du portefeuille d'actifs dédiés du CEA figure notamment une créance sur l'Etat. La convention cadre permet de définir des modalités pour rendre liquide cette créance en fonction des besoins annuels de financement et des autres actifs dédiés du CEA. Au titre de 2011, il est ainsi prévu 169 M€ pour le financement d'une partie des opérations de démantèlement et assainissement des installations nucléaires à l'arrêt. Ils se décomposent en 65 M€ de subvention et en 104 M€ de budgétisation des dividendes du groupe AREVA que percevait le CEA et précédemment affectés au financement du démantèlement, et ce conformément aux décisions prises par l'Etat le 30 juin 2009 sur le développement stratégique d'AREVA.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -16903,12 +16408,10 @@ Dans le cadre de la mise en oeuvre de l'article 20 de la loi n° 2006-739 du 28 
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 517 -->
 
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (4)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. du tableau des emplois voté par le conseil d’administration. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -16933,7 +16436,6 @@ L’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) a ét
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 519 -->
 
 <!-- tableau id=p519-t283 pages=519 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -16957,7 +16459,6 @@ L’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) a ét
 L'Agence nationale de sécurité sanitaire, de l’alimentation, de l’environnement et du travail (ANSéS) est un établissement public à caractère administratif créé par l'ordonnance n°2010-18 du 7 janvier 2010 et le décret n°2010-719 du 28 juin 2010. Elle résulte de la fusion de l'Agence française de sécurité sanitaire des aliments (AFSSA) et de l'Agence française de sécurité sanitaire de l'environnement et du travail (AFSSET). Elle est placée sous la tutelle des ministres chargés de l’agriculture, de la consommation, de l’environnement, de la santé et du travail. La composition de son conseil d'administration (partenaires sociaux, ONG, associations notamment de protection de l'environnement et de défense des consommateurs, organisations professionnelles, élus et personnalités qualifiées) témoigne de la volonté des pouvoirs publics d'impliquer l'ensemble de la société civile dans sa gouvernance. L'ANSéS a pour mission principale de réaliser et de fournir aux autorités compétentes l'expertise scientifique indépendante et pluridisciplinaire ainsi que l'appui scientifique et technique nécessaires d’une part à l'élaboration des politiques de protection de la santé face à des expositions environnementales, professionnelles ou alimentaires et d’autre part à la mise en œuvre des mesures de gestion des risques dans ses domaines de compétence. La présentation complète de l’établissement est faite dans le programme 206 de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ».
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p520-t144 pages=520 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -16996,7 +16497,6 @@ L'Agence nationale de sécurité sanitaire, de l’alimentation, de l’environn
 Le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) est un établissement public à caractère scientifique, technique et industriel. Le fonctionnement de l’établissement et ses relations avec l’État sont définis, outre les dispositions du Code de la recherche (articles L.332-1 et suivants), par divers textes, en particulier le décret n°70-878 du 29 septembre 1970 modifié et son décret d’application n°72-1158 du 14 décembre 1972 modifié. Ces textes fixent les principes  d'organisation et de fonctionnement du CEA. L'article 9 de la loi n° 2010-237 du 9 mars 2010 de finances rectificative pour 2010 a modifié la dénomination du Commissariat à l'énergie atomique, ce dernier devenant le Commissariat à l'énergie atomique et aux énergies alternatives. Ce changement de nom prend acte du fait que l'établissement est aujourd'hui l'un des premiers organismes national de recherche pour le développement d'énergies non émettrices de gaz à effet de serre avec le nucléaire (qui continue de représenter le coeur de ses activités) et les nouvelles technologies de l'énergie (solaire, hydrogène et piles à combustible, technologies de stockage de l'électricité, biomasse pour la production de biocarburants de 2ème et 3ème génération).
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 521 -->
 
 Il est prévu que l'élaboration du futur contrat de performances entre l'Etat et le CEA sur la période de 2010-2013 pour ses activités civiles, engagée entre les ministères de tutelles et l'établissement depuis le début de l'année 2009, soit prochainement finalisée au vu des financements arbitrés au titre du budget triennal 2011-2013 de l’État. Au sein du présent programme, le CEA assure la mise en œuvre de l’action 10 « recherche dans le domaine de l’énergie » avec l’IFP et celle de l’action 15 « Charges nucléaires de long terme des installations du CEA ». Le CEA met directement en œuvre l’objectif 3 « Accroître, par la recherche, la compétitivité et la sécurité de l’énergie nucléaire sur l’ensemble du cycle », et participe à l’objectif 2 « Développer les recherches partenariales ». Il est également concerné par l’objectif 4 « Soutenir, par la recherche, le développement des NTE et de l'efficacité énergétique ». La présentation exhaustive du CEA est insérée dans son programme chef de file, le programme 172 « Recherches scientifiques et technologiques pluridisciplinaires ».
 
@@ -17037,7 +16537,6 @@ Il est prévu que l'élaboration du futur contrat de performances entre l'Etat e
 Le décret n° 2006-797 du 6 juillet 2006 fait de l’IFP Énergies nouvelles un établissement public de l’État à caractère industriel et commercial sous la tutelle du ministère de l’écologie, de l’énergie, du développement durable et de la mer. Le changement de nom de l’établissement, intervenu en 2010, vise ainsi à refléter le rééquilibrage de ses missions vers le développement durable et en particulier les nouvelles technologies de l’énergie.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 IFP Énergies nouvelles est un organisme public de recherche, d’innovation industrielle et de formation intervenant dans les domaines de l’énergie, du transport et de l’environnement, dont l’expertise est internationalement reconnue. Sa mission principale est d'apporter aux acteurs publics et à l'industrie des technologies performantes, économiques, propres et durables pour relever les trois grands défis sociétaux du XXIe siècle : changement climatique et impacts environnementaux, diversification énergétique et gestion des ressources en eau. Le positionnement stratégique d'IFP Énergies nouvelles s'inscrit ainsi pleinement dans la loi de programme (n° 2005-781) du 13 juillet 2005, qui fixe les grandes orientations de la politique énergétique française en mettant particulièrement l'accent sur les recherches visant à sécuriser les approvisionnements (exploration-production), améliorer l'efficacité énergétique (raffinage-pétrochimie) et développer les NTE (bioénergies, production d'hydrogène, captage et stockage du CO2, moteurs-carburants dont véhicules hybrides etc.). IFP Énergies nouvelles est lié à l’État par un contrat d’objectifs dont le dernier, qui couvre la période 2006-2010, a été amendé en 2009 pour tenir compte des conclusions du Grenelle de l’environnement. La mise en œuvre de ce contrat s’est d’ores et déjà traduite par trois évolutions structurelles majeures sur la période 2006-2010 : - le développement accéléré des recherches liées aux NTE (Nouvelles technologies de l'énergie), avec un doublement des efforts sur la période 2006-2010 ; - un rééquilibrage en profondeur des programmes au profit de l'aval et plus particulièrement des transports ; - l'augmentation de la part des travaux renforçant, par l'innovation, la compétitivité des filières industrielles existantes dans les domaines des hydrocarbures et de l'automobile (para pétrolier, constructeurs, équipementiers, etc) afin d’améliorer leur efficacité énergétique et environnementale. Ces orientations seront reprises dans le prochain contrat d’objectifs 2011-2015 en cours d’élaboration. Par ailleurs, IFP Énergies nouvelles s'engage à former les spécialistes de demain capables de relever les défis associés à la transition énergétique au travers de IFP School. Ouverte aux diplômés de l'enseignement supérieur, IFP School offre une gamme complète de formations à tous les métiers du pétrole, du gaz et des moteurs et sur des thématiques incluant également l'efficacité énergétique, les biocarburants, la maîtrise des émissions de CO2 et plus généralement les nouvelles technologies de l'énergie. Enfin, IFP Énergies nouvelles favorise le passage de l'invention à l'innovation, du brevet au produit, de la recherche à l'industrie. Depuis sa création, IFP Énergies nouvelles est ainsi un acteur majeur du développement industriel, avec plus de 13 500 brevets vivants. L’établissement dépose chaque année en France un grand nombre de brevets (139 en 2005, 145 en 2006, 159 en 2007, 183 en 2008, 182 en 2009). Sur le total de 182 nouveaux brevets déposés en 2009, 98 brevets (78 en 2008, 52 en 2007 et 39 en 2006) concernent les NTE, soit une progression de 75 % par rapport à 2006. Cette part croissante de brevets NTE depuis quatre ans, illustre la capacité d'IFP Énergies nouvelles à innover afin de développer les technologies indispensables à la mise en œuvre progressive d'une transition vers un système énergétique moins gourmand et moins carboné. Les innovations d'IFP Énergies nouvelles trouvent des débouchés directs sur le marché au travers de partenariats étroits avec des industriels et les filiales de son groupe. Sur des marchés émergents ou matures, IFP Énergies nouvelles crée des sociétés ou prend des participations dans des entreprises prometteuses, que ce soit directement ou par le biais de structures de capital investissement. Par ailleurs, IFP Énergies nouvelles accompagne le développement des PME-PMI dans le cadre d'accords de collaboration leur permettant de bénéficier de son savoir-faire technique et juridique.
 
@@ -17053,7 +16552,6 @@ IFP Énergies nouvelles est un organisme public de recherche, d’innovation ind
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 523 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -17088,7 +16586,6 @@ IFP Énergies nouvelles est un organisme public de recherche, d’innovation ind
 Dans le compte de résultat : - les dépenses de personnel sont valorisées au coût complet (incluant une part des dépenses de fonctionnement et des dotations aux amortissements), - les dépenses de fonctionnement correspondent principalement aux frais de fonctionnement directement imputés sur projets et aux frais de personnel détaché, d'Intéressement et de Plan Épargne Groupe. Pour 2010, le budget d’IFP Energies nouvelles est prévu à hauteur de 322,7 M€ dont 136,8 M€ de ressources propres. La gestion 2009 avait quand à elle fait apparaître un bénéfice de 61,3 M€, plaçant le compte de résultat à 422,8 M€. Les recettes exécutées en 2009: Subventions de l’État : LFI 2009 diminuée de la réserve légale. Autres subventions et dotations : ANR (6,3 M€), Union Européenne (2,5 M€), ADEME (1,0 M€), OSEO (1,3 M€), divers Ministères (1,5 M€), Pôles de Compétitivité (0,3 M€) et divers (2,0 M€). Ressources propres et autres : Prestations et recherches collaboratives (38,1 M€), redevances (42,9 M€), dividendes (38,8 M€), production immobilisée (15,9 M€), autres produits (0,6 M€), produits financiers hors dividendes (1,1 M€), produits exceptionnels (3,9 M€), reprise sur provision sur titres (50,6 M€) et contrepartie en produits exceptionnels de l'apurement par anticipation des soldes de certaines avances remboursables au titre du RTPG (50,0 M€). L’effectif rémunéré en 2009 est de 2040 ETP. Les dépenses de personnel sont de l’ordre de 240 M€ et celles de fonctionnement de 121,6 M€ en 2009. La relation entre variation du fonds de roulement et trésorerie peut s’établir comme suit :
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p524-t113 pages=524 -->
 | (en milliers d’euros) | Exécution 2009 | Budget prévisionnel 2010 |
@@ -17132,7 +16629,6 @@ Les dépenses de personnel sont habituellement valorisées au coût complet (inc
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 525 -->
 
 #### INERIS - INSTITUT NATIONAL DE L’ENVIRONNEMENT INDUSTRIEL ET DES RISQUES
 
@@ -17161,7 +16657,6 @@ Créé par le décret n°90-1089 du 7 décembre 1990, l’Institut national de l
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p526-t137 pages=526 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -17178,7 +16673,6 @@ Créé par le décret n°90-1089 du 7 décembre 1990, l’Institut national de l
 L’INRETS est un institut de recherche finalisée, au statut d’établissement public à caractère scientifique et technologiques (EPST). Il est rattaché à l’action n° 12 « Recherche dans les domaines de l'énergie, du développement et de l'aménagement durable ». Il participe aux deux premiers objectifs présentés dans le volet performance du programme. Ses missions consistent à : 1. effectuer, faire effectuer ou évaluer toutes recherches et tous développements technologiques consacrés à l'amélioration des systèmes et moyens de transports et de circulation du point de vue technique, économique et social. Ces tâches s'exercent notamment dans les domaines suivants : a) l'organisation et le fonctionnement des services de transports, permettant la satisfaction du droit au transport et du libre choix de l'usager, ainsi que l'amélioration des conditions de travail des personnels des transports ; b) la sécurité des systèmes de transports, la prévention des accidents et, particulièrement, la sécurité de la circulation routière ; c) les besoins et les comportements des usagers et des agents économiques en matière de transport et l'amélioration des services qui leur sont offerts ; d) l'analyse des coûts économiques, énergétiques et sociaux des systèmes de transport et les moyens de les réduire, en particulier par des études sur les critères de choix des investissements et de gestion des systèmes de transport et sur les conditions du développement durable visant ces systèmes ; e) l'innovation technologique appliquée aux systèmes et matériels de transport pour en développer les performances, répondre au défi de la réduction des émissions de gaz à effet de serre et rendre plus compétitives les industries concernées; 2. mener dans ces domaines tous travaux d'expertise et de conseil, en particulier à la demande des administrations et services publics intéressés ; 3. valoriser les résultats de ses recherches et travaux, contribuer à la diffusion des connaissances scientifiques et participer, en France et à l'étranger, à la formation (enseignement supérieur, enseignement spécialisé) concernant les différents aspects disciplinaires ou professionnels impliqués dans le secteur des transports. Ses moyens comprennent en 2010 : - 548 emplois permanents, auxquels se rajoutent l’équivalent de quelques 225 emplois (doctorants, post-doctorants, CDD sur contrats de recherche), - des moyens de calcul et des lieux d’essais, - un budget d’environ 60 M€, dont les recettes proviennent à 73 % de l’État par le biais de subventions et à 16 % de ressources propres dont 14 % de contrats de recherches et d’expertises avec des partenaires économiques. Les dépenses de masse salariale représentent 67 % des dépenses totales. Les programmes de recherche de l’INRETS font l’objet d’une contractualisation quadriennale avec le MEEDDM et le ministère de l'enseignement supérieur et de la recherche. Le contrat couvrant la période 2010-2013 est en cours de signature. Ce document, qui s’articule autour des priorités thématiques du Grenelle de l’environnement, définit les grandes priorités de recherche de l'institut pour les années à venir : - l’écomobilité; - l’optimisation des systèmes de transport ; - la sécurité routière. L’INRETS s’inscrit dans une forte coopération avec les autres organismes de recherche proches du ministère chargé des transports, en particulier le Laboratoire central des ponts et chaussées (LCPC). Il a contribué aux travaux du Grenelle de l'environnement et va renforcer ses actions sur la mobilité durable, en anticipation de l'élaboration de son contrat d'objectifs en cours de signature. Il interviendra notamment pour favoriser le développement de technologies innovantes pour le transport ferroviaire et les systèmes de gestion du trafic à travers le projet VERONESE évoqué dans la partie relative à la justification des dépenses. L’INRETS est l’un des organismes de recherche français les plus engagés dans la construction de l’espace européen de la recherche. 20% de ses ressources contractuelles proviennent de contrats européens : l’INRETS a soumissionné plusieurs projets dans le cadre des premiers appels d’offres du 7ème PCRD ; les contrats européens et les contrats ANR sont en augmentation constante. Il est à l’initiative de la constitution de l’association européenne ECTRI (European Conference of Research Transport Institutes) et en assure le secrétariat général. Une filiale est entièrement dédiée à la gestion des contrats européens, et notamment de trois réseaux d’excellence qui se sont développés à l’occasion du 6ème PCRD, et qui s’implique également dans le 7ème PCRD. L’INRETS s’est engagé dans quatre pôles de compétitivité : deux à vocation mondiale en matière ferroviaire, iTrans dans le Nord-Pas-de-Calais et automobile (Mov’eo, en Île-de-France et Normandie), et deux à vocation nationale en matière mobilité urbaine (Advancity en Île-de-France) et de camions et d’autobus (Lyon Urban Truck & Bus, en Rhône-Alpes). Il répond par ailleurs aux appels d’offre de l’ANR et du fonds unique interministériel (FUI) et a actuellement plusieurs contrats en cours. Il a réalisé un schéma directeur immobilier qui comprend deux grandes opérations majeures : l’une, qui a consisté dans le déplacement à Lyon de la direction générale et le renforcement des équipes de recherche déjà existantes en Rhône-Alpes, et, une autre, de relocalisation de ses équipes franciliennes à Satory et à Champs-sur-Marne. La relocalisation à Satory est effective depuis juin 2009. L'implantation à Champs-sur-Marne  prépare le regroupement prévu à horizon de 2012 du rapprochement à côté de l’ENPC et de l’université de Marne-la-Vallée, de plusieurs établissements de recherche appliquée dans les champs de compétence du MEEDDM. Il reste à finaliser la modernisation du centre de Lille. Dans le cadre des décisions du conseil de modernisation des politiques publiques, le processus de fusion du LCPC et de l'INRETS a été engagé pour aboutir en 2011.
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 527 -->
 
 <!-- tableau id=p527-t655 pages=527 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -17192,7 +16686,6 @@ L’INRETS est un institut de recherche finalisée, au statut d’établissement
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p528-t147 pages=528 -->
 - **Titre** : BUDGET PRÉVISIONNEL 2010 DE L’EPST
@@ -17247,7 +16740,6 @@ S'agissant des subventions et autres produits, la prévision de recettes est de 
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 529 -->
 
 <!-- tableau id=p529-t137 pages=529 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -17266,7 +16758,6 @@ S'agissant des subventions et autres produits, la prévision de recettes est de 
 L'Institut de radioprotection et de sûreté nucléaire (IRSN) est un établissement public à caractère industriel et commercial, placé sous la tutelle conjointe des ministres chargés de la défense, de l'environnement, de l'industrie, de la recherche et de la santé. Le directeur général de la prévention des risques (DGPR) au MEEDDM exerce la fonction de Commissaire du gouvernement auprès de l'institut. L'IRSN exerce, en appui des pouvoirs publics, quatre missions : - recherche et missions de service public, - appui technique aux pouvoirs publics, - appui technique à l’Autorité de Sûreté nucléaire (ASN), - sécurité nucléaire (radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance et le risque terroriste). L’IRSN exerce ses missions de recherche et d’expertise dans les domaines suivants : - sûreté nucléaire, - sûreté des transports de matières radioactives et fissiles, - protection de l'homme et de l'environnement contre les rayonnements ionisants, - protection et contrôle des matières nucléaires et produits susceptibles de concourir à la fabrication d'armes, - protection des installations et des transports contre les actes de malveillance. Conformément aux conclusions du Grenelle de l'environnement », l’IRSN s’est efforcé de mener une politique d’ouverture aux acteurs de la société civile. Ainsi depuis 2009, l’Institut s’est doté d’un Comité d’orientation de la recherche (COR) en sûreté et en radioprotection, composé de 43 membres et associant diverses parties prenantes. Placée auprès du conseil d’administration, cette instance de gouvernance est chargée de veiller à la pertinence des objectifs de recherche au regard des besoins exprimés par les pouvoirs publics, en tenant compte de l’expérience des autres pays. D’autre part, l’IRSN a élaboré et signé une Charte d’ouverture à la société civile, destinée à mieux partager avec les acteurs de la société l’évaluation des risques radiologiques et nucléaires. Afin d’assurer la traçabilité et la sécurisation du financement des opérations de démantèlement et d’assainissement des anciennes installations nucléaires, l’IRSN a mis en place en 2006 un fonds dédié dont il a la gestion. Les opérations d’assainissement et de démantèlement dont l’IRSN a la charge sont principalement les réacteurs de recherche Phébus et Cabri, exploités par le CEA, et les installations classées pour la protection de l’environnement (ICPE) qui lui appartiennent. Un nouveau contrat d’objectifs est en cours de finalisation entre l’État et l’IRSN sur la période 2010-2013. Il reprendra les axes forts de l’approche stratégique globale du précédent contrat : refonder la dynamique de recherche, optimiser la mission d’appui technique aux pouvoirs publics, répondre aux besoins des autres acteurs économiques et sociaux en matière d’informations, d’expertises et d’études et jouer un rôle moteur sur la scène européenne et internationale. Plusieurs éléments de contexte vont influer sur les activités de l’IRSN dans les années à venir. - Le secteur nucléaire européen et international est en forte évolution du fait d’un regain d’intérêt pour l’électronucléaire comme énergie dans le futur. Dans ce contexte, l’IRSN devra être un acteur clé de l’expertise internationale, dans une logique soit bilatérale, soit multilatérale au travers par exemple de l’Agence France nucléaire international (AFNI), du réseau européen des organismes techniques de sûreté (ETSON) ou de l’Agence internationale de l’énergie atomique (AIEA). - La relance du secteur nucléaire national est menée par la mise en œuvre de nouvelles installations (EPR) ou technologies (Iter, réacteurs de 4ème génération) ainsi que par la prolongation de la durée des exploitations existantes dans des conditions de sûreté adéquates. Cela se traduira par une charge croissante d’expertise pour l’IRSN, qui devra également accompagner ces évolutions par ses travaux de recherche. - Dans l’esprit de la stratégie nationale de recherche et d’innovation, l’IRSN s’efforcera d’optimiser les moyens consacrés à ses travaux de recherche tout en favorisant les coopérations avec des équipes françaises ou internationales et les partenariats universitaires. Ses moyens comprennent en 2010 : - 1566 ETPT permanents en poste et mis à disposition, auxquels se rajoutent 112 emplois non-permanents (thésards, doctorants, post-doctorants) ; - un budget d’environ 294 M€, dont les recettes proviennent à 83 % de l’État par le biais de la subvention versée par le programme 190 et à 14,9 % de ressources propres. Les dépenses de masse salariale représentent environ 40 % des dépenses totales de l’institut, soit 136,4 M€.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p530-t369 pages=530 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -17302,7 +16793,6 @@ La subvention pour charges de service public versée dans le cadre du programme 
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 531 -->
 
 <!-- tableau id=p531-t144 pages=531 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -17334,7 +16824,6 @@ Les autres ressources de 16,705 M€ correspondent à une augmentation des dette
 Le laboratoire central des ponts et chaussées (LCPC), établissement public à caractère scientifique et technologique, est un organisme public de recherche scientifique à vocation technologique. Il est rattaché à l’action n°12 du programme 190 « Recherche dans les domaines de l'énergie, du développement et de l'aménagement durables » et aux deux premiers objectifs présentés dans le volet performance du programme. Le LCPC a pour mission de réaliser des recherches et des expertises dans les domaines des infrastructures et de leur usage, de la géotechnique, des ouvrages d'art, du génie civil, du génie urbain et de leurs interactions avec l'environnement. Pour ce faire, l'établissement a notamment vocation à : - conduire des recherches de base et appliquées, des études méthodologiques et des développements d'essais, des expertises in situ et élaborer un avis ; - contribuer à l'élaboration et à la mise en œuvre d'accords de coopération internationale, notamment dans le cadre de groupements européens d'intérêt économique ; - associer des partenaires français et étrangers à la réalisation et à l'utilisation de ses grands équipements de recherche ; - mettre en œuvre une politique d'information scientifique et technique et assurer la diffusion des connaissances acquises par les publications, la réglementation technique, la normalisation, le développement de logiciels et de matériels d’essais ; - orienter, programmer, évaluer, dans ses domaines de compétence, la recherche-développement des centres d’études techniques de l’équipement (CETE). Pour tous ces domaines, il occupe donc une position spécifique, entre recherche « académique » et expertises « opérationnelles ».
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 Les recherches menées par le LCPC associent réflexions théoriques, modélisations, expérimentations de laboratoire et mesures de terrains. Elles sont réalisées en partenariats nationaux et internationaux, avec des entreprises, productrices de biens ou de services, des établissements de recherche et des universités. Les travaux du LCPC bénéficient à l’ensemble des acteurs de ses domaines d’activités, maîtres d’ouvrages, maîtres d’œuvre ou gestionnaires d’infrastructures, sociétés d’ingénierie, entreprises de construction, producteurs de matériaux ou d’équipements. Les attentes sur la qualité des travaux du LCPC sont d’autant plus fortes qu’ils concernent des objets ayant une longue durée de vie, un caractère souvent public et une exigence forte de sécurité. Le LCPC produit des connaissances nouvelles, des méthodologies de conception, de mesure ou d’évaluation, qui comportent des logiciels, des matériels de mesure ou d’essais, des matériels d’évaluation ou d’auscultation pour des produits et des ouvrages. Il a une importante activité d’expertise, y compris au niveau européen, qui concourt à la pertinence des priorités de recherches. Ses moyens en 2010 - 617 emplois budgétaires sous plafond, auxquels se rajoutent 36 emplois hors plafond - Un budget de 56,029 M€ qui se répartit entre 3 grands types de dépenses : masse salariale (41,480 M€) représentant 74,0 % du budget, fonctionnement et investissement non programmé (14,049 M€) représentant 25,1 % et investissement programmé (0,500 M€) représentant 0,9 % - Les recettes proviennent de l’État pour un montant de 44,728 M€ (subvention pour charges de service public) et des recettes propres pour 11,301 M€ Ses programmes font l’objet d’une contractualisation quadriennale avec les deux ministères de tutelle respectivement en charge de la recherche et du développement durable. Le contrat d’objectifs 2010-2013 en cours de signature intègre notamment les priorités fixées par le Grenelle de l’environnement et par la Stratégie Nationale de Recherche et d’Innovation (SNRI). Trois thèmes prioritaires sont inscrits dans ce nouveau contrat : - économie d’énergie et de ressources naturelles, - durabilité risques et nuisances, - sécurité routière et efficacité des infrastructures de transport. Le LCPC développe les recherches partenariales dans les domaines du génie civil et de l’équipement au niveau européen (appels d’offres en particulier sur le champ de la sécurité routière, notamment par l’utilisation d’aides à la conduite), au niveau national en répondant aux appels d’offres de l’ANR et en participant aux pôles de compétitivité (Advancity, et MOVE’O en particulier). Il a bénéficié du label Carnot, compte tenu du développement de son activité partenariale avec le monde industriel. Par ailleurs, il a établi des contrats cadre avec de grands institutionnels (IRSN, EDF, Météo-France, SNCF, …). Ses partenariats sont renforcés par l’existence d’unités mixtes de recherche : Navier partagée avec l’ENPC et le CNRS, LIVIC et LEPSIS partagés avec l’INRETS. Ces partenariats seront renforcés fin 2012 par la participation du LCPC au projet du MEEDDM de regrouper plusieurs de ses organismes de recherche dans l’Est parisien dans un pôle scientifique et technique dédié à la ville durable. Dans le cadre des décisions du conseil de modernisation des politiques publiques, le processus de rapprochement du LCPC et de l'INRETS a été engagé pour aboutir en 2011.
 
@@ -17350,7 +16839,6 @@ Les recherches menées par le LCPC associent réflexions théoriques, modélisat
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 190 533 -->
 
 <!-- tableau id=p533-t172 pages=533 -->
 - **Titre** : BUDGET PRÉVISIONNEL 2010 DE L’EPST
@@ -17391,7 +16879,6 @@ Les recherches menées par le LCPC associent réflexions théoriques, modélisat
 Le budget prévisionnel 2010 du LCPC est à l’équilibre pour un montant de 56,029 M€ en diminution de 0,3% par rapport à l'exécution 2009. Les charges de personnel sont en augmentation, notamment du fait de la hausse du taux du CAS, du point d'indice, ainsi qu'à la hausse des recrutements hors plafond en cohérence avec le développement des recettes de recherches. Les prévisions en matière de charges de fonctionnement et d’investissement non programmées sont en diminution de 18% par rapport à l'exécution 2009 traduisant l’effort de gestion de l’établissement. La subvention pour charge de service public progresse de 1,3%. Le montant des ressources propres estimées pour l'année 2010 connaît une augmentation de 8,3% par rapport à l'exécution 2009, tenant notamment à la progression continue de la part recherche contractuelle et partenariale et du soutien de certaines collectivités territoriales (régions Ile-de-France et Pays de Loire) pour le renforcement d'équipement et le versement d'allocations doctorales et post-doctorales.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -17422,7 +16909,6 @@ Le budget prévisionnel 2010 du LCPC est à l’équilibre pour un montant de 56
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 535 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 190 535 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -17489,7 +16975,6 @@ RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 ### ENSEIGNEMENT SUPERIEUR ET RECHERCHE
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables Programme n° 190 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p536-t184 pages=536 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -17536,7 +17021,6 @@ Les personnels de la direction de la recherche et de l’innovation (DRI) repré
 - du programme 172 « Recherches scientifiques et technologiques pluridisciplinaires » : Le programme « Recherches scientifiques et technologiques pluridisciplinaires » comporte les crédits d’intervention et de fonctionnement de l'Agence nationale de la recherche (ANR) et les crédits d'accueil de chercheurs post-doctorants. Il apporte ainsi un appui à tous les programmes de la mission interministérielle « Recherche et enseignement supérieur », conduisant à un déversement de ces crédits en comptabilité d’analyse des coûts.
 
 <!-- p. 537 -->
-<!-- entete-page: PLF 2011 Recherche dans les domaines de l’énergie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 190 537 -->
 
 - Pour mémoire, les personnels de la sous-direction de la programmation de l’aviation civile ne sont plus imputés sur le présent programme, ils sont rémunérés sur le budget annexe de la direction générale de l’aviation civile et ne peuvent donc être imputés sur les autres programmes de l’État.
 
@@ -17553,7 +17037,6 @@ Elles sont spécifiques à chaque programme :
 # PROGRAMME 192
 
 <!-- p. 539 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 539 -->
 
 #### PROGRAMME 192
 
@@ -17572,7 +17055,6 @@ Elles sont spécifiques à chaque programme :
 <!-- /sommaire -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -17589,7 +17071,6 @@ La recherche industrielle et l’innovation constituent des leviers de renforcem
 - Le soutien au développement des PME innovantes et à la diffusion de l’innovation vise au renforcement de la compétitivité de l’ensemble des PME et des entreprises de taille intermédiaire, notamment au travers des deux programmes d’OSEO innovation : le programme « Innovation stratégique industrielle » (ISI), destiné notamment aux entreprises de taille intermédiaire impliquées dans la compétition technologique internationale, demeure un axe prioritaire en 2011, et le programme « Aide à l’innovation » (AI), qui soutient des projets plus modestes portés par des PME, se poursuit. Le dispositif d’exonérations fiscale et sociale à destination des jeunes entreprises innovantes (JEI) permet également de soutenir l’effort de recherche et d’innovation des jeunes entreprises ainsi que la création ou le maintien corollaire de l’emploi. Afin d’améliorer l’efficience des dépenses budgétaires en faveur de l’innovation des petites et moyennes entreprises (PME), le dispositif d’exonération de cotisations sociales est recentré à partir de 2011 sur les premières années des JEI.
 
 <!-- p. 541 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PROJET ANNUEL DE PERFORMANCES Programme n° 192 541 -->
 
 - Les écoles de formation supérieure et de recherche, écoles de formations d’ingénieurs et de chercheurs, participent au développement économique et à l’amélioration des performances des entreprises, notamment par des partenariats avec les entreprises sur les technologies de pointe les plus porteuses d’avenir, en particulier au sein des pôles de compétitivité. Les cinq objectifs de performance retenus dans le cadre du programme traduisent ces axes d’action prioritaires :
 
@@ -17620,7 +17101,6 @@ La recherche industrielle et l’innovation constituent des leviers de renforcem
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -17649,7 +17129,6 @@ La recherche industrielle et l’innovation constituent des leviers de renforcem
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 543 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -17676,7 +17155,6 @@ La recherche industrielle et l’innovation constituent des leviers de renforcem
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p544-t237 pages=544 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -17703,7 +17181,6 @@ La recherche industrielle et l’innovation constituent des leviers de renforcem
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 545 -->
 
 #### DÉPENSES FISCALES10
 
@@ -17769,20 +17246,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 545 -->
 
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 [^11]: 11 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 547 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 192 547 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -17806,7 +17279,6 @@ Action n°02 (38,55%)
 Action n°03 (33,46%)
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -17845,7 +17317,6 @@ Le programme se décline selon trois actions correspondant aux différentes phas
 - Soutien à la recherche industrielle stratégique.
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 192 549 -->
 
 #### RÉCAPITULATION DES ACTIONS
 
@@ -17856,7 +17327,6 @@ ACTION n° 02 : Soutien et diffusion de l’innovation technologique
 ACTION n° 03 : Soutien de la recherche industrielle stratégique
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -17871,7 +17341,6 @@ L’action regroupe l’ensemble des financements apportés aux différents orga
 - L’Ecole nationale de la statistique et de l’analyse de l’information (ENSAI), qui forme des cadres de haut niveau qualifiés dans le traitement et l’analyse de l’information. Issus du cycle ingénieur ou du cycle fonctionnaire, les élèves possèdent en fin de cursus une double compétence « statistique – informatique ». Toutes les écoles de ce programme ont des activités variées, tant de formation que de recherche, au service du développement des entreprises, dans le cadre d’une ouverture et de partenariats à l’international sans cesse renforcés. Elles contribuent directement à l’amélioration de la compétitivité des entreprises, notamment des petites et moyennes industries, avec lesquelles de nombreux partenariats ont été noués, à la création d’activités, à l’essor des territoires, à la diffusion de l’innovation et au transfert technologique. Créées pour fournir au monde industriel et à l’Etat des ingénieurs et des cadres de haut niveau scientifique, possédant aussi des connaissances technologiques correspondant à l’état de l’art, et formés à la vie et aux méthodes de l’entreprise, les écoles ont naturellement développé avec le monde professionnel des liens étroits dans de nombreux domaines. Elles font largement appel à des représentants d’entreprises pour orienter l’évolution de l’enseignement et de la recherche, que ce soit dans les conseils d’administration ou dans des instances plus spécialisées (conseils d’orientation). Le monde de l’entreprise est aussi largement représenté dans les associations d’anciens élèves des écoles, elles-mêmes très impliquées dans le rayonnement de ces écoles. Ces liens favorisent l’insertion des jeunes diplômés, l’adéquation des formations académiques aux besoins des entreprises et le développement des écoles. Ces établissements forment des ingénieurs et des cadres possédant des compétences scientifiques, techniques, humaines et organisationnelles de haut niveau, reconnues dans tous les secteurs d’activité, parmi lesquels des ingénieurs et des cadres pour l’administration (ingénieurs des mines, ingénieurs de l'industrie et des mines, administrateurs et attachés de l’INSEE, contrôleurs des assurances), qui représentent des effectifs réduits. De très nombreux professionnels viennent enseigner dans les écoles. De plus, la formation d’ingénieurs fait largement appel aux stages en entreprise. Ces écoles offrent également des formations conduisant au diplôme national de master, des formations doctorales, ainsi que des formations spécialisées (à bac +6) conduisant à la délivrance de mastères accrédités par la Conférence des grandes écoles. 1 ex Groupe des Ecoles des Télécommunications : Télécom ParisTech, Télécom Bretagne, Télécom SudParis et Télécom Ecole de management 2 Ecoles des Mines de Paris, Saint-Etienne, Albi-Carmaux, Alès, Douai et Nantes, à l’exclusion de l’Ecole des Mines de Nancy sous tutelle du ministre chargé de l’enseignement supérieur.
 
 <!-- p. 551 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 192 551 -->
 
 Les écoles ont aussi développé une activité de formation continue qu’elles proposent aux entreprises, sous forme de formations inter ou intra-entreprises. Des formules de formation longue et qualifiante ont aussi été créées en collaboration entre les écoles et les entreprises. Les écoles constituent des pôles de recherche finalisée en France, dans des domaines qui correspondent à des enjeux forts de l’économie et de la société. Leur recherche est principalement menée de façon partenariale autour de thèmes répondant aux besoins des entreprises. Les Ecoles des Mines et l’Institut Télécom ont obtenu à ce titre la reconnaissance du label Carnot. Leur excellence académique leur permet également de développer des actions de recherche en partenariat avec d’autres organismes de recherche nationaux ou internationaux, dans le cadre des pôles de compétitivité, dans des programmes de l’Agence Nationale de la Recherche et du programme-cadre européen de recherche et de développement (PCRD). Les écoles participent au développement des entreprises et à l’essor des territoires, en développant des actions de création d’entreprises ou d’activités, ainsi qu’en mettant en place des « incubateurs » et des «pépinières» d’entreprises en liaison avec les collectivités locales, les universités et d’autres grandes écoles. Les écoles d’ingénieurs jouent un rôle particulièrement actif dans la mise en place et le développement des « pôles de compétitivité », notamment dans les grands domaines technologiques et pluridisciplinaires qui concernent les activités des entreprises industrielles et de service : technologies de l’information et de la communication, télécommunications, logiciels et systèmes complexes, microélectronique, énergie, matériaux avancés, matériels et systèmes de transport, optique physique et technologies du vivant… Le management de l’innovation et du risque technologique, question clé pour le développement des entreprises est également au cœur de leurs compétences. Les écoles sont également très impliquées dans les pôles de recherche et d’enseignement supérieur (PRES) des régions dans lesquelles elles sont implantées. Ainsi Mines ParisTech, Telecom ParisTech et l’ENSAE sont membres fondateurs du  pôle de recherche et d’enseignement supérieur ParisTech, aux côtés d’autres grandes écoles parisiennes, Supélec du PRES UniverSud Paris, ces écoles étant aussi très actives dans le projet de campus de Paris Saclay. Les Ecoles des Mines de Saint-Etienne, Douai et Nantes sont également membres fondateurs des PRES Université de Lyon, Université Lille Nord de France et Universités Nantes-Angers-Le Mans, Télécom Bretagne du PRES Université Européenne de Bretagne. ACTION n° 02 Soutien et diffusion de l’innovation technologique
 
@@ -17886,7 +17355,6 @@ L’action repose sur la mobilisation des services et opérateurs de l’État (
 - l’accompagnement financier et en conseil des projets d’innovation technologique et industrielle, au travers des programmes dédiés à l’innovation du groupe OSEO (société OSEO innovation) : programme « Innovation stratégique industrielle » (ISI) pour les entreprises de moins de 5000 salariés, programme « Aide à l’innovation » (AI) pour les PME, aides au transfert de technologie, aides aux primo-innovants (PTR)… Il s’agit pour l’Etat d’accroître le nombre de projets en assurant une partie du risque pris par l’entreprise pour développer une nouvelle technologie ou un nouveau produit ou service, tout particulièrement lorsqu’il s’agit de véritables ruptures. La volonté du gouvernement de favoriser l’émergence d’entreprises à fort potentiel de croissance a conduit à recentrer les interventions d’OSEO Innovation sur les entreprises de taille moyenne et sur le soutien à des projets risqués ;
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 - la stimulation de la diffusion des technologies de l’électronique et des microsystèmes dans les produits des PME de tous les secteurs, au travers du programme national CAP’TRONIC. Le développement, le transfert et la diffusion des technologies et services innovants auprès des PME représentent, en effet, un enjeu très important pour l’ensemble de l’économie en constituant un débouché pour les entreprises qui réalisent ces innovations et une condition de rentabilité sur le long terme pour les autres ;
 
@@ -17907,7 +17375,6 @@ Le soutien à la recherche se concentre sur le dépassement de véritables verro
 - projets coopératifs amont associant notamment de grands groupes industriels (même concurrents, réalisant actuellement près de 80 % de l’effort de R&D), des PME et des laboratoires publics et leur permettant de coopérer sur des projets précompétitifs. Ils démultiplient ainsi les économies d’échelle, ainsi que les transferts technologiques. Cette logique coopérative permet de développer les synergies entre l’industrie et les laboratoires publics et renforce la mobilisation de ces derniers au profit de l’industrie nationale. Les travaux apportent également une contribution très importante à l’établissement de standards au niveau mondial. Enfin, la mobilisation des collectivités locales autour de ces projets est fortement recherchée ;
 
 <!-- p. 553 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 192 553 -->
 
 - optimisation de l’emploi des fonds publics. La focalisation très poussée des actions de soutien contribue à une optimisation maximale des ressources publiques et évite les risques de dilution. La DGCIS, forte des expertises qu’elle rassemble dans les domaines des stratégies industrielles et des enjeux technologiques, assure le pilotage du FCE (Fonds de compétitivité des entreprises) et contrôle l’efficacité et la pertinence des choix opérés. Elle a par ailleurs un rôle clef dans la mise en œuvre et le déploiement des pôles de compétitivité :
 
@@ -17940,14 +17407,12 @@ L’instrument privilégié de l’action est le Fonds de compétitivité des en
 - le soutien aux pôles de compétitivité permettant la mise en synergie, sur la base de programmes de R&D coopératifs ambitieux, d’un tissu d’entreprises, de capacités de recherche et de centres de formation, dans une vision stratégique partagée du développement d’un territoire et d’un secteur d’activité dominant, ainsi que le développement d’infrastructures mutualisées de R&D (plateformes d’innovation) au sein des pôles;
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 - les « clusters » Eurêka concentrant l’essentiel des financements du programme intergouvernemental européen Eurêka sur les grands domaines stratégiques et mettant en réseau les entreprises les plus performantes, afin de constituer des masses critiques au niveau européen. Ce dispositif est complété, depuis 2008, par les Initiatives technologiques conjointes (ITC), qui associent les industriels, les Etats membres et la Commission européenne, particulièrement dans les secteurs des composants nanoélectroniques et du logiciel ;
 
 - la R&D dite « stratégique sur le territoire », correspondant à la captation sur le territoire national d'investissements technologiques ou de R&D internationalement mobiles par la mobilisation, dans un délai souvent très court, de moyens financiers appropriés pour soutenir l'offre du site France (en lien avec l'Agence française pour les investissements internationaux). C’est dans ce cadre qu’ont pu être développés, par exemple, le complexe de Crolles dans le domaine de la nanoélectronique ou la définition des standards de la télévision à haute définition.
 
 <!-- p. 555 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 555 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -17988,7 +17453,6 @@ Les évolutions de valeur ajoutée et du nombre de cadres correspondent aux évo
 - le nombre d’employés (moins de 10 salariés, moins de 50 salariés, moins de 250 salariés).
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 L’évolution de l’emploi a été calculée sur les entreprises pérennes entre 2005 et 2007. Sous-indicateur « Valeur ajoutée » Source des données : la valeur ajoutée des entreprises et établissements membres des pôles est fournie par la DGFiP (base Ficus). Elle est disponible avec un décalage d’environ deux ans par rapport à l’année de référence (ex : données de l’année n-2 disponibles durant l’été de l’année n). Sous-indicateur « Emploi » Source des données : liste des établissements membres des pôles issue de l’enquête annuelle DGCIS auprès des structures de gouvernance des pôles, emploi des cadres dans les pôles et au niveau national fourni par l’INSEE. (*) compte tenu de la refonte de la production de statistiques d'entreprises en cours actuellement par l'INSEE, les données sont en attente de retraitement. Elles figureront dans les documents budgétaires dès que possible. OBJECTIF n° 2 : Optimiser la valorisation de la recherche des organismes de formation supérieure et de recherche
 
@@ -18009,7 +17473,6 @@ Précisions méthodologiques
 Nouvel indicateur pour le PLF 2011, remplaçant l’indicateur redevances sur brevets rapportées aux dépenses de propriété intellectuelle. Mode de calcul : Montant des redevances sur titres de propriété intellectuelle (brevets et redevances pour logiciels) obtenues en année n, divisé par les ressources en recherche de ces organismes (ressources propres et part de la subvention de l’Etat affectée à la recherche). Les brevets et logiciels visés comprennent ceux déposés directement par les écoles et ceux déposés par les écoles des mines dans le cadre du partenariat avec l'association ARMINES. Limites et biais connus : Les redevances des brevets sont, pour les Ecoles des Mines et l’Institut Télécom, des revenus fortement irréguliers. Les taux élevés constatés en 2009 s’expliquent par la conjonction de fortes redevances reçues par l’Institut Télécom sur les brevets des turbocodes (dont la propriété est partagée avec France Télécom) et par la cession par l’Ecole des Mines de Paris d’un brevet important sur le captage de CO2. Source des données : consolidation des informations apportées par les organismes concernés.
 
 <!-- p. 557 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 557 -->
 
 #### INDICATEUR 2.2 : Part des montants des contrats de recherche et des partenariats sur les ressources des écoles consacrées à la recherche
 
@@ -18042,7 +17505,6 @@ Précisions méthodologiques
 Cet indicateur permet de mesurer la visibilité de la recherche des Ecoles des Mines et de l’Institut Télécom dans des publications scientifiques du meilleur niveau international et de la comparer à celle d’organismes de recherche reconnus. Mode de calcul : Publications scientifiques de rang « A » annuelles, rapportées au nombre de chercheurs compté en ETP (NB : un enseignant chercheur est compté comme 0,5 en ETP recherche). (*) Les données concernant les écoles relevant du GENES seront consolidées dès que possible, quelques éléments méthodologiques sont en phase de finalisation. Source des données : consolidation des informations apportées par les organismes concernés.
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### OBJECTIF n° 3 : Contribuer au développement des entreprises technologiquement innovantes
 
@@ -18077,7 +17539,6 @@ Précisions méthodologiques
 Mode de calcul : Nombre d'entreprises technologiques créées avec l’aide des incubateurs des écoles en année n-3 et toujours en activité en année n, divisé par le nombre d'entreprises technologiques créées dans les écoles en année n-3. Source des données : consolidation des résultats des enquêtes réalisées par les écoles concernées. A titre d’information, les derniers éléments disponibles à ce jour auprès de l’INSEE (enquête SINE 2002) concernent la démographie des entreprises crées en 2002, celle concernant les entreprises créées en 2005 est encore attendue. L'enquête SINE 2002 indique un taux de pérennité à trois ans de l’ordre de 65,5 % pour l’ensemble des entreprises créées en 2002 et de 67,8% pour les entreprises industrielles hors industrie agro-alimentaire créées en 2002. L’indicateur est nouveau en PAP 2011, ce qui explique l’absence de prévision 2010 PAP 2010.
 
 <!-- p. 559 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 559 -->
 
 #### OBJECTIF n° 4 : Développer l’efficience dans la gestion des aides à l’innovation
 
@@ -18100,7 +17561,6 @@ Précisions méthodologiques
 L’enseignement supérieur est de plus en plus compétitif au niveau international. Il convient d’offrir des formations de haut niveau à même de conserver en France les meilleurs étudiants et d’attirer les meilleurs enseignants-chercheurs et étudiants étrangers, sachant que ces deux dimensions sont liées. Les indicateurs de performance associés à cet objectif concernent les écoles des mines, l’Institut Télécom (ex Groupe des écoles des Télécommunications), SUPELEC et l'ENSCI (Ecole nationale supérieure de création industrielle). Il est à noter que l’attractivité des écoles d’ingénieurs relevant de la tutelle du ministère dépend pour une part essentielle du niveau général de recrutement, de la qualité du corps enseignant, de leur positionnement à l’international et de leur activité de recherche (cf. objectif 2). L'intégration progressive de données et de résultats concernant les écoles du GENES permettra une vision agrégée de la performance des écoles. L’évolution du coût par étudiant des formations dispensées par les écoles rattachées au programme constitue une exigence importante de bonne utilisation des deniers publics et fait l'objet de l'indicateur 5.1. La qualité de la réponse aux besoins des entreprises peut s’évaluer par le taux de placement des élèves diplômés ainsi que par la part des doctorants employés dans des entreprises, qui sont révélateurs de la qualité des relations avec les acteurs économiques locaux, nationaux ou internationaux et du niveau de confiance que ces acteurs accordent aux formations mises en place. C’est l’objet de l’indicateur  5.2. La capacité des écoles d’ingénieurs du programme à développer leurs ressources propres (c’est-à-dire autres que la subvention pour charge de service public) fait l’objet de l’indicateur 5.3. Celui-ci complète l'indicateur 2.2 ci-dessus, qui est lui limité au périmètre des activités de recherche.
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 #### INDICATEUR 5.1 : Coût unitaire de formation par étudiant
 
@@ -18146,14 +17606,12 @@ Ces indicateurs sont calculés sur la base de réponses obtenues aux enquêtes �
 <!-- /tableau -->
 
 <!-- p. 561 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 561 -->
 
 Précisions méthodologiques
 
 A titre informatif, à ce jour les écoles relevant du GENES étant des services de l'État, elles ne disposent pas de la personnalité juridique de plein exercice. Le calcul de ce ratio n'est donc pas possible. Source des données : la source des données est constituée par les informations apportées par les écoles concernées à leur tutelle sur la base de l’analyse de leurs comptes.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -18212,7 +17670,6 @@ AE = CP
 [^485]: 485 928
 
 <!-- p. 563 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 563 -->
 
 Le plafond d’emplois 2011 du programme s’élève à 1 316 ETPT avant transferts et à 1 334 ETPT après transferts, dont 37,11 % de catégorie A+, 22,79 % de catégorie A, 19,04 % de catégorie B et 21,06 % de catégorie C. Les coûts moyens des agents du programme sont de 68 434 euros pour un agent de catégorie A+, 47 608 euros pour un agent de catégorie A, 40 594 euros pour un agent de catégorie B et 33 695 euros pour un agent de catégorie C. Ces coûts s’entendent rémunérations indiciaires, indemnitaires et cotisations sociales comprises, mais hors contributions employeur au compte d’affectation spéciale « pensions » et hors prestations sociales. Le programme connaît une évolution de son plafond d’emplois par rapport à 2010 de + 24 ETPT. Ce solde résulte de :
 
@@ -18253,7 +17710,6 @@ Toutes catégories confondues, 130 départs sont prévus, dont 21 au titre des d
 Toutes catégories confondues, 86 entrées sont prévues par voie de concours ou de recrutement initial. Les 44 autres entrées prévues comportent les détachements entrants en provenance d’autres ministères ou administrations, l’accueil d’agents du ministère dans le cadre de la mobilité impliquant un changement de programme, les retours de détachements, les réintégrations de congés longue durée, les retours de congé parental, de congé formation et de disponibilité. Les dates moyennes d’entrée sont estimées au 30 juin pour toutes les catégories.
 
 <!-- p. 564 -->
-<!-- entete-page: 564 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -18305,7 +17761,6 @@ Le programme comprend 1 334 ETPT. L’action n° 01 « Organismes de formation s
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 565 -->
 
 <!-- tableau id=p565-t150 pages=565 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -18352,7 +17807,6 @@ Les coûts moyens d’entrée et de sortie en année pleine sont estimés comme 
 Le PLF 2011 a été construit avec l’hypothèse d’une valeur du point fonction publique de 55,5635 € au 1er janvier 2011. En outre, une enveloppe de 0,135 M€ a été provisionnée au titre de l’extension en année pleine sur 2011 de la revalorisation du point 2010. Par ailleurs, la mise en œuvre du dispositif de Garantie Individuelle du Pouvoir d’Achat (GIPA) prévue par le décret n°2008-539 du 6 juin 2008 s’élève à 55 200 €. Enfin, l’enveloppe prévue en 2011 au titre du rachat de jours de compte-épargne temps (CET) est de 0,217 M€.
 
 <!-- p. 566 -->
-<!-- entete-page: 566 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p566-t135 pages=566 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -18400,7 +17854,6 @@ S’agissant des cotisations sociales employeur :
 - le montant de la cotisation employeur au Fonds national d’aide au logement est de 0,215 M€. Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimé à 25,29 M€ au titre des pensions des personnels civils (taux de 65,39 %) et de l’allocation temporaire d’invalidité (taux de 0,33 %).
 
 <!-- p. 567 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 567 -->
 
 <!-- tableau id=p567-t150 pages=567 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -18445,7 +17898,6 @@ Par ailleurs, l’action sociale ministérielle et interministérielle (aide aux
 Les six écoles des mines ont été autorisées à contracter dans le cadre des contrats de projets État - Région 2007 / 2013. Les objets, montants  et calendriers d'engagement sont propres à chaque école et relèvent de la décision de leur conseil d'administration. Les crédits correspondants sont inclus dans leur dotation pour charge de service public (titre 3) sans engendrer d'apport spécifique de la part de l'État.
 
 <!-- p. 568 -->
-<!-- entete-page: 568 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p568-t173 pages=568 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -18481,12 +17933,10 @@ Les six écoles des mines ont été autorisées à contracter dans le cadre des 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les engagements sur années antérieures non couverts par des paiements au 31/12/2009, d’un montant prévisionnel de 1 076 367 035 € correspondent pour 2,880 000 € aux engagements restant à couvrir pour la construction du Centre de microélectronique de Provence (CMP) et pour la grande majorité aux aides accordées aux projets de recherche et développement sur le fonds de compétitivité des entreprises. Alors que les aides font l’objet d’un engagement global pour la totalité du projet, qui se déroule sur une durée moyenne de 36 mois, les versements s’échelonnent sur au moins quatre exercices budgétaires, dans la mesure où les versements, à l’exception de l’avance à notification, ne peuvent intervenir qu’après la réalisation et la justification des travaux, par partenaire pour les versements intermédiaires, et pour l’ensemble des partenaires pour le solde des aides.
 
 <!-- p. 569 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 569 -->
 
 Il est à noter que sur la demande d’AE 2011 s’élevant à 1 087,7 M€, 723,7 M€ sont versés sous forme de dépenses de personnel et de subventions pour charges de service public, c'est-à-dire en AE=CP. Sur la base d’une prévision d’engagements non couverts par des crédits de paiement au 31/12/2011 de 1 032,1 M€, les estimations des CP en 2011 et 2012 correspondent aux prévisions de versements sur le FCE, et au solde de l’opération CMP (évalué à 1,9 M€). Concernant le FCE, les estimations de CP s’élèvent à 284 M€ en 2012, dont 133 M€ environ pour les engagements effectués avant 2010, 64 M€ pour les engagements effectués en 2010 et 87 M€ pour les engagements 2011. En 2013, elles s’élèvent à 201 M€, dont 69 M€ environ pour les engagements antérieurs à 2010, 42 M€ pour les engagements 2010 et 90 M€ pour les engagements 2011.
 
 <!-- p. 570 -->
-<!-- entete-page: 570 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -18525,7 +17975,6 @@ L’action n° 01 « Organismes de formation supérieure et de recherche » comp
 Les dépenses de fonctionnement regroupent deux types de dotations : -des dotations pour couvrir les dépenses de fonctionnement du Groupe des écoles nationales de l’économie et de la statistique (GENES) ; -des subventions pour charge de service public pour les Ecoles des mines, l’Institut Télécom, Supélec et l’ENSCI, opérateurs du programme. La dotation de fonctionnement du GENES (catégorie 31) s’élève à 4 497 719 euros (AE=CP). La dotation du GENES permet aux deux grandes écoles de l’INSEE, dont la fonction dépasse la seule mission de formation des cadres supérieurs de l’INSEE, de former des professionnels de très haute qualification pour les entreprises françaises et européennes. L’ENSAE, dont les débouchés sont l’économie, la finance et l’assurance se classe parmi les dix premières écoles scientifiques en termes de recrutement et de salaires. L’ENSAI, école d’ingénieurs implantée en Bretagne depuis 1996, offre des débouchés dans les applications de la statistique à la gestion, à l’industrie et à la santé. Les compétences acquises par ses élèves dans le domaine des sciences du traitement de l’information sont fortement valorisées par le marché du travail. La dotation bénéficie également au centre de recherche (le CREST) qui couvre les domaines de recherche des écoles et de l’INSEE. En économie, ce centre se place parmi les trois premiers centres français et les dix premiers en Europe.
 
 <!-- p. 571 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 571 -->
 
 Au sein des dépenses de fonctionnement, les dépenses informatiques du Groupe des Écoles nationales de l’économie et de la statistique (1,2 M€ en AE et en CP) traduisent la nécessité pour les écoles de se maintenir à la pointe des technologies, en particulier par la mise au point d’un centre d’accès sécurisé aux données sensibles pour les chercheurs. Les subventions pour charges de service public aux écoles, opérateurs du programme, s’élèvent en 2011 à 195 728 559 € (AE=CP), selon la décomposition suivante :
 
@@ -18562,7 +18011,6 @@ Les crédits d’intervention permettent, à hauteur de 2 820 160 euros pour les
 Des crédits de paiement à hauteur de 1 M€ permettent de financer la poursuite de la deuxième phase de construction du Centre de Microélectronique de Provence George Charpak à Gardanne. La contribution de l’Etat à cette réalisation s’élèvera à cinq millions d’euros entre 2007 et 2012. Les autorisations d’engagement correspondantes ont été ouvertes entre 2007 et 2009.
 
 <!-- p. 572 -->
-<!-- entete-page: 572 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p572-t151 pages=572 -->
 - **Titre** : ACTION n° 02 : Soutien et diffusion de l’innovation technologique
@@ -18594,7 +18042,6 @@ Le montant des subventions pour charges de service public s’élève à 50,4 M�
 La répartition effective de la dotation sera fixée par le conseil d’administration de l’opérateur en fin d’année 2010, aussi les montants indiqués ne sont, à ce stade, qu’indicatifs. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance de ce programme.
 
 <!-- p. 573 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 573 -->
 
 <!-- tableau id=p573-t154 pages=573 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -18629,7 +18076,6 @@ Ils recouvrent : 1) Une dotation de 285 M€ (AE=CP) destinée à financer les i
 - une diminution progressive des exonérations au cours de la vie de l’entreprise. Cette diminution progressive permettra notamment d’éviter les sorties brusques du dispositif qui se produisent actuellement lorsque les entreprises atteignent leur huitième année et peuvent conduire à des déséquilibres de trésorerie. Ce principe de sortie progressive rejoint, en outre, celui qui est en application pour les dégrèvements fiscaux dont bénéficient les mêmes entreprises (exonération totale sur trois ans, puis à hauteur de 50 % les deux années suivantes).
 
 <!-- p. 574 -->
-<!-- entete-page: 574 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 3) une dotation de 3,9 M€ (AE=CP) est prévue pour la mise en œuvre du programme CAP’TRONIC, dans le cadre des actions de diffusion de la politique d’innovation. Ce programme apporte aux PME des prestations de conseil et d’expertise pour renforcer l’intégration de solutions électroniques à leurs produits, afin d’accroître leur compétitivité. En 2009, 494 PME ont bénéficié de prestations de conseil, 260 PME ont bénéficié d’un contrat d’appui technique en collaboration avec des centres de compétence en électronique et 364 PME ont bénéficié d’un suivi de leurs projets, certaines d'entre elles bénéficiant des deux derniers types d'assistance. ACTION n° 03 : Soutien de la recherche industrielle stratégique
 
@@ -18667,7 +18113,6 @@ Les interventions de cette action relèvent intégralement du Fonds de compétit
 Les autorisations d’engagement et une partie des crédits de paiement du FUI (hors plateformes d’innovation, qui représentent une enveloppe maximale de 35 M€ par an) sont transférés à OSEO, qui assure depuis l’appel à projet lancé fin 2009, la gestion des aides à la R&D des projets collaboratifs des pôles, conformément à la décision prise par le Conseil de modernisation des politiques publiques (CMPP) du 12 décembre 2007. Les interventions du Fonds de compétitivité des entreprises (FCE) étant destinées à des projets associant des partenaires privés (grandes entreprises et PME) et des laboratoires publics, les dotations relèvent :
 
 <!-- p. 575 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 575 -->
 
 - de la catégorie budgétaire « transferts aux entreprises » à hauteur de 80 % pour le FCE hors FUI et de 75 % pour le FUI ;
 
@@ -18691,7 +18136,6 @@ En 2010, 113 M€ devraient être consacrés à l’opération « Crolles » (ce
 - de maintenir la capacité d’intervention en faveur de la R&D dite « stratégique sur le territoire » correspondant à la captation sur le territoire national d'investissements technologiques ou de R&D internationalement mobiles. Des moyens importants ont été affectés au développement du pôle nanoélectronique de Crolles à Grenoble, où sont prévus, entre 2008 et 2012, plus de deux milliards d’euros de dépenses de recherche et développement dans le domaine des technologies les plus avancées pour la conception et la production des circuits intégrés ;
 
 <!-- p. 576 -->
-<!-- entete-page: 576 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 - de lancer des appels à projets thématiques sur les sujets qui ont été identifiés dans le cadre du Grenelle de l’environnement comme stratégiques. Les financements apportés à des projets coopératifs doivent permettre aux entreprises nationales de renforcer leurs compétences dans les domaines de la chimie verte, du contrôle des pollutions locales (air, sol), du recyclage des produits, ainsi que dans le domaine de l’éco-conception des produits, incluant les process de fabrication.
 
@@ -18706,7 +18150,6 @@ Les pôles de compétitivité visent à mobiliser les acteurs économiques et ac
 - le développement d’un écosystème d’innovation et de croissance, notamment le recours plus important aux financements privés et la recherche de meilleures synergies territoriales et à l’international. En cumulé, l’ensemble des appels à projets ont permis de soutenir 886 projets depuis 2005. Ces projets représentent un montant de dépenses de R&D de près de 4,5 milliards d’euros, 15 000 chercheurs, et un financement public de 1,7 milliard d’euros dont 1,1 milliard d’euros par l’Etat. Les 187 M€ d’autorisations d’engagement au titre des pôles de compétitivité sur le FUI correspondent à la traduction de ces engagements. Sur les 1,5 milliard d’euros prévus pour la période 2009-2011, 600 M€ proviennent du fonds unique interministériel, soit une mobilisation de 200 M€ par an. Les dotations prévues sur le programme 192 en loi de finances (187 M€ par an) seront abondées par le ministère de la Défense, en gestion, comme pour la période 2006-2008, à hauteur de 13 M€ par an. Les autres financements relèvent des procédures usuelles de divers établissements publics (OSEO, ANR et Caisse des Dépôts). Sur les 200 M€ de dotation du FUI (transfert « Défense » compris), une enveloppe de 35 M€ maximum sera affectée au cofinancement de plateformes d’innovation, projets structurants qui ont pour objectif de mettre à disposition des acteurs des pôles de compétitivité, et tout particulièrement des entreprises, des équipements et offres de services mutualisés leur permettant de renforcer leur capacité d’innovation. Ces moyens nouveaux devraient constituer des facteurs puissants de structuration des pôles en facilitant la réalisation de projets coopératifs, en accroissant l’attractivité des pôles et en ancrant sur leur territoire les capacités de recherche et de production. Les crédits de paiements permettront d’effectuer les versements aux partenaires des projets sur les nouveaux engagements (avances à notification, dont le taux varie de 5 %, pour les grandes entreprises, à 30 % pour les entreprises de moins de 2000 personnes et les laboratoires) et sur les projets soutenus en cours de réalisation (acomptes et soldes).
 
 <!-- p. 577 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 577 -->
 
 <!-- tableau id=p577-t217 pages=577 -->
 |  | Avances à notification (montant) | Avances à notification (taux) | versements intermédiaires et soldes | TOTAL |
@@ -18716,7 +18159,6 @@ Les pôles de compétitivité visent à mobiliser les acteurs économiques et ac
 <!-- /tableau -->
 
 <!-- p. 578 -->
-<!-- entete-page: 578 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -18765,7 +18207,6 @@ Les pôles de compétitivité visent à mobiliser les acteurs économiques et ac
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (4)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. du tableau des emplois voté par le conseil d’administration. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
 <!-- p. 579 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 579 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -18776,7 +18217,6 @@ Six écoles des mines sont des établissements publics à caractère administrat
 - le développement de la présence à l’international, - la stratégie d’alliances et de partenariats en matière de recherche, - l’élaboration d’une politique scientifique et de recherche commune dans le cadre de l’institut Carnot M.I.N.E.S. et le renforcement de la place du doctorat, - le développement des relations avec les entreprises et les territoires, - l’ouverture sociale et la validation des acquis de l’expérience (VAE), - la mise en place d’une gouvernance adaptée à une stratégie coordonnée du Groupe des écoles des mines. La stratégie des écoles des mines s’inscrira également dans la stratégie d’ensemble élaborée à l’occasion du regroupement des écoles des mines et de l’Institut Télécom, confirmé par le Conseil de modernisation des politiques publiques le 30 juin 2010. Formation : Les écoles des mines forment des ingénieurs entrepreneurs, possédant des compétences scientifiques, techniques, humaines et organisationnelles de haut niveau, bien préparés à l’internationalisation du management des entreprises, aptes à prendre rapidement des responsabilités dans tous les domaines de la vie des entreprises et à maîtriser des systèmes technologiques complexes. Ces écoles développent des cursus classiques d’ingénieurs par la formation initiale ou continue, des formations à bac + 6 conduisant à la délivrance de diplômes d’ingénieurs spécialisés, de diplômes nationaux de masters ou de mastères spécialisés. Elles assurent aussi la formation d’élèves chercheurs au sein de formations doctorales réputées. Au-delà de la formation de chercheurs destinés à l’industrie et aux centres de recherche publics et privés, la formation d’élèves ingénieurs est étroitement liée à la recherche et s’appuie sur elle. En partenariat avec les branches professionnelles, les écoles des mines de Saint-Étienne et de Douai forment des ingénieurs dans la spécialité « Productique » par la voie d'apprentissage. Les écoles des mines d'Albi-Carmaux et d'Alès développent, depuis la rentrée 2008, des cursus par apprentissage, respectivement sur les bases des compétences du diplôme délivré par la formation sous statut étudiant pour la première et pour les spécialités «Informatique et Réseaux» et «Conception et Management de la Construction» pour la seconde. Les écoles de Paris, Albi-Carmaux, Alès, Douai et Nantes forment en outre des ingénieurs pour l’administration (ingénieurs des mines pour la première, ingénieurs de l’industrie et des mines pour les autres). La politique de recrutement à l’international vise au recrutement d’étudiants étrangers venant de pays cibles comme la Chine, l’Inde, la Russie et le Brésil.
 
 <!-- p. 580 -->
-<!-- entete-page: 580 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 L’ensemble des six écoles des mines propose de nombreuses formations adaptées aux besoins des personnes en activité. La plupart des cycles de formation  sont accessibles grâce à une reconnaissance et une validation des acquis professionnels ou académiques. Des formations sur mesure sont aussi réalisées à la demande des entreprises, des administrations ou des collectivités. Les écoles développent également une politique résolue d’ouverture sociale Concernant le doctorat, un cursus obligatoire de formation a été mis en place par l’ensemble des six écoles des mines depuis la rentrée 2007 : des séminaires scientifiques, un cursus professionnalisant, des cours d’anglais pour les Français et des cours de français pour les étrangers et, en option, la formation « sciences et entreprises ». Ce label suppose que le sujet de thèse soit un véritable projet de recherche finalisée, en réponse à une demande d’entreprise. Recherche et innovation : Les écoles des mines mènent une recherche partenariale exemplaire en association avec ARMINES dans le cadre de l’Institut Carnot M.I.N.E.S. (Méthodes innovantes pour l'entreprise et la société). En 2009, les ressources contractuelles provenant de la recherche orientée à finalité industrielle, du transfert technologique et d'actions de formation continue, représentent un montant de l’ordre de 54 millions d'euros. De par la qualité et la spécificité de leur recherche et du réseau de leurs partenaires industriels, les écoles des mines se sont facilement intégrées dans les travaux de conception, de mise en œuvre et de gouvernance des pôles de compétitivité mis en place en 2005. Les écoles des mines sont partenaires de 35 pôles de compétitivité, dont 5 des 7 pôles mondiaux et 7 des 11 pôles à vocation mondiale. Les liens des laboratoires et des centres de recherche des écoles des mines avec le monde industriel, en partenariat avec Armines, se concrétisent aussi dans le domaine de la propriété intellectuelle par le dépôt de brevets et la mise sur le marché de logiciels scientifiques. Transvalor SA, filiale de valorisation d'Armines, intervient principalement dans le développement et la commercialisation à l’international de logiciels de mise en forme des matériaux (Transvalor) et de la géostatistique (Géovariances, filiale de Transvalor), avec un chiffre d'affaire cumulé pour ces deux sociétés de l'ordre de 5 M€ en 2009. Transvalor contribue également au préamorçage de spin-offs sur des thématiques issues des centres. Plusieurs autres familles de logiciels scientifiques et bases de données font l’objet de licences actives (calcul de structures, analyse d’image, géochimie, données solaires, prévisions éoliennes, sécurité industrielle, etc.). Soutien à la création d’entreprise : les écoles des mines favorisent également la création d'entreprises, soit par le transfert de savoir-faire de certains de leurs laboratoires vers des entités à caractère commercial, soit en aidant de jeunes créateurs à élaborer leurs projets par une aide scientifique, technologique et logistique. Les écoles des mines accueillent actuellement environ une centaine d’entreprises en incubation et ont également permis à près d’une centaine d’entreprises de naître et de perdurer depuis plus de trois années. Chiffres clés pour 2009 - 1 901 diplômes délivrés en 2009, dont 1 150 diplômes d’ingénieurs, 187 diplômes nationaux de master, 344 mastères spécialisés et diplômes de formation spécialisées, 220 doctorats; - 6 039 étudiants (année 2009-2010), dont 4 497 élèves ingénieurs (parmi lesquels 738 apprentis et 171 élèves en formation continue sous statut salarié), 198 élèves en formation de diplôme national de master, 404 étudiants en mastères spécialisés ou formations spécialisées, ainsi que 940 doctorants ; - plus de 54 M€ de ressources propres en recherche (y compris Armines) ; 604 publications dans des revues de rang A et 9 brevets déposés ; - activité recherche mobilisant plus de 2 350 personnes (dont 940 doctorants), - l’effectif total des écoles des mines au 31 décembre 2009 était de 1 945 ETP, dont 130 CDD sur ressources propres (hors personnel de l’association Armines) ; il devrait atteindre 1 957 en 2010, dont 135 CDD sur ressources propres.
 
@@ -18785,7 +18225,6 @@ L’ensemble des six écoles des mines propose de nombreuses formations adaptée
 Dans un contexte de forte évolution du monde de l’enseignement supérieur et de la recherche et d’accroissement des enjeux de la performance de notre écosystème d’enseignement supérieur, de recherche et d’innovation pour l’économie, le ministre de l’économie, de l’industrie et de l’emploi a souhaité dégager et mettre en œuvre une stratégie d’ensemble pour ces écoles, allant au-delà des stratégies de chaque établissement. Après une mission exploratoire et une étude de faisabilité conduites par le Conseil général de l'industrie, de l'énergie et des technologies, associant les écoles et l’Institut Télécom, une démarche a été retenue, consistant à regrouper l’ensemble des écoles au sein d’un institut faisant référence en matière de développement de nouvelles technologies, de politiques publiques et de régulation économique, de formation d’entrepreneur, ainsi que de création d’activités et d’entreprises nouvelles. Cet institut sera un établissement public qui intégrera les écoles des télécommunications, comme le fait actuellement l’Institut Télécom, les écoles des mines lui étant rattachées. Cette démarche doit permettre à chacune des écoles de répondre à une double ambition : - contribuer de manière déterminante au développement économique, technologique et scientifique du pays dans les domaines relevant du ministère par un enseignement supérieur et des activités de recherche d’excellence ; - s’engager pleinement dans la dynamique des partenariats locaux, voulue par le Gouvernement et visant à renforcer notre système d’enseignement supérieur et de recherche face aux exigences de compétitivité de notre économie et à la concurrence internationale. Le regroupement des écoles des mines et des télécommunications a été confirmé par le Conseil de modernisation des politiques publiques le 30 juin 2010.
 
 <!-- p. 581 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 581 -->
 
 <!-- tableau id=p581-t392 pages=581 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -18820,7 +18259,6 @@ Les moyens alloués par l’Etat aux Ecoles des mines comprennent, outre ces dot
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: 582 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p582-t131 pages=582 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -18864,7 +18302,6 @@ Dans le budget des établissements (donc hors personnels mis à disposition par 
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. Le plafond d’emplois, pour l’ensemble des six écoles des mines, est fixé à 843 pour 2011. Il augmente en 2011 (+ 6 ETP) suite à un transfert de 11 ETP sur deux ans d’allocataires de recherche du MESR vers les écoles des mines. Les crédits correspondants seront directement versés aux établissements par une subvention du programme 150 (Formations supérieures et recherche universitaire).
 
 <!-- p. 583 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 583 -->
 
 #### ENSCI - ECOLE NATIONALE SUPÉRIEURE DE CRÉATION INDUSTRIELLE
 
@@ -18905,7 +18342,6 @@ Créée en 1982, l’Ecole nationale supérieure de création industrielle (ENSC
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (224 Transmission des savoirs et démocratisation de la culture).
 
 <!-- p. 584 -->
-<!-- entete-page: 584 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 #### INSTITUT TÉLÉCOM
 
@@ -18920,12 +18356,10 @@ Créée en 1982, l’Ecole nationale supérieure de création industrielle (ENSC
 \1. Contribuer pleinement à l’essor du campus de Saclay en y développant l’implantation de Télécom ParisTech ; 2. Créer une nouvelle formation dédiée aux STIC dans le domaine de la santé et de l’environnement en partenariat avec l’université à Montpellier et l’école des mines d’Alès ; 3. Créer une activité « développement durable, TIC et amélioration de l’efficacité énergétique » sur le campus de Rennes ; 4. Accroître d’un tiers les promotions de TELECOM Ecole de Management à Evry et renforcer sa reconnaissance internationale, 5. Renforcer le transfert à destination des PME sur le campus d’Evry à partir de 2012. Enfin, l’Institut TELECOM se concentrera  sur six défis scientifiques majeurs dans le domaine des TIC : santé, développement durable, sécurité globale, réseaux du futur, services/contenus, usages/organisations. Ces défis et les besoins croissants des entreprises motivent l’accroissement du volume de diplômés et du potentiel de recherche et d’enseignement, ce qui nécessiterait une augmentation du nombre d’enseignants chercheurs. Formation : En matière de formation, l’Institut TELECOM se positionne comme une fédération d'écoles à taille humaine et complémentaires. Ces écoles forment des élèves ingénieurs dotés à la fois d’une culture scientifique orientée vers l’innovation dans le domaine des STIC et de compétences managériales. Télécom Ecole de management forme des managers capables de gérer des projets impliquant les technologies de l’information et de la communication. Ces écoles proposent également des formations au diplôme national de master et des mastères spécialisés. Pour augmenter la reconnaissance internationale de ses formations, l’Institut TELECOM a ouvert des programmes de «master of science» spécifiquement conçus pour des élèves non francophones, dont la plupart (notamment ceux de Telecom ParisTech) conduisent au diplôme national de master. Avec 37 % de diplômés étrangers, les écoles de l’Institut TELECOM se placent en tête des grandes écoles françaises. Par ailleurs, ces écoles proposent une activité de formation continue qui accueille chaque année plus de 4 000 stagiaires, correspondant à un chiffre d’affaires de 7,4 M€ en 2009. Elles offrent des formations inter et intra entreprises, diplômantes et qualifiantes, des dispositifs d'enseignement à distance et de validation des acquis de l’expérience.
 
 <!-- p. 585 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 585 -->
 
 Recherche et Innovation : Conduisant des activités de recherche fondamentale et appliquée, qui contribuent également à la formation par la recherche, l’Institut TELECOM est un des tout premiers organismes de recherche public dans le domaine des technologies de l’information et de la communication, complémentaire des autres grands organismes publics comme le CNRS, l'INRIA et le CEA. Il se positionne comme un organisme public de recherche unique, doté d'une direction scientifique au niveau du groupe, regroupant les laboratoires de ses écoles. La recherche est structurée en projets regroupés dans cinq programmes couvrant l'ensemble des disciplines, aussi bien les technologies de base, le traitement de l'information, les réseaux, l'informatique, les logiciels, que les aspects économiques, sociaux, juridiques, les stratégies industrielles, les nouveaux services et usages. Les partenariats de recherche de l’Institut TELECOM lui ont permis de tisser des liens étroits avec les autres organismes de recherche (CNRS, INSERM, INRIA, IFREMER) et de nombreuses universités et grandes écoles, françaises et étrangères. L’Institut TELECOM est très impliqué dans les recherches partenariales avec les grandes entreprises et les PME. Depuis mars 2006, avec sa filiale EURECOM, il est labellisé Carnot par le ministère de la recherche en reconnaissance du niveau et de la qualité de sa recherche partenariale. L’Institut participe à 5 pôles de compétitivité de niveau mondial, notamment System@tic (logiciel et systèmes complexes) et Cap Digital (multimédia) en Ile de France et Images & Réseaux en Bretagne. Il est également très impliqué dans le programme cadre de recherche et de développement technologique (PCRD) de l'Union européenne ; le bilan du 6e PCRD est de 40 participations à des projets dans le cadre du volet IST (Information Society Technologies) et de 2 coordinations de réseaux d’excellence : Euro-NG/FGI et BIOSECURE. Depuis décembre 2009, l'Institut Télécom est membre fondateur de l'alliance ALLISTENE, et contribuera ainsi à la définition de la stratégie nationale de la recherche en STIC et des programmes de recherche soutenus par l'État dans ce domaine. Soutien à la création d’entreprise : L’engagement particulièrement fort de l’Institut TELECOM dans la promotion de l'entrepreneuriat a permis de créer 57 entreprises en 2009 et près de 400 depuis la création des incubateurs en 1997. Ses écoles proposent un dispositif complet, comprenant la sensibilisation de tous les étudiants, des cursus spécialisés et le soutien aux projets de création d'entreprise, chaque école disposant de son propre incubateur ; enfin, l’Institut a mis en place un système de bourses à la création d'entreprises pour soutenir les meilleurs projets accueillis dans ses incubateurs. Par ailleurs, l’Institut TELECOM est l’un des investisseurs-fondateurs du fonds T-Source via sa filiale TELECOM Valorisation SAS, aux côtés de la Caisse des dépôts et consignation, d'AXA et de l'INRIA ; il a souscrit également au fonds I-Source 3. Chiffres clés pour 2009 - 1 494 diplômes délivrés en 2009 : 893 diplômes d’ingénieurs ou de managers, 159 doctorats, 70 diplômes nationaux de master, 65 masters of science et 307 mastères spécialisés de la conférence des grandes écoles ; - 5 446 étudiants (année 2009-2010), dont 3721 élèves ingénieurs ou managers et 794 doctorants ; - budget total en recherche 76 M€ (y compris GIE), dont 29 M€ de ressources propres ; 441 publications dans des revues de rang A et 57 brevets déposés ; - activité recherche mobilisant 1 690 personnes (600 enseignants-chercheurs, 800 doctorants et post doc, 290 ingénieurs techniciens et administratifs ; - chiffre d'affaires en formation continue : 5,8 M€ ; - ressources : 150,56 M€ dont 104,72 M€ de subvention de l'Etat et plus de 25 % de ressources propres ; - personnels permanents : 1 024 ETP au 31 décembre 2009 ; 460 CDD (46 sur subvention et 414 sur ressources propres), soit au total 1 483 emplois. L’Institut TELECOM contribue principalement à la réalisation des objectifs n°2 «Optimiser la valorisation de la recherche des organismes de formation supérieure et de recherche » et n° 5 « Développer l’efficience et l’attractivité des formations des écoles » du programme 192, ainsi qu’au sous objectif 3.2 (pérennité à trois ans des entreprises technologiques aidées par les écoles).
 
 <!-- p. 586 -->
-<!-- entete-page: 586 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 #### Elaboration d’une stratégie d’ensemble et regroupement des Ecoles des Mines et l’Institut Télécom
 
@@ -18964,7 +18398,6 @@ A compter de 2011, les crédits destinés aux bourses sociales allouées aux él
 <!-- /tableau -->
 
 <!-- p. 587 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 587 -->
 
 <!-- tableau id=p587-t144 pages=587 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -19014,7 +18447,6 @@ A partir de 2010 les dépenses relatives aux bourses sociales allouées aux él�
 - Il augmente en 2011 (+ 5 ETP) suite à un transfert de 11 ETP sur deux ans d’allocataires de recherche du MESR vers l’Institut Télécom. Les crédits correspondant seront directement versés à l’Institut Télécom par une subvention du programme 150 (Formations supérieures et recherche universitaire).
 
 <!-- p. 588 -->
-<!-- entete-page: 588 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 #### OSEO INNOVATION
 
@@ -19025,7 +18457,6 @@ Dans le cadre de la politique volontariste du gouvernement en faveur de l'innova
 - L’émergence d’entreprises de taille européenne ou mondiale est une priorité du Gouvernement et les entreprises de taille intermédiaire sont aujourd’hui au centre des politiques publiques en faveur de la R&D industrielle. Avec l’intégration de l’Agence pour l’innovation industrielle (AII) au sein d’OSEO innovation le 1er janvier 2008 et la création du programme Innovation stratégique industrielle (ISI), l’activité a été recentrée sur les projets collaboratifs présentant une innovation de rupture, portés par des entreprises de moins de 5 000 personnes (PME et ETI). En apportant des aides de 3 à 10 M€ par projet, ce programme vise à soutenir le développement des entreprises leur permettant ainsi de développer des capacités d’innovation suffisantes pour devenir visibles à l’international. Suite à la décision du comité de modernisation des politiques publiques du 12 décembre 2007, OSEO s’est également vu confier en 2010 la gestion des appels à projets de recherche et développement du fonds unique interministériel (FUI), qui finance des projets labellisés par les pôles de compétitivité et sélectionnés par l’Etat. Par ailleurs, un projet de fusion des entités juridiques du groupe OSEO (OSEO innovation, OSEO financement, OSEO garantie et OSEO Bretagne) est actuellement en cours de discussion au Parlement, la fusion effective devant intervenir début 2011. Le développement des missions d’OSEO en matière d’innovation doit permettre à l’opérateur de renforcer son expertise et de s’organiser pour appuyer le développement de l’innovation dans les entreprises. OSEO Innovation interviendra en outre au nom de l’État en tant qu’opérateur de l’action « projets de R&D structurant des pôles de compétitivité » dans le cadre du programme d’investissements d’avenir. Action du programme : OSEO innovation est rattaché à l’action n°2 : « Soutien et diffusion de l'innovation technologique » du présent programme. Chiffres Clés : Il est prévu d’attribuer en 2011 à OSEO Innovation à partir du présent programme une dotation de fonctionnement de 50,4 M€ et une dotation d’intervention de 285,0 M€ . Cette dernière dotation, en forte hausse par rapport à 2010, tient compte de l’épuisement des reliquats de la dotation initiale de l’AII, qui avaient été mobilisés entre 2008 et 2010. Le montant des aides effectivement accordées par OSEO sur la base de cette dotation d’intervention sera, comme chaque année, supérieur à son montant, compte tenu du fait que les avances remboursables octroyées permettent un effet de levier, la dotation de l’État couvrant uniquement les pertes liées aux avances qui ne seront pas remboursées par les entreprises (taux historique constaté de 45 % pour AI, fixé à 85 % pour ISI). Programme AI : Les ressources seront principalement utilisées suivant les axes prioritaires cités ci-dessus. Pour ce faire, l’opérateur dispose d’une large palette de produits : aide pour le développement de l’innovation, au transfert de technologie, à la création d’entreprises innovantes, au partenariat technologique, aux jeunes pour l’innovation, aide « prestation technologique réseau (PTR) ». En synergie avec les autres composantes du groupe OSEO (OSEO financement, OSEO garantie), l’opérateur propose également : le prêt participatif d’amorçage, le contrat de développement innovation, le fonds de garantie innovation, la mobilisation du « crédit impôt recherche », ainsi que la qualification « entreprise innovante » au titre des fonds communs de placement dans l'innovation (FCPI). En 2009, OSEO innovation a accordé des aides à 3 778 projets pour un total de 410,6 M€. Pour leur plus grande part, ces aides ont été accordées grâce à une dotation de l’Etat, la part complémentaire provenant d’autres partenaires (régions, fonds européens…). Programme ISI : Les principales orientations du programme « innovation stratégique industrielle » sont les suivantes :
 
 <!-- p. 589 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 589 -->
 
 - les aides attribuées par projet sont comprises dans une gamme allant de 3 à 10 M€ ;
 
@@ -19038,7 +18469,6 @@ Dans le cadre de la politique volontariste du gouvernement en faveur de l'innova
 Depuis juillet 2005, OSEO innovation (ex-ANVAR), société anonyme soumise au contrôle de l’État (contrôle général économique et financier), filiale de l’établissement public OSEO, est placée sous la tutelle des ministres chargés de l'économie, de la recherche, de l’industrie et du budget. Le chef du service de la compétitivité et du développement des
 
 <!-- p. 590 -->
-<!-- entete-page: 590 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 PME de la direction générale de la Compétitivité, de l’Industrie et des Services en est le commissaire du gouvernement. Les orientations et objectifs d’OSEO sont inscrits dans son contrat de performance 2009-2012 signé avec l’Etat, comme précisé ci-après, Principaux objectifs et indicateurs L’opérateur OSEO innovation contribue à la performance du programme en participant à la réalisation de deux objectifs du projet annuel de performance : 1) « Contribuer au développement des entreprises technologiquement innovantes » via l’indicateur « Ecart du taux de croissance à 3 ans du CA des entreprises aidées par OSEO innovation rapporté à celui des entreprises similaires ». 2) « Développer l’efficience dans la gestion des aides à l’innovation » via l’indicateur « Taux de remboursement en année n des aides à l'innovation engagées en année n-10 ».
 
@@ -19085,7 +18515,6 @@ PME de la direction générale de la Compétitivité, de l’Industrie et des Se
 <!-- /tableau -->
 
 <!-- p. 591 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 591 -->
 
 L’insuffisance d’autofinancement correspond à la somme du résultat de l’année et des différentes provisions, dont on retranche les amortissements de l’année, et en particulier les interventions. La ligne « investissements » correspond en très grande majorité aux aides décaissées. Le montant des ressources d’État correspond principalement aux ressources d’intervention versées à OSEO innovation, soit directement par l’État, soit par prélèvement sur des ressources disponibles dans l’EPIC OSEO. La ligne « autres subv. d’investissement et dotations » correspond aux dotations partenaires. Les « autres ressources » correspondent aux remboursements d’avances remboursables et à la prise en compte de non valeurs, constats d’échecs et d’abandons de créances.
 
@@ -19126,7 +18555,6 @@ Le montant d’intervention, qui correspond à la part de financement Etat desti
 (1) Sur la base des conventions d’attribution signées à la date du document ou de la loi de finances du 9 mars 2010 lorsque les conventions ne sont pas encore signées. Les montants affichés ci-dessus sont établis sur la base des conventions d’attribution signées mais pas encore publiées à ce jour au Journal officiel.
 
 <!-- p. 592 -->
-<!-- entete-page: 592 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 #### SUPELEC - ECOLE SUPÉRIEURE D’ÉLECTRICITÉ
 
@@ -19161,7 +18589,6 @@ Supélec est membre fondateur de deux réseaux thématiques de recherche avancé
 Supélec participe aussi au Pôle de recherche et d’enseignement supérieur (PRES) Université européenne de Bretagne et au pôle de compétitivité Images et Réseaux.
 
 <!-- p. 593 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 593 -->
 
 L’institut Carnot C3S : Supélec et l’Ecole Centrale de Paris se sont regroupées au sein du consortium C3S (Centrale-Supélec Science des Systèmes), auquel est associé le CNRS sous forme d’un GIS. Cet ensemble, qui couvre les domaines de technologies de l’information et de la communication, de l’énergie et des procédés a reçu en 2007 le label Carnot attribué par le Ministère de l’enseignement supérieur et de la recherche. Chiffres clés pour 2009 :
 
@@ -19209,7 +18636,6 @@ Recherche (essentiellement comme double diplôme à des élèves ingénieurs, ai
 <!-- /tableau -->
 
 <!-- p. 594 -->
-<!-- entete-page: 594 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p594-t131 pages=594 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -19251,7 +18677,6 @@ Dans le budget 2010 révisé en juin, la subvention de l’Etat  a été ajusté
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. Les effectifs sont donnés à titre indicatif, SUPELEC relevant du programme 150 (programme chef de file).
 
 <!-- p. 595 -->
-<!-- entete-page: PLF 2011 Recherche et enseignement supérieur en matière économique et industrielle ANALYSE DES COÛTS Programme n° 192 595 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -19335,7 +18760,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 <!-- /tableau -->
 
 <!-- p. 596 -->
-<!-- entete-page: 596 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 ANALYSE DES COÛTS PLF 2011 -->
 
 <!-- tableau id=p596-t126 pages=596 -->
 |  |  |
@@ -19371,7 +18795,6 @@ A ce stade il apparaît délicat de tirer les enseignements de l’évolution du
 # PROGRAMME 191
 
 <!-- p. 599 -->
-<!-- entete-page: PLF 2011 Recherche duale (civile et militaire) Programme n° 191 599 -->
 
 #### PROGRAMME 191
 
@@ -19390,7 +18813,6 @@ A ce stade il apparaît délicat de tirer les enseignements de l’évolution du
 <!-- /sommaire -->
 
 <!-- p. 600 -->
-<!-- entete-page: 600 Recherche duale (civile et militaire) Programme n° 191 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -19417,7 +18839,6 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 #### INDICATEUR 2.1 Pourcentage de montant total des projets dont bénéficient les PME-PMI
 
 <!-- p. 601 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 191 Recherche duale (civile et militaire) 601 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -19448,7 +18869,6 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 <!-- /tableau -->
 
 <!-- p. 602 -->
-<!-- entete-page: 602 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -19477,7 +18897,6 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 <!-- /tableau -->
 
 <!-- p. 603 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 191 Recherche duale (civile et militaire) 603 -->
 
 <!-- tableau id=p603-t237 pages=603 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -19490,7 +18909,6 @@ Le programme 191 « Recherche duale (civile et militaire) » s’inscrit dans la
 <!-- /tableau -->
 
 <!-- p. 604 -->
-<!-- entete-page: 604 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -19517,7 +18935,6 @@ Action n°03 (82,50%)
 Action n°04 (9,35%)
 
 <!-- p. 605 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 191 Recherche duale (civile et militaire) 605 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -19552,7 +18969,6 @@ Les activités fléchées NRBC de ce programme constitue la contribution du mini
 La pertinence, au vu des intérêts de la Défense, de l’affectation du financement dual sur les thématiques scientifiques est examinée régulièrement par le comité de coordination de l’accord cadre de collaboration CEA-DGA. Cet accord cadre traduit l’objectif du CEA et de la DGA de structurer leurs échanges, d’étudier des orientations communes de travail sur le long terme tant au plan national qu’international et de mener en synergie des actions identifiées. Le comité de coordination de cet accord se réunit au moins une fois par an. Par ailleurs, un séminaire thématique annuel de recherche duale permet la présentation par le CEA des travaux effectués dans l’année, d’une part, et l’orientation par la DGA des travaux futurs, d’autre part. Ces orientations DGA (fléchage thématique) sont ensuite diffusées au CEA et validées par le comité de coordination de l’accord-cadre. Lors de ces journées, les orientations données par la DGA, en particulier celles découlant du document de politique et d’objectifs scientifiques de la DGA, visent à resserrer l’éventail des thèmes étudiés et à renforcer ainsi la visibilité des actions duales conduites. La dernière journée DGA-CEA a eu lieu le 16 septembre 2010 au CEA à Saclay.
 
 <!-- p. 606 -->
-<!-- entete-page: 606 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### Activité CNES
 
@@ -19567,7 +18983,6 @@ ACTION n° 03 : Recherche duale dans le domaine aérospatial
 ACTION n° 04 : Autres recherches et développements technologiques duaux
 
 <!-- p. 607 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 191 Recherche duale (civile et militaire) 607 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -19588,7 +19003,6 @@ L’action regroupe les efforts de recherche duale (conduite dans un domaine civ
 - l’ingénierie et l’optimisation des systèmes complexes, - les réseaux de télécommunications et leur sécurité, - le génie logiciel, les méthodes de développement et de vérification de grands logiciels, - l’informatique, incluant celle embarquée ou en temps réel, - la robotique et la microrobotique, - l’interaction homme-machine (aspect humain), la modélisation du dialogue homme-machine et la modélisation du comportement d’opérateurs. Cette liste est non exhaustive et pourra évoluer dans le temps, en particulier, par la prise en compte de préoccupations en matière de sécurité. Ces recherches sont menées par le CEA en partenariat avec le SGDSN pour la prise en compte de sujets liés à la sécurité, avec d’autres établissements de recherche (CNRS, INRIA), les laboratoires universitaires et des PME-PMI.
 
 <!-- p. 608 -->
-<!-- entete-page: 608 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### ACTION n° 03 Recherche duale dans le domaine aérospatial
 
@@ -19605,7 +19019,6 @@ L’action regroupe les efforts de recherche duale (conduite dans un domaine civ
 - les micro- et nanotechnologies, - les matériaux et les procédés, - les technologies de l’énergie, - la connaissance de l’environnement, - l’optique et la physique, - l’environnement et le développement durable. Cette liste est non exhaustive et pourra évoluer dans le temps, en particulier, par la prise en compte de préoccupations en matière de sécurité.
 
 <!-- p. 609 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 191 Recherche duale (civile et militaire) 609 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -19640,14 +19053,12 @@ Les valeurs cibles sont fixées en cohérence avec les cibles générales de la 
 <!-- /tableau -->
 
 <!-- p. 610 -->
-<!-- entete-page: 610 Recherche duale (civile et militaire) Programme n° 191 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Précisions méthodologiques
 
 Montant annuel des travaux contractualisés par le CEA, le CNES avec des PME-PMI, rapporté au montant total de la subvention. La nouvelle définition des PME-PMI est celle retenue dans l’ordonnance du code des marchés publics n°2004-559 du 17 juin 2004. L’état des relations contractuelles entre les grands maîtres d’œuvre industriels et les opérateurs ne permet pas à ces derniers de tracer les sous-traitances aux PME de rang supérieur à 1. Il a donc été décidé de limiter le périmètre de calcul de cet indicateur aux PME parfaitement identifiables en tant que titulaire, co-traitante ou sous-traitante à paiement direct, la cible indiquée résulte de ce nouveau périmètre. Source des données : Les organismes bénéficiaires (CNES, CEA).
 
 <!-- p. 611 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 611 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -19689,7 +19100,6 @@ Total
 196,87 (1) Recherche et développements technologiques duaux recouvrent les domaines : micro et nanotechnologies, matériaux et procédés, énergie, environnement et développement durable, optique, physique, etc.
 
 <!-- p. 612 -->
-<!-- entete-page: 612 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
@@ -19706,7 +19116,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 <!-- /tableau -->
 
 <!-- p. 613 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 613 -->
 
 <!-- tableau id=p613-t173 pages=613 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -19742,7 +19151,6 @@ Les échéanciers de paiement ci-dessous (ventilés ensuite à l’action) assoc
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 614 -->
-<!-- entete-page: 614 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -19789,7 +19197,6 @@ Cette action finance le commissariat à l’énergie atomique et aux énergies a
 <!-- /tableau -->
 
 <!-- p. 615 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 615 -->
 
 #### Commentaires
 
@@ -19817,7 +19224,6 @@ En 2011, l’accent sera mis sur la métagénomique, les approches post-génomiq
 <!-- /tableau -->
 
 <!-- p. 616 -->
-<!-- entete-page: 616 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p616-t151 pages=616 -->
 - **Titre** : ACTION n° 02 : Recherche duale en sciences et techniques de l’information et de la communication
@@ -19860,7 +19266,6 @@ La subvention pour charges de service public versée au CEA dans le cadre de cet
 Les axes majeurs d’approfondissement devraient concerner les réseaux de capteurs, la radio logicielle, l’analyse de textes, la gestion des hauts flux de données, la fusion de données, le calcul embarqué, les outils et logiciels pour la sécurité des systèmes d’information ou des systèmes embarqués (génération automatique de tests, analyse de codes, etc.).
 
 <!-- p. 617 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 617 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -19905,7 +19310,6 @@ Les axes majeurs d’approfondissement devraient concerner les réseaux de capte
 <!-- /tableau -->
 
 <!-- p. 618 -->
-<!-- entete-page: 618 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 OPERATION STRATEGIQUE : RECHERCHE DUALE
 
@@ -19937,7 +19341,6 @@ Les projets individualisés prévus en 2011 sont les suivants :
 - ALTIKA : ce satellite est destiné à fournir des données d’océanographie altimétrique, susceptibles d’utilisation dans des modèles océaniques, en surface et sous-marins. Ces données intéressent civils et militaires pour la validation et la calibration de leurs modèles. Le projet fait l’objet d’une coopération avec l’agence spatiale indienne
 
 <!-- p. 619 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 619 -->
 
 (ISRO). Si, au niveau français, le développement de la charge utile altimétrique (responsabilité CNES) se poursuit comme prévu, la définition de la plateforme, du ressort de l’ISRO, a pris du retard, qui entraîne le report du lancement à 2011.
 
@@ -19971,7 +19374,6 @@ ELISA. Des coopérations européennes sont recherchées. Le programme est en pha
 <!-- /tableau -->
 
 <!-- p. 620 -->
-<!-- entete-page: 620 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p620-t151 pages=620 -->
 - **Titre** : ACTION n° 04 : Autres recherches et développements technologiques duaux
@@ -20014,7 +19416,6 @@ La subvention pour charges de service public versée au CEA dans le cadre de cet
 En 2011, plusieurs grandes thématiques seront abordées. Le premier thème concerne l’assemblage et la mise en œuvre de matériaux avancés, avec les matériaux et multimatériaux pour environnement sévère, les nanomatériaux pour leurs propriétés mécaniques et fonctionnelles (électriques, thermoélectriques, optiques), les matériaux pour le génie énergétique, les aspects durabilité et durée de vie ainsi que l’autocicatrisation ; enfin, l’élaboration et les propriétés spécifiques des nanoparticules, ainsi que les aspects de sécurité liés à leur utilisation. Le deuxième grand thème concerne les nouvelles sources d’énergie et les énergies embarquées, à savoir les micro-sources d’énergie (micro-batteries, technologies de récupération d’énergie : photovoltaïque, thermoélectricité), les batteries au lithium, le stockage d’hydrogène sous pression pour des applications pile à combustibles, et enfin la gestion intelligente de l’énergie.
 
 <!-- p. 621 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 191 Recherche duale (civile et militaire) 621 -->
 
 Le troisième thème s’intéresse aux capteurs de détection, qu’il s’agisse de capteurs MEMS (micro electrical  mecanical system) pour des applications de communication radiofréquence, le guidage et la navigation, l’analyse de substances chimiques, comme source d’énergie ou comme capteurs de grandeurs physiques en environnement sévères, ou de capteurs pour l’imagerie, notamment l’infrarouge non refroidie ou dans le domaine térahertz et de manière générale l’imagerie « pénétrante ». Le quatrième thème concerne les techniques laser innovantes et notamment les lasers haute puissance et les mesures innovantes par laser pour la détection de substances chimiques ou dangereuses. Enfin, des travaux devraient être menés sur la simulation multiéchelle et multiphysique de systèmes (écoulements, thermohydraulique, transfert thermique et radiatifs). Pour le volet NRBC, l’effort portera tout particulièrement sur les méthodes physiques de détection biologique, la détection d’explosifs avec des temps de réponses courts (protection des sites, contrôle des bagages et colis) et la détection à distance (3 à 5 m) d'un large spectre de contaminations chimiques pour pré-identification en quelques secondes. COÛTS SYNTHÉTIQUES
 
@@ -20040,7 +19441,6 @@ Le troisième thème s’intéresse aux capteurs de détection, qu’il s’agis
 <!-- /tableau -->
 
 <!-- p. 622 -->
-<!-- entete-page: 622 Recherche duale (civile et militaire) Programme n° 191 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -20072,7 +19472,6 @@ Le troisième thème s’intéresse aux capteurs de détection, qu’il s’agis
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (4)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. du tableau des emplois voté par le conseil d’administration. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
 <!-- p. 623 -->
-<!-- entete-page: PLF 2011 Recherche duale (civile et militaire) OPÉRATEURS Programme n° 191 623 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -20120,7 +19519,6 @@ La tutelle du CEA est assurée par le ministère de l'enseignement supérieur et
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (172 Recherches scientifiques et technologiques pluridisciplinaires).
 
 <!-- p. 624 -->
-<!-- entete-page: 624 Recherche duale (civile et militaire) Programme n° 191 OPÉRATEURS PLF 2011 -->
 
 #### CNES - CENTRE NATIONAL D’ÉTUDES SPATIALES
 
@@ -20148,7 +19546,6 @@ La tutelle du CNES est assurée par le ministère de l'enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 625 -->
-<!-- entete-page: PLF 2011 Recherche duale (civile et militaire) OPÉRATEURS Programme n° 191 625 -->
 
 <!-- tableau id=p625-t137 pages=625 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -20163,7 +19560,6 @@ La tutelle du CNES est assurée par le ministère de l'enseignement supérieur e
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (193 Recherche spatiale).
 
 <!-- p. 626 -->
-<!-- entete-page: 626 Recherche duale (civile et militaire) Programme n° 191 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -20230,7 +19626,6 @@ RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES
 <!-- /tableau -->
 
 <!-- p. 627 -->
-<!-- entete-page: PLF 2011 ANALYSE DES COÛTS Programme n° 191 Recherche duale (civile et militaire) 627 -->
 
 <!-- tableau id=p627-t138 pages=627 -->
 |  |  |
@@ -20255,7 +19650,6 @@ L’écart entre la LFI 2010 et le PLF 2011 après ventilation est de moins 115 
 # PROGRAMME 186
 
 <!-- p. 629 -->
-<!-- entete-page: PLF 2011 Recherche culturelle et culture scientifique Programme n° 186 629 -->
 
 #### PROGRAMME 186
 
@@ -20274,7 +19668,6 @@ L’écart entre la LFI 2010 et le PLF 2011 après ventilation est de moins 115 
 <!-- /sommaire -->
 
 <!-- p. 630 -->
-<!-- entete-page: 630 Recherche culturelle et culture scientifique Programme n° 186 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -20301,7 +19694,6 @@ archéologie, histoire de l’art, histoire, ethnologie, musicologie, architectu
 - à contribuer à l’élaboration des politiques culturelles par des recherches en sciences sociales et grâce à la mise en place d’outils d’aide à la décision. Le ministère poursuit l’intégration de ses travaux de recherche aux programmes européens et internationaux, l’amélioration des modes de suivi et d’évaluation des résultats, et l'intégration de la recherche dans les établissements d'enseignement supérieur sous sa tutelle ou sous son contrôle pédagogique (architecture, arts plastiques...), en lien avec l’organisation des cycles Licence/Master/Doctorat. Le ministère vise également au développement de l’interdisciplinarité entre le domaine des sciences de l’homme et de la société et la physique, la chimie, les sciences des matériaux, les sciences de l’environnement, ou encore les sciences et technologies de l'information et de la communication. Ce développement est indispensable à la progression des connaissances et à leur mise en réseau. Cette action nécessite une coordination et une mise en cohérence transversale forte tant dans les services centraux que dans les services déconcentrés et les établissements publics en relation avec les instances nationales de la recherche publique. Elle repose sur le partenariat avec les grands acteurs de la recherche publique et de l’enseignement supérieur. L’accord-cadre avec le CNRS, qui couvre les années 2008-2012, et fait l’objet d’un avenant annuel, est au cœur du dispositif permanent d’expertise, de connaissance et de formation par la recherche. Des programmes de recherche ministériels et des conventions pluriannuelles favorisent la structuration des partenariats autour de problématiques communes concernant les champs de compétence du ministère. Dans ce cadre, le ministère de la culture et de la communication s'est également fixé pour objectif le renforcement de la participation de ses équipes de recherche aux programmes de l'Agence nationale de la recherche (ANR) et travaille en collaboration avec l'ANR et avec l'Agence d’évaluation de la recherche et de l’enseignement supérieur (AERES) depuis leur création pour l'intégration de la recherche culturelle dans les dispositifs nationaux de soutien et d'évaluation. Ces politiques sont portées par l’action N°01 du programme, qui s’oriente également vers les recherches transversales. Elle permet de construire et de soutenir des pôles d'excellence scientifique en lien étroit avec des unités mixtes de recherche (UMR) et des réseaux de partenaires tant français qu’européen. Les objectifs de performance prioritaires retenus par le ministère de la culture et de la communication sont les suivants:
 
 <!-- p. 631 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 186 Recherche culturelle et culture scientifique 631 -->
 
 - promouvoir auprès du public le plus large la recherche culturelle et la culture scientifique et technique ;
 
@@ -20320,7 +19712,6 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 #### INDICATEUR 2.1 Part des ressources propres d’Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 632 -->
-<!-- entete-page: 632 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -20347,7 +19738,6 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- /tableau -->
 
 <!-- p. 633 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 186 Recherche culturelle et culture scientifique 633 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -20376,7 +19766,6 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- /tableau -->
 
 <!-- p. 634 -->
-<!-- entete-page: 634 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p634-t237 pages=634 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -20398,7 +19787,6 @@ OBJECTIF 2 Renforcer l’autonomie financière des établissements publics diffu
 <!-- /tableau -->
 
 <!-- p. 635 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 186 Recherche culturelle et culture scientifique 635 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -20419,7 +19807,6 @@ Action n°01 (7,66%)
 Action n°03 (92,34%)
 
 <!-- p. 636 -->
-<!-- entete-page: 636 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -20438,7 +19825,6 @@ ACTION n° 01 : Recherche culturelle
 ACTION n° 03 : Culture scientifique et technique
 
 <!-- p. 637 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 186 Recherche culturelle et culture scientifique 637 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -20451,7 +19837,6 @@ L’action de recherche dans le champ culturel se décompose en trois sous-actio
 - la recherche en faveur des patrimoines - la recherche en faveur de la création artistique - et les recherches pluridisciplinaires Les crédits correspondants, auparavant répartis entre trois actions, sont regroupés à compter de 2011 au sein de cette action par souci de cohérence et de lisibilité. La recherche en faveur des patrimoines comprend des recherches sur le patrimoine archéologique, le patrimoine ethnologique, le patrimoine immobilier et mobilier, le patrimoine muséographique, le patrimoine archivistique, écrit et oral, ainsi que des recherches en conservation et restauration. Elle touche également le domaine des outils de la recherche et les systèmes d’information. La recherche scientifique constitue le fondement indispensable à toute politique des patrimoines. Elle permet de faire progresser les connaissances et les méthodes, d’organiser les données descriptives en garantissant la qualité et l’homogénéité sur le territoire, de disposer de moyens techniques performants de datation, d’analyse et d’évaluation des procédés de conservation et de restauration, d’élaborer des instruments de recherche pour les fonds et les collections, de moderniser les outils de stockage, traitement, recherche et diffusion des ressources numérisées, d’éclairer les décisions en étudiant les besoins et usages des utilisateurs. Les recherches concernées par cette action s’effectuent dans des services centraux et des services à compétence nationale du ministère de la culture et de la communication (laboratoire de recherche des monuments historiques, centre de recherche et de restauration des musées de France, département des recherches archéologiques subaquatiques et sous-marines), dans des établissements publics sous tutelle ou co-tutelle (Institut national d’histoire de l’art, Institut national de recherches archéologiques préventives), dans des groupements d’intérêt public (Centre interrégional de conservation et de restauration du patrimoine à Marseille, Arc Nucléart à Grenoble), dans des unités de recherche associant des universités et de grands organismes (CNRS, CEA), dans des services patrimoniaux dépendant de collectivités territoriales. Elles associent des partenaires privés à but non lucratif et peuvent faire appel à des restaurateurs ou à des sociétés prestataires. Elles s’effectuent également dans le cadre de projets européens, soutenus grâce aux financements mis en place par la commission européenne (programme-cadre européen de recherche et développement - PCRD), et au sein desquels les institutions françaises de recherche sur le patrimoine sont bien représentées. La recherche en faveur de la création s’applique aux processus, à la pédagogie, à l’expérimentation de nouveaux outils dans les domaines de la création artistique, de l’art, de l’architecture et de l’urbanisme. Elle vise à nourrir les processus de la création artistique et les méthodes d’enseignement, et s'appuie sur les relations avec les organismes de recherche (universités, CNRS, etc) qui se développent dans le cadre de la réforme LMD. Les recherches menées portent sur l’impact des œuvres dans la transformation du cadre de vie, sur les modes d'apprentissage et d'appropriation de l’art actuel, sur le renouvellement des outils techniques offerts aux créateurs et sur le rôle des artistes dans la société. Dans le domaine du spectacle vivant, les arts de la scène suscitent à la fois des approches transversales (histoire générale des spectacles, réception critique, étude des cadres de production, etc.) et des méthodes spécifiques, comme par exemple pour la danse ou la musique. Le développement de nouveaux outils technologiques favorise le développement de nouvelles formes d'écriture, de production et de diffusion (évolution de l'espace scénique avec l'introduction du virtuel et du numérique, formes pluridisciplinaires, etc). Dans le domaine de la recherche musicale, l'adaptation des modèles et prototypes issus de la recherche sous la forme d'outils et d'environnements logiciels joue un rôle important dans l'évolution des processus de création et des pratiques musicales (cf. par exemple les recherches menées à l'IRCAM, Institut de recherche et de coordination acoustique / musique). Dans le domaine des arts plastiques, la recherche permet de construire un corpus de connaissances sur le secteur de l’art contemporain, qui éclaire la formation, la diffusion et l’expertise. Elle associe les écoles supérieures d’art à d’autres établissements d’enseignement supérieur et de recherche, au niveau national et international, notamment par le soutien, après expertise, de projets de recherche annuels. La recherche architecturale, urbaine et paysagère se caractérise par un développement significatif des coopérations avec les autres composantes de la recherche publique liée à l'aménagement de l'espace. Dans les écoles nationales supérieures d'architecture, les unités de recherche habilitées et soutenues sont mobilisées dans les secteurs disciplinaires des sciences de l'homme et de la société, des sciences pour l'ingénieur et des sciences et techniques de l'information et de la communication. L'objectif de ces unités de recherche est de se renforcer structurellement, de promouvoir leurs relations avec le tissu universitaire et, dans le cadre de la réforme LMD, d'intensifier leurs productions doctorales. Cette action regroupe également les recherches transversales interdisciplinaires dans les domaines de compétence du ministère ainsi que des opérations de valorisation des résultats, en particulier dans le champ des sciences sociales appliquées à la culture et aux industries culturelles, des technologies de l'information et de la communication et de la conservation du patrimoine. Ces recherches sont menées principalement dans le domaine des sciences humaines et sociales, mais se caractérisent également par leur caractère pluridisciplinaires et font appel aux sciences « exactes » et aux sciences de l’information et de la communication. Elles sont fréquemment effectuées en relation avec d’autres ministères et toujours en étroite collaboration avec la communauté scientifique nationale, universités et grands organismes de recherche : Centre National de la Recherche Scientifique (CNRS), Commissariat à l’Énergie Atomique (CEA), Muséum National d’Histoire Naturelle (MNHN), Institut national des études démographiques (INED) notamment. La structuration de réseaux de partenaires s’appuie également sur la participation à des projets interministériels et à des programmes nationaux (ANR) et des réseaux européens (comme les era-net) soutenus par la Commission européenne (programme cadre de recherche et développement - PCRD). Ces recherches participent à la construction et au soutien de pôles d'excellence répartis sur le territoire national ainsi qu’à la mobilisation d'expertises nationales et internationales. La capacité du ministère à les pérenniser au sein d’unités mixtes de recherche (UMR) apparaît notamment dans l’accord cadre CNRS/MCC 2008-2012. Les recherches menées dans le cadre de cette action transversale contribuent fortement à la formation des politiques publiques et à l’aide à la décision. C’est le cas en particulier dans les domaines de l’économie, de la sociologie, des statistiques et des dimensions territoriales de la culture. Dans ces domaines, elles participent à l’amélioration des connaissances socio-économiques statistiques et territoriales des phénomènes culturels. Les recherches transversales permettent aussi de dégager et d’explorer des questions relatives aux nouvelles pratiques culturelles, aux industries culturelles, aux besoins en statistiques, ou de mettre en place des méthodes adaptées : pratiques culturelles des enfants, usages numériques, etc. Des institutions nationales (INSEE), européennes (EUROSTAT) et internationales (UNESCO, OEI, OCDE) contribuent aussi à l’avancée des connaissances. Il en est de même dans le champ de l’anthropologie sociale qui porte aussi sur les politiques publiques culturelles et leur relation avec la cohésion sociale et le dialogue interculturel, dans un contexte de mondialisation et d’évolution sociétale. Ces recherches transversales visent également à éclairer au plus près les collectivités publiques en articulant la dimension nationale de la recherche et la proximité des questions de politiques publiques décentralisées. ACTION n° 03 Culture scientifique et technique
 
 <!-- p. 638 -->
-<!-- entete-page: 638 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 92,3 %
 
@@ -20460,7 +19845,6 @@ Universcience, le nouvel établissement public issu de la fusion du Palais de la
 - favoriser le rapprochement entre la recherche, les sciences et la société ; offrir à tous les publics les outils de compréhension des enjeux de la recherche scientifique et de l’innovation dans la société et des débats qui y sont liés ; contribuer à accroître la place de la recherche et de l’innovation dans les médias ; apporter son expertise aux scientifiques et aux chercheurs dans leur activité de diffusion de la recherche en direction du public - assurer la conception, la production et la diffusion de contenus muséologiques in situ et en ligne, la production d'expositions, la mise en œuvre d’actions éducatives, la conception et la réalisation de médiations et d’animations scientifiques et techniques, la présentation d’expériences et de simulations scientifiques, les rencontres du public avec les acteurs de la recherche et de l’industrie, l’organisation de conférences et de débats, la présentation de l’actualité scientifique et technique, l’accueil de manifestations scientifiques, industrielles et culturelles, l’information sur les métiers et les filières, la mise à disposition de ressources documentaires et de services sous toutes formes et tous supports, la participation à des activités de recherche et de formation et en particulier la contribution à l’enseignement des sciences à l’école ;
 
 <!-- p. 639 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 186 Recherche culturelle et culture scientifique 639 -->
 
 - mettre en valeur les démarches de la science, stimuler la curiosité et l’initiation des élèves et des jeunes publics à la démarche d’expérimentation scientifique et contribuer à susciter de nouvelles vocations pour les métiers scientifiques et techniques ; développer, dans ce cadre, des innovations pédagogiques et contribuer à la formation des enseignants et des formateurs ;
 
@@ -20469,7 +19853,6 @@ Universcience, le nouvel établissement public issu de la fusion du Palais de la
 - concourir à la recherche scientifique et en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, des rapports entre science et société et entre science et art. Ces choix de programmation sont élaborés en concertation avec des équipes d’experts et éclairés par un conseil scientifique de haut niveau. La diversité des sujets abordés et des approches proposées permettra de toucher un public varié et renouvelé, dont la satisfaction et les attentes seront suivies et étudiées par un observatoire des publics.
 
 <!-- p. 640 -->
-<!-- entete-page: 640 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -20478,7 +19861,6 @@ Universcience, le nouvel établissement public issu de la fusion du Palais de la
 Au 1er janvier 2010, les opérateurs de la culture scientifique et technique, Cité des Sciences et de l'industrie (CSI) et Palais de la découverte ont été fusionnés en un établissement public unique : Universcience. Les indicateurs de performance présentés ont été modifiés en ce sens. La performance de la politique de diffusion de la culture scientifique et technique peut se mesurer à la fois, au plan quantitatif, par le public touché sur tout le territoire, et au plan qualitatif par l’intérêt et le degré de satisfaction suscité par les actions de diffusion de la culture scientifique et technique. Il est à cet égard pertinent de mesurer tant la fréquentation des sites Internet  que la fréquentation physique des lieux. Le niveau de satisfaction des publics est également un indicateur pertinent de l’intérêt suscité par les activités qui sont offertes et de la qualité des réponses apportées aux attentes des citoyens sur ces questions. La fréquentation physique ou virtuelle (connexions aux sites) est satisfaisante et dépend fortement de la programmation des opérateurs. La fréquentation physique de la Cité des sciences en 2009 est supérieure par rapport à l'année 2008 (+16 000 entrées) et à l'année 2007 (+27 000 entrées). Concernant la fréquentation payante (1 705 000 visiteurs payants), l'année 2009 s'inscrit parmi les meilleures années de fréquentation de la Cité depuis son ouverture. Ces résultats sont en grande partie dus au succès de la nouvelle Cité des enfants 5/12 ans, qui a ouvert ses portes le 31 mars 2009. La fréquentation physique du Palais de la découverte a connu une légère baisse en 2009 (moins de 5% de diminution). Il est également à noter que la part du jeune public au Palais de la découverte constitue plus de la moitié des visiteurs. Au total des 2 établissements, désormais fusionnés, la fréquentation physique est stable entre 2008 et 2009. Les cibles pourront être modifiées en fonction du projet culturel d'Universcience en cours de définition, la fréquentation virtuelle, par exemple, risquant d’être impactée par la refonte du site Internet. En ce qui concerne la visite virtuelle, le niveau de fréquentation de la Cité des sciences et de l’industrie est en légère diminution (5% environ) essentiellement du fait de la non prise en compte dans les indicateurs des chiffres de fréquentation générés par les réseaux sociaux et les sites de visibilité (250 000 vidéos vues en 2009 uniquement pour la "chaîne" Dailymotion de la Cité) mais aussi du fait de l’essoufflement global de l’ancien site, en cours de refonte suite à la fusion de la Cité et du Palais. Il est par ailleurs important de remarquer, dans les études menées, une ouverture moyenne de 10 pages, ce qui démontre que la richesse du site répond bien aux attentes. Les résultats obtenus par le Palais de la découverte, en matière de fréquentation du site internet, montrent une tendance très encourageante puisqu’elle apparaît en hausse de plus de 9%, grâce à la qualité des contenus proposés. Par ailleurs, ces bons niveaux de fréquentation s’accompagnent de bons résultats en terme de satisfaction des visiteurs. La CSI affiche en effet, après analyse de son enquête, un taux de plus de 74% de visiteurs satisfaits, taux conforme à celui de 2008 et également conforme à la cible attendue. Il est à noter que la satisfaction des visiteurs peut bien sûr fluctuer en fonction des expositions ou selon les différents travaux et rénovations de l’établissement. La fusion des deux opérateurs sera l’occasion d’homogénéiser les pratiques dans le domaine de l’évaluation de la satisfaction des visiteurs, tout en tentant de ne pas entraîner de coût supplémentaire dû à la mise en place d’enquêtes. Enfin, on peut noter que les deux établissements accueillent une part très importante de jeune public. En 2009, ils ont accueilli en moyenne 36 % de public scolaire, jouant ainsi pleinement leur rôle dans la démocratisation de l'accès à la culture scientifique et technique. Les chiffres présentés sont donc la fusion des données élémentaires de la Cité et du Palais, les cibles et les prévisions ont été revues en conséquence, mais il est à noter que la tendance déterminée au cours des précédents exercices reste valable.
 
 <!-- p. 641 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 186 Recherche culturelle et culture scientifique 641 -->
 
 #### INDICATEUR 1.1 : Evolution du nombre annuel de visiteurs physiques et virtuels d’Universcience, opérateur de la culture scientifique et technique
 
@@ -20514,7 +19896,6 @@ On calcule ici la part des visiteurs de l’ex-CSI attribuant une note supérieu
 Les performances des deux établissements sont très satisfaisantes en matières de ressources puisqu’elles dépassent, pour l’opérateur fusionné Universcience les 21%. Les valeurs affichées au PLF 2010 distinguaient les 2 établissements aujourd’hui fusionnés, en raison d’une homogénéisation de mode de calcul entre la Cité et le Palais (exclusion notamment des reprises de provisions au numérateur), les valeurs 2008 ne sont plus aujourd’hui pertinentes. Le taux de ressources propres de l’ex-CSI s’établit à 22,2% et celui du Palais de la découverte à 14,9% en 2009. Les actions de communication, la recherche de partenariats, par exemple, via la Fondation Villette, le démarchage d'entreprises pour augmenter la fréquentation du centre des congrès et le nombre de concessions ont permis d'influer favorablement sur ce taux. Il est à noter, afin de mieux interpréter les cibles fixées, que seule une partie des activités de l’établissement sont en accès payant ; la part de gratuité (touchant 1,5 million de visiteurs pour la partie Cité des Sciences) pèse dans le budget global et ne génère que peu de ressources propres.
 
 <!-- p. 642 -->
-<!-- entete-page: 642 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Pour la CSI, environ un quart des dépenses de fonctionnement concerne l’entretien et l’exploitation du bâtiment : ces dépenses par définition ne génèrent aucune ressource propre, lesquelles sont liées à l’accueil des publics, aux mécénats, aux activités commerciales. L’élasticité est donc faible malgré de très bons résultats. Les hypothèses de cibles, déjà ambitieuses, fixées pour le PLF 2010, sont maintenues et constituent une performance d’autant plus importante du fait de la fusion. Cette cible, affichée sous forme de fourchette signifie que les attentes en termes de ressources propres s’établissent au-delà de 20,5% mais qu’il n’est pas, à ce stade demandé à l’établissement de dépasser un taux de 22%. Certaines contraintes sont toutefois à prendre en compte : la 4ème travée n’ouvrira qu’en 2011 ; l’élasticité des tarifs est contrainte (maintien de prix accessibles) ; les produits diffusés au niveau régional doivent également garder des tarifs abordables ; les travaux de ravalement du Palais, qui touchent à leur fin, ont fortement perturbé l'accueil du public.
 
@@ -20533,7 +19914,6 @@ Précisions méthodologiques
 Le périmètre des ressources prises en compte recouvre les ressources non commerciales (billetterie, accueil du public, mécénat, partenariat) ainsi que les ressources commerciales (centre des congrès, concessions produits annexes). En raison de l’homogénéisation des méthodes de calcul lors de la fusion, les données 2008 ne sont plus aujourd’hui pertinentes. Le calcul correspond à la formule suivante : (produits et prestations de services, marchandises + autres produits de gestion courante + produits financiers + produits exceptionnels) / total des ressources ; c'est aussi le calcul utilisé dans le tableau de bord du ministre de la culture. Sources des données : Direction financière d'Universcience.
 
 <!-- p. 643 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 643 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -20552,7 +19932,6 @@ Précisions méthodologiques
 Les crédits de titre 2 du ministère de la culture et de la communication sont désormais inscrits sur le programme 224 « Transmission des savoirs et démocratisation de la culture ». Ils étaient auparavant répartis sur les trois programmes de la mission culture : 175 « Patrimoines », 131 « Création » et 224 « Transmission des savoirs et démocratisation de la culture », ainsi que sur le programme 186 «  Recherche culturelle et culture scientifique » de la mission recherche et enseignement supérieur.
 
 <!-- p. 644 -->
-<!-- entete-page: 644 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p644-t173 pages=644 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -20588,14 +19967,12 @@ Les crédits de titre 2 du ministère de la culture et de la communication sont 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2009 « solde des engagements non couverts par des paiements au 31/12/2009 ». En cas de changement de maquette entre 2009 et 2010 et entre 2010 et 2011, le montant sera saisi par les ministères. ** Cette case n’a pas vocation à correspondre à un calcul théorique de la tranche des CP 2011 pouvant couvrir les engagements sur années antérieures non couverts par des paiements au 31/12/2010. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision de consommation de CP en 2011 sur AE engagées antérieurement (5) s’élève à 4 422 500 €, soit 4 % des CP demandés en 2011. Cette prévision concerne uniquement la dotation d’investissement d'Universciences et correspond à la forte couverture prévue en 2011 des AE engagées antérieurement sur la phase 1 de la rénovation du Palais de la découverte d’une part, et sur les subventions spécifiques de la CSI (rénovation de l'offre culturelle et réhabilitation technique) d’autre part. La prévision des restes à payer à fin 2011 (8) s’élève à 9 282 579 €. Représentant toujours un montant mineur, le niveau des restes à payer augmente de 44 % entre 2009 et 2011 en raison :
 
 <!-- p. 645 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 645 -->
 
 - de l’engagement d’AE en 2010 sur la dotation d’investissement d'Universciences au titre de la phase 1 de la rénovation du Palais de la découverte ;
 
 - l’engagement d’AE en 2011 sur la dotation d’investissement d'Universciences pour la phase 2 du plan de rénovation de l'accueil de la Cité des Sciences. Il est prévu dans les perspectives triennales pour 2011 à 2013 de limiter les engagements sur la dotation d'investissement d'Universciences et de couvrir plus rapidement qu'au dernier triennal les engagements pluriannuels.
 
 <!-- p. 646 -->
-<!-- entete-page: 646 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -20638,7 +20015,6 @@ Les crédits de fonctionnement sont dédiés aux moyens des trois services à co
 Le LRMH, créé en 1970, est un SCN du ministère de la culture et de la communication spécialement dédié à l’étude scientifique des matériaux constitutifs des monuments historiques, de leurs phénomènes d’altération et des techniques utilisées pour les conserver, les restaurer et les mettre en valeur. Le laboratoire est installé dans les communs du château de Champs-sur-Marne. Il reçoit aussi des crédits à partir du programme 175 « Patrimoines » de la mission « Culture ». La mission principale du LRMH est d'apporter une aide aux maîtres d'œuvre des restaurations (architectes en chef et conservateurs des monuments historiques, architectes des bâtiments de France, conservateurs des antiquités et objets d'art), aux maîtres d'ouvrages (conservateurs régionaux des monuments historiques, collectivités territoriales, propriétaires privés), comme aux restaurateurs, pour établir un constat d'état et un diagnostic des altérations observées, proposer les meilleurs remèdes, définir les conditions de conservation les plus appropriées et enfin améliorer la connaissance de l'œuvre dans sa composition, ses techniques et son histoire. Le LRMH, soit en tant qu'institution, soit par le biais de ses chercheurs, est associé aux grands organismes internationaux traitant de la conservation des biens culturels : Comité de conservation du conseil international des musées (ICOM), Institut international de conservation (IIC), Conseil international des monuments et des sites (ICOMOS), Corpus Vitrearum ; il participe régulièrement aux congrès nationaux et internationaux. Il est régulièrement partie prenante de programmes de recherche soutenus par la Commission Européenne.
 
 <!-- p. 647 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 647 -->
 
 Créé en 1998 par regroupement du laboratoire de recherche des musées de France (LRMF) et des services de restauration des musées de France, le C2RMF est un SCN du ministère de la culture et de la communication qui a pour mission de mettre en œuvre, en liaison avec les conservateurs responsables des collections, la politique de la direction des musées de France en matière de recherche, de conservation préventive et de restauration des collections des musées de France. Il constitue et conserve une documentation sur les matériaux, les techniques et la restauration des œuvres des musées. Il est également financé par le programme 175 « Patrimoines » de la mission « Culture ». Créé en 1966, le DRASSM est compétent pour toutes les recherches archéologiques nécessitant le recours à la plongée. Il est chargé de la réglementation sur les recherches et découvertes archéologiques sous-marines et de la mise en œuvre de la loi sur les biens culturels maritimes. Le DRASSM était installé depuis 1966 dans le fort Saint-Jean à Marseille où le musée national des civilisations d’Europe et de Méditerranée (MuCEM) doit bientôt s’implanter. Les nouveaux locaux du DRASSM se trouvent sur le site de l’ancien stade de l’Estaque à Marseille.
 
@@ -20663,7 +20039,6 @@ Les crédits de fonctionnement dédiés à la DGP concernent :
 Un transfert de 19 000 € en AE=CP a été réalisé vers le programme 224 « Transmission des savoirs et démocratisation de la culture » de la mission « Culture » au titre de l’intégration des abonnements à des revues de recherche du SCPCI dans le cadre d’un marché global existant sur le programme 224. Pour mémoire : dans le cadre des évolutions de la maquette  budgétaire du ministère de la culture et de la communication, tous les crédits déconcentrés (de fonctionnement et d’intervention, soit 2 M€) inscrits auparavant sur le programme 186 « Recherche culturelle et culture scientifique » ont été transférés sur le programme 175 « Patrimoines » de la mission « Culture ».
 
 <!-- p. 648 -->
-<!-- entete-page: 648 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### Les subventions pour charges de service public
 
@@ -20695,7 +20070,6 @@ Pour mémoire : dans le cadre des évolutions de la maquette budgétaire du mini
 <!-- /tableau -->
 
 <!-- p. 649 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 649 -->
 
 <!-- tableau id=p649-t139 pages=649 -->
 - **Titre** : Les dépenses d’investissement concernent l’achat d’équipement des trois SCN déjà présentés.
@@ -20751,7 +20125,6 @@ Suite aux évolutions de la maquette budgétaire des programmes du ministère de
 <!-- /tableau -->
 
 <!-- p. 650 -->
-<!-- entete-page: 650 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Sous-action 10 : Recherches en faveur des patrimoines Les crédits prévus en faveur des patrimoines concernent :
 
@@ -20776,7 +20149,6 @@ Les appels à projets concernant les écoles territoriales d’art poursuivent l
 - le laboratoire Informatique et création artistique (ICA) de l'Institut national polytechnique de Grenoble (INP), qui mène des recherches portant sur le développement d'outils d’écriture et de création destinés aux compositeurs et aux créateurs, en lien avec l'Association pour la création et la recherche sur les outils d'expression (ACROE), et en partenariat avec les universités de Grenoble. Les principaux axes de recherche de l'ICA/INPG concernent la synthèse sonore par modélisation physique, domaine dans lequel il est pionnier, le geste instrumental (contrôle en temps réel avec système à retour d'effort), et la simulation multisensorielle haptique et visuelle. La subvention prévue pour 2011 est de 0,075 M€ afin de participer aux principaux projets suivants : plate-forme générique de simulation mutlisensorielle interactive (logiciel Telluris), simulateur haptique transportable Ergos, environnement pour le mouvement et l'image animée (logiciel Mimesis), coopération haptique/tactile, interfaces homme/machine (programme Enaction) ;
 
 <!-- p. 651 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 186 Recherche culturelle et culture scientifique 651 -->
 
 - le Studio de création et de recherche en informatique et musique électroacoustique (SCRIME), une structure de recherche rassemblant des artistes et des scientifiques, issue d'une convention de coopération entre le Conservatoire à rayonnement régional de Bordeaux, l'École nationale supérieure d'électronique, d'informatique et de radiocommunications de Bordeaux (ENSEIRB) et l'université Bordeaux 1. Le SCRIME est rattaché au Laboratoire bordelais de recherche en informatique de l'université de Bordeaux 1. Ses activités de recherche concernent le développement d’outils d’aide à l’écriture musicale, de captation, de traitement et de diffusion du son et d’outils pédagogiques. Elles traitent principalement de la modélisation du son et de la musique en vue du traitement en temps différé et en temps réel, et de la synthèse sonore. La subvention prévue pour 2011 est de 0,075 M€ afin de participer aux principaux projets suivants : méthodes de classification et d'indexation des signaux musicaux (projet ANR Simbals), plate-forme de recherche sur les interfaces de contrôle et d'écriture (projet ANR Virage), plate-forme de programmation interactive multimodale (projet 2PIM), contrôle et de captation du geste (Percussion aérienne), construction d'interfaces basées sur la réalité virtuelle et l'interaction 3D.
 
@@ -20795,7 +20167,6 @@ Ces crédits d’intervention sont en grande partie réservés aux programmes tr
 - 22 unités mixtes de recherche (UMR) (dont 11 en archéologie, 3 en architecture, 1 sur la conservation du patrimoine, 4 en histoire de l’art, musicologie et musique et 1 sur les sciences et techniques), - 1 unité mixte de service et de recherche (USR) sur la conservation du patrimoine, - 1 unité mixte de service (UMS) pour la datation carbone 14, - 1 laboratoire européen associé (archéologie des Balkans), - et 1 groupement d’intérêt scientifique (GIS) sur la conservation des supports numériques. Il a également contribué au soutien de 6 groupements de recherche (GDR-GDRI), de 5 conventions pour des publications scientifiques communes et une trentaine de programmes sur convention, associant équipes du ministère de la culture et de la communication et du CNRS.
 
 <!-- p. 652 -->
-<!-- entete-page: 652 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p652-t151 pages=652 -->
 - **Titre** : ACTION n° 03 : Culture scientifique et technique
@@ -20829,7 +20200,6 @@ L’action 03 comporte uniquement la subvention pour charges de service public a
 Pour le détail de cet opérateur se reporter à la partie « Opérateurs ».
 
 <!-- p. 653 -->
-<!-- entete-page: PLF 2011 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 653 -->
 
 ## OPÉRATEURS
 
@@ -20862,7 +20232,6 @@ Pour le détail de cet opérateur se reporter à la partie « Opérateurs ».
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 654 -->
-<!-- entete-page: 654 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2011 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -20893,7 +20262,6 @@ L’établissement est rattaché à l’action 3 « opérateur de la culture sci
 Une démarche de contractualisation sera amorcée en fin d’année 2010. Il est en effet nécessaire que l’établissement ait achevé sa phase transitoire de mise en place (définition de l’organisation pérenne, procédures internes, transitions sociales…) afin de pouvoir établir un premier diagnostic et définir des objectifs propres au nouvel établissement, cohérents avec sa création et indépendants des anciennes structures.
 
 <!-- p. 655 -->
-<!-- entete-page: PLF 2011 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 655 -->
 
 #### Présentation du budget / justification au premier euro
 
@@ -20913,7 +20281,6 @@ La masse salariale correspond à 54,4 % du budget de fonctionnement pour un plaf
 L’année 2011 sera principalement marquée par la finalisation de la renégociation des accords d’entreprise et par la 1ère année de fonctionnement de la nouvelle organisation définitive qui sera arrêtée d’ici la fin 2010. Les principaux investissements concerneront la poursuite du plan de rénovation en cours : accueil (phase 1 : parvis Nord et lancement de la phase 2 : partie sud du bâtiment) et les surfaces annexes (rénovation de la Galerie basse et de l’air de pique-nique), travaux de mise aux normes de sécurité sur les deux sites, 1ère phase de la rénovation du Palais de la découverte (bâtiment intermédiaire sud accueillant notamment les espaces « Énergies » et « Mobilité »). En matière d’offre culturelle, en dehors de la poursuite de la rénovation des espaces permanents, les opérations nouvelles concerneront le lancement des projets « Arts et sciences » (création d’une galerie dédiée sur les deux sites et participation à la Biennale de Grenoble) et « Innovations » (mise en place d’une salle de simulation immersive dédiée entre autre à l’architecture, atelier de prototypage d’objets physiques…), s’inscrivant dans le cadre du projet culturel et scientifique du nouvel établissement. L’exposition phare sera « Sciences (et) fiction, aventures croisées » (qui débutera en octobre 2010 sur le site de la Villette). Les travaux d’aménagement de la 4ème travée devraient commencer en 2011. Le titulaire Apsys est définitivement engagé, les clauses résolutoires à l’AOT sont tombées suite au désistement de MK2 de son recours et du jugement rendu sur le recours du comité d’entreprise début avril. Néanmoins, cet investisseur n’a toujours pas de partenaire financier à ce stade ce qui reste une incertitude pour la suite du projet.
 
 <!-- p. 656 -->
-<!-- entete-page: 656 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLF 2011 -->
 
 <!-- tableau id=p656-t144 pages=656 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -20970,7 +20337,6 @@ La subvention d’investissement a été abattue au BP 2010 de 1 M€ (net de ge
 <!-- /tableau -->
 
 <!-- p. 657 -->
-<!-- entete-page: PLF 2011 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 657 -->
 
 <!-- tableau id=p657-t137 pages=657 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -20986,7 +20352,6 @@ La subvention d’investissement a été abattue au BP 2010 de 1 M€ (net de ge
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. L’écart ente 2010 et 2011 s’explique par la contribution de la CSI à la maîtrise des emplois publics (-5 ETP).
 
 <!-- p. 658 -->
-<!-- entete-page: 658 Recherche culturelle et culture scientifique Programme n° 186 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -21061,7 +20426,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 <!-- /tableau -->
 
 <!-- p. 659 -->
-<!-- entete-page: PLF 2011 Recherche culturelle et culture scientifique ANALYSE DES COÛTS Programme n° 186 659 -->
 
 <!-- tableau id=p659-t138 pages=659 -->
 |  |  |
@@ -21077,7 +20441,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ANALYSES DES CREDITS COMPLETS Les crédits directs du programme 186 représenteront 121,8 M€ en 2011 contre 160,3 M€ en 2010 (LFI initiale). Cette forte diminution s’explique d’une part par le transfert de la totalité de la masse salariale du programme 186 sur l’action 07 du programme 224 (35,5 M€ en 2010) et d’autre part par le regroupement des actions 01, 03 et 04 en une action unique 186.01 “ Recherche dans le champ de la culture ”. Après retraitement de la LFI 2010 selon la nouvelle maquette 2011, l’écart entre 2010 et 2011 est moins conséquent (le programme 186 en LFI 2010 retraitée représentant 122,7 M€), même si on note une légère diminution des crédits directs en 2011. Après déversements en provenance de l’action 224.07 “Fonctions de soutien du ministère ”  (30,2 M€), du programme 309 “ Entretien des bâtiments de l’Etat ” (0,25 M€) et du programme 172 “ Recherches scientifiques et technologiques pluridisciplinaires ” ( 4,6 M€), les crédits complets du programme 186 s’élèveront en 2011 à 156,8 M€. L’action 03 “ Culture scientifique et technique ” (Universcience) représente  92,1% des crédits du programme avant déversements et 75,0 % des crédits du programme après déversements. L’action 01 “ Recherche dans le champ de la culture ” représente  7,9% des crédits du programme avant déversements 25,0 % des crédits du programme après déversements en raison principalement du déversement de crédits de masse salariale. DESCRIPTION DES DÉVERSEMENTS EN PROVENANCE DE L’ACTION 224.07 DE LA MISSION CULTURE Justification du déversement : L’action 224.07 contient l’ensemble des crédits de masse salariale et des fonctions de soutien du ministère. Ces crédits ont pour vocation de permettre la réalisation des projets et des politiques du ministère. Leur ventilation a posteriori sur l’ensemble des actions des missions Culture, Médias, livre et industries culturelles et Recherche et enseignement supérieur dans le périmètre du ministère est nécessaire afin de mieux appréhender les crédits complets des actions et, ainsi, les crédits réels de mise en œuvre des politiques. Seuls les crédits relatifs à l’Etat major et les crédits non imputables à un programme de la direction générale des médias et industries culturelles restent sur l’action 07 sur les recommandations de la direction du budget et du CIAP. Nature des crédits déversés : La masse salariale et les fonctions de soutien du ministère ont été regroupées dans l’action 07 du programme Transmission des savoirs et démocratisation de la culture.
 
 <!-- p. 660 -->
-<!-- entete-page: 660 Recherche culturelle et culture scientifique Programme n° 186 ANALYSE DES COÛTS PLF 2011 -->
 
 Les crédits se répartissent comme suit : 1 - Masse salariale (Titre 2) : la masse salariale représente plus de 85% des crédits déversés depuis l’action 07. Il s’agit de l’ensemble des crédits de rémunération des agents du ministère ; 2 - Fonctionnement (Titre 3) : les crédits de fonctionnement prennent en compte les crédits de fonctionnement centraux et déconcentrés (tels que les crédits informatiques, de communication, de formation, d’action sociale, juridiques, d’études, …) ; 3 - Investissement (Titre 5) : composé de crédits d’investissement des fonctions de soutien des services déconcentrés et centraux du ministère, des crédits de numérisation, la prise en compte de travaux, des investissements informatiques (sécurité, anti-virus…) ; 4-  Les fonds de concours : il s’agit essentiellement de participations de tiers aux opérations de communication engagées par le ministère.
 
@@ -21102,7 +20465,6 @@ Le ministère a déterminé 3 clés de répartition principales (affinées selon
 # PROGRAMME 142
 
 <!-- p. 663 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles Programme n° 142 663 -->
 
 #### PROGRAMME 142
 
@@ -21123,7 +20485,6 @@ Le ministère a déterminé 3 clés de répartition principales (affinées selon
 <!-- /sommaire -->
 
 <!-- p. 664 -->
-<!-- entete-page: 664 Enseignement supérieur et recherche agricoles Programme n° 142 PROJET ANNUEL DE PERFORMANCES PLF 2011 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -21145,14 +20506,12 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- /tableau -->
 
 <!-- p. 665 -->
-<!-- entete-page: PLF 2011 PROJET ANNUEL DE PERFORMANCES Programme n° 142 Enseignement supérieur et recherche agricoles 665 -->
 
 #### OBJECTIF 3 Développer la valorisation de la recherche vers les secteurs professionnels et l’appui aux politiques publiques
 
 #### INDICATEUR 3.1 Part des publications destinées aux secteurs professionnels et à l’appui aux politiques publiques
 
 <!-- p. 666 -->
-<!-- entete-page: 666 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -21179,7 +20538,6 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- /tableau -->
 
 <!-- p. 667 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 142 Enseignement supérieur et recherche agricoles 667 -->
 
 #### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -21204,7 +20562,6 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- /tableau -->
 
 <!-- p. 668 -->
-<!-- entete-page: 668 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2011 -->
 
 <!-- tableau id=p668-t237 pages=668 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -21225,7 +20582,6 @@ Pour 2011, les orientations stratégiques pour l’enseignement supérieur agric
 <!-- /tableau -->
 
 <!-- p. 669 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 142 Enseignement supérieur et recherche agricoles 669 -->
 
 #### DÉPENSES FISCALES12
 
@@ -21265,7 +20621,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^12]: 12 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 13 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2010 ou 2009) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 670 -->
-<!-- entete-page: 670 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -21286,7 +20641,6 @@ Action n°01 (87,00%)
 Action n°02 (13,00%)
 
 <!-- p. 671 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 142 Enseignement supérieur et recherche agricoles 671 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -21305,7 +20659,6 @@ ACTION n° 01 : Enseignement supérieur
 ACTION n° 02 : Recherche, développement et transfert de technologie
 
 <!-- p. 672 -->
-<!-- entete-page: 672 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2011 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -21343,7 +20696,6 @@ Le MAAP a fait le choix d’identifier les moyens humains et financiers des éta
 Le financement de l’enseignement supérieur agricole privé résulte des dispositions du décret n° 86-1171 du 31 octobre 1986, modifié par le décret n° 2009-791 du 23 juin 2009 relatif aux contrats entre l’État et les établissements d’enseignement supérieur privé. Un nouveau cadre de contractualisation a été adopté en 2010. Il intègre un volet contractuel financé sur la base d’objectifs étayés par des indicateurs de performance. L’aide financière de l’État comprendra une part fixe, destinée à couvrir les charges d’enseignement et de fonctionnement pédagogique des filières de formation des établissements, et une part variable, correspondant à la réalisation d’objectifs fixés par le contrat dans les domaines de l’enseignement, de la recherche, du transfert, de la valorisation et du développement international.
 
 <!-- p. 673 -->
-<!-- entete-page: PLF 2011 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 142 Enseignement supérieur et recherche agricoles 673 -->
 
 #### Aide aux étudiants
 
@@ -21362,7 +20714,6 @@ Outre les crédits de rémunération des personnels mis à disposition du CEMAGR
 Les financements concernent principalement les instituts et centres techniques agricoles et de l’industrie agroalimentaire. A ce titre, le MAAP mène une politique incitative en attribuant des crédits à l’ACTA et à l’ACTIA. En contrepartie, ces têtes de réseaux élaborent des plans d’orientation stratégique et les crédits permettent de renforcer les structures qui, après évaluation, auront démontré la qualité de leurs programmes et de leurs résultats. Ceci inclut leur implication dans les diverses formes de partenariat que promeut le MAAP (pôles de compétence, unités mixtes technologiques, réseaux mixtes thématiques, projets transversaux à plusieurs filières de production…). Le caractère appliqué des travaux de recherche financés est particulièrement souhaité. Enfin, l’action 2 contribue aux transferts de technologie effectués par les Établissements publics locaux d’enseignement et de formation professionnelle agricoles (EPLEFPA), regroupant la formation scolaire en lycée, la formation pour adulte, la formation par apprentissage, une exploitation agricole, et parfois, un atelier technologique, notamment dans le cadre de la mission d’animation des territoires ruraux que leur confie la loi n°2005-157 du 23 février 2005 relative au développement des territoires ruraux.
 
 <!-- p. 674 -->
-<!-- entete-page: 674 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -21390,7 +20741,6 @@ Sources des données : enquête annuelle adaptée de l’enquête « Conférence
 Les formations concernées sont les cursus principaux des écoles : ingénieurs, vétérinaires et paysagistes. Le coût de formation est composé des dépenses du programme en subventions aux écoles et rémunération des personnels. Le responsable du programme et les écoles peuvent intervenir sur trois des quatre paramètres du coût unitaire : la répartition des subventions, la répartition des emplois, le recrutement des étudiants. En revanche ils ne peuvent agir sur le quatrième paramètre, le niveau de rémunération des personnels. Or celui-ci, sous l’effet de plusieurs facteurs (évolution du point d’indice de la fonction publique et du GVT, revalorisation catégorielles), s’inscrit dans une tendance haussière. L’objectif du pilotage du programme est d’optimiser les moyens de sorte que l’impact des trois leviers d’action ait un effet de stabilité sur le coût de formation par étudiant, voire le diminue. C’est ce que qu’indiquent les prévisions et cibles ci-dessous, calculées à effectif étudiant stable, et incluant une hausse attendue en 2010 du fait de certaines revalorisations catégorielles.
 
 <!-- p. 675 -->
-<!-- entete-page: PLF 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 142 Enseignement supérieur et recherche agricoles 675 -->
 
 #### INDICATEUR 2.1 : Coût unitaire de formation par étudiant
 
@@ -21433,12 +20783,10 @@ Précisions méthodologiques
 Sources des données : CEMAGREF.
 
 <!-- p. 676 -->
-<!-- entete-page: 676 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2011 -->
 
 Explications sur la construction de l’indicateur : les publications sont comptabilisées selon différents catégories. Celles destinées aux secteurs professionnels (articles techniques, articles de vulgarisation, ouvrages techniques) et à l’appui aux politiques publiques (rapports d’études) sont rapportées au nombre total de publications. Explication des prévisions : la hausse de la valeur de l’indicateur affichée en prévision est permise par une réorganisation des activités qui doit substituer à certaines tâches du temps consacré principalement aux productions pour les secteurs professionnels.
 
 <!-- p. 677 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 677 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -21491,7 +20839,6 @@ Explications sur la construction de l’indicateur : les publications sont compt
 Le plafond d'emplois du programme 142 « Enseignement supérieur et recherche agricoles » s'élève pour 2011 à 2 676 ETPT, dont 2,6 % en catégorie A administratifs, 18,9 % en catégorie A techniques, 10,6 % en catégorie B et C administratifs, 29 % en catégorie B et C techniques et 38,9 % d'enseignants.
 
 <!-- p. 678 -->
-<!-- entete-page: 678 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le programme connaît une stabilité de son plafond d’emplois. Il n'est pas prévu de suppression d'emplois sur ce programme en 2011, conformément au principe de maintien des effectifs au sein de la mission interministérielle « Recherche et enseignement supérieur ». Le chiffre des primo-recrutements dépend des mobilités inter-ministères, des retours de détachement et disponibilités prioritaires sur les recrutements nouveaux et peut varier dans de fortes proportions. Les dialogues de gestion n'étant pas réalisés à la date de publication du présent document, cette information n'est pas disponible.
 
@@ -21504,7 +20851,6 @@ Les entrées et les sorties prévues s'entendent hors transferts et mesures de p
 L'évolution du fonctionnement des établissements d'enseignements supérieurs (création des grands établissements, année universitaire exprimée en semestre) impacte très clairement les besoins en qualification des personnels. Le programme des recrutements 2011 n'est pas encore arrêté avec les directeurs des établissements. Les dates moyennes d'entrée estimées sont les suivantes : catégorie A administratifs : juillet catégorie A techniques : juillet catégorie B et C administratifs : juillet catégorie B et C techniques : juillet catégorie enseignants : septembre
 
 <!-- p. 679 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 679 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -21565,7 +20911,6 @@ Le plafond d'emplois du programme 142, soit 2 676 ETPT, est réparti uniquement 
 <!-- /tableau -->
 
 <!-- p. 680 -->
-<!-- entete-page: 680 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Le montant des dépenses de personnel hors CAS s’établit à 121,5 M€. Les principaux facteurs d'évolution de la masse salariale concernent :
 
@@ -21611,7 +20956,6 @@ Le PLF 2011 a été construit avec une hypothèse de valeur moyenne du point d�
 Les mesures catégorielles mises en œuvre par le Ministère de l'alimentation, de l'agriculture et de la pêche ont pour objectif la reconnaissance de l'engagement des agents et de l'augmentation de leur niveau de qualification et des responsabilités qu'ils exercent, dans le cadre de l'effort de réduction d'effectifs mené depuis plusieurs années par le MAAP. Cette orientation sera maintenue en 2011. Il s'agit notamment de la mise en place du nouvel espace indiciaire de la catégorie B. Des plans de requalification pluriannuels contribuent en outre à cet objectif :
 
 <!-- p. 681 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 681 -->
 
 1) Plan en faveur des B administratifs : amélioration de l’accès au corps des attachés pour le corps des secrétaires administratifs.
 
@@ -21643,7 +20987,6 @@ Le GVT solde est estimé à +0,8% en 2011 (soit 717 984 €), dont +1,9% de GVT 
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions, dont le taux est de 65,39%, est de 57,1 M€ au titre des personnels civils (y compris ATI). Le montant de la cotisation employeur au fonds national d’aide au logement (FNAL) est de 411 666 € en 2011.
 
 <!-- p. 682 -->
-<!-- entete-page: 682 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p682-t150 pages=682 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -21689,7 +21032,6 @@ Le montant des allocations suivantes est variable en fonction du montant des res
 <!-- /tableau -->
 
 <!-- p. 683 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 683 -->
 
 <!-- tableau id=p683-t128 pages=683 -->
 - **Titre** : Total des crédits de paiement pour ce programme
@@ -21708,7 +21050,6 @@ Les crédits sont consacrés aux opérations d'investissements financées au tit
 Les crédits demandés permettront, d’une part, le financement d'équipements scientifiques et de bourses de thèses au sein des établissements d'enseignement supérieur agricole (0,363 M€ en AE=CP), en accord avec les besoins exprimés par les régions et les organismes de recherche partenaires. Le montant de ces bourses sera en principe majoré à hauteur de 50%, le cofinancement étant apporté par les collectivités régionales. D’autre part, il s’agira de soutenir l'innovation dans la filière agroalimentaire, grâce au cofinancement avec les collectivités territoriales, de projets de recherche et de développement dans le cadre des CPER (1 M€ en AE et 1,2 M€ en CP). Les crédits relatifs à la recherche sur la qualité des produits alimentaires sont toutefois transférés à la Direction Générale de l’Alimentation (DGAL) au 1er janvier 2011. Ces crédits ne sont pas inscrits sur le budget du programme 142 mais sur celui du programme 206, « Sécurité et qualité sanitaires de l’alimentation ». L’écart entre le montant initial et la prévision de dépense sur la période 2007-2013 s’explique par l’application de la règle de cadrage transversale (seuls 75% des CPER seront exécutés).
 
 <!-- p. 684 -->
-<!-- entete-page: 684 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 <!-- tableau id=p684-t173 pages=684 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -21752,12 +21093,10 @@ Les crédits demandés permettront, d’une part, le financement d'équipements 
 - 714 333 € liés aux programmes de recherche sur la qualité des produits alimentaires.
 
 <!-- p. 685 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 685 -->
 
 A compter du PLF 2011, les crédits relatifs à cette action sont transférés au programme 206 «  Sécurité et qualité sanitaires de l’alimentation ».
 
 <!-- p. 686 -->
-<!-- entete-page: 686 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -21797,14 +21136,12 @@ Fonctionnement des établissements : AE : 21 101 948 € CP : 21 101 948 € Le 
 - 561 948 m2 de bâtiments d’enseignement et de recherche, dont près d’un quart (127 617 m2) est consacré à la recherche. Moyens de la contractualisation avec l’État : AE : 13 372 002 € CP : 13 372 002 € À la différence de la subvention de fonctionnement de base, qui s’appuie sur des critères identiques pour tous les établissements, les paramètres pris en compte dans la contractualisation sont propres à chaque contrat et aux actions définies avec les établissements. Les actions le plus souvent retenues relèvent de la pédagogie, de la vie étudiante, de la formation continue, de l’international, de la politique scientifique ou de la prise en compte de missions spécifiques confiées à certains établissements (Potager du Roi à l’École Nationale Supérieure du Paysage, missions d’appui au système éducatif). Pôles et structures : AE : 400 000 € CP : 400 000 € Certaines structures bénéficient d'un financement en application d'engagements contractuels dans le cadre du soutien à la mise en place des 7 pôles de compétences afin de soutenir la dynamique de leurs développements : 4 de ces pôles regroupent plus de 7 partenaires, 2 plus de 5 et 1 plus de 4 partenaires. Les actions soutenues visent à développer la visibilité internationale de l'enseignement supérieur agricole sous des thématiques communes "Sciences et techniques du vivant et de l'environnement". Gestion des étudiants : AE : 700 000 € CP : 700 000 € Les établissements organisateurs des concours étudiants reçoivent une subvention qui s’établit à 77,77 € en moyenne par étudiant, soit 700 000 € en 2011 pour 9 000 étudiants. Gestion des élèves fonctionnaires : AE : 664 620 € CP : : 664 620 € Les établissements supportant des charges particulières dues au recrutement d’élèves fonctionnaires en formation initiale (École nationale du génie rural, des eaux et des forêts, Écoles nationale du génie de l’eau et de l’environnement de Strasbourg, Écoles nationales d'ingénieurs des travaux agricoles et École nationale de formation agronomique) bénéficient d’un financement particulier qui intègre, notamment, le remboursement des droits de scolarité et des frais de déplacement en stage. Missions spécifiques des établissements : AE : 552 000 € CP : 552 000 € Les concours de recrutement des personnels des établissements et la formation continue des enseignants chercheurs font l’objet d’un financement spécifique. Prévention et santé des étudiants : AE : 250 000 € CP : 250 000 € L’absence de médecine préventive et d’aide sociale dans les établissements d’enseignement supérieur nécessite qu’un dispositif soit mis en œuvre. Cette politique de prévention répond à une directive gouvernementale de protection de la jeunesse dans la mesure où les comportements à risque se développent de manière significative dans la population étudiante. La somme a été calculée sur la base de 8 333 étudiants et de 30 € environ par étudiant. Investissements hors CPER : AE : 5 787 153 € CP : 6 712 486 € Les crédits de paiement permettent avant tout le financement de travaux de sécurité (notamment suite à l’intervention des commissions de sécurité), de maintenance des bâtiments ainsi que la mise en œuvre des directives sur leur accessibilité en tant qu’établissements recevant du public. Investissements CPER : AE : 1 200 000 € CP : 2 796 667 € Les opérations financées dans le cadre des CPER (2ème tranche de la campagne 2007-2013) portent principalement sur la mise aux normes internationales des écoles par la rénovation ou la construction de bâtiments. Le nombre d’opérations engagées en 2011 n’est pas encore arbitré. La dotation en crédits de paiement en 2010 a été destinée à financer en partie les opérations déjà engagées (18 opérations pour 3,2 M€). Les crédits de paiements 2011 permettront d’achever le financement des opérations engagées avant 2009. Les crédits 2011 seront à la fois réservés au financement des tranches d’opérations engagées en 2010 et au lancement des travaux d’études concernant les nouvelles opérations à ouvrir en 2011. CAS pensions des emplois gagés des établissements du supérieur : AE : 380 000 € CP : 380 000 € Les crédits du programme 142 concernant les "emplois gagés" rémunérés au sein des établissements d'enseignement supérieur sont délégués directement à ces établissements. Le MAAP s'est engagé à résorber ces postes « gagés » de l'enseignement supérieur par transfert au budget de l'État. Ce plan permet :
 
 <!-- p. 687 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 687 -->
 
 - d'apurer une situation juridique complexe et socialement sensible ;
 
 - aux établissements de rétablir leur fonds de roulement (atténuation de charges).
 
 <!-- p. 688 -->
-<!-- entete-page: 688 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 Ce plan prévoit la résorption progressive des 124 emplois (base 2006) par tranche de 20 emplois par an.
 
@@ -21832,7 +21169,6 @@ Aides aux étudiants : AE : 11 620 036 € CP : 11 620 036 € Les étudiants de
 Enseignement supérieur privé : AE : 24 380 820 € CP : 24 380 820 € En application des articles R. 813-63 à R. 813-66 du code rural, les établissements d'enseignement supérieur agricole privés peuvent demander à passer avec l'État un contrat quadriennal destiné à financer une partie des filières de formation d'ingénieurs qu'elles mettent en œuvre. L’aide financière de l’État versée au titre des contrats et prévue par le décret 2009-791 du 23 juin 2009 se compose d'une part fixe, correspondant à un nombre d'heures d'enseignement pris en compte par le contrat multiplié par un coût théorique horaire, et d'une part variable correspondant à la réalisation d'objectifs dans les domaines de l'enseignement, la recherche, le transfert, la valorisation et le développement international. Le montant de la part variable qui est notifiée chaque année par le ministre chargé de l'agriculture, après avis d'une commission consultative, est compris entre 10 à 25 % du montant de la part fixe. La dotation 2011 de 24,4 M€ se décompose en 21,06 M€ versés au titre de la part fixe, sur la base de 75 750 heures d'enseignement. 3 32 M€ pourront au maximum être versés au titre de la part variable, soit près de 16% du montant de la part fixe.
 
 <!-- p. 689 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 689 -->
 
 Le montant global est ainsi de 24 380 820 € en 2011. Centre international des hautes études agronomiques méditerranéennes : AE : 3 637 650 € CP : 3 637 650 € Le Centre international des hautes études agronomiques méditerranéennes (CIHEAM) est un organisme intergouvernemental, avec des centres implantés dans plusieurs pays du pourtour méditerranéen. En France, l'Institut agronomique méditerranéen (IAM), établi à Montpellier et qui fait partie d'Agropolis, appartient au CIHEAM. Les centres du CIHEAM ont une mission de formation supérieure (niveau Master of Sciences), de recherche et de développement. Dans le cadre de la RGPP, il a été décidé que les attributions techniques et opérationnelles du MAEE (DGCID) seraient transférées aux ministères techniques compétents dans le cadre de leur action à l'international. A ce titre, le CIHEAM est rattaché au programme 142 depuis le 1er janvier 2009. Par traité international, la France s'est engagée à doter annuellement le secrétariat général du CIHEAM. En outre, la France doit financer le centre du CIHEAM établi en France, soit l'IAM de Montpellier. La subvention de base de l'IAM est négociée chaque année. ACTION n° 02 : Recherche, développement et transfert de technologie
 
@@ -21864,7 +21200,6 @@ Centre national du machinisme agricole, du Génie rural, des eaux et des forêts
 - subvention pour le soutien de base aux activités de recherche et d’appui aux politiques publiques.
 
 <!-- p. 690 -->
-<!-- entete-page: 690 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLF 2011 -->
 
 ##### Mesures d’emplois
 
@@ -21896,7 +21231,6 @@ Il est prévu une subvention pour charges de service public à l’Association d
 <!-- /tableau -->
 
 <!-- p. 691 -->
-<!-- entete-page: PLF 2011 JUSTIFICATION AU PREMIER EURO Programme n° 142 Enseignement supérieur et recherche agricoles 691 -->
 
 #### TRANSFERTS AUX MÉNAGES AE : 363 000 € CP : 363 000 €
 
@@ -21927,7 +21261,6 @@ AE : 650 000 € CP : 650 000 €
 Une convention a été signée en 2007 entre le MAAP et OSEO afin de financer le développement d’un fonds spécifique pour compléter et élargir les actions en faveur des Industries agro-alimentaires (IAA). Ces crédits visent également à soutenir des projets partenariaux de recherche et de développement, sources d’innovation au bénéfice des IAA, qui sont déterminants pour le maintien de la compétitivité des entreprises. Enfin, il convient de préciser que les crédits dédiés à la recherche appliquée au domaine agroalimentaire (AE : 1 000 000 € et CP : 1 178 000 €) sont transférés en PLF 2011 au programme 206 « Sécurité et qualité sanitaires de l’alimentation » de la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». Les actions relatives à la sélection végétale (400 000 € en AE=CP) sont quant à elles transférées sur le CAS DAR.
 
 <!-- p. 692 -->
-<!-- entete-page: 692 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2011 -->
 
 ## OPÉRATEURS
 
@@ -21973,7 +21306,6 @@ L'évolution des subventions pour charges de service public (SCSP) entre 2010 et
 (3)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration.
 
 <!-- p. 693 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 693 -->
 
 <!-- tableau id=p693-t150 pages=693 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
@@ -21992,7 +21324,6 @@ L'évolution des subventions pour charges de service public (SCSP) entre 2010 et
 (1)  La réalisation 2009 reprend la présentation du RAP 2009. (4)  La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. du tableau des emplois voté par le conseil d’administration. (3)  Selon les informations fournies dans le PAP du programme chef de file.
 
 <!-- p. 694 -->
-<!-- entete-page: 694 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2011 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -22019,7 +21350,6 @@ L’ACTA et l’ACTIA, associations loi 1901, sont les structures de coordinatio
 <!-- /tableau -->
 
 <!-- p. 695 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 695 -->
 
 Pour ce qui concerne la catégorie "transferts", le montant inscrit au titre du Programme national de développement des industries agroalimentaires (PNDIAA), soit 0,65 M€, inclut dans le montant total de 5,36 M€ a été réduit pour tenir compte de la réalité de l’exécution de la convention passée avec OSEO et permet ainsi de renforcer, par réaffectation de ces crédits, le rôle de têtes de réseaux des associations de coordination. De même, la baisse de la subvention pour charges de service public (SCSP) a été décidée en accord avec les opérateurs. Cela permet d'augmenter la part dédiée aux transferts au bénéfice des unités mixtes technologiques et des réseaux mixtes technologiques (UMT/RMT) et de renforcer ainsi le rôle des opérateurs en matière de soutien aux projets de recherche de ces entités, sans pour autant pénaliser leur fonction de tête de réseau. Pour mémoire, depuis la LFI 2009 les crédits en provenance du CAS DAR, programmés sur le seul programme 776, viennent renforcer la politique ci-dessus décrite. Ces crédits, destinés à appuyer les projets annuels étant finalisés dans le courant de l'année 2011 (février), il est proposé une reconduction des montants 2010 par mesure de précaution compte tenu des incertitudes sur la réalité des recettes 2011 du CAS DAR.
 
@@ -22054,7 +21384,6 @@ Pour ce qui concerne la catégorie "transferts", le montant inscrit au titre du 
 <!-- /tableau -->
 
 <!-- p. 696 -->
-<!-- entete-page: 696 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -22111,7 +21440,6 @@ Le CEMAGREF fait l’objet d’une présentation détaillée au sein du programm
 ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (187 Recherche dans le domaine de la gestion des milieux et des ressources).
 
 <!-- p. 697 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 697 -->
 
 #### ECOLES D’ENSEIGNEMENT SUPÉRIEUR AGRICOLE ET VÉTÉRINAIRE
 
@@ -22130,7 +21458,6 @@ Tous les établissements publics placés sous la tutelle du ministère chargé d
 7° L'École nationale vétérinaire d'Alfort ; 8° L'École nationale vétérinaire de Toulouse ; 9° L'École nationale supérieure du paysage de Versailles ; 10° L'École nationale de formation agronomique de Toulouse ;
 
 <!-- p. 698 -->
-<!-- entete-page: 698 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2011 -->
 
 11° L'École nationale d'ingénieurs des travaux agricoles de Bordeaux ; 12° L'École nationale du génie de l'eau et de l'environnement de Strasbourg. Les établissements publics d’enseignement supérieur sont principalement financés par l’action 01 « enseignement supérieur » du programme 142. Cette action regroupe les crédits destinés à soutenir le fonctionnement et les investissements dans les établissements publics (action 1–10), les investissements en cofinancement avec les Contrats de projets État - Région – CPER (action 1-12), les subventions aux établissements privés (action 1-14) et les bourses destinées aux étudiants (actions 1-15 et 1-16). Le MAAP accompagne ses établissements par des subventions d’investissement, destinées principalement aux travaux de mise en sécurité et de maintenance des bâtiments. Il cofinance également les rénovations et constructions, réalisées essentiellement dans le cadre des CPER. Des moyens particuliers sont attribués aux établissements organisateurs des concours d’entrée dans les écoles. Enfin, il convient d’indiquer que les établissements bénéficient de subventions destinées à favoriser la formation des étudiants par la recherche. Ces financements sont attribués à des unités de recherche, soit relevant en propre des établissements, soit associées avec des organismes de recherche, formant ainsi des unités mixtes de recherche (UMR). Ces subventions sont inscrites sur l’action 2, « recherche, développement et transfert de technologie ».
 
@@ -22159,7 +21486,6 @@ Tous les établissements publics placés sous la tutelle du ministère chargé d
 La part dédiée à la dotation de fonctionnement de base des établissements d’enseignement agricole a été calibrée, en 2011, de manière à ne pas pénaliser l’activité d’enseignement des écoles d’enseignement supérieur agricole et vétérinaire. La part dédiée aux investissements hors CPER qui a été réduite par priorisation des opérations à mener en 2011. L’activité de recherche de ces établissements ne sera pas pénalisée de manière trop importante. Enfin, les transferts en provenance du programme 143 sont stabilisés.
 
 <!-- p. 699 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 699 -->
 
 #### BUDGET PRÉVISIONNEL 2010 DE L’OPÉRATEUR
 
@@ -22208,7 +21534,6 @@ Les points remarquables sur l’évolution entre 2009 et 2010 sont :
 - des ressources propres et autres revues en très légère progression, pour lesquelles la situation économique n’a pas l’impact escompté.
 
 <!-- p. 700 -->
-<!-- entete-page: 700 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLF 2011 -->
 
 #### DÉPENSES 2010 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -22252,7 +21577,6 @@ L’INRA fait l’objet d’une présentation détaillée au sein du programme 1
 <!-- /tableau -->
 
 <!-- p. 701 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 701 -->
 
 <!-- tableau id=p701-t137 pages=701 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -22267,7 +21591,6 @@ L’INRA fait l’objet d’une présentation détaillée au sein du programme 1
 (1) La réalisation 2009 reprend la présentation du RAP 2009. (2) La prévision actualisée 2010 correspond soit à la LFI 2010, soit au dernier état du tableau des emplois voté par le conseil d’administration. ** Selon les informations fournies dans le PAP ou le RAP du programme chef de file pour cet opérateur (187 Recherche dans le domaine de la gestion des milieux et des ressources).
 
 <!-- p. 702 -->
-<!-- entete-page: 702 Enseignement supérieur et recherche agricoles Programme n° 142 ANALYSE DES COÛTS PLF 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -22348,7 +21671,6 @@ PLURIDISCIPLINAIRES
 <!-- /tableau -->
 
 <!-- p. 703 -->
-<!-- entete-page: PLF 2011 Enseignement supérieur et recherche agricoles ANALYSE DES COÛTS Programme n° 142 703 -->
 
 <!-- tableau id=p703-t126 pages=703 -->
 |  |  |

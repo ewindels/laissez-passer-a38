@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -104,7 +103,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -127,7 +125,6 @@ La première section comporte quatre subdivisions qui retracent respectivement :
 La seconde section correspond aux « Prêts pour le développement économique et social » (ligne de recettes n° 06 et programme n° 862), qui retracent le versement et le remboursement de prêts consentis aux entreprises rencontrant des difficultés ponctuelles de financement, et aux « Prêts à la filière automobile » (ligne de recettes n° 07 et programme n° 863).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -171,7 +168,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -190,7 +186,6 @@ La seconde section correspond aux « Prêts pour le développement économique e
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -222,7 +217,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des organismes privés PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -246,7 +240,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -270,7 +263,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 861
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des associations Programme n° 861 15 -->
 
 ### PROGRAMME 861
 
@@ -287,7 +279,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -306,7 +297,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -347,7 +337,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -380,7 +369,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des associations CRÉDITS DU PROGRAMME Programme n° 861 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -398,7 +386,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances à des particuliers ou à des associations Programme n° 861 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -425,7 +412,6 @@ Ce programme a pour objet de garantir à des particuliers l’octroi d’avances
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 861 Prêts et avances à des particuliers ou à des associations 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -452,7 +438,6 @@ Action n°03 (0,00%)
 Action n°04 (92,04%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances à des particuliers ou à des associations Programme n° 861 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -471,7 +456,6 @@ ACTION n° 03 : Avances aux associations participant à des tâches d’intérê
 ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances à des particuliers ou à des associations 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -500,7 +484,6 @@ Source des données : Ministère du budget - DGFiP.
 Afin de permettre aux agents de l’État affectés à l’étranger de prendre leurs fonctions au plus tôt et dans des conditions satisfaisantes, l’État leur octroie des avances pour leur permettre d’accélérer les délais de prise en location d’un logement. La qualité du dispositif et la réalisation de son objectif (prise de fonction rapide et dans de bonnes conditions) sont conditionnées par la rapidité de traitement des dossiers de demande.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -525,7 +508,6 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 <!-- tableau id=p025-t180 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -560,7 +542,6 @@ Afin de permettre aux agents de l’État affectés à l’étranger de prendre 
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -594,7 +575,6 @@ Ces avances portent intérêt et sont remboursables par mensualités dans un dé
 Aucune demande d’avance n’a été formulée par les fonctionnaires de l’État depuis 2007.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Prêts et avances à des particuliers ou à des associations JUSTIFICATION AU PREMIER EURO Programme n° 861 27 -->
 
 <!-- tableau id=p027-t178 pages=27 -->
 - **Titre** : ACTION n° 02 : Avances aux agents de l’État pour l’amélioration de l’habitat
@@ -624,7 +604,6 @@ Tous les dossiers de demandes sont traités et gérés directement par les direc
 En 2010, 38 agents ont fait une demande d’avance pour l’amélioration de leur habitat.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts et avances à des particuliers ou à des associations Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p028-t178 pages=28 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -660,7 +639,6 @@ En 2010, 20 agents ont bénéficié du dispositif.
 # PROGRAMME 862
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Prêts pour le développement économique et social Programme n° 862 31 -->
 
 ### PROGRAMME 862
 
@@ -677,7 +655,6 @@ En 2010, 20 agents ont bénéficié du dispositif.
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -698,7 +675,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -733,7 +709,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -760,7 +735,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 Prêts pour le développement économique et social CRÉDITS DU PROGRAMME Programme n° 862 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -777,7 +751,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -810,7 +783,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 862 Prêts pour le développement économique et social 37 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -824,7 +796,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts pour le développement économique et social Programme n° 862 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -835,7 +806,6 @@ Le programme a pour finalité d’autoriser une participation publique ponctuell
 ACTION n° 01 : Prêts pour le développement économique et social
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 39 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -878,7 +848,6 @@ L'indicateur est élaboré sur la base du suivi des remboursements sur trois exe
 Source des données : CODEFI et CIRI (suivi des prêts pour le développement économique et social).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2010 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -887,7 +856,6 @@ Dans un contexte économique toujours dégradé en 2010, l’effet de levier des
 17 % des prêts accordés en 2007 ont fait l’objet d’un incident de paiement (caractérisé par l’ouverture d’une procédure collective) au cours des années 2007 à 2010. Il convient de noter que le montant concerné est faible : sur les prêts FDES accordés en 2007, 96 % des montants dus ont été payés à date, 1 % a fait l’objet d’un incident de paiement et 3 % sont encore dus. Ce bon résultat en termes de sinistralité souligne le rôle important des prêts FDES dans le redressement des entreprises aidées.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2010 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -908,7 +876,6 @@ Dans un contexte économique toujours dégradé en 2010, l’effet de levier des
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p042-t184 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -952,7 +919,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2010 s'�
 Ainsi, au 31 décembre 2010, 7,27 M€ n’ont pas été consommés en CP. Ils correspondent aux droits de tirage sur deux prêts accordés à deux sociétés : l’un en 2009 (3,3 M€), et l’autre en 2010 (5 M€) pour lequel la société n’a tiré que 1,028 M€ en CP, soit un reste à payer de 3,972 M€.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2010 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -992,7 +958,6 @@ Au cours de l’exercice, un retrait d’AE antérieures à 2010 de 2,51 M€ a 
 # PROGRAMME 863
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2010 Prêts à la filière automobile Programme n° 863 45 -->
 
 ### PROGRAMME 863
 
@@ -1009,7 +974,6 @@ Au cours de l’exercice, un retrait d’AE antérieures à 2010 de 2,51 M€ a 
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1036,7 +1000,6 @@ L’instruction des demandes de financement est assurée dans un cadre intermini
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 863 Prêts à la filière automobile 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1073,7 +1036,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la filière automobile Programme n° 863 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1104,7 +1066,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 863 Prêts à la filière automobile 49 -->
 
 <!-- tableau id=p049-t236 pages=49 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1121,7 +1082,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 (*) y.c. FDC et ADP
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la filière automobile Programme n° 863 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1154,7 +1114,6 @@ INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pou
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 863 Prêts à la filière automobile 51 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1175,7 +1134,6 @@ Action n°01 (0,00%)
 Action n°02 (100,00%)
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Prêts à la filière automobile Programme n° 863 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1188,7 +1146,6 @@ ACTION n° 01 : Prêts aux constructeurs automobiles
 ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobile
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2010 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1217,7 +1174,6 @@ Avertissement méthodologique : afin d’adopter la convention usuellement reten
 En 2010, 4 prêts ont été engagés alors qu’aucun n’avait été accordé en 2009. Le ratio du montant des autres apports rapporté au montant des prêts accordés est de 2.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1239,7 +1195,6 @@ En 2010, 4 prêts ont été engagés alors qu’aucun n’avait été accordé e
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 55 -->
 
 <!-- tableau id=p055-t184 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1281,7 +1236,6 @@ En 2010, 4 prêts ont été engagés alors qu’aucun n’avait été accordé e
 Le solde des engagements non couverts par des paiements au 31 décembre 2010 s'élève à 158 M€. Il correspond à des prêts engagés en 2010 et dont le versement sera effectif en 2011. Quatre prêts ont été engagés en 2010, pour un montant total de 161 M€, mais seuls 3 M€ ont été effectivement versés aux constructeurs automobiles destinataires des dispositifs, soit un montant restant à payer de 158 M€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1307,7 +1261,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2010 s'�
 En 2010, l’action 1 n’a pas été dotée de crédits. Elle porte, cependant, en recettes, les remboursements par anticipation effectués en capital (2,25 Md€) des prêts accordés aux constructeurs automobiles en 2009 (6,25 Md€).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 57 -->
 
 <!-- tableau id=p057-t172 pages=57 -->
 - **Titre** : ACTION n° 02 : Prêts pour le soutien à l’innovation de la filière automobile
@@ -1341,7 +1294,6 @@ Quatre nouveaux dossiers sont actuellement en cours d'instruction.
 # PROGRAMME 864
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2010 Prêts aux petites et moyennes entreprises Programme n° 864 59 -->
 
 ### PROGRAMME 864
 
@@ -1357,7 +1309,6 @@ Quatre nouveaux dossiers sont actuellement en cours d'instruction.
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Prêts aux petites et moyennes entreprises Programme n° 864 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1374,7 +1325,6 @@ Le programme permet le renforcement des moyens mis à disposition d’OSEO. Il c
 Il a permis à OSEO d’assurer notamment la distribution des contrats de développement participatif (CDP). Les CDP sont des prêts de long terme sans garantie octroyés aux PME et aux ETI (entreprises de taille intermédiaire) nécessitant le renforcement de leurs fonds propres. Le développement des CDP vise à favoriser la croissance interne et externe des entreprises afin de favoriser le développement en France d’entreprises de taille intermédiaire.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2010 Prêts aux petites et moyennes entreprises CRÉDITS DU PROGRAMME Programme n° 864 61 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1407,7 +1357,6 @@ Il a permis à OSEO d’assurer notamment la distribution des contrats de dével
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Prêts aux petites et moyennes entreprises Programme n° 864 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 <!-- tableau id=p062-t236 pages=62 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1425,7 +1374,6 @@ Il a permis à OSEO d’assurer notamment la distribution des contrats de dével
 (*) y.c. FDC et ADP
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2010 Prêts aux petites et moyennes entreprises CRÉDITS DU PROGRAMME Programme n° 864 63 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1458,7 +1406,6 @@ Il a permis à OSEO d’assurer notamment la distribution des contrats de dével
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Prêts aux petites et moyennes entreprises Programme n° 864 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1472,7 +1419,6 @@ Il a permis à OSEO d’assurer notamment la distribution des contrats de dével
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 864 Prêts aux petites et moyennes entreprises 65 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1485,7 +1431,6 @@ Il permet ainsi à OSEO d’assurer notamment la distribution des contrats de d�
 ACTION n° 01 : Prêts aux petites et moyennes entreprises
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Prêts aux petites et moyennes entreprises Programme n° 864 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1505,7 +1450,6 @@ ACTION n° 01 : Prêts aux petites et moyennes entreprises
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 864 Prêts aux petites et moyennes entreprises 67 -->
 
 <!-- tableau id=p067-t180 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1540,7 +1484,6 @@ ACTION n° 01 : Prêts aux petites et moyennes entreprises
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Prêts aux petites et moyennes entreprises Programme n° 864 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 ### JUSTIFICATION PAR ACTION
 

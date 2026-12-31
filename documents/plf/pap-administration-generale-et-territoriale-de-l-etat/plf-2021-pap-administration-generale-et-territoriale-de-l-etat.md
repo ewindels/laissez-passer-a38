@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -154,7 +153,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## ADMINISTRATION GÉNÉRALE ET TERRITORIALE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -179,7 +177,6 @@ L’exercice de ces missions sera facilité grâce au maintien des effectifs au 
 Le programme sera également mobilisé pour s’inscrire dans la priorité fixée le Président de la République en matière de développement du réseau France Services.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Administration générale et territoriale de l'État Mission 9 -->
 
 ### Le programme 232 « Vie politique, cultuelle et associative »
 
@@ -210,7 +207,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### OBJECTIF 2 : Optimiser les conditions de délivrance de titres fiables et l'efficacité des services de délivrance de titres (P354)
 
@@ -260,7 +256,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Administration générale et territoriale de l'État Mission 11 -->
 
 <!-- tableau id=p011-t131 pages=11 -->
 - **Titre** : Indicateur 4.3 : Dépenses de fonctionnement par agent (P354)
@@ -307,7 +302,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -348,7 +342,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -381,7 +374,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p014-t140 pages=14 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -412,7 +404,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Administration générale et territoriale de l'État Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -446,7 +437,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 <!-- tableau id=p016-t140 pages=16 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -488,7 +478,6 @@ En outre, le programme continuera en 2021 à veiller à la modernisation et à l
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale de l'État Programme n° 354 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -521,7 +510,6 @@ Pour l’exercice 2021, la stratégie du programme 354 comprendra les priorités
 - Satisfaire les besoins pour faire face à la crise sanitaire, notamment en matière d’équipements et matériels de protection, de nettoyage et de postes informatiques nomades pour favoriser le recours au télétravail et maintenir la capacité d’accueil des usagers au sein des préfectures ;
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Administration territoriale de l'État Programme n° 354 19 -->
 
 - Consolider la capacité d’action départementale servie par les agents supportés par le programme 354, par le service directement rendu aux usagers, particuliers ou professionnels et collectivités territoriales, ainsi que par la coordination des politiques publiques comme de la gestion de crise. Depuis 2010, les flux migratoires ont nécessité que les services étrangers des préfectures soient renforcés pour relever les défis qui pèsent sur l’instruction des titres de séjour, la gestion de l’asile et la maîtrise de l’immigration irrégulière. En 2021, les services étrangers devront adapter leur organisation au déploiement progressif de l’administration numérique pour les étrangers en France (ANEF) qui aura pour effet, à terme, de dématérialiser l’ensemble des procédures administratives concernant les étrangers. La réforme de la carte nationale d’identité électronique constitue par ailleurs une réforme administrative qui engagera une très forte mobilisation des 27 centres d’expertises et de ressources des titres concernés sur l’ensemble du territoire métropolitain et ultra-marin.
 
@@ -566,7 +554,6 @@ INDICATEUR 2.2 Taux de dossiers de fraude documentaire détectés par les centre
 ### INDICATEUR 5.1 Taux de féminisation dans les primo-nominations
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -613,7 +600,6 @@ Il permet :
 Dans le cadre des PPI, les préfectures organisent des exercices de sécurité civile. L’anticipation des risques et la préparation aux crises sont donc évaluées par le suivi du « taux d’exercices de sécurité civile réalisés dans les délais réglementaires sur les sites soumis à plan particulier d’intervention (PPI) ». Cet indicateur permet de mesurer le respect de la périodicité des exercices de mise en œuvre des PPI. Ces exercices sont obligatoires tous les 3 ou 5 ans, selon le type d’installation (SEVESO II seuil haut, stockage souterrain, autre).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 21 -->
 
 #### 2. la prévention des risques d’incendie dans les établissements recevant du public (ERP) et les immeubles de grande hauteur (IGH)
 
@@ -652,7 +638,6 @@ Cet indicateur est renseigné semestriellement.
 Au regard de la relative stabilité du résultat de cet indicateur ces dernières années, la prévision 2020 actualisée est maintenue à 80 %. La majorité des départements parviennent à réaliser un exercice pour chacun des sites soumis à PPI dans les délais réglementaires (3 ou 5 ans selon la nature de l’installation). Cependant, l’évolution permanente de la réglementation (en particulier de SEVESO III), et par conséquent, de la liste des sites soumis à PPI, ainsi que la présence d’un nombre important d’installations à risque dans quelques départements rendent difficile une amélioration significative. C’est pourquoi, l’objectif cible de 80 % parait adapté pour 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR mission 1.2 – Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d'immeubles de grande hauteur
 
@@ -693,7 +678,6 @@ Dans le contexte de crise sanitaire en 2020, une grande partie des visites péri
 Dès lors, une partie des visites programmées en 2020 a été reportée, report qui sera lissé sur plusieurs années (possibilité ouverte par l’arrêté du 24 juillet 2020 portant possibilité de report des visites périodiques d'établissement recevant du public). Le retard cumulé aura un impact jusqu’en 2023, particulièrement sur les territoires des plus grandes métropoles et pour les préfectures ayant déjà des résultats dégradés. Compte tenu de la limitation dans l’arrêté du 24 juillet 2020 de la durée maximale du report à deux ans (uniquement pour les ERP ne disposant pas de locaux à sommeil, sous avis favorable, et ayant une périodicité normale de trois ans) et du lissage des reports de visites jusqu’en 2023, l’indicateur cible se rapprochera de la normale à cette échéance. Sur ces bases, les prévisions ont été revues à la baisse pour 2020 (80 %) et 2021 (85 %) avec une valeur cible pour 2023 fixée à 90 %, soit un niveau inférieur au taux de réalisation de 2019 (94,3 %).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 23 -->
 
 ### OBJECTIF mission
 
@@ -728,7 +712,6 @@ Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -775,7 +758,6 @@ Une demande de titre est qualifiée de frauduleuse dès lors que le CERT ou la p
 Pour éviter un double comptage, le périmètre de l’indicateur ne tient plus compte depuis 2020 des signalements faits au Procureur de la République, suite à la découverte de ces fraudes, en application de l’article 40 du code de procédure pénale.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 25 -->
 
 Les demandes de titres considérées par cet indicateur sont les demandes de CNI, passeports, permis de conduire, certificats d’immatriculation instruites par les CERT et les titres de séjour instruits par les préfectures.
 
@@ -822,7 +804,6 @@ Il s’agit de mesurer le déploiement de cet outil permettant de dématérialis
 Le travail de sensibilisation des collectivités, EPCI et établissements publics locaux se poursuit.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 3.1 – Taux de contrôle des actes des collectivités locales et établissements publics
 
@@ -862,7 +843,6 @@ L’année 2020 devrait être marquée par la mise en œuvre de la procédure di
 Par ailleurs, la prévision 2021 ainsi que la cible 2023 du 1 er sous-indicateur sont ramenées à 90 %, en raison d’une diminution du résultat constatée ces dernières années (baisse du taux de 1,7 point entre 2018 et 2019).  Les valeurs cible de cet indicateur ont déjà été abaissées par le passé afin de laisser aux préfets une marge de manœuvre suffisante pour qu’ils puissent assurer sur les actes non prioritaires un contrôle adapté aux circonstances. Cet ajustement de la cible permettra aux préfets de continuer à bénéficier de cette marge. La baisse de la prévision pour 2021 et 2023 a également des motifs plus structurels, sauf révision des schémas d’emplois appliqués aux préfectures. En effet, la mission du contrôle de légalité, définie comme mission prioritaire selon les orientations du PPNG de 2015, pâtit d’un contexte général de tension sur la masse salariale. Du fait d’arbitrages rendus nécessaires par cette contrainte, les effectifs de la mission « contrôle de légalité » ont subi dès 2019 une inflexion de leur trajectoire par rapport aux prévisions initiales. C’est pourquoi la cible est ramenée à 90 %.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 27 -->
 
 #### Taux de contrôle des actes budgétaires des collectivités locales et établissements publics
 
@@ -903,7 +883,6 @@ La DGCL a répondu aux nouvelles contraintes créées par la situation sanitaire
 Ces difficultés ponctuelles ne remettent pas en cause une tendance plus profonde de progression de la télétransmission. A cet égard, la période de confinement a probablement renforcé l’attrait pour la télétransmission. En outre, la décision ayant été prise de ne pas reporter la date d’entrée en vigueur des dispositions de la loi NOTRe faisant obligation de télétransmettre les actes au préfet au titre du contrôle de légalité, les collectivités concernées (régions, départements communes de plus de 50 000 habitants, EPCI à fiscalité propre) ont dû prendre leurs dispositions pour se conformer à cette obligation dès le 7 août 2020. L’anticipation de cette obligation a pu contribuer à accroître le taux de télétransmission dont la prévision actualisée pour 2020 est maintenue à 64 %.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les dispositions de la loi NOTRe seront appliquées en année pleine pour la première fois en 2021. Sur ces bases, la prévision du nombre d’actes télétransmis pour 2021 s’établit à 68 %, ce qui devrait constituer, à droit constant, un plateau. Ce dernier ne pourra ensuite être dépassé que dans l’hypothèse où les collectivités non soumises à l’obligation de télétransmission se tourneront massivement vers ce mode de transmission.
 
@@ -938,7 +917,6 @@ Périmètre pris en compte : la métropole et l’outre-mer. La préfecture de 
 Cet indicateur est calculé au niveau de l’administration centrale (par la DMAT).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -986,7 +964,6 @@ Comparé au montant prévisionnel, le ratio d’efficience bureautique actualis�
 - l’augmentation des dépenses de bureautique dans le cadre du développement du télé-travail lié à la crise de la Covid-19.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Pour l’exercice 2021 (à périmètre constant), le montant prévisionnel de ce ratio est estimé à 650 €/postes de travail. Cette évolution s’explique par la prise en compte des besoins de systèmes d'information exprimés dans le cadre de la création des SGC et de la poursuite de l’effort en matière d’acquisition de postes informatiques dans le cadre du développement du télé-travail.
 
@@ -1028,7 +1005,6 @@ Pour l’exercice 2021 (à périmètre constant), le montant prévisionnel de ce
 Remarque : le coût moyen des dépenses de fonctionnement et le ratio d'efficience bureautique comporte des sous-jacents communs. L'addition de ces deux coût moyens (euros/ETPT ou euros/PT) comptabilise donc deux fois ces mêmes sous-jacents.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 31 -->
 
 ### INDICATEUR mission transversal *
 
@@ -1080,7 +1056,6 @@ Pour 2021, le ratio devra tenir compte de la mise en œuvre des SGC dans le cadr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -1125,7 +1100,6 @@ Concernant le ratio entretien courant /SUN : en 2020 le ratio évolue significat
 En 2021 et au-delà, le ratio reste stable. Il est en effet projeté de minorer annuellement à compter de 2021 la dépense d’entretien courant à hauteur des gains estimés en surfaces, soit -1,5 % en 2021, -3,0 % en 2022 et – 4,5 % en 2023 plus l’inflation. Cet objectif est ambitieux, ce poste de dépense s’élevant tendanciellement. Ainsi, afin de stabiliser l’évolution de ce sous-indicateur, les dépenses d’entretien courant doivent être réduites au-delà du taux de baisse attendu des surfaces soutenues.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 33 -->
 
 ### INDICATEUR mission 4.6 – Taux de sites en multi-occupation sur le périmètre de l'ATE
 
@@ -1174,7 +1148,6 @@ Précisions méthodologiques
 Cet indicateur traduit l'effort de mutualisation des parcs automobiles conduit par les préfets de régions. Il est déterminé par région, le préfet en fixant la cible. La SDAT fait la synthèse nationale des indicateurs régionaux.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Sources des données : synthèse réalisée par la SDAT d'après les données déclaratives réalisées par les SGAR.
 
@@ -1223,7 +1196,6 @@ Mode de calcul  : au ministère de l’intérieur, la parité des personnes occ
 Le calcul de la parité est réalisé en tenant compte du nombre de femmes nommées pour la première fois sur un poste, relevant d’un des quatre types d’emploi de la filière préfectorale et territoriale de l’État, sur le nombre total de personnes nommées pour la première fois, depuis le début de l’année exprimé en pourcentage.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 35 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1234,7 +1206,6 @@ A compter de 2021, le périmètre comprend également les emplois de la filière
 La cible retenue pour 2023 est conforme au dispositif de la loi du 12 mars 2012, qui impose pour mémoire un taux minimum de 40 % personne de chaque sexe parmi les personnes nommées pour la première fois aux principaux emplois de l’encadrement supérieur et dirigeant de l’État, des collectivités territoriales et de la fonction publique hospitalière.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1269,7 +1240,6 @@ La cible retenue pour 2023 est conforme au dispositif de la loi du 12 mars 2012,
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 37 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1302,7 +1272,6 @@ La cible retenue pour 2023 est conforme au dispositif de la loi du 12 mars 2012,
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p038-t226 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1323,7 +1292,6 @@ La cible retenue pour 2023 est conforme au dispositif de la loi du 12 mars 2012,
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1356,7 +1324,6 @@ Les transferts entrants regroupent 6 grandes thématiques de la réforme de l'OT
 - La réforme spécifique à l'organisation des services de l'État (OSE) en Guyane, en vigueur depuis le 1 er janvier 2020, se décline par 13 transferts concernant deux mouvements de populations. D'une part, la nouvelle organisation repose sur des postes d'encadrement supérieur classés en emplois de directeurs de l'administration territoriale de l'État (DATE) dont le portage budgétaire est assuré par le programme 354. Ce premier mouvement repose sur 6 transferts (issus des programmes 124 pour le ministère des solidarités et de la santé ; 155 pour le ministère du travail, de l’emploi et de l’insertion ; 215 pour le ministère de l'agriculture et de l'alimentation ; 217 pour le ministère de la transition écologique ; 224 pour le ministère de la culture ; 134 pour le ministère de l'économie, des finances et de la relance) afin de créer 12 emplois DATE à la tête des nouveaux services de l'État en Guyane pour un total de 1,9 M€. D'autre part, les mêmes programmes ainsi que les programmes 214 du ministère de l’éducation nationale, de la jeunesse et des sports et 156 du ministère des comptes publics contribuent à 7 transferts dans le cadre de la mutualisation des fonctions support pour un total de +106 ETPT et 7,1 M€ ;
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Les secrétariats généraux communs métropolitains, après un premier transfert (+1803 ETPT et 104,5 M€) en 2020, bénéficient d'un complément d'effectifs en PLF pour 2021 du fait des travaux de préfiguration menés dans chaque département pour un total de +89 ETPT et 5,1 M€ reposant sur 4 transferts issus des programmes 206 (ministère de l’agriculture et de l’alimentation), et 217 (ministère de la transition écologique) et 124 (ministère des solidarités et de la santé). Les effectifs (+13 ETPT) des fonctions supports issus de la branche départementale des directions régionales et départementales de la jeunesse, des sports et de la cohésion sociale (DRDJSCS) sont intégrés aux SGC qui bénéficient également d'un complément d'effectifs (+23 ETPT) fondé sur les discussions préparatoires à la mise en place de ces nouveaux services ;
 
@@ -1383,7 +1350,6 @@ S’agissant du hors titre 2 (3 transferts entrants et 5 transferts sortants), l
 - Le transfert sortant à la direction du numérique (DNUM) du ministère de l’intérieur (programme 216) des crédits relatifs aux accès au réseau interministériel de l’État (RIE) des DDI, qui complètent le transfert de 2 M€ opéré en LFI pour 2020 (1 M€), ainsi que le transfert des crédits relatifs aux offres de services interministérielles (-0,18 M€). La DNUM unifiera donc désormais définitivement ces crédits.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 41 -->
 
 <!-- tableau id=p041-t164 pages=41-42 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -1431,7 +1397,6 @@ S’agissant du hors titre 2 (3 transferts entrants et 5 transferts sortants), l
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p042-t375 pages=42-43 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1473,7 +1438,6 @@ S’agissant du hors titre 2 (3 transferts entrants et 5 transferts sortants), l
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 43 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1500,7 +1464,6 @@ En parallèle de ce tendanciel, le programme bénéficie des réformes de l'OTE 
 Une correction technique de 15 ETPT correspond au rebasage d'emplois d'apprentis, ventilés entre les agents administratifs de catégorie C et les personnels techniques.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1554,7 +1517,6 @@ Les services régionaux regroupent les emplois suivants :
 - gestionnaires budgétaires du programme 354.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 45 -->
 
 Les services départementaux regroupent les effectifs des préfectures, des sous-préfectures, des secrétariats généraux communs ainsi que les représentations de l’État dans les collectivités d’outre-mer, ainsi que les membres du corps préfectoral. Ces effectifs représentent 96 % des moyens humains du programme.
 
@@ -1593,7 +1555,6 @@ Nombre d'apprentis pour l'année scolaire 2020-2021 :  300
 Le programme 354 maintient son objectif de 300 apprentis présents dans le réseau de l’administration territoriale depuis 2017. Ces apprentis sont présents à 76 %, principalement sur des fonctions administratives, essentiellement auprès des ressources humaines ainsi que des coordinations des politiques publiques, et 24 % sur des missions techniques.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p046-t184 pages=46 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1653,7 +1614,6 @@ La catégorie des dépenses de personnels affectées au versement des prestation
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 47 -->
 
 Pour 2021, la prévision de consommation de masse salariale intègre notamment (titre 2 hors CAS) :
 
@@ -1686,7 +1646,6 @@ L’ensemble des catégories connaît un coût d’emploi d’entrée inférieur
 Cette prévision des coûts d'entrée et de sortie sera susceptible d'évoluer en cours d'exercice 2021 avec la mise en place des nouveaux services dans le cadre de la réforme de l'organisation territoriale de l’État. Cette évolution importante du périmètre du programme est susceptible de faire évoluer les coûts des catégories d'emplois, particulièrement au sein de la population des agents techniques affectés au sein des secrétariats généraux communs.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1726,7 +1685,6 @@ Le programme 354 déploiera 9 mesures catégorielles nouvelles en 2021, dont 4 m
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 49 -->
 
 Les crédits d'action sociale concernent :
 
@@ -1737,7 +1695,6 @@ Les crédits d'action sociale concernent :
 - pour l'ensemble des agents, le financement d'expérimentation de dispositifs de médecine de prévention sur les territoires qui en sont dépourvus.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1784,7 +1741,6 @@ L’application COMEDEC, plate-forme informatique d’échanges de données d’
 Jusqu’en 2016, les dépenses COMEDEC étaient globalisées avec les autres télé-services tels que les timbres fiscaux dématérialisés pour un total de 14,8 M€ en AE et 13,9 M€ en CP. A partir de 2017, la comptabilisation des opérations par centres de responsabilité budgétaire permet d’isoler les dépenses COMEDEC.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 51 -->
 
 Les exercices de 2018 à 2021 intègrent :
 
@@ -1821,7 +1777,6 @@ La volumétrie des demandes réalisées par les notaires a suivi une courbe de p
 Ces recettes permettent notamment le versement de l’aide aux communes, soit de 3,2 M€ en 2019, prévu par le décret du 6 mai 2017 relatif à l’état civil.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -1850,7 +1805,6 @@ La plupart des engagements non couverts au 31/12/2020 concernent des loyers issu
 Le rythme des décaissements à venir tient compte, pour les opérations immobilières, de l'état d'avancement des travaux et, pour les baux et marchés pluriannuels, de l'échelonnement des paiements prévus dans les contrats.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1898,7 +1852,6 @@ La sécurité des biens et des personnes est une notion large qui comprend plusi
 Cette action n’est pas affectée par les transferts liés à la réforme de l’OTE. L’évolution des crédits (soit une diminution de la masse salariale de l’ordre de 0,6 %) découle des économies liées aux effets du schéma d’emplois.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 23,6 %
 
@@ -1932,7 +1885,6 @@ Cette action couvre les domaines suivants :
 - le suivi des associations.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 55 -->
 
 <!-- tableau id=p055-t150 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1981,7 +1933,6 @@ Ces crédits proviennent :
 - de la participation de l'ANTS aux dépenses supportées par l'administration territoriale pour la production des titres sécurisés (achat de consommables, maintenance). Les montants de rattachement prévus sont de 6 M€ en 2020, contre 22,9 M€ en 2019, du fait de la cessation progressive de la production de la carte nationale d’identité (CNI) et du lancement, en août 2021, de la CNIe en application du règlement européen 2019/1157 du 20 juin 2019.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 5,1 %
 
@@ -2028,7 +1979,6 @@ Le pilotage territorial des politiques gouvernementales recouvre à la fois le m
 Ce dernier volet, recensé comme une mission prioritaire par le ministère de l'Intérieur dans le cadre des travaux du PPNG, a pour objectif de tenir compte des enjeux particuliers de chaque territoire selon des axes de travail définis collégialement dans le cadre du comité de l'administration régionale puis déclinés au niveau départemental et infra-départemental.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 57 -->
 
 A cette fin, l'action n°4 regroupe les emplois :
 
@@ -2068,7 +2018,6 @@ L’action 5 supporte les emplois et les dépenses de personnel dédiés aux fon
 L'action 5 regroupe également les crédits de fonctionnement des préfectures et sous-préfectures, des SGAR, des DDI et directions régionales métropolitaines et des directions ultramarines. Au total, elle supporte les moyens de fonctionnement courant d'environ 80 000 agents. Ces dépenses s’entendent comme les moyens quotidiennement nécessaires à la bonne marche des services, dont notamment les dépenses relatives aux parcs informatique et automobile. Elles intègrent également les frais d’organisation et de communication de manifestations publiques. Ces moyens concourent à la réalisation des politiques publiques ministérielles mises en œuvre par les services déconcentrés de l’État. A contrario, l’action 5 ne porte pas les crédits spécifiques liés aux missions techniques des services.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p058-t188 pages=58 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2137,7 +2086,6 @@ Fonctionnement courant autres -2 %
 Formation et concours 3 %
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 59 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
 | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
@@ -2224,7 +2172,6 @@ Cette évolution s’explique par les transferts, plus particulièrement :
 - l’impact des transferts sortants de crédits vers le programme 214 pour la constitution des DRAJES (-0,35 M€) et des DRARI (-0,03 M€) répartis sur l’ensemble des postes ;
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - l’extension aux moyens de fonctionnement de la direction des finances publiques de la Guyane (0,03 M€) répartie sur l’ensemble des postes.
 
@@ -2278,7 +2225,6 @@ Au titre de l’État occupant, le périmètre immobilier soutenu est celui de l
 Le programme assure l’entretien immobilier courant du périmètre précité. Les travaux d’entretien courant peuvent également comprendre une participation aux opérations de rationalisation d’implantations immobilières. Les frais de recloisonnements ou de câblages informatiques nécessaires correspondent par exemple également à des dépenses de l’occupant.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 61 -->
 
 En application de la circulaire du Premier ministre du 12 juin 2019 relative à l'organisation territoriale de l’État (OTE), certaines surfaces occupées pourront être libérées par les agents des missions de sport, jeunesse, éducation populaire et vie associative transférés au 1er janvier 2021 des DR(D)JSCS et DDCS(PP) vers les services académiques de l'éducation nationale. En l'absence de schéma de relocalisation connu par le responsable de programme, il n'a pas été tenu compte de cette évolution dans le présent document.
 
@@ -2327,7 +2273,6 @@ En août 2020, l’ensemble des services inclus dans le périmètre cumule un to
 L’action 6 bénéficie de fonds de concours et d’attributions de produits d’un montant évalué pour 2021 à 1,1  M€. Ces crédits proviennent du fonds de concours «Participation contractuelle au financement de divers travaux d'équipement et dépenses de fonctionnement ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p062-t150 pages=62 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2417,7 +2362,6 @@ Cette évolution s’explique par la prise en compte de transferts :
 - l’impact positif des transferts relatifs au fonctionnement de la DFiP de Guyane (+0,34 M€) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 63 -->
 
 - l’impact positif du transfert relatif aux surcoûts du projet immobilier de regroupement des services à Besançon (+0,51 M€).
 
@@ -2499,7 +2443,6 @@ Travaux 15 %
 [^5]: 5 %
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p064-t114 pages=64 -->
 | LFI 2020 › AE | LFI 2020 › CP | PLF 2021 › AE | PLF 2021 › CP | Variation en CP (valeur) |
@@ -2582,7 +2525,6 @@ Dans ce cadre, et par grande thématique d’investissement, les principales op�
 - la restructuration du hall d’accueil de la préfecture de Seine-et-Marne (77).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 65 -->
 
 Hors activités du PNE, les travaux du propriétaire du réseau préfectoral sont assurés en régions par une enveloppe d’investissement déconcentrée (EMIR).
 
@@ -2593,7 +2535,6 @@ En comparaison avec la LFI 2020, l’évolution la plus notable est constituée 
 L’action 6 bénéficie de fonds de concours et d’attributions de produits d’un montant évalué pour 2021 à 1,1  M€. Ces crédits proviennent du fonds de concours «  Participation contractuelle au financement de divers travaux d'équipement et dépenses de fonctionnement ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2625,7 +2566,6 @@ L’action 6 bénéficie de fonds de concours et d’attributions de produits d�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 67 -->
 
 <!-- tableau id=p067-t140 pages=67 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2645,7 +2585,6 @@ L’action 6 bénéficie de fonds de concours et d’attributions de produits d�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2021 -->
 
 ## OPÉRATEURS
 
@@ -2684,7 +2623,6 @@ L’article 44 du décret du 6 mai 2017 relatif à l’état civil a ainsi modif
 - de la fourniture de services permettant la dématérialisation des démarches administratives pour effectuer une demande de titre et l’identification électronique ;
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 Administration territoriale de l'État OPÉRATEURS Programme n° 354 69 -->
 
 - de la transmission de données à partir de traitements d’informations dont elle est chargée, notamment dans le but de renforcer la lutte contre la fraude sur les justificatifs.
 
@@ -2721,7 +2659,6 @@ Des fragilités ont été constatées sur certains systèmes d’information. Il
 Le Règlement (UE) 2019/1157 du Parlement européen et du Conseil du 20 juin 2019 relatif au renforcement de la sécurité des cartes d'identité des citoyens de l'Union et des documents de séjour délivrés aux citoyens de l'Union et aux membres de leur famille exerçant leur droit à la libre circulation impose la conception et le déploiement d’une CNIe le 2 août 2021.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2021 -->
 
 Pour faire face à l’échéance de 2021 et, par ailleurs, pour permettre à l’usager de disposer d’une identité numérique de niveau élevé, l’ANTS doit contribuer au développement et à la maintenance des dispositifs de gestion de l’identité numérique adossée à la CNIe à savoir :
 
@@ -2762,7 +2699,6 @@ La mise en œuvre de cet accord-cadre porte sur :
 L’ANTS poursuit l’optimisation de la chaîne de délivrance des CNI et des passeports en assurant le déploiement de nouveaux dispositifs de recueil. L’ANTS concentre par ailleurs ses efforts sur le suivi de la qualité et du respect des délais de production par l’Imprimerie nationale.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Administration territoriale de l'État OPÉRATEURS Programme n° 354 71 -->
 
 Autres activités de l’Agence : L’ANTS poursuivra, en 2021, ses partenariats pour développer de nouvelles applications en matière de titres sécurisés et de dématérialisation. Entre autres :
 
@@ -2805,7 +2741,6 @@ Le contrat d’objectifs et de performance couvrant la période 2018-2020 poursu
 - la poursuite de l’action de l’ANTS en matière d’efficacité et de pilotage.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2021 -->
 
 Les travaux ont été engagés en vue de l’élaboration du COP 2021-2023.
 
@@ -2845,7 +2780,6 @@ Parmi les ressources de l’agence, les sommes perçues au titre de la redevance
 Pour 2020, le budget initial de l’agence prévoit une redevance à hauteur de 32,3  M€ sur la base d’une estimation de production de 11,7 millions de certificats d’immatriculation. Pour 2021, la redevance devrait être d’un montant similaire.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Administration territoriale de l'État OPÉRATEURS Programme n° 354 73 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2876,7 +2810,6 @@ Le plafond d’emplois de l’ANTS pour le PLF pour 2021 est augmenté de 6 ETPT
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2907,7 +2840,6 @@ Les dépenses du plan de lutte contre la radicalisation supportées par le progr
 ### INDICATEUR 1.1 Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique cultuelle et associative Programme n° 232 77 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2948,7 +2880,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2981,7 +2912,6 @@ Cette prévision du coût moyen par électeur s’appuie sur une projection réa
 - au nombre d’électeurs inscrits sur les listes électorales.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique cultuelle et associative Programme n° 232 79 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3012,7 +2942,6 @@ Cette prévision du coût moyen par électeur s’appuie sur une projection réa
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3041,7 +2970,6 @@ Cette prévision du coût moyen par électeur s’appuie sur une projection réa
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique cultuelle et associative Programme n° 232 81 -->
 
 <!-- tableau id=p081-t226 pages=81 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3063,7 +2991,6 @@ Cette prévision du coût moyen par électeur s’appuie sur une projection réa
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3094,7 +3021,6 @@ Le poste de dépenses consacré au financement public des groupements et partis 
 Une diminution des dépenses Hors Titre 2 de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) est prévue en PLF 2021 compte tenu de l'engagement d'un nouveau bail en gestion 2020. En revanche, une hausse des dépenses de personnel découle à la fois du report de charges consécutif au calendrier électoral des municipales de 2020 dans le contexte de la crise sanitaire et d'un calendrier électoral dense en 2021 qui impliquera un contrôle des comptes de campagne des élections départementales et régionales.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 83 -->
 
 <!-- tableau id=p083-t136 pages=83 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -3139,7 +3065,6 @@ L’augmentation de ce plafond d’emplois est liée à 2 facteurs :
 - la CNCCFP aura pour mission de poursuivre l’instruction des comptes des élections municipales de 2020, compte tenu de la modification du calendrier électoral provoquée par la crise sanitaire de la Covid-19 mais également de contrôler les comptes de campagne des candidats aux élections départementales et régionales de mars 2021. Ces élections sont avec les élections municipales les plus lourdes en termes de volumétrie, nécessitant un renfort important du service du contrôle et des affaires juridiques (SCAJ) pour respecter les délais de contrôle prévus par le code électoral ; par ailleurs, la commission devra assurer le contrôle de l’état des dépenses de la deuxième consultation sur l'accession de la Nouvelle-Calédonie à la pleine souveraineté ainsi que le contrôle des comptes des élections sénatoriales ;
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - comme chaque année, la commission aura pour mission de vérifier le respect par les partis politiques de leurs obligations légales telles qu’édictées par la loi du 11 mars 1988 relative à la transparence financière de la vie politique. Le nombre de partis politiques astreints au dépôt d’un compte est en augmentation de près de 50 % sur les 5 dernières années (de 408 partis en 2014 à 600 en 2020).
 
@@ -3187,7 +3112,6 @@ Les emplois du programme, rattachés à la CNCCFP, relèvent de l’action 3. Po
 Aucun apprenti n'est prévu pour l'année scolaire 2020-2021
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 85 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -3255,7 +3179,6 @@ Les crédits destinés au financement du CAS Pensions du programme s’élèvent
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant des crédits de titre 2 du programme 232 dépend principalement du calendrier électoral. En effet, 81  % de ces crédits seront consommés en 2021 sous forme d’indemnités dans le cadre de l’organisation des scrutins par le ministère de l’intérieur.
 
@@ -3290,7 +3213,6 @@ Par rapport à 2020, les crédits du programme font l’objet :
 Les dépenses d’action sociale comprennent la restauration, la médecine de prévention, la formation des agents et l’externalisation de la gestion des dossiers de chômage. Ces dépenses d’action sociale sont à destination des agents permanents et temporaires de la CNCCFP.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 87 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3334,7 +3256,6 @@ Les restes à payer concernent essentiellement les dépenses liées à l'organis
 - 0,8 M€ de commande de matériel électoral (cartes électorales, enveloppes de propagande, enveloppes de scrutins, etc.) ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - 0,6 M€ au titre des diverses dépenses de l'administration centrale et des préfectures ;
 
@@ -3349,7 +3270,6 @@ Les restes à payer concernent essentiellement les dépenses liées à l'organis
 - 0,2 M€ de subventions aux cultes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 89 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3391,7 +3311,6 @@ La répartition de cette fraction entre les partis bénéficiaires s’effectue 
 La loi du 6 juin 2000 modifiée, tendant à favoriser l’égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2 % du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à 150 % de cet écart, depuis l’entrée en vigueur des dispositions de la loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes. Cette diminution n’est pas applicable aux partis ou groupements politiques n’ayant présenté des candidats qu’en outre-mer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La seconde fraction de l’aide publique est réservée aux partis et groupements politiques bénéficiaires de la première fraction. Le montant de cette seconde fraction est réparti chaque année proportionnellement au nombre de députés et de sénateurs qui ont déclaré au bureau de leur assemblée, au cours du mois de novembre de l’année précédente, y être inscrits ou s’y rattacher.
 
@@ -3427,7 +3346,6 @@ Les crédits de l’action 2 « Organisation des élections » sont exécutés p
 Les crédits demandés au projet de loi de finances 2021 ont vocation à financer les élections départementales et régionales de mars 2021, les élections territoriales en Corse, Martinique et Guyane, ainsi que les différentes élections partielles qui pourraient se dérouler au cours de l’année.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 91 -->
 
 ### ACTION 2,0 %
 
@@ -3473,7 +3391,6 @@ La mission de contrôle de la commission supporte également les dépenses liée
 D’autre part 0,4 M€ en AE et 1,3 M€ en CP seront consacrés à la mission d’administration générale dont 0,9 M€ de CP serviront à régler le loyer engagé en 2020 ainsi que 0,1 M€ en AE/CP pour les charges fiscales rattachées. Le reste des dépenses d’administration générale de la commission concernera les dépenses de personnel (0,15  M€ en AE/CP) au premier rang desquelles l’action sociale, la médecine de prévention, la formation des agents et l’externalisation de la gestion des dossiers de chômage. Enfin, 0,15 M€ en AE/CP, sont prévus pour les dépenses de fluides, les fournitures et la sécurité physique de la commission.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 0,6 %
 
@@ -3514,7 +3431,6 @@ Les crédits d’intervention d’un montant de 1,3 M€ sont destinés, d’un
 La mise en œuvre du plan de lutte anti-terrorisme augmente les crédits d’intervention d’un montant de 0,8 M€. Cette enveloppe sera consacrée au financement de diplômes d’universités, et de recherches en islamologie et en sciences humaines et sociales sur l’islam de France.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 93 -->
 
 ### 1. Les diplômes d’universités de formation civile et civique
 
@@ -3545,7 +3461,6 @@ En 2021, le montant des crédits de recherche, à hauteur de 0,4 M€ en AE et 
 ### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3576,7 +3491,6 @@ En termes de gestion et de prévision budgétaire, la DLPAJ assure dans le cadre
 De plus, afin de renforcer le niveau de connaissance et de pilotage des contentieux des services déconcentrés, la DLPAJ, en lien avec la direction des systèmes d’information et de communication (DSIC), développe actuellement une nouvelle génération de l’application (SIAJ-NG) avec une ergonomie améliorée et permettant également la gestion des dossiers de protection fonctionnelle (PFE). Ce nouveau module permettra une gestion harmonisée des dossiers, d’affiner les analyses déjà menées sur les déterminants de cette dépense et de renforcer le pilotage des SGAMI par la DLPAJ. Le module PFE, dont le développement est désormais achevé, sera déployé auprès de l’ensemble des structures (DLPAJ et SGAMI) au cours du second semestre 2020.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION STRATÉGIQUE Programme n° 216 97 -->
 
 L’indicateur, mis en place par la DLPAJ et décliné en plusieurs sous-indicateurs, tend à mieux mesurer la réussite de ce plan d’action. Il permet ainsi d’évaluer le coût des litiges portés par le ministère de l’intérieur par grande thématique contentieuse (fonction assurantielle automobile ; protection fonctionnelle ; contentieux des étrangers  ; refus de concours de la force publique). Un sous-indicateur permet de mesurer le taux de réussite de l’État devant les juridictions administratives et judiciaires (hors contentieux des étrangers et refus de concours de la force publique).
 
@@ -3613,7 +3527,6 @@ Elle s’articule autour de quatre objectifs :
 Compte tenu du contexte particulier propre aux premiers mois de l’année 2020, le déploiement de cette nouvelle stratégie s’opérera de façon plus effective à compter du second semestre et au cours de l’année 2021.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Par ailleurs, les actions de soutien aux investissements soit dans les dispositifs de vidéo protection de voie publique, soit dans le cadre de la prévention des actes terroristes, seront maintenues.
 
@@ -3644,7 +3557,6 @@ Le ministère poursuivra en 2021 l’accompagnement des réformes et politiques 
 Enfin la direction des ressources humaines accompagnera les territoires dans leur recherche d’attractivité et de fidélisation des personnels, en travaillant avec les différents partenaires sur des méthodes adaptées à la diversité des situations.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION STRATÉGIQUE Programme n° 216 99 -->
 
 ### L’action sociale et la formation des personnels
 
@@ -3679,7 +3591,6 @@ Au niveau de l’administration centrale, le schéma pluriannuel de stratège im
 ### INDICATEUR 2.4 Efficience de la fonction achat
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3716,7 +3627,6 @@ S’agissant du taux de réussite pour les autres contentieux (hors contentieux 
 Concernant les prévisions de ce taux de réussite, il est maintenu à 80 % pour l’année 2020, 2021 et pour la cible 2023.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
 ### INDICATEUR mission 1.2 – Coût moyen de la fonction juridique du ministère de l'Intérieur
 
@@ -3784,7 +3694,6 @@ Ce nouveau sous-indicateur intègre également les coûts de gestion des dossier
 Chaque agent du ministère de l’intérieur peut bénéficier de la protection fonctionnelle prévue par la loi du 13 juillet 1983 portant droits et obligations des fonctionnaires. Il est donc nécessaire de calculer le coût de la protection rapporté à chaque agent du ministère de l’intérieur. Ce coût intègre à la fois les frais d’avocats, le coût des agents chargés du traitement de ces dossiers, principalement supporté par le programme 176 (ce qui n’est plus le cas depuis le 1 er janvier 2020 compte tenu du transfert d'ETPT opéré du programme 176 au programme 216 s'agissant des agents administratifs affectés dans les SGAMI hors Préfecture de police) ainsi que les éventuelles autres indemnisations (demande directe du fonctionnaire, remboursement au FGTI lorsque le fonctionnaire est indemnisé par celui-ci.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les prévisions 2020 et 2021 sont identiques à celle fixée pour 2019 dans la mesure où la dépense est mieux maîtrisée en 2019 et ce par la mise en place de bonnes pratiques telles que la passation de conventions d’honoraires d’avocats, une expérimentation depuis 2015 de la protection fonctionnelle sans avocat dans deux SGAMI. De plus, un nouveau module de l’outil SIAJ (suivi informatisé des affaires juridiques) relatif au traitement des demandes de protection fonctionnelle sera mis en place et fonctionnel au cours du second semestre 2020. Ce module a pour objectif de renforcer le pilotage des SGAMI en la matière et d’améliorer encore l’identification des déterminants de ce poste de dépense. Avec le déploiement de ce nouveau module, la fiabilité des données élémentaires constitutives de l’indicateur continuera à s’améliorer.
 
@@ -3807,7 +3716,6 @@ Les prévisions pour 2020 et 2021 sont en baisse par rapport à 2019. Le coût m
 Les prévisions pour 2020 et 2021 sont en hausse par rapport aux années précédentes. Les refus de concours initiés avant la prolongation de la trêve hivernale ayant été suspendus suite à l'épidémie de Covid-19, les bailleurs vont devoir être indemnisés et en conséquence, la dépense en matière de refus de concours risque d’augmenter.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 103 -->
 
 ### OBJECTIF
 
@@ -3860,7 +3768,6 @@ Compte tenu du confinement induit par la crise sanitaire, le taux de couverture 
 - le parcours des nouveaux A "adapté". En effet, ce cursus concerne désormais à la fois la dernière promotion des lauréats des recrutements PPNG de 2019 (1 session) et les deux cohortes de stagiaires IRA qui seront affectés au ministère de l’intérieur (suite à la réforme des IRA) ;
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 - la création de nouvelles structures, telles que le service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur (SAILMI), la direction du numérique (DNUM), et la nouvelle organisation des services de l’État (OSE) en Guyane, nécessite le déploiement de nouvelles formations à la prise de poste pour tous les agents concernés ;
 
@@ -3893,7 +3800,6 @@ L'écart entre la prévision du PAP 2020 (8,16 %) et la prévision actualisée
 L’objectif du ministère de l’intérieur est de poursuivre le recrutement de travailleurs en situation de handicap et de maintenir le taux d’emploi au-delà du taux légal fixé à 6 %. Pour la 7e année consécutive, cet objectif a été atteint avec toutefois une tendance à la baisse qui s'explique à la fois par le départ à la retraite de nombreux agents  bénéficiaires de l'obligation d'emploi et par une augmentation des effectifs de police soumis à des conditions d'aptitude physique lors de leur recrutement. De plus, à compter de 2020, un certain nombre de dépenses immobilières ne pourront plus être prises en compte dans le calcul du taux d'emploi légal.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 105 -->
 
 Le ministère prévoit en 2020 un taux d’emploi de 6,02 %, avec un nombre de bénéficiaires de l'obligation d'emploi de près de 10 500.
 
@@ -3948,7 +3854,6 @@ Ratio d’efficience bureautique
 Après une augmentation de la prévision 2019 en amélioration par rapport à la dernière estimation 2018 (qui ne prenait pas en compte l’exhaustivité de la dépense) du fait d’économies attendues dans le périmètre police et de la gendarmerie nationale, la prévision 2021 se stabilise.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Nombre de postes bureautiques
 
@@ -4015,7 +3920,6 @@ Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imputé
 Les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (programmes 104 et 303) et de la délégation à la sécurité et à la circulation routières (programme 207), non prises en compte antérieurement, sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par ce programme.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 107 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -4058,7 +3962,6 @@ Les cibles 2023 évoluent respectivement de 15 à 18 et de 8 à 10, conformémen
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -4077,7 +3980,6 @@ Le montant des économies achats réalisé en 2019 : Plusieurs facteurs sont à 
 La définition des objectifs pour 2020, 2021, 2022, 2023: la DAE a fixé un objectif 2020 identique à celui de 2019, soit 51,6 M€. Les objectifs pour les années suivantes devraient être du même niveau, avec toutefois deux points importants à soulever : le calcul de la cible des économies achats résulte du montant des achats du ministère sur l'année n-1, la cible peut donc varier d'une année à l'autre ; la crise sanitaire actuelle aura des impacts sur l'évaluation de la performance économique des achats.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 109 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4116,7 +4018,6 @@ La définition des objectifs pour 2020, 2021, 2022, 2023: la DAE a fixé un obje
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -4153,7 +4054,6 @@ La définition des objectifs pour 2020, 2021, 2022, 2023: la DAE a fixé un obje
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 111 -->
 
 <!-- tableau id=p111-t226 pages=111 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -4177,7 +4077,6 @@ La définition des objectifs pour 2020, 2021, 2022, 2023: la DAE a fixé un obje
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4210,7 +4109,6 @@ Le programme 216 intègre, pour le PLF 2021, différentes mesures de transfert q
 Afin de permettre l'optimisation de la fonction d'assureur automobile exercée par la DLPAJ et les SGAMI pour les véhicules de la flotte opérationnelle du ministère de l'intérieur (police et gendarmerie nationales, sécurité civile), un nouveau service d'assurance automobile du ministère de l'intérieur (SAAMI) a été mis en place à compter du 4 septembre 2020. Ce service à compétence nationale (SCN), rattaché à la DLPAJ, est en charge du traitement des accidents causés ou subis par des véhicules opérationnels du ministère, en lieu et place des différents SGAMI intervenant aujourd'hui sur cette mission.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 113 -->
 
 Dans ce cadre, les sous actions « 0216-06-07 Accidents de la circulation : règlements amiables » et « 0216-06-08 Accidents de la circulation : contentieux » seront supprimées au profit des sous actions suivantes : « 0216-06-12 Accidents de la circulation : dommages corporels » et « 0216-06-13 Accidents de la circulation : dommages matériels ».
 
@@ -4244,7 +4142,6 @@ Dans ce cadre, les sous actions « 0216-06-07 Accidents de la circulation : rè
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p114-t136 pages=114 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4291,7 +4188,6 @@ Dans ce cadre, les sous actions « 0216-06-07 Accidents de la circulation : rè
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 115 -->
 
 En 2020, le plafond d’emplois du programme 216 comptait 11 629 ETPT. Le plafond d’emplois 2021 s’établit à 11 477 ETPT : il tient compte du solde des transferts (-4 ETPT) et de l’impact des schémas d’emplois 2020 et 2021 (-148 ETPT).
 
@@ -4340,7 +4236,6 @@ Le détail des -4 ETPT transférés est le suivant :
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les primo-recrutements comprennent les recrutements par voie de concours ainsi que les recrutements de personnels contractuels dont la durée du contrat est supérieure à un an.
 
@@ -4388,7 +4283,6 @@ La ligne « Opérateurs » regroupe 15 agents portés par le programme 216 en po
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 117 -->
 
 ### RECENSEMENT DU NOMBRE D'APPRENTIS
 
@@ -4458,7 +4352,6 @@ La subvention versée au titre du fonds spécial des pensions des ouvriers des �
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 La ligne « Débasage des dépenses au profil atypique » (-2,32 M€) résulte de :
 
@@ -4497,7 +4390,6 @@ Le montant prévu en 2020 au titre du versement de la garantie individuelle du p
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 119 -->
 
 Les coûts sont calculés sur la base des entrées et sorties constatées sur l’année 2019. A l'exception de la catégorie des hauts fonctionnaires, les coûts d'entrée constatés sont en moyenne inférieurs aux coûts de sortie en raison de l'arrivée sur le programme de personnels de grade et d’ancienneté inférieurs à celui des personnels sortants.
 
@@ -4536,7 +4428,6 @@ Le programme 216 déploiera 6 mesures catégorielles nouvelles en 2021, dont 5 m
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’action sociale et l’accompagnement du personnel s’adressent à tous les agents du ministère et à leurs familles.
 
@@ -4555,7 +4446,6 @@ La rubrique « Autres » reprend les crédits consacrés à l’insertion des pe
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 121 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4607,7 +4497,6 @@ La modernisation du système de gestion des demandes de visas a pour objet la re
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p122-t155 pages=122 -->
 - **Titre** : Évolution du coût et de la durée
@@ -4657,7 +4546,6 @@ LOG-MI permettra ainsi de gérer la chaîne logistique globale avec efficience e
 - améliorer le service rendu aux unités de terrain.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 123 -->
 
 La chaîne de soutien sera ainsi transformée par l’instauration d’un partage intelligent de l'information entre tous ses acteurs. A terme, il sera possible de tracer et d’optimiser l’ensemble des flux, de choisir des modes d’approvisionnement adaptés, y compris externalisés et de définir des politiques d'achats performantes.
 
@@ -4705,7 +4593,6 @@ La méthode d’analyse de la valeur des projets numériques Mareva 2 liste les 
 - Gain de trésorerie : nous listons ici plutôt une diminution ponctuelle des dépenses. C’est le cas au niveau des achats grâce à LOG-MI où nous objectivons une rationalisation des stocks permise grâce à la mise en œuvre du calcul des besoins nets (CBN), issus de la méthode MRP 2, sur laquelle fonctionne le système d’information de LOG-MI. Celui-ci permettra en trois années d’obtenir une diminution cumulée de nos dépenses en matériel de 10 M€, HT2 ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - Charge de travail : dans le cadre de la MAREVA, nous quantifions une diminution d’activité en ETP, par catégorie de personnel. Il s’agit ici du poste d’économies le plus important de LOG-MI avec à terme un enjeu de 200 ETP de catégorie B sur l’ensemble du périmètre du ministère, composés de 120 agents redéployés vers leur cœur de métier en lieu et place des tâches indues exercées actuellement, et 80 ETP rendus (60 en secrétariats généraux pour l’administration du ministère de l’intérieur (10 par SGAMI et antennes, hors PP) et 20 en service central de la police technique et scientifique). Cela représente un gain de 150 M€, T2 catégorie B.
 
@@ -4753,7 +4640,6 @@ Le projet MCIC2 a pour objet de mettre en place un nouveau système d’informat
 L’évolution du coût s’explique par la mise à niveau du besoin d’équipement en murs d’images des centres d’information et de commandement dans les commissariats qui accompagneront la mise en place du système d’information et de communication. Les achats seront lissés sur plusieurs années.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
 La modernisation des centres d’informations et de commandement (MCIC-2) vise à remplacer le système actuel devenu obsolète et fournir aux agents comme aux décideurs des moyens opérationnels permettant la pleine gestion des crises.
 
@@ -4804,7 +4690,6 @@ Il a des adhérences avec les projets suivants :
 - projet européen DRS18 dans le cadre du programme Horizon 2020, pour l’interopérabilité des réseaux radio européens de sécurité à très haut débit.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p126-t130 pages=126 -->
 | Année de lancement du projet | 2015 |
@@ -4852,7 +4737,6 @@ Sa mise en œuvre s’intègre dans les orientations de la démarche Action publ
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 127 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -4896,7 +4780,6 @@ Les gains non économiques portent essentiellement sur :
 - l’amélioration de l’efficacité des interventions des équipes de sécurité ou de secours doit également permettre de dégager des gains en termes de qualité du service public rendu (par exemple, en vies humaines supplémentaires préservées), même si ces gains ne peuvent pas faire l’objet d’un chiffrage pertinent à ce stade du projet.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SI AEF (SYSTÈME D'INFORMATION DE L'ADMINISTRATION DES ETRANGERS EN FRANCE)
 
@@ -4953,7 +4836,6 @@ Les enjeux de ce programme s’inscrivent dans une logique de cohérence avec le
 - réduire les coûts de fonctionnement.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 129 -->
 
 ### GAINS DU PROJET
 
@@ -4990,7 +4872,6 @@ Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023,
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’intérieur
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CRÉDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
@@ -5026,7 +4907,6 @@ La direction générale de la sécurité intérieure est installée dans un imme
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 131 -->
 
 ### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5067,7 +4947,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2020 est
 - 10 M€ au titre des marchés pluriannuels de fluides dont l’engagement est intervenu en 2019.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les CP 2021, 2022 et 2023 qui permettront de couvrir ces opérations sont détaillées ci-après :
 
@@ -5082,7 +4961,6 @@ Les CP 2021, 2022 et 2023 qui permettront de couvrir ces opérations sont détai
 - siège de la DGGN à Issy-les-Moulineaux : 3,5 M€ en 2021, 3,7 M€ en 2022, 3,8 M€ en 2023.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 133 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5152,7 +5030,6 @@ Elle porte 8 788 ETPT ainsi répartis :
 - 4 219 personnels administratifs dont 1 093 personnels de catégorie A, 1 052 personnels de catégorie B et 2 074 personnels de catégorie C ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - 2 468 personnels techniques ;
 
@@ -5211,7 +5088,6 @@ S’agissant des dépenses de fonctionnement, les crédits de l’action 1 « �
 Les crédits inscrits à l’action 3 « Système d’information et de communication » couvrent, pour l’essentiel, des dépenses récurrentes de maintenance, de maintien en condition opérationnelle (MCO) et d’investissement réalisées au profit de l’ensemble des directions et services du ministère. Ils concernent les infrastructures de communication (réseaux informatiques, téléphonique, messagerie, etc.) ainsi que les moyens d’hébergement et de sauvegarde des applications nationales utilisés par les services centraux et déconcentrés (préfectures, services de police) dans le cadre de leurs missions opérationnelles.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 135 -->
 
 La mise en place de la DNUM a occasionné en 2020 des transferts de crédits au bénéfice du programme 216 depuis les autres programmes. En 2021, des transferts complémentaires sont opérés marquant ainsi la poursuite des efforts de rationalisation en matière budgétaire
 
@@ -5256,7 +5132,6 @@ Les dépenses informatiques s’établissent à 291,7 M€ en AE et 269,9 M€
 Les moyens alloués à ce poste sont dédiés au réseau interministériel de l’État (abonnements, sécurisation, maintien en condition opérationnelle), à la sécurisation des accès aux réseaux (y compris les réseaux informatiques locaux), à la sécurisation des bâtiments, à la téléphonie, aux infrastructures de communication (téléphonie, nomadisme…), aux visioconférences et web conférences. A la suite de l’intégration des directions départementales interministérielles dans le périmètre du ministère de l’intérieur, une solution de communication unifiée est utilisée et permet d’offrir aux différents services des outils de travail collaboratif en temps réel.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Cette catégorie de dépenses intègre également les crédits de maintien en condition opérationnelle des solutions de signature électronique et d’horodatage afin de sécuriser les projets stratégiques du ministère de l’intérieur, notamment le programme « procédures pénales numériques » (PPN)
 
@@ -5295,7 +5170,6 @@ Cette rubrique intègre les dépenses de maintien en condition opérationnelle d
 Ces crédits sont dédiés à l’innovation et la transformation numérique et permettent notamment de financer les expérimentations de solutions techniques au sein du LabMI, du projet data science et start-up.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 137 -->
 
 ### ACTION 3,1 %
 
@@ -5345,7 +5219,6 @@ Ces crédits couvrent également les dépenses liées à l’apprentissage pour 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En ce qui concerne 2021, le déploiement de nouvelles actions complétera le plan ministériel de formation (PMF 2020) pour accompagner :
 
@@ -5386,7 +5259,6 @@ Dans le cadre du PPNG, le ministère continuera de recruter des secrétaires adm
 Par ailleurs, l’examen de « C en B » sera renouvelé, à la suite de la fusion des corps d’adjoints techniques de la Police nationale et avec ceux de l’intérieur et de l’outre-mer.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 139 -->
 
 ### 2. Action sociale (37,47 M€ en AE/CP)
 
@@ -5418,7 +5290,6 @@ Les budgets départementaux d’initiative locale augmentent par rapport à 2020
 Le renforcement de la politique de santé et sécurité au travail , compte tenu notamment des conditions de travail particulièrement difficiles des personnels actifs de police, constitue une priorité forte et a conduit à une augmentation du niveau des dépenses de fonctionnement des réseaux de professionnels de soutien (médecine de prévention, service social). La priorité reste portée sur la médecine de prévention qui constitue une obligation de l’employeur. Il s’agit du poste de dépenses le plus élevé, notamment en raison de la pénurie de médecins de prévention, qui conduit à l’augmentation des prix des conventions conclues entre les services déconcentrés et les services de santé au travail. Le contexte sanitaire de l’année 2020 a mis en exergue les insuffisances du maillage actuel de médecins de prévention notamment en situation de crise avec une forte mobilisation du réseau pour réaliser des visites supplémentaires, organiser la recherche des contacts des agents infectés. Des besoins supplémentaires liés à la vaccination antigrippale (particulièrement cet automne/hiver pour faciliter le diagnostic différentiel en phase épidémique de la Covid-19) et au suivi médical des agents demeurent probables en 2021.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les crédits relatifs à l’insertion des personnes handicapées sont en augmentation par rapport à la consommation constatée en 2019 pour compenser la baisse du niveau d’intervention du FIPHFP. En effet, la subvention du FIPHFP s’élèvera à 3,3 M€ pour la nouvelle convention triennale 2020-2022 contre 4,2 M€ de la convention 2017-2019. Il convient de souligner que le ministère de l’Intérieur a de nouveau respecté l’objectif de taux d’emploi de 6  % de personnes handicapées pour atteindre 6,45 % en 2019. Cette augmentation est également liée à la prise en charge des agents des SGAMI transférés sur le programme 216 au 1er janvier 2020.
 
@@ -5458,7 +5329,6 @@ L’action 5 « Affaires immobilières » est dotée de 74,65 M€ d’AE et d
 - AOT du siège de la DGGN à Issy les Moulineaux : 10,01 M€ en AE et CP ;
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 141 -->
 
 - crédit-bail immobilier de l’immeuble Garance (frais financiers) : 1,55 M€ en CP ;
 
@@ -5508,7 +5378,6 @@ L’essentiel de la dépense de l’action est réalisé par les préfectures et
 Ces crédits recouvrent les dépenses de contentieux relevant directement de la compétence du ministre de l’intérieur, résultant d’une condamnation juridictionnelle, d’un règlement négocié à l’amiable, de frais d’expertise ou de frais d’honoraires d’avocat. La dépense contentieuse concerne essentiellement les cas de mise en cause de la responsabilité de l’État, notamment en matière de refus de concours de la force publique et d’assureur automobile de la flotte opérationnelle du ministère. Ces crédits intègrent également les dépenses de protection fonctionnelle des agents du ministère de l’intérieur.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p142-t120 pages=142 -->
 | Domaines d’intervention de la dépense | Prévisions 2021 (en CP en €) |
@@ -5541,7 +5410,6 @@ Des efforts de maîtrise de la dépense liée aux refus de concours sont très i
 La maîtrise du risque financier lié aux dommages consécutifs aux manifestations des gilets jaunes est une action majeure de ce plan d’action. Les dépenses en matière d’attroupements vont néanmoins fortement augmenter en raison de l’ampleur des dommages liés à ces évènements et de la difficulté à rejeter la responsabilité de l’État (responsabilité sans faute). Une instruction a été diffusée par la DLPAJ aux préfectures, le 18 février 2019, sur le traitement de ces dossiers afin de minimiser les dépenses liées à ceux-ci et de disposer d’informations fiables et consolidées sur le risque financier afférent. La DLPAJ par le biais de cette instruction a établi le processus suivant : les assureurs indemnisent leurs assurés dans la majorité des dossiers, puis mènent ultérieurement une action subrogatoire contre l’État. Si des refus leur sont opposés, l’État pourrait n’être condamné que dans plusieurs années par le juge administratif. Ainsi, les dépenses s’étaleront sur l’exercice en cours (2020), ainsi que les exercices ultérieurs (2021, 2022, 2023). Sur ce poste, l’impact financier du mouvement des gilets jaunes est évalué à 8 M€ sur l'année 2021.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 143 -->
 
 Cette estimation de dépenses tient compte des efforts de maîtrise de la dépense liée aux attroupements notamment les consignes données par la DLPAJ de laisser les assureurs en première ligne dans la gestion de ces sinistres et des efforts importants pour contester la responsabilité de l’État ainsi que de minorer les préjudices subis.
 
@@ -5572,7 +5440,6 @@ La DLPAJ entend poursuivre les actions visant à limiter cette dépense et optim
 Sur ce poste, l'impact financier du mouvement des gilets jaunes est évalué à 2 M€ sur l'année 2021.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 2,9 %
 
@@ -5629,7 +5496,6 @@ L’action 8 « Immigration, asile et intégration », qui regroupe les effectif
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 145 -->
 
 L’action 9 « Sécurité et éducation routières », qui regroupe notamment les effectifs de la délégation à la sécurité routière (DSR), compte 2 140 ETPT ainsi répartis :
 
@@ -5678,7 +5544,6 @@ Les dépenses de l’action 10 couvrent les dépenses suivantes :
 Les crédits prévus en LFI à hauteur de 0,27 M€ correspondent au budget de fonctionnement du SG-CIPDR (hors dépenses de personnel) qui est exécuté sur l’action 1 du programme 216. Ce montant tient compte du transfert des crédits de fonctionnement de la MIVILUDES.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 #### Dépenses d’intervention
 
@@ -5707,7 +5572,6 @@ Les actions de sécurisation des sites sensibles au risque terroriste, essentiel
 Le financement des actions menées dans le cadre du plan national de prévention de la radicalisation du 23 février 2018 s’élève à 15,8 M€ AE/CP.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 147 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5744,7 +5608,6 @@ Le financement des actions menées dans le cadre du plan national de prévention
 Dans la mesure où, en 2020, ni le périmètre des missions du CNAPS ni le volume de dossiers n’ont évolué, en LFI 2020, le plafond d’emplois du CNAPS reste identique à celui inscrit en LFI 2019. Il en est de même pour l’année 2021.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p148-t140 pages=148 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -5765,7 +5628,6 @@ Dans la mesure où, en 2020, ni le périmètre des missions du CNAPS ni le volum
 Dans la mesure où, en 2020, ni le périmètre des missions du CNAPS ni le volume de dossiers n’ont évolué, en LFI 2020, le plafond d’emplois du CNAPS reste identique à celui inscrit en LFI 2019. Il en est de même pour l’année 2021.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 149 -->
 
 ## OPÉRATEURS
 
@@ -5792,7 +5654,6 @@ Au 31 décembre 2019, les CLAC ont prononcé 141 945 décisions d’accord ou 
 Tout recours contentieux à l’encontre d’une décision de refus doit faire l’objet d’un recours administratif préalable obligatoire (RAPO) devant la commission nationale d’agrément et de contrôle (CNAC). Après une baisse en 2018, le taux de recours devant la CNAC a connu une forte augmentation (15,8 % contre 5 % en 2018), qui s’explique là encore par des changements de périmètres (les dossiers incomplets n’étant plus considérés comme des décisions défavorables, doctrine qui prévalait jusqu’ici). Au contentieux, le taux d’annulation des décisions de la CNAC par les juridictions administratives reste stable (24,5 % contre 23,3 %).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2021 -->
 
 #### 2. L’action disciplinaire
 
@@ -5823,7 +5684,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, 
 Afin de faire face aux effets de la crise sanitaire liée à la Covid-19, un décret en Conseil d’État a eu pour effet de proroger de six mois la durée de validité des cartes professionnelles devant arriver à échéance entre le 12 mars 2020 et le 31 décembre 2020. Cette mesure devrait entraîner un surcroît d’activité pour l’établissement lors du premier semestre 2021.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 151 -->
 
 En outre, le premier organisme de formation aux activités privées de sécurité réalisées avec une arme ayant été autorisé à exercer lors de l’été 2020, la réforme de l’armement introduite par la loi du 28 février 2017 devrait accélérer sa montée en puissance au cours du second semestre 2020 pour produire pleinement ses effets en 2021. Ces activités feront l’objet d’une attention toute particulière de la part du CNAPS tout au long de l’année 2021.
 

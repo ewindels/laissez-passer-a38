@@ -123,7 +123,6 @@ Une seule dépense fiscale a été supprimée en LFI 2013.
 Les 26 Agences régionales de santé, mises en place en 2010, sont les principaux opérateurs de la mission. Le niveau important de leurs effectifs (9 038 ETP) et celui des financements accordés par d’autres missions (Santé notamment) ainsi que par des acteurs non-étatiques (caisse nationale de solidarité pour l’autonomie, sécurité sociale), justifient un suivi des moyens qui leur sont attribués.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Appréciation de la Cour sur la gestion de la mission en 2013
 
@@ -205,7 +204,6 @@ Elles sont concentrées sur un nombre restreint de dispositifs dits « de guiche
 [^2]: 2 Ainsi les programmes 102 - Accès et retour à l’emploi, 103 - Accompagnement des mutations économiques et développement de l’emploi et 111 - Amélioration de la qualité de l’emploi et des relations du travail de la mission Travail et emploi, et les programmes 104 - Intégration et accès à la nationalité française et 303 - Immigration et asile de la mission Immigration, asile et intégration.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ### I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -243,7 +241,6 @@ MISSION INTERMINISTERIELLE SOLIDARITÉ, INSERTION ET ÉGALITÉ DES CHANCES 11
 a Reports ; fonds de concours et attributions de produits ; transferts, virements et décret d’avances. b Ce chiffre, issu de Chorus, inclut un retrait d’engagements d’AE antérieures à 2013 pour un montant de 2,95 M€. Source : Cour des comptes sur la base des données de gestion
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### 2 - Une LFI et une exécution 2013 en hausse par rapport à 2012
 
@@ -266,7 +263,6 @@ Comme les années précédentes, en raison du poids des dépenses d’interventi
 [^5]: 5 En incluant au titre de 2012 les crédits d’aide alimentaire, de qualification en travail social et des points d’accueil et d’écoute jeunes (PAEJ), alors rattachés au programme 177 de la mission Ville et logement (voir « les hypothèses de budgétisation » en page suivante). Compte tenu de son impact minime, le solde des transferts entrants et sortants sur le programme 124 (+ 1,69 M€, dont + 0,81 M€ sur le titre 2 pour + 12 ETPT) n’est pas pris en compte au titre de 2013.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 13 -->
 
 #### 1 - Les hypothèses initiales de budgétisation
 
@@ -285,7 +281,6 @@ Elle inclut également, pour un montant non déterminé, l’impact attendu des 
 Ces ajustements sont d’un montant supérieur à ceux intervenus en LFI 2012 (+ 577 M€ d’AE et de CP) par rapport à la LFI 2011.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 c) Une structure de financement modifiée pour le FNSA
 
@@ -306,7 +301,6 @@ Les dotations de titre 2 du programme 124 ont bénéficié d’un ajustement sp�
 [^6]: 6 Article 144 de la loi n°2012-1059 du 29 décembre : « Le FNSA finance les aides de fin d'année (…) ainsi que, à compter de 2013, celles qui peuvent être accordées aux bénéficiaires de certaines allocations mentionnées à l'article L.5423-24 du code du travail ou se substituant à ces dernières. » 7 Article 144 de la loi n°2012-1059 du 29 décembre. 8 Article 3 III de la loi n°2012-1404 du 17 décembre, créant l’art.1600-0 S du code général des impôts. 9 Article 22 de la loi n°2010-1657 du 29 décembre.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 15 -->
 
 #### 2 - Qualité et sincérité de la programmation
 
@@ -327,7 +321,6 @@ Sur le programme 157, la dotation de la LFI 2013 a été significativement ajust
 [^10]: 10 Etudes et statistiques ; communication ; action européenne et internationale ; outre-mer. 11 Voir Les hypothèses initiales de budgétisation, p. 14.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Toutefois, à la différence des exercices précédents, ces ajustements ont permis de couvrir la plus grande partie du besoin. En effet, une décélération de la dépense au titre de l’AAH a été constatée au cours de 2013, en lien avec les efforts de pilotage conduits par l’Etat (harmonisation des pratiques d’attribution par les CDAPH ; réduction des disparités territoriales ; définition en 201112 des critères d’appréciation de la restriction substantielle et durable d’accès à l’emploi pour les allocataires ayant un taux d’incapacité compris entre 50 % et 80 %).
 
@@ -342,7 +335,6 @@ La Cour prend note des améliorations constatées dans l’élaboration du budge
 [^12]: 12 Décret n°2011-974 du 16 août 2011 relatif à l'attribution de l'AAH aux personnes handicapées subissant une restriction substantielle et durable pour l'accès à l'emploi et à certaines modalités d'attribution de cette allocation. 13 Les dépenses de 2013 correspondent au remboursement à la CNAF et à la MSA de leurs décaissements pour les douze mois allant de décembre 2012 à novembre 2013. 14 Voir Mouvements par voie législative et réglementaire, p. 18-19. 15 15 M€ de crédits, mis initialement en réserve sur l’AAH, ont été débloqués avant la LFR pour financer, par redéploiement au sein du programme, les insuffisances sur l’aide au poste (10 M€) et l’allocation supplémentaire d’invalidité (5 M€). 16 314 M€ en LFR 2012, dont 292 M€ pour l’AAH ; 153 M€ en LFR 2011, dont 137 M€ au titre de l’AAH ; 349 M€ en LFR 2010, pour une insuffisance de 371 M€ au titre de l’AAH ; 321 M€ en LFR 2009.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 17 -->
 
 ### C - La gestion des crédits en cours d’exercice
 
@@ -367,7 +359,6 @@ La loi de finances rectificative17 (LFR) a procédé à des ouvertures et annula
 [^17]: 17 Loi n°2013-1279 du 29 décembre.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 b) Un décret d’avance
 
@@ -388,7 +379,6 @@ En 2013, neuf décrets (six transferts et trois virements) ont été signés, po
 [^18]: 18 Voir Un ajustement du titre 2 du programme 124, p. 16. 19 Décret n°2013-1064 du 25 novembre 2013.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 19 -->
 
 - les remboursements des ministères qui mettent à la disposition des agents (délégués du préfet) pour la mise en œuvre du plan Espoir Banlieues : 13,28 M€ M€ équivalant à 242 ETPT transférés du programme 124 vers treize programmes de dix autres ministères ;
 
@@ -409,7 +399,6 @@ En gestion toutefois, les estimations du montant de la subvention d’équilibre
 [^20]: 20 Depuis 2008, les opérations nouvelles sont financées par la CNSA (plan d’aide à l’investissement). Depuis 2009, la CNSA finance également les opérations programmées, mais non engagées, des contrats de plan Etat-régions. 21 Arrêté du 6 novembre 2013. 22 Voir Une structure de financement modifiée pour le FNSA, p. 15.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t221 pages=20 -->
 - **Titre** : Financement du FNSA en 2013
@@ -439,7 +428,6 @@ L’EPRD 2013 initial comprenait une subvention d’équilibre de 347 M€, corr
 [^23]: 23 Décision n°2012-662 du 29 décembre. 24 Voir Les transferts et virements, p. 20. 25 Cf. Rapport n°1428 de la commission des finances de l’Assemblée nationale sur le PLF 2014, annexe n°45 Solidarité, insertion et égalité des chances, p.14-15.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 21 -->
 
 Cette hypothèse n’ayant finalement pas été retenue, l’EPRD de novembre a fixé la subvention d’équilibre à 370 M€, après dégel de la réserve. Ces ajustements se sont traduits par le relèvement de 7 M€ à 33 M€ de la ponction sur la trésorerie du FNSA entre les EPRD de janvier et de novembre, et la diminution corrélative de la trésorerie en fin d’exercice.
 
@@ -458,7 +446,6 @@ Dans ce contexte, et comme elle l’avait déjà indiqué dans son rapport publi
 [^26]: 26 « L'Etat assure l'équilibre du fonds national des solidarités actives en dépenses et en recettes » (article L.262-24 du code de l’action sociale et des familles). 27 « Les lois de finances présentent de façon sincère l’ensemble des ressources et des charges de l’Etat. Leur sincérité s’apprécie compte tenu des informations disponibles et des prévisions qui peuvent raisonnablement en découler. » 28 Voir La soutenabilité budgétaire, pp. 39-40.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 4 - Quelques opérations différées
 
@@ -481,7 +468,6 @@ Le plafond d’emplois de la mission s’établit à 11 157 ETPT dans la LFI 201
 Ce plafond est en diminution de 126 ETPT par rapport au plafond de la LFI 2012 (11 283 ETPT) au titre de la maîtrise de l’emploi public
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 23 -->
 
 (- 138 ETPT) et du solde (+ 12 ETPT) des transferts entrants (+ 35 ETPT) et sortants (- 23 ETPT) d’emplois.
 
@@ -498,7 +484,6 @@ En exécution 2013, le schéma d’emplois a débouché sur une variation nette 
 La dotation de LFI (773,9 M€ en AE et CP) a fait l’objet d’un transfert (- 13,3 M€) au titre des agents (délégués du préfet) mettant en œuvre le plan Espoir Banlieues, de diverses mesures de fongibilité asymétrique pour 6,4 M€, et de trois annulations en fin d’exercice (- 4 M€ en décret d’avance ; puis – 21,8 M€ en LFR et en décret d’annulation pour le financement de l'abaissement exceptionnel de 30 points du taux de contribution au CAS Pensions). L’exécution finale a été de 725 M€, soit 99,6 % des crédits disponibles après ces mouvements (728,4 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### B - Les autres dépenses de fonctionnement
 
@@ -519,7 +504,6 @@ La mission finance plusieurs autres dispositifs d’intervention, d’une moindr
 [^29]: 29 En exécution 2013, sur les quatre autres programmes de la mission, elles ne représentent au total que 1,91 M€ d’AE et 1,98 M€ de CP.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 25 -->
 
 <!-- tableau id=p025-t202 pages=25 -->
 - **Titre** : Dépenses d’intervention (CP en M€) en 2013 et pourcentage par rapport aux dotations totales du programme ou de la mission
@@ -545,7 +529,6 @@ S’agissant des bénéficiaires, les dépenses sont concentrées massivement su
 Les dépenses d’intervention ont progressé globalement de 9,8 % entre 2011 (10,82 Md€) et 2013 (11,87 Md€) à structure 2011 constante, comme indiqué dans le tableau suivant.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t190 pages=26 -->
 - **Titre** : Evolution des dépenses d’intervention
@@ -578,7 +561,6 @@ La subvention versée au FNSA diminue fortement (- 105 M€, soit – 22 %), mai
 [^31]: 31 Voir L’apparition, en gestion, d’une sous-budgétisation importante au titre du FNSA, entraînant un report de charges sur 2014, pp. 21-23.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 27 -->
 
 a) Une structure de dépenses d’intervention laissant peu de marges aux
 
@@ -597,7 +579,6 @@ Les efforts principaux de pilotage portent sur l’AAH, compte tenu de son poids
 L’enjeu que représente l’AAH a été pris en compte dans le cadre du comité interministériel pour la modernisation de l’action publique (CIMAP), qui a lancé au début de 2013 une évaluation de son pilotage. Un approfondissement du diagnostic initial sur les disparités territoriales en matière d’organisation et de pratiques d’attribution, sur la nécessité d’outils d’information communes à tous les acteurs et sur les limites de l’insertion dans l’emploi, a été confié à l’IGAS et au SGMAP et devrait aboutir en 2014 à un projet de plan d’actions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### D - Les opérateurs
 
@@ -624,7 +605,6 @@ c) Un périmètre distinct de celui de la mission
 Le périmètre des ARS dépasse largement celui de la mission, puisqu’en PLF 2013, ont été prévus des financements à hauteur de
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 29 -->
 
 128,3 M€ en provenance d’autres missions, principalement la mission Santé (127 M€ de crédits d’intervention). Les budgets 2013 des ARS prévoient également des ressources provenant notamment de l’assurance maladie (160 M€ au titre du fonctionnement), du fonds d’intervention régional (313 M€) et de la CNSA (51 M€).
 
@@ -645,7 +625,6 @@ a) Une baisse des crédits de fonctionnement courant
 La subvention aux ARS a intégré une économie de 7 % au titre du fonctionnement courant (- 1,9 M€), ainsi que des réajustements de dépenses locatives à la suite de changements d’implantations des services de l’Etat et un transfert au titre des injonctions thérapeutiques (+ 1,2 M€).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 b) Une nouvelle réduction des effectifs
 
@@ -662,7 +641,6 @@ b) L’analyse dans une perspective pluriannuelle
 Le tableau suivant retrace l’évolution des subventions aux opérateurs rattachés à la mission, à nombre d’opérateurs constant (hors instituts nationaux des jeunes sourds et aveugles, retirés du périmètre en 2012).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 31 -->
 
 <!-- tableau id=p031-t190 pages=31 -->
 - **Titre** : Evolution des subventions aux opérateurs (en M€)
@@ -689,7 +667,6 @@ a) Un coût et un poids importants
 Le montant des dépenses fiscales rattachées à la mission (13,0 Md€ dans le PLF 2013 et 13,16 Md€ en prévision d’exécution 2013 selon le PLF 2014) est très légèrement inférieur à celui des crédits et des dépenses budgétaires de la mission.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Leur poids représente 18,4 % du total des dépenses fiscales du budget général (70,8 Md€ en PLF 2013) et place la mission au deuxième rang, après la mission Egalité des territoires, logement et ville (14,0 Md€).
 
@@ -714,7 +691,6 @@ Sur ces 31 dépenses fiscales, sept ont un coût supérieur à 500 M€33. Elles
 [^32]: 32 Une seule dépense fiscale (n°120209, exonération du revenu supplémentaire temporaire d’activité pour les salariés de l’outre-mer), d’un montant de 6 M€, est rattachée au programme 304. 33 Dix autres dépenses fiscales ont un coût compris entre 100 et 500 M€. 34 Dépense fiscale sur impôts locaux, prise en charge par l’Etat.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 33 -->
 
 - demi-part supplémentaire pour les contribuables vivant effectivement seuls ayant élevé seuls un ou plusieurs enfants pendant au moins cinq ans (580 M€ au titre de l’IR ; rattachement au programme 106).
 
@@ -743,7 +719,6 @@ L’incidence financière des 31 dépenses fiscales rattachées à titre princip
 [^35]: 35 Cour des comptes, Rapport public annuel 2014 (pp. 291-335). 36 Sont également rattachées à la mission, à titre subsidiaire, 17 dépenses fiscales sur impôts d’Etat, pour un coût de 12,2 Md€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Entre 2012 et 2013, selon les chiffres du PLF 2013, le poids des dépenses fiscales rattachées à la mission n’a pas varié par rapport à l’ensemble des dépenses fiscales (18,4 %, contre 18,5 %).
 
@@ -766,7 +741,6 @@ Sept dépenses fiscales ont baissé, passant d’un montant global de 2,67 Md€
 [^37]: 37 A méthode constante, l’évolution aurait été de – 0,3 % (13,38 Md€ en 2013, contre 13,43 Md€ en 2012). 38 680 € au titre des revenus de 2010, puis 400 € au titre des revenus de 2011 et 120 € au titre des revenus de 2012 (art. 4 de la LFI 2011).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 35 -->
 
 c) Les dépenses fiscales « inefficaces », dont le coût progresse encore
 
@@ -787,7 +761,6 @@ L’article 18 de la de programmation des finances publiques pour les années 20
 [^39]: 39 Cf. PLF 2014 Evaluation des voies et moyens, tome II Dépenses fiscales (p. 21) : n°120114 (exonération des majorations de retraite ou de pension des personnes ayant eu ou élevé au moins trois enfants) et n°120401 (abattement de 10 % sur le montant des pensions et des retraites). 40 PLF 2013, Evaluation des voies et moyens (Tome II dépenses fiscales), p. 19. 41 Article 13 I. E. de la loi n°2012-1509 du 29 décembre. 42 Loi n° 2012-1558 du 31 décembre 2012.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Les résultats de ces conférences sont toutefois encore en-deçà des attentes. Elles n’ont pas débouché sur des rapports formels d’évaluation transmis au Parlement. La DFAS et la direction du budget soulignent leur utilité pour instaurer un dialogue entre les administrations et améliorer le suivi et le pilotage des dispositifs. Pour sa part, la direction de la législation fiscale note qu’elles ont plutôt contribué à « documenter l’évaluation en continu de l’ensemble des dépenses fiscales, dans une logique de proportionnalité avec les enjeux soulevés par le rapport [du comité d’évaluation] » et indique que des évaluations spécifiques ont été conduites dans le cadre du CIMAP ou des travaux de corps d’inspection. Un approfondissement de la démarche est d’ores et déjà programmé dans le cadre d’un nouveau cycle de conférences fiscales à compter de mai 2014.
 
@@ -802,7 +775,6 @@ La Cour a relevé une atteinte au principe de sincérité budgétaire en ce qui 
 [^43]: 43 Rapport de la commission pour l’avenir des retraites, juin 2013, p. 86. 44 Voir L’apparition, en gestion, d’une sous-budgétisation importante au titre du FNSA, entraînant un report de charges sur 2014, pp. 21-23.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 37 -->
 
 ### B - La démarche de performance
 
@@ -825,7 +797,6 @@ b) Les principaux dispositifs couverts par les indicateurs « de mission »
 Chacun des trois dispositifs les plus coûteux (RSA, tutelles et curatelles, et AAH), au sein des trois programmes les plus dotés (programmes 304, 106 et 157), sont bien couverts par les trois indicateurs « de mission ».
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### 2 - L’analyse globale des résultats
 
@@ -848,7 +819,6 @@ Le volume des dotations ou des dépenses budgétaires ne dépend donc pas de la 
 [^45]: 45 Jusqu’en 2013, étaient mesurés les parts des départements et de services mandataires où le coût départemental ou la valeur du point-service respectivement étaient supérieurs de 20 % ou inférieurs de 20 % à la moyenne nationale. Les seuils ont été ramenés à 10 % dans le PAP 2014.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 39 -->
 
 Pour autant, la Cour relève que les responsables de programme poursuivent les efforts de fiabilisation des données et utilisent ces indicateurs comme outils afin de rationaliser l’utilisation des moyens (programme 106) ou de piloter les dispositifs (cas du programme 157 et de l’AAH).
 
@@ -871,7 +841,6 @@ Sur le programme 157, l’exécution 2013 sur l’AAH, pratiquement égale à ce
 Sur le programme 304, la dotation du PLF 2014 au titre de la subvention d’équilibre au FNSA s’élevait à 544 M€ en très forte hausse (+ 171 M€, soit + 46 %) par rapport à la LFI 2013 (373 M€). Lors du débat budgétaire, la dotation de LFI a été portée à 595 M€ par un amendement de 51 M€, destiné à compenser une baisse potentielle de recettes en 201446. Il paraît peu probable que la dotation 2014, bien qu’en hausse de 222 M€ (+ 59 %) par rapport à 2013, suffise à couvrir à la fois les besoins 2014 et le report de charges de 147 M€ au titre de 2013, ce qui justifierait une ouverture de crédits dans la plus prochaine loi de finances rectificative.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La situation tendue sur ces deux programmes, les plus dotés de la mission au titre des interventions, ne permet plus d’envisager à l’avenir, comme cela avait pu être le cas jusqu’en 2012, des redéploiements internes de crédits au sein de la mission.
 
@@ -896,7 +865,6 @@ La Cour renouvelle cette recommandation en la recentrant sur le FNSA. La directi
 [^46]: 46 Exonération des PEL, des PEA et de l’épargne salariale au titre des prélèvements de solidarité (LFSS 2014).
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 41 -->
 
 b) Mettre en place une véritable stratégie de pilotage des dépenses fiscales, à partir notamment des évaluations contenues dans le rapport du
 
@@ -917,7 +885,6 @@ Le suivi de la situation budgétaire et financière des 26 ARS repose sur un exa
 L’existence d’outils de suivi, d’un pilotage dédié et d’instances de concertation conduit la Cour à ne pas maintenir cette recommandation.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 d) Approfondir les démarches engagées en vue d’améliorer les dispositifs
 
@@ -944,7 +911,6 @@ Les rapports demandés pour les derniers exercices n’ont pas été établis. L
 La Cour relève qu’en réalité, les données chiffrées contenues dans les PAP et les RAP ne couvrent à chaque fois qu’un seul exercice. Transmises de façon dispersée, elles ne sauraient se substituer aux informations et perspectives financières pluriannuelles explicitement demandées par la loi47.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE SOLIDARITE INSERTION ET EGALITE DES CHANCES 43 -->
 
 Dans le contexte de la sous-budgétisation de la subvention d’équilibre 2013 au FNSA et d’un important report de charges sur 2014, la Cour considère que l’établissement de ce rapport contribuera à une meilleure programmation budgétaire de la subvention de l’Etat au FNSA.
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -103,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -119,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -160,7 +157,6 @@ En dépenses, la première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -183,7 +179,6 @@ Le programme 743, « Pensions militaires d’invalidité et des victimes de gue
 ### Graphique : Répartition entre programmes des dépenses du CAS « Pensions » en 2019 (M€)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 La dépense du CAS Pensions s’est élevée en 2019 à 59 021 M€, soit 6 M€ de plus que la prévision de la LFI 2019 ce qui représente un écart de +0,0 %.
 
@@ -218,7 +213,6 @@ Par rapport à 2018, les recettes du CAS Pensions ont progressé de 357 M€ (+0
 ### L'exercice 2019 du CAS Pensions présente un excédentaire budgétaire de 1 298 M€ et un solde cumulé de 7 858 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 11 -->
 
 Le programme 741 est consacré aux régimes de retraite et d’invalidité des fonctionnaires de l’État et ses ressources sont essentiellement constituées par des contributions et cotisations.
 
@@ -243,7 +237,6 @@ Trois taux de contribution de l’État-employeur sont distingués, en lien avec
 Le programme 741 reçoit également d’autres recettes : cotisations salariales et versements des affiliés pour le rachat d’années d’études, recettes de validations de services, indus de pension, reversement par la CNRACL des cotisations et contributions d’agents transférés aux collectivités locales dans le cadre du dispositif de neutralisation financière susmentionné.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Le programme 742 retrace le régime spécial de retraite des ouvriers d’État et les rentes d'accident du travail d'une partie des ouvriers d’État (RATOCEM).
 
@@ -270,7 +263,6 @@ Ce programme présente la particularité de retracer des dépenses de pensions e
 En 2019, les pensions militaires d’invalidité et les retraites du combattant représentent 97,3 % de la dépense du programme contre 97,5 % en 2018.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 13 -->
 
 ### Graphique : Ventilation des dépenses du programme 743 en 2019 (M€)
 
@@ -291,7 +283,6 @@ Note: L'année 2006 a donné lieu à une dépense exceptionnelle de 3 Md€ li�
 Les dépenses du CAS « Pensions » ont progressé fortement jusqu’en 2013 : en euros courants, elles sont passées de 46 475 M€ en 2007 à 55 602 M€ en 2013 (+3,0 % par an en moyenne). Toutefois, depuis 2014, cette progression est atténuée par les effets des réformes des retraites de 2003 et 2010, ainsi que par la mesure de décalage de la date de revalorisation des pensions de retraite d’avril à octobre inscrite dans la loi n°  2014-40 du 20 janvier 2014 puis d'octobre à janvier inscrite dans la loi de financement de la sécurité sociale pour 2018. Les impacts sur les dépenses du CAS Pensions des réformes sont présentés en détail dans le Rapport sur les pensions de retraite de la fonction publique (« Jaune Pensions ») annexé au PLF.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 Concernant le programme 741, les dépenses de pensions des fonctionnaires civils et militaires de l’État augmentent en moyenne au rythme de 3,9 % par an depuis 1990, soutenu principalement par celui de la pension moyenne (+2,3 % par an). Cette progression des pensions moyennes est notamment due à la revalorisation des pensions et à l’amélioration de la pension moyenne des nouveaux pensionnés qui traduit une hausse régulière de l’indice retenu pour la liquidation des pensions. La croissance des effectifs de pensionnés est en comparaison moins dynamique (+1,6  % par an). Après avoir accéléré entre 1990 et 2004, la croissance de cette population s’est stabilisée autour de +2  % par an puis a nettement ralenti depuis 2012, avec des volumes de départs en retraite atténués par la réforme des retraites de 2010. De fait, après avoir connu une phase d’accélération au début des années 2000, la croissance de la dépense de pension s’est significativement modérée depuis 2012.
 
@@ -316,7 +307,6 @@ Source : DGFIP \ Service des retraites de l’État ; Caisse des dépôts et c
 Note : L’évolution des prix est mesurée à partir de l’indice des prix à la consommation des ménages hors tabac (France entière) de l’Insee. Les effectifs de pensionnés (droits directs et droits dérivés) comprennent les bénéficiaires de l’ATI. Les dépenses de pension et la pension moyenne sont présentées en euros courants. Les données détaillées sont présentées dans l’annexe statistique du « Jaune Pensions » annexé au PLF.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Pensions Mission 15 -->
 
 Concernant le programme 742, l’augmentation des dépenses de pensions des ouvriers d’État est plus lente que celle du régime des PCMR (+2,0 % par an en moyenne depuis 1990, contre +3,9 % pour la fonction publique d’État sur la même période), en raison d’une diminution régulière des effectifs de pensionnés (-0,4 % en moyenne par an).
 
@@ -347,7 +337,6 @@ Depuis 2015, les taux tiennent compte de la combinaison des augmentations prévu
 Concernant le programme 743, la spécificité de ses dépenses (pensions et allocations non soumises à cotisation) entraîne mécaniquement un ajustement des recettes provenant du budget général.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -393,7 +382,6 @@ La loi de finances initiale pour 2019 amenait le solde comptable cumulé du CAS 
 * Le solde cumulé du CAS au 31/12/2018 correspond au montant inscrit dans la loi de règlement pour 2018, corrigé d'une erreur sur le solde des programmes 741 et 742 présente dans le rapport annuel de performances de 2018. Les montants 2019 sont issus de restitutions Chorus.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 17 -->
 
 Le solde cumulé du compte s’élève à 7,9 Md€ à fin 2019, après 6,6 Md€ constaté en fin d’exercice 2018. Le montant correspondant au niveau du solde cumulé ne traduit par une immobilisation de trésorerie sur un compte de l’État (pas d’effet « cagnotte ») et ne peut pas non plus être utilisé pour financer d’autres types de dépenses, dans la mesure où il n’ouvre pas droit à la consommation de crédits budgétaires supplémentaires mais permet seulement d’assurer à chaque instant que toutes les dépenses du CAS Pensions auront été financées par des recettes préalables en lien direct avec la dépense, comme requis par la LOLF (l’objet du CAS Pensions étant de retracer exclusivement les dépenses et les recettes concourant au financement du régime de retraite de la fonction publique d’État et assimilés).
 
@@ -406,7 +394,6 @@ Le solde cumulé du compte s’élève à 7,9 Md€ à fin 2019, après 6,6 Md�
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -471,12 +458,10 @@ Le solde cumulé du compte s’élève à 7,9 Md€ à fin 2019, après 6,6 Md�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 19 -->
 
 (FSI) et cotisations rétroactives
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 <!-- tableau id=p020-t117 pages=20 -->
 | Section / Ligne de recette | LFI | Exécution | Écart à la prévision |
@@ -516,7 +501,6 @@ Ces lignes correspondent à la cotisation salariale (ou retenue pour pension) ve
 Ces recettes de retenues pour pensions sont en sous-exécution à -1,1 % (-60 M€) par rapport à la LFI.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 21 -->
 
 #### Contributions employeur des ministères et des budgets annexes au titre des personnels civils (lignes 21+22+27+34) :
 
@@ -565,7 +549,6 @@ Le montant des contributions imputées sur cette ligne de recettes est supérieu
 L’exécution des recettes de cotisations salariales pour les personnels militaires est supérieure de 18 M€ (+1,9  %) au montant inscrit en LFI.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 #### Contributions employeur des ministères au titre des militaires (lignes 51+52+57) :
 
@@ -604,7 +587,6 @@ Pour une année donnée, le montant de la compensation fait l’objet de trois e
 Les recettes sur ces trois lignes, prévues à 22 M€ en LFI, se sont élevées à 98 M€ en exécution (+341,1 M€). Cet écart s’explique par la comptabilisation d’une opération exceptionnelle de 72 M€ en recette (reversement par l’ACOSS) et en dépense (remboursement aux pensionnés) liée à la mise en œuvre du taux intermédiaire de CSG au mois de juin 2019.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 23 -->
 
 En dehors de cette recette exceptionnelle, les recettes relatives à la récupération des indus de pension (18 M€ sur les lignes 67 et 68) tout comme les recettes liées aux arrérages de pensions prescrits et autres recettes diverses (8 M€ sur la ligne 69) demeurent toutefois difficiles à prévoir par nature.
 
@@ -639,7 +621,6 @@ En 2019, ce montant s’est élevé à 72 M€ contre 73 M€ prévus en LFI.
 Cette ligne correspond aux produits financiers, aux produits techniques, ainsi qu’aux produits exceptionnels. Pour l’exercice 2019, les recettes de produits ont été de 1,3 M€ contre 0,2 M€ prévus en LFI.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 #### Recettes provenant du Fonds de solidarité vieillesse (FSV), du Fonds de solidarité invalidité (FSI) et du versement de cotisations rétroactives (ligne 75) :
 
@@ -690,7 +671,6 @@ Les opérations de recette constatées par la Caisse des dépôts et consignatio
 En exécution, le montant des recettes est en phase avec la prévision LFI.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Pensions Mission 25 -->
 
 #### Ligne 93 :
 
@@ -711,7 +691,6 @@ Les versements de ce programme et les opérations de recettes constatées par l�
 En exécution, le montant des recettes est en phase avec la prévision LFI.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -750,7 +729,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Pensions Mission 27 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -794,7 +772,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -842,7 +819,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d'invalidité
 
@@ -858,7 +834,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -893,7 +868,6 @@ La circulaire interministérielle relative aux comptes individuels retraite et a
 L’année 2020 finalisera la réforme de la gestion des retraites et la bascule pleine et entière de tous les employeurs de la fonction publique d’État. Les derniers employeurs concernés sont les ministères de l’Intérieur, l’armée de terre, l’armée de l’air, le service de santé et les civils des armées, 19 pôles universitaires, 8 petits établissements publics et La Poste, pour un total de 639 000 comptes CIR.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires BILAN STRATÉGIQUE Programme n° 741 d'invalidité 31 -->
 
 Afin de consolider la qualité des données contenues dans les CIR, les obligations de déclarations et de versements des employeurs ont fait l’objet de la publication de deux décrets n° 2018-935 et n° 2018-936. Le SRE a adopté une approche pédagogique et incitative avec les employeurs, ce qui a conduit à la rectification des comptes individuels retraite par les employeurs soit directement soit en adoptant des plans d’actions de résolution d’anomalies. En 2019, 740 K€ ont été réclamés aux employeurs, ministères ou établissements publics au titre de comptes CIR manquants ou inexacts.
 
@@ -922,7 +896,6 @@ Enfin, dans le cadre du renouvellement du label « statistique publique » obt
 ### INDICATEUR 2.1 Dépenses de pensions civiles et militaires de retraites et allocations temporaires d'invalidité : écart entre la prévision et l'exécution
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -971,7 +944,6 @@ L’indicateur de coût de gestion des PCMR rapporte le coût global de gestion 
 Les données de coût du numérateur sont identiques aux montants retenus pour l’indicateur « coût de gestion d’un ressortissant du régime des PCMR ». Les données relatives aux montants des PCMR payés par les CGR (y compris la direction spécialisée des finances publiques pour l’étranger)
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 d'invalidité 33 -->
 
 prennent en compte toutes les dépenses de pensions payées (pensions d’ayant droit et pensions d’ayant cause). Les soldes de réserve des officiers généraux de seconde section et les pensions « cristallisées » sont également intégrées dans le champ de la dépense.
 
@@ -1014,7 +986,6 @@ Source des données  : DGFIP – service des retraites de l’État
 Les dépenses de pensions du programme 741 (pensions civiles et militaires de retraite et allocations temporaires d’invalidité) sont quasiment identiques aux montants votés en LFI. Elles se sont élevées à 55 447 M€ contre 54 453 M€ votées en LFI, soit un écart de -6 M€ (-0,01 %). L’exécution est proche de la prévision tant pour les civils (sous-exécution de 27 M€) que pour les militaires (sur-exécution de +22M€). L’écart sur les départs à la retraite civils et militaires explique l’essentiel de ces variations budgétaires. Les dépenses d'ATI ont été correctement anticipées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1057,7 +1028,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 d'invalidité 35 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1113,7 +1083,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1135,7 +1104,6 @@ Les dépenses de pensions du programme 741 (pensions civiles et militaires de re
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1180,7 +1148,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 Le montant des reports de crédits est identique en autorisations d’engagement et crédits de paiement et s’élève à 1 128 426 413 € (dont titre 2 : 1 124 887 334 €).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p038-t157 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1214,7 +1181,6 @@ Le montant des reports de crédits est identique en autorisations d’engagement
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 39 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1265,7 +1231,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 (*) Les sorties de pensions sont estimées à ce stade de l’année.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p040-t140 pages=40 -->
 - **Titre** : Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
@@ -1302,7 +1267,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel c
 Les autres dépenses s’élèvent à 6 M€ et correspondent à des remboursements de cotisations et contributions acquittées à tort, au remboursement fait auprès du Fonds de solidarité vieillesse (FSV) ou encore au versement d’intérêts moratoires et autres frais de justice.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 41 -->
 
 ### Action 02
 
@@ -1348,7 +1312,6 @@ Les tableaux suivants détaillent les écarts entre prévision et réalisation r
 (*) Les sorties de pensions sont estimées à ce stade de l’année.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d'invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p042-t126 pages=42 -->
 - **Titre** : Comparaison des dépenses de pensions civiles entre la prévision LFI et l’exécution
@@ -1394,7 +1357,6 @@ Les autres dépenses de l’action 2 s’élèvent à 65 k€ et correspondent 
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Pensions civiles et militaires de retraite et allocations temporaires JUSTIFICATION AU PREMIER EURO Programme n° 741 d'invalidité 43 -->
 
 <!-- tableau id=p043-t155 pages=43 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1414,7 +1376,6 @@ Les dépenses d’allocations temporaires d’invalidité pour 2019 s’élèven
 Les autres dépenses correspondent aux intérêts moratoires et frais de justice à payer sur décisions de justice défavorables à l’État. Ces dépenses se sont élevées à 14 K€ en 2019.
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l'État
 
@@ -1430,7 +1391,6 @@ Les autres dépenses correspondent aux intérêts moratoires et frais de justice
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ouvriers des établissements industriels de l'État Programme n° 742 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1479,7 +1439,6 @@ Par conséquent, afin de limiter la perte financière liée aux conditions de ma
 De plus, les cotisations salariales s’établissent à 89,1 M€ fin 2019, contre 86,5 M€ prévus en LFI. Quant aux contributions patronales, les recettes atteignent 292,4 M€ en exécuté, contre 277,5 prévus initialement. L’écart total sur l’ensemble des cotisations est ainsi de + 17,5 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Ouvriers des établissements industriels de l'État BILAN STRATÉGIQUE Programme n° 742 47 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1498,7 +1457,6 @@ De plus, les cotisations salariales s’établissent à 89,1 M€ fin 2019, cont
 ### INDICATEUR 3.1 Dépenses de pensions des ouvriers des établissements industriels de l'État : écart entre la prévision et l'exécution
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1549,7 +1507,6 @@ La maîtrise de cette dépense, sur la durée, est recherchée. Cette dépense e
 L’indicateur est établi en droit constaté et n’inclut pas les charges financières du régime.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 49 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1570,12 +1527,10 @@ Le flux de demandes de contrôle de liquidations atteint 3 747 fin décembre 201
 Les nouveaux retraités sont d’abord payés sous forme d’avances: en effet le contrôle de la liquidation et la liquidation définitive de la pension par CDC étant impossible avant la transmission des dossiers par les ministères employeurs. Fin 2019, le stock de pensions versées sous avance est de 1 212 dossiers, soit une baisse de 41 % par rapport à 2018.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 La mise en œuvre du contrôle de liquidation dépend structurellement des dossiers communiqués par les ministères. Les contrôles de liquidations sont en hausse de 3 % fin 2019 par rapport à 2018. Il convient de noter la réduction du stock des demandes à traiter qui s'établit à 239 fin 2019 (contre 1 076 fin 2018).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Ouvriers des établissements industriels de l'État Programme n° 742 51 -->
 
 ### OBJECTIF 2
 
@@ -1608,7 +1563,6 @@ En 2019, huit créances ont été abandonnées pour un montant de 44,6 K€ (11,
 La prévision retient un taux de 90 % en raison de l’existence de certaines créances dont le recouvrement s’annonce compromis en raison de l’insolvabilité de certains pensionnés auxquels est demandé un remboursement des trop-perçus des pensions versées sous avance. Le niveau des créances abandonnées reste en revanche très incertain.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l'État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 3
 
@@ -1641,7 +1595,6 @@ La prévision actualisée de l’écart entre la prévision de dépenses de pens
 Structurellement, les écarts des dépenses de prestations versées aux ouvriers de l’État proviennent du nombre de départs à la retraite de droit direct inférieur à la prévision.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 53 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1688,7 +1641,6 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l'État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1727,7 +1679,6 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Ouvriers des établissements industriels de l'État Programme n° 742 55 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -1767,7 +1718,6 @@ Structurellement, les écarts des dépenses de prestations versées aux ouvriers
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1812,7 +1762,6 @@ Par arrêté en date du 7 mars 2019 (NOR : CPAB1902579A), le programme 742 a
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement et s’élève à 45 305 848 € (dont titre 2 : 43 651 028 €).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 57 -->
 
 <!-- tableau id=p057-t167 pages=57 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1846,7 +1795,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1889,7 +1837,6 @@ L’exécution est inférieure à la LFI en raison d’un montant moyen des pens
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Ouvriers des établissements industriels de l'État JUSTIFICATION AU PREMIER EURO Programme n° 742 59 -->
 
 <!-- tableau id=p059-t145 pages=59 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1934,7 +1881,6 @@ Les dépenses de fonctionnement de cette action regroupent en 2019 les frais d�
 Les crédits consommés au titre de cette action correspondent aux dépenses dévolues à la gestion administrative du FSPOEIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion du régime en 2019 s’élèvent à 5,8 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l'État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 05
 
@@ -1966,7 +1912,6 @@ En 2019, l’exécution des prestations du RATOCEM a finalement représenté 55 
 Les dépenses du Titre 3 visent les coûts de gestion du fonds RATOCEM par la Caisse des dépôts et consignations.
 
 <!-- p. 61 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d'invalidité et des victimes de guerre et autres pensions
 
@@ -1981,7 +1926,6 @@ Les dépenses du Titre 3 visent les coûts de gestion du fonds RATOCEM par la Ca
 <!-- /sommaire -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2020,7 +1964,6 @@ Ce programme fait intervenir plusieurs gestionnaires et comptables :
 - l’Association pour la prévoyance collective (APC), qui assure la gestion, pour le compte de l’État, des allocations sur-complémentaires de retraite versées à certains anciens agents de l’ORTF non-journalistes.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions BILAN STRATÉGIQUE Programme n° 743 63 -->
 
 ### Structuration en actions
 
@@ -2043,7 +1986,6 @@ Ce programme se décline en sept actions, en fonction de la nature des différen
 Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +5 M€ en recettes ce qui se traduit par un solde budgétaire négatif de -27 M€. Le dépassement de la prévision LFI a pu être couvert sans difficulté par les reports de crédits en dépenses et par le solde comptable cumulé en recettes. En effet, afin de le solde comptable cumulé du programme 743, en accord avec la Direction du Budget, l'appel de fonds de fin d'année adressé au programme support 169 géré par le ministère des Armées a été réduit de 31,8 M€. Fin 2019, les crédits reportables s'élèvent à 76 M€ et le solde cumulé du programme à 8 M€.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -2076,7 +2018,6 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 65 -->
 
 <!-- tableau id=p065-t164 pages=65 lignes="Prévision LFI 2019|Consommation 2019" -->
 - **Titre** : 2019 / CRÉDITS DE PAIEMENT
@@ -2130,7 +2071,6 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p066-t164 pages=66 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -2175,7 +2115,6 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 67 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2197,7 +2136,6 @@ Le programme 743 est en sur-exécution en 2019, à +32 M€ en dépenses et à +
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2238,7 +2176,6 @@ Les dépenses d'intervention portent sur toutes les autres allocations ou rentes
 Les dépenses de fonctionnement concernent les intérêts moratoires et frais de justice versées sur décision de justice ou encore les frais de gestion des organismes qui assurent, pour le compte de l'État, la gestion de certains régimes (la Caisse des dépôts et consignation pour les action 5 et 6 et l'Association pour la prévoyance collective pour une partie de l'action 07).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 69 -->
 
 <!-- tableau id=p069-t136 pages=69 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -2259,7 +2196,6 @@ Contrairement aux programmes du budget général de l’État et aux budgets ann
 Le montant des reports est identique en autorisations d’engagement et crédits de paiement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p070-t157 pages=70 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2293,7 +2229,6 @@ Le montant des reports est identique en autorisations d’engagement et crédits
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2333,7 +2268,6 @@ La justification des crédits consommés afférents à cette action est dévelop
 - s’agissant des traitements de la Légion d’honneur et de la médaille militaire : au programme n° 129 du budget général « Coordination du travail gouvernemental », relevant de la mission « Direction de l’action du Gouvernement ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 02
 
@@ -2382,7 +2316,6 @@ https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 <!-- tableau id=p073-t168 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2426,7 +2359,6 @@ https://retraitesdeletat.gouv.fr/portal/rest/jcr/repository/collaboration/sites/
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dépenses au titre des allocations de reconnaissance des anciens supplétifs, versées aux anciens harkis et membres des formations supplétives d’Algérie, sont consommées tant en AE qu’en CP sur le titre 6 (dépenses d’intervention).
 
@@ -2464,7 +2396,6 @@ Les dépenses d'intervention correspondent strictement aux pensions des anciens 
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 198 « Régimes sociaux et de retraite des transports terrestres » relevant de la mission interministérielle « Régimes sociaux et de retraite ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 ### Action 06
 
@@ -2507,7 +2438,6 @@ La justification des crédits consommés relatifs à la présente action est dé
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d'invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p076-t145 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2528,7 +2458,6 @@ Les dépenses d'intervention correspondent aux rentes accident du travail pour l
 La justification des crédits consommés relatifs à la présente action est développée dans le RAP du programme du budget général n° 195 « Régime de retraite des mines, de la SEITA et divers » relevant de la mission interministérielle « Régimes sociaux et de retraite ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 Pensions militaires d'invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 

@@ -213,7 +213,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # : Culture
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -232,7 +231,6 @@ Le budget de la mission « Culture » s’élevait à 3 934 M€ en autorisation
 Le programme 175 « Patrimoines » finance les politiques de préservation et d’enrichissement du patrimoine culturel français (musées, monuments, architectures, archéologique, archives, immatériel). En 2025, l’exécution du programme « Patrimoines » s’est élevée à 1 260 M€ en AE et 1 276 M€ en CP, soit un taux de consommation de 92,2 % en AE et 95,9 % en CP des crédits disponibles (1 366 M€ en AE et 1 331 M€ en CP). Hors reports, AENE et FDC, ces taux s’élèvent à 101,2 % en AE et 102,1 % en CP. Ils s’expliquent essentiellement par le solde des mouvements réglementaires et législatifs en cours de gestion.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 Le programme 131 « Création » soutient la diversité et le renouvellement de l’offre artistique. En 2025, l’exécution du programme « Création » s’est élevée à 979 M€ en AE et 983 M€ en CP, soit un taux de consommation de 99,4 % en AE et 99,96 % en CP des crédits disponibles (985 M€ en AE et 984 M€ en CP). Hors reports, AENE et FDC, ces taux s’élèvent à 99,5 % en AE et 99,97 % en CP, et s’expliquent essentiellement par le solde des mouvements réglementaires et législatifs en cours de gestion.
 
@@ -245,7 +243,6 @@ Le programme 224 « Soutien aux politiques culturelles » porte la politique int
 L’année 2025 a été marquée par la création de la Direction générale de la démocratie culturelle, des enseignements et de la recherche (DGDCER) au 1er septembre 2025, qui reprend l’intégralité des missions de la Délégation générale à la transmission, aux territoires et à la démocratie culturelle (DG2TDC), notamment en matière de démocratie culturelle, d’aménagement culturel du territoire et de culture scientifique, tout en intégrant la gouvernance complète des enseignements supérieur et spécialisés, ainsi que de la recherche dans le domaine de la culture. Cette création marque une évolution majeure dans l’organisation du ministère, visant à renforcer la visibilité et la cohérence de l’enseignement supérieur et de la recherche. En centralisant le pilotage des stratégies nationales, la tutelle des écoles nationales supérieures (architecture, paysage, spectacle vivant), l’animation des réseaux territoriaux et la gestion des enseignements spécialisés, la DGDCER a pour mission de conduire une politique plus ambitieuse et mieux coordonnée.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIFS ET INDICATEURS DE LA MISSION
 
@@ -280,7 +277,6 @@ L’indicateur est stable passant de 15,7 % à 15,6 %. La cible fixée à 15 % d
 - Part des personnes payant un tarif jeune L’indicateur est en légère augmentation. Le nombre évolue de 803 825 à 878 850 jeunes ayant fréquenté les établissements. La cible fixée à 15 % est atteinte. Grâce à une politique tarifaire très accessible mais aussi au travail des relations avec les publics, les labels de la création développent depuis longtemps une part de leur activité en faveur du public jeune, au-delà de la tranche d’âge des bénéficiaires du Pass Culture. Dans les territoires, les centres dramatiques nationaux, scènes nationales et opéras en région ont ainsi accueilli plus de 600 000 jeunes. L’augmentation est particulièrement importante pour les opéras avec une progression de 15 points passant ainsi de 5 % à 20 %. Pour les arts visuels :
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 Si la cible annuelle n’est pas atteinte, le niveau observé demeure cohérent avec la trajectoire programmée pour 2026, fixée à 3,1 millions de visiteurs.
 
@@ -326,7 +322,6 @@ Sur 11 444 diplômés 2022 recensés par les établissements, 11 226 étaient do
 Les réponses possibles sont les suivantes : en activité (y compris emploi occasionnel, ou indépendant ou artiste-auteur, ou intermittent ou employé en CDDU, ou contrat spécifique au doctorat, ou apprentissage ou contrat de professionnalisation, ou arrêt maladie ou congé maternité) ; en recherche d’emploi ; aucune activité professionnelle, même occasionnelle et pas de recherche d’emploi ; autre. Une question permet de déterminer si le diplômé est en formation au moment de l’enquête ou s’il s’est inscrit dans une formation entre l’obtention de son diplôme en 2022 et le moment de l’enquête. Une question permet de préciser si l’activité est en rapport ou non avec la formation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 Le calcul est le suivant :
 
@@ -369,7 +364,6 @@ L’indicateur résulte :
 - au dénominateur, du nombre d’enfants scolarisés en établissement ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 - des données de base agrégées et pondérées suivant l’échantillon.
 
@@ -390,7 +384,6 @@ En 2025 la proportion d’élèves tous niveaux confondus ayant bénéficié d�
 - Le recensement par la plateforme ADAGE initié en 2023/2024 qui reste encore inégalement renseigné, en dépit de progrès, notamment pour le 1er degré (54 % des élèves se voient proposer une action d’EAC en temps scolaire)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -435,7 +428,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -483,7 +475,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -551,14 +542,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 <!-- p. 21 -->
 
 # PROGRAMME 175 : Patrimoines
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -583,7 +572,6 @@ La promotion à l’international s’est poursuivie via le Comarex et le Pavill
 La poursuite du développement des labels patrimoniaux « Architecture contemporaine remarquable » et « villes ou pays d’art et d’histoire » a contribué à renforcer la reconnaissance de l’héritage architectural.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 Dans le champ des sites patrimoniaux, la protection, la conservation et la mise en valeur du patrimoine à travers la politique des « sites patrimoniaux remarquables » (SPR) bénéficient d’un important soutien financier compte désormais plus de 1 030 sites.
 
@@ -610,7 +598,6 @@ L’année 2025 a été marque par la mise en œuvre de la nouvelle Stratégie i
 - Le développement du portail FranceArchives mis en conformité avec le design de l’État, la montée en puissance de la prise en compte par les services d’archives du format IIIF et les travaux préparatoires à la publication dans la « Base de noms » des résultats du projet SocFace, visant à constituer, à partir des recensements de la population de 1836 à 1936, une base de données de la population française, en s’appuyant sur des technologies d’intelligence artificielle, et en particulier de reconnaissance de caractères manuscrits (HTR) ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 - La contribution à l’apaisement des mémoires avec la publication d’une dérogation générale sur les archives relatives à Paul Touvier, la participation en interministériel à la commission de recherche des archives sur les indépendances du Cameroun, ainsi qu’au dossier sur le massacre de Thiaroye au Sénégal en 1944 et la collecte des archives dans le réseau des archives et actions de valorisation pour les 80 ans de la Libération ;
 
@@ -649,7 +636,6 @@ Dans le cadre de son action pour la valorisation du patrimoine, le ministère a 
 ##### INDICATEUR 3.2 : Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -688,7 +674,6 @@ Pour l’année 2025, les données ont été retraitées pour neutraliser les d�
 Concernant le développement des programmes de travaux d’entretien dans les monuments historiques, axe majeur de la politique patrimoniale du ministère, l’indicateur s’élève à 17,27 %, résultat proche de la cible de 18 %. La part des crédits de conservation préventive par rapport aux crédits de restauration des monuments historiques dépasse, comme depuis 2010, le niveau minimum de 15 % préconisé par l’audit de modernisation d’avril 2006 sur « la modernisation et la rationalisation de la maîtrise d’ouvrage et de la maîtrise d’œuvre sur les monuments historiques ».
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -744,7 +729,6 @@ Source des données :
 Données de l’OPPIC. Périmètre : On considère les opérations de travaux, en cours ou achevées dans l’année, programmées sur le titre 5 dont la maîtrise d’ouvrage est déléguée à l’OPPIC par convention de mandat, relevant du programme 175 « Patrimoines ».
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 Mode de calcul :
 
@@ -789,7 +773,6 @@ Mode de calcul :
 1re ligne : l’indicateur est égal à la somme des visites payantes et gratuites des musées nationaux, des monuments nationaux ouverts à la visite, gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + la somme des scolaires accueillis par les services éducatifs des Archives nationales, des visiteurs reçus dans le cadre de l’offre culturelle. La fréquentation des grandes manifestations nationales (Journées Européennes du Patrimoine, nuit des musées, etc.) est intégrée.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 2ᵉ ligne : I = I1 / I2 exprimé en % avec :
 
@@ -829,7 +812,6 @@ Source des données :
 1re ligne : enquête nationale du service interministériel des archives de France (SIAF) de la direction générale des patrimoines et de l’architecture auprès de ses réseaux de services publics d’archives. Compte tenu des délais de collecte des données, les résultats figurant en année N correspondent à ceux de la fin de l’année N-1.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 Mode de calcul :
 
@@ -890,7 +872,6 @@ N2 : nombre de personnes ayant répondu à l’enquête.
 En 2025, la part des visiteurs se déclarant très satisfaits de leur visite atteint 81 %, confirmant le maintien d’un niveau particulièrement élevé, supérieur à la cible fixée à 75 %.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 Au sein des musées nationaux, plusieurs établissements se distinguent par des performances remarquables. Le musée de Blérancourt enregistre un taux de 93 %, suivi du musée Rodin (89 %), du Château de Pau (88 %) et du musée de l’Orangerie (87 %).
 
@@ -931,7 +912,6 @@ N2 = montant total des participations financières apportées par le ministère 
 Concernant les travaux de restauration des monuments historiques n’appartenant pas à l’État, l’effet de levier de la participation de l’État est stable et reste supérieur à la cible, sous l’impulsion de divers dispositifs incitatifs tels que le fonds incitatif pour le patrimoine (FIP) : pour 1 € engagé par l’État, les partenaires ont engagé 2,3 €.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 #### INDICATEUR
 
@@ -996,7 +976,6 @@ N7 = CAF
 Le taux de ressources propres des institutions patrimoniales et architecturales augmente par rapport à 2024 et la cible est largement dépassée. La bonne fréquentation des établissements et un dynamisme dans la recherche de ressources propres variées contribuent à cette hausse.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1051,7 +1030,6 @@ Le taux de ressources propres des institutions patrimoniales et architecturales 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1098,7 +1076,6 @@ Le taux de ressources propres des institutions patrimoniales et architecturales 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t152 pages=34 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1137,7 +1114,6 @@ Le taux de ressources propres des institutions patrimoniales et architecturales 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1183,7 +1159,6 @@ Le taux de ressources propres des institutions patrimoniales et architecturales 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -1232,7 +1207,6 @@ Le taux de ressources propres des institutions patrimoniales et architecturales 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t136 pages=37 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -1272,7 +1246,6 @@ Le taux de ressources propres des institutions patrimoniales et architecturales 
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1312,10 +1285,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -1360,7 +1331,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits portés au titre du programme 175 « Patrimoines » au sein du projet de loi de finances pour 2025 s’élevaient à 1 138,3 M€ en AE et 1 201,1 M€ en CP, ceux-ci ont été majorés de 189,7 M€ en AE et 100,4 M€ par l’amendement n° II-2105 et minorés de 48,4 M€ en AE et 50,3 M€ en CP par l’amendement n° II-2091 portant ainsi les crédits en LFI à 1 279,5 M € en AE et 1 251,2 M€ en CP. Le montant de la réserve de précaution s’élevait à 69,3 M€ en AE et 56,2 € en CP, et comprenait les crédits reportés pour le projet du Musée-mémorial du terrorisme (MMT) à hauteur de 12,2 M€ en AE et 0,7 M€ en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -1389,14 +1359,12 @@ Le programme 175 a été minoré de 46 M€ en AE et 41 M€ en CP par décret n
 - Les décrets de transfert n° 2025-1158 et de virement n° 2025-1157 du 3 décembre 2025 qui ont augmenté les crédits à hauteur de 206 259 € en AE et réduit les crédits à hauteur de 3 733 741 € en CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 4. Loi de fin de gestion
 
 La réserve de précaution du programme 175 a été annulé à hauteur de 52 M€ en AE et 24 M€ en CP par la loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1416,7 +1384,6 @@ Le programme a par ailleurs bénéficié en 2025 de fonds de concours et d’att
 Après avoir été minorée de 46 M€ en AE et 41 M€ en CP par décret n° 2025-374 du 25 avril 2025 portant annulation de crédits, la réserve de précaution du programme 175 a été annulé à hauteur de 52 M€ en AE et 24 M€ en CP par la loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -1453,14 +1420,12 @@ En continuité avec les générations précédentes des CPER, l’État a réaff
 Les opérations lancées les années antérieures se poursuivent. À titre d’exemple peuvent être citées les opérations de restauration sur l’Abbaye Saint-Germain à Auxerre (Bourgogne-Franche-Comté) ou les travaux de rénovation du musée de l’Abbaye Sainte-Croix aux Sables-d’Olonne (Pays-de-la-Loire).
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 Parmi les opérations lancées en 2025, peuvent être citées le lancement de l’opération de regroupement des trois musées dans l’ancien Palais épiscopal de Béziers (Occitanie), le lancement de la restauration du clos et couvert de la Basilique Notre-Dame d’Avioth (Grand-Est) ou encore le lancement des travaux de restauration du pont suspendu de Tonnay-Charente (Nouvelle Aquitaine).
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t171 pages=46 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1494,7 +1459,6 @@ Parmi les opérations lancées en 2025, peuvent être citées le lancement de l�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ### Justification par action
 
@@ -1540,7 +1504,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses de fonctionnement (titre 3) : 137,7 M€ en AE et 139,4 M€ en CP
 
@@ -1573,7 +1536,6 @@ Les crédits identifiés sont utilisés au titre de l’entretien des monuments 
 Il a été fait le choix de traiter ici des dépenses d’investissement en titre 5 et celles d’opérations financières en titre 7. En effet, l’adoption de la loi organique n° 202-1836 du 28 décembre 2021 clarifiant les différentes catégories de dépenses a entraîné un travail technique de bascule des dépenses entre le titre 7 (dépenses d’opérations financières) et le titre 5 (dépenses d’investissement) dans le logiciel comptable Chorus. Toutefois, les AE non couvertes en CP sont restées imputées en titre 7.
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 - dont crédits centraux : 35,5 M€ en AE et 9,2 M€ en CP
 
@@ -1598,7 +1560,6 @@ L’écart entre la LFI et l’exécution des crédits s’élève à +78,4 M€
 2) Autres versements en investissement à des établissements hors opérateurs patrimoniaux : 6,3 M€ en AE 7,3 M€ en CP
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce montant comprend la subvention versée au Domaine national de Chambord (4,5 M€ en AE et CP) et un versement à destination de la Comédie Française (1 M€ en CP).
 
@@ -1637,7 +1598,6 @@ Transferts aux collectivités territoriales : 120,8 M€ en AE et 112,2 M€ en 
 Transferts aux autres collectivités : 13,5 M€ en AE et 17,1 M€ en CP
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 Les crédits alloués aux autres collectivités ont permis de financer de nombreux projets patrimoniaux portés par des associations, comme la sauvegarde des jardins d’exception du Mentonnais en Provence-Alpes-Côte-d’Azur ou la restauration de l’autorail rouge Billard à la Réunion.
 
@@ -1681,7 +1641,6 @@ Les crédits alloués aux autres collectivités ont permis de financer de nombre
 ##### Dépenses de fonctionnement (titre 3) : 20,4 M€ en AE et 21,0 M€ en CP
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 - dont crédits centraux : 0,5 M€ en AE et en CP Ces crédits ont permis de financer des études et des prestations de service en architecture ainsi que la mission interministérielle pour la qualité des constructions publiques (MIQCP), notamment pour des missions effectuées par les architectes consultants qui participent aux jurys de concours ou d’appels d’offre. La MIQCP est une structure regroupant des spécialistes de haut niveau du droit de la commande publique et des processus de réalisation des constructions publiques. Elle assure également un travail quotidien de conseil aux maîtres d’ouvrage publics ainsi que des actions de formation. Ces crédits ont également permis de financer les études de l’Observatoire de l’économie de l’architecture et leur restitution ainsi que l’organisation du prix « Albums des Jeunes Architectes et Paysagistes » (AJAP).
 
@@ -1708,7 +1667,6 @@ Ces crédits concernent également la rubrique « transferts aux entreprises » 
 Transferts aux ménages : 0,6 M€ en AE et 0,5 M€ en CP Ces crédits ont participé au soutien d’études et de travaux engagés par des particuliers aux abords des espaces protégés.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Transferts aux entreprises : 0,7 M€ en AE et 0,6 M€ en CP
 
@@ -1752,7 +1710,6 @@ Transferts aux autres collectivités : 3,5 M€ en AE et en CP Les crédits allo
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t157 pages=54 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1782,7 +1739,6 @@ Transferts aux autres collectivités : 3,5 M€ en AE et en CP Les crédits allo
 Ces dépenses sont réparties par structure comme suit :
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 Par rapport à la LFI 2025, l’exécution présentée ci-dessus intègre notamment des crédits de restauration des collections nationales (+1,2 M€ en AE et +1,1 M€ en CP) qui sont très majoritairement consommés en fonctionnement par les musées nationaux. Par ailleurs, l’exécution intègre également les recettes perçues (attributions de produits et fonds de concours) par les musées nationaux.
 
@@ -1807,7 +1763,6 @@ L’écart entre la LFI et l’exécution des crédits s’élève à 12,3 M€ 
 - Un complément à hauteur de 0,4 M€ en faveur du musée d’Orsay au titre d’une dotation complémentaire de fonctionnement lié à la masse salariale et au titre d’une dotation complémentaire pour la mise en place, au 1er octobre 2025, du contrat collectif de protection sociale complémentaire et la compensation de la remontée des socles des groupes 1 et 2 du corps des attachés d’administration ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 - Un complément à hauteur de 0,2 M€ en faveur du musée Guimet au titre d’une dotation complémentaire de fonctionnement lié à la masse salariale et d’une dotation complémentaire pour la mise en place, au 1er octobre 2025, du contrat collectif de protection sociale complémentaire ;
 
@@ -1832,7 +1787,6 @@ Les subventions pour charges de service public des opérateurs ayant une activit
 L’écart entre la LFI et l’exécution, d’un montant de 1,6 M€ en AE = CP, s’explique par la réserve de précaution appliquée aux opérateurs (-0,9 M€ en AE = CP) ainsi que par un versement en fin de gestion au titre d’un complément de dotation de fonctionnement à la RMN-GP d’un montant de 2,5 M€ en AE=CP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 - dont crédits déconcentrés : 0,2 M€ en AE en CP Ces crédits ont été exécutés en DRAC pour des dépenses de fonctionnement spécifiques et ponctuelles de conservation préventive. Dépenses d’investissement (titre 5) et d’opérations financières (titre 7) : 36,4 M€ en AE et 75,3 M€ en CP
 
@@ -1855,7 +1809,6 @@ Ces crédits correspondent notamment aux opérations d’investissement pilotée
 L’écart entre la LFI et l’exécution, d’un montant de 0,3 M€ en AE et de 9,2 M€ en CP, s’explique à la fois par la réserve de précaution appliquée aux opérateurs (-1,1 M€ en AE et -2,6 M€ en CP), par la participation à l’effort de maîtrise des dépenses publiques d’un montant total de 1,1 M€ en CP, ainsi que par des versements complémentaires permis par le dégel de la réserve de précaution à hauteur de 1,4 M€ en AE et 13 M€ en CP, au titre des besoins en investissements des opérateurs.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 - dont crédits déconcentrés : 0,13 M€ en CP
 
@@ -1907,7 +1860,6 @@ Ces crédits correspondent :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 <!-- tableau id=p059-t170 pages=59 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1953,7 +1905,6 @@ Comme chaque année, la subvention pour charges de service public versée à la 
 ##### Dépenses d’investissement (titre 5) : 4,8 M€ en AE et 33,7 M€ en CP
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’investissement de crédits centraux se décomposent ainsi :
 
@@ -1997,7 +1948,6 @@ Interventions en investissement : 1,4 M€ en AE et 3,1 M€ en CP Ces crédits 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t183 pages=61 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2044,7 +1994,6 @@ Les dépenses d’investissement permettent l’enrichissement des collections n
 - Fonds du patrimoine : 1,2 M€ en AE = CP ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 - Subventions pour charges d’investissement pour les opérateurs de l’État au titre de leurs acquisitions (3 M€ en AE = CP) dont :
 
@@ -2091,7 +2040,6 @@ Ces crédits ont notamment permis les acquisitions suivantes :
 - Une peinture Alexandre faisant boire ses soldats, avant 1683, par Jean-Baptiste Corneille (1649-1695), huile sur toile pour le musée du Grand Siècle (0,1 M€) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 - Une peinture, Portrait du peinte Éric Forbes Robertson, (1892) par Émile Bernard (1868-1941), huile sur toile en faveur du musée de Pont-Aven (0,1 M€) ;
 
@@ -2127,7 +2075,6 @@ Ces crédits ont contribué au financement d’acquisitions par l’intermédiai
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t157 pages=64 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2168,7 +2115,6 @@ Ces crédits correspondent aux dépenses de fonctionnement des services régiona
 ##### Dépenses d’investissement (titre 5) : 2,5 M€ en AE et 2,1 M€ en CP
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 - dont crédits centraux : 1,6 M€ en AE = CP
 
@@ -2189,7 +2135,6 @@ Ces crédits ont permis en outre à la sous-direction de l’archéologie de sou
 - dont crédits déconcentrés : 23,7 M€ en AE et 24,7 M€ en CP Ces dépenses correspondent aux crédits archéologiques des DRAC. Elles permettent de financer la politique d’accompagnement de l’État aux collectivités territoriales pour la conservation et la valorisation des biens archéologiques et par le soutien financier apporté à des projets de création de centres de conservations et d’études (CCE) mutualisés État/collectivités (projets CCE Occitanie et Provence-Alpes-Côte d’Azur).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2311,7 +2256,6 @@ Ces crédits ont permis en outre à la sous-direction de l’archéologie de sou
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -2384,10 +2328,8 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t136 pages=70 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -2432,7 +2374,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ## Opérateurs
 
@@ -2455,7 +2396,6 @@ Le projet scientifique et culturel (PSCE), adopté en décembre 2022, continue d
 Sur le plan social, l’année 2025 a été marquée par la signature d’un accord relatif à l’emploi des seniors et par la révision de l’accord télétravail, visant à en sécuriser le cadre juridique, à en simplifier l’application et à en garantir l’équité. Ces évolutions traduisent la volonté de consolider le dialogue social et d’adapter l’organisation du travail aux transformations de l’établissement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p072-t257 pages=72 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2498,7 +2438,6 @@ L’établissement a également bénéficié en cours de gestion de subventions 
 - À hauteur de 2 k€ en AE=CP au titre des mesures Santé.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2544,7 +2483,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t151 pages=74 -->
 - **Titre** : TRESORERIE
@@ -2618,7 +2556,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t371 pages=75 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2658,7 +2595,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette baisse s’explique par une moindre réalisation des locations d’espaces, un produit des concessions inférieur au prévisionnel et une baisse des recettes de formation continue.
 
@@ -2688,7 +2624,6 @@ La situation de trésorerie, qui s’établit au 31 décembre 2025 à 13,33 M€
 Le schéma d’emploi est de 4,6 ETP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 #### OPÉRATEUR CMN - Centre des monuments nationaux
 
@@ -2739,7 +2674,6 @@ Cette fréquentation a été soutenue par les nombreuses expositions qui ont ani
 - au château de Maisons, « Le Comte d’Artois, prince et mécène. La jeunesse du dernier roi de France », en partenariat avec le château de Versailles ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 - à l’Hôtel de la Marine, « Joyaux dynastiques ».
 
@@ -2770,7 +2704,6 @@ D’autres chantiers de restauration importants se sont poursuivis, notamment la
 - « Monuments solidaires » : du 31 mars au 6 avril, des visites découvertes et des ateliers adaptés ont permis, d’une part, de favoriser l’inclusion sociale et la participation de tous les publics à la vie des monuments, d’autre part, de renforcer les liens avec les relais des secteurs social, médico-social, de la justice et du soin ;
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 - « Monuments en (pleine) forme » : du 8 au 11 mai, des activités sportives ont été proposées dans de nombreux monuments, en collaboration avec des associations sportives locales.
 
@@ -2834,7 +2767,6 @@ Le COP 2025-2030 est structuré autour de 4 axes stratégiques, décomposés en 
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Pour le programme 175 :
 
@@ -2853,7 +2785,6 @@ Les chiffres LFI 2025 ne prennent pas en compte ici l’amendement du Gouverneme
 - Le versement d’une subvention complémentaire de 34,5 k€ au titre de la compensation de la remontée des socles des groupes 1 et 2 du corps des attachés d’administration au 1er janvier 2025 ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 - Le versement d’une subvention d’un montant de 3,5 M€ au titre des coûts de la Panthéonisation de Robert Badinter.
 
@@ -2884,7 +2815,6 @@ Concernant la subvention pour charges d’investissement, elle est de 47 0650 k�
 - À hauteur de 50 k€ en AE=CP pour la Cité internationale de la langue française au titre du financement du projet La Cité voyage au Brésil.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -2939,7 +2869,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 Le niveau final de trésorerie atteint 88,2 M€, dont 47,7 M€ de trésorerie fléchée et 40,5 M€ de trésorerie non fléchée. Elle couvre 30 jours de fonctionnement à hauteur de 15 M€. Le CMN reste dépendant des financements de l’État pour ses dépenses d’investissement.
 
@@ -3004,7 +2933,6 @@ Le niveau final de trésorerie atteint 88,2 M€, dont 47,7 M€ de trésorerie 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p084-t276 pages=84 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3044,7 +2972,6 @@ Le niveau final de trésorerie atteint 88,2 M€, dont 47,7 M€ de trésorerie 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 Les ressources propres (140,3 M€), sont en progression et enregistrent une hausse de 16,6 % par rapport au BI 2025. Cet écart est la conséquence d’une amélioration des activités domaniales, commerciales et des ressources de billetterie. Ces dernières ont pu évoluer à la hausse grâce aux modulations tarifaires saisonnières.
 
@@ -3080,7 +3007,6 @@ Le schéma d’emploi est de 19,3 ETP.
 L’année 2025 a été marquée par la fermeture progressive des espaces aux publics du site principal, qui a commencé par la fermeture du Musée le 10 mars suivi par les espaces dédiés aux expositions temporaires le 30 juin, et seul le niveau 2 de la Bibliothèque publique d’information (Bpi) est resté ouvert entre le 1er juillet et le 22 septembre 2025 pour l’exposition Tillmans. Le Centre a poursuivi ses opérations de déménagement et l’installation d’une partie de ses équipes dans des espaces temporaires à Paris Nord et au bâtiment Lumière. Dans ce contexte particulier, l’exposition Suzanne Valadon réalise une belle performance avec près de 350 300 visiteurs ainsi que l’exposition Paris Noir avec une affluence de 310 400 visiteurs. L’exposition Wolfgang Tillmans, dernière manifestation organisée au Centre Pompidou, a ouvert ses portes le 13 juin au niveau 2 occupé jusque-là par la Bpi. Plus de 2 700 visiteurs par jour en moyenne ont été accueillis dans l’exposition qui a enregistré 237 625 visiteurs au total. Cette exposition s’est terminée le 22 septembre et marque ainsi la fermeture complète au public des espaces du Centre Pompidou avant le lancement du programme de travaux.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 Alors que les équipes du Centre achevaient les opérations de fermeture, elles se redéployaient sur les sites de la « Constellation » pour poursuivre leurs activités de valorisation de la collection nationale dont elles ont la garde, de diffusion et de médiation. La « Constellation » a débuté dès le mois d’avril 2025, en particulier à partir de juin au Grand Palais où se sont tenues les expositions Niki de St Phalle, Jean Tinguely, Pontus Hulten (358 000 visiteurs) et Art Brut (68 000 visiteurs). À noter toujours à Paris, l’exposition Georges Mathieu s’est tenue à la Monnaie de Paris et l’exposition Kandinsky à la Philharmonie.
 
@@ -3101,7 +3027,6 @@ En 2024, l’établissement a lancé les travaux de renouvellement de son contra
 En outre, l’établissement reste mobilisé sur la mise en œuvre de la Constellation, le redéploiement des activités et des équipes, la préparation du programme de travaux Centre Pompidou 2030 qui démarre en 2026 et la poursuite de la construction du Centre Pompidou Francilien à Massy. Dans ce cadre, l’établissement a pris à bail de nouveaux espaces sur les sites Lumière et Paris Nord afin de redéployer une partie de ses activités et de ses bureaux à la fermeture du site historique.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 Compte tenu des forts enjeux immobiliers auxquels fait face l’établissement, les travaux d’actualisation du schéma pluriannuel de stratégie immobilière (SPSI) se sont poursuivis.
 
@@ -3142,7 +3067,6 @@ Compte tenu des forts enjeux immobiliers auxquels fait face l’établissement, 
 - le versement d’une subvention complémentaire exceptionnelle de 11,5 M€ en CP pour le financement du schéma directeur technique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 De la part du programme 361, l’établissement a également obtenu 79 k€ en AE=CP au titre de la compensation de la mesure de gratuité pour les enseignants, en baisse de 35 k€ par rapport à l’année 2024.
 
@@ -3192,7 +3116,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t164 pages=89 -->
 - **Titre** : TRESORERIE
@@ -3246,7 +3169,6 @@ La trésorerie s’établit à 93 M€, soit une variation de +35 M€ par rappo
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t151 pages=90 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3308,7 +3230,6 @@ La trésorerie s’établit à 93 M€, soit une variation de +35 M€ par rappo
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 - la destination « Bâtiments et domaines », dans le cadre du déménagement du bâtiment principal du Centre et du redéploiement des activités dans des bâtiments annexes (observation de décalages dans l’engagement de certains lots de déménagement et dans la signature du second bail pour l’installation d’une partie des équipes du Centre dans les immeubles de bureau du Lumière notamment). Les dépenses de fluides diminuent par ailleurs sur la période ;
 
@@ -3331,7 +3252,6 @@ Malgré la fermeture progressive de son site principal, le Centre Pompidou parvi
 Toutefois, la fermeture du site principal en 2025 a eu pour effet la dégradation du modèle en fonctionnement. En effet, le solde budgétaire de fonctionnement s’établit à -12,9 M€, en raison de la perte de recettes, du niveau de dépenses exceptionnelles de 9,4 M€ au titre du déménagement, du redéploiement et d’économies qui restent encore faibles du fait de l’ouverture sur une partie de l’année (-2,3 M€), de dépenses de fluides payées en 2025 au titre de 2024 et du temps nécessaire à l’adaptation des marchés forfaitaires à la fermeture du site principal. En investissement, le solde budgétaire s’établit à +29,4 M€ sur 2025 en raison de l’encaissement de recettes pour les travaux du Centre Pompidou 2030. Au total, les dépenses liées aux opérations entourant la fermeture du site principal en fonctionnement et investissement s’élèvent ainsi à 10,5 M€ en AE et 12,9 M€ en CP en 2025.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t216 pages=92 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3361,7 +3281,6 @@ Le schéma d’emploi est de -59,2 ETP.
 En 2025, le musée du quai Branly – Jacques Chirac a accueilli 1 394 000 visiteurs, atteignant l’un des niveaux de fréquentation les plus élevés de son histoire. Ce résultat, en progression de +9,7 % par rapport à 2024, confirme une dynamique très positive et témoigne de la fidélité du public et de l’attractivité des expositions et événements proposés tout au long de l’année. Cette performance repose en grande partie sur une programmation d’expositions temporaires particulièrement fédératrice qui a su trouver son public, en particulier de l’exposition Au fil de l’or – L’art de se vêtir de l’Orient au Soleil-Levant, présentée de février à juillet, qui a rencontré un succès public exceptionnel avec 286 000 visiteurs, établissant le record absolu de fréquentation pour une exposition temporaire présentée au sein de la Galerie Jardin. L’année 2025 a également été marquée par des propositions à forte portée scientifique à l’image de l’exposition Mission Dakar-Djibouti (1931-1933) : contre-enquêtes s’est distinguée par son approche critique et collaborative. Réunissant douze commissaires issus de six pays et mobilisant des travaux de chercheurs africains et français, l’exposition a examiné les conditions de collecte des objets lors de cette mission fondatrice de l’ethnologie française. Par son exigence scientifique et culturelle, elle a attiré près de 83 300 visiteurs et a constitué un véritable succès critique, confirmant l’intérêt du public pour des projets qui interrogent l’histoire des collections et des pratiques muséales.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 Sur le plan patrimonial, la mise en exposition permanente des collections constitue l’un des grands pans de l’activité de gestion et de conservation du musée. La muséographie du plateau des collections et de la Galerie des 5 continents au musée du Louvre est évolutive, et rythmée par les nouveaux accrochages, notamment au gré des acquisitions. Ainsi, chaque année, environ 500 œuvres sont remplacées dans les 447 vitrines que compte le plateau des collections. Au total, ce sont 11 % des œuvres présentées au sein des collections permanentes qui ont été renouvelées en 2025. Ces évolutions muséographiques répondent à diverses motivations : exigence de conservation, opérations de restauration, consultations scientifiques, prêts, présentation de nouvelles acquisitions ou dévoilement d’œuvres jamais exposées.
 
@@ -3380,7 +3299,6 @@ En ce qui concerne les investissements, plusieurs chantiers significatifs se son
 Emmanuel Kasarhérou, président de l’établissement public depuis le 27 mai 2020, a été renouvelé dans ses fonctions par décret du président de la République en date du 16 mai 2023. Le contrat d’objectifs et de performance (COP) couvrant la période 2024-2027 a été adopté au conseil d’administration du 4 novembre 2024. En matière de stratégie environnementale, le musée du quai Branly – Jacques Chirac a réalisé un premier bilan carbone en 2023 et a présenté lors du conseil d’administration du 17 juin 2024 un plan de décarbonation destiné à réduire ses émissions de CO2.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t191 pages=94 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3429,7 +3347,6 @@ Concernant la subvention pour charges d’investissement, elle est de 21 k€ en
 - Le versement d’une subvention d’investissement supplémentaire au titre des investissements structurants de l’établissement pour +479 k€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 L’établissement a également bénéficié en cours de gestion de subventions du programme 361 « Transmission des savoirs et démocratisation de la culture » à hauteur de 168 k€ en AE=CP au titre de la compensation de la mesure de gratuité en faveur de la communauté́ éducative.
 
@@ -3479,7 +3396,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Les ressources stables de l’établissement s’établissent à 3,8 M€ et parallèlement, les dépenses d’investissement sont de 6,6 M€ et nécessitent un important prélèvement sur le fonds de roulement de 2,8 M€.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p096-t191 pages=96 -->
 - **Titre** : TRESORERIE
@@ -3531,7 +3447,6 @@ Les ressources stables de l’établissement s’établissent à 3,8 M€ et par
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t151 pages=97 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3595,7 +3510,6 @@ Les ressources stables de l’établissement s’établissent à 3,8 M€ et par
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t119 pages=98 -->
 - **Unité** : (en milliers d'euros)
@@ -3631,7 +3545,6 @@ L’écart entre le BI et le CF pour les recettes propres vient principalement d
 ##### Principaux faits structurants de l’année 2025
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 Comptabilisant 8,4 millions de visites en 2025, la fréquentation du Château de Versailles est stable par rapport à 2024, année marquée par l’accueil des Jeux olympiques et paralympiques sur le domaine de Versailles. Pour la seconde année consécutive, la fréquentation totale dépasse le bon niveau enregistré avant la crise sanitaire en 2019 (8,2 millions de visites), toutes activités confondues.
 
@@ -3672,7 +3585,6 @@ La programmation des expositions et des spectacles a été marquée par plusieur
 - « Versailles : Science and Splendour » au Science Museum de Londres : du 12 décembre 2024 au 21 avril 2025 ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 - « The Forbidden City and the Palace of Versailles : China-France Cultural Encounters in the Seventeenth and Eighteenth Centuries » au Musée du Palais de Hong Kong : du 18 décembre 2024 au 4 mai 2025 ;
 
@@ -3722,7 +3634,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) a été approuvé par l
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -3745,7 +3656,6 @@ L’établissement a enfin obtenu 5,74 M€ en CP du programme 348 au titre de l
 - 1,17 M€ au titre de l’opération d’amélioration énergétique du Campus des métiers et qualifications « Patrimoine et Artisanat d’excellence » au sein de la Grande Écurie du Roi ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 - 1,57 M€ au titre de l’opération de restauration du clos et du couvert de l’aile du Nord ;
 
@@ -3795,7 +3705,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 La hausse des produits résulte principalement d’une augmentation des ressources propres encaissables, qui représentent 69,1 % du total des recettes.
 
@@ -3837,7 +3746,6 @@ La capacité d’autofinancement (CAF) s’établit à 34,6 M€ en fin d’ann�
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t130 pages=104 -->
 - **Unité** : (en milliers d'euros)
@@ -3903,7 +3811,6 @@ La capacité d’autofinancement (CAF) s’établit à 34,6 M€ en fin d’ann�
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t210 pages=105 -->
 - **Unité** : (en milliers d'euros)
@@ -3941,7 +3848,6 @@ La capacité d’autofinancement (CAF) s’établit à 34,6 M€ en fin d’ann�
 On constate une baisse des emplois rémunérés sous plafond en raison d’un décalage en fin d’année de l’arrivée d’agents titulaires issus de concours de catégorie C, par ailleurs moins nombreux que prévus.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 Les recrutements de personnels hors plafond sont moins nombreux que prévus (57 ETPT au lieu de 81), étant précisé que, hormis pour les apprentis, ces recrutements ne sont possibles que s’ils sont prévus dans des conventions de financement par un tiers (mécènes principalement).
 
@@ -3966,7 +3872,6 @@ L’EP RNDP pilote par ailleurs la commande de nouveaux vitraux annoncée par le
 À la suite de la disparition du général Jean-Louis Georgelin, président de l’établissement public depuis sa création, Philippe Jost, qui était directeur général délégué, a été nommé président de l’EP RNDP par décret du président de la République du 9 septembre 2023. Il dispose d’une lettre de mission du ministère de la Culture en date du 12 février 2024.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 Un comité d’audit est placé auprès du conseil d’administration, auquel il donne des avis et présente chaque année un rapport sur la situation économique et financière de l’établissement. Des instances spécifiques permettent la concertation avec les donateurs : comité des donateurs, d’une part, et comité technique de suivi des conventions cadres conclues par l’État avec les fondations collectrices, d’autre part. Enfin, l’établissement s’appuie sur un conseil scientifique pour assurer la rigueur scientifique et technique de la restauration en cours. Le projet scientifique et culturel a été adopté par le conseil d’administration le 30 novembre 2021. À la suite du contrat d’objectifs et de performance 2020-2024, l’EP RNDP a travaillé durant l’année 2025 sur un contrat destiné à couvrir la durée estimée de la phase 3, soit 2025-2028. Ce dernier sera présenté à l’approbation du conseil d’administration en mars 2026, en même temps que le schéma directeur des travaux.
 
@@ -4001,7 +3906,6 @@ En investissement, l’EP RNDP a également bénéficié, en cours de gestion, d
 Par ailleurs, sur le programme 131, une dotation complémentaire de 850 k€ a été octroyée à l’établissement pour les études de projet des nouveaux vitraux réalisés par l’artiste Claire Tabouret.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4056,7 +3960,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t193 pages=109 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -4115,7 +4018,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t127 pages=110 -->
 - **Unité** : (en milliers d'euros)
@@ -4172,7 +4074,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 - ainsi que des dépenses de fonctionnement de l’établissement public stricto sensu. Cette enveloppe comprend également les crédits relatifs au contrat de responsabilité civile décennale (CCRD) qui a pu être notifié en 2025 après un premier appel d’offres infructueux, à l’issue de longues négociations avec les assureurs à la suite de la nouvelle procédure de consultation lancée en septembre 2024. Le montant de ce marché s’élève à 2 M€ (AE=CP).
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 Ces dépenses ont été revues à la baisse au budget rectificatif 2025 sur différents postes :
 
@@ -4211,7 +4112,6 @@ Le niveau de la trésorerie s’élève ainsi à 61 M€. Ce niveau garantit ex�
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p112-t113 pages=112 -->
 |  | Réalisation 2024 | Prévision 2025 | Réalisation 2025 |
@@ -4245,7 +4145,6 @@ Trois réunions du conseil d’administration se sont tenues en 2025 et 2 consul
 Le conseil d’administration a délibéré notamment sur le compte financier 2024, 3 budgets rectificatifs, le bilan social 2024, les redevances d’occupation temporaire du domaine public pour les parcours Nocturnes 2025, la politique tarifaire notamment pour l’offre Paris - Le Mont Saint-Michel.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 Le contrat d’objectifs et de performance de l’Établissement Public couvre la période 2023-2025.
 
@@ -4291,7 +4190,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p114-t141 pages=114 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4338,7 +4236,6 @@ Le tableau des emplois totalise 1 478 k€ : 807 k€ en investissements et 671 
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t130 pages=115 -->
 - **Unité** : (en milliers d'euros)
@@ -4404,7 +4301,6 @@ Le tableau des emplois totalise 1 478 k€ : 807 k€ en investissements et 671 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t224 pages=116 -->
 - **Unité** : (en milliers d'euros)
@@ -4435,7 +4331,6 @@ Les crédits de développement du site portent sur l’ensemble des éléments e
 Les écarts constatés pour la gestion des ouvrages du rétablissement du caractère maritime (RCM) du Mont Saint-Michel concernent des reports de travaux, une révision de l’ancien marché d’exploitation de la maintenance du barrage, du report d’études, de montants de marchés réévalués à la baisse et enfin, d’une diminution de certains coûts de maintenance.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 La situation économique de l’EP est bonne, mais elle reste fragile puisqu’elle repose essentiellement sur la fréquentation du site.
 
@@ -4465,7 +4360,6 @@ La situation économique de l’EP est bonne, mais elle reste fragile puisqu’e
 L’année 2025 est marquée par un très bon niveau de fréquentation, qui s’élève à 2 060 000 visites pour l’ensemble du domaine, soit une augmentation globale de +11 % par rapport à 2024. Parmi celles-ci, 595 000 visites concernent le château, représentant une augmentation de +2 % par rapport à 2024, et 1 467 000 concernent les jardins. De nombreuses manifestations et temps forts ont marqué l’année 2025, parmi lesquels : la fin de l’exposition « Oudry, peintre de courre. Les chasses royales de Louis XV » (du 15 octobre 2024 au 31 janvier 2025), la 2e édition de la biennale d’art contemporain « Grandeur Nature » de mai à septembre, la 14e édition du Festival de l’histoire de l’art début juin, la cinquième année de la résidence musicale de Thomas Hengelbrock avec quatre séries de concerts (en mars, mai, octobre et décembre), le concert électro du duo Mathame en septembre, ou encore le tricentenaire du mariage de Louis XV du 5 septembre au 29 novembre.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 Les visiteurs français sont majoritaires (84 %). La part du public étranger est en légère augmentation par rapport à 2024 et s’élève à 16 % de la fréquentation totale. Parmi les nationalités les plus représentées figurent les Chinois qui retrouvent progressivement le chemin de Fontainebleau, suivis des Néerlandais, des Italiens, des Britanniques et des Allemands.
 
@@ -4502,7 +4396,6 @@ L’écart entre la LFI 2025 et la réalisation 2025 provient de :
 - L’application de la réserve de précaution d’un montant de 176 k€ ;
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 - Une subvention à hauteur de 1 k€ en AE=CP au titre du contrat collectif couvrant l’ensemble des agents rémunérés par le Ministère et ses établissements publics administratifs (protection sociale complémentaire).
 
@@ -4549,7 +4442,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p120-t141 pages=120 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4594,7 +4486,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 <!-- tableau id=p121-t130 pages=121 -->
 - **Unité** : (en milliers d'euros)
@@ -4662,7 +4553,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p122-t238 pages=122 -->
 - **Unité** : (en milliers d'euros)
@@ -4693,7 +4583,6 @@ Les principales évolutions pour expliquer les écarts concernent des économies
 Concernant l’investissement, les écarts s’expliquent par l’engagement tardif ou le report en 2026 et au-delà du démarrage de certaines opérations.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 <!-- tableau id=p123-t151 pages=123 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -4725,7 +4614,6 @@ Concernant l’investissement, les écarts s’expliquent par l’engagement tar
 Le bilan culturel est marqué par près de 2 millions de visiteurs numériques, plus de 200 000 visiteurs, 663 initiatives en France lors des Journées européennes de l’archéologie en France et dans 31 autres pays européens. Ainsi, les actions culturelles coconstruites par l’Inrap avec ses partenaires territoriaux se sont traduites par 154 conventions culturelles en cours en 2025 avec notamment l’exposition phare de la saison Bronze, Les Maîtres du feu, coproduite par l’Inrap et le Musée d’Archéologie Nationale, avec déjà plus de 40 000 visiteurs depuis son ouverture.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur le plan opérationnel l’activité s’est maintenue à un haut niveau, avec près de 1 500 diagnostics, soit 69 419 jours hommes (j-h), près de 200 fouilles, l’équivalent de 144 455 j-h de fouilles et une activité opérationnelle qui atteint les 240 997 j-h.
 
@@ -4764,7 +4652,6 @@ L’établissement est doté d’une stratégie numérique des politiques cultur
 - Le renforcement de la gouvernance des données internes, pour garantir la qualité et la sécurité des données scientifiques et administratives ;
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 - La standardisation et la normalisation des systèmes d’information, pour assurer l’interopérabilité avec les systèmes nationaux et internationaux ;
 
@@ -4810,7 +4697,6 @@ La démarche de contrôle interne comptable est animée conjointement par l’or
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -4829,7 +4715,6 @@ Concernant la subvention pour charges d’investissement, elle est de 1 656 k€
 L’établissement a également bénéficié en cours de gestion de subventions du programme 361 « Transmission des savoirs et démocratisation de la culture » à hauteur de 347 k€ au titre de la recherche.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4879,7 +4764,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 - Un rattrapage du crédit impôt recherche qui a permis à l’établissement de dégager le résultat positif (amélioration du résultat de 1,4 M€ par rapport à 2024).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 Le résultat bénéficiaire de 7,80 M€ après prise en compte du crédit impôt recherche (CIR) et des impôts et taxes (IS) se décompose entre :
 
@@ -4917,7 +4801,6 @@ L’établissement continue à être confronté à des contentieux juridiques d�
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t130 pages=129 -->
 - **Unité** : (en milliers d'euros)
@@ -4985,7 +4868,6 @@ L’établissement continue à être confronté à des contentieux juridiques d�
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p130-t251 pages=130 -->
 - **Unité** : (en milliers d'euros)
@@ -5029,7 +4911,6 @@ Pour les fonctions support, qui regroupent le bâtiment et le fonctionnement des
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. Le plafond d’emplois est exécuté conformément aux prévisions.
 
@@ -5066,7 +4947,6 @@ En outre, les investissements se sont poursuivis au service de l’accueil des p
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 Lionel Sauvage a été élu président du Conseil d’administration de l’association Les Arts décoratifs le 25 mars 2025 et Sophie Justine Lieber a été nommée directrice générale de l’association Les Arts décoratifs à compter du 16 juillet 2025.
 
@@ -5104,7 +4984,6 @@ En investissement sur le programme 175, la subvention d’investissement courant
 - D’une subvention complémentaire de 120 k€ en AE=CP au titre de la réalisation du diagnostic du clos et couvert du musée Nissim de Camondo.
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 L’établissement a également obtenu une subvention de 125 k€ du programme 361 au titre de la compensation de la gratuité pour le personnel enseignant, en baisse de 85 k€ par rapport au réalisé 2024.
 
@@ -5141,7 +5020,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t141 pages=134 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5196,7 +5074,6 @@ Le compte financier 2025 sera présenté au comité de suivi du 30 avril 2026, p
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. Le schéma d’emploi est de 1 ETP.
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 #### OPÉRATEUR MuCEM - Musée des civilisations de l'Europe et de la Méditerranée
 
@@ -5223,7 +5100,6 @@ Pierre-Olivier Costa est président du Mucem depuis le 12 novembre 2022. Il a é
 Le contrat d’objectifs et de performance de l’établissement 2025-2028 a été approuvé en conseil d’administration du 29 novembre 2024. Il fait l’objet d’un suivi annuel, avec une présentation des indicateurs et cibles aux membres du conseil d’administration.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t165 pages=136 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5258,7 +5134,6 @@ De plus, le programme 361 a versé une subvention de 34 k€ au titre de la comp
 Enfin, le programme 224 a également versé une subvention de 5 k€ en CP au titre du soutien apporté en 2023 dans le cadre de l’appel à projet « Référentiels de la culture et découvrabilité des contenus ». Dans ce cadre, un montant de 23 k€ a été alloué à l’EP, dont 80 % ont été payés en 2023 et 20 % en 2025.
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -5304,7 +5179,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t164 pages=138 -->
 - **Titre** : TRESORERIE
@@ -5378,7 +5252,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t380 pages=139 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5418,7 +5291,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 En effet, les recettes de billetterie ont progressé de manière significative par rapport aux prévisions du BI 2025 pour atteindre 2,6 M€ en raison d’une bonne fréquentation. Ce sont ainsi 1,4 million de visiteurs qui ont franchi les portes du Mucem, ce qui représente un record depuis 10 ans.
 
@@ -5452,7 +5324,6 @@ En revanche, le contexte économique général, ainsi que la restructuration du 
 En 2025, la fréquentation globale de l’établissement est en très légère baisse de 1 % par rapport à 2024, ce malgré la fermeture pour travaux du musée de l’Orangerie durant cinq semaines au premier trimestre. Le musée d’Orsay a ainsi reçu 3,79 millions de visiteurs en 2025 et le musée de l’Orangerie a comptabilisé 1,13 million de visiteurs.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 Les deux musées ont présenté un riche programme d’expositions :
 
@@ -5489,7 +5360,6 @@ Le COP comprend 21 indicateurs : 10 indicateurs nouveaux par rapport au précéd
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -5520,7 +5390,6 @@ L’établissement a également bénéficié en cours de gestion :
 - À hauteur de 7,5 k€ en AE=CP au titre de l’opération dite Base de données.
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -5568,7 +5437,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Le résultat présente un bénéfice à hauteur de 13 M€ et génère une capacité d’autofinancement de 18 M€. Cette somme est nécessaire pour participer au financement des investissements.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p144-t151 pages=144 -->
 - **Titre** : TRESORERIE
@@ -5642,7 +5510,6 @@ Le résultat présente un bénéfice à hauteur de 13 M€ et génère une capac
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 <!-- tableau id=p145-t342 pages=145 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5684,7 +5551,6 @@ Le résultat présente un bénéfice à hauteur de 13 M€ et génère une capac
 La politique d’investissement de l’établissement continue de prendre de l’ampleur depuis 2024, avec l’entrée des grands travaux dans leurs phases opérationnelles. Cependant, certaines opérations n’ont pas pu être mises en œuvre avant la fin de l’année 2025 et doivent être décalées, induisant un report de dépenses en 2026 ou sur les exercices suivants. Il s’agit pour la plus grande partie des travaux muséographiques.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 Les recettes propres progressent de près de 3,5 % par rapport au BI, principalement grâce à la hausse des recettes de billetterie (ventes en nombre), à l’accroissement des recettes de mécénat ainsi qu’aux recettes issues des itinérances d’expositions hors les murs. Cette progression est toutefois partiellement neutralisée par la baisse des recettes liées à la valorisation du domaine. La billetterie représente 67 % des recettes propres en 2025, suivie par le mécénat qui représente 16 % de ces dernières.
 
@@ -5720,7 +5586,6 @@ Au titre de l’année 2025, le musée du Louvre et le musée national Eugène-D
 Au-delà de sa mission principale, le musée du Louvre a organisé cette année :
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 - sept expositions temporaires (contre six pour l’année 2024) : Mamlouks ; Jacques-Louis David ; Une passion chinoise – la collection de Monsieur Thiers ; Dessins de Carrache ; Revoir Cimabue ; Louvre Couture (pour les collections permanentes) et L’expérience de la nature ;
 
@@ -5771,7 +5636,6 @@ La Présidente-Directrice de l’établissement, Laurence des Cars, a été nomm
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -5796,7 +5660,6 @@ Le niveau de la subvention d’investissement courant du programme 175 est de 13
 L’établissement a également bénéficié en cours de gestion d’une subvention du programme 361 « Transmission des savoirs et démocratisation de la culture » à hauteur de 300 k€ en AE=CP au titre de la compensation de la mesure de gratuité en faveur de la communauté́ éducative, en baisse de 515 k€ par rapport au réalisé 2024.
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -5842,7 +5705,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p150-t177 pages=150 -->
 - **Titre** : TRESORERIE
@@ -5896,7 +5758,6 @@ Au 31 décembre 2025, la trésorerie enregistre un niveau de 271,6 M€ au CF 20
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t151 pages=151 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -5958,7 +5819,6 @@ Au 31 décembre 2025, la trésorerie enregistre un niveau de 271,6 M€ au CF 20
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses de personnel sont légèrement inférieures aux prévisions du budget initial 2025 (-1,2 %), mais sont en légère hausse par rapport au compte financier 2024 (impacts du GVT, de mesures catégorielles notamment). L’année 2025 a été impactée par le déploiement du dispositif de surveillance et de sécurisation du domaine durant la phase d’exploitation de la vasque olympique, la mise en place de la direction de projet Louvre Nouvelle Renaissance et le déploiement de la protection sociale complémentaire le 1er octobre 2025. Les dépenses de fonctionnement augmentent de +12,9 M€ en AE et de +9,5 M€ en CP (soit +11 % en AE et +8 % en CP). Les principales évolutions portent sur :
 
@@ -5991,7 +5851,6 @@ Les dépenses d’investissement s’élèvent à 61,7 M€ en AE et 49,7 M€ e
 Le solde budgétaire de l’exécution 2025 est excédentaire et s’établit à 6,4 M€, en nette amélioration par rapport aux prévisions du BI 2025. Cette évolution résulte d’une hausse des recettes, qui atteignent 331,2 M€ au titre de l’année, en progression de +13 % par rapport au BI 2025. Les dépenses augmentent, dans une moindre mesure, de +1 % par rapport aux prévisions du budget initial. Les recettes sont plus particulièrement marquées par :
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 - l’inscription de subventions complémentaires (+6,4 M€), notamment pour la mise en œuvre des schémas directeurs dans le cadre du projet Louvre Nouvelle Renaissance, et du soutien aux mesures de sécurité et de sûreté ;
 
@@ -6025,7 +5884,6 @@ La consommation des emplois hors plafond est supérieure aux prévisions initial
 ##### Principaux faits structurants de l’année 2025
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur 3 ans, la fréquentation est en forte progression, portée par de nouveaux publics. Et l’année 2025 enregistre la meilleure fréquentation depuis 2002 : 338 280 visiteurs soit une hausse de 10,1 % en un an. Cette forte augmentation est principalement portée par la nette hausse du nombre de visiteurs gratuits (196 869 soit +20 % en un an) tandis que le nombre de visiteurs payants est stable (141 411 soit -1.26 %). La politique de développement des publics porte ses fruits notamment en direction des publics jeunes : +11 % de 18-25 ans (38 415) et surtout +57 % de jeunes de moins de 18 ans (20 942). La programmation culturelle et scientifique en 2025 a été prolifique et variée. Ainsi, les expositions inaugurées en 2025 ont pu mettre à l’honneur nombre de formes d’art différents. Le musée a accueilli trois expositions d’artistes photographes : Marc Riboud, Mickael Kenna et Nobuyoshi Araki. En novembre, l’ouverture de l’exposition Manga. Tout un art ! a suscité un engouement inédit. Le musée Guimet a pu atteindre un nouveau public, plus jeune, avec cette exposition qui, fin 2025, promettait déjà d’être l’exposition la plus fréquentée de toute l’histoire du musée.
 
@@ -6058,7 +5916,6 @@ Et surtout, l’année 2025 a également vu la signature d’un partenariat trè
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Les chiffres LFI 2025 ne prennent pas en compte ici l’amendement du Gouvernement n° II 2091 intervenu entre le PLF 2025 et la LFI 2025 visant à contribuer à l’effort de maîtrise des dépenses publiques. Le niveau de la subvention pour charge de service public 2025 est de 4,43 M€ en AE=CP.
 
@@ -6075,7 +5932,6 @@ Concernant la subvention pour charges d’investissement, elle est de 3,51 M€ 
 L’établissement a également bénéficié en cours de gestion d’une subvention du programme 361 « Transmission des savoirs et démocratisation de la culture » à hauteur de 82 k€ en AE=CP au titre de la compensation de la mesure de gratuité en faveur de la communauté́ éducative.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -6121,7 +5977,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t151 pages=157 -->
 - **Titre** : TRESORERIE
@@ -6175,7 +6030,6 @@ Le solde final de la trésorerie est en légère diminution par rapport aux pré
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t151 pages=158 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -6237,7 +6091,6 @@ Le solde final de la trésorerie est en légère diminution par rapport aux pré
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 Les dépenses des enveloppes de personnel comme de fonctionnement sont proches de la budgétisation initiale. Les premières étaient estimées à 2,99 M€ pour une exécution à 2,84 M€ soit -5,1 %.
 
@@ -6267,7 +6120,6 @@ Au-delà de ces décalages de versement, les échéanciers de paiement de mécé
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 Réalisation 2024
 
@@ -6298,7 +6150,6 @@ Les études préalables aux travaux du musée national Gustave Moreau ont été 
 Le contexte social difficile que connait l’établissement depuis 2024 a engendré, en 2025, la fermeture du musée Gustave Moreau sur de nombreux jours (62 % d’ouverture dans l’année) impactant la programmation culturelle, la fréquentation (-39 % par rapport à 2024) et les ressources propres de l’établissement (-18 % par rapport à 2024). Les équipes, confrontées à des absences et à des tensions, ont su faire preuve d’un professionnalisme et d’une solidarité qui méritent d’être salués.
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 La fréquentation totale de l’établissement s’est élevée à 66 043 visiteurs répartis entre 40 395 visiteurs au musée Gustave Moreau et 25 648 visiteurs au musée Jean-Jacques Henner (soit une augmentation de 15 % notamment portée par l’exposition ELLES).
 
@@ -6331,7 +6182,6 @@ Charles Villeneuve de Janti a été nommé, par arrêté du 12 mai 2023, directe
 L’établissement perçoit par ailleurs 5 k€ de la part du programme 361 au titre de la compensation de la gratuité en faveur de la communauté éducative, en reconduction par rapport à l’année 2024.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -6386,7 +6236,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 <!-- tableau id=p163-t180 pages=163 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -6449,7 +6298,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p164-t127 pages=164 -->
 - **Unité** : (en milliers d'euros)
@@ -6500,7 +6348,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 En 2025, le montant total des recettes s’élève à 1 406 k€. Les ressources propres de l’établissement diminuent de 77 k€ par rapport aux prévisions du budget initial 2025 et atteignent 345 k€, en raison d’une fréquentation globale en baisse de 25 % par rapport à 2024, sous l’effet de plusieurs facteurs (conflit social, problématiques de gestion RH). À noter toutefois la bonne fréquentation du musée Jean-Jacques Henner, grâce notamment à l’exposition ELLES (+15 % par rapport à 2024). Le musée dispose d’une trésorerie de 3,2 M€, fléchée vers des opérations d’investissement indispensables au bon fonctionnement du musée Gustave Moreau (chantier autour des collections ; travaux d’isolation du bâtiment, d’étanchéité des verrières et d’accessibilité notamment).
 
@@ -6536,7 +6383,6 @@ Le musée national Picasso-Paris a accueilli 591 324 visiteurs en 2025, soit une
 Le musée a observé un pic de fréquentation de mars à mai 2025 durant l’exposition L’Art « dégénéré » : Le Procès de l’art moderne sous le nazisme. Cette exposition a battu le record de fréquentation journalière du musée depuis sa réouverture en 2014, avec une moyenne de 2 800 visiteurs par jour. Le musée a également accueilli quatre autres expositions temporaires : Jackson Pollock. Les premières années (1934-1947), Anna Maria Maiolino. Je suis Là. Estou Aqui, Philip Guston. L’ironie de l’histoire et Raymond Pettibon. Underground.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 Les visiteurs résidant en Île-de-France ont représenté 32 % de la fréquentation totale (contre 30 % en 2024). La part des visiteurs résidant en France mais hors d’Île-de-France a progressé, passant de 12 % en 2024 à 14 % en 2025. Par voie de conséquence, la part des visiteurs en provenance de l’étranger est en léger retrait avec un taux de 53 % en 2025 contre 58 % en 2024.
 
@@ -6575,7 +6421,6 @@ Après avoir signé son contrat d’objectifs et de performance en 2024, l’ann
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Les chiffres LFI 2025 ne prennent pas en compte ici l’amendement du Gouvernement n° II 2091 intervenu entre le PLF 2025 et la LFI 2025 visant à contribuer à l’effort de maîtrise des dépenses publiques. Le niveau de la subvention pour charges de service public est de 4 672 k€ en AE=CP. L’écart constaté entre la LFI 2025 et la réalisation 2025 provient de :
 
@@ -6590,7 +6435,6 @@ L’établissement a obtenu le versement d’une subvention de 24 k€ par le pr
 Enfin, une subvention de 11 k€ en CP a été attribuée à l’établissement sur le programme 224 dans le cadre de l’appel à projet du Fonds d’accompagnement à la transformation numérique et à la cybersécurité des établissements du ministère de la Culture (FTNC).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -6645,7 +6489,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 169 -->
 
 La trésorerie se situe à 5 367 k€ au 31 décembre 2025. Elle permet d’assurer les dépenses à court terme du musée Picasso. Par ailleurs, l’établissement poursuit ses efforts pour retrouver un équilibre budgétaire et ne pas mobiliser sa trésorerie en dehors des projets d’investissement qu’il mène.
 
@@ -6714,7 +6557,6 @@ L’établissement fait état d’un résultat patrimonial bénéficiaire de 209
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p170-t342 pages=170 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6756,7 +6598,6 @@ L’établissement fait état d’un résultat patrimonial bénéficiaire de 209
 La sous-exécution en dépenses concerne l’enveloppe de personnel (en baisse de 108 k€, mais en augmentation par rapport au compte financier 2024 du fait de l’impact en année pleine des recrutements effectués en 2024, de mesures statutaires et indemnitaires, ainsi que d’ajustements liés aux mouvements intervenus en 2025) et l’enveloppe de fonctionnement (en diminution de 335 k€ en CP), principalement sur les destinations du Bâtiment et des Fonctions support et intégrant des économies nettes (fluides, communication, accompagnement RH et juridique notamment).
 
 <!-- p. 171 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 171 -->
 
 L’enveloppe d’investissement augmente légèrement par rapport aux prévisions du budget initial (+290 k€ en CP), mais diminue de 210 k€ en CP par rapport au budget rectificatif, principalement du fait du décalage de l’engagement à 2026 des mobiliers Compactus de stockage des œuvres pour les réserves de Massy et d’une sous-exécution sur les dépenses de travaux de GER. En 2025, l’établissement a soldé les dépenses liées aux études et travaux relatifs à l’aménagement du Centre d’Études Picasso, inauguré le 26 mars 2025 au sein du bâtiment des Archives (286 k€ en CP), et réalisé des travaux de rénovation du sous-sol de l’hôtel Salé. En outre, les dépenses associées au Projet Picasso 2030 (818 k€ en AE et 398 k€ en CP) a regroupé plusieurs opérations d’aménagement (notamment dans les locaux prix à bail au 18 rue de la Perle et dans les espaces de l’hôtel Salé et son jardin), ainsi que les premières études préalables et missions d’assistance à maîtrise d’ouvrage (programmation, suivi environnemental, conduite d’opérations).
 
@@ -6786,7 +6627,6 @@ Le déficit budgétaire s’établit à 196 k€, en nette amélioration par rap
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. La consommation sur le titre 3 augmente pour les emplois sous plafond, en raison du passage de trois CDD (hors plafond) dans le plafond d’emploi (2,58 ETPT), et de la prise en charge temporaire de deux postes sur le titre 3 (0,32 ETPT).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation des emplois hors plafond progresse. Cette dynamique est le reflet des objectifs de développement des ressources propres du musée, et elle se traduit par une mobilisation accrue des dispositifs contractuels (apprentissage, hors-les-murs). C’est également la marque de l’évolution des partenariats (département de l’Yvonne - Musée départemental d’art moderne, collection Zervos à Vézelay).
 
@@ -6809,7 +6649,6 @@ Outre le succès du Grand Palais, l’établissement a réalisé en 2025 une per
 Depuis le mois de septembre 2023, Didier Fusillier occupe les fonctions de président du GP-Rmn. Afin de répondre aux enjeux de l’établissement, l’organisation du GrandPalaisRmn a été adaptée, notamment en renforçant la programmation au sein de la direction de la programmation artistique et de la production et en créant la direction des publics et de la communication (DPC), en charge de la connaissance du public, de la médiation, de l’accueil des visiteurs, de la communication, du marketing et de la politique tarifaire. Les fonctions support ont été renforcées avec la création d’une direction administrative, financière et des acquisitions (DAFA) pour mieux répondre aux enjeux financiers, juridiques et en matière d’achats.
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 Pour compléter l’offre destinée aux mécènes, l’établissement a créé en 2024 un fonds de dotation pour recevoir les dons destinés à la programmation culturelle et artistique.
 
@@ -6853,7 +6692,6 @@ Les chiffres LFI 2025 ne prennent pas en compte ici l’amendement du Gouverneme
 - l’application de la mise en réserve de précaution pour 774 k€ en AE=CP ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 - le versement d’une subvention de 540 k€ en AE=CP au titre de la compensation de l’extension de la gratuité d’accès aux fonds photographiques du musée du Louvre et pour la gestion des sites internet des musées nationaux SCN ;
 
@@ -6876,7 +6714,6 @@ Enfin, la Rmn-GP a bénéficié d’une subvention complémentaire de 270 k€ e
 - 120 k€ au titre de l’édition et de la diffusion d’un ouvrage de référence consacré à la photographie.
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -6926,7 +6763,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 - le moindre succès qu’escompté des expositions co-produites avec le Centre Pompidou (« Niki de Saint-Phalle, Jean Tinguely et Pontus Hulten » ; « art brut »), ce qui a eu un impact significatif sur le solde de production, mais également sur les recettes issues des éditions, des librairies-boutiques, des visites-conférences ou encore des audioguides. À noter toutefois que la dégradation liée à ces dernières expositions a été en partie compensée par le succès de l’exposition « Chiharu Shiota » ;
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLRG – RAP – Budget général / Budget annexe -->
 
 - l’absence de remontées de dividendes de la holding RMN-GP participations.
 
@@ -6960,7 +6796,6 @@ L’augmentation des charges financières (+2 M€) est notamment consécutive a
 Au regard du programme d’investissement et de son financement, le fonds de roulement s’établit fin 2025 à 42,8 M€. La trésorerie de l’établissement s’élève à 45,1 M€ fin 2025. Cette trésorerie intègre le versement de subventions d’investissement de 8 M€ en CP (financement de surcoûts liés aux travaux).
 
 <!-- p. 177 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
 <!-- tableau id=p177-t151 pages=177 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -7002,7 +6837,6 @@ Le schéma d’emploi est de 32 ETP.
 ##### Principaux faits structurants de l’année 2025
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 L’année 2025 a été marquée par une programmation scientifique et culturelle ambitieuse avec l’exposition Banlieues Chéries, qui a permis de présenter la vitalité de ces territoires où vivent des millions de personnes, issues ou non de l’immigration, et d’interroger les représentations multiples dont elles ont fait l’objet à travers le temps. Conçue dès le départ en étroite collaboration avec des villes partenaires, l’exposition s’est accompagnée d’une programmation riche de débats, films, spectacles, musique et littérature, pour prolonger l’exploration et inviter les visiteurs à la réflexion et à l’échange. Des expositions capsules, des rencontres et des spectacles, ont été proposés tout au long du printemps et de l’été, à La Courneuve, Gonesse, Corbeil-Essonnes et Saint-Denis.
 
@@ -7052,7 +6886,6 @@ Constance Rivière a été renouvelée en tant que directrice générale de l’
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Pour le programme 175 :
 
@@ -7071,7 +6904,6 @@ L’établissement a également bénéficié en cours de gestion de subventions 
 - À hauteur de 18 k€ en AE = CP au titre de la compensation de la mesure de gratuité en faveur de la communauté́ éducative.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, des transferts en provenance en programme 224 " Soutien aux politiques culturelles », à hauteur de 52 k€ ont été perçus au titre de :
 
@@ -7108,7 +6940,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t141 pages=181 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -7155,7 +6986,6 @@ La trésorerie non fléchée est faible. Le niveau de la trésorerie fléchée s
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t130 pages=182 -->
 - **Unité** : (en milliers d'euros)
@@ -7225,7 +7055,6 @@ La trésorerie non fléchée est faible. Le niveau de la trésorerie fléchée s
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 <!-- tableau id=p183-t251 pages=183 -->
 - **Unité** : (en milliers d'euros)
@@ -7261,7 +7090,6 @@ Les recettes propres globalisées sont en diminution par rapport aux prévisions
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t113 pages=184 -->
 | dont apprentis | Réalisation 2024 (1) | Prévision 2025 (2) | Réalisation 2025 |
@@ -7282,7 +7110,6 @@ Le schéma d’emploi est neutre.
 # PROGRAMME 131 : Création
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7305,7 +7132,6 @@ En 2025, plus de 800 festivals ont été soutenus sur tout le territoire nationa
 Le ministère de la Culture a poursuivi en 2025 la mise en œuvre de la Stratégie nationale en faveur des métiers d’art (SNMA) lancée en 2023, qui constitue la première politique publique transversale dédiée à la promotion et la valorisation des métiers d’art. La création, au 1er janvier 2025, de l’établissement public Manufactures nationales – Sèvres & Mobilier national constitue l’une des réalisations majeures de cette stratégie. Ce pôle public réunit désormais les manufactures, ateliers de création, ateliers de restauration, collections patrimoniales et deux musées nationaux. L’année 2025 a été consacrée notamment à la création d’un CFA des métiers d’art au sein de ce nouvel établissement pour former de futurs artisans d’art.
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 La nouvelle aide à l’installation et à la modernisation des ateliers des artisans d’art (AIMA) instituée en 2024 a été reconduite en 2025 ; cette aide a permis de soutenir plus de 150 projets sur les deux éditions avec une priorité donnée aux très petites entreprises d’artisanat d’art dont les métiers sont rares et menacés.
 
@@ -7332,7 +7158,6 @@ Les études de maîtrise d’œuvre ont été engagées pour le chantier de rén
 Enfin, l’État a accompagné des projets d’investissements structurants en régions, notamment dans le cadre de la nouvelle génération 2021-2027 des contrats de plan État-Région (CPER) et pour favoriser le remplacement des petits équipements énergivores des lieux subventionnés (parc de LED notamment dans les lieux de spectacle).
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7357,7 +7182,6 @@ Enfin, l’État a accompagné des projets d’investissements structurants en r
 ##### INDICATEUR 4.2 : Allongement de la diffusion des spectacles
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7396,7 +7220,6 @@ Pour le calcul de N1 et N3 ne sont considérées que les œuvres produites dans 
 L’indicateur présenté permet de mesurer la part de la création dans la programmation des opérateurs et structures subventionnées du spectacle vivant (opérateurs et CDN). Depuis 2024, la mise en place du plan pour la création « Mieux produire, mieux diffuser » porté par la Direction générale de la création artistique constitue une orientation structurante dont les impacts sur la programmation commencent à se voir. Ainsi, l’activité de création doit être conciliée, dans le cadre du partage de l’outil de production, avec le souci d’accueillir d’autres spectacles que ceux produits directement par la structure (notamment de la part d’équipes coproduites ou accueillies). Afin d’accroître la visibilité des œuvres et leur rencontre avec le plus large public, le ministère de la Culture encourage davantage la programmation des reprises d’œuvres antérieurement produites, ce qui explicite un léger rééquilibrage par rapport à l’ambition (qui demeure) de garder une place importante pour la création.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 Pour 2025, le résultat de l’indicateur est de 32,6 %, soit une légère hausse de 0,5 point par rapport à 2024. Globalement, la part des places mises en vente pour une nouvelle création et/ou production devrait tenir cette trajectoire pour se stabiliser autour des 35 % sur les prochaines années.
 
@@ -7436,7 +7259,6 @@ N2 = Montant des crédits de paiement inscrits sur les enveloppes fonctionnement
 2e ligne : (N1-N3) /(N2-N3) en % où :
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 N1 = Montant des autres produits, issu du tableau situation patrimoniale de la liasse budgétaire GBCP pour l’année civile considérée
 
@@ -7486,7 +7308,6 @@ N2 = Total des produits issus du tableau situation patrimoniale de la liasse bud
 N1 = Montant des acquisitions et des commandes réalisées auprès d’artistes par les FRAC et le CNAP + Montant des acquisitions et des commandes réalisées auprès des galeries par les FRAC et le CNAP x 50 % (coefficient correctif qui permet de ne pas prendre en compte dans le calcul de l’indicateur la part versée aux galeristes pour de telles transactions) ;
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 N2 = Budget global des structures concernées (CNAP, FRAC).
 
@@ -7515,7 +7336,6 @@ Dans l’analyse de la réalisation de 2025, le périmètre de l’indicateur ne
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 #### INDICATEUR mission
 
@@ -7578,7 +7398,6 @@ N1 = nombre d’élèves accueillis par les structures concernées dans le cadre
 N2 = nombre total de visiteurs dans les structures considérées pour l’année n-1.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -7597,7 +7416,6 @@ L’indicateur est en légère augmentation. Le nombre évolue de 803 825 à 878
 Pour les arts visuels : Si la cible annuelle n’est pas atteinte, le niveau observé demeure cohérent avec la trajectoire programmée pour 2026, fixée à 3,1 millions de visiteurs. La fréquentation globale, déjà en baisse en 2024 — notamment en raison des effets des Jeux olympiques de Paris 2024 pour les établissements situés en Île-de-France, ainsi que de la fermeture de plusieurs centres d’art contemporain pour travaux (Le Lait – Albi, le Centre d’art contemporain de Brétigny par exemple) — poursuit son recul. Elle enregistre une légère diminution de 44 215 visiteurs, soit -1,3 %. Cette diminution s’explique notamment du fait de la fermeture pendant plusieurs mois de deux FRAC, fermetures liées à des problèmes bâtimentaires. La part du public scolaire dans la fréquentation totale s’établit à 14,3 %, en progression par rapport à 2024. Bien que la cible de 15 % ne soit pas encore atteinte, une légère amélioration est constatée en 2025 par rapport à 2024.
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 #### OBJECTIF 4 – Diffuser davantage les œuvres et les productions culturelles en France et à l'étranger
 
@@ -7647,7 +7465,6 @@ Pour le spectacle vivant, le résultat de l’indicateur est à 50 %, soit trois
 La cible 2025 fixée à « supérieure à 80 % » n’est pas atteinte.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette stagnation résulte notamment de la diminution du disponible pour activité artistique, pour partie, liée aux surcoûts supplémentaires devant être supportés par les FRAC par l’organisation des expositions hors les murs dans un contexte d’augmentation des coûts d’assurance et de transports des œuvres, ainsi que les coûts de mobilisation de régies de collection.
 
@@ -7684,7 +7501,6 @@ Le sous-indicateur 4.2.1 mesure la durée d’exploitation moyenne des spectacle
 Pour l’ensemble des structures relevant du périmètre de l’indicateur, 6 173 spectacles ont été programmés en 2025, donnant lieu à 20 354 représentations, contre 6 392 spectacles et 19 517 représentations en 2024. Ainsi, si le nombre de représentations observé diminue, en raison de l’érosion du disponible par activité des structures, le nombre moyen par représentation s’améliore. Cette évolution témoigne des effets du plan « Mieux produire, mieux diffuser », au titre duquel le ministère de la Culture a demandé à l’ensemble des structures labellisées de renforcer cette dynamique, afin d’accroître la visibilité des œuvres et de permettre à un public plus large d’y accéder.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7727,7 +7543,6 @@ Pour l’ensemble des structures relevant du périmètre de l’indicateur, 6 17
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -7788,7 +7603,6 @@ Pour l’ensemble des structures relevant du périmètre de l’indicateur, 6 17
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p200-t363 pages=200 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7813,7 +7627,6 @@ Pour l’ensemble des structures relevant du périmètre de l’indicateur, 6 17
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 201 -->
 
 <!-- tableau id=p201-t136 pages=201 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -7862,7 +7675,6 @@ Pour l’ensemble des structures relevant du périmètre de l’indicateur, 6 17
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p202-t136 pages=202 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -7882,7 +7694,6 @@ Pour l’ensemble des structures relevant du périmètre de l’indicateur, 6 17
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 203 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -7921,7 +7732,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t633 pages=204-205 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (4)
@@ -7938,10 +7748,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -7984,7 +7792,6 @@ Lors des débats parlementaires, le programme a vu ses crédits évoluer comme s
 - un amendement gouvernemental de -41,92 M€ en AE et de -41,38 M€ en CP au titre de la participation du programme à l’effort de redressement des finances publiques. Finalement, les crédits ouverts en LFI ont augmenté de 6,33 M€ en AE et 2,59 M€ en CP par rapport au PLF.
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -8010,7 +7817,6 @@ Sur le fonds de concours 1-2-00493, l’année 2025 a été marquée par - des r
 La mise en réserve initiale a été intégralement dégelée en avril 2025 pour permettre l’annulation concomitante des crédits par décret n° 2025-374 du 25 avril 2025. Un surgel de 40 M€ est intervenu aussitôt ; il a fait l’objet d’un dégel intégral en fin de gestion pour la mise en application du schéma de fin de gestion et la loi de fin de gestion n° 2025-1173 du 8 décembre 2025.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -8051,7 +7857,6 @@ En 2025, le programme 131 a soutenu de nombreuses opérations portées dans le c
 - en Occitanie, l’engagement à hauteur de 0,5 M€ pour la scène de musiques actuelles le Rio à Montauban.
 
 <!-- p. 209 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 209 -->
 
 Sur l’action 2, en Île-de-France, un paiement à hauteur de 0,14 M€ a été réalisé pour les travaux du Centre d’art contemporain d’intérêt national (CACIN) du centre photographique d’Île-de-France de Pontault-Combault. À Amiens, l’État s’est engagé à hauteur de 1,5 M€ pour la relocalisation du FRAC Picardie dans l’ancien tri postal.
 
@@ -8096,7 +7901,6 @@ En 2025, 0,15 M€ ont été payés pour l’opération de réhabilitation du th
 Aucun crédit n’a été consommé en 2025 sur les contrats de convergence et de transformation de la génération 2024-2027.
 
 <!-- p. 211 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 211 -->
 
 <!-- tableau id=p211-t171 pages=211 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8130,7 +7934,6 @@ Aucun crédit n’a été consommé en 2025 sur les contrats de convergence et d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLRG – RAP – Budget général / Budget annexe -->
 
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2024 (R3) s’élevait à 143 907 523 €. Les engagements non couverts par des paiements au 31 décembre 2025 (R6) s’élèvent désormais à 139 504 141 €.
 
@@ -8187,7 +7990,6 @@ Les restes à payer les plus significatifs dans les services déconcentrés conc
 Les restes à payer des services déconcentrés s’inscrivant dans le cadre des contrats de plan État-région (CPER 2015-2020, CPER 2021-27 et CCT) s’élèvent à 24,08 M€.
 
 <!-- p. 213 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 213 -->
 
 ### Justification par action
 
@@ -8234,7 +8036,6 @@ En cours de gestion, les crédits de l’action 01 ont été abondés par des re
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -8286,7 +8087,6 @@ L’écart entre la LFI et la consommation est liée à :
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 215 -->
 
 L’écart entre la LFI et la consommation s’explique par la fongibilité d’une partie des crédits budgétés initialement en catégorie 51 et de leur exécution en catégorie 53. Ces crédits ont en effet été alloués aux opérateurs pour des travaux dont ils ont assuré eux-mêmes la maîtrise d’ouvrage et la dépense. C’est le cas des CP prévus pour la rénovation de la salle Jean Vilar qui ont été versés en catégorie 53 directement à Chaillot - théâtre national de la danse. Après révision de l’échéancier de versement suivant l’avancée des travaux, 2,3 M€ d’AE et 6,9 M€ de CP ont été versés à l’OPPIC pour la poursuite de la rénovation des façades du Centre national de la danse (CND) à Pantin. Subventions pour charges d’investissement
 
@@ -8337,7 +8137,6 @@ L’écart entre la LFI et la consommation s’explique par :
 - des achats d’instruments de musique nécessaires aux musiciens de l’orchestre de l’ensemble intercontemporain (0,05 M€ en AE=CP) ;
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLRG – RAP – Budget général / Budget annexe -->
 
 - la contribution du ministère au remboursement d’une partie de l’avance accordée par l’Agence France Trésor pour le rachat de la salle Pleyel, qui s’est traduite par le versement d’une subvention d’investissement de 2 M€ en AE et en CP à la Cité de la Musique – Philharmonie de Paris ;
 
@@ -8389,7 +8188,6 @@ Le premier plan de soutien au cabaret par le ministère de la Culture, se déplo
 - le lancement du processus d’inscription du « Cancan » à l’inventaire du patrimoine immatériel porté par le Moulin Rouge et le Centre national de la danse ;
 
 <!-- p. 217 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 217 -->
 
 - l’organisation de la « Saison Cabaret » prévue de septembre à novembre 2026 dans toute la France soutenue dès 2025 à hauteur de 0,2 M€.
 
@@ -8424,7 +8222,6 @@ Ces crédits sont destinés au financement des festivals d’envergure nationale
 Ces crédits permettent de poursuivre la structuration des professions et de soutenir l’économie du secteur, notamment par des subventions aux organismes professionnels, telle que la réunion des opéras de France. 2) Les dépenses d’intervention en investissement de l’administration centrale
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p218-t114 pages=218 -->
 | Projets | LFI 2025 › AE | LFI 2025 › CP | Exécution 2025 › AE | Exécution 2025 › CP |
@@ -8465,7 +8262,6 @@ Par ailleurs, des annulations de crédits sont intervenues en gestion sur le pro
 ##### L’ensemble des dépenses de l’action 1 est décliné par dispositifs dans le tableau ci-dessous :
 
 <!-- p. 219 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 219 -->
 
 <!-- tableau id=p219-t113 pages=219 -->
 | Typologie des bénéficiaires des crédits d’intervention déconcentrés | Crédits LFI 2025 AE=CP | Exécution 2025 (en CP) | Nombre de bénéficiaires 2025 | Montant minimum par bénéficiaire | Montant maximum par bénéficiaire |
@@ -8518,7 +8314,6 @@ Par ailleurs, des annulations de crédits sont intervenues en gestion sur le pro
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLRG – RAP – Budget général / Budget annexe -->
 
 * La présentation et l’organisation des lignes dédiées aux opéras et aux orchestres ont été revues, expliquant ainsi les écarts entre les crédits LFI 2025 et l’exécution 2025. Par ailleurs, trois orchestres labellisés intégrés au sein d’opéras nationaux ont été rattachés à la ligne « opéras nationaux en région », en cohérence avec l’organisation de leur activité.
 
@@ -8549,7 +8344,6 @@ Le soutien aux festivals en région s’est poursuivi dans une logique de renfor
 7,4 M€ ont été consommés afin de soutenir la politique de résidences dans le domaine du spectacle vivant. Celle-ci vise à accompagner les artistes et les compagnies dans leurs processus de recherche et de création tout en renforçant les coopérations avec les lieux d’accueil et les acteurs culturels locaux. Ces résidences contribuent également au développement de l’action culturelle et à l’élargissement des publics, notamment par la mise en œuvre de projets de médiation et de transmission à destination des populations locales. Les autres dispositifs dédiés au soutien au spectacle vivant
 
 <!-- p. 221 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 221 -->
 
 Cela comprend :
 
@@ -8592,7 +8386,6 @@ En 2025, 0,15 M€ ont été payés pour l’opération de réhabilitation du th
 - Crédits consommés hors CPER et CCT
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLRG – RAP – Budget général / Budget annexe -->
 
 La consommation des crédits dédiés aux investissements s’élève à 11,41 M€ en AE et 7,32 M€ en CP. Ces crédits, dédiés à des opérations d’investissement pour lesquelles l’État n’a pas la maîtrise d’ouvrage, ont permis de financer, par exemple, les opérations suivantes :
 
@@ -8626,7 +8419,6 @@ En cours de gestion, les crédits de l’action 02 ont été abondés par des re
 Au total, le montant des crédits disponibles pour 2025 s’est élevé à 146,88 M€ en AE et 147,3 M€ en CP. À la suite d’un redéploiement de crédits vers l’action 06 et de l’annulation de crédits par la loi de finances de fin de gestion, la consommation de l’action 02 s’est élevée à 121,66 M€ en AE et 140,95 M€ en CP.
 
 <!-- p. 223 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 223 -->
 
 <!-- tableau id=p223-t157 pages=223 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -8676,7 +8468,6 @@ Ces dépenses, non prévues en LFI et financées par redéploiement de crédits 
 ##### Subventions pour charges de service public
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p224-t114 pages=224 -->
 |  | LFI 2025 | Exécution 2025 |
@@ -8753,7 +8544,6 @@ La consommation s’est établie à 1,57 M€ en AE et 23,46 M€ en CP et corre
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 225 -->
 
 Cette exécution s’explique par les variations suivantes :
 
@@ -8803,7 +8593,6 @@ Un montant de 0,04 M€ a été versé aux réseaux des arts visuels en faveur d
 Au titre de la stratégie nationale en faveur des métiers d’art (SNMA), des crédits ont été versés à l’Institut des savoir-faire français (0,9 M€). Une délégation de crédits vers les services déconcentrés a été réalisée au titre de l’aide à l’installation des métiers d’art - AIMA (0,4 M€).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLRG – RAP – Budget général / Budget annexe -->
 
 Une politique en faveur de la mode a été financée à hauteur de 0,52 M€ (recherches et résidences, appel à projet mode, dispositif « nouveau costume de scène », prix ANDAM …) et 0,26 M€ ont permis des actions en soutien au design (APCI, recherche, festival France Design week…).
 
@@ -8847,7 +8636,6 @@ L’écart entre les crédits prévus (33 M€ en AE et CP) et consommés (35 M�
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 227 -->
 
 <!-- tableau id=p227-t119 pages=227 -->
 |  |  |  |  |
@@ -8883,7 +8671,6 @@ En 2025, dans le cadre de la Stratégie nationale des métiers d’art, 0,39 M�
 ##### 2) Les dépenses d’intervention en investissement de l’administration déconcentrée
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses déconcentrées d’intervention en investissement au titre de l’action 02 ont été exécutées à hauteur de 6,41 M€ en AE et 3,83 M€ en CP.
 
@@ -8917,7 +8704,6 @@ Par ailleurs, la commande publique déconcentrée a bénéficié de 1,25 M€ en
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 229 -->
 
 <!-- tableau id=p229-t167 pages=229 -->
 - **Titre** : ACTION 06 – Soutien à l'emploi et structurations des professions
@@ -8966,7 +8752,6 @@ En 2025, ces dépenses correspondent notamment :
 - au déploiement d’un portail d’information à destination des artistes-auteurs ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLRG – RAP – Budget général / Budget annexe -->
 
 - à des prestations diverses (SAIF et Collection 21).
 
@@ -9024,14 +8809,12 @@ Les crédits consommés se répartissent ainsi :
 Les crédits prévus en LFI s’élevaient à 26 M€ en AE et en CP et étaient destinés d’une part à la compensation de la hausse de la CSG pour les artistes-auteurs (21 M€) et d’autre part à la contribution Diffuseurs (5 M€).
 
 <!-- p. 231 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 231 -->
 
 Aucune compensation de la contribution Diffuseurs n’a été versée en 2025, à la suite d’une analyse interministérielle ayant conclu à l’absence de base juridique de cette compensation.
 
 Seule la subvention au titre de la compensation CSG a été versée à l’ACOSS pour un montant de 10 M€. Le solde a contribué, par redéploiement, au soutien à l’emploi et à l’accompagnement des artistes pour le FONPEPS.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9126,12 +8909,10 @@ Seule la subvention au titre de la compensation CSG a été versée à l’ACOSS
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 233 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -9190,7 +8971,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t140 pages=235 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -9207,7 +8987,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -9226,7 +9005,6 @@ Enfin, l’établissement a poursuivi ses efforts d’entretien, de conservation
 Sam Stourdzé, a été nommé directeur de l’AFR par décret du Président de la République en date du 1er septembre 2020 pour un premier mandat de 5 ans, renouvelé pour un second mandat de 3 ans à partir du 1er septembre 2025. Les priorités de son action pour ce second mandat ont été formalisées par une lettre de mission du 30 septembre 2025 et un contrat de performance adopté le 14 mars 2022 pour la période 2022-2025. Un nouveau contrat d’objectifs et de performance est en cours d’élaboration pour la période à venir. Marie-Cécile Zinsou a quant à elle été renouvelée dans ses fonctions de présidente du conseil d’administration le 31 octobre 2024 pour un second mandat de 3 ans.
 
 <!-- p. 237 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 237 -->
 
 <!-- tableau id=p237-t165 pages=237 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9266,7 +9044,6 @@ Sur ce même programme, la subvention pour charge d’investissement évolue qua
 Sur le programme 175 « Patrimoines », l’écart de -48 k€ en AE et -46 k€ en CP sur la subvention d’investissement s’explique par l’application de la mise en réserve de précaution.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -9321,7 +9098,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 239 -->
 
 <!-- tableau id=p239-t180 pages=239 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -9382,7 +9158,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t127 pages=240 -->
 - **Unité** : (en milliers d'euros)
@@ -9446,7 +9221,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 241 -->
 
 Réalisation 2024
 
@@ -9481,7 +9255,6 @@ Enfin, la rénovation de l’ensemble des façades béton de l’établissement 
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLRG – RAP – Budget général / Budget annexe -->
 
 Catherine Tsekenis a pris ses fonctions de directrice générale en juillet 2019. Par décret du président de la République, elle a été renouvelée une première fois pour un mandat de 3 ans (2022-2025) puis une deuxième fois pour un dernier mandat de 3 ans (2025-2028). Une lettre de mission a été adressée par la ministre de la Culture, Rachida Dati, le 19 novembre 2025. L’action du CND s’inscrit dans le contrat d’objectifs et de performance conclu pour la période 2022-2025. Depuis le 27 juin 2024, l’établissement est placé sous la présidence d’Anne Tallineau.
 
@@ -9535,7 +9308,6 @@ Par ailleurs, sur le programme 361 « Transmission des savoirs et démocratisati
 - D’actions sur le territoire, notamment pour Camping (+26 k€ en AE=CP).
 
 <!-- p. 243 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 243 -->
 
 Il est en outre à noter que, sur le programme 224 « Soutien aux politiques du ministère de la Culture », l’établissement a été lauréat des appels à projet « Appui au développement international des EP et SCN » au titre du projet « Pantsula my world » (+25 k€ en AE = CP) ainsi que du « Fonds de transformation numérique et cybersécurité » (+73 k€ en AE et +58 k€ en CP).
 
@@ -9568,7 +9340,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p244-t141 pages=244 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9613,7 +9384,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t130 pages=245 -->
 - **Unité** : (en milliers d'euros)
@@ -9683,7 +9453,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t251 pages=246 -->
 - **Unité** : (en milliers d'euros)
@@ -9721,7 +9490,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le schéma d’emploi est par conséquent de -2 ETP.
 
 <!-- p. 247 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 247 -->
 
 #### OPÉRATEUR EPCMPP - Établissement public de la Cité de la musique - Philharmonie de Paris
 
@@ -9765,7 +9533,6 @@ Personnalité qualifiée depuis le 8 février 2024, Gwenola Chambon a été dés
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -9800,7 +9567,6 @@ Ce dispositif a par ailleurs reçu, cette année encore, des contributions d’a
 - 209 « Solidarité à l’égard des pays en développement » (+50 k€ en CP).
 
 <!-- p. 249 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 249 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -9855,7 +9621,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLRG – RAP – Budget général / Budget annexe -->
 
 L’établissement clôt l’année sur une perte de 539 k€, qui est toutefois largement réduite par rapport au CF 2024 et au BI 2025. Il convient en outre de préciser que ce résultat est grevé par une charge de 564 k€ liée à la Philharmonie des enfants.
 
@@ -9906,7 +9671,6 @@ Avec un montant de 6 832 k€, ce fonds de roulement a doublé par rapport aux p
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t151 pages=251 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -9968,7 +9732,6 @@ Avec un montant de 6 832 k€, ce fonds de roulement a doublé par rapport aux p
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t119 pages=252 -->
 - **Unité** : (en milliers d'euros)
@@ -10008,7 +9771,6 @@ Le solde reste toutefois déficitaire de -3 623 k€ et contribue au prélèveme
 Son schéma d’emploi est de -8,8 ETP.
 
 <!-- p. 253 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 253 -->
 
 #### OPÉRATEUR CNAP - Centre national des arts plastiques
 
@@ -10054,7 +9816,6 @@ Un sixième contrat d’objectifs et de performance 2023-2026 a été adopté pa
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Sur le programme 131 « Création », l’écart de +792 k€ (AE=CP) entre la subvention pour charges de service public prévue en LFI 2025 et l’exécution 2025 s’explique par les mouvements suivants :
 
@@ -10073,7 +9834,6 @@ En investissement sur ce même programme, l’écart de -261 k€ en AE=CP s’e
 Enfin, le programme 209 « Solidarité à l’égard des pays en développement » a contribué au financement du mémorial des Tutsis (150 k€).
 
 <!-- p. 255 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 255 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -10128,7 +9888,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p256-t180 pages=256 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10193,7 +9952,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 257 -->
 
 <!-- tableau id=p257-t276 pages=257 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10248,7 +10006,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLRG – RAP – Budget général / Budget annexe -->
 
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. En 2025, l’établissement rémunère 21 ETPT et consomme intégralement son plafond d’emploi. Le schéma d’emploi est de +0,5 ETP.
 
@@ -10296,7 +10053,6 @@ Administrateur général depuis 2014, Éric Ruf a quitté ses fonctions en août
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 259 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Sur le programme 131 « Création », l’écart de -1 035 k€ (AE=CP) entre la subvention pour charges de service public prévue en LFI 2025 et l’exécution 2025 s’explique par :
 
@@ -10329,7 +10085,6 @@ Enfin, l’établissement a reçu des financements d’autres programmes gouvern
 - Le programme 147 « Politique de la Ville » a poursuivi le soutien aux actions d’EAC menées à Trappes (+40 k€ en AE=CP) ;
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le programme 111 « Amélioration de la qualité de l’emploi et des relations du travail » a apporté un soutien à l’organisation d’une journée de prévention des risques dans le spectacle vivant (10 k€ en AE=CP).
 
@@ -10377,7 +10132,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 261 -->
 
 <!-- tableau id=p261-t151 pages=261 -->
 - **Titre** : TRESORERIE
@@ -10411,7 +10165,6 @@ Ce dernier élément est déterminant dans l’appréciation du fonds de rouleme
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p262-t130 pages=262 -->
 - **Unité** : (en milliers d'euros)
@@ -10477,7 +10230,6 @@ Ce dernier élément est déterminant dans l’appréciation du fonds de rouleme
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 263 -->
 
 <!-- tableau id=p263-t210 pages=263 -->
 - **Unité** : (en milliers d'euros)
@@ -10525,7 +10277,6 @@ Si l’établissement affiche cette année encore des ressources propres dynamiq
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLRG – RAP – Budget général / Budget annexe -->
 
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. En 2025 l’établissement rémunère 391 ETPT pour un plafond fixé à 399 ETPT. La sous-exécution de -6 ETPT s’explique par de la vacance frictionnelle au sein de la troupe. Le schéma d’emploi est de -1 ETP.
 
@@ -10546,7 +10297,6 @@ Patrick Hahn a été nommé directeur général de l’ensemble le 10 mars 2025,
 Ces derniers ont accompagné l’intégration de l’EIC à la Cité de la musique – Philharmonie de Paris à compter du 1er janvier 2026.
 
 <!-- p. 265 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 265 -->
 
 <!-- tableau id=p265-t165 pages=265 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10598,7 +10348,6 @@ En investissement, sur ce même programme, l’écart entre les crédits votés 
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLRG – RAP – Budget général / Budget annexe -->
 
 Réalisation 2024
 
@@ -10629,7 +10378,6 @@ L’exercice 2025 a été marqué par une situation institutionnelle inédite. A
 Anne-Marie Le Guével, IGAC, a assuré l’intérim de la direction (septembre 2025) puis de la présidence, corrigeant la situation financière et préparant l’arrivée de la nouvelle gouvernance : Claire Landais à la présidence (janvier 2026) et Réda Soufi à la direction générale (février 2026).
 
 <!-- p. 267 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 267 -->
 
 <!-- tableau id=p267-t191 pages=267 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10682,7 +10430,6 @@ En investissement sur ce même programme l’écart de +4 852 k€ en AE et +1 3
 Par ailleurs, l’établissement a perçu des subventions complémentaires en provenance du programme 361 « Transmission des savoirs et démocratisation de la Culture » au titre du programme Micro-Folies (+1 192 k€ en AE=CP).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, l’établissement a bénéficié de crédits d’autres programmes gouvernementaux. Ainsi :
 
@@ -10717,7 +10464,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 269 -->
 
 <!-- tableau id=p269-t141 pages=269 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10752,7 +10498,6 @@ Ces dernières contribuent à la restauration de la capacité d’autofinancemen
 D’un montant de 13 289 k€, le fonds de roulement connaît donc une progression de +42 % sur un an. Ce redressement constitue un signal positif mais doit être appréhendé avec prudence compte tenu du report d’investissements sur 2026 et de la faible capacité d’autofinancement de l’établissement pour financer les divers besoins d’entretien et d’aménagement d’un parc de 55 hectares.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p270-t154 pages=270 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -10815,7 +10560,6 @@ D’un montant de 13 289 k€, le fonds de roulement connaît donc une progressi
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 271 -->
 
 <!-- tableau id=p271-t127 pages=271 -->
 - **Unité** : (en milliers d'euros)
@@ -10870,7 +10614,6 @@ D’un montant de 13 289 k€, le fonds de roulement connaît donc une progressi
 - Les dépenses de la destination « valorisation commerciale » sont sur-exécutées de +298 k€ en AE et +742 k€ en CP, l’établissement ayant intégré de nouveaux projets à sa programmation événementielle en cours d’année (festival Grunt, Light Cycles, marché de Noël, etc.) Il est à noter à ce titre que les dépenses de valorisation commerciale génèrent des recettes de 13,7 M€, soit un solde de 11 M€. Ces recettes et celles issues de la billetterie, contribuent à l’augmentation du taux de ressources propres qui atteint 47 % en 2025 en dépit de décalages d’encaissement sur 2026.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLRG – RAP – Budget général / Budget annexe -->
 
 Ainsi, avec des recettes consolidées à hauteur de 51 985 k€ malgré une baisse des financements publics escomptés et des dépenses ramenées à 51 393 k€, l’établissement achève l’exercice sur un excédent de +592 k€.
 
@@ -10902,7 +10645,6 @@ En 2025, le Théâtre national de l’Opéra-Comique a présenté neuf productio
 La transmission du répertoire de l’Opéra-Comique aux jeunes talents lyriques de demain est un des axes du projet de Louis Langrée qui s’est poursuivi en 2025 avec l’Académie de l’Opéra-Comique. Destinée aux nouvelles générations d’interprètes, elle a vocation à promouvoir, auprès des jeunes talents, le genre opéra-comique et son art spécifique de l’interprétation au plus près des textes et du jeu scénique.
 
 <!-- p. 273 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 273 -->
 
 Le projet artistique et culturel du Théâtre national de l’Opéra-Comique s’est inscrit en 2025 dans un cadre budgétaire contenu et un modèle économique reposant notamment sur des ressources de mécénat en progression.
 
@@ -10953,7 +10695,6 @@ Stéphane Richard a été nommé président de l’établissement public par dé
 - L’opération de refonte de la cage de scène (+4 775 k€ en AE et +375 k€ en CP).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -10999,7 +10740,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 275 -->
 
 <!-- tableau id=p275-t151 pages=275 -->
 - **Titre** : TRESORERIE
@@ -11035,7 +10775,6 @@ L’abondements du fonds de roulement de +902 k€ (soit +1 764 k€ par rapport
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p276-t130 pages=276 -->
 - **Unité** : (en milliers d'euros)
@@ -11103,7 +10842,6 @@ L’abondements du fonds de roulement de +902 k€ (soit +1 764 k€ par rapport
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 277 -->
 
 <!-- tableau id=p277-t224 pages=277 -->
 - **Unité** : (en milliers d'euros)
@@ -11147,7 +10885,6 @@ Ces dernières constituent cependant des encaissements extrabudgétaires qui con
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p278-t113 pages=278 -->
 |  | Réalisation 2024 | Prévision 2025 | Réalisation 2025 |
@@ -11175,7 +10912,6 @@ Enfin, en 2025, le programme de coopération culturelle « L’Opéra en Guyane 
 Alexander Neef a été nommé directeur général par décret présidentiel du 1er septembre 2020 et dispose d’une lettre de mission en date du 23 octobre 2019. Il sera renouvelé pour un second mandat de 2026 à 2032. Le conseil d’administration est présidé par Jean-Pierre Clamadieu depuis 2018.
 
 <!-- p. 279 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 279 -->
 
 Au regard du plan de réforme de l’Opéra, un contrat d’objectifs et de moyens a été signé au premier semestre 2024.
 
@@ -11229,7 +10965,6 @@ D’autres programmes ministériels ont contribué au financement de projets de 
 - Le programme 361 « Transmission des savoirs et démocratisation de la culture » a financé la mise en œuvre d’un plan santé à l’école de danse (+2 k€ en AE=CP) ;
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le programme 224 « Soutien aux politiques du ministère de la culture » a accompagné un projet de digital asset management dans le cadre du « Fonds d’accompagnement à la transformation numérique et à la cybersécurité des établissements du ministère de la Culture » (+96 k€ en AE et +77 k€ en CP).
 
@@ -11268,7 +11003,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 281 -->
 
 <!-- tableau id=p281-t141 pages=281 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11303,7 +11037,6 @@ Il s’explique donc cette année encore par la performance de l’activité art
 Ce résultat, ainsi qu’un solde de provisions plus favorable que prévu, permettent d’alimenter la CAF qui s’établit à 11 017 k€ soit +3 980 k€ par rapport au prévisionnel. Cette dernière, et le haut niveau de financements issus des bâches publicitaires permettent de consolider les ressources de l’établissement et d’absorber l’annulation de la subvention pour charge d’investissement. Il en résulte un abondement du fonds de roulement de 5 432 k€ soit +28 738 k€ par rapport au BI, les besoins en investissements étant largement sous-exécutés sous l’effet principal d’un changement de comptabilisation des avances versées à l’OPPIC (impact de plus de 20 millions). Ces éléments sont à prendre en considération pour apprécier la forte progression du fonds de roulement. Il convient par ailleurs de préciser que le fonds de roulement et la trésorerie diminuent par rapport à 2024, puisqu’ils s’établissent respectivement à 103 413 k€ et 121 907 k€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p282-t154 pages=282 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -11366,7 +11099,6 @@ Ce résultat, ainsi qu’un solde de provisions plus favorable que prévu, perme
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 283 -->
 
 <!-- tableau id=p283-t127 pages=283 -->
 - **Unité** : (en milliers d'euros)
@@ -11423,7 +11155,6 @@ Ce résultat, ainsi qu’un solde de provisions plus favorable que prévu, perme
 Ces moindres dépenses d’investissement (-23 521 k€ en AE et -8 129 k€ en CP) compensent largement les surcoûts intervenus en cours d’année : versement d’une prime d’intéressement, régularisations sociales apparues dès le compte financier, études, etc. Elles ne contribuent cependant que marginalement à l’amélioration du solde, généré par une hausse des recettes de +9 544 k€ malgré les baisses de financement de l’État.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exercice se conclut toutefois sur un déficit de -8 618 k€, ainsi que sur un prélèvement sur trésorerie de -9 960 k€. Au 31 décembre, cette dernière s’établit à 121 907 k€ dont une large partie devra permettre de financer les travaux à venir à Garnier puis Bastille.
 
@@ -11455,7 +11186,6 @@ En 2025, Chaillot-Théâtre national de la danse a programmé 238 représentatio
 Le théâtre a poursuivi ses actions de transmission et de sensibilisation à l’art du mouvement grâce aux programmes d’EAC comme les « Chaillot colos » (12 réalisées en 2025 à l’échelle du territoire métropolitain et ultra-marin avec le partenariat de la Caisse des dépôts), aux « Trophées Danse et Diversité » (projet expérimenté dans deux régions, l’Île-de-France et le Centre-Val-de-Loire, en partenariat avec la Fondation Culture et Diversité) et de conférences et rencontres (« Chaillot invite », journée « Rassemblement »). Le théâtre a également signé une convention de partenariat avec le Pass culture en 2025.
 
 <!-- p. 285 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 285 -->
 
 Créée au printemps 2024, la fondation de Chaillot – abritée à la fondation de France – a permis de lever du mécénat d’entreprises et de particuliers pour financer le projet artistique, culturel et patrimonial du théâtre. Un dîner de gala, réalisé pour la deuxième fois à l’automne 2025, a renforcé la visibilité et le nombre de contributeurs de cette fondation.
 
@@ -11499,7 +11229,6 @@ En investissement sur ce même programme l’écart de +5 488 k€ en AE et +8 0
 - Le versement de subventions exceptionnelles pour les travaux de la salle Jean Villar (soit au total +5 412 k€ en AE et +8 000 k€ en CP) ;
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le financement d’un plan de transition LED (+150 k€ en AE=CP).
 
@@ -11538,7 +11267,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 287 -->
 
 <!-- tableau id=p287-t141 pages=287 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11583,7 +11311,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p288-t130 pages=288 -->
 - **Unité** : (en milliers d'euros)
@@ -11649,7 +11376,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 289 -->
 
 <!-- tableau id=p289-t210 pages=289 -->
 - **Unité** : (en milliers d'euros)
@@ -11695,7 +11421,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le schéma d’emploi réalisé est de -3 ETP, lié à des postes non pourvus à la direction technique.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR TNC - Théâtre national de la Colline
 
@@ -11734,7 +11459,6 @@ Un nouveau contrat d’objectifs et de performance 2024-2027 a par ailleurs ét�
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 291 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Sur le programme 131 « Création », l’écart de -223 k€ (AE=CP) entre la subvention pour charges de service public prévue en LFI 2025 et l’exécution 2025 s’explique par l’application de la mise en réserve.
 
@@ -11781,7 +11505,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p292-t141 pages=292 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11826,7 +11549,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 293 -->
 
 <!-- tableau id=p293-t130 pages=293 -->
 - **Unité** : (en milliers d'euros)
@@ -11888,7 +11610,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLRG – RAP – Budget général / Budget annexe -->
 
 (en milliers d'euros)
 
@@ -11933,7 +11654,6 @@ Besoins Budget initial
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. En 2025, l’établissement consomme 87 ETPT pour un plafond fixé à 95. La sous-consommation s’explique par une vacance frictionnelle de 3 ETPT, le gel de postes techniques depuis 2023 en anticipation des travaux pour 2 ETPT, ainsi qu’à un moindre recours aux CDD dans le contexte de fermeture, soit 3 ETPT. Le schéma d’emploi est neutre.
 
 <!-- p. 295 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 295 -->
 
 #### OPÉRATEUR TNO - Théâtre national de l'Odéon
 
@@ -11974,7 +11694,6 @@ Sur le programme 131 « Création », l’écart de -266 k€ en AE=CP entre la 
 - L’application de la mise en réserve (-301 k€ en AE=CP) ;
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le versement d’une subvention visant à renforcer les moyens artistiques du théâtre (+567 k€ en AE=CP).
 
@@ -12019,7 +11738,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 297 -->
 
 <!-- tableau id=p297-t141 pages=297 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12064,7 +11782,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p298-t130 pages=298 -->
 - **Unité** : (en milliers d'euros)
@@ -12130,7 +11847,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 299 -->
 
 <!-- tableau id=p299-t210 pages=299 -->
 - **Unité** : (en milliers d'euros)
@@ -12166,7 +11882,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. En 2025, l’opérateur rémunère 128 ETPT pour un plafond fixé à 131 ETPT. La sous-consommation s’explique par de la vacance organisée sur 2 ETPT et à une friction d’1 ETPT. Le schéma d’emploi est de +2 ETP.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -12206,7 +11921,6 @@ Cette dernière donnera les orientations principales du contrat de performance 2
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 301 -->
 
 Sur le programme 131 « Création », l’écart de -11 k€ entre la subvention pour charges de service public prévue en LFI 2025 et l’exécution 2025 s’explique par :
 
@@ -12233,7 +11947,6 @@ Par ailleurs, l’établissement a bénéficié d’autres financements de progr
 - Le programme 224 « Soutien aux politiques du ministère de la Culture » a versé une subvention pour charges de service public au titre de l’action internationale de l’établissement (+50 k€ en AE=CP) ainsi que des crédits d’intervention au titre du « Fonds d’accompagnement à la transformation numérique et à la cybersécurité des établissements du ministère de la Culture » (+75 k€ en AE et +60 k€ en CP).
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -12288,7 +12001,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 303 -->
 
 <!-- tableau id=p303-t180 pages=303 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -12353,7 +12065,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p304-t276 pages=304 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12406,7 +12117,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 305 -->
 
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. En 2025, l’établissement consomme 93 ETPT pour un plafond fixé à 99. La sous-consommation s’explique par :
 
@@ -12433,7 +12143,6 @@ Le patrimoine a également été à l’honneur : le Musée national de Céramiq
 En 2025, le Mobilier national et la Cité de la céramique - Sèvres & Limoges ont renforcé leur ouverture à de nouveaux publics grâce à une programmation hors les murs, en partenariat notamment avec le Musée d’Orsay et le Grand Palais. La transmission a constitué le fil conducteur de l’année, à Paris comme dans cinq des territoires d’implantation des manufactures. Le programme éducatif « Je tisse Picasso » a ainsi été lancé à Aubusson au premier trimestre 2025, sensibilisant les écoliers aux savoir-faire textiles. À l’international, 2025 a marqué une étape importante avec l’accueil de résidences de créateurs étrangers, la présentation d’expositions à l’étranger et une présence affirmée dans les grandes foires et salons, de Shanghai à New York, de Brasília — dans le cadre de la saison croisée France-Brésil — à Mexico et Copenhague. Il est enfin à noter que l’exposition « France – Inde » a été proposée en décembre 2025 dans le cadre d’un partenariat afin de mettre en lumière l’excellence artisanale de ces deux grandes nations des métiers d’art.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -12484,7 +12193,6 @@ Par ailleurs, l’établissement a également bénéficié de crédits d’autre
 Il est enfin à noter que d’autres programmes gouvernementaux ont participé au financement de l’activité. Il s’agit :
 
 <!-- p. 307 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 307 -->
 
 - Du programme 218 « Conduite et pilotage des politiques économiques et financières » au titre d’un projet de design pour les ministères économiques et financiers ;
 
@@ -12534,7 +12242,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLRG – RAP – Budget général / Budget annexe -->
 
 La situation du jeune établissement mérite cependant encore d’être consolidée : l’apparente maîtrise des charges (-248 k€) est la résultante d’un niveau important de factures en instance. En outre, le résultat n’explique que partiellement les 4 593 k€ de CAF, alimentée par une provision 1 700 k€.
 
@@ -12590,7 +12297,6 @@ Ainsi, si le fonds de roulement se voit finalement abondé de 3 490 k€ pour ê
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 309 -->
 
 <!-- tableau id=p309-t151 pages=309 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -12654,7 +12360,6 @@ Ainsi, si le fonds de roulement se voit finalement abondé de 3 490 k€ pour ê
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, la consommation s’établit à 99 % en AE et 91 % en CP mais connaît des écarts notables :
 
@@ -12694,7 +12399,6 @@ Le schéma d’emploi est affiché à +1,6 ETP.
 # PROGRAMME 361 : Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -12737,7 +12441,6 @@ Cette stratégie est organisée en 5 axes :
 La participation de tous les habitants à la vie la culturelle est un objectif prioritaire du ministère. Cette politique se traduit d’abord par un renforcement de l’éducation artistique et culturelle (EAC) à destination de la jeunesse, afin que 100 % des enfants y aient accès dans tous leurs temps de vie. Cela passe également par une attention particulière portée à certains territoires (quartiers de la politique de la ville, territoires ruraux et périurbains, territoires ultramarins) ou en direction de publics spécifiques afin de permettre l’accès effectif de tous et toutes à une offre culturelle et de rendre possible la participation de tous les habitants à la vie culturelle.
 
 <!-- p. 313 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 313 -->
 
 En articulation avec cet effort de généralisation de l’EAC, le déploiement du pass Culture en direction des adolescents et des jeunes adultes encourage leur participation à la vie culturelle en levant la contrainte financière, en les informant sur la diversité de l’offre de proximité et en encourageant les propositions conçues spécifiquement pour eux. Le volet collectif du dispositif contribue non seulement à la généralisation de l’EAC mais aussi à la continuité et à la diversification des pratiques des jeunes sur tous leurs temps de vie. L’année 2025 a vu la mise en place de réformes importantes pour le Pass afin de garantir sa soutenabilité budgétaire et veiller à son efficacité en matière de diversification sociale.
 
@@ -12760,7 +12463,6 @@ L’année 2025 a vu enfin le déploiement de la 2e année du Plan ruralité, pe
 ##### LANGUE FRANÇAISE ET PLURILINGUISME
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, le ministère de la Culture, s’appuyant sur la Délégation générale à la langue française et aux langues de France (DGLFLF), a poursuivi son engagement pour une politique publique des langues renouvelée, conformément à ses 5 axes de travail :
 
@@ -12799,7 +12501,6 @@ Pour promouvoir la diffusion de la culture scientifique et technique auprès du 
 - Poursuivi le soutien à « Universcience », et aidé à accroître sa visibilité.
 
 <!-- p. 315 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 315 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -12826,7 +12527,6 @@ Pour promouvoir la diffusion de la culture scientifique et technique auprès du 
 ##### INDICATEUR 4.1 : Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 316 -->
-<!-- entete-page: 316 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12870,7 +12570,6 @@ La 1re ligne correspond aux résultats pour les diplômés des ENSA, du Centre d
 Le taux d’insertion est calculé sur la base des entrants sur le marché du travail. Les diplômés qui ont poursuivi leurs études après leur premier diplôme ou qui sont encore en formation au moment de l’enquête sont exclus.
 
 <!-- p. 317 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 317 -->
 
 89,4 % des diplômés sont en activité professionnelle 3 ans après leur entrée sur le marché du travail. La plupart sont en activité professionnelle dans le champ de leur diplôme (82 %). 9,4 % sont en recherche d’emploi, 1,2 % dans une autre situation. Cette répartition diffère cependant selon la filière.
 
@@ -12900,7 +12599,6 @@ Commentaires techniques
 Méthode de calcul : nombre de jeunes inscrit ayant eu 19 ans dans l’année / nombre de jeunes éligibles.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -12941,7 +12639,6 @@ L’éducation artistique et culturelle (EAC) constitue un instrument puissant a
 La crise sanitaire avait marqué un réel coup d’arrêt au déploiement des actions, mais l’engagement de l’ensemble de acteurs avait permis de retrouver dès 2022 un niveau équivalent à celui observé jusqu’à 2020. Ce retour à la normale avait été confirmé en 2023, avec une très légère progression à la hausse témoignant de la solidité du socle d’action construit ces dernières années. En 2024, la modification de la méthode de calcul ne permet pas d’apprécier l’évolution.
 
 <!-- p. 319 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 319 -->
 
 En 2025 la proportion d’élèves tous niveaux confondus ayant bénéficié d’au moins une action d’EAC est en nette amélioration par rapport à 2024 (+7pts), mais demeure inférieure aux objectifs attendus.
 
@@ -12986,7 +12683,6 @@ Source des données : Les données sont collectées via l’outil de programmati
 Les crédits relevant de cet indicateur sont identifiés grâce à un axe analytique dans le système d’information budgétaire du ministère, Arpège. Après la baisse enregistrée en 2021 due à la pandémie, la hausse initiée en 2022 s’est poursuivie en 2023 pour atteindre 25,5 % des crédits de l’action 2 dirigés sur les territoires prioritaires. Le résultat 2024, en légère baisse, s’explique comme les années précédentes par des difficultés de récolement des données sur les outils numériques budgétaires au niveau des services déconcentrés. La diffusion de consignes claires semble cependant avoir porté ses fruits, puisque le résultat 2025 (27,23 %) est en hausse de 2 points par rapport à 2024, et qu’il est proche de la cible fixée (28 %).
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Promouvoir, auprès du public le plus large, la recherche culturelle et la culture scientifique et technique
 
@@ -13039,7 +12735,6 @@ Le taux de satisfaction global est obtenu en calculant la satisfaction moyenne p
 Sources des données :
 
 <!-- p. 321 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 321 -->
 
 Universcience, délégation stratégie, prospective et grands événements (DSP-GE).
 
@@ -13078,7 +12773,6 @@ Universcience, direction financière et juridique (DFJ)
 Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la cible. En 2025, l’année a notamment été marquée par l’augmentation tarifaire des abonnements annuels qui coïncide avec la réamorce des ventes, consécutive à la réouverture de l’espace 5-10 ans de la Cité des enfants. Les recettes des concessions sont également en hausse, et celles de mécénat et partenariat en numéraire sont nettement supérieures au réalisé 2024 et aux objectifs 2025, grâce, notamment, aux soutiens financiers conclus pour le Palais de la découverte.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -13125,7 +12819,6 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 323 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -13190,7 +12883,6 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p324-t447 pages=324 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -13217,7 +12909,6 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 325 -->
 
 <!-- tableau id=p325-t228 pages=325 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -13259,7 +12950,6 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p326-t136 pages=326 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -13279,7 +12969,6 @@ Le taux de ressources propres constaté en 2025 est proche de 19 % et excède la
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 327 -->
 
 ## Justification au premier euro
 
@@ -13324,7 +13013,6 @@ L’amendement n° II-30 du Sénat est venu minorer les crédits du pass Culture
 L’amendement n° II-2142 du Sénat est venu minorer les crédits du programme 361 de 15 000 000 € en AE et CP. Cette minoration a été imputée sur les crédits du pass Culture. L’amendement n° II-2091 du Sénat est venu minorer les crédits du programme 361 relatifs à l’éducation artistique et culturelle et aux services déconcentrés de 32 159 349 € en AE et 31 698 178 € en CP.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -13363,7 +13051,6 @@ Virements (-4,06 M€ en AE et 3,94 M€ en CP) :
 - -8 M€ en AE vers le programme 175 « Patrimoines » au titre des investissements indispensables notamment pour le Musée du Louvre, Château de Chambord ;
 
 <!-- p. 329 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 329 -->
 
 - -0,42 M€ en AE=CP sortants vers le programme 224 pour le financement du déploiement du logiciel OGESCA au sein des écoles de l’ESC ;
 
@@ -13397,7 +13084,6 @@ La réserve de précaution du programme 361 s’est établie à 36,83 M€ en AE
 30,83 M€ et 13,03 M€ en CP ont été annulés par la loi de finances de fin de gestion. Les crédits dégelés ont intégralement servi à financer les besoins de la SAS pass Culture en fin de gestion.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -13441,7 +13127,6 @@ En 2025, les crédits exécutés au titre des CPER sur le programme 361 ont perm
 - 1 500 000 € en AE au titre de la construction du Campus Maret à Dijon, en co-financement avec le ministère de l’Enseignement supérieur et de la Recherche ; Bretagne
 
 <!-- p. 331 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 331 -->
 
 - 85 000 € en AE et en CP pour la rénovation du site de Brest de l’École européenne supérieure d’art de Bretagne ; Grand-Est
 
@@ -13476,7 +13161,6 @@ En 2025, les crédits exécutés au titre des CPER sur le programme 361 ont perm
 - 475 000 € en AE pour les nouveaux locaux du Pôle national supérieur de danse de Cannes-Mougins
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -13506,7 +13190,6 @@ En 2025, les crédits exécutés au titre des CPER sur le programme 361 ont perm
 La génération 2024-2027 est encore en cours de négociation, avec des montants contractualisés susceptibles d’évoluer. La seule exécution constatée est liée au soutien des associations amazoniennes en Guyane, pour un montant de 106 500 € en AE et en CP.
 
 <!-- p. 333 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 333 -->
 
 <!-- tableau id=p333-t171 pages=333 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -13540,7 +13223,6 @@ La génération 2024-2027 est encore en cours de négociation, avec des montants
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -13585,7 +13267,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 335 -->
 
 ##### Corrections d’imputation
 
@@ -13618,7 +13299,6 @@ Les montants indiqués ci-dessous tiennent compte des corrections d’imputation
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution est légèrement supérieure à la loi de finances initiale (LFI) afin de tenir compte des besoins réels de ces établissements. Ces crédits ont ainsi permis aux établissements d’ESC de faire face à leurs besoins en fonctionnement courant. Par ailleurs, le ministère de la Culture a subventionné des dispositifs en faveur du tutorat, de l’apprentissage, de la santé des étudiants, du handicap, de la lutte contre les violences sexistes et sexuelles, de la Culture pro, de l’insertion professionnelle ainsi que de la structuration de la recherche. L’exécution de la subvention pour charges de service public par établissement est retracée dans la partie « opérateurs » du RAP.
 
@@ -13635,7 +13315,6 @@ L’exécution constatée dans cette catégorie de dépenses inclut non seulemen
 La répartition de ces crédits est la suivante :
 
 <!-- p. 337 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 337 -->
 
 S’agissant des projets d’investissements structurants des écoles d’architectures, les financements ont principalement porté sur les opérations suivantes :
 
@@ -13668,7 +13347,6 @@ S’agissant des projets d’investissements structurants des écoles d’archit
 - Le financement d’un complément pour l’extension du bâtiment rue d’Ulm de l’École nationale supérieure des arts décoratifs (ENSAD) pour un total de 1,5 M€ en AE et en CP ainsi que 0,45 M€ pour la mise en conformité de l’ENSAD ;
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLRG – RAP – Budget général / Budget annexe -->
 
 - La construction du nouveau site de l’École nationale supérieure d’arts de Paris Cergy, avec l’exécution de 0,15 M€ en AE et 3,15 M€ en CP versés à la communauté d’agglomération de Cergy-Pontoise, ainsi que 0,5 M€ versés à l’école de Cergy en vue du déménagement de l’école ;
 
@@ -13693,7 +13371,6 @@ Le montant des dépenses d’intervention (fonctionnement) hors bourses s’él�
 La répartition de ces crédits est la suivante :
 
 <!-- p. 339 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 339 -->
 
 Crédits d’intervention déconcentrés en fonctionnement : 51,83 M€ en AE et en CP Arts plastiques : 20,46 M€ en AE et en CP
 
@@ -13710,7 +13387,6 @@ Transversal : 12,53 M€ en AE et en CP Ces dépenses concernent la formation co
 Il s’agit essentiellement de dépenses relatives à l’insertion professionnelle et à la formation continue dans le domaine du spectacle vivant. Ont ainsi été soutenus plusieurs centres de formation, pour ne citer que quelques-uns : le Jeune Théâtre National, qui accompagne l’insertion professionnelle des diplômés du conservatoire national supérieur d’art dramatique de Paris (CNSAD), l’Orchestre français des jeunes qui participe à l’insertion et à la formation continue des musiciens classiques, la FAI-AR spécialisée dans la formation supérieure d’art en espace public, la FNEIJMA qui fédère plus d’une trentaine de lieux de formation dans le domaine des musiques actuelles. La sous-consommation observée par rapport à la prévision LFI s’explique par le fait que des crédits ont été délégués aux DRAC, notamment en direction des écoles territoriales et des étudiants en conservatoire. Cela est également lié aux versements effectués en catégorie 32 (aides aux étudiants, VAE danse pour le CNSMDL, crédits en faveur de la diversité au CNSAD, structuration de la recherche, etc.).
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses déconcentrées d’intervention en investissement : 0,29 M€ en AE et 4,11 M€ CP
 
@@ -13728,7 +13404,6 @@ Les différences entre la programmation et l’exécution sont liées aux modifi
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t157 pages=341 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -13763,7 +13438,6 @@ Les différences entre la programmation et l’exécution sont liées aux modifi
 En 2025 les dépenses de l’action 2 répertoriées dans le tableau ci-dessous n’ont pas été correctement imputées :
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLRG – RAP – Budget général / Budget annexe -->
 
 Les montants indiqués ci-dessous tiennent compte des corrections d’imputation. DÉPENSES DE FONCTIONNEMENT
 
@@ -13776,14 +13450,12 @@ Parmi ces crédits, 1,66 M€ en AE et en CP ont été versés aux établissemen
 Par ailleurs, 2,83 M€ en AE et en CP ont été versés à l’Établissement public du parc et de la grande halle de la Villette pour le déploiement des Micro-Folies sur tout le territoire. En 2025, une partie de ces crédits (1,64 M€) a été intégrée à la subvention pour charges de service public (SCSP) de l’établissement.
 
 <!-- p. 343 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 343 -->
 
 ##### DÉPENSES D’INTERVENTION
 
 Le montant total des dépenses d’intervention ayant vocation à financer du fonctionnement s’élève à 340,41 M€ en AE et 332,72 M€ en CP. La répartition de ces crédits est la suivante :
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Pass Culture : 187,99 M€ en AE et en CP
 
@@ -13792,7 +13464,6 @@ L’année 2025 a été marquée par une réforme de la part individuelle du pas
 En parallèle le travail d’éditorialisation et de développement de la médiation, y compris entre pairs, avec des dispositifs impliquant les jeunes bénéficiaires eux-mêmes, s’est poursuivi. Ces efforts portent leurs fruits : le pass Culture suit désormais une trajectoire budgétaire qui devrait permettre son retour à l’équilibre d’ici 3 ans, tandis que sa notoriété et l’adhésion des bénéficiaires au dispositif ne cesse de progresser. 91 % des jeunes sont désormais inscrits à 18 ans révolus. Lors de la dernière enquête de notoriété du pass Culture, il est apparu que ce dernier était le premier dispositif déployé par l’État en leur faveur cité par les jeunes, qui sont 9 sur 10 à déclarer l’apprécier et 4 sur 5 à affirmer qu’il leur donne une meilleure image des pouvoirs publics. Depuis sa création, près de 5 millions de jeunes ont bénéficié de la part individuelle, et 4 millions d’élèves ont pu profiter de projets d’éducation artistique et culturelle en temps scolaire sur la seule année 2024-2025 grâce à la part collective. Si le livre reste plébiscité par les jeunes sur le volet individuel (38 % des montants en 2025), ainsi que le cinéma (23 %), le domaine musical progresse constamment (21 % des dépenses concernant des concerts et spectacles musicaux). Le théâtre et les arts associés restent minoritaires dans les choix des jeunes, mais font partie des domaines prépondérants sur le volet collectif (26 % des réservations), devant le cinéma (18 %) et les patrimoines, la mémoire et l’architecture (17 %). La subvention dédiée à la SAS Pass Culture inscrite en LFI 2025 s’élevait à 170,5 M€, contre 210,5 M€ en PLF 2025 en raison de deux amendements ayant minoré ses crédits. Or, le besoin de financement la SAS, bien que revu à la baisse au regard de la mise en œuvre de la nouvelle réforme du dispositif, était estimé supérieur à la dotation LFI 2025 – les effets attendus de la réforme ne devant être pleinement effectifs qu’à compter de 2027. De ce fait, un dégel de la réserve de précaution en fin de gestion à hauteur de 6 M€ en AE et 21 M€ en CP a été nécessaire afin de couvrir les impasses identifiées.
 
 <!-- p. 345 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 345 -->
 
 ##### Éducation artistique et culturelle : 86,8 M€ en AE et en CP
 
@@ -13805,7 +13476,6 @@ Les actions du ministère de la Culture autour des pratiques artistiques et cult
 Les moyens octroyés, en recul, visent à faciliter l’accès des jeunes à un apprentissage de la musique et du chant choral, de la danse, du théâtre et des arts plastiques. Ils ont notamment encouragé le développement de projets et dispositifs créant des liens entre les établissements d’enseignement spécialisés et les écoles, et les établissements scolaires. Le premier comité de suivi du nouveau Schéma national d’orientation pédagogique a rassemblé l’ensemble des acteurs représentatifs de l’enseignement spécialisé afin d’établir un premier bilan. Les échanges ont permis d’enrichir les réflexions sur deux enjeux majeurs : l’éducation artistique et culturelle, ainsi que l’inclusion des élèves en situation de handicap. Actions livre et lecture : 6,02 M€ en AE et en CP. L’effort a porté sur les projets en direction de la jeunesse grâce aux dispositifs qui contribuent à construire un parcours de lecteur tout au long de la vie : « Premières Pages » (partenariat avec les bibliothèques départementales pour financer des livres de naissance et des actions de formation pour les professionnels de la petite enfance), « Des livres à soi » (en lien avec les bibliothèques et les centres sociaux qui aide les parents éloignés du livre à tisser des liens avec leurs enfants autour d’un livre) et, « Lecture Loisir » en hors temps scolaire qui accompagne des projets construits avec les bibliothèques et les centres de loisirs. L’accent a été porté sur les actions situées dans les territoires ruraux et des quartiers prioritaires de la ville afin de pouvoir atteindre en priorité les publics illettrés ou en difficulté face à la lecture pour des raisons économiques ou sociales. Les programmes d’incitation à la lecture et à l’expression orale ont été renforcés en s’appuyant sur le réseau de la chaîne du livre : associations, bibliothèques de lecture publique, centres sociaux, autres lieux d’accueil de l’enfance et de la jeunesse.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Éducation aux médias, à l’image et à l’information : 6,05 M€ en AE et en CP.
 
@@ -13830,7 +13500,6 @@ La démarche de contractualisation État / collectivités autour des enjeux de l
 Actions en faveur de la participation de tous à la vie culturelle : 65,6 M€ en AE et 57,9 M€ en CP Politique en faveur des publics en situation spécifique : 6,66 M€ en AE et en CP. Les actions en faveur des publics spécifiques se sont traduites par une poursuite des partenariats interministériels en faveur des personnes placées sous main de justice, en situation de handicap, hospitalisées, âgées, notamment en EHPAD, des réfugiés et des migrants, ainsi que des personnes vivant des situations de grande précarité.
 
 <!-- p. 347 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 347 -->
 
 En 2025, l’action envers ces publics spécifiques a été poursuivie par les actions conduites par les DRAC, en collaboration avec les services déconcentrés des ministères concernés, les collectivités territoriales, les associations, les établissements publics, les acteurs culturels et les équipes artistiques présents sur les territoires.
 
@@ -13853,7 +13522,6 @@ Au niveau national, cette politique s’appuie sur des partenariats interminist�
 En 2025, le fonds d’innovation territoriale, créé en 2022, afin d’agir au plus près des habitants et des besoins des territoires a permis de soutenir pour 1,8 M€ plus de 80 projets innovants engagés dans une dynamique de participation des citoyens, en partenariat avec les collectivités territoriales, particulièrement dans les territoires prioritaires (60 % en ruralité, 23 % en QPV, 18 % à la fois en ruralité et QPV et 10 en outre-mer) En 2025, le déploiement des Micro-Folies, coordonné par l’Établissement public du parc et de la grande halle de la Villette, s’est poursuivi, en particulier dans les territoires prioritaires. Au 31 décembre 2025, sur les 589 Micro-Folies ouvertes, 38 % étaient installées dans des communes intégrant des quartiers de la politique de la ville et 37 % dans des territoires ruraux.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur le plan régional, les DRAC ont apporté un soutien financier à l’ensemble de leurs partenaires déclinant ces politiques. Le FEAC, fonds d’aide aux échanges artistiques et culturels pour les Outre-Mer, a été créé en 1999 et repose sur un protocole d’accord signé par le ministère de la Culture et le ministère des Outre-mer. Ce fonds est destiné à favoriser la circulation des professionnels de la culture via le soutien à des projets de mobilité entre les territoires ultramarins, des Outre-mer vers l’hexagone, et inversement, ainsi que des territoires ultramarins vers les pays étrangers. Le fonds est doté d’1 M€ (0,5 M€ apporté par le ministère de la Culture et 0,5 M€ apporté par le ministère des Outre-mer).
 
@@ -13868,7 +13536,6 @@ Développement des pratiques artistiques en amateur : 5,14 M€ en AE et en CP. 
 En termes de soutien à l’innovation numérique, les dispositifs mis en place sont variés. Le programme finance plusieurs types d’actions pour numériser et valoriser des contenus culturels (textes, images, sons) pour les rendre accessibles à tous et améliorer leur diffusion en ligne, soutenir des plateformes numériques, et des outils digitaux pour enrichir l’expérience des publics. Cette numérisation s’inscrit dans une stratégie ministérielle visant à favoriser la circulation des contenus culturels et à accompagner les acteurs dans leurs projets numériques.
 
 <!-- p. 349 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 349 -->
 
 Le programme sert aussi à expérimenter des innovations numériques concrètes auprès des acteurs culturels, capitaliser sur ces premiers projets pour évaluer leur potentiel et, le cas échéant, les diffuser à plus grande échelle. Ce volet porte sur l’anticipation des usages culturels numériques et le soutien aux acteurs culturels dans leur transition numérique. Le programme prévoit également des formations, des échanges, une sensibilisation autour des enjeux numériques et des pratiques innovantes, une mutualisation d’expertises pour accélérer la transition numérique des structures culturelles. Le ministère a également poursuivi son engagement en faveur de l’ouverture, de la réutilisation des données publiques et de la visibilité des œuvres et des institutions culturelles sur internet, notamment dans le champ patrimonial et cinématographique. Ainsi, la plateforme d’audiodescription du ministère de la Culture est un service public numérique lancé en 2025 pour faciliter l’accès aux films audiodécrits, pour les personnes aveugles ou malvoyantes et leurs proches. Elle recense plus de 2 800 films disponibles en version audiodécrite.
 
@@ -13908,7 +13575,6 @@ Le programme sert aussi à expérimenter des innovations numériques concrètes 
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -13925,7 +13591,6 @@ Le montant des dépenses d’intervention au titre des missions de la délégati
 Ces crédits ont été employés à la mise en œuvre les priorités ministérielles en matière de promotion de la langue française et des langues de France.
 
 <!-- p. 351 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 351 -->
 
 En ce qui concerne l’emploi et la diffusion de la langue française (0,30 M€ en AE et en CP), une priorité forte a été donnée à la mise en œuvre de la loi Toubon qui garantit l’emploi du français dans les secteurs clés de la société : élaboration du Rapport annuel au Parlement sur la langue française, actions de sensibilisation auprès des acteurs publics notamment, étude sur la perception de la langue française, soutien aux associations agréées. La promotion du plurilinguisme et de la francophonie constitue un autre axe fort d’intervention. Des actions ont été menées pour favoriser la production et la visibilité de la science en français et en toutes langues, notamment par l’innovation numérique. Un soutien a été apporté à la chaire « L’invention de l’Europe par les langues et les cultures » dans le cadre d’un partenariat avec le Collège de France. La maîtrise de la langue et la lutte contre l’illettrisme par le biais de l’action culturelle sont des objectifs prioritaires de la DGLFLF (0,40 M€ en AE et en CP). Le programme expérimental « Prenez la parole » a été lancé pour accompagner les jeunes en situation d’insécurité linguistique. La DGLFLF a versé 0,3 M€ au Centre européen pour les langues vivantes de Graz, qui promeut la diversité linguistique en Europe.
 
@@ -13944,7 +13609,6 @@ L’action conduite à partir des crédits centraux est indissociable d’un eff
 Plusieurs régions sont concernées, par exemple la Nouvelle-Aquitaine (0,37 M€), la Bretagne (0,35 M€) ou encore l’Occitanie (0,36 M€).
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p352-t167 pages=352 -->
 - **Titre** : ACTION 04 – Recherche culturelle et culture scientifique et technique
@@ -13988,7 +13652,6 @@ Plusieurs régions sont concernées, par exemple la Nouvelle-Aquitaine (0,37 M�
 En 2025 les dépenses de l’action 4 répertoriées dans le tableau ci-dessous n’ont pas été correctement imputées :
 
 <!-- p. 353 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 353 -->
 
 Les montants indiqués ci-dessous tiennent compte des corrections d’imputation.
 
@@ -14011,7 +13674,6 @@ Le LRMH a contribué par ailleurs à hauteur de 0,08 M€ en AE=CP au financemen
 Les crédits exécutés par le C2RMF en 2025 s’élèvent à 0,65 M€ en AE et 0,57 M€ en CP.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLRG – RAP – Budget général / Budget annexe -->
 
 Le C2RMF a pour mission de mettre en œuvre, en lien avec les conservateurs responsables des collections, la politique du service des musées de France en matière de recherche, de conservation préventive et de restauration des collections des musées de France. Il constitue et conserve une documentation sur les matériaux, les techniques et la restauration des œuvres des musées.
 
@@ -14030,7 +13692,6 @@ Des crédits à hauteur de 0,31 M€ en AE et en CP ont été versés à l’Ins
 Des dépenses, d’un montant de 0,95 M€ en AE et en CP, ont été exécutés au titre des Recherches architecturales et urbaines, afin de subventionner des projets de recherche portés par l’administration centrale et les ENSA au sein de leurs laboratoires de recherche, pour leur fonctionnement courant ainsi que des dépenses liées à diverses actions en lien avec les réseaux de recherche pédagogique, scientifique et thématique (réseaux Patrimoine, Transition écologique, Intelligence artificielle, etc.).
 
 <!-- p. 355 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 355 -->
 
 Un total de 0,064 M€ en AE et en CP a été dédié à la structuration ou la réalisation de projets de recherche menés dans des établissements d’enseignement supérieur en art visuel et en spectacle vivant.
 
@@ -14055,7 +13716,6 @@ DÉPENSES D’INTERVENTION
 Après correction des erreurs d’imputation, les crédits exécutés en titre 6 à 4,05 M€ en AE et en CP. Elles se répartissent comme suit :
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Recherche en faveur des patrimoines et l’histoire de l’art : 0,63 M€ en AE et en CP
 
@@ -14068,7 +13728,6 @@ Ces crédits ont notamment été utilisés pour subventionner des travaux de rec
 Les appels à projets « Recherche dans les écoles supérieures de design et d’art – RADAR » et « Recherche et valorisation dans les établissements d’enseignement supérieur du spectacle vivant – REVES » représentent un montant total de soutien de 0,170 M€ en AE et CP. Dans le champ du théâtre et des arts associés, des projets de recherche retenus dans le cadre de l’appel à projets « recherche en théâtre, cirque, marionnette, arts de la rue, arts du geste, mime et conte » ont été financés à hauteur de 0,18 M€.
 
 <!-- p. 357 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 357 -->
 
 Dans le champ de la danse, le ministère de la Culture a contribué à hauteur de 0.03 M€ aux activités de recherche pilotées par le Centre national de la Danse, notamment le dispositif d’aide à la recherche et au patrimoine en danse et l’organisation de manifestations scientifiques, dont le colloque international « Faire connaissances : les danses hip-hop, terrains de recherche et d’invention » en décembre 2025.
 
@@ -14083,7 +13742,6 @@ Le principal poste de dépenses dans ce domaine correspond au versement de 1,8 M
 L’atteinte de cet objectif passe en premier lieu par l’offre déployée par Universcience à l’attention d’un public nombreux et diversifié. Ainsi en 2025, 1,9 million de visiteurs physiques ont été accueillis à la Cité des sciences et de l’industrie et aux Étincelles du Palais de la découverte. L’établissement développe une politique de partenariats active avec les autres centres de sciences en région, ainsi qu’avec le milieu de la recherche (CNRS) ou celui de l’éducation populaire. Le ministère de la Culture a également apporté son soutien à hauteur de 0,24 M€ en AE et en CP à plusieurs autres structures et projets thématiques transversaux. Ont notamment bénéficié de ce soutien le MNHN au titre du soutien au réseau Particip/Arc et à celui des sciences participatives et de la recherche culturelle pour 0,06 M€, l’AMCSTI au titre du soutien au réseau des centres de la culture scientifique, technique et industrielle pour 0,05 M€ ou bien encore l’association Art, Université, Culture au titre du soutien au réseau des services culturels des universités pour 0,02 M€.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -14252,7 +13910,6 @@ L’atteinte de cet objectif passe en premier lieu par l’offre déployée par 
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 361 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -14310,7 +13967,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p362-t578 pages=362 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -14329,7 +13985,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 363 -->
 
 <!-- tableau id=p363-t157 pages=363 -->
 - **Titre** : FISCALITE AFFECTEE AUX OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
@@ -14353,7 +14008,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -14376,7 +14030,6 @@ Peggy Donck a été nommée directrice de l’établissement à compter du 1er j
 La présidence de l’établissement est assurée par Pierre-Cyrille Hautcœur depuis le 24 janvier 2025.
 
 <!-- p. 365 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 365 -->
 
 <!-- tableau id=p365-t165 pages=365 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14422,7 +14075,6 @@ Des crédits complémentaires ont par ailleurs été versés à l’établisseme
 Enfin il est à noter que le programme 230 « Vie de l’élève » a apporté une contribution à la vie étudiante et de campus.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -14477,7 +14129,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 367 -->
 
 <!-- tableau id=p367-t177 pages=367 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -14517,7 +14168,6 @@ Le schéma d’emploi est neutre.
 L’année 2025 a été marquée par le renouvellement de l’accréditation du Conservatoire pour la période 2025-2030, ainsi que par la poursuite de la mise en place du projet pédagogique et de recherche de la directrice, visant notamment à affirmer la place de la recherche-création au sein de l’établissement. L’année 2024-2025 a également été celle de l’ouverture du nouveau diplôme de 2e cycle « Jouer et mettre en scène », conférant grade de master. Sur le volet immobilier, le CNSAD-PSL a engagé en 2025 les travaux d’aménagement du nouveau site complémentaire de Romainville, consécutivement à la signature d’un bail de 9 ans avec le groupe Fiminco. Les travaux sont en cours de finalisation, pour une ouverture du site prévue au printemps 2026. Parallèlement à l’ouverture du site complémentaire, le CNSAD-PSL conduit un projet de restructuration et de rénovation énergétique du site historique (classé dans son entièreté aux monuments historiques en 2024). L’élaboration du préprogramme fonctionnel, architectural et technique de rénovation a été initiée en 2025.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -14567,7 +14217,6 @@ En investissement, l’écart à la LFI et la différence entre les AE (3 000 k�
 - Le financement de travaux sur le site historique (+3 000 k€ en AE et +1 000 k€ en CP).
 
 <!-- p. 369 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 369 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -14622,7 +14271,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p370-t193 pages=370 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14683,7 +14331,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 371 -->
 
 <!-- tableau id=p371-t127 pages=371 -->
 - **Unité** : (en milliers d'euros)
@@ -14748,7 +14395,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p372-t113 pages=372 -->
 |  | Réalisation 2024 | Prévision 2025 | Réalisation 2025 |
@@ -14782,7 +14428,6 @@ Mathieu Ferey a été renouvelé dans ses fonctions de directeur de l’établis
 La présidence de l’établissement est assurée par Jean de Saint-Guilhem depuis le 13 février 2025.
 
 <!-- p. 373 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 373 -->
 
 <!-- tableau id=p373-t165 pages=373 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14831,7 +14476,6 @@ En fonctionnement sur le programme 361 « Transmission des savoirs et démocrati
 Par ailleurs, cet établissement a bénéficié de crédits en provenance du programme 224 « Soutien aux politiques du ministère de la culture » au titre du « Fonds d’accompagnement à la transformation numérique et à la cybersécurité des établissements du ministère de la Culture » (+85 k€ en AE et +68 k€ en CP).
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -14886,7 +14530,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 375 -->
 
 <!-- tableau id=p375-t180 pages=375 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -14947,7 +14590,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p376-t127 pages=376 -->
 - **Unité** : (en milliers d'euros)
@@ -15011,7 +14653,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 377 -->
 
 <!-- tableau id=p377-t113 pages=377 -->
 |  | Réalisation 2024 | Prévision 2025 | Réalisation 2025 |
@@ -15039,7 +14680,6 @@ La filiale du Conservatoire (le Conservatoire augmenté), créée en 2023, pours
 Émilie Delorme a été renouvelée dans ses fonctions de directrice de l’établissement à compter du 1er janvier 2026, pour un troisième et dernier mandat de trois ans. La présidence de l’établissement est assurée par Stéphane Pallez depuis le 4 septembre 2020.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p378-t165 pages=378 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15095,7 +14735,6 @@ Il est enfin à noter que l’établissement bénéficie de financement d’autr
 - Le programme 230 « Vie de l’élève » a apporté une contribution à la vie étudiante et de campus (+1 k€ en AE=CP).
 
 <!-- p. 379 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 379 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -15150,7 +14789,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p380-t193 pages=380 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -15211,7 +14849,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 381 -->
 
 <!-- tableau id=p381-t127 pages=381 -->
 - **Unité** : (en milliers d'euros)
@@ -15276,7 +14913,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p382-t113 pages=382 -->
 |  | Réalisation 2024 | Prévision 2025 | Réalisation 2025 |
@@ -15310,7 +14946,6 @@ Une première Winter School à l’École du Louvre : Pour la première fois, l�
 Les trois ans du Centre de recherche : La création, à la rentrée 2023, du nouveau parcours de master « Biens sensibles, provenance et enjeux internationaux » et son succès auprès des étudiants a donné une impulsion forte à de nouveaux sujets de thèse et à de nouvelles problématiques de recherche. Si bien que le Centre a créé un cinquième axe « Recherche de provenance », animé par trois nouveaux membres associés. À la rentrée 2025-2026, un 6e axe de recherche « études féministes, études de genre et intersectionnalité » a été créé. Une campagne pour lutter contre la précarité étudiante portée par le Fonds de Dotation de l’École du Louvre : Sur la constatation qu’un tiers des élèves de l’École du Louvre pouvait être considéré comme relevant d’une situation de précarité, une campagne de financement participatif a été lancée et s’est achevée le 31 décembre, avec plus de 700 contributions pour un total de 130 000 €. La hausse du coût de la vie et les difficultés de logement empêchent de nombreux étudiants de vivre leur scolarité sereinement et l’École du Louvre mène ainsi une politique volontariste d’égalité des chances depuis plus de 10 ans. Face à cette réalité, l’École du Louvre a fait le choix de mobiliser son Fonds de Dotation : les intérêts des sommes levées permettront en priorité de financer des aides d’urgence à destination des étudiants les plus fragiles. La stratégie numérique :
 
 <!-- p. 383 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 383 -->
 
 Le premier semestre a été consacré au suivi technique et organisationnel du projet de SI de la bibliothèque : un travail conséquent de conception, planification, nettoyage, correction des données, vérification des migrations, formation aux outils et formation de l’équipe a donc été réalisé sans fermeture ni impact sur le service public. La nouvelle plateforme numérique de gestion de la bibliothèque a été mise en service à l’automne 2025. Le projet de SI de la scolarité : Depuis janvier 2025, des ateliers sont organisés une fois par semaine afin de déterminer les futurs paramétrages du nouvel outil. La mise en service est prévue pour la fin du 1er semestre 2026. Une dynamique collective autour des valeurs de travail de l’École du Louvre : La semaine du 7 au 10 janvier 2025 a été marquée par l’organisation d’ateliers portant sur les valeurs de travail à l’École du Louvre. Ces ateliers ont donné à l’ensemble des agents de l’École l’occasion de se retrouver, d’échanger et de réfléchir ensemble sur les valeurs de travail partagées au sein de l’établissement. Des étapes ultérieures seront prévues en 2025-2026, afin de permettre à tous de s’approprier ces résultats et de veiller à leur application dans la vie professionnelle.
 
@@ -15319,7 +14954,6 @@ Politique des travaux : L’amphithéâtre Cézanne : Livré il y a plus de 50 a
 Le dernier mandat de la directrice, Claire Barbillon, se terminant en décembre 2026, il est apparu difficile de proposer une nouvelle trajectoire stratégique pour l’École sans tenir compte préalablement des orientations sur la base desquelles le ministre de la Culture choisira la nouvelle directrice ou le nouveau directeur, c’est pourquoi le conseil d’administration a approuvé lors de sa séance du 18 novembre 2026 la prolongation d’un an du COP jusqu’à la fin 2026.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p384-t165 pages=384 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15346,7 +14980,6 @@ Sur le programme 361, l’écart entre les prévisions LFI et la réalisation 20
 L’écart pour la subvention d’investissement s’explique par la mise en réserve de précaution pour un montant de 13 k€ en AE=CP.
 
 <!-- p. 385 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 385 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -15401,7 +15034,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p386-t180 pages=386 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -15462,7 +15094,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 387 -->
 
 <!-- tableau id=p387-t127 pages=387 -->
 - **Unité** : (en milliers d'euros)
@@ -15521,7 +15152,6 @@ La baisse des dépenses de fonctionnement entre le BI et le CF s’explique par 
 Enfin, l’écart à la hausse en CF 2025 pour les dépenses d’investissement concerne principalement les travaux OPPIC dans l’amphithéâtre Cézanne. Un moindre écart concerne les investissements courants, tels que des travaux de rénovation de sanitaires, des dépenses informatiques et le remplacement d’un monte-charge.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 PLRG – RAP – Budget général / Budget annexe -->
 
 Les recettes sont en augmentation de plus de 10 % par rapport au BI et proviennent principalement des ressources propres, grâce à l’activité d’enseignement des auditeurs (avec notamment la création de nouvelles offres) mais aussi de dons et de mécénats.
 
@@ -15555,7 +15185,6 @@ Les autres recettes (valorisation du domaine, activités commerciales et autres)
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. L’exécution des emplois 2025 traduit les forts enjeux de l’établissement en termes de ressources humaines. L’École du Louvre a encore connu de nombreux mouvements de personnels, notamment 4 départs de chefs de service et 3 départs d’adjoints qui ont été remplacés en partie en 2025. Au total, plus de 20 procédures de recrutements ont été lancées au cours de l’année 2025.
 
 <!-- p. 389 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 389 -->
 
 Les emplois hors plafond représentent 7,7 ETPT. Parmi eux, on compte notamment cinq contrats d’apprentissage. Par ailleurs, quatre programmes, financés par des partenaires, permettent de mobiliser des emplois hors plafond.
 
@@ -15586,7 +15215,6 @@ La ministre de la Culture adresse une lettre de mission à chaque nouvelle direc
 Au travers des contrats d’objectifs pluriannuels, les ENSA-P s’engagent dans une démarche de performance. La contractualisation accompagne la procédure d’accréditation qui implique le Haut conseil de l’évaluation, de la recherche et de l’enseignement supérieur (Hcéres). En 2025, les travaux de construction des nouveaux COP qui seront signés en 2026 ont été initiés pour les ENSA-P suivantes : Bretagne, Nancy, Normandie, Paris-Belleville, Paris-Est, Paris-Malaquais, Paris Val de Seine, Strasbourg.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLRG – RAP – Budget général / Budget annexe -->
 
 - Accréditations et habilitations des ENSA-P
 
@@ -15656,7 +15284,6 @@ Enfin, l’avenant à la convention pour la réalisation du projet de réhabilit
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 391 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -15673,7 +15300,6 @@ Pour le programme 361 « Transmission des savoirs et démocratisation de la cult
 - Des compléments en cours de gestion destinés à doter les écoles de moyens supplémentaires.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur ce même programme, l’écart pour la subvention d’investissement entre la LFI et la réalisation 2025 provient de subventions complémentaires en investissement (cf montants dans la partie « Justification au premier euro » de l’action 1), pour financer les projets suivants :
 
@@ -15720,7 +15346,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 393 -->
 
 <!-- tableau id=p393-t141 pages=393 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -15765,7 +15390,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p394-t130 pages=394 -->
 - **Unité** : (en milliers d'euros)
@@ -15825,7 +15449,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 395 -->
 
 <!-- tableau id=p395-t127 pages=395 -->
 - **Unité** : (en milliers d'euros)
@@ -15865,7 +15488,6 @@ Néanmoins, certaines écoles conservent un solde négatif (Marne-la-Vallée ave
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. Concernant le titre 3, l’écart de plafond entre les prévisions 2025 et leur réalisation s’explique par les durées de vacances de postes parfois importantes pour le remplacement d’agents sortants. Cela représente en moyenne une vacance de plus de 2 ETPT par école, soit un taux de vacance de l’ordre de 6 %. Pour le titre 2, la vacance (3 %) s’explique notamment par les difficultés chroniques de recrutement sur certains profils. Le schéma d’emploi est neutre.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR Ecoles d'art en Région
 
@@ -15915,7 +15537,6 @@ La Villa Arson est placée sous la direction d’Ulrika Byttner depuis le 19 jan
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 397 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -15964,7 +15585,6 @@ Par ailleurs, ces établissements ont bénéficié de crédits en provenance d�
 - La mission Culture via le programme 224 « Soutien aux politiques du ministère de la culture » a apporté un financement à l’École de Limoges dans le cadre de l’appel à projet « Culture connectée en Nouvelle-Aquitaine » (20 k€ en AE=CP) ;
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLRG – RAP – Budget général / Budget annexe -->
 
 - Des aides aux projets ont été consenties par les programmes 185 « Diplomatie culturelle et d’influence » (4 k€ en CP), 137 « Égalité entre les femmes et les hommes » (1 k€ en AE=CP), 147 « Politique de la ville » (1 k€ en AE=CP), 217 « Vie étudiante » (8 k€ en AE=CP).
 
@@ -16012,7 +15632,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 399 -->
 
 <!-- tableau id=p399-t151 pages=399 -->
 - **Titre** : TRESORERIE
@@ -16076,7 +15695,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p400-t127 pages=400 -->
 - **Unité** : (en milliers d'euros)
@@ -16141,7 +15759,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 401 -->
 
 Réalisation 2024
 
@@ -16174,7 +15791,6 @@ Elle continue également d’assurer le pilotage du Campus des métiers et des q
 L’établissement est dirigé par Emmanuel Tibloux depuis le 3 juillet 2018. Son troisième mandat, initié le 12 juin 2024 s’inscrit dans les orientations fixées par une lettre de mission du 10 mars 2025. C’est également dans ce cadre que s’inscrit le COP 2025-2029 adopté le 1er octobre 2025.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLRG – RAP – Budget général / Budget annexe -->
 
 Le conseil d’administration de l’établissement est placé sous la présidence d’Hervé Digne depuis septembre 2023.
 
@@ -16228,7 +15844,6 @@ Le conseil d’administration de l’établissement est placé sous la présiden
 - Une mesure ministérielle de compensation de la mise-en-œuvre de la protection sociale complémentaire (+17 k€ en AE=CP).
 
 <!-- p. 403 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 403 -->
 
 En investissement, l’écart de +1 432 k€ en AE=CP s’explique par le financement :
 
@@ -16289,7 +15904,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t141 pages=404 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16334,7 +15948,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 405 -->
 
 <!-- tableau id=p405-t130 pages=405 -->
 - **Unité** : (en milliers d'euros)
@@ -16400,7 +16013,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p406-t210 pages=406 -->
 - **Unité** : (en milliers d'euros)
@@ -16438,7 +16050,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. En 2025, l’opérateur rémunère 149,6 ETPT sous plafond et 14,1 ETPT hors plafond, financés par des crédits fléchés. L’ENSAD bénéficie également de 59 ETPT, rémunérés par le ministère de la Culture. Le schéma d’emploi est de -0,9 ETP.
 
 <!-- p. 407 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 407 -->
 
 #### OPÉRATEUR ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -16459,7 +16070,6 @@ L’école a présenté sa première stratégie de transition écologique à son
 Laurent Dumas a été nommé président du conseil d’administration par décret du Président de la République le 8 juillet 2024.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p408-t165 pages=408 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16509,7 +16119,6 @@ En fonctionnement sur le programme 361 « Transmission des savoirs et démocrati
 Des crédits d’intervention ont par ailleurs été versés par ce même programme au titre de l’aide à la mobilité internationale des étudiants (+29 k€ en AE=CP). Par ailleurs, le programme 175 « Patrimoines » a financé des d’études pour les travaux du Palais des études (+1 715 k€ en AE=CP) ainsi qu’une acquisition de portrait dans le cadre du « Fonds du patrimoine » (+20 k€ en AE=CP).
 
 <!-- p. 409 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 409 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -16564,7 +16173,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p410-t180 pages=410 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -16625,7 +16233,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 411 -->
 
 <!-- tableau id=p411-t127 pages=411 -->
 - **Unité** : (en milliers d'euros)
@@ -16690,7 +16297,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 PLRG – RAP – Budget général / Budget annexe -->
 
 Réalisation 2024
 
@@ -16747,7 +16353,6 @@ La direction de l’ENSCI est assurée par Frédérique Pain depuis le 1er septe
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 413 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. En fonctionnement sur le programme 361 « Transmission des savoirs et démocratisation de la Culture », l’écart de +47 k€ en AE=CP entre les crédits votés en LFI 2025 et l’exécution 2025 s’explique par :
 
@@ -16774,7 +16379,6 @@ En outre, l’établissement bénéficie d’autres financements de la mission C
 - Le programme 192 « Recherche et enseignement supérieur en matière économique et industrielle » verse également une SCSP à l’établissement, l’écart de 33 k€ s’expliquant par l’application de la mise-en-réserve de précaution ;
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLRG – RAP – Budget général / Budget annexe -->
 
 - La DGECSO a renouvelé son partenariat avec l’établissement et lui octroie un financement de 12 k€ en AE=CP sur le programme 141 « Enseignement scolaire public du second degré » ;
 
@@ -16824,7 +16428,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 415 -->
 
 <!-- tableau id=p415-t151 pages=415 -->
 - **Titre** : TRESORERIE
@@ -16896,7 +16499,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p416-t342 pages=416 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16936,7 +16538,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 417 -->
 
 <!-- tableau id=p417-t151 pages=417 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -16966,7 +16567,6 @@ Du point de vue de la gouvernance, l’année 2025 aura été marquée par le d�
 La Fémis a poursuivi par ailleurs ses questionnements sur les enjeux techniques et sociétaux, et notamment l’impact de l’IA sur les métiers  : partenaire du colloque international « Couper/Générer : Le montage à l’épreuve de l’IA  » ; organisation d’un workshop dédié à l’IA avec le département décor ; participation à l’évènement de l’IRCAM « Fast
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLRG – RAP – Budget général / Budget annexe -->
 
 Forward : Imaginer le futur du son » ; participation à la semaine de workshop « Raconter et mettre en scène dans les espaces immersifs » en partenariat avec le groupe de recherche Spatial Media de l’ENSAD...
 
@@ -17012,7 +16612,6 @@ Enfin, la gestion du patrimoine des films de La Fémis a connu une avancée impo
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 419 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -17046,7 +16645,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p420-t141 pages=420 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17081,7 +16679,6 @@ La CAF s’élève à +128 k€, contre une prévision à hauteur de +74 k€ en
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 421 -->
 
 <!-- tableau id=p421-t154 pages=421 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -17142,7 +16739,6 @@ La CAF s’élève à +128 k€, contre une prévision à hauteur de +74 k€ en
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p422-t127 pages=422 -->
 - **Unité** : (en milliers d'euros)
@@ -17206,7 +16802,6 @@ La CAF s’élève à +128 k€, contre une prévision à hauteur de +74 k€ en
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 423 -->
 
 Réalisation 2024
 
@@ -17237,7 +16832,6 @@ L’action européenne et internationale de l’Inp représente une quarantaine 
 La recherche se décline notamment avec la recherche scientifique dans les formations initiales, les travaux de recherche du laboratoire et le doctorat par le projet en partenariat avec l’Université CY Paris-Cergy (EUR Humanités, création et patrimoine). La diffusion de la recherche est réalisée à travers une riche programmation scientifique et culturelle et des éditions scientifiques.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLRG – RAP – Budget général / Budget annexe -->
 
 Les actions de l’Inp se sont inscrites dans les priorités transversales ministérielles : Éducation artistique et culturelle ; Égalité des chances et diversité (Prépa Talents et Programme Égalité des chances) ; stratégie numérique ; stratégie de responsabilité sociale des organisations.
 
@@ -17280,7 +16874,6 @@ L’année 2025 correspond à la dernière année de mise en œuvre du contrat d
 L’écart pour la subvention d’investissement s’explique par la mise en réserve de précaution pour un montant de 5 k€ en AE=CP.
 
 <!-- p. 425 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 425 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -17326,7 +16919,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p426-t204 pages=426 -->
 - **Titre** : TRESORERIE
@@ -17380,7 +16972,6 @@ Le plan de trésorerie ne laisse pas apparaître de risque sur toute la durée d
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 427 -->
 
 <!-- tableau id=p427-t151 pages=427 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -17440,7 +17031,6 @@ Le plan de trésorerie ne laisse pas apparaître de risque sur toute la durée d
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p428-t203 pages=428 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -17476,7 +17066,6 @@ Les deux sites de l’établissement ont confirmé leur caractère de lieux d’
 L’année 2025 a été marquée par la présentation de trois expositions temporaires à la Cité des sciences et de l’industrie :
 
 <!-- p. 429 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 429 -->
 
 - Grotte Chauvet, l’aventure scientifique, présentée entre le 15 octobre 2024 et le 11 mai 2025 à l’occasion de la célébration des 30 ans de la découverte de la grotte et des dix ans de son inscription sur la liste du patrimoine mondial de l’humanité
 
@@ -17503,7 +17092,6 @@ Le projet d’établissement 2021-2025, approuvé par le conseil d’administrat
 Le contrat d’objectifs et de performance (COP) portant sur la période 2021-2025 et adopté par le conseil d’administration du 16 mars 2022 est structuré en trois axes et évalué annuellement à travers 24 indicateurs de suivi : (1) dans un contexte de sortie de crise sanitaire, reconquérir, diversifier et fidéliser les publics ; (2) accentuer la diversification et le renouvellement de l’offre et des espaces, le développement de l’offre en ligne et le rayonnement de l’établissement ; (3) optimiser le fonctionnement interne dans une logique d’efficacité, de soutenabilité et de durabilité. En 2025, seuls un tiers des indicateurs ont été atteints. En 2026, un nouveau COP sera construit en déclinaison du nouveau du projet d’établissement à venir.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLRG – RAP – Budget général / Budget annexe -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) d’Universcience pour la période 2023-2027 a reçu un avis favorable du ministère de la Culture le 12 septembre 2024 et a été approuvé par le conseil d’administration de l’établissement le 8 juillet 2025. Il présente notamment un diagnostic complet du parc immobilier d’Universcience et de son système d’information (en complément du Référentiel Technique du portail immobilier de l’État - Chorus), et l’articulation entre son projet d’établissement et sa stratégie patrimoniale.
 
@@ -17546,7 +17134,6 @@ L’établissement dispose enfin d’un schéma directeur des systèmes d’info
 - En ce qui concerne le programme 361 « Transmission des savoirs et démocratisation de la culture », l’écart entre les 109,7 M€ votés en LFI 2025 et les 110,4 M€ effectivement attribués à l’opérateur en 2025 s’explique par deux phénomènes conjugués : d’une part, le gel de 5 % des crédits sur la subvention pour charge de service public qui a porté celle-ci de 104 M€ à 101,5 M€ et d’autre part l’augmentation de la subvention pour charge d’investissement passée de 5,8 M€ à 8,8 M€ du fait de la quote-part octroyée à Universcience dans le cadre de l’amendement sur le Patrimoine.
 
 <!-- p. 431 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 431 -->
 
 - Sur le programme 224, Universcience a obtenu 40 k€ au titre du « Soutien à la projection internationale des établissements publics et services à compétence nationale ».
 
@@ -17579,7 +17166,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p432-t141 pages=432 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17624,7 +17210,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 433 -->
 
 <!-- tableau id=p433-t130 pages=433 -->
 - **Unité** : (en milliers d'euros)
@@ -17692,7 +17277,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p434-t238 pages=434 -->
 - **Unité** : (en milliers d'euros)
@@ -17719,7 +17303,6 @@ Les dépenses d’investissement 2025 (26,8 M€) sont très en-deçà des prév
 Au 31 décembre 2025, la trésorerie d’Universcience s’élève à +25,1 M€, un niveau légèrement supérieur au BI (24,9 M€) et en nette augmentation par rapport aux prévisions du BR 2025 (19,2 M€). Néanmoins, la trajectoire de la trésorerie disponible en fin d’exercice au cours des trois dernières années (54,7 M€ fin 2023 ; 25 M€ en 2024 et 10,3 M€ en 2025) place l’établissement dans une situation préoccupante à moyen-terme.
 
 <!-- p. 435 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 435 -->
 
 <!-- tableau id=p435-t151 pages=435 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -17741,7 +17324,6 @@ Au 31 décembre 2025, la trésorerie d’Universcience s’élève à +25,1 M€
 # PROGRAMME 224 : Soutien aux politiques du ministère de la culture
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -17766,7 +17348,6 @@ Il a poursuivi l’effort de formation, aussi bien avec la sensibilisation de so
 Enfin, le ministère est pleinement inscrit dans sa propre transition, 100 % de ses opérateurs participant désormais à la démarche Services Publics Écoresponsables.
 
 <!-- p. 439 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 439 -->
 
 ##### Politique d’égalité et de diversité Détenteur des labels Égalité professionnelle et Diversité, délivrés par l’AFNOR depuis 2017, le ministère de la Culture a mis en œuvre la négociation d’un accord égalité professionnelle au printemps 2025.
 
@@ -17785,7 +17366,6 @@ Les grands programmes initiés depuis 2019 (Patronum, Espaces, Infrastructure de
 En matière immobilière, les opérations de regroupement des services de l’administration centrale sur trois sites (au lieu de sept) ont donné lieu à une première phase majeure de déménagements entre fin 2022 et le printemps 2023 sur les sites des Bons-Enfants et de la rue de Valois. Elles se sont achevées avec la mise en service du Quadrilatère des archives fin 2024 et la cession du site de la rue de Richelieu en 2025. Le ministère a finalisé en 2025 son nouveau schéma pluriannuel de stratégie immobilière ministériel 2024-2028 confortant l’installation de l’administration centrale sur les trois sites rénovés et densifiés. Il poursuit par ailleurs ses réflexions en matière de gestion stratégique des sites de réserves de la Culture dans le cadre de la déclinaison opérationnelle du Schéma directeur immobilier des réserves du ministère de la Culture (SDIRéC).
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLRG – RAP – Budget général / Budget annexe -->
 
 La mission des archives et des biens culturels mobiliers porte un projet de portail de gestion et diffusion d’inventaires d’archives au profit des agents de l’administration centrale. Elle développe le tri et la collecte numérique auprès des services sur deux axes : données d’Office 365 et ressources partagées. Elle engage un chantier de rationalisation dans la gestion des dépôts d’objets d’art (périmètre d’attribution, recherches, restauration).
 
@@ -17806,7 +17386,6 @@ Enfin, le ministère a déployé la protection sociale complémentaire à compte
 ##### INDICATEUR 1.3 : Délais de paiement
 
 <!-- p. 441 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 441 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -17854,7 +17433,6 @@ La loi n° 2023-623 du 19 juillet 2023 visant à renforcer l’accès des femmes
 - % des femmes nommées sur des postes dits d’encadrement supérieur (périmètre DES) qui occupaient déjà ce poste
 
 <!-- p. 442 -->
-<!-- entete-page: 442 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -17894,7 +17472,6 @@ La quasi-intégralité des demandes de subvention peuvent désormais être effec
 En 2024, 84 % des usagers sont satisfaits ou très satisfaits de leur expérience de réalisation d’une démarche en ligne, soit une progression de 8 points par rapport à 2023. Cette progression, associée au nombre de demandes de subvention en ligne en 2025 en augmentation, témoigne d’une amélioration de la qualité de service perceptible, après plusieurs années de travaux dans le cadre du projet de simplification et dématérialisation des démarches. Le résultat 2025 du taux de satisfaction n’est pas encore connu, la cible 2025 reste inchangée. Le résultat de l’enquête de satisfaction usager annuelle sur les démarches effectuées en 2025 sera disponible au cours du premier semestre 2025.
 
 <!-- p. 443 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 443 -->
 
 #### INDICATEUR
 
@@ -17913,7 +17490,6 @@ En 2024, 84 % des usagers sont satisfaits ou très satisfaits de leur expérienc
 Le délai global de paiement sur la commande publique du programme P224 a connu une dégradation en 2025. La transformation du service prescripteur en centre de gestion financière en 2026 devrait améliorer les délais de paiement du ministère.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -17952,7 +17528,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 445 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -18014,7 +17589,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p446-t391 pages=446 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -18050,7 +17624,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 447 -->
 
 <!-- tableau id=p447-t297 pages=447 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -18086,7 +17659,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p448-t136 pages=448 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -18126,7 +17698,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 449 -->
 
 ## Justification au premier euro
 
@@ -18176,7 +17747,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p450-t341 pages=450 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -18205,7 +17775,6 @@ Le délai global de paiement sur la commande publique du programme P224 a connu 
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 451 -->
 
 <!-- tableau id=p451-t127 pages=451 -->
 - **Unité** : (en ETPT)
@@ -18256,7 +17825,6 @@ Les primo-recrutements comprennent notamment les entrées par concours et les co
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p452-t245 pages=452 -->
 - **Unité** : (en ETP)
@@ -18295,7 +17863,6 @@ Le plafond d’emplois ministériel a été fixé à 9 156,81 ETPT en LFI 2025. 
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 453 -->
 
 <!-- tableau id=p453-t151 pages=453 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -18366,7 +17933,6 @@ Le montant des allocations d’aide au retour à l’emploi (ARE) est de 2,29 M�
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur la base d’une exécution 2024 de 538 754 512 €, le socle d’exécution de l’année 2025 s’élevait à 538 370 031 € après prise en compte de l’impact des mesures de transfert (-53 080 €) ainsi que le débasage des dépenses non reconductibles et des rétablissements de crédits de l’année 2024 :
 
@@ -18400,7 +17966,6 @@ Les autres variations des dépenses de personnel (+601 964 €) correspondent pr
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 455 -->
 
 Les coûts d’entrées et de sorties indiqués ci-dessus correspondent aux coûts réalisés lors de l’exercice 2025 dans chacune des catégories d’emplois.
 
@@ -18426,19 +17991,16 @@ Par ailleurs, 3,9 M€ ont été transférés par décrets de virement aux étab
 Ainsi, l’ensemble des crédits catégoriels consommés sur le titre 2 et transférés au titre 3 s’élève à 9,2 M€ pour une enveloppe de 15 M€ hors CAS pensions. La sous exécution (-5,8 M€) de l’enveloppe catégorielle s’explique par le report de la mise en œuvre de la réforme du cadre de gestion des contractuels (hors enseignants).
 
 <!-- p. 456 -->
-<!-- entete-page: 456 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 Les dépenses hors titre 2 de l’action sociale sont détaillées dans la justification au premier euro du programme 224 hors titre 2.
 
 <!-- p. 457 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 457 -->
 
 ### Dépenses pluriannuelles
 
 <!-- p. 458 -->
-<!-- entete-page: 458 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p458-t171 pages=458 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -18472,7 +18034,6 @@ Les dépenses hors titre 2 de l’action sociale sont détaillées dans la justi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 459 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 459 -->
 
 ### Justification par action
 
@@ -18500,7 +18061,6 @@ Ces dernières années, dans un contexte de multiplication des crises internatio
 ##### Coopération des acteurs culturels français en Europe et dans le monde : 3,9 M€
 
 <!-- p. 460 -->
-<!-- entete-page: 460 PLRG – RAP – Budget général / Budget annexe -->
 
 Le ministère de la Culture accompagne les acteurs culturels français dans leur projection à l’international, que ce soit à travers de l’ingénierie culturelle (0,89 M€) ou le soutien à la diffusion et l’exportation des secteurs culturels et créatifs (0,57 M€).
 
@@ -18527,7 +18087,6 @@ Le ministère de la Culture, en étroite collaboration avec le ministère de l�
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 461 -->
 
 <!-- tableau id=p461-t157 pages=461 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -18563,7 +18122,6 @@ Cette action regroupe donc l’ensemble des moyens financiers consacrés aux fon
 Affaires générales : Ces crédits sont destinés aux dépenses de logistique telles que les marchés accueil et surveillance des locaux, les moyens mobiles (l’exploitation du parc automobile d’administration centrale), l’entretien et l’exploitation des bâtiments (énergie et fluides, travaux d’entretien courant), l’ensemble des moyens de logistique (déménagements, fournitures de bureau, consommables pour système d’impression, reprographie, affranchissement courrier…). S’ajoutent à cela les frais de représentation, de déplacement et de mission pour l’ensemble des directions générales et du secrétariat général du ministère.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, les dépenses relatives à la documentation pour 1 M€ permettent notamment de porter une stratégie de mutualisation entre l’administration centrale, les DRAC et les SCN de certains coûts relatifs à la revue de presse, aux veilles informationnelles, aux abonnements numériques par reconnaissance de l’adresse IP, ou à l’accès au portail des normes AFNOR. Ces crédits permettent de financer également les dépenses relatives aux affaires juridiques : frais de justice, frais d’honoraires des avocats et des experts, règlements à l’amiable de litiges dans lesquels la responsabilité civile de l’État est engagée. Par ailleurs, ces crédits financent les dépenses de sténotypie et d’études d’usage nécessaires au fonctionnement de la commission copie privée prévue à l’article L. 311-5 du code de la propriété intellectuelle.
 
@@ -18582,7 +18140,6 @@ Dans le cadre de la mise en place de la protection sociale complémentaire (PSC)
 Un guide de l’action sociale a été élaboré sous le pilotage du bureau de l’action sociale. Il a été diffusé à l’ensemble des services des ressources humaines du ministère et mis à disposition des agents fin 2025.
 
 <!-- p. 463 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 463 -->
 
 Le budget de l’action sociale inclut également les subventions versées aux associations de personnel du ministère et des prestations financières à l’adresse des agents.
 
@@ -18607,7 +18164,6 @@ Désormais opérationnelles, la valorisation et l’exploitation des données cu
 Ces crédits sont principalement engagés pour l’organisation et la coordination de manifestations nationales récurrentes, telles que la « Fête de la musique », les « Journées européennes du patrimoine », « la Nuit européenne des musées », les « Rendez-vous aux jardins », ou les « Journées nationales de l’Architecture ».
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLRG – RAP – Budget général / Budget annexe -->
 
 Ils permettent également d’organiser des opérations de communication liées à l’agenda du Ministre (assises, conférences de presse, rencontres, etc.), mais aussi de prendre en charge des opérations de communication des services du Ministère. Ces crédits assurent en outre la promotion des actions du Ministère dans le cadre de salons thématiques.
 
@@ -18622,7 +18178,6 @@ Il convient de noter que 0,19 M€ en AE et 0,32 M€ en CP sont exécutés hors
 Ces crédits correspondent aux dépenses de fonctionnement courant des services déconcentrés non pris en compte sur le périmètre du programme 354 « Administration territoriale de l’État » telles que les crédits formations métiers et les crédits liés aux spécificités des DRAC et DAC (documentation, communication et études propres aux métiers de la Culture, etc.).
 
 <!-- p. 465 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 465 -->
 
 Par ailleurs, 1,8 M€ ont été déconcentrés au titre du programme national de numérisation et de valorisation des contenus (PNV).
 
@@ -18665,10 +18220,8 @@ Le plan de rénovation des logements de fonction : 1 M€ dont 716 k€ de subve
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 467 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -18787,7 +18340,6 @@ Le plan de rénovation des logements de fonction : 1 M€ dont 716 k€ de subve
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 469 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -18809,7 +18361,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p470-t168 pages=470 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -18821,7 +18372,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 471 -->
 
 ## Opérateurs
 
@@ -18840,7 +18390,6 @@ En ce qui concerne les paiements, à hauteur de 140 M€, l’OPPIC constate une
 L’OPPIC, locataire depuis sa création, a lancé, après sa validation en CNIP en juillet 2021, l’opération de construction de son futur siège, avenue du Maine. La déconstruction et le curage des bâtiments existants ainsi que le ravalement de la façade de l’hôtel de la Duchesse se sont achevés au printemps 2024. Par ailleurs, après un appel d’offres infructueux, les marchés de travaux ont finalement pu être engagés au dernier trimestre 2024. Fin 2025, le socle est en place, le hors d’eau est achevé et la connexion entre la construction neuve et le bâtiment existant réhabilité (dénommé l’hôtel de la Duchesse) est accomplie. En outre, l’ensemble des façades à ossature bois et des menuiseries extérieures du bâtiment neuf sont montées, tandis que le déploiement des réseaux d’électricité et de chauffage ventilation climatisation (CVC) a commencé au sein des bâtiments. L’année 2025 a également vue l’attribution du 1 % artistique au groupement d’artistes Célia Gondol & Éléonore Givry dont l’œuvre se compose de deux anneaux suspendus en inox poli. Budgétairement, l’établissement a engagé et décaissé respectivement 14,8 M€ et 7,5 M€, soulte comprise.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -18887,7 +18436,6 @@ L’écart de -191 k€ entre le montant des crédits votés en LFI 2025 (12 537
 - le versement complémentaire afin de financer la mise en œuvre du volet « santé » de la protection sociale complémentaire au 1er octobre 2025 (+13 932 €).
 
 <!-- p. 473 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 473 -->
 
 L’établissement a par ailleurs perçu un transfert complémentaire à hauteur de 45 k€ du fonds d’accompagnement à la transformation numérique et à la cybersécurité des établissements du ministère de la Culture (FTNC) pour le financement d’un projet développé par l’établissement.
 
@@ -18936,7 +18484,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 PLRG – RAP – Budget général / Budget annexe -->
 
 Le compte financier traduit une insuffisance d’autofinancement de 417 k€ (contre une prévision à 950 k€ en budget initial).
 
@@ -18990,7 +18537,6 @@ Le compte financier traduit une insuffisance d’autofinancement de 417 k€ (co
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 475 -->
 
 <!-- tableau id=p475-t151 pages=475 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -19052,7 +18598,6 @@ Le compte financier traduit une insuffisance d’autofinancement de 417 k€ (co
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 PLRG – RAP – Budget général / Budget annexe -->
 
 - une légère sous consommation sur la prévision d’exécution des crédits de personnel lié notamment à un décalage calendaire des recrutements envisagés, à la variation à la baisse des emplois faisant l’objet d’autorisations d’emplois temporaires et à de moindres dépenses liées aux indemnités de fin de contrats notamment (-456 k€ en AE=CP) ;
 

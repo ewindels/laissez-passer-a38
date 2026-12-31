@@ -970,7 +970,6 @@ limites de l’inventaire est le fait de sortir tout projet qui débute. Ainsi, 
 38
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe - Fiche projet d’investissement -->
 
 Revue des projets d'investissements publics à l'étude
 

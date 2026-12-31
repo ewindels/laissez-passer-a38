@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -97,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Sport, jeunesse et vie associative
 
@@ -113,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sport, jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -126,7 +123,6 @@ La mission « Sport, jeunesse et vie associative » a pour objet la mise en œuv
 Le sport de haut niveau a continué d’occuper une place importante, l’année 2013 étant marquée par d’excellents résultats de la France lors des manifestations intercontinentales de référence. Ainsi, le rang sportif de la France, estimé à partir du résultat des médaillés sur les disciplines reconnues de haut niveau, s’établit à la 3e place en 2013 contre une 5e place en 2012. Cette position de la France est le résultat d’un effort entrepris depuis plusieurs années, décliné par l’importance du soutien financier accordé en faveur du haut niveau dans les fédérations sportives, en particulier les fédérations olympiques, mais également à travers la contribution du réseau des établissements (Institut national du sport, de l’expertise et de la performance – INSEP –, Institut français du cheval et de l’équitation – IFCE –, Ecole nationale des sports de montagne – ENSM –, Ecole nationale de voile et des sports nautiques – ENVSN – ou Centres de ressources, d’expertise et de performance sportives – CREPS –). S’agissant du sport pour le plus grand nombre, le plan de redressement du Centre national pour le développement du sport (CNDS) a été poursuivi en 2013. L’effort entrepris a porté sur les objectifs et les critères de répartition des subventions de l’établissement pour la part territoriale. Le CNDS s’est vu confier le soin de favoriser le sport-santé et de développer davantage l’emploi sportif. De même, les efforts du CNDS en faveur des différents publics prioritaires ont permis d’aboutir à de bons résultats en 2013 pour ce qui concerne l’accès au sport des publics défavorisés ou des personnes handicapées. En matière financière, il convient de souligner que la compatibilité, par rapport aux traités européens, des aides versées par la France aux stades de l’Euro 2016 a été reconnue par la commission européenne. Enfin, une sécurisation juridique et budgétaire du contrat de concession du Stade de France a pu être obtenue du fait de la renégociation de celui-ci par la signature d’un avenant avec le consortium, permettant notamment de suspendre le versement par l’Etat de l’indemnité pour absence de club résident jusqu’à la fin de la saison sportive 2016/2017 et tant que les fédérations sportives utilisatrices auront une convention avec le Stade.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Sport, jeunesse et vie associative 9 -->
 
 ### Programme « Jeunesse et vie associative »
 
@@ -137,7 +133,6 @@ Le programme 163 ne regroupe qu’une partie des crédits alloués à la politiq
 Tout d’abord a été mis en place, le 5 juillet 2013, le Conseil national du sport (CNS), véritable instance de coordination et de concertation entre tous les acteurs du sport, que ce soit l’Etat, les collectivités locales, le mouvement sportif, des partenaires associés, ou des autorités administratives indépendantes. Instance représentative formée de 60 membres rassemblés en 5 collèges, le CNS sera systématiquement consulté, tant sur les principaux projets de textes législatifs ou réglementaires relatifs au champ des activités sportives, que sur l’évaluation des politiques publiques du sport. Il sera notamment le creuset de l’élaboration de la future loi de modernisation du sport. La Modernisation de l’Action Publique (MAP) s’est poursuivie durant l’année 2013, sous différents angles : suppression de certaines commissions administratives ; développement des télé-procédures ; allègement des tâches des services dans le cadre du programme ministériel de modernisation et de simplification, notamment par la suppression de l’obligation de déclaration préalable des établissements d’activités physiques.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sport, jeunesse et vie associative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2013 -->
 
 L’évaluation des politiques publiques a été développée dans le domaine du sport : au niveau du sport professionnel, afin notamment de sécuriser le déroulement des événements sportifs et de renforcer le contrôle de l’activité économique des clubs ; au niveau de la formation et de la certification, en vue de simplifier les procédures, mieux articuler les filières et conforter l’employabilité.
 
@@ -183,7 +178,6 @@ Sur le secteur jeunesse et dans le cadre de la modernisation de l’action publi
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Sport, jeunesse et vie associative 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -207,7 +201,6 @@ Sur le secteur jeunesse et dans le cadre de la modernisation de l’action publi
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sport, jeunesse et vie associative Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -235,7 +228,6 @@ Sur le secteur jeunesse et dans le cadre de la modernisation de l’action publi
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 RÉCAPITULATION DES CRÉDITS Mission Sport, jeunesse et vie associative 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -272,7 +264,6 @@ Sur le secteur jeunesse et dans le cadre de la modernisation de l’action publi
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 219 -->
 
 # Sport
 
@@ -294,7 +285,6 @@ Sur le secteur jeunesse et dans le cadre de la modernisation de l’action publi
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -311,7 +301,6 @@ Le programme « Sport » poursuit l’objectif de promouvoir, dans un cadre séc
 L’année 2013 est marquée par de bons résultats de la France lors des manifestations intercontinentales de référence. Ainsi, le rang sportif de la France, estimé à partir du résultat des médaillés sur les disciplines reconnues de haut niveau, s’établit au 3e rang mondial au-delà de l’objectif affiché (5). Par ailleurs, dans le prolongement du bilan des jeux olympiques et paralympiques effectué à la fin de l’année 2012, la stratégie du sport du haut niveau a été adaptée.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 219 Sport 17 -->
 
 Au niveau des sportifs de haut niveau tout d’abord. Une attention plus particulière est accordée à un nombre limité de sportifs de haut niveau afin de repositionner l’accompagnement par l'Etat vers la haute performance. Au niveau de ses structures ensuite. Le rôle de l’INSEP a été conforté : il pilote désormais le réseau du sport du haut niveau et dispose d’une mission d’optimisation de la performance des fédérations dont l’objectif est de suivre la mise en œuvre de la stratégie du haut niveau de chaque fédération. Les parcours de l’excellence sportive, qui organisent la stratégie du haut niveau pour toutes les disciplines sportives reconnues de haut niveau, ont été redéfinis pour la nouvelle olympiade, pour l’essentiel, avant la fin de l’année 2013. On observe par ailleurs que la part des sportifs de haut niveau accueillis dans le réseau des établissements diminue en 2013 par rapport à 2012 malgré une hausse en valeur absolue du nombre de sportifs de haut niveau accueillis. Cela répond à la demande exprimée par les fédérations sportives de diversifier les structures accueillant des sportifs de haut niveau. Compte tenu du processus de renouvellement de leurs instances dirigeantes, il a été décidé d’établir avec les fédérations sportives, au tout début de l’année 2013, une convention d’objectifs pour la seule année 2013. L’évolution des subventions et des emplois alloués aux fédérations n’a pas été uniforme et s’est appuyée sur un bilan partagé de l’olympiade par fédération et par discipline, sur l’atteinte des objectifs fixés dans la convention 2008-2012 et sur la prise en compte des priorités ministérielles. Des conventions pluriannuelles sont prévues pour la période 2014-2017 avec les instances fédérales nouvellement élues. Le nombre de fédérations sportives présentant une situation financière fragile ou dégradée est en légère baisse. Quatre fédérations unisport dépendent en 2013 à plus de 50 % de leurs ressources des subventions ministérielles, ce résultat étant identique à celui constaté l’année précédente. Une nouvelle organisation de la diplomatie sportive, avec la création du Comité Français du Sport International (CFSI), placé auprès du CNOSF, doit assurer la cohérence globale et la conduite de la stratégie française en matière de relations internationales sportives. Ses actions visent à faire de la France « une terre d’accueil de premier plan pour les plus grands événements sportifs internationaux » et nourriront son ambition olympique et paralympique.
 
@@ -324,7 +313,6 @@ En matière de lutte contre le dopage, le volume du programme annuel des contrô
 Les directions régionales et les agences régionales de santé (ARS) ont mis en place, en 2013, un plan « sport santé bien-être » décliné au niveau régional. Son objectif est d’accroître le recours aux activités physiques et sportives (APS) comme thérapeutique non médicamenteuse et de développer la recommandation des activités physiques et sportives par les médecins et les autres professionnels de santé, dans un but de préservation du capital santé. Au plan financier, des moyens spécifiques ont été mobilisés en 2013 au sein de la part territoriale du CNDS et du budget des ARS.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sport Programme n° 219 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ### Cinquième orientation : simplifier le système de formation aux métiers du sport
 
@@ -359,7 +347,6 @@ OBJECTIF 3 Apporter une attention particulière à une répartition équilibrée
 ### INDICATEUR 3.2 Proportion des subventions d’équipement du CNDS attribuées aux départements "sous-équipés"
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 219 Sport 19 -->
 
 <!-- tableau id=p019-t123 pages=19 -->
 |  |  |
@@ -378,7 +365,6 @@ OBJECTIF 3 Apporter une attention particulière à une répartition équilibrée
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -425,7 +411,6 @@ Le géocodage des ZUS suit depuis 2012 une nouvelle procédure, impliquant une d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 21 -->
 
 Commentaires techniques
 
@@ -475,7 +460,6 @@ Les crédits mobilisés pour les différents publics prioritaires en 2013 ont é
 Concernant l’indicateur 1.1, à la date du 12 mars 2014, sur la base de 98 fédérations sur 115 qui ont répondu au recensement (ce qui représente 15,5 millions de licences et autres titres de participation), le nombre de licences et autres titres de participation (ATP) y compris COM est estimé à 18,1 millions en 2013. Le taux de licences des jeunes de moins de 20 ans (19 ans et moins) au regard de la population totale de la même classe d’âge est estimé en 2013 à 49,2 % (7,9 millions de licences distribuées à des jeunes de 19 ans et moins / 16,2 millions de jeunes de 19 ans et moins). Le taux de licences féminines est estimé en 2013 à 19,9 % (6,7 millions de licences féminines et ATP hors COM / 33,8 millions de femmes hors COM). En comparaison, le taux de licences national est estimé à 27,6 % (18,1 millions de licences et ATP hors COM / 65,6 millions de personnes). Le taux de licences en zones urbaines sensibles (ZUS) hors COM est estimé en 2013 à 12,4 % de la population résidant en ZUS. Il s’agit de la reprise du taux indiqué pour 2012 dans le RAP 2012. Les données nécessaires au calcul du taux de licences en ZUS ne sont pas encore disponibles au 24 mars 2014.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 A partir des taux de licences des différents types de publics, on calcule des écarts de pratique sous forme d’indice en comparant le taux de licences au plan national et le taux de licences d’une catégorie particulière : jeunes de moins 20 ans, femmes, habitants des ZUS :
 
@@ -507,7 +491,6 @@ pour des actions en faveur des personnes en situation de handicap (Données Oras
 Il est également constaté en 2013 une légère hausse des moyens affectés au niveau territorial en faveur des pratiques féminines et de l’accès des femmes aux responsabilités, de 6,6 M€ à 6,8 M€ entre 2012 et 2013 (+3 %). Le taux est inférieur à la valeur cible fixée dans la prévision du PAP 2013 (pour des actions ciblées, et non au titre du développement général de la pratique) mais stable par rapport à la réalisation 2012, soit 5,2 % des crédits affectés.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 23 -->
 
 S’agissant des publics socialement défavorisés (ZUS et DSR), il est constaté une légère hausse de la mobilisation des moyens affectés au niveau territorial : 35,3 M€ en 2012 et 35,9 M€ en 2013. Cela représente 25,3 % de la part territoriale en 2012 contre 27,6 % en 2013, soit une hausse de plus de 2 points. S’agissant enfin des publics jeunes scolarisés, il est constaté, en 2013, une baisse dans la mobilisation des moyens affectés au niveau territorial : 30,7 % de la part territoriale (contre 34 % en 2012), soit près de 40 M€ (contre 47,35 M€ en 2012). Cela s'explique en grande partie par la suppression de l'enveloppe spécifique relative au dispositif d'accompagnement éducatif, intégrée, à compter de 2013, directement au sein de la part territoriale, elle-même en diminution de 6,5 %. Les crédits alloués à ce dispositif en 2013 par les délégués territoriaux s’élèvent à 7,4 M€ (contre 13 M€ en 2012). OBJECTIF n° 2 : Promouvoir la rigueur financière et l’efficacité des fédérations sportives
 
@@ -539,7 +522,6 @@ Mode de calcul : La rigueur financière des fédérations sportives unisport et 
 - pour les fédérations multisports : 24 en 2011 et 2012 ; Les données financières des fédérations agréées bénéficiant d’un soutien financier du ministère des sports sont communiquées au ministère dans les 6 mois suivant la clôture de leur exercice comptable. Les données de synthèse ne sont pas disponibles avant la fin du mois de septembre n+1. Les données présentées en réalisation d’une année n sont élaborées à partir des comptes financiers de l’année n-1. Le nombre de fédérations sportives présentant une situation financière fragile ne peut baisser dans de fortes proportions sur la période. L’amélioration de l’indicateur passe avant tout par la baisse du nombre de fédérations présentant une situation dégradée. La situation financière des fédérations s’améliorant habituellement selon un processus continu, elles passent d’une situation dégradée à une situation fragile avant de se trouver dans une situation financière satisfaisante. La réalisation 2012 du nombre de fédérations sportives multisports présentant une situation financière fragile a été revue : la nouvelle valeur s’établit à 1 au lieu de 2 indiqué précédemment.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### INDICATEUR 2.2 : Taux d’autofinancement des fédérations sportives
 
@@ -565,7 +547,6 @@ Les données financières des fédérations unisport agréées bénéficiant d�
 Le rapport 2013 établi sur la base des comptes financiers 2012 des fédérations sportives, met en évidence, dans le champ unisport, un maintien à 14 du nombre global de fédérations en situation financière fragile ou dégradée  par rapport à l’année précédente. La décomposition du réalisé 2013 est la suivante : - 8 fédérations en situation financière qualifiée de « fragile » : Cyclisme, Danse, Echecs, Escrime, Montagne et escalade, Squash, Taekwondo, Wushu ; - 6 fédérations en situation financière qualifiée de « dégradée » : Baseball, Char à voile, Football américain, Hockey, Pelote basque, Ski nautique. Pour le champ multisports, aucune fédération ne se trouve, en réalisation 2013, en situation fragile ou dégradée. L’UNSS, considérée comme fragile en 2012, a connu une amélioration de sa situation financière. S’agissant des fédérations unisport dépendant à plus de 50 % de leurs ressources des subventions du ministère chargé des sports, leur nombre s’élève à quatre en 2013 (Aviron, Escrime, Lutte et Pentathlon) comme en 2012 (Aviron, Lutte, Pentathlon et Ski nautique). Il est par ailleurs noté une diminution sensible de sept unités du nombre de fédérations sportives unisport présentant une subvention du ministère supérieure à 10 % de leurs ressources : 51 contre 58. Enfin, il convient de souligner qu’il est constaté une baisse régulière depuis 2008 du nombre de fédérations sportives unisport enregistrant un résultat net déficitaire : 43 fédérations unisport  en 2008, 37 en 2009, 27 en 2010, 23 en 2011 et 21 en 2012.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 25 -->
 
 ### OBJECTIF n° 3 : Apporter une attention particulière à une répartition équilibrée des équipements sportifs sur le territoire national, et promouvoir la réalisation d’équipements structurants.
 
@@ -610,7 +591,6 @@ Cet indicateur ne pourra évoluer que très lentement. En effet, le manque de te
 [^1]: 1 NB : cet indicateur est égal au nombre total de m² de bassin divisé par 250 m². Ce résultat donne un nombre moyen de bassins (de 250 m²) qui est ensuite rapporté à la population pour calculer un taux d’équipement pour 10 000 habitants
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Par ailleurs, cet indicateur permet de rapporter le nombre d’équipements sportifs à la population et de situer les départements les uns par rapport aux autres, mais pour une analyse plus complète de l’homogénéité de l’accès aux équipements sportifs sur l’ensemble du territoire national, ou à l’échelle d’une région, les contraintes d’accès, la demande sociale et les caractéristiques socio-économiques de la population des territoires sont à prendre en compte, de même que les spécificités locales en matière de pratiques sportives, de qualité et d’exploitation des équipements. Une analyse au niveau régional, dans le cadre des futurs schémas de développement du sport en région, devrait permettre de mieux cerner les freins à la pratique et à l’inégalité d’accès à la pratique, et notamment ceux liés aux équipements sportifs. Le RES servira alors de base de diagnostic quantitatif dont les éléments devront être mis en perspective avec d’autres informations (besoins identifiés par le mouvement sportif, corrélation entre projet d’équipements et dynamisme associatif…).
 
@@ -645,7 +625,6 @@ S’agissant de l’indicateur 3.1 relatif au nombre de départements « sous-é
 Le ratio moyen du nombre d’équipements sportifs pour 10.000 habitants s’établit à 18,99 en 2013 (à la date du 6 janvier 2014, hors Mayotte), contre 19,14 en 2012 et 19,03 en 2011, et l’écart-type est de 5,89. La distribution du nombre de départements par ratio d’équipements pour 10.000 habitants (hors Mayotte) s’établit ainsi : - 15 % des départements ont un ratio compris entre 6 et 16 équipements pour 10.000 habitants, - 75 % des départements ont un ratio compris entre 16 et 28 équipements pour 10.000 habitants, - 10 % des départements ont un ratio compris entre 28 et 38 équipements pour 10.000 habitants, Pour chacune des familles considérées dans l’indicateur, ce ratio moyen s’élève à : - 6,35 pour les courts de tennis (contre 6,42 en 2012) ; - 2,23 pour les salles ou terrains spécialisés (identique à 2012) ; - 2,71 pour les gymnases (contre 2,69 en 2012) ; - 6,74 pour les terrains de grands jeux (contre 6,83 en 2012) ; - 0,97 pour les piscines (contre 0,97 en 2012). Le nombre de départements sous équipés (ratio inférieur à 80 % du ratio national) est de 14 pour les courts de tennis, de 18 pour les salles ou terrains spécialisés et les terrains de grands jeux, de 21 pour les gymnases et de 29 pour les piscines. La famille dont les coûts d’investissement et de fonctionnement sont les plus élevés (les piscines) correspond également à la famille dont le nombre de départements sous dotés est le plus important (et inversement, avec les courts de tennis).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 27 -->
 
 Si l’indicateur basé sur l’agrégation du nombre d’équipements du panel reste stable, les variations intervenues pour chacune des catégories d’équipements font apparaître une baisse du nombre de départements sous-équipés par rapport à la moyenne nationale pour les piscines et courts de tennis (moins 1 département), les salles et terrains spécialisés (moins 2) et une constance pour les terrains de grands jeux. S’agissant de la proportion des subventions d’équipement du CNDS octroyées aux départements « sous-équipés » (indicateur 3.2), le montant des engagements au titre des subventions d’équipements en 2013 pour les départements « sous-équipés » s’est élevé à 22,1 M€ pour un montant total des engagements au titre des subventions d’équipements de 67,8 M€ (hors moyens dévolus à la modernisation des stades de l’Euro 2016 de football), soit une proportion de 32,6 %. Cette politique de subventions attribuées aux départements sous-équipés s’inscrit dans la continuité. Depuis 2008, il a été demandé au CNDS de s’inscrire dans les actions en faveur de la politique de la ville (Plan d’actions triennal intitulé « Espoir banlieues : une dynamique pour la France ») accompagné d’objectifs chiffrés en matière de financement d’équipements sportifs. Cette politique s’est poursuivie et même accentuée avec la signature de convention CNDS/Secrétariat général pour la ville en 2011 (Programme de rattrapage en Seine-St-Denis de 8 M€). Des contrats de projets Etat/région 2007/2013 sont enfin également venus soutenir l’évolution de cet indicateur (CPER Martinique, CPER Nord-Pas-de-Calais, Ile-de-France et Mayotte). OBJECTIF n° 4 : Conforter le rang de la France parmi les grandes nations sportives.
 
@@ -681,7 +660,6 @@ Sous-indicateur 4.1.2 : Le sous-indicateur 4.1.2 n’est plus calculé en réfé
 [^2]: 2 - La « short list » du comité international olympique (CIO) : Il s’agit des disciplines non olympiques retenues par le CIO qui pourraient être au programme des prochains jeux (7 sports). Cette reconnaissance du CIO assure du caractère universel et de l’importance de la discipline au niveau mondial.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 3 - Les disciplines ne figurant pas aux points 1 et 2 mais bénéficiant d’une reconnaissance haut-niveau par le ministère chargé des sports (24 sports). Il s’agit d’inclure dans l’indicateur les disciplines bénéficiant d’un soutien de l’Etat.
 
@@ -727,7 +705,6 @@ Rang sportif de la France apprécié aux Jeux Olympiques d’été et d’hiver 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 29 -->
 
 Suite aux résultats des JO de Londres, on enregistre un recul d’une place de la France par rapport à 2010 et 2011.
 
@@ -757,7 +734,6 @@ Concernant l’effort accompli par la France, il peut être mesuré, non seuleme
 Au regard des critères économiques et démographiques, notre pays occupe une place supérieure à son objectif dans le classement des nations sportives. Globalement, la très bonne tenue des résultats de la France s’explique par la présence de médaillés français dans de nombreuses disciplines. Ainsi, notre pays se situe à 40 reprises parmi les 10 meilleures nations mondiales en 2013 dans les 62 sports du panel.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Il convient de noter qu’en année post olympique, la concurrence internationale sur les disciplines olympiques est moins dense. En effet, de nombreuses nations, souvent pour des raisons budgétaires ou de renouvellement d’équipe, font le choix de réduire les délégations.
 
@@ -782,7 +758,6 @@ Pour information, les établissements ont développé, pendant la même période
 En conclusion, les établissements ont renforcé leur positionnement dans le champ du sport de haut niveau en accueillant et en accompagnant plus de sportifs de haut niveau dans leur double projet sportif et de formation. Cet essor ne s’est pas concrétisé par une augmentation du taux de sportifs de haut niveau dans leurs effectifs (indicateur 4.2) car, sur la même période, les établissements ont également répondu favorablement à la demande exprimée par les fédérations sportives d’accueillir plus de sportifs Espoirs, relèves des équipes de France à moyen terme. Cette augmentation de sportifs permanents a permis d’optimiser les capacités d’accueil des établissements (hébergement et installations sportives) et donc de développer leurs ressources propres dans un contexte de réduction des dépenses publiques.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 31 -->
 
 ### OBJECTIF n° 5 : Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
@@ -822,7 +797,6 @@ Mode de calcul : L’AFLD exerce ses responsabilités dans six domaines complém
 Le présent indicateur analyse le coût moyen global des deux premiers domaines de compétence de l’AFLD : l’organisation des contrôles antidopage d’une part, les analyses des prélèvements d’autre part. Les données chiffrées utilisées ici comptabilisent des prélèvements et non des « contrôles » au sens strict (une même opération de contrôle, générée par un ordre de mission adressé à une personne agréée, pouvant donner lieu à plusieurs prélèvements auprès d’un ou plusieurs athlètes). Par ailleurs, compte tenu de leur très faible impact en termes de volumes, par rapport au nombre global des prélèvements, ne sont pas insérés dans le  « nombre total des contrôles » (le nombre total de prélèvements) ceux relatifs au dépistage de l’alcool et aux phanères. Enfin, il n’est pas tenu compte des prélèvements ou analyses pour le compte de tiers, ceux-ci n’étant pas placés sous la maîtrise d’ouvrage de l’AFLD et donnant lieu par ailleurs à facturation auprès du donneur d’ordres.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Coût moyen global des contrôles et analyses antidopage (5.2.1) :
 
@@ -888,7 +862,6 @@ Coût moyen global des contrôles et des analyses antidopage hors compétition (
 [^1]: 1 047 621 € / 3 198 = 328 €
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 33 -->
 
 ### INDICATEUR 5.3 : Nombre de contrôles hors compétition / nombre total de contrôles
 
@@ -917,7 +890,6 @@ Le taux de sportifs de haut niveau ayant bénéficié d’un suivi médical comp
 Il est à noter en 2013, l’adéquation entre l’enquête annuelle, d’une part, et la consolidation des données recueillies au cours de la campagne de conventions d’objectifs 2014, d’autre part, notamment car cette dernière a commencé début novembre 2013 pour se terminer début mars. La donnée 2013 est donc très proche du résultat final (il manque uniquement le renseignement de l’indicateur d’une seule fédération qui représente en termes d’effectifs 1,9 % des sportifs de haut niveau – SHN – et 1,7 % des espoirs). La progression de l’indicateur bute toujours sur le manque de structuration de certaines fédérations sportives dans la prise en compte de cette obligation de suivi médical complet. Par ailleurs, les centres médicaux ne sont pas toujours en mesure de réaliser la totalité des examens prévus en une seule fois (ce qui oblige les sportifs de haut niveau à de multiples déplacements compte tenu des 6 à 11 examens prévus par la réglementation) et ne transmettent pas forcément systématiquement les factures et les résultats des examens aux fédérations sportives dans les délais impartis. Néanmoins, l’infime progression de l’indicateur relatif aux SHN (contrairement aux espoirs) pourrait s’expliquer par les moyens coercitifs mis en place par certaines fédérations à l’encontre des sportifs refusant de se soumettre au suivi médical réglementaire (suspension des aides personnalisées, non sélection en équipe de France, suspension administrative de compétition…). Le ministère compte encourager toutes les fédérations à imposer cette règle pour tous leurs sportifs concernés. La baisse de l’indicateur observée chez les espoirs en 2013 peut s’expliquer par l’importance des effectifs de cette population (supérieure de 15 % à celle des SHN) et la présence dans l’effectif de nombreux mineurs mais également par un manque d’implication de certains sportifs (turnover naturel annuel aux alentours de 50 %) et probablement l’absence de moyens coercitifs adaptés comme c’est le cas pour les SHN.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Concernant l’indicateur 5.2 « Coût moyen global des contrôles et des analyses antidopage », il est constaté une baisse du coût moyen des contrôles antidopage liée aux efforts de rationalisation de ces contrôles (informatisation de la procédure, association de plusieurs sportifs ou / et de plusieurs sportifs dans le cadre d’un même contrôle).  En revanche, la hausse du coût des analyses en compétition s’explique par la conjonction de deux facteurs : le premier tient à la baisse du nombre d’analyses en compétition, le deuxième est l’importance des frais fixes servant de numérateur au calcul. Ces dépenses fixes sont affectées en comptabilité analytique d’un coefficient de pondération qui tend à augmenter plus que proportionnellement le coût en cas de baisse du nombre d’analyses et, à l’inverse, à le diminuer en cas de hausse du nombre d’analyses hors compétition.
 
@@ -950,7 +922,6 @@ Les services déconcentrés interrogent les titulaires d’un des diplômes dél
 Près de 7 000 diplômes de niveau IV du champ sport (BEES 1er degré + BPJEPS « sport ») ont été délivrés pendant la période de référence (hors régions non répondantes). A la date du 12 mars 2014, plus de 6 100 diplômés ont été interrogés et près de 3 200 ont répondu, soit un taux de réponse de 52 % qui augmente par rapport au RAP de l’année précédente de 7 points.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 35 -->
 
 ### INDICATEUR 6.2 : Part des formations assurées dans le réseau des établissements correspondant aux secteurs cibles « coeur de métier »
 
@@ -1005,7 +976,6 @@ Les données utilisées pour renseigner cet indicateur sont issues d’une enqu�
 L’objectif est de réduire sensiblement la proportion d’anciens sportif(ve)s de haut niveau en situation de recherche d’emploi deux ans après leur dernière inscription sur la liste des sportifs de haut niveau, ce qui peut être considéré pour une partie d’entre eux comme un échec au regard de la notion de double projet. Il convient cependant de nuancer les résultats bruts, d’une part parce que de nombreux sportifs sont engagés dans des cursus universitaires ou des formations professionnelles longues et d’autre part du fait de l’étalement des parcours de formation pour maintenir des volumes d’entrainement compatibles avec les exigences de la concurrence internationale.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sport Programme n° 219 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Le nombre de situations inconnues ou non renseignées est passé de 174 en 2011 (22,2 %), à 231 en 2012 (31,1%) et à 36 en 2013 (7%). Malgré les difficultés des fédérations à avoir connaissance de l’ensemble des situations individuelles des sportifs concernés par cette enquête, la nette diminution constatée en 2013 du nombre de situations inconnues ou non renseignées démontre l’implication croissante des fédérations dans le suivi socio professionnel des sportifs de haut-niveau.
 
@@ -1037,12 +1007,10 @@ L’indicateur 6.2 relatif à la part des formations assurées dans le réseau d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 219 Sport 37 -->
 
 Dans ses grandes lignes, la lecture de la répartition de l’indicateur 6.2 montre un prolongement en 2013 des éléments déjà observés en 2012 : une augmentation régulière des « nouveaux diplômes » en lien avec la rénovation des diplômes et un tassement des formations en prédominance du SPF. Le taux d‘insertion professionnelle des sportifs de haut niveau (indicateur 6.3) s’élève à 77 % en 2013 soit une baisse de 8 points par rapport à 2012 mais seulement de 2 points par rapport à 2011. Malgré cette baisse, le taux de sportifs de haut niveau en situation d’emploi reste élevé et semble ainsi démontrer l’efficacité de la politique et des dispositifs mis en place par le ministère des sports en faveur du « double projet » des sportifs de haut niveau. Ce résultat est toutefois à nuancer eu égard au nombre de situations non renseignées. La part du nombre de sportifs en situation de formation est en constante augmentation depuis l’année 2010. En 2013 14 % des sportifs sont engagés dans un dispositif de formation deux ans après leur sortie de la liste. Cette évolution peut s’expliquer, d’une part, par la qualité du dispositif « double projet » qui permet aux sportifs de haut-niveau de concilier études longues et sport de haut-niveau et, d’autre part, par l’élévation du niveau de concurrence internationale qui augmente les contraintes sportives et incitent les athlètes à étaler davantage dans le temps leur projet de formation qualifiante et/ou d’insertion professionnelle.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1089,7 +1057,6 @@ Dans ses grandes lignes, la lecture de la répartition de l’indicateur 6.2 mon
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 39 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1128,7 +1095,6 @@ Dans ses grandes lignes, la lecture de la répartition de l’indicateur 6.2 mon
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1147,7 +1113,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 41 -->
 
 <!-- tableau id=p041-t236 pages=41 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1184,7 +1149,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1234,7 +1198,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 219 Sport 43 -->
 
 <!-- tableau id=p043-t218 pages=43 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -1253,7 +1216,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sport Programme n° 219 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1282,7 +1244,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1317,7 +1278,6 @@ Le PLF pour 2013 s'établissait à 225,49 M€ en AE et 232,24 M€ en CP. Plusi
 Aux crédits inscrits en LFI (231,21 M€ d'AE et 237,96 M€ de CP) se sont ajoutés 19,26 M€ d'AE et 17,96 M€ de CP résultant d'un solde des principaux mouvements positifs et négatifs retracés ci-après Mouvements positifs : - 7,34 M€ d'AE et 0,34 M€ de CP (arrêté de report hors fonds de concours du 28/03/13), - 0,05 M€ d'AE et 0,92 M€ de CP (arrêté de report "fonds de concours" du 28/03/13), - 0,09 M€ d'AE et de CP (décret de transfert du 20/11/13 – correction d'erreurs d'imputation de la LFI 2013), - 0,01 M€ d'AE et de CP (LFR du 29/12/13 - réimputation de crédits de réserve parlementaire), - 22,26 M€ d'AE et 20,35 M€ de CP rattachés par voie de fonds de concours.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Mouvements négatifs : - 10,43 M€ d'AE et 3,69 M€ de CP (LFR du 29/12/13 – annulation de la réserve de précaution), - 0,06 M€ d'AE et de CP (décret de transfert du 04/12/13 – solde de la participation à "Marseille 2013").
 
@@ -1336,7 +1296,6 @@ La réserve de précaution initiale était de 9,11 M€ en AE et 9,52 M€ en CP
 L'exercice 2013 avait démarré dans un contexte tendu : - des reports de charges importants hérités de la gestion 2012 (3,6 M€ en CP, dont 2,7 M€ correspondant au solde de l'indemnité pour absence de club résident - IACR - au Stade de France), notamment en raison du redéploiement interne opéré pour financer les primes des médaillés aux Jeux olympiques et paralympiques de Londres ; - l’avance en gestion de 7,6 M€ en AE = CP, supportée par le programme, pour payer les tranches d'IACR exigibles, respectivement, au 15/02/13 et au 15/05/13 en vertu du contrat de concession du Stade de France. Il a fallu attendre en effet que la renégociation du contrat de concession aboutisse à la signature le 09 septembre 2013 d'un avenant au contrat de concession conclu avec le Consortium Stade de France pour mettre fin aux charges financières pesant sur l'Etat du fait de l'IACR ; - la mise en réserve complémentaire de 9,2 M€ (en AE = CP) intervenue en début d'année 2013. Mais en fin d'année, le dégel partiel de la réserve de précaution donnant lieu à ouverture de crédits a permis de clore la gestion 2013 de façon satisfaisante et quasiment sans report de charges sur l'exercice 2014.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 47 -->
 
 C'est ainsi par exemple que, s'agissant des conventions annuelles d'objectifs conclues avec les fédérations sportives (l'année 2013 constituant une année transitoire avant la signature de la nouvelle génération de conventions pluriannuelles d'objectifs - 2014-2017), 78 M€ (incluant les indemnités aux conseillers techniques sportifs) ont pu être versés aux fédérations, complétés par 9,40 M€ d'aides personnalisées aux sportifs de haut niveau, soit au total 87,40 M€. Enfin, l'accord intervenu en mars 2013 avec la ville de Nice sur les modalités de financement de l'aménagement du Musée national du sport a permis d'économiser au final 4,5 M€ d'AE sur cette opération et de les redéployer vers d'autres opérations du programme, principalement d'investissement (rénovation des CREPS et des Ecoles). GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1353,7 +1312,6 @@ En 2007, l’État a également versé au titulaire du contrat une contribution 
 En 2013, le loyer versé a été au final de 12,4 M€ en CP (11,1 M€ en AE) : il comprend le coût du loyer L1 (investissement et financement), toujours égal à 4,3 M€ en CP (et 3 M€ en AE), et celui des loyers de fonctionnement L2, L3 et L4 (8,1 M€ en AE = CP). Le loyer a été complété par le coût de l'indemnisation due au titre de l'avenant n° 9 relatif aux recettes de valorisation (1,5 M€ au total en AE, 0,5 M€ en CP), pour aboutir donc à un montant global versé de 12,9 M€ en CP (12,6 M€ en AE).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Objectif de performance assigné au partenaire privé
 
@@ -1396,7 +1354,6 @@ Les colonnes « Années antérieures » du tableau comprennent les dépenses ré
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 49 -->
 
 <!-- tableau id=p049-t128 pages=49 -->
 - **Titre** : Consommation 2013 (synthèse)
@@ -1415,7 +1372,6 @@ Saumur. Cette subvention a été intégralement versée à l’établissement d�
 - 2,2 M€ pour le Centre de ressources, d’expertise et de performance sportives (CREPS) de Pointe-à-Pitre (Guadeloupe). Les opérations de restructuration du CREPS ont été reportées de 2012 à 2013 dans l'attente de la signature de la convention prévoyant le versement de la contribution de la région Guadeloupe (par voie de fonds de concours). Cette signature est intervenue le 21 février 2013. Aussi, le fonds de concours a pu être rattaché au programme 219 pour un montant de 2,75 M€ (en AE). Le retard pris sur ce programme d'opération explique la réalisation partielle de l'engagement de l'Etat à fin 2013. Les travaux engagés se poursuivent en 2014. Ils permettront la livraison des hébergements au début de l'année 2015 et de l'unité de restauration soit fin 2015 soit début 2016.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1536,7 +1492,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^52]: 52 076 531
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 51 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1555,7 +1510,6 @@ Le solde des engagements non couverts par des paiements au 31/12/2013 provient p
 - des opérations pluriannuelles de fonctionnement ou d'intervention (contrats, conventions, marchés – pour un total d'environ 0,8 M€).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1610,7 +1564,6 @@ Les crédits ouverts ont permis de financer principalement les actions et le fon
 Cette dépense correspond à des subventions versées aux écoles et à l’INSEP pour la mise en œuvre d’actions entrant dans le champ de protocoles et d’accords intergouvernementaux.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 53 -->
 
 <!-- tableau id=p053-t150 pages=53 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1657,7 +1610,6 @@ Au niveau central (0,18 M€ en AE = CP), les conventions avec l’AFNOR (Associ
 - aux acteurs (établissements publics, associations) du recensement des équipements sportifs, espaces et sites de pratique sportive (0,1 M€ en AE et 0,28 M€ en CP), - au développement maîtrisé des sports de nature (0,47 M€ en AE = CP).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p054-t149 pages=54 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1695,7 +1647,6 @@ Ces montants correspondent à la poursuite de l’opération d’aménagement du
 En application du contrat de partenariat public-privé signé en 2006 pour la rénovation de l’INSEP, le ministère chargé des sports a versé en 2013, au prestataire chargé de la rénovation (i.e. la société Sport Partenariat), un loyer d'exploitation de 8,19 M€ en AE et 8,08 M€ en CP. Ce loyer est, sur la base du prix contracté en 2006, actualisé, selon les formules de révision inscrites au contrat, de 2,5 % par an en moyenne. Il est destiné à couvrir l’ensemble des dépenses relevant du titre 3 (fonctionnement) : gros entretien renouvellement et maintenance pour l'ensemble des bâtiments livrés en 2010, gestion des services (hôtellerie/nettoyage, gardiennage/sécurité incendie, restauration, déchets, espaces verts). Ce loyer intègre les impacts actualisés résultant de l'avenant n° 9 relatif à l'unification du patrimoine (0,92 M€ - en valeur 2012 - par an en AE = CP sur la période 2013-2036). Pour mémoire, les périmètres des prestations de nettoyage (à la hausse) et de maintenance (à la baisse) ont été ajustés et modifiés par un avenant au contrat de partenariat signé en 2009. Hors loyer d'exploitation, est prise en compte l'incidence financière de l'avenant n° 9 relatif à l'unification du patrimoine d'hébergement de l'INSEP (recettes de valorisation), à savoir 1,45 M€ en AE et 0,53 M€ en CP (le règlement du solde en CP étant échelonné sur les années 2014-2018).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 55 -->
 
 En outre, depuis la prise de possession définitive intervenue le 17 mai 2010, une part des loyers d’investissement (dits L1) correspond aux charges financières liées au financement des ouvrages par le prestataire et à la rémunération des fonds propres mobilisés à cette occasion, part comptabilisée en dépenses de fonctionnement. Ainsi, sur l’annuité du loyer L1 qui est fixée à 4,28 M€ en CP, 2,93 M€ en AE = CP ont constitué la dépense de fonctionnement 2013 (catégorie 31), le solde de 1,35 M€ étant associé à l’amortissement financier de l’investissement qui émarge en catégorie 51 (dépenses d’investissement). Enfin, 0,54 M€ en AE = CP ont été versés en 2013 à la Ville de Paris, propriétaire du terrain d’assiette des installations de l’INSEP, en application de la convention d’occupation du domaine public signée en 2009 avec l’État pour une durée de 30 ans. Par ailleurs, diverses dépenses de fonctionnement courant ont été engagées et payées en 2013 pour la mise en œuvre des interventions en faveur du sport de haut niveau : marchés d’assistance juridique et financière (dont celui afférent au suivi de la concession du Stade de France, qui a été renouvelé pour trois ans durant l'été 2013, d’où un différentiel entre AE et CP – compensé en partie par un report de charges de 2012 en CP), frais d’organisation de réunions, frais de déplacement d’experts conviés à participer à des réunions organisées par la direction des sports, documentation, études diverses… Ces dépenses se sont élevées au total à 0,76 M€ en AE et 0,64 M€ en CP. A noter qu'elles incluent 0,27 M€ en AE = CP au titre des frais de fonctionnement de la délégation française aux Jeux de la Francophonie (Nice, septembre 2013) dont la dotation avait été provisionnée initialement (en PAP 2013) sur l'action 1 (pour un total de 0,50 M€ d'AE et de CP comprenant également des dépenses d'intervention qui, elles, ont bien été réalisées sur l'action 1 – à hauteur de 0,08 M€).
 
@@ -1712,7 +1663,6 @@ Le ministère a accordé une subvention à l’Institut national du sport, de l�
 -3,51 M€ d’AE et de CP afférents à la conduite des missions de l’établissement relatives au sport de haut niveau ainsi qu'à la recherche sur la performance sportive et au financement des frais de fonctionnement liés à la poursuite des travaux en cours (coût de location de la piscine provisoire, notamment). S’agissant des Centres de ressources, d’expertise et de performance sportives (CREPS), la subvention attribuée (47,69 M€ en AE, 47,96 M€ en CP – le différentiel entre AE et CP provenant d'un report de charge de 2012 en CP) correspond pour les 9/10èmes à la masse salariale (42,82 M€ en AE = CP) et pour le solde à l’accompagnement des sportifs de haut niveau ainsi qu'à la mise aux normes et à la sécurisation du patrimoine des établissements (4,87 M€ en AE et 5,14 M€ en CP). Il faut y ajouter 0,05 M€ (en AE = CP) de crédits déconcentrés (sur les BOP régionaux) pour le haut niveau (formation, notamment) dans les CREPS. Pour les Ecoles nationales (ENSM et ENVSN) et l'IFCE, les subventions accordées en 2013 se sont élevées à 0,34 M€ en AE = CP et concernent essentiellement le soutien au fonctionnement des filières d'accès au sport de haut niveau. Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du rapport annuel de performances.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1746,7 +1696,6 @@ Années antérieures à
 (1) : Dont 10,80 M€ d’AE prévues pour un éventuel dédit. Ces montants ne comprennent pas le coût de la redevance à la Ville de Paris pour la mise à disposition des terrains (cf. supra - dépenses de fonctionnement courant). Les autres dépenses d’investissement, d'un montant de 7,95 M€ en AE et de 4,19 M€ en CP, ont porté sur les études et travaux de modernisation poursuivis dans les centres de ressources, d’expertise et de performance sportives (CREPS) et les Ecoles nationales qui accueillent, notamment, des pôles des parcours d'excellence sportive.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 57 -->
 
 Le fait que le montant des crédits consommés soit sensiblement inférieur au niveau prévu dans le PAP 2013 (-5,16 M€ en AE, -4,37 M€ en CP) s'explique par des facteurs d'ordre très varié : - impact de la réserve de précaution et redéploiements intervenus en cours de gestion (en particulier, 2,71 M€ d'AE redéployés au profit de l'INSEP du fait du report à 2013 d'un engagement prévu en 2012 pour la piscine) ; - financement complémentaire de travaux assuré sur le titre 7 ("dépenses d'opérations financières" / catégorie 72 "dotations en fonds propres" – voir infra), s'agissant d'opérations dont la maîtrise d'ouvrage est confiée aux établissements eux-mêmes, à hauteur de 2,33 M€ en AE = CP. Les engagements (AE) ont concerné essentiellement des opérations déjà lancées lors des années précédentes. Elles concernent principalement les CREPS de Pointe-à-Pitre (5,52 M€) et de Montpellier (site de Font-Romeu – 1 M€) ainsi que l'IFCE (1,02 M€). Seulement 7,4 % du montant global ont été mis en place pour des opérations en cours concernant des équipements sportifs, les crédits consommés portant avant tout sur des immobilisations affectées à l’hébergement, la restauration, la formation,…
 
@@ -1783,7 +1732,6 @@ Enfin, ce poste budgétaire a bénéficié en 2013 du rattachement de fonds de c
 Dans le cadre des conventions d’objectifs signées avec les fédérations sportives, les actions relatives au sport de haut niveau ont été soutenues à hauteur de 46,41 M€ en AE = CP, soit 2,51 M€ de moins que la prévision figurant au PAP 2013 (48,92 M€) : cet écart s'explique par la réserve de précaution (incluant la mise en réserve complémentaire en début de gestion) appliquée en 2013.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Les actions financées dans le domaine du sport de haut niveau se répartissent entre les domaines suivants : préparation et participation aux stages et compétitions sportives des équipes de France (32,11 M€ en 2013), soutien aux filières fédérales d'accès au sport de haut niveau (13,44 M€), formation professionnelle et aide à l'insertion des sportifs de haut niveau (0,86 M€). 81,15 % de l'aide financière de l'Etat ont bénéficié aux fédérations olympiques, 14,53 % aux fédérations non olympiques et 4,32 % aux fédérations multisports. En outre, le ministère a versé à 61 fédérations 2,92 M€ en AE = CP au titre de la rémunération de l’activité d’encadrement sportif de 569 agents (directeurs techniques nationaux, entraîneurs nationaux, chargés de mission nationaux) exerçant dans ces structures.
 
@@ -1809,7 +1757,6 @@ Enfin, toujours pour le Stade de France, le système de dépollution a coûté, 
 Les aides personnalisées aux sportifs de haut niveau inscrits sur liste ministérielle ont mobilisé 9,40 M€ en AE = CP en gestion 2013, soit 1,13 M€ de plus que la prévision figurant au PAP 2013 (8,27 M€), ce dépassement étant financé par redéploiement de la dotation prévue initialement pour les conventions d'objectifs avec les fédérations. Ces aides ont bénéficié à 2 915 sportifs de haut niveau, dans le respect des orientations ministérielles (compensation du manque à gagner, aides sociales, primes de résultat, remboursements de frais). Par ailleurs, 5,73 M€ en AE = CP ont été versés à l'ACOSS, à titre de provision, pour la prise en charge des cotisations retraite des sportifs de haut niveau éligibles à ce nouveau dispositif instauré par l’article L351-3 du code de la sécurité sociale complété par l’article 85 de la loi de financement de la sécurité sociale pour 2012. Il est rappelé que cette mesure concerne les sportifs de haut niveau ne disposant pas des ressources suffisantes pour disposer de droits à retraite.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 59 -->
 
 En outre, le ministère a consacré 0,36 M€ en AE = CP à l'insertion professionnelle des sportifs de haut niveau par le biais de conventions nationales signées avec les employeurs (entreprises privées et publiques, associations, collectivités locales, administrations) en application de l’article L.221-8 du code du sport, permettant aux sportifs de haut niveau de bénéficier d’un emploi du temps aménagé.
 
@@ -1857,7 +1804,6 @@ Les dépenses de fonctionnement courant ont essentiellement concerné :
 - le financement par les services déconcentrés de prestations dans les domaines de la santé, du suivi médical des sportifs, de la lutte contre les incivilités dans le sport.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1904,7 +1850,6 @@ L’administration centrale (0,07 M€) et les services déconcentrés (0,43 M�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 219 Sport 61 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1940,7 +1885,6 @@ Cette subvention couvre les charges de rémunération des personnels (3,57 M€)
 Cette subvention concerne des actions menées au niveau national dans les domaines de la recherche pédagogique, de l'emploi et de la formation.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sport Programme n° 219 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Subventions spécifiques versées aux CREPS pour mener des actions touchant à l'emploi et aux formations :
 
@@ -1974,7 +1918,6 @@ Au titre de l’observation des métiers du sport, 0,39 M€ ont été consommé
 Le solde, soit 1,83 M€, a été consommé par les services déconcentrés et se ventile en CP de la façon suivante : 0,13 M€ au titre de la formation professionnelle initiale conduisant aux qualifications sportives (CREPS ou opérateurs locaux) et 1,7 M€ en diverses actions de formation de l’encadrement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 63 -->
 
 ## OPÉRATEURS
 
@@ -1992,7 +1935,6 @@ Le solde, soit 1,83 M€, a été consommé par les services déconcentrés et s
 S’agissant des subventions pour charges de service public, l'exécution 2013 des crédits alloués aux opérateurs de l'État s’établit à 90,8 M€ en AE et à 91,1 M€ en CP. La part des crédits consommée au niveau de l'administration centrale s'élève à 90,4 M€ en AE et à 90,7 M€ en CP. Ces dépenses se répartissent en : - 21,1 M€ en AE=CP pour l'INSEP ; - 11,2 M€ en AE=CP pour les écoles nationales des sports (ENSM et ENVSN) ; - 7,2 M€ en AE=CP pour l’IFCE (opérateur du ministère de l’agriculture) ; - 48,4 M€ en AE et 48,7 M€ en CP de subventions allouées aux CREPS ; - 2,5 M€ en AE=CP pour le musée national du sport ; Le solde des dépenses correspond à des subventions allouées pour les CREPS dans le cadre des BOP régionaux pour un montant de 0,4 M€ en AE = CP. S’agissant des dotations en fonds propres, les crédits consommés s’élèvent à -2,2 M€ en AE et à 3,8  M€ en CP ventilés de la façon suivante : - une atténuation de la consommation des AE à hauteur de 4,5 M€ pour le musée national du sport faisant suite à l’accord intervenu avec la ville de Nice pour sa participation dans le projet d’aménagement dans cette localité ; - le versement de 1,5 M€ en CP pour le musée national du sport au titre du solde de la participation de l’Etat au projet mentionné ci-dessus ; - 2,3 M€ en AE=CP pour des projets d’investissement destinés à l’ENSM (0,5 M€) et aux CREPS (1,7 M€). S’agissant des transferts, ils correspondent à des aides à la formation versées aux établissements mais destinées aux ménages. Ces dépenses, à hauteur de 1,6 M€, se répartissent en 1,5 M€ alloués aux CREPS et 0,1 M€ à l’ENSM dans le cadre des BOP régionaux.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2024,7 +1966,6 @@ S’agissant des subventions pour charges de service public, l'exécution 2013 d
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation 1 622 ETP rémunérés par les opérateurs étaient inscrits en LFI 2013. Au final, il est décompté 1 568 ETP sous plafond au 31 décembre 2013 (-54 ETP, soit -3,2 %).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 65 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2046,7 +1987,6 @@ Les 16 CREPS ont bénéficié en 2013 d’un financement du programme «sport» 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 En ce qui concerne les dotations en fonds propres, l’écart constaté entre le montant versé par l’Etat en 2013 (1 710 K€) et le montant mentionné dans le tableau de financement abrégé (1 040 k€) correspond à des subventions d’investissements enregistrées par les établissements en recettes de fonctionnement de leurs comptes de résultat.
 
@@ -2113,7 +2053,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 67 -->
 
 Les dotations aux amortissements représentent 5 101 K€ dans les comptes financiers 2013. La ventilation des dépenses par destination s’appuie sur les règles définies dans les contrats de performance et qui font état des clés de répartition suivantes : - dépenses de personnel : 30,1 % pour le sport de haut niveau, 36,4 % pour la formation cœur de métier, 1,5 % pour les pôles ressources nationaux, 4,8 % pour les autres formations, 1,1 % pour la recherche et l’expertise, 13 % pour le soutien à la vie associative et 13,1 % pour les fonctions supports ; - dépenses de fonctionnement (hors amortissements) : 23,2 % pour le sport de haut niveau, 28,5 % pour la formation cœur de métier, 2,1 % pour les pôles ressources nationaux, 4,2 % pour les autres formations, 1 % pour la recherche et l’expertise, 14,8 % pour le soutien à la vie associative et 26,2 % pour les fonctions supports ; - dépenses d’investissement : 33,3 % pour le sport de haut niveau, 19,5 % pour la formation cœur de métier, 1,3 % pour les pôles ressources nationaux, 0,5 % pour les autres formations, 0,3 % pour la recherche et l’expertise, 8,2 % pour le soutien à la vie associative et 36,9 % pour les fonctions supports. Les trois missions prioritaires des CREPS, à savoir le sport de haut niveau (26,4 M€), les formations dites « cœurs de métier » (31,2 M€) et les pôles ressources nationaux (1,6 M€) représentent 62,4 % du total des dépenses constatées hors amortissements (95 M€). Les dépenses exécutées en 2013 et relatives à ces trois missions prioritaires sont conformes aux prévisions (62,3 %). Les autres missions conduites par les CREPS représentent 18,9 % des dépenses (17,9 M€).
 
@@ -2133,7 +2072,6 @@ Quant aux dépenses relatives aux fonctions supports, elles s’élèvent à 17,
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le nombre d’emplois rémunérés par les CREPS représente, au 31 décembre 2013, 1 130 ETP. Le nombre d’emplois sous plafond correspond à 1 045 ETP, à comparer à un prévisionnel de 1 078 inscrit dans le PAP 2013 (-33 ETP, soit -3 % du plafond). Par ailleurs, les CREPS se sont inscrits de manière volontariste dans le dispositif des emplois d’avenir. Ainsi, les emplois aidés représentent 85 ETP décomptés hors plafond au 31/12/2013, contre 40 en 2012.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 ### CNDS - CENTRE NATIONAL POUR LE DÉVELOPPEMENT DU SPORT
 
@@ -2159,7 +2097,6 @@ La lettre d’orientation ministérielle pour l’année 2013 a été adressée 
 (1) voté
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 69 -->
 
 <!-- tableau id=p069-t131 pages=69 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2205,7 +2142,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 À noter : au budget 2013 étaient prévus 130 K€ de dotations aux amortissements et 80 K€ ont été exécutés
 
@@ -2247,7 +2183,6 @@ Prévision Consommation Prévision Prévision actualisée
 L’année 2013 a été une année importante pour la politique contractuelle du CNDS. En effet, les derniers contrats de projets Etat/région de la génération 2007/2013 ont été clôturés. Ce fut le cas du CPER des Alpes, du CPER du Limousin et du CPER de la Guyane. Seul le CPER de l’Ile de France n’a  pu totalement aboutir, le projet de la piscine d’Aubervilliers ayant été suspendu. Toutefois, cela a été compensé en grande partie par le sur-financement du projet de piste de BMX à Saint-Quentin en Yvelines (+3 M€) et par un soutien du CNDS a un autre projet soutenu par la région concernant le centre national de hockey à Cergy (+4 M€).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 71 -->
 
 ### ECOLES NATIONALES DES SPORTS
 
@@ -2269,7 +2204,6 @@ Pour mémoire, l’Institut français du cheval et de l’équitation (IFCE), é
 Périmètre : ENSM + ENVSN La réalisation 2013 (11 902 K€) est très proche de la prévision en LFI 2013, l’écart s’expliquant essentiellement par le versement en 2013 de subventions d’investissement qui auraient dû être versées en fin d’année 2012. En ce qui concerne la subvention de l’Etat, l’écart constaté entre le montant versé en 2013 en catégorie 32 (11 185 K€) et le montant mentionné dans le compte de résultat (11 263 K€) correspond à la dotation en fonds propres accordée en 2013 à l’ENVSN (78,5 K€) et que l’établissement a enregistré dans son compte de résultat en recette de fonctionnement.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 En ce qui concerne les dotations en fonds propres, l’écart constaté entre le montant versé en 2013 par l’Etat (619 K€) et le montant mentionné dans le tableau de financement abrégé (0 K€) correspond, d’une part, à la dotation en fonds propres allouée de nouveau en 2013 à l’ENSM (540 K€) à la suite d’une insuffisance de crédits sur le programme 219 en 2012 (dotation que l’établissement a enregistrée dans ses comptes 2012) et, d’autre part, à la comptabilisation par l’ENVSN de sa dotation en fonds propres (78,5 K€) en compte de résultat (cf. supra).
 
@@ -2308,7 +2242,6 @@ En ce qui concerne les dotations en fonds propres, l’écart constaté entre le
 (1) soumis à l’approbation du conseil d’administration Le compte financier consolidé des deux écoles présente un résultat excédentaire de 0,7 M€. Un programme d’investissement de 1,4 M€ a été conduit tout en limitant les prélèvements sur les fonds de roulement à une somme de 44 K€. En 2013, l’exécution budgétaire des dépenses en fonctionnement des deux écoles s’élève à 96,3 % et celle des dépenses d’investissement à 94,7 %. La part des dépenses de personnel (10,8 M€) représente 61,4 % des dépenses totales (17,6 M€). Elles sont couvertes à hauteur de 95 % par la subvention du ministère qui s’élèvent à 10,3 M€ au total, dont 6,4 M€ pour l’ENSM et 3,9 M€ pour l’ENVSN.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 73 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2350,7 +2283,6 @@ Le nombre d’emplois sous plafond correspond à 195 ETP, à comparer à un pré
 Par ailleurs, l’ENSM et l’ENVSN ont recruté des emplois d’avenir qui représentent 6 ETP au 31/12/2013 (hors plafond). Cet élément n’était pas mentionné en PAP 2013.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 ### INSEP - INSTITUT NATIONAL DU SPORT, DE L’EXPERTISE ET DE LA PERFORMANCE
 
@@ -2372,7 +2304,6 @@ L’INSEP est un établissement public à caractère scientifique, culturel et p
 L’INSEP a bénéficié en 2013 d’un financement du programme « sport » à hauteur de 21,1 M€, montant inférieur à la celui inscrit en LFI 2013, qui était de 22,2 M€. Cet écart s’explique essentiellement par la réduction de la subvention en cours de gestion (-0,7 M€) faisant suite à la réunification du patrimoine - réalisée dans le cadre de la mise en œuvre de l’avenant n°9 au contrat de PPP - et qui permet désormais à l’INSEP de développer son offre de prestation sur la totalité du site.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 75 -->
 
 ### COMPTE FINANCIER 2013 DE L’OPÉRATEUR
 
@@ -2409,7 +2340,6 @@ L’INSEP a bénéficié en 2013 d’un financement du programme « sport » à 
 (1) soumis à l’approbation du conseil d’administration Le compte financier 2013 de l’INSEP présente un résultat excédentaire de 1,1 M€ permettant de conduire un programme d’investissement à hauteur de 1,9 M€ sans subvention de l’Etat, tout en abondant le fonds de roulement à hauteur de 1,8 M€. Celui-ci sera mobilisé durant l’année 2014 afin de conduire des opérations d’investissement liées au patrimoine immobilier. En 2013, l’exécution budgétaire des dépenses de fonctionnement s’élève à 95 % et celle des dépenses d’investissement à 81,5 %. Ces taux s’expliquent par la moindre activité développée durant le premier semestre 2013. La part des dépenses de personnel (18,3 M€) représente 64,9 % des dépenses décaissables de l’établissement (38,7 M€ - 10,5 M€ de dotations aux amortissements). Elles sont couvertes à hauteur de 93,5 % par la subvention « masse salariale » du ministère qui s’élève à 17,1 M€ en 2013.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 ### DÉPENSES 2013 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2452,7 +2382,6 @@ Les dotations aux amortissements représentent 10 478 K€ dans le compte financ
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le nombre d’emplois sous plafond correspond à 292 ETP, à comparer à un prévisionnel de 299 ETP inscrit dans le PAP 2013 (-7 ETP, soit -2,3 % du plafond). Cet écart s’explique principalement par des facteurs conjoncturels liés à la mise en place retardée de la nouvelle organisation interne de l’établissement. Par ailleurs, l’INSEP a recruté des emplois d’avenir qui représentent 3 ETP au 31/12/2013 (hors plafond). Cet élément n’était pas mentionné en LFI 2013.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 77 -->
 
 ### MNS - MUSÉE NATIONAL DU SPORT
 
@@ -2490,7 +2419,6 @@ L’année 2013 a essentiellement été consacrée aux opérations de transfert 
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sport Programme n° 219 OPÉRATEURS PLR 2013 -->
 
 <!-- tableau id=p078-t131 pages=78 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2532,7 +2460,6 @@ Avertissement
 La dotation aux amortissements représente 81 K€ dans le compte financier 2013. Cette ventilation des dépenses illustre l’activité essentielle du MNS en 2013 : son aménagement à Nice (le transfert des collections, leur aménagement dans les réserves, et les travaux d’aménagement intérieur).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 219 Sport 79 -->
 
 <!-- tableau id=p079-t137 pages=79 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2546,7 +2473,6 @@ La dotation aux amortissements représente 81 K€ dans le compte financier 2013
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. La sous-consommation du plafond notifié constatée au 31 décembre 2013 (-5 ETP, soit -25%) est consécutive au déménagement du musée. En effet, les espaces n’étant pas encore tous livrés, certains postes n’ont pas eu besoin d’être pourvus dès 2013 (ex : boutique, accueil, gardien…). En revanche, le musée met en œuvre actuellement un plan de recrutement en vue de son inauguration, puis de son ouverture au public en 2014.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2570,7 +2496,6 @@ L’analyse des coûts (art.27 de la LOLF) présente les dépenses et les coûts
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 219 Sport 81 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -2618,7 +2543,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2013 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -2635,7 +2559,6 @@ Ainsi le programme 219 bénéficie des crédits en matière :
 -un déversement depuis l’action 04 « Promotion des métiers du sport » vers l’action 02 « Développement du sport de haut niveau » ; ceci permet de tenir compte de l’activité que les écoles nationales (positionnées sur la « Promotion des métiers du sport ») consacrent au « haut niveau ». Ces déversements internes sont calculés à partir de la fraction des dépenses 2013 consacrée par chaque opérateur à ces différentes activités, affectée au montant de la subvention de masse salariale qui leur a été allouée au cours de l’exercice.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 219 Sport 83 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -2676,7 +2599,6 @@ L'objectif constitutionnel de transparence et de qualité des comptes publics a 
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sport Programme n° 219 ANALYSE DES COÛTS PLR 2013 -->
 
 ### CHARGES ET PRODUITS CALCULÉS OU RATTACHÉS
 
@@ -2701,7 +2623,6 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 La reprise de la provision (non intégrée au périmètre automatisé de la CAC au RAP 2013, cf. avertissement relatif au tableau des charges rattachées) concerne essentiellement la provision relative à  l’indemnité pour l’absence de club résident au Stade de France prévue dans le contrat de concession du Stade de France figurant dans les comptes au 31 décembre 2012  (170 M€). En effet, suite à la signature le 9 septembre 2013 de l’avenant à ce contrat, l’État n’est plus tenu de verser cette indemnité pour absence de club résident à partir de 2013, et ce jusqu’en 2016 ou tant que les deux principales fédérations sportives utilisatrices (football et rugby) auront une convention avec le stade. En revanche, conformément à la définition de la norme 13 du RNCE, qui traite le sujet des passifs éventuels, le paiement de l’indemnité constitue à partir de 2017 un passif éventuel. A ce titre, un engagement hors bilan a été enregistré à concurrence des indemnités dues jusqu’en 2025, date de fin du contrat de concession. La seconde reprise de provision se rapporte à un litige communautaire lié à la TVA Equine, litige éteint au cours de l’exercice 2013 (12 M€).
 
 <!-- p. 85 -->
-<!-- entete-page: PROGRAMME 163 -->
 
 # Jeunesse et vie associative
 
@@ -2723,7 +2644,6 @@ La reprise de la provision (non intégrée au périmètre automatisé de la CAC 
 <!-- /sommaire -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2748,12 +2668,10 @@ Pour conduire ces actions, le ministère s’appuie essentiellement sur des pers
 Dans le cadre de la modernisation de l’action publique, le ministère a engagé une réforme structurelle qui entrera en vigueur en 2014 et permettra de renforcer sa capacité de coordination interministérielle (création d’un délégué interministériel à la jeunesse) ainsi que son expertise stratégique (renforcement de l’INJEP comme observatoire de la jeunesse, dans les champs de la statistique, de l’évaluation des politiques publiques et de la vie associative). La rationalisation de ses opérateurs permettra d’accompagner la montée en charge des politiques prioritaires que sont le service civique et la mobilité internationale des jeunes (création d’un opérateur unique de l’engagement intégrant l’agence française du programme européen « Jeunesse en action », devenue Erasmus + Jeunesse et Sports, et l’Agence du service civique).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2013 RAPPORT ANNUEL DE PERFORMANCES Programme n° 163 Jeunesse et vie associative 87 -->
 
 Certaines actions du programme bénéficient de crédits attribués dans une logique d’effet de levier et regroupés dans le programme 163 : information jeunesse, structuration du tissu associatif et formation des bénévoles, actions partenariales locales, financement des organisations de jeunes et des mouvements de jeunesse et d’éducation populaire. D’autres sont financées à titre principal par l’État qui en assure le pilotage en lien avec les parties prenantes (service civique, mobilité internationale...). Par ailleurs, la priorité donnée à l’engagement et à la mobilité des jeunes passe par la mise à disposition d’une information accessible et lisible par tous les jeunes et à un accompagnement de qualité, l’aide à la mobilité locale et internationale (plateformes locales de mobilité, accords internationaux concernant l’Office franco-allemand pour la jeunesse, l’Office franco-québécois pour la jeunesse, programmes européens dont le programme européen « jeunesse en action » (PEJA) qui va évoluer à partir de 2014), le soutien et la valorisation de la prise de responsabilité dans la vie de la cité dans le cadre associatif et par le service civique dont le budget continuera à croître en 2014. L’ensemble des actions en matière de jeunesse s’intègre dans le plan « Priorité Jeunesse » adopté par le Comité interministériel de la jeunesse (CIJ) du 21 février 2013 avec 47 mesures concrètes, regroupées en 13 chantiers destinés à réformer en profondeur l’action publique en direction des jeunes. Le CIJ se réunira annuellement, l’année 2014 permettant ainsi de faire une première évaluation de l’impact des décisions prises en 2013. En matière de vie associative, s’appuyant sur les préconisations du Haut Conseil à la Vie Associative, l’État se concentre sur sa fonction d’orientation stratégique, d’impulsion et de coordination. Le travail de sécurisation des relations contractuelles entre l’État, les collectivités territoriales et les associations sera poursuivi en coopération avec le centre national de la fonction publique territoriale (CNFPT) pour identifier les instruments conciliant les obligations découlant du droit communautaire et l’initiative associative. Les outils issus de ce travail (définition légale de la subvention, nouvelle circulaire relative au financement des associations, outils méthodologiques sur les appels à projets…) prendront leur plein effet en 2014. La nouvelle Charte des engagements réciproques, qui traduit la reconnaissance du rôle des associations dans le dialogue civil, intègre désormais les collectivités locales dans la démarche. Elle connaîtra des déclinaisons territoriales ou sectorielles. Le travail des services est quant à lui facilité par la mise en place d’un système d’information partagé relatif à la vie associative (via deux outils : gestion par OSIRIS et pilotage par SIVA-Décisionnel), intégrant l’ensemble des données disponibles au sein du ministère et ouvrant l’accès à une vision partagée des politiques mises en œuvre sur le territoire. L’ouverture progressive aux services se poursuivra en 2014. En matière d’éducation populaire, les actions conduites visent à préserver le maillage du territoire par des partenaires actifs et pertinents que sont les associations de ce secteur. Les subventions d’aide à la structuration du tissu associatif versées par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (Fonjep) constituent à ce titre un outil majeur au service de l’emploi pérenne avec un fort effet de levier. Il est précisé que les dépenses de personnels, y compris celles afférentes aux dépenses en personnel des services déconcentrés qui contribuent à la mise en œuvre du service civique, sont rattachées à une autre mission (« Solidarité, insertion et égalité des chances »).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Jeunesse et vie associative Programme n° 163 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2780,7 +2698,6 @@ Certaines actions du programme bénéficient de crédits attribués dans une log
 ### INDICATEUR 4.1 Part des expérimentations ayant fait l’objet d’un rapport d’évaluation
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 89 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2829,7 +2746,6 @@ Mode de calcul : nombre de missions démarrant l'année n, réalisées par des j
 Le taux de réalisation des agréments est conforme aux prévisions. Il est significativement supérieur au taux constaté en 2012 avec une hausse de 9 points. Dans un contexte de montée en charge du dispositif, ce taux apparaît très satisfaisant au regard des précédents dispositifs de volontariat. Par ailleurs, un rééquilibrage entre le niveau local et national a été réalisé. En 2013, 56 % des nouvelles missions ont été réalisées sur agréments nationaux, et 44 % sur agréments locaux. L’objectif n°1 a été redéfini dans le PAP 2014 et devient « Favoriser l’engagement et la mobilité des jeunes ». En conséquence, cet indicateur a été supprimé.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### Indicateur 1. 2 : Part des jeunes engagés dans le service civique et peu ou pas diplômés
 
@@ -2877,7 +2793,6 @@ Mode de calcul : rapport entre, d’une part, le nombre d’associations bénéf
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 91 -->
 
 Commentaires techniques
 
@@ -2917,7 +2832,6 @@ Source des données : Le nombre d’accueils est fourni par l’application info
 On entend par contrôles toutes les actions d’évaluation et de contrôle réalisées sur place, dans un département, au cours d’une même année civile, par tout fonctionnaire du service départemental compétent (DDCS ou DDCSPP) ou de la direction régionale correspondante (DRJSCS) venue en appui aux départements. Pour les accueils avec hébergement, seuls sont pris en compte les accueils d’au moins 7 mineurs et pour une durée de 4 nuits ou plus.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Jeunesse et vie associative Programme n° 163 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2945,7 +2859,6 @@ Le nombre de rapports mis en ligne est arrêté au 31 décembre de l’année. L
 Sous indicateur 4-1-2 : nombre de rapports finaux mis en ligne au 31 décembre de l’année n /nombre de rapports attendus entre le 1er octobre de l’année n-1 et le 30 septembre de l’année n.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 163 Jeunesse et vie associative 93 -->
 
 Les expérimentations financées par le FEJ donnent lieu à la production systématique de rapports finaux d’évaluation qui doivent être transmis dans les trois mois suivant le terme de l'expérimentation. Les premiers rapports finaux des expérimentations ont été produits fin 2011. Ces rapports sont analysés par l'équipe d'animation du Fonds d'expérimentation pour la jeunesse, service de la DJEPVA, avant d'être publiés et mis à disposition sur le site  www.experimentation.jeunes.gouv.fr
 
@@ -2954,7 +2867,6 @@ Les expérimentations financées par le FEJ donnent lieu à la production systé
 Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’évaluer, selon des modalités précises, des dispositifs innovants concourant à l’autonomie des jeunes, dans l’optique de la mise en place de nouvelles politiques publiques en direction des jeunes. Le FEJ fonctionne principalement sur le mode d’appels à projets portant sur des thématiques ciblées. L’évaluation externe et scientifique de ces projets, si possible contrôlée, fait partie intégrante des conditions de sélection des projets financés (une évaluation « contrôlée » reposant sur l’observation d’un groupe test et d’un groupe témoin ne bénéficiant pas du dispositif). Les premiers projets étant arrivés à leur terme dès 2012 un travail de capitalisation des enseignements a été mis en œuvre par l’équipe d’animation du fonds d’expérimentation pour la jeunesse, à partir de l’analyse des rapports finaux transmis par les porteurs de projets et les évaluateurs. Ces rapports sont rendus publics sur le site internet du FEJ (www.experimentation.jeunes.gouv.fr). L’indicateur 4.1 est un indicateur de bonne gestion mesurant la capacité des services à analyser les rapports et à les rendre publics pour une appropriation la plus large possible des décideurs publics et des acteurs de jeunesse. Ainsi, au 31 décembre 2013, ce sont 193 rapports finaux d’évaluation qui ont été publiés sur les 303 rapports finaux attendus sur l’ensemble des expérimentations soutenues par le FEJ jusqu’en 2016, soit 64% (sous-indicateur 4.1.1). Egalement au 31 décembre 2013, ce sont 98 rapports finaux d’évaluation qui ont été rendus publics après analyse sur 127 rapports reçus depuis le 1er octobre 2012, soit 77% (sous indicateur 4.1.2). Dans le PAP 2014, les objectifs de performance ayant été redéfinis, cet indicateur a également été supprimé.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2997,7 +2909,6 @@ Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 95 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3032,7 +2943,6 @@ Le fonds d’expérimentations pour la jeunesse (FEJ) permet de soutenir et d’
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3050,7 +2960,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 97 -->
 
 <!-- tableau id=p097-t236 pages=97 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3083,7 +2992,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3130,7 +3038,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 99 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -3206,20 +3113,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 99 -->
 
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Jeunesse et vie associative Programme n° 163 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 [^5]: 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 163 Jeunesse et vie associative 101 -->
 
 <!-- tableau id=p101-t150 pages=101 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -3236,7 +3139,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3271,7 +3173,6 @@ Les crédits ouverts en LFI ont évolué en cours d’année du fait des reports
 -augmentation de 15 003 395 € en AE et 15 647 343 € en CP par arrêté du 28 mars 2013 portant report de crédits ; le montant de ce report, autorisé par l’article 70 de la loi de finances pour 2013 (loi n° 2012-1509 du 29 décembre 2012), comprend un rétablissement de crédits de l’action 4 de 15 M€ en AE et CP effectué au cours de la gestion 2012 ; - augmentation de 600 000 € en AE et en CP par décret de transfert n° 2013-773 du 26 août 2013 en provenance des programmes 214 « Soutien à la politique de l’éducation nationale », 185 « Diplomatie culturelle et d’influence », 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » et 231 « Vie étudiante » ; elle correspond à une contribution de quatre ministères (d’un montant identique de 0,15 M€) en vue de l’augmentation du budget de l’Office franco-allemand pour la jeunesse (OFAJ) décidée dans le cadre du 50ème anniversaire du traité de l’Elysée ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 103 -->
 
 -augmentation de 301 000 € en AE et en CP par décret de transfert n° 2013-1045 du 20 novembre 2013, il s’agit de crédits ouverts à titre non reconductible ; - augmentation de 151 000 € en AE et en CP par la loi de finances rectificative pour 2013 (loi n° 2013-1284 du 29 décembre 2013) ; il s’agit là encore de crédits ouverts à titre non reconductible.
 
@@ -3288,7 +3189,6 @@ Les principaux écarts avec le PAP 2013 s’expliquent par les choix effectués 
 La dotation initiale de la ligne « Service civique » a été complétée par le report de 15 M€ en AE et en CP issus d’un rétablissement de crédits de l’action 4 effectué au cours de la gestion 2012. Cette ligne a également supporté, en février 2013, la mise en réserve complémentaire du programme (à hauteur de 9,2 M€ en AE et en CP) puis a bénéficié, en novembre 2013, d’un abondement par dégel de la réserve de précaution (à hauteur de 22,77 M€ en AE et en CP).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3409,14 +3309,12 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^13]: 13 024
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 105 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des restes à payer est très faible par rapport au montant des crédits ouverts. Il est principalement constitué de factures parvenues tardivement ou pour lesquelles le service fait est intervenu début 2014. Les reports de crédits permettront de couvrir la quasi-totalité des restes à payer
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3457,7 +3355,6 @@ Promotion de la vie associative : 0,31 M€ en AE et en CP Ce montant correspond
 associative ; 4 conventions pluriannuelles d’objectifs (CPO) sont en cours d’exécution et 8 conventions annuelles ont été conclues par l’administration centrale ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 107 -->
 
 - 1,09 M€ en AE et en CP versés à 149 centres de ressources et d’information des bénévoles labellisés (CRIB) ; le soutien aux dirigeants bénévoles dans leurs tâches et démarches administratives, comptables et juridiques, s’effectue au moyen de subventions d’appui au fonctionnement, versées par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (Fonjep), en vue du financement de certains personnels salariés des CRIB (du montant initialement prévu de 1,1 M€ a été déduit un reliquat de la gestion 2012 de 0,01 M€).
 
@@ -3488,7 +3385,6 @@ Le Fonds de développement de la vie associative (FDVA) est un fonds destiné à
 Ces crédits ont été utilisés en soutien logistique aux activités du programme : organisation de colloques et de séminaires, études diverses liées aux dispositifs de jeunesse et d’éducation populaire.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### Échanges internationaux des jeunes : 0,08 M€ en AE et 0,09 M€ en CP
 
@@ -3524,7 +3420,6 @@ Les politiques de jeunesse comme celles qui accompagnent l’éducation populair
 Les subventions accordées par le ministère dans le cadre des politiques partenariales locales prennent majoritairement la forme de transferts à des associations. Il s’agit pour moitié de projets intéressant le milieu urbain. - 0,82 M€ en AE et en CP ont permis d’accorder des bourses individuelles à des stagiaires préparant le BAFA ou le BAFD, diplômes non professionnels d’encadrement des centres de vacances et de loisirs. Ce dispositif bénéficie en priorité aux publics les plus en difficulté. Les candidats éligibles à une bourse sont principalement des lycéens et des étudiants boursiers, des candidats dont les parents ne sont pas imposables, des demandeurs d’emplois non indemnisés et des bénéficiaires du RSA socle.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 109 -->
 
 -5,54 M€ en AE et en CP ont été consacrés à l’aide que le ministère apporte aux 28 centres d’information jeunesse (CRIJ), en fonction du nombre de jeunes de 15 à 28 ans de la région et du nombre de départements de la région dans laquelle le CRIJ a son siège. Cette aide est destinée à permettre l’accueil des jeunes ainsi que la coordination et l’animation des acteurs infra régionaux du réseau information jeunesse par le financement de documentations, de formations des personnels et d’actions concertées du réseau.
 
@@ -3541,7 +3436,6 @@ Soutien à la structuration de l’emploi associatif : les subventions destinée
 Par ailleurs, 0,08 M€ en AE et en CP ont permis d'attribuer à des associations dont le siège est situé à Saint-Pierre-et-Miquelon et en Polynésie française des subventions pour le même objectif, par l'intermédiaire de ces collectivités territoriales. Soutien national aux associations agréées jeunesse et éducation populaire : 8,03 M€ en AE et en CP (transferts aux autres collectivités) ont été consacrés au soutien à des actions conduites dans les domaines traditionnels de la jeunesse et de l’éducation populaire. Les fédérations, coordinations et associations disposant d’un agrément national de jeunesse et d’éducation populaire, développent au bénéfice de leurs réseaux des fonctions d’information, de formation, de coordination et d’impulsion et sont à ce titre des acteurs fondamentaux et structurants du domaine. La subvention allouée par le ministère a notamment pour objet de soutenir des actions fédératives à caractère collectif ou d’appui méthodologique aux associations locales s’inscrivant dans les priorités du ministère. Les associations subventionnées sont ainsi intervenues en direction de la jeunesse et/ou ont développé des actions intergénérationnelles dans des domaines relatifs aux loisirs de proximité (scoutisme, chantiers de jeunes, maisons des jeunes et de la culture), au développement de la citoyenneté et à la prévention. Des actions en direction de publics spécifiques (handicapés), en faveur de l’engagement au service de l’intérêt général (solidarité nationale ou internationale) et de formation des animateurs ont également été soutenues.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Jeunesse et vie associative Programme n° 163 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p110-t142 pages=110 -->
 - **Titre** : En 2013, 181 associations ont reçu une subvention de l’administration centrale du ministère selon la répartition suivante :
@@ -3583,7 +3477,6 @@ Service civique : 135,38 M€ en AE et 135,58 M€ en CP Dépenses de fonctionne
 Subventions pour charges de service public : 134,02 M€ en AE et en CP ont été versés à l'Agence de service civique (ASC). Le montant de la subvention pour charges de service public inscrite en LFI 2013 a été complété par le versement d’une ressource complémentaire issue d’un report de crédits et par un versement issu d’un rétablissement de crédits en provenance du fonds d’expérimentations pour la jeunesse (crédits spécifiquement fléchés sur des expérimentations en faveur de la jeunesse qui se sont révélées moins coûteuses que prévu).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 163 Jeunesse et vie associative 111 -->
 
 Cette subvention est consacrée au financement des dépenses de fonctionnement et d'intervention de l'ASC. Concernant les dépenses de fonctionnement, il s'agit du financement des charges de personnel (16 ETPT) de l'ASC, de la partie de la formation civique et citoyenne prise directement en charge par l’Agence (marché relatif à la formation des jeunes aux premiers secours - PSC 1) et de la formation des tuteurs de service civique. Concernant les dépenses d'intervention, qui constituent l’essentiel de cette ligne, il s'agit :
 
@@ -3617,7 +3510,6 @@ Un appel à projets de la programmation 2013-2016 a permis la sélection de huit
 En 2013, le FEJ a connu une exécution en recettes de 2,58 M€ correspondant essentiellement aux contributions ultra-marines versées dans la cadre de la loi d’orientation et de développement en outre-mer (LODEOM). Un rétablissement de crédits de 8 M€ a été effectué au profit du programme 163. En dépenses, l’exécution s’élève à 19 M€.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2013 -->
 
 ## OPÉRATEURS
 
@@ -3651,7 +3543,6 @@ S'agissant des subventions pour charges de service public, l'exécution 2013 des
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2013 fait référence aux plafonds votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificative 2013.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 113 -->
 
 <!-- tableau id=p113-t150 pages=113 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3665,7 +3556,6 @@ S'agissant des subventions pour charges de service public, l'exécution 2013 des
 (*) Source : plafond voté en LFI 2012 ou le cas échéant en LFR pour la prévision et RAP 2012 pour la réalisation
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3674,7 +3564,6 @@ S'agissant des subventions pour charges de service public, l'exécution 2013 des
 Le groupement d’intérêt public (GIP) dénommé « Agence du service civique » a été créé pour une durée de cinq ans par le décret n°2010-485 du 12 mai 2010. L’État, l’Agence nationale pour la cohésion sociale et l’égalité des chances (Acsé), l’Institut national de la jeunesse et de l’éducation populaire (INJEP) et l’association France Volontaires en sont membres. Chacun d’eux apporte une contribution au GIP chaque année, l’Injep et France Volontaires par la valorisation d’apports conceptuels, l’Acsé par la mise à disposition à titre gratuit de deux agents. Les missions de l’Agence du service civique (ASC) ont été précisées par la loi n°2010-241 du 10 mars 2010. Outre la définition des orientations stratégiques et des missions prioritaires du service civique, l’Agence, qui agrée les structures au plan national pour l’accueil de jeunes en service civique, est chargée du soutien financier apporté par l’État, par l’intermédiaire de l’Agence de services et de paiement (ASP), pour l’accueil des volontaires (indemnités versées aux volontaires, une part de la couverture sociale des jeunes, aide aux structures d’accueil des jeunes engagés). Au plan local, ce sont les délégués territoriaux de l’Agence, soit les préfets de région (les directions régionales de la jeunesse, des sports et de la cohésion sociale) qui agréent les organismes locaux pour l’accueil de jeunes en service civique. Le contrat de performance conclu pour les années 2012 à 2014 a pour objet de définir les modalités de versement de la subvention pour charges de service public allouée par le ministère pour le financement des dépenses d’intervention et de fonctionnement de l’ASC. Il conditionne le versement de la subvention à l’établissement d’un compte rendu, l’atteinte des objectifs étant mesurée par des indicateurs tant quantitatifs en vue d’une optimisation des agréments accordés que qualitatifs (satisfaction des acteurs et mixité sociale). L’exécution financière fait également l’objet d’un bilan au 31 juillet de chaque exercice. La convention de mutualisation et de remboursement entre la direction financière des achats et des services (DFAS) du ministère et l’ASC, qui a pour objet le remboursement par cette dernière des prestations relatives au fonctionnement courant et à la mise à disposition des locaux, permet de rationaliser les prestations liées au fonctionnement de l’Agence. La convention entre l’Agence de services et de paiement, l’ASC et le ministère chargé de la jeunesse et de la vie associative en vue d’élaborer un extranet de gestion vise quant à elle à améliorer les procédures de gestion du service civique entre les organismes d’accueil agréés, l’ASC et l’ASP. Dans le même esprit, l’Agence a lancé en janvier 2013 une consultation pour mettre à l’étude la dématérialisation des processus et échanges documentaires entre les différents acteurs impliqués dans la gestion des contrats de service civique (de la signature du contrat du jeune à sa prise en charge financière par l’ASP). Susceptible de générer des gains en gestion liés à la dématérialisation, cette mesure permettra également à l’Agence d’améliorer son suivi du nombre de contrats signés et du montant des indemnités versées. L'ASC a assuré la poursuite de la montée en charge du dispositif en conciliant des objectifs tant quantitatifs - nombre de missions et développement de celles-ci dans des secteurs jugés prioritaires - que qualitatifs - accessibilité du service civique à toutes les catégories de la population et développement de la mixité sociale. L’Agence a également travaillé à la valorisation du service civique dans les cursus ultérieurs du jeune. Dans ce cadre, l’Agence du service civique et ses référents locaux accompagnent une dizaine d’universités dans la mise en place de modalités de valorisation. Une reconnaissance est également prévue par certaines entreprises dans le cadre de leurs procédures de recrutement. Enfin, la mobilisation de l’Agence dans la stratégie de lutte contre le décrochage scolaire a permis à 3 088 jeunes en situation de décrochage scolaire de réaliser une mission de service civique en 2013.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 115 -->
 
 <!-- tableau id=p115-t159 pages=115 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3724,7 +3613,6 @@ Analyse de l’évolution des crédits et justification des principaux écarts c
 (1) voté S’agissant des produits, l’Agence a bénéficié en 2013 d’une subvention de l’Etat à hauteur de 135 M€ dont 1,36 M€ de dépenses de communication réalisées par le programme 163 pour le compte de l’Agence. L’Agence a, par ailleurs, comptabilisé 1,26 M€ au titre des ressources propres et autres. Il s’agit de la contrepartie de la valorisation de la contribution des membres du GIP et de produits de gestion courante, notamment des annulations de charges de l’année 2012.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2013 -->
 
 S’agissant des charges, les dépenses de personnel de l’Agence constatées au 31 décembre 2013 sont conformes aux prévisions budgétaires avec un taux de consommation de 98 %. Les dépenses de fonctionnement sont inférieures aux prévisions, soit une baisse de 30 %, en raison, notamment, de la réduction du loyer de l’Agence (-0,17 M€), d’efforts en gestion ayant porté sur les dépenses de communication (-0,5 M€) et d’un montant de dépenses diverses plus faible que prévu (frais de déplacements et marché de formation des tuteurs notamment). Le poste « Intervention », de loin le plus important (96 %) du total des charges, représente les moyens financiers que l’ASC alloue à l’Agence de services et de paiement au titre de la prise en charge de l’indemnisation et de la couverture sociale des jeunes en service civique ainsi que des indemnités accordées aux structures d’accueil pour l’accompagnement des jeunes et le financement de leur formation civique et citoyenne. L’accroissement des dépenses de la ligne (+14 %) témoigne d’un fort dynamisme du dispositif qui a permis à 33 680 jeunes de réaliser une mission de service civique en 2013. A noter que la durée moyenne des missions de service civique constatée en 2013 s’est établie à 7,4 mois. Pour l’année 2013, l’ASC présente un résultat de fonctionnement excédentaire à hauteur de 0,318 M€. S’y ajoute l’amortissement du logiciel comptable, pour la dernière année, d’un montant de 0,08 M€, ce qui porte la capacité d’autofinancement de l’établissement à 0,326 M€. Cette somme est venue abonder le fonds de roulement de l’Agence, dont le montant s’établit à 2,4 M€ à la clôture de l’exercice 2013.
 
@@ -3757,7 +3645,6 @@ Avertissement
 Fonctionnement : 3 539 K€ - 8 K€ (dotation aux amortissements) = 3 531  K€ La ventilation des dépenses par destination s’appuie sur les priorités d’actions définies dans la convention d’objectifs et de moyens de l’Agence, elles se répartissent de la manière suivante : - dépenses de personnel : 15 % destinés à la communication pour la promotion du service civique, 1,4 % pour le contrôle et l’évaluation du service civique, 36 % pour le développement quantitatif et qualitatif de l’offre des missions de service civique, 21 % pour les fonctions support, 10 % pour l’indemnisation des volontaires et des structures d’accueil et 16 % pour le pilotage stratégique ;
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 117 -->
 
 -dépenses de fonctionnement (hors amortissements) : 53 % destinés à la communication pour la promotion du service civique, 17 % pour le contrôle et l’évaluation du service civique, 8 % pour le développement quantitatif et qualitatif de l’offre des missions de service civique et 23 % pour les fonctions support ; - dépenses d’intervention : l’indemnisation des volontaires et des structures d’accueil représentent 100 % des charges. Les dépenses relatives à l’indemnisation des volontaires et des structures d’accueil ainsi qu’à à la formation civique et citoyenne (131,5 M€), représentent 97 % des dépenses constatées. Il est à noter que les dépenses de communication, qui représentent 53 % des dépenses de fonctionnement, ont eu un fort impact sur la promotion du service civique, concourant ainsi à sa notoriété.
 
@@ -3782,7 +3669,6 @@ L’INJEP porte l’observatoire de la jeunesse dont les orientations sont valid
 Désigné comme Agence française du programme européen « Jeunesse en action » (AFPEJA) pour la période 2007-2013, l’INJEP est financé à ce titre par la Commission européenne pour la mise en œuvre du programme européen avec comme objectif le développement de la mobilité internationale des jeunes et de la citoyenneté européenne. L’agence est placée sous la tutelle du ministère chargé de la jeunesse qui établit tous les ans une « déclaration d’assurance » auprès de la Commission européenne prenant acte de la bonne mise en œuvre du programme ainsi que de la bonne gestion et utilisation des crédits européens.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2013 -->
 
 L’année 2013 est une année de transition entre le programme « Jeunesse en action », qui s’achève fin 2013, et la mise en œuvre du nouveau programme européen « Erasmus + » pour la période 2014-2020. Au titre de sa désignation comme agence française du programme européen, l’INJEP établira le bilan du programme pour la période 2007-2013.
 
@@ -3825,7 +3711,6 @@ Enfin, conformément aux dispositions de la circulaire du Premier ministre du 2 
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2013 OPÉRATEURS Programme n° 163 Jeunesse et vie associative 119 -->
 
 <!-- tableau id=p119-t131 pages=119 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3875,7 +3760,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Jeunesse et vie associative Programme n° 163 OPÉRATEURS PLR 2013 -->
 
 Fonctionnement : 881 K€ - 387 K€ (dotation aux amortissements et provisions) =494 K€ La ventilation des dépenses par destination s’appuie sur les priorités d’actions définies dans le contrat de performance de l’INJEP, elles se répartissent de la manière suivante : - dépenses de personnel : 20 % destinés à l’observation et à l’évaluation (études et interventions), 10 % aux missions de valorisation et de diffusion (publications, conférences…), 4 % aux missions liées à la documentation (ouvrages et ressources numériques), 21 % à l’administration générale, 7 % aux charges générales de personnel (formation, médecine), 12 % à la mise à disposition pour le PEJA et 26 % sont destinés à la gestion des programmes européens (PEJA SALTO, CATSAM, EUROMED) ; - dépenses de fonctionnement (hors amortissements et provisions) : 74 % proviennent du contrat de performance Etat-INJEP et des ressources propres et 26 % d’un budget spécifique alloué par l’Union européenne ; - dépenses d’intervention : les dépenses liées aux actions inscrites dans le programme européen « Jeunesse en action » (PEJA) représentent 95 % des dépenses d’intervention et 77 % des dépenses totales de l’organisme.
 
@@ -3892,7 +3776,6 @@ Fonctionnement : 881 K€ - 387 K€ (dotation aux amortissements et provisions)
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) La prévision 2013 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2013 ou, le cas échéant, en Loi de finances rectificatives 2013. Le nombre d’ETP n’a pas varié en 2013 et la prévision (61 ETP) a été entièrement réalisée.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 121 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3915,7 +3798,6 @@ L’analyse des coûts (art.27 de la LOLF) présente les dépenses et les coûts
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2013 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3963,7 +3845,6 @@ Les dépenses complètes par action du programme présentées ci-après incluent
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 123 -->
 
 ### ANALYSE DES DÉPENSES COMPLÈTES DES ACTIONS DE POLITIQUE PUBLIQUE
 
@@ -3978,7 +3859,6 @@ Le périmètre d’analyse des coûts des actions du programme 163 « Jeunesse e
 La dépense complète du programme 163 réalisée en 2013 s’élève à 360,4 M€ ; les dépenses de soutien constituent 32 % de cette dépense, soit une part stable par rapport à celle prévue en LFI 2013 (33 %). Ce montant est supérieur de 14,5 % à la dépense complète de 2012, essentiellement en raison de la hausse du budget propre du programme, qui est passé de 199 M€ à 244,6 M€. Le programme 163 bénéficie de 11,8 % des crédits déversés depuis le programme 124 dans le cadre de la CAC du RAP 2013.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Jeunesse et vie associative Programme n° 163 ANALYSE DES COÛTS PLR 2013 -->
 
 ### PRÉSENTATION DES COÛTS COMPLETS
 
@@ -4034,7 +3914,6 @@ Sont présentés ci-après, les éléments du programme qui illustrent la dimens
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2013 ANALYSE DES COÛTS Programme n° 163 Jeunesse et vie associative 125 -->
 
 ### ANALYSE DES COÛTS COMPLETS DES ACTIONS DE POLITIQUE PUBLIQUE
 

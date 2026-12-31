@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Contrôle de la circulation et du stationnement routiers
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission PRÉSENTATION DU COMPTE PLR 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -154,7 +151,6 @@ Les recettes engendrées grâce aux nouveaux équipements contribuent à l’am�
 Enfin, le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2016 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -189,7 +185,6 @@ Enfin, le CAS contribue au désendettement de l’État, une partie du produit d
 En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d’encaissements de recettes plus élevés par rapport aux prévisions établies en la loi de finances initiale. Le solde comptable s’élève ainsi en fin d’année à 878 M€.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Contrôle de la circulation et du stationnement routiers ÉQUILIBRE DU COMPTE ET RECETTES Mission 11 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -207,7 +202,6 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -244,7 +238,6 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Contrôle de la circulation et du stationnement routiers RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -268,7 +261,6 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contrôle de la circulation et du stationnement routiers Mission RÉCAPITULATION DES CRÉDITS PLR 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -295,7 +287,6 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 751 -->
 
 # Radars
 
@@ -311,7 +302,6 @@ En 2016, le solde budgétaire du compte s’est élevé à 79,4 M€ en raison d
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Radars Programme n° 751 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -346,7 +336,6 @@ Par la suite, le Comité interministériel de la sécurité routière (CISR) a a
 - garantir une égalité devant la loi.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Programme n° 751 Radars 17 -->
 
 En 2016, le programme 751 a largement poursuivi la mise en œuvre des mesures du CISR :
 
@@ -371,7 +360,6 @@ Le taux de disponibilité des équipements de contrôle automatisé des vitesses
 ### INDICATEUR 1.3 Disponibilité des radars
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Radars Programme n° 751 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -407,7 +395,6 @@ Commentaires techniques
 Source des données : Agence nationale de traitement automatisé des infractions (ANTAI). Mode de calcul : (1) Rapport entre le nombre d’avis de contravention (ACO) adressés au cours de l’année aux contrevenants conduisant un véhicule ayant une immatriculation française et le nombre de plaques d’immatriculation reconnues comme françaises plus une estimation des plaques françaises parmi les plaques non reconnues. (2) Rapport entre le nombre d’ACO adressés au cours de l’année aux contrevenants conduisant un véhicule ayant une immatriculation étrangère et relevant d’un pays partenaire et le nombre de plaques d’immatriculation reconnues de ces mêmes pays, plus une estimation des plaques des pays partenaires parmi les plaques les non reconnues.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 751 Radars 19 -->
 
 Les pays partenaires sont ceux échangeant les données d’immatriculation avec la France au titre des infractions routières. On dénombre 9 pays partenaires en 2016 : la Belgique, la Suisse, le Luxembourg, l’Allemagne, Pays-Bas, l’Espagne, la Pologne, la Roumanie et l’Italie (nouveau pays). Ils étaient au nombre de 3 en 2013 (Belgique, Suisse et Luxembourg), de 5 en 2014 (nouveaux pays : Allemagne et Pays-Bas) et de 8 en 2015 (nouveaux pays : Espagne, Pologne et Roumanie).
 
@@ -448,7 +435,6 @@ Le taux de disponibilité moyen des radars en 2016 (92,5 %) est en hausse et tr�
 Un retour à la normale du taux de disponibilité a pu être constaté en décembre 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -491,7 +477,6 @@ Un retour à la normale du taux de disponibilité a pu être constaté en décem
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 21 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -526,7 +511,6 @@ Un retour à la normale du taux de disponibilité a pu être constaté en décem
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Radars Programme n° 751 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -551,7 +535,6 @@ Un retour à la normale du taux de disponibilité a pu être constaté en décem
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 751 Radars 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -590,7 +573,6 @@ Un retour à la normale du taux de disponibilité a pu être constaté en décem
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -639,7 +621,6 @@ Le montant des crédits ouverts pour 2016 était de 221,59 M€ en AE et 233,16 
 - En LFR de fin d'année, 1,17 M€ en AE ont été ouverts et 18,83 M€ de CP ont été annulés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 25 -->
 
 <!-- tableau id=p025-t165 pages=25 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -654,7 +635,6 @@ Le montant des crédits ouverts pour 2016 était de 221,59 M€ en AE et 233,16 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -690,7 +670,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -699,7 +678,6 @@ Les engagements non couverts par des paiements fin 2016 (90,74 M€) sont essent
 En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2016 afin d’assurer une couverture des premiers mois de l’année 2017 de manière à éviter toute rupture d’activité jusqu’au rattachement effectif des recettes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -743,7 +721,6 @@ Au 31 décembre 2016, 4 398 appareils étaient déployés :
 - 706 dispositifs de contrôle de franchissement des feux rouges, soit 6 équipements en moins par rapport à 2015 ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 29 -->
 
 - 80 dispositifs de contrôle de franchissement de passage à niveau, soit 4 équipements supplémentaires par rapport à 2015 ;
 
@@ -786,7 +763,6 @@ Les dépenses de fonctionnement relevant, en 2016, de l’action 01 s’élèven
 Le poste « maintien en condition opérationnelle » recouvre les dépenses de maintenance préventive (nettoyage des vitres et vérifications réglementaires), les dépenses de maintenance curative pour faire face aux pannes et aux accidents, ainsi que celles liées à l’évolution des logiciels. Ce poste intègre également les dépenses relatives au traitement du vandalisme. Le coût de l’intégration de la fonctionnalité « doubles-sens » à certains radars fixes du parc a également été imputé sur ce poste. Enfin, sont également financées au titre de la maintenance des radars pédagogiques les opérations de « dépose » des équipements en amont de radars fixes et de « repose » d’une partie de ces équipements dans les zones dangereuses. 45,77 M€ en AE et 47,14 M€ en CP ont été exécutés en fonctionnement mais aussi 0,69 M€ en AE et 4,95 M€ en CP en investissement. Le montant total de la dépense (tous titres confondus) est de 46,46 M€ en AE et de 52,09 M€ en CP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p030-t144 pages=30 -->
 - **Titre** : La répartition des dépenses par type d’équipement est la suivante :
@@ -846,7 +822,6 @@ Le poste « pilotage du déploiement et du maintien en condition opérationnelle
 - l’assistance à maîtrise d’ouvrage confiée à des prestataires chargés de coordonner les différents acteurs des marchés, d’assurer le suivi financier ainsi que celui des stocks des pièces de rechange.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 31 -->
 
 Ces dépenses correspondent aux dépenses transverses relatives à la fois au déploiement et à la maintenance des dispositifs de contrôle. Il s’agit en particulier :
 
@@ -900,7 +875,6 @@ Les dépenses d’investissement relevant, en 2016, de l’action 01 s’élève
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### 2. Déploiement des nouveaux dispositifs de contrôle : 7,08 M€ en AE et 18,33 M€ en CP
 
@@ -953,7 +927,6 @@ Le montant que le programme 751 devait verser à l’Agence avait été fixé à
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Programme n° 751 Radars 33 -->
 
 Ce poste de dépenses porte la subvention pour charges de service public versée à l’ANTAI au titre des charges liées à l’exploitation du Centre national de traitement (CNT) de Rennes. Ces crédits permettent de financer le fonctionnement courant du Centre, ainsi que l’éditique et l’affranchissement des différents documents issus de la chaîne du contrôle automatisé. Ils permettent également de financer les dépenses liées au traitement des courriers adressés au CNT.
 
@@ -995,7 +968,6 @@ Le budget de fonctionnement consacré au financement de ce poste de dépenses a 
 Le budget initial a été revu à la hausse pour permettre le lancement de campagnes de communication supplémentaires. Au bilan, les dépenses de l’année sur ce poste ont, comme les années précédentes, couvert l’achat d’espaces publicitaires et la création de films préventifs pour des campagnes sur les dangers de la vitesse au volant.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Radars Programme n° 751 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### Fonctionnement de la Trésorerie du contrôle automatisé (TCA) de Rennes : 4,2 M€ en AE=CP
 
@@ -1026,7 +998,6 @@ Depuis la LFI 2013, le programme 751 prend à sa charge une partie des dépenses
 Une partie du budget des études (1 M€ en AE et 0,57 M€ en CP) a été exécutée sur du titre 6, les conventions de partenariat avec les établissements du réseau scientifique et technique ayant donné lieu à versement de subventions.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 752 -->
 
 # Fichier national du permis de conduire
 
@@ -1042,7 +1013,6 @@ Une partie du budget des études (1 M€ en AE et 0,57 M€ en CP) a été exéc
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fichier national du permis de conduire Programme n° 752 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1063,7 +1033,6 @@ Le responsable de programme s’appuie, pour l’exercice de sa fonction, sur le
 ### INDICATEUR 1.1 Nombre total de lettres de restitution et de retrait de points
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fichier national du permis de conduire Programme n° 752 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1095,7 +1064,6 @@ Entre 2015 et 2016, le nombre de lettres de restitution de points a légèrement
 La ventilation en deux sous-indicateurs (depuis 2013) vise à permettre des corrélations entre les retraits et les restitutions de points, autrement dit entre le volet « sanction » et le volet « prévention » de la politique de sécurité routière, même si l’évolution du sous-indicateur relatif au nombre de lettres de retrait de points est la plus importante à suivre. L’enjeu est que le nombre de lettres de retrait de points et corrélativement, mais avec un décalage dans le temps, le nombre de lettres de restitution de points baissent sous l’effet d’une amélioration du comportement des titulaires du permis de conduire sur les routes. Cette amélioration ne peut être suivie finement que par la mise en parallèle des deux sous-indicateurs qui traduisent bien cette évolution, même si des fluctuations sont constatées d’une année sur l’autre, et doivent permettre de mettre en exergue la tendance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1130,7 +1098,6 @@ La ventilation en deux sous-indicateurs (depuis 2013) vise à permettre des corr
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fichier national du permis de conduire Programme n° 752 39 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1157,7 +1124,6 @@ La ventilation en deux sous-indicateurs (depuis 2013) vise à permettre des corr
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fichier national du permis de conduire Programme n° 752 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1179,7 +1145,6 @@ La ventilation en deux sous-indicateurs (depuis 2013) vise à permettre des corr
 (*) y.c. FDC et ADP
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fichier national du permis de conduire Programme n° 752 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1200,7 +1165,6 @@ La ventilation en deux sous-indicateurs (depuis 2013) vise à permettre des corr
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1237,7 +1201,6 @@ La dotation prévue pour 2016 en LFI est de 20,54 M€.
 Le programme 752 a fait l’objet d’un mouvement réglementaire avec le report sur 2016 des crédits non consommés en 2015 pour des montants de 3 694 726 € en AE et 8 559 336 € en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fichier national du permis de conduire Programme n° 752 43 -->
 
 <!-- tableau id=p043-t161 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1273,7 +1236,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1288,7 +1250,6 @@ Les restes à payer que présente le programme 752 en fin de gestion 2016 (5,29 
 - Conduite et mise en œuvre du projet d’évolution : 1,14 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fichier national du permis de conduire Programme n° 752 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1336,7 +1297,6 @@ Ce poste porte également les dépenses de fonctionnement du service du fichier 
 - les dépenses liées au fonctionnement du SNPC et à l’assistance à maîtrise d’ouvrage pour la conception d’un nouveau système d’information : 4 594 127 € en AE et 4 727 332 € en CP Les dépenses de fonctionnement liées au maintien en condition opérationnelle et à la tierce maintenance applicative du SNPC, ainsi qu’à l’assistance à maîtrise d’ouvrage pour la conception d’un nouveau système d’information se sont élevées à 3,16 M€ en AE et 3,38 M€ en CP.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fichier national du permis de conduire Programme n° 752 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1374,7 +1334,6 @@ Au titre des dépenses informatiques, ont été financés en 2016 :
 L’écart en AE et CP sur l’exécution budgétaire 2016 s’explique par un report d’environ 1 M€ de CP sur l’exercice 2017 sur le projet « Plan préfectures nouvelle génération » (PPNG) et les évolutions réglementaires et fonctionnelles indispensables du SNPC.
 
 <!-- p. 47 -->
-<!-- entete-page: PROGRAMME 753 -->
 
 # Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
@@ -1391,7 +1350,6 @@ L’écart en AE et CP sur l’exécution budgétaire 2016 s’explique par un r
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1422,7 +1380,6 @@ Le délégué à la sécurité et à la circulation routières, responsable de p
 ### INDICATEUR 1.1 Taux de transformation des messages d'infraction émis par les dispositifs de verbalisation électronique en avis de contravention (immatriculations françaises et étrangères)
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du OBJECTIFS ET INDICATEURS DE PERFORMANCE stationnement routiers Programme n° 753 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1457,7 +1414,6 @@ Ce ration intègre depuis la réalisation 2015 le nombre de paiements immédiats
 Le ratio ACO / MIF est stable par rapport à 2015 à 97,5 %. Ce ratio intègre depuis la réalisation 2015 le nombre de paiements immédiats (16 534 en 2015 et 43 782 en 2016).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1492,7 +1448,6 @@ Le ratio ACO / MIF est stable par rapport à 2015 à 97,5 %. Ce ratio intègre d
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES stationnement routiers Programme n° 753 51 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1519,7 +1474,6 @@ Le ratio ACO / MIF est stable par rapport à 2015 à 97,5 %. Ce ratio intègre d
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p052-t237 pages=52 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1537,7 +1491,6 @@ Le ratio ACO / MIF est stable par rapport à 2015 à 97,5 %. Ce ratio intègre d
 (*) y.c. FDC et ADP
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1582,7 +1535,6 @@ La dotation prévue dans le projet de loi de finances pour 2016 (26,2 M€) n’
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p054-t161 pages=54 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1618,14 +1570,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du JUSTIFICATION AU PREMIER EURO stationnement routiers Programme n° 753 55 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE=CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1657,7 +1607,6 @@ Ces crédits ont permis à l’Agence de financer les dépenses de fonctionnemen
 Le détail de ces dépenses est donné dans la partie « Opérateurs » du présent document (cf. infra).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 57 -->
 
 ## OPÉRATEURS
 
@@ -1691,7 +1640,6 @@ En 2016, 26,2 M€ de subvention pour charges de service public a été versé �
 L’évolution des ETPT par rapport à 2015 s’explique par les nouveaux recrutements intervenus dans le cadre du plafond fixé pour l’ANTAI.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p058-t138 pages=58 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -1716,7 +1664,6 @@ Schéma d’emplois 2016 en ETP 4 6
 Contrairement au montant indiqué dans le tableau « emplois des opérateurs », au 31 décembre 2015, l’effectif de l’ANTAI s’établissait à 25 ETPT et non 22. En 2016, le schéma d'emplois a été conforme à la prévision, soit +6 ETPT. Au 31 décembre 2016, l’effectif de l’ANTAI s’établissait en conséquence à 31 ETPT pour un plafond d’emplois de 32 ETPT, dont 26 ETPT directement rémunérés par l’agence et 5 ETPT faisant l'objet d'une convention spécifique avec le ministère de l’intérieur. Par ailleurs, 2 ETP sont mis à disposition de l’agence contre remboursement. Le décalage entre le plafond d’emplois autorisé (32 ETPT) et son exécution (31 ETPT) s’explique par des vacances de poste infra annuelles.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 59 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1752,7 +1699,6 @@ L’année 2016 est ainsi marquée par une très forte progression de la product
 L’agence a par ailleurs notifié en 2016 le marché de réalisation, d’exploitation, de maintenance et de support du système d’information pour le traitement des forfaits post stationnement (FPS) et renouvelé le marché portant sur le centre de ressources et de contacts (centre d’appels).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2016 -->
 
 ### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -1820,7 +1766,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 61 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -1845,7 +1790,6 @@ Par ailleurs, l’année 2016 a été marquée par le lancement du marché relat
 En termes d’autorisations d’engagement, l’exécution comprend sur cette destination les deux premières commandes liées à ce marché (prestations forfaitaires de spécifications, de conception, d’acquisition et d’installation des environnements), soit 3,27 M€. En revanche, aucune exécution en crédits de paiement n’est constatée compte tenu de la date de notification du marché intervenue le 30 septembre 2016.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p062-t149 pages=62 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -1895,7 +1839,6 @@ Elles représentent un niveau particulièrement élevé en 2016 en raison de la 
 La trajectoire financière de l’agence s’est par ailleurs inscrite dans le cadre de la politique de maîtrise de la dépense publique au travers de l’allotissement du principal marché. Le passage d’un marché unique pour le centre national de traitement à 8 lots s’est ainsi traduit par des réductions de coûts significatives qui ont permis d’absorber sans subvention complémentaire la très forte augmentation d’activité en 2016.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 Contrôle et modernisation de la politique de la circulation et du OPÉRATEURS stationnement routiers Programme n° 753 63 -->
 
 ### Les dépenses d’investissement : 1,57 M€ en CP (1,4 % des dépenses)
 
@@ -1949,7 +1892,6 @@ Bien qu’inférieures aux dépenses prévues au budget initial (2,2 M€), les 
 S’agissant de l’exercice 2016 et comparativement au budget initial, le solde budgétaire présente en définitive un excédent compte tenu du report à 2017 d’un certain nombre de projets d’investissement.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 OPÉRATEURS PLR 2016 -->
 
 <!-- tableau id=p064-t162 pages=64 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -1970,7 +1912,6 @@ Au 31 décembre 2016, l’effectif de l’ANTAI s’établissait à 31 EPT pour 
 L’ensemble des recrutements autorisés (+6 ETPT en LFI 2016) ont été réalisés. Le décalage entre le plafond d’emplois autorisé (32 ETPT) et son exécution (26 ETPT) s’explique par des vacances de poste infra annuelles.
 
 <!-- p. 65 -->
-<!-- entete-page: PROGRAMME 754 -->
 
 # Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
@@ -1985,7 +1926,6 @@ L’ensemble des recrutements autorisés (+6 ETPT en LFI 2016) ont été réalis
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1996,7 +1936,6 @@ Le programme 754 « Contribution à l'équipement des collectivités territorial
 La liste des opérations susceptibles d’être financées par le produit des amendes de la circulation a été définie de manière relativement large, afin de laisser aux communes, aux EPCI et aux départements une plus grande latitude dans le choix des opérations à financer en matière de sécurité routière, de circulation routière et de transports en commun. Les collectivités territoriales sont en effet les mieux à même d’identifier les besoins prioritaires au plan local. La sécurité routière est ainsi améliorée grâce aux projets innovants en matière d’infrastructures routières et de modes de transport qui sont financés par un grand nombre de collectivités territoriales.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2031,7 +1970,6 @@ La liste des opérations susceptibles d’être financées par le produit des am
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2058,7 +1996,6 @@ La liste des opérations susceptibles d’être financées par le produit des am
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 l'amélioration des transports en commun, de la sécurité et de la circulation PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'équipement des collectivités territoriales pour Programme n° 754 routières 69 -->
 
 <!-- tableau id=p069-t237 pages=69 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2075,7 +2012,6 @@ La liste des opérations susceptibles d’être financées par le produit des am
 (*) y.c. FDC et ADP
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2112,7 +2048,6 @@ La liste des opérations susceptibles d’être financées par le produit des am
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 71 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2155,7 +2090,6 @@ Les crédits non utilisés en 2016 s’élèvent à 609 945 321 € en AE et 608
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p072-t161 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2191,7 +2125,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 l'amélioration des transports en commun, de la sécurité et de la circulation Contribution à l'équipement des collectivités territoriales pour JUSTIFICATION AU PREMIER EURO Programme n° 754 routières 73 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2225,7 +2158,6 @@ Les dépenses 2016 du programme 754 s’élèvent, à 637 279 391 € en AE et 6
 Les sommes affectées au programme 754 sont attribuées, aux communes et aux groupements de communes selon le nombre d’amendes dressées sur le territoire de chaque collectivité concernée au cours de l’exercice n-2, aux départements en fonction de la longueur de leur voirie, à la région Île-de-France et au Syndicat des transports d’Île-de-France.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en conseil d’État fixe les modalités de répartition des recettes des amendes et la destination des crédits. Ainsi, selon l'article R. 2334-12 de ce même code, les sommes allouées aux communes et à leurs groupements au titre des amendes de police (programme 754) doivent être utilisées au financement des opérations suivantes :
 
@@ -2234,7 +2166,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 - Pour la circulation routière : a) étude et mise en œuvre de plans de circulation ; b) création de parcs de stationnement ; c) installation et développement de signaux lumineux et de la signalisation horizontale ; d) aménagement de carrefours; e) différenciation du trafic; f) travaux commandés par les exigences de la sécurité routière; g) études et mise en œuvre d'expérimentations de zones d'actions prioritaires pour l'air prévues à l’article L. 228-3 du code de l’environnement.
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 755 -->
 
 # Désendettement de l'État
 
@@ -2249,7 +2180,6 @@ Par ailleurs, en application de l’article L 2334-25 du CGCT, un décret en con
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Désendettement de l'État Programme n° 755 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2262,7 +2192,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 Les recettes réellement encaissées en 2016 revenant au programme 755 se sont élevées à 440,5 M€, soit un montant identique à la LFI.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 77 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2295,7 +2224,6 @@ Les recettes réellement encaissées en 2016 revenant au programme 755 se sont �
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Désendettement de l'État Programme n° 755 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2322,7 +2250,6 @@ Les recettes réellement encaissées en 2016 revenant au programme 755 se sont �
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Désendettement de l'État Programme n° 755 79 -->
 
 <!-- tableau id=p079-t237 pages=79 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2340,7 +2267,6 @@ Les recettes réellement encaissées en 2016 revenant au programme 755 se sont �
 (*) y.c. FDC et ADP
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2373,7 +2299,6 @@ En application des dispositions de l’article 49 de la loi de finances initiale
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Désendettement de l'État Programme n° 755 81 -->
 
 <!-- tableau id=p081-t161 pages=81 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2409,7 +2334,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Désendettement de l'État Programme n° 755 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 

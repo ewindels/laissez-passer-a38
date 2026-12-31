@@ -65,7 +65,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits Pouvoirs publics Mission 7 -->
 
 # Récapitulation des crédits
 
@@ -107,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics Mission Récapitulation des crédits PLF 2024 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -169,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présidence de la République Pouvoirs publics Mission 9 -->
 
 # Présidence de la République
 
@@ -196,7 +193,6 @@ Les prévisions d’atterrissage budgétaire à fin 2023 établies avec les dire
 Ces prévisions à fin décembre 2023 tiennent compte des éléments inflationnistes conjoncturels qui impactent très fortement l’ensemble de nos dépenses. Parmi ces éléments, figurent notamment la hausse de dépenses inéluctables comme les prix de l’énergie (+1,1 M€), les effets en année pleine des mesures salariales 2022 et les mesures indiciaires applicables au 1er juillet 2023 (+1,2 M€) ainsi que la très forte activité présidentielle (+8 M€). La présidence a vu au même titre que les autres administrations publiques, un nombre croissant de demande de révision de prix dans le cadre de ses marchés publics.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pouvoirs publics Mission Présidence de la République PLF 2024 -->
 
 Afin de maîtriser ces dépenses 2023, ainsi que le niveau de prélèvement sur trésorerie, le dialogue de gestion 2023 s’est traduit par les propositions de mesures suivantes :
 
@@ -223,7 +219,6 @@ Au regard des crédits consommés au 30 juin 2023 s’élevant à 14,08 M€ en
 Les prévisions budgétaires 2024 s’appuient sur des hypothèses conjuguant un niveau soutenu d’activité et une gestion toujours rigoureuse des dépenses. Cette activité intense constatée depuis 2022, le contexte inflationniste et les mesures structurelles affectant les dépenses de personnel confortent la nécessité de solliciter une augmentation de la dotation de la présidence.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Présidence de la République Pouvoirs publics Mission 11 -->
 
 ### Les orientations et la construction du budget 2024
 
@@ -248,7 +243,6 @@ En effet, conformément aux recommandations de la cour des comptes dans son rapp
 Cela porterait alors la dotation globale pour 2024 à 122,6 M€ (+11 % par rapport au PLF 2023), pour un budget total de 125,1 M€ avec 2,5 M€ de recettes propres et sans prélèvement sur trésorerie.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics Mission Présidence de la République PLF 2024 -->
 
 <!-- tableau id=p012-t156 pages=12 -->
 - **Titre** : Présentation du budget 2024
@@ -295,7 +289,6 @@ Cela porterait alors la dotation globale pour 2024 à 122,6 M€ (+11 % par ra
 Un travail sur l’optimisation des recettes a permis de réaliser des projections volontaristes et ainsi de porter le montant des recettes propres à 2 546 000 euros (contre 1 600 000 euros en 2023), notamment grâce à la catégorie autres produits, regroupant entre autres la refacturation des voyages officiels, et des évènements.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présidence de la République Pouvoirs publics Mission 13 -->
 
 ### LES DÉPENSES
 
@@ -330,7 +323,6 @@ Ces dépenses présentées par destination se répartissent essentiellement en 
 \2. les dépenses liées à l’administration de la présidence : fournitures, ameublement, frais postaux, abonnements, documentation, dépenses de fluides, entretien et conservation des bâtiments, impôts et taxes, frais de télécommunications, équipements et licences informatiques, sécurité des personnes et des biens, action sociale interne.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics Mission Présidence de la République PLF 2024 -->
 
 Les dépenses de fonctionnement enregistreront une hausse de 6 % en CP entre 2023 et 2024. Cette augmentation s’explique principalement par un recalibrage réaliste des dépenses rattachées à l’action présidentielle. Recalibrage devenu indispensable compte tenu de l’augmentation en volume de cette activité par ailleurs directement concernée par le contexte inflationniste.
 
@@ -361,7 +353,6 @@ Les opérations d’investissement courant concernent : l’acquisition de mat�
 Cette année, les investissements immobiliers feront l’objet d’une dotation exceptionnelle estimée à 4,497 M€. La définition d’une politique pluriannuelle d’investissements immobilier 2024-2027 permet de lisser le montant annuel de ces dépenses, et de garantir un pilotage efficient des travaux.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présidence de la République Pouvoirs publics Mission 15 -->
 
 Cette augmentation, s’appuie sur un niveau toujours soutenu d’investissements pour sécuriser et entretenir les emprises.
 
@@ -395,7 +386,6 @@ Sans méconnaître les aléas liés au contexte inflationniste, et au contexte i
 En raison des projets conduits par la présidence de la République et des aléas exogènes évoqués supra, le montant de la dotation demandée pour le fonctionnement des services de la présidence de la République s’élève à 122 563 852 €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 # Assemblées parlementaires
 
@@ -422,7 +412,6 @@ Le budget du Sénat s’inscrit dans un cadre pluriannuel triennal, l’Assembl�
 Les produits d’exploitation dans la nomenclature budgétaire des Assemblées sont appelés « recettes budgétaires propres » à l’Assemblée nationale et « produits budgétaires divers » au Sénat. Les budgets des Assemblées ne comprennent pas, en ressources, les prévisions de produits financiers résultant du placement de la trésorerie et des disponibilités. Le montant de ces produits figure, en revanche, dans leurs comptes de résultat, soumis à certification et publiés.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 17 -->
 
 Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuvent différer de celles utilisées dans la comptabilité budgétaire de l’État et ne pas être identiques entre les deux Assemblées. Les dépenses sont présentées principalement par nature (achats, personnel…) et non par destination (les actions qu’elles permettent de mettre en œuvre). Les chiffres des emplois correspondent à des effectifs physiques, les Assemblées ne suivant pas leurs effectifs en équivalents temps plein (ETP) ou en en équivalents temps plein travaillés (ETPT) contrairement aux programmes compris dans le budget de l’État.
 
@@ -433,7 +422,6 @@ Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’
 [^1]: [1] Les deux magistrats désignés sont MM. Alain Levionnois, conseiller maître, et Thibault de Cacqueray, auditeur.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 ## Assemblée nationale
 
@@ -454,7 +442,6 @@ Le taux de consommation des crédits inscrits au budget initial s’est établi 
 Pour financer le solde de ses dépenses budgétaires non couvertes par la dotation de l’État (552,5 M€) et ses ressources budgétaire propres, l’Assemblée nationale a effectué un prélèvement sur ses disponibilités[3] à hauteur de 39,3 M€, contre 37,3 M€ en 2021 (+2 M€). Bien que le niveau exceptionnellement élevé des recettes budgétaires propres ait permis de ramener le déficit budgétaire à une niveau inférieur aux prévisions (-51,3 M€), le niveau très élevé de la consommation des crédits combiné à la dynamique de leur progression dans un contexte d’inflation, explique le maintien d’un prélèvement comparable à celui de 2021. Ce dernier était le plus élevé observé depuis
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 19 -->
 
 2017, année électorale, celui constaté en 2020 étant déjà lui-même élevé par comparaison avec les autres exercices.
 
@@ -477,7 +464,6 @@ Les recettes budgétaires propres sont attendues à 1,9 M€, en baisse de 3 
 [^3]: [3] De fait, les comptes de l’Assemblée nationale sont in fine à l’équilibre, alors que ses dépenses budgétaires sont nettement supérieures à ses recettes budgétaires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 Compte tenu des déficits accumulés en raison du gel de la dotation à 517,9 M€ entre 2012 et 2021, combinés aux effets directs et indirects de l’inflation, le Collège des Questeurs a décidé de solliciter une augmentation progressive de la dotation de l’État. Après une première hausse en 2022, exercice au cours duquel elle a été portée à 552,5 M€ (+6,7 %) pour faire face aux dépenses exceptionnelles liées au renouvellement de l’Assemblée, la dotation a été portée en 2023 au niveau des dépenses de fonctionnement, soit 571 M€ (+3,3 %), et indexée, pour les exercices suivants, sur le taux d’inflation.
 
@@ -498,7 +484,6 @@ Le tableau ci-après indique les principaux postes du budget et leur évolution 
 [^5]: [5] Décret n° 2023-519 du 28 juin 2023 portant majoration de la rémunération des personnels civils et militaires de l’État, des personnels des collectivités territoriales et des établissements publics d’hospitalisation.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 21 -->
 
 <!-- tableau id=p021-t153 pages=21 -->
 - **Titre** : Budget 2024 de l’Assemblée nationale (synthèse)
@@ -537,7 +522,6 @@ Les dépenses de fonctionnement seraient supérieures de 23,1 M€ à celles d
 Compte tenu de ressources budgétaires propres s’élevant à 1,9 M€, et d’une dotation de 607,6 M€, le solde budgétaire serait un déficit de 10,6 M€, en baisse de 28,7 M€ par rapport au déficit 2022. Cette évolution favorable est à rapprocher de la hausse de la dotation et à un effort de maîtrise des dépenses de fonctionnement qui, sans l’augmentation de la valeur du point d’indice de la fonction publique au 1er juillet 2023, auraient progressé moins vite que l’inflation (+1,9 %, contre une prévision d’inflation de 2,6 %). Le surcoût de la revalorisation du point d’indice représenterait à lui seul 5,35 M€, tandis que celui des autres mesures annoncées par le Gouvernement (par exemple l’attribution de 5 points supplémentaires à chaque agent public), non prises en compte dans le calcul de la dotation ni dans les crédits pour 2024, peut être estimé au moins à 1,8 M€.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 Le graphique ci-après présente l’évolution pluriannuelle des dépenses depuis 2012.
 
@@ -562,7 +546,6 @@ Les crédits pour charges parlementaires sont prévus à 341 M€, en hausse de
 - les frais de secrétariat des députés (130,8 M€), qui agrègent l’ensemble des dépenses de rémunération des collaborateurs parlementaires[6], ainsi que les charges afférentes (cotisations sociales, frais de formation, etc.), en hausse de 8 M€ (+6,5 %), en partie liée à l’augmentation de 1,5 % du point d’indice de la fonction publique à partir du 1er juillet 2023 ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 23 -->
 
 - l’avance de frais de mandat (39 M€), en hausse de 1,5 % (+574 100 €) par rapport à 2023 du fait de la revalorisation du point d’indice de la fonction publique ;
 
@@ -603,7 +586,6 @@ L’ordonnance portant loi organique n° 58-1210 du 13 décembre 1958 relative 
 [^7]: [7] L’effectif moyen des collaborateurs affectés aux 10 groupes politiques était de 145 en 2022 (contre 140 en 2020 et en 2021).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 La hausse des charges de voyages et déplacements des députés et des collaborateurs résulte d’une augmentation du coût des transports, notamment aériens, supérieure à l’inflation. Les charges de représentation (qui comprennent la quote-part revenant à l’Assemblée du fonctionnement de l’Office parlementaire d’évaluation des choix scientifiques et technologiques[9], les dépenses liées aux missions d’information, aux commissions d’enquête et aux missions diverses ainsi que les frais d’étude et d’expertise des organes de l’Assemblée) sont en revanche en diminution (-960 000 €) en raison de la non reconduction des crédits dédiés au financement de l’anniversaire du Traité de l’Élysée de 1963.
 
@@ -630,7 +612,6 @@ En revanche, le coût des personnels contractuels hors présidence, à hauteur d
 [^10]: [10] Dont le plafond individuel est passé, en 2020, de 15 500 € à 17 050 € (+10 %) pour les députés nouvellement élus et de 13 000 € à 14 300 € pour les autres députés. Il s’agit d’une enveloppe de crédits consommable sur les cinq ans de la législature, qui permet l’achat de matériel (ordinateurs, téléphones portables, tablettes etc.), la création de sites internet, ainsi que les prestations associées (formations, hébergement, maintenance) pour les députés et leurs collaborateurs. Cette revalorisation faisait suite à celle précitée du crédit collaborateurs, passé de 9 618 € à 10 581 € par mois (+10 %) en 2018 et à celle précitée de la dotation d’hébergement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 25 -->
 
 Compte tenu de la baisse de l’effectif des fonctionnaires (-108) et de la hausse de celui des agents contractuels (+41), le total des effectifs hors présidence est attendu en baisse de 67 agents à la fin de l’année 2024.
 
@@ -663,7 +644,6 @@ Au total, les charges de retraites des députés et du personnel poursuivent leu
 Les autres dépenses de fonctionnement s’élèvent à 56,2 M€ en 2024 contre 52,7 M€ dans le budget pour 2023 (et 49,7 M€ réalisés en 2022), soit une progression de 6,6 %, pour une très large part liée à la hausse des prix.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 Cette hausse résulte pour une large part des services extérieurs, premier poste de cette catégorie, qui augmentent de 3,6 % (39,5 M€ en 2024 contre 38,1 M€ dans le budget pour 2023). Cinq postes de dépenses regroupent plus des quatre cinquièmes des crédits consacrés aux services extérieurs :
 
@@ -700,7 +680,6 @@ Les dépenses d’investissement en 2024 s’établiront à 33,0 M€, en hauss
 [^11]: [11] Ces dépenses regroupent les crédits relatifs aux annonces et insertions, à la communication événementielle, à la production et la diffusion des images télévisuelles, aux études et prestations multimédia, à la production de documents d’information et de communication ainsi qu’à la réalisation d’actions pédagogiques et d’information.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 27 -->
 
 Les investissements immobiliers s’établissent à 23,2 M€, en hausse de 2,9 % par rapport au budget 2023 qui était de 22,6 M€. Les principales opérations immobilières prévues en 2024 sont :
 
@@ -752,7 +731,6 @@ En 2024, les principales opérations prévues, qui peuvent combiner des dépense
 Tous projets confondus, les dépenses prévisionnelles de logiciels s’établiront à 3,56 M€ contre 2,41 M€ en 2023 (+47,7 %) et les crédits alloués aux acquisitions de matériels informatiques seront de 3,61 M€, après 2,99 M€ en 2022 (+20,7 %).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 Les autres investissements, qui représentaient 0,33 M€ dans le budget 2023, passent à 0,60 M€ dans le budget 2024 (+6,9 %). Cette enveloppe budgétaire financera notamment le remplacement de certains matériels de cuisine vieillissants (0,25 M€) et le renouvellement d’une partie de la flotte de véhicules de l’Assemblée (0,27 M€).
 
@@ -790,7 +768,6 @@ En deuxième lieu, le montant de la dotation intègre le coût pour l’Assembl�
 [^13]: [13] Voir l’annexe budgétaire « Pouvoirs publics » jointe au projet de loi de finances pour 2023. À l’époque, l’inflation prévisionnelle pour 2024 retenue par le Collège des Questeurs était de 2 % et la dotation prévisionnelle pour 2024 s’établissait donc à 582,43 M€.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 29 -->
 
 Du fait des règles d’indexation, toute hausse de ce point d’indice a mécaniquement un effet, non seulement sur les dépenses de personnel (fonctionnaires et contractuels), mais aussi sur les charges parlementaires : indemnités parlementaires, avance de frais de mandat (AFM), crédit collaborateurs, contributions aux groupes politiques, etc. Le coût total en 2024 de la hausse de 1,5 % du point d’indice est estimé à 5,35 M€, dont 3,45 M€ au titre des charges parlementaires et 1,85 M€ au titre des dépenses de personnel.
 
@@ -817,7 +794,6 @@ En revanche, ce montant de 11,5 M€ ne prend pas en compte le reste des invest
 [^15]: [15] Les quatre derniers exercices budgétaires montrent en effet que les dépenses d’investissement incompressibles se situent entre 11 et 12 M€ par an : interventions destinées à créer, réparer ou moderniser les installations techniques indispensables au fonctionnement de l’Assemblée (3 M€) ; opérations s’inscrivant dans des obligations ou des objectifs de développement durable (1,5 M€) ; travaux de sûreté (1 à 1,5 M€) ; opérations courantes (ex : réfection de bureaux), patrimoniales (rénovation du clos et du couvert) ou de rénovation de bâtiments (ex : ravalement) ou de zones (ex : rénovation de salles de commission), pour un montant de 5,5 à 6,5 M€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pouvoirs publics Mission Assemblée nationale PLF 2024 -->
 
 En dernier lieu, la dotation de l’État en 2024 permettra également de financer l’opération de restauration de la Bibliothèque, compte tenu de l’importance de ce joyau national sur le plan patrimonial, dont les plafonds peints par Eugène Delacroix doivent impérativement être restaurés. Le coût en 2024 de cette opération, qui s’élève à 4,95 M€, est pris en compte dans le calcul de la dotation pour 2024.
 
@@ -857,7 +833,6 @@ Il convient en outre de rappeler qu’il peut exister des différences significa
 [^16]: [16] Dotation 2025 = [dotation 2024 – opération Bibliothèque] x inflation prévisionnelle pour 2025 (2 % dans le programme de stabilité du Gouvernement présenté en avril 2023) = (607,65 - 4,95) x 1,02 = 614,75 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Assemblée nationale Pouvoirs publics Mission 31 -->
 
 Enfin, il est aussi rappelé que la valeur nette des disponibilités de l’Assemblée nationale au sens comptable, au 31 décembre 2022, était de 25,06 M€ (contre 3,57 M€ au 31 décembre 2021). En outre, l’Assemblée dispose de titres placés dans un fonds commun de placement, inscrit au bilan pour leur valeur historique (78,1 M€ fin 2022) et dont la valeur liquidative était de 203,9 M€ au 31 décembre 2022 (contre 277,6 M€ au 31 décembre 2021). Même si l’évolution de ces actifs au 31 décembre 2023 - actifs inégalement mobilisables - est difficile à prévoir, ils permettront, le cas échéant, de couvrir tout ou partie des besoins de trésorerie constatés en fin d’année.
 
@@ -884,7 +859,6 @@ Après trois années de forte hausse de la dotation, correspondant en grande par
 L’année 2024 est également la première de l’indexation de la dotation sur l’inflation prévisionnelle, décidée par le Bureau de l’Assemblée nationale. Pour 2025 et 2026, la dotation s’établirait respectivement à 614,75 M€ et 625,51 M€, en se fondant sur les prévisions d’inflation contenues dans le dernier programme de stabilité (inflation prévisionnelle estimée aujourd’hui à 2 % en 2025 puis 1,75 % en 2026).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ## Sénat
 
@@ -921,7 +895,6 @@ Les dépenses d’investissement s’inscrivent dans un cycle exceptionnel de tr
 Les principaux chantiers de 2022 ont concerné la restructuration des immeubles des 26-36 rue de Vaugirard (6,02 M€), des installations complexes, avec en particulier le remplacement de deux sous-stations de vapeur, la rénovation du système de radiocommunication et la rénovation/extension du système de contrôle d’accès (2,61 M€), la rénovation de la salle Clemenceau, de son foyer et de ses régies (4,03 M€), la rénovation des locaux du Sénat situés 20 rue de Tournon (1,54 M€), l’installation d’une structure provisoire dans le jardin de la Présidence (1,46 M€), la restauration d’une partie des grilles et murets du Jardin du Luxembourg (1,27 M€) et la restauration des façades et couvertures de l’Est du Palais du Luxembourg (1,19 M€).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 33 -->
 
 ### Évolution des dépenses constatées du Sénat (ensemble des trois actions)
 
@@ -946,7 +919,6 @@ Pour financer le solde des dépenses non couvertes par la dotation de l’État,
 [^2]: [2] Qui n’est jamais budgété, au vu de son caractère essentiellement aléatoire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### Dépenses du Sénat (ensemble des trois actions) en budget initial et en exécution
 
@@ -973,7 +945,6 @@ En revanche, les dépenses d’investissement sont en net recul, avec une baisse
 Après l’achèvement entre 2018 et 2022 d’un grand nombre d’opérations et de chantiers d’envergure, le Sénat doit en 2023[4] poursuivre ou achever des chantiers considérables ; il en va notamment ainsi de la restructuration des immeubles des 26 et 36 rue de Vaugirard, qui nécessite une annuité de 6,43 M€ en 2023, de l’aménagement des bureaux rénovés au 20 rue de Tournon, pour plus de 0,7 M€, de la seconde phase de restauration des façades et couvertures des pavillons Est du Palais du Luxembourg, pour un montant estimé de 3,1 M€, et de l’aménagement de la salle Clemenceau (4,5 M€).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 35 -->
 
 Les ressources comprennent la dotation de l’État, les produits attendus et un prélèvement sur disponibilités. La dotation de l’État, stable après une baisse en 2012, a connu une première augmentation, de 4,64 %, en 2022. En 2023, la dotation augmente de 2,28 % (+7,71 M€), dans la stricte limite de l’impact attendu de l’inflation et de la hausse de la valeur du point d’indice à compter du 1er juillet 2022 sur le budget.
 
@@ -1008,7 +979,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^4]: [4] Les montants indiqués ci-après correspondent au coût total en 2023, et non aux seules dépenses d’investissement.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### Dépenses inscrites aux budgets 2023 et 2024 pour les trois actions[6]
 
@@ -1031,7 +1001,6 @@ Source : Sénat, présentation Commission commune des crédits de l’Assemblé
 [^6]: [6] Dans le cas de l’année 2023, certains montants figurant dans ce tableau sont légèrement différents de ceux mentionnés dans le tableau analogue figurant dans le rapport de la commission en vue du projet de loi de finances pour 2023. En effet, conformément à l’article 3 de son règlement budgétaire et comptable, le Sénat peut modifier la répartition des crédits entre comptes ou entre actions, sans que cela remette en cause le montant global du budget.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 37 -->
 
 ### Évolution du budget depuis 2012 (ensemble des trois actions)[8]
 
@@ -1044,7 +1013,6 @@ Les crédits alloués pour 2023 pour l’ensemble des trois actions regroupées 
 [^8]: [8] Dans le graphique, les budgets 2012 à 2023 sont les budgets répartis, le budget 2024 est le budget initial.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### SÉNAT (ACTION N° 1)
 
@@ -1067,7 +1035,6 @@ Les deux principaux postes de la section de fonctionnement sont les dépenses li
 Outre les indemnités versées aux Sénateurs, ces dépenses au titre des 348 Sénateurs comprennent les charges de sécurité sociale et de retraite et les aides à l’exercice du mandat parlementaire. Le total des crédits liés au mandat parlementaire baisse de 0,75 %, cette évolution recouvrant des mouvements contrastés.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 39 -->
 
 ### Dépenses liées au mandat parlementaire
 
@@ -1092,7 +1059,6 @@ Les principales dépenses sont la dotation versée à l’association pour la ge
 [^9]: [9] Pour mémoire, les régimes de retraites du Sénat, qui se caractérisent par un système mixte entre répartition et capitalisation, équilibrent leurs charges à court, moyen et long termes sans solliciter de subvention de la part de l’État. Les actifs financiers qui viennent en couverture des engagements de retraite et avantages similaires sont par nature distincts des disponibilités du Sénat.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### Contribution à l’évolution des aides à l’exercice du mandat parlementaire
 
@@ -1119,7 +1085,6 @@ Le 1er juillet 2023, le plafond de cette enveloppe est passé de 8 696,95 € 
 Le montant inscrit au titre de l’avance pour frais de mandat pour 2024, soit 25,05 M€, est en augmentation de 1,55 M€ par rapport au budget réparti pour 2023. Ces crédits correspondent à la totalité des droits théoriques alors qu’un abattement de 1,5 M€ sur ces droits avait été pratiqué dans le budget pour 2023. L’absence d’abattement pour 2024, justifiée par la perspective d’une meilleure consommation des droits sous l’effet de l’inflation, explique une augmentation de 6,6 % sur cette ligne.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 41 -->
 
 ### L’avance spécifique informatique
 
@@ -1158,7 +1123,6 @@ Elles figurent pour leur plus grande part sous les deux rubriques « travaux et
 Dans le budget prévisionnel pour 2024, le total des comptes 61 et 62 atteint 38,70 M€, contre 35,36 M€ dans le budget réparti pour 2023, soit une augmentation de 3,34 M€ (+9,46 %). Celle-ci résulte principalement de l’évolution du compte 615 « Entretien, réparations, restauration » (8,00 M€ inscrits en 2024 contre 6,95 M€ en 2023, soit 1,05 M€ d’augmentation), qui s’explique notamment par l’ouverture de la première phase de rénovation de l’escalier menant à la galerie des bustes et par la convergence de diverses opérations de maintenance, et du compte 622 « Rémunération d’intermédiaires et honoraires » (6,28 M€ inscrits en 2024 contre 3,90 M€ en 2023, soit une augmentation de 2,38 M€), qui résulte notamment des études préalables à la restructuration du Petit Luxembourg Est et de la salle d’accueil du 15 ter rue de Vaugirard.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### 1.1.3.3. Les charges exceptionnelles
 
@@ -1185,7 +1149,6 @@ Enfin, le chantier de rénovation des façades et couvertures du Palais, démarr
 Les produits divers donnent habituellement lieu à des prévisions budgétaires conservatoires, proches des exécutions précédemment constatées, sachant le caractère non reproductible des produits exceptionnels enregistrés certaines années.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 43 -->
 
 Pour 2024, un montant de 5,48 M€ est inscrit, contre 5,20 M€ pour 2023. Les redevances annuelles de gestion versées par les caisses autonomes de Sécurité sociale et des retraites du Sénat demeurent la principale source de produits (3,21 M€), ainsi que, dans une moindre mesure, la redevance d’affectation versée par Public Sénat (0,49 M€).
 
@@ -1206,7 +1169,6 @@ NB : les colonnes « Budget 2022 » et « Budget 2023 » correspondent au b
 Le budget 2024 est fixé à 13 431 506 €, en baisse de 1,56 % par rapport au budget réparti pour 2023 (13 644 506 €). Les dépenses de fonctionnement et d’investissement se caractérisent par des évolutions contraires (respectivement -3,65 % et +14,34 %) dont la résultante négative s’explique par le poids des premières, qui représentent 87 % de la dépense en 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### 1. Les dépenses
 
@@ -1235,7 +1197,6 @@ La prévision de dépenses d’investissement engagées par le Sénat s’élèv
 Les dépenses de fonctionnement sont de 98 200 € dans le budget 2024, comme dans le budget 2023. Il s’agit, pour 80 000 €, de financer les éventuelles études préalables aux travaux figurant dans le programme qui sera transmis par la RMN.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Sénat Pouvoirs publics Mission 45 -->
 
 ### 2. Les ressources
 
@@ -1266,7 +1227,6 @@ Un élément majeur du projet de budget 2024 est le lancement de la restructurat
 [^10]: [10] 2,6 % dans le Programme de stabilité présenté par le Gouvernement.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pouvoirs publics Mission Sénat PLF 2024 -->
 
 ### Budget du Sénat, du Jardin et du Musée – projection triennale 2024-2026
 
@@ -1285,7 +1245,6 @@ Le projet de budget pour 2024 comporte une nouvelle opération pluriannuelle d�
 Comme le rapport de la commission commune de l’an passé le rappelait, l’établissement d’une analyse budgétaire fonctionnelle sous la forme d’une action spécifique permettant d’identifier les travaux relevant de la mission d’entretien patrimonial confié au Sénat par la Nation permettrait de mieux appréhender les besoins de financement nouveaux suscités par cet entretien. Pour les années à venir, l’évolution de la dotation pourrait être évaluée en fonction du double impératif d’entretien du Palais du Luxembourg et de la nécessité de maintenir les disponibilités à un niveau prudentiel adapté.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 La Chaîne parlementaire Pouvoirs publics Mission 47 -->
 
 ## La Chaîne parlementaire
 
@@ -1310,7 +1269,6 @@ Après un exercice attendu en déficit en 2023 de -0,71 M€, le résultat de l
 Les dépenses de LCP-AN se répartissent comme indiqué dans le tableau ci-après.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pouvoirs publics Mission La Chaîne parlementaire PLF 2024 -->
 
 ### Budget 2024 de La Chaîne parlementaire – Assemblée nationale
 
@@ -1319,7 +1277,6 @@ Source : LCP-AN.
 Les dépenses d’exploitation s’élèvent à 16,62 M€ en 2024, contre 16,49 M€ prévues au budget 2023 révisé (+0,13 M€, soit +0,8 %). Les coûts liés à l’antenne (14,17 M€) portent la totalité de cette hausse (+0,13 M€, +0,8 %). Dans le détail, les coûts liés à la grille hors masse salariale passent de 3,98 M€ prévus en 2023 à 3,83 M€ en 2024. S’y ajoutent une hausse de la masse salariale (+0,23 M€, +4,2 %) et des frais généraux (+22 753 €, +0,1 %). Les coûts de diffusion restent stables quant à eux, à 3,27 M€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 La Chaîne parlementaire Pouvoirs publics Mission 49 -->
 
 Les dépenses d’investissement sont estimées à 710 000 € en 2024, en forte diminution de 0,98 M€, soit -57,9 % par rapport au budget 2023 révisé. En 2024, la chaîne ralentit son plan d’investissement, qui sera consacré pour l’essentiel à des remplacements de matériels vétustes. Elle prévoit également de dédier un budget annuel de 10 000 € à l’évolution de son site internet.
 
@@ -1352,7 +1309,6 @@ Le budget d’exploitation de Public Sénat s’élève à 17 868 000 € et 
 - 40 000 € d’amortissements.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pouvoirs publics Mission La Chaîne parlementaire PLF 2024 -->
 
 Le budget d’investissement, stable par rapport à 2023, s’établit à 530 000 € (intégralement financés par la subvention) et couvre notamment :
 
@@ -1392,7 +1348,6 @@ Le tableau suivant récapitule les crédits demandés pour 2024 par l’Assembl�
 [^27]: [27] Il ne contient pas d’objectif d’audience, contrairement à ce qui a été introduit dans le COM de Public Sénat, mais des indicateurs relatifs à la présence de LCP-AN sur Internet et les réseaux sociaux, ainsi qu’à l’évolution de sa part de diffusion des programmes sur le « non linéaire » (replays et vidéos à la demande), en ligne avec sa nouvelle stratégie visant à devenir un media global présent sur l’ensemble des supports de diffusion.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pouvoirs publics Mission Conseil constitutionnel PLF 2024 -->
 
 # Conseil constitutionnel
 
@@ -1443,7 +1398,6 @@ Les dépenses de fonctionnement augmentent à raison des dépenses exceptionnell
 Les dépenses d’investissement correspondent en particulier à des investissements au titre de la transformation numérique et des mesures de développement durable.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Cour de justice de la République Pouvoirs publics Mission 53 -->
 
 # Cour de justice de la République
 
@@ -1485,7 +1439,6 @@ Le nouveau gardien, ancien membre de la gendarmerie nationale a pris ses fonctio
 Suite à l’audit de sûreté réalisé fin 2021 par les services de la Préfecture de police de Paris des travaux de sécurisation du site ont été effectués, notamment par la pose de vitres pare-balles dans les bureaux du rez-de-chaussée et l’implantation d’un SAS à l’entrée a eu lieu durant l’été 2023.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pouvoirs publics Mission Cour de justice de la République PLF 2024 -->
 
 ### FRAIS DE JUSTICE
 
@@ -1536,7 +1489,6 @@ Des travaux d’aménagement devront être envisagés avant que ces locaux puiss
 Le contrat de bail prévoit la possibilité de dénoncer la location à tout moment en respectant un préavis de 9 mois. Dans l’hypothèse du déménagement ou de la suppression de la Cour de justice de République, ce délai devra être respecté.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Cour de justice de la République Pouvoirs publics Mission 55 -->
 
 Ce délai de neuf mois permettra, le cas échéant, de procéder à toutes les formalités d’ordre technique afférentes à ce déménagement ou à cette suppression :
 

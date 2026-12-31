@@ -323,7 +323,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Écologie, développement et mobilité durables
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -346,7 +345,6 @@ Le programme 174 « Énergie, climat et après-mines » poursuit trois objectifs
 Le programme 345 « Service public de l’énergie » vise à financer le coût de la compensation aux entreprises des secteurs de l’électricité et du gaz des charges qu’elle supporte au titre du service public de l’énergie telles que le développement des énergies renouvelables, la péréquation tarifaire territoriale, le développement des flexibilités du système électrique. Le programme 205 « Affaires maritimes, pêche et aquaculture » porte les crédits visant à moderniser les infrastructures de sécurité maritime, renforcer la formation maritime, soutenir la décarbonation et la flotte de commerce française, mettre en œuvre la nouvelle stratégie nationale pour la mer et le littoral et promouvoir une pêche durable tout en accompagnant les professionnels face aux contraintes environnementales et réglementaires. L’année 2025 a notamment été marquée par la 3e Conférence des Nations unies sur l’océan à Nice qui a défini quatre priorités : protection de la biodiversité marine, lutte contre la pêche illicite, décarbonation du secteur et combat contre les pollutions plastiques.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 Le programme 181 « Prévention des risques » permet le financement de mesures en matière de prévention et de maîtrise des risques naturels (notamment à travers le fonds de prévention des risques naturels majeurs) technologiques, miniers, ainsi que des risques pour la santé d’origine environnementale.
 
@@ -365,7 +363,6 @@ L’administration commune aux différents ministères qui composent le pôle mi
 - L’évolution de l’organisation de la direction générale des infrastructures, des transports et des mobilités (DGITM), afin de définir une direction générale plus agile, travaillant mieux en synergie entre ses deux directions modales (direction des mobilités routières, direction des transports ferroviaires et fluviaux et des ports), avec une direction générale recentrée sur ses missions de stratégie et d’allocation des moyens, humains et financiers. Elle s’est traduite notamment par la réduction du nombre de structures directement rattachées au directeur de la DGITM et corrélativement, un transfert de certaines missions vers les deux directions modales ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 - L’évolution de l’organisation de la direction générale des affaires maritimes, de la pêche et de l’aquaculture (DGAMPA) en matière de contrôle, afin de mener une politique de contrôles intégrée et coordonnée, garante de l’effectivité des réglementations et d’une bonne cohabitation des différents usages et activités en mer. Elle doit favoriser également une plus grande visibilité des politiques de contrôles conduites par la DGAMPA vis-à-vis de ses partenaires externes au niveau national, européen et international. Elle s’est traduite par la création d’une nouvelle sous-direction du contrôle des activités maritimes, qui regroupe en son sein deux bureaux de la DGAMPA et deux services à vocation nationale dont le siège est à Étel (le centre d’appui au contrôle de l’environnement marin (CACEM) et le centre national de surveillance des pêches (CNSP)) ;
 
@@ -380,7 +377,6 @@ L’administration commune aux différents ministères qui composent le pôle mi
 - La réforme relative à l’administration territoriale de l’État, portée par le ministère de l’intérieur, avec la mise en œuvre des dispositions du décret n° 2025-723 du 30 juillet 2025 modifiant le décret n° 2004-374 du 29 avril 2024 relatif aux pouvoirs des préfets, à l’organisation et à l’action des services de l’État dans les régions et les départements. Cette réforme a notamment pour objectif de renforcer le rôle des préfets comme pilotes de l’action de l’État local (services déconcentrés et opérateurs de l’État), en renforçant leurs prérogatives managériales vis-à-vis des chefs de services déconcentrés (nomination, fixation des objectifs, évaluation et fixation de la part variable de rémunération) et en renforçant la cohérence et l’adaptation des décisions publiques aux réalités locales (à travers des pouvoirs d’adaptation et de dérogation des préfets élargis ainsi que la clarification et le renforcement du rôle du préfet délégué territorial des opérateurs).
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### COMPTABILITE ANALYTIQUE
 
@@ -419,7 +415,6 @@ Le renforcement des effectifs en Dreal - qui s’est poursuivi en 2024 - a condu
 - Les consignes de modération dans le domaine des inspections agricoles, ce qui se traduit par la non-réalisation de contrôles initialement prévus dans le réseau des DD(ETS)PP (-20 % en 2025 et 2024 par rapport à 2023),
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Budget général / Budget annexe -->
 
 - La mobilisation des inspecteurs pour accompagner les nouveaux agents durant leur première année de prise de poste en attendant leur commissionnement,
 
@@ -456,14 +451,12 @@ Mode de calcul : la comptabilité des émissions de gaz à effet de serre est d�
 Les derniers résultats complets disponibles pour les inventaires d’émissions de gaz à effet de serre (GES) concernent l’année 2023. Ces chiffres sont utilisés pour renseigner la « Réalisation 2023 ». L’année 2024 est renseignée avec les données issues de l’inventaire dit « Proxy », soumis à l’Union européenne fin juillet 2025, et qui sont sujettes à consolidation. Comme pour chaque publication d’un nouvel inventaire, les données d’inventaire pour les années précédentes sont recalculées en utilisant les dernières données et mises à jour méthodologiques disponibles, ce qui peut conduire à la révision des « réalisation » renseignées les années précédentes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 17 -->
 
 Les données provisoires indiquent que les émissions de GES de l’année 2024 se situent à 332 MtCO2e avec utilisation des terres, changement d’affectation des terres et foresterie (UTCATF) et à 369 MtCO2e hors UTCATF. L’année précédente, en 2023, les émissions nationales de gaz à effet de serre se sont élevées à 339 MtCO2e pour les émissions avec UTCATF et à 376 MtCO2e, hors UTCATF.
 
 En 2024, les émissions de GES hors UTCATF par habitant sont en baisse de 2 % par rapport à 2023, en baisse de 8 % par rapport à 2020, et en baisse de 17 % par rapport à 2019. Elles sont en diminution de 43 % par rapport à 1990. Le budget carbone de la SNBC 2 pour la période 2019-2023 hors puits de carbone a été respecté avec une marge de 91 Mt CO2e cumulées sur la période 2019-2023, permettant de compenser le non-respect du premier budget carbone pour la période 2015-2018 : les émissions ont atteint 436 Mt CO2e en 2019, sont descendues à 396 Mt CO2e en 2020 (principalement à cause de la crise du Covid-19), sont remontées à 420 Mt CO2e en 2021, sont redescendues à 403 Mt CO2e en 2022 puis à 376 Mt CO2e en 2023 sur la base des dernières estimations du Citepa (Secten 2025). Compte-tenu des réductions importantes des émissions de GES hors puits de carbone, le budget de carbone avec puits de carbone pour la période 2019-2023 est respecté avec une marge de 48 Mt CO2e cumulées sur la période 2019-2023.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -538,10 +531,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -701,10 +692,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -830,14 +819,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 <!-- p. 27 -->
 
 # PROGRAMME 203 : Infrastructures et services de transports
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -858,7 +845,6 @@ Ce levier est traduit opérationnellement par une partie de l’objectif 3 (amé
 - les indicateurs de régularité des services nationaux de transport conventionnés de voyageurs financés par le programme – régularité à cinq minutes (indicateur 4.3) ; pourcentage des grands retards, supérieurs à 30 minutes (indicateur 4.5) – ne s’améliorent pas tandis que l’indicateur de trains supprimés (indicateur 4.4) atteint de justesse sa cible en étant légèrement inférieur à 1,6 %. Toutefois, les résultats des indicateurs de performance des trains d’équilibre du territoire illustrent, si besoin était, la fragilité du système de transport. Le réseau ferroviaire de ces lignes connaît des travaux de régénération importants, absolument nécessaires à sa pérennité, mais qui pèsent sur l’offre – pour la première fois, la fréquentation globale des trains d’équilibre du territoire a marqué le pas – alors que la demande reste forte. Il est de plus en plus fréquemment confronté à des phénomènes climatiques extrêmes perturbant son fonctionnement. La mauvaise performance en termes de régularité à cinq minutes de la ligne Bordeaux-Marseille (55 %) s’explique en partie par les fortes perturbations au cours des mois d’été liées aux vagues de chaleurs et aux incendies aux abords des voies. Le programme participe également à la gestion et à l’entretien des réseaux de transport, qui constitue un deuxième levier de réduction des émissions de gaz à effet de serre. Pour cela, le programme s’appuie en grande partie sur :
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 - les effectifs de l’action 08 « Personnels œuvrant pour les politiques de transport » du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » pour le réseau routier national non concédé ;
 
@@ -887,7 +873,6 @@ Le résultat de l’indicateur de performance de la maîtrise d’ouvrage des pr
 L’année 2025 se conclut pour le programme, avec le concours de l’AFITF, des collectivités territoriales et la mobilisation des résultats de la SNCF, par une consommation de 8,4 milliards d’euros en engagements et 8,3 milliards d’euros en paiements. Le taux d’exécution du programme s’élève ainsi à 95 % des moyens disponibles en engagements comme en paiements, malgré une gestion qui a connu, pour la première fois en 2025 un régime de « services votés » en début d’année pendant près de deux mois ; cette circonstance n’a pas empêché une réduction des reports de fonds de concours, qui sera poursuivie en 2026. Conformément aux orientations du Gouvernement, près de 93 % des paiements ont été consacrés, en 2025, à l’entretien des réseaux existants et aux modes alternatifs à la route. Le programme et ses opérateurs ont apporté une contribution à la maîtrise de nos finances publiques, représentant près de 0,3 Md€ soit 3 % des moyens cumulés du programme et de l’Agence de financement des infrastructures de transports de France. Ces économies ont quasi-exclusivement concerné le développement des nouvelles infrastructures ; les dépenses correspondantes, incluant les moyens des opérateurs du programme, sont ainsi en retrait de près de 7 % par rapport à la réalisation de 2024. Les moyens d’entretien et de régénération des réseaux ont, dans ce cadre, été préservés avec une évolution de +3 % par rapport à la réalisation de l’année 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 Pour obtenir une baisse des émissions des gaz à effet de serre des transports routiers, ferroviaires et fluviaux, un troisième levier relatif aux émissions des véhicules a enfin été activé en 2025 par l’électrification des véhicules et le développement du covoiturage et du vélo. Ces leviers sont financés par les programmes 380 « Fonds d’accélération de la transition écologique dans les territoires » et 174 « Énergie, climat et après-mines » de la mission « Écologie, développement et mobilités durables », relevant respectivement de la direction générale de l’aménagement, du logement et de la nature et de la direction générale de l’énergie et du climat.
 
@@ -928,7 +913,6 @@ Pour obtenir une baisse des émissions des gaz à effet de serre des transports 
 ##### INDICATEUR 5.1 : Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -968,7 +952,6 @@ Sources des données : système d’informations financières de la direction g�
 Les opérations prises en compte pour le calcul du sous-indicateur sont celles ayant fait l’objet, dans l’année précédente, d’une première affectation d’autorisations d’engagement (AE) au titre des travaux. La valeur de l’indicateur correspond à la valeur médiane des bénéfices socio-économiques actualisés rapportés aux montants d’investissement. Ce calcul permet de tenir compte des opérations de faible montant dont la contribution à la valeur moyenne serait faible.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1009,7 +992,6 @@ Les opérations prises en compte pour le calcul du sous-indicateur sont celles a
 Les projets routiers ayant permis de calculer la valeur de l’indicateur pour 2025 ont été financés au titre des contrats de plan État-régions (CPER) 2023-2027. L’indicateur est en nette amélioration par rapport à l’année passée (1,4 €/€ public investi) et s’établit à la valeur de 6,1 €/€ public investi en 2025, traduisant l’intérêt socio-économique élevé des deux opérations concernées. La Liaison sud d’Auxerre, notamment, est particulièrement attendue pour décongestionner la ville.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 #### OBJECTIF 2 – Améliorer la qualité des infrastructures de transports
 
@@ -1055,7 +1037,6 @@ La maîtrise du coût du renouvellement est un facteur fondamental de la qualit�
 Le coût provisoire 2025 (1 604 k€ constants 2020 par km) est quasi-stable (+0,2 %) par rapport au coût 2024 (1 601 k€), dans un contexte de renouvellement de marchés et d’outils de régénération industrielle avec une différenciation forte des différentes lignes de production. Pour la troisième année consécutive, le coût moyen des travaux de renouvellement de la voie est inférieur à la cible : en 2025, il lui est inférieur de 6,3 %. Le volume global de régénération industrielle (100 % de l’objectif) a permis de répartir les charges fixes et par conséquent d’abaisser le coût global des chantiers sur le réseau structurant.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur 2.1.2 – Coût kilométrique moyen des opérations d’entretien du réseau ferré
 
@@ -1108,7 +1089,6 @@ Sources des données : SNCF Réseau.
 Cet indicateur mesure l’écart, dans le plan vertical, du plan de roulement de chaque file de rail par rapport à son profil en long théorique. Il est calculé sur l’ensemble des lignes de catégorie UIC 1 à 6, qui supportent 90 % du total des circulations et 75 % du total des circulations des TER.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 ###### 2.2.4 Taux de disponibilité du réseau fluvial principal
 
@@ -1139,7 +1119,6 @@ En 2025, la cible (≥ 98,0) % sur le taux de disponibilité du réseau fluvial 
 - un cumul d’arrêts de navigation de courte durée (travaux de maintenance sur la Marne, la Seine dans Paris et l’Yonne ; des avaries sur ouvrage sur l’Oise canalisée, le canal du Nord, l’Escaut canalisée et la Scarpe, la dérivation de la Scarpe autour de Douai ; la grève sur la Seine à l’amont et à l’aval de Paris ; des manifestations nautiques sur la Seine dans Paris et à l’aval de Paris).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
 
@@ -1175,7 +1154,6 @@ Cet indicateur, créé en 2006, permet d’apprécier le rééquilibrage, pour l
 - la part modale du fluvial continue à décroître (1,7 % estimés, contre 1,8 % en 2024), en cohérence avec la tendance observée ces dernières années et en conséquence de la mauvaise conjoncture agricole céréalière à l’été 2024. Cette estimation préliminaire pourrait être revue à la hausse, l’activité de transport générée par les bonnes récoltes céréalières de 2025 se manifestant avec un retard de quelques mois.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 Ces estimations pour le transport de marchandises restent en-dessous des cibles pour l’année 2025 (≥ 11,3 % fret ferroviaire et ≥ 2,3 % fluvial)
 
@@ -1217,7 +1195,6 @@ La part des trafics de marchandises portuaires des six grands ports maritimes et
 Malgré les tensions géopolitiques, les incertitudes auxquelles les acteurs économiques ont fait face comme la hausse des droits de douane américains, les reconfigurations de lignes maritimes liées au détournement de la route maritime Asie-Europe via le cap de Bonne-Espérance et les difficultés de certaines filières, les ports français font ainsi preuve de résilience et de robustesse.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur 3.2.2 – Part des trafics de marchandises conteneurisées
 
@@ -1255,7 +1232,6 @@ Ce sous-indicateur mesure l’activité de contrôle au regard de l’ensemble d
 Le sous-indicateur est le rapport du nombre de véhicules en infraction sur le nombre total des véhicules contrôlés en bord de route de l’année considérée.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1296,7 +1272,6 @@ Source des données  : SNCF Voyageurs
 Pour l’année 2025, la contribution par train-km est estimée à 17,4 € dans l’attente de la consolidation de la facture annuelle par SNCF Intercités qui interviendra au plus tard le 31 mai 2026. Malgré une baisse de la fréquentation liée notamment aux travaux menés sur le réseau (cf. indicateur suivant 4.2), les taux de remplissage sont stables et les paniers moyens ont augmenté. L’année 2025 est aussi marquée par l’ajout d’une nouvelle desserte entre Nancy et Lyon. Ces différents éléments se compensent entre eux pour aboutir à une stabilité de la contribution en 2025 par rapport à 2024 (17,5 €). Le résultat 2025 n’atteint pas la cible (≤ 17,3 €) mais s’en rapproche.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -1337,7 +1312,6 @@ Enfin, certaines lignes, notamment Paris-Rodez ou Paris-Aurillac, subissent depu
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 Commentaires techniques
 
@@ -1384,7 +1358,6 @@ Les causes des retards en 2025 sont imputables à 35 % à SNCF Réseau (stable),
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1435,7 +1408,6 @@ L’indicateur « Pourcentage de trains en grand retard (>30 minutes) » est int
 Source des données : SNCF Réseau.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -1480,7 +1452,6 @@ Le pourcentage de trains en grand retard (supérieur à 30 minutes) entre les mo
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -1505,7 +1476,6 @@ L’analyse de l’indicateur au 31 décembre 2025 permet de constater que :
 Il convient de noter que ces contreparties d’embauche ne constituent pas l’objectif principal du dispositif du CFA participent à son accompagnement.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1584,7 +1554,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1622,7 +1591,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t301 pages=47 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1658,7 +1626,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p048-t152 pages=48 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1696,7 +1663,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -1742,7 +1708,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t136 pages=50 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -1792,7 +1757,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t136 pages=51 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -1822,7 +1786,6 @@ Il convient de noter que ces contreparties d’embauche ne constituent pas l’o
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1870,7 +1833,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p054-t517 pages=54 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
@@ -1883,7 +1845,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ## Justification au premier euro
 
@@ -1937,7 +1898,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 LFI : loi de finances pour 2025 ; AENE : AE affectées non engagées sur opérations d’investissement pluriannuelles ; FDC : fonds de concours et attributions de produits ; Autres : autres mouvements budgétaires ; EXE : Exécution ; DISPO : disponible.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce tableau ci-dessus présente un écart de 13,1 M€ en AE par rapport au tableau d’ouverture de crédits de la partie « Éléments de synthèse du programme ». Cet écart correspond aux blocages réalisés dans Chorus en application de la réglementation budgétaire (article 160 du décret n° 2012-1246 relatif à la gestion budgétaire et comptable publique) relative aux retraits d’engagements juridiques (13,1 M€) et à des retraits d’AE pour des tranches fonctionnelles clôturées (8 k€). Le programme 203 bénéficie du rattachement de fonds de concours qui sont d’un montant d’un ordre de grandeur (3,7 Md€ de CP) comparable aux crédits de la loi de finances pour 2025 (4,4 Md€ de CP). Les rattachements de fonds de concours par financeur et par sous-action sont détaillés dans la section « Origine et emploi des fonds de concours et attributions de produits ».
 
@@ -1948,7 +1908,6 @@ Par ailleurs, les recettes affectées à la Société des grands projets et à V
 Ce montant total et sa décomposition par type de dépense (investissement, régénération, entretien, exploitation, etc.) et par mode de transport peut être représenté par le schéma suivant (CP, en M€). Ce schéma contient également pour information les moyens dédiés à la politique des transports qui ne relèvent pas du P203 et de ses opérateurs : programme 869 « Prêts à la société concessionnaire de la liaison express entre Paris et l’aéroport Paris-Charles de Gaulle », action 08 « Personnels œuvrant pour les politiques de transport » du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables », programme 198 « Régimes sociaux et de retraite des transports terrestres », programmes du budget annexe « Contrôle et exploitation aériens »
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 Les crédits AFITF* et [AFITF] correspondent respectivement aux dépenses en paiement direct et en fonds de concours de l’AFITF. Les dépenses supportées par des programmes autres que le 203 sont indiquées en italique grisé.
 
@@ -1988,7 +1947,6 @@ Deux arrêtés portant report de crédits ont été pris en 2025 pour un total d
 - arrêté du 5 février 2025 portant report de crédits de fonds de concours (683,9 M€ d’AE et 583,1 M€ de CP) ;
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 - arrêté du 13 mars 2025 portant report de crédits budgétaires hors fonds de concours (5,5 M€ d’AE et 47,7 M€ de CP).
 
@@ -2040,7 +1998,6 @@ Les annulations pour les décrets relatifs à des crédits fonds de concours son
 Les annulations ont été mises en œuvre sans affecter le caractère obligatoire des dépenses du P203 en 2025. Elles ont été permises par le report de deux contrats pour 2026, une mesure de réduction de la trésorerie libre des opérateurs et une annulation d’une partie de la réserve du programme. Dans le détail, ces annulations ont porté :
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 - pour 276,4 M€ d’AE sur l’action 44 « Transports collectifs », correspondant à une partie des AE prévues pour les contrats de location de voitures et locomotives du nouveau matériel roulant de nuit des trains d’équilibre du territoire. L’appel d’offres pour ces contrats, initialement prévu en 2025, a été reporté en 2026. Le projet de loi de finances pour 2026 prévoit les AE nécessaires pour l’engagement de ces contrats. En CP, 6,7 M€ ont également été annulés sur cette action ;
 
@@ -2075,7 +2032,6 @@ Les attributions de produits (ADP) 23,7 M€ d’AE et de CP ont été encaissé
 L’essentiel des fonds de concours (FDC) et attributions de produits (ADP) perçus par le programme 203 provient de l’AFITF, de la SNCF et des collectivités territoriales.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t154 pages=60 -->
 - **Titre** : Le tableau suivant présente la prévision de recettes du projet de loi de finances et la réalisation par grande catégorie de financeur.
@@ -2124,7 +2080,6 @@ De manière générale, les encaissements de FDC du P203 peuvent différer des p
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t232 pages=61 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -2144,7 +2099,6 @@ Compte tenu du report des deux contrats évoqués supra dans la partie « Justif
 Un dégel intégral du reliquat de crédits en réserve a été réalisé en fin de gestion. Une partie de ces crédits a toutefois été annulée dans le cadre la loi de finances de fin de gestion qui est présentée dans la partie « Justification des mouvements réglementaires et des lois de finances rectificatives / de fin de gestion ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2181,7 +2135,6 @@ Des protocoles d’accord ont été signés pour tous les contrats régionaux et
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 Concernant les crédits mobilisés sur le programme 203 uniquement (hors VNF et SGP), les montants en part État contractualisés s’élèvent à 7,8 Md€. La consommation des avenants ou des protocoles d’accord mobilités 2023-2027 fin 2025 est de 3 581 M€ d’AE, soit un taux d’exécution en AE de 46 %. La consommation cumulée des crédits de paiement à fin 2025 est de 1 344 M€, soit un taux d’exécution de 17 %.
 
@@ -2217,7 +2170,6 @@ La deuxième génération de CCT a été adoptée, selon les territoires, entre 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### GRANDS PROJETS TRANSVERSAUX
 
@@ -2246,7 +2198,6 @@ Sur le plan financier, le montant relatif à la partie investissement a été en
 En application de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace (CEA), qui transfère à cette dernière les routes et autoroutes non concédées dans les départements du Bas-Rhin et du Haut-Rhin à compter du 1er janvier 2021, le CEI de Fellering, situé sur le territoire de la CEA, relève, en tant que dépendance du domaine public routier transféré à la CEA, de la pleine propriété de cette dernière. Ainsi, la CEA est depuis la date du transfert subrogée à l’État dans les droits et obligations prévus par le contrat en ce qui concerne ce CEI. Comme l’État doit compenser à la CEA ce transfert selon les modalités de l’article 9 de cette loi, il verse directement au titulaire du contrat PPP la part de la redevance relative à ce CEI. Si celle-ci est supérieure au droit à compensation de la CEA pour ce CEI, il émet un titre de perception à l’encontre de la CEA.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 Au 1er janvier 2024, cinq centres d’entretien et d’Intervention sont transférés à des départements, en application de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (dite loi « 3DS »). Ce transfert a pour effet d’annuler la part des redevances de fonctionnement concernant ces cinq CEI. Le contrat de partenariat public privé a ainsi fait l’objet d’un avenant signé le 22 décembre 2023 qui acte ce principe.
 
@@ -2288,7 +2239,6 @@ La liaison L2 est une voie rapide urbaine reliant les autoroutes A7 au nord et A
 Le ministère a conclu le 7 octobre 2013 le contrat de partenariat avec le groupement constitué de Bouygues Travaux Publics, Bouygues Travaux Publics Région France, DTP Terrassement, Bouygues Énergies & Services, Colas Midi Méditerranée, Spie Batignolles, Égis Projects, Égis Investment Partners, CDC Infrastructure, Meridiam Infrastructure Finance II.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 Ce groupement a constitué la « Société de la Rocade L2 de Marseille » (SRL2) pour exécuter le contrat. Ce contrat, d’une durée de 30 ans, comprend la conception et la construction de la totalité de la L2 Nord ainsi que l’ensemble des travaux nécessaires à l’achèvement de la L2 Est. Le partenaire privé, maître d’ouvrage, est également en charge de l’entretien et de la maintenance de la totalité de l’itinéraire, l’exploitation restant de la responsabilité de la DIR Méditerranée.
 
@@ -2326,7 +2276,6 @@ Outre le programme fonctionnel, les objectifs principaux de performance assigné
 En 2025, 24,4 M€ d’AE et 29 M€ de CP ont été versés pour la L2.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 <!-- tableau id=p067-t166 pages=67 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2360,7 +2309,6 @@ En 2025, 24,4 M€ d’AE et 29 M€ de CP ont été versés pour la L2.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2403,7 +2351,6 @@ La modernisation, l’aménagement et le développement routier concernent princ
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 En tenant compte de l’ensemble des ressources et des dépenses, et notamment des AENE, le taux d’exécution 2025 est de 94 % des AE et de 70 % des CP.
 
@@ -2480,7 +2427,6 @@ Les consommations de CP (tous financeurs) les plus élevées de l’année 2025 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t152 pages=70 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2516,7 +2462,6 @@ L’action 04 « Routes – entretien » comprend les dépenses de :
 - la sous-action 04-02 « Entretien du réseau routier national » qui correspond aux dépenses relatives à l’entretien courant et préventif, à l’exploitation du réseau routier national non concédé ainsi qu’aux frais de fonctionnement, dont ceux d’ingénierie, des directions interdépartementales des routes (DIR). Onze DIR et trois services d’outre-mer, en Guyane, à Mayotte et à Saint-Pierre-et-Miquelon, assurent cet entretien. Cette sous-action est financée par les crédits budgétaires votés en loi de finances. En 2025, l’entretien du réseau routier demeure une priorité de l’action gouvernementale, qui a été réaffirmée par la conférence « Ambition France Transports » cette même année. Cet engagement se traduit par un effort financier soutenu en faveur de l’entretien courant et la régénération de ces infrastructures. Les dépenses sur l’action 04 atteignent ainsi 1 064 M€ de CP en 2025, confirmant la trajectoire de renforcement des moyens consacrés depuis 2018, où ils s’élevaient au total à 814 M€. La gestion du réseau routier national non concédé s’est poursuivie en 2025 avec pour priorité la sécurité, la fluidité et la durabilité des infrastructures. Les DIR organisent l’exploitation quotidienne selon un modèle industriel, assurant à la fois une surveillance constante et une capacité d’intervention rapide en cas d’incidents ou d’urgences. La sécurité des agents reste au cœur des préoccupations, particulièrement après les deux accidents mortels survenus cette année, soulignant la nécessité d’une vigilance permanente et de dispositifs de protection renforcés. Ces actions s’appuient également sur des outils de surveillance avancés et le développement de technologies modernes, telles que le Réseau Radio du Futur.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 Parallèlement, l’optimisation de l’usage du réseau se poursuit, avec des mesures de partage de la voirie dans les grandes zones urbaines, le développement de voies réservées aux transports collectifs et au covoiturage, ainsi que la régulation du trafic et l’amélioration des services aux usagers, notamment via Bison Futé. L’État a également consacré des crédits au déploiement des infrastructures de recharge pour véhicules électriques (IRVE) sur le réseau routier national, tout en poursuivant la modernisation des infrastructures pour réduire leur empreinte carbone et des études pour anticiper les effets du changement climatique, garantissant ainsi une gestion résiliente et adaptée aux évolutions technologiques et environnementales.
 
@@ -2558,7 +2503,6 @@ Les dépenses 2025 comprennent également les compensations financières (63 M�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 Les principales opérations financées en 2025 dans le cadre du programme de régénération routière sont les suivantes :
 
@@ -2639,7 +2583,6 @@ Par ailleurs, les dépenses relatives aux « autres opérations de régénérati
 Pour la sous-action 04-02 relative à l’exploitation et l’entretien routier courant et préventif, 349 M€ d’AE et 337 M€ de CP ont été dépensés en 2025 sur les domaines suivants (en M€) :
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t114 pages=73 -->
 | Activités | AE | CP |
@@ -2690,7 +2633,6 @@ Les « autres dépenses d’entretien courant » prennent en compte la part du d
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t161 pages=74 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 41 – Ferroviaire
@@ -2727,7 +2669,6 @@ La mise en œuvre de la tarification ferroviaire, décidée pour la période 202
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 En tenant compte de l’ensemble des ressources, le taux d’exécution des dépenses en 2025 est de 96 % des AE et de 98 % des CP.
 
@@ -2778,7 +2719,6 @@ Il s’agit des redevances et subventions versées à SNCF Réseau. En 2025, leu
 1,5 M€ d’AE et 1,5 M€ de CP ont été dépensés en 2025 pour couvrir le déficit d’exploitation de la ligne Perpignan-Figueras qui est financée conjointement avec le Royaume d’Espagne.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t157 pages=76 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2823,7 +2763,6 @@ Les dépenses relatives à cette action 42 qui a pour objet le financement des v
 - la sous-action 42-02 « Subvention à Voies navigables de France » qui finance la subvention pour charges de service public (SCSP) versée par l’État à VNF et qui est financée par les crédits budgétaires votés en loi de finances ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 - la sous-action 42-03 « Soutien et contrôle du transport maritime ou fluvial » qui est financée par les crédits budgétaires votés en loi de finances.
 
@@ -2851,7 +2790,6 @@ La subvention pour charges de service public de Voies navigables de France a ét
 Soutien et contrôle du transport maritime ou fluvial (42-03) 1,7 M€ d’AE et 1,9 M€ de CP ont été dépensés en 2025 sur cette sous-action. La principale opération concerne le financement du verdissement de la flotte fluviale à travers le Plan d’aides à la modernisation et à l’innovation (PAMI) avec 1,48 M€ en AE et en CP. Le PAMI est un levier important pour la transition énergétique du secteur. Cette sous-action soutient également l’activité des services en charge de la navigation intérieure, des études liées à la transition énergétique du secteur fluvial, et assure la contribution du ministère aux organisations internationales en charge du transport fluvial où la France est représentée.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t157 pages=78 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2896,7 +2834,6 @@ Les dépenses relatives à cette action 43 qui a pour objet le financement des p
 - la sous-action 43-02 « Entretien des ports », financée par les crédits budgétaires votés en loi de finances. Élaborée conjointement par l’État, les régions littorales et les fédérations professionnelles concernées, la stratégie nationale portuaire adoptée en janvier 2021 définit les orientations de l’ensemble du système portuaire français de commerce, ports d’État comme ports décentralisés, en métropole comme en outre-mer. Conçue comme évolutive, elle a été mise à jour début 2025 lors d’un comité de pilotage, en retenant les principes suivants : des ports robustes et exemplaires, au service de la décarbonation et de la souveraineté.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t155 pages=79 -->
 - **Titre** : Le détail des ressources et du résultat 2025 pour l’action 43 est présenté ci-dessous (en M€).
@@ -2947,7 +2884,6 @@ En tenant compte de l’ensemble des ressources et des dépenses, et notamment d
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p080-t152 pages=80 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2993,7 +2929,6 @@ Les dépenses inscrites dans cette action concernent les transports collectifs e
 - la sous-action 44-03 « Tarifs sociaux ferroviaires » permettant de compenser les tarifs sociaux appliqués par les entreprises ferroviaires et financée par les crédits budgétaires votés en loi de finances ;
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 - la sous-action 44-05 « Infrastructures vélo » finançant les projets d’infrastructures cyclables par fonds de concours de l’AFITF ;
 
@@ -3043,7 +2978,6 @@ Pour les opérations financées en province les projets ont bénéficié de 102,
 Cette sous-action finance des études locales relatives à la connaissance des mobilités des personnes telles que la réalisation d’enquêtes de déplacement des ménages, ainsi que des études relatives à la mobilité des personnes, aux nouvelles pratiques de déplacements (covoiturage, autopartage mobilité en zones peu denses), au développement des modes actifs et au vélotourisme. Un total de 0,8 M€ d’AE et de 1,2 M€ de CP ont été dépensés en 2025 sur cette sous-action.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Tarifs sociaux ferroviaires (44-03)
 
@@ -3091,7 +3025,6 @@ Au total 345,7 M€ d’AE et 308 M€ de CP ont été dépensés sur cette sous
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t341 pages=83 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 45 – Transports combinés
@@ -3126,7 +3059,6 @@ En tenant compte de l’ensemble des ressources, le taux d’exécution des dép
 Les crédits engagés (95,3 M€) et payés (63,2 M€) en 2025 ont permis le financement de ces opérations d’investissement dans les infrastructures : voies de service, installations de tri à la gravité de wagons, terminaux multimodaux, installations terminales embranchées, accès ferroviaire aux ports, trains longs et lourds, augmentation du gabarit fret, dégagement des débouchés d’autoroutes ferroviaires, amélioration de la disponibilité capacitaire pour les convois fret, résilience d’exploitation dans les postes d’aiguillage. Les principales opérations financées en AE sont les suivantes :
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 - convention sur les voies de service (36 M€) ;
 
@@ -3169,7 +3101,6 @@ En 2025, 155,2 M€ d’AE et 146,8 M€ de CP ont permis de :
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t167 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 47 – Fonctions support
@@ -3218,7 +3149,6 @@ En 2025, la dépense sur cette sous-action a été de 7,9 M€ d’AE et 8,4 M�
 - de projets engagés en 2024 : le « titre unique » de transport pour faciliter et simplifier l’accès aux transports multimodaux, développer l’ouverture et l’interopérabilité des services numériques de transport, l’eFTI (electronic freight transport information) pour la numérisation des lettres de voiture dans le domaine de la logistique ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 - de différentes études, observatoires, travaux de normalisation et collaborations avec les acteurs du domaine contribuant à la construction de communs numériques au service des politiques de mobilité.
 
@@ -3252,7 +3182,6 @@ En 2025, la dépense sur cette sous-action a été de 7,9 M€ d’AE et 8,4 M�
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t167 pages=87 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 50 – Transport routier
@@ -3295,7 +3224,6 @@ Les dépenses de cette sous-action (3,4 M€ d’AE et 3.5 de CP) ont concerné 
 - Les dépenses relatives aux outils de régulation du secteur du transport public particulier de personnes (T3P) et d’entretien des équipements de pesage en marche et des appareils de pesage mobiles.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Aides au départ en retraite des conducteurs de transport routier (50-04)
 
@@ -3338,7 +3266,6 @@ Depuis 2023, l’action 50 est le support du financement de l’État pour les a
 L’action 51 correspond à la définition, à la mise en œuvre et au suivi des mesures de prévention contre les accidents ferroviaires. Elle inclut également la lutte contre les actes de malveillance. Elle se traduit par la réalisation de travaux de mise en sécurité ferroviaire, notamment des passages à niveau et des tunnels, financés par des fonds de concours versés par l’AFITF sur la sous-action 51-01 « Infrastructures sécurité ferroviaire » du programme 203.
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 <!-- tableau id=p089-t155 pages=89 -->
 - **Titre** : Le détail des ressources et du résultat 2025 pour l’action 51 est présenté ci-dessous (montants en M€).
@@ -3380,7 +3307,6 @@ En tenant compte de l’ensemble des ressources, le taux d’exécution des dép
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t167 pages=90 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 52 – Transport aérien
@@ -3427,7 +3353,6 @@ Lignes d’aménagement du territoire (52-02) 9,79 M€ d’AE et 16,87 M€ de 
 - au dispositif d’aide au passager sur les lignes de desserte intérieure de la Guyane (8 M€) ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 - à l’engagement de la ligne Strasbourg-Munich (1,8 M€) dans le cadre de la desserte européenne de Strasbourg ;
 
@@ -3465,7 +3390,6 @@ Le fonds de compensation des nuisances sonores pour Nantes-Atlantique s’est é
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t167 pages=92 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 53 – Dotation exceptionnelle à l'AFITF
@@ -3487,7 +3411,6 @@ Le fonds de compensation des nuisances sonores pour Nantes-Atlantique s’est é
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3528,7 +3451,6 @@ Le fonds de compensation des nuisances sonores pour Nantes-Atlantique s’est é
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3585,7 +3507,6 @@ Le fonds de compensation des nuisances sonores pour Nantes-Atlantique s’est é
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 ## Opérateurs
 
@@ -3617,7 +3538,6 @@ La subvention pour charges de service public versée à l’EPSF s’est élevé
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3670,7 +3590,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t154 pages=97 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -3735,7 +3654,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t151 pages=98 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3790,7 +3708,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025.
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 #### OPÉRATEUR AFITF - Agence de financement des infrastructures de transport de France
 
@@ -3834,7 +3751,6 @@ L’année 2025 représente la vingtième année d’existence de l’AFITF. Les
 Le détail des dépenses 2025 par opération, dont le fonctionnement de l’Agence, est présenté dans le tableau ci-dessous (montants en M€).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t127 pages=100-101 -->
 | Opération | AE | dont AE FDC P203 | CP | dont CP FDC P203 |
@@ -3903,7 +3819,6 @@ Le détail des dépenses 2025 par opération, dont le fonctionnement de l’Agen
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 Un écart de 25,6 M€ d’AE existe entre ce tableau et le bilan des encaissements par le P203 des FDC AFITF de la partie « Justification au premier euro ». Il s’explique par l’émission en 2025 de recette au niveau du P203 portant sur des engagements de l’AFITF antérieurs à 2025.
 
@@ -3923,7 +3838,6 @@ Un écart de 25,6 M€ d’AE existe entre ce tableau et le bilan des encaisseme
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -3973,7 +3887,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t166 pages=103 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -4030,7 +3943,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p104-t151 pages=104 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4072,7 +3984,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L’ensemble de ces ressources a néanmoins permis un niveau de dépense de 4 186 M€ d’AE et 3 431 M€ de CP pour l’Agence en 2025. Le détail des dépenses 2025 par mode complété des montants versés sur le programme 203 par voie de fonds de concours est présenté dans le tableau ci-dessous (montants en M€).
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 <!-- tableau id=p105-t136 pages=105 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -4104,7 +4015,6 @@ Le Grand Paris Express (GPE), associé au plan de mobilisation pour les transpor
 - d’une fraction de la taxe sur les locaux à usage de bureaux, les locaux commerciaux, les locaux de stockage et les surfaces de stationnement situés en Île-de-France ;
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 - de l’imposition forfaitaire sur les entreprises de réseaux (IFER) portant sur les matériels roulants utilisés sur les lignes de transport en commun de voyageurs en Île-de-France ;
 
@@ -4127,7 +4037,6 @@ En application du principe fixé par la loi d’étanchéité des financements e
 Le financement de la SGP repose quasi-exclusivement sur des taxes affectées et le recours à l’emprunt. Pour les SERM, des financements spécifiques sont assurés par convention.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -4178,7 +4087,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 La trésorerie s’élève à 6,4 Md€ à fin 2025, en baisse de 3,9 Md€ par rapport à la fin 2024. Cette baisse s’explique par le financement des besoins 2025 non couverts par de nouvelles émissions, qui n’étaient pas nécessaires dans un contexte de remontée des taux d’intérêt.
 
@@ -4254,7 +4162,6 @@ La trésorerie s’élève à 6,4 Md€ à fin 2025, en baisse de 3,9 Md€ par 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 <!-- tableau id=p109-t517 pages=109 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4294,7 +4201,6 @@ La trésorerie s’élève à 6,4 Md€ à fin 2025, en baisse de 3,9 Md€ par 
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t301 pages=110 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -4324,7 +4230,6 @@ La loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion pour 2025
 Voies navigables de France (VNF) gère le réseau de voies navigables de l’État qui lui a été confié, constitué de 6 700 km de voies navigables, de plus de 4 000 ouvrages d’art et de 40 000 hectares de domaine public en bordure de voie d’eau.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 VNF est chargé de l’exploitation, l’entretien, la maintenance, l’amélioration et l’extension de ce réseau et de ses dépendances. Il assure la gestion hydraulique en conciliant les usages diversifiés de la ressource en eau. Il assure la promotion du transport fluvial pour contribuer au report modal conformément aux objectifs de développement durable et, en lien avec l’ensemble des acteurs locaux, du tourisme fluvial et des activités nautiques dans une logique d’aménagement du territoire.
 
@@ -4369,7 +4274,6 @@ L’action de VNF est caractérisée par trois grands axes :
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. L’État a principalement versé en 2025 sur le programme 247 032 M€ de subvention pour charges de service public à VNF. 2,1 M€ (dont 1,48 M€ pour le P203) ont également été versés par l’État au titre du plan d’aide à la modernisation et à l’innovation pour favoriser l’adaptation de la flotte fluviale aux exigences environnementales et logistiques.
 
@@ -4402,7 +4306,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t141 pages=113 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -4444,7 +4347,6 @@ Le COP 2023-2032 a fixé le niveau de recettes à 847,5 M€ pour 2025. Avec 825
 - et la perception anticipée du solde de la convention régénération et modernisation de l’AFITF (16,5 M€) sur 2025 au lieu de 2026.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 Le décalage du calendrier du projet de Mise au gabarit européen de l’Oise (Mageo) explique que les montants exécutés en 2025, tant en dépense qu’en recette, se situent en deçà des objectifs fixés par le COP. Il correspond au décalage de la procédure d’autorisation environnementale, du fait de la découverte d’une espèce protégée à l’été 2024, ayant conduit au report de la saisine du Conseil national de protection de la nature.
 
@@ -4480,7 +4382,6 @@ Le niveau final de la trésorerie de l’établissement est supérieur aux prév
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 <!-- tableau id=p115-t130 pages=115 -->
 - **Unité** : (en milliers d'euros)
@@ -4544,7 +4445,6 @@ Le niveau final de la trésorerie de l’établissement est supérieur aux prév
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t127 pages=116 -->
 - **Unité** : (en milliers d'euros)
@@ -4586,7 +4486,6 @@ Le niveau final de la trésorerie de l’établissement est supérieur aux prév
 # PROGRAMME 205 : Affaires maritimes, pêche et aquaculture
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4617,7 +4516,6 @@ La direction générale des affaires maritimes, de la pêche et de l’aquacultu
 La modernisation des Centres régionaux opérationnels de surveillance et de sauvetage (CROSS) s’est poursuivie dans le but de mettre en œuvre un réseau national de nouvelle génération, plus résilient et plus efficace dans ses tâches quotidiennes, plus à-même de répondre aux enjeux croissants de sécurité en mer. Par ailleurs, le renouvellement de la flotte destinée à la signalisation maritime et à la surveillance et au contrôle se poursuit avec le début de la construction du patrouilleur des Affaires maritimes de nouvelle génération (PAMNG) ainsi que la commande d’un baliseur côtier pour la façade Nord atlantique- Manche Ouest. Dans le domaine de la signalisation maritime, il est également à signaler un dossier d’une importance majeure, à savoir le maintien du siège en France de l’association internationale de signalisation maritime, nouvelle organisation intergouvernementale, grâce à une mobilisation particulièrement soutenue, à l’échelle nationale et internationale, des services de la DGAMPA en vue de faire rayonner l’expertise et la légitimité française en la matière.
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 ##### 2. Une formation maritime de qualité sur tout le territoire national
 
@@ -4642,7 +4540,6 @@ Par ailleurs, la préparation du nouveau règlement de contrôle des activités 
 ##### ***
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 S’agissant des projets transverses, l’année 2025 confirme la réussite de l’Espace Numérique Maritime avec une montée en puissance remarquable qui se concrétise notamment par une augmentation significative du nombre de démarches dématérialisées. Il est également à souligner la poursuite de la rénovation en profondeur du système d’information Pêche et Aquaculture pour le rendre plus robuste, plus agile, et lui permettre de répondre aux hautes exigences de l’Union européenne, ainsi que celle de nombreux chantiers numériques au profit des usagers de la mer : au service des plaisanciers avec un simulateur de taxe plaisance, au service des gens de mer avec un outil de diagnostic des services en ligne.
 
@@ -4673,7 +4570,6 @@ S’agissant des projets transverses, l’année 2025 confirme la réussite de l
 ##### INDICATEUR 3.3 : Contrôles menés par le dispositif de contrôle et de surveillance des affaires maritimes (DCS) dans le cadre de la politique commune des pêches
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4714,7 +4610,6 @@ En 2025, la cible des personnes sauvées a été atteinte.
 Le nombre de personnes impliquées (77 875) a augmenté de 3,2 % en 2025 par rapport à 2024 (75 468) et le nombre de personnes décédées ou disparues (323) reste stable par rapport à 2024 (322). 15 487 opérations ont été conduites par les CROSS en 2025, soit une hausse de 5 % par rapport à 2024 (14 734). La hausse du nombre de personnes impliquées peut s’expliquer par la crise migratoire en Manche. En effet, malgré une baisse du nombre d’opérations liées à ce phénomène, l’augmentation du nombre de personnes à bord des embarcations est constatée (+5 % du nombre de migrants impliqués dans les opérations entre 2024 et 2025). La tendance générale du nombre d’opérations coordonnées par les CROSS est à la hausse depuis les 10 dernières années, malgré une meilleure maîtrise et prévention des risques liés à la plaisance et aux loisirs nautiques dont la pratique tend à s’étirer tout au long de l’année en dehors du cadre traditionnel de la saison estivale.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4741,7 +4636,6 @@ Commentaires  : Un POLREP est « confirmé » lorsqu’un moyen de l’État a v
 La cible du taux de vérification des signalements de pollutions marines par moyens habilités n’a pas été atteinte sur l’année 2025. Cela s’explique en partie par l’augmentation du nombre de signalements par rapport à l’année 2024 et par le nombre élevé des clichés satellitaires du programme CleanSeaNet qui sont le plus souvent effectués de nuit et relativement loin des côtes. Le manque de disponibilité des moyens de l’action de l’État en mer pouvant être engagés sur d’autres missions est à prendre en compte. Néanmoins la faible probabilité de véracité de certains signalements invite à ne pas engager de moyens sur zone, l’objectif restant d’orienter efficacement les moyens en fonction de l’indice de confiance des clichés révélant une détection. Le travail d’investigation est plus difficile en fonction de l’éloignement du signalement et notamment dans les vastes zones ultra marines en raison de l’élongation et de l’endurance opérationnelle nécessaire à la relocalisation par moyens aériens. La recherche d’optimisation entre la programmation des patrouilles aériennes et les passages satellites devra se poursuivre en 2026 afin d’améliorer la réponse opérationnelle. La Directive 2005/35/CE amendée, relative à la pollution causée par les navires et à l’introduction de sanctions en cas d’infractions, vont introduire un objectif cible de 25 % de vérification des signalements CleanSeaNet relatifs aux alertes à haut niveau de confiance, la transposition de ces dispositions est attendue d’ici la fin du premier semestre 2027. Il est ainsi proposé de redescendre la cible 2026 à 30 %. En 2025, les Centres régionaux de surveillance et de sauvetage (CROSS) ont reçu un nombre total de 707 signalements de possibles pollutions, ce qui correspond à une hausse par rapport à l’année 2024 qui avait fait état de 614 signalements. En réponse à ces signalements, les CROSS ont sollicité le déploiement des moyens habilités afin de confirmer ou d’infirmer les éventuelles pollutions signalées. C’est un total de 242 opérations de vérification qui ont été engagées en 2025, contre 281 en 2024. Dans la plupart des cas il est difficile d’identifier la source, car ces pollutions sont généralement orphelines. La densité de trafic dans certains secteurs complexifie la corrélation du navire potentiellement impliqué. Comme l’an passé, la majorité des rejets qualifiés sont de types hydrocarbures. Avec les substances liquides nocives, elles présentent la particularité que les navires peuvent techniquement laver leurs cuves à l’eau de mer. L’assurance que ces lavages ont été conduits conformément à la réglementation en vigueur doit alors être vérifiée. La majorité des pollutions par hydrocarbure observées sont de faible ampleur et se soldent par une dilution naturelle ne nécessitant pas de moyen de lutte en mer.
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 #### INDICATEUR
 
@@ -4784,7 +4678,6 @@ Le sous-indicateur 1.3.1 est issu des données SID GINA. La cible 2025 n’est p
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -4828,7 +4721,6 @@ Commentaires :
 Taux d’obtention d’une qualification professionnelle (LPM) : l’indicateur a évolué en loi de finances 2023. Le taux d’actifs maritimes des LPM auparavant calculé manquant de fiabilité, il est remplacé par un taux de diplômés, qui traduit la performance du système de formation maritime au niveau lycée. Le taux est le ratio entre les reçus et les présents à l’examen pour les diplômes nationaux (certificat d’aptitude professionnelle [CAP], baccalauréat professionnel, brevet de technicien supérieur [BTS]). Il est toutefois à noter que l’insertion professionnelle maritime reste possible sans ces diplômes nationaux, puisque c’est la délivrance des certifications professionnelles maritimes qui est requise à bord des navires.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -4866,7 +4758,6 @@ Mode de calcul :
 - Sous-indicateur n° 4 : La donnée significative est le total de la jauge brute des navires de transport de plus de 100 UMS sous pavillon
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -4898,7 +4789,6 @@ Commentaires techniques
 Mode de calcul : cet indicateur reprend l’ensemble des inspections en mer et au débarquement effectuées par toutes les administrations concourant au contrôle des pêches.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 Pour l’hexagone, le taux de réalisation est calculé en se basant sur l’expression de besoin de contrôle validée en comité de pilotage de contrôle des pêches pour les contrôles au débarquement et au comité de la fonction garde-côte pour les contrôles en mer. Les modalités pour établir les expressions de besoin de contrôle pour les outre-mer sont différentes et ne sont pas reflétées par le taux de réalisation de l’indicateur 3.1.
 
@@ -4937,7 +4827,6 @@ Mode de calcul : Concernant l’indicateur 3.2 : il s’agit de la somme des obj
 L’objectif de cet indicateur est de vérifier si les contrôles réalisés ont été dirigés vers les cibles définies dans les plans régionaux de contrôle par des objectifs de contrôle fixés par segment de flotte, en lien avec l’analyse de risques réalisé par chaque façade.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 L’atteinte de cet objectif est dépendante de la bonne adéquation de la définition du plan de contrôle par rapport aux réalités du terrain mais aussi du bon ciblage fait par les unités. Plusieurs facteurs peuvent donc influer sur la bonne réalisation de l’objectif.
 
@@ -4970,7 +4859,6 @@ Une inspection au débarquement correspond à un contrôle d’un navire à quai
 Le comité de pilotage de la DGAMPA et le comité de pilotage de la fonction garde-côtes fixent annuellement les cibles de contrôles de chaque administration contribuant au contrôle des pêches. En 2025, le dispositif de contrôle et de surveillance des affaires maritimes a réalisé en métropole 1 649 contrôles au débarquement sur un objectif de 1632, soit 101 %, et 1 139 contrôles en mer sur un objectif de 993, soit 114 %. En 2025, au global (à la mer et à la débarque), l’objectif de contrôles des pêches menés par le DCS est de 107 %.
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5029,7 +4917,6 @@ Le comité de pilotage de la DGAMPA et le comité de pilotage de la fonction gar
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -5080,7 +4967,6 @@ Le comité de pilotage de la DGAMPA et le comité de pilotage de la fonction gar
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t364 pages=131 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -5109,7 +4995,6 @@ Le comité de pilotage de la DGAMPA et le comité de pilotage de la fonction gar
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t152 pages=132 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5162,7 +5047,6 @@ Le comité de pilotage de la DGAMPA et le comité de pilotage de la fonction gar
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t297 pages=133 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -5201,7 +5085,6 @@ Le comité de pilotage de la DGAMPA et le comité de pilotage de la fonction gar
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -5246,7 +5129,6 @@ Les dépenses fiscales ont été associées à ce programme conformément aux fi
 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). La portée du total s’avère toutefois limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 <!-- tableau id=p135-t150 pages=135 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS D'ÉTAT (4)
@@ -5272,7 +5154,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -5323,7 +5204,6 @@ Ces amendements ont été ventilés comme suit :
 - Concernant l’amendement relatif au plan cétacés maintenu par la CMP (+12 M€), il porte l’enveloppe de crédits destinés au financement des conséquences de la fermeture du golfe de Gascogne à 22 M€ conformément aux engagements pris par la Ministre (avant mise en réserve).
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 - Concernant les deux amendements rabots d’un montant total de 4,07 M€ en AE et CP, ils ont été ventilés de la manière suivante :
 
@@ -5366,7 +5246,6 @@ Dans le cadre du décret n° 2025-624 du 9 juillet 2025 portant transfert de cr�
 - Transfert entrant de 275 000 € en AE et CP en provenance du programme 178 destinés au financement d’une prestation d’hébergement informatique des radars Antilles Guyane ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 - Transfert entrant de 140 574 € en AE et CP en provenance du programme 231 destinés au financement de la réforme des bourses sur critères sociaux.
 
@@ -5407,7 +5286,6 @@ En 2025, 15,83 M€ en AE et CP ont été rattachés au programme (12,72 M€ su
 - 2-2-00702 « Produits des cessions de biens mobiliers » : 104 165 €.
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 <!-- tableau id=p139-t151 pages=139 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -5429,7 +5307,6 @@ Au cours de la gestion 2025, les mouvements sur la réserve de précaution ont �
 - Levée intégrale de la réserve de précaution, soit 10 946 640 en AE et CP, dans le cadre du schéma de fin de gestion.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5466,7 +5343,6 @@ Au cours de la gestion 2025, les mouvements sur la réserve de précaution ont �
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 <!-- tableau id=p141-t171 pages=141 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -5500,7 +5376,6 @@ Au cours de la gestion 2025, les mouvements sur la réserve de précaution ont �
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5528,7 +5403,6 @@ L’action 1 enregistre une exécution inférieure de – 4,0 M€ en AE et – 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 <!-- tableau id=p143-t157 pages=143 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5558,7 +5432,6 @@ Le montant des dépenses de fonctionnement sur ce poste est supérieur à la pr�
 Ces dépenses couvrent le fonctionnement des services locaux des phares et balises de métropole (8,25 M€ en AE et 7,83 M€ en CP) et d’outre-mer (1,31 M€ en AE et 1,21 M€ en CP). Elles permettent d’assurer, notamment, le fonctionnement et le maintien en condition opérationnelle des quelque 8 000 dispositifs ou établissements de signalisation maritime (ESM). Le service à compétence nationale « Armement des phares et balises », rattaché à l’administration centrale, a mobilisé 4,43 M€ en AE et de 3,52 M€ en CP pour couvrir les dépenses d’exploitation des navires (entretien courant et petites réparations), les dépenses liées aux prestations de sociétés de classification indispensables au renouvellement du permis de navigation, ainsi que diverses dépenses de fonctionnement (formation du personnel, achat et au remplacement de matériels de protection individuelle, dépenses du siège de Quimper...). Enfin, l’administration centrale (hors SCN « Armement des phares et balises ») a consacré 0,30 M€ en AE et 0,37 M€ en CP à des dépenses de fonctionnement « transverses » dans le cadre, notamment, des accords-cadres ou marchés nationaux de fourniture de matériels spécialisés et des prestations de maintien en condition opérationnelle / développement des systèmes d’information dédiées. Le montant des dépenses de fonctionnement sur ce poste est supérieur à la prévision du PAP en raison de la mobilisation d’attributions de produits et de fonds de concours en complément des crédits budgétaires.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Systèmes d’information « Surveillance maritime » : 2,03 M€ en AE et 4,03 M€ en CP
 
@@ -5593,7 +5466,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total net de
 Ces dépenses d’interventions correspondent principalement au paiement de la convention relative aux prestations intellectuelles réalisées avec l’Économat des armées au profit de la filière restauration des CROSS mais également à la subvention à destination du centre d’étude et d’expertise sur les risques ainsi que celle à destination du centre national d’études spatiales.
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 ##### Signalisation maritime : 0,38 M€ en AE et 0,46 M€ en CP
 
@@ -5629,7 +5501,6 @@ L’action 2 enregistre une exécution pour l’année 2025 très proche de la p
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t157 pages=146 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5674,7 +5545,6 @@ Ces dépenses sont destinées à la formation des marins, notamment en matière 
 Ces dépenses de fonctionnement ont permis le maintien en condition opérationnelle des systèmes informatiques pour les gens de mer, à l’instar de la mission d’assistance à maîtrise d’ouvrage pour la plateforme « Espace Numérique Maritime ».
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 ##### Aides et protection du monde maritime : 0,41 M€ en AE et 0,45 M€ en CP
 
@@ -5709,7 +5579,6 @@ Les dépenses d’intervention destinées à la formation des marins se sont él
 Des subventions, partagées entre administration centrale et services déconcentrés, ont été versées à des foyers d’accueil des marins ou autres associations œuvrant pour les gens de mer ainsi qu’à leur protection sanitaire et sociale. De plus, des dépenses portent également sur la santé des gens de mer (ex : subvention de 0,08 M€ versée au CHU Toulouse dans le cadre d’une convention relative à l’organisation de l’aide médicale en mer).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p148-t167 pages=148 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Innovation et flotte de commerce
@@ -5752,7 +5621,6 @@ L’action 3 enregistre une exécution supérieure de +10,1 M€ en AE et +9,9 M
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -5785,7 +5653,6 @@ Les compensations des exonérations de charges patronales des armateurs de la fl
 - Pour le régime non-ENIM, portant sur les allocations familiales et le risque chômage. Ces dépenses correspondent, d’une part, à un versement de 13,73 M€ en AE et CP à l’Agence Centrale des Organismes de Sécurité Sociale (ACOSS) pour ce qui est des allocations familiales, et d’autre part à un versement de 12,82 M€ en AE et CP à l’UNEDIC pour couvrir le risque chômage.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dispositif de soutien à l’emploi maritime : 14,65 M€ en AE et CP
 
@@ -5823,7 +5690,6 @@ L’action 4 enregistre une exécution inférieure de – 0,38 M€ en AE et sup
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 <!-- tableau id=p151-t157 pages=151 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5864,7 +5730,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total net de
 Les dépenses d’investissement DCS permettent le renouvellement des moyens nautiques du DCS (ULAM ou unités littorales des affaires maritimes, patrouilleurs). Le nouveau patrouilleur pour lequel ont été mobilisés 24,87 M€ en
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 AE en 2024 est destiné à remplacer le patrouilleur des affaires maritimes IRIS désormais obsolète. En 2025, 12,33 M€ en CP sont destinés à payer l’avancement des travaux.
 
@@ -5902,7 +5767,6 @@ Toutes natures de crédits confondues, la dépense se ventile ainsi entre les so
 L’action 5 enregistre une exécution supérieure de +5,30 M€ en AE et +1,04 M€ en CP pour l’année 2025 par rapport à la prévision. Cette sur-exécution s’explique par la couverture de dépenses non budgétées en LFI 2025 et qui ont pu être financées par redéploiement au sein du programme (engagement marché de fluides pluriannuel, participation au financement du siège de l’AISM).
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t157 pages=153 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -5942,7 +5806,6 @@ Les dépenses de fonctionnement de l’action 5 ont porté majoritairement en 20
 Les dépenses de fonctionnement de l’administration centrale de la DGAMPA se sont élevées à 3,79 M€ en AE et 3,90 M€ en CP. Elles concernent notamment les frais de mission des agents de centrale, les frais de raccordement au réseau interministériel de l’État pour tous les services du programme, les frais de changement de résidence des agents civils et militaires affectés dans un service relevant du programme ainsi que le fonctionnement du Registre international français ou RIF situé à Marseille. Enfin ce poste de dépenses comprend l’enveloppe allouée à l’École du service public de la Mer (ESP Mer), service à compétence nationale, chargé notamment de former les administrations des affaires maritimes, à hauteur de 0,66 M€ en AE et 0,62 M€ en CP.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses relatives au développement des systèmes d’information : 3,70 M€ en AE et 2,63 M€ en CP
 
@@ -5980,7 +5843,6 @@ Le versement de la contribution de l’État au financement du projet de nouveau
 Après le retraitement des retraits d’engagements antérieurs, le total net des dépenses réalisées en 2025 sur l’action 7 du programme s’élève à 70 040 417 € en AE et 64 642 393 € en CP.
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 Toutes natures de crédits confondues, la dépense se ventile ainsi entre les sous-actions :
 
@@ -6018,7 +5880,6 @@ L’action 7 enregistre une exécution inférieure de -6,5 M€ en AE et de -5,5
 Après le retraitement des retraits d’engagements antérieurs, le total net des dépenses de fonctionnement réalisées en 2025 sur l’action 7 du programme s’élève à 26 016 501 € en AE et 20 565 009 € en CP.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Suivi scientifique et données : 7,48 M€ en AE et 6,87 M€ CP
 
@@ -6049,7 +5910,6 @@ Le montant de 0,25 M€ en AE et CP correspond au paiement des intérêts relati
 Après le retraitement des retraits d’engagements antérieurs, le total net des dépenses d’intervention réalisées en 2025 sur l’action 7 du programme s’élève à 44 023 916 € en AE et 44 077 385 € en CP.
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 ##### Suivi scientifique et données : 0,98 M€ en AE et 1,89 M€ en CP
 
@@ -6078,7 +5938,6 @@ La maquette FEAMPA imputée sur cette activité poursuit son avancée à concurr
 Les crédits d’intervention économique versés à FAM au titre du soutien des filières des produits de la pêche et de l’aquaculture dans le cadre de la convention socle ont permis de financer la réalisation d’une quinzaine d’études économiques (études de marché, travaux prospectifs…), d’observatoires et d’opérations en lien avec les démarches de durabilité, de qualité ou de normalisation pour un montant de 0,94 M€ en AE et CP.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t167 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 08 – Planification et économie bleue
@@ -6124,7 +5983,6 @@ L’action 8 enregistre une exécution inférieure de – 0,65 M€ en AE et –
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -6155,7 +6013,6 @@ Cette dépense correspond pour sa majeure partie à l’exécution d’un avenan
 Pour l’autre infime partie, il s’agit du versement des subventions ayant pour bénéficiaires l’Association française du bateau électrique et l’association Teragir afin d’assurer leur présence à des évènements nautiques nationaux. Un versement a également été effectué au profit de l’association du Patrimoine maritime et fluvial pour honorer sa mission d’inventaire.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6220,7 +6077,6 @@ Pour l’autre infime partie, il s’agit du versement des subventions ayant pou
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. Au-delà des crédits versés à l’ENSM, les principaux versements aux opérateurs concernent :
 
@@ -6250,7 +6106,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p162-t136 pages=162 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -6278,7 +6133,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 ## Opérateurs
 
@@ -6312,7 +6166,6 @@ En 2025, l’École Nationale Supérieure Maritime poursuit la mise en œuvre de
 - Un versement de 0,14 M€ au titre du transfert de crédits en gestion en provenance du P231 destiné au financement des bourses sur critères sociaux des étudiants inscrits dans les établissements d’enseignement supérieur des affaires maritimes.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -6367,7 +6220,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 <!-- tableau id=p165-t144 pages=165 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -6430,7 +6282,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t151 pages=166 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6478,7 +6329,6 @@ La trésorerie, qui s’élevait au 1er janvier 2025 à 13,8 M€, s’établit 
 La trésorerie mobilisable en 1e janvier 2026 est donc de 11,6 M€.
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 <!-- tableau id=p167-t136 pages=167 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -6500,7 +6350,6 @@ La trésorerie mobilisable en 1e janvier 2026 est donc de 11,6 M€.
 # PROGRAMME 113 : Paysages, eau et biodiversité
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6521,7 +6370,6 @@ Le plan Eau s’est accompagné d’une réforme des redevances des agences de l
 Pour répondre à ses obligations internationales et préserver les enjeux vitaux (air, eau, alimentation), le Gouvernement a élaboré une stratégie nationale biodiversité à l’horizon 2030 (SNB 2030). Le budget 2025 s’est inscrit dans un contexte de résorption du déficit public, dans lequel les crédits de la SNB sont revus à la baisse par rapport aux objectifs initiaux. Cependant, depuis 2023, le solde net des moyens pour mettre en œuvre cette politique reste positif et a permis un effort supplémentaire pour agir là où les actions sont les plus pertinentes avec un effet levier accru des moyens de l’État. Cela a permis à tout l’écosystème de se structurer autour des moyens alloués pour soutenir les projets des territoires via le fonds vert biodiversité avec 40 M€ engagés en 2025. Ces moyens bénéficient à l’acquisition de connaissances, indispensable pour orienter les politiques publiques, à la protection des espaces naturels, les parcs, réserves et conservatoires permettant une protection forte de la biodiversité mais aussi de sensibilisation des citoyens aux thématiques de la nature.
 
 <!-- p. 171 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 171 -->
 
 Concernant la biodiversité terrestre et marine, 2 nouveaux plans nationaux d’actions (PNA) ont été validés en 2025 et 3 ont été renouvelés. Un effort financier important a été consacré à la lutte contre les espèces exotiques envahissantes, notamment en outre-mer. Les actions d’accompagnement du pastoralisme ont été reconduites pour favoriser l’acceptation des grands prédateurs (loup, ours, lynx). 2025 marque aussi la fin du plan triennal gibier visant à limiter les dégâts agricoles. Pour les milieux marins, la réorganisation de l’appui scientifique et technique à la directive-cadre « stratégie pour le milieu marin » s’est poursuivie et achevée avec l’OFB et ses partenaires scientifiques. Enfin, l’État consacre chaque année des moyens à l’entretien du domaine public fluvial non navigable dont il est propriétaire participant ainsi à la restauration des rivières et cours d’eau.
 
@@ -6552,7 +6400,6 @@ Ces actions ont été rendus possibles grâce aux labels mis en place sur le ter
 ##### INDICATEUR 2.4 : Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6595,7 +6442,6 @@ Fichier de rapportage diffusé aux Préfets et aux Agences qui comprend les indi
 - Paiement AE
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -6636,7 +6482,6 @@ Mode de calcul : L’indicateur calculé pour une année N correspond au ratio N
 - N2 = nombre de sites du contrôle de surveillance des cours d’eau (sauf pour les masses d’eau artificielles et fortement modifiées et pour les masses d’eau de l’hydroécorégion 9A) sur lesquels l’indicateur réglementaire pour le paramètre « invertébrés » (I2M2) est calculable.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 Sous-indicateur 1.1.2 « Bon état sur le paramètre ammonium »
 
@@ -6673,7 +6518,6 @@ L’indicateur relatif à l’ammonium, indicateur physicochimique caractéristi
 La cible du nombre de territoires est définie en tenant compte des territoires sur lesquels la démarche SAGE est jugée pertinente, du nombre de SAGE en cours d’élaboration et du délai nécessaire à leur finalisation. On évalue à 3 le nombre de SAGE supplémentaires pouvant être adoptés par an, soit une cible 2025 fixée à 170. La démarche de lancement dans l’élaboration d’un SAGE reste en effet prioritairement volontaire et à l’initiative des acteurs locaux. Une réforme des SAGE a été proposée par le ministère afin de rendre l’outil de suivi plus agile et attractif aux fins de relancer une dynamique d’installation de nouveaux SAGE, ce qui est valorisé dans le Plan Eau. Dans ce cadre, la trajectoire de progression de l’indicateur pourra être amenée à évoluer d’ici quelques années, pour prendre en compte cette nouvelle dynamique. Le décret relatif aux SAGE du 2 décembre 2024 a concrétisé cette réforme. Dans ce cadre, la trajectoire de progression de l’indicateur pourra être amenée à évoluer d’ici quelques années, pour prendre en compte cette nouvelle dynamique.
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 #### OBJECTIF 2 – Préserver et restaurer la biodiversité
 
@@ -6712,7 +6556,6 @@ Nombre d’opérations de gestion lancées à compter de 2023 (T0). Comptabilisa
 Démarrage de l’opération en 2023 dans le cadre du fonds vert
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -6753,7 +6596,6 @@ L’indicateur apporte des données objectives sur l’évolution de la présenc
 L’indice des oiseaux communs des milieux agricoles ainsi que celui des milieux forestiers sont deux indicateurs retenus par le règlement UE sur la restauration de la nature. Ils sont assortis d’exigence de résultats : à échéance
 
 <!-- p. 177 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
 2030, +10 % pour le premier, et « tendance à la hausse » pour le second. Au niveau français, il a été retenu comme indicateur clé de la stratégie nationale pour la biodiversité 2030 en tant qu’indicateur de pilotage, suivi et évaluation.
 
@@ -6792,7 +6634,6 @@ L’indicateur mentionné ci-dessus n’a pas pu être actualisé à ce stade su
 Autre levier d’action : L’article 243 de la loi de finances institue à compter de l’année 2024 la « dotation de soutien aux communes pour les aménités rurales ». Elle permet de faire évoluer l’ancienne dotation budgétaire de soutien aux communes pour la protection de la biodiversité, dite « dotation biodiversité ». L’évolution porte sur deux points : le montant, qui passe de près de 40 M€ à 110 M€, et les critères d’attribution, qui ciblent les communes rurales engagées dans la valorisation des aménités rurales et la contribution aux objectifs de la stratégie nationale des aires protégées. Les modalités de calcul de la dotation précisée dans le décret n° 2024-721 du 6 juillet 2024 prévoient notamment une bonification pour la protection forte. Ce dispositif doit notamment inciter les collectivités à s’engager dans la contribution aux réseaux de ZPF (zone de protection forte) qui pourront être labellisées dans le cadre du dispositif de reconnaissance au cas par cas.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -6827,12 +6668,10 @@ Cette valeur masque une grande disparité entre les types de contrôles. En effe
 Cependant l’appropriation du plan de contrôle (grandement resserré et simplifié) devrait permettre d’améliorer les résultats de l’indicateur, comme le montre déjà cette deuxième année de mise en œuvre. Les améliorations programmées sur l’ergonomie de l’outil LICORNE et un accompagnement plus étroit des services devraient également porter leurs fruits en 2026.
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 Les diagnostics récents font apparaître une dégradation préoccupante de l’état des milieux aquatiques et des écosystèmes, dans un contexte de pressions accrues liées au changement climatique. Si les efforts engagés depuis plusieurs décennies ont permis des progrès structurels, ils demeurent insuffisants au regard des enjeux et des coûts élevés de l’inaction. Dans un contexte budgétaire contraint, ces constats appellent un recentrage stratégique des priorités et une mobilisation renforcée et ciblée des moyens, en cohérence avec les obligations européennes.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6875,7 +6714,6 @@ Les diagnostics récents font apparaître une dégradation préoccupante de l’
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -6936,7 +6774,6 @@ Les diagnostics récents font apparaître une dégradation préoccupante de l’
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t379 pages=182 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6965,7 +6802,6 @@ Les diagnostics récents font apparaître une dégradation préoccupante de l’
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 <!-- tableau id=p183-t136 pages=183 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -7015,7 +6851,6 @@ Les diagnostics récents font apparaître une dégradation préoccupante de l’
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t136 pages=184 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -7035,7 +6870,6 @@ Les diagnostics récents font apparaître une dégradation préoccupante de l’
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 185 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -7074,7 +6908,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t299 pages=186 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -7088,7 +6921,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 ## Justification au premier euro
 
@@ -7133,7 +6965,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 L’amendement gouvernemental n° II-2196 rect. est venu minorer le PLF 2025 de 29,8 M€ (AE=CP), portant les crédits ouverts en LFI 2025 sur le P113 à 411 M€ en AE et 416 M€ en CP.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -7174,7 +7005,6 @@ Au cours de l’exercice 2025, le programme a fait l’objet des mouvements rég
 Le programme bénéficie de fonds de concours pour lesquels les rattachements en 2025 se sont élevés à 0,83 M€ en AE et 2,47 M€ en CP, auxquels s’ajoutent des reports à hauteur de 4,67 M€ en AE et 9,11 M€ en CP. Ces fonds de concours concernent essentiellement les opérations de restauration des rivières pour lesquelles les agences de l’eau accordent des subventions en cas de travaux.
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 <!-- tableau id=p189-t151 pages=189 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -7190,7 +7020,6 @@ Le programme bénéficie de fonds de concours pour lesquels les rattachements en
 Les crédits ouverts en loi de finances initiale pour 2025 ont fait l’objet, en début d’exercice, d’une mise en réserve de précaution initiale de 19,77 M€ en AE et 20,01 M€ en CP. Un surgel de 0,50 M€ en AE=CP est intervenu en fin de gestion (décembre 2025). La loi de finances de fin de gestion pour 2025 a annulé 0,50 M€ en AE=CP sur le programme 113, soit l’intégralité des crédits mis en réserve et objets de surgels.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -7242,10 +7071,8 @@ Les crédits ouverts en loi de finances initiale pour 2025 ont fait l’objet, e
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p192-t171 pages=192 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7281,7 +7108,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Hors fonds de concours, le montant des restes à payer sortants 2025 est sensiblement en hausse par rapport aux restes à payer 2024 (179 M€ contre 155 M€ fin 2024).
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 Le fonds vert biodiversité a généré sur les exercices 2024 et 2025 des restes à payer importants dont les clés sont en cours d’analyse et de recalcul. En effet, en ce qui concerne la dette fonds vert 2024, seulement 16 M€ ont été effectivement réalisés contre 28 M€ annoncés. En outre les engagements fonds verts de 2025 n’ont généré que 7 M€ de paiements, représentant une clé de 18 % sur les AE nouvelles.
 
@@ -7297,7 +7123,6 @@ Le fonds vert biodiversité a généré sur les exercices 2024 et 2025 des reste
 <!-- /tableau -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -7344,7 +7169,6 @@ L’action 1 « Sites, paysages, publicité » recouvre les activités de protec
 - Appui au classement au Patrimoine mondial de l’UNESCO et suivi des biens inscrits.
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t140 pages=195 -->
 - **Titre** : La consommation réelle au titre de cette action est de 7,53 M€ en AE (et non 7,55 M€) et 7,08 M€ en CP en raison d’erreurs d’imputation budgétaire. Elle se décline comme suit (en M€) :
@@ -7394,7 +7218,6 @@ Au 31 décembre 2025, la France compte une soixantaine de démarches Grand Site 
 L’évaluation des biens dans le cadre du rapport périodique de la Convention du patrimoine mondial a fait l’objet d’un accompagnement et la production de deux rapports de l’état de conservation concernant les sites Volcans et forêts de la Montagne Pelée et des pitons du nord de la Martinique et Te Henua Énata – Les îles Marquises.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, 40 000 € ont été versés au bureau d’études E.C.O. pour la coordination du dossier de candidature (comprenant des éléments français, serbes, italiens et monténégrin) pour l’extension du bien transnational Forêts primaires et anciennes de hêtres des Carpates et d’autres régions d’Europe.
 
@@ -7434,7 +7257,6 @@ Les crédits ont également été mobilisés dans le cadre du soutien apporté p
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
 L’action 2 « Innovation, territorialisation et contentieux » regroupe les dépenses de direction générale de l’aménagement, du logement et de la nature (DGALN) tournées vers le déploiement et l’impact des politiques publiques de l’eau et de la biodiversité. Cette action a été exécutée à hauteur de 7,61 M€ en AE et 7,19 M€ en CP, contre une prévision de 11,87 M€ en AE et 12,77 M€ en CP en LFI 2025. Elle se décline comme suit (en M€) :
 
@@ -7470,7 +7292,6 @@ Ces dépenses sont conduites par les services d’administration centrale, commu
 Les dépenses de contentieux comportent un caractère imprévisible et les sanctions financières qu’elles entraînent sont d’application immédiate. Il convient donc chaque année de prévoir des budgets conséquents au regard des recours en instance de jugement. Ces dépenses se sont élevées à 1,36 M€ en AE et 0,92 M€ en CP en 2025.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p198-t167 pages=198 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Gestion des milieux et biodiversité
@@ -7516,7 +7337,6 @@ Les dépenses de contentieux comportent un caractère imprévisible et les sanct
 L’action 7 « Gestion des milieux et biodiversité », dont l’exécution s’élève à 366,09 M€ en AE et 343,83 M€ en CP dont 1,72 M€ en AE et 3,99 M€ en CP au titre des crédits de fonds de concours, est composée des cinq sous-actions suivantes :
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 - Milieux et espaces marins ;
 
@@ -7577,7 +7397,6 @@ A ces crédits budgétaires s’ajoutent les crédits de fonds de concours qui o
 - 0,23 M€ en AE et 0,19 M€ en CP au titre du fonds de concours 1-3-00549 concernant les contributions internationales aux activités du CAR SPAW.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 a. Directive-cadre 2008/56/CE « stratégie pour les milieux marins » (DCSMM) : -0,90 M€ en AE et 3,18 M€ en CP Les dépenses d’intervention concernent pour l’essentiel des subventions accordées à des établissements publics en charge de la mise en œuvre de la DCSMM. Dans le cadre de la réorganisation de l’expertise scientifique et technique pour la mise en œuvre de la DCSMM, l’OFB est plus particulièrement chargé de la coordination des travaux scientifiques et techniques sur le bon état écologique et la surveillance, en lien avec les agences de l’Eau, menés par différents établissements publics tels que, entre autres, le MNHN, le SHOM, l’FREMER.
 
@@ -7610,7 +7429,6 @@ Dans le cadre des engagements internationaux de la France au titre des conventio
 La grande majorité de ces dépenses ont pris la forme de subventions soit à des établissements publics (OFB, IFREMER, La Rochelle Université) soit à des associations œuvrant pour :
 
 <!-- p. 201 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 201 -->
 
 - La mise en œuvre des 7 plans nationaux d’actions (PNA) concernant par exemple l’esturgeon européen, les tortues marines (celui en Guyane s’est achevé en 2023 et sera bientôt renouvelé), l’albatros d’Amsterdam, le Dugong ou encore le Puffin des Baléares ;
 
@@ -7645,7 +7463,6 @@ Les moyens mis en œuvre dans le cadre du soutien apporté aux structures ou ass
 Les crédits au titre de cette action permettent d’engager les contreparties nationales aux projets européens suivants : Life « Adapto+ », Life « Espèces marines mobiles », appels à projets FEAMPA pour contribuer à la protection et la restauration de la biodiversité et des écosystèmes aquatiques.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2. Politique de l’eau : 25,60 M€ en AE et 19,29 M€ en CP
 
@@ -7691,7 +7508,6 @@ c. Domaine public fluvial non navigable : 12,14 M€ en AE et 7,02 M€ en CP
 Le domaine public fluvial non navigable (DPF) comprend 7 500 km de cours d’eau et canaux en métropole dont 400 km non transférables aux collectivités territoriales et 16 000 km en outre-mer où tous les cours d’eau sont domaniaux. La responsabilité de l’État peut être engagée en cas de dégâts pour défaut d’entretien. Les opérations réalisées portent essentiellement sur des travaux d’entretien courant et régulier des cours d’eau, de mise en sécurité pour l’accessibilité et la préservation des berges naturelles  : coupes préventives de végétation, suppressions d’embâcles ou de risques d’embâcles. Cette ligne a financé comme chaque année des interventions lourdes sur la morphologie du lit afin de corriger le dysfonctionnement sédimentaire sur la Loire moyenne. De plus le programme finance les suites d’évènements climatiques : cyclone Chido, crues des Hauts-de-France.
 
 <!-- p. 203 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 203 -->
 
 d. Plan en faveur des zones humides : 1,69 M€ en AE et 1,69 M€ en CP
 
@@ -7738,7 +7554,6 @@ Les dépenses en matière de protection des milieux humides s’inscrivent dans 
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 A ces crédits budgétaires s’ajoute la consommation des crédits du fonds de concours 1-1-00821 relatif à la participation de la communauté européenne aux actions de protection de la nature et de l’environnement (autre que FEDER) à hauteur de 0,16 M€ en AE et 0,28 M€ en CP. 0,40 M€ en AE et 0,16 M€ en CP ont été consommés sur les crédits du fonds de concours 1-1-00822 relatif à la participation du FEDER aux actions de protection de la nature et de l’environnement.
 
@@ -7759,7 +7574,6 @@ Ces dépenses ont porté essentiellement sur les cinq grands types d’aire prot
 - Les conservatoires d’espaces naturels : -0,46 M€ en AE et 3,02 M€ en CP Il y a 24 CEN en France. Le programme soutient également la Fédération des conservatoires d’espaces naturels (FCEN).
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 - Les écosystèmes forestiers : 19,42 M€ en AE et 20,52 M€ en CP
 
@@ -7790,7 +7604,6 @@ L’acquisition, le partage et la valorisation de connaissances sur la biodivers
 En administration centrale, les dépenses ont été orientées vers des programmes nationaux d’acquisition de connaissance et de surveillance de la biodiversité permettant la mise à disposition d’outils et de données en soutien aux politiques publiques de préservation de la biodiversité (notamment cartographie des habitats naturels CarHab, des forêts subnaturelles), des actions de soutien à la recherche opérationnelle, ou encore des actions de valorisation des connaissances au travers d’outils de diffusion nationale (service FORESP portant sur les travaux forestiers et espèces protégées). En 2025, le rapportage prescrit par les directives Nature (oiseaux et habitats, faune, flore), impliquant près de 400 experts naturalistes pendant deux ans, a été livré à la commission européenne.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 Le programme contribue également aux dépenses de fonctionnement du Domaine national de Chambord (0,58 M€).
 
@@ -7815,7 +7628,6 @@ La majorité des crédits dépensés dans le cadre de cette politique est le fai
 - Politique des grands prédateurs : 10,41 M€ en AE et 10,00 M€ en CP En 2025, le montant versé à l’Agence de Services et de Paiement (ASP), dans le cadre de son rôle de payeur des indemnisations des éleveurs dont les troupeaux domestiques sont victimes des attaques de grands prédateurs (loups, lynx, ours) a représenté 6,3 M€ (AE=CP) dont 0,74 M€ de frais de gestion, soit des montants sensiblement identiques à ceux de l’année précédente.
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 - Conservatoires botaniques nationaux (CBN) : 8,39 M€ en AE et 8,24 M€ en CP Les CBN contribuent chacun sur une partie déterminée du territoire national, à la connaissance et à la conservation de la nature dans les domaines de la flore sauvage et des habitats naturels et semi-naturels. Ce sont des partenaires reconnus des collectivités locales, établissements publics et administrations, qui constituent des « centres de ressources », à la fois banques d’information et centres de conservation de la flore sauvage. Actuellement, 14 CBN sont agréés, dont 11 pour la France métropolitaine.
 
@@ -7859,7 +7671,6 @@ Le montant total des subventions pour charges de service public (SCSP) s’élè
 Les dépenses effectuées par les services déconcentrés relèvent essentiellement du fonctionnement : contrôles (analyses chimiques notamment) et acquisition de matériels.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLRG – RAP – Budget général / Budget annexe -->
 
 En administration centrale, les dépenses concernent la réalisation, les évolutions et la maintenance d’outils informatiques sur la police de l’eau et de la biodiversité avec le ministère de l’agriculture et de l’alimentation (MAASA) en tant que maître d’œuvre.
 
@@ -7870,7 +7681,6 @@ Ces dépenses soutiennent l’innovation et la prospective afin d’accompagner 
 Cette action, créée en 2025, a permis le financement de la formation de 47 apprentis.
 
 <!-- p. 209 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 209 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7962,7 +7772,6 @@ Cette action, créée en 2025, a permis le financement de la formation de 47 app
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 211 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. L’ensemble des crédits versés aux opérateurs, hors dépenses de quasi-régie, représente environ 55 % des CP totaux du programme 113 en 2025 (et 51 % en AE). Le montant brut des subventions pour charges de service public (SCSP) allouées aux opérateurs relevant du programme 113 inscrit en LFI 2025 s’élevait à 129,1 M€ en AE = CP (contre 111,6 M€ en LFI 2024 hors SCSP du CELRL), dont 117,6 M€ à destination de l’Office français de la biodiversité (OFB). En 2025, les SCSP ne sont plus exonérées de mise en réserve, à l’exception celle de l’EPMSM.
 
@@ -7992,7 +7801,6 @@ Concernant les dépenses de transferts (subventions/conventions), les prévision
 Les transferts les plus notables (en CP) sont ceux relatifs aux conventions MIG Biodiversité/DOM/RENECOFOR avec l’ONF (20,8 M€), l’ASP avec la convention relative à l’indemnisation des dommages causés par les grands prédateurs et le guichet unique circassiens (10,3 M€), les agences de l’eau au titre des actions SNB (6 M€), l’OFB avec notamment la contrepartie nationale LIFE Espèces marines mobiles et OBSCAME (5,9 M€), les parcs nationaux (5,8 M€) notamment pour des actions de restauration, entretien et sécurisation des sentiers/passerelles ou l’évaluation des chartes des parcs, les universités et autres opérateurs de l’enseignement supérieur (MNHN par exemple pour le plan pollinisateurs), ainsi que les écoles d’ingénieurs (2,8 M€), le BRGM pour les conventions d’appui aux politiques publiques et « Levers géophysiques » (2,4 M€), l’IGN pour les conventions « Suivi temporel des habitats forestiers (STHF) 2025-2026 » (2 M€), ou encore l’IFREMER et le SHOM concernant essentiellement l’appui à la DSCMM (1,5 M€), le CEREMA (1,1 M€), ou encore le CNPF (0,8 M€) au titre de la convention Biodiversité et de la SNB – Protection forte en forêt privée. Concernant les subventions pour charges d’investissements (SCI), le montant de l’enveloppe prévu en LFI 2025 par le programme 113 s’élevait à 3,8 M€ en AE et à 2,8 M€ en CP, dont 0,62 M€ en AE=CP pour le BRGM afin de financer notamment l’équipement du réseau piézométrique, ainsi que 3,2 M€ en AE et 2,2 M€ en CP au profit des 11 parcs nationaux.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLRG – RAP – Budget général / Budget annexe -->
 
 En exécution 2025, le montant de ces subventions s’élève à 9,3 M€ en AE et 7,7 M€ en CP, contre 11,6 M€ en AE et 9,9 M€ en CP en 2024, soit :
 
@@ -8044,7 +7852,6 @@ Pour ces derniers les crédits versés diminuent de moitié entre 2024 et 2025, 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 213 -->
 
 Cette sous-exécution très réduite de 13 ETPT (-7 ETPT du fait des agences de l’eau, -3 ETPT pour l’OFB et -3 ETPT pour le CELRL), nettement moindre qu’en 2024, s’explique principalement par les facteurs généraux ci-dessous :
 
@@ -8067,7 +7874,6 @@ Concernant les emplois hors plafond ceux-ci s’élèvent en 2025 à 343 ETPT co
 - Les contrats CIFRE qui demeurent stables entre 2024 et 2025 (3 ETPT) ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLRG – RAP – Budget général / Budget annexe -->
 
 - Le nombre d’apprentis, 56 ETPT contre 51 ETPT en 2024, est globalement stabilisé à un niveau élevé, avec une orientation volontariste à la hausse, en réponse aux incitations des services de l’État, en particulier pour l’OFB. Cette évolution positive est toutefois atténuée ponctuellement par des difficultés opérationnelles de recrutement (profils spécialisés, recrutements tardifs en fin d’année) et par des capacités d’encadrement limitées dans certains établissements, ce qui limite une augmentation plus marquée des ETPT sur l’année 2025. Concernant les mises à disposition, essentiellement à l’OFB et au CELRL, celles-ci se sont élevées à 41 ETPT en 2025 comme en 2024.
 
@@ -8098,7 +7904,6 @@ En exécution, la baisse globale des ETP s’est élevée à -46 ETP par rapport
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 215 -->
 
 ## Opérateurs
 
@@ -8125,7 +7930,6 @@ Les contrats d’objectifs et de performance (COP) 2025-2030, adoptés par les C
 \1. Maximiser l’impact de l’action des agences de l’eau pour améliorer l’état des eaux et des milieux aquatiques dans un contexte de changement climatique et de développement économique et urbain ;
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLRG – RAP – Budget général / Budget annexe -->
 
 \2. Renforcer la mobilisation des acteurs de l’eau et la concertation entre usagers à travers les partenariats locaux et au sein des instances de bassins ;
 
@@ -8156,7 +7960,6 @@ Les deux réalisations majeures 2025, sans occulter l’avancement des autres ch
 - l’outil commun de gestion financière SIGF (chantier co-piloté par les agences Adour-Garonne et Rhône Méditerranée Corse côté métier), dont le développement a été lancé en 2025 après finalisation du processus de commande publique engagé en 2024.
 
 <!-- p. 217 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t165 pages=217 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8184,7 +7987,6 @@ Les deux réalisations majeures 2025, sans occulter l’avancement des autres ch
 - Des crédits du fonds vert (mesures biodiversité et renaturation des villes et des villages) : 34 M€ alloués par le programme 380 et 6 M€ par le programme 113.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -8227,7 +8029,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 219 -->
 
 Le résultat global de l’exercice 2024 (-206,26 M€) est déficitaire comme en 2024 et 2023, suite à 12 années consécutives d’exercice excédentaire, bien qu’inférieur au déficit prévu (-244,78 M€ en prévisions rectifiées : charges inférieures de 137,9 M€ et produits inférieurs de 96,4 M€).
 
@@ -8285,7 +8086,6 @@ Au vu des éléments énoncés supra, le niveau du fonds de roulement au 31/12/2
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p220-t130 pages=220 -->
 - **Unité** : (en milliers d'euros)
@@ -8349,7 +8149,6 @@ Au vu des éléments énoncés supra, le niveau du fonds de roulement au 31/12/2
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 221 -->
 
 <!-- tableau id=p221-t342 pages=221 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -8391,7 +8190,6 @@ Au vu des éléments énoncés supra, le niveau du fonds de roulement au 31/12/2
 L’année 2025 est la première année de mise en œuvre des 12e programmes d’intervention des agences de l’eau. Pour mémoire, outre le plafond des recettes issues des taxes affectées fixé à 2 347,62 M€ pour 2025, évoqué supra, les dépenses pluriannuelles sur la période 2025-2030 sont également encadrées par l’arrêté interministériel du 23 mai 2025 relatif au montant pluriannuel des dépenses du 12e programme d’intervention des agences de l’eau. Ce plafond de dépenses s’établit à 13,979 milliards d’euros d’autorisations d’engagement sur six ans, répartis entre agences et en quatre domaines d’intervention selon leur nature définis ci-après, auxquels s’ajoutent 0,688 Md€ d’aides octroyées sous la forme d’avances remboursables.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLRG – RAP – Budget général / Budget annexe -->
 
 - le « domaine 0 » constitué des dépenses propres des agences de l’eau relatives à leur fonctionnement, au personnel et à leurs investissements ;
 
@@ -8420,7 +8218,6 @@ Exécution des AE : Les engagements s’élèvent à 2 407,6 M€ et se réparti
 - 47 M€ dans le cadre du Fonds vert au titre du programme 362,
 
 <!-- p. 223 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 223 -->
 
 - 4,9 M€ dans le cadre du Fonds vert au titre du programme 113,
 
@@ -8459,7 +8256,6 @@ Le taux de réalisation s’élève à 96,8 %, soit un montant total de 2 238 M�
 - Les recettes propres fléchées correspondent à des remboursements des autres agences de l’eau sur les projets mutualisés (SIRH principalement).
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLRG – RAP – Budget général / Budget annexe -->
 
 - Les recettes propres globalisées (30,4 M€), proches de la prévision rectifiée de 26 M€ et en hausse de 13,8 M€ de 2024 à 2025, proviennent majoritairement de remboursements de trop perçus sur subventions versées de dossiers d’intervention.
 
@@ -8504,7 +8300,6 @@ Ainsi, la variation de trésorerie de 2024 à 2025 se traduit par un prélèveme
 Ainsi, compte tenu des éléments présentés précédemment, le niveau global de trésorerie à fin 2025 atteint 370,5 M€ (522,5 M€ fin 2024) et se répartit entre les agences comme suit : Adour-Garonne : 51,9 M€ ; Artois-Picardie : 65,4 M€ ; Loire-Bretagne : 70,1 M€ ; Rhin-Meuse : 23,1 M€ ; Rhône Méditerranée Corse : 74,4 M€ ; Seine-Normandie : 85,6 M€.
 
 <!-- p. 225 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 225 -->
 
 ##### 4. Restes à payer
 
@@ -8532,7 +8327,6 @@ Le schéma d’emplois des agences de l’eau fixé en LFI 2025 à -12 ETP a ét
 Les emplois hors plafond des agences de l’eau représentent 13 ETPT en 2025, chiffre stable par rapport à 2024, et correspondant à des apprentis pour 11 ETPT, ainsi qu’à 2 ETPT sur convention de recherche CIFRE.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR CELRL - Conservatoire de l'espace littoral et des rivages lacustres
 
@@ -8555,7 +8349,6 @@ En 2025, le Conservatoire a poursuivi le développement de partenariats :
 - Avec plus de 200 structures partenaires collaborant au niveau territorial. Au cours de l’année, plusieurs partenariats ont été signés ou renouvelés notamment avec les Agences de l’eau dans le cadre de leur 12e programme. Une convention a également été signée avec la Fédération nationale d’agriculture biologique dans l’objectif d’accompagner la transition agroécologique des territoires tout en préservant durablement les paysages et la biodiversité côtière. Le CELRL a signé deux conventions avec l’OFB, l’une d’ordre national et l’autre d’ordre territorial, lors d’un événement à la maison de la réserve du lac du Der (Marne) en mai 2025 ;
 
 <!-- p. 227 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 227 -->
 
 - Avec ses mécènes. En 2025, 20 partenariats sont comptabilisés répartis entre les délégations territoriales. La contribution financière et en nature des entreprises mécènes s’élève à 0,3 M€ pour l’ensemble des projets soutenus. Une convention de partenariat a été signée avec la fondation du patrimoine.
 
@@ -8576,7 +8369,6 @@ La délégation Europe et international du Conservatoire a poursuivi son implica
 Au-delà de la forte mobilisation de l’établissement durant cette année anniversaire, en 2025, le fonctionnement interne de l’établissement a été marqué par la réorganisation de l’ensemble des services du siège. En lien avec la DGFiP, le CELRL a également déployé le dispositif de dématérialisation des bulletins de paie pour une mise en œuvre opérationnelle au 1er janvier 2026. Le CELRL a également structuré une stratégie de mécénat et de collecte de don, en vue du déploiement progressif d’actions nationales et territoriales dès 2026. Ces démarches sont en cohérence avec les recommandations du rapport de l’IGEDD (2024).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t230 pages=228 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -8620,7 +8412,6 @@ Au-delà de la forte mobilisation de l’établissement durant cette année anni
 - 1 M€ issus de fonds de concours AFIT au titre du solde de la convention de 2022 relative au rôle des espaces naturels dans la résilience des territoires littoraux face à l’évolution du trait de côte. Le Conservatoire a également bénéficié de financements du programme 380 pour les projets soutenus par le Fonds vert (0,346 M€).
 
 <!-- p. 229 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 229 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -8668,7 +8459,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Les actifs immobilisés bruts s’élèvent à 1 381,2 M€ à fin 2025, en augmentation de 39 M€ par rapport à 2024. Cette évolution s’inscrit dans une trajectoire de croissance soutenue depuis dix ans, la valeur brute ayant progressé de plus de 45 % depuis 2015.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p230-t151 pages=230 -->
 - **Titre** : TRESORERIE
@@ -8724,7 +8514,6 @@ Dans la continuité de 2024, les consommations de CP diminuent en 2025 suite à 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 231 -->
 
 <!-- tableau id=p231-t151 pages=231 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -8784,7 +8573,6 @@ Dans la continuité de 2024, les consommations de CP diminuent en 2025 suite à 
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Dépenses : les dépenses s’élèvent à 60 M€ en AE et à 56,6 M€ en CP en 2025 contre 52,6 M€ en AE et 64,5 M€ en CP en 2024.
 
@@ -8809,7 +8597,6 @@ La principale ressource de l’établissement (39,0 M€ soit 68 % des recettes 
 Les versements de la taxe sur les passagers maritimes embarqués à destination d’espaces naturels protégés (« taxe Barnier ») ont atteint 0,9 M€ en 2025 contre 0,8 M€ en 2024. Cette hausse s’explique par un trop versé de la DGDDI qui devra être reversé en 2026. Le produit 2025 de cette taxe aurait donc dû être comptabilisé pour 0,8 M€, en diminution de 2 % par rapport à 2024.
 
 <!-- p. 233 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 233 -->
 
 L’établissement a également bénéficié en 2025 d’une subvention pour charges d’investissement globalisée de 0,85 M€ du programme 113.
 
@@ -8855,7 +8642,6 @@ Les restes à encaisser s’élèvent à 6,6 M€ au 31 décembre 2025 (contre 5
 (1) La réalisation reprend la présentation du RAP 2024. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2025. Le plafond d’emplois de l’établissement diminue en LFI 2025 de -1 ETPT, auquel il faut ajouter le solde de +9 ETPT au titre d’une mesure de périmètre liée à la dissolution du Syndicat mixte littoral normand (SMLN) et à la création d’une délégation de droit commun, soit un plafond de 178 ETPT. Le plafond d’emplois exécuté en 2025 s’est élevé à 175 ETPT. L’écart de 3 ETPT constaté s’explique principalement par des mouvements de personnel intervenus en fin d’année. Trois départs ont eu lieu sur cette période, auxquels s’ajoute une demande de congé parental au second semestre, impactant temporairement les effectifs. Il convient également de noter la situation d’un agent en congé de formation professionnelle (CFP).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
 
 Le schéma d’emplois de l’établissement s’élevait à -1 ETP en LFI 2025 et a été respecté, pour un total de 170 ETP fin 2025.
 
@@ -8882,7 +8668,6 @@ Au cours de l’année 2025, l’EPMP a poursuivi ses priorités avec notamment 
 - La coordination des contrats territoriaux de gestion quantitative (CTGQ) et des projets de territoire pour la gestion de l’eau (PTGE) s’est poursuivie sur les bassins du Lay, de la Vendée, de la Sèvre Niortaise-Mignon, du Curé et des Autizes. Sur le bassin Sèvre Niortaise-Mignon, trois nouvelles réserves de substitution ont été mises en service pour la campagne de remplissage 2024-2025, tandis que les démarches des PTGE du Curé et des Autizes se sont poursuivies avec un objectif de finalisation reporté à 2027 ;
 
 <!-- p. 235 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 235 -->
 
 - Concernant les règlements d’eau, plusieurs avancées ont été enregistrées en 2025, notamment la signature du règlement d’eau de la Porte des Wagons (axe Chenal Vieux – bassin du Lay) et la poursuite des travaux sur différents axes hydrauliques structurants, dont la Banche et le complexe Sèvre Niortaise – Mignon – Autizes. Au total, 8 règlements d’eau sont en projet, 6 en phase d’expérimentation et 27 validés, traduisant l’avancement progressif de la mise en place des règles de gestion hydraulique à l’échelle du marais ;
 
@@ -8906,7 +8691,6 @@ Au cours de l’année 2025, l’EPMP a poursuivi ses priorités avec notamment 
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -8952,7 +8736,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 237 -->
 
 <!-- tableau id=p237-t151 pages=237 -->
 - **Titre** : TRESORERIE
@@ -9004,7 +8787,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p238-t141 pages=238 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -9064,7 +8846,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 Les dépenses s’élèvent à 1,68 M€ en AE et 1,81 M€ en CP en 2025 contre 1,56 M€ en AE et 1,65 M€ en CP en 2024. L’activité opérationnelle de l’établissement représente une part substantielle de ses dépenses, qui s’établit à 79 % en AE et à 84 % en CP.
 
 <!-- p. 239 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 239 -->
 
 - Les dépenses de personnel s’élèvent à 0,69 M€ (38 % du total des CP), contre 0,65 M€ en 2024, soit une hausse de 6 %. L’année 2024 avait fait l’objet de plusieurs mouvements de personnel avec un taux d’emploi inférieur au taux autorisé. En 2025, le taux d’emploi est au maximum ;
 
@@ -9093,7 +8874,6 @@ Concernant le service à comptabilité distincte de l’OUGC, il persiste un dé
 Au 31 décembre 2025, les restes à payer s’établissent à 0,82 M€ (contre 0,979 M€ fin 2024). Ce montant comprend notamment 0,19 M€ pour les opérations pluriannuelles, 0,23 M€ pour les opérations annuelles, 0,16 M€ pour les interventions sur fonds propres, 0,08 M€ pour les investissements et 0,15 M€ pour l’OUGC, qui se finance par le reversement des redevances payées par les irrigants.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t136 pages=240 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -9121,7 +8901,6 @@ Actions significatives menées en 2025 : 1. Police de l’Environnement
 L’Office français de la biodiversité a poursuivi sa mission essentielle de police de l’environnement en 2025, en adaptant son fonctionnement aux priorités gouvernementales et en renforçant son rôle dans la transition écologique. Sur le terrain, l’OFB a mené en 2025 des actions de contrôle, avec un total de 153 910 contrôles (+14,9 % par rapport à l’année précédente), comprenant des inspections liées à la police des milieux aquatiques, de la chasse, de la pêche, ainsi que des actions sanitaires. En 2025, l’OFB a réalisé notamment 6 761 avis techniques, 587 rapports de manquement administratif, 2 004 procédures judiciaires eau et milieux aquatiques, 619 procédures espaces naturels habitats et patrimoine, 1 400 procédures espèces et leurs habitats, 1 475 procédures police de la chasse, 405 procédures police de la pêche et 48 procédures police sanitaire. La mise en place et le déploiement des Missions Interservices de l’Eau et de la Nature (MISEN) et des Comités Opérationnels de Lutte contre la Délinquance Environnementale (COLDEN) ont permis une meilleure coordination des actions de police de l’environnement à l’échelle départementale. Les Missions interservices agricoles (MISA), créées par la circulaire du 4 novembre 2024, se sont tenues dans 94 départements en 2025 et l’OFB a été invité à toutes ces instances de planification et d’échanges sur les contrôles des exploitations agricoles. Ces instances ont vocation à décliner au niveau départemental la stratégie nationale de contrôle de la police de l’eau et de la nature (SNCPEN) signée début janvier 2024 par les ministres chargés de l’écologie, de l’agriculture, de l’intérieur et de la justice.
 
 <!-- p. 241 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 241 -->
 
 Enfin, conformément à la volonté du législateur et des tutelles de l’établissement, des officiers judiciaires de l’environnement (OJE) ont été mis en place pour garantir l’efficacité de l’action judiciaire par le renforcement des prérogatives de certains inspecteurs de l’environnement affectés à l’Office français de la biodiversité : deux antennes territoriales d’officiers judiciaires de l’environnement, regroupant 7 agents, ont été ouvertes au 1er janvier 2025. 2. Connaissance et Expertise
 
@@ -9140,7 +8919,6 @@ Concernant les politiques de biodiversité, l’OFB a poursuivi l’appui au min
 L’OFB a poursuivi en 2025 son action en faveur de la gestion des espaces protégés, en s’appuyant notamment sur des projets européens comme le projet LIFE Biodiv’France. Un autre projet majeur de restauration des espaces naturels a été le projet MARHA sur la mise en œuvre de la Directive Habitats en mer, qui a permis de renforcer la gouvernance des sites Natura 2000 marins et de développer des référentiels techniques pour la gestion durable des habitats benthiques et des écosystèmes marins. La dernière année du projet, en 2025, a été consacrée à la transmission des guides, outils et recommandations issus des travaux du programme LIFE MARHA auprès d’une large diversité d’acteurs. L’OFB a pu apporter en 2025 un appui sur différents accords ou négociations au niveau européen ou international, notamment à l’occasion de la 3ᵉ Conférence des Nations unies sur l’Océan (UNOC 3), organisée à Nice sous présidence France–Costa Rica.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 5. Mobilisation des Acteurs et des Citoyens
 
@@ -9167,7 +8945,6 @@ Grâce à l’implication des membres des Groupes Régionaux Aires Éducatives e
 - Portails de données lancés : Data.ofb.fr, Cartotheque.ofb.fr et Wxs.ofb.fr pour la diffusion des jeux de données, cartes géographiques, et données géographiques sous forme de webservices. Concernant la rationalisation des fonctions supports, notamment au niveau des sites immobiliers, on peut noter que depuis sa création, l’établissement s’est pleinement mobilisé dans la réalisation de son premier schéma pluriannuel de stratégie immobilière (SPSI). Le bilan à fin décembre 2025 montre que l’objectif prioritaire de réduction du nombre de sites a été réalisé avec une diminution du nombre total d’implantations strictement conforme à la cible (-86 sites), correspondant à l’objectif atteint de réduction de près de 30 % des sites administratifs et techniques à périmètre constant, tout en faisant face à des imprévus majeurs (incendie de la Capitainerie de Brest, décalage du projet St Mandé, etc.).
 
 <!-- p. 243 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 243 -->
 
 <!-- tableau id=p243-t150 pages=243 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9211,7 +8988,6 @@ Grâce à l’implication des membres des Groupes Régionaux Aires Éducatives e
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -9259,7 +9035,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Aussi, avec une capacité d’autofinancement de 28,71 M€, des investissements de 20,25 M€ et des ressources d’investissement de 1,98 M€, le fonds de roulement augmente de 10,45 M€. Ainsi, au 31 décembre 2025, le fonds de roulement s’établit à 94,14 M€.
 
 <!-- p. 245 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t151 pages=245 -->
 - **Titre** : TRESORERIE
@@ -9335,7 +9110,6 @@ Aussi, avec une capacité d’autofinancement de 28,71 M€, des investissements
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p246-t417 pages=246 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9375,7 +9149,6 @@ Aussi, avec une capacité d’autofinancement de 28,71 M€, des investissements
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 247 -->
 
 ##### 1. Dépenses
 
@@ -9412,7 +9185,6 @@ Les recettes s’établissent à 562,1 M€ en 2025 contre 582,3 M€ en 2024. E
 - D’autres financements publics fléchés pour 42,1 M€ dont 41 M€ au titre de la contribution des agences de l’eau au financement du programme national « Écophyto » ;
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLRG – RAP – Budget général / Budget annexe -->
 
 - D’autres recettes propres fléchées pour 2 M€ (contre 0,9 M€ en 2024) dont 1,9 M€ au titre de conventions de mécénat (GMF, Fondation ENGIE, La Française des Jeux).
 
@@ -9444,7 +9216,6 @@ Les emplois hors plafond s’élèvent à 209 ETPT en 2025 contre 193 ETPT en 20
 On peut également noter en 2025 27 ETPT de mises à disposition, contre 25,5 ETPT en 2024.
 
 <!-- p. 249 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 249 -->
 
 #### OPÉRATEUR Parcs nationaux
 
@@ -9467,7 +9238,6 @@ Les actions suivantes ont été réalisées par les parcs nationaux en 2025 : 1.
 \4. Faire connaître le patrimoine et accueillir les visiteurs. Face à l’afflux touristique, les parcs ont renforcé l’accueil du public à travers des infrastructures adaptées et des dispositifs de sensibilisation, notamment via les éco-guides. L’hyper-fréquentation a conduit à des mesures de régulation, comme le contingentement de la calanque de Sugiton.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLRG – RAP – Budget général / Budget annexe -->
 
 L’éducation à l’environnement a été encouragée avec des programmes pédagogiques pour les scolaires, les engageant dans la gestion de leur environnement.
 
@@ -9516,7 +9286,6 @@ L’éducation à l’environnement a été encouragée avec des programmes péd
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 251 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -9549,7 +9318,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t141 pages=252 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -9594,7 +9362,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 253 -->
 
 <!-- tableau id=p253-t130 pages=253 -->
 - **Unité** : (en milliers d'euros)
@@ -9645,7 +9412,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p254-t141 pages=254 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9689,7 +9455,6 @@ Les dépenses d’investissement augmentent en CP, cette hausse étant largement
 Les recettes globalisées progressent de plus de 3 M€, notamment du fait de la hausse de la contribution de fonctionnement versée par l’OFB.
 
 <!-- p. 255 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 255 -->
 
 À l’inverse les recettes fléchées diminuent d’environ 10 M€, en raison principalement du repli des recettes du Plan de relance et de la SNB, avec des décalages de perception vers 2026.
 
@@ -9719,7 +9484,6 @@ Les autres emplois en fonction dans les parcs nationaux sont constitués en 2025
 # PROGRAMME 159 : Expertise, information géographique et météorologie
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -9744,7 +9508,6 @@ Le Cerema est organisé autour de 6 domaines d’activités : penser l’aménag
 - de capitaliser et diffuser des connaissances scientifiques et techniques et des savoir-faire aux échelons territorial, national, européen et international ;
 
 <!-- p. 259 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 259 -->
 
 - et d’assurer des interventions opérationnelles dans ses domaines d’activités, en particulier dans l’urgence et après les crises. L’établissement intègre, depuis le 1er janvier 2021, le centre national des ponts de secours (CNPS). L’action 12 porte la subvention pour charges de service public (SCSP) de l’Institut national de l’information géographique et forestière (IGN).
 
@@ -9759,7 +9522,6 @@ L’année 2025 a constitué la quatrième année de mise en œuvre du contrat d
 En 2025, le service d’avertissement des pluies intenses à l’échelle des communes (APIC) a été enrichi d’une prévision de précipitations à 3 heures. Des actions de communication ont accompagné cette amélioration du service, avec pour résultat l’abonnement de 1000 communes supplémentaires en 2025. En matière de services climatiques, des projections climatiques à fine échelle, équivalentes à celles qui existent dans l’Hexagone ont été réalisées et mises à disposition pour tous les principaux territoires ultramarins qui permettront à tous les décideurs de comprendre, anticiper et agir pour s’adapter aux impacts du changement climatique. Dans l’Hexagone, le service climatique « Climadiag agriculture » a été enrichi d’un volet sur le secteur de la forêt.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLRG – RAP – Budget général / Budget annexe -->
 
 Le portail « meteo.data.gouv.fr » d’accès aux données publiques de l’établissement, ouvert fin 2023 issu de la collaboration avec la direction interministérielle du numérique (DINUM), s’est enrichi progressivement au cours de l’année 2025 en données publiques libres d’accès et gratuitement réutilisables. Par ailleurs, un Hackathon portant sur la valorisation des données publiques climatiques produites par Météo-France a été organisé conjointement avec la DINUM en décembre 2025. Il a réuni près de 150 participants et permis d’accompagner 33 projets. En matière de moyens d’observation, l’établissement a achevé cette année le déploiement des bouées en Méditerranée avec une sixième bouée ancrée installée au large d’Hyères. L’année 2025 a également été marquée par la poursuite d’une activité très intense dans le domaine de l’usage de l’intelligence artificielle concernant l’ensemble des activités de recherche et de services opérationnels dans les domaines de la météorologie et du climat. Météo-France a ainsi développé en 2025 un nouvel outil de prévision immédiate de lame d’eau basée sur l’IA. Par ailleurs, dans le cadre du Sommet mondial pour l’Action sur l’IA, qui s’est tenu les 10 et 11 février à l’initiative du Président de la République, Météo-France a adhéré à la Coalition pour une Intelligence Artificielle (IA) écologiquement durable lancée à cette occasion. Son objectif consiste à accélérer la dynamique mondiale visant à placer l’IA sur une voie plus durable d’un point de vue écologique.
 
@@ -9786,7 +9548,6 @@ Les travaux d’élaboration du prochain COP sur la période 2027-2031 ont été
 ##### INDICATEUR 4.1 : Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- p. 261 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 261 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9831,7 +9592,6 @@ Haut conseil de l’évaluation de la recherche et de l’enseignement supérieu
 Météo-France (Centre national de recherches météorologiques).
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul :
 
@@ -9872,7 +9632,6 @@ Par ailleurs, les publications ne sont pas les seules productions des chercheurs
 La production scientifique de la recherche à Météo-France est supérieure à la cible fixée en 2025, mais légèrement inférieure à 2024. La cible est ambitieuse et est devenue plus difficile à atteindre en raison notamment de la fin de vie des calculateurs actuels qui sont désormais utilisés à 100 % de leur capacité. Les travaux doivent être hiérarchisés et prennent plus de temps avant de passer en machine. Le contexte ne va pas s’améliorer en 2026 et 2027, année de renouvellement des calculateurs avec une réduction temporaire de la capacité de calcul. Le portage sur le nouveau calculateur dès 2028 sera aussi de nature à affecter la production scientifique de certaines équipes. La période actuelle est aussi marquée par la production, l’instruction, et la révision de nombreux scénarios de calcul ce qui conduit à réduire le temps dédié à la rédaction scientifique.
 
 <!-- p. 263 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 263 -->
 
 #### INDICATEUR
 
@@ -9939,7 +9698,6 @@ Le pourcentage repose sur le niveau de recettes encaissées au cours de l’exer
 - Dénominateur : il est constitué par l’ensemble des recettes de l’établissement, y compris la subvention pour charge de service public (SCSP) et les ressources fiscales sur l’année considérée.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -9968,7 +9726,6 @@ Mettant en perspective les ressources propres par rapport à l’ensemble des re
 - 27 appels d’offres gagnés pour des services aux conseils départementaux, mais 9 perdus face à la société Météo Omnium qui est un concurrent très actif sur le territoire français.
 
 <!-- p. 265 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 265 -->
 
 #### OBJECTIF 2 – IGN : élaborer une description du territoire faisant autorité
 
@@ -10011,7 +9768,6 @@ Depuis 2024, la Géoplateforme est entrée dans une phase opérationnelle struct
 2025 a été une année charnière : sortie de la phase projet (fin des reportings auprès de la DITP et de la DINUM), finalisation des investissements relatifs à la construction initiale, ré-internalisation complète de l’exploitation et lancement officiel de cartes.gouv.fr auprès des professionnels. Elle s’accompagne de la mise en place d’une gouvernance ouverte et opérationnelle, du renforcement du pilotage produit et de la sécurisation de la qualité de service, conditions nécessaires à l’accélération partenariale et à la montée en charge des usages, notamment pour les acteurs nationaux et territoriaux les plus consommateurs de services.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Météo-France : disposer d'un système performant de prévision météorologique et d'avertissement des risques météorologiques
 
@@ -10053,7 +9809,6 @@ L’indicateur porte sur les seuls phénomènes météorologiques suivants : « 
 Les épisodes de canicule, grand froid et avalanches sont évalués de façon distincte dans le cadre du Groupe interministériel de suivi de la vigilance météorologique.
 
 <!-- p. 267 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 267 -->
 
 Sous-indicateur 3.1.2 :
 
@@ -10084,7 +9839,6 @@ Sous-indicateur 3.1.2. Le taux de fiabilité de la prévision numérique de la p
 Les variations de l’indicateur constatées entre 2024 et 2025 s’expliquent par une année 2025 très différente d’un point de vue climatologique par rapport à 2024. Par exemple, l’année 2024 a été l’une des années les plus pluvieuses, alors que 2025 était légèrement déficitaire en précipitation. L’indicateur est sensible aux types de situations météorologiques rencontrées sur une année, ainsi qu’au nombre d’évènements.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Mobiliser les pouvoirs publics et la société civile en faveur de la transition écologique
 
@@ -10125,7 +9879,6 @@ Système d’information du développement durable et de l’environnement : www
 Une modeste hausse de 1 % est enregistrée, après une très forte hausse de 17 % l’année précédente. Le résultat 2025 atteint 95 % de la cible fixée au PAP 2025. Celui-ci s’explique par le repérage d’un certain nombre de visites de robots, exclues désormais du calcul, qui masque l’augmentation continue du nombre des pages vues sur le site de statistiques (+300k pages vues), le portail d’information publique environnementale (+14 % de visites hors robots) et le site web de suivi des objectifs de développement durable (+90k pages vues). Le site du système d’information du développement durable et de l’environnement est pour sa part en diminution de fréquentation (-10 % de pages vues) et a vocation à être intégré au portail documentaire ministériel.
 
 <!-- p. 269 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 269 -->
 
 ## Présentation des crédits
 
@@ -10172,7 +9925,6 @@ Une modeste hausse de 1 % est enregistrée, après une très forte hausse de 17 
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -10234,7 +9986,6 @@ Une modeste hausse de 1 % est enregistrée, après une très forte hausse de 17 
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 271 -->
 
 <!-- tableau id=p271-t407 pages=271 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -10258,7 +10009,6 @@ Une modeste hausse de 1 % est enregistrée, après une très forte hausse de 17 
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p272-t136 pages=272 -->
 - **Titre** : DECRETS D'ANNULATION
@@ -10307,7 +10057,6 @@ Une modeste hausse de 1 % est enregistrée, après une très forte hausse de 17 
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 273 -->
 
 ## Justification au premier euro
 
@@ -10348,7 +10097,6 @@ Une modeste hausse de 1 % est enregistrée, après une très forte hausse de 17 
 Le programme 159 a bénéficié d’un amendement (II-2197) en faveur de l’IGN d’un montant de +5 000 000 € AE=CP. Par ailleurs le programme a été affecté par deux amendements gouvernementaux à hauteur de : -3 553 272 € AE=CP (II-2196) et -1 902 950 AE=CP (II-1216)
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS REGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES / DE FIN DE GESTION
 
@@ -10383,7 +10131,6 @@ Les mouvements de crédits intervenus sur le programme sont :
 Le programme 159 a été affecté par une annulation de crédits à hauteur de -80 000 €. Ces crédits ont été imputés sur l’action 10 du programme - Le Cerema a bénéficié d’une ouverture de crédits à hauteur de 2 920 000 € en projet de loi de finances de fin de gestion
 
 <!-- p. 275 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 275 -->
 
 <!-- tableau id=p275-t151 pages=275 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -10399,7 +10146,6 @@ Le programme 159 a été affecté par une annulation de crédits à hauteur de -
 La réserve initiale du programme 159 s’élevait à 9 635 282 € AE= CP. Elle a été augmentée de 80 000 AE=CP à la suite d’une mesure de surgel. À la suite du décret du 25 avril 2025 portant annulation de crédits, le programme 159 a été affecté par une mesure d’annulation de 9 635 282 € AE=CP. Le montant total de la réserve a donc été porté à 80 000 € AE=CP.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -10426,7 +10172,6 @@ Les informations présentées ci-dessous sont cohérentes avec le dossier soumis
 À la suite d’un travail mené en 2023 sur les coûts de la Géoplateforme, une reventilation des coûts a été assurée sur les années antérieures, ce qui explique un écart avec les données présentées les années précédentes. Les coûts sur le Titre 2 ont été évalués en coûts complets (COC). Les coûts présentés en hors titre 2 correspondent à des dépenses d’investissement.
 
 <!-- p. 277 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 277 -->
 
 <!-- tableau id=p277-t144 pages=277 -->
 | Année de lancement du projet | 2019 |
@@ -10471,7 +10216,6 @@ Les travaux menés en 2025 visent à stabiliser l’infrastructure, à enrichir 
 - Structuration et déploiement de l’offre de service : mise en œuvre opérationnelle des conditions générales d’utilisation et des principes tarifaires (premiers contrats premium), accompagnée d’actions de communication et d’accompagnement des partenaires et des utilisateurs ;
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLRG – RAP – Budget général / Budget annexe -->
 
 - Renforcement de l’animation de l’écosystème : poursuite des actions d’animation des communautés de producteurs et d’utilisateurs de données, afin de favoriser la mutualisation, la coproduction et la réutilisation des données et services de la Géoplateforme.
 
@@ -10514,7 +10258,6 @@ Le programme LiDAR HD, sur une période allant de 2021 à 2027, déploie une tec
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 279 -->
 
 ##### COUT ET DUREE DU PROJET
 
@@ -10561,7 +10304,6 @@ Le programme LiDAR HD, sur une période allant de 2021 à 2027, déploie une tec
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p280-t170 pages=280 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10595,7 +10337,6 @@ Le programme LiDAR HD, sur une période allant de 2021 à 2027, déploie une tec
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 281 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 281 -->
 
 ### Justification par action
 
@@ -10639,7 +10380,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 En LFI 2025, 18,6 M€ en AE et en CP étaient prévus au titre des dépenses de fonctionnement, d’intervention et d’investissement. L’exécution s’élève à 19,2 M€ en AE et à 19,3 M€ en CP. L’écart s’explique principalement par la réalisation de mouvements réglementaires décrits plus haut et de la quote-part imputée à l’action 10 au titre de la participation française à l’exposition universelle d’Osaka.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLRG – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT : 10,2 M€ en AE et 9,3 M€ en CP Études en matière de prospective et de stratégie du développement : 0,5 M€ en AE et 0,4 M€ en CP Ces crédits ont été consacrés au financement d’actions destinées à la mobilisation, à l’outillage et à l’accompagnement des acteurs privés et publics dans leurs démarches de développement durable, ainsi qu’à la mise en œuvre de cadres stratégiques pour la transition écologique. Parmi les actions déployées :
 
@@ -10668,7 +10408,6 @@ Les crédits ont financé des travaux méthodologiques et des études économiqu
 - le soutien à la mise en œuvre de démarches écoresponsables chez les acteurs publics et privés, conduisant à mettre en place diverses actions en faveur de l’adoption de modes de consommation et de production durables et de modèles économiques d’affaires circulaires, comme le déploiement du plan national pour les achats durables 2022-2025 et la mise en place de l’affichage environnemental pour les produits de consommation courante (développement de la start up d’État Écobalyse).
 
 <!-- p. 283 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 283 -->
 
 Une partie des crédits a été déléguée aux DREAL pour leur donner les moyens d’assurer pleinement leur fonction d’autorité environnementale et de prendre en compte des principes du développement durable dans divers secteurs clés (agriculture, énergie, etc.).
 
@@ -10685,7 +10424,6 @@ Enfin, en matière de développement durable, les crédits ont financé le suivi
 Pour ce qui est des dépenses de fonctionnement, elles concernent le maquettage des publications du CGDD (print et numérique), la valorisation des publications, l’utilisation d’outils métiers spécifiques pour le bureau des éditions, la maintenance de plateformes, sites et outils pour le compte du CGDD, la valorisation des données dans le cadre d’un marché de géomatique, les licences, les audits de sécurité, l’animation du site notre-environnement, les prestations traitées pour les autres services comme l’achat de documentation et l’utilisation de la plateforme de veille stratégique. Les dépenses liées à la mise en œuvre de la stratégie éditoriale sont destinées à assurer la mise en forme, la diffusion et la valorisation des études et publications produites par le CGDD (193 publications en 2025). Cette diffusion est réalisée en fonction des publics cibles au travers de sites web gérés par le CGDD (site statistique https ://www.statistiques.developpementdurable.gouv.fr et le site d’information publique environnementale Notre Environnement https ://www.notre-environnement.gouv.fr/), pour lesquels il convient d’assurer la gestion et la maintenance. Pour ce qui concerne le site Notre Environnement, une assistance éditoriale est assurée par un prestataire externe. Le CGDD par le biais de cette stratégie éditoriale assure également la gestion technique et les évolutions du site Agenda 2030 dédié aux Objectifs de développement durable et de différents autres sites thématiques répondant à des commandes et dispositifs spécifiques. Enfin, cette dotation a servi à couvrir les dépenses de documentation (achat d’ouvrages, abonnements, enregistrements des fonds documentaires) et de veille stratégique.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Stratégie de recherche, pilotage des organismes réseau scientifique et technique, et innovation par la donnée et les start-up et PME innovantes au service de la transition écologique : 2,5 M€ en AE et 2,3 M€ en CP
 
@@ -10702,7 +10440,6 @@ Les crédits ont été mobilisés sur les objectifs suivants :
 - développer les compétences de la transition écologique, en lien avec les autres acteurs du pôle ministériel et en interministériel, à destination des cadres des fonctions publiques et plus généralement des agents ou acteurs publics notamment sur la formation des cadres dirigeants, accompagner le déploiement sur les 25 000 cadres et préparer la formation de l’ensemble des 2,5 millions d’agents publics à ces enjeux en lien avec le ministère de la Transformation et de la fonction publique en s’appuyant sur le développement de modules pour la plateforme Mentor de formation des agents publics, ainsi que dans les cursus de l’enseignement supérieur et dans le scolaire et les ministères de l’Éducation nationale et de la jeunesse et de l’Enseignement supérieur et de la recherche ;
 
 <!-- p. 285 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 285 -->
 
 - accompagner les opérateurs sous tutelle, dans leur évolution stratégique : le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cerema), Météo France, l’Institut national de l’information géographique et forestière (IGN) et l’Université Gustave Eiffel (UGE). Il s’agit aussi de porter une attention aux évolutions des autres opérateurs rassemblés au sein du réseau scientifique et technique ;
 
@@ -10731,7 +10468,6 @@ Interventions pour favoriser l’intégration du développement durable (HCPER) 
 Cette enveloppe couvre essentiellement le financement de la contribution du ministère au Groupement d’intérêt scientifique Sol (GISSol), dans le cadre de la convention menée en partenariat avec le ministère de l’Agriculture et de la souveraineté alimentaire (MASA), l’Institut national de recherche pour l’agriculture, l’alimentation et l’environnement (INRAE), l’Agence de la transition écologique (Ademe), l’Institut de Recherche et Développement (IRD) et l’IGN. Le GIS SOL est le programme d’acquisition de données sur la qualité et la nature de l’ensemble des sols français et de leur évolution.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Interventions en appui à la conduite de la stratégie de recherche, pilotage des organismes du réseau scientifique et technique, et innovation par la donnée et les start-up et PME innovantes au service de la transition écologique : 1,6 M€ en AE et 1,65 M€ en CP
 
@@ -10763,7 +10499,6 @@ L’action 11 du programme 159 « Expertise, information géographique et mété
 Le Cerema est un établissement public à caractère administratif créé le 1er janvier 2014 par la loi n° 2013-431 du 28 mai 2013 et le décret n° 2013-1273 du 27 décembre 2013. La loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale et le décret n° 2022-897 du 16 juin 2022 en modifient le statut. Ce centre de ressources et d’expertise scientifique et technique interdisciplinaire apporte son concours à l’élaboration, à la mise en œuvre et à l’évaluation des politiques publiques du pôle ministériel dans ses différents domaines de compétence, offrant une vision transversale au service du développement durable.
 
 <!-- p. 287 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 287 -->
 
 Désormais, l’accès à l’expertise du Cerema est facilité pour les collectivités territoriales et à leurs groupements en ayant la possibilité d’adhérer à l’établissement. Des collèges de leurs représentants siègent au conseil d’administration (CA) et au Conseil stratégique (CS) depuis le 16 mai 2023.
 
@@ -10798,7 +10533,6 @@ Les crédits ouverts en LFI 2025 s’élevaient à 191,6 M€ en AE et en CP. Le
 L’établissement constitue un centre de ressources et d’expertise scientifiques et techniques interdisciplinaires apportant son concours aux politiques publiques en matière d’aménagement durable, d’urbanisme, de transition écologique et de cohésion des territoires, en particulier dans les domaines des mobilités, des transports et de leurs infrastructures, du bâtiment, de la prévention des risques naturels, de la sécurité routière et maritime, de la mer et du littoral. En lien avec ces domaines, l’établissement développe et promeut des solutions aux enjeux climatiques, énergétiques, de préservation de l’environnement et de maîtrise de la consommation de ressources, y compris foncières, en s’appuyant sur une expertise et une ingénierie territoriale d’accompagnement des besoins des territoires en matière de transitions, de résilience et de revitalisation.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Cerema a vocation à accompagner de manière croissante les collectivités sur ses champs de compétences. Cette ambition se traduit par la mise en œuvre de l’article 159 de la loi n° 2022-217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale. Par cet article, le rôle d’expertise et d’assistance du Cerema est renforcé au profit des collectivités territoriales et de leurs groupements en mettant en place les conditions permettant la reconnaissance d’une situation de quasi-régie (au sens de l’article L. 2511-3 du code de la commande publique) entre, d’une part, l’État et certaines collectivités territoriales ou leurs groupements, et d’autre part, le Cerema.
 
@@ -10835,7 +10569,6 @@ L’action 12 du programme 159 « Expertise, information géographique et mété
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 289 -->
 
 ##### 12.1 - Production de l’information géographique : 85,5 M€ en AE=CP
 
@@ -10870,7 +10603,6 @@ L’établissement a également travaillé sur les projets suivants :
 - L’entretien des fonds cartographiques à différentes échelles - En 2025, le processus de production du 1 : 25 000 a basculé sur un nouveau logiciel, ce qui devrait permettre à terme d’augmenter le nombre de cartes mises à jour chaque année et réduira l’ancienneté du fonds ;
 
 <!-- p. 290 -->
-<!-- entete-page: 290 PLRG – RAP – Budget général / Budget annexe -->
 
 - La production de produits cartographiques numériques à partir des fonds cartographiques ou des données vectorielles de l’IGN : la refonte du produit Plan IGN s’est poursuivie en parallèle du déploiement de l’application mobile « cartes IGN » ;
 
@@ -10900,7 +10632,6 @@ L’action 13 représente le financement des missions confiées à l’établiss
 La mission principale de Météo-France concerne la prévision des phénomènes météorologiques dangereux (tempêtes, avalanches, précipitations diluviennes, chutes de neige, cyclones, etc.) et sa contribution à la diffusion des alertes correspondantes. L’établissement intervient plus globalement en support des services en charge de la sécurité civile pour toutes les crises, même pour celles non directement liées à un phénomène météorologique mais pour lesquelles les conditions atmosphériques peuvent constituer un facteur aggravant. Il apporte des informations et services météorologiques aux entreprises, aux collectivités et au grand public.
 
 <!-- p. 291 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 291 -->
 
 La connaissance des climats passés et futurs et le développement de services climatiques constituent l’autre priorité de Météo-France.
 
@@ -10933,12 +10664,10 @@ Ainsi, l’observation est un prérequis à la prévision météorologique et au
 Les différentes activités de cette sous-action concernent plus particulièrement l’observation de l’atmosphère, de l’océan superficiel et du manteau neigeux, la prévision de leur évolution ainsi que la conservation de la mémoire du climat et l’analyse des changements constatés. Elles impliquent en outre la diffusion des informations produites (mise à disposition des prévisions sur un système de communication diversifié - Internet et services web ou mobiles, transmissions spécialisées, etc.) et l’avertissement des autorités en charge de la sécurité et du grand public sur les risques météorologiques. En tant que service météo-climatique national, Météo-France est également chargé de contribuer aux prévisions sur les impacts du changement climatique grâce à des modèles de climat parmi les plus performants au monde. L’établissement favorise ainsi plus largement les bénéfices socio-économiques de notre société en jouant un rôle déterminant d’aide à la décision dans un environnement de plus en plus météo-dépendant.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 PLRG – RAP – Budget général / Budget annexe -->
 
 13-02 - Recherche dans le domaine météorologique (6,7 M€) : Pour répondre aux enjeux météo-climatiques et aux attentes sociétales, Météo-France déploie une stratégie de recherche pleinement intégrée aux missions opérationnelles de l’établissement, l’objectif étant d’améliorer les outils de production d’informations météo-climatiques globales et locales tout en progressant dans la compréhension des processus et leur formulation dans les modèles numériques.
 
 <!-- p. 293 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 293 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -10983,7 +10712,6 @@ Les différentes activités de cette sous-action concernent plus particulièreme
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 PLRG – RAP – Budget général / Budget annexe -->
 
 L’établissement a enregistré des recettes de la DGPR pour l’entretien et la rénovation du réseau hydro-météorologique et pour l’ensemble des services opérationnels apportés par Météo-France dans le cadre de la prévention des crues, ainsi que des recettes au titre de la recherche spatiale pour la contribution de la France à l’organisme européen EUMETSAT.
 
@@ -11025,7 +10753,6 @@ Le plafond d’emplois notifié à l’établissement s’élevait à 2 632 ETPT
 Une politique de gestion des effectifs et des recrutements plus anticipatrice et dynamique a permis en 3 ans de réduire la vacance d’emplois et le mois moyen d’entrée pour les recrutements externes (pérennes ou temporaires), et ainsi compenser partiellement les entrées à l’école en septembre constituant un volume d’ETP non négligeable mais une faible consommation en ETPT. Les emplois hors plafonds sont constitués d’apprentis et de contrats de recherche.
 
 <!-- p. 295 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 295 -->
 
 <!-- tableau id=p295-t189 pages=295 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -11046,7 +10773,6 @@ Une politique de gestion des effectifs et des recrutements plus anticipatrice et
 La ventilation du schéma d’emplois réalisé en 2025 est la suivante : -53,1 ETP pour le Cerema et -17 ETP pour l’IGN.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -11077,7 +10803,6 @@ En 2025, les principales réalisations de l’établissement ont été les suiva
 - Concernant les moyens de calcul intensif, l’année 2025 a été marquée par la remise des offres intermédiaires dans le cadre du dialogue compétitif du marché de renouvellement des supercalculateurs et moyens de stockage associés pour une installation d’une première partie des futurs supercalculateurs prévue à partir de mi-2027. Ces nouveaux moyens de calcul offrent la perspective de moyens de travail plus performants avec une puissance de calcul sensiblement augmentée et davantage de processeurs GPU pour le déploiement de l’intelligence artificielle dans la prévision météorologique et les projections climatiques.
 
 <!-- p. 297 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 297 -->
 
 - En 2025, le service d’avertissement des pluies intenses à l’échelle des communes (APIC) a été enrichi d’une prévision de précipitations à 3 heures. Des actions de communication menées en particulier par la ministre chargée de la transition écologique ont accompagné cette amélioration du service, avec pour résultat l’abonnement de 1000 communes supplémentaires en 2025.
 
@@ -11106,7 +10831,6 @@ En 2025, les principales réalisations de l’établissement ont été les suiva
 - Par ailleurs, Météo-France a adopté un « schéma de promotion des achats publics socialement et écologiquement responsables » (SPASER) pour la période 2025-2027. Ce SPASER a pour objectif d’insuffler une nouvelle dynamique et marque une nouvelle étape de renforcement du pilotage et du suivi des considérations environnementales et sociales dans les marchés publics de Météo-France.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, dans la perspective de la fin de l’actuel contrat d’objectifs et de performance (COP) qui entrera dans sa dernière année en 2026, les travaux d’élaboration du prochain COP sur la période 2027-2031 ont été engagés par une série de consultations internes et externes permettant de déterminer les enjeux sur la prochaine période du COP et d’identifier les principales orientations stratégiques.
 
@@ -11148,7 +10872,6 @@ Enfin, dans la perspective de la fin de l’actuel contrat d’objectifs et de p
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 299 -->
 
 - un total de 2,7 M€ du programme 181 Prévention des risques pour l’entretien et la rénovation du réseau hydrométéorologique et pour l’ensemble des services opérationnels apportés par Météo-France dans le cadre de la prévention des crues ;
 
@@ -11198,7 +10921,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p300-t151 pages=300 -->
 - **Titre** : TRESORERIE
@@ -11282,7 +11004,6 @@ L’exercice 2025 se caractérise par un excédent de 0,68 M€. Le fonds de rou
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 301 -->
 
 <!-- tableau id=p301-t425 pages=301 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11322,7 +11043,6 @@ L’exercice 2025 se caractérise par un excédent de 0,68 M€. Le fonds de rou
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 PLRG – RAP – Budget général / Budget annexe -->
 
 L’exécution du budget 2025 s’est faite sous le régime des services votés durant une partie du premier trimestre 2025.
 
@@ -11358,7 +11078,6 @@ Le schéma d’emploi fixé à 0 ETP a été atteint cette année encore. Le pla
 Concernant les emplois hors plafond, l’enveloppe notifiée pour 2025 est de 100 ETPT, dont 80 ETPT de contrats de recherche et 20 ETPT de contrats d’apprentissage. Fin 2025, la consommation est de 47 ETPT en contrats de recherche et de 20 ETPT de contrats d’apprentis.
 
 <!-- p. 303 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 303 -->
 
 #### OPÉRATEUR IGN - Institut national de l'information géographique et forestière
 
@@ -11383,7 +11102,6 @@ En matière d’altimétrie, l’IGN a calculé la classification des nuages de 
 L’IGN met à disposition de tous la Géoplateforme, une infrastructure coconstruite, ouverte et mutualisée pour l’hébergement, le partage et la valorisation des données géographiques. Propulsée par la Géoplateforme, l’interface cartes.gouv.fr propose des outils et fonctionnalités clés en main, permettant même aux utilisateurs non experts de mobiliser des données variées, de créer des espaces collaboratifs et de développer des services adaptés à leurs besoins.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 PLRG – RAP – Budget général / Budget annexe -->
 
 Les investissements initiaux se sont achevés mi-2025, marquant l’aboutissement de la phase de construction du socle technique. En 2025, la Géoplateforme est ainsi entrée en phase d’exploitation, avec la montée en charge progressive des services et l’enrichissement continu des fonctionnalités. Un travail de réinternalisation de l’exploitation et de l’infogérance se termine fin d’année 2025. Côté cartes.gouv.fr, l’interface a quitté la phase bêta en novembre 2025 en appui sur une offre de services qui s’élargira au fil des mois. Cette montée en puissance accompagne les usages croissants des acteurs publics, économiques et citoyens.
 
@@ -11439,14 +11157,12 @@ L’Institut a déterminé en 2021 avec chacune de ses directions métiers, dans
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 305 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
 En LFI 2025, le montant de la subvention pour charges de service public (SCSP) prévu à l’IGN sur le programme 159 était de 100,7 M€ en AE et en CP. Le montant exécuté s’élève à 100,6 M€ en AE et en CP. Ce montant tient compte d’un abondement supplémentaire versé en fin d’année pour 2,0 M€, d’un prélèvement au titre de la participation française à l’exposition universelle d’OSAKA et de l’impact d’un transfert du P231 pour les élèves boursiers. Les recettes du P149 correspondent pour 10,5 M€ à la subvention Registre parcellaire graphique (RPG), prévue par la convention 2024-2026 de la Politique Agricole Commune et d’entretien de ce registre, et pour 7 M€ à la subvention pour la BD forêt.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -11492,7 +11208,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 307 -->
 
 <!-- tableau id=p307-t151 pages=307 -->
 - **Titre** : TRESORERIE
@@ -11546,7 +11261,6 @@ La variation à la baisse de la trésorerie de l’établissement s’explique p
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p308-t151 pages=308 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -11610,7 +11324,6 @@ La variation à la baisse de la trésorerie de l’établissement s’explique p
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 309 -->
 
 Les recettes sont inférieures aux prévisions principalement en raison de décalages d’encaissements, de facturations tardives et de conventions signées en fin d’année ou reportées en 2026. L’écart relève ainsi davantage d’effets de calendrier et de reports d’engagements que d’un recul de l’activité. Des produits supplémentaires, notamment sur la catégorie « autres produits », en compensent partiellement l’effet. Les ventes grand public poursuivent leur tendance, tandis que plusieurs financements liés à la Géoplateforme restent à concrétiser. L’IGN respecte son schéma d’emplois tout en menant l’internalisation de la Géoplateforme. Les dépenses de personnel sont conformes aux prévisions.
 
@@ -11636,7 +11349,6 @@ Les recettes sont inférieures aux prévisions principalement en raison de déca
 Le Cerema, établissement public administratif sous la tutelle du ministère de la Transition écologique, de la biodiversité, de la forêt, de la mer et de la pêche, est l’établissement public de référence pour développer et enrichir l’expertise publique en matière d’aménagement, de cohésion territoriale et de transition écologique et énergétique et d’adaptation au changement climatique. L’établissement, créé en 2014, est issu de la fusion de onze services de l’État, et du centre national des ponts de secours depuis le 1er janvier 2021. Aux côtés de l’État et de ses services déconcentrés, des collectivités territoriales et des entreprises, le Cerema s’est fixé comme objectif d’appuyer l’adaptation au changement climatique et la résilience des territoires par la mobilisation de ses six domaines d’activité : expertise et ingénierie territoriale, bâtiments, mobilités, infrastructures de transport, environnement et risques, mer et littoral. Sa stratégie opérationnelle s’articule parfaitement avec les choix du gouvernement lors de la mise en place du plan de relance.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 PLRG – RAP – Budget général / Budget annexe -->
 
 Le Cerema dispose d’un maillage territorial d’une trentaine d’implantations (100 % de ses collaborateurs hors de Paris). Le Cerema est un partenaire de l’Agence nationale pour la cohésion des territoires (ANCT) et un acteur clé de la mise en œuvre des politiques publiques portées par l’État ou les collectivités territoriales et leurs groupements. Il est aussi un outil de valorisation des connaissances sur les sujets qui sont les siens et à ce titre, publie près de 1500 références par an.
 
@@ -11712,7 +11424,6 @@ Labellisé Institut Carnot depuis 2020, l’établissement dispose d’une dizai
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 311 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet.
 
@@ -11725,7 +11436,6 @@ Outre son financement par le programme 159 au titre de sa SCSP, le Cerema a nota
 - des subventions dans le cadre de conventions passées avec la DGALN (programme 113 Paysages, eau et biodiversité), de la DGiTM (programme 203 Infrastructures et services de transports), de la DGPR (programme 181 Prévention des risques) et de la DGAMPA (programme 205 Affaires maritimes, pêche et aquaculture) pour des missions de soutien public.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -11771,7 +11481,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 313 -->
 
 <!-- tableau id=p313-t151 pages=313 -->
 - **Titre** : TRESORERIE
@@ -11825,7 +11534,6 @@ La trésorerie diminue de 20,9 M€, passant de 112,8 M€ (au 31 décembre 2024
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p314-t151 pages=314 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -11889,7 +11597,6 @@ La trésorerie diminue de 20,9 M€, passant de 112,8 M€ (au 31 décembre 2024
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 315 -->
 
 Le budget initial a donné lieu à une révision complète des recettes et des dépenses. Elle a abouti à l’établissement d’un « plan de retour à l’équilibre » (PRE) contraignant fortement les dépenses, permettant de diminuer le déficit hors programmes pluriannuels.
 
@@ -11917,7 +11624,6 @@ L’exercice s’est ouvert en période de services votés, ce qui a affecté pr
 # PROGRAMME 181 : Prévention des risques
 
 <!-- p. 318 -->
-<!-- entete-page: 318 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -11946,7 +11652,6 @@ Dans le domaine de l’économie circulaire et des déchets, l’année 2025 a �
 Au niveau de la prévention des risques technologiques, de nouvelles orientations stratégiques de l’inspection des installations classées ont été fixées par le ministre de la transition écologique et de la cohésion des territoires pour la période 2023-2027 via l’instruction du 27 janvier 2023. Elles mettent l’accent sur les défis de transition écologique à poursuivre, en accompagnant le monde industriel et agricole : décarbonation, réduction et adaptation au changement climatique ainsi qu’à l’érosion de la biodiversité, réindustrialisation et réhabilitation des friches… Pour permettre ces inflexions et accentuer la présence de l’inspection sur le terrain, la DGPR a poursuivi en 2025 son travail de fond sur la simplification et la modernisation, tant de la réglementation technique applicable aux activités, que des outils informatiques à disposition des inspecteurs. Elle a notamment dématérialisé la chaîne de déclaration et d’analyse des accidents et incidents industriels. L’année 2025 a également été marquée par la mise en œuvre de la loi industrie verte, portant notamment sur la modification de la procédure de participation et d’instruction des autorisations environnementales ainsi que les mesures de fluidification de la libération de foncier industriel. Des simplifications importantes ont été proposées pour doter les élevages d’un régime de police adapté à leurs spécificités.
 
 <!-- p. 319 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 319 -->
 
 En matière de sécurité des réseaux, l’action visant à diminuer le nombre de dommages aux canalisations lors des travaux s’est poursuivie.
 
@@ -11977,7 +11682,6 @@ Le bilan des actions réalisées par la DGPR et les DREAL dans les domaines de c
 ##### INDICATEUR 3.2 : Prévision des inondations
 
 <!-- p. 320 -->
-<!-- entete-page: 320 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12016,7 +11720,6 @@ Le renforcement des effectifs en Dreal - qui s’est poursuivi en 2024 - a condu
 - La mobilisation des inspecteurs pour accompagner les nouveaux agents durant leur première année de prise de poste en attendant leur commissionnement,
 
 <!-- p. 321 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 321 -->
 
 - La dernière réforme de l’autorisation environnementale avec la loi n° 2023-973 du 23 octobre 2023 relative à l’industrie verte entrée en vigueur depuis le 22 octobre 2024 qui a nécessité l’appropriation des nouveaux éléments de procédure et un accompagnement des porteurs de projet.
 
@@ -12053,7 +11756,6 @@ Mode de calcul :
 Somme des « Tonnages annuels de déchets réduits et/ou valorisés matière prévisionnels » sur les opérations engagées juridiquement dans l’année ayant fait l’objet d’une aide Ademe et n’allant plus en stockage ou en incinération.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -12098,7 +11800,6 @@ Mode de calcul :
 - dénominateur = nombre de TRI identifiés en France (N2).
 
 <!-- p. 323 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 323 -->
 
 #### INDICATEUR
 
@@ -12143,7 +11844,6 @@ En matière de prévision du risque d’inondations, le réseau Vigicrues a conn
 Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance ont été satisfaisantes au regard des données disponibles. Moins de 2 % des prévisions de vigilance sont sous-estimées, et les cas de surestimation correspondent le plus souvent à une stratégie de mise en vigilance d’un territoire pour faciliter l’action des services de sécurité civile.
 
 <!-- p. 325 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 325 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -12202,7 +11902,6 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -12252,7 +11951,6 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 327 -->
 
 <!-- tableau id=p327-t364 pages=327 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -12281,7 +11979,6 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p328-t152 pages=328 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -12326,7 +12023,6 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 329 -->
 
 <!-- tableau id=p329-t136 pages=329 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -12376,7 +12072,6 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p330-t136 pages=330 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -12405,7 +12100,6 @@ Globalement sur ces épisodes, la pertinence et l’anticipation de la vigilance
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 331 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -12435,7 +12129,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p332-t150 pages=332 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -12468,7 +12161,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 333 -->
 
 ## Justification au premier euro
 
@@ -12517,7 +12209,6 @@ Au PLF 2025 se sont ajoutés plusieurs amendements adoptés en Commission mixte 
 - Un fonds expérimental pour caractériser les mesures les plus efficaces pour lutter contre le risque de retrait et gonflement d’argiles (RGA) pour 30 M€ en AE en LFI 2025, dispositif qui a fait l’objet d’une brique et d’une action dédiée (ce risque naturel constitue depuis ces dernières années le phénomène le plus coûteux pour le régime d’indemnisation des catastrophes naturelles, dit « régime Cat Nat », avec des impacts sur les réserves de la Caisse Centrale de Réassurance (CCR)et avec des répercussions possibles sur la garantie illimitée que l’État porte, d’où l’intérêt de développer la prévention sur le sujet y compris pour des raisons de soutenabilité du budget national) ;
 
 <!-- p. 334 -->
-<!-- entete-page: 334 PLRG – RAP – Budget général / Budget annexe -->
 
 - les mesures de prévention individuelles hors PPR pour 27,4 M€ en AE en LFI 2025, intégrées dans la brique « Prévention des risques hydrauliques » (ces mesures visent à améliorer la couverture de soutien aux actions de prévention des risques dans les zones de risque diffus non couvertes par des PPR donc sans possibilité de soutien via le fond de prévention des risques naturels majeurs).
 
@@ -12544,7 +12235,6 @@ Transferts (décret n° 2025-624 du 9 juillet 2025 et décret n° 2025-1158 du 3
 - 1 170 980 € en AE et CP ont été reçus du programme 123 « Conditions de vie outre-mer » de la mission « Outre-mer », pour financer le réseau de surveillance volcanologique et sismologique de Mayotte.
 
 <!-- p. 335 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 335 -->
 
 Virements (décrets n° 2025-632 du 11 juillet 2025) : Le total des virements intervenus en 2025 s’élève en hors titre 2 à +497 500 € en AE et +747 500 € en CP :
 
@@ -12571,7 +12261,6 @@ Ce fonds de concours concerne majoritairement le Plan Loire grandeur nature (PLG
 Une annulation de trop-perçu est intervenue pour 206 k€ en AE = CP. La consommation 2025 est de 74 236,25 € en AE et 322 422,01 € en CP.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 PLRG – RAP – Budget général / Budget annexe -->
 
 Le disponible non consommé de 7 515 007,17 € en AE correspond d’une part à des conventions ou avenants en cours de signature et d’autre part à un décalage dans le temps de travaux à réaliser. La non consommation de 8 445 915,41 € en CP correspond à des opérations en cours, engagées les années précédentes, et pour lesquelles la consommation des CP se poursuit en 2026.
 
@@ -12595,7 +12284,6 @@ En application de l’article L. 541-10-2-1 du code de l’environnement, l’ar
 Dans le cadre du schéma de gestion du P181 hors titre 2, il a été décidé d’annuler la totalité de la réserve de précaution, s’élevant à 71 M€ en AE et à 68 M€ en CP (dégel puis annulation). Un surgel a ensuite été réalisé en cours d’année, portant la réserve à 30 M€ en AE=CP. En fin d’année, la loi de finances de fin de gestion a effectué une annulation de cette réserve et a annulé en plus de cela 32 M€ en AE, portant le total de l’annulation en fin de gestion à 62 M€ en AE et 30 M€ en CP.
 
 <!-- p. 337 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 337 -->
 
 ### Dépenses pluriannuelles
 
@@ -12648,7 +12336,6 @@ Dans le cadre du schéma de gestion du P181 hors titre 2, il a été décidé d�
 Le projet GUNenv propose aux pétitionnaires, services des préfectures et inspecteurs de l’environnement (environ 3 000 agents en tout) un outil numérique permettant un dépôt en ligne des dossiers, une transmission automatique aux services instructeurs et contributeurs, ainsi qu’un applicatif unique pour l’instruction. Cet outil central pour les inspecteurs de l’environnement permet également la préparation et la mise en ligne d’un certain nombre de documents qui contribuent à l’information des citoyens sur les risques et les nuisances environnementales (interconnexion avec le site Géorisques). Il permet ainsi des gains d’efficacité dans le traitement des demandes et permet aussi, pour les ICPE, de faciliter la réalisation d’inspections supplémentaires.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 PLRG – RAP – Budget général / Budget annexe -->
 
 Début 2026 aboutira un chantier structurant sur la dématérialisation des projets de modification des installations (ICPE, IOTA, travaux miniers), qui permettra aux porteurs de projet de gagner du temps et à l’administration de gagner en efficience dans l’instruction des dossiers.
 
@@ -12682,7 +12369,6 @@ Les crédits du programme 181, en quasi-totalité sur l’action 14/FPRNM, au ti
 L’exécution des CPER 2015-2020 devrait encore générer des CP à consommer pendant plusieurs années pour un montant annuel de plus en plus faible. L’exécution des CPER 2021-2027 devrait également générer des AE et surtout des CP à consommer pendant plusieurs années au-delà de 2027.
 
 <!-- p. 339 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 339 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -12732,7 +12418,6 @@ L’exécution des CPER 2015-2020 devrait encore générer des CP à consommer p
 Concernant le FPRNM, la consommation cumulée affiche un niveau d’autorisation d’engagement légèrement supérieur au montant contractualisé. Cet écart s’explique par deux facteurs :
 
 <!-- p. 340 -->
-<!-- entete-page: 340 PLRG – RAP – Budget général / Budget annexe -->
 
 - Un surcoût entre la valorisation des actions contractualisées à l’époque de la signature du contrat et le coût réel des actions effectivement fléchées ;
 
@@ -12741,7 +12426,6 @@ Concernant le FPRNM, la consommation cumulée affiche un niveau d’autorisation
 Les crédits du FPRNM contribuent au financement des contrats de convergence et de transformation (CCT) qui ont succédé aux CPER en outre-mer depuis le 1er janvier 2019 et dont le délai d’exécution, prévu initialement fin 2022, a été prolongé jusqu’à la fin 2023. Ces crédits concernent essentiellement des études et travaux de prévention des inondations, dont des actions contractualisées au titre de programmes d’actions de prévention des inondations, ainsi que la prévention du risque sismique aux Antilles. Des actions de prévention des risques naturels, notamment du risque sismique aux Antilles et des risques inondation et mouvement de terrain, sont également inscrites dans les contrats de convergence et de transformation pour la période 2024-2027, qui sont actuellement en cours de déploiement dans les territoires.
 
 <!-- p. 341 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 341 -->
 
 <!-- tableau id=p341-t171 pages=341 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -12775,7 +12459,6 @@ Les crédits du FPRNM contribuent au financement des contrats de convergence et 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 342 -->
-<!-- entete-page: 342 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -12820,7 +12503,6 @@ Après le retraitement des retraits d’engagements antérieurs, le total net de
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 343 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -12843,7 +12525,6 @@ Dans le domaine numérique, plusieurs dépenses ont été financées :
 En 2025, le programme 181 a contribué à hauteur de 600 000 € au financement de travaux d’études et recherches sur les perturbateurs endocriniens, notamment dans le cadre du Programme National de Recherche en Environnement-Santé-Travail (PNR EST) piloté par l’Agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (ANSES). Le programme 181 a financé plusieurs actions du Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (CEREMA), à hauteur d’environ 0,7 M€. Ces travaux ont notamment porté sur la préparation de l’élaboration des cartes stratégiques de bruit des grandes infrastructures de transport terrestre au niveau national, qui devront être rapportées à la Commission européenne en 2027. En 2025, les travaux de consolidation des données d’une base de trafic nationale se sont poursuivis, en vue de lancer les modélisations courant 2026. D’autres actions du CEREMA ont concerné la poursuite de la mise en œuvre de la loi d’orientation des mobilités (pics de bruit ferroviaires), la pollution lumineuse ou la gestion des déchets. Environ 0,1 M€ ont été dépensés dans le cadre de la préparation du déploiement des radars sonores. Il s’est agi de financer les travaux du CEREMA et de l’Université Gustave Eiffel, ainsi que l’assistance à maîtrise d’ouvrage pour la conduite du projet et notamment la préparation de l’analyse d’impact relative à la protection des données du projet, en vue de la saisine de la Commission nationale informatique et libertés (CNIL).
 
 <!-- p. 344 -->
-<!-- entete-page: 344 PLRG – RAP – Budget général / Budget annexe -->
 
 Des crédits du programme ont également été mobilisés pour les frais de fonctionnement du Pôle national des transferts transfrontaliers des déchets (PNTTD) que la DREAL Grand Est prend en charge.
 
@@ -12872,7 +12553,6 @@ La subvention pour charges de service public dont l’Agence nationale de sécur
 La subvention pour charges de service public dont le Bureau de recherches géologiques et minières (BRGM) a bénéficié en 2025 couvre différentes études d’accompagnement de la politique de prévention des sols pollués, des risques chroniques et technologiques, la maintenance et l’évolution de plusieurs systèmes d’information (GIDAF, portail MonAIOT et outil de télé-déclaration pour la géothermie de minime importance). Le BRGM intervient également sur les sujets de santé-environnement (amiante naturelle, plan interministériel sur les PFAS), d’économie circulaire (utilisation des terres excavées), des sols pollués, de géothermie (sismicité induite par la géothermie profonde) ou de stockage souterrain de CO2 : 0,6 M€ ont été versés au BRGM au titre de ses travaux sur la gestion des déchets, et 0,5 M au titre de ses travaux sur les PFAS. En outre, une subvention de 2,4 M€ a été versée en AE/CP pour le financement du registre national des déchets, terres excavées et sédiments et des services de télé-déclaration associés (RNDTS) et de Trackdéchets, plate-forme de traçabilité des déchets dangereux. DÉPENSES D’INVESTISSEMENT
 
 <!-- p. 345 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 345 -->
 
 <!-- tableau id=p345-t231 pages=345 -->
 |  | AE › LFI | AE › Réalisation | CP › LFI | CP › Réalisation |
@@ -12905,7 +12585,6 @@ Santé-environnement et économie circulaire : Les subventions dans ce domaine o
 La signature de plusieurs conventions avec le CSTB, au titre de la déclinaison sur 2025 d’actions de programmes de travail pluriannuels (ex : sur l’Observatoire de la qualité des environnements intérieurs), n’a pu être conclue cette année, faute d’un débouclage satisfaisant des conventions de l’année précédente. Ces retards ont entraîné une sous-consommation de l’ordre de 1,1 M€ en AE et 0,7 M€ en CP.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 PLRG – RAP – Budget général / Budget annexe -->
 
 Risques technologiques : Les derniers plans de prévention des risques technologiques (PPRT) ont été approuvés en 2023. En 2025, 379 PPRT civils sont en vigueur et 3 PPRT ont été abrogés : PPRT de Domène (38), PPRT de Port-Saint-Louis-du-Rhône (13) et PPRT de Serémange-Erzange (57).
 
@@ -12934,7 +12613,6 @@ Santé-environnement et économie circulaire : Les crédits consommés portent n
 Une part des engagements et des paiements prévus en 2025 pour la réalisation des mesures foncières prévues dans les PPRT a été reportée à l’exercice 2026. Cet écart s’explique notamment par les délais réglementaires inhérents aux procédures nécessaires à la mise en œuvre de ces mesures. En effet, dans le cas d’un délaissement, les propriétaires de biens ont un délai de 6 ans à compter de la signature de la convention de financement des mesures foncières ou de la mise en place du financement par défaut pour mettre en demeure la collectivité d’acquérir le bien. À ce délai, s’ajoute celui de la procédure d’expropriation (environ 2 ans d’après le retour d’expérience) dont l’initiative revient aux communes ou établissements publics de coopération intercommunale (EPCI) compétents en matière d’urbanisme.
 
 <!-- p. 347 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 347 -->
 
 ###### TRANSFERTS AUX AUTRES COLLECTIVITÉS
 
@@ -12959,7 +12637,6 @@ D’autres subventions ont été versées par le programme en soutien aux initia
 Risques technologiques : L’exécution de la LFI 2025 correspond notamment aux subventions des secrétariats permanents pour la prévention des pollutions industrielles (SPPPI) destinés à favoriser la concertation autour des sites à risque, aux commissions de suivi de sites (CSS) ainsi qu’aux subventions des associations jouant un rôle dans la diffusion et l’appropriation de la culture du risque telle que l’AFNOR (association de normalisation), le CITEPA (centre interprofessionnel technique d’études de la pollution atmosphérique), l’association AMARIS (association nationale des collectivités pour la maîtrise des risques technologiques majeurs) ou les associations environnementales intervenant dans le domaine des risques technologiques (Robin des bois).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p348-t167 pages=348 -->
 - **Titre** : ACTION 10 – Prévention des risques naturels et hydrauliques
@@ -13005,7 +12682,6 @@ Risques technologiques : L’exécution de la LFI 2025 correspond notamment aux 
 Après le retraitement des retraits sur engagements antérieurs, le total net des dépenses réalisées en 2025 sur l’action 10 du programme s’élève à 35 910 555 € en AE et à 32 835 735 € en CP.
 
 <!-- p. 349 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 349 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -13030,7 +12706,6 @@ La DGPR s’est appuyée sur le réseau d’opérateurs compétents sur ces thé
 - METEO FRANCE (subvention pour charges de service public de 685 706 € AE = CP en 2025) : amélioration de la connaissance sur les aléas naturels, appui au développement d’outils et méthodes de prévision des risques naturels en lien avec le changement climatique.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 PLRG – RAP – Budget général / Budget annexe -->
 
 ###### DÉPENSES D’INVESTISSEMENT
 
@@ -13051,7 +12726,6 @@ TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 L’écart entre les AE et les CP résulte de l’engagement des premiers diagnostics et travaux du dispositif de réduction de la vulnérabilité individuelle aux inondations. Ce dispositif expérimental cible les territoires soumis à des risques inondations et qui ne sont pas couverts par des plans de prévision de risques naturels (PPRN) ou des programmes d’action et de prévention des inondations (PAPI). Il n’a concerné que 5 départements en 2025 (Yvelines, Essonne, Seine-et-Marne, Ardèche, Loire) qui ont été impactés entre 2024 et 2025 par des crues importantes.
 
 <!-- p. 351 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 351 -->
 
 D’autres transferts aux collectivités territoriales relatifs à la prévention des risques naturels portent sur des travaux urgents de prévention ou de protection qui ne peuvent s’inscrire dans les règles d’utilisation de l’action 14. Par exemple, ces dépenses contribuent au financement d’études et de travaux de sécurisation en lien avec des aléas rocheux et les poches d’eau du glacier de la Tête Rousse en Haute-Savoie.
 
@@ -13081,7 +12755,6 @@ En ce qui concerne la prévention des risques hydrauliques, les subventions vers
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p352-t157 pages=352 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -13114,7 +12787,6 @@ Par ailleurs, les dépenses 2025 comprennent le versement d’indemnisations pou
 La subvention allouée à GEODERIS a pour objet le financement d’études réalisées par le GIP en matière d’expertise technique pour l’État dans le domaine des risques présentés par les anciennes exploitations minières. Le détail de son action figure dans la partie « opérateurs ».
 
 <!-- p. 353 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 353 -->
 
 ##### DPSM – BRGM
 
@@ -13140,7 +12812,6 @@ L’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) a ét
 L’ADEME a montré en 2025 une importante capacité d’engagement de crédits incitatifs dans le cadre des dotations budgétaires allouées par l’État, pour poursuivre notamment l’accompagnement de l’évolution du monde agricole et alimentaire, la forêt et les filières bois vers une transition écologique et énergétique, et pour de nouveaux programmes financés par des CEE.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p354-t157 pages=354 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -13177,7 +12848,6 @@ Le niveau de financement de l’ADEME depuis 2018 a permis de doter l’établis
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 355 -->
 
 <!-- tableau id=p355-t157 pages=355 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -13206,7 +12876,6 @@ En 2025, l’Ineris a achevé la mise en œuvre de son 5e contrat d’objectifs 
 En 2025, l’Ineris a poursuivi sa contribution active à la mise en œuvre du plan d’action interministériel sur les per- et polyfluoroalkylées (PFAS). Dans le cadre de ce plan d’action, l’INERIS est indiqué comme pilote ou contributeur de nombreux travaux, comme par exemple le déploiement de la mise en œuvre de méthode de mesure (prélèvement et analyses) des PFAS à l’émission des rejets atmosphériques en France, pour les améliorer le cas échéant, et pour harmoniser les pratiques ainsi que sur le développement de méthodes de caractérisation des PFAS dans les dépôts atmosphériques. A ce titre l’INERIS a bénéficié d’un complément de SCSP de 0,73 M€ (inclus dans le montant précité de la SCSP du P181) et constaté dans un budget rectificatif. Les travaux de l’institut sur cette thématique ont été l’objet de plusieurs publications en 2025.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p356-t167 pages=356 -->
 - **Titre** : ACTION 14 – Fonds de prévention des risques naturels majeurs
@@ -13250,7 +12919,6 @@ En 2025, la LFI prévoyait une dotation de 300 M€ en AE et de 287,4 M€ en CP
 Après le retraitement des retraits d’engagements juridiques basculés qui minorent de 30 774 900 € le total affiché de la consommation d’AE, le total net des dépenses réalisées en 2025 s’élève à 292 430 417 € en AE et à
 
 <!-- p. 357 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 357 -->
 
 <!-- tableau id=p357-t153 pages=357 -->
 - **Titre** : 249 646 158 € en CP, soit un taux de consommation de 104,2 % en AE et de 101,4 % en CP par rapport aux ressources disponibles. Ce bilan traduit la dynamique de consommation du FPRNM.
@@ -13274,7 +12942,6 @@ La sous-action 02 « Plan séisme Antilles » porte le financement du conforteme
 Pour la sous-action 03 « Mesures individuelles réduction vulnérabilité (hors plan d’action) », les dépenses les plus importantes concernent les acquisitions de biens et les expropriations. En PACA, les acquisitions amiables et expropriations des habitations ayant subi la tempête Alex d’octobre 2020 dans les Alpes-Maritimes (60 M€ d’AE en 2021) se sont poursuivies en 2025, consommant plus de 9 M€ de CP. A la suite des inondations dans le Pas-de-Calais et le Nord fin 2023 et début 2024, l’expérimentation « Mieux reconstruire après inondation (MIRAPI) » a été déployée sur ces territoires. Des acquisitions de biens sinistrés à plus de 50 % de leur valeur ont également été réalisées. Enfin, de premières acquisitions de biens menacés ont été réalisées dans le cadre du projet de déplacement du village de Miquelon (3,9 M€ en AE et 1,3 M€ en CP). La sous-action 04 « Connaissance et évaluation des risques naturels (hors plans d’action) » a été mobilisée pour le financement d’actions d’information préventive sur les risques, comme les campagnes de sensibilisation du grand public sur les pluies et inondations soudaines ou sur les incendies de forêt et de végétation, pour développer la culture du risque de chaque citoyen et pour acquérir les bons gestes en cas de catastrophe ou pour éviter de déclencher des incendies de forêt et de végétation (neuf feux sur dix sont d’origine humaine). La sous-action 04 a aussi été mobilisée pour le financement du programme d’actions du réseau de surveillance volcanologique et sismologique de Mayotte (REVOSIMA) ainsi que pour la préparation et l’élaboration de plans de prévention des risques naturels.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 PLRG – RAP – Budget général / Budget annexe -->
 
 S’agissant de la sous-action 05 « Mise en conformité des digues domaniales », les dépenses les plus importantes concernent en 2025 le versement sous forme de soultes de financements de mise en conformité dans le cadre du transfert de la gestion des digues domaniales de l’État aux autorités exerçant la compétence GEMAPI. En 2025, ce sont ainsi 6,3 M€ de CP qui ont été versés en soultes pour le transfert de la gestion des digues domaniales de la Loire et de la Savoie. Une sous-consommation sur cette sous-action a été constatée résultant d’un faible engagement d’opérations de travaux sur les digues par les collectivités gémapiennes.
 
@@ -13313,7 +12980,6 @@ S’agissant de la sous-action 05 « Mise en conformité des digues domaniales �
 Ces crédits permettent également le renforcement et le financement des actions d’information préventive sur les risques majeurs telles que les campagnes de sensibilisation « pluies-inondations soudaines », de prévention des feux et des incendies de forêt et de sensibilisation aux obligations légales de débroussaillement.
 
 <!-- p. 359 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 359 -->
 
 Études, actions et travaux pour la délocalisation de biens des particuliers : Les crédits de fonctionnement mobilisés en 2025 pour la délocalisation des biens de particuliers consistent en l’engagement et le paiement d’études et d’expertises préalables à des travaux et à des marchés d’acquisition amiable ou d’expropriation de biens par l’État.
 
@@ -13347,7 +13013,6 @@ Acquisitions et expropriations de biens et relogement portés par l’État : Le
 Travaux de confortement des digues domaniales : Le financement de travaux de confortement des digues domaniales constitue la dernière partie des investissements à l’action 14 du programme 181 en 2025. Il s’agit pour l’essentiel de paiements liés aux opérations engagées sur les digues de la Loire dans le cadre du Plan Loire Grandeur Nature.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p360-t140 pages=360 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -13380,7 +13045,6 @@ Depuis 2022, cette catégorie de dépenses constitue le principal poste de dépe
 Études, travaux et équipements de prévention dont la maîtrise d’ouvrage est assurée par une collectivité territoriale : Les principaux crédits mobilisés au titre du FPRNM relèvent des plans d’action portés par les collectivités locales via des subventions pour les études, actions de prévention des risques naturels s’inscrivant principalement dans les programmes d’actions de prévention des inondations (PAPI) puis dans une moindre mesure dans les stratégies territoriales pour la prévention des risques en montagne (STePRIM) et les plans d’actions et de prévention des cavités (PAPRICA).
 
 <!-- p. 361 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 361 -->
 
 En 2025, les mesures individuelles de réduction de la vulnérabilité sous maîtrise d’ouvrage des collectivités dans le cadre notamment des PAPI, comprenant l’acquisition amiable de biens gravement menacés, ont été un axe important d’intervention, notamment en Occitanie, en PACA et dans les Hauts-de-France, à la suite des inondations de fin 2023 et de début 2024.
 
@@ -13408,7 +13072,6 @@ L’expérimentation du fonds de prévention des désordres consécutifs au phé
 Le site internet d’information sur l’expérimentation et son simulateur d’éligibilité ont été mis en ligne au mois d’octobre 2025. Les DDT intégrées à l’expérimentation ont contractualisé avec des structures locales de l’habitat (ADIL, SOLIHA, CAUE, ...) pour animer le dispositif auprès des usagers (information, sensibilisation, identifier les ménages concernés et les inciter à tester leur éligibilité). De premières actions locales de communication ont été mises en œuvre (réunions publiques, diffusion de flyers, envoi de courriers aux collectivités locales, communication numérique).
 
 <!-- p. 362 -->
-<!-- entete-page: 362 PLRG – RAP – Budget général / Budget annexe -->
 
 Les DDT ont également démarré les démarches pour constituer les groupements de professionnels locaux (assistant à maîtrise d’ouvrage et professionnel expert en RGA) devant intervenir dans le dispositif.
 
@@ -13448,7 +13111,6 @@ DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 Les 374 167 € engagés en 2025 et les 44 685 € payés en 2025 correspondent aux prestations relatives aux actions d’accompagnement numérique (site internet d’information, simulateur d’éligibilité, formulaires d’instruction de l’aide sur l’outil « démarches numériques ») et de formation des DDT et des structures locales de l’habitat au phénomène et aux travaux de prévention du RGA.
 
 <!-- p. 363 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 363 -->
 
 ###### TRANSFERTS AUX ENTREPRISES
 
@@ -13459,7 +13121,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Les 274 400 € engagés en 2025 et les 239 120 € payés en 2025 correspondent aux contrats conclus en 2025 par les DDT avec les structures locales de l’habitat pour assurer l’information, le conseil et l’« aller vers » auprès des ménages bénéficiaires du dispositif.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -13527,7 +13188,6 @@ Les 274 400 € engagés en 2025 et les 239 120 € payés en 2025 correspondent
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 365 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet. La définition et la mise en œuvre de la politique de l’État en matière de prévention des risques naturels, technologiques et miniers font appel au concours de nombreux opérateurs – établissements publics administratifs, industriels et commerciaux, ou à caractère scientifique, groupements publics, associations, etc. – qui bénéficient, au titre de leurs missions de recherche, d’expertise, de contrôle ou encore de prévention, d’un financement du programme 181 « Prévention des risques ». Le programme porte en particulier le financement de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), dont il constitue l’essentiel des ressources, ainsi que celui de l’Institut national de l’environnement industriel et des risques et de GEODERIS.
 
@@ -13540,7 +13200,6 @@ Les financements alloués en 2025 aux autres opérateurs qui ne relèvent pas du
 - Météo-France : subvention d’investissement afin de financer les investissements relatifs aux radars d’observation, ainsi qu’aux stations au sol (pluviomètres, outils d’acquisitions de données indispensables à la prévision des crues opérée par le réseau Vigicrues) et subvention pour charges de service public, dans le cadre de la convention cadre 2022-2026 ; solde de la convention antérieure ;
 
 <!-- p. 366 -->
-<!-- entete-page: 366 PLRG – RAP – Budget général / Budget annexe -->
 
 - IGN : exécution de conventions conclues avec l’IGN, en particulier pour l’acquisition et le traitement de données LIDAR pour réaliser des modèles numériques de terrain de plus grande précision et en conséquence pour améliorer la prévention des inondations. ;
 
@@ -13569,7 +13228,6 @@ Les financements alloués en 2025 aux autres opérateurs qui ne relèvent pas du
 - gestion technique et opérationnelle des activités de surveillance des installations hydrauliques de sécurité et des installations de prévention des risques miniers (cavités, terrils en combustion, stations de relevage et de traitement des eaux, puits, galeries, piézomètres, etc.) par le département de prévention et de sécurité minière (DPSM).
 
 <!-- p. 367 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 367 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -13611,7 +13269,6 @@ Les financements alloués en 2025 aux autres opérateurs qui ne relèvent pas du
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -13630,7 +13287,6 @@ En 2025, deux nouveaux dispositifs en compte de tiers ont été confiés à l’
 L’année 2025 a également été marquée par un pilotage de la trésorerie particulièrement resserré par rapport aux exercices précédents. En 2025, la subvention pour charges de service public (SCSP) a été calibrée au plus juste au regard des besoins prévisionnels de paiement et de la trésorerie disponible en début d’exercice.
 
 <!-- p. 369 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 369 -->
 
 En 2025, le bilan du Contrat d’Objectif et de Performance (COP) pour l’année présente 13 indicateurs pour lesquels la cible annuelle est atteinte ou dépassée et reste en cohérence avec la trajectoire prévue ; 8 indicateurs pour lesquels la cible annuelle est atteinte ou partiellement atteinte en cohérence avec les moyens budgétaires effectivement notifiés et/ou les évolutions de périmètres validées par les tutelles ; et 1 indicateur pour lequel le résultat est inférieur à la cible annuelle et en écart avec la trajectoire prévue.
 
@@ -13679,7 +13335,6 @@ En 2025, le bilan du Contrat d’Objectif et de Performance (COP) pour l’anné
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Le budget de l’État a contribué à hauteur de 1 147 M€ au financement de l’ADEME sur un total de 1 807 M€ de recettes encaissées par l’ADEME en 2025. Parmi ces recettes, 1 531 M€ correspondent à des recettes alimentant le budget géré en propre par l’Ademe et 276 M€ à des crédits ou encaissements liés aux activités en gestion pour compte de tiers.
 
@@ -13696,7 +13351,6 @@ Les crédits des programmes 134 « Développement des entreprises et régulation
 Et enfin, l’ADEME est également l’un des principaux opérateurs des programmes d’investissements d’avenir successifs et du plan d’investissement France 2030 (programmes 422, 424 et 731). A ce titre, elle a perçu des crédits destinés aux paiements des projets gérés en compte de tiers représentant un total de 123,6 M€ pour 2025.
 
 <!-- p. 371 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 371 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -13744,7 +13398,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 Parallèlement aux dotations, les reprises de provisions s’élèvent à 24,4 M€ au 31 décembre 2025. Elles sont constituées de la reprise des provisions liées au passif social (18,9 M€), des reprises de provisions sur les autres immobilisations financières (3,9 M€) et des reprises pour contentieux (1,4 M€).
 
 <!-- p. 372 -->
-<!-- entete-page: 372 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p372-t177 pages=372 -->
 - **Titre** : TRESORERIE
@@ -13774,7 +13427,6 @@ La trésorerie Investissements d’Avenir et France 2030 s’élève à 2 015 M�
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 373 -->
 
 <!-- tableau id=p373-t130 pages=373 -->
 - **Unité** : (en milliers d'euros)
@@ -13863,7 +13515,6 @@ La trésorerie Investissements d’Avenir et France 2030 s’élève à 2 015 M�
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p374-t556 pages=374 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13903,7 +13554,6 @@ La trésorerie Investissements d’Avenir et France 2030 s’élève à 2 015 M�
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 375 -->
 
 Sur les autres dispositifs, certains engagements sont restés inférieurs aux prévisions initiales :
 
@@ -13930,7 +13580,6 @@ Cette évolution résulte principalement de trois facteurs :
 - -21 ETPT en CDD correspondant à -1,6 M€.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 PLRG – RAP – Budget général / Budget annexe -->
 
 - la hausse de 1,2 M€ des soldes de tout compte versés en 2025, liée à un nombre exceptionnel de départs (222 soldes de tout compte indemnisés en 2025 contre 150 en 2024).
 
@@ -13947,7 +13596,6 @@ Concernant le Fonds vert, les crédits de paiement exécutés en 2025 s’élèv
 Les dépenses d’investissement du budget de moyens sont inférieures aux prévisions, en raison du report du paiement du solde de la convention d’investissement du site d’Orléans ainsi que du décalage du projet de rénovation du site de Valbonne sur 2026.
 
 <!-- p. 377 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 377 -->
 
 Sur le budget incitatif, les principaux investissements financés en 2025 concernent :
 
@@ -13986,7 +13634,6 @@ Par ailleurs, l’ADEME a élargi ses sources de financement en mobilisant 523 M
 Le solde budgétaire traduit l’écart entre les décaissements des dépenses et les encaissements des recettes. Il fait apparaître un excédent de 397 M€. Celui-ci s’explique principalement par l’encaissement de 369 M€ au titre du programme Leasing Social de véhicules, alors que les décaissements associés se sont limités à 50 M€ sur l’exercice.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p378-t151 pages=378 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -14030,7 +13677,6 @@ Le groupement d’intérêt public (GIP) GEODERIS est l’expert technique de r�
 - Études environnementales relatives aux dépôts d’anciens sites miniers à la suite de l’inventaire réalisé dans le cadre de la directive sur les déchets de l’industrie extractive ;
 
 <!-- p. 379 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 379 -->
 
 - Capitalisation des informations obtenues sur une base de données des sites miniers qui sera à terme mise à la disposition du public.
 
@@ -14076,7 +13722,6 @@ Au-delà de certaines des missions historiques du GIP en voie d’achèvement, d
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -14128,7 +13773,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 381 -->
 
 <!-- tableau id=p381-t151 pages=381 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -14172,7 +13816,6 @@ L’Ineris est un établissement public à caractère industriel et commercial (
 En 2025, l’Ineris a achevé la mise en œuvre de son contrat d’objectifs et de performance (COP) 2021-2025, avec d’abord des activités d’appui aux pouvoirs publics pour lesquels ceux-ci l’ont gratifié d’un taux de satisfaction de 99.5 %. Ces activités ont d’abord un volet urgence comprenant notamment le service fourni par la cellule d’appui aux situations d’urgence dont le niveau de sollicitation est resté à un niveau haut (plus d’un déclenchement pas semaine). Les efforts se sont également concentrés sur la réalisation de « jalons » du COP, dont des travaux sur l’évaluation de l’impact environnemental des incendies des systèmes de stockage d’énergie électrochimique (prochainement publié). L’Institut s’est également appuyé sur son expertise dans la gestion de l’après-mine pour consolider des connaissances utiles à un renouveau minier plus propre dans un secteur, porteur d’enjeux nouveaux, illustrés notamment par le règlement européen sur les matériaux critiques qui vise à sécuriser l’approvisionnement en minerais et métaux indispensables aux transitions écologiques et numériques. Cette année a également été marquée par une forte mobilisation de l’institut pour la mise en œuvre du plan d’action interministériel sur les per-et polyfluoroalkylées (PFAS), et par des contributions au bureau d’enquête et d’analyse sur les risques industriels (BEA-RI). En 2025, ce dernier a ainsi publié cinq rapports auxquels l’Institut a contribué. En ce qui concerne les activités de recherche de l’institut, des cibles ambitieuses lui sont assignées par le COP en matière de publications scientifiques, de partenariats et succès dans les appels à projet européens. Si le nombre de projets européens acceptés manque sa cible cette année, les publications scientifiques sont en nette hausse par rapport à 2024, dépassant même la cible fixée dans le COP. Au niveau national, l’établissement a poursuivi ses recherches comme par exemple celles sur la formulation de dispositifs pyrotechniques efficaces mais sans impact sanitaire significatif. Ces travaux ont été menés dans le cadre d’un projet partenarial entre l’Institut et le secteur de la défense.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 PLRG – RAP – Budget général / Budget annexe -->
 
 Sur le plan de la modernisation et de l’optimisation des ressources, l’Ineris poursuit sa politique de maîtrise du coût complet qui est en 2025 conforme aux objectifs fixés dans son COP et maîtrisé dans le temps long. Plusieurs chantiers de transformation numérique et de cybersécurité ont été lancés en 2024 et se sont poursuivis en 2025 dont un projet de digitalisation des laboratoires visant à optimiser la gestion des données, en vue d’applications futures IA. Parallèlement à ces efforts de modernisation, l’Ineris poursuit ses actions de responsabilité environnementale via par exemple une réduction des consommations énergétiques qui dépasse les objectifs de son COP.
 
@@ -14216,14 +13859,12 @@ Enfin, l’Ineris et le ministère de la Transition écologique, de la Biodivers
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 383 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Les dotations des programmes 181 et 190 (respectivement 32,6 M€, et 6,1 M€) sont conformes aux prévisions du budget rectificatif 2025. LA SCSP du P 190 finance, jusqu’en LFI 2025 incluse, l’activité de recherche de l’INERIS.
 
 La dotation du programme 174, versée en septembre, se situe 5,1 M€, dont 4,3 M€ en fonctionnement (3,7 M€ en réalisé 2024). Elle alimente le laboratoire central de surveillance de la qualité de l’air (LCSQA).
 
 <!-- p. 384 -->
-<!-- entete-page: 384 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -14278,7 +13919,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 385 -->
 
 Le niveau de trésorerie est plus élevé que prévu, en raison notamment de décaissements plus faibles. Deux opérations majeures du plan pluriannuel d’investissements 2021-2025 (la rénovation de la zone pyrotechnique et la construction du LCPR) ont connu des retards qui devraient affecter significativement l’exercice 2026, au lieu de 2025 (environ 8 M€).
 
@@ -14347,7 +13987,6 @@ Le niveau de trésorerie est plus élevé que prévu, en raison notamment de dé
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p386-t366 pages=386 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -14387,7 +14026,6 @@ Le niveau de trésorerie est plus élevé que prévu, en raison notamment de dé
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 387 -->
 
 <!-- tableau id=p387-t215 pages=387 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -14409,7 +14047,6 @@ Le niveau de trésorerie est plus élevé que prévu, en raison notamment de dé
 # PROGRAMME 174 : Énergie, climat et après-mines
 
 <!-- p. 390 -->
-<!-- entete-page: 390 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -14440,7 +14077,6 @@ Les résultats de l’objectif n° 2 relatif à la réduction de la consommation
 ##### L’objectif n° 3 relatif à la réduction des émissions de gaz à effet de serre constitue un objectif structurant des politiques climatiques et énergétiques de la France. La Stratégie nationale bas-carbone (SNBC) définit le cadre
 
 <!-- p. 391 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 391 -->
 
 d’action en matière d’atténuation du changement climatique : elle s’attache à tracer le chemin vers l’atteinte de la neutralité carbone à l’horizon 2050. Elle définit ainsi pour chaque secteur émetteur des objectifs concrets et des orientations de politiques publiques, pour guider l’action collective : celle de l’État bien sûr, mais également celles des collectivités, des entreprises (qui ont besoin de cette visibilité suffisante pour lancer les investissements), de la société civile et de l’ensemble de nos concitoyens. Elle repose sur une trajectoire cible, dit « scenario de référence », sur la base de laquelle sont définis, pour le territoire français, des objectifs de réduction d’émissions de gaz à effet de serre pour les quinze prochaines années : les budgets « carbone ». La SNBC en vigueur en 2025 est la SNBC 2, adoptée par décret en avril 2020. Le gouvernement travaille à l’élaboration de la troisième édition de cette stratégie. La préparation de cette future stratégie s’inscrit dans le chantier de « planification écologique » engagé par le Président de la République. Dans le cadre de ce chantier, la France s’est fixée en 2022, l’objectif d’une réduction de ses émissions hors puits de carbone (hors secteur des terres et de la foresterie et hors puits technologiques) de GES de 50 % en 2030 par rapport à 1990, contre un objectif de -40 % des émissions de GES entre 1990 et 2030 antérieurement. Une étape importante dans la préparation de la SNBC 3 a été franchie en décembre 2025 avec la publication du projet de SNBC 3 soumis aux consultations de différentes instances (Conseil national de la transition écologique, Haut conseil pour le climat, Conseil national d’évaluation des normes, Collectivités d’Outre-mer et Corse, Autorité environnementale). Le projet de SNBC 3 a été rendu public afin d’en assurer la diffusion et l’appropriation par l’ensemble des parties prenantes. À l’issue de l’examen des avis recueillis, le document sera soumis à une consultation du public par voie dématérialisée, préalablement à son adoption par décret, prévue au printemps 2026.
 
@@ -14459,7 +14095,6 @@ S’agissant de l’objectif n° 4 relatif au chèque énergie, les données ét
 ##### INDICATEUR 1.4 : Nombre de contribuables ayant bénéficié d'un crédit d'impôt sur le revenu au titre des dépenses effectivement supportées pour l'acquisition et la pose d'un système de recharge pour véhicule électrique
 
 <!-- p. 392 -->
-<!-- entete-page: 392 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 2 : Maîtriser l'énergie en réduisant la consommation et en développant l'usage des énergies renouvelables
 
@@ -14480,7 +14115,6 @@ S’agissant de l’objectif n° 4 relatif au chèque énergie, les données ét
 ##### INDICATEUR 4.2 : Impact de l'usage du chèque énergie sur l’indicateur de précarité énergétique
 
 <!-- p. 393 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 393 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14524,7 +14158,6 @@ Commentaires techniques
 Source des données : SDES (sur la base des données issues du système d’immatriculation des véhicules)
 
 <!-- p. 394 -->
-<!-- entete-page: 394 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -14567,7 +14200,6 @@ Commentaires techniques
 Sources : Direction de la législation fiscale.
 
 <!-- p. 395 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 395 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -14603,7 +14235,6 @@ La performance des aides du Fonds chaleur mesurée par cet indicateur (exprimé 
 L’indicateur relatif à la biomasse « autres secteurs » concerne principalement le chauffage collectif et tertiaire ainsi que les projets dans l’industrie, à l’exclusion des projets soutenus dans le cadre des appels à projets BCIAT et BCIB. Cet indicateur est en nette amélioration par rapport à 2024 (et respecte la cible fixée par le projet annuel de performances 2025), du fait d’une diminution des aides à la biomasse énergie dans les « conditions d’éligibilité et de financement » du Fonds Chaleur.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 PLRG – RAP – Budget général / Budget annexe -->
 
 L’indicateur relatif au solaire thermique augmente très légèrement en 2025. Le volume des projets financés reste aujourd’hui relativement modeste, ce qui explique que ce ratio varie sensiblement d’une année à l’autre ; une baisse, même ponctuelle, du nombre de projets de grande taille sur l’exercice suffit à dégrader l’indicateur et à compromettre l’atteinte de la cible.
 
@@ -14647,7 +14278,6 @@ L’indicateur relatif à la géothermie est en nette amélioration par rapport 
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 397 -->
 
 Commentaires techniques
 
@@ -14678,7 +14308,6 @@ Source des données : Calculs SDES, Chiffres clés de l’énergie Édition 2025
 Cet indicateur relatif au suivi des économies d’énergie en lien avec les objectifs européens de réduction de la consommation d’énergie finale (périmètre France métropolitaine & DROM), est publié annuellement par le SDES dans le cadre des chiffres clés de l’énergie et du suivi de la directive européenne relative à l’efficacité énergétique (directive (UE) 2023/1791). Après une baisse de près de 4 % entre 2022 et 2023 dans un contexte de prix de l’énergie particulièrement élevés et d’appels à la sobriété, la valeur de cet indicateur à climat corrigé augmente très légèrement en 2024 (1 550 TWh soit +0,6 % par rapport à 2023). Entre 2012 et 2024, la consommation finale d’énergie s’est infléchie de 0,7 % par an en moyenne, en lien avec la diminution de la consommation d’énergies fossiles (-1,5 % par an) et d’électricité (-0,6 % par an). Le SDES publiera au second semestre 2026 la valeur provisoire de cet indicateur pour l’année 2025.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Réduire les émissions de gaz à effet de serre
 
@@ -14713,7 +14342,6 @@ En 2024, les émissions de GES hors UTCATF par habitant sont en baisse de 2 % pa
 Le budget carbone de la SNBC 2 pour la période 2019-2023 hors puits de carbone a été respecté avec une marge de 91 Mt CO2e cumulées sur la période 2019-2023, permettant de compenser le non-respect du premier budget carbone pour la période 2015-2018 : les émissions ont atteint 436 Mt CO2e en 2019, sont descendues à 396 Mt CO2e en 2020 (principalement à cause de la crise du Covid-19), sont remontées à 420 Mt CO2e en 2021, sont redescendues à 403 Mt CO2e en 2022 puis à 376 Mt CO2e en 2023 sur la base des dernières estimations du Citepa (Secten 2025). Compte-tenu des réductions importantes des émissions de GES hors puits de carbone, le budget de carbone avec puits de carbone pour la période 2019-2023 est respecté avec une marge de 48 Mt CO2e cumulées sur la période 2019-2023.
 
 <!-- p. 399 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 399 -->
 
 #### OBJECTIF 4 – Apporter une aide aux ménages en situation de précarité énergétique pour payer leurs factures d'énergie
 
@@ -14756,14 +14384,12 @@ Commentaires techniques
 Les résultats 2024 et 2025 ne sont pas connus à ce jour et restent en attente de publication par le CGDD.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
 Le Commissariat général au développement durable estime que le chèque énergie « classique » a diminué la précarité énergétique de 1,3 % en 2023, un impact proche de la cible 2025. Son taux passe de 10,1 % avant le versement du chèque énergie classique à 8,6 % après versement. Le chèque énergie contribue donc à réduire la précarité énergétique en France.
 
 <!-- p. 401 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 401 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -14818,7 +14444,6 @@ Le Commissariat général au développement durable estime que le chèque énerg
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -14865,7 +14490,6 @@ Le Commissariat général au développement durable estime que le chèque énerg
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 403 -->
 
 <!-- tableau id=p403-t152 pages=403 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -14905,7 +14529,6 @@ Le Commissariat général au développement durable estime que le chèque énerg
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p404-t136 pages=404 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -14954,7 +14577,6 @@ Le Commissariat général au développement durable estime que le chèque énerg
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 405 -->
 
 <!-- tableau id=p405-t136 pages=405 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -14965,7 +14587,6 @@ Le Commissariat général au développement durable estime que le chèque énerg
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -15025,10 +14646,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 409 -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p410-t150 pages=410 -->
 - **Titre** : DEPENSES FISCALES PRINCIPALES SUR IMPOTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -15066,10 +14685,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 411 -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -15124,7 +14741,6 @@ Les crédits inscrits au PLF 2025 ont fait l’objet de plusieurs amendements :
 - -un abondement de 100 k€ en AE adopté en commission mixte paritaire, imputé sur l’action 5 et fléché vers la ligne « Réduction de la pollution atmosphérique ».
 
 <!-- p. 413 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 413 -->
 
 Ces ajustements se traduisent par une diminution globale de 474,3 M€ en autorisations d’engagement (AE) et de 624,3 M€ en crédits de paiement (CP).
 
@@ -15168,7 +14784,6 @@ Enfin, la loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion a 
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -15184,7 +14799,6 @@ Enfin, la loi n° 2025-1173 du 8 décembre 2025 de finances de fin de gestion a 
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 415 -->
 
 <!-- tableau id=p415-t171 pages=415 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -15220,7 +14834,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant total estimé de 281 M € de CP 2026 qui serviront à couvrir des engagements de 2025 et d’années antérieures comprend :
 
 <!-- p. 416 -->
-<!-- entete-page: 416 PLRG – RAP – Budget général / Budget annexe -->
 
 - 170 M€ au titre du chèque énergie dont 158 M€ pour la campagne 2025 et le guichet quérable et 12 M€ de frais de gestion ;
 
@@ -15237,7 +14850,6 @@ Le montant total estimé de 281 M € de CP 2026 qui serviront à couvrir des en
 - 3,7 M€ au titre des frais de gestion des dispositifs bonus et prime à la conversion.
 
 <!-- p. 417 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 417 -->
 
 ### Justification par action
 
@@ -15281,7 +14893,6 @@ Le montant total estimé de 281 M € de CP 2026 qui serviront à couvrir des en
 La différence en AE entre le total des dépenses ci-dessous et le total du tableau des éléments de la dépense par nature provient de retraits d’engagements d’un montant de 19,5 M€ et d’erreurs d’imputation.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT AUTRES QUE DE PERSONNEL (CAT.31) (74 866 689 € EN AE ; 72 778 493 € EN CP)
 
@@ -15320,7 +14931,6 @@ La subvention pour charges de service public versée à l’ANDRA finance des mi
 - Poursuite des opérations du site d’Isotopchim avec le traitement des produits chimiques solides ;
 
 <!-- p. 419 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 419 -->
 
 - Clôture du chantier sur le site de Charquemont, la réhabilitation du bâtiment étant terminée. D’éventuelles demandes complémentaires de la direction régionale de l’environnement, de l’aménagement et du logement (DREAL) pourraient intervenir en 2026 sur le sujet des pollutions des sols ;
 
@@ -15357,7 +14967,6 @@ Ces dépenses financent les coûts d’ingénierie et de traitement des dossiers
 Les deux réacteurs de la centrale nucléaire de Fessenheim ont été arrêtés en 2020. Par ailleurs, la décision d’arrêter la production d’électricité à partir du charbon, conformément à l’article 12 de la loi n° 2019-1147 relative à l’énergie et au climat du 8 novembre 2019, entraîne la fermeture de quatre centrales à charbon. Dans ce cadre, la sous-action « Revitalisation des territoires en reconversion énergétique » porte, depuis le 1er janvier 2020, les dépenses d’accompagnement de la fermeture des centrales à charbon et de la centrale nucléaire de Fessenheim.
 
 <!-- p. 420 -->
-<!-- entete-page: 420 PLRG – RAP – Budget général / Budget annexe -->
 
 Accompagnement social des territoires en reconversion énergétique (803 056 € en AE et 2 037 683 € en CP) Cette mesure correspond à la participation de l’État au financement des mesures d’accompagnement social et de retour à l’emploi des salariés impactés par la fermeture des centrales à charbon, conformément aux dispositions de l’ordonnance n° 2020-921 du 29 juillet 2020 portant diverses mesures d’accompagnement des salariés dans le cadre de la fermeture des centrales à charbon et du décret d’application n° 2021-297 du 18 mars 2021.
 
@@ -15390,7 +14999,6 @@ Ces dépenses correspondent principalement à des études de l’avifaune menée
 Ces dépenses correspondent principalement à des restes à payer sur des projets des sites de Gardanne, Saint-Avold et Fessenheim.
 
 <!-- p. 421 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 421 -->
 
 ##### DÉPENSES POUR IMMOBILISATIONS CORPORELLES DE L’ÉTAT (CAT.51) (57 228 € EN AE ET CP)
 
@@ -15430,7 +15038,6 @@ Un travail avec l’IGN et le Cerema a permis de poursuivre l’amélioration du
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p422-t157 pages=422 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -15463,7 +15070,6 @@ Les ménages éligibles qui n’étaient pas identifiés par ce croisement peuve
 Les occupants des résidences sociales bénéficient d’une aide spécifique de 192 €/logement. L’aide est demandée par les gestionnaires de résidences pour le compte de leurs résidents. Ils la répercutent ensuite sur les redevances mensuelles, déduction faite de leurs frais de gestion de 5 %. Cette aide est habituellement versée en deux parts, avant le 1er mars et avant le 1er septembre de chaque année et 9,6 M€ en CP ont été versés à ce titre en 2025.
 
 <!-- p. 423 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 423 -->
 
 Pour tenir compte de la réforme du chèque énergie, cette aide a été étendue à de nouvelles résidences sociales : les logements-foyers conventionnés APL et les logements en intermédiation locative (IML). Elle est également étendue, sous condition de ressources, aux résidents des établissements accueillant des personnes âgées (EHPAD, EHPA, ESLD et USLD). Pour ces nouveaux entrants, compte tenu du budget 2025 alloué au chèque énergie, le décret d’application prévoit que l’aide au titre 2025 peut être demandée jusqu’au 31 décembre 2025 et payée au plus tard le 30 juin 2026. L’aide au titre de 2025 sera donc versée en 2026, pour un montant évalué à 39 M€. Mesure exceptionnelle d’aide à l’acquisition du carburant (3 100 € en AE et CP)
 
@@ -15503,7 +15109,6 @@ Ces dépenses correspondent au solde du dispositif de l’aide carburant 2023.
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette action a financé 3 dispositifs en 2025 :
 
@@ -15536,7 +15141,6 @@ La prime au rétrofit a été maintenue. En 2025, 660 primes au rétrofit ont é
 Le dispositif budgétaire d’aide au leasing, lancé le 1er janvier 2024, était une aide à la location pour une durée d’au moins 3 ans d’une voiture particulière électrique performante sur le plan environnemental, pour un loyer attractif de 40 à 150 € par mois (124 € en moyenne), hors options. L’aide, cumulable avec le bonus écologique, pouvait atteindre jusqu’à 6 000 euros, et était réservée aux modèles dont le prix de vente était inférieur à 47 000 euros, dont le poids à vide était inférieur à 2,4 tonnes et qui, pour les véhicules neufs, atteignaient le score environnemental minimal mis en place dans le cadre du bonus écologique. Les professionnels de l’automobile réalisaient l’avance de ces aides au bénéficiaire en déduction du montant du premier loyer.
 
 <!-- p. 425 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 425 -->
 
 L’aide était destinée aux particuliers actifs des cinq premiers déciles de revenus (selon le revenu fiscal de référence par part du ménage), dépendants de leur véhicule personnel pour se rendre sur leur lieu de travail ou exercer leur activité professionnelle.
 
@@ -15566,7 +15170,6 @@ La mise en place réglementaire du dispositif expérimental de prêt à taux zé
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p426-t157 pages=426 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -15615,7 +15218,6 @@ L’ANGDM fait l’objet d’une présentation détaillée dans la partie « Op�
 En 2025, l’agence a géré les droits de 59 040 personnes contre 64 324 en 2024, soit une baisse de 8,2 % du nombre de bénéficiaires. Il s’agit d’anciens personnels ou de leurs conjoints, tous régis par le statut du mineur, le secteur du charbon représentant plus des trois quarts de cette population. L’âge moyen des bénéficiaires est de 77 ans pour les ayants droit et de 86 ans pour les veuves. Un même bénéficiaire peut recevoir plusieurs prestations (par exemple chauffage et logement).
 
 <!-- p. 427 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 427 -->
 
 L’agence gère principalement des prestations de chauffage et de logement, des dispositifs de pré-retraite, ainsi que la rémunération des derniers actifs qui peuvent être soit mis à disposition d’entités externes à l’ANGDM, soit en compte épargne temps (CET). Les évolutions des prestations ont tenu compte, comme les années précédentes, de la diminution du nombre des ayants droits de l’ANGDM, mais aussi de la poursuite des politiques menées par l’agence pour améliorer la qualité du service rendu aux bénéficiaires (par exemple, programmes de réhabilitation et d’adaptation des logements pour une population vieillissante). L’outil de prévision budgétaire mis en place par l’agence permet de produire des projections sur les effectifs et d’en déduire les prévisions budgétaires pour chacun des bénéficiaires d’une prestation servie par l’agence (calcul « tête par tête »), en tenant compte des spécificités de la population gérée par l’agence, dont la mortalité est plus importante que celle de l’ensemble de la population française. Cet outil budgétaire permet aussi un suivi en rythme infra annuel.
 
@@ -15638,7 +15240,6 @@ Dans le cadre de la dépollution du site de Carling, ces dépenses de transfert 
 En application du décret n° 2004-1286 du 26 novembre 2004 autorisant le transfert à l’État par l’Entreprise minière et chimique de sa participation dans la société MDPA, ces dernières ont été directement rattachées à l’État, à compter du 1er janvier 2005. Jusqu’à fin 2008, les fonds alloués aux MDPA ont permis de financer les différents aspects (notamment environnementaux) de la gestion de l’après-mine dans le bassin potassique. Par décision du 9 décembre 2008, l’assemblée générale extraordinaire des actionnaires des MDPA a décidé de procéder, sur demande des administrations, à la dissolution de la société anonyme. La société MDPA est entrée en liquidation amiable à compter du 1er janvier 2009.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 PLRG – RAP – Budget général / Budget annexe -->
 
 Depuis cette date, l’État finance le coût de la structure de liquidation ainsi que le coût des travaux d’entretien des installations et bâtiments de surface et des installations souterraines. Depuis 2013, ce financement intègre les dépenses supplémentaires liées à la réalisation des travaux de fermeture définitive du site de stockage de Stocamine.
 
@@ -15660,7 +15261,6 @@ Le 17 juin 2025, le tribunal administratif de Strasbourg a confirmé que le dés
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 429 -->
 
 <!-- tableau id=p429-t157 pages=429 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -15706,7 +15306,6 @@ Au titre des politiques d’atténuation du changement climatique, cette ligne a
 - les exercices de prospective en matière d’énergie (offre et demande) et d’émissions de gaz à effet de serre réalisés dans ce cadre ont aussi permis de répondre aux obligations de rapportage qui s’imposent à la France aux niveaux européen et international
 
 <!-- p. 430 -->
-<!-- entete-page: 430 PLRG – RAP – Budget général / Budget annexe -->
 
 Au titre des politiques d’adaptation au changement climatique, les actions mises en œuvre en 2025 découlent notamment des articles L. 229-2 et L. 229-3 du code de l’environnement :
 
@@ -15741,7 +15340,6 @@ Les PPA doivent être évalués tous les cinq ans et, le cas échéant, révisé
 - soutien aux DREAL pour des actions de communication notamment en lien avec la journée nationale de la qualité de l’air. La mise en œuvre actuelle des PPA recoupe un certain nombre d’actions comme les enquêtes sur les parcs d’appareils de chauffage au bois ou sur le trafic routier, la fiabilisation des estimations de réduction grâce aux outils de modélisation, la concertation et les enquêtes publiques (coût en partie pris en charge par le budget opérationnel du programme 154), le compte rendu annuel en Conseil départemental de l’environnement et des risques sanitaires et technologiques et à la Commission européenne ainsi que des actions de sensibilisation et de communication au niveau local et la mise en place d’appels à projet nécessaires à la mise en œuvre des actions portées par les PPA. De plus, il est à noter que l’élaboration de plans locaux chauffage au bois engagés en 2022 s’est poursuivie en 2023 et 2024. Plusieurs projets de plans locaux chauffage au bois sont désormais adossés à la révision des PPA. Ces actions sont appelées à s’intensifier comme demandé dans l’instruction ministérielle aux préfets du 27 août 2025. Contrôle des certificats d’économie d’énergie (3 653 609 € en AE et 1 910 210 € en CP)
 
 <!-- p. 431 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 431 -->
 
 Cette ligne finance le dispositif de contrôle des certificats d’économies d’énergie (CEE). Le dispositif des CEE constitue l’un des principaux instruments de la politique de maîtrise de la demande énergétique. Les CEE imposent aux fournisseurs d’énergie de développer les économies d’énergie, en incitant les consommateurs d’énergie, essentiellement via le versement de primes, à réaliser des opérations d’économies d’énergie (rénovation énergétique, récupération d’énergie fatale, etc.). Un objectif pluriannuel est défini et réparti entre les fournisseurs d’énergie en fonction de leur volume de ventes. Les CEE peuvent être échangés de gré à gré et ont une valeur vénale. Le volume global d’obligations, réparti entre les fournisseurs d’énergie au prorata de leurs ventes, représente un effort estimé entre 20 et 24 milliards d’euros pour la période 2022-2025. Afin de lutter contre l’utilisation frauduleuse de ce dispositif par certaines sociétés, et de s’assurer de la mise en œuvre de travaux de qualité à la fois du point de vue de la sécurité des installations et de l’efficacité énergétique, des moyens sont dédiés aux contrôles effectués par le Pôle national des certificats d’économies d’énergie (PNCEE). La lutte contre la fraude est maintenant coordonnée par la MICAF (mission interministérielle de coordination anti-fraude) sous l’égide le ministère des comptes publics. Plusieurs modalités de contrôles sont mises en œuvre par le pôle. Un marché de contrôles sur site a été passé par le PNCEE en 2022 et reconduit tacitement pour 3 années, d’un budget maximum de 8 M€ par an, et confié à des organismes accrédités. Il vise à vérifier l’existence et la qualité des travaux, le respect des exigences techniques de certaines opérations ayant donné lieu à la génération de CEE. En 2025, près de 2 748 opérations ont été envoyées pour contrôle aux bureaux de contrôle accrédités. Ces contrôles complètent les contrôles documentaires et donnent lieu à des sanctions administratives.
 
@@ -15756,7 +15354,6 @@ Des études sont également menées notamment sur la cybersécurité, la refonte
 Plusieurs directives européennes (directive 98/70/CE modifiée par les directives 2003/17/CE et 2009/30/CE concernant le contrôle qualité des carburants en stations-service et 1999/32/CE modifiée par la directive 2005/33/CE pour la teneur en soufre de certains combustibles liquides) imposent aux États-membres de mettre en place un système de surveillance de la qualité des carburants et des combustibles et de présenter chaque année un rapport sur leurs données nationales.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces opérations (prélèvements dans les stations-service et les dépôts pétroliers et analyses en laboratoire) sont déléguées à un prestataire via un marché pluriannuel (appel d’offre d’une durée de 4 ans) renouvelé en 2022. En 2025, 775 échantillons de carburants ont été prélevés dans 238 stations-service (218 stations-services en Métropole, 7 en Martinique, 7 en Guadeloupe et 6 en Guyane). Ces échantillons ont donné lieu à plus de 16 000 analyses. 215 échantillons de combustibles et carburants ont été prélevés dans 102 dépôts et ont conduit à la réalisation de plus de 3 000 analyses. Le choix des stations-service et des dépôts contrôlés est effectué par la DGEC chaque trimestre par tirage au sort. La ligne de contrôle de la qualité des carburants finance également le développement des outils informatiques SA2P et Télécarb, qui permettent la dématérialisation :
 
@@ -15789,7 +15386,6 @@ Nota bene : les dépenses relatives aux LCSQA sont répartis entre plusieurs cat
 Le Laboratoire central de surveillance de la qualité de l’air (LCSQA) est un groupement d’intérêt scientifique chargé, depuis 2011, de la coordination technique de la surveillance de la qualité de l’air (arrêté du 29 juillet 2010 portant désignation d’un organisme chargé de la coordination technique de la surveillance de la qualité de l’air au titre du code de l’environnement). Il s’appuie sur les compétences de l’Institut Mines Telecom Nord Europe (IMT NE), de l’Institut national de l’environnement industriel et des risques (INERIS) et du Laboratoire national de métrologie et d’essais (LNE).
 
 <!-- p. 433 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 433 -->
 
 Conformément au contrat de performance 2022 – 2026 établi entre le LCSQA et la DGEC, le programme de travail 2025 a été constitué de 92 actions réparties entre les 4 axes suivants :
 
@@ -15814,7 +15410,6 @@ D’autre part, la DGEC a conventionné avec l’Agence de Services et de Paieme
 Ces dépenses correspondent à la convention pluriannuelle signée avec l’UTAC au titre du décret n° 91-1021 du 4 octobre 1991 portant désignation d’un organisme technique central du contrôle technique des véhicules. Elle couvre l’ensemble des travaux et études liés à la mise en place de la réglementation technique automobile des véhicules et équipements réceptionnés conformément aux directives communautaires et mesures internationales. Cela se traduit notamment par la définition des procédures de contrôle et de vérification ainsi que la réalisation d’essais de conformité préalables à la commercialisation des produits.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Lutte contre l’effet de serre (25 180 € en AE et 30 000 € en CP)
 
@@ -15857,7 +15452,6 @@ Surveillance de la qualité de l’air (605 000 € en AE et 465 000 € en CP) 
 Laboratoire central de surveillance de la qualité de l’air (LCSQA) (798 520 € en AE et en CP) Voir le paragraphe LCSQA dans la partie « Transferts aux entreprises ».
 
 <!-- p. 435 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 435 -->
 
 ##### Engagements internationaux (300 000 € en AE et en CP opéré par transfert)
 
@@ -15901,7 +15495,6 @@ Ces dépenses correspondent aux investissements réalisés pour les systèmes d�
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p436-t170 pages=436 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -15945,7 +15538,6 @@ Cette enveloppe couvre les besoins de formation de la DGEC.
 Ce montant correspond au financement des indemnités de stage ainsi qu’aux dépenses liées à l’apprentissage des personnels de la DGEC.
 
 <!-- p. 437 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 437 -->
 
 ##### Informatique (257 097 € en AE ; 218 183 € en CP)
 
@@ -15960,7 +15552,6 @@ Ces dépenses recouvrent principalement le financement de la campagne de communi
 Cette dépense correspond à la participation du programme au financement de l’Exposition universelle d’Osaka-Kansaï en 2024 pour 379 k€ d’AE et CP.
 
 <!-- p. 438 -->
-<!-- entete-page: 438 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -16022,7 +15613,6 @@ Cette dépense correspond à la participation du programme au financement de l�
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 439 -->
 
 Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025, leur réalisation 2024 est sans objet.
 
@@ -16047,7 +15637,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p440-t136 pages=440 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -16076,7 +15665,6 @@ Note : les subventions d'investissement sont introduites par la LOLF au PAP 2025
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 441 -->
 
 ## Opérateurs
 
@@ -16107,7 +15695,6 @@ L’Agence nationale pour la gestion des déchets radioactifs (ANDRA), créée p
 L’Andra est placée sous la tutelle des ministères chargés de l’énergie, de l’environnement et de la recherche. Elle est liée à l’État par un contrat d’objectifs et de performance (COP) sur la période 2022-2026 qui définit des orientations et fixe des objectifs pour chacune de ses différentes missions. Ses priorités stratégiques sont transversales à l’organisation managériale de l’ANDRA et conçues pour disposer d’une lisibilité au-delà de la période quinquennale du contrat. Elles sont issues d’une démarche de construction collective menée avec l’encadrement de l’agence et partagée en interne avec l’ensemble du personnel. Elle s’est enrichie d’une écoute des parties prenantes externes : producteurs, évaluateurs, partenaires et ONG.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 PLRG – RAP – Budget général / Budget annexe -->
 
 Le COP 2022-2026 décline l’action de l’ANDRA en 7 axes stratégiques :
 
@@ -16164,7 +15751,6 @@ Autres faits marquants :
 - Renouvellement de la dérogation à l’obligation de centralisation des fonds au Trésor Public pour les charges futures de long terme (obligations de fin cycle) et souscription au Fonds France nucléaire 2.
 
 <!-- p. 443 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 443 -->
 
 <!-- tableau id=p443-t177 pages=443 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16208,7 +15794,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: 444 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p444-t141 pages=444 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16267,7 +15852,6 @@ Cette trésorerie se décompose comme suit :
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 445 -->
 
 <!-- tableau id=p445-t298 pages=445 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -16293,7 +15877,6 @@ Les effectifs hors plafond réalisés fin 2025 (541 ETPT) progressent par rappor
 Les écarts par rapport aux prévisions initiales s’expliquent par des difficultés de recrutement, ainsi que des départs volontaires non anticipés. En 2025, 70 personnes ont rejoint l’Andra et 44 départs ont été enregistrés, soit une croissance de 26 postes occupés par rapport à 2024.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OPÉRATEUR ANGDM - Agence nationale pour la garantie des droits des mineurs
 
@@ -16326,7 +15909,6 @@ L’agence assure également, depuis le 1er avril 2012, la gestion de l’action
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 447 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -16378,7 +15960,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 - l’augmentation des comptes de réserve 106 pour 31 k€ (il s’agit de cotisations des entreprises minières aux réserves)
 
 <!-- p. 448 -->
-<!-- entete-page: 448 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p448-t151 pages=448 -->
 - **Titre** : TRESORERIE
@@ -16410,7 +15991,6 @@ Le pilotage assuré tout au long de l’année 2025 a permis d’assurer un nive
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 449 -->
 
 <!-- tableau id=p449-t130 pages=449 -->
 - **Unité** : (en milliers d'euros)
@@ -16465,7 +16045,6 @@ Le pilotage assuré tout au long de l’année 2025 a permis d’assurer un nive
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p450-t141 pages=450 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16517,7 +16096,6 @@ Le pilotage assuré tout au long de l’année 2025 a permis d’assurer un nive
 - total sous-exécution : 1,67 m€
 
 <!-- p. 451 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 451 -->
 
 <!-- tableau id=p451-t136 pages=451 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -16541,7 +16119,6 @@ Le pilotage assuré tout au long de l’année 2025 a permis d’assurer un nive
 # PROGRAMME 345 : Service public de l'énergie
 
 <!-- p. 454 -->
-<!-- entete-page: 454 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -16564,7 +16141,6 @@ En matière d’énergies renouvelables et de cogénération gaz, la charge fina
 - soutenir le développement des énergies renouvelables électriques et de l’injection de biométhane ;
 
 <!-- p. 455 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 455 -->
 
 - financer la péréquation tarifaire dans l’ensemble des zones non-interconnectés (ZNI) jusqu’au 31 juillet 2025. Depuis le 1er août 2025, et conformément à l’article 20 de la LFI 2025, ce dispositif ne concerne plus que les territoires de Saint-Martin et Saint-Barthélemy. Pour les autres zones non interconnectées, la péréquation tarifaire est désormais financée par l’affectation directe d’une fraction de l’accise sur les énergies de chauffage (combustibles et électricité).
 
@@ -16585,7 +16161,6 @@ La péréquation tarifaire permet aux consommateurs des zones non interconnecté
 Le soutien du développement des effacements de consommation vise à disposer de moyens de flexibilité efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de pointe émetteurs de CO2. Avec le développement de la production d’électricité renouvelable intermittente en France et en Europe, en sus de la variation de la consommation d’électricité, la flexibilité, c’est-à-dire la capacité d’un moyen de production, de consommation ou de stockage à moduler à la hausse ou à la baisse son injection ou son soutirage sur le réseau, est un outil essentiel pour la transition énergétique. Les effacements de consommation et le stockage constituent des outils de flexibilité essentiels au système électrique.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, les dispositions sociales pour les consommateurs mettent en œuvre des protections associées à la fourniture d’électricité et de gaz à destination des ménages en situation de précarité énergétique. Il s’agit principalement de la contribution des fournisseurs au fonds de solidarité logement, de la mise à disposition d’une offre de transmission en temps réel des données de consommation d’énergie au moyen d’un dispositif déporté d’affichage, et de l’application des protections dédiées aux bénéficiaires du chèque énergie.
 
@@ -16624,7 +16199,6 @@ Parmi les mesures prises pour répondre à la crise des prix de l’énergie, le
 ##### INDICATEUR 5.1 : Compensation du différentiel entre les coûts de production de l'hydrogène décarboné et les coûts de production de l'hydrogène fossile (€/kg)
 
 <!-- p. 457 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 457 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -16655,7 +16229,6 @@ La part des énergies renouvelables a représenté environ 26,4 % de l’énergi
 En 2025, la production d’électricité renouvelable s’est élevée, selon les données et le périmètre de RTE, sur 11 mois de l’année, à environ 139,1 TWh (55,8 TWh d’hydroélectricité renouvelable, 43,7 TWh d’éolien, 29,6 TWh de photovoltaïque et 10TWh de thermique renouvelable et déchets).
 
 <!-- p. 458 -->
-<!-- entete-page: 458 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -16695,7 +16268,6 @@ En matière d’éolien en mer, l’année 2025 a permis la mise en service de l
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 459 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -16714,7 +16286,6 @@ Concernant l’arrêté tarifaire éolien terrestre, aucun nouveau contrat de so
 Concernant l’éolien en mer, l’année 2025 a été marquée par l’attribution du projet « Centre Manche 2 » dans le cadre de l’appel d’offres n° 8. Il s’agit du plus grand parc éolien en mer jamais attribué en France avec une capacité cible de 1500 MW, au tarif de 66 €/MWh. En revanche, l’appel d’offres n° 7 en Sud Atlantique (Oléron 1) a été déclaré infructueux. Aucun parc éolien flottant n’a été attribué en 2025. Des travaux sont en cours pour attribuer les projets de l’appel d’offres n° 9.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Contribuer à porter à 10% la part des énergies renouvelables dans la consommation de gaz d'ici 2030
 
@@ -16759,7 +16330,6 @@ L’indicateur se base sur les données relevées par les gestionnaires de rése
 La production de biométhane injectée dans le réseau de gaz naturel a augmenté en 2025 (13,5 TWh) par rapport à 2024 (11,6 TWh) et dépasse l’objectif fixé pour 2025.
 
 <!-- p. 461 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 461 -->
 
 #### INDICATEUR
 
@@ -16804,7 +16374,6 @@ Le montant pris en charge par la CSPE correspond au surcoût de production (coû
 Plusieurs facteurs ont un impact sur le niveau du ratio : côté production, les fluctuations des prix des intrants (combustibles notamment) ou le volume des investissements réalisés dans le cadre de la transition énergétique et, côté recettes, l’évolution des tarifs de vente d’électricité fixés dans les ZNI qui dépendent eux-mêmes de ceux appliqués en métropole continentale. Le ratio 2025 s’élève à 64,3 % et a été calculé à partir de la délibération de la Commission de régulation de l’énergie du 10 juillet 2025
 
 <!-- p. 462 -->
-<!-- entete-page: 462 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Contribuer à porter à au moins 6,5 gigawatts les capacités installées d'effacements en 2028
 
@@ -16829,7 +16398,6 @@ La capacité d’effacement totale réalisée en 2025 est obtenue en faisant la 
 La cible définie pour l’année 2025 correspond aux objectifs fixés par la programmation pluriannuelle de l’énergie (PPE2) 2019-2028 adoptée en avril 2020. L’écart entre la valeur de l’indicateur et la capacité d’effacement réellement déployée est dû notamment à un contrôle du volume de la capacité d’effacement effectivement réalisé, qui peut évoluer jusqu’en année N+3. Le retrait des sites interruptibles est pris en compte tout comme le réalisé des effacements suite au contrôle par RTE de l’énergie effacée ou du respect des engagements pris par le lauréat. La cible de cet indicateur sera révisée dans le cadre de la nouvelle programmation pluriannuelle de l’énergie (PPE3) en application de la réforme européenne du marché de l’électricité, adoptée en 2024. L’État devra définir d’ici janvier 2027 sur la base d’un rapport des besoins en flexibilités établi par RTE et approuvé par la CRE, de nouveaux objectifs indicatifs de flexibilités non fossiles.
 
 <!-- p. 463 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 463 -->
 
 #### INDICATEUR
 
@@ -16862,14 +16430,12 @@ Le montant du clearing 2025 correspond au niveau de rémunération perçu par le
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
 Le dispositif de soutien à la production d’hydrogène décarboné, annoncé dans la stratégie nationale hydrogène a été lancé le 20 décembre 2024. Les candidats ont eu jusqu’au 27 février 2026 pour déposer leurs offres. Le différentiel de coût entre l’hydrogène fossile et l’hydrogène décarboné ne sera connu que lorsque les lauréats auront été sélectionnés.
 
 <!-- p. 465 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 465 -->
 
 ## Présentation des crédits
 
@@ -16946,7 +16512,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p466-t411 pages=466-467 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CREDITS DE PAIEMENT
@@ -17019,7 +16584,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 467 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -17091,10 +16655,8 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 469 -->
 
 <!-- tableau id=p469-t136 pages=469-470 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -17164,7 +16726,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p470-t366 pages=470 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -17194,7 +16755,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 471 -->
 
 <!-- tableau id=p471-t136 pages=471 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -17205,7 +16765,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -17285,7 +16844,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné, annoncé d
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 473 -->
 
 <!-- tableau id=p473-t497 pages=473 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -17322,7 +16880,6 @@ Les crédits inscrits au PLF 2025 du projet de loi de finances ont été modifi�
 - 3,8 M€ au titre du soutien aux autres énergies ;
 
 <!-- p. 474 -->
-<!-- entete-page: 474 PLRG – RAP – Budget général / Budget annexe -->
 
 - +854,2 M€ au titre du soutien à la transition énergétique dans les zones non interconnectées (ZNI) ;
 
@@ -17344,7 +16901,6 @@ Le programme 345 a bénéficié d’une ouverture de crédits supplémentaire en
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 475 -->
 
 ### Dépenses pluriannuelles
 
@@ -17380,7 +16936,6 @@ Le programme 345 a bénéficié d’une ouverture de crédits supplémentaire en
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 476 -->
-<!-- entete-page: 476 PLRG – RAP – Budget général / Budget annexe -->
 
 Au 31 décembre 2025, le montant des restes à payer, qui s’élève à 9 249 458 €, correspond exclusivement à des frais de gestion liés à deux dispositifs distincts :
 
@@ -17414,7 +16969,6 @@ Engagements hors bilan (EHB) pris au 31 décembre 2025 inscrits dans les comptes
 (1) notamment gaz de mine, géothermie, incinération
 
 <!-- p. 477 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 477 -->
 
 L’actualisation de ces montants au taux des obligations assimilables du Trésor (OAT 2034 au 31/12/2025) porte le total des engagements hors bilan relatifs à la politique de soutien de l’État aux énergies renouvelables et à la cogénération gaz en métropole continentale au 31 décembre 2025 à 75,9 Md€ (contre 90,4 Md€ en euros courants). L’évaluation des engagements hors bilan intègre les dernières données connues sur les mises en service en 2025. Ces données viennent remplacer les projections faites l’an dernier des installations qui allaient se mettre en service en 2025 et qui résultaient d’engagements pris par l’État au 31 décembre 2024. L’évaluation se base également sur une actualisation du scénario de déploiement de la capacité à moyen terme pour les contrats non présents dans la base mais pour lesquels les charges induites sont considérées comme déjà engagées. Il s’agit des installations n’ayant pas encore été mises en service à fin décembre 2025, lauréates d’appels d’offres récents ou liées à une demande de contrat effectuée récemment dans le cadre d’un guichet ouvert.
 
@@ -17425,7 +16979,6 @@ Ce scénario global tient compte de prix de vente « captés » en moyenne infé
 Pour la trajectoire du gaz, ce sont également les cotations de prix à terme des deux dernières semaines de décembre 2025 (source EEX) qui ont été retenues pour la période 2026-2028. À partir de 2030, les chiffres se basent sur le scénario médian du CGCSPE dans son avis sur la PPE3 qui considère un prix de gaz de 35 €2024/MWh en 2030 (soit 39,4 €2030/MWh).
 
 <!-- p. 478 -->
-<!-- entete-page: 478 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p478-t128 pages=478 -->
 - **Titre** : Les prix utilisés pour l’évaluation des engagements hors bilan 2025 sont les suivants (source : DGEC) :
@@ -17452,7 +17005,6 @@ Les variations entre les engagements hors bilans d’une année sur l’autre pe
 À l’inverse, dans le scénario de prix « haut », une hausse de 25 €2024/MWh du prix de l’électricité et de 15 €2024/MWh du prix du gaz à partir de 2030 par rapport au scénario « médian » se traduit par une baisse des EHB à fin 2025 de 45,0 Md€ (44,6 Md€ en euros actualisés), soit une baisse de 50 %.
 
 <!-- p. 479 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 479 -->
 
 Les hypothèses retenues et les résultats obtenus feront également l’objet d’une contre-expertise et d’un contrôle de cohérence au premier semestre 2026 dans le cadre des travaux du Comité de gestion des charges de service public de l’électricité (CGCSPE) et de la rédaction de son rapport annuel ainsi qu’au moment de la transmission par les opérateurs de leurs déclarations de charges de service public à la Commission de régulation de l’énergie.
 
@@ -17463,7 +17015,6 @@ Les rapports du Comité sont disponibles à l’adresse suivante : https ://www.
 Enfin, selon le comité, entre 60,0 et 114,2 Md€2024 d’engagements, soit entre 53 % et 68 % du total, restent à payer dans les années à venir selon une chronique qui, eu égard aux dates d’engagements et à la durée des contrats, s’étale jusqu’en 2051 (bien que marginalement après 2044). Les montants nets déjà payés entre le début des années 2000 et fin 2023 s’élèvent quant à eux à 53 Md€2024.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p480-t180 pages=480 -->
 | Md€2024 (euros constants) | Paiements passés à fin 2023 | Scénario de prix haut (reste à payer) | Scénario de prix médian (reste à payer) | Scénario de prix bas (reste à payer |
@@ -17494,7 +17045,6 @@ Le reste à payer des engagements pris avant fin 2024 dans le scénario de prix 
 - deviennent inférieures à 1 Md€2024 à partir de 2045.
 
 <!-- p. 481 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 481 -->
 
 Source : rapport du Comité de gestion des charges de service public de l’énergie sur l’exercice 2024 (fig.19) Chronique prospective à horizon 2051 des charges correspondantes aux restes à payer pour les engagements pris jusqu’à fin 2024 (élaboré sur la base de données CRE et MTE/DGEC)
 
@@ -17513,7 +17063,6 @@ Cette évaluation conduit à estimer, dans les scénarios de prix de l’énergi
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le scénario de prix bas en Md€2024  :
 
@@ -17522,7 +17071,6 @@ Dans le scénario de prix médian en Md€2024  :
 Dans le scénario de prix haut en Md€2024 :
 
 <!-- p. 484 -->
-<!-- entete-page: 484 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -17571,7 +17119,6 @@ Dans le scénario de prix haut en Md€2024 :
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 485 -->
 
 Le surcoût ou les recettes résultant de l’application de ces contrats correspond à la différence entre le coût d’achat de l’électricité produite et le coût évité par ces mêmes quantités dans le cas de l’obligation d’achat, ou au montant de la prime dans le cas du complément de rémunération.
 
@@ -17594,7 +17141,6 @@ La précédente programmation pluriannuelle de l’énergie fixait un objectif d
 Les crédits ouverts en 2025 ont permis de payer le solde des charges pour 2024 ainsi qu’une partie des charges pour 2025. Le solde des charges à compenser pour 2025, a été versé en janvier 2026.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -17639,7 +17185,6 @@ En 2025, les appels d’offres du ministère de la transition énergétique ont 
 - 55 MWc de projets PV en zones non interconnectées, pour 198 MWc appelés, avec un prix moyen pondéré de 95,82 €/MWh.
 
 <!-- p. 487 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 487 -->
 
 Par ailleurs, au cours de l’année 2025, on estime que 5 850 MW de demandes de contrats ont été réalisés au titre de l’arrêté d’octobre 2021 pour des projets de moins de 500 kWc jusqu’au 22 septembre 2025 puis pour des projets de moins de 100kWc à partir de cette même date. De plus 195MWc de demandes de contrats ont été réalisées au titre de l’arrêté tarifaire photovoltaïque en zones non interconnectées.
 
@@ -17668,7 +17213,6 @@ Selon la délibération de la Commission de régulation de l’énergie de juill
 Les autres filières de production d’électricité (incinération, gaz de mines, géothermie, etc.) sont plus marginales et représenteraient une production prévisionnelle de l’ordre de 0,2 TWh en 2025.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 PLRG – RAP – Budget général / Budget annexe -->
 
 Selon la délibération de la Commission de régulation de l’énergie du 10 juillet 2025, les charges re-prévisionnelles à compenser en 2025 pour l’ensemble de ces filières, incluant des régularisations au titre de l’année 2024, s’élèvent à 86,3 M€.
 
@@ -17711,7 +17255,6 @@ La politique du Gouvernement en faveur de la transition énergétique repose sur
 Afin de favoriser l’injection de biométhane dans les réseaux de transport et de distribution de gaz naturel, les producteurs de biométhane injecté dans un réseau de gaz naturel peuvent conclure des contrats d’obligation d’achat de biométhane avec des fournisseurs de gaz naturel. L’arrêté tarifaire du 10 juin 2023 limite l’octroi du soutien par guichet ouvert aux installations ayant une capacité maximale de production inférieure à 25 GWh PCS par an.
 
 <!-- p. 489 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 489 -->
 
 Le surcoût résultant de l’application de ces contrats correspond, d’une part, à la différence entre le prix d’achat du biométhane et le prix moyen constaté sur le marché de gros du gaz naturel et, d’autre part, aux coûts de gestion supplémentaires directement induits pour les fournisseurs de gaz naturel par la mise en œuvre de ce dispositif.
 
@@ -17743,7 +17286,6 @@ Selon la délibération de la Commission de régulation de l’énergie du 10 ju
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p490-t157 pages=490 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -17772,7 +17314,6 @@ Les charges à compenser en 2025 au titre du soutien au ZNI s’élèvent à 3 0
 Cependant, en application de l’article 20 de la LFI 2025, depuis le 1er août 2025, la péréquation tarifaire en ZNI est désormais financée par une affectation directe d’une fraction d’accise sur les énergies de chauffage (combustibles et électricité) pour l’ensemble des ZNI, à l’exception de Saint-Martin et Saint-Barthélemy dont les charges de péréquation tarifaire continuent d’être financées par le programme 345.
 
 <!-- p. 491 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 491 -->
 
 En plus du solde des charges pour 2024, les crédits ouverts en 2025 ont ainsi permis de payer 7/12e des charges à compenser en 2025 représentant les sept premiers mois de l’année où la péréquation tarifaire était financée par le P345 pour les ZNI concernés par la réforme. Pour Saint-Martin et Saint-Barthélemy, les crédits consommés au cours de l’année 2025 correspondent au paiement des charges à compenser pour 2025 à l’exception du reliquat de compensation payé en janvier 2026.
 
@@ -17809,7 +17350,6 @@ En plus du solde des charges pour 2024, les crédits ouverts en 2025 ont ainsi p
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 PLRG – RAP – Budget général / Budget annexe -->
 
 La cogénération désigne le processus de production simultanée de chaleur et d’électricité, qui permet d’atteindre des rendements énergétiques globaux supérieurs à ceux obtenus via la production séparée de chaleur (chaudières) et d’électricité (centrales électriques). La cogénération permet ainsi de générer des économies d’énergie primaire, ce qui contribue à l’atteinte des objectifs de réduction de la consommation énergétique.
 
@@ -17843,7 +17383,6 @@ Selon la délibération de la Commission de régulation de l’énergie du 10 ju
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 493 -->
 
 <!-- tableau id=p493-t152 pages=493 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -17878,7 +17417,6 @@ Pour l’année 2025, les charges prévisionnelles à compenser, intégrant des 
 Cette action assure le financement des dispositifs d’aide aux ménages en situation de précarité. Selon la délibération CRE du 10 juillet 2025, les charges à compenser en 2024 relatives à ces dispositifs s’élevaient au total à 28,6 M€.
 
 <!-- p. 494 -->
-<!-- entete-page: 494 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p494-t157 pages=494 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -17910,7 +17448,6 @@ Cette action assure le financement des dispositifs d’aide aux ménages en situ
 Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leur contribution au fonds de solidarité logement. L’arrêté du 6 avril 2018 fixant le montant et la limite de compensation des contributions des fournisseurs d’électricité au fonds de solidarité pour le logement réforme les règles de compensation des fournisseurs : celle-ci est portée à un euro par client résidentiel titulaire d’un contrat dont la puissance électrique souscrite est égale ou inférieure à 36 kVA au 1er janvier de l’année considérée, dans la limite de 90 % de leur contribution. Cette évolution vise à préserver le caractère incitatif du fonds de solidarité logement pour les fournisseurs, tout en participant à l’objectif de maîtrise des dépenses publiques. Selon la délibération de la Commission de régulation de l’énergie du 10 juillet 2025, les charges reprévisionnelles à compenser en 2025 pour les versements au fonds de solidarité logement, intégrant des régularisations au titre de l’année 2024, se sont élevées à 30,0 M€. Les crédits ouverts en 2025 ont permis de payer le solde des charges pour 2024 ainsi qu’une partie des charges pour 2025. Le solde des charges à compenser pour 2025, a été versé en janvier 2026.
 
 <!-- p. 495 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 495 -->
 
 #### SOUS-ACTION
 
@@ -17935,7 +17472,6 @@ Cette sous-action compense deux dispositifs sociaux :
 Les crédits ouverts en 2025 ont permis de payer le solde des charges pour 2024 ainsi qu’une partie des charges pour 2025 qui initialement avaient été évaluées par la CRE à 7,2 M€ dans sa délibération du 11 juillet 2024.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p496-t167 pages=496 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 15 – Frais divers
@@ -17978,7 +17514,6 @@ Les crédits ouverts en 2025 ont uniquement permis de payer les charges à compe
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 497 -->
 
 #### SOUS-ACTION
 
@@ -18007,7 +17542,6 @@ La différence subsistante en AE de 307 497 € en AE et de241 715 € correspon
 Aucune dépense n’a été effectuée au titre de cette sous-action en 2025. L’article 62 de la n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat a modifié les dispositions du code de l’énergie relatives au complément de prix acquitté dans certaines circonstances par les fournisseurs d’électricité au titre du dispositif d’accès régulé à l’électricité nucléaire historique (ARENH). Les dispositions modifiées prévoient la déduction dans certaines circonstances d’une part des montants versés à EDF au titre du complément de prix de l’ARENH de la compensation des charges imputables aux missions de service public assignées à EDF en application de l’article L. 121-6 du code de l’énergie. Cette disposition renvoie aux « compléments de prix », appliqués aux fournisseurs alternatifs de manière à les inciter à demander des quantités d’ARENH cohérentes avec la consommation de leurs clients finals (justesse des prévisions). Le mode de calcul de ces compléments a notamment été modifié pour tenir compte de l’atteinte du plafond (et donc de la survenue d’un écrêtement des droits ARENH). Dans le cadre de ces compléments de prix, EDF peut donc être amené à percevoir un surplus, dont une part vient en déduction des charges de service public en cas d’atteinte du plafond de l’ARENH.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 PLRG – RAP – Budget général / Budget annexe -->
 
 Ces nouvelles dispositions n’engendrent en principe pas de dépenses nouvelles pour le budget de l’État. Au contraire, elles permettent potentiellement de réduire les versements devant être apportés par le budget de l’État pour la compensation des charges de service public de l’énergie d’EDF.
 
@@ -18041,7 +17575,6 @@ Dans le contexte de la forte hausse des prix du gaz et de l’électricité, en 
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 499 -->
 
 <!-- tableau id=p499-t157 pages=499 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -18065,7 +17598,6 @@ Dans le contexte de la forte hausse des prix du gaz et de l’électricité, en 
 En raison de la poursuite de la baisse des prix sur les marchés de gros de l’électricité, l’ensemble des mesures exceptionnelles de protection des consommateurs d’électricité ont pris fin au plus tard en 2024 (2023 pour le bouclier individuel et 2024 et pour le bouclier collectif, l’amortisseur électricité et la « garantie 280 »). Néanmoins, l’année 2025 a encore été marquée par le paiement de reliquats et par des régularisations dans le calcul et les compensations versées aux fournisseurs. Concernant les dispositifs dans le périmètre des CSPE (bouclier individuel électricité, amortisseur électricité et « garantie 280 » pour les sites raccordés en plus de 36 kVA), la CRE dans sa délibération finale du 11 décembre 2025 a réévalué à – 155,4 M€ les charges à compenser en 2025 pour l’ensemble de ces mesures contre – 182,2 M€ dans sa délibération du 10 juillet 2025 et +43,2 M€ dans sa délibération du 5 décembre 2024. Ce montant de -155,4 M€ se décompose entre i) – 180,4 M€ au titre de la régularisation de l’amortisseur 2024 dont le montant final s’établit à 176,0 M€ contre 356,4 M€ dans la délibération de la CRE de 11 juillet 2024, ii) +28,0 M€ au titre de la régularisation de l’amortisseur électricité 2023 (avec un coût final évalué à 1 994,8 M€ et iii) – 2,0 M€ au titre de la régularisation du bouclier électricité 2023 (coût constaté de 18 283,7 M€). S’agissant des dispositifs gérés par l’ASP (bouclier collectif électricité, mesure électromobilité pour les opérateurs de bornes de recharge et « garantie 280 € » pour les TPE avec une puissance inférieure à 36 kVA), un appel de fonds de 75 M€ a été réalisé en avril 2025 pour couvrir, en complément de la trésorerie restante, les charges prévisionnelles liées à la gestion du guichet du second semestre ouvert le 1er avril. Toutefois, le niveau de dépenses s’étant révélé largement inférieur aux prévisions, l’ASP a finalement reversé à l’État sur le P345 126 M€ en octobre 2025. Au global, en 2025, les crédits nets consommés sur la sous-action 17.01 se sont élevés à -144,3 M€ dont -51 M€ nets pour le financement des dispositifs gérés par l’ASP, 21,4 M€ de charges positives payées entre février et juillet 2025 sur le fondement de la délibération de la CRE du 5 décembre 2024 et -79,9 M€ de rétablissements de crédits au second semestre de l’année 2025 suite à la délibération de la CRE de juillet.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -18101,7 +17633,6 @@ En 2025, les crédits consommés sur la sous-action 17.02 se sont ainsi finaleme
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 501 -->
 
 <!-- tableau id=p501-t157 pages=501 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -18117,7 +17648,6 @@ En 2025, les crédits consommés sur la sous-action 17.02 se sont ainsi finaleme
 Le dispositif de soutien à la production d’hydrogène décarboné annoncé dans la stratégie nationale vise à favoriser la production d’hydrogène décarboné à destination de l’industrie. La procédure de mise en concurrence pour la première tranche de 200 MW de capacité d’électrolyse a été lancée le 19 décembre 2024. Après une phase de dialogue concurrentiel, les candidats sélectionnés ont été appelés à déposer leurs offres avant le 27 février 2026. Les lauréats de cette première tranche seront soutenus dans leur production d’hydrogène décarboné pendant 15 ans. En 2025, 8,465 M€ ont été engagés avec l’Ademe au titre des frais de gestion de la première tranche du dispositif.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -18139,7 +17669,6 @@ Le dispositif de soutien à la production d’hydrogène décarboné annoncé da
 # PROGRAMME 217 : Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables
 
 <!-- p. 504 -->
-<!-- entete-page: 504 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -18162,7 +17691,6 @@ Concernant les dépenses d’investissement et de fonctionnement, deux priorité
 - la poursuite de la transformation numérique du pôle ministériel, pour conduire les politiques publiques nécessaires à la transition écologique et à l’aménagement des territoires. Ainsi, le pôle ministériel veille à mettre en place un environnement de travail numérique adapté aux usages et gage d’une meilleure hospitalité numérique pour les agents notamment dans le cadre du projet Arche-Séquoia 2028. Il s’attache également à renforcer la performance des systèmes d’information supports, la résilience et la sécurité des produits, services et infrastructures numériques, mais aussi à développer la dématérialisation des procédures et le recours à l’intelligence artificielle.
 
 <!-- p. 505 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 505 -->
 
 Le dispositif de performance du programme n’a quant à lui pas été modifié pour 2025. Il est donc toujours axé sur la rationalisation de la gestion des moyens (objectif n° 1 : « Être une administration exemplaire au regard du développement durable, dans la maîtrise des moyens de fonctionnement »). Il sera revu pour 2026, pour mettre en avant l’effort de rationalisation des espaces de travail et la politique ministérielle en faveur de l’égalité entre les femmes et les hommes.
 
@@ -18175,7 +17703,6 @@ Le dispositif de performance du programme n’a quant à lui pas été modifié 
 ##### INDICATEUR 1.2 : Efficience de la fonction achat
 
 <!-- p. 506 -->
-<!-- entete-page: 506 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -18223,7 +17750,6 @@ Source des données :
 S’agissant des dépenses concourant à l’élaboration du ratio d’entretien courant, le résultat obtenu en 2025 de 73,64 €/m² n’atteint pas la cible de 69,37 €/m² estimée en PLF 2025. En effet, les dépenses ont été plus importantes que prévu, notamment en raison du solde d’un précédent marché de maintenance multi-technique, qui a engendré une dépense exceptionnelle de 0,9 M€ en CP, sur l’activité « exploitation et maintenance ».
 
 <!-- p. 507 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 507 -->
 
 ##### Sous-indicateur 1.1.2 : ratio d’occupation
 
@@ -18264,7 +17790,6 @@ Il est à noter une augmentation de 2,87 M€ des économies achats par rapport 
 Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par la DAE depuis plusieurs années, cet indicateur est supprimé à partir de 2026.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -18311,7 +17836,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 509 -->
 
 <!-- tableau id=p509-t136 pages=509 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CREDITS DE PAIEMENT
@@ -18354,7 +17878,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -18433,7 +17956,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 511 -->
 
 <!-- tableau id=p511-t633 pages=511-512 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -18466,7 +17988,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: 512 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p512-t447 pages=512 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -18501,7 +18022,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 513 -->
 
 <!-- tableau id=p513-t338 pages=513 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -18532,7 +18052,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p514-t136 pages=514 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -18582,7 +18101,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 515 -->
 
 <!-- tableau id=p515-t136 pages=515 -->
 - **Titre** : DECRETS DE VIREMENT
@@ -18611,7 +18129,6 @@ Par ailleurs, étant donné qu’aucune cible ministérielle n’est fixée par 
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -18638,7 +18155,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 517 -->
 
 ## Justification au premier euro
 
@@ -18687,7 +18203,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p518-t136 pages=518 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -18734,7 +18249,6 @@ Au cours de la gestion 2025, les crédits du programme 217 ont été modifiés p
 - arrêté du 5 février 2025 portant report de crédits (fonds de concours) : 1 112 954 € en AE et 3 686 458 € en CP de crédits hors titre 2 ;
 
 <!-- p. 519 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 519 -->
 
 - arrêté du 13 mars 2025 portant report de crédits : 177 837 € en AE et 1 956 474 € en CP de crédits hors titre 2.
 
@@ -18773,7 +18287,6 @@ Pour les crédits hors titre 2 :
 - transfert sortant d’un montant de 75 000 € en AE et CP à destination du programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement », au titre du financement de la mission du représentant français pour l’India-Middle-East-Europe Économic Corridor ;
 
 <!-- p. 520 -->
-<!-- entete-page: 520 PLRG – RAP – Budget général / Budget annexe -->
 
 - transfert sortant d’un montant de 2 370 € en AE et en CP à destination du programme 354 « Administration territoriale de l’État » de la mission « Administration générale et territoriale de l’État » au titre du financement de la mise en œuvre de la mutualisation de certaines fonctions support entre la direction régionale de l’environnement, de l’aménagement et du logement Provence-Alpes-Côte d’Azur et le secrétariat général commun des Bouches-du-Rhône. 3) Décret n° 2025-632 du 11 juillet 2025 portant virement de crédits : 895 340 € en AE et en CP (dont 542 865 € en titre 2)
 
@@ -18810,7 +18323,6 @@ Pour les crédits hors titre 2 :
 - transfert sortant de 250 000 € en AE et CP à destination du programme 231 à destination du programme 105 « Action extérieure de l’État » au titre du financement de l’organisation du Forum de Paris sur la paix ;
 
 <!-- p. 521 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 521 -->
 
 - transfert sortant de 100 000 € à destination du programme 148 « Fonction publique » de la mission « Transformation et fonction publiques » au titre du financement du projet RenoiRH-Décisionnel « Nouvelle génération » ;
 
@@ -18847,7 +18359,6 @@ Sur le titre 2, les fonds de concours se sont élevés à 9,021 M€ et s’expl
 Par ailleurs, 637 291 € de crédits de fonds de concours hors titre 2 ont été annulés et remboursés à des tiers.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p522-t136 pages=522 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -18885,7 +18396,6 @@ Ces crédits ont été intégralement dégelés et annulés par la loi n° 2025-
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 523 -->
 
 <!-- tableau id=p523-t127 pages=523 -->
 - **Unité** : (en ETPT)
@@ -18919,7 +18429,6 @@ Les mesures de périmètre en LFI (-305,3 ETPT) recensées en colonne numéroté
 - le transfert de 8 ETPT depuis l’action 22 « personnels transférés aux collectivités territoriales » vers le programme 212 « Soutien de la politique de la défense » du Ministère des armées destiné au financement des postes vacants des ouvriers des parcs et ateliers mis à disposition dans le cadre de la création du service infrastructure de la Défense (SID) ;
 
 <!-- p. 524 -->
-<!-- entete-page: 524 PLRG – RAP – Budget général / Budget annexe -->
 
 - le transfert de 4 ETPT vers le programme 129 « Coordination du travail gouvernemental » des Services du Premier ministre destiné au pilotage de la feuille de route numérique de France Nation verte au Secrétariat général de la planification écologique (SGPE) depuis l’action 7 « Pilotage, support, audit et évaluations » (-1.3 EPTPT) ; l’action 8 « Personnels œuvrant pour les politiques de transport » (-0.6 ETPT), l’action 11 « Personnels œuvrant pour les politiques maritimes » (-0.1 ETPT), l’action 13 « Personnels œuvrant pour le politique de l’eau et de la biodiversité » (-0.35 ETPT), l’action 15 « personnels œuvrant pour les politiques du programme urbanisme (-0.75 ETPT), l’action 16 « Personnels œuvrant pour les politiques de la prévention des risques » (-0.3 ETPT), l’action 28 « Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique » (-0.6 ETPT) ;
 
@@ -18946,7 +18455,6 @@ Les emplois disponibles en gestion s’élevaient à 34 503,76 ETPT. Le périmè
 La consommation d’emplois 2025 au périmètre de gestion du programme 217 s’établit à 34 017,54 ETPT, soit une sous-consommation de 486,22 ETPT par rapport au plafond disponible en gestion.
 
 <!-- p. 525 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 525 -->
 
 Dans l’analyse de cette sous-consommation du plafond d’emplois, il convient de distinguer l’action 22, cette action correspondant aux effectifs mis à disposition des collectivités territoriales en application de la loi relative aux libertés et aux responsabilités locales (LRL) du 13 août 2004, de la loi « parcs » n° 2009-1291 du 26 octobre 2009, de l’article 8 de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace et de l’article 38 de la loi « 3DS » n° 2022-217 du 21 février 2022. En effet, chaque année, la LFI est construite sur des hypothèses qui font l’objet d’ajustements en gestion, notamment sur les droits d’option ou sur les postes devenant vacants en année n. L’écart entre ces prévisions et le réel constaté en gestion induit un écart corrigé dans la loi de finances suivante.
 
@@ -18981,7 +18489,6 @@ SORTIES
 Les départs à la retraite constatés s’élèvent à 966 ETP, les autres sorties représentent 2 105 ETP soit un total de 3 071 sorties.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -19036,7 +18543,6 @@ Les évolutions des parts relatives de chaque type de service dans le total des 
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 527 -->
 
 Le plafond d’emplois du programme 217 est réparti entre plusieurs actions miroirs, correspondant aux programmes de politiques publiques du pôle ministériel. Les ETPT consommés au niveau du programme 217 doivent donc être ventilés par action, correspondant aux emplois des programmes de politique publique.
 
@@ -19105,7 +18611,6 @@ Les autres services ou entités comprennent les effectifs :
 - de la Commission de régulation de l’énergie (CRE) ;
 
 <!-- p. 528 -->
-<!-- entete-page: 528 PLRG – RAP – Budget général / Budget annexe -->
 
 - des services de l’État en collectivités d’outre-mer (effectifs ministériels) ;
 
@@ -19152,7 +18657,6 @@ Les dépenses de prestations sociales du programme 217 se sont élevées en 2025
 Les dépenses liées à la nouvelle protection sociale du ministère, prévues dans le cadre de la LFI 2025 en tant que prestations sociales, ont finalement été imputées budgétairement en qualité de cotisations sociales, ce qui explique l’écart entre la LFI et l’exécution 2025.
 
 <!-- p. 529 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 529 -->
 
 <!-- tableau id=p529-t165 pages=529 -->
 - **Titre** : ÉLEMENTS SALARIAUX
@@ -19206,7 +18710,6 @@ La ligne « Autres dépenses de masse salariale » de la rubrique « Débasage d
 Le GVT positif s’est élevé à 21,38 M€, soit un taux de 2,01 %, tandis que le GVT négatif a généré une économie de 15,76 M€ soit 0,80 % de la masse salariale totale consommée. Au total, le glissement vieillesse technicité a présenté en 2025 un solde de 5,62 M€, soit 0,29 % de la masse salariale totale consommée. La ligne « Autres rebasages » de la rubrique « Rebasage de dépenses au profil atypique – hors GIPA » intègre uniquement les dépenses liées aux indemnités spécifiques de rupture conventionnelle (0,44 M€).
 
 <!-- p. 530 -->
-<!-- entete-page: 530 PLRG – RAP – Budget général / Budget annexe -->
 
 L’évolution des dépenses constatée sur la ligne « Prestations sociales et allocations diverses – catégorie 23 » s’explique principalement par la baisse des dépenses de protection sociale complémentaire (PSC), résultant du rattachement de la nouvelle PSC au titre des cotisations sociales.
 
@@ -19246,7 +18749,6 @@ Les données figurant dans le tableau ci-dessus concernent le périmètre de ges
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 531 -->
 
 Au titre de l’année 2025, les personnels relevant du programme 217 ont bénéficié de mesures catégorielles à hauteur de 1,83 M€ (hors CAS pensions).
 
@@ -19287,7 +18789,6 @@ Cette enveloppe se décline de la manière suivante :
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: 532 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -19323,7 +18824,6 @@ Cette enveloppe se décline de la manière suivante :
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 533 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 533 -->
 
 Le montant des restes à payer (engagements non couverts par des paiements) constatés à l’issue de la gestion 2024 était de 483,56 M€.
 
@@ -19332,7 +18832,6 @@ Le montant des engagements relevés dans Chorus pour la gestion 2025 est de 221,
 Ainsi, au 31 décembre 2025, le montant des engagements non couverts par des paiements s’élève à 457,41 M€. Ce montant total des restes à payer enregistrés fin 2024 est en baisse de 26,15 M€ par rapport à ceux enregistrés en fin d’année 2024. Cette diminution est principalement liée à l’évolution des dépenses immobilières de l’administration centrale. En 2026, un volume de CP de 87,78 M€ sera consacré au règlement de ces restes à payer. L’essentiel de ces paiements est constitué des échéances des contrats du bail emphytéotique de la Grande Arche et du crédit-bail de la tour Séquoia, qui s’exécutent sur plus de vingt annuités.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -19383,7 +18882,6 @@ Les crédits de titre 2 portés par l’action 07 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 535 -->
 
 <!-- tableau id=p535-t285 pages=535 -->
 - **Titre** : SOUS-ACTION 1 : FONCTION JURIDIQUE
@@ -19432,7 +18930,6 @@ Les dépenses juridiques du pôle ministériel dépendent de paramètres diffici
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 PLRG – RAP – Budget général / Budget annexe -->
 
 Après le traitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 2 s’élève à 15 129 343 € en AE et 15 619 107 € en CP. Les principaux écarts avec la prévision sont les suivants :
 
@@ -19473,7 +18970,6 @@ Après le traitement des retraits d’engagements antérieurs (REJB et recyclage
 Après le traitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 3 s’élève à 61 250 790 € en AE et 83 922 917 € en CP.
 
 <!-- p. 537 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 537 -->
 
 ##### Dépenses de fonctionnement :
 
@@ -19515,7 +19011,6 @@ Concernant les investissements immobiliers de l’administration centrale, 19,3 
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 PLRG – RAP – Budget général / Budget annexe -->
 
 Après le traitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 4 s’élève à 47 527 426 € en AE et 41 692 549 € en CP. S’agissant des écarts relatifs à la construction de l’environnement de travail numérique, l’enveloppe a été globalement respectée. Cela résulte d’un équilibre entre une réduction des dépenses sur l’achat d’ordinateurs et de matériel, une moindre consommation des forfaits mobiles internationaux et des reports d’opération, compensant les dépenses supplémentaires effectuées pour le projet de densification de l’Arche et pour l’augmentation de l’infogérance avec l’installation des nouveaux cabinets et les modifications de périmètre.
 
@@ -19553,7 +19048,6 @@ Enfin, la sous-consommation des crédits relatifs à l’exploitation et l’év
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 539 -->
 
 Après le traitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 5 s’élève à 31 400 620 € en AE et 29 933 509 € en CP. Les dépenses globales d’action sociale et prévention des risques professionnels sont plus élevées que prévu :
 
@@ -19587,7 +19081,6 @@ Concernant le remboursement du coût du personnel mis à disposition, le transfe
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 PLRG – RAP – Budget général / Budget annexe -->
 
 Après le traitement des retraits d’engagements antérieurs (REJB et recyclages), le total réel des dépenses de fonctionnement courant au titre de la sous-action 6 s’élève à 5 946 742 € en AE et 5 985 870 € en CP.
 
@@ -19616,7 +19109,6 @@ L’écart constaté s’explique par la prise en charge de la subvention à l�
 L’écart entre la prévision et l’exécution est détaillé dans le volet opérateurs.
 
 <!-- p. 541 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 541 -->
 
 <!-- tableau id=p541-t167 pages=541 -->
 - **Titre** : ACTION 08 – Personnels œuvrant pour les politiques de transport
@@ -19652,7 +19144,6 @@ Les crédits de titre 2 portés par l’action 08 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p542-t167 pages=542 -->
 - **Titre** : ACTION 09 – Personnels oeuvrant pour les politiques du programme "Sécurité et éducation routières"
@@ -19693,7 +19184,6 @@ Les crédits de titre 2 portés par l’action 08 permettent la rémunération d
 Les crédits de titre 2 portés par l’action 11 permettent la rémunération des agents œuvrant pour les politiques du programme « Affaires maritimes » affectés en métropole et en outre-mer, en direction interrégionale de la mer (DIRM), en direction départementale des territoires et de la mer (DDTM), en direction de la mer (DM) ou service des affaires maritimes (SAM) outre-mer, ainsi qu’en administration centrale, et dans deux services à compétence nationale, armement des phares et balises (APB) et école du service public de la mer (ESPMER), soit 2 954,73 ETPT.
 
 <!-- p. 543 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 543 -->
 
 <!-- tableau id=p543-t152 pages=543 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -19729,7 +19219,6 @@ Les crédits de titre 2 portés par l’action 11 permettent la rémunération d
 Les crédits de titre 2 portés par l’action 13 permettent la rémunération des agents œuvrant pour la politique de l’eau et de la biodiversité en poste en administration centrale, services régionaux (DREAL, DRI, DEAL) et départementaux (DDI notamment), soit 3 419,52 ETPT.
 
 <!-- p. 544 -->
-<!-- entete-page: 544 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p544-t157 pages=544 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -19765,7 +19254,6 @@ Les crédits de titre 2 portés par l’action 13 permettent la rémunération d
 Les crédits de titre 2 portés par l’action 15 permettent la rémunération des agents œuvrant pour les politiques d’aide à l’accès au logement, à l’urbanisme, territoires, et amélioration de l’habitat, en poste en administration centrale, services régionaux (DREAL, DRI, DEAL) et départementaux (DDI notamment), soit 8 407,73 ETPT.
 
 <!-- p. 545 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 545 -->
 
 <!-- tableau id=p545-t157 pages=545 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -19801,7 +19289,6 @@ Les crédits de titre 2 portés par l’action 15 permettent la rémunération d
 Les crédits de titre 2 portés par l’action 16 permettent la rémunération des agents œuvrant pour les politiques de la prévention des risques en poste en administration centrale, services régionaux (DREAL, DRI, DEAL) et départementaux (DDI notamment), soit 3 314,93 ETPT.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p546-t157 pages=546 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -19845,7 +19332,6 @@ Les crédits de titre 2 portés par l’action 16 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 547 -->
 
 <!-- tableau id=p547-t183 pages=547 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -19879,7 +19365,6 @@ Les crédits de titre 2 portés par l’action 16 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p548-t152 pages=548 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -19915,7 +19400,6 @@ Les crédits de titre 2 portés par l’action 23 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 549 -->
 
 <!-- tableau id=p549-t157 pages=549 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -19953,7 +19437,6 @@ Les crédits de titre 2 portés par l’action 25 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p550-t157 pages=550 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -20003,7 +19486,6 @@ Après le retraitement des retraits d’engagements antérieurs (REJB et recycla
 Les crédits de titre 2 portés par l’action 26 permettent la rémunération de 12,92 ETPT.
 
 <!-- p. 551 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 551 -->
 
 <!-- tableau id=p551-t157 pages=551 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -20051,7 +19533,6 @@ L’écart est principalement dû au nombre plus important de séances du collè
 Ce poste est principalement dédié depuis quelques exercices au financement de la modernisation et la mise à jour de l’outil métier juridique Téléprocédure. Le projet ayant été lancé en 2024, la consommation d’AE a été moindre que prévue en 2025. Les crédits de paiements ont quant à eux été conformes aux prévisions. Ce projet informatique devrait aboutir en milieu de 2026.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Frais de justice - Contentieux
 
@@ -20089,7 +19570,6 @@ Les crédits de titre 2 portés par l’action 27 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 553 -->
 
 <!-- tableau id=p553-t157 pages=553 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -20129,7 +19609,6 @@ S’agissant des dépenses spécifiques, l’écart constaté en AE est lié à 
 Enfin, l’écart constaté au niveau des dépenses informatiques s’explique par l’avancement plus lent que prévu des projets informatiques, certains marchés n’ayant été passés qu’en fin d’année.
 
 <!-- p. 554 -->
-<!-- entete-page: 554 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p554-t181 pages=554 -->
 - **Titre** : ACTION 28 – Personnels œuvrant dans le domaine de la stratégie et de la connaissance des politiques de transition écologique
@@ -20165,7 +19644,6 @@ Les crédits de titre 2 portés par l’action 28 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 555 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -20216,7 +19694,6 @@ Les crédits de titre 2 portés par l’action 28 permettent la rémunération d
 <!-- /tableau -->
 
 <!-- p. 556 -->
-<!-- entete-page: 556 PLRG – RAP – Budget général / Budget annexe -->
 
 En projet de loi de finances pour 2025, les subventions pour charges de service public de l’ENPC et de l’ENTPE s’élevaient respectivement à 30,07 M€ et à 24,36 M€. Ces montants ont été ramenés respectivement à 29,56 M€ et 23,93 M€ après mise en réserve initiale. Compte tenu des mouvements intervenus en gestion, le montant des crédits finalement alloués aux deux opérateurs (sur la catégorie 32 et relevant de l’action 7) s’est élevé en 2025 à 30,30 M€ pour l’ENPC et 24,28 M€ pour l’ENTPE. Les écoles ont par ailleurs reçu respectivement 0,05 M€ et 0,03 M€ en transferts pour le financement de la réforme des bourses sur critères sociaux.
 
@@ -20253,7 +19730,6 @@ Concernant les principales dotations versées aux autres opérateurs :
 Pour l’ENTPE, le plafond d’emplois a été fixé à 183 ETPT, soit -2 ETPT par rapport à 2024. Les deux écoles ont consommé l’intégralité de leur plafond d’emplois.
 
 <!-- p. 557 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 557 -->
 
 <!-- tableau id=p557-t136 pages=557 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -20284,7 +19760,6 @@ Les deux écoles ont exécuté leur schéma d’emplois.
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -20315,7 +19790,6 @@ Conseil d’administration : 24 membres dont :
 Parmi les objectifs stratégiques, le COP 2022-2026 mentionnait celui de conclure une convention d’alliance renforcée avec l’Institut Polytechnique de Paris (IP Paris) permettant l’intégration de l’ENPC comme établissement composante, afin de développer son expertise sur les enjeux de la transition écologique avec les autres écoles d’IP Paris, tout en préservant et développant le partenariat fort existant avec l’UGE sur les enjeux de la transition écologique liés à la ville et à l’aménagement durables.
 
 <!-- p. 559 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 559 -->
 
 Le décret n° 2024-818 du 15 juillet 2024 a modifié le décret n° 2019-549 du 31 mai 2019 portant création de l’établissement public expérimental Institut polytechnique de Paris et approbation de ses statuts et intègre l’ENPC comme 6e école membre de l’IP Paris.
 
@@ -20367,7 +19841,6 @@ Le décret n° 2024-818 du 15 juillet 2024 a modifié le décret n° 2019-549 du
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 PLRG – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Le montant en LFI 2025 de la SCSP de l’ENPC en provenance du programme 217 s’élevait à 30,07 M€, soit après mise en réserve, une dotation initiale de 29,56 M€.
 
@@ -20392,7 +19865,6 @@ L’ENPC a aussi reçu plusieurs subventions de divers programmes, notamment :
 - du programme 348 pour des appels à projets dans le domaine de la transition écologique.
 
 <!-- p. 561 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 561 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -20440,7 +19912,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Une sous-exécution des dépenses d’investissement du fait du décalage temporel de certaines opérations génère un abondement du fonds de roulement, de 1,6 M€.
 
 <!-- p. 562 -->
-<!-- entete-page: 562 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p562-t164 pages=562 -->
 - **Titre** : TRESORERIE
@@ -20460,7 +19931,6 @@ Les dépenses de fonctionnement sont en baisse du fait d’un important travail 
 Les recettes proviennent principalement de la SCSP (55 %) et des ressources propres générées par l’activité de formation et de recherche. La différence entre la prévision de trésorerie au budget initial et la réalisation au compte financier provient de décalages d’engagement d’opérations de travaux et de subventions obtenues en cours d’année.
 
 <!-- p. 563 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 563 -->
 
 <!-- tableau id=p563-t154 pages=563 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -20507,7 +19977,6 @@ Les recettes proviennent principalement de la SCSP (55 %) et des ressources prop
 <!-- /tableau -->
 
 <!-- p. 564 -->
-<!-- entete-page: 564 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p564-t141 pages=564 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -20567,7 +20036,6 @@ Les recettes proviennent principalement de la SCSP (55 %) et des ressources prop
 <!-- /tableau -->
 
 <!-- p. 565 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 565 -->
 
 CP de fonctionnement (94,44 % d’exécution) et de CP d’investissement (59,79 % d’exécution). L’enveloppe de personnel a été consommée à 97,86 %.
 
@@ -20610,7 +20078,6 @@ Les 30 autres emplois en fonction dans l’opérateur correspondent aux ingénie
 L’ENTPE, établissement d’enseignement supérieur et de recherche, forme des ingénieurs et cadres en formation initiale et continue, appelés à porter et déployer la transition écologique et solidaire dans les territoires, en s’appuyant sur les connaissances et innovations produites au sein de ses laboratoires de recherche. Elle intervient sur l’ensemble des champs professionnels de l’aménagement, de l’organisation et de la gestion des territoires urbanisés :
 
 <!-- p. 566 -->
-<!-- entete-page: 566 PLRG – RAP – Budget général / Budget annexe -->
 
 - bâtiments et infrastructures ;
 
@@ -20652,7 +20119,6 @@ Présidente du Conseil d’administration : Élisabeth Crépon Conseil d’admin
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 567 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2025. Leur réalisation 2024 est sans objet. Le montant en LFI 2025 de la SCSP de l’ENTPE en provenance du programme 217 s’élevait à 24,36 M€, soit après mise en réserve, une dotation initiale de 23,93 M€.
 
@@ -20697,7 +20163,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 568 -->
-<!-- entete-page: 568 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p568-t141 pages=568 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -20736,7 +20201,6 @@ D’autre part, l’écart de consommation d’investissements sur opération ho
 L’écart de +1 919 k€ entre le compte financier 2024 et 2025 est essentiellement lié à l’impact du solde budgétaire de 2 428 k€
 
 <!-- p. 569 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 569 -->
 
 <!-- tableau id=p569-t154 pages=569 -->
 - **Titre** : AUTORISATIONS BUDGETAIRES
@@ -20783,7 +20247,6 @@ L’écart de +1 919 k€ entre le compte financier 2024 et 2025 est essentielle
 <!-- /tableau -->
 
 <!-- p. 570 -->
-<!-- entete-page: 570 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p570-t141 pages=570 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -20843,7 +20306,6 @@ L’écart de +1 919 k€ entre le compte financier 2024 et 2025 est essentielle
 <!-- /tableau -->
 
 <!-- p. 571 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 571 -->
 
 La SCSP de 24,27 M€ est exécutée globalement en AE à hauteur de 95,64 % et 96,98 % si l’on fait abstraction de l’avance de 372 k€ de fin d’année pour l’installation de panneaux solaires, les dépenses de personnel sur SCSP sont exécutées à 98,53 %, les dépenses de fonctionnement à 95,64 % et celles d’investissement hors avance à 84,80 %.
 
@@ -20882,7 +20344,6 @@ Pour les 36 ETPT rémunérés par d’autres programmes de l’État et collecti
 # PROGRAMME 380 : Fonds d'accélération de la transition écologique dans les territoires
 
 <!-- p. 574 -->
-<!-- entete-page: 574 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -20903,7 +20364,6 @@ Le fonctionnement déconcentré du programme a permis, cette année encore, de r
 Ainsi, plus de 3 800 demandeurs distincts, dont 3 000 sont des communes, ont bénéficié des crédits du Fonds vert. La moitié des projets lauréats est située en zone rurale. Les communes de moins de 3 500 habitants représentent près de la moitié (45 %) des lauréats 2025. Pour autant, les crédits ont été répartis de façon homogène sur le territoire entre les zones urbaines et rurales. Les quartiers prioritaires de la politique de la ville (QPV) ont également constitué une priorité du déploiement 2025. Plus de 407 projets lauréats sont situés dans un QPV pour un montant total de subvention de 120 M€, soit près de 13 % du total des crédits (16 % des crédits des mesures permettant une identification de la localisation en QPV). Conformément aux engagements pris, le Fonds vert a contribué en 2025 au financement des actions inscrites dans les plans climat-air-énergie territoriaux (PCAET) élaborés par des acteurs locaux : au titre de cette action spécifique 697 dossiers ont été financés pour un total de 139,2 M€. La subvention moyenne par dossier est de 212 000 €, avec 3 projets soutenus par dossier en moyenne. En outre, 1 081 autres projets inscrits dans des PCAET ont été financés au titre des diverses mesures du Fonds vert. La mobilisation de la quasi-totalité de la ressource budgétaire disponible en 2025 permet la réalisation de projets à forts impacts écologiques. Les impacts attendus des projets lauréats 2025 concernent de multiples volets de la transition écologique tels que l’atténuation du changement climatique, la sobriété de l’usage des sols et des ressources, la protection et le développement de la biodiversité ou la transformation des modes et environnements de vie.
 
 <!-- p. 575 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 575 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -20922,7 +20382,6 @@ Ainsi, plus de 3 800 demandeurs distincts, dont 3 000 sont des communes, ont bé
 ##### INDICATEUR 3.2 : Surface de friches recyclées par million d'euros dépensé
 
 <!-- p. 576 -->
-<!-- entete-page: 576 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -20951,7 +20410,6 @@ Méthodologie : Les données ont été transmises par les préfectures, à parti
 Le montant total de crédits engagés au 31 décembre 2025 s’élève à 895,9 millions d’euros, soit la quasi-totalité de la ressource disponible en AE du programme (99,9 %). Le coût total des projets réalisés s’élève à plus de 9,9 milliards d’euros, établissant un taux de subvention de 9,5 % en 2025, avec un ratio de 1 pour 11, sur la base de l’assiette initiale des plans de financement des projets présentés. Le calcul de cet effet de levier 1 pour 11 comprend uniquement les financements Fonds vert et ne présage pas d’autres financements de l’État. Le taux cible de 1 pour 4 défini dans le projet annuel de performances (PAP) est donc atteint. L’atteinte d’un taux d’effet de levier de 1 pour 11 constitue une performance positive du programme, car les crédits du Fonds vert permettent de financer des projets avec une meilleure efficacité budgétaire, sous réserve d’autres financements de l’État. L’atteinte de ce taux d’effet de levier a été encadrée par la circulaire du 28 février 2025, encourageant les services instructeurs à mobiliser les financements européens. L’effet de levier, présenté globalement, masque de grandes disparités entre les différentes mesures avec un effet de levier maximisé pour les opérations de recyclage foncier. Pour les autres mesures, le taux de subvention est ajusté à la mesure des besoins pour déclencher la réalisation du projet ou l’accélérer suivant les exigences de la transition écologique. De même, les porteurs de projet sont soutenus en tenant compte de leur capacité contributive. Au-delà de l’incitation à la recherche de financement extérieur, l’amélioration de l’effet de levier des financements du Fonds vert peut s’expliquer par la baisse de la dotation du programme, au regard des montants totaux des projets. Dans un contexte de recherche d’économies au niveau national, cette évolution semble cohérente avec l’objectif d’optimiser la mobilisation des ressources budgétaires de l’État.
 
 <!-- p. 577 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 577 -->
 
 #### OBJECTIF 2 – Rénovation énergétique
 
@@ -20982,7 +20440,6 @@ Fin janvier 2026, avant consolidation de la liste des projets subventionnés par
 Il en ressort que la baisse des consommations d’énergie attendue sur l’ensemble des projets subventionnés est de l’ordre de 59 %, soit au-delà de la cible fixée. La progression de cet indicateur de gain énergétique tend à montrer que les soutiens du Fonds vert s’orientent vers les projets les plus ambitieux en termes d’économies d’énergie. La sélectivité a augmenté en 2025 du fait de la baisse des crédits. Ces résultats provisoires doivent toutefois être interprétés avec précaution car les données n’ont pas été redressées. Les informations déclarées par les porteurs de projets dans leurs demandes peuvent en effet contenir des incohérences. A cet effet, des travaux d’amélioration de l’outil Démarche numérique sont en cours de déploiement pour faciliter les corrections sans nécessiter d’intervention du demandeur et permettre ainsi de fiabiliser les données servant au calcul de l’indicateur.
 
 <!-- p. 578 -->
-<!-- entete-page: 578 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Qualité du cadre de vie
 
@@ -21018,7 +20475,6 @@ La diminution de l’enveloppe budgétaire affectée à la mesure (-42 % par rap
 Plus largement, en contribuant à la lutte contre l’étalement urbain, cette mesure limite la consommation de gaz à effet de serre et participe à la création et la préservation de « zone naturelle de stockage de carbone » (gain moyen estimé à 300 tCO2/ha d’espace naturel préservé ou créé). Par ailleurs, cette mesure, qui favorise la réutilisation de fonciers déjà urbanisés, permet dans le même temps d’optimiser les réseaux existants (infrastructures de transports, assainissement, systèmes d’adduction d’eau, chauffage urbain le cas échéant) et de limiter les déplacements de personnes, ce qui a un impact direct sur les émissions de gaz à effet de serre et la pollution de l’air, ainsi que la sobriété énergétique et participe à la décarbonation de l’aménagement du territoire.
 
 <!-- p. 579 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 579 -->
 
 Enfin, les opérations qui seront réalisées sur ces friches recyclées contribuent à répondre aux besoins de logements (près de 22 000 logements, dont plus de 8 000 logements sociaux programmés) ou de recréation de sites d’accueil pour les activités (1,04 million de m²). Cette mesure est donc également un des éléments participant à l’effort de la relance de la construction de logement en apportant les financements complémentaires permettant de faciliter le lancement effectif des opérations.
 
@@ -21049,7 +20505,6 @@ La moyenne des hectares recyclés par opération est en 2025 de 1,32 ha et tend 
 Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levier économique de la mesure « recyclage foncier », car si 1 million d’euros permet de recycler en moyenne 3,5 ha de friches, ce même million d’euros déclenche 10 millions d’euros hors taxes (HT) de dépenses d’investissement directement liées aux projets lauréats. En plus de ces dépenses directes permettant de réaliser l’opération de requalification (du foncier et/ou du bâti), 45 millions d’euros HT de dépenses d’investissement indirectes supplémentaires viennent s’ajouter quand les projets financés sont des opérations d’aménagement ou de remise en état des sols. Ces financements indirects portent sur les travaux consécutifs au recyclage du foncier ou du bâti (construction neuve, réseaux, infrastructure, équipements neufs…).
 
 <!-- p. 580 -->
-<!-- entete-page: 580 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -21092,7 +20547,6 @@ Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levi
 <!-- /tableau -->
 
 <!-- p. 581 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 581 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -21149,7 +20603,6 @@ Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levi
 <!-- /tableau -->
 
 <!-- p. 582 -->
-<!-- entete-page: 582 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -21181,7 +20634,6 @@ Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levi
 <!-- /tableau -->
 
 <!-- p. 583 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 583 -->
 
 ## Justification au premier euro
 
@@ -21218,7 +20670,6 @@ Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levi
 <!-- /tableau -->
 
 <!-- p. 584 -->
-<!-- entete-page: 584 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p584-t151 pages=584 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -21232,7 +20683,6 @@ Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levi
 <!-- /tableau -->
 
 <!-- p. 585 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 585 -->
 
 ### Dépenses pluriannuelles
 
@@ -21268,7 +20718,6 @@ Pour rappel, les analyses faites sur les dossiers de 2023 montrent un effet levi
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 586 -->
-<!-- entete-page: 586 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -21312,7 +20761,6 @@ La consommation réelle de cette action en AE est de 260 502 037 € en AE avec 
 Rénovation énergétique des bâtiments publics des collectivités : 208 082 462 € en AE et 317 106 225 € en CP Cette mesure du Fonds vert encourage les collectivités à développer la rénovation énergétique de leurs bâtiments, avec un gain significatif en termes de réduction des consommations d’énergie et d’émission de gaz à effet de serre.
 
 <!-- p. 587 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 587 -->
 
 Avec une surface d’environ 1 milliard de m², dont plus du tiers pour les bâtiments publics relevant de l’État et des collectivités territoriales, le parc de bâtiments tertiaires est responsable d’environ 16 % de la consommation finale d’énergie, et de 6 % des émissions de gaz à effet de serre en France, soit 38 % des émissions directes du parc des bâtiments. La loi du 23 novembre 2018 portant évolution du logement, de l’aménagement et du numérique dite loi ELAN impose, d’ici 2030, une diminution de 40 % des consommations d’énergie à l’ensemble des bâtiments tertiaires dont la surface dépasse 1 000 m². Cette diminution doit atteindre 50 % d’ici 2040 et 60 % d’ici 2050.
 
@@ -21337,7 +20785,6 @@ Les bio-déchets représentent encore un tiers des ordures ménagères résiduel
 La généralisation du tri à la source des biodéchets constitue un levier majeur pour atteindre les objectifs européens de réduction de la mise en décharge et de valorisation matière des déchets municipaux, tout en renforçant notre souveraineté énergétique et agricole. Les biodéchets correctement triés à la source sont valorisables par méthanisation (production d’énergie et de fertilisants) ou en compostage (production d’amendements), ce qui réduit les émissions de gaz à effet de serre du secteur des déchets résiduels. Les amendements organiques produits permettent également d’améliorer la qualité du sol (lutte contre l’érosion et les sécheresses) et de contribuer au captage du carbone.
 
 <!-- p. 588 -->
-<!-- entete-page: 588 PLRG – RAP – Budget général / Budget annexe -->
 
 Depuis le 1er janvier 2024, il est fait obligation aux collectivités locales et à leurs groupements de proposer une solution de tri à la source des biodéchets. Dans ce contexte, les projets soutenus dans le cadre du Fonds vert ont porté d’une part sur les dossiers non instruits et déposés en 2024 et d’autre part sur les dossiers déposés par les porteurs de projet éligibles en 2025, c’est-à-dire ceux à besoin de financement spécifique au regard de leur situation financière.
 
@@ -21360,7 +20807,6 @@ Les opérations favorisant la mixité sociale ou les opérations exemplaires en 
 Au total, les préfets de département ont attribué plus de 45 millions d’euros d’aide selon un bilan provisoire (février 2026), plus de 1 110 opérations de logements (dont 51 exemplaires en matière de performances énergétiques ou environnementales) ont été retenues par les préfets représentant plus de 17 000 logements dont 8 200 logements sociaux (soit 48 %).
 
 <!-- p. 589 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 589 -->
 
 <!-- tableau id=p589-t167 pages=589 -->
 - **Titre** : ACTION 02 – Adaptation des territoires au changement climatique
@@ -21403,7 +20849,6 @@ Appui financier aux collectivités dans la prévention des inondations  : 21 898
 Le Fonds vert a permis en 2025 de compléter les financements par la taxe GEMAPI et d’intervenir prioritairement en soutien des actions de prévention des inondations des collectivités lorsque celles-ci ne sont pas éligibles aux subventions du fonds de prévention des risques naturels majeurs (dit également « fonds Barnier »). C’est notamment le cas lorsqu’une commune bénéficiaire de l’action n’est pas concernée par un plan de prévention des risques naturels ni par un programme d’actions de prévention des inondations (PAPI), ni par une « stratégie territoriale de prévention des risques en montagne » (STePRIM).
 
 <!-- p. 590 -->
-<!-- entete-page: 590 PLRG – RAP – Budget général / Budget annexe -->
 
 Les actions soutenues par le Fonds vert permettent d’améliorer la connaissance du risque. Elles peuvent également contribuer à la réduction de la vulnérabilité des bâtiments publics des collectivités. Le Fonds vert permet également d’accompagner les EPCI à fiscalité propre ou leurs groupements à qui, dans le cadre de l’exercice de la compétence GEMAPI, ont été confiées la gestion de digues (ce qui inclut la définition des systèmes d’endiguement), notamment pour que ces actions de prévention soient en cohérence avec la TRACC (trajectoire de réchauffement de référence pour l’adaptation au changement climatique). Le Fonds vert soutient également toutes les solutions fondées sur la nature comme le re-méandrement des cours d’eau ou la création de zones d’expansion de crues ainsi que celles tendant à redonner sa place à l’eau.
 
@@ -21426,7 +20871,6 @@ Les actions les plus plébiscitées au titre de cette mesure visent la protectio
 Il est également à noter que les services d’incendie et de secours représentent un peu plus de 13 % des porteurs de projet financés, ce qui est en légère augmentation par rapport à 2024.
 
 <!-- p. 591 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 591 -->
 
 Appui aux collectivités de montagne soumises à des risques émergents : 6 898 311 € en AE et 5 024 403 € en CP Le Fonds vert apporte un soutien financier pour permettre aux collectivités de montagne d’assurer les actions de prévention face aux risques naturels dans le contexte du réchauffement climatique qui est plus rapide en montagne, en particulier les risques d’origines glaciaire et périglaciaire (crues/laves torrentielles, avalanches, chutes de blocs…). Au 31 décembre 2025, le nombre total de dossiers de demande de subvention instruits durant l’année pour cette mesure s’élève à 82, pour une somme d’aide demandée établie à 14 millions d’euros. Le nombre de dossiers acceptés s’élève à 66, pour un montant total de subventions attribuées s’élevant à 7 millions d’euros.
 
@@ -21447,7 +20891,6 @@ Le nombre de demandes de subventions déposées sur l’île de La Réunion et s
 Face au recul du trait de côte, qui touche déjà plus de 20 % du littoral en France hexagonale, les collectivités territoriales sont dotées de nouveaux pouvoirs pour organiser la recomposition de leur territoire dans le cadre de leurs compétences en matière d’urbanisme et d’aménagement en application de la loi dite « climat et résilience »
 
 <!-- p. 592 -->
-<!-- entete-page: 592 PLRG – RAP – Budget général / Budget annexe -->
 
 d’août 2021. Quatre priorités définissent l’action des collectivités : connaître l’évolution du recul du trait de côte ; décliner les outils juridiques nécessaires pour gérer les biens existants particulièrement vulnérables ; encadrer le régime des nouvelles constructions ; permettre la recomposition spatiale.
 
@@ -21470,7 +20913,6 @@ De plus, c’est la principale mesure financière identifiée dans la déclinais
 En 2025, les 816 dossiers acceptés ont représenté 667 ha (1700 ha en 3 ans de Fonds vert) de surface renaturée et environ 3 millions d’habitants résident à proximité des espaces renaturés, pour 82 M€ de subvention (372 M€ en 3 ans). Ces dossiers de demande de subvention sont répartis sur tout le territoire national avec des projets financés dans 93 des 96 départements hexagonaux et dans tous les départements et régions d’outre-mer (DROM). Plus de 2000 dossiers ont été déposés en 2025 pour une somme d’aide demandée établie à 525 M€, montrant le dynamisme de la demande sur cette mesure.
 
 <!-- p. 593 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 593 -->
 
 Chaque année, les demandes des territoires représentent autour de 6 fois l’enveloppe allouée à la mesure. Face à cette demande, les services instructeurs cherchent à répartir l’aide au mieux : avec un taux d’aide du Fonds vert d’environ 10 % du montant total des projets (pour 30 % d’autofinancement des collectivités), les capacités d’investissement des collectivités sont mobilisées au maximum. Aussi, tous les ans, la fongibilité du Fonds vert est bénéfique à la mesure renaturation, priorisée lors de l’instruction qui favorise la qualité des dossiers. Appui à l’ingénierie de la transition écologique : 14 368 127 € en AE et 10 591 781 € en CP
 
@@ -21499,7 +20941,6 @@ Ces dépenses sont destinées à la gestion des applications numériques mobilis
 - La participation aux systèmes d’information dédiés à certaines mesures. En 2025, les consommations sur cette ligne se sont établies à 1 513 515 euros en AE et à 1 324 789 euros en CP.
 
 <!-- p. 594 -->
-<!-- entete-page: 594 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Communication : 211 016 € en AE et 256 413 € en CP
 
@@ -21542,7 +20983,6 @@ Des actions de communication ont appuyé le déploiement du Fonds vert à hauteu
 <!-- /tableau -->
 
 <!-- p. 595 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 595 -->
 
 La consommation réelle de cette action est de 486 486 651 € en AE en raison de 3,7 M€ de REJB. Accompagnement du déploiement de zones à faibles émissions (ZFE) : 15 382 630 € en AE et 39 996 341 € en CP
 
@@ -21561,7 +21001,6 @@ L’analyse des dossiers déposés montre que la majorité des dossiers accepté
 Quelques autres projets soutenus concernent des services de location de vélo, des dispositifs de conseils, d’information et d’incitation au changement de mobilité, ainsi que quelques projets d’électrification de quais portuaires. L’ensemble des projets soutenus contribue bien à l’objectif de réduction des émissions et concentrations de polluants atmosphériques pour améliorer la qualité de l’air dans les agglomérations éligibles.
 
 <!-- p. 596 -->
-<!-- entete-page: 596 PLRG – RAP – Budget général / Budget annexe -->
 
 D’autres mesures du fonds vert relatives aux mobilités, décrites plus bas, peuvent présenter des modalités similaires à la mesure ZFE, mais elles s’adressent à des territoires différents et ont des objectifs différents. La mesure ZFE est centrée sur une liste limitée d’agglomérations dépassant les seuils de pollution et avec un risque de contentieux européen ; la mesure « développement des mobilités durables en zones rurale » a pour finalité de développer les transports écologiques en territoires ruraux et intermédiaires, et la mesure « développement du covoiturage » s’adresse à l’ensemble des territoires. Soutien à la transition et à la planification écologiques des activités et des espaces maritimes et littoraux : 11 501 827 € en AE et 1 420 866 € en CP
 
@@ -21584,7 +21023,6 @@ Le Fonds vert soutient le recyclage des friches en vue de poursuivre, par l’ac
 Toutefois, la réutilisation de friches s’accompagne le plus souvent d’un surcoût. Les opérations de recyclage de friches ou de foncier déjà artificialisés impliquent le plus souvent des coûts supplémentaires de démolition, de dépollution ou de restructuration entraînant également des délais plus longs et des risques plus importants. Ces coûts ne peuvent généralement pas être compensés par les recettes de cession, en particulier en secteur détendu. Le Fonds vert s’adresse ainsi aux projets d’aménagement de friches dont les bilans économiques sont déficitaires après prise en compte de toutes les autres subventions publiques et mobilisation des autres leviers d’équilibre : c’est un fonds « de dernier recours ». Afin d’être éligibles, les projets doivent être suffisamment matures, avec l’identification du maître d’ouvrage, des conditions de maîtrise du foncier, la programmation urbaine de l’aménagement ou le projet de revitalisation économique, ainsi que le bilan économique de l’opération.
 
 <!-- p. 597 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 597 -->
 
 Les crédits de la mesure peuvent financer des études pré-opérationnelles, des acquisitions foncières, des travaux de démolition, de dépollution, d’aménagement ou des opérations de renaturation totale ou partielle des friches. Cette mesure recyclage des friches est cumulable avec d’autres mesures du Fonds vert (comme la rénovation énergétique des bâtiments publics). Compte tenu de projets ciblés (action ou opération d’aménagement), il est ouvert aux collectivités territoriales, aux opérateurs et aménageurs publics, ainsi qu’aux acteurs privés qui viennent en appui sur ces projets particuliers. Les projets concernant des friches polluées sont instruits avec l’appui de l’ADEME.
 
@@ -21603,7 +21041,6 @@ L’année 2025 démontre que le recyclage des friches reste un sujet techniquem
 L’accompagnement à la Stratégie nationale biodiversité 2030 (SNB), qui traduit les engagements de la France dans le cadre de la Convention sur la diversité biologique et de la loi biodiversité de 2016, vise à réduire les pressions sur la biodiversité, à protéger et restaurer les écosystèmes, et à engager des transformations durables pour enrayer son déclin. La mesure du fonds vert mise en place en 2023 pour soutenir cette stratégie n’est désormais plus portée par le programme 380 (mais par le programme 113 « Paysages, eau et biodiversité »). En conséquence, seuls subsistent des décaissements en CP. Les consommations d’AE correspondent à des erreurs d’imputation.
 
 <!-- p. 598 -->
-<!-- entete-page: 598 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Développement du covoiturage : 5 890 901 € en AE et 8 437 047 € en CP
 
@@ -21626,7 +21063,6 @@ Cette mesure du Fonds vert est inscrite dans le plan France ruralités et vise �
 - Soutenir les territoires ruraux pour qu’ils se dotent ou consolident la mise en place d’un bouquet de services de mobilité adapté aux besoins de leur territoire et en faveur d’une mobilité alternative à l’utilisation de la voiture individuelle. En 2025, le nombre total de dossiers de demandes de subvention déposés pour cette mesure est en hausse par rapport à l’année précédente et s’élève à 367. Le nombre de dossiers acceptés est pour sa part en baisse puisqu’il s’élève à 194, pour un montant total de subventions attribuées de 12,5 millions d’euros. En 2025, le Fonds vert a permis d’accompagner les territoires ruraux dans l’élaboration de 36 stratégies mobilité et plans de mobilité simplifiés. La mesure a également soutenu le déploiement de 158 services de mobilité (aménagements cyclables, services de mobilité solidaire, transport à la demande, prêt / location de vélo à assistance électrique, etc.). 2 millions de personnes potentielles sont concernées par les projets soutenus. Parmi les demandeurs, on dénombre 139 communautés de communes, 113 communes, 28 communautés d’agglomération, 7 associations, 5 départements, 4 pôles d’équilibre territorial et rural (PETR), 3 syndicats mixtes, etc.
 
 <!-- p. 599 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 599 -->
 
 ##### Aménagements cyclables : 33 487 174 € en AE et 1 340 271 € en CP
 
@@ -21647,7 +21083,6 @@ Afin d’accompagner ces dynamiques territoriales, une offre de services est pro
 Concrètement, la mesure permet de soutenir des projets d’investissements industriels structurants et aux impacts positifs importants, notamment écologiques et territoriaux, qui contribuent à l’émergence, au renforcement et à la réindustrialisation de chaînes de valeur stratégiques pour la transition écologique en Territoires d’industrie (bioéconomie, économie circulaire, nouvelles mobilités, agroalimentaire durable, etc.). La mesure est déployée par les Préfets de Région, en lien avec l’ADEME qui assure l’instruction des projets (qualité environnementale, technique et financière).
 
 <!-- p. 600 -->
-<!-- entete-page: 600 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, le nombre de dossiers acceptés s’élève à 137, pour un montant total de subventions attribuées de 34 millions d’euros (soit 300 dossiers acceptés et 96 millions d’euros de subvention attribuées depuis 2024). Le nombre total de dossiers déposés pour cette mesure s’élève à 245 en 2025 (soit 584 dossiers déposés depuis 2024), pour une somme de l’aide demandée établie à 494 millions d’euros.
 
@@ -21672,7 +21107,6 @@ Afin de vérifier la performance environnementale des programmes bénéficiant d
 [^2]: [2] Les recommandations du Cerema sont consultables en ligne : https ://www.cerema.fr/fr/centre-ressources/boutique/rendre-sa-voirie-cyclable
 
 <!-- p. 601 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 601 -->
 
 Soutien aux projets des plans climats air énergie territoriaux (PCAET) : 139 223 732 € en AE et 65 618 826 € en CP Le financement des actions inscrites dans les Plans Climats Air Énergie Territoriaux (PCAET) adoptés par les EPCI a été porté par le Fonds vert en 2025. Cette ligne budgétaire du Fonds vert visait :
 
@@ -21689,7 +21123,6 @@ Soutien aux projets des plans climats air énergie territoriaux (PCAET) : 139 22
 Le plan eau à Mayotte s’inscrit dans un contexte de forte tension sur la ressource hydrique, marqué par des épisodes récurrents de sécheresse et des fragilités structurelles des infrastructures. Il vise à sécuriser durablement l’accès à l’eau potable pour la population, en combinant des actions d’urgence et des investissements de moyen terme. Les interventions portent notamment sur le renforcement des capacités de production et de stockage, la réduction des pertes sur les réseaux, ainsi que l’amélioration de la gestion de la ressource. Ce plan contribue également à l’adaptation du territoire au changement climatique et à la préservation des milieux aquatiques.
 
 <!-- p. 602 -->
-<!-- entete-page: 602 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -21742,7 +21175,6 @@ Le plan eau à Mayotte s’inscrit dans un contexte de forte tension sur la ress
 # PROGRAMME 235 : Sûreté nucléaire et radioprotection
 
 <!-- p. 604 -->
-<!-- entete-page: 604 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -21769,7 +21201,6 @@ L’ASNR a ainsi mené l’instruction des dossiers relatifs aux nouveaux réact
 ##### INDICATEUR 2.1 : Production scientifique de l’Autorité de sûreté nucléaire et de radioprotection (ASNR)
 
 <!-- p. 605 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 605 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -21807,7 +21238,6 @@ L’indicateur de suivi de la maîtrise des délais de délivrance des décision
 <!-- /tableau -->
 
 <!-- p. 606 -->
-<!-- entete-page: 606 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -21818,7 +21248,6 @@ La réalisation au titre de l’année 2024 s’inscrit dans les objectifs fixé
 Sous indicateur 2.1.2 : Au-delà de l’objectif affiché visant à un maintien du niveau d’engagement en matière de recherche à l’échelle européenne et notamment au sein du volet Euratom associé au programme cadre pour la recherche et l’innovation « Horizon Europe », la variation d’une année sur l’autre des recettes européennes peut découler du rythme des appels à projets (classiquement tous les deux ans pour Euratom) et du rythme de déroulement des projets en cours. Par ailleurs et pour l’année 2025, il convient également de noter en lien avec la mise en œuvre de l’ASNR et des transferts administratifs et budgétaires associés, un décalage du traitement des recettes provenant des financements européens avec de l’ordre de 50 % de ces recettes comptabilisées dans les produits à recevoir et qui n’ont pu être prises en compte au titre de l’exercice 2025.
 
 <!-- p. 607 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 607 -->
 
 ## Présentation des crédits
 
@@ -21857,7 +21286,6 @@ Sous indicateur 2.1.2 : Au-delà de l’objectif affiché visant à un maintien 
 <!-- /tableau -->
 
 <!-- p. 608 -->
-<!-- entete-page: 608 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -21914,7 +21342,6 @@ Sous indicateur 2.1.2 : Au-delà de l’objectif affiché visant à un maintien 
 <!-- /tableau -->
 
 <!-- p. 609 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 609 -->
 
 <!-- tableau id=p609-t355 pages=609 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -21940,7 +21367,6 @@ Sous indicateur 2.1.2 : Au-delà de l’objectif affiché visant à un maintien 
 <!-- /tableau -->
 
 <!-- p. 610 -->
-<!-- entete-page: 610 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p610-t136 pages=610 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -21986,7 +21412,6 @@ Sous indicateur 2.1.2 : Au-delà de l’objectif affiché visant à un maintien 
 <!-- /tableau -->
 
 <!-- p. 611 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 611 -->
 
 <!-- tableau id=p611-t136 pages=611 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -22024,7 +21449,6 @@ Sous indicateur 2.1.2 : Au-delà de l’objectif affiché visant à un maintien 
 <!-- /tableau -->
 
 <!-- p. 612 -->
-<!-- entete-page: 612 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -22057,7 +21481,6 @@ Le montant corrigé, de 356,4 M€, est en retrait de 8,5 M€ par rapport au di
 Le total des CP ouverts de 370,7 M€ comprend le total des CP ouverts en LFI de 359 M€, réduits de 8,6 M€ d’annulation de crédits (7,4 M€ par décret d’annulation et 1,2 M€ dans le cadre de la loi de finances de fin de gestion), et complétés de 15,2 M€ de rattachement de crédits (fonds de concours et attribution de produits), de 3,8 M€ de reports généraux depuis 2024, ainsi que de transferts pour +0,1 M€.
 
 <!-- p. 613 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 613 -->
 
 La consommation des CP de 355,9 M€ est en retrait de 14,7 M€ par rapport au disponible, dont 5,5 M€ sur l’enveloppe T2 (cf. commentaire précédent) et 9,2 M€ pour l’enveloppe HT2.
 
@@ -22089,7 +21512,6 @@ Les amendements correspondent aux amendements sénatoriaux de minorations n° 12
 La réserve de précaution de 1,1 M€ au titre de l’enveloppe T2 n’a pas trouvé d’objet sur l’exercice et n’a donc pas été consommée. Les réserves en AE et CP sur les autres titres ont été annulées en avril 2025 dans le cadre du décret d’annulation.
 
 <!-- p. 614 -->
-<!-- entete-page: 614 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -22135,7 +21557,6 @@ Il n’y a pas d’évolution du plafond d’emplois (en ETPT) en 2025.
 L’évolution du schéma d’emplois en ETP réalisée en 2025 est de +4. La différence de +1 avec le schéma d’emploi prévu en PAP s’explique par le transfert d’un ETP en provenance du CEA. Les données indiquées en entrées comprennent des corrections sur période antérieure, liées à la création de l’ASNR :
 
 <!-- p. 615 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 615 -->
 
 154,5 entrées -1052 Catégorie A : intégration de 3 ETP qui sont des corrections antérieures sur période antérieure
 
@@ -22177,7 +21598,6 @@ L’évolution du schéma d’emplois en ETP réalisée en 2025 est de +4. La di
 <!-- /tableau -->
 
 <!-- p. 616 -->
-<!-- entete-page: 616 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p616-t136 pages=616 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -22237,7 +21657,6 @@ Le total des crédits prévus en LFI est de 223,7 M€, le niveau consommé est 
 <!-- /tableau -->
 
 <!-- p. 617 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 617 -->
 
 La ligne « Impact des mesures de transfert et de périmètre 2025/2024 concerne l’exécution 2024 pour 201,2 M€, dont 164,2 M€ du périmètre de l’IRSN détouré des activités transférées au Minarm et au CEA, et 37 M€ du périmètre de l’ASN. La ligne « Autres dépenses de masse salariale » intègre les retraitements de -3,52 M€ comprenant l’annulation de la taxe sur les salaires pour 2,28 M€ et le débasage de primes exceptionnelles de 2024 pour -1,24 M€.
 
@@ -22258,7 +21677,6 @@ Les coûts moyens indiqués dans le tableau ci-dessus correspondent aux coûts e
 Concernant les coûts entrée-sorties des salariés de droit privé :
 
 <!-- p. 618 -->
-<!-- entete-page: 618 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p618-t151 pages=618 -->
 - **Titre** : MESURES CATEGORIELLES
@@ -22273,7 +21691,6 @@ Concernant les coûts entrée-sorties des salariés de droit privé :
 Il s’agit de primes attribuées aux agents publics (483,2 ETP au 31/12/2025) au titre de la fusion. Le coût total de cette prime sera dégressif au cours des exercices à venir car elle n’est due qu’aux agents en poste au moment de la fusion, et perdue au moment de leur départ de l’ASNR.
 
 <!-- p. 619 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 619 -->
 
 ### Dépenses pluriannuelles
 
@@ -22309,7 +21726,6 @@ Il s’agit de primes attribuées aux agents publics (483,2 ETP au 31/12/2025) a
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 620 -->
-<!-- entete-page: 620 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -22351,7 +21767,6 @@ Le montant attribué en LFI est de 223,7 M€, et de 219,7 M€ corrigé de la f
 Les différents écarts évoqués ci-dessus (FAT, sous consommation du plafond, écart sur les cotisations et sur les ruptures conventionnelles) se répartissent entre les catégories rémunérations et cotisations. L’écart sur les prestations sociales est lié à des écarts de construction dans le contexte de la réorganisation de l’ASNR (principalement intéressement versé et cotisation au comité d’entreprise budgétés en rémunération et cotisation, mais réalisés en prestations sociales).
 
 <!-- p. 621 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 621 -->
 
 <!-- tableau id=p621-t244 pages=621 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Sûreté nucléaire et radio-protection
@@ -22393,7 +21808,6 @@ La consommation des AE HT2 de 137,6 M€ doit être corrigée de +4,6 M€, corr
 <!-- /tableau -->
 
 <!-- p. 622 -->
-<!-- entete-page: 622 PLRG – RAP – Budget général / Budget annexe -->
 
 Les principales dépenses de fonctionnement correspondent aux activités de recherche en sûreté ou radioprotection, au patrimoine immobilier de l’ASNR et à la gestion de ses systèmes d’information.
 

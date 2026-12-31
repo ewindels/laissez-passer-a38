@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -74,7 +73,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Développement international de l'économie française et commerce extérieur
 
@@ -83,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## DÉVELOPPEMENT INTERNATIONAL DE L'ÉCONOMIE FRANÇAISE ET COMMERCE EXTÉRIEUR
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Développement international de l'économie française et commerce extérieur DPT LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -105,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 9 -->
 
 # PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -128,7 +124,6 @@ En France, toutes les régions se sont engagées dans la mise en place de la «�
 A l’étranger, sous le contrôle des tutelles de l’opérateur et selon la même logique de complémentarité, le dispositif, sous l’autorité des ambassadeurs, a été rationalisé pour gagner en efficacité. Des correspondants uniques de la Team France Export ont été désignés, selon des modalités différenciées en fonction des pays : Business France reste correspondant unique dans une cinquantaine de pays, mais dans d’autres, l’activité d’accompagnement est déléguée à des acteurs privés locaux. Ainsi, depuis le 1er janvier 2019, des concessions de service public (Belgique, Hongrie, Maroc, Norvège, Philippines et Singapour) et des marchés publics de services (Japon, Hong-Kong depuis le 1er janvier 2019 et Russie depuis le 1er juillet 2019) ont été lancés. Par ailleurs, pour étendre la couverture de la Team France Export à l’étranger, Business France référence actuellement des opérateurs privés dans 35 pays où l’agence n’est pas implantée mais qui présentent un intérêt pour notre commerce extérieur. Ces acteurs privés, labellisés « partenaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 Team France Export », sélectionnés pour la qualité de leur service, pourront être recommandés aux entreprises qui souhaitent se développer sur ces marchés. Au total, ce sont près d’une centaine de marchés étrangers pour lesquels les entreprises françaises pourront compter sur une solution d’accompagnement de la Team France Export.
 
@@ -151,7 +146,6 @@ En parallèle de la modernisation de l’Assurance prospection et de la nouvelle
 La Garantie des projets stratégiques (GPS) permet dorénavant de couvrir des projets d’intérêt stratégique pour l’économie française à l’étranger, même en l’absence de part française sous-jacente. La garantie aux filiales locales couvre des filiales françaises à l’étranger, lorsque l’existence de celles-ci est une condition de droit ou de fait pour remporter un appel d’offre. Enfin, Cap Francexport, dispositif de réassurance entre Bpifrance Assurance Export et quatre assureurs privés partenaires, permet de couvrir le financement de court terme (moins de deux ans) d’exportations vers 17 États à destination desquels une défaillance du marché assurantiel privé a été constatée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 11 -->
 
 Ces réformes, entreprises en 2017 et 2018, commencent à porter leurs fruits. En effet, entre 2016 et 2018, sur les volumes financiers annuels couverts, la part concernant des projets de PME et ETI a déjà crû de 32 %.
 
@@ -182,7 +176,6 @@ La formation des étudiants et dirigeants de PME à la culture de l’internatio
 Les ambassades et leurs services économiques ont été activement impliqués dans l’appui aux contrats portés par des entreprises françaises à l’étranger. On estime, en 2018[1], à 203 le nombre de contrats pour lesquels l’implication du MEAE et du MEF a été significative. Les actions de diplomatie économique ont également permis de réaliser 734 changements favorables aux intérêts français obtenus suite à une implication du poste[2].
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 Une réflexion interministérielle relative au suivi des grands contrats a par ailleurs permis de mettre en place un mécanisme de suivi régulier des plus importants sur lesquels nos entreprises sont positionnées, et pour lesquels une intervention politique peut s’avérer utile, voire décisive. Chaque ambassadeur a mis en place, sur instruction du Ministre de l'Europe et des affaires étrangères, une liste de 10 dossiers prioritaires de diplomatie économique, qui font l'objet d'un suivi renforcé  et de compte rendus à intervalles réguliers des actions menées pour favoriser leur conclusion. Ce dispositif inclut les dossiers de soutien à l’export, à l’attractivité, à la résolution de contentieux mais peut également, si l’ambassadeur l’estime pertinent, comporter des dossiers d’ordre plus général (soutien à un secteur, au développement d’un dispositif local, etc.). Le MEAE et le MEF travaillent conjointement à la mise en place d'une plate-forme informatique permettant un recueil et un partage des informations en temps réel. Cette dernière devrait être déployée début 2020.
 
@@ -209,7 +202,6 @@ La France est désormais, pour la première fois depuis 10 ans selon le baromèt
 La politique d’attractivité s’appuie en premier lieu sur la politique économique. La stratégie de promotion de l’attractivité repose donc sur la mise en place de réformes de fond en matière de compétitivité et de stabilité de l’environnement législatif et réglementaire (réforme du droit du travail, baisse de la fiscalité, etc.). La poursuite et l’approfondissement des réformes revêtent une importance toute particulière pour maintenir la dynamique. Seront ainsi particulièrement observés les premiers résultats de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises (PACTE), la poursuite de la baisse de la pression fiscale sur les entreprises avec pour objectif la cible annoncée pour 2022 concernant l’impôt sur les sociétés, ainsi que l’adoption dans le courant de l’année des dispositions relatives aux réformes des retraites et de l’assurance chômage.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 13 -->
 
 ## 2.2.2 Au-delà des questions de compétitivité, la stratégie d’attractivité du territoire français comprend également un volet communication et promotion de l’image de la France qui s’articule autour de 4 thèmes :
 
@@ -236,7 +228,6 @@ La stratégie retenue à l’été 2017 concentre les moyens publics sur les pay
 - Poursuivre le travail interministériel engagé pour améliorer la position de la France dans les classements internationaux d’attractivité / compétitivité. La réaction de l’État à leur publication est désormais mieux structurée et anticipée (obtention du rapport avant publication, élaboration en amont d’une réaction et d’éléments de communication). Il a permis des résultats notables vis-à-vis du WEF (changement de méthodologie aboutissant à une progression de 5 places de la France, désormais classée au même niveau que la Norvège). Ce travail se poursuit, notamment dans le domaine de l’éducation où les marges de progression demeurent les plus importantes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## IV/ Capitaliser sur le travail collectif entre les acteurs de l’attractivité
 
@@ -259,7 +250,6 @@ Plusieurs axes clés sont privilégiés par le Gouvernement, qui promeut, dans l
 - la prévention et la gestion des crises : plus juste, inclusive et responsable, la mondialisation doit également permettre de renforcer la résilience du système financier international. En consolidant l’édifice international de régulation du système financier, indispensable au service du financement de l’économie, tout en renforçant la protection du consommateur. L’enjeu est également de mieux réguler les investissements et les financements internationaux, afin de les rendre plus transparents, plus soutenables et de lutter contre la corruption internationale. Ceci est essentiel tant pour le bon développement des pays financés (la transparence sur les données d’endettement et la prise en compte par les créanciers des enjeux de soutenabilité de la dette permettant d’éviter des crises de surendettement) que pour maintenir une égalité des conditions de concurrence entre les pays dans la mondialisation (par exemple par la promotion d’une gouvernance saine et intègre des projets d’infrastructures). Le gouvernement s’implique ainsi fortement dans le renforcement de l’architecture financière internationale et dans la régulation des flux d’investissement et de financement dans les enceintes multilatérales dédiées (G7, G20, FMI, Club de Paris) : cette implication a notamment conduit à l’adoption par le G20 de Principes opérationnels de financement soutenable en 2017 (avec un suivi de leur mise en œuvre en 2019 sous présidence japonaise) et de Principes sur les investissements dans les infrastructures de qualité (en 2019 sous présidence japonaise) ;
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 15 -->
 
 - la transparence, l’intégrité financière et la lutte contre le financement du terrorisme international. Le Gouvernement est à ce titre particulièrement moteur au G7, au G20 et au GAFI et travaille activement à la mise en œuvre de l’Agenda de Paris, adopté lors de la conférence internationale des 26 et 27 avril, en lien notamment avec les Australiens qui ont pris l’engagement d’organiser un événement de suivi en 2019.
 
@@ -284,7 +274,6 @@ OBJECTIF DPT-3139 : Soutenir le développement des entreprises à l’internatio
 OBJECTIF DPT-3140 : Améliorer la qualité des services favorisant le développement à l'international des entreprises
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 # AXE 1 : AMÉLIORER ET SOUTENIR LE DÉVELOPPEMENT DES ENTREPRISES À L’INTERNATIONAL
 
@@ -323,7 +312,6 @@ Par ailleurs, elle délivre des rescrits fondés sur les dispositions de la loi 
 La cible a été fixée afin de mieux respecter les exigences réglementaires et de s’inscrire dans une logique de qualité de service vis-à-vis des opérateurs, dans la logique promue par la loi ESSOC.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 17 -->
 
 ## INDICATEUR P114-295-3690
 
@@ -380,7 +368,6 @@ Au regard des éléments présentés ci-dessus, l’objectif d’une réponse au
 Les prévisions actualisées pour 2019 et 2020 traduisent, par rapport aux années précédentes, une stabilisation des objectifs de « bons risques » et une amélioration des objectifs de « moins bons risques ».
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 Cette évolution traduit une volonté de rééquilibrer progressivement le pilotage du risque et de respecter les cibles fixées.
 
@@ -427,7 +414,6 @@ Précisions méthodologiques
 Source des données :  DG Trésor
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 19 -->
 
 Mode de calcul :
 
@@ -477,7 +463,6 @@ Nombre de changements favorables aux intérêts français obtenus suite à une d
 Périmètre : ensemble des ambassades
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -522,7 +507,6 @@ Engagée aux côtés des entreprises afin de faciliter leurs opérations nationa
 La cible de 97 % en 2020 est ambitieuse. Elle tient compte du poids dans l’indicateur des déclarations en douane dématérialisées représentant plus de 19 millions de déclarations (fret traditionnel et fret express) ainsi du poids des bordereaux de vente à l’export (5 millions) également dématérialisés dans leur grande majorité. La dématérialisation des déclarations des contributions indirectes, dont l’obligation est fixée par le décret du 26 mars 2018 à compter du 31 décembre 2019, devrait permettre d’améliorer les résultats de l’indicateur.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE extérieur DPT 21 -->
 
 ## INDICATEUR P302-12089-14834
 
@@ -565,7 +549,6 @@ Mode de calcul  : la valeur indiquée correspond au nombre de services économi
 Le calcul relatif aux publications actualisées est établi au regard d’un «  socle de base » qu’il est demandé aux services économiques de tenir à jour au moins une fois par an : l’insertion de fiches actualisées sur (1) la situation économique du pays de résidence, (2) les relations économiques et financières entre la France et le pays de résidence et (3) le commerce extérieur du pays de résidence. Par ailleurs, les services économiques régionaux (SER) sont tenus de publier au moins deux articles par mois au cours des 12 derniers mois. Les pages-pays des services économiques (SE) obtenant un score d’au moins 2 sur 3 et celles des services économiques régioux (SER) obtenant un score d’au moins 3 sur 4 sont considérées comme étant de nature à proposer une information pertinente et à jour pour le public.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2020 -->
 
 ## JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -596,7 +579,6 @@ Mode de calcul  : cet indicateur mesure le délai écoulé entre la date à laq
 Une fois la recevabilité de la demande acquise, le délai de traitement de la demande de licence par le ministère des armées a été fixé à 20 jours. Cette valeur cible est reprise comme prévision et comme cible pour 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 23 -->
 
 # PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -621,7 +603,6 @@ Une fois la recevabilité de la demande acquise, le délai de traitement de la d
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -654,7 +635,6 @@ La diplomatie économique vise à intégrer dans l’action diplomatique le sout
 Le réseau diplomatique, quant à lui, se mobilise au travers de la mise en place de plans d’action pour les ambassades comportant désormais un volet économique détaillé. Ce dernier est revu annuellement et recouvre les actions de chaque poste dans les domaines de l’appui aux entreprises, de la promotion de l'attractivité de la France et du soutien aux flux touristiques à destination de la France. Des indicateurs de suivi annuel de ces actions ont été mis en place fin 2013 et font l'objet d'adaptations afin de mieux mesurer la performance effective des réseaux de l’État à l’étranger.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 25 -->
 
 Pour la réalisation de ces missions, le MEAE exerce la cotutelle avec le ministère de l’économie et des finances et du ministère de la cohésion des territoires et des relations avec les collectivités territoriales sur l'opérateur Business France, auquel quatre missions sont confiées :
 
@@ -687,7 +667,6 @@ Conformément au décret n° 2015-1819 du 30 décembre 2015 portant attribution 
 Business France est un opérateur de l’État, créé le 1er janvier 2015 sous la forme d’établissement public à caractère industriel et commercial et sous triple tutelle du MEAE, du ministère de l’économie et des finances et du ministère de la cohésion des territoires et des relations avec les collectivités territoriales en charge du développement international des entreprises, des investissements internationaux en France et de la promotion économique de la France. Il s’appuie sur 1 536 ETPT à la fin de l’année 2018 répartis entre son siège en France et son réseau à l’étranger.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le ministère de l’économie et des finances (programme 134) et le ministère de la cohésion des territoires et des relations avec les collectivités territoriale (programme 112) versent une subvention pour charges de service public à laquelle s’ajoutent une subvention du ministère de l’agriculture et de l’alimentation au titre de la reprise de certaines activités de la Sopexa et de l’Adepta (opérations BtoB, salons), versée à partir du programme 149 . Le MEAE ne verse pas de subvention. Une présentation détaillée de l’opérateur figure au projet annuel de performance du programme 134.
 
@@ -720,7 +699,6 @@ Afin d’améliorer l’attractivité du territoire, la délivrance des visas to
 Une procédure particulière a également été mise en place pour des publics cibles pour l’attractivité et le tourisme, avec la délivrance de passeports talents pour les touristes, étudiants, chercheurs, créateurs, hommes d’affaires.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 27 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -757,7 +735,6 @@ Le programme fournit deux grandes catégories de contributions à la politique t
 - il appuie plusieurs dispositifs visant spécifiquement le renforcement des échanges commerciaux des pays en développement, en particulier avec la France ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - il appuie le développement et la croissance économiques des pays bénéficiaires, contribuant ainsi au renforcement de leurs échanges commerciaux.
 
@@ -790,7 +767,6 @@ Les dispositifs ciblant plus spécifiquement le commerce extérieur sont les sui
 ### Fonds de Doha et cadre intégré renforcé (CIR) pour les pays les moins avancés (PMA) :
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 29 -->
 
 Convaincue du rôle du commerce mondial pour permettre la croissance et le développement, la France s’est engagée à soutenir l’intégration des pays en développement dans le système du commerce international. Elle s’appuie à cette fin sur deux fonds multilatéraux : le fonds de Doha, destiné à la formation aux négociations commerciales des acteurs concernés des pays en développement et le cadre intégré renforcé (CIR), dédié aux pays les moins avancés (PMA). Ce fonds concerne à la fois la formation et le financement de projets d’aide au développement du commerce. Ces engagements découlent de ceux pris en décembre 2005 par l’Union européenne (UE) à la conférence ministérielle de Hong Kong. Ils visent à augmenter substantiellement l’aide au commerce des pays en développement.
 
@@ -815,7 +791,6 @@ La France s’est engagée à soutenir le renforcement des capacités commercial
 Le PRCC, initié en 2002 entre la direction générale du Trésor et la direction générale de la mondialisation, de la culture, de l’enseignement et du développement international (DGM), d’une part et, d’autre part, l’AFD qui gère le dispositif pour le compte de l’État, a été renouvelé en 2006. Les évaluations menées respectivement en 2009 et 2016 ont montré que le programme répond aux besoins des bénéficiaires et qu’il constitue un produit phare de l’aide au commerce française, connu des acteurs locaux et des autres bailleurs. En conséquence, le PRCC sera renouvelé pour une autre période de quatre ans en 2020. La durée de vie de ces projets s’inscrit dans une temporalité longue, cohérente avec l’objectif de renforcement des capacités des maîtrises d’ouvrage faibles, voire très faibles.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le PRCC propose une grande flexibilité thématique et une ouverture en termes de partenariat. Le portefeuille d’activité démontre qu’un projet issu du PRCC est généralement multi-facettes : formation, organisation/support aux groupements professionnels et structures institutionnelles, démarche qualité et certification, qui sont le signe d’une démarche structurante et intégrée.
 
@@ -846,7 +821,6 @@ Bprifrance Assurance Export propose aux entreprises un ensemble de solutions de 
 L'action 07 « Développement international des entreprises et attractivité du territoire » est directement associée à la politique conduite par le Gouvernement en matière d’internationalisation de l’économie. Elle a pour objectifs  : i) l’information et le soutien des entreprises françaises, notamment les PME et ETI, afin de favoriser leur internationalisation et leur développement sur les marchés extérieurs ; ii) la prospection d’investissements étrangers ; iii) la promotion du territoire français auprès des investisseurs internationaux susceptibles de s’y implanter ; et iv) la mise en œuvre d’une stratégie de communication pour améliorer l’image de la France à l’international.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 31 -->
 
 Cette action finance l’activité de Business France, qui agit en liaison avec le réseau des services économiques de la DG Trésor, dont les crédits sont portés par le programme 305 « Stratégie économique et fiscale », ainsi que la rémunération de Bpifrance Assurance Export au titre de la gestion des garanties publiques à l’export pour le compte de l’État, et, de manière plus marginale, de la Caisse Française de Développement Industriel (CFDI).
 
@@ -883,7 +857,6 @@ Cette dotation permet de financer l’organisation d’évènements en faveur du
 L’Exposition universelle 2020 aura lieu à Dubaï du 20 octobre 2020 au 10 avril 2021 sur le thème « Connecter les Esprits, Construire le Futur ». L’État a, dans ce cadre, confié à la Compagnie française des expositions (COFREX), le mandat d’assurer l’exécution du pavillon et de porter la participation française, sur le fondement de financements provenant d’acteurs publics (20 M€ sur la période 2018-2021) et privés. La participation du ministère de l’économie et des finances s’élève à 6 M€ pour la période 2018-2021, dont 2,1 M€ pour 2020 qui permettront notamment de financer les premiers contrats conclus par la COFREX (communication-marketing, conception-réalisation) ainsi que les dépenses de fonctionnement de la structure.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Enfin, 0,3 M€ sont prévus au titre de la participation du ministère de l’économie et des finances à différents évènements concourant au développement à l’international des entreprises françaises et de l’attractivité du territoire.
 
@@ -912,7 +885,6 @@ Il contribue à l’élaboration de prévisions économiques et à l’analyse d
 Ce programme est structuré autour de quatre axes :
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 33 -->
 
 - l’analyse des évolutions macro-économiques et de la prévision de croissance, d’inflation, de dépenses et de recettes fiscales ;
 
@@ -951,7 +923,6 @@ Ces services peuvent également être sollicités, en tant que de besoin, par le
 Depuis le 1er janvier 2019, les dépenses courantes des services économiques (fournitures, téléphonie, frais de réception, documentation), les dépenses de déplacement (y compris les congés administratifs) et les dépenses pour acquisition et entretien de véhicules sont portées par le programme 105 « Action de la France en Europe et dans le monde » de la mission « Action extérieure de l’État » mise en œuvre par le ministère de l’Europe et des affaires étrangères (MEAE).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 La gestion du parc immobilier (bureaux et logements) étant transférée à ce ministère, également depuis le 1er janvier 2019, les dépenses immobilières en fonctionnement (loyers, charges et travaux mineurs) et en investissement (travaux lourds) sont intégralement transférées sur le même programme 105.
 
@@ -982,7 +953,6 @@ L’objectif principal de ces garanties publiques est d’apporter un appui de n
 S’agissant de transactions commerciales, les exportateurs sont en général en situation de concurrence et les conditions de garantie accordées sont un des éléments décisifs de l’offre financière de la société. Les procédures de soutien public couvrent les besoins rencontrés par les exportateurs aux différents stades de leur démarche, de la prospection de nouveaux marchés à la négociation des contrats commerciaux et à leur financement.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 35 -->
 
 Ces garanties sont retracées sur le compte de commerce « Soutien financier au commerce extérieur », créé par l’article 47 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, qui reproduit – à l’exception de la ligne Garantie de taux d’intérêt Natixis – la présentation de l’action 04 de ce programme. Des abondements depuis le programme 114 viennent compenser les déficits des différentes sections du compte de commerce en fonction de la perception de primes ou de récupérations et du versement d’indemnités de sinistres. La rémunération de Bpifrance Assurance Export au titre de sa mission est quant à elle dorénavant retracée à l’action 07 du programme 134 " Développement des entreprises et régulations " de la mission " Économie ".
 
@@ -1013,7 +983,6 @@ Ce programme a pour objet la mise en œuvre d’une aide économique et financi�
 Ces financements, qui relèvent de la politique de soutien à l’export, sont de deux types :
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 - les prêts concessionnels, comptabilisés dans l’aide publique au développement et qui contribuent au renforcement de l’aide bilatérale française ;
 
@@ -1048,7 +1017,6 @@ Les demandes de CP pour 2020 reposent sur des estimations des tirages au titre d
 Les décisions de financement sont prises par les ministres chargés de l’économie et des finances sur avis d’un comité interministériel présidé par la direction générale du Trésor. A titre d’exemple, en 2018, des protocoles ont notamment été signés sur des projets de montants importants avec l’Ukraine (livraison de 55 hélicoptères) et le Mali (déploiement de la TNT).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 37 -->
 
 Ces accords inter-gouvernementaux sont mis en œuvre par la direction des activités institutionnelles de Natixis, agissant au nom et pour le compte de l’État français, dans le cadre d’une convention avec l’emprunteur.
 
@@ -1079,7 +1047,6 @@ A titre général, ces différentes mesures s’inscrivent pleinement dans une d
 Ces priorités devront être déployées dans un cadre qui évoluera de façon significative. La stratégie du programme devra tout d’abord intégrer les conséquences de la sortie du Royaume-Uni de l’Union européenne (le « Brexit »), qui se traduira par le rétablissement de formalités et de contrôles, concernant les marchandises et les passagers, en provenance et à destination de ce pays. Les services douaniers prépareront leur adaptation aux effets du Brexit et soutiendront les entreprises qui seront elles aussi impactées.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## MANIERE DONT LE PROGRAMME CONTRIBUE A LA POLITIQUE TRANSVERSALE
 
@@ -1118,7 +1085,6 @@ Les crédits du P144 permettent de :
 - définir les systèmes de forces futurs ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 39 -->
 
 - constituer, entretenir et développer la base industrielle et technologique de défense (BITD) tout en assurant sa cohérence ;
 
@@ -1157,7 +1123,6 @@ Les crédits du programme 144 correspondant à ces deux volets sont imputés sur
 Le sport est un secteur économique en pleine croissance en France et à l’étranger, particulièrement résilient à la crise économique, dynamisé notamment par l’accueil de grands événements sportifs. De plus, la France possède des entreprises leaders et innovantes sur les marchés du sport qui s’exportent relativement bien à l’étranger. Elles participent indirectement de la valorisation de la France à l’international et doivent être intégrées dans notre démarche de diplomatie sportive.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 Le programme « Sport » promeut, dans un cadre sécurisé et de qualité, la pratique physique et sportive pour tous et à tout niveau. Une des orientations du programme 219 concerne le développement de l’économie du sport et de l’emploi dans le secteur du sport.
 
@@ -1200,7 +1165,6 @@ Il est mis en œuvre par les services du Commissariat général à l’égalité
 Le CGET assure conjointement avec le ministère de l’économie et des finances et le ministère de l’Europe et des affaires étrangères la tutelle de Business France, opérateur du programme 112. L’objectif de cet opérateur, issu de la fusion de l’agence française pour le développement international des entreprises (Ubifrance) et de l’agence française pour les investissements internationaux (AFII), est de prospecter et d’accueillir les investissements internationaux en France et d’assurer ainsi le lien nécessaire entre la recherche d’investissements étrangers et l’aménagement du territoire. La prospection des entreprises étrangères vise en effet de longue date à diversifier le potentiel économique français et à conforter les fonctions économiques des métropoles, sans oublier les régions en mutation. L’action extérieure de Business France s’inscrit donc dans la politique d’attractivité de la France et de ses territoires. Dans ce cadre, un des objectifs de Business France est de favoriser la création d’emplois induits par les investissements en France d’entreprises internationalement mobiles.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Développement international de l'économie française et commerce PRÉSENTATION DES CRÉDITS PAR PROGRAMME extérieur DPT 41 -->
 
 ## ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTÉS
 
@@ -1235,7 +1199,6 @@ Les crédits indiqués sont ceux de l'opération budgétaire « Promotion des e
 Le programme 146 « Équipement des forces » vise à mettre à disposition des armées les armements et matériels nécessaires à la réalisation de leurs missions. Il concourt par ailleurs au développement et au maintien des savoir-faire industriels français ou européens.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Développement international de l'économie française et commerce extérieur DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2020 -->
 
 ## MANIÈRE DONT LE PROGRAMME CONTRIBUE A LA POLITIQUE TRANSVERSALE
 

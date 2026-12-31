@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -145,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Recherche et enseignement supérieur
 
@@ -161,7 +159,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -186,7 +183,6 @@ Ce sont au total plus d’1,8 million de propositions vers la réussite qui ont 
 Pour les candidats qui n’ont demandé que des filières sélectives et n’ont obtenu que des réponses négatives, une commission placée sous l'autorité de chaque recteur d'académie est opérationnelle dès l’ouverture de la phase d’admission. Le recteur est le garant du bon fonctionnement du système et de l’accompagnement des candidats en leur faisant de nouvelles propositions au plus proche de leurs vœux initiaux dès le lendemain des résultats du baccalauréat. En effet, la réforme consacre le droit à la poursuite d’études dans le supérieur et donne le dernier mot au candidat.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 9 -->
 
 Le Plan Étudiants vise à garantir une place dans l’enseignement supérieur à chaque candidat qui souhaite poursuivre des études. Les moyens budgétaires accordés ont permis d’anticiper la hausse démographique et de développer l'offre de formation dans les cursus les plus demandés - et ce dans la durée. Si les effectifs ont montré qu’il y a globalement plus de places que de futurs étudiants dans les formations, l’une des principales préoccupations a donc consisté à faire mieux coïncider l’offre de formation et la demande des candidats. A cette fin, 21 000 places supplémentaires ont été créées pour la rentrée étudiante 2018, dont 17 000 à l’Université et 4 000 en BTS. Afin de poursuivre et de rendre pérenne cet investissement massif 10 000 places supplémentaires dans les formations les plus demandées ont été financées, sur l’ensemble du territoire. Au total, le gouvernement a ainsi permis l’ouverture plus de 30 000 places dans l’enseignement supérieur à la rentrée 2018.
 
@@ -207,7 +203,6 @@ Si le soutien financier à l’immobilier des universités s’est poursuivi, 4 
 L’année 2018 a été celle d’un évènement mondial accueilli par la France : le vingtième anniversaire de la déclaration de la Sorbonne qui a lancé le processus de Bologne. Le succès de la conférence de Paris du 25 mai 2018 est le signe d’une volonté collective à l’échelle de l’espace européen de l’enseignement supérieur de donner une dynamique nouvelle au rapprochement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Le rapprochement se fera également avec l’émergence des universités européennes. Ce projet de réseaux d’universités couvrant plusieurs pays d’Europe porte en lui deux objectifs : promouvoir  une identité et des valeurs européennes communes et renforcer la qualité, l'attractivité et la compétitivité internationale des établissements d'enseignement supérieur en Europe. La Commission européenne a lancé le 26 octobre 2018 un appel à projets pilote avec un financement de 60 millions d’euros pour  12 projets. Les projets seront connus à l’été 2019 et débuteront à la rentrée 2019. Dans le cadre second appel pilote, le gouvernement s’est engagé à apporter son soutien à hauteur d'au moins 100 millions d'euros sur 10 ans aux établissements français investis dans les projets les mieux classés au niveau européen.
 
@@ -228,7 +223,6 @@ Le Plan national pour la science ouverte a été présenté le 4 juillet 2018. I
 Quelques mois plus tard, à l’échelon européen, onze organismes nationaux de financement de la recherche, dont l’ANR pour la France, ont avec le soutien de la Commission européenne et du Conseil européen de la recherche (ERC), annoncé le lancement d’une initiative visant à concrétiser l'accès libre aux publications de recherche. Il est construit autour du « Plan S », qui a défini une cible et des principes que les onze organismes ont convenu de mettre en œuvre de manière coordonnée.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 11 -->
 
 ### Des actions en faveur de l’innovation
 
@@ -261,7 +255,6 @@ La stratégie nationale de recherche en intelligence artificielle a été prése
 Les autres sujets sur lesquels l’action « Programmes prioritaires de recherche » va être prochainement mobilisée, en complément des budgets récurrents portés par la mission interministérielle « Recherche et enseignement supérieur » (MIRES), sont le développement des alternatives aux produits phytosanitaires d’une part, la lutte contre la résistance aux antibiotiques d’autre part.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Dans le domaine des recherches pour la santé, l’année 2018 est marquée par le lancement du troisième plan national sur les maladies rares. Au titre des avancées scientifiques peuvent être soulignées l’identification de la souche virale responsable de l’épidémie de fièvre hémorragique EBOLA au Congo d’une part, la compréhension des mécanismes permettant à certains patients séropositifs d’empêcher la réplication du virus du Sida sans le moindre médicament d’autre part.
 
@@ -292,7 +285,6 @@ Au plan scientifique, trois réalisations majeures en 2018  démontrent que les 
 - l’atterrissage en novembre de la mission InSight de la NASA sur la planète Mars, avec à son bord le sismomètre français SEIS, instrument central de la mission, dont la réalisation a été coordonnée par le CNES.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 13 -->
 
 <!-- tableau id=p013-t152 pages=13 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -339,7 +331,6 @@ Sources de données - Source diplômés licence: centre d’études et de recher
 - Source docteurs : l’enquête IPDOC 2017 du SIES/MESRI interroge tous les docteurs diplômés d’une école doctorale française en 2014 (établissements d’enseignement supérieur de France métropolitaine + DOM + TOM).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 Mode de calcul
 
@@ -383,7 +374,6 @@ Source des données : Base OST, Web of Science, calculs OST (Hcéres).
 Mode de calcul : La part de publications de la France est le ratio entre le nombre de publications de la France et le nombre de publications de l’UE (part européenne) ou du monde (part mondiale).. Ce calcul est en compte fractionnaire : il tient compte du nombre de laboratoires signataires de chaque publication. Par exemple, une publication qui a trois adresses différentes, 2 en France et une en Allemagne, contribuera à la production française à hauteur de 2/3 et à la production allemande à hauteur de 1/3. L’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications : la valeur en année n est la moyenne des nombres de publications constatés en n, n-1 et n-2.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 15 -->
 
 ### Indicateur MRA.2.2 : Performances bibliométriques des périmètres scientifiques portant les défis de la stratégie
 
@@ -424,7 +414,6 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 <!-- tableau id=p016-t114 pages=16 -->
 | Part européenne (UE 28) | Unité | 2002 réalisation | 2007 réalisation | 2012 réalisation | 2016 réalisation | 2017 réalisation | 2018 réalisation provisoire |
@@ -454,7 +443,6 @@ L’observation de l’évolution de la position de la France par défi n’est 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 17 -->
 
 Mode de calcul : un périmètre de revues est sélectionné pour chaque défi dans la base Web of Science enrichie par l’OST pour refléter les dynamiques de la recherche internationale la plus représentative du cœur d'activités dans chaque discipline. La base contient des revues à diffusion internationale pour des travaux de recherche fondamentale, appliquée et translationnelle. Les revues sélectionnées dans la base avec l'appui des experts du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) sont celles qui sont affiliées aux spécialités scientifiques définies dans la base et susceptibles, par leur thème, d'alimenter en connaissances nouvelles les acteurs qui portent le défi. Ils permettent de calculer la place et la position de la France dans la recherche internationale intéressant chaque défi, pour un périmètre défini. Pour chaque défi, il s’agit d’observer le potentiel de participation des laboratoires français aux recherches susceptibles d'irriguer le défi en connaissances nouvelles. De ce fait, une même revue peut être sélectionnée dans le périmètre de plusieurs défis. Les périmètres retenus pour décrire les défis étant partiellement recouvrants, les indicateurs ne peuvent être directement additionnés ou divisés. De plus, les biais de couverture peuvent être variables d'une discipline à l'autre. Aussi, même si les indicateurs sont normalisés pour la dimension disciplinaire et ramenés à un même espace de référence, leur comparaison directe doit être considérée avec prudence : c'est l'évolution des indicateurs dans le temps qui constitue le signal le plus important pour apprécier la place de la France dans les recherches les plus visibles au niveau international.
 
@@ -471,7 +459,6 @@ La comparaison par rapport à l’Allemagne et au Royaume-Uni illustre que la pa
 La part française de la production scientifique liée au défi « sociétés innovantes, intégrantes et adaptatives » est proportionnellement plus faible que celle des autres défis. En effet, ce défi recouvre des champs disciplinaires plus sensibles à la barrière linguistique, les journaux étant essentiellement anglophones et de plus ayant une culture de publication propre qui induit qu'une part de la production scientifique relative au défi ne se fait pas sous forme d'articles publiés dans ces journaux, mais sous forme de chapitres ou d'ouvrages. Si les parts mondiale et européenne pour la recherche liée à ce défi diminuent régulièrement depuis 2002, la part des publications françaises comparé à l’Allemagne et au Royaume-Uni n’évolue pas comme celle des autres défis : constante de 2002 à 2012, en décroissance significative jusqu’en 2015, puis stabilisé depuis 2016. Cette tendance s’explique par une diminution du nombre de publications françaises de 17 % dans ce périmètre en 2014 par rapport à 2012. Le Royaume-Uni et l’Allemagne voient également leur nombre de publications diminuer, mais un peu plus tardivement et moins fortement. Un plan spécifique aux sciences humaines et sociales avait été mis en œuvre en 2016-2017 pour contenir l’effritement de la production scientifique alors observée. Une enveloppe spécifique de 5 M€ a été dédiée en 2018 puis à nouveau en 2019 au renforcement de ces disciplines, en complément de 7 M€ de l’ANR fléchés pour des projets à forte composante en sciences humaines et sociales, quel que soit le défi de rattachement. Trois mesures récentes visent à renforcer les sciences humaines et sociales françaises dans la production mondiale : l’organisation de l’identification et de l’offre d’un accompagnement spécifique pour les candidats potentiels aux bourses de l’ERC, le déploiement de plates-formes universitaires de données pour les sciences humaines et sociales et d’un appui aux cohortes de manière à renforcer la portion d’études longitudinales, et la mise en place d’un dispositif d’accompagnement à la correction et l’amélioration des articles déposés auprès de journaux anglophones.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### OBJECTIF MRA.3 : Participer activement à la construction de l'Europe de la recherche
 
@@ -501,7 +488,6 @@ La revue à mi-parcours du programme « Horizon 2020 » a mis en évidence une b
 Dans ce cadre, et après cinq années complètes du programme « Horizon 2020 », il peut être observé que la performance de la France s’est stabilisée en rythme annuel et connaît même un regain depuis juin 2016. D’autres pays, comme l’Espagne (quatrième bénéficiaire), connaissent une amélioration constante de leur performance depuis quinze ans. Il convient de noter que l’incertitude liée aux conséquences du référendum sur la sortie de l’Union européenne du Royaume-Uni a entraîné une baisse de la participation du Royaume-Uni, laquelle a impacté diversement la participation des autres États membres (à ce stade, cette situation semble légèrement favorable à la France).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Recherche et enseignement supérieur Mission 19 -->
 
 Ce retour, insuffisant au regard de la place de la France dans la dépense intérieure européenne de R&D, n’est pas dû à l’insuffisance de qualité des projets déposés, mais à un nombre de dépôts proportionnellement plus faible que les meilleurs européens. En effet, le taux de succès (financement obtenu / financement demandé) des équipes françaises (16 %) est très supérieur à la moyenne (12,5 %).
 
@@ -533,7 +519,6 @@ Précisions méthodologiques
 La dépense intérieure de R&D (DIRD) correspond à la somme des moyens financiers nationaux et étrangers pour des travaux de R&D exécutés sur le territoire national (métropole et outre-mer) quelle que soit l’origine des fonds. On note DIRDE les dépenses de R&D des entreprises et DIRDA les dépenses de R&D des administrations, c’est-à-dire les organismes publics de recherche et les établissements d’enseignement supérieur. La projection de l’évolution du PIB a été établie par la Banque de France (projections macroéconomiques pour la France effectuées dans le cadre de l’Eurosystème – décembre 2018). Source des données : Sous-indicateur « Part de la dépense intérieure de R&D (DIRD) dans le produit intérieur brut (PIB) » : enquêtes R&D auprès des administrations et des entreprises, MENESR, SIES - Insee (pour le PIB) – Banque de France (pour les prévisions de PIB). Sous-indicateur « Part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD) » : enquêtes R&D auprès des administrations et des entreprises. MENESR, SIES. Mode de calcul : Sous-indicateur « Part de la dépense intérieure de R&D (DIRD) dans le produit intérieur brut (PIB) » : rapport dépenses intérieures de R&D du secteur des entreprises et du secteur des administrations (DIRD) sur produit intérieur brut de l’année considérée (PIB). Sous-indicateur « Part des dépenses intérieures de R&D des entreprises (DIRDE) dans la dépense intérieure de R&D (DIRD) » : rapport dépenses intérieures de R&D des entreprises (DIRDE) sur dépenses intérieures de R&D totale – secteur des entreprises et secteur des administrations – (DIRDE/DIRD).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recherche et enseignement supérieur Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -550,7 +535,6 @@ En 2016, la dépense intérieure de recherche et développement (DIRD) s’étab
 En 2017, l’évolution de la DIRD devrait légèrement ralentir (+0,6 % en volume, après +1,0 % en 2016). La DIRD atteindrait 50,2 Md€. D’une part, la DIRD des entreprises augmenterait de 0,6 % en volume pour s’établir à 32,6 Md€. D’autre part, la DIRD des administrations augmenterait également de 0,6 % en volume, et s’élèverait à 17,6 Md€. La hausse de la DIRD serait moins élevée que celle du PIB (+2,2 %). Ainsi, l’effort de recherche diminuerait légèrement, de 2,22 % à 2,19 %.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 21 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -619,12 +603,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 23 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -748,10 +730,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Recherche et enseignement supérieur Mission 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -861,10 +841,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recherche et enseignement supérieur Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2018 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 150 -->
 
 # Formations supérieures et recherche universitaire
 
@@ -881,7 +859,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -894,7 +871,6 @@ Les objectifs majeurs du programme 150 « Formations supérieures et recherche u
 Depuis l’entrée en vigueur de la loi n° 2013-660 du 22 juillet 2013 relative à l’enseignement supérieur et à la recherche, les établissements publics d’enseignement supérieur ont l’obligation de coordonner leur offre de formation et leur stratégie de recherche et de transfert (article L. 718-2 du code de l’éducation), selon l’une des trois modalités prévues à l’article L. 718-3 du code de l’éducation : la fusion, la communauté d’université et établissements (Comue) ou l’association. En 2018 et au total, neuf fusions ont été réalisées, les deux dernières en date au 1 er janvier 2018 (Université de Lille et Sorbonne Université). Il existe actuellement dix-neuf Comue (pas de création en 2018). Enfin l’association a été le vecteur de regroupement privilégié par sept sites, dont deux nouveaux sites en 2018 (Sorbonne Universités et Champagne). De nouvelles reconfigurations sont attendues à partir de 2019 dans le cadre de la mise en œuvre de l’ordonnance n° 2018-1131 du 12 décembre 2018 relative à l’expérimentation de nouvelles formes de rapprochement, de regroupement ou de fusion des établissements d’enseignement supérieur et de recherche. Au cours du premier semestre 2019, 4 établissements expérimentaux devraient être créés (l’Université de Paris, l’Institut polytechnique de Paris, l’Université polytechnique des Hauts-de-France et l’Université de la Côte d’Azur). A l’horizon 2020, une quinzaine d’établissements expérimentaux devraient être créés, plusieurs Comue devraient avoir fait évoluer leurs statuts vers des Comue expérimentales ou auront disparu au profit de nouvelles formes de rapprochement (convention de coordination territoriale). Afin d’accompagner le pilotage stratégique de ces regroupements, le contrat de site s’est substitué au contrat pluriannuel d’établissement et est désormais le pivot de la relation du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) avec ses opérateurs. En 2018, dans le cadre de la vague C, huit contrats de site au total ont été signés : sept pour la période 2018-2022 (ComUE Université Côte d’Azur, ComUE Léonard de Vinci, ComUE Centre - Val de Loire, Association alsacienne, Association lorraine, Association champardennaise,  Association aixoise-marseillaise), un pour la période 2018-2024 (Association picarde), D’autres ministères ont apporté leur signature pour certains de ces contrats : le ministère de la culture pour l’Alsace, la Champagne et la Côte d’azur et le ministère de l’agriculture et de l’alimentation pour l’Alsace et la Champagne. Dans le cadre de la vague B 2017-2021, avec un décalage d’un an, le contrat de l’Université des Antilles a été signé. Par ailleurs, un avenant au contrat de la ComUE Aquitaine 2016-2020, portant volet spécifique de l’Université de La Rochelle a été signé.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 150 31 -->
 
 Le caractère stratégique a été renforcé avec la prise en compte au niveau des sites d’éléments de politiques publiques fortes : numérique, amélioration de la vie étudiante, politique RH, internationalisation, articulation avec le PIA dont notamment les résultats des IDEX et I-SITE. Dans le même temps, les volets spécifiques de ces contrats ont été recentrés sur des points d’attention particuliers propres à chaque établissement membre des regroupements. Enfin, l’implication dans l’élaboration de ces contrats des recteurs et des délégations régionales à la recherche et à la technologie (DRRT) a été renforcée. II) La réussite des étudiants et la rénovation pédagogique
 
@@ -907,7 +883,6 @@ L’article 37 de la loi relative à l’enseignement supérieur et à la recher
 - la personnalisation des parcours. Le déploiement de Parcoursup marque ainsi le passage d’une logique de gestion des flux à une démarche d’accompagnement des futurs étudiants dans le choix de la poursuite d’études la plus adaptée à leur profil et à leur projet. En effet, la nouvelle application ne constitue pas seulement un outil d’affectation dans les formations post-baccalauréat, mais vise à permettre à chacun d’intégrer celle dans laquelle il a le plus de chances de réussite, au regard des attendus affichés par les responsables de ces formations et du regard porté par l’équipe pédagogique de la classe de terminale sur le parcours antérieur de l’élève et sur son projet de poursuite d’étude. La mise en place de dispositifs d’accompagnement à l’université et la diversification des parcours prévue par l’arrêté licence du 30 juillet 2018 complètent ce dispositif, qui articule orientation et formation. Par ailleurs, la réforme fixée par le cadre national des formations (CNF, arrêté modifié le 7 août 2018 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master) prévue par la loi du 22 juillet 2013 sur l’enseignement supérieur et la recherche, continue à placer les étudiants des cursus licences générale et professionnelle au cœur des dispositifs de formation au moyen de quatre leviers : une meilleure information préalable à l’entrée en formation et une orientation s’appuyant sur des étapes clés de formation depuis le baccalauréat jusqu’au diplôme de premier cycle, la réorganisation des parcours de formation favorisant une progressivité des apprentissages, la rénovation de la pédagogie et la préparation à l'insertion professionnelle, dans le cadre, notamment, du contrat pédagogique pour la réussite étudiante.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Le fil conducteur de la réforme est celui de la spécialisation progressive du parcours de l’étudiant en licence, permettant à ce dernier d’élaborer son projet personnel et professionnel au fur et à mesure de l’avancée dans le cursus. La spécialisation progressive se concrétise par la mise en œuvre de socles de compétences pluridisciplinaires communs à plusieurs mentions de licences et/ou licences professionnelles. Le cycle licence intègre désormais pleinement les licences professionnelles (LP) dans l’offre de formation, faisant du parcours y menant une voie tout aussi naturelle que celles menant à une troisième année de licence générale (L3), selon le projet personnel et professionnel de l'étudiant. Les voies de spécialisation vers la L3 ou de professionnalisation vers la LP s'anticiperont maintenant d'égale manière, au moyen de parcours adaptés au sein des deuxièmes années de licence. Cette organisation participe aussi à la fluidité des parcours entre les différentes filières de formation (licence, licence professionnelle, DUT, formations en santé, etc.). Ajoutons le renforcement au cours de l’année 2018-2019 des dispositifs permettant aux bacheliers professionnels de privilégier les voies de réussite dans l’enseignement supérieur : expérimentation sur l’accès prioritaire en STS pour les bacheliers ayant un avis favorable du conseil de classe de l’établissement d’origine, confirmation des dispositifs de quota dans les formations de STS, etc. Parachevant l’inscription de l’enseignement supérieur en France dans le cadre des trois cycles du processus de Bologne, la réforme du master par la loi n°2016-1828 du 23 décembre 2016 portant adaptation du deuxième cycle de l’enseignement supérieur français au processus de Bologne (système Licence-Master-Doctorat notamment) a modifié les modalités de recrutement en master en déplaçant celles-ci au premier semestre de master. Elle rappelle également que le master est une formation déployée sur quatre semestres. Ainsi, si les établissements peuvent mettre un dispositif de recrutement à l’entrée du master, ils sont aussi tenus de conduire les étudiants au terme de la formation jusqu’à la diplomation, sous réserve naturellement des validations intermédiaires selon des modalités qui leur sont propres. Corollaire de cette disposition, les étudiants diplômés d’un diplôme national de licence se voient garantir un accès à un master compte tenu de l'offre de formation existante, de leur projet professionnel et de la compatibilité de la mention du diplôme national de licence obtenu avec les mentions de master existantes selon les modalités précisées par le décret du 25 janvier 2017. Au terme de la deuxième campagne en vue de la rentrée universitaire 2018-2019, 2617 étudiants diplômés de licence sans réponse favorable des établissements à leurs candidatures ont adressé une saisine recevable à leur recteur de région académique pour une poursuite d’études en master, en progrès par rapport à la première campagne même s’ils représentent toujours moins de 2 % étudiants licenciés. Grâce à l’engagement des services rectoraux et à l’examen spécifique des établissements alors contactés, près de 940 d’entre eux (contre environ 800 l’année passée) ont eu accès à une formation de master via le téléservice. Enfin, s’agissant du 3ème cycle du processus de Bologne, l’arrêté du 25 mai 2016 relatif au cadre national de la formation doctorale a unifié les textes relatifs aux doctorats portant sur les écoles doctorales, la formation doctorale et la délivrance du diplôme et a abrogé les textes antérieurs. Il réaffirme que « la formation doctorale est une formation à et par la recherche et une expérience professionnelle de recherche » ; la valorisation du doctorat en vue de l’insertion est également soulignée avec l’affirmation que « les compétences spécifiques acquises au cours de cette formation permettent d'exercer une activité professionnelle à l'issue du doctorat dans tous les domaines d'activités, dans le secteur public aussi bien que privé. » Dans cette perspective, l’année 2018 a été celle de l’inscription du doctorat au Répertoire national des certifications professionnelles (RNCP), conformément aux perspectives tracées l’année précédente. Dans le cadre de la loi du 5 septembre 2018, « liberté pour choisir son avenir professionnel », le doctorat est également classé au niveau 8 du nouveau cadre national de certification.
 
@@ -916,7 +891,6 @@ Le fil conducteur de la réforme est celui de la spécialisation progressive du 
 Le numérique est un enjeu de société majeur, identifié comme tel à travers la loi n° 2013-660 du 22 juillet 2013 qui enjoint en outre chaque regroupement d’universités et d’établissements d’enseignement supérieur à définir une stratégie numérique portée par un vice-président chargé de ces questions, à rendre disponibles certains de leurs enseignements sous forme numérique et à enrichir les parcours par des ressources numériques. La loi n° 2016-1321 pour la république numérique du 7 octobre 2016 renforce l’obligation pour les établissements d’enseignement supérieur de valoriser les usages du numérique sur l’ensemble des missions qui sont les leurs. Visant à favoriser la circulation des données et du savoir, elle met l’accent sur la pédagogie et ses innovations au service des formations appelées à se développer tout au long de la vie. La loi n° 2018-166 du 8 mars 2018 relative à l'orientation et à la réussite des étudiants et la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel renforcent la nécessité pour les établissements de rénover leur offre de formation, ce qui se traduit à la fois par la généralisation d’une approche par compétences et un appui privilégié sur le numérique facilitant la personnalisation, l’hybridation, la flexibilisation.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 150 33 -->
 
 Depuis 2015, le groupement d'intérêt public (GIP) FUN-MOOC met à disposition de ses établissements membres une plateforme, une infrastructure et une cellule d’appui pour favoriser la création de Massive Online Open Courses (MOOC) et de Small Private Online Courses (SPOC) dans l’enseignement supérieur. Depuis la création du GIP, le nombre d’établissement producteurs de MOOC est en croissance (aujourd’hui 125) ainsi que le nombre de MOOC produits (plus de 500). Le nombre d’inscrits dépasse 1,6 million. De façon à pouvoir poursuivre son développement en dehors de ses membres (Universités étrangères, organismes de formation, entreprises privées, etc.), FUN-MOOC a créé une filiale de droit privé (Fun Partenaires) au 1 er janvier 2018. Cette filiale permet de développer de nouveaux partenariats internationaux (comme celui avec le Maroc ou la Côte d’ivoire) et de renforcer les relations avec les entreprises, les OPCA et plus largement les acteurs du monde socio-économique et favoriser ainsi le développement de la formation professionnelle continue. Conjointement, le portail Sup-numerique rassemble l’ensemble des modules d’enseignement ou des formations à distance disponibles dans les établissements d’enseignement du supérieur. Il donne également accès à un catalogue de plus de 32 000 ressources éducatives et au catalogue/calendrier des MOOC de l’enseignement supérieur.  Il valorise les réalisations et retours d’expériences dans le domaine de l’enseignement, grâce aux contributions des équipes pédagogiques sur tout le territoire. Depuis son lancement en octobre 2015, environ 420 articles ont été publiés et renvoient vers leurs auteurs dans les établissements. Ils témoignent de l'importance des transformations portées par le MESRI, de la qualité de son accompagnement et de son soutien, ainsi que de la dynamique des équipes sur le terrain. Il permet ainsi un essaimage d’innovations, de pratiques pédagogiques et numériques efficaces. Ce portail, qui a recueilli plus de 800 000 visites en 2018, constitue, pour ceux qui veulent apprendre « en ligne », enseigner ou transformer leur établissement d’enseignement, un véritable guichet unique dédié à la rénovation pédagogique et numérique de l’enseignement supérieur. III) Le développement de l'accompagnement des établissements au service du renforcement de leur autonomie
 
@@ -933,7 +907,6 @@ Le dispositif de suivi, d’alerte et d’accompagnement des établissements mis
 Dans le cadre de l’accompagnement des établissements, la mission d’expertise et de conseil (MEC) de la DGESIP assure un soutien auprès des établissements en élaborant des outils méthodologiques et en procédant, dans les cas de situations complexes, à des diagnostics économiques et stratégiques. A cet effet, la MEC pilote le projet de « connaissance des coûts des activités des établissements d'enseignement supérieur et de recherche », en concertation avec la conférence des présidents d’université (CPU) et la conférence des directeurs des écoles françaises d’ingénieurs (CDEFI) et en lien avec les autres directions et services du ministère. Ce projet de déploiement d’une comptabilité analytique est porteur d’enjeux majeurs pour les établissements en termes de renforcement nécessaire de leur pilotage, d’aide à la décision stratégique, de financement, d’accompagnement de la transformation et d’amélioration de la performance. Il représente aussi pour l’État un levier pour améliorer son rôle de régulateur du système de l’enseignement supérieur et de la recherche en visant une meilleure adéquation entre stratégie, moyens et résultats.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 La démarche adoptée a nécessité au préalable une phase d’élaboration d’un référentiel partagé des coûts de formation et de recherche avec les différentes parties prenantes et d’une méthodologie de co-construction des coûts des activités (formation, recherche, soutien et support). Après une phase d’expérimentation probante menée en 2015 et 2016 avec une quinzaine d’établissements (douze établissements et cinq écoles d’ingénieurs) volontaires et représentatifs de la diversité des établissements, une phase de généralisation de la démarche a été engagée à la rentrée 2017 selon le rythme quinquennal des vagues contractuelles en commençant avec les établissements de la vague E (environ une trentaine). Un bilan de cette première vague a été réalisé auprès du COPIL du projet à l’été 2018 pour identifier les facteurs de réussite de la démarche comme les points de vigilance. Des améliorations ont également été apportées dans la démarche d’accompagnement des opérateurs de la vague A à la rentrée 2018, notamment par un renforcement de l’équipe projet mobilisée auprès des établissements et par une offre d’appui technique personnalisée. Un retour d’expérience a été organisé fin 2018 avec les établissements de la vague E. Il a permis de présenter et de discuter des coûts et revenus consolidés des activités d’une vingtaine d’établissements, ainsi que des premiers éléments de grandeur (coûts étudiants, taux d’encadrement, nombre d’heures de formation…).
 
@@ -944,12 +917,10 @@ Concernant l’immobilier, après audit, par l’IGAENR et l’Inspection géné
 Le Processus de Bologne initié en 1999 par la France avec l’Allemagne, l’Italie et le Royaume Uni est un processus intergouvernemental non contraignant qui a conduit à la création en 2010 de l’Espace Européen de l’Enseignement Supérieur (EEES). Complémentaire de la politique de l’Union Européenne, il fonctionne comme un laboratoire d’idées promouvant un dialogue ouvert et des échanges d’expériences, laissant à chaque État membre une latitude pour décliner en fonction de son contexte national ses recommandations. La France a célébré à Paris en mai 2018 les 20 ans de la « Déclaration de la Sorbonne », texte fondateur de l’ensemble du Processus. Pour préparer cet événement, le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation a porté le Secrétariat exécutif du Processus de Bologne chargé de coordonner l’ensemble du processus avec ses 48 États membres en organisant différents groupes de travail à partir des lignes directrices qui avaient été établies dans le Communiqué des ministres d’Erevan en 2015. La Conférence de Paris a donné une nouvelle dynamique à l’Espace Européen de l’Enseignement Supérieur et a permis de relever les défis nouveaux qui se présentent. Avec la transformation numérique des sociétés, les façons d’étudier, le rapport au savoir, les formes du travail connaissent des mutations importantes. La lisibilité et la comparabilité des diplômes, le renforcement de la mobilité, le système des crédits, la démarche qualité sont autant d’éléments majeurs du processus de Bologne qui permettent d’inventer des modalités de formation nouvelles. D’autre part, les établissements de formation sont des vecteurs de démocratie et porteurs des valeurs fondamentales inaliénables de l’enseignement supérieur. La Conférence a ainsi été aussi l’occasion de réaffirmer que l’enseignement supérieur doit conjuguer excellence et inclusion, formation et recherche et doit s’attacher à développer une plus grande mobilité des étudiants, des équipes.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire RAPPORT ANNUEL DE PERFORMANCES Programme n° 150 35 -->
 
 En cohérence avec les perspectives européennes, l’objectif est de renforcer l’ouverture européenne et internationale des établissements d’enseignement supérieur français (objectif 5), notamment en développant la mobilité des étudiants et des enseignants, ainsi qu’en projetant le système d’enseignement supérieur français à l’étranger, en particulier en Afrique. Les premières bases ont été élaborées pour la création d’un Campus Franco-sénégalais et d’une université franco-tunisienne pour l’Afrique et la Méditerranée. Par ailleurs, le Ministère a initié une réflexion sur sa stratégie d’attractivité et d’accueil des étudiants internationaux,, dans un contexte de forte croissance de la mobilité étudiante mondiale, qui a abouti à l’élaboration de la stratégie "Bienvenue France", annoncée en novembre 2018. Avec cette stratégie, la France se fixe un double objectif : accueillir un demi-million d’étudiants étrangers à l'horizon 2027 (on en compte actuellement 324 000) et favoriser le départ à l’étranger de davantage d’étudiants, dans le cadre des échanges universitaires ou d’une mobilité diplômante.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formations supérieures et recherche universitaire Programme n° 150 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 <!-- tableau id=p036-t182 pages=36 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -980,7 +951,6 @@ En cohérence avec les perspectives européennes, l’objectif est de renforcer 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1015,7 +985,6 @@ Limites et biais connus :
 L’indicateur n’est pas un taux d’accès d’une population réelle, qui ne peut être constaté qu’annuellement et ne pourrait être obtenu que par un recensement de la population. La répartition par âge des DUT, BTS et licence est connue mais la répartition par âge pour les autres diplômes ne l'est pas et des répartitions théoriques sont appliquées. Le passage au LMD induit une suppression progressive des DEUG, ce qui conduit à une rupture de série à partir de 2012. Les DEUG intermédiaires validant une L2 ne sont désormais plus pris en compte : avec la mise en œuvre désormais achevée du LMD, leur consistance en tant que diplôme du supérieur n’est plus avérée et leur prise en compte dans les systèmes d’information très hétérogène d’un établissement à l’autre, ce qui rendait l’indicateur fragile. Depuis 2012, la méthodologie a été revue en conséquence. La nouvelle série présente comme l’ancienne un profil en croissance, mais la valeur absolue de l’indicateur est plus faible. Le résultat dépend étroitement de la pyramide des âges pour la tranche 17-33 ans, la révision de la série vient de la prise en compte des pyramides des âges publiées par l’Insee.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 <!-- tableau id=p038-t130 pages=38 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -1068,7 +1037,6 @@ Limites et biais connus :
 - Pour les diplômés de BTS, la donnée de réalisation 2011 (90,9 %) a été modifiée sur le RAP 2013. La valeur présentée au PAP 2013 provenait de l’enquête triennale « Génération » réalisée par le CEREQ et présentait le taux d’insertion professionnelle à 3 ans. Les données de réalisation 2011 et 2012 sont issues des enquêtes IVA et IPA.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 39 -->
 
 - Par ailleurs, les indicateurs relatifs aux diplômés de BTS (IVA/IPA) et de Doctorat (enquête Génération) ne sont pas comparables avec ceux issus des enquêtes de DUT de licence professionnelle et de master. En effet, les dates d’interrogation varient selon l’enquête retenue (respectivement 7 mois, 3 ans et 30 mois après le diplôme). Le processus d’insertion des jeunes diplômés se poursuit tout au long des premières années sur le marché du travail. De plus, les champs d’enquête ne sont pas similaires (limite d’âge, etc.).
 
@@ -1121,7 +1089,6 @@ Abréviations :
 - so : sans objet : données non recueillies.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.3 Formation continue
 
@@ -1168,7 +1135,6 @@ Les valeurs des trois sous-indicateurs pour l’année n sont disponibles au RAP
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1183,7 +1149,6 @@ Cette politique s'inscrit dans le cadre communautaire stratégique et de coopér
 - au moins 20 % des diplômés de l'enseignement supérieur et 6 % des 18-34 ans disposant d'une qualification professionnelle initiale devraient avoir effectué une partie de leurs études ou de leur formation à l'étranger. Depuis plusieurs années, l'accroissement du nombre de bacheliers est pour l’essentiel celui des bacheliers professionnels, qui sont les moins bien préparés à une entrée dans l'enseignement supérieur. Un travail spécifique a donc été entrepris vis-à-vis de cette population de bacheliers avec une phase d’orientation active favorisant une meilleure connaissance des filières de poursuites d’études, un accompagnement adapté dans l’ensemble de la période de formation du Bac-3 au Bac+3 pour leur donner les meilleures chances de réussite dans un parcours d’enseignement supérieur adapté. Ainsi l’augmentation continue et régulière du taux de diplômés du supérieur se poursuit avec un résultat enregistré en 2017 de 51,3 %. Si le pourcentage de diplômés de l’enseignement supérieur dans une classe d’âge indique l’élévation globale des qualifications de la population qui entre en activité professionnelle, l’indicateur 1.2 caractérise la pertinence de ces formations dans le contexte économique global. Ainsi, dans un contexte de l’emploi tendu pour ceux qui ne poursuivent pas leurs études, l’insertion des diplômés de l’enseignement supérieur reste très favorable. Ainsi, les titulaires d'un BTS voient leurs taux d’insertion sept mois après leur diplôme encore progresser à 72,5 % en 2018. Si la poursuite d’études des titulaires de DUT, après un tassement en 2011 et 2012, atteint 91 % en 2017, le taux d'insertion professionnelle également à 91 % reste très favorable en 2017. Les diplômés des licences professionnelles, dont les cursus organisés avec une forte interaction avec les branches professionnelles auxquelles ils se rattachent s’insèrent toujours aussi bien (94 % en 2017). Ce résultat peut s’expliquer par la connaissance mutuelle des formateurs et des acteurs économiques autour de ces filières de formation et par la pertinence des compétences acquises au cours de cette formation, le plus souvent complémentaire d’un premier diplôme de technicien supérieur (BTS ou DUT). Cette évolution dessine aussi probablement une appropriation par tous des rythmes du processus de Bologne avec une fin de premier cycle de l’enseignement supérieur se situant après une licence (Bac+3) car le lien avec les milieux économiques est également fort pour les DUT et qu’une carence en la matière ne saurait donc expliquer un tassement de l’insertion des DUT depuis 2010. Ces évolutions constituent d’ailleurs des références obligées pour la politique de formation et de diplomation dans l’enseignement supérieur. Ainsi la ministre de l’enseignement supérieur, de la recherche et de l’innovation a engagé une réflexion large – concertation, rapport d’étude auprès d’experts de haut niveau – pour mettre en perspective d’une part le besoin de professionnalisation du premier cycle de l’enseignement supérieur, d’autre part l’intégration aboutie dans le schéma du processus de Bologne en interrogeant la formation à bac+2 des DUT. L‘amélioration de la conjoncture en matière de recrutement est aussi sensible sur l’insertion professionnelle des titulaires d’un master qui retrouvent un taux d’insertion à 91 % en 2016 confirmé en 2017. Ce taux d’insertion révèle que ce diplôme demeure une valeur de référence pour les employeurs. Le nouveau cadre national conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master consacre ce dernier comme une formation comprenant des enseignements théoriques, méthodologiques et appliqués et une ou plusieurs expériences en milieu professionnel, notamment sous la forme de stages. Le master est donc confirmé comme le diplôme de référence sur le marché du travail. Pour autant, dans une perspective de formation tout au long de la vie et de réussite dans le premier cycle de l’enseignement supérieur, l’évolution vers un diplôme de premier cycle professionnalisant et insérant doit interroger sur cette référence acquise dès la formation initiale. Le pourcentage de titulaires d’un diplôme de master en poursuite d’études poursuit sa diminution, ce qui témoigne d’un marché de l’emploi mieux orienté. Cette formation étant professionnelle (y compris vers les métiers de la recherche), il est naturel que 62 % des titulaires d’un master choisissent de rejoindre directement le monde du travail. Pour autant, la recherche étant une composante du diplôme, il est tout à fait cohérent qu’une partie des titulaires d’un master souhaitent poursuivre leurs études en troisième cycle Concernant le doctorat, la loi du 22 juillet 2013 relative à l'enseignement supérieur et à la recherche tend notamment à renforcer cet objectif d’insertion professionnelle quel que soit le contexte d’insertion (recherche privée/publique, enseignement, métiers en dehors des secteurs recherche-enseignement). A cet égard, le doctorat a fait l’objet d’un arrêté décrivant les compétences transversales acquises dans le cadre de la formation (arrêté du 27 juillet 2018) ainsi que d’une inscription au cours de l’automne 2018 de ce diplôme au Registre national de certifications professionnelles. Plusieurs actions visent à renforcer le lien entre le monde académique et le monde socio-économique pour favoriser l’insertion professionnelle des étudiants diplômés ; la loi du 5 septembre 2018 « liberté pour choisir son avenir professionnel » renforce cette orientation. Citons en particulier la démarche en termes de compétences qui contribue à donner de l’information sur les aptitudes des diplômés à occuper un poste ; c’est dans cet esprit qu’a été publié début 2015 un référentiel des compétences acquises au terme d’une licence générale ; la lisibilité des formations par le monde économique est également accrue par la nomenclature des mentions de diplômes nationaux publiée en 2014 (45 mentions pour les licences générales, 173 pour les licences professionnelles et 252 pour les masters). Concernant le doctorat, la rénovation du cadre régissant la formation doctorale publiée en 2016 et l’identification des compétences partagées par tous les docteurs devraient améliorer l’intérêt du diplôme pour les futurs employeurs des secteurs publics comme privés pour des fonctions au-delà des domaines de la recherche et de la formation. La formation continue (indicateur 1.3) contribue elle aussi significativement à la poursuite de l’objectif 1. Le sous-indicateur 1.3.2, centré sur le flux de diplômés de la formation continue, poursuit son augmentation. Cette évolution indique la pertinence des actions engagées par les établissements pour accueillir et faire réussir les publics de la formation continue. Elle devrait se poursuivre au cours des prochaines années du fait de l’incitation ministérielle relayée dans le dialogue contractuel avec les établissements ; elle bénéficiera également des incitations pour se former dont bénéficieront les salariés dans le cadre issu de la loi »liberté pour choisir son avenir professionnel » réformant la formation professionnelle et ses financements. Les appels à manifestation d’intérêt fin 2015 et début 2017, dotés de 40 ETP, pour le développement de la formation tout au long de la vie doivent permettre une progression en matière de présence de l’enseignement supérieur sur le marché de la formation continue : au total, 21 établissements ont été sélectionnés depuis début 2016 à cet effet et seront accompagnés par la DGESIP tout au long de l’année. Le nombre total de validation des acquis de l’expérience (VAE, sous-indicateur 1.3.3), validations totales et partielles, réalisées en 2017, poursuit la baisse observée depuis l’année 2007 qui marque la fin de la gestion nationale de l’action du fonds social européen (FSE) permettant de financer des projets portant sur la validation des acquis. Dans le cadre de la feuille de route ministérielle sur la formation tout au long de la vie, les évolutions pédagogiques – touchant tant la formation initiale que continue – à l’image de la modularisation des diplômes doivent contribuer au développement de la formation continue mais aussi à la redynamisation de la VAE pour validation partielle ou totale des diplômes. Engagée en 2015, la réécriture des formations en blocs de compétences sur les BTS, participe également à cette évolution, en permettant en parallèle la conservation des certifications acquises.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 43 -->
 
 ### OBJECTIF N° 2
 
@@ -1217,7 +1182,6 @@ L’échantillon de sortants ayant interrompu leurs études dans l’enseignemen
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 2.2 Mesures de la réussite étudiante
 
@@ -1261,7 +1225,6 @@ Limites et biais connus :
 - Concernant le sous-indicateur relatif au taux de réussite en doctorat, la mesure propose une vision partielle de la réussite en doctorat puisqu’elle ne porte que sur les thèses soutenues et donc sur les doctorants ayant abouti sur le parcours en doctorat. Le sous-indicateur ne permet pas de statuer sur la réussite globale de l’ensemble des inscrits en doctorat puisque ne sont pas comptabilisés les doctorants n’ayant pas soutenu pour diverses raisons, qui ne sont d’ailleurs pas toujours significatives d’un échec dans le parcours de formation et peuvent relever par exemple d’une insertion professionnelle anticipée.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 45 -->
 
 <!-- tableau id=p045-t138 pages=45 -->
 - **Titre** : Historique des valeurs de l'indicateur :
@@ -1288,7 +1251,6 @@ Si les taux de réussite sont variables selon le type de baccalauréat obtenu, l
 Les résultats présentés reprennent les améliorations effectuées pour le PAP 2016 : automatisation des programmes de calcul, traitement des cas d’inscriptions et de résultats multiples, inclusion des cas de réussite en 1 an dans la réussite en 2 ans. La loi sur l’enseignement supérieur et la recherche du 22 juillet 2013 affirme l’orientation préférentielle des bacheliers technologiques vers les filières des IUT.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 | Périodicité du suivi de la cohorte | unité › % | 2011 › 2008-2011 | 2012 › 2009-2012 | 2013 › 2010-2013 | 2014 › 2011-2014 | 2015 › 2012-2015 | 2016 › 2013-2016 | 2017 › 2014-2017 |
@@ -1331,7 +1293,6 @@ La réussite en Master en 2 ans a progressé régulièrement entre les années 2
 En 2017, 42,6 % des nouveaux docteurs ont soutenu leur thèse en moins de 40 mois, soit à peu près la durée prévue par les textes. Pour 31 % d’entre eux, une année supplémentaire a été nécessaire. 9,9 % des doctorats délivrés ont nécessité plus de 6 années de préparation. Entre 2007 et 2010, les durées paraissaient assez stables. Depuis 2010, la durée des thèses diminue, résultant d’une augmentation des thèses de moins de 40 mois et d’une diminution de la part des thèses de plus de 40 mois.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1346,7 +1307,6 @@ La réforme fixée par le cadre national des formations (CNF, arrêté modifié 
 Le fil conducteur de la réforme est celui de la spécialisation progressive du parcours de l’étudiant en licence, permettant à ce dernier d’élaborer son projet personnel et professionnel au fur et à mesure de l’avancée dans le cursus. La spécialisation progressive se concrétise par la mise en œuvre de socles de compétences pluridisciplinaires communs à plusieurs mentions de licences et/ou licences professionnelles. Le cycle licence intègre désormais pleinement les licences professionnelles (LP) dans l’offre de formation, faisant du parcours y menant une voie tout aussi naturelle que celles menant à une troisième année de licence générale (L3), selon le projet personnel et professionnel de l'étudiant. Les voies de spécialisation vers la L3 ou de professionnalisation vers la LP s'anticiperont maintenant d'égale manière, au moyen de parcours adaptés au sein des deuxièmes années de licence. Cette organisation participe aussi à la fluidité des parcours entre les différentes filières de formation (licence, licence professionnelle, DUT, formations en santé, etc.). Ajoutons le renforcement au cours de l’année 2018-2019 des dispositifs permettant aux bacheliers professionnels de privilégier les voies de réussite dans l’enseignement supérieur : expérimentation sur l’accès prioritaire en STS pour les bacheliers ayant un avis favorable du conseil de classe de l’établissement d’origine, confirmation des dispositifs de quota dans les formations de STS, etc. La réussite en BTS (sous-indicateur 2.2.1) est stable en 2018. Sur une longue période, la progression est significative alors que la part des bacheliers non généraux a crû : ainsi, le taux de réussite était de 73,5 % en 2006 alors qu’il atteint 80 % en 2018. Dans le même temps, la réussite des bacheliers professionnels a progressé d’environ 10 points. Les efforts engagés, notamment par le dispositif d'orientation anticipée, pour mieux préparer en première ou en terminale les futurs bacheliers professionnels qui souhaitent poursuivre dans l’enseignement supérieur et les accueillir de façon adaptée dans les STS doivent être poursuivis pour favoriser une plus grande réussite de ces bacheliers dans ces parcours. Les taux de réussite en DUT (sous-indicateur 2.2.2), présentant une évolution différenciée et des disparités importantes entre les différentes filières de baccalauréat, doivent être redynamisés. Le développement de dispositifs d’accompagnement des étudiants, l’adaptation de la pédagogie et le décloisonnement des parcours permettent notamment que les étudiants issus de la filière professionnelle retrouvent le niveau de réussite de 2012, même si celui des bacheliers technologiques subit une évolution  à la baisse jusqu’en 2016 heureusement enrayée en 2017, malgré la rénovation complète des programmes pédagogiques de DUT, intervenue en 2013 dans le prolongement de la refonte des programmes des filières technologiques du lycée, et qui devrait contribuer à réduire les écarts de réussite.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La légère hausse globale constatée en 2016 se confirme en 2017 apportant un bilan positif aux effets conjugués de la réforme des programmes et des dispositifs issus de la loi.
 
@@ -1376,7 +1336,6 @@ Commentaires techniques
 Source des données : Données Thomson Reuters, base Web of Science (WoS). Les données sont validées, calibrées et structurées par l'OST du HCERES.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 49 -->
 
 Mode de calcul : Les trois premiers sous-indicateurs relatifs à la « part de publications des opérateurs du programme » se calculent en divisant le « nombre de publications de référence internationale des opérateurs du programme » par le « nombre de publications de référence internationale de l’UE (part européenne), du monde (part mondiale), ou de l’espace France/Allemagne/Grande-Bretagne». Le quatrième sous-indicateur « reconnaissance scientifique des opérateurs du programme » se calcule en divisant la « part mondiale de citations à deux ans des publications de référence internationale des opérateurs du programme » pour une année n, par « la part mondiale de publications de référence internationale des opérateurs du programme » la même année. Les calculs sont en compte fractionnaire, c’est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, ces indicateurs sont calculés en moyenne triennale glissante du nombre de publications et de citations : la valeur indiquée en année n étant alors la moyenne des valeurs constatées en n, n-1 et n-2. Les principaux opérateurs sont les établissements publics à caractère scientifique, culturel et professionnel (EPCSCP) et certains établissements publics (établissements universitaires, écoles d’ingénieurs indépendantes sous tutelle du MESRI, les IEP, les ENS, les EFE, les observatoires de Paris et Nice). Limites et biais connus :
 
@@ -1401,7 +1360,6 @@ Par ailleurs, pour interpréter les résultats, il convient de souligner la spé
 Le double trait du tableau exprime que l'on ne peut faire d'évolution entre deux années appartenant à deux volets différents (nouveau périmètre et nouvelle méthode de repérage).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 L’indicateur de la part des publications dans l’ensemble resserré sur la production France/Allemagne/Royaume-Uni permet de comparer des pays caractérisés par la maturité de leur recherche. Les opérateurs du programme sont positionnés dans un ensemble de maturité scientifique comparable. Historique des valeurs de l'indicateur d'impact relatif à deux ans :
 
@@ -1430,7 +1388,6 @@ Quant au quatrième sous-indicateur, il est nécessaire de rappeler qu’une ana
 - enfin, l’internationalisation de la recherche est croissante en particulier dans l’espace européen et une même publication relève souvent le fait de plusieurs équipes. Ceci amène à s’interroger à l’avenir sur l’interprétation des indicateurs lorsque les publications impliquent plusieurs pays à la fois, même si l’impact de cette internationalisation reste marginal.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 51 -->
 
 ### OBJECTIF N° 4
 
@@ -1484,7 +1441,6 @@ En raison du changement de la méthodologie d'enquête pour le secteur public en
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -1528,7 +1484,6 @@ Le montant de recette nette générée par les redevances sur titre de propriét
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 53 -->
 
 Commentaires techniques
 
@@ -1580,7 +1535,6 @@ Historique des valeurs de l'indicateur :
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 <!-- tableau id=p054-t138 pages=54 -->
 - **Titre** : 2- Historique des données primaires – Effectifs et part des enseignants-chercheurs de nationalité étrangère parmi les recrutés de l'année :
@@ -1622,7 +1576,6 @@ Commentaire : L’arrêté ministériel du 6 janvier 2005 a permis d’assouplir
 Les co-publications internationales sont considérées comme des indicateurs fiables des collaborations scientifiques internationales. C'est en particulier le cas des co-publications avec un pays membre de l'Union Européenne. Le s co-publications sont mesurées ici en compte de présence : le fait de co-signer suppose l’existence d’une relation entre laboratoires co-signataires indépendamment du nombre total de co-signataires. Ce mode de décompte interdit d’additionner ou de soustraire différentes valeurs de l’indicateur (création de doubles comptes). Il convient également de souligner la spécificité française. Alors que dans les autres pays de l’Union européenne et du monde, la recherche se fait essentiellement au sein des Universités, en France, la recherche s’effectue dans les laboratoires conjoints des universités et des organismes de recherche.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 55 -->
 
 <!-- tableau id=p055-t138 pages=55 -->
 - **Titre** : Historique des valeurs de l'indicateur : Nombre d’inscriptions annuelles de doctorants en cotutelle internationale de thèse :
@@ -1666,7 +1619,6 @@ Commentaire :
 Les équipes de recherche des pays de l'Union et des pays associés se coordonnent pour élaborer un projet qui sera soumis à évaluation par la Commission. Les projets sont en concurrence pour chaque programme du PCRD et sélectionnés à la fois pour leur qualité scientifique et leur pertinence sociétale, et selon les priorités politiques fixées pour le programme (y compris l'intégration de partenaires de pays moins avancés scientifiquement). Pour interpréter les résultats, il convient de souligner la spécificité française : alors que dans les autres pays de l’Union européenne et du monde, la recherche se fait essentiellement, voire uniquement dans les universités, en France, la recherche se fait dans les universités et les organismes de recherche. Or, la base utilisée ne permet pas actuellement d’assigner systématiquement les projets à toutes les tutelles des laboratoires impliqués. Dans cette mesure, les variations des indicateurs peuvent être partiellement dues à ces difficultés de repérage.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 <!-- tableau id=p056-t130 pages=56 -->
 - **Titre** : Historique des valeurs :
@@ -1682,7 +1634,6 @@ Les équipes de recherche des pays de l'Union et des pays associés se coordonne
 À compter du PAP 2015, l’indicateur 5.1 permet de rendre compte de la part des étudiants étrangers inscrits en master et doctorat sur l’ensemble des étudiants de ces mêmes formations. Auparavant, l’indicateur renseignait sur la part des étudiants étrangers dans ces formations au regard de l’ensemble des étudiants étrangers inscrits. Cette évolution permet de mieux rendre compte de la place des étudiants étrangers dans les formations de master et de doctorat. Les réalisations 2018 font apparaître une légère hausse de la part des étudiants étrangers inscrits aux niveaux master (0,1 point) et une hausse plus significative de la part des étudiants étrangers inscrits en doctorat (1 point). Les mesures de 2015 relatives à l’accueil des étudiants étrangers (décret du 30 juin 2015 permettant la délivrance du titre de séjour par la préfecture du département où se situe ledit établissement quel que soit le lieu de résidence de l'intéressé, circulaire du 3 septembre 2015 conjointe au ministère chargé de l’enseignement supérieur et de la recherche et au ministère de l’Intérieur relative aux conditions de mise en œuvre de ces guichets uniques, mesure 4 du plan national de vie étudiante prévoyant l’amplification du déploiement des guichets uniques en 2016), avaient été prises pour renforcer l’attractivité du pays vis-à-vis de ces publics. Plus récemment, la loi du 7 mars 2016 sur le droit des étrangers en France visait notamment à améliorer l'accès et le séjour sur le territoire national des étudiants et scientifiques hors Union Européenne. Elle instaurait notamment le passeport « talents », titre de séjour valable jusqu’à quatre ans pour le chercheur étranger et sa famille, qui constitue le titre unique ouvert aux chercheurs étrangers. Cette mesure facilite les démarches des chercheurs étrangers, dont les doctorants, souhaitant venir en France pour y développer un projet de recherche. L’initiative « make our planet great again » lancée le 2 juin 2017 par le Président de la République  a pu contribuer à une meilleure attractivité pour les étudiants et chercheurs étrangers. L’attractivité internationale des établissements d’enseignement supérieur et de recherche est également appréhendée à travers la proportion d’étrangers dans les recrutements d’enseignants-chercheurs (indicateur 5.2). Le taux de réalisation de 2018 est inférieur à celui de 2017 de 1,4 point, principalement du fait d’une baisse importante du taux d’étrangers parmi les maîtres de conférences nouvellement recrutés (14,4 % en 2018 contre 18,0 % en 2017) tandis que le taux d’étrangers parmi les nouveaux professeurs augmente (11,6 % en 2018 contre 8,0 % en 2017) Le nombre des nouveaux inscrits en co-tutelle internationale de thèse (indicateur 5.3.1) apparaît en baisse,  toutefois les données réalisées 2018 ne sont pas disponibles et au vu  des écarts importants et variables entre données provisoires et définitives les années précédentes, il n’est pas possible de conclure. La réalisation 2018 de la part des articles co-publiés avec un pays membre de l’Union européenne dans les articles des opérateurs du programme (sous indicateur 5.3.2) montre une augmentation. Cette prévision confirme une tendance déjà observée de notre capacité à construire des synergies scientifiques de qualité au niveau européen, ainsi que l’internationalisation croissante des opérateurs français. A titre liminaire, il convient de rappeler ici certains biais liés à l’indicateur proposé. En effet, certains établissements du programme 150 peuvent être impliqués dans un projet du PCRI sans avoir été repérés car ils n’apparaissent pas dans la table des participants de la base. Par exemple, les équipes universitaires dans les UMR pour lesquelles le CNRS est parfois le seul signataire de la convention de subvention PCRI. Les opérateurs du programme 150 connaissent une légère progression sur la participation au 8ème PCRD et un ralentissement sur leur taux de coordination de ces mêmes projets (indicateur 5.4). Le faible taux de coordination pour les établissements du programme 150 peut en partie s’expliquer par la double mission des enseignants-chercheurs qui est moins facilement compatible avec l’intensité induite par les activités de coordination des projets collaboratifs. L’insuffisance de la participation française au PCRI a conduit les services du Premier Ministre à commander en 2015 une évaluation de politique publique sur ce sujet afin d’identifier les leviers pour améliorer nos résultats sur le 8 ème PCRD. Suite à la publication du rapport, et sur la base d’un travail associant les acteurs de l’enseignement supérieur, de la recherche et de l’innovation, le Ministère déploie un plan d’action ambitieux en vue de renforcer la participation française dans le programme européen,  de mobiliser l’ensemble des équipes de recherche et d’innovation pour permettre à la France de tirer pleinement parti des opportunités offertes par une contribution active au PCRI. Les leviers d’actions identifiés sont multiples et différents selon qu’il s’agisse des acteurs publics, de grands groupes, de PME, ou d’acteurs de la société civile. Le plan d’action permettra de déclencher un faisceau d’actions convergentes et concomitantes à plusieurs niveaux. Ce plan d’action national se décline en 3 axes:
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 57 -->
 
 -inciter davantage d’acteurs à participer au programme cadre,
 
@@ -1712,7 +1663,6 @@ Commentaires techniques
 Source des données : Données administratives recueillies via le Système d'information sur le suivi de l'étudiant (SISE) rempli par les universités et établissements assimilés – MESRI / DGESIP – DGRI / – SD – SIES. Mode de calcul : Est rapporté le nombre de couples domaine-mention licence par établissement (en licence ou en master hors enseignement) présentant un nombre d'inscrits en année terminale inférieur à 50 pour la licence (ou à 30 pour le master) au nombre total de couples domaine-mention licence (ou master hors enseignement). Les étudiants pris en compte sont ceux inscrits en troisième année de licence ou en deuxième année de master hors enseignement (au titre de leurs inscriptions principales). En 2017-18, 30,8 % des couples domaine-mention de licence comptaient moins de 50 étudiants et 36 % des couples domaine-mention des master comptaient moins de 30 étudiants.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Limites et biais : L’indicateur est très sensible aux effets de seuil, ce qui, en période de baisse tendancielle de la démographie étudiante, entraîne mécaniquement une évolution défavorable de la valeur de l’indicateur. La mention est complémentaire au domaine puisqu'elle précise celui-ci dans l'intitulé des diplômes qui figurent sur les arrêtés d'habilitation. L'observation porte donc sur l'agrégat domaine/mention. Il est à noter qu'à l’intérieur d'une mention l'enseignement des parcours est très souvent mutualisé ce qui permet une réduction des coûts. Le passage à la nouvelle nomenclature de mentions de master à partir de 2015 s’est accompagné de l’abandon des spécialités. Pour maintenir un affichage différencié, les anciennes mentions à multiples spécialités ont souvent été converties en plusieurs mentions de la nouvelle nomenclature. Le passage à la nouvelle nomenclature des masters a donc entraîné, de facto, l’augmentation du nombre de mentions, et, par conséquent, l’augmentation de la part de mentions à faible effectifs. Historique des valeurs de l'indicateur :
 
@@ -1760,7 +1710,6 @@ Commentaire :
 La mesure de l’accès aux services et ressources documentaires de l’ESR se décline en deux sous-indicateurs. Le premier évalue le nombre d’entrées dans les espaces physiques des bibliothèques par étudiant au cours de l’année ; le second, le nombre de consultations par usager de la documentation électronique acquise et produite par les services documentaires.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 59 -->
 
 Historique des valeurs de l'indicateur :
 
@@ -1809,7 +1758,6 @@ Source des données :
 - 2nde étape : détermination du taux global d’occupation à partir de la moyenne pondérée de chaque type de salles par leurs surfaces respectives. Rappel du périmètre : occupation des salles de cours banalisées et amphithéâtres pour des activités d’enseignement, d’accueil des étudiants, d’examens ainsi que pour tout autre usage comme les colloques, manifestations ou locations. Ne sont pas compris dans le périmètre de cet indicateur les locaux d’enseignement dédiés aux travaux pratiques en raison d’une standardisation complexe. Le second sous-indicateur est un ratio qui rapporte au nombre total de sites secondaires, le nombre de ceux qui comptent moins de mille étudiants inscrits. Le seuil de 1 000 étudiants fait référence au schéma de services collectifs de l'enseignement supérieur et de la recherche (décret du 18 avril 2002). La définition du « site secondaire » retenue pour cet indicateur est la suivante : il s’agit d’une implantation d’un ou plusieurs établissements publics d’enseignement supérieur, dans laquelle est inscrit un étudiant au moins, et qui ne se situe pas dans une agglomération (unité urbaine de l’INSEE) siège d’un établissement public d’enseignement supérieur sous tutelle MESRI. Ne sont retenues que les implantations et les effectifs d’étudiants des établissements publics d’enseignement supérieur sous tutelle MESRI, ce qui exclut notamment les étudiants de STS et de CPGE. Les effectifs étudiants pris en compte ne concernent que ceux des établissements publics d'enseignement supérieur sous tutelle MESRI.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formations supérieures et recherche universitaire Programme n° 150 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les données de l'année universitaire n-1/n sont disponibles en août de l'année n. Limites et biais : Certains étudiants des sites secondaires sont comptabilisés au titre d’une unité administrative d'inscription (UFR, IUT, école...) du site siège. Mais on observe que cette modalité d’inscription est réversible d’une année à l’autre, entraînant des variations par conséquent non significatives. L’indicateur est particulièrement sensible aux effets de seuil (1 000 étudiants) et d’une manière défavorable en période de baisse tendancielle de la démographie étudiante.
 
@@ -1836,7 +1784,6 @@ L’année 2017 avait été celle de la mise en œuvre du plan bibliothèques ou
 L’année 2018 a quant à elle été marquée par des occupations et fermetures administratives qui ont perturbé le fonctionnement de nombreux établissements universitaires lors du mouvement de protestation contre la loi ORE. Si ces perturbations ont été de seulement quelques jours dans la majorité des établissements, elles ont pu atteindre plusieurs semaines dans les cas les plus sensibles.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Formations supérieures et recherche universitaire Programme n° 150 61 -->
 
 D’autres universités ont également fait mention d’une baisse de fréquentation des services documentaires consécutive à l’annulation des cours et/ou au report des examens, même si l’ouverture des bibliothèques avait pu être maintenue.
 
@@ -1853,7 +1800,6 @@ Si chaque établissement détermine librement son offre territoriale de formatio
 En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la création de 60 000 logements pour les étudiants à proximité des sites d’enseignement supérieur, prioritairement dans les zones en tension, et prévoit la mise en place à la rentrée universitaire 2018 d’un observatoire national du logement étudiant. Ce plan contribuera, par la densification et la diversification de l’offre autour des pôles les plus attractifs, à réduire les « coûts liés à l’éloignement », tout en offrant aux étudiants des conditions d’études plus favorables par rapport aux sites isolés, qui disposent en général d’équipements collectifs moins développés et donc d'une vie étudiante dont le dynamisme peut être amélioré.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1890,7 +1836,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 63 -->
 
 <!-- tableau id=p063-t256 pages=63 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -1923,7 +1868,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1955,7 +1899,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 65 -->
 
 <!-- tableau id=p065-t256 pages=65 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -1985,7 +1928,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p066-t237 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2028,7 +1970,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 67 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2074,7 +2015,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formations supérieures et recherche universitaire Programme n° 150 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p068-t138 pages=68 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -2122,7 +2062,6 @@ En complément, le« Plan 60 000 », lancé le 14 février 2018, vise la créati
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Formations supérieures et recherche universitaire Programme n° 150 69 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2148,7 +2087,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2201,7 +2139,6 @@ Le montant inscrit au projet de loi de finances (PLF) du programme 150 était de
 - les amendements AN II-21 et AN II-35 ont minoré les crédits HT2 de - 1 228 921 € en AE et CP HT2 (amendements interministériels) ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 71 -->
 
 - les amendements AN II-21 et AN II-35 ont minoré les crédits T2 de -139 000 € pour prendre en compte la mise en œuvre de l’indemnité de compensation CSG (+1,333 M€ HCAS) et le report de mesures PPCR (-1,472 M€ CAS) ; Pour mémoire, l’amendement du Sénat II-427 majorant de +6 M€ la subvention accordée aux établissements d’enseignement supérieur privés a été annulé par amendement AN-315.
 
@@ -2236,7 +2173,6 @@ Le décret du 7 février 2018 a annulé un montant HT2 de 48 811€ en AE corres
 3 arrêtés de reports de crédits 2017 sur 2018 ont été pris pour un montant total de 96 375 852€ en AE et de 16 050 948€ en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’arrêté en date du 15 février 2018 a permis le report anticipé d’AE affectées et non engagées (AENE) sur les BOP locaux du programme 150 pour un montant de 85 483 985,80€, correspondant à des opérations immobilières en cours dans le cadre du CPER.
 
@@ -2275,7 +2211,6 @@ Par ailleurs, les attributions de produits, pour un montant de 233 354,82€ en 
 Le calcul de la mise en réserve a été réalisé selon les directives du V de l’exposé général des motifs du PLF2019 qui prévoyait : « un taux de mise en réserve à un niveau égal à 0,5 % des AE et des CP ouverts sur le titre 2 « dépenses de personnel » et à 3 % sur les AE et des CP ouverts sur les autres titres en moyenne sur l'ensemble des programmes doté de crédits limitatifs, avec une possibilité de modulation en fonction de la nature des dépenses ».
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 73 -->
 
 Le montant de la réserve des crédits de titre 2 a donc été calculé sur la base de 0,5 % des crédits votés en loi de finances initiale, soit 2,57 M€ en AE et en CP.
 
@@ -2334,7 +2269,6 @@ La réserve de précaution du programme a évolué en cours de gestion comme sui
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p074-t252 pages=74 -->
 - **Unité** : (en ETPT)
@@ -2372,7 +2306,6 @@ Pour mémoire, les mesures de transferts de la LFI2018 (-7) sont : -les passages
 Le schéma d’emplois (SE) réalisé présente un solde positif à +139 ETP. Ces créations sont réparties dans plusieurs organismes (le programme abrite près de 70 d’établissements ainsi que l’administration centrale du ministère). En outre, les effectifs s’appréciant au 31 décembre, le SE est très sensible aux dates de recrutement. Il faut donc l’interpréter avec prudence, surtout pour des établissements dont la grande majorité compte moins de 140 ETP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 75 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -2433,7 +2366,6 @@ Il est rappelé que la LFI 2018 et la LFI2019 incluent des mesures de périmètr
 1,37 M€ ont été versés en 2018 au titre de l’ARE pour 72 bénéficiaires.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 13 apprentis relèvent du Titre 2 du P150 en 2018.
 
@@ -2503,7 +2435,6 @@ La ligne « autres » comptabilise notamment :
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 77 -->
 
 <!-- tableau id=p077-t270 pages=77 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -2529,7 +2460,6 @@ CONTRAT DE PARTENARIAT / UNIVERSITÉ DE PARIS-SORBONNE (PARIS IV)
 Le contrat concernant Sorbonne Université a été signé le 29 juillet 2009 avec la société SOPHI (Bouygues Bâtiment Île-de-France, Exprimm – filiales de Bouygues Construction –, le fonds SEIEF et Dexia Crédit local) pour une durée de 28 ans. Il  consiste en la reconstruction du site de la rue Francis de Croisset dans le 18 e arrondissement de Paris afin de porter au meilleur standard de qualité les conditions d’enseignement du site Sorbonne-Clignancourt.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le projet comprend la démolition des bâtiments existants et la construction en deux phases d’un nouveau bâtiment de 21 000 m² qui abrite 8 amphithéâtres (dont un de 500 places), une bibliothèque de 4 500 m², un ensemble sportif de 1 500 m², un important pôle de musicologie et une cafétéria. Il présente un coût d’investissement de 72 M€ (y compris 12 M€ de crédits CPER), dont 3,2 M€ de surcoût lié à la dépollution des sols et 4,4 M€ de premier équipement. Les redevances sont financées par le biais de crédits budgétaires depuis la livraison de la 1ère tranche de travaux intervenue en juillet 2011 et celle de la 2ème tranche au printemps 2013.
 
@@ -2581,7 +2511,6 @@ Le contrat de partenariat de l’Université de Versailles-Saint-Quentin, d’un
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 79 -->
 
 CONTRAT DE PARTENARIAT / MUSÉUM NATIONAL D’HISTOIRE NATURELLE (MNHN)
 
@@ -2622,7 +2551,6 @@ CONTRAT DE PARTENARIAT / CAMPUS INNOVANT UNIVERSITÉ DE BOURGOGNE
 Le contrat de partenariat du campus innovant porté par l’université de Bourgogne, d’une durée d’exploitation de 25 ans, a été signé le 18 juillet 2013 avec la société PRISMA 21, filiale de la société Bouygues. Cette opération comprend la rénovation énergétique du bâtiment Mirande, la construction de trois bâtiments (institut Marey / maison de la métallurgie, espace multiplex destiné à la vie étudiante, maison internationale des chercheurs-MIC), ainsi que l’exploitation de la MIC en résidence hôtelière.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’AE mise en place par l’État lors de la signature du contrat s’élève à un montant de 24 M€ qui correspond à sa participation (22 M€ sur  un coût  global d’investissement de 24,8 M€) et au dédit. En outre, l’université a bénéficié de crédits d’ingénierie pour financer les prestations d’assistance à la personne publique durant les études, les travaux et la phase de mise en service à hauteur de 0,2 M€ en AE et CP (dont 0,1 M€ en 2015) ainsi que de  procédure (indemnités dues aux candidats non retenus) à hauteur de 0,4 M€ (l’AE ouverte en 2011 était de 0,5 M€). La mise à disposition de locaux, intervenue entre mai et juin 2015, a impliqué le paiement de redevances à partir du 2e trimestre 2015.
 
@@ -2667,7 +2595,6 @@ L’État finance sur le programme 150 uniquement le volet immobilier du contrat
 Le premier versement de redevances est intervenu en 2015 à la mise à disposition des locaux.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Titre** : Exécution 2008-2018 (en millions d’euros)
@@ -2706,7 +2633,6 @@ CONTRAT DE PARTENARIAT / CAMPUS LORRAIN - UFR "MIM"
 Le contrat de partenariat relatif à la construction à Metz de l’UFR « Mathématiques – informatique – Mécanique » est signé par l’université de Lorraine le 27 février 2015 avec le groupement EIFFAGE pour une durée de 27 ans et 3 mois : 27 mois de travaux et 25 ans d'exploitation. Le projet a permis le transfert de l’UFR MIM (Mathématiques - Informatique - Mécanique) et des 5 laboratoires (1 250 étudiants et 200 personnels) qui lui sont associés du campus du Saulcy vers celui du Technopôle de Metz au sein de deux bâtiments neufs, l’un de 9 973 m² de surface de plancher pour MIM et l’autre de 3 561 m² de surface de plancher pour le LEM3. Le coût global de l’investissement s’élève à 32,55 M€ HT dont 31,41 M€ HT financé par l’État. Ce montant augmenté du dédit a été couvert par une AE de 36,84 M€ sur le programme 150 en 2015. Les frais de procédure engagés en 2014 ont été intégralement payés en 2014, soit 0,690 M€ en AE et CP. La mise en service des locaux est effective depuis l’été 2017 et implique le versement de redevances depuis cette date.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p082-t130 pages=82 -->
 - **Titre** : Exécution 2008-2018 (en millions d’euros)
@@ -2769,7 +2695,6 @@ Les travaux sont réalisés en trois phases avec une mise à disposition des loc
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 83 -->
 
 CONTRAT DE PARTENARIAT / CAMPUS GRAND LILLE "RECHERCHE - CITE SCIENTIFIQUE"
 
@@ -2805,7 +2730,6 @@ Le contrat de partenariat « recherche – cité scientifique » sera signé par
 Dans les contrats de projets État régions 2007-2013, prolongé en 2014, le renforcement de l’effort de recherche et des structures d’enseignement supérieur constitue une thématique prioritaire s’intégrant à l’axe « compétitivité et attractivité des territoires ». L’enveloppe fixée au titre des CPER 2007-2013 pour l’enseignement supérieur est de 2 260,42 M€ dont 2 121,52 M€ pour l’immobilier universitaire et 138,9 M€ pour les équipements scientifiques relevant de  la recherche universitaire.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 -Volet immobilier universitaire L’axe prioritaire du volet immobilier universitaire des CPER financé à hauteur de 2 121,52 M€ portait sur la modernisation des structures d’enseignement supérieur par la mise au standard international de l’immobilier universitaire (mises en sécurité lourdes, réhabilitations de bâtiments existants, développement de locaux accueillant des laboratoires de recherche ou des écoles doctorales) et l’amélioration de l’offre de logements étudiants.
 
@@ -2838,7 +2762,6 @@ L’enveloppe contractualisée par l’État pour l’enseignement supérieur s�
 Sur le programme 150, le montant total de CP État mis en place de 2015 à 2018 est de 163,98 M€ (dont 74,58 M€ en 2018), soit un taux de couverture des AE ouvertes de 29,6 %.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 85 -->
 
 <!-- tableau id=p085-t165 pages=85-86 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2927,10 +2850,8 @@ Sur le programme 150, le montant total de CP État mis en place de 2015 à 2018 
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 87 -->
 
 <!-- tableau id=p087-t161 pages=87 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2966,7 +2887,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2985,7 +2905,6 @@ Le montant des restes à payer au 31/12/2018 est évalué, d’après une restit
 Le solde des restes à payer de 4,8 M€ correspond à hauteur divers dépenses d’administration centrale (3,3 M€) et du HCERES (1,5 M€).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 89 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3032,7 +2951,6 @@ Les crédits versés au titre des subventions pour charges de service public de 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 0,001 M€ ont été versés à l’école des hautes études en santé publique (EHESP), qui n'a plus la qualité d'opérateur de l’État depuis le 1er janvier 2018, au titre de la compensation de la décharge obligatoire concernant la formation des maîtres de conférence stagiaires.
 
@@ -3079,7 +2997,6 @@ Les crédits versés au titre des subventions pour charges de service public de 
 - 14 % soit 21,5 M€ financent le fonctionnement « des autres opérateurs d’enseignement supérieur et de recherche » dont 6,7 M€ au titre du fonctionnement des écoles normales supérieures (ENS), 6,6 M€ pour les instituts d’études politiques (IEP) et la fondation nationale des sciences politiques (FNSP), 3,9 M€ pour le conservatoire national des arts et métiers (CNAM), 1,8 M€ pour l’institut national des langues et civilisations orientales (INALCO), 0,6 M€ pour l’UT Paris-Dauphine. Les 1,9 M€ restants permettent de contribuer au financement du fonctionnement des opérateurs suivants : le collège de France, l’école des hautes études en sciences sociales (EHESS), les observatoires de Paris et de la Côte d’Azur, l’institut d’enseignement supérieur et de recherche pour l’éducation des jeunes handicapés et les enseignements adaptés (INSHEA), le muséum national d’histoire naturelle (MNHN), l’Institut physique du globe de Paris (IPG), la maison des sciences de l’Homme (MSH) de Paris, l’institut national d'histoire de l'art (INHA), l’école nationale des arts et techniques du théâtre (ENSATT), l’école nationale supérieur des sciences de l’information et des bibliothèques (ENSSIB), l’école pratique des hautes études (EPHE), l’institut d’administration des entreprises de Paris (IAE) ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 91 -->
 
 - 1 % soit 1,5 M€ financent le fonctionnement des communautés d’universités et d’établissements (COMUE).
 
@@ -3120,7 +3037,6 @@ TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES 0,015 M€ en AE et CP correspond à
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3170,7 +3086,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 93 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3204,7 +3119,6 @@ L’écart (-0,2 M€) entre les crédits prévus par la LFI (79,9 M€) et les 
 - +3,5 M€ au titre de la formation des enseignants de l'enseignement supérieur privé.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L'ensemble des crédits exécutés en 2018 ont été répartis de la façon  suivante :
 
@@ -3249,7 +3163,6 @@ DÉPENSES DE FONCTIONNEMENT COURANT
 Les dépenses de fonctionnement courant se sont élevées à 0,081 M€ en AE et 0,095 M€ en CP, correspondant à l’organisation ou participation à différentes manifestations (Salon du Livre, journées d’étude) ainsi qu’à une étude relative à la numérisation des ressources documentaires.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 95 -->
 
 SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3280,7 +3193,6 @@ C’est dans ce cadre que seront portés les soutiens au signalement des collect
 Dans ce cadre, l’agence biobibliographique de l’enseignement supérieur (ABES) se voit déléguer plus de 0,9 M€ pour porter différents groupements de commandes, qui contribuent à la montée en charge de la constitution de collections numériques.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - 0,7 M€ au titre du plan de soutien à l’édition scientifique en SHS En lien avec le Comité de suivi de l’édition scientifique, mis en place dans le cadre de la Loi numérique, l’ABES assure le développement des expérimentations avec les éditeurs concernés.
 
@@ -3313,7 +3225,6 @@ Depuis le transfert des compétences et des moyens aux universités, les moyens 
 - 0,1 M€ de transferts divers, parmi lesquels les crédits de soutien aux associations professionnelles : l’association des bibliothèques françaises (ABF), correspondant à une aide à l’organisation du congrès annuel des bibliothécaires de France, le comité français international bibliothèques et documentation (CFIBD), l’AFNOR, l’institut protestant de théologie.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 97 -->
 
 <!-- tableau id=p097-t162 pages=97 -->
 - **Titre** : ACTION N° 13 Diffusion des savoirs et musées
@@ -3369,7 +3280,6 @@ Les crédits versés au titre des subventions pour charges de service public de 
 - le dispositif « Sciences à l’École » à l’Observatoire de Paris pour 0,1 M€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits de masse salariale, de fonctionnement et d’accompagnement énoncés ci-dessus permettent notamment de contribuer au financement des musées scientifiques nationaux relevant du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI) :
 
@@ -3404,7 +3314,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITÉS
 Une dotation de 0,09 M€ a permis de financer le 143e congrès annuel des sociétés historiques et scientifiques et l’organisation des Consultations citoyennes sur l’Europe.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 99 -->
 
 <!-- tableau id=p099-t151 pages=99 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -3435,7 +3344,6 @@ PRÉSENTATION DE LA DÉPENSE IMMOBILIÈRE DU PROGRAMME
 L’action 14 « immobilier » comprend l’ensemble des crédits destinés à financer des opérations immobilières des établissements d’enseignement supérieur et la masse salariale transférée pour les personnels ayant des fonctions immobilières. Par opérations immobilières, on entend constructions nouvelles, restructurations, réhabilitations, acquisitions, ou encore actions relevant de la maintenance, de la mise en sécurité ou de l’entretien des bâtiments. Les crédits de l’action 14 se ventilent, selon la nature des opérations, entre : - crédits de constructions/restructurations et de premier équipement (232,76 M€ en AE et 216,37 M€ en CP) qui correspondent à l’exécution :
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - des CPER (contrats de plan État-régions 2015-2020 et achèvement des contrats de projets État-régions 2007-2014),
 
@@ -3458,7 +3366,6 @@ Les crédits CPER, exécutés au niveau local sur des BOP académiques, ont ét�
 -sur le titre 5 : 54,64 M€ en AE et 21,36 M€ en CP ; ces dépenses correspondent au financement des opérations réalisées sous maîtrise d’ouvrage de l’État comme les opérations du CPER 2007-2014 : création d’un campus de recherche spécialisé sur la Méditerranée à Aix-en-Provence pour l’AMU ou des projets inscrits au CPER 2015-2020 : la restructuration du site Pasteur de l’université d’Avignon, la construction du bâtiment administratif de l’université de Guyane, l’extension du restaurant universitaire du campus Schœlcher en Martinique, la restructuration des bâtiments de l’UFR SHS lettres de l’université du Mans, la rénovation de la Sorbonne à Paris, la réhabilitation de locaux de l’INSA de Rennes ou la construction de la BDIC la Contemporaine pour l’université Paris-Nanterre ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 101 -->
 
 -sur le titre 6 : 3,46 M€ en AE et 1,87 M€ en CP ; ces dépenses en CP correspondent au financement de d’opérations réalisées sous maîtrise d’ouvrage d’une collectivité territoriale (construction du pôle universitaire de santé pour l’université des Antilles en Martinique) ou d’une université (université des Antilles pour les opérations CPER de Guadeloupe) ;
 
@@ -3487,7 +3394,6 @@ Les crédits alloués pour les constructions hors CPER (et hors PPP) ont été c
 Bretagne occidentale, Grenoble-Alpes, Paris-Est Marne-la-Vallée, Nantes, Paris Sud et Strasbourg) et le CUFR Mayotte dans le cadre de l’appel d’offres du plan « investissement » orientation et réussite étudiante ORE (2,31 M€ en AE et CP) ;
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - la participation du MESRI à l’opération de construction du bâtiment IPHE « incubateur, pépinière, hôtel d’entreprises » sur le campus Paris-Saclay avec une maîtrise d’ouvrage de l’établissement public d’aménagement de Paris-Saclay (EPAPS) (3,64 M€ en AE et CP) ;
 
@@ -3516,7 +3422,6 @@ Par ailleurs, des crédits à hauteur de 11,78 M€ en CP ont été alloués à 
 Les rémunérations et charges sociales des agents de l’État exerçant des fonctions immobilières au sein des établissements passes aux responsabilités et aux compétences élargies sont évaluées à 409 M€. III – MAINTENANCE ET LOGISTIQUE IMMOBILIÈRE : 430,00 M€ en AE et en CP 430,00 M€ en AE et CP ont été consacrés à la maintenance et à la logistique immobilière des établissements d’enseignement supérieur dont : - 429,68 M€ en AE et CP en subventions pour charges de service public pour des opérateurs du programme 150, - 0,33 M€ en AE et en CP en dépenses d’intervention pour des établissements n’étant pas opérateurs de l’État relevant du programme 150 (action spécifique au titre de la maintenance immobilière pour l’Institut de France).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 103 -->
 
 Les 429,68 M€ sont versés en AE et en CP et en subventions pour charges de service public : - au titre de la maintenance et de logistique immobilière des opérateurs du P150 (universités, écoles d’ingénieurs, établissements « hors modèle » - autres opérateurs de l’enseignement supérieur comme les écoles normales supérieures, les instituts d’études politiques) : 415,32 M€ - au titre d’actions spécifiques correspondant à la participation aux charges locatives d’établissements d’enseignement supérieur : 14,36 M€ en AE et CP.
 
@@ -3543,7 +3448,6 @@ Les travaux qui ont pu être soutenus concernent : - la mise en sécurité lourd
 Par ailleurs, une dotation sur fonds propres a été allouée à la Chancellerie de Toulouse – Service de gestion et d’exploitation (SGE) pour un montant de 0,75 M€ en AE et CP. Cette dotation a pour vocation de contribuer au financement des travaux de mise en conformité des installations techniques du campus de Rangueil dont le SGE assure l’entretien.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 DÉVOLUTION DU PATRIMOINE : 21,94 M€ en AE et en CP
 
@@ -3591,7 +3495,6 @@ Trois universités (Clermont 1, Poitiers et Toulouse 1) ont signé au cours de l
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 105 -->
 
 <!-- tableau id=p105-t162 pages=105 -->
 - **Titre** : ACTION N° 15 Pilotage et support du programme
@@ -3646,7 +3549,6 @@ Processus de Bologne à Paris en mai 2018, SCN Parcoursup).
 - 0,001 M€ pour financer les frais de gestion de la convention avec Campus France et de Fondation Maison des sciences de l’Homme au titre des actions concourant au rayonnement de la France universitaire et scientifique.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -3683,7 +3585,6 @@ Les crédits versés au titre des subventions pour charges de service public sur
 - 1,8 M€ pour soutenir des actions de politiques publiques notamment 0,8 M€ pour développer l’entrepreneuriat étudiant (PEPITE), 0,4 M€ pour le financement de la formation des conseillers d’orientation psychologique, 0,3 M€ pour la compensation des frais de formation des apprentis de la fonction publique d’État, 0,3 M€ pour versement de dotations d’amorçage au titre de l’ouverture des nouveaux départements d’IUT,
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 107 -->
 
 - 1,2 M€ pour l’organisation des concours destinés aux personnels ingénieurs et personnels techniques et administratifs de recherche et de formation (ITARF) dans les opérateurs du programme, et l’organisation des concours d’agrégations de certaines disciplines (droit privé, droit public, histoire du droit, sciences économiques, sciences de gestion),
 
@@ -3729,7 +3630,6 @@ Les crédits consommés correspondent à des prestations informatiques immobilis
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formations supérieures et recherche universitaire Programme n° 150 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 TRANSFERTS AUX MENAGES
 
@@ -3768,7 +3668,6 @@ Ces transferts à hauteur de 16,8 M€ ont permis de financer 6,4 M€ pour les 
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire JUSTIFICATION AU PREMIER EURO Programme n° 150 109 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT
 
@@ -3811,7 +3710,6 @@ TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 0,5 M€ ont été versés au titre de la participation financière du ministère de l’enseignement supérieur, de la recherche et de l’innovation à l’école supérieure de physique et chimie industrielles (ESPCI) de la ville de Paris.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -3854,7 +3752,6 @@ Il s'agit notamment de l’Établissement public du Musée du Quai Branly rattac
 En LFI 2018, le montant total des crédits alloués aux opérateurs de l’État par le P150 était de 12 742 M€ en AE et 12 729 M€ en CP, dont 12 520 M€ en AE=CP de SCSP, 222 M€ en AE et 208 M€ en CP de dotations en fonds propres et 1,1 M€ en AE=CP de crédits de transferts.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 111 -->
 
 Ainsi, l'écart global, toutes catégories confondues,entre les prévisions LFI et les données d'exécution au 31/12/2018 est de 66 M€ en AE et de 26 M€ en CP. Par catégorie budgétaire, l'écart est le suivant :
 
@@ -3893,7 +3790,6 @@ Les données des comptes financiers 2018 des opérateurs du programme 150 qui fi
 Par ailleurs, des écarts peuvent apparaître entre le montant total des dotations de l’État présenté dans les tableaux de financement de l’État et le montant des dotations inscrit au compte de résultat des établissements. Ces écarts peuvent résulter des procédures et des méthodes qui sont retenues par les établissements pour l'enregistrement de certaines opérations dans leur comptabilité (rattachement définitif aux exercices comptables de certains produits et charges). Ils s'expliquent également par une origine différenciée des sources d'information avec, d'une part, les montants de SCSP, de dotations en fonds propres et de transferts des tableaux de financement de l’État qui proviennent de données internes au MESRI, d'autre part, le montant des subventions de l’État inscrit au compte de résultat des établissements qui est remonté par l'enquête PAP-RAP.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p112-t248 pages=112 -->
 - **Titre** : FISCALITÉ AFFECTÉE AUX OPÉRATEURS DU PROGRAMME
@@ -3930,7 +3826,6 @@ Par ailleurs, des écarts peuvent apparaître entre le montant total des dotatio
 La liste complète des opérateurs relevant de chaque catégorie est fournie dans l’annexe au projet de loi de finances pour 2019 « jaune opérateurs de l’État ». S’agissant des emplois opérateurs sur Titre 2 (ETPT rémunéré par ce programme), la réalisation 2017 ne peut pas être directement comparée à la réalisation 2018, en raison d’un changement de mode de calcul. Au périmètre 2018, la réalisation 2017 est de 6 396 ETPT (au lieu de 6 500).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 113 -->
 
 <!-- tableau id=p113-t138 pages=113 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3971,7 +3866,6 @@ Le solde des transferts T2/T3 correspond au solde des transferts entrants et sor
 - 80 ETPT au profit des universités et assimilés correspondant au transfert sur le budget de l’État du financement de 80 emplois de chefs de clinique universitaires de médecine générale, précédemment assumé par le budget de la sécurité sociale. NB : Les données relatives à l’exécution depuis 2014 ne sont disponibles qu’en équivalent temps plein travaillé annuel (ETPT annuels) et non en équivalent temps plein (ETP).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -3994,7 +3888,6 @@ La réalisation totale des emplois sous plafond État atteint 153 334 ETPT en 20
 Les consommations d’emplois « hors plafond État » enregistrent une légère baisse (-39 ETPT). Cette diminution intervient dans un contexte marqué par la poursuite des programmes d’investissements d’avenir qui se traduit par d’importants recrutements de contrats doctoraux et postdoctoraux sur plafond propre (+320 ETPT par rapport à 2017). L’impact de ces recrutements est cependant neutralisé par la forte diminution du nombre de contrats aidés (-320 ETPT sur la période).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 115 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4011,12 +3904,10 @@ A l'exception du CUFR de Mayotte et de l'Institut national universitaire Jean Fr
 Les données d'exécution budgétaire et financière pour l'année 2018, qui sont présentées dans le volet « opérateurs » du RAP 2018, sont provisoires car 65 établissements n'avaient pas encore voté leur compte financier 2018 au moment de l'enquête déclarative PAP-RAP. En effet, le calendrier relatif au vote des comptes financiers, ainsi que le calendrier des modalités de mise en œuvre de la certification des comptes dans les établissements passés aux RCE diffèrent du calendrier qui prévaut pour l'élaboration du volet « opérateurs » du RAP. Par conséquent, l'analyse de ces données doit être réalisée avec prudence.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 ### Subventions et ETPT notifiés en 2018 pour les établissements RCE de la catégorie « Universités et assimilés »
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 117 -->
 
 Précisions méthodologiques relatives au tableau des établissements RCE :
 
@@ -4069,14 +3960,12 @@ Pour les colonnes dédiées au moyens notifiés en 2018 (subventions et plafonds
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 Le tableau ci-dessus du financement de l’État est renseigné à partir des données d'exécution budgétaire produites par la DGESIP.
 
 Les données ci-dessous du compte de résultat et du tableau de financement abrégé sont, quant à elles, des données déclaratives recueillies auprès des établissements lors de l'enquête PAP-RAP (février 2019). Elles demeurent donc provisoires dans l'attente des votes, par les conseils d'administration des établissements, des comptes financiers définitifs. A ce stade, des écarts peuvent donc exister entre ces différents tableaux.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 119 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -4127,7 +4016,6 @@ Les dépenses d’investissement (total des emplois) s’établissent à 1 149 M
 La différence entre les ressources et les emplois permet de mettre en évidence un abondement au fonds de roulement des universités de 139 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4180,7 +4068,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 121 -->
 
 <!-- tableau id=p121-t148 pages=121 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4231,7 +4118,6 @@ Les recettes s’élèvent à 13 570 M€, composées de 12 840 M€ de recettes
 Les dépenses s’élèvent à 13 388 M€ en crédits de paiement (en baisse au regard du BI 2018 de -955 M€), composées de 10 626 M€ de frais de personnel (79 % des dépenses), 1 878 M€ de fonctionnement (14 %) et 884 M€ d’investissement (7 %).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p122-t151 pages=122 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4271,7 +4157,6 @@ Le tableau d’équilibre financier permet d’expliciter la variation de tréso
 L’abondement de trésorerie de 325 M€ s’explique par l’existence d’une solde budgétaire excédentaire (182 M€), un solde des opérations d’emprunts pour 48 M€ et un solde des autres encaissements et décaissements non budgétaires pour 135 M€. En revanche, les opérations pour compte de tiers sont déficitaires à hauteur de -41 M€. Cet abondement profite à la trésorerie fléchée pour 42 M€ (13 %) et la trésorerie non fléchée pour 282 M€ (87 %).
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 123 -->
 
 <!-- tableau id=p123-t149 pages=123 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4305,7 +4190,6 @@ Les données d'exécution budgétaire et financière pour l'année 2018, qui son
 Pour toute précision méthodologique relative au tableau ci-dessous, se reporter à la partie « Universités et assimilés »
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p124-t471 pages=124 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4335,7 +4219,6 @@ Le tableau ci-dessus du financement de l’État est renseigné à partir des do
 Les données ci-dessous du compte de résultat et du tableau de financement abrégé sont, quant à elles, des données déclaratives recueillies auprès des établissements lors de l'enquête PAP-RAP (février 2019). Elles demeurent donc provisoires dans l'attente des votes, par les conseils d'administration des établissements, des comptes financiers définitifs. A ce stade, des écarts peuvent donc exister entre ces différents tableaux.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 125 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -4382,7 +4265,6 @@ Les recettes de fonctionnement (produits) s’établissent à 1 149 M€ (soit 1
 Le total des dépenses de fonctionnement (charges) s’établit à 1 116 M€. Le taux d’exécution est de 98 %, principalement porté par les dépenses de fonctionnement (710 M€), en baisse au regard du budget initial 2018 (-14 M€).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 Le total des ressources permettant de financer les investissements incluant la capacité d’autofinancement s’élève à 313 M€, en hausse de +180 M€. Cette hausse s’explique principalement par la capacité d’autofinancement, plus élevée qu’initialement prévu au BI.
 
@@ -4441,7 +4323,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 127 -->
 
 <!-- tableau id=p127-t160 pages=127 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4492,7 +4373,6 @@ Les recettes s’élèvent à 1 134 M€, composées de 987 M€ de recettes glo
 Les dépenses s’élèvent, en crédits de paiement, à 1 089 M€ (en baisse de -161 M€ au regard du budget initial 2018), composées de 715 M€ de frais de personnel (66 % de dépenses), 242 M€ de dépenses de fonctionnement (22 %) et 132 M€ de dépenses d’investissement (12 %).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p128-t151 pages=128 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4532,7 +4412,6 @@ Le tableau d’équilibre financier permet d’expliciter la variation de tréso
 Cette augmentation s’explique par la somme des opérations budgétaires (solde budgétaire) et des opérations non budgétaires telles que : les opérations liées aux emprunts, aux opérations gérées pour compte de tiers (organisme chef de file dans le cadre d’un programme européen, TVA, ...), ou d’autres encaissements ou décaissements non budgétaires (opérations de régularisation).
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 129 -->
 
 <!-- tableau id=p129-t149 pages=129 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4566,7 +4445,6 @@ Les données d'exécution budgétaire et financière pour l'année 2018, qui son
 Pour toute précision méthodologique relative au tableau ci-dessous, se reporter à la partie « Universités et assimilés »
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p130-t158 pages=130 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4616,7 +4494,6 @@ Le tableau ci-dessus du financement de l’État est renseigné à partir des do
 Les données ci-dessous du compte de résultat et du tableau de financement abrégé sont, quant à elles, des données déclaratives recueillies auprès des établissements lors de l'enquête PAP-RAP (février 2019). Elles demeurent donc provisoires dans l'attente des votes, par les conseils d'administration des établissements, des comptes financiers définitifs. A ce stade, des écarts peuvent donc exister entre ces différents tableaux.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 131 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -4667,7 +4544,6 @@ Le total des ressources permettant de financer les investissements, incluant la 
 Le total des dépenses d’investissement (total des emplois) s’établit à 178 M€, soit -30 M€ (correspondant à un taux d’exécution de 85,5 %).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 La catégorie affiche une prévision d’exécution satisfaisante des charges et produits pour 2018.
 
@@ -4723,7 +4599,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 133 -->
 
 <!-- tableau id=p133-t148 pages=133 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -4774,7 +4649,6 @@ Les recettes s’élèvent à 1 308 M€, composées de 1 091 M€ de recettes g
 Les dépenses en crédits de paiement s’élèvent à 1 249 M€, composées de 756 M€ de personnel (61 %), 320 M€ de fonctionnement (26 %) et 173 M€ d’investissement (14 %).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p134-t151 pages=134 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -4814,7 +4688,6 @@ Le tableau de l’équilibre financier permet d’expliciter la variation de tr�
 L’augmentation de trésorerie de 81 M€ s’explique par l’excédent du solde budgétaire (59 M€), du solde des opérations de régularisation (19 M€) et le solde des opérations d’emprunts (9 M€). En revanche, le solde des opérations pour compte de tiers est déficitaire (5,5 M€). Cet abondement profite à la trésorerie fléchée pour 32 M€ (39 %) ainsi qu’à la trésorerie non fléchée pour 50 M€ (61 %). 39 % de l’augmentation de la trésorerie des AOESR en 2018 est donc destinée à des opérations identifées et ne constitue pas une marge de manœuvre supplémentaire pour ces opérateurs.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 135 -->
 
 <!-- tableau id=p135-t149 pages=135 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4852,7 +4725,6 @@ Les recettes de fonctionnement (produits) s'établissent à 391 M€. Le taux d'
 Bien que la catégorie présente un prélèvement sur fonds de roulement, ce dernier est moindre que la prévision initiale (prélèvement représentant 16,7 % du prélèvement initialement prévu).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p136-t158 pages=136 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4896,7 +4768,6 @@ Les données ci-dessous du compte de résultat et du tableau de financement abr�
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 137 -->
 
 <!-- tableau id=p137-t131 pages=137 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -4951,7 +4822,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p138-t150 pages=138 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5009,7 +4879,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 67 944 4 483
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 139 -->
 
 <!-- tableau id=p139-t126 pages=139 -->
 - **Unité** : (en milliers d’euros)
@@ -5061,7 +4930,6 @@ Hors dépenses de personnel, les dépenses de fonctionnement se sont élevées �
 - 1,31 M€ en AE et 1,27 € en CP (soit 16,5 % du budget) représentent les dépenses immobilières de l’établissement (location du siège, fluides, assurance et entretien des locaux) ;
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 - 0,48 M€ en AE et 0,29 M€ en CP ont été consacrés aux études générales réalisées par l’établissement dans le cadre de son activité d’accompagnement et de conseil aux universités et établissements d’enseignement supérieur (référentiel universitaire, AMO développement durable, partenariats APUR, CSTB,..)
 
@@ -5099,7 +4967,6 @@ La situation patrimoniale de l’établissement s’est ainsi améliorée puisqu
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 141 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -5158,7 +5025,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p142-t176 pages=142 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5216,7 +5082,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 143 -->
 
 <!-- tableau id=p143-t126 pages=143 -->
 - **Unité** : (en milliers d’euros)
@@ -5264,7 +5129,6 @@ Le niveau des dépenses exécutées au cours de l’exercice pour ces opération
 Exprimé en ETPT, l’effectif moyen de l’établissement au cours de l’année reste stable par rapport à l’année précédente (68,6 ETPT contre 68,4 en 2017), dans le respect des autorisations d’emploi votées par le Conseil (69 ETPT sous plafond LFI et 2 ETPT hors plafond) ; Au 31 décembre 2018, 71 agents (ETP) étaient en fonction dans l’établissement. 11 départs et 11 arrivées ont été comptabilisés au cours de l’exercice.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 ### Communautés d'universités et établissements
 
@@ -5299,7 +5163,6 @@ Les taux d'exécution présentés correspondent à la réalisation 2018 rapport�
 Au titre de l'année 2018, la catégorie COMUE affiche un résultat négatif de près de 17 M€, une insuffisance d'autofinancement de 7,4 M€ et une diminution du fonds de roulement de 368 M€.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 145 -->
 
 Les recettes de fonctionnement (produits) s'établissent à 249 M€. Le taux d'exécution de ces recettes pour 2018 est de 79 %. Le total des dépenses de fonctionnement (total des charges) s'établit à 266 M€. Le taux d'exécution est de 77 %, principalement porté par les dépenses autre que personnel. Le total des ressources permettant de financer les investissements, incluant la capacité d'autofinancement s'élève à 180 M€. Les dépenses d'investissement (total des emplois) s'établissent à 549 M€. Le fonds de roulement diminue de 368 M€ alors que la prévision initiale prévoyait une augmentation du fonds de roulement de 34 M€.
 
@@ -5348,7 +5211,6 @@ Les données ci-dessous du compte de résultat et du tableau de financement abr�
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p146-t138 pages=146 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5415,7 +5277,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2018 Formations supérieures et recherche universitaire OPÉRATEURS Programme n° 150 147 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -5462,7 +5323,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 122 256 45 138
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formations supérieures et recherche universitaire Programme n° 150 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p148-t151 pages=148 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5517,7 +5377,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 122 256 45 138
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 149 -->
-<!-- entete-page: PROGRAMME 231 -->
 
 # Vie étudiante
 
@@ -5534,7 +5393,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 122 256 45 138
 <!-- /sommaire -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5551,7 +5409,6 @@ Les différentes mesures déployées depuis 2017 contribuent à soutenir davanta
 La volonté du Gouvernement d’améliorer les conditions matérielles des étudiants s’est notamment manifestée par une réforme du paiement des bourses d’enseignement supérieur sur critères sociaux. En effet, à compter de l'année universitaire 2018-2019, les bourses sont mises en paiement avant le 5 de chaque mois tout au long de l’année. Le versement effectif sur le compte bancaire de l’étudiant est réalisé dans les jours qui suivent. De plus, le paiement de la première mensualité de bourse est désormais engagé avant la fin du mois d’août pour l’ensemble des dossiers complets déposés avant la fin du mois de juillet, sous réserve que l’étudiant ait finalisé son inscription administrative avant le 25 août. Ces mesures ont été accompagnées par une diminution des droits d’inscription à l’université à la rentrée 2018 ainsi que par une stabilité du prix du ticket restaurant pour la troisième année consécutive.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 231 Vie étudiante 151 -->
 
 Plus largement, cette année universitaire 2018-2019 a été marquée par une forte baisse du coût de la rentrée, grâce à la suppression de la cotisation de sécurité sociale étudiante de 217€. Ce sont ainsi 100 millions d’euros que le Gouvernement a souhaité rendre aux étudiants.
 
@@ -5562,7 +5419,6 @@ Enfin, la rentrée universitaire 2018-2019 a  également été marquée par la c
 (iii) Les conditions de vie des étudiants influent directement sur leur réussite académique, leur préparation à une insertion durable et leur confiance en l’avenir. Le Gouvernement s’engage ainsi fortement pour développer leur accès au logement et à la santé, ainsi que pour une accessibilité croissante de l’université aux étudiants handicapés. Dans la continuité du Plan 40 000 (2013-2017), le Gouvernement a lancé un « Plan 60 000 » prévoyant la construction de 60 000 places nouvelles de résidences universitaires de 2018 à 2022 inclus. La définition des résidences universitaires créées par la loi ALUR a été intégrée dans les textes (CCH L.631-12) et sera prochainement complétée par un décret d’application. Concernant la réalisation du Plan 60 000, une enquête est menée chaque année auprès des préfets et des recteurs pour connaître le nombre de places exactes réalisées et prévues sur les prochaines années. Les chiffres seront actualisés et complétés pour le comité national de pilotage de ce plan pour consolider la plateforme infoCentre du Logement Étudiant en France et accompagner les observatoires et initiatives locales. Un observatoire national du logement étudiant a été présenté lors du comité de pilotage organisé le 26 septembre 2018 à Aix-en-Provence sous la présidence de la ministre de l’Enseignement supérieur, de la Recherche et de l’Innovation et du ministre auprès de la ministre de la Cohésion des territoires et des Relations avec les collectivités territoriales, chargé de la ville et du logement. Il permettra de répondre aux enjeux d’une « programmation intelligente » par une meilleure connaissance à la fois de l’offre et des besoins, notamment grâce à un « coup d’accélérateur sur l’analyse et la cartographie de cette offre ». L’info Centre du Logement Étudiant en France (CLEF) constitue le premier outil de cet observatoire. Il agrège les données de plusieurs sources qui jusqu’ici n’étaient pas mutualisées : le Répertoire permanent du logement social (RPLS) de la Direction de l’Habitat, de l’Urbanisme et du Paysage, la base CGEST du CNOUS, la base nationale de l’Association Interprofessionnelle des Résidences Étudiants et Services (AIRES) et le tableau de bord de la Mission Plan 40 000 mis en place depuis 2013. Sont ainsi recensées l’ensemble des informations disponibles sur l’offre existante en structure totalement ou partiellement dédiée qu’il s’agisse des cités universitaires gérées par les CROUS, des résidences étudiantes à caractère social ou des résidences à loyers libres, que ces dernières soient gérées par un CROUS, une association, un bailleur social ou privé voire une collectivité ou encore un établissement d’enseignement supérieur. Ces informations ont vocation à terme à être accessibles à une grande diversité d’acteurs ou d'usagers du logement étudiant. Enfin, l’un des principaux obstacles à la recherche d’un logement pour un étudiant est constitué par le cautionnement : d’après les résultats de l’enquête Conditions de vie des étudiants de l’observatoire de la vie étudiante (OVE), 16,5 % des étudiants indiquent avoir eu des difficultés à trouver un logement sans garant. A cet égard, l’ensemble des étudiants dont les parents ne sont pas en mesure de se porter caution pour leur logement peuvent désormais recourir au dispositif VISALE afin d’obtenir gratuitement une caution locative et cela sans conditions de ressources. La demande se fait directement en ligne sur www.visale.fr.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie étudiante Programme n° 231 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 L’inclusion des personnes en situation de handicap constitue une priorité du quinquennat. Pour favoriser leur inclusion et améliorer leurs conditions de vie et de participation dans tous les domaines de la société, notamment la formation, une politique globale et interministérielle a été lancée à l’été 2017 pour conduire dès 2018 à l’élaboration de plusieurs plans d’actions interministériels. Les comités interministériels de 2017 et de 2018 ont permis de conforter les actions en cours et de définir de nouvelles mesures. Dans ce cadre, le MESRI s’engage, pour les étudiants en situation de handicap, à renforcer leur accès à l’enseignement supérieur, à favoriser la progression de leur niveau de qualification, clef d’une meilleure insertion professionnelle :
 
@@ -5577,7 +5433,6 @@ Les travaux interministériels avec les ministères concernés par l’enseignem
 2018 a vu l’élaboration des textes réglementaires de la conférence de prévention étudiante créée par la loi relative à « l’orientation et la réussite des étudiants »  dont l’installation aura lieu en avril 2019. La réunion en conférence de l’ensemble des acteurs de la prévention et de la santé des étudiants a pour objet de créer une synergie et les conditions de l’émergence et de la valorisation d’expérimentations et de projets visant à l'amélioration de la santé des étudiants.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 231 Vie étudiante 153 -->
 
 Enfin, l’élaboration de schémas territoriaux pour la vie étudiante par les établissements d’enseignement supérieur regroupés, en partenariat avec le réseau des œuvres universitaires (article L 718-4 du code de l’éducation), est un élément important du dialogue contractuel entre les établissements d’enseignement supérieur et le MESRI. (iv) Les principaux opérateurs du programme «Vie étudiante» sont le Centre national des œuvres universitaires et scolaires (CNOUS) et les Centres régionaux des œuvres universitaires et scolaires (CROUS).
 
@@ -5604,7 +5459,6 @@ Il convient aussi de rappeler que, si le programme 231 « Vie étudiante » joue
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5643,7 +5497,6 @@ Commentaires techniques
 Source des données :sous-direction des systèmes d’information et des études statistiques. DGESIP/DGRI-SDSIES. Mode de calcul : nombre d’étudiants dont les parents appartiennent à une catégorie socio-professionnelle suivant un certain type de formation rapporté au nombre total d’étudiants suivant le même type de formation. Le calcul s’effectue sur la France entière, incluant les collectivités d’outre-mer. Les résultats de l’année n sont ceux de l’année universitaire dont deux trimestres sur trois correspondent à l’année n. L’indicateur est construit à partir de données administratives recueillies via le système d’information sur le suivi de l’étudiant (SISE). Il repose sur des informations données par les étudiants eux-mêmes. Sa limite tient donc à la fiabilité des renseignements et à leur effectivité.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 155 -->
 
 ### INDICATEUR 1.3 Ratio de réussite comparé des étudiants boursiers par rapport aux étudiants non boursiers
 
@@ -5684,12 +5537,10 @@ Les données pour 2016 et 2017 sont provisoires et la réalisation 2018 n'est pa
 On peut noter que l’origine sociale des étudiants français évolue très peu d’une année à l’autre. En 2017-2018, les étudiants des catégories sociales les plus favorisées continuent à être fortement surreprésentés au regard de la répartition dans la société entre cadres supérieurs et ouvriers par rapport aux jeunes de catégories sociales plus modestes : toutes formations confondues, en 2017-2018, 35 % des étudiants ont des parents cadres ou exerçant une profession intellectuelle supérieure  tandis que 15,6 % sont des enfants d’employés, 12,2 % sont des enfants d’ouvriers, 11,3 % sont des enfants d'agriculteurs, artisans, commerçants et chefs d'entreprise et 13,6 % sont des enfants de parents exerçant des professions intermédiaires. Les enfants de cadres représentent plus de la moitié des étudiants dans les écoles normales supérieures (ENS), en classe préparatoire, ainsi que dans les formations d'ingénieurs , les écoles de commerce, gestion et comptabilité. En revanche , ils sont peu nombreux en STS (16 %). Les enfants d’ouvriers sont sous-représentés dans la plupart des filières de l'enseignement supérieur, sauf en STS (24 %), dans les écoles paramédicales et sociales (19 %) et en DUT (14 %). La part  des enfants d’artisans, commerçants, chefs d'entreprise ou exploitants agricoles est plus élevée parmi les étudiants des écoles de commerce (19 %). La proportions d'enfants de professions intermédiaires et d'employés est relativement homogène d'une filière à l'autre, malgré une légère sur-représentation  en DUT  et en STS et, dans le cas des enfants d’employés, dans les écoles paramédicales et sociales (30 %). A l'université, les enfants de cadres et de professions intellectuelles supérieures représentent 34 % des effectifs où ils sont sur-représentés dans les disciplines de santé (48 %). Leur effectif passe de 31 % en cursus licence à 41 % en doctorat. Inversement, les enfants d'ouvriers représentent 13 % des étudiants inscrits en licence et 6,5 % en cursus doctorat. La nouvelle politique engagée par le MESRI avec le lancement du Plan Étudiants à la rentrée 2017 et la loi relative à l’orientation et à la réussite des étudiants du 8 mars 2018 visent à renforcer les processus d’accompagnement à l’orientation des élèves dès le lycée et des étudiants lors des premières années de l’enseignement supérieur.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Les différentes mesures déployées depuis 2018 contribuent à soutenir davantage les élèves dans leur réflexion sur leur projet professionnel et personnel en inscrivant celle-ci dans un temps plus long dès le lycée grâce notamment à la désignation de deux professeurs principaux pour assurer un accompagnement individuel de chacun, à l’instauration de deux semaines de l’orientation au lycée et à l’examen approfondi du projet d’orientation des élèves par le conseil de classe. Par ailleurs, pour soutenir leur ambition et les accompagner vers un choix éclairé de poursuites d’études et vers la réussite, la refonte de la procédure de préinscription Parcoursup engagée dès 2017 permet de leur fournir les informations relatives aux caractéristiques des formations, aux attendus pour réussir dans la filière choisie, aux différentes données statistiques sur la réussite et l’insertion professionnelle des diplômés. Mais cette évolution de la procédure a surtout permis de supprimer la sélection par le tirage au sort ainsi que de permettre à chacun de motiver son projet dont il sera tenu compte, au moment de l’examen de la candidature par les établissements d’accueil, au même titre que les acquis antérieurs et la cohérence du dossier avec la formation visée. L’ensemble de ces dispositions couplées à la mise en place du contrat de réussite pédagogique à l’université proposé aux étudiants et du développement de la personnalisation des parcours en fonction du profil des bacheliers  devraient concourir à faire évoluer la représentation des origines socio-professionnelles des étudiants. Par ailleurs, l’extension et l’évolution du dispositif des « Meilleurs Bacheliers » dès la rentrée 2018 sur le fondement de l’article L.612-3-1 du code de l’éducation vise à faire évoluer cet indicateur en suscitant l’ambition des élèves dans la mesure où il offrira un accès prioritaire aux 10 % des meilleurs bacheliers de l’année par série et spécialité de chaque lycée dans les formations du premier cycle d’enseignement supérieur qu’ils visent, qu’elles soient sélectives ou non sélectives et pour lesquelles ils auront été classés mais pas appelés. Il en est de même du maintien des pourcentages minimaux d’accès des bacheliers professionnels et des bacheliers technologiques respectivement en STS et en IUT de l’article L.612.3. du code de l’éducation ou des articles D.612.31 et 32 du même code permettant l’accès prioritaire de ces bacheliers ayant obtenu une mention bien ou très bien au baccalauréat de l’année sous réserve de la cohérence entre les spécialités du bac et de la formation demandée. En outre, afin de relever des enjeux d’égalité et de mobilité dans les processus d’orientation, la loi ORE a introduit la fixation de taux de mobilité inter-académique pour favoriser la mobilité étudiante et permettre aux candidats de postuler dans toutes les formations du territoire. Ces taux sont fixés par le recteur sous la forme d’un pourcentage maximal de bacheliers hors académie retenus candidatant à une formation de l’académie lorsque le nombre de candidatures  excède les capacités  d’accueil. Cette mesure participe à l’ouverture sociale . Enfin, les différentes expérimentations en cours, qu’elles concernent le conseil d’orientation post-secondaire et l’accompagnement proposé aux lycéens repérés comme ayant fait des choix d’orientation peu adapté à leur profil ou leur chance de réussite (Mesure n° 13 de la STRANES expérimentée dans cinq académies) ou l’accès prioritaire en STS des bacheliers professionnels avec un avis favorable du conseil de classe relevant de l’article 40 de la loi Égalité et Citoyenneté et expérimenté dans 11 régions académiques et 23 académies en 2018, puis généralisé à toutes les académies de la métropole soient 14 régions académiques pour la campagne Parcoursup 2019), visent à susciter l’ambition des élèves par une meilleure préparation de leur projet d’orientation, quelle que soit leur origine socio-professionnelle, ainsi qu’à leur proposer des parcours de réussite.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 157 -->
 
 ### Indicateur 1-3 : Ratio de réussite comparé des étudiants boursiers par rapport aux non boursiers
 
@@ -5708,7 +5559,6 @@ L’application « Parcoursup» a permis en 2018 aux chefs d’établissements d
 Par ailleurs, la politique conduite par le ministère vise à renforcer la poursuite d’études des meilleurs bacheliers, qu'ils soient boursiers ou non, vers l’ensemble des formations sélectives et non sélectives publiques, conformément aux dispositions de l’article L.612-3-1 du code de l’éducation modifié en 2018 par l’article 3 de la loi Orientation et Réussite des Étudiants. Cette politique se traduit par une répartition des élèves boursiers sur l’ensemble des formations sélectives publiques, et pas uniquement sur les formations de CPGE et sur les formations non sélectives où de brillants parcours de réussite peuvent leur être proposés.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -5757,7 +5607,6 @@ Mode de calcul : l’enquête mesure la satisfaction des étudiants sur 10 crit�
 Commentaires techniques pour l’hébergement : L’ensemble des ressources propres constitué par le chiffre d’affaires, c’est-à-dire essentiellement les loyers et le déplafonnement de l’ALS, les produits de gestion courante (75), les produits financiers (76), les produits exceptionnels (hors 777), les reprises sur provisions et amortissements (78 hors quote-part reprise au résultat des financements des actifs).
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 231 Vie étudiante 159 -->
 
 L’ensemble des dépenses : la masse salariale des personnels administratifs et ouvriers y compris les pensions civiles, les locations et les charges, l’énergie, les fluides, l’entretien courant, les charges de gestion courante, les charges financières, les charges exceptionnelles, les dotations aux amortissements et les provisions sur ressources propres. pour la restauration : L’ensemble des recettes : les ressources propres constituées par les repas étudiants, non étudiants et exceptionnels, les produits de gestion courante (75), les produits financiers (76), les produits exceptionnels (hors 777), les reprises sur provisions et amortissements (78 hors quote-part reprise au résultat des financements des actifs). L’ensemble des dépenses : la masse salariale des personnels administratifs et ouvriers y compris les pensions civiles, les dépenses de denrées, boissons, l’énergie, les fluides, l’entretien courant, les charges de gestion courante, les charges financières, les charges exceptionnelles, les dotations aux amortissements et les provisions sur ressources propres.
 
@@ -5774,7 +5623,6 @@ Le taux de couverture des dépenses par les ressources propres recule de 109,7 %
 Le taux de couverture des dépenses par les ressources propres passe à 56,5 % en 2018 contre 57,3 % en 2017. Cette évolution est la résultante d’une progression des recettes de la restauration (203,8 M€, +2,4 %), entraînée par les bons résultats de la restauration (+2,8 %) ainsi que la restauration administrative (+1,9 %) et d’une augmentation plus importante des dépenses générées par cette activité (+3,5 %).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie étudiante Programme n° 231 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -5815,7 +5663,6 @@ Les priorités données aux SUMPPS sont les actions visant la santé mentale, la
 Des actions de préventions sont menées sur chacun de ces champs et des formations sont assurées notamment pour informer sur les méfaits de l’alcool et encadrer l’organisation des soirées étudiantes. Les visites médicales comprennent en effet un spectre  d’actions assez large et traitent à la fois des aspects curatifs comme des aspects préventifs.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 161 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5862,7 +5709,6 @@ Des actions de préventions sont menées sur chacun de ces champs et des formati
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5901,7 +5747,6 @@ Des actions de préventions sont menées sur chacun de ces champs et des formati
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 163 -->
 
 <!-- tableau id=p163-t237 pages=163 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5938,7 +5783,6 @@ Des actions de préventions sont menées sur chacun de ces champs et des formati
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5989,7 +5833,6 @@ Des actions de préventions sont menées sur chacun de ces champs et des formati
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 165 -->
 
 <!-- tableau id=p165-t245 pages=165 -->
 - **Titre** : OUVERTURES PAR VOIE D'ATTRIBUTION DE PRODUITS
@@ -6028,7 +5871,6 @@ Des actions de préventions sont menées sur chacun de ces champs et des formati
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie étudiante Programme n° 231 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -6053,7 +5895,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 231 Vie étudiante 167 -->
 
 <!-- tableau id=p167-t148 pages=167 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (2)
@@ -6067,7 +5908,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6116,7 +5956,6 @@ Trois arrêtés ont été pris au titre des reports de crédits 2017 ouverts pou
 - d’un montant de 2 707 797 € en AE et 7 898 009 € en CP pour des crédits CPER demeurés disponibles en unités opérationnelles locales et pour le solde de crédits de bourses dont certains liés à des recouvrements de remboursements de prêts d'honneur.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 169 -->
 
 ### Transferts et virements de crédits
 
@@ -6159,7 +5998,6 @@ Ainsi, le programme (qui ne dispose pas de crédits de titre 2) s’est vu appli
 -d’une part, un taux de mise en réserve de 0,5 % au lieu de 3 % a été appliqué à la part de la subvention (SCSP) du CNOUS correspondant à la masse salariale; -d’autre part, un taux de mise en réserve de 5 % au lieu de 3 % a été appliqué à la part de la subvention (SCSP) du CNOUS correspondant aux dépenses de fonctionnement et à sa dotation en fonds propres (titre 7).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p170-t140 pages=170 -->
 - **Titre** : Au final la réserve de précaution initiale du programme est de
@@ -6215,7 +6053,6 @@ Le MESRI a défini les priorités suivantes pour le CPER 2015-2020 :
 - programme 231 : 68,93 M€ (dont 15,13 M€ en 2018). Le taux d’exécution en AE fin 2018 du volet immobilier des CPER 2015-2020 est de 60,3 %. Sur le programme 231, le montant total de CP État mis en place de 2015 à 2018 est de 50,91 M€ (dont 18,07 M€ en 2018), soit un taux de couverture des AE ouvertes de 74 %.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 171 -->
 
 <!-- tableau id=p171-t165 pages=171 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -6242,7 +6079,6 @@ Le MESRI a défini les priorités suivantes pour le CPER 2015-2020 :
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p172-t161 pages=172 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6278,7 +6114,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 173 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -6289,7 +6124,6 @@ Au PLF 2016, la dotation d’investissement du réseau des œuvres universitaire
 Au-delà de 2018, 18 M€ resteront à verser au titre des CPER et 25 M€ pour le réseau des œuvres.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6336,7 +6170,6 @@ Les crédits de « subventions pour charges de service public » sont les crédi
 Les transferts aux ménages couvrent le dispositif des bourses et autres types d’aides aux étudiants : les aides spécifiques, les aides à la recherche du premier emploi, les aides à la mobilité master, les aides aux apprenants de la grande école du numérique ainsi que les aides à la mobilité internationale.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 175 -->
 
 Les transferts aux entreprises sont destinés au dispositif de prêts garantis par l’État, géré par « Bpifrance ». L’écart constaté entre la prévision LFI et la consommation résulte de la réserve de précaution appliquée sur cette ligne (- 60 000 €). Les dépenses inscrites au titre des transferts aux autres collectivités d’un montant de 30 400 € en AE et en CP correspondent à des crédits destinés aux cordées de la réussite, dispositif inscrit sur l’action 03.
 
@@ -6357,7 +6190,6 @@ N.B. Les effectifs observés à une date donnée ne correspondent pas aux effect
 Pour l’année universitaire 2018-2019, les mises en paiement pour le dernier quadrimestre 2018 s’appuient sur un effectif de 712 572 boursiers constaté au 31 décembre 2018.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La ventilation s’effectue comme suit : -échelon 0bis     =  226 430 boursiers (31,8 %) -échelon 1         = 103 619 boursiers (14,5 %) -échelon 2         =    53 574 boursiers (7,5 %) -échelon 3         =    53 197 boursiers (7,5 %) -échelon 4         =    50 782 boursiers (7,1 %) -échelon 5         =    93 225 boursiers (13,1 %) -échelon 6         =    84 241  boursiers (11,8 %) -échelon 7         =    47 504 boursiers (6,7 %) N.B. Les effectifs observés à une date donnée ne correspondent pas aux effectifs moyens payés sur la période considérée.
 
@@ -6384,7 +6216,6 @@ Les aides spécifiques, dont la gestion est confiée aux CROUS, bénéficient à
 En 2018, 73 962 aides ponctuelles ont été mises en place pour 44 262 étudiants bénéficiaires. Les principaux motifs des demandes concernaient une aide alimentaire (36 %), le logement (29 %), et les frais d’études (10 %). Une allocation annuelle a été attribuée à 5 576 étudiants au titre de l’année universitaire 2017/2018 ; à la fin de l'année 2018 le nombre d'étudiants bénéficiaires au titre de l’année universitaire 2018/2019 s'élevait à 4 994.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 177 -->
 
 De l'enveloppe initiale de 48,78 M€, un montant de 47,32 M€ a été alloué au réseau des œuvres universitaires au titre des aides spécifiques. La réserve de précaution, s'est élevée à1,46 M€.
 
@@ -6403,7 +6234,6 @@ L'excédent de crédits de l'enveloppe de l'ARPE a permis de financer d'autres d
 L’aide à la mobilité master (AMM) a été créée à la rentrée 2017 pour faciliter la mobilité géographique des étudiants, bénéficiaires d’une bourse d’enseignement supérieur, ou bénéficiaires d'une allocation annuelle dans le cadre du dispositif des aides spécifiques et inscrits en première année du diplôme national de master dans une région académique différente de celle dans laquelle ils ont obtenu leur diplôme national de licence. Le réseau des œuvres universitaires est chargé de l’instruction des demandes et du paiement de l’aide. Le montant annuel de l’AMM s’élève à 1000 € par bénéficiaire, faisant l’objet d’un seul versement. Le montant des crédits de cette aide s'élevait à 2,05 M€ en LFI, auquel une mise en réserve d'un montant de 0,06 M€ à été appliquée. Des mouvements de crédits en gestion provenant de l'enveloppe de l’ARPE ont permis de financer le complément pour une dépense totale de 7 M€. En 2018, au total 6 184 étudiants ont bénéficié de l'aide à la mobilité master ; 5 583 étudiants au titre de la rentrée universitaire 2018 et 601 au titre de la rentrée universitaire précédente. L'aide pour les personnes inscrites dans les formations labellisées de la Grande école du numérique : 2,44 M€ La Grande école du numérique (GEN) labellise des formations courtes et qualifiantes qui préparent aux métiers du numérique et permettent d’acquérir un socle professionnalisant de compétences numériques susceptibles d’offrir des débouchés aux apprenants. Elles s’adressent à des personnes diplômées en situation de recherche d’emploi ou dépourvues de qualification professionnelle ou de diplôme. Des aides peuvent être accordées aux apprenants de la GEN ne disposant pas par ailleurs d’aides au titre de la formation et de l’insertion professionnelles, selon les mêmes modalités d’attribution que pour les bourses sur critères sociaux. Le réseau des œuvres universitaires est chargé de l’instruction des demandes et du paiement de l’aide. Un versement mensuel est mis en place à compter du mois suivant celui où le demandeur a produit l’ensemble des documents à fournir. En 2018, 846 personnes ont bénéficié de cette aide, dont 238 avaient débuté leur formation en 2016, 302 en 2017 et 306 en 2018.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L'aide aux apprenants de la GEN a été financée par l'enveloppe initiale prévue en LFI s'élevant à 2 M€. A cette enveloppe un montant de 0,06 M€ avait été prélevé au titre de la réserve de précaution. Un mouvement de crédits en gestion de 0,5 M€ en provenance de l'enveloppe de l'ARPE a permis d'abonder les crédits de la GEN à hauteur des dépenses s'élevant à 2,44 M€.
 
@@ -6446,7 +6276,6 @@ Les montants exécutés en catégorie « dépenses de fonctionnement autres que 
 Les subventions pour charges de service public correspondent, sur cette action, aux crédits versés par l’État au réseau des œuvres universitaires, pour 157,2 M€ en AE et en CP. Ces crédits couvrent les dépenses de fonctionnement du réseau, notamment dans le domaine du logement étudiant, de la restauration, de l’informatique du réseau ainsi que celles de la formation des personnels. Ils couvrent également la rémunération des personnels administratifs et pour partie celle des personnels ouvriers des CROUS.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 179 -->
 
 L'écart entre prévision et consommation correspond à une réimputation en subventions pour charges de services publics (5,7 M€) pour la réalisation d'opérations par le CNOUS et les CROUS qui ne peuvent être budgétairement et comptablement financées en titre 7 compte tenu de leur nature (fonds de concours et équipement mobilier).
 
@@ -6489,7 +6318,6 @@ Les crédits prévus en CP en LFI au titre des opérations du CPER s’élevaien
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### TRANSFERTS AUX COLLECTIVITÉS TERRITORIALES
 
@@ -6538,7 +6366,6 @@ L'écart constaté entre la prévision LFI et la consommation correspond à :
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 181 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL
 
@@ -6580,7 +6407,6 @@ Des crédits à hauteur de 317 364 € ont été consommés pour des cordées de
 Les crédits prévus en LFI sont destinés aux organisations étudiantes représentatives et à des associations étudiantes pour le financement d'activités associatives, culturelles et sportives.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie étudiante Programme n° 231 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L'écart entre exécution et prévision s'explique notamment par la subvention de l'association Article 1, non budgétée en LFI et financée par l'enveloppe de l'ARPE (action 01),et des imputations erronées de dépenses au titre des cordées de la réussite et des accidents de travail.
 
@@ -6624,7 +6450,6 @@ Des crédits à hauteur de 0,988 M€ en AE et 1,111 M€ en CP ont été consom
 Les crédits inscrits dans cette catégorie sont réservés au Centre national des œuvres universitaires et scolaires (CNOUS). Ils sont destinés à la rémunération des personnels administratifs du CNOUS, ainsi qu’à des actions spécifiques menées en direction du réseau des œuvres universitaires (informatisation, formation continue, communication, etc.). Ils intègrent également le fonctionnement du CNOUS et de l’Observatoire de la vie étudiante (OVE).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 231 Vie étudiante 183 -->
 
 L’écart entre exécution et prévision correspond à l'attribution d'un montant de 0,237 M€ en AE et en CP par un décret de transfert de crédits pour couvrir une partie des rémunérations des apprentis recrutés dans le réseau des œuvres universitaires.
 
@@ -6643,7 +6468,6 @@ Les crédits inscrits sont destinés à l’investissement du CNOUS en titre 7. 
 L’utilisation de ces crédits par le réseau des œuvres universitaires est donnée dans le volet opérateur du programme.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -6693,12 +6517,10 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP 0 205
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 231 Vie étudiante 185 -->
 
 La consommation du plafond d’emplois reste inférieure au plafond mais en hausse par rapport à 2017en lien avec l’extension du périmètre d’activité du réseau, tant en hébergement qu’en restauration. Les hausses d’effectifs concernent en particulier les Crous de Paris (reprise de la restauration à la Cité universitaire internationale de Paris), Versailles (ouvertures sur le plateau de Saclay) et Aix-Marseille.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -6746,7 +6568,6 @@ Les montants initialement notifiés, 95,2 M€ en AE et en CP, soit 88,1 M€ ne
 Les transferts financent des aides spécifiques pour un montant de 47,3 M€. Le dispositif est géré en compte de tiers. Les aides spécifiques sont soit annuelles, aux motifs principaux que sont la rupture familiale et l’indépendance avérée, soit ponctuelles, accordées au titre d’aide alimentaire ou de logement ou de toute autre difficulté ponctuelle,
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 231 Vie étudiante 187 -->
 
 En complément de ces subventions, le réseau a bénéficié de la part du ministère de l’enseignement supérieur de la recherche et de l’innovation de crédits non budgétaires à hauteur de 30,5 M€. Ces crédits sont gérés en comptes de classe 4, ne relevant pas de la comptabilité budgétaire et sont destinés au financement de :
 
@@ -6801,7 +6622,6 @@ En complément de ces subventions, le réseau a bénéficié de la part du minis
 Elles sont constituées de la subvention pour charge de service public du ministère de l’enseignement supérieur, de la recherche et de l’innovation, redistribuée dans les CROUS à hauteur de 227,5 M€, le solde étant destiné à financer les charges du CNOUS. Le montant inscrit au budget initial était de 283,2 M€, soit un écart de 10,8 M€, constitué par le transfert de crédits en provenance du titre 7 au titre des opérations d’investissement financées en titre 3 et la subvention d’accessibilité des locaux aux personnes en situation de handicap.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2018 -->
 
 ### 2. LES AUTRES SUBVENTIONS : 12,5 M€.
 
@@ -6850,7 +6670,6 @@ Cette augmentation est liée à l’augmentation de l’activité du réseau ain
 Elles comprennent toutes les autres charges, y compris les charges calculées. Elles sont supérieures aux prévisions de 43,8 M€, soit de 6,7 %.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 231 Vie étudiante 189 -->
 
 ### Restauration
 
@@ -6903,7 +6722,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Vie étudiante Programme n° 231 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p190-t126 pages=190 -->
 - **Unité** : (en milliers d’euros)
@@ -6963,7 +6781,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 61 015 4 734
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Programme n° 231 Vie étudiante 191 -->
 
 ### LE TABLEAU DE FINANCEMENT ABRÉGÉ
 
@@ -6991,7 +6808,6 @@ La trésorerie augmente de 100,2 M€ en 2018. Cette évolution résulte notamme
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 193 -->
-<!-- entete-page: PROGRAMME 172 -->
 
 # Recherches scientifiques et technologiques pluridisciplinaires
 
@@ -7008,7 +6824,6 @@ La trésorerie augmente de 100,2 M€ en 2018. Cette évolution résulte notamme
 <!-- /sommaire -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7031,7 +6846,6 @@ Le programme s’appuie sur six éléments essentiels :
 - enfin, le programme 172 retrace les moyens et dispositifs ministériels (action 1) nécessaires au pilotage du système français de recherche et d’innovation. Le premier des objectifs pour la recherche française reste celui de l’excellence scientifique, dans un contexte international de plus en plus concurrentiel. Cette excellence se mesure essentiellement par le nombre, et surtout la qualité, des publications scientifiques, ainsi que par les prix internationaux et le taux de réussite aux appels d’offre européens et internationaux. Si la montée en puissance de la recherche dans les grands pays émergents scientifiquement comme la Chine ou le rattrapage scientifique de pays européens rend plus difficile, pour la France comme pour les autres puissances scientifiques analogues, le maintien de leur part relative dans les revues de référence internationale, ainsi que celui de la reconnaissance scientifique des travaux de nos chercheurs, mesurée par les citations à deux ans de leurs publications, et l’amélioration de notre position par rapport aux autres pays industrialisés comparables (Allemagne, Royaume-Uni) restent prioritaires.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires RAPPORT ANNUEL DE PERFORMANCES Programme n° 172 195 -->
 
 La France a par ailleurs identifié des grandes priorités scientifiques et technologiques qui lui permettent d’affronter les défis socio-économiques et environnementaux majeurs auxquels elle doit faire face dans les prochaines décennies et de répondre ainsi à des enjeux vitaux pour notre société et son économie. Dix défis ont été identifiés, en cohérence avec le programme européen Horizon 2020, dans l’agenda stratégique France-Europe 2020 :
 
@@ -7040,7 +6854,6 @@ La France a par ailleurs identifié des grandes priorités scientifiques et tech
 L’effort pour mener ces priorités scientifiques et technologiques se concrétise par le soutien aux meilleurs projets par l’ANR (dont le taux de sélection manifeste déjà une sensibles amélioration avec 15,1 % en 2018 contre 10,6 % en 2014), par la démarche de contractualisation entre les regroupements d’établissements d’enseignement supérieur et de recherche d’un côté (contrats de site) et entre le ministère et les organismes de recherche sous sa tutelle d’un autre côté (contrats d’objectifs et de performance). Cette contractualisation s’appuie désormais sur la définition de politiques de site renforcées et intégrées, co-construites et portées conjointement par universités, écoles supérieures et organismes dans un cadre interministériel renforcé. La rénovation de la démarche de contractualisation a été initiée au deuxième semestre 2018 afin d’accroître au cours des prochaines années la contribution des organismes à la dynamique d’émergence de grandes universités de recherche en France. Cette démarche vise également, à l’échelle de chaque site, à simplifier et rendre plus efficaces les dispositifs de recherche et d’innovation. L’amélioration de la valorisation de la recherche publique et sa contribution à l’innovation dans les entreprises est un objectif fondamental du programme, qu’il s’agisse d’accroître la valorisation et le transfert des résultats des laboratoires publics vers les partenaires économiques ou de favoriser directement la recherche et l’innovation au sein des entreprises. Cette volonté de contribuer à la compétitivité et à la croissance est aussi le fil conducteur des « Investissements d’avenir » dont bénéficient les opérateurs du programme.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7071,7 +6884,6 @@ L’effort pour mener ces priorités scientifiques et technologiques se concrét
 ### INDICATEUR 4.2 Part des co-publications réalisées avec des partenaires de pays du Sud parmi les publications des opérateurs du programme
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 197 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7099,7 +6911,6 @@ Mode de calcul : Sous-indicateurs « Part des publications de référence intern
 Repérage des publications des opérateurs du programme Chacun des établissements du programme identifie les articles produits par ses laboratoires dans la base des publications de l’OST. Certains opérateurs du programme ont des laboratoires implantés à l’étranger mais seuls les articles produits depuis la France et les DROM-COM sont ici pris en compte.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Une fois ce repérage effectué avec l’ensemble des établissements, les doublons (articles écrits en collaboration par plusieurs établissements du programme) sont éliminés pour déterminer le périmètre des articles du programme. L’OST calcule les indicateurs à partir de cette consolidation. Sous-indicateur « Reconnaissance scientifique » Ce sous-indicateur est une mesure de l’impact scientifique des publications des opérateurs du programme. Les citations de ces opérateurs faites par d'autres publications sont en effet considérées comme une indication fiable de l’impact des publications des opérateurs sur les travaux de leurs collègues chercheurs. Il permet de compléter la mesure de la production (cf. indicateur précédent) afin de ne pas induire un éventuel comportement « productiviste » de la part des chercheurs, au détriment de la qualité. Deux ans est un laps de temps très court pour mesurer l'utilité scientifique d'une publication. Ce délai permet d’avoir un indicateur pour une année relativement récente, mais ne permet pas de rendre compte de l’impact complet des publications, notamment dans certaines disciplines. Une fenêtre de citation de trois à cinq ans permettrait de mesurer plus précisément l’impact scientifique des publications issues du programme. Les variations des sous-indicateurs sont lentes. C’est leur évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important.
 
@@ -7128,7 +6939,6 @@ La présence de la science française au meilleur niveau international se manife
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 199 -->
 
 Base OST, Web of Science, calculs OST (Hcérès)
 
@@ -7152,7 +6962,6 @@ Base OST, Web of Science, calculs OST (Hcérès)
 Enfin, si on examine l'évolution de la position des opérateurs du programmes 172 dans l'espace européen en la comparant aux deux grandes nations scientifiques analogues, que sont le Royaume-Uni et l'Allemagne (sous-indicateur 3 « Part de la production scientifique des opérateurs du programme dans l’espace France-Allemagne-Royaume-Uni »), on constate que leur contribution se maintient à environ 14 % en 2018 et marque une stabilité depuis 2014, soulignant que ces opérateurs sont globalement sur les mêmes dynamiques que leurs partenaires allemands et britanniques au regard de leurs résultats. L'influence scientifique internationale à deux ans des publications des opérateurs du programme se maintient par rapport à l’année passée, mais est nettement en retrait par rapport à l’objectif d’amélioration de la reconnaissance internationale de la qualité de la production scientifique française. Toutefois, la valeur provisoire en 2018 est de 1,16, c'est-à-dire sensiblement supérieure à 1, valeur de visibilité internationale de référence. La cible en matière de reconnaissance internationale scientifique apparaît trop ambitieuse dans un contexte où les pays émergents voient le nombre et la qualité de leurs publications scientifiques croître dans de fortes proportions : par exemple, l’indice d’impact de la Chine, qui était de 0,37 en 1998, est de 1,03 en 2017. Entre 2003 et 2017, l'indice d'impact de la Chine a augmenté de plus de 100 %, celui de l'Inde de 70 %, celui de Taïwan de 37 % et celui de la Corée du Sud de 38 %. Dans ce contexte, la reconnaissance internationale scientifique des opérateurs du programme 172 s’avère de plus en plus difficile à faire progresser.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -7191,7 +7000,6 @@ Commentaires techniques
 Source des données : comptes financiers et budget des opérateurs. Mode de calcul : le pourcentage est obtenu en divisant la recette nette réalisée (ou la prévision de recette, selon le cas) du fait de contrats de recherche passés avec une entreprise française ou étrangère, publique ou privée par la recette nette totale réalisée (ou la prévision de recette, selon le cas). Observations méthodologiques : la variation de l’indicateur peut résulter non seulement de la variation de la recette de contrats de recherche passés avec des entreprises (au numérateur) mais aussi de celles des autres recettes avec lesquelles elle est cumulée au dénominateur. Les ressources des contrats prises en compte sont celles en provenance du tiers, à l’exclusion de toute subvention publique obtenue sur justification dudit contrat de recherche conclu avec l’entreprise, même si ladite subvention publique transite par le tiers industriel. Toutes les formes juridiques d’entreprises sont prises en compte, y compris les entreprises dont l’État est actionnaire majoritaire ; les contrats passés avec des organisations fédérant des entreprises sont aussi pris en compte dès lors qu’elles agissent pour le compte de leurs mandants et que ce sont ces derniers qui sont les bénéficiaires réels des résultats de la recherche.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 201 -->
 
 L’évolution de cet indicateur permet ainsi de qualifier globalement l’efficacité du lien entre sphère économique et recherche publique, par la capacité de la recherche publique à mobiliser des ressources privées pour son financement. Limites et biais connus : le montant des contrats de recherche passés avec les entreprises est un indicateur à analyser avec prudence. En effet, de nouvelles règles comptables sont prises en compte par certains organismes et impactent la comptabilisation des ressources de ces contrats. Ainsi, l’INRIA intègre, dans sa comptabilité, les contrats passés avec les EPIC comme relevant de contrats de recherche passés avec les entreprises. Le CNRS, quant à lui, compte comme contrats passés avec les entreprises tout contrat « fonds publics » mais ayant « transité par des entreprises ».
 
@@ -7219,14 +7027,12 @@ Sous-indicateur « Dépenses de R&D privée supplémentaires par euro de crédit
 Source des données : sous-direction des systèmes d’information et études statistiques (SIES, pôle recherche), à partir des résultats de l’enquête sur les dépenses de R&D et du PIB (INSEE). Mode de calcul : calculé à partir des résultats de l’enquête sur les dépenses de R&D et du PIB, l’indicateur est proche de la mesure de l’intensité en R&D du PIB. La restriction aux secteurs marchands permet d’être plus proche des dépenses de R&D des entreprises. Cet indicateur prend en compte la déformation de l’activité économique française au détriment de l’industrie qui tend à réduire mécaniquement l’intensité en R&D au niveau macroéconomique. L’indicateur prend en compte les activités marchandes hors agriculture et activités financières et d’assurance. En 2014, l’INSEE a effectué un changement du mode de calcul de la valeur ajoutée et du PIB (plus d’information sur le site de l’INSEE : http://www.insee.fr/fr/themes/comptes-nationaux/default.asp?page=base-2010.htm) pour mieux mesurer l’activité économique et ses évolutions. La modification principale porte sur la comptabilisation de la R&D des administrations et des entreprises comme un investissement et non plus comme une consommation intermédiaire. Si auparavant la R&D était soustraite pour calculer la valeur ajoutée, elle est maintenant incluse dans la formation brute de capital fixe. Ce nouveau mode de calcul a entraîné une hausse de la valeur ajoutée des secteurs intensifs en R&D (la valeur ajoutée de la pharmacie a par exemple doublé) et du PIB au niveau macroéconomique (+3,2 % en 2010). L’indicateur a donc été recalculé pour toutes les années présentées afin de conserver la comparabilité des résultats (les valeurs des précédents rapports ne sont pas comparables). Par ailleurs l’Insee a revu fin 2018 les séries chronologiques du PIB. Cela impacte le sous-indicateur « Taux de croissance de l’intensité en R&D des secteurs marchands ». Modalités d’interprétation : un taux positif indique que la croissance de la R&D des secteurs marchands est supérieure à la croissance de leur production mesurée en termes de valeur ajoutée. La croissance de la R&D dépend notamment du PIB, mais aussi du CIR. L’indicateur éliminant l’effet croissance du PIB, il donne une première indication sur l’impact du CIR. Le taux obtenu n’est pas aussi rigoureux qu’un indicateur d’impact car il ne dépend pas uniquement du CIR. Il suggère néanmoins qu’il y a un impact positif du CIR sur la croissance de la dépense intérieure de R&D des entreprises (DIRDE). En effet, la diminution de la part de l’industrie dans le PIB entraîne une tendance structurelle à la baisse de cet indicateur dans la mesure où les secteurs manufacturiers ont en moyenne une intensité en R&D supérieure aux services ou au secteur agricole. Aussi, le maintien ou la croissance de ce taux peut être attribué aux politiques publiques (aides directes et aides indirectes) et à la conjoncture économique. Ce type d’analyse tenant compte de la déformation de la structure productive française a été développée dans le rapport sur le CIR publié par le MENESR en 2014 (Développement et impact du CIR : 1983-2011, http://cache.media.enseignementsup-recherche.gouv.fr/file/Rapports/85/7/1. Synthese_CIR_Publication_334857.pdf). Le taux de croissance très élevé en 2009 s’explique par un contexte particulier avec, notamment, un PIB en recul et un maintien des activités de R&D du fait de la rigidité à court-terme (moins sensibles au contexte macroéconomique que la production). Le remboursement anticipé de la créance de CIR, dont ont profité les entreprises en 2009 et en 2010, a permis de maintenir globalement l’effort de recherche des entreprises au moment de la crise économique. En 2016 (dernière année disponible), le taux de croissance de l’intensité en R&D pour l’ensemble des activités marchandes est légèrement négatif (- 0,1 %) mais dans une moindre mesure qu’en 2015 (- 0,7 %), ce qui traduit la stabilité entre 2015 et 2016 de l’intensité en R&D des secteurs marchands (de l’ordre de 4,2 %).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les organismes de recherche du programme 172 produisent des connaissances qui peuvent se transformer en innovations, ayant des effets positifs sur notre économie. Afin de raccourcir le cycle de l’innovation, la culture de la valorisation et du transfert des savoirs et des technologies doit se renforcer au sein de la recherche publique. L’indicateur 2.1, qui mesure l’impact des politiques publiques en matière de valorisation de la propriété intellectuelle en suivant l’évolution des retours financiers de contrats de licences des organismes de recherche du programme 172, affiche une augmentation par rapport à 2017. Comme indiqué les années précédentes, des variations importantes peuvent apparaître d’une année à l’autre sur cet indicateur, liées à des événements particuliers (émergence d’un nouveau « blockbuster » ou, a contrario, tombé dans le domaine public d’un brevet important). Les résultats ont cependant été meilleurs que prévu. Ce résultat est l’effet cumulé de nombreuses évolutions parfois contraires. Ainsi, si l’on prend l’exemple de l’INSERM, on peut relever les évolutions suivantes : la signature d’un premier « blockbuster » pour une société d’accélération du transfert de technologies (SATT) ; la mise en place de la gestion budgétaire et comptable publique (GBCP) qui a eu un effet mécanique de baisse sur résultat issu des recettes de propriété intellectuelle de 2016 et à une large hausse sur 2017. Cette hausse mécanique due à une difficulté de comptabilisation ainsi que la signature du blockbuster entraîne un résultat 2018 plus important que celui de 2017. En complément de l’action volontariste des organismes, on peut y voir le signe de la mobilisation des offices de transfert de technologie que sont notamment les SATT. Le renforcement de ces dispositifs, ainsi que la mise en œuvre opérationnelle de la nouvelle législation concernant le mandataire unique en matière de brevet, laquelle a pour ambition de faciliter notablement les démarches de valorisation d’un brevet en copropriété, permet d’envisager une croissance tendancielle de cet indicateur dans les années à venir. L’indicateur 2.2 complète le suivi de l’impact des politiques publiques en matière de valorisation en mesurant financièrement l’intensité de la recherche contractuelle entre les organismes et les entreprises. Les résultats portés essentiellement par deux acteurs (CEA et CNRS) connaissent une diminution en 2018. Cette baisse peut être conjoncturelle du fait du renouvellement cyclique de signature des contrats-cadre avec les grands industriels français. Diverses actions d'incitation à la recherche partenariale, source d’innovation pour les entreprises, ont été menées en 2018 par le ministère chargé de le recherche (augmentation du nombre de CIFRE, relance des Labcom, plan IA, 3IA), et porteront leurs fruits en 2019 et 2020. Les entreprises de leur côté sont symétriquement incitées à accroître leurs dépenses de R&D au profit de l’innovation. L’impact du CIR, principal instrument d’incitation à la dépense fiscale rattachée au programme 172, est mesuré par l’indicateur 2.3. Il est  positif comme le démontre l’étude d’impact réalisée en décembre 2013 par une équipe internationale dans le cadre du rapport remis au MESRI « Évaluation de l’impact des aides directes et indirectes à la R&D en France ». Le sous-indicateur « Taux de croissance de l’intensité en R&D des secteurs marchands » élimine l’effet croissance du PIB de l’évolution des dépenses de R&D, mais ne dépend pas uniquement du CIR. En 2016, le taux de croissance de l’intensité en R&D pour l’ensemble des activités marchandes est quasiment nul, ce qui traduit la stabilité entre 2015 et 2016 de l’intensité en R&D des secteurs marchands (de l’ordre de 4,2 %).
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 203 -->
 
 ### OBJECTIF N° 3
 
@@ -7250,7 +7056,6 @@ Commentaires techniques
 Le mode de calcul des sous-indicateurs étant modifié à partir du PAP 2019, les valeurs ne peuvent donc pas être rapprochées de celles figurant au PAP 2019. Le calcul est effectué en cumul du nombre de projets depuis le début du programme. Les indicateurs doivent être considérés avec précaution, car la distribution des projets par pilier du programme cadre et par thématique varie notamment au cours du temps. De plus, le décompte en cumul ne permet pas de rendre compte rapidement des évolutions positives ou négatives des indicateurs sur la durée du programme. Une annualisation de ces indicateurs pourrait être envisagée à l’avenir. Source des données : Base eCORDA des projets (Grants) et des réponses aux appels à propositions (Proposals) de la Commission européenne, calculs OST (Hcéres). Mode de calcul : Sous indicateur « Taux de participation » : on observe ici les participations d’équipes françaises affiliées à l’un des opérateurs du programme, dans les projets sélectionnés et financés par le PCRD. Le taux de participation est calculé en divisant le nombre d’équipes affiliées aux opérateurs du programme qui participent aux projets sélectionnés par le nombre total d’équipes de tous pays participant à ces projets. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD, y compris les actions Marie Curie, les bourses du Conseil européen de la recherche et l’instrument PME. Ce dernier rencontre un fort engouement auprès des PME européennes. Les opérateurs du programme ne pouvant, par nature, répondre à cet instrument, la performance de l’indicateur s’en trouve détériorée. Cet instrument mono bénéficiaire introduit un biais. Sous indicateur « Taux de coordination » : on observe ici le nombre de projets sélectionnés et financés par le PCRD coordonnés par une équipe française affiliée à l’un des opérateurs du programme. Le taux de coordination est calculé en divisant le nombre de projets retenus coordonnés par une équipe affiliée aux opérateurs du programme par le nombre total de projets retenus. Le décompte est fait sur l’ensemble des projets en cumul depuis le début du PCRD, y compris les actions Marie Curie et les bourses du Conseil européen de la recherche. Le périmètre des programmes a été élargi à ces dernières dans un souci d’exhaustivité et de transparence. Sous indicateur « Nombre de candidatures françaises » : cet indicateur est le dénombrement du nombre de candidats français aux projets proposés par l'ensemble des laboratoires des pays européens et admis au processus de sélection des appels d'offres de la Commission européenne. L'évolution de l'indicateur mesure directement la mobilisation des acteurs français pour accéder ainsi à des ressources, financières et partenariales essentielles. Sous indicateur « Taux de sélection des projets des équipes françaises » : cet indicateur (en %) est le ratio, pour les projets comportant un participant français,  entre le nombre de propositions acceptées et le nombre de propositions évaluées. Il reflète la qualité et la pertinence des projets proposés en réponse aux appels d'offres. Observations méthodologiques : les données fournies par les services de la Commission sont validées, enrichies, structurées et agrégées sans double compte par l’OST. Depuis 2015, les indicateurs de taux de participation et de coordination sont calculés avec la base des contrats de H2020, Des indicateurs complémentaires (nombre de candidatures, taux de sélection) sont fournis à partir de la base des propositions.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 3.2 Part du PCRD attribuée à des équipes françaises
 
@@ -7281,7 +7086,6 @@ Commentaires techniques
 Le mode de calcul du sous-indicateur étant modifié à partir du PAP 2019, les valeurs ne peuvent donc pas être rapprochées de celles figurant au PAP 2019. Source des données : Base OST, Web of Science, calculs OST (Hcéres). Mode de calcul : nombre de publications produites par les opérateurs du programme en collaboration avec au moins un pays de l’UE 28 divisé par le nombre de publications des opérateurs du programme. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans la base, l’indicateur est calculé à partir de la moyenne triennale glissante du nombre de publications : la valeur en année n est la moyenne des nombres de publications constatés en n, n-1 et n-2. Observations méthodologiques : les collaborations scientifiques efficaces donnent généralement lieu à des publications co-signées (co-publications). Les co-publications sont mesurées ici en compte de présence (c'est-à-dire que lorsqu’une institution française et une institution européenne sont associées à une publication, on comptabilise une unité), car le fait de co-signer suppose l’établissement d’un lien entre les laboratoires co-signataires, indépendamment du nombre total de laboratoires co-signataires. Toutefois, ce mode de décompte interdit d’additionner ou de soustraire différentes valeurs de l’indicateur (création de doubles comptes) et il produit des indicateurs plus susceptibles de fluctuations non significatives ; il doit donc être interprété avec prudence. L’ensemble du travail de collecte et de repérage conduit à renseigner ces indicateurs en utilisant les publications de l’année n-1.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 205 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7306,7 +7110,6 @@ Les résultats constatés depuis 2016, relatifs aux taux de participation et de 
 S’agissant de la part des co-publications avec les pays de l'Union européenne (indicateur 3.3), elle affiche une progression depuis 2016. La hausse du nombre de projets du PCRD incluant une participation d’équipes françaises se traduit logiquement par une hausse des co-publications avec des équipes d’autres pays européens. De plus, il est à noter qu’un décalage de deux à trois ans, correspondant au délai entre obtention du financement européen et production des premiers résultats scientifiques publiables, se produit.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 4
 
@@ -7338,7 +7141,6 @@ Source des données : Taux de chercheurs étrangers dans les recrutements : EPST
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 172 207 -->
 
 Commentaires techniques
 
@@ -7355,7 +7157,6 @@ La part des chercheurs étrangers recrutés au sein des EPST ou accueillis tempo
 L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du programme. Sa progression en 2018 (la cible étant déjà atteinte) confirme une tendance générale positive depuis 2014. Cette tendance traduit l’effort des opérateurs pour orienter leurs activités vers des travaux impliquant davantage les partenaires des pays du Sud, pour développer des programmes inter-établissements, soutenir des équipes des pays du Sud, prendre en compte le triptyque formation-recherche-innovation et structurer leurs actions par des dispositifs de partenariat stabilisés dans la durée.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7396,7 +7197,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 209 -->
 
 <!-- tableau id=p209-t256 pages=209 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -7433,7 +7233,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7469,7 +7268,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 211 -->
 
 <!-- tableau id=p211-t256 pages=211 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -7503,7 +7301,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p212-t237 pages=212 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7538,7 +7335,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 213 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7583,7 +7379,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p214-t138 pages=214 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -7602,7 +7397,6 @@ L’indicateur 4.2 concerne l’ensemble des opérateurs de recherche du program
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 172 215 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -7626,7 +7420,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7677,7 +7470,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 217 -->
 
 Suite au vote par l’Assemblée nationale de plusieurs amendements, le montant des crédits inscrits au PLF a destination des opérateurs a été minoré de 3,22 M€. Ce rabot a été imputé principalement sur les crédits de SCSP des EPST.
 
@@ -7720,7 +7512,6 @@ Le calcul de la mise en réserve a été réalisé selon les directives du V de 
 Ainsi, le programme, ne disposant pas de crédits de titre 2, s’est vu appliquer un taux de mise en réserve de 3 % y compris sur les dépenses obligatoires (organisations scientifiques internationales). Une modulation a été apportée à ce taux de réserve : - un taux de mise en réserve de 0,5 % au lieu de 3 % a été appliqué à la part de la subvention
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 (SCSP) des opérateurs et assimilés (EPST, EPIC, ANR, GIP, fondations) et de l’action 01 (Mises à disposition, CIFRE) correspondant à des crédits de masse salariale.
 
@@ -7795,7 +7586,6 @@ Utilisation Deux modifications ont affecté la réserve de précaution du progra
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 219 -->
 
 <!-- tableau id=p219-t122 pages=219 -->
 - **Titre** : CPER 2015-2020
@@ -7822,7 +7612,6 @@ Le tableau ci-dessus présente les crédits CPER portés par l’action 1 (y com
 Les investissements réalisés par l’État, les régions, les autres collectivités territoriales et l’Union européenne dans les domaines de l’enseignement supérieur, de la recherche et de l’innovation (ESRI) doivent œuvrer à un rapprochement des trois piliers que sont la formation, la recherche et l’innovation et participer ainsi, au sein d’une société de la connaissance, au renforcement de la compétitivité et de l’attractivité des territoires.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les engagements directement inscrits au sein de l’action 1 du programme 172, qui s’établissent à 207,813 M€ sur 2015-2020, se répartissent comme suit : 32,650 M€ pour le financement des structures labellisées de transfert et de diffusion technologique (sous-action 6) et 173,163 M€ pour le financement de programmes de recherche et de développement technologique (sous-action 3). S’y ajoutent 2 M€ pour les collectivités d’outre-mer. En 2018, sur l’action 1, 38,033 M€ d’AE ont été engagées et 36,820 M€ de CP ont été payés. Les organismes de recherche se sont engagés à contribuer au CPER 2015-2020 à hauteur de 170,068 M€ ce qui constitue une part importante de leurs investissements. Les plus importants contributeurs sont le CNRS (50,358 M€), le CEA (47,908 M€), l’INRA (27,929 M€), l’INSERM (19,003 M€) et l’INRIA (10,725 M€).
 
@@ -7908,12 +7697,10 @@ Les engagements directement inscrits au sein de l’action 1 du programme 172, q
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Le tableau ne permet pas de retracer la totalité des subventions pour charges de service public et de dotations en fonds propres versés en 2018 en raison des versements réalisés par les DRRT en région  (notamment dans le cadre des CPER) qui n’ont pu être retracés.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 223 -->
 
 <!-- tableau id=p223-t161 pages=223 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7949,7 +7736,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7958,7 +7744,6 @@ Sur le programme 172, sont concernés par des restes à payer fin 2018 les trans
 Concernant l’évaluation des CP à ouvrir en 2019 et au-delà pour la couverture d’AE engagées à fin 2018, le calcul s’appuie sur les hypothèses de décaissement fourni par l’ANR permettant une couverture des AE ouvertes, et sur l’exécution des années précédentes pour les conventions CIFRE ou les CPER.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 225 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8005,7 +7790,6 @@ Concernant l’évaluation des CP à ouvrir en 2019 et au-delà pour la couvertu
 Les données d’exécution font apparaître des écarts importants entre les crédits inscrits en LFI 2018 sur les titres 3 et 6 et les crédits consommés. La nature et donc l’imputation des dépenses de l’action 1 « Pilotage et animation » est en effet un sujet récurrent de questionnement pour certains dispositifs, et depuis la fin de l’exercice 2013 les opérations de transfert direct au bénéfice des opérateurs (budgétés en titre 6) ont été requalifiées en complément de subvention pour charges de service public (exécutés en titre 3). Ces opérations de requalification expliquent l’essentiel des écarts à la LFI. De plus les crédits des équipements scientifiques rattachés au CPER (investissements) sont exécutés en T7 (dotation en capital) quand le bénéficiaire est un opérateur. Par ailleurs, les consommations d’AE ont été minorées par des annulations d’engagements antérieurs au présent exercice pour un montant de 2,498 M€, les AE ainsi libérées n’étant pas pour autant rendues disponibles.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dans un souci de clarté, les consommations figurant ci-après résultent du bilan de programmation et d’exécution de la direction responsable de programme et rendent donc compte des consommations réelles sans tenir compte des minorations susmentionnées.
 
@@ -8028,7 +7812,6 @@ Les opérations financées au titre de l’action européenne et internationale 
 Soutien aux programmes de recherche (équipement) dans le cadre des CPER En 2018, 31,795 M€ en AE et 30,528 M€ en CP ont été consacrés au financement de ces projets. Certains de ces crédits sont délégués sur les BOP locaux gérés par les DRRT sous l’égide des préfets de région, pour 16,090 M€ en AE et 14,580 M€ en CP. S’y sont ajoutés 1,130 M€ en CP uniquement au titre de l’accompagnement du projet de relocalisation du Centre international de recherche sur le cancer (CIRC) décidé par le Premier ministre et 0,350 M€ en AE et CP au titre de
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 227 -->
 
 FEERIX (Faisceau d'électrons et rayonnement ionisants X), opération inscrite au contrat triennal de Strasbourg 2015-2017. L’Institut des hautes études scientifiques (IHES) L’IHES, fondation reconnue d’utilité publique depuis 1981, a pour but de « favoriser et de faire effectuer des recherches scientifiques théoriques dans les domaines suivants : mathématiques, physique théorique, méthodologie des sciences de l’homme, et de toute discipline théorique qui entretient des liens avec elles ». L’action de la fondation s’exerce principalement par la mise à disposition des professeurs et chercheurs de l’Institut, permanents ou visiteurs, de ressources matérielles leur permettant de réaliser des recherches. En 2018, 2,800 M€ en AE et en CP ont été versés à l’établissement en soutien à son activité et à son fonctionnement. Actions communes d’animation Les moyens d’intervention de l’administration centrale de la recherche, en 2018, ont été répartis entre le financement de programmes incitatifs nécessitant un soutien particulier (16,214 M€ en AE et CP) et les subventions de fonctionnement versées à diverses structures (13,011 M€ en AE et 12,995 M€ en CP) représentant des acteurs relais de la politique de recherche du MESRI.
 
@@ -8077,7 +7860,6 @@ Les subventions récurrentes ont notamment concerné :
 - la contribution du ministère de l’enseignement supérieur, de la recherche et de l’innovation à la mission du centenaire de la Première Guerre mondiale (0,201 M€) - le Laboratoire national d'essais (LNE) : 0,186 M€ ;
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - l’engagement de la FRANCE dans l’ERA-NET COFUND « Promoting Gender equality in H2020 and the ERA » dédié à la promotion de l'égalité professionnelle entre les femmes et les hommes au sein des institutions de recherche (0,150 M€).
 
@@ -8100,7 +7882,6 @@ Ces dépenses s’élèvent à 3,149 M€ en AE et 3,140 M€ en CP. Elles ont c
 Ces dépenses ont également couvert les besoins en matière de communication, liés notamment à la loi « Orientation et réussite des étudiants » (loi ORE) et directement corrélés au déploiement de la nouvelle plate-forme Parcoursup et à la modularité des parcours de licence à l’entrée dans l’enseignement supérieur. L’année 2018 a été marquée plus particulièrement par des campagnes nationales de communication de grande ampleur portant sur : la prévention des violences sexistes et sexuelles ; les parcours de réussite en licence à l’université ; les idées reçues et les fausses informations à l’occasion de la Fête de la science ; de l’événementiel exceptionnel autour de : l’espace européen de l’enseignement supérieur dans le cadre de la Conférence ministérielle internationale du processus de Bologne ; et la « deep-tech » dans le cadre des 20 ans du concours d’innovation i-Lab. Parallèlement à ces évènements les plus visibles, le ministère a poursuivi, comme les années précédentes, les diverses actions de promotion de l’enseignement supérieur et de la recherche, de la vie étudiante et des organismes, ainsi que les opérations événementielles : les « Rendez-vous de l'emploi », le Salon de l’étudiant, le Salon des entrepreneurs et le dispositif PEPITE au bénéfice des étudiants entrepreneurs, le Prix Irène Joliot-Curie, les Journées des arts et de la culture dans l’enseignement supérieur, les Journées nationales de l’innovation pédagogique dans l’enseignement supérieur et le prix PEPS, le forum Horizon 2020 et les « Étoiles de l’Europe », etc.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 229 -->
 
 #### Délégations régionales à la recherche et à la technologie (DRRT)
 
@@ -8119,7 +7900,6 @@ Transferts de technologie CPER Les crédits d’intervention concernant le trans
 Concours de création d’entreprises (iLab) Organisé dans toute la France, ce concours récompense et accompagne les meilleurs projets de création d'entreprises s'appuyant sur des technologies innovantes. Il permet de détecter, de faire émerger et de développer ces projets, qu'ils soient issus directement de la recherche publique ou le fruit d'initiatives privées, grâce à une aide financière et un accompagnement adapté. La dépense s’est élevée en 2018 à 13,068 M€ en AE et 11,834 M€ en CP dont 1,2 M€ par dégel de la réserve de précaution, l’anniversaire des 20 ans du dispositif ayant été notamment l’occasion de l’attribution d’un grand prix spécial. Un millésime de concours s’exécute sur plusieurs années et implique un besoin en CP sur la même durée.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Soutien aux incubateurs Initiés en 1999, date de lancement des projets « Incubation et capital amorçage des entreprises technologiques », les incubateurs sont actuellement au nombre de 21 en activité, répartis sur l'ensemble du territoire. Les incubateurs sont financés par une subvention destinée à soutenir les activités d’incubation. Les dépenses d’intervention consacrées à ce dispositif se sont élevées en 2018 à 4,523 M€ en AE et 4,338 M€ en CP. Ce dispositif s’exécute en général sur deux ans.
 
@@ -8146,7 +7926,6 @@ SOUS-ACTION N° 8, RENFORCEMENT DES LIENS ENTRE SCIENCE ET SOCIETE : 3,007 M€ 
 L’IHEST est un établissement public administratif régi par le décret n° 2007-634 du 27 avril 2007, créé pour refonder le rapport de confiance entre la société et la science. L’établissement est présenté au sein du volet « Opérateurs » des projets et rapports annuels de performances. L’IHEST a bénéficié d’une subvention de 1,478 M€ en AE=CP en 2018.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 231 -->
 
 #### Actions de diffusion de la culture scientifique et technique (CST)
 
@@ -8182,7 +7961,6 @@ L’action 02 du programme 172 porte les crédits de fonctionnement (titre 3) et
 Le montant des crédits votés en LFI 2018 était de 736,113 M€ en AE et 773,252 M€ en CP, dont 30,192 M€ (AE=CP) positionnés sur le titre 3 (catégorie 32) et 705,921 M€ en AE et 743,060 M€ en CP sur le titre 6 (catégorie 64).
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8231,7 +8009,6 @@ Ce redéploiement est sans impact budgétaire pour l’ANR et correspond aux éc
 Le montant des crédits votés en LFI 2018 sur l’action 11 du programme 172 était de 62,657 M€ en AE et en CP, intégralement positionnés sur du titre 3.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 233 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8275,7 +8052,6 @@ Le montant des crédits votés en LFI 2018 à destination des opérateurs était
 - BRGM : 15,280 M€, – CNRS : 44,226 M€, – CIRAD: 5,473 M€, – IFREMER: 4,516 M€, – INED: 2,036 M€, – INRA: 14,855 M€, – INRIA : 16,988 M€, – INSERM: 14,843 M€, – IRD: 30,153 M€, – IRSTEA : 0,649 M€.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits finalement versés aux opérateurs en 2017 au titre des dépenses de fonctionnement s’élèvent à 149,019 M€ en AE et en CP  :
 
@@ -8309,7 +8085,6 @@ Le montant des crédits votés en LFI 2018 à destination des opérateurs était
 - CNRS : 100,566 M€, – CEA : 59,526 M€, – IFREMER : 63,052 M€, – INRIA : 0,390 M€, – IPEV : 5,852 M€, –GIP RENATER : 8,235 M€.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 235 -->
 
 L’écart observé correspond :
 
@@ -8318,7 +8093,6 @@ L’écart observé correspond :
 Le détail des dépenses exécutées par opérateurs, par TGIR et par nature, est retracé dans le tableau ci-dessous :
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p236-t151 pages=236 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8372,7 +8146,6 @@ Le montant des crédits votés en LFI 2018 à destination des opérateurs était
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 237 -->
 
 Les écarts observés par rapport à la LFI correspondent :
 
@@ -8424,7 +8197,6 @@ Le montant des crédits votés en LFI 2018 sur l’action 15 du programme 172 é
 Le montant des crédits votés en LFI 2018 à destination des opérateurs était de 1 111,486 M€ en AE et CP. Les crédits finalement versés aux opérateurs en 2018 au titre des dépenses de fonctionnement s’élèvent à 1 108,537 M€ en AE et en CP.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p238-t114 pages=238 -->
 | SCSP au titre des dépenses de fonctionnement | LFI 2018 | Versé en 2018 |
@@ -8469,7 +8241,6 @@ Le montant des crédits votés en LFI 2018 à destination des fondations de rech
 Le montant des crédits votés en LFI 2018 sur l’action 16 du programme 172 était de 982,627 M€ en AE et en CP (dont 981,985 M€ en catégorie 32 et 0,642 M€ en catégorie 64).
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 239 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8517,7 +8288,6 @@ Les écarts constatés s’expliquent par l’application d’une réserve de pr
 Le montant des crédits votés en LFI 2018 sur l’action 17 du programme 172 était de 726,356 M€ en AE et 735,376 M€ en CP (dont 368,539 M€ positionnés sur le titre 3, catégorie 32, et, positionnés sur le titre 6, catégorie 64, 357,817 M€ en AE et 366,837 M€ en CP).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8566,7 +8336,6 @@ Les crédits finalement versés aux opérateurs en 2018 au titre des dépenses d
 - TGIR ESRF : 25,741 M€ en AE=CP ;
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 241 -->
 
 - TGIR ILL : 30,317 M€ en AE=CP ;
 
@@ -8602,7 +8371,6 @@ Le montant des crédits votés en LFI 2018 à destination des opérateurs était
 - BRGM : 23,637 M€, – CEA : 28,101 M€, – CIRAD : 88,091 M€, – CNRS : 245,699 M€, – IFREMER : 63,755 M€, – INRA : 467,935 M€, – IRD : 105,637 M€, – IRSTEA : 38,928 M€, – IPEV : 7,100 M€. Les écarts constatés s’expliquent par l’application d’une réserve de précaution et d’un redéploiement interne vers d’autres actions du programme.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p242-t151 pages=242 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8648,7 +8416,6 @@ Le montant des crédits votés à destination des opérateurs s’élevait à 40
 - CIRAD : 8,601 M€, – CNRS : 319,409 M€,
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires JUSTIFICATION AU PREMIER EURO Programme n° 172 243 -->
 
 - IFREMER : 5,590 M€, – INRA : 33,762 M€, – IRD : 18,172 M€, – IRSTEA : 9,437 M€, – INED : 8,884 M€. Les crédits finalement versés aux opérateurs en 2017, au titre des dépenses de fonctionnement, s’élèvent à 403,855 M€ en AE et en CP :
 
@@ -8665,7 +8432,6 @@ Le montant des crédits votés à destination des opérateurs s’élevait à 40
 Le montant des crédits votés en LFI 2018 à destination du CEPREMAP était de 1,254 M€ en AE et en CP. Les crédits versés au CEPREMAP en 2018 s’élèvent à 1,154 M€ en AE et en CP, compte tenu de la mise en réserve et de redéploiements internes.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -8682,7 +8448,6 @@ Le montant des crédits votés en LFI 2018 à destination du CEPREMAP était de 
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 245 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -8713,7 +8478,6 @@ Le montant des crédits votés en LFI 2018 à destination du CEPREMAP était de 
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2018 fait référence aux plafonds votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificative 2018.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p246-t138 pages=246 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -8740,7 +8504,6 @@ La méthode de calcul des emplois sous plafond a changé entre 2017 et 2018. Le 
 En effet, des emplois comptabilisés sous plafond en 2017 ont été comptabilisés hors plafond en 2018 pour tenir compte de la source de financement. Ce retraitement concerne le CEA pour 146 ETPT et l’INRA pour 334 ETPT.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 247 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -8776,7 +8539,6 @@ Le plan stratégique à horizon 2025, voté en 2017, listait cinq objectifs stra
 [^7]: 7 Energie et changement climatique, Environnement, Mobilité et transports, Urbanisme et habitat, Biotechnologies, Technologies de l’information et de la communication, Technologies et santé, Démographie, éducation, formation, emploi, Recherche, technologie, innovation, emploi, Technologies et développement dans les PMA Sociétés et technologies, Ethique.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Le développement des relations avec le monde économique a progressé : après le succès en 2017 d’une première convention dédiée à l’agroalimentaire, la deuxième édition, consacrée au bâtiment durable, intelligent et bas carbone, a été une réussite. L’audience de cette convention a confirmé la capacité de dialogue avec les industriels dans un esprit d’ouverture vis à vis des jeunes et de leurs professeurs.
 
@@ -8824,7 +8586,6 @@ Le montant de la SCSP versée à l’Académie des technologies pour l’exercic
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 249 -->
 
 <!-- tableau id=p249-t131 pages=249 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8879,7 +8640,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p250-t126 pages=250 -->
 - **Unité** : (en milliers d’euros)
@@ -8939,7 +8699,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 100
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 251 -->
 
 <!-- tableau id=p251-t149 pages=251 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -8985,7 +8744,6 @@ La composante 3 « Construction de l’Espace Européen de la Recherche et Attra
 La composante 4 « Impact Économique de la Recherche » représente 4,2 % des financements alloués aux 4 composantes (hors Carnot) avec 21,7 M€ d’autorisations d’engagement.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Les engagements sur le hors AAP s’élèvent en 2018 à 154,3 M€ d’AE contre 128 M€ en 2017. Le périmètre du hors AAP regroupe des opérations hors composantes (INCA, Recherche Technologique de Base et Préciput), mais aussi le financement des instituts Carnot  (62 M€) issus de la composante 4.
 
@@ -9032,7 +8790,6 @@ Programme 421 et 422  (Investissements d’avenir - PIA 3) En raison d’une err
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 253 -->
 
 <!-- tableau id=p253-t131 pages=253 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9083,7 +8840,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p254-t150 pages=254 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9144,7 +8900,6 @@ Le tableau des autorisations budgétaires du compte financier fait apparaître u
 - Concernant l’enveloppe Intervention, 709,8 M€ (715 M€ au BI) ont été décaissés dont 540,3 M€ sur l’AAP (564 M€) et 169,5 M€ sur le hors AAP (BI 2018 : 151 M€). Sur l’AAP, la baisse de24 M€ par rapport aux prévisions initiales, s’explique par des décaissements moindres sur le plan d’apurement (24 M€ contre 40 M€ prévus au BI), et sur les éditions 2011-2017. Sur le hors AAP, la hausse provient du le rattrapage du préciput 2017 reporté en 2018 en raison d’une annulation de 25,5 M€ de crédit d’intervention ;
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 255 -->
 
 - L’enveloppe d’investissement est en baisse de 0,5 M€ du fait de dépenses moins importantes sur le développement des systèmes d’information et l’agencement des locaux.
 
@@ -9188,7 +8943,6 @@ L’ANR affiche un solde budgétaire excédentaire de l’ordre de 9,1 M€ pour
 Les besoins en réalisé 2018, de l’ordre de 24,9 M€ correspondant principalement à des opérations pour compte de tiers provenant de la Commission européenne, projets pour lesquels l’ANR est coordinateur pour 21,5 M€. Elles ont été financées par le solde budgétaire excédentaire (9,1 M€), des financements européens (3,6 M€)  et un prélèvement de trésorerie de 11,4 M€.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p256-t149 pages=256 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9242,7 +8996,6 @@ Finalement, le BRGM affiche pour son exercice 2018 un bénéfice net comptable d
 Après avoir été débattu en interne, puis avec les tutelles le COP 2018-2022 et sa stratégie scientifique ont été adoptés en décembre 2018 par le conseil d’administration, l’année 2019 sera essentiellement consacrée à stabiliser la stratégie scientifique et à déployer les principaux chantiers de la feuille de route de l’établissement (découlant directement du COP).
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 257 -->
 
 Finaliser puis déployer la stratégie scientifique et lancer les 8 programmes scientifiques La stratégie scientifique sera finalisée concomitamment avec le déploiement de huit programmes scientifiques destinés à décliner l’ensemble et rendre plus lisible en interne et en externe les priorités d’action de l’établissement. Ces programmes couvrent l’ensemble de la chaîne de valeur depuis les actions de recherche jusqu’à l’expertise en matière d’appui aux politiques publiques et au développement d’innovation. Ils sont coordonnés de manière transversale avec une gouvernance impliquant l’ensemble des directions concernées. Les programmes s’intitulent comme suit :
 
@@ -9269,7 +9022,6 @@ L’année 2019 verra la finalisation des travaux de rénovation de la halle pil
 Le BRGM déploiera sa stratégie de recherche en partenariat avec les industriels dans le cadre du troisième label Carnot et notamment dans le cadre de la filière Extra&Co.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Un fonds de maturation a été mis en place en 2018, de même que le processus de valorisation a été redéfini en vue d’une certification ISO9001. Un comité d’orientation stratégique de l’innovation a été mis en place et conseille désormais la direction générale. L’objectif est de soutenir environ cinq projets au stade de la maturation.
 
@@ -9311,7 +9063,6 @@ La SCSP reçue en 2018 pour le financement du fonctionnement de l’activité «
 Le BRGM signe des conventions émargeant sur ce programme dont la production réalisée en 2018 s’élève à 875 k€ en 2018.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 259 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -9376,7 +9127,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p260-t175 pages=260 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9414,7 +9164,6 @@ Dans le domaine des nouvelles technologies de l’énergie, le CEA développe de
 - Dans le domaine des piles à combustible, le CEA a réalisé un système réversible d’électrolyse de l’eau et de pile à combustible à oxydes solides (rSOC), l’a implanté dans un système hybride innovant (Smart Energy Hub) développé par la société SYLFEN et a réalisé les tests de qualification.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 261 -->
 
 - Dans le domaine de la gestion de l’énergie, le CEA a mis au point un outil de simulation (SPIDER) et travaille sur l’intégration de cet outil au sein d’un système d’informations dédié à la gestion d’énergie (plateforme SIGE) qui permet de paramétrer, lancer et analyser les résultats des simulations.
 
@@ -9443,7 +9192,6 @@ Le CEA a présenté aux tutelles, en décembre 2018, le bilan de son soutien à 
 Les équipes grenobloises du CEA ont mis au point un procédé pour obtenir des galettes de silicium, enrichi en silicium 28, qui peuvent servir de support pour produire en série des milliers de dispositifs quantiques. Il s’agit d’une étape importante vers un procédé compatible avec les chaînes de production industrielles aux normes CMOS. Un financement européen (ERC Synergy Grant), obtenu par une équipe CEA-CNRS de Grenoble, va permettre de développer des dispositifs quantiques en technologie 300 mm à base de silicium isotopique, et de réunir une masse critique pluridisciplinaire pour la réalisation de briques de base nécessaires à un processeur quantique CMOS à base de qubits de spin. Le CEA travaille par ailleurs sur des imageurs innovants avec STMicroelectronics, afin de préparer les futures générations de produits (site de Crolles), et avec plusieurs partenaires sur différents systèmes MEMS (gyroscopes, microphones, magnétomètres, autofocus, capteurs gaz…). Les performances de micro afficheurs et afficheurs 3D ont été améliorées et des efforts importants ont été réalisés sur les composants de puissance. Le CEA mène des recherches sur les objets connectés (véhicules autonomes et connectés, réseaux électriques…), qui se sont concrétisées, en 2018, notamment par : une démonstration de ligne haute tension instrumentée avec RTE ; ou des solutions innovantes de localisation (développement d’algorithmes), en intérieur à base de récepteurs à bande ultra large et en extérieur à partir de positionnement par satellites, permettant d’atteindre des précisions de l’ordre de la dizaine de centimètres, en environnement industriel, à bas coût.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### Systèmes numériques
 
@@ -9456,7 +9204,6 @@ Le CEA a conçu et réalisé la maquette fonctionnelle d’un exosquelette d’a
 Le CEA poursuit le développement de méthodologies et de technologies innovantes dans les domaines de l’imagerie in vivo, de la génomique humaine, de la protéomique, de la métabolomique, de la recherche translationnelle ou du diagnostic in vitro qui s’appuient sur des plateformes à l’état de l’art. Le CEA intègre ces technologies dans des dispositifs médicaux et accompagne les industriels dans les phases de développement avancées. En partenariat avec la start-up Diabeloop SA et l’association CERITD, le CEA a développé un algorithme de biorégulation d’un pancréas artificiel pour la délivrance d’insuline (diabète de type 1) suivant les normes en vigueur relatives aux dispositifs médicaux. En novembre 2018, le pancréas artificiel de Diabeloop a obtenu le marquage « CE », étape essentielle pour la commercialisation en France de ce dispositif innovant. Un autre exemple de dispositif, mis au point par le CEA, est le capteur optique au poignet pour la mesure en continue du taux d’oxygène dans le sang (SpO2) et le suivi des apnées du sommeil. Pour mettre au point et caractériser ce capteur, de nombreux tests ont été réalisés avec des équipes médicales, comme les tests au repos et en désaturation avec un masque à gaz (basse SpO2), en apnée ou via un ballon, ainsi que les tests durant la nuit (apnées du sommeil). Ces tests ont permis de montrer des mesures cohérentes avec un système de référence. Le système a été transféré à deux industriels : Biosency pour le suivi des personnes souffrant d’insuffisance respiratoire et Airfan pour le suivi des troubles du sommeil. Dans le cadre de la plateforme Clinatec, le CEA développe un dispositif de cryothérapie, pour traiter les crises d’épilepsie, dont l’efficacité a été démontrée sur des modèles de rongeurs. La cryothérapie vise des patients qui subissent, malgré les traitements médicamenteux, des crises invalidantes ou des effets indésirables (30-40 % des cas).
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 263 -->
 
 Le Laboratoire national Henri Becquerel a coordonné une comparaison internationale sur l’harmonisation des étalons dosimétriques, afin d’améliorer la précision des doses délivrées aux patients (inférieure à 5 %), qui nécessite une traçabilité rigoureuse des mesures de doses à des références primaires de grande qualité. Cette étude a mis en évidence l’importance des incertitudes associées à la mesure. Elle renforce la visibilité internationale du LNHB et son expertise dans la réalisation de références dosimétriques. Dans le domaine de l’imagerie, la jouvence de l'IRM 7T de Siemens a été achevée. Un projet de cartographie de l'hippocampe chez l'adolescent avec une résolution inégalée a démarré, qui constitue une première en Europe, et qui permettra d’avoir accès aux sous-structures, aux connexions neuronales internes et à la composition cellulaire de cette région du cerveau. Le CEA a validé un protocole d'imagerie dynamique corps entier en TEP-IRM, utilisant un nouveau radiotraceur (11C-glyburide). L’étude a été autorisée par le comité de protection des personnes et l’ Agence nationale de sécurité des médicaments et des produits de santé (ANSM) : la première administration à l’Homme a eu lieu le 13 avril 2018. Les équipes du CEA Paris-Saclay travaillent sur les opérations d’installation et de mise en service de l’aimant ISEULT à NeuroSpin (Saclay) pour l’imagerie 11,7 T. Fin novembre, la mise en froid de l’aimant a démarré. La montée en champ jusqu’à 11,7 T se fera par paliers successifs, en 2019, avec la mise en service opérationnelle de l’aimant. L'infrastructure IDMIT dédiée aux maladies infectieuses a été mise en route au CEA Paris-Saclay, sur le site de Fontenay-aux-Roses avec tous les équipements opérationnels prévus dès l’ouverture.
 
@@ -9493,7 +9240,6 @@ fonction de transporteur mobile d'électrons dans la photosynthèse des plantes,
 nouveau produit (Sorbmatech) visant à extraire sélectivement le césium des effluents, une campagne d’essais sur des terres contaminées au Japon, des pistes d’amélioration pour le facteur de décontamination ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 -l’élaboration et la livraison de souches de microalgues optimisées pour une productivité améliorée en
 
@@ -9514,7 +9260,6 @@ Dans le domaine des sciences du climat et de l’environnement, l’année 2018 
 Le CEA est opérateur des TGIR GANIL/SPIRAL2 et d’ICOS, du réacteur ORPHEE et du très grand centre de calcul TGCC qui héberge le supercalculateur Joliot-Curie financé par GENCI. Le CEA participe à la gouvernance de certaines TGIR et contribue avec les partenaires internationaux au maintien au meilleur niveau des infrastructures et à l’excellence des services fournis aux communautés scientifiques. Les principales réalisations du CEA ont concerné en 2018 les éléments suivants.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 265 -->
 
 Le GANIL a répondu, en avril, aux dernières demandes complémentaires de l’ASN relatives à la mise en service complète de SPIRAL2. Ces demandes concernent la radioprotection, la tenue au séisme de certains équipements, le plan de démantèlement, l’analyse des risques, le plan d’urgence interne. Le CEA contribue également aux équipements des aires d’expériences NFS et S3 de SPIRAL2 avec :
 
@@ -9562,7 +9307,6 @@ importantes, en 2018, avec la réalisation des premiers prototypes de la premiè
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Le tableau supra n’intègre qu’une partie des financements dédiés au CEA, en majorité au titre de son activité civile. Les financements de l’État en 2018 sont principalement les suivants :
 
@@ -9603,7 +9347,6 @@ En sus de ces financements, un transfert de 100 M€ depuis le CAS PFE a été o
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 267 -->
 
 <!-- tableau id=p267-t138 pages=267 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -9638,7 +9381,6 @@ D’autre part, le solde de gestion du budget général du CEA hors fonds dédi�
 Le solde budgétaire 2018 du CEA civil, hors fonds dédiés, s'explique par des décalages calendaires de programmes, concernant principalement certains projets de recherche fondamentale et les projets patrimoniaux et PCMNIT (Protection et contrôle des matières nucléaires, de leurs installations et de leur transport).
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -9701,7 +9443,6 @@ Hors subventions pour charges de service public, les recettes civiles du CEA civ
 - des produits financiers et divers, pour 17,4 M€ (2,0 %).
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 269 -->
 
 Les dépenses du CEA civil et des fonds dédiés gérés par la DEN s’élèvent en 2018 à 3 232,8 M€ (dont 541 M€ liés à l’apurement de la dette du CEA vis-à-vis d’ORANO Cycle) et peuvent se répartir par destination entre :
 
@@ -9751,7 +9492,6 @@ L’année 2018 s’inscrit dans la continuité des actions programmées dans le
 L’année 2018 a par ailleurs été consacrée à la traduction opérationnelle de la Vision stratégique du Cirad, renouvelée en 2017.Cette construction collective a abouti à l’adoption d’un document d’objectifs de stratégie scientifique et partenariale par le Conseil d’Administration en fin d’année. Ce document fixe à l’échelle de l’établissement les priorités de positionnement scientifique et géo-partenarial et les grandes orientations dans le domaine de la formation, de l’impact et des relations Science et Société.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Le Cirad a poursuivi tout au long de l’année sa démarche de structuration, de diffusion et de valorisation de ses résultats au travers de deux chantiers transversaux :
 
@@ -9783,7 +9523,6 @@ L’exercice 2018 représente la troisième année d’exécution des deux docum
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 271 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -9838,7 +9577,6 @@ Les produits, en diminution par rapport au BI (-3,3 M€, soit -1,7 %), représe
 Le montant total de la dotation de l’État reçue s’élève à 129,7 M€ relevant du programme 172. La dotation a été portée pour 128,3 M€ au compte de résultat et pour 1,5 M€ au tableau de financement.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 La quote-part de subvention virée en compte de résultat est supérieure de 0,1 M€ par rapport à la prévision mais neutre en terme de résultat car compensée par un montant équivalent en dotation aux amortissements.
 
@@ -9877,7 +9615,6 @@ La réalisation des charges de fonctionnement, pour 63,4 M€, est inférieure d
 Les charges financières comprennent essentiellement les pertes de change pour 0,3 M€.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 273 -->
 
 ### Tableau de financement
 
@@ -9924,7 +9661,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p274-t149 pages=274 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -9960,7 +9696,6 @@ Faits marquants dans la recherche 2018 a été marqué par plusieurs avancées e
 - Retour de l’expédition Tara Pacific : Après deux ans et demi de navigation dans l'océan Pacifique, où se concentrent plus de 40 % des récifs coralliens de la planète, la goélette Tara retrouve Lorient, son port d'attache breton, le 27 octobre. Clap de fin pour l'expédition Tara Pacific, initiée par la Fondation Tara Expéditions, qui a permis d'explorer, avec une approche nouvelle et sur une échelle géographique sans précédent, l'impact des pressions anthropiques sur les récifs coralliens du Pacifique.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 275 -->
 
 - Inauguration du premier grand télescope de CTA : Le projet CTA ou Cherenkov Telescope Array est une très grande infrastructure de recherche dans la construction de laquelle sont engagées des équipes de recherche françaises. Il constituera le premier observatoire pour l’astronomie gamma de très haute énergie. Après 10 ans de travail, la collaboration CTA-LST a livré le premier télescope prototype LST-1, dont le miroir parabolique fait 23 m de diamètre et la distance focale 28 m.
 
@@ -9989,7 +9724,6 @@ Union Européenne : En 2018, les chercheurs du CNRS ont continué à s’investi
 Attractivité : La quasi-totalité des lauréats à l’appel Make Our Planet Great Again (MOPGA) sera accueillie dans des unités mixtes de recherche (UMR) du CNRS. Sur les 32 lauréats au premier appel MOPGA pour les séjours de chercheurs de 3 à 5 ans lancé mi-2017, 30 vont développer leur activité de recherche dans des UMR du CNRS. Le CNRS joue un rôle majeur dans la mise en œuvre de cet appel : définition des champs scientifiques de l’appel, évaluation et présélection des candidats avant dépôt de leurs projets à l’Agence nationale de la recherche (ANR), accompagnement des lauréats pour leur expatriation en France et animation scientifique de la communauté de recherche en partenariat avec l’Allemagne.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Actions à l’international : -Le CNRS et l’Imperial College de Londres (ICL) ont créé un laboratoire international de recherche en mathématiques, le Laboratoire Abraham de Moivre.
 
@@ -10022,7 +9756,6 @@ Outre la SCSP, le volet « recettes » comptabilise 837,953 M€ de ressources p
 - Les dépenses de personnels (AE=CP) : 2 456,963 M€ de masse salariale (72,6 % des dépenses) pour 32 377 ETPT (dont 2 192,807 M€ de masse salariale limitative pour 24 775 ETPT rémunérés « sous plafond » et 264,155 M€ de masse salariale indicative pour 7 602 ETPT rémunérés « hors plafond ») - Dotation globale de fonctionnement et d’investissement non programmé : 901,628 M€ en AE et 872,056 M€ en CP (25,8 % des dépenses budgétaires) - Opérations d’investissement programmé : 30,548 M€ en AE et 57,293 M€ en CP (1,7 % des dépenses budgétaires)
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 277 -->
 
 - par destination de dépenses :
 
@@ -10045,7 +9778,6 @@ Outre la SCSP, le volet « recettes » comptabilise 837,953 M€ de ressources p
 - Balard - Construction du pôle Chimie - Recherche - Montpellier (14,395 M€ réalisés) - 23 400 m² : le projet consiste à créer un pôle d’excellence régionale de formation et de recherche et devenir l’un des dix centres mondiaux en chimie. Cette construction regroupe, pour le volet recherche piloté par le CNRS, l’ICGM (Institut Charles GERHARDT de Montpellier dit aussi Institut de chimie moléculaire et des matériaux) et l’IBMM (Institut de Biomolécules Max MOUSSERON). La préparation du terrain a été engagée avec des travaux de terrassement pendant tout le premier semestre 2016. Les études de conception se sont achevées en 2016 permettant de lancer la consultation des marchés de travaux. Ces marchés ont pu être notifiés à l’été 2017 pour un lancement du chantier en octobre avec les travaux complémentaires de terrassement et de gros œuvre. L’année 2018 a été marquée par la construction de l’enveloppe des bâtiments permettant leur mise hors d’eau / hors d’air. Se poursuivront en 2019 les travaux intérieurs et la mise en place des installations techniques pour une livraison prévue mi 2020.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 - Quaéro – Orsay (1,116 M€ réalisés) – 2 100 m² : cette opération a pour but de créer un centre d’envergure européenne dans le domaine des sciences et technologies de la langue, s’appuyant sur les compétences développées au LIMSI depuis 30 ans au sein du département « Communication Homme-Machine » et plus particulièrement dans les groupes « Traitement du Langage Parlé » et « Informations, Langues Ecrites et Signées ». Le chantier démarré fin 2015 s’est déroulé pendant toute l’année 2016 et poursuivi en 2017. La livraison du bâtiment est intervenue en novembre 2017 et la liquidation des décomptes généraux et factures s’est prolongée en 2018.
 
@@ -10064,7 +9796,6 @@ Outre la SCSP, le volet « recettes » comptabilise 837,953 M€ de ressources p
 - Jouvence des installations d’IDRIS – Orsay (0,973 M€ consommés) : ces travaux ont pour objet l’adaptation des infrastructures de l’Institut du Développement et des Ressources en Informatique Scientifique pour l’accueil du nouveau supercalculateur en remplacement de Ada et Turing. Il s’agit de la réfection de l’étanchéité des terrasses du centre de calcul, du remplacement des groupes électrogènes et des travaux d’installation d’échangeurs dry adiabatique. Les chantiers d’étanchéité et de secours électrique ont été engagés fin 2017 avec des travaux qui se sont achevés respectivement en septembre et octobre 2018. Quant aux travaux de climatisation, la réception de cette installation est prévue premier semestre 2019.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 279 -->
 
 <!-- tableau id=p279-t158 pages=279 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10119,7 +9850,6 @@ Le montant de subvention pour charges de service public versé par le programme 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p280-t138 pages=280 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10185,7 +9915,6 @@ Le montant de subvention pour charges de service public versé par le programme 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 281 -->
 
 <!-- tableau id=p281-t177 pages=281 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10238,7 +9967,6 @@ Le montant de subvention pour charges de service public versé par le programme 
 La consommation 2018 du plafond d'ETPT (en moyenne annuelle) est arrêtée à 24 775 ETPT contre 25 291 ETPT votés au budget initial soit un écart de - 516 ETPT. Sur l'exécution 2018 tous financements confondus (y compris les personnels hors plafond), les effectifs du CNRS s'élèvent au total à 32 377 ETPT en moyenne annuelle soit une augmentation de 0,18 % par rapport à l'exécution 2017. Cette évolution s'explique par une diminution de 0,11 % des personnels permanents et non permanents sous plafond et une augmentation de 1,11 % des personnels hors plafond.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### Génopole
 
@@ -10271,7 +9999,6 @@ La consommation 2018 du plafond d'ETPT (en moyenne annuelle) est arrêtée à 24
 - Renforcement des liens avec le département des sciences de la vie de la COMUE ParisSaclay par l’inscription des plateformes mutualisées Genopole dans la base de données PlugInLabs qui regroupe l’ensemble des plateformes technologiques du département des sciences de la vie et ouverture à ce département de la Journée des plateformes. Cette ouverture a donné lieu à la première journée « Meet My platform » organisée début 2019 et qui a regroupé plus de 270 participants académiques et industriels venant de toute l’Île-de-France.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 283 -->
 
 ### Entreprises
 
@@ -10306,7 +10033,6 @@ La consommation 2018 du plafond d'ETPT (en moyenne annuelle) est arrêtée à 24
 - Associations internationales : Genopole est membre de France Clusters (une association des clusters français), et de CEBR (Council of European Bioregions, un regroupement d’une trentaine de bioclusters européens).
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### Communication
 
@@ -10357,7 +10083,6 @@ Ces produits se répartissent comme suit :
 La participation financière des membres du GIP (dont l’État) est conforme au Budget Initial. Les ressources du Cerfe ont été inférieures de 0,062 M€ aux ressources attendues, en raison d’un ralentissement de l’activité sur le premier semestre 2018. Cependant, son résultat sur l’exercice (+0,061 M€) est supérieur de 0,040 M€ au résultat prévisionnel.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 285 -->
 
 Le poste « reprise de provision » intègre une reprise de provision pour garantie d’occupation d’un montant de 0,375 M€. Les dépenses totales de fonctionnement s’élèvent à 14,064 M€, et sont inférieures au budget prévisionnel, qui s’élevait à 14,383 M€.
 
@@ -10409,7 +10134,6 @@ Elles se répartissent comme suit :
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p286-t131 pages=286 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -10468,7 +10192,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 287 -->
 
 <!-- tableau id=p287-t175 pages=287 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10526,7 +10249,6 @@ L’un des événements les plus significatifs en terme organisationnel, structu
 - la mise en place d’une structure dédiée au sein de l’Ifremer et d’une gouvernance dédiée.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Depuis le 1er janvier 2018, l’Ifremer reçoit de la part du MESR une subvention unique pour la gestion de l’ensemble de la flotte unifiée.
 
@@ -10567,7 +10289,6 @@ Avancement nominal des projets inscrits au titre des différents Contrats de Pla
 - Projet MARCO multi-laboratoires, multi-organismes associant la mise en place d’instruments et d’outils (enquêtes, indicateurs) pour une approche globale de l’étude du milieu marin, de la ressource et de la qualité des produits aquatiques (cofinancement au titre CPER Haut de France)
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 289 -->
 
 Réalisation des projets MERLIN, poursuivant l’objectif d’ouvrir de nouveaux espaces de recherche pour l’institut en complément de l’ensemble de ses travaux actuels.
 
@@ -10618,7 +10339,6 @@ Continuum des activités menées au titre de l’Appui aux Politiques Publiques 
 Les principaux écarts constatés entre la LFI et la réalisation 2018 s’expliquent par la notion de dotation brute (LFI) et nette (affectée et exécutée).
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -10665,7 +10385,6 @@ L’exécution 2018 se traduit par un abondement du fonds de roulement de l’in
 - du décalage entre la perception des recettes et la réalisation des dépenses particulièrement sur les grands projets mobilisant les plus grandes ressources (exemple de la DCF avec des dépenses exécutées sur les exercices antérieurs et recettes constatées sur l’exercice 2018).
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 291 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10732,7 +10451,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 L’exécution 2018 se traduit par un abondement du fond de roulement de l’institut à hauteur de 11,4 M€ (prévision de 0,7 M€) en lien direct avec un résultat positif de 17,7 M€ (prévision de 13,7 M€).Le niveau total de FDR est porté à 47,2 M€
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Ce résultat doit être apprécié avec prudence et est le fruit :
 
@@ -10776,7 +10494,6 @@ Ce résultat doit être apprécié avec prudence et est le fruit :
 Le solde budgétaire ainsi que le jeu, favorable à la fin de l’exercice, des opérations pour nom et compte de tiers (+4,6 M€) conduisent à un abondement de la trésorerie de 21,5 M€.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 293 -->
 
 <!-- tableau id=p293-t149 pages=293 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -10817,7 +10534,6 @@ En 2018 s’est ouvert le cycle national de formation 2018-2019 sur « L’incon
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -10875,7 +10591,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 295 -->
 
 <!-- tableau id=p295-t150 pages=295 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10933,7 +10648,6 @@ Solde budgétaire (déficit)       (D2 = B - C)
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p296-t126 pages=296 -->
 - **Unité** : (en milliers d’euros)
@@ -10979,7 +10693,6 @@ Sur le plan scientifique tout d’abord, 2018 est marqué notamment par :
 - la collecte pour l’enquête Virage Dom (l’extension aux territoires domiens - la Réunion, la Martinique et la Guadeloupe - de l’enquête Violences et Rapports de Genre réalisée en métropole en 2015, environ 9 000 personnes enquêtées) ;
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 297 -->
 
 - la soutenance de 7 thèses ;
 
@@ -11025,7 +10738,6 @@ La subvention pour charge de service public progresse de 1 % entre 2017 et 2018 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p298-t131 pages=298 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -11073,7 +10785,6 @@ REMARQUES: Au compte de résultat ;   Au BI 2019, en charges, résultat : béné
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 299 -->
 
 <!-- tableau id=p299-t114 pages=299 -->
 | Recettes (en milliers d’euros) | Budget initial 2018 | Compte financier (1) 2018 |
@@ -11125,7 +10836,6 @@ Par rapport au BI, le taux de réalisation des AE et des CP est respectivement d
 Pour le BI 2018 et le compte financier 2018, l’exécution budgétaire est meilleure que la prévision en BI tant sur le résultat budgétaire que sur le prélèvement de trésorerie. Cela s’explique par la moindre exécution des dépenses de fonctionnement (95 %) alors que les recettes ont été exécutées à 100 %.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p300-t149 pages=300 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11155,7 +10865,6 @@ Les autres emplois (ETPT) en fonction dans l’opérateur concernent essentielle
 L’INRA est un établissement public à caractère scientifique et technologique placé sous la tutelle des ministères chargés de la recherche et de l’agriculture. Ses missions ont été définies par le décret n° 84-1120 du 14 décembre 1984 à partir d’un périmètre « agriculture, alimentation, environnement ». L’INRA produit des connaissances scientifiques dans des disciplines qui s’articulent autour des sciences de la vie, des sciences de l’aliment, des sciences économiques et sociales, des mathématiques et des sciences de l’environnement. Premier opérateur européen de recherche agronomique, l’INRA se caractérise par un solide ancrage territorial, favorisant les transferts vers le monde économique et le développement territorial. Avec 74 % de ses effectifs implantés en province sur plus de 100 sites, rattachés à 17 centres de recherche, l'Institut est présent dans la quasi-totalité des régions françaises, y compris en Outre-mer. Organisées en 8 méta-programmes, 13 départements scientifiques, 184 unités de recherche et 45 unités expérimentales, les équipes de l’INRA sont impliquées dans des projets de recherche sur des enjeux européens ou internationaux tels que les maladies émergentes dans les pays méditerranéens, la sécurité alimentaire ou l’adaptation de l’agriculture aux changements climatiques. L’Institut se mobilise fortement dans le champ de l’appui aux politiques publiques, sur des sujets majeurs comme les alternatives aux pesticides, le bien-être animal et plus globalement sur l’évolution vers des systèmes agricoles et alimentaires durables et adaptés aux attentes de la société.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 301 -->
 
 Par l’intermédiaire de ses deux filiales, INRA Transfert et Agri-Obtentions, l’INRA gère un portefeuille de 354 brevets, 443 variétés végétales, 460 licences de brevets, savoirs faire, logiciels et bases de données et 937 licences sur variétés. L’INRA porte 4 Instituts Carnot et a signé, en 2017, 373 nouveaux contrats de partenariats avec des acteurs socio-économiques.
 
@@ -11174,7 +10883,6 @@ En outre, l’année 2018 a été marquée par la poursuite de quatre autres pri
 - l’accompagnement de ces évolutions par une politique soutenue de communication, de formation et de gestion des ressources humaines.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p302-t170 pages=302 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -11217,7 +10925,6 @@ Sur la programme 142 le montant de la SCSP 2018 s’est élevé à 1,465 M€.
 Sur le programme 206, une première tranche de 0,2 M€ pour le développement des plates-formes d’épidémie-surveillance, nouvelle mission pérenne de l’établissement.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 303 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -11270,7 +10977,6 @@ Le bénéfice comptable s’explique par des facteurs conjoncturels :
 La CAF dégagée pour 54,2 M€, couplée aux ressources patrimoniales de l’établissement parvient en 2018 à couvrir les emplois et mets en évidence un abondement sur le fonds de roulement de 12,7 M€ après un appauvrissement en 2017.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p304-t138 pages=304 -->
 - **Titre** : COMPTE FINANCIER 2018 DE L’EPST
@@ -11312,7 +11018,6 @@ La CAF dégagée pour 54,2 M€, couplée aux ressources patrimoniales de l’é
 Au BI 2019, Les augmentations d’AE et de CP se font essentiellement sur les agrégats 1 (+10 M€) et 3 (+5,4 M€) : - Sur l’agrégat 1, la hausse est grandement préemptée par l’enveloppe de dépenses de personnel limitative (+7,9 M€), et relève des mesures PPCR et RIFSEEP. Le reste de la hausse des crédits de l’agrégat procède du glissement vieillesse technicité (GVT). - Sur l’agrégat 2, la hausse est modeste (+55,6K€), - Sur l’agrégat 3, 5,4 M€ supplémentaires au regard du BI 2018 sont ouverts afin de préparer la fusion avec l’IRSTEA. Les recettes sont en croissance de 17,3 M€ par rapport au BI de l'exercice antérieur : 12,9 M€ pour la SCSP du programme 172 et + 5 M€ des recettes tirées des contrats de recherche ; les recettes recensées sous les intitulés « produits valorisés de la recherche » et « autres subventions et produits » étant en léger recul.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 305 -->
 
 <!-- tableau id=p305-t151 pages=305 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11371,7 +11076,6 @@ L’abondement de la trésorerie ne se fait qu’à hauteur de 4,9 M€ seulemen
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Remarque méthodologique :: La méthode de décompte 2018 a changé par rapport à 2017 ; les deux années ne peuvent donc pas être comparées directement. Conformément à leur source de financement, 334 emplois (principalement doctorant, post doctorants) ont été comptés hors plafond en 2018, alors qu’ils étaient comptabilisés sous plafond en 2017.
 
@@ -11408,7 +11112,6 @@ Plusieurs chantiers organisationnels relatifs à l’optimisation et à la mutua
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 307 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -11449,7 +11152,6 @@ Plusieurs chantiers organisationnels relatifs à l’optimisation et à la mutua
 Au compte financier 2018, le résultat est bénéficiaire de 1,4 M€ pour une perte prévue au budget initial 2018 de 3,5 M€. Cette différence s'explique notamment grâce à un niveau de produits en augmentation par rapport au BI 2018, particulièrement avec des produits directs de l'activité en progression et un niveau de SCSP plus important. Les produits directs de l'activité ainsi que les reprises sur amortissements sont les variables essentielles qui ont permis ce résultat positif.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p308-t138 pages=308 -->
 - **Titre** : COMPTE FINANCIER 2018 DE L’EPST
@@ -11507,7 +11209,6 @@ Le volet « dépenses » se décompose, en mandatement et par nature, comme suit
 - 9,144 M€ de charges relatives aux opérations d’investissement programmé.
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 309 -->
 
 Sur l’ensemble des dépenses, 160,086 M€ ont été consacrés aux activités scientifiques des centres de recherche (agrégat 1), soit 70,3 % des dépenses (contre 68,3 % en 2017).
 
@@ -11551,7 +11252,6 @@ Le solde d’exécution budgétaire est positif : +11,426 M€. Ce solde positif
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p310-t149 pages=310 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11597,7 +11297,6 @@ Autres emplois (ETPT) en fonction dans l’opérateur : les emplois mis à dispo
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 311 -->
 
 Le montant de subvention pour charges de service public versé par le programme 172 en 2018 s’est élevé à 632 015 K€.
 
@@ -11646,7 +11345,6 @@ Pour les produits, la hausse provenant du montant de la SCSP et celui des autres
 Le volume des contrats de recherche est en augmentation en nombre avec 6 954 contrats en stock au 31/12/18 et en montant avec 1 384 M€ de stock de contrat. L’Inserm confirme la forte attractivité et l’excellence des recherches menées dans ses structures de recherche qui ont de très bons résultats aux appels à projets que ce soit au niveau européen, auprès de l’ANR ou  dans le cadre de partenariats avec les industriels ou les associations et fondations.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p312-t138 pages=312 -->
 - **Titre** : COMPTE FINANCIER 2018 DE L’EPST
@@ -11700,7 +11398,6 @@ Par destination, les dépenses limitatives de personnel se répartissent comme s
 - une stabilité des dépenses des personnels contractuels intégrant un léger retrait des postes d’accueils de l’ANRS et une progression des CDD sur projets du Plan Cancer travaillant dans les UMR Inserm.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 313 -->
 
 Par destination, les dépenses non limitatives de personnel se répartissent comme suit : 76 121 k€ (agrégat 1), 18 104 k€ (agrégat 2) et 82 k€ (agrégat 3). Les principales tendances observées sont les suivantes :
 
@@ -11733,7 +11430,6 @@ Les ressources propres représentent 295 517 k€ soit 31,8 % de l'ensemble des 
 Concernant la baisse des recettes budgétaires en ressources propres par rapport à l'exécution budgétaire de 2017 (-10,4 %), elle se réalise par : - une baisse sensible des recettes fléchées (269 225 k€ en 2018 contre 290 644 k€ en 2017) liée à un retard conjoncturel dans l'émission des titres de recettes. Ce retard sera résorbé sur l'année 2019 ;
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 -une forte baisse des recettes globalisées dont :
 
@@ -11792,7 +11488,6 @@ Concernant la baisse des recettes budgétaires en ressources propres par rapport
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 315 -->
 
 ### IPEV - Institut polaire français Paul-Emile Victor
 
@@ -11826,7 +11521,6 @@ Sur le plan des ressources fléchées, l’année 2018 a vu la sélection par la
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -11893,7 +11587,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 317 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -11936,7 +11629,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 125 399
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p318-t151 pages=318 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11995,7 +11687,6 @@ La loi de finances 2018 autorisait 15 ETPT. L’exécution est de 13 ETPT et s�
 La différence entre la prévision au budget initial (94 ETPT) et la réalisation (90 ETPT) s’explique notamment par le report d’emplois de personnels sur des contrats fléchés.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 319 -->
 
 Les autres emplois en fonction à l’IPEV correspondent majoritairement à des agents CNRS mis à disposition auprès de l’IPEV.
 
@@ -12022,7 +11713,6 @@ Sud-Nord et Sud-Sud et surtout la création de groupements de recherche internat
 - Efforts renforcés en faveur du fonds d’amorçage, que les UMR peuvent utiliser désormais comme levier d’actions pour obtenir des financements internationaux ou nationaux plus importants - Mise en place d’un fonds d’intervention en cas de crise qui a permis de réagir scientifiquement à chaud lors d’événements extrêmes ou épidémiques - Réorientation du CVT-Sud vers une plateforme d’accélération de l’impact socioéconomique de la recherche française au Sud, associant le CIRAD, l’Institut Pasteur, l’IRD et les universités d’Outre-Mer - Redéfinition de la politique de valorisation et préparation de la nouvelle politique de propriété intellectuelle - Clarification des arbitrages effectués par les départements scientifiques concernant les affectations hors métropole
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 4./ Faire évoluer le réseau de l’IRD, et plus généralement de l’ESR, dans les PED et en Outre-Mer :
 
@@ -12077,7 +11767,6 @@ Autres chiffres clés :
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 321 -->
 
 La subvention pour charges de service public (SCSP) est de 202,596 M€ en 2018, contre 205,810 M€ en 2017, soit une baisse de -3,214 M€. La baisse de la SCSP procède d’une mesure de transfert de la gestion de la flotte océanographique à l’IFREMER (- 5,380 M€) atténuée de compléments budgétaires, d’une part, pour compenser la série de mesures salariales contribuant à la revalorisation des rémunérations des fonctionnaires (PPCR, point d’indice, RIFSEEP, CSG), d’autre part, d’un bonus versé pour soutenir le budget de fonctionnement des laboratoires.
 
@@ -12118,7 +11807,6 @@ La subvention pour charges de service public (SCSP) est de 202,596 M€ en 2018,
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 - Pour les charges de personnel, le budget initial 2018 intègre les impôts et taxes afférents (taxe sur les salaires, par exemple), contrairement au compte financier 2018 qui les exclut de cette catégorie pour les prendre en compte en « Fonctionnement autre que charges de personnel ».
 
@@ -12170,7 +11858,6 @@ Le volume des budgets non consommés s’est élevé à 8 % en AE et 6 % en CP a
 Les encaissements réalisés ont également été moins importants que prévus. La sous-réalisation est imputable notamment au périmètre des contrats de recherche (- 4,2 M€ sur les 28,259 M€ prévus) et des décalages de paiement par rapport aux échéanciers retenus en construction.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 323 -->
 
 <!-- tableau id=p323-t151 pages=323 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -12223,7 +11910,6 @@ Les encaissements réalisés ont également été moins importants que prévus. 
 Sur l’effectif sous plafond, le budget initial 2018 prévoyait 1 846,5 ETPT et la réalisation a constaté 1 809,3 ETPT, soit un taux d’exécution de 98 %. Cette sous-exécution s’explique essentiellement par des départs non anticipés pour les agents titulaires et un nombre important de décalages de prises de poste sur les personnels contractuels de droit public par rapport au schéma prévu, en particulier ceux alignés sur les projets portés par les schémas directeurs informatique et immobilier et les PSIP (programmes structurants interdisciplinaires et partenariaux). Ces derniers devraient trouver leur plein régime en 2019.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 ### IRSTEA - Institut national de recherche en sciences et technologies pour l'environnement et l'agriculture
 
@@ -12256,7 +11942,6 @@ S’agissant de la gestion financière d’IRSTEA, l’année 2018 se caractéri
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 325 -->
 
 Les subventions pour charges de service public réalisées en 2018 augmentent de +2,7 % par rapport à LFI. L’augmentation s’explique principalement par l’attribution :
 
@@ -12303,7 +11988,6 @@ Au-delà des versements exceptionnels, la progression sur le P 172 correspond au
 (1) soumis à l'approbation du conseil d'administration
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 Globalement les subventions pour charges de service public réalisées en 2018 augmentent par rapport au budget initial. Indépendamment des mesures salariales financées au titre du RIFSEPP et du PPCR, l’augmentation des SCSP correspond aux mesures exceptionnelles accordées à l’établissement suite au sinistre intervenue sur le site de Montpellier en mars 2018. Les ressources propres sont en augmentation par rapport à la prévision initiale 2018. Cette évolution se caractérise par un inversement de tendance, après 4 années de baisse consécutive. Elle concerne principalement les contrats et soutiens finalisés à l’activité de recherche.
 
@@ -12337,7 +12021,6 @@ Le compte de résultat de l’établissement met en évidence un bénéfice de 1
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2018 Recherches scientifiques et technologiques pluridisciplinaires OPÉRATEURS Programme n° 172 327 -->
 
 <!-- tableau id=p327-t114 pages=327 -->
 | Recettes (en milliers d’euros) | Budget initial 2018 | Compte financier (1) 2018 |
@@ -12389,7 +12072,6 @@ Tous les postes de recettes et de dépenses augmentent en volume sur l’exercic
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Recherches scientifiques et technologiques pluridisciplinaires Programme n° 172 OPÉRATEURS PLR 2018 -->
 
 La trésorerie est abondée de 3,5 M€, dont 1,3 M€ en 2018 du fait du solde positif des opérations pour compte de tiers, soit principalement des opérations de TVA.
 
@@ -12431,7 +12113,6 @@ Pour ce qui concerne les emplois sous plafond, les écarts s’expliquent par le
 Quant aux emplois hors plafonds, le nombre d’ETPT inscrits dépend des projets de recherche contractualisées par les unités de recherche. C’est la raison pour laquelle au budget rectificatif n°3, le nombre d’ETPT a été revu à la hausse. L’écart entre la prévision au BR3 et la réalisation est de -6,3 ETPT.
 
 <!-- p. 329 -->
-<!-- entete-page: PROGRAMME 193 -->
 
 # Recherche spatiale
 
@@ -12448,7 +12129,6 @@ Quant aux emplois hors plafonds, le nombre d’ETPT inscrits dépend des projets
 <!-- /sommaire -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -12465,7 +12145,6 @@ En complément des activités du CNES et de l’ESA, le programme 193 alimente �
 Très actif sur le plan international, le CNES a pour objectifs de faciliter la réalisation d’un plus grand nombre de missions dans le cadre d’un budget contraint grâce à des partenariats, de soutenir l'industrie française à l’export, d’accompagner la politique étrangère française et de contribuer au rayonnement de la France. Il continue ainsi à développer sa coopération avec les grandes puissances spatiales (États-Unis, Chine, Russie, Japon et Inde). Il est également présent auprès d’un nombre croissant de pays émergents (Pérou, Singapour, Vietnam, Mexique, Emirats Arabes Unis, Thaïlande, Indonésie, Maroc, Sénégal etc.), notamment dans le cadre de l’action de diplomatie économique promue par le gouvernement et de la lutte contre le changement climatique. Ainsi, près de 40 actes, accords, déclarations et lettres d’intention ont été signés en 2018, dont certains concernant l’initiative de développement d’un « Space Climate Observatory » devant renforcer une coordination inter-agences au service d’une mise en œuvre du volet spatial des Conférences des parties (COP).
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Recherche spatiale Programme n° 193 331 -->
 
 Dans le domaine scientifique, l’année 2018 a été riche en termes d’aboutissements d’années d’efforts par le biais du lancement et de l’exploitation de missions ainsi que de publications de résultats impliquant des instruments et segments sols à participation française. Parmi les grandes réalisations en 2018 qui continuent de mettre en avant des expertises reconnues de la communauté scientifique française, on peut noter en particulier cette année en science de l’Univers et en exploration :
 
@@ -12484,7 +12163,6 @@ Dans la thématique Terre-environnement-climat, le satellite de l’ESA Aeolus, 
 En avril 2018, avec le lancement de Sentinel-3B (satellite dédié à l’observation des océans), dans lequel la France est maître d’œuvre, une première tranche du programme Copernicus est maintenant pleinement opérationnelle, tant pour la composante spatiale que pour les services. Au-delà du succès du service précurseur PEPS (p lateforme d’exploitation des produits Sentinel), qui permet l’accès à des données « Sentinel » et peut délivrer à présent certains traitements à la demande, PEPS compte maintenant plus de 4 000 comptes utilisateurs différents et un volume de données distribué qui a doublé depuis 2017. Il faut également souligner la progression de la définition de l’infrastructure de recherche « Pôle de données et de services du système Terre », qui devrait fédérer à terme les pôles de données ODATIS (océan), FORM@TER (terre intérieure), AERIS (atmosphère) et THEIA (surface continentales). Enfin, concernant la communauté scientifique française, le CNES a enclenché le déroulement des phases préparatoires du Séminaire de prospective scientifique 2019 avec l’appel à contribution publié en juillet 2018.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 En soutien aux filières industrielles, l’un des principaux objectifs est de maintenir au meilleur niveau les compétences de l’industrie spatiale française et sa compétitivité. Préserver le nécessaire équilibre entre les ressources institutionnelles et commerciales de cette industrie est le seul moyen de satisfaire avec efficience et durablement les besoins des utilisateurs nationaux (y compris pour les besoins régaliens) et européens, en particulier dans les domaines des services de lancement, de l’observation de la Terre et des télécommunications. Plusieurs actions se sont poursuivies en 2018 pour répondre à la forte évolution du domaine spatial, du fait d’une compétition accrue (nouveaux acteurs du « new space ») et du changement des modèles économiques.
 
@@ -12497,7 +12175,6 @@ De même, alors que le développement d’une filière de nano-satellites engag�
 Par ailleurs, conformément à la feuille de route dans le domaine de l’observation optique établie en commun DGA/CNES/CoSpace et suite aux pré-études effectuées d’un futur programme dual CO3D (Constellation Optique 3D), une consultation a été lancée en compétition entre ADS et TAS en octobre 2018 en vue de son développement. En plus d’aider au positionnement de l’industrie nationale à l’export sur la gamme intermédiaire de ces satellites d’observation, ce projet, financé par le programme P191 – recherche duale, a pour objectif de favoriser le développement du secteur aval autour de nouvelles applications en imagerie spatiale 3D.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Recherche spatiale Programme n° 193 333 -->
 
 Comme le montre ces concrétisations, le CNES contribue activement à l’objectif de développement économique et sociétal, grâce à l’utilisation des technologies et solutions spatiales. Favoriser l’émergence du secteur industriel aval passe également par la détection de nouvelles idées d’applications et de services, comme le permet le concours international « Act In Space », organisé en juin 2018, et par le soutien à des créateurs d’entreprises au travers de la création ESA BIC (Business Incubation Center) Nord France ou la présence du CNES au sein du campus Station–F. La mise en œuvre de cette politique de développement de l’aval, en particulier tournée vers les PME et start-ups, se fait en cohérence avec les actions conduites au niveau européen (ESA et UE) et en coordination avec l’industrie et les structures régionales Boosters du COSPACE.
 
@@ -12512,7 +12189,6 @@ En attendant Ariane 6 (premier lancement prévu mi 2020), Ariane 5 a réalisé 6
 Concernant le développement d’Ariane 6, les trois types de moteurs qui équiperont cette filière de lanceurs (Vulcain 2.1, Vinci et P120C) ont été testés avec succès en 2018 et les activités de construction de l’ensemble de lancement Ariane n°4 (ELA4) se poursuivent dans le respect du calendrier de réalisation. En parallèle, la France engage des efforts sur la préparation de l’avenir pour rester compétitif sur un marché en pleine évolution. Afin d’envisager, à terme, un nouveau lanceur toujours plus compétitif, les travaux portent en priorité sur la propulsion à bas coût (démonstrateur Prometheus), l’étage supérieur en structure carbone, la récupération et réutilisation des boosters et de l’étage principal (démonstrateurs Callisto -Themis).
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Recherche spatiale Programme n° 193 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 <!-- tableau id=p334-t182 pages=334 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -12534,7 +12210,6 @@ Concernant le développement d’Ariane 6, les trois types de moteurs qui équip
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 335 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -12558,7 +12233,6 @@ Commentaires techniques
 Le mode de calcul du sous-indicateur « Reconnaissance scientifique des opérateurs du programme étant modifié, les valeurs ne peuvent donc pas être rapprochées de celles figurant au PAP 2019. Sources des données : Base OST, Web of Science, calculs OST (Hcéres) Mode de calcul : Sous-indicateurs « Part française des publications… » La part de publications des opérateurs du programme se calcule en divisant le « nombre de publications de référence internationale des opérateurs du programme » par le « nombre de publications de référence internationale de l'UE 28 » (part européenne), « du monde » (part mondiale) ou de l’espace « France-Allemagne-Royaume-Uni ». Sous-indicateur « Reconnaissance scientifique » La reconnaissance scientifique est exprimée par l’indice de citations à deux ans des publications françaises dans le domaine de la recherche spatiale. Cet indice pour une année n se calcule en divisant la « part mondiale de citations reçues à deux ans par les publications des opérateurs du programme de l’année n » par « la part mondiale de publications des opérateurs du programme de l’année n ». Lorsque l’indice est supérieur (respectivement inférieur) à 1, les publications de la France ont un meilleur (respectivement moins bon) impact que l’impact moyen des publications du corpus (le monde). Tous les indicateurs sont calculés en compte fractionnaire, c'est-à-dire en tenant compte du nombre de laboratoires signataires de chaque publication. Par exemple, une publication qui a trois adresses différentes, 2 en France et une en Allemagne, contribuera à la production française à hauteur de 2/3 et à la production allemande à hauteur de 1/3. Afin de lisser les variations non significatives liées à l’évolution des journaux référencés dans chaque discipline, on adopte l’usage habituel en bibliométrie de calcul de l’indicateur en moyenne triennale glissante : la valeur indiquée en année n est alors la moyenne des valeurs constatées en n, n-1 et n-2. Limites et biais connus :  compte tenu de l’étroitesse du domaine défini et du petit nombre de publications repérées qui en découle, l’indicateur est caractérisé par une certaine instabilité qui doit conduire à une grande prudence d’interprétation des résultats. Deux ans est un laps de temps très court pour mesurer l’impact scientifique d'une publication. Ce délai permet d’avoir un indicateur pour une année relativement récente, mais ne permet pas de rendre compte de l’impact complet des publications. Une fenêtre de citation de 3 à 5 ans permettrait de mesurer plus précisément les impacts. Par construction, l’indice d’impact à 2 ans des publications d’une année donnée n’est constatable qu’avec un décalage de 2 ans. La dernière valeur constatée disponible au moment de la préparation du RAP de l’année n est donc celle de n-2. Toutefois, le passage à une moyenne triennale glissante permet d’indiquer dès le RAP de l’année n une valeur provisoire pour l’année n-1, calculée sur une base incomplète. C’est seulement au RAP de n+1 que peut être fournie la valeur pour l’année n-1, calculée en moyenne triennale glissante. Les indicateurs fournis pour les réalisations sont construits sur 80 % de la production annuelle réelle de l’année, en raison des mises à jour de la base qui se font sur une période de un ou deux ans pour chaque année. Il s’agit donc d’indicateurs semi-définitifs.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 1.2 Chiffre d'affaires à l’export de l’industrie spatiale française rapporté aux investissements des cinq dernières années
 
@@ -12585,7 +12259,6 @@ A noter, cette année encore et comme depuis 2016, la bonne tenue de l’indicat
 Les bons résultats constatés encore cette année et leur progression ces dernières années continuent de s’expliquer par un maintien du chiffre d’affaires d’Arianespace pour les lancements ainsi que celle des ventes à l’export des satellites, notamment dans le domaine de l’observation de la Terre, y compris duale, et des télécommunications. Le lancement fin 2018 du satellite Mohammed VI B pour le Maroc et la commande de THEOS 2 par la Thaïlande cette année, illustrent la bonne santé des activités export dans le domaine de l’observation. Concrétisant les commandes faites les années passées (lancement de SES12, SE14 et Bangabandhu, O3B, Iridium-Next), le chiffre d’affaire export en télécommunications est resté élevé. Malgré des prises de commande emblématiques en 2018, représentant près de la moitié du marché ouvert des satellites de télécommunication géostationnaires, le marché des télécommunications reste attentiste face à des technologies en évolution extrêmement rapide (flexibilité, internet versus télédiffusion, 5G…). Ces commandes par l’opérateur français Eutelsat, Konnect-VHTS et 2 satellites HotBbird, illustrent bien les résultats obtenus par les programmes d’investissement d’avenir NEOSAT et THD-SAT.
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 337 -->
 
 Sur le marché des lancements, Arianespace a pu de nouveau réaliser une excellente année avec onze lancements réussis, dont six Ariane 5. En 2018, Arianespace a fêté son 300 e lancement, tous lanceurs confondus et le 100e lancement Ariane. Pour autant, la pression commerciale exercée, en particulier par SPACE X, commence à se faire sentir sur les prises de commande. Dix-huit contrats ont été signés par Arianespace en 2018 dont le premier contrat commercial pour Ariane 6. Dans l’attente de la mise en service opérationnelle de ce nouveau lanceur (premier lancement prévu mi 2020), des impacts sont à envisager au cours des prochaines années. L’excellent niveau de ratio atteint ces dernières années montre la pertinence des politiques publiques de soutien institutionnel à l’industrie spatiale nationale, tant sur les plans technique que programmatique, et en termes d’infrastructures. Cependant, les évolutions pressenties sur les marchés des lanceurs et des télécommunications nécessiteront de poursuivre et de renforcer cette politique de soutien.
 
@@ -12626,7 +12299,6 @@ Commentaires techniques
 *: pour des raisons de confidentialité commerciale liée aux contrats en cours de négociation, les prévisions ne peuvent être diffusées. Sources des données  : Arianespace Mode de calcul :  l’indicateur s’obtient en divisant le chiffre d’affaires d’Arianespace (y compris le financement annuel de l’exploitation d’Ariane 5 via le programme « European guaranted access to space » - EGAS s’il y a lieu) par la masse totale (équivalent GTO – Geostationary Transfert Orbit) des satellites lancés. Limites et biais connus : les lancements des Vega et Soyouz étant pris en compte, les prix au kg sont tirés vers le haut, ces lanceurs étant plus chers au kilogramme lancé que ceux d’Ariane 5.
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -12655,7 +12327,6 @@ Le mode de calcul du sous indicateur 3.1.1 « Ecart moyens des coûts » étant 
 Sources des données : CNES. Mode de calcul : pour chacun des sous-indicateurs est mesurée la moyenne des pourcentages d’écarts en coûts à partir des ratios entre le coût final estimé et le coût présenté dans le dossier de lancement de la phase C/D du programme soumise au conseil d’administration. Les projets choisis sont les plus importants, en termes techniques et budgétaires, dans chaque domaine. Ils sont représentatifs des principales coopérations du CNES avec l’Agence spatiale européenne, la NASA, les États européens, ainsi que d’autres acteurs. Ils comprennent des projets en fin de développement et des projets dont le développement est prévu sur la période du contrat. Au fur et à mesure de l’avancement du contrat, les projets déjà développés seront remplacés par de nouveaux projets, en respectant le poids de chaque domaine. Coûts : prévision du coût à achèvement estimé à mi-2017 de l’ensemble des projets concernés, rapporté à la somme des coûts nominaux des projets lorsqu’ils ont été respectivement proposés pour décision au Conseil d’administration du CNES. Le coût d’achèvement correspond au montant des dépenses réalisées depuis le début du projet augmenté du montant des prévisions de dépenses prévues jusqu’à l’achèvement du projet. Le calcul du sous-indicateur a été modifié pour normaliser les écarts (moyenne des écarts en pourcentage) au lieu de l’écart moyen en euros afin d’éviter que les gros projets n’écrasent les autres et pour introduire une liste actualisée de projets. La série des indicateurs reconstruite depuis 2015 avec cette règle serait : réalisation 2015 : 2,76 ; réalisation 2016 : 1,93. Délais : écart constaté entre prévisions et réalisations d’événements clefs de projets. On calcule la moyenne des écarts (en nombres de mois) entre les prévisions (dites « dates prévues »), effectuées lors de la décision du projet pour la survenue au plus tôt d’événements majeurs (liés aux projets), et les « dates constatées » de réalisation (ou de nouvelle prévision) de ces mêmes événements.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 339 -->
 
 Performances : moyenne des % de tenue de la performance (au sens technique : satisfaction du besoin, disponibilité). La tenue de performance est estimée par le responsable programmatique du CNES en fonction des éléments fournis par les équipes techniques et opérationnelles, ainsi que par les utilisateurs des données produites par les projets concernés qui ont fait l’objet de recettes en vol dans l’année considérée.
 
@@ -12674,7 +12345,6 @@ Le retard à achèvement moyen est quant à lui en légère amélioration en 201
 Les retours d’expérience des différentes missions, qui ont eu lieu cette année, ont montré encore une fois l’excellent comportement opérationnel de celles-ci d’un point de vue technique au niveau des matériels, comme ce fut le cas de Microscope lors de ses opérations de fin de vie ou comme le montrent les nombreuses extensions de mission réalisées sur IASI, XMM, GAIA, MSL, CALIPSO, ou encore Jason 2. Cette dernière, exploitée sur plus de deux fois sa durée de vie nominale et malgré des signes de faiblesse en particulier des gyromètres mécaniques, continue toutefois de remplir une mission scientifique complémentaire sur une orbite géodésique. La disponibilité des missions opérationnelles, que ce soit pour la météorologie avec par exemple IASI, en observation de la terre ou pour la défense, est aussi un motif de grande satisfaction exprimée par leurs utilisateurs : EUMETSAT, ou l’EMA et la DGA concernant la défense française. On peut ainsi noter que les premières images réalisées par le satellite CSO-1 ont été délivrées seulement quelques jours après son lancement, même si la recette en vol se poursuit sur plusieurs semaines. Le CNES continue également de jouer un rôle reconnu et apprécié dans le service en opérations « Search & Rescue » de Galileo (SAR / Galileo), en assurant la fourniture de ce service par délégation de la commission européenne.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Recherche spatiale Programme n° 193 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 4
 
@@ -12704,7 +12374,6 @@ La croissance de cet indicateur reflète une nouvelle fois la progression et l�
 S’agissant d’observation et de sécurité / défense, le nombre de satellites ou d’instruments en orbite progresse cette année en passant à 77 (ce chiffre ne prend pas en compte les nano-satellites et cubesats). La bonne dynamique de réalisation de satellites et de charges utiles par l’industrie française se poursuit, comme Mohammed VI B, ADM-Aeolus/ALADIN, CFOSAT/SWIM lancés cette année. La demande institutionnelle, au travers en particulier du programme d’observation de la Terre COPERNICUS de l’UE (lancement de Sentinel 3B en 2018), du programme de météorologie d’EUMETSAT (lancement de METOP-C/IASI) ou encore du programme national de défense (lancement du 1er satellite CSO fin 2018), reste un moteur indéniable aux côtés de l’export et de quelques initiatives, où les constellations d’observation se font avec de très petits véhicules (non comptabilisés ici).
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche spatiale Programme n° 193 341 -->
 
 ### OBJECTIF N° 5
 
@@ -12731,7 +12400,6 @@ Le sous-indicateurs « Part, en budget, des programmes spatiaux européens auxqu
 Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant à privilégier un cadre européen pour les programmes conduits par le CNES. Il reflète un engagement constant de la France dans le développement de la coopération européenne, alors même que les coopérations mises en place dans le cadre de projets internationaux (Chine, Inde, États-Unis, Japon) tendent à diminuer ce ratio. L’année 2018 voit une hausse de la valeur de ce sous-indicateur à 75 %, principalement due à l’augmentation de la contribution française à l’ESA d’une centaine de M€ pour atteindre 963 M€, afin en particulier d’apurer d’ici fin 2020 la dette contractée par l’État français lors de la décision du programme Ariane 6 au conseil ministériel de l’ESA de 2016. Comme en 2017, la réalisation du second sous-indicateur est supérieure à la cible mais reste encore une fois inférieure cette année aux réalisations des années précédentes, principalement en raison de l’augmentation du coût pour certains programmes et de la montée en puissance d’autres États européens (Allemagne et Royaume-Uni) dans le financement des programmes en coopération. Cette évolution traduit un plus grand partage européen d’une activité spatiale devenue plus mature. La part française reste toutefois supérieure au ratio du PNB français en Europe. Le troisième sous-indicateur montre que la France participe (souvent avec un rôle clé) à la quasi-totalité (95 %) des programmes spatiaux européens, ceux menés par l’ESA comme ceux conduits en coopération bilatérale.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -12764,7 +12432,6 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 343 -->
 
 <!-- tableau id=p343-t256 pages=343 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -12793,7 +12460,6 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Recherche spatiale Programme n° 193 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -12844,7 +12510,6 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche spatiale Programme n° 193 345 -->
 
 <!-- tableau id=p345-t237 pages=345 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -12881,7 +12546,6 @@ Le premier sous-indicateur traduit la stratégie spatiale nationale, consistant 
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -12930,7 +12594,6 @@ Les amendements n°II-21 du 20 novembre 2017 et n°II-315 du 13 décembre 2017 d
 La loi de finances initiale (LFI) a donc inscrit un montant de 1 618 103 753 € en AE et CP au programme 193.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 347 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -12991,7 +12654,6 @@ Utilisation Trois modifications ont affecté la réserve de précaution du progr
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p348-t161 pages=348 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -13027,7 +12689,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 349 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -13074,7 +12735,6 @@ Agence spatiale européenne (ESA) La contribution française a été budgétée 
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -13124,7 +12784,6 @@ La contribution française a été budgétée à hauteur de 965 M€ en LFI 2018
 Le montant des crédits votés en LFI était de 29,325 M€ en AE et CP sur l’action n° 03, à destination exclusive du CNES ; le montant versé est identique à celui de la programmation initiale.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 351 -->
 
 <!-- tableau id=p351-t151 pages=351 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -13174,7 +12833,6 @@ Le montant des crédits votés en LFI était de 134,552 M€ en AE et CP sur l�
 Agence spatiale européenne (ESA) La contribution française a été budgétée à hauteur de 965 M€ en LFI 2018. Sur l’action n° 04, le montant des crédits versés au CNES (représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci) à ce titre s’élève à 440,935 M€ en AE et CP, pour une part de la contribution totale budgétée à 442,935 M€ en LFI.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Cet écart résulte :
 
@@ -13220,7 +12878,6 @@ Le montant des crédits votés en LFI était de 115,002 M€ en AE et CP sur l�
 La contribution française a été budgétée à hauteur de 965 M€ en LFI 2018. Sur l’action n° 05, le montant des crédits versés au CNES (représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci) à ce titre s’élève à 125,450 M€ en AE et CP ; le montant versé est identique à celui de la programmation initiale.
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche spatiale Programme n° 193 353 -->
 
 <!-- tableau id=p353-t162 pages=353 -->
 - **Titre** : ACTION N° 06 Moyens généraux et d'appui à la recherche
@@ -13266,7 +12923,6 @@ Cet écart s’explique par :
 La contribution française a été budgétée à hauteur de 965 M€ en LFI 2018. Sur l’action n° 06, le montant des crédits versés au CNES (représentant la France au Conseil exécutif de l’Agence et portant la contribution auprès de celle-ci) à ce titre s’élève à 30,880 M€ en AE et CP ; le montant versé est identique à celui de la programmation initiale.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Recherche spatiale Programme n° 193 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p354-t162 pages=354 -->
 - **Titre** : ACTION N° 07 Développement des satellites de météorologie
@@ -13296,7 +12952,6 @@ La contribution française a été appelée à hauteur de 83,489 M€ :
 - 5,179 M€ pour les programmes facultatifs. La contribution appelée a été couverte par un transfert du programme 193 (action n° 07) pour un montant de 80,689 M€, le solde (2,800 M€) étant couvert par Météo France sur son propre budget.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Recherche spatiale Programme n° 193 355 -->
 
 ## OPÉRATEURS
 
@@ -13346,7 +13001,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2018 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -13391,7 +13045,6 @@ Le montant total de la SCSP versée par le programme 193 sur l’exercice s’é
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Recherche spatiale Programme n° 193 357 -->
 
 <!-- tableau id=p357-t131 pages=357 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -13446,7 +13099,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Recherche spatiale Programme n° 193 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p358-t150 pages=358 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13504,7 +13156,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 764 11 150
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2018 OPÉRATEURS Recherche spatiale Programme n° 193 359 -->
 
 <!-- tableau id=p359-t126 pages=359 -->
 - **Unité** : (en milliers d’euros)
@@ -13538,7 +13189,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 764 11 150
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 361 -->
-<!-- entete-page: PROGRAMME 190 -->
 
 # Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
 
@@ -13555,7 +13205,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 764 11 150
 <!-- /sommaire -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -13572,7 +13221,6 @@ Le programme 190 couvre la recherche dans les domaines du développement durable
 Enfin, l’IFPEN a poursuivi son action sur l’efficacité énergétique et environnementale, la compétitivité de l’industrie, le développement d’éco-filières, le support technologique aux PME innovantes et la formation.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la RAPPORT ANNUEL DE PERFORMANCES mobilité durables Programme n° 190 363 -->
 
 Le CEA développe des briques technologiques du système énergétique, en concentrant ses efforts sur des composants clés pour les besoins nationaux et européens, à court et moyen terme, tout en explorant certaines pistes de plus long terme. Les principales réalisations 2018 sont les suivantes :
 
@@ -13595,7 +13243,6 @@ Le CEA conduit également un programme de modernisation de ses installations nuc
 Dans le domaine des risques, le programme porte les crédits de l’Institut national de l’environnement industriel et des risques (INERIS) et de l’Institut de radioprotection et de sûreté nucléaire (IRSN). À l’écoute des besoins issus des politiques publiques, tout comme des besoins de la société et des industriels, la recherche de l’INERIS couvre des activités allant d’une recherche amont (par exemple, comprendre et modéliser les mécanismes à l’origine des phénomènes dangereux) à une recherche finalisée (développer des outils et méthodes pour prévenir leur déclenchement et protéger les populations ou les milieux impactés). Elle s’appuie sur des moyens expérimentaux uniques (laboratoires, essais en grand ou in situ), de la modélisation et des expertises de terrain. L’activité de veille prospective visant à identifier les sujets émergents en termes de risques environnementaux a été renforcée. L’action de l’IRSN s’articule autour de deux axes complémentaires : la recherche et l’expertise en appui aux pouvoirs publics et autorités compétentes. Année d’évaluation et de prospective, 2018 aura été le dernier exercice du contrat d’objectifs et de performance État-IRSN 2014-2018, marquée à la fois par la réalisation du bilan sur l’atteinte des objectifs fixés et la préparation d’un nouveau contrat ainsi que la projection de sa déclinaison opérationnelle. Ce travail conséquent a notamment bénéficié de l’évaluation de l’établissement par le Haut Comité à l’évaluation de la recherche et de l’enseignement supérieur (Hcéres). Des enjeux majeurs attendent l’Institut, du fait de l’évolution du paysage électronucléaire en lien avec la transition énergétique, de l’usage croissant et diversifié des rayonnements ionisants dans le monde de la recherche ou le secteur médical, des attentes sociétales croissantes sur la compréhension des risques et l’accès à l’expertise. Ces enjeux nécessitent une expertise robuste qui s’appuie sur les résultats d’une recherche performante, ancrée sur de solides partenariats. Dans le domaine de la recherche, on notera en 2018 la réalisation du premier essai mené dans le cadre du programme international CABRI consacré à l’étude du comportement du combustible des réacteurs sous pression en situation accidentelle, ou bien encore le lancement de premières campagnes d’irradiations de cellules dans l’installation MIRCOM de recherche en radiobiologie. L’année 2018 aura également été une année importante en matière d’expertise, avec notamment la poursuite de l’examen des dossiers associés à la mise en service du réacteur EPR, ainsi que l’analyse des dossiers génériques relatifs aux quatrièmes visites décennales des réacteurs de 900 mégawatts.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Dans les domaines des transports, de la construction, de l’aménagement et des réseaux , le programme finance deux organismes de recherche : l’Institut français des sciences et technologies des transports, de l’aménagement et des réseaux (IFSTTAR) et le Centre scientifique et technique du bâtiment (CSTB).
 
@@ -13624,7 +13271,6 @@ Dans le domaine de l’aviation civile, l’action du programme 190 a pour tripl
 - d’accompagner et de développer les compétences et le potentiel technologique des PME et ETI, qui concentrent environ la moitié des emplois de la filière.
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la RAPPORT ANNUEL DE PERFORMANCES mobilité durables Programme n° 190 365 -->
 
 Cette action est mise en œuvre à travers l’élaboration d’un programme de recherche annuel constitué d’un ensemble de projets de R&D prioritaires pour la filière, soutenus sous forme de subventions ou d’avance remboursable. Les projets ainsi soutenus visent principalement une réduction des cycles de développement de 30 %, une plus grande autonomie et un gain d’efficacité énergétique global de 20 %.
 
@@ -13654,7 +13300,6 @@ Le programme 2018 a eu un fort effet d’entraînement direct sur la filière au
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -13692,7 +13337,6 @@ Mode de calcul : L'impact immédiat des opérateurs du programme se calcule en d
 Observations méthodologiques : Cet indicateur est harmonisé avec les autres programmes de la mission « Recherche et enseignement supérieur ». Il permet de mesurer l’influence internationale des publications des opérateurs du programme. Les citations des publications de ces opérateurs par d'autres publications sont en effet considérées comme une indication fiable de l’impact des publications des opérateurs sur les travaux de leurs collègues chercheurs. Il s'agit donc d'une mesure précieuse, qui permet de qualifier la production scientifique d'un acteur en mesurant l’ « utilité scientifique », au niveau international, des connaissances produites. L'indice d'impact est largement reconnu comme un indicateur essentiel pour évaluer la performance de la recherche, et est utilisé comme tel dans les classements académiques internationaux. En effet la mesure d’une part de la production (cf. indicateur précédent) doit être complétée par un indicateur plus qualitatif afin de prendre en compte un éventuel biais « productiviste » de la part des chercheurs. NB : Les variations de l’indicateur sont lentes. C’est son évolution au cours du temps, notamment en comparaison avec celles d'acteurs comparables, qui constitue le signal le plus important.
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 367 -->
 
 Limites et biais connus :
 
@@ -13740,7 +13384,6 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Pour l’IRSN, la p
 Institut National de l’Environnement Industriel et des Risques (INERIS) En 2018, l'INERIS a atteint ses objectifs de publication d’articles scientifiques internationaux suivis par le comité de lecture de l’Institute for scientific information (ISI). Il apparaît une baisse constante de publications depuis 2015 (97 en 2018, 100 en 2017, 105 en 2016 et 120 en 2015) même si l’établissement conserve le meilleur ratio du programme.
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 IFP Energies Nouvelles (IFPEN) Comme les années précédentes, les équipes de recherche d’IFPEN maintiennent une activité de publication qualitative, aussi bien dans des revues référencées WOS que dans des revues métiers s’adressant plus directement à des acteurs industriels.  L’effectif de chercheurs publiant pour IFPEN en 2018 a été calculé en considérant au moins 3 publications WOS – base utilisée par l’OST pour ses bibliographies – sur les 4 dernières années (alors que l’indicateur 2017 était basé sur une méthodologie issue du HCERES).
 
@@ -13776,7 +13419,6 @@ Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Pour l’IRSN, les 
 Institut Français des Sciences et Technologies des Transports, de l’Aménagement et des Réseaux (IFSTTAR) La part des financements européens dans les ressources totales de recherche de l’Ifsttar est en légère amélioration en 2018. En ce qui concerne les projets européens relevant du programme Horizon 2020, en 2018, 37 projets ont été déposés (dont 3 en partie tierce), dont 9 ITN (Innovative training networks du programme Marie Sklodowska-Curie), 3 ERC (Conseil européen de la recherche), 1 FET open (Technologies futures et émergentes). Parmi ces projets déposés, 10 ont été acceptés et 2 sont en cours d’évaluation. On peut également noter un projet de type COFUND (du programme Marie Sklodowska-Curie) déposé avec l’Université Paris Est - Marne La Vallée, et une participation très active à la proposition de KIC U-Move (qui n’a finalement pas été retenue). Concernant les projets ANR (Agence nationale de la recherche), le taux de succès est de 7 sur 20. Pour les projets FUI (fonds unique interministériel), le taux de succès est de 2 sur 5.
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 369 -->
 
 Institut National de l’Environnement Industriel et des Risques (INERIS) Même si les recettes de subventions européennes se sont stabilisées en 2018 (2 046 k€ contre 2 021 k€ en 2017), la tendance de l’indicateur est baissière depuis 2015 en lien avec la diminution des recettes de subventions européennes (2 300 k€ en 2015). En revanche, le taux de succès de projets européens dépasse largement la valeur cible fixée par le COP (36 % en 2018 pour une cible de 25 %).
 
@@ -13806,7 +13448,6 @@ Centre Scientifique et Technique du Bâtiment (CSTB) La part des contrats europ�
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -13851,7 +13492,6 @@ Commentaires techniques
 Sous-indicateur 2.2 : Source des données : IFPEN
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 371 -->
 
 Mode de calcul : Numérateur : le chiffre d’affaires réalisé par l’IFPEN au titre de l’ensemble des redevances qu’il perçoit. Dénominateur : les charges directes retenues sont constituées par le budget total des activités de recherche et développement d’IFPEN valorisées à leur coût complet
 
@@ -13883,7 +13523,6 @@ Les résultats cumulés des opérateurs du programme, mentionnés dans le tablea
 Institut Français des Sciences et Technologies des Transports, de l’Aménagement et des Réseaux (IFSTTAR) Pour l’IFSTTAR, la part des contrats de recherche dans le budget de l’institut continue de progresser de 15,9 % en 2017 à 16,6 % en 2018 suite à une tendance favorable dans la notification des contrats, aussi bien ceux passés avec les industriels que ceux résultant des succès aux appels à projets (ANR, FUI, ADEME et H2020). Auprès des industriels, les collaborations de financement de doctorants, en direct ou par les accompagnements CIFRE (Conventions industrielles de formation par la recherche), se poursuivent et apportent des ressources fructueuses. Auprès des collectivités territoriales, des projets sont retenus avec des couplages de financements de type CPER (Contrat de plan État-région) ou FEDER (Fonds européen de développement régional). On note en 2018 la notification de plusieurs financements autour du projet Transpolis, issu du pôle de compétitivité-cluster LUTB (devenu Cara), pour la construction d’une ville laboratoire dédiée aux nouvelles mobilités, d’un budget de 20 millions d'euros.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Institut de Radioprotection et de Sûreté Nucléaire (IRSN) Les résultats obtenus sur les deux sous-indicateurs traduisent la hausse du montant des contrats de recherche et des collaborations avec divers partenaires économiques dans les recettes totales de l’établissement. Cette hausse est en cohérence avec les engagements pris par l’institut dans le cadre de son contrat d’objectifs et de performance. En 2018, l’IRSN a reçu de la part d’EDF une recette spécifique d’un montant de 4,5 M€ dans le cadre du programme de recherche CIP réalisé sur l’installation CABRI et consacré à l’étude du comportement du combustible nucléaire en situation accidentelle. Cette recette augmente de manière significative le montant des recettes pris en compte dans le cadre du calcul de l’indicateur, expliquant l’évolution du pourcentage par rapport aux exercices antérieurs.
 
@@ -13908,7 +13547,6 @@ Sous-indicateur 2.1.6 (financement des réacteurs et cycle actuel du CEA) Le ré
 Sous-indicateur 2.1.7 concernant le CEA dans les NTE Les recettes venant des industriels dans le domaine des nouvelles technologies de l’énergie (NTE) sont inférieures à la prévision en 2018 (38,6 M€ vs 45,1 M€ initialement prévus, cf indicateur 4,1,3). L’indicateur reste cependant relativement proche de la prévision en raison de la baisse des dépenses associées. L’implication des industriels sur des thématiques nouvelles est moins forte que prévu : le marché des NTE restant peu mature et les risques associés à l’innovation de rupture importants. Dans le domaine de l’électrolyse à haute température (production d’hydrogène), par exemple, les partenaires pressentis ont pondéré leurs financements.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 373 -->
 
 Sous-indicateur 2.1.8 concernant IFPEN dans les NTE La légère baisse du ratio résulte pour IFPEN de l’accélération de ses dépenses dans les NTE principalement financée par l’affectation en totalité de la SCSP sur ces activités.
 
@@ -13947,7 +13585,6 @@ Les 6 projets d’installations de service nucléaire (filtration d’effluents 
 Les origines du dépassement des 3 autres projets sont également liées à des problématiques similaires, avec de surcroît, pour l’un d’entre eux, la mise en œuvre d’une option technique innovante.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Des mesures correctrices sont prévues en 2019 et 2020 : gels de certains projets, ré-examens en comité d’investissement.
 
@@ -13987,7 +13624,6 @@ Sous-indicateur 4.1.1 En 2018, les domaines d’application des brevets déposé
 Sous-indicateurs 4.1.2 IFPEN conduit une politique volontariste de dépôt de brevets sur l’ensemble des sujets traités. L’indicateur progresse conformément à la cible. En 2018, la majeure partie des brevets NTE concerne les domaines de la mobilité durable, notamment le développement de technologies et applications pour les véhicules électrifiés et connectés, de la transformation de la biomasse non alimentaire en biocarburants et bioproduits et du recyclage des plastiques.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OBJECTIFS ET INDICATEURS DE PERFORMANCE mobilité durables Programme n° 190 375 -->
 
 Sous-indicateur 4.1.3 Les ressources propres tirées par le CEA de la valorisation de la recherche dans le domaine des NTE sont inférieures (38,6 M€) à la prévision (45,1 M€). L’implication des industriels sur des thématiques nouvelles est moins forte que prévu, le marché des NTE restant peu mature et les risques associés à l’innovation en rupture importants. Dans le domaine de l’électrolyse à haute température (production d’hydrogène), par exemple, les partenaires pressentis ont pondéré leurs financements.
 
@@ -14014,7 +13650,6 @@ Sous-indicateur 4.1.4 Les ressources propres tirées par IFPEN de la valorisatio
 La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat montre la qualité de l’appui technique apporté par l’IRSN à l’État et aux autorités de sûreté, ainsi que sa réactivité.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -14079,10 +13714,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 377 -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p378-t256 pages=378-379 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -14149,10 +13782,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 379 -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14208,10 +13839,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 381 -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p382-t256 pages=382-383 lignes="Prévision LFI 2017|Consommation 2017" -->
 - **Titre** : 2017 / CRÉDITS DE PAIEMENT
@@ -14273,10 +13902,8 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 383 -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p384-t237 pages=384 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -14311,7 +13938,6 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES mobilité durables Programme n° 190 385 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -14348,7 +13974,6 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14418,7 +14043,6 @@ La cible de 90 % est atteinte depuis plusieurs années déjà. Ce résultat mont
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 387 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -14449,7 +14073,6 @@ Les crédits en PLF 2018 ont été impactés par un amendement de -2 467 924 €
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits mis en réserve ont fait l’objet d’une annulation de 14 114 094 € en AE et de 14 264 094 € en CP, suite à la loi de finance rectificative n°2018-1104 du 10 décembre 2018. Le montant résiduel de 22,2 M€ a été dégelé de manière à couvrir les dépenses du CEA en matière d’assainissement-démantèlement de ses installations, financées par l’action 15 du programme 190.
 
@@ -14486,7 +14109,6 @@ Dans le cadre de la mise en œuvre du plan de développement de l’apprentissag
 A noter que le Centre scientifique et technique du bâtiment (CSTB), qui n’apparaît pas dans le tableau supra car il n’appartient pas à la catégorie des « opérateurs » de l’État, perçoit également une dotation en fonds propres (catégorie 72), versée à hauteur de 14 161 k€ en 2018.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 389 -->
 
 <!-- tableau id=p389-t161 pages=389 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -14522,7 +14144,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -14541,7 +14162,6 @@ Il est composé :
 Les CP 2019 destinés à couvrir des engagements antérieurs au 31/12/2018 sont estimés à 85,9 M€ pour l’action 14 (soit 93 % des CP ouverts en LFI 2019) et 2 M€ pour l’action 13.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 391 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -14579,7 +14199,6 @@ Le CEA conduit également un programme de modernisation de ses installations nuc
 Le financement d’actifs dédiés au démantèlement futur des nouvelles installations nucléaires est assuré par l’action 10, tandis que le financement des opérations de démantèlement et d’assainissement des installations nucléaires arrêtées ou déjà en exploitation avant le 31 décembre 2009 (mise en œuvre de l’article 20 de la loi n°2006-739 du 28/06/2006 qui a conduit à la signature d’une convention cadre entre l’État et le CEA, signée le 19 octobre 2010, permettant de couvrir les charges nucléaires de long terme du CEA pour les installations en exploitation ou à l’arrêt au 31 décembre 2009) relève de l’action 15.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Nucléaire civil Les activités de R&D du nucléaire civil couvrent les programmes suivants :
 
@@ -14606,14 +14225,12 @@ Plateformes et travaux de simulation (18,4 M€) La conception des installations
 4e génération (19,1 M€) Le développement des systèmes nucléaires de quatrième génération vise la gestion de la ressource en combustible (fermeture du cycle et multirecyclage) et la démonstration de technologies innovantes. En 2018, le CEA a proposé à ses tutelles une réorientation du programme ASTRID pour 2018 et 2019, correspondant à la date de fin du financement au titre du programme d’investissements d’avenir (PIA), avec la définition d’un socle de R&D. Une esquisse d’un réacteur de puissance réduite a été réalisée et les performances de son cœur évaluées, en tenant compte des besoins de démonstration (multirecyclage en RNR du plutonium issu des combustibles MOX) et des différents concepts et systèmes envisagés pour le déploiement d’une filière de RNR. Les développements sur les codes de neutronique se sont poursuivis en 2018 pour l’estimation des biais et incertitudes associés aux caractéristiques des cœurs de RNR. Les développements ont également porté sur la validation et l’évaluation des incertitudes associées à la modélisation thermo-hydraulique des pompes primaires. 2e et 3e générations (20,5 M€) Le CEA mène des actions de R&D sur les réacteurs et les combustibles du parc nucléaire afin de répondre aux besoins des industriels (principalement EDF et Framatome) et de l’IRSN. Ces activités concernent notamment l'amélioration des performances des réacteurs actuels (durée de vie, taux de combustion, sûreté, etc.). Le CEA a finalisé en 2018 les études sur les composants de réacteurs relatives au gonflement des aciers inoxydables constitutifs des internes de réacteur à eau sous pression (programme international GONDOLE). Il a poursuivi les études expérimentales visant à reproduire le colmatage des générateurs de vapeur et à estimer la cinétique, avec la perspective de passer l’installation COLENTEC en phase active en 2019 pour mieux mesurer les cinétiques à l’aide de traceurs radioactifs. Le CEA étudie l'effet combiné des défauts d'irradiation et de la prise d'hydrogène sur le vieillissement des matériaux et les mécanismes de corrosion sous contrainte. Le CEA et les équipes du synchrotron SOLEIL ont travaillé de concert pour étudier par diffraction aux rayons X une pastille de combustible (UO2) irradiée en réacteur nucléaire. Cette expérience réalisée en 2018 constitue une première mondiale. Le premier essai relatif au comportement du combustible en situation accidentelle du programme international CABRI a permis la démonstration du bon fonctionnement des différents circuits du réacteur, de l’instrumentation et de l’hodoscope. En raison de la rupture du crayon, des analyses complémentaires sont programmées en 2019. Un essai, réalisé dans le cadre du projet PIA ICE (interaction corium eau), a permis d’étudier l’impact de la composition du corium sur le processus de solidification. Il constitue un cas de référence pour la validation des codes de calcul d’explosion de vapeur. Le CEA contribue enfin à l’étude du nouveau concept de réacteur de faible puissance (SMR) avec le soutien du PIA. Il met son expertise en conception de cœurs, en calculs thermohydrauliques et en systèmes au service de ses partenaires français EDF, Technicatome et Naval Group.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 393 -->
 
 Cycle actuel et futur (16,9 M€) Le CEA prépare et développe les options de gestion des matières pour le parc actuel de réacteurs à eau pressurisée et le parc futur de réacteurs à neutrons rapides, en répondant aux attentes des industriels (EDF, Orano) et de l’Andra. Le CEA apporte notamment un soutien : à l’optimisation de procédés de l’amont du cycle (Orano) ; au maintien en conditions opérationnelles et à l’optimisation des procédés mis en œuvre dans les usines de La Hague (Orano), en particulier sur les phénomènes de corrosion et d’encrassement qui sont observés ; à la caractérisation et au comportement à long terme des déchets ultimes (Orano) ; au stockage des déchets radioactifs de haute et moyenne activité à vie longue dans Cigéo ainsi que de faible activité à vie longue dans le cadre de la loi de programme du 28 juin 2006 (Andra) ; à l’entreposage des combustibles usés et au démantèlement des réacteurs uranium naturel graphite gaz (EDF). En 2018, le CEA a publié une note technique sur un procédé alternatif pour l’extraction de l’uranium des phosphates mettant en œuvre des résines échangeuses d’ions (brevet déposé). La stabilité et les performances de la résine ont été confirmées à l’échelle du laboratoire sur une dizaine de cycles. Ces bons résultats ont conduit à lancer une fabrication à une échelle pilote. Un procédé innovant de séparation du plutonium et de l’uranium a été testé avec succès dans ATALANTE, montrant les performances et la flexibilité du système extractant en un seul cycle sans réaction d’oxydoréduction proposé par le CEA. Le CEA a proposé une feuille de route pour la fabrication des assemblages de combustibles des réacteurs à neutrons rapides qui pose les grands principes de la modélisation des différentes étapes de la fabrication du combustible, les besoins de modélisations aux différentes échelles ainsi que les expériences nécessaires aux étapes de validation. Le CEA, en partenariat avec Orano et l’Andra, a réalisé les premiers essais d’un nouveau procédé PIVIC (prototype) couplant l’incinération et la vitrification de déchets issus de la fabrication du MOX, en éliminant la matière organique (interdite dans le stockage de déchets radioactifs) et en répartissant les déchets en deux couches – l'une en verre, l'autre en métal –pour le stockage dans Cigéo. Le CEA a réalisé un bilan des expériences SCORES d’altération de longue durée en eau pure d’un verre industriel de La Hague. Il a été complété par un document de l’Andra relatif aux conséquences de ces expériences sur les évaluations de sûreté après fermeture de Cigéo.
 
 Études de scénarios (2,8 M€) Les études de scénarios évaluent différentes options pour le parc électrogène. Le CEA a réalisé, par exemple, des études sur l’introduction progressive de RNR dans le parc français en 2015 en collaboration avec EDF et Areva. Le programme actuel 2016-2018 approfondit cette option en y incluant le réacteur ASTRID, mais également d’autres options telles que le multi-recyclage en réacteur à eau pressurisée ou encore l’introduction de réacteurs à neutrons rapides brûleurs. Le rapport d’études de scénarios pour le parc électronucléaire français (PNGMDR – article 11) fait la synthèse des évaluations de la performance économique et technique de solutions alternatives pour le cycle du combustible et capitalise les résultats de trois années d’études dédiées à la caractérisation technique de scenarii prospectifs, mettant en œuvre différentes options de cycle du combustible et de gestion des matières uranium et plutonium.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Autres réacteurs expérimentaux (5,4 M€) Afin de mener à bien les programmes qui lui sont confiés, le CEA exploite des réacteurs de recherche : le réacteur ORPHEE comme source de neutrons pour la recherche fondamentale, le réacteur CABRI dédié aux essais de sûreté, exploité par le CEA pour les besoins de l’IRSN. Le CEA mène des actions de R&D sur l’instrumentation nucléaire pour l’expérimentation en réacteur, ainsi que le projet de construction d’une nouvelle maquette critique ZEPHYR, destinée principalement à la détermination expérimentale des données nucléaires nécessaires aux codes de calcul des cœurs de réacteurs nucléaires.
 
@@ -14634,7 +14251,6 @@ Formation des acteurs de la transition énergétique Cette activité est assuré
 Soutien aux entreprises innovantes IFPEN accompagne les PME, ETI et start-up innovantes dans les domaines de la transition énergétique et des éco-industries, avec l’objectif d’accélérer les projets d’innovation et de codévelopper de nouveaux produits et services.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 395 -->
 
 L’accompagnement prend différentes formes : collaboration en matière de recherche et innovation, mise à disposition de compétences et de moyens techniques, aide à la valorisation industrielle, appui financier. IFPEN a renforcé en 2018 ses collaborations avec plusieurs structures de soutien à l’innovation – incubateurs, accélérateurs, technopoles - parmi lesquels le pôle de compétitivité AXELERA et la plateforme AXEL’ONE dont les équipes sont implantées sur le site d’IFPEN Lyon, la SATT PULSALYS qui a une activité d’incubateur de startup ou encore l’incubateur TechnoWest. Le choix de s’adosser à de telles structures vise à apporter une visibilité supplémentaire à l’offre d’accompagnement d’IFPEN auprès des start-up et PME, mais aussi à lui permettre de toucher de nouveaux profils d’entreprises.
 
@@ -14663,7 +14279,6 @@ La stratégie consiste à s’appuyer sur les compétences développées histori
 La partie de la subvention pour charges de service public d’IFP Énergies Nouvelles utilisée dans ce domaine des NTE s’est élevée à 106,8 M€ en 2018.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les crédits alloués pour 2018 ont participé au financement des activités suivantes :
 
@@ -14690,7 +14305,6 @@ IFPEN contribue à la démonstration et la mise en place de filières industriel
 IFPEN investit également la chimie biosourcée, notamment la mise au point de procédés permettant la fabrication de plastiques (projet Bio-Tcat) ou caoutchouc (projet BIOBUTTERFLY) issus de ressources végétales. En ce qui concerne le projet BIOBUTTERFLY mené avec Michelin et soutenu par l’Ademe, le cahier des charges pour l’expérimentateur industriel a été finalisé et la décision d’investissement sera prise en 2019. Le Projet Bio-Tcat mené avec Axens et Anellotech, pour la production d’intermédiaires chimiques entrant dans la fabrication d’objets courants (bouteilles, vêtements, tapis, etc..), a été marquée par l’excellent fonctionnement du pilote en 2018 et les travaux se sont focalisés notamment sur le conditionnement de la biomasse.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 397 -->
 
 ### Production d’énergie en milieu marin
 
@@ -14721,7 +14335,6 @@ L’activité est majoritairement constituée de travaux de thèse qui portent s
 - la mise en application d’une politique de diffusion en accès libre, gratuit et illimité (open access) des publications et données associées. Les publications scientifiques d’IFPEN sont consultables sur la plateforme HAL-IFPEN, - le renouvellement d’accords-cadres de partenariat en recherche académique avec l’Andra et le CNRS, ainsi que le lancement de la chaire ROAD4CAT avec l’ENS-Lyon qui porte notamment sur la conversion de la biomasse et de la photocatalyse, - le lancement de workshops autour de thématiques émergentes clés pour la recherche fondamentale d’IFPEN. Le premier portait sur la science des données dans l’énergie et a été co-organisé avec l’Inria,
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - la conception et la mise à disposition en accès libre d’une plateforme modulaire baptisée plug im !, qui a pour objectif de rendre le traitement du signal et des images 2D et 3D accessible aux non-experts.
 
@@ -14764,7 +14377,6 @@ L'action 11 « Recherche dans le domaine des risques » a pour but de développe
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 399 -->
 
 ### Institut national de l’environnement industriel et des risques (6,3 M€)
 
@@ -14801,7 +14413,6 @@ Les programmes de recherche mis en œuvre par l’IRSN visent principalement la 
 Pour ce qui concerne la recherche en sûreté nucléaire, l’année 2018 a été marquée par la réalisation le 16 avril 2018 de l’essai CIP Q dans le réacteur expérimental CABRI. Il s’agit du premier essai mené depuis la rénovation du réacteur engagée au début des années 2000, et le remplacement de la boucle d’essai en sodium par une boucle à eau pressurisée permettant d’examiner le comportement d’un crayon combustible en situation accidentelle dans des conditions représentatives de celles des réacteurs de puissance.
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dans le domaine de l’étude du vieillissement des structures, de nouveaux partenaires internationaux ont rejoint le programme ODOBA consacré à l’étude des pathologies du béton et leurs conséquences à l’échelle des ouvrages nucléaires (par exemple les enceintes de confinement des réacteurs). De nouveaux blocs de béton immergés en piscine afin d’accélérer les processus de vieillissement ont été coulés sur la plate-forme ODE de Cadarache.
 
@@ -14820,7 +14431,6 @@ Les activités de l’IRSN en appui à l’ASN s’inscrivent, depuis plusieurs 
 L’année 2018 aura été marquée par la poursuite des travaux d’expertise dans le cadre de la mise en service du réacteur EPR de Flamanville, avec la présentation au groupe permanent d’experts pour les réacteurs nucléaires (GPR), placé auprès de l’ASN, des conclusions sur le rapport de sûreté présenté par EDF, et par le traitement de certains écarts constatés sur les soudures des lignes principales de vapeur sur ce même réacteur. Par ailleurs, l’IRSN a analysé le dossier d’option de sûreté (DOS) du réacteur de troisième génération EPR Nouveau Modèle (EPR NM) qui présente une conception simplifiée permettant d’améliorer sa constructibilité. Ainsi, l’IRSN a poursuivi les expertises des dossiers génériques relatifs aux réexamens périodiques de sûreté associés, d’une part, aux deuxièmes visites décennales du palier N4, d’autre part, et aux quatrièmes visites décennales des réacteurs de 900 MWe.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 401 -->
 
 - Sûreté nucléaire et radioprotection des activités de défense, contrôle des matières nucléaires, protection contre la malveillance (17,7 M€)
 
@@ -14854,7 +14464,6 @@ Dans leurs champs de compétences couvrant les domaines des transports, de la co
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Institut français des sciences et technologies des transports, de l'aménagement et des réseaux (85,9 M€)
 
@@ -14885,7 +14494,6 @@ En ce qui concerne l’élaboration et la mise en œuvre des stratégies de part
 Enfin, l’année 2018 a été marquée par la progression du projet stratégique de rapprochement des établissements d’enseignement supérieur et de recherche de Paris-Est : l’IFSTTAR, l’ESIEE Paris, l’ENSG, l’EIVP, l’ENSAVT, et l’UPEM, dans le cadre du projet I-SITE FUTURE financé par du PIA 2. Ces entités projettent de créer au 1er janvier 2020 un établissement universitaire national sur les thématiques de la ville durable. L’université prévue est un établissement expérimental multi-sites, nommé Université Gustave Eiffel, aux missions croisées entre celles d’une université et d’un organisme de recherche. L’année 2018 a été consacrée à la connaissance réciproque des établissements, et aux réflexions liées au rapprochement.
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 403 -->
 
 <!-- tableau id=p403-t151 pages=403 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -14916,7 +14524,6 @@ Le CSTB développe des activités de recherche et d’expertise à destination d
 En 2018, la subvention versée au CSTB au titre du P190 s’est élevée à 14,2 M€, sous forme de subvention d’investissement. Depuis fin 2014, en accord avec les tutelles, la dotation de l’État est utilisée en totalité comme subvention d’investissement immatériel et matériel. Les investissements matériels, qui représentent une part de 6 %, participent aux investissements des équipements, par exemple la modernisation de la soufflerie Jules Verne. La subvention d’investissement est donc majoritairement consacrée à l’immobilisation d’actifs de recherche, pour financer des projets de recherche. Ainsi le développement de 49 actifs (outils et méthodes, avec un coût unitaire compris ente 150 k€ et 1 M€) a été financé avec la subvention d’investissement, le reliquat a permis le financement de l’investissement matériel.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p404-t162 pages=404 -->
 - **Titre** : ACTION N° 13 Recherche partenariale dans le développement et l'aménagement durable
@@ -14953,7 +14560,6 @@ Comme chaque année, l’Anses a lancé fin 2017 le millésime 2018 de son appel
 De plus, l’Anses avait lancé en 2017 un appel à projets sur le thème « Antibiorésistance et environnement » financés également dans le cadre du P190 ; ce dernier visait plus spécifiquement le développement de recherches pour mieux comprendre le risque d’apparition et de diffusion de bactéries résistantes aux antibiotiques dans et via les milieux. À ce titre, 5 projets avaient été retenus dont 2 sont financés en 2018 au titre du programme 190.
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 405 -->
 
 <!-- tableau id=p405-t151 pages=405 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -14993,7 +14599,6 @@ En 2018, les autorisations d’engagement de l’action 14 « Recherche et déve
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Subventions à des projets de recherche dans le domaine de l’aéronautique civile
 
@@ -15035,7 +14640,6 @@ Les crédits de l’action 14 relèvent intégralement du Grand plan d’investi
 À l’échelle du quinquennat, le grand plan d’investissement vise comme premier objectif d’accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. À cette fin, le grand plan d’investissement prévoit de mobiliser 20,8 Md€, dont 4,85 Md€ pour le volet visant à développer des transports durables et adaptés au quotidien.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la JUSTIFICATION AU PREMIER EURO mobilité durables Programme n° 190 407 -->
 
 La gouvernance stratégique de ce volet Transports mobilités du GPI s’organise autour d’un comité de pilotage, présidé par le ministre de la transition écologique et solidaire, regroupant les ministères et opérateurs portant les différentes actions constituant le grand plan, le Secrétariat général pour l’investissement et des personnalités qualifiées extérieures à l’administration. Ces comités de pilotage s’attachent à évaluer périodiquement (tous les semestres) le bon avancement des actions et leur impact transformant.
 
@@ -15075,7 +14679,6 @@ Les opérations se sont poursuivies en 2018 et concernent entre autres :
 - les opérations de reprise et conditionnement des déchets historiques, qui constituent le terme source mobilisable majeur du CEA, notamment la fin de la tranchée T2 de l’INB 56 de Cadarache, le début d’évacuation des cendres alpha de l’usine, les poubelles du réacteur Phénix et de l’INB 72 ainsi que l’évacuation des combustibles irradiés de l’installation Phébus ;
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - les opérations de démantèlement prioritaires déjà engagées : fin du démantèlement du dissolveur A de l’usine, poursuite du démantèlement des laboratoires de haute activité (LHA) à Saclay ou du complexe de fabrication de Cadarache (CFCa), démantèlement des bâtiments D et G du centre DAM d’Île de France, des usines de diffusion gazeuse de Pierrelatte ;
 
@@ -15092,7 +14695,6 @@ Les opérations se sont poursuivies en 2018 et concernent entre autres :
 - la dotation annuelle à la taxe de conception CIGEO pour l’ANDRA (25 M€).
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 409 -->
 
 ## OPÉRATEURS
 
@@ -15123,7 +14725,6 @@ Dans le cadre de la mise en œuvre du plan de développement de l’apprentissag
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -15163,7 +14764,6 @@ Schéma d’emplois 2018  en ETP -37 -37
 Le schéma d’emplois 2018 de -37 ETP, dont -16 ETP pour l’IFSTTAR et -21 ETP pour l’IFPEN, a été réalisé.
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 411 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -15198,7 +14798,6 @@ Par ailleurs, 78 k€ ont été transférés à IFPEN dans le cadre de la mise e
 La dotation en fonds propres de 76 k€ issu du P172 correspond au versement du solde (10 %) d’une subvention d’équipement liée à la construction de la plateforme SYSprod sur le site de Lyon, qui a bénéficié par ailleurs d’autres financements hors État (Grand Lyon et Région Rhône Alpes).
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -15251,7 +14850,6 @@ Le compte de résultat peut être décomposé suivant les éléments suivants :
 - les dépenses de fonctionnement correspondent principalement aux frais de fonctionnement directement imputés sur projets, aux frais de personnel détaché, au Plan épargne groupe, à la taxe sur les salaires et à la contribution économique territoriale, aux charges externes à immobiliser, aux dotations nettes aux provisions et aux amortissements. Elles intègrent également dans le compte de résultat ci-dessus les autres charges (financières, exceptionnelles, d’intéressement, d’impôt sur les sociétés et de moins-value de cessions d’actifs). Au global, les charges de fonctionnement sont de 134,0 M€ dont 31,5 M€ d’amortissements et de provisions.
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 413 -->
 
 En clôture 2018, le montant total des charges est de 285,3 M€ et celui des produits de 282,9 M€ : le compte de résultat fait ainsi apparaître un déficit de -2,4 M€. L’écart de -2,8 M€ avec le BI 2018 (0,4 M€) résulte pour l’essentiel de la baisse des dividendes versés par Axens (-7 M€) qui a toutefois été partiellement compensée par une maîtrise des frais de fonctionnement (-3 M€) et une hausse des redevances (+0,8 M€) issues des bons résultats sur l’activité de vente de catalyseurs et absorbants au sein du groupe Axens en 2018.
 
@@ -15307,7 +14905,6 @@ Les dépenses de personnel correspondent à la masse salariale. Les dépenses de
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 La baisse des effectifs sous-plafond entre 2017 et 2018 (-30 ETPT) s’explique d’une part par la mise en œuvre du schéma d’emplois de -21 ETP prévu en LFI et par la difficulté à recruter au niveau initialement prévu dans un contexte de marché du travail tendu sur certaines compétences. A noter qu’IFPEN emploie 26 apprentis, comptabilisés au sein du plafond d’emplois. Cette baisse est presque intégralement compensée par une progression des emplois hors plafond.
 
@@ -15343,7 +14940,6 @@ La subvention pour charges de service public de l’IFSTTAR est portée par le P
 Par ailleurs, 47 k€ en AE et 79 k€ en CP ont été transférés à l’opérateur depuis le P190 dans le cadre de la mise en œuvre du plan de développement de l’apprentissage dans la fonction publique de l’État, le montant plus élevé en CP s’expliquant par le décalage sur 2018 de la subvention 2017.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 415 -->
 
 S’agissant des subventions versées par le P172 « Recherches scientifiques et technologiques pluridisciplinaires », elles concernent :
 
@@ -15400,7 +14996,6 @@ Enfin, la délégation à l’action foncière et immobilière du MTES contribue
 (1) voté
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 ### Compte financier 2018
 
@@ -15454,7 +15049,6 @@ L'écart entre le solde budgétaire prévisionnel du BI 2018 et l’exécuté es
 - cette sous-exécution est partiellement compensée par une baisse des recettes (-0,9 M€) liée au décalage sur 2019 d’une partie des encaissements attendus sur le projet Transpolis (recettes perçues en 2018 de 3,4 M€, pour une prévision de 4,1 M€ au BI).
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 417 -->
 
 ### Recettes
 
@@ -15508,7 +15102,6 @@ Les opérations non budgétaires présentent un solde négatif de -5,6 M€ qui 
 - Opérations pour compte de tiers (solde de +0,2 M€) : elles correspondent à des contrats européens pour lesquels l’Institut perçoit des avances en tant que pilote des projets qu’il redistribue ensuite à ses partenaires ;
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 - Autres opérations non budgétaires (solde de -3 M€) : elles relèvent de mouvements de trésorerie qui n’ont pas pu être rapprochés d’un titre avant la clôture des comptes. Associées au solde budgétaire, ces opérations conduisent à un prélèvement de 7 M€ sur la trésorerie de l’établissement en 2018, dont 3 M€ sur la trésorerie fléchée.
 
@@ -15549,7 +15142,6 @@ L’IRSN et le CEA ont réalisé avec succès, le 16 avril 2018 à Cadarache, un
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 419 -->
 
 La subvention pour charges de service public principale de l’IRSN, portée par le P190, s’élève à 167,8 M€ en 2018, en hausse de près de 10 M€ par rapport à 2017. L’écart avec le montant voté en LFI est lié à l’annulation de la réserve de précaution. La part résiduelle de subvention pour charges de service public versée par le P212 correspond au financement des activités de l’opérateur dans le domaine de la sécurité et de la non-prolifération. Elle est en ligne avec la prévision en LFI et stable par rapport à 2017. L’IRSN bénéficie également d’une taxe affectée versée par les exploitants d’installations nucléaires de base, plafonnée à 62,5 M€ ; le montant de 0,3 M€ excédant ce plafond en 2018 a fait l’objet d’un reversement à l’État.
 
@@ -15602,7 +15194,6 @@ Le niveau des charges de l’exercice est stable entre le BI et l’exécution, 
  L’enveloppe de personnel, prévue à hauteur de 153,2 M€, s’élève à 149,1 M€, soit une variation de -4,1 M€ qui s’explique par une sous-exécution des emplois (-32 ETPT hors apprentis) imputable aux difficultés rencontrées pour le recrutement de spécialistes et aux délais d’habilitation, en partie compensée par la prise en compte en charge à payer de l’intéressement auparavant comptabilisée en provisions (+1,9 M€).
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
  Le montant des charges décaissables de l’enveloppe de fonctionnement, budgété à 113,0 M€, est réalisé à hauteur de 108,3 M€, soit un écart de -4,7 M€. L’écart est imputable à une sous-exécution  sur les périmètres suivants :
 
@@ -15649,7 +15240,6 @@ La ressource totale ainsi constituée est affectée aux emplois de 16,7 M€ qui
 - du remboursement des dettes financières, pour 1,8 M€, intégrant l’amortissement de l’emprunt contracté pour l’acquisition du bâtiment Triangle (0,5 M€), l’amortissement lié aux loyers financiers dans le cadre du contrat de PPP concernant le financement du bâtiment 01 (1,2 M€), et enfin les intérêts courus non échus (0,1 M€).
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 421 -->
 
 L’ensemble fait varier le fonds de roulement de +2,5 M€, contre la prévision d’unediminution de -0,9 M€ au BI.
 
@@ -15706,7 +15296,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p422-t126 pages=422 -->
 - **Unité** : (en milliers d’euros)
@@ -15761,7 +15350,6 @@ En matière d’engagement, 292 M€ d’AE ont été exécutés en 2018, soit 1
 Les dépenses en CP s’élèvent à 277 M€ en 2018, en écart de -4,2 M€ par rapport à la prévision du BI 2018, soit un taux d’exécution de 98,5 %, l’écart avec le BI s’expliquant par la sous-exécution de l’enveloppe de personnel (cf supra). Les crédits non consommés ont fait l’objet d’un transfert partiel vers l’enveloppe d’investissement à hauteur de
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2018 Recherche dans les domaines de l'énergie, du développement et de la OPÉRATEURS mobilité durables Programme n° 190 423 -->
 
 1,3 M€ au titre de la fongibilité asymétrique, définie à l’article 178 du décret GBCP et approuvée par le conseil d’administration, à raison d’un plafond équivalent à 2 % de l’enveloppe personnel, soit 3,0 M€ sur l’exercice 2018. Ces crédits supplémentaires ont notamment permis une exécution plus rapide des projets informatiques (dont projet de reprise d’activité informatique, acquisition de licences Microsoft).
 
@@ -15811,7 +15399,6 @@ Les opérations non budgétaires présentent un solde négatif de -7,5 M€ qui 
 Associées au solde budgétaire, ces opérations conduisent à une diminution de 5 M€ de la trésorerie de l’établissement en 2018.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Recherche dans les domaines de l'énergie, du développement et de la mobilité durables Programme n° 190 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p424-t149 pages=424 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15831,7 +15418,6 @@ Associées au solde budgétaire, ces opérations conduisent à une diminution de
 L’écart de réalisation de 32 ETPT par rapport à la prévision s’explique par des difficultés de recrutement au cours de l’année 2018, liées notamment aux tensions sur le marché de l’emploi pour les profils spécialisés recherchés par l’IRSN, qui n’ont pas permis de pourvoir l’ensemble des postes vacants.
 
 <!-- p. 425 -->
-<!-- entete-page: PROGRAMME 192 -->
 
 # Recherche et enseignement supérieur en matière économique et industrielle
 
@@ -15848,7 +15434,6 @@ L’écart de réalisation de 32 ETPT par rapport à la prévision s’explique 
 <!-- /sommaire -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -15881,7 +15466,6 @@ Au titre du FCE, les clusters Eurêka, consacrés à la R&D de filières industr
 Complémentaire des clusters Eurêka, l’initiative technologique conjointe ECSEL, qui s’inscrit dans le cadre du programme communautaire de R&D « Horizon 2020 », permet de cofinancer des projets portant sur l’ensemble de la filière des systèmes embarqués.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle RAPPORT ANNUEL DE PERFORMANCES Programme n° 192 427 -->
 
 L’autre axe prioritaire est aujourd’hui le développement des technologies du semi-conducteur, d’abord dans le cadre du programme national (doté d’un volet européen) « Nano 2017 » (2013 - 2017, certains travaux ayant été prolongés en 2018), portant sur les technologies de production les plus avancées de nanoélectronique, associant notamment STMicroelectronics et le CEA, avec le soutien des collectivités territoriales concernées et de l’État. Le montant total qui a été consacré à ce programme par l’État sur 5 ans est de 600 M€ (en 2018, le soutien a été de 22,3 M€, intégralement financés sur fonds de concours). Il permet à la France de conserver sa place parmi les leaders mondiaux et de maintenir l’excellence de la filière.
 
@@ -15912,7 +15496,6 @@ Il s’agit des écoles suivantes : Institut Mines Télécom (IMT), École natio
 L’année 2018 a été largement consacrée à consolidation de l’Institut Mines-Télécom dans son nouveau périmètre constitué de huit écoles : Télécom ParisTech, Télécom SudParis, Télécom école de management, Mines Saint-Etienne, Mines Alès, Mines Albi-Carmaux, Mines-Télécom Atlantique Bretagne Pays de la Loire et Mines-Télécom Lille
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 Douai, et à la nouvelle structuration du « groupe Mines-Télécom » constitué de l’Institut Mines-Télécom, de sa filiale sous statut de GIE Eurécom et de Mines ParisTech.
 
@@ -15949,7 +15532,6 @@ L’année 2018 a constitué le premier exercice plein d’occupation du nouveau
 Le GENES accueille aujourd’hui au sein de ses deux écoles environ 900 élèves, délivrant près de 300 diplômes et formant une trentaine de doctorants dans ses laboratoires de recherche.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle RAPPORT ANNUEL DE PERFORMANCES Programme n° 192 429 -->
 
 Par ailleurs, ce nouveau bâtiment permet au GENES de jouer pleinement son rôle d’établissement support de l’unité mixte de recherche CREST, créée avec le CNRS et l’École Polytechnique, qui, par sa taille et la qualité de ses travaux, joue un rôle important en matière de recherche scientifique en « data science » et en sciences économiques et sociales.
 
@@ -15970,7 +15552,6 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 - le développement de l’innovation qui est recherché par la poursuite de l’objectif n° 3 « Contribuer au développement des entreprises technologiquement innovantes ».
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 <!-- tableau id=p430-t182 pages=430 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -15992,7 +15573,6 @@ Les quatre objectifs de performance retenus dans le cadre du programme assurent 
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 431 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -16027,7 +15607,6 @@ Les pôles de compétitivité et le financement apporté par des projets de rech
 L’efficacité du dispositif est mesurée par l’indicateur 1.1. Cet indicateur a légèrement progressé par rapport à 2015 (34 points – donnée actualisée) pour s’établir à 37 points en 2016. Il devrait rester au même niveau ou légèrement progresser (>=37 points) sur la période 2017-2018. Pour rappel, l’indicateur est calculé à partir de données fiscales sur les comptes des entreprises qui ne sont disponibles qu’environ deux ans après la fin de l’exercice budgétaire concerné : les dernières données disponibles sont celles de l’année 2016.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -16064,7 +15643,6 @@ Commentaires techniques
 Source des données : consolidation des informations apportées par les établissements concernés (même périmètre que l’indicateur 2.1). Mode de calcul : Publications scientifiques de rang « A » annuelles, rapportées au nombre de chercheurs compté en ETP (NB : un enseignant chercheur est compté comme 0,5 ETP recherche).
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 433 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -16101,7 +15679,6 @@ L’indicateur est égal à la différence entre le taux de croissance de la pop
 L’indicateur a vocation à mesurer l’impact de l’intervention des dispositifs innovation de Bpifrance Financement sur le chiffre d’affaires (CA) quelques années après l’octroi de l’aide en comparant ce CA à celui d’entreprises « similaires » non aidées par un dispositif innovation de Bpifrance Financement. Un traitement par stratification de la population d’entreprises permet de garantir cette similitude en fonction des critères retenus.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### INDICATEUR 3.2 Taux de pérennité à trois ans des entreprises technologiques aidées par les écoles
 
@@ -16142,7 +15719,6 @@ Commentaires techniques
 Source des données : ensemble des écoles du programme sur la base du nombre d’élèves diplômés et d’une comptabilité analytique des coûts de l’établissement. Mode de calcul : L'année 2010 est prise comme année de référence (indicateur 100). Le coût unitaire en euros par étudiant est établi en divisant l’ensemble des ressources consacrées par les écoles à la formation (obtenues à partir de la comptabilité analytique) par le nombre total d’étudiants en formation (ingénieur, master, mastère spécialisé, doctorat, etc., hors auditeurs libres et stagiaires en formation continue non diplômante). L’indicateur de l’année N est obtenu à partir de celui en année N-1 en le multipliant par le rapport du coût par étudiant en année N (corrigé de l’inflation sur la base de l’indice des prix à la consommation pour l’ensemble des ménages) au coût par étudiant en année N-1.
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 192 435 -->
 
 ### INDICATEUR 4.2 Taux d’insertion des élèves diplômés des écoles après leur sortie de formation
 
@@ -16187,7 +15763,6 @@ Indicateur 4.3 : le montant des ressources propres, toutes activités confondues
 Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lors de la rédaction du PAP 2020.
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -16230,7 +15805,6 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 437 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -16265,7 +15839,6 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p438-t237 pages=438 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -16304,7 +15877,6 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 439 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -16354,7 +15926,6 @@ Les résultats des indicateurs 4.1 et 4.3 sont provisoires et seront ajustés lo
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES10
 
@@ -16381,20 +15952,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 441 -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 192 441 -->
 
 [^11]: 11 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -16447,7 +16014,6 @@ L’amendement n° II-21 du 21 novembre 2017 a induit deux modifications :
 L’amendement AN n° 315 du 13 décembre 2017 a procédé à une minoration de 213 000 € des crédits de titre 2 correspondant à l’impact sur la contribution au CAS « Pensions », du fait du décalage du calendrier de mise en œuvre du protocole « PPCR ». Cette minoration a été répartie ainsi entre les deux BOP : 196 163 € pour le Groupe Mines Télécom et 16 837 € pour le GENES.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 443 -->
 
 Le montant de la LFI 2018 s’est ainsi élevé à 738 557 054 € en AE et 778 677 598 € en CP, dont 105 362 546 € en titre 2.
 
@@ -16484,7 +16050,6 @@ Aucun virement n’est à signaler sur le programme 192 en 2018.
 Par arrêté du 19 novembre 2018, 32 M€ en AE et CP ont été ouverts au titre du fonds de concours n° 1-2-00339 « Financement des plans Nano 2017 et Nano 2022 par le PIA et le fonds pour l’innovation et l’industrie (EPIC BPI) », conformément à la convention signée entre l’État et la CDC le 22 décembre 2014 relative au programme d’investissement d’avenir (action : « Nano 2017 »).
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Fongibilité asymétrique
 
@@ -16527,7 +16092,6 @@ Le montant de la réserve de précaution appliquée au programme a été :
 2/ Minoré par un dégel, le 12 novembre 2018, de la réserve hors titre 2, afin de participer au financement de l’impasse constatée sur la ligne JEI (51,2 M€ de plus que les crédits disponibles avec la réserve à 3 %) de 15 230 028 € en AE et 16 433 645 € en CP.
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 445 -->
 
 <!-- tableau id=p445-t157 pages=445 -->
 - **Titre** : EMPLOIS ET DÉPENSES DE PERSONNEL
@@ -16567,7 +16131,6 @@ Entre 2017 et 2018, l'évolution de la consommation d'emplois à périmètre con
 - des corrections techniques (-3 ETPT).
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p446-t150 pages=446 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -16611,7 +16174,6 @@ Les autres départs sont ceux des titulaires qui ne sont pas inclus dans les deu
 Le nombre de départs constatés en 2018 est inférieur aux prévisions de départ indiquées dans le PAP 2018 (177 sorties), particulièrement pour les catégories A+, A et C (il est plus important que prévu en catégorie B). La différence vient du Groupe Mines Télécom, avec une évolution contrastée selon les types de départs : le nombre d'agents partis en retraite (qui tient compte des départs par limite d'âge prévus et des départs volontaires qui s'ajoutent en exécution) s'avère supérieur à la prévision ; en revanche, les autres départs sont moins élevés que les prévisions en raison du moindre nombre de détachements sortants.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 447 -->
 
 Les dates moyennes de sorties sont estimées au 16 juillet pour les agents de catégorie A+, au 10 juillet pour les agents de catégorie A, au 22 juillet pour les agents de catégorie B et au 17 juillet pour les agents de catégorie C.
 
@@ -16658,7 +16220,6 @@ Les écarts avec la prévision en LFI s'expliquent par différents facteurs : di
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Unités de mesures : Les unités de gestionnaires sont exprimées en personnes physiques. Les effectifs gérés sont exprimés en personnes physiques.
 
@@ -16673,7 +16234,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 53
 Le nombre d’apprentis du programme s’élève à 53, dont 30 pour le Groupe Mines Télécom et 23 pour le LNE.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 449 -->
 
 <!-- tableau id=p449-t138 pages=449 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -16745,7 +16305,6 @@ L’écart entre la LFI et l’exécution 2018 tient au fait que le montant de l
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élevée en 2018 à 73,8 M€, soit une exécution inférieure de 1,7 M€ à la LFI, en raison notamment :
 
@@ -16785,7 +16344,6 @@ L'indemnité dite de garantie individuelle de pouvoir d'achat, prévue par le d�
 Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et de sortie, ainsi que les coûts moyens globaux à l'issue de la gestion 2018. Ces coûts s’entendent charges patronales incluses, hors CAS « Pensions » et hors prestations sociales. Les coûts afférents aux rémunérations d’activité s’entendent hors charges patronales, hors CAS « Pensions » et hors prestations sociales.
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 451 -->
 
 Les coûts des sortants en catégories A+ et B sont conformes à la prévision. Ceux des catégories A et C sont plus élevés du fait de départs en retraite par limite d'âge.
 
@@ -16823,7 +16381,6 @@ Dans le cadre des CPER 2015-2020, l’Institut Mines-Télécom et ses écoles se
 Ces réalisations concernent à la fois des opérations d’investissements scientifiques ou de recherche industrielle tels XEMIS 2 : développement d’une caméra pour imagerie médicale, AVEROES : amélioration des robots sous-marins E-Drones, Climibio : études sur le changement climatique, la dynamique de l’atmosphère et les impacts sur la biodiversité et la santé humaine) ainsi que des opérations de construction des bâtiments d’enseignement, tel le campus « Les apprentis créatifs » (CREAPP) à Alès ou de rénovation de bâtiments existants.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p452-t165 pages=452 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -16853,7 +16410,6 @@ Ces réalisations concernent à la fois des opérations d’investissements scie
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 453 -->
 
 <!-- tableau id=p453-t161 pages=453 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -16889,7 +16445,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -16902,7 +16457,6 @@ Il est à noter que sur la consommation nette d’AE 2018 (690 784 097,5 M€), 
 La consommation effective en AE s’est élevée à 703,1 M€, soit un écart de près de 12,3 M€ par rapport à la consommation nette (690,8 M€). Cette différence s’explique d’une part par l’impact des retraits d’AE d’années antérieures hors tranches fonctionnelles (12,8 M€), qui viennent réduire la consommation nette, et d’autre part par un recyclage d’AE d’années antérieures initialement engagées sur le programme et recyclées en 2018 sur le fonds de concours rattaché au programme 192, à hauteur de 0,5 M€.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 455 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -16944,7 +16498,6 @@ Ces écoles emploient également des contractuels rémunérés par les établiss
 Les dépenses de fonctionnement regroupent des subventions pour charges de service public (catégorie 32) pour les écoles, opérateurs du programme.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p456-t140 pages=456 -->
 - **Titre** : Les subventions pour charges de service public (SCSP) versées aux opérateurs s’élèvent à 201 059 857 € en 2018. Elles sont réparties comme suit :
@@ -16990,7 +16543,6 @@ Les bourses allouées sur financement de l’État aux élèves de l’ENSAE et 
 Les dépenses d’intervention de la catégorie 64 (transferts aux autres collectivités) correspondent au financement du fonctionnement du GIP Grande école du numérique, inauguré le 3 octobre 2016. Ce GIP a pour objectif de répondre aux besoins d’emplois dans le secteur du numérique et de favoriser l’insertion sociale et professionnelle des jeunes, et plus largement tous publics en reconversion. Pour le fonctionnement du GIP, les crédits sont fournis par trois ministères, dont le ministère de l’économie et des finances (200 k€ en 2018).
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 457 -->
 
 <!-- tableau id=p457-t151 pages=457 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -17034,7 +16586,6 @@ Les dépenses fiscales rattachées au programme 192 qui contribuent principaleme
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Une subvention pour charge de service public de 21 568 742 € et une dotation en fonds propres de 2 496 000 € ont été versés au Laboratoire national de métrologie et d’essais (LNE), soit 24 064 742 € au total.
 
@@ -17084,7 +16635,6 @@ Depuis la création du dispositif en 2004, le nombre de bénéficiaires du dispo
 Conformément à la convention triennale 2018-2020, signée le 8 juin 2018 avec l’association JESSICA France, des montants de 5 000 000 € en AE et CP ont été engagés et payés.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 459 -->
 
 L’égalité entre la LFI 2018 (5 000 000 € en AE et CP) et l’exécution (5 000 000 € en AE et CP) résulte :
 
@@ -17132,7 +16682,6 @@ Conformément à l’article 5 de la convention conclue entre l’État et la CD
 L’action 3 (dépenses cumulées d’intervention et de fonctionnement) fait apparaître une consommation d’autorisations d’engagement de 127 973 889 € et de crédits de paiements de 220 644 459 €. En autorisations d’engagement (données nettes CHORUS), ce montant est inférieur de 12 316 159 € au montant effectif des engagements de l’État réalisés au cours de l’exercice 2018 (140 290 048 €). Cet écart s’explique par des mouvements sur des engagements juridiques des années antérieures (retraits et recyclages) qui viennent affecter la consommation CHORUS.
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Pour déterminer la consommation effective, il convient d’effectuer les retraitements suivants :
 
@@ -17183,7 +16732,6 @@ La dotation versée au FCE a permis principalement de financer :
 \1. Le programme « Nano 2017 » : Sur le fond de concours n° 1-2-00339 « Participation de la CDC au financement du programme Nano 2017 », renommé courant 2018 « Financement des plans Nano 2017 et Nano 2022 par le PIA et le fonds pour l’innovation et l’industrie (EPIC BPI) », les engagements ont porté sur 22,3 M€, sur les 33,6 M€ disponibles (dont 32 M€ rattachés au fonds de concours en 2018 et 1,6 M€ de reports de 2017 sur 2018), au titre du seul programme national. Les AE surnuméraires, n’ayant plus vocation à être consommées, ont fait l’objet d’une annulation en début de gestion 2019. Les travaux liés au programme Nano2017 sont désormais terminés.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle JUSTIFICATION AU PREMIER EURO Programme n° 192 461 -->
 
 #### 2. Les Initiatives Technologiques Conjointes (ITC) – ECSEL : 0 €
 
@@ -17236,14 +16784,12 @@ Les paiements effectués, d’un montant total de 220 644 459 €, se répartiss
 - RAPID : 39 963 701 €.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les projets ECSEL en cours (hors Nano) ont fait l’objet de paiements à hauteur de 4,3 M€, pour 8 projets. Les paiements réalisés au titre des clusters Eurêka portent sur 5,4 M€, dont 3,6 M€ pour des projets en microélectronique.
 
 Les paiements 2018 en titre 6 ont permis de couvrir les engagements de l’État contractés depuis 2006 et se sont répartis comme suit en € :
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 463 -->
 
 ## OPÉRATEURS
 
@@ -17282,7 +16828,6 @@ L’écart constaté entre la LFI 2018 (234 133 321€ en AE et CP) et l’exéc
 - un redéploiement de fin de gestion en direction de l’action 2du programme, incluant une partie de la réserve dégelée, à hauteur de 3 352 492 € en AE et CP, pour participer au complément de dotation à verser sur la ligne « jeunes entreprises innovantes ».
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -17320,7 +16865,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP 0 0
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 465 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -17346,7 +16890,6 @@ L’année 2018 a constitué le premier exercice plein d’occupation du nouveau
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -17401,7 +16944,6 @@ L’écart entre le budget initial 2018 et le compte financier se caractérise, 
 Hors dotations aux amortissements et provisions, les charges se sont élevées à 14 743 K€, contre 17 771 k€ prévus en budget initial.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 467 -->
 
 L’écart entre le budget initial 2018 et le compte financier se caractérise, sur les produits du compte de résultat, supérieurs de 240 K€ à la prévision, par :
 
@@ -17455,7 +16997,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p468-t124 pages=468 -->
 - **Unité** : (en milliers d’euros)
@@ -17505,7 +17046,6 @@ La diminution du montant des recettes budgétaires s'explique en grande partie p
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 469 -->
 
 <!-- tableau id=p469-t139 pages=469 -->
 - **Unité** : (en milliers d’euros)
@@ -17551,7 +17091,6 @@ Sur le titre 2 de l’État, la consommation en ETPT est de 124, sur la base des
 Les effectifs du GENES se sont établis à 128 ETP au mois de décembre 2018 et le schéma d’emplois de -2 ETP a été respecté.
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 ### Groupe Mines Télécom
 
@@ -17596,7 +17135,6 @@ Les effectifs du GENES se sont établis à 128 ETP au mois de décembre 2018 et 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 471 -->
 
 <!-- tableau id=p471-t131 pages=471 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -17649,7 +17187,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p472-t148 pages=472 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17697,7 +17234,6 @@ S’y ajoutent les éléments relatifs aux investissements (construction du nouv
 La lecture des recettes doit être réalisée globalement compte tenu des retraitements qui ont été effectués entre les lignes « autres financements publics » et « recettes propres » suite à l’intégration des écoles des mines. Compte tenu de ces éléments, la baisse qui est constatée en exécution sur l’ensemble de ces recettes, s’explique par le décalage dans la conclusion des contrats de recherche (cf. ci-dessus).
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 473 -->
 
 <!-- tableau id=p473-t151 pages=473 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17754,7 +17290,6 @@ La lecture des recettes doit être réalisée globalement compte tenu des retrai
 La moindre exécution des emplois par rapport au BI, notamment les emplois hors plafond, est à corréler au rythme de conclusion des contrats de recherche et aux décalages évoqués ci-avant. En ce qui concerne les emplois sur le T2, la sous-consommation constatée traduit l’impact du schéma d’emploi très contraint combiné à des difficultés de recrutement sur certaines fonctions.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 ### LNE - Laboratoire national de métrologie et d'essais
 
@@ -17791,7 +17326,6 @@ L’écart entre LFI 2018 et réalisation 2018 résulte notamment  :
 - d’un redéploiement de fin de gestion au bénéfice du LNE (86 895 €) pour financer une partie des dépenses d’apprentissage, en complément des crédits obtenus par décret de transfert du programme 148.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2018 Recherche et enseignement supérieur en matière économique et industrielle OPÉRATEURS Programme n° 192 475 -->
 
 ### COMPTE FINANCIER 2018 DE L’OPÉRATEUR
 
@@ -17840,7 +17374,6 @@ Les autres subventions correspondent à une subvention du ministère chargé de 
 Le compte de tiers (4 246 k€) se décompose en 2 786 k€ de fonctionnement pour les autres laboratoires nationaux de métrologie, de 1 700 k€ de subvention d’investissement pour les autres laboratoires nationaux de métrologie, de 2 424 k€ de subvention d’investissement pour le LNE enregistrée en compte de tiers dans l’attente d’être comptabilisée, et de – 2 664 k€ correspondant à la partie de subvention d’investissement comptabilisée et engagée par le LNE en 2018 pour investir (poste ressources de l’État du tableau de financement).
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Recherche et enseignement supérieur en matière économique et industrielle Programme n° 192 OPÉRATEURS PLR 2018 -->
 
 Concernant le tableau de financement abrégé, l’écart entre la prévision et la réalisation de la capacité d’autofinancement provient du résultat de l’établissement, meilleur qu’anticipé.
 
@@ -17884,7 +17417,6 @@ L’écart entre prévision et réalisation s’explique par la filialisation de
 Le nombre de contrats aidés s’élève à 30, qui se répartissent en 23 contrats d’apprentissage et 7 contrats de professionnalisation, et représentent 18 ETPT.
 
 <!-- p. 477 -->
-<!-- entete-page: PROGRAMME 191 -->
 
 # Recherche duale (civile et militaire)
 
@@ -17900,7 +17432,6 @@ Le nombre de contrats aidés s’élève à 30, qui se répartissent en 23 contr
 <!-- /sommaire -->
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Recherche duale (civile et militaire) Programme n° 191 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -17929,7 +17460,6 @@ Hors programme interministériel NRBC-E, on peut mentionner entre autres des tra
 Dans les autres domaines d’études la montée en maturité technologique de la mémoire embarquée permet désormais de passer aux phases de pré-industrialisation et industrialisation. 10 premières batteries Li-ion « vol » qualifiées pour un embarquement sur la constellation OneWeb ont été réalisées.
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Recherche duale (civile et militaire) Programme n° 191 479 -->
 
 Les versements de crédits en 2018 s’élèvent à 174,7 M€, en retrait de 4,8 M€ par rapport aux montants inscrits en LFI (179,5 M€). Cet écart s’explique par la non-levée de la réserve de précaution.
 
@@ -17940,7 +17470,6 @@ Les versements de crédits en 2018 s’élèvent à 174,7 M€, en retrait de 4,
 ### INDICATEUR 1.1 Proportion du montant de projets dont des retombées potentielles pour la défense ont été précisément identifiées
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Recherche duale (civile et militaire) Programme n° 191 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -17969,7 +17498,6 @@ L’indicateur mesurant la qualité et l’orientation des programmes de recherc
 L’écart entre la prévision et la réalisation (83 % pour une prévision initiale fixée à 87 %, actualisée à 86 % au titre du PAP 2019) s’explique principalement par des dépenses moindres que prévues sur les projets d’intérêt défense
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 481 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -18016,7 +17544,6 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -18055,7 +17582,6 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche duale (civile et militaire) Programme n° 191 483 -->
 
 <!-- tableau id=p483-t237 pages=483 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -18075,7 +17601,6 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 (*) y.c. FDC et ADP
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Recherche duale (civile et militaire) Programme n° 191 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -18096,7 +17621,6 @@ L’écart entre la prévision et la réalisation (83 % pour une prévision init
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 485 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -18141,7 +17665,6 @@ Les ressources initiales du programme ont été diminuées de 0,6 M€ en AE et 
 La loi de finances rectificative n°2018-1104 du 10 décembre 2018 a annulé le montant de la réserve de précaution du programme 191, soit 4,8 M€ en AE et CP.
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p486-t151 pages=486 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -18178,7 +17701,6 @@ La réserve de précaution (4,8 M€ en AE et CP) du programme 191 a été inté
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 487 -->
 
 <!-- tableau id=p487-t161 pages=487 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -18214,7 +17736,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -18260,7 +17781,6 @@ Concernant la thématique « Prise en charge médicale et dispositifs et produit
 - poursuite du développement et des tests pour des dispositifs jetables (« tickets détecteurs ») de détection biologique sur de nouvelles cibles.
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 489 -->
 
 <!-- tableau id=p489-t138 pages=489 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -18317,7 +17837,6 @@ L’action 2 concerne les recherches réalisées par le CEA sur les thématiques
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 L’écart entre la LFI et l’utilisation résulte de l’application des mesures en gestion :
 
@@ -18352,7 +17871,6 @@ Par ailleurs, comme indiqué supra, les premiers travaux conduits au titre du pl
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 491 -->
 
 <!-- tableau id=p491-t136 pages=491 -->
 - **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
@@ -18398,7 +17916,6 @@ En 2018, la participation de l’État dans le cadre de cette action a permis no
 - TELEMAK : démonstrateur technologique à usage dual pour les satellites de télécommunication nouvelle génération. Ce projet entre dans le cadre du programme défense de télécommunications spatiales SYRACUSE IV. TELEMAK consiste notamment à améliorer les performances des couvertures en bande Ka tout en développant une protection contre les interférences et les agressions, et à sécuriser les développements technologiques en cours sur les charges utiles avec un processeur numérique transparent. Ces pré-développements sont duaux et doivent répondre en particulier au marché croissant des satellites de télécommunication gouvernementaux mais aussi aux programmes commerciaux. En 2018, les travaux GEOLOC Ka portant sur la géolocalisation d’interférence se sont poursuivis.
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - TARANIS (Tool for the Analysis of RAdiation for lighNIng and Sprites): ce projet concerne l’étude du couplage atmosphère-ionosphère lors des épisodes orageux et utilise la plateforme de microsatellite Myriade. En 2018, les travaux de l’AIV (Assemblage Intégration Validation) de la charge utile se sont poursuivis et les essais de recette du satellite ont débuté.
 
@@ -18417,7 +17934,6 @@ Au titre des activités de recherche et technologie :
 Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans le domaine des systèmes orbitaux visant la recherche prospective et notamment les technologies de rupture, la préparation des projets futurs et le développement de la capacité d’expertise nationale. Ces études sont menées avec divers organismes de recherche institutionnels et l’industrie. En particulier des études ont été réalisées en 2018 dans les domaines des transmissions spatiales, des architectures spatiales ou encore de l’observation de la terre.
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 493 -->
 
 <!-- tableau id=p493-t151 pages=493 -->
 - **Titre** : DÉPENSES DE FONCTIONNEMENT
@@ -18467,7 +17983,6 @@ Par ailleurs, le programme 191 finance un grand nombre d’études de R&T dans l
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Recherche duale (civile et militaire) Programme n° 191 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### OPERATION STRATEGIQUE : RECHERCHE DUALE
 
@@ -18506,7 +18021,6 @@ Dans le domaine du stockage d’énergie, on peut noter la réalisation de 10 pr
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche duale (civile et militaire) Programme n° 191 495 -->
 
 <!-- tableau id=p495-t136 pages=495 -->
 - **Titre** : ENGAGEMENTS ET ECHEANCIERS DE PAIEMENT (EN M€)
@@ -18519,7 +18033,6 @@ Dans le domaine du stockage d’énergie, on peut noter la réalisation de 10 pr
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PROGRAMME 186 -->
 
 # Recherche culturelle et culture scientifique
 
@@ -18536,7 +18049,6 @@ Dans le domaine du stockage d’énergie, on peut noter la réalisation de 10 pr
 <!-- /sommaire -->
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Recherche culturelle et culture scientifique Programme n° 186 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -18563,7 +18075,6 @@ A travers la stratégie de recherche, le ministère s’est attaché à soutenir
 La coordination et la mise en cohérence transversales tant dans les services centraux que dans les établissements publics en relation avec les instances nationales de la recherche publique reposent sur le partenariat avec les grands acteurs de la recherche publique et de l’enseignement supérieur et notamment sur l’accord-cadre avec le Centre national de la recherche scientifique (CNRS), renouvelé le 21 avril 2016 pour 5 ans. Le ministère de la Culture a veillé à l'intégration de la recherche culturelle dans les dispositifs nationaux de soutien, comme les programmes de l'Agence nationale de la recherche (ANR) et les Programmes d’Investissements d’Avenir (PIA), en accompagnant les projets de Labex et d’Equipex et plus récemment d’Écoles universitaires de recherche (EUR), dont deux lauréats incluent des structures de recherche et de formation soutenues par le ministère de la Culture.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Recherche culturelle et culture scientifique Programme n° 186 499 -->
 
 En outre, le ministère de la Culture a été associé par le ministère chargé de la Recherche à l’élaboration des thématiques culturelles au sein du programme-cadre européen de recherche et d’innovation « Horizon 2020 ». Dans ce cadre, il a encouragé la participation de ses équipes de recherche à ce programme européen de recherche et d’innovation en soutenant des actions de veille sur les appels à projets européens et d’aide au montage de projets.
 
@@ -18602,7 +18113,6 @@ La programmation des expositions d’Universcience s’est déployée selon six 
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -18639,7 +18149,6 @@ Mode de calcul : Conformément au COP 2017-2020, le calcul de la moyenne pondér
 On calcule ici la part des visiteurs d’Universcience attribuant une note supérieure ou égale à 8 sur 10 à la qualité de la prestation offerte au cours de leur visite. Il s’agit d’un indicateur composite élaboré par l’établissement permettant de noter tous les aspects d’une visite ; l’enquête est conduite par un observatoire des publics sur des échantillons représentatifs, tout au long de l’année, sur les espaces de la Cité des sciences (Explora, Cités des enfants) et du Palais de la découverte. Source des données : Universcience, délégation à la stratégie et à la programmation (DSP).
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Recherche culturelle et culture scientifique Programme n° 186 501 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -18676,7 +18185,6 @@ La bonne performance des résultats s’explique notamment par l’augmentation 
 - des locations d'espaces (+0,4 M€ par rapport à 2017 ; +0,7 M€ comparé à la cible 2018), liée pour partie au développement de manifestations de plus grande envergure au centre des congrès.
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Recherche culturelle et culture scientifique Programme n° 186 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Ces résultats compensent partiellement les baisses suivantes :
 
@@ -18685,7 +18193,6 @@ Ces résultats compensent partiellement les baisses suivantes :
 - le chiffre d’affaires hors les murs (+0,15 M€ par rapport à 2017 et -0,53 M€ comparé à la cible 2018). Les écarts s’expliquent ici par un décalage d’encaissement de recettes d’ expositions hors les murs en 2019 pour deux opérations particulièrement importantes et programmées en 2018. La cible correspond à celle fixée lors de la conclusion du COP 2017-2020.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 503 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -18724,7 +18231,6 @@ Ces résultats compensent partiellement les baisses suivantes :
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -18755,7 +18261,6 @@ Ces résultats compensent partiellement les baisses suivantes :
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 505 -->
 
 <!-- tableau id=p505-t237 pages=505 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -18793,7 +18298,6 @@ Ces résultats compensent partiellement les baisses suivantes :
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Recherche culturelle et culture scientifique Programme n° 186 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -18840,7 +18344,6 @@ Ces résultats compensent partiellement les baisses suivantes :
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Recherche culturelle et culture scientifique Programme n° 186 507 -->
 
 <!-- tableau id=p507-t138 pages=507 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -18851,7 +18354,6 @@ Ces résultats compensent partiellement les baisses suivantes :
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -18892,7 +18394,6 @@ Il convient de préciser par ailleurs que 2,01 M€ étaient prévus au titre de
 Le tableau ci-dessous détaille, par action, le passage du PLF à la LFI :
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 509 -->
 
 <!-- tableau id=p509-t138 pages=509 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -18942,12 +18443,10 @@ Au titre du schéma de fin de gestion, l’intégralité des crédits constituan
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La différence entre la somme des subventions pour charges de service public inscrites dans la partie « Justification au premier euro » (JPE) et celle résultant des fiches contenues dans le volet « Opérateurs » s’élève à 308 K€ en AE et 313 K€ en CP. Cet écart résulte d’une part du versement depuis le programme 186 de subventions pour charges de service public à un opérateur ne faisant pas l’objet de fiche spécifique dans le volet « Opérateurs » (307 932 € versés en AE et en CP pour l’accomplissement des missions de l’Institut national d’histoire de l’art – INHA), et d’autre part d’une erreur d’imputation comptable en CP explicitée dans le volet « Justification au premier euro » pour un montant de 5 390 €.
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 511 -->
 
 <!-- tableau id=p511-t161 pages=511 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -18983,7 +18482,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -18994,7 +18492,6 @@ Les crédits de paiements consommés en 2018 pour couvrir des engagements antér
 Les engagements non couverts au 31 décembre 2018 (R6) s’élèvent à 1,35 M€ et s’inscrivent dans la poursuite du recul des engagements non couverts en fin d’exercice, déjà constaté ces dernières années. Ceux-ci atteignaient 4,69 M€ fin 2013, soit un apurement progressif de presque 71 %. Toutefois, cette faible baisse entre 2017 et 2018 semble démontrer qu’un effet de seuil pourrait être atteint. Il conviendra de vérifier cette hypothèse à la lecture de l’exécuté 2019. Les restes à payer les plus significatifs concernent la recherche en faveur du patrimoine (1,07 M€), dont 625 K€ correspondant aux dépenses afférentes au C2RMF, au DRASSM ou au LRMH.
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 513 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -19028,7 +18525,6 @@ Dépenses de fonctionnement autres que celles de personnel : 3,34 M€ en AE et 
 Le LRMH se consacre à l’étude scientifique des matériaux constitutifs des monuments historiques, de leurs phénomènes d’altération et des techniques utilisées pour les conserver, les restaurer et les mettre en valeur. Il intervient ainsi en soutien aux maîtres d'œuvre des restaurations (architectes en chef et conservateurs des monuments historiques, architectes des bâtiments de France, conservateurs des antiquités et objets d'art), aux maîtres d'ouvrages (conservateurs régionaux des monuments historiques, collectivités territoriales, propriétaires privés), comme aux restaurateurs, pour établir un constat d'état et un diagnostic des altérations observées, proposer les meilleures techniques à mettre en œuvre, définir les conditions de conservation les plus appropriées et enfin, améliorer la connaissance de l'œuvre dans sa composition, ses techniques et son histoire.
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La consommation des crédits du LRMH s’établit en 2018 à 0,64 M€ en AE et 0,54 M€ en CP. La consommation supérieure en AE par rapport à la LFI s’explique par des redéploiements de crédits prévus initialement en investissement pour la structure. Par ailleurs, le LRMH a contribué à hauteur de 0,07 M€ en AE et en CP au financement de l’accord-cadre conclu par le ministère de la Culture avec le CNRS. Ces crédits ont été transférés en gestion pour une délégation unique au CNRS en dépenses d’intervention. Le DRASSM est compétent pour l’ensemble des recherches archéologiques nécessitant le recours à la plongée. Il est chargé de la réglementation sur les recherches et les découvertes archéologiques sous-marines ainsi que de la mise en œuvre de la loi sur les biens culturels maritimes. L’exécution 2018 qui s’élève à 1,95 M€ en AE et 1,96 M€ en CP est supérieure à la prévision inscrite en LFI. Ces crédits ont notamment servi à la mise en œuvre des marchés et de l’entretien du bateau « André Malraux » dans le cadre des chantiers relatifs au déploiement d’éoliennes en mer. Le DRASSM a bénéficié de crédits complémentaires en cours de gestion par voie de fonds de concours, dans le cadre de ses activités de recherche. Le C2RMF a pour mission de mettre en œuvre, en liaison avec les conservateurs responsables des collections, la politique du service des musées de France en matière de recherche, de conservation préventive et de restauration des collections des musées de France. Il constitue et conserve une documentation sur les matériaux, les techniques et la restauration des œuvres des musées. Les crédits exécutés par le C2RMF en 2018 s’élèvent à 0,40 M€ en AE et 0,36 M€ en CP, soit une exécution des crédits légèrement inférieure à la prévision LFI. Cet écart s’explique principalement par la contribution du C2RMF à l’accord-cadre CNRS à hauteur de 0,05 M€ en AE et en CP. Les crédits de fonctionnement consommés au titre de la recherche patrimoniale, à hauteur de 0,25 M€ en AE et 0,21 M€ en CP, sont essentiellement dédiés à l’archéologie, à l’architecture et aux archives. Les crédits exécutés ont permis notamment le développement d’outils numériques pour la mise à disposition des fonds d’archives, l’organisation de divers séminaires ou la participation à des salons ou encore la prise en charge des frais de fonctionnement du Centre national de la préhistoire (CNP) à Périgueux. Les crédits de fonctionnement dédiés à la recherche transversale, d’un montant de 0,09 M€ en AE et 0,13 M€ en CP, ont permis de financer des travaux de recherche et de valorisation des sciences sociales et humaines ainsi que diverses études et publications principalement initiées par le département des études, des statistiques et de la prospective (DEPS) au secrétariat général du ministère dont l’étude sur les métiers des plasticiens en lien avec le Bureau de sociologie appliquée. Le ministère de la Culture a par ailleurs soutenu la diffusion des résultats de la recherche culturelle grâce à des colloques ou des publications comme la revue « Culture et Recherche ». L’exécution 2018 est inférieure aux crédits ouverts en LFI en raison du report de plusieurs opérations n’ayant pu être menées en 2018. Les crédits non consommés à ce titre ont notamment permis de verser un complément exceptionnel de subvention à Universcience dans le cadre du schéma de fin de gestion du programme.
 
@@ -19039,7 +18535,6 @@ Les dépenses en subvention pour charges de service public s’élèvent en 2018
 Les dépenses effectuées en faveur de l’Institut national de recherches archéologiques préventives (INRAP) s’élèvent à 0,35 M€ en AE et en CP, soit une exécution inférieure à la LFI 2018 après application de la réserve de précaution du fait d’un besoin en fonctionnement moindre constaté sur cet exercice. Les crédits non consommés à ce titre ont ainsi été redéployés au profit du financement de l’accord-cadre CNRS en soutien aux actions et projets collectifs de recherche ainsi qu’à la participation de l’établissement aux unités mixtes de recherche du CNRS.
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 515 -->
 
 En matière de recherche patrimoniale, les écoles nationales supérieures d’architecture (ENSA) ont bénéficié de 1,01 M€ en AE et 1,02 M€ en CP pour assurer le fonctionnement de leurs laboratoires de recherche, soit une exécution conforme à la LFI après application de la réserve de précaution. L’Institut national d’histoire de l’art (INHA) a été financé en 2018 à hauteur de 0,31 M€ en AE et en CP, dans le cadre de la réalisation des programmes concernant l’histoire de l’art, les archives de l’archéologie, l’histoire du goût, l’histoire de l’architecture, la mise en place d’outils de recherche et de valorisation des travaux (publications, expositions, outils numériques, etc.). 0,17 M€ en AE et en CP versés au titre de la recherche dans les domaines de l’art et de la création ont permis de soutenir la recherche culturelle au sein des écoles nationales d’art. La consommation est supérieure à la prévision inscrite en LFI du fait de l’allocation de moyens supplémentaires (+ 0,14 M€ en AE et en CP) depuis deux exercices, destinés au renforcement de la recherche dans les écoles d’art. Ces moyens ont été budgétés en crédits d’intervention (titre 6) et exécutés en dépenses de fonctionnement des écoles d’art (catégorie 32).
 
@@ -19057,7 +18552,6 @@ Les dépenses d’investissement concernent l’équipement lourd et l’équipe
 Après retraitement des erreurs d’imputation mentionnées dans le tableau, les dépenses d’investissement de l’action 01 s’élèvent à 0,64 M€ en AE et en CP. L’exécution des crédits d’investissement du C2RMF est supérieure en AE à la LFI 2018. Les crédits complémentaires, issus de redéploiements depuis les crédits de la direction générale des patrimoines, ont contribué au renouvellement du matériel et à l’entretien des équipements scientifiques (acquisition notamment d’un spectromètre, d’un chromatographe, ou d’une source de rayon X). Après ré-imputation de 0,03 M€ en CP, exécutés par erreur en catégorie 52, l’exécution du DRASSM s’élève à 0,23 M€ en AE et 0,27 M€ en CP. Cette consommation supérieure à la LFI s’explique par la mise à disposition en gestion 2018 de crédits supplémentaires ayant permis l’acquisition de matériel de haute technologie notamment un gradiomètre, ainsi que le renouvellement du matériel électronique indispensable aux chercheurs). Les dépenses d’investissement du LRMH s’élèvent en 2018 à 0,07 M€ en AE et 0,08 M€ en CP. La sous-consommation s’explique par un certain nombre d’opérations qui n’ont pu être réalisées en 2018 et a permis un redéploiement des crédits non consommés pour assurer la contribution du SCN à l’accord-cadre CNRS (voir supra). A noter par ailleurs que 0,06 M€ non consommés en AE ont fait l’objet d’un report sur l’exercice 2019 (reports dit AENE).
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p516-t151 pages=516 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -19079,7 +18573,6 @@ Les crédits exécutés ont notamment permis le financement de la subvention de 
 Ces crédits ont notamment été utilisés pour subventionner l’Institut de recherche et de coordination acoustique/musique (IRCAM) à hauteur de 0,75 M€ en AE et en CP. Fondé par Pierre Boulez, l’IRCAM est associé au Centre national d’art et de culture Georges Pompidou (CNAC-GP) et constitue aujourd’hui l’un des plus grands centres de recherche publique au monde se consacrant à la création musicale et à la recherche scientifique dans le domaine de la musique. Il développe ses trois axes – création, recherche et transmission – autour de résidences de compositeurs, d’un festival, de tournées en France et à l’étranger. Partenaire de nombreuses universités et entreprises internationales, ses recherches couvrent un spectre très large : acoustique, traitement du signal, informatique (langages, temps réel, bases de données, interfaces homme/machine), musicologie ou encore cognition musicale. Ses travaux trouvent des applications dans d’autres domaines artistiques comme le multimédia, les arts plastiques ou le spectacle vivant, ainsi que des débouchés industriels (industries culturelles, télécommunications, informatique, automobile et transports, etc.). L’IRCAM s’est aujourd’hui imposé comme le principal pôle européen de recherche sur la création musicale. Quant aux actions et projets de recherche menés par les écoles territoriales d’art, le montant s’élève à 0,14 € en AE et 0,13 M€ en CP, et celles en faveur des processus de l’art et de la création artistique à 0,13 M€ en AE et en CP.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Recherche culturelle et culture scientifique Programme n° 186 517 -->
 
 A noter que la direction générale de la création artistique a également participé au financement de l’accord-cadre CNRS à hauteur de 0,06 M€ en AE et en CP.
 
@@ -19096,7 +18589,6 @@ Ces crédits d’intervention sont en grande partie réservés aux programmes tr
 - le projet « Elfe » en partenariat avec l’institut national d’études démographiques (INED) qui constitue la première étude longitudinale française consacrée au suivi des enfants, de la naissance à l’âge adulte, sous l’angle des sciences sociales, de la santé et de l’environnement (0,17 M€ en AE=CP).
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Recherche culturelle et culture scientifique Programme n° 186 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p518-t162 pages=518 -->
 - **Titre** : ACTION N° 03 Culture scientifique et technique
@@ -19142,7 +18634,6 @@ Ces crédits ont ainsi permis à Universcience de poursuivre sa contribution au 
 Le détail de l’activité de cet établissement public est présenté dans le volet « Opérateurs » du rapport annuel de performances.
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2018 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 519 -->
 
 ## OPÉRATEURS
 
@@ -19192,12 +18683,10 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP -5 -5
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2018 -->
 
 Le plafond d’emplois arrêté par la LFI 2018 est de 1046 ETPT (-5 ETPT). En exécution 2018, l’opérateur compte 1015 ETPT, dont 1006 sous plafond et 9 hors plafond, dont 7 apprentis. L’écart constaté entre la prévision des emplois et la réalisation est consécutif à de la vacance frictionnelle. .
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2018 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 521 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -19230,7 +18719,6 @@ Le contrat de performance d'Universcience portant sur la période 2017-2020 a é
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2018 -->
 
 L’écart entre la LFI et l’exécution 2018 s’explique, en ce qui concerne le programme 186, par une reventilation de la subvention pour charges de service public (SCSP) vers la subvention d’investissement (dotation initiale nette de gel, de 5,2 M€). Cette opération permise par la diminution du taux de mise en réserve au niveau du programme avait vocation à financer le schéma directeur de rénovation et d’aménagement (SDRA) du Grand Palais. Faute de circuit financier direct entre Universcience et la Réunion des musées nationaux Grand-Palais (RMN-GP), assurant la maîtrise d’ouvrage de la rénovation, un reversement du programme 186 à la la RMN-GP de 4,4 M€ a été opéré au titre de la participation d’Universcience au SDRA, ce qui a porté la subvention d’investissement d’Universcience à 863 k€. Un complément de subvention d’investissement d’1 M€ relatif au financement du SDRA a enfin été versé à Universcience en fin de gestion 2018. Les dotations versées par le programme 224 ont permis, d’une part, de contribuer au financement du projet FabLab à l’école sélectionné dans le cadre d’un appel à projets en matière d’éducation artistique et culturelle (100 k€) et d’autre part, l’organisation d’une manifestation relative à l’accessibilité (10 k€).
 
@@ -19273,7 +18761,6 @@ L’écart entre la LFI et l’exécution 2018 s’explique, en ce qui concerne 
 Fin 2018, l’établissement présente un résultat bénéficiaire de 4,1 M€, en amélioration de 8,5 M€ par rapport au budget initial (BI) 2018 (- 4,4 M€ M€). Le décalage de plusieurs projets relatifs à l’offre culturelle (expositions) et aux investissements, ainsi qu’une maîtrise des charges liées aux fonctions-supports expliquent la variation en exécution des charges de fonctionnement (- 4 %) et des dépenses d’investissement (- 13 %). Le total des produits de l’exercice 2018s’élève à 141,6 M€, en augmentation de 2 %par rapport au BI 2019. Cette augmentation résulte notamment d’une progression significative des ressources propres de l’établissement (recettes de billetterie +1,4 M€). La capacité d’autofinancement (CAF), structurellement à un niveau élevé, s’établit à 8,4 M€ contre 5,2 M€ en 2017 (+62 %). La trésorerie a fait l’objet d’un prélèvement de 10,8 M€ lié au financement des investissements et s’élève désormais à 73,5 M€. Le fonds de roulement, amoindri de 5,9 M€, s’établit, après financement des investissements, à 71,2 M€.
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2018 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 523 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -19342,7 +18829,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 13 624 9 396
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Recherche culturelle et culture scientifique Programme n° 186 OPÉRATEURS PLR 2018 -->
 
 Pour l’exercice 2018, le solde budgétaire s’élève à -9,4 M€ (-7,9 M€ hors sinistre). Il est supérieur de 4,2 M€ par rapport au solde prévisionnel du budget initial 2018, qui s’établissait à -13,62 M€. Cet écart s’explique notamment par le report de certains projets d’investissements (-34 %), et par une baisse des dépenses de fonctionnement (-11 %) liée pour partie à une maîtrise des dépenses et à des décalages d’expositions et de projets qui se répercutent à la fois sur les recettes et les dépenses.
 
@@ -19384,7 +18870,6 @@ Le compte financier 2018 révèle une baisse des recettes propres par rapport au
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2018 Recherche culturelle et culture scientifique OPÉRATEURS Programme n° 186 525 -->
 
 <!-- tableau id=p525-t149 pages=525 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -19404,7 +18889,6 @@ Le compte financier 2018 révèle une baisse des recettes propres par rapport au
 Le plafond d’emplois arrêté par la LFI 2018 est de 1046 ETPT (-5 ETPT). En exécution 2018, l’opérateur compte 1015 ETPT, dont 1006 sous plafond et 9 hors plafond, dont 7 apprentis. L’écart constaté entre la prévision des emplois et la réalisation est consécutif à de la vacance frictionnelle. .
 
 <!-- p. 527 -->
-<!-- entete-page: PROGRAMME 142 -->
 
 # Enseignement supérieur et recherche agricoles
 
@@ -19421,7 +18905,6 @@ Le plafond d’emplois arrêté par la LFI 2018 est de 1046 ETPT (-5 ETPT). En e
 <!-- /sommaire -->
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Enseignement supérieur et recherche agricoles Programme n° 142 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -19440,7 +18923,6 @@ La priorité est donnée à la réussite des élèves et étudiants, à leur ins
 Concernant la recherche et le transfert de technologie, les enjeux mondiaux de sécurité alimentaire et d’approvisionnement en eau, le réchauffement climatique et les exigences sanitaires et environnementales croissantes rendent nécessaires l’évolution des systèmes agricoles et alimentaires et le soutien au développement durable des territoires ruraux. L’ensemble du réseau des établissements d’enseignement supérieur, de recherche, et de développement agricoles est mobilisé pour contribuer à la mise en œuvre du projet agro-écologique pour la France, dans le cadre du plan « enseigner à produire autrement ». Il s’agit notamment de développer un nouveau modèle agricole performant sur les plans économique, sanitaire, écologique et social. Ceci tout en continuant d’assurer et  de renforcer les missions d’innovation et de transfert des établissements publics de l’enseignement technique agricole.
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles RAPPORT ANNUEL DE PERFORMANCES Programme n° 142 529 -->
 
 Dans ce but, les interventions du programme dans le domaine de la recherche ont notamment porté en 2018 sur :
 
@@ -19462,7 +18944,6 @@ Dans ce but, les interventions du programme dans le domaine de la recherche ont 
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -19494,7 +18975,6 @@ Chez les vétérinaires, la quasi totalité de ceux entrés dans la vie active s
 Les paysagistes entrés dans la vie active sont 93 % à être en emploi un an après leur sortie. Ils se distinguent par une part importante de travailleurs indépendants.
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Enseignement supérieur et recherche agricoles Programme n° 142 531 -->
 
 Le stage de fin d’études est en tête des moyens d’accès au 1er emploi, devant les sites internet spécialisés dans l’emploi et les relations personnelles. Quand on considère uniquement les apprentis, l’entreprise d’apprentissage arrive en tête des moyens d’accès au 1er emploi.
 
@@ -19525,7 +19005,6 @@ Le Coût Unitaire de Formation par Étudiant (CUFE) ressort ainsi à 14 041 € 
 Le cas de la filière paysagiste est spécifique : du fait des faibles effectifs d'élèves, la moindre variation se traduit immédiatement sur le CUFE et entraîne d’importantes variations inter-annuelles. La réforme du diplôme (entrée dans le dispositif LMD) a eu un impact sur le nombre d'élèves. De ce fait, le CUFE paysagiste ne redeviendra réellement significatif qu'à partir de 2019.
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Enseignement supérieur et recherche agricoles Programme n° 142 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -19550,7 +19029,6 @@ Source des données : IRSTEA.
 L'indicateur sera disponible début avril. Toutefois, les informations provisoires obtenues dans le cadre de la tutelle de l'établissement laissent penser que la cible restera atteinte, dans la fourchette souhaitée, de 20 à 25 % des publications.
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 533 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -19589,7 +19067,6 @@ L'indicateur sera disponible début avril. Toutefois, les informations provisoir
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -19620,7 +19097,6 @@ L'indicateur sera disponible début avril. Toutefois, les informations provisoir
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 535 -->
 
 <!-- tableau id=p535-t237 pages=535 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -19647,7 +19123,6 @@ L'indicateur sera disponible début avril. Toutefois, les informations provisoir
 (*) y.c. FDC et ADP
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Enseignement supérieur et recherche agricoles Programme n° 142 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -19684,7 +19159,6 @@ L'indicateur sera disponible début avril. Toutefois, les informations provisoir
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Enseignement supérieur et recherche agricoles Programme n° 142 537 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES12
 
@@ -19717,7 +19191,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^13]: 13 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -19764,7 +19237,6 @@ Les crédits hors titre 2 ont fait l'objet de mouvements suivants intervenus en 
 - transfert de crédits d'un montant de 29 167€ en AE et en CP à partir du programme 148 « Fonction publique », par le décret de transfert n° 2018-663 du 26 juillet 2018 portant transfert de crédits correspondant au financement de l'apprentissage dans la fonction publique d’État.
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 539 -->
 
 <!-- tableau id=p539-t151 pages=539 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -19812,7 +19284,6 @@ Les crédits du titre 2 n'ont fait l'objet d'aucun dégel ou gel complémentaire
 Le plafond d'emplois du programme 142 « Enseignement supérieur et recherche agricoles » a été exécuté à hauteur de 100 %, avec une consommation de 2 789 équivalents temps plein travaillé (ETPT) pour un plafond fixé à 2 788 ETPT en LFI 2018. La colonne « Corrections techniques » permet de prendre en compte les éléments ayant une conséquence sur la consommation du plafond d'emplois mais qui ne relèvent pas de l'impact des schémas d'emplois 2017 et 2018 tels que des recrutements d'apprentis.
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 La consommation du plafond d'emplois liée aux apprentis représente 12 ETPT en 2018 sur le programme 142. Ces emplois étaient intégralement portés par le plafond d'emplois du programme 215 en LFI.
 
@@ -19857,7 +19328,6 @@ Les entrées sont supérieures aux prévisions (279 entrées effectives contre 1
 Les 2 746 ETPT inscrits dans la catégorie « Opérateurs » correspondent aux personnels en poste dans les établissements d’enseignement supérieur agricole et de recherche.
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 541 -->
 
 Les 43 ETPT (42 ETP au 31/12/2018) imputés dans la catégorie « Autres » correspondent également à des personnels affectés dans ces établissements mais qui ne sont pas imputés dans leurs dotations. Il s'agit notamment des emplois de chef de projet ou de doctorant (22 ETPT et 27 ETP au 31/12/2018) ainsi que des apprentis (12 ETPT et 7 ETP au 31/12/2018). Par ailleurs, cette catégorie comprend également les agents de l'Institut agronomique, vétérinaire et forestier de France (IAVFF) (9 ETPT et 8 ETP au 31/12/2018).
 
@@ -19900,7 +19370,6 @@ Nombre d’apprentis pour l’année scolaire 2017-2018 14
 Des allocations d'aide au retour à l'emploi (ARE) ont été versées à hauteur de 0,31 M€ et ont concerné 69 bénéficiaires (contre 0,29 M€ pour 41 bénéficiaires prévus en LFI 2018).
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p542-t141 pages=542 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -19952,7 +19421,6 @@ En 2018, le montant total des dépenses de personnel (hors CAS Pensions) est de 
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 543 -->
 
 Les écarts constatés entre la prévision et la réalisation s'expliquent notamment par la faiblesse des flux d'entrée et de sortie et donc par l'impact des corps d'appartenance des agents concernés. En outre, une part importante de ces flux s'effectuant par la voie de la mobilité, les coûts moyens varient en fonction de la situation individuelle des agents concernés.
 
@@ -19996,7 +19464,6 @@ Les autres mesures catégorielles sont gérées suivant des orientations minist�
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p544-t165 pages=544 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -20031,7 +19498,6 @@ Les autres mesures catégorielles sont gérées suivant des orientations minist�
 Le programme a également versé des frais de gestion au CNOUS et des frais de la licence à l'ABES. Ces versements ont été effectués par erreur en catégorie 32.
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 545 -->
 
 <!-- tableau id=p545-t161 pages=545 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -20067,7 +19533,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -20088,7 +19553,6 @@ L'estimation de 10 M€ d'AE non couverts par des CP au 31 décembre 2018 corres
 - la rénovation du campus de l'ENSP pour 0,8 M€ hors CPER
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 547 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -20133,7 +19597,6 @@ Ces crédits ont été exécutés au titre de la médecine préventive dans les 
 Les établissements supportant des charges particulières dues au recrutement d’élèves fonctionnaires en formation initiale (AgroParisTech, AgroSup Dijon et ENGEES) bénéficient d’un financement spécifique qui intègre, notamment, le remboursement des droits de scolarité et les frais de déplacement en stage.
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### CAS pensions des emplois gagés du supérieur : AE = 310 041 € CP = 310 041 €
 
@@ -20178,7 +19641,6 @@ Les étudiants de l’enseignement supérieur agricole peuvent bénéficier de b
 Financement des établissements supérieurs sous contrat : AE = 22 514 139 € CP = 22 514 139 € En application des articles R. 813-63 à R. 813-66 du code rural et de la pêche maritime, les établissements d’enseignement supérieur agricole privés peuvent passer avec l’État un contrat quadriennal destiné à financer une partie des filières de formation d’ingénieurs qu’ils mettent en œuvre.
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 549 -->
 
 L’aide financière de l’État versée au titre des contrats, prévue par le décret n°2009-791 du 23 juin 2009 relatif aux contrats entre l’État et les établissements d’enseignement supérieur agricole privés, se compose d’une part fixe, correspondant à un nombre d’heures d’enseignement pris en compte par le contrat, multiplié par un coût théorique horaire, et d’une part variable, correspondant à la réalisation d’objectifs dans les domaines de l’enseignement, la recherche, le transfert, la valorisation et le développement international. L’aide financière versée a permis de couvrir la part fixe et la part variable fixées au contrat.
 
@@ -20221,7 +19683,6 @@ Ces investissements s'inscrivent dans le cadre des contrats de plan État-Régio
 - Le solde (1,7 M€ en AE et 0,5 M€ en CP) a été réparti entre les autres établissements.
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Enseignement supérieur et recherche agricoles Programme n° 142 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Par ailleurs, 88,56 M€ d’AE ont été reportés de 2017 sur 2018 pour le projet d’installation de l’Institut des sciences et industries du vivant et de l’environnement (AgroParisTech) dans le cadre de l’opération de Saclay. Ces AE ont été demandées au report sur la gestion 2019 et restent réservées.
 
@@ -20267,7 +19728,6 @@ Pour assurer ces missions, le ministère charge l’INRA de conduire des actions
 Les crédits inscrits en LFI à hauteur de 1,50 M€ ont été ramenés à 1,47 M€ en application de mesures budgétaires.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles JUSTIFICATION AU PREMIER EURO Programme n° 142 551 -->
 
 ### Formation par la recherche : AE = 3 438 677 € CP = 3 438 677€
 
@@ -20300,7 +19760,6 @@ Afin de stimuler l’innovation, en application de la loi n°2006-11 du 5 janvie
 Des éléments complémentaires figurent dans la partie « Opérateurs » (ACTA/ACTIA) de ce rapport annuel de performance.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2018 -->
 
 ## OPÉRATEURS
 
@@ -20351,7 +19810,6 @@ Prévision Réalisation
 Schéma d’emplois 2018  en ETP 0 0
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 553 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -20387,7 +19845,6 @@ Le financement 2018 de l’ACTA par le programme 776 s’élève à 6,47 M€ en
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2018 -->
 
 <!-- tableau id=p554-t158 pages=554 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -20437,7 +19894,6 @@ L’écart entre le compte financier et le tableau de financement de l’État s
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 555 -->
 
 <!-- tableau id=p555-t131 pages=555 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -20489,7 +19945,6 @@ Avertissement
 (1) La réalisation 2017 reprend la présentation du RAP 2017. (2) La prévision 2018 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2018 ou, le cas échéant, en Loi de finances rectificatives 2018.
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2018 -->
 
 ### Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -20536,7 +19991,6 @@ La mise en œuvre de la loi n° 2014-1170 du 13 octobre 2014 d’avenir pour l�
 <!-- /tableau -->
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 557 -->
 
 Les écarts constatés entre la LFI 2018 et son exécution s’expliquent essentiellement par l’annulation de crédits sur le programme 142.
 
@@ -20583,7 +20037,6 @@ Les établissements constatent en SCSP les subventions octroyées dans le cadre 
 Le compte de résultat 2018 fait ressortir une exécution légèrement inférieure à la prévision en ce qui concerne les charges et les produits. Le taux d'exécution des charges est de 96 % par rapport au budget initial. Le compte de résultat affiche un résultat bénéficiaire (+6,8 M€) alors que la prévision budgétaire conduisait à un léger bénéfice (0,3 M€). Face à des charges conformes à la prévision et une masse salariale maîtrisée bien que dotée d’une forte rigidité, les établissements ont perçu une avance en 2018 sur des projets d'investissements débutant en début d'année 2019 expliquant l'écart entre prévision et exécution sur les subventions de l’État. Un décalage temporel est constaté dans la perception des produits issus des conventions de recherche, en raison des aléas liés à la réalisation des travaux, nécessitant une reprogrammation sur l’année suivante.
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2018 -->
 
 ### Tableau de financement abrégé 2018
 
@@ -20630,7 +20083,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2018 Enseignement supérieur et recherche agricoles OPÉRATEURS Programme n° 142 559 -->
 
 ### Dépenses par destination 2018
 
@@ -20682,7 +20134,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 16 237
 Le solde budgétaire excédentaire constate pour partie des avances faites pour des travaux dont l’opération de l’ENVA évoquée précédemment ainsi que des régularisations de fonds perçus en 2017 et comptabilisés budgétairement en 2018. Les établissements d'enseignement supérieur agricoles publics mènent l’essentiel de leurs investissements dans le cadre des contrats de plan État-Région. Ceux-ci sont conditionnés par le déroulé, le suivi et l'acceptation des tiers que sont les collectivités régionales. Leurs processus internes induisent régulièrement des opérations de reprogrammation d'une année sur l'autre sur le plan financier. L'impact sur l'exercice 2018 concerne essentiellement l'ENVA, Bordeaux
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Enseignement supérieur et recherche agricoles Programme n° 142 OPÉRATEURS PLR 2018 -->
 
 Science Agro et l'ENVT. Ces opérations ont fait l'objet d'une déprogrammation aux budgets rectificatifs des établissements pour une reprogrammation sur l'exercice 2019.
 

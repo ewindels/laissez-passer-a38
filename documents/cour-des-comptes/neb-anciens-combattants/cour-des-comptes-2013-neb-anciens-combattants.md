@@ -72,7 +72,6 @@ La mission est composée de trois programmes. Le programme 169, qui porte les cr
 - Le programme 167 « liens entre la nation et son armée » recouvre les politiques concourant à l’esprit de défense et à la relation entre la nation et les forces armées. Il s’articule autour de l’organisation de la « journée défense et citoyenneté » (JDC), et la politique de mémoire.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 - Le programme 169, « reconnaissance et réparation en faveur du monde combattant », correspond au dispositif de solidarité déployé en faveur du monde combattant. C’est un programme d’intervention. Il concerne pour l’essentiel la reconnaissance de la qualité de pensionné et d’ancien combattant ou de victime de guerre et la mise en œuvre des droits et avantages accordés aux pensionnés et anciens combattants et victimes de guerre. Ce programme est doté, pour l’immense majorité, de crédits liés à des dépenses au caractère obligatoire correspondant, d’une part, à la retraite du combattant et, d’autre part, à la pension militaire d’invalidité. Cette caractéristique limite les marges de manœuvre en gestion.
 
@@ -88,7 +87,6 @@ La mission est composée de trois programmes. Le programme 169, qui porte les cr
 Les dépenses fiscales de la mission sont rattachées au seul programme 169. L’essentiel des dispositifs fiscaux est centré sur le régime appliqué aux anciens combattants et est estimé à 505 M€ pour 2013. Il faut y ajouter les exonérations de charges sociales, notamment sur la retraite du combattant, les mutuelles et les rentes versées aux orphelins, qui représentent 147 M€. Au total, ces exonérations représentent 21,3 % des crédits de paiement 2013 et portent les moyens financiers affectés aux anciens combattants à 3,714 Md€.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 5 -->
 
 #### Appréciation d’ensemble sur la gestion budgétaire
 
@@ -105,7 +103,6 @@ Enfin, si la gestion 2013 s’est déroulée de manière correcte, il faut relev
 Pour le programme 158, les rentes versées aux victimes de la barbarie et des mesures antisémites sont dispensées de l’impôt sur le revenu par application de l’article 81 du CGI qui exonère les pensions et retraites servies en vertu des dispositions du code PMIVG. Or ce code ne mentionne pas les dispositifs de rentes financés par le programme 158, ce qui les exclurait de jure du champ de l’exonération. Il est souhaitable que cette situation soit régularisée.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 4 - Taux d’actualisation des rentes du programme 158 : Les rentes versées en application du décret n° 2000-657 du 13 juillet 2000 et du décret n° 2004-751 du 27 juillet 2004 connaissent une revalorisation annuelle de 2,5% depuis 2009. Ce taux ne correspond ni à l’évolution du PIB ni au niveau de l’inflation et, dans le contexte actuel, doit être considéré comme très favorable.
 
@@ -122,7 +119,6 @@ L’exécution des programmes montrent que les crédits ouverts et les dépenses
 1/ Modifications de périmètre intervenues en 2012 et transferts de crédits La maquette budgétaire par action et sous-action n’est pas modifiée dans la loi de finances initiale (LFI) 2013. En 2014, des modifications de structure budgétaire au sein du programme 167 sont annoncées par le ministère.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 7 -->
 
 ##### 2/ Les hypothèses de budgétisation
 
@@ -143,7 +139,6 @@ Pour les rentes existantes au 1er janvier 2013 : Les prévisions 2013, établies
 La détermination du montant des rentes est élaborée sur la base du nombre de crédits-rentiers vivants et deux campagnes de certification de vie sont réalisées par l’ONAC chaque année. Il est également tenu compte de la revalorisation de 2,5% des rentes. Enfin, pour les dispositifs relatifs aux orphelins, il faut souligner que la pyramide des âges des bénéficiaires ne permet pas de prévoir une sortie massive du dispositif et aucune forclusion n’est annoncée.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - Programme 167 : Les dépenses de fonctionnement prévues sur le P167 correspondent d’une part au coût estimé de l’organisation de la Journée « Défense et citoyenneté » (750 000 jeunes), et d’autre part aux dépenses relatives à la politique de mémoire, qui comprennent :
 
@@ -160,7 +155,6 @@ Les dépenses d’intervention (11,2 M€) Ces dépenses concernent le montant d
 - La retraite du combattant (action 1, sous-action 11) : La dotation a pratiquement doublé sur la période 2000-2012, traduisant essentiellement l’impact des mesures de décristallisation en 2004 et 2007 et l’attribution régulière de points supplémentaires depuis 2005. Le nombre de points est ainsi passé de 35 en 2005 à 48 points depuis le 1er juillet 2012. La dotation inscrite dans la LFI 2013 au titre de la retraite du combattant s’élève donc à 821,8M€ soit une augmentation de 19 M€ (2,4 %) par rapport à la LFI 2012.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 9 -->
 
 Il n’y a pas d’évolution dans la méthodologie développée au titre de la retraite du combattant. L’estimation est basée sur la dépense prévisionnelle 2012 et la prise en compte de l’extension en année pleine de l’augmentation du point d’indice de la retraite du combattant (44 à 48 points soit 72 M€), des sorties/entrées du dispositif (sortie estimées à 55 500 pensionnés contre 12 300 entrées) et des revalorisations du  point PMI (+ 4,78 M€).
 
@@ -181,7 +175,6 @@ Au total, en PBI, la dépense prévisionnelle est de 849,1 M€ dont 831,9 M€ 
 - L’action sociale en faveur du monde combattant (action 3, sous-action 34) : La subvention attribuée à l'ONAC-VG pour la mise en œuvre de son action sociale en faveur de ses ressortissants augmente de 0,5 M€ en 2013 pour s’établir à 20,6 M€. Dans cette enveloppe, 5 M€ sont destinés à l'allocation différentielle versée aux conjoints survivants qui a vu son plafond porté à 900 € mensuels
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - Les subventions en faveur des opérateurs ONAC-VG et INI (action 3, sous-action 35 et sous-action 36) : La subvention pour charges de service public de l'ONAC-VG a été reconduite en 2013 pour un montant de 57,47 M€. La subvention de l'Institution nationale des invalides (INI), fixée à 12,3 M€, a légèrement diminué.
 
@@ -204,7 +197,6 @@ Par ailleurs, deux gels supplémentaires sont intervenus en début de gestion 20
 - -0,4 M€ en AE et en CP sur le P167 ;
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 11 -->
 
 - -3 M€ en AE et -37,9 M€ en CP sur le P169
 
@@ -221,7 +213,6 @@ Pour le programme 158, le montant inscrit en LFI prend en compte la charge annue
 Enfin, la fin de gestion 2013 n'a pas fait l'objet de dépenses anticipées au titre de 2014.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## II - LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -248,7 +239,6 @@ Au total, les économies cumulées de masse salariale réalisées de 2010 à 201
 Pour la CIVS, la masse salariale consommée a été de 1,5 M € pour une dotation de 1,9 M €, soit 0,4 M € de crédits disponibles fin 2013.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 13 -->
 
 ### B – Les dépenses des opérateurs
 
@@ -267,7 +257,6 @@ L’INI conduit également depuis 2009 une politique de réduction de ses effect
 Les crédits de fonctionnement de l’INI, soit 35,764 M€, correspondent au total des charges de fonctionnement de l’établissement (charges de personnels, de fonctionnement, y compris les charges calculées).  Comme pour l’ONACVG, une part notable de la croissance des charges de fonctionnement est consécutive à l’augmentation du taux de contribution des pensions civiles affectée aux opérateurs (68,59 % en 2012, 74,28 % en 2013), sans aucune compensation.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t274 pages=14 -->
 - **Titre** : C - Les dépenses fiscales
@@ -288,7 +277,6 @@ Aucune dépense fiscale n'a été supprimée en 2013 et, selon le ministère, le
 Les documents budgétaires ne font pas apparaître les finalités de ces dispositifs fiscaux, dont il faut souligner qu’ils représentent 505 M€, soit 18% des crédits budgétaires de la mission. Certains d’entre eux sont particulièrement onéreux et leur justification est peu évidente. Leur performance ne peut être appréciée et leur finalité n’est pas explicitée. Ainsi, l’octroi d’une demi-part supplémentaire aux anciens combattants et à leurs veuves de plus de 75 ans (DFI n° 110103), extension du quotient familial à une population peu concernée par celui-ci et ne pouvant justifier de charges de famille effectives, pourrait soulever des interrogations.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 15 -->
 
 A cela s’ajoute des exonérations de prélèvements sociaux :
 
@@ -315,7 +303,6 @@ Les crédits de titre 6 du programme 167 portent sur une politique mémorielle q
 - Pour les Pensions PMIVG, le résultat de la gestion montre une sous-consommation de 15,57 M€ de la LFI, alors même que le nombre de pensionnaires augmente de 970. Il semble nécessaire, à l’avenir, d’affiner la prévision, même si les sommes en jeu sont modestes au regard des dotations tout en sachant qu’il n’y a pas de marges budgétaires.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t354 pages=16 -->
 |  | montant (M€) | effectif |
@@ -333,7 +320,6 @@ Cette situation a permis de dégager des moyens financiers au profit de la retra
 - Retraite du combattant : La dotation LFI 2013 pour l’action 1 sous-action 11 « Retraite du combattant » s'élève à 821,3 M€. Le programme 169 a consommé 823,5 M€ sur cette action, et le reliquat de dépenses du CAS Pensions a été couvert par un avoir détenu par le programme 169 auprès du CAS P au titre des gestions antérieures. En début de gestion 2013, le montant de l’avoir était estimé à 30 M€ dont 12,8 M€ au titre des PMI et 17,2 M€ au titre de la retraite du combattant.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 17 -->
 
 <!-- tableau id=p017-t189 pages=17 -->
 |  | dépenses totales | dépense P169 | utilisation de l'avoir au CAS Pension (*) |
@@ -349,7 +335,6 @@ Cette situation a permis de dégager des moyens financiers au profit de la retra
 Cette situation appelle les commentaires suivants : - Concernant la dotation inscrite en LFI, elle a été déterminée de manière insuffisante puisqu’elle est 10,6 M€ inférieure à la budgétisation initiale. - Il a été nécessaire de recourir à la totalité de l’avoir du CAS (28 M€) au profit de la seule retraite du combattent. Il n’y a donc plus de marge de manœuvre sur le CAS pour 2014. - Les dépenses totales sont de 852 M€ pour une LFI de 838,5 M€ soit un dépassement de 13,5 M€. Ce dépassement n’est pas véritablement justifié alors même que les retraités effectivement recensés sont inférieurs de 703 par rapport à la prévision initiale. En toute logique, il aurait dû apparaitre une mesure d’économie liée à un effet volume mais il est vraisemblable que les arrérages dus aux nouveaux entrants ont entrainé un surcoût non budgété. Le recours à la quasi-totalité de l’avoir sur le CAS Pensions, permise notamment par une sous-consommation des retraites PMIVG, a permis de mener à son terme la gestion, mais il n’y a plus de marge pour 2014. A l’avenir, il est impératif que le ministère construise plus finement ses prévisions de dépenses et en assure un suivi en liaison avec l’ONACVG, en charge de la liquidation, et le service des retraites de l’Etat (SRE). Il est vrai que le dispositif de mise en paiement de cette allocation, qui se partage entre la DRHMD, les DRFIP, l’ONACVG et le SRE, sans qu’un responsable soit clairement identifié, est complexe et ne facilite pas le suivi de l’exécution. Cette situation est aggravée par une réglementation peu claire et une connaissance imparfaite des ayant-droits.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 3/ Le programme 158
 
@@ -370,7 +355,6 @@ La mission interministérielle Anciens combattants, mémoire et liens avec la Na
 Une dégradation significative de l’indicateur relatif au délai de traitement d’un dossier de pension militaire d’invalidité a été relevée en
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE ANCIENS COMBATTANTS MEMOIRE ET LIENS AVEC LA NATION 19 -->
 
 2011 et 2012 ; depuis il y a eu une légère  amélioration. Pour autant l’indicateur 101 « Délai moyen de traitement d’un dossier de pension militaire d’invalidité » révèle que les délais d’instruction d’un dossier de retraite, aujourd’hui assurée par la DRHMD, est supérieur à un an, ce qui n’est pas acceptable.
 
@@ -387,7 +371,6 @@ Les recommandations de 2012 portaient sur les points suivants :
 - Recommandation 3 : Transfert du reliquat d’emplois figurant sur le P167 : elle s’inscrit dans la perspective de la réforme du traitement budgétaire de la masse salariale de 2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - Recommandation 4 : Le dispositif de performance doit être établi de façon à constituer un véritable instrument de pilotage de la dépense publique, couvrir la majorité des crédits et être utilisé plus systématiquement par le responsable de programme.
 

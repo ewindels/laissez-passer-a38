@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -91,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Crédits non répartis
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -120,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Crédits non répartis Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -147,7 +143,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -178,7 +173,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PROGRAMME 551 -->
 
 ### PROGRAMME 551
 
@@ -194,7 +188,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -219,7 +212,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Provision relative aux rémunérations publiques RÉCAPITULATION DES CRÉDITS Programme n° 551 13 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -242,7 +234,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p014-t226 pages=14 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -255,7 +246,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Provision relative aux rémunérations publiques JUSTIFICATION AU PREMIER EURO Programme n° 551 15 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -281,7 +271,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 2
 - Le déploiement du forfait mobilité durable pour inciter les agents à effectuer les trajets domicile-travail en mobilité douce.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -307,7 +296,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 2
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 552 -->
 
 # Dépenses accidentelles et imprévisibles
 
@@ -325,7 +313,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 2
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -350,7 +337,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 2
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -373,7 +359,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 2
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p020-t226 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -386,7 +371,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 2
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -412,7 +396,6 @@ En projet de loi de finances pour 2020, le montant de la dotation est fixé à 4
 La différence de 300 M€ entre AE et CP est liée à la constitution d'une provision spécifique en AE uniquement destinée à faire face à des besoins d'engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors des éventuelles prises à bail privées des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu'elles peuvent résulter des décisions urgentes de relocalisation de certaines administrations, à l'initiative des bailleurs ou de l'administration, lorsqu'une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises sur la période récente. La signature d'un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement 6 ou 9 ans, et dans certains cas 10, voire 25 ans.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 

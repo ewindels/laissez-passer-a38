@@ -50,7 +50,6 @@ Assemblée nationale (16ème législ.) : 1272, 1404 et T.A. 149
 Sénat : 816 (2022-2023) et 26 (2023-2024)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -82,7 +81,6 @@ Sénat : 816 (2022-2023) et 26 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - • Article 14 Mieux orienter l’épargne salariale vers des fonds d’investissements à visées sociale ou environnementale — p. 87
@@ -98,7 +96,6 @@ Sénat : 816 (2022-2023) et 26 (2023-2024)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 # L’ESSENTIEL
 
@@ -135,7 +132,6 @@ Cet accord, qui comprend 36 articles, est structuré en cinq chapitres :
 [^1]: 1 Medef, CPME et U2P 2 CFDT, FO, CFE-CGC et CFTC. La CGT n’est pas signataire de l’accord.
 
 <!-- p. 6 -->
-<!-- entete-page: - 6 - -->
 
 Le Gouvernement s’est engagé à assurer une transposition fidèle et complète des mesures de l’ANI. Pour celles qui nécessitent une transposition législative, il a présenté un projet de loi le 24 mai 2023, adopté par l’Assemblée nationale en première lecture le 29 juin dernier.
 
@@ -164,7 +160,6 @@ La commission a donc adopté cet article, qui assure une transposition fidèle d
 [^1]: 1 Sur les 171 branches suivies par le ministère du travail. Source : étude d’impact du projet de loi.
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 Toutefois, la commission a supprimé l’article 1er bis qui prévoit que les branches professionnelles établissent, avant le 31 décembre 2024, un bilan de leur action en faveur de la promotion et de l’amélioration de la mixité des emplois. Elle a considéré que le droit actuellement en vigueur et les stipulations de l’ANI constituent une base suffisante pour que les branches engagent les travaux sur la mixité des emplois demandés par les signataires de l’accord.
 
@@ -200,7 +195,6 @@ Les outils de partage de la valeur peinent à se diffuser dans les petites et mo
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 Les signataires de l’ANI ont donc souhaité que ces entreprises puissent mettre en place plus facilement et plus systématiquement des dispositifs de partage de la valeur au profit de leurs salariés.
 
@@ -215,7 +209,6 @@ Alors que l’ANI prévoit explicitement que « cette obligation entrera en vigu
 - Afin de favoriser le développement de la participation dans les entreprises qui atteignent le seuil de 50 salariés, la commission a adopté l’article 4 qui supprime le report de trois ans de l’obligation de mettre en place la participation pour les entreprises qui appliquent déjà un accord d’intéressement.
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 - L’article 5 transpose la volonté exprimée dans l’ANI de mettre en place nouveau dispositif de partage de la valeur en cas d’augmentation exceptionnelle du bénéfice net fiscal de l’entreprise. Cet article prévoit ainsi d’imposer aux entreprises d’au moins 50 salariés, qui disposent d’un délégué syndical, de définir, par le biais de leurs accords de participation ou d’intéressement, une augmentation exceptionnelle du bénéfice ainsi que les modalités du partage de la valeur qui en découlera le cas échéant. La commission a approuvé la précision apportée par l’Assemblée nationale concernant les critères qui peuvent être retenus dans la définition d’une augmentation exceptionnelle du bénéfice (taille de l’entreprise, secteur d’activité, bénéfice des années précédents), en ce qu’ils permettent de sécuriser juridiquement ce dispositif.
 
@@ -228,7 +221,6 @@ La prime de partage de la valeur (PPV) peut être versée une fois par an à cha
 - des seules cotisations sociales lorsqu’elle est versée à compter du 1er juillet 2022 aux salariés dont la rémunération excède 3 Smic et à compter du 1er janvier 2024 à l’ensemble des salariés quel que soit leur niveau de rémunération. Elle est donc soumise dans ce cas à la CSG, à la CRDS, à l’impôt sur le revenu, à la taxe sur les salaires et au forfait social pour les entreprises de plus de 250 salariés.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 <!-- tableau id=p010-t119 pages=10 -->
 - **Titre** : Distribution de la prime de partage de la valeur (2022-2023)
@@ -252,7 +244,6 @@ La commission a donc adopté l’article 6, qui assure une transposition fidèle
 - La commission a adopté l’article 8 qui prévoit que les sommes perçues au titre de la prime de partage de la valeur et de la prime de partage de la valorisation de l’entreprise pourront être affectées à un plan d’épargne d’entreprise ou à un plan d’épargne retraite.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 ## IV. SIMPLIFIER LES MODALITÉS D’ATTRIBUTION DES OUTILS DE
 
@@ -275,7 +266,6 @@ D’une part, elle a supprimé l’article 9 bis qui prévoit que lorsque la dé
 D’autre part, elle a supprimé l’article 10 bis, qui précise que les critères de performance retenus dans le calcul de l’intéressement collectif des salariés peuvent contenir des critères de responsabilité sociale et environnementale de l’entreprise (RSE). Cette possibilité est déjà permise par le droit en vigueur, et employée par des entreprises qui prennent par exemple en compte la performance énergétique ou la réduction des déchets dans le calcul de l’intéressement.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## V. DÉVELOPPER L’ACTIONNARIAT SALARIÉ
 
@@ -294,7 +284,6 @@ Enfin, la commission a supprimé l’article 16 qui propose que le Gouvernement 
 Réunie le mercredi 11 octobre 2023 sous la présidence de Philippe Mouiller, la commission des affaires sociales a adopté le projet de loi modifié par 23 amendements du rapporteur.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -319,7 +308,6 @@ Les branches professionnelles ont toutefois pour obligation de définir une clas
 [^1]: 1 3° et 4° du II de l’art. L. 2261-22 du code du travail.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 En matière de classification, les stipulations des conventions de branche priment sur l’accord d’entreprise et sur le contrat de travail, sauf stipulations plus favorables1. L’employeur est donc tenu de se conformer à la classification de la convention collective qui lui est applicable en prenant en compte les fonctions réellement exercées par le salarié2.
 
@@ -360,7 +348,6 @@ Elle définit cinq filières :
 [^1]: 1 Art. L. 2253-1 et L. 2254-1 du code du travail. 2 Voir notamment Cass., ch. soc., 6 oct. 2016, 15-17-119 ; Cass., ch. soc., 23 nov. 2017, 16-13.429.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 - filière 5 : entretien et maintenance (technique, informatique …).
 
@@ -377,7 +364,6 @@ convention collective des entreprises d’architecture (extrait)
 Source : Convention collective nationale des entreprises d’architecture du 27 février 2003 (avenant du 14 décembre 2017 relatif à la classification)
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 Afin que les grilles de classification s’adaptent aux évolutions des métiers, des qualifications et des rémunérations, le code du travail impose aux branches professionnelles d’examiner au moins une fois tous les cinq ans la nécessité de réviser les classifications.
 
@@ -400,7 +386,6 @@ En outre, il est à noter que le code du travail n’impose pas aux branches de 
 [^1]: 1 Réponses de services du ministère du travail au questionnaire du rapporteur.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 Selon l’étude d’impact du projet de loi1, au 5 avril 2023, 35 % des 171 branches suivies par le ministère du travail, couvrant plus de 5 000 salariés, ont révisé leurs grilles de classification durant ces cinq dernières années mais seulement 13,5 % d’entre elles ont procédé à une refonte totale de leurs grilles de classification. Parmi les branches du secteur général :
 
@@ -425,7 +410,6 @@ Les organisations signataires demandent aux partenaires sociaux dans les branche
 [^1]: 1 Étude d’impact, page 21.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 Poursuivant l’objectif de transposer l’article 3 de l’ANI, le présent article prévoit qu’une négociation en vue de l’examen de la nécessité de réviser les classifications en prenant en compte l’objectif d’égalité professionnelle entre les femmes et les hommes et de mixité des emplois est ouverte avant le 31 décembre 2023 au sein des branches n’ayant pas procédé à cet examen depuis plus de cinq ans.
 
@@ -448,7 +432,6 @@ C’est à ce titre que les signataires de l’accord national interprofessionne
 Le rapporteur partage pleinement les objectifs poursuivis par les signataires de l’ANI. Si le code du travail prévoit déjà que les branches doivent examiner au moins tous les cinq ans la nécessité de réviser leurs classifications, le présent article impose à celles qui n’ont pas procédé à cet examen depuis plus de cinq ans d’ouvrir à cette fin une négociation avant le 31 décembre 2023.
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 Le rapporteur soutient donc le dispositif proposé, qui assure une transposition fidèle des stipulations de l’accord et qui imposera aux branches de se saisir à court terme de l’enjeu des classifications.
 
@@ -475,7 +458,6 @@ Cet article propose que les branches professionnelles établissent, avant le 31 
 L’article 4 de l’ANI énumère ainsi les obligations de négociation sur l’égalité professionnelle entre les femmes et les hommes posées par le code du travail, tant au niveau de la branche que de l’entreprise, et prévoit que « afin d’avancer sur les questions d’égalité professionnelle entre les femmes et les hommes, les branches professionnelles lanceront, en lien avec leurs observatoires prospectifs des métiers et des qualifications de branche ou inter-branches lorsqu’ils existent, des travaux sur la mixité de leurs métiers pour favoriser une représentation équilibrée des femmes et des hommes dans l’ensemble des métiers de leur champ, afin d’accompagner les entreprises de leur secteur pour mieux prendre en compte ces enjeux. Les organisations signataires considèrent qu’il convient d’apprécier les niveaux de rémunérations au regard non seulement des classifications mais aussi des métiers repères. »
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 - Le présent article entend transposer dans la loi cet article 4 de l’ANI. Il a été introduit par l’adoption de trois amendements identiques de Mmes Michèle Peyron, Anne Bergantz et M. François Gernigon lors de l’examen du projet de loi en commission. Il a été modifié en séance publique par deux amendements rédactionnels du rapporteur.
 
@@ -486,7 +468,6 @@ Il dispose que les organisations liées par une convention de branche ou, à dé
 Il propose en outre, comme le prévoit l’article 4 de l’ANI, que les travaux des branches soient conduits en lien avec les observatoires prospectifs des métiers et des qualifications. Aux termes de l’article 31-3 de l’accord national interprofessionnel du 22 février 2018 relatif à l’accompagnement des évolutions professionnelles, l’investissement dans les compétences et le développement de l’alternance, « l’observatoire prospectif des métiers et des qualifications (OPMQ) constitue un outil technique paritaire d’information, de connaissance et d’analyse des besoins prioritaires des entreprises permettant aux branches professionnelles de conduire une politique d’emploi et de formation professionnelle. Il permet également d’anticiper les évolutions de l’emploi et des métiers, et d’alimenter les politiques nationales d’emploi et de formation. » Cet observatoire est placé sous l’autorité de la commission paritaire nationale emploi et formation professionnelle ou, à défaut, de l’instance paritaire politique désignée par la branche professionnelle.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 ## II - La position de la commission
 
@@ -503,7 +484,6 @@ Pour ces raisons, la commission a adopté l’amendement COM-13 du rapporteur te
 ## La commission a supprimé cet article.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 # TITRE II : FACILITER LA GÉNÉRALISATION DES
 
@@ -528,7 +508,6 @@ Le principe de non-substitution trouve un tempérament dans le cas où douze moi
 [^1]: 1 Ordonnance n° 86-1134, du 21 octobre 1986, relative à l’intéressement et à la participation des salariés aux résultats de l’entreprise et à l’actionnariat des salariés. 2 Art. L.242-1 du code de la sécurité sociale pour le régime général, L. 131-6 du même code pour travailleurs indépendants non agricole et L. 731-14, L. 731-15 et L. 741-10 du code rural et de la pêche pour les personnes respectivement non salariées et salariées des professions agricoles. 3 Cass. soc., 10 mai 2007, n° 05-45.676, M. Doh Appelinto Tomety c/ Association du Foyer nancéien du jeune travailleur, FS-P+B, à propos de l’abondement du plan d’épargne entreprise. 4 Cass. 2e civ., 8 octobre 2009, nº 08-16.970. 5 Art. L. 3312-4 du code du travail.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 - La justification du principe de non-substitution en matière de partage de la valeur au sein de l’entreprise est double :
 
@@ -557,7 +536,6 @@ Ainsi, l’adoption d’un accord d’intéressement n’aurait pas entraîné d
 [^1]: 1 Art. L. 3312-4 du code du travail. 2 Art. L. 3332-13 du code du travail. 3 Art. 1er de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. 4 Guadalupe, Maria, Camille Landais, et David Sraer. « Que faut-il attendre des mécanismes de partage de la valeur ? », Notes du conseil d’analyse économique, vol. 79, no. 4, 2023, pp. 1-12. 5 Noélie Delahaie et Richard Duhautois, « L’impact des dispositifs collectifs de partage des bénéfices sur les rémunérations en France. Une analyse empirique sur la période 1999-2007 », 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 Plus récemment, l’Insee a cherché à évaluer l’effet de la prime exceptionnelle pour le pouvoir d’achat (PEPA) sur les salaires selon plusieurs méthodes1 :
 
@@ -582,7 +560,6 @@ Son troisième alinéa étend à la participation le principe de non-substitutio
 [^1]: 1 Etienne Frel-Cazenave et Fabien Guggemos, « Prime exceptionnelle de pouvoir d’achat en 2019 : entre hausse des salaires et aubaine pour les entreprises », Insee, Insee Références, juillet 2020
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 ## II - La position de la commission
 
@@ -609,7 +586,6 @@ Le recours aux dispositifs de participation demeure avant tout facteur de la tai
 [^1]: 1 Dares, Participation, intéressement et épargne salariale en 2020, n° 19, avril 2022, p.2.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 Le moindre recours aux dispositifs de participation dans les entreprises de moins de cinquante salariés s’explique en partie par le fait qu’opter pour un tel dispositif revient à se voir imposer le droit commun de la participation, qui ne prend par définition pas en compte la spécificité de leur activité. En effet :
 
@@ -642,7 +618,6 @@ Avec :
 [^5]: 5 Inspection générale des finances et inspection générale des affaires sociales, Mission d’évaluation – diagnostic sur les dispositifs d’épargne salariale, décembre 2013.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 Explication : cette formule peut se comprendre comme traduisant la volonté d’attribuer à la participation une quote-part (0,5) du bénéfice fiscale après impôt après avoir rémunéré les capitaux propres (𝐵𝐵−0,05 × 𝐶𝐶) et en proportion du poids des
 
@@ -677,7 +652,6 @@ Le II précise que seuls les accords de participation conclus au niveau de l’e
 [^1]: 1 Article L. 3322-9 du code du travail. 2 Article L. 3322-6 du code du travail.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 Le III impose aux branches d’ouvrir d’ici le 30 juin 2024 une négociation visant à mettre en place un tel régime de participation pour les entreprises de moins de 50 salariés. Faute d’initiative de la partie patronale, la négociation s’engage dans les quinze jours à compter de la demande d’une organisation salariale représentative de la branche.
 
@@ -700,7 +674,6 @@ Cependant, et conformément à la tradition sénatoriale, le rapporteur a propos
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Article 3 Expérimentation de la généralisation des dispositifs de partage de la
 
@@ -733,7 +706,6 @@ La participation est mise en place :
 [^1]: 1 Art. L. 3322-1 du code du travail. 2 Art. L. 3322-6 du code du travail.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 - Institué par l’entreprise à titre facultatif, l’intéressement1 a pour objet d’associer collectivement les salariés aux résultats ou aux performances de l’entreprise. Il présente un caractère aléatoire et résulte d’une formule de calcul liée à ces résultats ou performances. Toute entreprise qui satisfait aux obligations incombant à l’employeur en matière de représentation du personnel peut instituer, par voie d’accord ou par décision unilatérale de l’employeur, un intéressement collectif des salariés.
 
@@ -748,7 +720,6 @@ Ces dispositifs bénéficient d’un régime social et fiscal incitatif, tant po
 [^1]: 1 Art. L. 3311-1 à L. 3315-5 du code du travail. 2 Art. L.3332-1 à L. 3332-28 du code du travail. 3 Art. L. 3324-10 et R. 3324-22 du code du travail 4 Art. L. 3334-1 à L. 3334-16 du code du travail
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Régime social et fiscal des dispositifs de partage de la valeur
 
@@ -779,7 +750,6 @@ aux salariés
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Source : Ministère du travail, du plein emploi et de l’insertion
 
@@ -790,7 +760,6 @@ Elle peut être versée par l’employeur une fois par an à chaque salarié, da
 [^1]: 1 Les caractéristiques de ce dispositif sont détaillées dans le commentaire de l’article 6.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 ## 2. Malgré des mesures de simplification, les outils de partage de la valeur sont peu développés dans les petites entreprises
 
@@ -807,7 +776,6 @@ La loi ASAP du 7 décembre 2020 a simplifié l’adhésion à un accord d’int�
 [^1]: 1 Loi n° 2018-1203 du 22 décembre 2018 de financement de la sécurité sociale pour 2019. 2 Loi n° 2020-1525 du 7 décembre 2020 d’accélération et de simplification de l’action publique. 3 Loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d’autres mesures urgentes ainsi qu’au retrait du Royaume-Uni de l’Union européenne. 4 Loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 Malgré ces mesures incitatives, les outils de partage de la valeur peinent à se diffuser dans les petites et moyennes entreprises, en particulier celles de moins de 50 salariés, comme le montrent les tableaux ci-après.
 
@@ -846,7 +814,6 @@ Part des salariés ayant reçu de la participation, de l’intéressement ou un 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Part des entreprises ayant versé une prime exceptionnelle de pouvoir d’achat
 
@@ -882,7 +849,6 @@ Cette obligation entrera en vigueur au 1er janvier 2025. Pour l’appréciation 
 Les sommes versées dans ce cadre ouvrent droit au régime social et fiscal de la participation.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 Les dispositions prévues aux articles 6 et 7 du présent accord sont mises en place à titre expérimental pour une durée de 5 ans à compter de la signature du présent accord. Un bilan paritaire de sa mise en œuvre sera conduit au plus tard 6 mois avant la fin de cette période, notamment afin de mesurer l’impact de cette mesure sur la couverture des entreprises et des salariés des entreprises de moins de 50 salariés par un accord de participation, un accord d’intéressement, le versement d’une PPV ou la mise en place de PEE et de PER. Afin de faciliter la réalisation de ce bilan qualitatif et quantitatif, il est demandé aux services du Ministère du Travail de réaliser un suivi annuel des accords dans les entreprises de moins de 50 salariés.
 
@@ -905,7 +871,6 @@ Le III prévoit que l’obligation introduite par le présent article entre en v
 [^1]: 1 Défini selon les modalités prévues au 1° de l’article L. 3324‑1 du code du travail. 2 En application des articles L. 3322‑1 à L. 3322‑5 du code du travail. 3 Mentionné à l’article L. 3323‑6 du code du travail. 4 Mentionné à l’article L. 3312‑1 du même code 5 Mentionné aux articles L. 3332‑1, L. 3333‑2, L. 3334‑2 et L. 3334‑4 du code du travail ou à l’article L. 224‑13 du code monétaire et financier selon les modalités prévues aux articles L. 3332‑11 et L. 3334‑6 du code du travail et L. 224‑20 du code monétaire et financier. 6 Mentionnée à l’article 1er de la loi n° 2022‑1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat, modifié par l’article 6 du présent projet de loi. 7 Entreprises individuelles créées sur le fondement de l’article L. 526‑5‑1 du code de commerce, dans sa rédaction antérieure à la loi n° 2022‑172 du 14 février 2022 en faveur de l’activité professionnelle indépendante, ou de l’article L. 526‑22 du code de commerce.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Enfin, le IV propose que le Gouvernement remette au Parlement un rapport d’évaluation des dispositions prévues par le présent article au plus tard six mois avant le terme de l’expérimentation. Un suivi annuel de l’application des dispositions du présent article devra être transmis aux organisations syndicales et patronales représentatives au niveau national interprofessionnel.
 
@@ -928,7 +893,6 @@ Un amendement rédactionnel du rapporteur a également été adopté, ainsi qu�
 L’Assemblée nationale a adopté cet article ainsi modifié.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## III - La position de la commission
 
@@ -949,7 +913,6 @@ La commission a également adopté deux amendements COM-16 et COM-17 de précisi
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Article 3 bis Expérimentation de la généralisation des dispositifs de partage
 
@@ -976,7 +939,6 @@ Le I du présent article prévoit qu’à titre expérimental et pendant une dur
 Sont visées « les entreprises au 1° du II de l’article 1er de la loi n° 2014‑856 du 31 juillet 2014 relative à l’économie sociale et solidaire » : personnes morales de droit privé constituées sous la forme de coopératives, de mutuelles ou d’unions relevant du code de la mutualité ou de sociétés d’assurance mutuelles relevant du code des assurances, de fondations ou d’associations régies par la loi du 1er juillet 1901 relative au contrat d’association ou, le cas échéant, par le code civil local applicable aux départements du Bas-Rhin, du Haut-Rhin et de la Moselle.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 Définition de l’économie sociale solidaire
 
@@ -999,7 +961,6 @@ Le II prévoit que ne seront pas soumises à l’obligation instituée au prése
 Aux termes du III, l’obligation de mettre en place l’un des dispositifs de partage de la valeur s’appliquera aux exercices ouverts après le 31 décembre 2023. Les trois exercices précédents seront pris en compte pour l’appréciation du respect de la condition relative à la réalisation du résultat excédentaire.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Enfin, le IV prévoit que le Gouvernement remettra au Parlement un rapport d’évaluation de l’expérimentation au plus tard six mois son terme.
 
@@ -1022,7 +983,6 @@ La commission a également adopté les amendements rédactionnels COM-20 et COM-
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 Article 4 Suppression du report de trois ans de l’obligation de mise en place
 
@@ -1049,7 +1009,6 @@ L’article L. 3322-3 du code du travail prévoit toutefois que lorsqu’une ent
 En conséquence, une entreprise de moins de 50 salariés mettant en œuvre un accord d’intéressement et qui franchit le seuil de 50 salariés en année N n’est tenue de mettre en place un régime de participation qu’à compter de l’année N+8, si son effectif demeure supérieur ou égal à 50 salariés pendant cette période et si elle applique l’accord de participation pendant cette même période.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 - Supprimer le report de trois ans de l’obligation de mettre en place la participation pour les entreprises qui appliquent déjà un accord d’intéressement
 
@@ -1076,7 +1035,6 @@ Le présent article assure une transposition nécessaire et fidèle des stipulat
 La commission a adopté cet article sans modification.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Article 5 Partage de la valeur en cas d’augmentation exceptionnelle du bénéfice
 
@@ -1101,7 +1059,6 @@ Cette prime a été supprimée par un amendement du sénateur Olivier Cadis2 lor
 [^1]: 1 Art. 1er de la loi de financement rectificative de la sécurité sociale du 28 juillet 2011. 2 Amendement n° 270 au projet de loi de financement de la sécurité sociale pour 2015, devenu article 19 de la loi n° 2014-1554 du 22 décembre 2014 de financement de la sécurité sociale pour 2015.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 La définition d’un « bénéfice exceptionnel » est complexe et peu consensuelle au sein de l’entreprise. Cette recherche de caractérisation de « l’exceptionnel » trouve un écho dans d’autres notions de comptabilité ou de fiscalité :
 
@@ -1122,7 +1079,6 @@ Cependant ces notions ne permettent pas de dégager une définition univoque du 
 [^1]: 1 Art. 163-0 A du code général des impôts. 2 C’est le cas par exemple d’une indemnité de rupture de contrat, d’une prime de mobilité, etc. La liste précise est déclinée au Bofip-impôts n°BOI-IR-LIQ-20-30-20 relatif à l’imposition des revenus exceptionnels ou différés selon le système du quotient. 3 Art. L. 3324-2 du code du travail. 4 Art. L. 3324-9 du code du travail. 5 Réponse accordée à la suite de l’audition conduite par le rapporteur. 6 Art. L. 3314-2 du code du travail.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 <!-- tableau id=p046-t057 pages=46 -->
 |  |
@@ -1134,7 +1090,6 @@ Cependant ces notions ne permettent pas de dégager une définition univoque du 
 [^1]: 1 Art. L.3332-1, L. 3333-2, L. 3334-2 et L.3334-4 du code du travail, correspondant respectivement au plan d’épargne entreprise (PEE), au plan d’épargne interentreprises (PEI), au plan d’épargne retraite collectif (Perco) et au plan d’épargne retraite collectif interenterprise.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 ## II - Les modifications adoptées par l’Assemblée nationale
 
@@ -1157,7 +1112,6 @@ La commission a adopté cet article ainsi modifié.
 [^1]: 1 Avis du Conseil d’État du 17 mai 2023 sur le projet de loi portant transposition de l’accord national interprofessionnel relatif au partage de la valeur au sein de l’entreprise, n° 407.057, p.5.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 Article 6 Ajustement de la prime de partage de la valeur et prolongation
 
@@ -1186,7 +1140,6 @@ Le montant de la prime exonérée était plafonné à 1 000 euros et a pu être 
 [^1]: 1 Art. 1er de la loi n° 2018-1213 du 24 décembre 2018 portant mesures d’urgence économiques et sociales. 2 Art. 7 de la de la loi n° 2019-1446 du 24 décembre 2019 de financement de la sécurité sociale pour 2020. 3 Art. 4 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 -conclusion d’un accord qui identifiait les salariés qui avaient contribué à la continuité de l’activité économique et au maintien de la cohésion sociale pendant l’état d’urgence sanitaire ;
 
@@ -1215,7 +1168,6 @@ Les travaux conduits en 2022 par la commission des affaires sociales lors de l�
 [^1]: 1 Rapport n° 827 (2021-2022) de Mme Frédérique Puissat, fait au nom de la commission des affaires sociales, sur le projet de loi portant mesures d’urgence pour la protection du pouvoir d’achat, déposé le 25 juillet 2022.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## B. La prime de partage de la valeur instituée en 2022
 
@@ -1232,7 +1184,6 @@ Deux régimes d’exonérations distincts, l’un temporaire et l’autre péren
 [^1]: 1 Art. 1er de la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat. 2 Cotisations (employeurs et salariés) de sécurité sociale ; cotisations (employeurs et salariés) aux régimes de retraite complémentaire ; cotisations (employeurs et salariés) aux régimes d’assurance chômage ; cotisation d’assurance maladie prévue au L. 131-9 du code de la sécurité sociale ; contribution solidarité autonomie ; contribution de versement mobilité ; contribution au dialogue social ; contributions dues au Fnal ; taxe d’apprentissage et contribution supplémentaire à l’apprentissage, contribution unique à la formation professionnelle et à l’alternance ; contribution dédiée au financement du compte personnel de formation pour les titulaires d’un contrat à durée déterminée ; participations des employeurs à l’effort de construction ; le cas échéant, contributions résultant d’accords conventionnels de branche.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 -des seules cotisations sociales lorsqu’elle est versée à compter du 1er juillet 2022 aux salariés dont la rémunération excède 3 Smic et à compter du 1er janvier 2024 à l’ensemble des salariés quel que soit leur niveau de rémunération. Elle est donc soumise dans ce cas à la CSG, à la CRDS, à l’impôt sur le revenu, à la taxe sur les salaires et au forfait social pour les entreprises de plus de 250 salariés.
 
@@ -1273,7 +1224,6 @@ Distribution de la prime de partage de la valeur selon la taille de l’entrepri
 [^1]: 1 D’après les réponses de la direction de la sécurité sociale au questionnaire du rapporteur.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 ## C. Ajuster certaines règles applicables à la prime et prolonger le régime temporaire d’exonération pour les entreprises de moins de 50 salariés
 
@@ -1298,7 +1248,6 @@ Le 3° modifie le V afin que, lorsque deux primes sont versées au cours d’une
 Le 5° insère, après le VI du même article 1er, trois paragraphes VI bis, VI ter et VI quater.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Le VI bis prévoit que les primes de partage de la valeur versées entre le 1er janvier 2024 et le 31 décembre 2026 par une entreprise de moins de 50 salariés à ceux de ses salariés ayant perçu au cours des douze mois précédent le versement une rémunération inférieure à 3 Smic sont exonérées des mêmes cotisations, contributions et impositions que pour la PPV temporaire en vigueur jusqu’à fin 2023, soit :
 
@@ -1325,7 +1274,6 @@ L’Assemblée nationale a adopté cet article ainsi modifié.
 L’instauration de la prime exceptionnelle de pouvoir d’achat puis de la prime de partage de la valeur a permis à de nombreux salariés de bénéficier d’une redistribution de la valeur créée par les entreprises, en particulier dans les petites et les moyennes entreprises, dans lesquelles l’intéressement et la participation sont moins développés.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 La simplicité de versement de la prime et son régime social et fiscal incitatif ont permis une large diffusion du dispositif qui a contribué au soutien du pouvoir d’achat des salariés, dans un contexte de forte inflation.
 
@@ -1342,7 +1290,6 @@ En outre, les ajustements proposés par les signataires, qui permettront de vers
 Au total, le présent article assure donc une transposition fidèle et nécessaire des stipulations de l’article 10 de l’ANI et recueille le soutien du rapporteur.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 La commission a adopté l’amendement COM-24 du rapporteur qui tire les conséquences de la possibilité de verser deux primes au cours d’une même année civile pour les primes qui seront versées aux titre de l’année 2023 dans le cadre du régime d’exonération temporaire en vigueur jusqu’à la fin de cette année.
 
@@ -1371,7 +1318,6 @@ Parmi les nombreux dispositifs de partage de la valeur, ceux qui relèvent de l�
 [^2]: 2 Direction générale du Trésor, Les dispositifs de partage de la valeur en France et en Europe Trésor-Eco n°286, juin 2021. 3 Art. L. 225-177 du code de commerce. 4 Art. L. 225-197-1 du code de commerce.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 - l’augmentation de capital réservé aux adhérents de plan d’épargne d’entreprise (PEE)1 ;
 
@@ -1404,7 +1350,6 @@ Parmi les nombreux dispositifs de partage de la valeur, ceux qui relèvent de l�
 [^2]: 2 Art. 163 bis G du code général des impôts.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 Les phantom stocks : intéresser les salariés sur le cours  d’une société sans déformer l’actionnariat
 
@@ -1437,7 +1382,6 @@ L’article 21 de l’ANI invitait à la mise en place d’un nouveau dispositif
 [^1]: 1 Jacob Rabkin et Mark H. Johnson, Current Legal Forms, 1958.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 L’ANI précise que les salariés devraient recevoir une prime bénéficiant d’un traitement fiscal et social incitatif dans l’hypothèse où la valorisation de l’entreprise aurait augmenté sur une période de trois ans à compter de la mise en œuvre du plan.
 
@@ -1462,7 +1406,6 @@ a) Entreprises et bénéficiaires concernés
 [^1]: 1 Avis du Conseil d’État du 17 mai 2023 sur le projet de loi portant transposition de l’accord national interprofessionnel relatif au partage de la valeur au sein de l’entreprise, n° 407.057, p.7. 2 Étude d’impact, p. 84. 3 Art. L. 3344-1 du code du travail. 4 Art. L. 3344-2 du code du travail.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 - Le III restreint le bénéfice du plan de partage de la valorisation de l’entreprise aux salariés répondant aux conditions suivantes :
 
@@ -1487,7 +1430,6 @@ La valeur de l’entreprise est obtenue différemment selon la nature de l’ent
 À défaut de formule de valorisation de l’entreprise, ou si elle se révèle inadaptée, la valorisation de l’entreprise correspond alors au montant de l’actif net réévalué, sur la base du bilan le plus récent disponible.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 Les différentes méthodes de valorisation des entreprises
 
@@ -1514,7 +1456,6 @@ Le IX applique le principe de non-substitution à la PPVE, il précise en effet 
 [^1]: 1 L’article L. 241-3 du code de la sécurité sociale défini un plafond annuel moyen retenu pour le calcul des cotisations, qui est fixé annuellement par un arrêté du ministre chargé de la sécurité sociale. En 2023 il est ainsi de 43 992 €, ce qui plafonnerait la PPVE versée à 29 328 €. 2 Conformément à ce qui existe pour les autres dispositifs, ce principe ne trouve pas à s’appliquer lorsqu’un délai de douze mois court entre le versement de l’élément de rémunération en tout ou partie supprimé et la date de mise en place du plan. 3 Art. L. 242-1 du code de la sécurité sociale.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 ## - mais aussi au sens de la substitution entre la prime instituée et les autres dispositifs d’épargne salariale ou de partage de la valeur.
 
@@ -1549,7 +1490,6 @@ L’accord dont il est question est établi sur rapport spécial du commissaire 
 La reconduction du plan peut être prévue dans le même accord, auquel cas il précise également les modalités énoncées qui s’appliquent pour la reconduction.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 e) Le traitement fiscal et social de la prime
 
@@ -1572,7 +1512,6 @@ L’alinéa 3 du XIII précise qu’il n’est applicable qu’aux primes versé
 [^1]: 1 Plan d’épargne salariale de type plan d’épargne d’entreprise (PEE), plan d’épargne interentreprises (PEI) ou plan d’épargne pour la retraite collectif, ou bien un plan d’épargne retraite d’entreprise. 2 Cette somme correspond aux trois quarts du montant du plafond de la sécurité sociale (Pass) mentionnées au VII du même article. 3 Cotisations parts employeurs et salariés : de sécurité sociale (y compris la cotisation complémentaire au régime local d’Alsace-Moselle le cas échéant), aux régimes de retraites complémentaires (y compris l’Association pour la gestion du fonds de financement et l’association pour l’emploi des cadres), aux régimes d’assurance chômage (y compris l’assurance garantie des salaires). 4 Art. L. 137-13 du code la sécurité sociale.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Le XIV prévoit un mécanisme de sécurisation juridique pour l’employeur des exonérations sociales et fiscales énoncées aux XII et XIII. Il prévoit pour cela le dépôt de l’accord auprès de l’autorité administrative dans des conditions déterminées par décret.
 
@@ -1597,7 +1536,6 @@ L’Assemblée nationale a adopté cet article ainsi modifié.
 [^1]: 1 Art. L. 213-1 du code de la sécurité sociale. 2 Art. L. 752-4 du code de la sécurité sociale. 3 Art. 73 de la Constitution du 4 octobre 1958.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 ## III - La position de la commission
 
@@ -1612,7 +1550,6 @@ Enfin, le rapporteur constate que la pérennisation du régime social favorable 
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 Article 8 Affectation des primes de partage et la valeur et de valorisation de
 
@@ -1637,7 +1574,6 @@ Le 1° du I modifie l’article L. 3332-3 du code du travail afin d’ajouter la
 [^1]: 1 Les commentaires de ces articles, qui figurent dans le présent rapport, détaillent les caractéristiques des dispositifs de PPV et de PPVE.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 Le 2° du I modifie l’article L. 3333-4 du code du travail afin de préciser que le plan d’épargne interentreprises peut recueillir les sommes provenant de la PPV et de la PPVE.
 
@@ -1664,7 +1600,6 @@ La commission a adopté l’amendement rédactionnel COM-28 du rapporteur.
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 # TITRE III : SIMPLIFIER LA MISE EN PLACE DES
 
@@ -1691,7 +1626,6 @@ La destination de ces versements dépend alors de la situation du salarié et de
 [^1]: 1 Art. L. 3314-9 du code du travail pour l’intéressement, D. 3324-21-2 et D. 3324-25 pour la participation, du code du travail. 2 Calculé selon une formule définie à l’article 14 de la loi n° 47-1775 du 10 septembre 1947 portant statut de la coopération et publié chaque semestre, il est par exemple de 2,51 % au 10 mars 2023. 3 Art. R. 3313-12 du code du travail. 4 Hors situation de déblocage exceptionnel, il s’agit d’une durée de cinq ou huit ans dans le cas d’un plan d’épargne d’entreprise (PEE) (suivant si l’entreprise est soumise ou non à un régime d’autorité en raison d’absence de mise en place d’un régime de participation dans le délai légal), ou jusqu’au départ à la retraite dans le cas d’un plan d’épargne pour la retraite collectif (Perco) ou plan d’épargne retraite d’entreprise collectif (Pereco).
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 Les modalités d’information des bénéficiaires sur le régime mis en place
 
@@ -1728,7 +1662,6 @@ Pour l’accord de participation2, l’information porte sur :
 [^1]: 1 Art. R. 3313-12 du code du travail. 2 Art. R. 3324-21-1 du code du travail. 3 Circulaire du 14 septembre 2005 relative à l’épargne salariale. 4 Dans le cas où les versements ont été effectués sur un plan d’épargne entreprise (PEE), le trop-perçu ne peut être sortis du plan, mais constituent alors des versements volontaires, qui ne donnent pas droit à un traitement fiscal et social incitatif.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 Concernant la participation, le versement d’avances est exclu par la jurisprudence : la Cour de cassation a jugé que « l’ensemble des dispositions légales et réglementaires étant d’ordre public absolu, il ne peut y être dérogé qu’avec l’autorisation expresse de la loi »1.
 
@@ -1749,7 +1682,6 @@ Son 5e alinéa article renvoie à un décret la détermination des conditions d�
 [^1]: 1 C. cass. Soc., 23 mai 2007, n° 04-20157 et suivants. 2 Ces exonérations sont prévues aux articles L. 3312-4, L. 3315-1 à L. 3315-3 et L. 3325-1 à L.3325-4 du code du travail.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## II - Les modifications adoptées par l’Assemblée nationale
 
@@ -1768,7 +1700,6 @@ Sur le plan juridique, la jurisprudence de la Cour de cassation ayant considér�
 La commission a adopté cet article sans modification.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 Article 9 bis Nouveau calcul de la participation en cas de rectification
 
@@ -1793,7 +1724,6 @@ Le présent article a été introduit à l’Assemblée nationale lors de la dis
 - Le présent article ne transpose aucune des stipulations de l’accord national interprofessionnel du 10 février 2023.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 ## II - La position de la commission
 
@@ -1828,7 +1758,6 @@ Le code du travail prévoit ainsi, à l’article L. 3314-5 pour l’intéressem
 La répartition peut également s’effectuer en retenant conjointement ces différents critères.
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 - Lorsque l’accord d’intéressement ou de participation retient plusieurs des critères ci-dessus, le calcul de la répartition des sommes doit être fait en distinguant plusieurs sous-masses afin de respecter le principe de proportionnalité.
 
@@ -1859,7 +1788,6 @@ Cette fixation de salaire plancher et plafond se fonde sur différentes sources 
 [^1]: 1 C. cass.,soc., 16 décembre 2003, n° 02-30862. 2 Il correspond à trois fois le plafond mentionné au premier alinéa de l’article L. 241-3 du code de la sécurité sociale (PASS), ce qui équivaut à 131 976€ en 2023.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 - pour l’accord d’intéressement : le code du travail ne prévoit pas de disposition adéquate, mais cette possibilité a été encadrée par deux circulaires ministérielles successives1, et réexposée dans le guide interministériel de l’épargne salariale de juillet 2014.
 
@@ -1888,7 +1816,6 @@ La commission a adopté cet article sans modification.
 [^1]: 1 Circulaire du 22 novembre 2001 relative à l’épargne salariale et circulaire du 14 décembre 2005 relative à l’épargne salariale.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Article 10 bis Mention des critères de responsabilité sociale et environnementale
 
@@ -1923,7 +1850,6 @@ Cet article  propose de préciser que les critères de performance retenus dans 
 [^1]: 1 C.cass., soc., 2 juillet 2003, 00-22.101. 2 Entendues au sens de l’article L.233-16 du code de commerce.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 <!-- tableau id=p076-t119 pages=76 -->
 - **Titre** : Tableau synthétique du régime fiscal et social de l’intéressement
@@ -1944,7 +1870,6 @@ Cet article  propose de préciser que les critères de performance retenus dans 
 [^1]: 1 Art. L. 3315-2 du code du travail. 2 Art. L. 3315-1 du code du travail. 3 Art. L. 137-15 du code de la sécurité sociale. 4 Art. L. 137-16 du code de la sécurité sociale. 5 Art. L. 3312-4 du code du travail. 6 Art. L. 136-1-1 du code de la sécurité sociale. 7 Art. 14 de l’ordonnance n° 96-50 du 24 janvier 1996 relative au remboursement de la dette sociale.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 - L’Assemblée nationale a adopté en séance deux amendements identiques déposés par le rapporteur et M. Thomas Cazenave, qui ont inséré le présent article dans le texte en navette.
 
@@ -1969,7 +1894,6 @@ Par conséquent, le rapporteur propose de supprimer cet article qui ne comporte 
 [^1]: 1 L’exposé sommaire de l’amendement du rapporteur affirme ainsi que « Rien n’empêche aujourd’hui une formule d’intéressement de prendre en compte ces critères mais cet amendement permet de mettre en exergue cette faculté. »
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Article 11 Simplifier la procédure de révision du contenu des plans interentreprises
 
@@ -2000,7 +1924,6 @@ Article L. 3333-3 du code du travail : le contenu du règlement du PEI
 [^1]: 1 Art. L. 3333-1 à L. 3333-8 du code du travail.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 - La révision du PEI était initialement particulièrement lourde, puisque réalisée dans les mêmes conditions que le plan initial. L’article L. 3333-7 du code du travail, dans sa version en vigueur jusqu’au 7 août 2015, précisait ainsi :
 
@@ -2025,7 +1948,6 @@ Le 2° ajoute un alinéa qui précise en outre que, de manière dérogatoire, lo
 L’Assemblée nationale a adopté cet article sans modification.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 ## III - La position de la commission
 
@@ -2050,7 +1972,6 @@ Toutefois, peut être exigée une condition d’ancienneté dans l’entreprise 
 Cet article L. 3342-1 prévoit une disposition dérogatoire pour les salariés temporaires : ils sont réputés compter trois mois d’ancienneté dans l’entreprise ou dans le groupe qui l’emploie s’ils ont été mis à la disposition d’entreprises utilisatrices pendant une durée totale d’au moins 60 jours au cours du dernier exercice. Cette durée est entendue comme une période de 60 jours calendaires.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 - Les entreprises de travail temporaire emploient deux types de salariés :
 
@@ -2086,7 +2007,6 @@ Les niveaux moyens des sommes perçues au titre de la participation par les sala
 [^1]: 1 Les éléments mentionnés ont été transmis au rapporteur par Prism’emploi. 2 Dares, 2022.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 En outre, si 90 % des salariés permanents de ces entreprises bénéficient de la participation, ils ne représentent que 3,1 % de l’ensemble des salariés bénéficiaires, 96,9 % d’entre eux étant des salariés intérimaires1.
 
@@ -2105,7 +2025,6 @@ La limite fixée à 90 jours par le présent article permet ainsi au législateu
 [^1]: 1 Étude d’impact, page 121. 2 Conseil d’État, avis n° 407.057 du 17 mai 2023.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 ## II - Les modifications adoptées par l’Assemblée nationale
 
@@ -2122,7 +2041,6 @@ En conséquence, le rapporteur a proposé à la commission d’adopter le prése
 La commission a adopté cet article sans modification.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 # TITRE IV : DÉVELOPPER L’ACTIONNARIAT SALARIÉ
 
@@ -2155,7 +2073,6 @@ L’AGA visant à garantir un lien durable entre le salarié et son entreprise, 
 [^1]: 1 Dares, Quelle place occupe l’actionnariat salarié en 2020 ?, Focus n°7, 2 février 2023. 2 Art. 83 de la loi n°2004-1484 du 30 décembre 2004 de finances pour 2005. 3 Art. L. 225-197-1 du code de commerce : cela peut notamment inclure ses salariés, ses dirigeants, mais également les mandataires sociaux de l’entreprise. 4 Alinéa 8 du I de l’article L. 225-197-1 du code de commerce.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 - 15 % du capital social pour les micros, petites et moyennes entreprises (PME) ;
 
@@ -2184,7 +2101,6 @@ Le présent article transpose l’article 24 de l’ANI, d’une part en augment
 [^1]: 1 Art. 163 de la loi n°2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. 2 Alinéa 3 du II de l’article L. 225-197-1 du code de commerce. 3 Au sens de l’assiette des cotisations définie à l’article L. 241-1 du code de la sécurité sociale.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Enfin, lorsque les seuils de droit commun prévus (15 % et 20 %) sont dépassés dans les cas énumérés au c), l’écart entre le nombre d’actions distribuées à chaque salarié ne peut être supérieur à un rapport de un à cinq.
 
@@ -2211,7 +2127,6 @@ De même, la mise en place d’une faculté de rechargement, au bout de sept ans
 [^1]: 1 Il s’agit du président du conseil d’administration, du directeur général, des directeurs généraux délégués, du président, des membres du directoire ou du gérant de l’entreprise.
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 Enfin la mesure introduite en séance à l’Assemblée nationale permet d’établir un traitement équivalent pour les membres de la direction des entreprises non cotées, ce qui participe ainsi à la diffusion de l’actionnariat salarié dans ces entreprises.
 
@@ -2236,7 +2151,6 @@ Les plans d’épargne salariale1 représentent des dispositifs particulièremen
 [^1]: 1 Il s’agit principalement des plans d’épargne d’entreprise (PEE), des pans d’épargne retraite individuel (PER) ou collectif (Pereco) ou encore du plan PER d’entreprise obligatoire. 2 Loi N° 2008-776 du 4 août 2008 de modernisation de l’économie.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 - la loi du 22 mai 2019 relative à la croissance et la transformation des entreprises1, dite « Loi Pacte », l’a étendue à l’ensemble des dispositifs d’épargne retraite d’entreprise en modifiant l’article L. 224-3 du code monétaire et financier.
 
@@ -2263,7 +2177,6 @@ Le présent article transpose l’article 32 de l’ANI, en ce qu’il impose au
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises. 2 Loi n 2001-152 du 19 février 2001 sur l’épargne salariale. 3 Il s’agit principalement de détenir au moins une moitié de ses titres auprès d’associations, ou d’entreprises dont les titres ne sont pas admis à la négociation sur un marché réglementé mais qui effectuent une activité à caractère industrielle et commerciale. 4 Fair, en partenariat avec La Croix, Baromètre de la finance solidaire, 14 juin 2023.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 Le I du présent article modifie le premier alinéa de l’article L. 3332-1 du code du travail, en précisant que le règlement du PEE prévoit qu’une partie des sommes recueillies peut être affectée à l’acquisition de parts de fonds investis :
 
@@ -2294,7 +2207,6 @@ Afin d’assurer la cohérence du dispositif, le rapporteur propose un amendemen
 La commission a adopté cet article ainsi modifié.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Article 14 bis Déblocage anticipé de l’épargne salariale pour des dépenses liées à
 
@@ -2333,7 +2245,6 @@ Les droit ou sommes affectés aux PEE et PEI ne sont exigibles par leur bénéfi
 [^1]: 1 Art. L. 3332-1 du code du travail. 2 Art. L. 3333-1 du code du travail. 3 Art. L. 3334-1 du code du travail. 4 Art. L. 3332-25 et L. 3324-10 du code du travail. 5 Art. R. 3324-22 du code du travail.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 - acquisition d’une résidence principale, ou travaux d’agrandissement ou remise en état à la suite d’une catastrophe naturelle.
 
@@ -2358,7 +2269,6 @@ L’inscription dans la loi que certaines dépenses liées à la transition éne
 [^1]: 1 Art. R. 3324-23 du code du travail.
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Cette inscription créerait un régime légal pour certains types de dépenses quand d’autres seraient de niveau réglementaire, distinction qui ne semble ni justifiée ni contribuer à la clarté du droit. Enfin, elle ne dispenserait pas le pouvoir réglementaire de devoir prendre un décret en Conseil d’État pour préciser l’application du présent article.
 
@@ -2387,7 +2297,6 @@ La spécificité des FCPE par rapport aux autre fonds communs de placements rés
 [^1]: 1 Art. L. 214-164 à L. 214-165-1 du code monétaire et financier. 2 À l’exception des parts ou titres de l’entreprise ou de toute entreprise qui lui est liée dans les conditions prévues aux articles L. 3344-1 à L. 3344-2 du code du travail.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 - examiner la gestion financière, administrative et comptable du fonds, au besoin en auditionnant de droit la société de gestion, le dépositaire et le commissaire aux comptes du fonds. Il peut également décider des fusions, scissions ou liquidations, ou agir en justice pour défendre les droits ou intérêts des porteurs.
 
@@ -2416,7 +2325,6 @@ La commission a adopté cet article sans modification.
 [^1]: 1 Art. L. 214-165 du code monétaire et financier.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Article 16 Rapport au Parlement sur le calcul des seuils d’effectifs applicables
 
@@ -2447,7 +2355,6 @@ Un décret en Conseil d’État définit les catégories de personnes incluses d
 [^1]: 1 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 II - Le franchissement à la hausse d’un seuil d’effectif salarié est pris en compte lorsque ce seuil a été atteint ou dépassé pendant cinq années civiles consécutives.
 
@@ -2470,7 +2377,6 @@ En conséquence, la commission a adopté l’amendement COM-33 du rapporteur qui
 [^1]: 1 Titre II du livre III de la troisième partie du code du travail.
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -2491,7 +2397,6 @@ Le Gouvernement a invité les partenaires sociaux à négocier sur le partage de
 Cet accord, qui comprend 36 articles, a pour objectif de poursuivre le travail engagé sur les politiques de rémunération et de valorisation du travail. Il souhaite mettre en lumière le partage de la valeur au sein des entreprises et des branches professionnelles et encourager son développement. Il comporte également des mesures visant à faciliter le développement et la sécurisation de l’actionnariat salarié et à améliorer les dispositifs d’épargne salariale.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - -->
 
 Alors que le dialogue social a souvent été difficile, et parfois même escamoté ces dernières années – je pense à la formation professionnelle, à l’assurance chômage ou encore aux retraites –, nous devons nous féliciter de la conclusion de cet accord et de l’engagement pris par le Gouvernement d’assurer sa transposition fidèle et complète.
 
@@ -2510,7 +2415,6 @@ J’en viens au contenu du projet de loi, dont je considère qu’il doit permet
 Dans un contexte d’inflation, de tensions de recrutement et d’évolution du marché du travail, les classifications de branche revêtent une importance particulière. Elles permettent de classer, dans chaque branche, les différents types d’emplois selon leur nature, le niveau de qualification ou encore les tâches confiées aux salariés. À ces catégories sont associés des minima de rémunération auxquels se réfèrent les employeurs.
 
 <!-- p. 99 -->
-<!-- entete-page: - 99 - -->
 
 Les signataires de l’ANI ont rappelé que la loi impose aux branches d’examiner au moins tous les cinq ans la nécessité de réviser leurs classifications. Ils ont demandé aux branches n’ayant pas respecté cette obligation de s’y conformer avant fin 2023. L’article 1er prévoit donc qu’une négociation en vue de l’examen de la nécessité de réviser les classifications soit ouverte avant le 31 décembre 2023 au sein des branches n’ayant pas procédé à cet examen depuis plus de cinq ans. Je vous proposerai d’adopter cet article, en revenant sur les modifications apportées par l’Assemblée nationale qui s’écartent de l’accord.
 
@@ -2527,7 +2431,6 @@ Suivant cette logique, l’article 2 permet à titre expérimental aux entrepris
 L’article 3 prévoit qu’à titre expérimental, pour une durée de cinq ans, les entreprises de 11 à 49 salariés qui réalisent durant trois exercices consécutifs un bénéfice net fiscal au moins égal à 1 % de leur chiffre d’affaires instituent, au cours de l’exercice suivant, un régime de participation ou d’intéressement, ou abondent un plan d’épargne salariale ou versent la prime de partage de la valeur.
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - -->
 
 L’article 3 bis étend ce dispositif expérimental aux structures de l’économie sociale et solidaire d’au moins 11 salariés qui réalisent durant trois exercices consécutifs un résultat excédentaire au moins égal à 1 % de leurs recettes. Elles devront instituer un régime d’intéressement ou abonder un plan d’épargne salariale ou verser la prime de partage de la valeur.
 
@@ -2542,7 +2445,6 @@ Les partenaires sociaux ont également souhaité modifier le cadre légal applic
 La prime peut être versée une fois par an à chaque salarié, dans la limite de 3 000 euros, ou de 6 000 euros si l’entreprise met en œuvre un accord d’intéressement. À titre temporaire, jusqu’à la fin 2023, les primes versées aux salariés rémunérés jusqu’à 3 Smic sont exonérées de toutes cotisations sociales, de contribution sociale généralisée (CSG), de contribution pour le remboursement de la dette sociale (CRDS) et d’impôt sur le revenu. Pour les autres primes et à titre pérenne, seules les cotisations sociales sont exonérées.
 
 <!-- p. 101 -->
-<!-- entete-page: - 101 - -->
 
 On ne peut nier le risque d’une substitution entre le salaire et la prime, et les effets qu’elle emporte pour les salariés et pour les finances publiques. Pour autant, le contexte économique justifie ce dispositif, alors que les hausses de salaire sont parfois difficiles à assumer pour les employeurs. En outre, l’ampleur et la réalité de cette substitution sont difficiles à mesurer, puisque le nombre d’entreprises qui auraient procédé à des revalorisations salariales en l’absence de prime ne peut être précisément estimé.
 
@@ -2561,7 +2463,6 @@ Je vous inviterai en outre à adopter l’article 8, qui permet d’affecter les
 Une troisième série de dispositions visent à simplifier les modalités d’attribution des outils de partage de la valeur.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - -->
 
 L’article 9 permet d’étendre aux accords de participation la possibilité existante pour l’intéressement de prévoir le versement d’avances en cours d’exercice sur les sommes dues. Je vous propose d’adopter cette disposition, rendue nécessaire par la jurisprudence de la Cour de cassation.
 
@@ -2578,7 +2479,6 @@ L’article 12 dispose que, pour l’attribution de l’intéressement et de la 
 Cet article me semble assurer une transposition répondant à l’objectif des signataires de l’ANI, lesquels ont souhaité aménager les modalités de distribution de l’intéressement et de la participation pour limiter les effets de dilution des sommes versées dans le secteur du travail temporaire.
 
 <!-- p. 103 -->
-<!-- entete-page: - 103 - -->
 
 Enfin, un volet du texte vise à développer l’actionnariat salarié et à faciliter sa diffusion auprès des employeurs et des salariés.
 
@@ -2597,7 +2497,6 @@ Au total, je vous invite à adopter ce projet de loi, modifié par les amendemen
 Pour terminer, il me revient de vous proposer un périmètre pour l’application des irrecevabilités au titre de l’article 45 de la Constitution. Je rappelle que la recevabilité des amendements s’apprécie au regard des dispositions du texte initial. Les amendements sont donc recevables s’ils présentent un lien, même indirect, non pas avec les stipulations de l’accord national interprofessionnel, mais avec le projet de loi déposé par le Gouvernement.
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - -->
 
 Je considère que ce périmètre comprend des dispositions relatives au dialogue social de branche en matière de classifications, à l’intéressement, à la participation, à l’épargne salariale, à la prime de partage de la valeur, à la définition et au partage des augmentations exceptionnelles de bénéfice, à la distribution d’une prime de partage de la valorisation de l’entreprise, à l’attribution gratuite d’actions et, enfin, aux fonds communs de placement d’entreprise.
 
@@ -2614,7 +2513,6 @@ Le législateur n’est pas passif. À titre d’exemple, toutes les organisatio
 Par ailleurs, nous sommes ici en présence d’un nombre extraordinaire d’exonérations non compensées. Quant à l’effet de substitution, madame le rapporteur, il peut très bien – avec difficulté certes – , être évalué. Il l’a ainsi été par l’Insee, à hauteur de 30 %, et par le Conseil d’analyse économique (CAE), qui donne une fourchette de 15 % à 40 %, selon que l’on considère les données microéconomiques ou macroéconomiques. Au total, un tiers du montant des primes de partage de la valeur s’est substitué aux salaires et aurait du être soumis à cotisations. L’effet de substitution est donc massif, sauf dans un seul cas, celui de la participation.
 
 <!-- p. 105 -->
-<!-- entete-page: - 105 - -->
 
 Enfin, vous semblez souhaiter supprimer l’article 9 bis pour la simple raison qu’il a été ajouté par l’Assemblée nationale. Le Medef lui-même est d’accord pour le maintenir, considérant que l’imposition d’un nouveau calcul de la participation en cas de déclaration des résultats rectifiée peut figurer dans ce texte.
 
@@ -2635,7 +2533,6 @@ Nous voterons évidemment contre ce texte et déposerons toute une série d’am
 Mme Monique Lubin. – Je voudrais rappeler le cadre contraint dans lequel les négociations se sont déroulées. L’ANI a été rendu possible par la volonté du Gouvernement, qui souhaitait absolument aboutir à un accord, tout en occultant d’entrée toute disposition concernant les salaires. Les organisations syndicales ont certes signé cet accord, mais elles l’ont fait en raison des quelques avancées qu’il contient pour les salariés. Elles ont rappelé que la négociation salariale, autrement dit le nerf de la guerre, n’avait absolument pas été prise en compte. Elles ne sont donc ni convaincues ni totalement satisfaites.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - -->
 
 Dans ce contexte, le rôle des parlementaires vient suppléer celui des partenaires sociaux. Notre groupe ne souhaite pas obérer les chances de voir se concrétiser certaines avancées, notamment pour les salariés des entreprises de moins de cinquante salariés. Il est toujours possible, cependant, d’améliorer les choses et il nous paraît inacceptable d’adopter un projet de loi qui serait moins-disant que l’accord signé par les partenaires sociaux.
 
@@ -2652,7 +2549,6 @@ Le partage de la valeur dans l’entreprise permet de concilier les apports du c
 Je veux rappeler, s’agissant de l’existence d’exonérations, que les entreprises doivent faire des bénéfices pour pouvoir verser des primes, et nous avons tout intérêt, au regard du système social, de disposer d’entreprises performantes, ayant un nombre élevé de cotisants. Or les exonérations permettent d’éviter un coût horaire du travail bien plus élevé en France que dans les autres pays européens.
 
 <!-- p. 107 -->
-<!-- entete-page: - 107 - -->
 
 Par ailleurs, des mesures telles que le partage de la valeur en cas de bénéfices exceptionnels, les modifications des modalités de versement de la prime, la mise en place d’un nouveau partage de la valorisation de l’entreprise, l’avance sur intéressement prévue à l’article 9 et la possibilité de calculer différemment l’intéressement pour les bas salaires vont toutes dans le bon sens.
 
@@ -2673,7 +2569,6 @@ Je le dis, car le terme « détricoter » me semble un peu fort. Que s’est-il 
 Le ministre, voilà une semaine, nous indiquait que les partenaires sociaux avaient été consultés sur un certain nombre d’amendements déposés à l’Assemblée nationale. Non seulement ceux-ci n’ont pas confirmé au cours des auditions que cette consultation avait été systématique , mais ils ont même indiqué que cette allégation était fausse s’agissant de la date d’entrée en vigueur de l’expérimentation prévue à l’article 3.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - -->
 
 Pour ma part, je souhaite respecter l’accord national interprofessionnel. Simplement ; ayant travaillé dans le privé, je sais l’importance de rendre les dispositions du code du travail lisibles pour les directeurs des ressources humaines. Je propose donc de ramener au domaine réglementaire les éléments qui en relèvent. Ce n’est pas, me semble-t-il, en les érigeant en dispositions législatives que leur application sera plus aisée. Au contraire, ce sera encore moins lisible.
 
@@ -2696,7 +2591,6 @@ Mme Frédérique Puissat, rapporteur. –Mon amendement COM-12 vise à supprimer
 L’amendement COM-12 est adopté.
 
 <!-- p. 109 -->
-<!-- entete-page: - 109 - -->
 
 L’article 1er est adopté dans la rédaction issue des travaux de la commission.
 
@@ -2739,7 +2633,6 @@ L’article 2 est adopté dans la rédaction issue des travaux de la commission.
 L’amendement de précision rédactionnelle COM-16 est adopté.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - -->
 
 Mme Frédérique Puissat, rapporteur. – L’article 3 prévoit une expérimentation pour les entreprises employant de 11 à 49 salariés et réalisant durant trois exercices un bénéfice net fiscal au moins égal à 1 % de leur chiffre d’affaires. Les auteurs de l’amendement COM-7 ne souhaitent pas que le versement d’une prime de partage de la valeur soit possible dans un tel cadre, ce qui est contraire à l’ANI. Avis défavorable.
 
@@ -2778,7 +2671,6 @@ L’amendement de précision rédactionnelle COM-23 est adopté.
 L’article 5 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 111 -->
-<!-- entete-page: - 111 - -->
 
 ## Article 6
 
@@ -2809,7 +2701,6 @@ L’article 6 est adopté dans la rédaction issue des travaux de la commission.
 Mme Frédérique Puissat, rapporteur. – D’après Michel Canévet, auteur de l’amendement COM-3, le dispositif de partage de la valorisation de l’entreprise créé à l’article 7 est assez proche du dispositif de partage des plus-values de cession introduit dans la loi Pacte et nécessite donc une articulation. Sa proposition de modification est loin de l’ANI, d’où un avis défavorable.
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - -->
 
 L’amendement COM-3 n’est pas adopté.
 
@@ -2854,7 +2745,6 @@ Mme Frédérique Puissat, rapporteur. – Il est déjà possible de mentionner d
 L’amendement COM-30 est adopté.
 
 <!-- p. 113 -->
-<!-- entete-page: - 113 - -->
 
 L’article 10 bis est supprimé.
 
@@ -2885,7 +2775,6 @@ L’amendement de coordination COM-31 est adopté.
 L’article 14 est adopté dans la rédaction issue des travaux de la commission.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - -->
 
 ## Article 14 bis (nouveau)
 
@@ -2927,7 +2816,6 @@ TITRE Ier : RENFORCER LE DIALOGUE SOCIAL SUR LES CLASSIFICATIONS
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: - 115 - -->
 
 Auteur N° Objet Sort de l’amendement
 
@@ -2985,7 +2873,6 @@ Article 3 Expérimentation de la généralisation des dispositifs de partage
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: - 116 - -->
 
 <!-- tableau id=p116-t107 pages=116 -->
 | Auteur rapporteur | N° | Objet | Sort de l’amendement |
@@ -3029,7 +2916,6 @@ Mme PUISSAT,
 Adopté
 
 <!-- p. 117 -->
-<!-- entete-page: - 117 - -->
 
 <!-- tableau id=p117-t099 pages=117-118 -->
 | Auteur | N° | Objet | Sort de l’amendement |
@@ -3055,10 +2941,8 @@ Adopté
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: - 118 - -->
 
 <!-- p. 119 -->
-<!-- entete-page: - 119 - -->
 
 # COMPTE RENDU DES AUDITIONS
 
@@ -3081,7 +2965,6 @@ M. Olivier Dussopt, ministre du travail, du plein emploi et de l’insertion. �
 Le calendrier de l’examen du projet de loi portant transposition de l’accord national interprofessionnel relatif au partage de la valeur au sein de l’entreprise est très serré, car nous souhaitons que ce texte puisse entrer en vigueur le 1er janvier 2024. Le temps nous est donc compté.
 
 <!-- p. 120 -->
-<!-- entete-page: - 120 - -->
 
 La méthode retenue pour l’examen du projet de loi à l’Assemblée nationale a été respectueuse de l’accord signé par les trois organisations patronales représentatives et par quatre des cinq organisations syndicales représentatives – CFDT, CFTC, Force ouvrière, CFE-CGC. J’ai veillé, avec mon équipe, à ce que chaque amendement déposé, par le Gouvernement ou par les députés, fasse l’objet d’un accord unanime des sept organisations signataires de cet accord, afin d’assurer l’intégralité et la fidélité de la transposition.
 
@@ -3090,7 +2973,6 @@ Ce texte s’inscrit dans la droite ligne de ceux que nous avons portés dans le
 En vue de la négociation, nous avons rappelé aux partenaires sociaux quels sont les dispositifs existants et insisté sur un certain nombre de principes – en particulier, les dispositifs de partage ne sauraient se substituer au salaire. D’ailleurs, parallèlement aux discussions menées sur cet accord, il existe des outils comme l’indexation du Smic sur l’inflation, laquelle a conduit à opérer plusieurs revalorisations successives, permettant d’assurer une dynamique des salaires : ceux-ci ont connu une revalorisation globale de 12,4 % en trois ans. En 2022, nous avons renforcé l’obligation de négociation des branches dès lors qu’un minimum conventionnel passe en deçà du niveau du Smic.
 
 <!-- p. 121 -->
-<!-- entete-page: - 121 - -->
 
 Nous voulons donc transposer cet accord dans la loi, dans l’objectif de développer l’intéressement et la participation dans toutes les entreprises, y compris celles qui comptent moins de 50 salariés. Actuellement, ces dispositifs fonctionnent mieux dans les grandes entreprises que dans les petites : 70 % des salariés ont accès à la participation dans les entreprises de plus de 100 salariés, contre 3 % dans les entreprises de moins de 10 salariés et 6 % dans les entreprises de 10 à 49 salariés. Sur la base de ces constats, en septembre 2022, nous avons saisi les partenaires sociaux en vue d’une négociation. Leurs discussions ont abouti le 10 février 2023 à la signature de l’accord interprofessionnel.
 
@@ -3107,7 +2989,6 @@ Parallèlement, l’article 2A introduit un principe de non-substitution, afin q
 Le texte prévoit aussi que les entreprises de 11 à 50 salariés devront mettre en place un dispositif de partage de la valeur dès lors que leur bénéfice net fiscal positif sera supérieur à 1 % de leur chiffre d’affaires pendant trois années consécutives. Cet outil a pour objectif de rendre le dispositif obligatoire lorsque ces entreprises sont durablement bénéficiaires. L’Assemblée nationale a prévu, à la demande des partenaires sociaux concernés et avec l’accord des organisations signataires, que cette nouvelle obligation s’applique aussi aux structures de l’économie sociale et solidaire (ESS).
 
 <!-- p. 122 -->
-<!-- entete-page: - 122 - -->
 
 Sur l’initiative de M. Louis Margueritte, rapporteur du texte à l’Assemblée nationale, il a été prévu d’avancer d’un an la date d’entrée en vigueur de cette disposition. Ce choix me paraît proportionné, puisque les entreprises peuvent satisfaire cette obligation par la mise en place du seul dispositif de la PPV ; mais nous aurons l’occasion de continuer d’en débattre.
 
@@ -3122,7 +3003,6 @@ Enfin, le projet de loi crée de nouveaux outils en vue d’améliorer l’actio
 Ce projet de loi facilite également l’utilisation de la prime de partage de la valeur. Les entreprises pourront par exemple verser jusqu’à deux primes par an au lieu d’une seule, notamment sur un plan d’épargne salariale, ce qui permettra aux salariés de bénéficier d’une exonération fiscale pour les sommes bloquées.
 
 <!-- p. 123 -->
-<!-- entete-page: - 123 - -->
 
 Enfin – je l’ai évoqué –, le texte développe l’actionnariat salarié par l’ouverture d’une plus grande portion du capital aux salariés actionnaires : augmentation des plafonds de versement d’actions gratuites ; promotion d’une épargne verte, solidaire et responsable via les plans d’épargne entreprise (PEE) et les plans d’épargne retraite entreprise (Pere) – il sera obligatoire de proposer au moins un fonds finançant la transition écologique et sociale ; amélioration de la gouvernance des fonds d’actionnariat salarié en vue d’une transparence accrue.
 
@@ -3139,7 +3019,6 @@ Vous avez évoqué les travaux menés par les députés et confirmé que des ame
 Certaines mesures de l’accord relèvent du législatif et d’autres du réglementaire, ce qui imposera de procéder à quelques ajustements au cours de nos discussions afin d’assurer la lisibilité de ces outils. Pouvez-vous nous donner le calendrier d’adoption des textes réglementaires ? Comment pourrons-nous suivre l’application de cet ANI ?
 
 <!-- p. 124 -->
-<!-- entete-page: - 124 - -->
 
 Concernant le travail temporaire, autrement dit l’intérim, un certain nombre de règles ont été adaptées, mais les représentants du secteur nous disent que nous n’allons pas assez loin. Pourrons-nous adapter cet outil, dans le respect de l’ANI ?
 
@@ -3154,7 +3033,6 @@ Sur le travail temporaire, vous avez mon approbation, dès lors que les partenai
 Nous avons bel et bien évoqué ensemble l’ESS il y a deux jours, et il demeure une difficulté dans la méthode. Je vous propose que nous y travaillions de concert d’ici l’examen du texte en séance publique. Nous ne disposons pas de données consolidées sur le total des subventions perçues par les entreprises en général, et celles de l’ESS en particulier. Or nous avons besoin de connaître les subventions perçues de la part de l’État, des collectivités locales et de la sécurité sociale. Continuons donc le travail d’expertise sur ce sujet, comme nous en étions convenus, pour éviter d’adopter une mesure inapplicable.
 
 <!-- p. 125 -->
-<!-- entete-page: - 125 - -->
 
 Sur la répartition entre législatif et réglementaire, je connais vos réserves. Vous considérez qu’un certain nombre de dispositions adoptées par l’Assemblée nationale relèvent du domaine réglementaire. Certes ; j’ajoute que d’autres mesures du texte peuvent sembler satisfaites par le droit existant. Je pense à l’article 2 A, sur le principe de non-substitution, principe qui est prévu de manière explicite dans le code du travail. C’est que les signataires de l’ANI sont attachés à ce que le projet de loi soit représentatif de l’équilibre qu’ils ont trouvé.
 
@@ -3169,7 +3047,6 @@ J’ai par ailleurs quelques questions. Dans la lettre de cadrage envoyée aux p
 Le versement de primes de partage de la valeur exonérées de cotisations sociales risque d’occasionner un manque à gagner pour les assurances sociales, du fait de la substitution aux salaires. Avez-vous évalué le montant de ce manque à gagner ? Comment envisagez-vous de le combler le cas échéant ?
 
 <!-- p. 126 -->
-<!-- entete-page: - 126 - -->
 
 Cet ANI passe quasiment sous silence les toutes petites entreprises, où il n’existe le plus souvent pas de syndicat. Certaines d’entre elles ont réalisé des gains de productivité incontestables ces dernières années. Pourtant, elles ne se sentent pas toujours obligées d’augmenter les salaires, malgré l’inflation – nous connaissons tous des exemples concrets d’une telle situation. Que pouvons-nous faire pour améliorer le traitement des salariés dans ces très petites entreprises ?
 
@@ -3186,7 +3063,6 @@ Depuis la mise en place de la prime exceptionnelle de pouvoir d’achat, cette s
 Monsieur le ministre, que comptez-vous faire pour imposer le respect du principe de non-substitution, lequel est rappelé dans le projet de loi grâce à l’adoption par l’Assemblée nationale d’un amendement en ce sens ? J’espère que tout le monde sera d’accord pour maintenir l’inscription dans le texte de ce salutaire rappel.
 
 <!-- p. 127 -->
-<!-- entete-page: - 127 - -->
 
 Si faire respecter ce principe vous semble impossible, il serait temps d’en tirer les conclusions et de sortir de cette particularité qui fait de la France l’un des seuls pays à exempter intégralement les primes de partage de la valeur de contributions sociales. En outre, dans ce projet de loi, en détruisant l’aspect exceptionnel de la prime de partage de la valeur, vous acceptez de cannibaliser les autres dispositifs de partage de la valeur, dont l’intéressement, qui faisaient au moins l’objet de négociations collectives, là où la PPV relève du bon vouloir discrétionnaire de l’employeur. Cela aussi est documenté…
 
@@ -3201,7 +3077,6 @@ Je salue aussi, d’ailleurs, l’accord conclu cette nuit entre les partenaires
 Mme Cathy Apourceau-Poly. – Nous sortons d’une période électorale. Je regrette que nous n’ayons pu participer aux auditions : nous aurions pu laisser le temps aux commissaires des affaires sociales du Sénat de prendre véritablement leur part à l’élaboration de ce texte… Mais vous avez choisi de procéder autrement, à marche forcée.
 
 <!-- p. 128 -->
-<!-- entete-page: - 128 - -->
 
 Sitôt passée la période de la réforme des retraites, qui fut très difficile, en ces temps d’inflation, où les familles voient flamber le prix, entre autres, des denrées alimentaires, de l’électricité ou de l’essence, vous nous proposez ce projet de loi. Évidemment, une prime, la participation aux bénéfices, voilà qui est toujours bon à prendre, compte tenu de ce que les Français et les Françaises vivent actuellement. Mais vous savez comme moi que, malheureusement, les primes ne comptent pas dans le calcul de la retraite, puisqu’elles ne génèrent pas de cotisations sociales supplémentaires.
 
@@ -3220,7 +3095,6 @@ Ce texte s’inscrit dans l’héritage d’un projet du général de Gaulle, é
 Il vise à aller plus loin, 6 % seulement des entreprises de moins de 50 salariés ayant instauré un dispositif de partage de la valeur. L’exonération fiscale aidera. Nous devons aussi améliorer l’actionnariat des salariés et faciliter l’utilisation de la PPV. Certes, ces rémunérations ne constituent pas un salaire. Mais ce texte entérine un accord noué entre organisations syndicales et patronales dans l’objectif d’améliorer le pouvoir d’achat. Nous devons respecter le travail des partenaires sociaux tout en aidant les très petites entreprises à mettre en place cet accord.
 
 <!-- p. 129 -->
-<!-- entete-page: - 129 - -->
 
 M. Olivier Dussopt, ministre. – En effet, le document d’orientation que nous avons adressé aux partenaires sociaux en septembre 2022 était concentré sur les questions de partage de la valeur et non sur les questions salariales. Eussions-nous inscrit ces dernières, c’est-à-dire les questions relatives à l’indexation ou à d’éventuelles augmentations générales, dans le champ de la négociation, nous n’aurions pas d’accord aujourd’hui.
 
@@ -3233,7 +3107,6 @@ Il se trouve – j’admets qu’un tel résultat peut paraître contre-intuitif
 Les dispositions adoptées par le Parlement en juillet 2022 faisant de l’apathie du dialogue social au sujet du salaire minimum conventionnel dans une branche un motif de restructuration sont mises en œuvre : j’ai adressé à la Fédération des casinos de France un courrier lui notifiant sa très prochaine restructuration, puisque nous sommes dans une situation à la fois de durabilité de la non-conformité et de blocage du dialogue social. Cette branche sera donc la première à expérimenter ce nouveau dispositif, qui prévoit que la restructuration peut être engagée de manière autoritaire et unilatérale dès lors qu’il y apathie du dialogue social en matière de rémunération.
 
 <!-- p. 130 -->
-<!-- entete-page: - 130 - -->
 
 Dire qu’il n’y aurait aucun effet de substitution des primes aux augmentations de salaire serait prononcer une contre-vérité. Néanmoins, l’étude citée du Conseil d’analyse économique n’engage pas le Gouvernement – cette institution, bien que rattachée au Premier ministre, est indépendante : ses études n’engagent que la responsabilité de leurs auteurs. Certaines de ses hypothèses s’avèrent d’ailleurs insatisfaisantes ; sur ce sujet, l’Insee a aussi réalisé une étude récente, qui donne des résultats différents.
 
@@ -3250,7 +3123,6 @@ M. Olivier Dussopt, ministre. – Je m’engage à donner un avis favorable à c
 Quelles sont les prochaines échéances de la concertation sociale ? Le 16 octobre, veille de l’examen du texte par votre assemblée, se tiendra la conférence sociale annoncée par le Président de la République ; la question des bas salaires y sera abordée, conformément à l’engagement pris par la Première ministre auprès des partenaires sociaux en juillet dernier. Nous préparons par ailleurs un document d’orientation qui sera adressé aux partenaires sociaux à la fin du mois d’octobre sur trois sujets dont nous espérons qu’ils donneront lieu chacun à un ANI : premièrement, le compte épargne-temps universel ; deuxièmement, l’emploi des seniors, l’idée étant de reprendre des mesures censurées de la réforme des retraites et d’aller bien au-delà dans le maintien en emploi des seniors ; troisièmement, les parcours professionnels, les carrières et les reconversions, domaine auquel nous avons adjoint la question des transitions collectives et des transitions professionnelles : si cette question a été abordée selon une logique défensive lors de la crise sanitaire, il faut désormais aller vers davantage d’accompagnement – je pense bien sûr à la transition numérique et à la transition environnementale.
 
 <!-- p. 131 -->
-<!-- entete-page: - 131 - -->
 
 Avec la Première ministre, nous nous sommes engagés à déposer devant le Parlement des projets de loi de transposition fidèle et intégrale des ANI qui interviendraient sur ces trois sujets, comme nous le faisons, dans le projet de loi de financement de la sécurité sociale que vous allez bientôt examiner, pour la « faute inexcusable de l’employeur » telle qu’elle a été définie dans l’ANI du 15 mai 2023 portant sur la branche accidents du travail et maladies professionnelles (AT-MP).
 
@@ -3259,7 +3131,6 @@ Avec la Première ministre, nous nous sommes engagés à déposer devant le Parl
 Ce point de l’ordre du jour a fait l’objet d’une captation vidéo qui est disponible en ligne sur le site du Sénat.
 
 <!-- p. 133 -->
-<!-- entete-page: - 133 - -->
 
 # RÈGLES RELATIVES À L’APPLICATION DE L’ARTICLE 45 DE LA CONSTITUTION ET DE L’ARTICLE 44 BIS, ALINÉA 3,
 
@@ -3284,7 +3155,6 @@ En application des articles 17 bis et 44 bis du Règlement du Sénat, il revient
 [^2]: 2 Cf. par exemple les décisions n° 2015-719 DC du 13 août 2015 - Loi portant adaptation de la procédure pénale au droit de l’Union européenne et n° 2016-738 DC du 10 novembre 2016 - Loi visant à renforcer la liberté, l’indépendance et le pluralisme des médias. 3 Décision n° 2007-546 DC du 25 janvier 2007 - Loi ratifiant l’ordonnance n° 2005-1040 du 26 août 2005 relative à l’organisation de certaines professions de santé et à la répression de l’usurpation de titres et de l’exercice illégal de ces professions et modifiant le code de la santé publique. 4 Décision n° 2020-802 DC du 30 juillet 2020 - Loi organique portant report de l’élection de six sénateurs représentant les Français établis hors de France et des élections partielles pour les députés et les sénateurs représentant les Français établis hors de France.
 
 <!-- p. 134 -->
-<!-- entete-page: - 134 - -->
 
 En application du vademecum sur l’application des irrecevabilités au titre de l’article 45 de la Constitution, adopté par la Conférence des Présidents, la commission des affaires sociales a arrêté, lors de sa réunion du mercredi 11 octobre 2023, le périmètre indicatif du projet de loi n° 816 (2022-2023) portant transposition de l’accord national interprofessionnel relatif au partage de la valeur au sein de l’entreprise.
 
@@ -3317,7 +3187,6 @@ En revanche, la commission a estimé que ne présentaient pas de lien, même ind
 - à l’emploi et à la formation professionnelle.
 
 <!-- p. 135 -->
-<!-- entete-page: - 135 - -->
 
 # LISTE DES PERSONNES ENTENDUES ET
 
@@ -3362,7 +3231,6 @@ Marielle Mangeon, déléguée nationale à l’économie
 Louis Delbos, chargé d’études économie
 
 <!-- p. 136 -->
-<!-- entete-page: - 136 - -->
 
 ## Confédération française des travailleurs chrétiens (CFTC)
 
@@ -3401,7 +3269,6 @@ Aurore Vitou, sous-directrice des relations du travail
 Paul-Antoine Georges, sous-directeur du financement de la sécurité sociale
 
 <!-- p. 137 -->
-<!-- entete-page: - 137 - -->
 
 ## Mouvement des entreprises de France (Medef)
 
@@ -3420,7 +3287,6 @@ Adrien Chouguiat, directeur de mission affaires publiques
 - Union des employeurs de l’économie sociale et solidaire (UDES)
 
 <!-- p. 139 -->
-<!-- entete-page: - 139 - -->
 
 # LA LOI EN CONSTRUCTION
 

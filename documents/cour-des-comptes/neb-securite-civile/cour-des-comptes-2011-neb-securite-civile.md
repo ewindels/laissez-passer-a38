@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION SECURITE CIVILE 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SECURITE CIVILE 3 -->
 
 # Mission
 
@@ -46,14 +44,12 @@ errata: []
 ## Programme 128 – Coordination des moyens de secours
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SECURITE CIVILE 3 -->
 
 ## Sommaire
 
 Synthèse ................................................................................................ 5 Introduction .......................................................................................... 7 I - LA PROGRAMMATION ET L’EXECUTION BUDGETAIRES . 9 A - APERCU GENERAL DE L’EXECUTION DES CREDITS DE LA MISSION EN 2011 ........................................................................ 9 B - LA PROGRAMMATION DES CREDITS .................................. 11 C - LES DEPENSES DE L’EXERCICE ............................................ 18 II  - LE PILOTAGE DES MOYENS ALLOUES A LA MISSION ... 20 A - LA GESTION BUDGETAIRE .................................................... 20 B - LA GESTION DES EMPLOIS .................................................... 22 C - GESTION BUDGETAIRE ET DEMARCHE DE PERFORMANCE ............................................................................... 23 III  - ANALYSES SPECIFIQUES DE QUATRE ASPECTS DE L’EXERCICE 2011 ............................................................................ 25 A - L’EXERCICE 2011 AU REGARD DES DOCUMENTS PLURIANNUELS .............................................................................. 25 B - LES DEPENSES FISCALES ET LEUR EVOLUTION EN 2011 ............................................................................................................ 27 C - LA GESTION DES CREDITS DU TITRE 6 : LES DEPENSES D’INTERVENTION........................................................................... 28 D - LES OPERATEURS RATTACHES A LA MISSION ................ 31 IV  - LES RECOMMANDATIONS DE LA COUR .......................... 33 A - LE SUIVI DES RECOMMANDATIONS FORMULEES PAR LA COUR AU TITRE DE 2010 ............................................................... 33 B - RECAPITULATIF DES RECOMMANDATIONS DE LA COUR ............................................................................................................ 34 V  - ANNEXES .................................................................................... 0
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SECURITE CIVILE 5 -->
 
 # Synthèse
 
@@ -80,7 +76,6 @@ Dans une perspective pluriannuelle, le besoin de renouvellement de la flotte aé
 Sur le programme 128 - Coordination des moyens de secours, les subventions du fonds d’aide à l’investissement (FAI) ont été volontairement limitées, en raison du non paiement par certains SDIS de leur contribution aux frais de fonctionnement de l’infrastructure nationale partagée des transmissions (INPT) qui supporte le réseau ANTARES. La Cour recommande de mettre en œuvre la procédure de mandatement d’office prévue par le code général des collectivités territoriales pour recouvrer ces créances que l’Etat détient sur des Services départementaux d’incendie et de secours (SDIS). Sur le même programme, des dépenses d’investissement ont été bloquées en vue de combler, par reports de crédits sur 2012, l’insuffisance de ceux votés dans la LFI 2012.
 
 <!-- p. 8 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Année après année, des AE non affectées sont reportées qui pourraient être annulées.
 
@@ -107,7 +102,6 @@ Au titre de l’exercice 2011, la Cour formule deux recommandations principales 
 2° Poursuivre les progrès dans la gestion de la facturation des prestations de mise à disposition des moyens de la sécurité civile et le recouvrement des factures émises.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SECURITE CIVILE 7 -->
 
 # Introduction
 
@@ -130,7 +124,6 @@ La mission Sécurité civile est composée de deux programmes dont le responsabl
 [^1]: 1 Nucléaire, radiologique, biologique, chimique et explosif 2 Rénovation et remise aux normes des sites de déminage, renforcement des capacités de lutte contre les risques NRBCE et mise en service de nouveaux de moyens aériens. 3 Rénovation du système d’alerte et d’information des populations, fin du déploiement du dispositif national de radiocommunications opérationnelles ANTARES et renforcement de l’échelon zonal en matière de gestion interministérielle des crises.
 
 <!-- p. 10 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - le programme 161 - Intervention des services opérationnels (ISO), décliné en cinq actions4, rassemble les moyens opérationnels nationaux destinés à protéger la population en cas de catastrophe ;
 
@@ -159,7 +152,6 @@ Les dépenses de la mission sécurité civile peuvent subir des fluctuations imp
 [^5]: 5 1 : Préparation et gestion de crise - 2 : Coordination des acteurs de la sécurité civile - 3 : Soutien à la politique de sécurité civile.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SECURITE CIVILE 9 -->
 
 ## I - LA PROGRAMMATION ET L’EXECUTION
 
@@ -192,7 +184,6 @@ La non consommation de crédits résulte de plusieurs facteurs :
 - blocage, par le responsable de programme, de dépenses d’investissement afin de financer, par reports de crédits sur l’année 2012, une partie de la « participation » de la sécurité civile à l’effort de réduction des déficits publics qui s’est traduite par une diminution de crédits de la mission dans la LFI 2012 ;
 
 <!-- p. 12 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - solde d’un transfert de 6,59 M€ (CP) qui devait être fait vers un programme de la mission Défense ;
 
@@ -211,7 +202,6 @@ b) Programme 161 - Intervention des services opérationnels Il en va différemme
 Cette évolution a été rendu possible grâce aux reports des crédits 2010 sur 2011 (cf. infra).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SECURITE CIVILE 11 -->
 
 ### B - LA PROGRAMMATION DES CREDITS
 
@@ -234,7 +224,6 @@ La programmation budgétaire initiale a fait l’objet d’un visa favorable du 
 [^6]: 6 Créée à compter du 7 septembre 2011 par le décret du 23 août 2011 et un arrêté du même jour précités. 7 Ainsi, la DGSCGC a absorbé le pôle « planification » et la cellule veille analyse anticipation » de la direction de la prospective et de la planification de la sécurité nationale (DPPSN). 8 Réponse du 23 septembre 2010 du DSC au président du CIAP 9 Ainsi que la note du CBCM du 23 décembre 2010, visant les PBI des programmes rattachés au ministère, le prévoyait.
 
 <!-- p. 14 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t183 pages=14 -->
 |  | P 161 › AE | P 161 › CP | P 128 › AE | P 128 › CP |
@@ -266,7 +255,6 @@ La mission a ainsi bénéficié d’importants reports de crédits de 2010 sur 2
 Des transferts (AE= 1,7 M€ ; CP = -16,13 M€), ainsi que les ressources issues des fonds de concours et des attributions de produits (10,95 M€ AE=CP), ont également modifié les crédits votés.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SECURITE CIVILE 13 -->
 
 a) Sur le programme 161 Interventions des services opérationnels
 
@@ -291,7 +279,6 @@ Inversement, le décret n° 2011-1579 du 17 novembre 2011 a transféré 12,63 M�
 [^10]: 10 En application de l’article 15-II-2 de la LOLF, l’article 89 de la LFI pour 2011 a prévu la possibilité, pour une liste de programmes limitativement énumérés, de reporter les crédits de paiements 2010 non consommés sur l’exercice 2011 au plus à hauteur des crédits de paiement ouverts en LFI 2010. 11 La DGSCGC a indiqué que les projets annoncés prenaient beaucoup de temps à être lancés : SAIP, bases hélicoptères outre-mer, flotte avions. 12 En vue de financer l’acquisition d’un hélicoptère à la Martinique et la construction de bases accueillant des hélicoptères en Martinique et en Guadeloupe
 
 <!-- p. 16 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 b) Sur le programme 128 - Coordination des moyens de secours
 
@@ -308,7 +295,6 @@ c) Les fonds de concours et attributions de produits rattachés à la
 mission (cf. tableau 4 en annexe) La mission a bénéficié, en 2011, de rattachements de crédits par la voie de fonds de concours et attributions de produits : 10,95 M€ (en
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SECURITE CIVILE 15 -->
 
 AE=CP). Plus de la moitié de ces ressources (57 %) provient de l’Union européenne (6,24 M€) et plus du tiers (38 %) de la contribution des SDIS au frais de fonctionnement de l’INPT supportant le service ANTARES (4,19 M€).
 
@@ -321,7 +307,6 @@ En effet, un décret du 3 février 2006, modifié en 2010, prévoit la participa
 Par ailleurs, les prestations de services que la DGSCGC facture ne sont pas toutes réglées par leurs bénéficiaires. L’ARS de Guadeloupe n’a pas réglé en 2011, 152 000 € dus dans le cadre des transports sanitaires d’urgence. Depuis 2010, l’Office français de l’immigration et de l’intégration doit 639 468 € pour l’utilisation des aéronefs de la sécurité civile dans le cadre de reconduites à la frontière intervenues en 2008 et 2009. Le ministère de la santé, de la jeunesse et des sports est débiteur de 8 062 €, pour le déplacement d’un ministre. En 2011, ces prestations n’avaient toujours pas été recouvrées. 13 Le directeur des systèmes d’information et de communication (DSIC) du ministère de l’intérieur gère ces crédits par délégation du DGSCGC.
 
 <!-- p. 18 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 De plus, 737 006 € facturés en 2011 par la DGSCGC à des collectivités territoriales ont donné lieu à une émission tardive des titres de recettes et les produits ne seront donc recouvrés qu’en 2012.
 
@@ -342,7 +327,6 @@ Plus généralement, la gestion des engagements de la mission Sécurité civile 
 - au paiement des factures de maintenance des moyens aériens de l’année 2011 (4,2M€ en AE) non réglées avant la fin de gestion 2011 ;
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SECURITE CIVILE 17 -->
 
 - aux crédits bloqués en 2011 (15,7 M€ en AE ; 5,3 M€ en CP) et devant initialement servir à financer un avion de liaison et un hélicoptère,
 
@@ -371,7 +355,6 @@ La programmation budgétaire initiale était au plus juste tant pour les dépens
 [^14]: 14 Lorsque ces crédits auront été obtenus, en principe le 31 mars 2012, ils serviront à couvrir des besoins complémentaires de plus de 10 M€ (AE=CP), en particulier pour le maintien en condition opérationnelle des avions, que les réductions de crédits ouverts par la LFI 2012 par rapport à la LFI 2011 ont remis en cause. Ce besoin représente les 2/3 des reports demandés sur ce programme, dont une grande part avait déjà été reportée de l’année 2010.
 
 <!-- p. 20 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -394,7 +377,6 @@ b) Programme 161-Intervention des services opérationnels Le taux de consommatio
 [^15]: 15 Plus précisément 3-2 : « subvention pour charges de service public ». 16 Plus précisément 6-4 : « transfert aux autres collectivités ».
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SECURITE CIVILE 19 -->
 
 Titre 2 : ils ont été consommés à 99,5 % ; ces crédits n’auraient pas été suffisants si le ministère de la défense n’avait pas reporté en 2012 la liquidation d’indemnités (1,2 M€) et quelques recrutements.
 
@@ -413,7 +395,6 @@ annexe) Aucune tendance ne peut être dégagée de l’évolution des dépenses 
 Il apparaît toutefois clairement que les dépenses de rémunérations ont continument progressé chaque année (+7,8 % sur la période). Leur part est cependant passée de 29 % des dépenses annuelles en 2007 à 27,7 % en 2011.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, les dépense de titre 3 ont crû de 31 % sur la même période. Leur part au sein de la mission est passé de 24,2 % en 2007 à 30 % en 2011.
 
@@ -443,7 +424,6 @@ Les crédits annulés par les LFR et par le décret d’avance du 30 novembre 20
 [^17]: 17 La création du CRATANEM était affichée en 2010 comme une priorité. Néanmoins, ce centre ne devait plus être financé par le ministère de l’intérieur en 2011, nonobstant la convention précitée qui l’engageait. Le tsunami survenu le 11 mars 2011 au Japon a conduit à changer d’avis sur la nécessité de mener à bien ce
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SECURITE CIVILE 21 -->
 
 #### 2 - Dépenses différées ou anticipées, opérations de fin de gestion
 
@@ -476,7 +456,6 @@ projet. En tout état de cause,  comme l’a souligné le CBCM dans une note du 
 [^18]: 18 4,2 M€ recouvrés sur un total de créances de 7,1 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 3 - L’usage de la fongibilité
 
@@ -503,7 +482,6 @@ Le plafond d’emplois de la mission Sécurité civile qui découle de celui app
 Depuis 2009, le plafond d’emplois de la mission a été abaissé de 45 ETPT en LFI ; en exécution la baisse des ETPT n’a été que de 38.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SECURITE CIVILE 23 -->
 
 Le suivi du plafond d’emplois est assuré dans un outil élaboré par la direction financière du ministère (DEPAFI) sur un tableur, ni INDIA ODE, ni Chorus ne permettant d’assurer un suivi fiable. Alors que le Premier ministre a rappelé, le 27 février 2011, la nécessité de renforcer le pilotage et le contrôle de la masse salariale et des emplois de l’Etat, le CBCM reconnaît que son contrôle sur le respect du plafond d’emplois repose uniquement sur les éléments que lui transmet la DEPAFI.
 
@@ -524,7 +502,6 @@ Dans la LFI 2012, 8 ETPT du plafond d’emplois de la mission Administration gé
 Les objectifs et les indicateurs de la mission ont été pour l’essentiel définis lors de la préparation du PLF 2006, première année d’application de la LOLF. Des ajustements marginaux ont été effectués lors de la préparation du PLF 2011. Les conclusions de juin 2010 du comité interministériel d’audit des programmes (CIAP) ont entraîné une réforme importante du référentiel de performance, lors de la préparation du PLF 2012.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour le PLF 2011, un seul indicateur du programme 12819 a été modifié. En 2012, la mise en place de nouveaux outils de gestion au sein de la DGSCGC associée à un nouveau référentiel de performance de la mission civile, préconisé tant par le CIAP que par la Cour des Comptes, visera à renforcer les liens entre la performance et l’allocation des crédits.
 
@@ -547,7 +524,6 @@ Objectif n° 3 : optimiser le coût d’exploitation de la flotte du Groupement 
 [^19]: 19 L’indicateur d’accidentologie des sapeurs pompiers a retenu un périmètre plus large : tous les accidents de service sont désormais retenus pour le calcul alors qu’antérieurement, seuls ceux en service commandé étaient pris en compte. La modification de cet indicateur visait à incorporer l’intégralité des accidents afin de restituer la dangerosité du métier de sapeur-pompier.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SECURITE CIVILE 25 -->
 
 Pour les hélicoptères, les cibles de disponibilité ont été revues à la baisse au cours de la période du triennal, car le taux de 80 % correspond à un plafond technique qui suppose l’absence de panne durant l’année, ce qui n’est jamais le cas en pratique.
 
@@ -584,7 +560,6 @@ Les plafonds de crédits de la mission et l’écart avec l’exécution sont r�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Ecart avec l'exécution du budget triennal 2009-2011
 
@@ -621,7 +596,6 @@ Pour le deuxième budget triennal 2011-2013, la loi n° 2010-1645 du 28 décembr
 [^20]: 20 Hors fonds de concours.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SECURITE CIVILE 27 -->
 
 <!-- tableau id=p029-t199 pages=29 -->
 - **Titre** : Ecart de l'exécution avec le budget triennal 2011-2013
@@ -650,7 +624,6 @@ La principale disposition, créée en 1996, rattachée au programme 128, exonèr
 La seconde, créée en 2004, rattachée au programme 161, exonère des droits de mutation les successions des sapeurs-pompiers décédés en opération de secours.
 
 <!-- p. 30 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 2 - La qualité de l’évaluation budgétaire des dépenses fiscales de la mission
 
@@ -675,7 +648,6 @@ Les dépenses du titre 6 sont constituées à plus de 80 % de dépenses régies 
 21Source : FARANDOLE
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SECURITE CIVILE 29 -->
 
 #### 2 - Le dynamisme des dépenses d’intervention sur la période 2007-2011 (cf. tableau 8 en annexe)
 
@@ -698,7 +670,6 @@ Pour les dépenses d’intervention dont le montant est imprévisible, la DGSCGC
 Pour les dépenses de caractère récurrent qui sont relativement stables, les besoins de crédit sont estimés ainsi :
 
 <!-- p. 32 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - les dépenses de pensions, prestations rattachées et indemnités versées aux victimes d’accidents22 (12,39 M€) sont estimées par la Caisse des dépôts et consignations ;
 
@@ -723,7 +694,6 @@ Pour la subvention de l’Etat allouée à l’ENSOSP, il avait été décidé e
 [^22]: 22 Sapeurs-pompiers volontaires et anciens agents de la défense passive. 23 Le ministère de l’intérieur participe à hauteur de 25 % des dépenses de la brigade des sapeurs-pompiers de Paris (BSPP) en application de l’article L.2512-19 du CGCT. 24 Le ministère de l’intérieur participe aux dépenses de la protection civile : les frais de fonctionnement de la préfecture de police sont remboursés par l’Etat à la Ville de Paris sur la base de 40 % de la charge nette du service, les rémunérations des personnels d’Etat du SIPC étant remboursées à 100 %. Les dépenses de fonctionnement du STIIC et du contrôle des installations classées ont été intégralement transférées, en 2011, au ministère chargé de l’environnement ce qui a réduit la participation du ministère de l’intérieur à 0,65 M€ en CP en 2011 contre 2,5M € en 2010.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SECURITE CIVILE 31 -->
 
 Le FAI constitue enfin la variable d’ajustement des dépenses d’intervention25. En 2011, les subventions versées par le FAI ont été de 12,6 M€, en réduction de 64 % par rapport à 2010 et alors que 21,36 M€ étaient initialement prévus dans le PAP annexé au PLF 2011. Fin 2011, sur les engagements juridiques pluriannuels connus sur le FAI, il restait encore 30,9 M€ à payer.
 
@@ -746,7 +716,6 @@ Il est dommage que l’exclusion de l’ENSOSP de la liste des opérateurs prive
 [^26]: 26 Le contrôle ; le financement majoritaire par l’Etat, direct ou indirect, selon une approche emplois-ressources ; les décisions spécifiques pour les entités aux marches du périmètre.
 
 <!-- p. 34 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Depuis 2007, la subvention de fonctionnement versée (4,29M€ en 2011) à été réduite de 3 %.
 
@@ -765,7 +734,6 @@ Dans le cadre de l’audit des programmes de la mission Sécurité civile en 201
 Dans le cadre de la réflexion que la DGSCGC a menée pour répondre aux recommandations du CIAP, un nouvel indicateur a été mis en place dans le PAP 2012 ; il vise désormais à suivre, d’une part, la concentration de l’institution sur ses missions premières que sont les formations initiales (FI) et d’adaptation à l’emploi (FAE), et, d’autre part, la part de la FI et la FAE dédiée au volontariat.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SECURITE CIVILE 33 -->
 
 ## IV - LES RECOMMANDATIONS DE LA COUR
 
@@ -790,7 +758,6 @@ La Cour avait recommandé de gérer plus rigoureusement la facturation des prest
 Pour les prestations facturées en 2010 mais non payées, la DGSCGC a recouvré certains titres de recettes qui avaient été émis 27 Respecter le principe de spécialité des crédits en ne gérant pas sur un programme dédié à la coordination des moyens de secours des crédits destinés à organiser une campagne de vaccination. (sans objet en 2011)
 
 <!-- p. 36 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 tardivement en 2010 et a réémis, en 2011, des titres de recettes émis en 2010 mais rejetés par le comptable ministériel. La DGSCGC entend poursuivre cette gestion plus rigoureuse de la facturation des prestations de mise à disposition des moyens de la sécurité civile et de leur recouvrement.
 
@@ -815,7 +782,6 @@ Recommandation n°1 : Poursuivre les progrès dans la facturation des prestation
 Recommandation n°2 : Poursuivre la réflexion sur la possibilité de fusionner les deux programmes de la mission en un seul en recherchant une mission existante où insérer au mieux cet éventuel programme unique pour la sécurité civile.
 
 <!-- p. 38 -->
-<!-- entete-page: MISSION SECURITE CIVILE 0 -->
 
 ## V - ANNEXES
 
@@ -910,7 +876,6 @@ MISSION SECURITE CIVILE 3
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: MISSION SECURITE CIVILE 6 -->
 
 <!-- tableau id=p044-t191 pages=44 -->
 - **Titre** : Tableau 4 : les fonds de concours et attributions de produits
@@ -1024,7 +989,6 @@ MISSION SECURITE CIVILE 9
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SECURITE CIVILE 11 -->
 
 #### Tableau 7 : Exécution du budget triennal
 

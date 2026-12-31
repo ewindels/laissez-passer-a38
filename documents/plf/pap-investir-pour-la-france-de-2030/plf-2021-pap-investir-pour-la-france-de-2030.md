@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -181,7 +180,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## INVESTISSEMENTS D'AVENIR
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Investissements d'avenir Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -210,7 +208,6 @@ En outre, parmi les critères appréciés lors de la sélection, les projets doi
 Enfin, les processus de sélection et de suivi des projets sont régulièrement revus, afin d’optimiser leur efficacité, notamment en termes de délais.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Investissements d'avenir Mission 9 -->
 
 \3. Les décisions d’investissement sont prises en considération d’un retour sur investissement, financier ou non financier. Au-delà de l’appui à l’enseignement, qui constitue un investissement d’avenir en soi, les actions du PIA doivent donner lieu à la constitution d’actifs financiers, matériels, ou incorporels ou d'externalités positives bénéficiant à toute la société (propriété intellectuelle, réduction des gaz à effet de serre, contribution à la résilience de notre économie…), lorsque cela est possible. Les actifs financiers sont privilégiés. Les subventions et avances remboursables octroyées aux entreprises sont exclusivement réservées à la phase la plus amont de l’innovation, et donnent lieu à un retour financier vers l’État en cas de succès. Lorsque la constitution d’actifs tangibles n’est pas envisageable, la pérennité du projet, au-delà du soutien du PIA, doit être assurée grâce à l’engagement à long terme des porteurs.
 
@@ -237,7 +234,6 @@ Le PIA a pour objectif de renforcer la croissance potentielle de la France, en m
 Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont été ouvertes en 2017, soit 10 Md€. Les crédits de paiement versés aux opérateurs chargés de la mise en œuvre du PIA 3 (Caisse des dépôts et consignations, ADEME, Bpifrance, ANR)  sont autorisés annuellement au sein des 3 programmes de la présente mission, depuis la loi de finances pour 2018.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Investissements d'avenir Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 La chronique ci-après présente les CP exécutés en 2018 et 2019 (hors rattachement des crédits PIA 1 et 2 en redéploiements), les crédits ouverts en LFI 2020 et les crédits proposés dans le cadre du PLF 2021 pour les programmes 421, 422 et 423.
 
@@ -271,7 +267,6 @@ Enfin, le PIA 4 interviendra également en fonds propres, pour soutenir la struc
 Le PIA 4 s'inscrit pleinement dans le plan de relance annoncé par le Premier ministre le 3 septembre dernier à hauteur de 11 Md€ (cf. supra).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Investissements d'avenir Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -322,14 +317,12 @@ Source des données : SGPI (données du SISE et suivi des frais de gestion)
 Mode de calcul : Frais de gestion facturés au PIA en N / moyenne des engagements, contractualisations et décaissements nets en N
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Investissements d'avenir Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Pour les années précédentes (exécution sur 2018 et 2019), la part des frais de gestion dans la moyenne des engagements, contractualisations et décaissements de l'ensemble des actions des 3 PIA représentait environ 2,7 %. Il est important d'établir une distinction entre cette part portant sur les actions en aides d'État (1,5 %) et la moyenne pour les actions en fonds d'investissement (11 %). En 2020, cette part moyenne devrait être légèrement réduite en raison de l'expiration de plusieurs actions du PIA 1. En parallèle, les engagements, contractualisations et décaissements connaissent une croissance toujours dynamique en raison de l'accélération de la mise en œuvre du PIA 3. Cette tendance se confirmera en 2021. En 2023, l'objectif est de parvenir à un poids total de 2 % avec la clôture progressive des actions du PIA 2 et une activité des opérateurs recentrée sur le suivi des projets en vitesse de croisière pour le PIA 3.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Investissements d'avenir Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -359,7 +352,6 @@ Pour les années précédentes (exécution sur 2018 et 2019), la part des frais 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -404,10 +396,8 @@ Pour les années précédentes (exécution sur 2018 et 2019), la part des frais 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Investissements d'avenir Mission 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Investissements d'avenir Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -447,7 +437,6 @@ Pour les années précédentes (exécution sur 2018 et 2019), la part des frais 
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -474,7 +463,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 - le rôle des opérateurs, en charge notamment du suivi administratif et financier des ressources et des conventions de subvention conclues avec les porteurs de projets ainsi que du versement des subventions à leur profit.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche PRÉSENTATION STRATÉGIQUE Programme n° 421 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -493,7 +481,6 @@ Outre les objectifs stratégiques du programme, les 7 conventions conclues en 20
 ### INDICATEUR 3.1 Part des cofinancements dans la gestion des équipements structurants soutenus par le PIA
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -531,7 +518,6 @@ Une évolution est notable à compter de 2020 compte tenu de l'intégration du p
 Par ailleurs, il faut noter que la part des établissements augmente progressivement au fil du déploiement des actions (dernières données disponibles en date du RESR 2020 pour la rentrée 2019). Le PIA étant un outil d’expérimentation et non de déploiement, les deux cibles n’ont pas vocation à couvrir l’ensemble des établissements scolaires.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 21 -->
 
 ### OBJECTIF
 
@@ -567,7 +553,6 @@ Cette régression tient essentiellement à la progression des universités chino
 Enfin, cet indicateur et la régression attendue doivent être analysés en rapport avec les excellents résultats du classement de Shanghai 2020 : dans le groupe des 50 premières universités de cette édition, la France se positionne désormais à la 3e position derrière les États-Unis et le Royaume-Uni avec 3 établissements : l’Université Paris Saclay, l’Université Paris Sciences et Lettres et Sorbonne Université. Dans les 100 premières universités, ce sont 5 universités françaises qui sont classées : l’Université de Paris et l’Université de Grenoble Alpes sont en effet classées entre la 50 e et la 100e place. Ces 5 universités portent toutes une IdEx labellisée dans le cadre du PIA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 L'indicateur 2.1.2 en net recul est le résultat de l’évolution de 2 universités dans le classement de Leiden qui passent de la classe comprise entre la 175e et la 200e place à la classe comprise entre la 200e et la 225e place. Cette évolution illustre la régression mentionnée pour l’indicateur précédent. Leurs diplômés ne sont donc plus pris en compte dans l’indicateur. Ce recul reste cependant limité par la création de plusieurs établissements expérimentaux labellisées IdEx ou ISITE et figurant désormais dans les 200 premières places du classement de Leiden.
 
@@ -610,7 +595,6 @@ Cette évolution traduit deux tendances : (i) la montée en puissance de la rec
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 421 23 -->
 
 Précisions méthodologiques
 
@@ -627,7 +611,6 @@ Les montants présentés correspondent au cofinancement des EQUIPEX des PIA 1 et
 Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mise en œuvre du PIA 3 à venir en retenant une hypothèse d'un effet de levier équivalent à 1.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -664,7 +647,6 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Soutien des progrès de l'enseignement et de la recherche Programme n° 421 25 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -699,7 +681,6 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p026-t226 pages=26 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -714,7 +695,6 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 27 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -736,7 +716,6 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -770,7 +749,6 @@ Toutefois, la tendance de cet indicateur reste à la hausse compte tenu de la mi
 Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont été ouvertes en 2017, soit 10 Md€ (10,3 Md€ après redéploiements depuis les PIA 1 et 2). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, 2,7 Md€ ont été engagés et, à fin 2020, il reste un montant de 1,95 Md€ à couvrir sur l’enveloppe des actions du P421. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’État de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -796,7 +774,6 @@ En janvier 2019, tous les projets avaient été contractualisés (signature d’
 Un appel à projets intitulé "Hybridation des formations de l’enseignement supérieur" à hauteur de 30  M€ a été lancé en juin 2020 et s'est clôturé début juillet. Il s'inscrit en réponse aux difficultés occasionnées par la prolongation des mesures sanitaires liées à la lutte contre la COVID 19 et ce, afin de développer de nouveaux modes d'enseignement à la fois en présentiel et en distanciel. Cet investissement a ainsi pour objectif de conduire à une transformation profonde et de long terme de l’ensemble des pratiques pédagogiques dans l’enseignement supérieur. 15 lauréats ont été sélectionnés pour un montant total d'aide de 21,7 M€. La rapidité d’exécution de cet appel à projets a été essentielle pour déployer les premiers projets dès la rentrée universitaire 2020.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p030-t150 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -844,7 +821,6 @@ Dans le cadre du programme national pour l’intelligence artificielle (IA) anno
 - Toulouse – « ANITI » avec pour applications privilégiées le transport, l’environnement et la santé.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 31 -->
 
 Ces 4 instituts 3IA sont labellisés pour une période initiale de quatre ans, avec une contribution de 88  M€ depuis les PPR. Les projets sont actuellement en cours de contractualisation. L'objectif est de mobiliser 225 M€ en tenant compte des cofinancements des partenaires publics et privés à terme.
 
@@ -886,7 +862,6 @@ L’utilisation d’équipements scientifiques de qualité, régulièrement reno
 L'action « Équipements structurants pour la recherche », encadrée par la convention du 22 décembre 2017 entre l’État et l'ANR, est dotée de 350 M€ ouverts en loi de finances pour 2017 (200 M€ de subventions et 150 M€ de dotations décennales). Après redéploiements 2019, le montant de subventions a été revu à 190 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Un effort important est donc consenti par le PIA 3, pour les équipements d’envergure nationale, dont la vocation principale est la recherche scientifique, et qui soutiennent un leadership scientifique français. La dimension numérique, utile à tous les champs de la connaissance, et à même de permettre des approches scientifiques et conceptuelles nouvelles, est particulièrement importante.
 
@@ -924,7 +899,6 @@ Le PIA a permis de faire émerger 10 IDEX et 9 ISITE, universités de recherche 
 - Les projets méritant des adaptations pour être soutenus par le PIA et pour lesquels une enveloppe de 98 M€ a été réservée.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 33 -->
 
 Les moyens consacrés à cette action soutiennent des projets visant à amplifier les démarches intégratives.
 
@@ -972,7 +946,6 @@ Les projets des 24 lauréats de cet AAP sont en cours de mise en œuvre.
 Les CP demandés pour 2021 s'élèvent à 30 M€ conformément à la trajectoire prévue en dotations décennales.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p034-t150 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1010,7 +983,6 @@ L’appel à manifestations d’intérêt (AMI) est ouvert du 23 mars 2018 au 23
 Compte tenu du redéploiement de 150 M€ en AE effectué depuis cette action dans le cadre de la loi de finances rectificative III pour 2020 vers l'action "Grands défis" du programme 423, aucun crédit de paiement n'est ouvert en 2021 sur cette action.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 35 -->
 
 ### ACTION %
 
@@ -1042,7 +1014,6 @@ Cette action vise à financer des innovations dans le domaine éducatif, princip
 Les CP demandés pour 2021 s'élèvent à 90 M€, dont 10 M€ de dotations décennales.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p036-t162 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1055,7 +1026,6 @@ Les CP demandés pour 2021 s'élèvent à 90 M€, dont 10 M€ de dotations d
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Soutien des progrès de l'enseignement et de la recherche JUSTIFICATION AU PREMIER EURO Programme n° 421 37 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1088,7 +1058,6 @@ Les CP demandés pour 2021 s'élèvent à 90 M€, dont 10 M€ de dotations d
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Soutien des progrès de l'enseignement et de la recherche Programme n° 421 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p038-t140 pages=38 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -1117,7 +1086,6 @@ Les CP demandés pour 2021 s'élèvent à 90 M€, dont 10 M€ de dotations d
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Valorisation de la recherche Programme n° 422 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1148,7 +1116,6 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnement décisionnel ad hoc qui repose sur un avis consultatif du comité de pilotage et sur une décision du gestionnaire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Valorisation de la recherche Programme n° 422 41 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1163,7 +1130,6 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 ### INDICATEUR 2.1 Taux de réussite commerciale des actions concourant à la performance environnementale
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1215,7 +1181,6 @@ Les dépenses totales sont les charges facturées dans l’année au sens compta
 Une des principales missions des SATT est de regrouper les acteurs de la valorisation de la recherche dans un objectif de simplification pour mettre fin au morcellement des structures et améliorer ainsi l’efficacité du transfert de technologies. Le premier sous-indicateur a pour objectif de déterminer la capacité des SATT à parvenir à l’équilibre de leurs comptes, voire à dégager des bénéfices à partir des diverses sources de financement dont elles bénéficient, notamment les revenus tirés de la propriété intellectuelle. Ce taux de couverture permet donc de mesurer l’évolution de l’atteinte de cet objectif et de suivre les efforts d’optimisation de l’activité de ces structures, en terme d’efficacité opérationnelle et commerciale. Le deuxième sous-indicateur permet de mesurer l’effet de rapprochement dans le paysage de la recherche. Le nombre de brevets déposés par an en France est de l’ordre de 16 000.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Valorisation de la recherche Programme n° 422 43 -->
 
 A titre d'illustration, 288 nouveaux brevets prioritaires ont été déposés en 2019 par les SATT portant le total depuis 2012 à 2783. L’année 2019 est marquée par une légère diminution du nombre de brevets déposés par les SATT par rapport aux dernières années. Cette diminution n’est pas accompagnée par une diminution du nombre de déclarations d’invention ce qui montre que les SATT poursuivent un travail de sélection des meilleurs projets tout en veillant à la maitrise des dépenses de propriété intellectuelle sur des portefeuilles qui nécessitent des investissements de moyen terme. Le nombre de projets de maturation accompagnés par les SATT se stabilise à environ 300 par an. Ce chiffre témoigne de la tendance des SATT à faire évoluer leur modèle en accompagnant moins de projets mais sur une durée plus longue permettant ainsi de consolider les perspectives de transfert.
 
@@ -1244,7 +1209,6 @@ Mode de calcul : moyenne du nombre de partenaires par projet d'innovation territ
 Lors de l'appel à candidatures au titre de l'action "Territoires d'innovation de grande ambition", le nombre total de partenaires sensibilisés lors du dépôt de candidatures atteignait 1900. Au niveau des 24 lauréats, le nombre total de partenaires à terme devrait s'élever à 790 environ, soit une cible en 2023 d'une moyenne de 33 partenaires par projet. Les accords de consortium sont encore en cours de signature à ce jour, et devraient être finalisés en 2021. La cible devrait donc être atteinte dès 2021 puis n'évoluer qu'à la marge.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Valorisation de la recherche Programme n° 422 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -1277,7 +1241,6 @@ Les remboursements d’avances devraient s'intensifier dans les trois prochaines
 Les volumes d’engagement et de décaissement continuent parallèlement à s’accroître avec la mise en œuvre des actions du PIA 3. A plus long terme, la cible devra être supérieure ou égale à 50 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 45 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1310,7 +1273,6 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Valorisation de la recherche Programme n° 422 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1341,7 +1303,6 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Valorisation de la recherche Programme n° 422 47 -->
 
 <!-- tableau id=p047-t226 pages=47 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1359,7 +1320,6 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1379,7 +1339,6 @@ Les volumes d’engagement et de décaissement continuent parallèlement à s’
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 49 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1417,7 +1376,6 @@ Totaux 660 000 000 1 094 675 000 200 000 000 0
 Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont été ouvertes en 2017, soit 10 Md€ (10,3 Md€ après redéploiements depuis les PIA 1 et 2). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, 3,54 Md€ ont été engagés et, à fin 2020, il reste un montant de 1,95 Md€ à couvrir sur l’enveloppe des actions du P422. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’État de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1453,7 +1411,6 @@ Le développement de start-up ambitieuses à forte intensité technologique (dee
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 51 -->
 
 ### ACTION %
 
@@ -1487,7 +1444,6 @@ En outre, en réponse à la crise sanitaire et ses conséquences, des mesures ex
 L'objectif d'engagement du volet "French Teh Seed" est de 56,5 M€ en 2020 et 83 M€ en 2021 ; l'objectif d'engagement du volet "French Tech Bridge " est de 80 M€ en 2020.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION %
 
@@ -1519,7 +1475,6 @@ Par ailleurs, un soutien en fonds propres est également prévu dans cette actio
 Enfin, en lien avec l’Agence nationale pour la rénovation urbaine, 15 territoires sont accompagnés pour mettre en œuvre le volet « quartiers » de « Territoires d’innovation  (« ANRU + »). Ce volet accompagne le déploiement de l’innovation et des pratiques d’excellence dans certains quartiers prioritaires de la politique de la ville en renouvellement urbain. A ce stade plus de 26 M€ sur une enveloppe de 50 M€ ont été engagés et sont en cours de contractualisation avec les porteurs.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 53 -->
 
 Les CP proposés en 2021 pour cette action s'élèvent à 75 M€ en subventions et 50 M€ en fonds propres.
 
@@ -1548,7 +1503,6 @@ Cette action a par ailleurs la particularité d’être opérée sur une convent
 Un soutien en fonds propres est également prévu dans ce volet « Démonstrateurs » afin d’accompagner les premières mises en œuvre commerciales des développements dans le domaine des infrastructures énergétiques. Ces fonds propres doivent permettre d’investir dans des projets d’infrastructures innovantes, aux côtés des promoteurs initiaux de ces innovations et du secteur privé afin de partager les risques technologiques inhérents au lancement de ce type d’opérations, en l’absence de première référence commerciale. La société ADEME Investissement SAS a été constituée par décret le 9 novembre 2018. La souscription initiale de l’ADEME, agissant au nom et pour le compte de l’État, au capital de la société est de 50 M€. Deux tranches complémentaires de 50 M€ ont été versées en 2019 et 2020. ADEME Investissement a pour objet l’investissement minoritaire dans des projets d’infrastructure innovants de type première commerciale ou « first of a kind ». En février 2020, le fonds « Eiffel Gaz Vert » a été lancé aux cotés de la Banque des Territoires, GRTgaz, Société Générale Assurances. Ce fonds entend participer activement au développement de la filière du gaz renouvelable en France et en Europe en finançant de 50 à 100 unités de méthanisation via des prises de participation minoritaires et d’autres apports en capital ou quasi-capital. Témoignant de l’engagement de chacun des acteurs, Eiffel Gaz Vert est, dès son lancement, doté de plus de 100 M€ d’engagements et atteindra à terme 200 M€. A ce jour, la société a examiné 36 projets potentiels, dont 16 ont fait l'objet d'un passage en premier comité et 3 étaient en instruction active à la fin 2019. L'activité au premier semestre 2020 a néanmoins été fortement ralentie, l'impact de la crise sanitaire restant encore difficile à évaluer à ce stade.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2021, les CP proposés s'élèvent à 100 M€ en fonds propres, 54 M€ en subventions et 56 M€ en avances remboursables, soit un total de 210 M€ à verser à l'ADEME.
 
@@ -1587,7 +1541,6 @@ Au regard des versements effectués depuis 2018 sur cette action, il n'est pas p
 L'action « Nouveaux écosystèmes d'innovation » vise à poursuivre le financement des Instituts hospitalo-universitaires (IHU) à expérimenter des dispositifs complémentaires aux SATT, en nombre limités, afin d’augmenter la couverture territoriale des dispositifs de valorisation mutualisés. Cette action est dotée de 125 M€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 55 -->
 
 S’agissant du volet « IHU », la convention du 21 mars 2017 entre l’État et l'ANR, qui prévoit 95 M€ après redéploiements en 2018 (68 M€ de dotations décennales et 27 M€ de subventions), a donné lieu au lancement d'un appel à projets à l'automne 2017 pour sélectionner de nouveaux IHU, pôles d’excellence en matière de recherche, de soin, de formation et de transfert de technologies dans le domaine de la santé. Ces pôles d’excellence doivent renforcer la compétitivité scientifique internationale de la recherche française, son attractivité pour les industriels de la pharmacie, des biotechnologies et des technologies pour la santé, ainsi que son potentiel de valorisation et de transfert des résultats de la recherche vers le patient et la population. L’année 2018 a été dédiée à la sélection des projets qui s’est tenue en deux temps : évaluation sur dossiers puis auditions des projets présélectionnés (7 sur 17 projets initialement soumis). A l’issue de ce processus, le projet FOReSIGHT a été considéré comme répondant dans tous ses aspects aux critères d’excellence attendus et a donc été retenu comme lauréat au label d’IHU et à un financement de 50 M€ sur dix ans. Trois projets additionnels ont été distingués par le jury : PreciDIAB, PRISM et THEMA. Ces projets, qui ne peuvent bénéficier du label IHU, se répartiront un financement de 15 M€ maximum. Les projets retenus ont tous été contractualisés à ce jour et sont en cours de décaissement. Les 30 M€ restants devraient contribuer au financement de la création d'un Collecteur Analyseur de Données dans le cadre du Plan France Médecine Génomique.
 
@@ -1621,7 +1574,6 @@ Dans la continuité des PIA 1 et 2, cette action vise à accélérer le passage
 1) Le volet « Accélération des SATT », régi par l’avenant n°6 du 28 décembre 2017 à la convention du 29 juillet 2010 entre l’État et l'ANR relative à l'action « Fonds national de valorisation ». 200 M€ sont prévus afin de permettre aux SATT poursuivre leur autonomisation financière progressive après échéance du PIA 1 et de mener à bien leur mission de valorisation des inventions issues des laboratoires de recherche (maturation, transfert, prestations…). Un montant de 83 M€ est prévu en 2021 conformément à la trajectoire actualisée dans le cadre de la convention du 4 mars 2020 portant avenant n°1 à la convention du 19 août 2019 entre l'État et l'ANR relative au FNV.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 2) Le volet « recherche hospitalo-universitaire 2 » doté de 146,683 M€ à la suite des redéploiements opérés en 2019. La vague 4 est close depuis fin 2018 et permettra de financer des projets de recherche innovants, d’excellence et de grande ampleur dans le domaine de la santé, portés par des équipes hospitalo-universitaires situés dans un établissement de santé. Proposant un modèle de recherche « translationnelle », les projets RHU associent secteurs académique, hospitalier et entreprises. 15 projets ont été retenus pour cette vague 4 pour un montant d'aide de 121 M€ à partir de 67 dossiers examinés par le jury international. Cette action étant régie par une convention commune avec le PIA 2, les CP prévus au titre du PIA 3 sont mobilisés depuis 2020, un montant de CP de 57,5  M€ est proposé pour 2021.
 
@@ -1642,7 +1594,6 @@ Au 30 juin 2020,  29 M€ ont été engagés sur ce volet et correspondent pri
 Un montant de 50 M€ est demandé sur 2021 (32 M€ en subventions et 18 M€ en avances remboursables).
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 57 -->
 
 <!-- tableau id=p057-t150 pages=57 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1658,7 +1609,6 @@ Un montant de 50 M€ est demandé sur 2021 (32 M€ en subventions et 18 M�
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Valorisation de la recherche Programme n° 422 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -1695,7 +1645,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Valorisation de la recherche Programme n° 422 59 -->
 
 <!-- tableau id=p059-t140 pages=59 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -1724,7 +1673,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1753,7 +1701,6 @@ Outre les objectifs stratégiques du programme, les conventions qui lient l’É
 - le rôle de la Caisse des dépôts et consignations, de Bpifrance et de l’ADEME, chargés notamment du suivi administratif et financier des ressources et des conventions de subvention conclues avec les porteurs de projets ainsi que du versement des subventions à leur profit.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises PRÉSENTATION STRATÉGIQUE Programme n° 423 63 -->
 
 Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnement décisionnel ad hoc qui repose sur un avis consultatif du comité de pilotage et sur une décision du gestionnaire.
 
@@ -1770,7 +1717,6 @@ Comme dans les PIA précédents, les fonds d'investissement ont un fonctionnemen
 ### INDICATEUR 2.1 Evolution du nombre de partenaires privés impliqués dans des projets d'innovation collaborative (PSPC)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1809,7 +1755,6 @@ Le programme French Tech 120 est un dispositif d’accompagnement renforcé de l
 Dans ce cadre, il apparaît pertinent d'établir un lien entre le nombre d'entreprises financées par le PIA figurant dans la liste de la French 120. A ce stade, 55 entreprises financées par le PIA bénéficient de ce label, pour un montant total d'aide de 147 M€, soit une part de 45 %. Les cibles prévisionnelles sont à ce stade indicatives afin de pouvoir approfondir l'analyse de la place des entreprises financées par le PIA dans la prochaine promotion de la FT 120.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accélération de la modernisation des entreprises Programme n° 423 65 -->
 
 ### INDICATEUR 1.2 – Investissements en capital innovation en proportion du PIB
 
@@ -1856,7 +1801,6 @@ Source des données  : SGPI / Bpifrance
 Mode de calcul : Nombre de partenaires impliqués dans des projets PSPC en N-1 et N+1.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accélération de la modernisation des entreprises Programme n° 423 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Les décisions du Premier ministre mentionnent tous les partenaires qui sont liés par un accord de consortium dans le cadre de cette action PIA. Bpifrance contractualise ensuite avec chacun des partenaires. La cible « partenaire privé » inclut les EPIC, les associations et tout autre partenaire ayant une activité similaire à celle d’une entreprise
 
@@ -1867,7 +1811,6 @@ L’objectif est d’augmenter chaque année la proportion d’acteurs ayant des
 Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de partenaires privés. En effet, au 1er semestre 2020, la 1ère relève de l'appel à projets "PSPC - Régions" permet d'ores et déjà une croissance par rapport à 2019 de + 12,3 % (+ 53 partenaires). En estimant un nombre constant de nouveaux partenaires privés chaque année (+ 60), le taux de croissance serait de + 12 % en 2021 et 10 % 2023 dans la mesure où l'assiette totale de partenaires est plus importante au fil des années.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 67 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1908,7 +1851,6 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accélération de la modernisation des entreprises Programme n° 423 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1945,7 +1887,6 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accélération de la modernisation des entreprises Programme n° 423 69 -->
 
 <!-- tableau id=p069-t226 pages=69 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1963,7 +1904,6 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1987,7 +1927,6 @@ Selon les estimations Bpifrance, la prévision 2020 est actualisée à +20 % de 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 71 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2033,7 +1972,6 @@ sur AE nouvelles en 2021 / AE 2021
 Les autorisations d'engagement correspondant à l'intégralité du PIA 3 ont été ouvertes en 2017, soit 10 Md€ (10,3 Md€ après redéploiements depuis les PIA 1 et 2). Les CP destinés à couvrir les AE sont ouverts chaque année depuis 2018 pour être versés sur les comptes au Trésor des quatre opérateurs du PIA 3 : la Caisse des dépôts et consignations (CDC), Bpifrance, l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) et l’Agence nationale de la recherche (ANR). Depuis 2018, 4 Md€ ont été engagés et, à fin 2020, il reste un montant de 1,7 Md€ à couvrir sur l’enveloppe des actions du P423. Les échéanciers de paiement sont revus à la lumière des mouvements qui ont donc été opérés sur les programmes depuis 2018 ainsi que des besoins liés à l’État de la mise en œuvre des actions retracée par ailleurs dans le jaune budgétaire dédié.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2059,7 +1997,6 @@ Au 30 juin 2020, un total de 361 M€ était engagé depuis le lancement de l'a
 Enfin, une seconde vague spécifique en collaboration avec les régions (PSPC-Régions n°2) a été lancée en septembre 2020 après la première vague clôturée en 2019. Pour mémoire, ce dispositif vise des projets collaboratifs d'assiette inférieure à 4 M€, ayant vocation à être cofinancés par des collectivités territoriales. Pour la première vague, 76 projets avaient été déposés, 35 projets ont reçu un avis favorable de cofinancement régional. Ces projets ont été décidés en février 2020, représentant 22 M€ d’aides pour le PIA.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 73 -->
 
 <!-- tableau id=p073-t150 pages=73 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2097,7 +2034,6 @@ Ce volet est régionalisé : 81,3 M€ (enveloppe revue après redéploiements
 Le dispositif au niveau national a été lancé en novembre 2018 dans le cadre d'un appel à projets qui a été clôturé en janvier 2020. Cet appel à projets comporte en outre un volet destiné à soutenir la mise en place de plateformes numériques dans les filières du Conseil national de l’industrie (CNI). A ce jour, environ 19 M€ ont été engagés au titre de cette procédure.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 (ii) "Modernisation" avec un financement en subventions de programmes d’accompagnement de PME et ETI. L’objectif est de faire bénéficier à 10 000 PME ou ETI industrielles d’ici 2022 d’un accompagnement par un consultant externe sur l’adoption d’une technologie « Industrie du Futur » (numérisation des procédés, impression 3D, automatisation de la production…). Le financement PIA, octroyé en partenariat avec les Conseils régionaux, permet de réduire le coût d’accès à ces accompagnements pour les entreprises avec une répartition cible des coûts entre l’entreprise (~50 %), le Conseil régional (~25 %) et l’État (~25 %). Ce second volet de la doctrine d’action a été formalisé par un l’avenant n°1 du 16 janvier 2019 à la convention du 7 avril 2017 entre l'État et Bpifrance.
 
@@ -2133,7 +2069,6 @@ L’action « Accompagnement et transformation des filières » comprend égal
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 75 -->
 
 L'action « Industrie du futur », encadrée par la convention du 29 décembre 2017 entre l’État et Bpifrance relative au volet « Développement de l'offre », était initialement dotée de 150 M€ (75 M€ en subventions et 75 M€ en avances remboursables). Dans le cadre de la LFR 2019, ces crédits ont été redéployés vers l'action "Concours d'innovation", opérée par Bpifrance, dont la logique d'intervention en soutien du développement de l'offre est proche.
 
@@ -2167,7 +2102,6 @@ Un montant de 6,7 M€ en CP est proposé pour 2021 sur ce volet.
 Le volet « French Tech ticket et diversité », rebaptisé « tremplin » dans le cadre d'un avenant n°1 à la convention, a objectif de favoriser une plus grande diversité sociale dans l’écosystème de la French Tech. L'appel à projets intitulé « French Tech tremplin » a été lancé en juillet 2019 et se déroulera en deux temps pour aider les porteurs de projets à démarrer leur entreprise ou à l'accélérer. La première phase du programme a permis de financer et d'accompagner 145 entrepreneurs à hauteur de 2,8 M€ issus de profils et catégories sociales sous-représentées dans l’écosystème des start-ups en 2020.  La deuxième phase démarrera à l'automne 2020 et devrait mobiliser 7,5 M€ pour l'accompagnement de 180 entreprises. Les CP prévus pour cette action ont déjà été versés en 2018 et 2019. Aucun CP n'est proposé en 2021.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p076-t162 pages=76 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2203,7 +2137,6 @@ Le concours national finance des projets allant jusqu’à 2 M€ d’aide. Au 
 Au 30 juin 2020, 240 M€ avaient été engagés au total sur cette action, dont 230 M€ contractualisés. Les projets sont pleinement lancés et décaissent à un rythme soutenu, notamment dans le cadre des mesures d'urgence mises en place pendant la crise sanitaire.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2237,7 +2170,6 @@ Au 30 juin 2020, le FNA 2 a souscrit 93,3 M€ dans 5 fonds (Agrinnovation, PSL
 Il n'est pas prévu de CP en 2021, les capacités d'engagement étant suffisantes.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION %
 
@@ -2276,7 +2208,6 @@ L'action « Fonds de fonds « Multicap Croissance n°2 » (dit fonds « MC3�
 Le fonds MC3 a vocation à investir dans des fonds d’investissement intervenant sur les segments du capital innovation, notamment ceux visant à investir dans des entreprises des secteurs de la santé et des biotechnologies (les dispositifs médicaux, les objets connectés, l’intelligence artificielle, la robotique, la transition énergétique, le big data, la chimie verte, les agro-ressources et l’agroalimentaire) en vue d’améliorer le financement en fonds propres des petites et moyennes entreprises innovantes dans le cadre des dernières phases préindustrielles, de l’industrialisation de leurs produits ou de leur développement commercial en France et à l’étranger et les aider à devenir des entreprises de taille moyenne puis des entreprises de taille intermédiaire.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 79 -->
 
 Il poursuit la stratégie initiée par le premier fonds Multicap Croissance, qui a permis à des fonds d’augmenter significativement leur taille et l’émergence de fonds thématiques et d’équipes nouvelles. La poursuite de l’action du PIA en fonds de fonds via l’action du MC3 ne vise pas seulement à apporter des fonds propres supplémentaires aux entreprises mais doit aussi permettre de consolider les sociétés de gestion privées de capital innovation. Le soutien aux investisseurs privés permet l’émergence d’équipes de gestion couvrant de façon intégrée l’ensemble des segments de financement. Ajouté au volume des tickets, l’action permet de suivre une entreprise sur plusieurs tours de table. Cette stratégie doit permettre à moyen terme un passage de relais aux acteurs privés.
 
@@ -2312,7 +2243,6 @@ La convention associée à la levée de fonds « Global Tech » du 26 décembr
 Les premiers travaux ont été lancés au premier semestre 2020 selon procédure de sélection des bénéficiaires définie à l'article 2 de la Convention .
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Par ailleurs, un nouveau volet dédié à la souveraineté technologique sera introduit dans la convention à la suite du redéploiement de 150 M€ en AE autorisé dans la loi du 30 juillet 2020 de finances rectificative pour 2020 (LFR III). Il se traduira par la création d'un véhicule d'investissement dénommé « French Tech souveraineté (FTS) », en cours d'élaboration, afin de renforcer l’autonomie de notre pays sur des technologies d’avenir et de sécuriser le développement de futurs leaders technologiques de rang mondial en capacité de renforcer la souveraineté française. Un montant de 100 M€ est dès lors proposé pour 2021 sur cette action.
 
@@ -2327,7 +2257,6 @@ Par ailleurs, un nouveau volet dédié à la souveraineté technologique sera in
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Accélération de la modernisation des entreprises JUSTIFICATION AU PREMIER EURO Programme n° 423 81 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2362,7 +2291,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accélération de la modernisation des entreprises Programme n° 423 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p082-t140 pages=82 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2391,7 +2319,6 @@ Cette section fait uniquement apparaître les dotations en subventions allouées
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Financement des investissements stratégiques Programme n° 424 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2420,7 +2347,6 @@ Ces stratégies d'accélération seront mises en œuvre dans le cadre d'une gouv
 Elles se déclineront au moyen d'un nombre limité d'outils de financement créés dans le programme 424. Ceux-ci seront mobilisés selon le degré de maturité des innovations (dans l’esprit de l’échelle du TRL – Technology Readiness Level – pour l’innovation technologique) et n'ont pas nécessairement vocation à être utilisés les uns après les autres mais uniquement lorsqu'ils permettent de répondre de la manière la plus pertinente aux enjeux identifiés pour chaque priorité. Ils seront opérés, pour chaque dispositif, par l’opérateur du PIA le plus indiqué parmi l’ANR, Bpifrance, la Caisse des dépôts - Banque des territoires ou l’Ademe. Les conventions à conclure entre l'État et les opérateurs sont en cours de préparation afin d'assurer la mise en œuvre opérationnelle de ces outils au service des stratégies d'accélération dès le 1er semestre 2021.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Financement des investissements stratégiques PRÉSENTATION STRATÉGIQUE Programme n° 424 85 -->
 
 Enfin, un instrument en fonds propres est également prévu dans ce programme, pour soutenir la structuration et la croissance du marché du financement des entreprises innovantes, à travers des fonds d’investissement directs, généralistes ou thématiques, ou des fonds de fonds. Il vise à couvrir une défaillance ou une insuffisance avérée de marché, dans tous les segments du capital-investissement, du pré-amorçage au capital-croissance en passant par l’amorçage et le capital-risque.
 
@@ -2437,7 +2363,6 @@ Enfin, un instrument en fonds propres est également prévu dans ce programme, p
 ### INDICATEUR 2.1 Effet de levier du PIA 4 sur des cofinancements publics et privés
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Financement des investissements stratégiques Programme n° 424 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2482,7 +2407,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Financement des investissements stratégiques Programme n° 424 87 -->
 
 Précisions méthodologiques
 
@@ -2495,7 +2419,6 @@ Mode de calcul  : Montant des cofinancements (publics et privés) rapporté au 
 Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être renseignés à ce stade. Néanmoins, dans la mesure du possible, les rapports annuels de performance présenteront les données qui auront pu être recueillies et traitées entre le lancement du PIA 4 et la rédaction de la documentation budgétaire annexée à la loi de règlement.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Financement des investissements stratégiques Programme n° 424 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2528,7 +2451,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Financement des investissements stratégiques Programme n° 424 89 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2549,7 +2471,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Financement des investissements stratégiques Programme n° 424 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p090-t226 pages=90 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2565,7 +2486,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 Financement des investissements stratégiques JUSTIFICATION AU PREMIER EURO Programme n° 424 91 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2585,7 +2505,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2612,7 +2531,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Financement des investissements stratégiques JUSTIFICATION AU PREMIER EURO Programme n° 424 93 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2650,7 +2568,6 @@ Cette action s'inscrit dans la continuité des actions menées dans le PIA 3 dan
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 12,0 %
 
@@ -2699,7 +2616,6 @@ Un montant de 150 M€ est prévu en CP dès 2021 pour le lancement des premiè
 L’action « Démonstration en conditions réelles », doté de 2,5 Md€ sur 5 ans et de 250 M€ en CP dès 2021, soutiendra des premières commerciales, industrielles ou de services, visant à démontrer la viabilité organisationnelle et technico-économique des innovations dont les verrous technologiques ont été levés. Elle pourra accompagner l’expérimentation en conditions réelles d’implantation des innovations auprès de populations ou dans des territoires, afin d’identifier des ruptures d’usage, de valider des preuves de concept et d’enrichir les innovations. Avec le même objectif, cet instrument soutiendra également le développement d’incubateurs thématisés. Il comportera une dimension territoriale affirmée, par la structuration de consortiums entre acteurs publics et privés valorisant les potentiels économiques spécifiques des territoires considérés, et par la recherche de partenariats et de co-financements renforcés avec les collectivités.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 Financement des investissements stratégiques JUSTIFICATION AU PREMIER EURO Programme n° 424 95 -->
 
 Ces démonstrations en conditions réelles sont essentielles pour :
 
@@ -2743,7 +2659,6 @@ Cet instrument pourra également soutenir l'internationalisation des établissem
 Elle sera opérée, selon les secteurs et les stratégies considérés, par Bpifrance, l'ANR, l’Ademe et la Banque des territoires.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p096-t162 pages=96 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2791,7 +2706,6 @@ Enfin, une enveloppe, dont le montant reste à déterminer, constituera une dota
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Financement des investissements stratégiques JUSTIFICATION AU PREMIER EURO Programme n° 424 97 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2826,7 +2740,6 @@ Ce tableau est renseigné sur la base d'éléments disponibles à date. Le PIA 4
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Financement des investissements stratégiques Programme n° 424 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p098-t140 pages=98 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2855,7 +2768,6 @@ Ce tableau est renseigné sur la base d'éléments disponibles à date. Le PIA 4
 ### MINISTRE CONCERNÉ : JEAN CASTEX, PREMIER MINISTRE
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Financement structurel des écosystèmes d'innovation Programme n° 425 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2887,7 +2799,6 @@ Sur le programme, un montant de 562,5 M€ en CP est proposé en 2021 afin de f
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Financement structurel des écosystèmes d'innovation OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 425 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2912,7 +2823,6 @@ Source : SISE du SGPI (base de données de tous les projets financés par le PIA
 Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être renseignés à ce stade. Néanmoins, dans la mesure du possible, les rapports annuels de performance présenteront les données qui auront pu être recueillies et traitées entre le lancement du PIA 4 et la rédaction de la documentation budgétaire annexée à la loi de règlement.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Financement structurel des écosystèmes d'innovation Programme n° 425 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2939,7 +2849,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Financement structurel des écosystèmes d'innovation Programme n° 425 103 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2960,7 +2869,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Financement structurel des écosystèmes d'innovation Programme n° 425 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p104-t226 pages=104 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2974,7 +2882,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 Financement structurel des écosystèmes d'innovation JUSTIFICATION AU PREMIER EURO Programme n° 425 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3003,7 +2910,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Financement structurel des écosystèmes d'innovation Programme n° 425 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3030,7 +2936,6 @@ Le PIA 4 étant lancé en 2021, les indicateurs ne peuvent pas encore être rens
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 Financement structurel des écosystèmes d'innovation JUSTIFICATION AU PREMIER EURO Programme n° 425 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3070,7 +2975,6 @@ Ces objectifs seront financés au sein de la mission "Investissements d'avenir" 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Financement structurel des écosystèmes d'innovation Programme n° 425 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 69,2 %
 
@@ -3104,7 +3008,6 @@ A ce jour, il convient de signaler que ces aides sont portées par différents i
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 Financement structurel des écosystèmes d'innovation JUSTIFICATION AU PREMIER EURO Programme n° 425 109 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -3139,7 +3042,6 @@ Ce tableau est renseigné sur la base d'éléments disponibles à date. Le PIA 4
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Financement structurel des écosystèmes d'innovation Programme n° 425 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p110-t140 pages=110 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME

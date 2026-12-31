@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2010
 
@@ -91,7 +90,6 @@ Intègre le Rapport annuel de performances (RAP), qui comporte les éléments su
 # PRÉSENTATION DU COMPTE
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2010 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien PRÉSENTATION DU COMPTE Mission 7 -->
 
 ### PRÉSENTATION DU COMPTE
 
@@ -110,7 +108,6 @@ En effet, les réseaux de télécommunication évoluent très vite et l’introd
 Une autre part des dépenses contribue au désendettement de l’État.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### ÉQUILIBRE DU COMPTE PRÉVU EN LFI
 
@@ -143,7 +140,6 @@ Une autre part des dépenses contribue au désendettement de l’État.
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2010 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien PRÉSENTATION DU COMPTE Mission 9 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -166,7 +162,6 @@ Parallèlement, les résultats de la consultation publique lancée en mars 2009 
 Ces décalages de calendrier expliquent ainsi les raisons pour lesquelles les bandes 800 MHz et 2,6 GHz n’ont pas fait l’objet d’une attribution ni en 2009 ni en 2010 et en conséquence, l’absence de recette en 2010 sur le CAS « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME
 
@@ -189,7 +184,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2010 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien PRÉSENTATION DU COMPTE Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -210,7 +204,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2010 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -229,7 +222,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 761
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2010 Désendettement de l’État Programme n° 761 15 -->
 
 ### PROGRAMME 761
 
@@ -245,7 +237,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -258,7 +249,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réalisé sur ce programme.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 761 Désendettement de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -291,7 +281,6 @@ Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réa
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Désendettement de l’État Programme n° 761 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -316,7 +305,6 @@ Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réa
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2010 CRÉDITS DU PROGRAMME Programme n° 761 Désendettement de l’État 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -334,7 +322,6 @@ Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réa
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Désendettement de l’État Programme n° 761 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -361,7 +348,6 @@ Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réa
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 761 Désendettement de l’État 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -375,7 +361,6 @@ Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réa
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Désendettement de l’État Programme n° 761 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -384,7 +369,6 @@ Compte tenu de l’absence de recettes en 2010, aucun mouvement n’a été réa
 ACTION n° 01 : Désendettement de l’État
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 761 Désendettement de l’État 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -404,7 +388,6 @@ ACTION n° 01 : Désendettement de l’État
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Désendettement de l’État Programme n° 761 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p024-t184 pages=24 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -437,7 +420,6 @@ ACTION n° 01 : Désendettement de l’État
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 761 Désendettement de l’État 25 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -463,7 +445,6 @@ ACTION n° 01 : Désendettement de l’État
 # PROGRAMME 762
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2010 Optimisation de l’usage du spectre hertzien Programme n° 762 27 -->
 
 ### PROGRAMME 762
 
@@ -479,7 +460,6 @@ ACTION n° 01 : Désendettement de l’État
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l’usage du spectre hertzien Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2010 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -494,7 +474,6 @@ Les dépenses supportées par ce programme sont, d’une part, des dépenses li�
 Le retard pris dans la cession des fréquences libérées par le ministère de la défense et des anciens combattants n'a pas permis de constater de recettes sur le compte d'affectation spéciale en 2010. Par conséquent, aucune dépense n'a pu être exécutée sur ce programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2010 Optimisation de l’usage du spectre hertzien CRÉDITS DU PROGRAMME Programme n° 762 29 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -529,7 +508,6 @@ Le retard pris dans la cession des fréquences libérées par le ministère de l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l’usage du spectre hertzien Programme n° 762 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### 2009 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -560,7 +538,6 @@ Le retard pris dans la cession des fréquences libérées par le ministère de l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2010 Optimisation de l’usage du spectre hertzien CRÉDITS DU PROGRAMME Programme n° 762 31 -->
 
 <!-- tableau id=p031-t236 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -580,7 +557,6 @@ Le retard pris dans la cession des fréquences libérées par le ministère de l
 (*) y.c. FDC et ADP
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Optimisation de l’usage du spectre hertzien Programme n° 762 CRÉDITS DU PROGRAMME PLR 2010 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -613,7 +589,6 @@ Le retard pris dans la cession des fréquences libérées par le ministère de l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2010 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 762 Optimisation de l’usage du spectre hertzien 33 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -628,7 +603,6 @@ Le retard pris dans la cession des fréquences libérées par le ministère de l
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Optimisation de l’usage du spectre hertzien Programme n° 762 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2010 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -639,7 +613,6 @@ ACTION n° 01 : Amélioration de l’usage du spectre hertzien
 ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 35 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -660,7 +633,6 @@ ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2010 -->
 
 <!-- tableau id=p036-t184 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -693,7 +665,6 @@ ACTION n° 02 : Interception et traitement des émissions électromagnétiques
 (*) Il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires + FDC/ADP.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2010 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 37 -->
 
 ### JUSTIFICATION PAR ACTION
 

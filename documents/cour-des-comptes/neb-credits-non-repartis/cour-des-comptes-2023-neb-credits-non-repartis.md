@@ -79,7 +79,6 @@ Les 77,3 M€ répartis par arrêtés de répartition en cours de gestion ont co
 [^1]: 1 Par décret pour les crédits de la dotation pour dépenses accidentelles ou imprévisibles, par arrêté du ministre chargé des finances pour la dotation pour mesures générales en matière de rémunérations.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Une ouverture complémentaire de 100 M€ en loi de finances de fin de gestion le 30 novembre 2023 n’a finalement pas été utilisée.
 
@@ -132,7 +131,6 @@ Programme  552 – Dépenses accidentelles et imprévisibles.
 [^3]: 3 La loi organique du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques a cependant introduit une obligation d’information des commissions des finances du Parlement, au moins trois jours avant la publication du décret de répartition, en cas d’utilisation de cette dotation pour les dépenses accidentelles et imprévisibles (programme 552) au-delà d’un montant de 100 M€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : mission Crédits non répartis - exécution 2023 (CP, en M€)
 
@@ -164,7 +162,6 @@ Avec 1 454 M€ en AE et 1 154 M€ en CP en LFI, le montant des crédits de la 
 En conséquence, les montants ouverts en LFI pour 2023 ont atteint des niveaux inédits comme le montre le graphique ci-après.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : mission Crédits non répartis – crédits votés en LFI 2010 - 2023 (M€)
 
@@ -260,7 +257,6 @@ Les hypothèses conduisant à une dotation provisionnelle de 80 M€ n’étaien
 Le rapport de la Cour sur le budget de l’État (RBDE) en 2017 avait souligné la baisse, depuis sa mise en place par la LOLF en 2006, de l’utilité de la DDAI, du fait de l’importance grandissante des dispositifs d’auto-assurance et de mise en réserve sur chacune des missions du budget général. En 2018, année de la réduction du taux de mise en réserve de 8 % à 3 %, la dotation avait été majorée par rapport à ses niveaux précédents de 100 M€, atteignant 424 M€ en AE et 124 M€ en CP.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Ce niveau conventionnel a depuis été maintenu en LFI, y compris en 2022, malgré un accroissement des crédits en cours de gestion en 2020, 2021 et 2022, en lien avec la crise sanitaire.
 
@@ -368,7 +364,6 @@ Source : Cour des comptes
 Source : Cour des comptes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### I - Une répartition des crédits du programme 551 dans les limites de la provision initiale (80 M€)
 
@@ -419,7 +414,6 @@ La LFI n’avait ouvert à que 59,2 M€ sur le programme 145 avant que celui-ci
 [^5]: 5 Cf. l’article 7-I-2° de la loi organique relative aux lois de finances. 6 Les crédits votés en LFI pour 2023 dédiés aux fonds spéciaux s’élèvent à 76 M€ sur le programme 129 « Coordination du travail gouvernemental » de la mission « Direction de l’action du gouvernement », niveau identique à celui de 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Cet abondement exceptionnel est intervenu suite à l’accélération du flux d’épargnants décidant de clôturer leurs plans d’épargne logement (PEL) ou de mobiliser leur compte d’épargne-logement (CEL), afin de sécuriser le versement des primes d’épargne logement dues par l’État lors de ces opérations (clôture de PEL ou mobilisation d’un CEL). Selon les termes du décret, la mise à disposition des crédits était prévue dès le 13 octobre 2023 afin de garantir le paiement des primes aux établissements de crédit.
 
@@ -484,7 +478,6 @@ La dotation pour dépenses accidentelles et imprévisibles n’est justifiée qu
 [^8]: 8 Loi du 29 décembre 2023 de finances pour 2023.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### II - Les perspectives triennales
 
@@ -519,7 +512,6 @@ Si la mission IGF-CGEDD a indiqué que les dépenses n’ayant qu’un effet rev
 [^9]: 9 Prévu par l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 10 Cf. p. 74 et suivantes du « jaune » environnemental 2021. 11 IGF – CGEDD, rapport Green Budgeting : proposition de méthode pour une budgétisation environnementale, 25 septembre 2019. 12 À l’exception de la masse salariale des services et des autorités administratives ayant explicitement un objectif environnemental. 13 Cf. p. 21 du rapport IGF – CGEDD précité. 14 Cf. p. 11 et 15 du « jaune » environnemental 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Pour ce qui concerne le programme 551, le nouvel impératif d’analyse de l’impact environnemental des dépenses de l’État invite à mieux identifier et à estimer ex-ante, dans la mesure du possible, les mesures générales annoncées qui en relèvent.
 
@@ -528,7 +520,6 @@ Pour ce qui concerne le programme 551, le nouvel impératif d’analyse de l’i
 ## Annexes
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t133 pages=28 -->
 - **Titre** : Annexe n° 1 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021

@@ -77,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - II - L’ÉVOLUTION DE LA DÉPENSE TOTALE SUR MOYENNE PÉRIODE — p. 55
@@ -105,7 +104,6 @@ Ainsi le 4 mars 2022, le Conseil européen a décidé d’activer la protection 
 Les incertitudes liées à la crise des déplacés d’Ukraine ont rendu les perspectives de dépenses d’ADA complexes à réaliser. Elles ont connu plusieurs reprévisions en cours d’année, de 612,5 M€ à 552 M€, pour atterrir à 496,3 M€. La ressource disponible (majorée, entre autres crédits, du décret d’avance) était quant à elle de 549,8 M€. Finalement, l’exécution 2022 de cette allocation a dépassé de peu la dotation prévue en loi de finances initiale (490 M€ y compris les 20 M€ de provision), alors que les dépenses pour les seuls bénéficiaires ukrainiens se sont élevées à plus de  218 M€.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les crédits consacrés à l’hébergement des demandeurs d’asile, toutes structures confondues (CADA, HUDA1, programme d’accueil des demandeurs d’asile, centre d’accueil et d’examen des situations), constituent l’autre grand poste de dépenses du programme 303 avec 742,5 M€ prévus par la LFI 2022 en CP (+2,2 % par rapport à la LFI 2021).
 
@@ -176,7 +174,6 @@ Programme 303 – Immigration et asile
 [^2]: 2 La prise en charge des mineurs non accompagnés relève de la compétence des conseils départementaux au titre de l’aide sociale à l’enfance. Elle a fait l’objet d’observations publiques de la Cour des comptes dans un référé adressé au Premier ministre en date du 8 octobre 2020. 3 Les directions régionales de l’économie, de l’emploi, du travail et des solidarités et les directions d’outre-mer participent également à la mise en œuvre de la politique de l’asile. 4 Hors remboursements et dégrèvements – situation mensuelle budgétaire au 31 décembre 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : exécution 2022 des deux programmes de la mission (CP, en M€)
 
@@ -229,7 +226,6 @@ Ces dernières années, afin de mieux correspondre à l’exécution des dépens
 [^5]: 5 Depuis 2019, il peut être mis un terme au versement de l’allocation avant la fin de la procédure devant la CNDA, notamment pour les demandeurs d’asile ressortissants de pays d’origine sûrs, et pour ceux qui présentent une menace grave pour l’ordre public.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 La dotation pour l’ADA a été prévue pour couvrir 145 700 demandes enregistrées à l’Ofpra, soit une hausse de 10% par rapport à 2019, considérée comme l’année de référence avant la crise sanitaire. Alors que le nombre de demandes enregistrées en 2021 était de 103 164, l’hypothèse retenue pour 2022 apparaissait prudente.
 
@@ -252,7 +248,6 @@ L’action 3 prend en charge les dépenses en matière de lutte contre l’immig
 [^6]: 6 389,6 M€ ont été dépensés en 2021 contre une prévision de 454 M€. 7 139 513 décisions en 2021, contre 89 774 en 2020.
 
 <!-- p. 15 -->
-<!-- entete-page: 15 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -283,7 +278,6 @@ Le financement de l’Ofii affiche une dotation en augmentation (+2,4 %), qui s�
 [^8]: 8 21,4 M€ ont été transférés de l’action 15 à l’action 12, soit 15,7 M€ au titre des appels à projets pour l’intégration des réfugiés et des programmes d’accompagnement global, et 5,8 M€ pour le financement de contrats territoriaux d’accueil et d’intégration. 9 Ce contrat marque l’engagement dans le parcours personnalisé d’intégration républicaine d’une durée de cinq ans, pour les étrangers en situation régulière. Chaque année, quelques 100 000 personnes le signent.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 3 - La mobilisation des crédits « relance 2021 » en faveur de l’hébergement pour les deux programmes de la mission, en début d’année
 
@@ -306,7 +300,6 @@ Le ministère indiquait vouloir redéployer les économies réalisées sur l’A
 [^10]: 10 Un décret de transfert du P363, le 23 mars 2022, affectera également la mission comme cela sera détaillé au point 1.2.
 
 <!-- p. 17 -->
-<!-- entete-page: 17 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -337,7 +330,6 @@ Sur le programme 303, les reports de 2021 sur l’année 2022 se sont élevés e
 [^12]: 12 Ce montant correspond à l’écart entre les ressources disponibles pour l’ADA issues des crédits de la LFI minorés de la réserve de précaution (452,1 M€) et la programmation du ministère pour 2022 (429,8 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le programme 104 a également bénéficié de reports pour un montant de 8,5 M€ en AE et 10,13 M€ en CP, dont 8,6 M€ (AE et CP) de reports du FAMI.
 
@@ -356,7 +348,6 @@ Les taux de réserve ont également été appliqués différemment au sein des d
 En cours de gestion, les crédits de la mission ont connu d’importantes évolutions, en lien avec la crise des déplacés d’Ukraine, et dans, une bien moindre mesure, avec la revalorisation des métiers du social. Des ouvertures de crédits importantes ont été réalisées, principalement par le biais d’un décret d’avance au premier trimestre (+ 300 M€ sur le programme 303), puis, par les lois de finances rectificatives.
 
 <!-- p. 19 -->
-<!-- entete-page: 19 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -365,7 +356,6 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 Source : Cour des comptes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1 - Un décret d’avance de 300 M€ sur le programme 303 pour faire face à la crise des déplacés d’Ukraine
 
@@ -392,7 +382,6 @@ Le responsable de programme de la mission Immigration, asile et intégration a r
 Les crédits de la mission ont également été abondés, en cours de gestion, par un décret de transfert en date du 23 mars 2022 du programme 363 à hauteur de 19,9 M€ en AE et 16 M€ en
 
 <!-- p. 21 -->
-<!-- entete-page: 21 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -421,7 +410,6 @@ La deuxième LFR du 1er décembre 2022 a prévu quant à elle :
 Par ailleurs, la LFR modifie également le plafond des autorisations d'emplois des opérateurs de l'État (soit +21 ETPT pour l’Ofii), afin de prendre en considération les besoins générés par la gestion des conséquences de la guerre en Ukraine.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Avec ces différents mouvements, le programme 303 a encore renforcé sa part au sein de la mission13, en augmentant ses crédits de près de 24 %, pour s’établir à 1 930,3 M€ en AE et 1 808,4 M€.
 
@@ -456,7 +444,6 @@ L’action 3 « lutte contre l’immigration irrégulière » est en sous-exécu
 [^13]: 13 Évolution de 78 % à 80 % des crédits de la mission entre la LFI 2022 et les ouvertures de crédits en gestion.
 
 <!-- p. 23 -->
-<!-- entete-page: 23 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -473,7 +460,6 @@ L’ensemble des crédits d’intégration du programme 104 est positionné sur 
 La mission ne porte pas directement des dépenses de personnel, mais finance deux opérateurs, l’Ofpra et l’Ofii, dont les effectifs et les dépenses de personnel sont analysés plus loin (cf. Partie 3.1).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t120 pages=24 -->
 - **Titre** : Tableau n° 1 : comparaison LFI/crédits disponibles/exécution 2022 (en M€)
@@ -493,7 +479,6 @@ La mission ne porte pas directement des dépenses de personnel, mais finance deu
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: 25 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -550,7 +535,6 @@ Source : Cour des comptes
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les principales dépenses de fonctionnement de la mission concernent le fonctionnement hôtelier14 des centres de rétention, locaux de rétention et zones d’attente et les frais d’éloignement des migrants en situation irrégulière.
 
@@ -571,7 +555,6 @@ La programmation 2022 prévoyait 41,5 M€ en AE (39,5 M€ pour l’investissem
 [^14]: 14 Le fonctionnement hôtelier comprend les prestations nécessaires au fonctionnement des structures (restauration, blanchisserie, maintenance préventive et curative des locaux, sécurité incendie, entretien immobilier des lieux de rétention) et également les frais d’interprétariat, de délivrance des laisser-passer consulaires, et frais d’assignation à résidence. 15 Sachant qu’une grande partie des dépenses liées aux différents systèmes d’information de la DGEF est portée par le programme 216 – Police nationale.
 
 <!-- p. 27 -->
-<!-- entete-page: 27 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -615,12 +598,10 @@ L’exécution en CP, à hauteur de 1 724,9 M€ en 2022 est en hausse de 290,6 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : réponses DGEF
 
 <!-- p. 29 -->
-<!-- entete-page: 29 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -649,7 +630,6 @@ A ce stade, le montant prévisionnel des restes à payer 2023 de la mission pour
 [^16]: 16 Les restes à payer correspondent au solde des engagements juridiques, ayant donné lieu à consommation d’AE mais n’ayant pas donné lieu à consommation des CP correspondant au 31 décembre de l’année concernée.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### C - La programmation des crédits en PLF 2023 : l’impasse sur le financement de la crise des déplacés d’Ukraine
 
@@ -668,7 +648,6 @@ De fait, le projet annuel de performance 2023 indique à deux reprises : « comp
 [^17]: 17 Le stock de dossiers est passé de 84 000 à 47 222 dossiers entre le 31 décembre 2021 et 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: 31 -->
 
 ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 
@@ -703,7 +682,6 @@ Comme en 2020 et 2021, l’Afghanistan représentait en 2022, le premier pays de
 [^20]: 20 Les 3,9 M€ en CP non consommés sont demandés en report sur 2023 : il s’agit de crédits pour les conventions d’hébergement qui n’ont pas pu être payées avant la fin de l’année.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- tableau id=p034-t120 pages=34 -->
 - **Titre** : Tableau n° 5 : évolution 2021/2022 des 10 premiers pays pour la demande d’asile
@@ -738,7 +716,6 @@ En 2021, la montée en productivité des nouveaux instructeurs, en poste depuis 
 Si l’Office n’a pas atteint la cible de 170 000 décisions prévue en LFI 2022, il est néanmoins parvenu à maintenir son activité décisionnelle. Le stock s’est ainsi établi à 47 222 dossiers en décembre 2022, enregistrant une diminution de 4 % par rapport à l’année précédente
 
 <!-- p. 35 -->
-<!-- entete-page: 35 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -771,7 +748,6 @@ Sans prendre en considération les mineurs, 53 245 personnes ont obtenu, par l�
 [^21]: 21 Dont 137 jours en procédure normale et 98 jours en procédure accélérée
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### C - Des dépenses d’allocation pour demandeurs d’asile, fortement mobilisées pour les déplacés d’Ukraine
 
@@ -798,7 +774,6 @@ Les projections ont été très différentes lors du deuxième compte rendu de g
 Du côté de l’ADA « classique », l’exécution était revue à la baisse, à 302,1 M€ (au lieu de  322 M€ en mai). Le responsable de programme attribuait cette diminution notamment à la maitrise de leurs délais par l’Ofpra et la CNDA, malgré la reprise de la demande d’asile à un niveau post crise 2015.
 
 <!-- p. 37 -->
-<!-- entete-page: 37 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -823,7 +798,6 @@ Le nombre de demandes d’asile, qui n’a pas été influencé par la crise des
 Après plusieurs reprévisions en cours d’année, et malgré la hausse des demandes d’asile hors Ukraine (+27 %), l’exécution de l’ADA s’est stabilisée à 496,3 M€ (dont plus de 218,4 M€ pour les déplacés d’Ukraine).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### D - La poursuite des efforts de mise à niveau du parc d’hébergement
 
@@ -844,7 +818,6 @@ Au moment de la réunion de programmation en janvier, le responsable de programm
 La crise des déplacés d’Ukraine a modifié les enjeux sur l’hébergement portés par le programme. Il a été décidé de ne pas désorganiser le dispositif national d’accueil des demandeurs d’asile, mais de créer de nouvelles places, notamment grâce au décret d’avance.
 
 <!-- p. 39 -->
-<!-- entete-page: 39 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -871,7 +844,6 @@ Il justifiait l’actualisation de sa prévision, en plus du financement du parc
 En septembre, la prévision du responsable de programme a connu une évolution contrastée sur les dépenses d’hébergement d’urgence, en baisse en AE par rapport au CRG1 (+ 106 M€ par rapport aux crédits disponibles) mais en hausse en CP (+ 150 M€). Il avait obtenu dans le cadre de la LFR du mois d’août les crédits complémentaires pour la revalorisation du Ségur. Toutefois, il prévoyait des dépenses supplémentaires en hébergement d’urgence pour financer le renouvellement des conventions pluriannuelles des hébergements déconcentrés, la prise en compte des besoins liés à l'opération APAGAN, et les dépenses liées aux bénéficiaires de la protection temporaire ukrainiens.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 3 - Le maintien du parc d’hébergement existant, complété par la création de 20 000 places dédiées aux déplacés d’Ukraine
 
@@ -892,7 +864,6 @@ En ce qui concerne les demandeurs d’asile, le nombre de places ouvertes en 202
 En fin d’année, le taux de consommation des crédits d’hébergement (CADA, HUDA et PRADHA) par rapport aux crédits disponibles s’est finalement stabilisé à 97 % en AE et 99 % en CP, grâce au décret d’avance, aux ouvertures de crédits en lois de finances rectificatives, et au redéploiement de crédits disponibles de l’ADA en décembre (75,7 M€). Le nombre total de places ouvertes en 2022 s’est élevé à 115 496 pour les demandeurs d’asile, et à 20 000 dédiées aux déplacés d’Ukraine.
 
 <!-- p. 41 -->
-<!-- entete-page: 41 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -913,7 +884,6 @@ POINTS D’ATTENTION PAR PROGRAMME
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 #### E - L’orientation vers l’hébergement d’urgence de droit commun
 
@@ -936,7 +906,6 @@ Les crédits « relance 2022 » ont également participé au financement de cett
 [^22]: 22 Soit 41,5 M€ en AE dont 39,4 M€ au titre de l’investissement des CRA et 2 M€ au titre des systèmes d’information.
 
 <!-- p. 43 -->
-<!-- entete-page: 43 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -969,7 +938,6 @@ La cible de délai moyen de traitement des demandes d’asile a été fixée à 
 Alors que la cible pour l’Ofpra était de 75 jours, le délai d’instruction en 2022 s’est établi à 159 jours, contre 261,2 jours en 2021. En 2022, le stock de dossiers a poursuivi sa diminution, initiée en 2020, en passant de 84 000 à 47 222 dossiers23 durant la même période. La réalisation du délai cible à 60 jours reste prévue pour 2023.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Malgré le recrutement de 150 officiers de protection, tous en poste depuis le dernier trimestre 2020, le nombre de décisions rendues par l’Ofpra, et les délais qui s’y attachent, sont éloignés des cibles fixées. Comme cela avait déjà été souligné en 2021, la montée en productivité des agents semble à cet égard particulièrement lente.
 
@@ -984,7 +952,6 @@ Le nombre cible d’éloignements et de départs aidés exécutés constitue le 
 [^23]: 23 Chiffre du mois de décembre 2022.
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1016,7 +983,6 @@ En gestion 2022, le programme 104 a été exécuté à hauteur de 482,2 M€ en 
 Plus de la moitié des dépenses du programme 104 relève du financement de l’Ofii. Celui– ci intervient sur la totalité du champ des politiques d’immigration, d’intégration, d’asile, de retour et de réinsertion dans les pays d’origine.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 La subvention pour charges de service public versée à l’Ofii sera développée dans la partie Opérateurs (partie 3.1).
 
@@ -1041,7 +1007,6 @@ La réalisation de l’objectif 1 est mesurée par l’efficience de la formatio
 La mesure de l’efficience de la formation linguistique est réalisée depuis 2018. Deux angles sont pris en compte :
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1062,7 +1027,6 @@ Concernant le second objectif, « améliorer l’efficacité du traitement des d
 [^24]: 24 le taux est établi sur les résultats de suivi de cohortes de personnes qui ont reçu une prescription de formation linguistique et dont la formation s’est achevée une année donnée. 25 Ce taux mesure la conformité des prestations au cahier des charges du marché de formation linguistique passé par l’Ofii.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les efforts de déstockage, d’optimisation de l’organisation des plateformes  et la professionnalisation des équipes a permis de réduire plus rapidement que prévu les délais de traitement des décisions favorables en 2021 (381 jours au lieu des 400 jours prévus) et des décisions défavorables (149 jours au lieu des 180 jours prévus). Dans le PAP 2023, le délai moyen d’instruction à atteindre pour les décisions favorables est fixé à 320 jours en 2023 (300 jours en 2024 et 290 jours en 2025). La cible pour les décisions négatives est de 135 jours en 2023 (130 jours en 2024 et 125 jours en 2025).
 
@@ -1090,7 +1054,6 @@ Le tableau ci-dessous détaille l’exécution 2022 des fonds européens et fond
 [^26]: 26 Ancien volet « frontières et visas » du FSI.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 <!-- tableau id=p049-t106 pages=49 -->
 - **Titre** : POINTS D’ATTENTION PAR PROGRAMME
@@ -1123,7 +1086,6 @@ En complément de ces fonds, 9 M€ de crédits nationaux ont abondé le program
 On constate un écart important (71,9 M€ en CP) entre les crédits disponibles en fonds de concours et la consommation de ces derniers.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### _______________________ RECOMMANDATION UNIQUE _______________________
 
@@ -1176,7 +1138,6 @@ Pour le programme 303, les crédits prévus en LFI 2022 pour l’Ofpra s’élè
 La subvention pour charges de service public (SCSP) versée à l’Ofpra a représenté la quasi-totalité des ressources de l’établissement. En plus des dépenses de personnel, elle permet notamment de couvrir les frais irrépétibles dans le cadre du contentieux de l’asile porté devant la CNDA et ses dépenses immobilières. Les autres ressources proviennent principalement du cofinancement européen des projets de l’Office (0,98 M€ provenant du FAMI asile).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La réserve sur la SCSP de l’Ofpra s’est élevée à 1,6 % soit 1,54 M€. Il n’a pas été nécessaire de recourir au dégel de la mise en réserve en fin de gestion. Les crédits de l’action 2 effectivement versés à l’Ofpra se sont élevés à plus de 92 M€ permettant notamment la revalorisation indiciaire de 4 % des agents publics (0,6 M€). A la fin 2022, le niveau de trésorerie de l’Ofpra s’élevait à 19,33 M€ (20,6 M€ fin 2021).
 
@@ -1195,7 +1156,6 @@ En LFI 2023, l’augmentation de 8,2 M€ de la subvention pour charges de servi
 En 2022, l’Ofii a bénéficié de 249,45 M€ en provenance du programme 104 dont 9 M€ de fonds européens à travers les fonds FAMI. 495,4 M€ ont été également transférés du programme 303 à l’Ofii au titre de la prise en charge de l’allocation pour demandeur d’asile (ADA) dont 6,27 M€ au titre des frais de gestion de cette allocation. La gestion de l’ADA est assurée par l’Ofii et son versement aux bénéficiaires par l’Agence de service et de paiement (ASP).
 
 <!-- p. 53 -->
-<!-- entete-page: 53 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE ET DE L’INTÉGRATION
 
@@ -1226,7 +1186,6 @@ Le COP de l’Ofpra couvrant la période 2021-2023, quant à lui, a été signé
 Le graphique ci-dessous illustre le renforcement des moyens des opérateurs, en lien avec l’impact de la crise migratoire. Ainsi, entre 2013 et 2023, leurs effectifs globaux prévus en LFI ont progressé de 75,4 % soit une moyenne de près de 7 % par an. Quant à l’exécution des effectifs, la progression a été de 75,1 %, particulièrement du fait des effectifs de l’Ofpra qui ont plus que doublé en dix ans. L’Ofii a connu une progression de ses effectifs de 50,6 % sur la même période.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : plafond et exécution des emplois des opérateurs (en ETPT) 2013-2023
 
@@ -1261,7 +1220,6 @@ En LFI 2022, les effectifs de l’Ofpra s’élèvent à 1 003 ETPT soit le mêm
 Pendant plusieurs années, l’Ofpra a bénéficié de création de postes en nombre conséquent (principalement +115 en LFI 2016, +140 en LFI 2017 ; +200 en LFI 2020 dont 150 emplois d’officiers de protection dédiés à l’instruction des demandes d’asile et 50 emplois pour les services d’appui à l’instruction et de soutien). En LFI 2023, le niveau des ETPT progresse de 8 ETPT pour atteindre 1 011 afin de renforcer les effectifs du service chargé de traiter les demandes d’actes d’état civil de la part des bénéficiaires de la protection internationale.
 
 <!-- p. 55 -->
-<!-- entete-page: 55 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE ET DE L’INTÉGRATION
 
@@ -1296,7 +1254,6 @@ L’augmentation de près de 135 % de la demande d’asile entre 2008 et 2017 a 
 [^27]: 27 Ces 21 ETPT s’ajoutent aux 12 mobilisés sous plafond d’emploi.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Jusqu’en 2020, les crédits inscrits en LFI ont été en-deçà des besoins de financement constatés, en particulier pour l’allocation pour demandeurs d’asile. Malgré des rebasages de la LFI sur le programme 303, des besoins complémentaires devaient être couverts par la levée de la totalité des crédits gelés de la mission et par l’ouverture de crédits complémentaires dans le cadre d’un décret d’avance ou d’une loi de finances rectificative.
 
@@ -1341,7 +1298,6 @@ LFI Exécution
 Source : Cour des comptes
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT À LA POLITIQUE DE L’IMMIGRATION, DE L’ASILE ET DE L’INTÉGRATION
 
@@ -1382,7 +1338,6 @@ Source : Cour des comptes
 Annexe n° 1. liste des publications récentes de la Cour en lien avec les politiques publiques concernées par la NEB ........................................................................................................................... 64 Annexe n° 2. suivi des recommandations formulées au titre de l’exécution budgétaire 2021 ............ 65
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour en lien avec les politiques publiques concernées par la NEB
 
@@ -1405,7 +1360,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t099 pages=62 -->
 | N° | Recommandation formulée au sein de la note d’exécution budgétaire 2021 | Réponse de l’administration | Analyse de la Cour | Appréciation par la Cour du degré de mise en œuvre* |

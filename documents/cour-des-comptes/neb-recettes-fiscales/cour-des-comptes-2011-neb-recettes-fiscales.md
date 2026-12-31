@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 1 -->
 
 ### ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 ###### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 3 -->
 
 ## Les recettes de l’Etat
 
@@ -46,7 +44,6 @@ errata: []
 ### Fonds de concours
 
 <!-- p. 5 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 5 -->
 
 # Sommaire
 
@@ -84,7 +81,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - C – Des autres recettes en léger retrait par rapport à la LFI — p. 58
@@ -92,7 +88,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 7 -->
 
 # Synthèse
 
@@ -124,7 +119,6 @@ En reprenant la présentation traditionnelle de l’article d’équilibre des l
 Les exercices 2008 à 2010 ayant été profondément marqués par les mesures fiscales du plan de relance et par la réforme de la taxe professionnelle – qui ont modifié l’ordre de grandeur des remboursements et dégrèvements pour le premier et les prélèvements sur recettes au profit des collectivités territoriales pour la seconde – le dernier exercice présentant un profil d’exécution susceptible d’être comparé à 2011 est l’exercice 2007. Pour autant, l’Etat est loin d’avoir retrouvé le niveau de recettes qui était le sien quatre ans auparavant : les recettes de 2011 restent inférieures d’environ 30 Md€ à leur niveau de 2007.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ### I - Les recettes fiscales de l’Etat
 
@@ -141,7 +135,6 @@ Après correction de cet effet, les recettes fiscales de 2011 ont progressé de 
 [^1]: 1 La progression des recettes fiscales en 2010 par rapport à 2009 avait été de +39,3 Md€, mais elle résultait de trois séries de mesures qui ne correspondaient pas à une augmentation réelle des recettes : l’impact de la réforme de la taxe professionnelle qui avait majoré transitoirement les recettes de l’Etat de 14,5 Md€ ; le contrecoup des mesures du plan de relance : +14,5 Md€ ; des mesures de périmètre : +3,3 Md€ ; soit au total 32,3 Md€ sur les 39,3 Md€ d’augmentation globale. Par différence, la progression réelle des recettes fiscales pouvait être estimée à 7 Md€.
 
 <!-- p. 9 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 9 -->
 
 ###### 2 - Une croissance liée pour partie à une réorientation de la politique fiscale
 
@@ -164,7 +157,6 @@ Alors que la croissance spontanée des recettes nettes avait été évaluée à 
 L’exercice 2011 est le quatrième consécutif à accuser un écart significatif entre la prévision et l’exécution pour ce qui concerne la croissance spontanée des recettes fiscales à législation constante. En 2008 et 2009, cet écart pouvait s’expliquer par la révision à la baisse de la prévision de croissance en cours d’année. Mais en 2010 et surtout en 2011, ce phénomène est de moindre ampleur. La croissance du PIB a été légèrement plus faible que prévu (1,7 % au lieu de 2 %). L’écart constaté repose presque exclusivement sur l’impôt sur les sociétés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Cet écart négatif a d’abord été compensé par un moindre coût du dispositif de compensation de la réforme de la taxe professionnelle auprès des collectivités territoriales en 2011. Alors que son impact sur les recettes fiscales avait été estimé en loi de finances initiale à -1,8 Md€, il a finalement été contenu à -0,1 Md€ seulement.
 
@@ -181,7 +173,6 @@ Cet écart repose sur de moindres remboursements et dégrèvements dus aux repor
 Les recettes non fiscales se sont élevées à 16,38 Md€ en 2011 et représentent 8,3 % des recettes nettes de l’Etat (contre 10,6 % en 2010). A la différence des recettes fiscales, elles ont enregistré une baisse par rapport à l’exercice précédent (-9,8 %). L’exécution 2011 se situe également en léger retrait par rapport à la LFI (qui prévoyait un montant de 16,87 Md€), mais ce résultat résulte de mouvements de sens contraire selon les catégories de recettes.
 
 <!-- p. 11 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 11 -->
 
 Les fonds de concours et attributions de produits représentent quant à eux à 3,83 Md€, en forte progression, aussi bien par rapport à 2010 (+22,1 %) que par rapport à la LFI 2011 (+18,7 %).
 
@@ -198,7 +189,6 @@ Les recettes non fiscales (16,4 Md€ en 2011) marquent un recul important (-11%
 En 2011, le produit des participations dans les institutions financières a été en retrait de plus de 500 M€ par rapport à la LFI (- 16 %) et pratiquement autant par rapport à 2010. Ces moindres recettes concernent la société de prise de participation de l’Etat (SPPE), l’Agence française de développement (AFD) et dans une moindre mesure la Caisse des dépôts et consignations. La dégradation de la situation sur les marchés financiers a été déterminante pour expliquer ce résultat.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### 3 - Une trajectoire pluriannuelle fragilisée
 
@@ -211,7 +201,6 @@ Les loyers budgétaires constituent des recettes fictives qui viennent majorer a
 <O><O><O>
 
 <!-- p. 13 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 13 -->
 
 # Première partie : les recettes fiscales de
 
@@ -240,7 +229,6 @@ Comme les années précédentes2, l’année 2011 a connu, sur le plan fiscal, u
 [^2]: 2 2007 : vote de la loi TEPA ; 2009 : plan de relance de l’économie et son volet fiscal et TVA restauration ; 2010 : réforme de la taxe professionnelle.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Cependant, l’année 2011 se caractérise par le fait que, contrairement aux années précédentes, les mesures fiscales prises avaient notamment pour objet de dégager de nouvelles recettes fiscales pour « rééquilibrer » les comptes de l’Etat et compenser les manques à gagner liés, en 2011, à l’évolution de la conjoncture. Elle a aussi été mise à profit pour corriger des dispositifs fiscaux contestés.
 
@@ -263,7 +251,6 @@ De plus avait été votée la mise en place d’une taxe sur les banques (+0,5 M
 Cette réforme a consisté en :
 
 <!-- p. 15 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 15 -->
 
 − la suppression du bouclier fiscal et l’adaptation de l’ISF ;
 
@@ -290,7 +277,6 @@ Ces dispositions fiscales étaient les suivantes :
 [^3]: 3 La troisième loi de finances rectificative du 2 novembre 2011 ne comportait pas de mesures fiscales nouvelles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ces dispositions importantes prenant effet en 2012 n’ont pas eu d’incidence sur le produit 2011 des recettes fiscales.
 
@@ -313,7 +299,6 @@ Pour prendre la mesure de la réalité de l’augmentation des recettes 2011 par
 Déduction faite de ces recettes exceptionnelles en 2010, la comparaison 2011/2010 fait apparaître une progression de 15,9 Md€ soit +6,7 %.
 
 <!-- p. 17 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 17 -->
 
 ###### Exécution des recettes fiscales entre 2010 et 2011 hors impact
 
@@ -344,7 +329,6 @@ La progression des recettes de 15,9 Md€, hors impact 2010 de la réforme TP, e
 [^4]: 4 La progression globale des recettes fiscales en 2010 par rapport à 2009 avait été de +39,3 Md€. Mais cette progression significative avait été obtenue par trois séries de mesures qui ne correspondaient pas à une augmentation réelle des recettes : l’impact de la réforme de la TP qui avait majoré artificiellement les recettes de 14,5 Md€ ; le contrecoup des mesures du plan de relance 2009 : +14,5 Md€ ; des mesures de périmètre : +3,3 Md€ soit au total 32,3 Md€ sur les 39,3 Md€ d’augmentation globale. Par différence, la progression réelle des recettes fiscales a été de 7,0 Md€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Evolution 2003-2011 des recettes fiscales nettes, hors impact de
 
@@ -386,7 +370,6 @@ Dans le même temps, le produit intérieur brut en valeur a dépassé celui de 2
 Cet écart négatif avec l’exercice 2007 s’explique avant tout par les baisses d’impôts intervenues en début de période, et dans une moindre mesure, par les transferts de recettes fiscales effectués au profit des organismes de sécurité sociale et des collectivités locales, comme le fait apparaître le tableau ci -après :
 
 <!-- p. 19 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 19 -->
 
 ###### Mesures nouvelles et autres variations (transferts et périmètre) de
 
@@ -421,7 +404,6 @@ En résumé, l’augmentation des recettes fiscales nettes de 2011 par rapport �
 [^5]: 5 La majoration en 2010 des recettes fiscales nettes à hauteur de 13,0 Md€, du fait des mesures nouvelles, déduction faite de l’impact de la réforme de la TP, est un solde entre des recettes supplémentaires à raison de 14,5 Md€ provenant du contrecoup des mesures du plan de relance de 2009 et des recettes en moins de -1,5 Md€ venant des autres mesures nouvelles.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 − L’évolution « spontanée » des recettes qui se calcule comme la différence entre la variation du total des recettes et l’impact des mesures fiscales et de périmètre. Cette évolution spontanée est globalement liée à la croissance économique.
 
@@ -452,7 +434,6 @@ Le tableau ci après permet de prendre la mesure des sources de variations entre
 [^6]: 6 La Cour a considéré que trois mesures fiscales prises en LFI de 2011 pour un montant de 1,2 M€ – suppression du crédit d’impôt sur les dividendes et contribution supplémentaires de 1% sur les hauts revenus, suppression du plafonnement de la quote-part pour frais et charges sur les dividendes des sociétés-mères – qui ont été classées par la direction du budget en mesures de périmètre parce qu’elles étaient destinées à financer des dépenses d’assurance vieillesse, devaient être reclassées en mesures nouvelles. La conséquence de ce reclassement est par rapport à la présentation retenue par la direction du budget de majorer les mesures nouvelles de la LFI de 1,2 Md€ et de majorer aussi du même montant le coût des mesures de périmètre, les portant de 0,5 Md€ à 1,7 Md€.
 
 <!-- p. 21 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 21 -->
 
 ###### 1 - L’impact des mesures fiscales en 2011
 
@@ -493,7 +474,6 @@ Cette baisse des recettes est estimée à -12,6 Md€. Cette diminution apparent
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Source : RRGB 2010 et éléments direction du budget 2011
 
@@ -514,7 +494,6 @@ Au total, la réforme de la TP conduit à une baisse des recettes fiscales de 20
 \2. Hors réforme de la TP, les mesures fiscales antérieures à la LFI ont conduit à une augmentation des recettes de +2,0 Md€ Il s’agit d’un solde entre des recettes supplémentaires et des recettes en moins.
 
 <!-- p. 23 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 23 -->
 
 Les 2,0 Md€ de recettes supplémentaires proviennent essentiellement de la suppression, en 2011, de la prorogation, en 2010, de la restitution anticipée du crédit impôt recherche mise en place dans le cadre du volet fiscale du plan de relance de 2009: +2,4 Md€, comme le fait apparaître le tableau ci après.
 
@@ -558,7 +537,6 @@ S’agissant de l’impact des mesures antérieures sur l’exercice 2011, la Co
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Source : direction du budget
 
@@ -586,7 +564,6 @@ Le tableau ci après récapitule les recettes supplémentaires et les recettes e
 [^7]: 7 L’exécution 2011 était estimée à 11,6 Md€ dans le « rapport sur les prélèvements obligatoires et leur évolution » annexé au PLF 2012. 8 Cette mesure, la suivante et celle sur la suppression du plafonnement de la quote-part pour frais et charges sur les dividendes ont été classées par la direction du budget directement en mesure de périmètre pour les raisons indiquées en supra.
 
 <!-- p. 25 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 25 -->
 
 Reconduction du remboursement immédiat des
 
@@ -635,7 +612,6 @@ Reconduction du remboursement immédiat des
 Ainsi que déjà indiqué, les mesures prises en cours d’année dans le cadre des deux plans de redressement des 24 avril et 7 novembre qui ont trouvé les véhicules législatifs déjà indiqués avaient, notamment, comme objectif de dégager de nouvelles recettes fiscales en compensation des moins values que générait l’évolution de la conjoncture économique.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t191 pages=26 -->
 - **Titre** : Les recettes venant des mesures prises en cours d’année
@@ -672,7 +648,6 @@ c) C’est la première fois depuis le début des années 2000  que les mesures 
 supplémentaires Depuis le début des années 2000, les mesures fiscales prises chaque année ont eu un effet négatif sur les recettes. Cette tendance à la réduction des recettes s’est accentuée avec les mesures fiscales prises entre 2007 et 2010 : en début de période, elles correspondaient à des baisses d’impôt (loi TEPA de 2007 essentiellement, puis en 2010 baisse de la TVA dans la restauration) ; ensuite, au plus fort de la crise, elles ont eu pour objet d’alléger la charge fiscale des entreprises et de certaines catégories de ménages, à travers les mesures du volet fiscal du plan de relance de 2009 dont certaines ont été prorogées en 2010. L’exercice 2011 marque une inversion de cette politique fiscale.
 
 <!-- p. 27 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 27 -->
 
 ###### 2 - Les mesures de périmètre et de transfert ont diminué les recettes fiscales de - 1,7Md€
 
@@ -697,7 +672,6 @@ soit la plus forte  depuis 2007 Evolution de la croissance des recettes fiscales
 Le tableau ci après répartit cette croissance spontanée par impôt en indiquant le pourcentage de variation par rapport à l’année dernière.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t209 pages=28 -->
 - **Titre** : La croissance spontanée par impôt en 2011
@@ -745,7 +719,6 @@ Elle a été de :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 29 -->
 
 Source: direction du budget
 
@@ -768,7 +741,6 @@ Avec un montant de recettes fiscales nettes de 255,0 Md€, l’exécution a ét
 La LFI de 2011 a été construite sur la base d’un taux de croissance de +2% en volume. La dégradation de la conjoncture au deuxième semestre de 2011 a conduit le Gouvernement à revoir ses prévisions de croissance et à ajuster, au fur et à mesure, les recettes fiscales.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Finalement, la croissance enregistrée en 2011 aura été de +1,7% (estimation), soit un taux très proche des dernières prévisions du Gouvernement : +1,75%9.
 
@@ -797,7 +769,6 @@ de 2010 La prise en compte des données de l’exécution 2010 et des informatio
 − une révision à la baisse de -1,7 Md€ de l’impôt sur les sociétés : elle correspondait à la moins-value observée fin 2010 à hauteur de - 2,1 Md€, et à la révision à la baisse du chiffrage des mesure du plan de relance (0,4 Md€) ; 9 La croissance du PIB en volume a été respectivement de 0,9 % au premier trimestre 2011, de -0,1 % au deuxième, de +0,3 % au troisième et de 0,2 % au quatrième. Elle avait été négative de -2,25 % en 2009 et positive de +1,4 % en 2010.
 
 <!-- p. 31 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 31 -->
 
 − une révision à la hausse de la taxe sur la valeur ajoutée (+ 1,4 Md€) expliquée à la fois par une exécution 2010 supérieure aux attentes de 0,45 Md€ et par une révision à la hausse des hypothèses de croissance de l’assiette taxable de la TVA en 2011 (+ 0,9 Md€) ;
 
@@ -822,7 +793,6 @@ publiques » Les mesures de redressement indiquées en partie une avaient prévu
 − L’impôt sur les sociétés : limitation de la possibilité pour les entreprises de reporter leurs déficits, dans le cadre de la convergence franco-allemande (+0,5 Md€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### 4 - La LFRIII du 2 novembre 2011 (+1,6 Md€)
 
@@ -847,7 +817,6 @@ Selon les explications du Gouvernement, les encaissements tardifs de cotisation 
 [^10]: 10 Cotisation sur la valeur ajoutée des entreprises.
 
 <!-- p. 33 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 33 -->
 
 Cette réimputation a été présentée comme sans effet sur les dépenses du compte d’avances (qui correspondent aux émissions de l’année en matière de CFE) et neutre sur le solde budgétaire.
 
@@ -878,7 +847,6 @@ et le Conseil d’Etat, juge du fond, doit se ressaisir de ces dossiers. Il ne s
 [^11]: 11 L’État a été condamné, dans le cadre de plusieurs procédures judiciaires, à rembourser à des entreprises les sommes qu’elles avaient versées au titre du précompte mobilier. L’État a fait appel de ces décisions devant le Conseil d’État ; celui-ci a à son tour saisi la Cour de Justice de l'Union Européenne (CJUE) de cette question. La position du juge communautaire est connue depuis le 15 septembre 2011
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 l’exécution aurait été supérieure aux prévisions révisées de 0,6 Md€ au lieu de 1,5 Md€.
 
@@ -914,7 +882,6 @@ Le tableau ci après établit la comparaison entre les prévisions initiales et 
 Cette moins-value tient essentiellement à une augmentation spontanée de l’IS moindre que prévu : +0,5 Md€ au lieu des 5,3 Md€ attendus.
 
 <!-- p. 35 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 35 -->
 
 b) Cette moins value confirme l’écart négatif enregistré depuis 2008 entre la prévision et la réalisation de croissance spontanée
 
@@ -955,7 +922,6 @@ Le tableau ci après permet de prendre la mesure des écarts entre la prévision
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Prévu initialement à 15,0 Md€, l’impact a été de 14,5 Md€ en 2010, tandis que l’impact en LFI 2011 avait été évalué  à -1,8 Md€. Selon les estimations fournies par la direction du budget, cet impact n’a été que de 0,1 Md€ soit un gain pour le budget de l’Etat de 1,7 Md€.
 
@@ -998,7 +964,6 @@ a) Les mesures fiscales antérieures à la LFI ont dégagé des recettes
 supérieures de +1,5 Md€ à celles attendues
 
 <!-- p. 37 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 37 -->
 
 Une grande partie de ces recettes viennent du report à 2012 des remboursements à opérer au titre du précompte mobilier (Cf supra).
 
@@ -1035,7 +1000,6 @@ Cette croissance significative tient, à raison de :
 +2,7 Md€ à la croissance spontanée. Celle-ci s’est redressée après deux années de stagnation comme le fait apparaître le graphique ci après.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Evolution spontanée de l’impôt sur le revenu de 2007 à 2011
 
@@ -1084,7 +1048,6 @@ Ces difficultés de prévisions se sont, à nouveau, manifestées en 2011.
 La loi de finances initiale pour 2011 évaluait l’IS net à 44,8 Md€ pour une prévision d’exécution 2010 de 32,8 Md€ soit une progression de +12,0 Md€.
 
 <!-- p. 39 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 39 -->
 
 La prévision de la LFI a été revue à la baisse de -1,7 Md€ à l’occasion de la LFRI, afin de reprendre en base une grande partie de la moins-value constatée à fin 2010, à l’exception de près de 0,4 Md€ imputable à une révision du chiffrage pluriannuel du plan de relance.
 
@@ -1103,7 +1066,6 @@ Elle s’est soldée par un montant de recettes de 39,1 Md€.
 Ce montant est supérieur de +6,2 Md€ à celui de 2010, soit une progression de 18,9 %. Celle-ci tient à raison de +5,7 Md€ aux mesures fiscales dont +1,6 Md€ liée à la réforme de la TP et +0,5 Md€ à la croissance spontanée. Cette croissance spontanée est faible comparée à celle de l’année précédente, qui avait été de +6,7 Md€, ainsi que le fait apparaître le graphique ci-dessous :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### Evolution spontanée de l’IS de 2007 à 2011
 
@@ -1160,7 +1122,6 @@ Ainsi que le fait apparaître le tableau page 35, alors que la croissance sponta
 Cet écart négatif prolonge la tendance des années passées, comme le fait apparaître le graphique ci après.
 
 <!-- p. 41 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 41 -->
 
 ###### Croissance spontanée de l’IS depuis 2007 : prévisions initiales et
 
@@ -1214,7 +1175,6 @@ Cet écart est presque exclusivement imputable aux mesures prises après la LFI 
 [^12]: 12 Cette recette est une recette brute qui devrait être probablement corrigée des moins-values enregistrées par ailleurs par l’utilisation d’autres dispositifs en compensation de la suppression du bénéfice mondial consolidé.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### 3 - Les encaissements de l’IS par acompte
 
@@ -1255,7 +1215,6 @@ Ce montant est supérieur de 4,6 Md€ à l’exécution de 2010, soit une progr
 Celle-ci tient pour 4,5 Md€ à la croissance spontanée et pour 0,1 Md€ aux mesures nouvelles et de transfert.
 
 <!-- p. 43 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 43 -->
 
 La croissance spontanée de la TVA a été plus forte en 2011 qu’elle ne l’avait été en 2010. Elle est comparable à celle de 2007, confirmant la bonne tenue de la consommation en 2011, comme le fait apparaître le graphique ci après.
 
@@ -1302,7 +1261,6 @@ Elle a été meilleure que prévu de +0,7 Md€.
 C’est la deuxième année depuis 2007 où la réalisation est meilleure que la prévision, ainsi que le fait apparaître le graphique ci après.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Comparaison prévision de croissance spontanée et réalisation
 
@@ -1358,7 +1316,6 @@ a) Par rapport à 2010 1. Les chiffres L’exécution 2011 est supérieure de 0,
 − Une évolution spontanée positive de + 0,3 Md€ ;
 
 <!-- p. 45 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 45 -->
 
 ###### Evolution spontanée de la TICPE de 2007 à 2011
 
@@ -1413,7 +1370,6 @@ Les autres recettes fiscales brutes sont constituées de trois catégories de re
 − des remboursements et dégrèvements d’impôts d’Etat ; − des remboursements et dégrèvements d’impôts locaux.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### 1 - Les prévisions
 
@@ -1442,7 +1398,6 @@ Le passage de 2010 à 2011 est retracé dans le tableau ci-après :
 Avec un montant de 3,0 Md€, c’est la plus forte progression depuis 2007, ainsi que le fait apparaître le graphique ci après.
 
 <!-- p. 47 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 47 -->
 
 ###### Evolution spontanée des autres recettes fiscales de 2007 à 2011
 
@@ -1499,7 +1454,6 @@ La baisse des autres recettes fiscales entre 2010 et 2011 est notamment imputabl
 Les 5,4 Md€ d’écart positif entre le scénario de la LFI et l’exécution 2011 ont trois origines : des recettes supplémentaires sur un certain nombre d’impôts liés au patrimoine mobilier et immobilier, l’affectation en cours d’année des recettes de cotisation foncière des entreprises concernant l’année 2010, de moindres remboursements et dégrèvements en raison notamment du report sur 2012 des remboursements à intervenir sur les contentieux liés au précompte mobilier (Cf supra).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ## Deuxième partie : les recettes non fiscales de
 
@@ -1528,7 +1482,6 @@ Par rapport aux deux années précédentes13, les modifications de périmètre o
 [^13]: 13 En 2009, une première réduction du périmètre des recettes non fiscales de l’ordre de 5 Md€ avait été opéré sous l’effet du basculement en recettes fiscales du produit issu de la Française des jeux, des prélèvements sur le produit des jeux dans les casinos et du Pari mutuel. En 2010, les recettes liées aux frais d’assiette et de recouvrement des impôts sur rôle établi au profit des collectivités territoriales (4 Md€) ont été requalifiées en recettes fiscales. Au total, près de 10 Md€ sont ainsi passés en recettes fiscales. 14 Les mesures de périmètre se répartissent en trois ensembles : compensation de l’Etat à la Banque de France suite à la modification de la méthode d’évaluation des
 
 <!-- p. 49 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 49 -->
 
 Comme la Cour l’a déjà indiqué les années précédentes, la présentation des recettes non fiscales est encore perfectible.
 
@@ -1568,7 +1521,6 @@ Les écarts de l’exécution à la LFI varient toutefois beaucoup selon les cat
 missions d’intérêt général (+ 0,1 Md€) ; neutralisation de la remontée des dividendes d’AREVA affectés aux programmes scientifiques (+ 0,2 Md€) ; transfert d’une partie du produit des amendes au compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » (- 0,6 Md€).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t192 pages=50 -->
 - **Titre** : Les écarts de l’exécution à la LFI par catégorie de recettes
@@ -1598,7 +1550,6 @@ Les moindres recettes se concentrent pour l’essentiel sur les lignes suivantes
 − les autres moins values de recettes proviennent de postes très divers : produits du domaine de l’Etat (dont recettes des redevances d’usage des fréquences radioélectriques), de la vente de biens et services, ainsi que des amendes, sanctions, pénalités et frais de poursuites.
 
 <!-- p. 51 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 51 -->
 
 Ces moindres recettes s’expliquent dans une grande mesure par la dégradation de la situation des marchés financiers qui ont un effet direct sur les prélèvements opérés sur les institutions financières.
 
@@ -1631,7 +1582,6 @@ Par rapport à 2010, à périmètre courant, les recettes non fiscales enregistr
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Le résultat enregistré en 2010 avait été très supérieur à la LFI sous l’effet de deux facteurs principaux :
 
@@ -1664,15 +1614,12 @@ Les prélèvements sur la Caisse des dépôts seraient en baisse de 1,6 Md€15 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 53 -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 [^15]: 15 Ce chiffre se décompose en : 0,2 Md€ au titre de la CRIS, 0,6 Md€ pour les dividendes, et 0,8 Md€ correspondant aux fonds d’épargne gérés par la Caisse des dépôts.
 
 <!-- p. 53 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 53 -->
 
 Source: PLF 2012, Voies et Moyens, I
 
@@ -1699,7 +1646,6 @@ Pourtant, la prévision en LFI 2012 est inférieure de 3,8 Md€ à la prévisio
 [^16]: 16 Une autre fraction des recettes issues des fréquences 4G est affectée au compte d’affectation spéciale « Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien ». 17 Réévalué à 15,857 Md€ en LFI 2012.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### II – Des résultats très hétérogènes par type de
 
@@ -1736,7 +1682,6 @@ Contrairement à ce qui était prévu en LFI, la société de prise de participa
 D’une part, les participations de la SPPE (hors actions DEXIA), constituées de titres très subordonnés et d’actions de préférence, ont été remboursées plus rapidement que prévu. La totalité des remboursements était achevée en mars 2011, ce qui est à l’origine de rémunérations inférieures à la prévision effectuée à l’été 2010. La troisième LFR de septembre 2011 a révisé en conséquence le produit des participations de l’Etat dans la SPPE.
 
 <!-- p. 55 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 55 -->
 
 D’autre part, la situation de la SPPE est fragilisée par la dépréciation des titres DEXIA, achetés en 2008 pour 1 Md€, et qui représentent son principal actif. Plusieurs provisions pour dépréciation ont été passées (pour 440 M€ en 2008, pour 237 M€ en 2010 et pour un montant quasiment identique en 2011). La trésorerie de la SPPE s’est considérablement réduite et n’est plus, fin 2011, que d’une vingtaine de millions.
 
@@ -1760,7 +1705,6 @@ Les prélèvements effectués sur la Caisse des dépôts et consignations sont s
 Dans le détail, les recettes tirées de la CDC peuvent s’analyser comme suit.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La contribution représentative de l’IS (CRIS)  est supérieure à la prévision de 174 M€ en raison, notamment, d’une régularisation de 267 M€ correspondant au solde 201018. Conséquence de la baisse des marchés financiers, le prélèvement sur le Fonds d’épargne s’est exécuté en retrait de – 265 M€ par rapport à la LFI (965 M€, au lieu des 1 230 M€ prévus en LFI).
 
@@ -1786,7 +1730,6 @@ La situation de la Caisse centrale de réassurance (dont l’Etat est actionnair
 [^18]: 18 Le paiement de la CRIS se décompose en deux ensembles : des acomptes à valoir sur la CRIS de n+1, versés en l’année n ; le solde de la CRIS due au titre de n-1.
 
 <!-- p. 57 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 57 -->
 
 ###### 2 - Un dividende de la Banque de France conforme à la LFI
 
@@ -1821,7 +1764,6 @@ Contrastant avec les résultats des entreprises financières, ceux des entrepris
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Source: Cour des comptes
 
@@ -1842,7 +1784,6 @@ En dehors des dividendes et recettes assimilées (7,8 Md€ en exécution), les 
 Les produits du domaine de l’Etat s’élèvent pour 2011 à 1,7 Md€ (- 123 M€ par rapport à la LFI, soit – 6,7 %).
 
 <!-- p. 59 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 59 -->
 
 a) Des recettes tirées des redevances d’usage des fréquences radioélectriques en baisse par rapport à la LFI Les moindres recettes, par rapport à la LFI, se concentrent notamment sur les redevances d’usage des fréquences radioélectriques (ligne 2204)  (-79 M€ par rapport à LFI). Elles sont à mettre en relation avec les nouvelles modalités de répartition des redevances dues pour l’utilisation des bandes « 2G » et « 3G » entre le budget général et le fonds de solidarité vieillesse (FSV) prévues par l'article 9 de la loi n° 2010-1594 du 20 décembre 2010 de financement de la sécurité sociale pour 2011. Les recettes afférentes à la part fixe des redevances dues au titre de l'utilisation des fréquences « 3G » sont en effet désormais intégralement affectées au FSV tandis que les recettes afférentes à la part fixe des redevances dues au titre de l'utilisation des fréquences « 2G » sont fléchées vers le budget général (sur la présente ligne 2204). En revanche, les recettes issues de la part variable des redevances dues au titre de l’utilisation des bandes « 2G » et « 3G » sont réparties à hauteur de 35 % au profit du FSV et de 65 % au profit du budget général (sur la présente ligne 2204).
 
@@ -1857,7 +1798,6 @@ La présentation qui est faite des loyers budgétaires dans le fascicule des « 
 [^19]: 19 Ce tableau figure à la p. 79 du tome I des Voies et Moyens annexé au PLF 2012.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 S’agissant de la comparaison entre l’exécution et la prévision, le paiement par les administrations de leurs loyers budgétaires enregistre un léger écart à la LFI (-46 M€, soit moins de 1 %), ce qui peut paraître étonnant, dans la mesure où ces loyers – fictifs – sont arrêtés par l’administration. Il faut toutefois tenir compte de plusieurs facteurs susceptibles d’expliquer cet écart à la prévision, notamment l’assiette des loyers budgétaires, qui, compte tenu de la politique immobilière de l’Etat, présente une tendance spontanément baissière (or les ajustements de l’assiette sont effectués trimestriellement). En outre, la prévision retenue en LFI reposait sur une indexation positive (hypothèse de +2,7 %), tandis que l’indexation définitive a été négative. Cette dernière correspondant à l’index ILAT (indice des loyers de l’activité tertiaire) est de manière générale fixée trop tardivement pour pouvoir être prise en compte dès l’élaboration des prévisions qui fondent le PLF.
 
@@ -1874,7 +1814,6 @@ Ces recettes, qui se sont élevées en 2011 à 1 223 Md€ sont supérieures aus
 Cette hausse procède en partie des avances remboursables sous conditions consenties aux constructeurs aéronautiques (279 M€, soit 50 M€ de plus qu’en LFI). Ces prêts sont versés en une ou plusieurs tranches dont les conditions de remboursement dépendent de l’issue du projet. Les versements de l’Etat aux constructeurs transitent par le programme 109-Recherche dans le domaine du développement et de l’aménagement durables (mission Recherche et enseignement supérieur) et leurs remboursements sont comptabilisés en recettes non fiscales.
 
 <!-- p. 61 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 61 -->
 
 Deux phénomènes ont joué en sens contraire et expliquent le niveau de recettes constatées : d’une part, une évolution tendancielle à la baisse constatée à la mi-année pour près de 30 M€ ; d’autre part, une modification du cadre juridique imposé par la Commission européenne en décembre 2011 pour  se conformer à une décision rendue par l'organisation mondiale du commerce (OMC). Celle-ci avait déclaré illégales certaines aides accordées par l’Union européenne à Airbus. Il a été donc été mis fin de façon anticipée, c’est à dire dès la fin 2011, à des conventions liant l'État et Airbus dont la part la plus importante devait théoriquement prendre fin en 2012. De ce fait, fin 2011, Airbus a versé à l’Etat, en une seule fois, 94 M€ correspondant à la valeur cumulée prévue et actualisée des avances concernées qui lui avaient été accordées.
 
@@ -1891,7 +1830,6 @@ Les recettes classées en catégorie « Divers » ont été légèrement inféri
 [^20]: 20 Cette décision a cependant été infirmée par la Cour d’appel de Paris en février 2012.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### a) Des recettes majoritairement orientées à la baisse
 
@@ -1916,7 +1854,6 @@ b) Des prélèvements, non prévus en LFI, sur le solde de trésorerie du
 compte de l’Etat à Natixis Le prélèvement sur le solde trésorerie du compte de l’Etat à Natixis s’est élevé à 220 M€ (0 M€ prévu en LFI). Cette opération a pu être réalisée en raison de l’évolution à la baisse des taux d’intérêt par rapport à la prévision faite initialement.
 
 <!-- p. 63 -->
-<!-- entete-page: LES RECETTES DE L’ETAT POUR L’EXERCICE 2011 63 -->
 
 ### III – Des fonds de concours et attributions de
 
@@ -1963,7 +1900,6 @@ Les fonds de concours et attributions de produits sont, comme tous les ans, trè
 [^21]: 21 Sur le budget annexe Contrôle et exploitation aériens, 23,8 M€ en AE=CP ont été rattachés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Avec 3,8 Md€ en CP, les montants rattachés se situent à un niveau très supérieur à celui observé pour 2010 (3,2 Md€), soit +21 %.
 

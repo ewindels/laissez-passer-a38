@@ -123,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Immigration, asile et intégration
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -148,7 +147,6 @@ S’agissant de l’hébergement, l’année 2024 a été marquée par la stabil
 L’année est marquée par le plus haut niveau jamais constaté du taux d’hébergement des demandeurs d’asile éligibles dans le DNA, à 72 %. Elle l’est également par la poursuite de la prise en charge des personnes déplacées d’Ukraine, bénéficiaires de la protection temporaire (BPT), activée par l’Union européenne le 24 février 2022. Le programme 303 finance l’essentiel des dépenses associées : dispositif d’hébergement dédié, ainsi que versement de l’allocation pour demandeurs d’asile (ADA), soit 230,6 M€ (-91,2 M€ par rapport à 2023).
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 L’intégration des personnes réfugiées a été confortée en 2024 avec la généralisation du programme d’accompagnement global et individualisé des réfugiés (AGIR) à l’ensemble du territoire (à l’exception des départements de Seine-Saint-Denis et Seine-et-Marne qui déploieront le programme en 2025). Dans chaque département, un guichet unique propose un accompagnement vers le logement et l’emploi à tous les BPI éligibles le nécessitant et pendant 24 mois au maximum. Il permet de faciliter l’accès des BPI à leurs droits, de les accompagner vers un logement adapté ainsi que vers l’emploi et la formation professionnelle. L’opérateur départemental, sélectionné par le préfet après une mise en concurrence, est par ailleurs chargé d’appuyer l’État dans la coordination de l’ensemble des acteurs impliqués dans l’intégration des réfugiés. Au 31 décembre 2024, 35 156 BPI ont été orientés vers AGIR depuis le démarrage du programme en 2022 et 23 125 BPI étaient en cours d’accompagnement. A cette date, pour les BPI accompagnés pendant au moins 6 mois, 39 % sont sortis du programme en emploi et en logement, 44 % ont accédé à un emploi et 65 % à un logement.
 
@@ -165,7 +163,6 @@ L’évolution des primo-délivrances est principalement portée par la hausse d
 Par ailleurs, l’ANEF a renforcé ses interconnexions avec ses partenaires nationaux (OFII, OFPRA, CJN, RECE, INSEE), dans l’optique d’améliorer la fluidité et la qualité des échanges de données. En parallèle, des travaux d’intégration aux systèmes d’information européens (SIS, EES…) ont été finalisés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 2024 marque ainsi une transition stratégique pour l’ANEF, où la consolidation et l’interopérabilité du SI sont devenues des priorités.
 
@@ -190,7 +187,6 @@ En matière de séjour des étrangers, la loi n° 2024-42 du 26 janvier 2024 pou
 - Son article 27 renouvelle les conditions d’admission exceptionnelle au séjour dans les métiers en tension : au 31 juillet 2024, 1 320 dossiers ont été déposés dans le cadre de cette admission exceptionnelle. L’instruction de ces dossiers a donné lieu à 142 décisions favorables en vue de la délivrance d’une carte de séjour temporaire mention « travailleur temporaire » ou « salarié » et à 400 décisions de refus (aux motifs, principalement, d’une expérience professionnelle insuffisante). 778 dossiers sont en cours d’instruction au sein des préfectures.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 - Enfin, son article 20 conditionne la délivrance de cartes de séjour pluriannuelles à la réussite à des examens civiques et linguistiques (entrée en vigueur différée au plus tard au 1er janvier 2026 aux termes de l’article 86).
 
@@ -226,7 +222,6 @@ Cette loi a également apporté une simplification des cartes talent et a, par a
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -271,7 +266,6 @@ Ministère de l’Intérieur – Direction centrale de la police aux frontières
 Mode de calcul : L’indicateur 3.1 comptabilise les retours forcés exécutés et exclut les retours volontaires. Les retours forcés comptabilisent, parmi les éloignements non aidés, les étrangers effectivement éloignés du territoire national (hors outre-mer) en application d’une mesure d’éloignement administrative (arrêté préfectoral de reconduite à la frontière, obligation de quitter le territoire français, expulsion, réadmission), ou judiciaire (interdiction temporaire ou définitive du territoire) hors toute forme de retours aidés, qui sont financés par l’OFII, et hors retours spontanés. Les éloignements forcés comprennent les renvois des ressortissants de pays de l’Union européenne et les renvois des ressortissants des pays tiers hors Union européenne, ainsi que les remises Schengen et Dublin. La part des retours forcés de ressortissants de pays tiers correspond au pourcentage des retours forcés en dehors de l’Union européenne des ressortissants des pays tiers dans les éloignements non aidés, hors retours spontanés et renvois volontaires.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -305,7 +299,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -335,7 +328,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -379,7 +371,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 303 : Immigration et asile
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -402,7 +393,6 @@ La Cour nationale du droit d’asile (CNDA) a enregistré 56 497 recours en 2024
 S’agissant de l’hébergement, 2024 a été marquée par la stabilisation du parc d’hébergement des demandeurs d’asile et bénéficiaires de la protection internationale (BPI). Une augmentation de 45 % des capacités d’accueil avait en effet été réalisée : de 82 762 en 2017 à 119 787 en 2024 (dont 12 039 dédiées aux BPI). Le volume de places à fin 2024 est inférieur de 2 795 places au volume prévu en LFI 2024 (122 582 places), le décret n° 2024-124 du 21 février
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 2024 portant annulation de crédits ayant conduit au renoncement à la création de 1500 places nouvelles et à la non-reconstitution de 1 295 places qui n’étaient pas effectivement ouvertes début 2024.
 
@@ -423,7 +413,6 @@ Outre deux versions majeures déployées, plus de 130 nouvelles fonctionnalités
 Enfin, France-Visas a aussi poursuivi les démarches vers les utilisateurs au sein des postes consulaires. Quant à l’ANEF, après plusieurs années marquées par un rythme soutenu de mises en œuvre de nouvelles télé-procédures, le programme a atteint un palier significatif en 2024 : 83 % des titres de séjour sont désormais entièrement dématérialisés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 2024 a également été consacrée à la sécurisation des systèmes d’information, garantissant ainsi un service robuste et performant aux usagers et aux agents. Cette stabilisation a été essentielle pour accompagner les évolutions législatives, notamment la mise en œuvre des dispositions de la loi du 26 janvier 2024 dite « CIAI ».
 
@@ -456,7 +445,6 @@ L’objectif d’augmentation des capacités de rétention s’est traduit en 20
 ##### INDICATEUR 3.2 : Nombre d'éloignements et de départs aidés exécutés
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -501,7 +489,6 @@ Cet indicateur est sensible à l’évolution des flux de demande d’asile qui 
 Le taux d’hébergement des demandeurs d’asile éligibles s’établit à 72 % pour l’année 2024, soit le plus haut niveau jamais constaté. Le résultat dépasse de huit points la cible fixée en PAP 2024 (64 %) et est en hausse de onze points par rapport à 2023 (61 %). Cette nette amélioration est le fruit, d’une part, de la réduction des places indisponibles et des places vacantes et, d’autre part, de la baisse du flux de demandeurs d’asile.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -556,7 +543,6 @@ Le taux d’occupation par des demandeurs d’asile et les autres personnes auto
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -599,7 +585,6 @@ Il convient aussi de noter que l’indicateur se réfère au nombre d’accords 
 Le taux de transfert des demandeurs d’asile sous procédure Dublin s’élève à 12 % en 2024. Le résultat est conforme à la cible prévue en PAP 2024 et en hausse de trois points par rapport à 2023. La capacité à mener à bien les transferts Dublin reste fortement entravée par la décision unilatérale de l’Italie de suspendre les transferts vers son territoire alors que cet État représente près d’un tiers des accords donnés à la France.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Améliorer l'efficacité de la lutte contre l'immigration irrégulière
 
@@ -634,7 +619,6 @@ En 2024, l’activité éloignement a globalement progressé avec une hausse du 
 L’année 2023 avait été marquée par une baisse de 8 points du taux d’éloignement depuis les CRA, conséquence directe des directives du ministre de l’intérieur des 3 août et 17 novembre 2022 visant à privilégiant l’éloignement, et donc le placement en rétention, des étrangers représentant une menace pour l’ordre public, plus difficiles à éloigner. A contrario, l’année 2024 se distingue par une remontée du taux d’éloignement qui atteint 39 %, se rapprochant ainsi du taux constaté en 2022 (43,20 %), antérieurement à l’évolution de la doctrine de placement en rétention.
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 #### INDICATEUR
 
@@ -675,7 +659,6 @@ Le dispositif des retours aidés participe également à la politique de la lutt
 Par ailleurs, les aides au départ versées, qui incluent l’ensemble des personnes concernées, sont passées de 6 746 en 2023 à 6 909 en 2024 (source : OFII).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits
 
@@ -722,7 +705,6 @@ Par ailleurs, les aides au départ versées, qui incluent l’ensemble des perso
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -787,7 +769,6 @@ Par ailleurs, les aides au départ versées, qui incluent l’ensemble des perso
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p028-t447 pages=28 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -819,7 +800,6 @@ Par ailleurs, les aides au départ versées, qui incluent l’ensemble des perso
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 <!-- tableau id=p029-t297 pages=29 -->
 - **Titre** : ARRETES DE REPORT D'AENE
@@ -858,7 +838,6 @@ Par ailleurs, les aides au départ versées, qui incluent l’ensemble des perso
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : DECRETS D'ANNULATION DE FDC OU DE ADP
@@ -907,7 +886,6 @@ Par ailleurs, les aides au départ versées, qui incluent l’ensemble des perso
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 ## Justification au premier euro
 
@@ -954,7 +932,6 @@ Le programme 303 peut bénéficier des ressources des fonds européens au titre 
 - de dépenses de fonctionnement, d’intervention et d’investissement dans le cadre de la lutte contre l’immigration irrégulière ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 - de dépenses de fonctionnement et d’investissement au titre de l’assistance technique à la gestion de ces fonds, le REM et de la mise en place de systèmes d’information concourant à l’exercice des missions de la direction.
 
@@ -996,7 +973,6 @@ Le programme 303 porte également les crédits du Réseau européen des migratio
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 ### Dépenses pluriannuelles
 
@@ -1043,7 +1019,6 @@ En 2024, le programme 303 a poursuivi son soutien au développement de l’ANEF,
 Après une phase d’intensification des déploiements en 2023, l’année 2024 a marqué une période clé de sécurisation et de stabilisation du système d’information de l’ANEF. Cette consolidation a permis d’améliorer la fiabilité et la résilience du SI, garantissant une meilleure qualité de service pour les usagers et les agents.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 Dans le cadre de la mise en œuvre de la loi du 26 janvier 2024 sur le contrôle de l’immigration et l’amélioration de l’intégration, le SI a dû évoluer pour intégrer de nouvelles exigences législatives.
 
@@ -1078,7 +1053,6 @@ Parallèlement, une attention particulière a été portée à l’interopérabi
 Bien qu’il ait été initialement prévu que l’ANEF génère des économies de fonctionnement de l’ordre de 15 M€ par an dès 2023, il apparaît qu’à ce stade, aucun gain n’est constaté. Il est raisonnable de penser que les économies prévues se matérialiseront lorsque l’ancien système d’information AGDREF sera décommissionné et que les agents n’auront plus à recourir à deux systèmes pour traiter les dossiers étrangers. Les économies attendues devraient également provenir de la réduction des indus sur l’allocation pour demandeurs d’asile (ADA), de l’accélération du traitement des convocations par l’OFPRA, de la suppression des récépissés et titres provisoires, ainsi que de la dématérialisation des archives et des démarches en préfecture, entraînant une baisse significative des files d’attente.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 <!-- tableau id=p035-t184 pages=35 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1112,7 +1086,6 @@ Bien qu’il ait été initialement prévu que l’ANEF génère des économies 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1154,7 +1127,6 @@ S’agissant des systèmes d’information liés à la délivrance des visas, le
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t284 pages=37 -->
 - **Titre** : ACTION 02 – Garantie de l'exercice du droit d'asile
@@ -1192,7 +1164,6 @@ La dotation de l’action 02 du programme 303 inscrite en LFI 2024 (hors fonds e
 - une ouverture de 31,9 M€ en AE et 64,6 M€ en CP dans le cadre de la loi n° 2024-1167 du 6 décembre 2024 de finances de fin de gestion pour financer les dépenses d’accueil des réfugiés ukrainiens ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 Au 31 décembre 2024, les crédits ouverts s’élevaient à 1 305,5 M€ en AE et 1 594,6 M€ en CP (hors fonds européens).
 
@@ -1229,7 +1200,6 @@ Les dépenses pour l’Ukraine (227,9 M € en AE et 230,6 M € en CP) ont ét�
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t157 pages=39 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1263,7 +1233,6 @@ Ces subventions ont permis de financer principalement les dépenses de personnel
 La subvention couvre également les dépenses de fonctionnement liées à l’activité de l’établissement, en particulier les frais d’interprétariat lors des entretiens de demande d’asile et les frais des 71 missions hors les murs qui ont mobilisé des officiers de protection en métropole et en outre-mer pour des missions foraines d’instruction ainsi qu’en Europe et en Afrique pour des missions préparatoires à des opérations de réinstallation et de relocalisation réalisées au titre de la solidarité. Selon les données du compte financier, les dépenses d’activité et de support se sont élevées à 36,8 M€ contre 32,6 M€ en 2023.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 L’année 2024 a été marquée par le regroupement des agents franciliens de l’Office sur le site « Périgares » où est installé le siège de l’établissement à Fontenay-sous-Bois ainsi que par la préparation de l’ouverture des premiers espaces « France asile ». Les dépenses des trois premiers sites pilotes se sont élevées à 0,9 M€ afin de couvrir les frais d’installation et l’informatique. Enfin, les frais irrépétibles prononcés par la Cour nationale du droit d’asile (CNDA) poursuivent leur hausse continue et atteignent 7,7 M€ en 2024. Ces frais ont augmenté de 6,8 M€ depuis 2019.
 
@@ -1296,7 +1265,6 @@ Au total, 378,3 M€ ont été versés aux allocataires par l’Agence de servic
 Les allocations versées par l’ASP en 2024, toute population éligible confondue, ont diminué de 70 M€ par rapport à 2023 (448,3 M€). Les allocations versées aux demandeurs d’asile par l’ASP (248 M€) sont en baisse de 28,9 M€ par rapport à 2023 (276,9 M€). Cette baisse s’explique principalement par la baisse du nombre de demandeurs d’asile enregistrés par les GUDA (-9 % par rapport à 2023) et par le haut niveau de l’activité décisionnelle de l’OFPRA. Les allocations versées aux bénéficiaires de la protection temporaire par l’ASP (130,3 M€) sont en baisse de 40,9 M€ par rapport à 2023 (171,2 M€).
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 - Allocations versées aux demandeurs d’asile L’allocation a été versée à 94 271 individus en moyenne à un coût mensuel moyen de 219 €. Le nombre d’individus bénéficiaires a diminué de manière quasi continue : de 101 381 en janvier, il est passé à 90 329 en décembre (-11 %). Le montant additionnel versé aux allocataires auxquels l’OFII n’a pas pu proposer d’hébergement dans le DNA, représente 6,3 M€ par mois en moyenne, soit au total 75,2 M€ en 2024. En moyenne, il a été versé à 19 954 individus par mois en 2024.
 
@@ -1319,7 +1287,6 @@ Ces crédits ont été complétés par une ouverture de 31,9 M€ en AE et de 64
 Le nombre de bénéficiaires de l’ATA a poursuivi sa baisse en 2024. Selon les données provisoires de Pôle emploi, l’allocation a été versée à 164 allocataires en moyenne. En décembre, l’ATA a été versée à 135 personnes contre 200 en janvier. Le montant journalier de l’ATA a été revalorisé de 12,80 € à 13,39 €, à compter du 1er avril 2024 dans le cadre du décret n° 2024-341 du 12 avril 2024. La subvention versée à Pôle Emploi s’est élevée à 1,0 M€ en 2024. Ce montant correspond aux sommes dues de février à novembre 2024 ainsi qu’à des avances de décembre 2024 à juillet 2025.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2 – Accueil et hébergement des demandeurs d’asile 2.1 – Accueil et accompagnement social des demandeurs d’asile
 
@@ -1368,7 +1335,6 @@ Elle correspond au financement de :
 - une charge-à-payer de 2023 (8 280 € en CP).
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 En LFI 2024, des crédits avaient été prévus pour financer 7 622 places dont 500 places qui devaient être créées en 2024. Compte tenu du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, le parc des CAES a été réduit à 6 667 places, soit –955 places par rapport à la LFI 2024. Ces 955 places correspondent aux 500 places de CAES qui devaient être créées en 2024 ainsi qu’à 525 places non-ouvertes qui n’ont pas été reconstituées et à 70 places créées, à coût constant, par transformation de places d’HUDA (en Île-de-France). Au total, 11,1 M€ ont ainsi été économisés.
 
@@ -1413,7 +1379,6 @@ L’exécution 2024 s’élève à 224,0 M€ en AE et 495,7 M€ en CP, qui se 
 En LFI 2024, des crédits avaient été prévus pour financer 47 599 places d’HUDA. Compte tenu du décret n° 2024-124 du 21 février 2024 portant annulation de crédits, le parc a été réduit à 46 540 places, soit –1059 places par rapport à la LFI 2024. Ces 1 059 places correspondent à 709 places non-ouvertes qui n’ont pas été reconstituées et à 350 places qui ont été transformées à coût constant pour répondre à des besoins de l’Île-de-France et de Mayotte (70 en places de CAES, 200 en places de CPH et 80 en places d’hébergement pour réfugiés à Mayotte).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 Au total, 7,4 M€ ont été économisés.
 
@@ -1462,7 +1427,6 @@ En LFI 2024, des crédits avaient été prévus pour financer 11 418 places dont
 L’exécution 2024 s’élève à 8,6 M€ en AE et en CP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 Elle correspond au financement de 930 places contre 850 prévues en LFI 2024 :
 
@@ -1504,7 +1468,6 @@ Le fonds asile, migration et intégration (FAMI) a permis de contribuer au finan
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t157 pages=46 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -1534,7 +1497,6 @@ Cette augmentation est continue depuis 2022, le taux d’occupation des places e
 Le nombre d’assignation à résidence est très proche du chiffre de 2023 (24 767 personnes assignées en 2023 et 24 916 en 2024) ce qui se traduit par une stabilité de la dépense à 0,4 M€. Les dépenses liées à l’activité « Interprétariat » sont portées à 4,4 M€ en 2024, en augmentation par rapport à 2023 de 1 M€, en raison d’une part de l’augmentation globale du nombre d’éloignements forcés exécutés (21 601 en 2024 contre 17047 en 2023) et d’autre part du renouvellement du marché ministériel d’interprétariat intervenu en 2023 pour une durée de deux ans. S’agissant de l’exécution concernant les dispositifs de préparation au retour, l’année 2023 a été marquée par la prise en charge par le BOP 303 de l’ensemble des places DPAR en AE pluriannuelles 2023/2024. La dépense en CP pour l’année 2024 est stable par rapport à 2023 et s’élève à 19 M€ correspondant au financement de 2011 places ouvertes en 2024.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 ##### 2 - Frais d’éloignement des étrangers en situation irrégulière LFI 2024 : 63,76 M€ en AE/CP Exécution 2024 : 48,74 M€ en AE et 51,34 M€ en CP
 
@@ -1569,7 +1531,6 @@ Les dépenses prévues en LFI 2024 au titre du plan CRA 3000 (85 M€), se décl
 - 3,5 M€ pour les études des CRA de la zone sud (Aix Luynes, Béziers et Nice). Les AE des CRA de Dijon et Dunkerque n’ont pu être engagées en 2024 en raison du décalage de la signature de ces marchés au 1er trimestre 2025. Le report des AENE permettra ces engagements en 2025. Au total, ce sont 2,8 M€ qui ont été engagés en 2024 au titre du plan CRA 3000.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, des opérations de mise aux normes en matière de sécurisation, de sécurité incendie, d’électricité, et des interventions de maintenance lourde ont été menées ainsi que des travaux pour améliorer le cadre de vie au sein des CRA, pour un montant total de 16,4 M€.
 
@@ -1605,7 +1566,6 @@ Par ailleurs, 8,5 M€ en AE et 7 M€ en CP ont été consommés au titre des f
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 L’action 04 du programme 303 regroupe les dépenses relevant du fonctionnement courant des services et des systèmes d’information de la direction générale des étrangers en France (DGEF).
 
@@ -1638,7 +1598,6 @@ Si 2023 marquait une année de transition au sens où les crédits numériques d
 - enfin, par le début des travaux du SI AGIR avec la DTNUM et le prestataire OPEN.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 De manière générale, l’année 2024 a notamment été marquée par l’adoption de la loi du 26 janvier 2024 pour contrôler l’immigration, améliorer l’intégration (CIAI), qui a impacté les systèmes d’information de la direction générale au moins de trois manières, au-travers :
 
@@ -1690,7 +1649,6 @@ Les dépenses de fonctionnement courant sont en légère baisse en AE et en lég
 - ainsi que les dépenses transversales.
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 La dépense se décompose de la façon suivante :
 
@@ -1735,7 +1693,6 @@ Les prestations de fonctionnement permettent de maintenir en condition opératio
 Les dépenses de fonctionnement liées aux systèmes d’informations biométriques couvrent l’acquisition de matériel, notamment des consommables et des matériels spécifiques nécessaires au bon fonctionnement des applications biométriques.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses d’investissement liées aux systèmes d’informations biométriques couvrent l’acquisition de logiciels et licences nécessaires, ainsi que les développements pour l’interopérabilité entre les différents systèmes d’information via un module spécifique (Bioweb).
 
@@ -1760,7 +1717,6 @@ Tous les SI de la direction générale ont poursuivi en 2024 les travaux d’int
 Dépenses d’hébergement : 2,1 M€ en AE et 1,5 M€ en CP ; Dépenses d’infrastructures, réseaux, sécurité : 0,2 M€ en AE et en CP ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Dépenses de soutien/pilotage : 1 M€ en AE et 1,2 M€ en CP.
 
@@ -1771,7 +1727,6 @@ Les dépenses de fonctionnement de l’autorité responsable au titre de la gest
 À compter du 1er janvier 2024, les paiements aux porteurs de projet autres que le programme par l’autorité de gestion sont directement réalisés via les comptes de tiers. Ainsi, seuls les crédits dont le P303 est porteur de projet sont rattachés au programme 303.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1816,7 +1771,6 @@ Les dépenses de fonctionnement de l’autorité responsable au titre de la gest
 - En 2024, 1,3 M€ ont été versés à l’Agence nationale pour la formation professionnelle des adultes (AFPA) dans le cadre de dispositifs d’hébergement pour demandeurs d’asile et pour des déplacés d’Ukraine en Auvergne-Rhône-Alpes, Nouvelle-Aquitaine et Pays-de-la-Loire.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -1850,7 +1804,6 @@ Les dépenses de fonctionnement de l’autorité responsable au titre de la gest
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -1875,7 +1828,6 @@ Ce résultat a été obtenu grâce notamment à la politique d’optimisation de
 Le taux de protection s’établit à 38,8 % (contre 32,9 % en 2023) et à 50,1 % après recours devant la Cour nationale du droit d’asile (CNDA). Cette tendance s’explique par la place, dans le total des décisions rendues, des protections accordées en particulier aux ressortissants afghans, haïtiens et ukrainiens : ces trois nationalités représentent 48 % du total des admissions de l’année.
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 Le nombre de dossiers en instance augmente en raison de la hausse de la demande d’asile : il s’établit à 66 370 dossiers au 31 décembre 2024, enregistrant une augmentation de près de 24 % par rapport à l’année précédente (53 531 dossiers).
 
@@ -1898,7 +1850,6 @@ Elles ont donné lieu à 794 décisions mettant fin au statut de réfugié (+31 
 La demande d’asile à la frontière a diminué en 2024 : 1 546 avis ont été rendus en 2024, contre 2 005 en 2023 (-23 %). Les trois premiers pays de provenance sont le Sri Lanka (172 demandes, soit 11 % du total), la Somalie (68 demandes) et le Togo (68 demandes). Le taux d’avis positif est en baisse de 6 points et s’établit à 25,1 % (contre 31,2 % en 2023).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Pilotage stratégique de l’opérateur
 
@@ -1929,7 +1880,6 @@ En cours d’exercice, son montant a évolué en raison de l’ouverture des pô
 La subvention pour charge d’investissement (SCI) s’établit à 2,14 M€, en prenant notamment en compte les dépenses informatiques et immobilières nécessaires à l’ouverture des pôles territoriaux « France Asile ».
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### COMPTE FINANCIER 2024
 
@@ -1975,7 +1925,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t151 pages=60 -->
 - **Titre** : TRESORERIE
@@ -2047,7 +1996,6 @@ La trésorerie est en légère hausse et s’établit à 19,03 M€. Cela repré
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 <!-- tableau id=p061-t320 pages=61 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2087,7 +2035,6 @@ La trésorerie est en légère hausse et s’établit à 19,03 M€. Cela repré
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t136 pages=62 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -2106,7 +2053,6 @@ La trésorerie est en légère hausse et s’établit à 19,03 M€. Cela repré
 # PROGRAMME 104 : Intégration et accès à la nationalité française
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2131,7 +2077,6 @@ Les étrangers primo-arrivants s’engagent dans un parcours d’intégration do
 La signature du CIR implique le suivi d’une formation civique pour une bonne connaissance et appropriation des principes et valeurs de la République ainsi que du fonctionnement de la société française et d’une formation linguistique prescrite uniquement aux étrangers primo-arrivants dont la maîtrise du français est inférieure au niveau A1 du cadre européen commun de référence pour les langues (CECRL). En 2024, 44,6 % des signataires du CIR ne possédaient pas le niveau A1 et ont donc bénéficié d’une formation linguistique, pouvant aller jusqu’à 600 heures. En complément de la formation civique du CIR, la loi CIAI du 26 janvier 2024 a rendu obligatoire la signature par les étrangers primo-arrivants, dans le cadre de leur sollicitation d’un document de séjour, d’un contrat d’engagement dans lequel ils s’engagent à respecter les principes fondamentaux de la République. Le contrat cible notamment la liberté, l’égalité et la fraternité, la laïcité, le respect des lois et des institutions et le refus de toute discrimination ou violence. Le refus de signer ce contrat ou son non-respect peuvent remettre en cause la délivrance du titre ou conduire à son retrait. Parallèlement au parcours d’intégration organisé par l’OFII, un fort accent est mis sur l’accès à l’emploi des étrangers primo-arrivants, grâce à des partenariats et actions conduits au niveau local, sous l’autorité des préfets, en mobilisant notamment les crédits du P 104. La loi CIAI du 26 janvier 2024 donne de nouveaux moyens pour favoriser l’employabilité des étrangers primo-arrivants, tandis que la loi pour le plein emploi du 18 décembre 2023 favorise l’inscription de ces étrangers à France Travail. Le renouvellement de l’accord-cadre signé le 1er mars 2021 entre l’État, l’OFII et le réseau pour l’emploi (RPE), dont les travaux ont commencé fin 2024, va favoriser les parcours d’insertion professionnelle des étrangers primo-arrivants par des échanges de données renforcés entre l’OFII et le RPE, permettant une inscription automatique des demandeurs d’emploi à France Travail au 1er janvier 2026. Cette démarche est déjà engagée depuis janvier 2025 pour les bénéficiaires du RSA et les jeunes signataires du CIR suivis en mission locale. Par ailleurs, les enjeux de reconnaissances des qualifications et des compétences et d’accès à la validation des acquis de l’expérience (VAE), soulignés par divers travaux, dont le rapport de l’OCDE du 30 juillet 2024 portant la reconnaissance et la validation des qualifications et des compétences de BPT, ont fait l’objet de développements partenariaux notamment avec le ministère de l’Éducation nationale. Par exemple, le dispositif « Expériences sans frontière » cofinancé par les crédits du programme 104 et du fonds européen FAMI, en partenariat avec le ministère de l’Éducation nationale, a pour objectif principal de lutter contre le déclassement social et professionnel des étrangers primo-arrivants.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 Les développements du dispositif conjoint avec le ministère de l’Éducation nationale et de la Jeunesse « Ouvrir l’école aux parents pour la réussite des enfants » (OEPRE), celui de l’implication de la société civile à travers notamment le programme « Volont’R » du service civique, ainsi que la mobilisation des collectivités territoriales en faveur de l’intégration des étrangers primo-arrivants sont poursuivis. À cet égard, la direction générale des étrangers en France (DGEF) et la délégation interministérielle à l’accueil et à l’intégration des réfugiés (DIAIR) ont soutenu la contractualisation par les préfets avec les collectivités territoriales, par les contrats territoriaux d’accueil et d’intégration (CTAI). En 2024, 76 CTAI ont été conclus ou renouvelés dans 51 départements avec des collectivités territoriales de différentes catégories : 2 conseils régionaux, 5 conseils départementaux, 52 communes, 8 métropoles et 9 communautés de communes.
 
@@ -2146,7 +2091,6 @@ Outre les centres provisoires d’hébergement (CPH) des personnes réfugiées, 
 Le programme 104 soutient également les dépenses de fonctionnement de la sous-direction de l’accès à la nationalité française (SDANF) qui assure les naturalisations par décret, à l’issue d’instructions menées par les plateformes d’accès à la nationalité française et ayant abouti à des propositions préfectorales favorables de naturalisation. Depuis la déconcentration intervenue en 2023, les déclarations de nationalité au titre du mariage avec un conjoint français, à raison de la qualité d’ascendant de Français, ou à raison de la qualité de frère ou sœur de Français sont enregistrées par les plateformes d’accès à la nationalité française. La SDANF assure donc à ce titre le pilotage « métier » des 41 plateformes départementales et interdépartementales d’instruction des demandes d’accès à la nationalité. Cette action s’est traduite en 2024 par l’accès à la nationalité française de 66 745 personnes soit une hausse globale de 8,3 % par rapport à 2023, mais une baisse sur deux ans de 15,2 % (78 711 en 2022).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 Par ailleurs les décisions refusant l’accès à la nationalité française ou la retirant doivent être aussi portées à ce bilan. Ainsi, en matière déclarative, 1 330 décisions de refus d’enregistrement (1 622 en 2023) ont été notifiées. De plus, 63 décrets d’opposition ont été signés, contre 32 en 2023. La sous-direction de l’accès à la nationalité française a également saisi le ministère de la justice de 54 situations de fraude concernant les procédures déclaratives (contre 45 en 2023 soit +20 %). S’agissant des retraits de nationalité française, 118 décrets rapportant (contre 90 en 2023) ont été signés. Par ailleurs, en 2024, 41 décrets de déchéance de la nationalité ont été signés, contre 11 en 2023.
 
@@ -2169,7 +2113,6 @@ Enfin, les crédits du programme 104 participent à la mise en œuvre du plan de
 ##### INDICATEUR 2.1 : Efficacité de la procédure d'instruction d'un dossier de naturalisation
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2217,7 +2160,6 @@ L’indicateur « taux d’atteinte du niveau A1 » rend compte du pourcentage d
 L’indicateur « taux de conformité » peut évoluer en fonction du nombre de prestataires audités.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2250,7 +2192,6 @@ Précisions méthodologiques :
 Cet indicateur mesure l’efficacité de la mesure d’accompagnement vers le service public de l’emploi au travers de la prise en compte de la dimension intégration professionnelle dans le parcours d’intégration républicaine et l’efficacité de l’échange d’informations entre l’OFII et le service public de l’emploi. Il indique la part des signataires du CIR non dispensés, s’étant inscrits dans un service public de l’emploi pendant la même année calendaire que la signature du CIR.
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 Mode de calcul :
 
@@ -2289,7 +2230,6 @@ Périmètre
 France
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul
 
@@ -2339,7 +2279,6 @@ Source des données
 Direction de l’intégration des étrangers et de l’accès à la nationalité, SI AGIR.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 71 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2356,7 +2295,6 @@ Définitions du guide pratique AGIR :
 - Sortie positive en logement : accès à un logement dans le parc social, dans le parc privé y compris par intermédiation locative, dans une résidence sociale, dans un foyer de jeune travailleur et en hébergement chez un tiers (parent ou conjoint avec production d’un certificat d’hébergement et attestation confirmant qu’il s’agit du choix du BPI) - Sortie positive en emploi/formation : entrer dans une formation qualifiante/certifiante ; en emploi durable y compris en alternance (CDI, CCC 6 mois) ; cumul de CDD, contrats saisonniers ou d’intérim de moins de 6 mois sur une durée totale de plus de 6 mois par choix assumé du BPI ; contrat d’insertion CDDI 4 mois ou plus ; création d’entreprise avec ouverture de droits aux allocations chômage ; statut d’auto entrepreneur par choix assumé par le BPI.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Améliorer l'efficacité du traitement des dossiers de naturalisation
 
@@ -2404,7 +2342,6 @@ S’agissant des décisions favorables, le délai moyen d’instruction (339 jou
 Pour les décisions défavorables, le délai moyen d’instruction (170 jours) est supérieur de 30 % à la prévision initiale (130 jours) pour des raisons conjoncturelles liées notamment au déstockage de dossiers anciens par les plateformes d’accès à la nationalité française.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 ## Présentation des crédits
 
@@ -2451,7 +2388,6 @@ Pour les décisions défavorables, le délai moyen d’instruction (170 jours) e
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2023 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2516,7 +2452,6 @@ Pour les décisions défavorables, le délai moyen d’instruction (170 jours) e
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t447 pages=75 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2547,7 +2482,6 @@ Pour les décisions défavorables, le délai moyen d’instruction (170 jours) e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t283 pages=76 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -2586,7 +2520,6 @@ Pour les décisions défavorables, le délai moyen d’instruction (170 jours) e
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t136 pages=77 -->
 - **Titre** : DECRETS DE TRANSFERT
@@ -2616,7 +2549,6 @@ Pour les décisions défavorables, le délai moyen d’instruction (170 jours) e
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -2663,7 +2595,6 @@ A compter du 1er janvier 2024, deux changements sont intervenus entraînant l’
 - le transfert des crédits de réinstallation, relevant auparavant du programme 104 sur le programme 303.
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 En 2024, le programme 104 a bénéficié de rattachements de fonds de concours (crédits européens) pour un montant de 0,3 M€ en AE et en CP correspondant uniquement à des remboursements d’indus, de 0,3 M€ en AE et CP de fonds de concours Volont’R et de reports de fonds de concours de 2023 sur 2024 d’un montant de 12,2 M€ en AE et 12,3 M€ en CP, dont 9,5 M€ en AE et CP ont été annulés.
 
@@ -2681,7 +2612,6 @@ Le programme 104 a exécuté 2,9 M€ en AE et en CP.
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -2717,7 +2647,6 @@ Le programme 104 a exécuté 2,9 M€ en AE et en CP.
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2024 + reports 2023 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 ### Justification par action
 
@@ -2765,7 +2694,6 @@ L’exécution de cette action en 2024 s’élève à 240 350 818 € et se rép
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 La ventilation des crédits par nature de dépense au sein de l’action 11 est établie de la manière suivante :
 
@@ -2805,7 +2733,6 @@ En cours de gestion, les mouvements suivants ont en outre été opérés :
 - deux virements de crédits précédemment imputés sur l’action 14 du programme 104 pour un total de 0,1 M€ en AE et de 0,19 M€ en CP ;
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 - un virement de 0,07 M€ en AE et en CP vers l’action 16 du programme 104 ;
 
@@ -2856,7 +2783,6 @@ Cette moindre consommation a aussi permis de financer les actions complémentair
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -2871,7 +2797,6 @@ Les dépenses d’intervention sur crédits nationaux s’élèvent à 55 M€ e
 Les dépenses inscrites en réalisation pour 0,87 M€ en AE et 0,55 M€ en CP en transferts aux ménages correspondent en grande partie à la subvention annuelle versée à l’AFPA pour le financement du programme « Hébergement orientation et parcours vers l’emploi » (HOPE) en direction des bénéficiaires de la protection internationale. Ce programme a concerné 753 bénéficiaires en 2023. Les dépenses en transferts aux collectivités territoriales inscrites en réalisation pour 11,5 M€ en AE et 11,6 M€ en CP correspondent principalement à une partie des projets « Territoires d’intégration » portés par les collectivités territoriales (métropoles régionales, villes moyennes, départements ou conseils régionaux) via les Contrats Territoriaux d’Accueil et d’Intégration (CTAI), au dispositif Ouvrir l’école aux parents pour la réussite des enfants (OEPRE) mis en œuvre par les établissements publics locaux d’enseignement (EPLE) et à des actions d’intégration menées par des centres communaux d’action sociale. Le développement du partenariat avec les collectivités locales via les CTAI s’est poursuivi en 2024 : 8,6 M€ en AE et 8,5 M€ en CP y ont été consacrés ; une partie des dépenses bénéficie à des associations dans le cadre d’appels à projets lancés conjointement par l’État et les collectivités territoriales.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 <!-- tableau id=p085-t167 pages=85 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 14 – Accès à la nationalité française
@@ -2915,7 +2840,6 @@ La consommation des crédits en deçà du montant prévu en LFI s’explique pri
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p086-t167 pages=86 -->
 - **Titre** : ACTION 16 – Accompagnement des foyers de travailleurs migrants
@@ -2947,7 +2871,6 @@ Les crédits maintenus sur l’action 16 ont permis par le biais d’un appel à
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 87 -->
 
 <!-- tableau id=p087-t157 pages=87 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -2961,7 +2884,6 @@ Les crédits maintenus sur l’action 16 ont permis par le biais d’un appel à
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3005,7 +2927,6 @@ Crédits alloués aux autres opérateurs : Le niveau de financement des opérate
 Plus de la moitié de ces crédits a été alloué à l’AFPA au titre du programme hébergement orientations parcours vers l’emploi des personnes réfugiées (HOPE). Les autres crédits concernent soit des actions de formation, soit des prestations de sensibilisation aux valeurs de la République (EPA du palais de la Porte Dorée - Musée national de l’immigration, CNM).
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -3052,7 +2973,6 @@ La réalisation positive du schéma d’emplois de l’OFII en 2024 (+10 ETP) ti
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3075,7 +2995,6 @@ L’OFII a également en charge la mission de premier accueil des demandeurs d�
 Cette prestation est assurée par des opérateurs titulaires d’un marché forfaitaire et à bons de commande pour les actions d’accompagnement à la sortie de la prise en charge et au profit des bénéficiaires de la protection internationale suivis en structures de premier accueil des demandeurs d’asile (SPADA). L’implantation des plateformes est articulée à la cartographie de la régionalisation de l’admission au séjour des demandeurs d’asile. L’exécution 2024 de la dépense sur ce poste s’établit à 53,28 M€ en CP pour 55,48 M€ inscrits au BR.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 ##### 3 – Aides au retour et à la réinsertion
 
@@ -3119,7 +3038,6 @@ Le financement de l’OFII par l’État se répartit de la manière suivante :
 - 213,88 M€ de subvention pour charge de service public à titre principal (SCSP) pour assurer le fonctionnement courant de l’opérateur, depuis l’action 11 (OFII) du programme 104 ;
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 - 7,41 M€ de subvention afin de financer des formations linguistiques complémentaires permettant d’atteindre les niveaux A2 et B1 du cadre européen de référence pour les langues (CECRL), depuis l’action 12 (accompagnement des étrangers primo-arrivants) du programme 104 ;
 
@@ -3160,7 +3078,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 <!-- tableau id=p093-t141 pages=93 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3213,7 +3130,6 @@ Le niveau de trésorerie brute au 31 décembre 2024 s’établit à 69,53 M€. 
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p094-t130 pages=94 -->
 - **Unité** : (en milliers d'euros)
@@ -3281,7 +3197,6 @@ Le niveau de trésorerie brute au 31 décembre 2024 s’établit à 69,53 M€. 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t224 pages=95 -->
 - **Unité** : (en milliers d'euros)

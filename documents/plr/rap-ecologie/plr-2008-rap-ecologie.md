@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2008
 
@@ -165,7 +164,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Écologie, développement et aménagement durables 9 -->
 
 #### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -245,12 +243,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Écologie, développement et aménagement durables Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Écologie, développement et aménagement durables 11 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -411,10 +407,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie, développement et aménagement durables Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2008 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Écologie, développement et aménagement durables 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -556,14 +550,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2008 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Écologie, développement et aménagement durables 17 -->
 
 <!-- p. 18 -->
 
 # PROGRAMME 203
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2008 Réseau routier national Programme n° 203 19 -->
 
 #### PROGRAMME 203
 
@@ -583,7 +575,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Réseau routier national Programme n° 203 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -596,7 +587,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’année 2008 a été marquée par la mise en œuvre du Grenelle de l’environnement et la concrétisation des orientations arrêtées dans le projet de loi de programmation pour la mise en œuvre du Grenelle1. Dans ce cadre, les études préalables à la mise en place de la tarification de l’usage par les poids lourds du réseau routier national non concédé, instaurée par la loi de finances pour 2009 et rappelée dans l'article 10 de ce projet de loi, se sont poursuivies en 2008. De même, la préparation d’une nouvelle politique d’aménagement du réseau national se concrétise par la préparation des programmes de modernisation des itinéraires routiers (PDMI) qui devraient être finalisés en 2009 par le lancement de l’élaboration du futur schéma national des infrastructures de transport (SNIT) prévu par l'article15 du projet de loi « Grenelle 1 ». Après la réorganisation des services routiers de l’Etat intervenue en 2006 et 2007 afin d'adapter l'organisation de l'Etat au nouveau périmètre du réseau routier national non concédé, qui a réparti clairement les compétences entre les directions interdépartementales des routes (DIR) et les directions régionales de l’équipement (DRE), l’administration centrale a elle-même été réorganisée. Cette nouvelle organisation est fondée sur la volonté de mettre en œuvre une politique des transports multimodale en cohérence avec les orientations du Grenelle de l’environnement en ayant pour objectif le développement des modes alternatifs à la route. Elle se concrétise par la création d’une direction générale des infrastructures, des transports et de la mer (DGITM) ayant compétence sur l’ensemble des modes de transports terrestres et maritimes et notamment d’une direction des infrastructures de transport (DIT). Corrélativement, à partir de 2009, le programme « infrastructures et services de transport » (IST) rassemblera l’ensemble des ressources dédiées à la mise en œuvre de cette politique des transports terrestres et maritimes. L’année 2008 marque également l’achèvement du transfert des routes nationales d’intérêt local. Un linéaire supplémentaire de 521 km environ, notamment à la Réunion, a été transféré aux collectivités territoriales en 2008 s’ajoutant aux 17 290 km environ déjà transférés depuis 2006. Dans le domaine de la sécurité, l’année 2008 a vu la poursuite du programme important de mise aux normes des tunnels routiers de l’Ile-de-France. Celui-ci bénéficiera en 2009 d’une accélération de la mobilisation des financements grâce aux mesures du plan de relance de l’économie française. Par ailleurs, des études préliminaires ont été engagées avec Réseau Ferré de France (RFF) sur la vingtaine de passages à niveau jugés préoccupants sur le réseau routier national afin de définir les travaux de sécurisation à réaliser d’ici 2012 dans le cadre d’un programme d’action pluriannuel. Enfin, la démarche des inspections de sécurité sur l’ensemble du réseau national (ISRI) a été poursuivie en 2008. Le programme de régénération des chaussées, qui constitue une priorité, a été mis en œuvre notamment avec l’engagement de travaux importants sur l’autoroute A25 entre Lille et Dunkerque ainsi que sur des sections d'A31 entre Toul et Thionville et d'A35 entre Colmar et Mulhouse. Les résultats mesurés à travers les indicateurs relatifs à l’état des chaussées et des ouvrages d’art du réseau routier national montrent la nécessité de poursuivre l’effort en matière d’entretien préventif. Dans le cadre de la certification des comptes de l’Etat de l’année 2007, la réserve substantielle relative à la valorisation du patrimoine routier de l’Etat a été levée par la Cour des comptes en 2008 grâce à l’important travail de fiabilisation et d’amélioration de la méthodologie. Ce travail s’est poursuivi par la diffusion, en novembre 2008, d’un guide élaboré conjointement avec la Direction Générale des Finances Publiques relatif aux imputations et au suivi comptables des infrastructures routières.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 203 Réseau routier national 21 -->
 
 S’agissant du développement du réseau, l’avancement des volets routiers des Contrats de Plan Etat-Régions 2000-2006 s’établit fin 2008 à près de 97 % et s’est notamment concrétisé par la mise en service de l’aménagement à 2 fois 2 voies de la RN106 entre Boucoiran et la Calmette au nord de Nîmes, du sixième franchissement de la Seine à Rouen (pont Flaubert), de l’aménagement à 2 fois 2 voies de la RN150 entre Saujon et Saintes ainsi que de la section Cholet-RD33 sur l’itinéraire Cholet-Bressuire dans les Deux-Sèvres, des déviations de Puylaurens (RN126) dans le Tarn, de Lisle et Pezou (RN10) dans le Loir et Cher,... . Le réseau concédé a été complété par la mise en service du contournement Nord d’Angers par l’autoroute A11, de la section de l’autoroute A89 entre Thenon et Terrasson  en Dordogne constituant le dernier maillon manquant de l’itinéraire entre Bordeaux et Clermont-Ferrand, du contournement de La Roche-sur-Yon (A87), de la section de l’autoroute A41 Nord entre Saint-Julien-en-Genevois et Villy-le-Pelloux sur l’itinéraire Annecy-Genève. Les résultats des indicateurs relatifs aux coûts de construction et à l’évolution entre les coûts finaux observés des opérations et les estimations lors de la déclaration d’utilité publique, ramenés dans les mêmes conditions économiques, mettent en évidence une maîtrise d’ensemble des coûts annoncés et une stabilité globale des coûts de construction. Concernant le réseau routier concédé, le contrôle des modalités d’application des hausses de tarifs de péage a été très sensiblement renforcé. Par ailleurs, un comité de suivi des usagers du réseau routier national concédé et non concédé sera créé en 2009. Ce comité qui regroupera aux cotés de l’administration, des représentants des associations d’usagers, des élus et des personnes qualifiées aura pour fonctions de recueillir les attentes des usagers et de formuler des propositions et des pistes d’amélioration. Il contribuera en particulier à la volonté de transparence en matière de tarifs des péages. Enfin, l’année 2008 s’est achevée par la mise en place du plan de relance de l’économie française annoncé le 4 décembre par le Président de la République. Un montant total de 450 M€ en autorisations d’engagement sera consacré à ce titre aux opérations routières tant pour le développement du réseau national que pour son entretien. Les opérations concernées ont été arrêtées lors du comité interministériel d’aménagement et de compétitivité des territoires du 02 février 2009. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -625,7 +615,6 @@ INDICATEUR 3.2 État des ouvrages d’art.
 #### INDICATEUR 3.3 Coût complet de l’entretien du réseau routier
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -670,7 +659,6 @@ INDICATEUR 3.2 État des ouvrages d’art.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 203 Réseau routier national 23 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -707,7 +695,6 @@ INDICATEUR 3.2 État des ouvrages d’art.
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -725,7 +712,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 203 Réseau routier national 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -767,7 +753,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -904,7 +889,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Réseau routier national Programme n° 203 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p028-t590 pages=28 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -915,7 +899,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 203 Réseau routier national 29 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -939,7 +922,6 @@ Action n°02 (35,41%)
 Action n°03 (2,41%)
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Réseau routier national Programme n° 203 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -958,7 +940,6 @@ ACTION n° 02 : Entretien et exploitation
 ACTION n° 03 : Politique technique, action internationale et soutien au programme
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 31 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -999,7 +980,6 @@ Commentaires techniques
 Les résultats sont issus de l’enquête 2008 réalisée par le CREDOC (en juin 2008) dans le cadre de l’enquête plus globale relative aux conditions de vie et aspirations des français. A partir de 2009, dans le cadre du programme Infrastructures et Services de Transport (IST), l’indicateur relatif à la satisfaction des usagers sera limité aux critères de services à l’usager sur le réseau autoroutier concédé et non concédé, les données relatives à la perception de l’état physique par les usagers étant abandonnées, des indicateurs spécifiques techniques d’état du réseau routier national existant par ailleurs. En effet, l’appréciation de l’état physique par les usagers porte sur des critères restrictifs liés à la perception visuelle comportant une part de subjectivité et qui ne sont pas représentatifs au sens strict de l’état physique réel de dégradation des routes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1028,7 +1008,6 @@ Commentaires techniques
 Cet indicateur reflète le coût kilométrique théorique reconstitué d’une route neuve à 2x2 voies de 10 kilomètres de longueur aux caractéristiques normalisées représentatives d’une moyenne nationale en termes d’éléments fonctionnels (échangeurs, rétablissements routiers, …). Les opérations d’investissement sur le réseau non concédé prises en compte sont celles qui sont mises en service sur une période glissante de deux ans entre juillet de l’année n-2 et juin de l’année n d’établissement du rapport annuel de performance (soit de juillet 2006 à juin 2008 au titre du rapport annuel de performance 2008) permettant ainsi de tenir compte du délai d’établissement des bilans financiers des opérations et de disposer d’un nombre plus important d’opérations prises en compte afin de constituer un échantillon statistiquement plus représentatif. Les coûts sont actualisés à l’aide de l’index TP01 (index général des travaux publics) et ramenés à la même base de référence, en valeur janvier 2006, aux fins de comparaison possible des valeurs annuelles successives de l’indicateur. Les coûts internes à l’administration au titre notamment du suivi et de la maîtrise d’œuvre des opérations ne sont pas pris en compte dans le coût réel des opérations.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 33 -->
 
 #### INDICATEUR 2.2 : Maîtrise des coûts de construction des opérations mises en service
 
@@ -1075,7 +1054,6 @@ Commentaires techniques
 Cet indicateur reflète l’intérêt socio-économique des opérations d’investissement mises en service dans l’année 2008. Son calcul fait intervenir le montant de l’investissement et le bénéfice actualisé (tel que défini dans l’instruction n°98-99 du 20 octobre 1998 relative aux méthodes d’évaluation économique des investissements routiers en rase campagne modifiée par l’instruction cadre du 25 mars 2004 relative aux méthodes d’évaluation économique des grands projets d’infrastructures de transport complétée par la lettre circulaire du 27 mai 2005 du ministre de l’équipement modifiant principalement la valeur du taux d’actualisation à appliquer à l’évaluation des investissements publics). Le premier sous-indicateur est le rapport entre la somme des bénéfices actualisés et la somme des coûts d’investissements des opérations mises en service dans l’année 2007. Le second, relatif à la médiane des bénéfices actualisés rapportés aux montants des investissements (médiane des bénéfices sur investissement) a été ajouté afin de mieux prendre en compte les opérations de faible montant peu représentées dans le premier sous-indicateur. Ces opérations d’un coût limité peuvent présenter des bénéfices actualisés faibles en valeur absolue mais une rentabilité socio-économique importante. La valeur cible à l’horizon 2010 correspond à la prévision afférente aux opérations dont la mise en service est prévue à cet horizon, ceci compte tenu du degré de connaissances ou d’anticipation des programmations annuelles, de l’achèvement des contrats de plan Etat-Régions 2000-2006 et de la mise en œuvre des programmes de modernisation des itinéraires routiers (PDMI) qui prennent le relais des contrats Etat-Régions.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1090,7 +1068,6 @@ Les indicateurs de congestion sur le réseau routier national présentent une ba
 L’évolution des résultats entre 2007 et 2008 montre une augmentation de la rentabilité socio-économique liée aux spécificités des opérations mises en service dans l’année 2008. L’analyse des résultats des 23 opérations mises en service en 2008, utilisées pour le calcul de cet indicateur, montre l’influence importante de quelques opérations comme la RN149 – section Cholet-RD33 ou la déviation de Lisle-Pezou sur la RN10 dont la forte rentabilité économique contribue à améliorer sensiblement le résultat d’ensemble.  Ces résultats sont très sensibles aux caractéristiques des opérations mises en service dans l’année, qui ne constituent pas une tendance reproductible sur les années suivantes. La cible à l’horizon 2010 représente une valeur moyenne qui semble pertinente compte tenu des opérations dont la mise en service est envisagée. Dans le cadre des programmes de modernisation des itinéraires routiers (PDMI) post contrat Etat-Régions, la valeur cible correspond aussi à un objectif de rentabilité économique à prendre en compte dans la sélection des investissements à venir, sachant que, dans la perspective du Grenelle de l’environnement, une limitation accrue des crédits dévolus aux infrastructures routières devrait conduire à une sélectivité plus importante des investissements et globalement constitue un facteur favorable à une rentabilité socio-économique plus élevée.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 35 -->
 
 #### OBJECTIF n° 3 : Entretenir et exploiter le réseau routier national au meilleur coût
 
@@ -1127,7 +1104,6 @@ Commentaires techniques
 Cet indicateur caractérise l’état des ouvrages d’art du réseau routier national en prenant en compte à la fois la pérennité de la structure (génie-civil) et celle des équipements de sécurité pour les usagers et les riverains. Les données sont établies à partir des inspections in situ réalisées dans le cadre du système d’Information « Image Qualité des Ouvrages d’Art (IQOA ) » géré par le SETRA et des données des sociétés concessionnaires d’autoroutes pour le réseau concédé. La démarche « IQOA», mise en œuvre depuis 10 ans environ, permet d’évaluer l’état des ouvrages d’art du réseau routier national à partir de catalogues de désordres permettant de les classer suivant leur état et d’identifier ceux susceptibles de poser des problèmes structurels. Ces ouvrages font alors l’objet d’investigations plus fines : inspections détaillées, instrumentation, etc. Un tiers des ouvrages est inspecté chaque année. L’ensemble des données recueillies par lQOA est traduit par un classement de l’état des ouvrages d’art allant de 1 (ouvrages en bon état apparent) à 3 (ouvrages dont la structure est altérée et nécessite des travaux de réparation, sans caractère d’urgence). Un classement en catégorie 3U (ouvrage dont la structure est gravement altérée, et qui nécessite des travaux de réparation urgents liés à l’insuffisance de capacité portante de l’ouvrage) est attribué aux ouvrages dont la structure est gravement altérée et nécessite des travaux de réparation urgents liés à leur insuffisance de capacité portante ou à la rapidité d’évolution des désordres. La démarche IQOA relève aussi les désordres affectant les équipements des ouvrages comme le mauvais état des dispositifs de retenue ou des joints de chaussées, ou les risques de chutes de superstructures (corniches, parement, etc). L'indicateur de l'état des ouvrages d'art du réseau routier national représente la proportion de la surface totale des ouvrages d’art dont la structure peut-être considérée en « bon » état (c’est à dire classé en catégorie 1 et 2) , par opposition aux ouvrages dont la structure est qualifiée d’altérée ou de gravement altérée et qui sont classés en catégories 3 ou 3U. Cet indicateur qui caractérise l’état structurel des ouvrages d’art se limite aujourd’hui aux ponts, son extension aux ouvrages de soutènement étant envisagée pour l’avenir. La valeur 2008 relative au réseau non concédé a été établie sur la base de l’inspection de 2188 ouvrages d’art représentant environ 18,5% du nombre total d’ouvrages (ponts) sur le réseau routier national non concédé. L’objectif du nombre de relevé pour les années à venir est d’atteindre un taux d’inspection d’un tiers par an.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Réseau routier national Programme n° 203 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 3.3 : Coût complet de l’entretien du réseau routier
 
@@ -1158,7 +1134,6 @@ Cet indicateur a été créé au titre du PAP annexé au PLF 2008 afin de rendre
 l’entretien préventif des chaussées et des ouvrages d’art ; la réhabilitation des ouvrages d’art et les grosses réparations de chaussées. Les informations sont extraites de l’infocentre India. La dépréciation annuelle du patrimoine routier est directement issue du calcul annuel de valorisation du patrimoine routier qui met en évidence la dépréciation du patrimoine routier à l’aide des enquêtes annuelles IQRN et IQOA. Ce sous-indicateur mesure l’évolution de la dépréciation pendant l’exercice écoulé et non la valeur absolue de la dépréciation qui est soustraite de la valeur à neuf du réseau routier national. Les données sont produites par le SETRA à partir des inspections réalisées le réseau scientifique et technique du ministère.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 203 Réseau routier national 37 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -1171,7 +1146,6 @@ La valeur constatée de l’indicateur relatif à l’état des ouvrages d’art
 Les dépenses de maintenance sont légèrement plus élevées que prévu. L’écart est d’environ 5% par rapport à la prévision initiale du PAP pour les dépenses hors masse salariale. On ne peut en tirer une analyse en tendance puisque la prévision avait été calculée sur la base de la justification au premier euro et non sur la base de constats des années précédentes. Concernant la masse salariale, les dépenses dont conformes à la prévision. La part des dépenses d’investissement a été plus faible que prévu en raison des besoins sur la maintenance du réseau, d’un contentieux de 15 M€ en Guyane et des annulations de crédits qui portent nécessairement sur des investissements déprogrammés.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1197,7 +1171,6 @@ Les dépenses de maintenance sont légèrement plus élevées que prévu. L’é
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 39 -->
 
 <!-- tableau id=p039-t174 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1224,7 +1197,6 @@ Les dépenses de maintenance sont légèrement plus élevées que prévu. L’é
 Par convention, les montants inscrits sur les AE et CP reportés correspondent aux reports rentrants sur le programme 203. Or, en 2009, l’actuel P.203 est fusionné avec le P.226, le P.173, l’action 4 du P.207 et les crédits relatifs aux lignes d’aménagement du territoire du P.225. S’agissant du P.203, au format 2008, le montant des AE reportées sur 2009, soit 2 101 140 633 comprend 7 204 340 d’AE clôturées par erreur à l’occasion de la bascule.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1270,7 +1242,6 @@ En autorisations d’engagement, la consommation, mesurée par les engagements j
 - Aménagement de la RN141 section La Barre – Les Séguines en Haute-Vienne Enfin, les écarts par catégorie de dépenses s’expliquent par des mouvements de fongibilité détaillés ci-après.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 41 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1306,7 +1277,6 @@ L’écart en crédits de paiement entre la réalisation et la prévision s’ex
 - une baisse de 443 Millions d’euros entre la prévision initiale de fonds de concours et l’exécution.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p042-t150 pages=42 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1351,7 +1321,6 @@ L’écart en crédits de paiement entre la réalisation et la prévision s’ex
 En crédits de paiement, la baisse par rapport à la JPE est de 24 M€ correspondant aux annulations. A ces annulations s’ajoutent l’augmentation des dépenses obligatoires notamment 8 M€ supplémentaires pour les compensations de la décentralisation et 14 M€  de contentieux non prévu en JPE. Ceci a eu pour conséquence la baisse des investissements et le report d’opérations sur l’exercice 2009, notamment pour les chaussées, les ouvrages d’art et l’immobilier.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 43 -->
 
 En autorisations d’engagement, la consommation mesurée par les engagements juridiques, ne peut être comparée à la prévision effectuée lors de la LFI qui est établie sur la base des besoins d’affectation d’AE aux tranches fonctionnelles des opérations d’investissement de l’action 2. En crédits de paiement, l’écart entre la réalisation et la prévision s’explique par :
 
@@ -1382,7 +1351,6 @@ La sur-consommation de crédits de fonctionnement par rapport à la prévision d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Réseau routier national Programme n° 203 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1414,7 +1382,6 @@ Au cours de l’exercice 2008, 15,3 M€ euros ont été mandatés contre 8 M€
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 203 Réseau routier national 45 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1448,7 +1415,6 @@ Au cours de l’exercice 2008, 15,3 M€ euros ont été mandatés contre 8 M€
 Les consommations en AE et en CP sont  supérieures d’environ 24M€ à la prévision. Ceci résulte des dépenses de fonctionnement courant des directions interdépartementales des routes qui sont inscrites en LFI sur les actions 1 et 2 , et portées en exécution sur l’action 3, support du programme.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Réseau routier national Programme n° 203 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1512,7 +1478,6 @@ Politique technique, action internationale et soutien au programme
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 203 Réseau routier national 47 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1545,7 +1510,6 @@ Les dépenses de fonctionnement courant sont ventilées selon une clé de répar
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Réseau routier national Programme n° 203 ANALYSE DES COÛTS PLR 2008 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1579,7 +1543,6 @@ durables (Mission « Écologie, développement et aménagement durables »)
 # PROGRAMME 207
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2008 Programme n° 207 Sécurité routière 51 -->
 
 #### PROGRAMME 207
 
@@ -1599,7 +1562,6 @@ durables (Mission « Écologie, développement et aménagement durables »)
 <!-- /sommaire -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Sécurité routière Programme n° 207 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1632,7 +1594,6 @@ La démarche « Code de la Rue », lancée par le gouvernement en avril 2006 et 
 Un autre temps fort de l’année 2008 a été l’engagement de la concertation visant à réformer le permis de conduire. Au côté de la DSCR, l’ensemble des partenaires concernés par la réforme du permis de conduire a été invité à participer à des groupes de travail au cours du second semestre. Cette concertation a abouti aux annonces du Premier Ministre dans le cadre du CISR du 13 janvier 2009 consacré à la réforme du permis de conduire et dont la mise en œuvre débutera dès 2009.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 207 Sécurité routière 53 -->
 
 Concernant l’exercice budgétaire 2008, on constate une sous-exécution du programme par rapport à la LFI en raison, notamment du coût inférieur aux prévisions du dispositif « Permis à un euro par jour » (7,15 M€ contre 10,05 M€ budgétisés) et d’un niveau de rattachement de fonds de concours en CP nettement inférieur aux attentes (4,12 M€ contre 15,52 M€ attendus).
 
@@ -1656,7 +1617,6 @@ Concernant l’exercice budgétaire 2008, on constate une sous-exécution du pro
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1705,7 +1665,6 @@ Concernant l’exercice budgétaire 2008, on constate une sous-exécution du pro
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 55 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1746,7 +1705,6 @@ Concernant l’exercice budgétaire 2008, on constate une sous-exécution du pro
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1765,7 +1723,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 57 -->
 
 <!-- tableau id=p057-t236 pages=57 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1801,7 +1758,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Sécurité routière Programme n° 207 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1852,7 +1808,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 207 Sécurité routière 59 -->
 
 <!-- tableau id=p059-t162 pages=59 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1863,7 +1818,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Sécurité routière Programme n° 207 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1890,7 +1844,6 @@ Action n°03 (22,33%)
 Action n°04 (44,32%)
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 207 Sécurité routière 61 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -1925,7 +1878,6 @@ ACTION n° 03 : Éducation routière
 ACTION n° 04 : Gestion du trafic et information des usagers
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1970,7 +1922,6 @@ Les progrès de l’année 2008 sont principalement dus au ralentissement du tra
 A partir de données partielles, il est possible de donner une première analyse qui devra être confirmée en mai 2009. Par rapport à 2007, le bilan est plus favorable pour les piétons (- 13,6%), les usagers de véhicules de tourisme (-4,9%)
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 63 -->
 
 et de motocyclettes (- 2,2%). Il est stable pour les usagers de cyclomoteurs (- 1%) et augmente pour les usagers de bicyclettes (+3,8 %) et de poids lourd (+9,9%).
 
@@ -2011,7 +1962,6 @@ Même si l’objectif n’a pas été atteint, il s'agit d'un bon résultat dans
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -2054,7 +2004,6 @@ Le pourcentage des auto-écoles ayant un taux de réussite en première présent
 -la généralisation de la NMA (Nouvelle Méthode d’Attribution des places d’examen) privilégiant la qualité de la formation dispensée par les établissements de la conduite, et qui conduit à présenter des candidats formés.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 207 Sécurité routière 65 -->
 
 -la charte de qualité relative à l’enseignement dispensé par les auto-écoles signataires de la convention imposée dans le cadre du dispositif du « Permis à un euro par jour » a entraîné un effort réel dans la qualité de la formation dispensée, qui a bénéficié à tous les candidats.
 
@@ -2090,7 +2039,6 @@ Ces résultats confirment, s’il en était besoin, que les jeunes restent la po
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Sécurité routière Programme n° 207 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 4.2 : Rapport des taux de satisfaction comparés des usagers sur les actions de gestion de trafic et d’information routière sur les autoroutes gratuites et à péage
 
@@ -2127,7 +2075,6 @@ Le résultat de l’année 2008 se caractérise par une stabilisation par rappor
 Ce résultat est conforme aux prévisions du PAP 2008 et révèle que l’écart de satisfaction entre le réseau non concédé et les autoroutes concédées ne se réduit pas.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2174,7 +2121,6 @@ Ce résultat est conforme aux prévisions du PAP 2008 et révèle que l’écart
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p068-t174 pages=68 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2201,7 +2147,6 @@ Ce résultat est conforme aux prévisions du PAP 2008 et révèle que l’écart
 Dans le cadre de la réorganisation de l’administration centrale du Ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (MEEDDAT), les missions relatives à la gestion du trafic et à l’information des usagers sont dorénavant de la compétence de la nouvelle Direction générale des infrastructures, des transports et de la mer (DGITM) et les crédits relatifs à ces missions sont inscrits au programme 203 « Infrastructures et services de transports » à partir du PLF 2009. Les crédits reportés sur 2009, tant en AE qu’en CP, seront rouverts sur le programme 207 mais également sur le programme 203. Ainsi, 8.362.093 € en AE et 1.100.000 € en CP sont reportés sur le programme 207 et 31.868.836 € en AE et 1.966.207 € en CP sont reportés sur le programme 203. Le solde des engagements non couverts par des paiements au 31/12/2008 indiqué en case 7 du tableau comprend également le solde des engagements de l’ancienne action 4. Le montant de 64,61 M€ concerne pour 7 M€ environ le programme 207 dans son format 2009. Le solde, soit 57,61 M€, concerne le programme 203.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 69 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2242,7 +2187,6 @@ Des délégations de crédits sont faites aux DDE et DRE pour la prise en charge
 Les dépenses liées à la conduite des études se sont élevées à 2 221 626 € en AE et 2 183 736 € en CP, soit un niveau de consommation inférieur de près de 1 M€ par rapport à la LFI. Cette sous-exécution s’explique en partie par le départ, en cours d’exercice, de la sous-direction en charge de l’action 4 « Gestion du trafic et information des usagers » vers une nouvelle direction (DGITM). Ce départ a réduit sensiblement l’engagement de nouvelles études en cours d’exercice, avec des incidences sur le paiement de ces dernières, notamment le versement des avances forfaitaires dues à notification des contrats d’études.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p070-t150 pages=70 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2289,7 +2233,6 @@ Les crédits d’intervention utilisés pour les études se sont élevés à 421
 L’écart entre la LFI et le niveau de consommation s’explique par le retard pris dans la passation d’une nouvelle convention avec l’UTAC et par le ralentissement de l’engagement d’études en 2008 lié notamment au départ de la sous-direction en charge de l’action 4 « Gestion du trafic et information des usagers » vers une nouvelle direction (DGITM).
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 71 -->
 
 <!-- tableau id=p071-t147 pages=71 -->
 - **Titre** : ACTION n° 02 : Démarches interministérielles et communication
@@ -2329,7 +2272,6 @@ Les thèmes de campagne ont été les suivants (montant en AE) :
 Ces campagnes ont été accompagnées par des actions hors média à hauteur de 1,65 M€ (relation presse/relations publiques, conseil stratégique et évaluation, organisation de manifestations, participation à des évènements nationaux de manière à promouvoir les campagnes).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### Actions locales et partenariats :
 
@@ -2365,7 +2307,6 @@ A titre d'exemple d'investissement réalisé au niveau départemental :
 -les départements du Cantal et de la Loire ont pu faire l'acquisition de véhicule banalisé pour le contrôle routier pour un montant total de 11 575 € (AE=CP) ; - le département des Alpes Maritime a acquis pour 14 679 € en CP, l’engagement ayant été effectué en titre 3, un simulateur deux roues destiné au public « jeunes » et un simulateur véhicule léger destiné au public « séniors».
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 73 -->
 
 <!-- tableau id=p073-t150 pages=73 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2418,7 +2359,6 @@ Au titre de l’exercice 2008, l’ensemble des dépenses de l’action 2 s’es
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### Organisation des examens :
 
@@ -2453,7 +2393,6 @@ Les dépenses liées à l’organisation des formations et à l’animation des 
 Malgré le rattachement des frais liés au BEPECASER à l’organisation des examens, on constate une exécution supérieure à la LFI en raison, principalement, de l’augmentation des frais de formation initiale et continue. Cela s’explique, notamment, par un nombre de personnel à former supérieur aux prévisions et par ailleurs, à une augmentation du coût de la formation initiale. Ainsi, entre 2007 et 2008, le coût moyen de la formation initiale des inspecteurs du permis de conduire et de la sécurité routière et des délégués du permis de conduire et de la sécurité routière a augmenté de 20%.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 75 -->
 
 Les dépenses liées à la formation se décomposent ainsi : 1- Formations initiales et continues des personnels des services déconcentrés  (1 611 218 € en AE et 1 390 936 € en CP)
 
@@ -2497,7 +2436,6 @@ Les dépenses liées à la construction et à la rénovation de centres d’exam
 Dans le cadre de l’organisation des formations, les services doivent faire l’acquisition de matériel informatique notamment des logiciels faisant l’objet d’une immobilisation. En 2008, le montant de ces acquisitions s’est élevé à 55 533 € en AE et 82 936 € en CP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2529,7 +2467,6 @@ Le montant des dépenses destinées à la rénovation et à la construction des 
 Concernant les CP, on constate une sous-exécution par rapport à la LFI de 0,9 M€ qui s’explique, principalement, par le retard pris sur certaines opérations importantes (ex : Gennevilliers).
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 77 -->
 
 Lors de l’élaboration du PLF, l’ensemble des crédits destinés à ces opérations n’avait été budgétisé qu’en titre 5. L’analyse de la gestion révèle que des services déconcentrés ont engagé et/ou payés des dépenses liées à la rénovation et à la construction de centres d’examen en titre 3.
 
@@ -2649,7 +2586,6 @@ N° DEP Localisation Autorisations d’engagement
 [^4]: 4 616 084 €
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p078-t147 pages=78 -->
 - **Titre** : ACTION n° 04 : Gestion du trafic et information des usagers
@@ -2705,7 +2641,6 @@ Un désengagement d’AE d’années antérieures à 2008 a été opéré pour 9
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 207 Sécurité routière 79 -->
 
 #### Opérations d’investissement dans le cadre des CPER et hors CPER :
 
@@ -2728,7 +2663,6 @@ On constate une consommation de CP inférieure aux prévisions en raison, d’un
 #### Fonds de concours perçus en 2008 :
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Sécurité routière Programme n° 207 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p080-t150 pages=80 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2742,7 +2676,6 @@ On constate une consommation de CP inférieure aux prévisions en raison, d’un
 Les compensations financières liées à la décentralisation ont été versées aux collectivités locales pour un montant de 393 548 € en AE et CP.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 81 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2811,7 +2744,6 @@ Gestion du trafic et information des usagers
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLR 2008 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2848,7 +2780,6 @@ L’écart entre prévision et exécution s’élève à 18,74 M€ et s’expli
 Concernant le montant du déversement interne de l’action 1 (action support du programme) vers les autres actions, il était estimé à 3,22 M€ et couvrait les frais courants du programme et les études. En raison d’une sous-exécution des dépenses liées aux études, le montant de ces déversements s’est élevé à 1,73 M€ dont 0,77 M€ vers l’action 4 contre 2,18 M€ initialement prévus.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 83 -->
 
 <!-- tableau id=p083-t143 pages=83 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -2888,7 +2819,6 @@ Le montant du déversement externe issu du programme support du ministère, esti
 Cependant, les clés de ventilation entre action n’ont pas changé et révèlent une répartition non homogène des effectifs des services déconcentrés entre les différentes actions du programme avec, notamment, une part important dédiée à l’éducation routière (43%).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Sécurité routière Programme n° 207 ANALYSE DES COÛTS PLR 2008 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2931,7 +2861,6 @@ Afin de travailler sur des bases fiables, les retraitements suivants ont été r
 - les charges à payer de l’exercice 2007 non ventilées par programme / action ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identiques au bilan de clôture. Ces charges viennent en déduction des charges à payer 2008 (charges à payer 2008 directement fléchées sur la destination et auxquelles s’ajoutent les charges à payer de personnel ventilées statistiquement).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 207 Sécurité routière 85 -->
 
 Pour faciliter l’exercice d’identification des coûts complets, les clés de déversement, tant en ce qui concerne les déversements internes que les déversements externes, sont identiques à celles retenues pour la partie dépenses complètes de l’analyse des coûts.
 
@@ -2942,7 +2871,6 @@ Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être,
 # PROGRAMME 226
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2008 Transports terrestres et maritimes Programme n° 226 87 -->
 
 #### PROGRAMME 226
 
@@ -2963,7 +2891,6 @@ Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être,
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Transports terrestres et maritimes Programme n° 226 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2976,7 +2903,6 @@ Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être,
 * Le décret n° 2008-680 du 9 juillet 2008 portant organisation de l’administration centrale du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire a supprimé la direction générale des transports et de la mer et a créé une direction générale des infrastructures, des transports et de la mer (DGITM). Monsieur Daniel BURSAUX, nommé directeur général des infrastructures, des transports et de la mer par décret du 11 juillet 2008, est responsable du programme  226 « transports terrestres et maritimes ». L’année 2008 a constitué une période de transition stratégique pour le programme « transports terrestres et maritimes » et son ancrage dans les priorités du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (MEEDDAT). 2008 constitue véritablement l’an 1 de la mise en œuvre du Grenelle de l’Environnement dont les conclusions en matière de transport orientent durablement la politique mise en œuvre : renforcement de l’approche intermodale des transports et développement massif des projets favorisant les modes  les plus respectueux de l’environnement. Plusieurs articles majeurs du projet de loi de programme relatif à la mise en œuvre du Grenelle de l'environnement traitent ainsi directement des nouvelles orientations de la politique des transports. Le Ministère s’est d’abord mis en ordre de marche pour cette mise en œuvre, avec la constitution en cours d’année de la nouvelle « direction générale des infrastructures, des transports et de la mer » (DGITM) regroupant l’ensemble des modes de transport terrestres et maritimes, véritable levier d’une politique intermodale ambitieuse. Cette réforme organisationnelle s’est accompagnée de la refonte des programmes de la mission : 2008 constitue donc la dernière année d’exécution du programme « transports terrestres et maritimes » puisqu’à partir de 2009, il s’intègre dans un programme nouveau au périmètre élargi : « Infrastructures et services de transports », comprenant également les infrastructures routières, la gestion des trafics et les infrastructures aéroportuaires. La nouvelle DGITM est ainsi désormais l’interlocuteur unique, pour le ministère, de l’Agence des infrastructures de transport de France (AFITF), outil de financement de l’ensemble des infrastructures de transport terrestres, fluviales ou maritimes, et vecteur de report modal du fait même de son mécanisme de redistribution de ressources d’origine routière vers des projets en majorité non routiers. L’AFITF a joué pleinement son rôle en 2008, comme opérateur principal du programme, en apportant 2,112 milliards d’euros aux projets en cours, dont 61 % en faveur des modes non routiers. Ainsi, a pu s’achever la liaison à grande vitesse (LGV) Perpignan-Figueras, se sont poursuivis activement la construction de la LGV Rhin-Rhône (branche est), les autres aménagements ferroviaires lancés lors du CIADT de 2003, les études préalables au Canal Seine-nord, déclaré d’utilité publique le 11 septembre 2008, la préparation des concessions et partenariats des nouvelles infrastructures (Sud-Europe-Atlantique, Bretagne-Pays-de-Loire, CDG-Express…) et globalement la réalisation des opérations inscrites dans les contrats de projet signés en 2007 avec les régions. En matière ferroviaire, les moyens mis en place par le programme « transports terrestres et maritimes » ont permis la poursuite et l’accélération du plan de remise à niveau du réseau. Au-delà de ces réalisations, l’année 2008 a été mise à profit pour refonder le financement du système ferroviaire. Cette refonte se décline en plusieurs aspects assurant sa cohérence globale : une réforme de la tarification de l’infrastructure, la définition d’objectifs commerciaux, physiques sur l’infrastructure et financiers pour RFF, traduits dans un contrat de performance pluriannuel signé cette année, enfin la redéfinition des concours financiers de l’Etat en cohérence avec la tarification, substituant à compter de 2009 des subventions d’exploitation par type de service aux concours actuels (contribution aux charges d’infrastructure, subvention de régénération et subvention de désendettement). En matière portuaire, l’année 2008 a été celle de la réforme des ports dont l’Etat avait conservé la responsabilité : les ports autonomes métropolitains ont été érigés en « grands ports maritimes », aux priorités recentrées sur l’organisation et le développement de la place portuaire et non plus sur l’exploitation directe d’outillages pouvant relever du secteur privé. Cette réforme a posé les bases d’un renouveau portuaire, dont la traduction budgétaire est à suivre au-delà de 2008, qu’il s’agisse de l’entretien ou de l’investissement. En matière fluviale, 2008 était la dernière année d’exécution du « contrat d’objectifs et de moyens » passé avec Voies Navigables de France. L’effort qu’a représenté ce contrat en terme d’investissement en faveur de la voie d’eau, d’animation de la profession et de rationalisation de l’organisation a d’ores et déjà porté ses fruits, puisque le trafic fluvial s’est nettement redressé ces dernières années. Un nouveau contrat, prenant le relais de celui-ci et en renouvelant les objectifs, est en cours de négociation pour une application à partir de 2010. Pour favoriser le report modal en matière de services de transport, le programme met également en œuvre des aides au transport combiné. L’année 2008 a été l’occasion, à la faveur de l’extinction du régime antérieur, de redéfinir un nouveau dispositif d’aide qui a reçu l’accord de la Commission européenne et qui a été mis en œuvre dès cet été : il s’agit de la principale action du programme résolument incitative et favorisant le report modal de transport de marchandises. Dans le cadre du Grenelle de l’Environnement, les moyens consacrés à cette action sont d’ailleurs en progression dès 2009. S’agissant des transports de voyageurs, l’administration s’est efforcée de préparer l’avenir, notamment en lançant l’appel à projet pour une nouvelle génération de transports collectifs, qui débouchera sur une programmation en 2009. Enfin, l’exécution du programme en 2008 a permis à l’Etat d’assumer ses responsabilités en matière de régulation des activités, pour favoriser une concurrence loyale entre les acteurs économiques et le respect des règles sociales, ainsi qu’en matière de sécurité et de sûreté, visant à réduire les atteintes non seulement aux personnes (salariés, usagers ou tiers), mais aussi au milieu environnemental (prévention des pollutions, contrôle des marchandises dangereuses, préservation des espèces végétales et animales). L’attention portée à la qualité de service et à l’égal accès à ceux-ci s’est notamment traduite cette année par la mise en place de la loi sur la continuité du service public des transports et par l’engagement des réflexions conduisant à la mise en place en 2009 d’une autorité régulatrice en matière ferroviaire. La fin de l'année a été l'occasion d'une mobilisation nouvelle pour traduire, dès l'ouverture de 2009, le plan de relance de l'économie du Gouvernement, s'appuyant prioritairement sur une relance par l'investissement : le volet transport a trouvé sa place naturelle dans cette démarche, y contribuant au travers de projets concernant les différents modes : accélération des contrats de projet ferroviaires, régénération et accessibilité; entretien portuaire et opérations fluviales d'aménagement et d'entretien. Si l’année 2008 est le dernier exercice pour le programme « transports terrestres et maritimes », il ne s’agit en aucun cas de la fin d’un cycle, mais au contraire d’une nouvelle prise d’élan, prenant appui sur le Grenelle de l’Environnement, pour développer une politique multimodale encore plus efficace, dans un ensemble nouveau regroupant tous les leviers permettant sa mise en œuvre, afin que la politique des transports contribue, à hauteur de ce qui est attendu par nos concitoyens, à un développement véritablement durable.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Transports terrestres et maritimes Programme n° 226 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p090-t189 pages=90 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3003,7 +2929,6 @@ Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être,
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 91 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3054,7 +2979,6 @@ Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être,
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3099,7 +3023,6 @@ Les coûts qui n’ont pas pour origine une opération budgétaire ont pu être,
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 93 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3119,7 +3042,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p094-t236 pages=94 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3159,7 +3081,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 95 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3202,7 +3123,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p096-t137 pages=96-97 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -3295,7 +3215,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 97 -->
 
 <!-- tableau id=p097-t578 pages=97 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -3314,7 +3233,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Transports terrestres et maritimes Programme n° 226 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -3352,7 +3270,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 99 -->
 
 <!-- tableau id=p099-t137 pages=99 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -3383,7 +3300,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Transports terrestres et maritimes Programme n° 226 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3413,7 +3329,6 @@ Action n°04 (0,39%)
 Action n°06 (0,47%)
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 226 Transports terrestres et maritimes 101 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3430,7 +3345,6 @@ ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluvia
 ACTION n° 06 : Soutien au programme
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3479,7 +3393,6 @@ Commentaires techniques
 Cet indicateur concerne les opérations devant faire l'objet d'une évaluation en application de l'article 14 de la loi n° 82-1153 du 30 décembre 1982 d'orientation des transports intérieurs (opérations d'un montant supérieur à 83,1 M€). Les opérations prises en compte au titre de l'année n sont celles qui ont donné lieu à la signature d'une convention de réalisation cette même année. Ces opérations font également l'objet d'une évaluation socio-économique complète après leur mise en service. La méthode d'évaluation des grands projets d'infrastructures a été modifiée par l'instruction cadre ministérielle du 25 mars 2004 et sa mise à jour du 27 mai 2005 qui prend en compte les conclusions du rapport du commissariat au plan du 21 janvier 2005. L'une des principales modifications apportées a été de substituer au taux d'actualisation de 8 % un taux d'actualisation de 4 %, de procéder désormais à une analyse détaillée des risques qui pèsent sur les projets, et de prendre en compte la contrainte de financement public (prise en compte du coût d'opportunité des fonds publics). L'indicateur agrégé intègre donc des chiffres issus des deux méthodes, car l'application rigoureuse de ces dernières devrait aboutir à des chiffres sensiblement identiques (l'analyse et la valorisation détaillées des risques pris en compte dans la nouvelle méthode venant se substituer à la prime de risque forfaitaire qui ressortait, implicitement, de l'application d'un taux de 8 %). L'indicateur a été calculé séparément par le passé pour les projets ayant fait l'objet  respectivement d'une évaluation avec un taux de 8 % et de 4 %. Les données détaillées ayant servi au calcul de l'indicateur pour 2008 sont données à titre d'information dans le tableau ci-dessous :
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 103 -->
 
 <!-- tableau id=p103-t198 pages=103 -->
 | Intitulé du projet ou programme Opérations prises en compte au titre de l’année 2008 | Montant (en M€) (1) | Taux d'actualisation | Conditions économiques | Valeur actualisée nette par euro public investi (2) |
@@ -3497,7 +3410,6 @@ L’évolution en 2008 de cet indicateur par rapport aux prévisions initiales r
 Cet indicateur concerne les opérations devant faire l'objet d'une évaluation en application de l'article 14 de la loi n° 82-1153 du 30 décembre 1982 d'orientation des transports intérieurs (opérations d'un montant supérieur à 83,1 M€). La finalisation des études pour deux opérations a permis le calcul de l’indicateur pour 2008. La cible définie pour ce type d’opération n’est pas atteinte en raison de la présence dans les opérations listées de la réouverture de la ligne Nantes-Chateaubriand, à la rentabilité socio-économique limitée, mais qui répond par ailleurs à des préoccupations d’aménagement du territoire (inscription au contrat de projet signé avec la Région et perspectives de desserte collective du futur aéroport)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 2 : Améliorer l’entretien et la qualité des infrastructures de transports ferroviaires, fluviales, portuaires et maritimes
 
@@ -3541,7 +3453,6 @@ La SNCF assure, en tant que gestionnaire d’infrastructures délégué, la miss
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 105 -->
 
 Commentaires techniques
 
@@ -3578,7 +3489,6 @@ Le chiffre correspondant à la réalisation 2008 est encore provisoire, le GIE D
 Globalement, le niveau atteint en 2007 en € courant n’a pu être maintenu comme espéré. L’augmentation s’explique principalement  par l’évolution rapide des indices Travaux publics constatée en 2008. Des évolutions sensibles de prix de fournitures ont tiré vers le haut le coût kilométrique moyen des opérations de renouvellement en 2008 (hausse de 20 % environ par rapport à 2007 du prix du ballast rendu sur place, augmentation des prix des rails,…). Mais la politique poursuivie par RFF en vue de la réalisation des travaux sous fermeture à la circulation, en liaison avec la SNCF, gestionnaire d'infrastructure délégué, et en accord avec les Régions, autorités organisatrices des services TER, a été une source de gains significatifs sur le coût de ces travaux, en particulier sur les lignes régionales où le niveau de trafic modéré rend plus facile ce mode d'organisation des chantiers (voies dites de catégorie UIC 7 à 9, selon la nomenclature de l’Union internationale des Chemins de fer). Cette organisation plus performante a permis de contenir l'évolution moyenne du coût kilométrique moyen de renouvellement de voies. Les 564 km de voies renouvelées en 2008 ont concerné :
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 - 446 km de voies de catégories UIC 1 à 6 (les voies les plus circulées) ;
 
@@ -3593,7 +3503,6 @@ En 2008, le taux de disponibilité du réseau fluvial est de 92%. Il convient de
 Les résultats provisoires confirment l’augmentation qui avait été intégrée dans les dernières prévisions. Le coût du dragage dépend de plusieurs facteurs, en particulier du volume dragué et du prix unitaire du combustible. En 2008, le prix du carburant est estimé en moyenne à 539,19 €/m3 ; avec un coût du carburant à 500 €/m3, le coût unitaire aurait été de 1,14 €/m3. Outre le coût du carburant (pour mémoire, en 2007, le prix de référence du carburant était de 414, 63€/m3), la hausse du coût du dragage est liée aux mouvements sociaux consécutifs à la mise en œuvre de la réforme portuaire, avec l’immobilisation d’une drague dans un port.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 107 -->
 
 #### OBJECTIF n° 3 : Assurer la sécurité et la sûreté des personnes et des biens dans les transports terrestres et fluviaux
 
@@ -3643,7 +3552,6 @@ Commentaires techniques
 Sources des données : Directions régionales de l’équipement (données issues des procès-verbaux des contrôleurs des transports terrestres, de la gendarmerie, de la police nationale, des inspecteurs et contrôleurs du travail des transports).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Transports terrestres et maritimes Programme n° 226 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -3669,7 +3577,6 @@ Commentaires techniques
 Le dispositif d’aide au transport combiné ferroviaire et au transport combiné fluvial a été reconduites à partir de 2008, avec des adaptations, conformément à l’accord donné par la Commission européenne le 17 juin 2008.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 226 Transports terrestres et maritimes 109 -->
 
 #### INDICATEUR 5.2 : Part de marché des ports autonomes métropolitains français sur leurs façades respectives
 
@@ -3697,7 +3604,6 @@ Le dispositif antérieur d’aide étant arrivé à expiration, un nouveau dispo
 En ce qui concerne l’indicateur  « part des grands ports maritimes métropolitains français dans le trafic des principaux ports d’Europe occidentale », les pourcentages de parts de marché des ports autonomes métropolitains sont inférieurs par rapport aux prévisions. Ces écarts négatifs enregistrés par rapport aux prévisions portent sur les trafics de conteneurs. Ils s’expliquent essentiellement en raison de mouvements sociaux dans les ports entre avril et août 2008, à la suite de l’annonce de la réforme portuaire. En outre, le ralentissement de l’activité économique s’est traduit par une baisse des trafics de marchandises conteneurisées très marquée en décembre 2008 pour les deux plus grands ports français (Marseille et Le Havre). Les trafics totaux sont toutefois  très proches des prévisions du PAP.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3734,7 +3640,6 @@ L’année 2008 constitue la deuxième année d’exécution des contrats de pro
 - l’AFITF étant un opérateur principal de ce programme, une présentation détaillée de son financement figure dans le volet « opérateurs » en fin du projet annuel de performance. La programmation 2008 a donc été fonction des ressources financières que l’AFITF a pu mobiliser à cet effet : compte tenu de l’incertitude de certaines recettes, le budget de l’Agence a d’abord identifié une tranche ferme de crédits, plus une tranche conditionnelle, qui a pu être partiellement mise en œuvre au cours de l’exercice. Au total, les moyens mis en place se sont élevés à 365.2 M€ d’AE nouvelles et 327,3 M€ de CP, une partie de ces derniers couvrant des engagements des anciens contrats de plan État-Région 2000-2006. A ces montants s’ajoutent les opérations fluviales sur le réseau à grand gabarit financées par Voies navigables de France, mobilisant à cet effet une partie de la subvention pour charges de service public que lui verse par ailleurs le programme « Transports terrestres et maritimes ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p112-t174 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3761,7 +3666,6 @@ L’année 2008 constitue la deuxième année d’exécution des contrats de pro
 L’échéancier présenté ci-dessus contient l’ensemble des engagements et paiements effectués sur les crédits ouverts à la fois sur le budget général par les lois de finances et par voie de fonds de concours. Le solde des engagements non couverts par des paiements au 31 décembre 2008 a donc vocation à être pris en charge en tout ou partie par rattachement de fonds de concours sur les prochaines années. Ce sera plus particulièrement le cas pour les actions « Infrastructures de transports collectifs et ferroviaires » et « Infrastructures fluviales et portuaires et aménagement du littoral », qui bénéficient du financement notamment de l’Agence de financement des infrastructures de transport. Par convention, les montants inscrits sur les AE et les CP reportés correspondent aux reports entrants. Or, en 2009, le programme 226 est fusionné au sein du programme 203 « infrastructures et services de transports ». S’agissant du programme 226, au format 2008, le montant des crédits reportés est de 101.064.922 € en AE et de 122.518.982 € en CP.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 113 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3811,14 +3715,12 @@ Seules quelques infrastructures de transport collectifs sont exceptionnellement 
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les crédits consacrés à l’investissement ferroviaire et collectif proviennent aujourd’hui quasi intégralement de l’Agence de financement des infrastructures de transport de France (AFITF). Il est rappelé que les financements dédiés aux grands projets (LGV notamment) sont versées directement au maître d’ouvrage par l’AFITF ; en revanche, les crédits faisant l’objet d’une programmation plus détaillée, notamment au niveau régional, tels que les contrats de projet, sont rattachés au budget de l'État par voie de fonds de concours. Par ailleurs, en matière d’infrastructures ferroviaires ou de transport collectifs, la maîtrise d’ouvrage des projets est portée par les établissements publics créés à cet effet ou par les collectivités territoriales ou leurs groupements (autorités organisatrices), ce qui explique que la quasi-totalité de cette action s’exécute sous forme de crédits d’intervention relevant du titre 6. C'est ainsi que l’enveloppe 2008 destinée aux contrats de projet (et aux contrats de plan État-Région) reçue de l’AFITF s’est élevée :
 
 - pour les projets ferroviaires à 205,7 M€ en AE et 143,9 M€ en CP - pour les projets d’aménagement de transport combiné à 13,4 M€ en AE et 9.7 M€ en CP - pour le volet « transports collectifs » en Ile-de-France à 94,5 M€ en AE et 72.7 M€ en CP - pour le volet « transports collectifs » de province à 17 M€ en AE et 7,8 M€ en CP De même ont été rattachés et mis en place des crédits relatifs à la protection contre le bruit ferroviaire (3.5 M€ en AE et 1 M€ en CP). Enfin, toujours en provenance de l’AFITF, les crédits de paiement pour les opérations de rénovation des gares (6 M€) et pour les opérations passées de transports collectifs urbains en site propre de province (45 M€) ont été mis en place au niveau régional, afin de satisfaire les besoins de versement des collectivités. Il est rappelé que le programme d’aménagement des gares concerné était prévu par la loi sur la solidarité et le renouveau urbain (SRU) et s’est étalé sur cinq ans jusqu’en 2007 ; il ne mobilise donc plus à partir de 2008 que des CP. Cette action 01 est enfin le support des crédits concourant à l’équilibre du système ferroviaire. A cet égard, l’exercice 2008 est particulier puisqu’il constitue le dernier exercice mettant en œuvre un financement réparti entre une contribution pour charges d’infrastructures (CCI), une subvention de renouvellement et de remise aux normes (dite de « régénération ») du réseau et une subvention concourant au désendettement de RFF (sur le programme 173 : « passifs financiers ferroviaires »). A partir de 2009, comme cela a été expliqué dans le projet annuel de performance du programme 203 nouveau « infrastructures et services de transport », le financement du système ferroviaire est complètement revu, en s’appuyant sur une réforme des ressources de péage, la mobilisation du foncier et la nécessaire maîtrise des coûts de maintenance. Les concours budgétaires sont revus en cohérence afin de structurer les ressources de RFF par type de service ferroviaire : ils sont attachés à l'utilisation du réseau par les différents types de services pour lesquels les redevances ne couvrent pas les coûts d'infrastructure. Ces principes ont été repris dans le cadre du contrat de performance 2008-2012 signé avec RFF. L’exécution 2008 a été affectée par cette réforme en fin d’exercice, ce qui explique en partie l’écart observable par rapport aux prévisions de la loi de finances initiale. Tout d’abord, les deux sous-actions ont fait l’objet d’une mise en réserve initiale, qui n’a fait l’objet d’aucune décision de levée cette année. Simplement, le responsable de programme, usant de la faculté qu’il avait de répartir cette mise en réserve en faisant jouer la fongibilité entre les crédits, a atténué de près de 30 M€ la réserve portant sur la subvention de régénération, compte tenu de la priorité donnée à la réalisation du plan de rénovation du réseau ferré national, et a reporté ce montant de réserve sur la contribution aux charges d’infrastructures. Cette contribution aux charges d’infrastructures, après cet exercice de mise en réserve initiale, s’est donc élevée à 658 M€ qui ont été intégralement exécutés, en AE=CP. La subvention de renouvellement et de remise aux normes du réseau, ayant fait l’objet d’une mise en réserve initiale atténuée, a vu sa dotation disponible fixée à 1 030 M€. En outre, cette subvention faisait depuis l’origine l’objet d’un décalage entre les engagements, qui portaient sur trois trimestres de l’année plus le premier trimestre de l’année suivante, et les paiements, qui se faisaient sur l’exercice, par versements réguliers. Le changement de régime en 2009 (les futures subventions d’exploitation à RFF seront versées en AE=CP) a amené à limiter l’engagement en 2008 au montant des CP, soit 805 M€ ; les 225 M€ d’AE restants ont été en conséquence annulés en loi de finances rectificative pour 2008.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 115 -->
 
 Ce maintien d’un effort soutenu en faveur du réseau ferroviaire a permis, avec la mobilisation des autres ressources de RFF, de poursuivre comme prévu l’exécution du plan de rénovation du réseau ferré national engagé en 2006 : le volume annuel de renouvellement de voie est ainsi passé de l’équivalent de 422 km en 2005 à 645 km en 2008. ACTION n° 02 : Régulation, contrôle, sécurité et sûreté des services de transports terrestres
 
@@ -3855,7 +3757,6 @@ La régulation des transports terrestres (transports ferroviaires, routiers, col
 Outre des crédits de fonctionnement, le contrôle des transports terrestres mobilise également des crédits d’investissement pour l’équipement des équipes de contrôleurs (véhicules aménagés, informatique et communication) et les aménagements des zones de contrôle (aménagement d’aires, matériels de détection à distance…) 3,33 M€ d’AE et 2,43 M€ en CP ont été consacrés à ce poste en 2008, ce qui constitue l’essentiel des crédits d’investissement de l’action, mise en œuvre au niveau déconcentré (BOP régionaux). Cette année, les priorités ont porté sur - la poursuite de l’effort d’équipement (notamment informatique) lié à la généralisation en Europe du chronotachygraphe électronique  ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - la poursuite du déploiement d’équipements permettant d’assurer l’efficacité et la sécurité des opérations de contrôle sur route : stations de mesure des charges (pesage des véhicules) et équipements dynamiques novateurs. Les opérations d'investissement plus lourdes pour l'aménagement des aires de contrôles sont dorénavant portées par l'AFITF, s'agissant d'interventions sur des infrastructures, notamment routières.
 
@@ -3872,7 +3773,6 @@ Outre des crédits de fonctionnement, le contrôle des transports terrestres mob
 Compte tenu du rôle des opérateurs et des collectivités territoriales en matière de transport, l’essentiel des crédits de régulation, sécurité et sûreté est exécuté en dépenses d’intervention. S'agissant de la sécurité ferroviaire, les opérations sont dorénavant financées à partir de crédits de l’AFITF qui a consacré à ce poste : 55,9 M€ d’AE et 33,5 M€ de CP se répartissant entre la sécurisation des passages à niveaux et les interventions sur les tunnels. Tous ces moyens récents ne sont pas encore complètement engagés. En 2008, le programme de mise en sécurité des tunnels est en phase de fins de chantiers, au terme de plusieurs années d’investissements. L’essentiel du programme est désormais consacré à la résorption des passages à niveau préoccupants, suite notamment aux accidents qui ont connu un écho particulier cette année. Concrètement les travaux d’amélioration de la sécurité ou de suppression ont porté sur plus de 200 passages à niveau, ce qui permettra d’augmenter sensiblement le rythme actuel de résorption, puisque seulement neuf passages à niveaux préoccupants ont été formellement supprimés en 2008. Cette action se complète par l’activité d’expertise et de certification conduite par le Service technique des remontées mécaniques et des transports guidés (STRMTG) dans le domaine des transports guidés et des remontées mécaniques, dont les crédits de fonctionnement relèvent de l’action 06. L'Établissement Public de Sécurité Ferroviaire (EPSF), établissement public administratif sous la tutelle du ministère des transports, a poursuivi la montée en régime de son activité en 2008. Il fait l’objet d’une présentation dans le volet « opérateurs » de ce rapport. Le dernier axe est celui de la promotion des modes complémentaires à la route qui constitue le principal vecteur des dépenses d’intervention. Dans le domaine des transports de personnes, les crédits utilisés en 2008 (2,35 M€ en AE et 1,85 M€ en CP) ont permis de financer des actions de promotion des modes doux (vélo notamment), des actions pilotes en matière d’accessibilité des transports aux personnes à mobilité réduite et de contribuer au financement d’enquêtes ménages déplacements conduites sur les agglomérations de province. Ont pu ainsi être subventionnées cette année les enquêtes ménages déplacements des agglomérations de Bordeaux, de Mâcon, de Tours, de Rennes, de Belfort et de Nice (élargie à l'ensemble du département des Alpes Maritimes).En ce qui concerne ce dernier thème, la sollicitation de l’État est très importante, à l’occasion de la relance des projets de transports collectifs dans le cadre du Grenelle de l’Environnement : il s’agit souvent de la première étape d’une démarche de restructuration de l’organisation des déplacements dans les agglomérations. Pour ce qui concerne le transport de marchandises, le programme met en œuvre une enveloppe conséquente pour l’aide aux transports combinés, traduisant dans les faits l’ambitieux objectif de report modal du Grenelle de l’Environnement. Le dispositif antérieur d’aide étant arrivé à expiration, un nouveau dispositif a été mis en place cette année, après dialogue avec la Commission Européenne qui a donné son accord en juin. L’appel à manifestation d’intérêt a connu un net succès lors de la réception des dossiers fin août (volume en augmentation de 7 % par rapport à l’an dernier et de 9% en terme de trafic) et les crédits prévus ont pu être engagé, malgré le bref délai restant jusqu’à la fin de l’exercice.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 117 -->
 
 Au total, ce sont 27,9 M€ d’AE qui ont été engagées, tous modes confondus (donc action 02 et action 04), avec une part dominante allant au combiné ferroviaire, mais ce sont seulement 21,3 M€ de CP qui ont pu être payés, dont une partie en début d’année pour finir de couvrir quelques engagements 2007 ; il restera donc quelque 9,3 M€ de CP à verser en 2009 pour couvrir l’ensemble des engagements pris. Enfin, l’État a poursuivi son soutien à l’expérimentation d’une autoroute ferroviaire alpine entre Aiton et Orbassano, la subvention accordée en 2008 s'est élevée à 5,8 M€, identique à celle versée par l’État Italien. La subvention versée à la SNCF au titre de la compensation des tarifs sociaux imposés par l'État s'est élevée en 2007 à 69,6 M€ en AE et CP, après application de la réserve de précaution initiale. En revanche, aucun versement n’a été effectué à l’ACOSS pour le financement du chèque-transport, le dispositif n’ayant jamais fonctionné et ayant été remplacé dans le cadre de la loi de financement de la sécurité sociale pour 2009 par un dispositif contractuel ne faisant pas appel à une compensation de l’allègement des charges sociales. Enfin, en application de l’article 127 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbain, dite loi SRU, 47,6 M€ en AE et CP (dotation 2008 et solde 2007) en provenance de l’AFITF ont été versés aux régions concernées par la modification de leurs dessertes ferroviaires suite à la mise en service de la liaison à grande vitesse LGV Est. ACTION n° 03 : Infrastructures fluviales et portuaires et aménagement du littoral
 
@@ -3898,7 +3798,6 @@ Au total, ce sont 27,9 M€ d’AE qui ont été engagées, tous modes confondus
 Les crédits d’exploitation et d’entretien portuaires du titre 3 ne concernent plus que les ports restant de la responsabilité de l’Etat en outre-mer, ainsi que quelques dépenses de l’Etat dans les ports transférés (capitaineries notamment). 2,9 M€ en AE et 5,5 M€ en CP, y compris les fonds de concours, ont été dépensés à ce titre, principalement en Réunion et en Guyane. Dans le domaine fluvial, l’Etat et VNF ont signé en 2004 un contrat d’objectif et de moyens couvrant la période 2005-2008, aux termes duquel l’établissement public s’est engagé sur des résultats tant au niveau des investissements (dont une partie figure dans les contrats de projet) que de l’exploitation et la modernisation du réseau. La subvention versée par l’État au titre de ce contrat finance donc à la fois des dépenses d’investissement et d’exploitation. Cette subvention pour charge de service public a été de 54,9 M€ en AE et CP pour 2008, après levée de la mise en réserve de crédits initiale. Le contrat d’objectifs et de moyens fait, par ailleurs, l’objet d’un suivi particulier, à l’aide notamment d’indicateurs dédiés, mesurant à la fois la progression des programmes d’investissements, la participation de VNF au soutien de la profession ou le niveau de service offert aux usagers sur le réseau magistral. L’activité de Voies Navigable de France en 2008 fait l’objet d’une présentation particulière dans le volet « opérateurs » du présent rapport annuel de performance.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les autres dépenses fluviales correspondent à des opérations de gros entretien du domaine public fluvial ne relevant pas de VNF, financées sur fonds de concours AFITF, hors CPER, (0,166 M€), ainsi que certaines opérations du contrat de projet interrégional « plan Rhône » qui auraient dû être comptabilisées en titre 5 (1,5 M€ d’AE mises en place). 1,35 M€ en AE et 1,8 M€ en CP ont été consommés au titre de l’entretien du littoral en dépenses de fonctionnement ; une partie de ces crédits auraient dû être imputés en dépenses d’investissement (CPER – avenants tempête et hors CPER) et 0,5 M€ en dépenses d’intervention (règlement d’un contentieux portuaire ancien). Enfin, quelques opérations d’entretien du littoral ont été menées localement : 214 k€ en A€ et 328 k€ en CP sur crédits budgétaires déconcentrés.
 
@@ -3927,7 +3826,6 @@ Les ressources Etat dédiées aux investissements de cette action proviennent en
 L’action met en œuvre des crédits d’intervention dans les domaines où la maîtrise d’ouvrage relève des grands ports maritimes et des ports autonomes ou des collectivités territoriales.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 119 -->
 
 Le secteur portuaire a disposé en 2008 de deux familles de crédits d’intervention : Une subvention d’entretien, notamment pour le dragage, versée aux ports autonomes et grands port maritimes, pour un montant de 42,8 M€ en AE=CP, en hors taxe. Les crédits d’investissement : l’enveloppe de crédits consacrée aux investissements des grands ports maritimes et ports autonomes a été en 2008 de 35 M€ en AE et de 10,95 M€ en CP, par mobilisation des fonds de concours AFITF. L’essentiel relève des contrats de projet (30,34 M€ en AE et 5 M€ en CP), avec notamment l’engagement de la réalisation du poste n° 8 de Port 2000 au Havre et le paiement des dragages du terminal à conteneurs de FOS. Parallèlement, l'année 2008 dans le domaine portuaire correspond à l'engagement concret de l'application de la réforme portuaire issue de la loi du 4 juillet 2008 : les ports autonomes métropolitaines ont été transformés en grands ports maritimes et ont engagé les discussions sur les transferts aux professionnels de l'outillage géré. Dans le domaine fluvial, ont été mis en place 3,46 M€ d’AE et 11,88 M€ de CP provenant de l’AFITF pour la poursuite des contrats de plan et des contrats de projet, ainsi que quelques opérations HCPER. Le haut niveau de CP correspond notamment aux paiements induits par les engagements importants de la dernière année des contrats de plan en 2006. Enfin, pour les opérations d’aménagements et de protection du littoral et de défense contre la mer, ont été mis en place au niveau central (Mont St Michel) ou régional 2,4 M€ en AE et 7,35 M€ en CP, en provenance de l’AFITF. ACTION n° 04 : Régulation et contrôle dans les domaines des transports fluviaux et maritimes
 
@@ -3951,7 +3849,6 @@ Le secteur portuaire a disposé en 2008 de deux familles de crédits d’interve
 Cette action correspond à une part importante de l’activité des services de l’Etat consacrés au portuaire maritime et au fluvial. En revanche, elle ne mobilise que des crédits budgétaires limités. Les dépenses de fonctionnement correspondent aux études menées dans le domaine des transports maritimes et fluviaux, notamment avec le Centre d’études techniques maritimes et fluviales et en liaison avec les études financées au titre de l’action 02 ci-dessus dans le cadre du développement de l’intermodalité.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Transports terrestres et maritimes Programme n° 226 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p120-t150 pages=120 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3996,7 +3893,6 @@ La principale enveloppe de crédits sur cette action est dédiée aux aides au t
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 226 Transports terrestres et maritimes 121 -->
 
 Cette action met en œuvre quasi exclusivement des crédits de fonctionnement du titre 3 nécessaires à l’activité de la direction générale de mer et des transports, devenue en juin 2008 direction générale des infrastructures, des transports et de la mer. A compter de cette date, les dépenses de fonctionnement de la nouvelle direction générale se répartissent pour la fin de l’année entre le programme 226 « transports terrestres et maritimes » et le programme 203 « réseau routier national ». La consommation des crédits de cette action révèle une bonne maîtrise des principaux postes de dépense : déplacements, formation, informatique, communication … Une certaine sous-consommation est observée, notamment des quelques fonds de concours ou attributions de produits bénéficiant soit à des services à compétence nationale (services techniques centraux), soit à des organismes à caractère professionnels rattachés au programme : c’est notamment le cas du Conseil national des transports. En revanche, un poste a connu une évolution particulière en 2008 : les dépenses de contentieux ou d’indemnisation amiable, liées à l’activité des services. Elles ont atteint 3 684 785 € en AE et 2 950 431 € en CP, pour une provision au PLF de 600 000 €. Elles ont été financées par fongibilité. Mais l’analyse des affaires ayant occasionné cette afflux montre que ce niveau n’est pas reconductible, une partie des indemnisations correspondant notamment à des activités portuaires exercées par le passé par les services de l’Etat et aujourd’hui transférées.
 
@@ -4022,7 +3918,6 @@ Les crédits du titre 5 concernent essentiellement les développements informati
 Imputation d’une convention passée entre le Conseil national des transports (CNT) relevant du programme et le Comité national routier (CNR)
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -4061,7 +3956,6 @@ Avertissement
 Les emplois des opérateurs mis à disposition de l’AFITF (3 ETPT) et de VNF (4 492 ETPT en 2008)ne sont par rémunérés sur le ,programme 226 « Transports terrestres et maritimes » qui ne comporte aucun effectif et aucun crédit de titre 2 ; ils sont rémunérés sur le programme 217 programme « Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables » au sein duquel ils constituent l’essentiel des effectifs œuvrant pour le programme« Transports terrestres et maritimes » L’évolution des emplois rémunérés par les opérateurs est essentiellement liée à la montée en régime de l’Établissement public de sécurité ferroviaire créé en 2006.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2008 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 123 -->
 
 #### EMPLOIS DES OPÉRATEURS
 
@@ -4080,7 +3974,6 @@ Les emplois des opérateurs mis à disposition de l’AFITF (3 ETPT) et de VNF (
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2008 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4136,7 +4029,6 @@ Précisions méthodologiques
 Les dépenses d’intervention de l’AFITF sont essentiellement financées depuis 2006 par la consommation de la dotation en capital de 4 milliards d’euros versée à l’occasion de la cession des parts de l’Etat dans les sociétés concessionnaires d’autoroutes. 2008 correspond au dernier exercice de consommation massive de cette dotation, puisque le fonds de roulement au 31 décembre ne s’élève plus qu’à 56,8 M€. C’est d’ailleurs pourquoi la loi de finances initiale pour 2009 a prévu de nouveaux financements pour l’AFITF.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2008 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 125 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4178,7 +4070,6 @@ En 2008, l’AFITF a procédé au recrutement direct de 1,3 ETP, notamment en re
 En 2008, le budget exécuté de l’AFITF a été de 2 112 M€, provenant du produit des redevances domaniales des sociétés concessionnaires d’autoroutes (174 M€), de la taxe d’aménagement du territoire (521 M€), du produit des amendes forfaitaires des radars automatiques (hors la part revenant aux collectivités territoriales et au Compte d’affectation spéciale « Contrôle et sanction automatisés des infractions au code de la route ») pour 123 M€ et de la mobilisation de l’essentiel du solde restant de la dotation issue de la vente des sociétés d’autoroutes (1294 M€). Par rapport aux prévisions 2008, on note, d’une part, un tassement de la progression de la taxe d’aménagement du territoire, en raison de l’évolution des trafics autoroutiers touchés dès cet été par la crise économique actuelle, et, d’autre part, un produit des amendes radars inférieur aux prévisions optimistes de l’an passé, également impacté par la baisse du trafic routier. Cette dernière moins value avait été anticipée très tôt dans l’année, en identifiant au sein du budget de l’Agence une tranche conditionnelle qui n’a été que partiellement libérée en fin d’année. Ce budget a permis, conformément à la vocation de l’Agence, le financement de grandes opérations d'infrastructures prévues au CIADT de décembre 2003, des contrats de plan État-Région (2000-2006) et des contrats de projet (2007-2013) signés en 2007, ainsi que d’un certain nombre d’investissements dans les domaines routier, ferroviaire, portuaire, fluvial et multimodal, les transports collectifs et l’aménagement et la protection du littoral.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p126-t141 pages=126 -->
 - **Titre** : Le tableau ci-après résume les grands postes d’emploi des crédits de l’Agence en 2007 et 2008 :
@@ -4209,7 +4100,6 @@ En 2008, le budget exécuté de l’AFITF a été de 2 112 M€, provenant du pr
 - la poursuite du soutien de l’État aux transports collectifs, à la sécurité des transports (notamment passages à niveau) et au programme d’équipement du réseau ferré national en radiotéléphonie GSM-R, - la poursuite de la réalisation d’infrastructures routières et ferroviaires dans le cadre du plan exceptionnel d’investissement pour la Corse, - le financement de la réparation des dégâts causés par le cyclone Gamède à la Réunion et de la réhabilitation de la RN2 en Guyane, Ont été, par ailleurs, activement poursuivis en 2008 les études et travaux préparatoires relatifs aux projets de canal Seine-Nord Europe, de concession de la liaison CDG-Express entre Paris et l’aéroport Charles de Gaulle, de concession de la LGV Sud Europe Atlantique entre Tours et Bordeaux, du contrat de partenariat pour la réalisation de la rocade L2 à Marseille et, enfin, du projet franco-espagnol d’autoroute de la mer atlantique. Globalement, les crédits de l’AFITF ont été consacrés au volet routier pour 39 % et aux autres modes de transport pour 61 %. En conclusion, l’AFITF a pleinement rempli son rôle en 2008 en mettant en œuvre les moyens financiers de la politique de poursuite des grands chantiers d’infrastructures et des contrats de plan et de projet tout en réorientant les financements du mode routier vers les modes alternatifs de transport, dans la perspective des objectifs du Grenelle de l’environnement : un bilan écologique amélioré de cette branche d'activité et une plus grande contribution au développement durable. ETABLISSEMENT PUBLIC DE SÉCURITÉ FERROVIAIRE
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2008 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 127 -->
 
 #### FINANCEMENT DE L’ÉTAT
 
@@ -4252,7 +4142,6 @@ Précisions méthodologiques
 En 2008, le droit de sécurité a, comme prévu, constitué la ressource principale de l’établissement : basé sur un taux à 0,5% du montant des redevances versées par les entreprises ferroviaires utilisatrices du réseau ferré national à RFF, il a rapporté 13 333,2 k€, montant inférieur à ce qui avait été indiqué au budget prévisionnel. Les redevances perçues à l’occasion de l’instruction des dossiers d’autorisations a représenté 600,9 k € de recettes en 2008. Elles sont comptabilisées avec divers remboursements. La troisième catégorie de ressources est constituée par les prestations réalisées auprès de tiers : elles ont été plus importantes que prévu et ont donné lieu à une recette de 157,5 K€. La masse salariale (salaires bruts + charges + taxes liées aux rémunérations) correspond à un effectif moyen sur l’année de 93,33 personnes, et à un effectif de 96 personnes fin 2008. C’est essentiellement l’échelonnement des recrutements plus important que prévu, notamment pour remplacer les personnels partis en retraite, qui a conduit à une réalisation inférieure au budget prévisionnel 2008. Les charges de fonctionnement correspondent aux postes classiques : location, frais postaux et de télécommunications, impôts et taxes, fournitures, études, sous-traitance…..
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2008 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4293,7 +4182,6 @@ L’exécution 2008 pour l’EPSF a correspondu à un exercice de consolidation 
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2008 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 129 -->
 
 Précisions méthodologiques
 
@@ -4342,7 +4230,6 @@ Le budget de l’établissement s’exécute en droits constatés. Le montant in
 - Les ressources propres et autres représentent les redevances domaniales, les péages marchandises et les autres ressources (comme les produits financiers, les cessions d’actifs et produits divers). Sur l’exercice 2008, les principaux écarts constatés proviennent des « autres subventions » prévues sur le projet Seine Nord Europe décalées sur l'exercice 2009.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Transports terrestres et maritimes Programme n° 226 OPÉRATEURS PLR 2008 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4387,12 +4274,10 @@ VNF dispose de personnels en propre en nombre limité, dont le plafond est fixé
 Initialement prévu à hauteur de 7,4 M€, le résultat de l’exercice de l’établissement ressort à 39,1 M€. La différence de 32 M€ s’explique principalement par l’effet concomitant de recettes d’exploitation supérieures aux attentes et de charges d’exploitation inférieures aux prévisions. Sur l’exercice 2008, l’établissement enregistre un apport en fonds de roulement de 6 M€ contre un prélèvement de 13 M€ initialement prévu. L’écart enregistré provient de l’amélioration de la capacité d’autofinancement de l’exercice. Voies navigables de France (VNF) a ainsi contribué, conformément à ses statuts et à sa qualification d’opérateur, aux objectifs du programme « transports terrestres et maritimes » (TTM), plus précisément à ses actions 03
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2008 Transports terrestres et maritimes OPÉRATEURS Programme n° 226 131 -->
 
 « infrastructures fluviales et portuaires et aménagement du littoral » et 04 « Régulation et contrôle dans le domaine des transports fluviaux et maritimes ». La contribution de Voies navigables de France aux objectifs du budget de l’Etat est formalisée dans le cadre d’un contrat d’objectifs et de moyens pluriannuels 2005 – 2008, dont l’exercice 2008 a constitué la dernière année. La mobilisation des moyens du programme « Transports terrestres et maritimes » a notamment permis à l’Etat d’assurer le respect des objectifs du contrat. Pour sa part, Voies navigables de France a assuré, conformément aux objectifs du contrat d’objectifs et de moyens, la mise aux normes de sécurité vis-à-vis des personnels, usagers et riverains de la voie d’eau, la régénération et la modernisation du réseau à grand gabarit entrepris dans la perspective d’un accroissement du report modal vers le fluvial, la mise en sécurité et la modernisation du réseau régional, l’animation et le soutien aux professionnels de la batellerie ainsi que la valorisation du domaine confié aux travers d’opérations de rénovation du patrimoine bâti. Sur la période 2005-2008, les investissements réalisés par l’établissement présentent un taux d’exécution de 100% par rapport aux objectifs définis dans le contrat d’objectifs et de moyens de la même période. Enfin, conformément à la mission qui lui a été confiée spécifiquement, VNF a assuré le suivi du projet Seine-Nord-Europe, dont le décret portant déclaration d’utilité publique des travaux de réalisation de ce canal a été publié au Journal officiel le 12 septembre 2008.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4449,7 +4334,6 @@ DEVELOPPEMENT ET DE L’AMENAGEMENT DURABLES
 DEVELOPPEMENT ET DE L’AMENAGEMENT DURABLES
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 133 -->
 
 <!-- tableau id=p133-t147 pages=133 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -4486,7 +4370,6 @@ Modalités de déversement
 Modalités de ventilation de l’action « Soutien au programme » L’action « Soutien au programme », dont les dépenses s’élèvent à un peu plus de 9 M€ en 2008, comprend les dépenses de fonctionnement du programme : fonctionnement courant, formation, études, informatique, communication... Elle concerne également les dotations de fonctionnement des organismes techniques spécialisés rattachés au programme : le Secrétariat Général pour le Tunnel sous la Manche (SGTM), le Service Technique des Remontées Mécaniques et des Transports Guidés (STRMTG) , le Conseil Supérieur du Service Public Ferroviaire (CSSPF), le Centre d’Etudes Techniques Maritimes et Fluviales (CETMEF) et l’Inspection du Travail des Transports (ITT). Il convient de noter que l’ITT, encore rattachée au programme « transports terrestres et maritimes » en 2008, ne le sera plus à compter de 2009, puisque cet organisme relèvera du ministère chargé de l’emploi. L’action « soutien au programme » ne contient en 2008 aucune dépense de personnels, contrairement à l’année 2007, où la ventilation interne concernait également les dépenses de personnels du titre 2 liées à l’action. Les dépenses de personnels sont dorénavant prises en compte au niveau des ventilations externes ci-dessous. Les crédits de l’action « Soutien au programme » ont été ventilés dans chacune des quatre actions de politique du programme, selon une clé de répartition thématique, fondée à l'origine soit sur la répartition des ETP affectés à chaque action pour les moyens généraux, soit sur l'action de rattachement de l'organisme spécialisé pour les dépenses spécifiques, l’essentiel des déversements, soit 77%, étant opéré dans les actions 2 et 4 consacrées à la régulation et au contrôle, ces actions mobilisant le plus grand nombre d'agents au sein de la direction générale des infrastructures, des transports et de la mer.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4515,7 +4398,6 @@ Modalités de déversement
 MODALITES DE VENTILATION DES DEPENSES DE PE RSONNELS ET DE SUPPORT (VENTILATION EXTERNE) L’action 10 du programme 217 « conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables » (CPPEDAD) comporte les emplois et crédits de personnels qui ont vocation à se déverser dans le programme 226 « transports terrestres et  maritimes ». Le nombre des ETPT (équivalents temps plein travaillés) du programme s’élève en 2008 à 9173. L’identification des ETP a pu être précisée grâce au développement du référentiel d’activités dont s’est doté le ministère. La dépense salariale a été établie par l’établissement d’une moyenne en fonction des grades et affectée au programme. Le programme CPPEDAD intègre également les fonctions de définition et de pilotage des politiques du programme : stratégie, gouvernance, immobilier, ressources humaines, recherche dont les crédits correspondants sont ventilés dans le programme pour l’exécution 2008.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 226 Transports terrestres et maritimes 135 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4537,7 +4419,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Transports terrestres et maritimes Programme n° 226 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p136-t138 pages=136 -->
 |  |  |
@@ -4555,7 +4436,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 173
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2008 Passifs financiers ferroviaires Programme n° 173 139 -->
 
 #### PROGRAMME 173
 
@@ -4572,7 +4452,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Passifs financiers ferroviaires Programme n° 173 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4591,7 +4470,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 #### INDICATEUR 1.2 Ecart entre le coût de financement des établissements publics ferroviaires et celui de l’Etat
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 141 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4626,7 +4504,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Passifs financiers ferroviaires Programme n° 173 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4657,7 +4534,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 143 -->
 
 <!-- tableau id=p143-t236 pages=143 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4674,7 +4550,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 (*) y.c. FDC et ADP
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Passifs financiers ferroviaires Programme n° 173 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4695,7 +4570,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 173 Passifs financiers ferroviaires 145 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4709,7 +4583,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Passifs financiers ferroviaires Programme n° 173 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -4724,7 +4597,6 @@ Conformément aux orientations de la directive 91/440/CEE du 29 juillet 1991 rel
 ACTION n° 01 : Désendettement de RFF
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 173 Passifs financiers ferroviaires 147 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4761,7 +4633,6 @@ Commentaires techniques
 Cet indicateur n’est désormais renseigné que pour la dette de RFF, compte tenu de la disparition du SAAD de la SNCF et donc de l’action visant au désendettement de la SNCF. NB : Point de base (bp) : 1bp=0,01% La comparaison directe des taux des obligations émises ne permet pas d’apprécier directement l'écart de coût moyen de financement entre RFF et l'État : les émissions obligataires ne sont en effet pas simultanées et ne se font pas nécessairement sur des maturités ou des volumes comparables. Néanmoins, cet écart peut être estimé par l’intermédiaire des taux observés sur le marché des dérivés de taux d'intérêt (les « swap » ou contrats d’échange de taux fixes contre des taux variables) qui offre une référence homogène sur l’ensemble des maturités. Il est ainsi usuel de calculer pour un titre obligataire donné son écart de rendement par rapport au taux d’un « swap » qui aurait les mêmes caractéristiques. Cet écart est qualifié d’« asset swap » de l’obligation. L'indicateur consiste donc à apprécier les écarts entre les obligations de l’établissement public et les obligations de référence de l’État de maturité voisine en utilisant comme mesure intermédiaire leurs niveaux d’« asset swap ». L’écart de taux est mesuré pour chaque titre émis en cours d’année, au moment de son émission (ou de sa ré-émission) donc lorsque les conditions de financement de l’établissement public ferroviaire sont fixées. L’indicateur est ensuite obtenu en pondérant ces écarts de taux par les volumes d'émission de l'année.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Passifs financiers ferroviaires Programme n° 173 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Il convient, par ailleurs, de noter que cet écart ne mesure que partiellement la qualité de gestion des établissements ; il est en effet sensible à la perception qu'ont les marchés du risque global de crédit, sur lequel les établissements n’ont pas de prise. Toute chose égale par ailleurs, une augmentation de l’aversion pour le risque de crédit aura pour effet d’augmenter la valeur de l’indicateur. Par ailleurs, cette aversion au risque n’est pas la même en fonction des horizons considérés, l’écart va donc aussi dépendre du choix des maturités d’émission. Pour toutes ces raisons, il est très délicat d’interpréter les résultats de cet indicateur. ANALYSE DES RÉSULTATS
 
@@ -4772,7 +4643,6 @@ Il est rappelé que deux indicateurs permettent de s’assurer du respect des ob
 - le deuxième indicateur mesure l'écart entre le coût moyen de financement de RFF et le coût moyen de financement de l'État. Il donne donc une appréciation dynamique de la gestion, liée aux émissions d’emprunts ; il doit permettre de s'assurer que le coût du financement de la dette gérée par l’établissement public (et amortie en partie par l'État) présente un écart minimal par rapport au coût de financement de la dette publique gérée par l'Agence France Trésor. Globalement, malgré une instabilité croissante des marchés en 2008, le coût de la dette de RFF est resté bien maîtrisé, seul un écart limité par rapport aux coûts de financement de l'Etat est apparu en cours d'année, explicable par la conjoncture financière actuelle.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 173 Passifs financiers ferroviaires 149 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4799,7 +4669,6 @@ Ces crédits sont versés directement aux établissements, qui assurent eux-mêm
 Les crédits prévus pour ce programme ont été affectés par la mise en réserve initiale de 6 % en 2008, qui a été annulée en loi de finances rectificative pour 2008.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Passifs financiers ferroviaires Programme n° 173 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p150-t170 pages=150 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4829,7 +4698,6 @@ Les crédits prévus pour ce programme ont été affectés par la mise en réser
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 173 Passifs financiers ferroviaires 151 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4859,7 +4727,6 @@ Les crédits disponibles, après réserve de 6 %, ont été versés à RFF par m
 # PROGRAMME 205
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2008 Sécurité et affaires maritimes Programme n° 205 153 -->
 
 #### PROGRAMME 205
 
@@ -4879,7 +4746,6 @@ Les crédits disponibles, après réserve de 6 %, ont été versés à RFF par m
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et affaires maritimes Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4892,12 +4758,10 @@ Les crédits disponibles, après réserve de 6 %, ont été versés à RFF par m
 Le programme « Sécurité et affaires maritimes » a, en 2008, confirmé son rôle de pivot dans la politique maritime. La sécurité maritime, les contrôles de pêches, l’enseignement maritime et le soutien économique à la flotte de commerce ont été au cœur de l’action de l’administration des affaires maritimes, conformément aux attentes des usagers et professionnels de la mer ainsi que des citoyens en matière de préservation des ressources naturelles, d’amélioration des conditions de travail des marins et de lutte contre les pollutions. En parallèle à cette exigence d’efficacité, l’administration des affaires maritimes s’est résolument engagée dans les trois dimensions du développement durable (économique, sociale et environnementale) ainsi que dans une réforme de ses structures déconcentrées. La mesure de sa performance est restée stable. La collecte des données s’est déroulée de manière satisfaisante et certaines données ont évolué vers plus de fiabilité et d’exhaustivité (détection des pollutions POLREP par imagerie satellite, accidents du travail inscrits au fichier national ESCULAPE et amélioration du suivi des anciens élèves des écoles nationales de la marine marchande). Les évolutions techniques, réglementaires ou économiques prévues impliqueront pour les prochains exercices un travail de réflexion quant à la définition des indicateurs ou de leur cible. Pour 2008, comme pour 2007, les objectifs du programme ont été pleinement atteints, sauf pour la performance liée à la disponibilité des moyens de surveillance. 1/ La principale ambition du programme a été en 2008 la poursuite du plan de modernisation des centres opérationnels régionaux de sauvetage et de surveillance (CROSS) concourant à la sécurité et la sûreté maritime. Ce plan est à une période charnière, les effets des implantations de nouveaux outils (RECORAM, Spationav, VHF) sont à ce stade conditionnés par la mise en œuvre d’outils complémentaires (MHF). Ceci a pour effet de faire baisser le taux de réalisation de l’indicateur de la disponibilité des moyens de surveillance. Cependant, des mesures palliatives ont permis de contrecarrer ces dysfonctionnements et de garantir la sécurité et la sûreté des usagers de la mer. Le succès enregistré en matière de sécurité maritime est également à mettre en relation avec la réalisation satisfaisante du taux de contrôle de navires battant pavillon tiers effectué au titre de l’Etat du Port. Le nombre et la qualité des contrôles se sont accrus grâce au dispositif incitatif de formation et d’acquisition d’expérience auquel les inspecteurs sont soumis afin de conserver leurs titres, comme en témoigne l’augmentation du nombre de navires contrôlés mis en détention (5,27% en 2008) supérieur au taux moyen observé au sein de l’Union Européenne (5,12%). Enfin, la lutte contre les pollutions marines a connu une amélioration notable en particulier grâce au dispositif satellitaire CleanSeaNet, qui assure une couverture large et régulière de l’espace maritime et permet une utilisation rationalisée et efficace des moyens aériens de recherche des navires auteurs des rejets illicites polluants en mer. Dans le domaine de la signalisation maritime, la rationalisation des effectifs et des procédures engage à la poursuite de l’optimisation des moyens et des techniques. La visibilité des feux est améliorée par le remplacement des lampes par des diodes électroluminescentes plus économes et d’une durée de vie plus longue. L’usage des outils de contrôle de gestion est conforté et constitue une aide efficace à la décision et à la gestion du parc. Globalement, l’objectif n°1 a été tenu et s’inscrit dans une démarche durable par une utilisation optimale des moyens, une lutte plus efficace contre la pollution maritime et l’usage d’outils plus performants et moins gourmands en énergie. 2/ L’enquête réalisée auprès des anciens élèves des lycées professionnels maritimes (LPM) et des écoles nationales de la marine marchande (ENMM) 5 années après la fin de leur formation confirme en 2008 les bons résultats de l’enseignement maritime en matière d’insertion avec un taux d’actifs maritime de 86,1%, données validées par un taux de retour satisfaisant (62% en 2008 contre 47% en 2007). A la rentrée de septembre 2008, la montée en charge de l’enseignement maritime s’est poursuivie, 2 classes en ENMM ainsi que 3 classes en LPM ont été ouvertes, accompagnées par un accroissement global du nombre d’élèves par classe en LPM.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 205 Sécurité et affaires maritimes 155 -->
 
 L’administration des affaires maritimes participe également à la mise en œuvre du plan pour une pêche durable et responsable (PPDR) au travers du financement des cessations anticipées d’activité et des allocations complémentaires de ressources versées aux marins pêcheurs consécutivement au plan de sortie de flotte 2008. 3/ Le soutien à l’activité de la flotte de commerce reste un élément central du programme. Le dispositif n’a pas connu d’évolution de son périmètre en 2008 ; il repose, outre la subvention à la Compagnie Générale Maritime et Financière, sur des compensations d’exonérations de charges sociales relatives au chômage, aux allocations familiales, à l’assurance maladie et vieillesse ainsi que sur le remboursement des charges sociales aux armateurs de navires à passagers soumis à une concurrence internationale effective employant des personnels naviguant non affiliés à l’établissement national des invalides de la marine (ENIM). Sur le plan de l’emploi maritime, l’action du programme constitue un soutien efficace et continu depuis sa mise en oeuvre ; en revanche sur le plan de l’activité de la flotte, la concurrence exacerbée liée au contexte ne permet pas de protéger autant qu’il serait souhaitable la flotte française. 4/ Depuis 2006, l'organisation du dispositif de contrôle et de surveillance a été l’objet d’un effort qualitatif important : formation des agents, développement des systèmes d'information permettant le ciblage optimisé des contrôles et redéploiement des Unités Littorales des Affaires Maritimes (ULAM) vers les contrôles à terre. L'effort de collaboration entre États-Membres de l’Union Européenne se poursuit également, en particulier au travers d'échanges d'inspecteurs ou encore de la participation à des plans de contrôles communautaires conjoints (plans de contrôle cabillaud, thon rouge...). Cette dynamique a permis dans le passé la levée de l'astreinte par la Commission Européenne dans le cadre de la procédure contentieuse dit du « poisson sous taille ». En ce qui concerne le domaine POLMAR-Terre, l’augmentation significative du nombre d’exercices réalisés (9 sur l’ensemble du littoral) témoigne de la vitalité de l’activité en régions. Enfin, l’activité de plaisance continue de prendre de l’ampleur, le permis de plaisance est depuis 2007 réalisé sur papier sécurisé et des réflexions ont été menées en 2008 sur la réalisation des cartes de circulation selon une même procédure. 5/  Dans le domaine de l’organisation de l’administration maritime, l’évolution du ratio des effectifs opérationnels par rapport aux effectifs administratifs témoigne de la poursuite des efforts fait en termes de rationalisation des moyens en personnel. Tout au long de l’année 2008 une réflexion a été menée sur la réorganisation des services déconcentrés de l’administration des affaires maritimes. Début 2009 le Ministre d’Etat a fait part de ses choix en matière d’organisation. Ce nouveau paysage local des affaires maritimes devra permettre à terme une allocation efficace des personnels sur les tâches les plus opérationnelles. Le programme est resté efficace et performant au cours de l’exercice 2008 en atteignant 9 cibles sur les 10 qui lui étaient fixées. Dans les prochaines années, le programme devrait renforcer ses initiatives en matière de valorisation de l’enseignement maritime afin de répondre à une demande croissante d’officiers de la part des armateurs. A ce titre, un amendement au projet de loi relatif à l’organisation et à la régulation des transports ferroviaires et guidés et portant diverses dispositions relatives aux transports en cours d’examen à l’Assemblée Nationale propose la création de l’établissement supérieur maritime (ENSM).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et affaires maritimes Programme n° 205 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4932,7 +4796,6 @@ INDICATEUR 3.2 Nombre de navires de commerce sous pavillon français armés par 
 #### INDICATEUR 5.1 Pourcentage des personnes affectées à des missions opérationnelles
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 157 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4983,7 +4846,6 @@ INDICATEUR 3.2 Nombre de navires de commerce sous pavillon français armés par 
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5026,7 +4888,6 @@ INDICATEUR 3.2 Nombre de navires de commerce sous pavillon français armés par 
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 159 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5046,7 +4907,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p160-t236 pages=160 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5081,7 +4941,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 161 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5199,7 +5058,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 163 -->
 
 <!-- tableau id=p163-t374 pages=163 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5210,7 +5068,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et affaires maritimes Programme n° 205 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -5248,7 +5105,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 205 Sécurité et affaires maritimes 165 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5278,7 +5134,6 @@ Action n°04 (4,71%)
 Action n°05 (7,61%)
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et affaires maritimes Programme n° 205 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -5295,7 +5150,6 @@ ACTION n° 04 : Action interministérielle de la mer
 ACTION n° 05 : Soutien au programme
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 167 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5333,7 +5187,6 @@ Commentaires techniques
 Le taux de disponibilité des moyens de surveillance est un ratio pondéré entre la durée en heures de fonctionnement permettant l’accomplissement de la mission de chacun des systèmes de détection (radars, AIS (système automatique d’identification), radiogoniomètres), de transmission d’informations (VHF, MHF, ASN, STI, NAVTEX, enregistreurs) et des systèmes d'information de contrôle des missions (AIE et T2000), et le nombre total d’heures de l’année. Le taux de disponibilité des aides à la navigation est calculé comme un ratio, pour un établissement de signalisation maritime (ESM), à partir de la somme des durées des pannes sur l’année de référence. L’Association Internationale de Signalisation Maritime (AISM) recommande un suivi de ce ratio sur 1 000 jours, avec un taux de disponibilité d’au moins 95%. Les aides à la navigation concernées sont les aides actives, c’est à dire équipées de sources lumineuses (phares, bouées, feux) et/ou d'émetteurs radioélectriques (DGPS, RACON).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 1.3 : Taux d’identification des navires à l’origine de rejets illicites et polluants en mer
 
@@ -5366,14 +5219,12 @@ Commentaires techniques
 Le nombre d’inspections effectuées par la France est connu, en temps réel, en interrogeant la base SIRENAC où sont enregistrés les rapports d’inspections de tous les Etats membres du MOU de Paris. Le nombre de navires distincts qui font escale dans les ports français au cours d’une année est obtenu en compilant les différentes sources d’informations portuaires. Ce taux de contrôle est déterminé chaque année à partir des inspections réalisées par les 14 centres de sécurités des navires (CSN) métropolitains. Conformément à la directive 95/21/CE modifiée, et suivant l’article 150-1.04 paragraphe 1 du règlement annexé à l’arrêté du 23 novembre 1987 modifié relatif à la sécurité des navires, l’ensemble des CSN effectue chaque année un nombre total d’inspections des navires, correspondant au moins à 25% du nombre moyens de navires distincts entrés dans les ports français calculés sur la base de trois années civiles. Les prévisions de réalisation ainsi que les cibles sur cet indicateur sont déterminées par ces obligations communautaires, et seront revues en cas d’évolution des réglementations en matière de sécurité des navires. Les inspections menées dans le cadre du contrôle par l’État du port revêtent plusieurs formes : contrôle documentaire, visite détaillée du navire incluant des essais opérationnels, ainsi que la vérification de la familiarisation de l’équipage avec les procédures de sécurité et d’exploitation du navire. Leviers d’actions pour améliorer le pourcentage d’inspections des navires étrangers faisant escale dans les ports français : les contrôles au titre de l’État du port sont réalisés par les centres de sécurité des navires en sus de leur mission fondamentale de contrôle de l’État du pavillon. Le taux d’inspection des navires étrangers est un indicateur de l’efficacité des services et de leur management qui peut être considéré comme un indicateur de résultat intermédiaire en matière de prévention des grandes catastrophes et pollutions. La réalisation de cet objectif impose de maintenir un effectif suffisant dans les centres de sécurité car les inspecteurs effectuent ces contrôles en sus de leurs  tâches sur les navires battant pavillon français, qui évoluent.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 169 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Les résultats de l’objectif 1 sont encourageants pour 2008 : les niveaux de réalisation de trois indicateurs sur les quatre présentés sont conformes ou supérieurs à la prévision. Le dernier est mitigé puisque l'objectif est en partie non atteint sur la disponibilité des moyens de surveillance. Le taux global de succès des opérations de sauvetage en mer (indicateur 1.1) reste élevé, à volume opérationnel constant sur les deux dernières années. Ces opérations de recherche et de sauvetage des personnes en détresse en mer sont dirigées par les CROSS et mobilisent l’ensemble des moyens disponibles (SNSM, marine nationale, gendarmerie, sécurité civile, douanes, affaires maritimes, moyens privés). L’obtention en 2007 par l’ensemble des CROSS de la certification ISO 9001 - 2000, délivrée par la société AFAQ/AFNOR, témoigne de la qualité des procédures mises en œuvre. Les évolutions technologiques en cours de réalisation dans le cadre du plan pluriannuel de modernisation des CROSS, le renforcement de la formation des opérateurs, ainsi que des campagnes d’information en matière de sécurité (campagne annuelle de sécurité des loisirs nautiques, plan pluriannuel de sécurité à la pêche) permettent d’envisager à l’avenir le maintien d’un niveau élevé de réalisation sur cet indicateur. Dans le cadre du plan de modernisation des CROSS, les résultats du taux de disponibilité des moyens de surveillance (sous-indicateur 1 de l'indicateur 1.2) n’ont pas permis l’atteinte de la cible : si l'aboutissement du remplacement de la chaîne radar en Manche (programme RECORAM) se manifeste par la progression de son taux de disponibilité (+11% en moyenne par rapport à 2007), d'autres systèmes révèlent des progressions moins marquées. Dans certains cas, le renouvellement est à ce jour partiel : l'ensemble des sites n'en a pas encore bénéficié, et l'effet global sur l'indicateur reste marginal. Dans d'autres cas, le déploiement de nouveaux systèmes a causé des périodes d'indisponibilité qui ont grevé la réalisation 2008 dans son ensemble. Les moyens techniques des CROSS reposent en effet sur des systèmes robustes mais anciens, dont le maintien en état reste difficile à assurer. Le programme de modernisation entamé en 2007 a avancé moins rapidement que prévu, d'où un écart avec la prévision de réalisation 2008. L'indisponibilité de certains systèmes représente une gêne à l'exploitation qui, parce qu'elle est souvent palliée par des mesures organisationnelles, dégrade assez peu la réalisation des missions des CROSS, comme en témoignent les résultats 2008 sur les indicateurs 1.1 et 1.3. Cette situation est évidemment temporaire, et les renouvellements programmés dans les années à venir permettront de pérenniser les bons résultats obtenus au plan opérationnel. L'aboutissement de ce programme conditionne l'atteinte de la cible sur cet indicateur. Le taux de disponibilité des aides à la navigation (sous-indicateur 2 de l'indicateur 1.2) s'établit pour 2008 à 97,30%, soit un niveau stable par rapport à la réalisation 2007 (97,27%). Ce résultat confirme le maintien du service rendu à l'usager à son niveau actuel (les recommandations de l'Association Internationale de Signalisation Maritime étant d'avoir un taux de disponibilité supérieur à 95%), et a été obtenu en partie grâce aux améliorations apportées aux matériels dans le cadre des actions de modernisation. Ainsi, le remplacement, sur plus d'un millier d'établissements de signalisation maritime, des lampes par des diodes électroluminescentes (D.E.L) permet un progrès qualitatif important : durée de vie plus longue, économies d'énergie et meilleure visibilité pour l'usager. Ce résultat témoigne également de la réactivité des DDE qui, grâce à une réorganisation sur certaines façades de métropole (Manche/Mer-du-nord, Bretagne et Ouest-Méditerranée), ont pu adapter leur fonctionnement en réponse aux réductions d'effectifs. La réalisation en matière d’identification des navires à l’origine de pollutions marines (indicateur 1.3) est supérieure à la prévision. L'accroissement du nombre de messages confirmés est à mettre au crédit des évolutions des moyens techniques dédiés à la surveillance des pollutions : l’amélioration progressive de la maîtrise des dispositifs de surveillance par satellite (CleanSeaNet) permet une surveillance régulière et programmée de larges zones. L'information recueillie par les moyens de l'Etat chargés de surveiller les pollutions maritimes (essentiellement aéronefs) a ainsi pu être complétée, et le nombre de pollutions confirmées s'est accru de manière significative par rapport à 2007 (+75%). En conséquence, l'emploi des moyens aériens de l'État a pu être optimisé, et leur mobilisation pour l'identification des navires contrevenants a permis l'amélioration de la réalisation 2008 de l'indicateur.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Parallèlement, il semble que les mesures de répression des auteurs de pollution marine, renforcées depuis 2002 (juridictions spécialisées, déroutement et immobilisation systématique des navires, accroissement considérable des amendes prononcées, en nombre comme en montant) portent leurs fruits en termes de dissuasion. Enfin, le taux de navires contrôlés au titre de l'État du Port (indicateur 1.4) est très satisfaisant pour l'année 2008, la France ayant dépassé ses obligations (25% des navires étrangers à contrôler) avec un taux de 30,28%. Le nombre de contrôles est en progression (+4,6% par rapport à 2008). Ce résultat est le fruit de la mobilisation des inspecteurs habilités, soumis à la double exigence d'un nombre élevé de contrôles et du maintien de leurs compétences professionnelles par la formation. A compter de 2011, des changements de réglementation au niveau européen sur les obligations des Etats en matière de contrôle des navires étrangers en escale dans leurs ports devraient conduire à une révision complète de cet indicateur. OBJECTIF n° 2 : Promouvoir l’emploi maritime par la qualité de la formation et des conditions de travail
 
@@ -5409,7 +5260,6 @@ Commentaires techniques
 Le nombre d’accidents est issu depuis 2008 du fichier Esculape qui permet une inscription individualisée de l’accident au dossier médical du marin. Cette nouvelle base de données prévient les doublons et fiabilise les données. En effet, lors des précédents exercices le recensement des accidents avait lieu au fil des déclarations et de façon non nominative, aussi des doublons étaient possibles.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 171 -->
 
 Concernant les ETP, les données de l’année N-1 n’étant disponibles qu’à compter du mois de mai de l’année N de rédaction du rapport, l’usage était d’utiliser les données N-2 ceci sans préjudice ; les effectifs de marins étant stables. Pour l’année 2008, certains éléments tels la baisse du nombre visites médicales obligatoires ou bien l’impact du plan de sortie de flotte à la pêche laissent à penser que les effectifs ont décru sans pour autant pouvoir confirmer cette idée. Si l’indice brut ne correspond sans doute pas à la réalité, l’indicateur affiché est établit sur la base d‘une moyenne des trois derniers résultats bruts. Aussi, le lissage effectué garantit une qualité d’indicateur satisfaisante. Cependant, il est probable que le résultat 2008 demeure peu comparable aux précédents chiffres communiqués. ANALYSE DES RÉSULTATS
 
@@ -5431,7 +5281,6 @@ Commentaires techniques
 Les données relatives au nombre de marins sont issues depuis 2006 des statistiques du système d'informations maritimes produites par la Direction des affaires maritimes portant sur les marins au commerce de l'Union européenne des 25 (hors marins étrangers et hors marins des territoires d’outre-mer). Le nombre des emplois directs dans le secteur du transport maritime est issu des données DADS (Déclaration Automatisée des Données Sociales) traitées par l'INSEE. Le panel exploité comprend 9 types d'activités relatives au secteur du transport maritime dans la nomenclature NAF 700 (nomenclature d’activités françaises). Les données 2006 relatives au secteur sont définitives, les données 2007 et 2008 sont extrapolées à partir des dernières statistiques NAF disponibles (2006) selon l'évolution du nombre de marins dans la filière.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 3.2 : Nombre de navires de commerce sous pavillon français armés par des compagnies ayant opté pour la taxe au tonnage comparée au nombre total de navires de commerce sous pavillon français
 
@@ -5455,7 +5304,6 @@ L’année 2008 se caractérise par le retournement du marché du transport mari
 Le suivi du nombre de navires battant pavillon français porte uniquement sur les navires de transport de plus de 100 UMS. Ainsi, les statistiques de la flotte de commerce ne prennent pas en compte les navires de la flotte auxiliaire et de service et les navires d'une jauge inférieure à 100 UMS (le nombre total de navires sous pavillon français peut être estimé, toutes catégories confondues à 5 100 unités dont 275 inscrites au RIF). Au 31 décembre 2008, la flotte de commerce, tous registres confondus, comptait 213 navires dont 96 navires inscrits au RIF, 72 navires au registre métropolitain, 6 au registre de Nouvelle-Calédonie, 9 à Wallis et Futuna et 30 en Polynésie Française. Cette flotte se composait de 53 navires pétroliers et gaziers, 95 navires non pétroliers (cargos, rouliers, vraquiers, porte-conteneurs...) et 65 navires à passagers (il n’y a plus aucun navire de la flotte de commerce immatriculé sous le registre des Terres Australes et Antarctiques Françaises). 11 navires neufs sont entrés en flotte en 2008 et 9 sont sortis. La modernisation de la flotte sous pavillon français se poursuit avec un âge moyen s'établissant fin 2008 à 6,9 ans contre 7,3 ans fin 2007, faisant de la flotte française une des plus récentes et des plus modernes du monde. Le tonnage global de la flotte de commerce régresse légèrement avec 5,86 millions d'unités de jauge brute (-0,3% après une progression de 0,5 % en 2007) et sa capacité d'emport est désormais de 7,56 millions de tonnes de port en lourd (-0,1%). Cette faible progression résulte notamment pour partie de l'abandon, à la demande de la Commission européenne, du régime fiscal de l’article 39CA, très favorable à l'investissement, et de la mise en place par la loi de finances rectificative pour 2006 d'un nouveau dispositif (article 39C du CGI) moins attractif pour les investisseurs. Par ailleurs le classement du registre RIF parmi les « pavillons de complaisance » par la Fédération internationale des transports (ITF) à la demande des syndicats de marins français pèse toujours sur le rythme des immatriculations de nouveaux navires à ce registre. Les solutions permettant de radier le RIF de la liste IFT sont recherchées. Enfin, la crise frappant le transport maritime a conduit certains armateurs à réviser leurs commandes ou à négocier le report de livraisons de navires. Navires sous le régime fiscal forfaitaire de la taxe au tonnage
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 173 -->
 
 Sur la base de la liste des armements ayant opté pour la taxe au tonnage communiqué par la direction générale des impôts (DGI), le nombre des navires bénéficiant du régime fiscal de taxe au tonnage était de 122 à fin 2008 contre 100 fin 2007, soit 57 % de la flotte de transport sous pavillon français de plus de 100 UMS. Il ne comprend ni les navires de la flotte auxiliaire et de service, ni les navires d'une jauge inférieure à 100 UMS, ni la flotte exploitée par des armements sous pavillon français tiers (ces derniers se maintenant autour de 500 unités fin 2008) également éligibles à ce mode de taxation (dans les limites fixées par les orientations C(2004)-43 des orientations communautaires relatives aux aides d'Etat au transport maritime). Ces données sont toutefois partielles, le recensement effectué par la DGI des entreprises ayant opté pour la taxe au tonnage n'étant pas encore exhaustif. OBJECTIF n° 4 : Mieux contrôler les activités maritimes et en particulier la pêche
 
@@ -5476,7 +5324,6 @@ Commentaires techniques
 Le taux d’infraction constaté dans le contrôle des pêches rapporte le nombre de procès verbaux de constatation d'infractions dressés au nombre total de contrôles au titre de la police des pêches effectués auprès des professionnels, des plaisanciers ou des pêcheurs à pied. Un même  procès verbal peut constater plusieurs infractions commises par le contrevenant. Les contrôles au titre de la police des pêches sont réalisés en mer, au débarquement, et à terre, auprès de l'ensemble de la filière de commercialisation du produit de la pêche. Ils sont régulièrement accompagnés d'autres types  de contrôle à bord du navire (sécurité, etc.).
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et affaires maritimes Programme n° 205 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -5506,7 +5353,6 @@ Les données sont collectées par l’intermédiaire de l’outil de contrôle d
 - services opérationnels de sécurité et de sûreté maritimes : CROSS, CSN, signalisation maritime ;
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 205 Sécurité et affaires maritimes 175 -->
 
 - le BEA Mer ;
 
@@ -5527,7 +5373,6 @@ Les données sont collectées par l’intermédiaire de l’outil de contrôle d
 Les résultats observés sur cet objectif restent stables, alors même que l'indicateur gagne progressivement en fiabilité, grâce à une méthodologie mieux partagée pour l'utilisation de l'outil déclaratif. Certaines structures ont également plus participé à l'exercice. Ainsi, à la lumière de la réalisation 2008, le résultat 2007 apparaît comme manquant d'exhaustivité au niveau de la collecte des données : l'ensemble des ETP oeuvrant pour le programme « Sécurité et affaires maritimes » n'a pu être retracé en totalité, le système étant fondé sur un outil déclaratif. Le résultat 2008 est de préférence à rapprocher de celui de 2006 pour permettre la comparaison. La diminution du nombre total d’ETP attribués au programme « Sécurité et affaires maritimes » résulte du rendu d’emploi réalisé en 2008, de l’existence de postes non pourvus, ainsi que du temps consacré par les agents à des missions relevant d’autres programmes. L’évolution différenciée en matière d’effectifs affectés à des missions opérationnelles ou de gestion administrative est le résultat de la priorité donnée au remplacement des postes opérationnels, au détriment des fonctions support. A moyen terme, la cible des ¾ de personnels opérationnels est maintenu, l'impact global des réorganisations à venir sur la proportion d'ETP opérationnels n'a pas été estimé pour le moment, même si l’on peut penser que la mutualisation des fonctions support nécessitera la révision de la cible.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5568,7 +5413,6 @@ Au titre des reports de l’exercice précédent, le programme a perçu :
 - 3,95 M€ en CP au titre des reports des crédits budgétaires Le dispositif de l'aide sociale d'urgence aux marin-pêcheurs (40 M€ en AE=CP) a été financé par le décret d'avances du 27 juin 2008 pour 37,8 M€ en AE et 33,6 M€ en CP, qui a été complété par la mobilisation d'une partie de la réserve de précaution à hauteur de 2,2 M€ en AE et 6,4 M€ en CP.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 177 -->
 
 Une levée partielle complémentaire de mise en réserve à hauteur de 2,6 M€ en AE et 0,9M€ en CP a été obtenue le 1er décembre 2008 pour permettre le remboursement aux armements concernés des charges sociales patronales relatives à l'emploi de personnel non marin à bord de navires à passagers soumis à concurrence internationale effective. Le reliquat de mise en réserve a été annulé par le décret d'avances du 28 novembre 2008. FONGIBILITE MISE EN ŒUVRE :
 
@@ -5583,7 +5427,6 @@ Les rattachements de fonds de concours sur le programme « Sécurité et affaire
 - la participation de l'Australie au fonctionnement du système Radarsat 2 de surveillance des pêches par satellite dans les TAAF (0,15 M€ en AE=CP en 2008). En 2008, les rattachements se sont élevés à 3,9 M€ en AE et 4,3 M€ en CP. L'écart à la prévision en CP s'explique par le non-rattachement d'une participation du FEDER sur les travaux menés sur le phare de Cordouan en 2007 pour un montant de 0,4 M€. Cette participation sera dans la mesure du possible recouvrée en 2009.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p178-t170 pages=178 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -5614,7 +5457,6 @@ Les rattachements de fonds de concours sur le programme « Sécurité et affaire
 Le programme « Sécurité et affaires maritimes », constitué majoritairement de dépenses d’intervention et de fonctionnement, consomme 91% des CP qui lui sont ouverts sur les opérations de l’année en cours. Les dépenses d’investissement réalisées durant l’exercice ont été autant que possible couvertes par des crédits de paiements 2008. Cependant, si la structure du programme rend complexe une résorption rapide du solde des engagements non couverts, la situation au 31 décembre 2008 témoigne de l’effort de maîtrise de ce stock d’autorisations d’engagement.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 179 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -5647,7 +5489,6 @@ Les 14 centres de sécurité des navires (pour les activités au titre de l'Éta
 Pour la métropole, les directions départementales de l'équipement (DDE) et pour l’outre-mer, les directions de l'équipement (DE), en charge de la mise en œuvre de la politique de signalisation maritime, avec le support du Centre d'Etudes Techniques et Maritimes et Fluviales (CETMEF), disposent de crédits dits de fonctionnement technique dans le cadre des BOP déconcentrés, du BOP outre-mer et du BOP Stratégie du programme SAM, qui permettent, outre le fonctionnement des structures support (ateliers, magasins, centres d'exploitation et d'intervention, engins nautiques et terrestres), la réalisation des travaux de maintien en capacité opérationnelle des établissements de signalisation maritime (ESM). La dotation en LFI pour le renouvellement et l'entretien des ESM, des engins nautiques et des moyens supports était de 5,19 M€ en AE et CP. Les fonds de concours versés par des tiers, soit pour participer au financement des ESM, qui font partie du domaine public maritime de l'État, soit pour des prestations réalisées grâce aux moyens nautiques spécifiques des services, constituent toujours une part importante du budget (l'apport équivaut à 53 % des crédits ouverts aux services au titre des fonds du Trésor dans le cadre des BOP déconcentrés de métropole et du BOP outre-mer). En 2008, 2,19 M€ de fonds de concours ont été perçus et distribués, contre 2,06 M€ prévus en LFI 2008.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p180-t168 pages=180 -->
 - **Titre** : La décomposition des dépenses réalisées (7,08 M€ en AE, et 8,32M€ en CP) en 2008 est détaillée pour les CP dans le tableau suivant :
@@ -5681,7 +5522,6 @@ Ce service a vocation à réaliser des expertises traduites dans une vingtaine d
 En matière de sécurité maritime, l’exercice 2008 a connu de profondes et importantes modifications entre la programmation et sa réalisation, sa consommation s’en est trouvée très inférieure à la prévision, surtout en CP (7,96 M€ en AE et 1,94 M€ en CP). En effet, il avait notamment été prévu de réaliser des investissements à caractère technique (VHF, MHF, NAVTEX, ASN) pour un total de 4,2 M€ en AE et 5,34 M€ en CP et immobilier (pour 2,13 M€ en AE et 2,33 M€ en CP). Sur le plan des investissements techniques, des difficultés liées à une recherche de garantie d'efficacité à long terme et d’interopérabilité des dispositifs ont causé de nombreux retards. La concrétisation du programme VHF a ainsi été réduite à des études préliminaires (0,24 M€ en AE et 0,16 M€ en CP), les programmes NAVTEX et ASN sont repoussés en 2010 et la notification tardive du marché MHF a conduit à consommer uniquement l’enveloppe prévue en AE, soit 0,21 M€. Dans ce contexte, un effort de réorientation de la programmation sur des investissements immobiliers a été mené. Les marchés de rénovation du CROSS Gris-Nez ont induit une consommation de 3,13 M€ en AE et 0,22 M€ en CP. Ces travaux lourds permettront à terme une efficacité accrue du dispositif par la création d’un poste de commandement polyvalent et adapté à l’usage de technologies modernes ainsi que la mise à disposition de locaux de vie plus adaptés à la vie en quart des agents du CROSS. Des travaux ont également été conduits dans le CROSS Jobourg (0,3 M€ AE=CP) ; le CROSS Etel, La Garde et Corsen ont aussi bénéficié de travaux de gros entretien (0,6 M€ en AE et 0,3 M€ en CP).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 181 -->
 
 1 M€ en AE a été consommé pour le maintien en conditions opérationnelles des CROSS (les CP ont par la suite été consommés en fonctionnement). Les investissements sous-traités ont été réalisés à hauteur de 0,45M€ en AE et 1,35 M€ en CP ; cette sous-exécution est essentiellement due aux difficultés d’établissement de cahiers des charges co-rédigés et acceptables, en termes de rentabilité et d'efficacité pour les deux parties prenantes. Enfin, des investissements dans les systèmes informatiques ont également été réalisés à hauteur de 0,78 M€ en AE et 0,95 M€ en CP. Les informations fournies par les différents systèmes financiers font apparaître un delta (+1,25 M€ en AE et -1,34 M€ en CP). Ce delta est imputable aux paramètres pris en compte dans les différents systèmes dont l’organisation présente quelques marges de progression identifiées. Contrôle des navires :
 
@@ -5707,7 +5547,6 @@ Les directions départementales de l'Équipement (DDE) et directions de l'Équip
 Plus précisément, au sein du BOP Stratégie, les mandatements au CETMEF en autorisations d’engagement et en crédits de paiement ont servi notamment aux achats correspondants aux différents types d’opérations décrites dans le tableau suivant.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p182-t128 pages=182 -->
 - **Titre** : Prévisions Réalisations
@@ -5750,7 +5589,6 @@ Le montant des transferts aux collectivités territoriales (0,02 M€ en AE et 1
 - à des dépenses liées au fonctionnement de la station LORAN C des Iles Féroé versées au Danemark (0,4 M€ en AE et 0,29 M€ en CP soit respectivement 4 et 3 trimestres de fonctionnement) ; ces dépenses de fonctionnement ont été imputées par erreur sur des dépenses d'intervention.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 183 -->
 
 <!-- tableau id=p183-t160 pages=183 -->
 - **Titre** : ACTION n° 02 : Gens de mer et enseignement maritime
@@ -5784,7 +5622,6 @@ Les consommations de crédits sur l'action « gens de mer et enseignement mariti
 Des dépenses d'investissement à hauteur de 0,08 M€ avaient été budgétisées dans la perspective de travaux de mise en sécurité dans les Ecoles Nationales de la Marine Marchande (ENMM). Dans ce cadre, un complément de subvention de 0,03 M€ a été attribué à l'ENMM de Marseille, intégré dans la subvention de fonctionnement (classée en dépense d'intervention) avec un fléchage. Les autres investissements prévus n’ont pas été réalisés en 2008 à la suite d’un arbitrage interne au bénéfice de la subvention de fonctionnement des ENMM. Le montant négatif (-814 € en AE) correspond à un retrait d’affectation réalisé par la DRAM Pays de Loire. Le montant de 476 € correspond à des dépenses de fonctionnement du service de santé des gens de mer comptabilisées en investissement.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p184-t150 pages=184 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5800,7 +5637,6 @@ Des dépenses d'investissement à hauteur de 0,08 M€ avaient été budgétisé
 Les dépenses de « transferts aux ménages », 42,33M€ en AE et 42,55 M€ en CP, concernent les bourses versées aux élèves des lycées professionnels maritimes (LPM), des ENMM, les aides versées aux marins au titre des cessations anticipées d'activité (CAA) et des allocations compensatrices de revenus (ACR) au commerce et à la pêche ainsi que l’aide sociale d’urgence aux marins pêcheurs débloquée suite à la forte hausse des produits pétroliers au printemps 2008. Les bourses versées aux élèves des lycées professionnels maritimes et des écoles de la marine marchande répondent à une logique de guichet. L'exécution de ces dépenses a été légèrement inférieure à la prévision du PAP 2008 (0,93 M€ en AE et 1,13 M€  en CP contre 1,45 M€ initialement budgétisé), la différence entre AE et CP correspond à l’erreur d’imputation décrite dans la partie fonctionnement. Les dépenses réalisées au titre des CAA et ACR pêche ont été de 0,1 M€ (AE=CP)  et de 1,27 M€ (AE=CP) au titre des CAA commerce. Enfin, en 2008, le programme a été mobilisé exceptionnellement pour la mise en œuvre de l’aide sociale d’urgence aux marins pêcheurs. Ce plan d’aides destinées aux ménages de 40 M€ a été financé par une levée partielle de la réserve du programme (2,2 M€ AE et 6,4 M€ CP) ainsi que par un décret d’avance de 37,8 M€ en AE et 33,6M€ en CP. En raison de la diminution du prix des produits pétroliers au second semestre 2008, seuls 13 M€ ont été consommés sur l’enveloppe initiale. Les transferts aux entreprises correspondent à une participation de l'Etat au remboursement des frais de transports et à la prise en charge des élèves des ENMM embarqués sur des navires en supplément d'effectifs, pour la réalisation des stages obligatoires. Le montant de la subvention octroyée à ce titre à Armateurs de France a été réajusté en début d'exercice ; en effet les créations de nouvelles classes n’ont pas eu de conséquences sur l’exercice budgétaire 2008 dans la mesure où les embarquements n’ont pas lieu dès le premier trimestre de l’année scolaire ; la dépense s’est donc limitée à 0,195 M€ en AE=CP. Les subventions aux collectivités territoriales concernent principalement les LPM en tant qu'établissements publics rattachés à celles-ci. Suite à un arbitrage en cours de gestion les subventions ont été ramenées à un total de 2,06M€ en AE=CP pour 2008. Les subventions aux autres collectivités, 4,24 M€ en AE et 4,22 M€ en CP, concernent les subventions pédagogiques versées aux ENMM (2,03 M€ contre 1,850 M€ prévu initialement), aux établissements d'enseignement secondaire agréés (0,99 M€ en AE et 0,965 M€ en CP), au centre national pour l'aménagement des structures des exploitations agricoles (CNASEA) lié par convention à l'Etat pour la rémunération des stagiaires de la formation maritime continue (1,1 M€) ainsi que diverses subventions aux associations du domaine public maritime et aux syndicats (0,09M€). L'écart entre la prévision initiale et l'exécution finale s'explique notamment par l'effort important qui a été engagé en faveur des ENMM.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 185 -->
 
 <!-- tableau id=p185-t147 pages=185 -->
 - **Titre** : ACTION n° 03 : Flotte de commerce
@@ -5833,7 +5669,6 @@ L’exécution sur cette action s’est avérée légèrement supérieure (75,77
 - Le remboursement des charges sociales des non-marins (remboursement à 100% des dépenses constatées au titre de l’année précédente) s’élève à 4,363 M€, pour un montant prévu en LFI de 4,93 M€.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p186-t147 pages=186 -->
 - **Titre** : ACTION n° 04 : Action interministérielle de la mer
@@ -5874,7 +5709,6 @@ L'exécution sur cette sous-action diffère de la LFI 2008 à la fois sur les mo
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 187 -->
 
 0,23 M€ en AE=CP ont été dépensés sur cette sous-action : 0,13 M€ en AE=CP pour le marché passé avec l’Imprimerie Nationale pour l’impression des permis plaisance et 0,1 M€ en AE=CP pour l’organisation des examens théoriques relatifs au permis de conduire les navires de plaisance à moteur (déplacements d’inspecteurs, achats de matériel). Le développement informatique pour l’intégration du permis fluvial dans le système gérant le permis mer prévu au PAP 2008 a été réalisé à hauteur de 0,65 M€ en CP imputé sur l'action 5. Polmar-Terre :
 
@@ -5901,7 +5735,6 @@ Au total 0,5 M€ en AE et 0,738 M€ en CP ont été consommés sur les 0,77 M�
 0,89 M€ en AE et 1,19 M€ en CP étaient prévus en LFI sur cette sous-action. 2,04 M€ en AE et 2,47 M€ en CP ont été consommés. L’origine de cet écart réside principalement dans l’imputation de 1,8 M€ en AE et 1,7 M€ en CP de dépenses liées au système Radarsat 2 en investissement, plutôt qu’en fonctionnement comme cela avait été prévu en LFI. Les investissements consacrés au dispositif de contrôle et de surveillance en 2008 ont eu pour finalité de poursuivre l’effort d’amélioration du dispositif, afin notamment de prendre en compte les priorités fixées à la France par l’Union européenne.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les dépenses relatives aux systèmes d’information ont été réalisées à hauteur de 0,4 M€ en AE=CP conformément à la LFI pour le financement des programmes ALIDADE et VMC/VMS (suivi satellite de la flotte de pêche). Ces développements informatiques permettront à terme l’application optimale de la réglementation communautaire relative au régime des pêches maritimes (identification, positionnement des navires, bases de données de contrôle, droits de pêche, etc.) afin notamment de renforcer la coordination et d'améliorer le ciblage des contrôles. 0,05 M€ en AE et 0,19 M€ en CP ont été correctement imputés sur cette action ; 0,35 M€ en AE et 0,21 M€ en CP ont été imputés sur l’action 5 en fonctionnement. Deux projets d'équipement des moyens nautiques ont également été réalisés en 2008, pour un montant total de 0,06 M€. Le renouvellement des moyens légers semi-rigides s'est poursuivi pour atteindre un niveau d’exécution (0,26 M€ en CP) légèrement inférieur à la LFI (0,39 M€ en CP) :
 
@@ -5939,7 +5772,6 @@ La dotation Polmar-Terre prévue par la LFI 2008 en investissement, qui relève 
 La consommation sur achats centralisés est bien inférieure à la prévision en raison d’aléas liés à la procédure de commande publique (marchés infructueux et contentieux divers). 0,4 M€ en CP n’ont ainsi pu être dépensés. En raison de difficultés diverses liées au calendrier budgétaire et aux réorganisations de services, les montants consommés par les DDE ont été inférieurs à la prévision.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 205 Sécurité et affaires maritimes 189 -->
 
 <!-- tableau id=p189-t150 pages=189 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5977,7 +5809,6 @@ L’existence de dépenses sur ce titre, non prévue, correspond aux réalisatio
 5,65 M€ en AE et 4,87 M€ en CP ont été consommés sur les BOP déconcentrés. Ces crédits permettent le fonctionnement courant des services déconcentrés des affaires maritimes. La différence entre AE et CP correspond à des dépenses liquidées sur des actions opérationnelles. 0,9 M€ en AE=CP a été consacré au fonctionnement de l’Ecole –Centre de formation des affaires maritimes ainsi qu’aux formations initiales et continues au profit des agents des services déconcentrés des affaires maritimes. 1,8 M€ en AE=CP a permis le fonctionnement et le développement des études informatiques réalisées par la sous-direction des systèmes d’information maritimes. 1,65 M€ en AE=CP a été dédié au fonctionnement des services centraux et au fonctionnement centralisé pour le compte des services déconcentrés des affaires maritimes. Par ailleurs, 1,8 M€ en AE et 2,2 M€ en CP représentant des développements informatiques sur les actions opérationnelles, et budgétés comme tels, ont été en exécution consommés sur l’action 5.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et affaires maritimes Programme n° 205 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p190-t150 pages=190 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5991,7 +5822,6 @@ L’existence de dépenses sur ce titre, non prévue, correspond aux réalisatio
 1,07 M€ en AE et 0,5 M€ en CP ont été mobilisés pour la réalisation de travaux de pérennité des ouvrages immobiliers et l’engagement des travaux de la DDAM de Sète. Les investissements informatiques ont représenté 0,13 M€ en AE et 0,07 M€ en CP. L’écart entre prévision et exécution s’explique principalement par l’imputation de dépenses prévues en fonctionnement en investissement, et également par le financement en gestion de petits investissements dans les services déconcentrés (véhicules, matériel réseau, etc.). 0,12 M€ correspondent à des investissements informatiques réalisés en services déconcentrés.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 191 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6076,7 +5906,6 @@ PÊCHE ET DÉVELOPPEMENT DURABLE
 PÊCHE ET DÉVELOPPEMENT DURABLE
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p192-t184 pages=192 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -6121,7 +5950,6 @@ La répartition des crédits de personnel inscrits sur l’action « Soutien au 
 Le montant global des déversements internes est proche de la prévision réalisée au PAP 2008 (8,93 million d’euros déversés contre 8,74 prévus initialement). Le volume global de l’écart à la prévision 2008 (31,5 millions d’euros) correspond essentiellement au décret d’avances relatif au financement du dispositif d’aide sociale d’urgence à destination des marins-pêcheurs (33,6 millions d’euros en CP). Les écarts constatés sur les actions résultent de différences entre prévision et exécution budgétaire, dont la partie JPE fait état. Les écarts constatés dans la répartition de la ventilation interne entre les actions résultent des réalisations en termes de développements informatiques, dont le montant s’est avéré supérieur à la LFI. DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 193 -->
 
 <!-- tableau id=p193-t219 pages=193 -->
 | Intitulé de l’action | Exécution 2008 après ventilation interne | Ventilation externe (entre programmes) | Exécution 2008 après ventilation externe › Dépenses complètes | Écart à la prévision 2008 | Écart à l’exécution › 2007 |
@@ -6162,7 +5990,6 @@ Ventilation des crédits reçus du programme ministériel de soutien « Conduite
 - l’action « Personnels œuvrant pour le programme Conduite et pilotage des politiques de l’écologie, de l’énergie du développement durable et de l’aménagement du territoire » : elle porte les crédits de personnel de l’ensemble des agents (administration centrale et services déconcentrés). Enfin, se déverse sur le programme « Sécurité et affaires maritimes» la masse salariale correspondante, inscrite sur une action 11 dédiée « Personnels œuvrant pour les politiques du programme " Sécurité et affaires maritimes ". Les effectifs oeuvrant pour les programmes « régime de retraite et de sécurité sociale des marins »(197) et « Économie et développement durable de l’agriculture, de la pêche et des territoires »(154) sont inclus dans ce déversement, et sont ensuite ventilés vers ces programmes à partir du programme « Sécurité et affaires maritimes ». La ventilation par action du programme « Sécurité et affaires maritimes » des crédits provenant du programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire » s’effectue en fonction des ETP de chacune des actions du programme « Sécurité et affaires maritimes », ainsi que des ETP consacrés aux programmes 197 et 154.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLR 2008 -->
 
 - Ventilation des crédits de soutien vers le programme « Régimes de retraite et de sécurité sociale des marins » : Les crédits de fonctionnement des services des affaires maritimes inscrits sur le programme « Sécurité et affaires maritimes » (et plus spécifiquement les crédits de formation, informatique courant et entretien) se déversent pour partie vers le programme « Régimes de retraite et de sécurité sociale des marins » au prorata des ETP affectés aux services des affaires maritimes qui travaillent pour le compte de l’Établissement National des Invalides de la Marine (ENIM). La masse salariale correspondante est également comprise dans ce déversement.
 
@@ -6181,7 +6008,6 @@ Le montant global du transfert en provenance du programme « Conduite et pilotag
 Outre le déversement en provenance du programme 217, le programme « Sécurité et affaires maritimes » contribue, par l’action en mer et sur le littoral de ses agents, à la politique de contrôle des pêches.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 205 Sécurité et affaires maritimes 195 -->
 
 Cette contribution est retracée : - par le déversement de dépenses soutien positionnées sur le programme « Sécurité et affaires maritimes » au prorata des ETP recensés (2,51 millions d’euros) ; - par le déversement des dépenses de fonctionnement technique et d’investissement consacrés à  cette politique (travaux sur moyens nautiques, coût de la campagne thon rouge en Méditerranée, fonctionnement du système de surveillance par satellite des pêches dans les TAAF, formations spécifiques au contrôle des pêches, etc.), pour un montant total exécuté de 5,425 millions d’euros. La part d’ETP des services déconcentrés des affaires maritimes qui s’est consacrée, durant la gestion 2008, à la gestion de l’aide sociale d’urgence aux marins-pêcheurs n’a pu être prise en compte, aucun outil de mesure n’ayant été développé à cet effet. Les services déconcentrés des affaires maritimes ont mené cette tâche à effectif constant, donc au détriment des autres missions qui leur étaient confiées. Hormis l’incidence du déversement du coût de l’aide sociale d’urgence aux marins-pêcheurs (40 millions d’euros) le volume des déversements en provenance du programme « Sécurité et affaires maritimes » et en faveur de la politique de contrôle des pêches reste stable entre 2007 et 2008. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6210,7 +6036,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et affaires maritimes Programme n° 205 ANALYSE DES COÛTS PLR 2008 -->
 
 #### ANALYSE DES COÛTS COMPLETS
 
@@ -6223,7 +6048,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 # PROGRAMME 225
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2008 Transports aériens Programme n° 225 199 -->
 
 #### PROGRAMME 225
 
@@ -6243,7 +6067,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 <!-- /sommaire -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Transports aériens Programme n° 225 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6256,7 +6079,6 @@ L’identification des coûts complets par action a été réalisée sur la base
 Le programme Transports aériens a pour vocation d’élaborer la politique de sécurité et de sûreté de l’aviation civile et de veiller à ce que le développement du transport aérien se déroule dans un environnement économique équilibré qui préserve le cadre de vie des citoyens. L’analyse des résultats du programme est effectuée à la lumière des événements qui ont marqué l’année 2008. En particulier, la nouvelle situation économique a souligné la forte nécessité d’inscrire la croissance du transport aérien dans une démarche de réflexion prospective et stratégique, afin d’assurer au mieux son développement en harmonie avec différentes contraintes. Ainsi, le programme  2008 a porté sur des actions visant, d’une part, à s’impliquer concrètement sur le terrain pour que son développement soit performant, sécurisé et respectueux de l’environnement et, d’autre part, à maintenir une veille sur l’application de la réglementation en cours et à la faire évoluer. A cet effet, des actions environnementales ont été menées tout au long de l’année, afin de favoriser un modèle de développement conforme aux principes du Grenelle de l’environnement. Sur le terrain, cela s’est notamment traduit par la suppression effective de la file d’attente des dossiers d’insonorisation de logements à Orly intervenue en cours d’année, ou encore par la mise en place de nouveaux plans d’exposition au bruit. Par ailleurs, on a pu constater un respect accru de la réglementation environnementale, notamment en ce qui concerne les créneaux de nuit, lequel s’est concrétisé par une diminution sensible du nombre d’infractions communiquées à l’ACNUSA, ces dernières passant de 750 en 2007 à 585 à fin 2008, soit bien au-delà de l’objectif fixé en début d’année. Cette volonté environnementale s’est également concrétisée au niveau international. La 12ème présidence française du Conseil de l’Union européenne qui s’est achevée en décembre 2008 avait placé les questions relatives au développement durable au cœur de ses priorités. Le paquet Ciel unique, visant à instaurer un système de navigation plus efficace, plus performant et respectueux de l’environnement, a été le dossier phare de cette présidence française. Parmi les temps forts, le sommet européen sur l’aviation et le développement durable qui s’est tenu à Bordeaux en novembre 2008, avec la signature  des accords CLEAN SKY et de la déclaration d’intention  du projet FABEC, le bloc d'espace aérien fonctionnel Europe Central. Parmi les grands défis auxquels est confronté le transport aérien, la qualité de la sûreté dans les aéroports reste un thème majeur. L’assurance d’un haut niveau de fiabilité dans ce domaine est d’ailleurs devenu un enjeu fondamental dans un contexte international de plus en plus difficile. Un travail important a été réalisé au cours de l’année écoulée afin d’aligner les règles françaises sur les normes européennes et de s’assurer de leur application. Cet effort, bien soutenu en 2008, sera poursuivi en 2009. Dans le domaine aéroportuaire, l’année 2007 avait vu la concrétisation d’une réforme profonde de la gestion des aéroports français, avec la décentralisation des aéroports et le changement de leur mode d’exploitation. Cette réforme a été consolidée avec la création le 30 juin 2008 de la société aéroportuaire Nice – côte d’Azur et, en décembre, par l’avis de la commission consultative aéroportuaire sur le contrat de régulation économique de Toulouse. La signature d’un contrat  de régulation économique donne aux sociétés aéroportuaires les moyens de moderniser leur gestion pour la rendre non seulement plus souple, mais également plus exigeante et plus responsable, cela sur une base pluriannuelle et en intégrant des objectifs dans les domaines essentiels de la qualité de service et du développement durable. S’agissant des compagnies aériennes, le programme 2008 avait pour objectif de défendre l’essor des transporteurs français à l’international en les protégeant de pratiques concurrentielles déloyales. A cette fin, l’année 2008 a connu une activité soutenue, laquelle s’est traduite par de nombreuses négociations ayant pour objet la signature d’accords aériens entre la France et les pays tiers.  L’année 2008 a également vu l’entrée en vigueur de la première phase de l’accord libéralisant les relations aériennes entre l’Europe et les États-Unis, et le début des négociations en vue de l’établissement d’une deuxième phase. Un accord du même type a été finalisé avec le Canada et devrait être signé en 2009. Parallèlement à ces actions, la DGAC s’est efforcée de préserver les dessertes liées à l’aménagement du territoire partout où cela se justifiait, tant au plan économique qu’environnemental. En particulier, elle a veillé à ce que l’octroi de subventions réponde à un besoin de désenclavement ne pouvant être satisfait par un mode alternatif, tout en s’assurant que les montants ne soient pas disproportionnés par rapport à l’intérêt pour la clientèle. Ce double objectif a bien été atteint avec, comme conséquence, un montant moyen de l’intervention de l’État pour faire gagner une heure de trajet aux passagers utilisant les liaisons aériennes d’aménagement du territoire  en baisse de 9 € en un an. Enfin, la DGAC a joué un rôle accru de protection vis-à-vis des consommateurs, avec le renforcement des règles européennes notamment relatives aux personnes à mobilité réduite et une augmentation sensible du recours des usagers à la médiation de l’administration. S’agissant de l’amélioration de l’efficacité dans la conduite des enquêtes techniques sur les accidents et les incidents d’aviation civile, le Bureau d’Enquêtes et d’Analyses pour la sécurité de l’aviation civile a clôturé 411 rapports d’accidents et d’incidents d’aviation civile en 2008. Le taux de clôture d’enquêtes dans le délai requis de douze mois à compter de la survenance de l’événement a été amélioré par rapport à l’année précédente et le contrôle interne sur la qualité des résultats des enquêtes renforcé. A compter de 2009, les activités du programme « Transports aériens » ont été rattachées en partie au budget annexe contrôle et exploitation aériens (programme « Transports aériens, surveillance et certification » essentiellement) et en partie au budget général (programmes « Infrastructures et services de transports » et « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire »).
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Transports aériens Programme n° 225 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p202-t188 pages=202 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -6277,7 +6099,6 @@ Le programme Transports aériens a pour vocation d’élaborer la politique de s
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 203 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6328,7 +6149,6 @@ Le programme Transports aériens a pour vocation d’élaborer la politique de s
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6371,7 +6191,6 @@ Le programme Transports aériens a pour vocation d’élaborer la politique de s
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 205 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6391,7 +6210,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p206-t236 pages=206 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6430,7 +6248,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 207 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6477,7 +6294,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Transports aériens Programme n° 225 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p208-t137 pages=208 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -6488,7 +6304,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 225 Transports aériens 209 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -6516,7 +6331,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Transports aériens Programme n° 225 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -6546,7 +6360,6 @@ Action n°04 (5,89%)
 Action n°05 (1,89%)
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 225 Transports aériens 211 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -6563,7 +6376,6 @@ ACTION n° 04 : Enquêtes de sécurité aérienne
 ACTION n° 05 : Autorité de contrôle des nuisances sonores aéroportuaires (ACNUSA)
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6586,7 +6398,6 @@ Pour le calcul de l’indicateur d’une année n, les données de base sont la 
 Les prévisions 2007 avaient été revues à la hausse dans le projet annuel de performances pour 2008 par rapport à celles inscrites dans le projet annuel de performances pour 2007  car le renforcement de la réglementation en 2004 pouvait générer plus d’infractions. Dans les faits, en 2007, le taux de récidive des compagnies aériennes sanctionnées au titre de la réglementation environnementale s'est établi à 9,0 %. Ce chiffre, conforme à la prévision est en nette amélioration par rapport à 2006 où il s'était établi à 18% et témoigne du caractère dissuasif des sanctions mises en places et imposées par l'Autorité de Contrôle des Nuisances Sonores Aéroportuaires (ACNUSA). Il est pratiquement au niveau de l'objectif 2008 de 8,0 %. Le chiffre de 2008 quant à lui ne pourra pas être connu avant juin 2008, compte tenu des calculs complexes nécessaires pour l'établir. Il est rappelé que, dans la mesure où cet indicateur atteint désormais des valeurs basses et où les modalités d'établissement de son calcul ne permettent pas de le connaître lors de la publication du RAP, il a été jugé plus pertinent d'abandonner son suivi dans le PAP 2009 au profit de l’indicateur « Respect de la réglementation environnementale ».
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 213 -->
 
 #### OBJECTIF n° 2 : Améliorer le désenclavement des territoires par le soutien de l’Etat à une desserte aérienne adaptée
 
@@ -6617,7 +6428,6 @@ La baisse du montant moyen de l’intervention de l’État pour faire gagner un
 - La Rochelle-Poitiers-Lyon. Ceci augmente le nombre d’heures gagnées. 2. d’un déficit très inférieur à celui prévu sur la liaison Tarbes-Paris, ce qui a fait diminuer la dépense en 2008. Cet indicateur est supprimé dans le PAP 2009.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 3 : Assurer le respect d’un cadre concurrentiel équitable pour le transport aérien
 
@@ -6664,7 +6474,6 @@ Commentaires techniques
 L’objectif 2008 a été dépassé, malgré le renouvellement quasi complet de l’équipe de négociation au deuxième trimestre 2008. Cet indicateur est supprimé dans le PAP 2009.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 225 Transports aériens 215 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6699,14 +6508,12 @@ Commentaires techniques
 L’indicateur mesure l’influence du BEA sur les actions engagées par les acteurs du milieu aéronautique pour améliorer les conditions de la sécurité aérienne. La directive 94/56 CE du Conseil prévoit que les États membres prennent les mesures nécessaires pour s’assurer que les recommandations de sécurité formulées par l’organisme d’enquête sont dûment prises en compte et, le cas échéant, suivies d’effet. Par application des dispositions de l’article R.731-2 du code de l’aviation civile, le BEA doit disposer d’éléments de réponse relatifs à ses recommandations dans un délai de trois mois (90 jours). D’autres pays, comme les États-Unis, l’Australie ou le Royaume-Uni, ont mis en place des dispositifs similaires associant systématiquement les réponses aux recommandations à leur niveau national.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Transports aériens Programme n° 225 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Sont qualifiés d’actes d’approbation des recommandations de sécurité, les actes de forme écrite attestant de l’existence et du contenu de ces recommandations et ne concluant pas à leur rejet, explicitement ou par silence gardé. Constituent ainsi des actes d’approbation, ceux qui concluent à l’adoption de la recommandation de sécurité avec application immédiate ou différée des mesures de mise en œuvre ou à la prise en compte partielle de la recommandation. Aussi, pour une meilleure information, il est apprécié, en complément, dès 2008, le niveau de prise en compte des recommandations. Ce niveau est estimé à 42% en 2008. Le nombre réduit de recommandations de sécurité émises dans une année rend erratique son taux d’évolution. Ainsi le BEA a émis 8 recommandations de sécurité en 2006, 11 en 2007 et 13 en 2008. ANALYSE DES RÉSULTATS
 
 En 2008, le taux de clôture des enquêtes dans le délai prescrit de douze mois est en nette progression par rapport à 2007 et la prévision est atteinte et dépassée. Si le nombre de rapports d’enquête clôturés en 2008, soit 411 rapports, est inférieur à celui de l’année précédente et a contribué à ce bon résultat, le BEA a profité de cette baisse de charge pour instaurer un contrôle interne plus efficace de la pertinence des résultats de ses enquêtes et un effort d’investigation plus grand porté sur les accidents et incidents de transport public. Le taux de prise en compte des recommandations de sécurité émises par le BEA est supérieur à la prévision en 2008. Le nombre annuel limité de recommandations de sécurité émises chaque année rendant très fluctuant le taux de leur prise en compte, il a été estimé opportun en 2008 d’améliorer l’information des citoyens et du Parlement en déterminant, en complément, le niveau de prise en considération des recommandations du BEA. Ce niveau est estimé à 42% en 2008. Cette information complète la mesure de l’influence de l’action du BACEA sur l’amélioration de la sécurité aérienne. Il convient enfin de rappeler que la mission du BEA ne se mesure pas seulement à l’établissement de recommandations de sécurité mais aussi à la fourniture rapide aux autorités de la DGAC d’informations validées et à sa participation à l’établissement de recommandations de sécurité dans le cadre des enquêtes internationales auxquelles il participe.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 217 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6751,7 +6558,6 @@ En 2008, le taux de clôture des enquêtes dans le délai prescrit de douze mois
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p218-t137 pages=218 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -6802,7 +6608,6 @@ Les personnels du programme 225 « transports aériens » relève de l’autorit
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 219 -->
 
 <!-- tableau id=p219-t113 pages=219 -->
 |  | Principaux facteurs d’évolution de la masse salariale | (en millions d’euros) |
@@ -6827,7 +6632,6 @@ Les personnels du programme 225 « transports aériens » relève de l’autorit
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p220-t170 pages=220 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6856,7 +6660,6 @@ Les personnels du programme 225 « transports aériens » relève de l’autorit
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 221 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6891,7 +6694,6 @@ La JPE prévoyait :
 - 0,2 M€ en AE et CP pour les dépenses de fonctionnement hors GTA, notamment le fonctionnement de l’application de gestion des titres de circulation sur les aérodromes. La consommation est légèrement inférieure à la prévision (- 0,8 M€) et se décompose ainsi : 3,8 M€ pour les loyers des gendarmes (1 000 personnes implantées sur une quarantaine d’aéroports) et 3,8 M€ pour les frais de fonctionnement et l’entretien immobilier, le reste représentant les frais de fonctionnement des administrations, les actions de veille technologique, l’équipement incendie et la gestion des titres de circulation pour l’accès à la zone réservée des aéroports.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### Moyens des services et études
 
@@ -6921,7 +6723,6 @@ La JPE prévoyait :
 Un montant de 2,356 M€ en AE et de 2,306 M€ en CP a été prévu en 2008 pour couvrir les dépenses indivises des fonctions soutien de l’aviation civile. Il s’agit des dépenses effectuées au profit de l’administration centrale et du STAC.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 223 -->
 
 1) Les dépenses indivises de logistiques liées au nombre d’agents
 
@@ -6970,7 +6771,6 @@ AE
 RW : régie de Washington SDF : sous-direction des affaires financières
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 IGAC : inspection générale de l’aviation civile DPAC : direction des programmes de l’aéronautique civile L’écart le plus important en CP concerne la DPAC. Il correspond principalement au report de plusieurs études initialement prévues (0,259 M€) et à une diminution des dépenses de déplacement (0,120 M€). L’écart constaté en CP sur SDF correspond à la prise en charge sur le budget général de dépenses de formation non prévues pour un montant de 0,054 M€ en CP. A cet effet s’ajoute une augmentation de  frais judiciaires de 0,024 M€ en CP et des frais de changement de résidence 0,047 M€  en CP. Il faut noter que les postes frais judiciaires et frais de changement de résidence sont par nature difficilement prévisibles. En AE, l’écart constaté sur l’ensemble des dépenses des unités opérationnelles résulte d’une limitation des engagements liée au basculement des dépenses de soutien sur le budget annexe en 2009.
 
@@ -6994,7 +6794,6 @@ La JPE prévoyait 6,4 M€ AE et 7,8 M€ CP pour des opérations de gros entret
 La JPE prévoyait 2,614 M€ en AE et 1,9 M€ en CP pour les moyens des services et notamment des études visant à contenir les effets environnementaux sur les plates-formes aéroportuaires, des études visant à éclairer les choix pour la réalisation du nouvel aéroport de Notre-Dame des Landes ainsi que des enquêtes auprès de la population et des acteurs du secteur pour compléter et actualiser les outils nécessaires aux réflexions stratégiques.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 225 -->
 
 Le retard pris par le projet de Notre-dame des Landes a entraîné un report des études et sondages prévus : seuls 0,178 M€ ont pu être engagés et mandatés. En ce qui concerne les autres études, les dépenses ont été les suivantes :
 
@@ -7027,7 +6826,6 @@ Les crédits d’investissements dédiés au soutien au programme étaient peu i
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### Avertissement
 
@@ -7059,7 +6857,6 @@ Suite au travail préparatoire aux opérations de bascule, des retraits d’AE o
 - fonctionnement de la direction : les missions effectuées par les agents de la direction de la régulation économique ont été moins nombreuses que prévu. Au vu des restrictions budgétaires et pour anticiper des aléas de fin de gestion identiques à ceux connus en 2007, une enveloppe de 0,12 M€ a été réservée pour les frais de mission en 2008. Celle-ci a été utilisée à hauteur de 0,085 M€. Certains frais de justice sont venus s’ajouter au fonctionnement courant (0,047 M€) alors que d’autres dépenses récurrentes ont été moins importantes qu’en 2007 (0,068 M€). La bureautique a représenté une consommation de 0,036 M€ AE/CP. Au total, la consommation d’AE a été de 0,236 M€ AE et CP pour 2008.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 227 -->
 
 - Etudes : 0,41 M€ AE et 0,408 M€ CP ont été consommés en raison principalement du report de l'étude relative au fret, la priorité ayant été accordée à des travaux préliminaires internes, de l’abandon de l’étude relative à la comparaison des charges air fer compte tenu des évolutions du Grenelle de l’environnement ainsi que d'une légère surévaluation du budget des enquêtes dans la définition des AE.
 
@@ -7093,7 +6890,6 @@ La JPE prévoyait des dépenses informatiques relatives au futur système « sta
 Suite au travail préparatoire aux opérations de bascule, des retraits d’AE ont été effectués sur engagements antérieurs. La consommation réelle d’AE sur l’année 2008 s’élève donc à 19,319 M€ et non à 14,8 M€.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 La JPE prévoyait :
 
@@ -7145,7 +6941,6 @@ Pour certaines périodes d’exploitation, le transporteur n’a pas communiqué
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 229 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7175,7 +6970,6 @@ Suite au travail préparatoire aux opérations de bascule, des retraits d’AE o
 Les dépenses d’investissement concernent des infrastructures aéroportuaires appartenant à l’Etat, exploitées en régie ou dont la gestion est déléguée. Les crédits disponibles ont été abondés en cours d’année par une mesure de fongibilité en provenance de l’action 1 à hauteur de 1 M€ en AE et 1 M€ en CP.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les investissements relatifs aux aéroports en régie directe de l’Etat (Mayotte, Saint-Pierre et Miquelon, Wallis et Futuna, Aix-les-Milles) représentent au total 2,6 M€ en AE : seuls 0,3 M€ d’AE ont pu être consommés en 2008 en raison de l’étalement des travaux, et 1,4 M€ en CP. Ces opérations ont permis de terminer des opérations engagées les années précédentes telles que des mises aux normes diverses sur l’aéroport de Mayotte, l’acquisition d’une balayeuse et la réparation d’une toiture à Saint-Pierre et Miquelon et le réaménagement de l’aérogare et de la zone de fret à Wallis. Un certain nombre d’opérations nouvelles ont également été lancées telles que l’extension d’un hangar et l’acquisition d’un camion de déneigement à Saint-Pierre et Miquelon et la réfection des toitures de l’aérogare à Wallis. Un certain nombre d’investissements sur les aéroports concédés ont été menés pour un montant de 0,439 M€ d’AE et 0,6 M€ de CP. Les opérations sont les suivantes : - la mise aux normes des servitudes aéronautiques à Tahiti-Faa’a, - l’acquisition d’un transformateur électrique à Clermont-Ferrand, - le respect du plan de servitude de l’aéroport de Genève, - le balisage de l’aéroport de Fort de France, - des travaux de piste sur l’aéroport de Cayenne, - la réfection d’un ouvrage hydraulique à Nouméa. Des crédits d’investissement ont également été consacrés à des opérations d’acquisitions foncières. Ces opérations concernent : - l’aéroport de Bâle Mulhouse en application de la convention franco-suisse du 4 juillet 1949 pour un montant de 5,1 M€ en AE et en CP, - des acquisitions foncières effectuées dans le cadre du projet de l’aéroport de Notre-Dame-des-Landes pour un montant de 6,1 M€ en AE et 5,9 M€ de CP. La surconsommation de CP par rapport à la LFI s’explique par la mise en œuvre anticipée de cette première tranche des acquisitions foncières prévue initialement en 2009. Les mesures de fongibilité au sein du BOP (+ 1 M€ en provenance de l’action 1 et + 2,4 M€ en provenance du titre 6) ont participé à son financement. - l’aéroport de Lyon Saint Exupéry dans le cadre de son extension, pour un montant de 0,1 M€ de CP, - diverses acquisitions foncières à Toulouse pour un montant de 0,01 M€ d’AE et 0,1 M€ de CP, Enfin, les études relatives à la construction d’une nouvelle aérogare pour l’aéroport de Mayotte ont été engagées pour un montant de 1,5 M€ en AE. Le fonds de concours relatif aux participations diverses aux études et acquisitions foncières dans le cadre de projets d’extension d’aérodromes était ouvert afin de permettre à l’exploitant de l’aéroport de Lyon Saint-Exupéry de participer à l’abondement de ce fonds. Le fonds de concours n’a pas été abondé en 2008.
 
@@ -7193,7 +6987,6 @@ Les investissements relatifs aux aéroports en régie directe de l’Etat (Mayot
 Suite au travail préparatoire aux opérations de bascule, des retraits d’AE ont été effectués sur engagements antérieurs. La consommation réelle d’AE sur l’année 2008 s’élève donc à 9,2 M€. Les crédits d’intervention recouvrent des subventions d’investissement accordées pour une plate-forme appartenant à une collectivité locale. Ainsi, l’Etat a participé en 2008 conformément à son engagement à la réfection du balisage de l’aéroport de Melun à hauteur de 0,1 M€ de CP.
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 231 -->
 
 Les dépenses d’intervention ont également portées sur des subventions d’investissement pour les aéroports de Guyane ou de Polynésie Française. Ainsi, 0,2 M€ de CP ont été consacrés à la rénovation de l’aérogare de Grand Santi en Guyane, et une première tranche de 0,8 M€ d’AE et 0,04 M€ de CP a été versée dans le cadre de la rénovation de la piste de l’aéroport de Bora Bora en Polynésie Française. Les dépenses d’intervention recouvrent également les subventions accordées dans le cadre des contrats de développement. Ainsi, en 2008, l’application du contrat de développement de la Nouvelle-Calédonie a entraîné la consommation de 2,6 M€ d’AE et 1,2 M€ de CP et celui de Wallis et Futuna (dont une partie est imputée en crédits d’investissement) 0,1 M€ d’AE et 0,1 M€ de CP. Les crédits d’intervention sont également consacrés au remboursement des avances consenties par des gestionnaires d’aérodromes dont la concession est arrivée à échéance. Ainsi en 2008, l’aéroport de Morlaix pour 3,1 M€ d’AE et de CP, et l’aéroport d’Avignon pour 2,5 M€ d’AE et de CP ont fait l’objet d’un remboursement. Enfin, 0,1 M€ en AE et en CP ont fait l’objet d’un paiement au titre de la dotation globale de décentralisation dans le cadre de l’opération de décentralisation de 150 aéroports (loi du 17 août 2004). Le montant des AE non consommées, soit 5,8 M€, correspondent à des crédits affectés aux remboursements d’avances des aéroports de Reims et de Nîmes qui n’ont pu intervenir faute d’accord entre l’Etat et les exploitants. Le montant de CP non consommés, soit 2,4 M€, a fait l’objet d’une mesure de fongibilité avec les crédits d’investissement afin de mettre en œuvre le paiement des acquisitions foncières du projet de l’aéroport de Notre-Dame-des-Landes. ACTION n° 04 : Enquêtes de sécurité aérienne
 
@@ -7221,7 +7014,6 @@ Une mise en réserve préventive de 6% des crédits de fonctionnement en début 
 - une consommation inférieure aux prévisions principalement en matière de communications téléphoniques pour 0,1M€, Par ailleurs, 0,2 M€ environ correspondant aux AE non consommés constituent le reste des CP non consommés.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Transports aériens Programme n° 225 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7256,7 +7048,6 @@ Le disponible, gel de précaution déduit, s’est élevé à 0,8 M€. Cette so
 Les crédits de fonctionnement disponibles, gel de précaution déduit, se sont élevés à 0,4 M€ en AE et CP. Le montant des crédits de fonctionnement courant de l’ACNUSA (déplacements, matériels et fournitures de bureau, reprographie, télécommunications, frais de correspondance,  informatique, frais de représentation, formation, location de salle, etc) a été moins élevé qu’estimé initialement : 0,1 M€, soit 8 000 euros en moyenne par personne pour un total de 10 ETP et 7 membres. Outre les dépenses courantes, cette somme a permis le renouvellement d’une partie du parc informatique et l’évolution de programmes informatiques utilisés par l’ACNUSA pour le suivi des trajectoires aériennes.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 225 Transports aériens 233 -->
 
 L’ACNUSA ayant décidé de se défendre elle-même devant le Conseil d’Etat et le paiement des éventuels frais irrépétibles ne s’imputant pas sur cette action, seules les dépenses concernant une convention de conseil juridique ont été maintenues (0,04 M€). En revanche, l’ACNUSA a mis en œuvre, à hauteur de ses prévisions :
 
@@ -7273,7 +7064,6 @@ L’ACNUSA ayant décidé de se défendre elle-même devant le Conseil d’Etat 
 Les dépenses d’investissement annoncées (0,1 M€ en AE) ne sont pas des engagements effectués par l’ACNUSA qui ne dispose pas de crédits de titre 5 en LFI. Il s’agit d’une erreur d’imputation effectuée au niveau local.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Transports aériens Programme n° 225 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7351,7 +7141,6 @@ aéroportuaires ( ACNUSA )
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 225 Transports aériens 235 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -7391,7 +7180,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Transports aériens Programme n° 225 ANALYSE DES COÛTS PLR 2008 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -7422,7 +7210,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 # PROGRAMME 170
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2008 Programme n° 170 Météorologie 239 -->
 
 #### PROGRAMME 170
 
@@ -7442,7 +7229,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /sommaire -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Météorologie Programme n° 170 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7455,7 +7241,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 L’année 2008 marque la dernière année du contrat d’objectifs conclu en 2004 entre Météo-France et l’Etat. Elle a vu se concrétiser, conformément au calendrier prévu, une de ses principales réalisations attendues : la mise en service opérationnel d’une première version du nouveau système de prévision numérique AROME. Avec sa résolution de 2,5 km sur la France au lieu de 10 km, avec une capacité d’assimiler des données issues du réseau radar, l’exploitation d’AROME apportera des éléments réellement nouveaux pour améliorer la prévision et le suivi des phénomènes météorologiques extrêmes (orages, tempêtes, brouillard, neige…), elle contribue à la réalisation des objectifs du Grenelle Environnement en matière des risques naturels. Dans un autre registre, le renouvellement du site internet de l’établissement intervenu à la fin de l’année constitue une autre grande réussite de l’exercice. Ces actions s’ajoutent à celles déjà menées à bien au cours des années précédentes : notamment l’extension de la couverture du réseau de radars hydro-météorologiques et le renforcement des capacités d’observation, le renouvellement du supercalculateur, la certification du système de management de la qualité de Météo-France selon la norme ISO 9001, la certification de conformité aux règlements du Ciel Unique Européen des services rendus à la navigation aérienne et les simulations climatiques réalisées pour le quatrième rapport d’évaluation du Groupe Intergouvernemental d’Experts sur le Climat (GIEC), publié en 2007. Les résultats positifs des indicateurs de performances, qui montrent que le système de prévision de Météo-France et sa recherche se maintiennent au meilleur niveau mondial attestent de la bonne réalisation des objectifs du contrat, même si le niveau des recettes commerciales n’est pas au rendez vous fixé. Il faut enfin mentionner que ces actions ont pu être menées en respectant la trajectoire de réduction des effectifs prévue et en maîtrisant les coûts au-delà du cadre fixé par le contrat d’objectifs conclu entre l’État et Météo-France, qui prévoyait un financement déjà en réduction de 0,3% par an en euros constants de la subvention versée par l’État. Mais l’année 2008 restera d’abord celle au cours de laquelle l’établissement a adopté de nouvelles orientations stratégiques et défini les conditions de mise en œuvre du resserrement de son réseau d’implantations territoriales, décidé par le Comité de Modernisation des Politiques Publiques en tenant compte des recommandations de la Cour des comptes et des commissions des finances des deux assemblées. Ces orientations visent dans un cadre budgétaire contraint à dégager les ressources nécessaires au maintien de l’excellence technique de Météo-France et de sa capacité à répondre aux enjeux du développement durable et aux besoins des usagers institutionnels, du secteur aéronautique, des professionnels et du grand public, qui attendent des services toujours plus évolués à des coûts réduits.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 170 Météorologie 241 -->
 
 <!-- tableau id=p241-t189 pages=241 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -7477,7 +7262,6 @@ L’année 2008 marque la dernière année du contrat d’objectifs conclu en 20
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7514,7 +7298,6 @@ L’année 2008 marque la dernière année du contrat d’objectifs conclu en 20
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 170 Météorologie 243 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7545,7 +7328,6 @@ L’année 2008 marque la dernière année du contrat d’objectifs conclu en 20
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Météorologie Programme n° 170 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p244-t236 pages=244 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7563,7 +7345,6 @@ L’année 2008 marque la dernière année du contrat d’objectifs conclu en 20
 (*) y.c. FDC et ADP
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 170 Météorologie 245 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7584,7 +7365,6 @@ Action n°01 (94,57%)
 Action n°02 (5,43%)
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Météorologie Programme n° 170 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -7609,14 +7389,12 @@ Les crédits inscrits sur le programme assurent le financement de la recherche e
 - la recherche, qui est essentielle pour améliorer la qualité des prévisions qui sont réalisées quotidiennement et pour mieux appréhender le changement climatique et ses conséquences. Au-delà de ses activités vers le grand public, Météo-France intervient ainsi en faveur des services de l’État en charge des transports (maritimes, terrestres et aériens), de la sécurité civile, de la prévention des risques naturels, de la défense nationale et de la sécurité nucléaire. Météo-France est par ailleurs l’opérateur en charge des services météorologiques à l’aéronautique civile. Ces prestations aéronautiques (un peu moins d’un quart du budget de l’établissement) sont notamment financées par le budget annexe « Contrôle et exploitation aériens », au niveau du coût du service rendu. Il exerce enfin une activité commerciale auprès des professionnels et du grand public qui représente un peu moins de 15% de ses ressources. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 170 Météorologie 247 -->
 
 ACTION n° 01 : Observation et prévision météorologiques
 
 ACTION n° 02 : Recherche dans le domaine météorologique
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7656,7 +7434,6 @@ Commentaires techniques
 L’accroissement des contributions des établissements publics au financement des charges de pensions de l’Etat (CAS Pensions), engagé depuis 2007 a considérablement modifié l’évolution initialement attendue de cet indicateur (décroissance de 0,3 unité par an depuis l’indice 100 en 2005 jusqu’à une cible de 99,1 en 2008). L’accroissement de ces charges de pensions étant en effet supérieur aux gains de productivité réalisés l’indice devrait en effet désormais connaître une croissance régulière jusqu’à ce que ces contributions soient stabilisées. Le même effet se produit sur le second sous- indicateur dont une progression était attendue et qui devrait au final décroître de façon régulière. Le dernier sous-indicateur qui mesure l’évolution de la marge dégagée dans les échanges avec les filiales progresse quand ceux-ci se développent.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 249 -->
 
 #### INDICATEUR 1.3 : Taux de fiabilité des prévisions météorologiques publiées par Météo-France (bulletins départementaux pour le lendemain, prévisions sur la France à 3 et 7 jours, bulletins marine)
 
@@ -7678,7 +7455,6 @@ Le taux de fiabilité à 3 jours de la prévision au niveau national est la prop
 Les performances atteintes en 2008 en matière de fiabilité des prévisions météorologiques sont en amélioration par rapport à 2007 et conformes aux objectifs visés. S’agissant en revanche de l’indicateur de productivité, celui-ci évolue de façon négative, les gains de productivité réels de l’établissement mis en évidence par l’évolution de la trajectoire d’emplois et par celle des dépenses étant plus qu’absorbées par l’évolution des charges de pensions. En matière de prévision numérique, l’année 2008 a principalement été marquée par l’installation de deux nouvelles versions du système de prévision numérique de Météo-France et la mise en service opérationnel, en décembre, du modèle AROME de prévision à maille très fine (2,5 Km), tirant ainsi pleinement parti du nouveau supercalculateur de Météo-France et permettant une augmentation de la résolution du système de prévision numérique et l’utilisation d’un plus grand nombre d’observations. La qualité du modèle ARPEGE à 48 h d'échéance s’est encore améliorée, comme le montre la diminution de 3,5% de l’erreur sur l’ensemble de l’année. L’objectif pour 2008 de 16,5 m d’écart a donc été dépassé, la performance (16,3 m) se situant au-dessus de celle atteinte en 2007. On peut noter également qu’ARPEGE maintient sa position dans le peloton de tête au niveau mondial des modèles de prévision numérique des services météorologiques nationaux, en deuxième position derrière celui du CEPMMT et avec un écart important avec la moyenne des différents modèles (19,6 m). Le taux de fiabilité des prévisions départementales pour le lendemain reste stable en 2008, et conforme à l’objectif. Le taux de fiabilité à 3 jours de la prévision au niveau national a atteint 83% en moyenne en 2008, se situant au niveau de l’objectif. La baisse de 3% par rapport à 2007 est essentiellement liée à la prévisibilité moindre rencontrée en 2008 mais le niveau de l’indicateur reste élevé. Enfin, l’indicateur du taux de fiabilité à 7 jours de la prévision de niveau national augmente de 2% pour atteindre 54%, ce qui est au-dessus de la cible 2008.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 2 : Améliorer la prévention des risques d’origine météorologique
 
@@ -7702,7 +7478,6 @@ Depuis 2006 l’anticipation de la vigilance est évaluée à l’échelle dépa
 Il convient de mentionner en préalable que, depuis décembre 2007, un nouveau critère de vigilance « pluie-inondation » a remplacé et étendu la vigilance « fortes précipitations » en intégrant les conséquences des pluies, c’est-à-dire les inondations. Cette vigilance « pluie-inondation » est produite en coopération avec le Service Central d’Hydrométéorologie et d’Appui à la Prévision des Inondations (SCHAPI) du MEEDDAT, Météo-France traitant la partie « pluies » et le SCHAPI la partie « inondations ». Les indicateurs de performance présentés dans ce rapport ne prennent pas en compte les épisodes « inondations » correspondant à une mise en vigilance par le seul SCHAPI. Au cours de l’année 2008, Météo-France a géré 49 épisodes de vigilance orange et un épisode de vigilance rouge à l’échelle nationale, soit 50 épisodes, correspondant à 86 journées distinctes de vigilance avec au moins un département en situation orange ou rouge. Sur ces épisodes, 6 correspondaient à une mise en vigilance « inondation » par le seul SCHAPI, y compris la vigilance rouge du 3 novembre, liée à la propagation d’une onde de crue sans rapport direct avec les précipitations prévues sur les départements concernés. A périmètre constant, le nombre d’épisodes est de 44, comparable à ceux des deux exercices précédents (40 en 2007, 46 en 2006). Pour ces 44 épisodes, l’année 2008 fait apparaître une amélioration des résultats en matière de fausses alarmes dont, le taux au niveau départemental passe de 26% à 18%, alors que le taux de non-détection au niveau départemental ne se dégrade pas, restant au même niveau qu’en 2007 (2%) et dans la plage de performance visée. Le résultat est satisfaisant également en matière de délai d’anticipation des événements puisque, en 2008, 84% d’événements ont été détectés avec un préavis supérieur à 3 heures. Ces bons résultats doivent cependant être interprétés avec prudence puisqu’ils évoluent aussi en fonction de la prévisibilité du temps. Ce n’est que sur plusieurs années que les résultats de ces indicateurs peuvent réellement être considérés. Concernant les bulletins « marine » de sécurité (BMS), l’indicateur de pertinence est légèrement inférieur à l’objectif. Ce résultat s’explique par un préavis des BMS un peu moins précoce en moyenne que les années précédentes, sans qu’apparaisse d’explication évidente à cet état de fait. Une analyse plus approfondie est en cours.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 251 -->
 
 #### OBJECTIF n° 3 : Développer les utilisations de la météorologie
 
@@ -7740,7 +7515,6 @@ Commentaires techniques
 Le périmètre comptable des activités commerciales de l’établissement a évolué en 2006 d’abord puis à nouveau en 2008 dans la perspective de la certification des comptes de Météo-France. Les recettes commerciales sont depuis 2008 enregistrées hors taxes et intègrent la part des opérateurs de télécommunications sur les kiosques audiotel et minitel. En conséquence, les résultats des exercice 2006 et 2007, par rapport aux résultats affichés dans le PAP 2008, ont été retraités afin d’être comparés à celui de l’exercice 2008. En outre, le très important accroissement des charges de pensions des établissements publics de l’Etat réduit de façon mécanique la part relative de ces recettes par rapport à la subvention de l’Etat.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Météorologie Programme n° 170 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -7778,14 +7552,12 @@ Commentaires techniques
 Le nombre de contrats correspond au nombre de contrats de recherche en cours pendant l’année et non uniquement au nombre de nouveaux contrats. Une large part de ces contrats provient de l’Union européenne.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 170 Météorologie 253 -->
 
 #### ANALYSE DES RÉSULTATS
 
 Dans le domaine de l’étude du changement climatique, l’année 2008 a été en grande partie consacrée à la mise au point du modèle de climat global qui sera utilisé pour le prochain exercice de simulation du GIEC (Groupe intergouvernemental d’experts sur le climat) ainsi qu’à la mise au point de méthodes de régionalisation des simulations climatiques, notamment pour mieux appréhender les impacts possibles dans les régions méditerranéennes à la fois très vulnérables et très peuplées. Des études ont également été engagées avec des urbanistes pour évaluer des stratégies d’atténuation des canicules dans les grandes villes. Sur le plan de la recherche sur les modèles de prévision numérique, l’année 2008 a vu aboutir, dans les délais prévus dans le contrat d’objectifs 2005-2008, la mise en œuvre opérationnelle du système de prévision numérique AROME. Avec sa résolution de 2,5 km sur la France au lieu de 10, avec une capacité d’assimiler des données issues du réseau de radars hydro-météorologiques, AROME, qui sera pleinement exploité au plan opérationnel à partir du printemps 2009, apportera des éléments réellement nouveaux pour améliorer la prévision et le suivi des phénomènes météorologiques extrêmes (orages, tempêtes, brouillard, neige…). On peut noter en 2008 l’augmentation du nombre de publication (110) et le maintien à un niveau élevé du ratio de publication par chercheur (1,44). Le nombre de contrats de recherche en cours se maintient également à un niveau élevé (64) dont 4 en tant que chef de file.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7808,7 +7580,6 @@ Dans le domaine de l’étude du changement climatique, l’année 2008 a été 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 255 -->
 
 <!-- tableau id=p255-t174 pages=255 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -7832,7 +7603,6 @@ Dans le domaine de l’étude du changement climatique, l’année 2008 a été 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Météorologie Programme n° 170 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -7879,7 +7649,6 @@ SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : ACTION 1 ET ACTION 2
 Il a été versé en 2008 au titre des deux actions du programme une subvention pour charges de service public à Météo-France de 174 335 532 € en AE = CP. Cette subvention assure le financement des activités de service public de Météo-France (cf « Présentation du programme et des actions »).
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 170 Météorologie 257 -->
 
 <!-- tableau id=p257-t113 pages=257 -->
 |  | Autorisations d'engagement › Prévision LFI | Autorisations d'engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -7892,7 +7661,6 @@ Il a été versé en 2008 au titre des deux actions du programme une subvention 
 La consommation AE affiche une différence de 23 000 € par rapport à la prévision et  par rapport à la consommation réelle constatée. Cette différence est due à une anomalie du logiciel Accord. La différence entre la prévision LFI et la réalisation concernant la répartition entre action 1 et 2 provient d’une erreur d’imputation de la subvention dans Accord. Cette année 2008 correspondait à la dernière année du contrat d’objectifs conclu entre Météo-France et l’Etat pour la période 2005-2008 et qui prévoyait une réduction de 0,3% par an en euros constants de la subvention de l’Etat. La loi de finances initiale 2008 a inscrit une subvention en diminution de 2,07 millions d’euros, par rapport à cette prévision. La forte croissance de la subvention par rapport à 2007 résulte d’une évolution de périmètre commune à l’ensemble des établissements publics de l’État, correspondant à l’accroissement du taux de cotisation pensions supporté en partie par l’établissement. La croissance de la subvention est inférieure à la progression des dépenses de personnel constatée en 2008 (+12,6 M€ soit +5,65%) en raison de la nouvelle règle d’imputation des charges de pensions. Compte tenu de la progression des autres sources de recettes le résultat courant de l’établissement se dégrade (+1,7 M€ de bénéfice courant attendu alors que celui-ci se situait entre 4 M€ et 5 M€ avant 2007). Des éléments complémentaires relatifs aux résultats financiers 2008 de Météo-France figurent dans la partie « Opérateurs » du projet annuel de performances.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Météorologie Programme n° 170 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -7941,7 +7709,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 170 Météorologie 259 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7991,7 +7758,6 @@ L’établissement public administratif Météo-France, opérateur principal du 
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Météorologie Programme n° 170 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p260-t131 pages=260 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -8057,7 +7823,6 @@ La répartition des dépenses de personnel par destination n’est pas encore d�
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 170 Météorologie 261 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8078,7 +7843,6 @@ Le bilan financier 2008 devrait se solder pour Météo-France par un résultat c
 # PROGRAMME 113
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2008 Aménagement, urbanisme et ingénierie publique Programme n° 113 263 -->
 
 #### PROGRAMME 113
 
@@ -8098,7 +7862,6 @@ Le bilan financier 2008 devrait se solder pour Météo-France par un résultat c
 <!-- /sommaire -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Aménagement, urbanisme et ingénierie publique Programme n° 113 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8117,7 +7880,6 @@ Le soutien aux pôles de développement d’intérêt national s’est traduit e
 - dans le cadre des conventions de mise à disposition avec les communes, en assurant l’instruction des demandes d’autorisation en urbanisme, - dans les formations des agents dédiés à l’instruction, - dans la mise à disposition des services de l’État d’outils de connaissance et de formation (didacticiel, guide de l’instruction). La diminution des missions de maîtrise d’œuvre étant engagée, seule la fin des contrats en cours relatifs aux activités en matière d’ingénierie au titre de l’assistance aux collectivités territoriales a été maintenue en 2008, l’ingénierie publique concurrentielle devant disparaître à l’horizon fin 2011.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 113 Aménagement, urbanisme et ingénierie publique 265 -->
 
 Les prestations de solidarité dues au titre de l’assistance technique de l’État pour des raisons de solidarité et d’aménagement du territoire (ATESAT) ont été poursuivies en privilégiant le conseil en amont et l’aide aux petites communes dans les domaines de l’habitat et de l’aménagement, ainsi que des ouvrages d’art. Enfin, les services d’ingénierie de l’État ont continué à exercer leur rôle en matière de constructions publiques, pour permettre aux autres ministères de conduire leurs programmes immobiliers à des coûts avantageux. Cette orientation est confirmée par la nouvelle organisation de l’État en matière de gestion immobilière ; les services du MEEDDAT ayant un rôle de co-pilotage technique avec France Domaine, service à compétence nationale du ministère du budget. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8146,7 +7908,6 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Aménagement, urbanisme et ingénierie publique Programme n° 113 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8189,7 +7950,6 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2008 Aménagement, urbanisme et ingénierie publique CRÉDITS DU PROGRAMME Programme n° 113 267 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8229,7 +7989,6 @@ Les prestations de solidarité dues au titre de l’assistance technique de l’
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Aménagement, urbanisme et ingénierie publique Programme n° 113 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -8246,7 +8005,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2008 Aménagement, urbanisme et ingénierie publique CRÉDITS DU PROGRAMME Programme n° 113 269 -->
 
 <!-- tableau id=p269-t236 pages=269 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8288,7 +8046,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Aménagement, urbanisme et ingénierie publique Programme n° 113 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8347,7 +8104,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2008 Aménagement, urbanisme et ingénierie publique CRÉDITS DU PROGRAMME Programme n° 113 271 -->
 
 <!-- tableau id=p271-t302 pages=271 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -8358,7 +8114,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Aménagement, urbanisme et ingénierie publique Programme n° 113 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES7
 
@@ -8394,7 +8149,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 8 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 113 Aménagement, urbanisme et ingénierie publique 273 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -8421,7 +8175,6 @@ Action n°04 (0,00%)
 Action n°06 (32,74%)
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Aménagement, urbanisme et ingénierie publique Programme n° 113 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -8446,7 +8199,6 @@ Le programme 113, « aménagement urbanisme et ingénierie publique » (AUIP) a 
 - de mettre en œuvre la mutation de l’ingénierie publique, détaillée dans la directive nationale d’orientation pour l’ingénierie publique du 2 février 2005, vers une ingénierie d’appui territorial. Cette mutation a permis le maintien d’une capacité d’ingénierie de l’État comme un moyen efficace, en appui des collectivités territoriales, de contribuer aux politiques publiques ainsi que le maintien en son sein d’une capacité d’expertise pour ses missions propres. Le programme 113 relève du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (MEEDDAT) mais doit s’articuler avec des programmes dépendant d’autres ministères (défense, justice, outre-mer, emploi, logement). Le pilotage du programme a été confié au directeur général de l’urbanisme, de l’habitat et de la construction (DGUHC) devenu depuis la réorganisation du ministère (décret du 9 juillet 2008) directeur de l’habitat, de l’urbanisme et des paysages (DHUP). Il s’appuie sur les services centraux et déconcentrés : directions régionales de l’environnement, de l’aménagement et du logement - DREAL (décret du 27 février 2009), directions départementales de l’équipement - DDE, futures directions départementales interministérielles, services de navigation. Sa mise en œuvre s’appuie également sur le réseau scientifique et technique (Centres d’études techniques de l’équipement - CETE, Centre d’études sur les réseaux, les transports, l’urbanisme et les construction publiques – CERTU, Centre d’études techniques maritimes et fluviales - CETMEF, etc.) et sur les structures du ministère pour ce qui concerne la gestion des ressources humaines (secrétariat général du MEEDDAT, centres interrégionaux de formation professionnelle - CIFP, entre autres). La réalisation du programme associe aussi bien des collectivités territoriales que des organismes tiers (agences d’urbanisme, par exemple) et des établissements publics de l’État (établissements publics d’aménagement et établissements publics fonciers). Ce programme est principalement mis en œuvre par les services déconcentrés du MEEDDAT ; les dépenses de personnel induites sont comptabilisées dans le programme « conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables » de la Mission « Écologie, développement et aménagement durables ». Aussi l’action 02 du présent programme n’a affiché au titre de l’exercice 2008 aucune dotation budgétaire. Son maintien est néanmoins justifié, notamment au regard de l’évaluation de la performance.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 113 Aménagement, urbanisme et ingénierie publique 275 -->
 
 Deux des actions du programme AUIP ont été supprimées en 2007 à l’occasion de la rédaction du PAP 2008 : action n°03 « appui technique au ministère de l’écologie » et action n°05 « personnels relevant du programme Développement et amélioration de l'offre de logement de la mission Ville et logement ». Le périmètre d’actions du programme 113 s’étant élargi à compter de 2009, l’ensemble des actions en vigueur en 2008 a de nouveau fait l’objet d’un remaniement à compter du PAP 2009. RÉCAPITULATION DES ACTIONS
 
@@ -8459,7 +8211,6 @@ ACTION n° 04 : Appui technique aux autres ministères
 ACTION n° 06 : Soutien au programme
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Aménagement, urbanisme et ingénierie publique Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8499,7 +8250,6 @@ S’agissant de l’indicateur 1-1, pour le taux global : en 2008, il y a eu 26 
 Pour le taux des territoires concernés par une façade maritime, on constate un bon investissement des services pour assurer la couverture progressive des aires urbaines littorales. En effet en 2008, 7 SCoT concernés par une façade littorale ont été approuvés dont 3 concernent en totalité ou en partie des aires urbaines comprenant une unité urbaine de plus de 50 000 habitants. Sont ainsi concernés les SCoT de Saint-Brieuc, du Havre - pointe Caux - Estuaire et de Sophia-Antipolis ainsi que les SCoT du Bessin, du Pays de Quimperlé, de l’Ile de Noirmoutier et du canton des Sables d’Olonne.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Aménagement, urbanisme et ingénierie publique 277 -->
 
 Il est à noter que l’indicateur concernant la planification sur le littoral a été modifié. Le dénominateur ne concerne plus l’ensemble du territoire national, mais seulement le territoire littoral pour rendre plus fidèlement compte de l’évolution de la planification sur ce territoire.
 
@@ -8524,7 +8274,6 @@ La valeur de l’indicateur est obtenue, d’une part, à partir des données de
 Le résultat 2008 confirme la progression régulière de la part de la construction de logements en zone péri-urbaine encadrée par des documents d’urbanisme, indépendamment du ralentissement global de la construction de logements observé ces derniers mois. Cette progression, conforme aux prévisions initiales, montre que la planification de l’urbanisme, à travers les PLU et les cartes communales, permet d’encadrer une part croissante des nouveaux logements. Deux facteurs permettent d’expliquer cette progression : une application rigoureuse de la règle de constructibilité limitée telle qu’elle découle du règlement national d’urbanisme (RNU), et un accompagnement constant des collectivités dans l’élaboration de leurs documents locaux d’urbanisme.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Aménagement, urbanisme et ingénierie publique Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 3 : Soutenir des pôles de développement urbain d’intérêt national
 
@@ -8576,7 +8325,6 @@ Les chiffres sont issus de la base de données SITADEL du MEEDDAT. En 2007, ils 
 - une comptabilisation des logements produits sur la totalité des communes relevant de ces pôles, les chiffres 2007 ayant été redressés depuis le dernier RAP afin de permettre les comparaisons
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Aménagement, urbanisme et ingénierie publique 279 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8599,7 +8347,6 @@ Pour l’année 2008, première année pleine d’utilisation du logiciel ADS 20
 Numérateur = nombre de dossiers (PC, PD, PA) entrés dans ADS 2007 et pour lesquels une proposition est transmise à l’autorité compétente 7 jours au moins avant la fin de limite d’instruction + actes ayant fait l’objet d’un retrait à l’initiative du demandeur  +  rejets tacites
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Aménagement, urbanisme et ingénierie publique Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Dénominateur = nombre total dossiers (PC, PD, PA) saisis dans ADS 2007 pour lesquels la date limite d’instruction est dans l’année en cours + nombre total de dossiers permis de construire et permis de démolir, passés en rejet tacite, pour lesquels la date limite  de retour des pièces est dans l’année en cours Objectif : 80 % Glossaire : Le calcul se fait seulement sur les permis de construire, de démolir et d’aménager (sont exclus les déclarations préalables et les certificats d’urbanisme) - nombre de dossiers (PC, PD, PA) entrés dans ADS 2007 et pour lesquels une proposition est transmise à l’autorité compétente 7 jours au moins avant la fin de limite d’instruction : dossiers complets instruits et pour lesquels un projet de décision est transmis 7 jours avant la fin de l’instruction - actes ayant fait l’objet d’un retrait à l’initiative du demandeur : dossiers instruits dans les délais de l’instruction, mais que le demandeur retire - rejets tacites : dans le cas d’absence de réception des pièces manquantes dans les délais
 
@@ -8632,7 +8379,6 @@ Commentaires techniques
 La valeur figurant au tableau pour l’année 2008 résulte d’une enquête menée auprès de 300  maires dans 10 départements.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Aménagement, urbanisme et ingénierie publique 281 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8645,7 +8391,6 @@ S’agissant de l’indicateur 4-1, l’objectif pour 2009 est de maintenir ces 
 - le respect des délais pour les usagers : + 14% (qui était depuis 2 ans un axe d’amélioration) - à rapprocher de l’indice 4 – 1 - les moyens mis en œuvre par la DDEA pour appliquer les conventions de mise à disposition : + 11% - les conseils de la DDEA pour faire aboutir les projets des collectivités : +8% -la qualité d’écoute de la hiérarchie de la DDEA pour les projets importants : +8%. Le seul critère – dont le taux de satisfaction reste identique - est également le plus mal noté : c’est celui relatif au conseil en amont que les usagers attendent de la part des services de la DDEA. Cette forte demande sociale d’un conseil en amont de toute demande d’autorisation en urbanisme est l’un des axes de réflexion de la DHUP pour professionnaliser la filière de l’ADS et maintenir un service public de qualité.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Aménagement, urbanisme et ingénierie publique Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 5 : Apporter aux collectivités une assistance pour leur permettre d’exercer leurs compétences en privilégiant l’assistance à maîtrise d’ouvrage et l’aide aux petites communes
 
@@ -8694,7 +8439,6 @@ Mode de calcul : L'indicateur mesure la part de l’IAT dont bénéficient les p
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 113 Aménagement, urbanisme et ingénierie publique 283 -->
 
 Commentaires techniques
 
@@ -8717,7 +8461,6 @@ Commentaires techniques
 Cet indicateur représente le rapport entre d’une part, le devis d’intervention des services du MEEDDAT en ce qui concerne l’assistance à maîtrise d’ouvrage et d’autre part, le montant total des opérations prévues. Le résultat 2008 a été obtenu à partir d’un calcul effectué sur la base des conventions signées localement dans le cadre des protocoles avec les ministères en charge de l’Intérieur et de la Justice, ainsi que du secrétariat général du gouvernement qui a en charge la gestion des cités administratives. Cet indicateur est supprimé à partir du PAP 2009. En effet, la nouvelle organisation de l’Etat en matière de gestion de son patrimoine immobilier confie à France Domaine, service à compétence nationale du Ministère du Budget, la gestion de l’ensemble des biens immobilier de l’Etat. Ce service centralisera sur le programme 309 « Entretien des bâtiments de l'Etat » la totalité du budget nécessaire aux travaux et à l’entretien des locaux. Le MEEDDAT est copilote technique avec France Domaine de l’entretien immobilier des bâtiments de l’Etat. Les services locaux du MEEDDAT continueront à intervenir en assistance aux autres ministères  pour des missions de conduite d’opérations mais, les protocoles avec les différents ministères vont devenir caducs, compte tenu de l’organisation nationale mise en place
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Aménagement, urbanisme et ingénierie publique Programme n° 113 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8728,7 +8471,6 @@ Une valeur moyenne supérieure indique que les services consacrent trop de temps
 Néanmoins, des opérations peuvent présenter des valeurs ponctuelles qui s'écartent de ce pourcentage. Cela peut s'expliquer par le fait que soit l'opération est très importante, soit qu’elle est particulièrement complexe (réhabilitation en site occupé par exemple) soit enfin, que le maître d'ouvrage a demandé des prestations complémentaires. Bien que le mode de calcul du taux national de rémunération lisse en partie ces extrêmes, ceux-ci impactent cependant le résultat. Enfin, le nombre de conventions signées en 2008 est très inférieur à celui de 2007, compte tenu des nouvelles missions de gestion du patrimoine confiées à France Domaine
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 285 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8755,7 +8497,6 @@ Néanmoins, des opérations peuvent présenter des valeurs ponctuelles qui s'éc
 La dotation inscrite en loi de finances initiale pour le programme « Aménagement, urbanisme et ingénierie publique » est de 62 369 161 euros en AE et en CP. Les crédits mis en réserve se montent à 2 994 711 euros en AE et en CP. 15 438 436 euros d’AE techniques réservées à la voirie primaire et 1 518 731 euros de CP font l’objet d’un report de l’exercice 2007 sur celui de 2008 par arrêté du 28/3/2008. De plus, sont rattachés par voie de fonds de concours 414 390 euros en AE et 10 414 390 euros en CP, dont 10 000 000 d’euros au titre de la contribution du conseil régional d’Île-de-France au financement des travaux d’aménagement des voiries primaires des villes nouvelles. En AE, 2 995 314 euros sont annulés par décrets d’avance et 750 000 euros font l’objet le 30/7/2008 d’un transfert vers le programme tourisme pour contribuer au financement de l’exposition universelle de Shanghai 2010. En CP, 3 763 442 euros sont annulés par décrets d’avance et 750 000 euros ont fait l’objet le 30/7/2008 d’un transfert vers le programme tourisme pour contribuer au financement de l’exposition universelle de Shanghai 2010. Le montant des crédits disponibles atteint donc la somme de 59 038 237 euros en AE et de 69 788 840 euros en CP, hors autorisations d’engagement basculées comptablement dont il sera fait état dans le détail des actions.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Sont consommés 58 743 845 euros en AE (hors engagements opérés en 2008 sur affectations antérieures) et 67 734 447 euros en CP. Le montant des crédits sans emploi en fin d’exercice est donc de 294 392 euros en AE et de 2 054 393 euros en CP.
 
@@ -8798,7 +8539,6 @@ Les contrats de Plan 2000-2006 donnent lieu en 2008 à d’importants mandatemen
 En 2008, l’enveloppe de crédits disponible en LFI est complétée par le report du fonds de concours de 10 M€ de CP représentant une des dernières contributions du Conseil régional d’Ile de France au CPER 2000-2006, rattachée trop tardivement au programme fin 2007. Ces 10 M€ étaient théoriquement destinés à des opérations de voirie primaire (dont l’Etat centralise les crédits avant de les reverser aux EPA) mais celles-ci ont été préfinancées par l’Etat entre temps.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 287 -->
 
 Les engagements pris par l’Etat au titre du programme « Aménagement, urbanisme et ingénierie publique » dans le cadre des contrats de projets 2007-2013 correspondent à une enveloppe globale de 251,7 M€, à mobiliser sur 7 ans et destinée à soutenir financièrement un ensemble d’établissements publics et de collectivités territoriales en vue du développement de pôles structurants  d’intérêt national sur un nombre restreint de territoires. Il s’agit en priorité des opérations d’intérêt national concernant les 6 territoires prioritaires d’Île-de-France, inscrits au « grand projet 3 » qui visent à renforcer l’attractivité de cette région. Le soutien à ces opérations intervient en 2008 sous forme de subventions d’études et d’aménagement aux EPA, d’un préfinancement de la future opération du plateau de Saclay (via l’AFTRP) et de subventions aux collectivités de villes nouvelles. Dans les autres régions, l’Etat s’est engagé à apporter son soutien à 2 projets d’aménagement majeurs (l’opération Euroméditerranée à Marseille et la restructuration de la ville de Saint-Etienne) et aux interventions foncières en Languedoc-Roussillon. L’ensemble des crédits ainsi disponibles permet de contribuer au financement de toutes les opérations d’Île-de-France et des projets situés dans les autres régions. Les niveaux de consommation en CP dépassent sensiblement les crédits initialement disponibles en LFI.
 
@@ -8827,7 +8567,6 @@ Les engagements pris par l’Etat au titre du programme « Aménagement, urbanis
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p288-t170 pages=288 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8856,7 +8595,6 @@ Les engagements pris par l’Etat au titre du programme « Aménagement, urbanis
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 289 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8899,7 +8637,6 @@ respectivement 264 912 euros, 19 142 euros et 64 731 euros en AE. De même, en C
 [^9]: 9 Des dépenses relatives au financement d’agences d’urbanisme, de voirie primaire et d’autres actions sont imputées à tord sur le titre 3 à hauteur de
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 A ces chiffres, il convient d’ajouter :
 
@@ -8937,7 +8674,6 @@ Afin de soutenir le développement des villes nouvelles de Marne-la-Vallée et d
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 291 -->
 
 Les dotations inscrites en LFI 2008 au titre des dépenses d’intervention sont fixées à 36,328 M€ en AE et à 29,835 M€ en CP. La consommation s’élève à 38,059 M€ en AE et 35,961 M€ en CP Ces crédits correspondent aux aides apportées par l’État aux différents acteurs intervenant dans les domaines de l’urbanisme, de la planification et de l’aménagement (établissements publics d’aménagement ou fonciers, collectivités territoriales et villes nouvelles, agences d’urbanisme et associations). Sont également imputées sur cette action des dépenses de soutien au programme  comme certaines études centrales. TRANSFERTS AUX ENTREPRISES
 
@@ -8976,7 +8712,6 @@ Dans le cadre des contrats de projet 2007-2013, les « grandes opérations d’u
 Le soutien aux EPA et OIN  se fait en 2008 sous la forme de subventions d’études et d’aménagement aux EPA et d’un préfinancement de la future opération du plateau de Saclay (via l’AFTRP).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### TRANSFERTS AUX COLLECTIVITES TERRITORIALES
 
@@ -9019,7 +8754,6 @@ Afin d'aider les collectivités locales dans la mise en œuvre de leurs politiqu
 L'État apporte, depuis l'origine, son soutien au fonctionnement des agences d'urbanisme. Les subventions accordées dans ce cadre sont calculées à partir d’un barème, actualisé annuellement, qui tient compte du nombre d’habitants des communes adhérentes aux agences, directement ou par le biais d’établissements publics de coopération intercommunale.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 293 -->
 
 La dotation demandée pour 2008 est de 10,120 M€ en AE=CP destinés à financer les 51 agences opérationnelles fin 2008 : 47 existantes en 2005, 3 créées en 2006 à Béthune, Caen et Perpignan et 1 créée à St Nazaire en 2007. Aucune agence n’a été créée en 2008. Le montant global des subventions versées aux agences d’urbanisme atteint la somme de 9 327 407 euros en AE (dont 264 912 euros imputés à tort sur du titre 3) et de 9 792 688 euros en CP. 6 agences ont étendu significativement leur périmètre au cours de l’année 2008. La totalité des agences, sauf celles de Maubeuge et de Dunkerque ont gagné en population avec une évolution comprise entre 1,5 % et 9 %. Par ailleurs, la dotation inscrite en LFI pour aider à la structuration des réseaux professionnels intervenant dans les secteurs de l'urbanisme et de l'aménagement à travers le soutien de certaines associations est de 150 000 € en AE=CP, après mises en réserve. A ces crédits s’ajoute une réserve parlementaire de 110 000 €, ce qui permet de porter les crédits disponibles à 260 000 euros. Il sont principalement destinés à financer 8 associations professionnelles (dont l’association des architectes conseils et l’association des paysagistes-conseils). Les crédits consommés, 255 000 € en AE=CP, sont conformes aux prévisions.
 
@@ -9057,7 +8791,6 @@ Pour alléger le poids des charges induites par une urbanisation rapide sur leur
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### GRANDS PROJETS
 
@@ -9104,7 +8837,6 @@ Les contrats de Plan 2000-2006 donnent lieu en 2008 à d’importants mandatemen
 En 2008, l’enveloppe de crédits disponible en LFI est complétée par le report du fonds de concours de 10 M€ de CP représentant une des dernières contributions du Conseil régional d’Ile de France au CPER 2000-2006, rattachée trop tardivement au programme fin 2007. Ces 10 M€ étaient théoriquement destinés à des opérations de voirie primaire (dont l’Etat centralise les crédits avant de les reverser aux EPA) mais celles-ci ont été préfinancées par l’Etat entre temps. Les engagements pris par l’Etat au titre du programme « Aménagement, urbanisme et ingénierie publique » dans le cadre des contrats de projets 2007-2013 correspondent à une enveloppe globale de 251,7 M€, à mobiliser sur 7 ans et destinée à soutenir financièrement un ensemble d’établissements publics et de collectivités territoriales en vue du développement de pôles structurants  d’intérêt national sur un nombre restreint de territoires. Il s’agit en priorité des opérations d’intérêt national concernant les 6 territoires prioritaires d’Île-de-France, inscrits au « grand projet 3 » qui visent à renforcer l’attractivité de cette région. Le soutien à ces opérations intervient en 2008 sous forme de subventions d’études et d’aménagement aux EPA, d’un préfinancement de la future opération du plateau de Saclay (via l’AFTRP) et de subventions aux collectivités de villes nouvelles. Dans les autres régions, l’Etat s’est engagé à apporter son soutien à 2 projets d’aménagement majeurs (l’opération Euroméditerranée à Marseille et la restructuration de la ville de Saint-Etienne) et aux interventions foncières en Languedoc-Roussillon. L’ensemble des crédits ainsi disponibles permet de contribuer au financement de toutes les opérations d’Île-de-France et des projets situés dans les autres régions. Les niveaux de consommation en CP dépassent sensiblement les crédits initialement disponibles en LFI.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 295 -->
 
 <!-- tableau id=p295-t288 pages=295 -->
 | CPER 2007-2013 | CREDITS LFI › AE | CREDITS LFI › AE | CREDITS LFI › CP * | CREDITS LFI › CP * | CONSOMMATION › AE | CONSOMMATION › AE | CONSOMMATION › AE | CONSOMMATION › CP | CONSOMMATION › CP |
@@ -9146,7 +8878,6 @@ En 2008, l’enveloppe de crédits disponible en LFI est complétée par le repo
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p296-t147 pages=296 -->
 - **Titre** : ACTION n° 06 : Soutien au programme
@@ -9179,7 +8910,6 @@ Les crédits en titre 2 sont gérés au sein du programme 217, sur l’action 13
 Les niveaux de consommation 2008 sont très sensiblement inférieurs aux prévisions. Les marges dégagées proviennent essentiellement des dépenses de contentieux de l’urbanisme en raison du report de certaines grosses affaires budgétées en 2008.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 297 -->
 
 #### Etudes
 
@@ -9190,7 +8920,6 @@ Par rapport à une dotation inscrite en LFI de 788 173 euros en AE=CP, soit resp
 886 693 € en AE=CP sont  inscrits en LFI 2008. Une consommation de 657 282 euros en AE et 675 345 euros en CP est relevée en 2008. Le très faible écart en CP atteste d’une évaluation correcte des dépenses de formation des agents de l’administration centrale, prises en charge à compter de 2007 par ce programme. L'année 2008 est caractérisée, pour les actions de formations montées en maîtrise d'ouvrage centrale (MOC), par la poursuite des formations sur la réforme de la filière ADS commencée en 2006/2007. Les actions de formation sont axées sur 2 priorités : recentrer les équipes et les effectifs sur les fondamentaux de l'instruction, stabiliser et installer la réforme (mise en place du plan d’accompagnement national de l’ ADS). Ainsi, 22 sessions de formations sur la "liquidation des taxes avec ADS 2007" et 16 sessions de 2 jours chacune pour la formation des responsables de centres instructeurs sont réalisées au cours de l'année. Parallèlement à la poursuite de la réforme de la filière ADS, 2008 voit la mise en place de 1ères formations répondant aux objectifs du Grenelle. Ainsi, des formations sont montées, dans le domaine des constructions publiques, sur la qualité environnementale et la prise en compte du développement durable dans la construction  (économies d'énergie - - 7 sessions de 3 jours chacune, rejet de CO2, etc..) ainsi que sur l'accessibilité des bâtiments (5 sessions avec un public cible de 100 personnes et 1 session destinée aux contrôleurs du règlement de la construction.) Enfin, les premières formations sur les Eco-quartiers (5 sessions de 2 jours chacune), les diagnostics territoriaux aux différentes échelles de l’espace selon une approche systémique et la planification liée à la mise en œuvre du Grenelle (8 sessions de 2 à 3 j chacune) sont également mises en oeuvre.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Aménagement, urbanisme et ingénierie publique Programme n° 113 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Ces formations sont ensuite déclinées, en maîtrise d'ouvrage déconcentrée (MOD), sur l'ensemble du territoire, par les services déconcentrés et les organismes de formations du ministère. En 2008, 49% des actions de formations du programme AUIP (UPEB) sont montées en MOD. Pour 2009, le programme national de formation UPEB sera composé de formations très largement remaniées et d'actions nouvelles issues du Grenelle, des plans de relance (bâtiment et logement) et de l'évolution des métiers du MEEDDAT (ATESAT et ingénierie publique concurrentielle). Frais de déplacement
 
@@ -9218,7 +8947,6 @@ Des crédits à hauteur de 1 970 429 euros en AE et de 1 773 386 euros en CP son
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 113 Aménagement, urbanisme et ingénierie publique 299 -->
 
 #### Etudes
 
@@ -9256,7 +8984,6 @@ Les crédits de 787 793 euros en AE et de 1 069 450 euros en CP ont été consac
 Les crédits d’intervention recensés concernent des études pour 555 536 euros en AE et 775 507 euros en CP réalisées sous forme partenariale, ainsi que des dépenses de contentieux pour 3 100 euros en AE et de communication pour 152 495 € en AE et 150 000 € en CP qui auraient du être imputées sur le titre 3 (cf. supra).
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Aménagement, urbanisme et ingénierie publique Programme n° 113 ANALYSE DES COÛTS PLR 2008 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9337,7 +9064,6 @@ Soutien au programme
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2008 Aménagement, urbanisme et ingénierie publique ANALYSE DES COÛTS Programme n° 113 301 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -9379,7 +9105,6 @@ La méthode adoptée pour l’analyse des coûts nécessite en priorité de dét
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Aménagement, urbanisme et ingénierie publique Programme n° 113 ANALYSE DES COÛTS PLR 2008 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9415,7 +9140,6 @@ Enrichie des crédits ventilés de l’action 6 en interne, des crédits ventil�
 - les charges à payer de personnel de l’exercice 2008, non ventilées par programme-action, ont été réparties dans les coûts directs des actions principalement selon une clé statistique au prorata des ETP ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2008 Aménagement, urbanisme et ingénierie publique ANALYSE DES COÛTS Programme n° 113 303 -->
 
 - les charges à payer de l’exercice 2007, non ventilées par programme-action, ont été réparties dans les coûts directs des actions selon une clé statistique au prorata du poids par sous-action de l’ensemble des charges à payer identifiées au bilan de clôture 2007. Ces charges viennent en déduction des charges à payer 2007.
 
@@ -9453,7 +9177,6 @@ Résultat CAC interne + externe RAP 2007 382 070 527 € 710 727 554 € 54 636 
 # PROGRAMME 159
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2008 Information géographique et cartographique Programme n° 159 305 -->
 
 #### PROGRAMME 159
 
@@ -9473,7 +9196,6 @@ Résultat CAC interne + externe RAP 2007 382 070 527 € 710 727 554 € 54 636 
 <!-- /sommaire -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Information géographique et cartographique Programme n° 159 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9486,7 +9208,6 @@ Résultat CAC interne + externe RAP 2007 382 070 527 € 710 727 554 € 54 636 
 La stratégie associée au programme « information géographique et cartographique » pour 2008 reposait sur la mise en œuvre progressive de la directive européenne établissant une infrastructure d’information géographique dans la Communauté Européenne (INSPIRE), en vigueur depuis le 15 mai 2007, sur la prise en compte de technologies de l’information élargissant et facilitant l’accès des professionnels et de la population aux données géographiques, sur la conduite d’une réflexion sur les missions du conseil national d’information géographique (CNIG) et la préparation du contrat d’objectifs et de performances de l’institut géographique national (IGN) pour la période 2009- 2011. Le MEEDDAT a conduit les travaux de transposition de la directive en droit français dans un esprit de large concertation interministérielle et en direction des collectivités locales comme des milieux professionnels. Le projet de loi, présenté au Parlement en 2009, constitue un renouvellement de la politique nationale d’information géographique. Anticipant cette évolution, la préparation, en 2008, du transfert vers le MEEDDAT des fonctions de pilotage du géoportail assurées par la direction générale de la modernisation de l’Etat (DGME) en constitue une étape significative par la simplification des structures de gouvernance qu’elle permet dès 2009. La réalisation, en 2008, d’une mission d’audit sur les missions et le positionnement du conseil national d’information géographique aboutira à des décisions courant 2009, contribuant également à la recomposition des instances de gouvernance de la politique nationale. Enfin, ce bilan stratégique doit mentionner trois facteurs majeurs qui vont marquer la préparation du contrat d’objectif et de performance et en retarder la conclusion en 2009. - l’impact de la crise économique sur l’équilibre de gestion de l’IGN, - l’impact sur la demande de données géolocalisées des politiques de développement durable, - la recherche d’une coopération accrue entre les services du cadastre et l’IGN. En termes de performance, le résultat est contrasté en ce qui concerne l’IGN. La stratégie de qualité et de productivité comme en matière de recherche est tout à fait concluante. La gestion financière sera sans doute à reconsidérer dans le cadre du contrat.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 159 Information géographique et cartographique 307 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9515,7 +9236,6 @@ La stratégie associée au programme « information géographique et cartographi
 #### INDICATEUR 4.3 Indice de citation des publications scientifiques de l’IGN
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Information géographique et cartographique Programme n° 159 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9554,7 +9274,6 @@ La stratégie associée au programme « information géographique et cartographi
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2008 Information géographique et cartographique CRÉDITS DU PROGRAMME Programme n° 159 309 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9585,7 +9304,6 @@ La stratégie associée au programme « information géographique et cartographi
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Information géographique et cartographique Programme n° 159 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p310-t236 pages=310 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9606,7 +9324,6 @@ La stratégie associée au programme « information géographique et cartographi
 (*) y.c. FDC et ADP
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2008 Information géographique et cartographique CRÉDITS DU PROGRAMME Programme n° 159 311 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9635,7 +9352,6 @@ La stratégie associée au programme « information géographique et cartographi
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Information géographique et cartographique Programme n° 159 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -9656,7 +9372,6 @@ Action n°01 (80,62%)
 Action n°02 (19,38%)
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 159 Information géographique et cartographique 313 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -9671,7 +9386,6 @@ ACTION n° 01 : Production de l’information géographique
 ACTION n° 02 : Recherche dans le domaine de l’information géographique
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9709,7 +9423,6 @@ Cet indicateur est créé pour le PLF 2008. Il n’y avait donc pas de valeur da
 L’âge moyen des cartes à fin 2008 atteint 6,5 ans ; l’objectif 2008 est ainsi atteint et même dépassé, ce qui permet de garantir l’atteinte de l’objectif 2010 fixé à 6 ans. Par ailleurs, l’objectif consistant à ce que 90% des cartes aient en 2010 un âge inférieur ou égal à 11 ans est d’ores et déjà atteint. Concernant la BD parcellaire, le résultat 2008 est en retrait par rapport à la prévision, suite aux difficultés rencontrées dans le processus de production ainsi qu’à celles rencontrées par la DGI pour fournir les données nécessaires. L’atteinte de l’objectif 2011 dépend de la mise en œuvre de la convergence entre le plan cadastral informatisé (PCI) et la BD parcellaire, le passage de cette dernière en mode vecteur étant dépendant de la vectorisation du PCI image pilotée par les services du cadastre.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 Information géographique et cartographique 315 -->
 
 #### OBJECTIF n° 2 : Diffuser le référentiel à grande échelle (RGE)
 
@@ -9759,7 +9472,6 @@ Commentaires techniques
 L’indicateur est un indice de quantité produite à coût constant, avec une base 100 en 2005. Il est calculé en euros constants, à partir des coûts complets de production au km2. Il porte sur la partie stabilisée du processus d’orthophotographie.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Information géographique et cartographique Programme n° 159 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -9795,7 +9507,6 @@ Commentaires techniques
 La classification en 2 niveaux des publications (selon la notoriété de l’éditeur ou de l’organisateur), ainsi que les règles de comptage des chercheurs ont fait l’objet d’une validation par le Comité Scientifique et Technique de l’IGN.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 159 Information géographique et cartographique 317 -->
 
 #### INDICATEUR 4.3 : Indice de citation des publications scientifiques de l’IGN
 
@@ -9814,7 +9525,6 @@ L’indicateur est la mesure du nombre effectif de citations à deux ans des art
 Le coût de formation initiale par élève fait l’objet d’une première estimation de l’ordre de 20 000 € en 2008. Il s’établit à 23 200 €, en dépassement par rapport aux prévisions compte-tenu, notamment, d’un niveau de recrutement qui s’est avéré moindre que prévu par manque de candidats d’élèves ingénieurs et d’élèves à la formation de niveau master lors de la rentrée 2008.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9837,7 +9547,6 @@ Le coût de formation initiale par élève fait l’objet d’une première esti
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 159 Information géographique et cartographique 319 -->
 
 #### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -9902,7 +9611,6 @@ sur 2009
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Information géographique et cartographique Programme n° 159 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -9929,7 +9637,6 @@ sur 2009
 Les dépenses de fonctionnement autre que celles de personnel, consommées en 2008 (43 788 € en AE et 42 523 € en CP), correspondent aux dépenses du Conseil national de l’information géographique (CNIG). Ce montant sert à financer le fonctionnement de cette instance ainsi que des études et des travaux visant à promouvoir le développement de l’information géographique et la valorisation de ces travaux. En 2008, le CNIG a notamment apporté sa contribution à la transposition, en droit français, de la directive européenne INSPIRE et a amélioré des règles de mises en œuvre, préparées par les groupes d’experts placés auprès de la Commission européenne. Les crédits consacrés à la subvention de charges de service public sont destinés exclusivement à l’Institut Géographique National (IGN). Plusieurs points contribuent à expliquer la différence entre les montants prévisionnels et les montants consommés. L’application du principe de neutralité de l’ensemble des variations dues au changement de régime de TVA sur les subventions dites de fonctionnement, conformément à la circulaire DGI 3A-7-06, a entraîné une réduction de la SCSP de l’établissement de 6 600 000 € (AE et CP). La levée de réserve de précaution obtenue en fin d’année n’a pas fait l’objet d’un versement en 2008. Un report de 744 664 € vient abonder les crédits 2009. Ils doivent permettre à l’établissement de compenser la baisse du fonds de roulement. Un retrait d’AE et des clôtures d’engagements juridiques sur des opérations des années antérieures à la LOLF ont entraîné des consommations négatives d’AE de la subvention pour charges de service public pour un montant de 590 947 €, ce qui explique l’écart entre les AE et les CP consommés au niveau des subventions pour charges de service public. Le détail de la subvention de l’IGN est retracé dans le volet opérateur.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 159 Information géographique et cartographique 321 -->
 
 <!-- tableau id=p321-t150 pages=321 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -9962,7 +9669,6 @@ Une subvention de 25 000 € a été engagé en 2008 au profit de l’AFIGEO « 
 La subvention pour charges de service publique est versée à l’IGN pour la réalisation d’actions de recherche. Le détail de la subvention de l’IGN est retracé dans le volet opérateur.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -10011,14 +9717,12 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2008 Information géographique et cartographique OPÉRATEURS Programme n° 159 323 -->
 
 #### ANALYSE DES RÉSULTATS
 
 La mise en œuvre de la circulaire DGI 3A-7-06 concernant le changement de régime de TVA des subventions dites de fonctionnement a entraîné une baisse du montant de la SCSP versée à l’IGN de 6 600 000€. Concernant les ETP, la réalisation 2008 est inférieure de 18 ETP par rapport à la prévision. Cet écart est notamment du à un nombre de départs définitifs (retraite, démission, décès) supérieurs aux prévisions. D’autre part, les recrutements d’élèves ingénieurs de travaux géographiques et cartographique n’ont pu être réalisés à la hauteur du plan de recrutement.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLR 2008 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10072,7 +9776,6 @@ L’établissement perçoit, en plus, d’une subvention pour charges de service
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2008 Information géographique et cartographique OPÉRATEURS Programme n° 159 325 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10108,7 +9811,6 @@ L’établissement perçoit, en plus, d’une subvention pour charges de service
 Historiquement auteur et éditeur de cartes, l'IGN produit et diffuse aujourd'hui des bases de données numériques de plus en plus complètes. Il contribue ainsi à l'aménagement du territoire, au développement durable, à la protection de l'environnement, à la défense de la nation, à la sécurité civile et à la prévention des risques ainsi qu'au développement national et international de l'information géographique. Le développement de la donnée numérisée et de l’observation aérienne ou satellitaire ont pour corollaire deux défis : celui de d’interopérablité des données géolocalisées et celui de leur précision et de leur fraîcheur. Dans la perspective d’un nouveau contrat d’objectifs, alors même que la directive européenne INSPIRE pose les bases d’un cadre organisationnel et technique à préciser en France, l’IGN est plus que jamais un opérateur national de référence. En 2008, dans le cadre de ses missions de service public, l’IGN a achevé totalement la constitution initiale du RGE avec les derniers travaux relatifs à la composante parcellaire sur l’ensemble des communes couvertes par les plans cadastraux et ceux relatifs à la composante adresse sur l’ensemble du territoire national. Concernant les deux autres composantes, le programme de mise à jour de la composante orthophotographique a renouvelé comme prévu 1/5 du territoire national ; la composante topographique, dont la constitution initiale a été achevée en 2006, fait désormais l’objet d’une mise à jour en continu dont le programme a été respecté en 2008. Par ailleurs, l’IGN a également poursuivi les travaux d’entretien des réseaux géodésiques et de nivellement du territoire national. Dans le domaine de la recherche et développement, l’IGN est impliqué dans les grands projets de niveau européen et international en particulier dans le cadre du projet Galileo et en tant que centre de calcul de données de positionnement de référence internationale. Quatre projets de recherche ont été retenus pour un cofinancement par l’ANR dans le domaine de l’imagerie numérique et de l’intelligence artificielle appliquée à la structuration des bases de données. En parallèle, l’IGN a poursuivi son implication dans deux projets majeurs portés par les pôles de compétitivité Cap Digital et Advance City.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Information géographique et cartographique Programme n° 159 OPÉRATEURS PLR 2008 -->
 
 L’exécution budgétaire de l’exercice 2008 conduit à un apport au fonds de roulement de 6,1 M€ (différence entre les ressources et les dépenses de l’opérateur) pour une prévision initiale de prélèvement de 5,7 M€, avec un niveau de trésorerie s’établissant à 9,2 M€ pour 13,2 M€ en prévision initiale. Un retrait d’AE et des clôtures d’engagements juridiques sur des opérations des années antérieures à la LOLF ont entraîné des consommations négatives d’AE de la subvention pour charges de service public pour un montant de 590 947 €, ce qui explique l’écart entre les AE et les CP consommés. Les éléments principaux suivants sont à prendre en compte dans la lecture de ces chiffres :
 
@@ -10127,7 +9829,6 @@ Nokia. Elle se traduit par des recettes exceptionnelles de 25,9 M€, contre 5,0
 # PROGRAMME 181
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques Programme n° 181 329 -->
 
 #### PROGRAMME 181
 
@@ -10148,7 +9849,6 @@ Nokia. Elle se traduit par des recettes exceptionnelles de 25,9 M€, contre 5,0
 <!-- /sommaire -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Protection de l’environnement et prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -10165,7 +9865,6 @@ Le programme 181 « protection de l’environnement et prévention des risques �
 Dans le domaine de la prévention des risques technologiques et de la réduction des pollutions, les priorités ont porté sur la mise en œuvre des plans de prévention des risques technologiques (PPRT) et de la directive européenne dite « IPPC » relative à la prévention et à la réduction intégrée de la pollution. Cette dernière impose aux Etats membres de généraliser le recours aux « meilleures techniques disponibles » dans les installations les plus polluantes. Les bilans de fonctionnement des installations classées les plus polluantes ont fait l’objet d’analyses et de prescriptions d’exploitation. Le plan pluriannuel de modernisation des installations classées continue à être développé. Le programme d’amélioration de la sécurité industrielle a été poursuivi. Dans le domaine de la prévention des risques naturels, le programme d’approbation des plans de prévention des risques naturels (PPRN) a été mené à bien. Par ailleurs, le financement des études, les travaux de prévention et le renforcement de la concertation ont été facilités par l’augmentation du taux de prélèvement du Fonds de prévention des risques naturels majeurs. La politique menée en matière de réduction des déchets a permis de poursuivre le développement des filières de recyclage avec des taux de collecte généralement conformes aux prévisions. Dans le domaine des substances chimiques, les services ont finalisé et mis en place les procédures nécessaires à la mise en oeuvre des nouvelles réglementations. Le règlement REACH entré en vigueur le 1er juin 2007 a été suivi d’une phase de pré-enregistrement des substances qui s’est déroulée du 1er juin au 1er décembre 2008. Le programme de réduction des rejets de substances toxiques dans l’air a permis depuis 2000 de réduire ces rejets de 40 à 80% suivant les substances. POLITIQUE DE LA GESTION INTEGREE DE LA RESSOURCE EN EAU 2008 marque le début de l’application de la loi sur l’eau et les milieux aquatiques, qui fournit les outils d’application de la directive cadre, grâce à la publication rapide des décrets d’application. Les transferts de charge à l’ONEMA sont perceptibles dans l’exécution du budget et seront soulignés pour chaque catégorie de dépense. Les services sont mobilisés pour mettre en œuvre le Grenelle de l’environnement. L’Europe poursuit sa production législative avec l’adoption de la directive 2008/56/CE du 17 juin 2008 établissant un cadre d’action communautaire dans le domaine de la politique pour le milieu marin, qui reprend les méthodologies de la directive cadre sur l’eau. Les directives que pilote le MEEDDAT (directive cadre sur l’eau, substances prioritaires dangereuses, eaux résiduaires urbaines [DERU], stratégie marine) couplées aux autres directives sur les milieux aquatiques et  celles du ressort d’autres ministères (nitrates, eau potable destinée à la consommation humaine, eaux de baignade..) forment un corpus complet dont l’application dépend de l’efficacité de la police de l’eau sur le terrain. L’achèvement de la construction du service unique départemental de police de l’eau se concrétise par la démarche de fusion des directions départementales de l’équipement (DDE) et des directions départementales de l’agriculture et de la forêt (DDAF) dans les futures directions départementales des territoires (DDT), directions interministérielles qui réuniront les services de police de l’eau des DDAF et, lorsqu’elles existent, les cellules de qualité des eaux littorales (CQEL) des DDE. Dans le prolongement de cette rationalisation organisationnelle, la démarche de la révision générale des politiques publiques (RGPP) va favoriser le rapprochement des services de l’Etat chargés de la police de l’eau et des équipes des établissements publics (l’ONEMA, Office national des eaux et des milieux aquatiques, et l’ONFCS, Office national de la chasse et de la faune sauvages), sous la coordination du préfet de département, afin d’intensifier la présence des services sur le terrain. La mise en œuvre de la DERU suppose, outre des services de police efficaces, un soutien pour les collectivités territoriales qui n’ont pas encore mis aux normes leurs stations d’épuration. C’est l’objet du Plan Borloo qui donne notamment aux préfets des pouvoirs étendus en termes de mise en demeure des collectivités. Il prévoit également que l’ensemble des collectivités non conformes doivent contractualiser avec les agences de l’eau sur un échéancier de mise en conformité. Par ailleurs, les agences ont mis en place des mesures de dégressivité des aides pour les collectivités retardataires. Le plan a permis de mettre en place une enveloppe de 1,5 milliards d’euros de prêts sur fonds d’épargne auprès de la Caisse des Dépôts. Une convention a été signée avec la Caisse des Dépôts en janvier 2009 mettant à disposition des agences de l’eau une première tranche de 1 milliard d’euros pour aider les communes retardataires à exécuter leurs obligations. Une tranche de 300 M€ est mise à disposition des collectivités territoriales d’outre-mer. Le paiement des engagements de l’Etat dans les DOM et COM se poursuit : 6M€ ont été dégagés par redéploiement pour financer le paiement des factures exigibles pour l’application de la DERU. Enfin, la mise en place du Système d’information sur l’eau (SIeau) se poursuit avec l’approfondissement des mesures en matière d’hydrobiologie, composante essentielle de l’appréciation du bon état des eaux et des milieux aquatiques. S’agissant des actions de gouvernance, la valorisation des données sur l’eau et la coordination inter bassin ont constitué les temps forts de 2008, avec le soutien aux Schémas d’aménagement et de gestion des eaux (SAGE), les Schémas directeurs d’aménagement et de gestion des eaux (SDAGE) étant en cours d’élaboration par les comités de bassin. POLITIQUE DE LA PROTECTION ET LA RESTAURATION DU VIVANT SAUVAGE 60% des écosystèmes à l’échelle mondiale sont dégradés alors que les services économiques, culturels et environnementaux qu’ils rendent à nos sociétés demeurent indispensables à notre développement et à notre avenir. La France possède, du fait notamment de sa présence outre-mer et de ses territoires marins, un patrimoine naturel exceptionnel. Elle porte donc, à ce titre, une responsabilité particulière en matière de conservation de la biodiversité mondiale. La stratégie déployée depuis plusieurs années dans le domaine de la nature et des paysages, renforcée par les conclusions du Grenelle de l’environnement, a consisté à valoriser les territoires par une gestion durable du patrimoine naturel, au moyen d’outils réglementaires et incitatifs, tout en veillant à la maîtrise des dépenses publiques. Le premier objectif (objectif n°3) vise à améliorer l’efficacité biologique et l’efficience du réseau des espaces protégés au titre de la nature et des paysages. En 2008, le développement du réseau des espaces protégés et le déploiement des outils permettant sa bonne gestion se sont poursuivis. Quatre réserves naturelles nationales ont ainsi été créées, le réseau couvrant désormais 2,7 millions d’hectares (terrestres et marins). L’outil méthodologique permettant de rationaliser, sur la base de critères objectifs, les dotations financières apportées par l’Etat et  d’améliorer ainsi l’efficience de la gestion de ces espaces, a été finalisé. Suite aux engagements du Grenelle de l’environnement, l’année 2008 a par ailleurs vu le lancement des réflexions pour l’élaboration d’une stratégie nationale pour les aires protégées terrestres qui devra permettre de fixer des priorités de classement dans les années à venir. Enfin, dans le cadre de la stratégie nationale pour les aires marines protégées et conformément à l’objectif du Grenelle de l’environnement de création d’ici 2012 de 10 parcs naturels marins (dont le parc naturel marin d’Iroise), deux projets de parcs naturels marins ont été mis à l’étude. Le second objectif (objectif n°4) prévoit d’inciter, par le biais d’actions partenariales, à la conservation des espaces naturels et des espèces animales et végétales menacés.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Protection de l’environnement et prévention des risques Programme n° 181 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 Fin 2008, le réseau des sites Natura 2000 comptait 1718 sites couvrant plus de 6,8 millions d’hectares. Des documents d'objectifs (DOCOB) étaient engagés sur les deux tiers du réseau et plus de 800 sites étaient entrés en phase d’animation. La poursuite de cette cadence devrait permettre d’atteindre l’objectif fixé par l’Union européenne : doter, à coûts maîtrisés, tous les sites Natura 2000 de plans de gestion d’ici 2010/2011. Par ailleurs, l’obligation communautaire de constituer un réseau en mer cohérent et suffisant d’ici à la mi-2008 a nécessité un travail important de formalisation et de mise en œuvre des procédures relatives à la désignation des sites Natura 2000 pour les habitats naturels et les espèces d’intérêt communautaire présents dans l’espace maritime. Conformément à ses engagements, la France a transmis à la Commission européenne les premières propositions de sites constituant le réseau « Natura 2000 en mer » français. A  ce jour, une centaine de sites ont fait l’objet d’une étude, 76 ont été transmis à la Commission en octobre 2008, une vingtaine devant suivre prochainement. Le réseau sera complété ultérieurement en haute mer. Un bilan satisfaisant mérite donc d’être dressé. Il résulte principalement des éléments stratégiques de pilotage suivants:
 
@@ -10180,7 +9879,6 @@ Fin 2008, le réseau des sites Natura 2000 comptait 1718 sites couvrant plus de 
 L’Autorité de sûreté nucléaire (ASN) assure, au nom de l’État, le contrôle de la sûreté nucléaire et de la radioprotection pour protéger les travailleurs, les patients, le public et l’environnement des risques liés aux activités nucléaires. Elle contribue à l’information du public. L’ASN est une autorité administrative indépendante créée par la loi du 13 juin 2006 relative à la transparence et à la sécurité en matière nucléaire. Sur le plan de la performance, les résultats enregistrés en 2008 sont satisfaisants dans la mesure où les cibles fixées aux indicateurs stratégiques ont été atteintes. L’ASN a été en mesure d’améliorer ses performances en matière de maîtrise des délais d’instruction et sa notoriété est en augmentation.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques RAPPORT ANNUEL DE PERFORMANCES Programme n° 181 333 -->
 
 <!-- tableau id=p333-t190 pages=333 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -10214,7 +9912,6 @@ L’Autorité de sûreté nucléaire (ASN) assure, au nom de l’État, le contr
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Protection de l’environnement et prévention des risques Programme n° 181 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -10261,7 +9958,6 @@ L’Autorité de sûreté nucléaire (ASN) assure, au nom de l’État, le contr
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques CRÉDITS DU PROGRAMME Programme n° 181 335 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -10308,7 +10004,6 @@ L’Autorité de sûreté nucléaire (ASN) assure, au nom de l’État, le contr
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Protection de l’environnement et prévention des risques Programme n° 181 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -10327,7 +10022,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques CRÉDITS DU PROGRAMME Programme n° 181 337 -->
 
 <!-- tableau id=p337-t236 pages=337 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -10368,7 +10062,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Protection de l’environnement et prévention des risques Programme n° 181 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -10443,7 +10136,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques CRÉDITS DU PROGRAMME Programme n° 181 339 -->
 
 <!-- tableau id=p339-t506 pages=339 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -10454,7 +10146,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Protection de l’environnement et prévention des risques Programme n° 181 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES10
 
@@ -10524,20 +10215,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques CRÉDITS DU PROGRAMME Programme n° 181 341 -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Protection de l’environnement et prévention des risques Programme n° 181 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 [^10]: 10 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques CRÉDITS DU PROGRAMME Programme n° 181 341 -->
 
 [^11]: 11 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Protection de l’environnement et prévention des risques Programme n° 181 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p342-t150 pages=342 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (4)
@@ -10585,7 +10272,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 181 Protection de l’environnement et prévention des risques 343 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -10612,7 +10298,6 @@ Action n°08 (5,31%)
 Action n°09 (29,43%)
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Protection de l’environnement et prévention des risques Programme n° 181 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -10631,7 +10316,6 @@ Le programme compte, en qualité de chef de file, pas moins de 70 opérateurs, d
 Le schéma d’organisation financière est constitué de 5 budgets opérationnels de programme (BOP) d’administration centrale (BOP support, DPPR, DNP, DE et ASN) et de 29 BOP déconcentrés dont 3 BOP de bassin, en cohérence avec la mise en place des pôles régionaux « écologie et développement durable » et les contrats d’objectifs qui lient l’Etat est ses principaux opérateurs. Une convention de gestion, pour la prévention des inondations, précise les articulations entre le responsable de programme, les responsables de BOP régionaux et les préfets de bassin.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 181 Protection de l’environnement et prévention des risques 345 -->
 
 #### PRESENTATION DES ACTIONS
 
@@ -10646,7 +10330,6 @@ ACTION n° 08 : Soutien au programme
 ACTION n° 09 : Contrôle de la sûreté nucléaire et de la radioprotection
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -10677,7 +10360,6 @@ Les différents types de contrôles réalisés par les inspecteurs des installat
 - sanctions pénales (PV). Effectif de l’inspection : ETPT déclarés par l’ensemble des services déconcentrés (essentiellement DRIRE, DDSV, STIIIC, DDASS et DDEA), dans le logiciel Temporel pour les DRIRE et dans les statistiques d’activité annuelle de l’inspection des installations classées pour les autres services. Ces ETPT comprennent l’ensemble des temps de travail des agents techniques et administratifs. Un coefficient 0.6 est affecté aux nouveaux inspecteurs ayant pris leur fonction depuis moins d’un an. Source : la DGPR réalise chaque année, avec l’aide des DRIRE, un exercice de collecte de données statistiques de l’activité de l’ensemble des services d’inspection des installations classées pour l’année écoulée. Les différents types de contrôles et de suites formelles figurent dans cette enquête. Les DRIRE disposent par ailleurs d’un système de gestion informatisé des données des installations classées (GIDIC). En 2008 des priorités en matière d’instruction ont été données, en particulier pour la mise en œuvre des plans de prévention des risques technologiques (PPRT) et de la directive européenne IPPC relative à la prévention et à la réduction intégrée de la pollution imposant aux États membres de généraliser le recours aux « meilleures techniques disponibles » dans les installations les plus polluantes (environ 7000 établissements concernés en France). Ce travail très lourd réduit le temps disponible pour les autres types d’actions. Néanmoins des renforts de 10 postes d’inspecteurs en DRIRE en 2007 et de 28 en 2008 étaient programmés. C’est pourquoi une cible stable par rapport aux résultats 2006 avait été fixée pour 2007 et 2008. Finalement le retard dans le recrutement des renforts des DRIRE et un léger recul des ETPT d’inspection affectés dans les DDSV ont amené à une stagnation du nombre d’inspecteurs en 2007 puis en 2008. Par ailleurs les réorganisations en cours dans les services sont consommatrices d’unités d’œuvre et impactent la productivité. L’effort relatif maintenu sur les contrôles en 2007 n’a donc pu être poursuivi en 2008, ce qui explique la baisse de l’indicateur de 25 à 24.4
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 347 -->
 
 #### INDICATEUR 1.2 : Délai moyen d’élaboration d’un PPRT
 
@@ -10723,7 +10405,6 @@ Taux de recyclage des déchets d’emballage : La donnée concernant le recyclag
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -10759,7 +10440,6 @@ Commentaires techniques
 Ces sous-indicateurs rendent donc compte à la fois de l’avancement du programme national d’élaboration des PPRN et de l’efficience des politiques et des services dans l’atteinte de leurs objectifs annuels. Sous-indicateur 1 : Selon la base de données GASPAR, pour l'année 2008, près de 800 nouvelles communes ont été couvertes par au moins un plan de prévention des risques naturels (PPRN) approuvé en France, ce qui dépasse les objectifs prévus. Ceci s’explique notamment par l’aboutissement de procédures d’élaboration de PPRN par bassin. Près des 4/5 des PPRN 2008 approuvés concernent le risque d'inondation. Le 1/5 des PPRN 2008 approuvés concerne respectivement les PPRN mouvements de terrain (17,2%), les PPRN séisme (1,2%), les PPRN avalanches (1%), les PPRN Tempête/Cyclone (0,4%), les PPRN Eruption Volcanique (0,4%) et les PPRN Incendies et Feux de forêt (0,4%). Parmi les communes couvertes, près de quarante ont plus de 10000 habitants et  près de 130  ont plus de 2 000 habitants, Au nombre des communes les plus peuplées, on peut citer : Besançon (122 000 habitants, PPRN inondations approuvé le 28/03/2008),  Caen (117 000 habitants, PPRN inondations approuvé le 10/07/2008), Colmar (67 000 habitants, PPRN inondations approuvé le 14/03/2008) et Cholet (56 000 habitants, PPRN inondations approuvé le 15/10/2008). Sous-indicateur 2 : La valeur  de l’indicateur pour l’année 2008 est de 25 000 €, cohérent avec la valeur 2007 mais en deçà de la prévision (30 000 €). Le coût moyen des PPR approuvés en 2008 reste donc inférieur à la valeur cible.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 349 -->
 
 Ceci s’explique notamment par le fait que les PPRN menés à leur terme en 2008 concernaient, comme les années passées,  un pourcentage élevé des communes rurales et également la prévention du risque lié au retrait-gonflement des argiles, plans pour lesquels des économies d‘échelle sont possibles. Les coûts sont toutefois très progressifs des communes rurales aux communes urbaines. La stabilité de la moyenne alors que le nombre de PPRN approuvés est très important résulte d’une part du plus grand nombre de communes rurales et de l’approbation par bassin et par agglomération qui permet de mieux coordonner les procédures et de bien mutualiser les dépenses. ANALYSE DES RÉSULTATS
 
@@ -10782,7 +10462,6 @@ Commentaires techniques
 Depuis fin 2006, les réseaux de surveillance de la qualité des eaux prévus par la directive-cadre sur l’eau (DCE) sont progressivement mis en place dans chaque bassin et les opérations de contrôle de l’état des eaux ont commencé en 2007. L’indicateur « qualité des eaux » est donc renseigné depuis le RAP 2007. Cependant, cet indicateur est encore en cours de construction, avec la prise en compte progressive des différents éléments de qualité et la mise au point des méthodes d’évaluation de l’état des masses d’eau qui n’est pas encore achevée. Les valeurs présentées ici sont calculées par extrapolation, selon la superficie des bassins, sur la base de diagnostics réalisés à partir de données disponibles mais partielles, et de méthodes provisoires, ce qui génère une marge d’incertitude importante. Sa précision sera progressivement améliorée. Les données collectées par l’ONEMA ont été fournies par les agences de l’eau ou les délégations de bassin, responsables de l’évaluation ; pour les quelques valeurs non disponibles au moment de l’élaboration du RAP, la valeur fournie pour le RAP 2007 a été utilisée. Mode de calcul : Conformément à la directive-cadre sur l’eau, le classement dans la catégorie « bon état » d’une masse d’eau de surface dépend de sa situation au regard de l’état écologique et de l’état chimique, tandis que les masses d’eau souterraines sont classées par rapport à leur état quantitatif et chimique. La pondération des résultats obtenus par catégorie de masses d’eau est calculée en fonction du nombre de masses d’eau, indépendamment de leur volume. Il faut noter que l’indicateur prend en compte l’état des eaux souterraines, bien que de façon minoritaire du fait de cette pondération. Source : réseaux de surveillance de la qualité des eaux. Organisme technique en charge de la collecte des données : ONEMA
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 2.2 : Teneur en nitrates des eaux
 
@@ -10819,7 +10498,6 @@ Trois échéances sont fixées par la directive du 21 mai 1991 relative aux eaux
 - 1998 : mise aux normes des rejets des stations d'épuration en agglomérations de + 10.000 EH en zones sensibles (EH = équivalent-habitant), - 2000 : mise aux normes ds rejets des stations d'épuration en agglomérations de + 15.000 EH en zones normales, - 2005 : mise aux normes des station d’épuration de toutes les autres agglomérations. Les 3 sous-indicateurs indiquent la situation de conformité en termes d’équipement des stations d’épuration en fonction de la taille des agglomérations d’assainissement et de la sensibilité du milieu de rejet. Les données de la base de données ERU sont réactualisées au cours du premier semestre de l'année N+1. Cette bases de données a été fiabilisée d’années en années ce qui s’est notamment traduit par une augmentation de la détection du nombre de non-conformité compte tenu de la meilleure connaissance du fonctionnement des stations par les services. Par ailleurs, la révision des zones sensibles intervenue en 2006 a augmenté le nombre de stations d’épuration situées en zones sensibles (544 au lieu de 350) et diminué le nombre de stations d’épuration soumises à l’échéance 2000. Les prévisions 2008 et 2009 ont été actualisées en conséquence. La cible du sous-indicateur relatif aux stations en agglomérations de plus de 10 000 EH en zones sensibles est d’atteindre 100 % de conformité en 2011 sous l’effet du contentieux communautaire (échéance 1998). Les cibles affichées pour l’année 2011 sont des cibles intermédiaires pour les stations en agglomérations de plus de 15 000 EH en zones normales (échéance 2000) et pour les stations en autres agglomérations de plus de 2000 EH (échéance 2005). Pour ces stations, il est prévu d’atteindre 100% en 2012 suite à l’adoption du plan d’action pour la mise aux normes de l’assainissement des eaux usées des agglomérations françaises. Source : base de données ERU déployée dans les DIREN fin 2003.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 351 -->
 
 #### INDICATEUR 2.4 : Préservation de la ressource en eau
 
@@ -10861,7 +10539,6 @@ Mode de calcul : -Numérateur = dépenses de fonctionnement (dépenses de person
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -10886,7 +10563,6 @@ Sous-indicateur n°1 : Pourcentage de la population en zone inondable protégée
 - Numérateur = Nombre de barrages non concédés de classe A ayant fait l’objet d’une revue de sûreté (ou d'une visite décennale) de moins de 10 ans - Dénominateur = Nombre de barrages non concédés de classe A. Source : logiciels de suivi BARDIGUES Sous-indicateur n°3 : Fiabilité de la carte vigilance crues En 2006, le service central d’hydro-météorologie et d’appui à la prévision des inondations (SCHAPI) a mis en œuvre une carte nationale de vigilance crues, disponible sur Internet depuis le 11 juillet 2006, à l’image de la vigilance météorologique. Elle a été intégrée au dispositif interministériel de vigilance intégrée en 2007. Cette carte nationale de vigilance crues permet au public et aux décideurs (maires, préfets etc.) d’accéder à toutes les données relatives aux crues prévues ou observées sur les cours d’eau inscrits dans les schémas directeurs de la prévision des crues. Afin d’en améliorer la fiabilité, la carte vigilance-crues fait l’objet d’une évaluation réalisée par le comité de suivi, après l’événement. Mode de calcul : -Numérateur = nombre de tronçons publiés avec une couleur orange ou rouge pertinente (N1 = nombre d’alertes pertinentes publiées)
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 353 -->
 
 -Dénominateur = nombre total de tronçons publiés avec une couleur orange ou rouge, ou qui auraient dû être publiés avec de telles couleurs (N2 = N1+ N3 + N4, où N3 est le nombre de tronçons publiés en orange et rouge non pertinents –c’est-à-dire les fausse alertes- et N4 le nombre de tronçons qui auraient dû être publiés en orange ou en rouge –c’est-à-dire les non détections). Source : données transmises au SCHAPI par les 22 services de prévision des crues. ANALYSE DES RÉSULTATS
 
@@ -10899,7 +10575,6 @@ Les conclusions du Grenelle de l’environnement au titre du programme de qualit
 - contrôler la construction d’ouvrages faisant obstacle à l’écoulement des eaux et à prévenir les inondations ;
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 - protéger les milieux aquatiques et les zones humides ;
 
@@ -10923,7 +10598,6 @@ Commentaires techniques
 - S’agissant du sous-indicateur relatif au coût annuel pour le MEDAD de l’hectare de zone centrale de parcs nationaux, la collecte des données budgétaires s’est là encore fondée sur les comptes rendus des budgets opérationnels de programme (crédits de paiement mandatés dans l’année pour le fonctionnement et les investissements des parcs nationaux existants et les missions de créations des parcs). Les données concernant les surfaces sont issues des textes législatifs réglementaires qui fixent les superficies cadastrales des zones centrales de parcs nationaux. Il convient de préciser que, conformément aux dispositions de la loi du 14 avril 2006, la superficie des parcs comprend aujourd’hui le cœur de parc et une zone d’adhésion dont la prise en compte dans le calcul de l’indicateur n’interviendra qu’à compter de 2011, c’est-à-dire au terme de la conclusion des chartes d’adhésion. Par ailleurs, s’il a été convenu de ne pas intégrer les données relatives au Parc national de la Guyane dans le calcul de l’indicateur, la très grande superficie du parc contribuant à faire baisser artificiellement la valeur de l’indicateur, les crédits destinés à Parcs nationaux de France (PNF) sont en revanche pris en compte, l’établissement ayant notamment vocation à renforcer la qualité de gestion des parcs.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 355 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -10945,7 +10619,6 @@ La valeur contenue du sous-indicateur relatif au coût pour le MEEDDAT de l’he
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -10975,7 +10648,6 @@ Commentaires techniques
 La méthodologie de recensement des accidents est devenue encore plus robuste en 2008 permettant, ainsi, d’améliorer notre capacité de détection des accidents. De ce fait, l’augmentation du nombre d’accidents recensés dus au gaz n’est pas significative. Par rapport à l’année 2007, il a été demandé aux sources d’information de faire un reporting plus détaillées sur les circonstances et les causes probables des accidents. C’est le cas pour le Comité Français du Butane et du Propane (CFBP) et le réseau des DRIRE.  Certains flux d’informations ont été adaptés pour tenir compte de la réorganisation des services de l’administration centrale. Ainsi, la revue de presse quotidienne régionale fournie par le centre de documentation de la direction générale des entreprises au ministère de l’économie, de l’industrie et de l’emploi (MEIE) est désormais fournie par la direction de la communication du ministère de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire (MEEDDAT).
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 357 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -10994,7 +10666,6 @@ Indicateur 5.1.1 Accidents « gaz » Le nombre total d’accidents dû au gaz re
 - la mise en place d’un « observatoire élargi » pour améliorer le retour d’expérience. L’augmentation du nombre total d’accidents dans le bilan global est due à l’accroissement du nombre d’accidents dans le domaine de l’utilisation domestique du gaz. Il passe de 60 en 2007 à 72 en 2008, soit 20% d’augmentation d’une année sur l’autre. Cette augmentation concerne les installations intérieures de gaz. Il n’est pas possible de connaître plus précisément les causes de ces fuites, les explosions détruisant souvent les éléments de preuve. Concernant l’action visant à imposer un dispositif de sécurité de flamme pour les tables de cuisson permettant ainsi d’éviter une extinction accidentelle de flamme et l’accumulation de gaz combustible dans un logement, la révision en cours de la directive européenne 90/396/CEE du 29 juin 1990 concernant les appareils à gaz devrait permettre d'intégrer, à la demande de l’État français et de plusieurs autres pays membres de l’Union Européenne, une modification d’un de ces articles permettant ainsi d’imposer le dispositif de sécurité précité. En attendant, la révision en 2008 de la norme harmonisée NF EN 31-1-1 concernant les appareils de cuisson domestiques utilisant le gaz, impose la présence d'un dispositif de surveillance de flamme sur tous les brûleurs à partir du 1er avril 2010. En conséquence, les appareils de cuisson domestiques mis sur le marché européen après cette date devront être équipés d’un dispositif de surveillance de flamme sur tous les brûleurs, à moins que leur fabricant puisse démontrer qu’il obtient le même niveau de sécurité par un autre moye, ce qui parait hautement improbable en l’état actuel des connaissances techniques. Dans la continuité des actions engagées courant 2007, la mise en œuvre du contrat de service public négocié entre l'Etat et GDF-SUEZ devrait permettre de réduire le parc des « tubes souples » de raccordement entre un appareil à gaz et une alimentation en gaz (GPL ou gaz naturel) : cette action présente des enjeux importants en termes de sécurité. Enfin, il est important de souligner que les actions de surveillance du marché conduites par le ministère mettent très régulièrement en évidence l'entrée sur le marché européen de produits non-conformes avec, bien souvent, des non-conformités qui présentent des dangers graves. Face à cette situation préoccupante, le MEEDDAT a engagé une réflexion de fond en vue d’améliorer la surveillance du marché en relation avec les Douanes et avec la Direction générale de la concurrence et de la répression des fraudes. La conformité des produits aux exigences essentielles de sécurité définies dans la directive relative aux appareils à gaz constitue la principale sécurité pour réduire les accidents domestiques. La sécurité de ces matériels exige donc une coopération entre les États membres de l'Union européenne. La France agit en ce sens auprès de ses homologues et de la Commission.
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Protection de l’environnement et prévention des risques Programme n° 181 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 ##### 5.1.2 Accidents « mines et carrières »
 
@@ -11016,7 +10687,6 @@ La situation 2008 des accidents graves et mortels en carrière est critique avec
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 181 Protection de l’environnement et prévention des risques 359 -->
 
 #### INDICATEUR 6.2 : Taux de notoriété de l’autorité de sûreté nucléaire auprès du grand public et taux de satisfaction sur sa mission d’information des publics
 
@@ -11034,7 +10704,6 @@ La situation 2008 des accidents graves et mortels en carrière est critique avec
 Le changement de statut de l’ASN, intervenu en juin 2006, a eu pour conséquence une évolution de son domaine de compétence et donc des décisions qu’elle doit prendre. En outre, pour ce qui concerne les installations nucléaires de base, les définitions des décisions qui relèvent de l’ASN ont été précisées fin 2007 par voie réglementaire. Pour l’année 2008, on notera une nouvelle fois une augmentation significative du nombre d’instructions de décisions dans le nucléaire de proximité de plus de 20%. L’ASN a instruit plus de 3 500 dossiers en 2008 contre moins de 3 000 en 2007. Néanmoins, malgré cet accroissement de la charge de travail induite par l’augmentation du nombre d’instruction, l’ASN a été en mesure d’améliorer ses performances en matière de maîtrise des délais d’instruction. Pour mémoire, dans la continuité de 2007, le réalisé 2008 pour le deuxième sous indicateur est présenté sous forme cumulé. Il se rapporte donc à une cible cumulée de 100%. Par rapport au PAP 2008, le libellé du deuxième sous-indicateur a été modifié. En effet, au lieu de « Décisions de l’ASN de l’année N prises avec un retard inférieur à 30% du délai total », ce sous-indicateur s’intitule désormais « Décisions de l’ASN de l’année N prises avec un retard inférieur à 30% du délai de référence ». Cette modification de l’intitulé n’a aucun impact sur les modalités de suivi de ce sous-indicateur, mais permet, par contre, de le clarifier. La quatrième vague du baromètre de notoriété commandé par l’ASN à TNS – SOFRES marque un gain de notoriété de l’ASN auprès du grand public : 29% des personnes interrogées disent connaître l’ASN comme l’organisme chargé du contrôle du nucléaire en France, un résultat en forte progression par rapport à 2007 (+ 8 points). Cette progression est à relier aux événements de l’été 2008, notamment celui du Tricastin, qui ont conduit l’ASN à avoir une présence accrue dans les médias, contribuant ainsi à rendre plus visible son action et ses missions. En matière de satisfaction du public averti sur l’information délivrée par l’ASN au grand public, on note en 2008 une hausse de 2 points (25 %). Cette évolution reflète la meilleure connaissance de l’ASN et de ses missions.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11077,7 +10746,6 @@ Le changement de statut de l’ASN, intervenu en juin 2006, a eu pour conséquen
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 361 -->
 
 <!-- tableau id=p361-t137 pages=361 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -11115,7 +10783,6 @@ En 2008, la structure des emplois de l’ASN est la suivante : -76 % d’agents 
 - 94 agents mis à disposition.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p362-t135 pages=362 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -11162,7 +10829,6 @@ La revalorisation du point fonction publique intervenue au 1er mars 2008 (0,5%) 
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 363 -->
 
 <!-- tableau id=p363-t137 pages=363 -->
 - **Titre** : CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
@@ -11189,7 +10855,6 @@ L'année 2008 a été marquée par une actualité politique et institutionnelle 
 Les montants des autorisations d’engagement en ce qui concerne cette politique doivent être corrigés pour donner une vision précise des crédits réellement consommés. Le montant d’AE engagé en 2008 résulte notamment des engagements de l’année et des retraits d’engagements opérés sur une partie des AE engagées au profit de l’ADEME (257,6 M€). La justification des dépenses présentée ci-après prend en compte ce désengagement d’AE de l’ADEME et reflète ainsi la consommation réelle des engagements au titre de l’année 2008. Le contexte politique et institutionnel a fortement marqué l’année 2008. Ceci a généré un décalage dans le temps de certaines actions prioritaires, plus importantes que prévues,  dans le domaine des risques, notamment les PPRT (plans de prévention des risques technologiques), et impacté le rythme d’exécution de la dépense.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Politique de l’eau : L’année 2008 marque le début de l’application de la loi sur l’eau et les milieux aquatiques, qui fournit les outils d’application de la directive cadre sur l’eau, grâce à la publication rapide des décrets d’application. Les transferts de charge à l’ONEMA qui en découlent sont perceptibles dans l’exécution du budget et seront soulignés pour chaque catégorie de dépense. Les engagements et paiements n’atteignent pas toujours les montants prévus. Cependant il est à noter le redéploiement de crédits sur l’action 1 du programme 181 afin de financer la politique de gestion des crues, et notamment le plan Rhône. Politique de la nature : L'année 2008 a été marquée par une nouvelle hausse importante des crédits destinés à la préservation de la biodiversité et des paysages (environ 30%). Conjugués au contexte politique et institutionnel très chargé, ces éléments ont très fortement impacté la consommation des crédits en 2008 ainsi que le rythme et le niveau d’exécution de la dépense. Dans ce contexte, le recours à la fongibilité au sein du programme 181 et à un transfert vers l'action "plan Loire grandeur nature" du programme 162 « Interventions territoriales de l’Etat » a permis d’atteindre un taux satisfaisant de consommation des crédits dédiés aux politiques nature et paysages (98% en AE et 96% en CP après redéploiements). Au sein du programme 181, ces crédits ont été prioritairement affectés à la résorption de l’endettement des départements et collectivités d’outre-mer en matière d’eaux résiduaires urbaines et au BOP de Bassin Rhône-Méditerranée pour le paiement d’opérations notamment relatives au volet inondation des contrats de rivière.
 
@@ -11224,7 +10889,6 @@ Politique de l’eau : L’année 2008 marque le début de l’application de la
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 365 -->
 
 <!-- tableau id=p365-t174 pages=365 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -11251,7 +10915,6 @@ Politique de l’eau : L’année 2008 marque le début de l’application de la
 Les engagements non couverts par des CP fin 2007 intègrent 446,4 M€ d’engagements au profit de l’ADEME. Le montant d’AE engagé en 2008 résulte notamment des engagements de l’année et des retraits d’engagements opérés sur une partie des AE engagées au profit de l’ADEME (257,6 M € de désengagements opérés en 2008). Le solde d’AE non couvert par des paiements au 31/12/2008 comprend 188,8 M€ d’AE au profit de l’ADEME antérieures à 2007.
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -11293,7 +10956,6 @@ Les engagements non couverts par des CP fin 2007 intègrent 446,4 M€ d’engag
 L’inspection des installations classées assure la police des installations classées industrielles et agricoles sur l’ensemble du territoire, ainsi que la concertation et l’information sur les questions de prévention des pollutions et des risques. Les inspecteurs appartiennent à divers services, dont essentiellement les DRIRE, les DDSV et le STIIIC (préfecture de police de Paris). Le budget global consacré à l’inspection des installations classées (action, animation et suivi de l’inspection des installations classées, programme de modernisation de l’inspection.) représente 4 981 926 € d’AE et 4 166 926 € de CP comprenant : -100 000 € d’AE et 800 000 € de CP ont été notamment consacrés à la base de données nationale des installations classées et à la mise à disposition d’informations ;
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 367 -->
 
 -4 601 926 € d’AE et 2 776 926 € de CP ont été également nécessaires pour les actions locales de prévention des risques relatives à l’inspection des installations classées, aux risques accidentels, ou à l’air (animation, formation, publication, frais d’analyse, de contrôle et de mesure de polluants…) ; -280 000 € d’AE et 590 000 € de CP à des actions de formation et d’information, et à des colloques. Par ailleurs, 2 001 665 € d’AE et 1 600 649 € de CP ont été consacrés à la maîtrise des risques accidentels : cette partie recouvre les actions de l’inspection des installations classées afin de maîtriser les risques accidentels sur les sites (instruction d’études de dangers, inspections,…), à l’exception des crédits dédiés aux comités locaux d’information et de concertation (CLIC) et des plans de prévention des risques technologiques (PPRT) présentés ci-après. Concernant le contentieux relatif aux installations classées, 1 368 074 € en AE/CP ont été consacrés aux frais de justice, de contentieux et aux intérêts moratoires. La DGPR a connu deux contentieux importants qui représentent 60% des crédits consacrés à ce domaine en 2008 :
 
@@ -11308,7 +10970,6 @@ La loi sur les risques du 30 juillet 2003 a prévu la mise en place, autour des 
 927 395€ en AE et 569 709 € en CP ont servi d’une part  à la réalisation d’études relatives à l’évaluation de substances chimiques, notamment en vue de préparer la France à l’application du règlement REACH et de la réglementation « Biocides », et d’autre part à la mise en œuvre du système d’information relatifs aux produits  biocides (outil « Salambo »).
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### Prévention et recyclage de la production des déchets
 
@@ -11343,7 +11004,6 @@ La loi sur les risques du 30 juillet 2003 a prévu la mise en place, autour des 
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 369 -->
 
 Remarque : la différence importante entre la consommation d’AE et la prévision résulte essentiellement de la procédure de désengagement des AE de l’ADEME antérieures à 2007 à hauteur de 257 483 366 €. Opérateurs principaux
 
@@ -11362,7 +11022,6 @@ Concernant le Bureau de recherche géologique et minière (BRGM), la  mise à jo
 - conventions 2008 : 3 897 308 € en AE et 1 948 654 € en CP.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### Prévention des risques naturels
 
@@ -11395,7 +11054,6 @@ Les dépenses se décomposent de la manière suivante : -cartographie des zones 
 Le linéaire du DPF non navigable dont le MEEDDAT est chargé est de 7 589 km. L’entretien porte sur environ un tiers de ce linéaire pour un coût moyen de maintenance d’environ 650 € par km, ce qui indique que les travaux les moins coûteux, en raison notamment de la meilleure accessibilité du domaine, sont réalisés en priorité.
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 371 -->
 
 #### Activités du Service central d’hydrométéorologie et d’appui à la prévision des inondations (SCHAPI) et des services de prévision des crues (SPC)
 
@@ -11429,7 +11087,6 @@ Les dépenses de contentieux ont porté principalement sur le contentieux EPALA 
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### A) PREVENTION DES RISQUES
 
@@ -11454,7 +11111,6 @@ Les engagements et mandatements, pour un montant de 184 523 € en AE et 257 483
 En ce qui concerne les dépenses pour immobilisations incorporelles de l’Etat, le retard pris dans la mise en œuvre des plans de prévention des risques technologiques entraîne une sous-consommation des AE prévues en LFI sur le titre 5. Des engagements et mandatements, à hauteur de 359 206 € en AE et de 546 035 € en CP concernent d’une part les dépenses réalisées pour la mise à jour du système d’information des installations classées en DRIRE (GIDIC) destiné à l’amélioration du suivi des établissements concernés et à une meilleure gestion de ce domaine (342 466 € en AE et 284 763 € en CP), et d’autre part des dépenses relatives à la poursuite de l’inventaire national spatialisé des émissions de polluants et gaz à effet de serre (16 740 € en AE et 135 772 € en CP) et à l’acquisition de licences IGN d’utilisation de bases de données géographiques (125 500 € en CP). 277 925 € en AE et 339 503 € en CP ont été consacrés à la mise en place d’un système informatique de déclaration des produits biocides. 166 614 € en AE et 3 563 € en CP correspondent aux dépenses engagées par les services déconcentrés pour la mise en ligne d'informations relatives aux risques et l'acquisition de licences IGN dans le domaine de la cartographie (photos et droits Internet).
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 373 -->
 
 #### B) POLITIQUE DE L’EAU
 
@@ -11493,7 +11149,6 @@ Ces études (environ 300 000 € par plan grand fleuve) évaluent différentes v
 BARDIGUES : 407 326 € en AE et 386 656 € en CP ont été consacrés au logiciel de gestion des barrages et des digues (BARDIGUES) afin de suivre ces ouvrages, leur état et les visites de sécurité qui les concernent. Ce logiciel a été modernisé sous peine de risquer de perdre les données qu’il contient. Achats et développement de logiciels pour le SCHAPI et les SPC : Une convention de collaboration a été signée notamment entre le SCHAPI et l’Institut de recherche et de développement (CNRS) pour le développement du logiciel ATHYS (logiciel visant à développer l’utilisation de modèles distribués pour la prévision opérationnelle des crues) pour un montant de 210 000 € pour 3 ans. Le décalage en AE-CP est expliqué par la signature en fin d’année de la convention. Hydrométrie : 30 000 € en AE ont permis le déploiement et l’infogérance de la plate-forme réseau de supervision nationale de l’hydrométrie.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p374-t163 pages=374 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -11539,7 +11194,6 @@ Ces dépenses d’intervention comprennent, pour 1 021 070  € en AE et en CP, 
 1 803 046 € en AE et 3 090 146 € en CP ont été consacrés à des études et travaux de prévention des risques naturels : il s’agit de financer la mise en œuvre du plan séisme aux Antilles tant des diagnostics de résistance que des travaux (renforcement des écoles, mise en sécurité des bâtiments nécessaires à la gestion de crise des collectivités territoriales, la sécurité et l’information des équipements publics des collectivités locales) et les missions qui sont confiées aux collectivités par la loi (information préventive des populations, la signalisation du risque, recensement des cavités souterraines, prise en compte du risque dans les documents d’urbanisme, concertation) ainsi que quelques actions de réductions de vulnérabilité en dehors des communes couvertes par un PPRN.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 375 -->
 
 <!-- tableau id=p375-t214 pages=375 -->
 - **Titre** : A4) TRANSFERTS AUX AUTRES COLLECTIVITES
@@ -11575,7 +11229,6 @@ Ces dépenses d’intervention comprennent, pour 1 021 070  € en AE et en CP, 
 L’État apporte son aide aux collectivités territoriales engagées dans la réalisation de programmes d’actions de prévention des inondations qui combinent information et association des populations, programmes d’études et de travaux de prévention du risque inondation et opérations de réduction de la vulnérabilité de l’existant tout en préservant les milieux naturels. La participation de l’État aux opérations réalisées par les collectivités territoriales dans le cadre des programmes d’action de prévention des inondations (PAPI) est de 25%, ou de 40% pour les opérations présentant un caractère innovant, en particulier en matière de ralentissement dynamique et de restauration des zones d’expansion des crues. En 2008 les principales dépenses engagées ont concerné l’Isère Savoyarde et les bassins versants de la Vistre et du Vidourle (Gard). Les plans grands fleuves et la majorité des PAPI et des opérations de prévention des inondations sur les autres bassins sont inclus dans les CPER 2007-2013. Le montant des AE nécessaires en 2008 pour les opérations CPER est de 21,22 M€. POLMAR a fait l’objet de paiements de subventions aux collectivités locales dans la région Pays de Loire (incident de Donges). Enfin, l’Etat a engagé des dépenses pour appliquer la directive ERU dans les DOM et les COM. Des montants de l’ordre de 5 à 6 M€ d’AE, selon les exercices, ont été délégués et engagés, avec 5 M€ de CP par an pour faire face aux paiements – mais une partie de ces CP a été annulée faute de dépenses immédiatement exigibles. Depuis la création de l’ONEMA chargé par la loi sur l’eau de la solidarité inter bassin, le financement des nouveaux projets a été transféré à l’opérateur. Les restes à payer sur les engagements antérieurs de l’Etat sont estimés à 7,049 M€ au 1er janvier 2009.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p376-t384 pages=376 -->
 - **Titre** : B2) TRANSFERTS AUX AUTRES COLLECTIVITES
@@ -11601,7 +11254,6 @@ Une subvention de 500 000 € en AE/CP au CEMAGREF a permis notamment de finance
 Six conventions de subvention avec des laboratoires de recherche ont été signées en 2008 portant sur des projets de modélisation. La différence en AE-CP provient de l’engagement fin 2007 d’une subvention avec le CERFACS comportant des paiements pluriannuels.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 377 -->
 
 #### Subvention pour la lutte contre les pollutions d’origine agricole
 
@@ -11647,7 +11299,6 @@ Cette subvention à l’INRA de 38 000  € en AE (avenant) et 78 000€ de CP p
 Ce montant correspond aux dépenses des services de police de l’eau et des cellules qualité des eaux littorales. Il est calculé en fonction du nombre d’ETP, du nombre d’actes établis (autorisations, déclarations, etc.) des caractéristiques locales des différents départements (étendue du territoire surveillé, difficultés naturelles, nombre de barrages et de digues, etc.) et des besoins en expertise technique (études sur l’origine de pollutions locales, etc.). Le nombre de kilomètres de cours d’eau, de l’ordre de 360.000 km, entre également en ligne de compte. Pour les services maritimes (Cellules qualité des eaux littorales), les calculs prennent en compte le nombre d’ETPT, le nombre de ports, le nombre de kilomètres de côtes (entre 5000 et 7200 km avec les îles selon les études).
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En liaison avec les équipes des établissements publics compétents (ONEMA et ONCFS), sous la coordination des MISE au niveau régional et sous l’autorité du préfet de département, les services de police de l’eau des DDAF et des DDEA (auxquels s’ajoutent les services d’axe et les cellules de qualité des eaux littorales du MEEDDAT) sont chargés des demandes d’autorisation et des déclarations adressées en application des lois du l’eau (les cas les plus fréquents portent sur les rejets d’eaux pluviales, les stations d’épuration, plans d’eau, prélèvements et travaux en rivière, et, pour les milieux marins, les travaux d’aménagement portuaires). Hors loi eau, les dossiers les plus nombreux portent sur les ICPE. Ils sont chargés de l’application des textes sur le terrain, par la pédagogie mais aussi par la sanction. Des plans de contrôle ont été appliqués dans le cadre de feuilles de route annuelles. Adaptation au changement climatique
 
@@ -11668,7 +11319,6 @@ Les principales dépenses concernent :
 - les frais de traduction : 14 631 € en AE et 15 566 € en CP. Gouvernance : gestion participative des bassins, concertation avec, notamment, 370 760 € d’AE d’achats d’espace pour une campagne radio sur le thème de l’eau et 125 000 € de CP sur AE antérieures (solde du plan de communication sur les pesticides de 2007).
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 379 -->
 
 #### Contentieux
 
@@ -11714,7 +11364,6 @@ Elle permet à l’organisation de participer d’une part aux réunions des ré
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Les crédits de fonctionnement consacrés à la connaissance, en forte hausse par rapport à 2007, et à la préservation des espèces menacées ont été plus systématiquement déployés dans le cadre de marchés publics. Une part importante des plans de restauration engagés en 2008 a ainsi fait l’objet d’appels d’offre. Les dépenses relatives à l’amélioration de la connaissance restent néanmoins davantage réalisées dans le cadre de partenariats avec des acteurs au savoir-faire reconnu (associations, établissements publics, collectivités locales), nécessitant la mobilisation importante de crédits d’intervention, et non de crédits de fonctionnement comme prévu en LFI. Le recours aux procédures de mise en concurrence explique le décalage observé entre le montant des AE consommées et celui des CP, ces derniers ne pouvant être mandatés qu’après certification du service fait. S’agissant des procédures relatives aux sites et paysages, 2008 a vu la poursuite du renforcement des moyens destinés au classement et à l’inscription des sites initié en 2007.
 
@@ -11749,7 +11398,6 @@ Les crédits de fonctionnement consacrés à la connaissance, en forte hausse pa
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 381 -->
 
 <!-- tableau id=p381-t524 pages=381 -->
 - **Titre** : Pour mémoire, restitution INDIA  : 34 035 718 94 275 272
@@ -11773,7 +11421,6 @@ Le volume des crédits mandatés en faveur des parcs nationaux s'est avéré moi
 - 40 000 € au titre du protocole d’acquisition de référentiels géographiques avec l'IGN et des frais de mise à jour et production des dépliants des réserves naturelles. S’agissant de l’Agence des aires marines protégées (AAMP), les crédits prévus pour l’investissement n’ont pu être engagés et mandatés en raison notamment du retard pris dans la réalisation des travaux de rénovation du siège de l’établissement. La subvention pour charges de service public accordée à l’Agence contribue au financement des actions suivantes :
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - appui au MEEDDAT pour la définition d’une stratégie nationale pour les aires marines protégées et pour la constitution du réseau Natura 2000 en mer ;
 
@@ -11824,7 +11471,6 @@ Ces investissements au profit des services de police de l’eau sont principalem
 Logiciels police de l’eau : ces dépenses correspondent au développement d’un logiciel de pilotage de l’activité des services de police de l’eau, CASCADE (Conception, Assistance, Suivi et Contrôle des Autorisations et Déclarations dans le domaine de l’Eau), et de son interopérabilité avec les autres logiciels utilisés par les services de police de l’eau. Ce logiciel s’avère essentiel en matière piscicole, le régime de déclaration risquant d’être rendu plus complexe dans ce domaine.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 383 -->
 
 Logiciels pour le SIEau : 54 083 € de CP sur AE antérieures permettront de solder un engagement relatif à la création d’un info-centre permettant la consolidation des données des agences de l’eau.
 
@@ -11867,7 +11513,6 @@ Ces crédits ont été déployés pour la poursuite de la mise en œuvre du prot
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### A) POLITIQUE DE L’EAU
 
@@ -11901,7 +11546,6 @@ Transition après décroisement des aides du budget général vers les agences d
 Subventions pour le soutien au bon état des milieux aquatiques comprenant principalement des achats effectués par le Conservatoire du littoral dans le marais poitevin (350 000 € en AE=CP), le soutien à la salmoniculture (630 322 € en AE=CP) et 45 000 € en AE et en CP de subvention à l'université de Metz pour les invertébrés benthiques dans les cours d'eau. Subventions versées dans le cadre du SIEau avec notamment  23 776 € en CP sur AE antérieures destinés au COFRAC (Comité français d'accréditation) pour le développement et la maintenance du programme d'accréditation réglementaire des laboratoires et 181 436 € de CP sur AE antérieures destinés à solder une convention avec l’IGN pour l’actualisation de la base de données Carthage (dépense transférée à l’ONEMA).
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 385 -->
 
 Subventions relatives à l’action internationale comprenant principalement le soutien au fonctionnement de diverses associations (Académie de l’eau : 80 000 € en AE =CP, Conseil Mondial de l’eau : 120 000 € en AE = CP, Programme solidarité Eau : 135 000 € en AE et 108 000 € en CP, ASTEE : 150 000 € en AE et 172 500 € de CP, ces dernières subventions ajustées pour tenir compte de la préparation du Forum mondial de l’eau à Istanbul) ainsi que 80 000 € en AE/CP pour les subventions des DIREN aux commissions internationales pour les fleuves frontaliers. Subventions diverses : 39 000€  de subventions en CP sur AE antérieures pour la Fédération nationale des collectivités concédantes et régies (FNCCR).
 
@@ -11922,7 +11566,6 @@ Subventions relatives à l’action internationale comprenant principalement le 
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p386-t113 pages=386 -->
 | Préservation des espèces | LFI 2008 › AE | LFI 2008 › CP | Exécution 2008 corrigée des erreurs d'imputation › AE | Exécution 2008 corrigée des erreurs d'imputation › CP | Commentaires › - Contribution à divers partenaires (collectivités, associations, établissements publics) pour des actions de réintroduction, de restauration ou de préservation d’espèces, aides aux |
@@ -11947,7 +11590,6 @@ Dépenses imputés à tort sur la catégorie 3-2 466 701 348 101
 L’année 2008 a vu la poursuite de la dynamique de création de réserves naturelles nationales, initiée en 2006, avec la création de 4 nouvelles réserves. Le niveau néanmoins contenu des dépenses illustre les efforts fournis par les gestionnaires et l’État pour maîtriser les coûts (élaboration et mise en oeuvre de plans de gestion, déploiement de synergies régionales) dans l’attente de l’application de la méthodologie relative aux coûts de gestion. L’exécution 2008 (dépenses d’intervention et de fonctionnement) a également été marquée par la poursuite de la relance de la politique de protection et de réhabilitation des sites, la priorité ayant été donnée à la protection des sites les plus menacés ou de ceux pour lesquels des mesures d’inscription ou de classement viendraient en appui d’autres politiques de préservation (Natura 2000, patrimoine mondial, etc.). S’agissant des OGS, les actions ont été ciblées afin d’assurer la pérennité d’une gestion de qualité par la poursuite des labellisations « grands sites de France ». Sous l’impulsion du protocole SINP, la montée en puissance du dispositif et la mobilisation des services centraux et déconcentrés et des établissements publics se sont poursuivies. Les moyens ont été déployés pour la mise en place de comités de suivi régionaux, la réalisation d’inventaires régionaux des dispositifs de collecte des données nature et paysages, des bases et des acteurs associés, la mise en place de groupes de travail et le lancement d’études. Enfin, la démarche de renforcement des plans nationaux de restauration des espèces menacées, initiée en 2007 et visant, notamment, à améliorer la formalisation, l’élaboration, le suivi et l’évaluation de ces plans et à développer le nombre de plans mis en œuvre, a été intensifiée en 2008. Il est prévu de mettre en œuvre une vingtaine de plans par an (plans nouveaux ou en renouvellement).
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 387 -->
 
 #### COÛTS SYNTHÉTIQUES
 
@@ -11982,7 +11624,6 @@ Les crédits de l’action 7 mis en place dans le cadre de Natura 2000 visent à
 Il convient de préciser au préalable que 1,2 M€ en AE et 2,2 M€ en CP ont été réaffectés a posteriori sur Natura 2000. On considère en effet que ces crédits, dédiés au reporting, à l’amélioration de la connaissance et à la désignation des sites marins, participent pleinement à la mise en œuvre du réseau. Par ailleurs les crédits alloués au GIP ATEN (110 000) ont été imputés sur la sous-action « Inventaire, expertises, méthodes de gestion et formations relatifs au patrimoine naturel et paysager ». Début 2009, sur 1718 sites, 836 disposent d’un DOCOB approuvé ou achevé, et 473 d’un DOCOB en cours de réalisation, soit 76 % des sites avec un DOCOB en cours d’élaboration ou achevé. Le retard pris s'explique notamment, comme les années précédentes, par les contraintes liées à l’application de la loi "développement des territoires ruraux" (DTR) qui confie aux élus la présidence du comité de pilotage et la responsabilité de l'élaboration du document d'objectifs. Les services déconcentrés (DIREN et DDEA) doivent donc consacrer beaucoup de temps à sensibiliser et convaincre les élus, leur implication dans le dispositif étant un gage d'appropriation du DOCOB par la suite. L'objectif demeure néanmoins qu’un DOCOB soit lancé sur l’ensemble des sites en 2010, ce qui nécessitera le lancement de 200 DOCOB en 2009 et 209 en 2010. En ce qui concerne les sites marins, une centaine a été étudiée, 76 transmis à la Commission, et une dizaine devrait suivre. Le réseau sera complété ultérieurement en haute mer. S’agissant des contrats, seuls 156 ont été engagés en 2008. Plusieurs facteurs viennent expliquer ce faible résultat (prévision : 600 contrats signés en 2008) :
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 - la promotion des contrats constitue l’un des objectifs des structures animatrices du DOCOB sur les site. Or, il apparaît que celles-ci se sont davantage orientées vers la promotion des mesures agri-environnementales territorialisées (MAET), plus faciles à mettre en œuvre car visant des acteurs (les agriculteurs) plus aisés à identifier et plus rompus aux contraintes liées aux financements européens. A l’inverse les propriétaires concernés par les contrats Natura 2000 sont difficiles à identifier, le parcellaire rural étant souvent très morcelé. Les DDEA orientent donc pour le moment les animateurs vers de gros propriétaires ou gestionnaires institutionnels ;
 
@@ -12012,7 +11653,6 @@ Il convient de préciser au préalable que 1,2 M€ en AE et 2,2 M€ en CP ont 
 Les dépenses de fonctionnement enregistrées en titre 3 interviennent en appui des politiques portées par le programme. Elles ont été estimées, dans le projet annuel de performance, à 2 886 993 € en CP, ramenées à 2 771 061 € en CP en LFI 2008. Il s’agit d’une part des dépenses spécifiques de formation qui sont effectuées par l’Institut de formation de l’environnement (IFORE), représentant 1 790 080 € en CP (prévision en PAP 2008 de 1 576 993 €). Elles ont concernées les actions suivantes :
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 389 -->
 
 - la formation initiale des agents techniques, des techniciens de l’environnement et des agents recrutés par la procédure PACTE ;
 
@@ -12044,7 +11684,6 @@ L’écart entre la prévision en LFI et la consommation s’explique, notamment
 Les crédits de « Partenariat associatif » contribuent à la réalisation de projets entrant en synergie avec les orientations d’intervention du MEEDDAT. Ils permettent de soutenir le fonctionnement d’associations membres de réseaux régionaux et/ou nationaux qui, par les connaissances et l’expertise qu’elles développent, présentent un intérêt avéré dans les domaines du changement climatique, de la biodiversité, de l’information des citoyens, d’actions d’éducation à l’environnement pour un développement durable. En 2008, ce domaine d’intervention a été influencé par les conséquences du Grenelle de l’environnement, et la nécessité de renforcer la capacité des fédérations et de leurs associations à relayer l’action au niveau local dans le cadre de la déclinaison de la stratégie nationale de développement durable. Cette politique s’est appuyée essentiellement sur la Fédération France Nature Environnement (FNE) et ses associations membres, comprenant notamment la Ligue pour la protection des oiseaux ou la Fédération Rhône Alpes de protection de la nature (FRAPNA), le Réseau École et nature (REN), l’Union nationale des centres permanents d’initiative pour l’environnement (et ses centres locaux, les CPIE), les Amis de la terre, le Comité de liaison pour les énergies renouvelables (CLER). La dotation initiale de LFI de 4 671 682 € (AE=CP) a été dépassée pour atteindre 4 917 888 € en AE et 4 901 763 € en CP, dont 3 356 188 € en AE et 3 340 063 € en CP délégués aux services déconcentrés et 1 561 700 € (AE=CP) effectivement consommés en administration centrale. Ce décalage est dû à la nécessité d’apporter un soutien légèrement supérieur aux associations qui ont continué de s’impliquer fortement dans la démarche du Grenelle de l’environnement. En administration centrale, 24 associations ont bénéficié d’une subvention au titre du partenariat associatif, (la plus forte s’élevant à 609.000 €). Dans les services déconcentrés, plus de 500 associations ont été soutenues pour des montants variant de 176 € à 75 000 €. ACTION n° 09 : Contrôle de la sûreté nucléaire et de la radioprotection
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p390-t248 pages=390 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -12096,7 +11735,6 @@ L’écart entre la consommation 2008 (en AE et en CP) et la prévision réalis�
 - un abondement complémentaire de crédits au sein du programme 181 pour un montant de 1, 215 M€ (en AE uniquement) afin de permettre l’engagement d’une convention de mise à disposition.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 391 -->
 
 En 2008, le montant total des engagements exécutés en titre 3 s’est élevé à 15,06 M€ en AE pour une consommation en CP de 13,54 M€, dont 9,52 M€ en AE et 8,27 M€ en CP au titre du remboursement des conventions de mise à disposition. Outre les crédits destinés au remboursement des conventions de mise à disposition, ces crédits permettent à l’ASN de financer les dépenses liées à l'information des publics, à l’informatique, et notamment au système d'information, à la formation de ses ingénieurs, aux études et expertises dans le domaine de la sûreté nucléaire et de la radioprotection, au fonctionnement opérationnel et au loyer budgétaire. La ventilation par postes de dépenses des crédits exécutés en 2008 est la suivante :
 
@@ -12125,7 +11763,6 @@ En 2008, le montant total des engagements exécutés en titre 3 s’est élevé 
 - le centre de documentation (0,4 M€). Dépenses d’informatique : La gestion et le partage de la connaissance et de l’information constituent un fondement de la réussite des missions de l’ASN. Aussi, l’ASN s’appuie, dans le cadre d’une prestation externalisée, sur un système d’information (SI ASN) partagé par l’ensemble de ses entités et comportant un ensemble d’applications informatiques professionnelles. Par ailleurs, l’ASN, dans le cadre de prestations externalisées, assure l’exploitation, la gestion et le développement de son site Internet et de sa messagerie. L’évolution du statut de l’ASN, ainsi que l’identification de besoins nouveaux liés notamment à l’évolution de ses effectifs, de ses missions et de son organisation interne, ont conduit l’ASN à mettre en place un plan pluriannuel 2008-2009 de développement du SI ASN, en lien avec le plan stratégique pluriannuel de l’ASN. Ce plan vise en particulier à permettre la migration du SI ASN courant 2009 afin de l’adapter au nouveau contexte de l’ASN.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Protection de l’environnement et prévention des risques Programme n° 181 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Au titre de 2008, les dépenses dédiées à l’informatique s’élèvent à 1,6 M€ en AE et 1,2 M€ en CP. Les principaux postes de dépenses sont :
 
@@ -12156,7 +11793,6 @@ Au titre de 2008, les dépenses dédiées à l’informatique s’élèvent à 1
 - organisation des groupes permanents d’experts (0,07 M€) ;
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques JUSTIFICATION AU PREMIER EURO Programme n° 181 393 -->
 
 - sténotypie et traduction (0,04 M€) ;
 
@@ -12191,7 +11827,6 @@ L’article 22 de la loi « TSN » prévoit la création de CLI auprès des inst
 - les subventions versées aux autres associations, dont principalement l’Association pour le contrôle de la radioactivité dans l’Ouest (ACRO), pour un montant de 0,07 M€ (en AE et en CP).
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -12261,14 +11896,12 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 395 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009. Précisions méthodologiques
 
 Le Muséum national d’histoire naturelle (MNHN) est rattaché au programme 150 « Formations supérieures et recherche universitaire ». Le Domaine public de Chambord est rattaché au programme 175 « Patrimoines ».
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p396-t135 pages=396 -->
 - **Titre** : EMPLOIS DES OPÉRATEURS MULTI-IMPUTÉS (PROGRAMME NON CHEF DE FILE)
@@ -12288,7 +11921,6 @@ Le Muséum national d’histoire naturelle (MNHN) est rattaché au programme 150
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 397 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -12327,7 +11959,6 @@ Taxes affectées (en K€)
 L’écart observé entre la LFI 2008 et la réalisation 2008 s’expliquent par deux évolutions notables : -la mise en réserve réglementaire, soit 3 M€, a été intégralement annulée ; -compte tenu de la prolongation, sur le premier trimestre 2008, de l’affectation des produits de la taxe intérieure sur la consommation de gaz naturel (TICGN), dont le produit global s’est élevé à 66,4 M€, les subventions pour charge de service public (SCSP) attribuées à l’Agence ont été révisées. Ainsi, la totalité des soldes de dotations planifiés en LFI 2008, soient 72,5 M€, a été supprimée. Une dotation spécifique complémentaire a par ailleurs été mise en place dans le cadre du programme 181, pour 2 M€ en AE et CP, afin d’accélérer les opérations de mise en sécurité des sites pollués à responsable défaillants. Notifiée en fin d’année 2008, ces dotations complémentaires n’ont pas été versées sur l’année 2008, mais elles ont été constatées dans les charges à payer de l’État et dans les produits à recevoir de l’établissement. Le budget ouvert à l’Agence en autorisation d’engagement a été conservé au niveau de la programmation budgétaire initiale. L’absence de dotations pour charge de service public a été compensée par des autorisations d’engagement sur taxes. L’écart résiduel de 3 M€ sur les AE correspond à l’annulation de la réserve réglementaire. En CP, la sous réalisation totale s’élève à 7 M€ dont 3 M€ correspondent à l’annulation de la réserve réglementaire. Les autres 4 M€ résultent d’une sous réalisation de 6 M€ de recettes de taxes (par rapport aux CP sur subventions pour charge de service public initialement prévus), compensée par 2 M€ de produits à recevoir sur le programme 181 au titre des sites pollués (cf. remarque ci-dessus).
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -12390,7 +12021,6 @@ Les montants mobilisés dans le cadre des acquisitions de biens immobilisables o
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 399 -->
 
 Précisions méthodologiques
 
@@ -12412,7 +12042,6 @@ Concernant les données de la prévision 2008 : 1) Les dépenses de personnel pr
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 Précisions méthodologiques
 
@@ -12447,7 +12076,6 @@ Les effectifs moyens réalisés sont légèrement inférieurs aux prévisions co
 Les nouveaux engagements comptables enregistrés en 2008 dans le cadre des CPER s’élèvent à 91,8 M€. L’effet de levier de ces crédits mobilisés par l’Agence est de 1,9 euro régional mobilisé pour 1 euro ADEME. Les engagements juridiques finalisés en 2008 s’élèvent à 84 M€. Les opérations ainsi accompagnées par l’ADEME aux côtés des partenaires régionaux concernent tous les domaines d’intervention de l’Agence : -61,4 M€ (73%) engagés dans le domaine de l’énergie ; -11,7M€ (14%) engagés dans le domaine des déchets ; -1,5 M€ (2%) engagés dans le domaine de l’air et du bruit ; -9,4 M€ (11%) engagés pour des actions transversales. En crédits de paiement, les 33,9 M€ mobilisés en 2008 au titre des engagements CPER 2007- 2013 correspondent aux échéances devenues exigibles dans le cadre des engagements pris en 2007 et en 2008. La répartition entre domaines est relativement stable avec : -75% dans le domaine de l’énergie (principalement dans le sous domaine des aides aux énergies renouvelables thermiques, qui mobilise 11,9 M€, et l’efficacité énergétique des bâtiments, qui mobilise quant à lui 3,9 M€) ; -11% dans le domaine des déchets (principalement dans le sous domaine de la gestion et du traitement des déchets, pour 2,3 M€, ou de la prévention, pour 0,8 M€) ; -2% dans le domaine de l’air et du bruit (essentiellement dans le cadre d’opérations de surveillance de la qualité de l’air, pour 1,1 M€) ; -10% pour des actions transversales (de démarches de développement durable ou d’approche environnementale de l’urbanisme, pour près de 2,3 M€, mais aussi pour des actions d’éco-conception ou de management environnemental, pour environ 1 M€). A ces opérations, s’ajoutent la réalisation des opérations engagées dans le cadre du CPER 2000 – 2006, pour 36,7 M€ en 2008 avec une répartition très similaire entre thématiques. Seules les opérations concernant la gestion et le traitement des déchets, plus importante dans ces contractualisations antérieures, font glisser de 2 points (13%) la part consacrée au domaine des déchets, dont la contrepartie se trouve dans le domaine de l’énergie (73%), avec des opérations d’approche globale de la maîtrise de l’énergie moins développée qu’actuellement.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 401 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -12474,7 +12102,6 @@ La mise en place du « Fonds démonstrateur pour les nouvelles technologies de l
 L’activité de sensibilisation et d’information du grand public s’est amplifiée dans le contexte de la création du MEEDDAT et de la mise en place du Grenelle de l’environnement. L’efficacité des ces campagnes radio et télévisées (« Economies d’énergies, faisons vite, ça chauffe » et « Réduisons vite nos déchets, ça déborde »),a été confirmée par les bons résultats enregistrés sur les données d’impact auprès du public, d’agrément, de compréhension et d’incitation à agir. Ces messages suscitent de plus en plus de demandes d’information : plus de 1,5 million de demandes d’information ont été traitées par les Espaces Info énergie, et le nombre de visites sur le site www.ademe.fr a atteint…11,6 millions. L’enjeu est à présent de poursuivre le développement du « passage à l’acte ». C’est dans ce contexte que les actions de formation et d’éco-communication ont été renforcées. Le nombre de personnes formées par l’ADEME a considérablement augmenté par rapport à 2007, en particulier sur le Bilan carbone®, et de nombreux colloques ont été organisés : on a dénombré 14 850 participants aux formations et colloques de l’ADEME en 2008, contre 9 600 en 2007.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### Activité « Conseiller »
 
@@ -12485,7 +12112,6 @@ En 2008, le Grenelle de l’environnement a fortement mobilisé les équipes de 
 Les aides directes à la concrétisation de projets ont représenté en 2008 un montant total de 127 M€ : 48 M€ pour les déchets et sols, 68 M€ pour l’énergie ; 3 M€ pour l’air et le bruit et 8 M€ sur les actions transversales. La grande majorité de ses opérations (86 M€ engagés juridiquement et 91,8 M€ engagés comptablement) entre dans le cadre des CPER 2007 – 2013. Le nombre d’aides à la décision financées est en hausse de plus de 10%, avec 8 000 opérations aidées. Plus de 60% des études réalisées (en nombre et en montant) le sont sur l’énergie (efficacité énergétique et énergies renouvelables). Les études transversales (approche environnementale de l’urbanisme, diagnostics effet de serre, management environnemental …) sont en forte croissance et représentent désormais plus du quart des études soutenues. En ce qui concerne les opérations d’investissement, le domaine des déchets a vu les aides stagner à un niveau assez bas (16 M€) du fait d'une demande faible, particulièrement pour le traitement-recyclage des déchets des entreprises et du BTP, mais aussi en ce qui concerne les investissements des collectivités. Les postes les plus importants restent les aides à la réhabilitation de décharges et la valorisation organique, avec toujours un effort particulier pour les DOM et la Corse (40% des aides attribuées pour 17% des montants des opérations aidées). Les actions en faveur de la prévention ont continué à se développer, notamment en ce qui concerne le compostage domestique et le recrutement de chargés de mission "prévention" dans les collectivités. Le nombre de sites pollués que l’ADEME a dû prendre en charge a augmenté pour atteindre 61 sites. L’année 2008 a marqué la fin des interventions de l’agence sur le site de Salsigne (mine d’or) et le début de prise en charge du site de Canari (mine d’amiante en Corse). En ce qui concerne le domaine de l’énergie, l’année 2008 a été marquée par le lancement du « Fonds chaleur ». Avant même que celui-ci ne prenne effet, ce sont les énergies renouvelables thermiques qui ont mobilisé les plus gros montants d’aides aux investissements, avec plus de 35 M€, en particulier sur les chaufferies biomasse et le solaire thermique dans l’habitat collectif et le secteur tertiaire. Viennent ensuite les opérations d’efficacité énergétique réalisées dans le secteur du bâtiment, qui ont mobilisé 14 M€ d’aides de l’ADEME. Le secteur des énergies renouvelables électriques a connu une forte progression. L’ADEME a aidé pour 7 M€ de projets dans ce domaine. Dans le secteur des transports, les opérations d’aide à l’investissement en véhicules plus propres et plus économes en énergie ainsi que l’aide aux opérations dans le domaine d’une meilleure organisation des transports (plans de déplacements par exemple) a représenté 6 M€. L’ADEME a également poursuivi le financement de la mise à niveau des équipements des Associations agréées pour la surveillance de la qualité de l’air pour qu’elles puissent se conformer aux directives européennes sur l’air ambiant. AGENCE FRANÇAISE DE SÉCURITÉ SANITAIRE DE L’ENVIRONNEMENT ET DU TRAVAIL
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 403 -->
 
 <!-- tableau id=p403-t318 pages=403 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12522,7 +12148,6 @@ On relève une progression importante de la dotation du programme 181  (5 052 K�
 Pour la présentation détaillée de l'AFSSET, se reporter au programme 111 « amélioration de la qualité de l'emploi et des relations du travail ».
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 Au titre du programme « prévention des risques» de 2008, l’Agence a mis en oeuvre les actions suivantes :
 
@@ -12578,7 +12203,6 @@ Précisions méthodologiques
 La différence entre la prévision et la réalisation de la capacité d’autofinancement (CAF) s’explique par le résultat de l’exercice (1,3 M€)  et la provision réalisée pour les travaux de la Capitainerie  (0,5 M€).
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 405 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -12623,7 +12247,6 @@ Le chiffre 65 indiqué en budget prévisionnel 2008 (présenté dans le PAP 2009
 L’année 2008, deuxième année d’existence de l’Agence, a été marquée par un développement rapide de l’activité, essentiellement en France métropolitaine, notamment sur quelques dossiers phares : l’appui aux services de l’Etat pour la désignation d’un réseau de sites Natura 2000 en mer, l’installation de trois missions d’étude de parcs naturels marins (Mayotte, Trois estuaires et Pertuis-Gironde), la réalisation des travaux de fond pour les analyses régionales de Corse, de Bretagne Sud et de Bretagne Nord-Ouest Cotentin, ainsi que le démarrage de l’activité du parc naturel marin d’Iroise. Pour y faire face, l’équipe de l’Agence s’est étoffée, a constitué un important fond de connaissance, notamment cartographique, et a développé un savoir-faire dans l’approche des enjeux liés à l’espace marin et aux activités maritimes. Outre-mer, les prises de contact se sont poursuivies et ont permis de définir la place que pouvait prendre l’Agence pour contribuer aux politiques publiques. Un cadrage général avait déjà fait l’objet d’une convention cadre entre le gouvernement de Polynésie française et l’Agence. De façon équivalente, des conventions ont été discutées avec les collectivités en Nouvelle-Calédonie, principalement autour des principes d’un appui à la mise en place de la gestion du bien inscrit au patrimoine mondial. Avec la collectivité de Terres australes et antarctiques françaises, les bases d’une collaboration ont été discutées, avec un premier projet d’application sur les îles éparses. Aux Antilles et en Guyane, les premiers contacts ont été pris pour l’organisation d’analyses stratégiques avec les services de l’État et un accord s’est dégagé pour que l’Agence apporte les moyens d’animation du projet de sanctuaire de mammifères marins des Antilles. Au plan international, l’Agence a principalement produit des travaux pour la convention OSPAR et sur la question des enjeux en haute-mer, le point d’orgue ayant été le séminaire de la présidence française « objectifs 2012 » organisé en décembre à Brest. L’Agence s’est également positionnée pour participer à des réseaux internationaux, au niveau européen d’une part, en choisissant de participer à Eurosites et en prenant le leadership de la préparation d’un projet INTERREG sur l’arc Atlantique, et au niveau mondial d’autre part, en ayant été admise dans le comité de pilotage du deuxième congrès mondial des aires marines protégées (IMPAC2) et dans le comité de pilotage du Forum global des Océans, des côtes et des îles. En matière de collecte de données, l’année 2008 a en partie été consacrée à l’organisation d‘une campagne d’inventaire des têtes de canyon de Méditerranée, ce qui supposait à la fois de mettre en place les moyens matériels et de rassembler les scientifiques de la façade autour du projet. Les premières sorties en mer ont eu lieu fin 2008, pour une opération qui devrait s’étendre jusqu’à mi-2010. C’est outre-mer, aux Antilles et en Guyane, au cours de l’année 2008, que la campagne d’observation statistique par survol aérien des mammifères et oiseaux marins dans les mers françaises a débuté. Les résultats confortent le choix de la méthode, notamment de sa faisabilité et de son intérêt à la fois pour compléter les approches d’observation traditionnelles et pour obtenir une information spatialisée sur l’ensemble des eaux sous juridiction. L’activité d’animation de l’Agence venant en appui des politiques de création et de gestion des aires marines protégées s’est traduite en 2008 par l’organisation de («Stratégies de suivi de l’état des populations de mammifères marins », « 2012, Marine Targets ») et à la participation à plusieurs manifestations («Vers une nouvelle gouvernance de la biodiversité en Haute-mer », « Aires marines protégées, pêche et aquaculture»). L’année 2008 a par ailleurs vu les débuts effectifs du parc naturel marin d’Iroise. Sans attendre l’élaboration du plan de gestion et afin de donner une première traduction concrète aux orientations de gestion inscrites dans le décret de création du parc, les agents ont mené de nombreuses actions sur le terrain (étude sur les répulsifs à mammifères marins, suivi des cétacés, suivi de la diversité des algues brunes, etc.), en partenariat étroit avec des acteurs professionnels ou scientifiques locaux. L’architecture globale du plan de gestion, qui détermine les mesures de protection, de connaissance, de mise en valeur et de développement durable à mettre en œuvre dans le parc naturel marin, a été validée en fin d’année par le conseil de gestion du parc. Les activités de soutien et de management de l’Agence ont été marquées en 2008 par l’importante croissance des effectifs et de son déploiement géographique, la mise en place du secrétariat général et le début des travaux de réhabilitation de la « Capitainerie », futur siège de l’Agence. AGENCES DE L’EAU
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p406-t662 pages=406 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -12643,7 +12266,6 @@ Précisions méthodologiques
 Les agences de l’eau ne reçoivent pas de subvention de l’Etat.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 407 -->
 
 #### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -12700,7 +12322,6 @@ Précisions méthodologiques
 Il faut noter que ces chiffres ne s’appuient pas pour le moment sur l’enregistrement automatique des différentes dépenses des agences. Le paramétrage des logiciels de gestion des aides en fonction de cette nomenclature est en cours.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p408-t137 pages=408 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12747,7 +12368,6 @@ D’un point de vue budgétaire, l’année 2008 s’est traduite pour les agenc
 - en matière de planification, le Grenelle de l’environnement a conduit les agences de l’eau à élaborer et à présenter aux instances de bassin un additif aux projets de schémas directeurs d’aménagement et de gestion des eaux permettant de réaliser l’objectif de deux tiers de masses d’eau superficielles en bon état écologique en 2015. Ces instances ont en outre été renouvelées dans le format prévu par la loi du 30 décembre 2006 sur l’eau et les milieux aquatiques (LEMA), qui a notamment eu pour conséquence de renforcer les collèges des collectivités territoriales et des représentants des usagers au sein des comités de bassin ;
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 409 -->
 
 - en matière de collecte des redevances, l’année 2008 a marqué le passage au régime de redevances fixé par la LEMA : l’assiette de ces taxes fiscales a été définie au niveau national, dans le respect de la compétence des instances de bassin pour en fixer le taux, ce qui a conduit les agences de l’eau à reprendre leurs procédures et leurs bases de données. Les agences ont mis leurs compétences en commun pour proposer un service commun de télé-déclaration des redevances, qui a ouvert pour 5 des 6 bassins au 1er janvier 2009 ;
 
@@ -12773,7 +12393,6 @@ D’un point de vue budgétaire, l’année 2008 s’est traduite pour les agenc
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 Précisions méthodologiques
 
@@ -12838,7 +12457,6 @@ Par ailleurs, les dépenses de personnel réalisées ont été diminuées par ra
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 411 -->
 
 <!-- tableau id=p411-t230 pages=411 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12859,7 +12477,6 @@ En 2008, la différence entre le plafond d'emplois autorisés (117) et le plafon
 En 2008, les réalisations du Conservatoire sont à la hauteur des ambitions affichées dans le premier contrat d'objectif 2006-2008 : Ainsi, en matière d’intervention foncière, les acquisitions réalisées représentent 4 034 ha, à rapporter à la fourchette « 2 000-2 500 ha/an» inscrite dans le contrat Etat-établissement. Pour la deuxième année consécutive, l’opération exceptionnelle des Salins du Midi intervient fortement dans ce résultat. Ainsi, 2 300 ha ont été acquis à cette société en Camargue en 2008, au sein desquels se trouve la seule colonie française de reproduction de flamands roses. Le nombre de transactions s’est élevé en 2008 à 214, dont 191 actes d’acquisition. Les acquisitions du Conservatoire sont toujours très majoritairement réalisées à l’amiable : 75 % des cas pour 98 % des surfaces acquises. Elles ont en outre bénéficié de subventions de la part des partenaires du Conservatoire sur 27 % des montants. A ces acquisitions s’ajoutent 6119 ha de terrains affectés par l’Etat, dont 4503 à titre gratuit comprenant notamment le lac de Grandlieu pour 2700 ha et plus de 1700 ha de forêt guyanaise. L’affectation payante des rives de l’estuaire de la Gironde porte quant à elle sur 1600 ha. La superficie totale cumulée des terrains relevant de l’établissement atteignait 123 000 ha fin 2008, dont  plus de 74 000 ha acquis par le Conservatoire. S’agissant de l’ingénierie de gestion, sur un total de 412 sites opérationnels en métropole, 334 bénéficiaient d’un document de planification en 2008, soit 81 %. La redéfinition des sites outre mer a permis d’identifier 137 nouveaux sites opérationnels outre mer. Le nombre de sites opérationnels délivrant un rapport annuel d’activité a été en outre porté de 100 en 2005 à 224 en 2008 (chiffres métropole). Tous sites confondus, 389 conventions de gestion et 1075 conventions d’usage étaient en vigueur fin 2008, ce qui démontre un effort continu de formalisation sur la durée du contrat d’objectifs 2006-2008. Par ailleurs, les travaux pour la mise en place d’un système d’information patrimoniale se sont poursuivis, et les développements informatiques seront achevés en 2009 pour la mise en œuvre opérationnelle de deux nouveaux outils : la base de donnée patrimoniale d’une part, et la base de données naturaliste d’autre part. Les travaux de restauration des terrains ont porté sur plus de 47 000 hectares sur 106 sites. Pour le bâti, le Conservatoire a dépassé les cibles fixées, en portant à 62 % le nombre de bâtiments présents sur les sites et effectivement utilisés, et en maintenant un rythme soutenu pour les démolitions nécessaires (23 en 2008, 100 sur la durée du contrat). Quant aux aménagements pour l’accueil du public, la proportion de sites opérationnels aménagés continue à progresser pour atteindre 74% en métropole. En matière d’activités d’accompagnement, le Conservatoire a continué de renforcer comme prévu son implication dans les travaux scientifiques d’intérêt national, ainsi que ses activités internationales réalisées pour le compte de l’Etat, particulièrement en Méditerranée, avec notamment la co-organisation avec le MEEDDAT, dans le cadre de l’Union pour la Méditerranée, de la Conférence de Nice sur la gestion intégrée des zones côtières. Il a par ailleurs activement poursuivi ses actions de communication et de mobilisation du mécénat – dont le montant en 2008 a dépassé 1 million d’€. Enfin, l'année 2008 a été marquée par l'élaboration du deuxième contrat d'objectifs pour la période 2009-2011 entre l'Etat et l'établissement. Les nouvelles orientations inscrites dans le document qui doit être signé au printemps 2009 résultent principalement des engagements du Grenelle de l'environnement:
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 - intervention foncière : poursuite d'un accroissement rapide du patrimoine acquis, affecté ou remis en gestion, notamment par le renforcement des acquisitions de zones humides et une amplification des affectations du domaine public maritime afin de promouvoir la gestion intégrée des zones côtières ;
 
@@ -12892,7 +12509,6 @@ Précisions méthodologiques
 P181 : DM de 1 287 k€ et annulation de 3 000 k€ ; AE supplémentaire de aux CP de 1,5 M€ (investissements).
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 413 -->
 
 #### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -12941,7 +12557,6 @@ Précisions méthodologiques
 Les dépenses de personnel : Retard dans les recrutements prévus en 2008 d’où une masse salariale inférieure à celle prévue ; appel à la sous-traitance et au personnel étranger également difficile à mettre en œuvre ; Les dépenses de fonctionnement : Limitation des frais fixes et travaux d’entretien du site dans l’attente du projet de « jouvence » et mises aux normes des bâtiments « INERIS 2012 ». Versement de 3 M€ à la fondation universitaire UTC dans le cadre de la mise en pace du pôle toxicologie-écotoxicologie. Les dépenses d’investissements : Commentaires programme d’appui et de recherche maintenu, ce qui a entraîné une baisse des ressources contractuelles, compte tenu d’un effectif en dessous des prévisions, mais l’INERIS  a perçu des recettes exceptionnelles à hauteur de  5 M€. Des études de programmation sont en cours sur les projets CERTES, ANIMEX et INERIS 2012 (projet de « jouvence » et mises aux normes des bâtiments).
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p414-t137 pages=414 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12959,7 +12574,6 @@ Les dépenses de personnel : Retard dans les recrutements prévus en 2008 d’o�
 En 2008, les actions de l’INERIS sont venues en appui d’interlocuteurs du MEEDDAT qui se sont rapprochés au sein de la DGPR. Le programme a permis de soutenir l’action du ministère pendant la présidence française (cf. GHS, Seveso, IPPC, directive plafond, convention de Genève). Les travaux sur la qualité de l’air ont été effectués dans le cadre d’un support à la fois à la DGPR et à la DGEC, avec deux extensions,  vers l’air intérieur (cf. conception du « kit de mesure air intérieur »), et sur la relation «qualité de l’air et climat », avec un travail  discriminant  les options de gestion synergique et antagonistes.  Ils ont compris comme les années précédentes le travail réalisé dans le cadre national du  LCSQA en liaison avec les AASQA. Au regard de la qualité de l’eau, l’exploitation du  bilan de l’action nationale de recherche et de réduction des rejets de substances dangereuses dans l’eau par les installations classées et autres installations, a fourni au ministère les éléments de la circulaire sur la maîtrise des rejets. Ces travaux s’effectuent en lien avec le support que l’INERIS fournit à l’ONEMA. Sur les risques technologiques le support au développement des PPRT est un axe de travail soutenu, au sein duquel on peut noter cette année des actions comme la rédaction d’un cahier applicatif pour la prise en compte des surpressions, dont la sortie a été accompagnée d’une journée nationale avec les acteurs concernés. L’outil AIDA d’accès à la réglementation a été amélioré dans son ergonomie (par exemple, moteur de recherche), et élargi à de nouveaux champs réglementaires comme les canalisations de transport, la distribution et l’utilisation domestique du gaz. Il est appelé à de nouveaux élargissements. En parallèle, une base documentaire sur le Règlement Général des Industries Extractives a été mise en place. Ces évolutions appuient les rapprochements au sein des autorités voulues par la création du MEEDDAT. L’INERIS diffuse des documents de référence sur les phénomènes physiques dangereux et les méthodes et outils pour l’analyse et la maîtrise des risques associés (23 rapports « «Oméga »à ce jour). En plus de leur conception, une validation externe est effectuée. En 2008 elle a concerné le rapport Oméga 16 « Toxicité des fumées d’incendie », évalué par la Faculté polytechnique de Mons. Seize  fiches sur la prise en compte des propriétés physico-chimiques ont été fournies pour le développement du GHS (Système Global Harmonisé de classification et d’étiquetage). Les travaux sur le risque minier et le risque naturel ont notamment abouti à la production de 14 cartes d’aléas pour des PPRM, et 4 pour les PPRN vis-à-vis du  risque d’effondrement. Un guide méthodologique pour la réalisation des PPRN liés à la présence de cavités souterraines, et des recommandations pour l’évaluation et le traitement des conséquences des mouvements du sous-sol sur le bâti ont été conçus. La surveillance des sites instrumentés se poursuit. Une synthèse de l’état des connaissances et des pratiques en matière d’abandon des stockages souterrains a été réalisée puis validée par deux tiers experts. En ce qui concerne la surveillance des marchés des matériels et systèmes ATEX, 25 contrôles et 30 examens ont eu lieu, complétés par 68 contrôles pour les artifices de divertissement et autres artifices pyrotechniques.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 415 -->
 
 Les travaux sur la toxicité et l’écotoxicité des substances chimiques se réalisent dans le contexte de REACH et des développements de méthode. Ils portent aussi sur la construction de valeurs de référence pour les écotoxicités aiguëes et chroniques, et sur la vigilance dans le milieu, à partir des bio-marqueurs dans les espèces pour les poissons. Les développements ont été appliqués à une alerte sur un cours d’eau  et ont permis de cibler le type de polluant responsable des anomalies constatées (perturbateur endocrinien).  Sur les champs électromagnétiques une assistance a été fournie aux collectivités locales et sur les nanoparticules, l’INERIS participe à l’action de la France dans l’OCDE. Dans le cadre du Grenelle de l’environnement, un programme spécifique a été mis en œuvre pour la préparation du Plan National Santé Environnement. Dix synthèses (dangers, production, modes de réduction) ont été faites pour la définition des plans d’action (HAP, le Benzène, le Mercure, le Perchoroéthylène : d’autres   solvants chlorés, et l’arsenic, le toluène, le styrène, l’Oxyde d’éthylene et le 1,2 dichloréthane). En parallèle, L’INERIS a contribué à la phase 2008 du Grenelle de l’environnement par sa participation aux comités opérationnels sur la recherche, la veille sanitaire, la veille environnementale et le portail environnemental, et à celui sur le Plan National Santé Environnement. Outre les travaux précédemment cités il a joué un rôle important dans la définition du portail environnemental. Il a été aussi impliqué dans le travail sur les déchets « post catastrophe » du comité sur les déchets. Le programme 181 permet de mobiliser les compétences construites par l’ensemble des actions, en fournissant un appui direct aux intervenants de la gestion de crise. Ainsi, la Cellule d’Appui aux Situations d’Urgence a été mobilisée dans le cadre de  35  accidents réels (et 13 exercices), progression considérable par rapport aux 14 cas de 2007. En plus de ces  urgences, des autorités font  appel à l’INERIS dans des situations de crise de  plus long terme, comme à Redon, où il s’est agi d’élucider les causes d’une contamination de denrées par de la dioxine. INSTITUT DE RADIOPROTECTION ET DE SÛRETÉ NUCLÉAIRE
 
@@ -12980,7 +12594,6 @@ Ces chiffres, exprimés en ETP, intègrent les salariés de l’IRSN mis à disp
 Au titre de la loi « TSN » de 2006 (loi relative la transparence et à la sécurité en matière nucléaire), l’IRSN conduit pour le compte de l’ASN des missions d’expertise et de recherche en matière de sûreté nucléaire, de sûreté des transports de matières radioactives et fissiles et de protection de l’homme et de l’environnement contre les rayonnements ionisants. La présentation complète de cet opérateur figure dans le projet annuel de performance du programme 189 “ Recherche dans le domaine des risques et des pollutions ”.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### OFFICE NATIONAL DE LA CHASSE ET DE LA FAUNE SAUVAGE
 
@@ -13041,7 +12654,6 @@ Le budget prévisionnel 2008 correspond au budget après la décision modificati
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 417 -->
 
 La rubrique « Autres subventions »  regroupe les subventions pour les aides à l’emploi et les financements reçus dans le cadre de conventions de ressources affectées. Le montant inscrit au compte financier 2008 à la rubrique  « Ressources propres et autres » (24 729 K€) inclut des reprises sur provisions d’un montant de 19 989 K€  intervenues dans le cadre du règlement des contentieux avec les fédérations départementales des chasseurs. La variation des dépenses de fonctionnement  se détaille comme suit :
 
@@ -13099,7 +12711,6 @@ Les résultats sont analysés selon les indicateurs élaborés pour suivre le Co
 Les agents techniques et techniciens de l’environnement surveillent les territoires ruraux pour informer et sensibiliser les chasseurs et usagers de la nature sur la réglementation. Dans ce cadre, en 2008, ils ont établi plus de 126 000 contacts et  ont constaté plus de 15 000 infractions, tous domaines confondus.  Dans plus d’un tiers des départements, les services ont commencé à développer des systèmes d’information géographique pour améliorer la connaissance des territoires et optimiser ainsi les missions de surveillance. En matière de chasse, la lutte contre le grand braconnage reste une priorité. Seuls ou épaulés par d’autres services de police, les agents de l’ONCFS se sont investis, en 2008, dans 39 opérations remarquables  répondant à un intérêt national ou régional fort. Pour lutter contre les trafics, qui touchent aussi bien les espèces gibier que les espèces protégées, les agents ont contrôlé plus de 280 établissements de commerce ou d’élevage de gibier et 150 établissements détenant ou ayant une activité en lien avec la faune sauvage (zoo, animaleries, cirques, taxidermistes). En matière de protection de la nature, les actions conduites ont visé à lutter contre toutes sortes d’atteintes à l’environnement en participant à la préservation d’espaces remarquables et prévenant les atteintes aux milieux aquatiques et forestiers et autres espaces naturels.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### Mieux connaître la faune sauvage et ses habitats
 
@@ -13118,7 +12729,6 @@ Les activités de développement conduites par l’ONCFS portent sur deux pôles
 Pour leur mise en œuvre, les activités opérationnelles de l’Office bénéficient du concours de missions de soutien relevant de 5 grands domaines : la gestion des moyens financiers et logistiques, la gestion des ressources humaines, la gestion des systèmes d’information, les relations internes et externes et l’expertise juridique (qui a notamment permis de produire 19 publications à destination du grand public ou des chasseurs et gestionnaires et a répondu à plus de 800 demandes  de conseils).
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 419 -->
 
 #### OFFICE NATIONAL DE L’EAU ET DES MILIEUX AQUATIQUES
 
@@ -13170,7 +12780,6 @@ Les transferts correspondent à un reversement à l’ONEMA d’une attribution 
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13217,7 +12826,6 @@ L’ONEMA est concerné par de nombreux engagements du Grenelle de l’environne
 - les priorités fixées en matière de police de l’eau dans les plans de contrôle prennent également en compte les engagements du Grenelle : contrôle des bandes enherbées, des usages des pesticides, du respect de la continuité écologique et des niveaux de prélèvements, protection des espèces en danger d’extinction comme l’anguille. L’ONEMA a atteint la majorité de ses objectifs pour 2008 :
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 421 -->
 
 - le conventionnement avec les services de police de l’eau d’une part, et avec les agences de l’eau et les offices de l’eau des départements d’outre-mer, a été mené à bien, et a permis de définir les modalités de coopération. 93 % des conventions étaient signées fin 2008 avec les préfets ;
 
@@ -13236,7 +12844,6 @@ L’ONEMA est concerné par de nombreux engagements du Grenelle de l’environne
 - concernant l’observatoire national des services publics d’eau et d’assainissement, l’année 2008 a permis de concevoir et développer le site du futur observatoire dont une première maquette a été élaborée. Environ 350 collectivités ont été retenues pour la phase test sur au moins une des trois compétences (un peu plus de 300 pour l’eau, près de 250 pour l’assainissement collectif et une trentaine pour l’assainissement non collectif), soit trois fois plus que prévu initialement. Les données des indicateurs recueillies pour l’eau potable sont complètes et de bonne qualité, alors qu’elles sont plus partielles et de qualité moindre pour l’assainissement.
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### PARCS NATIONAUX
 
@@ -13286,7 +12893,6 @@ Précisions méthodologiques
 Les données des budgets prévisionnels 2008 ont fait l’objet de corrections techniques depuis l’élaboration du PAP 2009. Une partie des crédits versés aux établissements en 2008 est imputée comptablement sur des exercices précédents, et n’apparaît donc pas dans la somme des montants des subventions et ressources de l’Etat, expliquant le différentiel avec le montant exécuté en crédits de paiement.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques OPÉRATEURS Programme n° 181 423 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -13331,7 +12937,6 @@ En vue de l’élaboration des chartes et d’une meilleure valorisation des don
 L’objectif d’une meilleure valorisation des espaces bénéficiant d’un classement en parc national comme lieux exceptionnels d’expérimentation et d’études dans le cadre des programmes de recherche nationaux et internationaux, en particulier dans les domaines de la biodiversité et du réchauffement climatique, a globalement été atteint en 2008, avec plus de 13 nouveaux programmes de recherches soutenus par les établissements publics, telle que l’étude de la biodiversité de la flore des algues engagée par le Muséum national d’histoire naturelle à Port-Cros.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Protection de l’environnement et prévention des risques Programme n° 181 OPÉRATEURS PLR 2008 -->
 
 #### Prestations de conseil, études et d’ingénierie
 
@@ -13358,7 +12963,6 @@ Dans le cadre de la réforme, les actions d’information à destination des pop
 L’objectif d’intégrer les modifications de fonctionnement des établissements publics de parcs nationaux induites par la loi du 14 avril 2006 et d’appuyer la politique de mutualisation des moyens à travers PNF a été poursuivi, avec notamment l’intégration de six établissements dans l’agence comptable commune et la préparation du transfert de la gestion de la paie pour l’ensemble des établissements et du parc informatique. Les établissements publics ont également animé de nombreuses réunions d’information et de concertation avec les collectivités, les partenaires et les populations locales, d’une part dans le cadre des travaux préparatoires à l’élaboration des chartes, d’autre part dans le cadre de la modification des décrets de création des 7 parcs historiques, avant et après les enquêtes publiques. Enfin, dans le domaine de l’éco-responsabilité, des démarches ont été engagées par les établissements publics sous la forme d’études diagnostic ou de plans d’action (approvisionnement éco-responsable, tri sélectif), dans l’objectif de diminuer leur empreinte écologique.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques ANALYSE DES COÛTS Programme n° 181 425 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -13501,7 +13105,6 @@ CONDUITE ET PILOTAGE DES POLITIQUES
 ÉCONOMIQUE ET FINANCIÈRE
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Protection de l’environnement et prévention des risques Programme n° 181 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p426-t184 pages=426 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -13542,7 +13145,6 @@ Les moyens de l’action 8 du programme 181 sont directement et intégralement a
 - aux systèmes d’information visant au développement d’applications spécifiques aux activités des services.
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2008 Protection de l’environnement et prévention des risques ANALYSE DES COÛTS Programme n° 181 427 -->
 
 <!-- tableau id=p427-t143 pages=427 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -13585,7 +13187,6 @@ Les moyens de gestion de politique Les moyens de gestion de chaque politique du 
 - des crédits d’investissement et de fonctionnement courant;
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Protection de l’environnement et prévention des risques Programme n° 181 ANALYSE DES COÛTS PLR 2008 -->
 
 - des crédits spécifiques de l’action soutien qui sont déversés sur les deux actions de politique concernée pour la valeur exacte de ces déversements.
 
@@ -13622,7 +13223,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 # PROGRAMME 174
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2008 Énergie et matières premières Programme n° 174 431 -->
 
 #### PROGRAMME 174
 
@@ -13643,7 +13243,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /sommaire -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Énergie et matières premières Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -13668,14 +13267,12 @@ Le programme « Énergie et matières premières » s’articule autour de deux 
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2008 RAPPORT ANNUEL DE PERFORMANCES Programme n° 174 Énergie et matières premières 433 -->
 
 Par ailleurs, l’État a fixé comme mission à l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME) de financer des opérations permettant de réaliser des économies d’énergie et de développer les énergies renouvelables. En 2008 l’ADEME a poursuivi le développement de ses actions conformément à son contrat d’objectifs 2007-2010. Dans le domaine de l’utilisation rationnelle de l’énergie, l’efficience des programmes de l’agence est évaluée en rapportant le volume des économies d’énergie aux coûts des programmes correspondants. L’évolution de cet indicateur est positive en 2008. L’effort poursuivi par l’ADEME sur le financement des Espaces Info Énergie permettent de conserver un nombre élevé de conseils approfondis auprès des particuliers, qui encouragent les investissements dans le domaine de l’efficacité énergétique. Enfin, concernant les actions relatives aux énergies renouvelables thermiques, les objectifs de l’ADEME sont atteints, et même légèrement dépassés. Seule l’évolution annuelle du nombre d’appareils bénéficiant du crédit d’impôt pour les particuliers n’atteint pas la prévision, qui semblait très ambitieuse, du fait de pourcentages d’augmentation déjà très substantiels les années précédentes. 2 - L’arrêt de l’exploitation minière a été décidé par les pouvoirs publics en raison des lourdes pertes d'exploitation subies depuis plusieurs années par le groupe Charbonnages de France (CdF), du fait de ses activités d'extraction du charbon et de l'absence de toute perspective d'amélioration de cette situation. Ils ont soutenu l'élaboration d'un "pacte charbonnier" signé en octobre 1994 entre la direction du groupe CdF et la plupart des syndicats. Ce texte prévoyait la fin de la production nationale de charbon en 2005. L’agence nationale pour la garantie des droits des mineurs (ANGDM), établissement public administratif créé par la loi n° 2004-105 du 3 février 2004, est entrée en activité le 1er janvier 2005. L’agence est placée sous la tutelle du ministre de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire. Elle a pour mission de garantir au nom de l’État l’application des droits sociaux des mineurs.
 
 Le 8 février 2007 a été signé, entre l’ANGDM et les tutelles, un contrat triennal d’objectifs et de performance ciblé sur la qualité du service rendu aux ayants droit. Ce contrat fixe les priorités d’action de l’agence sur les années à venir. En 2008, la reprise des obligations sociales des Charbonnages de France au 1e janvier 2008 par l’ANGDM a été réalisée sans rupture, en particulier pour la paie et de la gestion sociale de plus de 1.200 actifs. Par ailleurs, des améliorations nettes sont observées dans la gestion des prestations (délais de versement) et le recouvrement de créances.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Énergie et matières premières Programme n° 174 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p434-t189 pages=434 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -13697,7 +13294,6 @@ Le 8 février 2007 a été signé, entre l’ANGDM et les tutelles, un contrat t
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 174 Énergie et matières premières 435 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -13744,7 +13340,6 @@ Le 8 février 2007 a été signé, entre l’ANGDM et les tutelles, un contrat t
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Énergie et matières premières Programme n° 174 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -13783,7 +13378,6 @@ Le 8 février 2007 a été signé, entre l’ANGDM et les tutelles, un contrat t
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 174 Énergie et matières premières 437 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -13802,7 +13396,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Énergie et matières premières Programme n° 174 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p438-t236 pages=438 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -13831,7 +13424,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 174 Énergie et matières premières 439 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -13875,7 +13467,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Énergie et matières premières Programme n° 174 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES12
 
@@ -13912,7 +13503,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^12]: 12 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 13 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 441 -->
-<!-- entete-page: PLR 2008 CRÉDITS DU PROGRAMME Programme n° 174 Énergie et matières premières 441 -->
 
 <!-- tableau id=p441-t137 pages=441 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (3)
@@ -13938,7 +13528,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Énergie et matières premières Programme n° 174 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -13965,7 +13554,6 @@ Action n°03 (0,51%)
 Action n°04 (93,76%)
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2008 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 174 Énergie et matières premières 443 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -13990,7 +13578,6 @@ Les crédits de ce programme sont répartis dans trois budgets opérationnels de
 Les moyens de fonctionnement du programme et sa masse salariale sont financés au sein du programme 217 « conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ».
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Énergie et matières premières Programme n° 174 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### Présentation des actions
 
@@ -14013,7 +13600,6 @@ ACTION n° 03 : Travaux de sécurité dans les mines, indemnisation et expropria
 ACTION n° 04 : Prestations à certains retraités des mines
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie et matières premières 445 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -14048,7 +13634,6 @@ Commentaires techniques
 Précisions méthodologiques : Mode de calcul : nombre de tonnes équivalant pétrole (tep) économisées chaque année / coût des programmes correspondants de l’ADEME. Les dépenses de recherche, dont l’impact est différé et qui ont vocation à figurer dans le programme « Recherche dans le domaine de l’énergie » de la mission « Recherche et enseignement supérieur », ne sont plus prises en compte dans le coût des programmes ADEME concernés par l’indicateur. Seules sont comptées les dépenses annuelles de mise en œuvre des projets à effet immédiat visant à économiser l’énergie. La série de valeurs a donc été recalculée selon la nouvelle méthode. Les engagements d’économies que l’agence a pris dans le contrat de plan qui la lie à l’État s’expriment en tep/an. Le coût des programmes correspond à l’enveloppe financière consacrée à ces programmes figurant au bilan du contrat, à laquelle il convient d’ajouter la quote-part des dépenses de fonctionnement correspondant à la mise en œuvre des programmes.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Énergie et matières premières Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 <!-- tableau id=p446-t138 pages=446 -->
 - **Titre** : Afin de faciliter la lecture de l’indicateur, les valeurs absolues permettant son calcul sont fournies à titre d’information :
@@ -14088,7 +13673,6 @@ Les sous-indicateurs a) et b) mesurent l’accroissement annuel des installation
 Source des données : ADEME.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie et matières premières 447 -->
 
 L’énergie solaire thermique (sous-indicateurs a et b) et les chaufferies au bois (sous-indicateurs c et d) font l’objet de programmes pluriannuels de l’ADEME relevant d’une comptabilité particulière. L’évaluation est faite par sondages auprès des vendeurs et des distributeurs (sous-indicateur e). ANALYSE DES RÉSULTATS
 
@@ -14105,7 +13689,6 @@ Indicateur 1.1 : Au 30 décembre 2008, 617 décisions ont été délivrées à 1
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Énergie et matières premières Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Commentaires techniques
 
@@ -14150,7 +13733,6 @@ Modalités d’interprétation : mesure de la performance du DPSM en termes de p
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie et matières premières 449 -->
 
 Commentaires techniques
 
@@ -14184,7 +13766,6 @@ Indicateur 2.1 : Cet indicateur est la résultante d’actions entreprises depui
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Énergie et matières premières Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Les résultats sont pratiquement conformes aux attentes et traduisent les efforts menés par le GIP GEODERIS, opérateur du programme. Indicateur 2.2 : L’installation en cause a fait l’objet d’un acte de vandalisme. Il est difficile d’empêcher de tels actes sur des installations souvent isolées. Indicateur 2.3 : L’objectif est d’améliorer la qualité de l’action de l’administration tant en terme de rigueur dans la gestion des coûts que de rapidité dans l’exécution des travaux. Les résultats portent sur 50 chantiers. Les écarts (positifs) importants sur ces deux indicateurs sont liés au contexte difficilement prévisible et non reproductible dans lequel s’effectuent les travaux. L’anticipation et la prudence nécessaires conduisent à se baser sur une fourchette haute en termes d’aléas rencontrés en cours de réalisation, pour programmer et budgéter les travaux. Il peut donc en résulter, lorsque les risques envisagés ne s’avèrent pas, des résultats sans commune mesure avec les prévisions. Le département de la sécurité minière (DPSM) du BRGM assure, depuis le 1er janvier 2008, la maîtrise d’ouvrage déléguée des travaux de mise en sécurité sur l’ensemble du territoire. 1er Indicateur : Les résultats représentent un coût de 2 757 464 €. Les coûts sont inférieurs ou égaux aux devis à l’exception de 5 chantiers. L’objectif 2009 est en baisse et tient compte des excellents résultats 2006, 2007 et 2008. 2ème indicateur : 15 chantiers ont dépassé le nombre de mois prévus. La dérive est liée à des imprévus dans la réalisation des travaux (présence d’espèces protégées, construction d’infrastructures pour accéder aux chantiers, …) 3ème et 4ème indicateurs : Aucune nouvelle expropriation n’a été menée en 2008. OBJECTIF n° 3 : Améliorer l’efficience de la gestion en maintenant la qualité de service, dans le versement aux mineurs des droits et prestations qui leur sont dus
 
@@ -14205,7 +13786,6 @@ Commentaires techniques
 * La prise en compte des recettes de fonctionnement supplémentaires de l’Agence ramènerait le ratio de gestion de l’Agence à 1,14% contre 1,12% en 2007 soit une grande stabilité, alors que son périmètre d’activité s’est notablement élargi en 2008 à la suite de la dissolution des Charbonnages. Les valeurs absolues prises en compte pour la détermination du ratio et établies à titre prévisionnel pour 2007, 2008 et 2010, ne sont fournies qu’à titre d’information, pour compléter la lecture de l’indicateur. L’engagement en termes de performance porte sur le ratio lui-même. Précisions méthodologiques : Mode de calcul : Coûts de gestion : salaires et charges de personnel - personnel au statut ANGDM, CDD, Intérimaires, etc. -, dépenses de fonctionnement - affranchissement, télécom, fournitures, électricité, entretien, maintenance informatique, locations, honoraires, services bancaires, déplacements, missions, voyages, réception, etc. - impôts, taxes et assurances, amortissements, charges exceptionnelles, charges financières sur investissements. Encours des prestations : prestations de chauffage et de logement espèces et nature, allocations de pré-raccordement et de raccordement, allocations compensatoires, prestations de service militaire et service ouvrier, indemnités de mise à la retraite d’office, indemnités spécifiques, cotisations de régime prévoyance, rentes de conjoint, d’éducation et d’invalidité, salaires des actifs dispensés d’activité - congés charbonniers de fin de carrière, dispenses préalables d’activité, comptes épargne temps, ingénieurs en aménagement de fin de carrière-, salaires des actifs mis à disposition d’organismes, activités sociales et culturelles, bourses des mines, médailles du travail, frais de gestion du plan d’épargne entreprise, subventions aux organisations syndicales, frais de conservation des archives médicales et de personnel. Source des données : système d’information de l’agence nationale pour la garantie des droits des mineurs
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2008 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 174 Énergie et matières premières 451 -->
 
 #### INDICATEUR 3.2 : Délai de paiement des prestations
 
@@ -14233,7 +13813,6 @@ Prévision PAP 2008  : la valeur (100 %) a été calculée sur la base de la dé
 Sous-indicateur 3.2.2 : Le libellé de cet indicateur a été rectifié (indicateur du PAP 2007 « Pourcentage des personnels entrant en congé charbonnier de fin de carrière dont le paiement des prestations a été ordonnancé dans les trente jours suivant l’obtention de ce droit.)  pour corriger une erreur car l’indicateur du PAP comptabilisait bien les paiements et non les ordonnancements. La valeur de cet indicateur doit toujours être égale à 100 % car la prestation concernée est assimilable à un salaire qui doit être traité dans les trente jours. La prévision du PAP 2007 a donc été actualisée pour être portée à 100 %. La valeur 2008 est maintenue à 100 % pour mesurer les efforts de l’ANGDM dans la reprise en gestion de cette prestation. L’année cible initialement choisie (2008) a été remplacée par 2010. Précisions méthodologiques : Mode de calcul : Sous-indicateur 3.2.1 : Nombre des ayants droit partant en préretraite ou en retraite payés dans le délai de 90 jours rapporté au nombre total de dossiers complets déposés par les ayants droit partant en préretraite ou en retraite à l’ANGDM. Sous-indicateur 3.2.2 : Deux types de prestations sont versées aux personnels entrant en congé charbonnier de fin de carrière : les salaires versés mensuellement et les avances sur indemnités de mise à la retraite d’office versées dans un délai usuel de 45 jours. Cet indicateur ne prend en compte que les salaires mensuels. Sources des données : système d’information de l’agence nationale pour la garantie des droits des mineurs.
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Énergie et matières premières Programme n° 174 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 3.3 : Taux de recouvrement des créances
 
@@ -14252,7 +13831,6 @@ Commentaires techniques
 Indicateur 3.1 : L’augmentation du ratio de gestion 2008/2007 traduit l’impact sur le budget de fonctionnement de l’agence de la reprise sans difficulté des obligations sociales des charbonnages de France au 1e janvier 2008. Il s’agit en particulier de la paie et de la gestion sociale de plus de 1.200 actifs, de la poursuite des activités sociales et culturelles après la dissolution des comités d’entreprise ainsi que du suivi administratif et juridique des contentieux AT/MP dont la gestion est désormais assurée par l’agence pour le compte du liquidateur de charbonnages de France. Cette nouvelle gestion a également entraîné des recettes de fonctionnement supplémentaires (frais de gestion de personnels actifs mis à disposition notamment). La prise en compte de ces recettes de fonctionnement supplémentaires ramènerait le ratio de gestion de l’Agence à 1,14% contre 1,12% en 2007, soit une grande stabilité alors que son périmètre d’activité s’est notablement élargi en 2008 à la suite de la dissolution des charbonnages. Les encours (prestations) à hauteur de 770,3 M€ pour un coût de gestion de 15,5 donne un ratio de 2,01 qui correspond à un indicateur en charges brutes. Ce ratio ne tient pas compte des différentes recettes et produits financiers (4.776 152 €) et des produits divers (747.329 €) qu'il conviendrait d'enlever du coût de gestion pour avoir un ratio net. Le coût réel de gestion net de 9 527 819 (numérateur) pour un montant des prestations versées de 770 331 372 (dénominateur) donne un ratio de 1,24. Indicateur 3.2 : L’amélioration des résultats de gestion en 2008 au regard des prévisions reflète la normalisation des relations ordonnateur – comptable, désormais acquise, lors des mises en paiement de prestations, par différence avec la situation antérieure qui nécessitait le recours ponctuel à la procédure de réquisition. Cette normalisation fait suite en particulier à la validation réglementaire par le ministère de tutelle d’un ensemble de droits des mineurs relevant des « us et coutumes » et par l’instauration d’une commission de recours et de conciliation. Indicateur 3.3 : Les résultats sont en nette amélioration par rapport aux années précédentes et antérieures. Ces résultats sont dus à la mise en place d’une politique de recouvrement définie par le directeur général en liaison avec l’agent comptable de l’établissement. Cette politique induit une plus grande fluidité des poursuites et un suivi rigoureux des échéances par la mise en place de lettres de rappel, commandements, transmissions à l’huissier.
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 453 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -14279,7 +13857,6 @@ Indicateur 3.1 : L’augmentation du ratio de gestion 2008/2007 traduit l’impa
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p454-t170 pages=454 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -14308,7 +13885,6 @@ Indicateur 3.1 : L’augmentation du ratio de gestion 2008/2007 traduit l’impa
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 455 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -14350,7 +13926,6 @@ Conseil supérieur de l'énergie : Prévision PAP 2008 : AE = CP = 260 000 € L
 La loi de programme n°2005-781 du 13 juillet 2005 fixant les orientations de la politique énergétique a prévu dans son article 70 que le conseil supérieur de l’électricité et du gaz était remplacé par le conseil supérieur de l’énergie. Cette loi prévoit également que “ les frais de fonctionnement du conseil supérieur de l’énergie sont inscrits au budget de l’État ”. Ce nouvel organisme a été créé par décret en Conseil d’État (décret n°2006-366 du 27 mars 2006). Jusqu’en 2006, les dépenses de fonctionnement du conseil supérieur de l’électricité et du gaz étaient prises en charge par les deux entreprises EDF et Gaz de France. Il est prévu de laisser EDF poursuivre la gestion matérielle du fonctionnement de ce Conseil et de lui rembourser les frais engagés à ce titre au début de l’exercice budgétaire suivant (AE = CP = 264 583 €).
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC : AE =- 2 589 500 € ; CP = 3 232 500€
 
@@ -14373,7 +13948,6 @@ Maritime) entreposées à Cadarache, pour 0,137 M€ ; cette opération était b
 - des interventions plus ponctuelles sur des sites pollués relevant de l’ancien fonds radium (0,013 M€). L’écart entre les prévisions et les réalisations concernant le traitement des sites pollués met en évidence la complexité des opérations en cause, tant sur le plan technique qu’organisationnel.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 457 -->
 
 d) Activités et dépenses connexes pour 0,334 M€. Ces dépenses comprennent :
 
@@ -14408,7 +13982,6 @@ L'ADEME devait bénéficier de 31 400 000€ de crédits au titre de ce programm
 Le programme Extraplac de délimitation du plateau continental doit être achevé avant mai 2009. La dotation prévue pour 2008 était de 3M€ en AE et 2,82M€ en CP. Le dispositif Extraplac, dont la maîtrise d’œuvre est confiée à l’Institut français de recherche pour l’exploitation de la mer (IFREMER), établissement public industriel et commercial, a nécessité un reclassement des opérations en transferts aux autres collectivités. Pour l'année 2008 ont été exécuté 2 300 000 € en AE (dont 1 315 000 € imputés en transferts aux entreprises et 985 000 € imputés en transferts aux autres collectivités) et 1 315 000 € en CP (dont 1 265 000 € imputés en transferts aux entreprises et 115 000 € imputés en transferts aux autres collectivités). Concernant les opérations sur BRGM-MP, les AE correspondantes aux 50 000 € consommés ont été affectés en transfert aux autres collectivités.
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### TRANSFERTS AUX AUTRES COLLECTIVITÉS : AE = 2 535 499 € ; CP = 14 145 271 €
 
@@ -14437,7 +14010,6 @@ Le programme Extraplac de délimitation du plateau continental doit être achev�
 1 - Le financement du programme de partenariat mondial de lutte contre les menaces, adopté au sommet du G8 de Kananaskis en juin 2002 sur l’initiative des États-Unis, prévoit l’engagement de projets visant en Russie et en Ukraine à lutter contre les menaces nucléaires, biologiques, chimiques et à améliorer la sûreté nucléaire. La maîtrise d’ouvrage du projet en France a été confiée au CEA par une convention signée entre l’État (ex-DGEMP) et le CEA le 18 novembre 2003. Initialement prévu pour une durée de 10 ans, ce programme devrait bénéficier de 20 milliards de dollars, dont 10 milliards de dollars apportés par les États-Unis. Il couvre les projets qui permettent aux industriels et organismes français (notamment le groupe AREVA, EDF, l'INERIS, l'IRSN, le service de santé des Armées et d'autres industriels à venir dans les domaines "chimie" et "biologie") et au CEA d’intervenir en Russie, soit sur des projets déjà identifiés par eux, soit sur de nouveaux projets sur lesquels les industriels ont une véritable valeur ajoutée, ou dont on peut attendre un retour d'expérience intéressant pour le développement de l'énergie nucléaire en France (principalement en termes de sûreté nucléaire ou de gestion des combustibles usés et des déchets radioactifs). Les mêmes critères ont été employés pour les volets chimique et biologique. Sont pris en compte dans le choix interministériel, à côté des critères d'ordre industriel, des critères relatifs à la réduction de la menace de prolifération, la lutte contre le terrorisme, la mise en valeur de l’action internationale de la France, l'intérêt de défense, la sécurité des populations et des travailleurs. Dans ce cadre là, le programme a consommé 12 591 933 € en 2008. 2 - Subvention au comité local d’information et de suivi du laboratoire souterrain de recherche de Meuse / Haute Marne (CLIS de Bure) : la subvention destinée au financement du CLIS de Bure s’élevait en LFI à 153 000 € (en AE et en CP). Ce montant tenait compte de la modification apportée par la loi du 28 juin 2006 aux modalités du financement du CLIS, qui était assuré depuis l’origine en totalité par une subvention inscrite au budget de l’Etat. Ce financement doit désormais être assuré à parité, d’une part par des subventions de l’Etat, d’autre part par des subventions des entreprises concernées par l’activité de stockage des déchets radioactifs en couche géologique profonde. Un arrêté du 30 janvier 2008 a fixé la liste de ces entreprises. Après une phase de transition liée à l’application des dispositions de la loi du 28 juin 2006, l’activité du CLIS a repris en 2008 de manière effective. Après la nomination de ses membres par arrêté préfectoral et la désignation de son président par les présidents des conseils généraux de Meuse et de Haute-Marne, le CLIS a tenu sa 1ère assemblée générale le 19 juin et élu son bureau. La constitution du CLIS en association loi 1901, décidée également au cours de cette réunion, est devenue effective dans le courant de l’été.
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 459 -->
 
 L’année 2008 a vu également la mise en œuvre du nouveau dispositif de financement du CLIS. Il repose sur un protocole d’accord entre le CLIS et ses financeurs, décliné en deux conventions : l’une entre le CLIS et l’Etat (représenté par le Directeur général de l’énergie et du climat), l’autre entre le CLIS et les entreprises. Après la signature du protocole Etat-CLIS-entreprises le 6 novembre 2008 et de la convention Etat-CLIS le 7 novembre 2008, une subvention de 0,153 M€ a été versée au CLIS en fin d’exercice 2008, au vu de l’arrêté des comptes 2007 et de l’état prévisionnel des dépenses pour 2008. Les dépenses afférentes au fonctionnement du CLIS correspondent principalement aux charges de personnel, aux dépenses de communication, aux frais d’études et de recherches, aux frais de déplacement de ses membres. 3 - Les crédits pour la coopération dans les domaines de l’énergie et des matières premières et contribution aux organismes internationaux. Cette coopération s’exerce dans de nombreux dispositifs pilotés par la direction générale de l’énergie et des matières premières (actuelle DGEC).
 
@@ -14457,7 +14029,6 @@ L’année 2008 a vu également la mise en œuvre du nouveau dispositif de finan
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -14489,7 +14060,6 @@ La consommation a été conforme aux crédits attribués en LFI à hauteur de 7 
 Les crédits affectés ont été utilisés pour la surveillance des installations hydrauliques de sécurité, la surveillance des zones minières à risques et la prise en charge des frais de fonctionnement du bureau et des unités décentralisées (UTAM du département de prévention et sécurité minière) au titre de la convention du 11 mars 2008 à hauteur de 14 091 216 €. Un avenant du 11 décembre 2008 portant sur 5 408 784 € de crédits a permis de compléter ces financements par dégel de crédits.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 461 -->
 
 <!-- tableau id=p461-t150 pages=461 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -14528,7 +14098,6 @@ Dans le cadre de la récession de l’exploitation charbonnière, les pouvoirs p
 CP : Le calcul des CP 2008 tient compte des AE engagées avant 2008 restant à couvrir et des nouvelles AE de 2008.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Enfin, une dépense pour un montant de AE = 6 500 € apparaît comme dépense d’intervention alors qu’il s’agit d’une dépense de CP = 6 500 € faite par la préfecture du Calvados pour l’élaboration d’un PPRM. L’imputation de cette dépense aurait dû être faite en dépense d’investissement.
 
@@ -14570,7 +14139,6 @@ Trois types de dépenses ont été imputés en dépenses de fonctionnement alors
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 463 -->
 
 Les dépenses pour immobilisations corporelles de l’État concernent les travaux de mise en sécurité. Les dépenses en AE et CP sur ce titre sont très inférieures aux prévisions. Le tableau suivant donne le détail de l’utilisation des crédits.
 
@@ -14613,7 +14181,6 @@ Les transferts aux ménages concernent trois dépenses :
 - L’indemnisation de quatre agriculteurs et d’une collectivité suite à la mise en place de piézomètres et à l’accès à un puits recueillant des gaz de mine sur l’ancien site minier de Péchelbronn (Bas-Rhin). Ceci a conduit à une dépense en CP de 226 €.
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p464-t160 pages=464 -->
 - **Titre** : ACTION n° 04 : Prestations à certains retraités des mines
@@ -14659,7 +14226,6 @@ L’Agence nationale pour la garantie des droits des mineurs (ANGDM) fait l’ob
 La notion de coût moyen annuel par bénéficiaire pour chaque prestation doit être appréciée au regard de la grande diversité des situations professionnelles et personnelles des bénéficiaires.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 465 -->
 
 <!-- tableau id=p465-t164 pages=465-466 -->
 - **Titre** : L’écart entre la dotation de l’Etat (725,36 M€) et les dépenses d’intervention (751,13 M€) est financé par les autres ressources de l’ANGDM.
@@ -14725,7 +14291,6 @@ La notion de coût moyen annuel par bénéficiaire pour chaque prestation doit �
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Énergie et matières premières Programme n° 174 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### PRESTATIONS SERVIES PAR LA CAISSE AUTONOME NATIONALE DE SÉCURITÉ SOCIALE DANS LES MINES (CANSSM)
 
@@ -14746,7 +14311,6 @@ Les droits des mineurs qui relèvent du régime spécial de sécurité sociale s
 - Ardoisières d’Angers : Les dépenses des plans sociaux de 1993 et 1998 sont prises en charge par l’Etat. S’agissant des pensions de retraite anticipée liées au plan social de 1993, l’Etat prend en charge 75 % du coût des prestations, le reste étant supporté par l’entreprise.
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2008 JUSTIFICATION AU PREMIER EURO Programme n° 174 Énergie et matières premières 467 -->
 
 <!-- tableau id=p467-t152 pages=467 -->
 - **Titre** : Les prestations servies par la CANSSM en 2008 sont les suivants :
@@ -14776,7 +14340,6 @@ La notion de coût moyen annuel par bénéficiaire pour chaque prestation doit �
 Chaque année, la CNIEG règle pour le compte de l'Etat, des pensions fondées sur les services accomplis, par les agents français des Etablissements publics, Offices d'Electricité et du Gaz, d'Algérie, du Maroc et de Tunisie. Le Ministère chargé de l’énergie rembourse la CNIEG pour les pensions versées l’année précédente. En 2007 le nombre estimé de bénéficiaire se monte à 3143.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Énergie et matières premières Programme n° 174 OPÉRATEURS PLR 2008 -->
 
 ## OPÉRATEURS
 
@@ -14830,7 +14393,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 174 Énergie et matières premières 469 -->
 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
@@ -14848,7 +14410,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Énergie et matières premières Programme n° 174 OPÉRATEURS PLR 2008 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -14896,7 +14457,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 174 Énergie et matières premières 471 -->
 
 #### DÉPENSES 2008 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -14940,7 +14500,6 @@ Emplois (ETPT) rémunérés par l’opérateur (y compris 22,26 thésards) Dont 
 Dans le tableau du compte de résultat, le montant inscrit en subvention de l’Etat et ressources fiscales est le montant consommé sur l’année et non le montant encaissé, le solde étant reporté sur 2009. La subvention destinée au financement des missions d’intérêt général de l’Andra s’élevait en LFI à 4 465 000 €. Un premier versement à l’Agence a été effectué au cours du 1er semestre 2008 pour un montant de 2 232 500 €, soit 50% de la tranche ferme. En cours d’exercice, l’Andra a fait part d’une diminution des prévisions de dépenses relatives aux opérations de traitement des sites pollués par rapport aux prévisions initiales. Cette diminution était due pour l’essentiel au report sur 2009 du planning de réalisation de deux opérations lourdes. Le second versement à l’Andra pour 2008 a été limité à 1 M€ et le report sur 2009 du montant des crédits non consommés, soit 1 232 500 €, a été demandé afin d’assurer la réalisation de l’objectif de mise en sécurité des sites recensés.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Énergie et matières premières Programme n° 174 OPÉRATEURS PLR 2008 -->
 
 #### AGENCE NATIONALE POUR LA GARANTIE DES DROITS DES MINEURS
 
@@ -14999,7 +14558,6 @@ Dans le tableau du compte de résultat, le montant inscrit en subvention de l’
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2008 OPÉRATEURS Programme n° 174 Énergie et matières premières 473 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -15046,7 +14604,6 @@ GEODERIS, créé fin 2001, est un GIP associant le BRGM et l’INERIS. Il est l�
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Énergie et matières premières Programme n° 174 OPÉRATEURS PLR 2008 -->
 
 <!-- tableau id=p474-t150 pages=474 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -15063,7 +14620,6 @@ GEODERIS, créé fin 2001, est un GIP associant le BRGM et l’INERIS. Il est l�
 Les emplois rémunérés par les opérateurs ou catégories d’opérateurs sont présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 174 Énergie et matières premières 475 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -15132,7 +14688,6 @@ Prestations à certains retraités des mines
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Énergie et matières premières Programme n° 174 ANALYSE DES COÛTS PLR 2008 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -15176,7 +14731,6 @@ Modalités de déversement
 La ventilation du déversement du programme 217- « Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durable » a été faite selon les clés de répartition suivantes ; Act 1 - Politique de l’énergie et des matières premières : 94,59 %, Act 2 – Gestion de l’après-mines : 3,25 %, Avt 3 – Travaux de mise en sécurité dans les mines, indemnisations et expropriations sur les sites miniers : 0,25 %, Act 4 – Prestations à certains retraités des mines : 1,7 %.
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2008 ANALYSE DES COÛTS Programme n° 174 Énergie et matières premières 477 -->
 
 La ventilation du déversement du programme 134 - « Développement des entreprises, des services et de l’activité touristique » a été faite, sur la base des ETP des DRIRE intervenant sur le présent programme,  selon les clés de répartition suivantes : Act 1 - Politique de l’énergie et des matières premières : 72 %, Act 2 – Gestion de l’après-mines 16 %, Avt 3 – Travaux de mise en sécurité dans les mines, indemnisations et expropriations sur les sites miniers : 12 %, ANALYSE DES RÉSULTATS
 
@@ -15210,7 +14764,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 # PROGRAMME 217
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 479 -->
 
 #### PROGRAMME 217
 
@@ -15233,7 +14786,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /sommaire -->
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -15248,7 +14800,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 - des ressources, des territoires et des habitats, - de l’énergie et du climat, - du développement durable, - de la prévention des risques, - des infrastructures, des transports et de la mer. Il contribue ainsi à créer les conditions optimales pour la concrétisation des politiques nationales en matière de développement durable. Il se traduit, en termes de stratégie, par cinq grandes priorités : 1 - expliciter ce qu'est le développement durable et mettre en œuvre les engagements du Grenelle de l'environnement, notamment par sa dimension législative ; 2 - mettre en place au niveau national comme au niveau territorial une gouvernance du développement durable capable, d'une part, de faire valoir la position de la France à l'international et, d'autre part, d'assurer une prise en compte concrète au plus proche du terrain des problématiques du développement durable ; 3 - mener une action stratégique transversale pour doter le ministère de la compétence, de l'expertise et des ressources nécessaires à la prise en compte des aspects économiques, sociaux et environnementaux en mettant en place un plan de formation, de sensibilisation et de communication relatif au développement durable autour de quatre pôles opérationnels (écologie ; transports et déplacements, habitat ; aménagement urbain et aménagement du territoire ; politiques énergétiques) ; 4 - fournir un support de qualité aux directions et aux services du ministère en augmentant l'efficience de l'utilisation des moyens. Il s'agit notamment de tirer de la mise en commun des services toutes les synergies possibles et de favoriser la mutualisation déjà engagée des moyens supports ; 5 - être exemplaire en terme d'éco-responsabilité. A cette fin, l’accent est mis sur une sensibilisation des agents à une démarche de développement durable, incitant à des comportements quotidiens plus éco-responsables (modalités d’impression, véhicules propres, économies d’énergie, tri sélectif, etc.) et à l’insertion des clauses environnementales dans les achats publics en vertu notamment des dispositions du nouveau code des marchés publics. Par rapport à cette stratégie d’ensemble, plusieurs actions concrètes ont été engagées pour optimiser l’ensemble des ressources vers l’atteinte des objectifs poursuivis :
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables RAPPORT ANNUEL DE PERFORMANCES Programme n° 217 481 -->
 
 - le regroupement de la majorité des effectifs et de la masse salariale au sein du programme 217, en ne distinguant plus les emplois des administrations centrales de ceux des services déconcentrés. Ceci permet de conforter la mise en œuvre d'une politique de gestion des ressources humaines unique dans le ministère ;
 
@@ -15261,7 +14812,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 - la création du conseil général de l’environnement et du développement durable (CGEDD) par fusion du conseil général des Ponts et Chaussées et du service de l’inspection générale de l’environnement. Cette réforme a permis la mise en œuvre d’audits et le développement d’un contrôle interne harmonisé sur l’ensemble du périmètre de compétences. Il convient de souligner que la stratégie mise en œuvre s’est déroulée dans un contexte particulier qui n’a pas toujours été favorable à l’atteinte de la performance recherchée. L’année 2008 a été marquée sur le plan structurel par la transformation du ministère de l’écologie, du développement et de l’aménagement durables en ministère de l'écologie, de l'énergie, du développement durable et de l'aménagement du territoire (MEEDDAT). Ce changement s’est traduit notamment par l’entrée dans son périmètre de compétences de l’énergie et des matières premières (direction générale de l’énergie et des matières premières et directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE)). Une réforme profonde de l’administration centrale a été engagée pour tenir compte de cette évolution, avec la création d’un secrétariat général, du commissariat général au développement durable et de cinq grandes directions générales de politiques publiques directement rattachées au ministre d’État. Cette réforme structurelle s’est accompagnée d’une démarche de regroupement de l’administration centrale sur le seul site de la Défense, avec pour ambition de réduire les coûts d’occupation des locaux et de respecter par anticipation les normes édictées par la nouvelle politique immobilière de l’État, telles que définies par la circulaire du Premier ministre en date du 16 janvier 2009. Parallèlement, dans les services déconcentrés, ont été mises en place la préfiguration de 47 directions départementales de l’équipement et de l’agriculture (DDEA), la préfiguration de 9 directions régionales à l’environnement, à l’aménagement et au logement (DREAL). In fine, la mise en œuvre de la seconde vague de décentralisation a été engagée. Au plan budgétaire, le contrat de performance 2007/2009, signé le 26 juillet 2006, entre le ministre des transports, de l’équipement, du tourisme et de la mer avec le ministre délégué au Budget et à la réforme de l’État s’est poursuivi. Compte tenu des importantes mutations structurelles tant au niveau central que dans les services déconcentrés, et par rapport aux objectifs fixés dans le PAP 2008, la performance recherchée a été seulement approchée en particulier dans le domaine du juridique, des ressources humaines et de la formation (objectifs 1 et 3). En revanche, pour ce qui concerne la recherche de l’efficience et l’intégration des objectifs de l'État exemplaire dans la gestion du MEEDDAT, les objectifs ont tous été atteints (objectifs 2, 4 et 5). Les résultats obtenus, globalement positifs, valident la stratégie poursuivie qui sera reconduite en 2009 pour la recherche de la mise en place d’un MEEDDAT exemplaire en ce domaine.
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 RAPPORT ANNUEL DE PERFORMANCES PLR 2008 -->
 
 <!-- tableau id=p482-t163 pages=482 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -15287,7 +14837,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 483 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -15354,10 +14903,8 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 485 -->
 
 <!-- tableau id=p485-t254 pages=485-486 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -15420,10 +14967,8 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 487 -->
 
 #### 2007 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -15485,10 +15030,8 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 489 -->
 
 <!-- tableau id=p489-t254 pages=489-490 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -15548,10 +15091,8 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 491 -->
 
 #### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -15589,7 +15130,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p492-t236 pages=492 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -15631,7 +15171,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 493 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -15682,7 +15221,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 <!-- tableau id=p494-t162 pages=494-495 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -15769,7 +15307,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 495 -->
 
 <!-- tableau id=p495-t530 pages=495 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -15788,7 +15325,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES14
 
@@ -15834,15 +15370,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 497 -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 [^14]: 14 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 497 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 497 -->
 
 <!-- tableau id=p497-t298 pages=497 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -15874,7 +15407,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^15]: 15 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2008 ou 2007) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 CRÉDITS DU PROGRAMME PLR 2008 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES À FORTS ENJEUX
 
@@ -15907,7 +15439,6 @@ On observe une augmentation régulière du coût de cette dépense fiscale qui t
 Depuis sa mise en place en 2005, le coût du dispositif a rapidement et régulièrement augmenté, passant d’une enveloppe prévue initialement pour 2005 de 300 millions d’euros à un coût de près de 1,9 Md€ pour 2007. Il faut noter que le coût pour 2007 avait été initialement estimé à 1 Md€ (cf. PLF 2007) car la première estimation retenue s’appuyait sur le coût avéré du dispositif en 2006 (soit 990 M€). Mais le montant de cette dépense est effectivement passé de 990 à 1 900 M€ entre 2006 et 2007, sous l’effet conjugué des facteurs suivants : - augmentation du taux de crédit d’impôt de 40 à 50% pour le solaire, les pompes à chaleur (PAC) et les appareils à bois ; - introduction d’un crédit d’impôt de 25% sur le coût du raccordement à un réseau de chaleur EnR (énergies renouvelables) ; - prise en compte, jusqu’en 2008,  des PAC « air-air » initialement exclues du bénéfice de cette mesure ; - majoration du taux de 25 à 40%, sous certaines conditions, pour les travaux d’isolation et l’achat de chaudière à condensation dans les logements achevés avant 1977. Par ailleurs, la sensibilisation des Français aux économies d’énergie pour diminuer les émissions de gaz à effet de serre a certainement joué un rôle dans le succès de cette mesure. Pour 2008, le coût du dispositif est évalué à 2.100 M€. La baisse du coût de la dépense fiscale entre le PLF pour 2008 et la prévision retenue dans le PLF pour 2009 résulte principalement de la révision des critères de performance pour tenir compte de l’évolution du marché et de l’état des techniques : la liste des équipements éligibles a été modifiée par l’arrêté ministériel du 13 novembre 2007, modifiant à cet effet l’article 18 bis de l’annexe IV au CGI. Ces nouvelles dispositions s’appliquent aux dépenses réalisées à compter du 1er janvier 2008.
 
 <!-- p. 499 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables CRÉDITS DU PROGRAMME Programme n° 217 499 -->
 
 #### EFFICIENCE
 
@@ -15924,7 +15455,6 @@ L’efficience de la dépense est tributaire du renforcement régulier des crit�
 Le recours aux crédits budgétaires, pilotables, permet de limiter et contrôler le coût consenti pour la mesure, à l’inverse de la dépense fiscale dont le coût total est particulièrement difficile à prévoir. Néanmoins la mesure actuelle permet de moduler la dépense en fonction du nombre de parts du ménage.
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -15961,7 +15491,6 @@ Le recours aux crédits budgétaires, pilotables, permet de limiter et contrôle
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 217 501 -->
 
 Répartition par action des autorisations d'engagement consommées pour 2008
 
@@ -16014,7 +15543,6 @@ Action n°24 (2,82%)
 Action n°25 (0,02%)
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -16041,7 +15569,6 @@ Le programme n° 217 « conduite et pilotage des politiques de l’écologie, du
 La spécificité du programme réside dans son champ de mise en œuvre. Alors que les fonctions techniques portées par les autres programmes de la mission sont exercées par le ministère au bénéfice ou à destination du public ou d’autres structures (collectivités locales, autres ministères), les fonctions support sont essentiellement réalisées au bénéfice des services et agents du ministère, à l'exception des fonctions transversales ou spécialisées assurées par le CGDD.
 
 <!-- p. 503 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 217 503 -->
 
 Le programme comporte une dimension d'ouverture vers différents partenaires :
 
@@ -16074,7 +15601,6 @@ Le programme assure, pour l’ensemble du ministère et au profit des services q
 Le programme a été piloté en 2008 par la direction générale du personnel et de l’administration (DGPA) et la direction générale de l’administration (DGA), puis par le secrétariat général (SG) du ministère s'appuyant sur les services des directions de centrale et des services déconcentrés du ministère. Les emplois et crédits de personnel et de fonctionnement de la commission nationale du débat public (CNDP) sont identifiés, à l’action 25 du programme, et gérés dans un budget opérationnel de programme et une unité opérationnelle propre, marquant l’autonomie d'une autorité administrative indépendante. Les emplois et crédits au titre des missions des directions régionales de l’industrie, de la recherche et de l’environnement (DRIRE) exercées sous l’autorité du MEEDDAT, comprenant la mise en œuvre des politiques en matière de sécurité industrielle, de sécurité des véhicules, de surveillance des barrages et de maîtrise de l’énergie et les activités d’inspection des installations classées, ont fait l’objet d’un transfert en gestion principalement sur le programme n° 134 « développement des entreprises, des services et de l’activité touristique » relevant du ministre de l’économie, des finances et de l’emploi. De même, les emplois et crédits de personnel et de fonctionnement des services chargés de la sécurité industrielle de la direction de l’action régionale, de la qualité et de la sécurité industrielle relevant de la sécurité industrielle (ex DARQSI), ainsi que ceux de la direction générale de l’énergie et du climat (DGEC), ont été transférés sur le programme 218 « Conduite et pilotage des politiques économique et financière » relevant du ministre du budget, des comptes publics et de la fonction publique. RÉCAPITULATION DES ACTIONS
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2008 -->
 
 ACTION n° 01 : Stratégie expertise et gouvernance en matière de développement durable
 
@@ -16129,7 +15655,6 @@ ACTION n° 24 : Personnels oeuvrant pour les politiques du programme "transports
 ACTION n° 25 : Commission nationale du débat public
 
 <!-- p. 505 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 505 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -16150,7 +15675,6 @@ ACTION n° 25 : Commission nationale du débat public
 Commentaires des résultats de l’indicateur 1.1 : Pour l'objectif n° 1 « améliorer les délais d’élaboration et la qualité de la réglementation nationale, communautaire et internationale », l'indicateur 1.1 « part de textes (dont le ministère est chef de file) transposés dans l’année / nombre de textes qui auraient dû être transposés avant l’année en cours » fait apparaître un résultat de 25 directives transposées sur 35 qui auraient dû l'être en 2008, soit un taux de 71,4 % . Ce taux, qui ne permet pas de répondre complètement à l'objectif fixé dans le PAP 2008, s'explique notamment par le fait que quatre directives, dont la transposition est conjointe, sont arrivées à échéance de transposition le 31 décembre 2008. La transposition légèrement tardive de ces quatre directives (le dernier arrêté de transposition étant en cours de publication à la DJO) grève le résultat pour l'année 2008. La bonne transposition des directives communautaires nécessite la réalisation d’un important travail de concertation interministérielle et de consultation auprès des professionnels des secteurs concernés. Les directions sectorielles du MEEDDAT ne maîtrisent pas totalement le processus et le calendrier de transposition des textes dont elles ont la charge. Par ailleurs, le déficit de transposition, constaté cette année pour le MEEDDAT, peut s’expliquer par le nombre élevé de réglementation très technique et par le fait que certaines transpositions sont suspendues dans l’attente de décisions techniques relevant du niveau communautaire. Les résultats de l’indicateur 1.1 doivent être interprétés dans ce contexte global des travaux de transposition et en tenant compte de la technicité des textes transposés par le MEEDDAT.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 2 : Mobiliser les pouvoirs publics et la société civile en faveur du développement durable
 
@@ -16181,7 +15705,6 @@ OBJECTIF n° 2 : Mobiliser les pouvoirs publics et la société civile en faveur
 Commentaires des résultats de l’indicateur 2.1 : Le nombre de dossiers reçus en 2008 est en diminution par rapport à 2007, mais d'une qualité unanimement reconnue. Ceci explique le bon résultat constaté pour cet indicateur, comparé à celui de 2007. La cible pour 2012 est portée à 90%, traduisant les efforts engagés en direction des collectivités locales pour une meilleure appropriation du cadre de référence. Le projet de stratégie nationale de développement durable 2009-2012 prévoit que l’État continue d’accompagner et de favoriser l’essor des projets territoriaux de développement durable et des agendas 21 locaux, afin de parvenir au chiffre de 800 agendas 21 locaux en 2012. Le Grenelle de l’environnement met également l’accent sur l’importance pour les collectivités de s’engager dans des démarches de développement durable (dont les agendas 21 et les plans climat territoriaux).
 
 <!-- p. 507 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 507 -->
 
 En conséquence, les services du MEEDDAT (commissariat général au développement durable) continuent d’animer le dispositif de reconnaissance des projets territoriaux de développement durable, de réaliser et diffuser des outils permettant de conforter le niveau de qualité des agendas 21 portés par les collectivités. La prochaine disponibilité du "Référentiel pour l’évaluation des projets territoriaux de développement durable", permettant aux collectivités d’évaluer la qualité de leurs agendas 21 et de monter en exigence dans une logique d’amélioration continue, justifie de la pérennité de l'indicateur et laisse prévoir ses bons résultats dans les prochaines années. Commentaires des résultats de l’indicateur 2.2 : Le taux de reprise par leurs destinataires des avis émis par le MEEDDAT est en hausse de 5 points par rapport à sa valeur 2007. Il est légèrement supérieur à l'objectif cible de 85%. Le résultat traduit toujours une très bonne performance des services du MEEDDAT (en administration centrale et déconcentrée) lorsqu’ils sont saisis pour émettre un avis apportant une expertise technique afin d’intégrer l’environnement ou d’évaluer les incidences environnementales d’un projet, plan ou programme. L'indicateur agrège les taux de reprise des avis émis, qu'ils soient favorables, défavorables ou réservés. Le taux de reprise correspondant aux avis favorables est naturellement proche de 100% sans que l'on sache si le projet était d'emblée de bonne qualité ou s'il a été amélioré grâce à un investissement des services à l'amont dans des actions de sensibilisation et d'accompagnement. Le taux de reprise correspondant aux seuls avis défavorables ou réservés est de 77% pour 2008 alors qu'il était de 75% en 2006 et 2007. Cette progression montre une meilleure prise en compte des avis émis dans le cadre de l'évaluation environnementale et de la prise en compte de l'environnement dans les plans, programmes et projets. Commentaires des résultats de l’indicateur 2.3 : Concernant l’indicateur « pourcentage des interlocuteurs du MEEDDAT considérant que celui-ci contribue significativement au renforcement de l’influence à l’international », l’enquête n’a pas été entreprise en 2008, car la réorganisation du ministère a modifié sensiblement le périmètre de l’indicateur. L’action internationale inclut désormais de nouveaux domaines, dont l’énergie, l’équipement, l’aménagement du territoire, les transports, l’aviation civile. Cela ne permettrait pas une comparaison pertinente des résultats interannuels. OBJECTIF n° 3 : Respecter les prévisions du schéma des emplois et des recrutements ministériel (SERM) en affectant la bonne personne, au bon endroit, au bon moment
 
@@ -16200,7 +15723,6 @@ Commentaires techniques
 L’indicateur de performance 3.1 du programme CPPEDAD vise à évaluer la capacité du ministère à fournir à chaque programme de politique publique les effectifs physiques qui lui ont été accordés par catégorie d’emplois. Il mesure, pour chaque programme de politique publique et dans chaque catégorie d’emplois, l’écart entre le plafond d’autorisation d’emplois (PAE) inscrit en loi de finances initiale et les ETPT effectivement consommés, mesurés par les outils de suivi des activités du ministère (SAM, OSEA et TEMPOREL). C’est la moyenne de ces écarts relatifs, pour chaque catégorie d’emplois et chaque programme, qui détermine l’adéquation entre la ventilation de la ressource budgétaire disponible au niveau du ministère et sa capacité à la consommer de manière optimale par sa gestion des ressources humaines, et qui de ce fait constitue l’indicateur. L’analyse des écarts par catégorie et par programme permet de vérifier l’état d’adéquation entre les moyens alloués aux politiques prioritaires du Gouvernement et leur consommation. Il permet également d’évaluer globalement et par macrograde l’efficience du schéma des effectifs et des recrutements du ministère, qui vise précisément à recruter des agents dans les corps correspondant aux besoins énoncés par les directions de programme. Les principes de calcul de l’indicateur 3.3 sont ceux retenus par la circulaire du 16 juillet 2008. A noter que les effectifs gérés sont exprimés en agents et non en ETP (une quotité de temps travail inférieure au temps plein n’induit pas un allègement de l’activité des gestionnaires). Enfin, la part des effectifs transférés aux collectivités dans le cadre de la décentralisation, qui demeurent gérés soit intégralement (en position de mise à disposition des conseils généraux), soit partiellement (en position de détachement sans limitation de durée), par le MEEDDAT est intégré à l’assiette des effectifs gérés.
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### INDICATEUR 3.2 : Coût de la formation continue par journée-stagiaire
 
@@ -16233,7 +15755,6 @@ Les principes de calcul de l’indicateur 3.3 sont ceux retenus par la circulair
 Commentaires des résultats de l’indicateur 3.1 : L'écart moyen constaté entre la prévision faite en LFI et la réalisation, par catégorie d’emplois et par programme, est de 4,52% concernant les ETPT. La cible, fixée à moins de 1%, n’a pas été respectée. L’année 2008 a été marquée pour le MEEDDAT par une réorganisation de très grande ampleur sur l’ensemble du territoire et des fusions de service, tant au niveau départemental qu’en administration centrale. Ces réorganisations ont engendré des bouleversements qui ont, d’une part, freiné considérablement les recrutements et, d’autre part, entraîné la mobilité accrue des agents vers des établissements publics et des collectivités territoriales. Par ailleurs, les résultats de 2008 confirment le phénomène relevé en 2006 et 2007 d’une mobilisation plus importante que prévue en faveur du logement et de la sécurité routière, qui demeurent des priorités politiques du Gouvernement. Commentaires des résultats de  l’indicateur 3.2 : Cet indicateur permet de rapporter la capacité du ministère à produire des actions de formation continue aux dépenses engagées pour la formation, pour toutes les thématiques du ministère (politiques publiques ou métiers support) et tous niveaux de maîtrise d’ouvrage confondus, et pour les actions de face-à-face pédagogique (dépenses de formation continue dans l’année/nombre de journées x stagiaires) dans le contexte suivant :
 
 <!-- p. 509 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 509 -->
 
 - accompagner les agents dans le cadre de la RGPP (repositionnements dans le cadre de la suppression de l’ingénierie publique concurrentielle par exemple) ;
 
@@ -16244,7 +15765,6 @@ Commentaires des résultats de l’indicateur 3.1 : L'écart moyen constaté ent
 - piloter, professionnaliser, ouvrir et moderniser le système de formation, dans le cadre de la réforme pour la formation professionnelle tout au long de la vie notamment. On constate que la réalisation 2007 est supérieure aux prévisions : avec un montant des crédits de formation continue (hors masse salariale) de 27.135.000 € et un nombre de journée stagiaire de 247.400 jours, on obtient un ratio de 109,68 € par journée x stagiaire pour la formation continue. Cela est le résultat de trois facteurs. Tout d’abord, le recentrage sur la formation continue, avec un nombre de journées x stagiaires moindre que lorsqu’était aussi prise en compte la formation initiale. Les deuxième et troisième facteurs sont liés : les profondes réorganisations que connaît notre ministère depuis plusieurs années à présent ont conduit à des formations plus lourdes qu’auparavant, dans un contexte de réduction forte du nombre de formateurs internes, reportant ainsi une partie des dépenses de formation sur des prestataires externes, ce qui est beaucoup plus coûteux. La réalisation de l’année 2008 ne sera disponible qu’en mai 2009. Toutefois, l’extrapolation des réponses exprimées par 25 services dans le cadre de l’enquête statistique annuelle de la DGAFP, permet de déterminer que le constat formulé pour l’année 2007 apportera les mêmes résultats. Il subsiste néanmoins une incertitude quant à l’évolution des résultats en raison du changement du périmètre à prendre en compte (ajout des services de l’ex-MEDD pour 2008). Évolutions envisagées pour 2009 et 2010 pour l’indicateur 3.2 : Les évolutions possibles de cet indicateur découleront d’une part des réorganisations en cours, qui définissent un nouveau périmètre ministériel, et d’autre part de l’acceptation d’un nouvel indicateur, plus qualitatif, permettant de fournir des données sur des domaines relevant de la politique du ministère, voire interministériels, comme le développement durable, ou le droit individuel à la formation. Commentaires des résultats de l’indicateur 3.3 : Les résultats obtenus pour le ratio "ETP gestionnaires de personnel / ETP gérés" de 3,5% sont supérieurs à la prévision 2008, actualisée lors de l’élaboration du PAP 2009, de 0,7 point. Une des explications se trouve dans la baisse rapide des effectifs globaux du ministère, qui ne s’accompagne pas dans les mêmes proportions (effet de seuil) et selon le même échéancier d’une baisse des effectifs gérants. Il convient de bien mesurer et pondérer avec le temps les effets liés à la mise en place de nouvelles structures, de nouvelles organisations, tant dans les DDEA que dans les services des administrations centrales largement impactés par les réorganisations et les mouvements de personnels induits. La politique de mutualisation, gage de gains de productivité et d'améliorations de la qualité, se poursuit et s'accentue au sein des services déconcentrés avec un pilotage renforcé par l'administration centrale. Il s'agit d'un des enjeux majeurs de la mise en œuvre de la RGPP pour le MEEDDAT en termes d’économie d’emplois et de meilleure efficience. Néanmoins, la mise en place des pôles supports intégrés au niveau régional passe par une phase de sureffectifs le temps de la mobilité des agents. Concernant les seuls effectifs gérants des services centraux, les réformes successives (LOLF, décentralisation, création des services centraux et déconcentrés du MEEDDAT) continuent de mobiliser l’ensemble de ces effectifs sur des questions importantes ne permettant pas encore de les réduire significativement. De plus, les services du MEEDDAT assurent encore les activités de gestion administrative et financière pour le personnel transféré aux collectivités territoriales dans le cadre des trois vagues de décentralisation.
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 #### OBJECTIF n° 4 : Accentuer la diffusion des éléments stratégiques, prospectifs et statistiques au public, aux pouvoirs publics et aux acteurs des politiques du ministère et du débat public
 
@@ -16274,7 +15794,6 @@ Commentaires des résultats de l’indicateur 4.1 : L'indicateur ne porte que su
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 217 511 -->
 
 #### INDICATEUR 5.2 : Dépenses liées à la fonction immobilière par m² rapportées à l’indice de référence des loyers
 
@@ -16320,7 +15839,6 @@ Commentaires des résultats de l’indicateur 5.1 : L’assiette de cet indicate
 - une convention de gestion. Le MEEDDAT a assuré la gestion des dépenses du SG DRIRE, c’est-à-dire de la création des engagements juridiques à l’ordonnancement des dossiers de liquidation. Le CBCM du MEIE est resté le comptable assignataire de ces dépenses.
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2008 -->
 
 Le décret du 28 avril 2008 a réduit le délai de paiement des dépenses sur marché public de 45 à 30 jours pour les marchés notifiés après cette date. Ce délai n’impacte pas les dossiers relevant de l’ancienne réglementation.
 
@@ -16341,7 +15859,6 @@ Cette diminution des émissions de CO2 a donc sensiblement influé sur les prév
 L'outil d'échanges, outre son rôle de recensement, va aussi permettre d'agir directement sur la politique de renouvellement du parc de véhicules du ministère. Avec la connaissance précise de l'ancienneté des véhicules, le MEEDDAT proposera d'éliminer les véhicules les plus anciens (souvent les plus polluants) avec une contrepartie d'achat de véhicules répondant aux normes fixées par l'État. Par ce levier, une prévision de 100 % de véhicules propres (hors dérogations) semble potentiellement réalisable en 2011.
 
 <!-- p. 513 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 513 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -16400,7 +15917,6 @@ L'outil d'échanges, outre son rôle de recensement, va aussi permettre d'agir d
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 (*) hors FDC et ADP pour les montants de la LFI
 
@@ -16419,7 +15935,6 @@ L'outil d'échanges, outre son rôle de recensement, va aussi permettre d'agir d
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 515 -->
 
 <!-- tableau id=p515-t113 pages=515 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -16462,7 +15977,6 @@ Le plafond ministériel d'emplois attribué en LFI 2008 au MEEDDAT, après amend
 - 10 ETPT sur le programme 225 TA.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p516-t116 pages=516 -->
 | Emplois du programme 217 (en ETPT) | Plafond disponible en gestion | Réalisé | Ecart |
@@ -16488,7 +16002,6 @@ Commentaires méthodologiques : L’analyse du volume et de la structure des emp
 L’analyse de la sous-consommation du plafond d’emplois est faite ci-dessous au périmètre ministériel. 30 % de cet écart (1 157 ETPT) est lié aux effectifs transférés aux collectivités en application de la loi relative aux libertés et aux responsabilités locales (LRL) du 13 août 2004. Les 70% restants relèvent du périmètre Etat. Les effectifs mis à disposition des collectivités territoriales. D’une part, 881 ETPT sont vacants sur le périmètre des effectifs transférés aux collectivités territoriales du fait même du décalage existant entre les prévisions effectuées en année n-1 et leur réalisation déterminée en année n+1, après exercice du droit d’option. Chaque année, la LFI est construite sur des hypothèses qui sont ajustées en LFI de l’année n+1, selon la réalité des droits d’option exercés et des départs constatés. Ainsi le plafond d’emplois de l’action 22 du programme (7 079 ETPT), qui regroupe précisément les effectifs en position de mise à disposition des collectivités territoriales avant exercice du droit d’option, n’a été consommé qu’à hauteur de 6 198 ETPT, soit une sous-consommation de 881 ETPT, néanmoins compensée financièrement aux collectivités territoriales. D’autre part, 276 ETPT mis en réserve par le MEEDDAT découlent du plan de résorption du sureffectif mis en place en 2008 pour faire face aux déséquilibres créés par la décentralisation. Ces ETPT ont été retirés du plafond d’emplois en LFI 2009. Les effectifs des services de l'Etat. Les effectifs des services de l'Etat connaissent une sous-consommation de 2 527 ETPT, qui trouvent à titre principal leur explication dans le schéma des effectifs et des recrutements ministériel (SERM). On estime à 2 111 ETPT la part du PAE non-consommé lié à la réalisation du schéma d’emplois du ministère.
 
 <!-- p. 517 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 517 -->
 
 La sous-consommation du PAE constatée en 2007 se répercute en 2008 sur le point d’entrée 2008 du schéma d’emplois. Considérant les flux d’effectifs indiqués dans le PAP 2008, appliqués à ce point de départ, ce sont 1 019 ETPT non consommés en 2008 qui ont pour origine directe l’exécution 2007. Au demeurant, le schéma d’emplois et de recrutements arbitré in fine pour 2008, en dépit d’une ambition affichée de combler la vacance constatée en 2007, laissait demeurer, pour des raisons de contraintes en masse salariale essentiellement, une sous-consommation prévisible de 783 ETPT. Celle-ci s’est accentuée au cours de l’année, sous l’effet de divers facteurs listés ci-dessous. Les effets ou efforts de gestion en 2008, en matière d’emplois et de recrutements, ont induit une sous-consommation de 1328 ETPT. A titre principal, les flux de départs plus importants que prévu n’ont pu être compensés par le niveau de recrutement, expliquant une sous-consommation de 1080 ETPT.
 
@@ -16499,7 +16012,6 @@ Les recrutements non réalisés, ou reportés sur 2009 : la mise en œuvre tardi
 Les flux d'entrées et de sorties sont présentés au périmètre LFI, et disjoints donc du périmètre de gestion détaillé supra, afin de permettre une comparaison avec les prévisions contenues dans le PAP 2008 du programme. Sont donc exclus les effectifs à statut « Équipement » œuvrant pour le programme DAOL. A l’inverse, sont inclus les effectifs de statut provenant d’autres ministères, essentiellement à statut Agriculture ou Industrie, concourant aux missions du ministère. Par ailleurs, sont exclus les flux constatés sur les effectifs transférés aux collectivités pour lesquels on n’observe que des flux sortants (action 22), ainsi que les flux d’emplois temporaires dit "vacataires" consommant le plafond d’emplois du ministère, qui par nature se neutralisent et ne sont donc pas inclus dans le schéma d’emploi arrêté en LFI. Enfin, les flux constatés directement sur les programmes 225 TA, 181 PEPR et 112 AT sont comptabilisés ici car le schéma d’emplois inscrit en PAP 2008 du programme 217 les comptabilise également
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Flux 2008 (en ETP)* hors effectifs décentralisés, hors DAOL
 
@@ -16560,7 +16072,6 @@ L'année 2008 a été, comme l’année 2007, une année particulière en termes
 En premier lieu, le retard pris dans le process de recrutement, et le report sur 2009 de la réalisation d’une part importante de ceux-là, expliquent une part significative de l’écart constaté entre les recrutements externes prévus et ceux réalisés. En outre, les flux d'entrées hors recrutements ont également été plus limités que prévu. Le contexte de réorganisation du ministère a, une nouvelle fois, rendu peu attractif le ministère aux autres agents de la fonction publique. Les détachements entrants se sont avérés plus faibles que les années précédentes et les réintégration d’agents du ministère (en position de détachement, en disponibilité) ont été différées. Les dates moyennes d’entrées sont les suivantes : catégorie A :  12 juillet 2008 catégorie B :  25 juin 2008 catégorie C :  6 juin 2008 catégorie OPA CC :  4 avril 2008. Les coûts moyens indiciaires et indemnitaires hors charges sociales des entrants sur le programme 217sont les suivants :
 
 <!-- p. 519 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 519 -->
 
 - Catégorie A : 41 325 € - Catégorie B : 25 120 € - Catégorie C : 21 203 €.
 
@@ -16593,7 +16104,6 @@ Dans toutes les catégories, les flux sortants ont été plus importants que pr�
 Administration centrale : programme 217 au périmètre de gestion (y compris les transferts en gestion entrants et en dehors des transferts sortants).
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 Services à l’étranger : personnels mis à disposition à l’international. Autres : CNDP, écoles, services techniques centraux et services particuliers (marine de Toulon, CEDIP…). Pour obtenir le périmètre ministériel MEDAD, il convient d’ajouter :
 
@@ -16654,7 +16164,6 @@ Le tableau ci-dessous détaille la consommation des effectifs du programme CPPED
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 521 -->
 
 On observe à nouveau en 2008 une sous-consommation des effectifs sur l'ensemble des programmes de politique publique, expliquée ci-dessus dans la partie "évolution des emplois". Elle est particulièrement forte sur les programmes RRN (notamment les recrutements tardifs ou reportés sur 2009, sur les agents d’exploitation en particulier, ont particulièrement touché les activités routières) et AUIP (la part importante des agents mobilisés sur les thématiques Ville et Logement en sus des missions exercées en matière d’aménagement, d’urbanisme et d’ingénierie génère une vacance importante sur ce programme). L'exception notable des programmes "Sécurité routière" et "Développement et amélioration de l'offre de logement", relevant de la mission "Ville et logement" mais pour lequel ce sont les services du MEEDDAT et ses agents qui sont mobilisés, doit être soulignée. Elle montre que les responsables de BOP ont été particulièrement réactifs pour mettre en œuvre les priorités affichées en cours d'année par le ministre et y affecter les moyens humains nécessaires. Le programme DAOL a notamment été privilégié dans les choix de recrutements. Pour ces deux programmes d’ailleurs, les effectifs ont été maintenus en 2009, dans un contexte global de fortes baisses.
 
@@ -16674,7 +16183,6 @@ On observe à nouveau en 2008 une sous-consommation des effectifs sur l'ensemble
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p522-t137 pages=522 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -16706,7 +16214,6 @@ On observe à nouveau en 2008 une sous-consommation des effectifs sur l'ensemble
 Les hausses de la valeur du point fonction publique au 1er mars 2008 (+0.5%) et au 1er octobre 2008 (+0.3%) ont représenté une dépense de 9,5 M€. L’indemnité dite de garantie Individuelle de pouvoir d’achat, prévue par le décret n°2008-539 du 6 juin 2008, a été versée à 8 480 agents du ministère pour un coût de 2,16 M€ pour l’exercice 2008. La mesure initiée en 2007 de rachat de jours RTT a été mise en œuvre en 2008 à hauteur de 2.075 M€, en complément du montant exécuté en fin d’année 2007. Dans le cadre de la poursuite des mesures d’accompagnement des réorganisations des services initiées à la suite des transferts vers les collectivités locales et la réorganisation des services routiers, le ministère a poursuivi les mesures initiées les années antérieure en particulier l’Indemnité Spécifique de Mobilité (ISM) à hauteur de 0,75 M€. Aucune fongibilité asymétrique n’a été exercée en 2008 sur le programme 217. Par ailleurs, en gestion 2008 les crédits du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables » ont été minorés par le décret d’avance du 27 juin 2008 à hauteur de 0,92 M€ au profit des crédits du programme politique de l’aménagement des Territoires (112) et par une annulation en LFR à hauteur de 28,4 M€. Le décret d’avance correspond à une mesure de gestion relative à la mise en place du secrétariat d’Etat à la région capitale. L’annulation en PLFR correspond au gage des compensations aux collectivités locales au titre de la décentralisation et à un ajustement budgétaire général. La ligne « changements de périmètre du programme 2008/2007 » du tableau présentant les principaux facteurs d’évolution de la masse salariale retrace principalement l’incidence des mesures liées à la mise en œuvre de la loi relative aux libertés et aux responsabilités locales (LRL) du 13 août 2004.
 
 <!-- p. 523 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 523 -->
 
 <!-- tableau id=p523-t135 pages=523 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -16739,7 +16246,6 @@ Les hausses de la valeur du point fonction publique au 1er mars 2008 (+0.5%) et 
 Au titre de l’année 2008, dans le cadre du programme 217, les agents ont bénéficié de mesures catégorielles à hauteur de 16,18 M€ hors contribution au CAS pensions. Première année budgétaire unifiée entre les différentes composantes du ministère, la gestion 2008 des mesures catégorielles a pris en compte les modalités spécifiques de chacune de ces composantes compte tenu des engagements antérieurs pris dans chacune d’elles. Le catégoriel des personnels intervenant pour le MEDAD, rémunérés par d’autres ministères, c’est-à-dire une partie de l’ex-MEDD, la DARQSI et la DGEMP a été inclus dans les transferts ou les délégations de gestion correspondantes. Sur les périmètres Industrie et Energie, les principales mesures ont consisté en des mesures d’alignement de l’Indemnité Mensuelle de Technicité (IMT) et de l’Allocation Complémentaire de Fonction (ACF) sur l’évolution du point fonction publique et en la création d’emplois de chefs de mission. Le montant des mesures mises en œuvre s’élève à 0,79 M€. Sur le périmètre Ex-MEDD, les mesures relatives aux agents d’origine du ministère chargé de l’Agriculture ont concerné pour l’essentiel des revalorisations indemnitaires. Le montant de ces mesures est de 0,5 M€. Les mesures relatives aux personnels d’origine Equipement du périmètre Ex MEDD sont estimées à 1,3 M€. Elles correspondent à la transposition des mesures relatives aux différents corps « Equipement » représentés sur ce périmètre. Sur le périmètre Ex Equipement, les mesures ont été mises en œuvre selon plusieurs axes en particulier d’une part, dans le cadre du protocole lié à la mise en place des directions interdépartementales des routes (DIR) afin d’accompagner la constitution de ces nouveaux services issus du rapprochement d’unités de travail différentes et d’autre part, afin de favoriser la mise en œuvre de nouvelles politiques d’exploitation des infrastructures (routes et voies d’eau). Les mesures catégorielles ont également permis d’engager un rapprochement des régimes indemnitaires de la composante Ex Equipement vis à vis des autres composantes constitutives du ministère. Ainsi, une large part des mesures a consisté en des mesures de revalorisation des régimes indemnitaires. Au total, pour la partie Ex Equipement, elles se sont élevées à 13,6 M€. Ces mesures se répartissent comme suit : Pour la catégorie C (enveloppe de 8,3 M€) : L’enveloppe a été employée notamment pour la revalorisation de la prime technique de l’entretien, des travaux et de l’exploitation (PTETE) pour les agents et chefs d’équipe d’exploitation des DIR, pour l’engagement d’un plan de revalorisation du régime indemnitaire des agents d’exploitation et chefs d’équipe intervenant sur le voies navigables, pour l’engagement d’un plan pluri-annuel de mise à niveau du complément indemnitaire des C administratifs, complément servi seulement dans certains départements, pour la revalorisation du régime indemnitaire des dessinateurs ainsi que diverses mesures concernant les surveillants des lycées maritimes, les officiers de ports, divers personnels non titulaires, les marins. L’enveloppe a aussi permis de poursuivre les mesures d’accompagnement du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006 en particulier l’augmentation du nombre de promotions à chef d’équipe qui n’avait pu être mis en œuvre en totalité en 2007 en raison des réorganisations de services et des transferts vers les collectivités locales. L’année 2008 a également vu la mise en œuvre d’un examen professionnel en vue de reclasser 121 emplois de C administratifs en B administratifs. Pour la catégorie B (enveloppe de 3,5 M€) : L’enveloppe a été employée pour revaloriser l’indemnité spécifique de service (ISS) des techniciens supérieurs de l’équipement du premier niveau de grade, pour l’engagement d’un plan pluri-annuel de mise à niveau du complément indemnitaire des B administratifs selon les mêmes principes que pour les C administratifs, ainsi que diverses mesures relatives aux contrôleurs des affaires maritimes, aux contrôleurs des TPE ou aux assistants de service social. Pour la catégorie A (enveloppe de 1,8 M€) : L’enveloppe a été utilisée pour la mise en œuvre d’un plan de revalorisation du régime indemnitaire des attachés, d’une mesure destinée à favoriser les emplois de séniorat des ITPE dans le réseau scientifique et technique ainsi que diverses mesures destinées aux chefs de service et sous-directeurs d’administration centrale, aux inspecteurs des affaires maritimes, délégués au permis de conduire, officiers de port, ingénieurs des ponts et chaussées du premier niveau de grade, conseillers techniques de service social et à des personnels non titulaires.
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### AUTRES EFFETS DE STRUCTURE
 
@@ -16762,7 +16268,6 @@ Le GVT positif a été de 1.36%, représentant une dépense de 27,71M€ (hors c
 En 2008, sur le programme 217, les crédits consommés au titre des prestations sociales ont représenté, pour la partie titre 2, 3,4 M€. Ces dépenses comprennent notamment 1,3 M€ au titre des aides aux agents en difficulté, accordées en fonction de la situation financière des agents, 0,7 M€ au titre des aides aux parents d’enfants handicapés, 0,9 M€ au titre de l ‘aide aux familles et aux mères.
 
 <!-- p. 525 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 525 -->
 
 En 2008, la contribution employeur au compte d’affectation spéciale « Pensions » du ministère s’est élevée à 764,86 M€, dont  743,4 M€ au titre des agents titulaires civils (taux de 55,71%), 17,1 M€ au titre des militaires (taux de 103,5%) et 4,3 M€ au titre des allocations temporaires d'invalidité (taux de 0,31%). Au titre du programme 217, la contribution employeur au compte d’affectation spéciale « Pensions » s’est élevée à 759 M€, dont  737,6 M€ au titre des agents titulaires civils (taux de 55,71%), 17,1 M€ au titre des militaires (taux de 103,5%) et 4,7 M€ au titre des allocations temporaires d'invalidité (taux de 0,31%). La subvention d’équilibre versée au FSPOEIE pour le ministère s’est élevée à 88,2M€ en 2008. Le montant de la cotisation employeur à la Caisse nationale d'allocations familiales (taux de 5,4%) a été de  87,0 M€, dont 86,8 M€ au titre du programme 217. Le montant de la cotisation employeur au Fonds national d'aide au logement (taux de 0,1%plafonné et 0.4% déplafonné) a été de 8,4 M€. Au titre du programme SPPE, cette dépense s’est élevée à 8,3M€.
 
@@ -16800,7 +16305,6 @@ En 2008, la contribution employeur au compte d’affectation spéciale « Pensio
 Montant annuel en milliers d’euros Commentaires pour l’administration centrale : La baisse des coûts d'achat a permis un effort de modernisation du parc qui a eu des effets positifs sur les coûts de fonctionnement (maintenance matériel et consommables). Le développement du nomadisme a induit un accroissement important des dépenses en équipements portables. La politique de réduction des imprimantes individuelles et son remplacement par des imprimantes réseau n'a encore qu'un impact réduit sur la réduction des dépenses. Le bilan de tient pas compte des extensions de périmètre du MEEDDAT (ex écologie et industrie).
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p526-t170 pages=526 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -16829,7 +16333,6 @@ Montant annuel en milliers d’euros Commentaires pour l’administration centra
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 527 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 527 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -16856,7 +16359,6 @@ Montant annuel en milliers d’euros Commentaires pour l’administration centra
 1 - Les dépenses relevant du CGDD : Les études menées en appui à la définition des politiques stratégiques dans le domaine des transports et du logement ont mobilisé 5 029 000 € en AE et 4 580 000 € en CP. Ces crédits ont financé des études transports, des projets régionaux à caractère exemplaire (1 333 000 € en AE et 1 040 000 € en CP) et des études économiques et prospectives dans les domaines des transports, de l'aménagement, de l'habitat et de la construction (466 000 € en AE et 603 000 € en CP). Des délégations aux services déconcentrés ont permis l'animation des réseaux d'économistes sur les transports et l'aménagement (180 000 € en AE=CP). Les enquêtes statistiques prévues par le conseil national de l'information statistique contribuent également à la définition des politiques publiques dans les transports et la construction. Ces enquêtes, dont le coût de production et de diffusion s'est élevé à 3 050 000 € en AE et 2 757 000 € en CP, concernent, entre autres, les prix des terrains à bâtir, les investissements en BTP des collectivités locales, le parc locatif social, les entreprises de transport, etc. L'enquête nationale transport et l'enquête nationale logement, lancées en 2007, ont été poursuivies en 2008, de même que le projet Géokit, qui rassemble des bases de données communales pour des analyses sur l'habitat, la rénovation urbaine et la construction. La mise en œuvre et le suivi de la stratégie nationale de développement durable (SNDD) ont mobilisé 484 274 € en AE et 391 920 € en CP. Ont été financées des études sur le suivi des projets territorialisés de développement durable et des appuis aux actions d'éducation et de formation au développement durable. Les crédits ont également été utilisés pour des opérations préconisant l'éco-responsabilité et favorisant les modes de consommation et de production durables. Enfin, des moyens ont été consacrés au dispositif de reconnaissance et d'évaluation des agendas 21 locaux. Les moyens consacrés à la lutte contre le changement climatique et la mise en œuvre du plan climat se sont élevés à 688 050 € en AE et 532 569 € en CP. Dans le cadre de la politique d'adaptation au changement climatique, le département de lutte contre l'effet de serre a engagé la deuxième phase des travaux du groupe interministériel sur les impacts du changement climatique, ce qui s'est traduit par un appui financier aux travaux des sous-groupes thématiques et par un appui méthodologique à l'évaluation des coûts. Parallèlement, une étude conjointe avec le ministère chargé de la santé a été lancée, une lettre d'information sur le changement climatique a été créée et la contribution au GIEC a été versée.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En matière de politique d'atténuation, la réactualisation du plan climat a été repoussée au printemps 2009. L'outil Sceges, permettant d'évaluer l'impact des mesures, a néanmoins été complété par un module de coût. Une étude a été menée pour déterminer les projections des mesures de la France à 2010 et 2020, dans le cadre du rapport de mécanismes de surveillance et de la 5ème communication, deux rapports que la France devra remettre en 2009. La mise en œuvre de la nouvelle stratégie des services techniques centraux et des centres techniques de l'équipement (CETE), ainsi que la maintenance du logiciel de gestion des droits à prestation de ces CETE, ont mobilisé un total de 461 000 € (AE=CP). Dans le domaine des connaissances environnementales, l'Institut français de l'environnement (IFEN) a réalisé des prestations intellectuelles pour un total de 1 292 738 € en AE et 1 585 791 € en CP, qui recouvrent plusieurs opérations nouvelles (publications, déchets, éco-entreprises, compendium statistique, pollution diffusion des eaux par l'agriculture, cartographie interactive, Namea, Eider). Deux chantiers majeurs ont trouvé leur aboutissement en 2008 ; d’une part, la réalisation de l’entrepôt de données et l’acquisition d’un outil de restitution (221 145 €) et d’autre part, la mise à jour de la base de données géographique Corine Land Cover, lancée fin 2007. Cette dernière opération, particulièrement lourde et complexe (522 284 €), est menée dans le cadre des travaux avec l’agence européenne pour l’environnement. Les dépenses consacrées au fonctionnement de l'IFEN se sont élevées à 657 963 € (AE=CP). Elles concernent le fonctionnement courant (282 811 €), les dépenses d’informatique (214 535 €) et les dépenses liées à l’immobilier (160 617 €). Au total, les crédits consommés par l'IFEN (2 032 184 € en AE et 2 243 754 € en CP) sont inférieurs aux montants prévus (2 708 256 AE=CP), du fait du ralentissement du rythme de certaines opérations. Pour ce qui concerne l'évaluation environnementale, les analyses économiques et l'intégration de l'environnement dans les politiques, les crédits ont été consacrés aux financements suivants :
 
@@ -16871,7 +16373,6 @@ En matière de politique d'atténuation, la réactualisation du plan climat a é
 - Les crédits initialement prévus pour le fonctionnement de deux instances (le comité de la prévention et de la précaution (CPP) et le conseil scientifique du patrimoine naturel et de la biodiversité (CSPNB), pour la documentation et les publications, notamment les rapports de la commission des comptes et de l'économie de l'environnement, ont totalisé 246 625 € en AE et 255 203 € en CP. Ces dépenses ont été imputées sur l'action 3 du programme, qui rassemble les dépenses de fonctionnement courant des administrations centrales.
 
 <!-- p. 529 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 529 -->
 
 2 - Moyens spécifiques au SG : Les dépenses 2008 se sont élevées à 1.185.361 € en AE et 1.446.553 € en CP. Il s'agit pour l'essentiel du fonctionnement courant du SG. 3 - Appui et soutien à la modernisation des services : Les dépenses à ce titre représentent en 2008 526.088 € en AE et 660.975 € en CP. Il s'agit pour l'essentiel d'études et d'audit des services dans le cadre de leur réorganisation. Les dépenses ont notamment porté sur la mutualisation des fonctions supports et le financement de diagnostics internes aux services. 4 – Évaluation : Les dépenses d’expertise et de missions d’inspections ont représenté en 2008 483.118 € en AE et 461.681 € en CP. Il s'agit du suivi des évolutions internes du ministère, de missions d'inspections réalisées dans les services, d'études spécifiques et de conseil auprès du ministre. Ces dépenses ont concerné également les crédits de fonctionnement du CGPC.
 
@@ -16899,7 +16400,6 @@ L'écart entre les crédits prévus et la réalisation s'explique par des modifi
 1 - Les crédits du partenariat associatif permettent de soutenir le fonctionnement d’associations membres de réseaux régionaux et/ou nationaux qui, par les connaissances et l’expertise qu’elles développent, présentent un intérêt avéré dans les domaines du changement climatique et la biodiversité, de l’information des citoyens, d’actions d’éducation à l’environnement pour un développement durable. En 2008, ce domaine d’intervention a été influencé par les conséquences du Grenelle de l’environnement et la nécessité de renforcer la capacité des fédérations et de leurs associations à relayer l’action au niveau local dans le cadre de la déclinaison de la stratégie nationale de développement durable. Cette politique s’est appuyée essentiellement sur la fédération France Nature environnement et ses associations membres, comprenant notamment la ligue pour la protection des oiseaux ou la fédération Rhône Alpes de protection de la nature (FRAPNA), le réseau école et nature (REN), l’union nationale des centres permanents d’initiative pour l’environnement, les amis de la terre, le comité de liaison pour les énergies renouvelables (CLER). La dotation initiale de LFI de 4 671 682 a été légèrement dépassée pour atteindre 4 772 296 €, dont 3 235 596 € ont été délégués aux services déconcentrés et 1.536.700 € effectivement consommés en administration centrale. Ce décalage de 100.000 € est dû à la nécessité d’apporter un soutien légèrement supérieur aux associations qui ont continué de s’impliquer fortement dans la démarche du Grenelle de l’environnement.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 En administration centrale, 24 associations ont bénéficié d’une subvention au titre du partenariat associatif (la plus forte s’élevant à 609.000 €). Dans les services déconcentrés, plus de 500 associations ont bénéficié d’une subvention pour des montants variant de 176 € à 75 000 €. 2 – Les crédits du développement durable : L'élaboration de projets territorialisés de développement durable, dont les agendas 21 locaux, a fait l'objet de délégations de crédits aux DIREN. Celles-ci ont consommé 1 490 493 € en AE et 2 104 157 € en CP pour la mise en œuvre d'actions environnementales et de mesures touchant à la gouvernance des projets territoriaux. Les crédits ont également permis de favoriser les projets répondant aux critères de reconnaissance des agendas 21. Dans les domaines des transports, du logement et de la construction, diverses interventions ont été financées, pour favoriser des actions menées en partenariat avec des intervenants extérieurs. 208 000 € (AE=CP) ont été consacrés aux observatoires régionaux des transports (ORT) et 513 000 € (AE=CP) aux cellules économiques régionales de la construction (CERC). Ces structures partenariales mènent des études économiques, des travaux statistiques et des actions d'animation, y compris sur l'emploi et la formation. Les besoins apparus localement ont justifié des délégations de crédits supérieures aux montants initialement prévus en AE. Les fonds régionaux d'aide au conseil dans le domaine du BTP (FRAC-BTP) ont mobilisé 24 750 € de CP, dans le but d'aider à la modernisation des PME. Pour assurer l'intégration de l'environnement dans les politiques publiques, des interventions pour un coût total de 380 000 € en AE et 396 900 € en CP ont permis d'obtenir un appui technique et méthodologique pour la formulation d'avis sur les projets d'infrastructure et de participer au réseau francophone d'évaluation des études d'impact. Des associations et des GIP ont également bénéficié d'un appui pour leurs actions dans les domaines du tourisme durable, de la montagne et de l'agriculture respectueuse de l'environnement. Pour la mobilisation de l'analyse économique, les interventions ont totalisé 44 192 €. L'institut français de l'environnement a consacré 364 925 € au financement du GIS Sol, dont il assure la responsabilité principale pour le compte du ministère jusqu’en 2010. Les observations relatives à la connaissance des sols sont menées en partenariat avec le ministère de l’Agriculture et de la Pêche et l’Institut national de la recherche agronomique (INRA) dans le cadre du groupement d’intérêt scientifique. Un montant de 987 146 € en AE et 1 006 068 € en CP a été consacré à l'animation de la stratégie nationale du développement durable (SNDD) afin de financer des opérations favorisant la prise en compte du développement durable dans les domaines de la production et de la consommation et à un soutien à divers organismes déployant leur action sur le changement climatique. ACTION n° 02 : Fonction juridique
 
@@ -16922,7 +16422,6 @@ En administration centrale, 24 associations ont bénéficié d’une subvention 
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 531 -->
 
 Outre les dépenses liées à la protection statutaire des fonctionnaires, au conseil et à l’assistance des directions d’administration centrale et des services déconcentrés, les crédits inscrits sur l’action 2 visent à couvrir essentiellement les dépenses et intérêts moratoires des contentieux à la charge du ministère dans les domaines suivants : I - La protection statutaire des fonctionnaires représentent un total de 200 482 € AE=CP. II - Le conseil et l’assistance des directions d’administration pour un montant de 8 500 € en AE et 5 296 € en CP. III - Les contentieux des agents (dit de « fonction publique ») représentent 3 241 977 € en AE et 3 271 419 € en CP. Les paiements d’intérêts moratoires, seuls imputés sur le programme 217, ont augmenté en 2008. Ils sont rattachables aux décisions de justice et aux transactions relatives au contentieux « de série » du rappel d'indemnités de résidence des personnels contractuels des centres d’études techniques de l’équipement (CETE). Il est rappelé que les intérêts moratoires sont imputés sur le titre 3, l’indemnisation du principal étant réglé sur le titre 2 du fait de la nature du litige qui porte sur des crédits de rémunération. 974 dossiers CETE et 29 dossiers concernant le rappel d’indemnités de résidence des agents SETRA ont été payés en 2008. IV - Les dépenses liées aux accidents impliquant des véhicules de service. Il n’y a pas eu de dépassement des prévisions de dépenses qui sont relativement stables d’une année sur l’autre. L'indemnisation de ces accidents intervient soit par la voie amiable, dispositif dit loi « Badinter », soit par la voie contentieuse et a représenté 1 594 074 € en AE et 1 613 338 € en CP. ACTION n° 03 : Politique et programmation de l’immobilier et des moyens de fonctionnement
 
@@ -16948,7 +16447,6 @@ Outre les dépenses liées à la protection statutaire des fonctionnaires, au co
 Les dépenses de fonctionnement imputées sur l'action 3 concernent essentiellement des dépenses liées au fonctionnement courant et à l’hébergement des services (loyers, fluides, maintenance immobilière, taxes...). 1 - périmètre administration centrale : En 2008, les crédits prévus en LFI ont été totalement consommés tant en AE qu'en CP. Les crédits ouverts ont principalement été affectés pour 63% au paiement des loyers et loyers budgétaires. Les dépenses liées au fonctionnement et à l’exploitation et la maintenance des immeubles ont représenté 15 % des dépenses. Ainsi, pour les dépenses liées à l'immobilier, un montant de 95 M€ qui représente près de 80% du budget 2008 a été consommé. La part des autres dépenses, dont celles se rapportant au fonctionnement courant des services, s'est élevée à 10% des crédits alloués. Des abondements de fin d'année effectués par redéploiement interne ont permis de couvrir des dépenses obligatoires et notamment celles imposées par la réorganisation du ministère dont les nouvelles prises à bail nécessaires au regroupement des services du ministère sur le site de la Défense. 2 - périmètre des services déconcentrés : Sur le périmètre des services déconcentrés et des services implantés dans les collectivités d’outre-mer, 99,1 % des AE et CP délégués ont été consommés. Les services se sont appliqués au suivi très attentif de leurs factures de fin d'année, ce qui explique le taux de consommation très élevé de crédits de paiement. Analyse détaillée des dépenses : Le périmètre des services déconcentrés intègre 26 BOP régionaux et 1 BOP central composé d'UO atypiques (territoires d'outre-mer et services techniques centraux). La consommation globale observée sur ce périmètre en 2008 s'élève à 235,65 M€ d'AE et 225 M€ de CP. Le tableau ci-après détaille, en pourcentage, l'exécution 2008 par type, nature et poste de dépenses :
 
 <!-- p. 532 -->
-<!-- entete-page: 532 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p532-t286 pages=532 -->
 | Par type | Par nature | Par poste |
@@ -16967,7 +16465,6 @@ Les dépenses de fonctionnement imputées sur l'action 3 concernent essentiellem
 Les taux élevés de consommation, notamment pour la gestion immobilière et les dépenses de véhicules et de déplacements s'expliquent par le contexte de réorganisation des services déconcentrés du MEEDDAT.
 
 <!-- p. 533 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 533 -->
 
 <!-- tableau id=p533-t150 pages=533 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -17000,7 +16497,6 @@ Dans le cadre des transferts de moyens de personnel et de fonctionnement aux col
 - dépenses liées au recrutement de personnels pour les postes devenus vacants au moment des transferts de services. Le montant total de ces compensations s’est élevé à 3 455 607 euros dont 1 028 228 euros au titre des compensations de postes vacants. Ces dépenses n’ont pas été réalisées par le biais de fongibilité asymétrique.
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p534-t147 pages=534 -->
 - **Titre** : ACTION n° 04 : Politique et gestion des systèmes d’information et des réseaux informatiques
@@ -17030,7 +16526,6 @@ Dans le cadre des transferts de moyens de personnel et de fonctionnement aux col
 - concernant le fonctionnement informatique courant et le soutien informatique de l'administration centrale (5.436M€), l’objectif a été de maîtriser le niveau de dépenses tout en rendant le meilleur service aux administrations centrales. En 2008, on constate une charge lourde pour l'installation des 7 cabinets ministériels. A ces 3 domaines, il convient d'ajouter 3,193 M€ de délégations. Ces délégations ont permis notamment de financer les interconnexions entre les sièges des futures DDEA (600K€), les dépenses d'hébergement du centre serveur national hébergé au CETE du Sud Ouest (1,1 M€) et les développements des infrastructures réseau et messagerie maintenues au CETE Rhône Alpes. 2) Dépenses relatives aux systèmes d'information des métiers support : La différence entre les crédits programmés et les crédits consommés en titre 3 provient de ce que des dépenses de titre 3 ont été imputées en titre 5 par effet de seuil comptable. Dans le domaine des systèmes d'information budgétaire et comptable, les crédits ont permis, d'une part, de couvrir les prestations de maintenance et/ou d'assistance utilisateurs des outils du domaine (CASSIOPEE, WORKEY, HORIZON, INDIA, ACCORD LOLF), d’autre part, de poursuivre les études sur les projet préparatoires au déploiement du système d’Information financier et comptable de l’Etat : impact de la réorganisation du ministère sur les outils du système d'information de la fonction budgétaire et comptable, adaptation des outils comptables et décisionnels impactés dans les différents domaines d'activité du ministère, études préalables des systèmes d'échanges,... Dans le domaine des systèmes d'information juridique, les crédits ont couvert le déploiement d'une nouvelle application de gestion de dossiers juridiques dans les services déconcentrés. Dans le domaine couvrant la gestion des moyens logistiques des sites utilisés par l’administration centrale (gestion des systèmes de contrôle d’accès des agents, du courrier, des questionnaires parlementaires,…) et de l’action foncière du ministère, les crédits ont couvert les prestations de maintenance et/ou d'assistance utilisateurs, des applications GPI2 et VIV@CITE, la poursuite des projets d'évolution du système d'information d'action foncière. L’objectif était de tenir compte des réformes structurelles et des nouvelles missions du ministère et d’assurer la mise en cohérence avec l'évolution des outils interministériels. Dans le domaine des systèmes d'information, documentation et archives, les crédits ouverts ont permis la poursuite des actions engagées pour l'évolution du système d'information documentaire des services déconcentrés, la refonte du système d’informations archivistiques global et l'intégration de données numérisées dans le patrimoine informationnel numérique des services.
 
 <!-- p. 535 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 535 -->
 
 <!-- tableau id=p535-t373 pages=535 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -17052,7 +16547,6 @@ Dépenses relatives aux systèmes d'information des métiers support : Les trava
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p536-t147 pages=536 -->
 - **Titre** : ACTION n° 05 : Politique des ressources humaines et formation
@@ -17084,7 +16578,6 @@ Dépenses relatives aux systèmes d'information des métiers support : Les trava
 - les transferts des personnels à statut finances affectés au MEEDDAT, dont les prestations restent gérés en 2008 par le MEIE par la voie d’un transfert de crédits en cours de gestion. Le financement de la restauration collective, s’élevant à 7 648 181 € en AE et 8 338 615 € en CP, a constitué une priorité du budget de l’action sociale. La politique sociale en faveur des enfants, dont les prestations vont de la crèche et la garde d’enfant à l’aide à la scolarité, représente 1 616 431 € en AE et 1 615 620 € en CP. Un effort significatif a ainsi été fourni en matière d’action sociale. Le recouvrement par voie de fonds de concours de crédits du comité d’aide sociale (CAS) a participé au soutien cette politique. 2 – Crédits en faveur de l’insertion des travailleurs handicapés : Le MEEDDAT a conclu en 2008 une convention triennale avec le fonds d’insertion des personnes handicapés dans la fonction publique (FIPHFP) portant sur le financement d’actions en faveur de l’insertion des travailleurs handicapés. Le versement de la première tranche de crédits de 1,47 M€ est intervenu au début du deuxième semestre 2008. Cette première tranche de crédits n’a pas pu être consommée en totalité en gestion 2008. Les crédits ont permis en gestion 2008 d’accroître l’effort du ministère en faveur de l’aménagement des conditions de travail des agents handicapés. Un diagnostic sur la politique de l’emploi des travailleurs handicapés a également été réalisé en 2008. Les résultats de ce diagnostic ont servi de base à l’élaboration du plan quadriennal 2009-2012 pour l’emploi des travailleurs handicapés au MEEDDAT. Ainsi, l’ensemble des mesures liées au recrutement, à l’insertion, au reclassement et au maintien dans l’emploi des travailleurs handicapés ont conduit à une consommation de 2 257 109 € en AE et 2 167 409 € en CP.
 
 <!-- p. 537 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 537 -->
 
 3- Politique de prévention : La totalité des crédits affectés à la politique de prévention a été dépensée en 2008. Les crédits ouverts ont notamment permis de financer des actions dans le domaine de la prévention des risques professionnels :
 
@@ -17093,7 +16586,6 @@ Dépenses relatives aux systèmes d'information des métiers support : Les trava
 - les contrôles médicaux obligatoires que sont les visites médicales d’embauche, les expertises médicales et les visites médicales complémentaires demandées par le médecin de prévention (58 060 € en AE et 88 122 € en CP). 4 - Dépenses de recrutement et de formation professionnelle : Le budget de formation continue et de recrutement pour 2008 était de 9,360 M€ en AE et 9,420 M€ en CP. Ces crédits ont été consommés à plus de 98 % en AE (9 085 086 €) et un peu plus de 95% en CP (8 812 935 €). L’objectif fixé en 2007, amélioration générale et durable de la qualité de la production et de l’efficience des services, a été maintenu et poursuivi en 2008, dans le cadre de la pérennisation de la nouvelle architecture de formation (trois niveaux de maîtrise d’ouvrage de la formation : national, régional, local). S’agissant du recrutement, le MEEDDAT organise près de 80 concours nationaux chaque année. Le changement du périmètre ministériel a conduit, en 2008, à prendre en charge l’organisation du concours des agents techniques de l’environnement. Le montant des crédits dépensés en 2008 au titre des recrutements nationaux est de 900 000 € en AE et CP, au regard d’une programmation initiale de 1 076 000 € en AE et en CP. La réduction des dépenses résulte très directement des efforts entrepris en matière de réduction des coûts de location de salles et de reprographie des sujets. Les crédits non utilisés sur le poste « recrutement » ont été redéployés sur la partie formation, ce qui a permis de prendre en charge des dépenses dans le champ des nouveaux outils de formation liés au développement professionnel (formation des chargés de mission des corps, des conseillers en ressources humaines,…). Les réorganisations des services et de l’administration centrale ont ainsi pu être mieux accompagnées. Un effort a été fait en particulier sur l’accompagnement du changement auprès des DDEA. Les orientations de la formation au titre de 2008 ont reposé sur cinq axes stratégiques : a) accompagner les réorganisations, b) accompagner le changement, c) intégrer le développement durable dans les pratiques et les métiers, d) assurer la sécurité juridique des actes et textes du ministère, e) moderniser la gestion des ressources humaines dans le cadre de la loi du 2 février 2007 de modernisation de la fonction publique. Le plan national de formation du programme pour 2008 a conduit à la mise en œuvre de 232 actions de formation différentes, qui se sont traduites par 743 sessions de formation, principalement confiées aux dix centres interrégionaux de formation professionnelle. Ces actions de formation ont été des formations de formateurs pour 26 d’entre elles (le programme s’appuie fortement sur la formation de formateurs internes, aptes à démultiplier ensuite les actions de formation aux niveaux national, régional et local), et des actions de formation post-recrutement pour 23 d’entre elles. Le plus grand nombre d’actions mises en œuvre ont consisté à professionnaliser et développer les compétences des agents, en particulier sur l’accompagnement et la conduite du changement, les marchés publics et moyens généraux (avec une prise en compte du développement durable pour les acheteurs publics), sur le domaine informatique, le domaine juridique, la gestion des ressources humaines et la professionnalisation du réseau compétences/formation. S’ajoutent à ce plan national les actions de formation support et transversales organisées par les bureaux de formation du secrétariat général et de la délégation à l’action foncière. MOYENS DES ECOLES : 1 - École nationale des ponts et chaussées (ENPC) : La subvention pour charges de service public est de 30 142 000€. L'exécution est conforme à la prévision à hauteur de 98% (voir paragraphe sur les opérateurs).
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 2 - École nationale des travaux publics de l'État (ENTPE) : L'ENTPE est devenue opérateur de l'État par décret n° 2006-1545 du 07/12/2006. L’école nationale des travaux publics de l’État (ENTPE), implantée à Vaulx-en-Velin, est une grande école d'ingénieurs, établissement d'enseignement supérieur et de recherche, doté depuis le 1er janvier 2007 du statut d'établissement public à caractère scientifique, culturel et professionnel (EPSCP) de type École extérieure aux universités. Elle est membre de l’établissement public de coopération scientifique « Université de Lyon », créé par décret du 21 mars 2007. Ce Pôle de recherche et d'enseignement supérieur regroupe 12 établissements d’enseignement supérieur. La subvention pour charges de service public a été de 6 749 137 € en 2008. La masse salariale, comprenant le personnel permanent, les vacations d’enseignement et les élèves fonctionnaires, a été maintenue en 2008 dans le budget général de l’État. L'ENTPE forme chaque année plus de 600 élèves dont deux tiers d'élèves fonctionnaires du corps des ingénieurs des travaux publics de l'État. Elle assure :
 
@@ -17104,7 +16596,6 @@ Dépenses relatives aux systèmes d'information des métiers support : Les trava
 - la formation continue, orientée vers l’actualisation des savoirs, l’adaptation aux nouveaux métiers et à la conduite du changement. Parmi les activités de formation continue, il est à noter que l’ENTPE est maître d’œuvre du Cycle Supérieur du Management, qui accueille les futurs cadres dirigeants des services déconcentrés de plusieurs ministères. L’ENTPE dispose de 6 laboratoires de recherche, pour la plupart communs ou associés à d'autres organismes d'enseignement supérieur et de recherche (CNRS, INRETS). 3 - École nationale des techniciens de l'équipement (ENTE) : L'École nationale des techniciens de l'équipement (ENTE) a été créée en 1972. Service à compétence nationale depuis 1996, elle est aujourd’hui implantée sur deux sites, l’un à Aix-en-Provence, l’autre à Valenciennes. L’ENTE a pour mission principale la formation initiale des techniciens supérieurs conduisant à la délivrance du titre de «Technicien supérieur de l’équipement et de l’aménagement des territoires», enregistré au répertoire national de certification professionnelle ainsi que la formation post-concours des secrétaires administratifs. Sa vocation est de former le personnel de catégorie B du ministère. En 2008-09, elle accueille 340 élèves et stagiaires, répartis en formation initiale de techniciens supérieur et en formation de secrétaires administratifs. L’ENTE développe aussi une ouverture vers l’international dans le cadre des accords de coopération passés par le ministère et vers les collectivités territoriales comme en témoignent les conventions avec la Ville de Paris (une vingtaine de stagiaires par an), la préfecture de police et la Nouvelle Calédonie. L’ENTE intègre à ses enseignements les thématiques du Grenelle de l’environnement. Elle développe également ses partenariats avec l’institut de formation du ministère de l’agriculture (INFOMA) et l’institut de formation à l’environnement (IFORE). Les moyens de l’ENTE se sont élevés à 2 777 967 € en 2008.
 
 <!-- p. 539 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 539 -->
 
 <!-- tableau id=p539-t150 pages=539 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -17136,7 +16627,6 @@ Quelques immobilisations correspondent à des dépenses ponctuelles, aléatoires
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -17177,7 +16667,6 @@ Cette action est dédiée au développement du rayonnement international de la F
 - accès à l’information, participation du public au processus décisionnel et accès à la justice en matière d’environnement (92 k€ attribués à la convention d'Aarhus) ;
 
 <!-- p. 541 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 541 -->
 
 - lutte contre la désertification (232 k€ attribués à la Convention de Rio et à des ONGs) ;
 
@@ -17226,7 +16715,6 @@ Cette action est dédiée au développement du rayonnement international de la F
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p542-t147 pages=542 -->
 - **Titre** : ACTION n° 11 : Personnels oeuvrant pour les politiques du programme "sécurité et affaires maritimes"
@@ -17274,7 +16762,6 @@ Cette action est dédiée au développement du rayonnement international de la F
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables JUSTIFICATION AU PREMIER EURO Programme n° 217 543 -->
 
 <!-- tableau id=p543-t159 pages=543 -->
 - **Titre** : ACTION n° 17 : Personnels relevant du programme "conduite et pilotage des politiques de l’agriculture" de la mission "agriculture, pêche, forêt et affaires rurales"
@@ -17322,7 +16809,6 @@ Cette action est dédiée au développement du rayonnement international de la F
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 JUSTIFICATION AU PREMIER EURO PLR 2008 -->
 
 <!-- tableau id=p544-t147 pages=544 -->
 - **Titre** : ACTION n° 22 : Personnels transférés aux collectivités territoriales
@@ -17363,7 +16849,6 @@ Cette action est dédiée au développement du rayonnement international de la F
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 217 545 -->
 
 ## OPÉRATEURS
 
@@ -17413,7 +16898,6 @@ Avertissement
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (2) Emplois rémunérés par les opérateurs ou catégories d’opérateurs présentés à titre indicatif pour 2008 selon les modalités prévues pour le PAP 2009.
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OPÉRATEURS PLR 2008 -->
 
 #### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -17465,7 +16949,6 @@ Précisions méthodologiques
 L’exercice 2008 reste dans la continuité des exercices précédents avec un résultat d’exploitation de 2,1M€ et un apport au fonds de roulement de 2,4M€. L exécution budgétaire est stable à hauteur de 91% des prévisions. L’opération « vente et déménagement de l’hôtel de Fleury, rue des Saints-Pères à PARIS » a été réalisée dans les délais prévus. La composition du résultat observée au cours des années antérieures se confirme, avec un résultat d’exploitation usuellement excédentaire (de l’ordre de 4 à 7 % des produits d’exploitation) et un résultat d’exercice également bénéficiaire, dans le même ordre de grandeur (5 à 7 % des produits). Cette hausse résulte principalement de la croissance des activités de recherche et d’enseignement sur la même période, ainsi que de l’augmentation des dépenses liées aux effectifs (+9 % entre 2006 et 2008) liées notamment à l’augmentation du taux employeur des pensions civiles depuis 2007.
 
 <!-- p. 547 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 217 547 -->
 
 Les produits d’exploitation ont progressé de 8% sur la même période. Cette évolution, moins forte que celles des charges, se traduit par un recul sensible du résultat d’exploitation (-17 %).
 
@@ -17511,7 +16994,6 @@ Pour l’école nationale des Ponts et Chaussées, l’année 2008 a vu le lance
 - du report lié à l’exécution des contrats de recherche, signés en 2008, mais dont les dépenses, initialement prévues en 2008, ne seront réalisées qu’en 2009. Les dépenses d’investissement ont été exécutées à 76 %, en raison principalement du décalage sur 2009 de paiements relatifs à des marchés engagés en 2008. 2 - LES RECETTES : Les produits d’exploitation ont progressé de 8 % sur la période 2006-2008. Cette évolution, moins forte que celle des charges, se traduit par un recul sensible du résultat d’exploitation (-17 %).
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OPÉRATEURS PLR 2008 -->
 
 L’augmentation des ressources a été affectée à de grands projets (notamment déménagement des Saint Pères) et sera utilisée au cours des prochains exercices pour la construction du bâtiment Descartes +. Les prévisions de recettes ont été exécutées à 99,7 % par rapport aux prévisions inscrites en décision modificative n°1 du budget 2008. Les revenus issus des loyers s’arrêtent au 31 août 2008, suite à la vente du bâtiment des Saint Pères, et n’apparaîtront donc plus au budget 2009. En 2008, ils représentent 0,66 M€. 3 – EMPLOIS : Par type de financement, on constate que les ETPT sur ressources propres ont été exécutés à 97,5 % et les ETPT sur financement État exécutés à 96,1 %. Concernant les vacations d’enseignement, elles ont augmenté en volume (+ 1 %), mais ont baissé en coût (- 5 %) en raison de l’exonération de taxe sur les salaires accordée en septembre 2007. Les écarts correspondent au taux de vacance fonctionnel de l’ENPC (3 %) constaté sur 2008 comparé au plafond d’ETPT. 4 – CONTRAT D’OBJECTIF ET DE MOYENS 2007-2010 : Il a été entièrement mis en œuvre que ce soit :
 
@@ -17533,7 +17015,6 @@ L’augmentation des ressources a été affectée à de grands projets (notammen
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables OPÉRATEURS Programme n° 217 549 -->
 
 #### COMPTE FINANCIER 2008 DE L’OPÉRATEUR
 
@@ -17586,14 +17067,12 @@ L’augmentation des ressources a été affectée à de grands projets (notammen
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 OPÉRATEURS PLR 2008 -->
 
 #### ANALYSE DES RÉSULTATS
 
 DEPENSES ET RECETTES : Concernant l’école nationale des travaux publics de l’État, la subvention pour charges de service public s’élève à 6 749 137 €. Elle comprend 136 400 € d’allocations recherche et 9 600 € en action sociale et médecine de prévention. Le taux d’exécution, en fonctionnement et investissement dont recherche, est de 100%. Les recettes propres, de plus de 2 M€, et le report de certains investissements ont permis de conforter le fonds de roulement. La consolidation du fonds de roulement est en effet indispensable dans la perspective de la prise en charge par l’établissement des salaires du personnel permanent et des vacations d’enseignement. La masse salariale prévisionnelle correspondante est estimée à 11,4 M€ (personnel permanent : 9,8 M€ ; vacations d’enseignement : 1,6 M€). Pour l’exercice 2008, les programmes de recherche réalisés sur les ressources propres de l’établissement ont représenté 7% des dépenses. EMPLOIS : En 2008, 634,1 emplois (ETPT), comprenant 168,95 personnels permanents et 465,15 élèves fonctionnaires, ont été rémunérés sur le budget général de l’État, en titre 2. Il est à constater une vacance de 12,4 emplois de personnel permanent en fin d’année 2008. L’écart comparé aux prévisions provient, pour partie, d’une baisse du recrutement du concours externe à la session 2006, et, pour partie, de la vacance de personnels permanents. Par ailleurs, 11,90 emplois (ETPT) dont 7 allocataires de recherche (5 pris en charge par l’État et 2 par la région Rhône Alpes) ont été rémunérés par l’opérateur par un financement de 136 400 € sur la subvention pour charges de service public et 240 271 € sur les ressources propres de l’opérateur. Il est également à signaler la présence de 14,25 ETPT rémunérés par d’autres organismes (CNRS, INRETS, INRA,…) dans le cadre des activités de recherche. CONTRAT D’OBJECTIF : Un contrat d’objectifs et de moyens a été lancé fin 2008 pour une mise en œuvre dès l’année 2010 pour quatre ans.
 
 <!-- p. 551 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 217 551 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -17748,7 +17227,6 @@ Personnels œuvrant pour le programme « Transports aériens »
 - Seules les actions objets de déversement sont mentionnées dans ce schéma.
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 ANALYSE DES COÛTS PLR 2008 -->
 
 2- Vers des programmes relevant du ministère dans d’autres missions.
 
@@ -17931,7 +17409,6 @@ TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 - Seules les actions objets de déversement sont mentionnées dans ce schéma
 
 <!-- p. 553 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 217 553 -->
 
 <!-- tableau id=p553-t147 pages=553 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -17966,7 +17443,6 @@ TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE
 <!-- /tableau -->
 
 <!-- p. 554 -->
-<!-- entete-page: 554 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 ANALYSE DES COÛTS PLR 2008 -->
 
 #### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -18005,7 +17481,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 555 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 217 555 -->
 
 Modalités de déversement
 
@@ -18020,7 +17495,6 @@ Modalités de déversement
 - une modulation est apportée au programme « réseau routier national » minorant le nombre d’ETPT qui dimensionnent la part des déversements du programme support. En effet, les directions interrégionales des routes disposent de moyens de fonctionnement propres qui sont comptabilisés dans les coûts de ce programme. La minoration consiste à exclure l’ensemble des ETPT des DIR de la masse des ETPT du programme RRN servant au calcul de la répartition des moyens de fonctionnement exécutés dans les actions 1 à 6 du programme 217. Pour la répartition du personnel support, la minoration est limitée à la moitié des personnels des DIR. 3- Périmètre d’application des déversements des fonctions support : Le choix de faire porter les coûts des fonctions support sur les seuls programmes où sont identifiés les ETP gérés au sein du présent programme, notamment dans les actions dites « miroirs », a pour conséquence de resserrer le périmètre autour des programmes de politique publique qui supportent les déversements des fonctions support : « réseau routier national », « sécurité routière », « transports terrestres maritimes », « sécurité et affaires maritimes », « aménagement, urbanisme, ingénierie publique », « recherche dans le domaine des transports, de l’équipement et de l’habitat »,
 
 <!-- p. 556 -->
-<!-- entete-page: 556 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 ANALYSE DES COÛTS PLR 2008 -->
 
 « développement de l’offre de logement », « protection de l’environnement et prévention des risques », « énergie et matière premières », et « transports aériens ». Le programme «développement et amélioration de l’offre de logement » de la mission « ville et logement » bénéficie des prestations financières, juridiques, informatiques, etc., et des moyens de fonctionnement courant du présent programme dans la mesure où les personnels qui travaillent sur ces programmes appartiennent, en gestion, aux services du ministère, tant déconcentrés (DRE, DDE) que centraux. Les critères de déversement sont identiques à ceux appliqués aux programmes du MEEDDAT. Ce programme déverse ensuite selon ses propres critères le coût des fonctions support entre les programmes de la mission « ville et logement ». Les déversements sont ensuite répartis entre les quatre programmes de la mission gérés par le ministère. Sont exclus des déversements, par construction de l’analyse des coûts, les programmes « recherche dans le domaine de l’énergie », dont les ETP ne sont pas différenciés d’avec ceux du programme « énergie et après mines », « information géographique et cartographique », « météorologie », les programmes de la mission « régimes sociaux et de retraite », opérateurs gérant leurs effectifs, le programme « radars » du compte d’affectation spéciale « contrôle et sanction automatisés des infractions au code de la route », le compte de commerce des parcs de l’Équipement, le budget annexe « contrôle et exploitation aériens » et les comptes d’avances du bonus-malus environnemental (871 et 872). Sont exclus également les deux actions créées pour les autorités administratives indépendantes, l’ASN au sein du programme « protection de l’environnement et prévention des risques » et la CNDP, action 25 du programme CPPEDAD. 4- Modalités de déversement : Les sept premières actions sont entièrement déversées. Elles sont structurées de manière thématique et correspondent aux fonctions de soutien suivantes :
 
@@ -18043,7 +17517,6 @@ Modalités de déversement
 - l’action portant les rémunérations du personnel transféré aux collectivités territoriales : Une partie du personnel des services déconcentrés du ministère reste à transférer en 2009 aux collectivités territoriales par application de la loi n°2004-809 du 13 août 2004 relative aux libertés et responsabilités locales. La vingt-deuxième action « Personnels transférés aux collectivités territoriales », créée en 2007, accueille les crédits correspondant aux rémunérations. L’action ne fait pas l’objet de déversement.
 
 <!-- p. 557 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 217 557 -->
 
 <!-- tableau id=p557-t143 pages=557-558 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -18078,7 +17551,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 558 -->
-<!-- entete-page: 558 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p558-t190 pages=558 -->
 |  |  |
@@ -18103,7 +17575,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 559 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 217 559 -->
 
 #### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -18143,7 +17614,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 560 -->
-<!-- entete-page: 560 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables Programme n° 217 ANALYSE DES COÛTS PLR 2008 -->
 
 <!-- tableau id=p560-t363 pages=560 -->
 |  |  |
@@ -18172,6 +17642,5 @@ La construction de coûts complets assis exclusivement sur des données de compt
 En raison des nombreux changements de cartographie ainsi que du changement de méthode de calcul de la comptabilité d’analyse des coûts à compter de cette année, les observations possibles sur l’évolution des coûts des actions sont limitées à l’année 2008 et l’année 2007 retraitée au périmètre 2008. Le poids des déversements du programme support, mesuré sur les montants des crédits exécutés, est en diminution de 9%. Cette baisse est due entièrement aux actions de fonctionnement car la part des déversements de l’action 7 qui regroupe la masse salariale des agents exerçant les fonctions support est stable entre 2007 et 2008.
 
 <!-- p. 561 -->
-<!-- entete-page: PLR 2008 Conduite et pilotage des politiques de l’écologie, du développement et de l’aménagement durables ANALYSE DES COÛTS Programme n° 217 561 -->
 
 L’évolution de chacune des actions de fonctionnement varie sensiblement. L’action qui regroupe l’immobilier et le fonctionnement courant baisse de 13% pour un montant représentant plus de la moitié des coûts de fonctionnement du ministère. A l’opposé, l’informatique qui représente un tiers du fonctionnement a augmenté de 19% ce qui s’explique par les impacts de la réorganisation du ministère intégrant des services originaires de trois ministères. La méthode de calcul des déversements fait porter le poids des coûts de support au prorata des ETPT. Ainsi les trois programmes qui gèrent les effectifs les plus nombreux, à savoir les programmes réseau routier national, aménagement, urbanisme ingénierie publique et transports terrestres et maritimes regroupent les ¾ des ETP et donc des déversements. La diminution des ETP qui induit la baisse des déversements des fonctions support est modulée par le poids du fonds SPOEIE qui est affecté au prorata des ouvriers des parcs et ateliers œuvrant au sein de chaque programme.

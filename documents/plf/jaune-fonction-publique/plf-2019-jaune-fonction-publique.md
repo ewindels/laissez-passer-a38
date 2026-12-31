@@ -61,7 +61,6 @@ errata:
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2019
 
@@ -114,7 +113,6 @@ positionné à la fin des titres des figures signifie que les données du tablea
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 7 -->
 
 # 1. L’emploi public
 
@@ -151,7 +149,6 @@ Sources ; SIASP, DADS, Recme, Insee. Traitement DGAFP - Département des études
 [^1]: 1 Hors Mayotte. Ce département d’outre-mer n’est pas encore intégré dans l’ensemble des processus de déclarations sociales à partir desquelles est construit le système Siasp.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p008-t149 pages=8 -->
 - **Titre** : Figure 1.1-1 : La fonction publique dans l'économie nationale : classement des employeurs (situation au 31 décembre)
@@ -183,7 +180,6 @@ Fonction publique
 Administrations publiques (APU) au sens des comptes nationaux (1) Offices agricoles (EPIC) intégrés dans France Agrimer en 2009 (EPA). (2) Caisse des dépôts et consignations : assimilée à EPA, mais relevant de codification Sirene 74 (autres personnes morales de droit administratif).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 9 -->
 
 ## 1.2. L’emploi dans la fonction publique en 2016 : évolutions, localisation et caractéristiques des agents
 
@@ -208,7 +204,6 @@ Fin 2016, en France métropolitaine et dans les DOM hors Mayotte, la fonction pu
 Hors contrats aidés, le nombre d’agents publics augmente de 0,5 % entre fin 2015 et fin 2016, soit une augmentation supérieure de 0,2 point à l’évolution moyenne annuelle de l’emploi public depuis 2006 (Figure V 1-3). Pendant cette même période, le nombre de personnes en emploi en France (salariés et non-salariés) des secteurs public et privé augmente de 0,9 %, une croissance également supérieure à la tendance observée depuis 2006 (+0,3 % par an en moyenne). Pour la première fois depuis 2012 et la création des contrats d’avenir, le nombre de bénéficiaires de contrats aidés diminue en 2016 (-4,2 %). Ainsi, y compris les bénéficiaires de ces contrats, le nombre d’agents employés dans la fonction publique augmente de 0,4 %. La proportion d’agents à temps partiel en fin d’année a progressé de 15,2 %, fin 2015, à 15,6 % dans la FPE et globalement de 20,6 % à 20,8 % dans l’ensemble de la fonction publique. En conséquence les effectifs de fin d’année en ETP ont augmenté légèrement moins (+0,4 %) que les effectifs en personnes physiques. Quant au volume d’emploi entre 2015 et 2016, il s’accroît de 0,2 %.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure V 1-3 : Évolution des effectifs en fin d’année dans la fonction publique depuis 2006 (base 100 au 31 décembre 2006)
 
@@ -247,7 +242,6 @@ Versant par versant, les évolutions sont très différentes. En 2016, les renve
 De 2005 à 2014, le nombre d’agents dans la FPE n’a cessé chaque année de diminuer sous les effets conjoints de suppressions de postes ou de transferts vers la FPT liés notamment à la décentralisation. Sur cette période, les effectifs ont diminué de 266 000 dont 135 000 au titre des transferts vers la FPT. En effectifs physiques, la part de la FPE dans l’ensemble de la fonction publique a fortement diminué sur la période passant de plus de la moitié en 2005 à 43,9 % en 2014. En 2015, les effectifs de la FPE progressaient de 5 500 postes (+0,2 %). En 2016, cette croissance se confirme et s’amplifie. Hors bénéficiaires de contrats aidés, le nombre d’agents de l’État augmente de 1,2 % soit 28 700 postes supplémentaires (Figure V 1-4). L’emploi progresse en 2016 aussi bien dans les ministères que dans les EPA, mais c’est dans les ministères que la croissance est la plus dynamique (+1,4 % contre +0,5 %). Par conséquent la part des EPA dans le versant diminue légèrement, de 0,1 point, à 20,1 %. Cette baisse vient interrompre une série de dix années d’augmentation qui a vu passer la part de l’emploi des EPA dans la FPE de 8,9 % en 2005 à 20,2 % en 2015. Les trois quarts de ce changement de structure s’expliquent par l’augmentation du poids des EPA dans les ministères de l’enseignement à la suite de la loi d’autonomie des universités. Hors universités, la part des EPA s’accroît de 2,8 points durant ces dix années. On comptabilise par ailleurs 76 400 bénéficiaires d’emploi aidé dans le versant. Plus de 90 % d’entre eux sont employés par des établissements publics locaux d’enseignement (EPLE), c’est-à-dire un collège ou un lycée. Leur nombre est en baisse de 3,9 % en 2016 et la croissance de l’emploi dans le versant y compris ces contrats s’établit à +1,0 %.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 11 -->
 
 La croissance de l’emploi dans la FPE en 2016 est due à l’actualisation de la loi de programmation militaire et aux programmes de créations de postes dans les secteurs prioritaires affichés dans le projet de loi de finances (PLF) : l’enseignement, la sécurité et la justice. Ces créations de postes ne sont pas entièrement compensées par des suppressions de postes dans les autres ministères. Avec 20 500 postes supplémentaires (+1,5 %), le ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche et les EPA sous sa tutelle contribuent pour plus de 70 % à la hausse de l’emploi dans la FPE. Les créations de postes inscrites au projet de loi de finances (PLF) pour mettre en œuvre la loi du 8 juillet 2013 d’orientation et de programmation pour la refondation de l’école de la République se traduisent par une augmentation de 4 200 enseignants dans le premier degré dont 700 contractuels et de 2 800 enseignants dans le second degré dont près de 2 000 contractuels. Les effectifs augmentent également dans l’enseignement supérieur avec notamment 1 600 postes supplémentaires au sein des universités et dans l’enseignement privé sous contrat avec 900 enseignants de plus qu’en 2015. Par ailleurs, dans le sillage du plan de relance de l’apprentissage dans la FPE et du remplacement des contrats d’avenir professeur par le dispositif étudiant apprenti professeur, le nombre d’apprentis augmente (+1 900). Enfin, le nombre d’assistants d’éducation est en forte hausse (+11 000), une partie de cette hausse résultant de la transformation de contrats aidés en contrats d’accompagnement d’élèves en situation de handicap (AESH). Ces requalifications tempèrent la croissance de l’emploi dans le ministère et ses EPA, qui s’établit à 1,1 % lorsque les bénéficiaires de contrats aidés sont pris en compte. Figure V 1-4 : Évolution des effectifs physiques de la fonction publique de l’État de 2015 à 2016
 
@@ -287,7 +281,6 @@ La croissance de l’emploi dans la FPE en 2016 est due à l’actualisation de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Les effectifs du ministère de la Justice augmentent de 7,6 % en 2016 (+6 100). Cette forte hausse contribue pour plus d’un cinquième à la hausse globale des effectifs dans le versant. Une partie de cette augmentation correspond aux créations de postes décidées dans le PLF pour l’administration pénitentiaire ou au sein du programme justice judiciaire. L’autre partie découle de la requalification comme collaborateurs occasionnels du service public (COSP), et en conséquence de leur comptabilisation parmi les agents du ministère, de personnes qui participaient déjà sous forme de prestations à ses missions (des traducteurs interprètes, par exemple). Bien que le nombre exact de ces requalifications ne soit pas connu, les données issues du système d’information sur les agents du service public (Siasp) permettent d’estimer qu’elles expliquent au moins la moitié de la croissance de l’emploi dans le ministère. On compte 1 600 agents supplémentaires dans les ministères de l’Intérieur et de l’Outre-mer, soit une hausse de 0,6 %. Les effectifs de la Police et de la Gendarmerie nationale ont notamment crû d’environ 2 100 postes à la suite du plan de lutte anti-terrorisme et du pacte de sécurité adopté après les attentats de novembre 2015 ainsi que du plan de lutte contre l’immigration clandestine. Le ministère reçoit également une centaine d’agents issus du transfert des effectifs dédiés à la sécurité routière des services déconcentrés du ministère de l’Écologie, du Développement durable et de l’Énergie. À terme, il est inscrit dans le PLF que ce transfert devrait représenter plus de 600 EQPT. Ces créations et transferts d’emplois sont en partie compensés par la perte d’environ 1 000 postes dans le programme « administration territoriale de l’État » dont 700 sont des postes des services interministériels départementaux des systèmes d’information et de communication (SIDSIC) transférés aux Services du Premier ministre. Les effectifs des services du Premier ministre qui n’emploient que 0,5 % des agents du versant sont en forte hausse en 2016 : +13,0 % soit 1 300 agents supplémentaires. Cette augmentation s’explique par le transfert des directeurs départementaux des directions départementales interministérielles et de leurs adjoints ainsi que par celui des agents affectés dans les SIDSIC représentant un total inscrit au PLF de 1 138 EQTP. Parmi eux, 700 agents étaient employés par le ministère de l’Intérieur en 2015, environ 250 l’étaient par le ministère de l’Écologie et environ 150 par le ministère de l’Agriculture. Enfin, parmi les augmentations d’effectifs remarquables, la hausse de 1,4 % du nombre d’agents du ministère de la Défense (+3 600) met un terme à plusieurs années de baisse. Ainsi, de 2009, année de l’intégration de la Gendarmerie nationale aux effectifs du ministère de l’Intérieur, à 2015, les effectifs du ministère de la Défense ont diminué de près de 15 % et leur part dans l’ensemble du versant est passée de 12,4 % à 11,1 %. Le nombre de militaires au ministère de la Défense s’accroît en 2016 de 3 700 sous l’effet de l’actualisation en 2015 de la loi de programmation militaire 2014-2019. Hors ces quatre ministères, le nombre d’agents de l’État diminue en 2016 (-4 500). La quasi-totalité s’explique par des baisses d’effectifs dans les ministères économiques et financiers et au ministère de l’Écologie, deux ministères déjà touchés par des réductions d’effectifs les années précédentes. Dans les ministères économiques et financiers, les réductions de postes s’élèvent à 2 300 agents (-1,5 %). Depuis 2011 et le rattachement au ministère du Travail de Pôle emploi, auparavant sous tutelle des ministères économiques et financiers, ces derniers ont vu leurs effectifs diminuer de 14 000 agents (-8,7 %) et leur poids dans l’ensemble du versant passer de 7,0 % à 6,4 %. Le ministère de l’Écologie perd quant à lui 2 200 agents en 2016, soit une baisse de 2,9 %. Cette baisse s’explique par les réductions d’emploi. Elle s’explique également par les transferts précédemment cités d’environ 350 postes vers le ministère de l’Intérieur et les Services du Premier ministre. Dans le même temps, le ministère reçoit environ 700 agents du ministère de l’Agriculture où ils exerçaient des missions environnementales dans les domaines de la police de l’eau et la biodiversité.
 
@@ -296,7 +289,6 @@ Les effectifs du ministère de la Justice augmentent de 7,6 % en 2016 (+6 100). 
 La limitation du champ des données aux seuls agents en poste en France métropolitaine et dans les DOM entraîne l’exclusion d’une partie importante des effectifs du ministère des Affaires étrangères (MAE). Ainsi, ne sont pris en compte dans les effectifs de la fonction publique au 31 décembre 2016 que 3 787 agents du MAE. Cependant dans Siasp, on compte également plus de 12 200 agents du MAE à cette même date, en poste à l’étranger, donc non comptabilisés ici, un nombre en baisse de 1,1 % par rapport à 2015.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 13 -->
 
 #### L’emploi diminue dans la FPT pour la deuxième année consécutive
 
@@ -320,7 +312,6 @@ Le nombre d’agents territoriaux diminue de 0,2 % en 2016 hors contrats aidés 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Dans la FPH, la croissance de l’emploi est inférieure à celle des dix dernières années
 
@@ -346,7 +337,6 @@ En 2017, la fonction publique a enregistré 14 022  nouveaux contrats d’appren
 En 2017, 74 % des nouveaux apprentis de la FPE sont embauchés par les ministères. Dans la FPT, les communes ont recruté six des nouveaux apprentis sur dix, auxquels il convient d’ajouter les 20 % recrutés par les établissements communaux ou intercommunaux, suivies par les départements (13 %) et les régions (7 %).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 15 -->
 
 <!-- tableau id=p015-t139 pages=15 -->
 - **Titre** : Figure V 1.E2-1 : Les entrées en contrat d'apprentissage dans la fonction publique par versant et catégorie d’employeur
@@ -389,7 +379,6 @@ En 2017, 74 % des nouveaux apprentis de la FPE sont embauchés par les ministèr
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p016-t137 pages=16 -->
 - **Titre** : Figure 1.2-2 : Effectifs physiques par type d'employeur dans les trois versants de la fonction publique au 31 décembre
@@ -425,7 +414,6 @@ en % +1,4 +0,5 +1,2 -1,0 -2,5 +5,4 -0,9 -1,7 +4,1 -0,3 +2,9 +1,9 -0,2 +0,1 +2,3
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Les évolutions concernant les effectifs des communes, des établissements communaux et intercommunaux doivent être interprétées avec précaution, compte tenu de probables modifications dans le mode de déclaration des collectivités (regroupement notamment), en relation avec la mise en place de structures intercommunales. (2) Les évolutions dans les départements et les régions sont en partie dues à la création des collectivités uniques de Guyane et de Martinique issues de la fusion des départements et des régions. Leurs effectifs, sont entièrement comptabilisés avec ceux des régions. (3)  La répartition des effectifs en 2015 est une version révisée de la répartition publiée dans la précédente version du rapport annuel. Les 8 900 agents de la métropole de Lyon, créée le 1er janvier 2015, étaient alors classés avec les agents des départements. Ils sont dorénavant classés avec ceux des établissements intercommunaux.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 17 -->
 
 <!-- tableau id=p017-t137 pages=17 -->
 - **Titre** : Figure 1.3-1 : Répartition des effectifs physiques de la fonction publique de l'État entre ministères et établissements publics à caractère administratif au 31 décembre
@@ -439,7 +427,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p018-t137 pages=18 -->
 - **Titre** : Figure 1.3-2 : Effectifs physiques des établissements publics à caractère administratif (EPA) par catégorie hiérarchique au 31 décembre 2016
@@ -498,7 +485,6 @@ Part des femmes (en %)
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Y compris les agents des établissements publics locaux d'enseignement (EPLE) de l'Éducation nationale et les EPLE de l'enseignement agricole recrutés sur ressources propres, y compris les élèves fonctionnaires rémunérés durant leur formation (IRA, ENA, ESPE, École polytechnique, École nationale de la magistrature, etc.). Ne comprend pas les agents payés directement par l'État, notamment dans les établissements supérieurs d'enseignement (universités, par exemple). (2) Caisse nationale de Sécurité sociale (Acoss, Cnamts, Cnaf, Cnavts) et École nationale supérieure de sécurité sociale (EN3S). (3) Certaines populations de contractuels peuvent avoir été mal identifiées et classées par défaut en catégorie C. (4) Dans la FPE, la catégorie "Autres catégories et statuts" recouvre principalement des enseignants et documentalistes des établissements privés sous contrat, des ouvriers de l'État et des apprentis. EPA en situation dérogatoire : EPA dans lequel le statut normal de recrutement est celui de non-titulaire, soit de droit public, soit, dans certains cas, de droit privé. La dérogation au principe selon lequel les emplois peuvent être pourvus par des non-titulaires concerne, selon les cas, tous les emplois de l'EPA (par exemple, Pôle emploi) ou certains emplois (par exemple, emplois de personnel ouvrier des Crous). s : soumis au secret statistique
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 19 -->
 
 <!-- tableau id=p019-t125 pages=19 -->
 - **Titre** : Figure 1.3-3 : Effectifs physiques et en équivalent temps plein dans les ministères par statut au 31 décembre
@@ -526,7 +512,6 @@ Effectifs physiques ETP
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : L’appellation des ministères renvoie à la nomenclature d’exécution de la loi de finances initiale de l’année. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement. (1) Dans la FPE, la catégorie "Autres catégories et statuts" recouvre principalement des enseignants et documentalistes des établissements privés sous contrat, des ouvriers d'État et des apprentis. (2) Ne figurent ici que les agents en poste en France métropolitaine et dans les DOM (hors Mayotte), soit moins de 20 % des effectifs du ministère des affaires étrangères en EQTP. (3) L'augmentation du nombre d'agents au ministère de la Justice s'explique en partie par la requalification comme collaborateurs occasionnels du service public de personnes qui participaient auparavant à ses missions (des traducteurs interprètes par exemple) sans être comptabilisés dans ses effectifs. (4) La hausse du nombre d'agents dans les services du Premier ministre s'explique par le transfert des directeurs départementaux des directions départementales interministérielles et leurs adjoints ainsi que par celui des agents affectés dans les services interministériels départementaux des systèmes d'information et de communication. Parmi eux, 700 agents étaient employés par le ministère de l'Intérieur en 2015, 250 par le ministère de l'Écologie et 150 par le ministère de l'Agriculture.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p020-t134 pages=20 -->
 - **Titre** : Figure 1.5-1 : Effectifs physiques de la fonction publique territoriale au 31 décembre
@@ -567,7 +552,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 21 -->
 
 <!-- tableau id=p021-t127 pages=21 -->
 - **Titre** : Figure 1.5-5 : Effectifs physiques de la fonction publique territoriale par catégorie d'employeur au 31 décembre
@@ -607,7 +591,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 1.6-1 : Effectifs physiques de la fonction publique hospitalière par sexe et statut au 31 décembre
 
@@ -652,7 +635,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 23 -->
 
 <!-- tableau id=p023-t160 pages=23 -->
 - **Titre** : 1.2.2 La localisation des agents de la  fonction publique et le taux d’administration Figure 1.2-3 : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2016
@@ -712,7 +694,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p024-t137 pages=24 -->
 - **Titre** : Figure 1.2-3 [suite] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2016
@@ -772,7 +753,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : Figure 1.2-3 [fin] : Effectifs physiques dans les trois versants de la fonction publique et en équivalent temps plein par région et département au 31 décembre 2016
@@ -809,7 +789,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 On mesure avec le taux d’administration (définition) la concentration de l’emploi public au sein de la population. Fin 2016, comme fin 2015, on compte 76,3 agents publics en équivalent temps plein (ETP) pour 1 000 habitants, hors contrats, aidés et 78,3 y compris emplois aidés. L’implantation des militaires sur le territoire répondant à des objectifs particuliers, on utilise le taux d’administration civil hors bénéficiaires de contrats aidés pour comparer les poids relatifs de la fonction publique de plusieurs territoires données. En 2016 on compte ainsi 72,1 agents civils pour 1 000 habitants dans l’ensemble de la France métropolitaine et des DOM (hors Mayotte) (Figure V 1-9). Ce taux est sensiblement plus élevé dans les DOM (85,3 ETP pour 1 000 habitants), départements qui du fait de leur isolement et de leur éloignement doivent réunir sur un territoire restreint l’ensemble des services publics. Au sein même de la France métropolitaine, le taux d’administration est plus élevé en Île-de-France (81,2 ETP pour 1 000 habitants) que dans le reste du pays (69,6 ETP pour 1 000 habitants). Cette plus forte concentration francilienne de l’emploi public s’explique par la spécificité de Paris qui concentre les services centraux des ministères, de nombreuses administrations ou encore de grands centres hospitaliers, en témoigne le taux d’administration de 140,0 ETP pour mille habitants dans la capitale. Par ailleurs, les spécificités de la ville, son pouvoir d’attraction économique et touristique entraînent des besoins en services publics plus importants. En dix ans, le taux d’administration civil en France métropolitaine qui était de 70,4 ETP pour 1 000 habitants en 2006 a augmenté de 1,7 point avec une forte différence d’évolution entre le taux d’administration civil en Île-de-France (-5,2 points) et en province (+2,9 points).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p026-t147 pages=26 -->
 - **Titre** : Figure V 1-9 : Taux d’administration civil (en ETP) au 31 décembre 2016
@@ -832,7 +811,6 @@ On mesure avec le taux d’administration (définition) la concentration de l’
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 27 -->
 
 #### Figure V 1-10 : Évolution du nombre d’agents civils (hors militaires) par région dans les trois versants de la fonction publique de fin 2015 à fin 2016 (en %)
 
@@ -843,7 +821,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Ensemble de la fonction publique.  Emplois principaux, agents civils, situés en métropole et DOM (hors Mayotte), hors COM et étrangers. Hors bénéficiaires de contrats aidés. Taux d’administration : nombre d’agents civils de la fonction publique (converti en équivalent temps plein) pour 1 000 habitants. France entière = 72,1 ‰ ; France métropolitaine = 71,8‰. Note : En prenant en compte les militaires, on compte 76,3 agents publics en ETP pour 1 000 habitants dans l'ensemble de la France (hors Mayotte). Cependant, l'implantation des militaires sur le territoire répondant à des objectifs particuliers, on utilise le taux d'administration civil pour comparer la présence d'agents publics dans les différentes régions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p028-t137 pages=28 -->
 - **Titre** : Figure 1.2-4 : Taux d'administration (à partir des effectifs en équivalent temps plein) par région au 31 décembre 2016 (en ‰)
@@ -861,7 +838,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 1.2.3 Les caractéristiques des agents de la fonction publique La hausse du nombre d’agents publics s’accompagne d’une baisse du nombre de fonctionnaires L’augmentation de l’emploi public en 2016 est caractérisée par une hausse de l’ensemble des catégories statutaires à l’exception des fonctionnaires. Si le nombre de ces derniers est en hausse de 0,2 % dans la FPE (Figure V 1-7), il diminue d’autant dans la FPT et de 0,4 % dans la FPH. Leur part dans l’ensemble de la fonction publique diminue de 0,4  point pour s’établir à 70,2 %. Dans la FPE, sous l’effet des créations de postes, le nombre de fonctionnaires augmente globalement de 3 400 mais leur part dans l’ensemble du versant diminue néanmoins de 0,6 point. On en compte 4 400 de plus au ministère de l’Éducation nationale, de l’Enseignement supérieur et de la Recherche dont 4 200 enseignants. Ils sont également plus nombreux au ministère de la Justice (+1 200 dont 400 personnes supplémentaires dans le corps d’encadrement et d’application de l’administration pénitentiaire) et au ministère de l’Intérieur (+1 100 fonctionnaires et en particulier +1 800 dans les corps d’encadrement et d’application de la Police nationale) malgré le transfert de 800 fonctionnaires aux Services du Premier ministre. À l’inverse, les ministères économiques et financiers perdent 2 500 postes de fonctionnaires. Dans la FPH, la part des fonctionnaires diminue également de 0,6 point. Leur nombre baisse de 3 400 dans l’ensemble du versant. S’il baisse de 4 800 dans les hôpitaux, il augmente en revanche de près de 900 dans les EHPA et de 500 dans les autres établissements médico-sociaux. Enfin dans la FPT, le nombre de fonctionnaires baisse de 3 100 mais leur poids dans l’ensemble du versant reste stable.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 29 -->
 
 Le nombre de contractuels augmente fortement en 2016. Il s’accroît en particulier de 4,8 % dans la FPE et de 3,6 % dans la FPH. La hausse est plus mesurée dans la FPT (+0,2 %). Le poids des contractuels progresse de 0,4 point (17,6 % de l’effectif total de la fonction publique) suivant ainsi la tendance observée depuis 2006 (en moyenne +0,3 point de plus par an). Dans la FPE, l’augmentation du nombre de contractuels au ministère de l’Éducation (+13 300) et au ministère de la Justice (+4 800) explique en grande partie la hausse de 4,8 % dans l’ensemble du versant. Au ministère de l’Éducation nationale, on compte en particulier 3 300 professeurs contractuels du 1er et du 2nd degré supplémentaires et environ 11 000 assistants d’éducation et AESH de plus qu’en 2015. Une partie d’entre eux étaient déjà employés sur des fonctions identiques l’année précédente comme bénéficiaires de contrats aidés : le PLF prévoyait en effet un nombre de transformations de contrats aidés en contractuels équivalent à 6 400 ETP à la rentrée 2016 et en prévoit autant à la rentrée 2017. Au ministère de la Justice, les nouveaux collaborateurs occasionnels du service public, comptabilisés comme contractuels, expliquent la hausse. Dans la FPH, le poids des contractuels augmente de 0,6 point à 18,2 %. Ils sont 7 400 de plus qu’en 2015. À l’hôpital, leur hausse (+5 300) fait plus que compenser la baisse du nombre de fonctionnaires. On observe également une hausse dans les EHPA (+1 400) et les autres établissements médico-sociaux (+600). Plus spécifiquement, la hausse du nombre d’infirmiers dans le versant (+1 100 soit +0,4 %) découle de la combinaison d’une baisse de 1 300 du nombre d’infirmiers fonctionnaires et d’une hausse de 2 400 du nombre d’infirmiers contractuels. Figure V 1-7 : Évolution des effectifs par statut dans la fonction publique entre 2006 et 2016
 
@@ -891,14 +867,12 @@ Le nombre de contractuels augmente fortement en 2016. Il s’accroît en particu
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### La proportion d’agents de catégorie A augmente globalement mais diminue dans la FPE
 
 Les catégories hiérarchiques de la fonction publique correspondent pour la catégorie A à des fonctions de conception, de direction et d’encadrement ; pour la catégorie B, à des fonctions d’application et de rédaction ; et pour la catégorie C, à des fonctions d’exécution. En 2016, la fonction publique est composée de 35 % d’agents de catégorie A, de 20 % d’agents de catégorie B et de 45 % d’agents de catégorie C (Figure V 1-8). Cette répartition des agents par catégorie hiérarchique diffère fortement selon le versant. Ainsi, dans la FPT, plus des trois quarts (75,6 %) des agents appartiennent à la catégorie C tandis que ce n’est le cas que d’un peu moins de la moitié des agents dans la FPH (48,0 %) et de seulement un cinquième d’entre eux dans la FPE. Au sein même de la FPT, la proportion d’agents de catégorie C diffère selon la filière considérée. À l’exception des filières « médico-technique », « culturelle » et « sportive » qui réunissent seulement 5,4 % des effectifs dans la FPT, les autres filières sont composées en majorité d’agents de catégorie C. En particulier, dans la filière « technique » (44,6 % des agents de la FPT), neuf agents sur dix relèvent de cette catégorie hiérarchique. En 2016, la diminution du nombre d’agents observée dans le versant territorial correspond à une réduction du nombre d’agents de catégorie C (-5 200), tandis que celui d’agents de catégorie A et B augmente. En conséquence, la part des agents de catégorie C dans le versant diminue de 0,2 point, une évolution en phase avec la tendance observée ces dernières années (-1,9 point en dix ans). La part des agents de catégorie B (14,7 %) dans ce versant progresse de 0,2 point par rapport à 2015 et celle des agents de catégorie A reste stable (9,7 %). Dans la FPE, 55,6 % des agents de l’État sont de catégorie A. Ce versant est le seul dans lequel cette catégorie hiérarchique est majoritaire. Cependant, hors enseignants, de catégorie A à plus de 99 %, la part des agents de catégorie A parmi les agents civils de la FPE ne s’élève plus qu’à 29,0 % en 2016, en baisse de 0,1 point par rapport à 2015. Sur la même période, la part des agents en catégorie C progresse de 0,2 point et celle des agents en catégorie B est stable (24,4%). Ces dix dernières années, la tendance est au renforcement de la part des agents de catégorie A. En dix ans, celle-ci a augmenté de 7,4 points quand celles des agents en catégorie B et C diminuaient respectivement de 2,0 points et 5,4 points. Cette modification a principalement eu lieu pendant la première moitié de la période sous l’effet de requalifications de corps (celui des instituteurs de catégorie B en professeurs des écoles de catégorie A à partir de 1990, celui des corps d’encadrement et d’application de la police nationale de catégorie C en catégorie B à partir de 2005) et sous l’effet des transferts vers la FPT de personnels de catégorie C liés à la décentralisation (environ 130 000 agents de 2006 à 2011). Ainsi de 2006 à 2011, la part des agents de catégorie C a diminué de 5,1 points et celle des agents de catégorie B de 1,1 point au profit de celle des agents de catégorie A (+6,1 %). Depuis 2011, la tendance se poursuit à un rythme beaucoup plus lent. La part des agents de catégorie A a progressé de 1,4 point tandis que celle des agents de catégorie C est restée quasiment stable (-0,4 point). Dans la FPH, en dix ans, la part des agents de catégorie A a augmenté de 17 points tandis que celle des agents relevant de la catégorie B a diminué d’autant. Ces évolutions s’expliquent principalement par les requalifications progressives de certains corps de catégorie B en catégorie A. Ce fut d’abord le cas pour les corps des infirmiers spécialisés au début des années 2000, suivis par les infirmiers diplômés d’État en 2010. Ainsi, alors qu’en 2011, près de 41 % des infirmiers de la FPH relevaient de la catégorie B, ils ne sont plus que 28,6 % fin 2016. Entre fin 2015 et fin 2016, la tendance générale se poursuit : la part des agents de catégorie A a augmenté de 0,6 point tandis que les proportions des agents de catégorie B et C ont baissé respectivement de 0,4 point et 0,2 point.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 31 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : Figure V 1-8 : Répartition par catégorie hiérarchique(*) des effectifs des trois versants de la fonction publique en 2016
@@ -921,7 +895,6 @@ d'information. Champ : Emplois principaux, tous statuts, situés en métropole e
 Fin 2016, 62 % des agents de la fonction publique sont des femmes contre 46 % des salariés du privé. La part des femmes dans la fonction publique s’accroît de 0,1 point par rapport à fin 2015. Elle augmente de 0,1 point dans la FPE (55 %, mais 61 % hors militaires) et dans la FPH (78 %) mais reste stable dans la FPT à 61 %. Dans la FPE, elle est peu différente dans les EPA (56 %) et dans les ministères (55 %). Dans la FPT et la FPH en revanche, la proportion de femmes peut varier de façon importante selon la nature de l’employeur. Ces écarts s’expliquent par des structures par filières très différentes. Ainsi dans la FPT, les établissements départementaux avec près de 59 % des agents employés dans la filière « incendie et secours » (moins de 5 % de femmes) comptent 27 % de femmes seulement. À l’inverse, la proportion de femmes atteint 88 % au sein des établissements communaux avec 57 % d’agents issus des filières « sociale » et « médico-sociale », à plus de 95 % féminines. Dans la FPH, la proportion des femmes est de 68 % dans les autres établissements médico-sociaux dans lesquels les agents issus des deux filières les plus féminisées, les filières « administrative » et « soignante », ne représentent que 44 % de l’emploi. À l’inverse, dans les établissements d’hébergement pour personnes âgées, ces deux filières réunissent 86 % des agents et la part des femmes est supérieure à 87 %. Les femmes sont majoritaires quelle que soit la catégorie hiérarchique considérée (Figure V 1-11). C’est parmi les agents de catégorie B qu’elles sont proportionnellement les moins nombreuses (56 %) en raison du poids des militaires dans l’emploi de cette catégorie. Hors militaires, la part des femmes parmi les agents de catégorie B est de 63 %, soit une proportion proche de celle observée parmi les agents civils de catégorie A ou C (65 %). En revanche, les femmes restent minoritaires parmi les agents de catégorie A+ malgré une augmentation de 0,7 point en un an, à 41 %. Dans la FPE, on constate une augmentation de 0,9 point de la proportion de femmes dans les corps d’encadrement supérieur (de 34,1 % à 35,0 %) et dans les corps d’inspection de contrôle et d’expertise (de 57,5 % à 58,4 %). Parmi l’ensemble des catégories A+ du versant, la part des femmes augmente de 0,5 point à 39,1 %. Dans la FPH, la part des femmes dans les catégories A+ augmente de 47,3 % à 47,6 % sous l’effet d’une féminisation accrue des emplois de direction (53,0 %, +1,3 point). Enfin, dans la FPT, la part des femmes dans les catégories A+ augmente de 3 points, à 55,0 %. Cependant cette augmentation est à 90 % due à la diminution de près de 6 points du poids de la catégorie la moins féminisée des A+ du versant, celle des ingénieurs territoriaux, probablement en lien avec des erreurs de déclaration, dans laquelle la part des femmes est de 24,7 %. Sans cette baisse la part des femmes parmi les agents de catégorie A+ de l’ensemble de la fonction publique aurait augmenté de 0,5 point à 40,8 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure V 1-11 : Évolution de la part des femmes par catégorie hiérarchique dans la fonction publique entre fin 2015 et fin 2016 (en %)
 
@@ -934,7 +907,6 @@ Au 31 décembre 2016, les agents de la fonction publique sont âgés en moyenne 
 Par versant, c’est dans la FPT que la moyenne d’âge est la plus élevée (45,2 ans) [Figure11]. En raison de la baisse des effectifs, c’est également dans ce versant qu’elle a le plus augmenté par rapport à 2015 (4 mois de plus environ). Les agents de 50 ans et plus représentent 40,0 % des agents, en hausse de 1,1 point par rapport à 2015. C’est dans la filière technique, qui regroupe 44 % des agents territoriaux, que la part des agents âgés de 50 ans ou plus est la plus élevée (45,4 %, en hausse de 1,4 point en 2016 et de +8,4 points en cinq ans). Symétriquement, la part des moins de 30 ans est particulièrement faible dans ce versant et cette part continue de baisser. Fin 2016, à peine plus d’un agent territorial sur dix a moins de 30 ans, une proportion en baisse de 1,3 point entre fin 2010 et fin 2016. La filière la plus jeune est la filière « animation », 30,2 % des agents y sont âgés de moins de 30 ans (en baisse de 1,9 point par rapport à 2015).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 33 -->
 
 #### Figure V 1-12 : Pyramide des âges par versant au 31 décembre 2016
 
@@ -945,7 +917,6 @@ La FPH se caractérise par une population plus jeune que les autres versants mai
 L’âge varie fortement selon le statut. En raison du principe de la carrière, les fonctionnaires sont en moyenne plus âgés que les contractuels qui constituent une population au turn over élevé (45,3 ans contre 38,0 ans pour les contractuels dans l’ensemble de la fonction publique). C’est dans la FPH que l’écart est le plus élevé avec près de neuf ans de différence. Parmi les agents des autres catégories et statuts, les ouvriers d’États dans la FPE forment la population la plus âgée. Leur âge moyen augmente à mesure que leur effectif diminue. Ainsi, en cinq ans, la part des plus de 50 ans parmi les ouvriers d’État a augmenté de 10 points pour atteindre 60 % fin 2016. Dans la FPH, la part des moins de 30 ans et des plus de 50 ans est identique parmi les médecins (30 %). Cependant, parmi cette catégorie il faut distinguer les internes, dont la moyenne d’âge est d’environ 27 ans, des médecins (47 ans en moyenne). Enfin les militaires dont les conditions d’activité nécessitent des aptitudes spécifiques et qui bénéficient de conditions particulières de départ à la retraite constituent la catégorie la plus jeune (34,2 ans en moyenne).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p034-t137 pages=34 -->
 - **Titre** : Figure V 1-13 : Répartition des effectifs de la fonction publique par catégorie hiérarchique, par sexe et tranche d’âge
@@ -962,7 +933,6 @@ L’âge varie fortement selon le statut. En raison du principe de la carrière,
 Enfin, Les agents relevant de la catégorie A+ sont en moyenne âgés de 48,5 ans dans l’ensemble de la fonction publique soit une hausse d’environ 2 mois par rapport à 2015. Les moins de 30 ans sont sous-représentés dans cette catégorie. Leur proportion est de 1,9 %, comme en 2015. Les agents de catégorie A+ de la FPE âgés de 47,8 ans en moyenne (avec une proportion de 50 ans et plus de 44,4 %) sont les plus jeunes mais ils ne sont que 1,8 % à avoir moins de 30 ans dans ce versant comme dans l’ensemble de la fonction publique. À l’opposé dans la FPT, ils sont plus âgés (52,2 ans en moyenne) et 65,3 % d’entre eux ont 50 ans ou plus.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 35 -->
 
 <!-- tableau id=p035-t138 pages=35 -->
 - **Titre** : Figure 2.1-1 : Effectifs physiques, effectifs en équivalent temps plein (ETP) et équivalent temps plein annualisé (EQTP) par statut des agents dans les trois versants de la fonction publique en France
@@ -1035,7 +1005,6 @@ EQTP annualisé(1)
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) EQTP annualisé : équivalent temps plein annualisé calculé sur l'ensemble des postes actifs de l'année. (2) La catégorie " Autres catégories et statuts " recouvre principalement des enseignants des établissements privés sous contrat et des ouvriers d'État dans la FPE, des assistants maternels et familiaux dans la FPT, des médecins dans la FPH et des apprentis dans les trois versants. (3) Dans la FPE, le nombre d'apprentis croît très fortement en raison du plan de relance de l'apprentissage et de la création du statut d'étudiant apprenti professeur en remplacement de celui d'emploi d'avenir professeur. (4) Pour respecter le secret statistique, dans la FPT les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p036-t134 pages=36 -->
 - **Titre** : Figure 2.1-2 : Effectifs physiques et effectifs en équivalent temps plein (ETP) des fonctionnaires des ministères au 31 décembre en France
@@ -1126,7 +1095,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 37 -->
 
 <!-- tableau id=p037-t134 pages=37 -->
 - **Titre** : Figure 2.2-1: Répartition par statut et catégorie hiérarchique des effectifs dans les trois versants de la fonction publique au 31 décembre 2016 en France
@@ -1208,7 +1176,6 @@ hospitalière
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. (1) Enseignants : professeurs de l'enseignement supérieur, professeurs agrégés, certifiés et assimilés, enseignants en coopération, professeurs des collèges et maîtres auxiliaires, instituteurs et assimilés, élèves enseignants. Hors chercheurs, directeurs d'établissement, inspecteurs, personnels d'orientation et de surveillance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p038-t134 pages=38 -->
 - **Titre** : Figure 2.3-1 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee)(*) et par catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2016 en France
@@ -1258,7 +1225,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 39 -->
 
 <!-- tableau id=p039-t134 pages=39 -->
 - **Titre** : Figure 2.3-2 : Effectifs physiques par catégorie socioprofessionnelle (PCS-Insee)(*) et catégorie hiérarchique parmi les fonctionnaires des ministères fin 2016 en France
@@ -1277,7 +1243,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p040-t134 pages=40 -->
 - **Titre** : Figure 2.3-3 : Effectifs physiques et répartition des agents de la fonction publique territoriale(1) par statut et filière d'emploi au 31 décembre 2016 en France
@@ -1317,7 +1282,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 41 -->
 
 <!-- tableau id=p041-t134 pages=41 -->
 - **Titre** : Figure 2.4-1 : Part des femmes par type d'employeur et catégorie hiérarchique dans les trois versants de la fonction publique au 31 décembre 2016 en France (en %)
@@ -1377,7 +1341,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p042-t145 pages=42 -->
 - **Titre** : Figure 2.4-3 : Part des femmes parmi les agents fonctionnaires et contractuels des ministères par ministère et catégorie hiérarchique au 31 décembre en France
@@ -1442,7 +1405,6 @@ Incendie et secours
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux de la FPT, hors assistants maternels et familiaux, apprentis, collaborateurs de cabinet et Pacte, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Lecture : Dans la FPT 95,2 % des agents de la filière sociale sont des femmes au 31 décembre 2016.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 43 -->
 
 #### Figure 2.4-5 : Part des femmes par filière d'emploi parmi les personnels non médicaux dans la FPH au 31 décembre en France
 
@@ -1498,7 +1460,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p044-t143 pages=44 -->
 - **Titre** : Figure 2.5-2 : Part des agents de moins de 30 ans et part de ceux de 50 ans et plus dans les trois versants de la fonction publique par statut et par sexe, au 31 décembre 2016 en France
@@ -1556,7 +1517,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 45 -->
 
 <!-- tableau id=p045-t134 pages=45 -->
 - **Titre** : Figure 2.6-1 : Répartition des personnes dont le handicap ou la perte d'autonomie a fait l'objet d'une reconnaissance administrative selon leur situation d'emploi en 2011 (en %)
@@ -1610,7 +1570,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p046-t134 pages=46 -->
 - **Titre** : Figure 2.7-1 : Effectifs physiques des agents civils par versant de la fonction publique par statut, sexe et quotité de temps de travail au 31 décembre 2016 en France
@@ -1659,7 +1618,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 47 -->
 
 <!-- tableau id=p047-t134 pages=47 -->
 - **Titre** : Figure 2.7-3 : Effectifs physiques des fonctionnaires de la FPT à temps partiel par sexe et par catégorie hiérarchique au 31 décembre 2016 en France
@@ -1711,7 +1669,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p048-t158 pages=48 -->
 - **Titre** : Figure 2.8-1 : Répartition par niveau de diplôme, sexe et âge des agents des trois versants de la fonction publique en 2016 en France métropolitaine(*) (en %)
@@ -1743,7 +1700,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 49 -->
 
 ### 1.2.4 Séries longues
 
@@ -1765,7 +1721,6 @@ Toutes les séries longues reproduites ici sont disponibles au format Excel sur 
 Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Emplois principaux, tous statuts, situés en métropole et DOM (hors Mayotte), hors COM et étranger. Hors bénéficiaires de contrats aidés. Note : Selon la direction générale des collectivités (DGCL), environ 135 000 personnes physiques ont été transférées de 2006 à 2011 de l'État à la fonction publique territoriale dans le cadre de la loi Libertés et responsabilités locales de 2004. Voir également Rapport annuel sur l'état de la fonction publique, Faits et chiffres, édition 2009-2010.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p050-t137 pages=50 -->
 - **Titre** : Figure 1.2-7 : Effectifs physiques des trois versants de la fonction publique par statut au 31 décembre en France (métropole + Dom)
@@ -1800,7 +1755,6 @@ Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGA
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 51 -->
 
 <!-- tableau id=p051-t124 pages=51 -->
 - **Titre** : Figure 1.3-6 : Évolution des effectifs physiques des ministères et leurs EPA rattachés au 31 décembre
@@ -1860,7 +1814,6 @@ Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGA
 - les ministères de l'Intérieur et de l'Outre-mer ont également été regroupés; '- les autres appellations des ministères renvoient à la nomenclature d’exécution de la loi de finances initiale de la dernière année considérée. Les effectifs du budget annexe des publications officielles et de l’information administrative sont décomptés avec ceux des services du Premier ministre. Les effectifs du budget annexe de contrôle et exploitation aériens sont décomptés avec ceux du ministère de l’Écologie, Développement durable, Énergie et Logement.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure 1.3-7 : Évolution des effectifs physiques de la FPE dans les principaux ministères entre le 31 décembre 1998 et le 31 décembre 2016 en France (base 100 au 31 décembre 1998)
 
@@ -1881,7 +1834,6 @@ Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGA
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 53 -->
 
 <!-- tableau id=p053-t124 pages=53 -->
 - **Titre** : Tableau 1.4-5 : Évolution des plafonds ministériels d'autorisations d'emplois
@@ -1902,7 +1854,6 @@ Sources : FGE, Colter, DADS, Siasp, Insee ; enquêtes SAE, Drees. Traitement DGA
 Selon les concepts établis par la DGAFP, les effectifs des ministères peuvent s’évaluer sous différents angles selon que l’on s’intéresse à l’effectif payé sur le plafond d’emplois du ministère, à l’effectif « en fonction dans le ministère » (que l’agent soit ou non rémunéré sur le plafond d’emplois) ou à l’effectif « géré par le ministère » (que l’agent soit ou non inclus dans le plafond d’emplois, et qu’il soit ou non en fonction). L’agent est considéré comme étant géré par le ministère si ce dernier gère sa carrière (organisation du recrutement, des promotions, etc.) : on s’intéresse donc ici à la gestion au sens « strict » du terme, ou gestion « statutaire ». Par ailleurs, le ministère est défini comme l’ensemble des services centraux et déconcentrés, hors les établissements publics administratifs (EPA) sous sa tutelle. Ainsi, les mêmes concepts peuvent s’appliquer aux EPA au sein desquels on distingue : les effectifs payés sur le budget de l’établissement (subventions de l’État et ressources propres), les effectifs en fonction dans l’établissement et les effectifs gérés par l’établissement (corps propres à l’établissement et non-titulaires). Les trois notions - « payés », « en fonction », « gérés » - ne se recoupent pas nécessairement. La connaissance des effectifs « en fonction » et « gérés » nécessite une enquête particulière auprès des services gestionnaires des ministères. En effet, il faut prendre en compte les informations de gestion qui retracent la position statutaire de l’agent, non disponible au travers des seuls « retours paye ». Par exemple, un agent mis à disposition d’un ministère est en fonction dans ce ministère ; il peut être ou non rémunéré sur le plafond d’emplois du ministère d’accueil (cas de la délégation de gestion dans le cas positif), et reste géré par son administration d’origine (voir schéma explicatif suivant). Les résultats au 31 décembre 2016 présentés dans la suite de cette fiche thématique sont issus de l’enquête annuelle TEMS (Transparence de l’emploi et mobilité statutaire dans la FPE) menée par le département des études et des statistiques de la DGAFP (voir l’encadré Définitions et méthodes plus bas). Fin 2016, sur le champ des ministères, l’écart d’effectifs entre les trois périmètres de décompte s’explique essentiellement par le nombre de disponibilités, d’une part, et de détachements - en partie liés à la deuxième vague de décentralisation -, d’autre part, au ministère de l’Éducation nationale, Enseignement supérieur et Recherche. En effet, dans ce ministère quasiment un quart des détachements externes sont à relier aux transferts des personnels ouvriers en position de détachement longue durée auprès d’une collectivité territoriale. Au ministère de l’Écologie, Développement durable et Énergie, près d’un tiers des effectifs gérés par le ministère sont en position de mobilité. Il s’agit de plus de la moitié d’agents en « position normale d’activité » (PNA), pour la plupart affectés sur un poste dans un établissement public sous tutelle du ministère. Le ministère de la Défense qui, en raison de ses missions, gère des militaires affectés hors du ministère et rémunérés « hors budget Défense » mérite également d’être distingué.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Le même raisonnement peut s’appliquer aux établissements publics administratifs. Les effectifs « payés » sont ceux dont la rémunération s’impute sur le budget propre de l’établissement (subventions de l’État et ressources propres). Les effectifs « en fonction » dans l’EPA tiennent compte des personnels affectés ou mis à disposition gratuitement. Les effectifs « gérés » par l’EPA correspondent aux corps propres à l’établissement dont ce dernier organise le recrutement et la promotion, aux non-titulaires recrutés directement par l’EPA et, le cas, échéant aux bénéficiaires de contrats aidés.
 
@@ -1933,7 +1884,6 @@ L’enquête TEMS permet à la fois :
 - et de mesurer la mobilité statutaire des agents des ministères (voir à ce sujet la Fiche thématique 4.8 Mobilité et promotion sociale des agents de la fonction publique). Pour la partie « Transparence de l’emploi » dont les résultats au 31 décembre 2016 sont présentés dans cette fiche, le questionnaire d’enquête prévoit la répartition des effectifs « payés », « en fonction » et « gérés » par statut (titulaires, non titulaires, ouvriers d’État et militaires) et catégorie hiérarchique. Pour les établissements publics, seule une ventilation par statut est demandée. La synthèse des réponses des ministères présentée ici porte sur les effectifs totaux déclarés, sans distinction du statut ou de la catégorie hiérarchique
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 55 -->
 
 <!-- tableau id=p055-t149 pages=55 -->
 - **Titre** : Figure 1.4-1 : Effectifs physiques « en fonction dans » et « gérés par » les ministères  au 31 décembre 2016
@@ -1974,7 +1924,6 @@ L’enquête TEMS permet à la fois :
 - les ministères économiques et financiers correspondent au ministère de l'Économie, Industrie et Numérique et au ministère des Finances et Comptes publics. Les autres appellations des ministères renvoient à la nomenclature d'exécution de la loi de finances initiale de la dernière année considérée. (1) Ministère ici entendu au sens strict : administration centrale et services déconcentrés, hors établissements publics sous tutelle. Y compris éventuellement effectifs rémunérés sur le titre II des dépenses de personnel, hors plafond d'emplois (CLD, CFA, notamment). (2) Gestion au sens « statutaire » : organisation des concours, des promotions, etc. (3) Le détachement est qualifié d'externe si l'agent est en fonction hors du ministère. Les mis à disposition (MAD) et affectés sortants (position normale d'activité - PNA) peuvent être en fonction dans l'un des établissements publics sous tutelle du ministère. (4) Y compris maîtres de l'enseignement agricole privé (inclus dans le plafond d'emplois du ministère à compter de 2006). Contractuels sur emploi occasionnel ou saisonnier valorisés à partir des ETPT consommés sur 2016. (5) Y compris les agents gérés par le ministère et affectés à l'ONF (Epic). (6) Contractuels sur emploi occasionnel et saisonnier valorisés en ETPT. (7) Y compris maîtres de l'enseignement privé sous contrat. (8) Dont notamment 23 968 détachements sortants externes, 697 mises à disposition sortantes, 1 333 affectés en dehors du périmètre de gestion du ministère. (9) Non compris les personnels rattachés au programme Police (n° 176) dont la gestion est assurée par la DRH Hors Police. (10) SGDSN : Secrétariat général de la défense et de la sécurité nationale. (11) Écart entre effectifs en fonction et gérés dû aux militaires gérés par la Défense mais sur le budget SGDSN.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p056-t137 pages=56 -->
 - **Titre** : Figure 1.4-2 : Effectifs physiques « en fonction dans » et « gérés par » les établissements publics administratifs au 31 décembre 2016
@@ -2009,7 +1958,6 @@ L’enquête TEMS permet à la fois :
 Depuis l’entrée en vigueur de la loi organique relative aux lois de finances (Lolf), le 1er janvier 2006, les parlementaires votent, en parallèle, des crédits relatifs aux dépenses de personnel (titre II des dépenses de l’État) et un plafond d’autorisation d’emplois par ministère exprimé en équivalents temps plein travaillés (ETPT). En 2018, le plafond des autorisations d’emplois ministériels s’établit à 1 948 952 ETPT (+0,8 % par rapport à 2017) auxquels s’ajoutent 11 381 ETPT pour les budgets annexes (-0,5 %). Au total, le plafond d’emplois pour 2018 s’élève donc à 1 960 333 ETPT, soit une  augmentation globale de 16 008 ETPT par rapport au plafond tel qu’il résultait de la loi de finances initiale pour l’année 2017. Cette augmentation s’explique pour 8 677 ETPT par un nombre de créations de postes supérieur à celui des suppressions (11 796 ETPT créés contre 3 119 ETPT supprimés), pour 6 347 ETPT par l’impact des mesures de transfert (entre ministères ou vers le budget d’opérateurs) et de périmètre, et pour 984 ETPT par un ajustement technique du plafond. Hors mesures de transfert, le plafond d’emplois pour 2018 augmente de 0,5 % après une hausse de 0,9 % en 2017 par rapport à 2016.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 57 -->
 
 Depuis 2009, et comme prévu par l’article 64 de la loi de finances pour 2008, le plafond d’emplois des opérateurs de l’État est fixé chaque année en loi de finances. Ce plafond couvre l’ensemble des emplois rémunérés par les opérateurs, à l’exception des emplois temporaires financés intégralement par des ressources propres. Le champ des opérateurs de l’État, notion née avec la mise en œuvre de la Lolf, est plus large que celui des établissements publics administratifs (voir l’encadré Définitions et méthodes). À titre d’information, le plafond des autorisations d’emplois des opérateurs de l’État, exprimé en équivalents temps plein (ETP), est fixé à 404 472 emplois dans la LFI 2018, en augmentation de 1,5 % par rapport à 2017. Le plafond d’autorisation d’emplois ministériels pour 2017 a été relevé à 1 944 683 ETPT en loi de finances rectificative pour tenir compte de l’ajustement nécessaire du plafond d’emplois du ministère de l’Agriculture (+358 ETPT par rapport à la LFI). La consommation d’emplois constatée au cours de l’année 2017 s’établit à 1 911 192 ETPT y compris les budgets annexes. Elle est inférieure de 33 491 ETPT au maximum autorisé par la loi de finances initiale et la loi de finances rectificative, et en augmentation de 22 773 ETPT par rapport à la consommation constatée en 2016. La variation à la hausse des effectifs sur le budget général en ETPT, par rapport à 2016 à périmètre courant, s’explique par :
 
@@ -2026,7 +1974,6 @@ En ETP, l’évolution des effectifs entre le 31 décembre 2016 et le 31 décemb
 Plafond d’autorisation d’emplois : dans le cadre de la Lolf, il se substitue à partir de la LFI 2006 aux emplois budgétaires. Il encadre l’emploi de tous les personnels rémunérés par l’État, quel que soit leur statut. Il est exprimé en ETPT par ministère. Le passage du plafond d’autorisation d’emplois d’une année donnée à celui de l’année suivante s’explique par l’impact des créations et suppressions d’emplois ou « schéma d’emplois » (y compris extensions en année pleine des mesures décidées au titre de la LFI précédente), par des mesures de périmètres ou « mesures d’ordre » (transfert d’emplois vers d’autres budgets : opérateurs de l’État ou collectivités territoriales dans le cas de la décentralisation des missions de l’État) et par d’éventuels ajustements techniques (correction sans incidence sur le niveau d’emplois rémunérés sur les crédits votés). Emploi en équivalent temps plein travaillé (ETPT) : c’est l’unité de décompte dans laquelle sont exprimés à la fois les plafonds d’autorisation d’emplois par ministère et les consommations de ces plafonds dans le cadre de la Lolf. Un agent à temps plein présent toute l’année consomme 1 ETPT. Ce décompte tient compte à la fois de la quotité de temps de travail des agents (modalité de temps partiel le cas échéant) et de la période d’activité sur l’année. Il correspond à une évaluation de la force de travail disponible au cours de l’année. À noter que ce concept renvoie également à la notion d’équivalent temps plein annualisé (EQTP, voir la Vue 1.1), utilisée dans les comparaisons avec le secteur privé et les autres versants de la fonction publique, en cohérence avec les normes internationales. Emploi budgétaire : pour mémoire, unité de décompte retenue pour l’autorisation d’emplois dans la loi de finances initiale jusqu’en 2005 (en mode Ordonnance de 1959). L’emploi budgétaire est un emploi permanent à temps complet. Un emploi autorisé peut ne pas être pourvu. À l’inverse, un emploi budgétaire peut servir de support à la rémunération de deux personnes employées à mi-temps. L’emploi budgétaire est donc comparable à l’équivalent temps plein (ETP) qui prend en compte la quotité de temps de travail de l’agent, mais pas sa durée de temps travaillée sur l’année. Opérateur de l’État : notion née avec la mise en place de la Lolf qui permet de qualifier une entité dotée de la personnalité morale, quel que soit son statut juridique (EPA, Epic, GIP, association, etc.), et dès lors qu’elle témoigne d’une proximité particulière vis-à-vis du budget et des missions de l’Etat. Cette proximité est évaluée sur la base d’un faisceau d’indices : exercice d’une mission de service public, part du financement de l’État dans les ressources de l’établissement, contrôle direct par l’État, poids de l’organisme dans les crédits ou la réalisation des objectifs de performance du programme, exploitation de biens patrimoniaux (liste non exhaustive). La liste des opérateurs de l’État figure dans un rapport annexé chaque année au projet de loi de finances (« Jaune budgétaire »).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p058-t125 pages=58 -->
 - **Titre** : Figure 1.4-3 : Répartition indicative par mission des plafonds ministériels d'autorisation d'emplois en 2018
@@ -2084,7 +2031,6 @@ Plafond d’autorisation d’emplois : dans le cadre de la Lolf, il se substitue
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 59 -->
 
 #### Tableau 1.4-4: Évolution des plafonds ministériels d'autorisation d'emplois entre 2017 et 2018
 
@@ -2129,7 +2075,6 @@ p
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure 1.4-6 : Évolution de l'autorisation d'emplois dans le budget général de l'État depuis 1998 (en milliers)
 
@@ -2146,7 +2091,6 @@ Source : Direction du budget. Projet de loi de finances. Champ : Budget généra
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 61 -->
 
 # 2. Les flux de personnels et les parcours professionnels dans la fonction publique
 
@@ -2171,7 +2115,6 @@ Le nombre d’emplois proposés au troisième concours augmente de nouveau forte
 Le nombre d’emplois offerts au recrutement externe sans concours, y compris le Pacte, augmente de 48 % avec des évolutions contrastées : le recrutement externe sans concours enregistre en effet 407 postes en plus alors que le Pacte ne voit son offre augmenter que de 13 postes (Figure V2.1-2). Au total, ces nouveaux modes d’accès sans concours représentent 2,9 % de l’ensemble des postes offerts. L’essentiel des postes proposés le sont toujours par la voie traditionnelle (concours externe) à 91,7 %.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p062-t134 pages=62 -->
 - **Titre** : Figure V2.1-1 : Nombre de postes offerts au recrutement externe dans la fonction publique de l’État (FPE) par voie d’accès
@@ -2199,7 +2142,6 @@ En 2016, l’État a pourvu 91 % des postes offerts2 par le recrutement de 40 20
 [^2]: 2 Pour la sixième année consécutive, le niveau effectif des recrutements est inférieur à celui du nombre de postes offerts qui habituellement intègre des recrutements sur liste complémentaire suite à l’apparition de besoins nouveaux après publication des arrêtés d’ouverture de concours au Journal officiel.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 63 -->
 
 <!-- tableau id=p063-t125 pages=63 -->
 - **Titre** : Figure V2.1-3 : Nombre et part des recrutements externes dans la FPE par voie d’accès
@@ -2223,7 +2165,6 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes an
 Le nombre de recrutés par concours externe s’accroît de 2 312 personnes en 2016. Dans cette voie d’accès, le nombre de postes offerts augmente beaucoup plus vite (17,1 %) que le nombre de recrutés (6,7 %). La voie unique passe de 1 109 recrutements en 2015 à 1 152 en 2016, soit une légère hausse de 3,9 %. Cette évolution est relativement proche de celle du nombre de postes offerts, ce qui témoigne d’une stabilisation du taux de postes offerts au concours unique. Cette voie d’accès qui permet l’entrée de personnels sur des postes spécialisés (chercheurs, ouvriers spécialisés…) avait atteint un niveau de recrutement record en 2000 avec 4 376 entrées. Pour le troisième concours, le nombre de recrutements a progressé de façon importante mais évolue aussi rapidement que les postes offerts en 2016, soit une hausse de 43,3 % pour les postes offerts et de 45,3 % pour les recrutés. Ce concours est réservé aux personnes ayant déjà une expérience professionnelle dans le privé ou un mandat électoral.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Les recrutements sans concours, qui permettent l’accès aux premiers grades des corps de la catégorie C, progressent de plus de 91 % en 2016 (+519 par rapport à 2015). En revanche, les contrats Pacte signés en 2016 sont au nombre de 297, soit 9 de moins que l’année précédente. Ces emplois de catégorie C accessibles sans concours représentent 26 % des agents recrutés en catégorie C. En 2016, dans la FPE les recrutements de fonctionnaires sont moins nombreux que les départs à la retraite
 
@@ -2236,7 +2177,6 @@ La sélectivité est le rapport entre le nombre de candidats présents et le nom
 Un document de travail et un article parus dans France Portrait social (Daussin-Benichou et al., 2015) analysent l’évolution de la sélectivité des concours de la fonction publique de l’État. Il en ressort par exemple que la hausse de l’offre de postes a généralement un effet immédiat de baisse du taux de sélectivité qui se résorbe plus ou moins les années suivantes selon les catégories de concours. De même, l’impact de l’évolution du chômage sur la sélectivité est plus fort pour les concours de catégories B et C que pour les concours de catégorie A.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 65 -->
 
 Avec 8,0 candidats présents pour un admis, la sélectivité de l’ensemble des recrutements externes de la FPE enregistre en 2016 son niveau le plus bas (hors l’année de double recrutement en 2014) depuis que l’enquête est réalisée en 2001. Le niveau moyen de la sélectivité des concours de l’État est fortement influencé par le poids des concours d’enseignants : sans compter les concours d’enseignants pour la rentrée 2017, ce taux serait de 14,6 en 2016, en baisse également après 17,7 en 2015 et 18,3 en 2014.
 
@@ -2255,7 +2195,6 @@ En 2016, la sélectivité aux concours de catégorie A est en diminution de 0,3 
 La sélectivité dans la catégorie B diminue de 2,2 points en 2016 (11,8 en 2016 contre 14,7 en 2015). Le nombre de candidats présents augmente (+41,6 %) fortement mais nettement moins que le nombre de postes offerts (+61 %). C’est notamment le cas dans certains corps de catégorie B comme les secrétaires administratifs de classe normale (714 postes offerts en 2016 contre 410 en 2015 et un nombre de présents quasiment identique) avec une sélectivité qui passe de 25,2 à 14,5. De même, les greffiers de 2e grade des services judiciaires avec un nombre de postes offerts qui augmente fortement (+473 %) et un nombre de candidats relativement stable (+0,6 %).Ce n’est par contre pas le cas avec celui des gardiens de la paix dont le nombre de postes offerts augmente fortement (+75 %) mais beaucoup moins que le nombre de candidats (+170 %). Les concours de catégorie C perdent 1,9 point de sélectivité par rapport à l’année précédente (13,5 après 15,4 ; +31,2 % de présents et +27,8 % de postes offerts). Les adjoints administratifs de 1re classe (avec +77,4 % de postes offerts et +8,6% de présents) traduisent notamment cette évolution à la baisse.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure V2.1-6 : Évolution de la sélectivité des recrutements externes dans la FPE par catégorie hiérarchique (1)
 
@@ -2268,14 +2207,12 @@ L’État recrute majoritairement pour des emplois de catégorie A (67,9 %), soi
 Source : GRECO Report (Gestion des REcrutements et Concours Report, Enquêtes annuelles Bilan des recrutements dans la fonction publique de l'État, DGAFP - Département des études, des statistiques et des systèmes d’information. Lecture : 67,9 % des agents recrutés en 2016 occupent des emplois de catégorie A dans la FPE.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 67 -->
 
 Les recrutements de catégorie A dont le niveau d’étude exigé pour passer le concours est Bac +5 ou plus représentent 88,8 %3 de cette catégorie en 2016 (soit 24 144 recrutés, -1,7 %) (Figure V2.1-8). Parmi eux, 3,6 % nécessitent d’avoir un doctorat. Ce niveau de formation concerne notamment les postes d’enseignants et de chercheurs. Pour les concours de l’Éducation nationale qui permettent l’accès aux postes d’agrégés, de certifiés, de professeurs des écoles ou encore de conseillers principaux d’éducation, le niveau d’études requis était égal à Bac +3 jusqu’en 2009. Avec la mastérisation (décret n° 2009-913 à 920 du 28 juillet 2009), l’État a augmenté ses exigences en matière de niveau d’études. En pratique, les candidats peuvent s’inscrire aux concours avec une licence ou un master 1 (ex-maîtrise) tout en poursuivant leurs études, mais l'obtention du master 2 est indispensable pour être nommé fonctionnaire-stagiaire en cas de réussite au concours. Ainsi, même si le niveau d’études requis au moment de l’inscription des candidats et au moment de la titularisation des lauréats est généralement le même, il diffère pour ces recrutements. Le niveau de diplôme déclaré au moment de l’inscription par les candidats dont les candidatures ont été validées, peut donc être d’un niveau inférieur à celui requis pour être titularisé. Il peut également être d’un niveau supérieur, notamment en période de basse conjoncture sur le marché de l’emploi. Les plus diplômés peuvent en effet choisir de candidater sur des emplois moins qualifiés que ceux auxquels ils pourraient prétendre habituellement pour améliorer leur chance d’accéder à l’emploi, au détriment des moins diplômés (Flachère et Pouliquen, 2015). Ce cas de figure s’observe essentiellement pour les recrutements en catégorie B et C puisque le niveau Bac +5 est requis dans la majorité des concours de catégorie A. Parmi les candidats recrutés, près de 51 % ont un niveau d’études inférieur à Bac +5, particulièrement dans les corps des professeurs certifiés de classe normale de l’Éducation nationale (27,9 % ont un Bac +3 et 14,9 % ont un Bac +4). Par ailleurs, environ 30 % des recrutés ont un Bac +5 et 6 % un doctorat. Les concours de catégorie A accessibles avec un niveau d’études inférieur au master 2 (Bac +5) sont peu nombreux et offrent un nombre de places en constante diminution. En 2016, seuls 11,2 % des nouveaux entrants répondent à ce critère. Ils étaient près de 18 % en 2012. Les agents recrutés à ces postes ont souvent cependant un diplôme plus élevé que le diplôme minimal exigé. Les recrutements externes exigeant un niveau master 1 représentent 1,7 % des recrutements en catégorie A. Il s’agit essentiellement des concours d’entrée à l’école de la magistrature. Sur les 461 agents recrutés à ces concours, au moins 75,5 % avait un diplôme de niveau Bac +5 ou plus, soit au moins un an d’études supplémentaire. Les sélections externes qui requièrent, quant à elles, un niveau d’études égal à la licence en catégorie A concernent 7,8 % des recrutés. En 2016, 2 116 personnes ont été recrutées pour pourvoir les postes répondant à cette exigence : élèves attachés des IRA, infirmiers de l’Éducation nationale et de l’Enseignement supérieur, inspecteurs des impôts et du Trésor public, greffiers en chef des services judicaires et ingénieurs d’études. Parmi les recrutés dont le niveau de diplôme au moment de l’inscription était connu (soit 82 % d’entre eux), 71 % avaient un diplôme supérieur à la licence (2,9 % un doctorat, 53,3 % un Bac +5 et 15,3 % un Bac +4). Enfin, certains concours font exception et permettent d’accéder à la catégorie A avec un niveau de formation Bac +2 (BTS, DUT, classes préparatoires). Ils concernent l’accès aux corps des assistants ingénieurs, ingénieurs des études et de l'exploitation de l'aviation civile, ingénieurs du contrôle de la navigation aérienne, ingénieurs électroniciens des systèmes de la sécurité aérienne ou attachés statisticiens. Ils représentent 1,7 % des recrutements dans cette catégorie (soit 467 agents recrutés en 2016, en hausse de +2,0 % par rapport à 2015). Parmi les recrutés dont le diplôme était connu (soit 60 % d’entre eux), 69,1 % possédaient un diplôme supérieur au niveau requis (0, 4 % un doctorat, 35,2 % un Bac +5, 6,8 % un Bac +4 et 26,7 % un Bac +3).
 
 [^3]: 3 Les organisateurs de recrutements renseignent généralement dans l’enquête le niveau d’études requis au moment de l’inscription mais dans certains cas celui au moment de la titularisation. Le niveau d’études requis au moment de l’inscription des candidats et au moment de la titularisation des lauréats est généralement le même. Cependant, il peut différer notamment pour les concours d’enseignants. Pour ces concours, c’est le niveau d’étude au moment de la titularisation (Bac +5) qui a été renseigné par le ministère de l’Éducation nationale.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure V2.1-8 : Évolution de la part des recrutements externes dans la FPE en catégorie A par niveau d’études requis(en %)
 
@@ -2284,7 +2221,6 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes an
 Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes annuelles Bilan des recrutements dans la fonction publique de l'État, DGAFP - Département des études, des statistiques et des systèmes d’information. Les concours de la catégorie B représentent 18,0 % du recrutement total dans la FPE en 2016, soit 7 233 agents (+57,3 % par rapport à 2015). Cette proportion est en hausse par rapport à 2015 (+5,6 points). L’accès à cette catégorie hiérarchique nécessite le plus souvent le baccalauréat. Cependant, certains corps sont accessibles à un niveau Bac +2 : éducateurs, greffiers, secrétaires d'administration et de contrôle du développement durable, techniciens de la Police nationale, techniciens supérieurs. Parfois, un diplôme d’État spécifique est requis, obtenu au terme de deux années d’études après le Bac (éducateurs spécialisés des instituts nationaux des jeunes sourds et de l’Institut national des jeunes aveugles), ou même trois années (techniciens paramédicaux civils, assistants de service social, et infirmiers jusqu’en 2011).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 69 -->
 
 En 2016, 83,6 % des agents recrutés en catégorie B avaient passé un concours requérant uniquement le baccalauréat et 16,4 % requérant un niveau Bac +2 ou Bac +3 (Figure V2.1-10). Or, sur l’ensemble de ces agents, au moins 0,4 % possédaient un niveau doctorat, 18,3 % un niveau Bac +5 et 7,3 % un niveau Bac +4, 17,0 % un Bac + 3. Sous l’hypothèse que les 10,1 % de recrutés pour lesquels le diplôme n’est pas connu se répartissent comme les autres, ces proportions atteignent respectivement 0,5 %, 20,4 %, 8,1 % et 18,9 %. Enfin, les recrutements en catégorie C représentent 14,1 % du recrutement total dans la FPE en 2016, soit 5 671 agents (+9,1 % par rapport à 2015). Ces emplois sont ouverts aux candidats ayant un niveau équivalent au brevet mais aussi, dans certains cas, sans qu’aucune condition de diplôme ne soit exigée. Le niveau de diplôme des recrutés dans cette catégorie est inconnu dans 18,9 % des cas en 2016. Parmi ceux pour lesquels il est connu, 5,8 % avaient un niveau supérieur ou égal au Bac +4, 14,7 % un niveau Bac +2 ou Bac +3 et 22,8 % un niveau Bac. Figure V2.1-10 : Évolution de la part des recrutements externes dans la FPE en catégorie B par niveau d’études requis (en %)
 
@@ -2295,14 +2231,12 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes an
 La RAEP est un dispositif qui modifie le contenu des épreuves des concours et les modalités d'évaluation des candidats à l’entrée dans la fonction publique et pour la promotion interne, avec comme objectif de diversifier le profil des lauréats. Entrée en vigueur le 1er août 2007, conformément à la loi du 2 février 2007 relative à la modernisation de la fonction publique, elle est mise en œuvre dans le cadre des concours déjà existants par l’introduction d’un nouveau type d’épreuve qui vise une sélection des candidats moins centrée sur les connaissances académiques, mais davantage sur les compétences et aptitudes ainsi que sur la reconnaissance des acquis de l’expérience professionnelle. L’introduction de la RAEP concerne essentiellement les concours internes et examens professionnels, mais également quelques recrutements externes. En 2016, l’État a proposé des épreuves de RAEP dans le cadre de 203 concours et promotions, soit 8 de moins qu’en 2015. Le nombre de concours concernés par la RAEP continue de baisser pour la deuxième année consécutive (211 sélections en 2015 après 238 en 2014). Ils représentent 24 % des sélections sur l’ensemble des concours de la FPE. Parmi les sélections, 60 concours internes se sont déroulés avec des épreuves de RAEP (57 en 2015), 91 examens professionnels (50 en 2015), 35 concours réservés de titularisation dans le cadre de la loi n° 2012-347 - dite loi Sauvadet - (65 en 2015), 11 concours externes (12 en 2015), 6 du type troisième concours et aucun concours unique (comme en 2015).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 En recrutements externes, la RAEP a été proposée dans 4 concours de catégorie A (conservateurs du patrimoine, inspecteurs du travail, pharmaciens inspecteurs de santé publique et professeurs de lycée professionnel agricole de classe normale), 4 de catégorie B (greffiers de deuxième grade des service judicaires, secrétaires administratifs de classe normale du ministère de la Justice, techniciens de formation et de recherche du ministère de l’Agriculture de classe normale, techniciens forestiers de l’Office national des forêts), et 3 en catégorie C (1 d’adjoints techniques de l’administration pénitentiaire et 2 de surveillants de l'administration pénitentiaire). Évolution du nombre de concours de la fonction publique de l'État dans lesquels l’épreuve de RAEP est introduite, par type de concours
 
 Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes annuelles Bilan des recrutements dans la fonction publique de l'État, DGAFP - Département des études, des statistiques et des systèmes d’information. 1) Recrutements externes : concours externe, troisième concours, et concours unique. Lecture figure a : En 2016, la FPE a organisé 428 concours externes. Parmi ces concours, 17 comportaient une épreuve de RAEP. Lecture figure b : Les sélections internes (concours internes, examens professionnels et concours de titularisation réservés - loi Sauvadet) avec épreuve de RAEP représentent 46,4 % de l’ensemble des sélections internes en 2016. Le nombre de postes proposés aux concours avec épreuve de RAEP a augmenté régulièrement de 2008 à 2014, surtout dans les sélections internes mais connaît une diminution depuis 2015 (10 926 postes offert en 2016, 11 727 postes offerts en 2015 après 12 537 en 2014). Sur la période 2008-2015, 34,4 % des postulants à l’interne ont passé une épreuve de type RAEP contre 2,3 % à l’externe. Les femmes sont plus nombreuses que les hommes à participer aux épreuves de RAEP en 2016, comme généralement depuis 2009 (63,7 % des candidats sont des femmes en 2016, contre 64,0 % en 2015), puisque globalement, sur les huit années d’application du dispositif, elles représentent 78,0 % des participant.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 71 -->
 
 #### La part des femmes continue de reculer dans l’ensemble des recrutements mais augmente parmi les candidats
 
@@ -2327,7 +2261,6 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes an
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Une augmentation des recrutements externes dans pratiquement tous les ministères en 2016
 
@@ -2357,7 +2290,6 @@ En 2016, hors le ministère des Affaires sociales, Droits des femmes, Ville, Jeu
 Le nombre de recrutés au ministère de la Défense fait plus que doubler en 2016 (+366 agents par rapport à 2015) après avoir fortement baissé à partir de 2008 et entamé un redressement en 2015. En 2016, le ministère de la Défense a organisé 22 concours proposant 516 places contre 314 en 2015. En particulier le concours d’adjoints administratifs des administrations de l'État, qui ne s’était pas tenus l’année précédente, a conduit au recrutement de 301 agents. Par ailleurs, les recrutés dans le corps de technicien supérieur d’études et des fabrications 2e classe connaît une augmentation (104 après 53). Le ministère de l’Intérieur a également plus que doublé ses recrutements en 2016 avec un accroissement de 2 107 postes dont +1 807 lauréats de gardiens de la paix par rapport à 2015. La hausse du nombre de postes offerts dans ce corps est le résultat de l’organisation d’un concours exceptionnel qui a eu lieu suite aux attentats du 13 novembre 2015 et aux annonces du Président de la République devant le Parlement réuni en Congrès. De même, le recrutement dans le cadre du concours d’adjoint technique de 2e classe de la Police national connaît une augmentation cette année (+108). Après une reprise des recrutements externes entamée en 2012, les ministères économiques et financiers connaissent une baisse de leurs recrutements (-3,3 % par rapport à 2015). Cette diminution est observée pour les recrutés de catégorie C (1 979  après 2 394 en 2015 soit -17,3 %) succédant à l’effet, en 2015, du plan anti-terroriste. En revanche, le nombre de recrutés en catégorie A et B a augmenté par rapport à 2015 (respectivement 492 après 286, +72,0 % et 907 après 779 soit +16,4 %).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 73 -->
 
 Le ministère de la Culture a recruté 53,1 % d’agents de plus par rapport à 2015 (+60 recrutés supplémentaires). En 2016, ce ministère a organisé des concours qui n’avaient pas lieu l’année précédente : adjoints techniques de 1re classe d'accueil, surveillance et magasinage du ministère de la Culture et de la Communication, chargés d'études documentaires du ministère chargé de la culture (respectivement 40 et 35 recrutés). Après une légère baisse en 2015, les services du Premier ministre ont augmenté leur nombre de recrutés en 2016 (530 recrutements soit +93 agents par rapport à 2015). Le nombre de recrutements d’attachés d’institut régional d’administration progresse (450 après 385 en 2015). De plus, certains concours n’avaient pas eu lieu l’année précédente : adjoints administratifs du Conseil d'État et de la Cour nationale du droit d'asile et conseillers de tribunal administratif (28 recrutés cette année). Le ministère de la Justice a augmenté son nombre de recrutés (+17,8 % soit 417 recrutements de plus qu’en 2015). Les corps dont l’augmentation est la plus remarquable sont ceux de greffiers des services judiciaires (+284 recrutés) et de surveillants de l’administration pénitentiaire (+160 agents). Par ailleurs, le concours de lieutenants pénitentiaires n’avait pas été organisé en 2015. Les recrutements au ministère des Affaires étrangères ont également progressé par rapport à 2015 (+38 recrutés). Les concours d’ingénieurs d’études IRD et techniciens de recherche IRD ont recrutés respectivement +18 et +16 agents. Enfin, après avoir connu une augmentation en 2015, les ministères sociaux enregistrent une baisse des recrutés pour 2016 (44 recrutements) pour atteindre 321 recrutements par concours externe dans l’année. En particulier, il n’a pas été organisé cette année de recrutement d’adjoints sanitaires alors qu’un concours avait été organisé en 2015 (69 recrutés en 2015). La moitié des recrutements externes de la FPE s’effectue via les concours déconcentrés
 
@@ -2366,7 +2298,6 @@ L’État propose chaque année des postes à pourvoir en région. Le nombre de 
 [^4]: 4 Résultat révisé par rapport à la publication précédente car dans les précédentes publications, des recrutements d'agents de constatation des ministères économiques et financiers étaient classés à tort en recrutements déconcentrés.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 À l’opposé de la FPE, qui recrute essentiellement par concours et sur des postes de catégorie A, le profil du recrutement dans la FPT est à l’image de la structure de ses effectifs (les quatre cinquièmes  relèvent de la catégorie C). Ainsi, en 2016, près de 78 % des recrutements concernent des emplois de catégorie C (13 % dans la FPE) et 68 % sont pourvus par recrutement direct sans concours (3,5 % dans la FPE). Figure V2.1-14 : Profils comparés des recrutements externes dans la FPT et la FPE en 2016 (en %)
 
@@ -2375,7 +2306,6 @@ Source : GRECO Report (Gestion des REcrutements et Concours Report, enquêtes an
 Sources : Association nationale des directeurs et directeurs adjoints des centres de gestion ; Bureau du recrutement et des concours de la Ville de Paris ; Centre d'action sociale de la Ville de Paris. La catégorie C (36 % des recrutements par concours) enregistre 3 340 nouveaux agents admis par concours. Les recrutements pour cette catégorie diminuent de 43,5 %. Cette baisse s’explique par un nombre moins important d’admis principalement dans les cadres d’emploi d’agents territoriaux spécialisé des écoles maternelles Atsem (121 après 1 475), d’auxiliaires de soins (302 après 885). De plus le concours d’agents de maîtrise n’a pas été organisé en 2016 (805 en 2015).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 75 -->
 
 Parallèlement, 19 752 recrutements sans concours ont eu lieu afin de pourvoir des postes ouverts dans les cadre d’emploi de catégorie C (adjoints administratifs, adjoints techniques, adjoints d’animation…) contre 18 156 en 2015. Dans la fonction publique territoriale hors la Ville de Paris, la sélectivité des recrutements sur concours en 2016 se situe à 6,5 candidats présents pour un admis en catégorie A (Figure V2.1-16). Elle est plus forte pour les catégories C avec un candidat admis pour 9,6 présents. La sélectivité des concours de la Ville de Paris est plus élevée que dans le reste de la fonction publique territoriale. Pour la catégorie A, elle baisse légèrement par rapport à l’année précédente (9,2 contre 9,8) mais demeure supérieure au niveau atteint en 2014 (8,1). Les concours de catégorie B sont les plus sélectifs (12,1 présents pour un admis). Pour la catégorie C (hors recrutements directs), la sélectivité des concours a progressé de 5,3 points à la Ville de Paris, et de 2,8 points dans les autres concours territoriaux.
 
@@ -2398,7 +2328,6 @@ Concours (de la fonction publique) : mode de recrutement ouvert sur dossier ou �
 Dans les statistiques sur les concours, on distingue les candidats présents (qui se sont présentés au moins à la première épreuve du concours) des admis (sur liste principale) et des recrutés (admis sur liste principale ou complémentaire et intégrés dans la fonction publique, soit comme titulaires, soit comme fonctionnaires stagiaires).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p076-t134 pages=76 -->
 - **Titre** : Figure 3.1-1 : Recrutements externes dans la fonction publique de l'État : nombre de candidats admis sur liste principale et effectivement recrutés en 2016
@@ -2442,7 +2371,6 @@ Dans les statistiques sur les concours, on distingue les candidats présents (qu
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 77 -->
 
 <!-- tableau id=p077-t134 pages=77 -->
 - **Titre** : Figure 3.1-3 : Nombre de candidats effectivement recrutés par catégorie et par sexe selon la voie de recrutement externe dans la fonction publique de l'État en 2016
@@ -2497,7 +2425,6 @@ Dans les statistiques sur les concours, on distingue les candidats présents (qu
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p078-t134 pages=78 -->
 - **Titre** : Figure 3.1-4 : Origine statutaire des candidats effectivement recrutés par voie externe dans la fonction publique de l'État en2016, sur champ partiel (1)
@@ -2526,7 +2453,6 @@ Dans les statistiques sur les concours, on distingue les candidats présents (qu
 Source : GRECO Report (Gestion des REcrutements et Concours Report), enquêtes annuelles Bilan des recrutements dans la fonction publique de l'État, DGAFP - Département des études, des statistiques et des systèmes d’information. (1)  En 2016, le ministère de l'Éducation nationale, de l'écologie et les ministères économiques et financiers n'ont pas pu fournir tous les résultats de concours et de recrutements sans concours et Pacte. Les résultats partiels portent sur 420 concours sur un total de 436 organisés. Les résultats globaux estimés prennent en compte le nombre de postes offerts aux concours pour lesquels les résultats n'ont pas été obtenus, en faisant l'hypothèse qu'ils ont été pourvus en nombre équivalent. (2) Le niveau de diplôme est inconnu pour 13,4 % des candidats recrutés en catégorie A, 10,1 % recrutés en catégorie B et 13,2 %  recrutés en catégorie C.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 79 -->
 
 <!-- tableau id=p079-t129 pages=79 -->
 - **Titre** : Figure 3.1-7 : Répartition des candidats effectivement recrutés par ministère et voie d'accès en 20106
@@ -2583,7 +2509,6 @@ Ined : ministère du Travail Emploi et Dialogue social
 (5) Établissements publics scientifiques et techniques.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p080-t134 pages=80 -->
 - **Titre** : Figure 3.2-1 : Recrutements déconcentrés(1) par voie externe(3) dans la fonction publique de l'État, sur champ partiel(4) en2016
@@ -2610,7 +2535,6 @@ Ined : ministère du Travail Emploi et Dialogue social
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 81 -->
 
 #### Figure 3.3-1 Recrutements par voie externe dans la fonction publique territoriale en 2016(2)
 
@@ -2647,7 +2571,6 @@ Ined : ministère du Travail Emploi et Dialogue social
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p082-t134 pages=82 -->
 - **Titre** : Figure 3.3-2 : Recrutements par concours externe dans la fonction publique territoriale (1) et par cadre d'emploi en2016
@@ -2699,7 +2622,6 @@ Ined : ministère du Travail Emploi et Dialogue social
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 83 -->
 
 ## 2.2. Les mobilités dans la fonction publique
 
@@ -2724,7 +2646,6 @@ En 2016, 4,4 % des agents employés dans la fonction publique en 2015 et 2016 on
 En 2016, le changement de statut ou de situation d’emploi a concerné 3 % des agents employés dans la fonction publique en 2015 et 2016. Ce taux varie fortement en fonction des situations initiales d’emploi. Il atteint 21,3 % chez les bénéficiaires de contrats aidés et 10,4 % chez les contractuels. En revanche, les fonctionnaires ne changent de statut que dans 0,2 % des cas, et les autres catégories et statuts dans 2,3 % des cas.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Pour plus de détail, notamment concernant la méthodologie et l’identification des restructurations, voir le dossier « Mobilité et restructurations dans la fonction publique de 2011 à 2014 » du Rapport annuel sur l’état de la fonction publique, édition 2016.
 
@@ -2753,7 +2674,6 @@ Pour plus de détail, notamment concernant la méthodologie et l’identificatio
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Agents de la fonction publique présents dans un emploi principal en France en 2015 et en 2016, y compris bénéficiaires de contrats aidés et hors militaires. Lecture : 57 % de l’ensemble des actes de mobilité sont des mobilités simples. 38 % de l’ensemble des changements de zone d’emploi ont été accompagnés par un seul autre changement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 85 -->
 
 <!-- tableau id=p085-t125 pages=85 -->
 - **Titre** : Figure 4.6-3 : Répartition de l’ensemble des agents selon les diverses composantes de la mobilité en 2016
@@ -2779,7 +2699,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Agents de la fonction publique présents dans un emploi principal en France en 2015 et en 2016, y compris bénéficiaires de contrats aidés et hors militaires. Lecture : 17 % des changements de statut ou de situation d’emploi s’effectuent parallèlement à un changement d’employeur.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 4.6-5 : Schéma illustratif des changements d’employeur et de zone d’emploi en 2016
 
@@ -2889,7 +2808,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 87 -->
 
 #### Figure 4.6-7 : Taux de changement d’employeur, de zone d’emploi et de statut ou de situation d’emploi des agents de la fonction publique
 
@@ -2907,7 +2825,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p088-t124 pages=88 -->
 - **Titre** : Figure 4.6-9 : Changement d’employeur des agents de la FPE en 2016 selon l’employeur de départ et de destination
@@ -2957,7 +2874,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 89 -->
 
 <!-- tableau id=p089-t124 pages=89 -->
 - **Titre** : Figure 4.6-9 : Changement d’employeur des agents de la FPE en 2016 selon l’employeur de départ et de destination
@@ -3007,7 +2923,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 4.6-12 : Taux de changement d’employeur en 2016 en fonction des caractéristiques des agents
 
@@ -3041,7 +2956,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 91 -->
 
 #### Figure 4.6-13 : Le changement de zone d’emploi en 2016 des agents de la fonction publique
 
@@ -3079,7 +2993,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 4.6-14 : Taux de changement de zone d’emploi en2016 en fonction des caractéristiques des agents
 
@@ -3113,7 +3026,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 . Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Agents de la fonction publique présents dans un emploi principal en France en 2015 et en 2016, y compris bénéficiaires de contrats aidés et hors militaires. Lecture : 7,7 % des hommes agents civils présents en France dans la FPE en 2015 et toujours présents dans la fonction publique en 2016 ont changé de zone d’emploi en 2016. (*) Le tableau distinguant hommes-femmes est mis à disposition sur le site internet
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 93 -->
 
 <!-- tableau id=p093-t124 pages=93 -->
 - **Titre** : Figure 4.6-15 : Le changement de statut ou de situation d’emploi des agents de la fonction publique en 2016
@@ -3153,7 +3065,6 @@ Source : Siasp, Insee. Traitement DGAFP - Département des études, des statisti
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p094-t134 pages=94 -->
 - **Titre** : Figure 4.6-16 : Taux de changement de statut ou de situation d’emploi en 2016 en fonction des caractéristiques des agents
@@ -3193,7 +3104,6 @@ Parmi l’ensemble des 3,7 millions de fonctionnaires civils de la fonction publ
 La catégorie B accueille plus de la moitié des agents ayant changé de catégorie hiérarchique (53,1 %) contre seulement 8,5 % pour la catégorie A+ et 38,4 % pour la catégorie A. La quasi-totalité des agents fonctionnaires civils de catégorie B ayant changé de catégorie hiérarchique sont passés en catégorie A tandis que parmi les C ayant changé de catégorie, 85,2 % sont passés en catégorie B et 14,8 % en catégorie A (y compris A+).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 95 -->
 
 #### Schéma illustratif des changements de catégorie hiérarchique (données 2016
 
@@ -3287,7 +3197,6 @@ La source utilisée est Siasp, comme pour la fiche 4.6.
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p096-t143 pages=96 -->
 - **Titre** : Figure 4.7-2 : Taux de changement de catégorie hiérarchique en fonction des changements de versant de la fonction publique et de zone d'emploi en 2016 (en %)
@@ -3325,7 +3234,6 @@ La source utilisée est Siasp, comme pour la fiche 4.6.
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 97 -->
 
 ### 2.2.3 Positions statutaires
 
@@ -3340,7 +3248,6 @@ Les positions statutaires recouvrent plusieurs cas : l’activité, comprenant l
 Les positions statutaires sont évaluées dans la fonction publique de l’État à partir des données de l’enquête Transparence de l’emploi et mobilité statutaire dans la fonction publique de l’État (Tems). Elle fournit des informations sur les agents n’exerçant pas leur activité dans leur administration d’origine (effectif, répartition par catégorie hiérarchique, par sexe, par âge, par durée dans les différentes positions, etc.). * Les statistiques sur les agents en PNA dans les ministères sociaux ont été révisées par rapport aux publications antérieures car elles incluaient à tort un double compte avec d’autres situations de mobilité. Les données de 2014 et de 2015 ont été corrigées dans la présente publication et sont signalées par un astérisque.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p098-t133 pages=98 -->
 - **Titre** : Figure 4.8-1 : Position statutaire des fonctionnaires civils au 31 décembre
@@ -3382,7 +3289,6 @@ Les positions statutaires sont évaluées dans la fonction publique de l’État
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 99 -->
 
 #### Figure 4.8-3 : Répartition des fonctionnaires de l'État au regard de leur position de mobilité par catégorie hiérarchique au 31 décembre
 
@@ -3416,7 +3322,6 @@ Sources : Enquête annuelle Transparence de l'emploi et mobilité statutaire, DG
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p100-t134 pages=100 -->
 - **Titre** : Figure 4.8-5 : Répartition du nombre de fonctionnaires civils en position de mobilité statutaire selon la destination au 31 décembre 2016  (en %)
@@ -3466,7 +3371,6 @@ Sources : Enquête annuelle Transparence de l'emploi et mobilité statutaire, DG
 Source : Enquêtes annuelles Transparence de l'emploi et mobilité statutaire, DGAFP - Département des études, des statistiques et des systèmes d'information.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 101 -->
 
 #### Figure 4.8-7 : Répartition des agents fonctionnaires civils des ministères en position de détachement, de disponibilité et hors cadres selon le sexe et la catégorie hiérarchique au 31 décembre 2016 (en %)
 
@@ -3549,7 +3453,6 @@ Source : Enquête annuelle Transparence de l'emploi et mobilité statutaire, DGA
 Lecture : En 2016, parmi les fonctionnaires civils, les femmes représentent 47,8 % des détachements.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 4.8-9 : Répartition des fonctionnaires civils se trouvant dans une position de mobilité selon l'âge au 31 décembre 2016 (1) (en %)
 
@@ -3558,7 +3461,6 @@ Source : Enquêtes annuelles Transparence de l'emploi et mobilité statutaire, D
 Source : Enquête annuelle Transparence de l'emploi et mobilité statutaire, DGAFP - Département des études, des statistiques et des systèmes d’information. Lecture : En 2016,  12,8 % des fonctionnaires civils en détachement le sont depuis 10 ans et plus. (1) En 2016, la ventilation par durée est inconnue pour 3 594 agents en PNA, soit 15,9 % du total ,7 % des agents en MAD, 1,7 % des agents en détachements, 0,9 % des agents en disponibilité et 0,3 % des agents hors cadres. (2) Ensemble : hors PNA en 2014.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 103 -->
 
 #### Figure 4.8-11 : Effectifs des agents en dehors de leur administration ou de leur corps d'origine(*) dans la fonction publique territoriale par sexe au 31 décembre 2011 et 2013(3)
 
@@ -3590,7 +3492,6 @@ Source : Enquête annuelle Transparence de l'emploi et mobilité statutaire, DGA
 Les données sur les retraites sont disponibles dans le « Rapport sur les pensions de retraite de la fonction publique » annexé au projet de loi de finances présenté à l’Assemblée nationale en octobre 2017.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 # 3. Les rémunérations dans la fonction publique
 
@@ -3605,7 +3506,6 @@ En 2016, le salaire net mensuel moyen dans l’ensemble de la fonction publique 
 [^5]: 5 Les données 2016 sur le secteur privé n’étaient pas disponibles au moment de la rédaction de ce rapport. Les niveaux 2015 sont donnés à titre d’information.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 105 -->
 
 Jusqu’au huitième décile, les salaires de la fonction publique en 2016 sont supérieurs à ceux du secteur privé en 2015, en particulier les plus bas salaires (Figure V 3-2). Le premier décile de salaire net, qui correspond au niveau de salaire en-dessous duquel sont rémunérés les 10 % des agents les moins bien rémunérés, s’élève à 1 392 euros en 2016 dans la fonction publique, contre 1 213 euros dans le secteur privé en 2015 soit un écart de 14,8 % en faveur de la fonction publique. Cet écart se réduit progressivement pour s’annuler entre le septième et le huitième décile autour de 2 600euros. Inversement, les salaires sont moins élevés dans la fonction publique que dans le privé dans le haut de la distribution, le neuvième décile de salaire net atteignant 3 263 euros dans la fonction publique en 2016 contre 3 646 euros mensuels dans le secteur privé en 2015.
 
@@ -3614,14 +3514,12 @@ Jusqu’au huitième décile, les salaires de la fonction publique en 2016 sont 
 Sources : DADS, Siasp Insee. Traitements Insee, Drees, DGCL - Département des études et des statistiques locales, DGAFP - Département des études, des statistiques et des systèmes d'information." Champ : France, métropole et DOM (hors Mayotte), hors COM et étranger, en équivalent temp plein mensualisé. Y compris bénéficiaires de contrats aidés. Champ pour le privé : salariés du privé et des entreprises publiques. Sont exclus les apprentis, les stagiaires, les salariés agricoles et les salariés des particuliers employeurs. Les données publiées ici sont issues d'une exploitation des DADS complètes et sont celles de 2015, l'année 2016 n'étant pas disponible au moment de la publication de ce rapport. Champ pour la fonction publique : y compris bénéficiaires de contrats aidés, en équivalent temp plein mensualisé. FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. Attention : Les données 2015 pour la FPH, et par conséquence pour l'ensemble de la fonction publique, ont été corrigées. Par ailleurs, partir de 2015, la méthode de calcul des salaires des agents des trois versants de la fonction publique a été revue et améliorée (voir encadré 1 de la vue "Les rémunérations dans la fonction publique en 2015" du Rapport annuel sur l'état de la fonction publique - édition 2017). Les données présentées ici ne sont donc pas directement comparables avec celles publiées dans les éditions antérieures à 2017. Salaires moyens : des niveaux différents entre versants de la fonction publique et entre secteur public et privé, du fait des caractéristiques très différentes des agents Au sein de la fonction publique, le salaire net mensuel moyen est plus élevé dans la fonction publique de l’État (2 505 euros en 2016, voir Figure V 3-3), que dans la fonction publique hospitalière (2 258 euros), et la fonction publique territoriale (1 902 euros). Le salaire net mensuel médian s’élève à 2 310 euros dans la FPE, 1 904 euros dans la FPH et 1 718 euros dans la FPT. L’éventail des salaires est plus important dans la FPE (rapport inter-déciles de 2,42 en 2016) et la FPH (2,18) et plus modéré dans la FPT (2,01). Cette dispersion augmente légèrement dans la FPE (+0,01 point) et  dans la FPT (+0,01 point), et plus fortement dans la FPH (+0,03 point). Les écarts de salaire moyen résultent principalement d’effets de structure : on compte davantage de cadres dans la fonction publique de l’État et l’hospitalière que dans la fonction publique territoriale et le secteur privé ; davantage d’employés et d’ouvriers dans la FPT que dans la FPH. En outre, les agents sont en moyenne plus âgés dans la fonction publique et dans chacun des versants que dans le privé, ce qui contribue notamment à la surévaluation relative du salaire moyen dans la FPE. La FPE propose des salaires plus élevés par rapport au privé pour les catégories les moins diplômées (ouvriers et employés au sens de la PCS-Insee), les autres versants de la fonction publique leur offrant néanmoins des niveaux de salaires relativement proches du secteur privé (Figure V 3-3). Ces catégories peuvent cependant exercer des métiers très différents. Les salaires moyens des professions intermédiaires (au sens de la nomenclature PCS de l’Insee) sont relativement proches dans les trois versants, avec toutefois des disparités entre secteurs au sein de la FPH (voir Fiche thématique 6.3-2).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure V 3-3 : Salaires nets mensuels par catégorie socioprofessionnelle dans les trois versants de la fonction publique en 2016 et dans le secteur privé en 2015 (en euros)
 
 Sources : DADS, Siasp Insee. Traitements Insee, Drees,  DGCL - Département des études et des statistiques locales, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France, métropole et DOM (hors Mayotte), hors COM et étranger, en équivalent temp plein mensualisé. Champ pour le privé : salariés du privé et des entreprises publiques, y compris bénéficiaires de contrats aidés. Sont exclus les apprentis, les stagiaires, les salariés agricoles et les salariés des particuliers employeurs. Les données publiées ici sont issues d'une exploitation des DADS complètes. Les données présentées sont celles de 2015, les données 2016 n’étant pas disponibles au moment de la rédaction de ce rapport. Champ pour la fonction publique : y compris bénéficiaires de contrats aidés, en équivalent temp plein mensualisé. FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. La nomenclature des catégories socio-professionnelles utilisée est la PCS-Insee. Attention : Les données 2015 pour la FPH, et par conséquence pour l'ensemble de la fonction publique, ont été corrigées. Par ailleurs, partir de 2015, la méthode de calcul des salaires des agents des trois versants de la fonction publique a été revue et améliorée (voir encadré 1 de la vue "Les rémunérations dans la fonction publique en 2015" du Rapport annuel sur l'état de la fonction publique - édition 2017). Les données présentées ici ne sont donc pas directement comparables avec celles publiées dans les éditions antérieures à 2017. En 2016, le salaire brut mensuel moyen pour l’ensemble des agents y compris bénéficiaires de contrats aidés, s’élève à 2 714 euros, avec 3 058 euros dans la FPE, 2 303 euros dans la FPT et 2 736 euros dans la FPH (Figure V 3-4). Hors bénéficiaires de contrats aidés, ces rémunérations moyennes sont supérieures de 1,4 % et atteignent 2 751 euros dans l’ensemble de la fonction publique, avec 3 098 euros dans la FPE, 2 339 euros dans la FPT et 2 756 euros dans la FPH.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 107 -->
 
 <!-- tableau id=p107-t148 pages=107 -->
 - **Titre** : Figure V 3-4 : Salaires bruts mensuels dans les trois versants de la fonction publique selon le statut ou la situation d'emploi en 2016 (en euros)
@@ -3643,7 +3541,6 @@ Sources : DADS, Siasp Insee. Traitements Insee, Drees,  DGCL - Département des 
 des statistiques et des systèmes d'information." Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temp plein mensualisé. FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. Déduction faite des prélèvements sociaux à la source (cotisations sociales, CSG et CRDS), le salaire net mensuel moyen pour l’ensemble des agents, y compris les bénéficiaires de contrats aidés, s’élève à 2 232 euros dans la fonction publique (Figure V 3-5), avec 2 505 euros dans la FPE, 1 902 euros dans la FPT et 2 258 euros dans la FPH. Ceci représente des taux de cotisation moyens de 18,1 % dans la FPE, 17,4 % dans la FPT et 17,5 % dans la FPH, plus élevés dans la FPE notamment en raison du poids des rémunérations des agents non fonctionnaires plus fortement assujetties. L’impact des bénéficiaires de contrats aidés sur le montant des salaires moyens nets est quasiment identique à celui sur les salaires bruts, c’est-à-dire d’environ +1,4 %. Parmi ses fonctionnaires, l’État compte une grande proportion d’agents de catégorie A (composée notamment d’enseignants). Cette proportion est presque trois fois plus élevée que dans la FPH et sept fois plus élevée que dans la FPT. Ainsi, le salaire net moyen des fonctionnaires est supérieur dans la FPE ; en 2016, il s’élève à 2 672 euros dans la FPE, 2 117 euros dans la FPH, et 1 985 euros dans la FPT. Le salaire médian est inférieur au salaire moyen de l’ordre de 7,6 % à 9,5 % selon les versants, mais suit la même hiérarchie. Le salaire moyen des contractuels est également plus élevé dans la FPE, une plus grande partie d’entre eux étant assimilés à la catégorie A. En 2016, il est de 2 068 euros dans la FPE, de 1 682 euros dans la FPT, et de 1 611 euros dans la FPH. Les salaires médians sont proches : de 1 820 euros dans la FPE à 1 478 euros dans la FPT en raison d’une moindre dispersion dans les hautes rémunérations des contractuels que des fonctionnaires. Les agents relevant des « autres catégories et statuts », correspondent à des situations spécifiques à chaque versant, si bien que la dispersion des salaires y est importante, particulièrement dans la FPH.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p108-t134 pages=108 -->
 - **Titre** : Figure V 3-5 : Salaires nets mensuels en 2016 dans les trois versants de la fonction publique selon le statut ou la situation d'emploi
@@ -3677,7 +3574,6 @@ des statistiques et des systèmes d'information." Champ : France (hors Mayotte),
 La rémunération des fonctionnaires comprend une partie reposant sur une grille indiciaire liée au statut, le traitement brut, et une partie indemnitaire, les primes et indemnités, qui sont davantage liées à l’employeur, aux fonctions exercées, à la réalisation d’heures supplémentaires ou à des sujétions particulières. Les primes et indemnités incluent également ici les montants versés dans l’année au titre de la garantie individuelle de pouvoir d’achat (voir Annexe 1) ainsi que les montants liés au rachat de jours épargnés dans les comptes épargne-temps (voir Annexe 2). En 2016, les fonctionnaires ont perçu un salaire brut mensuel moyen de 2 775 euros composé de 2 150 euros de traitement indiciaire brut et de 625 euros de primes et indemnités (Figure V 3-6) La part des primes et indemnités (y compris indemnité de résidence et supplément familial de traitement) dans le salaire brut s’établit en moyenne pour les fonctionnaires à 22,5 %. Cette part est relativement homogène dans les trois versants, et s’élève à 22,0 % dans la FPE (20,1 % hors indemnité de résidence et supplément familial de traitement), moins que celles observées dans les deux autres versants : 23,2 % dans la FPT et 22,8 % dans la FPH. Hors enseignants, cette part est cependant plus importante dans la FPE (28,5 %). La rémunération des heures supplémentaires représente en moyenne 79 euros par mois dans la FPE, soit 11,1 % des primes et indemnités. En revanche, compte tenu de l’implantation géographique plus concentrée en Île-de-France, l’indemnité de résidence est en moyenne certainement plus élevée dans la FPE. Les prélèvements sociaux à la source représentent 17,5 % de la rémunération brute des fonctionnaires de la FPE, soit un taux légèrement plus élevé que celui des fonctionnaires de la FPH (17,3 %) et de la FPT (17,2 %) en raison de la différence que représentent les primes relativement moins sujettes à cotisation que le traitement indiciaire.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 109 -->
 
 <!-- tableau id=p109-t134 pages=109 -->
 - **Titre** : Figure V 3-6 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique en 2015 et 2016 (en euros)
@@ -3707,7 +3603,6 @@ La rémunération des fonctionnaires comprend une partie reposant sur une grille
 En 2016, le salaire brut moyen des agents de la fonction publique a augmenté de 0,9 % en euros courants (+0,9 % hors bénéficiaires de contrats aidés, voir figure V 3-7, après +0,9 % en 2015 Le salaire net des agents de la fonction publique évolue de façon moins dynamique que leur salaire brut, en raison de l’augmentation du taux de cotisation pour pension civile des fonctionnaires au 1er janvier 2016 (+0,4 point sur le traitement indiciaire brut) et des contractuels. Le salaire net moyen a ainsi augmenté de 0,5 % (de même hors bénéficiaires de contrats aidés) en euros courants après +0,6 % en 2015. Les augmentations ont été plus faibles dans le bas de la hiérarchie salariale (+0,2 % pour le premier décile de salaire net) que dans le haut (+0,6 % au neuvième décile). Cela s’explique notamment par un ralentissement conséquent des mesures de revalorisation des grilles pour les agents de catégorie C (seuls quelques corps à faibles effectifs ont été revalorisés en 2016), après une importante revalorisation qui concernait l’ensemble des agents de la catégorie les deux années précédentes. L’évolution du salaire net moyen en valeur est restée stable entre 2015 et 2016 dans la FPE (+0,4 %). En revanche elle est moins favorable en 2016 qu’en 2015 dans la FPT (+0,6 % après +0,8 % en 2015) et dans la FPH (+0,6 %).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p110-t124 pages=110 -->
 - **Titre** : Figure V 3-7 : Évolution des salaires mensuels dans la fonction publique en euros courants en 2016 (en %)
@@ -3750,7 +3645,6 @@ En 2016, le salaire brut moyen des agents de la fonction publique a augmenté de
 des statistiques et des systèmes d'information. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. Lecture : Dans la FPE, le salaire net moyen a évolué de +0,4 % ; le salaire net médian a augmenté de 0,6 % ; le premier décile a diminué de 0,3 % et le neuvième décile a augmenté de 0,3 %.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 111 -->
 
 #### Pour les fonctionnaires des trois versants, les évolutions du salaire net sont plus particulièrement portées par l’évolution du traitement indiciaire
 
@@ -3766,7 +3660,6 @@ Le salaire net des fonctionnaires de la fonction publique augmente de 0,5 % en e
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 NB : Évolution de l’indice des prix à la consommation y compris tabac (+0,5 % en 2014). (1) Rapportés à l'effectif total et non à celui des seuls bénéficiaires. (2) Cotisations vieillesse, maladie, solidarité chômage. Lecture : Le salaire net moyen a évolué en euros constants de 0,4 % pour les fonctionnaires de la FPE. Cette évolution globale du salaire net moyen peut se décomposer ainsi : +0,9 % imputable à l’évolution du salaire brut, dont +0,8 % à l’évolution du traitement brut indiciaire et +0,1 % à l’évolution des primes et indemnités ; et-0,5 % imputable à l’augmentation des prélèvements sociaux. nd : non disponible En 2016, la qualité des données sur les heures supplémentaires n’est pas suffisante pour diffuser les données.
 
@@ -3814,7 +3707,6 @@ Source : IPC, Insee ; DGAFP. Traitement DGAFP - Département des études, des st
 - Le protocole d’accord du 2 février 2010 prévoit la mise en extinction progressive du corps des infirmiers diplômés d’État de catégorie statutaire B, remplacé par le corps des infirmiers en soins généraux et spécialisés classé en catégorie A. À compter du 1er décembre 2010, les nouveaux infirmiers sont directement recrutés dans le corps des infirmiers en soins généraux et spécialisés. Les agents appartenant au corps des infirmiers diplômés d’État, en fonction au 1er décembre 2010, ont pu opter soit pour la conservation de la catégorie active et le maintien dans le corps de catégorie B, soit pour l’intégration dans le corps des infirmiers de soins généraux et spécialisés. À l’issue de la période pendant laquelle les infirmiers hospitaliers ont pu exercer leur droit d’option, 52 % d’entre eux ont choisi d’intégrer le corps classé en catégorie A, entraînant une modification de la répartition des agents par catégorie au sein de la FPH (la part des agents de catégorie A est ainsi passée de 18 % en 2010 à 29 % en 2011).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 113 -->
 
 Ce dispositif a été adapté aux infirmiers de prévention de la fonction publique de l’État et aux infirmiers de la fonction publique territoriale.
 
@@ -3845,21 +3737,18 @@ Une première étape de cette transformation a été engagée en 2016, avec effe
 Pour les fonctionnaires percevant un montant de primes inférieur au montant de l’abattement prévu, cette transformation s’est traduit par une augmentation nette de la rémunération perçue.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Dans l’ensemble de la fonction publique, le pouvoir d’achat de la rémunération nette des personnes en place a augmenté en 2016 de 1,5 % en moyenne
 
 Dans l’ensemble de la fonction publique, 65,2 % des agents présents au moins une partie de l’année en 2015 ont travaillé vingt-quatre mois consécutifs en 2015 et 2016 chez le même employeur, avec la même quotité de travail (66,6 % hors bénéficiaires de contrats aidés). Ils sont proportionnellement quasiment aussi nombreux dans ce cas dans chacun des versants de la fonction publique. Les contractuels sont proportionnellement moins nombreux à être dans cette situation, autour de 37 % sauf dans la FPH du fait des hôpitaux publics. De même, les bénéficiaires de contrats aidés sont peu nombreux à remplir ces conditions, environ un sur dix dans la FPE et un sur cinq dans les autres versants. Les agents relevant des autres catégories et statuts sont dans des proportions très variables selon les versants, présents deux années complètes d’affilée chez le même employeur avec la même quotité de travail. Ils sont 69,7 % dans la FPE et 65 % dans la FPH, mais seulement 19,3 % dans la FPT. La rémunération moyenne des personnes en place (RMPP) nette mesure le salaire moyen des seules personnes présentes toute l’année en 2015 et 2016 chez le même employeur avec la même quotité de travail. La RMPP nette est restée stable dans l’ensemble de la fonction publique, à  +1,8 % (en pouvoir d’achat, +1,5 % après +1,8 % en 2015, suite à la légère reprise de l’inflation : +0,18 % après +0,04 % en 2016). L’évolution de la RMPP nette est identique hors contrats aidés, comme en 2015. En pouvoir d’achat, l’évolution de la RMPP a ralenti dans les trois versants (+1,7 % après +1,8 % en 2015 dans la FPE, +1,5 % en 2016, et +1,1 % après +1,7 % dans la FPT). Cela s’explique en partie, au moins pour la FPE, par un ralentissement des mesures catégorielles, consécutivement à l’accord de 2016 sur la modernisation des parcours professionnels, des carrières et des rémunérations des fonctionnaires (PPCR) qui prévoit une rénovation profonde des carrières et des rémunérations sur plusieurs années. La rémunération nette des personnes en place a diminué en valeur entre 2015 et 2016 pour 32,6 % des agents dans l’ensemble de la fonction publique : 31,7 % des agents de la FPE, 32,5 % de ceux de la FPT, et 34,3 % de ceux de la FPH (Figure V 3-11). La part des personnes ayant subi une perte nominale de rémunération augmente ainsi de 3 points sur l’ensemble de la fonction publique par rapport à l’année précédente (+8,7 points dans la FPT mais -2,7 points dans la FPE). Les baisses de salaire net sont la conséquence de l’augmentation des cotisations sociales pour une petite partie seulement (de 3 à 8 % des agents selon les versants). Pour le reste, ces baisses observées chez les agents en place reflètent une grande hétérogénéité de situations : les salaires perçus l’année précédente ont pu être supérieurs dès lors que des rappels ont été perçus, le recours aux heures supplémentaires ou aux mesures de rachat de jours du compte d’épargne temps a pu diminuer pour certains agents. Ces baisses salariales peuvent aussi correspondre à des situations d’arrêts maladie. Cette année s’ajoute l’impact en année pleine de la suppression de l’Indemnité exceptionnelle de compensation de la CSG (IECSG) qui affecte directement les plus gros bénéficiaires de cette mesure créée en 1997 et se réduit à hauteur de leur avancement plus les autres. En 2016, la rémunération nette de 36,8 % des agents en place a augmenté moins vite que les prix dans l’ensemble de la fonction publique (Figure V 3-11). La part des agents ayant perdu du pouvoir d’achat augmente, après trois années consécutives de baisses liées notamment au ralentissement de l’inflation sur cette période, cette dernière ayant connu une légère accélération cette année. Cette part était de 30,1 % en 2015 et de 1,2 point supérieure en 2014. En lien avec la structure du personnel par catégorie, les agents sont plus nombreux dans ce cas dans la FPE (34,7 % soit 0,2 point de moins qu’en 2015), et la FPH (38,7 % soit 7,9 points de plus qu’en 2015) que dans la FPT (37,8 %, soit 13,6 points de plus qu’en 2015). L’évolution de la rémunération nette pour les agents classés dans le premier décile en 2015 est plus importante que celle dont ont bénéficié ceux qui étaient relativement mieux positionnés dans la distribution (Figure V 3-11). Ainsi, la RMPP nette a progressé de 3,2 % pour les agents en place de la FPE rémunérés en dessous du premier décile en 2015, de 2,8 % pour ceux de la FPT et de 3,5 % pour ceux de la FPH. En particulier, les agents rémunérés en-dessous du premier décile correspondent essentiellement aux agents les plus jeunes, relevant de la catégorie C ou bénéficiaires de contrats aidés. Dans la FPE, l'évolution de la RMPP devient de moins en moins dynamique au fil de la distribution des niveaux de salaire initiaux. Dans les autres versants, l’évolution de la RMPP est plus volatile selon les déciles.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 115 -->
 
 #### Figure V 3-10 Évolution de la rémunération moyenne nette des agents en place en 2015 et 2016 selon leur position relative dans la distribution des salaires en 2015 (en %)
 
 Source : Siasp Insee. Traitements Drees,  DGCL - Département des études et des statistiques locales, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. (1) Rémunération moyenne des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années. Pour la FPT, y compris les agents qui changent artificiellement d'employeur suite à des fusions d'établissements publics de coopération intercommunale (EPCI). Lecture : Les 10% d’agents qui percevaient en 2015 un salaire net inférieur au premier décile ont connu en 2016 une évolution de leur RMPP nette de +2,5% dans la FP, avec +3,2 % dans la FPE, +2,8 % dans la FPT, et +3,5 % dans la FPH. Dans la FPE, les cadres et professions intellectuelles supérieures (38,8 %) et les employés et ouvriers (37,1 %) en place ont plus souvent que les professions intermédiaires (29,2 %) connu une perte de pouvoir d’achat  (voir Fiche thématique 6.3-11). Dans les deux autres versants, ce sont les employés et les ouvriers qui voient leur pouvoir d’achat s’éroder : ils sont 44,5 % dans la FPH et 39,9 % dans la FPT. C’est aussi le cas de respectivement 32,4 % et 31,6 % des professions intermédiaires, et 34,0 % et 31,2 % des cadres et professions intellectuelles supérieures, dans la FPH et la FPT. En lien avec la forme de la courbe générale de carrière, dans les trois versants, globalement les proportions d’agents dont la RMPP nette a moins évolué que l’inflation augmentent avec l’âge. Parmi les agents âgés de moins de 30 ans, 35,4 % ont connu une évolution de leur salaire net inférieure à celle des prix à la consommation (34,3 % dans la FPE, 35 % dans la FPH et 36,6 % dans la FPT). Ces proportions s’accroissent de 0,6 point dans la FPE, de 14,2 points dans la FPT pour les agents de 60 ans et plus. Dans les trois versants, le pouvoir d’achat de la RMPP nette moyenne évolue de façon plus dynamique pour les agents de catégorie A du fait des déroulements de carrière plus dynamiques. L’évolution de la RMPP nette des contractuels est plus dynamique que celle des fonctionnaires dans la fonction publique, mais avec des disparités selon les versants. En 2016, dans la FPE, l’évolution de la RMPP nette des fonctionnaires est en effet légèrement plus favorable que celle des contractuels (+1,7 % contre +1,6 % en euros constants). En revanche, elle est beaucoup plus favorable pour les contractuels dans la FPH et la FPT, avec respectivement +1,8 % en euros constants pour les contractuels contre 1,0 % pour les fonctionnaires et +1,9 % contre 0,7 %. L’évolution de la RMPP des agents relevant des autres catégories et statuts est supérieure à celle des fonctionnaires, avec des amplitudes différentes selon le versant : dans la FPE, +1,9 % en euros constants soit 0,2 point d’écart ; dans la FPH, +2,5 % soit 1,2 point d’écart ; et +3,0 % soit 2,0 points d’écart, dans la FPT où seul un agent sur sept de ce statut est présent de façon permanente les deux années. Conformément à la forme générale des carrières salariales, ce sont les agents les plus jeunes, ceux âgés de moins de 39 ans en 2016, qui connaissent les évolutions de RMPP nette les plus fortes (Figure V 3-12). Les évolutions ralentissent ensuite au fil de l’âge : +0,6 % en euros constants pour les agents de 60 ans et plus dans la FPE et la FPT et +0,4 % en euros constants dans la FPH.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p116-t156 pages=116 -->
 - **Titre** : Figure V 3-11 : Proportion d'agents en place en 2015 et 2016 dont le salaire net a diminué en 2016 dans les trois versants de la fonction publique selon le statut ou la situation d'emploi
@@ -3912,7 +3801,6 @@ des statistiques et des systèmes d'information." Champ : France (hors Mayotte),
 des statistiques et des systèmes d'information." Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. NB : Rémunération des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années.  Pour la FPT, y compris les agents qui changent artificiellement d'employeur suite à des fusions d'établissements publics de coopération intercommunale (EPCI). Lecture : Dans la FPE, parmi les agents en place en 2015 et 2016, le salaire net moyen a évolué de +1,7 %. Pour la moitié des agents en place en 2015 et 2016, le salaire net a augmenté de plus de 1,2 %. Il a diminué de 2,9 % pour 10 % des agents et augmenté de plus de 8,2 % pour 90 % des agents.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 117 -->
 
 Les effets d’entrées-sorties pèsent de façon légèrement moins marquée en 2015 sur l’évolution du salaire moyen Dans les trois versants, le pouvoir d’achat de la RMPP nette moyenne évolue de façon plus dynamique pour les agents de catégorie A du fait des déroulements de carrière plus dynamiques. L’évolution de la RMPP nette des contractuels est plus dynamique que celle des fonctionnaires dans la fonction publique, mais avec des disparités selon les versants. En 2016, dans la FPE, l’évolution de la RMPP nette des fonctionnaires est en effet légèrement plus favorable que celle des contractuels (+1,7 % contre +1,6 % en euros constants). En revanche, elle est beaucoup plus favorable pour les contractuels dans la FPH et la FPT, avec respectivement +1,8 % en euros constants pour les contractuels contre 1,0 % pour les fonctionnaires et +1,9 % contre 0,7 %. L’évolution de la RMPP des agents relevant des autres catégories et statuts est supérieure à celle des fonctionnaires, avec des amplitudes différentes selon le versant : dans la FPE, +1,9 % en euros constants soit 0,2 point d’écart ; dans la FPH, +2,5 % soit 1,2 point d’écart ; et  +3,0 % soit 2,0 points d’écart, dans la FPT où seul un agent sur sept de ce statut est présent de façon permanente les deux années. Conformément à la forme générale des carrières salariales, ce sont les agents les plus jeunes, ceux âgés de moins de 39 ans en 2016, qui connaissent les évolutions de RMPP nette les plus fortes (Figure V 3-12). Les évolutions ralentissent ensuite au fil de l’âge : +0,6 % en euros constants pour les agents de 60 ans et plus dans la FPE et la FPT et +0,4 % en euros constants dans la FPH. Figure V 3-13 : Décomposition de l’évolution du salaire moyen dans les trois versants de la fonction publique en 2016 (en %)
 
@@ -3935,7 +3823,6 @@ Les effets d’entrées-sorties pèsent de façon légèrement moins marquée en
 FPE : hors militaires. FPT : hors militaires, assistants maternels et familiaux. FPH : hors internes, externes des hôpitaux, assistants maternels et familiaux. Attention : Les données 2015 pour la FPH, et par conséquence pour l'ensemble de la fonction publique, ont été corrigées. Par ailleurs, partir de 2015, la méthode de calcul des salaires des agents des trois versants de la fonction publique a été revue et améliorée (voir encadré 1 de la vue "Les rémunérations dans la fonction publique en 2015" du Rapport annuel sur l'état de la fonction publique - édition 2017). Les données présentées ici ne sont donc pas directement comparables avec celles publiées dans les éditions antérieures à 2017. NB : L’effet d’entrées-sorties est calculé par solde entre l’évolution du salaire moyen et l’évolution de la RMPP. L'effet de structure est calculé par différence entre l'évolution du salaire moyen et l'évolution du salaire à structure constante. L'indicateur à structure constante est calculé comme l’évolution de la moyenne à structure constante (indice de Laspeyre). La qualité des informations sur la répartition des agents par échelon étant variable d’un versant à l’autre la structure des emplois est définie en termes de corps, grade et échelon dans la FPE, de grade et statut (fonctionnaires, contractuels etc.) dans la FPH, et de cadre d’emploi et de statut dans la FPT. (1) Rémunération moyenne des personnes présentes les deux années consécutives chez le même employeur et ayant la même quotité de travail les deux années.  Pour la FPT, y compris les agents  qui changent artificiellement d'employeur suite à des fusions d'établissements publics de coopération intercommunale (EPCI).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Encadré : Les écarts de salaires entre les fonctionnaires entrants et sortants
 
@@ -3952,7 +3839,6 @@ L’effet d’entrées-sorties, également appelé « effet de noria », est gé
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 119 -->
 
 #### Dans la fonction publique de l’État, le pouvoir d’achat du salaire net moyen progresse de 0,2 % dans les ministères et de 0,4 % dans les établissements publics administratifs
 
@@ -3995,7 +3881,6 @@ Le salaire net moyen des agents civils des ministères s’élève à 2 553 euro
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 En 2016, le salaire net moyen augmente dans les ministères (0,2 % en euros constants après 0,3 % en 2015, voir Figure V 3-14) et dans les établissements publics (0,4 % en euros constants après 0,8 % en 2015). Cette plus forte augmentation du salaire moyen dans les EPA est notamment liée à une baisse (pour la deuxième année consécutive) du nombre de bénéficiaires des contrats aidés (-3,9 % en 2016 après -3,5 % en 2015), qui représentent une part importante de leurs effectifs. Elle s’explique également par l’augmentation des primes de la catégorie C, notamment liée au passage en 2016 d’une partie des agents de cette catégorie au régime indemnitaire des fonctionnaires de l'État (RIFSEEP), dont l’impact est plus fort que dans les ministères du fait de la plus forte représentation des agents de catégorie C dans les EPA En revanche, les transferts de personnels des ministères n’ont désormais plus d’impact sur l'évolution du salaire moyen des établissements publics et des ministères. En effet, ces transferts d’agents relativement mieux rémunérés des ministères vers les EPA continuent de se ralentir. Entre 2015 et 2016, environ 600 postes ministériels ont été transférés vers les EPA contre 1 600 postes en 2015, 5 300 en 2014 et 6 500 en 2013 et 2012, toujours en fort ralentissement par rapport aux années antérieures (33 000 en 2011 et 65 000 en 2010).
 
@@ -4012,7 +3897,6 @@ L’ITB-GI des fonctionnaires de catégorie B augmente de 1,44 %, sous l’effet
 [^7]: 7 En 2017, l’ITB-GI augmente de 2,64 % et l’ITN-GI de 2,20 %, l’indice des prix à la consommation (y compris tabac) ayant augmenté de 1,03 % (pour en savoir plus, voir Stats Rapides, juin 2018).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 121 -->
 
 L’ensemble de ces mesures conduit à une augmentation du traitement brut à structure constante en valeur au-delà des cotisations sociales (+1,0 %).
 
@@ -4023,7 +3907,6 @@ Source : Siasp Insee. Traitement DGAFP - Département des études, des statistiq
 Source : Siasp, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France (hors Mayotte), en équivalent temps plein mensualisé.  Fonctionnaires civils des ministères jusqu'en 2009, fonctionnaires civils de la FPE depuis 2010.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Ralentissement de la RMPP brute des agents de la FPE
 
@@ -4036,7 +3919,6 @@ La différence entre l’évolution de la RMPP brute et de l’ITB-GI peut s’i
 [^8]: 8 Il s’agit de l’ensemble des heures supplémentaires, exonérées et non exonérées. Pour 2016, la qualité des données dans Siasp n’étant pas assez satisfaisante, ces données ne sont donc pas disponibles.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 123 -->
 
 Figure V 3-18 : Décomposition de l’évolution de la RMPP brute des fonctionnaires civils en place deux années consécutives depuis 2011 (en %)
 
@@ -4056,7 +3938,6 @@ En 2016, le salaire mensuel net moyen des fonctionnaires territoriaux s’élèv
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Le salaire net moyen dans la fonction publique territoriale augmente porté par l’évolution du traitement indiciaire En 2016, en tenant compte de l’inflation, le salaire mensuel net moyen des fonctionnaires territoriaux s’est accru de 0,5 %. La hausse de la rémunération totale en euros constants est très largement portée par l’évolution du traitement indiciaire (+1,1 point, voir Figure V 3-19). Le montant moyen des primes des fonctionnaires est resté stable en  2016 alors qu’il était de +0,8% en euros constants en 2015. Le montant moyen des primes en euros constants augmente pour les catégories A (+0,4 %) et pour les catégories C (+0,3 %) alors qu’il diminue pour la catégorie B (-2,3 %) suite à la mise en place du PPCR. En 2016, c’est dans les régions et les établissements publics de coopération intercommunale (EPCI) à fiscalité propre que l’évolution du salaire net moyen des agents territoriaux est la plus forte (respectivement +1,8 % et +0,6 % en euros constants, voir Figure V 3-20). L'importante évolution dans les régions est en grande partie due à la création en janvier 2016 des collectivités territoriales uniques de Martinique et de Guyane, issues de la fusion entre département et région. Hormis ces deux cas particuliers, l'évolution du salaire net moyen dans les régions est de +0,8 % en euros constants en 2016. À l’inverse, les départements et les communes connaissent une évolution de rémunération plus faible (+0,2 % en euros constants). Toujours en tenant compte de l’inflation, la rémunération moyenne nette des personnes en place (RMPP) augmente de façon moins dynamique qu’en 2015. Il n’y a pas de grandes disparités entre les différentes catégories d’employeurs, cependant la hausse est plus forte dans les EPCI à fiscalité propre et les services départementaux d’incendie et de secours (SDIS) (respectivement +1,4 % et +1,3 % en euros constants contre +1,1 % pour l’ensemble de la FPT). C’est dans les SDIS, les départements et les régions que la part des agents présents tout au long des vingt-quatre mois de 2015 et 2016 est la plus élevée (respectivement 88,0 %, 70,7 % et 70,2 % des effectifs de 2015 présents en 2016). En revanche, l’augmentation de la RMPP est plus faible dans les centres communaux d’action sociale (CCAS) et les caisses des écoles (+0,9 % en euros constants). Figure V 3-20 : Évolution des salaires mensuels nets moyens et de la RMPP nette en 2016 dans la fonction publique territoriale selon le type de collectivité
 
@@ -4081,7 +3962,6 @@ Le salaire net moyen dans la fonction publique territoriale augmente porté par 
 Au sein de la FPH, le salaire net moyen dans les hôpitaux publics (2 320 euros pour l’ensemble des agents, 2 141 euros pour les fonctionnaires) est supérieur à celui du secteur social et médico-social (1 822 euros pour l’ensemble des agents, 1 931 euros pour les fonctionnaires). L’éventail des salaires est stable dans les deux secteurs et plus important dans les hôpitaux publics (rapport inter-déciles de 2,24) que dans les établissements médico-sociaux (1,70).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 125 -->
 
 <!-- tableau id=p125-t134 pages=125 -->
 - **Titre** : Figure V 3-21 : Salaire net moyen et RMPP nette par filières d'emploi et secteurs en 2016 dans les hôpitaux publics et dans les établissements médico-sociaux
@@ -4113,7 +3993,6 @@ Au sein de la FPH, le salaire net moyen dans les hôpitaux publics (2 320 euros 
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p126-t134 pages=126 -->
 - **Titre** : Figure V 3-23 : Décomposition du salaire mensuel moyen des fonctionnaires de la fonction publique hospitalière en 2016
@@ -4150,7 +4029,6 @@ Au sein de la FPH, le salaire net moyen dans les hôpitaux publics (2 320 euros 
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 127 -->
 
 #### Figure V 3-25 : Décomposition du salaire mensuel moyen des fonctionnaires des établissements du secteur médico-social en 2016
 
@@ -4239,7 +4117,6 @@ Source : Siasp, Insee. Traitement DREES. Champ : France (hors Mayotte), en équi
 Dans la FPH, la rémunération moyenne des personnels médico-techniques est restée stable en euros constants (voir Figure V 3-22). Elle a diminué pour les personnels éducatifs et sociaux (-0,1 %) et a progressé pour toutes les autres catégories de personnel (de +0,1 % pour les personnels de direction et d’administration à +1,0 % pour les médecins). En 2016, le salaire net moyen des fonctionnaires de la FPH augmente de 0,3 % en euros constants (Figure V 3-23). Cet accroissement vient pour 0,8 point de la hausse du traitement indiciaire brut (+0,9 % en euros constants) et pour 0,1 point de la hausse des primes et rémunérations annexes. A l’opposé, la hausse des cotisations sociales (+2,6 % en euros constants) ont tiré l’évolution 2015-2016 du salaire net vers le bas même si seuls les fonctionnaires de catégorie A et de catégorie B ont enregistré une hausse moyenne du pouvoir d’achat de leur salaire. Il stagne en 2016 pour les fonctionnaires de catégorie C. Le salaire brut moyen a augmenté pour toutes les catégories d’agents, de 1,1 % en euros constants pour les A, de 0,5 % pour les B et de 0,3 % pour C Ces évolutions différenciées s’expliquent par une augmentation plus importante du traitement indiciaire brut pour les catégories A (1,4 % en euros constants) et B (1,1 % en euros constants) que pour les catégories C (0,2 % en euros constants). Par ailleurs, les primes et rémunérations annexes (y compris indemnité de résidence et supplément familial) augmentent pour les agents de catégorie A (0,2 % en euros constants) et diminuent pour les agents de catégorie B (-1,3 % en euros constants) du fait de la mise en place de la réforme Parcours professionnels, carrières et rémunérations. La part des agents qui ont travaillé vingt-quatre mois consécutifs en 2015 et 2016 chez le même employeur, avec la même quotité de travail est de 68,8 % dans les hôpitaux publics et de 62,2 % dans les établissements médico-sociaux (Figure V 3-26). Ces proportions reflètent des disparités selon le statut. Les contractuels sont proportionnellement moins nombreux à être dans cette situation, mais également dans des proportions variables (47,9 % dans les hôpitaux publics et 34,6 % dans les ETMS). De même, c’est le cas de seulement deux bénéficiaires de contrats aidés sur dix dans chaque secteur. Le pouvoir d’achat de la RMPP nette a augmenté +1,6 % dans les hôpitaux public (après +1,9 %) et de 1,0 % dans les ETMS (après +1,2 %). La RMPP nette a diminué entre 2015 et 2016 pour 33,9 % des agents des hôpitaux public et 36,9 % des agents des ETMS (Figure V 3.1-26). En 2016, pour 38,4 % des agents en place dans les hôpitaux public (31,0 % en 2015) et 41,6 % dans les ETMS (29,6 % en 2015), la rémunération nette a augmenté moins vite que l’indice des prix.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p128-t134 pages=128 -->
 - **Titre** : Figure V 3.1-26 : Proportion d'agents en place en 2015 et 2016 dont le salaire net a diminué en 2016 selon le secteur et le statut ou la situation d'emploi
@@ -4269,14 +4146,12 @@ Dans la FPH, la rémunération moyenne des personnels médico-techniques est res
 employeur tout au long de 2015 et 2016. Le salaire net a diminué pour 33,9 % de ces agents et pour 38,4 % en euros constants.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 129 -->
 
 ## Annexe 1 : La garantie individuelle de pouvoir d’achat (Gipa)
 
 Instituée par le décret n° 2008-539 du 6 juin 2008, la garantie individuelle de pouvoir d’achat est une prime qui compense l’écart d’évolution du traitement indiciaire brut (TIB) vis-à-vis de l’inflation sur une période de référence de quatre ans lorsque le traitement indiciaire a eu une évolution inférieure à l’inflation. Cette garantie s’applique aux fonctionnaires et à certains agents publics contractuels des administrations de l'État, des régions, des départements, des communes, des collectivités à statuts particuliers, des collectivités d’outre-mer et de leurs établissements publics, dans les conditions prévues par le décret du 6 juin 2008. Elle participe à l’assiette de cotisation retraite dans le cadre du régime additionnel de la fonction public (RAFP). Techniquement, la garantie individuelle du pouvoir d’achat résulte d’une comparaison établie entre l’évolution de l’indice majoré au 31 décembre d’une année, multiplié par la valeur du point fonction publique en moyenne annuelle (indépendamment de la quotité de temps de travail) sur une période de référence de quatre ans ; et celle de l’indice des prix à la consommation (IPC hors tabac en moyenne annuelle) sur la même période. Si le traitement indiciaire ainsi calculé a évolué moins vite que l’inflation, un montant indemnitaire brut équivalent à la perte de pouvoir d’achat ainsi évaluée (modulée par la quotité de temps de travail en fin de période) est versé à chaque agent concerné. L’indemnité de résidence, le supplément familial de traitement, la nouvelle bonification indiciaire et toutes les autres primes et indemnités pouvant être servies aux agents sont exclus de l’assiette. Toutes les majorations et indexations relatives à l’outre-mer et applicables aux traitements ne sont pas prises en compte pour le calcul de la Gipa. Le dispositif de la garantie individuelle du pouvoir d’achat a été prolongé en 2017. Dans les ministères, 45 000 bénéficiaires civils de la Gipa en 2017 au titre de la période décembre 2012-décembre 2016 contre 60 300 en 2016 (au titre de décembre 2011-décembre 2015) En 2017, 18,2 millions d’euros ont été versés au titre de la Gipa relativement à la période décembre 2012 - décembre 2016, sur le champ des dépenses de personnel de l’État (titre 2 de la LOLF). Ce montant est en forte baisse par rapport à celui de 2016 consacré à la période décembre 2011 - décembre 2015 (61,6 millions d’euros). Sur le champ des agents civils des ministères et des universités, la prime correspondant à la Gipa au titre de la période décembre 2012 - décembre 2016 a été versée à  45 000 agents en 2017, soit 3 % des agents. Le nombre de bénéficiaires, qui avait déjà fortement diminué en 2016 (-64 %) continue de baisser en 2017 (-25 %). Le ministère de l’Éducation nationale représente 73 % des bénéficiaires et des montants versés en 2017. Cette diminution du nombre de bénéficiaires et des montants versés au titre de la GIPA s’explique à la fois par une baisse de l’inflation sur la période de 4 ans (1,38 % sur la période 2012-2016 contre 3,08 % sur la période 2011-2015), par la revalorisation du point d’indice de 0,6 % survenue en juillet 2016, par les mesures de revalorisations successives sur la période (notamment de la quasi-totalité des grilles indiciaires des agents de catégories B et C en 2014 et 2015, et 2016 pour les B uniquement), et enfin par la mise en place des mesures de transferts primes-points du protocole PPCR pour une partie des agents de catégories A et B.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p130-t136 pages=130 -->
 - **Titre** : Figure V 3-A1-1 : Bilan des versements Gipa effectués en 2017 au titre de la période décembre 2012-2016 dans les ministères (hors militaires, établissements publics et enseignement privé)
@@ -4334,7 +4209,6 @@ Hommes
 Femmes Source : Fichiers ON, DGFiP. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France, métropole et DOM (hors Mayotte), hors COM et étranger. Agents civils des ministères (hors militaires, enseignement privé sous contrat et établissements publics administratifs), y compris universités passées au régime des compétences élargies. Note de lecture : Les agents fonctionnaires de catégorie C représentent 0,7 % de l’effectif bénéficiaire de la Gipa versée en 2017 ; le montant total perçu par cette catégorie d’agents s’élève à 0,5 millions d’euros, ce qui représente un montant moyen perçu par agent de catégorie C de 256 euros. En termes de distribution, 10 % des agents de catégorie C ont perçu un montant de Gipa de moins de 128 euros, 50 % des agents de catégorie C ont perçu moins de 263 euros et 90 % des agents de catégorie C ont perçu moins de 360 euros. En 2017, comme toutes les années depuis 2011 à l’exception de 2016 les femmes sont plus nombreuses (53,2 %) que les hommes (46,8 %) à bénéficier du dispositif, mais pour un montant versé inférieur en moyenne (383 euros contre 428 euros pour les hommes) et en médiane (367 euros contre 440 euros). Les agents de catégorie A sont les premiers bénéficiaires  de la GIPA versée en 2017 (88,9 %, voir Figure V 3-A1-2), 5,1 % sont des agents de catégorie B, et 0,7 % des agents de catégorie C (5,4 % des agents sont en catégorie indéterminée). Les agents de catégorie A étaient également les plus bénéficiaires de la GIPA en 2015 et 2016, et avant 2012. De 2012 à 2014, ce sont les agents de catégorie C qui en étaient le plus bénéficiaires. Les agents âgés de 50 ans et plus représentent une majorité des bénéficiaires (79,1 % des bénéficiaires de la mesure en 2017). Les moins de 35 ans représentent un peu moins de 1 % des bénéficiaires. Le montant moyen versé augmente avec l’âge pour atteindre  439 euros pour les agents âgés de 55 ans et plus.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 131 -->
 
 #### Figure V 3-A1-2 : Évolution des caractéristiques statutaires des bénéficiaires de la Gipa dans les ministères depuis 2009
 
@@ -4343,7 +4217,6 @@ Source : Fichiers ON, DGFiP. Traitement DGAFP - Département des études, des st
 [^9]: 9 L'indice des prix de 2,0 % utilisé dans l'édition 2017 du Rapport annuel sur l'état de la fonction publique était celui sur la période décembre 2011- décembre 2015. Pour se rapprocher du mode de calcul réel de la GIPA, on utilise désormais l’évolution de l’indice des prix (hors tabac) sur la période 2012 (moyenne annuelle) - 2016 (moyenne annuelle). En appliquant le même mode de calcul à 2016, et donc compte tenu d’une évolution de l’indice des prix (hors tabac) de 3,08 % sur la période 2011-2015, le traitement brut indiciaire à temps complet de 6,3 % des agents a augmenté moins vite que les prix.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure V 3-A1-3 : Distribution des évolutions annuelles moyennes de traitement indiciaire brut à temps plein des agents civils des ministères entre décembre 2011 et décembre 2015 calculée pour l’attribution de la GIPA
 
@@ -4356,7 +4229,6 @@ Pour estimer la prime qui sera versée au titre de la Gipa en 2018, des évoluti
 Sur le périmètre du ministère de la Défense, 0,02 million d’euros ont été versés en 2017 au titre de la Gipa pour les militaires. Du fait de la parution tardive de l’arrêté prorogeant le dispositif de l’indemnité et fixant les éléments à prendre en compte pour son calcul, le nombre de versements réalisés a été limité en 2017 et un rattrapage est prévu en 2018. En outre, la transposition de la grille catégorie C aux militaires du rang a eu pour incidence de diminuer le nombre de bénéficiaires de la Gipa en 2017 par rapport à 2016.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 133 -->
 
 Le ministère de la Défense estime ainsi que sur le périmètre des armées, moins de 2 000 personnes devraient en bénéficier au titre de 2017. Le versement sera mis, pour la plupart, en paiement au cours de l’année 2018. Figure V 3-A1-4 : Distribution des évolutions annuelles moyennes de traitement indiciaire brut à temps plein des agents civils des ministères entre décembre 2013 et décembre 2017 calculée pour l’attribution de la Gipa
 
@@ -4371,7 +4243,6 @@ Les éléments statistiques les plus récents concernant la Gipa dans la FPT son
 En 2016, on estime à 13,4 millions d’euros le montant de la Gipa versé aux fonctionnaires des hôpitaux publics pour la période décembre 2011 - décembre 2015, soit un montant en forte diminution par rapport au montant versé en 2015 pour la période décembre 2010 - décembre 2014 (62,3 millions d’euros). 24 800 fonctionnaires hospitaliers (contre 97 000 en 2015) ont perçu un montant brut de 539 euros en moyenne en 2016, soit 3% des fonctionnaires des hôpitaux publics. Ceci s’explique notamment par une plus faible inflation sur la période (3,08 % sur la période 2011-2015 contre 5,16 % sur la période 2010-2014).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 ## Annexe 2 : Le rachat de jours de repos placés dans les comptes épargne-temps
 
@@ -4384,7 +4255,6 @@ Dans la fonction publique de l'État et la fonction publique hospitalière, le c
 - un abondement au régime de retraite additionnelle de la fonction publique (RAFP). Les agents ont eu jusqu’au 31 décembre 2009 pour décider de l’usage de leur stock acquis au 31 décembre 2008 et jusqu’au 31 janvier 2010 pour les jours déposés au titre de l’année 2009. Préalablement à cette refonte d’ensemble, plusieurs procédures de rachat avaient été proposées aux agents en 2007 (décret 2007-1597 du 12 novembre 2007) et en 2008 (notamment décrets 2008-1136 du 3 novembre 2008 et n° 2008-454 et n° 2008-455 du 14 mai 2008) permettant l’indemnisation de la moitié des jours épargnés au 31 décembre 2007 : au lieu d’un plafond à quatre jours/an, les agents de la FPH se sont vu proposer une indemnisation plus rapide. Deux types de CET coexistent aujourd’hui, le CET historique et le CET pérenne. Le CET dit « historique », ouvert avant le 1er janvier 2009, ne peut toutefois plus être abondé. Dans les deux cas, au-delà du seuil de vingt jours, les congés épargnés peuvent être stockés, utilisés sous forme de congés, indemnisés à un tarif forfaitaire dépendant de la catégorie hiérarchique, ou transférés sous forme de droit dans le régime de retraite additionnelle de la fonction publique. Le compte épargne-temps dit « historique » est régi par les dispositions du décret n° 2009-1065 du 28 août 2009 modifiant certaines dispositions relatives au compte épargne-temps dans la fonction publique de l’État et dans la magistrature. Les jours accumulés peuvent être stockés sans limite de date ; l’indemnisation des jours au-delà de vingt ne pouvait se faire qu’à hauteur de quatre jours par an ou en quatre fractions identiques d’égal montant entre 2010 et 2013. Le CET pérenne est le compte ouvert après le 1er janvier 2009. Le stock de jours cumulables, qui peuvent être indemnisés sans limitation de montant annuel, est limité à soixante. Dans la FPE, l’analyse des caractéristiques principales des bénéficiaires du rachat de jours de CET pour l’année 2017 porte sur le champ des ministères incluant les universités passées au régime des responsabilités et compétences élargies, hors militaires et enseignement privé sous contrat. En 2017, sur ce périmètre, 82 700 agents ont racheté des jours de CET (soit +11,4 % par rapport à 2016) pour un montant total de 95,6 millions d’euros (+13,8 % par rapport à 2016), soit un montant moyen annuel par agent bénéficiaire de 1 157 euros et un montant médian de 880 euros (voir V 3-A2-1). Le dispositif a concerné un peu plus d’un agent sur vingt. En 2017, comme les cinq années précédentes, le rachat de jours de CET a concerné dans la FPE une majorité d’hommes (63,6 %). Les agents âgés de 50 ans et plus ainsi que les agents de catégorie A continuent d’être fortement représentés parmi les bénéficiaires même si, depuis 2016, les agents de catégorie B sont les premiers bénéficiaires (Figure V 3-A2-1). Les principaux ministères concernés restent de loin ceux de l’Intérieur et de l’Économie et des finances. Les personnels enseignants du ministère de l’Éducation nationale n’ayant pas de compte épargne-temps, les agents de ce ministère sont notablement sous-représentés.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 135 -->
 
 <!-- tableau id=p135-t125 pages=135 -->
 - **Titre** : Figure V 3-A2-1 : Bilan de la mesure de rachat de jours RTT ou de congés annuels dans la FPE (ministères) en 2017
@@ -4414,7 +4284,6 @@ Dans la fonction publique de l'État et la fonction publique hospitalière, le c
 Source : Fichiers ON, DGFiP. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France, métropole et DOM (hors Mayotte), hors COM et étranger. Agents civils des ministères (hors militaires, enseignement privé sous contrat et établissements publics administratifs), y compris universités passées au régime des compétences élargies.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Dans la fonction publique territoriale, fin 2015, on comptabilise environ 468 600 agents (voir figure V 3-A2-3) ayant un compte épargne-temps, ouvert depuis la mise en place du dispositif en août 2004. Parmi eux, 79 300 agents ont ouverts un CET au cours de l'année 2015. Figure V 3-A2-3 : Nombre de CET ouverts pour 100 agents selon le sexe et la catégorie hiérarchique dans la FPT en 2009, 2011 et 2013
 
@@ -4469,7 +4338,6 @@ C
 2013 2011 2009 Source : DGCL, Bilans sociaux 2013, 9ème synthèse nationale des rapports sur l'état au 31 décembre 2013 des collectivités territoriales. Note de lecture : Dans la FPT, en moyenne, on comptabilise 25,3 CET pour 100 hommes 2013. En 2015, la part d’agents ayant un CET s’établit toutes catégories confondues à 28 % (Figure V 3-A2-3). Ce sont les agents de catégorie A qui ont le plus souvent un CET : 52 % des agents de catégorie A ont un CET en 2015, contre 39 % des agents de catégorie B et 23 % des agents de catégories C. La part des hommes ayant un CET est légèrement supérieure à celle des femmes (respectivement 30 % et 27 %, voir figure V 3-A2-4). Les femmes de catégorie A sont moins souvent détentrices d'un CET que les hommes de la même catégorie (respectivement 50 % et 56 %). Il en va de même pour la catégorie C (respectivement 22 % et 25 %). Chez les agents de catégorie B, la part des femmes ayant un CET est comparable à celle des hommes (respectivement 39 % et 38 %). En 2015, le nombre de jours moyen accumulés, toutes catégories confondues, atteint 15 jours. Il est plus élevé chez les catégories A (21 jours par agent et moins élevé chez les catégories C - 14 jours). Fin 2015, les hommes ont accumulé plus de jours que les femmes sur leur CET (respectivement 18 jours contre 14 jours).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 137 -->
 
 #### Figure V 3-A2-4 : Nombre total de jours accumulés pour un CET par genre et catégorie hiérarchique dans la FPT en 2009, 2011 et 2013
 
@@ -4524,7 +4392,6 @@ C
 2013 2011 2009 Source : DGCL, Bilans sociaux 2013, 9ème synthèse nationale des rapports sur l'état au 31 décembre 2013 des collectivités territoriales. Note de lecture : Dans la FPT, les hommes ont 18,1 jours en moyenne sur leur CET en 2013. Dans les établissements de santé du secteur public, le nombre de jours de CET rachetés en 2016 continue d’augmenter (+5 % après +8 %), avec plus de 663 300 jours, dans la continuité des fortes hausses observées entre 2013 et 2015 (avec 629 000 en 2015, 398 000 en 2014 et 362 000 en 2013, contre 16 000 en 2012). Ceci représente un montant total de 142,3 millions d’euros (après 122,1 millions en 2015 et 93,7 millions en 2014), dont 79,7% ont été versés au bénéfice des personnels médicaux. Parmi les 48 400 bénéficiaires de ces rachats, plus de 23 500 sont des fonctionnaires hospitaliers qui ont perçu en moyenne un montant de 1 099 euros au titre du rachat de jours de CET (après 1 048 euros en 2015). Cette hausse s’explique essentiellement par la mise en œuvre en 2013 du décret 2012-1481 du 27 décembre 2012 concernant les personnels médicaux. Ce décret leur permet, quel que soit leur niveau de rémunération, un rachat de jours épargnés au tarif de 300 euros par jour, y compris en cas de cessation définitive d’activité. Les médecins avaient souvent jusqu’à 200 jours ou plus stockés sur leur CET. Le décret prévoit de plus que le total des compteurs historiques et pérennes ne pourra plus excéder 206 jours à compter du 1er janvier 2016 contre 300 jours jusqu’à fin 2015. Outre les opérations de conversion effectuées en 2015 qui ont donné lieu à rachat par les agents, un report des jours non pris au 31 décembre dans le CET « historique » pourrait expliquer ces très fortes augmentations du nombre de jours de CET rachetés depuis 2013.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p138-t133 pages=138 -->
 - **Titre** : Figure 6.2-1 : Bilan de la valeur du point d’indice dans les trois versants de la fonction publique
@@ -4563,7 +4430,6 @@ C
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 139 -->
 
 <!-- tableau id=p139-t124 pages=139 -->
 - **Titre** : Figure 6.2-2 : Comparaison du minimum de traitement de la fonction publique et du SMIC
@@ -4596,14 +4462,12 @@ C
 Source : DGAFP - Département des études, des statistiques et des systèmes d'information. Champ pour le Smic : Secteur privé. Champ pour le minimum de traitement de la fonction publique : Fonction publique de l'État, fonction publique territoriale, fonction publique hospitalière. Y compris indemnité différentielle. Le minimum de traitement net est hors indemnité compensatrice de la hausse de la contribution sociale généralisée (CSG) instituée par le décret n° 2017-1889 du 30 décembre. Pour rappel, la CSG a augmenté de 1,7 % au 1er janvier 2018 d'où une baisse de 24,18 euros du minimum de traitement net. L'augmentation de la CSG a été intégralement compensée par l'indemnité compensatrice de la hausse de la CSG."
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure 6.3-1 : Distribution des salaires nets mensuels dans la fonction publique par versant et catégorie socioprofessionnelle (PCS-Insee) en 2016 (en euros)
 
 Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des études et des statistiques locales, DGAFP - Département des études, des statistiques et des systèmes d'information. Champ pour le privé : Salariés du privé et des entreprises publiques, y compris bénéficiaires de contrats aidés. Sont exclus les apprentis, les stagiaires, les salariés agricoles et les salariés des particuliers employeurs. Les données publiées ici sont issues d'une exploitation des DADS complètes. Les données 2016 n'étaient pas disponibles au moment de la publication de ce rapport. Champ pour la fonction publique : Y compris bénéficiaires de contrats aidés, en équivalent temps plein mensualisé. FPE : Hors militaires. FPT : Hors militaires, assistants maternels et familiaux. FPH : Hors internes, externes des hôpitaux, assistants maternels et familiaux. Note : ETMS est le nouveau sigle pour Établissements médico-sociaux.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 141 -->
 
 <!-- tableau id=p141-t134 pages=141 -->
 - **Titre** : Figure 6.3-2 : Rapports interdéciles (D9/D1) de salaires nets mensuels dans la fonction publique par versant et catégorie socioprofessionnelle (PCS-Insee) à partir de 2012
@@ -4640,7 +4504,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p142-t134 pages=142 -->
 - **Titre** : Figure 6.3-4 : Salaires nets mensuels moyens par catégorie socioprofessionnelle (PCS-Insee) dans les trois versants de la fonction publique en 2016
@@ -4688,7 +4551,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 143 -->
 
 <!-- tableau id=p143-t134 pages=143 -->
 - **Titre** : Figure 6.3-5 : Salaires nets mensuels moyens des fonctionnaires par catégorie hiérarchique, sexe et tranche d'âge en 2016  (en euros courants)
@@ -4713,7 +4575,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p144-t134 pages=144 -->
 - **Titre** : Figure 6.4-1 : Évolution des salaires nets mensuels moyens dans la fonction publique de l'État (ministères et établissements publics) selon le statut ou la situation d'emploi et la catégorie socioprofessionnelle
@@ -4782,14 +4643,12 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 145 -->
 
 "(3) Bien qu’elle n’ait pas d’existence juridique définie dans le statut général des fonctionnaires, la notion de catégorie « A+ » est fréquemment utilisée pour distinguer les corps et emplois fonctionnels de l’encadrement supérieur au sein de la catégorie A. Les « A+ » sont parfois appelés aussi « hauts fonctionnaires ». Cette notion recouvre l’ensemble des corps et cadres d’emplois culminant en hors échelle, recrutant par la voie de la promotion interne dans des corps de catégorie A, recrutant a minima au niveau de la licence et dont les missions fixées par les statuts particuliers correspondent à des fonctions supérieures d'encadrement, de direction, d'expertise, de contrôle ou d’inspection. Les emplois fonctionnels dont le vivier d’accès est constitué des corps et cadres d’emploi culminant au moins à la hors échelle B sont également inclus dans le périmètre de l’encadrement supérieur."
 
 (4) Par exemple : professeurs d'université et maîtres de conférence. (5) Commissaires de police. (6) Par exemple : professeurs agrégés et certifiés. (7) Par exemple : commandants de police. (8) Emplois occasionnels ou saisonniers majoritairement. Hors enseignants des établissements d'enseignement privé sous contrat. (9) Enseignants des établissements d'enseignement privé sous contrat. (10) Par exemple : professeurs des écoles et professeurs d'enseignement général de collège. (11) Par exemple : capitaines ou lieutenants de police. (12) Par exemple : instituteurs. (13) Corps d'encadrement de l'administration pénitentiaire (commandants, capitaines et lieutenants pénitentiaires). (14) Corps d'encadrement et d'application de la Police nationale : gardiens de la paix, brigadiers. (15) Personnel surveillant de l'administration pénitentiaire. Attention : À partir de 2015, la méthode de calcul des salaires des agents des trois versants de la fonction publique a été revue et améliorée (voir encadré 1 de la vue "Les rémunérations dans la fonction publique en 2015" du Rapport annuel sur l'état de la fonction publique - édition 2017). Les données en niveau présentées ici ne sont donc pas directement comparables avec celles publiées dans les éditions antérieures à 2017.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p146-t134 pages=146 -->
 - **Titre** : Figure 6.4-2 : Salaires annuels moyens en euros par catégorie socioprofessionnelle(1) des fonctionnaires civils de la FPE en 2016
@@ -4839,7 +4698,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 147 -->
 
 <!-- tableau id=p147-t134 pages=147 -->
 - **Titre** : Figure 6.4-3 : Salaires annuels moyens en euros par catégorie socioprofessionnelle(*) des femmes fonctionnaires civiles de la FPE en 2016
@@ -4889,7 +4747,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p148-t134 pages=148 -->
 - **Titre** : Figure 6.4-4 : Salaires mensuels moyens en euros par catégorie socioprofessionnelle(*) des hommes fonctionnaires civils de la FPE en 2016
@@ -4939,7 +4796,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 149 -->
 
 <!-- tableau id=p149-t144 pages=149 -->
 - **Titre** : Figure 6.4-5 et 6.4-6 : Évolution des prix et des rémunérations (en euros courants) des agents de l’État (dont ministères) en France (métropolitaine puis ensemble de la France) (en %)
@@ -4963,7 +4819,6 @@ Sources : DADS, Siasp, Insee. Traitements Insee, Drees, DGCL - Département des 
 Depuis 2010 : Siasp, Insee.Traitement Insee-DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France (hors Mayotte). Agents civils des ministères et des établissements publics de l'État. Jusqu'à 2009 : France métropolitaine. Depuis 2010 : France (hors Mayotte). Le glissement annuel d'une variable au dernier trimestre de l'année (T4) correspond au taux d'évolution (en %) obtenu en rapportant le niveau de la variable en T4 à son niveau au même trimestre de l'année précédente (T4-4). Jusqu'en 2009, la RMPP était calculée sur le champ des agents présents deux années consécutives. Depuis 2010, la RMPP est calculée désormais sur le champ des agents présents 24 mois chez le même employeur avec la même quotité de travail La RMPP (rémunération moyenne des personnes en place) : sa progression mesure l’évolution de la fiche de paie moyenne des agents en place, deux années de suite. Dans le calcul de la RMPP, il n'y a par définition ni départs, ni embauches. L’évolution du salaire à structure constante est calculée en figeant la structure des effectifs par corps, grade et échelon au niveau atteint l’année initiale. L’effet de structure mesure l’effet des modifications de la répartition de la population entre les différents corps, grade et échelon. L'effet de structure résulte de l’effet de carrière, toujours positif (du fait de l'avancement), et de l’effet des départs et des embauches ou "entrées-sorties" généralement négatif. Attention : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la RMPP brute apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009, et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point). Attention : À partir de 2015, la méthode de calcul des salaires des agents des trois versants de la fonction publique a été revue et améliorée (voir encadré 1 de la vue "Les rémunérations dans la fonction publique en 2015" du Rapport annuel sur l'état de la fonction publique - édition 2017). Les données présentées ici ne sont donc pas directement comparables avec celles publiées dans les éditions antérieures à 2017.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 6.4-7 et 6.4-8 : Salaires mensuels bruts et nets des agents civils de la FPE et part des primes des fonctionnaires
 
@@ -4992,7 +4847,6 @@ Depuis 2010 : Siasp, Insee.Traitement Insee-DGAFP - Département des études, de
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 151 -->
 
 Figure 6.4-9 : Facteurs d'évolution du salaire brut moyen depuis 1998 dans la FPE (en %)
 
@@ -5001,7 +4855,6 @@ Source : Insee. Champ : Jusqu'en 2009, agents des ministères civils de l'État,
 Source : Insee. Traitement Insee-DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Jusqu'en 2009, France métropolitaine, agents des ministères civils de l'État présents deux années consécutives ; à partir de 2010, France (hors Mayotte), agents civils des ministères ou des ministères et des établissements publics de l'État présents 24 mois consécutifs chez le même employeur avec la même quotité de travail. (1) Décomposition de la RMPP non disponible depuis 2009. Note : Dans la FPE, l’évolution du salaire moyen brut et de la RMPP brute a été affectée par le mode de prise en compte de l’exonération fiscale des heures supplémentaires liées à la loi du 21 août 2007 en faveur du travail, de l'emploi et du pouvoir d'achat, dite « loi TEPA ». En pratique, sur les fiches de paie, ces heures apparaissaient comme fiscalisées et les prélèvements affichés compensés par une prime. Ainsi, l’évolution de la RMPP brute apparaît comme surévaluée de 0,2 point au moment de la mise en place en 2008 et en 2009, et sous-évaluée lors de sa suppression en 2012 (-0,1 point) et 2013 (-0,2 point).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 ## 3.2. Les dépenses de personnel dans les finances publiques
 
@@ -5048,7 +4901,6 @@ Salaires et traitements bruts
 La comptabilité budgétaire retrace l’exécution des dépenses, au moment où elles sont payées, et l’exécution des recettes, au moment où elles sont encaissées. Elle diffère en ce sens de la comptabilité nationale qui enregistre les opérations en droits constatés. Pour la fonction publique de l’État, la mise en place de la loi de finances (Lolf) du 1er août 2001 a modifié les règles de gestion budgétaire et comptable des opérations de l’État. Le budget 2006 a été le premier budget à être entièrement prévu et réalisé dans la nouvelle nomenclature Lolf. Le projet de loi de finances est présenté et discuté au Parlement avec une unité de vote des crédits. La loi organique n° 2001-692 prévoit que les dépenses de personnel s’imputent sur le titre 2 des dépenses de l’État et comprennent les rémunérations d’activité, les cotisations et contributions sociales à la charge de l’employeur, ainsi que les prestations sociales et les allocations diverses (art. 5). Une dépense relève du titre 2 dès lors qu’elle correspond à une rémunération due à une personne physique par la personne morale État ou est induite par celle-ci à condition qu’il existe un lien juridique direct de type « contrat de travail » entre le bénéficiaire et l’État. Sont ainsi exclues du titre 2 les dépenses liées aux personnels de l’État détachés auprès d’autres personnes morales (tels les établissements publics) et celles relatives aux personnes employées par des personnes morales autres que l’État et qui sont sans lien de subordination avec lui (telles que les recrutements propres des établissements publics). Comme pour la comptabilité nationale, les dépenses de rémunération de La Poste et Orange (anciennement France Télécom) sont ainsi exclues. Depuis l’instauration de la Lolf, les rémunérations d’activité comprennent les salaires des enseignants du secteur privé sous contrat, tandis que pour les pensions, les contributions de l’État employeur au compte d’affectation spéciale (CAS) « Pensions » sont comptabilisées en lieu et place des pensions effectivement versées. Rémunération : dans la comptabilité budgétaire, elle comprend la partie « principale » de la rémunération (salaire, traitement ou solde), ainsi que les parties accessoires comme le supplément familial de traitement, les primes et les indemnités liées à la résidence, à la mobilité ou encore à des heures supplémentaires. Le terme budgétaire recouvre donc le champ du salaire et traitement brut et diffère ainsi de la rémunération au sens des comptes nationaux qui inclut l’ensemble des cotisations sociales (effectives ou imputées) à la charge de l’employeur. Dépenses de personnel : voir définitions. Prestations sociales : (voir définitions) les prestations sociales évoquées dans cette fiche sont celles versées par l’employeur. Dépenses indexées : correspondent à la partie des dépenses de personnel dont la valeur dépend directement de la valeur du point de la fonction publique. C’est sur cette base qu’est évaluée l’incidence financière globale sur le budget de l’État des mesures salariales portant sur la valeur du point. Pour ce qui concerne la fonction publique territoriale et hospitalière, les employeurs correspondants ont leurs propres normes budgétaires et comptables. On parlera pour les collectivités locales de « frais de personnel » et pour les établissements publics de santé de « charges de personnel ». Les frais de personnel incluent l’ensemble des rémunérations d’activité (y compris les vacations), les cotisations et les prestations sociales. Les charges de personnels comprennent les rémunérations du personnel médical et non médical, les charges de sécurité sociale et de prévoyance et les autres charges.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 153 -->
 
 #### Les prélèvements sociaux obligatoires à la charge du salarié et l’indice minimum de traitement
 
@@ -5063,7 +4915,6 @@ la cotisation salariale au RAFP jusqu’en 2017. Elle a été supprimée en 2018
 Après déduction de ces contributions et cotisations sociales à la charge du fonctionnaire, on aboutit au salaire net de prélèvements. Pour mémoire, le traitement brut sert également d’assiette à des contributions et cotisations sociales employeur non détaillées ici. Le décret n° 2017-1889 du 30 décembre 2017 instaure une hausse de la contribution sociale généralisée (CSG) de +1,7 % à compter du 1er janvier 2018. Pour compenser la réduction de la rémunération des agents publics, le gouvernement français a décidé la suppression de l’indemnité exceptionnelle de solidarité (1 %) et la mise en place d’une indemnité compensatrice fixe, calculée pour l’année 2018 sur la base des revenus 2017. Son mode de calcul est détaillé dans la circulaire du 15 janvier 2018 relative aux modalités de mise en œuvre de l’indemnité compensatrice de la hausse de la contribution sociale généralisée (NOR : CPAF1735515C). L’indice minimum de traitement de la fonction publique constitue également un facteur commun aux trois versants de la fonction publique. Le traitement afférent à cet indice est le traitement minimum qu’un agent de la fonction publique peut percevoir. S’il est inférieur au Smic, une indemnité différentielle compensant l’écart est versée aux agents concernés et qui y sont éligibles (décret n° 91-769 du 2 août 1991). Pour les contractuels, leur rémunération peut être fixée par référence à une grille ou un indice, mais cette référence n’est pas obligatoire. Au sein des trois grandes catégories de contractuels répertoriées (catégories spécifiques, emplois statutaires de contractuels des établissements publics dérogatoires et autres contractuels), on observe, par exemple, que les maîtres auxiliaires, les maîtres d’internat et les attachés temporaires d’enseignement et de recherche sont rattachés à une grille indiciaire.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Les sources de progression des rémunérations dans la fonction publique
 
@@ -5098,7 +4949,6 @@ La rémunération moyenne des personnes en place (RMPP) : cette notion est utili
 L'indice de traitement brut - grille indiciaire (ITB-GI) et l’indice de traitement net - grille indiciaire (ITN-GI) : dans la fonction publique de l’État, ils mesurent d’une part l’impact des mesures générales (évolution du point d’indice, relèvement du minimum de traitement de la fonction publique et attribution de points uniformes), et d’autre part celui de toutes les réformes statutaires intervenues sur la période sur le traitement indiciaire des fonctionnaires civils de la fonction publique d’État. L’ITN-GI prend en outre en compte l’impact de l’évolution des cotisations salariales assises sur le traitement indiciaire. En revanche, ces indicateurs n’intègrent aucun élément de nature indemnitaire, ni les impacts des GVT positif et négatif. Ces indicateurs couvrent actuellement la seule fonction publique de l’État.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 155 -->
 
 <!-- tableau id=p155-t165 pages=155 -->
 - **Titre** : Figure 6.1-1 : Détail de l'ensemble des dépenses de personnel de l'État (titre 2) (en milliards d’euros)
@@ -5147,7 +4997,6 @@ L'indice de traitement brut - grille indiciaire (ITB-GI) et l’indice de traite
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure 6.1-2 : Dépenses de personnel dans le budget de l'État (nettes des remboursements et dégrèvements d'impôts) en 2017 (en milliards d'euros)
 
@@ -5156,7 +5005,6 @@ Source : Budget d'exécution, Direction du budget. Traitement DGAFP - Départeme
 Source : Budget d'exécution, Direction du budget. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. (1) Non compris les versements des affiliations rétroactives. Non compris les programmes du compte d’affectation spéciale « Pensions » : pensions civiles et militaires de retraite, ouvriers des établissements industriels de l'État, pensions militaires d'invalidité et des victimes de guerre et autres pensions. (2) Non compris les programmes du compte d’affectation spéciale « Pensions » : pensions civiles et militaires de retraite, ouvriers des établissements industriels de l'État, pensions militaires d'invalidité et des victimes de guerre et autres pensions. À compter du 1er janvier 2012, les CLD sont imputés sur la catégorie 21 (traitement brut).
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 157 -->
 
 #### Figure 6.1-4 : Principales composantes des rémunérations d'activité dans la fonction publique de l'État
 
@@ -5210,7 +5058,6 @@ Source : Budget d'exécution, Direction du budget. Traitement DGAFP - Départeme
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 6.1-5 : Évolution des dépenses de personnel dans les administrations publiques en comptabilité nationale
 
@@ -5231,7 +5078,6 @@ Source : Comptes nationaux annuels, Insee.Traitement DGAFP - Département des é
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 159 -->
 
 <!-- tableau id=p159-t143 pages=159 -->
 - **Titre** : Figure 6.1-7 : Évolution des dépenses de personnel dans les collectivités locales et leurs groupements à fiscalité propre (en milliards d'euros)
@@ -5251,7 +5097,6 @@ Source : Comptes nationaux annuels, Insee.Traitement DGAFP - Département des é
 Sources : DGCL et DGFiP. NB : Résultats 2017 provisoires. Dépenses de personnel y compris les cotisations employeur au titre de la retraite (CNRACL, etc.). Dépenses totales hors gestion active de la dette à partir de 2003. Les groupements à fiscalité propre regroupent les métropoles, communautés urbaines, d'agglomérations, de communes et syndicats d'agglomération nouvelle.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 6.1-9 : Évolution des charges d’exploitation relatives au personnel des établissements publics de santé
 
@@ -5274,7 +5119,6 @@ Sources : DGCL et DGFiP. NB : Résultats 2017 provisoires. Dépenses de personne
 Sources : DGOS et DGFiP. * Chiffres actualisés par rapport à l'édition précédente. ** Résultats provisoires, données issues des Comptes de résultats principaux des établissements publics de santé. (1) Y compris les cotisations employeur au titre de la retraite (CNRACL, etc.).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 161 -->
 
 # 4. Le temps de travail et la politique sociale
 
@@ -5283,7 +5127,6 @@ Sources : DGOS et DGFiP. * Chiffres actualisés par rapport à l'édition préc�
 D’après l’enquête Emploi, la durée annuelle effective du travail (voir infra A – Organisation du temps de travail) des agents de la fonction publique (hors enseignants) à temps complet (79,5 % des agents) est de 1 650 heures en 2017, soit une durée inférieure au secteur privé (1 721 heures) et supérieure à l’équivalent annuel de la durée légale (1 607 heures). Les agents de la FPE (hors enseignants) ont, en moyenne, les durées les plus longues, tant annuelles (1 749 heures) qu’hebdomadaires (41,4 heures) relativement aux deux autres versants (1 600 heures par an et 38,5 heures par semaine dans la FPT et 1 606 heures par an et 38,2 heures par semaine dans la FPH) et au secteur privé dans son ensemble (1 721 heures par an et 39,2 heures par semaine) [Figure 8.1-1a]. Ces résultats excluent les enseignants dont le temps de travail est mal évalué à partir des enquêtes Emploi. Comme dans le secteur privé, les cadres et professions intellectuelles supérieures à temps complet déclarent, en moyenne, les durées les plus longues (1 856 heures par an et 43,3 heures par semaine). Ces durées sont supérieures à celles des employés et ouvriers et des professions intermédiaires qui affichent des durées proches. Les femmes à temps complet travaillent en moyenne moins que les hommes à temps complet avec en moyenne 1 604 heures contre 1 708 heures par an, en partie du fait de différences de métiers, de positions dans l’échelle hiérarchique ou de secteurs d’activité. Les salariés à temps partiel, soit 20,5 % des agents de la fonction publique (hors enseignants) et 18,4 % des salariés du secteur privé, ont logiquement des durées travaillées significativement plus faibles que celles des salariés à temps complet. Ainsi, les agents de la fonction publique (hors enseignants) déclarent, en moyenne, en 2017 une durée annuelle effective de 1 054 heures et une durée habituelle hebdomadaire de 26,1 heures, soit des durées supérieures aux salariés à temps partiel du secteur privé qui déclarent travailler, en moyenne, 986 heures par an et 22,4 heures par semaine. Comme dans le secteur privé, le temps partiel concerne surtout les femmes : dans la fonction publique (hors enseignants), en 2017, 86,8 % des salariés à temps partiel dans la fonction publique (hors enseignants) sont des femmes, et 28,6 % des femmes sont à temps partiel. Les catégories socioprofessionnelles et les familles de métiers les plus représentées dans le temps partiel sont également les plus féminisées. Les autres salariés relèvent d’un forfait annuel en jours de travail à effectuer dans l’année, établi entre le salarié et l’employeur (voir infra A - Organisation du temps de travail). En 2017, dans la fonction publique (hors enseignants), pour 8 % des agents le temps de travail se décompte sous la forme d’un forfait annuel en jours contre 11,5 % dans le secteur privé. Cette part s’élève à 10 % dans la FPE, 9 % dans la FPH et 6 % dans la FPT. Quels que soient le secteur et le versant, cette organisation du temps de travail est plus répandue parmi les cadres et professions intellectuelles supérieures et concerne plus souvent les hommes (Figure 8.1-2). Certains salariés, qu’ils soient à temps complet ou à temps partiel, au forfait ou non, sont soumis à des horaires de travail atypiques par opposition aux horaires standards (réguliers, en journée, du lundi au vendredi). Les horaires atypiques concernent principalement les professions qui assurent la continuité de la vie sociale, la permanence des soins et la sécurité des personnes. Ainsi, les agents de la FPE et de la FPH sont plus souvent soumis à des horaires atypiques et à des contraintes horaires que l’ensemble des salariés. Les horaires variables et longs (travailler 40 heures ou plus, plus de 5 jours par semaine, travailler au-delà de l’horaire prévu, emporter du travail à la maison, avoir été joint par les collègues/supérieurs en dehors des horaires de travail pour les besoins du travail) sont plus répandus dans la FPE (y compris enseignants). Les horaires alternants (travail en équipe, 2x8, 3x8 ou plus) et décalés (samedi, dimanche, matin tôt, soir, nuit) sont plus développés dans la FPH (Figures 8.1-4 et 8.1-5). Les agents de la fonction publique hospitalière sont par ailleurs, plus souvent exposés aux contraintes de rythme de travail que ceux des autres versants et que les salariés du secteur privé : 42,5 % déclarent subir en 2016 au moins trois contraintes de rythme contre 37,4 % des salariés du privé, 25,4 % des agents de la FPT et 20,7 % des agents de la FPE (Figure 8.1-6). Au titre des facteurs de baisse de la durée effective du travail figurent les heures non travaillées dans l’année pour cause de congés annuels, jours fériés, maladie, accidents, maternité, paternité… En 2017, les agents de la fonction publique (hors enseignants), qui occupent le même emploi depuis au moins un an, déclarent en moyenne avoir pris 35 jours de congés ordinaires (y compris jours de RTT), soit plus que dans le secteur privé où les salariés ont pris 27 jours en moyenne (Figure 8.3-1). Au sein de la fonction publique, le nombre de congés pris est le plus élevé dans la FPE avec 38 jours en moyenne. En effet, c’est dans ce versant que les agents sont le plus souvent soumis à des régimes horaires forfaitaires ou à des durées collectives hebdomadaires supérieures aux 35 heures, lesquels donnent lieu à l’attribution de jours RTT en compensation. En moyenne, les agents de la FPE (sur la base de la répartition des cycles de 2003) disposent de 20 jours RTT, qui s'ajoutent aux congés annuels, d'après l'enquête DGAFP Temps de travail de 2003. Le compte épargne-temps (CET) permet également aux agents d’accumuler des droits à congés en contrepartie des périodes de congés non prises. Fin 2015, 28,2 % des agents de la FPT détenaient un CET avec une moyenne de 15,4 jours et 5,7 jours accumulés par agent (Bilans sociaux). Cette part s’établissait à 31,4 % dans la FPE, fin 2009 (enquête annuelle CET de la DGAFP) et à 14,1 % dans la FPH, fin 2007 (Enquêtes ponctuelles FPH de la DGOS). Dans ces deux derniers versants, le nombre moyen de jours par CET s’élevait respectivement à 17,1 et 27,7 jours (Figure 8.2-1).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Le niveau des absences pour raison de santé diffère également selon le versant de la fonction publique. Les absences sont plus fréquentes dans la FPT et la FPH que dans la FPE et le secteur privé, quels que soient l’indicateur et la source retenus. Selon l’enquête Emploi 2017, 3,9 % des agents de la fonction publique (3,3 % de la FPE (hors enseignants), 4,7 % des agents de la FPT et de la FPH) ont été absents au moins un jour au cours d’une semaine pour raison de santé (3,8 % dans le privé) (Figure 8.4-1). L’enquête Conditions de travail - Risques psychosociaux 2016 met également en évidence que plus d’un agent sur trois de la fonction publique - 34 % dans fonction publique de l’État (FPE), 37 % dans la fonction publique territoriale (FPT) et 38 % dans la fonction publique hospitalière (FPH) - a eu au moins un arrêt maladie dans l’année, contre 30 % des salariés du secteur privé. Pour 52 % d’entre eux il s’agit d’un arrêt d’une durée inférieure à 8 jours (49 % dans le privé). Dans la fonction publique (comme dans le privé), les femmes s’arrêtent plus souvent et plus longtemps que les hommes. C’est également plus souvent le cas des fonctionnaires, des agents de catégorie C et des familles de métiers « Action sociale », « Bâtiment, travaux publics » et « Entretien maintenance » (Figure 8.4-3). Enfin, selon les résultats de l’enquête « Absentéisme pour raison de santé en 2012 », les agents des ministères (hors ministère des Affaires étrangères) se sont arrêtés en moyenne 12,3 jours pour raison de santé au cours de l'année 2012. Ce nombre s’élève à 24,2 jours dans la FPT et 22,7 jours dans la FPH en 2015 (bilans sociaux 2015). Quel que soit le versant, plus de la moitié des jours d’absences pour raison de santé le sont pour maladie ordinaire (Figure 8.4-2). D’après l’enquête Conditions de travail – Risques psychosociaux, seule source permettant la comparaison des données sur les accidents du travail entre versants et avec le secteur privé, en 2016, 9,5 % des agents de la fonction publique et 10,4 % des salariés du privé ont eu au moins un accident de service ou du travail au cours de l’année (Figure 8.5-1). Dans la fonction publique, 7,9 % des agents ont déclaré un accident de service, 1,1 % deux et 0,6 % trois accidents de service ou plus. Cette enquête interroge plus largement les salariés sur leurs conditions de travail dans la continuité des enquêtes Conditions de travail menées depuis 1978 et, pour la première fois, sur les risques psychosociaux au travail. D’après les résultats de l’enquête Conditions de travail – Risques psychosociaux 2016, les agents de la FPH sont plus souvent soumis à des pénibilités physiques. Ils déclarent plus souvent être exposés à au moins trois contraintes physiques dans leur travail (56,1 %) que ceux de la FPE (19,2 %) et de la FPT (32,0 %) et que les salariés du secteur privé (34,4 %) (Figure 8.7-1). L’exécution de leur travail leur impose plus fréquemment de rester longtemps debout (69,2 % des agents de la FPH), dans une posture pénible ou fatigante (41,1 %), de porter ou déplacer des charges lourdes (62,4 %) ou d’effectuer des mouvements douloureux ou fatigants (55,3 %). Enfin, plus de la moitié des agents de la FPH (52,6 %) déclarent être en contact avec des produits dangereux, d’après l’enquête Conditions de travail – Risques psychosociaux (Figure 8.7-1), et sont plus souvent exposés à des agents chimiques ou biologiques, d’après l’enquête Sumer 2010 (Figure 8.7-2). Concernant les relations de travail, 62,8 % des agents de la fonction publique en 2016 déclarent être « aidés par leurs supérieurs hiérarchiques en cas de travail délicat ou compliqué », soit un peu moins que les salariés du secteur privé (67,4 %) (Figure 8.7-4). En revanche, ces derniers sont 78,2 % à être « aidés par leurs collègues en cas de travail délicat ou compliqué », contre 86,8 % dans la fonction publique et 94,8 % dans la FPH. En 2016, 24,3 % des agents de la fonction publique déclarent avoir subi une « agression verbale de la part du public au cours des 12 derniers mois » contre 12,0 % dans le secteur privé (Figure 8.7-6) ; c’est particulièrement le cas des agents de la FPH (33,4 %), plus souvent en contact direct avec le public (91,9 % d’entre eux) et plus souvent en contact avec des personnes en situation de détresse (88,1 %) ou dans des situations où ils sont amenés à devoir « calmer les gens » (86,4 %). En 2016, 27,0 % des agents de la fonction publique déclarent « devoir toujours ou souvent faire trop vite une opération qui demanderait davantage de soin » (35,9 % des agents de la FPH), 28,6 % ne pas ressentir la fierté du travail bien fait (32,0 % des agents de la FPH) et 8,3 % « devoir toujours ou souvent faire des choses qu’ils désapprouvent ». Dans un contexte de réorganisation territoriale, en 2016, 20,1 % des agents de la FPT et 19,1 % des agents de la FPH déclarent « craindre pour leur emploi pour l’année qui vient » et 25,4 % des agents de la FPT et 33,2 % des agents de la FPH « craindre d’être muté à un autre poste de travail contre [leur] volonté ». En 2016, une part non négligeable d’agents publics signale des changements dans leur environnement de travail. Notamment, 23,9 % des agents de la FPT et 28,4 % de ceux de la FPH ont vécu un changement dans l’organisation du travail au sein de leur établissement. Pour 34,1 % des agents de la fonction publique les changements vécus sont plutôt négatifs.
 
@@ -5292,7 +5135,6 @@ Le niveau des absences pour raison de santé diffère également selon le versan
 L’organisation et le temps de travail sont fixés selon les versants de la fonction publique par le décret du 25 août 2000 (FPE), la loi du 3 janvier 2001 (FPT) et le décret du 4 janvier 2002 (FPH). Le décompte du temps de travail est réalisé en référence à la durée annuelle du travail effectif,  fixée à 1 607 heures, depuis 2005, sauf sujétion particulière (travail de nuit, repos variable, servitudes…). Elle est définie comme « le temps pendant lequel le salarié est à la disposition de l’employeur et se conforme à ses directives sans pouvoir vaquer librement à ses occupations personnelles » (Code du travail, article L.3121-1). Le « forfait » est un régime spécifique applicable aux personnels chargés soit de fonctions d’encadrement, soit de fonctions de conception lorsqu’ils bénéficient d’une large autonomie dans l’organisation de leur travail ou sont soumis à de fréquents déplacements de longue durée. Il a fait l’objet de dispositions spécifiques adaptées à la nature et à l’organisation du service, ainsi qu’au contenu des missions de ces agents. Ce régime, dans la mesure où le décompte horaire du temps de travail de ces personnels est inadapté, se traduit par l’obligation de travailler 208 jours par an, soit 20 jours de réduction du temps de travail (RTT) établi sur la base d’une charge horaire moyenne de 7h40. En application des recommandations du rapport Laurent sur le temps de travail (2016), de nouvelles statistiques sont produites à partir de l’enquête Emploi pour mieux appréhender le temps de travail (Figures 8.1-1 a et 8.1-2). Deux indicateurs sont publiés : la durée annuelle effective qui inclut toutes les heures travaillées dans l’emploi principal lors d’une semaine de référence, y compris les heures supplémentaires rémunérées ou non, et exclut les heures non travaillées pour cause de congés annuels, jours fériés, maladie, accident, maternité, paternité, chômage partiel, formation, grève ; la durée habituelle hebdomadaire, laquelle ne préjuge pas de la durée réellement travaillée sur l’année. Celle-ci s’applique à une semaine normale sans événement exceptionnel (jour férié, congé, etc.) et inclut toutes les heures habituellement effectuées. Outre la durée du travail, l’organisation du temps de travail est également appréhendée. L’enquête Conditions de travail – Risques psychosociaux de 2016 (Dares-DGAFP-Drees-Insee) permet d’étudier les différents types d’horaires – standards (réguliers, en journée, du lundi au vendredi) ou à l’inverse atypiques - ainsi que les contraintes horaires auxquelles peuvent être soumis les agents de la fonction publique et les salariés du privé (Figures 8.1-4 à 8.1-6).
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 163 -->
 
 #### B- Le compte épargne-temps Dans la fonction publique de l’État
 
@@ -5317,7 +5159,6 @@ Les données sur les congés annuels (Figure 8.3-1) sont issues de l’enquête 
 [^10]: 10 En réponse à la recommandation 33 « définir un tronc commun d’indicateurs sur le temps de travail dans le cadre d’un groupe de travail associant l’Insee, la Dares, la DGAFP, la DGCL et la DGOS » du rapport Laurent (2016).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Des données sur les autres causes d’absences au travail peuvent être obtenues à partir des enquêtes DGAFP auprès des directions de personnels des ministères (Figure 8.3-2). Toutefois, l’indicateur utilisé rapportant le nombre de personnes absentes un jour donné selon les causes d’absence et l’ensemble des effectifs des agents ne permet pas d’évaluer le nombre moyen de jours d’absence au travail par agent sur l’année. Enfin, les résultats sur les congés parentaux présentés dans les Figures 8.3-3 à 8.3-6 sont issues de l’enquête annuelle Transparence de l’emploi et mobilité statutaire-TEMS (DGAFP) pour la FPE et des bilans sociaux pour les deux autres versants de la fonction publique.
 
@@ -5330,7 +5171,6 @@ Les conditions de santé des agents peuvent donner lieu à l’octroi de congés
 Dans la fonction publique de l’État, la refonte du bilan « Hygiène et sécurité » en 2013 auprès des ministères a permis la mise en place d’un volet spécifique sur les accidents du travail et les maladies professionnelles. Les résultats agrégés portant sur les accidents du travail et les accidents du trajet en 2015 sont présentés dans les Figures 8.5-2 à 8.5-4. Dans la fonction publique territoriale, l’indicateur utilisé est le nombre d’accidents (avec ou sans arrêt pour 100 agents) (Figure 8.5-5). Dans la fonction publique hospitalière, l’indicateur retenu est le nombre d’accidents de travail avec et sans arrêt (Figures 8.5-7 à 8.5-9).
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 165 -->
 
 Des éléments complémentaires peuvent être obtenus grâce à l’exploitation de l’enquête Conditions de travail – Risques psychosociaux 2016, et pour la FPT et la FPH grâce à l’exploitation de la banque nationale de données (BND), du Fonds national de prévention de la CNRACL, données issues de l’utilisation du logiciel Prorisq. Voir les Figures 8.5-1, 8.5-6 et 8.5-10. F – Les maladies professionnelles
 
@@ -5379,7 +5219,6 @@ La description des expositions aux risques professionnels a fait l’objet de no
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Source : Enquête Emploi 2017, Insee. Traitement DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : France entière (hors Mayotte), salariés. Hors bénéficiaires de contrats aidés. Note : La durée annuelle effective inclut toutes les heures travaillées dans l’emploi principal lors d’une semaine de référence, y compris les heures supplémentaires rémunérées ou non, et exclut les heures non travaillées pour cause de congés annuels, jours fériés, maladie, accident, maternité, paternité, chômage partiel, formation, grève. La durée habituelle hebdomadaire ne préjuge pas de la durée réellement travaillée sur l’année. Elle s’applique à une semaine normale sans événement exceptionnel (jour férié, congé, etc.) et inclut toutes les heures habituellement effectuées. Lecture : Dans la fonction publique (hors enseignants), la durée annuelle effective du travail des agents occupant un emploi à temps plein est de 1 650 heures et celle des agents à temps partiel est de 1 054 heures en 2017. (1) Le temps de travail des enseignants est sous-évalué dans l'enquête Emploi, la durée déclarée par cette population ne tenant pas toujours compte de l'ensemble des heures effectuées en dehors de la salle de classe. D'après l'enquête Emploi du temps 2009-2010 de l'Insee - qui contient un questionnaire spécifiquement adapté à cette population - la durée de travail hebdomadaire des enseignants du premier degré à temps complet s'élève à 44 heures (dont 9h30 à domicile). Les enseignants du second degré déclarent quant à eux exercer 41 heures de travail par semaine d'école (dont 12h36 à domicile) [Notes d'information 12.12 et 13.12 publiées en juillet 2013 par la Depp]. (2) La catégorie "Autres statuts" comprend les assistants maternels et familiaux, les médecins et les apprentis. (3) Voir "La nomenclature FaPFP de familles de métiers de la fonction publique", Documents et méthodes n° 16, 2015. (4) Y compris les salariés dont on ne connaît pas la taille de l'entreprise. Figure 8.1-2 : Part des agents déclarant travailler au forfait par sexe et catégorie socioprofessionnelle dans les trois versants de la fonction publique  en 2017 (hors enseignants) (en %)
 
@@ -5414,7 +5253,6 @@ Source : Enquête Emploi 2017, Insee. Traitement DGAFP - Département des étude
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 167 -->
 
 Figure 8.1-5 : Contraintes horaires : durées, flexibilité et prévisibilité en 2016 (en %)
 
@@ -5451,7 +5289,6 @@ Figure 8.1-5 : Contraintes horaires : durées, flexibilité et prévisibilité e
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Figure 8.2-2 : Récapitulatif des principaux indicateurs par catégorie hiérarchique des agents de la fonction publique de l’État au 31 décembre 2009 après l'application des nouvelles mesures de gestion des CET
 
@@ -5492,7 +5329,6 @@ Figure 8.1-5 : Contraintes horaires : durées, flexibilité et prévisibilité e
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 169 -->
 
 ## 4.2. Les absences au travail
 
@@ -5536,7 +5372,6 @@ Figure 8.3-2 : Causes d'absence au travail dans la fonction publique de l'État 
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure 8.3-4 : Répartition par sexe, âge et catégorie hiérarchique des agents en congé parental dans les ministères au 31 décembre (en %)
 
@@ -5586,7 +5421,6 @@ Figure 8.3-4 : Répartition par sexe, âge et catégorie hiérarchique des agent
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 171 -->
 
 Figure 8.4-1 : Proportion de salariés absents au moins un jour au cours d’une semaine pour raisons de santé dans les différents versants de la fonction publique et le secteur privé (en %)
 
@@ -5641,7 +5475,6 @@ Figure 8.4-3 : Part des agents ayant fait l'objet d'au moins un arrêt dans les 
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 <!-- tableau id=p172-t135 pages=172 -->
 - **Titre** : Figure 8.4‑4 : Nombre moyen de jours d'arrêt pour raison de santé dans les ministères en 2012
@@ -5686,7 +5519,6 @@ Pour accident du travail ou maladie professionnelle
 Source : Enquête « Absentéisme pour raison de santé en 2012 », DGAFP - Département des études, des statistiques et des systèmes d'information. Champ : Ministères, agents civils. Note : Hors maladies professionnelles de l'administration pénitentiaire et  hors ministère des Affaires étrangères pour les congés pour longue maladie, maladie grave ou maladie longue durée et pour AT/MP.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 173 -->
 
 <!-- tableau id=p173-t133 pages=173 -->
 - **Titre** : Figure 8.5-2 : Répartition des accidents du travail notifiés en 2016  selon le sexe et la gravité par ministère
@@ -5715,7 +5547,6 @@ Source : Enquête « Absentéisme pour raison de santé en 2012 », DGAFP - Dép
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 ## 4.3. L’action sociale et la situation sociale des agents
 
@@ -5753,7 +5584,6 @@ Source : Enquête « Absentéisme pour raison de santé en 2012 », DGAFP - Dép
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 175 -->
 
 #### Figure 10.1-2 : Crédits d'action sociale interministérielle (gérés par la Direction générale de l'administration et de la fonction publique), par type d'action
 
@@ -5776,7 +5606,6 @@ Source : Enquête « Absentéisme pour raison de santé en 2012 », DGAFP - Dép
 Source : Loi de finances initiale 2018, Plans annuels de performance.. Note : Ne comprend pas les majorations, compléments et suppléments de l'indemnité pour charges militaires (ICM) qui peuvent être estimés à 145,2 millions d'euros.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Figure 10.1-4 : Action sociale dans la fonction publique hospitalière en 2017 (en millions d'euros)
 
@@ -5802,7 +5631,6 @@ Source : Données chiffrées 2017, CGOS, Agospap, APHP, CLOS, CGOSH outre-mer. C
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 177 -->
 
 Figure 10.3-2 : Répartition des agents de la fonction publique selon l’âge de leurs enfants dans le logement (en %)
 
@@ -5811,7 +5639,6 @@ Source : Insee, enquête Famille et Logements 2011. Traitement DGAFP - Départem
 Source : Insee, enquête Famille et logements 2011. Champ : France métropolitaine, femmes salariées âgées de 45 ans à 49 ans, vivant en ménage ordinaire.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 # 5. Les effectifs et la politique salariale de l’État
 
@@ -5836,7 +5663,6 @@ Le schéma d’emplois prévu pour 2019 contribue à hauteur de -2 342 équivale
 -l’effet en année pleine des baisses d’effectifs intervenues en 2018, à hauteur de +357 ETPT (la LFI 2018 prévoyait la suppression de 324 ETP mais l’effet en ETPT en 2019 est positif du fait des dates d’arrivée et de départ des agents).
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 179 -->
 
 Les plafonds d’emplois des opérateurs sont en diminution en cohérence avec les suppressions d’emplois prévues pour 2019.
 
@@ -5890,7 +5716,6 @@ Les dépenses de personnel du budget général de l’État s’élèvent à 131
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 # 6. Politiques et pratiques de ressources humaines 2016-2017
 
@@ -5907,7 +5732,6 @@ Ainsi, les agents publics – fonctionnaires, militaires à solde mensuelle, age
 Le Gouvernement a décidé, conformément à l’engagement de campagne du Président de la République, de rétablir, par l’article 115 de la loi n° 2017-1837 du 30 décembre 2017 de finances pour 2018, un délai de carence d’une journée applicable aux agents publics ayant été en congé maladie à partir du 1er janvier 2018. La retenue sur la rémunération s’applique au titre du premier jour de congé pour maladie et porte sur l’ensemble de la rémunération des agents publics (hors supplément familial de traitement, avantages en nature, ou remboursement de frais). Par ailleurs, le délai de carence ne s’applique pas dans certains cas particuliers de congé de maladie. Il en est ainsi des congés de maladie en lien avec un accident de service ou une maladie professionnelle, des congés de maladie en lien avec un acte de dévouement dans un intérêt public ou un acte exposant ses jours pour sauver la vie d’une ou plusieurs personnes ainsi que des congés de maladie d’une durée particulièrement longue (congé de longue maladie (CLM), congé de longue durée (CLD), congé de grave maladie (CGM), etc.). Par ailleurs, pour ne pas pénaliser les cas de « rechute », le délai de carence ne s’applique pas aux congés de maladie lorsque la reprise du travail entre deux congés de maladie accordés au titre de la même cause n’a pas excédé quarante-huit heures. Enfin, pour les agents atteints d’une affection de longue durée
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 181 -->
 
 (ALD) au sens de l’article L. 324-1 du code de la sécurité sociale, le délai de carence ne pourra s’appliquer plus d’une fois sur une même période de trois ans. L’instauration d’un délai de carence dans la fonction publique permet de réduire les absences pour raison de santé de très courte durée qui sont un facteur important de désorganisation des services et contre lesquelles les contre-visites médicales ne permettent pas de lutter efficacement. En effet, d’après l’enquête Emploi 2017 réalisée par l’INSEE, l’instauration d’un jour de carence pour arrêt maladie dans la fonction publique entre le 1er janvier 2012 et le 1er janvier 2014 a conduit à une baisse de plus de 50 % des absences pour raison de santé de deux jours dans la fonction publique de l’État. Cette mesure permet également de rapprocher le régime applicable aux agents publics de celui des salariés du secteur privé pour lesquels les indemnités journalières ne sont versées qu’à compter de la quatrième journée d’arrêt de travail.
 
@@ -5922,7 +5746,6 @@ Dans le cadre des travaux préparatoires du programme « Action publique 2022 »
 Au total, ce sont plus de 150 000 personnes qui se sont rendues sur le site internet de la consultation pour donner leur avis sur la gestion des ressources humaines dans la fonction publique. Quatre thématiques, déclinées en 18 questions, étaient proposées aux participants : « Une fonction publique plus ouverte et plus attractive », « Des parcours professionnels plus riches et diversifiés », « Des employeurs publics attentifs aux agents, à la qualité de vie au travail et à l’innovation » et « Une offre de service ressources humaines renforcée ». Au total, ce sont près de 5 000 contributions qui ont été postées sur la plate-forme et plus de 20 000 votes qui ont été exprimés. L’ensemble des contributions et des données anonymisées extraites de la consultation en ligne sont téléchargeables sur data.gouv.fr, la plate-forme ouverte des données publiques françaises. Une dizaine d’ateliers de co-construction sur les ressources humaines ont été organisés sur le territoire en présence du ministre de l’Action et des Comptes publics, du secrétaire d’État auprès du ministre ou de la DGAFP : à Reims le 24 novembre 2017, à Dijon le 14 décembre 2017, à Briançon le 8 janvier 2018, à Montpellier le 11 janvier 2018, à Strasbourg le 18 janvier 2018, à Nantes le 25 janvier 2018, à Lille le 1er février 2018, à Paris le 8 février 2018 , et Orléans le 14 mars 2018. Ces ateliers, conçus suivant une méthode innovante, ont très concrètement permis à des agents de catégorie A, B et C des trois versants de la fonction publique et à des élèves des écoles de service public de proposer des projets concrets répondant aux thèmes de la consultation. Plusieurs de ces projets ont fait l’objet d’un financement au titre du Fonds de soutien à l’innovation en matière de ressources humaines dans la fonction publique de l’État (FIRH). Dans le prolongement de ces ateliers participatifs, la DGAFP a organisé 5 tables-rondes (à Dijon le 15 décembre 2017, Toulouse le 12 janvier 2018, Strasbourg le 19 janvier 2018, Lille le 2 février 2018 et Paris le 9 février 2018) au cours desquelles ont pu échanger des experts des ressources humaines venant d’horizons variés (universitaires, experts internationaux, directeurs des ressources humaines du secteur privé, représentants de l’État, des collectivités et des établissements hospitaliers). Le bilan de la consultation numérique ainsi que des évènements et des ateliers organisés en région a été présenté le 2 mai 2018 à l’occasion d’un évènement public de restitution en présence du secrétaire d’État auprès du ministre de l’Action et des Comptes publics. Une synthèse des résultats de la consultation publiée par la DGAFP et intitulée « Les propositions des agents pour transformer la fonction publique » est accessible sur le portail de la fonction publique. Les résultats du Forum de l’action publique ont été transmis aux membres du Comité d’action publique 2022 et ont permis d’alimenter les travaux de refonte de la politique de ressources humaines dans la fonction publique, et notamment les quatre chantiers annoncés lors du Comité interministériel de la transformation publique (CITP) du 1er février 2018.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Améliorer la qualité et l’efficacité du dialogue social
 
@@ -5939,7 +5762,6 @@ La modernisation du dialogue social passe également par la diffusion d’une cu
 S’agissant de la négociation de proximité, le Gouvernement souhaite renforcer les pratiques de concertation et de négociation sur des sujets qui concernent la vie des équipes et des agents au plus près du terrain, tels que l’égalité professionnelle ou les conditions de travail. Le Gouvernement souhaite ainsi promouvoir un dialogue social plus souple, plus réactif et plus efficace, davantage fondé sur une véritable culture de la concertation voire de la négociation.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 183 -->
 
 #### Mieux répondre aux besoins des employeurs en améliorant le recrutement par voie contractuelle
 
@@ -5960,7 +5782,6 @@ Les travaux conduits sur ce thème ont permis de resituer les enjeux de la polit
 développement progressif mais limité. Les premiers éléments de bilan du déploiement du RIFSEEP (près de 360 000 agents de la fonction publique de l’État au 1er janvier 2018) montrent que le complément indemnitaire annuel (CIA), qui récompense l’engagement professionnel des agents, représente en moyenne un « treizième mois » de primes. Au regard du fonctionnement existant, la rémunération au mérite ne concerne qu’une part relativement marginale des agents, notamment ceux qui sont faiblement primés ou ceux qui relèvent de corps dont les régimes indemnitaires sont quasiment intégralement indexés sur le traitement indiciaire brut (TIB). En outre, les éléments de rémunération actuellement corrélés au mérite sont faiblement modulés en gestion. Des progrès significatifs paraissent donc atteignables dans le chantier actuellement ouvert sur ce thème.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Proposer aux agents un accompagnement renforcé dans leurs transitions professionnelles
 
@@ -5979,7 +5800,6 @@ Un agenda social particulièrement dense et ambitieux
 Conformément à ses missions, la DGAFP a animé un dialogue social intense, avec plus de soixante réunions sur l’année 2017, visant à échanger avec les organisations syndicales représentatives sur les mesures d’évolution et de modernisation de la gestion des ressources humaines dans la fonction publique. Au total, en 2017 ce sont plus de trente-six textes qui ont été examinés par les cinq instances supérieures et communes : Conseil commun de la fonction publique (CCFP), Comité interministériel consultatif d’action sociale des administrations de l’État (CIAS), Conseil supérieur de la fonction publique de l’État (CSPE), Conseil supérieur de la fonction publique hospitalière (CSFPH) et Conseil supérieur de la fonction publique territoriale (CSFPT). Ces concertations font l’objet d’un agenda social annuel qui fixe les grandes thématiques sur lesquelles le dialogue sera plus particulièrement focalisé. Pour le second semestre 2017, l’agenda social a été annoncé aux organisations syndicales et aux employeurs par le ministre de l’Action et des Comptes publics lors de l’assemblée plénière du Conseil commun de la fonction publique du 10 juillet 2017. Cinq thématiques ont été retenues : - Les rémunérations ; - L’amélioration des conditions de vie au travail et la prévention de l’inaptitude ; - Parcours professionnels et développement des compétences ; - Egalite professionnelle et rénovation de la politique du handicap ;
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 185 -->
 
 -Élections professionnelles.
 
@@ -5998,7 +5818,6 @@ Les agents publics sont au cœur de la transformation de l’action publique, do
 Ces cinq axes se déclinent en 15 actions prioritaires qui doivent être menées sur la période 2018-2020. Tout comme son élaboration, la mise en œuvre du schéma directeur se veut également collaborative et fédératrice. C’est pourquoi chaque action prioritaire est pilotée par un ou plusieurs chefs de file interministériels et des porteurs, qui peuvent être ministériels, qui en assureront à la fois la mise en œuvre et l’évaluation. Les actions prioritaires feront, dans le cadre de la gouvernance du schéma directeur, l’objet d’une évaluation continue afin d’en mesurer l’état d’avancement, les résultats et d’en déterminer les éventuels ajustements. Chaque employeur public au sein de la fonction publique de l’État est invité à décliner, dans sa politique de formation, les orientations du schéma directeur. Afin de faciliter cette réorientation, les actions organisées par les ministères, leurs opérateurs et les directions interministérielles et qui correspondent aux axes stratégiques du schéma directeur, pourront bénéficier de mécanismes incitatifs visant à orienter leurs investissements au service de ces ambitions communes.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Vers la création d’un portail de l’emploi public commun aux trois versants avec obligation de publication des emplois vacants
 
@@ -6017,7 +5836,6 @@ Trois actions prioritaires ont porté sur la mise en œuvre des plans managéria
 La circulaire du Premier ministre du 10 juin 2015 relative à la gestion des cadres et au management dans la fonction publique de l'État a conduit à l’élaboration et au déploiement de plans managériaux dans chacun des ministères en 2016. Une mission d’appui rassemblant la Direction générale de l’administration et de la fonction publique (DGAFP), le Secrétariat général de la modernisation de l’action publique (SGMAP) et la mission Cadres dirigeants (MCD) a accompagné les ministères tout au long du second semestre 2016 dans ces chantiers de transformation de la politique de ressources humaines à l’égard de leurs populations de managers. Cet accompagnement interministériel a été renforcé pour certains ministères, qui ont en outre reçu un appui individualisé.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 187 -->
 
 Les « missions prioritaires »
 
@@ -6038,7 +5856,6 @@ Développer des stratégies de ressources humaines complètes pour les filières
 La définition d’une stratégie de professionnalisation des agents publics intervenant dans la gestion des ressources humaines est définie comme un axe prioritaire pour la DGAFP par l’article 2 du décret n° 2016-1804 22 décembre 2016 relatif à la direction générale de l’administration et de la fonction publique et à la politique de ressources humaines dans la fonction publique. Elle s’inscrit dans le développement plus global par la DGAFP d’une politique de gestion des ressources humaines spécifique à plusieurs filières métiers interministérielles. La DGAFP mène depuis janvier 2018 une réflexion en co-construction avec tous les ministères sur la structuration de la filière des ressources humaines. L’objectif de ces travaux est d’identifier les enjeux principaux de la filière et de la fonction ressources humaines à un horizon de trois à cinq ans et de proposer un plan d’action pour accompagner les agents et les organisations dans leur processus d’évolution. L’enjeu de l’évolution de la filière est en particulier de repositionner la fonction ressources humaines, dans un contexte de transformation des organisations, des métiers de la fonction publique et des métiers des ressources humaines. L’École du management et des ressources humaines (EMRH) est mobilisée pour améliorer la professionnalisation de la filière ressources humaines. L’action de l’EMRH est principalement structurée autour de trois axes : l’organisation de rencontres professionnelles, la labellisation d’action de formation continue, la mise à disposition d’outils d’information et de documentation.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Les mesures prévues en faveur de l’attractivité de la filière des métiers du numérique et des SIC
 
@@ -6061,7 +5878,6 @@ La DGAFP, dans le cadre de sa stratégie d’accompagnement de la mise en œuvre
 La transformation numérique de la fonction ressources humaines a fait l’objet de travaux interministériels menés dans le cadre de deux des cinq chantiers transverses du programme de transformation « Action publique 2022 » : « rénovation du cadre des ressources humaines » et « transformation numérique ». Ces travaux, menés par la DGAFP et la Direction interministérielle du numérique et du système d'information et de communication de l’État (DINSIC), avec l’appui de tous les acteurs concernés par les systèmes d’information de gestion des ressources humaines et paye (SIRH-Paye) ont conduit à l’élaboration d’une stratégie de transformation numérique de la fonction ressources humaines. La feuille de route SIRH à horizon 2022 qui en résulte, adoptée formellement au printemps 2018 s’articule autour de 6 axes : poursuite de la consolidation du socle de gestion des ressources humaines (GRH) basée sur la convergence et la mutualisation ; la dématérialisation des processus et documents, la fluidification des processus, le développement de nouveaux services, une meilleure maitrise et connaissance des compétences et la mise à disposition d’outils décisionnels.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 189 -->
 
 En contrepartie, les systèmes d’information ouvrent de nouvelles perspectives pour simplifier et fluidifier nos processus de gestion, mieux partager et véhiculer les données.
 
@@ -6086,7 +5902,6 @@ Outre leurs missions traditionnelles – notamment en matière de gestion prévi
 Les PFRH seront pleinement mobilisées, en partenariat avec les services ministériels, sur le volet ressources humaines des transformations décidées dans le cadre du programme Action publique 2022, ainsi que sur le chantier d’évolution de l’organisation territoriale des services publics.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 ## 6.4. Une fonction publique exemplaire et respectueuse de la qualité de vie au travail des agents
 
@@ -6113,7 +5928,6 @@ Mis en place pour une période d’expérimentation d’une durée de six ans pa
 Pour les administrations, ce dispositif permet de diversifier les profils des candidats aux concours et de sécuriser les viviers dans certains bassins d’emplois ou secteurs d’activités dans lesquels elles rencontrent des difficultés de recrutement.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 191 -->
 
 Les classes préparatoires intégrées (CPI)
 
@@ -6136,7 +5950,6 @@ Le statut des lanceurs d’alerte
 Les articles 6 à 15 de la loi du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique (dite « Sapin II ») ont établi un cadre juridique protecteur pour les lanceurs d’alerte qui, qu’ils soient privés ou publics, agissent dans un cadre professionnel. Ainsi, l’article 8 impose aux administrations de l’État, aux établissements publics et aux collectivités territoriales d’établir une procédure de recueil des signalements internes (à l’exception des établissements publics de moins de 50 agents ou salariés, et des communes de moins de 10 000 habitants et de leurs établissements publics) pour permettre aux agents publics de procéder à ces signalements. La dénonciation d’une prise illégale d’intérêt peut relever de ce dispositif dont le champ comprend la révélation ou le signalement d’un crime ou d’un délit. Aux termes de l’article 4 du décret n° 2017-564 du 19 avril 2017 relatif aux procédures de recueil des signalements émis par les lanceurs d’alerte au sein des personnes morales de droit public ou de droit privé ou des administrations de l’État, le référent déontologue pourra se voir confier les missions de référent « alerte » prévues à l’article 8 de la loi du 9 décembre 2016 précitée.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 Afin d’accompagner les administrations, la circulaire relative à la procédure de signalement des alertes émises par les agents publics dans le cadre des articles 6 à 15 de la loi du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à l’administration de la vie économique, et aux garanties et protections qui leur sont accordées dans la fonction publique a été publiée le 20 juillet 2018. Cette circulaire rappelle le cadre posé par la loi du 9 décembre 2016 (champ d’application du régime du signalement ; modalités et procédure de signalement) ainsi que les mesures de garantie et de protection des agents lanceurs d’alerte et des agents mis en cause par le signalement.
 
@@ -6163,7 +5976,6 @@ Favoriser l’insertion et la promotion professionnelles des personnes en situat
 Le taux d’emploi de bénéficiaires de l’obligation d’emploi de travailleurs handicapés progresse à nouveau dans le secteur public. Le comité interministériel du handicap (CIH) réuni pour la première fois en format strictement gouvernemental, le 20 septembre 2017, a été l’occasion de définir les grandes lignes d’une politique volontariste d’innovation sociale et d’action en faveur de l’inclusion et de l’amélioration des conditions de vie des personnes en situation de handicap. Parmi les engagements pris et portant sur la fonction publique, figure l’objectif d’accueillir au moins 6 % d’apprentis en situation de handicap dans le secteur public. Dans le prolongement de ce CIH, une concertation relative à la réforme de la politique de l’emploi des personnes handicapées a été ouverte, au niveau interprofessionnel, le 15 février 2018. Commune aux secteurs privé et public, cette concertation est structurée autour des deux principaux axes que constituent d’une part, la redéfinition et la simplification de l’obligation d’emploi des personnes en situation de handicap (OETH) et, d’autre part, la révision et la cohérence de l’offre de service en faveur des personnes en situation de handicap et des employeurs relative au soutien à l’insertion professionnelle et au maintien dans l’emploi. Ce dernier axe comprend un objectif de redynamisation de la politique d’emploi des personnes en situation de handicap dans la fonction publique. Il s’agit de donner une nouvelle impulsion à la politique du handicap au sein des trois versants de la fonction publique afin que le handicap des agents publics ou de leurs proches ne soit plus un frein à la construction de leurs parcours professionnels ou à leur qualité de vie au travail. C’est dans ce contexte qu’une concertation « fonction publique » a été lancée par le secrétaire d’État auprès du ministre de l’Action et des Comptes publics lors de l’assemblée plénière du Conseil commun de la fonction publique du 9 mars 2018. Recrutement de travailleurs handicapés dans certains corps recrutant par la voie de l’ENA
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2019 Rapport sur l’état de la fonction publique et les rémunérations 193 -->
 
 La DGAFP contribue à développer des dispositifs en faveur du recrutement des personnes en situation de handicap dans la fonction publique et ce à tous les niveaux d’emplois. Après avoir recensé auprès des différents ministères les freins au recrutement de travailleurs handicapés au sein de l’encadrement supérieur, la DGAFP a élaboré un décret adaptant les dispositions du droit commun définies par le décret n° 95-979 du 25 août 1995 aux particularités de ces corps. Le décret n° 2017-346 du 17 mars 2017 relatif au recrutement des travailleurs handicapés dans certains corps recrutant par la voie de l’École nationale d’administration (ENA) a ainsi instauré une voie de recrutement spécifique qui s’applique aux corps des administrateurs civils, des administrateurs de la Direction générale de la sécurité extérieure (DGSE), des sous-préfets, des conseillers des affaires étrangères, de l’inspection générale des finances, de l’inspection générale de l’administration du ministère de l’intérieur et de l’inspection générale des affaires sociales.
 
@@ -6182,7 +5994,6 @@ Les enjeux de santé au travail sont étroitement liés aux objectifs d’améli
 La DGAFP accompagne concrètement les employeurs qui agissent pour l’amélioration des conditions de travail. Ainsi, en témoigne la réussite de l’appel à projet dénommé « fonds interministériel pour l’amélioration des conditions de travail – FIACT » piloté par la DGAFP en 2018. Les employeurs publics se sont emparés de ce fonds doté de 1 million d’euros afin de mettre en œuvre plus de 70 projets sur tout le territoire. Ces projets, concertés avec les agents publics, portent sur des domaines très diversifiés : équipement et aménagement d’espace de travail, accompagnement d’équipes, prévention des risques professionnels, prévention des addictions, prévention du risque suicidaire, bien-être au travail. Ils auront des impacts concrets sur l’amélioration des conditions de travail, la santé et la sécurité des agents et accompagnent les transformations en cours ou à venir.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Rapport sur l’état de la fonction publique et les rémunérations PLF 2019 -->
 
 #### Renforcer l’action sociale interministérielle au soutien de la garde d’enfants
 

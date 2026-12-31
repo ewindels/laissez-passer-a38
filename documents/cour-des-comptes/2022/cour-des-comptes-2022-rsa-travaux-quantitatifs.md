@@ -32,7 +32,6 @@ Formation commune à la Cour et aux chambres régionales des comptes relative à
 ## Décembre 2021
 
 <!-- p. 3 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # TABLE DES MATIÈRES
 
@@ -75,7 +74,6 @@ Formation commune à la Cour et aux chambres régionales des comptes relative à
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- sommaire -->
   - 4 L’ACCOMPAGNEMENT DE PÔLE EMPLOI — p. 71
@@ -95,7 +93,6 @@ Formation commune à la Cour et aux chambres régionales des comptes relative à
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # INTRODUCTION
 
@@ -126,7 +123,6 @@ L’évaluation, qui prend en compte l’ensemble des dispositifs d’aides susc
 L’exploitation des données produites au plan national a permis d’apporter des éléments de réponse aux trois premières questions. Concernant la quatrième, elles fournissent des éléments d’analyse relatifs à l’accompagnement professionnel quand il est assuré par Pôle Emploi. Les éléments quantitatifs relatifs à l’accompagnement social pris en charge par les Départements ou leurs délégataires procèdent de l’analyse des bases de données départementales et des travaux menés par les juridictions financières sur des échantillons de contrats d’engagements réciproques : ils figurent dans les neuf cahiers territoriaux et dans leurs annexes.
 
 <!-- p. 7 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # 1 LES CARACTÉRISTIQUES ET LES PROFILS TYPES DES BÉNÉFICIAIRES DU RSA
 
@@ -139,7 +135,6 @@ Au 31 décembre 2018, les caractéristiques des 1,9 millions de personnes béné
 [^1]: 1 Pour faciliter la lecture de ce document, seront appelés « bénéficiaires du RSA » l’ensemble des bénéficiaires du RMI jusqu’au 1er juin 2009, puis du RSA, y compris les bénéficiaires du RSA majoré, à partir de cette date. 2 Cf. Annexe 1
 
 <!-- p. 8 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p008-t107 pages=8 -->
 - **Titre** : Tableau n° 1 : Caractéristiques des foyers allocataires du RSA, fin 2018 (en %)
@@ -173,7 +168,6 @@ Au 31 décembre 2018, les caractéristiques des 1,9 millions de personnes béné
 Ce tableau d’ensemble permet de souligner quelques caractéristiques, et notamment une légère surreprésentation des femmes (54 % contre 51 % dans la population générale), une très forte surreprésentation des personnes seules, sans ou avec personne à charge (avec un poids relatif de 21 points supérieur à son équivalent dans la population générale pour chacune de ces deux catégories), et symétriquement une forte sous-représentation des personnes vivant en couple, y compris avec des enfants à charge. Concernant la répartition par âge, on observe également une surreprésentation à certains âges de la vie, notamment de 25 à 29 ans et de de 30 à 39 ans (+10 points par rapport à la population générale), ce qui est logique compte tenu de l’âge d’éligibilité. Enfin, il faut signaler le nombre important de bénéficiaires dont
 
 <!-- p. 9 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### l’ancienneté dans le dispositif est supérieure à 5 ans (35 % des bénéficiaires sont au RSA depuis au moins 5 ans, et parmi eux, 14 % depuis au moins 10 ans).
 
@@ -348,7 +342,6 @@ Couple avec enfant
 Source : juridictions financières, d’après ENIACRAMS Note de lecture : Les informations disponibles sont uniquement individuelles, pour s’approcher des chiffres par ménages le nombre d’individus en couple a été divisé par 2.
 
 <!-- p. 10 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Concernant la structure par tranche d’âge des bénéficiaires du RSA, la proportion de ceux de 30 ans à 49 ans reste stable de 2007 à 2018. En revanche, la proportion des bénéficiaires de plus de 49 ans augmente (passant de 20 % à 25 %), et la proportion des moins de 30 ans diminue (passant de 27 % à 22 %) entre 2007 et 2018.
 
@@ -611,7 +604,6 @@ Plus de 3 ans
 Source : juridictions financières, d’après ENIACRAMS Précision méthodologique : l’ancienneté est calculée comme la présence ou non dans le dispositif au 31 décembre de chaque année
 
 <!-- p. 11 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ## 1.2 La progression du nombre de bénéficiaires du RSA activité / prime d’activité parmi les bénéficiaires du RSA socle
 
@@ -672,7 +664,6 @@ Cette évolution traduit la progressive montée en charge d’un dispositif comp
 Afin de constituer les profils types des bénéficiaires du RSA, une analyse spécifique a été conduite sur la vague 2017 d’ENIACRAMS, sélectionnée car les vagues les plus récentes ne comprenaient pas toutes les caractéristiques sociodémographiques nécessaires à l’étude. En effet, les informations sur l’emploi, disponible dans la base Panel tous salariés (avant 2017) et dans la base Panel tous actifs (pour l’année 2017), ne sont pas encore disponibles pour l’année 2018. Ce panel a été affiné pour ne conserver que la population des bénéficiaires du RSA, ainsi que les individus appartenant au champs de la base EDP3 (Échantillon démographique permanent). Cette deuxième condition était nécessaire car la connaissance du niveau de diplôme par individu fait défaut dans ENIACRAMS. Au total, l’identification des profils types est réalisée à partir d’un échantillon de 15 814 individus.
 
 <!-- p. 12 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 À partir de cet échantillon deux méthodes statistiques ont été mobilisées. En premier lieu, une analyse factorielle4 avec des données mixtes pour transformer les variables catégorielles et en second lieu, une classification ascendante hiérarchique pour constituer des « clusters », dont sont déduits les profils types de bénéficiaires. Ces derniers ont été déterminés en s’appuyant sur cinq caractéristiques sociodémographiques :
 
@@ -687,7 +678,6 @@ Afin d’obtenir davantage d’explications et de détails sur la composition de
 [^3]: 3 L'échantillon démographique permanent (EDP) est un panel sociodémographique créé en 1968 par l’INSEE dans le but d’étudier notamment les comportements et trajectoires sociodémographiques (fécondité, mortalité, nuptialité), la mobilité géographique, la mobilité professionnelle et sociale… Pour plus d’informations : https://www.insee.fr/fr/metadonnees/source/serie/s1166 4 L’analyse factorielle est un ensemble de techniques descriptives visant à résumer l’information contenue dans un grand nombre de variables dans le but de faciliter l’interprétation des corrélations existantes entre elles. 5 Cf. Annexe 4 La composition détaillée des clusters. 6 Cf. Annexe 3
 
 <!-- p. 13 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 \3. L’indicateur « Global » renseigne sur la proportion de la BRSA partageant la modalité renseignée à gauche dans l’ensemble de notre échantillon. Exemple, dans le profil type 1, la première ligne informe que 26,22 % des individus de l’ensemble de notre échantillon (c’est-à-dire les 15 814 individus) sont en couple. 4. L’indicateur « p. value » détermine si la proportion de personnes qui répondent à une caractéristique dans le profil type est significativement différente de la proportion de personnes qui répondent à cette caractéristique dans l’ensemble de l’échantillon. On note l’hypothèse H0 comme étant « proportion dans le profil type = proportion dans l’ensemble de l’échantillon ». En d’autres termes, cette p.value est l’erreur minimale que l’on est prêt à faire. Il est usuel de considérer un seuil de significativité à 5 %. Si la p. value est supérieure à 5 % alors on ne rejette pas H0. En revanche, si la p. value est inférieure à 5 %, on rejette l’hypothèse H0, le résultat dans le profil type est significativement différent de celui dans l’ensemble de l’échantillon. Exemple, dans le profil type 1, la p.value de la première ligne est inférieur à 5 %. On rejette H0. La proportion d’individus en couple dans ce profil type est significativement différente de celle pour l’ensemble des individus de l’échantillon.
 
@@ -706,7 +696,6 @@ Afin d’obtenir davantage d’explications et de détails sur la composition de
 Ce groupe de bénéficiaires du RSA ne contient que des individus en couple et sans diplôme. Sur l’ensemble de l’échantillon, 61 % des individus en couple appartiennent à ce cluster. 80 % de ces bénéficiaires du RSA ont des enfants à charge. En revanche, dans l’intégralité du panel seul un peu moins d’un bénéficiaire sur deux a un enfant à charge. Il est observé une plus forte concentration de bénéficiaires étranger car sur 100 bénéficiaires de nationalité étrangère, 30 appartiennent à ce cluster. Cette proportion est beaucoup plus importante que dans l’ensemble du panel (11 %).
 
 <!-- p. 14 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p014-t090 pages=14 -->
 | Profil-type 2 | : 22% de l’échantillon › Cla/Mod | : 22% de l’échantillon › Mod/Cla | Global | p.value |
@@ -737,7 +726,6 @@ Les femmes avec enfant ont également tendance à percevoir le RSA sur de longue
 Ce groupe est constitué exactement des bénéficiaires du panel ayant un diplôme équivalent à un CAP ou à un BEP, par conséquent 100 % d’entre eux sont diplômés. La moitié des individus de cette classe sont également inscrits à Pôle emploi. Une légère surreprésentation de bénéficiaires de nationalité française est observée par rapport à l’ensemble du panel (93 % des individus du profil type 3 contre 89 % des individus du panel).
 
 <!-- p. 15 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p015-t090 pages=15 -->
 | Profil-type 4 : 20% de l’échantillon | Profil-type 4 : 20% de l’échantillon › Cla/Mod | Profil-type 4 : 20% de l’échantillon › Mod/Cla | Global | p.value |
@@ -769,7 +757,6 @@ Ce profil type est exactement constitué des bénéficiaires du panel ayant un d
 - les personnes résidant en zone rurale (21 %) ;
 
 <!-- p. 16 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 - les bénéficiaires de moins de 25 ans (3 %) ;
 - les bénéficiaires entre 25-29 ans (12 %) ;
@@ -826,7 +813,6 @@ Les bénéficiaires du RSA avec un faible niveau d’études ont des caractéris
 Les bénéficiaires du RSA résidant dans une commune rurale sont davantage de nationalité française (96 % contre 89 %), ils sont depuis moins longtemps allocataires, les bénéficiaires avec moins d’un an d’ancienneté étant surreprésentés (25 % contre 21 %) et ceux avec plus de 10 ans sont sous-représentés (12 % contre 16 %) dans cette sous-population.
 
 <!-- p. 17 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Les bénéficiaires du RSA de moins de 25 ans sont davantage des femmes (86 % de femmes contre 54 % pour les bénéficiaires en général), des personnes avec enfant(s) (91 % des bénéficiaires de moins de 25 ans ont des enfants contre 48 % pour l’ensemble des bénéficiaires du RSA), des personnes sans emploi (91 % sans emploi contre 84 % parmi les bénéficiaires du RSA), avec un niveau de formation faible (BEPC, CEP, aucun diplôme) (68 % contre 54 %) et de nationalité française (97 % contre 93 %).
 
@@ -881,7 +867,6 @@ Il n’y a pas de caractéristiques qui ressortent parmi les bénéficiaires du 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p018-t309 pages=18 -->
 |  |  | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans | Senior de 60 ans ou plus | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA de 10 ans ou plus | BRSA | Population générale entre 15 et 64 ans7 |
@@ -918,7 +903,6 @@ Il n’y a pas de caractéristiques qui ressortent parmi les bénéficiaires du 
 [^7]: 7 Les chiffres proviennent d’études de l’INSEE : sexe, tranche d’âge, nationalité, niveau de formation, lieu de résidence
 
 <!-- p. 19 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p019-t086 pages=19 -->
 |  |  | Jeune de moins de 25 ans | Jeune entre 25 et 29 ans | Senior de 60 ans ou plus | Ancienneté dans le RSA entre 5 et 10 ans | Ancienneté dans le RSA de 10 ans ou plus | BRSA | Population générale entre 15 et 64 ans7 | Population générale entre 15 et 64 ans7 |
@@ -1070,7 +1054,6 @@ Pas de réponse
 Source : juridictions financières, d’après BMS 2018
 
 <!-- p. 20 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Ces considérations relatives aux caractéristiques de ces deux sous-populations de bénéficiaires (les moins de 30 ans et les plus âgés ou les plus anciens dans le dispositif) se retrouvent très largement dans les autres caractéristiques observées dans l’enquête BMS. C’est par exemple le cas pour les difficultés de santé considérées comme difficilement compatibles avec une activité professionnelle. Plus de la moitié des bénéficiaires âgés de 60 ans et plus ou affichant une ancienneté supérieure à 5 ans dans le dispositif déclarent souffrir d’un problème de santé ou d’un handicap qui les entrave dans l’exercice d’une activité professionnelle normale.
 
@@ -1155,7 +1138,6 @@ Oui (BRSA génréral)
 Source : juridictions financières, d’après BMS 2018
 
 <!-- p. 21 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # 2 RSA ET PAUVRETÉ
 
@@ -1172,7 +1154,6 @@ Les deux méthodes de mesure de la pauvreté sont utilisées dans la suite des t
 En 2018, le taux de personnes bénéficiaires du RSA en situation de pauvreté monétaire à 60 % du revenu médian est de 66 %, contre 14,8 % pour la population générale. Cet écart est très stable dans le temps : le nombre de bénéficiaires du RSA concernés par la pauvreté monétaire a toujours été au moins 4,5 fois plus important que dans la population générale. Ce rapport est par ailleurs identique, quel que soit le seuil de pauvreté monétaire considéré (à 40%, 50% ou 60% du revenu médian).
 
 <!-- p. 22 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 10 : Évolution du taux d’individus en situation de pauvreté monétaire
 
@@ -1225,7 +1206,6 @@ L’analyse de l’évolution de l’intensité de la pauvreté montre une situa
 En d’autres termes, les personnes bénéficiaires du RSA et pauvres par référence au seuil de pauvreté à 40 % du revenu médian le sont nettement moins que les personnes qui sont dans la même situation de pauvreté mais qui ne bénéficient pas du RSA. Le différentiel entre les deux est important, de l’ordre de 10 points en 2018.Cette inversion suggère que le fait de percevoir le RSA, s’il ne permet pas d’éviter les situations de pauvreté pour ses bénéficiaires, les protège en revanche relativement efficacement de la grande pauvreté, et réduit de manière significative l’intensité de la pauvreté.
 
 <!-- p. 23 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 11 : Évolution de l’intensité de la pauvreté
 
@@ -1264,7 +1244,6 @@ Source : Cour des comptes d’après ERFS Champ : France métropolitaine, indivi
 Concernant le taux de pauvreté, quatre types de publics sont plus touchés que la moyenne des bénéficiaires du RSA. Il s’agit des femmes seules avec enfants, des étrangers, des jeunes de moins de 25 ans et des résidents de QPV. Ces quatre catégories sont affectées par des taux de pauvreté supérieurs à 70 %. Les bénéficiaires disposant d’un faible niveau de diplôme sont également plus souvent touchés avec un taux de pauvreté de 67 %.
 
 <!-- p. 24 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 12 : Taux de pauvreté des BRSA selon les profils types
 
@@ -1304,7 +1283,6 @@ L’intensité de la pauvreté n’est pas forcément plus forte pour les catég
 Enfin la caractéristique la plus déterminante en matière d’intensité de la pauvreté parmi celles étudiées est liée à l’âge des bénéficiaires : les personnes âgées de plus de 60 ans souffrent d’une intensité de la pauvreté très supérieure à la moyenne des BRSA.
 
 <!-- p. 25 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 13 : Intensité de pauvreté des BRSA selon les profils types
 
@@ -1343,7 +1321,6 @@ Source : Cour des comptes d’après ERFS 2018 Champ : France métropolitaine, i
 Pour mieux apprécier l’impact du RSA sur le niveau de pauvreté des ménages et sur leur niveau de revenu disponible, des regroupements ont été opérés parmi les bénéficiaires du RSA en fonction du poids du RSA dans leurs revenus. Quatre tranches ont ainsi été définies, conformément au graphique et au tableau ci-après, qui montrent que les prestations d’aides sociales prennent le relais dans les revenus des ménages quand le niveau de revenu déclaré diminue. En pratique, dans la catégorie de ménages pour laquelle le RSA représente au moins 50 % du revenu déclaré, il constitue en réalité 64 % de leur revenu disponible (et les allocations logements pèsent pour 24 % du revenu disponible de ces foyers d’allocataires).
 
 <!-- p. 26 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 14 : Décomposition du revenu disponible en fonction de la part du RSA dans le total
 
@@ -1395,7 +1372,6 @@ Source : Cour des comptes d’après ERFS 2018 Champ : France métropolitaine, i
 La distinction des personnes bénéficiaires du RSA selon qu’ils perçoivent ou non la prime d’activité montre également une forte sensibilité de la composition du revenu des bénéficiaires à cette dimension. Pour les bénéficiaires du RSA seuls, l’allocation représente plus de 50 % des revenus pour 36 % d’entre eux. Ce chiffre tombe à 9 % des bénéficiaires qui bénéficient de la prime d’activité.
 
 <!-- p. 27 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 15 : Répartition des BRSA suivant la part du RSA dans le revenu disponible
 
@@ -1462,7 +1438,6 @@ Source : Cour des comptes d’après ERFS 2018 Champ : France métropolitaine, i
 Le tableau n°3 présente le niveau de pauvreté (à travers les indicateurs de taux de pauvreté, d’intensité de la pauvreté et de niveau de vie, pour chacun des trois seuils de pauvreté à 40 %, 50 % et 60 % concernant les deux premiers) pour les ménages (population générale), les bénéficiaires du RSA, les bénéficiaires du RSA seul, les bénéficiaires de la prime d’activité seule et enfin les bénéficiaires du RSA en fonction de la part que représente l’allocation dans leur revenu (en quatre tranches, cf. supra).
 
 <!-- p. 28 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p028-t187 pages=28 -->
 - **Titre** : Tableau n° 3 : Niveau de vie
@@ -1489,7 +1464,6 @@ Cette analyse met en lumière que le taux de pauvreté à 60 % des allocataires 
 Si le taux de la pauvreté monétaire est surtout réduit pour la grande pauvreté à 40 % du revenu médian, la réduction de l’intensité de la pauvreté que permet le RSA est en revanche très visible dès le seuil de pauvreté à 50 % du revenu médian. L’intensité de la pauvreté est en effet de près de 32 % au seuil à 60 % mais elle chute à 18,8 % au seuil à 50 % et à 14,1 % au seuil à 40 % pour les personnes dont les revenus disponibles sont composés à plus de 50 % de l’allocation RSA.
 
 <!-- p. 29 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 2.1.4 La trajectoire des bénéficiaires du RSA au sein de la pauvreté monétaire
 
@@ -1504,7 +1478,6 @@ Note de lecture : Sur chacun des graphiques représentés, appelés tapis, il y 
 [^8]: 8 Cf. Annexe 5 9 Dans cette partie, la pauvreté monétaire est définie par rapport au seuil de 60 % du revenu médian.
 
 <!-- p. 30 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Cette analyse permet d’identifier trois groupes de trajectoires :
 
@@ -1549,7 +1522,6 @@ Cette analyse permet d’identifier trois groupes de trajectoires :
 En propos liminaire, il faut préciser que plus de la moitié des bénéficiaires du RSA ou du RSA et de la prime d’activité ne sont pas en situation de pauvreté monétaire. Par ailleurs, cet exercice d’analyse met en évidence que les personnes qui ont été bénéficiaires du RSA sur la période sont beaucoup plus susceptibles d’être concernées par la situation de pauvreté monétaire que les individus qui ne sont pas au RSA : 17 % d’entre eux sont concernés continûment sur la période et appartiennent au groupe 3 (contre seulement 3 % des personnes qui n’ont pas été bénéficiaires du RSA), tandis que 27 % d’entre eux font des aller-et-retours dans la situation de pauvreté monétaire et appartiennent au groupe de trajectoire n°3 (contre seulement 5 % pour les personnes qui n’ont pas été bénéficiaires du RSA).
 
 <!-- p. 31 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Pour le reste, et si on considère l’ensemble des personnes de l’échantillon en retirant le filtre permettant de cibler les bénéficiaires du RSA, une série de constats apparaît :
 
@@ -1576,7 +1548,6 @@ Afin de pouvoir resserrer l’analyse sur la population des bénéficiaires du R
 Les séquences obtenues sont présentées dans les diagrammes en tapis ci-après.
 
 <!-- p. 32 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 18 : Parcours dans le dispositif RSA et la pauvreté en conditions de vie (tapis)
 
@@ -1595,7 +1566,6 @@ RSA et pas touchés par la pauvreté monétaire sur la période d’étude - 79 
 - groupe 4 : cet ensemble regroupe des individus qui restent dans le dispositif RSA et qui sont souvent en situation de pauvreté monétaire - 2 % de l’échantillon.
 
 <!-- p. 33 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Tableau n° 5 : Caractéristiques des individus appartenant à chacune des quatre classes de
 
@@ -1643,7 +1613,6 @@ Les personnes diplômées (niveau Bac et plus) sont surreprésentées dans le gr
 Enfin les familles monoparentales sont fortement sous-représentées dans le groupe 1 et surreprésentées dans les 3 autres types de parcours : 23 % des familles monoparentales sont dans le groupe 2, alors que celui-ci représente 12 % de la cohorte. Le fait d’être en couple (avec ou sans enfants) conduit à l’inverse beaucoup plus fréquemment dans le groupe 1. On observe également une surreprésentation des personnes seules dans le groupe de ceux qui alternent RSA et pauvreté monétaire.
 
 <!-- p. 34 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ## 2.2 RSA et pauvreté en conditions de vie
 
@@ -1691,7 +1660,6 @@ L’analyse de la pauvreté en condition est réalisée à partir de l’exploit
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Source : Cour des comptes d’après SRCV
 
@@ -1708,7 +1676,6 @@ Outre les différentes privations, il est possible d’observer, au sein de la p
 [^10]: 10 Le taux de pauvreté en condition de vie calculé via l’enquête BMS 2018 de la DREES est de 68%. L’échantillon des bénéficiaires du RSA interrogés est plus grand et le périmètre de BMS est différent (l’enquête BMS inclut les ménages hors logement ordinaire et les départements d’outre-mer). 11 La différence de proportion est significative si la p.value est inférieur à 0.05.
 
 <!-- p. 36 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Tableau n° 7 :  Les différences entre les bénéficiaires du RSA dits « pauvres » en conditions de vie et
 
@@ -1764,7 +1731,6 @@ Les femmes bénéficiaires du RSA sont davantage pauvres en condition de vie. En
 Concernant la situation vis-à-vis de l’emploi, 43 % des bénéficiaires du RSA sont au chômage et 34 % occupent un emploi. Les bénéficiaires du RSA occupant un emploi sont moins pauvres, en effet 38 % des bénéficiaires non pauvres occupent un emploi, alors que 30 % des bénéficiaires pauvres occupent un emploi. Les personnes au chômage et les inactifs sont surreprésentés parmi les bénéficiaires du RSA pauvres. Plus précisément, au niveau du type d’emploi, 32 % des bénéficiaires sont des employés et 20,8 % des ouvriers. Ces deux CSP sont également les plus concernées par la pauvreté en conditions de vie. En effet, 37 % des employés percevant le RSA sont pauvre en conditions de vie (26,7 % non pauvres), tout comme 24,6 % des ouvriers (16,8 % non pauvres).
 
 <!-- p. 37 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 2.2.2 L’évolution de la pauvreté en conditions de vie
 
@@ -1810,7 +1776,6 @@ Autres
 Sources : Cour des comptes d’après SRCV
 
 <!-- p. 38 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 2.2.3 Le parcours des bénéficiaires du RSA et/ou de la prime d’activité au sein de la pauvreté en conditions de vie
 
@@ -1837,7 +1802,6 @@ Les travaux effectués permettent d’identifier trois trajectoires types au sei
 [^12]: 12 Cf. Annexe 5
 
 <!-- p. 39 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 - Le deuxième groupe est composé majoritairement de personnes demeurant dans une situation de pauvreté en conditions de vie, avec quelques sorties ponctuelles de la pauvreté. A minima, ils ont été au moins trois années sur les cinq observées en situation de pauvreté. Ce groupe représente 7 % de l’échantillon. Une légère hausse des sorties est observée sur les années 2017 et 2018.
 
@@ -1883,7 +1847,6 @@ Parmi l’ensemble des individus au RSA et/ou percevant la PPA de l’échantill
 Les familles monoparentales, les personnes seules, les individus sans diplômes et de nationalité étrangères (UE ou or UE) sont surreprésentés dans les groupes 2 et 3 ; c’est-à-dire alternant des phases de pauvreté en conditions de vie ou de non pauvreté (à dominante
 
 <!-- p. 40 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 « pauvre » dans le groupe 2 et non « pauvre » dans le groupe 3). En effet, les personnes composant une famille monoparentale sont 19 % à se situer dans le groupe 2, or ce groupe ne représente que 7 % de l’échantillon. Autre exemple, parmi l’ensemble des non diplômés de notre échantillon, 22 % se situent dans la classe 3 qui concentre quant à elle 15 % de l’échantillon.
 
@@ -1908,7 +1871,6 @@ Source : Cour des comptes, d’après SRCV Note de lecture : Sur chacun des grap
 L’analyse permet de constituer trois groupes :
 
 <!-- p. 41 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 - Le premier groupe concentre 88 % des personnes suivies. Il est majoritairement constitué d’individus non bénéficiaires du RSA et non pauvres en conditions de vie.
 
@@ -1965,7 +1927,6 @@ L’analyse permet de constituer trois groupes :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 L’analyse des caractéristiques sociodémographiques des trois groupes constitués par l’analyse de séquence permet de dresser les constats suivants :
 
@@ -2002,7 +1963,6 @@ Une personne est considérée comme étant au RSA une année donnée si elle a p
 Afin de constituer l’échantillon, seuls les majeurs suivis pendant au moins quatre ans entre 2011 et 2018 dans l’enquête SRCV ont été sélectionnés, ce qui représente 31 801 individus. Les bénéficiaires du RSA représentent quant à eux 757 individus, soit 2 % de l’échantillon.
 
 <!-- p. 43 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Tableau n° 10 : Niveau de vie mensuels et privations liées aux conditions de vie pour les bénéficiaires
 
@@ -2025,7 +1985,6 @@ En toute logique, plus le bénéficiaire est ancien dans le dispositif RSA, plus
 Ces analyses suggèrent fortement un effet cumulatif qui aggrave les situations de pauvreté quand les individus sont plus longtemps exposés au RSA.
 
 <!-- p. 45 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # 3 RSA ET ACCÈS À L’EMPLOI
 
@@ -2086,7 +2045,6 @@ Oui
 Source : juridictions financières, d’après ENIACRAMS
 
 <!-- p. 46 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Parmi les bénéficiaires du RSA en emploi salarié, 2 % sont agriculteurs ou artisans, commerçant, chefs d’entreprise, 56 % sont employé, 32 % ouvriers et 10 % sont cadres ou ont une profession intermédiaire.
 
@@ -2131,7 +2089,6 @@ Les femmes se trouvent davantage sans emploi que les hommes. En effet la proport
 Les facteurs de distinction les plus importants sur le fait d’être en emploi sont le niveau d’étude et l’ancienneté dans le RSA.
 
 <!-- p. 47 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 24 :  Caractéristiques de BRSA suivant leur situation dans l’emploi au 31/12/2017
 
@@ -2253,7 +2210,6 @@ En emploi
 Source : juridictions financières, d’après ENIACRAMS 2017
 
 <!-- p. 48 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ## 3.2 Le devenir des bénéficiaires du RSA : suivi d’une cohorte de nouveaux bénéficiaires
 
@@ -2275,7 +2231,6 @@ Deux études de trajectoires ont été menées à partir de cette cohorte. La m�
 [^13]: 13 Cf. Annexe 5
 
 <!-- p. 49 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 3.2.1 Étude de trajectoire : RSA et sortie du dispositif
 
@@ -2320,7 +2275,6 @@ Graphique n° 26 : Parcours dans le RSA en fonction de deux évènements (tapis)
 Note de lecture : chacun des graphiques est constitué d’un empilement de lignes. Chaque ligne représente un individu, dont les situations successives, année après année, sont figurées par les couleurs. Les abscisses correspondent à l’année de suivi (de 1 à 7). En ordonnées est rappelé le nombre d’individus dont la trajectoire est représentée (7 684 dans le premier graphique en haut à gauche par exemple). Les 5 classes identifiées ici correspondent aux 5 types de trajectoires qui ressortent de l’analyse. Source : juridictions financières, d’après ENIACRAMS
 
 <!-- p. 50 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 L’analyse de séquence permet d’identifier cinq trajectoires-types au sein de la cohorte.
 
@@ -2343,7 +2297,6 @@ Graphique n° 27 :  Parcours dans le RSA en fonction de deux évènements (chron
 Note de lecture : Sur chacun des graphiques, les ordonnées représentent la proportion d’individus appartenant à chacun des états (ici RSA ou non RSA). Les abscisses correspondent à l’année de suivi (de 1 à 8). A titre d’exemple, au sein de la classe 1, la première année, 100 % de la cohorte est bénéficiaire du RSA (barre violette). La deuxième année, un peu plus de 80 % de la cohorte continue de percevoir ce minimum social. Au bout de huit années, cette proportion est équivalente. Source : juridictions financières, d’après ENIACRAMS
 
 <!-- p. 51 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 On observe :
 
@@ -2399,7 +2352,6 @@ Les caractéristiques sociodémographiques des individus présents dans les diff
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p052-t085 pages=52 -->
 | Non 82% Oui 18% | 79% 21% | 82% 18% | 83% 17% | 84% 16% | 81% 19% |
@@ -2456,7 +2408,6 @@ Source : juridictions financières, d’après ENIACRAMS
 Une analyse de trajectoire complémentaire est réalisée afin d’observer deux critères supplémentaires : le fait d’être bénéficiaire de la PPA et, au sein des sorties du RSA et de la PPA, le fait d’être en emploi ou non. Cinq situations peuvent donc se présenter :
 
 <!-- p. 53 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 - Être bénéficiaire du RSA uniquement (en rouge ci-dessous) ;
 
@@ -2520,7 +2471,6 @@ RSA
 Au niveau individuel, 60 % des personnes suivies ont été en emploi au moins une fois au cours de la période, c’est-à-dire, avec les critères employés ici, au moins une fois à la PPA ou au moins une fois sorti en emploi du périmètre du RSA et de la PPA.
 
 <!-- p. 54 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 30 :  Répartition des BRSA suivant les états connus lors de la période de suivi
 
@@ -2576,7 +2526,6 @@ Graphique n° 31 :  Parcours dans le RSA en fonction de cinq évènements (tapis
 Note 1 de lecture : PPA = Prime d’activité (ou RSA Activité avant 2016), RSA + PPA = Cumul RSA et prime d’activité, RSA = RSA uniquement, Emploi = sortie du RSA et en emploi, et Sortie = sortie du RSA et sans emploi. Note 2 de lecture : Sur chacun des graphiques représentés à gauche (tapis), il y a autant de lignes que d’individus (axe des ordonnées). Les abscisses correspondent à l’année de suivi (de 1 à 8). Les 6 Classes identifiées ici correspondent aux 6 types de trajectoires qui ressortent de l’analyse. Note 3 de lecture : Sur chacun des graphiques représentés à droite (chronogrammes), les ordonnées représentent la proportion d’individus appartenant à chacun des états (ici ceux présentés dans la note 1). Les abscisses correspondent à l’année de suivi (de 1 à 8). Les 6 Classes identifiées ici correspondent aux 6 types de trajectoires qui ressortent de l’analyse. Source : juridictions financières, d’après ENIACRAMS
 
 <!-- p. 55 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Six trajectoires types peuvent être mises en évidence grâce aux méthodes d’analyse de séquences :
 
@@ -2641,7 +2590,6 @@ Dans cette typologie, les caractéristiques sociodémographiques par classe sont
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p056-t085 pages=56 -->
 |  |  |  |  |  |  |  |  |
@@ -2781,7 +2729,6 @@ Source : juridictions financières, d’après ENIACRAMS
 [^25]: 25 ans
 
 <!-- p. 57 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 3.2.2.3 Les trajectoires de sortie les plus fréquentes
 
@@ -2840,7 +2787,6 @@ Les sorties vers l’emploi : 4 259 individus de la cohorte sortent vers l’emp
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Les sorties vers l’emploi ou la PPA : 8 513 individus de la cohorte sortent vers l’emploi ou la PPA (i.e ces individus sont en emploi ou PPA lors de la dernière année de suivi).
 
@@ -2895,7 +2841,6 @@ Les sorties vers la PPA seule : 4 254 individus de la cohorte sortent vers la PP
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Les sorties sans emploi : 5 987 individus de la cohorte sortent sans emploi (i.e ces individus ne sont ni au RSA ni PPA et sans emploi lors de la dernière année de suivi)
 
@@ -2944,7 +2889,6 @@ Les changements de situation familiales et l’entrée dans l’AAH au moment de
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ## 3.3 Les sorties du RSA : étude descriptive
 
@@ -3023,7 +2967,6 @@ Graphique n° 34 : Taux de sortie du RSA suivant l'ancienneté
 Source : juridictions financières, d’après ENIACRAMS Champs : Individus âgés de 16 à 64 ans au 31 décembre de chaque année (année de sortie du dispositif) Note de lecture : Pourcentage de BRSA au 31/12/2017 qui n’étaient plus / étaient toujours dans le dispositif au 31/12/2018 suivant leur ancienneté dans le dispositif au 31/12/2017
 
 <!-- p. 61 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 35 : Taux de sortie du RSA suivant le profil type
 
@@ -3084,7 +3027,6 @@ Les BRSA entre 30 et 49 ans sont les BRSA avec le plus de chance de sortir du RS
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p062-t085 pages=62 -->
 |  |  |  |  |  |  |
@@ -3129,7 +3071,6 @@ Une personne est considérée comme étant en emploi un mois donné si, pendant 
 [^14]: 14 Les individus de l’ENIACRAMS nés entre le 5 et 14 octobre d’une année impaire ne sont pas couverts dans le panel Tous actifs, ainsi ces individus n’ont pas été pris en compte.
 
 <!-- p. 63 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 3.4.1 Les situations dans l’emploi
 
@@ -3186,7 +3127,6 @@ Effectif Pourcentage 5643 59 5493 57 2171 23 1507 16
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p064-t086 pages=64 -->
 |  | Effectif | Pourcentage |
@@ -3255,7 +3195,6 @@ Note de lecture (Déciles) : Au moins 20% des individus ont été en emploi pend
 [^0]: 0 mois
 
 <!-- p. 65 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 38 :  Répartition des durée d’emploi cumulée
 
@@ -3335,7 +3274,6 @@ Graphique n° 38 :  Répartition des durée d’emploi cumulée
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Précisions méthodologiques : le niveau de chômage dans le département de résidence est défini par comparaison avec le taux de chômage national : Élevé : supérieur ou égal à 1,3 fois le taux de chômage national ; Moyen plus : entre 1,15 et 1,30 ; Moyen : entre 0,85 et 1,15 ; Moyen moins : entre 0,7 et 0,85 ; Faible : inférieur à 0,7 Source : juridictions financières, d’après ENIACRAMS et INSEE
 
@@ -3366,7 +3304,6 @@ Seuls 26 % des individus de l’échantillon sont restés en emploi continument 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 3.4.2.4 Nombre de transitions
 
@@ -3413,7 +3350,6 @@ Les types de parcours des personnes sorties au moins deux ans du dispositif, son
 [^15]: 15 Cf. Annexe n°5.
 
 <!-- p. 68 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 41 : Parcours dans le l’emploi des bénéficiaires du RSA sortis au moins deux ans du
 
@@ -3444,7 +3380,6 @@ Tableau n° 21 :  Caractéristiques des individus de chaque classe
 Caractéristiques Global Classe 1 Classe 2 Classe 3 Classe 4 Classe 5 p-value
 
 <!-- p. 69 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p069-t085 pages=69 -->
 | Sans En emploi emploi › Age (Année 0) Moins de 25 ans Entre 25 et 29 ans Entre 30 et 39 ans Entre 40 et 49 ans 50 ans et plus › Situation familiale (Année 0) Célibataire avec enfant Célibataire sans enfant Couple avec enfant Couple sans enfant › Situation familiale (Année 5) Célibataire avec enfant Célibataire sans enfant Couple avec enfant Couple sans enfant › Diplôme (Année 5) Bac+2 ou plus Bac CAP, BEP BEPC, CEP, aucun diplôme | Sans En emploi emploi › 8% 23% 33% 23% 13% › 29% 36% 29% 7% › 22% 32% 39% 7% › 9% 14% 29% 47% | Sans En emploi emploi › 8% 18% 30% 24% 21% › 24% 33% 35% 8% › 16% 34% 41% 10% › 6% 11% 28% 55% | Sans En emploi emploi › 7% 26% 34% 23% 9% › 33% 34% 26% 6% › 26% 28% 40% 6% › 15% 17% 29% 40% | En emploi (dernières années) › 11% 26% 38% 20% 5% › 30% 34% 30% 7% › 24% 26% 43% 6% › 9% 17% 33% 41% | En emploi (premières années) › 8% 25% 35% 21% 10% › 28% 43% 22% 6% › 21% 42% 31% 5% › 6% 15% 30% 49% | En emploi (milieu de a période) › 10% 27% 34% 21% 8% › 31% 38% 24% 7% › 25% 32% 37% 6% › 10% 15% 30% 46% | En emploi (milieu de a période) | En emploi (milieu de a période) › <0,001 |
@@ -3463,7 +3398,6 @@ Caractéristiques Global Classe 1 Classe 2 Classe 3 Classe 4 Classe 5 p-value
 Précisions méthodologiques : le niveau de diplôme et la nationalité sont des informations provenant de l’EDP. Cette base de données n’est disponible que pour 2016 et 2017, c’est pour cela qu’on ne regarde ces informations uniquement pour la dernière année de suivi. De plus, le champ de l’EDP et de l’ENIACRAMS ne sont pas exactement les mêmes. Ainsi, sur une population étudiée de 12324 individus, la nationalité est connue pour 5044 (41 %) et le niveau de diplôme pour 4342 (35 %). Note : la p.value n’est ici pas retranscrite mais elle est inférieure à 0,001 pour chacune des sept variables, ce qui indique que la valeur des groupes est bien différente de la valeur globale. Source : juridictions financières, d’après ENIACRAMS
 
 <!-- p. 70 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 42 :  Répartition des profils types de BRSA dans les groupes de trajectoire
 
@@ -3502,7 +3436,6 @@ Classe 5
 Source : juridictions financières, d’après ENIACRAMS
 
 <!-- p. 71 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # 4 L’ACCOMPAGNEMENT DE PÔLE EMPLOI
 
@@ -3519,7 +3452,6 @@ Les données contiennent les principales informations individuelles nécessaires
 Il n’y a pas de différence significative entre la proportion d’homme ou de femme BRSA ou non BRSA inscrits à Pôle emploi. En revanche, il y a des différences significatives pour la situation familiale, le niveau d’étude et le type d’accompagnement. En effet, les BRSA sont davantage célibataires avec des enfants, et il y a moins de personnes en couple parmi les BRSA. Au niveau de l’âge, 2,4 % des BRSA ont moins de 25 ans contre 12 % pour les non BRSA. Il y a plus de personnes avec un niveau de formation faible (niveau Bac ou moins) ou sans formation parmi les BRSA. Un tiers des demandeur d’emploi non BRSA sont en accompagnement « suivi » contre 14 % pour les BRSA. Pour l’accompagnement global, 5,3 % des BRSA bénéficient de cet accompagnement contre moins d’un pourcent pour les non BRSA.
 
 <!-- p. 72 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p072-t107 pages=72 -->
 - **Titre** : Tableau n° 22 :  Caractéristiques des BRSA et des non BRSA inscrits chez Pôle emploi (2019)
@@ -3550,7 +3482,6 @@ Ces caractéristiques des BRSA sont relativement stables dans le temps, en parti
 l’apparition du « global » corrélativement à la baisse du « renforcé » à due concurrence.
 
 <!-- p. 73 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 43 :  Évolution des caractéristiques des BRSA inscrits chez Pôle emploi de 2014 à 2019
 
@@ -3654,7 +3585,6 @@ Autre
 Source : juridictions financières, d’après FH
 
 <!-- p. 74 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ## 4.2 Le devenir des BRSA inscrits à Pôle emploi : étude d’une cohorte
 
@@ -3673,7 +3603,6 @@ Grâce à une analyse de séquences, sept grands types de trajectoires, représe
 - Les groupes 5, 6 et 7 correspondent à des sorties plus lentes (28 % des effectifs). Dans la classe 5 (12 % de la cohorte), les bénéficiaires du RSA sont surtout en « guidé » et dans la classe 7 en « renforcé » (10 % des effectifs). Dans la classe 6 (6 % des effectifs), ils bénéficient essentiellement d’un accompagnement « suivi », pour certains précédé d’un accompagnement de type « guidé ».
 
 <!-- p. 75 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 44 : Tapis des sept types de trajectoires
 
@@ -3684,7 +3613,6 @@ Graphique n° 45 : Chronogrammes des sept types de trajectoires
 Source : juridictions financières, d’après FH
 
 <!-- p. 76 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Plus précisément, les classes se différencient nettement sur le critère de rapidité de sortie : entre 65 % et 75 % des individus des classe 1 à 3 sortent des listes de Pôle emploi en moins d’un an ; dans les classes 4 à 7, la rapidité de sortie est supérieure à 2 ans dans 75 % à 90 % des cas, et supérieure à trois ans dans 45 à 55 % des cas.
 
@@ -3737,7 +3665,6 @@ Graphique n° 47 :  Modalités d’accompagnement principales au sein des classe
 Précisions méthodologiques : quand une personne change de type d’accompagnement lors de son parcours, son type d’accompagnement « principal » est défini ici comme le plus long. Source : juridictions financières, d’après FH
 
 <!-- p. 77 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 4.2.2 Les caractéristiques des BRSA suivant leur trajectoire
 
@@ -3783,7 +3710,6 @@ Les classes 1 et 7, essentiellement en « renforcé », sont caractérisés par 
 Les BRSA de la classe 3 (groupe le plus nombreux, essentiellement du « guidé » en sortie rapide) ne se démarquent pas, les pourcentages de cette classe sont très proches des pourcentages globaux. Les bénéficiaires de la classe 5, qui sont eux aussi majoritairement en « guidé » mais sortent plus lentement, ont quant à eux comme caractéristique d’être plus âgés, avec une surreprésentation des plus de 40 ans. Les BRSA de la classe 4 (allers-retours), malgré le fait qu’ils sont majoritairement en « guidé », ont des caractéristiques qui se rapprochent davantage de celles des classes 1 et 7 : ils sont plus nombreux entre 30 et 40 ans, sont plus souvent des célibataires avec des enfants, résident plus souvent en QPV et ont plus souvent un niveau de diplôme V, Vbis ou VI.
 
 <!-- p. 78 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Enfin, les BRSA de la classe 2, majoritairement en accompagnement « suivi », sont davantage des hommes, jeunes (moins de 30 ans), des célibataires sans enfant et des personnes ne résidant pas en QPV. Parmi ce groupe, 40 % ont un niveau de formation supérieur au Bac+2 contre 26 % pour les BRSA bénéficiant du même type d’accompagnement mais mettant plus de temps à sortir du dispositif Pôle emploi (classe 6). Les diplômé d’un bac sont également surreprésentés dans la classe 6.
 
@@ -3824,7 +3750,6 @@ Notamment, la fréquence des prestations reçues se rapproche davantage de celle
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Source : juridictions financières, d’après FH et SISP
 
@@ -3862,7 +3787,6 @@ Quasiment tous les BRSA ont eu au moins un entretien sur leur période d’inscr
 Enfin, pour les sorties lentes comme pour les sorties rapides, on peut vérifier que plus la modalité d’accompagnement est intensive, plus la proportion de BRSA ayant bénéficié d’actions d’accompagnement est effectivement élevée. On peut toutefois noter que les BRSA de la classe 4 (guidé, allers-retours) bénéficient plus souvent d’actions que ceux de la classe 5 (guidé, sortie lente). Ce résultat peut être rapproché des constats déjà réalisés par les juridictions financières : les actions sont plus souvent prescrites peu de temps après l’inscription ou la réinscription, avant un phénomène d’essoufflement.
 
 <!-- p. 80 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p080-t108 pages=80 -->
 - **Titre** : Tableau n° 26 :  Occurrence d’actions d’accompagnement entre 2014 et 2019
@@ -3933,7 +3857,6 @@ Enfin, pour les sorties lentes comme pour les sorties rapides, on peut vérifier
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 4.2.4 Étude de la sortie en emploi des BRSA de la cohorte
 
@@ -3989,7 +3912,6 @@ Les sorties vers l’emploi sont plus fréquentes :
 [^16]: 16 NB : le taux de sortie en emploi est calculé ici via la déclaration préalable à l’embauche pour une cohorte de BRSA suivie pendant 6 ans. Il concerne leur dernière sortie des listes de Pôle emploi, quelle que soit la date de cette sortie. Les résultats diffèrent donc de ceux figurant infra, au point 4.3 de ce rapport : le taux de reprise d’emploi y est calculé à partir de l’enquête « sortants » de la Dares et de Pôle emploi, enquête déclarative visant à obtenir des renseignements plus précis sur la situation des personnes sorties de liste au cours d’une période donnée.
 
 <!-- p. 82 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p082-t085 pages=82 -->
 |  |  |  |  |
@@ -4040,7 +3962,6 @@ Tableau n° 29 :  Répartition des sortants des listes de Pôle emploi suivant l
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ## 4.3 Les sortants des listes de Pôle emploi : étude descriptive
 
@@ -4057,7 +3978,6 @@ Dans un premier temps, sont étudiées les caractéristiques personnelles. La pl
 [^17]: 17 L’enquête sur les sortants des catégories A, B et C de Pôle emploi constitue une initiative de la DARES et de Pôle emploi afin de déterminer le motif réel de sortie de liste des demandeurs d’emploi. Ces informations permettent de compléter celles recueillies par la Statistique du marché du travail (STMT), qui n’apportent pas assez de précision sur les sorties pour reprise d’emploi notamment. En plus des motifs de sorties, la base constituée contient des informations portant sur l’emploi trouvé (type de contrat, d’employeur, canaux de recrutement…) ainsi que sur les sortants eux-mêmes (âge, sexe, département de résidence, niveau de formation et de qualification, bénéficiaire ou non d’allocations…).
 
 <!-- p. 84 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 48 : Sexe, âge et niveau de formation en fonction de la situation dans le RSA
 
@@ -4158,7 +4078,6 @@ Les BRSA sont surreprésentés au sein des habitants de QPV (23 % des BRSA sont 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Les BRSA sont sous-représentés parmi les sortants en emploi et sont largement surreprésentés dans les sorties pour cause de non renouvellement (accidentel ou motivé), fin d’activité ou radiation administrative.
 
@@ -4269,7 +4188,6 @@ Autre
 Source : juridictions financières, d’après l’Enquête auprès des sortants des listes de Pôle emploi
 
 <!-- p. 86 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Parmi les sortants en emploi, 67 % obtiennent un emploi durable18. Les BRSA sortants en emploi durable représentent 16 % des BRSA sortants, alors que les non BRSA sortants en emploi durable représentent 33 % des non BRSA sortants.
 
@@ -4360,7 +4278,6 @@ La grande majorité des sortants en emploi rejoint une entreprise privée (42 % 
 [^18]: 18 On qualifie d’emploi durable les CDI, les contrats (CDD, saisonnier, vacation, intérim, contrat aidé) de 6 mois ou plus et les installations à son compte (d’après la définition donnée dans le rapport de la DARES sur les sortants de 2017).
 
 <!-- p. 87 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 52 : Répartition du type d’employeur des sortants en emploi en fonction de la situation
 
@@ -4481,7 +4398,6 @@ BRSA
 Source : juridictions financières, d’après l’Enquête auprès des sortants des listes de Pôle emploi
 
 <!-- p. 88 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### 4.3.2 Les facteurs favorisant les différents motifs de sortie
 
@@ -4507,7 +4423,6 @@ En 2016, 66 % des sortants en emploi ont obtenu un emploi durable. Toutes choses
 [^19]: 19 Voir annexe 7
 
 <!-- p. 89 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p089-t085 pages=89 -->
 | Probabilité de sortir en emploi durable | Niveau de formation élevé +3 à 13 points Femme +9 points Qualifié +4 points Travailleur handicapé +6 points | Habiter en métropole -8 points Habiter en QPV -5 points |
@@ -4541,7 +4456,6 @@ En 2016, 25 % des BRSA sont sortis pour reprise d’emploi. Toutes choses égale
 On s’intéresse ici au temps passé en catégories A, B ou C par les sortants et aux facteurs qui influencent les délais de sortie de liste des demandeurs d’emploi. Le modèle estimé a donc comme variable dépendante (variable que l’on cherche à expliquer) l’ancienneté en catégorie A, B ou C des sortants. Les variables explicatives sont les mêmes que dans le modèle précédent. On considère dans un premier temps la totalité des sortants, puis uniquement les BRSA sortants.
 
 <!-- p. 90 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Pour la totalité des sortants, tous motifs de sortie confondus, les délais de sortie de liste sont principalement allongés (toutes choses égales par ailleurs) par le fait d’être BRSA (+16 mois) et par l’âge (+5 mois pour les 25-49 ans et +12 mois pour les 50 ans et plus, par rapport aux moins de 25 ans). Le fait d’être BRSA n’a pas d’impact significatif sur le délai de sortie en emploi, mais a un effet significatif et positif sur les délais de sortie en formation (+2 mois). Toutes chose égales par ailleurs, les habitants de métropole passent moins de temps sur les listes des demandeurs d’emploi que les habitants d’outre-mer (3 mois de moins pour les sorties en emploi, 2 mois de moins pour les sorties en formation).
 
@@ -4558,7 +4472,6 @@ Entre 2010 et 2017, la part des sortants en emploi est restée relativement stab
 [^20]: 20 Il s’agit de l’impact quantitatif, le rôle de Pôle emploi va au-delà, car il permet de rendre les personnes autonomes dans la recherche d’emploi.
 
 <!-- p. 91 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 54 : Sorties en emploi
 
@@ -4618,7 +4531,6 @@ La proportion de sortants en emploi est relativement stable tout au long de l’
 En juin 2016, les sortants en CDI représentaient une proportion des sortants en emploi plus faible que les autres mois (30 % des sortants en emploi du mois de juin avaient un CDI, contre 35 ou 36 % les autres mois). Pour ce mois, on observe en parallèle une proportion plus élevée d’emplois saisonniers et de missions d’intérim que les autres mois. Ces variations concernent autant les BRSA que les non BRSA. Les emplois saisonniers semblent également représenter une part plus importante des types de contrat des sortants au mois de décembre, mais la hausse de la proportion concerne surtout les non BRSA.
 
 <!-- p. 92 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p092-t173 pages=92 -->
 - **Titre** : Tableau n° 34 :  Type de contrat des sortants en emploi en fonction du mois la sortie
@@ -4634,7 +4546,6 @@ En juin 2016, les sortants en CDI représentaient une proportion des sortants en
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 # ANNEXES
 
@@ -4649,7 +4560,6 @@ En juin 2016, les sortants en CDI représentaient une proportion des sortants en
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 1. Description des principales bases de données statistiques exploitées (ENIACRAMS, SRCV, ERFS)
 
@@ -4672,7 +4582,6 @@ Depuis 2008, chaque vague annuelle de l’ENIACRAMS est enrichie par des donnée
 21 Source : https://drees.solidarites-sante.gouv.fr/sources-outils-et-enquetes/02-echantillon-national-interregimes-dallocataires-de-complements-de
 
 <!-- p. 95 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 À partir du millésime 2016, des informations issues de l’Échantillon Démographique Permanent (EDP) sont disponibles : année de mariage, années de naissance des enfants, niveau de diplôme, âge de fin d’études, pays de naissance, nationalité, etc. Les informations issues de l’EDP concernent uniquement les individus de l’ENIACRAMS nés entre le 1er et le 4 octobre pour la vague 2016 et les individus nés entre le 2 et le 5 janvier ou entre le 1er et le 4 avril ou entre le 1er et le 4 juillet ou entre le 1er et le 4 octobre à partir de la vague 2017.
 
@@ -4718,7 +4627,6 @@ Pour la présente étude, la vague 2017 d’ENIACRAMS a été sélectionnée car
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ###### La base de données SRCV : statistiques sur les ressources et les conditions de vie.
 
@@ -4741,7 +4649,6 @@ Cette étude datant de 2006 remplace et élargit le champ de l’enquête ERF (e
 [^22]: 22 Plus précisément, SRCV constitue la partie française du système communautaire EU-SILC (European Union – Statistics on Income and Living Conditions). Ce dernier est un dispositif s’inscrivant dans un programme d’action communautaire de lutte contre l’exclusion sociale et permettant des comparaisons des distributions de revenus et des conditions de vie entre États membres de l’Union européenne.
 
 <!-- p. 97 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 2. La méthode factorielle avec des données mixtes
 
@@ -4774,7 +4681,6 @@ Une analyse factorielle avec données mixtes a donc été réalisée. Concrètem
 [^23]: 23 Pour plus d’informations : Analyse des correspondances multiples (ACM) (larmarange.github.io)
 
 <!-- p. 98 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Graphique n° 55 : Observation des variables selon les deux premières composantes principales
 
@@ -4789,7 +4695,6 @@ Source : juridictions financières, d’après ENIACRAMS
 Le premier graphique à gauche signifie que, dans ce nouveau système d’axes, les individus représentés à gauche de l’axe Y sont plutôt des individus avec des enfants contrairement aux individus représentés à droite de l’axe Y. De la même manière, le second graphique à droite permet de visualiser les individus selon leur situation matrimoniale (les couples davantage représentés à gauche que les célibataires).
 
 <!-- p. 99 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 3. La classification hiérarchique sur composantes principales (HCPC)
 
@@ -4806,7 +4711,6 @@ Source : juridictions financières, d’après ENIACRAMS
 [^24]: 24 Pour plus d’informations : Classification ascendante hiérarchique (CAH) (larmarange.github.io)
 
 <!-- p. 100 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 4. La répartition des variables au sein de chaque profil type
 
@@ -4865,7 +4769,6 @@ diplôme
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 5. L’analyse de séquences
 
@@ -4878,7 +4781,6 @@ L’analyse de séquences25 est une méthode statistique pour analyser des donn�
 [^25]: 25 Pour plus d’informations : Analyse de séquence - Méthodologie statistique - Ined - Institut national d’études démographiques
 
 <!-- p. 102 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 6. Les régressions logistiques déterminant les facteurs favorisant la sortie du RSA ou le retour à l’emploi
 
@@ -4916,7 +4818,6 @@ Sans emploi 5.93 0.0550 32.3 2.88e-229 En emploi 1
 L’objectif est d’expliquer les facteurs favorisant la sortie du RSA. La situation dans le RSA en 2017 de bénéficiaires du RSA en 2016 est examinée : la situation maritale et la présence d’enfant en 2016 et 2017, l’âge, le niveau d’étude, l’ancienneté dans le RSA, sa situation dans l’emploi en 2017, si la personne est inscrite Pôle emploi et si elle est bénéficiaire de la PPA en 2016 ou de l’AAH en 2017.
 
 <!-- p. 103 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 Les 30-40 ans ont plus de facilité à sortir du RSA. Plus le niveau d’étude est élevé, plus la personne a de chance de sortir du RSA. Passer de célibataire à en couple ou ne plus avoir d’enfants à charge favorise les chances de sortir du RSA. Plus on a d’ancienneté dans le RSA, plus on a de chance de rester dans le RSA. Etre bénéficiaire de la PPA augmente les chances de sortir du RSA l’année d’après. Devenir bénéficiaire de l’AAH permet de sortir du RSA à presque 100%. Avoir un emploi diminue fortement les chances de rester au RSA.
 
@@ -4946,7 +4847,6 @@ On cherche les facteurs expliquant la situation d’une personne dans le RSA. Po
 Plus on est jeune, plus on a de chances d’être au RSA. Les hommes ont davantage de chance d’être au RSA. Les célibataires ont plus de chances de chances d’être au RSA, surtout les célibataires avec enfants. Plus le niveau d’étude est élevé, moins il y a de chance d’être au RSA. Les personnes résidant dans un département avec un taux plus fort que la moyenne nationale ont plus de chance d’être au RSA. Les personnes en emploi en 2017 ont plus de chance de ne pas être au RSA.
 
 <!-- p. 104 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p104-t106 pages=104 -->
 - **Titre** : Tableau n° 38 : Probabilité de retrouver un emploi
@@ -4961,7 +4861,6 @@ On chercher les facteurs expliquant le retour à l’emploi. On fait une régres
 L’âge influence le retour à l’emploi, en effet, plus la personne est âgée, moins elle a de chance d’être en emploi. De même, avec la durée d’ancienneté au RSA, plus la personne a d’ancienneté, plus il est difficile de retrouver un emploi. Les personnes sans diplôme ont plus de chance de rester sans emploi. Les personnes inscrites à Pôle emploi au 31 décembre 2016 ont plus de chance de retrouver un emploi.
 
 <!-- p. 105 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p105-t106 pages=105 -->
 - **Titre** : Tableau n° 39 : Probabilité d’être en emploi
@@ -4978,7 +4877,6 @@ On cherche à identifier les facteurs influençant la situation dans l’emploi 
 Le sexe a une influence sur la situation dans l’emploi, en effet les femmes ont plus de chance que les hommes d’être sans emploi. Les personnes qui n’étaient pas bénéficiaires du RSA au 31 décembre 2016 ont plus de chance que les bénéficiaires du RSA d’être en emploi en 2017, et plus le bénéficiaire a d’ancienneté dans le RSA moins il a de chance d’être en emploi. Plus les personnes sont âgées, plus ces personnes ont de chance d’être sans emploi. Les personnes sans diplôme ont plus de chance d’être sans emploi par rapport aux personnes avec un niveau d’étude de I à V. Les célibataires avec des enfants ont plus de chance que les personnes dans d’autre situation familiale d’être en emploi. Les personnes résidant dans un département avec un taux de chômage plus élevé que le taux national ont plus de chance d’être sans emploi.
 
 <!-- p. 106 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 ##### Annexe n° 7. Enquête sur les sortants des listes de PE : régressions
 
@@ -5013,7 +4911,6 @@ o Classe 1 : -25 ans (modalité de référence) o Classe 2 : 25-49 ans (variable
 sinon (variable qualif_indic).
 
 <!-- p. 107 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p107-t108 pages=107 -->
 - **Titre** : Tableau n° 40 : Régression sur l'échantillon complet
@@ -5056,7 +4953,6 @@ L’effectif (N) correspond au nombre d’individus considéré dans la régress
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p108-t085 pages=108 -->
 | ass_indic | 0.091*** | 0.095*** | -0.067*** | -0.119*** |
@@ -5102,7 +4998,6 @@ L’effectif (N) correspond au nombre d’individus considéré dans la régress
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: TRAVAUX QUANTITATIFS FONDÉS SUR L’EXPLOITATION DES BASES DE DONNÉES NATIONALES -->
 
 <!-- tableau id=p109-t085 pages=109 -->
 | formation_niv1 formation_niv2 formation_niv3 ass_indic | 1.184*** › 1.344*** › 0.868*** › 15.467*** | 2.777** › 5.458*** › 1.723* › 12.039*** | 0.460** › 0.537** › 0.994*** › 12.280*** |

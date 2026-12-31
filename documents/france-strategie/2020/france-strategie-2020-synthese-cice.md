@@ -54,7 +54,6 @@ Septembre 2020 Évaluation
 ###### CHAPITRE 2 – L’ANALYSE DU CICE AU NIVEAU MACROÉCONOMIQUE ......... 27
 
 <!-- p. 6 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 ###### ANNEXES ................................................................................................................. 43
 
@@ -75,7 +74,6 @@ Bien que s’apparentant à une baisse du coût du travail, le CICE avait des ob
 [^2]: 2 TEPP (2020), Les effets du CICE sur l’emploi, la masse salariale et l’activité : approfondissements et extensions pour la période 2013‐2016 ; OFCE (2020), Évaluation de l’impact du CICE par une méthode hybride et utilisation de l’information macro-sectorielle.
 
 <!-- p. 8 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 L’évaluation micro-économétrique menée par TEPP porte ici sur les années 2013-2016 (contre 2013-2015 précédemment, les données 2017 n’étant pas disponibles au moment de la rédaction). Par rapport aux années précédentes, les sources de données utilisées ont été multipliées et les méthodes statistiques ont été croisées, ce qui renforce la solidité des résultats. L’apport principal réside dans la méthode retenue pour prendre en compte les groupes. Désormais, les entreprises appartenant à un même groupe sont consolidées dans les estimations, ce qui permet d’éviter des hypothèses arbitraires sur la répartition du CICE entre les entreprises d’un même groupe.
 
@@ -88,7 +86,6 @@ L’évaluation macrosectorielle se déroule en deux parties. D’abord, l’OFC
 [^1]: 1 Article 66 de la loi de finances rectificative pour 2012 modifiant l’article 244 quater C.-I. du code général des impôts.
 
 <!-- p. 9 -->
-<!-- entete-page: Résumé -->
 
 L’OFCE a choisi de privilégier cette dernière estimation, l’année 2017 étant potentiel-lement perturbée par d’autres mesures, dont l’annonce de la transformation du CICE en allègements de cotisations.
 
@@ -121,7 +118,6 @@ Le CICE, par sa nature fiscale, constituait donc un mécanisme de baisse du coû
 [^4]: 4 Article 66 de la loi de finances rectificative pour 2012 modifiant l’article 244 quater C.-I. du code général des impôts.
 
 <!-- p. 12 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Tableau 1 – Créances déclarées relativement à la période couverte par les études
 
@@ -147,7 +143,6 @@ Chaque année entre 2013 et 2018, un rapport a été rendu public, faisant état
 La suppression du CICE a été actée dans la loi de finances pour 2018 et effective à compter du 1er janvier 2019, le dispositif étant transformé en allègements de cotisations sociales pour les employeurs. Cette suppression a aussi de facto mis fin au support légal du comité d’évaluation en 2019.
 
 <!-- p. 13 -->
-<!-- entete-page: Introduction -->
 
 Cependant, à l’issue du rapport 2018 d’évaluation du CICE, le comité invitait à poursuivre les travaux dans plusieurs directions.
 
@@ -162,7 +157,6 @@ Une approche sectorielle et macroéconomique, à partir de données de la compta
 [^1]: 1 Dans le rapport, les termes « secteur d’activité » et « branche » sont utilisés indifféremment, par souci de simplicité.
 
 <!-- p. 14 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 L’analyse macroéconomique comporte également ses propres limites, car elle repose sur des hypothèses et choix relatifs à la modélisation de l’économie dans son ensemble, au comportement des agents économiques, et dispose d’une puissance statistique bien moindre car on dispose de moins d’observations (données sur 38 branches au maximum) qu’au niveau des entreprises.
 
@@ -189,7 +183,6 @@ La méthode d’ensemble reste inchangée, avec une estimation de l’impact du 
 [^1]: 1 Rappelons que les données DADS/DSN 2017 n’étaient pas disponibles au printemps 2020, lors de la finalisation des travaux économétriques présentés dans ce rapport.
 
 <!-- p. 16 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 ### Une approche renouvelée de la mesure du CICE et de ses bénéficiaires
 
@@ -204,7 +197,6 @@ L’échantillon d’entreprises désormais mobilisé comporte donc des entrepri
 [^1]: 1 La question de l’usage du CICE au sein de groupes est cependant complexe et avait fait l’objet de discussions dans le rapport du comité d’évaluation de 2014, p. 64-65.
 
 <!-- p. 17 -->
-<!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
 
 Les entreprises ne faisant pas partie d’un groupe fiscal sont intégrées à titre individuel dans l’échantillon, avec la contrainte qu’elles soient présentes également durant toute la période d’observation (2009-2016).
 
@@ -219,7 +211,6 @@ Afin de mesurer les effectifs moyens, deux sources de données sont mobilisées 
 [^1]: 1 Les sources de données sont détaillées dans l’annexe 3 du Rapport CICE 2016.
 
 <!-- p. 18 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 - les effectifs moyens DADS sont calculés en tenant compte de la durée de chaque poste. Si par exemple un poste non annexe est occupé durant six mois, l’effectif moyen est de 0,5.
 
@@ -238,7 +229,6 @@ Ce faisant, on cherche à mieux identifier l’impact du CICE selon que l’on a
 Une deuxième amélioration concerne la mesure de la masse salariale des entreprises par rapport à l’assiette de référence qui est celle du Smic. Issues des déclarations annuelles de données sociales (DADS), différentes variables permettent de mesurer la masse des rémunérations versées. Jusqu’à présent, le montant du CICE, fourni par les déclarations fiscales de la DGFiP, était rapporté à la masse salariale brute calculée à partir des DADS de l’Insee. Cette mesure incorporait des éléments de rémunération (participation et intéressement) qui ne figurent pas dans le Smic et donc pouvaient biaiser le calcul de l’intensité du CICE rapporté à la masse salariale. Pour 2016, une variable plus proche de l’assiette du Smic a pu être mobilisée, et rétrospectivement, pour les années antérieures, une variable de masse salariale hors participation a été recalculée, à partir des salaires nets. Ainsi, on obtient une mesure plus précise du taux apparent de CICE.
 
 <!-- p. 19 -->
-<!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
 
 ##### Un approfondissement des tests de robustesse
 
@@ -253,7 +243,6 @@ Méthode d’évaluation
 La méthode retenue est une stratégie d’identification en doubles différences sur l’intensité de l’intention de traiter. La méthode des doubles différences consiste à comparer l’évolution d’un groupe de traitement et d’un groupe de contrôle avant et après le traitement. Dans le cas du CICE, comme le traitement est fonction de la masse salariale inférieure ou égale à 2,5 Smic, il n’y a pas à proprement parler d’entreprises « traitées » et de « contrôle ». On travaille donc sur l’intensité du traitement, en comparant l’évolution des variables d’intérêt pour des entreprises plus ou moins bénéficiaires du CICE. C’est possible sous l’hypothèse que la réponse des entreprises au CICE est une fonction monotone et croissante de l’intensité du traitement. Pour comparer des entreprises en fonction de l’intensité du traitement, l’équipe TEPP distribue la population d’entreprises en quatre quartiles d’intensité croissante. Bien que le modèle économétrique soit linéaire, cette spécification autorise des effets non linéaires du traitement, où la fonction de réaction des entreprises dépend de l’intensité de CICE qu’elles reçoivent.
 
 <!-- p. 20 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 La stratégie d’identification en doubles différences est valable sous deux conditions :
 
@@ -268,7 +257,6 @@ Parmi les améliorations apportées, une plus grande importance est accordée au
 [^1]: 1 Les variables de contrôle sont les suivantes : secteur et taille de l’entreprise, différentes variables d’activité (taux de marge, rentabilité, productivité, intensité capitalistique, etc.), composition de l’emploi (catégorie professionnelle, âge, type de contrats, etc.) et le taux d’exonération apparent des cotisations du régime général.
 
 <!-- p. 21 -->
-<!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
 
 Un autre axe d’amélioration concerne les tests de validité des instruments (tests de sur-identification d’Hansen). Dans les rapports précédents, la validité des instruments était fréquemment remise en question par les tests. Une explication possible de cette invalidité concernait certaines valeurs extrêmes d’une des variables de contrôle, le taux d’endettement, qui sont désormais corrigées dans ce nouvel exercice. Par ailleurs, le fait de choisir des instruments retardés de deux périodes au lieu d’une permet d’améliorer la validité globale de l’instrument pour certaines périodes.
 
@@ -279,7 +267,6 @@ L’effet du CICE sur l’emploi demeure le point focal de l’évaluation dès 
 Cette approche demeure différentielle, c’est-à-dire qu’elle cherche à identifier l’effet du CICE sur l’emploi relativement au groupe des entreprises qui ont le moins reçu de CICE (appartenant au premier quartile). Cette approche a comme limite qu’elle ne permet pas de capter un éventuel effet transversal du CICE, qui affecterait aussi les entreprises qui bénéficient peu du CICE. Si tel était le cas, l’estimation des effets du CICE sur l’emploi serait sous-estimée car limitée à l’effet observable dans les trois quartiles des entreprises les plus bénéficiaires du CICE. Une analyse complémentaire menée par l’équipe TEPP vise à traiter cette question, en combinant leur approche discontinue par quartile avec une approche linéaire. Ce faisant, elle cherche à la fois à capter des effets entre groupes d’entreprises ayant des intensités de CICE différentes et un effet au sein de chaque groupe (dont celui des entreprises les moins exposées) proportionnel au taux de CICE. Cette analyse, qui reste préliminaire1, ne fait pas apparaître d’effet du CICE parmi les entreprises du premier quartile les moins bénéficiaires du CICE.
 
 <!-- p. 22 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 L’absence d’effets pour les entreprises des trois premiers quartiles peut surprendre, dans la mesure où les effets trouvés pour les entreprises du quatrième quartile sont a contrario relativement forts, à partir de 2014 : 115 000 emplois créés ou sauvegardés en 2014, 105 000 en moyenne sur la période 2014-2015 et un peu moins de 100 000 sur la période 2014-2016, ce qui représente environ 5 % de l’emploi de ces entreprises, qui concentrent de l’ordre de 12-13 % des effectifs éligibles au CICE2.
 
@@ -296,7 +283,6 @@ de l’existence d’une variation du CICE pour pouvoir identifier l’effet du 
 [^2]: 2 Dans son rapport, TEPP estime pour les entreprises du quatrième quartile que l’élasticité de l’emploi au taux apparent de CICE est proche de 3. Cette estimation suppose que le surcroît d’emploi à partir de 2014 serait simplement dû à l’augmentation du taux de CICE en 2014 (de 4 à 6 points), alors que l’effet emploi du CICE à partir de cette date s’interprète aussi très probablement comme un effet retardé de la création du CICE en 2013. Si on tient à raisonner en élasticité, celle-ci nous paraît ainsi trois fois plus faible, proche de 1.
 
 <!-- p. 23 -->
-<!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
 
 − la deuxième explication pourrait être liée au fait que plus on avance dans le temps,
 
@@ -315,7 +301,6 @@ Enfin, des estimations visent à identifier un effet du CICE sur différentes va
 [^2]: 2 Voir le Rapport CICE 2018, p.15.
 
 <!-- p. 24 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 2013) apparaissent pour le quartile des entreprises les plus bénéficiaires du CICE, mais aucun effet n’est identifiable sur les marges ou la rentabilité économique.
 
@@ -330,7 +315,6 @@ L’analyse différenciée entre entreprises indépendantes et groupes fiscaux r
 Cette estimation parallèle montre que l’effet sur l’emploi est surtout identifiable parmi les entreprises indépendantes, c’est-à-dire hors groupes fiscaux : on retrouve un impact significatif sur l’emploi pour les entreprises les plus bénéficiaires du dispositif (quatrième quartile). On peut alors en inférer un volume d’emplois créés ou sauve-gardés sur le seul champ des entreprises hors groupes fiscaux, sachant que ces entreprises emploient de façon générale la moitié des effectifs salariés : ainsi entre 78 000 (estimation sur la période 2013-2014) et 60 000 emplois (estimation moyenne sur 2013-2016) y auraient été créés ou sauvegardés. Cela correspond à près des deux tiers du volume d’emplois précédemment estimé lorsqu’on extrapole les emplois créés ou sauvegardés à partir d’une élasticité moyenne sur l’ensemble des entreprises indépendantes et des groupes.
 
 <!-- p. 25 -->
-<!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
 
 En revanche, sur l’échantillon des groupes fiscaux, aucun effet sur l’emploi ne ressort significativement, y compris sur les groupes les plus bénéficiaires du CICE et quelle que soit la période considérée. Compte tenu de la manière dont l’échantillon a été constitué, il convient de prendre avec prudence cette absence d’effet significatif parmi les groupes. Elle peut aussi s’expliquer par le fait que les groupes sont en moyenne de plus grande taille, avec un chiffre d’affaires plus important, plus localisé dans l’industrie (voir infra), et in fine relativement moins exposés au CICE (en proportion de leur masse salariale) que les entreprises indépendantes.
 
@@ -347,7 +331,6 @@ Une analyse complémentaire sur l’ensemble des groupes et entreprises indépen
 Dans les services (échantillon de 75 150 entreprises ou groupes fiscaux), des effets sur l’emploi ressortent assez systématiquement (pour les différentes mesures de l’emploi) dans les entreprises (ou groupes) les plus bénéficiaires du CICE en 2014, 2014-2015 et 2014-2016. Cependant, les tests de falsifications sont systématiquement rejetés quelle que soit la source envisagée, ce qui limite la portée statistique de ces résultats, même s’ils sont assez proches de ceux obtenus sur l’emploi au niveau agrégé.
 
 <!-- p. 26 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Dans l’industrie (échantillon de 23 389 entreprises ou groupes fiscaux), les effets sur l’emploi ressortent moins : des effets significativement différents de zéro n’apparais-sent que sur l’emploi en équivalent temps plein sur les troisième et quatrième quartiles en 2013 et 2014, mais pas sur les effectifs physiques.
 
@@ -366,7 +349,6 @@ Les résultats suggèrent que les élasticités de l’emploi aux exonérations 
 [^2]: 2 Les quartiles construits en fonction de l’intensité du traitement et de la proportion de salaires sous 1,6 Smic ne se confondent pas.
 
 <!-- p. 27 -->
-<!-- entete-page: Les effets du CICE au niveau microéconomique Chapitre 1 -->
 
 En revanche, une fois pris en compte l’effet des exonérations, l’effet du CICE ne ressort pas de façon spécifique pour les entreprises ayant une plus forte proportion de bas salaires. Or on pourrait s’attendre, de prime abord, à ce que l’effet du CICE, comme toute baisse du coût du travail, ressorte aussi plus fortement dans le quartile des entreprises ayant le plus de salariés à faible salaire.
 
@@ -401,7 +383,6 @@ Cette étape se décompose en plusieurs temps :
 1) En vue d’élaborer un contrefactuel pour la période d’étude (2013-2017), l’OFCE estime les déterminants des variables d’intérêt (emploi, salaire, prix, exportations, investissement) sur la période 1980-2012 à partir de modèles standards largement mobilisés dans la littérature macroéconomique (modèles à correction d’erreur, prenant en compte les mécanismes d’ajustement à une cible de long terme ou les relations de co-intégration entre les variables).
 
 <!-- p. 30 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 2) Une fois les coefficients de ces modèles estimés, l’OFCE définit le contrefactuel à partir de ces mêmes équations sur la période 2013-2017, c’est-à-dire en calculant les valeurs des variables d’intérêt prédites par les modèles en l’absence du CICE, et ce pour chaque branche. Elle peut ainsi calculer sur cette période l’écart entre la valeur observée de chaque variable et celle « contrefactuelle » issue d’un modèle économique non affecté par le CICE. Un écart positif statistiquement significatif entre emploi « observé » dans la comptabilité nationale et niveau d’emploi simulé pour une branche une année donnée signifie que certains facteurs explicatifs, tels que des politiques publiques initiées après 2012, ont pu induire un surcroît d’emploi par rapport à ce que l’on pouvait attendre « normalement » de la dynamique de l’économie.
 
@@ -414,7 +395,6 @@ Ce travail sectoriel a été effectué à différents niveaux de détail de la n
 [^1]: 1 Cette source est jugée préférable à l’utilisation de données issues des comptes nationaux trimestriels de l’Insee, qui suppose une approximation des créances de CICE via le poste D39 « subventions à la production ». Dans une précédente version des travaux de l’OFCE, ce sont ces données qui étaient mobilisées. Une analyse comparative par branche a été menée par l’OFCE entre le montant des « subventions à la production » et le montant des créances déclarées auprès de l’administration fiscale, révélant les imperfections de cette estimation du CICE. Néanmoins, l’approche par les données fiscales présente aussi des imperfections, notamment parce qu’elle repose sur une ventilation du CICE entre secteurs d’activité et non entre branches au sens de la comptabilité nationale.
 
 <!-- p. 31 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 16 branches1, tandis que l’analyse la plus fine porte plus exactement sur 32 branches2. Cette seconde décomposition est celle qui est privilégiée car elle permet d’avoir une analyse plus détaillée et notamment de mener, en plus des estimations globales sur l’ensemble des branches, des estimations séparées entre les branches productrices de « biens » et celles productrices de « services »3, afin de mettre en évidence des effets différents entre ces deux grands domaines du système productif. On peut en effet imaginer que les comportements – d’emploi, de salaire, de prix d’exportation ou d’investissement – diffèrent entre ces deux grandes familles (pour des raisons d’exposition à la concurrence internationale, par exemple).
 
@@ -431,7 +411,6 @@ Cette méthode, qu’elle porte sur la désagrégation de l’économie en 17 ou
 [^3]: 3 Par branches des biens, on entend les branches AZ-FZ relevant de l’agriculture, l’industrie et la construction. Les branches des services (GZ-SZ hors branches exclues précédemment) relèvent du commerce, du transport, de l’hébergement-restauration, de l’audiovisuel et des télécommunications, des activités financières et d’assurance, des activités scientifiques et techniques, des services administratifs et de soutien, des activités de santé, sociales et culturelles.
 
 <!-- p. 32 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Ce faible nombre d’observations rend aussi plus difficile le contrôle d’autres mesures coïncidentes tels le Pacte de responsabilité ou la Prime à l’embauche. Par ailleurs, le contrefactuel construit repose sur des hypothèses structurelles fortes. Si le modèle de comportement est mal spécifié, cela peut entraîner des biais d’estimation, notamment pour les branches non marchandes dont les comportements peuvent s’écarter fortement de la logique sous-tendant le comportement des branches marchandes.
 
@@ -450,7 +429,6 @@ L’OFCE analyse ici l’effet du CICE sur l’écart entre « emploi salarié d
 Sur l’ensemble des branches, l’OFCE identifie une relation positive entre ces variables, ce qui signifie que plus une branche a bénéficié du CICE (en proportion de sa masse salariale) par rapport à une autre, plus l’emploi observé s’est avéré supérieur à l’emploi
 
 <!-- p. 33 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 « attendu ou prédit ». Mais la significativité et la valeur des coefficients dépendent de la pondération retenue pour les secteurs : la relation n’est pas significative pour la pondération par le nombre d’entreprises ou la valeur ajoutée ; et sur 2013-2016, 1 point de CICE (rapporté à la masse salariale superbrute) aurait augmenté l’emploi d’une branche entre 0,5 % et 1,2 % par rapport à une autre branche, selon la pondération retenue (masse salariale, emploi, ou aucune pondération).
 
@@ -465,7 +443,6 @@ Des tests de robustesse des effets du CICE sur l’emploi ont été menés et te
 [^2]: 2 Un test consiste à estimer le lien entre le CICE de chaque branche et l’emploi en 2012, alors même que celui-ci n’existait pas. Si on trouvait un lien entre le CICE touché par les branches en 2013 et l’écart entre emploi observé et simulé en 2012, cela signifierait qu’on capte en réalité via le CICE l’effet d’autres mesures qui lui sont préalables. Les résultats trouvés ne montrent pas un tel effet significatif et donc confortent l’idée d’un effet du CICE sur l’emploi entre 2013 et 2017.
 
 <!-- p. 34 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Graphique 1 – Relation entre CICE (rapporté à la masse salariale)
 
@@ -480,7 +457,6 @@ Champ : ensemble des branches d’activité (hors MB), en 2016. AZ : Agriculture
 Source : OFCE (2020), Évaluation de l’impact du CICE, op. cit.
 
 <!-- p. 35 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 La prise en compte de l’année 2017, en matière d’effet du CICE sur l’emploi, renforce l’ampleur des résultats, avec une élasticité dans les services compris entre 0,7 et 1,0. Il est certes possible que cet effet plus fort traduise une plus grande appropriation par les entreprises, et un effet du CICE qui croîtrait avec le temps. Mais l’estimation des effets du CICE apparaît particulièrement fragile cette année.
 
@@ -495,7 +471,6 @@ Une autre explication pourrait tenir à l’existence d’autres dispositifs pub
 [^3]: 3 Dont des mesures de baisses de cotisations « famille » en deux temps, voir le rapport CICE 2018.
 
 <!-- p. 36 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Selon la même méthode, l’OFCE cherche à identifier l’effet du CICE sur les salaires moyens par tête (SMPT), sur la période 2013-2017. Un effet positif sur les salaires sur l’ensemble de l’échantillon apparaît significatif, mais l’analyse plus fine tend là aussi à montrer que cet effet relève plus particulièrement des branches des services, car il n’est pas ou peu significatif sur le sous-échantillon des branches relevant des biens.
 
@@ -512,7 +487,6 @@ L’analyse macrosectorielle menée par l’OFCE s’est intéressée à l’imp
 [^2]: 2 Ces travaux notent que le CICE n’aurait pas exercé d’impact significatif sur les prix à l’exportation, tout comme sur les volumes exportés (Carbonnier et al., 2016, rapport d’évaluation du CICE pour France Stratégie). Le rapport 2016 du comité d’évaluation soulignait cependant que cette absence d’effet à court terme n’excluait pas que le CICE « distribué en 2013 et 2014 pourrait dans les années à venir augmenter le niveau des exportations de l’ordre de deux points, grâce à l’amélioration de la compétitivité-prix des entreprises induite par la baisse des coûts de production (et en tenant compte du caractère partiel de cette transmission) ».
 
 <!-- p. 37 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 Ainsi les estimations au niveau de la nomenclature NA38 sur un ensemble de 14 branches exportatrices (dont l’essentiel est donc dans l’industrie)1 font ressortir un effet négatif significatif, suggérant que plus une branche a bénéficié du CICE (en pourcentage de sa valeur ajoutée), plus l’évolution observée des prix d’exportation a été inférieure à celle prédite par le modèle en l’absence de CICE. Autrement dit, cela tendrait à souligner que le CICE a pu effectivement participer à la modération des prix à l’exportation des entreprises françaises dans l’industrie. Ce résultat est toutefois fragile et doit avant tout être considéré comme une tendance plausible. L’ampleur de l’effet semble en effet peu réaliste. Les écarts mesurés entre prix d’exportation simulés et observés sont particulièrement élevés, et la magnitude de l’effet associé à ce canal paraît disproportionnée au regard des montants de CICE touchés par ces secteurs. Par ailleurs, certains tests de robustesse effectués ne sont pas totalement concluants2.
 
@@ -527,7 +501,6 @@ L’analyse menée sur l’ensemble de l’échantillon3, puis en séparant les 
 [^3]: 3 29 branches sur les 38 de la NACE ont été retenues dans cette analyse.
 
 <!-- p. 38 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 La prise en compte, en plus de l’effet direct, du canal indirect lié à la diffusion des effets prix par les consommations intermédiaires entre branches fait ressortir des effets plus nets, et cohérents, notamment lorsqu’on distingue les secteurs des biens et les secteurs des services. Des coefficients significativement négatifs ressortent – quelle que soit la pondération – dans les branches productrices de biens (industrie notamment, construction et agriculture), ce qui tendrait à confirmer que dans celles-ci, plus elles ont bénéficié du CICE directement et indirectement par une baisse du coût de leurs intrants, plus elles l’ont répercuté sur leurs propres prix. À l’inverse, pour les branches des services, les coefficients sont plus inconstants et moins significatifs, ce qui ne permet pas d’envisager une transmission sur leurs prix.
 
@@ -540,7 +513,6 @@ En résumé, les travaux de l’OFCE au niveau des branches tendent, avec toutes
 - à un effet plutôt positif sur l’emploi et les salaires des entreprises des branches productrices de services, où le partage de la valeur ajoutée est plus favorable à la masse salariale. Dans ces branches, on n’identifie pas d’effet sur les prix de valeur ajoutée :
 
 <!-- p. 39 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 - à l’inverse, dans les branches productrices des biens (industrie, agriculture et construction), qui sont notamment plus exposées à la concurrence internationale, l’impact du CICE n’aurait pas ou peu porté sur l’emploi et les salaires, mais aurait plus été mobilisé dans une logique de compétitivité pour modérer les prix, et possiblement ceux à l’exportation. Néanmoins, ces effets prix, s’ils sont identifiables comme tendance, demeurent difficilement interprétables en termes d’ampleur ;
 
@@ -555,7 +527,6 @@ Les résultats précédents ne permettent réellement d’envisager une quantifi
 À partir des coefficients significatifs sur l’emploi sur le seul champ des branches des services, sur la période 2013-2016 (afin d’éviter une surestimation liée à l’année 2017), une fourchette d’estimation du volume d’emplois créés ou sauvegardés peut être avancée (voir graphique 2). Il s’agit à ce stade, rappelons-le, d’une analyse partielle puisque cumulant des effets sectoriels en équilibre partiel, sans tenir compte des effets de bouclage macroéconomiques. Dans le champ des services, l’estimation varie entre 150 000 emplois (avec une pondération des branches par l’emploi salarié) à près de 200 000 emplois en pondérant les branches par leur nombre d’entreprises. Les écarts-types de ces estimations sont cependant importants (de 125 000 à 265 000 par exemple pour la pondération par le nombre d’entreprises). C’est cette estimation qui est la plus proche de l’estimation micro-économétrique, à cela près qu’elle intègre en plus les effets de bouclage intrasectoriels et l’effet sur la démographie des entreprises.
 
 <!-- p. 40 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Graphique 2 – Emplois créés ou sauvegardés selon la pondération retenue (en milliers) :
 
@@ -574,7 +545,6 @@ L’exercice réalisé ici diffère à deux niveaux :
 - le modèle macroéconomique utilisé est le modèle Three-ME de l’OFCE qui permet une analyse sectorielle plus fine dans le cadre d’un équilibre général représentant l’ensemble de l’économie (voir encadré 3) ;
 
 <!-- p. 41 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 - ce modèle est « calé » sur certains des résultats macrosectoriels issus de la première phase sur un même échantillon, et non plus à partir des résultats issus des travaux micro-économétriques.
 
@@ -591,7 +561,6 @@ Conçu initialement pour évaluer les impacts économiques de politiques environ
 Three-ME est un modèle d’équilibre général keynésien, dans lequel les prix sont rigides et n’équilibrent pas systématiquement l’offre et la demande. Ce cadre théorique est mieux adapté pour l’analyse des politiques économiques car il fournit des informations concernant la phase de transition des effets d’une politique (et pas seulement une analyse de long terme). En cohérence avec la théorie keynésienne, l’égalité entre l’offre et la demande est satisfaite en supposant que la demande détermine l’offre. Sa désagrégation sectorielle permet l’analyse des effets du transfert d’activité d’un secteur à un autre, notamment en termes d’emplois, d’investissement, de consommation d’énergie et de commerce extérieur.
 
 <!-- p. 42 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Par rapport à la plupart des modèles macroéconomiques d’inspiration néo-keynésienne de l’économie française, Three-ME présente l’avantage d’être structuré autour d’une désagrégation multisectorielle relativement détaillée. Dans sa calibration principale, il dispose d’une segmentation en 37 secteurs écono-miques. Dans le cadre des travaux d’évaluation du CICE, Three-ME a été complètement recalibré pour correspondre à la classification A38.
 
@@ -604,7 +573,6 @@ Dans un scénario alternatif, le CICE est intégralement financé au fil du temp
 [^1]: 1 Voir le rapport 2018 du comité d’évaluation, p. 28. En 2015, le financement intégral reposait sur une hausse des prélèvements (via la hausse de la TVA de 6 milliards d’euros intervenue en 2014 et la hausse progressive de la fiscalité écologique de 2,5 milliards d’euros en 2014 puis 1,5 milliard supplémentaire en 2015). Pour le volet « dépenses publiques », l’équipe de l’OFCE a été contrainte de faire des hypothèses, faute de détails fournis par la puissance publique sur le type précis des économies effectuées en dépenses. Une réduction de 8 milliards d’euros a ainsi été appliquée, en répartissant l’effort budgétaire sur l’investissement public, les consommations intermédiaires et la masse salariale versées par les administrations publiques, ainsi que sur les prestations sociales. En outre, la baisse de dépenses est supposée monter en puissance progressivement, à compter de 2015 et sur trois ans.
 
 <!-- p. 43 -->
-<!-- entete-page: L’analyse du CICE au niveau macroéconomique Chapitre 2 -->
 
 Dès lors les estimations effectuées sur la période 2013-2016 supposent un financement partiel, le dernier tiers des baisses de dépenses n’ayant pas eu lieu, tandis que les estimations présentées en 2017 impliquent un financement total du dispositif.
 
@@ -619,7 +587,6 @@ Ces simulations, indicatives, souffrent de nombreuses limites : les incertitudes
 [^1]: 1 Avec ce scénario, l’effet sur le PIB serait quasi nul en 2017.
 
 <!-- p. 44 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Graphique 3 – Effets du CICE sur l’emploi en 2017, en milliers d’emploi
 
@@ -716,7 +683,6 @@ Nicolas YOL, Sciences Po Paris, OFCE (au moment de la rédaction de l’étude)
 ## SUR L’ÉTUDE FINALE DE L’ÉQUIPE TEPP
 
 <!-- p. 52 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 #### Alain Trannoy
 
@@ -731,7 +697,6 @@ La ligne de force du nouveau rapport, en sus de consolider les évaluations port
 À mon sens, sur le plan économique, l’élément le plus significatif de tous les changements apportés porte sur la dimension de l’appartenance à un groupe fiscal. Précédemment, les entreprises d’un même groupe étaient considérées comme des entités indépendantes. Cette fois-ci, les données de toutes les entreprises appartenant à un même groupe ont été consolidées au niveau de celui-ci. Cette façon de faire permet de capturer une prise de décision quant aux effets du CICE au niveau du groupe fiscal, dans la mesure où c’est à ce niveau que l’IS est payé et donc que le CICE est crédité.
 
 <!-- p. 53 -->
-<!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe TEPP Annexe 3 -->
 
 En mobilisant le fichier PERIM de la DGFiP, les auteurs ont constitué un panel de 7 741 groupes fiscaux pérennes employant cinq salariés et plus, et couvrant 50 % de l’emploi salarié au sein des groupes fiscaux.
 
@@ -742,12 +707,10 @@ Quand les auteurs estiment maintenant l’effet sur l’emploi sur les seuls gro
 Ce rapport permet donc d’élucider l’énigme qui nimbait les estimations du CICE depuis le début des études sur les évaluations d’impact. La réponse des entreprises a été hétérogène suivant leur degré d’exposition, certes, mais aussi selon qu’elles sont indépendantes ou membres d’un groupe fiscal. Dans la seconde hypothèse, le CICE a été utilisé au « premier degré » comme un allègement d’IS. Toutefois, il ne faut pas en conclure qu’un allègement d’IS est forcément défavorable aux salariés, comme l’avaient enseigné les recherches de Haberger dans le cadre d’un modèle bisectoriel. Si l’effet direct est bien celui d’une augmentation de la rentabilité du facteur capital, le facteur travail peut aussi en bénéficier, via des effets d’équilibre général. Les groupes ont d’ailleurs augmenté leur masse salariale, sans augmenter l’emploi, ce qui implique des salaires plus élevés pour les personnes en place, ou/et des recrutements de personnes plus qualifiées.
 
 <!-- p. 54 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 La transformation du CICE en allègement de charge devrait mettre fin à cette ambiguïté du CICE, à cette dualité du CICE, et le comportement des groupes devrait s’aligner sur celui des entreprises indépendantes. C’est en tout cas la prédiction la plus plausible que l’on peut formuler à la suite de ces recherches de l’équipe TEPP.
 
 <!-- p. 55 -->
-<!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe TEPP Annexe 3 -->
 
 #### Clémence Lenoir et Marie Khater
 
@@ -762,7 +725,6 @@ L’exploitation de nouvelles données dans ce sixième rapport permet de condui
 [^1]: 1 L’effet emploi estimé correspond à l’effet direct hors bouclage macroéconomique (ou effet micro-économique). Les effets emploi y compris effets de bouclage macroéconomique sont l’objet de l’étude réalisée par l’OFCE.
 
 <!-- p. 56 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Les conclusions sont plus riches que celles des rapports précédents grâce à la distinction des effets sur les groupes fiscaux et les entreprises individuelles. Le CICE aurait permis de créer ou sauvegarder environ 115 000 emplois en 2014 et autour de 100 000 en moyenne sur les périodes 2014-2015 et 2014-20161. L’effet serait très hétérogène entre les entreprises : l’effet sur l’emploi viendrait uniquement des entreprises individuelles tandis que les groupes fiscaux les plus bénéficiaires du CICE n’auraient pas systématiquement créé plus d’emplois. L’analyse sectorielle reste peu concluante : les résultats ne sont pas robustes sur l’emploi dans l’industrie tandis que l’effet emploi dans le tertiaire n’est pas directement interprétable comme étant lié au CICE. Le CICE poursuivant l’objectif de compétitivité des entreprises, l’équipe TEPP évalue son effet sur différentes variables relatives à l’activité des entreprises. Si des effets significatifs sont trouvés sur l’activité (valeur ajoutée), sur les variables liées à la compétitivité (valeur ajoutée par tête et investissement notamment) les effets estimés sont moins robustes et plus difficiles à interpréter.
 
@@ -773,7 +735,6 @@ De nombreux tests consolident et renforcent la validité des résultats des rapp
 [^2]: 2 Un test de falsification permet dans le cadre d’une estimation en double différences ou en triple différences de vérifier l’hypothèse de tendance commune.
 
 <!-- p. 57 -->
-<!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe TEPP Annexe 3 -->
 
 L’analyse est conduite sur un échantillon très important mais non exhaustif : 123 344 entreprises et groupes fiscaux présents continûment sur la période 2009-2016 et employant 5 salariés ou plus. L’échantillon des groupes fiscaux représente un peu plus de la moitié de l’emploi et du CICE perçu sur la période. La restriction de l’échantillon aux entreprises présentes tout au long de la période pour les entreprises individuelles et aux entreprises appartenant au même groupe fiscal pour les autres a un impact sur l’interprétation des résultats. Par exemple, dans un groupe fiscal qui utiliserait le CICE pour s’étendre et créer de nouvelles unités, ces unités créées seraient écartées de l’analyse (aléas à la baisse de l’effet du CICE). Inversement, pour un groupe fiscal qui péricliterait et fermerait des entités, les fermetures ne seraient pas prises en considération dans l’échantillon (aléas à la hausse de l’effet du CICE).
 
@@ -786,7 +747,6 @@ Il reste également à mieux comprendre pourquoi les emplois créés ou sauvegar
 [^2]: 2 La littérature empirique sur données françaises n’a pas mis en évidence à ce stade de « rendements décroissants » : voir L’Horty Y., Mayer T. et Martin P. (2019), « Baisses de charges : stop ou encore ? », Note CAE n° 49, janvier, et France Stratégie (2017), Les exonérations générales de cotisations, Rapport du COSAPE, juillet.
 
 <!-- p. 58 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Il serait utile de s’assurer de la significativité statistique de cette baisse et de vérifier que celle-ci n’est pas un artefact statistique lié par exemple à la moindre qualité de l’instrument utilisé. La présentation de régressions de première étape, sous forme de tableau ou de graphe, permettrait de vérifier l’évolution dans le temps de la corrélation entre l’exposition au CICE mesurée entre 2011 et 2012, et les créances effectivement initialisées de CICE entre 2014 et 2016. Si ce résultat était confirmé, il resterait peu intuitif au regard des modalités du CICE et de sa montée en charge. Du fait des modalités, les versements de CICE perçus par les entreprises1 augmentent fortement les premières années : 6,2 milliards en 2014, 11,7 milliards en 2015. La relative atonie des effets emploi trancherait alors avec la dynamique budgétaire du CICE et resterait à expliquer.
 
@@ -813,7 +773,6 @@ Il reste important de poursuivre l’évaluation du CICE et de la baisse du coû
 FRANCE STRATÉGIE 57 OCTOBRE 2018 www.strategie.gouv.fr
 
 <!-- p. 60 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 #### Anne Epaulard
 
@@ -836,7 +795,6 @@ La méthode, développée pour l’occasion, enchaîne 4 étapes :
 - la troisième étape tire parti du fait que toutes les branches de l’économie n’ont pas reçu des montants identiques de CICE en proportion de leur masse salariale. L’idée est alors de comparer l’écart entre les évolutions observées (avec CICE) et les évolutions prédites (sans CICE) à « l’intensité de traitement » de la branche en CICE. Une régression économétrique simple permet de mesurer l’impact sur les variables d’intérêt (emplois, salaires, prix, investissement) du CICE en contrôlant des effets caractéristiques de la branche et de l’année. On peut calculer l’impact du CICE sur les différentes variables d’intérêt ;
 
 <!-- p. 61 -->
-<!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe OFCE Annexe 4 -->
 
 - la dernière étape consiste enfin à injecter les impacts du CICE précédemment calculés dans un modèle macro-économétrique pour prendre en compte les effets de bouclage macroéconomiques et ceux du financement (les hausses d’impôts et les baisses de dépenses publiques qui ont accompagné la mise en place du CICE afin d’en financer une partie).
 
@@ -857,7 +815,6 @@ La méthode, développée pour l’occasion, enchaîne 4 étapes :
 Il y a deux façons de commenter ces résultats. La première s’attarde aux différentes étapes pour juger de la crédibilité générale des résultats. La seconde vise à juger de la plausibilité des résultats au regard du fonctionnement de l’économie française.
 
 <!-- p. 62 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 ###### A – Les principales étapes
 
@@ -876,7 +833,6 @@ C’est exactement ce que l’on observe : dans les services, les entreprises au
 Cependant, au moment de passer aux simulations macroéconomiques, seuls les effets mesurés en équilibre partiel sur les services sont pris en compte. Les auteurs de l’étude considèrent les résultats sur les prix dans l’industrie trop fragiles et surtout d’ampleur trop importante à leurs yeux (compte tenu des montants de CICE obtenus par ces branches) pour être introduits dans le modèle. Il reste qu’une partie de l’effet du CICE n’est peut-être pas pris en compte dans l’étude… et au total les effets sur l’emploi sont peut-être sous-estimés. Il nous manque ici une bonne compréhension de ce qui se passe dans l’industrie.
 
 <!-- p. 64 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 #### Adrien Lagouge
 
@@ -891,7 +847,6 @@ Pour bref rappel, la méthodologie d’évaluation employée comporte trois éta
 La première et la dernière étape de cette approche ont déjà bénéficié de nombreux commentaires aux cours des précédents rapports et n’appellent donc pas de commentaires supplémentaires. En revanche, les choix méthodologiques opérés pour la seconde étape peuvent encore être discutés et invitent à mon sens à considérer les résultats présentés avec prudence. Le point principal qui semble se distinguer de l’étude détaillée des tableaux de résultats économétriques est, quelle que soit la variable économique considérée, la grande hétérogénéité selon le type de pondération retenue des valeurs des effets mesurés du CICE. Pour la variable d’emploi, l’effet mesuré du CICE varie ainsi du simple au triple selon que l’on utilise une simple régression par moindres carrés ordinaires (MCO) ou une régression pondérée par le nombre d’entreprises au sein de chaque secteur.
 
 <!-- p. 65 -->
-<!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe OFCE Annexe 4 -->
 
 Le choix de procéder à une pondération dans la régression est avant tout une méthode de correction de l’hétéroscédasticité des résidus. Elle ne devrait donc pas en tant que telle modifier la valeur calculée de l’estimande mais uniquement son écart-type et donc son éventuelle significativité (via l’estimation de son intervalle de confiance). Ce résultat économétrique général est certes seulement valable de manière asymptotique, c’est-à-dire dans des échantillons de grande taille et il peut être mis en défaut à distance finie dans des échantillons de plus petite taille comme celui construit dans cette étude. Il est néanmoins légèrement étonnant que la valeur de l’effet estimé soit si dépendante de la variable de pondération retenue.
 
@@ -900,14 +855,12 @@ Pour se convaincre de la pertinence d’utiliser des pondérations lors de ces r
 De fait, à la lecture des différentes figures proposées lors de la présentation des résultats de cette deuxième étape, la présence d’hétéroscédasticité dans les résidus n’est pas évidente au premier regard. Une conclusion apparaissant toutefois comme robuste est que les résidus correspondant aux observations d’un même secteur pour plusieurs années successives sont, dans la plupart des cas, fortement regroupés au sein du nuage de points total. Les observations semblent donc présenter une structure de corrélation en clusters, ce qui est relativement fréquent pour de telles données de panel. Dans ce cadre, ne pas tenir compte lors de l’estimation de cette structure de corrélation risque de biaiser à la baisse l’écart-type des effets mesurés du CICE sur les différentes variables considérées et donc de biaiser à la hausse leur significativité. La présentation dans les tableaux de résultats d’écarts-types clusterisés au niveau sectoriel plutôt que d’écarts-types simples serait peut-être judicieuse afin de garantir une inférence robuste et de s’assurer que les résultats mis en avant sont bien significatifs1.
 
 <!-- p. 66 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Pour conclure, je trouve qu’il serait utile de mettre en perspective les résultats agrégés de cette nouvelle étude avec ceux des précédents travaux menés avec la même méthodologie. Cette étude constitue en quelque sorte une évaluation finale du CICE puisqu’elle tient compte de l’intégralité de sa montée en charge sur la période 2013-2017. Dans ces conditions, la mise en évidence d’un effet récessif sur le PIB en 2017 lié à l’introduction du CICE et à son mode particulier de financement est une conclusion particulièrement forte et originale par rapport à ce qui a été dit jusqu’à présent par ce comité. Elle gagnerait donc à mon avis à être plus commentée par les auteurs afin que son interprétation puisse être facilitée dans l’hypothèse où elle viendrait à être utilisée dans le débat public autour de cette mesure de politique publique.
 
 [^1]: 1 À défaut, l’inclusion d’effets fixes sectoriels dans les différentes régressions serait un premier palliatif mais qui ne garantirait en rien d’épuiser entièrement la structure des corrélations éventuellement présentes dans les données.
 
 <!-- p. 67 -->
-<!-- entete-page: Rapports de lecture sur l’étude finale de l’équipe OFCE Annexe 4 -->
 
 #### Thomas Bourdais
 
@@ -932,7 +885,6 @@ biens, mais celui-ci serait difficilement quantifiable. En effet, bien que les e
 − les effets du CICE sur l’investissement seraient nuls dans les biens et les services.
 
 <!-- p. 68 -->
-<!-- entete-page: Évaluation du crédit d’impôt pour la compétitivité et l’emploi -->
 
 Au total, cette première étape suggère que le CICE aurait permis d’augmenter la masse salariale dans les services, à travers l’emploi ou le salaire moyen, tandis qu’il aurait permis de baisser les prix dans les secteurs produisant des biens.
 

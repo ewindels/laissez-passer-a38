@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -136,7 +135,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Enseignement scolaire 9 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
@@ -188,12 +186,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Enseignement scolaire 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -321,10 +317,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Enseignement scolaire 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -416,14 +410,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS ET DES EMPLOIS Mission Enseignement scolaire 15 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 140
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du premier degré Programme n° 140 17 -->
 
 ### PROGRAMME 140
 
@@ -441,7 +433,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire public du premier degré Programme n° 140 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -454,7 +445,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’année 2007 pour l’enseignement primaire a permis de construire les bases sur lesquelles cet enseignement va pouvoir évoluer et être évalué. L’existence d’un « noyau dur » de la difficulté scolaire à l’entrée au collège, évalué à 15 % des élèves par le Haut Conseil de l’Education (HCE), a justifié une réflexion nouvelle sur le contenu des enseignements, leur organisation et sur les modalités d’évaluation des acquis des élèves du primaire. En présentant les résultats de cette réflexion, le ministre de l’Education nationale a précisé l’ambition qui doit être celle du premier degré de l’école : « diviser par trois, en cinq ans, le nombre d’élèves qui sortent de l’école primaire avec de graves difficultés et diviser par deux le nombre d’élèves ayant pris une année de retard dans leur scolarité ». Pour ce faire, plusieurs mesures ont été mises en œuvre ou sont actuellement en cours de mise en œuvre. Le renouvellement des programmes du primaire sera effectif à la rentrée scolaire 2008 : à l’issue de la phase de consultation débutée le 20 février 2008, les projets de programmes seront présentés au conseil supérieur de l’Education. Plus lisibles et plus précis, ces programmes consacrent un recentrage sur les apprentissages fondamentaux, avec un accent particulier mis sur le français et les mathématiques, et visent à clarifier les apports de chaque niveau, y compris de l’école maternelle, pour s’assurer que chaque élève est préparé à l’accession au niveau supérieur. Une nouvelle organisation du temps scolaire verra également le jour à la rentrée 2008 : le samedi matin sera rendu aux familles et les deux heures d’enseignement hebdomadaires ainsi libérées seront réinvesties essentiellement pour le soutien par petits groupes aux élèves en difficulté scolaire. L’accompagnement éducatif, mis en place au cours de l’année scolaire 2007-2008 dans les écoles des communes volontaires, sera étendu à compter de la rentrée 2008 aux écoles élémentaires relevant de l’éducation prioritaire. Enfin, dès 2008, des stages de remise à niveau destinés aux élèves volontaires de CM1 et de CM2 en difficulté scolaire seront organisés lors des vacances de printemps et des vacances d’été. Les données disponibles pour l’année 2007 en matière d’acquis des élèves en français et en mathématiques reposent sur des évaluations standardisées passées par un échantillon représentatif d’élèves de CM2. Elles confirment l’existence de difficultés scolaires importantes pour 10 à 15 % des élèves en fin d’école élémentaire. Insuffisante, ces méthodes d’évaluation des difficultés relatives seront revues au cours de l’année scolaire 2008-2009. Ainsi, un effort considérable sera porté sur l’évaluation des acquis des élèves, condition essentielle pour traiter le plus précocement possible la difficulté scolaire et mieux préparer l’entrée au collège. Dès l’année scolaire 2008-2009, des outils méthodologiques seront mis à la disposition des enseignants pour évaluer les compétences du socle commun aux deux premiers paliers, les classes de CE1 (mathématiques, français et compétences sociales et civiques) et de CM2 (ensemble des compétences) ; en particulier, seront mises en place des évaluations dites « bilans » en classes de CE1 et de CM2 en français et en mathématiques ; ces évaluations se dérouleront aux mois de mai pour les CE1 et janvier pour les CM2. La poursuite de la baisse du retard à l’entrée en 6ème devrait s’accélérer grâce aux différents dispositifs de soutien aux élèves en difficulté mis en place : les programmes personnalisés de réussite éducative, l’utilisation au profit des élèves les plus en difficulté des deux heures hebdomadaires rendues disponibles par la suppression du samedi matin et les stages de remise à niveau pendant les vacances scolaires. En dépit d’une baisse du pourcentage d’élèves en retard à l’entrée en 6ème de 0,5 point, soit de 3 %, la cible 2007 n’a pas été atteinte, ce qui s’explique en partie par la forte inertie de cet indicateur (il n’est en fait influencé que par les parcours scolaires des élèves entrant en 6ème l’année donnée). Techniquement, la mise en place progressive du système d’information du 1er degré devrait permettre à court terme d’améliorer significativement le pilotage du 1er degré, de fiabiliser le constat de rentrée et d’autoriser une meilleure analyse statistique des parcours scolaires des élèves. A terme, ceci devrait permettre une meilleure répartition des moyens sur le territoire, objectif encore susceptible d’amélioration aujourd’hui. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 140 Enseignement scolaire public du premier degré 19 -->
 
 ### OBJECTIF 1 : Conduire tous les élèves à la maîtrise des compétences de base exigibles au terme de la scolarité primaire
 
@@ -483,7 +473,6 @@ Réussite" des proportions d’élèves maîtrisant les compétences de base en 
 - INDICATEUR 4.2 : Part du potentiel enseignant en responsabilité d’une classe
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -516,7 +505,6 @@ Réussite" des proportions d’élèves maîtrisant les compétences de base en 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -545,7 +533,6 @@ Réussite" des proportions d’élèves maîtrisant les compétences de base en 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -596,7 +583,6 @@ Réussite" des proportions d’élèves maîtrisant les compétences de base en 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 23 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -618,7 +604,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -657,7 +642,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du premier degré CRÉDITS DU PROGRAMME Programme n° 140 25 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -704,7 +688,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Enseignement scolaire public du premier degré Programme n° 140 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -723,7 +706,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 140 Enseignement scolaire public du premier degré 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -759,7 +741,6 @@ Action n°06 (4,68%)
 Action n°07 (0,53%)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire public du premier degré Programme n° 140 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -780,7 +761,6 @@ ACTION n° 06 : Pilotage et encadrement pédagogique
 ACTION n° 07 : Personnels en situations diverses
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -832,7 +812,6 @@ Commentaires techniques : Cet indicateur est doté d’une inertie importante, l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de leur scolarité primaire, le niveau 1 du Brevet Informatique et Internet (B2i)
 
@@ -861,7 +840,6 @@ Commentaires techniques : Dans l’attente d’un système d’information adapt
 C’est la première année que des résultats concernant l’acquisition par les élèves des compétences de base en français et en mathématiques sont disponibles. Il n’est donc pas possible pour l’instant d’établir des comparaisons temporelles. Les expérimentations effectuées (lors de l’élaboration des tests de compétence)  pouvaient laisser penser que les valeurs obtenues seraient de l’ordre de 85 à 90 %. Les valeurs obtenues en mathématiques correspondent bien aux attentes ; cela n’est pas le cas en français, même en prenant en compte la marge d’incertitude liée à la pratique de l’échantillonnage. Les dispositifs de soutien mis en place devraient permettre d’améliorer la situation dans les années à venir. Corrélativement le taux de retard à l’entrée en 6ème devrait continuer à baisser, le redoublement n’étant plus considéré comme une solution systématique à la difficulté scolaire. En ce qui concerne l’apprentissage de l’allemand, les résultats enregistrés marquent une nouvelle baisse. Il est clair que l’objectif de 13.6 % ne pourra pas être tenu ; l’objectif actuellement recherché est de stabiliser la situation dans le premier degré et de développer l’apprentissage de l’allemand dans le second degré par l’ouverture de classes bi langues en 6ème, ou de langue vivante 2 en 5ème.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 31 -->
 
 ### OBJECTIF n° 2 : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
@@ -916,7 +894,6 @@ Commentaires techniques : Dans l’attente des résultats concernant le socle co
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Commentaires techniques : Dans l’attente d’un système d’information adapté, et en l’absence de données suffisamment pertinentes, cet indicateur n’est pas renseigné.
 
@@ -939,7 +916,6 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 - le constat global s’accompagne qualitativement d’une augmentation très sensible du nombre d’élèves handicapés recensés avec un projet personnalisé de scolarisation - d’un peu plus de 81000 en 2006 à un peu plus de 91500 en 2007.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 33 -->
 
 - les informations disponibles pour 2007 font état d'une augmentation générale de plus de 2,7%, cette fois en valeur absolue du nombre d’élèves handicapés scolarisés en milieu ordinaire (1er et 2nd degré). OBJECTIF n° 3 : Disposer d’un potentiel d’enseignants qualitativement adapté
 
@@ -970,7 +946,6 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 3.6 : Taux de rendement du remplacement
 
@@ -987,7 +962,6 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 L’indicateur « proportion d’enseignants inspectés au cours des cinq dernières années » permet de mesurer indirectement l’accompagnement des enseignants dans leur exercice professionnel. Ces inspections permettent en effet de suivre la mise en œuvre des orientations de la politique éducative et d’assurer un rôle de conseil ; la notation attribuée après inspection étant un des paramètres de l’avancement. La valeur constatée, qui dépasse la prévision ainsi que l’objectif cible précédemment arrêté, marque une progression sensible de la fréquence des inspections. Le volume de formation consacrée aux priorités nationales caractérise l’importance donnée par les services déconcentrés au pilotage de l'action pédagogique par la formation continue. Si les contenus des priorités nationales évoluent dans le temps, le plus souvent de manière cyclique, le principe des orientations nationales données sous la forme de priorités donnent un indicateur susceptible d’évaluer la cohérence entre les volets départementaux des plans académiques de formation continue et les orientations de la politique éducative et donc de garantir un potentiel d’enseignants potentiellement adapté. La valeur 2006 de la part du volume global de formation consacré aux priorités nationales passe de 41% (2006) à 38% en 2007. Cette inflexion est probablement liée à la modification structurelle de la formation, la formation initiale différée étant désormais un droit pour tous les néo-titulaires (selon la circulaire n° 2007-045 du 23-2-2007) et l’installation, en 2007 de la priorité « dispositifs d’aide et de soutien pour la réussite des élèves » dans une phase de démarrage. La part des crédits de formation consacrée à la spécialisation des personnels relevant des aides spécialisées, des enseignements adaptés et de la scolarisation des élèves en situation de handicap s'est accrue en 2007 (+2 points par rapport à 2006). L’indicateur actuel est sensible à l'éloignement des académies des centres de formation et au nombre de candidatures aux formations longues nationales. L'application de la loi de 2005 invitant à un effort soutenu voire amplifié dans ce domaine, il apparaît souhaitable de faire évoluer cet indicateur pour mieux prendre en compte la réalité de la formation dispensée. A cet égard, un indicateur de la part des « journées-stagiaires » consacrées à l’ASH figurera dans le RAP 2008. Les indicateurs portant sur le remplacement montrent également une situation saine au niveau national comme dans la plupart des académies. Le taux de remplacement des enseignants (en congé maladie ou maternité) confirme en 2007 l'amélioration constante observée depuis plusieurs années. Le taux de rendement du remplacement est depuis une dizaine d’années en constante amélioration. En 2006, ce taux avait été inférieur à la prévision (78,8 % contre 80 %), en 2007 l’indicateur progresse, maintenant un écart à la prévision (80,34 % contre 83 %).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 140 Enseignement scolaire public du premier degré 35 -->
 
 ### OBJECTIF n° 4 : Promouvoir un aménagement équilibré du territoire éducatif
 
@@ -1016,7 +990,6 @@ L’indicateur « proportion d’enseignants inspectés au cours des cinq derni�
 Le point de vue du contribuable et celui du citoyen se rejoignent dans cet objectif d'optimisation des moyens qui est aussi un objectif d'équité. Il s'agit en effet de faire en sorte que les moyens alloués au programme soient répartis le mieux possible entre les territoires et mobilisés effectivement au service des élèves. L'équilibre des dotations, calculées en emplois de personnels enseignants montre une amélioration dans l’équilibre des moyens puisque le nombre d’académies qui peuvent être considérées comme ayant une dotation équilibrée de ce point de vue s’est amélioré : il est passé de 17 à 18. L’ambition initiale de porter à 21 le nombre d’académies était probablement peu réaliste compte tenu des redéploiements d’effectifs qu’il aurait fallu opérer. Le choix a été fait de limiter l’ampleur du rééquilibrage afin de stabiliser les structures.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1057,7 +1030,6 @@ Le projet de loi de finances 2007 prévoyait des crédits hors titre 2 à hauteu
 - l’amendement du gouvernement destiné à financer la décristallisation des pensions des anciens combattants ressortissants des pays autrefois placés sous souveraineté française : - 3 000 000 €, - la réserve parlementaire votée par l’Assemblée Nationale et le Sénat : + 87 000 €.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 37 -->
 
 Des mouvements  de crédits sont intervenus en gestion 2007 : Une première série de mesures a concerné la réserve de précaution constituée en début de gestion. Compte tenu de l’amendement du gouvernement ayant minoré de 3 M€ le hors titre 2 de ce programme, le montant mis en réserve a été limité à 584 909 €. La quasi-intégralité de cette somme, soit 582 195 €, a été annulée par les textes suivants :
 
@@ -1074,7 +1046,6 @@ D’autres mouvements, intervenus en cours de gestion, ont modifié le montant d
 - 16 233 882 € ont été transférés vers le hors titre 2, le 26 février 2007, afin de compenser, par le biais de subventions versées à des associations assurant la mise en œuvre de politiques éducatives, notamment la Ligue de l’Enseignement, la Fédération des Associations Départementales des Pupilles de l’Enseignement Public (FGADPEP), les Centres d’Entraînement aux Méthodes d’Education Active (CEMEA), la Fédération des Oeuvres Educatives et de Vacances de l’Education Nationale (FOEVEN) et l’association Francas, la transformation de mises à disposition d’agents dorénavant détachés (312 agents). Ces détachements ont pris effet pour la plupart en novembre 2006. Toutefois, il n’était pas possible de connaître, au moment de l’élaboration du PLF, la date effective du détachement des agents, leur niveau de rémunération et leur programme d’imputation. Ceci a conduit en gestion 2007 à la mise en œuvre de mesure de fongibilité pour permettre le financement de la compensation des rémunérations de ces personnels, - 2 500 000 € ont été transférés vers le hors titre 2 le 4 septembre 2007 au titre de l’attribution au Centre National d’Enseignement à Distance (CNED) d’une subvention destinée à compenser la prise en charge de la rémunération des personnels enseignants du premier degré affectés sur des postes adaptés de longue durée jusqu’à présent rémunérés sur le titre 2 (211 ETP soit 53 ETPT), - 2 000 000 € ont été transférés le 27 décembre 2007 compte tenu de la situation excédentaire des programmes du titre 2 de la mission « Enseignement scolaire » et reportés sur la gestion 2008. La répartition entre académies au titre de cette fongibilité asymétrique pour « efforts de gestion » a reposé sur une analyse, tous programmes confondus, de l’exécution du titre 2 des programmes de la mission enseignement scolaire. Ces mouvements sur les programmes 140, 141, 230 et 214 ont représenté un montant total de 25 M€.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Compte tenu de ces différents mouvements, le montant des crédits disponibles en 2007, qui intègre la fongibilité, a été de :
 
@@ -1099,7 +1070,6 @@ Les crédits consommés en 2007 s’élèvent à :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 39 -->
 
 <!-- tableau id=p039-t113 pages=39 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -1132,7 +1102,6 @@ Les départs des inspecteurs s'élèvent à 172. Les départs des enseignants du
 Les entrées correspondent aux titularisations d’enseignants stagiaires à l’IUFM auxquelles s'ajoutent les 2 554 enseignants recrutés sur liste complémentaire en cours d'année, les recrutements d'inspecteurs et les lauréats en 2007 des concours de professeurs des écoles. Elles s'élèvent à 15 053 enseignants du premier degré, 14 064 enseignants stagiaires et 155 inspecteurs. Ces entrées ont lieu à la rentrée scolaire. Le niveau du recrutement des enseignants s'est ajusté, par la liste complémentaire, aux sorties constatées. Les entrées de stagiaires comprennent les professeurs des écoles recrutés sur liste complémentaire à la rentrée précédente. En 2006, ces recrutements ont été de 2 024 alors que 814 recrutements étaient prévus, le nombre de stagiaires 2007 est donc supérieur à celui attendu
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p040-t139 pages=40 -->
 - **Titre** : Entrées – sorties par catégorie d’emplois – 2007
@@ -1170,7 +1139,6 @@ La consommation relevée dans ODE est de 331 871 ETPT. Il convient de redresser 
 - le plafond d’emplois 2007 de l'action 04 a été surestimé : il a pris en compte l’ensemble des professeurs exerçant dans des écoles d’application des instituts de formation des maîtres alors qu’une partie d’entre eux est imputée normalement sur les actions 01 et 02, - il en est de même pour celui de l'action 07, certaines opérations visant à diminuer le nombre de MAD n’ayant pas été prises en compte. Ces corrections ont fait l'objet d'un rééquilibrage dans le plafond d'emplois de la LFI 2008.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 41 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -1197,7 +1165,6 @@ En liminaire, il convient de préciser que si la budgétisation du titre 2 de ce
 - Prestations sociales : 77M€. Un dépassement de 10M€ est constaté par rapport à la budgétisation (voir infra).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COUTS MOYENS PAR CATEGORIE D’EMPLOIS
 
@@ -1236,7 +1203,6 @@ Les prestations sociales obligatoires versées aux agents en 2007 ont représent
 - 7M€ au titre de l’indemnisation du chômage, soit une dépense supérieure de plus de 2 M€ par rapport à la budgétisation.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 43 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1258,7 +1224,6 @@ La consommation constatée en 2007 correspond globalement au montant des crédit
 - du 1er janvier au 31 août 2007 : 1 276, - du 1er septembre au 31 décembre 2007 : 1 097. La diminution, à la rentrée 2007, du nombre des instituteurs dont la rémunération est remboursée à la collectivité territoriale de Mayotte s’explique, pour l’essentiel, par le fait que 200 instituteurs de Mayotte ont été intégrés dans la fonction publique de l’Etat en application de la loi de programme pour l’Outre-mer du 21 juillet 2003, qui prévoit d’ici 2010 l’intégration des agents territoriaux exerçant des fonctions relevant de la compétence de l’Etat. Leur rémunération est alors assumée directement par l’Etat et prise en charge sur le titre 2 du programme.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p044-t170 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1288,7 +1253,6 @@ La consommation constatée en 2007 correspond globalement au montant des crédit
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1320,7 +1284,6 @@ Les dépenses de fonctionnement courant imputées sur cette action sont destiné
 Le montant des frais de déplacement imputés sur cette action concerne les enseignants en service partagé sur plusieurs écoles. Aucun crédit n’avait été inscrit sur cette action en LFI 2007, la dépense étant forfaitairement prévue sur l’action 02. Instituteurs rémunérés par la collectivité de Mayotte : 5,47 M€ (cf. : coûts synthétiques transversaux).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p046-t150 pages=46 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1355,7 +1318,6 @@ Sur l’action 02 « Enseignement élémentaire », on constate un écart de 20,
 - activités de littérature et de lecture : 764 608 €, - apprentissage des langues vivantes : 290 357 €, - activités artistiques et culturelles : 2 670 741 €, - apprentissage des sciences et de l’environnement : 413 295 €, - développement des technologies de l’information et de la communication pour l’enseignement (TICE) : 3 133 874 €, - actions éducatives transversales : 4 942 566 €.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 47 -->
 
 ### Droits d’auteur et de reprographie : 5,44 M€
 
@@ -1389,7 +1351,6 @@ Les crédits d’intervention concernent quatre types de dépenses :
 - des subventions accordées à des associations et des collectivités territoriales soutenant les politiques éducatives développées dans l’enseignement élémentaire, notamment l’Académie des Sciences pour l’opération « La Main à la Pâte », des partenariats des écoles dans le cadre de voyages scolaires et des classes culturelles transplantées, soit 1,75 M€, pour un montant inscrit en LFI 2007 de 0,88 M€, - la mise en œuvre, au titre du contrat de développement 2006-2010, du plan d’accès aux TICE pour les établissements des trois îles de Nouvelle-Calédonie. Le montant inscrit en LFI 2007 étant de 0,18 M€, 0,05 M€ ont été imputés sur cette action et 0,13 M€ sur l’action 03, - la compensation, par convention avec les associations concernées, de la rémunération des enseignants du premier degré qui, auparavant mis à disposition, sont détachés auprès de ces associations. Le montant de cette compensation s’est élevé à 16,23 M€. Elle a été financée par une mesure de fongibilité asymétrique (cf analyse générale de l’exécution), - la réserve parlementaire : les crédits inscrits en LFI étaient d’un montant de 0,05 M€, la dépense a été de 0,04 M€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p048-t147 pages=48 -->
 - **Titre** : ACTION n° 03 : Besoins éducatifs particuliers
@@ -1433,7 +1394,6 @@ Les dépenses d’intervention concernent :
 - la mise en œuvre, pour 134 080 €, au titre du contrat de développement 2006-2010, du plan d’accès aux TICE pour les établissements des trois îles de la Nouvelle-Calédonie, (cf. : action 02, crédits d’intervention),
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 49 -->
 
 - le versement de subventions à des associations et des collectivités territoriales intervenant dans le cadre du temps scolaire. ACTION n° 04 : Formation des personnels enseignants
 
@@ -1460,7 +1420,6 @@ Les crédits de l’action 04 « Formation des personnels enseignants » recouvr
 - Certificat d’aptitude professionnelle pour les aides spécialisées, les enseignements adaptés et la scolarisation des élèves en situation de handicap (CAPA-SH) : 1 773 stagiaires en 2006-2007, 1 849 inscrits en 2007-2008, - Diplôme d’Etat de psychologue scolaire (DEPS) : 175 stagiaires en 2006-2007, 150 inscrits en 2007-2008, - Diplôme de directeur d’établissement d’éducation adaptée et spécialisée (DDEAS) : 129 stagiaires en 2006-2007, 116 inscrits en 2007-2008.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le coût unitaire d’une journée stagiaire est estimé à 14 €.
 
@@ -1510,7 +1469,6 @@ Le montant des crédits consommés en 2007 fait apparaître un écart de +0,83 M
 - l’augmentation du nombre de conseillers pédagogiques et faisant fonction : 3 300 prévus pour 3 362 constatés,
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 140 Enseignement scolaire public du premier degré 51 -->
 
 - l’augmentation du nombre des déplacements des IEN (objectif d’inspecter les enseignants tous les 3 ans) : 1 300 prévus pour 1 350 constatés, soit au total une augmentation de 2% du nombre d’agents à indemniser par rapport au nombre prévu. Ce constat de gestion, déjà identifié en 2007 à l’occasion de l’élaboration du RAP 2006, a conduit à porter cette enveloppe à 6 M€ dans le PAP 2008.
 
@@ -1532,7 +1490,6 @@ Il s’agit d’une imputation erronée. Cette dépense concerne deux subvention
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1627,7 +1584,6 @@ RECHERCHE UNIVERSITAIRE
 RECHERCHE UNIVERSITAIRE
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 53 -->
 
 <!-- tableau id=p053-t168 pages=53 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -1666,7 +1622,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 Ventilation des dépenses de l’action « Remplacement » : les moyens de remplacement ont vocation à être utilisées à tous les niveaux d’enseignement du premier degré. Aussi, les dépenses de cette action sont ventilées sur les actions « Enseignement pré-élèmentaire », « Enseignement élèmentaire » et « Besoins éducatifs particuliers » en fonction des effectifs d’ETP inscrits sur ces actions. Ventilation des dépenses de l’action « Pilotage et encadrement pédagogique » : Une première distinction est opérée entre les dépenses consacrées aux missions des personnels d’inspection des autres dépenses. Au sein des dépenses consacrées aux missions des inspecteurs de l’éducation nationale une distinction est ensuite opérée entre leurs missions d’inspection et leurs missions de formation continue ou relative à la carte scolaire. En effet, seules les missions d’inspection des inspecteurs de l’éducation nationale sont exercées à la fois dans l’enseignement public et dans l’enseignement privé. Une fois isolées, les dépenses consacrées aux missions d’inspection sont ventilés au prorata des effectifs d’ETP d’enseignants des actions « Enseignement pré-élémentaire », « Enseignement élémentaire » et « Besoins éducatifs particuliers » ; Les dépenses restantes, destinées aux missions de formation continue ou aux missions relative à la carte solaire, sont ventilées au prorata des effectifs d’ETPT d’enseignants sur les actions « Enseignement pré-élémentaire », « Enseignement élémentaire » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 1er degré ». Ventilation des dépenses de l’action « Personnels en situations diverses » : l’intégralité des dépenses de cette action est, dans un premier temps, additionnée aux dépenses de l’action « Personnels en situations diverses » du programme « Enseignement scolaire public du second degré ». L’ensemble de ces dépenses est ensuite ventilé sur plusieurs actions des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré » et « Vie de l’élève » au prorata des effectifs d’ETP des actions concernées. Pour le programme
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2007 -->
 
 « Enseignement scolaire public du premier degré », les actions sur lesquelles sont ventilés des dépenses sont les suivantes : « Enseignement pré-élémentaire », « Enseignement élémentaire » et « Besoins éducatifs particuliers ». ANALYSE DES RÉSULTATS
 
@@ -1698,14 +1653,12 @@ Le montant total des dépenses exécutées en 2007 diffère du montant des créd
 Ventilation des dépenses en provenance du programme « Soutien de la politique de l’éducation nationale » au prorata du poids des dépenses inscrites sur les actions constituant les actions de politique publique du programme « Enseignement scolaire public du premier degré » : Enseignement-pré-élémentaire », « Enseignement élémentaire », « Besoins éducatifs particuliers » et « Formations des personnels enseignants ». Une partie des dépenses consacrés aux IUFM  inscrits sur le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est ventilée sur l’action « Formation des personnels enseignants ».
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du premier degré ANALYSE DES COÛTS Programme n° 140 55 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’utilisation de clés de répartition forfaitisées entre actions au sein des programmes et entre programmes ne permet pas de conduire une analyse détaillée des écarts de coûts constatés. Les dépenses déversées sur le programme correspondent principalement aux dépenses du programme « Soutien de la politique de l’éducation nationale » et représentent un montant de 554 M€. In fine les écarts par rapport à la loi de finances initiale, constatés en exécution 2007, se répercutent dans les mêmes proportions et conditions en analyse des coûts.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1745,7 +1698,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 141
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré Programme n° 141 59 -->
 
 ### PROGRAMME 141
 
@@ -1764,7 +1716,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1781,7 +1732,6 @@ Le second degré doit connaitre dans les prochaines années des transformations 
 - INDICATEUR 1.1 : Taux d’accès au baccalauréat - INDICATEUR 1.2 : Proportion de bacheliers généraux parmi les enfants de familles appartenant aux CSP défavorisées
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 141 Enseignement scolaire public du second degré 61 -->
 
 - INDICATEUR 1.3 : Taux de sorties aux niveaux VI et V bis.
 
@@ -1846,14 +1796,12 @@ Réussite" - INDICATEUR 2.4 : Proportion d’élèves handicapés parmi les él�
 - INDICATEUR 7.1 : Nombre d’académies bénéficiant d’une dotation équilibrée - INDICATEUR 7.2 : Part du potentiel d’enseignement consacrée à l’activité d’enseignement en classe (ou groupes)
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du second degré Programme n° 141 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 - INDICATEUR 7.3 : Pourcentage d’heures d’enseignement non assurées - INDICATEUR 7.4 : Pourcentage de collèges et de LP à faibles effectifs (= établissements comptant moins de 200 élèves).
 
 - INDICATEUR 7.5 : Pourcentage d’heures d’enseignement délivrées devant des groupes de moins de dix élèves ou moins
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1900,7 +1848,6 @@ Réussite" - INDICATEUR 2.4 : Proportion d’élèves handicapés parmi les él�
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 65 -->
 
 <!-- tableau id=p065-t254 pages=65 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -1943,7 +1890,6 @@ Réussite" - INDICATEUR 2.4 : Proportion d’élèves handicapés parmi les él�
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1985,7 +1931,6 @@ Réussite" - INDICATEUR 2.4 : Proportion d’élèves handicapés parmi les él�
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 67 -->
 
 <!-- tableau id=p067-t254 pages=67 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -2025,7 +1970,6 @@ Réussite" - INDICATEUR 2.4 : Proportion d’élèves handicapés parmi les él�
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2054,7 +1998,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 69 -->
 
 <!-- tableau id=p069-t237 pages=69 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2095,7 +2038,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2143,7 +2085,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré CRÉDITS DU PROGRAMME Programme n° 141 71 -->
 
 <!-- tableau id=p071-t137 pages=71 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2154,7 +2095,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -2194,7 +2134,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 141 Enseignement scolaire public du second degré 73 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2251,7 +2190,6 @@ Action n°13 (0,47%)
 Action n°14 (0,31%)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -2260,7 +2198,6 @@ Le programme "enseignement public du second degré" couvre un champ à la fois l
 - le premier cycle de l'enseignement secondaire qui relève du collège, - le second cycle qui relève du lycée, - des formations diverses : formations par apprentissage (du niveau V au niveau III), formations post-baccalauréat dans les STS et les CPGE et formation continue des adultes. Pour atteindre son objectif, faire accéder tous ses élèves à la maîtrise du socle commun de connaissances et de compétences prévu par la loi d'orientation et de programme pour l'avenir de l'école du 23 avril 2005, le collège qui s’adresse à la quasi-totalité d’une classe d’âge doit relever le défi de la grande hétérogénéité des élèves. Par ailleurs, dans certains collèges, des sections d’enseignement général et professionnel adapté (SEGPA) dispensent à des élèves en grande difficulté scolaire, à l’issue de l’école, des enseignements leur permettant d’accéder à une formation qualifiante et diplômante de niveau V ; des EPLE spécialisés -les établissements régionaux d’enseignement adapté (EREA), offrant également ces enseignements. Le lycée offre des voies de formation diversifiées : la voie générale et la voie technologique dans les lycées d’enseignement général et technologique (LEGT) et la voie professionnelle en lycée professionnel (LP) ; chacune ayant sa spécificité et menant à un type de baccalauréat ; entre ces voies de formation existent des passerelles pour permettre d’éventuelles réorientations. Au cours des vingt dernières années, le lycée s’est fortement ouvert à tous les élèves pour leur permettre d’acquérir, en LEGT ou en LP, un ensemble de savoirs les préparant à leur vie d’adultes capables d’assumer pleinement leur rôle de citoyens, de poursuivre des études ou de s’insérer dans la vie active. Cette volonté de démocratisation s’est traduite par le développement du baccalauréat professionnel qui a contribué, dans les années 1990, à la forte progression du taux de bacheliers. Cette volonté a été renouvelée par la loi d'orientation et de programme pour l'avenir de l'école du 23 avril 2005 : le rapport annexé au projet de loi, approuvé par le Parlement, fixant au système éducatif l'objectif d'assurer l'accès au niveau du baccalauréat à 80% d'une classe d'âge. Contribuent à cette démocratisation les profondes évolutions du lycée mises en œuvre au cours des dernières années et en ajustement permanent : rénovation des filières, définition des équilibres entre séries, diversification et décloisonnement, rénovation des contenus d’enseignement et implication plus étroite des lycéens dans leurs apprentissages et leur formation de citoyen, développement de l'apprentissage sous statut public… Au collège comme au lycée, l'action en direction des élèves se diversifie lorsqu’elle vise des élèves ayant des besoins éducatifs particuliers, des jeunes en rupture scolaire ou en voie de décrochage. L'enseignement du second degré, qui s'inscrit dans les objectifs européens, est en outre caractérisé par une ouverture croissante à l'international : des sections spécifiques sont conçues pour offrir aux élèves un apprentissage renforcé d’une langue vivante avec notamment un enseignement en langue étrangère de certaines disciplines, des partenariats scolaires mis en œuvre dans le cadre de coopérations binationales concourent à développer la mobilité des élèves et des personnels et favorisent l’apprentissage des langues étrangères. Le directeur général de l'enseignement scolaire, responsable du programme sous l'autorité du ministre de l'éducation nationale, en définit les priorités, les grands axes stratégiques et en pilote l'exécution : ainsi, il alloue aux autorités académiques les moyens en crédits et en emplois destinés à la mise en œuvre de ce programme aux niveaux déconcentrés, fixe leurs objectifs et évalue leurs résultats.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 141 Enseignement scolaire public du second degré 75 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -2293,7 +2230,6 @@ ACTION n° 13 : Personnels en situations diverses
 ACTION n° 14 : Subventions globalisées aux EPLE
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2347,7 +2283,6 @@ Commentaires techniques : Les valeurs indiquées sont provisoires, l’indicateu
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 77 -->
 
 ### INDICATEUR 1.5 : Proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français et en mathématiques
 
@@ -2398,7 +2333,6 @@ Commentaires techniques : Cet indicateur sera mesuré à compter également de l
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 1.9 : Taux d’accès des élèves de 2nde GT au baccalauréat général ou technologique.
 
@@ -2427,7 +2361,6 @@ Commentaires techniques : Cet indicateur sera mesuré à compter également de l
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 79 -->
 
 ### INDICATEUR 1.14 : Proportion d’élèves apprenant l’allemand
 
@@ -2461,7 +2394,6 @@ Commentaires techniques : Cet indicateur sera mesuré à compter également de l
 Taux d’accès au baccalauréat : l’année 2007 marque une légère inflexion de l’indicateur à 64,0%, par rapport à 2006 qui marquait une forte progression annuelle, liée au taux de réussite très élevé de la session 2006. Cette légère baisse traduit un recul du baccalauréat général (-0,2 points) et du baccalauréat technologique (-0,4 points) compensé par la progression continue du baccalauréat professionnel (+0,5 point). Au total l’accès au baccalauréat progresse de 1,5 points sur 5 années et est à 1 point de l’objectif cible 2010. Le baccalauréat professionnel reste avant tout aujourd’hui un diplôme d’insertion comme le montre d’ailleurs le pourcentage de réussite des bacheliers professionnels qui s’inscrivent dans les formations supérieures, en particulier universitaires. Les données issues de l’enquête « orientation » font apparaitre une nette baisse à tous les niveaux des décisions de redoublement, et particulièrement en classe de 2nde générale et technologique (-1,75 points). L’évolution se fait ici dans le sens souhaité, au profit de l’augmentation du taux de décisions vers la 1ère générale et technologique (1,59 points), et singulièrement vers la 1ère S (+1,22 points). Cet effet devrait être bénéfique sur l’objectif cible 2010. Au collège, les taux de redoublement devraient connaître une baisse continue en raison de deux facteurs mis en œuvre consécutivement : les PPRE, destinés à aider les élèves les plus en difficulté dans l’acquisition des connaissances et compétences de base, depuis 2006 et à compter de la rentrée 2008, la généralisation de l’accompagnement éducatif à tous les collèges, avec, notamment, l’aide aux devoirs qu’il incorpore. Le redoublement pourra ainsi à terme devenir une solution ultime, proposée en dernier recours au lieu d’être d’un remède systématique. Par ailleurs, l’année 2007 a été marquée par une décision importante concernant la démarche d’orientation avec la généralisation à tous les élèves de 3ème d’un entretien personnalisé d’orientation, conduit par le professeur principal avec l’aide du conseiller d’orientation-psychologue, et auquel la famille était conviée. Bien qu’annoncé en cours d’année, cet entretien a, globalement, été réalisé. L’effet de cet entretien est mesurable : s’agissant de l’orientation vers la 2nde générale et technologique, l’effet est modeste (demandes +0,19 points ; décisions +0,9 points), mais il marque une rupture, concernant les demandes, avec la baisse continue observée les années passées et déjà notée dans le rapport 2006.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Comme indiqué ci-dessus la proportion d’élèves en terminale scientifique et technique (S, STI, STL) évolue à la hausse compte-tenu des résultats de l’enquête « orientation » 2007 en fin de 2nde, qui montraient la progression forte (+1,22 point) du taux des décisions favorables pour le passage en 1ère S. Enfin pour la proportion de filles dans ces terminales scientifiques et techniques (S, STI, STL), la demande des jeunes filles de 2nde générales et technologiques est nettement à la hausse : +1,07 points (demandes 1ère S) et +1,19 points (décisions 1ère S). OBJECTIF n° 2 : Accroître la réussite scolaire des élèves en zones difficiles et des élèves à besoins éducatifs particuliers
 
@@ -2509,14 +2441,12 @@ Commentaires techniques : La valeur calculée en ZEP-REP est en fait la valeur Z
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 81 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Cet objectif renvoie à la responsabilité de l’école à l’égard des élèves les plus vulnérables en raison de leurs caractéristiques individuelles ou en raison du contexte social et culturel dans lequel ils évoluent ; les indicateurs associés portent sur l'éducation prioritaire et la scolarisation des élèves handicapés. S'agissant de l'éducation prioritaire, l’indicateur 1 de l’objectif 2 est à mettre en relation avec l’indicateur 5 de l’objectif 1 indiquant la proportion d’élèves maîtrisant, en fin de collège, les compétences de base en français (77.9%) et en mathématiques (88.4%). Il s’avère que les écarts dans les collèges « ambition réussite » sont importants et qu’ils se creusent entre la fin de l’école primaire et la fin du collège. Cela doit conduire à une action pédagogique qui vise non seulement à mieux faire acquérir les compétences de base, mais aussi à stabiliser les acquis des élèves. Ces données sont les premières sur les établissements « ambition réussite » ; il n’est donc pas possible d’en tirer des conclusions sur l’efficacité des ces établissements. Selon la même logique que celle qui préside à l'utilisation de l'indicateur 8 de l'objectif 1, le « rapport, entre ZEP-REP et hors ZEP-REP des taux de réussite au brevet » cherche à mettre en évidence l'évolution de la réduction des écarts de compétences entre élèves scolarisés en éducation prioritaire et élèves hors EP. Pour les collèges en ZEP-REP, les constats révèlent une amélioration de 2,8 points entre la situation de 2006 et la situation de 2007. Cette amélioration s'explique d'abord par une meilleure réussite au brevet en 2007 par rapport à 2006 que l'on observe à la fois hors éducation prioritaire (+ 3,2 points) et en éducation prioritaire (+ 6 points). L’amélioration, plus accentuée en éducation prioritaire, permet de dépasser la cible prévue (- 9,5 vs 9,1). Le recentrage des moyens sur les réseaux « ambition réussite », mis en place à la rentrée 2006, introduit un nouvel équilibre avec un taux d’encadrement plus favorable en « ambition réussite ». Quant à la « proportion d'élèves handicapés parmi les élèves du second degré », la valeur de réalisation actuellement disponible (valeur 2007) montre, par rapport à 2006, une augmentation légèrement inférieure à la prévision. Celle-ci traduit à la fois le développement des unités pédagogiques d’intégration (UPI) et les débuts de mise en œuvre des dispositions de la loi de 2005. Ceci ne mesure toutefois pas l’ensemble des progrès accomplis, les valeurs enregistrées jusqu’en 2006 qui portaient sur l'ensemble des élèves relevant de l'AIS (adaptation et intégration scolaire) ont laissé la place à une définition plus restreinte, limitée aux seuls élèves en situation de handicap ou de maladie invalidante dans des enquêtes mieux cadrées. Cette clarification a conduit de nombreux départements à revoir leur évaluation ce qui a pu masquer une augmentation plus nette des effectifs : En 2007, les effectifs d’élèves handicapés scolarisés dans le second degré ont augmenté de 16,8%. Le plan pluriannuel de développement des UPI qui doit conduire à un doublement du nombre de ces dispositifs entre 2005 et 2010, à raison de 200 ouvertures par an explique grande partie en partie cette progression, tout comme les efforts conduits en matière d’accompagnement individuel dont les moyens figurent sur le programme « vie de l’élève ».
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p082-t182 pages=82 -->
 - **Titre** : OBJECTIF n° 3 : Diversifier les modalités de formation professionnelle
@@ -2549,7 +2479,6 @@ Cet objectif renvoie à la responsabilité de l’école à l’égard des élè
 Les formations par apprentissage développées dans l’enseignement public contribuent à diversifier les modalités de formation professionnelle au sein des établissements scolaires. Conformément aux engagements gouvernementaux des années précédentes visant à accroître le nombre total d’apprentis, le nombre des jeunes accueillis en établissement scolaire augmente. On peut constater en outre l’augmentation de la part des effectifs d’apprentis accueillis dans des EPLE par rapport à l’ensemble des apprentis. Cela témoigne d’une politique volontariste visant à ouvrir les lycées à des publics diversifiés. Ainsi, de nouvelles modalités d’ouverture de formations par apprentissage ont été mises en œuvre (création de CFA académiques et départementaux gérés par des EPLE ou de GIP qui ouvrent des unités de formation par apprentissage - UFA). Les objectifs visant à diminuer fortement les écarts de taux de réussite aux examens entre « apprentis » et « scolaires » sont partiellement atteints : si les écarts se sont réduits fortement  pour les candidats au BEP, et plus modestement pour les candidats au BTS, des progrès sont nécessaires pour les jeunes présentant le diplôme du CAP. Les objectifs 2007 relatifs au taux de poursuite d’études des jeunes confiés à la mission générale d’insertion ont été dépassés d’un point alors que le taux d’accès à l’emploi reste dans des proportions équivalentes à celui de l’année 2006. OBJECTIF n° 4 : Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 83 -->
 
 ### INDICATEUR 4.1 : Taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur.
 
@@ -2586,7 +2515,6 @@ Les formations par apprentissage développées dans l’enseignement public cont
 Le taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur a connu une légère baisse en 2006. Les chiffres 2007 ne sont pas encore connus. Les instructions ministérielles qui mettent en place l’orientation active visent à améliorer ce taux de poursuite (circulaire interministérielle n°2008-013 du 22 janvier 2008). Le taux de poursuite d’études des bacheliers technologiques en STS est en très légère progression entre 2006 (42,5%) et 2007 (42,7%), mais restent en dessous de l’objectif prévisionnel qui était de 45%.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Le ministère a, en 2007, mis l’accent sur l’évolution du taux de poursuite des bacheliers technologiques en STS à travers plusieurs textes et mesures, notamment la circulaire de rentrée 2007 qui a insisté sur l’objectif de poursuite d’études vers l’enseignement supérieur des bacheliers technologiques. Si la situation favorable du marché du travail au niveau national peut avoir une incidence sur la poursuite d’études en sections de technicien supérieur des bacheliers technologiques, la poursuite de la scolarité dans ces filières est favorisée notamment par le décret n°2007-540 du 11 avril 2007 modifiant le décret n°95-665 du 9 mai 1995 relatif au règlement général du brevet de technicien supérieur. A ce titre l’article 7 est complété par trois alinéas dont les deux premiers concernent l’admission des bacheliers technologiques dans l’enseignement supérieur : « L’admission des bacheliers technologiques dans une section de technicien supérieur fait l’objet d’un examen prioritaire. Lorsque le dossier d’un bachelier technologique est en cohérence avec la spécialité demandée et n’a pas fait l’objet d’une proposition d’admission, le recteur peut, à la demande du candidat prononcer son affectation dans la section demandée ou dans une autre section du même champ professionnel ou d’un champ professionnel voisin. » «L’admission est de droit pour les élèves et les apprentis qui, ayant préalablement fait acte de candidature dans les formes et délais prévus par le recteur, obtiennent la même année une mention « très bien » ou « bien » au baccalauréat professionnel ou technologique dont le champ professionnel correspond à celui de la section de technicien supérieur demandée. Pour les élèves ou les apprentis qui obtiennent une mention « très bien » ou « bien » au baccalauréat professionnel ou technologique et qui ont été préalablement inscrits en liste supplémentaire ou refusés dans la section de technicien supérieur demandée, le recteur prononce l’affectation dans la section demandée ou dans une autre section du même champ professionnel. » L’année 2007 voit par ailleurs la proportion de jeunes en situation d’emploi 7 mois après leur sortie du lycée progresser. Au-delà de l’influence des cycles économiques, cette évolution positive semble montrer une meilleure adéquation des formations délivrées en lycée (LEGT et LP) au regard des exigences du monde de l’économie. OBJECTIF n° 5 : Contribuer au développement de l’éducation et à la formation tout au long de la vie
 
@@ -2606,7 +2534,6 @@ Le ministère a, en 2007, mis l’accent sur l’évolution du taux de poursuite
 Le taux élevé de certification totale et sa progression continue s’expliquent notamment par l’amélioration constante de la qualité du traitement de chaque étape du processus par les services académiques et par la quasi généralisation de l’habilitation rectorale des opérateurs internes de la phase d’accompagnement des candidats. Le faible taux de certification partielle et sa baisse proviennent du fort taux de certification totale et de la qualité des dossiers présentés (livrets 1 et 2, entretien avec les jurys).
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 85 -->
 
 ### OBJECTIF n° 6 : Disposer d’un potentiel d’enseignants qualitativement adapté
 
@@ -2657,7 +2584,6 @@ Commentaires techniques : Ce taux permet de mesurer l’efficacité du remplacem
 Commentaires techniques : Ce taux permet de mesurer le taux d’utilisation des moyens de remplacement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 6.5 : Proportion des personnels qui enseignent dans plusieurs disciplines
 
@@ -2674,7 +2600,6 @@ Commentaires techniques : Ce taux permet de mesurer le taux d’utilisation des 
 Cet objectif représente un enjeu fort de la gestion du programme, auquel les usagers de l'école sont particulièrement sensibles, puisqu'il s'agit là de faire en sorte que les élèves aient effectivement en face d’eux les enseignants compétents dont ils ont besoin. Une progression du taux de 6,6 points, au-delà de la prévision arrêtée pour 2007, indique une évolution positive de l’indicateur concernant les enseignants inspectés. La progression constatée en moyenne nationale est le reflet des améliorations que l’on analyse académie par académie. Concernant la formation des enseignants, l’indicateur évalue la cohérence des plans académiques de formation avec les orientations nationales et donc la garantie de disposer d’un potentiel d’enseignants plus adapté aux objectifs ministériels.  Ainsi, la part du volume global de formation consacré aux priorités nationales passe de 11% (2006) à 14% en 2007, ce qui constitue un résultat encourageant. Depuis 2003, la politique du MEN en matière de remplacement porte sur un double effort : augmenter le taux de rendement des personnels tout en réduisant le potentiel de remplacement et ce dans un contexte d’augmentation du besoin de remplacement. Ainsi, pour couvrir un besoin qui a augmenté depuis juin 2003 de 2 027 ETP, l’efficience des dispositifs de remplacement et de suppléance s’est globalement améliorée : les moyens consacrés au remplacement en cours d’année et à la suppléance ont diminué de 2 725 ETP. Le taux de rendement des personnels a progressé de plus de 10 points en cinq ans, même si en 2007 la baisse de l’indicateur montre que des progrès pouvaient encore être accomplis (ce que la loi de finances pour 2008 a repris). Le taux de 85% frôlé en 2005-2006, en progression de 2,4 points par rapport à l’année précédente, constitue en quelque sorte un plafond compte tenu de l’organisation actuelle du remplacement : le maintien d’un certain nombre d’enseignants «  en réserve » afin de pouvoir assurer les remplacements permet dans le système actuel de garantir la continuité de l’enseignement dû aux élèves dans 8 000 établissements et 130 disciplines principales. Ainsi, la grande majorité de ces personnels n’effectue pas l’intégralité de ses obligations théoriques de service, la succession des remplacements impliquant des temps d’attente entre ces périodes d’enseignement. S’ils ne sont pas mobilisés pour des heures de remplacement, les titulaires sur zone de remplacement (TZR) peuvent effectuer des activités pédagogiques dans leur établissement de rattachement, conformément à leurs obligations de service. Ces enseignants peuvent notamment être amenés à couvrir les absences de courte durée et participer à la mise en place de programme personnalisés de réussite éducative (PPRE).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 141 Enseignement scolaire public du second degré 87 -->
 
 ### OBJECTIF n° 7 : Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
@@ -2707,7 +2632,6 @@ Cet objectif représente un enjeu fort de la gestion du programme, auquel les us
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p088-t113 pages=88 -->
 |  | Unité | 2005 Réalisation | 2006 Réalisation | 2007 Prévision PAP 2007 | 2007 Prévision mi 2007 | 2007 Réalisation | 2010 Cible PAP 2007 |
@@ -2727,7 +2651,6 @@ Le point de vue du contribuable et celui du citoyen se rejoignent dans cet objec
 - la mobilisation des moyens au bénéfice des élèves s’est stabilisée entre les années 2006 et 2007, le niveau de réalisation de l'indicateur 7.2 étant relativement stable : 84,6% contre 84,75%. La diminution de l’indicateur en 2007 s’explique par l’augmentation du potentiel en moyens d’enseignement apporté par les stagiaires IUFM : dans le cadre de la mise en place des nouvelles modalités de formation des stagiaires en IUFM et des néo-titulaires, le service apporté par les stagiaires s’est accru à la rentrée 2007, augmentant de fait le potentiel disponible dans les académies (dénominateur de l’indicateur), alors que les nouvelles modalités de formation des néo titulaires, se traduisant par une diminution de leur service devant élèves, ne rentrent en application qu’à la rentrée 2008. La cible 2010 (>85 %) reste néanmoins réaliste.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 89 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2776,7 +2699,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### DÉPENSES HORS PERSONNEL
 
@@ -2795,7 +2717,6 @@ Le projet de loi de finances 2007 prévoyait sur le programme 141 des crédits h
 La possibilité d’imputer la dépense sur des actions rattachées au niveau d’enseignement ou sur une action globalisée complique l’analyse de la gestion 2007. Comme en 2006, les académies ont imputé leurs subventions aux EPLE sur l’action 14 « Subventions globalisées aux EPLE » mais également sur les actions 01 « Enseignement en collège », 02 « Enseignement général et technologique en lycée », 03 « Enseignement professionnel sous statut scolaire », 05 « Enseignement post-baccalauréat en lycée».
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 91 -->
 
 Compte tenu des difficultés de lisibilité de la dépense découlant de cette organisation, déjà identifiée à l’occasion de l’élaboration du RAP 2006, la nomenclature des actions a été modifiée en LFI 2008, avec la suppression de l'action 14. Le montant total des crédits pédagogiques versés aux EPLE en gestion 2007 s’élève à 120,9 M€ (hors les 16 M€ versés aux EPLE au titre de la compensation partielle des cotisations pour pensions civiles des fonctionnaires rémunérés sur ressources propres par les GRETA et les CFA) selon la répartition suivante :
 
@@ -2828,7 +2749,6 @@ En LFI 2007, une mesure de 16 M€ a permis de compenser partiellement la prise 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Décisions de gestion
 
@@ -2874,7 +2794,6 @@ Plusieurs évènements ont marqué la gestion 2007 qui ont conduit à redéploye
 Les personnels du programme « Enseignement scolaire du second degré » sont répartis entre :
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 93 -->
 
 - l’enseignement en collège, en lycée, en lycée professionnel, en apprentissage, en section post-baccalauréat, pour des besoins éducatifs particuliers et en remplacement, - l’aide à l’insertion professionnelle, l’information et l’orientation, la formation continue des adultes, la formation des personnels enseignants et d’orientation, le pilotage, l’administration et l’encadrement pédagogique et les personnels en situations diverses. Ils sont répartis en six catégories d’emplois :
 
@@ -2901,7 +2820,6 @@ Les entrées correspondent principalement aux titularisations à la rentrée 200
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p094-t116 pages=94 -->
 | Entrées | Prévu | Réalisé | Ecart |
@@ -2940,7 +2858,6 @@ Les entrées correspondent principalement aux titularisations à la rentrée 200
 De nombreux enseignants interviennent au titre de plusieurs actions. Les systèmes d’information ne permettent pas de prendre en compte l’intégralité de ces situations dans le décompte des emplois. Par exemple, il est fréquent que des enseignants qui enseignent dans des lycées polyvalents interviennent à la fois en enseignement général et en enseignement professionnel. Les écarts par action ne sont donc pas significatifs. Par ailleurs, lors du calibrage des moyens par action du programme, ceux de l’action 04 « Apprentissage » et 09 « Formation continue » et 13 "personnels en situation diverses" ont fait l’objet d’une ventilation erronée qui a conduit à une surestimation des effectifs prévisionnels contribuant à ces actions. Ces erreurs sont corrigées dans le plafond d'emplois prévu pour 2008. La consommation ODE sur ce programme est de 473 352 ETPT. La consommation a été redressée pour tenir compte de la sous estimation des assistants étrangers et de la surestimation des personnels des COM résultant du mode de calcul retenu dans cet outil pour les personnels non indicés et pour les agents payés en dehors de la PSOP basé sur le rapport entre la rémunération perçue et le coût moyen de l'ETPT ministériel. L’exécution de ce programme supérieure au plafond est due principalement à une surconsommation des personnels enseignants à hauteur de 2 720 ETPT lié à un désajustement entre recrutements et sorties définitives. Constaté il y a plusieurs années; ce dépassement a pu être partiellement résorbé (-800 ETP à la rentrée scolaire) du fait de la baisse du nombre de postes offerts au concours.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 95 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -2967,7 +2884,6 @@ En liminaire, il convient de préciser que si la budgétisation du titre 2 de ce
 - Cotisations sociales : 9 943,92 M€ dont 7 318,52 M€ au titre du CAS pensions. Au global on constate une moindre dépense de 148 M€ sur ce poste par rapport à la budgétisation.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Prestations sociales : 215,6 M€. Une sous consommation de 10,4M€ est constatée par rapport à la budgétisation (voir infra). Tirant les conséquences du constat de l’exécution 2007, un ajustement négatif de 56 M€ a été effectué en LFI 2008 de sorte à tenir compte de la situation excédentaire de ce programme. De plus, diverses modifications ont été réalisées en LFI 2008 afin de rééquilibrer les dotations entre les différents postes de dépenses.
 
@@ -3008,7 +2924,6 @@ Les mesures catégorielles nouvelles mises en œuvre en 2007 s’élèvent à 35
 Il ressort de la comparaison des dépenses de 2006 et 2007, un GVT solde estimé à 0,38%, ce qui représente une progression de la masse salariale de 106 M€ (dont 32 M€ au titre du CAS pensions).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 97 -->
 
 ### CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS ET PRESTATIONS SOCIALES
 
@@ -3047,7 +2962,6 @@ La Polynésie Française est compétente pour tout ce qui relève de l’enseign
 Le nombre d'élèves à la rentrée 2006/2007 était de 26 002 ; le coût moyen par élève s’est donc élevé à 259 €.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Frais de déplacement
 
@@ -3085,7 +2999,6 @@ L'ensemble des dépenses de frais de déplacement sur les actions 01, 02, 03 et 
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 99 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -3150,7 +3063,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3201,7 +3113,6 @@ Cette dépense d'immobilisation de 0,18 M€ correspond à l'acquisition de l'ap
 Les académies n'ayant pas utilisé les actions 06 et 14 ont mandaté les crédits sur le compte « Transferts directs aux EPLE » à l'action 01 pour un montant de 19,1 M€ (cf. analyse de la gestion).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 101 -->
 
 Les transferts aux autres collectivités correspondent à des subventions à des associations et des établissements publics. En particulier, 3,3 M€ ont été transférés aux associations assurant la mise en œuvre de politiques éducatives pour la prise en charge de la rémunération des personnels désormais détachés, précédemment mis à disposition (cf. décision de gestion). D'autre part, 0,75 M€ ont été consacrés au financement du plan de continuité pédagogique à mettre en œuvre en cas de pandémie de grippe aviaire dans le cadre d'une convention avec le Centre national de documentation pédagogique (CNDP) Polynésie Française : 42 140 € (cf. coûts synthétiques transversaux). ACTION n° 02 : Enseignement général et technologique en lycée
 
@@ -3243,7 +3154,6 @@ Frais de déplacement : 832 159 € (cf. coûts synthétiques transversaux). Les
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Transferts directs aux EPLE : 10,3 M€
 
@@ -3283,7 +3193,6 @@ Frais de déplacement : 299 895 € (cf. coûts synthétiques transversaux). Les
 Les académies n'ayant pas utilisé les actions 06 et 14 ont mandaté les crédits sur le compte « Transferts directs aux EPLE » à l'action 03 pour un montant de 9,1 M€ (cf. analyse de la gestion). Les transferts aux autres collectivités correspondent principalement à des crédits destinés aux stages en Allemagne suivis par les lycéens dans le cadre de leur formation professionnelle (soit 0,73 M€) et à des subventions à des associations. Polynésie Française : 106 000 € (cf. coûts synthétiques transversaux).
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 103 -->
 
 <!-- tableau id=p103-t173 pages=103 -->
 - **Titre** : ACTION n° 04 : Apprentissage
@@ -3319,7 +3228,6 @@ Dans le cadre de la compensation partielle de la prise en charge par les groupem
 - entreprises (transfert aux entreprises) : 211 090 €, - associations (transfert aux autres collectivités) : 588 564 €. Le solde des transferts aux « autres collectivités », soit 0,71 M€, correspond à des subventions versées à des GIP, des établissements publics administratifs et établissements publics à caractère scientifique, culturel et professionnel. Les transferts aux collectivités territoriales correspondent aux crédits mandatés aux EPLE, supports des CFA publics (3,2 M€) et aux établissements publics territoriaux (0,6 M€). Ces crédits permettent de contribuer au financement des sections d’apprentissage implantées dans les EPLE, ainsi qu'à la fourniture de manuels scolaires et d’ouvrages pédagogiques dans les classes préparatoires à l’apprentissage ou dans les classes d’initiation professionnelle en alternance annexées à des centres de formation d’apprentis (32 468 apprentis sont scolarisés dans ces structures).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p104-t147 pages=104 -->
 - **Titre** : ACTION n° 05 : Enseignement post-baccalauréat en lycée
@@ -3364,7 +3272,6 @@ Les académies n'ayant pas utilisé les actions 06 et 14 ont mandaté les crédi
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 105 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3397,7 +3304,6 @@ Cette action regroupe les crédits consacrés aux besoins éducatifs pour la sco
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3436,7 +3342,6 @@ Deux types de dépenses MGI sont recensés :
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 107 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3482,7 +3387,6 @@ Les dépenses de fonctionnement de l’action 09 se répartissent entre les disp
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les dépenses d’intervention de l’action 09 se répartissent entre les dispositifs suivants :
 
@@ -3513,7 +3417,6 @@ En 2007, le volume de formation dans le second degré a été de l'ordre de 900 
 - les frais de déplacement (8,8 M€), - les frais de stages (6 M€), - les prestations de services (3,5 M€), - les fournitures et consommables (3,7 M€).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 109 -->
 
 Les 7,46 M€ de subventions pour charges de service public correspondent à la compensation financière de la prise en charge par le CNED de la rémunération des personnels en affectation de longue durée (466 ETP, soit 117 ETPT), précédemment rémunérés sur le titre 2 (7,3 M€). Ils ont été financés par un mouvement de fongibilité asymétrique.
 
@@ -3557,7 +3460,6 @@ Les dépenses d'intervention correspondent à des subventions aux EPLE et aux GI
 Frais de déplacement : 5 576 988 € (cf. coûts synthétiques transversaux). Polynésie Française : 30 879 € (cf. coûts synthétiques transversaux). Remboursement à Mayotte : 818 227 €.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 L’article 65 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte prévoit le remboursement par l’État à la collectivité départementale des dépenses correspondant à la rémunération des personnes mises à disposition. Ce remboursement fait l’objet de conventions annuelles entre l’État et la collectivité. En loi de finances initiale 2007 était prévu le remboursement relatif à la rémunération de 28 agents pour un coût de 0,75 M€. En gestion 2007, la convention a été exécutée à hauteur de 818 227 € pour la rémunération de 15 moniteurs et de 27 administratifs, soit 42 agents.
 
@@ -3607,14 +3509,12 @@ L’article 65 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte pr�
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 141 Enseignement scolaire public du second degré 111 -->
 
 ### Transferts directs aux EPLE : 83,8 M€
 
 Comme mentionné dans l'analyse générale de l’exécution, seules 21 académies ont utilisé l'action 14 pour verser des dotations aux EPLE. Les autres académies ont continué de ventiler leurs dotations aux EPLE sur les différentes actions. Dans ce montant figurent les dépenses au titre de la Polynésie Française : 6 161 420 € (cf. coûts synthétiques transversaux), ainsi que des crédits pédagogiques pour 73,27 M€ et des subventions aux GRETA et CFA pour la compensation partielle des cotisations pour pensions civiles (4,4 M€).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 OPÉRATEURS PLR 2007 -->
 
 ## OPÉRATEURS
 
@@ -3644,7 +3544,6 @@ Comme mentionné dans l'analyse générale de l’exécution, seules 21 académi
 (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré OPÉRATEURS Programme n° 141 113 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -3671,7 +3570,6 @@ Les GIP participent à la réalisation des objectifs 3 "Diversifier les modalit�
 Les données présentées concernent l’exercice 2006 car seuls les chiffres connus à ce jour sont ceux des comptes financiers 2006.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 OPÉRATEURS PLR 2007 -->
 
 ### RESSOURCES DE L’OPÉRATEUR
 
@@ -3705,7 +3603,6 @@ Les données présentées concernent l’exercice 2006 car seuls les chiffres co
 Les données disponibles à ce jour concernent uniquement le constat 2006.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 115 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3824,7 +3721,6 @@ RECHERCHE UNIVERSITAIRE
 RECHERCHE UNIVERSITAIRE
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p116-t168 pages=116 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3849,7 +3745,6 @@ RECHERCHE UNIVERSITAIRE
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 117 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3884,14 +3779,12 @@ Ventilation des dépenses de l’action « Information et orientation » : Dans 
 - des actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », «Enseignement post-baccalauréat » et « Dispositifs spécifiques de scolarisation» du programme « Enseignement scolaire privé ». Les dépenses de l’action « Pilotage et encadrement pédagogique » destinées aux autres missions des personnels d’inspection sont ventilées au prorata des effectifs d’ETP d’enseignants sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée »,
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2007 -->
 
 « Enseignement professionnel sous statut scolaire », « Apprentissage », « Post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré ». Les dépenses destinées aux missions des personnels de direction ont été ventilées au prorata de la répartition des emplois de direction par niveau d’enseignement sur les actions : « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré ». Les dépenses destinées aux missions des personnels exerçant des fonctions administratives ont été ventilées au prorata du nombre d’établissements et de leur dotation moyenne en personnels inscrits sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Post-baccalauréat en lycée » et « Besoins éducatifs particuliers » du programme « Enseignement scolaire public du 2nd degré ». Ventilation des dépenses de l’action « Personnels en situations diverses » : l’intégralité des dépenses de cette action est, dans un premier temps, additionnée aux crédits de l’action « Personnels en situations diverses » du programme « Enseignement scolaire public du premier degré ». L’ensemble de ces dépenses est ensuite ventilé sur plusieurs actions des programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré » et « Vie de l’élève » au prorata des effectifs d’ETP des actions concernées. Pour le programme « Enseignement scolaire public du second degré », les actions sur lesquelles sont ventilées des dépenses sont les suivantes : « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Apprentissage », « Post-baccalauréat en lycée », « Besoins éducatifs particuliers » et « Aide à l’insertion professionnelle ». Ventilation des dépenses de l’action « Subvention globale de fonctionnement pédagogique aux Établissements publics locaux d’enseignement » : les dépenses sont ventilées sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnels sous statut scolaire » et « Post-baccalauréat » au prorata des effectifs d’élèves inscrits sur ces actions. ANALYSE DES RÉSULTATS
 
 Le montant des dépenses exécutées en 2007 diffère du montant des crédits ouverts en loi de finances en raison, notamment, des mouvements de crédits suivants : Titre 2 : transfert de 13 M€ effectué au profit du ministère chargé de la fonction publique, mouvements de fongibilité asymétrique à hauteur de 9,3 M€ et annulation de 116,2 M€ pour couvrir les dépenses de personnels d’autres programmes; Hors titre 2 : mouvements de fongibilité asymétrique de 9,3 M€. Des écarts apparaissent au niveau des actions entre les crédits inscrits en loi de finances initiale et la dépense constatée. Ces écarts qui découlent, pour l’essentiel, de contraintes techniques, n’ont pas été redressés dans le volet dépense de l’analyse des coûts. L’exécution 2007 du programme avant ventilation des crédits correspond globalement (à - 0,5 % près) à la prévision inscrite en loi de finances. Toutefois, en raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’Etat, le montant de la dépense imputé sur l’action 5 « Enseignement post-baccalauréat en lycée » est considérablement sous évalué au profit de l’action 2 « Enseignement général et technologique en lycée ». Pour les mêmes raisons, la dépense sur l’action 6 «Besoins éducatifs particuliers » semble sous exécutée. Les résultats obtenus après ventilation interne de la dépense font apparaître les mêmes écarts en proportion.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 119 -->
 
 <!-- tableau id=p119-t143 pages=119 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -3930,12 +3823,10 @@ Ventilation des crédits en provenance du programme « Soutien de la politique d
 L’utilisation de clés de répartition forfaitisées entre actions au sein de programmes et entre programmes ne permet pas de conduire une analyse détaillée des écarts de coûts constatés. Les crédits déversés sur le programme correspondent principalement au crédits du programme « Soutien de la politique de l’Education nationale » et représentent un montant de 1 023 M€.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2007 -->
 
 En raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’Etat, le montant des crédits consacré à l’enseignement post-baccalauréat en lycée qui est reventilé vers le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est inférieur de 35,5 % au montant prévu dans l’analyse des coûts prévisionnelle en LFI 2007. In  fine les écarts constatés en exécution 2007 par rapport à la prévision budgétaire initiale se répercutent dans les mêmes proportions et conditions en analyse des coûts.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2007 Enseignement scolaire public du second degré ANALYSE DES COÛTS Programme n° 141 121 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3974,7 +3865,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 ANALYSE DES COÛTS PLR 2007 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -3985,7 +3875,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 230
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2007 Programme n° 230 Vie de l’élève 125 -->
 
 ### PROGRAMME 230
 
@@ -4003,7 +3892,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Vie de l’élève Programme n° 230 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4036,7 +3924,6 @@ La qualité de la vie de l’élève est indissociable de sa réussite scolaire.
 - INDICATEUR 3.3 : Pourcentage d’élèves détenteurs d’une licence d’association sportive d’établissement.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 230 Vie de l’élève 127 -->
 
 ### OBJECTIF 4 : Contribuer à l’amélioration de la qualité de vie des élèves
 
@@ -4049,7 +3936,6 @@ La qualité de la vie de l’élève est indissociable de sa réussite scolaire.
 Réussite" rapporté au pourcentage d’élèves en ZEP-REP
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4100,7 +3986,6 @@ Réussite" rapporté au pourcentage d’élèves en ZEP-REP
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 129 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4143,7 +4028,6 @@ Réussite" rapporté au pourcentage d’élèves en ZEP-REP
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4163,7 +4047,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 131 -->
 
 <!-- tableau id=p131-t237 pages=131 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4193,7 +4076,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Vie de l’élève Programme n° 230 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4238,7 +4120,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 230 Vie de l’élève 133 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -4280,7 +4161,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Vie de l’élève Programme n° 230 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -4310,7 +4190,6 @@ Action n°04 (14,30%)
 Action n°05 (31,78%)
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 230 Vie de l’élève 135 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -4327,7 +4206,6 @@ ACTION n° 04 : Action sociale
 ACTION n° 05 : Accueil et service aux élèves
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4365,7 +4243,6 @@ Commentaires techniques : L’enquête est conduite auprès d’un échantillon 
 On peut souligner globalement une amélioration de la gestion des phénomènes d’absentéisme dans les établissements scolaires, avec un niveau encore relativement élevé dans les lycées professionnels. On constate que pour les trois types d’établissement, les progrès sont très sensibles si l’on compare les réalisations 2006 et 2007. Le plan de revalorisation de l’enseignement professionnel contribuera à réduire les phénomènes d’absentéisme importants dans ces filières. Une action spécifique de lutte contre l’absentéisme sera également entreprise. Nombre d’actes de violence grave signalés : Un nouvel outil de mesure de la violence en milieu scolaire, SIVIS (Système d’Information et de Vigilance pour la Sécurité scolaire), a été mis en place depuis la rentrée 2007. Cette enquête est réalisée auprès d’un échantillon d’établissements et de circonscriptions du premier degré représentatif au niveau national (France métropolitaine et DOM). SIVIS est centré sur les actes de violence les plus graves : faits portés à la connaissance de la police, de la gendarmerie ou de la justice, faits susceptibles de donner lieu à plainte ou à conseil de discipline et faits ayant entraîné des soins. Les résultats de cette enquête ne sont pas encore connus.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 137 -->
 
 Axes de progrès :
 
@@ -4400,7 +4277,6 @@ Commentaires techniques : Depuis février 2007 tous les lycées sont « non fume
 La baisse du taux de la réalisation du bilan de santé à 6 ans résulte, comme pour l’année 2006, de situations académiques très contrastées, avec des taux de 33,7% à 86,9% selon les académies. Si environ un tiers des académies ont légèrement progressé, les autres ont, a contrario, vu leur taux de réalisation légèrement baisser, avec pour un tiers de celles-ci, une nette diminution. Il existe deux principales raisons à cette évolution : certaines académies, notamment celles situées en zones rurales ou de montagne, rencontrent de réelles difficultés à recruter des médecins ; dans d’autres académies le nombre croissant des projets d’accueil individualisés (PAI) pour les enfants atteints de maladies chroniques (+25% entre 2005-
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 2006 et 2006-2007), ou de projet scolaire liés à l’accueil des élèves handicapés (projets personnalisés de scolarisation), ont conduit à redéployer certaines activités. OBJECTIF n° 3 : Favoriser l’apprentissage de la responsabilité et de la vie collective
 
@@ -4436,7 +4312,6 @@ Commentaires techniques : L’application Sconet venant d’intégrer la saisie 
 La participation des élèves aux associations sportives d’établissement vue sous l'angle spécifique de la détention d'une licence – qui ne rend pas compte de diverses formes de participation plus ponctuelles – progresse dans les écoles (+ 0,3 %) et dans les établissements d’enseignement secondaire (1,5 % en collège, 1,3 % au LEGT et 1,4 % au LP). Le développement de la pratique du sport à l’école fait par ailleurs partie des objectifs de l’accompagnement éducatif qui sera généralisée en 2008 à l’ensemble des collèges et aux écoles primaires volontaires.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 230 Vie de l’élève 139 -->
 
 ### OBJECTIF n° 4 : Contribuer à l’amélioration de la qualité de vie des élèves
 
@@ -4484,12 +4359,10 @@ Commentaires techniques : Le calcul de la valeur 2007 de cet indicateur sera eff
 Les données montrent une augmentation nette de l’aide humaine auprès des élèves handicapés par des personnels chargés des missions d’auxiliaire de vie scolaire (AVS), qu’il s’agisse d’assistants d’éducation ou d’emplois aidés. A la rentrée scolaire 2007, 2700 nouveaux emplois d’assistants d’éducation ont été créés. S’ajoutant aux assistants d’éducation déjà en fonction et aux personnels recrutés sur des contrats d’accompagnement dans l’emploi (CAE) ou sur des contrats d’avenir (CAV), ils permettent un potentiel d’accompagnement de 18 170 équivalents temps plein (9196 ETP d’assistants d’éducation et 8974 ETP sur contrats aidés du plan de cohésion sociale)
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie de l’élève Programme n° 230 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Ce potentiel d’AVS-i mobilisables permet d’accompagner 33 000 élèves handicapés au 1er janvier 2008. En ce qui concerne les fonds sociaux, on constate entre 2005 et 2006 une stabilité des effectifs d’élèves ZEP-REP et une diminution du montant de l’aide que les établissements ont octroyée, les recteurs ayant limité les dotations attribuées aux établissements, pour faire face à des dépenses obligatoires. On constate entre 2004 et 2006 une légère amélioration du pourcentage  d’ETPT  d’assistantes sociales affectées en ZEP-REP, alors même que le pourcentage d’élèves en ZEP-REP diminue  sur la même période. Ces deux derniers éléments traduisent donc l’amélioration de la prise en charge sociale des élèves les moins favorisés.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 141 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4530,7 +4403,6 @@ Les crédits ouverts en loi de finances initiale 2007 sur ce programme s’élè
 - réserves parlementaires décidées par la commission des finances de l’Assemblée nationale : +0,07 M€. Ce programme a bénéficié de reports de crédits à hauteur de 0,7 M€ en AE et de 5,3 M€ en CP. Deux mouvements de fongibilité asymétrique d’un montant total de 48,5 M€, rendus possibles par la situation excédentaire du titre 2 sont intervenus en fin de gestion ainsi qu’un décret de virement en provenance du programme 214 « Soutien de la politique de l’éducation nationale » de 11,5 M€ afin de financer les personnels d’accompagnement éducatifs. Au terme de ces mouvements de gestion, 1 861,47 M€ étaient finalement disponibles en AE et 1866,12 M€ en CP. Les consommations en AE et CP s’élèvent respectivement à 1 843,78 M€ et 1 847,28 M€. Les 17,5 M€ de fongibilité asymétrique intervenus en clôture d’exercice 2007 ont été reportés sur l’exercice 2008 en AE comme en CP et 0,19 M€ n’ont pu être engagés au niveau local, en fin de gestion. Les crédits engagés mais non consommés s’élèvent à 1,15 M€. Compte tenu du mouvement de fongibilité asymétrique intervenu le 27 décembre 2007, il apparaît que la quasi intégralité des crédits disponibles sur le hors titre 2 de ce programme ont été consommés. S’agissant des autorisations d’engagement, les erreurs d’imputation entre titres ont fortement diminué, puisqu’elles sont passées de plus de 10% en 2006 à moins de 3% en 2007. L’analyse de l’exécution révèle donc que l’imputation des autorisations d’engagement et celle des crédits de paiement ne sont pas toujours strictement corrélées par titre et dans une moindre mesure par action, ce qui rend l’exploitation de la consommation des AE délicate. En conséquence, l’analyse de la dépense à partir de la consommation des crédits de paiement sera privilégiée. L’analyse de la dépense par action et par dispositif, laisse apparaître des écarts entre la prévision de dépense 2007 décrite dans le projet annuel de performances et l’exécution. Ces écarts s’expliquent principalement par le fait que différents événements de gestion, qui n’étaient pas identifiés au moment de la construction du PAP 2007, ont nécessité des redéploiements de crédits :
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - l’augmentation de la valeur du point et le relèvement de l’indice minimum de la fonction publique qui concernent les assistants d’éducation, à hauteur de 12 M€ ;
 
@@ -4543,7 +4415,6 @@ Les crédits ouverts en loi de finances initiale 2007 sur ce programme s’élè
 - les aides en faveur des élèves boursiers méritants ont fortement augmenté (passage de moins de 26 000 bourses au mérite en 2005-2006 à 63 500 en 2006-2007 et près de 70 000 en 2007-2008 pour une dépense 2007 de 52 M€ contre 30 M€ en 2006) ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 143 -->
 
 - les assistants pédagogiques ont été progressivement implantés dans les EPLE au titre de la mise en œuvre des programmes personnalisés de réussite éducative (PPRE) ;
 
@@ -4588,7 +4459,6 @@ Les personnels du programme « Vie de l’élève » sont répartis en trois cat
 Les sorties des personnels du programme « Vie de l’élève » s’élèvent globalement, hors personnels ouvriers et de service, à 1 141 dont 531 départs en retraite. Il convient de noter que, dans ce total, 242 conseillers principaux d’éducation titularisés à la rentrée 2007 sont considérés comme sortis de la catégorie « Enseignants stagiaires ». Ce programme comporte pour l’essentiel des flux négatifs du fait des mesures de décentralisation (les personnels ouvriers et de service des EPLE étant transférés aux collectivités territoriales en fonction de l’exercice du droit d’option) et du départ des maîtres d’internat et des surveillants d’externat progressivement remplacés par des assistants d’éducation rémunérés par les EPLE. ENTRÉES RÉALISÉES EN 2007
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les entrées correspondent essentiellement aux titularisations à la rentrée 2007 des conseillers principaux d’éducation stagiaires et aux recrutements de personnels du secteur médico-social. Le solde des entrées-sorties s’établit à +20 ETP en 2007, hors transferts internes au ministère.
 
@@ -4625,7 +4495,6 @@ La consommation ODE relevée pour ce programme est de 74 714 ETPT. Cette consomm
 Le montant des crédits du titre 2 inscrits en LFI 2007 s’élève à 2 993,87 M€, dont 878,33 M€ au titre du CAS pensions. Le montant des crédits disponibles au titre de l’exercice 2007 a été ramené à 2 938,52 M€ après transfert de 3 M€ effectué au profit du Ministère chargé de la fonction publique afin de financer de nouvelles mesures générales d’action sociale (réservation de logements sociaux, CESU, création de places en crèche…) et redéploiement de crédits de 48,5 M€ vers le hors titre 2. Ce dernier a permis d’une part de couvrir des charges inéluctables (45 M€ : rémunération des contrats aidés, indemnisation chômage pour les emplois jeunes) et d’autre part de reconnaître les efforts de gestion réalisés par les académies (3,5 M€). En outre, en fin de gestion, une annulation de crédits de 3,85 M€ a été effectuée en loi de finances rectificative.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 145 -->
 
 Les dépenses de personnel imputées sur ce programme se sont élevées à 2 936,31 M€, ce qui correspond à une dépense inférieure de 57,6 M€ (1,9 %) aux crédits inscrits en LFI. La hausse de la valeur du point fonction publique intervenue au 1er février 2007 (+0,8% alors que la prévision retenue lors de l’élaboration du PLF 2007 était de +0,5%) a induit sur ce programme une dépense supplémentaire non budgétée de 28,5 M€ (y/c CAS pensions).
 
@@ -4656,7 +4525,6 @@ En 2007, les coûts moyens par catégorie d’emplois (hors compte d’affectati
 La hausse de la valeur du point fonction publique au 1er février 2007 (+0,8% en niveau) a représenté une dépense de 28,5 M€ (y/c CAS). Le rachat des jours de congés non pris en 2007 prévu par le décret n° 2007-1597 du 12 novembre 2007 instituant une indemnité compensant les jours de repos travaillés s’est traduit par une dépense non significative en 2007. Enfin dans le cadre des mesures destinées à améliorer le pouvoir d’achat des agents de la fonction publique, le ministre chargé de la fonction publique a décidé fin 2007 d’étendre le champ de la bonification indemnitaire, instituée par le décret n° 2006-778 du 30 juin 2006 relatif à l’indemnité de sommet de corps, au bénéfice d’agents des catégorie B et A qui stationnent depuis au moins cinq années au sommet d’un grade intermédiaire de leur corps. Sur ce programme, l’ensemble du dispositif a induit une dépense de 0,26 M€.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### MESURES CATEGORIELLES
 
@@ -4694,7 +4562,6 @@ Les résultats de gestion du programme Vie de l’élève font ressortir des dé
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 147 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -4759,7 +4626,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4802,7 +4668,6 @@ Les frais de gestion de l’UNEDIC et du CNASEA qui n’étaient, jusqu’alors,
 Il s’agit du remboursement de la rémunération des maîtres d’internat et des surveillants d’externat recrutés par des collectivités d’outre-mer. S’agissant de Mayotte, l’article 65 de la loi n° 2001-616 du 11 juillet 2001 relative à Mayotte prévoit que l’Etat doit rembourser à la collectivité départementale les dépenses correspondant aux personnels qu’elle a mis à disposition dans les services qui relèvent de la compétence de l’Etat. Ce remboursement fait l’objet d’une convention cadre entre l’Etat et la collectivité départementale de Mayotte du 13 mars 2006 : 1,8 M€ ont été versés à la collectivité de Mayotte, conformément aux crédits prévus en LFI, au titre du remboursement des rémunérations des 101 agents territoriaux assurant des fonctions de surveillance dans les établissements scolaires. La loi de programme pour l’outre-mer n° 2003-660 du 21 juillet 2003 prévoit par ailleurs l’intégration, d’ici 2010, de ces personnels dans la fonction publique d’Etat. Un phasage sur 3 ans des créations d’emplois nécessaires à ces intégrations est prévu, ainsi que le transfert de crédits correspondants du hors titre 2 vers le titre 2.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 149 -->
 
 <!-- tableau id=p149-t225 pages=149 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4821,7 +4686,6 @@ La dotation inscrite en LFI 2007 pour couvrir ces deux dispositifs s’élevait 
 L’indemnisation du chômage des emplois jeunes est en constante diminution depuis 2005 : 112,3 M€ en 2005, 72,3 M€ en 2006, 50,6 M€ en 2007. Le coût 2007 de ce dispositif a été inférieur de plus de 30% à celui constaté en 2006, lui-même inférieur de plus de 35% à celui de 2005. SI les moyens prévus étaient de 47 M€ en LFI 2007, les crédits versés à ce titre se sont élevés à 53,1 M€ en tenant compte des 4,5% de frais de gestion versés à cet organisme (81,1 M€ en 2006 et 124,6 M€ en 2005).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les effectifs indemnisés, au nombre de 12 500 en moyenne annuelle en 2005 et 9 300 en moyenne annuelle 2006, sont passés de 7 300 à 6 000 entre janvier et juillet 2007. Les contrats aidés (emplois vie scolaire) : 164,2 M€ en dépenses d’intervention et 1,6 M€ en dépenses de fonctionnement
 
@@ -4834,7 +4698,6 @@ Dans le cadre de la mise en œuvre de la convention du 20 janvier 2006 relative 
 En 2007, il était prévu d’allouer 2,6 M€ aux associations sportives. 3 M€ de subventions ont été versés, notamment à l’Union Nationale du Sport Scolaire (UNSS) et à l’Union Sportive de l’Enseignement du Premier degré (USEP). Ces associations sont chargées d’assurer la promotion du sport scolaire dans les premier et second degrés de l’enseignement public.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 151 -->
 
 Cette dépense, supérieure à celle prévue dans le PAP, s’explique par l’augmentation du nombre d’établissements affiliés aux associations sportives et par la progression du nombre d’élèves licenciés (+6% de licenciés par rapport à 2006). Couverture des accidents du travail des élèves: 0,6 M€
 
@@ -4875,7 +4738,6 @@ Frais de déplacement : 2,7 M€ (personnels itinérants de santé scolaire : m�
 Le code de l’éducation (article L541-1) fait obligation à l’institution scolaire d’assurer une visite médicale à tous les enfants et de donner les suites nécessaires à ces visites, notamment en prenant les mesures appropriées pour que les familles soient aussitôt informées des constatations médicales. Lorsque les collectivités  prennent en charge cette mission, l’Etat leur verse une subvention. La LFI 2007 prévoyait un montant de 7,7 M€ afin de couvrir les dépenses de santé scolaire du premier degré pour les communes à régime autonome (7,45 M€ pour 294 300 élèves concernés) et le remboursement des prestations de santé scolaire assurées dans le premier degré par les provinces de Nouvelle-Calédonie pour le compte de l’Etat (0,25 M€ prévus en LFI 2007). En gestion 2007, 13,8 M€ ont été consacrés à ces dispositifs :
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - en ce qui concerne les subventions aux villes autonomes, la forte tension des crédits hors titre 2 du programme 230 n’avait pas permis de procéder, au plan local, aux versements initialement prévus. La dépense avait donc été limitée à 0,5 M€ en 2006. Un rattrapage des sommes dues à la ville de Paris au titre des années 2003, 2005, 2006 et 2007, a été réalisé au cours de l’exercice 2007. Les montants versés aux villes autonomes se sont ainsi élevés au total à 13,4 M€.
 
@@ -4906,7 +4768,6 @@ L’analyse de l’exécution 2007 permet de constater que les efforts consacré
 Le montant des crédits hors titre 2 prévus en LFI 2007 au titre de la formation des assistants d’éducation chargés de fonctions d’aide à l’accueil et à l’intégration scolaires des élèves handicapés (AVSI et AVS-CO) s’élevait à 4 M€ (dont 2 M€ résultant de l’amendement n° II-283 pour l’acquisition de matériel pédagogique adapté pour les élèves handicapés ou pour la formation des personnels remplissant les fonctions d’auxiliaires de vie scolaire). Si ces moyens nouveaux ont été intégralement mis à disposition des académies, la dépense constatée sur ce poste s'est élevée à 1,6 M€, ce qui constitue une légère progression par rapport à l'exercice précédent.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 153 -->
 
 Ce montant ne permet cependant pas d’apprécier l’intégralité des moyens consacrés à la formation des intéressés, dans la mesure où ces formations peuvent être assurées par des agents de l’Etat. En effet, des dépenses de formation sont également effectuées sur le titre 2. Il convient également de souligner que l’organisation du module de formation d’adaptation à l’emploi, obligatoire et d’une durée minimale de 60 heures, a été systématiquement assurée. Les matériels pédagogiques adaptés : 8,6 M€
 
@@ -4940,7 +4801,6 @@ Cette dépense correspond à l’acquisition de matériel destiné à des élèv
 Des assistants d’éducation auxiliaires de vie scolaire sont placés auprès des élèves handicapés. Les moyens mis à disposition des EPLE pour la rémunération des assistants d’éducation auxiliaires de vie scolaire - collectifs s’élevaient en LFI 2007 à 33 M€ (1 666 AVS-CO dont 166 nouveaux assistants à la rentrée scolaire 2007 pour la création de 166 UPI). En constat de gestion 2007, les effectifs d’assistants d’éducation - AVS CO se sont élevés à 1 600 agents en janvier, 1 820 agents en décembre, pour 1 660 en moyenne annuelle. Ils se répartissent à 51% dans le premier degré et à 49 % dans le second degré. Le coût des AVS-CO pour 2007 est de 38,5 M€. Or, seuls 25,5 M€ ont été imputés sur l’action 03, le reste étant imputé sur l’action 01 (cf. supra). Pour apprécier l’intégralité des moyens consacrés à l’accompagnement scolaire des élèves handicapés, il convient d’ajouter à ces effectifs, le nombre d’auxiliaires de vie scolaire chargés de l’accompagnement individuel (AVS-I)
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 d’élèves handicapés rémunérés par les inspections académiques sur les crédits du titre 2 et intégrés dans le plafond d’emplois (effectifs constatés en moyenne annuelle 2007 : 5 230 ETPT). 2 700 assistants d’éducation AVS-I supplémentaires ont été recrutés à compter de la rentrée scolaire 2007, pour permettre la scolarisation en milieu scolaire ordinaire des élèves handicapés pour lesquels les commissions des droits et de l’autonomie (CDA) des maisons départementales des personnes handicapées (MDPH) avaient prescrit un accompagnement. Cette mesure qui n’avait pas été prévue en LFI 2007 a permis de répondre aux attentes des familles. Ainsi en décembre 2007, le nombre des ETP d'assistants d'éducation AVSI était près d’atteindre 7 000 ETPT. En outre, pour répondre à la demande des MDPH, on comptait également au 31 décembre 2007 9 300 contrats aidés, financés depuis l’action 01. Ces personnels ont été recrutés à compter de la rentrée 2006 afin d’accompagner les élèves handicapés (estimation de la dépense imputée sur l’action 01 : 30 M€). De 7 800, ils sont passés à 9 300 en décembre 2007. Sur l’année scolaire 2005/2006, 22 300 élèves handicapés ont été aidés par un AVS-CO (15 % des élèves handicapés). Dans le premier degré, les déficients intellectuels ou mentaux ont représenté 72 % des enfants accompagnés. Dans le second degré, l’accompagnement concernait en priorité les élèves atteints de déficience intellectuelle ou mentale (54 %) et de déficience motrice (20 %). Au 31 décembre 2007, 30 400 de ces jeunes (soit 20 % des élèves handicapés) ont bénéficié d’un accompagnement assuré par 18 120 personnels :
 
@@ -4966,7 +4826,6 @@ La politique de l’éducation nationale à destination des élèves handicapés
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 155 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -5007,7 +4866,6 @@ Le montant inscrit en LFI 2007 au titre des dépenses de bourses s’élève à 
 - bourses et primes de collège : 133,6 M€ - bourses et primes de lycée : 378,6 M€ - autres dispositifs (bourses d’enseignement d’adaptation, remises de principe, exonération de frais de pension…): 9,8 M€.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p156-t114 pages=156 -->
 | Dispositif de bourses | Effectifs 2006-2007 (Métropole et DOM) | Effectifs 2007-2008 (Métropole et DOM) | Montant | Crédits versés aux EPLE en 2007 |
@@ -5032,7 +4890,6 @@ Il convient de souligner que cette dépense correspond à la couverture des rest
 - les effectifs de boursiers de lycée sont passés de 487 190 à 470 766 boursiers (soit une diminution de -3,4%). La tendance à la baisse des effectifs de boursiers se confirme à la rentrée scolaire 2007-2008. Le pourcentage d'élèves boursiers en collège augmente légèrement (27,7% contre 27%) tandis que le pourcentage de boursiers lycéens diminue légèrement (26,8% contre 27,2%). Au sein de ce dispositif, une attention particulière doit être portée aux bourses au mérite.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 230 Vie de l’élève 157 -->
 
 63 500 bourses au mérite ont été attribuées pour l’année scolaire 2006-2007. A la rentrée de 2007, le nombre de bourses au mérite est de 69 400, dont 11 600 bourses de droit accordées aux élèves boursiers ayant obtenu une mention bien ou très bien au brevet 2007 (contre 11 000 bourses de droit  attribuées à la rentrée de 2006). Si le nombre de bourses au mérite attribuées dans l’enseignement public est inférieur à ce qui avait été initialement envisagé, en raison notamment de la montée en charge progressive de ce dispositif, le montant des crédits consacrés aux bourses au mérite en 2007 s’est élevé à 52,4 M€ contre 30 M€ en 2006 soit une augmentation de près de 75%.
 
@@ -5073,7 +4930,6 @@ Sur l’action 05 du programme « Vie de l’élève », il était prévu de ver
 Subventions au titre des frais de fonctionnement des établissements restés à la charge de l’Etat : 7,7 M€. Sont pris en charge sur le programme « Vie de l’élève » les frais de fonctionnement des établissements restés à la charge de l’Etat (principalement des établissements de collectivités d’outre-mer). La prévision de dépense au titre des frais de fonctionnement était de 5 M€ en LFI 2007 pour près de 36 000 élèves, soit une moyenne de 140 € par élève.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l’élève Programme n° 230 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La dépense s’élève à 7,7 M€ en gestion 2007, pour un effectif de plus 38 600 élèves (forte hausse démographique dans certaines collectivités d’outre mer, notamment à Mayotte et en Nouvelle-Calédonie), soit un coût moyen par élève de 200 €. Par ailleurs, depuis 2004, six établissements nouveaux ont été ouverts dans les COM, dont quatre à Mayotte et deux en Nouvelle-Calédonie. Les effectifs d’élèves des établissements à la charge de l’Etat sont les suivants à la rentrée 2007 :
 
@@ -5094,7 +4950,6 @@ La dépense s’élève à 7,7 M€ en gestion 2007, pour un effectif de plus 38
 Le contrat de développement 2006-2010, entre l’Etat et la Nouvelle-Calédonie prévoit le financement par l’Etat de bourses des enseignements primaires et secondaires pour un montant de 10,6 M€ pour la durée du plan. Compte tenu du rythme de financement retenu (soit 25% par an) de 2007 à 2010, 2,67 M€ ont été financés en 2007. Il convient toutefois de relever que cette dépense a été imputée à tort sur l’action 05 alors qu’elle aurait dû l’être sur l’action 04 en tant qu’aide à la scolarité destinée aux familles.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 159 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5165,7 +5020,6 @@ DU PREMIER DEGRÉ
 DU PREMIER DEGRÉ
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p160-t168 pages=160 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -5211,7 +5065,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 230 Vie de l’élève 161 -->
 
 <!-- tableau id=p161-t113 pages=161 -->
 |  |  |
@@ -5227,7 +5080,6 @@ Ventilation d’une partie des crédits des actions « Personnels en situations 
 L’utilisation de clés de répartition forfaitisées entre actions au sein des programmes et entre programmes ne permet pas de conduire une analyse détaillée des écarts de coûts constatés. Les dépenses déversées sur le programme correspondent principalement aux crédits du programme « Soutien de la politique de l’éducation nationale » et représentent un montant de 165 M€. In  fine les écarts constatés en exécution 2007 par rapport à la loi de finances initiale constatés en exécution se répercutent dans les mêmes proportions et conditions en analyse des coûts.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l’élève Programme n° 230 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5264,7 +5116,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 139
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés Programme n° 139 165 -->
 
 ### PROGRAMME 139
 
@@ -5282,7 +5133,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5295,12 +5145,10 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 Les objectifs du programme 139 « Enseignement privé du premier et du second degrés » visent essentiellement à l’amélioration du niveau des élèves afin qu’ils maîtrisent les compétences de base exigibles au terme de la scolarité dans l’enseignement primaire et afin de conduire le maximum d’entre eux aux niveaux de compétences attendues en fin de scolarité dans l’enseignement secondaire. Cela passe notamment par une meilleure prise en compte des besoins éducatifs particuliers des élèves les plus fragiles, l’ambition étant de favoriser l’insertion sociale et professionnelle de tous les jeunes à l’issue de leur scolarité. De nombreux indicateurs sont communs à l’enseignement public et à l’enseignement privé. En effet, chaque année environ 5 % des élèves changent de secteur passant du public vers le privé ou du privé vers le public et près de 30 % des élèves du secondaire ont fait leur scolarité en partie dans le privé et en partie dans le public. L’appréciation de la performance au regard des objectifs affichés dans le PAP 2007 se révèle toutefois délicate dans la mesure où sur les 26 indicateurs de ce programme, 10 n’ont pu être documentés car les systèmes d’information existants en 2007 n’autorisaient pas leur calcul. Certains de ces indicateurs n’ont, au demeurant, pas été repris dans le projet de performance pour 2008. Les indicateurs commentés permettent néanmoins de constater des avancées certaines sur les performances relatives aux élèves ainsi que sur la qualité et l’efficacité de la gestion. L'année 2007 a coïncidé avec de profonds changements, non dans les objectifs généraux mais dans les mesures d’accompagnement des différents dispositifs. En ce qui concerne l’objectif n° 1 « conduire tous les élèves à la maîtrise des compétences de base exigibles  au terme de la scolarité du primaire » la plupart des indicateurs sont en cours de documentation. En raison du faible nombre d’indicateurs renseignés relativement aux acquis des élèves, il est de fait difficile de porter une appréciation sur la performance en ce domaine. Toutefois, l’indicateur provisoire mesurant la proportion d’élèves qui maîtrise en fin d’école primaire les compétences de base en français et en mathématiques, établi à partir d’un échantillon représentatif d’élèves de CM2 d’écoles privées, est d’ores et déjà très positif puisqu’il se situe au-dessus de 90%. Ces compétences définies dans le socle commun, font l’objet d’un nouvel indicateur au titre du PAP 2008 avec la mise en place d’évaluations des compétences, en français et en mathématiques pour les classes de CE1 et de CM2. Ce nouvel indicateur permettra de disposer d’éléments plus précis sur la performance du système éducatif et les acquis des élèves. Par ailleurs, une légère baisse de 0,1 point du pourcentage des élèves entrant en sixième avec un an ou plus de retard (12,5% en 2007 contre 12,6 % en 2006) est observée. Le développement des programmes personnalisés de réussite éducative (PPRE) mis en place à la rentrée 2005 et qui avait permis de réduire significativement le taux de cet indicateur entre 2005 et 2006 devrait permettre encore d’améliorer cette fluidité des parcours en 2008. A court terme, les mesures prises récemment ou celles envisagées (programmes personnalisés de réussite éducative, relance de l’éducation prioritaire, refonte des programmes d’enseignement de l’école primaire, mise en place de l’évaluation des compétences et connaissances) sont autant de facteurs qui devraient trouver une traduction plus significative dans les prochains rapports annuels de performances. Le pilotage national et académique du programme sera également amélioré par le développement puis la généralisation du système d’information relatif au 1er degré. S’agissant de l’objectif n° 2 « conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants » le taux de renseignement des indicateurs s’est amélioré : il est de 69% contre 54% en 2006.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 139 Enseignement privé du premier et du second degrés 167 -->
 
 Si le taux d’accès au baccalauréat est en légère baisse (64 % en 2007 contre 64,2 % en 2006), des dispositifs sont mis en place afin de faire évoluer le taux global d’accès dans un sens plus conforme aux attentes, notamment en réduisant le redoublement, en favorisant l’orientation vers les voies générales, ainsi qu’en développant les baccalauréats professionnels en 3 ans. La fluidité des parcours scolaires qui, comme le constate la note d’information N° 08-05 de la DEPP, joue en faveur d’une baisse des sortants sans qualification, est un objectif clairement réaffirmé. La mobilisation des personnels sur le traitement des difficultés scolaires a un impact réel sur la baisse des redoublements, particulièrement au collège où cette baisse devrait s’accentuer avec la généralisation des programmes personnalisés de réussite éducative (PPRE). Au-delà de ce premier indicateur, il est à noter que sur les 9 indicateurs renseignés au titre de cet objectif, 6 sont orientés de manière positive. Il s’agit notamment de la proportion de bacheliers généraux parmi les enfants de familles appartenant aux catégories sociales professionnelles défavorisées, déjà en hausse en 2006 et qui passe de 18,1 % en 2006 à 18,5 % en 2007 ; du taux d’accès des élèves de 2nde générale et technologique au baccalauréat général et technologique qui passe de 82,4% en 2006 à 83 ,3% en 2007, du taux de poursuite des élèves de BEP vers le baccalauréat professionnel qui augmente de 0,9 point entre 2006 et 2007, de la proportion d’élèves en classes terminales des filières scientifiques et techniques (+0,4 point) et de la proportion de filles en classes terminales des filières scientifiques et techniques (+0,1 point). Enfin, la proportion d’une classe d’âge obtenant le brevet augmente significativement en passant de 77,5 % en 2006 à 80,5 % en 2007. En revanche, la proportion d’élèves de BEP obtenant le baccalauréat professionnel est en légère diminution en 2007 (27,8 % contre 28,4 % en 2006) contrairement à la tendance observée entre 2005 et 2006. Pour ce qui est de l’objectif n° 3 « accroître la réussite scolaire des élèves à besoins éducatifs particuliers », seuls les résultats concernant l’année 2006 sont connus à ce jour. Toutefois, si la tendance observée en 2006 se confirmait en 2007, elle traduirait de manière positive l’effort particulier entrepris pour l’accueil des élèves handicapés en milieu scolaire ordinaire, notamment pour le primaire avec un effort très substantiel pour accompagner, à titre individuel ou collectif, ces élèves. Ainsi, par rapport à 2005, la proportion d’élèves handicapés dans le 1er degré est passée de 0,9% à 1,19%, soit une augmentation de 22% qui témoigne d’une meilleure intégration des élèves handicapés en milieu scolaire ordinaire. En revanche, les données disponibles ne permettent pas une appréciation significative de la performance de l’objectif n°4 « favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire ». Enfin, pour l’objectif n°5 « disposer d’un potentiel d’enseignants qualitativement adapté » les données relatives à l’indicateur n°2 qui concernent le taux de remplacement des enseignants absents confirment le niveau très satisfaisant déjà observé en 2006 (99%). Les données relatives à la proportion d’enseignants inspectés au cours des 5 dernières années restent quasiment stables. Enfin, le taux de prise en charge de l’enseignement des langues vivantes étrangères par les maîtres du 1er degré est en très forte progression puisqu’il passe de 49,79% en 2006 à 62% en 2007. Au total, sur l’ensemble des indicateurs renseignés, 9 d’entre eux sont orientés positivement entre 2006 et 2007 (soit 62,5% des indicateurs renseignés) et 3 maintiennent le niveau atteint en 2006. Le bilan qui peut être tiré de ces résultats et des évolutions qu’ils traduisent, intervenues dans un contexte budgétaire exigeant, est donc largement positif.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Enseignement privé du premier et du second degrés Programme n° 139 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5367,7 +5215,6 @@ Informatique et Internet (B2i).
 - INDICATEUR 5.3 : Taux de prise en charge de l’enseignement des langues vivantes étrangères par les maîtres du 1er degré
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5410,7 +5257,6 @@ Informatique et Internet (B2i).
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 171 -->
 
 <!-- tableau id=p171-t254 pages=171 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -5449,7 +5295,6 @@ Informatique et Internet (B2i).
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5487,7 +5332,6 @@ Informatique et Internet (B2i).
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 173 -->
 
 <!-- tableau id=p173-t254 pages=173 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -5523,7 +5367,6 @@ Informatique et Internet (B2i).
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5550,7 +5393,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 175 -->
 
 <!-- tableau id=p175-t237 pages=175 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5577,7 +5419,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Enseignement privé du premier et du second degrés Programme n° 139 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5624,7 +5465,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés CRÉDITS DU PROGRAMME Programme n° 139 177 -->
 
 <!-- tableau id=p177-t137 pages=177 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5635,7 +5475,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Enseignement privé du premier et du second degrés Programme n° 139 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5686,14 +5525,12 @@ Action n°11 (2,82%)
 Action n°12 (3,90%)
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 139 Enseignement privé du premier et du second degrés 179 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
 Environ 17 % des élèves sont scolarisés dans l’enseignement privé, soit un peu plus de 2 millions d’élèves se répartissant entre 0,9 million dans le premier degré et 1,12 million dans le second degré. L’enseignement privé sous contrat regroupe essentiellement des établissements gérés par des associations régies par la loi de 1901 (OGEC : organismes de gestion de l’enseignement catholique ou AEP : associations d’éducation populaire). Plus de 95 % de ces établissements sont de confession catholique. Les autres sont soit de confession juive ou protestante, soit laïcs, notamment les établissements d’enseignement des langues régionales. Sous certaines conditions, les établissements d’enseignement privé peuvent souscrire un contrat d’association ou un contrat simple avec l’Etat conformément aux articles L. 442-5 et L. 442-12 du code de l’éducation. Les établissements signataires d’un contrat d’association (écoles, collèges et lycées) doivent mettre en place des structures pédagogiques qui respectent les programmes d’enseignement du public. Les établissements signataires d’un contrat simple (premier degré et enseignement adapté) peuvent, en revanche, adopter des structures pédagogiques originales et ils ne sont pas tenus de respecter les programmes du public. Il résulte de ces dispositions que les finalités générales de l’enseignement primaire et secondaire public, telles que définies notamment par la loi d’orientation et de programme pour l’avenir de l’école du 23 avril 2005, s’appliquent à l’enseignement privé sous contrat. La structuration en cycle d’enseignement est identique. Enfin, des établissements privés participent au plan de relance de l’éducation prioritaire dans le cadre des réseaux « ambition réussite ». Sur le programme 139, l’aide de l’Etat a représenté 6,8Mds d’euros en 2007, constituée essentiellement par des dépenses de rémunération (89,4%) et d’intervention (10,6%). Cette aide obéit au principe de parité avec l’enseignement public, en application du dispositif législatif et réglementaire fixé par le code de l’éducation. Les établissements perçoivent également d’autres financements. Outre la participation des familles, les départements et les régions respectivement pour les collèges et les lycées versent aux établissements, depuis 1986, la part matériel du forfait d’externat et depuis le 1er janvier 2007, suite au transfert aux collectivités territoriales des personnels techniques, ouvriers et de service, la part du forfait d’externat consacrée à la rémunération de ces personnels. Par ailleurs, les communes versent le forfait communal aux écoles primaires. En tant que propriétaires des locaux, les établissements doivent eux-mêmes en assurer la construction, les réparations et le gros équipement. Le directeur des affaires financières a été désigné responsable de ce programme par le décret n° 2006-572 du 17 mai 2006 fixant l’organisation de l’administration centrale du ministère de l’éducation nationale, de l’enseignement supérieur et de la recherche. La gestion de ce programme est fortement déconcentrée et conduite au niveau académique sous l’autorité des recteurs en liaison avec les inspecteurs d’académie, directeurs des services départementaux de l’éducation nationale. Toutefois, la répartition des moyens d’enseignement entre les académies est effectuée au niveau national après concertation avec l’ensemble des partenaires de l’enseignement privé.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Enseignement privé du premier et du second degrés Programme n° 139 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -5722,7 +5559,6 @@ ACTION n° 11 : Remplacement
 ACTION n° 12 : Soutien
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 181 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5758,7 +5594,6 @@ Commentaires techniques : Dans l’attente des résultats concernant le socle co
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 1.5 : Proportion d’élèves ayant atteint, à l’issue de la scolarité primaire, le niveau 1 du B2i (Brevet informatique et internet).
 
@@ -5787,7 +5622,6 @@ Commentaires techniques : Dans l’attente d’un système d’information adapt
 L’ensemble des indicateurs de cet objectif est identique à ceux de l’enseignement public mais avec un champ renseigné propre au privé. Le faible taux de documentation de ces indicateurs résulte de l’indisponibilité actuelle des données dans les systèmes d’information. Cependant on peut noter que l’indicateur provisoire n°1 mesurant la proportion d’élèves maîtrisant, en fin d’école primaire, les compétences de base en français et mathématiques est à un niveau très élevé qui reste au-dessus de 90% même si l’on y applique la marge d’incertitude compte tenu du mode actuel d’évaluation de ces compétences (évaluation standardisée passée en mars d’une année par un échantillon représentatif d’élèves des CM2). C’est la première année que des résultats concernant l’acquisition par les élèves des compétences de base en français et en mathématiques sont disponibles. Il n’est donc pas possible pour l’instant d’établir des comparaisons temporelles. L’indicateur n°2 relatif à la proportion d’élèves venant du privé et entrant en 6ème avec au moins un an de retard marque une légère baisse de 0,1 point entre 2006 et 2007. La montée en charge des PPRE devrait permettre d’améliorer encore ce résultat en 2008. Enfin, s’agissant de l’apprentissage de l’allemand, il est en légère progression entre 2006 et 2007 (passant de 6,23% à 6,28 %). Cependant, on peut noter que même si cette progression se maintenait au même niveau sur les 3 années à venir, elle ne permettrait pas d’atteindre l’objectif cible 2010.
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 183 -->
 
 ### OBJECTIF n° 2 : Conduire le maximum d’élèves aux niveaux de compétences attendues en fin de scolarité et à l’obtention des diplômes correspondants
 
@@ -5815,7 +5649,6 @@ L’ensemble des indicateurs de cet objectif est identique à ceux de l’enseig
 Commentaires techniques :
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Au titre du PAP 2007 cet indicateur a été construit sans faire de distinction entre français et mathématiques. La réalisation 2007 connue distingue les 2 matières et à ce titre ne peut être saisie sous cette forme dans le tableau ci-dessus ; elle est la suivante : français 87,7 % mathématiques 93,2 % Dans l’attente des résultats concernant le socle commun de connaissances et de compétences, cet indicateur provisoire a été établi sur la base d’une évaluation standardisée passée en mars par un échantillon représentatif d’élèves de 3ème (y compris SEGPA) des collèges privés.
 
@@ -5866,7 +5699,6 @@ Commentaires techniques : Cet indicateur sera disponible à compter de la sessio
 Commentaires techniques : Le taux calculé est plus exactement le taux « d’accès » à un bac professionnel des élèves de 2nde GT. Cet indicateur apprécie la capacité de l’enseignement professionnel à conduire ses élèves de seconde professionnelle jusqu’à l’obtention du bac Pro, ceci même au prix d’éventuels redoublements.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 185 -->
 
 <!-- tableau id=p185-t127 pages=185 -->
 - **Titre** : INDICATEUR 2.10 : Taux de poursuite des élèves de BEP vers le baccalauréat professionnel (public+privé).
@@ -5893,7 +5725,6 @@ Commentaires techniques : Le taux calculé est plus exactement le taux « d’ac
 Les données 2007 sur les taux d’accès au baccalauréat marquent une légère baisse de l’indicateur à 64,0%, par rapport au taux 2006 caractérisé par une forte progression par rapport à 2005. Cette baisse est la conséquence d’un léger recul de l’accès au baccalauréat général (-0,2 points) – à contrario des objectifs nationaux – et au baccalauréat technologique (-0,4 points) partiellement compensé par la progression continue du baccalauréat professionnel (+0,5 point). Au total l’accès au baccalauréat progresse de 1,5 points sur 5 années et est à 1point de l’objectif cible 2010. Le baccalauréat professionnel reste encore un diplôme d’insertion plus que de poursuite d’études, comme le montre d’ailleurs le faible pourcentage de réussite des bacheliers professionnels qui s’inscrivent dans les formations supérieures, en particulier universitaires. Une augmentation du baccalauréat professionnel et une stagnation ou régression du baccalauréat technologique pourraient avoir un impact négatif sur la réalisation de cet objectif.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Les données issues de l’enquête « orientation » font apparaître une nette baisse à tous les niveaux des décisions de redoublement, et particulièrement en classe de 2nde générale et technologique (-1,75 points). Dans ce dernier niveau, l’évolution se fait dans le sens souhaité, par l’augmentation du taux d’orientation vers la 1ère générale et technologique (1,59 points), et singulièrement vers la 1ère S (+1,22 points). Au collège, les taux de redoublement devraient poursuivre leur baisse en raison de deux dispositifs mis en œuvre récemment : tout d’abord, les PPRE, destinés à aider les élèves les plus en difficulté dans l’acquisition des connaissances et compétences de base, depuis 2006 ; ensuite, à compter de la rentrée 2008, la généralisation de l’accompagnement éducatif à tous les collèges, avec, notamment, l’aide aux devoirs. Le redoublement devient une solution ultime, proposée en dernier recours et non utilisée comme remède systématique. Par ailleurs l’année 2007 a été marquée par une décision importante concernant la démarche d’orientation avec la généralisation à tous les élèves de 3ème d’un entretien personnalisé d’orientation, conduit par le professeur principal avec l’aide du conseiller d’orientation-psychologue, et auquel la famille est conviée. Bien qu’annoncé en cours d’année, cet entretien a, globalement, été réalisé, le point de difficulté principal tenant surtout à participation des familles. Dans ce contexte, l’effet de cet entretien sur l’évolution de la demande des familles et son résultat sur les décisions prises par les chefs d’établissements à l’issue des conseils de classe des classes de 3ème (avant appel) méritent d’être soulignés : s’agissant de l’orientation vers la 2nde générale et technologique, si l’effet est modeste (demandes +0,19 points ; décisions +0,9 points), il est cependant orienté dans le bon sens et marque une rupture, concernant les demandes, avec la baisse continue observée les années passées et déjà notée dans le rapport 2006. Comme indiqué ci-dessus, l’indicateur mesurant la proportion d’élèves de terminale dans les filières scientifiques et techniques (S, STI, STL)  devrait évoluer positivement compte-tenu de ce qui ressort de l’enquête « orientation » 2007 en fin de 2nde, où la progression du taux de passage en 1ère S est forte (+1,22 points). S’agissant de la proportion de filles de secondes générales et technologiques en terminales scientifiques et techniques (S, STI, STL), la perspective devrait être favorable au vu de l’évolution de l’enquête « orientation » 2007, dans la mesure où tant pour le passage en 1ère S que, de manière plus marginale, en 1ère STL, la demande des jeunes filles de 2nde générales et technologiques et les décisions des conseils de classe les concernant est nettement orientées à la hausse : +1,07 point (demandes 1ère S) et +1,19 point (décisions 1ère S). OBJECTIF n° 3 : Accroître la réussite scolaire des élèves à besoins éducatifs particuliers
 
@@ -5913,7 +5744,6 @@ Commentaires techniques : La réalisation 2007 sera connue en juin 2008 ANALYSE 
 Cet objectif, centré sur un seul indicateur relatif à la « proportion d’élèves handicapés intégrés parmi les élèves », renvoie à la responsabilité de l’école à l’égard de ces élèves. Les valeurs de réalisation actuellement disponibles (valeurs 2006) montrent, par rapport à 2005, une augmentation relative de 22% sur le 1er degré, conforme à la prévision, et une stabilité sur le 2nd degré. Cette dernière peut être considérée à la fois cohérente avec les impulsions données pour le développement des UPI et prudente compte tenu des inconnues concernant les répercussions sur l'appareil éducatif, de la poursuite de la mise en œuvre des dispositions de la loi de 2005.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 187 -->
 
 L’évolution réelle est vraisemblablement plus importante que ne le montrent ces chiffres car la notion de handicap étant désormais mieux définie, ne sont plus comptabilisés dans le public concerné les élèves relevant de l'adaptation scolaire. OBJECTIF n° 4 : Favoriser la poursuite d’études ou l’insertion professionnelle des jeunes à l’issue de leur scolarité secondaire
 
@@ -5934,7 +5764,6 @@ L’évolution réelle est vraisemblablement plus importante que ne le montrent 
 Le taux de poursuite d’études des bacheliers technologiques en sections de technicien supérieur (STS) est en très légère progression entre 2006 (42,5%) et 2007 (42,7%) mais en dessous de l’objectif prévisionnel qui était de 45%. La politique ministérielle a mis l’accent, en 2007, sur la poursuite des études par les bacheliers technologiques en STS à travers plusieurs textes et mesures. La circulaire de rentrée 2007 insiste notamment sur la poursuite d’études vers l’enseignement supérieur des bacheliers technologiques et axe la rénovation de la voie technologique dans cette perspective. Chaque baccalauréat technologique vise désormais à faciliter l’accès de ses lauréats à l’enseignement supérieur. De même, et indépendamment de la situation du marché de l’emploi au niveau national qui peut avoir une incidence sur la poursuite d’études en STS des bacheliers technologiques, l’indicateur devrait augmenter compte tenu de la mise en œuvre des dispositions du décret n°2007-540 du 11 avril 2007 modifiant le décret n°95-665 du 9 mai 1995 relatif au règlement général du brevet de technicien supérieur. Ces dispositions rendent prioritaire l’examen des dossiers des bacheliers technologiques en vue de leur admission dans la section de technicien supérieur demandée ou dans une autre section du même champ professionnel ou d’un champ professionnel voisin, l’admission étant désormais de droit lorsqu’ils obtiennent une mention « très bien » ou « bien » au baccalauréat professionnel ou technologique. OBJECTIF n° 5 : Disposer d’un potentiel d’enseignants qualitativement adapté.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 5.1 : Proportion d’enseignants inspectés au cours des 5 dernières années.
 
@@ -5971,12 +5800,10 @@ Le taux de poursuite d’études des bacheliers technologiques en sections de te
 Cet objectif représente un enjeu fort de la gestion du programme, auquel les usagers de l'école sont particulièrement sensibles. En effet, il s’agit de faire en sorte que les élèves aient effectivement en face d’eux les enseignants compétents dont ils ont besoin. L’indicateur portant sur le remplacement montre une situation très satisfaisante. La valeur de 2007 confirme le taux élevé constaté en 2006. La cible 2010 - 100 % dans le PAP 2008 - devrait donc vraisemblablement être atteinte. Les raisons de ce taux particulièrement élevé s’expliquent par le souci des établissements, en relation avec les services académiques, de veiller à ce que les maîtres absents pour congé de maternité et de maladie de plus de quinze jours soient remplacés afin de ne pas nuire à la continuité du service rendu à l’usager et par le fait que les maîtres de l’enseignement privé, qui peuvent ne bénéficier pour une année scolaire que d’un contrat ou un agrément définitif à temps incomplet par rapport à leur obligation réglementaire de service se portent volontaires pour assurer des remplacements d’une durée plus ou moins longue qui leur offrent l’opportunité d’augmenter leur temps de travail, donc leur rémunération.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 139 Enseignement privé du premier et du second degrés 189 -->
 
 S’agissant de la proportion des enseignants inspectés au cours des 5 dernières années, l’indicateur est en cours de développement. Le pourcentage indiqué a donc été extrapolé à partir des inspections réalisées en 2006 et 2007 auprès des enseignants des 1er et 2nd degrés titulaires d’un contrat ou d’un agrément définitifs. Il montre une relative stabilité par rapport au taux 2006 (64,9% contre 65,5%).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6021,7 +5848,6 @@ S’agissant de la proportion des enseignants inspectés au cours des 5 dernièr
 La gestion 2007 du programme « Enseignement privé du premier et du second degrés », en autorisations d’engagement comme en crédits de paiement, a été globalement conforme aux montants de crédits par actions prévus par la loi de finances initiale pour 2007. Ceci s’explique en grande partie par le caractère fortement réglementé des dépenses financées sur ce programme, ce qui a conduit à un dégel quasi intégral de la réserve de précaution le 26 novembre 2007. Le projet de loi de finances 2007 prévoyait 731 535 176 € de crédits hors titre 2, en autorisations d’engagement (AE) et en crédits de paiement (CP). Ce montant était de 24 % inférieur à celui de la loi de finances pour 2006, cette évolution s’expliquant principalement par le transfert aux collectivités territoriales, à compter du 1er janvier 2007, de la part du forfait d’externat consacrée à la rémunération des personnels techniques, ouvriers et de service se traduisant par l’abattement de 248,6 M€ à ce titre. Les crédits hors titre 2 inscrits en loi de finances initiale sur le programme 139 « Enseignement privé du premier et du second degré » se sont élevés à 730 366 176 €, en autorisations d’engagement (AE) et en crédits de paiement (CP). L’écart entre le projet de loi de finances et la loi de finances initiale résulte de :
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 191 -->
 
 - l’amendement du gouvernement destiné à financer la décristallisation des pensions des anciens combattants ressortissants des pays autrefois placés sous souveraineté française : - 2 000 000 € - l’amendement parlementaire relatif à la revalorisation des taux de bourses de collège à compter de la rentrée 2007 : + 400 000 € - la réserve parlementaire votée par l’Assemblée nationale : + 431 000 € Le montant des crédits ouverts en 2007 s’est élevé à 724 366 176 € en autorisation d’engagement et à 727 375 753 € en crédits de paiement, l’écart par rapport à la loi de finances initiale s’expliquant par les mouvements de gestion suivants :
 
@@ -6041,7 +5867,6 @@ La gestion 2007 du programme « Enseignement privé du premier et du second degr
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p192-t113 pages=192 -->
 | Catégorie | Autorisations d’engagement › Prévision LFI | Autorisations d’engagement › Consommation | Crédits de paiement › Prévision LFI | Crédits de paiement › Consommation |
@@ -6080,7 +5905,6 @@ De nombreux enseignants interviennent au titre de plusieurs actions. Les systèm
 Le montant des crédits inscrits en LFI 2007 s’élève à 6 105,54 M€, dont 13,96 M€ au titre du CAS pensions. Le montant des crédits disponibles au titre de l’exercice 2007 a été ramené à 6 101,54 M€ après transfert de 4 M€ effectué au profit du Ministère chargé de la fonction publique afin de financer de nouvelles mesures générales d’action sociale (réservation de logements sociaux, CESU, création de places en crèche…). En outre, en fin de gestion, un décret de virement d’un montant de 5,54 M€ a permis de couvrir le déficit prévisionnel du titre 2. Les dépenses de personnel imputées sur ce programme se sont finalement élevées à  6 106,27 M€, ce qui correspond à un dépassement de 0,73 M€ (0,01%) par rapport aux crédits inscrits en LFI. La hausse de la valeur du point fonction publique intervenue au 1er février 2007 (+0,8% alors que la prévision retenue lors de l’élaboration du PLF 2007 était de +0,5%) explique ce dépassement : elle induit sur ce programme une dépense supplémentaire non budgétée de 16 M€.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 193 -->
 
 ### PERIMETRE DES DEPENSES DE PERSONNEL
 
@@ -6113,7 +5937,6 @@ Les mesures catégorielles ministérielles mises en œuvre en 2007 s’élèvent
 - 0,6 M€ (y/c CAS pensions) au titre du dispositif d’intégration des instituteurs dans le corps de professeurs des écoles, avec date d’effet au 1er septembre 2007. Cette mesure a permis l’intégration de 884 instituteurs comme professeurs des écoles.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - 3,6 M€ au titre des mesures de parité avec l’enseignement public. Ce montant a permis à la fois la poursuite de l’amélioration de la situation des personnels par parité avec le public, conformément au principe posé par la loi Guermeur et l’augmentation de l’accès aux grades supérieurs (accès à la hors classe et la classe exceptionnelle des maîtres certifiés et agrégés ainsi que des professeurs des écoles, accès des maîtres auxiliaires à l’échelle de rémunération d’adjoint d’enseignement). Au total, 4 556 maîtres ont bénéficié de ces mesures.
 
@@ -6132,7 +5955,6 @@ Les prestations sociales versées aux agents en 2007 ont représenté un montant
 - 243 M€ au titre du régime temporaire de retraite des maîtres du privé (RETREP), y/c COM. Le total des prestations versées par l’association pour la prévoyance collective (APC) qui gère le régime temporaire de retraite (RETREP) s’est élevé, pour l’année 2007, à 263 M€ (y compris COM), pour 231 M€ inscrits en loi de finances initiale pour 2007. Cette augmentation de la dépense tient à l’augmentation du montant de l’allocation moyenne annuelle servie, qui est passée de 17 040 € en 2006 à 17 820 € en 2007 (+4,5 %). Elle résulte pour l’essentiel d’un effet de noria. En effet, la génération des maîtres aux carrières atypiques, positionnés sur des échelles de rémunération faibles, quitte peu à peu le RETREP et est remplacée par une nouvelle génération de maîtres ayant connu un déroulement de carrière plus proche de celui du public. A cet effet noria, il convient d’ajouter la revalorisation des allocations servies, lesquelles se voient appliquer, chaque année, le taux de revalorisation applicable aux pensions du régime général. Quant au nombre des allocataires, il est resté relativement stable, soit une moyenne mensuelle de 14 654 bénéficiaires.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 195 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -6197,7 +6019,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6247,7 +6068,6 @@ sur 2008
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 197 -->
 
 <!-- tableau id=p197-t147 pages=197 -->
 - **Titre** : ACTION n° 06 : Enseignement post-baccalauréat en lycée
@@ -6299,7 +6119,6 @@ Les 859 430 € d’autorisations d’engagement exécutées sur cette catégori
 Le montant des transferts aux ménages sur l’action 8 est de 67,32 M€ en CP. Les élèves inscrits dans les collèges et lycées privés sous contrat bénéficient des dispositifs de bourses et de fonds sociaux, dans les mêmes conditions que les élèves de l’enseignement public.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Le montant de crédits prévu dans le projet annuel de performances pour 2007 s’élevait à 71,10 M€, dont 65,50 M€ (AE = CP) au titre des bourses et 5,60 M€ (AE = CP) au titre des fonds sociaux. L’amendement parlementaire relatif à la revalorisation des bourses de collège a permis de majorer de 0,4M€ cette enveloppe et de porter à 71,50 M€ les crédits disponibles (dont 65,90 M€ (AE=CP) pour les bourses). Le décret n° 2007-920 du 15 mai 2007 a revalorisé, à la rentrée 2007, de 25 % le taux 1 des bourses de collège (41 669 élèves), de 8 % le taux 2 (18 920 élèves) et de 5 % le taux 3 (16 411 élèves). Parallèlement, un arrêté du 11 avril 2007 a revalorisé de 2% le montant de la part de bourse de lycée faisant passer la part de bourse de 40,71€ à 41,52€. En dépit de la progression du nombre de bourses au mérite, constatée à la rentrée 2007 (+7,2%), la dépense totale de bourses a été de 64,46 M€ en AE, soit un montant légèrement inférieur aux 65,90 M€ inscrits en loi de finances initiale. Cette différence s’explique principalement par la diminution du nombre de boursiers de lycée à la rentrée 2007 (-3 500 bourses de lycée). Les crédits consacrés aux fonds sociaux ont été moins élevés qu’initialement envisagé (2,85 M€ contre 5,60 M€ inscrits en LFI). La dépense de bourses par dispositifs s’est réalisée comme suit :
 
@@ -6320,7 +6139,6 @@ Le montant de crédits prévu dans le projet annuel de performances pour 2007 s�
 La différence de consommation des crédits bourses entre AE (64,46 M€) et CP (64,35 M€) est faible (0,11 M€). Elle est due au dégel tardif des crédits qui n’a pas permis de couvrir la totalité des AE engagées en 2007. La différence de consommation des crédits fonds sociaux entre AE (2,85 M€) et CP (2,97 M€) s’explique par les reports de crédits 2006 sur 2007 au titre de la couverture d’AE consommées en 2006.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 199 -->
 
 <!-- tableau id=p199-t147 pages=199 -->
 - **Titre** : ACTION n° 09 : Fonctionnement des établissements
@@ -6361,7 +6179,6 @@ Le montant total des subventions versées aux organismes de gestion des établis
 - Forfait d’externat : 577,65 M€ en AE et 577,16 M€ en CP Part « personnel » du forfait d’externat : 576 M€ en AE et 575,51 M€ en CP En LFI 2007, le montant de la part « personnel » du forfait d’externat (soit 576,8M€) a été construit sur une hypothèse de 1 172 000 élèves (effectifs de la rentrée scolaire 2005).
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La dépense en CP est passée de 822,4 M€ en 2006 dont 22,3 M€ financés en gestion au titre de la revalorisation triennale (14,9 M€ pour la part restant à la charge de l’Etat et 7,4 M€ pour la part transférée aux collectivités territoriales) à 575,5 M€ en 2007, principalement en raison de l’abattement de 248,6 M€ au titre du transfert de la part de la contribution forfaitaire correspondant à la rémunération des personnels TOS aux collectivités territoriales à compter du 1er janvier 2007. La part restant à la charge de l’Etat (573,8 M€) a été revalorisée au titre de la hausse de la valeur du point pour un coût supplémentaire de +5,5 M€. A la rentrée scolaire 2006, les effectifs d’élèves constatés se sont élevés à 1 169 000, soit une diminution de 0,26% par rapport à l’année précédente représentant -1,5 M€. Les sorties d’élèves en cours de scolarité par ailleurs constatées au cours de l’année scolaire 2006-2007 ont conduit à une baisse des effectifs de 0,4% sur les deux derniers trimestres de l’année scolaire pour un montant de - 1,5 M€. Enfin, les variations de la ventilation des effectifs d’élèves par taux, en fonction des types de formations suivies, ont eu un effet sur le coût final du forfait d’externat de -0,8 M€. La dépense 2007, soit 575,5 M€ a été, in fine, inférieure de 0,23% à la prévision inscrite en LFI 2007. Les dotations moyennes accordées s’établissent, selon le type d’établissement, à :
 
@@ -6376,7 +6193,6 @@ La dépense est inférieure à celle figurant dans le PAP 2007 (soit 2,7M€), l
 Le montant de la participation de l’Etat au financement des dépenses pédagogiques des établissements d’enseignement privé du second degré prévu en LFI 2007 s’élevait à 12,75 M€, dont 0,6 M€ au titre des actions culturelles. La globalisation des crédits a permis, une fois les dispositifs rigides financés, de porter à 14,3 M€ les crédits consacrés aux dépenses pédagogiques, ce qui représente une hausse de 12% par rapport au montant inscrit en LFI 2007.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 201 -->
 
 <!-- tableau id=p201-t139 pages=201 -->
 - **Titre** : Ces dépenses correspondent :
@@ -6407,7 +6223,6 @@ Conformément à la convention du 4 avril 2007, la Polynésie française reçoit
 Le contrat de développement 2006-2010 pour la Nouvelle-Calédonie prévoit le financement d’opérations de rénovation et de réhabilitation d’infrastructures de l’enseignement privé pour un montant total de 3,2 M€. Les crédits inscrits à ce titre dans le PAP 2007 s’élevaient à 0,8 M€. La dépense effectivement consacrée à ces opérations a été de 0,47 M€ pour 2007. Cette sous-consommation s’explique par les difficultés rencontrées par la collectivité territoriale pour trouver des entreprises prestataires de services susceptibles de mener à bien ces travaux dans la province Nord.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p202-t160 pages=202 -->
 - **Titre** : ACTION n° 10 : Formation initiale et continue des enseignants
@@ -6443,7 +6258,6 @@ La formation initiale des enseignants du premier degré est assurée en totalit�
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés JUSTIFICATION AU PREMIER EURO Programme n° 139 203 -->
 
 <!-- tableau id=p203-t160 pages=203 -->
 - **Titre** : ACTION n° 12 : Soutien
@@ -6487,7 +6301,6 @@ En 2007, les dépenses totales d’action sociale (titre 2 et hors titre 2) en f
 - 1,17 M€ imputés sur le titre 3 pour le financement des politiques mises en œuvre par des organismes intervenant dans le domaine de l’action sociale au bénéfice des personnels des établissements d’enseignement privés sous contrat.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2007 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6638,7 +6451,6 @@ RECHERCHE UNIVERSITAIRE
 RECHERCHE UNIVERSITAIRE
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 205 -->
 
 <!-- tableau id=p205-t168 pages=205 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -6685,7 +6497,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2007 -->
 
 Ventilation des crédits de l’action « Fonctionnement des établissements » : les crédits de cette action ont été ventilés au prorata du coût du forfait d’externat sur les actions « Enseignement en collège », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire », « Enseignement post-baccalauréat » et « Dispositifs spécifiques de scolarisation ». Ventilation des crédits de l’action « Remplacement » : les moyens de remplacement ont vocation à être utilisés à tous les niveaux d’enseignement du premier et du second degrés. Aussi, les crédits de cette action sont ventilés au prorata des effectifs d’ETP de personnels enseignants inscrits sur les actions suivantes : « Enseignement pré-élémentaire », « Enseignement élémentaire », « Enseignement en collége », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire »,  «Enseignement post-baccalauréat» et « Dispositifs spécifiques de scolarisation ». Ventilation des crédits de l’action « Soutien » : les crédits de cette action sont ventilés au prorata des effectifs d’ETP de personnels enseignants inscrits sur les actions suivantes : « Enseignement pré-élémentaire », « Enseignement élémentaire », « Enseignement en collége », « Enseignement général et technologique en lycée », « Enseignement professionnel sous statut scolaire »,  «Enseignement post-baccalauréat» et « Dispositifs spécifiques de scolarisation ». ANALYSE DES RÉSULTATS
 
@@ -6710,7 +6521,6 @@ Le montant des dépenses exécutées en gestion 2007 par rapport aux crédits ou
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 207 -->
 
 <!-- tableau id=p207-t126 pages=207 -->
 |  |  |
@@ -6727,7 +6537,6 @@ Ventilation des crédits de l’action « Enseignement post-baccalauréat » : l
 L’utilisation de clés de répartition forfaitisées entre actions, au sein des programmes et entre programmes ne permet pas de conduire une analyse détaillée des écarts des coûts constatés. Les dépenses déversées sur le programme correspondent principalement aux crédits du programme « Soutien de la politique de l’éducation nationale » et représentent un montant de 231 M€. Toutefois, il convient de préciser qu’en raison de l’impossibilité technique d’imputer des personnels sur plusieurs actions dans l’application Paye des agents de l’Etat, le montant des dépenses consacrées à l’enseignement post-baccalauréat en lycée qui est reventilé vers le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » est  proportionnellement très inférieur à ce qu’il était en analyse des coûts prévisionnelle. In  fine les écarts constatés en exécution 2007 par rapport à la loi de finances initiale se répercutent dans les mêmes proportions et conditions en analyse des coûts.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6768,7 +6577,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Le coût direct des actions du programme comprend les charges issues des données de la comptabilité générale de l’Etat à savoir : des charges ayant donné lieu à décaissement (personnel, fonctionnement et plus marginalement subventions et transferts) et des charges non décaissées recensées et calculées en fin d’exercice (provisions pour charges et pour litiges, nette des reprises, charges constatées d’avance). Enfin, sur l’exercice 2007 les charges à payer ont été incluses, ce qui n’avait pas été le cas sur l’exercice 2006.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2007 Enseignement privé du premier et du second degrés ANALYSE DES COÛTS Programme n° 139 209 -->
 
 Le montant initial de l’ensemble du coût direct des actions de ce programme est supérieur (6,7 %) au montant des dépenses. Une fois la ventilation du montant des charges du programme « Soutien de l’éducation nationale » opérée, le montant des charges sur le programme « Enseignement privé du premier et du second degrés » apparaît légèrement supérieur à celui de la dépense. Ceci découle du fait que le montant des charges du programme « Soutien de la politique de l’Education nationale » est supérieur de 7,2 % à celui de la dépense exécutée (cf analyse des coûts complets du programme 214). En raison de l’impossibilité technique d’imputer la paye d’un agent sur plusieurs actions, le montant de la dépense exécutée sur l’action  « Enseignement post-baccalauréat en lycée » est sensiblement inférieur à celui en LFI. Les montants ventilés vers le programme « Formations supérieures et recherche universitaire » de la mission « Recherche et enseignement supérieur » sont en conséquence proportionnellement moins élevés que ceux prévus en dépenses complètes en loi de finances initiale. Aussi, le montant final de ces actions de politique publique, après ventilation externe, est nettement supérieur au montant final de ces mêmes actions dans le volet prévisionnel de l’analyse des coûts.
 
@@ -6777,7 +6585,6 @@ Le montant initial de l’ensemble du coût direct des actions de ce programme e
 # PROGRAMME 214
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale Programme n° 214 211 -->
 
 ### PROGRAMME 214
 
@@ -6796,7 +6603,6 @@ Le montant initial de l’ensemble du coût direct des actions de ce programme e
 <!-- /sommaire -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Soutien de la politique de l’éducation nationale Programme n° 214 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6809,7 +6615,6 @@ Le montant initial de l’ensemble du coût direct des actions de ce programme e
 Le programme soutien de la politique de l’éducation nationale regroupe les moyens concourant de manière transversale à la mise en œuvre des programmes de la mission enseignement scolaire et de la mission  recherche et enseignement supérieur relevant des ministères de l’éducation nationale, et de l’enseignement supérieur et de la recherche. Après une année 2006 marquée par des changements en profondeur de la fonction soutien à la politique de l’éducation nationale, l’année 2007 se caractérise par l’amplification de la dynamique de réorganisation des services, de leurs modalités d’échanges et la rénovation des processus de travail. Bien que les objectifs n’aient pas tous été atteints, le bilan du programme soutien s’avère globalement positif grâce à l’engagement et la mise en synergie de l’ensemble des acteurs. A titre d’illustration, les points suivants méritent d’être soulignés. S’agissant de la mobilisation de la ressource enseignante (indicateurs 2-5 et 2-6), des mesures correctives ont été mises en œuvre conjointement dans les académies et en administration centrale (construction d’un outil de prévision, réadaptation du niveau des concours, gestion quasi individualisée des effectifs en surnombre…). Elles ont permis une meilleure définition des besoins d’enseignement par discipline, les sureffectifs enseignants ayant baissé de manière significative (2 662 ETP contre 3 418 ETP en 2006, soit -22%) et de se rapprocher de l’objectif « pas d’enseignants sans service », les académies ayant poursuivi leur action de mobilisation et de valorisation visant à employer tous les personnels. De plus, ces surnombres n’ont pas entrainé une dérive de la masse salariale (coût estimé à 110 M€), les services académiques ayant mobilisé ce sureffectif enseignant pour les remplacements des absences et le soutien scolaire d’élèves en difficulté ou en zone d’éducation prioritaire. Au regard de ces résultats, une cible de l’ordre de 1 000 sureffectifs pourrait être atteinte en 2009, à moyens constants. Dans le domaine des examens et concours (indicateur 1-3), les résultats sont contrastés. La réduction du coût par candidat présent n’a pas été réalisée pour la totalité du champ, la démarche engagée par le MENESR étant pluriannuelle et la réglementation interministérielle en matière de frais de déplacement ayant évolué. Les efforts de réforme se sont traduits cette année par la réduction du coût des examens professionnels CAP/BEP (-1%), du baccalauréat (-2%) et du concours de professeur des écoles (-4%). En revanche, les mesures correctives prises en matière d’organisation se sont révélées insuffisantes pour le DNB et le BTS puisqu’une hausse du coût par candidat présent est constatée (+12% pour le DNB et +13% pour le BTS). L’évolution du coût par candidat présent aux concours d’enseignants du second degré (passage de 197 € en 2006 à 221,8 € en 2007) illustre la fragilité du système. En effet, le désistement des candidats inscrits pèse sur les coûts fixes tels que les locations de salles et les frais de reprographie.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 214 Soutien de la politique de l’éducation nationale 213 -->
 
 Les actions de résorption des restes à payer 2006 reportés en 2007 se sont une nouvelle fois avérées bénéfiques puisqu’une nouvelle décrue de ceux-ci est enregistrée. A l’issue de l’année de gestion, le montant des restes à payer est passé de 35 M€ en 2006 à 26 M€ en 2007, soit une diminution de 26%. Les mesures locales et ministérielles ont essentiellement consisté à dégager des priorités en programmation budgétaire initiale et à redéployer des moyens en cours de gestion. S’agissant des investissements, comme en 2006, une attention particulière a été portée dans le domaine des constructions scolaires réalisées dans les DOM/COM. Un effort de redéploiement de crédits a été effectué à leur profit afin d’améliorer l’accueil des effectifs scolarisables, en forte progression, notamment en Guyane et à Mayotte. Par ailleurs, les adaptations de l’organisation administrative ainsi que les économies d’emplois ont eu un impact sur la productivité des services chargés de ressources humaines. Le ratio moyen national « personnes gérées par gestionnaire » (indicateur 2-3) s’est amélioré. L’effectif moyen de personnels gérés s’élève à 224 par gestionnaire. Néanmoins, il persiste des disparités entre académies dont certaines résultent du niveau des moyens en emplois alloués. Dans la perspective d’une plus grande rigueur et équité dans le processus d’allocation des moyens en emplois, un nouvel outil de mesure de la dispersion des emplois « SERACA LOLF » a été construit en 2007 à partir de l’effectif des services académiques recensé par actions et domaines d’activité et de l’application de critères de charges. Grâce à son utilisation dès 2008, une modulation plus importante pourra être réalisée lors de la répartition des suppressions d’emplois, ciblée prioritairement vers les académies réputées en excédent. En outre,  les données et le classement interacadémique issus de « SERACA LOLF » ont d’ores et déjà été diffusés à l’ensemble des académies et en administration centrale afin de nourrir les réflexions portant sur l’optimisation des services. D’autres outils visant à mieux documenter la performance des académies sont également en construction. L’introduction d’un nombre limité d’indicateurs de gestion dans les échanges bilatéraux RPROG/RBOP est prévue dès la fin de l’année 2008. L’analyse croisée de ces résultats devrait permettre d’objectiver davantage l’allocation des moyens et de mieux mesurer les performances. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6826,7 +6631,6 @@ Les actions de résorption des restes à payer 2006 reportés en 2007 se sont un
 - INDICATEUR 3.1 : Dépense de fonctionnement par agent - INDICATEUR 3.2 : Disponibilité des applications nationales
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6865,7 +6669,6 @@ Les actions de résorption des restes à payer 2006 reportés en 2007 se sont un
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 215 -->
 
 <!-- tableau id=p215-t254 pages=215 lignes="Prévision LFI 2007|Consommation 2007" -->
 - **Titre** : 2007 / CRÉDITS DE PAIEMENT
@@ -6900,7 +6703,6 @@ Les actions de résorption des restes à payer 2006 reportés en 2007 se sont un
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6934,7 +6736,6 @@ Les actions de résorption des restes à payer 2006 reportés en 2007 se sont un
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 217 -->
 
 <!-- tableau id=p217-t254 pages=217 lignes="Prévision LFI 2006|Consommation 2006" -->
 - **Titre** : 2006 / CRÉDITS DE PAIEMENT
@@ -6966,7 +6767,6 @@ Les actions de résorption des restes à payer 2006 reportés en 2007 se sont un
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6991,7 +6791,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 219 -->
 
 <!-- tableau id=p219-t237 pages=219 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7025,7 +6824,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p220-t237 pages=220 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7038,7 +6836,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 221 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7087,7 +6884,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Soutien de la politique de l’éducation nationale Programme n° 214 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- tableau id=p222-t150 pages=222-223 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -7162,7 +6958,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale CRÉDITS DU PROGRAMME Programme n° 214 223 -->
 
 <!-- tableau id=p223-t374 pages=223 -->
 - **Titre** : PROJET LOI DE FINANCES RECTIFICATIVE
@@ -7181,7 +6976,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Soutien de la politique de l’éducation nationale Programme n° 214 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7226,7 +7020,6 @@ Action n°09 (7,59%)
 Action n°10 (0,45%)
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 214 Soutien de la politique de l’éducation nationale 225 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7253,7 +7046,6 @@ ACTION n° 09 : Certification
 ACTION n° 10 : Transports scolaires
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7298,7 +7090,6 @@ Commentaires techniques :
 Commentaires techniques : Indicateur abandonné dans le PAP 2008
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 227 -->
 
 ### INDICATEUR 1.3 : Coût des examens des élèves et des concours de personnels par candidat présent
 
@@ -7354,7 +7145,6 @@ Commentaires techniques :
 Commentaires techniques : Indicateur abandonné dans le PAP 2008 et remplacé par l’indicateur « Dispersion académique des emplois par rapport à la moyenne nationale » (cf. indicateur ci-après)
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 <!-- tableau id=p228-t133 pages=228 -->
 - **Titre** : INDICATEUR: Dispersion académique des emplois du programme 214 par rapport à  la moyenne nationale
@@ -7377,7 +7167,6 @@ La démarche d’amélioration de l’action administrative initiée en 2006 s�
 L’objectif d’amélioration de la couverture des postes vacants d’enseignants le jour de la rentrée scolaire 2007 (« vision instantanée ») a été atteint dans le premier degré seulement. En effet, le nombre de départs (quelles qu’en soient les causes : retraites, radiations, démissions et accès à d’autres corps) a été plus important que prévus (30 000 départs face à une prévision de 28 900 dans les 1er et second degrés). Sur le premier degré, des mesures correctives ont pu être prises : optimisation de la gestion des effectifs et recours à des candidats inscrits sur liste complémentaire. En définitive, le nombre de postes vacants recensé s’est élevé à 92 contre 142 en 2006, soit une diminution de 35% par rapport à l’année précédente. En revanche, la prévision de réduction des vacances de postes d’enseignants du second degré le jour de la rentrée scolaire n’a pas été atteinte : 2 366 postes vacants ont été recensés alors que la valeur cible 2007 était fixée à moins de 1 800 unités. Les académies ont dû recruter des contractuels. Cette mesure a permis d’améliorer la durée moyenne de vacances de poste qui est passée de 17,5 à 16,8 jours.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 229 -->
 
 Bien que le nombre de postes vacants ait augmenté, il est précisé que sa proportion reste inférieure à 1% de l’effectif enseignant du second degré (0,65% en 2007).
 
@@ -7390,7 +7179,6 @@ L’objectif de réduction du coût par candidat présent n’a pas été attein
 - l’indemnisation des vacations des épreuves d’admission en encadrant la composition des commissions d’interrogation d’oral. Cependant, les effets enregistrés en 2006 pour le second degré se sont trouvés neutralisés en 2007 suite à une baisse des effectifs (-16% des candidats inscrits et -18% des candidats présents) plus importante que celle réalisée sur les dépenses (-6%). Par ailleurs, il est à préciser que les frais de locations de salles et de reprographie des sujets sont engagés sur la base du nombre de candidats inscrits. La défection de candidats détériore le coût par candidat présent. Enfin, les épreuves des concours externes du CAPET et de conseiller d’orientation psychologue ont été annulées et reportées en raison d’une alerte cyclonique dans l’académie de la Réunion. Ceci a généré un surcoût de 0,15 M€.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 2 : Améliorer la qualité de la gestion des ressources humaines
 
@@ -7443,7 +7231,6 @@ Commentaires techniques :
 - Sources des données : SG-SAAM
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 231 -->
 
 - Les données sont issues de l’outil SERACA LOLF 2007 (déployé fin 2007) et des SIRH. Grâce à l’informatisation du recensement des effectifs par domaine d’activité, la production de cet indicateur est annuelle à partir de 2007.
 
@@ -7511,7 +7298,6 @@ Commentaires techniques :
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Commentaires techniques :
 
@@ -7546,7 +7332,6 @@ Les résultats des indicateurs 2007 pour cet objectif sont contrastés. Globalem
 Les difficultés de recensement des personnels en situation de handicap n’ont pas été entièrement surmontées en raison de la réticence des personnels concernés à se faire connaître ; ce qui explique le maintien des taux 2006. A partir de ce constat, il est prévu de doubler les opérations de recensement et de recrutement,  de campagnes d'information et de sensibilisation contribuant à changer le regard sur le handicap. La spécificité de l'éducation nationale et l'ensemble de ses actions seront détaillés dans le plan pluriannuel qui est actuellement en cours d'élaboration
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 233 -->
 
 Sans négliger la poursuite des travaux dans les SIRH permettant à terme un recensement exhaustif et fiable des personnels handicapés, une priorité au recrutement par la voie contractuelle a permis d'augmenter les flux d'entrée des personnels handicapés, notamment pour le personnel enseignant. Le recrutement est passé en 2006 de 144 (dont 62 enseignants) à 268 (dont 161 enseignants) en 2007. Pour 2008, il est prévu d’augmenter le contingent de postes offerts en le portant à  473 dont 120 enseignants du 1er degré et 200 du 2nd degré. Cependant, il convient de préciser que le recrutement en catégorie A (majoritaire à l'éducation nationale) se heurte à un problème de vivier, la plupart des personnels handicapés actuellement à la recherche d'un emploi étant peu ou pas qualifiés. C'est aussi pourquoi le MEN dans sa spécificité, vise à élever le niveau de qualification de la population handicapée en élargissant son action en faveur de l'intégration des élèves et des étudiants handicapés.
 
@@ -7569,7 +7354,6 @@ Préalablement à l’analyse des résultats 2007, il est rappelé que les ensei
 - la programmation des recrutements des personnels du second degré deux ans avant la rentrée concernée,
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 - le décalage entre les besoins d’enseignement résultant des évolutions des cartes de formation (évoluant chaque année) et les caractéristiques de la ressource en enseignants recrutés pour 40 ans, - la difficulté à baisser - aussi fortement que cela serait techniquement souhaitable – le recrutement dans des disciplines aux débouchés par ailleurs limités pour les candidats, - la spécialisation disciplinaire qui nécessite d’anticiper la demande d’enseignement dans théoriquement plus de 327 spécialités différentes. Grâce aux différentes mesures correctives mises en œuvre dans les académies et en administration centrale, l’objectif a été atteint en 2007. Pour l’année scolaire 2006-2007, les sureffectifs enseignants représentent 2 662 ETP, soit une diminution de plus de 22% par rapport à l’année précédente (3 418 ETP). Le niveau des concours 2006 et 2007 (10 000 postes aux concours externes) devait permettre de diminuer de façon plus significative les sureffectifs d’enseignants à l’horizon des rentrées 2007-2008. Toutefois, la suppression de 2 780 emplois au titre des décharges opérées à la rentrée scolaire 2007 et de 3 500 emplois convertis en heures supplémentaires non prévues dans le calibrage des concours 2006 et 2007 limitera la baisse des sureffectifs. A moyen terme, quel que soit le nombre de postes ouverts, quelques sureffectifs d’ordre structurel perdureront encore durant plusieurs années (c’est le cas de certaines disciplines professionnelles ou de langues rares), et conduiront à un niveau de sureffectifs de l’ordre de 1000. Les mesures correctives pour une meilleure définition du besoin enseignant par discipline ont été affinées :
 
@@ -7582,7 +7366,6 @@ Préalablement à l’analyse des résultats 2007, il est rappelé que les ensei
 Grâce à la gestion quasi individualisée des effectifs en surnombre par les académies, le taux de mobilisation du sureffectif enseignant  est passé de 78% en 2006 à 84% en 2007. La cible initialement fixée pour 2007 (100% au PAP 2007, ramené à 90% au PAP 2008) n’a pas été atteinte en raison notamment des facteurs de désajustement précités (cf. indicateur n° 5).
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 214 Soutien de la politique de l’éducation nationale 235 -->
 
 Les efforts importants effectués par les académies pour valoriser et mobiliser cette ressource enseignante, à la fois dans le cadre de la préparation de la rentrée scolaire et au cours de l’année, ont permis de mobiliser l’équivalent de 2 242 ETP pour l’année 2006-2007. Ces 2242 ETP, valorisés en masse salariale représentent environ 110 M€. Les académies ont donc poursuivi leur action de mobilisation et de valorisation visant à employer tous les personnels (« pas d’enseignants sans service ») selon les modalités suivantes :
 
@@ -7609,7 +7392,6 @@ Commentaires techniques :
 - Sources des données : SG-SAAM. (Données financières : source INDIA – données GRH : sources emplois / SERACA 2007 / SIRH) Cet indicateur est calculé à partir des dépenses de fonctionnement courant (abonnements, diverses fournitures, entretien des matériels, travaux d’impression…), fonctionnement immobilier hors loyers (fluides, charges locatives, gardiennage, nettoyage, diverses taxes…), téléphonie et équipement informatique (postes de travail et maintenance bureautique) de l’administration centrale et des services déconcentrés (académies, COM et SIEC) rapportées aux effectifs physiques rattachés aux structures administratives (agents émargeant sur le programme soutien et agents inducteurs de coûts tels que IA/IPR, IEN, personnels des CIO d’Etat relevant des programmes enseignement scolaire public des premier et second degrés). Concernant l’écart-type, seules les données hors COM sont prises en compte. La prévision 2007 a fait l’objet d’une actualisation au PAP 2008 pour tenir compte d’une modification méthodologique. A compter de 2007, le chiffrage s’appuie sur un recensement des seules dépenses liées à l’activité administrative. Dans ces conditions, les résultats 2007 ne peuvent être comparés avec les valeurs des années précédentes. En outre, ces coûts ne s’inscrivent pas encore dans une logique de coût complet pour une activité donnée. La masse salariale des fonctionnaires pour des activités d’entretien, de nettoyage, de gardiennage des bâtiments et de reprographie n’est donc pas incluse dans le périmètre des données financières.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de l’éducation nationale Programme n° 214 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### INDICATEUR 3.2 : Disponibilité des applications nationales
 
@@ -7630,7 +7412,6 @@ Commentaires techniques : le taux de chacune des applications nationales atteign
 L’optimisation des moyens s’illustre en 2007 par une diminution du coût de fonctionnement par agent. Ce coût de fonctionnement par agent tant en administration centrale qu’en services déconcentrés, est inférieur de 6% par rapport à la prévision. En l’absence de modifications sur les structures,  cette baisse de coût  traduit les efforts de rationalisation et  les premiers effets d’une politique d’achat plus efficace. A titre d’exemple, le recours par l’administration centrale à des marchés publics a permis de réaliser une économie de 0,5 M€ en matière d’entretien des locaux. Le coût par agent en administration centrale reste deux fois plus élevé qu’en académie. Cet écart significatif résulte de l’exercice même des missions de l’administration centrale pour le compte de l’ensemble du système éducatif. La comparaison par nature des dépenses entre structures fait apparaître en ce sens des différences très importantes dans les domaines suivants : informatique, frais postaux, téléphonie, gardiennage, travaux d’impression, … Le regroupement de la direction générale des ressources humaines sur un seul site à la fin de l’année 2008 devrait permettre de réduire les coûts fixes d’exploitation de l’administration centrale.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 237 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7679,7 +7460,6 @@ Les crédits inscrits sur le programme 214 « Soutien de la politique de l’éd
 - la réserve parlementaire votée par le Parlement pour + 0,08 M€. Ainsi les crédits hors titre 2 inscrits en LFI 2007 se sont finalement élevés à 740 980 894 € en AE et 738 907 941 € en CP.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Les mouvements intervenus en gestion 2007 ayant porté à 810 586 028 € en AE et 741 134 919 € en CP le montant des crédits ouverts sur le hors titre 2 sont les suivants :
 
@@ -7702,7 +7482,6 @@ Les mouvements intervenus en gestion 2007 ayant porté à 810 586 028 € en AE 
 - les frais de déplacement de l’Inspection Générale budgétés sur l’action 8 ont été exécutés sur l’action 2. L’orientation ayant plus particulièrement marqué la gestion 2007 reste la politique volontariste de résorption des restes à payer. Cela a permis de réduire les restes à payer sur le hors titre 2 de 37,05 M€ à 26,8 M€ (dont 9,3 M€ de restes à payer structurels). Cette politique a notamment porté sur les frais de changement de résidence (-18 % de restes à payer par rapport à 2006), sur les frais de déplacement (- 72 %) et sur les examens et concours (- 54 %). DÉPENSES DE PERSONNEL
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 239 -->
 
 <!-- tableau id=p239-t194 pages=239 -->
 | Catégorie d’emplois | Emplois exprimés en ETPT › Réalisation 2006 | Emplois exprimés en ETPT › LFI 2007 | Emplois exprimés en ETPT › Transferts de gestion | Emplois exprimés en ETPT › Réalisation 2007 | Emplois exprimés en ETPT › Écart à la LFI 2007 (après transferts) | Dépenses › Réalisation 2007 |
@@ -7749,7 +7528,6 @@ Les personnels du programme « Soutien de la politique de l’éducation nationa
 Les sorties des personnels du programme « Soutien de la politique de l’éducation nationale» s’élèvent globalement à 1 266 ETP dont 761 départs à la retraite. Le nombre des départs en 2007 est inférieur aux prévisions indiquées en LFI 2007 les départs autres que les départs en retraites avaient été surestimés.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### ENTREES REALISEES EN 2007
 
@@ -7789,7 +7567,6 @@ Les entrées s’élèvent globalement à 925. La même raison que pour les sort
 La consommation ODE sur ce programme est de 25 837 ETPT. Cette consommation est redressée pour tenir compte de la sous estimation des personnels des COM payés en dehors de la PSOP et pour lesquels ODE calcule un ETPT basé sur le rapport entre la rémunération perçue et le coût moyen de l'ETPT ministériel et de la sous consommation des vacataires imputés sur des comptes PCE éliminés du périmètre de l'outil. Au niveau du programme, l'écart par rapport à la prévision s'explique principalement par une mauvaise répartition des moyens en personnels administratifs entre ce programme et le programme « enseignement scolaire public du second degré », sur lequel une surconsommation de 405 ETPT est constatée. Le calibrage des actions de ce programme a été établi sur la base d'une enquête effectuée en 2002. Les consommations constatées en 2007 font apparaître par rapport à la prévision une sous-consommation sur l'action 8 (Logistique, système d’information, immobilier) et une surconsommation sur les actions 1 (Pilotage et mise en oeuvre des politiques éducatives et de recherche) et 2 (Évaluation et contrôle). Cette tendance est le reflet de l'évolution de l'organisation des services durant ces dernières années, qui traduit la volonté de développer les fonctions de pilotage et de contrôle de gestion. La ventilation par action de ce programme a été revue dans la LFI 2008.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 241 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -7812,7 +7589,6 @@ En liminaire, il convient de préciser que si la budgétisation globale du  titr
 - Prestations sociales : 37 M€. Les dépenses à ce titre correspondent à la budgétisation (voir infra).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### COUTS MOYENS PAR CATEGORIE D’EMPLOIS
 
@@ -7849,7 +7625,6 @@ Les prestations sociales versées aux agents en 2007 ont représenté un montant
 - 4 M€ au titre de l’indemnisation du chômage, soit un dépassement de 1M€ par rapport à la budgétisation.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 243 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -7914,7 +7689,6 @@ sur 2008
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7955,7 +7729,6 @@ Le MEN a subventionné des EPLE dans le cadre de deux opérations particulières
 - Ligue de l’enseignement : 13,30 M€ - Fédération générale des associations départementales des pupilles de l’enseignement public : 2,33 M€ - Centre d’entraînement aux méthodes d’éducation active : 2,31 M€ - Fédération nationale des Francas : 2,05 M€ - Fédération des œuvres éducatives et de vacances de l’éducation nationale : 1,27 M€ - Office central de coopération de l’école : 1,24 M€
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 245 -->
 
 - Association de la fondation étudiante pour la ville : 0,72 M€ - IFAC : 0,6 M€ - Éclaireuses et éclaireurs de France : 0,44 M€ - Jeunesse en plein air : 0,39 M€ - La Source : 0,08 M€ Outre les associations énumérées ci-dessus, 8,05 M€ ont été versés à 160 associations en 2007 (pour des montants allant de 762 € à 320 000 €). Enfin, des subventions ont été allouées (à hauteur de 1,10 M€) à des entreprises ou des associations afin de soutenir le développement des technologies et systèmes d’information, autour de quatre axes :
 
@@ -7995,7 +7768,6 @@ Le MEN a subventionné des EPLE dans le cadre de deux opérations particulières
 (*) Ces opérations, désormais menées en académie, ont été pour certaines d’entre elles imputées sur d’autres actions du programme. L’écart entre la prévision et la consommation réelle concerne les frais de déplacement de l’Inspection Générale qui, initialement budgétés sur l’action 8, ont été imputés sur l’action 2 à hauteur de 1,17 M€ (environ 6 300 missions).
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p246-t150 pages=246 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8036,7 +7808,6 @@ Aucun crédit n’avait été budgété en LFI 2007 sur le titre 6. Toutefois, s
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 247 -->
 
 <!-- tableau id=p247-t117 pages=247 -->
 | Opérations réalisées en 2007 | Montant en CP |
@@ -8088,7 +7859,6 @@ Il est à noter que certaines dépenses initialement budgétées sur l’action 
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p248-t147 pages=248 -->
 - **Titre** : ACTION n° 05 : Action internationale
@@ -8134,7 +7904,6 @@ Cette action retrace les subventions à des associations et autres organismes po
 - soutien au niveau local de partenariats scolaires : 0,08 M€
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 249 -->
 
 - contribution pour l’organisation de la présidence française de l’Union Européenne : 0,15 M€ versés au Centre d’Information sur l’Europe. L’écart sur le titre 6 entre la prévision LFI 2007 et la consommation réelle s’explique par le versement de la contribution à Egide, imputée sur le titre 3. ACTION n° 06 : Politique des ressources humaines
 
@@ -8176,7 +7945,6 @@ Les dépenses relatives aux frais de changement de résidence et aux congés bon
 Pour mémoire, sur le titre 2, le montant consacré au règlement des vacations et indemnités de jurys s’élève à 26,80 M€.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 En 2007, 14,81 M€ ont été consommés sur les crédits hors titre 2 de l’action 6 au titre des concours de recrutement de personnel dont 1,41 M€ par le Service inter-académique des examens et concours de l’Ile-de-France (SIEC). Ces dépenses couvrent les frais d’organisation des concours (37,6%) et les frais de déplacement (62,4%). Le processus de rationalisation de l’organisation des concours du 2nd degré, engagé en 2006, a été étendu en 2007 aux concours du 1er degré et à tous les autres concours organisés au niveau national (personnels de catégorie A, personnels d’encadrement, personnels des bibliothèques). Les mesures concernent la logistique des épreuves, notamment en matière de formatage des sujets (nombre de pages, formats de papier spécifiques, impression couleur, volumes imprimés...) et la gestion optimisée des calendriers, celle-ci permettant de mutualiser certains coûts. Elles ont permis de résorber les restes à payer de 2006 sur 2007 de 0,77 M€ et de réduire les coûts sur ce poste de dépenses de 2 M€. 3/ La formation (9,99 M€ en CP) :
 
@@ -8208,7 +7976,6 @@ La formation initiale et continue des personnels non enseignants et des personne
 La dépense constatée au titre des honoraires des visites médicales obligatoires de contrôle, d’expertise et d’embauche effectuées par un médecin sans lien juridique avec l’État en 2007, s’est élevée à 3,68 M€ et est légèrement supérieure au montant inscrit en LFI (soit 3,55 M€).
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 251 -->
 
 ### AUTRES DEPENSES DE FONCTIONNEMENT
 
@@ -8246,7 +8013,6 @@ La part imputée sur le hors titre 2 correspond à des subventions à des associ
 - Pénalité relative à l’emploi de personnes handicapées Afin de tenir compte des crédits de plus en plus importants que consacre le ministère à l’accueil et à l’accompagnement d’élèves handicapés, la LFR 2007 a prévu de minorer la contribution devant être versée au FIPHFP du montant de ces crédits. En conséquence, la dotation inscrite au titre de cette contribution en LFI 2007 n’a pas été consommée.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 - Participation de l’État à la réservation de logements sociaux Le ministère de l’éducation nationale dispose d’un parc de 150 logements sociaux en réservation propre, dont 20 nouveaux réservés en 2007 pour un montant de 0,80 M€. L’écart avec la prévision de 2,36 M€ s’explique par le report de certaines opérations sur 2008.
 
@@ -8296,7 +8062,6 @@ Sont imputées sur l’action 7, les subventions pour charges de service public 
 - le Centre National de documentation pédagogique et les Centres régionaux de documentation pédagogique ;
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 253 -->
 
 - le Centre d’études et de recherches sur les qualifications ;
 
@@ -8341,7 +8106,6 @@ Malgré la revalorisation des taux de remboursement des frais de déplacement r�
 Le fonctionnement courant recouvre pour les services centraux, les services déconcentrés et les collectivités d’outre mer, les dépenses en matière de fournitures, matériels, mobilier, achats de services, frais de correspondance, travaux d’impression, frais de télécommunications, travaux de reprographie, véhicules.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Ces dépenses, qui s’élèvent en 2007 à 70,38 M€, se répartissent comme suit :
 
@@ -8382,7 +8146,6 @@ Ces dépenses, qui s’élèvent en 2007 à 70,38 M€, se répartissent comme s
 Les surfaces pour l’administration centrale n’ont pas évolué entre 2006 et 2007. Elles ont été actualisées à la suite d’une étude réalisée par un géomètre expert en 2008. Loyers budgétaires : En 2007, le ministère de l’éducation nationale a payé les loyers budgétaires pour les immeubles de bureaux ou à usage principal de bureaux dont l’État est propriétaire pour un montant de 23,24 M€, strictement identique au montant inscrit en LFI (seuls les bureaux d’administration centrale situés en Île-de-France sont concernés en 2007).
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 255 -->
 
 ### 4/ Dépenses d’informatique (43,89 M€)
 
@@ -8436,7 +8199,6 @@ Les opérations d’investissement (construction, rénovation et entretien) se r
 La surconsommation des AE (+17,95 M€) par rapport à la LFI s’explique par l’accélération de chantiers importants sur les bâtiments administratifs des services déconcentrés. Ils ont été financés à partir d’AE affectées et non engagées les années antérieures. En crédits de paiement, des redéploiements entre titres de l’action 8 et les reports de 2006 sur la gestion 2007 ont permis d’abonder les enveloppes de 22,14 M€ pour les constructions scolaires des COM et les investissements dans les services déconcentrés.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### 1/ Les conventions de développement (21,73 M€ en AE et 22,93 M€ en CP) :
 
@@ -8477,7 +8239,6 @@ Les investissements sociaux, dont les crédits avaient été inscrits au PLF 200
 Au titre de la maintenance courante des bâtiments administratifs appartenant à l’Etat (rectorat, CRDP, inspections académiques, CIO), les académies ont reçu une dotation proportionnelle aux surfaces appartenant à l’Etat dont elles ont la charge.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 257 -->
 
 ### 6/ Les dépenses informatiques relevant du titre 5 (10,99 M€ en AE et 12 M€ en CP) :
 
@@ -8508,7 +8269,6 @@ Les établissements restés à la charge de l’Etat reçoivent une dotation de 
 En 2007, 1,48 M€ d’AE ont été engagés et 1,56 M€ de CP mandatés au titre de subventions à des associations, des GIP, des EPA ou des EPSCP et de diverses collectivités.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p258-t147 pages=258 -->
 - **Titre** : ACTION n° 09 : Certification
@@ -8543,7 +8303,6 @@ L’action 9 a bénéficié des redéploiements opérés au sein du programme So
 Les dépenses d’investissement imputées sur cette action ont permis au SIEC d’achever les travaux d’accessibilité des bâtiments aux personnes handicapées (0,82 M€) et d’acquérir du matériel de bureau, des matériels informatiques et des logiciels (0,37 M€). Les immobilisations incorporelles correspondent à des achats de logiciels par le SIEC.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 214 Soutien de la politique de l’éducation nationale 259 -->
 
 <!-- tableau id=p259-t150 pages=259 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8589,7 +8348,6 @@ La consommation 2007 s’élève à 8,95 M€ en AE et 8,93 CP et se répartit c
 - Nouvelle Calédonie : 4,05 M€ - Polynésie Française : 4,02 M€ - Wallis et Futuna : 0,84 M€ - Ile-de-France : 0,01 M€ (régularisation au titre de l’année 2006) Les dépenses de transport scolaire des trois collectivités d’outre-mer sont stables par rapport à 2006.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l’éducation nationale Programme n° 214 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p260-t131 pages=260 -->
 - **Titre** : Indicateur des coûts moyens État des transports par élève selon le type de transport (constat 2007) :
@@ -8603,7 +8361,6 @@ La consommation 2007 s’élève à 8,95 M€ en AE et 8,93 CP et se répartit c
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 261 -->
 
 ## OPÉRATEURS
 
@@ -8645,7 +8402,6 @@ La consommation 2007 s’élève à 8,95 M€ en AE et 8,93 CP et se répartit c
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8654,7 +8410,6 @@ La consommation 2007 s’élève à 8,95 M€ en AE et 8,93 CP et se répartit c
 Le montant total des crédits ouverts en LFI pour 2007 au titre de la subvention pour charges de service public inscrits pour les opérateurs Centre d’études et de recherches sur les qualifications (CEREQ), Centre international d’études pédagogiques (CIEP), Office national d’information sur les enseignements et les professions  (ONISEP), Centre national d’enseignement à distance (CNED) et Service culture, éditions, ressources pour l’éducation nationale (SCEREN) s’élevaient à 171 633 198 € en AE et à 171 883 198 € en CP. Le montant des subventions pour charges de service public, destinées aux cinq opérateurs susmentionnés, en AE et CP consommés s’est élevé à 172 837 716 € réparties sur les actions 3 et 5. Le montant total consommé en 2007 soit 173 765 598 € intègre des subventions versées à des opérateurs secondaires, à partir des actions 1, 6 et 8 pour un montant de 0,8 M€, non pris en compte en LFI 2007 au titre des crédits destinés aux opérateurs principaux.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 263 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -8698,7 +8453,6 @@ Total
 [^9]: 9 955
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2007 -->
 
 Les ressources de l’opérateur sont présentées hors taxes Prévision 2007 : autres subventions (dont 2 511 508 € au titre du ministère chargé de l’emploi) Exécution 2007 : autres subventions (dont 2 495 609 € au titre du ministère chargé de l’emploi)
 
@@ -8729,7 +8483,6 @@ Les ressources de l’opérateur sont présentées hors taxes Prévision 2007 : 
 Le statut et les missions du Centre international d’études pédagogiques (CIEP) sont définis aux articles R.314-51 et suivants du code de l’éducation. En matière de coopération en éducation, l’année 2007 a été marquée par le renforcement du dialogue euro-méditerranéen. La qualité reconnue de l’expertise française des systèmes éducatifs a permis notamment d’initier plusieurs projets dont deux avec l’Algérie et la Tunisie concernant l’enseignement secondaire ou supérieur. L’évaluation des compétences en français des publics non francophones fait également partie des missions de l’opérateur. Ainsi, le test de connaissance du français (TCF) permet de déterminer le niveau et le profil linguistique des candidats. En 2007, près de 41 000 candidats, soit une augmentation de 9% par rapport à 2006, ont été accueillis dans 451 centres de tests implantés dans 131 pays. Parallèlement à ce test, le diplôme initial de langue française (DILF), les diplômes d’études en langue française (DELF) et les diplômes approfondis de langue française (DALF), s’adressent à des publics non francophones soucieux de faire valider leur connaissance du français. Les premières sessions du DILF, diplôme qui a essentiellement pour vocation de sanctionner le niveau acquis à l’issue des formations offertes dans le cadre du contrat d’accueil et d’intégration des étrangers en situation régulière nouvellement arrivés en France, ont été organisées en 2007. Plus de 4.700 candidats se sont présentés aux épreuves.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 265 -->
 
 En 2007, près de 225.000 diplômes DELF et DALF, soit une progression de 14% par rapport à 2006, ont été délivrés sur 154 pays.
 
@@ -8776,7 +8529,6 @@ En 2007, près de 225.000 diplômes DELF et DALF, soit une progression de 14% pa
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2007 -->
 
 ### OFFICE NATIONAL D’INFORMATION SUR LES ENSEIGNEMENTS ET LES PROFESSIONS (ONISEP)
 
@@ -8814,7 +8566,6 @@ Le statut et les missions de l’Office national d’information sur les enseign
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 267 -->
 
 <!-- tableau id=p267-t127 pages=267 -->
 - **Titre** : Exécution 2007 (En milliers d’euros)
@@ -8867,7 +8618,6 @@ Total
 [^106]: 106 688
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p268-t127 pages=268 -->
 - **Titre** : Exécution 2007 (En milliers d’euros)
@@ -8909,7 +8659,6 @@ Les prévisions et l’exécution des dépenses de l’établissement intègrent
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale OPÉRATEURS Programme n° 214 269 -->
 
 ### SCEREN - SERVICE CULTURE,ÉDITIONS, RESSOURCES POUR L’ÉDUCATION NATIONALE
 
@@ -8945,7 +8694,6 @@ Dans le cadre de sa fonction de pilotage et de coordination du réseau, le CNDP 
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l’éducation nationale Programme n° 214 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p270-t165 pages=270 -->
 - **Titre** : RESSOURCES DE L’OPÉRATEUR
@@ -8983,7 +8731,6 @@ Données budgétaires après DBM2 2007
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 271 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9110,7 +8857,6 @@ RECHERCHE SPATIALE
 RECHERCHE SPATIALE
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLR 2007 -->
 
 <!-- tableau id=p272-t171 pages=272 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9153,7 +8899,6 @@ Les dépenses complètes sont présentées en deux phases. Lorsque sont opérés
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 273 -->
 
 <!-- tableau id=p273-t143 pages=273 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -9193,14 +8938,12 @@ Dans un premier temps, une distinction est effectuée au sein des crédits du pr
 les crédits de personnels de l’administration centrale rattachés aux autres directions ou structures du ministère de l’Education nationale liées au pilotage et à la mise en œuvre de la mission « Recherche et enseignement supérieur » ; les crédits de rémunération des personnels des rectorats ayant des fonctions dans le domaine de l’enseignement supérieur ; les crédits de fonctionnement des rectorats afférents aux personnels ayant des fonctions dans le domaine de l’enseignement supérieur. L’analyse fonctionnelle de l’activité des services centraux permet de reventiler une partie des crédits de personnels autres que ceux ventilés sur la mission « Recherche et enseignement supérieur » entre les programmes « Enseignement scolaire public du premier degré », « Enseignement scolaire public du second degré », « Vie de l’élève » et « Enseignement privé du premier et du second degré ». Les crédits restants sont ventilés sur les actions des autres programmes qui retracent des politiques publiques et comportent donc encore des crédits après les différentes ventilations. Les crédits sont ventilés au prorata du poids des crédits inscrits sur les actions et des crédits ayant été reventilés sur celles-ci.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La totalité des crédits du programme faisant l’objet d’un déversement externe en analyse des coûts, l’écart entre prévision et exécution après ventilation externe est nul par construction.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2007 Soutien de la politique de l’éducation nationale ANALYSE DES COÛTS Programme n° 214 275 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9240,7 +8983,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l’éducation nationale Programme n° 214 ANALYSE DES COÛTS PLR 2007 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -9251,7 +8993,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 # PROGRAMME 143
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2007 Enseignement technique agricole Programme n° 143 279 -->
 
 ### PROGRAMME 143
 
@@ -9270,7 +9011,6 @@ Le coût direct des actions du programme comprend les charges issues des donnée
 <!-- /sommaire -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Enseignement technique agricole Programme n° 143 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9304,7 +9044,6 @@ L’enseignement technique agricole a accueilli, au titre de la formation initia
 - dans le cadre de l’exercice de leurs missions d’animation des territoires et de développement agricole, les établissements assurent une relation de proximité avec les acteurs locaux et les milieux professionnels. Pour 2007, cette organisation spécifique marque à nouveau des résultats satisfaisants : depuis 2005, les taux de réussite aux examens sont proches de 80 % (80 % en 2005, 79,1 % en 2006, 79,8 % en 2007) ; de même, l’insertion professionnelle connaît une évolution qui, dans le contexte du marché de l’emploi, reste favorable (84,5 % d’insertion à 4 ans en 2005, 84,2 % en 2006, 84,9 % en 2007).
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2007 RAPPORT ANNUEL DE PERFORMANCES Programme n° 143 Enseignement technique agricole 281 -->
 
 La qualité des formations s’appuie également sur l’ouverture des établissements vers leur environnement. A ce titre, les actions d’animation des territoires d’une part, et les actions de développement agricole d’autre part, constituent une autre originalité des établissements. Elle est permise notamment par le maillage territorial de l’enseignement agricole, reposant sur des établissements de taille plus petite que ceux de l’Education Nationale, situés souvent en zones rurales, dont certaines connaissent une déprise démographique. Ces caractéristiques expliquent que le responsable de programme et l’autorité académique pour l’enseignement agricole (les directions régionales de l’agriculture et de la forêt) n’aient pu que partiellement compenser la baisse de la démographie scolaire, avec les leviers d’action que constituent les mesures structurelles et la carte des formations. Ceci se traduit par une augmentation des deux indicateurs « dépense de formation par élève » et « taux d’heures devant moins de 10 élèves ».  Pour autant, l’augmentation du premier (7 008 euros en 2006, 7 622 euros en 2007) s’explique pour moitié par des phénomènes externes au programme 143, liés aux coûts moyens en personnels. Pour le second, l’augmentation a été contenue en intervenant au niveau des leviers d’action portant sur les regroupements cohérents de certaines spécialités ou options, mesures qui permettent de préserver l’offre de formation. Enfin, l’orientation stratégique de l’enseignement agricole vise également à permettre à chaque jeune de trouver le cursus le plus adapté à ses aptitudes et à son projet professionnel. L’enseignement technique agricole s’appuie ici sur une autre de ses caractéristiques. Il s’agit de la complémentarité entre les trois dispositifs de formation que sont la formation scolaire, la formation par apprentissage et la formation continue. L’indicateur, mesurant le pourcentage d’apprentis et d’adultes inscrits aux examens de l’enseignement agricole (25,8 %), reflète cette complémentarité, qui reste dans l’ordre de grandeur des objectifs selon lesquels le programme est conduit. Cette tendance est confirmée par le fait que les effectifs en apprentissage continuent de croître. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9323,7 +9062,6 @@ La qualité des formations s’appuie également sur l’ouverture des établiss
 MAP
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9374,7 +9112,6 @@ MAP
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 283 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9417,7 +9154,6 @@ MAP
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -9437,7 +9173,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 285 -->
 
 <!-- tableau id=p285-t237 pages=285 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9479,7 +9214,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Enseignement technique agricole Programme n° 143 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9528,7 +9262,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2007 CRÉDITS DU PROGRAMME Programme n° 143 Enseignement technique agricole 287 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -9552,7 +9285,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε »: coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc »: non chiffrable. Le « Coût total des dépenses fiscales chiffrées » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs non chiffrables ou inférieurs à 0,5 million d’euros. Sa portée s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Enseignement technique agricole Programme n° 143 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -9582,7 +9314,6 @@ Action n°04 (0,32%)
 Action n°05 (0,28%)
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 143 Enseignement technique agricole 289 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -9599,7 +9330,6 @@ ACTION n° 04 : Évolution des compétences et dynamique territoriale
 ACTION n° 05 : Moyens communs à l’enseignement technique agricole, public et privé
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9639,7 +9369,6 @@ Commentaires techniques : L’indicateur «Taux de réussite aux examens » est 
 Commentaires techniques : L’indicateur « Taux d’insertion professionnelle 45 mois après l’obtention d’un diplôme en formation initiale » est une enquête réalisée, depuis 1993, dans l’enseignement agricole. Au-delà de la situation des diplômés 45 mois après l’obtention de leur diplôme, cette enquête permet de connaître les étapes successives tout au long de ces 45 mois, puisque le questionnaire permet de suivre mois par mois le cursus de ces diplômés. Cette enquête concerne les jeunes de la formation initiale scolaire du public et du privé et de la formation initiale par apprentissage. Pour chaque diplôme, l’enquête est effectuée tous les 2 ans : les années paires, sont enquêtés les diplômés de BTSA et BEPA et les années impaires, les diplômés de Bac professionnel – BTA et de CAPA. Pour les diplômés non enquêtés une année donnée, c’est le taux de l’année précédente qui est mentionné. Il s’agit d’une enquête postale avec deux relances pour les BTSA, Bac professionnel - BTA et BEPA et d’une enquête téléphonique pour les CAPA dont le taux de réponse n’était pas satisfaisant par l’enquête postale. Le taux de réponse ainsi obtenu est élevé et, par conséquent, cette enquête, qui permet d’analyser les processus d’insertion suivant les diplômes et les secteurs professionnels, est un outil important pour le pilotage de l’enseignement technique agricole.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 143 Enseignement technique agricole 291 -->
 
 Un taux d’insertion pour chaque niveau de diplôme est obtenu et un taux moyen pour l’ensemble des diplômes est calculé par pondération par les effectifs de chacun des diplômes dans la population enquêtée. ANALYSE DES RÉSULTATS
 
@@ -9659,7 +9388,6 @@ L’efficacité de l’enseignement agricole est mesurée par le taux de réussi
 Commentaires techniques : L’indicateur «Dépense de formation par élève et par établissement » (crédits de l’Etat) a été mis en place en 2006. Cette dépense a été calculée pour les établissements publics. Elle prend en compte les agents payés par le MAP et les crédits attribués aux établissements. Le montant des crédits attribués à chaque établissement a fait l’objet d’une enquête auprès des DRAF. En ce qui concerne les agents payés par le MAP, des coûts standards ont été utilisés par catégorie d’agents. Ces coûts sont ceux retenus dans la Loi de finances avec les  charges, y compris pour le compte d’affectation spéciale « Pensions ». Pour chaque catégorie d’agents (enseignants, vie scolaire, direction, personnel administratif…), des prorata ont été retenus pour ne prendre en compte que les dépenses de formation au sens strict. En effet, compte tenu de la très forte proportion d’élèves internes et des autres missions confiées à l’enseignement technique agricole (notamment l’animation des territoires, le développement agricole), la dépense de formation par élève ne doit pas prendre en compte la totalité des crédits. Pour le personnel de la vie scolaire par exemple, il a été tenu compte des effectifs d’internes et de demi-pensionnaires pour établir la quote-part de la dépense de cette catégorie de personnel qui devait être affectée à la formation proprement dite.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 Pour déterminer la dépense au titre de l’année civile 2007, tant pour les effectifs d’élèves que pour les agents payés par le MAP, une répartition sur la base des deux tiers pour l’année scolaire 2006-2007 et d’un tiers pour l’année scolaire 2007-2008 a été retenue. Les agents TOS, transférés à partir du 1er janvier 2007 aux régions, n’ont pas été pris en compte. Une dépense par élève pour chaque établissement a été calculée et la valeur moyenne nationale a été obtenue en faisant la moyenne pondérée par l’effectif de chacun des établissements.
 
@@ -9703,7 +9431,6 @@ Précisions méthodologiques :
 Le niveau d’atteinte de cet objectif est mesuré par deux indicateurs d’efficience. Un troisième indicateur donne un éclairage sur la spécificité des lycées de l’enseignement agricole dits «de petite taille» ; il montre comment l’organisation sous forme d’EPLEFPA regroupant plusieurs centres de formation, permet notamment d’optimiser la gestion des sites. L’analyse de la dépense moyenne de formation (crédits de l’Etat uniquement) par élève et par établissement public permet de suivre l’évolution de cette dépense et son écart-type. L’écart-type mesure la dispersion de cette valeur suivant les établissements. L’augmentation de l’indicateur en 2007 est de 614 euros par rapport à 2006, avec un écart type qui s’accroît de 192 euros. On constate une dispersion assez grande de cette dépense par établissement et une corrélation forte de cette valeur avec l’effectif moyen par classe. Par contre, cette dépense de l’Etat n’est que faiblement corrélée avec la taille des établissements. Sur les 8,8 % d’augmentation entre 2006 et 2007, 1,8 % proviennent des mesures structurelles concernant l’offre de formation, avec un bilan où le nombre de classes ouvertes est supérieur aux classes ou sections fermées, 4,7 % s’expliquent par l’augmentation des coûts moyens en personnels, et 2,3 % sont dus à l’effet mathématique sur le calcul de l’indicateur de la baisse de l’effectif élève. L’indicateur « Taux d’heures d’enseignement délivrés devant 10 élèves et moins » existe également à l’Education nationale. Pour autant, la comparaison avec les valeurs de l’Education nationale doit tenir compte du fait que l’enseignement technique agricole comprend surtout des filières professionnelles et des sections de BTSA et assez peu de filières générales. L'indicateur  passe successivement de 10,4 % en 2005 à 10,6 % en 2006 et 11,2 % en 2007. Au niveau des sous indicateurs, on constate sur la période 2005-2007 une certaine stabilité pour le taux d’heures devant les classes, mais une légère augmentation pour les options et spécialités, ainsi que pour les dédoublements. A l'analyse, on observe qu'un élément qui influe fortement sur cet indicateur est l'effectif élève, lequel a baissé de 3,8 % entre 2005 et 2007. L'orientation générale des mesures mises en place a été de regrouper des classes comportant différentes options afin de préserver une offre de formation cohérente avec les politiques locales d'aménagement du territoire et qui réponde à la fois aux besoins des familles et des branches professionnelles concernées. Ainsi, malgré la baisse des effectifs, le regroupement des classes a permis de contenir l'augmentation du sous-indicateur. Par contre, ces mesures ont peu d’effet sur les heures d’enseignement dispensées en options ou spécialités. Ces heures se font en effectifs réduits, et la valeur du sous-indicateur portant sur les options et les spécialités augmente donc du fait de la baisse d’effectif. Enfin, les mesures de regroupement ont un impact sur les dédoublements. En effet, les  classes dont l’effectif était compris entre 11 et 16 élèves en 2006 n’étaient pas comptabilisées par l’indicateur, ni au titre des classes, ni au titre des dédoublements. Lorsque ces classes connaissent une baisse d’effectif, en les regroupant l’année suivante, l’effectif de la classe  regroupée peut être compris entre 17 et 21 élèves. Les séances de travaux pratiques par exemple, seront alors dédoublées. Elles se dérouleront devant 10 élèves ou moins et seront comptabilisées pour l’indicateur, alors qu’elles ne l’étaient pas l’année précédente. C’est cet effet que traduit l’augmentation du sous-indicateur portant sur les heures dédoublées. L’indicateur « Pourcentage de lycées dont l’effectif est inférieur à 200 élèves » est également suivi à l’Education nationale. L’enseignement public du MAP est assuré par 215 lycées (137 LEGTA et 78 LPA) qui sont répartis sur l’ensemble du territoire et qui doivent assurer des formations, parfois à de faibles effectifs, dans des spécialités liées à l’agriculture, mais aussi à l’agroalimentaire, aux métiers de l’environnement et des paysages.  De plus, ces  lycées publics assurent une mission d’animation des territoires qui impose une présence, y compris dans les régions à faible densité scolaire. Compte tenu de ces éléments, l’objectif du MAP n’est pas de faire diminuer cet indicateur, mais de veiller, au cas par cas, à ce que les lycées en place aient une taille suffisante pour assurer une formation de qualité et de favoriser le travail en réseau de plusieurs établissements. Ainsi, l’augmentation de la valeur de l’indicateur portant uniquement sur les « lycées » (il passe de 22,9 % en 2006 à 24,7 % en 2007) s’explique par la baisse de l’effectif élèves en formation initiale. Mais au-delà des effectifs scolaires, certains lycées accueillent des apprentis et des stagiaires adultes. Pour l’année 2007, sur les 53 lycées qui comptent moins de 200 élèves, 28 sont en même temps site de formation par apprentissage et/ou de formation professionnelle pour adultes, ce qui conduit à augmenter le nombre d’utilisateurs des équipements bien au-delà du chiffre d’élèves en formation initiale qui est retracé par l’indicateur. Il est ainsi possible de calculer un indicateur corrigé qui tienne compte de l’ensemble des apprenants regroupés sur le même site. Pour 2007, cet indicateur s’établit alors à 13,5 %, au lieu de 24,7 % si l’on ne compte que les effectifs en formation scolaire.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Enseignement technique agricole Programme n° 143 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2007 -->
 
 ### OBJECTIF n° 3 : Promouvoir la formation tout au long de la vie, notamment par l’apprentissage, la formation professionnelle continue et les partenariats avec les branches professionnelles
 
@@ -9722,7 +9449,6 @@ Commentaires techniques : Pour le calcul de l’indicateur « Part des apprentis
 Dans l’enseignement technique agricole, la place des filières professionnelles est importante. Pour favoriser la formation tout au long de la vie, il est nécessaire que les contenus des formations et les modalités de délivrance des diplômes soient adaptés aux publics en apprentissage ou en formation continue. La mesure de la proportion d’apprentis et d’adultes inscrits aux différents diplômes et titres délivrés par le MAP est un indicateur de la bonne adaptation des contenus et des modalités de délivrance des diplômes à ces publics. Le taux obtenu est effectivement élevé puisqu’il atteint 25,8 %, ce qui montre la bonne adaptation de ces formations à ce type de public. L’évolution de l’indicateur entre 2006 et 2007 (- 3 %) n’est en réalité, pas significative. En effet, depuis 2007, un nouvel outil informatique a été mis en place pour apporter plus de fiabilité et de stabilité dans l’enregistrement de ces données. Aussi, la valeur initiale à retenir pour commencer à suivre dans le temps l’évolution de la série, est celle de 2007 (25,8 %) plutôt que celle de 2006 (28,8 %). La cible 2009 de 30 %, fixée au moment de l’élaboration du PAP 2007 à partir des données issues de l’ancien système d’enregistrement, doit par conséquent être réinterprétée. En la recalculant avec une évolution dans les mêmes proportions, elle doit être lue comme ayant en réalité une valeur de 26,5 %.
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 295 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9759,7 +9485,6 @@ Les montants de consommation en AE et en CP du programme doivent être examinés
 - le décret d'avance n° 2007-1529 du 25 octobre 2007 a annulé 23 660 000 € en AE et 10 180 000 € en CP pour le financement d’actions interministérielles.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Des mouvements de fongibilité asymétrique ont été opérés abondant les crédits hors titre 2 de 35 875 621 € en AE=CP.
 
@@ -9788,7 +9513,6 @@ Des mouvements de fongibilité asymétrique ont été opérés abondant les cré
 - à la mise en réserve non levée à fin 2007 : 61 607 € en AE et 143 893 € en CP (les CP ont été reportés sur 2008) - aux reliquats de fin de gestion (principalement identifiés au niveau local) : 5 212 886 € en AE et 83 964 € en CP (les CP ont été reportés sur 2008) En excluant les crédits restés gelés et les 6,5 M€ de fongibilité asymétrique tardive, le taux d'exécution des crédits ouverts sur le programme 143 est de quasi-100 % en CP et de 99,3 % en AE en 2007. Le taux d'exécution par rapport à la LFI 2007 est de 107 % en CP et 101 % en AE.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 297 -->
 
 <!-- tableau id=p297-t143 pages=297 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -9847,7 +9571,6 @@ Des mouvements de fongibilité asymétrique ont été opérés abondant les cré
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 La sous-exécution 2007 sur le plan des ETPT résulte d’un cadrage délicat :
 
@@ -9889,7 +9612,6 @@ Sur le plan budgétaire, la sous-exécution constatée en 2007 a plusieurs cause
 - Participation du ministère au fonds d’insertion des personnes handicapées.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 299 -->
 
 Les coûts moyens constatés en 2007 sont les suivants :
 
@@ -9916,7 +9638,6 @@ La mise en œuvre des accords du 25 janvier 2006 relatifs à la promotion profes
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions a été de 161,55 M€ intégralement au titre des fonctionnaires civils (taux de 50,74%). En outre le montant de la contribution employeur au titre des allocations temporaires d’invalidité des personnels civils a été de 0,99 M€ (taux de 0,31%). En 2007, les crédits consommés au titre des prestations sociales et allocations diverses ont représenté 6,80 M€.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p300-t174 pages=300 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -9943,7 +9664,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 Le solde des engagements non couverts par des paiements au 31/12/2007 s’explique par la modification des modalités de budgétisation des subventions allouées aux établissements privés à compter du 1er janvier 2007. Jusqu’en 2007, les crédits étaient gérés en engagement et en paiement sur une année civile, alors qu’en 2007, le montant des AE a été calé sur deux années scolaires. Une partie des AE ouvertes en 2007 sur l’action 02 « Mise en œuvre des enseignements dans les établissements privés » sera donc couverte par des paiements en gestion 2008.
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 301 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9990,7 +9710,6 @@ Pour réaliser l’ensemble des opérations liées à l’organisation des conco
 Au titre de la formation continue des personnels des lycées agricoles, des crédits pilotés au niveau de l’administration centrale permettent la mise en œuvre d’actions de formation pour les enseignants et les personnels d’encadrement, organisées au niveau national ou régional (mise à jour des connaissances, formations didactiques, accompagnement à la prise de fonction…). L’objectif fixé en LFI 2007 (1 123 476 € en AE et 1 120 373 € en CP) a été dépassé et a permis ainsi au ministère de conforter le renforcement de la formation continue.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Actions pédagogiques et appareil de formation et formation continue :  AE : 1 636 669 € CP : 1 636 669 € Ces actions sont mises en œuvre par les établissements publics nationaux d’appui, des établissements publics de l’enseignement supérieur agricole et des établissements publics locaux d’enseignement et de formation professionnelle agricole. L’objectif est de soutenir des actions particulières développées par des établissements (exemples : innovation pédagogique et création d’outils multimédias, technologies de l’information et de la communication…) ou de conforter les différents réseaux thématiques de l’enseignement technique agricole (exemple : agriculture et développement durable…). L’objectif fixé en LFI 2007 (1 988 778 € en AE et 1 983 302 € en CP, budgétés de manière erronée sur le titre 6 en LFI) n’a pas été respecté complètement du fait, notamment, d’un nombre de dossiers retenus moins important que prévu. Cette sous-exécution n’a pour autant pas pénalisé ou affaibli les actions menées sur le terrain par les établissements concernés. Enfin, une somme de 519 605 € (AE=CP) a été dégagée par redéploiement au sein de l'action 1 et a permis d’apurer une dette contractée vis à vis du FSE et ainsi de présenter de nouveaux dossiers de déclaration.
 
@@ -10024,7 +9743,6 @@ Les établissements publics nationaux d’appui au système d’enseignement son
 Il apparaît ainsi que 1 250 211 € en AE et 2 586 321 € en CP ont été imputés de manière erronée comme dépenses d'intervention. La justification des dépenses ci-dessous tient compte de ces corrections d'imputation.
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 303 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITES AE : 35 765 062 € CP : 35 730 353 €
 
@@ -10043,7 +9761,6 @@ L’objectif est de doter chaque établissement des assistants d’éducation n�
 - transfert depuis l’action 03 : + 1,3 M€ en AE et en CP. Moyens de fonctionnement des lycées agricoles des Collectivités d’Outre-Mer : AE : 570 000 € CP: 570 000 € 600 élèves sont scolarisés dans les 4 lycées agricoles concernés et la subvention moyenne par élève a été de 950 €, compte tenu des disponibilités budgétaires 2007. L’objectif fixé en LFI 2007 (597 726 € en AE ET 596 075 € en CP) n’a donc pas été totalement atteint, en raison de l’annulation de la réserve de précaution, soit 0,027 M€ en AE et 0,026 M€ en CP.
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p304-t147 pages=304 -->
 - **Titre** : ACTION n° 02 : Mise en oeuvre des enseignements dans les établissements privés
@@ -10094,7 +9811,6 @@ En application du Code rural, les établissements d’enseignement agricole priv
 La subvention de fonctionnement 2007 (200 785 802 € en AE et  101 223 495 € en CP) couvre, non seulement, le fonctionnement des établissements mais aussi la rémunération de leurs personnels non enseignants et non documentalistes. Son mode de calcul est prévu par le Code rural (art. R 813-38).
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 305 -->
 
 La subvention dépend de deux paramètres : le nombre d’élèves répartis selon leur régime de scolarisation (externes, internes et demi-pensionnaires) et le taux par régime. Suite à des erreurs d’imputation, la dépense a été en partie exécutée sur les catégories 31 (21 737 238 € en AE et 48 815 € en CP) 61 (4 690 153 € en AE) et 62 (3 594 225 € en AE). La subvention 2007 est calculée en prenant en compte 4/12èmes des effectifs présents en octobre 2006 et 8/12èmes des effectifs présents en janvier 2007. Les effectifs élèves pris en compte dans le calcul de la subvention sont enregistrés dans des bordereaux cosignés par le DRAF, autorité académique, et le responsable de l’association ou de l’organisme de gestion de l’établissement. Il convient d’ajouter les dépenses liées à la régularisation de subventions versées en 2006 et à la médecine de prévention des enseignants contractuels de droit public imputées sur cette sous-action et s’élevant à 0,249 M€. Par ailleurs, la subvention 2007 au titre de l’«article 44 » (18 281 750 € en AE = CP) a financé des personnels enseignants et documentalistes, salariés de droit privé, recrutés directement par les chefs d’établissement dans la limite de 15 % des dotations en postes notifiées par les autorités académiques. Suite à des erreurs d’imputation, l’exécution a été en partie effectuée sur la catégorie 31 (2 606 341 € en AE et 5 844 € en CP). L’objectif fixé en PLF 2007 (213,5 M€ en AE et 105,800 CP) n’a pu être respecté du fait des annulations de crédits intervenus sur le programme. Toutefois, 4 M€ (AE=CP) dégagés par la fongibilité asymétrique en fin de gestion ont été reportés en 2008 et viendront abonder ce dispositif en cours de gestion 2008.
 
@@ -10107,7 +9823,6 @@ La subvention 2007 aux établissements du rythme approprié (MFR et UNREP) a per
 L’article L. 813-4 du Code rural prévoit qu’une subvention de fonctionnement est versée aux fédérations nationales représentant les établissements privés de l’enseignement technique agricole. Les modalités de calcul de la subvention sont déterminées par des conventions annuelles passées avec chaque fédération. Le montant alloué est déterminé de manière forfaitaire, en fonction du nombre d’élèves par fédération, du nombre d’établissements affiliés à la fédération et du nombre de postes notifiés à chaque fédération. Le montant exécuté en 2007 comprend les réserves parlementaires (0,064M€). L’objectif fixé en PLF 2007 (0,59 M€ en en AE=CP) a été globalement respecté, compte tenu des réserves parlementaires inscrites en gestion.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### Subventions aux organismes de formation : AE : 2 470 501 € CP : 2 470 501 €
 
@@ -10141,7 +9856,6 @@ Les articles L. 813-10-2 et R. 813-56 à 59 du Code rural prévoient qu’une su
 La consommation observée dans le tableau ci-dessus correspond à des dépenses en AE imputées de façon incorrecte sur le titre 3. Elles seront justifiées avec les dépenses d’intervention.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 307 -->
 
 <!-- tableau id=p307-t150 pages=307 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -10176,7 +9890,6 @@ TRANSFERTS AUX AUTRES COLLECTIVITES
 Le fonds social lycéen (FSL) est destiné à faire face à des situations difficiles que peuvent connaître les lycéens ou leurs familles pour assumer les dépenses de scolarité et de vie scolaire. La dépense annuelle 2007 a été répartie entre les régions au prorata du nombre de bourses de chaque région. Les crédits sont répartis par les DRAF entre les établissements selon les mêmes critères. Le montant moyen de l’aide alloué à ce titre est de 169 € et a bénéficié à 9 948 élèves. Il importe de préciser que ce montant moyen recouvre des dépenses très diverses dont les coûts sont variables : achats de livres de classe, participations aux frais de voyage scolaire, prise en charge de frais de bourses (lorsque la situation de l’élève change en cours d’année et ne peut faire l’objet de l’attribution d’une BCS) … En l’absence d’un fonds social pour les cantines, ces crédits ont également permis de régler des frais d’internat.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Suite à des erreurs d’imputation en gestion, une partie de la dépense a été exécutée sur les catégories 31 (54 720 € en AE), 61 (1 046 136 € en AE et 1 073 703 € en CP) et 63 (47 918 € en CP). L’objectif fixé en PLF 2007 (1,650 M€ en en AE=CP) a été respecté quant au montant alloué mais non réalise quant au nombre de bénéficiaires (9 948 au lieu de 11 000 prévus) et au montant moyen alloué. Globalement au niveau de l'action 3, des écarts (1 753 724 € en AE et 1 502 133 € en CP) sont constatés entre la LFI (80 721 004 € en AE et 80 498 043 € en CP) et l’exécution (78 967 280 € en AE et 78 995 910 € en CP). Ils s’expliquent par les mouvements intervenus en gestion :
 
@@ -10221,7 +9934,6 @@ Les montants retracés ci-dessus correspondent à des erreurs d’imputation en 
 Les crédits prévus au titre du fonds de concours « Participation du FSE aux mesures intéressant la formation en milieu rural » n’ont pas été rattachés. En effet, le ministère, suite à des  observations des services de la Communauté européenne (sur les exercices 2004, 2005 et 2006) n’a pas été reconnu éligible à ce dispositif en 200 .
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 309 -->
 
 <!-- tableau id=p309-t154 pages=309 -->
 - **Titre** : L’observation de l’exécution 2007 fait apparaître des anomalies quant à l’imputation des dépenses par catégorie. L’imputation correcte aurait du être la suivante :
@@ -10252,7 +9964,6 @@ Les 2 Centres nationaux de formation d’apprentis (CNFA) ont reçu en 2007 au t
 Il est à noter qu’une partie de ces crédits a été imputée par erreur en dépense de fonctionnement (115 037 € en AE) et sur la catégorie 61 (13 930 € en AE). Les crédits 2007 ont assuré le financement des actions nationales portant sur l'appui au développement de l’apprentissage, de la pédagogie de l’alternance, des formations d’apprentis juniors ; l'individualisation des parcours de formation et développement de la validation des acquis de l’expérience (VAE) ; la modernisation, l'appui à la démarche qualité, l'ingénierie, la mise en place d’études, l'enseignement à distance et les centres de ressources ; des actions de modernisation et de professionnalisation permettant des co-financements régionaux par le FSE ; les dispositifs capacitaires. L’objectif fixé en PLF 2007 (1,514 M€ en AE=CP) a été globalement respecté.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Moyens affectés aux missions spécifiques de l’enseignement agricole : insertion, adaptation pédagogique, animation et développement rural : AE : 2 121 812  € CP :  2 115 962 € Il est à noter que suite à une erreur d’imputation en gestion, 6 503 € en AE ont été imputées sur la catégorie 61. La dotation 2007 a permis le financement des :
 
@@ -10289,7 +10000,6 @@ Moyens affectés aux missions spécifiques de l’enseignement agricole : insert
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2007 JUSTIFICATION AU PREMIER EURO Programme n° 143 Enseignement technique agricole 311 -->
 
 <!-- tableau id=p311-t154 pages=311 -->
 - **Titre** : L’observation de l’exécution 2007 fait apparaître des anomalies quant à l’imputation des dépenses par catégorie. L’imputation correcte aurait dû être la suivante :
@@ -10308,7 +10018,6 @@ Les dépenses seront justifiées ci-dessous en tenant compte de ces corrections 
 Suite à des erreurs d’imputation en gestion, certaines dépenses apparaissent sur les catégories 61 (257 999 € en AE) et 64 (297 627 € en AE et 191 520 € en CP). Au titre des moyens de fonctionnement, les crédits ont permis d'assurer, d’une part, les dépenses de logistique et, d’autre part, les frais de déplacement des membres des jurys d’examens. Sur le montant indiqué ci-dessus 276 528 € en AE et 196 454 CP ont été payés en centrale et 3 267 814 € en AE et 3 259 445 € en CP l'on été en services déconcentrés. L’objectif fixé en PLF 2007 (3,762 M€ en en AE=CP) n’a pu être complètement respecté suite aux mesures de régulation mises en œuvre en gestion 2007. Toutefois, les examens ont pu être effectués dans des conditions normales. SUBVENTION POUR CHARGES DE SERVICE PUBLIC : AE = CP : 179 550 € L’Observatoire National de l’Enseignement Agricole (ONEA) : AE: 179 550 € CP: 179 550  € Une partie de ces crédits a été imputée par erreur sur la catégorie 31 (65 550 € en AE = CP). Dans le cadre de ses activités, les crédits 2007 qui ont été alloués à l'ONEA lui ont permis de disposer des moyens logistiques nécessaires pour organiser des réunions régulières des membres de l’Observatoire (frais de déplacement), réaliser des études sur des thématiques particulières et assurer la publication du rapport annuel. L’objectif fixé en PLF 2007 (0,189 M€ en en AE=CP) a été pratiquement atteint.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Enseignement technique agricole Programme n° 143 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 Globalement au niveau de l'action 5, l'écart entre la LFI (4,544 M€ en AE et 4,531 M€ en CP) et exécution est limité à 0,2 M€ en AE et en CP et s’explique par l'annulation des crédits mis en réserve sur cette action.
 
@@ -10338,7 +10047,6 @@ Les montants retracés dans le tableau ci-dessus correspondent à des erreurs d�
 - inspection de l’enseignement agricole : 10 780 € en AE sur la catégorie 64. Ces dépenses sont justifiées dans la catégorie 31.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2007 Enseignement technique agricole OPÉRATEURS Programme n° 143 313 -->
 
 ## OPÉRATEURS
 
@@ -10376,14 +10084,12 @@ Comme indiqué dans la partie JP€, le montant des subventions pour charges de 
 (1) Emplois des opérateurs inclus dans le plafond d’emplois du ministère. (3) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT. (2) Emplois hors plafond d’emplois du ministère. (4) Emplois hors plafond d’emplois du ministère, à défaut de chiffrage en ETPT et en ETP.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Enseignement technique agricole Programme n° 143 OPÉRATEURS PLR 2007 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Comme indiqué dans la JPE, l’écart entre la LFI et l’exécution s’explique par le fait qu’une partie des charges du CNPR ont été prises en compte par le pôle « dijonnais » constitué autour de l’ENESAD, qu’il a intégré le 1er janvier 2008. La dotation du CNPR a donc été revue pour prendre en compte cette « absorption » par l’ENESAD dont il intègrera l’institut EDUTER. La subvention (0,656 M€) qui lui a été allouée lui a permis d’assurer son rôle d’appui au système de formation de l’enseignement agricole. Pour ce qui est du CEZ, sa dotation (0,8 M€) est conforme à la prévision de la LFI et il a ainsi pu assurer ses missions de formation.
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2007 Enseignement technique agricole OPÉRATEURS Programme n° 143 315 -->
 
 ### PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -10406,7 +10112,6 @@ Sont ici regroupés les deux établissements publics nationaux suivants :
 - mise en œuvre d’actions thématiques sur les relations entre l’homme et l’animal, entre l’agriculture, la zootechnie et le milieu périurbain. Le décret n°93-1119 du 23 septembre 1993 fixe au CNPR les missions d’enseignement initial et de formation continue à distance. Il est chargé de la conduite et de la promotion de l’enseignement à distance en développant les Formations ouvertes et à distance (FOAD). Le décret n° 99-298 du 16 avril 1999 actualise l’organisation administrative et financière des établissements publics nationaux et rappelle dans son titre 1er les missions dévolues à ces établissements. Ils constituent une interface entre l’enseignement technique et l’enseignement supérieur. A ce titre, ils ont vocation à développer et gérer des dispositifs nationaux d’appui, de recherche et développement, d’animation de réseaux et de formation des maîtres. Pour développer ses activités, l’EPN, dans le cadre de ses missions, peut conclure au plan local, régional, national ou international des conventions avec des établissements d’enseignement, des organismes professionnels, des entreprises publiques ou privées, des collectivités territoriales ou les ministères intéressés. Les deux EPN participent à la mise en œuvre des enseignements dans les établissements publics et leur activité constitue l’essentiel de la sous-action « appui et modernisation de l’appareil de formation public ». Ils interviennent également dans la mise en œuvre de l’action « évolution des compétences et dynamique territoriale » en relayant des actions diversifiées : formation professionnelle continue avec la construction des référentiels, agriculture et développement durable, actions du programme Primo cofinancé par des fonds européens, nouvelles technologies éducatives, formations ouvertes et à distance… Les deux établissements publics nationaux sont sous la tutelle du MAP qui est exercée par la Direction Générale de l’Enseignement et de la Recherche. Seul le CNPR s’est engagé dans une démarche de contrat d’objectif. Après une période transitoire depuis la fin du précédent contrat (2004), un nouveau contrat a été conclu entre l’établissement et la DGER pour la période 2006-2008. L’activité des deux établissements publics nationaux est organisée au travers de conventions cadre pluriannuelles déclinées en conventions annuelles d’application.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Enseignement technique agricole Programme n° 143 OPÉRATEURS PLR 2007 -->
 
 <!-- tableau id=p316-t160 pages=316 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10456,7 +10161,6 @@ L’écart entre prévision et exécution sur les « autres subventions et dotat
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2007 Enseignement technique agricole OPÉRATEURS Programme n° 143 317 -->
 
 <!-- tableau id=p317-t127 pages=317 -->
 - **Titre** : Exécution 2007 (En milliers d’euros)
@@ -10496,7 +10200,6 @@ En 2007, les prévisions ont été réalisées puisque 113 ETPT ont été rémun
 - la formation continue (« formation de formateurs »). Le CEZ a dispensé, en 2007, l’équivalent de 521 journées de formation « ponctuelles » (des stagiaires ayant pu suivre une ou plusieurs formations). Ses autres composantes (Écoles d’insémination artificielle et fermes pédagogiques) n’ont pas de liens directs avec le programme 143. Enfin, comme indiqué supra, une somme de 0,5 M€ a été, par le biais du CEZ, utilisée pour « rembourser » un trop perçu de fonds européens. En effet, certains dossiers ayant été déclarés au titre de la période 2000-2006 n’ont pas été finalement retenus par les services de contrôle de la Commission européenne. Afin de ne pas obérer l’exercice 2007-2013, il a été donc été décidé de rembourses les sommes relatives aux dossiers ayant fait l’objet des observations.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Enseignement technique agricole Programme n° 143 OPÉRATEURS PLR 2007 -->
 
 LE CNPR (Centre national de promotion rurale) : La subvention  de 0,656 M€ a permis au CNPR d’assurer :
 
@@ -10509,7 +10212,6 @@ LE CNPR (Centre national de promotion rurale) : La subvention  de 0,656 M€ a p
 - la formation des enseignants (TUTAC, COREFOD, TUTOFOP). Enfin, un transfert de 0,136 M€ en provenance de l’action 05 du programme 143 a été destinée à la production des documents nécessaires aux examens (baccalauréat entre autres) organisés en 2007 (sessions de juin et septembre). RAPPEL : Au 1er janvier 2008, suite à une décision ministérielle, le CNPR deviendra une composante de l'établissement national supérieur agronomique de Dijon (ENESAD). La plupart des activités du CNPR, notamment d'enseignement à distance, seront dorénavant organisées dans un département de formation ouverte de l'institut « Eduter » de l'ENESAD de Dijon.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 319 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -10589,7 +10291,6 @@ Moyens communs à l’enseignement technique agricole, public et privé
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLR 2007 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -10613,7 +10314,6 @@ Les dépenses de personnel permanent affecté à l’aide sociale aux élèves e
 Les dépenses exécutées en 2007 sont légèrement inférieures à la prévision (-4,5 M€, soit – 0,4 %). A l’inverse, elles sont supérieures à l’exécution 2006, de 11,2 M€. Par ailleurs, les déversements en provenance de l’action « mise en œuvre des enseignements dans les établissements publics » sont plus importants qu’en 2006 et les moyens déversés sur l’action « évolution des compétences et dynamique territoriale » sont supérieurs à ceux enregistrés en 2006.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2007 ANALYSE DES COÛTS Programme n° 143 Enseignement technique agricole 321 -->
 
 <!-- tableau id=p321-t146 pages=321 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -10637,7 +10337,6 @@ Les dépenses exécutées en 2007 sont légèrement inférieures à la prévisio
 Les dépenses complètes sont inférieures de 12,8 M€ à la prévision et de 4,8 M€ à l’exécution 2006. Les déversements externes, c’est-à-dire les moyens mis à disposition par les DRAF et l’administration centrale, sont en baisse par rapport aux déversements 2006, à l’exception des moyens communs.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Enseignement technique agricole Programme n° 143 ANALYSE DES COÛTS PLR 2007 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

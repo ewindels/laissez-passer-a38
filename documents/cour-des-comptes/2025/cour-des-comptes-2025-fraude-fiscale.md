@@ -123,7 +123,6 @@ Le présent rapport porte sur la mission de lutte contre la fraude fiscale confi
 Préparée par la première chambre, l’enquête a été conduite auprès de la direction générale des finances publiques et du ministère de la justice. Elle clôt une série de quatre instructions portant sur la mission de contrôle fiscal de la direction des finances publiques, réalisées depuis novembre 2023.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Ces enquêtes ont porté sur la détection de la fraude fiscale des particuliers, dans le cadre d’un
 
@@ -146,7 +145,6 @@ En matière de lutte contre la fraude, la décennie 2013-2023 a été marquée p
 Ce constat n’est pas nécessairement synonyme d’échec. Les résultats actuels de la lutte contre la fraude fiscale sont à mettre en regard d’une diminution des effectifs affectés au contrôle fiscal, elle-même concomitante d’une amplification considérable de la masse des informations mises à disposition de l’administration fiscale, de par la volonté du législateur (avec par exemple l’extension du champ des obligations déclaratives imposées aux intermédiaires financiers ou aux plateformes numériques) et, au plan international, grâce au développement des fichiers et des échanges d’information fiscale. L’administration fiscale a tiré parti de cette massification des données pour mettre en œuvre des moyens de détection automatique d’une puissance inédite et pour moderniser et mieux cibler sa stratégie de contrôle. Reste qu’en l’absence d’estimation de l’écart fiscal ou de la fraude fiscale, la plus ou moins grande efficacité de ces initiatives ne peut pas être évaluée rigoureusement.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Le présent rapport de synthèse analyse les modalités et les résultats de la lutte contre la fraude fiscale sur la période 2015-2025, avec un accent particulier sur les réformes et les mesures portées par la loi du 23 octobre 2018 que sont la généralisation du croisement de données en masse et le renforcement du volet répressif. Il s’appuie sur plusieurs communications de la Cour intervenues depuis sa dernière publication d’ensemble sur le sujet en 20191, consacrées notamment à la détection de la fraude fiscale des particuliers2, à la direction nationale des enquêtes fiscales (Dnef)3, aux directions départementales des finances publiques dans leur fonction de contrôle4, à la direction nationale des vérifications internationales (DVNI)5 et à plusieurs impositions.
 
@@ -183,7 +181,6 @@ Enfin, au terme d’une décennie de progrès importants en matière de coopéra
 [^6]: 6 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public d’origine citoyenne, novembre 2023.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Bien que les outils et procédures ayant sous-tendu ces transformations aient été déployés avec succès et fonctionnent de manière apparemment efficace, leur impact global sur le rendement et l’efficacité du contrôle fiscal n’est pas massif, comme le montrent les résultats de ce dernier depuis dix ans. La stratégie de détection des irrégularités et de contrôle fiscal ainsi rénovée doit encore faire la preuve de sa pleine efficacité.
 
@@ -248,7 +245,6 @@ Le présent rapport vise à faire la synthèse de communications précédentes d
 Ce double paradoxe n’est pas nécessairement synonyme d’échec. Les innovations de la décennie écoulée ont pu faire basculer des irrégularités autrefois sanctionnées comme « fraudes » en erreurs commises de bonne foi et régularisées en cours de procédure. Il est également possible que plusieurs innovations caractéristiques des dernières années, comme le pré-remplissage des déclarations, le prélèvement à la source et l’interconnexion des bases de données aient joué un rôle dissuasif et réduit en amont le volume des fraudes déclaratives. Quoi qu’il en soit, l’absence persistante d’estimation rigoureuse de la fraude ou plus largement de l’« écart fiscal », constaté entre le recouvrement attendu et celui effectivement constaté, empêche de rapporter les résultats du contrôle fiscal à l’ampleur des situations qu’il est supposé corriger, et donc d’en évaluer l’efficacité. À cet égard, la France est clairement en retard puisque près de quarante pays de l’OCDE chiffrent de longue date cet écart fiscal.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Dans ce contexte, ce rapport revient sur les enjeux de la délimitation et du chiffrage de la fraude fiscale, trop approximatifs et lacunaires aujourd’hui pour favoriser un débat public informé et serein (chapitre I). Il examine ensuite la pertinence et la performance des outils mis en œuvre par l’administration pour détecter la fraude fiscale et bâtir sa stratégie de contrôle (chapitre II). Enfin, il analyse le volet répressif de la lutte contre la fraude fiscale (chapitre III).
 
@@ -269,7 +265,6 @@ En 2024, les recettes des administrations publiques françaises se sont élevée
 [^11]: 11 Cf. projet de loi sur les résultats et la gestion de l’exercice 2024. Ce montant est exprimé en comptabilité nationale, net des crédits d’impôts.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Schéma n° 1 : des prélèvements obligatoires aux recettes fiscales recouvrées par l’administration fiscale en 2024
 
@@ -300,7 +295,6 @@ Cette absence de corrélation, sur les dix dernières années, entre les résult
 Plusieurs phénomènes tenant au comportement des contribuables ont pour conséquence de réduire le montant des impôts recouvrés par l’administration fiscale. La fraude est l’un d’entre eux, mais elle n’est pas le seul.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### 1 - Fraude fiscale, optimisation fiscale, aléas de recouvrement, écart fiscal : de quoi parle-t-on ?
 
@@ -339,7 +333,6 @@ Cela signifie que la séparation entre irrégularités involontaires commises de
 [^13]: 13 Voir sur ce point, L’évasion des capitaux et des actifs hors de France et ses incidences fiscales, rapport n° 673 de M. Éric Bocquet, au nom de la commission d'enquête du Sénat sur ce sujet, juillet 2012. Cette définition est reprise par le conseil des prélèvements obligatoires (CPO), dans son rapport Fraude et évitement en matière d’imposition des revenus des personnes physiques, septembre 2024. 14 Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public d’origine citoyenne, novembre 2023.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : de la détection des anomalies à la répression de la fraude
 
@@ -380,7 +373,6 @@ Si le vérificateur n’a détecté aucun manquement du contribuable au cours de
 [^16]: 16 Une sanction « exclusive de bonne foi » est une pénalité d’un taux supérieur ou égal à 40 %, appliquée lorsque l’administration estime, compte tenu de la gravité du manquement, que le contribuable n’est pas de bonne foi.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Dans le cadre de la procédure contradictoire, le contribuable peut répondre à la proposition de rectification par des observations17, auxquelles l’administration est tenue de répondre. Il peut également solliciter l’avis du supérieur hiérarchique du vérificateur, puis un échange avec un cadre de la direction chargée du contrôle fiscal. En dernier lieu, il peut saisir la commission départementale des impôts directs et des taxes sur le chiffre d’affaires, compétente en matière d’imposition des professionnels18. À partir de la réponse aux observations du contribuable et jusqu’à l’échange avec un cadre de la direction, voire parfois jusqu’à la mise en recouvrement19, l’administration peut consentir des atténuations des droits rappelés et des pénalités par la voie d’un règlement d’ensemble, ou des seules pénalités par la voie d’une transaction (cf. chapitre III, I.). Elle peut également répondre favorablement à une demande de sursis à paiement.
 
@@ -420,7 +412,6 @@ Les résultats du contrôle fiscal, au niveau le plus agrégé, sont exprimés p
 Les rectifications de droits ont progressé de 8 % en euros courants au cours de la période 2015-2024, de 16,1 Md€ à 17,4 Md€, retrouvant en 2024 le niveau de 2015. Cette progression globale est nettement inférieure à celle du total des recettes fiscales encaissées par la DGFiP (44 %) : en réalité, les résultats du contrôle fiscal sont en baisse relative. Après une diminution significative entre 2015 et 2019 (- 35 %), accentuée, au cours de l’année 2020 par la suspension des contrôles sur place, les droits rectifiés ont toutefois repris une tendance ascendante (+ 28 % entre 2021 et 2024). Chaque année, l’impôt sur les sociétés représente le plus gros montant de droits rappelés, devant la TVA et, au cours des années les plus récentes, les droits d’enregistrement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t136 pages=26 -->
 - **Titre** : Tableau n° 2 : répartition des droits nets rappelés par impôts (2015-2024, en Md€)
@@ -466,7 +457,6 @@ Des arguments peuvent être mobilisés au soutien de chacune des deux hypothèse
 [^20]: 20 En l’absence d’une mesure de l’écart fiscal, la DGFiP estime que les objectifs qui lui sont assignés par le Parlement dans le cadre du projet annuel de performance permettent d’apprécier la performance du contrôle fiscal. 21 Une cryptomonnaie est une monnaie numérique, créée et échangée uniquement sur internet, qui utilise des techniques de sécurité informatique pour garantir les transactions sans passer par une banque ou un gouvernement. 22 La directive du 17 octobre 2023 dite « DAC 8 » a précisément pour objectif de renforcer, à compter de 2026, la transparence des flux de cryptomonnaies afin de favoriser leur contrôle fiscal (cf. le point C du III du chapitre III). 23 OCDE, Tax Administration Digitalisation and Digital Transformation Initiatives, juin 2025.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ### II - Chiffrer l’écart fiscal : un retard persistant de la France
 
@@ -507,7 +497,6 @@ En définitive, les différents travaux disponibles livrent des évaluations div
 [^27]: 27 Conseil des prélèvements obligatoires, La fraude aux prélèvements obligatoires et son contrôle, mars 2007. 28 Ce biais tient au fait que les contrôles menés par l’administration fiscale ciblent les contribuables les plus susceptibles de manquer à leurs obligations, et non un échantillon représentatif (voir encadré au II.B.1 du chapitre I).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Par ailleurs, et en dépit des objectifs parfois affichés, ces rapports ne parviennent pas à chiffrer la fraude fiscale proprement dite, et offrent plutôt par défaut une estimation de l’écart fiscal. Extrapoler à l’ensemble des contribuables la seule fraude à partir des manquements détectés par l’administration soulève plusieurs difficultés de méthode : d’une part, les fraudes n’étant pas suivies au niveau statistique pour les contrôles sur pièces, se fonder seulement sur les contrôles sur place, qui reposent sur des suspicions de fraude, a pour effet de surestimer le nombre de fraudes dans la population ; d’autre part, se fonder sur les fraudes constatées à l’issue des contrôles suppose de corriger d’autres biais : toutes les fraudes détectées ne donnent pas lieu à l’application de pénalités (voir sur ce point le I.A.2 du chapitre III).
 
@@ -548,7 +537,6 @@ L’écart fiscal ne peut être rigoureusement estimé de manière globale : les
 [^33]: 33 Elle a motivé son choix auprès du groupe de travail européen du projet Fiscalis, démarré en 2021, qu’elle a rejoint en 2023. Ce groupe vise à définir une méthode d’évaluation de l’écart fiscal applicable au plus grand nombre des États membres de l’Union européenne, pour les principaux impôts (TVA, impôt sur les sociétés et impôt sur le revenu). 34 En comparaison, les estimations des écarts fiscaux de TVA effectuées par les administrations étrangères sont comprises entre 3 et 20 %. 35 Simon Quantin et Cécile Welter-Médée, « Estimation des montants des versements de TVA : exploitation des données du contrôle fiscal », Insee, Documents de travail, n° 2022-11, juillet 2022.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 En l’espèce, les moyens engagés par la DGFiP, à savoir trois statisticiens chargés, depuis septembre 2024, d’évaluer l’écart fiscal des principales impositions, sont aujourd’hui insuffisants pour rattraper son retard. L’avancement relativement modeste des travaux entrepris depuis 2022 le confirme. La constitution d’outils de productions statistiques robustes, reproductibles et dont la mise à jour pourra être régulière est primordiale. Elle constitue un préalable à tout chiffrage et n’a pas été suffisamment anticipée. Ainsi, si la DGFiP s’est initialement engagée à estimer un écart fiscal sur l’impôt sur les sociétés d’ici la fin de l’année 2025, ces travaux sont à l’heure actuelle au stade de la détermination du champ et des motifs pertinents, et se trouvent entravés par la rénovation de l’outil statistique. De même, alors que les travaux concernant l’impôt sur le revenu devaient également être entamés avant cette échéance, la réflexion prospective est encore en cours, notamment pour disposer de bases de données exploitables et d’une bonne maîtrise des règles de liquidation de l’impôt36. En effet, le caractère progressif de l’impôt sur le revenu et ses modalités de calcul différentes selon les catégories de revenu rend l’estimation de l’écart fiscal pour cette imposition plus ardue que pour un impôt proportionnel comme la TVA. En particulier, la prise en compte, dans une telle estimation, des dispositifs spécifiques à l’impôt sur le revenu français, et peu répandus à l’échelle internationale, tels que le quotient familial37, pourrait entraîner des difficultés supplémentaires.
 
@@ -587,7 +575,6 @@ Si ces recherches peuvent présenter un intérêt prospectif, leur portée opér
 [^39]: 39 La fraude évitée correspond alors à la différence entre, d’une part, l’évolution de la base d’imposition du groupe affecté à la suite des accords et, d’autre part, l’évolution de la base d’imposition du groupe témoin sur la même période. Ainsi, si la base imposable du groupe affecté a augmenté de 30 M€ à la suite des accords, alors que la base imposable du groupe témoin a augmenté de 10 M€, la fraude évitée pourra être estimée à 20 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 3 - L’enjeu de procéder à des contrôles aléatoires
 
@@ -620,7 +607,6 @@ Enfin, au terme d’une décennie de progrès importants en matière de coopéra
 [^43]: 43 Cour des comptes, La fraude aux prélèvements obligatoires. Évaluer, prévenir, réprimer, communication au Premier ministre, novembre 2019. 44 Dans ce rapport, l’expression « croisement de données en masse » renvoie essentiellement au travail réalisé par le bureau SJCF-1D de la DGFiP. Les agents affectés à ce bureau croisent de grands ensembles de données pour essayer de détecter dans les déclarations d’impôt des indices d’erreurs ou de fraudes. Si cette démarche a été industrialisée et centralisée par la création de ce bureau, des croisements de données en masse peuvent être réalisés au sein d’autres structures (directions nationales spécialisées sur le haut du portefeuille) ou dans le cadre de projets particuliers (détection des piscines non déclarées). D’autres expressions synonymes pourraient être utilisées : « exploration de données », « fouille de données » ou plus communément, l’expression anglaise « data mining ».
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Ces évolutions importantes ne se sont pas traduites par une progression importante des résultats du contrôle fiscal ou de la détection de la fraude fiscale. Il est en revanche notable que cette relative stagnation est survenue alors que les effectifs affectés au contrôle fiscal ont, selon la DGFiP, diminué de 19 % entre 2015 et 202445.
 
@@ -659,7 +645,6 @@ La réalisation d’un contrôle est toujours précédée d’une phase de déte
 - les vérificateurs s’appuient d’abord sur des informations internes, recueillies par l’ensemble des services de la DGFiP. Le principe, ici, est de tirer parti de la connaissance qu’a la DGFiP de l’ensemble du tissu socio-économique, et d’exploiter au mieux les informations ainsi obtenues, susceptibles de constituer des indices d’un comportement frauduleux. Ainsi, le paiement par un contribuable d’une dette par mandat cash auprès des services de recouvrement, alors que des actes de poursuite diligentés sur ses comptes bancaires se sont avérés infructueux, pourra mettre l’administration sur la piste de revenus occultes ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 - les vérificateurs s’appuient par ailleurs sur les renseignements externes, émanant notamment d’autres administrations. Par exemple, une direction locale fait état d’informations transmises par l’Urssaf concernant la découverte de remboursements de frais professionnels fictifs et de rémunérations ou d’avantages en nature non déclarés, l’identification de fausses domiciliations, ainsi que la détection d’activités occultes ;
 
@@ -698,7 +683,6 @@ La cible de 50 % a été atteinte en 2022 pour les professionnels : en 2023, 56 
 [^52]: 52 DGFiP, L’intelligence artificielle au service de la lutte contre la fraude : bilan de l’expérimentation Foncier innovant, dossier de presse, août 2022. 53 Cour des comptes, L’intelligence artificielle dans les politiques publiques : l’exemple du ministère de l’économie et des finances, observations définitives, juillet 2024. 54 Cour des comptes, Mieux suivre et valoriser les gains de productivité de l’État issus du numérique, observations définitives, décembre 2024. 55 L’objectif que 50 % des contrôles des professionnels soient issus du croisement de données en masse a été fixé dans le contrat d’objectifs et de moyens 2020-2022. Le même objectif, pour les contrôles des particuliers, a été fixé dans le contrat d’objectifs et de moyens 2023-2027.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le croisement des données en masse étant désormais largement diffusé au sein de l’administration fiscale, l’objectif de 50 % est à présent conçu par l’administration fiscale plutôt comme un plafond que comme un plancher. Elle estime en effet qu’une utilisation excessive de cette technique pourrait conduire à délaisser les autres sources d’information et, in fine, à détériorer la couverture du tissu fiscal. Les agents affectés au contrôle fiscal doivent donc continuer à recourir à l’ensemble des méthodes à leur disposition pour identifier des dossiers à enjeux ou des suspicions de fraude fiscale.
 
@@ -735,7 +719,6 @@ Ainsi, en 2023, un contrôle issu d’une liste générée par un croisement de 
 [^58]: 58 Voir sur ce point : Cour des comptes, Les droits de succession, communication à la commission des finances de l’Assemblée nationale, septembre 2024. 59 La DVNI, qui contrôle les plus grandes entreprises, n’est pas destinataire des listes issues de croisements de données en masse. Si on exclut les contrôles réalisés par la DVNI du total des contrôles, les droits et pénalités mis en recouvrement à la suite de contrôles fiscaux issus du croisement de données en masse représentaient, en 2023, 17,1 % du total des droits et pénalités mis en recouvrement à la suite de contrôle fiscaux. 60 Calculs de la Cour des comptes à partir des données figurant dans les cahiers statistiques de la DGFiP. Ces montants sont relativement proches en 2022 : 4 603 € pour les contrôles issus des listes issues de croisements de données en masse, 17 999 € pour les contrôles issus de la programmation locale. Si on ne tient pas compte des droits et pénalités mis en recouvrement à la suite de contrôles de la DVNI, le montant moyen des contrôles issus de la programmation locale s’élève à 13 056 € en 2023 et à 13 542 € en 2022. 61 Par ailleurs, les dossiers identifiés par l’algorithme mais détectés également par l’outil de requêtage utilisé par les directions locales (SiriusPart) ne sont pas inclus dans les listes transmises aux services vérificateurs. Ces dossiers ne sont donc pas inclus dans le calcul du taux de pertinence des listes issues de croisements de données en masse.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Le poids relativement réduit des dossiers ayant été initiés à la suite d’un croisement de données en masse dans les recettes du contrôle fiscal interroge, alors que les outils ont atteint une forme de maturité. Aussi, de futures évaluations à échéances régulières et à champs constants pourraient permettre de mesurer avec précision les progrès effectués pour chaque imposition, voire d’identifier les éventuelles limites structurelles auxquelles le croisement de données en masse est confronté.
 
@@ -778,7 +761,6 @@ La Cour a signalé à plusieurs reprises que l’architecture des systèmes info
 [^62]: 62 Source : Digitalizing VAT – Estonia, Tax and Customs Board, Estonie, décembre 2019. 63 Cour des comptes, Les systèmes d’information de la DGFiP et de la DGDDI, investir davantage, gérer autrement, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, avril 2019 ; Cour des comptes, La détection de la fraude fiscale des particuliers, rapport public thématique, novembre 2023.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Ce diagnostic demeure largement d’actualité, et doit être réitéré compte tenu du développement du croisement de données en masse. En effet, l’optimisation de cet outil nécessite de pouvoir comparer les motifs de programmation, déterminés par l’algorithme, aux motifs effectifs de rectification. Or, la conception en silos des systèmes d’information de l’administration fiscale, globalement fondée sur des applications spécialisées par impôt ou par tâche, rend coûteuse la traçabilité des actions qui ponctuent un dossier de fraude, de la détection d’une anomalie à la rectification, puis au recouvrement des sommes éludées et des éventuelles pénalités.
 
@@ -813,7 +795,6 @@ Face à une fraude en constante évolution, l’administration fiscale est autor
 [^65]: 65 Décision n° 2003-467 DC du 13 mars 2003, s’agissant d’applications automatisées d’information utilisées par les services de police et de gendarmerie. 66 Voir par exemple CE, 29 juillet 1983, Cloarec. 67 Cnil, délibération n° 2023-090 du 21 septembre 2023. 68 Directive 2011/16/UE du Conseil du 15 février 2011 relative à la coopération administrative dans le domaine fiscal et abrogeant la directive 77/799/CEE. Pour une analyse plus détaillée de cette directive, voir le chapitre II, III.C.1. 69 Cf. notamment l’avis n° 2021/C 96/09 du Contrôleur européen de la protection des données concernant une modification de la directive 2011/16/UE du Conseil relative à la coopération administrative dans le domaine fiscal. 70 Cf. notamment la délibération de la Cnil n° 2022-120 du 15 décembre 2022 concernant les obligations déclaratives des opérateurs de plateformes de mise en relation par voie électronique.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 #### A - Des techniques d’enquête de plus en plus puissantes et qui s’adaptent à l’évolution de la fraude
 
@@ -848,7 +829,6 @@ Les coopérations interministérielles permettent à l’administration fiscale 
 [^72]: 72 Cour des Comptes, La fonction renseignement de la direction nationale du renseignement et des enquêtes douanières (DNRED), référé, janvier 2025. 73 Le dispositif des perquisitions fiscales, introduit en loi de finances pour 1984, a été censuré à ses débuts par le Conseil constitutionnel, au motif d’un contrôle insuffisant par le juge judiciaire des infractions supposées, des lieux visités et des modalités d’intervention et de contrôle durant le déroulement de l’opération au regard de l’article 66 de la Constitution qui confie au juge judiciaire la sauvegarde de la liberté individuelle sous tous ses aspects, et notamment celui de l’inviolabilité du domicile (Conseil constitutionnel, décision n° 83-164 DC du 29 décembre 1983, considérants 24 à 30). Le législateur a réintroduit le dispositif, assorti de garanties supplémentaires, en loi de finances pour 1985. 74 Voir par exemple, CEDH, 21 février 2008, Ravon, n° 18497/03, qui a déclaré insuffisantes les voies de recours contre les perquisitions fiscales au regard des règles du procès équitable. À la suite de cet arrêt, la loi du 4 août 2008 de modernisation de l’économie a introduit une double procédure de contestation des perquisitions fiscales, avec la création d’une voie d’appel contre les ordonnances d’autorisation et d’une voie de recours contre le déroulement des opérations, l’une et l’autre ouvertes devant le premier président de la cour d’appel. Voir également CJUE, 16 octobre 2019, Glencore Agriculture Hungary Kft, C-189-18, qui juge que le respect des droits de la défense n’impose pas à l’administration fiscale une obligation générale de fournir un accès intégral au dossier dont elle dispose, mais exige que l’assujetti ait la possibilité de se voir communiquer les informations et les documents se trouvant dans le dossier administratif et pris en considération par l’administration. Ces documents incluent non seulement l’ensemble des éléments du dossier sur lesquels elle entend fonder sa décision mais aussi ceux qui, sans fonder directement sa décision, peuvent être utiles à l’exercice des droits de la défense.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### 1 - Des coopérations interministérielles variées
 
@@ -877,7 +857,6 @@ Au total, en 2023, 579 contrôles fiscaux ont été réalisés grâce à des inf
 [^78]: 78 Les Codaf réunissent, depuis 2008, sous la co-présidence du préfet de département et du procureur de la République du chef-lieu du département, les services de l’État (police, gendarmerie, administrations préfectorale, fiscale, douanière et du travail) et les organismes locaux de protection sociale (France Travail, Urssaf, caisses d’allocations familiales, d’assurance maladie et de retraite, régime social des indépendants, mutualité sociale agricole) afin d’apporter une réponse globale et concertée aux fraudes fiscales et sociales. 79 Sources : rapports publics annuels de la Micaf pour 2019, 2022, et 2023. 80 Une sanction « exclusive de bonne foi » est une pénalité d’un taux supérieur ou égal à 40 %, appliquée lorsque l’administration estime, compte tenu de la gravité du manquement, que le contribuable n’est pas de bonne foi.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Une modalité de coopération pourrait cependant encore être approfondie. Il s’agit de l’obligation faite aux magistrats du siège81 comme du parquet de signaler à l’administration fiscale toute suspicion de fraude ou de tentative de fraude fiscale qu’ils auraient pu constater à l’occasion d’une procédure judiciaire, sur le fondement de l’article L. 101 du LPF.
 
@@ -910,7 +889,6 @@ La version « DAC 2 »88 de la directive, adoptée en 2014, a accru les échange
 [^85]: 85 Cette part s’élevait, pour la DVNI, à 43 % du nombre total de ses contrôles en 2023 et à 47 % en 2024. 86 Un peu plus de 40 % des dossiers (pour plus de 1,5 Md€ en 2024) ont fait l’objet d’une acceptation, soit en cours de contrôle sur place au titre de l’article L.62 du LPF, soit avant la mise en recouvrement des impositions par règlement d’ensemble (879 M€ en 2024). À l’instar des années précédentes, six affaires dépassaient chacune 100 M€ de rectifications en base, pour un total de 1,33 Md€. 87 Directive 2011/16/UE du Conseil du 15 février 2011 relative à la coopération administrative dans le domaine fiscal et abrogeant la directive 77/799/CEE. 88 Directive 2014/107/UE du Conseil du 9 décembre 2014 modifiant la directive 2011/16/UE en ce qui concerne l'échange automatique d’informations dans le domaine fiscal. 89 Les contribuables encouraient alors l’application de pénalités à un taux inférieur à celui appliqué en cas de fraude constatée à l’issue d’un contrôle fiscal (en moyenne, à 35 %). Voir sur ce sujet : Cour des comptes, Les régularisations d’avoirs à l’étranger, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, octobre 2017. 90 Créé par arrêté du 25 novembre 2009, le fichier Évafisc recense des informations laissant présumer la détention de comptes bancaires hors de France par des personnes physiques ou morales. Il sert à programmer et à mener des actions de prévention, de recherche, de constatation ou de poursuite d'infractions pénales. Il a pour effet d’inciter les usagers à déclarer spontanément la détention de comptes bancaires hors de France et à régulariser leur situation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 La version « DAC 3 »91 de la directive, adoptée en 2015, donne aux administrations accès à une base de rescrits de portée internationale, appelés rulings92, et aux accords préalables sur les prix de transfert conclus entre des entités d’un même groupe et certains États membres93. La consultation de ces données facilite les contrôles des administrations fiscales et en prévient dans une certaine mesure la survenue, les administrations concentrant leurs efforts sur les questions restées ouvertes après cette consultation.
 
@@ -947,7 +925,6 @@ L’administration française recourt avec parcimonie à ces outils européens d
 [^99]: 99 Ce réseau a ainsi détecté une fraude à la TVA sur des biens importés d’Asie, arrivant par avion auprès d’un transitaire en douane belge avant d’être envoyés en France pour être vendus sur les plateformes de commerce en ligne. 100 Lorsque les marchandises importées dans l’Union européenne sont acheminées pour être livrées dans un autre État membre que celui de leur point d’entrée, le régime douanier 42 exonère de TVA l’État « transitaire ». La TVA due au titre de l’acquisition intracommunautaire est acquittée par le client établi dans l’État membre de destination finale. 101 Lors d’une réunion du groupe Fiscalis sur les « cum-cum » et les « cum-ex », la Finlande a par exemple présenté un logiciel reliant les dividendes effectivement payés à ceux déclarés, qui permet de réagir rapidement en cas de doute sur l'existence de fraude (la fraude aux « cum-cum » consiste à contourner le dispositif de prélèvement à la source sur le versement des dividendes ; la fraude aux « cum-ex » vise à demander le remboursement de prélèvements à la source qui n’ont pas été versés, mais que l’État visé ne parvient pas à identifier comme fraude). 102 Le contrôle conjoint est créé par la directive (UE) 2021/514 du Conseil du 22 mars 2021 dite « DAC 7 ». 103 Lors d’une enquête administrative au titre de la « présence dans les bureaux administratifs et participation aux enquêtes administratives », les fonctionnaires de « l’État visiteur » utilisent directement les informations obtenues sur sol étranger pour un contrôle fiscal. La procédure, prévue par la directive DAC, est transposée à l’article L.45 du LPF.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t136 pages=54 -->
 - **Titre** : Tableau n° 4 : participation de la France aux contrôles multilatéraux (2016-2024)
@@ -991,7 +968,6 @@ L’accord multilatéral de l’OCDE sur le pilier II de cette réforme est le p
 [^108]: 108 Le délai de prescription en matière de contrôle fiscal désigne la durée au cours de laquelle l’administration fiscale peut engager des rectifications. En France, le délai le plus courant expire à la fin de la troisième année qui suit celle au titre de laquelle l’imposition est due (soit en n+4 par rapport à l’année d’imposition). 109 Le Japon, la Corée du Sud, le Canada et la Norvège ont adopté des dispositifs similaires à ceux de l’UE.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le résultat de l’exercice 2024 sera déclaré dans les 18 mois, soit en juin 2026. Il portera sur la seule activité française des multinationales, sans s’étendre à leur activité internationale comme le prévoyait l’accord de l’OCDE. La DGFiP est chargée d’échanger les informations fiscales découlant de cette réforme avec les pays tiers intéressés. L’exploitation de ces informations devrait conduire à engager de nouveaux contrôles, sous réserve de définir les modalités de coopération les plus appropriées avec ces pays tiers110.
 
@@ -1024,7 +1000,6 @@ Dans le cadre de la procédure fiscale, un manquement du contribuable à ses obl
 Si le manquement que constate l’administration lui permet de caractériser le délit de fraude fiscale prévu par le code général des impôts, le contribuable peut faire l’objet de poursuites pénales et éventuellement d’un procès. Dans ce cadre, le juge pénal ne se prononce pas sur l’assiette de l’impôt, mais sur la commission, ou non, d’une infraction par le contribuable. Des peines d’amende ou de prison peuvent alors être prononcées, le juge pénal ne se prononçant ni sur le montant de l’impôt ni sur les éventuelles pénalités mises à la charge du contribuable.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Les dix dernières années ont été marquées par l’évolution du volet répressif de la lutte contre la fraude fiscale. Celle-ci a été initialement dictée par un objectif de plus grande sévérité, placé sans ambiguïté au fronton de la loi du 6 décembre 2013 relative à la lutte contre la fraude fiscale et la grande délinquance économique et financière113. Dans un second temps, le législateur a entendu articuler le volet répressif de la lutte contre la fraude fiscale autour d’une distinction claire entre fraude fiscale intentionnelle devant être réprimée plus sévèrement, et irrégularités involontaires ou commises de bonne foi pouvant être rectifiées sans recourir aux procédures et sanctions de l’arsenal anti-fraude.
 
@@ -1059,7 +1034,6 @@ Le service de mise en conformité fiscale (SMEC) présente quelques similitudes 
 [^116]: 116 Cette part dépasse en 2024 pour la première fois le niveau de 2015. La nature atypique de ces deux années est en grande partie due au contrôle de très grandes entreprises. Il n’est cependant pas justifié de les écarter à des fins statistiques, car ces sanctions ponctuelles sont récurrentes en longue période. 117 L'accompagnement fiscal est quant à lui destiné à répondre aux questions fiscales des PME dans le cadre d’activités qui présentent des enjeux et risques élevés. Fin 2024, plus de 4 800 PME en bénéficient. 118 Dans le cadre du STDR, les pénalités pour manquement délibéré de 80 % ont pu être abaissées à 35 % voire à 25 % pour les fraudeurs reconnaissant des avoirs non déclarés à l’étranger ou qui les avaient constitués lorsqu’ils résidaient à l’étranger. Pour une mise en conformité fiscale, les taux de pénalité de 40 % sont abaissés à 25 % et ceux de 80 % à 30 %, par voie transactionnelle.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### A - Une baisse inexpliquée du recours aux sanctions exclusives de bonne foi
 
@@ -1098,7 +1072,6 @@ Entre 2015 et 2024, le montant total des pénalités mises en recouvrement a eu 
 [^123]: 123 CE, 30 juillet 2010, Pasco, n° 306318. 124 CE, 15 février 2012, Trouvain, n° 325737.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : droits rectifiés (y compris taxes et crédits d’impôts non remboursés)
 
@@ -1131,7 +1104,6 @@ Ces sanctions sont aussi moins nombreuses lorsque les contrôles sont allégés 
 [^127]: 127 De 2016 à 2021, 44 % des vérificateurs appliquent des sanctions et 55 % d’entre eux dans moins de 5 % de leurs affaires. Elles sont davantage appliquées lorsque les affaires émanent de la Dnef (à 15 %) ou des DDFiP (à plus de 8 %) que lorsqu’elles proviennent de la DVNI elle-même (5 %). L’identification précoce du profil répressif ne concerne que 0,81 % des affaires en 2022. 128 Note n°528/2018 du directeur général des finances publiques en date du 12 juillet 2019 : « L’existence de procédures permettant d’atténuer les conséquences du contrôle et l’incitation à y recourir ne doivent pas être interprétées comme un encouragement à « frapper fort » dans la proposition de rectification. Il est donc proscrit de : fonder les rectifications sur des bases ostensiblement majorées, sans lien avec la réalité économique, pour constituer un levier de négociation ; appliquer des pénalités d’assiette prévues à l’article 1729 du code général des impôts pour inciter à la conclusion d’une transaction ». 129 Des vérifications simples ou ponctuelles produisent moins de sanctions exclusives de bonne foi que les vérifications générales (3,38 % contre 5,48 % sur la période étudiée). 130 Les vérificateurs sont la plupart du temps en binôme pour réaliser des contrôles de difficulté moyenne. 131 Les consultants sont des vérificateurs expérimentés passés experts dans un domaine technique, comme l’analyse des données des établissements financiers.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 Une application plus stricte des règles relatives aux sanctions exclusives de bonne foi aurait pour effet de mieux respecter l’intention du législateur de réserver les bénéfices de la « relation de confiance » et de la loi Essoc aux contribuables de bonne foi. Elle conduirait en outre à saisir le parquet pour dénonciation obligatoire à chaque fois que les conditions sont remplies, quelle que soit l’issue de la procédure de rectification obligatoire.
 
@@ -1168,7 +1140,6 @@ L’exécution de ces règlements d’ensemble par le contribuable n’est pas g
 [^133]: 133 Selon cette note de 2004, la « négociation avec l’usager apparaît comme la conclusion de la procédure de redressement, la discussion portant à la fois sur le chef de redressement, le montant des bases notifiées et les pénalités envisagées : la demande s’analyse comme un règlement d’ensemble du dossier ». 134 Par exemple, un manquement pour activité occulte est abandonné, alors qu’un abus de droit est maintenu. 135 Dans ce cas, c’est l’assiette imposable initialement réhaussée à l’issue de la phase d’instruction du contrôle fiscal qui est réduite, ce qui conduit à réduire tous les rappels de droits calculés à partir de cette assiette. 136 Cour des comptes, Les remises et transactions en matière fiscale : une égalité de traitement et une transparence à mieux assurer, Rapport public annuel 2018. 137 Dispositif prévu aux articles 2044 et 2052 du code civil. 138 Note PN n° 528/2018 du 12 juillet 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Pour autant, l’administration fiscale considère que les règlements d’ensemble ne créent pas plus de risque contentieux que toute autre conclusion amiable de la procédure de rectification contradictoire. Cette pratique est par ailleurs reconnue par les autres acteurs institutionnels participant à la lutte contre la fraude. Ainsi, les lignes directrices du procureur de la République financier sur la mise en œuvre de la convention judiciaire d’intérêt public en date du 16 janvier 2023 identifient le règlement d’ensemble comme l’expression d’une résolution du litige fiscal préalable à une telle convention139.
 
@@ -1199,7 +1170,6 @@ Le montant annuel moyen des minorations effectuées représente 61 % du montant 
 [^142]: 142 La direction régionale des finances publiques de Bourgogne-Franche-Comté a ainsi dégrévé, par des règlements d’ensemble conclus en 2023, un montant total de droits de 2,4 M€ et un montant total de pénalités de 0,4 M€. Cour des comptes, Contrôle de la DRFiP de Bourgogne-Franche-Comté et des DDFiP du Doubs et de la Nièvre, observations définitives, juin 2025. 143 À comparer aux montants moyens annuels des autres voies de conclusion apaisée que sont les remises gracieuses (334 M€) et les transactions (140 M€) entre 2019 et 2024, même si ces dernières ont crû en nombre, passant de 4,6 % des issues de contrôles sur place en 2018 à 10 % en 2023. 144 Note 2015/20737 du 21 décembre 2015, le directeur général des finances publiques précise que : « dans le cas des rappels qui nécessitent une appréciation d’une valeur ou d’un montant, la notification d’une proposition de rectification non fondée sur des bases correspondant effectivement à la réalité économique, voire la pratique qui consisterait à notifier des bases supérieures à la réalité pour engager la discussion fragilisent la cohérence de la position de l’administration qui doit être en toute circonstance en mesure de documenter de façon précise les estimations opposées au contribuable ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Plus largement, compte tenu du manque de traçabilité actuel sur les règlements d’ensemble, il n’est pas possible d’apprécier la façon dont cette modalité de conclusion des contrôles est utilisée dans les différentes directions, sauf à étudier chaque dossier ainsi réglé.
 
@@ -1242,7 +1212,6 @@ Avant la loi du 23 octobre 2018, la mise en œuvre de la justice pénale était 
 [^148]: 148 Cass. crim., 25 novembre 2020, n° 19-80-525. 149 Ce montant peut être porté à 3 M€ lorsque la fraude a été commise en bande organisée ou en utilisant certains moyens (en particulier usage de faux, usurpation d’identité, comptes ou contrats ouverts à l’étranger, domiciliation fiscale fictive à l’étranger, interposition d’une structure fictive). 150 Loi du 29 décembre 1977 accordant des garanties de procédure aux contribuables en matière fiscale et douanière.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Ce « verrou de Bercy » a fait l’objet de critiques récurrentes, rappelées par la Cour dans un référé du 1er aout 2013151. En particulier, ce dispositif a conduit l’administration à concentrer ses plaintes sur les fraudes « faciles à sanctionner »152 alors que les dépôts de plainte concernant des dossiers complexes, notamment ceux des grandes entreprises et des particuliers « à forts enjeux », étaient rares. En laissant certaines fraudes échapper à la procédure pénale, un tel filtrage fragilisait donc tant l’efficacité du dispositif répressif que son égale application aux contribuables. Toutefois, les parquets, et notamment le parquet national financier (PNF), pouvaient lancer d’office, c’est-à-dire de leur propre initiative, des poursuites pour blanchiment de fraude fiscale ou pour escroquerie153.
 
@@ -1287,7 +1256,6 @@ Logiquement, les dossiers transmis au parquet par l’administration fiscale ont
 [^155]: 155 Cette diminution du flux s’accompagne d’une baisse de la proportion d’avis défavorables : 4 % en moyenne sur les années 2021 à 2023 contre 7 % sur la période 1990-2018. En valeur absolue, ces avis défavorables restent toutefois rares (de 6 à 21 par an) et pour des droits d’un montant particulièrement modeste (1,7 à 4,7 M€) au regard des recettes fiscales.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution du nombre de dossiers de fraude fiscale ayant fait l’objet d’une transmission au parquet (2018-2024)
 
@@ -1331,7 +1299,6 @@ La distribution des enjeux financiers des dossiers transmis au parquet est inég
 [^159]: 159 Circulaires de politique pénale générale du 1er octobre 2020, du 20 septembre 2022, du 27 janvier 2025 et du 16 octobre 2025. 160 « Vous poursuivrez les efforts engagés en matière de lutte contre toutes les formes de détournements, fraudes et atteintes aux finances publiques et à la probité telles que la fraude fiscale, la fraude aux prestations sociales et aux dispositifs de soutien de l’économie, le travail dissimulé ou encore les détournements de fonds publics et la corruption. »
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 De fait, la répression pénale de la fraude fiscale reste marginale et les moyens qui y sont consacrés, modestes. En 2023, sur 4,3 millions d’affaires pénales enregistrées par le parquet, dont 91 % au titre de délits, 108 000 seulement concernaient les matières économique, financière ou sociale, et seules 2 865 portaient sur l’infraction de fraude fiscale à titre principal. Les affaires de fraude fiscale représentent donc 2,7 % des affaires de délinquance économique, financière ou sociale, et une part infinitésimale de l’activité pénale.
 
@@ -1370,7 +1337,6 @@ L’augmentation du délai moyen entre la saisine du parquet et la décision de 
 [^163]: 163 Source : document de politique transversale relatif à la lutte contre l’évasion et la fraude en matière d’impositions de toutes natures et de cotisations sociales. 164 30 magistrats sont par ailleurs placés en situation de détachement auprès d’organismes concourant à la lutte contre la fraude fiscale (ministère de l’économie et des finances, agence de gestion et de recouvrement des avoirs saisis et confisqués, Tracfin, agence française anticorruption, autorité des marchés financiers) afin de favoriser la coopération avec l’autorité judiciaire. 165 Jean-François Bohnert, procureur de la République financier près le tribunal judiciaire de Paris, discours de rentrée prononcé lors de l’audience solennelle du 21 janvier 2025. 166 Source : rapport d'information du Sénat n° 72 (2022-2023) de M. Jean-François Husson, fait au nom de la commission des finances par la mission d’information sur la lutte contre la fraude et l’évasion fiscales, octobre 2022.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Si le législateur a, par la loi du 23 octobre 2018, étendu la possibilité de recourir aux comparutions sur reconnaissance préalable de culpabilité (CRPC) et aux conventions judiciaires d’intérêt public (CJIP) dans les affaires de fraude fiscale167, la mise en œuvre de ces procédures ne pallie pas les difficultés tenant à la longueur des procédures dans un contexte de moyens limités. En matière de fraude fiscale, les CJIP sont peu nombreuses : elles sont juridiquement réservées à des personnes morales alors que ce sont généralement les personnes physiques responsables des obligations fiscales qui sont poursuivies.168. Ainsi, pas plus de deux CJIP par an ont été conclues entre 2019 et 2023, essentiellement par le PNF sur des affaires complexes et pour des montants significatifs (500 M€ pour Google en juillet 2019, 1,25 Md€ pour McDonald’s en juin 2022). Et si le recours aux CRPC a triplé entre 2019 et 2023, apportant des gains d’efficience, il ne concerne qu’un nombre encore réduit de dossiers de fraude fiscale : à titre d’illustration, les 57 dossiers ayant fait l’objet de cette procédure en 2023 correspondaient à 3 % des dossiers de fraude fiscale transmis au parquet au cours de cette année. Les CRPC restent donc marginales en matière de fraude fiscale, alors qu’elles représentent depuis 2022 le deuxième mode de poursuites correctionnelles pour l’ensemble de la délinquance.
 
@@ -1407,7 +1373,6 @@ Source : ministère de la justice, retraitement par la Cour des comptes
 [^171]: 171 La seule information disponible agrégée sur le devenir des affaires de fraude fiscale signalées à l’autorité judiciaire retrace leur traitement pénal par personne mise en cause.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Concernant la hausse des classements sans suite pour divers motifs touchant à la difficulté à établir l’infraction, il peut être observé qu’au contraire de la délinquance générale, pour laquelle, en 2023 près de la moitié des affaires étaient classées sans suite pour défaut d’élucidation, les auteurs présumés sont systématiquement connus dans les affaires de fraude fiscale172. L’explication de la proportion modérée d’affaires de fraude fiscale faisant l’objet de poursuites pénales se situe donc sur un autre plan. La qualité des dossiers transmis à l’autorité judiciaire pourrait être un élément explicatif : la majorité des dossiers ne fait plus l’objet d’un examen par la commission des infractions fiscales, et les informations fournies à l’autorité judiciaire dans le cadre des dénonciations fiscales obligatoires sont désormais plus succinctes (cf. supra). Il n’en demeure pas moins que les dossiers transmis à l’autorité judiciaire sont suivis conjointement entre l’administration fiscale et l’autorité judiciaire au niveau de chaque tribunal et que les magistrats peuvent toujours solliciter des éléments complémentaires, notamment au moyen de l’article 142 A du LPF.
 
@@ -1446,7 +1411,6 @@ La part des condamnations comportant une amende a, quant à elle, connu une haus
 [^173]: 173 Le montant du préjudice signalé n’est en effet pas retracé dans les systèmes d’information centralisés de ce ministère. Si une information à un niveau agrégé existe, elle ne l’est qu’au sein de chaque parquet et, à défaut, il faudrait la reconstituer en examinant l’ensemble des dossiers, ce que la Cour n’a pas été en mesure de réaliser dans le présent rapport. 174 Comme pour le traitement pénal par le parquet des affaires de fraude fiscale, la Cour des comptes n’a pas été en mesure de relier l’évolution des peines prononcées au montant des droits rappelés. Seule une analyse par contribuable est possible.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Au vu des délais de jugement et des données disponibles, il est difficile d’interpréter ces évolutions comme une conséquence de la réforme du « verrou de Bercy ». La loi du 23 octobre 2018 n’a pas modifié les peines d’emprisonnement mais a augmenté le montant des amendes encourues pour les porter au double du produit de l’infraction, alors qu’elles étaient auparavant plafonnées à 500 000 € (1 M€ en cas de fraude fiscale aggravée). Le montant moyen des amendes prononcé reste donc inférieur à la fois aux rehaussements de droits notifiés dans les dossiers de fraude fiscale transmis aux parquets175 et aux montants des amendes encourues176.
 
@@ -1497,7 +1461,6 @@ Le volet répressif et la sanction de la fraude fiscale, quant à eux, restent l
 Les fraudes les plus graves peuvent également faire l’objet de sanctions pénales. À cet égard, la réforme portée par la loi du 23 octobre 2018 visait à limiter le pouvoir discrétionnaire dont disposait l’administration fiscale de saisir la justice et à réprimer plus sévèrement les cas de fraude avérée. Le premier objectif a été atteint : les fraudes fiscales les plus significatives sont désormais transmises à l’autorité judiciaire, qui est saisie d’environ 800 M€ de droits chaque année. En revanche, l’analyse par personne mise en cause montre que le nombre de poursuites n’a pas augmenté et que les classements sans suite se sont proportionnellement développés. Outre une qualité des échanges entre administration fiscale et autorité judiciaire qui pourrait être améliorée, le manque de moyens de cette dernière pour traiter les dossiers de fraude fiscale est vraisemblablement une cause importante de ce phénomène.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Face à cette situation, il convient que l’autorité judiciaire et l’administration fiscale dressent un bilan de la réforme portée par la loi du 23 octobre 2018 pour identifier précisément les raisons qui ont conduit à ce que la réponse pénale soit proportionnellement moins répressive aujourd’hui qu’il y a dix ans.
 
@@ -1524,7 +1487,6 @@ Au terme de ce travail de synthèse, tout en rappelant les 25 recommandations qu
 AIAC ............. Advanced International Administrative Cooperation ATAD ............ Anti tax avoidance directive BEPS ............. Base erosion and profit shifting BFAC ............ Brigade financière et anti-corruption BNEE ............ Brigade nationale des enquêtes économiques BNDP ............ Base nationale des données patrimoniales CEDH ............ Cour européenne des droits de l’homme Cesop ............. Central electronic system of payment information CGI ................ Code général des impôts CIF ................ Commission des infractions fiscales CJIP ............... Convention judiciaire d’intérêt public CJUE ............. Cour de justice de l’Union européenne Codaf ............. Comité opérationnel départemental anti-fraude Cnil ................ Commission nationale de l’informatique et des libertés CPO ............... Conseil des prélèvements obligatoires CRPC ............ Comparution sur reconnaissance préalable de culpabilité DAC .............. Directive on administrative cooperation DDFiP ........... Direction départementale des finances publiques DGFiP ........... Direction générale des finances publiques DMTG ........... Droits de mutation à titre gratuit Dnef ............... Direction nationale des enquêtes fiscales DNRED ......... Direction nationale du renseignement et des enquêtes douanières DNVSF .......... Direction nationale des vérifications de situations fiscales DRFiP ............ Direction régionale des finances publiques DVNI ............. Direction des vérifications nationales et internationales ENM .............. École nationale de la magistrature ESFP .............. Examen de la situation fiscale personnelle Essoc ............. État au service d’une société de confiance ETI ................ Entreprise de taille intermédiaire Ficovie ........... Fichier des contrats d’assurance-vie et des contrats de capitalisation Gonaf ............. Groupe opérationnel national anti-fraude IGN ................ Institut national de l’information géographique et forestière Insee .............. Institut national de la statistique et des études économiques Jirs ................. Juridiction interrégionale spécialisée Junalco........... Juridiction nationale chargée de la lutte contre la criminalité organisée LPF ................ Livre des procédures fiscales
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Micaf ............. Mission interministérielle de coordination anti-fraude OCDE ............ Organisation de coopération et de développement économiques OCRGDF....... Office central pour la répression de la grande délinquance financière OCLCIFF ...... Office central de lutte contre la corruption et les infractions financières et fiscales Onaf ............... Office national anti-fraude PACS ............. Pacte civil de solidarité PIB ................ Produit intérieur brut PME .............. Petite et moyenne entreprise PNACO ......... Parquet national anticriminalité organisée PNF ............... Parquet national financier QPC ............... Question prioritaire de constitutionnalité SCI ................ Société civile immobilière SJCF .............. Service de la sécurité juridique et du contrôle fiscal SME .............. Small and medium enterprise STDR ............ Service de traitement des déclarations rectificatives TVA .............. Taxe sur la valeur ajoutée UE ................. Union européenne Urssaf ............ Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales VAT .............. Value added tax
 
@@ -1535,7 +1497,6 @@ Micaf ............. Mission interministérielle de coordination anti-fraude OCDE
 Annexe n° 1 : rappel des recommandations formulées par la Cour dans ses dernières communications sur la fraude fiscale ..................................... 88 Annexe n° 2 : méthodologies d’estimation de l’écart fiscal ........................................................ 91
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : rappel des recommandations formulées par la Cour dans ses dernières communications sur la fraude fiscale
 
@@ -1604,7 +1565,6 @@ et des DDFiP du Doubs et de la Nièvre
 \4. Inclure l’ensemble des cas prévus par la règlementation dans les choix de motifs d’admission en non-valeur proposés par les applications de gestion du recouvrement (DGFiP).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 La direction nationale des vérifications internationales
 
@@ -1657,7 +1617,6 @@ Le biais de sélection est un obstacle majeur pour la méthode ascendante. Il r�
 Source : Cour des comptes à partir des travaux de l’OCDE
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### II) L’utilité multiple des contrôles aléatoires
 

@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -32,7 +31,6 @@ errata: []
 # BUDGET DE L’ÉTAT
 
 <!-- p. 3 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### Introduction générale
 
@@ -47,7 +45,6 @@ La deuxième partie synthétise et actualise certaines données présentées l�
 La troisième partie dresse un panorama des ressources publiques et de la fiscalité à caractère environnemental, en s’appuyant sur la définition retenue à l’échelle internationale par Eurostat et l’OCDE, et en l’élargissant. Y sont également exposés les impacts de la fiscalité énergétique sur les ménages et les entreprises, à partir de modèles développés par le Commissariat général au développement durable (CGDD).
 
 <!-- p. 4 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ## Table des matières
 
@@ -82,7 +79,6 @@ La troisième partie dresse un panorama des ressources publiques et de la fiscal
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- sommaire -->
 - Partie III : La fiscalité environnementale — p. 104
@@ -104,7 +100,6 @@ La troisième partie dresse un panorama des ressources publiques et de la fiscal
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 # Partie I : La budgétisation environnementale, ou « budget vert », de l’État
 
@@ -125,7 +120,6 @@ En septembre 2019, la mission d’inspection IGF/CGEDD sollicitée par le Gouver
 Il constitue ainsi une étape importante dans l’amélioration de la lisibilité et de la transparence de l’information environnementale. De ce fait, il est plus largement une nouvelle étape pour la transparence de l’information budgétaire, domaine dans lequel la France se distingue très favorablement depuis l’entrée en vigueur de la LOLF. En analysant l’incidence environnementale du budget de l’État, le « budget vert » permettra d’éclairer la représentation nationale en amont de l’examen de chaque projet de loi de finances. Il a ainsi vocation à devenir un support d’aide à la décision, en cohérence avec l’objectif d’un verdissement du budget de l’État fixé par le Gouvernement.
 
 <!-- p. 7 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### A. La méthodologie de budgétisation environnementale de l’État
 
@@ -182,7 +176,6 @@ infra)
 En se basant sur la nomenclature de présentation du budget par destination à l’action et, le cas échéant la sous action, les crédits budgétaires, les taxes affectées plafonnées et les dépenses fiscales rattachées à chaque mission du budget de l’État ont été analysées et cotées.
 
 <!-- p. 8 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Pour chacun des axes environnementaux, une pastille de couleur est attribuée selon la grille de la lecture ci-dessous.
 
@@ -207,7 +200,6 @@ De même, en se référant aux seuls objectifs de politique environnementale, la
 Pour parvenir à classer chaque dépense, un scénario de référence, correspondant à une situation théorique sans cette dépense, a été déterminé de façon à pouvoir discriminer les actions ayant les conséquences significativement différentes. Toute comme la mission d’inspection, le groupe de travail interministériel en charge d’appliquer cette méthodologie aux dépenses recensées en projet de loi de finances s’est appuyé sur les documents budgétaires et sur les études existantes (notamment les études du CGDD, les rapports d’inspection ou encore les évaluations socio-économiques des projets d’infrastructures) pour estimer les impacts des dépenses sur l’environnement. Dans certains cas, l’absence à ce jour de consensus scientifique ou de disponibilité de données d’évaluation à la fois exhaustives et actualisées a conduit à neutraliser, au moins à titre temporaire, certaines dépenses. C’est le cas, par exemple, des dépenses de numérisation de services publics, des dépenses d’investissement dans le plan très haut débit ou encore des dépenses immobilières rattachées au compte d’affectation spéciale « Gestion du patrimoine immobilier de l’État ».
 
 <!-- p. 9 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### 2. Le périmètre retenu
 
@@ -224,7 +216,6 @@ Certains programmes budgétaires, principalement des comptes spéciaux qui porte
 [^1]: 1 Il s’agit des comptes spéciaux suivants : Contribution des cessions immobilières au désendettement de l’État
 
 <!-- p. 10 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Par rapport à l’analyse des missions du budget général réalisé par la mission IGF/CGEDD, travailler sur le périmètre de l’ODETE conduit à analyser des dépenses nouvelles, dont les prélèvements sur recettes à destination de l’Union européenne (PSR UE) et des collectivités territoriales (PSR CT) ainsi que les taxes affectées plafonnées, intégrées à la norme de dépenses pilotables. À l’inverse, certaines dépenses recensées par la mission d’inspection n’ont pas été prises en compte de la même manière. Sur le périmètre des opérateurs en particulier, seuls les financements qui transitent par le budget de l’État, à savoir les subventions pour charges de service public (SCSP) et les taxes affectées plafonnées, ont été analysées, alors que le calendrier de travail de la mission IGF/CGEDD l’avait mise en mesure de coter la dépense finale d’une partie des opérateurs.
 
@@ -239,7 +230,6 @@ Opérations commerciales des domaines ; Soutien financier au commerce extérieur
 Avances à divers services de l'État ou organismes gérant des services publics ;
 
 <!-- p. 11 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### 3. Les conventions méthodologiques retenues
 
@@ -258,7 +248,6 @@ Certaines avaient déjà été posées par la mission d’inspection IGF/CGEDD e
 -Les dépenses budgétaires et fiscales soutenant la construction de logements neufs se voient appliquer une quotepart comme l’avait proposé la mission d’inspection. Pour chaque dépense est identifiée une part « artificialisante », traduisant l’impact défavorable des dépenses finançant le logement neuf sur l’artificialisation des sols (défavorable sur l’axe « protection des espaces naturels »). Il s’agit d’une première méthode d’évaluation qui pourrait être revue lors des prochains « budgets verts ». En effet, l’impact négatif est diminué par les évolutions récentes des dispositifs (notamment le recentrage du « Pinel » au collectif en 2021). Une cotation défavorable est également retenue sur l’axe atténuation climat afin de prendre en compte non seulement les émissions liées aux nouvelles constructions mais aussi celles liées à l’artificialisation elle-même (qui libère du carbone stocké dans les terres) et celles générées par les déplacements induits, considérées comme plus importantes que celles évitées avec l’amélioration de la performance énergétique. Cependant, l’impact sur cette axe est aussi atténué par la meilleure performance environnementale des bâtiments neufs, en particulier une fois que la Réglementation environnementale 2020 sera applicable. D’autre part, la part « non artificialisante », qui correspond au solde, est neutralisée sur tous les axes environnementaux.
 
 <!-- p. 12 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Pour chaque dispositif, à raison des types d’opérations financées, un pourcentage différent de part « artificialisante » est appliqué (par exemple 35 % pour le prêt à taux zéro, 20% pour la plupart des autres dépenses fiscales finançant du logement collectif), en fonction du type de logements financés majoritairement (individuel ou collectif), et sur la base des résultats de l'étude du CGDD/SDES (2017), déjà exploités par la mission d’inspection, qui fournissent une part artificialisante moyenne selon le type de constructions.
 
@@ -271,7 +260,6 @@ Afin d’adapter l’exercice de budgétisation environnementale aux conditions 
 -Les dépenses de fonctionnement et d’investissement courants des ministères (déplacements, équipements, informatique, restauration, action sociale, …) ont de facto été neutralisées pour ce premier exercice de budgétisation environnementale en raison de leur difficile identification au sein de la nomenclature par destination utilisée pour la présentation du budget. En effet, au sein de la maquette budgétaire de référence, les dépenses de fonctionnement dont l’impact sur l’environnement est présumé non neutre, comme celles de consommation de carburants ou encore de fioul, ne peuvent en effet pas être isolées dans des actions ou sous-actions dédiées. À noter que pour des raisons d’uniformité de traitement, cette convention implique de neutraliser les dépenses de carburant des ministères des armées et de l’intérieur, qui par exception sont identifiables dans la maquette budgétaire. Les données d’exécution relatives à l’année 2019 sont néanmoins présentées dans ce rapport et fournissent de bons ordres de grandeur (v. encadré n°4 « la neutralisation provisoire des dépenses de fonctionnement courant ») mais ne sont pas intégrées aux données chiffrées d’ensemble.
 
 <!-- p. 13 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 -Concernant les dépenses immobilières de l’État, si les dépenses de rénovation des cités administratives (programme 348) ont pu être cotées, l’information disponible à date ne permet pas d’analyser de manière fiable l’impact environnemental des dépenses immobilières identifiées au sein des programmes support des ministères et du CAS « Gestion du patrimoine immobilier de l'État ». Des jalons seront toutefois posés en vue des prochains exercices afin de fiabiliser les sommes consacrées par chaque ministère à la rénovation thermique ou l’amélioration énergétique. Un traitement méthodologique distinct a été retenu pour les dépenses de rénovation énergétique intégrées au plan de relance. En considérant l’objectif poursuivi d’amélioration de l’efficacité énergétique des bâtiments, ces dépenses n’ont pas été neutralisées (v. focus sur « la cotation du plan de relance »).
 
@@ -284,7 +272,6 @@ Afin d’adapter l’exercice de budgétisation environnementale aux conditions 
 -Concernant la cotation des tarifs réduits en faveur des industries électro-intensives, une analyse différente de celle conduite par la mission d’inspection a été retenue. La neutralisation des tarifs réduits pour l’électricité consommée par les industries électro intensives a été retenue au regard des arguments suivants. Premièrement, en réduisant le prix relatif de l’électricité, cette dépense fiscale participe à la politique d’incitation à l’électrification des procédés industriels, qui permet, en raison du mix électrique, une diminution de l’empreinte carbone par rapport à l’utilisation d’énergies fossiles. Il demeure par ailleurs une incitation à la sobriété énergétique, le niveau de taxation n’étant pas nul.
 
 <!-- p. 14 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Par ailleurs, en l'absence de ces dispositifs visant à réduire le coût de l’électricité, qui est un des principaux facteurs de compétitivité des industries électro-intensives, la délocalisation de la production pourrait être délocalisée dans des pays où l'électricité est à bas coût et généralement plus carbonée, notamment en Chine. Ce raisonnement se fonde sur la prise en compte des effets indirects de la mesure. En revanche, concernant les tarifs réduits de produits énergétiques fossiles pour les installations énergo-intensives, le risque de fuites de carbone n’a pas été retenu, le périmètre de la mesure excédant de façon significative celui qui répondrait au seul enjeu de lutte contre la délocalisation de la production.
 
@@ -297,7 +284,6 @@ Enfin, les évolutions constatées dans la composition même de la dépense publ
 Les résultats de ce premier « budget vert » doivent donc être lus à la lumière de ces précautions méthodologiques, et s’inscrire dans une démarche évolutive et traçable d’amélioration au fil des ans.
 
 <!-- p. 15 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### B. Synthèse des résultats de la budgétisation environnementale sur le budget de l’État en 2021 (champ de l’ODETE)
 
@@ -318,14 +304,12 @@ Les dépenses fiscales représentent 3,4 Md€ de dépenses « vertes ». Les pl
 On distingue ensuite 4,7 Md€ de dépenses « mixtes » qui sont favorables à l’environnement sur un moins un axe mais qui ont des effets négatifs sur un ou plusieurs autres axes. Cela représente une stabilisation par rapport à la LFI pour 2020. Cette catégorie recouvre à titre principal les dépenses relatives aux infrastructures de transport portées par le budget général ou par les opérateurs et fonds de concours du programme 203 « Infrastructures et services de transports » et les dépenses de recherche sur le nucléaire (4,2 Md€). On distingue notamment les taxes affectées en faveur des grands projets d’infrastructures comme la Société du Grand Paris (0,8 Md€ en PLF 2021) ou la part de taxes affectées à l’Agence de financement des infrastructures de transport de France relatif aux grands projets ferroviaires et fluviaux, notamment le Canal Seine-Nord Europe, (0,5 Md€ en PLF 2021 au total) qui génèrent de l’artificialisation ou la production de déchets mais tout en étant favorables à l’atténuation des émissions de GES à moyen terme en favorisant des modes de transports moins polluants. Les dépenses d’investissement en faveur du ferroviaire (concours au ferroviaire) représentent également 2,5 Md€.
 
 <!-- p. 16 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Les dépenses au moins une fois favorables à l’environnement en 2021 atteignent ainsi 42,8 Md€.
 
 Enfin, 10,0 Md€ de dépenses ont un impact défavorable sur au moins un axe environnemental sans avoir un impact favorable par ailleurs, contre 11,0 Md€ en LFI pour 2020. Ce périmètre recouvre principalement des dépenses fiscales (7,2 Md€), en particulier les exonérations ou taux réduits sur les taxes intérieures de consommation (TIC) des produits énergétiques relative aux carburants (5,1 Md€) ou encore les dispositifs de défiscalisation dans le logement neuf qui génèrent en partie de l’artificialisation des sols (0,5 Md€). En matière budgétaire, on distingue notamment les dépenses de soutien à la production d’énergie dans les zones non interconnectées au réseau métropolitain (1,5 Md€) ou encore les dépenses d’investissement en faveur de l’aérien financées à travers le budget annexe « contrôle et exploitation aériens » (0,3 Md€).
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ## Eléments de synthèse : les résultats de la « budgétisation environnementale » à l’échelle du budget de l’État
 
@@ -425,7 +409,6 @@ Favorable Mixte Défavorable
 Favorable Mixte Défavorable
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Encadré n°2 - De la LFI pour 2020 au PLF 2021 Les principaux facteurs d’évolution des montants de dépenses favorables, mixtes et défavorables
 
@@ -446,7 +429,6 @@ En PLF pour 2021, qui intègre la mission « Plan de relance » (22,0 Md€ en P
 -10,0 Md€ de dépenses défavorables à l’environnement et jamais favorables par ailleurs, soit -9 % par rapport à la LFI pour 2020. Cela s’explique principalement par une réévaluation à la baisse des dépenses fiscales.
 
 <!-- p. 19 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Encadré n°3 - La dimension environnementale des mesures d’urgence votées en lois de finances rectificatives en 2020
 
@@ -457,12 +439,10 @@ D’une part, des mesures de soutien spécifiques ont été mises en place par l
 -Le plan de soutien au secteur de l’aéronautique civile (fonds doté de 630 M€ financé par le CAS « participations financières de l’État ») est assorti de contreparties environnementales. Les acteurs de la filière les plus importants ont signé une charte d’engagement à la responsabilité sociale et écologique qui prévoit notamment la mobilisation et l’engagement de l’intégralité de la filière dans des objectifs communs de réduction de l’empreinte carbone de l’aéronautique. Cela se traduit par un engagement à évaluer précisément l’empreinte carbone de la filière dans son ensemble et à s’efforcer de la réduire, que ce soit par l’optimisation des chaînes de production des fournisseurs tout au long de la chaîne de valeur, ou par des investissements dans les aéronefs dits « verts ». Hors du champ du CAS PFE, le plan comprend également un volet de soutien à la recherche et développement, qui doit notamment permettre de diminuer l’impact environnemental de la filière. Par ailleurs, le plan de soutien de l’État à Air-France-KLM (7 Md€) annoncé en avril dernier comportait également des contreparties environnementales, Air France s’étant engagé à réduire de 50% ses émissions de CO2 relatives à ses vols domestiques d’ici 2024, à travers notamment la rationalisation de son programme de vol et la mobilisation des acteurs de la filière pour augmenter la part de carburants alternatifs durables. - Le plan de soutien à l’automobile comporte également une dimension environnementale. Celle-ci se matérialise par un engagement de la filière (notamment pour les constructeurs et grands équipementiers) à faire évoluer sa gamme de véhicules en cohérence avec les objectifs fixés par la réglementation européenne en matière de réduction des émissions de CO2, avec une orientation particulièrement marquée en faveur de la mise sur le marché de véhicules hybrides ou électriques.
 
 <!-- p. 20 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 D’autre part, une partie des mesures de soutien de l’État à l’investissement local vise à soutenir l’investissement public local, qui représente près de 60% de l’investissement public total, tout en assurant une meilleure prise en compte des enjeux environnementaux dans les projets financés en matière notamment de transports et d’aménagement du territoire. 1 Md€ d’autorisations d’engagement (AE) a ainsi été voté en LFR 3 au titre d’une dotation exceptionnelle d’investissement pour le bloc communal. Ces crédits seront en particulier fléchés vers la rénovation du patrimoine public et la transition écologique.
 
 <!-- p. 21 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p021-t112 pages=21 -->
 - **Titre** : 2. Présentation des résultats agrégés par axe environnemental
@@ -485,7 +465,6 @@ S’agissant de la lutte contre les différents types de pollutions, 30,2 Md€ 
 Concernant la préservation de la biodiversité et la protection des espaces naturels, 11,0 Md€ de dépenses favorables ont été recensées. On distingue parmi celles-ci les aides pour une agriculture plus durable notamment (0,4 Md€ hors relance). Les principales dépenses ayant un impact négatif au regard de cet objectif environnemental sont les dépenses en faveur des infrastructures de transport (concours ferroviaires de 2,5 Md€) ou les dépenses fiscales en faveur du logement neuf (0,8  Md€).
 
 <!-- p. 22 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### Focus sur la cotation environnementale du plan de relance
 
@@ -512,7 +491,6 @@ Au sein des dépenses cotées comme favorables à l’environnement sur un ou pl
 NB : le périmètre analysé dans ce cadre est celui du plan de relance, tel que présenté dans le dossier de presse du 3 septembre 2020. Ce périmètre intègre toutes les dépenses, qu’elles soient engagées en 2021 ou au-delà. Les dépenses financées par l’État, qui ont vocation à apparaitre dans les projets de lois de finances, ne représentent par ailleurs qu’une partie des dépenses rattachées au « plan de relance ». En effet, les administrations de sécurité sociale et des entités hors administrations publiques (Bpifrance et Caisse des dépôts et consignations) financent également les mesures de relance. Il ne correspond donc pas au périmètre de la mission « relance » du PLF 2021, qui fait l’objet d’une fiche mission dédiée, en cohérence avec la méthodologie et la maquette de référence.
 
 <!-- p. 23 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Répartition des dépenses « vertes » du plan de relance
 
@@ -547,7 +525,6 @@ NB : le périmètre analysé dans ce cadre est celui du plan de relance, tel que
 ###### Infrastructures et mobilite verte 8,54 Md€
 
 <!-- p. 24 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Au sein des dépenses ayant un impact favorable à l’environnement, on distingue en particulier les dépenses de rénovation thermique des bâtiments qui participeront à améliorer la performance énergétique des installations ainsi qu’à structurer la filière des acteurs de la rénovation. Le plan de relance contient en effet plus de 7 Md€ de dépenses dédiées à la rénovation des bâtiments publics, auxquels s’ajoutent, en dehors de l’axe « écologie », les crédits fléchés vers la rénovation d’établissement culturels (notamment les écoles d’architecture) et de santé (hôpitaux ; EHPAD).
 
@@ -560,7 +537,6 @@ En revanche, les dépenses d’investissement dans de nouvelles infrastructures 
 Au sein de l’axe « Biodiversité et lutte contre l’artificialisation », les dépenses financeront la densification et le renouvellement urbain, notamment par le recyclage et la dépollution des friches industrielles ainsi que par un soutien aux communes pratiquant la sobriété foncière ; mais aussi la rénovation des réseaux d’eau et d’assainissement et le soutien à la transition du secteur agricole (plantation de haies, projets alimentaires territoriaux, circuits courts). Ces mesures sont cotées favorablement sur l’axe « biodiversité » mais comportent d’importants co-bénéfices sur l’atténuation ou l’adaptation au changement climatique notamment.
 
 <!-- p. 25 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p025-t156 pages=25-27 -->
 | Mesures du plan de relance › Rénovation | Mesures du plan de relance › Rénovation des bâtiments | Montant › Axe « Ecologie » | Climat (atténuation) › Axe « Ecologie » | Climat (adaptation) › Axe « Ecologie » | Eau | Déchets | Pollution | Biodiversité | Classification |
@@ -615,7 +591,6 @@ Au sein de l’axe « Biodiversité et lutte contre l’artificialisation », le
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p027-t338 pages=27 -->
 - **Titre** : Axe « cohésion »
@@ -640,7 +615,6 @@ Au sein de l’axe « Biodiversité et lutte contre l’artificialisation », le
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### C. La cotation des dépenses publiques par mission (champ du PLF pour 2021)
 
@@ -653,7 +627,6 @@ Précisions méthodologiques concernant les dépenses fiscales :
 Si la donnée 2021 n’est pas disponible car elle n’a pas pu être chiffrée, le coût affiché correspond à la dernière valeur connue en 2019 ou 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
@@ -685,7 +658,6 @@ Au sein de la mission « Action extérieure de l’État », dont l’impact est
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### AGRICULTURE, ALIMENTATION, FORÊT ET AFFAIRES RURALES et CAS DÉVELOPPEMENT AGRICOLE ET RURAL
 
@@ -724,7 +696,6 @@ Sans impact : 0,39 Md€
 58% des crédits de la mission « agriculture, alimentation, forêts et affaires rurales » (AAFAR) ont un impact sur l’environnement. Les crédits budgétaires, taxes affectées et dépenses fiscales ayant un impact favorable sur l’environnement (1,63 Md€ en PLF 2021), visent principalement à préserver la biodiversité cultivée et accompagner la transition écologique de l’agriculture à travers notamment des modes de production plus respectueux de l’environnement. Cette catégorie recouvre principalement les mesures en faveur de la gestion durable de la forêt (0,3 Md€ en PLF 2021) et celles en faveur de la gestion équilibrée et durable des territoires (0,4 Md€ en PLF 2021). Cette dernière action finance les dispositifs de soutien aux acteurs de la transition agricole, notamment les mesures agro-environnementales et climatiques qui rémunèrent les surcoûts liés à la mise en œuvre de pratiques respectueuses de l’environnement et le soutien à l’agriculture biologique. Plusieurs dépenses fiscales, dont l’exonération de taxe foncière sur les propriétés non bâties en faveur des terres agricoles (107 M€) et le crédit d'impôt en faveur des entreprises agricoles utilisant le mode de production biologique (61 M€), favorisent par ailleurs des actions et comportements en faveur de l’environnement. Néanmoins, en niveau, les dépenses fiscales rattachées à la mission AAFAR sont majoritairement cotées défavorables à l’environnement en raison de l’impact défavorable sur le climat et la lutte contre la pollution du taux réduit de taxe intérieure de consommation sur les produits énergétiques (TICPE) utilisés par les exploitants agricoles (1,4 Md€ en PLF 2021).
 
 <!-- p. 31 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p031-t108 pages=31 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -752,7 +723,6 @@ Sans impact : 0,39 Md€
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p032-t085 pages=32 -->
 |  | des forêts contre les incendies sur des terrains inclus dans les bois classés |  |
@@ -803,7 +773,6 @@ Sans impact : 0,39 Md€
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Favorable
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### AIDE PUBLIQUE AU DÉVELOPPEMENT
 
@@ -828,7 +797,6 @@ Sans impact : 3,77 Md€
 Au sein de la mission « Aide publique au développement » (APD, y compris taxes affectées au Fonds de solidarité pour le développement), les dépenses favorables à l’environnement s’élèvent à 1,85 Md€. La forte progression par rapport à 2020 s’explique à la fois par un effet « volume », l’APD enregistrant une forte hausse pour l’année 2021, et un effet « composition » avec une montée en puissance au sein des crédits de la mission des dépenses favorables à l’environnement, en cohérence avec l’inscription du climat parmi les cinq priorités de l’aide française par le Comité interministériel de la coopération internationale et du développement de février 2018. A titre d’exemple, afin d’atteindre les objectifs fixés par l’Accord de Paris sur le climat, la France a doublé sa contribution au Fonds vert pour le climat (1,5 Md€ sur la période 2020-2022 dont 390 M€ en 2021). Les dépenses favorables à l’environnement recouvrent tout d’abord des contributions françaises aux fonds multilatéraux environnementaux (Fonds vert pour le climat, Fonds pour l’environnement mondial, ou encore alliance pour les forêts tropicales). Y sont également intégrés la part des contributions aux fonds généralistes consacrée aux actions en faveur du climat (Association internationale de développement ou encore Fonds européen de développement) ainsi que les crédits confiés à l’Agence française de développement (AFD) et à Expertise France, en cohérence avec l’engagement d’assurer une activité compatible à 100 % avec l’Accord de Paris à l’échelle du groupe AFD.
 
 <!-- p. 34 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p034-t108 pages=34 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -851,7 +819,6 @@ Au sein de la mission « Aide publique au développement » (APD, y compris taxe
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### COHÉSION DES TERRITOIRES
 
@@ -892,7 +859,6 @@ S’agissant des dépenses fiscales, 1,1Md€ ont un impact défavorable à l’
 ###### 1,6 Md€ des dépenses fiscales, ont également été cotées positivement (réductions et crédits d’impôts en faveur de la réhabilitation de logement ancien notamment dans le cadre de travaux d’amélioration thermique et d’isolation).
 
 <!-- p. 36 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p036-t128 pages=36 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -922,7 +888,6 @@ S’agissant des dépenses fiscales, 1,1Md€ ont un impact défavorable à l’
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p037-t085 pages=37 -->
 |  |  |  |
@@ -983,7 +948,6 @@ S’agissant des dépenses fiscales, 1,1Md€ ont un impact défavorable à l’
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Défavorable
 
 <!-- p. 38 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p038-t085 pages=38 -->
 |  |  |  |
@@ -1001,7 +965,6 @@ S’agissant des dépenses fiscales, 1,1Md€ ont un impact défavorable à l’
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Défavorable
 
 <!-- p. 39 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### CONTRÔLE DE LA CIRCULATION ET DU STATIONNEMENT ROUTIERS
 
@@ -1026,7 +989,6 @@ Sans impact : 0,17 Md€
 Au sein du CAS « Contrôle de la circulation et du stationnement routiers », les dépenses en faveur de la modernisation des dispositifs de contrôle de la circulation routière, financés par le programme 751 (187 M€ en 2021), sont cotées favorables sur les axes climat et pollution. Cela permet une limitation de la vitesse des véhicules en circulation et a donc un effet positif sur les émissions de gaz à effet de serre et l’émission de pollutions. La même cotation est appliquée aux versements aux collectivités locales financés depuis le compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers » (643 M€ en 2021), en faveur de l’'amélioration des transports en commun, de la sécurité et de la circulation routières.
 
 <!-- p. 40 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p040-t108 pages=40 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -1036,7 +998,6 @@ Au sein du CAS « Contrôle de la circulation et du stationnement routiers », l
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### CULTURE
 
@@ -1071,7 +1032,6 @@ Sans impact : 1,04 Md€
 Au sein de la mission « Culture » dont l’impact sur l’environnement est majoritairement neutre, seule la réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR) ou les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) est cotée positivement sur l’axe « atténuation climat » (nouveau dispositif « Malraux »). En effet, cette dépense fiscale (30 M€), qui constitue un levier notamment de lutte contre l’habitat indigne, permet également d’améliorer le bilan énergétique des sites et bâtiments rénovés.
 
 <!-- p. 42 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Climat (atténuation)
 
@@ -1096,7 +1056,6 @@ P175 Réduction d’impôt sur le revenu au titre des dépenses de
 restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) : Nouveau dispositif Malraux
 
 <!-- p. 43 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### ÉCOLOGIE, DÉVELOPPEMENT ET MOBILITÉ DURABLES2
 
@@ -1139,14 +1098,12 @@ Les dépenses favorables à la transition écologique sont majoritaires au sein 
 [^2]: 2 Mission complétée par le CAS « Financement des aides aux collectivités pour l’électrification rurale » et le budget annexe « Contrôle et exploitation aériens »
 
 <!-- p. 44 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 La particularité de la mission est également de recouvrir des dépenses dont l’impact sur l’environnement est mixte, rendant compte des effets ambivalents de certaines dépenses au regard des différents objectifs environnementaux poursuivis. La majorité des dépenses dites mixtes est constituée de dépenses en faveur de nouvelles infrastructures de transport, essentiellement ferroviaire, (3,8 Md€ en PLF 2021), qui permettent de réduire à moyen terme l’impact carbone des mobilités et du transport mais dont la réalisation génère, à court terme, des déblais et un impact négatif sur la biodiversité via la consommation d’espaces naturels. On distingue notamment les concours ferroviaires (pour 2,5 Md€ en PLF 2021), les taxes affectées à la SGP (0,8 Md€ en PLF 2021) et la part des dépenses relatives aux nouveaux projets ferroviaires et fluviaux abondant le budget de l’AFITF (0,5 Md€). Concernant les dépenses fiscales, le tarif réduit de TICPE pour les biocarburants (240 M€ pour 2021) a été coté comme défavorable sur l’axe biodiversité et favorable sur l’axe climat.
 
 Enfin, certaines dépenses de la mission ont un impact uniquement défavorable à l’environnement (4,9 Md€ en PLF 2021). Cette catégorie recouvre notamment les dépenses fiscales en faveur de la compétitivité de certains secteurs économiques (2,6 Md€ en PLF 2021 au total). Les principales dépenses fiscales défavorables à l’environnement ont trait aux tarifs réduits de TICPE en faveur du transport routier de marchandises (1,3 Md€) ; aux dispositifs en faveur des installations énergo-intensives (0,7 Md€). Par ailleurs, des crédits budgétaires sont cotés comme défavorables à l’environnement. Il s’agit notamment des dépenses de solidarité pour les zones non interconnectées au réseau d’électricité métropolitain (1,5 Md€), qui financent des énergies plus carbonées que le mix électrique moyen. Les dépenses d’investissement financées depuis le budget annexe « contrôle et exploitation aériens » (BACEA) relatives ont été cotées comme défavorables sur les axes atténuation et adaptation climat ainsi que l’axe pollutions en ce qu’elles favorisent le développement du transport aérien, tout comme les dépenses en faveur du transport aérien financées par le programme 203 (41 M€ en CP). Les dépenses de fonctionnement du BACEA ont été considérées comme garantissant le fonctionnement des seules capacités actuelles et ont donc été neutralisées.
 
 <!-- p. 45 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p045-t108 pages=45-46 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -1217,10 +1174,8 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- p. 47 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p047-t085 pages=47 -->
 |  |  |  |  |  |  |  |
@@ -1254,7 +1209,6 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p048-t085 pages=48 -->
 |  |  |  |
@@ -1309,7 +1263,6 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Mixte
 
 <!-- p. 49 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p049-t085 pages=49 -->
 |  |  |  |
@@ -1367,7 +1320,6 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Défavorable
 
 <!-- p. 50 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p050-t085 pages=50 -->
 |  | exerçant une activité considérée comme exposée à un risque important de fuite carbone |  |
@@ -1414,7 +1366,6 @@ Enfin, certaines dépenses de la mission ont un impact uniquement défavorable �
 ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Favorable
 
 <!-- p. 51 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### ÉCONOMIE
 
@@ -1449,7 +1400,6 @@ Sans impact : 17,23 Md€
 L’impact de la mission « Économie » est majoritairement neutre sur l’environnement. Il en va notamment ainsi des aides aux entreprises non éco-conditionnées ainsi que des crédits du programme de financement du très haut débit (convention de neutralisation des politiques en faveur du numérique). Les seules dépenses ayant un impact sur l’environnement recouvrent des dépenses fiscales. Plusieurs dépenses fiscales ont un impact favorable sur l’environnement, parmi lesquelles la déduction exceptionnelle bénéficiant aux entreprises qui investissent dans des engins non routiers fonctionnant aux énergies alternatives ou qui renouvellent leur parc de matériel fonctionnant au gazole non routier (GNR) avec des engins moins polluants répondant à certaines limites d’émissions, cotée comme favorable sur les axes « atténuation climat » et « pollutions ». En revanche, la déduction exceptionnelle en faveur de l’investissement des PME de commerce de détail de gazole non routier est cotée comme défavorable sur les axes « atténuation climat » et « pollutions » en qu’elle tend à diminuer le prix de l’énergie et conduit à générer des pressions sur les ressources fossiles. En cohérence avec la convention précisée supra, les tarifs réduits pour l’électricité consommée par les industries électro-intensives (1,6 Md€ en PLF 2021) sont considérés comme neutres sur l’environnement, notamment en ce qu’ils incitent à l’électrification des procédés industriels.
 
 <!-- p. 52 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p052-t108 pages=52 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Dépenses fiscales PLF 21 Classification |  | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Dépenses fiscales PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Dépenses fiscales PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Dépenses fiscales PLF 21 Classification |
@@ -1462,7 +1412,6 @@ L’impact de la mission « Économie » est majoritairement neutre sur l’envi
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### ENGAGEMENTS FINANCIERS DE L'ÉTAT
 
@@ -1497,7 +1446,6 @@ Sans impact : 5,36 Md€
 L’impact sur l’environnement des dépenses rattachées à la mission « Engagements financiers de l’État » est très majoritairement neutre. Les dépenses liées à l’épargne logement, rattachées au programme 145 « Épargne », ont été cotées comme favorables sur l’axe « atténuation climat », du fait de la modulation des bonifications des plans épargne logement (PEL) en fonction du diagnostic énergétique du logement. 62,2 M€ de crédits budgétaires sont inscrits en PLF 2021 pour cette action. Au sein de ce même programme budgétaire, l’exonération des intérêts des livrets de développement durable, estimée à 52 M€ en PLF 2021, est également cotée comme favorable sur l’axe « atténuation climat » en ce que cette dépense fiscale facilite l’orientation de l’épargne vers le financement de PME innovantes ainsi que la réalisation de projets en faveur de l’environnement et de la transition énergétique. Si des efforts pour « verdir » les dispositifs de garanties et d’assurance export ont été engagés, avec notamment la suppression de l’octroi de garanties à des projets ayant recours à du charbon amont ou encore la fracturation hydraulique en LFI 2020, les actions relatives aux dispositifs de garantie et de soutien à l’export ou encore de soutien au développement de l’industrie ont été neutralisées en raison de la diversité des secteurs d’activité bénéficiaires.
 
 <!-- p. 54 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Climat (atténuation)
 
@@ -1526,7 +1474,6 @@ P145 Exonération des intérêts des livrets de développement
 durable
 
 <!-- p. 55 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### INVESTISSEMENTS D'AVENIR
 
@@ -1553,7 +1500,6 @@ Les crédits de la mission « Investissements d’avenir » financent à hauteur
 Sur les autres programmes, les crédits déployés dans le cadre des concours d’innovation pilotés par l’ADEME ont été cotés comme favorables sur tous les axes environnement (6 M€ en PLF 2021). La Vague 5 du concours i-Nov a ainsi retenu les thématiques des énergies renouvelables, du transport et de la mobilité durable, de l’industrie et de l’agriculture éco-efficiente et de l’eau et de la biodiversité. La Vague 6, lancée en juillet 2020 et qui sera clôturée en octobre 2020, porte notamment sur les thématiques de l’adaptation au changement climatique et sur l’hydrogène. De même, les programmes prioritaires de recherche (11 M€, après application d’une quote-part de 25% à l’enveloppe totale de 45  M€ en PLF 2021) ont été cotés comme ayant un impact favorable sur l’environnement en tant qu’ils
 
 <!-- p. 56 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ###### financent des appels à projets à l’image du programme « Cultiver et protéger autrement » dont l’objectif est de développer des solutions agronomiques permettant de na pas recourir aux pesticides.
 
@@ -1568,7 +1514,6 @@ Outre les fonds rattachés au troisième programme d’investissement d’avenir
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
@@ -1607,7 +1552,6 @@ Les aides à la presse étant majoritairement versées en fonction de la diffusi
 En raison du poids prédominant des aides à la diffusion et à la modernisation, l’ensemble de l’action relative aux aides à la presse a été cotée comme défavorable à l’environnement. Cette cotation pourrait être amenée à évoluer à l’avenir au regard des évolutions récentes de la réglementation du secteur. Ainsi, la loi du 10 février 2020 relative à la lutte contre le gaspillage et à l'économie circulaire prévoit l’interdiction d’utiliser les emballages plastiques pour l’expédition de la presse à compter de 2022, et l’interdiction d’utiliser des huiles minérales dans les encres à compter de 2025. Les aides financières octroyées par le Gouvernement dans le cadre du plan d’aide aux acteurs de presse (140 M€ en 2021- 2022 sur la mission « Relance », dont 47 M€ au titre de la transition écologique du secteur et 45 M€ au titre du renforcement des aides à la modernisation du secteur).
 
 <!-- p. 58 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Climat (atténuation)
 
@@ -1628,7 +1572,6 @@ PLF 21
 P180 Aides à la presse 118,1 M€ ⬤ ⬤ ⬤ ⬤ ⬤ ⬤   Défavorable
 
 <!-- p. 59 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### OUTRE-MER
 
@@ -1665,7 +1608,6 @@ Sans impact : 3,64 Md€
 Les principaux dispositifs portés par la mission Outre-mer ayant des incidences négatives sur l’environnement sont des dépenses fiscales. Il s’agit notamment de l’exonération, pour les départements d’outre-mer, de la taxe intérieure de consommation applicable aux carburants, estimée à 1,7 Md€ pour 2021, dans un contexte toutefois marqué par des taxes locales sur les carburants, notamment la taxe spéciale de consommation. Certains produits, matières premières et produits pétroliers sont également exonérés en Guadeloupe, en Martinique et à La Réunion, pour un montant de 189 M€. Certains des crédits budgétaires de la mission Outre-mer ont également été cotés comme ayant une incidence négative sur l’environnement. C’est notamment le cas des dépenses de logement et de celles relatives à la continuité territoriale. Néanmoins, en cohérence avec la convention méthodologique retenue sur le logement neuf, seuls 35 M€ des dépenses de logement ont été cotés comme défavorables sur l’axe « artificialisation des sols », contre 142 M€ cotés comme neutres. Enfin, les deux ressources affectées aux Agences des 50 pas géométriques de Martinique et de Guadeloupe ont toutes les deux été cotées comme favorables (3 M€) eu égard notamment à leurs missions de protection du littoral.
 
 <!-- p. 60 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p060-t108 pages=60 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -1693,7 +1635,6 @@ Les principaux dispositifs portés par la mission Outre-mer ayant des incidences
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### RECHERCHE ET ENSEIGNEMENT SUPÉRIEUR
 
@@ -1732,7 +1673,6 @@ Au sein de la mission « Recherche et enseignement supérieur », les dépenses 
 Ces crédits permettent de financer des projets de recherche diversifiés au sein des opérateurs de recherche de l’État et des universités. Une quotepart est ainsi appliquée au montant des subventions pour charges de service public (SCSP) versées aux opérateurs de recherche. Cette part est calculée sur la base de l’estimation faite par les opérateurs de la finalité de leurs dépenses de recherche. Au sein des dépenses « vertes », sont par exemple retenues les études financées par l’ANR sur les milieux et la biodiversité, la dynamique des écosystèmes, la bio économie ou la vie aquatique ; les études réalisées par l’IFREMER sur l’aquaculture, les interactions océan-atmosphère, les milieux ou les énergies marines renouvelables ainsi que les des études et des projets du CNES et de l’ESA portant sur l’observation de la Terre et de l’espace. Concernant les dépenses des universités (P150), seules les SCSP finançant les deux alliances thématiques qui fédèrent les actions de recherche universitaire sur l’énergie (ANCRE) et sur la recherche environnementale (ALLENVI) ont été cotées comme
 
 <!-- p. 62 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ###### favorables à l’environnement. Les autres crédits du programme 150 ont été neutralisés, en cohérence notamment avec la convention de neutralisation des dépenses de masse salariale.
 
@@ -1762,7 +1702,6 @@ Au sein de la mission, les dépenses liées aux programmes de lanceurs spatiaux 
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p063-t085 pages=63 -->
 |  |  |  |  |  |  |  |
@@ -1786,7 +1725,6 @@ Au sein de la mission, les dépenses liées aux programmes de lanceurs spatiaux 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### SANTÉ
 
@@ -1821,7 +1759,6 @@ Sans impact : 1,07 Md€
 Au sein de la mission « Santé », dont l’impact est très majoritairement neutre sur l’environnement, les dépenses liées à la prévention des risques liés à l’environnement à l’alimentation, rattachées au programme 204 « Prévention, sécurité sanitaire et offre de soins », ont été cotées comme favorables sur l’ensemble des axes environnementaux excepté le volet « atténuation climat ». 26,2 M€ sont consacrés au financement d’actions dans le domaine de la santé et de l’environnement. Ces fonds financent des actions conduites dans le cadre du plan d’action interministériel amiante ou encore la stratégie nationale contre les perturbateurs endocriniens, ainsi que des études sur les expositions environnementales (0,9 M€), en particulier aux pesticides, 0,5 M€ de crédits budgétaires financent des actions concourant à la préservation de la qualité de l’eau, à usage domestique ou public.
 
 <!-- p. 65 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Climat (atténuation)
 
@@ -1846,7 +1783,6 @@ P204 Prévention des risques liés à l'environnement et à
 l'alimentation
 
 <!-- p. 66 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### SÉCURITÉS
 
@@ -1881,7 +1817,6 @@ Sans impact : 0,08 Md€
 Au sein de la mission « Sécurités », les dépenses en faveur de la prévention et de la gestion de crises (action 11), qui représentent 32 M€ d’AE et 33 M€ de CP en PLF 2021, ont un impact favorable sur l’ensemble des objectifs environnementaux. Ces crédits permettent en effet de financer l’identification de risques et menaces potentiels, émergents ou avérés (menaces nucléaire, radiologique, biologique et chimique notamment) et l’anticipation des crises, notamment naturelles. Cette action finance également la veille des événements de sécurité civile et la mobilisation des chaînes opérationnelles appropriées en cas de crise. Elle couvre, de plus, la solidarité nationale, qui comprend les colonnes de renfort (mobilisées en cas de catastrophe majeure) et les crédits d’extrême urgence mobilisés pour l’aide aux sinistrés. Enfin, elle finance la prévention opérationnelle et la protection des populations, notamment en soutien aux acteurs de la prévention des feux de forêts. Par ailleurs, les dépenses relatives à la préparation et aux interventions spécialisées des moyens nationaux (action 12), qui représentent 188 M€ en AE et 292 M€ en CP en PLF 2021, sont cotées comme favorables sur l’ensemble des objectifs environnementaux. Ces crédits regroupent les dépenses liées à la maintenance et la mise en œuvre des moyens nationaux engagés par l’État au quotidien ou lors de catastrophes majeures, tant naturelles que technologiques, pour le secours et la protection des populations (par exemple, projection de personnels dans la lutte contre les feux de forêts).
 
 <!-- p. 67 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p067-t108 pages=67 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -1891,7 +1826,6 @@ Au sein de la mission « Sécurités », les dépenses en faveur de la préventi
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### TRANSFORMATION ET FONCTION PUBLIQUES
 
@@ -1918,7 +1852,6 @@ Les crédits rattachés à la mission « Transformation et fonction publiques »
 Dans le cadre du grand plan de rénovation des cités administratives engagé en 2017 et doté d’1 Md€, environ 250 M€ d’autorisations d’engagement ont été ouvertes et 30 Md€ de crédits de paiement consommés entre 2018 et 2020. En PLF 2021, 277 M€ de CP sont inscrits. Ces crédits budgétaires financeront des travaux lourds de rénovation et de restructuration permettant d’améliorer l’isolation des immeubles ; de renouveler des équipements en mesure de réduire les consommations de fluides et d’installer des sources d’énergies renouvelables (par exemple, des panneaux photovoltaïques).
 
 <!-- p. 69 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p069-t108 pages=69 -->
 | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification | (atténuation) (adaptation) Biodiversité Déchets Pollution Climat Climat Eau Crédits budgétaires PLF 21 Classification |
@@ -1929,7 +1862,6 @@ Dans le cadre du grand plan de rénovation des cités administratives engagé en
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### TRAVAIL ET EMPLOI
 
@@ -1964,7 +1896,6 @@ Sans impact : 8,57 Md€
 Au sein de la mission « Travail et Emploi » dont l’impact sur l’environnement est majoritairement neutre, seule l’exonération partielle de la prise en charge par l'employeur, une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail (155 M€ en PLF 2021) a été cotée comme favorable sur les axes climat et pollutions. Cette dépense fiscale, à travers la prise en charge d’une partie des titres d’abonnements souscrits par les salariés, incite en effet à utiliser les transports en commun dont l’impact environnemental est plus faible que le transport individuel. En prévoyant également la prise en charge de tout ou partie des frais de carburant et des frais exposés pour l’alimentation de véhicules électriques, hybrides rechargeables ou hydrogène engagés par les salariés, cette dépense fiscale participe également à encourager l’utilisation de véhicules individuels moins polluants.
 
 <!-- p. 71 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Climat (atténuation)
 
@@ -1989,7 +1920,6 @@ P111 Exonération partielle de la prise en charge par l'employeur,
 une collectivité territoriale ou Pôle emploi, des frais de transport entre le domicile et le lieu de travail
 
 <!-- p. 72 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### PLAN DE RELANCE
 
@@ -2016,7 +1946,6 @@ Le plan de relance de 100 Md€ fait l’objet d’une évaluation globale prés
 Les crédits de l’action « Infrastructures et mobilité vertes » (1,3 Md€), cotée positivement sur les «axes « climat » et « pollutions », financent majoritairement des mesures de soutien à l’acquisition de véhicules propres (0,7 Md€). Elle finance plus subsidiairement des mesures en faveur du ferroviaire (soutien au fret et investissement dans du matériel roulant) et de l’accélération d‘infrastructures
 
 <!-- p. 73 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ###### (0,4 Md€). Contrairement à la cotation du plan de relance à 100 Md€ (v. encadré dédié « la cotation du plan de relance »), aucune quotepart n’a été appliquée sur la cotation de ce programme au vu du caractère minoritaire des dépenses dites « mixtes », en l’occurrence le projet de tunnel Lyon-Turin.
 
@@ -2038,7 +1967,6 @@ Toutes les actions qui structurent les deux autres programmes budgétaires de la
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Encadré n°4 - Une neutralisation provisoire des dépenses de fonctionnement courant des ministères
 
@@ -2065,7 +1993,6 @@ mesure où l’impact environnemental des dépenses qui y sont rattachées est t
 − Défense ;
 
 <!-- p. 75 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − Direction de l'action du Gouvernement ;
 
@@ -2090,7 +2017,6 @@ Les travaux lourds de rénovation et de restructuration financés permettent d�
 En outre, le CAS « immobilier » finance permet de financer un programme de travaux immobiliers pour des gains rapides en énergie (TIGRE), piloté par la DIE en lien avec le ministère de la Transition écologique et la direction des achats de l’État (20 M€ sur 2020/2021). Ces travaux se distinguent par leurs modalités d’action et/ou leurs perspectives de rapide retour sur investissement :
 
 <!-- p. 76 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 - une contribution financière à la participation des services de l’État au concours CUBE 2020, concours national visant à promouvoir les actions auprès des occupants pour réaliser des économies d’énergie. 34 candidatures sont ainsi accompagnées pour 2020, représentant 56 bâtiments et 220 000 m² SUB ;
 
@@ -2101,7 +2027,6 @@ En outre, le CAS « immobilier » finance permet de financer un programme de tra
 - la mise à disposition de bâtiments de l’État pour favoriser des programmes d’innovation en matière énergétique.
 
 <!-- p. 77 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − Immigration, asile et intégration ;
 
@@ -2126,7 +2051,6 @@ Ainsi, une partie du soutien de l’État à l’investissement local permet de 
 En effet, chaque année, 200 M€ d’autorisations d’engagement de la dotation de soutien à l’investissement local (DSIL) sont fléchés vers les priorités définies dans le cadre de l’axe prioritaire « accélération de la transition écologique » du Grand plan d’investissement (GPI), à savoir les initiatives « réduire l’empreinte énergétique des bâtiments publics » et « soutenir le développement de solutions de transports innovants et répondants aux besoins des territoires ». En 2019, le pourcentage des crédits DSIL labellisés GPI sur le total des AE engagées s’élève à 36,6%, soit un montant supérieur à celui de l’objectif initial qui était de 35%. 208 M€ ont ainsi été consacrés à des projets relevant de ces deux axes, soit 104% de l’objectif annoncé dans le PAP 2019.
 
 <!-- p. 78 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Les crédits de la dotation d’équipement des territoires ruraux (DETR) sont également mobilisés pour contribuer au financement de projets favorables à l’environnement, décidés localement.
 
@@ -2147,7 +2071,6 @@ Le budget de l’Union européenne, auquel participe la France à travers le ver
 Le suivi de l’impact environnemental effectué au niveau européen se concentre sur le climat, l’Union européenne s’étant fixé comme objectif de consacrer au moins 20 % de son budget pour la période 2014-2020 à la lutte contre le changement climatique.
 
 <!-- p. 79 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Encadré n°8 - L’impact environnemental du budget de l’Union européenne (suite)
 
@@ -2164,7 +2087,6 @@ Pour la période 2021-2027, la Commission maintiendra sa méthodologie actuelle 
 La Commission rend compte chaque année de son suivi des dépenses environnementales dans son rapport annuel sur la gestion et la performance du budget de l’UE et dans son projet de budget général.
 
 <!-- p. 80 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Encadré n°6 – « L’OAT verte »
 
@@ -2183,7 +2105,6 @@ L’OAT verte fournit à la finance durable un actif sans risque et liquide, aut
 Pour l’assister dans cette dernière démarche, la France a constitué le Conseil d’évaluation de l’OAT verte. Le Conseil, qui comprend neuf membres, experts internationaux indépendants, est présidé par Manuel Pulgar-Vidal, ancien ministre de l’environnement du Pérou, chef de la division climat et énergie de WWF International. Le Conseil définit les termes de référence des évaluations et rend une opinion sur la pertinence de leurs résultats. Sous sa supervision ont ainsi été publiées des études portant sur le crédit d’impôt pour la transition écologique (en 2018) et sur Voies navigables de France (2019). Un troisième rapport, portant sur l’Office national des forêts, devrait être publié d’ici la fin de l’année 2020.
 
 <!-- p. 81 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 # Partie II : L’ensemble des financements de la transition écologique
 
@@ -2202,7 +2123,6 @@ Des travaux en cours visent à mettre à jour les résultats de ce « Panorama �
 [^3]: 3 https://www.ecologie.gouv.fr/scenarios-prospectifs-energie-climat-air 4 Institute for Climate Economics. 5 https://www.i4ce.org/go_project/panorama-financements-climat-domestiques/panorama-financements-climat-france
 
 <!-- p. 82 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### 1. Moyens financiers consacrés à la transition climatique
 
@@ -2227,7 +2147,6 @@ Le décalage entre le montant des investissements portés directement par l’É
 Ainsi, lorsqu’on s’intéresse aux circuits de financement de ces investissements : 8,7 Md€ sont issus des administrations publiques (État, collectivités, agences publiques et fonds européens), 3,1 Md€ d’institutions financières publiques (telles que la Caisse des Dépôts, BPI France et la Banque Européenne d’Investissement), 20,9 Md€ des banques commerciales et des marchés financiers, et 14,1 Md€ des fonds propres des ménages et des entreprises. Ces financements sont transférés aux porteurs de projet via différents instruments (aides, subventions, dette concessionnelle, dette commerciale et dette obligataire).
 
 <!-- p. 83 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Les ménages investissent très majoritairement dans le secteur du bâtiment (construction et rénovation) et dans une moindre mesure celui des transports (notamment pour l’acquisition de véhicules particuliers). Les entreprises investissent pour l’essentiel dans la production centralisée d’énergie et les réseaux. Les investissements des porteurs de projet publics sont principalement orientés vers le secteur des transports pour la construction et l’entretien des infrastructures. Par conséquent, les investissements en faveur du climat se répartissent de la façon suivante entre secteurs d’activité :
 
@@ -2278,7 +2197,6 @@ réseaux
 − Dans le secteur des transports, les investissements bas-carbone atteignent 13,8 Md€ en 2018. La majorité (80 %) de ces investissements est dirigée vers le développement des infrastructures, le reste vers les véhicules bas-carbone et les modes de déplacements doux. En 2019, les gestionnaires d’infrastructures (SNCF Réseau, RATP, Société du Grand Paris) et les collectivités ont davantage investi dans les infrastructures de transports en commun, en particulier dans le Grand Paris Express et le réseau ferroviaire existant. Les ventes de véhicules à faibles émissions ont nettement augmenté, aussi bien sur le segment des véhicules particuliers que sur celui des poids-lourds.
 
 <!-- p. 84 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − Le secteur de l’industrie connaît une baisse des investissements depuis 2016 (-11 %), pour atteindre 1,2 Md€ en 2018, due à la variabilité des dépenses consacrées aux économies d’énergies, qui représentent 63 % du total des investissements du secteur.
 
@@ -2302,7 +2220,6 @@ Le tableau ci-dessus indique les fourchettes d’investissements nécessaires su
 Il est important de souligner que le besoin en investissement n’est estimé que pour les secteurs présentant des hypothèses qu’I4CE pouvait convertir en trajectoires chiffrées d’investissement, en excluant en conséquence l’agriculture, l’industrie et nucléaire. Par conséquent, les besoins estimés dans le tableau ci-dessus sont à comparer non pas à aux investissements totaux constatés sur la période 2015-2018 du 1er budget carbone (environ 42 Md€/an) mais à un total de 31,9 Md€/an recensé en moyenne sur le périmètre sectoriel considéré.
 
 <!-- p. 85 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Ainsi, rapporté à ces 31,9Md€ annuels moyens sur la période 2015-2018, entre 15 et 18 Md€/an supplémentaires seront nécessaires pour atteindre les objectifs du 2e budget carbone, et 33 à 42 Md€/an pour respecter le 3e budget carbone, soit un doublement sur les secteurs concernés par rapport à l’effort actuel.
 
@@ -2321,7 +2238,6 @@ Le soutien financier au déploiement des énergies renouvelables figure parmi le
 − Le fonds chaleur, géré par l’ADEME depuis 2009, qui apporte un soutien financier, dans les secteurs de l’habitat collectif, du tertiaire, de l’agriculture et l’industrie, au développement de l’utilisation de la biomasse (sylvicole, agricole, biogaz…), de la géothermie (en utilisation directe ou par le biais de pompes à chaleur), du solaire thermique, des énergies de récupération, ainsi que le développement des réseaux de chaleur utilisant ces énergies. Sur la période 2009-2019, l’ADEME a engagé 2,44 Md€ pour soutenir près de 5355 opérations qui ont généré un montant d’investissement de 7,95 Md€ et une production de 2,7 millions de tep/an (environ 31,3 TWh/an)
 
 <!-- p. 86 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Part des énergies renouvelables dans la consommation finale brute d’énergie par filière, trajectoire et objectif 2020 Source : Datalab, Chiffres clés des énergies renouvelables, Edition 2020, SDES
 
@@ -2338,7 +2254,6 @@ La consommation finale brute d’énergies renouvelables en 2019 s’élève à 
 [^6]: 6 Chiffres clés des énergies renouvelables, Edition 2020, SDES.
 
 <!-- p. 87 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Les tableaux de bord trimestriels tenus par les services statistiques du Ministère de la transition écologique permettent de suivre finement l’évolution des puissances installées en termes de solaire photovoltaïque, éolien, biogaz injecté pour la production d’électricité et de biométhane injecté dans les réseaux de gaz.
 
@@ -2359,7 +2274,6 @@ Plus spécifiquement :
 − De 2016 à 2020 : le financement des charges de soutien au développement des énergies renouvelables électriques, au biométhane injecté et à l’effacement est assuré par l’État depuis le compte d’affectation spéciale « Transition énergétique » (CAS TE), qui est alimenté par des taxes sur les produits énergétiques les plus émetteurs de gaz à effet de serre : taxe intérieure de consommation sur les produits énergétiques (qui s’applique notamment aux carburants fossiles essence et diesel) et taxe intérieure de consommation sur le charbon. Le financement des charges de service public de l’énergie liées à la péréquation tarifaire avec les zones non interconnectées, à certains dispositifs sociaux, et au soutien public à la cogénération au gaz naturel, est assuré directement depuis le budget général de l’État (programme 345 « Service public de l’énergie »).
 
 <!-- p. 88 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − A partir de 2021 : l’article 89 de la loi de finances pour 2020 supprime le compte d’affectation spéciale transition énergétique à compter du 1er janvier 2021. Les dépenses jusqu’à présent exécutées sur ce CAS et financées par une fraction de la TICPE et de la TICC sont désormais à la charge du budget général. Toutes les charges de service public de l’énergie évaluées par la CRE sont réunies dans un unique programme composé de ces charges, le programme 345 « Service public de l’énergie » dans son nouveau périmètre.
 
@@ -2376,7 +2290,6 @@ Le Comité de gestion des charges de service public de l’électricité (CGCSPE
 [^7]: 7 Et 15 % de plus que les charges prévisionnelles pour l’année 2020 (7 929,9 M€) 8 https://www.cre.fr/Documents/Deliberations/Decision/evaluation-cspe-2021 9 https://www.ecologique-solidaire.gouv.fr/comite-gestion-des-charges-service-public-lelectricite 10 https://www.ecologie.gouv.fr/sites/default/files/Rapport%20annuel%20du%20CGCSPE.pdf 11 https://www.ecologie.gouv.fr/sites/default/files/Rapport%20annuel%20du%20CGCSPE%20n%C2%B02.pdf
 
 <!-- p. 89 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### Bilan
 
@@ -2395,7 +2308,6 @@ Les principales actions de maîtrise de la demande d’énergie sont :
 − Le crédit d’impôt transition énergétique (CITE) pour les travaux de rénovation énergétique du parc des bâtiments résidentiels privés (par exemple, l’isolation, la production de chauffage et d’eau chaude sanitaire, la ventilation, l’installation de borne de recharge de véhicule électrique, etc.). À compter du 1er janvier 2020, le CITE est progressivement transformé en une prime contemporaine à la réalisation des travaux, intitulée « Ma Prime Rénov’ ». À titre transitoire, le CITE est maintenu et forfaitisé pour les ménages aux revenus intermédiaires (déciles 5 à 8), afin de l’adapter aux conditions de ressources des ménages, aux économies d’énergie et à la production de chaleur renouvelable générées. Parallèlement, les ménages modestes et très modestes (déciles 1 à 4) bénéficient de « Ma Prime Rénov’ », dont le montant est au moins équivalent à celui du CITE pour une même catégorie de travaux. En 2021, les ménages aux revenus intermédiaires et supérieurs seront eux aussi basculés vers « Ma Prime Rénov’ », en remplacement du CITE ;
 
 <!-- p. 90 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − L’éco-prêt à taux zéro (éco-PTZ) destiné aux particuliers propriétaires occupants ou bailleurs pour le financement de travaux de rénovation (rénovation globale ou monogeste - voir partie fiscalité), dont l’accès a été simplifié en 2019 avec la suppression de la condition de bouquet de travaux ;
 
@@ -2416,7 +2328,6 @@ Le système d’échange de quotas d’émission de GES a débuté le 1er janvie
 Associée à la révision de la directive pour relever l’ambition du dispositif de la phase IV (2021-2030), la création d’une réserve de stabilité du marché en 2017 a permis une remontée du cours du quota passant de 5€ en septembre 2018 à 25€ en septembre 2019 Depuis, le prix a fluctué entre 25 et 30€, avec une baisse importante mais temporaire pendant la crise du Covid au printemps 2020. Les recettes des quotas vendus aux enchères sont affectées à l’ANAH dans la limite d’un plafond de 420 M€.
 
 <!-- p. 91 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Afin de ne pas superposer la taxe intérieure de consommation (TIC) et la soumission à l'ETS, une partie des entreprises soumises à l'ETS bénéficient de réductions fiscales sur la TIC (soit sur le taux plein, soit uniquement sur la composante carbone) (voir partie fiscalité).
 
@@ -2433,7 +2344,6 @@ L’intensité énergétique finale (ratio entre la consommation finale d’éne
 [^12]: 12 Données sources de SDES : Chiffres clés de l’énergie – Edition 2020 13 SDES : Chiffres clés du climat – France, Europe et Monde- Edition 2020
 
 <!-- p. 92 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### 6. Évolution de l’impact sur l’environnement de la consommation énergétique
 
@@ -2458,7 +2368,6 @@ Analyse sectorielle :
 [^14]: 14 https://www.citepa.org/fr/activites/inventaires-des-emissions/secten
 
 <!-- p. 93 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p093-t113 pages=93 -->
 - **Titre** : Émissions de CO2 dues à la combustion d’énergie (en MtCO2)
@@ -2480,7 +2389,6 @@ Analyse sectorielle :
 Kyoto, Données 2019 : estimation au 31/07/2020"
 
 <!-- p. 94 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### B. Évaluation des moyens publics et privés pour la transition (hors climat)
 
@@ -2497,7 +2405,6 @@ La dépense courante intègre notamment la consommation finale des ménages et d
 Les entreprises sont les principaux financeurs des dépenses liées à l’environnement (près de 48 %, soit 32,7 Md€) devant les ménages (27 %, soit 18,3 Md€) et les administrations publiques – État, collectivités locales, organismes publiques – (24 %, soit 16,6 Md€). La contribution financière européenne reste marginale (moins de 1 %, soit 0,6 Md€) et s’effectue principalement sous la forme de subventions dans le cadre du fonds européen agricole pour le développement rural (FEADER).
 
 <!-- p. 95 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### Répartition de la dépense liée à l'environnement en 2017
 
@@ -2558,7 +2465,6 @@ La dépense liée à l’environnement a augmenté légèrement plus vite que le
 La dépense a été plus dynamique entre 2000 et 2010 (+ 4,1 % en moyenne annuelle) ; les domaines de l’eau et celui des déchets sont ceux ayant le plus contribué à cette hausse. Depuis 2010, on observe un ralentissement de la dépense (+ 1,5 % de croissance annuelle moyenne), avec une légère baisse de 2012 à 2016 liée à la réduction des opérations de mise aux normes des installations dans le domaine de l’eau. En 2017, un changement de tendance semble s’amorcer.
 
 <!-- p. 96 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Évolution de la dépense totale liée à l'environnement et du PIB de 2000 à 2017
 
@@ -2598,7 +2504,6 @@ Source : SDES, compte satellite de l'environnement, 2019.
 Les entreprises sont les premiers financeurs de la dépense liée à l’environnement (32,7 Md€ soit 48 %), suivies des ménages (18,3 Md€ soit 27 %) et des administrations publiques (16,7 Md€ soit 24 %). Leurs parts respectives demeurent globalement stables sur la période. Les dépenses de gestion des déchets participent majoritairement à l’augmentation des dépenses globales sur la période ; l’adduction en eau potable et la gestion des eaux usées également mais dans une moindre mesure.
 
 <!-- p. 97 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Évolution de la dépense liée à l'environnement par agent financeur entre 2000 et 2017
 
@@ -2658,7 +2563,6 @@ Note : données  2016 semi-définitives et données 2017 provisoires.
 Source : SDES, compte satellite de l'environnement 20198.
 
 <!-- p. 98 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 La dépense liée à l’environnement recouvre la dépense d’investissement (14,1 Md€), qui représente 21 % de la dépense totale, et la dépense courante (54,1 Md€), 79 % du total.
 
@@ -2669,7 +2573,6 @@ Sur les trois domaines environnementaux représentant la majorité des dépenses
 La dépense en capital (ou investissement) comprend les dépenses consacrées aux acquisitions de terrains, à la construction d’ouvrages spécifiques, à la rénovation ou à l’achat de gros équipements, en vue de produire des biens et services favorables à l’environnement.
 
 <!-- p. 99 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Évolution de la dépense
 
@@ -2723,7 +2626,6 @@ Note : données  2016 semi-définitives et données 2017 provisoires.
 Source : SDES, compte satellite de l'environnement 2019.
 
 <!-- p. 100 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 14,1 Md€ ont été investis en 2017 dans des actions liées à l’environnement. Les administrations publiques15 sont les principaux financeurs de ces dépenses, en particulier les collectivités locales qui en financent 52 %. Ces investissements se concentrent notamment dans les secteurs des eaux usées, de l’eau potable et des déchets qui nécessitent de lourds investissements. Le ralentissement observé depuis 2012 sur la composante de gestion des eaux usées s’explique en partie par l’aboutissement des actions de mise aux normes des stations d’épurations urbaines. Le maintien des investissements à un niveau relativement élevé dans le domaine des déchets a permis notamment le financement de centres de compostage et de tri et d’équipements pour améliorer le taux de valorisation des déchets16. La forte progression des dépenses en matière de protection de la biodiversité et des paysages (+ 29 % entre 2010 et 2017 s’explique par la mobilisation des Agences de l’eau en matière de restauration des milieux aquatiques, dans le cadre des objectifs de leur 10ème programme (2013-2018). Les agences de l’eau accompagnent notamment les collectivités locales et les entreprises à la mise en œuvre d'opérations de restauration de la continuité écologique, hydrologique et sédimentaire à travers, par exemple, l'acquisition ou la restauration de zones humides, de tourbières ou de cours d'eau.
 
@@ -2738,7 +2640,6 @@ La dépense courante mesure les dépenses effectuées par les acteurs économiqu
 [^15]: 15 Administrations publiques centrales (APUC, soit l’État et les organismes divers d’administration centrale) et administrations publiques locales (APUL). 16 Ademe (2017), « Déchets - chiffres clés ».
 
 <!-- p. 101 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Évolution de la dépense courante liée à l'environnement par agent financeur entre 2010 et 2017
 
@@ -2794,7 +2695,6 @@ Note : données  2016 semi-définitives et données 2017 provisoires.
 Source : SDES, compte satellite de l'environnement 2019.
 
 <!-- p. 102 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 La dépense courante représente la majorité de la dépense liée à l'environnement (54,1 Md€). Les entreprises sont les principaux financeurs de cette dépense. Elle se concentre principalement sur les factures d’eau (distribution d’eau et traitement des eaux usées) et les coûts de gestion des déchets (collecte et traitement). Certaines entreprises assurent elle-même une gestion interne de leurs déchets, mais la majorité fait appel à des prestataires spécialisés pour assurer le service de collecte et traitement des déchets.
 
@@ -2805,7 +2705,6 @@ Les ménages participent également largement à la dépense courante liée à l
 Les administrations publiques concourent au financement de la dépense courante principalement par l’intermédiaire des dépenses d’administration générale (charges de personnel, formations, gestion et appui aux décisions…) et de diverses formes de subventions, notamment en matière de protection de la biodiversité. Ces dépenses sont stables sur la période.
 
 <!-- p. 103 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Précisions méthodologiques
 
@@ -2822,7 +2721,6 @@ Les données utilisées pour calculer la dépense des administrations publiques 
 Des réflexions européennes visent actuellement à améliorer la comparabilité des données entre les États-membres et pourraient conduire à des changements méthodologiques et de périmètres. Ces changements concernent, notamment, la prise en compte des véhicules électriques (CEPA 1), les domaines de la récupération (CReMa 14), la gestion durable de l’eau (CReMa 10) et l’intégration de la production des énergies renouvelables dans le champ de la dépense liées à l’environnement.
 
 <!-- p. 104 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 # Partie III : La fiscalité environnementale
 
@@ -2841,7 +2739,6 @@ Exemple : la taxe sur les véhicules de société frappe la détention où l’u
 [^17]: 17 Voir, par exemple, la décision n° 07-555 DC du 16 août 2007 (cons. 3 et 20).
 
 <!-- p. 105 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Ainsi, afin de faciliter l’élaboration et la mise en œuvre des stratégies définies par les pouvoirs publics, le présent rapport a pour objet d’exposer de manière objective les outils dont ils disposent, notamment fiscaux, et leurs contraintes propres. Dans cette optique, la présente partie III expose, comme prévu au point c du 6° du I de l’article 179 susmentionné :
 
@@ -2854,7 +2751,6 @@ Ces éléments, s’ils constituent un récapitulatif utile à une prise de déc
 [^18]: 18 Décision n° 13-685 DC du 29 décembre 2013 (cons. 51). 19 Voir par exemple la décision n° 2013-666 DC du 11 avril 2013. 20 Voir par exemple la décision 11-644 DC du 28 décembre 2011, par laquelle le Conseil Constitutionnel a conclu à l’absence du caractère comportemental de la taxe sur les boissons sucrées du seul fait de la décision d’adopter en parallèle un autre impôt sur les boissons comprenant des édulcorants. 21 Tel est le cas, par exemple, lorsqu’un bonus-malus sur l’électricité vise à l’objectif de maîtrise des coûts de production et de distribution des énergies de réseau ne s’applique qu’aux consommations domestiques, à l’exclusion des consommations domestiques (vor décision n° 2013-666 DC susmentionnées).
 
 <!-- p. 106 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### B. Les ressources publiques à caractère environnemental
 
@@ -2869,7 +2765,6 @@ En conséquence, les montants des recettes publiques à caractère environnement
 [^22]: 22 Les régimes dérogatoires d’un impôt donné, y compris ceux qui sont qualifiés de dépenses fiscales, ne sont pas pris en compte pour le qualifier.
 
 <!-- p. 107 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Exemple : une taxe générale sur la consommation dont le montant est proportionnel au prix des biens vendus, comme la TVA, ne constitue pas une ressource environnementale. Une taxe particulière assise sur les revenus tirés des services numériques ne constitue pas non plus une ressource environnementale. En revanche, constituent une ressource environnementale :
 
@@ -2890,7 +2785,6 @@ Il en résulte que la qualification de ressource environnementale ne préjuge pa
 [^23]: 23 Par exemple les péages des autoroutes non concédés. 24 Le montant des redevances pour service rendu ne peut d’ailleurs intégrer les coûts liés aux impacts qui ne se rattachent pas directement au service rendu à l’usager, ce qui exclut, sauf rares exceptions, les coûts des impacts sur l’environnement. 25 Un impôt ayant des impacts positifs sur le climat peut avoir des impacts négatifs en termes d’émission de polluant.
 
 <!-- p. 108 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Exemple : les grands impôts d’État généralistes (taxe sur la valeur ajoutée, droits de douanes, impôts sur les sociétés, impôts sur le revenu) ont un impact sur l’environnement dès lors qu’ils ont un effet sur l’économie et que certaines de leurs modalités peuvent être adaptées pour favoriser certains comportements26. En revanche, une taxe fixe à 12 € sur la délivrance d’un certificat d’immatriculation aura probablement un impact négligeable mais relèvera des ressources environnementales. De même, des taxes qui frappent des biens ou services pouvant être considérés comme à encourager et donc susceptibles d’être contre-productives sur le plan des incitations, comme une taxe sur les entreprises ferroviaires ou des taxes sur les moyens de production d’électricité à partir d’énergie renouvelable, relèveront des ressources environnementales.
 
@@ -2907,7 +2801,6 @@ Comme vu infra, les ressources publiques environnementales atteindraient 64,85 M
 [^26]: 26 Taux réduit, ou réfaction de base imposable, pour certains produits ou activités favorables à l’environnement. 27 Une taxe frappant la consommation nationale d’un produit ne peut toutefois être affectée spécifiquement à la production nationale de produits similaires favorables à l’environnement au risque de constituer une taxe équivalente à un droit de douane ou une imposition discriminatoire proscrite par le droit européen.
 
 <!-- p. 109 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Le règlement UE n° 691/2011 du Parlement européen et du Conseil européen du 6 juillet 2011 relatif aux comptes économiques européens de l’environnement définit une « taxe environnementale » comme une taxe :
 
@@ -2928,7 +2821,6 @@ La définition des ressources publiques environnementales relève de la même ap
 -Elle inclut des taxes liées à l’extraction de ressources minérales ou fossiles, ou des taxes en rapport avec l’occupation du sols ou les changements d’usages, qu’Eurostat recommande de ne pas inclure pour les comparaisons internationales mais qui peuvent être pertinentes sur le plan national.
 
 <!-- p. 110 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### 2. Liste des ressources publiques à caractère environnemental
 
@@ -3060,10 +2952,8 @@ Liste des taxes environnementales
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- p. 117 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p117-t086 pages=117 -->
 - **Titre** : Exemples d’autres ressources publiques environnementales (non exhaustif)
@@ -3084,7 +2974,6 @@ Liste des taxes environnementales
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ### C. Les impacts de la fiscalité environnementale sur les acteurs économiques
 
@@ -3113,7 +3002,6 @@ depuis en dehors de la méthode de la « hausse de composante carbone » (TIC ho
 [^28]: 28 Source : données DGDDI, retraitements CGDD. 29 La taxe intérieure de consommation sur le charbon (TICC) n’est pas prise en compte car les montants en jeu sont négligeables devant ceux de la TICPE (produits énergétiques) et de la TICGN (gaz naturel). 30 Dans toute cette partie B (ménages et entreprises), on utilise par souci de lisibilité l’abréviation « CC » pour désigner le mécanisme de hausse des tarifs des TIC en lien avec les émissions moyennes de CO2 des produits taxés, introduit en LFI 2014.
 
 <!-- p. 119 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − des autres taxes intérieures de consommation sur des produits énergétiques ou sur l’électricité ici principalement la TICFE et les TLCFE (taxes intérieures de consommation et taxes locales de consommation sur l’électricité).
 
@@ -3151,7 +3039,6 @@ Ces montants moyens cachent d’importantes disparités selon les caractéristiq
 [^31]: 31 La taxe incitative relative à l’incorporation des biocarburants, issue de la refonte de la « TGAP carburants » en 2019, qui est une taxe additionnelle à la TICPE, n’est pas prise en compte dans les chiffrages présentés. Son rendement budgétaire est négligeable (moins de 900 000 € de recettes en 2018) comparé à celui de la TICPE mais ses impacts sur le prix de carburant et l’incorporation d’énergie renouvelable sont importants. 32 Sauf mention contraire, tous les montants indiqués sont hors TVA, qui est appliquée sur la part « hors taxes » de la facture et donc, lorsqu’elles ont été répercutées, sur les taxes énergétiques, mais qui n’est pas une taxe environnementale. 33 Une fiscalité plus élevée pour les carburants que pour les énergies du logement peut être justifiée sur le plan économique car les externalités en jeu sont plus nombreuses dans le cas du trafic routier que dans le cas du chauffage : en plus des émissions de CO2 et de la pollution de l’air, le trafic routier est source de congestion, de bruit, d’accidents et d’usure des infrastructures.
 
 <!-- p. 120 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### La fiscalité énergétique selon les revenus des ménages en 2019
 
@@ -3160,7 +3047,6 @@ En 2019, les 20 % des ménages les plus modestes (ménages du premier quintile d
 En effet, plus les ménages sont aisés, plus ils sont équipés en véhicules et plus leurs logements sont spacieux, donc plus leurs factures énergétiques sont élevées en €, et les montants de fiscalité énergétique qu’ils acquittent également. En revanche, rapporté à leur revenu, l’effort budgétaire est au contraire plus élevé pour les ménages les plus modestes, en termes de fiscalité énergétique comme en termes de facture, et ceci même après prise en compte du fait que la majorité d’entre eux bénéficient du chèque énergie.
 
 <!-- p. 121 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Graphique n°1 : Montants de fiscalité énergétique supportés par les ménages en 2019, selon leur
 
@@ -3171,7 +3057,6 @@ Note : les ménages sont ordonnés selon leur revenu total par unité de consomm
 Lecture : les ménages du premier quintile de revenu total par UC paient en moyenne 700 € par an de fiscalité énergétique en 2019, dont 140 € au titre des « hausses de composante carbone » intervenues depuis 2014, 415 € de TIC au titre de la fraction résiduelle du tarif, et 145 € de fiscalité sur l’électricité.
 
 <!-- p. 122 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Graphique n°2 : Taux d’effort de la fiscalité énergétique des ménages en 2019, selon leur revenu
 
@@ -3195,7 +3080,6 @@ ménages les plus modestes en termes de revenu total par UC (premier quintile) e
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### La fiscalité énergétique selon la zone d’habitation des ménages en 2019
 
@@ -3206,7 +3090,6 @@ En effet, plus la zone d’habitation est rurale, plus les ménages se déplacen
 [^34]: 34 La zone d’habitation est ici étudiée selon la notion de taille d’unité urbaine. La notion d’unité urbaine repose sur la continuité du bâti : on appelle unité urbaine une commune ou un ensemble de communes présentant une zone de bâti continue (pas de coupure de plus de 200 mètres entre deux constructions) et qui compte au moins 2 000 habitants. L’unité urbaine de Paris correspond à ce qu’on appelle communément l’agglomération parisienne, bien plus larqe que Paris intra-muros, regroupant 412 communes et près de 10 millions d’habitants. 35 Pour des analyses plus détaillées sur les disparités, se reporter à « La fiscalité environnementale au défi de l’urgence climatique », Conseil des prélèvements obligatoires, septembre 2019, et rapport particulier n°5 « Les effets économiques de la fiscalité environnementale sur les ménages et les entreprises ».
 
 <!-- p. 124 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Graphique n°3 : Montants de fiscalité énergétique supportés par les ménages en 2019, selon leur
 
@@ -3215,7 +3098,6 @@ zone d’habitation
 Lecture : les ménages des communes rurales paient en moyenne 1 160 € par an de fiscalité énergétique en 2019, dont 220 € de « hausse de composante carbone », 735 € de TIC hors « hausse de composante carbone », et 210 € de fiscalité sur l’électricité.
 
 <!-- p. 125 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Graphique n°4 : Taux d’effort de la fiscalité énergétique des ménages en 2019, selon leur zone
 
@@ -3228,7 +3110,6 @@ Les montants moyens de TIC (y compris la « hausse de la composante carbone » i
 En effet, les ménages en zone rurale payent en moyenne plus de TIC sur les carburants que les ménages en zone urbaine du fait des distances plus élevées parcourues avec un véhicule motorisé. En revanche, la fiscalité des énergies du logement joue peu dans les différences de montants moyens de TIC acquittés sur les consommations de produits énergétiques du logement (fioul et gaz de réseau) entre les zones d’unités urbaines de tailles différentes : les ménages vivant en commune rurale sont certes plus souvent consommateurs de fioul que les autres (23,4 % d’entre eux utilisent cette énergie pour le chauffage de leur logement contre 11,0 % en moyenne), mais les ménages des unités urbaines disposent nettement plus souvent du gaz de réseau (par exemple, 52,6 % des ménages des unités urbaines de 20 000 à 200 000 habitants se chauffent au gaz contre 7,6 % des ménages vivant en commune rurale).
 
 <!-- p. 126 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p126-t131 pages=126 -->
 - **Titre** : Tableau n°3 : Montants moyens de TIC sur les énergies (hors électricité) supportés par les ménages en 2019 selon leur zone d’habitation (en €)
@@ -3246,14 +3127,12 @@ En effet, les ménages en zone rurale payent en moyenne plus de TIC sur les carb
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Méthodologie des estimations présentées
 
 Les résultats sont estimés par le CGDD à l’aide du modèle de microsimulation Prometheus, qui mobilise des données de l’Insee (enquête nationale Logement, Recensement de la population, Comptes nationaux, enquêtes Revenus fiscaux et sociaux), du ministère de la Transition Écologique et Solidaire (enquête nationale Transports et Déplacements, compte du Logement, comptes des Transports, bilan énergétique de la France, base de données sur les prix des énergies de la DGEC et du SDES, enquête semestrielle sur la transparence des prix du gaz et de l’électricité en Europe) et du Centre d’études et de recherches économiques sur l’énergie (Ceren). Le champ est celui des ménages ordinaires vivant en France métropolitaine. Les dépenses d’énergie du logement sont celles des résidences principales des ménages, les dépenses de carburants sont celles des ménages et des entrepreneurs individuels. Les prix des énergies (pour le calcul de la facture et de la TVA) sont les prix moyens observés sur l’année 2019. La fiscalité est celle en vigueur en 2019. Les montants de taxes payés par les ménages sont estimés en appliquant les taux ou tarifs en vigueur aux consommations d’énergies. Les « hausses de la composante carbone » intervenues depuis 2014 sont estimées de même, à partir du contenu en CO2 des énergies et du niveau de la composante carbone en €/tCO2. Les consommations d’énergies estimées correspondent (derniers chiffres disponibles) aux consommations d’énergies du logement et au parc de logement et chauffage de 2018, à la mobilité, aux consommations unitaires des véhicules ainsi qu’au parc de véhicules de 2018. Les consommations d’énergie du logement sont corrigées de la météo : consommations à météo « normale ». Les revenus estimés sont ceux de l’année 2019. Lorsque l’on étudie les résultats selon les revenus des ménages, les revenus pris en compte intègrent l’ensemble des revenus et prestations perçues par les ménages (revenu total), avant la redistribution opérée par les prélèvements directs (non disponibles dans les données utilisées). Par ailleurs, les ménages dont les revenus déclarés sont négatifs ainsi que les ménages étudiants sont exclus des analyses selon le revenu (Prometheus ne permet pas d’apprécier le niveau de revenu des étudiants car on ne connaît pas les transferts de ressources en provenance de la famille par exemple). La prise en compte de ces données plus récentes peut expliquer les légères différences de résultats par rapport à ceux présentés l’an dernier dans le jaune « Financement de la transition énergétique », qui étaient fondés sur des données plus anciennes (consommations 2017, revenus 2018).
 
 <!-- p. 128 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### 1.2 Le chèque énergie en 2019
 
@@ -3280,7 +3159,6 @@ En terme d’utilisation, le chèque énergie se trouve majoritairement utilisé
 [^36]: 36 À partir de la déclaration d’impôt sur les revenus de l’année N-2, même en cas de revenus faibles ou nuls. Il est en outre nécessaire d’habiter dans un logement imposable à la taxe d’habitation, même si le bénéficiaire en est exonéré.
 
 <!-- p. 129 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 La quasi-totalité des ménages des deux premiers déciles de RFR par UC sont éligibles au dispositif. Les montants les plus élevés sont destinés aux ménages les modestes. Les montants pour les ménages du premier décile s’étendent de 98 à 277 €, avec un montant moyen de 220 € par ménage (graphique 6). Les ménages du deuxième décile se voient attribuer des montants de chèques moins élevés, s’étalant de 48 à 126 €, pour une valeur moyenne de 63 euros.
 
@@ -3315,7 +3193,6 @@ Source : données ASP, calculs DGEC ; champ : foyers fiscaux assujettis à la ta
 Les taux d’utilisation du chèque par montant sont compris entre 72 % (pour le chèque le moins élevé, de 48 euros) et 87% (pour le chèque de 202 euros), et sont donc plutôt croissants avec le montant du chèque. Les taux d’utilisation du chèque sont décroissants avec le décile de revenu (graphique 7). Ce taux est de 84 % pour le premier décile, et de 10 points de moins pour le deuxième.
 
 <!-- p. 130 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ###### Graphique n°6 : Taux d’utilisation du chèque énergie
 
@@ -3356,7 +3233,6 @@ Initialement mise en place en 2015, cette mesure venait compléter le dispositif
 Le bilan financier de la prime à la conversion pour 2019 est dressé dans le tableau 5 : nombre de primes accordées en 2019, montant correspondant au paiement de ces primes, investissement total des bénéficiaires (la somme des coûts d’achat des véhicules), ainsi que le reste à charge (coûts d’achat nets des primes accordées).
 
 <!-- p. 131 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p131-t117 pages=131 -->
 - **Titre** : Tableau n°5 : Bilan financier de la prime à la conversion pour les véhicules particuliers
@@ -3391,7 +3267,6 @@ Les bénéficiaires de la prime à conversion sont très majoritairement des mé
 Avec la prime à la conversion, les ménages achètent majoritairement des véhicules d’occasion (68 %) (Tableau n°7), qui sont en moyenne moins cher (de 5 000 euros) que les véhicules neufs achetés également dans le cadre de ce dispositif. L’achat de véhicules électriques est de l’ordre de 2 %.
 
 <!-- p. 132 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p132-t117 pages=132 -->
 - **Titre** : Tableau n°7 : Caractéristiques des véhicules achetés grâce à la prime à la conversion
@@ -3421,7 +3296,6 @@ Les bénéficiaires de la prime à la conversion mettent au rebut majoritairemen
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### Encadré : méthodologie des estimations présentées
 
@@ -3438,7 +3312,6 @@ Le coût total des travaux de rénovation supporté par ces foyers est de 5,161 
 Le groupe de gestes le plus fréquemment déclaré est celui de l'isolation thermique. Il représente 59 % du nombre total de gestes et 60 % du montant total du coût des travaux. Les deux groupes suivants, équipements de production d'énergie utilisant une source d'énergie renouvelable et économies d'énergie, sont proches en nombre de gestes : ils représentent respectivement 20 % et 19 % du nombre de gestes.
 
 <!-- p. 134 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p134-t131 pages=134 -->
 - **Titre** : Tableau n°9 : Répartition du nombre de gestes, des dépenses en travaux et du coût moyen par geste selon le type de geste
@@ -3457,7 +3330,6 @@ Les impacts environnementaux du CITE ont été analysés en détail dans l’év
 37 Etude d’impact du crédit d’impôt pour la transition énergétique, CGDD, novembre 2018 (https://www.aft.gouv.fr/files/medias-aft/3_Dette/3.2_OATMLT/3.2.2_OATVerte/FR_rapport%20d'impact%20CITE.pdf).
 
 <!-- p. 135 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p135-t131 pages=135 -->
 - **Titre** : Tableau n°10 : Répartition du nombre de foyers, de gestes et des dépenses en travaux selon le quintile de revenus des foyers par unité de consommation
@@ -3471,7 +3343,6 @@ Les impacts environnementaux du CITE ont été analysés en détail dans l’év
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 ##### 1.5 La fiscalité hors énergie acquittée par les ménages
 
@@ -3502,7 +3373,6 @@ Cependant, par rapport aux ménages, il existe deux spécificités dans la tarif
 [^38]: 38 Les autres usages des produits énergétiques, notamment dans les secteurs de la métallurgie, pour les besoins des procédés de réduction chimique ou de la production de produits minéraux non métalliques ne sont pas dans le champ de ces taxes. De même, les produits énergétiques utilisés pour la production de produits énergétiques ou d’énergies ne sont pas taxés pour éviter toute taxation multiple le long de la chaîne de valeur.
 
 <!-- p. 137 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 − L’existence du système communautaire d’échange de quotas d’émission (SEQE), destiné à limiter les émissions de CO2 au niveau européen. Les secteurs concernés sont les suivants : électricité et chaleur, raffineries, acier, fer, ciment et chaux, verre, céramique, pâte à papier, aviation, métaux ferreux et non ferreux, aluminium de première fusion et d’affinage, et certaines industries chimiques39. Ces quotas sont attribués aux enchères ou gratuitement. Les allocations gratuites concernent l'aviation et l'industrie, qui bénéficient de ces allocations respectivement à hauteur de 50% et 90% de leurs besoins dans les années récentes.
 
@@ -3515,7 +3385,6 @@ Dans ce cadre méthodologique défini par l’OCDE, une tonne de CO2 émise par 
 [^39]: 39 Acide nitrique, acide adipique, acide glyoxylique, ammoniac, poussière de soude, hydrogène et produits pétrochimiques. 40 TICPE, TICC et TICGN. 41 La taxe incitative à l’incorporation des biocarburants (TIRIB), qui est une TIC additionnelle à la TICPE, mais qui n’a pas vocation à produire des recettes (moins de 900 000 € de recettes en 2018), n’a pas été prise en compte. Cette tarification effective n’inclut pas non plus par définition les taxes qui sont indépendantes de la quantité de produits consommées (ex : malus CO2, taxe sur les véhicules de société…). 42 Dequiedt, B., « La tarification des émissions de CO2 en France », Théma Analyse, Commissariat général au développement durable, juillet 2020.
 
 <!-- p. 138 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p138-t118 pages=138 -->
 - **Titre** : Tableau n°11 : tarification effective du CO2 pour les entreprises et administrations en 2019
@@ -3550,7 +3419,6 @@ Dans ce cadre méthodologique défini par l’OCDE, une tonne de CO2 émise par 
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### Les TIC sur les produits énergétiques (TICPE, TICGN et TICC, hors TIRIB) supportées par l’industrie
 
@@ -3582,7 +3450,6 @@ Pour les secteurs considérés, ces ratios des montants de TIC (TICPE, TICGN et 
 [^43]: 43 Les régimes fiscaux sont ceux de 2019. Les consommations de produits énergétiques sont celles de 2017, et sont issues de l’enquête EACEI. Les tarifs sont estimés à partir du code des douanes notamment. Les valeurs ajoutées et les chiffres d’affaires sont ceux de 2017, et sont issus de la base ESANE.
 
 <!-- p. 140 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 0,34%. Pour ce même secteur, le ratio du montant de TIC acquitté, nets des remboursements, sur le chiffre d’affaires s’élève à 0,07%.
 
@@ -3595,7 +3462,6 @@ Les entreprises et administrations supportent également des taxes spécifiques 
 Par rapport aux ménages, il existe pour les entreprises des exemptions et des tarifs réduits. Le tableau 13 permet de visualiser la répartition de la consommation d’électricité par niveau de tarif appliqué. Le taux plein de 22,5 €/MWh de TICFE est acquitté pour 57,52 % de l’électricité consommée par les entreprises et administrations en France. Le reste de l’assiette de consommation se répartit entre les régimes d’exemption de taxation de l’électricité qui, de manière regroupée, représentent 14,13% de la consommation, et les tarifs réduits qui représentent 28,34% de la consommation.
 
 <!-- p. 141 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 <!-- tableau id=p141-t117 pages=141 -->
 - **Titre** : Tableau n°13 : taxation de l’électricité pour les entreprises et administrations en 2019
@@ -3625,7 +3491,6 @@ Par rapport aux ménages, il existe pour les entreprises des exemptions et des t
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 #### La TICFE supportée dans l’industrie
 
@@ -3653,7 +3518,6 @@ Pour les secteurs considérés, ces ratios des montants de TICFE sur le chiffre 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: Rapport sur l’impact environnemental du budget de l’État – septembre 2020 -->
 
 Lecture : Pour le secteur de la fabrication de denrées alimentaires, de boissons et de produits à base de tabac, le ratio du montant de TICFE acquitté, net des remboursements, sur la valeur ajoutée s’élève à 0,61%. Pour ce même secteur, le ratio du montant de TIC acquitté, nets des remboursements, sur le chiffre d’affaires s’élève à 0,12%.
 

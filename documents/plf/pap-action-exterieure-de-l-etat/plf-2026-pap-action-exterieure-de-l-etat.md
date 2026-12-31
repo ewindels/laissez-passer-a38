@@ -136,7 +136,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Action extérieure de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique de la mission
 
@@ -169,7 +168,6 @@ Cet élan de transformation s’inscrit dans la continuité des priorités fixé
 Dans le détail, trois programmes budgétaires concourent, à hauteur de 54 % des crédits du ministère, à la mise en œuvre des priorités de la mission « Action extérieure de l’État » :
 
 <!-- p. 9 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 9 -->
 
 - Programme 105 « Action de la France en Europe et dans le monde » : les moyens du programme représentent 77 % des crédits de la mission, en incluant la masse salariale. Le programme 105 regroupe les moyens de l’action diplomatique de la France, en particulier les crédits de fonctionnement, en administration centrale comme à l’étranger, et les crédits d’intervention pour les contributions financières aux organisations internationales et la coopération de sécurité et de défense ;
 
@@ -209,7 +207,6 @@ Sous-indicateur 1.1.2 « Effectifs totaux des fonctionnaires internationaux fran
 ##### Sous-indicateur 1.1.1. « Évolution des mandats des opérations de maintien de la paix (OMP) »
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLF – PAP – Budget général / Budget annexe -->
 
 La cible 2026 est tributaire de l’évolution de la situation internationale, volatile pour certaines OMP, principalement la FINUL et la MONUSCO qui sont en période de transition. La poursuite de la baisse des effectifs de la MONUSCO pourra par exemple être suspendue si un accord de cessez-le-feu était signé entre la République démocratique du Congo et le Mouvement du 23 mars, ouvrant la voie à un rôle de surveillance renforcée de la Mission, et donc à une hausse du nombre de personnels déployés. A moyen terme, il conviendra de considérer les éventuelles conséquences de la mise en œuvre de la résolution 2719 du Conseil de Sécurité qui acte, pour les opérations africaines de paix déterminées, une prise en compte financière à 75 % sur les contributions obligatoires des pays membres des Nations Unies. La baisse globale des budgets des OMP, adoptée fin juin 2025 au moment des négociations budgétaires pour les budgets 2025-2026, est susceptible de faire évoluer les mandats.
 
@@ -251,7 +248,6 @@ Direction des Français de l’étranger et de l’administration consulaire (DF
 (4) : donnée extraite des applications réseau mondial (RMV) et France Visas
 
 <!-- p. 11 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 11 -->
 
 Méthode de calcul :
 
@@ -286,7 +282,6 @@ Le délai moyen de délivrance des visas de court séjour correspond à la moyen
 Ce délai est mesuré entre la date de dépôt de la demande auprès du poste diplomatique et consulaire ou auprès d’un prestataire de service (si externalisation) et la date d’édition de la vignette visa ou de la notification du refus.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLF – PAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -349,10 +344,8 @@ Ce délai est mesuré entre la date de dépôt de la demande auprès du poste di
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLF – PAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE POUR 2025, 2026, 2027 ET 2028
 
@@ -410,7 +403,6 @@ Ce délai est mesuré entre la date de dépôt de la demande auprès du poste di
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 15 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2025
 
@@ -449,7 +441,6 @@ Ce délai est mesuré entre la date de dépôt de la demande auprès du poste di
 # PROGRAMME 105 : Action de la France en Europe et dans le monde
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -478,7 +469,6 @@ Le programme 105 regroupe les moyens de l’action diplomatique de la France en 
 - à des organisations œuvrant pour les droits de l’Homme, la paix, la sécurité et la coopération (Conseil de l’Europe, OTAN, OCDE, OSCE, Institut du monde arabe, Facilité européenne pour la paix…).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 19 -->
 
 ##### 3 - « Assurer un service diplomatique efficient et de qualité » : le MEAE poursuivra en 2026 la mise en œuvre de l’Agenda de la transformation, initié depuis 2023 à la suite des États généraux de la diplomatie, en concentrant ses efforts sur :
 
@@ -519,7 +509,6 @@ Enfin, les moyens de la direction du protocole (35,2 M€) contribueront à conf
 ##### INDICATEUR 3.4 : Poursuivre les efforts en faveur de l'égalité femme/homme
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -542,7 +531,6 @@ Le CDCS organise également une réponse téléphonique pour aider et/ou localis
 - 18 secondes lors du séisme au Vanuatu.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 21 -->
 
 #### INDICATEUR
 
@@ -583,7 +571,6 @@ En Amérique latine, la DCSD mène une coopération sur des compétences à fort
 La principale modalité d’action de la DCSD consiste en la formation de stagiaires étrangers dans les domaines de la défense, de la sécurité intérieure et de la protection civile, en France (Écoles des ministères des Armées et de l’Intérieur) et à l’étranger (ENVR). La cible 2025 de 5 130 € (52,5 € selon indicateur 2026) est susceptible d’évoluer en fonction des décisions liées aux contraintes budgétaires. Les prévisions 2026, 2027 et 2028 sont réalisées sur la base de taux d’inflation annuels stables (+3 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLF – PAP – Budget général / Budget annexe -->
 
 ##### 1.1.3 « Part de femmes participants aux formations »
 
@@ -628,7 +615,6 @@ Le nombre de pages vues devrait se stabiliser autour de 22 millions en 2025, pou
 Cet objectif est essentiel pour la plupart des cellules de crise : il consiste à localiser les personnes dont les proches sont sans nouvelles. La cible pour 2025 et les années à venir demeurent d’approcher le plus possible d’un objectif de 100 %. La valeur retenue de 95 % représente la marge d’erreur toujours possible pour des crises dont la durée peut parfois s’allonger dans le temps.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 23 -->
 
 En 2025, les cellules de crise ouvertes ont concerné la mise en sécurité des ressortissants français en Iran et Israël, (seuls les ressortissants volontaires à l’évacuation se manifestaient) et la mise en œuvre d’opération de sortie de la bande de Gaza (bénéficiaires identifiés en amont).
 
@@ -673,7 +659,6 @@ Sous-indicateur 1.3.3 « Nombre de prises de paroles de diplomates à l’appui 
 L’évolution enregistrée en 2025 (+5,8 %) est inférieure à la prévision initiale (+11,4 %), principalement en raison d’un contexte de croissance plus modérée sur les réseaux sociaux traditionnels (X, Facebook…). Pour 2026, nous retenons un objectif de progression plus réaliste (entre 8 et 10 %), en tenant compte des performances observées et des perspectives à court terme.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLF – PAP – Budget général / Budget annexe -->
 
 Nous anticipons une dynamique positive sur 2026 grâce à l’ouverture, il y a peu, de deux nouvelles plateformes : un compte Instagram en anglais et un compte TikTok @francediplo, qui devraient contribuer à élargir notre audience, notamment auprès des publics internationaux et des jeunes générations.
 
@@ -716,7 +701,6 @@ Les échéances suivantes sont prévues en 2026 :
 ###### AXE 2 : LES PRINCIPALES REFORMES APPORTEES AU FONCTIONNEMENT ET A L’ARCHITECTURE DES ORGANISATIONS INTERNATIONALES (OI)
 
 <!-- p. 25 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 25 -->
 
 La France compte parmi les États les plus investis pour améliorer le fonctionnement, la transparence, l’efficacité et l’efficience des OI.
 
@@ -763,7 +747,6 @@ Sous-indicateur 2.2.1 « Nombre de dossiers préparés dans le cadre des échéa
 Sous-indicateur 2.2.2 « Nombre de dossiers préparés dans le cadre des échanges bilatéraux » = Est comptabilisé comme un dossier toute fiche, note d’analyse ou de proposition rédigée en prévision ou en suivi d’un entretien bilatéral ou d’une visite bilatérale, ainsi que les dossiers d’agrément pour les ambassadeurs, les correspondances avec les élus et les questions parlementaires, ou encore les dossiers préparés pour des échéances interministérielles.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLF – PAP – Budget général / Budget annexe -->
 
 Sous-indicateur 2.2.3 « Nombre de dossiers préparés dans le cadre des échanges transfrontaliers » = Est comptabilisé comme un dossier toute note d’analyse et de proposition rédigée principalement par l’Ambassadeur pour les commissions intergouvernementales, la coopération et les questions transfrontalières.
 
@@ -782,7 +765,6 @@ Dans le contexte de l’élargissement, de la réforme de l’UE et des transfor
 L’Ambassadeur pour les commissions intergouvernementales, la coopération et les questions transfrontalières, dont l’action est conduite en lien étroit avec la DUE, préside la délégation française dans 7 commissions intergouvernementales : France-Italie (CIG du Tunnel du Mont-Blanc et du Tunnel routier du Fréjus), France-Espagne (CIG du Tunnel routier du Somport et des Pyrénées), France-Allemagne-Luxembourg (CIG de la commission de la Moselle internationale), France-Allemagne-Suisse (CIG du Rhin Supérieur), France-Suisse (dialogue frontalier). Il représente également le MEAE dans d’autres commissions (CIG pour l’amélioration des liaisons franco-italiennes dans les Alpes du Sud, Comité de Coopération Transfrontalière du traité d’Aix-La-Chapelle). La DUE est également directement impliquée dans des négociations et dans différentes Commissions. L’Ambassadeur participe également à des conférences et groupes de travail extérieurs, à l’invitation de la Mission Opérationnelle Transfrontalière, d’universités, etc. Dans le cadre de ces différentes enceintes de travail, couvrant une activité très diversifiée (analyses juridiques, rédaction de textes, dossiers interministériels, coopérations avec les parlementaires), le nombre de dossiers traités par l’Ambassadeur et par la DUE est estimé à 20.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 27 -->
 
 #### INDICATEUR
 
@@ -838,7 +820,6 @@ Sous-indicateur 2.3.1 « Rang de la France dans le classement des organisations 
 Sous-indicateur 2.3.2 « Montant des contributions volontaires versées par le MEAE aux organisations internationales » = Somme des contributions volontaires versées par le MEAE aux organisations internationales sur les programmes 105 et 209.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -875,7 +856,6 @@ Précisions méthodologiques
 Source des données  : Direction des immeubles et de la logistique, Direction des affaires financières
 
 <!-- p. 29 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 29 -->
 
 Mode de calcul :
 
@@ -896,7 +876,6 @@ En administration centrale, une part significative des crédits est affectée au
 Dans le cadre d’un rééquilibrage budgétaire progressif entre la dotation du ministère sur le compte d’affection spéciale 723 « Opérations immobilières et entretien des bâtiments de l’État » et le programme 105 au profit de ce dernier, la dotation consacrée à l’entretien lourd à l’étranger avait atteint 60 M€ en CP en 2024 (contre 17 M€ en 2020), mais les mesures de régulation en cours de gestion, nécessaires à la tenue de l’exécution du budget de l’État, ont eu pour effet de réduire la consommation des crédits en 2024 eu égard à cette dotation initiale (44 M€). Il en est de même pour les opérations d’entretien lourd menées en centrale, certains chantiers démarrés plus tardivement que prévu en raison des incertitudes ayant généré des paiements inférieurs à ceux attendus (rénovation des ascenseurs du quai d’Orsay, rénovation de l’enveloppe de la RPOCDE en raison de délais d’approvisionnement importants et d’une préparation du chantier complexe car en site occupé). La cible révisée sur le triennal est conforme au cadre budgétaire.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR transversal *
 
@@ -941,7 +920,6 @@ La dernière application du TOP 50 est entrée en production en 2023. Les cibles
 Le coût et la durée de l’opération de réfection des façades du Palais Farnèse à Rome sont désormais stabilisés. Concernant la restructuration de l’institut français d’Amérique latine à Mexico, le coût prévisionnel a augmenté sensiblement et s’établit désormais à 13,5 M€ du fait de l’évolution de certains éléments de programme (notamment révision des surfaces construites, typologie du permis de construire). Le nouveau montant sera soumis à validation de la commission interministérielle chargée d’émettre un avis sur les opérations immobilières de l’État à l’étranger (CIME).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 31 -->
 
 #### INDICATEUR transversal *
 
@@ -998,7 +976,6 @@ Le « score » s’entend au sens du décret n° 2023-1137 du 5 décembre 2023 r
 Le Ministère de l’Europe et des Affaires étrangères partant d’un score de 82 points d’indice en 2024, se fixe comme objectif de poursuivre ses efforts afin d’atteindre et de maintenir le score de 86 à l’index d’égalité professionnelle en 2028.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -1067,7 +1044,6 @@ Le Ministère de l’Europe et des Affaires étrangères partant d’un score de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 33 -->
 
 <!-- tableau id=p033-t439 pages=33 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -1097,7 +1073,6 @@ Le Ministère de l’Europe et des Affaires étrangères partant d’un score de
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p034-t152 pages=34 lignes="LFI 2025|PLF 2026" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE ET CATEGORIE POUR 2025 ET 2026
@@ -1131,7 +1106,6 @@ Le Ministère de l’Europe et des Affaires étrangères partant d’un score de
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 35 -->
 
 ## Justification au premier euro
 
@@ -1167,7 +1141,6 @@ Dans le cadre de la mise en œuvre de l’Agenda de la transformation du minist�
 Il s’agit de la première évolution majeure de la maquette budgétaire du ministère depuis la promulgation de la LOLF.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLF – PAP – Budget général / Budget annexe -->
 
 Quatre actions LOLF supplémentaires ont été créées au sein du programme 105 pour pouvoir continuer à flécher les ETP en fonction des programmes auxquels les agents concourent, conformément à l’article 7-I-2° de la LOLF (« un programme regroupe les crédits destinés à mettre en œuvre […] un ensemble cohérent d’actions relevant d’un même ministère »).
 
@@ -1202,7 +1175,6 @@ La spécificité des emplois relevant du domaine de la défense, le ministère d
 Aucune mesure de périmètre dans le cadre du PLF 2026.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 37 -->
 
 ##### EMPLOIS ET DEPENSES DE PERSONNEL
 
@@ -1247,7 +1219,6 @@ Le périmètre des flux d’entrées et de sorties des catégories d’emplois G
 Les sorties par départs définitifs (dont retraites) ne concernent que les titulaires et CDI en administration centrale et dans le réseau à l’étranger (catégories G1 et G2). Elles ne s’analysent qu’à l’échelle des corps, et donc du plafond d’emplois ministériel. A ce titre, la prévision ministérielle pour 2026 est de 132 départs à la retraite. Les titulaires partent le plus souvent en retraite à l’issue d’une dernière mission en administration centrale, donc à partir de la catégorie G1.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLF – PAP – Budget général / Budget annexe -->
 
 Les autres catégories d’agents, recrutés pour des missions limitées dans le temps, connaissent une rotation beaucoup plus rapide : de l’ordre d’un tiers par an pour les agents contractuels de droit français (catégorie G3) et pour les militaires hors budget (catégorie G4), au titre essentiellement des fins de contrat ou d’affectation. La rotation est d’environ 15 % pour les personnels de droit local (catégorie G5), dans 50 % des cas au titre des démissions.
 
@@ -1300,7 +1271,6 @@ Au niveau ministériel, le remplacement des partants est assuré dans la limite 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 39 -->
 
 Les 13 941 ETPT du programme 105 rassemblent les personnels servant dans les directions et services suivants :
 
@@ -1329,7 +1299,6 @@ Action 3 : DÉPENSES DE PERSONNEL CONCOURANT À LA DIPLOMATIE CULTURELLE ET D’
 - des établissements culturels pluridisciplinaires, dotés de l’autonomie financière qui ne disposent pas d’une personnalité juridique distincte de celle de l’État. Ils sont financés pour partie par des dotations de fonctionnement et pour partie par des ressources propres (mécénat, cours de langue, etc.) que leur activité génère. Ces établissements disposent de deux types de personnels :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLF – PAP – Budget général / Budget annexe -->
 
 - des personnels expatriés affectés dans ces établissements, majoritairement non titulaires du MEAE, assurent les fonctions de directeur, de comptable, et participent aux activités linguistiques et culturelles de l’établissement. Ils entrent dans le plafond d’emplois du ministère ;
 
@@ -1364,7 +1333,6 @@ Cette action rassemble les personnels relevant :
 - des établissements culturels pluridisciplinaires, établissements dotés de l’autonomie financière : les établissements dotés de l’autonomie financière ne disposent pas d’une personnalité juridique distincte de celle de l’État. Ils sont financés pour partie par des dotations de fonctionnement et pour partie par des ressources propres (mécénat, cours de langue, etc.) que leur activité génère. Ces établissements disposent de deux types de personnels :
 
 <!-- p. 41 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 41 -->
 
 - des personnels expatriés affectés dans ces établissements, majoritairement non titulaires du MEAE, assurent les fonctions de directeur, de comptable, et participent aux activités linguistiques et culturelles de l’établissement. Ils entrent dans le plafond d’emplois du ministère.
 
@@ -1395,7 +1363,6 @@ L’activité d’instruction et de délivrance des visas (instruction des dossi
 Le MEAE a pour objectif d’assurer la formation de 108 apprentis. Ainsi, 105 recrutements sont d’ores et déjà fermes et 3 sont en cours de recrutement pour un montant prévisionnel de 1,82 M€.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t151 pages=42 -->
 - **Titre** : PRESENTATION DES CREDITS PAR CATEGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1455,7 +1422,6 @@ La ligne « Prestations sociales et allocations diverses » intègre une prévis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 43 -->
 
 Les montants inscrits dans la rubrique « débasage de dépenses au profil atypique » / « rebasage de dépenses au profil atypique » concernent l’indemnisation des jours compte épargne-temps et l’attribution de produits visas.
 
@@ -1502,7 +1468,6 @@ Dans le cadre du PLF 2026, le MEAE ne dispose pas d’enveloppe au titre des mes
 La délégation à la solidarité et à l’engagement (DSE) est un service de la direction des ressources humaines. Elle a pour mission d’accompagner les agents en administration centrale dans le cadre d’une politique sociale toujours plus étoffée, d’assurer une meilleure conciliation entre activité professionnelle et vie personnelle et enfin de répondre aux enjeux de santé et de sécurité au travail.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLF – PAP – Budget général / Budget annexe -->
 
 En 2025, la DSE a mis en place une plateforme de consultations de psychologues destinée aux agents et à leurs conjoints via un marché pluriannuel, signé avec le cabinet ACCA Professionnels. La plateforme, dédiée aux problématiques strictement personnelles ou familiales, est ouverte aux agents du MEAE sans distinction de statut, de lieu d’affectation ou de nationalité et à leur conjoint. Les consultations, assurées par des psychologues expérimentés, sont disponibles en quatre langues.
 
@@ -1513,7 +1478,6 @@ L’enveloppe allouée à la restauration collective sera fortement revue à la 
 Les dépenses de logement concernent principalement les conventions de réservation pluriannuelles passées avec des bailleurs sociaux et, dans une moindre mesure, le paiement de loyers d’hébergement d’urgence. Le montant des subventions aux associations sera revu à la baisse, notamment celle accordée à l’ADOS, dès lors qu’elle n’aura plus à assurer la charge de la restauration nantaise. Enfin, la fin du référencement de la Mutuelle des affaires étrangères (MAEE) et la mise en place de la protection sociale complémentaire au 1er janvier 2026 permettront à la DSE de dégager des économies de l’ordre de 1,6 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 45 -->
 
 ### Dépenses pluriannuelles
 
@@ -1549,7 +1513,6 @@ Totaux 1 326 615 742 129 779 103 59 002 842 22 149 761
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -1596,7 +1559,6 @@ La dotation proposée en PLF 2026 pour la direction du protocole d’État et de
 La dotation proposée en PLF 2026 pour les visites de chefs d’État étrangers s’élève à 0,95 M€. Elle est destinée à couvrir les dépenses liées aux visites d’État, visites officielles ou de travail des chefs d’État et de gouvernement étrangers (CEG) en France.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 47 -->
 
 Une dotation de 0,7 M€ est prévue pour couvrir les prestations liées à l’accueil et au départ des personnalités étrangères reçues en France. Elle concernera les frais d’ouverture des salons et pavillons d’honneur dans les aéroports de Paris et de Strasbourg.
 
@@ -1628,7 +1590,6 @@ Le budget des missions et voyages officiels (0,35 M€) couvre essentiellement l
 Les frais de déplacements ministériels, dotés en PLF 2026 à hauteur de 5,9 M€, couvrent les frais de transport et d’hébergement des délégations ministérielles. Quatre cabinets émargent sur cette activité. Le nombre de missions et de missionnaires est lié à l’activité gouvernementale, au contexte international et aux rendez-vous internationaux. Le maintien en 2026 du montant de la LFI 2025 permettra de garantir un volume adapté de déplacements ministériels dans un contexte géopolitique sous tension.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits de fonctionnement de l’hôtel du ministre (2 M€) correspondent aux dépenses liées à l’activité quotidienne des cabinets du ministre des ministres délégués. Ces dépenses ont pour objet de contribuer à la mise en œuvre de la politique étrangère et de promouvoir notre diplomatie auprès d’interlocuteurs étrangers et français, à l’occasion d’événements internationaux lorsqu’ils sont organisés à l’hôtel du ministre ou au château de la Celle Saint-Cloud. Toutefois, tous les événements organisés à l’hôtel du ministre ne sont pas systématiquement pris en charge sur ce budget de fonctionnement. Certaines dépenses relèvent de la direction de la communication et de la presse ou du service du protocole. Ces événements peuvent prendre diverses formes comme l’organisation de manifestations internationales de grande ampleur en lien avec l’actualité diplomatique, l’organisation de repas officiels ou de réceptions lors de la visite d’une personnalité étrangère. Les enveloppes de représentation du ministre et des ministres délégués dont les montants sont fixés annuellement par le Premier ministre, sont incluses dans les crédits de fonctionnement. Les subventions des cabinets et du centre d’analyse, de prévision et de stratégie (CAPS) permettent notamment d’accorder des subventions à près d’une centaine d’associations et de financer des dépenses d’intervention de nature interministérielle.
 
@@ -1654,7 +1615,6 @@ Les crédits d’intervention au bénéfice du PIPA (Programme d’Invitation de
 La dotation de 16,5 M€ est destinée à financer les dépenses liées au fonctionnement de la direction de la communication et de la presse en administration centrale et dans le réseau. Les crédits sont en hausse par rapport à l’année dernière (+10 M€) en raison de la montée en puissance de la communication stratégique. Cette dotation complémentaire de +10 M€ est demandée pour renforcer les outils permettant de faire face aux nouvelles menaces informationnelles dans le monde. Elle permettra de mener des campagnes de communication à 360° à l’étranger et de renforcer les outils de veille pour en doter l’ensemble du réseau diplomatique. En effet, la désinformation constitue une menace directe pour la souveraineté et la crédibilité internationale de la France, car elle fragilise la confiance des citoyens, alimente les ingérences étrangères et affaiblie l’influence diplomatique du pays. C’est pourquoi cette évolution est essentielle pour garantir l’atteinte de nos objectifs d’informations en matière de détection et de riposte aux productions informationnelles hostiles. Elle s’ajoute aux 2 M€ d’actions de communication dont la direction était déjà dotée (pour un total de 12 M€ au titre de la communication stratégique)
 
 <!-- p. 49 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 49 -->
 
 couvrant ainsi les campagnes de communication, les sites web du ministère (France diplomatie) et des postes, le fonds d’innovation des postes.
 
@@ -1692,7 +1652,6 @@ Le centre de crise et de soutien a pour mission de former les postes à la gesti
 Des moyens de gestion de crise sont programmés à hauteur de 1,5 M€ et mobilisables à tout instant. Des subventions (titre 6), d’un montant total de 0,2 M€, seront allouées aux associations de victimes et d’aide aux victimes : France victimes (FV), la Fédération nationale des victimes d’accidents collectifs (FENVAC) ainsi que l’Association française des victimes du terrorisme (AFVT).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (6,6 %)
 
@@ -1737,7 +1696,6 @@ CONTRIBUTIONS EUROPÉENNES total 165 157 334
 Les crédits alloués aux contributions européennes pour 2026 sont en hausse par rapport à la LFI 2025 (+6 M€), compte tenu de la hausse des prévisions budgétaires pour le Conseil de l’Europe. Ils se présentent de la façon suivante :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 51 -->
 
 <!-- tableau id=p051-t113 pages=51 -->
 | Crédits affectés aux différentes catégories de contributions, en € | + | AE=CP |
@@ -1774,7 +1732,6 @@ Le financement de la contribution française à la Facilité européenne pour la
 La participation du MEAE est estimée pour 2026 à 104 M€ (montant identique à la LFI 2025).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (3,5 %)
 
@@ -1820,7 +1777,6 @@ La quote-part des États contributeurs est mise à jour tous les trois ans. Le b
 Crédits affectés aux différentes catégories de contributions, en euros AE= CP
 
 <!-- p. 53 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 53 -->
 
 <!-- tableau id=p053-t114 pages=53 -->
 |  |  |  |
@@ -1866,7 +1822,6 @@ Cette sous-action présente les efforts consentis par la France pour maintenir l
 Les contributions à l’Organisation du Traité de l’Atlantique Nord (OTAN) s’élèvent à 50,65 M€, soit 48 % des crédits dédiés au maintien de la paix et à la sécurité internationale. Viennent ensuite l’AIEA (20,24 M€, soit 19 %) et l’OSCE (19,31 M€, soit 18 %). 3. Promotion du multilatéralisme – 292 205 623 €
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLF – PAP – Budget général / Budget annexe -->
 
 La promotion du multilatéralisme présente les autres contributions versées, notamment aux structures spécialisées dans la protection des droits humains, la justice internationale, le développement, la protection de l’environnement et la régulation économique.
 
@@ -1906,7 +1861,6 @@ La promotion du multilatéralisme présente les autres contributions versées, n
 Les contributions à l’Organisation des Nations unies (budget régulier de l’ONU et participation aux programmes des Jeunes experts associés et des Volontaires des Nations unies) s’élèvent à 116,7 M€, soit 40 % des crédits consacrés à la promotion du multilatéralisme. Viennent ensuite l’OCDE (23,9 M€, soit 8 %) et la CPI (17,4 M€, soit 6 %).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 55 -->
 
 #### ACTION (4,4 %)
 
@@ -1935,7 +1889,6 @@ Les contributions à l’Organisation des Nations unies (budget régulier de l�
 La direction de la coopération de sécurité et de défense (DCSD) met en œuvre la coopération structurelle de la France avec les États partenaires en matière de sécurité internationale et des Français à l’étranger dans une logique de défense des intérêts français et d’influence à long terme. A l’origine centrée sur la seule coopération de défense, cette direction a depuis étendu ses actions aux domaines de la sécurité intérieure et de la sécurité civile. Les crédits budgétaires issus du programme 105 dédiés à cette coopération (action 5) s’élèvent hors titre 2 à 35,6 M€ et se décomposent pour 2026, hors masse salariale, en 30,1 M€ de crédits d’intervention et en 5,5 M€ de crédits de fonctionnement. Composante de l’action diplomatique de la France, la coopération structurelle de sécurité et de défense contribue à la sécurisation de nos ressortissants tant sur le sol national qu’à l’extérieur de ses frontières. La DCSD inscrit son action dans la stratégie française à long terme de réponse globale « post crise » ainsi que de prévention des crises. Dans cet objectif, elle travaille en partenariat étroit avec l’ensemble des ministères et opérateurs publics acteurs de cette thématique. A cet effet, cette direction planifie, pilote et conduit la coopération structurelle relevant des continuums « défense-sécurité » et « sécurité-développement ». Elle intervient en qualité d’intégrateur, par l’engagement des capacités des partenaires régaliens des ministères de l’intérieur et des armées, et en qualité d’opérateur, par l’animation de son réseau de coopérants à l’étranger placés auprès des autorités des États partenaires de la France et d’organisations régionales : 293 coopérants en 2025, dont 230 coopérants militaires techniques et 63 experts techniques internationaux. Elle mène également des projets structurants de renforcement capacitaire via des académies de formation (Écoles nationales à vocation régionales et des projets associant bailleurs nationaux ou internationaux (AFD, UE) et des opérateurs (Expertise France, CIVIPOL, etc.). Dans ses modes d’action, la DCSD décline ses savoir-faire en les adaptant aux besoins exprimés par les États partenaires, aux thématiques, aux zones géographiques, aux pays ou aux organisations régionales ciblées dans le cadre des grandes priorités thématiques et régionales de l’action diplomatique de la France. Elle retient en priorité le conseil de haut niveau des autorités civiles et militaires dans le domaine de la sécurité et de la défense, de la protection civile, de l’action de l’État en mer et de la sécurité et la sûreté maritimes, du Cyberespace et plus récemment, de la justice et des douanes, la formation de leurs cadres, l’expertise conceptuelle, technique ou logistique, ainsi que l’aide directe en équipements, sans omettre l’appui aux exportations. Depuis 2018 et la prolongation par le MEAE du plan d’action gouvernemental contre la radicalisation et le terrorisme (PART) via le plan d’action contre le terrorisme (PACT), la DCSD a réorienté une large partie de sa coopération structurelle vers la réforme des systèmes de sécurité (RSS), la lutte contre le terrorisme ainsi que les migrations irrégulières.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t166 pages=56 -->
 - **Titre** : 1. Dépenses de fonctionnement
@@ -1971,7 +1924,6 @@ Ses actions se matérialisent par des projets bilatéraux et multilatéraux ou p
 - du renforcement de l’État de droit et de la protection des populations en fournissant une expertise aux services de sécurité intérieure et de protection civile des pays partenaires (du conseil de haut niveau sur la réglementation, la doctrine ou l’organisation, aux expertises métiers dont le champ est entièrement mis à contribution dans le cadre des formations dispensées (ordre public, investigations judiciaires, contre– terrorisme, lutte contre les feux de forêts, sauvetage, déblaiements, etc.) ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 57 -->
 
 - du renforcement capacitaire dans le domaine de la sécurité intérieure, de la lutte contre le terrorisme, de la réforme des forces armées et de la lutte contre la migration irrégulière et les trafics (stupéfiants, cybercriminalité, traité des êtres humains, etc.) ;
 
@@ -2017,7 +1969,6 @@ Les actions consacrées à la formation de l’encadrement (défense et sécurit
 (ii) La formation en école nationale à vocation régionale – ENVR (5,4 M€). La DCSD est partenaire aujourd’hui de vingt-quatre ENVR situées dans douze États. Essentiellement établies en Afrique
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLF – PAP – Budget général / Budget annexe -->
 
 Subsaharienne, notamment au Sénégal, Côte d’Ivoire, Bénin, Togo, Djibouti, Cameroun, ou Gabon, une expansion du réseau a été réalisée par l’ouverture d’une école au Monténégro en 2022 et d’une autre au Sri Lanka en 2024. La DCSD contribue également à la formation ainsi qu’au financement des écoles à statut international (EIVR) et des centres à travers le monde où elle affecte des coopérants. L’ensemble de ces établissements proposent des formations dans les domaines de l’encadrement militaire, du maintien de la paix, de l’État de droit, de la santé, de la sécurité maritime, du déminage humanitaire, de la protection civile, de la maintenance et de la logistique, de l’administration et des finances, de la criminalité environnementale ou encore de la cybersécurité/criminalité. La DCSD participe, via son réseau de coopérants, à leur co-gestion avec les pays hôtes, au maintien du niveau de formation délivré, ainsi qu’à leur adaptation aux besoins exprimés. (iii) L’enseignement du français (2,9 M€). Cette action vise à renforcer l’interopérabilité des forces étrangères francophones et non-francophones dans le cadre de leur coopération bilatérale dans les domaines de la défense et de la sécurité, ainsi que la participation de contingents étrangers aux opérations de maintien de la paix (OMP) en environnements francophones. La participation croissante de ces contingents aux OMP rend la demande de soutien au développement de l’enseignement du français en milieu « défense et sécurité » particulièrement forte.
 
@@ -2038,7 +1989,6 @@ Ces actions se décomposent de la manière suivante : (i) l’expertise auprès 
 Les actions consacrées à l’aide logistique directe aux partenaires sont évaluées à 4,9 M€. L’acquisition d’équipements non létaux et leur acheminement à l’étranger pour les remettre in fine aux autorités locales, constituent le cœur de l’aide directe apportée par cette direction en appui d’un projet de coopération structurelle. Ces dons couvrent un très large spectre d’équipements et permettent la matérialisation concrète des projets portés et financés par la DCSD. A titre d’illustration peuvent être citées les réalisations suivantes : déploiement de capacités de surveillance (drones, ULM, chaînes sémaphoriques), équipement des centres de formation notamment des ENVR, moyens d’entraînement et d’intervention des forces armées et de sécurité intérieure (protections balistiques, tenues d’entraînement, ciblerie), moyens de transmission.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 59 -->
 
 #### ACTION (11,2 %)
 
@@ -2065,7 +2015,6 @@ Les actions consacrées à l’aide logistique directe aux partenaires sont éva
 L’action n° 6 « Soutien » concerne le fonctionnement de l’administration générale, les dépenses liées à la gestion des ressources humaines et aux systèmes d’information et de télécommunication, ainsi que la politique immobilière et la sécurité pour les opérations conduites en France. Le budget de l’action s’élève à 140,3 M€ en AE et 148,6 M€ en CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t127 pages=60 -->
 - **Titre** : 1) Administration générale
@@ -2099,7 +2048,6 @@ Les dotations consacrées au fonctionnement des services en France (Île-de-Fran
 Le budget dédié au centre de conférences ministériel (CCM) couvre principalement les marchés qui participent à son fonctionnement (aménagement des espaces événementiels, ménage et maintenance, personnels intérimaires pour les réceptions, services de traiteur et restauration, etc.). Cette activité finance également une grande partie des dépenses de la conférence annuelle des ambassadrices et des ambassadeurs.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 61 -->
 
 L’activité achats en France et dépenses exceptionnelles est utilisée pour réapprovisionner depuis la France les résidences des chefs de poste diplomatique et consulaire en vaisselle et argenterie officielles de fabrication française, les postes et agences consulaires en tampons officiels, ainsi que les postes diplomatiques et consulaires en cartons dits « Cauchard » utilisés pour les rapatriements de leurs archives. Cette activité comprend également les marchés de carte achat (centrale) et d’indicateurs de coût de la vie à l’étranger pour le calcul des indemnités de résidence à l’étranger.
 
@@ -2126,7 +2074,6 @@ Le budget prévu pour les actions d’accompagnement des contractuels (0,2 M€)
 L’activité organisation concours et examens professionnels, nouvellement créée dans la nomenclature en 2025, s’attache à l’organisation des concours (réservations des salles, corrections des copies et évaluations orales des candidats).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p062-t140 pages=62 -->
 - **Titre** : 3) Numérique
@@ -2169,7 +2116,6 @@ Les crédits en matière de télécommunications individuelles sont dévolus à 
 Cette ligne budgétaire regroupe l’essentiel des dépenses du socle de base indispensable au fonctionnement du ministère. Les services de transport de données en France et à l’international représentent la part la plus importante des dépenses (14,5 M€). D’importants investissements réalisés les années précédentes font évoluer à la hausse les coûts de MCO et de réseau, notamment Orange. Il est également prévu de continuer la modernisation du câblage des postes afin de poursuivre les investissements réalisés en 2025. Les services d’hébergement applicatifs regroupent l’exploitation et le MCO du datacenter du MEAE (Paris et Nantes), et ses coûts d’hébergement (6,2 M€). Ils intègrent également les coûts du projet Bluemind (messagerie). Les coûts de la maintenance liés aux licences sont de plus en plus élevés. A titre d’exemple, le coût des licences VMWARE a augmenté de 300 % en 2025. Au-delà de la continuité du projet de gestion de l’obsolescence entamé depuis 2 ans, il n’est pas prévu d’autres transformations importantes des datacenters en 2026.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 63 -->
 
 L’activité services de sécurité (4,2 M€) porte sur les coûts liés au MCO de la sécurité du SI et des réseaux de télécommunications, y compris le réseau satellitaire. A ce titre, ces coûts augmentent régulièrement, notamment la maintenance pour les moyens de communication satellitaire. Les dépenses de prestations des services de sécurité du SI s’élèvent à 1 M€. Elles sont, depuis 2025, distinctes de l’activité « Services de sécurité du SI »., ce qui explique la baisse de l’activité sécurité du SI de ce montant par rapport à 2025.
 
@@ -2188,7 +2134,6 @@ Le domaine transverse innovation couvre essentiellement la mise en œuvre de la 
 Le domaine outillage DNUM concerne les dépenses liées aux besoins techniques nécessaires aux phases de développement, notamment la Nouvelle Forge, Diploconnect, Diplodémarche, Grist. Cette activité reprend l’activité « Domaine Gestion du SI ». La hausse de cette activité s’explique par le transfert depuis l’activité action diplomatique des dépenses liées à la mise en place du centre de compétences Low code / No code. Le budget des services de sécurité du SI – prestation (2,1 M€), créée en 2025, couvre les prestations pour le pilotage de la sécurité des SI (audits de codes, homologation, sécurisation de l’infrastructure). Le montant prévu en 2026 sur cette activité correspond à un transfert de l’activité « Sécurité du SI » avec un budget constant. La hausse de cette activité permettra le lancement de la mise en œuvre des dispositions de la feuille de route SecnumEtat publiée par les services du Premier Ministre.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p064-t140 pages=64 -->
 - **Titre** : 4) Politique immobilière
@@ -2215,7 +2160,6 @@ Le budget dédié à la décoration et au patrimoine est utilisé pour l’amén
 Le loyer et les charges locatives du bâtiment des archives diplomatiques de La Courneuve sont versés dans le cadre d’une opération de partenariat public/privé. L’engagement global de cette dépense (141,7 M€), réalisé fin 2008 pour une durée de 30 ans et aux termes duquel la propriété sera transférée à l’État, fait l’objet d’une liquidation annuelle de 5,1 M€. L’activité entretien lourd France fait l’objet d’une dotation de 4,6 M€ en AE et 6,9 M€ en CP. Le périmètre couvre l’ensemble des sites de Paris et Nantes. Au Quai d’Orsay, seront entamés les travaux de rénovation complète du sous-sol comprenant les cuisines de l’hôtel du ministre (environ 60 000 convives par an) afin de reprendre le fonctionnement de l’ensemble des espaces dédiés aux préparations de repas au niveau du rez-de-chaussée de l’hôtel du ministre. Une enveloppe sera également consacrée aux travaux d’installation d’un transformateur électrique et d’un groupe électrogène, ainsi qu’à la mise en conformité de la sécurité incendie. Les bâtiments administratifs attenant au chantier de l’aile des archives devront être rénovés (travaux de rénovation énergétique, d’isolation thermique notamment). Le projet majeur en Île-de-France, ERA est financé sur le CAS 723.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 65 -->
 
 A Nantes, les opérations majeures telles que l’extension du centre des archives diplomatiques (47 km linéaires) et à horizon 2030, la rénovation des sites administratifs de Breil, sont en cours de programmation. La définition des besoins se fait conjointement avec la direction de l’immobilier de l’État.
 
@@ -2240,7 +2184,6 @@ En raison des travaux conduits pour le projet d’extension-réhabilitation (ERA
 1,6 M€ en AE et CP sont consacrés à la sécurité passive en administration centrale. En raison de la prise en charge des contrats d’accueil, de gardiennage et de maintenance des équipements de sûreté, les investissements de sécurité des sites français s’élèveront à 0,575 M€ en 2026 Ces crédits supportent l’acquisition ou la location de matériels tels que les armoires fortes, coffres à clés, contrôleurs de bagages ainsi que la maintenance des installations de sécurité passive. L’enveloppe de crédits allouée à la sécurité incendie est principalement consacrée à la convention de gardiennage spécialisé en sécurité incendie, passée avec l’UGAP et renouvelée chaque année en avril, pour les sites parisiens et nantais.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (29,2 %)
 
@@ -2289,7 +2232,6 @@ Les crédits de fonctionnement des postes diplomatiques et consulaires sont rép
 En application de l’Agenda de la transformation du ministère de l’Europe et des affaires étrangères, les budgets de fonctionnement s’inscrivent dorénavant dans une approche de déconcentration, afin de rapprocher la décision budgétaire de l’échelon local, et de simplification en vue d’accroître l’efficience de la gestion et de l’utilisation des crédits. Recouvrant des dépenses récurrentes et majoritairement contraintes, les dépenses de fonctionnement courant comprennent notamment la couverture contractuelle des postes à l’étranger qui est encouragée dans une logique de bonne gestion à moyen terme (maintenance des bâtiments et des matériels techniques, entretien des dispositifs de sécurité incendie, nettoyage, désinsectisation, entretien des espaces verts, location et maintenance des matériels techniques et de reprographie, gestion de la paie des agents de droit local). Cette même logique prévaut pour le parc automobile (entretien, carburant et assurances).
 
 <!-- p. 67 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 67 -->
 
 Entamé en 2025 et devant se poursuivre en 2026, un nouvel axe d’effort sur les bonnes pratiques en matière d’achat public, doit permettre d’interroger le contenu et le coût des contrats, par une réévaluation de la pertinence des prestations et des possibilités de mise en concurrence. Cet effort est notamment destiné à permettre de contenir sinon stabiliser l’évolution des dépenses. Plusieurs dépenses découlent d’une obligation réglementaire (taxes et impôts, frais bancaires des régies, frais d’usage des cartes bancaires par les postes).
 
@@ -2306,7 +2248,6 @@ Les crédits de cette activité financent également les formations linguistique
 La demande des postes reste très forte pour des stages de plus de 2 mois, dans le cadre du rayonnement du ministère, de sa contribution à l’acquisition d’une expérience professionnelle pour les étudiants, et afin d’apporter un appui sur certaines missions ponctuelles indispensables. L’enveloppe est stabilisée. Les ambassades s’attachent à maîtriser leur consommation d’énergie et fluides (isolation des bâtiments, modernisation des équipements par des matériels plus économes, factorisation de l’éclairage LED, équipement en panneaux solaires). Elles font néanmoins face à la hausse tendancielle des tarifs de l’énergie et aux aléas climatiques. Certains postes sont en outre soumis aux aléas d’approvisionnement qui imposent l’utilisation intensive et coûteuse de groupes électrogènes. L’enveloppe a connu une baisse de -1 M€ en 2025, grâce à la stabilisation des coûts mondiaux après la forte hausse de 2022-2023 et aux efforts entrepris par le réseau. Le PLF 2026 intègre ces éléments avec une baisse de l’enveloppe de – 0,5 M€. La dotation pour le téléphone et internet des postes se caractérise par le nécessaire renforcement des débits des liaisons internet de nos postes dans le respect des règles de sécurité de l’information pour permettre l’usage accru des applications en ligne et la poursuite du déploiement d’outils individuels de mobilité. La maîtrise des dépenses repose sur les efforts de mutualisation et de renégociation des contrats de fournisseurs et de maîtrise des consommations, avec cependant des tarifs très hétérogènes selon les zones géographiques. Cette enveloppe demeure contenue malgré la hausse du nombre d’abonnements téléphoniques liée au déploiement de téléphones sécurisés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLF – PAP – Budget général / Budget annexe -->
 
 L’activité des contentieux et transactions sur les contrats concerne les charges transactionnelles à l’issue de négociation lors de départ anticipé de personnels de droit local (les charges réglementaires ou contractuelles relèvent du titre 2). Cette enveloppe, par nature variable en raison de la difficulté d’anticiper les contentieux, est préservée au niveau de crédits de 2025.
 
@@ -2332,7 +2273,6 @@ L’entretien et les petits travaux visent à l’amélioration des conditions d
 Chaque poste est tenu d’organiser cet entretien, en s’appuyant sur l’expertise technique des antennes régionales immobilières et d’un intendant technique quand la taille du parc immobilier le justifie. L’entretien courant et les petits travaux sont une priorité, en particulier dans les pays où les bâtiments sont soumis aux rigueurs des conditions climatiques. La dotation pour l’entretien lourd à l’étranger est dédiée aux interventions estimées prioritaires parmi les besoins relevés par les ambassades au sein d’un parc immobilier à l’étranger constitué de près de 2 000 bâtiments. Pour 2026, le MEAE prévoit de mettre en œuvre la fin du schéma directeur immobilier pluriannuel à l’étranger 2021-2025, additionné de nouvelles opérations apparues depuis, avec en gestion 215 projets structurants (contre 188 précédemment), hors 150 opérations de réparations annuelles. Ces opérations incluent des projets d’envergure pluriannuels parmi lesquels la rénovation de la résidence de France à La Marsa (Tunisie), la réorganisation des représentations françaises à Vienne, l’installation de la chancellerie consulaire dans le bâtiment de l’ambassade à Copenhague, ou bien encore le regroupement de l’institut français et du consulat général en une maison de France à Barcelone et la restructuration de l’institut français d’Amérique latine (IFAL) à Mexico.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 69 -->
 
 Les interventions d’entretien lourd sont des opérations techniques. Elles comprennent des mises en conformité du bâti et des réseaux, des rénovations techniques et travaux d’étanchéité, des rénovations et renforcements des enceintes et clôtures, des réfections des voiries, des réfections ou réaménagements des espaces d’accueil, de réception, de logement ou de travail, ainsi que de remplacement des équipements techniques lourds. Elles comprennent également de nombreuses relocalisations, génératrices de travaux d’aménagements nouveaux et emportent autant que possible les volets d’accessibilité, de désamiantage et de transition écologique.
 
@@ -2351,7 +2291,6 @@ Le montant des dépenses sur cette activité évolue en fonction des mouvements 
 Environ 80 % de ces crédits seront consacrés au versement de l’indemnité de changement de résidence (ICR) des agents changeant de lieu de résidence dans le cadre d’une nouvelle affectation à l’étranger ou en France. En raison du coût croissant du transport (principalement le transport aérien), le montant moyen des ICR a augmenté de manière récurrente ces dernières années. Le reliquat de 20 % est destiné à financer les titres de transport liés aux voyages de mutation et aux voyages de congés des ayants droits résidant en France, ainsi qu’à la prise en charge du transport de bagages pour les volontaires internationaux.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t127 pages=70 -->
 - **Titre** : 4) Sécurité à l’étranger
@@ -2381,7 +2320,6 @@ Les dépenses de fonctionnement concernant les missions de renfort et les frais 
 L’enveloppe consacrée aux frais de déménagement des gendarmes est basée sur l’estimation des mouvements annuels de ces agents de l’État qui bénéficient d’une indemnisation calculée en fonction de la réglementation applicable aux personnels militaires. Ces sommes sont versées par le ministère des armées aux gendarmes affectés à l’étranger puis facturés au MEAE. Les dépenses relatives à l’entretien et à la réparation des véhicules blindés concernent le coût du maintien en condition opérationnelle des véhicules blindés qui augmente de manière conséquente en fonction de l’âge, du kilométrage et des conditions d’utilisation (conditions climatiques et états des routes) d’une flotte vieillissante. La croissance du coût d’entretien rend difficile mais toujours plus nécessaire l’acquisition d’un nombre de véhicules permettant de contenir, sous la barre des 10 ans, l’âge moyens des véhicules déployés. Sur 216 véhicules déployés, 54 ont plus de 10 ans et 8 plus de 20 ans.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 71 -->
 
 Ce parc automobile est réparti dans plus de cinquante postes et garantit la sécurité de nos autorités et agents lors de leurs déplacements ou dans le cas d’évacuation en urgence, totale ou partielle comme dernièrement encore à Tripoli.
 
@@ -2405,7 +2343,6 @@ Les dépenses d’investissement au titre de la sécurité passive sont liées �
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLF – PAP – Budget général / Budget annexe -->
 
 #### ACTION (8,0 %)
 
@@ -2453,7 +2390,6 @@ Les dépenses d’investissement au titre de la sécurité passive sont liées �
 La création d’une action spécifique « Présidence française du G7 » s’explique par le caractère exceptionnel et l’ampleur de l’organisation du G7 qui justifie un suivi spécifique afin d’assurer transparence et visibilité vis-à-vis des citoyens, d’affirmer l’importance diplomatique de cet événement pour l’image de la France et de permettre un meilleur contrôle a posteriori.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 73 -->
 
 Après avoir accueilli le sommet du G7 en 2019 à Biarritz, la France assurera la présidence du sommet du 14 au 16 juin 2026 à Évian.
 
@@ -2466,7 +2402,6 @@ Les crédits pour ce sommet sont budgétés sur l’action 12 nouvellement cré�
 # PROGRAMME 185 : Diplomatie culturelle et d'influence
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2503,7 +2438,6 @@ La stratégie « Bienvenue en France » (BEF) mise en œuvre depuis 2018 vise à
 Les industries culturelles et créatives (ICC) constituent un levier majeur d’attractivité et de rayonnement pour la France dans un contexte de forte concurrence internationale. Elles représentent des enjeux économiques considérables (3 % de notre PIB, 1 million d’emplois). D’abord confiée à 37 postes diplomatiques de 2020 à 2023, la démarche ICC constitue désormais un axe central de l’intervention des postes à l’étranger.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 77 -->
 
 Cette action s’attachera en priorité à :
 
@@ -2550,7 +2484,6 @@ Dans un contexte économique de compétition exacerbée, l’objectif de soutien
 ##### INDICATEUR 4.1 : Autofinancement et partenariats
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2565,7 +2498,6 @@ La stratégie de promotion et de coopération culturelle du ministère de l’Eu
 Le rayonnement international du modèle culturel français concerne des domaines aussi variés que la musique, le cinéma, le spectacle vivant, le débat d’idées, le livre, l’ingénierie culturelle ou encore le jeu vidéo. Les 137 SCAC de l’ensemble du réseau s’appuient sur les instituts français et les Alliances françaises sur place, mais aussi sur l’Institut français à Paris, opérateur culturel du MEAE. Ils peuvent également financer directement des partenaires locaux ou français pour mettre en œuvre cette politique d’influence, dont les priorités sont définies par les services centraux du MEAE. L’appui aux industries culturelles et créatives fait partie des objectifs du CICID 2023 et est au cœur de la feuille de route de l’influence présentée à notre réseau en décembre 2021. C’est cette feuille de route fixe les grandes orientations de notre diplomatie culturelle et d’influence pour les années à venir. Les ICC représentent un secteur clé de l’économie française pour relancer notre balance commerciale et revêtent également une dimension politique majeure en tant que porteurs de normes et de valeurs. C’est pourquoi le ministère a confié dès 2019 une mission prioritaire ICC à 37 ambassades démarche désormais étendue à l’ensemble des postes diplomatiques depuis 2023, et a appelé à une forte implication de l’ensemble du réseau et des opérateurs au service des professionnels des ICC. Cette priorité d’action pour les années à venir a été une nouvelle fois affirmée par le Président de la République lors de la conférence des ambassadeurs de 2025 en mentionnant l’appui aux filières stratégiques à l’export. Le continent africain, pour lequel les ICC représentent un important levier de croissance, fait l’objet d’une attention particulière, avec pour cadre la concrétisation de l’agenda de Ouagadougou et des suites du Nouveau Sommet Afrique France de Montpellier. Des crédits supplémentaires ont été accordés à notre réseau entre 2020 et 2025 pour soutenir la mise en œuvre d’actions en faveur des professionnels des secteurs culturels et créatifs. En 2026, l’appui apporté aux ICC sera encore une priorité. En ce qui concerne le nombre de professeurs formés par le réseau de coopération et d’action culturelle celui-ci devrait augmenter légèrement en 2026, notamment grâce à la poursuite de la montée en puissance du Fonds Équipe France, principal instrument de coopération éducative mobilisé par les postes diplomatiques pour former les enseignants. Toutefois, l’instabilité liée aux situations politiques ou sécuritaires dans plusieurs pays pourrait continuer de limiter localement les actions des postes diplomatiques.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 79 -->
 
 #### INDICATEUR
 
@@ -2618,7 +2550,6 @@ Sous-indicateur 3 : « Dont part de projets culturels incluant une action spéci
 La projection à l’international des filières ICC bénéficie du soutien décisif du réseau culturel. Dans un contexte de compétition internationale, la France avec ses 137 SCAC bénéficie d’un avantage comparatif par rapport aux autres pays pour la promotion des ICC à l’international. Des crédits supplémentaires ont été accordés et des dispositifs ont été conçus pour accompagner le réseau culturel dans cette démarche. Pour 2026 nous envisageons une légère hausse du nombre de projets pour les ICC par rapport à 2025.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -2680,7 +2611,6 @@ Pour 2026, la projection des postes est de 36 161 177 heures/élèves. Les recet
 Sous-indicateur 3 : « Nombre de candidats aux certifications en langue française »
 
 <!-- p. 81 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 81 -->
 
 L’essor des certifications liées à l’émigration, en particulier de l’Afrique vers le Canada ouvre des perspectives mais ne doit pas marginaliser les autres publics ni rendre captifs les postes d’une demande qui peut être volatile. La diversification des viviers reste de règle et les efforts doivent être renforcés, en particulier autour du DELF Scolaire et du FOS, pour soutenir les champs d’action prioritaires de la coopération éducative. Enfin, il ressort des remontées des postes que la promotion des certifications devrait être renforcée par : Des études ciblant les publics prioritaires ; Des campagnes de communication intégrées (France/français/certifications) ; Des actions locales : rencontres avec les enseignants, cérémonies de remise de diplômes (Colombie).
 
@@ -2737,7 +2667,6 @@ Sources des données : MEAE/DGM d’après les données fournies par l’AEFE et
 Périmètre : Les établissements homologués du réseau de l’enseignement français à l’étranger de l’AEFE
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2770,7 +2699,6 @@ Business France dresse un même constat. Le bilan des investissements internatio
 La Direction de la diplomatie économique poursuivra son travail d’analyse, de coordination et de sensibilisation engagé ces dernières années : valorisation des atouts économiques de la France, tout particulièrement dans le cadre de ses programmes AMB-éco et VIP-éco, pilotage du chantier interministériel sur le renforcement de l’attractivité de la France (au titre des politiques prioritaires du gouvernement), promotion du dispositif Passeport Talent, co-organisation ou soutien à l’organisation d’évènements internationaux de promotion de la France, valorisation de l’attractivité juridique de la France, rédaction d’argumentaires et d’analyses, suivi des classements internationaux économiques. La Direction de la diplomatie économique participera en 2026 à la mise en œuvre du volet international de la stratégie de promotion touristique de la France.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 83 -->
 
 #### INDICATEUR
 
@@ -2828,7 +2756,6 @@ Sources des données : Système d’information de Campus France.
 Périmètre : Indicateur exprimé en pourcentage. Il concerne l’ensemble des bourses du gouvernement français programmé par le ministère sur le P185.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2872,7 +2799,6 @@ Sources des données : Système d’information de Campus France.
 Périmètre : L’ensemble des bourses du gouvernement français programmé par le ministère (dans les ambassades et en Centrale) sur le P185. Ce nouvel indicateur a été introduit en 2024 et correspond au nombre de bourses qui comprennent le versement d’une allocation de vie prise en charge par le MEAE.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 85 -->
 
 Sous-indicateur 2 : « Nombre de bourses de couverture sociale accordées à des Boursiers du Gouvernement Français »
 
@@ -2913,7 +2839,6 @@ Sources des données : enquête annuelle auprès des ambassades et Business Fran
 Périmètre : ensemble des ambassades.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLF – PAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2957,7 +2882,6 @@ Nombre de changements favorables aux intérêts français obtenus suite à une d
 Périmètre : ensemble des ambassades.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 87 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -2992,7 +2916,6 @@ Sous-indicateur 1 : « Taux des ressources propres des établissements d’ensei
 Sources des données : AEFE/MEAE
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLF – PAP – Budget général / Budget annexe -->
 
 Mode de calcul : Ressources propres / (Subvention de fonctionnement + Ressources propres). Ressources propres : évaluation des frais de scolarité perçus au cours de l’année académique N/N+1 + subventions versées par les pays tiers au cours de l’année N pour les EGD et conventionnés – bourses versées aux établissements EGD et conventionnés.
 
@@ -3029,7 +2952,6 @@ Sous-indicateur 3 : « Montant des participations externes mobilisées par le r�
 Le montant des participations externes levées par le réseau dans la mise en œuvre de sa programmation en matière d’action culturelle et d’aide au développement au titre de l’année 2024 s’élève à 151 M€, soit 0,7 % de moins qu’en 2023. Une stabilisation des participations externes mobilisées par le réseau qui devrait se confirmer dans les années à venir compte tenu de contextes économiques et sécuritaires dégradés (Ukraine, Burkina, Mali, Soudan et Niger). Cette projection s’appuie sur les résultats encourageants de la zone Amérique (+34 % entre 2023 et 2024) et première zone en termes de volumétrie en 2022, en 2023, en 2024 et qui affiche 47 % du montant global. A noter que 59 % des cofinancements levés par le réseau proviennent de partenaires publics du pays d’accueil.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 89 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -3094,7 +3016,6 @@ Le montant des participations externes levées par le réseau dans la mise en œ
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p090-t311 pages=90 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -3137,7 +3058,6 @@ Le montant des participations externes levées par le réseau dans la mise en œ
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 91 -->
 
 ## Justification au premier euro
 
@@ -3168,7 +3088,6 @@ Mobilisant le réseau de coopération et d’action culturelle dans son ensemble
 Par ailleurs, la préservation des moyens alloués au financement de la commission consultative des recherches archéologiques à l’étranger (« commission des fouilles ») devra conforter l’expertise française en ce domaine dans un contexte international de concurrence très active (notamment allemande et américaine). 167 missions archéologiques dans 75 pays ont été financées en 2024.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLF – PAP – Budget général / Budget annexe -->
 
 Langue française et éducation
 
@@ -3193,7 +3112,6 @@ La stratégie « Bienvenue en France » vise à accueillir 500 000 étudiants in
 - Promouvoir le livre et le débat d’idées, visant à mieux mettre en avant, diffuser et faire circuler les œuvres et la pensée française et francophone, par le biais de tournées d’auteurs, de rencontres professionnelles (éditeurs, traducteurs) ou encore d’invitations d’honneur à des événements prescripteurs (foires et salons). La « nuit des idées » constitue l’événement phare d’échanges et de débats d’idées porté par le réseau diplomatique, en lien avec l’Institut français et ses autres dispositifs ad hoc (forums « Face à la guerre » en Europe ou « Notre futur » en Afrique, par exemple).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 93 -->
 
 Diplomatie économique
 
@@ -3216,7 +3134,6 @@ En matière de diplomatie économique, notre action visera à :
 Dans une volonté d’apporter une meilleure lisibilité dans l’allocation des crédits entre l’administration centrale du ministère de l’Europe et des affaires étrangères et le réseau culturel et de coopération, des clarifications ont été apportées au sein de la nomenclature du programme 185. Ainsi, sont créées de nouvelles actions (cf infra) : appui au réseau culturel et de coopération (08), mobilité étudiante (09), opérateurs (03), crédits centraux (11).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLF – PAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -3252,7 +3169,6 @@ Totaux 607 940 405 0 0 0
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 95 -->
 
 ### Justification par action
 
@@ -3283,7 +3199,6 @@ Les priorités pour le réseau des Alliances françaises (AF) s’inscrivent dan
 Structures associatives de droit local, les AF apportent une contribution majeure au rayonnement de la langue et de la culture françaises dans le monde. Si elles concentrent souvent leur action sur les cours de français, elles peuvent également être mobilisées dans le domaine de la coopération culturelle, notamment en l’absence d’établissement à autonomie financière (EAF) dans le pays concerné (sur la base de conventions-cadres de coopération établies entre les AF locales et les SCAC). A ce titre, le ministère veille à ce que l’action du réseau des AF soit complémentaire de celle du réseau culturel qui fédère, sous une autorité et une gouvernance commune, un dispositif unique mais multiforme, sous l’appellation « Institut français - IF ». Pour 2026, le ministère continuera d’accompagner le réseau des AF par la mise à disposition des personnels expatriés (cf. convention-cadre signée en juin 2021 et renouvelée en juillet 2024 entre le ministère et la Fondation des Alliances françaises), par l’octroi de subventions aux AF conventionnées pour soutenir leurs activités linguistiques et culturelles, par la mobilisation de dotations spécifiques dédiées à la coordination et à la modernisation du réseau (formation, démarche qualité, transformation numérique), à la création/labellisation de nouvelles Alliances (49 ont vu le jour depuis 2018), aux travaux de sécurisation de leurs locaux (en fonction notamment du contexte sécuritaire et des ouvertures ou relocalisations d’établissements), en soutien aux Alliances confrontées ponctuellement à des difficultés financières (fonds créé en 2024).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLF – PAP – Budget général / Budget annexe -->
 
 ##### Fondation des Alliances françaises (FAF)
 
@@ -3302,7 +3217,6 @@ La dynamique de modernisation de ce réseau, particulièrement vulnérable aux c
 Évolution du réseau Au cours des trois dernières années, le réseau des EAF a évolué comme suit :
 
 <!-- p. 97 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 97 -->
 
 <!-- tableau id=p097-t113 pages=97 -->
 |  | OUVERTURES | FERMETURES |
@@ -3325,7 +3239,6 @@ Projets Pour mémoire, si la programmation immobilière est mise en œuvre par l
 En 2025, 19 projets immobiliers sont en cours au sein des EAF. Par ailleurs, en raison du contexte local, des projets immobiliers ont été suspendus ou annulés (Haïti, Burkina Faso, Soudan). En 2026, une attention particulière sera portée aux opérations immobilières, qui continueront de reposer sur la maîtrise des coûts de relocalisation et d’aménagement des projets en cours.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p098-t114 pages=98 -->
 | ZONE GEO | Pays | Ville | Projet |
@@ -3362,7 +3275,6 @@ En 2025, les EAF prévoient, dans leurs budgets initiaux, des dépenses de fonct
 Les EAF anticipent cependant une hausse des recettes des billets de manifestations vendus (+12 %) et des recettes de cours (+9 %) ainsi qu’une augmentation de 9 % des parrainages et sponsors privés, par rapport aux recettes réalisées en 2024.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 99 -->
 
 Pour 2026, les perspectives du contexte économique et social mondial inciteront les EAF à poursuivre la maîtrise de leurs dépenses de fonctionnement ainsi qu’à renforcer la recherche de financements externes et l’augmentation de leur taux d’autofinancement.
 
@@ -3558,10 +3470,8 @@ Pour 2026, les perspectives du contexte économique et social mondial inciteront
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 101 -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p102-t142 pages=102-103 -->
 - **Titre** : Dépenses
@@ -3621,7 +3531,6 @@ Pour 2026, les perspectives du contexte économique et social mondial inciteront
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 103 -->
 
 <!-- tableau id=p103-t247 pages=103 -->
 - **Titre** : Comptes de provision
@@ -3664,7 +3573,6 @@ Ces crédits sont mobilisés en complément d’actions ou de projets mis en pla
 ###### Dotations de fonctionnement aux Instituts français/EAF et aux IFRE/UMIFRE (45 694 131 €)
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLF – PAP – Budget général / Budget annexe -->
 
 Les dotations de fonctionnement aux IF/EAF pluridisciplinaires et aux IFRE-UMIFRE contribuent à la couverture des charges courantes nécessaires à leur bon fonctionnement, incluant notamment les dépenses immobilières et de personnel. Elles complètent la part d’autofinancement des IF/EAF, principalement générée par les recettes propres.
 
@@ -3689,7 +3597,6 @@ En 2026, on notera plus particulièrement, dans le cadre de la politique d’att
 ###### Focus sur le Partenariat Hubert Curien
 
 <!-- p. 105 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 105 -->
 
 Le partenariat Hubert Curien (PHC) constitue un instrument d’influence historique : en 45 ans, plus de 70 PHC ont été lancés avec une soixantaine de pays partenaires. 100 000 mobilités croisées en soutien à plus de 11 000 projets scientifiques d’excellence franco-étrangers ont été mises en œuvre depuis 2005, ayant conduit à plus de 17 000 coproductions scientifiques indexées. En finançant à la fois les mobilités des chercheurs et doctorants français et celles des scientifiques étrangers, et en s’ouvrant de plus en plus aux acteurs privés, ces programmes répondent directement aux priorités de la recherche et de l’innovation françaises. Tourné à la fois vers la performance scientifique et la diplomatie d’influence, à dimension bilatérale ou régionale (financements français et étrangers), cet outil contribue à faire avancer les travaux sur les priorités globales et à positionner la recherche française (PHC régional « Danube », transfrontalier avec l’Autriche, la République tchèque, la Serbie, la Slovaquie, la Bulgarie, et le Monténégro ou encore les PHC régionaux assimilés « AmSUD Maths, Climat et STIC » avec les pays du cône Sud, et le PHC « Maghreb » qui réunit le Maroc et la Tunisie). A ce titre, le PHC participe pleinement de la mise en place d’un espace européen de la recherche (EER) en permettant l’émergence de coopérations susceptibles de croître en taille et en ampleur pouvant à terme déboucher sur des demandes de financements plus importantes, notamment dans le cadre des programmes « Horizon Europe ». Dans les pays du Sud, les PHC contribuent à la formation de docteurs de nouvelle génération qui viendront alimenter les rangs des effectifs enseignants.
 
@@ -3718,7 +3625,6 @@ Total 56 272 657 56 272 657 0 0
 Outil majeur de l’influence mis en exergue dans le plan « France 2030 » et pierre angulaire de la stratégie interministérielle « Bienvenue en France » (2018), les bourses du Gouvernement français (BGF) attribuées par le MEAE constituent un dispositif à destination d’un public d’excellence, au service de l’attractivité et du rayonnement de la France sur le long terme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLF – PAP – Budget général / Budget annexe -->
 
 Les bourses pour étudiants et chercheurs étrangers constituent à la fois :
 
@@ -3741,7 +3647,6 @@ Cette stratégie se décline selon trois axes prioritaires :
 - offrir une gestion plus qualitative des moyens alloués, en les fléchant vers des secteurs prioritaires de l’économie française (métiers en tension et secteurs stratégiques), les stratégies de renforcement de l’excellence scientifique de nos établissements et laboratoires, et le développement de l’emploi dans les pays de provenance.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 107 -->
 
 #### ACTION (69,4 %)
 
@@ -3786,7 +3691,6 @@ Le montant de la SCSP est stable par rapport à 2025. Le montant cumulé des tro
 Cette action recouvre les crédits de fonctionnement de la direction générale de la mondialisation (DGM) liés notamment aux fonctions « support » (formation, maintenance informatique, communication…) ainsi que les crédits d’intervention mis en œuvre par les services centraux.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLF – PAP – Budget général / Budget annexe -->
 
 ###### 11.1 Crédits de fonctionnement (2 379 070 €) Communication (74 000 €)
 
@@ -3811,7 +3715,6 @@ Frais de valise diplomatique (150 000 €) Cette dotation doit permettre de couv
 Ces crédits sont principalement mis en œuvre sous forme de subventions octroyées à des entités situées en France (établissements publics, associations loi 1901..), conformément aux orientations ministérielles et aux stratégies sectorielles définies par la DGM.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 109 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3849,7 +3752,6 @@ Ces crédits sont principalement mis en œuvre sous forme de subventions octroy�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p110-t151 pages=110 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -3869,7 +3771,6 @@ Ces crédits sont principalement mis en œuvre sous forme de subventions octroy�
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 111 -->
 
 ## Opérateurs
 
@@ -3906,7 +3807,6 @@ Ces établissements sont, comme les deux autres catégories d’établissements,
 Au total, le réseau des établissements homologués scolarisait 397 766 élèves en 2024/2025. Ce chiffre devrait avoisiner les 404 000 élèves à la rentrée scolaire 2025. Aujourd’hui, à la suite de crises successives (sanitaire, géopolitique, économique), le réseau des établissements français à l’étranger a repris une croissance dynamique. Le cap fixé par le président de la République est maintenu : l’effectif global s’est accru de plus de 50 000 enfants supplémentaires depuis 2018, une hausse portée notamment par le Maghreb (+2,5 %) et l’Asie (+4,2 %).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLF – PAP – Budget général / Budget annexe -->
 
 Pour l’ensemble des établissements homologués, l’Agence met en œuvre des actions de formation des personnels et des missions de suivi pédagogiques (inspections) qui permettent d’assurer un fonctionnement et des enseignements conformes aux programmes et aux standards du MEN. Elle accompagne également les établissements en situation de grave crise, au plan humain, sécuritaire ou éventuellement financier, selon des modalités adaptées à chaque situation, sous la supervision du MEAE.
 
@@ -3939,7 +3839,6 @@ A la suite de recommandations de la Cour des comptes, une personnalité extérie
 L’AEFE assure le financement de sa programmation immobilière depuis 2005, à la fois sur ses fonds propres et sur ceux des établissements en gestion directe, dans le cadre d’un schéma pluriannuel de stratégie immobilière (SPSI).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 113 -->
 
 Le SPSI en cours actuellement (2016-2020) a été validé par le conseil d’administration du 27 juin 2016. Compte tenu de la crise sanitaire, durant laquelle les chantiers en cours ont été arrêtés, et d’un travail préparatoire à réactualiser en 2021, le SPSI actuel a été prolongé, après accord de la direction de l’immobilier de l’État (DIE) et du conseil d’administration de l’Agence. Le prochain SPSI intégrera des objectifs d’accompagnement du développement des établissements, d’amélioration de la sécurité de leurs emprises, ainsi que de qualité des installations, en particulier des écoles maternelles et primaires. Il s’inscrira dans la continuité du schéma précédent, notamment en raison de la poursuite de projets déjà entamés ou du report d’autres opérations. Il veillera également à intégrer les suggestions des plans éducation, élaborés par les postes pour s’assurer que la programmation immobilière des EGD réponde aux besoins de scolarisation dans les pays d’implantation. A la suite de la suppression de l’ANEFE, un mécanisme a été mis en place permettant aux établissements conventionnés et partenaires d’emprunter pour leur projet immobilier. Le nouveau dispositif a été adopté en LFI 2021. Il permet que les garanties soient octroyées directement par l’État, et non plus par l’intermédiaire de l’ANEFE. Une commission interministérielle chargée d’émettre un avis sur l’octroi de la garantie de l’État aux établissements d’enseignement français à l’étranger se réunit désormais régulièrement afin d’étudier les demandes émanant des établissements.
 
@@ -3958,7 +3857,6 @@ A ce titre, les mesures du plan de développement de l’enseignement français 
 Les 16 instituts régionaux de formation (IRF), créés pour former le personnel de l’EFE, notamment les recrutés locaux, poursuivront leur montée en charge, dans un contexte financier contraint et inflationniste présentant de nouveaux défis, notamment en termes de ressources humaines et d’équilibre budgétaire. Tous les pays pilotes (11 pays identifiés en 2023) ont fait l’objet d’études de potentiel et les postes interviennent désormais dans ces actions de prospection et de dialogue avec les opérateur éducatifs locaux. Afin d’améliorer l’articulation entre l’enseignement français à l’étranger et l’enseignement supérieur, le nombre de boursiers France Excellence Major sera porté à 1 000 étudiants par année académique, d’ici 2028, contre 850 en 2023, 880 en 2024 et 910 en 2025. Ces boursiers incarnent l’excellence académique des établissements d’enseignement français à l’étranger, où le taux de réussite au baccalauréat est de 98 %.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p114-t151 pages=114 -->
 - **Titre** : FINANCEMENT APPORTE A L’OPERATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4000,7 +3898,6 @@ L’écart entre les données de la LFI 2025 et celles votées en budget initial
 - d’autre part, l’adoption tardive d’amendements ayant été imputés sur la subvention pour charges de service public de l’Agence qui n’ont pu être pris en considération lors du vote du budget initial de l’opérateur, en novembre 2024.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 115 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -4034,7 +3931,6 @@ Il exerce ses missions selon les orientations définies conjointement par ses mi
 - La gestion de bourses, de stages et d’autres programmes de la mobilité internationale des étudiants et des chercheurs ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLF – PAP – Budget général / Budget annexe -->
 
 - La promotion et le développement de l’enseignement supérieur dispensé au moyen des nouvelles technologies de l’information et de la communication.
 
@@ -4061,7 +3957,6 @@ Outre les subventions pour charges de service public du MEAE et du MESR, Campus 
 Ces recettes sont estimées à 10,9 M€ au BI 2025, une prévision en baisse par rapport à l’exécution 2024 (-1,18 M€ soit -9,8 %). Enfin, l’opérateur devrait présenter prochainement un nouveau schéma pluriannuel de stratégie immobilière (SPSI). Perspectives 2026
 
 <!-- p. 117 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 117 -->
 
 L’année 2026 sera la première du nouveau contrat d’objectifs et de performance de l’opérateur, centré sur la consolidation du modèle économique de Campus France et sur les nouvelles orientations de la politique d’attractivité de la France. Ces dernières visent une approche plus qualitative des objectifs d’attractivité qui s’imposent à l’ensemble des acteurs de la chaîne de l’attractivité dont l’opérateur Campus France est un pivot : amélioration de l’accueil et du suivi des étudiants boursiers et chercheurs, prise en compte des priorités géographiques du MEAE, priorité à l’excellence des candidats à la mobilité vers la France, priorisation des niveaux master-doctorat et post-doctorat. Les chantiers principaux concerneront ainsi :
 
@@ -4107,7 +4002,6 @@ L’année 2026 sera la première du nouveau contrat d’objectifs et de perform
 En PLF 2026, le montant de la subvention pour charges de service public allouée à Campus France depuis le programme 185 est à un niveau équivalent à celui de la LFI 2025. Aucune subvention pour charges d’investissement n’est demandée en PLF 2026 pour l’opérateur, ce dernier autofinançant, à ce jour, ses investissements.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLF – PAP – Budget général / Budget annexe -->
 
 Les crédits prévus en transferts du P 185 pour 55,1 M€ correspondent à des crédits pour les bourses des étudiants étrangers.
 
@@ -4137,7 +4031,6 @@ Créé par la loi du 27 juillet 2010 et constitué par le décret n° 2010-1695 
 L’Institut français est l’opérateur « pivot » de l’action culturelle extérieure de la France. Il assure la promotion et l’accompagnement à l’étranger de la culture française, le développement des échanges avec les cultures européennes, francophones et étrangères, le soutien à la structuration des secteurs culturels locaux, de même que la diffusion du patrimoine cinématographique et audiovisuel français ainsi que le soutien à la circulation des écrits, des œuvres et des auteurs francophones. Son périmètre d’action comprend également la promotion et l’accompagnement à l’étranger des idées et des savoirs, l’enseignement à l’étranger de la langue française, l’information du réseau culturel français à l’étranger, des institutions et des professionnels étrangers sur l’offre culturelle française, la formation professionnelle des personnels du réseau culturel français à l’étranger et le développement de plateformes numériques dans ces différents domaines à destination du réseau et des publics. Il contribue au rayonnement de la France lors d’événements internationaux (Saisons culturelles et Biennales notamment).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 119 -->
 
 L’Institut français n’est pas la tête de pont du réseau des instituts français locaux dans le monde, qui relève exclusivement du MEAE. Il a néanmoins vocation à appuyer le réseau culturel français à l’étranger (SCAC, IF locaux, Alliances Françaises, centres binationaux) via notamment des activités d’expertise, de conseil, de formation, la mise à disposition de ressources ou encore le cofinancement de projets. Afin de renforcer les synergies entre le réseau des Instituts français et des Alliances Françaises, un rapprochement fonctionnel a eu entre l’opérateur et la Fondation des Alliances Françaises (FAF). Ce rapprochement a été formalisé par une convention tripartite entre le MEAE, la FAF et l’Institut français en 2019 puis renouvelée le 19 juillet 2023 : le soutien au FLE, la diffusion culturelle, la professionnalisation des agents du réseau des AF et la mise en œuvre de la démarche qualité sont désormais confiés à l’IF.
 
@@ -4162,7 +4055,6 @@ L’Institut français est également inscrit dans la démarche du contrôle int
 ##### Perspectives 2026
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLF – PAP – Budget général / Budget annexe -->
 
 Les priorités et perspectives pour 2026 s’inscriront dans le cadre du COP 2025-2027. Le document fixe à l’opérateur les objectifs suivants : 1) Soutenir et animer l’action du réseau de coopération et d’action culturelle français à l’étranger, 2) Accompagner les créateurs et les industries culturelles et créatives (ICC) françaises dans leur développement à l’international, 3) Renforcer le dialogue entre les cultures, les langues et les sociétés, 4) Renforcer le pilotage interne de l’opérateur pour le rendre plus agile, performant et responsable. L’action de l’Institut français s’inscrit par ailleurs dans le cadre de la mise en œuvre de la feuille de route de l’Influence, de l’agenda transformationnel et du CICID. L’opérateur poursuivra en 2026, dans la mesure des moyens disponibles, son soutien au réseau culturel français à l’étranger (conseils, expertise, financements, formations, etc.) et la mise en œuvre de ses programmes emblématiques (Pavillons français à la Biennale de Venise et au Festival de Cannes, « Face à la guerre – Dialogues européens », etc.). Il organisera également la Saison Méditerranée 2026, et continuera sa participation à l’agenda transformationnel à travers différents projets : projet FEF Création 2, fonds Cinémathèque Afrique, participation au GIP de préfiguration de la Maison des mondes africains (MansA), etc.
 
@@ -4193,7 +4085,6 @@ En PLF 2026, le montant de la subvention pour charges de service public versée 
 La différence entre le montant inscrit en LFI 2025 et le budget initial 2025 de l’opérateur tient à l’application de la mise en réserve pondérée. Aucune subvention pour charges d’investissement n’est demandée en PLF 2026 pour l’opérateur, ce dernier autofinançant, à ce jour, ses investissements.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 121 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPERATEUR
 
@@ -4217,7 +4108,6 @@ La différence entre le montant inscrit en LFI 2025 et le budget initial 2025 de
 # PROGRAMME 151 : Français à l'étranger et affaires consulaires
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLF – PAP – Budget général / Budget annexe -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4236,7 +4126,6 @@ Les postes consulaires sont également en première ligne en matière de sécuri
 En 2026, les consulats, service public de proximité, continueront de soutenir nos compatriotes en difficulté, grâce à l’attribution d’aides sociales et d’aides à la scolarité. Le soutien de l’État à la scolarisation dans le réseau des établissements français à l’étranger des enfants en situation de handicap sera renforcé en 2026.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 125 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -4253,7 +4142,6 @@ En 2026, les consulats, service public de proximité, continueront de soutenir n
 ##### INDICATEUR 2.1 : Dématérialisation des services consulaires
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLF – PAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4303,7 +4191,6 @@ L’indicateur 1.1 permet la mesure d’une productivité moyenne mensuelle.
 ##### La lecture de cet indicateur suppose des précautions méthodologiques car il ne tient compte ni des spécificités du traitement des demandes en poste ni de la structure des équipes consulaires.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 127 -->
 
 ##### Administration des Français (réseau)
 
@@ -4324,7 +4211,6 @@ L’actualisation des cibles à compter de 2025 intègre la fin des développeme
 La montée en puissance des moyens de traitement s’est poursuivie en 2025 grâce à la création de nouveaux ETPT et à la rationalisation de l’organisation des services de visas entamée en 2023, notamment dans le cadre de la mise en œuvre des recommandations du rapport Hermelin (regroupements des services des visas en Afrique du Sud en 2024, en RDCongo en 2025). Pour la période de 2025, 2026, 2027, les cibles, évaluées en fonction des volumes 2024, restent stables.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLF – PAP – Budget général / Budget annexe -->
 
 #### INDICATEUR mission
 
@@ -4380,7 +4266,6 @@ Par ailleurs, les passeports peuvent, sous certaines conditions, être envoyés 
 ##### État civil - exploitation des actes (SCEC)
 
 <!-- p. 129 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 129 -->
 
 Du fait des correctifs informatiques apportés depuis 2024, les délais de délivrance d’actes d’état civil (3) devraient se rapprocher des 4 jours en moyenne en 2025.
 
@@ -4421,7 +4306,6 @@ Les contrôles renforcés et les vérifications auprès de l’état civil local
 La refonte des applications d’état civil en poste, à la faveur du projet RECE, nécessitera un temps de formation et d’adaptation des agents à leur nouvel outil de travail. Une évolution à la baisse de la cible est envisagée à partir de 2027.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLF – PAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 2 – Simplifier les démarches administratives
 
@@ -4467,7 +4351,6 @@ Les Français de l’étranger réalisent de plus en plus de démarches en ligne
 Après la hausse exceptionnelle de 2024, effet des élections européennes et législatives qui ont incité les Français à s’inscrire au Registre, ce taux devrait continuer de s’élever à 35 % en 2025 et 2026. L’inscription au Registre est désormais systématiquement proposée aux usagers à l’occasion de démarches administratives conduites auprès des postes (demandes de TIV notamment). Une nouvelle hausse significative est anticipée en 2027, année de l’élection présidentielle.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 131 -->
 
 ## Présentation des crédits, des taxes affectées et des dépenses fiscales
 
@@ -4504,7 +4387,6 @@ Après la hausse exceptionnelle de 2024, effet des élections européennes et l�
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLF – PAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t209 pages=132 lignes="LFI 2025|PLF 2026|Prévision indicative 2027|Prévision indicative 2028" -->
 - **Titre** : PRESENTATION DES CREDITS PAR TITRE POUR 2025, 2026, 2027 ET 2028
@@ -4545,7 +4427,6 @@ Après la hausse exceptionnelle de 2024, effet des élections européennes et l�
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 133 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -4586,7 +4467,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Conformément à l’arrêté pris le 18 mars 2025 fixant la liste des zones géographiques concernées par un appel à quitter la zone ou une opération de retour collectif pour l’application au titre de l’année 2024 du dégrèvement de la taxe d’habitation sur les résidences secondaires prévu à l’article 1414 A du code général des impôts, la liste des zones géographiques est la suivante : Haïti, Iran, Liban et Vanuatu.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLF – PAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -4622,7 +4502,6 @@ A compter du 1er janvier 2026, la gestion des frais relatifs aux soins médicaux
 Un transfert en base de 500 000 €, émanant du programme 151, abondera les crédits du programme 204 « Prévention, politique sanitaire et offre de soins ».
 
 <!-- p. 135 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 135 -->
 
 ### Dépenses pluriannuelles
 
@@ -4660,7 +4539,6 @@ Les engagements non couverts par des paiements au 31 décembre 2025 devraient s�
 - engagements pluriannuels 403 k€, dont 377 k€ pour les dépenses de développement du vote par internet et 26 k€ pour les dépenses d’affranchissement du SCEC sur marché ACMA4 engagées en 2024 .
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLF – PAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4716,7 +4594,6 @@ Les crédits inscrits au PLF 2026 s’établissent à 44,58 M€ en CP. La hauss
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 137 -->
 
 ##### Pôle Assemblée des Français de l’étranger (AFE) - Indemnités des conseillers et fonctionnement : 2 642 990 € (+98 k€)
 
@@ -4731,7 +4608,6 @@ Comme en 2025, le budget de fonctionnement de l’AFE intègre l’organisation 
 - Indemnités des conseillers des Français de l’étranger : 2,05 M€ (+50 k€) Les conseillers des Français de l’étranger reçoivent deux indemnités semestrielles fixées par le décret n° 2014-144 du 18 février 2014 relatif aux conseils consulaires. Les textes prévoient également un remboursement en cas de dépassement des frais de déplacement dans l’exercice du mandat de conseiller consulaire, ainsi qu’une allocation d’assurance annuelle.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLF – PAP – Budget général / Budget annexe -->
 
 Compte tenu de la revalorisation des taux des indemnités de mission et dans la perspective du renouvellement de l’Assemblée des Français de l’étranger, les crédits demandés pour 2026 sont en légère hausse.
 
@@ -4756,7 +4632,6 @@ L’expérimentation de la dématérialisation de l’établissement et de la d�
 Conséquence de la croissance de la communauté française à l’étranger et de l’augmentation des évènements d’état civil enregistrés par les Français de l’étranger, l’activité du SCEC liée à l’exploitation des actes (mise à jour et délivrance de copies) continue mécaniquement de croître. Malgré un contexte inflationniste qui impacte surtout les contrats postaux, les dépenses de fonctionnement restent stables notamment grâce à la négociation de meilleures conditions tarifaires pour la reliure des registres du SCEC.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 139 -->
 
 - Expertise juridique locale pour mieux lutter contre la fraude à l’état civil : 29 k€ (+9 k€)
 
@@ -4781,7 +4656,6 @@ La dotation permettra également d’organiser les journées du réseau consulai
 - Agences consulaires : 1,2 M€ (=)
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLF – PAP – Budget général / Budget annexe -->
 
 Grâce au réseau des 506 agences consulaires réparties dans 100 pays, les consuls honoraires constituent des relais de proximité extrêmement utiles auprès de nos communautés établies à l’étranger. Plus précisément, ils contribuent à la protection des ressortissants français en difficulté, résidents ou de passage, et agissent en relais administratif des consulats, et possiblement relais d’influence, en fonction de leurs profil et rôle auprès des communautés locales. Ils jouent un rôle notamment en matière de coopération éducative ou culturelle, ou dans le cadre d’opérations de promotion économique. Le budget est reconduit à hauteur de 1,2 M€ afin d’accompagner efficacement notre réseau de consuls honoraires.
 
@@ -4806,7 +4680,6 @@ Poursuivant les efforts de simplification et de dématérialisation des services
 - La poursuite de l’expérimentation du renouvellement des passeports sans comparution lancée entre mars 2024 et février 2025 pour les Français résidant au Canada et au Portugal. Cette démarche nécessite des adaptations de l’application Registre, du système de télépaiement en ligne ainsi que du cadre règlementaire. A la suite du rapport d’évaluation de l’expérimentation élaboré par l’Inspection générale des affaires étrangères et l’Inspection générale de l’administration du ministère de l’Intérieur, la décision a été prise le 10 mars 2025 de poursuivre, pour une durée de deux ans, cette expérimentation au Portugal et au Canada et de l’étendre à l’Australie ainsi qu’à l’Espagne.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 141 -->
 
 L’expérimentation reprendra à l’automne 2025, une fois les chantiers juridiques aboutis, et les prochains travaux devront permettre de définir les futures étapes de son déploiement, en veillant notamment à garantir les fondamentaux de la protection de l’identité ;
 
@@ -4829,7 +4702,6 @@ Trois objectifs majeurs sont poursuivis à travers cette démarche de dématéri
 La première étape du projet concerne la délivrance d’extraits et de copies d’actes. Axée sur la simplification des démarches à l’usager et la réduction des coûts, cette fonctionnalité est effective depuis mars 2021. Plus de 4 millions de documents ont déjà été délivrés électroniquement dans des délais d’obtention considérablement réduits (moins de 4 jours en moyenne depuis 2024). La seconde étape est intervenue en janvier 2024, avec le début de la dématérialisation des documents d’état civil consignés dans les registres et la création des premiers actes dématérialisés, signés, horodatés et archivés électroniquement. La loi n° 2024-538 du 13 juin 2024 visant à poursuivre la dématérialisation de l’état civil du ministère de l’Europe et des affaires étrangères a inscrit dans le droit commun la possibilité, pour le MEAE, de délivrer de façon dématérialisée des copies et extraits d’actes d’état civil. Elle prolonge également jusqu’au 10 juillet 2027 l’expérimentation sur son volet de création et mise à jour électroniques des actes d’état civil.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLF – PAP – Budget général / Budget annexe -->
 
 Ces orientations guident les travaux des années à venir et tout particulièrement de l’année 2025 : l’accélération des développements informatiques engagée permettra notamment d’ici la fin de l’année de consolider la migration des données d’état civil vers les nouvelles bases applicatives.
 
@@ -4852,7 +4724,6 @@ Le centre d’appels Service France Consulaire (SFC) est l’un des quatre proje
 L’objectif d’une couverture mondiale fin 2025 sera atteint avec l’intégration de l’Amérique et de l’Océanie. Ce déploiement, avec un élargissement progressif des horaires d’ouverture pour atteindre à terme 7h-22h, a nécessité un renforcement des effectifs du prestataire et du MEAE. De fait, le déménagement du centre d’appel vers une structure appropriée s’est imposé : les sites de Laval et Clichy ont été retenus pour accueillir les téléconseillers du prestataire disposant de locaux sur place et des postes de travail pour les agents du MEAE ont été créés à Nantes.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 143 -->
 
 Le budget pour le Service France Consulaire sera de 5 M€ en 2026, soit une baisse de 0,9 M€ par rapport à la LFI 2025, grâce aux économies tarifaires réalisées dans le cadre du nouveau marché entré en vigueur en mai 2025.
 
@@ -4886,7 +4757,6 @@ Ainsi, 2,15 M€ seront consacrés à l’organisation matérielle et logistique
 Ces crédits ont vocation à soutenir les projets d’associations de personnes adoptées qui interviennent dans le domaine de la recherche des origines. En particulier, le projet Racine mis en œuvre par la branche française du Service social international (SSI-France) visant à accompagner les personnes adoptées dans la quête de leurs origines dans dix pays aux conditions réputées difficiles (Brésil, Bulgarie, Colombie, Haïti, Madagascar, Roumanie, Sri Lanka, Côte d’Ivoire, Guatemala, Pérou) a vocation à être maintenu et développé. Les crédits de subvention ont également pour objectif de soutenir et de professionnaliser les organismes autorisés pour l’adoption (OAA) dont la MAI assure la tutelle et le pilotage, ainsi que la Fédération française des OAA (FFOAA) et l’association Enfance et Famille d’adoption (EFA), qui effectuent des activités de formation au bénéfice des candidats à l’adoption et des personnels des OAA.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLF – PAP – Budget général / Budget annexe -->
 
 Comme en 2025, la priorité en 2026 portera sur les projets de recherche des origines, conformément aux recommandations du rapport de la mission d’inspection interministérielle relatives aux pratiques illicites dans l’adoption internationale en France.
 
@@ -4917,7 +4787,6 @@ La dotation de 1,4 M€ (+200 k€) permettra de garantir le versement de subven
 - Caisse des Français de l’Étranger : 380 k€ (-380 k€)
 
 <!-- p. 145 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 145 -->
 
 Régie par le code de la sécurité sociale et placée sous la tutelle des ministères en charge du budget et de la santé, la Caisse des Français de l’étranger (CFE) est une caisse de sécurité sociale qui, à la différence des caisses primaires d’assurance maladie métropolitaines, est un organisme de droit privé assurant une mission de service public. La loi de modernisation sociale du 17 janvier 2002 a institué un dispositif d’aide à l’accès à la CFE en créant une « troisième catégorie » pour nos compatriotes résidant à l’étranger (hors espace économique européen) dont les ressources sont inférieures à la moitié du plafond fixé par la sécurité sociale.
 
@@ -4946,7 +4815,6 @@ Les CMS, au nombre de 10 en 2025 dont 7 soutenus financièrement par le programm
 - Soutien au tissu associatif des Français de l’étranger (STAFE) : 1,6 M€ (=)
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLF – PAP – Budget général / Budget annexe -->
 
 Mis en place en 2018, ce dispositif repose sur l’attribution de subventions à des projets de nature éducative, caritative, culturelle ou d’insertion socio-économique et qui contribuent au soutien des Français à l’étranger. Ces projets bénéficient impérativement à des usagers français, dans le but précité de les aider au plan éducatif, caritatif, culturel ou économique. Les projets du STAFE, qui permettent d’entretenir le lien avec la France, viennent compléter, tout en s’en distinguant, les programmes existants d’aide sociale aux Français gérés par nos postes diplomatiques et consulaires. Ils se distinguent également des subventions versées dans le secteur culturel et éducatif qui dépendent d’autres programmes budgétaires et ne s’adressent pas spécifiquement aux Français de l’étranger.
 
@@ -4975,7 +4843,6 @@ La baisse du nombre d’élèves boursiers, observée depuis 2022, s’est pours
 L’enveloppe allouée aux élèves à besoins éducatifs particuliers permet de venir en aide aux élèves français inscrits dans un établissement de l’AEFE qui, du fait de leur handicap, ont besoin d’un ASESH (accompagnant à la scolarité d’un élève en situation de handicap) pour suivre leur scolarité dans de bonnes conditions. Lors de sa création en 2018, ce dispositif ne concernait que les élèves boursiers. Dans un souci de promotion de l’éducation inclusive, le dispositif a été étendu depuis le 1er septembre 2021 à tous les élèves scolarisés dans un établissement de l’AEFE, qu’ils soient boursiers ou non. Afin de répondre aux besoins croissants (notamment au regard de l’exécution des crédits dédiés à l’AESH en 2024), le montant de l’enveloppe est porté à 2,5 M€ en 2026.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF – PAP – Budget général / Budget annexe 147 -->
 
 #### ACTION (1,4 %)
 
@@ -5003,7 +4870,6 @@ Depuis 2022, le programme 151 est chargé de la gestion des frais de justice ind
 La résorption du stock de dossiers anciens en 2025 (années 2011 à 2024) et une légère baisse tendancielle du flux de nouveaux dossiers constatée au premier semestre 2025 permettent de réduire la dotation demandée en 2026 à 2,2 M€ (soit une baisse de 1,6 M€). En surcroît de cette dotation, le programme 151 reçoit chaque année en cours de gestion le remboursement de la part du ministère de l’Intérieur à hauteur de 50 % des frais de justice engagés lors de l’exercice budgétaire précédent, ce qui vient augmenter la capacité budgétaire destinée au paiement des dossiers.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLF – PAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

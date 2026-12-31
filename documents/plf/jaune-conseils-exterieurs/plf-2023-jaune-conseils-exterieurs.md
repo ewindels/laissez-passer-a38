@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -62,7 +61,6 @@ Ce rapport publié à l’occasion du dépôt du projet de loi de finances pour 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 7 -->
 
 # Orientations stratégiques
 
@@ -95,7 +93,6 @@ La responsabilité du recours aux prestations intellectuelles au sein de chaque 
 La circulaire précitée a en effet défini un dispositif de contrôle interne à mettre en œuvre par chaque ministère. Elle a également fixé plusieurs principes dans la conduite des missions de prestations intellectuelles en termes de responsabilité et d’évaluation, de prévention des conflits d’intérêts et de protection des données. La mise en place de cette politique de recours fera l’objet à l’automne 2022 d’une mission inter-inspections demandée par la Première ministre qui vérifiera particulièrement la mise en place adéquate des dispositifs de pilotage et d’encadrement dans chacun des ministères.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Recours aux conseils extérieurs PLF 2023 -->
 
 #### Dispositif ministériel de pilotage, d’encadrement et de contrôle interne des dépenses de conseil
 
@@ -130,7 +127,6 @@ Au début de l’année 2022, en associant à ses travaux la direction des achat
 - Design
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 9 -->
 
 - Sciences comportementales
 
@@ -173,7 +169,6 @@ Le montant de cet accord-cadre a été estimé à 150 M€ HT pour les quatre an
 Les montants engagés sur le précédent accord-cadre actuel étaient de 270 M€ sur les quatre années d’exécution. Il a été décidé, au regard des objectifs de la circulaire du 19 janvier 2022, d’établir pour ce nouveau support un maximum de 200 M€ HT, soit 50 M€ par an.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Recours aux conseils extérieurs PLF 2023 -->
 
 Cette diminution du montant est cohérente avec l’objectif de réduction des dépenses de conseil de 15 % - qui s’applique néanmoins à un périmètre beaucoup plus large - mais aussi avec les règles de non exclusivité et d’exclusion du marché.
 
@@ -202,7 +197,6 @@ Pour chaque mission, les consultants devront indiquer s’ils sont ou non dans u
 L’accord-cadre prévoit un renforcement des mesures de sécurité informatique attendues du titulaire, ainsi qu’une destruction automatique des données récoltées après leur restitution à l’administration dans un délai d’un mois. Les titulaires ne peuvent utiliser les données collectées dans le cadre des prestations du marché à d’autres fins que celles prévues par la mission. Des contrôles sur place pourront être menés par l’administration chez les titulaires.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 11 -->
 
 Des clauses additionnelles de sécurité informatique viennent renforcer ces dispositions, élaborées collégialement et validées par la direction interministérielle du numérique (DINUM) et l’agence nationale de la sécurité des systèmes d’information (ANSSI). Le Règlement Général sur la Protection des Données (RGPD) sera également appliqué à chaque prestation et ses modalités d’application seront inscrites au contrat et appliquées finement en fonction des missions réalisées.
 
@@ -225,7 +219,6 @@ La capitalisation est assurée par deux vecteurs :
 - Le second est intégré à l’accord-cadre qui inclut l’obligation pour les cabinets de conseil de fournir des documents spécifiques dédiés à la capitalisation des projets. L’objectif est de fournir les éléments méthodologiques ou les concepts développés qui pourraient être utiles pour d’autres projets.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Recours aux conseils extérieurs PLF 2023 -->
 
 ## Synthèse des dépenses réalisées
 
@@ -276,7 +269,6 @@ Ces groupes de marchandises relèvent en effet de démarches métiers d’une na
 Le montant des engagements au cours du premier semestre 2021 était de 131M€ (engagements comptabilisés entre le 1er janvier 2021 et le 30 juin 2021). Il est donc constaté une diminution des engagements d’environ 10 % entre le premier semestre 2021 et le premier semestre 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 13 -->
 
 ### Répartition des engagements par ministère
 
@@ -308,7 +300,6 @@ Le montant des engagements au cours du premier semestre 2021 était de 131M€ (
 Le ministère de l’Intérieur, le ministère de la Transition écologique et le ministère de l’Économie, des Finances et de la Relance concentrent plus de la moitié des engagements en 2021. Il est à noter cependant que la mission « Transformation et fonction publiques » ainsi que le programme 363 - « Compétitivité » au titre de la mission « Plan de relance » portent des dispositifs de financement au profit des autres ministères pour accompagner la transformation de l’action publique ou accompagner la transformation numérique des administrations.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Recours aux conseils extérieurs PLF 2023 -->
 
 Les graphiques suivants présentent pour chacun de ces deux programmes la répartition par ministère des autorisations d’engagement consommées.
 
@@ -369,7 +360,6 @@ Justice
 Services du Premier ministre Répartition des ministères bénéficiaires
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 15 -->
 
 <!-- tableau id=p015-t172 pages=15 -->
 - **Titre** : Répartition des commandes de conseils extérieurs par mission du budget de l’État
@@ -382,7 +372,6 @@ Services du Premier ministre Répartition des ministères bénéficiaires
 La première mission en volume budgétaire d’engagements en 2021 et en 2022 est la mission Écologie, développement et mobilité durables avec les prestations d’appui au ministère de la Transition écologique pour le déploiement de l’éolien en mer (P174, 26,8 M€ en 2021 et 2022), des appuis métiers techniques ponctuels sur les coûts du nucléaire, le contrôle des certificats d’économies d’énergie ou les mobilités. A noter que plusieurs de ces engagements sont pris pour le compte d’autorités administratives indépendantes relevant du périmètre de la mission (cf. infra).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Recours aux conseils extérieurs PLF 2023 -->
 
 Certains de ces marchés, même s’ils sont imputés sur la nature d’achat « Conseils et expertise métier » ne s’assimilent que très partiellement à des prestations intellectuelles, car ils comportent une très forte dimension technique : les études relatives au déploiement de l’éolien en mer nécessitent la mobilisation de moyens nautiques importants, les contrôles des certificats d’économie d’énergie (CEE) ou la surveillance des véhicules correspondent à des opérations physiques de contrôles de réalisation de travaux ou de la qualité des matériaux (contrôles CEE) ou mobilisent des compétences ou des installations dont l’administration ne dispose pas (bancs d’essai de véhicules par exemple pour des contrôles d’émissions de polluants).
 
@@ -391,7 +380,6 @@ La deuxième mission est Cohésion des territoires avec plusieurs projets d’ac
 La troisième mission est Contrôle de la circulation et du stationnement routiers avec le marché d’assistance à maîtrise d’ouvrage pour le contrôle automatisé. Des prestations d’assistance à maîtrise d’ouvrage pluridisciplinaires pour l’innovation, le développement, l’évolution et l’expérimentation d’équipements de contrôle automatisé et de dispositifs associés (P751, 30,3 M€)
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 17 -->
 
 ### Répartition des commandes de conseils extérieurs par titulaire
 
@@ -420,7 +408,6 @@ La concentration des dépenses sur certains fournisseurs est limitée en raison 
 - SOPRA STERIA GROUP a fait l’objet de 34 commandes pour un montant total de 25,74 M€. La plupart ont concerné un marché d’assistance à maîtrise d’ouvrage auprès du département du contrôle automatisé de la délégation à la circulation et la sécurité routière du ministère de l’Intérieur. Ce marché a porté sur l’appui à ce service dans ses fonctions de pilotage et de coordination des différents contrats actuels ainsi que de l’ensemble des acteurs, institutionnels ou privés, concourant au fonctionnement du contrôle automatisé.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Recours aux conseils extérieurs PLF 2023 -->
 
 - TECNO AMBIENTE SL a fait l’objet de 6 commandes pour un montant total de 25,36 M€ au titre d’un marché de la direction générale de l’énergie et du climat (DGEC) du ministère de la Transition écologique ayant pour objet la réalisation d’études géophysiques pour l’implantation d’un parc éolien flottant de 250 MW au large de la Bretagne et son raccordement. Dans le cadre de cette expertise métier, le prestataire a mis à disposition un navire et un équipage pour étudier les zones d’implantation, réaliser des tests de forage en pleine mer, etc.
 
@@ -431,7 +418,6 @@ La concentration des dépenses sur certains fournisseurs est limitée en raison 
 - EUROGROUP CONSULTING FRANCE a fait l’objet de 129 commandes pour un montant de 16,07 M€. Ses missions ont porté notamment sur l’accompagnement de la démarche de transformation « DGALN Demain » (P135, 1,3 M€), l’accompagnement du commissariat général au développement durable dans la mise en œuvre de la loi climat et résilience (P159, 1,3 M€), l’appui dans la réorganisation du ministère de la Culture (P224), 0,8 M€ ou différents accompagnement sur des projets ministériels du FTAP (P349, 2,3 M€) : service d’accès aux soins du ministère de la Santé, développement de l’identité numérique pour le ministère de l’Intérieur.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 19 -->
 
 ### Répartition des commandes de conseils extérieurs par nature d’achat
 
@@ -497,7 +483,6 @@ La moitié des dépenses de prestations intellectuelles par des conseils extéri
 Les dépenses de conseil et d’expertise métier représentent un tiers des dépenses totales sur la période 2021 – premier semestre 2022. Les dépenses de conseil et d’expertise dans le domaine juridique représentent 8 % des dépenses.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Recours aux conseils extérieurs PLF 2023 -->
 
 <!-- tableau id=p020-t162 pages=20 -->
 - **Titre** : Respect de la cible de réduction d’engagement en 2022
@@ -510,7 +495,6 @@ Les dépenses de conseil et d’expertise métier représentent un tiers des dé
 A l’issue du premier semestre 2022, l’objectif de réduction des engagements de prestations intellectuelles par des conseils extérieurs est tenu. La consommation des autorisations d’engagement est proche de la moitié du plafond d’engagement retenu pour 2022. Ce plafond correspond au montant des dépenses engagées en 2021 diminué de 15 %. L’examen de la consommation et du respect des cibles fait l’objet d’une discussion régulière entre les ministères et les contrôleurs budgétaires et comptables ministériels, notamment en septembre / octobre dans le cadre des réunions de compte rendu de gestion.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 21 -->
 
 # Politiques ministérielles de recours aux conseils extérieurs
 
@@ -535,7 +519,6 @@ Le choix de recourir ou non à des conseils extérieurs prend en compte plusieur
 [^1]: 1 Source : restitution Chorus « Liste des engagements juridiques ».
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Recours aux conseils extérieurs PLF 2023 -->
 
 S'agissant de l'exercice 2021, les principales dépenses concernaient les conseils en stratégie et organisation (dont 78 % réalisées auprès de prestataires référencés dans l'accord-cadre interministériel relatif à la transformation publique).
 
@@ -564,7 +547,6 @@ Depuis 2018 pour le conseil en stratégie et organisation, et depuis 2021 pour l
 C’est en se fondant sur l’expérience acquise depuis 2018 (dispositif mis en place et piloté par le cabinet du ministre), mais également en tenant compte de l’organisation du MINARM et des enjeux particuliers liés à ses missions, que le dispositif de contrôle interne au MINARM a fait l’objet d’une mise à jour, conformément aux dispositions de la circulaire du gouvernement de janvier 2022. Ce nouveau dispositif est d’ores et déjà mis en œuvre. La DITP a ainsi participé au comité d’engagement du 7 juillet 2022.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 23 -->
 
 ## Culture
 
@@ -593,7 +575,6 @@ En 2021, la somme des engagements pour le ministère de la Culture, sur la missi
 Au 1er semestre 2022, la somme des engagements pour le ministère de la Culture représente 2,7 M€ d’AE. Les principales commandes de transformation transverse réalisées l’ont été dans le cadre de la poursuite du déploiement de la réforme « Patronum » en DRAC, qui vise à améliorer l’accueil et l’expérience des usagers des services publics ou encore dans le cadre d’expérimentations innovantes menées par l’atelier du numérique rattaché au service du numérique. Les commandes les plus importantes pour les services métiers concernent la DGMIC (étude relative à la publicité segmentée pour les services de la télévision) et la DGPA pour le compte du département des recherches subaquatiques et sous-marines et dans le cadre de ses opérations de restauration des monuments historiques via les DRAC.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Recours aux conseils extérieurs PLF 2023 -->
 
 A la suite de la circulaire du Premier ministre du 19 janvier 2022, une note précisant la mise en œuvre de cette circulaire au ministère de la Culture a été élaborée au niveau du secrétariat général et a été partagée avec l’ensemble des directions générales ainsi que l’inspection générale des affaires culturelles (IGAC) le 26 avril dernier.
 
@@ -620,7 +601,6 @@ Ainsi, le dispositif ministériel d’encadrement défini dans une instruction m
 Le dispositif de contrôle a priori commun au MEFSIN et au MFTP (hors DITP) est organisé à deux niveaux : (1) au niveau ministériel de manière ciblée pour les dossiers à enjeux et dès le premier euro pour les prestations en matière de conseil en stratégie et politiques publiques ; (2) au niveau de chacune des directions et services pour les autres dossiers. Cette gouvernance ministérielle sera évaluée et ajustée à échéances régulières.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 25 -->
 
 ## Éducation nationale et Jeunesse / Enseignement supérieur et Recherche
 
@@ -661,7 +641,6 @@ Sur le périmètre du ministère de l’Enseignement supérieur et de la Recherc
 - pour le Haut Conseil de l’évaluation de la recherche et de l’enseignement supérieur (Hcéres) : Prestations de conseil en affaires publiques (AE : 107 k€) ; conseil et assistance à la conception et à la mise en œuvre opérationnelle de la stratégie de communication (AE : 58 k€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Recours aux conseils extérieurs PLF 2023 -->
 
 ## Europe et Affaires étrangères
 
@@ -688,7 +667,6 @@ Le niveau d’engagement constaté au 1er semestre 2022 est en diminution par ra
 Le niveau des engagements constaté sur la période est lié au portage de projets de transformations publiques imputés sur les programmes budgétaires interministériels portés par le MFTP (P349 et P352), les engagements sur ces deux programmes interministériels représentent plus de 90 % des dépenses engagées par le MTFP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 27 -->
 
 Concernant les crédits de paiement (CP), leur montant s’élève à 7,2 M€ pour le 1er semestre 2022, soit 53 % du montant des dépenses de 2021 (13,6 M€). Ce niveau de dépense est également corrélé à la prise en charge de projets de transformation publique sur les programmes budgétaires interministériels P349 et P352, le total des imputations sur ces deux programmes représente plus de 90 % des dépenses du MTFP.
 
@@ -721,7 +699,6 @@ Enfin, le ministère a renforcé le respect des bonnes pratiques dans l’exécu
 Certains points de ce dispositif sont en cours de validation.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Recours aux conseils extérieurs PLF 2023 -->
 
 ##### Commandes pour le périmètre Intérieur
 
@@ -754,7 +731,6 @@ Ont ainsi été réalisées les prestations suivantes :
 Pour chaque prestation, des termes de référence sont élaborés par les services du ministère, qui assurent le suivi et le contrôle des prestations réalisées, avec l’appui d’un comité de pilotage composé des parties prenantes (autres ministères concernés par la politique publique évaluée, services territoriaux de l’État et acteurs socio-économiques concernés
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 29 -->
 
 ## Justice
 
@@ -787,7 +763,6 @@ L’analyse des consommations du début d’année 2022 montre que les prestatio
 A titre d’exemple, près de 0,5 M€ de prestations de conseils juridiques et de représentation en justice ont été commandés par l’administration pénitentiaire dans le cadre du lancement d’un marché public de gestion déléguée de 46 établissements pénitentiaires, notifié au premier semestre 2022. L’ampleur et la complexité inhabituelle de ce marché nécessitait un renfort ponctuel de compétences juridiques pour limiter les risques de contentieux, puis répondre aux contestations des candidats éconduits.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Recours aux conseils extérieurs PLF 2023 -->
 
 De même, 0,1 M€ a été engagé par l’administration pénitentiaire dans le cadre du vaste plan de construction pluriannuel de 15 000 nouvelles places de prisons pour des prestations d’assistance à la conduite des projets d’ouvertures et de fermetures de prisons. Cette conduite de projet s’avère en effet stratégique pour optimiser les conditions et réduire les risques inhérents aux ouvertures des nouveaux établissements pénitentiaires notamment lors des transferts et installations des détenus. Cette prestation devrait pouvoir être progressivement internalisée à partir de 2023 grâce au retour d’expérience sur l’accompagnement extérieur de 2022.
 
@@ -814,7 +789,6 @@ Le contrôle opéré par les directions comme par le comité de pilotage est cel
 Le dispositif mis en place prévoit qu’un compte rendu d’exécution des prestations achevées sera transmis au secrétariat du comité (sauf en ce qui concerne les prestations informatiques purement techniques).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 31 -->
 
 ## Solidarités, Autonomie et Personnes handicapées, Travail et Emploi
 
@@ -845,7 +819,6 @@ Enfin, les RPA ont été sensibilisés sur l’objectif de réduction de moins 1
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Recours aux conseils extérieurs PLF 2023 -->
 
 ## Transition écologique et Cohésion des territoires, Transition énergétique, Mer
 
@@ -866,7 +839,6 @@ En 2021, les prestations suivantes ont par exemple été réalisées dans les do
 -La société MC KINSEY & COMPANY a été diligentée auprès de la DGALN, dans le cadre du marché DITP, pour accompagner cette dernière dans la mise en place et le suivi de la réforme des aides personnalisées au logement (APL) qui prévoyait qu’à compter du 1er janvier, les aides au logement doivent être actualisées tous les trimestres et calculées sur la base des revenus des 12 derniers mois, pour un montant 2021 de 2,2 M€ en AE et 1,3 M€ en CP, La traduction opérationnelle de cette mesure suppose la mise à disposition en temps réel des informations relatives aux différentes catégories de revenus détenues par les organismes pourvoyeurs. Elle repose sur un chantier informatique important, qui nécessite la mise en place de flux ou l’intégration de données issues de déclaration en ligne produites par les caisses. Ce chantier induit aussi la très grande complexité des évolutions nécessaires au sein du système d’information de la Caisse nationale d’allocations familiales (CNAF). La société MC KINSEY & COMPANY a été mobilisée pour s’assurer de la viabilité de l’architecture cible de la réforme et renforcer le dispositif de pilotage pour sécuriser le planning de mise en œuvre de la réforme ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Recours aux conseils extérieurs 33 -->
 
 -Le projet de dématérialisation de l’application du droit des sols et de la fiscalité associée a donné lieu à un accompagnement de la DGALN pour 2,4 M€ en AE et 0,9 M€ en CP portant sur les volets suivants :
 
@@ -885,7 +857,6 @@ Pour piloter au sein du pôle ministériel, le recours aux prestations intellect
 Enfin, pour l’examen des prestations d’un montant supérieur à 500 k€, un comité d’engagement ministériel présidé par le secrétaire général et réunissant le secrétariat général, la direction demandeuse, l’Inspection générale de l'environnement et du développement durable (IGEDD) et la DITP a été mis en place. Ce comité d’engagement a d’ores et déjà examiné 9 projets et a permis d’ajuster l’expression de besoin, de réduire les montants envisagés ou d’améliorer les modalités de pilotage des prestations par l’administration.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Recours aux conseils extérieurs PLF 2023 -->
 
 # Annexe 1 – Modalités de passage entre les données présentées dans le rapport du Sénat et le présent rapport
 

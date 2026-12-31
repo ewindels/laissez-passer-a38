@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 3 -->
 
 # Mission
 
@@ -56,7 +54,6 @@ errata: []
 ## Programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 5 -->
 
 ## Sommaire
 
@@ -83,7 +80,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 7 -->
 
 # Synthèse
 
@@ -116,7 +112,6 @@ Le principal changement de périmètre en 2011 concerne l’absorption, par le p
 [^1]: 1 Dont 11 967 ETPT pour l’Etat et 9 249 ETP pour les opérateurs (8 954 pour les Agences régionales de santé, 266 pour les Instituts nationaux de jeunes aveugles et de jeunes sourds et 29 pour l’Agence française de l’adoption).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Les dotations de la mission se caractérisent par une forte hétérogénéité des masses budgétaires selon les programmes - le programme 157 représente 80 % des crédits – et une importante concentration sur les dépenses d’intervention (88 % du total).
 
@@ -137,7 +132,6 @@ Les dépenses fiscales sont un enjeu important : 33 mesures sont rattachées à 
 Il n’y a pas, à l’heure actuelle, de pilotage d’ensemble des dépenses fiscales rattachées à la mission.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 9 -->
 
 #### 5 - Des dépenses d’intervention essentiellement sous forme de dépenses « de guichet »
 
@@ -164,7 +158,6 @@ Les dépenses fiscales ne diminuent pas sur la période 2009-2011.
 Le dispositif de suivi de la performance couvre la majeure partie des crédits de la mission. Les indicateurs retenus au niveau de la mission ont évolué en 2011 et prennent davantage en compte la mesure de la performance.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -179,7 +172,6 @@ Au titre de l’exercice 2011, la Cour formule quatre principales recommandation
 -Tirer les enseignements des démarches engagées en matière de pilotage des principaux dispositifs d’intervention de la mission, en vue d’améliorer le dispositif de mesure de la performance.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 11 -->
 
 ## Introduction
 
@@ -200,7 +192,6 @@ Ce programme constitue le programme soutien des programmes relevant de la missio
 2Notamment les programmes 102-Accès et retour à l’emploi, 103-Accompagnement des mutations économiques et développement de l’emploi et 111-Amélioration de la qualité de l’emploi et des relations du travail de la mission Travail et emploi, les programmes 104-Intégration et accès à la nationalité française et 303-Immigration, asile de la mission Immigration, asile et intégration et le programme 177-Prévention de l’exclusion et insertion des personnes vulnérables de la mission Ville et logement.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ### B - Des masses budgétaires très hétérogènes
 
@@ -234,7 +225,6 @@ Ces dotations sont fortement concentrées sur un nombre réduit de dispositifs d
 Ces mécanismes massifs coexistent avec un nombre élevé d’autres dispositifs d’intervention, pour lesquels les masses financières sont moins importantes, mais qui génèrent de nombreux actes de gestion (par exemple : soutien à la parentalité, médiation familiale, conseil conjugal, contrats d’égalité et de mixité, réseau de centres d’information, promotion de la bientraitance, expérimentations sociales concourant à la lutte contre la pauvreté).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 13 -->
 
 ## I - La programmation et l’exécution budgétaires
 
@@ -264,7 +254,6 @@ Sur l’ensemble de la mission, les crédits disponibles en 2011 ont été supé
 Ces très faibles écarts sont en réalité la résultante d’importants mouvements de crédits entre les programmes de la mission, concentrés principalement sur la LFR de fin d’année3, et touchant essentiellement le programme 157 (+ 192,2 M€ en AE et + 196,3 M€ en CP, dont + 152,8 M€ en LFR de fin d’année) et le programme 304 (- 171,7 M€ en AE et – 169,5 M€ en CP, dont - 152,4 M€ en LFR de fin d’année).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 3 - Une LFI et une exécution 2011 en baisse par rapport à 2010
 
@@ -287,7 +276,6 @@ Hors changements de périmètre, l’exécution 2011 est en diminution de 298 M�
 [^4]: 4 Voir notamment les pages 14 à 16 du Projet annuel de performances de la mission Solidarité, insertion et égalité des chances pour 2011, où la LFI 2010 « retraitée » s’élève à 12 681 M€ en AE et à 12 709 M€ en CP (soit + 410 M€ en AE et + 418 M€ en CP par rapport à la LFI 2010 telle qu’adoptée).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 15 -->
 
 ### B - La programmation des crédits
 
@@ -312,7 +300,6 @@ aboutissant à une débudgétisation partielle pour l’avenir
 Depuis 1997, l’Etat attribue une aide exceptionnelle de fin d’année (appelée « prime de Noël ») aux bénéficiaires du RSA (ou du RMI avant 2009). A cet effet, un décret pose chaque année le principe de l’aide exceptionnelle et en fixe les modalités. Bien que l’aide soit reconduite chaque année, les crédits correspondants ne sont pas inscrits en LFI et sont dégagés par redéploiement.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour 2011, le décret n° 2011-1868 du 13 décembre a mis en place l’aide exceptionnelle en disposant, dans son article 3, que « les aides exceptionnelles régies par le présent décret sont à la charge de l’Etat ».
 
@@ -335,7 +322,6 @@ nombre de bénéficiaires et de coûts
 [^7]: 7 Dans le document de compte-rendu d’exécution au 31 août, les dépenses prévues au titre du RSA pour 2011 comprenaient notamment 120 M€ de « dotation au FNSA » et 366 M€ au titre de la « prime de Noël ».
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 17 -->
 
 La programmation des dotations de PLF 2011 a pris principalement en compte les prévisions d’évolution des principales dépenses d’intervention et de fonctionnement, à savoir :
 
@@ -376,7 +362,6 @@ bénéficiaires du RSA, décidée par le décret n° 2011-1868 du 13 décembre :
 [^8]: 8 Décret n° 2011-1999 du 27 décembre 2011.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 c) Plusieurs documents prévisionnels de gestion ont fait l’objet de
 
@@ -405,7 +390,6 @@ principalement sur le dispositif du RSA activité, dont la montée en puissance 
 [^9]: 9 Loi n° 2011-900 du 29 juillet ; loi n° 2011-1117 du 19 septembre ; loi n° 2011-1416 du 2 novembre ; loi n° 2011-1978 du 28 décembre.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 19 -->
 
 b) Avances
 
@@ -432,7 +416,6 @@ Il convient de signaler des mouvements de sens contraire entre les programmes 12
 [^10]: 10 Sans transfert d’emplois, s’agissant de programmes soumis au même plafond d’emplois ministériel.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 4 - La persistance de sous-budgétisations et de sur-programmations, malgré des progrès par rapport à 2010
 
@@ -449,7 +432,6 @@ La Cour remarque également que la sur-programmation sur le programme 304 a perm
 Le secrétariat général des ministères chargés des affaires sociales explique la difficulté de prévision de « dépenses programmées par définition très en amont de la gestion » notamment par « les aléas économiques qui interviennent en cours d’année », notamment le niveau d’emploi, les revenus des foyers ou le rendement des contributions sociales. La direction du budget évoque également à cet égard notamment « le contexte incertain de la conjoncture économique », la « difficulté d’évaluer correctement les effets des revalorisations successives [de l’AAH] sur le volume des bénéficiaires » ou le caractère récent du RSA activité.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 21 -->
 
 La Cour renouvelle sa recommandation de prendre en compte dans la construction du budget initial l’ensemble des dépenses prévisibles, dans un souci de sincérité budgétaire.
 
@@ -492,7 +474,6 @@ La Cour renouvelle sa recommandation de prendre en compte dans la construction d
 Par rapport aux crédits ouverts sur l’ensemble des dotations de la mission, le taux d’exécution 2011 est de 99,6 % en AE et de 99 ,7 % en CP, représentant un écart de 47,6 M€ en AE et de 35,7 M€ en CP. Ce taux est très légèrement supérieur à celui de 2010 (99,6 % en AE et en CP).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Les crédits non utilisés en fin d’exercice 2011 (47,6 M€ en AE et 35,7 M€ en CP) se situent à un niveau inférieur à celui de 2010 (52,09 M€ en AE et 48,38 M€ en CP).
 
@@ -519,7 +500,6 @@ a) Dépenses non prévues
 L’exercice 2011 a été marqué par diverses dépenses non prévues en LFI, pour un montant d’au moins 412 M€, financées par redéploiement : compensation des primes forfaitaires aux départements, abondement des Fonds départementaux de compensation du handicap, création d’un centre relais expérimental, expérimentation au titre des CUI-CAE, aide exceptionnelle de fin d’année (« prime de Noël ») aux bénéficiaires du RSA.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 23 -->
 
 b) Dépassement des prévisions sur l’AAH
 
@@ -542,7 +522,6 @@ Les dotations de la mission ont fait l’objet de deux mises en réserve au titr
 Au total, 562,48 M€ en AE et 562,20 M€ de CP ont été mis en réserve. Les crédits mis en réserve ont été, soit annulés dans le cadre de LFR ou du décret d’avance (8,1 % du total des dotations mises en réserve), soit dégelés (91,7 % du total).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Les crédits résiduels maintenus en réserve (1,98 M€ en AE et 1,00 M€ en CP sur le programme 124, hors titre 2) ont fait l’objet d’un déblocage par le CBCM le 29 décembre.
 
@@ -565,7 +544,6 @@ Le schéma d’emplois associé à la LFI 2011 prévoyait 585 entrées et 863 so
 En exécution 2011, le schéma d’emplois a débouché sur une variation nette des effectifs en poste entre le 1er janvier 2011 (12 099 ETPT) et le 1er janvier 2012 (11 804 ETPT) de - 295, soit un solde supérieur à l’objectif de LFI (- 278), l’écart entre l’objectif et la réalisation traduisant, comme l’indique le secrétariat général, une « volonté du ministère d’optimiser la gestion de ses emplois ». Les entrées se sont établies à 1 296 et les sorties à 1 591, dont 535 départs à la retraite. Ainsi, le quasi-doublement des mouvements d’entrée et de sortie par rapport aux prévisions n’a pas empêché d’atteindre l’objectif fixé.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 25 -->
 
 En exécution 2011, le plafond d’emplois a été de 11 967, soit 359 ETPT de moins, en moyenne, que le plafond autorisé (12 326). Cette diminution prend en compte une baisse de 240 ETPT au titre de divers mouvements de gestion (délégués du préfet, centres d’accueil des demandeurs d’asile) et la non-saturation du plafond, à hauteur de 119 ETPT.
 
@@ -592,7 +570,6 @@ mission »
 Les trois indicateurs « de mission » sont rattachés à chacun des trois programmes les plus dotés (programmes 304, 106 et 157) couvrant ainsi 87,5 % des moyens de la mission.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au sein de chacun des programmes, les indicateurs « de mission » concernent également chacun des dispositifs les plus coûteux : RSA pour le programme 304 ; tutelles et curatelles pour le programme 106 ; décisions d’attribution de l’AAH pour le programme 157.
 
@@ -611,7 +588,6 @@ Un important travail a été engagé avec la direction du budget sur les indicat
 Compte tenu du caractère obligatoire des dépenses des principaux programmes de la mission, la détermination des dotations budgétaires pour 2011, a dépendu essentiellement des estimations du nombre de bénéficiaires et des coûts unitaires des dispositifs (allocations, mesures de protection judiciaire, etc.), plutôt que des indicateurs mesurés. En raison du caractère récent du RSA, les cibles 2010 n’ont, pour la plupart, pas été renseignées.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 27 -->
 
 #### 3 - Analyse globale des résultats
 
@@ -644,7 +620,6 @@ L’exécution sur les trois années de la programmation 2009-2011 s’est tradu
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ecarts (en cumulé)
 
@@ -684,7 +659,6 @@ L’exécution 2011 au titre de la première année de la programmation 2011-201
 Ces écarts doivent toutefois prendre en considération que, par rapport à la programmation pluriannuelle (12,52 Md€ en AE et en CP), la LFI 2011 s’est établie à 12,37 Md€ en AE et en CP, suite aux changements de périmètre touchant principalement à la suppression de l’API (0,14 Md€ pris en compte dans la programmation pluriannuelle11).
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 29 -->
 
 #### 3 - Synthèse sur l’utilité et les limites de la pluriannualité dans le cas précis de la mission
 
@@ -711,7 +685,6 @@ En nombre, 33 dépenses fiscales sont rattachées à titre principal12 à la mis
 [^12]: 12 Le PLF 2011 inclut également 18 dépenses fiscales rattachées à titre subsidiaire à la mission, représentant un coût de 10,43 Md€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Le poids des dépenses fiscales rattachées à la mission progresse entre 2010 et 2011, aussi bien en montant (11,9 Md€ en LFI 2010 et 12,4 Md€ en LFI 201113) qu’en pourcentage du coût total (15,9 % en 2010 et 19 % en 2011). Le chiffrage des coûts de dépenses fiscales augmente même avec le temps. Ainsi, le coût des dépenses fiscales rattachées en 2010 à la mission est passé d’une estimation de 11,64 Md€ dans le PAP 2010 à une réalisation constatée de 12,51 Md€ dans le PAP 2012, soit une progression de + 870 M€. Pour l’exercice 2011, l’estimation de 12,40 Md€ du PAP 2011 a été réévaluée à 12,58 Md€ dans le PAP 2012, soit une progression de + 180 M€.
 
@@ -732,7 +705,6 @@ Il n’y a pas de  corrélation entre le coût des dépenses fiscales et l’imp
 [^13]: 13 Y compris 0,24 Md€ au titre de la dépense fiscale n° 050101 non chiffrée dans les PAP 2010 et 2011.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 31 -->
 
 b) Une concentration sur quelques dispositifs massifs
 
@@ -769,7 +741,6 @@ personnes ayant eu ou élevé au moins trois enfants (800 M€ au titre de l’I
 [^14]: 14 Dépense fiscale sur impôts locaux, prise en charge par l’Etat.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 #### 3 - Un dispositif tenu globalement à l’écart de l’effort général de réduction
 
@@ -796,7 +767,6 @@ Le constat du désintérêt des responsables de programmes et de l’absence de 
 [^16]: 16 Page 55 : « [les dépenses fiscales] sont rattachées à des programmes budgétaires, mais les responsables de ces programmes, qui n’ont effectivement guère de prise sur ces mesures hors de leurs attributions et relevant, de surcroît, d’une autre administration, se sentent peu concernés et s’en désintéressent souvent. En réalité, les dépenses fiscales ne sont donc pas pilotées (…) ».
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 33 -->
 
 En 2011, la stratégie globale (évaluation de l’opportunité, de l’efficacité et de l’efficience de chacune des mesures, réduction du nombre et du coût des dépenses fiscales, pilotage effectif) n’a pas fait l’objet de négociations détaillées comparables à celles concernant les dépenses budgétaires.
 
@@ -828,7 +798,6 @@ Les dotations inscrites sur le titre 6 (dépenses d’intervention) de la missio
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : Cour des comptes sur la base du PAP 2011
 
@@ -845,7 +814,6 @@ Les dépenses d’intervention se concentrent massivement sur deux catégories :
 Les dépenses du titre 6 ont globalement progressé de +13,7 % sur la période. Parmi elles, celles du programme 157-Handicap et dépendance ont été les plus dynamiques (+23,5 %).
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 35 -->
 
 Le tableau suivant indique l’évolution des principales dépenses d’intervention. Les dispositifs du programme 157 enregistrent des progressions soutenues (+33 % pour l’AAH, +12,7 % pour l’aide au poste et +8,5 % pour la dotation aux ESAT).
 
@@ -876,7 +844,6 @@ La programmation et la gestion des dotations des deux principaux programmes comp
 de 153 M€ en LFR ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 − programme 157 : augmentation de + 780 M€ en LFI 2011 et
 
@@ -907,7 +874,6 @@ La Cour recommande que les enseignements de ces démarches contribuent à la pou
 [^17]: 17 Instruction du Gouvernement du 5 août 2011.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 37 -->
 
 ### D - Les opérateurs rattachés à la mission
 
@@ -941,7 +907,6 @@ En LFI 2011, les opérateurs de la mission comptent un total de 9 739 ETP. Le po
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t181 pages=38 -->
 |  |  |  |  |  |
@@ -986,7 +951,6 @@ La mise en place des ARS à partir de 2010 marque une rupture dans le rythme glo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 39 -->
 
 Source : DAFIIS, DGCS, RAP
 
@@ -1005,7 +969,6 @@ b) En gestion
 Les réserves constituées sur les subventions à l’AFA (0,15 M€) et les INJA/INJS (0,08 M€) ont été réaffectées au sein des programmes 106 et 157. S’agissant des ARS, la réserve initiale de 5,96 M€ a été diminuée de 5 M€ en gestion pour couvrir notamment une partie du surcoût des dépenses immobilières. Au total, la subvention versée en 2011 aux ARS a été augmentée de 19,53 M€, dont 10,62 M€ après mouvements de fongibilité asymétrique et le solde par dégel de la réserve et redéploiements internes au programme 124.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### 3 - Le rôle des opérateurs dans la démarche de performance
 
@@ -1036,7 +999,6 @@ l’ensemble des dépenses prévisibles
 La programmation et la gestion en 2011 montrent que, malgré un rebasage de la LFI sur le programme 157, les dotations au titre de l’AAH ont encore été sous-évaluées. Parallèlement, les dotations du programme 304 continuent d’être sur-calibrées par rapport aux besoins réels, ce qui a conduit à des annulations en LFR et en décret de virement, ainsi qu’au financement de dépenses imprévues.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SOLIDARITE INSERTION ET EGALITE DES CHANCES 41 -->
 
 La mise à la charge du FNSA, par la loi de finances, du financement des aides exceptionnelles de fin d’année (« primes de Noël ») pour le compte de l’Etat, justifie que la LFI prévoie l’impact budgétaire possible sur le programme 304, du fait de l’obligation de l’Etat d’assurer l’équilibre du FNSA.
 
@@ -1061,7 +1023,6 @@ Les conventions d’objectifs et de moyens pour la période 2011-2013 ainsi que 
 La Cour renouvelle cette recommandation, en la reformulant.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### B - Une nouvelle recommandation au titre de 2011
 

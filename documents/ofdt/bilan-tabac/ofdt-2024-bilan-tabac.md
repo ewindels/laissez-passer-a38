@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: Mai 2025 Résultats Bilan Marc-Antoine Douchet -->
 
 # ET ARRÊT DU TABAC
 

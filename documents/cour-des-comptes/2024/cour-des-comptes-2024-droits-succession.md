@@ -62,7 +62,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III UNE IMPOSITION MAL CONNUE ET MAL ACCEPTÉE MAIS DÉBATTUE — p. 57
@@ -101,7 +100,6 @@ La Cour des comptes a été saisie par le président de la commission des financ
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Dans le cadre de l’instruction, les rapporteurs ont conduit des entretiens, au sein de la direction
 
@@ -144,7 +142,6 @@ Les abattements s’élèvent à 100 000 € pour une succession bénéficiant �
 Le barème des successions en ligne directe est composé de sept tranches, de 5 à 45 %. Pour les successions en ligne collatérale, les taux d’imposition sont à la fois plus élevés et moins progressifs. Ainsi, seules deux tranches d’imposition sont applicables aux successions entre frères et sœurs (35 % et 45 %) tandis qu’un taux uniforme de 55 % s’applique lorsque la succession concerne des neveux ou des nièces ou d’autre parents jusqu’au quatrième degré. Enfin, un taux unique de 60 % s’applique aux successions entre parents au-delà du quatrième degré ou entre personnes non-parentes. Les enfants du nouveau conjoint du défunt, ou beaux-enfants, sont considérés, sur le plan fiscal, comme des non-parents. Les biens hérités par les conjoints mariés ou pacsés sont en revanche exonérés d’impôt en totalité.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Des recettes dynamiques
 
@@ -187,7 +184,6 @@ Le développement de la plateforme e-enregistrement devrait se traduire par une 
 La Cour recommande donc, d’une part, de rendre obligatoire la télédéclaration des successions, et d’autre part, une fois cette obligation mise en œuvre, de désigner des agents référents au sein de chaque direction départementale des finances publiques, pour continuer à assurer les relations avec les notaires ainsi que le dialogue avec les services de contrôle et l’orientation, le cas échéant, des dossiers vers ces services.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Des difficultés en matière de respect des délais de dépôt des déclarations et de liquidation
 
@@ -240,7 +236,6 @@ Les avantages fiscaux procurés par les dispositifs dérogatoires croissent avec
 Les dispositifs d’exonérations fiscales bénéficiant aux transmissions d’actifs professionnels, tels que le pacte Dutreil, qui visait, lors de sa création, à éviter que les héritiers d’un chef d’entreprise ne soient contraints, pour acquitter les droits de succession, soit de prélever sur l’entreprise des sommes excessives sous forme de dividendes, soit de céder l’entreprise à un tiers, font aujourd’hui l’objet de plusieurs critiques. Certaines études remettent en cause la pertinence de la transmission familiale en termes de performance des entreprises. D’autres, sans discuter son objectif, estiment que l’allégement des conditions de détention des actifs professionnels et l’élargissement des actifs éligibles sont susceptibles de détourner le dispositif de sa finalité initiale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Par ailleurs, si l’objectif assigné à la fiscalité de l’assurance-vie est de stimuler le développement de l’épargne individuelle afin d’accroître la contribution de celle-ci au financement de l’économie, son rôle est aujourd’hui discuté, compte tenu de la composition des actifs détenus par les assureurs.
 
@@ -287,7 +282,6 @@ Ainsi, alors qu’un barème progressif s’applique aux successions en ligne di
 [^2]: 2 OCDE, Études sur les successions dans les pays de l’OCDE, Études de politique fiscale de l’OCDE, n° 28, 2021. 3 Selon le modèle de micro-simulation développé par la direction générale du Trésor.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ensuite, si la part du patrimoine hérité dans le patrimoine privé, qui suit une augmentation régulière depuis les années 1970, dépasse aujourd’hui le seuil des 50 %4, ce « retour de l’héritage5 » est particulièrement concentré. Selon le conseil d’analyse économique (CAE), au sein d’une cohorte, 50 % des individus auront hérité de moins de 70 000 € de patrimoine tout au long de leur vie, une large fraction, parmi ces mêmes individus, n’héritant d’aucun patrimoine. En revanche, moins de 10 % des individus hériteront de plus de 500 000 € de patrimoine au cours de leur vie. Ces évolutions peuvent expliquer que, en dépit de recettes réduites au regard d’autres impôts, les droits de succession fassent l’objet, ces dernières années, de nombreuses études et discussions. À cet égard, l’appréhension des droits de succession par les citoyens porte en elle un paradoxe. Si, selon une étude réalisée en 20176, 87 % des Français souhaitaient que cette taxation diminue, seulement un tiers des personnes interrogées avaient bénéficié d’une transmission et 45 % pensaient en bénéficier un jour.
 
@@ -322,7 +316,6 @@ Le dynamisme du produit des droits de succession résulte des évolutions légis
 Le montant des recettes de droits de succession a plus que doublé entre 2011 (7,0 Md€) et 2023 (16,6 Md€). Cette tendance s’explique par trois facteurs principaux :
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - les évolutions législatives : augmentation, en 2011, des tarifs applicables aux successions en ligne directe ; réduction, en 2012, de l’abattement applicable aux successions bénéficiant aux enfants du défunt, de 159 325 € à 100 000 € ; interruption, en 2012, de l’indexation des abattements prévus par l’article 779 du CGI7 ; augmentation, en 2012, du délai de rappel des donations de 10 à 15 ans ;
 
@@ -383,7 +376,6 @@ Article 738 du code civil.
 [^9]: 9 Voir l’annexe n° 1.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Lorsque le défunt a rédigé un testament, les héritiers réservataires – les enfants du défunt et leurs descendants, et, si le défunt n’a pas eu d’enfant, l’époux survivant – reçoivent obligatoirement une part de l’héritage du défunt : c’est la réserve héréditaire15. Cette réserve ne représente jamais la totalité de l’héritage du défunt : elle est limitée au quart du patrimoine si le défunt laisse seulement un époux ou une épouse, à la moitié des biens s’il a un enfant, aux deux tiers des biens pour deux enfants, et aux trois quarts des biens s’il a trois enfants et plus. Tous les enfants du défunt sont bénéficiaires de la réserve héréditaire, sans qu’ait d’incidence le fait qu’ils soient issus de différentes unions16. Enfin, la part du patrimoine restant peut être distribuée librement par le défunt dans son testament : c’est la quotité disponible.
 
@@ -431,7 +423,6 @@ Les abattements au titre des liens de parenté, prévus par l’article 779 du C
 Ce mouvement de relèvement des abattements au titre des liens de parenté a été interrompu par la loi du 16 août 2012 de finances rectificative pour 2012, qui a, d’une part, abaissé l’abattement bénéficiant aux enfants du défunt à 100 000 €, et d’autre part, mis fin à l’indexation des différents abattements familiaux. Le montant de l’abattement pour une succession bénéficiant à un enfant du défunt demeure depuis à 100 000 €, celui accordé aux frères et sœurs du défunt à 15 932 €, celui bénéficiant aux neveux et nièces du défunt à 7 967 €.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : évolution des abattements applicables selon le lien de parenté avec le défunt et le montant reçu (en €)
 
@@ -470,7 +461,6 @@ Si cette imposition à la fois élevée et peu progressive en ligne collatérale
 [^22]: 22 Clément Dherbécourt, L’évolution de long terme des transmissions de patrimoine et de leur imposition en France, Revue de l’OFCE, 2019. 23 Nicolas Delalande et Alexis Spire, Histoire sociale de l’impôt, La Découverte, « Repères », 2010. 24 Ainsi dans la région de Bruxelles, le barème applicable aux frères et sœurs comprend sept tranches, entre 20 % (de 0 à 12 500 euros) et 65 % (au-dessus de 250 000 euros).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : taux d’imposition applicables aux successions bénéficiant aux frères et sœurs dans les pays de l’OCDE
 
@@ -516,7 +506,6 @@ Source : Cour des comptes d’après CGI Note : le taux moyen est ici égal à :
 [^25]: 25 Pour obtenir le taux moyen ici applicable, il convient de soustraire à la somme imposée de 20 000 euros l’abattement de 7 967 euros, applicable aux successions bénéficiant à un neveu ou une nièce, et de multiplier le résultat obtenu par le taux unique ici applicable, de 55 %, soit un montant de droits de 6 618,15 euros, correspondant à un taux de 33,1 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### IV - Une assiette diminuée par de nombreux dispositifs, dont le coût n’est pas connu avec précision
 
@@ -566,7 +555,6 @@ UN IMPÔT DYNAMIQUE DONT L’ASSIETTE EST TOUTEFOIS DIMINUÉE PAR DE NOMBREUX DI
 L’évaluation du coût de ces exonérations peut poser des difficultés. Par exemple, le coût total du pacte Dutreil fait l’objet, dans l’annexe au PLF, d’une évaluation à hauteur de 500 M€ – qualifiée d’» ordre de grandeur », associé à un nombre de bénéficiaires « non déterminé » – qui n’a pas varié depuis plus de dix ans. Son coût réel n’est donc jamais calculé.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les exonérations de droits de succession dans le cas d’un pacte Dutreil
 
@@ -616,7 +604,6 @@ En France, les sommes versées par l’assureur aux bénéficiaires désignés p
 [^32]: 32 CAE, Repenser l’héritage, Les notes du conseil d’analyse économique, n° 69, décembre 2021. 33 Article L. 132-13 du code des assurances.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ainsi, seule est imposable aux droits de succession la fraction de primes supérieure à 30 500 €, versée après les 70 ans de l’assuré, lorsque le contrat a été souscrit après le 20 novembre 199134. Les primes versées depuis le 13 octobre 1998 qui ne sont pas soumises aux droits de succession font l’objet d’un prélèvement sui generis sur la part recueillie par le bénéficiaire supérieure à 152 500 €, à hauteur de 20 % jusqu’à 700 000 € puis de 31,25 % au-delà35.
 
@@ -647,7 +634,6 @@ Le barème de la nue-propriété a été actualisé par la loi du 30 décembre 2
 [^37]: 37 Articles 578 et suivants du code civil. 38 I de l’article 669 du CGI. Voir, pour le détail du barème, l’annexe n° 3. 39 Ce qui ne fait pas obstacle, toutefois, à ce que le nu-propriétaire vende la nue-propriété à un tiers, y compris sans l’accord de l’usufruitier (article 621 du code civil).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t151 pages=32 -->
 - **Titre** : Tableau n° 5 : droits de donation dus, par un enfant, à raison de la transmission d’un bien d’une valeur d’un million d’euros en nue-propriété, selon l’âge de l’usufruitier
@@ -720,7 +706,6 @@ La Cour des comptes formule trois recommandations pour accompagner ce processus 
 Les droits de succession sont soumis à une déclaration obligatoire, le plus souvent réalisée par les notaires, dont l’enregistrement est subordonné au paiement intégral des droits. Leur gestion, actuellement obsolète, devrait être profondément transformée par la dématérialisation et la télétransmission au cours des prochaines années grâce au développement de la plateforme e-enregistrement. Cette avancée s’accompagne de défis en matière d’organisation de la gestion de l’impôt. Il importe, en outre, qu’elle contribue à asseoir la stratégie nationale de la DGFiP visant à limiter le non-respect des délais de dépôt des déclarations, aujourd’hui fréquents, et à réduire les difficultés liées à l’application de l’abattement prévu, en matière d’assurance-vie, par l’article 757 B du CGI.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### A - Un impôt soumis à une obligation de déclaration
 
@@ -771,7 +756,6 @@ Dans le cadre de leur mission d’enregistrement, les services départementaux d
 [^47]: 47 Voir sur ce point, Cass. Com., 17 décembre 2002, n° 98-15.195. 48 Des impayés liés à un rejet de chèque, de carte bancaire, ou de virement ont été notamment évoqués. 49 En revanche, si l’agent constate une erreur relative à l’évaluation d’un actif, la déclaration sera transmise aux services de contrôle.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - Une gestion qui devrait être profondément transformée par la dématérialisation et la télétransmission des déclarations de succession
 
@@ -816,7 +800,6 @@ Le développement de cette plateforme devrait nécessiter une refonte de la gest
 [^51]: 51 Voir l’annexe n° 4, pour les statistiques par département. 52 Le coût paramétrique total, ETP compris, est estimé à 16 millions d’euros.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : Tableau n° 8 : nombre d’emplois et taille moyenne des SDE et SPFE
@@ -860,7 +843,6 @@ L’importance des retards observés en France peut étonner, alors que les nota
 [^56]: 56 Source : service des impôts de la région flamande (Vlaamse Belastingsdienst). En région flamande, la déclaration de succession est enregistrée indépendamment du paiement des droits de succession. 57 Dans certains cas, assez rares, le notaire doit missionner un généalogiste afin d’identifier les héritiers. 58 Article 764 du CGI.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La gestion des lettres de relance et des mises en demeure
 
@@ -910,7 +892,6 @@ Les transmissions de contrats d’assurance-vie à la suite d’un décès doive
 L’enregistrement des déclarations partielles de succession engendre des difficultés pour la correcte application de l’abattement, prévu par l’article 757 B du CGI, d’un montant de 30 500 €. En effet, pour les primes versées après les 70 ans de l’assuré, lorsque le contrat a été souscrit après le 20 novembre 1991, seule la fraction de primes supérieure à 30 500 € est imposable62. Or, l’abattement ainsi octroyé est unique, c’est-à-dire qu’il s’applique par assuré décédé, indépendamment du nombre de contrats souscrits et du nombre de bénéficiaires désignés. Ainsi, l’abattement doit être réparti entre l’ensemble des bénéficiaires désignés sur l’ensemble des contrats souscrits par un assuré défunt, au prorata de la part leur revenant dans les primes taxables du ou des contrats63.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Les agents chargés de l’enregistrement n’ont pas compétence pour enregistrer d’autres informations que celles qui y sont mentionnées, ou pour corriger les informations renseignées par le contribuable. Dès lors, si un contribuable transmet une déclaration partielle de succession mentionnant le bénéfice total de l’abattement de 30 500 € à raison de la transmission d’un contrat d’assurance-vie par un assuré défunt, alors que, précédemment, un autre contribuable a sollicité également le bénéfice total de cet abattement, en se déclarant bénéficiaire du même contrat, ou d’un autre contrat souscrit par le même assuré, les agents se trouvent confrontés à une alternative peu satisfaisante : soit n’accorder aucune portion de l’abattement au « nouveau » bénéficiaire – dès lors que l’abattement a été, à tort, totalement consommé au profit du « premier » bénéficiaire –, soit accorder de nouveau l’intégralité de l’abattement – ce qui revient à appliquer deux fois l’abattement sur le chef d’un seul assuré défunt, en méconnaissance de l’article 757 B du CGI.
 
@@ -947,7 +928,6 @@ Le contrôle sur pièces des particuliers s’appuie depuis 2016 sur une approch
 [^64]: 64 Cour des comptes, La détection de la fraude fiscale des particuliers, op. cit., 2023.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Les structures de contrôles compétentes en matière de droits de succession
 
@@ -993,7 +973,6 @@ Une quinzaine de listes de contribuables a été envoyée par le bureau 1D aux s
 [^65]: 65 Voir supra, page 40.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 <!-- tableau id=p048-t240 pages=48 -->
 - **Titre** : Tableau n° 11 : origine de la programmation des contrôles relatifs aux droits de succession au sein de trois directions (2021-2022)
@@ -1047,7 +1026,6 @@ Les contrôles fiscaux externes ne représentent que 0,01 % du total des contrô
 [^68]: 68 Article L. 10 du livre des procédures fiscales. L’administration fiscale qualifie les contrôles sur pièces, dans sa doctrine référencée BOI-CF-DG-40-20, de « travaux de bureau ». 69 Article L. 12 du livre des procédures fiscales. 70 Par exemple, dans un arrêt du 4 février 2004, n°°01-02.650, la chambre commerciale de la Cour de cassation fait état d’un ESFP ayant révélé le bénéfice, par un contribuable, d’un don manuel provenant de son père. La somme correspondante, qui n’avait pas été porté dans la déclaration de succession, a été rapportée à l’actif de la succession et a donné lieu à un rappel de droits.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Il n’est pas possible de présenter des statistiques complètes concernant les motifs qui fondent les rehaussements de droits de succession. En effet, les éléments chiffrés transmis par la DGFiP relatifs aux motifs de redressement incluent en partie des contrôles concernant d’autres impôts, notamment les droits de donations, et font apparaître un nombre important de contrôles sans motif spécifique identifiable.
 
@@ -1084,7 +1062,6 @@ Comme c’est le cas pour les autres impôts, l’écart fiscal affectant le pro
 [^71]: 71 Source : calculs de la Cour des comptes sur la base des statistiques fournis par la DGFiP dans son rapport annuel pour 2022. Le nombre de contrôles pris en compte en matière d’IR constitue l’addition des contrôles sur pièces de l’IR et des ESFP. 72 Les droits totaux rappelés s’élevaient à 380,2 M€ en 2022. Les droits moyens rappelés s’élevaient à 15 402 € en 2022. 73 La notion d’écart fiscal désigne la différence entre ce qui devrait être recouvré si la loi fiscale avait été respectée et ce qui a été effectivement recouvré. L’écart fiscal tient compte, outre des irrégularités commises, des sommes non recouvrées du fait de l’insolvabilité d’un contribuable ou des remises gracieuses consenties.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les contrôles portant sur les droits de succession étant, en France, ciblés sur des critères de risque ou sur des informations transmises, une interprétation de leurs résultats pour déterminer l’écart fiscal affectant les recettes de tel ou tel impôt ne serait possible qu’après redressement d’un échantillon de contrôles, par l’élimination des biais de sélection. C’est la méthode utilisée par le département des recettes et douanes britannique, qui a fixé l’écart fiscal en matière de droits de succession à 8,3 % en 2014, à 7,7 % en 2018, et à 4,7 %, soit 300 millions de livres sterling, en 202274. Une autre méthode consisterait à élaborer des échantillons aléatoires de contribuables devant faire l’objet de contrôles fiscaux, et à tirer des conclusions des rehaussements notifiés à l’issue de ces contrôles, par voie d’extrapolation, au niveau national.
 
@@ -1130,7 +1107,6 @@ Les transactions aux fins de règlement des différends portant sur des droits d
 [^78]: 78 Article 1729 du CGI. 79 Pour un exemple, voir l’annexe n° 6. 80 À titre indicatif, en 2022, le comité de l’abus de droit fiscal a été saisi de 18 affaires, contre 30 en 2021 et 38 en 2020. Ces affaires concernaient l’impôt sur le revenu à hauteur, respectivement, de 75 %, de 89 % et de 97 % du total. Source : Rapport annuel du comité de l’abus de droit fiscal au titre de l’année 2022. 81 Article L. 54 C du livre des procédures fiscales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t151 pages=54 -->
 - **Titre** : Tableau n° 14 : transactions conclues avant mise en recouvrement, en matière de droits de succession
@@ -1194,7 +1170,6 @@ Les requêtes contentieuses devant le tribunal judiciaire aux fins de décharge 
 [^84]: 84 Selon une enquête annuelle de satisfaction réalisée à la fin de l’année 2022 auprès des usagers, seuls 57 % des particuliers savaient ce qu’était le droit à l’erreur. Source : rapport de Louis Margueritte précité. 85 Devant les tribunaux administratifs et les tribunaux judiciaires. 86 En janvier 2024.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1241,7 +1216,6 @@ Dans le cadre de ses travaux sur la fiscalité du logement, le Conseil des prél
 [^87]: 87 Julien Rousselon, Lili Vessereau, La fiscalité du logement : comparaisons internationales, CPO, 2023.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 12 : part des impôts sur les successions et donations (2021, en % du PIB)
 
@@ -1272,7 +1246,6 @@ Source : Cour des comptes (données : OCDE pour les actifs des ménages par habi
 [^88]: 88 Ainsi la France est aujourd’hui un des pays où le patrimoine est le plus élevé par rapport au revenu, du fait d’une évolution favorable du prix des actifs, derrière le Japon et l’Italie, et devant le Royaume-Uni (Thomas Piketty et Gabriel Zucman, « Capital is back: Wealth-income ratios in rich countries 1700-2010 », The Quarterly Journal of Economics, 129 (3), 2014).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 #### B - Une imposition mal acceptée et mal connue
 
@@ -1311,7 +1284,6 @@ L’enquête précitée, réalisée en 2020, confirme que seulement 15 % des per
 [^91]: 91 CPO, Baromètre des prélèvements fiscaux et sociaux : édition 2023, 2024.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### C - Des justifications économiques à mettre en perspective avec le poids global de la fiscalité du patrimoine, plutôt élevée en France
 
@@ -1342,7 +1314,6 @@ Au total, si la littérature économique fournit, selon l’expression employée
 [^95]: 95 Douglas Holtz-Eakin et Donald Marples, Distortion Costs of Taxing Wealth Accumulation: Income Versus Estate Taxes, NBER Working Papers, 2001 ; Joel Slemrod et Wojciech Kopczuk, The Impact of the Estate Tax on the Wealth Accumulation and Avoidance Behavior of Donors, NBER Working Papers, 2000 ; David Joulfaian, The Behavioral Response of Wealth Accumulation to Estate Taxation: Time Series Evidence, National Tax Journal, 59/2, 2006. 96 OCDE, The Role and Design of Net Wealth Taxes in the OECD, OECD Tax Policy Studies, n° 26, 2018. 97 Leonard Burman, Robert Mcclelland et Chenxi Lu, The Effects of Estate and Inheritance Taxes on Entrepreneurship, Tax Policy Center, Urban Institue & Brookings Institution, 2018. 98 Douglas Holtz-Eakin, David Joulfaian et Harvey Rosen, « Entrepreneurial Decisions and Liquidity Constraints », The Rand Journal of Economics, 1994. 99 Source : Union européenne, direction générale taxation et union douanière (DG TAXUD). La fiscalité du patrimoine est évaluée, en France, selon cette source, à 108, 6 Md€ en 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ### II - De nombreuses pistes de réforme évoquées dans le débat public
 
@@ -1379,7 +1350,6 @@ Le patrimoine total hérité est composé principalement de biens immobiliers (5
 [^101]: 101 Dont des contrats d’assurance-vie. 102 La part du patrimoine professionnel est particulièrement marquée au sein des tout derniers fractiles. Au titre de l’année 2017, une étude a conclu que les biens professionnels représentaient moins de 10 % du patrimoine total jusqu’au seuil des 0,1 % des plus fortunés, 30 % jusqu’au seuil des 0,01 % et plus de 60 % pour les 0,001 % les plus fortunés, soit 380 foyers fiscaux (Laurent Bach, Antoine Bozio, Arthur Guillouzouic et Clément Malgouyres : « Évaluer les effets de l’impôt sur la fortune et de sa suppression sur le tissu productif », Rapport IPP, n° 36, 2021).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ###### Graphique n° 19 : composition du patrimoine des personnes décédées en 2018 par décile de patrimoine des personnes décédées (en % du total par décile)
 
@@ -1412,7 +1382,6 @@ Ainsi, la fiscalité applicable aux pactes Dutreil et aux contrats d’assurance
 [^103]: 103 Clément Dherbécourt, « Peut-on éviter une société d’héritiers ? », France Stratégie, La note d’analyse, n° 51, 2017.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : réduction du taux d’imposition aux droits de succession liée aux dispositifs d’exonération d’actifs (par centile d’héritages reçus par les enfants)
 
@@ -1462,7 +1431,6 @@ Sur le plan empirique, une étude107 relève la moindre performance des dirigean
 [^104]: 104 David Sraer et David Thesmar, Performance and behaviour of family firms: evidence from the French stock market, Journal of European Economic Association, 5 (4), 2007. 105 Laurent Bach et Nicolas Serrano-Velarde, « The Power of Dynastic Commitment », Oxford University Centre for Business Taxation Working Paper 09-24, 2009. 106 La littérature économique qualifie d’» effet Carnegie » la désincitation au travail, et par là des effets négatifs sur la croissance, que peut provoquer la perception inattendue de revenus. 107 Laurent Bach, Les transmissions d’entreprise héréditaires sont-elles moins efficaces ? Le cas de la France entre 1997 et 2002, Revue Économique, 60 (3), 2009. 108 Morten Bennedsen, Kaspar Meisner Nielsen, Francisco Perez-Gonzales, Daniel Wolfenzon, Inside the family firm: the role of families in succession decisions and performance, Quarterly Journal of Economics,122, 2007. 109 Guillaume Ferrero, Aymeric de Loubens, Faut-il favoriser la transmission d’entreprise à la famille ou aux salarié, Documents de travail de la DG Trésor, n° 2013-06.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 L’absence de données précises sur les entreprises bénéficiant du pacte Dutreil et sur les modalités de mise en œuvre de ce dispositif empêche de tirer des conclusions robustes sur sa pertinence économique, et sur les usages qui en sont faits. À cet égard, s’il semble cohérent avec l’objectif du législateur de favoriser les transmissions du vivant du dirigeant, le volume, très important, de souscriptions de pactes « Dutreil donation » par rapport aux pactes « Dutreil succession »110 pourrait être un indice de comportements d’optimisation fiscale. Aussi, la connaissance de la durée effective moyenne de détention des titres, postérieurement à leur transmission – donnée aujourd’hui indisponible – permettrait d’appréhender avec davantage de précision la stratégie des entreprises bénéficiant des pactes Dutreil.
 
@@ -1499,7 +1467,6 @@ Jusqu’en 2016, une exonération de 85 % ou 100 % de la valeur des actifs étai
 [^118]: 118 Article 23, dont les dispositions ont été intégrées aux articles 787 B et 787 C du CGI.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Une réforme est intervenue le 9 novembre 2016, qui a restreint le dispositif : (i) lorsque la
 
@@ -1544,7 +1511,6 @@ En 1986, le patrimoine net médian des trentenaires était 45 % plus élevé que
 [^121]: 121 Article 150-0 D du CGI, s’agissant des cessions de valeurs mobilières, article 150 VB, s’agissant des cessions de biens immobiliers. 122 Sept de ces quinze pays (notamment l’Autriche, la Norvège ou la Suède) n’imposent pas les successions. 123 Clément Dherbécourt, op. cit., 2017.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Graphique n° 24 : estimation de l’âge moyen des enfants au décès de leurs parents (1980-2070)
 
@@ -1573,7 +1539,6 @@ Si un dispositif d’imposition des transmissions tout au long de la vie pourrai
 [^126]: 126 Voir Jonathan Goupille-Lebret, Combien ont coûté les réformes de l’impôt sur les successions mises en place en France depuis 2000 ?, Revue économique, 2016/4, 2016. 127 Brian Nolan, Juan Palomino, Philippe Van Kerm et Salvatore Morelli, The Wealth of Families: The Intergenerational Transmission of Wealth in Britain in Comparative Perspective, Nuffield Foundation Report, 2020. 128 En particulier les rapports, déjà mentionnés, de la commission Blanchard-Tirole et du CAE.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ###### 2 - Alléger la fiscalité sur les transmissions bénéficiant aux collatéraux et aux enfants du conjoint ?
 
@@ -1610,7 +1575,6 @@ La mise en œuvre d’une réforme des droits de succession nécessite la mise �
 [^133]: 133 On comptait 717 000 familles recomposées en 2020, soit 9 % de l’ensemble des familles (Insee Focus, n° 249, septembre 2021. Champ : France hors Mayotte. Selon la définition donnée par l’INSEE, les familles recomposées s’organisent autour d’un couple de parents et d’au moins un enfant mineur né d’une union précédente). Par ailleurs, en 2018, 11 % des enfants vivaient dans une famille recomposée, et 7 % des enfants vivaient avec un de leurs deux parents et son nouveau conjoint ou sa nouvelle conjointe, soit près d’un million d’enfants (Insee Première, n° 1788, janvier 2020. Champ : France hors Mayotte). 134 Conseil supérieur du notariat, Améliorer la fiscalité des donations en France – Propositions de réforme du notariat, 2023. 135 Voir en ce sens CPO, op. cit., 2018. 136 Ainsi, l’évaluation préalable de la réforme de la fiscalité des transmissions en 2012 (projet de loi de finances rectificative 2012, « Évaluations préalables ») a été réalisée en utilisant les données de l’enquête DMTG de 2006.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 L’application Fidji-enregistrement, qui a remplacé l’application MOOREA au cours des années 2017 et 2018, constitue une application de gestion et d’enregistrement des données des déclarations de succession, et non de contrôle ou de production de statistiques. Ainsi, les agents y saisissent seulement les données nécessaires à la liquidation, et non l’ensemble des informations figurant au sein de la déclaration. Depuis 2018, les agents peuvent même enregistrer certaines déclarations de succession dépourvues d’enjeux financiers significatifs en « taxation simplifiée », c’est-à-dire en indiquant uniquement le montant des droits dus137.
 
@@ -1651,7 +1615,6 @@ Dans ce cadre, les dispositifs dérogatoires dont les justifications paraissent 
 Les recettes supplémentaires issues de cet élargissement de l’assiette viendraient financer une baisse des taux, en faveur notamment des collatéraux ou des enfants du conjoint, pour tenir compte de l’évolution des structures familiales.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATION ___________________
 
@@ -1692,7 +1655,6 @@ ADONIS ........ Accès au dossier fiscal des particuliers ALPAGE ....... Aide lo
 <!-- /sommaire -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t161 pages=84 -->
 - **Titre** : Annexe n° 1 : modalités d’évaluation des biens dans le cadre d’une succession
@@ -1720,7 +1682,6 @@ Aux termes de l’article 742 du code civil, « on appelle ligne directe la suit
 En application de l’article 743 du code civil : « En ligne collatérale, les degrés se comptent par génération, depuis l’un des parents jusques et non compris l’auteur commun, et depuis celui-ci jusqu’à l’autre parent. / Ainsi, les frères et sœurs sont au deuxième degré ; l’oncle ou la tante et le neveu ou la nièce sont au troisième degré ; les cousins germains et cousines germaines au quatrième ; ainsi de suite ». Pour calculer le nombre de degrés entre deux personnes en ligne collatérale, il convient de remonter à l’ancêtre commun. Par exemple, pour calculer le nombre de degrés entre un défunt et son cousin germain : on remonte à un ancêtre commun, le grand-père ou la grand-mère (deux degrés), puis on redescend jusqu’à leur fille, tante du défunt (un degré), puis au fils de celle-ci (un degré), cousin germain du défunt, soit un total de quatre degrés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t161 pages=86 -->
 - **Titre** : Annexe n° 3 : valeur de l’usufruit et de la nue-propriété pour la liquidation des droits de mutation, selon l’âge de l’usufruitier
@@ -1825,7 +1786,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 <!-- p. 89 -->
 
@@ -1872,7 +1832,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : exemple de calcul de l’abattement de 30 500 euros prévu par l’article 757 B du CGI139
 
@@ -1930,7 +1889,6 @@ Par un acte de donation-partage, Mme Z a donné en 2010, à ses deux fils, la nu
 Saisi de ce cas, le comité de l’abus de droit fiscal relève que l’article 587 du code civil fait de l’existence de la dette de restitution la conséquence de la constitution du quasi-usufruit, alors même que cette dette n’est pas assortie d’une sûreté. Ainsi, les donations de sommes d’argent avec réserve d’usufruit sont possibles pour autant que le donateur possède, au jour de la donation, les liquidités correspondantes. Autrement dit, on ne peut pas être réputé avoir donné ce qu’on n’a pas. En l’espèce, le comité relève que Mme Z. détenait, au jour de la donation, des liquidités à hauteur de 2 952 150 €. Il en déduit que la donation était fictive à hauteur de la somme de 247 850 €, correspondant à la différence entre la somme donnée avec réserve d’usufruit (3 200 000 €) et le montant des liquidités dont disposait la donatrice à la date de la donation (2 952 150 €). Le comité en conclut que la donation ne pouvait conduire à hauteur de la somme de 247 850 € à la constatation d’une dette déductible de l’actif successoral et que le rehaussement devait donc être limité à ce montant.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 <!-- tableau id=p092-t161 pages=92 -->
 - **Titre** : Annexe n° 7 : caractéristiques des droits de succession en fonction du lien de parenté, selon le modèle de micro-simulation de la direction du Trésor (2018)

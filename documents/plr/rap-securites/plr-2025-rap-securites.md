@@ -169,7 +169,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Sécurités
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -200,7 +199,6 @@ L’année 2025 a été marquée par la continuité des actions prioritaires de 
 L’année a également vu la consolidation de projets de modernisation, tant sur le plan des infrastructures que numérique, avec un renforcement des capacités techniques contre les menaces émergentes telles que les cyberattaques et les drones, mais aussi l’évolution des outils mis à disposition des agents et pour l’amélioration du service rendu à la population.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 9 -->
 
 En parallèle, les conditions de travail des agents ont été améliorées grâce à des investissements ciblés, contribuant à une meilleure qualité de vie au travail et à une plus grande cohésion au sein des forces de l’ordre.
 
@@ -237,7 +235,6 @@ In fine, l’objectif est de permettre aux acteurs de la sécurité civile de fa
 Le programme 207 « Sécurité et éducation routières » a pour finalité de lutter contre l’insécurité routière et donc de réduire le nombre de personnes tuées ou blessées sur les routes de France. En 2025, 3 260 personnes ont perdu la vie sur les routes métropolitaines, soit 16 personnes de plus qu’en 2019 (+0,5 %), et 67 personnes de plus qu’en 2024 (+2,1 %). La tendance constatée depuis la crise sanitaire continue de se confirmer : la part des usagers vulnérables (piétons, cyclistes, usagers d’engins de déplacement personnel motorisés et de deux-roues motorisés)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Budget général / Budget annexe -->
 
 dans la mortalité continue d’être prépondérante par rapport à celle des automobilistes, lesquels représentent désormais moins de la moitié des usagers tués (1 563 occupants de véhicules de tourisme, soit 48 %).
 
@@ -283,7 +280,6 @@ dans la mortalité continue d’être prépondérante par rapport à celle des a
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 11 -->
 
 <!-- tableau id=p011-t135 pages=11 -->
 - **Titre** : Indicateur 2.2 : Nombre d'heures de patrouille de voie publique rapporté à l'activité totale
@@ -334,7 +330,6 @@ dans la mortalité continue d’être prépondérante par rapport à celle des a
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -380,7 +375,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -434,7 +428,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -510,7 +503,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 15 -->
 
 <!-- p. 17 -->
 
@@ -519,7 +511,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # : Police nationale
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -548,7 +539,6 @@ La lutte contre l’immigration irrégulière et contre la criminalité organis�
 Dans le prolongement de la LOPMI, l’année 2025 a permis de consolider les projets engagés et d’amplifier les efforts en faveur des priorités stratégiques du programme.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 19 -->
 
 Elle a notamment permis la poursuite de la mise en œuvre de mesures prévues par le protocole pour la modernisation des ressources humaines de la police nationale du 2 mars 2022, marquant la reconnaissance des sujétions spécifiques qui s’imposent aux agents de la police nationale et de leur niveau d’engagement.
 
@@ -567,7 +557,6 @@ La transformation numérique reste une priorité budgétaire structurante du pro
 En 2025, la police nationale a démontré sa capacité et sa dynamique à maintenir un haut niveau de performance opérationnelle. L’action conduite a permis de consolider les priorités stratégiques du programme, d’améliorer les conditions d’exercice et d’accompagnement des agents, de renforcer les moyens au service de la sécurité des Français. Les grandes perspectives de 2026 restent orientées vers l’humain, les valeurs de soutien et de cohésion, en faveur de l’ensemble des personnels de la police nationale, dont l’engagement constant doit être salué.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -620,7 +609,6 @@ En 2025, la police nationale a démontré sa capacité et sa dynamique à mainte
 ##### INDICATEUR 6.2 : Nombre de bénéficiaires de l’indemnité journalière d’absence temporaire (IJAT)
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -658,7 +646,6 @@ Mode de calcul :
 Nombre de victimes : Les données correspondent au nombre de victimes de faits commis en zone police nationale. Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base du 4001. Les taux sont calculés sur l’ensemble des personnes habitant en zone police nationale.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -693,7 +680,6 @@ Sources des données
 Les données sont fournies par le SSMSI. Elles concernent la France entière et sont issues de l’état 4001. Les données correspondent au lieu de commission et le taux est calculé sur l’ensemble des logements situés en zone police nationale.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 23 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -734,7 +720,6 @@ Mode de calcul :
 Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente l’état 4001. Le ministère de la justice ne participe pas à l’alimentation de cet état mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d’enregistrement des infractions constatées en zone police. Les données concernent la France entière, DOM COM compris.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -775,7 +760,6 @@ La collecte des données, réalisée au niveau de chaque direction active de la 
 En 2025, le taux d’élucidation des vols avec violence connaît une légère baisse et s’élève à 16,1 % (-0,8 point comparé à 2024 ; contre +0,5 point entre 2023 et 2024), tandis que le taux d’élucidation des cambriolages de logements augmente par rapport à l’année antérieure (+0,6 point). Le taux d’élucidation des homicides diminue plus significativement de -3,9 points entre 2024 et 2025, même si la tendance traduit une augmentation modérée sur la période 2023-2025 (+0,7 point ; +4,6 points entre 2023 et 2024).
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 25 -->
 
 L’investigation constitue un levier indispensable dans la lutte contre les cambriolages. De nombreux cambriolages ont en effet lieu sans témoins ni images de vidéo-protection dans les zones pavillonnaires, et les relevés de traces et indices sur les lieux des faits sont des outils d’enquête incontournables pour pouvoir en identifier ultérieurement les auteurs. De même, les auteurs de cambriolages s’adonnent en général à plusieurs méfaits, ce qui nécessite de travailler sur la sérialité. Ce travail se fait par recoupement, par lieux et/ou par modes opératoires, que ce soit le mode d’effraction ou des moyens utilisés. Les circonscriptions les plus touchées par les cambriolages ont mis en place des groupes d’enquêteurs dédiés à ce phénomène, afin de se concentrer sur ce type d’investigations spécifiques (exploitations des résultats PTS, vidéo-protection, recoupements…).
 
@@ -818,7 +802,6 @@ Mode de calcul :
 - indicateur 2.2.3 « valeur des avoirs criminels » : somme des avoirs criminels saisis sur l’année N.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -835,7 +818,6 @@ En 2025, la police nationale a saisi 576 M€, en hausse de +2 % par rapport à 
 Enfin, la coopération internationale s’est renforcée avec plus de 550 actions enregistrées par les services de police judiciaire en 2025 (441 en 2024 et 290 en 2023). Les priorités incluent la lutte contre les stupéfiants et les partenariats européens, illustrant une répression globale des infractions financières.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 27 -->
 
 #### INDICATEUR
 
@@ -872,7 +854,6 @@ Pour l’année 2025, le taux de couverture des cambriolages reste relativement 
 L’évolution à la baisse du taux de signalisation papillaire au FAED amorcée depuis les années 2022-2023, est liée au recours croissant à l’amende forfaitaire délictuelle (AFD), dont une majorité des mis en cause ne répond pas aux convocations pour qu’une signalisation soit réalisée. En 2025, les cinq laboratoires du service de police scientifique ont traité 392 247 dossiers toutes disciplines confondues, représentant 536 885 scellés analysés, activité comparable à celle de 2024. Les efforts engagés pour réduire le nombre de saisines et de scellés en attente de traitement ont porté leur fruit et ont permis de réduire ce stock de scellés de 18 % par rapport à l’année précédente. Ils s’inscrivent dans la stratégie d’optimisation des moyens par un renforcement et une amélioration continue des procédés et techniques d’analyses et une gestion rigoureuse de ses ressources humaines de la police nationale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -929,7 +910,6 @@ Sources des données : Main Courante de la Police Nationale (MCPN) de la directi
 Mode de calcul : Somme des délais d’interventions / Nombre d’interventions effectuées.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 29 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -975,7 +955,6 @@ Le nombre d’heures de patrouille de voie publique effectuées par les policier
 L’activité globale a connu une baisse au cours de l’année et 41 700 496 d’heures de patrouille de voie publique ont été enregistrées par les forces de police en 2025 (44 192 679 en 2024). Cette évolution à la baisse, qui était attendue en 2025 compte-tenu de la mobilisation observée en 2024, s’explique par la redéfinition du périmètre des missions assurées par les unités des forces de police et les renforts de policiers déployés pour couvrir la sécurisation des Jeux olympiques et paralympiques. Néanmoins, plusieurs évènements ont démontré le niveau d’engagement et la mobilisation des forces de police sur le terrain tout au long de l’année 2025 (crise en Nouvelle-Calédonie, cyclone Chido à Mayotte, Conférence des Nations unies sur l’océan à Nice, etc.).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Budget général / Budget annexe -->
 
 L’évolution varie toutefois en fonction des services. Ainsi pour les CRS, sur l’ensemble de l’année 2025, ce taux progresse pour atteindre 33,18   %, représentant une hausse en valeur relative de 32,46 % par rapport à 2024, ce qui traduit le maintien d’une présence significative des unités de force mobile sur la voie publique en 2025.
 
@@ -1024,7 +1003,6 @@ Le nombre d’agents ayant la qualification d’officiers de police judiciaire (
 Le nombre d’heures de formation continue des actifs est quasi-stable (31,57 heures par actif, soit -0,8 % par rapport à 2024). Pour répondre à la massification des promotions, l’Académie de police et l’ENSP poursuivent une dynamique d’amélioration de l’offre de formation continue, en s’appuyant sur des modules pédagogiques innovants en lien avec les besoins du terrain.
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 31 -->
 
 Le nombre de séances de tir, un peu en dessous de la cible de trois, augmente légèrement en 2025 (2,94 contre 2,86 en 2024, +2,8 %). Pour 2025, l’Académie de police enregistre 372 211 séances de tir. Le manque de FTSI et de stands de tir en fonctionnement explique que la cible ne soit pas totalement atteinte, même si le résultat en est très proche.
 
@@ -1064,7 +1042,6 @@ En matière de sécurisation, l’emploi quotidien des unités de forces mobiles
 À l’inverse, la part d’engagement des CRS en maintien d’ordre public connaît une baisse globale entre 2024 et 2025, avec une activité très soutenue au premier semestre et un recul plus marqué en deuxième partie d’année. Le taux passe de 36,93 % en 2024 à 32,70 % en 2025, soit une diminution de -11 %. La moyenne u/j mensuelle en MO/SO* est de 16,37. Alors que l’année 2024 a été marquée par plusieurs événements ayant fortement mobilisé les unités de force mobiles (manifestations massives et émeutes en Nouvelle-Calédonie, violences urbaines en Martinique, diverses manifestations sur la voie publique), l’année 2025 a nécessité un engagement moindre de la part des unités de force mobile CRS en raison de l’intensité plus faible de ces manifestations. Ce facteur extérieur, sur lequel la DCCRS n’a pas de maîtrise, influence le volume des missions concernées.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Budget général / Budget annexe -->
 
 * MO/SO : Maintien de l’ordre / Service d’ordre
 
@@ -1105,7 +1082,6 @@ L’analyse de cet indicateur 4.1 doit toutefois être partiellement nuancée en
 Sous réserve de ces limites techniques, les évolutions constatées appellent une vigilance particulière et renforcent la nécessité de poursuivre les actions de prévention et de contrôle engagées en matière de lutte contre l’alcool au volant.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 33 -->
 
 #### INDICATEUR
 
@@ -1144,7 +1120,6 @@ Sous réserve de ces contraintes techniques :
 - le nombre de dépistages de produits stupéfiants enregistre une augmentation notable par rapport à 2024, passant de 124 571 à 152 875 dépistages (+22,7 %). Cette progression reflète l’intensification de l’activité de contrôle, en lien avec la hausse des infractions constatées traduisant un rattrapage par rapport à l’année précédente.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 5 – Renforcer la transparence du service public de sécurité intérieure
 
@@ -1197,7 +1172,6 @@ Mode de calcul : (Nombre des pré-plaintes en ligne pour lesquelles le délai av
 Dispositif s’étendant sur l’ensemble du territoire depuis 2013, le télé-service de pré-plainte a été mis en place pour améliorer l’accueil des victimes et réduire le délai d’attente lors d’un dépôt de plainte en commissariat. Il est réservé exclusivement aux pré-déclarations, déposées contre un auteur inconnu, pour les atteintes aux biens (vols, dégradations, escroqueries, filouteries ou délits de fuite, etc.). Depuis son déploiement, le nombre de pré-plaintes n’a cessé d’augmenter.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 35 -->
 
 Le service a évolué en 2024. Il est désormais possible de déposer une plainte directement en ligne et à distance (sans besoin de se déplacer aux postes de sécurité), à la suite d’une infraction contre des biens, dont l’auteur est inconnu. Ce dispositif gratuit a pour but de faciliter le dépôt de plainte, en constituant une démarche plus simple et un gain de temps pour la victime.
 
@@ -1236,7 +1210,6 @@ Somme des signalements externes reçus par l’IGPN sur la plateforme.
 Ni service de plainte, ni service d’enquête, la plateforme administrative de signalement est avant tout un service administratif de recueil de signalements et d’orientation des doléances de l’usager vers les directions d’emploi de la police nationale, de la préfecture de police de Paris et des partenaires cités dans l’arrêté de création de la plateforme (arrêté du 23 janvier 2018 modifiant l’arrêté du 9 mai 2014 autorisant le traitement dénommé « plateforme de signalement IGPN »). Il permet aux témoins ou victimes de comportements inappropriés de la police de déposer un signalement en ligne via un formulaire accessible sur le site du ministère de l’Intérieur, garantissant ainsi un rapprochement entre la police et la population. Pour l’année 2025, 8 600 signalements ont été enregistrés via la plateforme, contre 6 080 en 2024, soit une hausse significative de +41,45 %. Cette progression traduit une meilleure identification de la plateforme par les citoyens, en particulier parmi des publics jeunes, fortement connectés aux réseaux sociaux et aux outils numériques.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette hypothèse est confortée par la fréquentation de la page web de présentation de la plateforme, qui a été consultée à 35 502 reprises en 2025, traduisant un intérêt croissant pour ce canal de signalement et une appropriation progressive du dispositif par les usagers.
 
@@ -1273,7 +1246,6 @@ Mode de calcul :
 La réserve opérationnelle de la police nationale (ROPN) a été créée par la loi du 24 janvier 2022 relative à la responsabilité pénale et à la sécurité intérieure et mis en place opérationnellement en août 2022. Ce dispositif permet aux citoyens, aux retraités de la police nationale et aux anciens policiers adjoints d’intégrer un service de police et d’apporter un renfort temporaire opérationnel aux services actifs de police en effectuant des missions identiques à celles du policier, hormis le maintien et le rétablissement de l’ordre. Le réserviste citoyen a la possibilité d’effectuer au plus 90 vacations par année de contrat et 150 pour un ancien policier ou policier adjoint.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 37 -->
 
 En 2025, le nombre moyen de réservistes par jour s’élève à 1 308, soit une légère diminution de -2 % par rapport à 2024 (1 335 réservistes). Le nombre de vacations effectuées par les réservistes en 2025 est de 477 496 (contre 487 180 pour 2024). 39 791 vacations ont été réalisées en moyenne par mois en 2025 (40 598 en 2024). Cette légère baisse par rapport à l’année dernière s’explique notamment par l’effet lié aux Jeux olympiques et paralympiques qui ont mobilisé de nombreux réservistes en 2024. En revanche, l’accroissement constaté sur la période 2023-2025 (+10 %) s’inscrit pleinement dans les objectifs fixés par le Président de la République et devrait se poursuivre pour les années à venir, avec pour cible la montée en puissance de la ROPN afin de constituer un vivier de 30 000 réservistes au sein de la police nationale d’ici 2030.
 
@@ -1300,7 +1272,6 @@ Mode de calcul : Somme des agents éligibles au 31/12/N à l’indemnité journa
 En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements qu’en 2024 (année marquée par les violences urbaines en Nouvelle-Calédonie, le 80e anniversaire du débarquement, les Jeux olympiques et paralympiques de Paris, etc) : 43 u/j en moyenne ont été déployées sur l’ensemble du territoire en 2025 contre 44 en 2024. En conséquence, le nombre de bénéficiaires CRS de l’indemnité journalière d’absence temporaire (IJAT) diminue légèrement (-1 %) passant de 10 869 en 2024 à 10 740 en 2025.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1370,7 +1341,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t520 pages=39-40 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CREDITS DE PAIEMENT
@@ -1436,10 +1406,8 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 41 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -1504,7 +1472,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p042-t374 pages=42-43 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1566,7 +1533,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 43 -->
 
 <!-- tableau id=p043-t652 pages=43-44 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -1602,7 +1568,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t483 pages=44 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1638,7 +1603,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 45 -->
 
 <!-- tableau id=p045-t393 pages=45 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -1671,7 +1635,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t136 pages=46 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -1725,7 +1688,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 47 -->
 
 <!-- tableau id=p047-t228 pages=47 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -1745,7 +1707,6 @@ En 2025, les effectifs de la DCCRS ont effectué un peu moins de déplacements q
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -1773,7 +1734,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 49 -->
 
 ## Justification au premier euro
 
@@ -1844,7 +1804,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p050-t428 pages=50 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -1869,7 +1828,6 @@ En hors titre 2, le PLF 2025 qui s’élève à 2 136 972 496 € en AE et 1 761
 Pour le titre 2, les crédits ont été modifiés en AE et en CP par les mouvements réglementaires suivants :
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 51 -->
 
 ##### Pour les mouvements sortants :
 
@@ -1920,7 +1878,6 @@ Pour les mouvements entrants  : Le décret n° 2025-624 du 09 juillet 2025 porta
 - En provenance du programme 147 « Politique de la ville » au titre du dispositif des délégués du préfet pour le premier semestre 2025 pour 112 500 € ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Budget général / Budget annexe -->
 
 - En provenance du programme 166 « Justice judiciaire » au titre du remboursement de la masse salariale des agents de police non mis à disposition et affectés à la protection de certains magistrats judiciaires en 2024 pour 492 602 €.
 
@@ -1951,7 +1908,6 @@ Le décret n° 2025-1171 du 06 décembre 2025 portant virement de crédits en pr
 - du programme 354 « Administration territoriale de l’État » de la mission « Administration générale et territoriale de l’État » pour un montant de 3 325 306 €. Les crédits hors titre 2 du programme 176 « Police nationale » ont été modifiés par plusieurs textes réglementaires au cours de l’exercice 2025, à savoir :
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 53 -->
 
 Enfin, la loi de fin de gestion du 8 décembre 2025 a ouvert des crédits supplémentaires à hauteur de 39 579 739 € en AE et 13 800 000 € en CP.
 
@@ -1964,7 +1920,6 @@ Pour le titre 2, le programme 176 a perçu des recettes par voie de fonds de con
 Les crédits ouverts sur ce fonds correspondent au remboursement par les autorités britanniques des dépenses de masse salariale pour les missions effectuées par certains personnels de la police nationale (réservistes, contractuels et pilotes de la PAF) dans le cadre de la lutte contre l’immigration irrégulière transmanche, en application des accords de Sandhurst. Au 31 décembre 2025, la recette enregistrée sur ce fonds n° 1-3-00956 est de 21,8 M€ dont 7,1 M€ de crédits ouverts en 2024 reportés sur l’exercice 2025 et 14,7 M€ de crédits ouverts en 2025.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Budget général / Budget annexe -->
 
 - et le fonds n° 1-1-0659 intitulé « Participation de l’Union européenne aux dépenses de masse salariale de la police nationale ».
 
@@ -2003,7 +1958,6 @@ La majorité de ces crédits provient des opérations suivantes :
 - de l’agence nationale de traitement automatisé des infractions (ANTAI) qui a participé au financement de la location et du fonctionnement de terminaux NEO (smartphones et tablettes) au titre du procès-verbal électronique PVe pour un montant de 700 282 €.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 55 -->
 
 \3. « Contribution du Royaume-Uni aux dépenses réalisées dans le cadre de la convention Sandhurst par la police nationale (HT2) » (33 224 537 € en AE et CP) Ce fonds de concours est destiné essentiellement à recevoir les contributions de soutien du Royaume-Uni dans le cadre des accords de protection des côtes.
 
@@ -2050,7 +2004,6 @@ Trois autres attributions de produits représentent des montants significatifs :
 - « Rémunérations des prestations fournies par la DGPN » (1 607 929 €).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p056-t151 pages=56 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -2090,7 +2043,6 @@ Le programme a obtenu la levée des réserves le 20 novembre pour un montant tot
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 57 -->
 
 <!-- tableau id=p057-t269 pages=57 -->
 - **Unité** : (en ETPT)
@@ -2114,7 +2066,6 @@ La consommation ETPT de l’année 2025 s’élève à 152 042 ETPT pour un plaf
 Les transferts en gestion sont de +0,62 ETPT. Leur objet et volume sont précisés dans le tableau de synthèse suivant :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Budget général / Budget annexe -->
 
 Les corrections techniques regroupent les mouvements internes entre catégories d’emplois et les transferts d’ETPT internes au ministère de l’intérieur (décrets de virement mentionnés plus haut) pour un volume global de -69,40 ETPT.
 
@@ -2145,7 +2096,6 @@ Le PLF pour 2025 prévoyait un schéma d’emplois nul à périmètre constant (
 Les flux internes (promotions entre catégories d’emplois) ne sont pas présentés dans le tableau ci-dessus. En revanche, les policiers adjoints devenant gardiens de la paix génèrent des flux d’entrée et de sortie : la réussite du concours de gardien par un policier adjoint met fin à son contrat, constituant une sortie de cette catégorie d’emplois. La prise en charge en tant qu’élève stagiaire indicié constitue une entrée dans un corps de titulaire.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 59 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -2185,7 +2135,6 @@ La catégorie « Services départementaux » rassemble les directions territoria
 La catégorie « Autres » rassemble les CRS, les écoles nationales de police, les offices centraux et les services de protection et d’intervention (SDLP et RAID).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p060-t136 pages=60 -->
 - **Titre** : REPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -2247,7 +2196,6 @@ Les principales filières d’emplois accueillant des apprentis au sein du progr
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 61 -->
 
 L’augmentation de la dépense CAS entre 2024 et 2025 est de 285,1 M€, soit 7,9 %. Elle s’explique par l’augmentation du taux de CAS Pensions, qui est passé de 74,28 % à 78,28 % pour les personnels civils ainsi que par l’effet de la pleine mise en œuvre de l’ISSPATS (qui augmente l’assiette du CAS). La dépense relative aux allocations pour perte d’emploi s’est élevée à 17,9 M€ HCAS en 2025 contre 15,7 M€ HCAS en 2024. Le nombre d’agents identifiés par France Travail en 2025 est de 1 501 agents, en hausse par rapport à 2024 (1 378 agents identifiés).
 
@@ -2285,7 +2233,6 @@ L’augmentation de la dépense CAS entre 2024 et 2025 est de 285,1 M€, soit 7
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Budget général / Budget annexe -->
 
 (en millions d'euros)
 
@@ -2348,7 +2295,6 @@ Le montant de cette ligne s’élève à -22,3 M€ HCAS, correspondant aux vari
 - la dépense au titre de la mobilisation de la réserve opérationnelle de la police nationale s’est élevée à 46,5 M€, soit une dépense inférieure de -3,7 M€ par rapport au montant dépensé en 2024 (pour rappel 50,3 M€). La poursuite d’un fort niveau de mobilisation des réservistes après la période des JOP traduit le dynamise de cette enveloppe qui montera en puissance au cours des prochaines années ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 63 -->
 
 - la dépense au titre des indemnités journalières d’absence temporaire (IJAT) versées aux agents des compagnies républicaines de sécurité (CRS) en 2025 a été de 55,5 M€, soit une diminution de -2,58 M€ par rapport au montant exécuté en 2024 (58,1 M€) ;
 
@@ -2417,7 +2363,6 @@ Les coûts moyens du RAP 2025 sont calculés à partir des dépenses de masse 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Budget général / Budget annexe -->
 
 Le montant des mesures catégorielles est de 66,18 M€ hors CAS pensions en 2025, dont 64,5 M€ au titre du protocole du 2 mars 2022 pour la modernisation des ressources humaines de la police nationale. Le montant inscrit en PAP 2025 pour les mesures catégorielles était de 73,4 M€. Cette prévision a fait l’objet d’une révision en cours de gestion, du fait de décalage de mise en œuvre de certaines mesures.
 
@@ -2434,7 +2379,6 @@ Parmi les mesures du protocole, quatre d’entre elles, entrées en vigueur en 2
 Conformément au protocole, l’indemnité spécifique pour travail de nuit (ITN) a été revalorisée au 1er juillet 2025, pour 8,2 M€.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 65 -->
 
 <!-- tableau id=p065-t151 pages=65 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2474,7 +2418,6 @@ Les subventions allouées aux opérateurs sociaux (associations et fondations), 
 - Stratégie de prévention des risques psychosociaux et du suicide 2025-2028 : 1,1 M€ en AE/CP L’année 2025 a vu le déploiement de la nouvelle stratégie de prévention des risques psychosociaux et du suicide dans la police nationale. En lieu et place du plan de mobilisation contre le suicide (PMS), la stratégie constitue pour les années à venir la feuille de route de la direction générale de la police nationale dans sa lutte contre le suicide. Sur le volet accompagnement des personnels de police, les dépenses de la stratégie de prévention des risques psychosociaux et du suicide ont représenté 1,14 M€ en CP permettant le financement des actions de prévention et de partenariats, qui sont autant de ressources dans la lutte contre le suicide.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### - Autres dépenses d’action sociale : 27,7 M€ en AE et 27,7 M€ CP
 
@@ -2483,7 +2426,6 @@ En 2025, 82 actions ont été dédiées à l’aide à l’insertion des personn
 Enfin, 79,6 k€ en AE et 189,4 k€ en CP ont été exécutés pour financer d’autres dépenses d’action sociale.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 67 -->
 
 ### Dépenses pluriannuelles
 
@@ -2532,7 +2474,6 @@ Le coût de ce projet a augmenté en raison :
 - d’ajout de matériel supplémentaire dans les kiosques, permettant d’accélérer la fluidification ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Budget général / Budget annexe -->
 
 - de la mise en place d’une cellule de déploiement en renfort de Thales, pour la coordination des sites, des équipes, des gestionnaires, des directions métier, pour l’installation des iPC dans les kiosques ;
 
@@ -2583,14 +2524,12 @@ MCIC2 est déployé sur l’ensemble du territoire, y compris en outre-mer, avec
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 69 -->
 
 L’augmentation du coût du projet s’explique par le nombre de murs d’images à déployer supérieur à ce qui était initialement prévu.
 
 En 2025 il était prévu de déployer 8 murs d’images. A ce stade 4 murs d’images ont pu être installés et 4 devraient être commandés et installés d’ici à la fin de l’année 2025. 52 murs d’images ont déjà été déployés et 51 autres doivent encore l’être.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p070-t171 pages=70 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2626,7 +2565,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Les engagements non couverts par des paiements au 31 décembre 2025 concernent principalement le domaine immobilier pour près de 50 %, (20 % investissement et 30 % fonctionnement), le fonctionnement courant, les équipements et l’informatique à hauteur de 43 %. Les moyens mobiles constituent pour l’essentiel le solde des engagements non couverts.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -2656,7 +2594,6 @@ La fonction « maintien de l’ordre et protection spécialisée » intègre une
 La fonction « renseignement » intègre par convention la totalité des effectifs de la direction générale de la sécurité intérieure (DGSI), de la filière du renseignement territorial (RT) et du service national des enquêtes administratives de sécurité (SNEAS). À Paris et dans les départements de la petite couronne, la fonction « renseignement » est en outre assurée par une partie des effectifs de la direction du renseignement de la préfecture de police.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 73 -->
 
 <!-- tableau id=p073-t157 pages=73 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2700,7 +2637,6 @@ La fonction « renseignement » intègre par convention la totalité des effecti
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Budget général / Budget annexe -->
 
 L’action 02 « Sécurité et paix publiques » regroupe :
 
@@ -2741,7 +2677,6 @@ L’action 02 « Sécurité et paix publiques » regroupe 53 656 ETPT sur des fo
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 75 -->
 
 <!-- tableau id=p075-t167 pages=75 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Sécurité routière
@@ -2791,7 +2726,6 @@ L’action 03 « Sécurité routière », dont l’objectif est d’améliorer l
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p076-t359 pages=76 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Police des étrangers et sûreté des transports internationaux
@@ -2815,7 +2749,6 @@ L’action 04 « Police des étrangers et sûreté des transports internationaux
 L’action 04 « Police des étrangers et sûreté des transports internationaux » regroupe 16 345 ETPT sur des fonctions de contrôle des flux migratoires, de sûreté des transports et de lutte contre l’immigration clandestine. Par convention, la totalité des effectifs en charge de la police aux frontières (PAF) est affectée à cette action. Contribue également à cette action une partie des effectifs de la filière sécurité publique, de la préfecture de police et des compagnies républicaines de sécurité.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 77 -->
 
 <!-- tableau id=p077-t157 pages=77 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2846,7 +2779,6 @@ L’action 04 « Police des étrangers et sûreté des transports internationaux
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p078-t167 pages=78 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Police judiciaire
@@ -2900,7 +2832,6 @@ L’action 05 regroupe 41 296 ETPT sur des missions d’investigations, d’enqu
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t320 pages=79 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 06 – Commandement, ressources humaines et logistique
@@ -2936,7 +2867,6 @@ L’action 6 est subdivisée en 7 sous-actions. Les crédits HT2 doivent être i
 Pour cette première année d’exécution sous ce nouveau format, des dépenses HT2 ont continué à être imputées sur la sous-action 06.07 pour un montant total qui s’élève à 227 713 473 € en AE et 243 539 878 € en CP. Cette situation résulte d’imputations erronées par les services et d’un dysfonctionnement dans les bascules de dépenses lors de la création de la nouvelle architecture budgétaire. Afin de faciliter l’analyse des dépenses exécutées en 2025 sur le programme 176, le tableau infra présente le montant des AE et des CP à la sous-action avec l’intégration des dépenses imputées à tort sur la sous-action 06.07.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Budget général / Budget annexe -->
 
 L’analyse des dépenses par sous-actions sera effectuée à partir des données de ce tableau retraité de la sous-action 06.07.
 
@@ -2955,7 +2885,6 @@ La sous-action « Soutien (autres dépenses) - Administration centrale et cabine
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t157 pages=81-82 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -3031,7 +2960,6 @@ La sous-action « Soutien (autres dépenses) - Administration centrale et cabine
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -3046,7 +2974,6 @@ Concernant les dépenses en CP, ces dernières sont supérieures aux prévisions
 La sous-action 01 est composée des dépenses suivantes :
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 83 -->
 
 - les dépenses de fonctionnement courant des services (90,9 M€ en AE et 100,9 M€ en CP) Ce poste de dépense regroupe :
 
@@ -3075,7 +3002,6 @@ Ainsi, les actions de formation continue ont sensiblement augmenté en 2025 avec
 De plus, 14,2 M€ en AE et 11,9 M€ en CP ont été exécutés au titre de l’alimentation des élèves en formation initiale (gardiens de la paix, policiers adjoints et cadets de la République) et du financement des périodes d’alternance des élèves gardiens de la paix. Enfin, 9,9 M€ en AE et 9,7 M€ en CP ont été consacrés au financement des frais de mission des stagiaires ainsi que des gratifications d’étudiants, des indemnités de stage à la formation des apprentis.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Budget général / Budget annexe -->
 
 - les dépenses de déplacements et de changement de résidence (277,2 M€ en AE et 229,8 M€ en CP) Les frais de déplacement (transport, hébergement et indemnités de mission) s’élèvent à 267,5 M€ en AE et 220 M€ en CP. Ces crédits intègrent notamment :
 
@@ -3106,7 +3032,6 @@ A l’occasion de la 1ʳᵉ année de mise en œuvre sur le P176, le financement
 Les dépenses de l’action sociale sont détaillées dans les éléments transversaux du programme.
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 85 -->
 
 #### SOUS-ACTION
 
@@ -3153,7 +3078,6 @@ En 2025, les dépenses consacrées à l’investissement immobilier de la police
 - la période des services votés qui a retardé la validation de la programmation immobilière 2025 ce qui n’a pas permis d’engager des crédits d’investissements et des opérations nouvelles dans les délais initialement prévus ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Budget général / Budget annexe -->
 
 - le report de livraisons d’opérations prévues en 2025 : principalement la réhabilitation du commissariat central du 8e ardt. de Paris au Grand Palais (-5,5 M€ en AE et CP), l’hôtel de police de Cayenne (-5 M€ en AE et -13 M€ en CP) ;
 
@@ -3186,7 +3110,6 @@ Le solde de 350 k€ correspond aux travaux d’aménagement du poste de police 
 Par ailleurs, à la fin de l’année 2025, la programmation immobilière de la police nationale comportait environ 320 opérations structurantes (constructions et réhabilitations) en cours, dont une cinquantaine de projets d’un coût total supérieur à 15 M€. Les principales opérations immobilières qui ont bénéficié d’autorisations d’engagement et de crédits de paiement sur l’exercice budgétaire 2025 figurent dans le tableau ci-dessous :
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -3237,7 +3160,6 @@ Les dépenses de fonctionnement numérique comprennent :
 - 76,2 M€ en AE et 69,5 M€ en CP pour les applications métiers de la police. Ces crédits financent les outils métiers et de lutte contre la cybercriminalité. Ils supportent également les dépenses de maintien en conditions opérationnelles des logiciels d’analyse et d’aide à l’investigation, notamment :
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 89 -->
 
 - NSIS : Nouveau Système d’information Schengen, outil de lutte contre le terrorisme, l’immigration irrégulière et criminalité grave (2,6 M€ en AE et 1,7 M€ en CP) ;
 
@@ -3282,7 +3204,6 @@ En 2025, le programme police nationale a supporté dans le cadre des investissem
 - l’acquisition d’IMSI Catcher pour un montant de 2,2 M€ en AE et 1,8 M€ en CP.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Budget général / Budget annexe -->
 
 - 0,8 M€ en AE et 1,1 M€ en CP ont été dédiés à l’INPT.
 
@@ -3327,7 +3248,6 @@ En 2025, le programme police nationale a poursuivi le renouvellement de son parc
 - 2,4 M€ en AE et 1,9 M€ en CP pour les véhicules divers (remorques et embarcations nautiques).
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 91 -->
 
 Les fonds Sandhurst ont financé la commande de 55 véhicules pour la zone Nord et la zone Ouest, à hauteur de 2 M€ en AE et CP.
 
@@ -3366,7 +3286,6 @@ Les moyens généraux et de protection ont représenté 33,6 M€ en AE et 23,4 
 - les dépenses directement effectuées par les services (3,8 M€ en AE et 3,5 M€ en CP) correspondant aux achats spécifiques (DCCRS, SNPS, PAF et PJ notamment).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Budget général / Budget annexe -->
 
 - Dépenses liées à l’achat, la location et l’entretien de divers matériels ainsi que les matériels d’analyses, de détection et des consommables pour la police technique et scientifique : 59,8 M€ en AE et 51 M€ en CP
 
@@ -3403,7 +3322,6 @@ Elles se décomposent de la manière suivante :
 Les dépenses de subventions d’investissement s’élèvent à 2,3 M€ en AE/CP et concernent exclusivement la subvention pour charges d’investissement (SCI) versée à l’ENSP.
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 93 -->
 
 ##### Dépenses d’intervention : 37,5 M€ en AE et 35,7 M€ en CP
 
@@ -3418,7 +3336,6 @@ Les dépenses d’intervention d’un montant de 37,5 M€ en AE et 35,7 M€ en
 L’écart avec le PAP s’explique notamment par l’augmentation de la contribution au fonctionnement d’Interpol et au CHRU de Grenoble.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3464,7 +3381,6 @@ Le versement à l’APIJ concerne la contribution de la police nationale aux tra
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 95 -->
 
 <!-- tableau id=p095-t194 pages=95 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -3481,7 +3397,6 @@ Le versement à l’APIJ concerne la contribution de la police nationale aux tra
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -3512,7 +3427,6 @@ L’activité de formation initiale a poursuivi sa progression en 2025.
 ##### La formation continue :
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 97 -->
 
 Concernant l’ENSP regroupant les deux sites (Saint-Cyr de Saint-Cyr au Mont d’Or et Cannes-Écluses) les chiffres pour 2025 sont en léger recul comparés à 20024 :
 
@@ -3553,7 +3467,6 @@ Le montant de la SCI correspond à la 2e tranche de 2 M€ sur 5 ans versée dan
 − 25 000 € au titre du Master 2 en droit parcours type sécurité intérieure financé par l’Université Jean Moulin-Lyon III (P150 « Formation supérieure et recherche universitaire ») ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Budget général / Budget annexe -->
 
 − 2 000 € au titre des « Cordées de la réussite », dispositif d’égalité des chances en matière d’éducation (P231 « Vie étudiante » et P147 « Politique de la Ville ») ;
 
@@ -3605,7 +3518,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 99 -->
 
 L’équilibre général 2025 se solde par un résultat déficitaire et une augmentation du fond de roulement (+2 467 k€). La capacité d’autofinancement s’élève à 1 494 k€ (contre une insuffisance d’autofinancement de -3 183 k€ en 2024). La perte peut s’expliquer par l’augmentation des comptabilisations des opérations d’ordre (amortissements, provision pour clients douteux, CET) non compensée par des produits.
 
@@ -3663,7 +3575,6 @@ La trésorerie a augmenté de +3 037 M€ par rapport au compte financier 2024.
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p100-t151 pages=100 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DEPENSES PAR DESTINATION
@@ -3725,7 +3636,6 @@ La trésorerie a augmenté de +3 037 M€ par rapport au compte financier 2024.
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 101 -->
 
 <!-- tableau id=p101-t151 pages=101 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPERATEUR
@@ -3747,7 +3657,6 @@ La trésorerie a augmenté de +3 037 M€ par rapport au compte financier 2024.
 # PROGRAMME 152 : Gendarmerie nationale
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3772,7 +3681,6 @@ Autre élément clef de l’ancrage territorial de la gendarmerie, la montée en
 Face à une délinquance qui évolue et n’épargne aucun territoire en métropole et outre-mer, notamment dans ses formes les plus graves, la gendarmerie nationale s’est mobilisée et adaptée, comme l’a illustré la création le 1er septembre 2025 de l’Unité nationale de police judiciaire (UNPJ). Cette nouvelle unité, véritable régiment judiciaire, intervenant en appui des unités de terrain, est principalement orientée vers la lutte contre la criminalité organisée, sans négliger la délinquance du quotidien dont cette criminalité se nourrit. Il s’agit d’un modèle unique reposant sur trois piliers : le renseignement, l’investigation et la criminalistique, permettant une approche globale nécessaire face à une criminalité de plus en plus violente, puissante et évolutive. L’UNPJ est d’ores-et-déjà forte de 1 100 personnels. Les résultats de cette nouvelle approche sont déjà là : la valeur des avoirs criminels saisis a plus que doublé en 2025 par rapport à 2024. De manière complémentaire, la gendarmerie a décloisonné son approche du contrôle des flux en vue d’améliorer l’efficacité de son action : la nouvelle posture opérationnelle renforce l’organisation départementale et tisse un continuum multi milieux permettant une prise en compte des flux, qu’ils soient routiers, ferroviaires, fluvio-maritimes, aériens ou à la jonction de ces espaces. Incarnation de cette nouvelle approche, la transformation des escadrons départementaux de sécurité routière en escadrons départementaux de contrôle des flux, au 1er octobre 2025, élargit leur spectre d’activité en affirmant leur rôle dans le renseignement et la lutte contre la criminalité organisée, sans préjudice de l’enjeu majeur de sécurité routière. Cette évolution significative doit désormais s’appuyer sur l’utilisation de technologies de pointe et notamment des dispositifs LAPI augmentés avec l’exploitation, à terme, du plein potentiel de l’intelligence artificielle. La gendarmerie a conduit ces adaptations tout en maintenant un engagement exceptionnel en matière d’ordre public. En métropole, la gendarmerie a été mobilisée pour sécuriser la mise en œuvre de la stratégie étatique de lutte contre l’épizootie de dermatose nodulaire contagieuse ou encore dans le cadre de la contestation du projet d’autoroute A69. Dans les outremers, les gendarmes ont fait face à une criminalité en augmentation et un niveau de violence élevé, ainsi qu’au maintien d’engagements de haute intensité. La situation sécuritaire en Nouvelle-Calédonie à la suite de la crise insurrectionnelle de 2024 a nécessité la conservation d’un important dispositif de maintien de l’ordre ; tout comme pour appuyer le dispositif de sécurité civile à Mayotte, où plus de 1 800 gendarmes ont été déployés au lendemain du cyclone Chido. Par conséquent, 40 escadrons de gendarmerie mobile ont dû être mobilisés la majeure partie de l’année en outremer. Les impératifs du maintien dans la durée d’un haut niveau d’engagement de la gendarmerie mobile ont dû être conciliés avec les nécessités d’instruction et de récupération des militaires : la part des escadrons de gendarmerie mobile ayant effectué leur stage de perfectionnement et d’évaluation de la capacité opérationnelle depuis au moins trois ans est passée au-delà des 90 %. Pour y parvenir, la gendarmerie a su exploiter les capacités d’adaptation de son modèle et la cohérence de ses composantes, en confiant, par exemple les dispositifs estivaux et hivernaux de protection des populations à la gendarmerie départementale et aux réserves, démontrant la capacité d’adaptation de son modèle.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 105 -->
 
 Dans cet environnement qui se durcit, la gendarmerie est à un point de bascule. Au-delà de la nécessaire modernisation de ses équipements, pour faire face aux défis de demain, elle a investi dans la résilience de ses personnels à travers la densification de ses formations, la conduite d’expérimentation en matière de défense opérationnelle du territoire ainsi que ses moyens de lutte anti-drones et de communication, tel que le réseau radio du futur (RRF).
 
@@ -3791,7 +3699,6 @@ Dans cet environnement qui se durcit, la gendarmerie est à un point de bascule.
 ##### INDICATEUR 2.1 : Taux d'élucidation ciblés
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### INDICATEUR 2.2 : Lutte contre les filières, l'économie souterraine et les profits illicites
 
@@ -3832,7 +3739,6 @@ Dans cet environnement qui se durcit, la gendarmerie est à un point de bascule.
 ##### INDICATEUR 6.1 : Taux de disponibilité des flottes d’hélicoptères de la gendarmerie nationale
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 107 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3853,7 +3759,6 @@ L’indicateur 1.1 « Évolution du nombre de victimes en matière d’atteintes
 L’indicateur 1.2 « Évolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatée en zone gendarmerie » mesure le niveau de délinquance en matière d’AAB commises en zone gendarmerie. Cet agrégat concerne tous les faits de vols avec ou sans violence (cambriolages, vols simples, vols liés à l’automobile), ainsi que les destructions et dégradations. Il détaille notamment le niveau des cambriolages de résidences (principales et secondaires) et en présente le taux pour 1000 logements en zone gendarmerie. L’indicateur 1.3 « Évolution du nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique » mesure le nombre de victimes au sein de cette population spécifique en zone gendarmerie. Son suivi vise à prendre en compte le sujet prégnant des atteintes aux principes républicains, en cohérence avec les actions spécifiques conduites par la gendarmerie auprès des élus notamment.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3903,7 +3808,6 @@ Service statistique ministériel de la sécurité intérieure (SSMSI), base stat
 Comme pour l’année 2024, le nombre d’atteintes à l’intégrité physique connaît une augmentation de +6 %. Seules les violences physiques crapuleuses sont en recul (-1,6 %). Les violences dites « non-crapuleuses » et sexuelles connaissent une hausse du nombre de victimes depuis 2017. Cette évolution s’explique par la large part des violences intrafamiliales (VIF) prises en compte dans cet item qui recouvre des infractions de nature très différente (violences verbales, psychologiques, physiques et sexuelles). Elle coïncide par ailleurs avec l’augmentation du nombre de victimes féminines.
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 109 -->
 
 Ainsi, la gendarmerie nationale s’est pleinement investie dans la lutte contre les violences conjugales et plus particulièrement contre les violences faites aux femmes, à travers le dispositif des maisons de protection des Familles (MPF), généralisé sur l’ensemble du territoire, et par une refonte de la doctrine visant au traitement des enquêtes. Cette prise en compte globale, facilitant la révélation des faits, participe pour partie à l’augmentation des atteintes volontaires à l’intégrité physique (AVIP) constatées en zone gendarmerie, en systématisant les enquêtes, y compris sans plainte. En effet, la lutte contre les VIF et celle contre les violences sexuelles et sexistes, priorité gouvernementale, se traduisent par de nombreuses mesures visant à inciter à une dénonciation plus systématique des faits, pour :
 
@@ -3954,7 +3858,6 @@ Service statistique ministériel de la sécurité intérieure (SSMSI), base stat
 L’année 2025 se caractérise par une hausse de plusieurs indicateurs de la délinquance. Toutefois, les atteintes aux biens (AAB) confirment la tendance baissière engagée depuis 2023, avec un recul de 0,6 % entre 2024 et 2025.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Budget général / Budget annexe -->
 
 Cette évolution s’explique notamment par la diminution marquée des vols à main armée (-11,5 %) ainsi que par la baisse des vols sans violence enregistrés par la gendarmerie (-5,3 %), soit 30 362 faits recensés sur l’année. En revanche, le nombre de cambriolages de résidences principales et secondaires demeure en légère progression (+1,3 %).
 
@@ -3993,7 +3896,6 @@ La hausse significative du nombre de crimes et délits commis à l’encontre de
 En 2025, l’augmentation des agressions verbales (+6 %) et des agressions physiques (+4 %) visant les gendarmes dans l’exercice de leurs missions illustre cette évolution préoccupante. Les épisodes de tensions observées en 2025 dans plusieurs territoires ultramarins, notamment en Martinique, à Mayotte et en Nouvelle-Calédonie, témoignent également d’un environnement propice à l’augmentation des violences à l’encontre des forces de l’ordre et des représentants de l’État. Par ailleurs, les élus demeurent particulièrement exposés aux outrages, insultes et menaces. La mise en place de dispositifs d’accompagnement renforcés à leur profit, ainsi que la systématisation du dépôt de plainte en cas d’infraction, contribuent également à l’augmentation du nombre de faits constatés.
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 111 -->
 
 #### OBJECTIF 2 – Renforcer l'activité des services pour mieux combattre la délinquance
 
@@ -4027,7 +3929,6 @@ Périmètre
 National (métropole, outre-mer, gendarmeries spécialisées).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul
 
@@ -4082,7 +3983,6 @@ Sous-indicateur 2.22 = nombre annuel de procédures réalisées par la gendarmer
 Sous-indicateur 2.23 = somme annuelle de la valeur des avoirs criminels saisis dans le cadre de procédures traitées par la gendarmerie.
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 113 -->
 
 Nota. les données 2023/2024 ont été actualisées par rapport aux PAP/RAP des années antérieurs, suite à un ajustement de périmètre.
 
@@ -4113,7 +4013,6 @@ Sous-indicateur 2.23  : Valeur des avoirs criminels saisis La valeur estimée de
 Il est à noter une très forte augmentation du montant des saisies dans les affaires de blanchiment (+317,2 %) et travail dissimulé (+1483 %), conformément aux efforts demandés dans ces domaines.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4156,7 +4055,6 @@ Pour améliorer ce taux, la gendarmerie s’est engagée dans le suivi particuli
 Début 2024, avec le programme NéoDK (application installée sur le téléphone NEO, connecté à un capteur à faible coût d’acquisition et peu encombrant), la gendarmerie a initié un plan de modernisation de la capture biométrique des empreintes digitales et palmaires. En deux ans, l’institution a déployé sur l’ensemble du territoire national 8004 capteurs. Désormais, 93 % des prises d’empreintes se font par ce moyen numérique, qui permet en temps réel, à l’unité comme en mobilité, d’alimenter ou de consulter le fichier automatisé des empreintes digitales, de simplifier et de fiabiliser la réalisation des relevés.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 115 -->
 
 #### INDICATEUR
 
@@ -4216,7 +4114,6 @@ Sous-indicateur 2.51 = volume horaire d’activité externe pour l’ensemble de
 Sous-indicateur 2.52 = volume horaire d’activité externe pour l’ensemble des unités de gendarmerie départementale et mobile consacré aux missions dans les transports en commun rapporté au volume horaire d’activité totale de ces unités.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Budget général / Budget annexe -->
 
 Source des données
 
@@ -4259,7 +4156,6 @@ Mode de calcul
 Nombre moyen de réservistes par jour exerçant une mission au profit du P152 : cumul du nombre de jours de réserve réalisés dans l’année par les réservistes opérationnels de premier niveau de la gendarmerie nationale / 365. Sont pris en compte les jours de mission ouvrant droit à solde, avec imputation sur le P152 (à l’exclusion donc des gendarmeries spécialisées et des missions réalisées par les réservistes de la gendarmerie nationale au profit d’un autre programme et imputées directement sur celuici), qui ont été effectivement réalisées (service fait validé avant le 10 janvier de l’année suivante), sur la base des convocations dont la « date de début » est comprise entre le 01 et le 31/12 de l’année demandée.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 117 -->
 
 Source des données
 
@@ -4306,7 +4202,6 @@ Direction générale de la gendarmerie nationale (DGGN).
 En 2025, le délai moyen d’intervention est resté stable par rapport à 2024 et atteint 14’34’’ en moyenne. Toutefois, il convient de préciser que les outils actuels ne permettent pas de discriminer parmi les sollicitations celles qui relèvent d’un caractère urgent ou non, bien que cette notion entraîne un traitement différencié de l’intervention par la patrouille.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -4348,7 +4243,6 @@ Le nombre moyen d’heures de formation continue par agent enregistre une baisse
 Avec plus de 14 500 hommes et femmes en escadrons de marche, la gendarmerie mobile (GM) est un acteur essentiel de l’engagement opérationnel de la gendarmerie nationale. Force militaire spécialisée dans le maintien de l’ordre public, elle intervient sur l’ensemble du spectre des crises, des opérations de maintien et rétablissement de l’ordre et jusqu’aux situations les plus dégradées. Réserve gouvernementale, les escadrons de gendarmerie mobile (EGM) sont engagés sur l’ensemble du territoire, sans considération de zone de compétence, en métropole, en outre-mer et en opérations extérieures, dans des conditions souvent difficiles, exigeant des unités robustes, rustiques et entraînées, disposant de capacités pivots rares et renouvelées (blindés).
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 119 -->
 
 En outre, la GM assure de nombreuses missions telles que la sécurisation d’édifices publics, les escortes de convois sensibles, la participation aux plans gouvernementaux, ou la protection de certaines ambassades françaises. Enfin, elle apporte un appui aux unités territoriales dans la lutte contre la délinquance sur les territoires les plus exposés, notamment dans les dispositifs de lutte contre les atteintes aux biens, contre les stupéfiants (alerte Guépard, renforcement des ZSP et QRR, plans nationaux de surveillance renforcée (PNSR)) et de contrôle des flux et des frontières.
 
@@ -4394,7 +4288,6 @@ Sous-indicateur 3.12 = volume horaire annuel consacré par la gendarmerie mobile
 Nota. à partir du RAP 2025 et PAP 2026, une mise à jour du calcul « Part d’engagement des forces mobiles en prévention de proximité » a été opérée pour prendre en compte l’ensemble de l’activité de la GM en renfort de la gendarmerie départementale dans le cadre de la prévention de proximité. De ce fait, les données 2023/2024 ont été actualisées sur le périmètre 2025.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLRG – RAP – Budget général / Budget annexe -->
 
 Source des données
 
@@ -4437,7 +4330,6 @@ Source des données
 Direction générale de la gendarmerie nationale (DGGN).
 
 <!-- p. 121 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 121 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -4472,7 +4364,6 @@ Périmètre
 National (métropole, outre-mer).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Budget général / Budget annexe -->
 
 Mode de calcul
 
@@ -4529,7 +4420,6 @@ Sources des données
 Direction générale de la gendarmerie nationale (DGGN).
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 123 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -4571,7 +4461,6 @@ Sous-indicateur 5.11 = mesure globale de la satisfaction des usagers/victimes qu
 Sous-indicateur 5.12 = mesure de la satisfaction des usagers/victimes sur le traitement de leur demande (plainte, main courante ou tout autre renseignement). Données extraites des résultats du sondage piloté par l’IGGN dans le cadre de la campagne d’évaluation annuelle de l’accueil.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Budget général / Budget annexe -->
 
 Source des données
 
@@ -4620,7 +4509,6 @@ Elle permet un accès simplifié aux services de la gendarmerie via différents 
 La note moyenne attribuée par les usagers de la brigade numérique pour le traitement de leur demande augmente légèrement pour atteindre une note de 8,9/10 pour l’année 2025. Cette donnée est directement extraite des appréciations chiffrées laissées par les utilisateurs à l’issue d’un tchat.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 125 -->
 
 Afin de prendre en compte le flux croissant des sollicitations numériques, des travaux ont été menés en 2024 pour mettre en place une compagnie numérique pilotant les brigades numériques de Rennes et de Poitiers.
 
@@ -4663,7 +4551,6 @@ L’IGGN conduit par ailleurs une analyse approfondie des manquements constatés
 Enfin, l’IGGN et les formations administratives poursuivent le contrôle des conditions d’accueil du public dans une logique d’amélioration continue.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Budget général / Budget annexe -->
 
 En 2025, les contrôles dits « client mystère » se sont répartis comme suit :
 
@@ -4692,7 +4579,6 @@ Son action opérationnelle est coordonnée par le commandement des forces aérie
 L’indicateur 6.1 « Taux de disponibilité des flottes d’hélicoptères de la gendarmerie nationale » est décliné pour les 3 types d’aéronefs dont dispose actuellement la gendarmerie (AS 350, EC 135, EC 145), considérant que l’état des parcs est disparate et ne suit pas les mêmes logiques d’emploi et de renouvellement. Il est destiné à suivre la disponibilité technique des moyens aériens de la gendarmerie nationale, et mesure donc sa capacité à assurer une mise à disposition des aéronefs selon les besoins des unités opérationnelles et au profit de la gestion des grands évènements.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 127 -->
 
 #### INDICATEUR
 
@@ -4735,7 +4621,6 @@ Le taux de disponibilité des AS350 est ainsi en recul de 10 points entre 2024 e
 Concernant les EC 135 la diminution modérée observée s’explique principalement par des difficultés d’approvisionnement en pièces détachées, liées à la désorganisation temporaire du titulaire du marché de maintien en condition opérationnelle (MCO), le vieillissement de la flotte n’y contribuant que de manière secondaire. Enfin, s’agissant des EC 145, leur taux de disponibilité connaît une baisse légère mais continue, imputable au vieillissement progressif de la flotte, qui entraîne une augmentation des arrêts techniques non programmés, ainsi qu’à l’allongement de la durée des visites de maintenance périodiques.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4784,7 +4669,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 129 -->
 
 <!-- tableau id=p129-t220 pages=129 lignes="Prévision LFI 2025|Consommation 2025" -->
 - **Titre** : 2025 / CREDITS DE PAIEMENT
@@ -4829,7 +4713,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4873,7 +4756,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 131 -->
 
 <!-- tableau id=p131-t136 pages=131 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -4944,7 +4826,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p132-t483 pages=132 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4980,7 +4861,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 133 -->
 
 <!-- tableau id=p133-t393 pages=133 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -5011,7 +4891,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p134-t136 pages=134 -->
 - **Titre** : ARRETES DE REPORT GENERAL HORS FDC HORS AENE
@@ -5066,7 +4945,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 135 -->
 
 <!-- tableau id=p135-t242 pages=135 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -5086,7 +4964,6 @@ Concernant les EC 135 la diminution modérée observée s’explique principalem
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -5116,7 +4993,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 137 -->
 
 ## Justification au premier euro
 
@@ -5167,7 +5043,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p138-t136 pages=138 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -5208,7 +5083,6 @@ Par décret du n° 2024 – 1253 du 30 décembre 2024 portant répartition de cr
 - L’annulation de 1 960 405 € destinée : a) au programme 176 « Police nationale » de la mission « Sécurités » pour le financement de :
 
 <!-- p. 139 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 139 -->
 
 - la régularisation d’effectifs affectés au commandement spécialisé pour la sécurité nucléaire (242 704 €) ;
 
@@ -5266,7 +5140,6 @@ Pour le hors titre 2 : Les mouvements réglementaires et la loi de fin de gestio
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Budget général / Budget annexe -->
 
 Détail des DV :
 
@@ -5307,7 +5180,6 @@ Le P152 a perçu, sur l’exercice 2025, 71 997 546 € de fonds de concours et 
 - ADP n° 2-2-00254 « Rémunération des prestations fournies par la direction générale de la gendarmerie nationale » : 124,4 M€ liés au remboursement des effectifs mis à disposition d’organismes extérieurs qui ne participent pas directement à la performance du programme (essentiellement EDF, Banque de France, CEA et SNCF).
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 141 -->
 
 ###### Pour le hors titre 2 :
 
@@ -5355,7 +5227,6 @@ La réserve de précaution a fait l’objet d’un dégel dans son intégralité
 - les dépenses non budgétées liées aux événements outre-mer. En complément de ce dégel, une fongibilité technique au sein du programme 152 a permis d’abonder les crédits hors CAS à partir des crédits CAS Pensions à hauteur de 14 632 223 €.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Budget général / Budget annexe -->
 
 Pour le hors titre 2 : La réserve de précaution s’élevait à 128,8 M€ en AE et 104,8 M€ en CP soit 5,5 % des crédits ouverts en LFI. Le surgel s’élevait à 16,6 M€ AE/CP. Un décret d’annulation du 25 avril annule 15 M€ en AE uniquement, réduisant le montant des crédits AE gelés de 145,4 M€ à 130,4 M€.
 
@@ -5403,7 +5274,6 @@ Les levées de la réserve de précaution et du surgel (soit 130,4 M€ en AE et
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 143 -->
 
 La catégorie d’emplois « officiers » comprend également les officiers des armées.
 
@@ -5448,7 +5318,6 @@ La colonne « Corrections techniques » (8) prend notamment en compte les ajuste
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Budget général / Budget annexe -->
 
 Le tableau de l’évolution des emplois retrace l’ensemble des flux d’entrée et de sortie sur les différentes catégories d’emplois du programme, y compris les flux internes, à l’exception des transferts. L’évolution des emplois entre le 31 décembre 2024 et le 31 décembre 2025 pour le programme « Gendarmerie nationale » est de 0 ETP, hors mesures de transfert et de périmètre et hors corrections techniques :
 
@@ -5481,7 +5350,6 @@ Le tableau de l’évolution des emplois retrace l’ensemble des flux d’entr�
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 145 -->
 
 <!-- tableau id=p145-t259 pages=145 -->
 - **Unité** : (en ETP)
@@ -5545,7 +5413,6 @@ Dans la ligne « Autres » relative à la réalisation 2025 (26 659,46 ETPT) fig
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p146-t397 pages=146 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -5582,7 +5449,6 @@ L’indicateur de gestion des ressources humaines (ratio gérants/gérés) figur
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 147 -->
 
 Parmi les prestations sociales et allocations diverses, le montant payé en 2025 de l’allocation pour le retour à l’emploi est de 14,1 M€ (correspondant à 3257 bénéficiaires). Pour l’année 2024, ce nombre s’élevait à 13,5 M€ pour 3 071 bénéficiaires.
 
@@ -5634,7 +5500,6 @@ La ligne « Autres dépenses de masse salariale » de la catégorie « Débasage
 - divers (décalage de la prise en solde des élèves incorporés sur les derniers mois de l’année correspondant aux montants 2023 payés en 2024 et aux montants 2024 qui seront payés en 2025, transferts en gestion, rétablissements de crédits correspondant au solde du retraitement des rétablissements de crédits 2024 rétablis sur 2025, ...) (-0,98 M€).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Mesures générales :
 
@@ -5681,7 +5546,6 @@ La ligne « Autres variations » d’un montant de -14,96 M€ comprend principa
 - divers (0,15 M€) : hausse de la cotisation vieillesse, moindre dépense sur les apprentis, modification du taux d’indemnité de résidence pour certaines communes de l’Ain et de la Haute-Savoie, ...
 
 <!-- p. 149 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 149 -->
 
 S’agissant des dépenses sous enveloppe :
 
@@ -5747,7 +5611,6 @@ Les coûts moyens des personnels civils présentés supra concernent exclusiveme
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLRG – RAP – Budget général / Budget annexe -->
 
 NB : les coûts en année pleine du parcours de carrière rénové des officiers ne sont pas corrects du fait des paramétrages techniques du tableau ci-dessus. Ainsi concernant la grille officier, avec une mise en œuvre au 15 décembre 2025 et en incluant le passage des colonels à l’échelle de solde 3 au 1er juillet 2026, le coût en année pleine est de 21,4 M€.
 
@@ -5773,12 +5636,10 @@ Le 1 M€ restant est dû à un coût des extensions en année pleine légèreme
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 151 -->
 
 Les crédits correspondent au montant payé sur l’annuité 2025 au titre de la convention pluriannuelle d’objectifs et de moyens conclue entre la gendarmerie nationale et la fondation maison de la gendarmerie. Cette convention s’inscrit dans le cadre de la politique sociale mise en œuvre par le ministère des Armées. Elle permet de contribuer à l’action sociale de la fondation. Les crédits sont notamment employés pour les stages de reconstruction des blessés par le sport et pour le financement de prestations sociales diverses telles que l’aide à l’hébergement et l’aide financière.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -5814,14 +5675,12 @@ Les crédits correspondent au montant payé sur l’annuité 2025 au titre de la
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 153 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 153 -->
 
 Le reste à payer du P152 a augmenté de 390 M€. Cette hausse est majoritairement due à une augmentation des engagements sur les loyers (+169,7 M€ de reste à payer), l’énergie (+64,5 M€ de reste à payer) et les opérations de maintenance non spécialisée (+118,9 M€ de reste à payer).
 
 Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -5873,7 +5732,6 @@ Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 155 -->
 
 <!-- tableau id=p155-t408 pages=155 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Sécurité routière
@@ -5899,7 +5757,6 @@ Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p156-t157 pages=156 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -5936,7 +5793,6 @@ Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 157 -->
 
 <!-- tableau id=p157-t157 pages=157 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -5970,7 +5826,6 @@ Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p158-t167 pages=158 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Commandement, ressources humaines et logistique
@@ -6037,7 +5892,6 @@ Ci-dessous le tableau de ventilation du reste à payer 2025 à la brique :
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 159 -->
 
 #### SOUS-ACTION
 
@@ -6056,7 +5910,6 @@ L’exécuté présenté dans le paragraphe inclut ainsi outre la consommation r
 - Sous-action 04-02 « Commandement, ressources humaines et logistique – administration centrale et cabinet » : 1 044 608 € AE et 24 711 600 € CP.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT : 1 960,8 M€ en AE et 1 743,5 M€ en CP FONCTIONNEMENT COURANT LIE A L’AGENT : 405,9 M€ en AE et 437 M€ en CP Dépenses de fonctionnement courant : 46,2 M€ en AE et 58,9 M€ en CP
 
@@ -6093,7 +5946,6 @@ L’exécution, tant en AE qu’en CP de cette activité est inférieure à la p
 Ce poste concerne les frais directement liés aux enquêtes et non rattachés à l’activité déplacements. La consommation est supérieure à la prévision (+0,1 M€ en AE et CP), du fait de l’augmentation de l’activité judiciaire et d’un report de charges de la gestion 2024 sur 2025.
 
 <!-- p. 161 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 161 -->
 
 ##### MOYENS MOBILES : 121,2 M€ en AE et 121 M€ en CP Entretien et réparation de véhicules : 44,6 M€ AE et 43,9 M€ en CP
 
@@ -6130,7 +5982,6 @@ La dotation est destinée à financer les moyens de communication de la gendarme
 La programmation présentée dans le PAP concentrait la majeure partie des crédits numériques sur la ligne applications T3. Ceux-ci ont été reventilés par activité sous plafond de l’UB SIC au DPU, affichant ainsi une distorsion entre le PAP et le RAP.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Informatique T3 et MCO des systèmes informatiques : 14,8 M€ en AE et 11,9 M€ en CP
 
@@ -6171,7 +6022,6 @@ Les crédits consommés couvrent les parts de financement et de fonctionnement d
 Par rapport à la LFI ces subventions sont inférieures de -3,7 M€ d’AE et conforme en CP. Cela résulte du report en 2026 d’un engagement pluriannuel liant la gendarmerie à la fondation maison de la gendarmerie (FMG).
 
 <!-- p. 163 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 163 -->
 
 ##### MOYENS LOURDS DE PROJECTION ET D’INTERVENTION : 51,8 M€ en AE et 55,3 M€ en CP Maintien en condition opérationnelle aéronautique : 19,8 M€ en AE et 48,8 M€ en CP
 
@@ -6204,7 +6054,6 @@ En outre, le P152 a procédé au renouvellement d’équipements spécifiques po
 Acquisitions et constructions immobilières / Maintenance – réhabilitation  : 295,4 M€ en AE et 129,9 M€ en CP L’investissement immobilier en matière d’acquisitions, de constructions, de maintenances et réhabilitations est supérieur à ce que prévoyait le PAP de +3,9 M€ en AE et inférieure de -27,7 M€ en CP.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLRG – RAP – Budget général / Budget annexe -->
 
 Du fait des services votés, certains projets d’acquisitions et de constructions ont été reportés. La dotation 2025 a permis néanmoins d’initier des opérations d’importances telles que :
 
@@ -6239,7 +6088,6 @@ Le P152 a perçu, sur l’exercice 2025, 72 M€ de fonds de concours et 124,4 M
 - ADP n° 2-2-00254 « Rémunération des prestations fournies par la direction générale de la gendarmerie nationale » : 124,4 M€ liés au remboursement des effectifs mis à disposition d’organismes extérieurs qui ne participent pas directement à la performance du programme (essentiellement EDF, Banque de France, CEA et SNCF).
 
 <!-- p. 165 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 165 -->
 
 ##### Pour le hors titre 2 : 151,4 M€ EN AE/CP
 
@@ -6287,7 +6135,6 @@ Le montant des attributions de produits est de 56,7 M€. Il est réparti de la 
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p166-t157 pages=166 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6308,7 +6155,6 @@ Le montant des attributions de produits est de 56,7 M€. Il est réparti de la 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 167 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6330,7 +6176,6 @@ Le montant des attributions de produits est de 56,7 M€. Il est réparti de la 
 # PROGRAMME 207 : Sécurité et éducation routières
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6375,7 +6220,6 @@ A cet effet, le CISR a retenu 7 axes majeurs qui se déclinent en 38 mesures :
 - Agir pour une meilleure sécurité routière dans les outre-mer.
 
 <!-- p. 171 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 171 -->
 
 En 2019, année de référence pour la décennie 2020-2030, 3 498 personnes ont perdu la vie sur les routes de France, dont 3 244 en France métropolitaine et 231 dans les Outre-mer.
 
@@ -6392,7 +6236,6 @@ S’agissant des partenariats nationaux, les associations ont poursuivi leurs ac
 Par ailleurs, la mesure n° 20 du CISR du 17 juillet 2023, « Renforcer le soutien aux associations pour les mobiliser au plus près des territoires », avait pour objectif d’élargir le partenariat national à de nouveaux acteurs associatifs, dans le cadre d’un appel à projet national. Pour 2025, la DSR a participé au financement des projets et actions de 20 associations dites pérennes sollicitant régulièrement des subventions et de sept autres associations. Le risque routier professionnel, l’une des premières causes d’accident mortel au travail, constitue une priorité au niveau local comme national. L’incitation des entreprises à signer la charte des sept engagements+ de la sécurité routière s’est poursuivi : près de 3 900 employeurs ont signé cet appel, représentant plus de 5,4 millions de collaborateurs. La mobilisation sur la prévention du risque routier professionnel s’est poursuivie, conformément à la mesure n° 21 du CISR qui prévoit de renforcer l’implication des employeurs et des branches professionnelles dans la prévention de ce risque.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLRG – RAP – Budget général / Budget annexe -->
 
 Les principaux sujets de sensibilisation abordés en 2025 ont portés sur :
 
@@ -6427,7 +6270,6 @@ Concernant les délais de passage du permis de conduire, la Délégation à la S
 [^1]: [1] Le coût total de l’insécurité routière est établi depuis 2014 selon les recommandations de la mission Quinet. Selon cette méthode, le coût total de l’insécurité routière est de 54,8 Md€ en 2024. Cependant, le projet de recherche MVASEM de l’Université Gustave Eiffel, intégré au projet européen VALOR, a produit une estimation différente du coût unitaire d’un tué ou d’un blessé grave sur l’ensemble des coûts supportés. Les résultats donnent une valeur de la vie statistique 1,6 fois plus importante et une valeur du blessé grave 2 fois plus importante que les valeurs établies avec la méthode Quinet. En partant de ces chiffres, on peut estimer un coût de l’insécurité routière à 83,4 Md€ en 2024.
 
 <!-- p. 173 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 173 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6467,7 +6309,6 @@ Le fichier national des accidents corporels de la circulation routière, dit fic
 Les données fournies pour 2025 sont des estimations, considérées comme des résultats quasi-définitifs et labellisées, mais ces estimations ne peuvent être réalisées que pour certains indicateurs : les informations relatives au permis de conduire ne sont pas encore suffisamment consolidées pour permettre d’estimer le nombre de tués parmi les jeunes conducteurs (moins de 2 ans de permis) ou le nombre de conducteurs sans permis impliqués dans les accidents. Les données 2025 ne seront connues et publiées par l’ONISR qu’à partir de fin mai 2026, et les valeurs définitives seront intégrées dans le projet annuel de performances pour 2027.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -6496,7 +6337,6 @@ La classe d’âge connaissant la plus forte hausse est celle des 14-17 ans, ave
 Avec 65 tués, la mortalité en deux-roues motorisés est supérieure à celle de 2024 (+11 tués) et celle de 2019 (+15 tués). Elle représente encore plus d’un tiers des tués en 2025.
 
 <!-- p. 175 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 175 -->
 
 #### OBJECTIF 2 – Améliorer le service du permis de conduire dans le cadre du développement de l'éducation routière tout au long de la vie
 
@@ -6538,7 +6378,6 @@ Sous-indicateur 2.1. - Délai d’attente médian pour un candidat entre sa prem
 La délégation à la sécurité routière a mis en œuvre des mesures importantes pour inverser cette tendance, notamment l’accroissement du nombre d’inspecteurs du permis de conduire (création de 53 postes nouveaux échelonnée sur 2023 et 2024, 108 IPCSR recrutés au concours en 2025).
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Sous-indicateur 2.2 - Coût unitaire d’obtention du permis de conduire pour l’administration relevant du ministère chargé de la sécurité routière
 
@@ -6551,7 +6390,6 @@ Les mesures initiées en 2021 pour augmenter l’offre des places d’examen ont
 Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à 2024, notamment en raison de l’augmentation du plafond d’emplois des IPCSR, le coût unitaire a un peu diminué traduisant l’augmentation du nombre de permis de conduire délivrés. Ainsi, 1,181 million de permis ont été délivrés en 2025, cela correspond à 105 000 permis de plus qu’en 2024. La performance devrait continuer de s’améliorer en 2026, notamment grâce à une hausse du nombre de permis de conduire délivrés du fait de l’impact des recrutements mis en œuvre en 2024 et en 2025.
 
 <!-- p. 177 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 177 -->
 
 ## Présentation des crédits
 
@@ -6596,7 +6434,6 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -6656,7 +6493,6 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 179 -->
 
 <!-- tableau id=p179-t379 pages=179 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -6689,7 +6525,6 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p180-t242 pages=180 -->
 - **Titre** : ARRETES DE RATTACHEMENT DE FDC
@@ -6730,7 +6565,6 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 181 -->
 
 <!-- tableau id=p181-t136 pages=181 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -6750,7 +6584,6 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -6797,7 +6630,6 @@ Malgré l’augmentation des dépenses prises en compte pour 2025 par rapport à
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 183 -->
 
 Un amendement a été voté en première lecture par le Sénat qui procède au redéploiement de 1 M€ en AE et en CP du programme « sécurité et éducation routières » vers le programme « police nationale » afin de doter l’Office des mineurs de postes supplémentaires
 
@@ -6837,12 +6669,10 @@ Le programme 207 a bénéficié de 0,178 M€ d’attributions de produits corre
 Un dégel a été mis en œuvre en AE uniquement à hauteur de 3,1 M€. Ces AE ont été fléchées vers les projets d’investissement immobilier de construction et de rénovation des centres d’examen du permis de conduire.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLRG – RAP – Budget général / Budget annexe -->
 
 Les crédits placés en réserve à hauteur de 8,6 M€ en AE et 14,2 M€ en CP ont été annulés par le décret d’annulation du 25 avril 2025 et par la loi de finances de fin de gestion n° 2025-1173 du 8 décembre 2025.
 
 <!-- p. 185 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 185 -->
 
 ### Dépenses pluriannuelles
 
@@ -6878,7 +6708,6 @@ Les crédits placés en réserve à hauteur de 8,6 M€ en AE et 14,2 M€ en CP
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLRG – RAP – Budget général / Budget annexe -->
 
 Les engagements non couverts par des paiements fin 2025 sont estimés à 27 M€. Ils étaient de 22 M€ fin 2024.
 
@@ -6905,7 +6734,6 @@ Malgré la progression des engagements non couverts entre 2024 et 2025, une opé
 Ces restes à payer seront réglés dans leur grande majorité en 2026.
 
 <!-- p. 187 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 187 -->
 
 ### Justification par action
 
@@ -6940,7 +6768,6 @@ Les annulations mises en œuvre par le décret 2025-374 et la loi de finances de
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p188-t157 pages=188 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -6972,7 +6799,6 @@ Les crédits attribués dans ce cadre permettent de renforcer le pilotage et les
 - Les études et recherches menées pour le compte de la DSR : 0,823 M€ en AE et 0,916 M€ en CP L’ONISR assure pour le compte de la délégation à la sécurité routière la programmation et le suivi des études sur l’insécurité routière, et l’évaluation des nouvelles mesures de sécurité prises ou envisagées.
 
 <!-- p. 189 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 189 -->
 
 Ces dépenses concernent à titre principal le recueil de données déclaratives sur les parcs automobile et motocycliste français, ainsi que de données d’observation de vitesses et des comportements des usagers sur la route, mais aussi les frais de fonctionnement de l’ONISR comme la publication du bilan annuel de l’accidentalité.
 
@@ -7017,7 +6843,6 @@ L’ONISR confie à des partenaires publics et privés la conduite d’études p
 L’exécution négative en AE traduit un montant de retraits d’engagements supérieur à la consommation des AE suite à la finalisation de divers engagements.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2. Études de recherche du réseau scientifique et technique : -0,019 M€ en AE et 0,27 M€ en CP
 
@@ -7054,7 +6879,6 @@ Les annulations mises en œuvre par le décret 2025-374 et la loi de finances de
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 191 -->
 
 <!-- tableau id=p191-t157 pages=191 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -7096,7 +6920,6 @@ La communication constitue un levier essentiel de la lutte contre l’accidental
 Les campagnes de prévention et d’information sont diffusées sur les différents médias (télévision, cinéma, radio, presse, affichage, internet). La communication passe également par la participation à des événements, par des partenariats avec les médias, par des relations avec la presse et des relations publiques soutenues, l’utilisation des réseaux sociaux, et par la mobilisation de relais (réseau public local, entreprises, associations etc.).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLRG – RAP – Budget général / Budget annexe -->
 
 Les dépenses pour la communication en direction du grand public se sont réparties comme suit :
 
@@ -7121,7 +6944,6 @@ Ces prises de parole ont été enrichies par la mise en place de plusieurs fils 
 - la suraccidentalité à l’occasion du passage à l’heure d’hiver – Une campagne digitale diffusée sur les différentes plateformes vidéos et sur les réseaux sociaux. Visibilité : chaque année, un pic d’accidentalité est observé après le weekend du changement d’heure. La Sécurité routière a mené une expérience avec les équipes de l’UTAC pour démontrer l’importance pour les usagers vulnérables de se rendre visibles. L’expérience a consisté en une séance de tests d’arrêt d’urgence d’un véhicule, de nuit, face à un piéton et un cycliste sans et avec une tenue rétroréfléchissante. Un dispositif digital a permis de relayer cette expérience via plusieurs capsules vidéos ;
 
 <!-- p. 193 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 193 -->
 
 - la nécessité d’indiquer la bonne adresse de son domicile dans le système d’information des véhicules (« carte grise ») afin d’être correctement alerté lors des rappels sécurité des constructeurs (affaire des air bags défectueux notamment – campagne radio) ; cette campagne a bénéficié d’un renfort particulier en Outre-mer, où les accidents causés par la défectuosité des air bags d’un industriel défaillant a été particulièrement marquée ;
 
@@ -7160,7 +6982,6 @@ Les actions de prévention et de sensibilisation sont menées soit directement p
 L’année 2025 a permis de mettre en place de nombreuses actions de terrain par les services de l’État, conformément aux quatre orientations prioritaires définies au niveau national devant figurer dans chaque DGO : les deux roues motorisées ; les conduites à risque (alcool, stupéfiants, vitesse et non-respect des priorités, distracteurs au volant) ;
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLRG – RAP – Budget général / Budget annexe -->
 
 les nouveaux modes de mobilité dite « douce » (vélos, y compris à assistance électrique), engins de déplacement personnels motorisés (EDPM), marche et le risque routier professionnel.
 
@@ -7187,7 +7008,6 @@ Cette activité porte également l’acquisition de kits de dépistage de stupé
 Ce montant représente l’investissement lié aux dépenses de systèmes d’information, notamment pour la part de développement nécessaires à l’actualisation des différentes applications. Les dépenses de systèmes d’information s’élèvent globalement à 5,9 M€ en AE et 6,8 €, elles ont été exécutées en titre 3, titre 5 et en titre 6.
 
 <!-- p. 195 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 195 -->
 
 <!-- tableau id=p195-t140 pages=195 -->
 - **Titre** : Ces financements ont bénéficié aux projets suivants :
@@ -7228,7 +7048,6 @@ Les subventions versées ont porté notamment sur les enjeux de sécurité routi
 - Financement d’actions locales dans les collectivités d’Outre-mer : 0,168 M€ en AE et 0,128 M€ en CP Le Haut-Commissariat de Polynésie Française a reçu une délégation de la DSR pour participer au financement d’actions de prévention et de sensibilisation en lien avec les partenaires locaux, répondant aux problématiques rencontrées en Polynésie française.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLRG – RAP – Budget général / Budget annexe -->
 
 La DSR a également mis à disposition des territoires de Saint-Martin et Saint-Barthélemy ainsi que de Saint-Pierre et Miquelon des crédits afin de financer plusieurs projets relevant de la sécurité routière.
 
@@ -7268,7 +7087,6 @@ Les annulations mises en œuvre par le décret 2025-374 et la loi de finances de
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 197 -->
 
 <!-- tableau id=p197-t170 pages=197 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -7316,7 +7134,6 @@ Ces dépenses couvrent :
 - l’acquisition d’équipements de protection individuelle (EPI) destinés aux délégués et inspecteurs au permis de conduire et à la sécurité routière.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLRG – RAP – Budget général / Budget annexe -->
 
 - Organisation des examens professionnels : -0,026 M€ en AE et 0,002 M€ en CP Ces dépenses liées aux dernières épreuves des mentions du brevet pour l’exercice de la profession d’enseignant de la conduite automobile et de la sécurité routière (BEPECASER) se sont déroulées fin 2020. Ils couvrent les frais d’organisation des épreuves d’admission et d’admissibilité du BEPECASER, le principal poste étant les frais de déplacement des examinateurs. Le niveau de dépense marginal sur 2025 correspond à des restes à payer. L’exécution négative en AE porte sur la finalisation d’engagements antérieurs.
 
@@ -7343,7 +7160,6 @@ Les principales formations dispensées en 2025 concernent les permis poids-lourd
 Ce budget est consacré au financement des dépenses récurrentes liées à l’activité des services comme les frais de déplacements professionnels des agents de la sous-direction. L’exécution négative en AE traduit des retraits d’engagements antérieurs opérés en gestion. 4. Services applicatifs - Applications métiers : 0,074 M€ en AE et 0,114 M€ en CP
 
 <!-- p. 199 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 199 -->
 
 Les dépenses correspondent à des dépenses d’équipements informatiques (acquisition de PC portables dits « NOEMI » permettant le télétravail), des dépenses d’accompagnement à la mise en conformité RGPD et des dépenses de maintenance et de développement de systèmes d’information.
 
@@ -7374,7 +7190,6 @@ Le volume de prêt est en légère baisse, et le coût unitaire est en stagnatio
 ##### - Menues dépenses d’intervention liées à l’organisation des examens du permis de conduire : 0,013 M€ en AE et en CP
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7421,7 +7236,6 @@ Le transfert à l’IGN a pour objectif d’accompagner le déploiement du syst�
 # PROGRAMME 161 : Sécurité civile
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7442,7 +7256,6 @@ La DGSCGC a ainsi mobilisé dès le début de la saison estivale 12 détachement
 Si les événements climatiques Outre-mer et la saison « feux de forêt » ont largement contribué à l’intensité de l’engagement opérationnel de l’année 2025, d’autres événements significatifs doivent être mentionnés comme les inondations dans le département du Var et en Île-de-France. L’année 2025 fut aussi marquée dès le mois de janvier, par de fortes crues en Bretagne et dans les Pays de la Loire.
 
 <!-- p. 203 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 203 -->
 
 L’intensification des effets du dérèglement climatique se ressent ainsi de manière croissante dans les missions de la direction générale de la sécurité civile et de la gestion des crises. La variété des crises mais aussi leur localisation valident, de fait, la stratégie d’investissement mis en place par la direction générale de la sécurité civile et de la gestion des crises depuis plus plusieurs années.
 
@@ -7471,7 +7284,6 @@ Le renforcement des moyens aériens de la sécurité civile s’est ainsi poursu
 ##### INDICATEUR 2.2 : Taux de disponibilité opérationnelle des avions de la sécurité civile
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### OBJECTIF 3 : Faire évoluer la cartographie des centres de déminage pour éliminer les munitions historiques et faire face à la menace terroriste
 
@@ -7484,7 +7296,6 @@ Le renforcement des moyens aériens de la sécurité civile s’est ainsi poursu
 ##### INDICATEUR 4.1 : Taux de déploiement du système NEXSIS 18-112 au sein des SIS
 
 <!-- p. 205 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 205 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7536,7 +7347,6 @@ Après 2 saisons estivales relativement calmes concernant les feux de forets et 
 16 300 feux ont été recensés en 2025 : 41 % en zone Sud (6 600), entre 13 et 18 % pour chacune des zones Sud-Ouest (2 900), Ouest (2 650) et Est (2150), et 8 % pour la zone Sud-Est (1400). L’activité dans les zones Paris et Nord est assez peu significative. Ce bilan est supérieur (+40 % a la moyenne décennale sur la période 2006-2021 (11 600 feux) nécessitant une forte mobilisation des services de lutte et de la sécurité civile. En revanche, ce bilan est 25 % inférieur a celui de 2022 (22 000 incendies recensés).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLRG – RAP – Budget général / Budget annexe -->
 
 Plus de 30 000 ha ont été détruits par les incendies, dont 30 % par un seul feu (Ribaute - Aude - Ao0t 2025). Ainsi, les 2/3 des surfaces brulées concernent les départements de la zone Sud, 14 % la zone Ouest, et 10 % la zone Sud-Ouest. Cependant, en termes de superficie brulée, l’année 2025 demeure bien inférieure à 2022 (70 000 ha).
 
@@ -7580,7 +7390,6 @@ Les deux objectifs de disponibilité des hélicoptères sont fixés à un niveau
 L’acquisition de huit H145 supplémentaires en fin d’année 2025 porte la flotte à 39 hélicoptères, composée de 24 EC145 et 15 H145. Par ailleurs, huit nouveaux H145 D3 arriveront en 2026. Cette augmentation progressive des H 145 D3 devrait permettre de remonter le taux de disponibilité opérationnelle au second semestre de l’année 2026.
 
 <!-- p. 207 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 207 -->
 
 Après une année de fonctionnement le marché MCO des hélicoptères a désormais atteint un niveau satisfaisant, sans véritables problématiques. L’approvisionnement des pièces détachées est globalement satisfaisant, tout en restant perfectible.
 
@@ -7617,7 +7426,6 @@ La disponibilité des Beechcraft KingAir 200 a permis d’assurer, d’une part,
 La disponibilité des Dash 8 a été correcte mais des interventions sur le système de largage ont été nécessaires pour garantir un fonctionnement normal de la séquence d’ouverture des portes.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 3 – Faire évoluer la cartographie des centres de déminage pour éliminer les munitions historiques et faire face à la menace terroriste
 
@@ -7662,7 +7470,6 @@ Durant l’exercice 2025, le volume collecté de munitions anciennes est supéri
 Cette tendance est appuyée par la montée en puissance des chaînes de destruction des munitions chimiques du programme SECOIA. La livraison de la nouvelle chaîne de destruction par thermolyse, 7MC, au second semestre 2026 renforcera cette orientation à compter de 2027.
 
 <!-- p. 209 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 209 -->
 
 #### INDICATEUR
 
@@ -7706,7 +7513,6 @@ Les interventions sur objets suspects des équipes prépositionnées (premier so
 Les interventions sur objets suspects des équipes non prépositionnées, qui correspondent à toutes les autres situations, sont réalisées à plus de 97 % dans un délai inférieur à 2 heures (cible).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLRG – RAP – Budget général / Budget annexe -->
 
 #### OBJECTIF 4 – Harmoniser les moyens des services départementaux d'incendie et de secours
 
@@ -7740,7 +7546,6 @@ Le programme NexSIS 18-112 est porté par l’agence du numérique de sécurité
 Le produit apporte aux SIS une solution sécurisée et interopérable de traitement des appels d’urgence. Elle s’appuie dorénavant sur un réseau de téléphonie de nouvelle génération « SECOURIR » (infrastructure sécurisée d’acheminement intelligent des appels d’urgence) qui est maintenant proposé dans une offre « SECOURIR avant NexSIS » afin d’apporter aux SIS une solution à la disparition annoncée du réseau de téléphonie commuté (RTC/cuivre) par un service SECOURIR (full IP) au profit des CTA-CODIS. Depuis le début de l’année 2025, cette nouvelle offre « SECOURIR avant NexSIS » permet à l’ANSC d’optimiser les déploiements en deux étapes selon les besoins territoriaux ; d’abord par la mise en service opérationnelle de SECOURIR, puis par celle de NexSIS. En 2025, un SIS dispose de ce service opérationnel et ils sont 15 pour qui les travaux de raccordement sont en cours. L’ANSC assure le déploiement de ses produits et de ses services, notamment de ses solutions NexSIS et de SECOURIR selon une dynamique très positive. Ainsi, neuf services d’incendie et de secours (SIS) ainsi que la plateforme des appels d’urgence de la préfecture de police de Paris (PFAU-PP) ont bénéficié de ses solutions opérationnelles ce qui porte ainsi à la fin de l’année 2025 à quatorze le nombre de SIS utilisant NexSIS et SECOURIR.
 
 <!-- p. 211 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 211 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -7787,7 +7592,6 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -7857,7 +7661,6 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 213 -->
 
 <!-- tableau id=p213-t507 pages=213 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -7870,7 +7673,6 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -7921,7 +7723,6 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 215 -->
 
 <!-- tableau id=p215-t136 pages=215 -->
 - **Titre** : ARRETES DE REPORT DE FDC
@@ -7972,7 +7773,6 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p216-t136 pages=216 -->
 - **Titre** : LOI DE FINANCES DE FIN DE GESTION
@@ -7992,7 +7792,6 @@ Le produit apporte aux SIS une solution sécurisée et interopérable de traitem
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 217 -->
 
 ##### ÉVALUATION DES DEPENSES FISCALES
 
@@ -8024,7 +7823,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p218-t269 pages=218 -->
 - **Titre** : DEPENSES FISCALES SUBSIDIAIRES SUR IMPOTS D'ÉTAT (1)
@@ -8037,7 +7835,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 219 -->
 
 ## Justification au premier euro
 
@@ -8084,7 +7881,6 @@ Deux amendements ont été inscrits en LFI 2025 et ont impacter le titre 2 à la
 Ces amendements sont également à la source de l’ajustement résiduel -4 291 € en hors titre 2 entre le PLF et la LFI.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -8113,7 +7909,6 @@ En ce qui concerne le titre 2, un montant de 1,7 M€ est rattaché au programme
 Un montant de 1,1 M€ est issu d’un report de 2024 sur 2025 et 2 montants ont fait l’objet d’un rattachement sur l’exercice 2025, un premier de 467,3 k€ et un second de 224,7 k€. En hors titre 2 le montant très élevé des fonds de concours et attributions de produits (81.2 M€) s’explique par le rattachement gestion 2025 de 60 M€ de fonds de concours issus de l’Union européenne accordés dans le cadre du mécanisme européen de protection civile (MPCU) au titre de la participation de l’Europe au financement des 2 Canadairs acquis en 2024 par la France (dispositif RESCEU). Le reste de l’écart à la prévision (16,2 M€ en PAP contre 21,2 M€ en exécution, soit 5 M€) provient de rattachement de fonds de concours MPCU au titre du remboursement de missions exercées courant 2024 et d’attributions diverses de produits pour des missions aériennes facturées à des tiers.
 
 <!-- p. 221 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 221 -->
 
 <!-- tableau id=p221-t151 pages=221 -->
 - **Titre** : RESERVE DE PRECAUTION ET FONGIBILITE
@@ -8164,7 +7959,6 @@ La réserve de précaution sur le titre 2 s’est élevée à hauteur de 841,4 k
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLRG – RAP – Budget général / Budget annexe -->
 
 La moyenne des ETPT s’établit sur l’année à 2 660,20, montant très légèrement en-deçà du plafond fixé en LFI 2025. Des retraitements ont dû être réalisés sur toutes les catégories d’emplois à la fois pour tenir compte des écarts dus à des arrondis présents dans les outils budgétaires, des écarts dans la prise en compte des dates moyennes d’entrées-sorties pour le calcul de l’impact du schéma d’emplois, ainsi que des réaffectations de personnels contractuels dans les catégories adéquates.
 
@@ -8190,7 +7984,6 @@ A noter que le programme 161 emploie des personnels sapeurs-pompiers qui sont mi
 Le schéma d’emplois est nul en LFI 2025 et les entrées constatées sont bien égales aux sorties, soit un total de 559.
 
 <!-- p. 223 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 223 -->
 
 ##### EFFECTIFS ET ACTIVITES DES SERVICES
 
@@ -8237,7 +8030,6 @@ La répartition par catégorie d’emplois au sein de chaque action est la suiva
 - l’action 12 « Préparation et interventions spécialisées des moyens nationaux » comprend 2 389 ETPT dont 19 personnels administratifs de catégorie A, 19 personnels administratifs de catégorie B, 28 personnels administratifs de catégorie C, 516,4 personnels techniques, 1 488 personnels militaires, 46 ouvriers d’État, 45 personnels de la catégorie « Hauts fonctionnaires, corps de conception et de direction et corps de commandement » de la police nationale, 291,5 personnels du corps d’encadrement et d’application de la police nationale et 25,7 ouvriers d’État;
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLRG – RAP – Budget général / Budget annexe -->
 
 - l’action 13 « Soutien aux acteurs de la sécurité civile » comprend 25 ETPT dont 5 personnels administratifs de catégorie A, 4,8 personnels administratifs de catégorie B et 1 personnel technique ;
 
@@ -8314,7 +8106,6 @@ Le montant de l’allocation pour le retour à l’emploi versée sur l’année
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 225 -->
 
 Les éléments suivants peuvent permettre de comprendre les facteurs d’évolution de la masse salariale en 2025 :
 
@@ -8329,7 +8120,6 @@ Les éléments suivants peuvent permettre de comprendre les facteurs d’évolut
 - On retrouve dans le poste « autres » de la catégorie « autres variations » l’économie de crédits faite au titre de l’indemnisation du congé maladie ordinaire à hauteur de 90 % au lieu de 100 %.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p226-t164 pages=226 -->
 - **Titre** : COUTS ENTREE-SORTIE
@@ -8367,7 +8157,6 @@ Les mesures restantes concernent deux protocoles actés en 2023 et 2024 et dont 
 A noter que d’autres mesures catégorielles ont été validées sur 2025, mais n’auront un impact financier que sur l’exercice 2026, les textes d’application ayant été publiés en fin d’exercice. Il s’agit des mesures suivantes :
 
 <!-- p. 227 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 227 -->
 
 - des revalorisations concernant les personnels militaires employés sur le P161 : revalorisation de la grille des officiers, prime de commandement et de responsabilité pour les officiers de la 4e unité de Libourne et enfin, indemnité de haute responsabilité pour le général commandant la brigade militaire de la sécurité civile;
 
@@ -8378,7 +8167,6 @@ A noter que d’autres mesures catégorielles ont été validées sur 2025, mais
 Aucune dépense sociale en hors titre 2 n’a été budgétisée en 2025 sur le programme 161, les crédits étant supportés par le programme 216 « conduite et pilotage des politiques de l’intérieur ».
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Dépenses pluriannuelles
 
@@ -8427,7 +8215,6 @@ Précisions méthodologiques
 - Évolution du coût et de la durée : en lien avec la DINUM et dans le cadre du suivi du programme NexSIS au panorama des grands projets de l’État, les coûts d’évaluation du programme et sa durée ont été réévalués 183,5 M€. Cette estimation a été réalisée selon la méthode d’analyse et de remontée de la valeur de la DINUM (coût de la construction de la première version de l’outil sur 36 mois +24 mois de MCO). Cette méthode n’intègre pas les coûts de déploiement vers 99 SIS, les coûts de fonctionnement T2 et HT2 sur 10 ans ainsi que les autres charges associées notamment à la construction et au maintien du réseau SECOURIR (au départ du projet, la collecte et l’acheminement des appels restait à la charge des SIS). Le budget total du programme intègre ces coûts et reste stable à 300 M€. À titre d’illustration, l’enrichissement du projet par la création du réseau SECOURIR adapté aux exigences d’un déploiement d’un système d’information essentiel, associé à une meilleure connaissance des coûts, engendre une évolution à la hausse du projet NexSIS de 82 M€ (31 M€ au titre de la construction et 51 M€ au titre du fonctionnement).
 
 <!-- p. 229 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 229 -->
 
 Le coût total du projet est estimé à 300 M€ ; soit 150 M€ au titre de la construction des solutions NexSIS 18-112 et SECOURIR et 150 M€ au titre de leurs fonctionnements. Le financement du projet est réparti entre les deux partenaires financiers de l’ANSC : l’État à hauteur de 100 M€, et les services d’incendie et de secours (SIS) pour 200 M€.
 
@@ -8454,7 +8241,6 @@ La mise en œuvre de la solution NexSIS 18-112 au profit des SIS a pour effet de
 Depuis le lancement de NexSIS18-112, de nombreux SIS ont renoncé au projet de renouvellement de leur solution informatique dans l’attente de disposer de la solution NexSIS 18-112. Suite aux actions de communication pour faire connaître le produit, incluant des démonstrations in situ et au Congrès annuel des sapeurs-pompiers de France, ils sont de plus en plus nombreux à y renoncer. Ainsi, sur la période 2018 à 2024, il est estimé que près de 60 SIS n’ont pas effectué ces dépenses, soit un montant de moindre dépense pour l’État de 40 M€.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 PLRG – RAP – Budget général / Budget annexe -->
 
 Selon un rythme régulier de renouvellement du parc informatique des SIS, le montant des économies au bénéfice de l’État est ainsi évalué à 66 M€ pour l’ensemble des SIS sur la période décennale indiquée, soit un montant annuel moyen d’environ 6,6 M€.
 
@@ -8477,7 +8263,6 @@ Alors que les missions d’urgence supposent une parfaite coordination des diff�
 C’est dans ce contexte qu’a été lancé le projet NexSIS 18-112. Ce projet a pour but de fournir à l’ensemble de la chaîne de sécurité civile un système moderne et innovant garantissant une interopérabilité effective entre les centres opérationnels des SIS et des échanges facilités avec les autres acteurs opérationnels de la chaîne des secours.
 
 <!-- p. 231 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 231 -->
 
 La solution NexSIS 18-112 est conçue comme une plateforme qui offre un ensemble complet de services aux centres de traitement de l’alerte des SIS et à la population, pour faciliter l’accès aux secours, le traitement des communications d’urgence et la mobilisation des ressources qui permettent, jour après jour, de répondre aux attentes de la population.
 
@@ -8486,7 +8271,6 @@ La solution NexSIS 18-112 est conçue comme une plateforme qui offre un ensemble
 La DGSCGC assure notamment la coordination des acteurs de la sécurité civile sur le territoire. Dans le cadre de cette activité, la DGSCGC doit recueillir des informations utiles à l’activité des SIS et leurs actions afin d’en assurer au mieux le pilotage et, le cas échéant, déterminer l’allocation des moyens adaptés aux circonstances. Actuellement, les outils de la DGSCGC ne permettent pas une prise en compte et une centralisation optimales en temps réel des actions menées sur le terrain. Aussi, par son caractère unifié garantissant une interopérabilité verticale de l’échelon local vers le niveau national, la solution NexSIS18-112 offre la possibilité d’améliorer le pilotage de la communauté des SIS. Il en découlera une facilité et une efficience dans la gestion du réseau par l’administration centrale, tant dans le pilotage opérationnel quotidien et en situation de crise, que dans le pilotage administratif de l’activité des SIS.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p232-t171 pages=232 -->
 - **Titre** : SUIVI DES CREDITS DE PAIEMENT ASSOCIES A LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8520,12 +8304,10 @@ La DGSCGC assure notamment la coordination des acteurs de la sécurité civile s
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 233 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 233 -->
 
 La baisse des restes à payer constatée à l’issue de l’exercice 2025 s’explique principalement par le paiement en année courante de soldes de pactes capacitaires (33 M€), des acquisitions des hélicoptères (104,2 M€) et du MCO des aéronefs (33 M€).
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -8551,7 +8333,6 @@ Enfin, cette action porte le financement du système d’alerte et d’informati
 - l’activité opérationnelle, qui comprend le produit retardant, les carburants des aéronefs et l’application du protocole Héphaïstos. Il s’agit des moyens matériels utilisés par les sapeurs-pompiers lors d’un incendie.
 
 <!-- p. 235 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 235 -->
 
 <!-- tableau id=p235-t157 pages=235 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -8594,7 +8375,6 @@ L’action 11 du programme 161 ne contribue pas au plan de relance.
 L’utilisation d’additif retardant dans le cadre de la lutte contre les feux de forêt et d’espaces naturels est un pilier de la doctrine d’intervention des moyens nationaux de la sécurité civile terrestre et aériens. En 2025, 8 avions bombardier d’eau de type DASH d’une capacité d’emport de 11 tonnes ainsi que 6 avions légers de type Air-Tractor d’une capacité d’emport de 3 tonnes ont été déployés dans le cadre du dispositif opérationnel de la DGSCGC entre les mois de juin et de septembre. Ces moyens aériens ont pu bénéficier d’un maillage national de 23 stations d’avitaillement dont 20 étaient équipées d’un dispositif fixe ou mobile de production de solution retardante (pélicandromes).
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLRG – RAP – Budget général / Budget annexe -->
 
 La DGSCGC a également déployé 4 détachements d’intervention retardant terrestre : 3 dans les départements méditerranéens et 1 dans le Sud-Ouest. A cet effet, 2 stations mobiles retardant ont été louées par la DGSCGC.
 
@@ -8635,7 +8415,6 @@ Cette consommation correspond aux dépenses de matériels et aux prestations d�
 Les actions menées en 2025 ont ainsi porté essentiellement sur l’acquisition et le déploiement des armoires de commandes adaptées à la 4G, sur une partie des 2 200 sites déjà installés en hexagone et outre-mer. Dans le cadre du marché et en prévision des futures dépenses, 12 M€ ont été affectés sur la tranche fonctionnelle en 2025.
 
 <!-- p. 237 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 237 -->
 
 ##### Matériels et équipements spécialisés dans la lutte contre les menaces notamment NRBC-E (303 607,46 € en AE et 1 206 701,95 € en CP)
 
@@ -8668,7 +8447,6 @@ Une analyse des écritures budgétaires a mis en évidence des erreurs d’imput
 L’essentiel des dépenses initialement programmée sur le titre 5 dans le PAP a été comptabilisée sur le titre 3 pour un montant de 2,1 M€ en AE et 2,3 M€ en CP. La moindre consommation d’autorisation d’engagement par rapport à la LFI 2025 résulte de l’affectation d’autorisation d’engagement sur la tranche fonctionnelle en 2025 pour un montant de 12 M€, et dont l’engagement interviendra au fil de l’eau.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### Matériels et équipements spécialisés dans la lutte contre les menaces notamment NRBC-E (31 200,01 € en AE et 72 340,81 en CP)
 
@@ -8691,7 +8469,6 @@ En complément de son action opérationnelle, l’État participe financièremen
 - la formation : le centre interrégional de formation de la sécurité civile de Valabre, service de l’Entente pour la forêt méditerranéenne, est le seul centre habilité par la DGSCGC pour assurer la formation « feux de forêt » des responsables d’intervention (chef de site, chef de colonne, chef de groupe). La DGSCGC lui alloue donc une subvention au titre de la modernisation des programmes et des aides pédagogiques, afin de limiter l’impact de ces actions sur les coûts de formation facturés lors des stages (en moyenne, 2 300 stagiaires sont formés annuellement à l’occasion de journées-stagiaires) ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 239 -->
 
 - la réalisation d’actions de recherche concernant le risque « feux de forêt » ;
 
@@ -8722,7 +8499,6 @@ Il s’agit des dépenses effectuées au profit des SDIS dans le cadre du dispos
 S’agissant des exercices de gestion de crises, les dépenses imputées sur les lignes (catégorie 63) le retrait de -130 € en AE et en CP découle d’un rétablissement de crédits consécutif à un versement indu. S’agissant du poste de dépense gestion de crises grands rassemblements, une dépense de 333 € a été imputée sur les dépenses d’intervention.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t167 pages=240 -->
 - **Titre** : ACTION 12 – Préparation et interventions spécialisées des moyens nationaux
@@ -8746,7 +8522,6 @@ Ces moyens nationaux assurent également l’armement de 17 modules d’interven
 - La sous-action 3 « Préparation et intervention des moyens nationaux aériens – Hélicoptères » regroupe les crédits nécessaires à l’activité de secours à la personne par hélicoptère en milieux difficiles (littoral, montagne…). Les dépenses réalisées permettent d’assurer le soutien, la préparation et la formation des équipages ainsi que la maintenance de premier et deuxième niveau des appareils. En plus de la maintenance courante et périodique, toutes les 800 heures de vol, ces hélicoptères sont soumis à une visite technique lourde au centre de maintenance du groupement d’hélicoptères de la sécurité civile (GHSC) situé à Nîmes.
 
 <!-- p. 241 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 241 -->
 
 Un marché d’acquisition de 36 nouveaux H145 neufs a été notifié en décembre 2023. La livraison des appareils s’étale de fin 2024 à 2029. Trois appareils ont été livrés en décembre 2024, 8 nouveaux appareils sont attendus en 2025 et 8 appareils supplémentaires en 2026. Enfin, un marché de location d’hélicoptères bombardiers d’eau pluriannuel a été signé pour 4 ans en 2023. Modulaire, selon les besoins, ce marché peut aller jusqu’à la location de 10 hélicoptères dont 4 de la classe des 11 tonnes.
 
@@ -8767,7 +8542,6 @@ Un marché d’acquisition de 36 nouveaux H145 neufs a été notifié en décemb
 L’action 12 du programme 161 ne contribue pas au plan de relance.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p242-t157 pages=242 -->
 - **Titre** : ÉLEMENTS DE LA DEPENSE PAR NATURE
@@ -8809,7 +8583,6 @@ Il s’agit du coût total des moyens aériens loués pour la lutte contre les f
 Ces crédits concernent les activités courantes du BMSC et intègrent les coûts liés aux feux forêts et à la montée en charge de la 4e RIISC à Libourne.
 
 <!-- p. 243 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 243 -->
 
 ##### Taxes aéronautiques (1 618 082,47 € en AE et 1 614 864,89 € en CP)
 
@@ -8848,7 +8621,6 @@ Les dépenses 2025 correspondent non seulement à différentes phases d’entra�
 Cette activité comptabilise les dépenses liées aux frais de fonctionnement des différents groupements opérationnels ainsi que leurs frais de déplacements, en augmentation notamment du fait de la montée en charge de la 4e RIISC à Libourne. Sont aussi prises en charge pour le déminage les dépenses liées à l’achat des fournitures courantes, les consommables et le petit outillage (sable, adhésifs... consommables nécessaires pour les opérations de neutralisation).
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLRG – RAP – Budget général / Budget annexe -->
 
 S’agissant du groupement des moyens aériens, les dépenses portent essentiellement sur le marché de restauration de la base de sécurité civile et les frais de mission. Ce segment de dépense connaît une forte inflation depuis
 
@@ -8889,7 +8661,6 @@ Ces dépenses de titre 3 sont connexes aux investissements immobiliers pour les 
 Une analyse des écritures budgétaires a mis en évidence des erreurs d’imputation ayant conduit à enregistrer certaines dépenses de fonctionnement relevant de l’action 11 (activités gestion de crises, colonnes de renfort, exercices gestion de crises et les dépenses de fonctionnement NRBCe).
 
 <!-- p. 245 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 245 -->
 
 ##### Erreur d’imputation relevant de l’action 14 (7 924,99 € en AE et 8 899,65 € en CP)
 
@@ -8938,7 +8709,6 @@ Il s’agit des dépenses de maintien en conditions opérationnelles des équipe
 - neutralisation des engins explosifs : 0,02 M€ en CP ;
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLRG – RAP – Budget général / Budget annexe -->
 
 - matériels radio des moyens nationaux : 0,07 M€ en CP ;
 
@@ -8992,7 +8762,6 @@ La coordination des autres acteurs de la sécurité civile comprend :
 - la promotion des réserves des services d’incendie et de secours et des réserves communales de sécurité civile ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 247 -->
 
 - le développement de la résilience de la population, au moyen notamment de la généralisation de la formation aux gestes de premiers secours (objectif de 80 % de la population formée au PSC1 ou aux gestes qui sauvent d’ici la fin de la mandature présidentielle) ;
 
@@ -9038,7 +8807,6 @@ L’action 13 du programme 161 ne contribue pas au plan de relance.
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLRG – RAP – Budget général / Budget annexe -->
 
 ##### DÉPENSES DE FONCTIONNEMENT (23 565 042 € EN AE ET 245 339 621 € EN CP)
 
@@ -9071,7 +8839,6 @@ Il s’agit des dépenses de formation relevant de l’action 14 imputées par e
 L’État a versé à l’ENSOSP une dotation de 2,7 M€ destinée à couvrir le remboursement du capital de l’emprunt contracté pour la construction des locaux à Aix-en-Provence. Cette dotation, initialement programmée sur le titre 7, a été imputée en dépense d’investissement suite à une erreur technique.
 
 <!-- p. 249 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 249 -->
 
 ##### DÉPENSES D’INTERVENTION (148 829 089 € EN AE ET 182 886 647 € EN CP)
 
@@ -9102,7 +8869,6 @@ Au titre de l’exercice 2025, la dotation de soutien à l’investissement stru
 La brigade de sapeurs-pompiers de Paris (BSPP) est une unité de l’armée de terre, placée sous l’autorité du préfet de police. Le décret n° 2000-1162 du 28 novembre 2000 fixe ses missions et son organisation. Sa gestion est assurée dans le cadre du budget spécial de la ville de Paris et son financement est prévu par le code général des collectivités territoriales (articles L. 2512-19, L.2522 2 et L. 3421-2).
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLRG – RAP – Budget général / Budget annexe -->
 
 L’État participe, sur le fondement de l’article L.2512-19, aux dépenses de fonctionnement de la BSPP, y compris celles d’investissement, liées à l’entretien, la réparation, le loyer de casernement dans la double limite des dotations inscrites au budget de l’État et aux paiements effectués par la préfecture de police au cours de l’exercice considéré.
 
@@ -9140,7 +8906,6 @@ L’action n° 14 « Soutien la politique de sécurité civile » comprend les f
 - les projets numériques. L’action n° 14 supporte également la veille des événements de sécurité civile et la mobilisation des chaînes opérationnelles appropriées en cas de crise, de par l’activité du centre opérationnel de gestion interministérielle des crises (COGIC), du centre de crise Beauvau et de la cellule interministérielle de crise (CIC) lorsque celle-ci est activée mais également de la cellule interministérielle d’information du public et d’aide aux victimes (cellule Infopublic).
 
 <!-- p. 251 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 251 -->
 
 <!-- tableau id=p251-t157 pages=251 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -9192,7 +8957,6 @@ L’exécution constatée renvoie aux dépenses courantes des services de la DGS
 - les achats de fournitures et mobiliers de bureau ;
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLRG – RAP – Budget général / Budget annexe -->
 
 - les dépenses d’envoi de colis (messagerie) ;
 
@@ -9223,7 +8987,6 @@ Dépenses de fonctionnement relevant de l’action 11 « Prévention et gestion 
 Les dépenses de fonctionnement relevant de l’action 12 imputées s’établissent à 54 346,20 € en AE et 88 907,06 € en CP et concernent les dotations relatives au fonctionnement courant des unités opérationnelles, à la formation sécurité et aux prestations liées à l’immobilier de l’occupant.
 
 <!-- p. 253 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 253 -->
 
 ##### DÉPENSES D’INVESTISSEMENT (4 103 913 € EN AE ET 5 270 866 € EN CP)
 
@@ -9252,7 +9015,6 @@ En 2025, cette enveloppe a notamment permis de participer au financement du dép
 Autres subventions : subvention d’activité de gestion de crises versées à une association agréée qui aurait due être versées en action 11 (32 450 € en AE).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLRG – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9294,7 +9056,6 @@ Autres subventions : subvention d’activité de gestion de crises versées à u
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 255 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPERATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -9332,7 +9093,6 @@ Autres subventions : subvention d’activité de gestion de crises versées à u
 Le schéma d’emplois de l’ANSC est nul en 2025.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLRG – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -9355,7 +9115,6 @@ En parallèle, l’ANSC poursuit la mise à disposition de cette même solution 
 Aujourd’hui, plus de la moitié des SIS du périmètre sont engagés dans des travaux de déploiement et de bascule progressive dans NexSIS ou d’abonnement à SECOURIR.
 
 <!-- p. 257 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 257 -->
 
 Conséquence du nombre de SIS utilisateurs, la montée en charge de l’exploitation de la plateforme s’est accompagnée d’une structuration renforcée du support. L’organisation préfiguratrice du Centre National d’Assistance aux Utilisateurs de la Sécurité Civile (CNAU-SC), dénommée le cockpit, opérationnel H24, est identifié par les SDIS comme un point de contact privilégié, incarnant une forte proximité et une bonne réactivité. Ce cokpit s’est professionnalisé, le planning de mobilisation du jour et de l’astreinte est diffusé quotidiennement, les dysfonctionnements font systématiquement l’objet d’analyses post mortem et d’évolutions intégrées dans le plan de charge des développements, soit de façon urgente (patchs), soit de façon intégrée aux sprints de développement. Les mises à jour des infrastructures locales se font régulièrement (évolutions Nutanix, XiVO, patchs de sécurité), et la communication des activités sur la plateforme de production est réalisée (le « what’s up prod »). Deux fois par semaine, des plages techniques sont dédiées aux mises à jour techniques de la plateforme (sécurité, sécurisation de la charge, upgrade d’outils), avec communication aux SIS et mise en sécurité des communications le cas échéant. Un point quotidien (jours ouvrés) est réalisé avec les SIS à 9h05 pour faire le bilan des 24h passées et anticiper les évolutions des 24h à venir. L’embarquement de ressources SIS pour assurer un N1 national est en cours de mise en place.
 
@@ -9366,7 +9125,6 @@ L’agence a par ailleurs continué d’enrichir et de consolider la solution Ne
 Évoluant dans un écosystème numérique, l’ANSC poursuit ses travaux collaboratifs avec l’IGN (institut national de l’information géographique et forestière) pour assurer l’enrichissement de la base de données routière nationale, l’ACMOSS (Agence des Communications Mobiles Opérationnelles de Sécurité et de Secours) pour ce qui concerne l’interfaçage entre NexSIS et RRF (réseau radio du futur) et elle a pu mettre en place une liaison avec le produit CRIMSON, outil de gestion de situation tactique développé par la société SOPRA et présent dans plus de la moitié des SIS. Pleinement impliquée dans les travaux du cadre d’interopérabilité des services d’urgence piloté par la Direction de la transformation du numérique et sa Mission MARCUS[2], dans l’attente de la finalisation du Hub Santé, l’ANSC a su opérer les interfaces transitoires nécessaires avec les SAMU disposant de partages de données avec les systèmes opérationnels des SIS, en poursuivant des travaux collaboratifs avec l’Agence du Numérique en Santé. En lien avec les autorités ministérielles (DTNUM, SHFD) et interministérielle (ANSSI), l’agence poursuit l’ensemble de ses travaux selon les process de sécurisation en vigueur, notamment à l’occasion de des homologations de sécurité de NexSIS 18-112 et de SECOURIR obtenues au cours de l’exercice 2023. Une activité soutenue d’un suivi et de révisions des modalités de réponses aux risques des cybermenaces croissants a permis à l’ANSC de garantir une évolution constante de de sa cyber-sécurité pour NexSIS 18-112 et SECOURIR. En 2025, l’ANSC a concentré sur ses actions de démonstration auprès des SIS en vue de maintenir la mobilisation de l’écosystème des services d’incendie et de secours et de fiabiliser ses ressources en participant à des réunions et évènements organisés par le ministère de l’Intérieur et par des webinaires. A l’occasion du Congrès national des sapeurs-pompiers de France en octobre 2025, l’ANSC a pu démontrer le fonctionnement optimal de NexSIS 18-112 avec l’appui des 9 premiers SDIS et a su démontrer en temps réel la capacité d’entraide de l’outil en cas de défaut d’un CTA. Le montant de collecte des fonds issus des SIS (supérieur aux prévisions initiales) témoigne encore en cette année 2025 de la confiance de ces derniers en la solution NexSIS 18-112.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLRG – RAP – Budget général / Budget annexe -->
 
 Enfin, l’ANSC a également assuré le fonctionnement opérationnel et la poursuite du fonctionnement et du déploiement du service AML de géolocalisation des communications d’urgence depuis les smartphones auprès de nouveaux centres d’appel, avec notamment la mise à bord des services d’urgence de la Polynésie française. Les travaux en vue de faire bénéficier la technologie AML aux utilisateurs d’iPhone dans les départements d’Outre-Mer devront permettre un aboutissement de ce service dès le premier semestre 2026.
 
@@ -9401,7 +9159,6 @@ En 2025, l’opérateur ne bénéficie pas de SCI du P161, la totalité du finan
 [^2]: [2] Mission de Modernisation de l’Accessibilité et de la Réception des Communications d’Urgence pour la Sécurité, la Santé et les Secours
 
 <!-- p. 259 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 259 -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -9448,7 +9205,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 L’ANSC parvient ainsi à dégager une capacité d’autofinancement de 5 M€, qui vient compléter les recettes d’investissement (9 M€ hors recettes fléchées) et permet de disposer d’un montant total de ressources de 15,4 M€ (dont 1,3 M€ de recettes fléchées).
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLRG – RAP – Budget général / Budget annexe -->
 
 Concernant les recettes encaissées au cours de l’exercice 2025, elles sont en diminution de 6 M€ par rapport à l’exercice précédent en raison de la diminution des subventions issues de l’État (9 M€ en 2025 versus 15,9 M€ en 2024 hors recettes fléchées).
 
@@ -9486,7 +9242,6 @@ De façon théorique, ce montant permet de couvrir les dépenses totales de l’
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLRG – RAP – Budget général / Budget annexe 261 -->
 
 <!-- tableau id=p261-t130 pages=261 -->
 - **Unité** : (en milliers d'euros)
@@ -9552,7 +9307,6 @@ De façon théorique, ce montant permet de couvrir les dépenses totales de l’
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLRG – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p262-t127 pages=262 -->
 - **Unité** : (en milliers d'euros)

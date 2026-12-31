@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ANNEXES
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Politique de l'égalité entre les femmes et les hommes
 
@@ -93,7 +91,6 @@ ANNEXES
 ### POLITIQUE DE L'ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -150,10 +147,8 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 9 -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -172,7 +167,6 @@ En matière d’Égalité professionnelle, condition substantielle de l’Égali
 En 2020, cette volonté politique et cette accélération de l’action gouvernementale, dont la création d’un ministère délégué est un signe fort, se sont également traduites par un renforcement du travail interministériel et du suivi de l’application concrète des mesures. Cette démarche interministérielle s’appuie depuis 2017 sur une feuille de route signée du Premier ministre rappelant l’obligation à tous les ministres d’inscrire les enjeux de l’Égalité dans chaque politique publique.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 11 -->
 
 Sur toutes ces dimensions, le travail interministériel a été renforcé et le suivi de l’application des mesures fait l’objet d’une attention continue. Chaque ministre dispose depuis 2017 d’une feuille de route signée du Premier ministre rappelant l’obligation d’inscrire les enjeux de l’Égalité dans chaque politique publique.
 
@@ -199,7 +193,6 @@ En conséquence, la rédaction du DPT Égalité est contingente des informations
 En outre, certains crédits ne figurent plus au budget de l’État, comme, en 2020 ceux du ministère des sports, depuis la création de l’agence nationale des sports (ANS) et de ce fait exclus du DPT Égalité 2021. Toutefois, des actions se poursuivent dans ce domaine, notamment au travers de la conférence permanente du sport, lieu de réflexion et d’échange sur le sport féminin, depuis 2017 et de la féminisation des instances dirigeantes des ligues et comités régionaux des fédérations sportives, des ligues et des clubs (programme 219).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ### L’évaluation des crédits du DPT Égalité entre les femmes et les hommes, au titre du PLF 2021 est de 1 340,76 M€ en AE et de 1 015,04 M€ en CP.
 
@@ -238,7 +231,6 @@ Cet effort budgétaire se traduit également dans le budget du ministère en cha
 - l’accès aux droits et la diffusion de la culture de l’Égalité.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 13 -->
 
 ### 1 - L’action du gouvernement vise à amplifier la prévention et la lutte contre les violences faites aux femmes
 
@@ -265,7 +257,6 @@ A l’issue de cette phase lors de laquelle les cas de violences intrafamiliales
 - de compléter, par l’ouverture de 15 nouveaux centres (offre complémentaire, à dissocier des stages de responsabilisation (programme 107)), le dispositif de prise en charge des auteurs de violences conjugales dont la mise en œuvre a démarré fin 2020.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 Des conventions pluriannuelles permettent, lorsque cela est possible, de stabiliser les partenariats avec les grands réseaux associatifs œuvrant pour les droits des femmes et pour l’Égalité entre femmes et hommes. Ainsi le ministère en charge de l’Égalité a signé 10 conventions pluriannuelles en 2020 avec ses principaux interlocuteurs associatifs nationaux, représentant près de 5M€ (programme 137). Des partenariats forts sont également signalés dans certains programmes : dans le domaine de la jeunesse (programme 163), dans le domaine de la création artistique (programme 131), dans le domaine de l’aide aux victimes apportée par les services de la Justice (programme 101).
 
@@ -290,7 +281,6 @@ En outre, la présence des femmes dans les métiers techniques et technologiques
 Il est également à souligner le développement de l’engagement des ministères dans la démarche de labellisation pour l’Égalité. L’administration se doit en effet d’être exemplaire dans le domaine de l’Égalité professionnelle (programme 148). Ainsi, le 30 novembre 2018 un accord-cadre a été signé par 7 organisations syndicales représentatives et par l’ensemble des employeurs public ; Il s’applique depuis 2019 aux 5,5millions d’agents. En 2020, on compte
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 15 -->
 
 29 collectivités publiques ayant obtenu ou conservé le label Égalité professionnelle dont : les ministères économiques et financiers, les ministères sociaux, le ministère de l’Europe et des affaires étrangères, le ministère de la Culture, le ministère de l’Intérieur, 12 établissements publics sous tutelle du ministère de la Culture. D’autres ministères comme celui des politiques agricoles sont en voie de labellisation (programme 215).
 
@@ -315,7 +305,6 @@ Ainsi, la culture de l’Égalité représente un des trois axes transversaux de
 La connaissance de la situation des femmes dans la société française est encore lacunaire. Toutes les statistiques ne sont pas encore toutes genrées ou lorsque les enquêtes et études le prévoient leur présentation « grand public » ne les font pas toujours apparaître. Des progrès restent à faire en la matière. Toutefois, des travaux se poursuivent permettant, au-delà des aspects quantitatifs, d’approfondir la connaissance de l’État sur la situation des femmes et notamment des jeunes femmes. Ainsi et à titre d’exemple, le ministère en charge de la jeunesse (programme 163) a mobilisé l’institut national de la jeunesse et de l’Éducation populaire sur la problématique de l’Égalité  avec une étude sur la place des jeunes femmes en milieu rural ; l’effet des colonies de vacances sur le parcours des jeunes selon le genre et une étude genrée sur les pratiques artistiques et culturelles issus des milieux populaires. De même, le ministère de l’enseignement supérieur et de la recherche, suite à un appel projets Égalité lancé en 2020 apporte un soutien aux associations de diffusion et de valorisation des recherches sur le genre (programme 150). Le ministère de la culture, dans le cadre de son action en faveur de l’Égalité, coordonnée et transversale à l’ensemble des domaines artistiques et culturels, réalise chaque année une vingtaine d’études et de recherches sur les thématiques socio-culturelles ou transversales, comme l’économie de la culture ou l’emploi. Le soutien à ces études permet de mieux documenter les déséquilibres entre les femmes et les hommes. (Programme 224)
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ### L’information sur les droits est primordiale à l’autonomie des femmes.
 
@@ -334,7 +323,6 @@ Le développement d’une approche intégrée de l'Égalité dans le fonctionnem
 La mise en œuvre active d’une « diplomatie des droits des femmes » française dans les enceintes internationales et communautaires est portée au plus haut niveau de l’État (septembre 2019, intervention à la tribune des Nations unies du Président de la République). Les grandes échéances de 2020-2021 (CEDAW, forum Génération Égalité…) puis de 2022 lors de la présidence française de l’Union européenne permettront à la France de faire entendre sa voix sur les questions d’Égalité (programmes 105, 185).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes LA POLITIQUE TRANSVERSALE DPT 17 -->
 
 La défense des droits des femmes, la promotion de l’Égalité femmes-hommes et la lutte contre les violences fondées sur le genre constituent en effet l’une des priorités majeures de l’action extérieure de la France en matière de promotion et de protection des droits de l’Homme. Elle s’inscrit dans la stratégie internationale pour l’Égalité entre les femmes et les hommes mise en place par le Ministère des affaires étrangères pour la période 2018-2022. Ces thèmes ont notamment constitué un fil conducteur de la présidence française du G7 en 2019. En 2020, de nombreuses initiatives, tel le Forum « Génération Égalité » n’ont pu avoir lieu et sont reprogrammées courant 2021.
 
@@ -389,7 +377,6 @@ OBJECTIF DPT-3097 : Améliorer le taux de participation au dépistage organisé 
 personnes de 50 ans à 74 ans
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Politique de l'égalité entre les femmes et les hommes DPT LA POLITIQUE TRANSVERSALE PLF 2021 -->
 
 ### COMBATTRE LES VIOLENCES FAITES AUX FEMMES, PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE
 
@@ -408,7 +395,6 @@ OBJECTIF DPT-2991 : Prévention et aide aux victimes
 ### AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 19 -->
 
 ## AXE 1 : CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES, DÈS LE PLUS JEUNE ÂGE
 
@@ -439,7 +425,6 @@ Les référents Égalité filles-garçons, dont le déploiement se poursuit dans
 Cette culture de l’Égalité a vocation à s’inclure désormais dans les Journées Défense et citoyenneté à laquelle participent les jeunes de 16 à 25 ans ainsi que dans le Service National Universel (SNU) lancé en 2019 avec sa préfiguration dans 13 départements-pilotes, soit un dans chaque région métropolitaine et la Guyane et en cours de généralisation. Parmi les thématiques abordées lors de la phase de cohésion, l’Égalité femmes-hommes est traitée dans le module « citoyenneté et institutions nationales et européennes » et déclinée par des actions concrètes en faveur du vivre ensemble. Les équipes d’encadrement sont notamment paritaires et leur sensibilisation à l’Égalité et à la lutte contre les violences sexistes et sexuelles est inscrite au cahier des charges national.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2021 -->
 
 Le service civique s’inscrit dans un objectif de développement des politiques de jeunesse innovantes en favorisant notamment l’insertion des jeunes dans la cité à travers leur engagement, tout en leur permettant de développer leur compétence dans un continuum éducatif. Il a vocation à faire émerger une génération de citoyens engagés souhaitant consacrer du temps au service de la collectivité à travers une expérience reconnue et valorisée dans leur parcours d’insertion sociale.
 
@@ -462,7 +447,6 @@ Une analyse plus fine en fonction des différentes filières (données 2019) mon
 L’indicateur concernant la mixité des filles et des garçons dans les formations vise à mesurer l’implication de l’institution scolaire pour une plus grande mixité des filières de formation à tous les niveaux d’études et plus particulièrement « dans les formations technologiques et professionnelles » (indicateur 1.1). Le processus de Lisbonne a rappelé qu’augmenter la part des femmes dans ces métiers est un des moyens de parvenir à l’excellence scientifique et technologique. Or, les stéréotypes constituent des barrières à la réalisation des choix individuels, tant des femmes que des hommes. Ils contribuent à la persistance des inÉgalités en influant sur les choix des filières d'Éducation, de formation et d'emploi.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 21 -->
 
 ### INDICATEUR P141-325-325
 
@@ -504,7 +488,6 @@ La mixité en faveur des filles continue de s’améliorer, tant sur la « propo
 La « proportion de garçons en terminale ST2S » s’élève en 2019 à 13 % (+0,2 point par rapport à 2018, après une progression de 1,6 point entre 2016 et 2017). L’actualisation de la prévision 2020 et la fixation de la prévision 2021 et de la cible 2023 tiennent compte des leviers déjà mentionnés et des perspectives d’insertion professionnelle dans le secteur sanitaire et social. Si la « proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales » a peu augmenté en 2019 (+0,1 point ; +0,9 point en 2018), ce qui conduit à abaisser d’un point la prévision pour 2020, la prévision pour 2021 et la cible 2023 restent volontaristes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2021 -->
 
 Les sous-indicateurs « Proportion de filles en terminale S » et « Proportion de garçons en terminale L », donnés pour information, seront supprimés au PAP 2022, compte tenu de la réforme du lycée général et du baccalauréat, entrée en vigueur en 2019-2020, pour un baccalauréat totalement rénové à la session 2021 (disparition des séries S, ES et L).
 
@@ -545,7 +528,6 @@ Le second indicateur permet de suivre deux finalités de l’enseignement agrico
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 23 -->
 
 <!-- tableau id=p023-t114 pages=23 -->
 | Taux d'insertion professionnelle › Insertion à 7 mois (enquête 2018 sur les sortants des classes terminales de la voie scolaire de l'enseignement technique agricole en 2017) | Taux d'emploi des sortants de l'enseignement technique agricole* › Hommes | Taux d'emploi des sortants de l'enseignement technique agricole* › Femmes | Taux d'emploi des sortants de l'enseignement technique agricole* › Ensemble |
@@ -601,7 +583,6 @@ Mode de calcul :
 Les remontées des effectifs d’étudiants dans l'enseignement supérieur sont réalisées à partir d’une dizaine d’enquêtes qui se déroulent en avril N+1. La synthèse de toutes les données recueillies concernant l’année scolaire N/N+1 (pour les élèves qui ont obtenu leur bac l’année N) est effectuée en juin N+1. C’est à partir de cette synthèse que l’on calcule le taux de poursuite des bacheliers dans l’enseignement supérieur, disponible en juin N+1. Le taux de poursuite global et par sexe est calculé hors doubles inscriptions licence-CPGE depuis 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -652,7 +633,6 @@ Un changement de mode de calcul a été effectué pour rendre les indicateurs di
 Ainsi les indicateurs d'insertion à 7 mois ont été impactés très significativement. Les indicateurs des Bac Pro et CAPA ont perdu 10 points et celui du BTSA 8 points. Les niveaux atteints et leurs écarts avec les cibles 2020 fixées selon l'ancienne méthodologie doivent être réévalués en conséquence.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 25 -->
 
 Cependant l'indicateur à 33 mois reste inchangé, malgré le changement de méthode de calcul.
 
@@ -673,7 +653,6 @@ Un indicateur mesure le nombre de licences délivrées par les fédérations spo
 La Conférence permanente du sport féminin, créée par la loi « Ethique et sport professionnel » du 1er mars 2017, et installée en septembre 2017 contribue à mesurer et à orienter la politique en faveur du développement de la pratique sportive féminine. Cette instance, présidée par la ministre des sports, est un lieu de réflexions, d’échanges et de débats sur le sport féminin. Elle a la particularité de rassembler l’ensemble des acteurs concernés pour permettre une représentation équilibrée entre les femmes et les hommes dans le sport. Ainsi, les membres qui ont été désignés au sein de cette instance, sont issus de divers horizons : sportifs, médiatiques, économiques, institutionnels…Quatre thématiques sont particulièrement suivies au sein des groupes de travail : le développement de la pratique sportive, l’économie du sport, la médiatisation ainsi que l’accès aux responsabilités.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2021 -->
 
 ### INDICATEUR P219-775-11955
 
@@ -717,7 +696,6 @@ Les crédits mobilisés sur la part territoriale du CNDS pour les différentes p
 - Il est important de rappeler que la baisse constatée des montants accordés pour certains indicateurs est à pondérer, compte tenu de la diminution en 2018 des crédits relevant de la part territoriale.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE Politique de l'égalité entre les femmes et les hommes DPT 27 -->
 
 ### INDICATEUR P219-775-775
 
@@ -764,7 +742,6 @@ Le Service Civique a pour objet de renforcer la cohésion nationale et la mixit�
 Ainsi, chaque jeune qui émet le souhait de réaliser une mission de Service Civique doit pouvoir voir sa demande satisfaite dans un délai raisonnable. En outre, la mixité sociale suppose de permettre aux jeunes, quels que soient leurs difficultés et leur niveau de qualification, de s’engager au service d’un projet collectif.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Politique de l'égalité entre les femmes et les hommes DPT CONSTRUIRE LA CULTURE DE L'ÉGALITÉ DES SEXES DÈS LE PLUS JEUNE ÂGE PLF 2021 -->
 
 Le Service Civique contribue à faciliter leur insertion sociale et constitue une solution particulièrement adaptée permettant aux volontaires de prendre conscience de leurs acquis et de développer leurs compétences.
 
@@ -802,7 +779,6 @@ La prévision 2021 et les cibles 2021 à 2023 correspondent, dans l’attente de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 29 -->
 
 ## AXE 2 : AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE
 
@@ -823,7 +799,6 @@ Après 75 ans, le taux de pauvreté des femmes est de 3,4 % (au seuil à 50 %) c
 Le Président de la République a annoncé, le 13 septembre 2018, une nouvelle stratégie de prévention et de lutte contre la pauvreté qui porte deux ambitions majeures d’investissement social, dans l’Éducation et la formation, d’une part, pour rompre avec le déterminisme de la pauvreté, et dans l’accompagnement et l’émancipation sociale par l’emploi, d’autre part.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 Cette stratégie repose sur des engagements dont certains visent, de fait une amélioration des situations de vie des femmes :
 
@@ -848,7 +823,6 @@ Afin d’apporter aux parents séparés et notamment aux familles monoparentales
 Concernant les personnes âgées, la dernière hausse du minimum vieillesse prévue en 2020 permet d’atteindre un niveau de ressources de 903 €. Étant donné que les allocataires du minimum vieillesse sont majoritairement des femmes (56 %) en raison, notamment pour les anciennes générations, d’une participation inférieure au marché du travail et de carrières moins favorables, et que les femmes représentent 70 % des bénéficiaires isolées, cette revalorisation exceptionnelle du minimum vieillesse inscrite à loi de financement de la sécurité sociale pour 2018 a de fait un effet plus important pour les femmes.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 31 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -887,7 +861,6 @@ Cependant, ces constats ne doivent pas masquer les améliorations de la situatio
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -934,7 +907,6 @@ Les orientations et actions stratégiques de Pôle emploi telles que prévues da
 Néanmoins, si le contexte économique invite à revoir les prévisions 2021 légèrement à la baisse par rapport à l'année 2019, les moyens supplémentaires dont bénéficiera Pôle emploi dans le cadre du plan de relance ont vocation à faire face à une hausse du nombre de demandeurs d’emploi, tout en maintenant la qualité de l’accompagnement, en particulier en direction des publics les plus éloignés de l’emploi et les plus fragilisés. La formation professionnelle des personnes en recherche d'emploi sera notamment un levier pertinent de lutte contre le chômage.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 33 -->
 
 ### INDICATEUR DPT-2711-8553
 
@@ -973,7 +945,6 @@ En contribuant à l’accès à l’emploi des personnes les plus vulnérables, 
 Le Plan d'investissement dans les compétences (PIC) constitue, avec un budget dédié, un levier supplémentaire pour enrichir le contenu en formation des parcours en IAE. Actuellement, seul un tiers des personnes bénéficient d’une formation pendant leur parcours. La signature en mai 2018 d’un accord-cadre entre le secteur et les organismes paritaires collecteurs agréés (OPCA) – devenus depuis lors les opérateurs de compétences (OPCO) – a engagé une mobilisation à plus grande échelle de la dynamique de formation pour ces salariés. Cet effort s’est poursuivi en 2020 avec un budget de 75M€ dédié à l’IAE, pour conforter l’analyse quantitative et qualitative de cette dynamique, afin de l’intensifier encore.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 Plus généralement, l’année 2020 a vu la mise en œuvre d’une première vague de mesures du pacte d’ambition pour l’IAE, prolongement opérationnel de la concertation pilotée par le Conseil de l’inclusion dans l’emploi (CIE) et la DGEFP au premier semestre 2019 présentant cinq engagements et trente propositions, afin de répondre notamment à la trajectoire de croissance prévue dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
@@ -1021,7 +992,6 @@ En 2019, une nouvelle stratégie pluriannuelle de performance des missions local
 Les deux indicateurs présentés permettent d’apprécier les sorties positives vers l’emploi et l’alternance des jeunes ayant bénéficié d’un parcours contractualisé vers l’emploi et l’autonomie (PACEA) ou de la Garantie jeunes. Ils font partie des 10 indicateurs spécifiquement suivis dans le cadre de la démarche de performance.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 35 -->
 
 L’objectif d’un accompagnement intensif permettant une sortie de parcours en emploi ou en alternance est maintenu dans un cadre où les moyens à destination des missions locales sont renforcés. Cependant, le contexte économique et sanitaire actuel et les incertitudes liées aux offres disponibles sur le marché du travail invitent à la stabilité des cibles fixées.
 
@@ -1059,7 +1029,6 @@ Les taux de sortie en emploi sont plus élevés dans les entreprises de travail 
 Compte tenu du rythme d’évolution constaté lors des années précédentes, malgré l’impact de la crise économique liée à l’épidémie de Covid-19, les prévisions 2020-2021 sont maintenues à la hausse par rapport aux cibles initialement retenues, en cohérence avec les objectifs fixés par la stratégie de prévention et de lutte contre la pauvreté du Gouvernement et le pacte d’ambition pour l’IAE présenté par le Conseil de l’inclusion dans l’emploi, qui visent à faire de l’IAE un levier important de l’inclusion des personnes éloignées de l’emploi. La trajectoire de croissance ambitieuse est maintenue pour le secteur, qui a bénéficié d’une aide d’urgence destinée à lui permettre de traverser cette crise en poursuivant sa transformation.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 ### INDICATEUR P102-903-2341
 
@@ -1106,7 +1075,6 @@ Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes 
 Point d'attention: Suite à la conférence de performance tenue en mai 2021, il a été convenu qu'à partir de l'exercice 2021, les données de "réalisation" affichées chaque année correspondraient aux données de l'année N-1. A titre d'exemple, lors de la rédaction du RAP 2021, la réalisation 2020 correspondra à la réalisation 2019. Cette modification a pour but de tenir compte du calendrier des PAP/RAP et de mettre fin aux problèmes de disponibilités de la donnée.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 37 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1143,7 +1111,6 @@ Cette mesure, qui incite à la biactivité au sein des foyers, bénéficie large
 Au titre de  2019, la prime d’activité a été versée par les caisses d’allocations familiales (CAF) et les caisses de la mutualité sociale agricole (MSA) à 4,38 millions de foyers résidant en France métropolitaine et dans les Dom (y compris Mayotte), pour un montant moyen de 192 euros par mois. Au total, cette prestation couvre 8,66 millions de personnes..
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 Le premier indicateur présenté ci-dessous doit permettre de mesurer le nombre de foyers bénéficiaires de la prime d’activité percevant une ou plusieurs bonifications individuelles.
 
@@ -1198,7 +1165,6 @@ Au regard des premières années de mise en œuvre de la prestation, les objecti
 La revalorisation exceptionnelle qu’a connue la prime d’activité à compter du 1er janvier 2019 (évoquée ci-dessus) dans le cadre des mesures d’urgences économiques et sociales, a eu des effets importants sur le périmètre des bénéficiaires. Elle a eu pour conséquence d’accroître considérablement le nombre de bénéficiaires (1,25 M de foyers supplémentaires dont 550 000 devenus nouvellement éligibles). Les allocataires qui sont ainsi devenus éligibles ont des revenus plus élevés que les foyers déjà bénéficiaires de la prime d’activité (57% d’entre eux ont des revenus supérieurs à 1500 euros mensuels par unité de consommation alors que ce n’est le cas que de 5% des foyers allocataires déjà éligibles et déjà recourant). Ce sont plus souvent des personnes seules sans enfant et des couples biactifs. Il est cependant difficile d’apprécier l’impact précis de la diversification des profils des allocataires, liée à cette revalorisation exceptionnelle.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 39 -->
 
 ### INDICATEUR P304-10393-11929
 
@@ -1254,7 +1220,6 @@ Le second sous-indicateur permet de mesurer la part des foyers allocataires du R
 L’indicateur 3 présente le taux de maintien dans l’emploi des travailleurs de la prime d’activité. Celui-ci augmente sensiblement à 84,5 %. Néanmoins, cette hausse est en trompe-l’œil étant donné que cela est en partie dû à la revalorisation exceptionnelle.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 Le dernier et nouvel indicateur présente la part des familles monoparentales allocataires du RSA sans emploi qui reprennent une activité et accèdent à la prime d’activité. Le résultat obtenu est de 5,9  %. L’objectif est d’atteindre les 10 % en 2021. S’agissant du premier sous-indicateur, la cible est portée à 11 en 2021 afin de traduire la reprise de la conjoncture.
 
@@ -1283,7 +1248,6 @@ Le nombre de places dédiées aux femmes victimes de violence est de 5 698 au 31
 - La priorité donnée au Logement d’abord est affirmée avec la création de 630 places bénéficiant de l’allocation de logement temporaire (ALT1). Il s’agit d’un dispositif d’aide pour un logement particulièrement pertinent pour les femmes victimes de violence, avec une durée de séjour de 6 mois à un an et des conditions d’accueil pour les enfants plus adaptées que dans des structures d’hébergement en collectif.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 41 -->
 
 En 2021, du fait de l’engagement du gouvernement, 1 000 places d’hébergement ouvertes pour répondre aux besoins de la crise sanitaire du COVID 19 seront pérennisées.
 
@@ -1327,7 +1291,6 @@ Les sortants de CHRS accèdent plus fréquemment à un logement ordinaire qu’�
 La prévision de la part des personnes sortant de CHRS et accédant à un logement adapté (premier sous-indicateur) a été actualisée à 9,3 % en 2020. Cette prévision a été calculée à partir d’un taux d’évolution appliqué sur le réalisé 2019. Le taux d’évolution est le même que celui du parc de logement adapté dont la croissance est estimée à partir du nombre de places qui seront créées, en 2020, dans le cadre du plan logement d’abord.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Politique de l'égalité entre les femmes et les hommes DPT AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE PLF 2021 -->
 
 La prévision de la part des personnes sortant de CHRS et accédant à un logement ordinaire (deuxième sous-indicateur) a été actualisée à 27 % en 2020. Cette prévision a été calculée à partir d’un taux d’évolution appliqué sur le réalisé 2019. Le taux d’évolution a été calculé à partir des attributions de logement social en faveur des sortants d’hébergement généraliste sur les 6 premiers mois des années 2019 et 2020.
 
@@ -1369,7 +1332,6 @@ Dénominateur : nombre total de personnes de plus de 18 ans sorties de CHRS dan
 Source des données  : Les données sont issues de l'enquête AHI-DGCS.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes AGIR CONTRE LA PAUVRETÉ ET L'EXCLUSION SOCIALE DPT 43 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1386,7 +1348,6 @@ A mesure que les effets de la crise sanitaire s’estomperont, l’insertion dan
 Cependant, ces facteurs positifs supposent un niveau soutenu de production de logements sociaux et le maintien d’un niveau important d’accompagnement social en CHRS en faveur des sorties vers le logement ordinaire ou adapté.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 ## AXE 3 : LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE
 
@@ -1419,7 +1380,6 @@ Les derniers textes en ce domaine ont fortement impacté les négociations de br
 - les entreprises d’au moins 50 salariés et salariées ou dotées d’au moins une ou un délégué syndical et couvertes, ou non, par un accord de branche, doivent également négocier au niveau de chaque entreprise en matière d’Égalité professionnelle.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 45 -->
 
 En 2018, les représentants et représentantes des employeurs et des salariés et salariées se sont à nouveau réunis sous l’impulsion du ministère du Travail et du ministère chargé de l’Égalité entre les femmes et les hommes, dans le cadre d’une concertation initiée le 7 mars 2018. Cette mobilisation a abouti à un plan de 15 actions ayant pour objectif de faire progresser l’Égalité professionnelle entre les femmes et les hommes, dont 10 pour en finir avec les écarts de salaires injustifiés.
 
@@ -1458,7 +1418,6 @@ L’obligation de calcul de l’index concerne les entreprises d’au moins 1000
 La progression continue du taux d’emploi des femmes – depuis 1962, point le plus bas de l’après-guerre – s’est traduite par une féminisation des effectifs dans certains métiers et d’un essor des professions occupées majoritairement par les femmes. Cependant, aujourd’hui, seuls 15,5% des travailleurs appartiennent à une famille professionnelle mixte, au sens d’une répartition d’hommes et de femmes située dans une fourchette de 40 % à 60 %, même si ce taux a doublé depuis le milieu des années 1980. Cette ségrégation professionnelle est imputable aux effets d’une persistance de parcours scolaires très différenciés selon les sexes et au fonctionnement du marché du travail. On entend par « mixité horizontale » la répartition équilibrée des hommes et des femmes dans les différents secteurs professionnels. Elle est dite « verticale » lorsqu’elle concerne l’accès des femmes aux postes à responsabilité. Les difficultés d’accès des femmes aux postes à responsabilité et leur concentration dans certains secteurs, globalement moins valorisés, contribuent à la persistance des écarts de rémunération selon le sexe. De ce fait, le développement de la mixité des métiers fait partie intégrante de la politique publique de l’Égalité professionnelle.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 La politique de mixité professionnelle entre les femmes et les hommes vise à :
 
@@ -1483,7 +1442,6 @@ Les différents accords-cadres nationaux d’engagement de développement de l�
 Le Label Égalité professionnelle entre les femmes et les hommes, créé en 2004, est un outil permettant de valoriser l’engagement des organismes privés et publics en faveur de l’Égalité professionnelle. Il marque l’engagement d’organismes novateurs dans leur approche de l’Égalité entre les femmes et les hommes. Il récompense l’exemplarité de leurs pratiques. Ce dispositif incitatif constitue un outil complémentaire aux autres moyens d’intervention de l’action publique que représentent la loi, la planification et la contractualisation avec les opérateurs de l’État. Il propose une méthodologie permettant aux acteurs économiques d’organiser et de faire progresser l’Égalité et la mixité professionnelles au sein de chaque structure. Le Label Égalité est identifié comme un réel marqueur de différenciation et s’inscrit dans la politique RSE des entreprises. Il s’agit d’un élément constitutif du volet social des démarches RSE. Le label fournit le cadre idoine pour commencer le développement d’une politique RSE ou pour la poursuivre.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 47 -->
 
 Fruit d'un travail mené avec les partenaires sociaux, le Label Égalité repose sur une démarche volontaire. Au-delà des différentes obligations juridiques le Label Égalité permet ainsi de distinguer les structures publiques et privées susceptibles de jouer un rôle modèle, et de créer un effet d’entraînement dans les différents secteurs d’activité.
 
@@ -1522,7 +1480,6 @@ En France, l’inégale répartition des tâches domestiques et de celles liées
 - 30% des femmes contre seulement 8 % des hommes travaillent à temps partiel (enquête emploi 2017).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 De plus, le taux d’activité des femmes est beaucoup plus impacté que le taux d’activité des hommes par la présence d’un ou plusieurs enfants dans le foyer. Ainsi :
 
@@ -1563,7 +1520,6 @@ Dans le cadre de cette convention de partenariat, deux appels à projets ont ég
 \1. Favoriser la mixité professionnelle dans les recrutements des métiers en tension et métiers porteurs, en incitant les bénéficiaires à découvrir des filières et s’orienter vers des métiers dans lesquels ils ou elles pourront mobiliser leurs compétences ou aptitudes.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 49 -->
 
 \2. Accompagner les femmes les plus vulnérables (et notamment les femmes victimes de tout type de violences, les femmes ayant arrêté de travailler pour élever leur(s) enfant(s), etc.), exposées à des difficultés d’intégration sur le marché du travail et confrontées à des freins liés à la représentation du rôle et de la place des femmes dans la société, à une perte de confiance et d’estime de soi, au déni de parole, à des références culturelles dictées par les stéréotypes de genre conduisant à les écarter du marché du travail.
 
@@ -1592,7 +1548,6 @@ Des études et travaux ont été menées par le gouvernement sur les différents
 Trois lois ont précisé les modalités de représentation des deux sexes dans les conseils d’administration (CA) et les conseils de surveillance (CS) des entreprises privées et publiques : la loi dite « Copé-Zimmermann » (2011) s’est attachée à élargir les collèges concernés au sein des conseils d’administration et de surveillance  ; la loi « Sauvadet » (2012) a visé à étendre le périmètre d’application à un plus grand nombre de structures privées et publiques  ; la loi de
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 2014 pour l’Égalité réelle entre les femmes et les hommes a élevé le taux de 40 % à 50 % au second renouvellement pour certaines structures, et rapproché les différentes échéances pour l’atteinte des quotas :
 
@@ -1632,7 +1587,6 @@ Le Président de la République a décidé de faire de l’Égalité entre les f
 Les politiques de soutien à l’entrepreneuriat sont multiples et toutes ne sont pas ciblées sur un segment d’entrepreneurs en particulier, mais ont une portée universaliste. D’autres sont ciblées sur des typologies d’entrepreneurs (Plan Esprit d’entreprendre du MESRI pour les jeunes, le programme « Entrepreneuriat pour tous » de Bpifrance pour les habitants des territoires fragiles, etc.). Ces actions non ciblées sur les femmes ont toutefois un impact significatif sur le soutien à l’entrepreneuriat féminin puisque l’enjeu de mixité y est intégré.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 51 -->
 
 Au-delà de ces actions universalistes, en 2007, une première dynamique nationale de soutien à l’entrepreneuriat féminin a été lancée dans le cadre d’un protocole signé entre le ministère délégué à la Cohésion sociale et à la parité et France Active et décliné au niveau régional depuis 2012.
 
@@ -1653,7 +1607,6 @@ Par ailleurs, de nombreux acteurs en lien avec les pouvoirs publics accompagnent
 Enfin, il existe des dispositifs d’aide au financement spécifiquement ciblés pour les femmes entrepreneures, telle la « garantie Égalité Femmes » outil visant à soutenir la création, la reprise ou le développement d’entreprises par les femmes. Cette garantie, mise en place par le réseau France Active et dotée par le Fonds de cohésion sociale, se centre plus particulièrement sur les entrepreneures éloignées de l’emploi ou en situation de précarité. Elle a pour objectif de faciliter l’accès des femmes entrepreneures au crédit bancaire pour financer la création et la reprise d’entreprises. Le prêt garanti doit financer les besoins en investissements et le besoin en fonds de roulement.  Ou bien les « Femmes business angels » qui réunit près de 150 femmes qui investissent personnellement dans des start-ups à potentiel et les accompagnent afin de les aider à émerger et à se développer.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 ### OBJECTIFS CONCOURANT À LA POLITIQUE TRANSVERSALE DE CET AXE
 
@@ -1690,7 +1643,6 @@ Les administrations en charge de l’Égalité professionnelle et salariale insc
 Les crédits du programme 137 favorisent et accroissent la mobilisation des acteurs (les employeurs, les branches professionnelles, les partenaires sociaux, les associations, les organismes de formations et les usagers eux-mêmes, femmes et hommes), exerçant ainsi un effet de levier opérationnel et financier.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 53 -->
 
 ### INDICATEUR P137-12569-14892
 
@@ -1734,7 +1686,6 @@ Le second sous-indicateur porte sur la part des crédits du programme 137 dans l
 Dans la société de la connaissance, l'élévation du niveau de qualification de la population constitue un enjeu majeur et la clé de la croissance économique et de la consolidation de l'emploi. Il convient de rappeler la meilleure réussite scolaire globale des filles, phénomène connu depuis les années 1990. Cette circonstance oblige à poursuivre les efforts pour une plus grande mixité dans les différentes filières de l’enseignement supérieur général, professionnel et technique afin que cette réussite se traduise par une Égalité professionnelle dès l’insertion sur le marché du travail.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 Le premier indicateur est repris du programme 150 « Formations supérieures et recherche universitaire » décliné ci-dessous dans le cadre du présent DPT,
 
@@ -1765,7 +1716,6 @@ L'objectif de 50 % d'une classe d'âge titulaire d'un diplôme de l'enseignemen
 #### Pourcentage d’une classe d’âge obtenant un diplôme de l’enseignement supérieur en formation initiale
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 55 -->
 
 Le deuxième indicateur est repris du programme 150 « formations supérieures et recherche universitaire » décliné, ci-dessous, en valeur sexuée.
 
@@ -1806,7 +1756,6 @@ Cependant les taux d’emploi ne sont pas comparables par diplôme car les stati
 L’emploi stable correspond aux diplômés en emploi sous contrat de CDI, sous statut de la Fonction publique ou en qualité de travailleur indépendant.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 Le troisième indicateur (taux d’insertion des diplômé(e)s de l’enseignement Culture) est issus du programme 224 « Transmission des savoirs et démocratisation de la culture » et décliné en valeurs sexuées.
 
@@ -1821,7 +1770,6 @@ Le tableau fait ressortir un taux d’insertion professionnel satisfaisant aussi
 En matière d’insertion par filière, il convient de noter une insertion à parité des femmes et des hommes dans le milieu du cinéma (82 % et 83 %), dans le domaine du patrimoine (79 %) et des arts plastiques (74 % et 75 %). Les femmes connaissent une meilleure insertion après avoir suivi une formation en spectacle vivant (86 %) et dans l’architecture (88 %). Les hommes ayant suivi une formation en spectacle vivant bénéficient d’un taux d’insertion de 91 %, ce chiffre s’élève à 93 % pour les diplômés en architecture.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 57 -->
 
 Pour ce qui est du nombre d’étudiants ayant suivi un cursus d’enseignement supérieur Culture pour l’année universitaire 2018-2019, le taux de féminisation est le suivant :
 
@@ -1836,7 +1784,6 @@ L’efficacité socio-économique de cet enseignement supérieur agricole et vé
 ** Pour les paysagistes, il convient d’interpréter avec la plus grande prudence les indicateurs d’insertion professionnelle, car ils sont calculés sur des effectifs d’une soixantaine de diplômés par an, ainsi un unique étudiant représente ≈3% d’un sexe et ≈2% du total.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 Lecture : 26% des femmes ingénieures diplômées en 2017 qui exercent une activité professionnelle au moment de l’enquête (1er trimestre 2019) travaillent dans le secteur d’activité de l’industrie agro-alimentaire. 17% des hommes ingénieurs diplômés en 2017 qui exercent une activité professionnelle au moment de l’enquête (1er trimestre 2019) travaillent dans le secteur d’activité de l’industrie agro-alimentaire. 23% des ingénieurs diplômés en 2017 qui exercent une activité professionnelle au moment de l’enquête (1er trimestre 2019) travaillent dans le secteur d’activité de l’industrie agro-alimentaire. Les femmes sont donc surreprésentées dans ce secteur d’activité.
 
@@ -1868,7 +1815,6 @@ La formation professionnelle en mobilité est ainsi un vecteur important du dév
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 59 -->
 
 Il existe également des dispositifs spécifiques aux îles du Pacifique (Nouvelle-Calédonie, Polynésie française, Wallis-et-Futuna) : des contrats aidés (chantiers de développement local, jeunes stagiaires du développement) et des formations de cadres locaux (cadres d’avenir, programme MBA et bourse).
 
@@ -1913,7 +1859,6 @@ Source externe : L'Agence de l'outre-mer pour la mobilité (LADOM)
 LADOM réalise des enquêtes auprès des bénéficiaires des mesures de formation professionnelle en mobilité et le suivi est informatisé. L’indicateur est calculé uniquement pour les bénéficiaires dont les situations sont connues. Le pourcentage de réponses aux enquêtes sur le devenir des bénéficiaires des mesures (nombre des dossiers renseignés) a donc une conséquence directe sur le calcul de l’indicateur.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 Mode de calcul
 
@@ -1960,7 +1905,6 @@ Source des données  : Données issues du suivi effectué par la Mission Manage
 - Taux de féminisation des élèves de l’ENAC : part d’étudiantes dans l’effectif total des étudiants de l’ENAC.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE Politique de l'égalité entre les femmes et les hommes DPT 61 -->
 
 ### OBJECTIF DPT-2718
 
@@ -1985,7 +1929,6 @@ Par ailleurs, pour mettre fin aux écarts de rémunérations injustifiés qui pe
 Une pénalité d’un montant pouvant atteindre 1 % de la masse salariale peut, en outre, être appliquée aux entreprises d’au moins 50 salariés lorsqu’elles ne sont pas couvertes par un accord d’entreprise ou, à défaut, par un plan d’action unilatéral, lorsqu’elles n’ont pas publié leur Index, ou lorsqu’elles n’ont pas défini de mesures de correction en cas de note inférieure à 75 points. Une nouvelle pénalité financière d’au maximum 1 % de la masse salariale est par ailleurs prévue pour les entreprises qui n’auront pas atteint le seuil de 75 points à l’Index au bout de trois années consécutives.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Politique de l'égalité entre les femmes et les hommes DPT LEVER LES OBSTACLES À L'ÉGALITÉ PROFESSIONNELLE EFFECTIVE PLF 2021 -->
 
 Sans négliger ses fonctions régaliennes, notamment en matière de définition de l’ordre public social stricto sensu ou de contrôle, l’État a ainsi vu son rôle dans les relations sociales évoluer. Ce rôle consiste de plus en plus à impulser et encadrer la négociation.
 
@@ -1994,7 +1937,6 @@ Au 15 décembre 2019, 14 396 accords d’entreprise et plans d’action relatif
 Parallèlement, à cette même date sur le respect des obligations de couverture par un accord ou un plan d’action en faveur de l’Égalité professionnelle, 4 278 mises en demeure avaient été adressées aux entreprises et 275 décisions de pénalités financières ont été notifiées.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 63 -->
 
 ## AXE 4 : RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ
 
@@ -2019,7 +1961,6 @@ S’il est inférieur à celui des hommes, le tabagisme quotidien féminin reste
 En 2015, 75 320 décès étaient attribuables au tabac dont 19 900 décès chez des femmes. Si les décès attribuables diminuent chez les hommes (-11 % en 15 ans), ils augmentent en moyenne de 5.4 % par an chez les femmes pour représenter en 2015 un décès sur 14. Cette hausse de la mortalité attribuable au tabac chez les femmes reflète notamment l’importance du tabagisme féminin qui, en interaction avec d’autres déterminants (alimentation, sédentarité, activité physique, corpulence et risques psycho-sociaux), contribue à peser lourdement sur la santé des femmes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2021 -->
 
 Le tabac est un facteur de risque pour certains cancers féminins. En 20 ans, le nombre de décès par cancer du poumon chez les femmes a plus que doublé pour atteindre plus de 10 000 décès en 2017. Les cancers gynécologiques ont également augmenté, notamment le cancer du sein, avec un risque multiplié par deux, que l’on soit exposé au tabagisme passif ou actif.
 
@@ -2044,7 +1985,6 @@ Malgré le développement de la contraception régulière et de la contraception
 Toutefois, aujourd’hui, on constate qu’il existe deux tendances, une baisse de la probabilité pour une femme de recourir à l’IVG au cours de sa vie (38 % en 2002 pour 33 % en 2011), et une augmentation de la probabilité de recourir à plusieurs IVG dans sa vie.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 65 -->
 
 L’accès à l’interruption volontaire de grossesse (IVG) est un droit propre aux femmes. La modification du recours à l’IVG (notamment l’augmentation du taux de recours) s’inscrit dans un contexte d’évolution du statut des femmes (augmentation des taux de scolarité et d’activité féminins) et de redéfinition de la parentalité (souhait d’inscrire un projet parental dans un contexte affectif, professionnel et matériel stable…).
 
@@ -2069,7 +2009,6 @@ La prévention du cancer du col de l’utérus repose sur la vaccination des jeu
 Aujourd’hui, ce cancer touche prioritairement des femmes en situation de précarité qui se font moins dépister. L’enjeu est de permettre à ces femmes les plus à risque de développer un cancer, d’accéder à ce dépistage et donc d’inviter 40 % des femmes ne réalisant pas spontanément de frottis depuis 3 ans, soit 7 millions de femmes
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2021 -->
 
 Le dépistage par frottis cervico-utérin (FCU) est réalisé par un médecin ou une sage-femme. La généralisation du dépistage du cancer du col de l’utérus, consistant à proposer aux femmes entre 25 et 65 ans de réaliser un frottis tous les trois ans - une des mesures du plan cancer 2014-2019 - est en cours suite aux expérimentations réussies et aux phases de préfiguration en 2016 et 2017. L’arrêté généralisant ce nouveau programme est paru le 4 mai 2018.
 
@@ -2098,7 +2037,6 @@ Il est nécessaire d’améliorer la participation au dépistage organisé en se
 Le cancer colorectal touche chaque année environ 43 000 personnes en France. Il est responsable de près de 18 000 décès par an. Détecté tôt, le cancer colorectal se guérit dans 9 cas sur 10. Le dépistage organisé du cancer colorectal consiste à inviter les hommes et les femmes âgés de 50 à 74 ans à réaliser un test de dépistage de sang dans les selles tous les 2 ans. Pour augmenter le taux de participation à ce dépistage, l’accès aux kits de dépistage a été facilité et de nouvelles modalités de remise de kits sont prévues par l’arrêté du 19 mars 2018. La distribution de ces kits n’est plus limitée aux médecins généralistes. Ils peuvent être fournis par les gynécologues, les hépato-gastro-entérologues et les médecins des centres d’examen de santé. L’envoi du kit à domicile est également effectué pour les personnes ayant déjà participé au moins à l’une des trois dernières campagnes de dépistage organisé du cancer colorectal.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 67 -->
 
 ### 4 – Dans le domaine de la prévention des maladies cardiovasculaires
 
@@ -2129,7 +2067,6 @@ Si les inÉgalités en santé entre les femmes et les hommes tendent à se rédu
 [^1]: [1] DREES, Etudes et résultats, octobre 2018
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2021 -->
 
 - Programme 204 : Prévention, sécurité sanitaire et offre de soins
 
@@ -2172,7 +2109,6 @@ Il s’agit de taux standardisés. La standardisation permet, en appliquant une 
 En 2019, la prévision d’évolution pour les années 2019 à 2023 a été revue en fonction du taux de participation réalisé en 2018 (2017-2018), avec une progression différenciée selon les régions, de façon à atteindre la cible de 60 % en 2023 (2022-2023).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE Politique de l'égalité entre les femmes et les hommes SANTÉ DPT 69 -->
 
 ### OBJECTIF DPT-3097
 
@@ -2205,7 +2141,6 @@ Le changement du test utilisé dans le dépistage organisé en 2015 pour un test
 ans, invités à se faire dépister.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Politique de l'égalité entre les femmes et les hommes DPT RÉDUIRE LES INÉGALITÉS ENTRE LES FEMMES ET LES HOMMES EN MATIÈRE DE SANTÉ PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2226,7 +2161,6 @@ Afin d'atteindre la cible, plusieurs opérations de communication/sensibilisatio
 L’INCa a mené une étude médico-économique sur ce dépistage organisé en 2019. Une réflexion de la DGS visant l’augmentation de la participation est en cours, en lien avec l’INCa, la CNAM et la DSS, en s’appuyant sur une évolution des stratégies ou des modalités de ce dépistage.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 71 -->
 
 ## AXE 5 : COMBATTRE LES VIOLENCES FAITES AUX FEMMES, PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE
 
@@ -2249,7 +2183,6 @@ Ces morts violentes représentent 20 % des homicides non crapuleux et violences
 Ces violences concernent également les enfants : 25 enfants ont été tués dans le cadre de ces violences, dont 3 enfants sont décédés concomitamment à l’homicide de leur mère et 22 sans que l’autre membre du couple ne soit victime. 16 enfants ont été également témoins des scènes de crime. Dans 7 affaires, c’est l’un des enfants du couple qui a donné l’alerte ou fait prévenir les secours. La présence des enfants au domicile du couple n’empêche pas le passage à l’acte, puisque l’on dénombre également 39 enfants, présents au domicile et non témoins des faits. Sur ces 173 homicides, on recense par ailleurs 111 enfants orphelins. Les répercussions économiques de ces violences et leurs incidences sur les enfants en France pour l’année 2012 ont été estimées en l’État actuel de la production statistique à 3,6 milliards d’euros, en hypothèse basse selon l’étude réalisée par PSYTEL en 2014.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 Pour combattre cet État de fait, l’ensemble des pouvoirs publics est engagé.
 
@@ -2298,7 +2231,6 @@ Depuis 2017 ans, le Gouvernement a agi avec détermination contre ce fléau que 
 [^1]: [1] Rapport d’enquête « cadre de vie sécurité » (décembre 2019) https://www.interieur.gouv.fr/Interstats/L-enquete-Cadre-de-vie-et-securite-CVS
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 73 -->
 
 Face au nombre de féminicides oscillant toujours entre 120 et 150 décès par an et pour aller plus loin collectivement, le Gouvernement a organisé le premier Grenelle contre les violences conjugales, qui a été lancé le 3 septembre 2019 par le Premier ministre en présence de 11 ministres et secrétaires d’État Jusqu’au 25 novembre, ce Grenelle des violences conjugales a mobilisé au plan national membres du Gouvernement, élus, experts, administrations, citoyens, associations, institutions, professionnels (policiers, gendarmes, magistrats, travailleurs sociaux, professionnels de santé, enseignants, responsables de centres d’hébergements…).
 
@@ -2341,7 +2273,6 @@ Dans ce cadre, plusieurs mesures ont été adoptées et sont en cours de mise en
 - le développement de conventions pour favoriser le dépôt de plainte à l’hôpital ;
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 - le soutien à la création de nouvelles structures dédiées à la prise en charge des violences faites aux femmes ;.
 
@@ -2380,7 +2311,6 @@ Les actions initiées en 2019 se sont poursuivies en 2O20 et la mise en place d�
 L’Office central pour la répression de la traite des êtres humains (OCRTEH) estime à 30 000 le nombre de personnes prostituées en France. La prostitution est marquée par des violences d’une extrême gravité et des séquelles psychologiques et physiologiques souvent majeures. Cette situation de violence se traduit pour 29 % des personnes prostituées par des pensées suicidaires au cours des 12 derniers mois. L’étude sur « le coût économique et social de la prostitution en France », menée conjointement par le cabinet d’ingénierie sociale Psytel et l’association le Mouvement du nid en mai 2015, a permis de fournir des informations sur le coût économique et social de la prostitution, estimé à 1,6 milliard d’euros par an.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 75 -->
 
 ### 2) Des lois spécifiques
 
@@ -2421,7 +2351,6 @@ Pour lutter contre les violences sexistes et sexuelles, plusieurs textes législ
 - Décharger les enfants et petits-enfants de l'obligation alimentaire qu'ils ont à l'égard de leur parent condamné pour violences conjugales ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 - Porter à dix ans d'emprisonnement et 150 000 euros d'amende les peines encourues en cas de harcèlement sur conjoint lorsque celui-ci a conduit la victime à attenter à sa vie ;
 
@@ -2456,7 +2385,6 @@ Depuis sa mise en place, 349 personnes ont bénéficié de l’AFIS, dont 196 en
 L’accompagnement social des personnes en situation ou en risque de prostitution appelle une mobilisation constante de l’État qui conduit depuis plusieurs années une politique globale d’accompagnement en direction de ce public particulièrement vulnérable, à travers le soutien d’associations spécialisées au niveau national et sur l’ensemble du territoire. Ce soutien se traduit par la signature de conventions pluriannuelles d’objectifs avec l’ensemble des associations nationales ayant pour objet l’assistance aux personnes en situation de prostitution,
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 77 -->
 
 En 2019, l’Agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) a par ailleurs versé au Programme 137 « Égalité entre les femmes et les hommes » 450 000 € issus de la vente et de la confiscation des biens saisis des réseaux de proxénétisme qui ont permis de financer 7 projets pour favoriser l’insertion professionnelle des personnes souhaitant accéder à des alternatives à la prostitution, renforcer la formation et la sensibilisation des professionnels et amplifier la prévention et la lutte contre la prostitution des mineurs et la traite des êtres humains.
 
@@ -2483,7 +2411,6 @@ Il est à noter qu’à l’initiative de l’association Pour les femmes dans l
 Enfin, avec l’adoption de la loi Avia contre les contenus haineux sur internet (juin 2020), de nouveaux chantiers se mettent en place, notamment avec la création par le CSA d’un observatoire de la haine en ligne en juillet 2020.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 S’agissant de l’Éducation à la vie affective, relationnelle et sexuelle, qui participe notamment à la promotion du respect mutuel et à la prévention des violences sexistes et sexuelles, le dispositif des établissements d’information, de consultation ou de conseil conjugal (EICCF) recouvre des services de premier accueil et d’orientation vers des acteurs spécialisés, portés par des associations, qui informent et accompagnent les personnes dans leur vie affective, relationnelle et sexuelle, dont l’IVG et la contraception, mais sans acte médical. Ce dispositif a été réformé par décret n° 2018-169 du 7 mars 2018 sur les différents aspects suivants : gouvernance locale et nationale, mode de financement, actualisation des missions, dénomination d’usage. Son financement est assuré depuis 2018 par le programme 137 à la suite d’un transfert de crédits du programme 304.
 
@@ -2508,7 +2435,6 @@ Cet axe essentiel de la politique en faveur de l’Égalité entre les femmes et
 Il s’inscrit également dans d’autres stratégies, telles que la prévention de la délinquance, le plan pauvreté, la politique d’aide aux victimes et la lutte contre les violences faites aux enfants.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 79 -->
 
 ### 4) Un engagement des collectivités locales pour lutter contre les violences sexistes et sexuelles
 
@@ -2547,7 +2473,6 @@ L’école doit accomplir sa mission dans un climat de sérénité, favorable au
 [^6]: [6] Une approche statistique du harcèlement sexuel à partir des données de l'enquête Virage
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 Chaque année la direction de l’évaluation, de la prospective et de la performance (DEPP), du ministère de l’Éducation nationale et de la jeunesse réalise une enquête SIVIS (Système d’information et de vigilance sur la sécurité scolaire) destinée à mesurer la violence en milieu scolaire. Les résultats diffusés portent sur l’ensemble du second degré public.
 
@@ -2582,7 +2507,6 @@ Au collège, la dernière enquête de la DEPP, menée au cours du printemps 2017
 Au lycée, la dernière enquête de la DEPP a été réalisée au printemps 2018. Cette enquête confirme que les garçons sont toujours plus sujets aux violences physiques. Les filles sont plus exposées aux violences psychologiques (l’ostracisme, le sentiment d’humiliation), aux insultes (sexistes, via les réseaux sociaux ou le téléphone portable) et aux violences à caractère sexuel. En effet, au cours de l’année scolaire 2018, un quart des lycéennes affirme avoir été victimes d’insultes contre 19% des lycéens. Alors que les filles sont plus nombreuses que les garçons à déclarer des insultes sexistes, ces derniers déclarent plus d’insultes par rapport à leur origine ou leur couleur de peau et par rapport à leur lieu de résidence. Les filles sont cinq fois plus nombreuses que les garçons à être la cible de comportements déplacés à caractère sexuel (11 %). Elles sont aussi deux fois plus souvent confrontées aux violences graves à caractère sexuel (2 % contre 1 % pour les lycéens). Les insultes homophobes, mesurées pour la première fois lors de cette enquête, sont autant citées par les garçons et les filles (4%). Les agressions physiques à caractère homophobe sont rares (1 %) mais concernent un peu plus souvent les garçons.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 81 -->
 
 ### INDICATEUR P230-11408-347
 
@@ -2623,7 +2547,6 @@ L’Éducation au respect d’autrui, à la citoyenneté et à la culture civiqu
 Les équipes mobiles de sécurité (EMS) interviennent dans la prévention et la gestion des situations de crise, en appui aux établissements concernés, principalement ceux qui concentrent une part importante des actes de violence grave et dans lesquels sont affectés 500 assistants de prévention et de sécurité (APS). Les chefs d’établissement sont formés à la prévention et à la gestion des crises.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 ### OBJECTIF DPT-2721
 
@@ -2664,7 +2587,6 @@ Appels traitables : appels de nature à pouvoir être traités (appels entrants)
 Source des données : rapports d’activité FNSF.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 83 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2705,7 +2627,6 @@ Le fort engagement du ministère de l’Intérieur dans la lutte contre les viol
 - 45 brigades de prévention de la délinquance juvénile (BPDJ-GN)), soit 235 personnels : 10 millions d’euros.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 - Le portail de signalement des violences sexuelles et sexistes (PN et GN)
 
@@ -2749,7 +2670,6 @@ Mode de calcul :
 Les données (nature d’infraction et indexation 4001) sont renseignées directement par les agents lors de la prise de plainte ou lors de la rédaction du procès-verbal de la constatation d’une infraction dans le logiciel de rédaction des procédures de la police nationale (LRPPN), qui alimente la base STIC-FCE 4001. Le ministère de la justice ne participe pas à l’alimentation du STIC-FCE, mais communique des décisions quant à la destination d’un individu mis en cause dans une procédure (laissé libre ou écroué). Les indicateurs sont construits sur la base du lieu d’enregistrement des infractions. Les données concernent la France entière, DOM COM compris.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2807,7 +2727,6 @@ Direction générale de la gendarmerie nationale (DGGN), mission du pilotage et 
 Les prévisions et la cible ont été déterminées en tenant compte des orientations et objectifs ministériels, des résultats consolidés obtenus en 2018 et des réalités opérationnelles.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 La mesure de l’évolution du nombre de victimes de violences physiques non crapuleuses et sexuelles rend compte des résultats des actions de vigilance visant à favoriser la dénonciation de ces faits par :
 
@@ -2840,7 +2759,6 @@ Cette approche s’inscrit dans le cadre du Grenelle contre les violences conjug
 Par ailleurs, comme chaque année, la circulaire d’orientations pour l’emploi des crédits du Fonds interministériel de prévention de la délinquance (FIPD) intègre la problématique de prévention et de lutte contre les violences qui repose sur des cofinancements auxquels le FIPD est associé au niveau central et déconcentré. En effet, la stratégie nationale 2020-2024 a vocation à s’appliquer sur l’ensemble du territoire et laisse une large place à l’initiative locale et au droit à l’expérimentation.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET Politique de l'égalité entre les femmes et les hommes PRÉVENIR LA RÉCIDIVE DPT 87 -->
 
 Ainsi, la déclinaison départementale et locale s’appuie sur des diagnostics partagés entre les acteurs de terrain afin d’identifier, de protéger les potentielles victimes de violences, d’adapter les réponses aux besoins et d’assurer leur prise en charge globale. À cet égard, le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation contribue à la pérennisation et la consolidation des dispositifs d’accueil, de prise en charge, d’accompagnement et d’orientation des victimes en cohérence avec les ministères pilotes.
 
@@ -2871,7 +2789,6 @@ Près de 500 000 € ont été alloués aux actions de prévention et de lutte c
 Le soutien du FIPD a permis à nouveau de préserver ou de consolider le nombre d’intervenants sociaux en commissariat et gendarmerie (ISCG). Le déploiement de ce dispositif est une priorité depuis de nombreuses années, et son efficacité est reconnue par tous les acteurs de terrain. La perpétuation des postes créés et la mise en place de poste nouveaux repose sur un partenariat étroit entre représentants de l’État, les services de police et de gendarmerie, et les collectivités territoriales, conseils départementaux et communes ou EPCI, et se traduit par un cofinancement au sein duquel le FIPD joue un rôle moteur. Le désengagement de quelques collectivités a été compensé par le recours au FIPD tandis que certains conseils départementaux, historiquement absents, ont décidé de soutenir des créations de postes nouveaux. Ainsi, en 2019, les crédits FIPD affectés aux postes d’intervenants sociaux au niveau déconcentré ont augmenté et représentent plus de 4,5 M€, soit 38,29 % du total AE de l’axe 2 et 39,20 % du total CP.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Politique de l'égalité entre les femmes et les hommes DPT COMBATTRE LES VIOLENCES FAITES AUX FEMMES PROTÉGER LES VICTIMES ET PRÉVENIR LA RÉCIDIVE PLF 2021 -->
 
 En 2020, dans le cadre du suivi des mesures du Grenelle de lutte contre les violences conjugales et de la mise en œuvre de l’axe 2 de la stratégie nationale de prévention la prévision de la délinquance 2020-2024, les ISCG sont prioritaires. Il s’agit de doter chaque département d’au moins deux ISCG en s’appuyant sur des conventions triennales de recrutement, sur des cofinancements et la garantie de l’État. Le déploiement du dispositif est confirmé par la circulaire du ministre de l’Intérieur du 20 décembre 2019. La création de 80 postes supplémentaires pour 2020 et 80 autres pour 2021 fait l’objet d’une ressource dédiée imputée sur le programme D de la circulaire cadre du 5 mars 2020 relative à la déclinaison territoriale des politiques de prévention de la délinquance et de prévention de la radicalisation pour les années 2020 à 2022.
 
@@ -2880,7 +2797,6 @@ S’agissant des actions d’aide aux victimes d’infractions pénales et aux p
 En termes de prévisions 2020, près de 35 % des crédits FIPD dédiés à la prévention de la délinquance seront consacrés à l’axe 2 de la stratégie nationale de prévention de la délinquance 2020-2024.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 89 -->
 
 ## AXE 6 : AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL
 
@@ -2907,7 +2823,6 @@ Le Plan d’Action Genre de l’UE 2016-2020 (GAP II) est une feuille de route a
 La « Task force » informelle sur l’agenda « Femme, paix et sécurité » constituée sous l’égide de Mara Marinaki et rassemblant, à échéances régulières, les États membres de l’UE, la Commission européenne (principalement le Secrétariat général, DG DEVCO, DG ECHO, DG NEAR) ainsi que des représentants de la société civile, a notamment élaboré une nouvelle Approche stratégique pour l’agenda « Femmes, paix et sécurité », qui a conduit aux premières Conclusions du Conseil en novembre 2018 sur cet agenda. Ce travail s’est poursuivi en 2019 par l’élaboration du premier plan d’action de l’Union européenne pour la mise en œuvre des neuf résolutions de l’agenda « Femmes, paix et sécurité ». Ce travail s’est fait en prenant en compte les différentes initiatives touchant aux questions d’Égalité entre les femmes et les hommes qui ont été prises ces dernières années, en particulier : la Charte des femmes et l'engagement stratégique pour l'Égalité des genres 2016-2019 qui ont été adoptés par la Commission européenne respectivement en 2010 et 2015; le Plan d'action sur l'Égalité des sexes 2016-2020 adopté par le Conseil en 2015 et le nouveau consensus européen sur le développement adopté en juin 2017.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2021 -->
 
 Il se structure autour de six objectifs eux-mêmes déclinés en action, réparties entre institutions européennes et États, avec des objectifs à atteindre à court, moyen et long terme :
 
@@ -2942,7 +2857,6 @@ Cette directive vise à faciliter la conciliation entre la vie professionnelle e
 - Même si le texte final est moins ambitieux que la proposition initiale de la Commission, il rend possible, en France, des avancées significatives : pour les aidants familiaux en emploi (cinq jours de congés par an) ; pour tous les salariés parents pour concilier leur emploi et leurs responsabilités familiales (avec le « droit de requête » auprès de leur employeur) ; ainsi que pour de nombreux parents en congé parental (au moins deux mois devront être indemnisés à un niveau permettant le partage entre parents).
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL Politique de l'égalité entre les femmes et les hommes DPT 91 -->
 
 - Les discussions sur la révision des règlements de coordination des systèmes de sécurité sociale, visant à plus d'équité et à mieux lutter contre la fraude, ont abouti le 19 mars 2019 à un accord provisoire entre le Parlement européen et le Conseil de l'Union sous Présidence roumaine. Les nouvelles règles issues de ce premier compromis visent à garantir un accès équitable à la protection sociale du travailleur mobile dans l'UE, et actualisent les dispositions existantes en matière de prestations chômage, familiales et pour des soins de longue durée.
 
@@ -2963,7 +2877,6 @@ Par ailleurs, l’engagement du Président de la République en faveur de l’É
 Au niveau de la lutte contre les changements climatiques, la France agit sur l’amélioration et la cohérence des décisions et mandats en matière d'Égalité des sexes au titre de la CCNUCC, la mise en œuvre du programme de travail de Lima (2014) sur l'Égalité des sexes et du plan d’action sur le genre en vue de l'adoption d'une décision à la COP 25.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Politique de l'égalité entre les femmes et les hommes DPT AFFIRMER UNE DIPLOMATIE FÉMINISTE AU NIVEAU INTERNATIONAL PLF 2021 -->
 
 Sous la présidence française du G7, la France a lancé une coalition genre et environnement (« Gender responsive environnemental action & training » - GREAT). À l'occasion de la réunion des ministres de l'Environnement du G7 en mai 2019, l'Allemagne, le Canada, la France, l’Italie, le Japon, le Royaume-Uni, l’Union européenne, l’Égypte, les Fidji, le Gabon, l’Indonésie, le Mexique, le Niger et la Norvège ont témoigné leur soutien et leur adhésion à la déclaration d’intention de la coalition GREAT.
 
@@ -2980,7 +2893,6 @@ Plan national d’action, en cours d’élaboration, construira sur l’évaluat
 Cette même dynamique a été renforcée dès la COP21 en 2015, en mettant en valeur le rôle des femmes dans la lutte contre le dérèglement climatique, leur leadership dans les négociations et dans les solutions.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 93 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME
 
@@ -3045,10 +2957,8 @@ Cette même dynamique a été renforcée dès la COP21 en 2015, en mettant en va
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 95 -->
 
 ### AUTRES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -3089,7 +2999,6 @@ P178 Préparation et emploi des forces
 P212 Soutien de la politique de la défense
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -3129,7 +3038,6 @@ Par cet effort budgétaire sans précédent l’État porte les engagements de l
 L’ensemble des actions portées par le programme sont conduites dans le cadre de partenariats. Les crédits d’intervention du programme « Égalité entre les femmes et les hommes » ont vocation à servir de levier en engageant des acteurs et des financements non seulement nationaux (ministères, instituts de recherche) mais aussi européens, régionaux, départementaux et locaux.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 97 -->
 
 L'architecture du programme 137 traduit cette triple ambition de pilotage par l’État, notamment via des dispositifs spécifiques (action 21) exerçant un effet de levier, de soutien et de promotion de partenariats répondant aussi à des situations territoriales diversifiées et des actions innovantes permettant l’émergence de nouvelles pratiques (action 22) et de développement des initiatives d’information et de sensibilisation pour l’Égalité (action 23).
 
@@ -3162,7 +3070,6 @@ L’autonomie économique des femmes constitue un enjeu sociétal, social et éc
 Il s’agira en 2021 de mieux faire connaître l’Index, tant auprès des chefs d’entreprises que des salariés afin qu’ils en saisissent toute la portée pour leur entreprise et d’accompagner les entreprises à améliorer leur résultat. Un meilleur accès des femmes aux fonctions dirigeantes sera aussi visé.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le ministère en charge de l’Égalité donnera une nouvelle dimension au Label Égalité en l’ouvrant à de nouveaux champs d’intervention. En lien avec toutes les parties prenantes, il mettra en chantier en 2021 une réforme du Label Égalité pour réinterroger ses critères d’attribution ainsi que le contenu de son cahier des charges en intégrant de nouvelles thématiques, telles que les salariés aidants, l’intelligence artificielle dans les processus de recrutement, les nouveaux modes d’organisation du travail, la prise en compte des violences conjugales etc. Une centaine d’organismes sont actuellement labellisés, dont un quart de structures publiques dans le cadre d’une démarche exemplaire de l’État en matière d’Égalité professionnelle.
 
@@ -3187,7 +3094,6 @@ En 2021, afin de renforcer, d’une part leur présence territoriale (QPV, zones
 La diffusion de la culture de l’Égalité doit s’opérer dès le plus jeune âge. Dans ce cadre, la mise en œuvre de la convention interministérielle entre le ministère en charge de l’Égalité et tous les ministères ayant la responsabilité de politiques éducatives (Éducation nationale, Enseignement supérieur et recherche, Agriculture, Culture, Armées) sera déclinée dans les territoires afin de mieux répondre aux besoins sociétaux tant en matière de mixité des métiers, de respect mutuel, d’Éducation à la sexualité que de lutte contre les violences sexistes et sexuelles et les cyberviolences.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME DPT 99 -->
 
 La diffusion de la culture de l’Égalité s’inscrit également dans le cadre de l’expérimentation du Service National Universel (SNU) avec l’introduction de la thématique de l’Égalité entre les femmes et les hommes dans le module Citoyenneté et institution, et qui a également vocation à être déclinée par des actions concrètes pendant le séjour de cohésion de 15 jours consécutifs.
 
@@ -3204,7 +3110,6 @@ En raison de la crise sanitaire, différents évènements internationaux ont dû
 Le développement de Budgets intégrant l’Égalité (BIE) représente une double opportunité pour l’État : un renforcement de l’utilisation du dispositif de mesure de la performance du budget ; une mise en visibilité des choix et efforts budgétaires en matière d’Égalité femmes /hommes. En effet, si le document de politique transversale (DPT) Égalité entre les femmes et les hommes représente un outil d’information, par la présentation des budgets affectés par chacun des ministères aux dispositifs dont pourront bénéficier des femmes, il ne constitue pas un outil d’aide à la décision politique et budgétaire. La direction du Budget et le Service des droits des femmes et de l’Égalité de la direction générale de la Cohésion sociale, ont mené une expérimentation relative à la mise en œuvre du BIE avec quatre ministères pilotes (Agriculture, Culture, Cohésion des territoires et Affaires Sociales). Un engagement plus structurant sera proposé aux ministères en 2021 sous la double responsabilité du ministre en charge des Comptes et de la ministre en charge de l’Égalité.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En termes de pilotage, le ministère en charge de l’Égalité s’appuie au principal sur la Direction générale de la cohésion sociale et en son sein plus particulièrement sur le Service des droits des femmes et de l’Égalité ainsi que sur le réseau territorial des droits des femmes, placé sous l’autorité des préfets.  Ces services coordonnent et animent la déclinaison locale des politiques nationales et mettent en place des mesures adaptées aux besoins locaux. Pour ce faire, ils mobilisent différents leviers, budgétaires (70 % des crédits du programme 137 sont déconcentrés), partenariaux, avec les collectivités locales et les réseaux associatifs. Le réseau des hauts fonctionnaires à l’Égalité des droits (HFE), constitue également un relais efficace dans tous les ministères pour la mise en œuvre des politiques d’Égalité, de la domaine RH comme en termes de politiques publiques.
 
@@ -3231,7 +3136,6 @@ Le service d’information du gouvernement (SIG) avait prévu de réaliser des a
 À ce stade, il est difficile de communiquer une prévision budgétaire, les moyens à consacrer devant être examinés au regard des différents projets à mener par le SIG.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 101 DPT -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3271,7 +3175,6 @@ Le programme 124 regroupe jusqu’en 2020 les moyens de personnels et de fonctio
 Pour le secteur des droits des femmes et de l’Égalité, il s’agit des dépenses de rémunérations des personnels affectés en administration centrale et en services déconcentrés ainsi que les moyens de fonctionnement du service des droits des femmes et de l’Égalité (SDFE) en administration centrale. Les moyens de fonctionnement des directrices et directeurs régionaux aux droits des femmes et à l’Égalité de métropole relèvent du programme 354 « Administration territoriale de l’État » piloté par le secrétariat général du gouvernement (SGG).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### RESPONSABLE DU PROGRAMME
 
@@ -3311,7 +3214,6 @@ Le programme 140 participe à la mise en œuvre des objectifs de la convention i
 - une politique d’orientation en faveur d’une plus grande mixité des filières et des métiers.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 103 DPT -->
 
 <!-- tableau id=p103-t152 pages=103 -->
 - **Titre** : P141 ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ
@@ -3351,7 +3253,6 @@ Le programme 141 participe à la mise en œuvre des objectifs de la convention i
 - une politique d’orientation en faveur d’une plus grande mixité des filières et des métiers.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE L’ÉGALITÉ
 
@@ -3376,7 +3277,6 @@ Pour accompagner tous les élèves et lutter efficacement contre les inÉgalité
 L’accompagnement à l’orientation est renforcé avec un nouveau partage des compétences État-région à la suite de la promulgation de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et notamment de l’article 18 qui précise que la région organise des actions d'information sur les métiers et les formations aux niveaux régional, national et européen ainsi que sur la mixité des métiers et l'Égalité professionnelle entre les femmes et les hommes en direction des élèves et de leurs familles, des apprentis ainsi que des étudiants, notamment dans les établissements scolaires et universitaires. La convention cadre du 28 mai 2019 ou cadre national de référence de la mise en œuvre des compétences de l'État et des régions en matière d'information et d'orientation pour les publics scolaire, étudiant et apprenti, précise que la région doit délivrer une information qui contribue à la mixité des métiers et à l'Égalité professionnelle entre les femmes et les hommes.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 105 DPT -->
 
 ### P143 ENSEIGNEMENT TECHNIQUE AGRICOLE
 
@@ -3415,7 +3315,6 @@ A titre d'exemple, dans le secteur des services, les titulaires du baccalauréat
 Dans le secteur de la production et notamment le machinisme agricole, les débouchés pour les diplômés du BTSA Génie Des Équipements Agricoles (GDEA) sont également très diversifiés : technico-commercial dans des entreprises de commerce international, responsable de produit dans des entreprises de construction, conseiller, démonstrateur chez des distributeurs d'équipements agricoles ou dans des coopérative d'utilisation de métriel agricole (CUMA).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Dans le domaine de l'aménagement, le titulaire du baccalauréat « Forêt » exerce son activité au sein d’une entreprise de travaux forestiers avec comme types d'emploi : chef d’entreprise de travaux forestiers, chargé de production en sylviculture, conducteur de travaux, technicien forestier, ouvrier qualifié en sylviculture, conducteur d’abatteuse, bûcheron etc.
 
@@ -3464,7 +3363,6 @@ Peuvent être citées pour exemple quelques actions développées au niveau nati
 - le partenariat avec l'ONISEP incluant la valorisation des filières de formation de l'enseignement agricole et des métiers auxquels elles conduisent, accessibles aux filles comme aux garçons ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 107 DPT -->
 
 - l'intervention de l'association 100 000 entrepreneurs dans les établissements agricoles et auprès des autorités académiques, pour sensibiliser à l'esprit d'entreprendre et pour encourager la participation des établissements à la semaine de sensibilisation sur l'entrepreneuriat féminin ;
 
@@ -3495,7 +3393,6 @@ Il n’est pas possible d’isoler les crédits concourant à cette politique tr
 Le sport est un enjeu de cohésion sociale et de santé publique, à ce titre le ministère des sports s’inscrit dans une démarche interministérielle permettant de proposer aux femmes et aux jeunes filles des activités physiques et sportives tout au long de leur parcours de vie.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La question de la mixité et de la place des femmes dans le sport est étroitement liée à celle des femmes dans la société. L’Égalité entre les femmes et les hommes a été déclarée « grande cause nationale » du quinquennat par le Président de la République Le ministère dispose d’une feuille de route pour le sport qui vise à accélérer la politique d’égal accès des femmes et des hommes à la pratique sportive et aux responsabilités. L’un des objectifs prioritaires de la feuille de route de la ministre consiste à l’augmentation du nombre de pratiquants d’activités physiques et sportives. Cet objectif ne pourra être atteint sans assurer l’Égalité d’accès de chacun et chacune à la pratique sportive. Cette politique s’appuie sur un cadre législatif et réglementaire, une instance de réflexion et de proposition qui associe tous les acteurs du sport avec la mise en place de la Conférence permanente du sport féminin (CPSF) en 2017. Les préconisations de la CPSF ont été intégrées au plan d’action de la ministre des Sports en 2019. Celui-ci se compose de 12 volets dont un est dédié à « la place des femmes dans le sport ».
 
@@ -3528,7 +3425,6 @@ Suite à l’ensemble des élections fédérales pour la période 2017-2020, le 
 La Ministre souhaite que les femmes soient également présentes dans les instances dirigeantes des ligues et comités régionaux des fédérations, des ligues et comités départementaux et au niveau local dans les clubs. C’est pourquoi un projet de loi Sport inclut une mesure visant à poursuivre la féminisation des instances dirigeantes fédérales jusqu’au niveau local. La mesure envisagée a pour objectif d’étendre cette représentation minimale aux instances dirigeantes des organes déconcentrés des fédérations et de leurs clubs affiliés.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 109 DPT -->
 
 Complémentaire de l'action volontariste engagée par le ministère des sports avec les fédérations sportives pour faire adopter des plans de féminisation de la pratique sportive et des instances fédérales, cette disposition permet de préparer l'adoption d'un régime électoral nouveau plus favorable à la représentation équilibrée des femmes et des hommes.
 
@@ -3563,7 +3459,6 @@ Réalisation d’un recueil des bonnes pratiques relatives à l’offre d’APS 
 Il repère les initiatives déployées sur les territoires via les DRJSCS, ce afin de valoriser et promouvoir les réalisations les plus probantes, sur 7 publics cibles identifiés : femmes enceintes et jeunes mamans post accouchement ; public féminin issu de quartiers inscrits en géographie prioritaire de la politique de la ville ; public féminin issu de zones rurales / territoires peu denses ; mères (notamment isolés) ; jeunes filles scolarisées ; public féminin affecté par des problématiques de santé ; femmes victimes de violence.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Après consolidation de l’ensemble des retours, 342 actions ont été répertoriées dans 59 départements métropolitains ainsi qu’à Mayotte et en Polynésie, et sur 6 régions (Nouvelle Aquitaine, Occitanie, Pays de la Loire, Grand Est, Ile-de-France, Normandie) pour des actions spécifiques portées au niveau régional.
 
@@ -3598,7 +3493,6 @@ Dans ce contexte, le programme jeunesse et vie associative permet à l’État d
 Le ministère chargé de la jeunesse, l’INJEP en son sein, apportent via le Fonds d’Expérimentation pour la Jeunesse (FEJ)[1], un soutien à des expérimentations qui traitent des difficultés et des situations rencontrées par les jeunes.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 111 DPT -->
 
 En 2014 par exemple, un appel à projets a été proposé par le FEJ aux acteurs de terrain, en lien avec le service des droits des femmes et le ministère chargé des Outre-mer, sur la prévention des violences faites aux femmes par la lutte contre les stéréotypes sexistes dans les territoires ultra-marins. 16 projets ont été soutenus dans ce cadre, les résultats d’évaluation ont été publiés fin 2017 et sont accessibles sur le site du FEJ[2].
 
@@ -3619,7 +3513,6 @@ Mis en place en 2010, le Service Civique permet aux jeunes de 16 à 25 ans (30 a
 Une partie des missions de Service Civique dans les associations sont consacrées à la promotion de l’Égalité entre les femmes et les hommes dans différents secteurs.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### 3) Dans le champ du développement de la vie associative
 
@@ -3654,7 +3547,6 @@ Ce projet de recherche a pour objectif de rendre compte des trajectoires, condit
 Cette enquête montre aussi comment elles se « débrouillent » et font face aux difficultés qui sont les leurs en cherchant à s’adapter, à « faire avec », à les contourner ou à s’en échapper. L’analyse de leurs pratiques quotidiennes permet d’appréhender les spécificités des sociabilités des jeunes femmes dans le monde rural et les rapports de genre qui sont à l’œuvre. Pour ce faire, l’enquête s’intéresse à l’orientation scolaire, à la formation, à l’insertion professionnelle, à la composition des groupes de pairs, aux sociabilités féminines ou encore aux pratiques de loisirs, révélant au passage comment les jeunes femmes se conforment à leur rôle de genre, mais parviennent aussi à investir des bastions masculins.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 113 DPT -->
 
 2/ ENQUÊTE « PARTIR EN COLONIES DE VACANCES » : EFFETS SUR LES PARCOURS DES JEUNES
 
@@ -3689,7 +3581,6 @@ De plus, il existe chez les jeunes des milieux populaires des pratiques très r�
 [^4]: [4] Référence projet : EP-APDOM6SANTE-00402 - Consultation de l’appel à projets « Prévention des conduites à risques en matière de santé et meilleur accès aux soins des jeunes ultra-marins » sur : https://www.experimentation-fej.injep.fr/1763-prevention-des-conduites-a-risques-et-meilleur-acces-aux-soins-pour-les-jeunes-ultra-marins-apdom6-sante.html
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le programme 147 « Politique de la ville » de la mission « Cohésion des territoires » est chargé d’assurer l’Égalité entre les territoires, de réduire les écarts de développement entre les quartiers défavorisés et leurs unités urbaines et d’améliorer les conditions de vie de leurs habitants. Depuis le 1er janvier 2020, la Direction générale des collectivités locales (DGCL) assure la responsabilité budgétaire du programme et la tutelle de l’Agence nationale de la cohésion des territoires (ANCT) qui est en charge de l’animation de cette politique.
 
@@ -3722,7 +3613,6 @@ CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE DE L’Égalité
 La politique de la ville a historiquement fait de l’Égalité entre les femmes et les hommes (avec la lutte contre les discriminations et la jeunesse) un des trois axes transversaux des 435 contrats de ville (2015-2022) signés par l’État avec les présidents des EPCI, les maires et leurs partenaires en 2015 et s’est engagée depuis 2019 notamment de manière volontariste dans l’expérimentation de la mise en œuvre de l’approche budgétaire intégrée. Dans le cadre de l’attribution de subventions aux porteurs de projet, il s’agit d’analyser et de renforcer les subventions qui contribuent à diminuer les inÉgalités entre les sexes.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 115 DPT -->
 
 A l’issue d’un groupe de travail associant des acteurs du niveau national et territorial, ainsi que des experts, une instruction a été adressée aux préfets le 7 août 2019 déclinant les quatre axes principaux de la mise en œuvre de cette démarche :
 
@@ -3757,7 +3647,6 @@ Enfin, les Cordées de la réussite accueillent 45 % de jeunes filles en 2019.
 Sur le champ de l’emploi, 950 000 € sont spécifiquement consacrés à des actions assurant un premier niveau de repérage des femmes en recherche d’emploi qui échappent aux circuits traditionnels d’accompagnement grâce à des actions de parrainage, de l’accompagnement renforcé et de l’insertion par l’activité économique.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Dans le même temps, le dispositif des adultes-relais, dont le financement des postes est passé de 4 000 à 5 000 postes en 2019, puis à 6 514 postes à l’été 2020, contribue à l’emploi des femmes (60 % des postes en 2019). Le niveau est constant comparativement à 2018 (60 %).
 
@@ -3786,7 +3675,6 @@ Enfin, la politique de la ville a financé 10 500 porteurs de projets pour 27 9
 Un volet spécifique des actions en matière d’accès aux droits est dédié à un public féminin. Des permanences spécialisées, un regard spécifique et un accompagnement en cas de violence peut être proposé. Les associations de proximité sont formées grâce à l’animation des têtes de réseau associatives soutenue par l’ANCT. Femmes Solidaires est le réseau le plus emblématique présent dans les quartiers prioritaires de la politique de la ville, avec plus de 190 associations locales.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 117 DPT -->
 
 De même, par la mobilisation de partenaires associatifs de nombreuses interventions sont effectuées dans des établissements scolaires, afin de déconstruire les stéréotypes de genre, en questionnant principalement le regard porté sur les femmes.
 
@@ -3815,7 +3703,6 @@ L’amélioration du contexte économique observée jusqu’au début de l’ann
 L’année 2021 s’inscrit néanmoins dans la continuité du déploiement de la stratégie nationale de prévention et de lutte contre la pauvreté, la transformation de la politique de l’emploi des travailleurs handicapés, et en direction des territoires les plus fragiles. Pour ce faire, le Gouvernement a mis en œuvre le plan France Relance, un plan de relance global massif lancé dès 2020 et qui se poursuivra jusqu’en 2022. Il comporte un volet spécifique sur l’emploi et la formation des jeunes, #1jeune1solution, principalement financés sur le programme "cohésion sociale et territoires" de la mission "Plan de relance", afin d’assurer que tous les jeunes sortant sur le marché de l’emploi en 2020 se verront proposer une solution adaptée à leurs besoins et à leur parcours. Dans le champ de l’emploi et de l’insertion, des aides d’urgence forfaitaires et des aides à l’accompagnement à la transformation sont versées aux structures de l’emploi de l’insertion au second semestre 2020. Ces mesures doivent permettre de sécuriser les trajectoires d’inclusion dans l’emploi initialement prévues.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 #### Animation du service public de l’emploi
 
@@ -3842,7 +3729,6 @@ Par ailleurs, les moyens supplémentaires dont bénéficiera Pôle emploi dans l
 L’année 2021 confortera la mise en place du Fonds d’inclusion dans l’emploi (FIE) regroupant au niveau régional les moyens d’interventions relatifs aux parcours emploi compétences, à l’insertion par l’activité économique et aux entreprises adaptées. Ce fonds permet de donner aux préfets de région de nouvelles marges de manœuvre pour favoriser une meilleure articulation des outils de parcours individualisés d’accès à l’emploi et s’adapter au plus près aux problématiques territoriales. Dans son plan de relance, le Gouvernement a prévu de doter le fonds de Contrats initiative emploi (CIE) supplémentaires pour les jeunes à destination du secteur marchand qui seront financés en 2021 par la mission "Plan de relance".
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 119 DPT -->
 
 Parcours emploi compétences
 
@@ -3871,7 +3757,6 @@ Entreprises adaptées
 Face à un risque plus important de restriction de l’accès au marché du travail des personnes en situation de handicap en période de ralentissement économique, le Gouvernement veille à maintenir la capacité des entreprises adaptées à proposer des parcours individualisés d’accès à l’emploi et de formation. C’est le sens de la réforme lancée en 2019 et de l’engagement national signé avec l’Union nationale des entreprises adaptées (UNEA), APF handicap et l’Union nationale des associations de parents, de personnes handicapées mentales, et de leurs amis (UNAPEI) pour 40 000 mises en emploi supplémentaires d’ici 2022). Ces emplois peuvent concourir à une économie plus solidaire et résiliente.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### Accompagnement vers l’emploi et dans l’emploi des personnes en situation de handicap (hors EA)
 
@@ -3906,7 +3791,6 @@ Le programme 304 « Inclusion sociale et protection des personnes » et s’ar
 - les actions relatives à la qualification en travail social (Action 15) ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 121 DPT -->
 
 - la protection juridique des majeurs (Action 16),la protection et l’accompagnement des enfants, des jeunes et des familles vulnérables (Action 17) ;
 
@@ -3939,7 +3823,6 @@ Focus sur les mesures exceptionnelles pour les prestations sociales prises dans 
 L’ordonnance n°2020-312 du 25 mars 2020 a prévu des mesures assurant la prolongation des droits aux minima sociaux. Ainsi les bénéficiaires de l’AAH et de l’AEEH dont les droits n’ont pu être renouvelés avant le 12 mars ont vu leurs droits prolongés pendant six mois à compter de cette date. Ceux dont les droits ont expiré entre le 12 mars et le 31 juillet ont également bénéficié d’une prolongation de leur droit pendant cette même durée.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, les bénéficiaires du RSA et de l’AAH dans l’incapacité de renouveler auprès de leur CAF ou de leur caisse de MSA, leur déclaration trimestrielle de ressources, nécessaire au maintien de leur allocation, ont vu le versement de leur prestation automatiquement renouvelé. Ce mécanisme a été mis en place à compter du 12 mars pour une durée de six mois.
 
@@ -3964,7 +3847,6 @@ Dans la mesure où elle s’adresse à des publics en grande précarité, la lut
 Une approche renouvelée des politiques de prévention et de lutte contre la pauvreté ne saurait être seulement fondée sur le soutien aux ressources des ménages mais doit mobiliser de nouveaux leviers, par exemple la réduction des coûts de biens et services les plus essentiels, et en particulier l’alimentation.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 123 DPT -->
 
 Selon l’étude INCA3 publiée en 2017, 8 millions de personnes se déclarent en insécurité alimentaire alors qu’il y a 5 millions d’inscrits dans les associations d’aide alimentaire (chiffre qui a presque doublé en dix ans). Ainsi, les États Généraux de l’Alimentation de 2017, puis le rapport IGAS  sur la lutte contre la précarité alimentaire de décembre 2019, ont mis en évidence la nécessité de renouveler la réponse à la précarité alimentaire : il s’agit notamment pour l’État de soutenir à la fois les dispositifs qui apportent une aide immédiate aux personnes (distribution de denrées de l’aide alimentaire) et ceux qui visent à prévenir la précarité alimentaire (groupements d’achats, coopératives solidaires, jardins ouvriers…).
 
@@ -3993,7 +3875,6 @@ L’aide alimentaire (y compris FEAD mais hors subvention pour charge de service
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### ÉVALUATION DES CRÉDITS CONSACRES A LA POLITIQUE TRANSVERSALE
 
@@ -4026,7 +3907,6 @@ L’action 12 regroupe les dispositifs d’accueil, d’hébergement et d’inse
 L’objectif des interventions auprès des femmes victimes de violence est de mettre en œuvre la mesure d’éviction du conjoint violent et permettre aux femmes de continuer à résider au domicile conjugal lorsqu’elles le souhaitent. L’hébergement des conjoints auteurs de violences n’est pas automatique, mais vient uniquement en réponse à un besoin avéré.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 125 DPT -->
 
 Néanmoins, le recours des femmes victimes de violences à une formule d’hébergement temporaire est encore fréquent. Le plan pluriannuel contre la pauvreté et pour l’inclusion sociale de janvier 2013, le 4ème plan interministériel de prévention et de lutte contre les violences faites aux femmes, auquel a succédé un 5ème plan de lutte contre les violences faites aux femmes (2017-2019), ont prévu de créer des solutions d’hébergement d’urgence pour répondre aux besoins spécifiques de certains publics et, en particulier, à ceux femmes victimes de violence (cf. Axe 2, objectif 2714 du présent DPT). Le comité interministériel à l’Égalité entre les femmes et les hommes (CIEFH), réuni le 8 mars 2018, a fixé l’objectif de création de 5 000 places d’hébergement pour les femmes victimes de violence.
 
@@ -4043,7 +3923,6 @@ Le montant des crédits mobilisés en faveur de l’hébergement des femmes vict
 Les services et opérateurs participant à la mise en œuvre du programme sont principalement des opérateurs associatifs avec lesquels la Direction générale de la cohésion sociale (DGCS), ou les services déconcentrés du ministère, conclut, par exemple, des conventions pluriannuelles d’objectifs et de moyens.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### P109 AIDE À L'ACCÈS AU LOGEMENT
 
@@ -4082,7 +3961,6 @@ Par ailleurs, le ministère de la Cohésion des territoires et des relations ave
 [^1]: [1] Au 31 décembre 2018 pour l’ensemble de ces informations statistiques
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 127 DPT -->
 
 <!-- tableau id=p127-t175 pages=127 -->
 - **Titre** : P123 CONDITIONS DE VIE OUTRE-MER
@@ -4118,7 +3996,6 @@ Le Ministère des outre–mer s’inscrit dans plusieurs des 54 mesures de cette
 - La création d’une cartographie des professionnels et des structures engagées dans la prévention et la prise en charge des victimes de violences conjugales ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - La création de postes d’Intervenant Social en Commissariat et Gendarmerie (ISCG) ;
 
@@ -4165,7 +4042,6 @@ En matière d’Égalité des sexes, les données statistiques font État d’in
 Les filles réussissent mieux que les garçons au baccalauréat mais pour autant la parité est loin d’être acquise dans toutes les formations de l’enseignement supérieur. Si elles poursuivent leurs études dans le supérieur presque aussi souvent que les garçons, elles ne s’orientent pas vers les mêmes filières : elles vont moins souvent dans les filières sélectives ou scientifiques.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 129 DPT -->
 
 En 2018[1], le taux de réussite des filles au baccalauréat est de 92 % contre 89 % pour les garçons et la proportion de bachelières dans une génération s'élève à 86%, celle des bacheliers à  76 %, soit un écart de 10 points en faveur des filles.
 
@@ -4192,7 +4068,6 @@ D’une manière plus générale, au fur et à mesure que l’on s’élève dan
 Comme pour les étudiants, la part des femmes varie selon les disciplines : en 2018[11], chez les enseignants-chercheurs, la part des femmes est de 63 % en langues et littératures, 48 % en biologie et biochimie, 47 % en sciences humaines, 45 % en droit et science politique, 23 % en mathématiques, informatique et physique et 19 % en sciences de l’ingénieur.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Pour les personnels non enseignants de l’enseignement supérieur, la part des femmes est de 63  % ;  cela va de 90 % pour les adjoints administratifs, 85 % pour les secrétaires administratifs, 76% de bibliothécaires à 53 % pour les ingénieurs d’études et 37 % pour les ingénieurs de recherche.
 
@@ -4217,7 +4092,6 @@ Mixité des métiers : Dans le cadre de l’appel à projet 2020, le ministèr
 Développement d’une approche transversale des politiques d’Égalité au sein des établissements de l’enseignement supérieur et de la recherche : engagement du ministère de l’enseignement supérieur, de la recherche et de l’innovation (MESRI), aux côtés du ministère de l’Éducation nationale, de la jeunesse et des sports, dans une démarche de labellisation « Égalité professionnelle entre les femmes  et les hommes » et « diversité ». Pilotée par un comité stratégique co-présidé par les deux ministres, cette démarche valorise, dans un cadre unifié, l’ensemble des actions déployées dans le domaine de l’Égalité femmes-hommes et plus généralement en faveur de la lutte contre toutes les discriminations. La démarche de labellisation concerne pour l’instant un périmètre pilote (administration centrale, académies de Versailles, Rennes et Strasbourg) mais une phase de généralisation aux autres académies est prévue dès septembre 2019. Pour les établissements de l’ESR, leur statut d’établissements publics autonomes implique une démarche propre de candidature, à l’instar de celle de l’INRAE ou de Sciences Po Paris par exemple.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 131 DPT -->
 
 ### AXE 3 : Lutter contre les violences sexistes et sexuelles
 
@@ -4267,7 +4141,6 @@ Projet Horizon 2020 GENDER ACTION : le premier séminaire de partage des bonnes
 [^12]: [12] http://www.enseignementsup-recherche.gouv.fr/pid38153/Égalité-et-lutte-contre-les-discriminations.html
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p132-t150 pages=132 -->
 - **Titre** : ÉVALUATION DES CRÉDITS CONSACRÉS À LA POLITIQUE TRANSVERSALE
@@ -4304,7 +4177,6 @@ A ce jour, le monde de la recherche n’est pas encore paritaire. A la rentrée 
 En 2018, 14 000 doctorants ont été diplômés, dont 44 % de femmes[1]. Au sein des établissements d’enseignement supérieur et de recherche, elles occupent 63 % des postes non-enseignants, dont seulement 38 % des postes d’ingénieurs de recherche. Dans les organismes de recherche, 67 % des postes de direction sont confiés à des hommes, et seulement 10 % des PDG sont des femmes.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 133 DPT -->
 
 La part des femmes varie selon les domaines de recherche. En 2015, dans le domaine des Mathématiques et conception de logiciel, 14 % des chercheurs en entreprise sont des femmes. Dans le domaine des Sciences médicales, elles représentent 61 % de l’effectif des chercheurs.
 
@@ -4343,7 +4215,6 @@ Le Ministère de l’enseignement supérieur, de la recherche et de l’innovati
 - le soutien aux manifestations scientifiques dans le domaine des études de genre ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - le soutien aux associations et réseaux de recherche sur le genre ;
 
@@ -4372,7 +4243,6 @@ En 2019, le ministère de la Culture a été retenu comme expérimentateur[1] po
 [^2]: [2] Vers l’Égalité femmes-hommes – chiffres clés, Enseignement supérieur, recherche et innovation, édition 2020
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 135 DPT -->
 
 [1] Aux côtés du ministère de l’Agriculture et de l’Alimentation, du ministère des Affaires sociales et du ministère de la Cohésion des territoires.
 
@@ -4393,7 +4263,6 @@ Parallèlement, le ministère de la Culture poursuit l’harmonisation et la res
 Début 2020, dix-sept établissements publics placés sous la tutelle du ministère de la Culture ont d’ores et déjà obtenu le Label Diversité délivré par l’AFNOR, et douze d’entre eux ont également obtenu le Label Égalité professionnelle. L’enseignement supérieur Culture, tous domaines et statuts confondus, figure déjà en bonne place dans ce processus de labellisation : le Conservatoire national supérieur de musique et de danse de Paris (CNSMDP), l’École nationale supérieure d’architecture (ENSA) de Saint-Etienne, l’École nationale supérieure d'arts de Paris-Cergy ainsi que deux établissements publics dans lesquels se trouvent des écoles (Théâtre national de Strasbourg et Opéra de Paris) détiennent les deux labels Diversité et Égalité. L’ENSA de Versailles et l’Institut national du patrimoine (INP) ont obtenu le label Diversité. Ce chantier de labellisation, accompagné par un cabinet de conseil, a fait l’objet de 18 660 € de dépenses sur l’année 2020 à ce jour. Les dépenses supplémentaires pourraient être de 45 000 € d’ici la fin de l’année. Ainsi, le chantier d’accompagnement au processus de labellisation sur l’année 2020 pourrait représenter un coût global de 63 660 €.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le ministère de la Culture (administration centrale, ainsi que six direction régionales des affaires culturelles et deux services à compétence nationale) a quant à lui confirmé sa conformité avec les critères de labellisation Égalité et Diversité lors de l’audit à mi-parcours de ses deux labels, à l’été 2019. En 2020, l’ENSA de Versailles et l’INP ont validé l’audit de mi-parcours pour le label Diversité. Du fait de la crise sanitaire de 2020, les audits de mi-parcours pour l’ENSA de Saint-Étienne et de l’École nationale supérieure d'arts de Paris-Cergy sont repoussés à l’automne 2020.
 
@@ -4414,7 +4283,6 @@ De même, un groupe de travail sur l'Égalité dans le jeu vidéo et les expéri
 Le ministère de la Culture s’est doté dès janvier 2017 d’une cellule externe d’écoute et de traitement des discriminations se déroulant sur le lieu d’études et de travail, Allodiscrim. Depuis août 2018, la cellule couvre aussi explicitement les cas de violences et de harcèlement sexuels et sexistes (VHSS), avec un possible suivi psychologique. Cette prestation est identifiée sous le nom d’Allodiscrim-Allosexism et a fait l’objet d’un engagement de dépenses de 50 513,99 € en CP pour 2020. Ces deux dispositifs, qui bénéficient aux 29 000 agents et agentes relevant du ministère et de ses établissements publics sont depuis lors également accessibles aux 37 000 étudiants et étudiantes des établissements d’enseignement supérieur Culture. Des cartes « mémo » comportant le numéro de la cellule ont été adressées à tous les personnels et étudiants des écoles.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 137 DPT -->
 
 Durant la période particulière de la crise sanitaire de 2020, le ministère de la Culture s'est engagé, aux côtés du secrétariat d'État chargé de l'Égalité et du Haut conseil à l'Égalité, envers la recrudescence des violences conjugales et intrafamiliales aggravées par le confinement. Un avenant au marché avec Allodiscrim-Allosexism prévoit ainsi l'extension de sa prestation de conseil et d'accompagnement juridique et psychologique à ces violences, lorsqu'elles sont perçues dans l'environnement professionnel.
 
@@ -4429,7 +4297,6 @@ Il est prévu qu’au deuxième semestre 2020 ou début 2021, les écoles répon
 En matière de communication, deux campagnes ont été menées à destination de l’enseignement supérieur en 2018. Au premier semestre, tout d’abord, une campagne d’affichage à destination des étudiantes et étudiants de l’enseignement supérieur artistique et culturel a été diffusée dans les écoles. Le ministère de la Culture a également travaillé, en partenariat avec le ministère de l'Enseignement supérieur, de la recherche et de l'innovation (MESRI) et dans le cadre d'un groupe de travail avec la Conférence Permanente Égalité Diversité des Universités (CPED) et l'Association nationale des études féministes (ANEF), à la conception d'une campagne de communication qui cible tant la population étudiante que les personnels administratifs et enseignants. Cette campagne a été diffusée à l’occasion de la Journée internationale de lutte contre les violences faites aux femmes du 25 novembre 2018. En 2019, afin de sensibiliser les étudiants et étudiantes au sexisme et stéréotypes de genre, la campagne conçue par une association, intitulée « Archéo-Sexisme », a été diffusée dans plusieurs écoles publiques du patrimoine.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Partenariats institutionnels et associatifs pour coordonner les actions en faveur de l’Égalité dans l'enseignement en général
 
@@ -4450,7 +4317,6 @@ Les travaux menés par le département des études, de la prospective et des sta
 La huitième édition de l’Observatoire de l’Égalité entre les femmes et les hommes du ministère de la Culture a été publiée le 6 mars 2020. Coordonné par le DEPS avec le concours de la mission Diversité-Égalité et de l’ensemble des directions du ministère de la Culture, le rapport livre une photographie chiffrée de la répartition des hommes et des femmes dans les diverses activités et professions de la culture. Les données présentées couvrent l’ensemble des professions et secteurs culturels, tant dans les services du ministère de la Culture qu’au sein de ses opérateurs.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 139 DPT -->
 
 Cette édition 2020 montre la progression de l’Égalité dans les cadres d’emploi, notamment grâce à l’encadrement législatif mis en place en 2012. Cependant, les écarts de rémunération persistent. De même, les femmes ont très peu accès à la production et à la consécration artistique. La feuille de route ministérielle Égalité, présentée annuellement en Comité ministériel Égalité, fixe des objectifs quantifiés précis s’agissant à la fois de la résorption des disparités salariales entre les femmes et les hommes (une enveloppe dédiée de 500 000 € sur cinq ans, soit 100 000 € par an) et de meilleure représentation des femmes à la tête et dans la programmation des institutions de création (arts visuels et spectacle vivant). Le comité a été formé avec le souci d’y intégrer des représentants de l’enseignement supérieur Culture. La non-atteinte des objectifs de progression emportera un « malus » financier appliqué à la subvention versée par le ministère de la Culture à l’institution concernée. Il convient également de mentionner l’entrée en vigueur au 1er janvier 2019 du décret n°2019-15 portant application des dispositions visant à supprimer les écarts de rémunération entre les femmes et les hommes dans l’entreprise et relatives à la lutte contre les violences sexuelles et les agissements sexistes au travail, s’appliquant aux employeurs de droit privé ainsi qu’à leurs salariés et aux personnels de structures publiques employés dans des conditions de droit privé.
 
@@ -4467,7 +4333,6 @@ La délégation à la musique de la Direction générale de la création artisti
 La loi du 30 octobre 2019 ayant constitué le Centre national de la musique (CNM) a inscrit parmi ses missions celle « de favoriser un égal accès des femmes et des hommes aux professions musicales ». Dans la poursuite de cet objectif, un plan d'action en faveur de l’Égalité dans la filière musicale, en cours d'élaboration, se focalise sur la prise en compte de l’Égalité dans l’attribution des aides financières – notamment par l’étude des possibilités de mise en place d'un conditionnement des aides attribuées par le CNM au respect de l'Égalité entre les femmes et les hommes –, sur la mise en valeur du matrimoine musical, sur la sensibilisation des acteur et actrices du secteur à la prévention du harcèlement et des violences sexuelles ou discriminatoires, ainsi que sur les moyens de progresser vers la parité dans la programmation des festivals de musique. Les industries privées des festivals de musique et de la musique enregistrée sont étroitement associées à la réflexion. Le CNM poursuit en cela l'implication sur ces thématiques de la part de son prédécesseur le Centre national de la chanson, des variétés et du jazz (CNV), qui surveillait le critère du genre au sein de ses programmes d'aide ainsi que la place des femmes sur les plateaux artistiques et dans les métiers techniques.  Une étude a été commandée par le CNM et le ministère de la Culture à l’Université Paris 1 Panthéon-Sorbonne, afin d’évaluer la place des femmes dans la programmation des cent principaux festivals de musique.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le groupe de travail sur les musiques actuelles coordonné par le ministère de la Culture a élaboré en 2019 un questionnaire sur la représentation femmes-hommes dans les différentes structures des musiques actuelles (festivals, lieux, équipes artistiques, enseignements artistiques, etc.) qui permettra d’établir un État des lieux plus précis de la place des femmes aux différents échelons de la gouvernance, des équipes administratives et techniques, et parmi les artistes du secteur. Le questionnaire sera distribué aux structures en 2020 et 2021, pour une première analyse des résultats prévue fin 2021.
 
@@ -4486,7 +4351,6 @@ Le ministère de la Culture a mis en place le Conseil national des professions d
 Les trajectoires professionnelles des femmes parmi les photographes et les métiers de la photographie sont mieux connues depuis de récentes initiatives soutenues par le ministère de la Culture : les recherches statistiques de Marie Docher en 2019, l’Observatoire de la mixité dans la photographie par l’association Les Filles de la Photo début 2020, et la recherche par entretiens d’Irène Jonas, financée à hauteur de 3 000€ en CP, sur les obstacles à la reconnaissance des femmes photographes, parue en juin 2020. Par ailleurs, une enquête sur la place des femmes dans ce secteur, réalisée par la délégation à la photographie du ministère de la Culture, sera restituée sous la forme d'un document de sensibilisation à l'occasion de Paris Photo 2020.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 141 DPT -->
 
 - La politique d’Égalité de gestion des ressources humaines promues par le ministère de la Culture
 
@@ -4509,7 +4373,6 @@ Enfin, des groupes de travail spécifiques associent les professionnels de diff�
 - L'extension de la démarche de labellisation Égalité professionnelle et Diversité est poursuivie. Plusieurs établissements publics et services à compétence nationale (SCN) ont émis la volonté d’obtenir ces labels. (Pour les deux labels : Louvre, Centre national du cinéma et de l’image animée, Centre Dramatique National Normandie, Conservatoire national supérieur d'art dramatique, École nationale supérieure de création industrielle. Pour le Label Égalité : Centre des monuments nationaux. Autres établissement ayant émis un intérêt, sans calendrier précis : Versailles, théâtre de l'Odéon, Théâtre National de Bretagne, Comédie Française.) Par ailleurs, tous les établissements publics doivent élaborer un plan d'action avant la fin de l'année 2020, et la mission Diversité-Égalité continuera à les accompagner sur le sujet. Enfin, l’audit de mi-parcours des labels a préconisé une certaine vigilance quant à l’efficacité de la diffusion des processus au sein de certaines équipes territoriales. Avec l’aide du cabinet de conseil qui accompagne le ministère, l'élaboration de plans d'action sera poursuivie dans chaque DRAC et DAC pour mettre en œuvre les principes d’Égalité sur l’ensemble du territoire.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - Le suivi des nominations à la tête et au sein des équipes d'encadrement et pédagogiques des structures labellisées et des écoles de l'ESC est une vigilance quotidienne.
 
@@ -4528,7 +4391,6 @@ Enfin, des groupes de travail spécifiques associent les professionnels de diff�
 - Contribuer au développement de l’enseignement sensible au genre.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 143 DPT -->
 
 ### P142 ENSEIGNEMENT SUPÉRIEUR ET RECHERCHE AGRICOLES
 
@@ -4563,7 +4425,6 @@ Depuis les années 1970, la féminisation des écoles de l’enseignement supér
 Des actions de sensibilisation à l’Égalité femme-homme sont menées par l’ensemble des établissements. Ainsi, l’ENGEES dispose d’un plan d’action relatif à l’Égalité femme-homme depuis 2014, complété depuis environ deux ans par des actions de lutte contre les violences sexistes et sexuelles formalisées dans un plan d’action présenté en conseil d’administration en 2020.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les mesures mises en œuvre sur ce thème particulier sont les suivantes :
 
@@ -4602,7 +4463,6 @@ Ce dispositif comporte des actions de sensibilisation et de formation : la DGAC
 L’année 2021 verra donc la mise en œuvre du plan qui sera diffusé aux cadres, aux interlocuteurs de premier niveau identifiés, ainsi qu’à l’ensemble des agents à travers des premières formations et le lancement d’un vaste de plan de communication.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 145 DPT -->
 
 ### DÉPENSES REALISEES EN FAVEUR DE LA POLITIQUE TRANSVERSALE DE L’ÉGALITÉ
 
@@ -4645,7 +4505,6 @@ En 2018-2019, une étude sociologique sur les concours et formations ENAC a ét�
 Des campagnes d’affichage et des expositions ont été organisées pour sensibiliser les personnels et les étudiantes/étudiants à l’Égalité femmes-hommes et afin de mettre en valeur des femmes dans les filières aéronautiques.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, et conformément à la circulaire de mars 2018, le travail de la cellule de veille contre le sexisme et le harcèlement sexuel s’est poursuivi. Une procédure de signalement des violences sexuelles et sexistes a été formalisée et présentée en CHSCT en novembre 2019.
 
@@ -4680,7 +4539,6 @@ Plus récemment, l’association a été à l’origine de plusieurs actions, no
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 147 DPT -->
 
 ### ÉVALUATION DES CRÉDITS CONSACRES A LA POLITIQUE TRANSVERSALE
 
@@ -4731,7 +4589,6 @@ Insee, Principaux indicateurs sur l’emploi, le chômage et l’activité par D
 Le programme 138 est aussi chargé de lutter contre l’exclusion du marché du travail des publics les plus éloignés de l’emploi par des actions de formation professionnelle adaptées.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ainsi, le ministère des Outre-mer mène une politique ciblée à travers la mise en place de contrats aidés et d’actions de formation qualifiantes outre-mer, notamment en direction des femmes. Certaines formations n’étant pas dispensées dans les territoires d’origine, les jeunes ultramarins qui souhaitent y accéder pour améliorer leur « employabilité » peuvent séjourner en métropole, dans l’Union européenne ou à l’étranger.
 
@@ -4762,7 +4619,6 @@ Le dispositif d’activité partielle, porté jusqu'à présent sur le programme
 Dès les annonces de déconfinement, le Gouvernement a décidé de réformer le dispositif d’activité partielle en deux volets : d’une part, le resserrement progressif de l’activité partielle « de droit commun », d’autre part la création du dispositif d’activité partielle de longue durée (APLD) pour soutenir l’emploi à moyen terme. L’APLD est un dispositif de soutien à l’activité économique qui offre la possibilité à une entreprise - confrontée à une réduction durable de son activité et ayant des perspectives de maintien de son activité - de diminuer l’horaire de travail de ses salariés, et de recevoir pour les heures non travaillées une allocation en contrepartie d’engagements, notamment en matière d’emploi et de formation. L’accès à ce dispositif est conditionné à la signature d’un accord collectif, au niveau de l’entreprise ou de la branche. Pour 2021, il sera financé intégralement dans le cadre de France relance sur la mission «  Plan de relance » (programme 364), de même que la formation des salariés placés en activité partielle (via le FNE-formation).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 149 DPT -->
 
 - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
@@ -4787,7 +4643,6 @@ Un rattrapage est en cours qui devrait permettre de résorber une grande partie 
 En 2019, le renforcement des allègements généraux de cotisations sociales a conduit à supprimer certaines exonérations spécifiques devenues moins favorables que le droit commun. A l’appui de ce nouveau cadre, l’année 2021 voit la consolidation du recentrage de l'une des principales exonérations financées par le programme 103 (l’aide aux créateurs et repreneurs d’entreprise).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### - Poursuivre l'insertion dans l'emploi par le développement de l'alternance tout en assurant l’équilibre financier de France compétences
 
@@ -4808,7 +4663,6 @@ Afin de simplifier et rendre plus transparent le système de l'alternance et de 
 Depuis le 1er janvier 2020, le dispositif emploi franc (EF), initialement déployé dans un cadre expérimental entre le 1er avril 2018 et le 31 décembre 2019, a été généralisé à l’ensemble des quartiers prioritaires de la politique de la ville. Il est en effet démontré qu’à diplôme, âge et parcours équivalents, il est plus difficile d’accéder à un emploi lorsque l’on habite certains quartiers. Ainsi, ce dispositif permet à une entreprise ou une association, quel que soit l’endroit où elle est située sur le territoire national, de bénéficier d’une prime pour l’embauche en contrat à durée indéterminée (à hauteur de 5 000 euros par an sur 3 ans maximum) ou en contrat à durée déterminée de plus de six mois (à hauteur de 2 500 euros par an sur 2 ans maximum) d’un demandeur d’emploi résidant dans un quartier prioritaire de la politique de la ville ciblé dans le champ de l’expérimentation, afin de répondre aux discriminations territoriales. Dans le cadre du plan de relance, afin de favoriser le recrutement de jeunes issus des quartiers politiques de la Ville, le gouvernement a décidé de renforcer le dispositif via le déploiement des emplois francs+, avec un montant de prime supérieur la première année du contrat correspondant à un cumul partiel avec l’aide à l’embauche des jeunes  (AEJ). Ainsi, entre le 1er octobre 2020 et le 31 janvier 2021, le montant alloué à un EF sera porté à 5 500 € la première année pour un CDD d’un an au lieu de 2 500 € et le montant alloué au CDI sera de 7 000 € la première année pour un CDI au lieu de 5 000 €. Le surcoût de ce dispositif « emplois francs + » sera financé sur la mission « Plan de relance » (programme 364).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 151 DPT -->
 
 ### P111 AMÉLIORATION DE LA QUALITÉ DE L'EMPLOI ET DES RELATIONS DU TRAVAIL
 
@@ -4843,7 +4697,6 @@ En parallèle, le groupe de travail mis en place en 2019 avec les éditeurs de l
 Le coût du dispositif relatif à l’accompagnement des entreprises pour la mise en place de l’Index de l’Égalité femmes-hommes, lancé en fin d’année 2019 et qui doit se prolonger sur toute l’année 2020, s’élève à 1,8 M€ en AE et CP. Au 30 juin 2020, plus de 700 entreprises avaient été formées et plus de 1400 s’étaient inscrites au MOOC.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, les DIRECCTE jouent pleinement leur rôle d’appui, de conseil mais aussi de contrôle et de sanction, pour accompagner les entreprises dans cette démarche qui constitue une priorité du gouvernement.
 
@@ -4878,7 +4731,6 @@ Un dispositif complet d’accompagnement des entreprises a par ailleurs été mi
 Par ailleurs, des outils d’accompagnement à destination des petites et moyennes entreprises ont été spécifiquement prévus afin de les aider dans le calcul et la déclaration de leur Index, ainsi que dans l’élaboration de mesures correctives. Plus de 120 référents « Égalité professionnelle » ont ainsi été nommés dans chaque DIRECCTE et des réunions d’information ont été organisées afin de répondre aux questions des entreprises concernant le calcul de l’Index et la définition, le cas échéant, de mesures de correction. Ont également été mis en place des ateliers en présentiel et des classes virtuelles ainsi qu’un module d’auto-formation en ligne afin d’accompagner les entreprises dans le calcul de leur Index et la définition de mesures de correction le cas échéant. Par ailleurs, une vingtaine de chef de petites et moyennes entreprises ont été nommés ambassadeurs de l’Égalité professionnelle afin de porter le sujet de l’Égalité professionnelle auprès de leurs pairs et de diffuser des bonnes pratiques en la matière. Enfin, une assistance téléphonique a été mise en place afin de permettre aux chefs d’entreprises et aux personnels chargés de calculer l’Index de poser des questions sur le calcul ou la déclaration de l’Index.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 153 DPT -->
 
 Les problématiques liées à l’Égalité professionnelle et salariale sont par ailleurs régulièrement abordées lors des réunions d’information et de formation des présidents des commissions mixtes paritaires.
 
@@ -4901,7 +4753,6 @@ Le programme 131 « Création » vise à assurer la diversité et le renouvell
 L’action du ministère de la Culture en matière de soutien à la création repose sur une offre publique aux modalités variées, dans le cadre d’une intervention directe, déléguée, autonome ou partenariale. Le périmètre budgétaire du programme « Création » couvre les interventions du ministère dans les champs du spectacle vivant (action 1) et des arts visuels (action 2).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -4924,7 +4775,6 @@ Si la présence des femmes dans les programmations artistiques du spectacle viva
 Dans les arts plastiques, les acquisitions d’œuvres de femmes réalisées par les fonds régionaux d’art contemporain sont en nette progression en 2018 (58 %, contre 40 % en 2017). La part des artistes femmes exposées dans les fonds régionaux a également fluctué sur la même période : elle représente un quart des œuvres en 2017 contre un tiers en 2016. La série est stable pour les centres d’art, autour d’un tiers de femmes exposées. L’observation de quelques grandes expositions au cours de la période 2013-2018 montre que la parité est atteinte parmi les commissaires de ces expositions.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 155 DPT -->
 
 ### Expérimentation du « budget intégrant l’Égalité »
 
@@ -4951,7 +4801,6 @@ Les principaux axes de cette feuille de route sont les suivants :
 Les inÉgalités constatées dans les pratiques artistiques amateur et dans l’accès aux métiers du domaine artistique sont en effet généralement construites dès l’enfance. Certains instruments, certaines esthétiques, certains métiers sont très genrés : la direction d’orchestre, la composition musicale, les techniques du spectacle ainsi que le jazz et les musiques actuelles dans leur ensemble comportent bien davantage d’hommes, et si les femmes sont présentes, c’est surtout dans la danse ou le chant. Une action très en amont contre les stéréotypes dans l'enseignement artistique initial notamment musical est indispensable.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Elle s’appuie sur les initiatives du Mouvement HF. Plus en aval, le ministère fait partie de groupes de travail réunissant les associations (Syndicat national du spectacle musical et de variété (PRODISS), Fédération des lieux de musiques actuelles (FEDELIMA), Association française des orchestres (AFO), Forces musicales, Grands formats…) et les institutions culturelles de l’univers de la musique, à l’initiative du Centre national de la chanson, des variétés et du jazz (CNV) et de la Direction générale de la création artistique. Le ministère de la Culture soutient dans ce cadre les actions menées par la FEDELIMA. Un programme de mentorat est mis en œuvre par la Fédération, sur un an à partir du printemps 2019 via 12 binômes féminins répartis sur 4 principales fonctions (direction, programmation, métiers techniques, musiciennes). La FEDELIMA prévoit également différents temps de sensibilisation et de formation mais aussi la production de ressources sur l’Égalité femmes-hommes dans les musiques actuelles et notamment d’une plateforme en ligne.
 
@@ -4970,7 +4819,6 @@ Un travail spécifique est mené par ailleurs sur les directions musicales d’o
 Des données chiffrées complémentaires sont en cours de recueil, en mobilisant l’Association française des orchestres : le nombre de concerts dirigés par des femmes, et au sein de ce chiffre ; le nombre de concerts dirigés par des femmes françaises ou formées en France ; le nombre de femmes dans les candidatures à la direction musicale des orchestres ; la composition des jurys des recrutements selon le genre. Le nombre de jeunes filles formées à la direction d’orchestre dans les conservatoires et les établissements d’enseignement supérieur est analysé sur 10 ans, de même que la répartition femmes-hommes des personnes qui enseignent et interviennent dans ces cursus.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 157 DPT -->
 
 - Mobiliser pleinement les établissements d’enseignement supérieur sur l’Égalité
 
@@ -4983,7 +4831,6 @@ La démarche se traduira également dans le développement des données sexuées
 #### Part des femmes dirigeant des institutions labellisées du programme 131
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 #### Part des femmes dirigeant des établissements publics nationaux sous tutelle du programme 131, 2016-2020
 
@@ -4992,7 +4839,6 @@ Erratum : dans la première colonne, le 'sous-total spectacle vivant' est bien d
 #### Part des femmes dirigeant des institutions labellisées selon le budget de l’établissement du programme 131
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 159 DPT -->
 
 #### Aides à la création artistique accordées par le ministère, 2018
 
@@ -5012,7 +4858,6 @@ Erratum : dans la première colonne, le 'sous-total spectacle vivant' est bien d
 Les crédits mobilisés dans le cadre de la politique transversale portent sur des subventions à des associations agissant dans le domaine de l’économie sociale et solidaire, et qui s’inscrivent dans une dynamique d’Égalité entre les femmes et les hommes. Le Commissariat général au développement durable (CGDD) finance également une action relative au data au féminin, qui doit développer les métiers de data scientists.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5037,7 +4882,6 @@ Le CGDD a été désigné en 2019 lauréat du fonds pour l’Égalité professio
 Le budget estimé est de 47k € sur 2019 et 2020. Le CGDD a fait appel à la société Humanroads pour constituer ce vivier de femmes dans les métiers du numérique (Détection de parcours d'ambassadrices ayant réalisé une mobilité vers le numérique, mise à disposition d'un GPS regroupant des parcours de femmes dans le numérique) et à l’association Alsace Digitale dont le but est de promouvoir la révolution numérique en région Alsace, pour travailler sur un programme d’acculturation aux métiers de la DATA (identification et mise en relation avec des "rôles modèles" féminin de la DATA (responsables/programmeuses, développeuses et data scientists), co-conception d'un prototype d'apprentissage à distances de sensibilisation autour de la culture de la donnée avec les partenaires désignés par le CGDD).
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 161 DPT -->
 
 En 2019, le CGDD a en outre mené les actions suivantes :
 
@@ -5066,7 +4910,6 @@ Ainsi, un premier État des lieux de l'Égalité femmes-hommes dans l'ESS a ét�
 Enfin, le HCESSIS a conclu en 2019 avec le ministère de l’Europe et des affaires étrangères une convention ayant pour objectif de participer au financement d’une étude de faisabilité d’un contrat à impact de développement sur le thème de l’hygiène menstruelle des jeunes filles en Afrique subsaharienne. Des études révèlent en effet, que la diffusion de bonnes pratiques en matière de gestion d’hygiène menstruelle a un impact positif sur l’Éducation, la santé et l’Égalité entre les sexes. Cofinancée par l’AFD, le MEAE et le Haut-Commissariat à l’ESS et à l’Innovation Sociale, et pilotée par Kois Invest, une première phase d’étude s’est déroulée sur le premier semestre 2019. Elle a permis de confirmer l’utilité et la faisabilité d’une telle initiative. En effet, l’hygiène menstruelle est un sujet encore tabou mais essentiel à traiter pour encourager l’autonomisation des femmes puisqu’elle impacte leur santé, leur scolarisation et leur participation à la vie sociale. Les résultats de cette étude et l’organisation du sommet du G7 ont permis à la France de promouvoir sur la scène internationale le potentiel des contrats à impact social (CIS) et des contrats à impact de développement (CID) dans le domaine de la santé et du développement humain. L’initiative a été mentionnée par le Président de la République française et dans deux documents officiels du G7 en 2019 : la déclaration des ministres du Développement et le Plan d’action du Partenariat pour le Sahel.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p162-t268 pages=162 -->
 - **Titre** : P148 FONCTION PUBLIQUE
@@ -5099,7 +4942,6 @@ S’agissant de l’action 3 « appui et innovation RH », le programme 148 co
 [^1]: [1] https://www.agenda-2030.fr/actualites/oddyssee-vers-2030-special-journee-internationale-des-droits-des-femmes-305
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 163 DPT -->
 
 Une politique volontariste en faveur de l’Égalité professionnelle entre les femmes et les hommes est ainsi conduite depuis plusieurs années dans les trois versants de la fonction publique. L’accord relatif à l’Égalité professionnelle entre les femmes et les hommes dans la fonction publique conclu en 2018 prévoit ainsi, au sein de l’État (programme 148), la réservation de 1 000 places supplémentaires en crèche d’ici à 2021.
 
@@ -5128,7 +4970,6 @@ L’axe 1 est issu de la volonté du Gouvernement et des signataires de l’acco
 L’axe 2 témoigne du renforcement des actions prévues et déjà mises en œuvre dans le cadre du protocole d’accord du 8 mars 2013 relatives à l’Égalité professionnelle dans les parcours professionnels, afin de développer la mixité des métiers et de favoriser l’égal accès à tous les emplois, y compris aux emplois d’encadrement et d’étendre le dispositif des nominations équilibrées. L’égal accès concerne toutes les étapes du parcours professionnel (préparation aux concours, recrutements, formations, promotions et mutations), quel que soit le versant de la fonction publique et quel que soit le statut des agents.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’axe 3 vise à développer de nouvelles action en faveur de l’Égalité salariale par le biais du déploiement d’une méthodologie commune aux trois versants de la fonction publique d’identification des écarts de rémunération et l’intégration dans les plans d’action « Égalité professionnelle » de mesures de résorption des écarts de rémunération lorsque ceux-ci sont constatés. Les employeurs publics devront également garantir le respect de l’Égalité entre les femmes et les hommes dans les procédures d’avancement, renforcer la transparence des éléments de rémunération et neutraliser l’impact des congés familiaux sur la rémunération et les déroulements de carrière.
 
@@ -5153,7 +4994,6 @@ Ont ainsi déjà été soumis au comité de suivi les mesures suivantes de mise 
 En outre, la loi de transformation de la fonction publique adoptée par le Parlement le 23 juillet 2019 comporte un titre spécifique relatif au renforcement de l’Égalité professionnelle (Titre V) dans lequel le gouvernement a inséré des dispositions de mise en œuvre de l’accord majoritaire du 30 novembre 2018[4]. De nombreux décrets d’application d’articles issu de la loi TFP, ont déjà été pris. Les plus emblématiques sont : le décret n°2020-528 du 4 mai 2020 définissant les modalités d'élaboration et de mise en œuvre des plans d'action relatifs à l'Égalité professionnelle dans la fonction publique, et le décret n° 2020-256 du 13 mars 2020 relatif au dispositif de signalement des actes de violence, de discrimination, de harcèlement et d'agissements sexistes dans la fonction publique. De plus, un décret et un arrêté ont été pris sur l’action 1.6 « Responsabiliser l’encadrement sur l’Égalité professionnelle ». Par ailleurs, le décret n°2019-1561 du 30 décembre 2019 a élargi le champ du dispositif des nominations équilibrées. Deux décrets ont également été pris pour modifier les dispositions relatives au congé parental, ainsi qu’aux conditions d’aménagement du temps partiel annualisé. Le décret n° 2019-1265 du 29 novembre 2019 permet de garantir le respect de l’Égalité entre les femmes et les hommes dans les procédures d’avancement au travers des lignes directrices de gestion. Enfin, la question de l’articulation de la vie professionnelle et la vie personnelle a été traitée par des décrets (congés parental, compte épargne temps, télétravail) et se poursuivra notamment par celui relatif aux autorisations spéciales d’absence.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 165 DPT -->
 
 Le rapport annuel sur l’Égalité, issu du décret n°2013-1313 du 27 décembre 2013, fut un des éléments permettant de suivre l’impact de la mise en œuvre de l’accord du 8 mars 2013 et il en sera de même pour le suivi de l’accord du 30 novembre 2018. Il contient une sélection de données statistiques concernant l’Égalité femmes-hommes et une présentation des mesures mises en œuvre pour assurer l’Égalité professionnelle entre les femmes et les hommes. Sur la base d’indicateurs communs aux trois versants de la fonction publique, il présente la situation respective des femmes et des hommes en matière de recrutement, de formation et de promotions professionnelles, de conditions de travail, de rémunération, de pensions et d’articulation entre l’activité professionnelle et la vie personnelle.
 
@@ -5168,7 +5008,6 @@ En 2020, 29 collectivités publiques ont également obtenu et conservé le Label
 En outre, 37 collectivités publiques ont également obtenu et conservé le Label Diversité : 4 ministères (les ministères économiques et financiers en 2010, les ministères sociaux en 2012, le ministère de la Culture en 2017, le ministère de l’Intérieur en 2018), 17 établissements publics sous tutelle du ministère de la Culture, le Conseil supérieur de l’audiovisuel, 6 grandes collectivités (ville de Paris, ville de Lyon, Bordeaux Ville/CCAS/Métropole, Nantes Ville et Métropole, Dijon Ville/CCAS/Dijon Métropole, le Conseil départemental de Seine-Saint-Denis), une ville de 3000 habitants menant une démarche conjointe et mutualisée avec deux centres hospitaliers de la ville, le Conseil d’État, deux établissements publics de santé, une Agence régionale de santé, un établissement public à caractère scientifique et technologique : l’INRAE, l'École de Management de Strasbourg, ainsi que l’Institut national de recherche en agriculture, alimentation et environnement.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### L’Égalité femmes-hommes dans l’encadrement supérieur et dirigeant de la fonction publique
 
@@ -5187,7 +5026,6 @@ Dans la fonction publique de l’État, le taux global de primo-nominations fém
 La loi n° 2019-828 du 6 août 2019 de transformation de la fonction publique a élargi le périmètre d’action du dispositif dans son article 82. Elle prévoit ainsi l’extension de ce dispositif aux emplois de directions d’établissements publics de l’État, aux collectivités et EPCI de plus de 40 000 habitants et au centre national de la fonction publique territoriale (CNFPT). Enfin, la loi dispense de pénalité financière les employeurs publics qui n’ont pas respecté l’objectif de 40% pour les primo-nominations au cours de l’année écoulée, dès lors que les emplois concernés par le dispositif sont occupés à 40% au moins par des personnes de chaque sexe.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 167 DPT -->
 
 ### L’ÉGALITÉ PROFESSIONNELLE AU CŒUR DE LA PROFESSIONNALISATION DU RECRUTEMENT
 
@@ -5206,7 +5044,6 @@ Des instructions en matière de composition des jurys et de formation de leurs m
 Pour faciliter l’application de l’ensemble des dispositions relatives à la composition équilibrée et à la présidence alternée des jurys, la loi de transformation de la fonction publique, adoptée par le Parlement le 23 juillet 2019, procède à plusieurs mesures de simplification. De manière à les rendre plus lisibles, ces dispositions sont insérées au sein du titre Ier du Statut général des fonctionnaires (loi n° 83-634 du 13 juillet 1983 [5]). En outre, l’ensemble des procédures de recrutement, d’avancement ou de promotion interne concernées par ces règles sont énumérées. Enfin, pour favoriser une application de la présidence alternée qui soit compatible avec la mission des présidentes et présidents de jury de coordonner une équipe dans un esprit de transmission d’une culture professionnelle, l’alternance pourra s’effectuer au maximum à l’issue de quatre sessions consécutives, plutôt qu’à chaque renouvellement.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Par ailleurs, afin de mieux reconnaître les talents acquis en dehors de la fonction publique, le recrutement par la voie des troisièmes concours est désormais ouvert, quelle que soit la nature de l’expérience professionnelle acquise, en application de la loi précitée du 27 janvier 2017 relative à l’Égalité et à la citoyenneté. La faculté de recourir par la voie des troisièmes concours est progressivement étendue. Il en va ainsi notamment pour le recrutement dans les corps de catégorie C de la fonction publique de l’État depuis le décret n° 2019-491 du 21 mai 2019 instituant un troisième concours d'accès à certains corps de catégorie C de la fonction publique de l'État et portant diverses dispositions relatives au recrutement des adjoints techniques des administrations de l'État. Cette ouverture sera poursuivie pour faciliter le recrutement de candidats dotés d’une expérience professionnelle dans le secteur privé, associatif, en qualité d’élu ou de représentant syndical dans les corps de catégorie A et B de la fonction publique de l’État.
 
@@ -5229,12 +5066,10 @@ Le taux de féminisation du recrutement dans les IRA, toutes voies confondues, �
 Lors de la session de printemps 2020 (écrits en juin et oraux en juillet 2020), le taux de féminisation s’établit à 54 %, dont 52 % des lauréats du concours externe – elles représentaient 60 % des présents.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 169 DPT -->
 
 La promotion 2020-2021 de l’ENA est composée à 34,6 % de femmes (27 femmes sur 78) (concours externe :  30% de femmes ; concours interne :  37,5% de femmes ; 3e concours :  62,5% de femmes). Ce taux de féminisation des admis est supérieur au taux de féminisation des inscriptions, toutefois il s’en rapproche (concours externe : 37,63 % ; concours interne : 37 % ; 3e concours : 39,16 %) : en 2019, pour les concours interne et 3ème concours, le taux de candidates admises est supérieur à leur taux de présence. En raison de l’attention particulière portée à la féminisation du recrutement, l’École poursuit ses engagements en veillant à la formation de tous les membres de jurys et en intégrant la dimension « diversité » au sein des conventions signées avec les centres de préparation. Par ailleurs, en cours de scolarité, les situations individuelles et familiales sont tout particulièrement prises en compte, qu’il s’agisse des affectations en stage ou de la poursuite de la scolarité pour les élèves enceintes.Par ailleurs, dans le cadre des dispositions du statut général visant à concourir à une représentation équilibrée des femmes et des hommes dans les jurys et comités de sélection, la DGAFP attache une importance toute particulière à la composition des jurys des IRA. Lors de la dernière session des concours, celle de printemps 2020, celles-ci représentaient 45 % des membres de jury nommés par le ministre en charge de la fonction publique pour les épreuves orales de cette même session, soit une proportion bien supérieure à la proportion minimale de 40 % prévue à l’article 16 ter de la loi n° 83-634 du 13 juillet 1983.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Source : Service du recrutement et des évaluations de l'ENA Nb : attention le « global promo » est calculé sur les 3 concours historiques (externe, interne et 3ème concours) sur la base des 80 admis et non 83 places ouvertes. Pour mémoire, pour le concours externe spécial (docteurs) en 2019 : inscrits : 24%, admissibles : 8,33% et admis : 0
 
@@ -5264,7 +5099,6 @@ Enfin, le bénéfice de l’action sociale interministérielle a été ouvert au
 En 2019, 57 086 dossiers ont été validés avec une aide moyenne de 509 euros.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 171 DPT -->
 
 La politique de réservation de places en crèches permet aux agents de bénéficier prioritairement de places dans les établissements d’accueil de jeunes enfants (EAJE). Dans un contexte marqué par le déséquilibre entre l’offre de places disponibles et la demande des parents, cette prestation facilite l’accès à ce mode de garde plébiscité. En outre, elle aide les familles en limitant leur participation financière puisque ce mode de garde est le moins coûteux, en dehors de la garde au sein de la famille. En 2018, plus de 3 200 places ont été financées, soit une augmentation du nombre de places de près de 40 % depuis 2013. L’accord relatif à l’Égalité professionnelle entre les femmes et les hommes dans la fonction publique conclu en 2018 prévoit la réservation de 1000 places supplémentaires d’ici à 2021, dont 340 réservées en 2019, 450 réservées en 2020. Par ailleurs, des mesures ont été prises pour rééquilibrer l’offre sur le territoire en affectant prioritairement des places dans les départements non pourvus.
 
@@ -5301,7 +5135,6 @@ Les crédits mis en œuvre sur le programme santé recouvrent globalement :
 [^5]: [5] Articles 16 ter et 16 quater de la loi n° 83-634 du 13 juillet 1983 portant droits et obligations des fonctionnaires.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5346,7 +5179,6 @@ La loi de de financement de la sécurité sociale pour 2016 a étendu la gratuit
 Depuis le 10 décembre 2018, les préservatifs font l’objet d’une prise en charge par l’Assurance maladie qui concerne les femmes comme les hommes. La délivrance s’effectue en officine de pharmacie sur présentation d’une prescription d’un médecin ou d’une sage-femme.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 173 DPT -->
 
 La stratégie nationale de santé sexuelle 2017-2030 et sa feuille de route 2018-2020 mettent notamment l’accent sur le renforcement de l’Éducation en direction des jeunes et sur l’amélioration de la santé reproductive. Pour ce dernier point, il s’agit de garantir la possibilité pour les personnes de choisir de concevoir des enfants si elles le souhaitent et quand elles le désirent dans le cadre d’une sexualité satisfaisante, responsable et sûre.
 
@@ -5385,7 +5217,6 @@ Des premières mesures pour conforter l’accès à l’IVG en France ont été 
 Tous les services et opérateurs du programme 204 sont concernés.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### P230 VIE DE L'ÉLÈVE
 
@@ -5414,7 +5245,6 @@ La lutte contre les stéréotypes qui alimentent les violences faites aux femmes
 - la politique de soutien aux associations complémentaires de l’enseignement public, par des subventions et la délivrance d’agréments nationaux et/ou académiques. Des subventions ont été accordées, au niveau national, à des associations spécialisées sur l’Égalité entre les filles et les garçons et la prévention du sexisme. S’y ajoutent une part des moyens accordés aux grandes associations généralistes, dont l’une des priorités d’intervention, fixée par le ministère, est celle de l’Égalité entre les filles et les garçons.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 175 DPT -->
 
 <!-- tableau id=p175-t152 pages=175 -->
 - **Titre** : P101 ACCÈS AU DROIT ET À LA JUSTICE
@@ -5465,7 +5295,6 @@ L’aide juridictionnelle se traduit par la prise en charge par l’État de tou
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’accès à la connaissance de ses droits, élément fondamental du pacte social, est mis en œuvre par les 101 conseils départementaux de l’accès au droit (CDAD), qui ont mis en place 1 748 lieux d’accès au droit, situés au plus près des populations démunies (quartiers prioritaires, centres d’hébergement d’urgence, etc.) et proposant une offre qui peut être généraliste ou à destination de publics spécifiques (jeunes, personnes âgées, étrangers, détenus, femmes victimes de violences conjugales, etc.). Le programme d’action des CDAD est harmonisé avec l’action des 147 maisons de justice et du droit (MJD), qui sont des établissements judiciaires. Le ministère de la justice est un des neuf opérateurs du réseau France Services, constitué pour offrir une offre de proximité et de qualité à tous les usagers du service public. L’implantation de lieux d’accès au droit au sein même des espaces France Services est préconisée  ; dans le cas contraire, un partenariat renforcé doit être mis en place.
 
@@ -5486,7 +5315,6 @@ Ainsi, à la suite du Grenelle de la lutte contre les violences conjugales, la l
 Afin de poursuivre la réflexion menée lors du Grenelle et de mettre en œuvre les mesures préconisées qui sont consacrées dans le plan gouvernemental de lutte contre les violences annoncé le 25 novembre 2019 par le Premier ministre, la haute fonctionnaire à l’Égalité Femmes-Hommes au sein du ministère de la justice pilote des groupes de travail comme celui consacré à la protection de la victime et à l’organisation de la vie familiale. Dans ce cadre, le service de l’accès au droit et à la justice et de l’aide aux victimes, organisme du secrétariat général du ministère de la justice, travaille, en liaison avec la déléguée interministérielle à l’aide aux victimes (DIAV) et la mission interministérielle pour la protection des femmes contre les violences et la lutte contre la traite des êtres humains (MIPROF), à la mise en place d’astreintes de nuit et de week-end afin de prendre en charge de façon immédiate les victimes de violences au sein du couple et cela aux heures où la majeure partie des structures de droit commun sont fermées.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 177 DPT -->
 
 ### 2 – Soutien apporté aux femmes victimes par des associations d’aide aux victimes
 
@@ -5523,7 +5351,6 @@ Parmi les actions développées en la matière, les plus significatives ont trai
 - au repérage, le plus précoce possible, des situations de violences conjugales et à l’accompagnement des victimes n’ayant pas déposé plainte. Des associations contactent parfois les victimes qui ont signalé leur situation au 17 – Police Secours ;
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 - à la mise en place de groupes de paroles pour les femmes victimes, et de dispositifs de prise en charge pour les enfants témoins de violences conjugales (écoute psychologique et accompagnement socio-éducatif sous forme d'ateliers, etc.) ;
 
@@ -5554,7 +5381,6 @@ Particulièrement adapté à la situation des victimes de violences conjugales, 
 En tant que processus de construction ou reconstruction des liens familiaux, la médiation familiale est un outil de prévention des violences conjugales puisque son objectif est de renouer la communication au sein des couples. L’article 5 de la loi n° 2019-1480 du 28 décembre 2019 visant à agir contre les violences conjugales et modifiant, l’article 373-2-10 du code civil a exclu le recours à la médiation familiale dès que des violences sont alléguées par un parent.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 179 DPT -->
 
 En 2019, le ministère de la justice a subventionné 217 associations de médiation familiale, dont 98 géraient également un espace de rencontre.
 
@@ -5589,7 +5415,6 @@ Le programme 107 « Administration pénitentiaire » est l’un des six programm
 Sous l'autorité du garde des Sceaux, ministre de la Justice, et avec le concours des autres services de l'État, des collectivités territoriales, des associations et d'autres personnes publiques ou privées, la Direction de l'administration pénitentiaire assure le service public pénitentiaire ; à ce titre, elle participe à l'exécution des décisions pénales, elle contribue à l'insertion ou à la réinsertion des personnes qui lui sont confiées par l'autorité judiciaire, à la prévention de la récidive et à la sécurité publique dans le respect des intérêts de la société, des droits des victimes et des droits des personnes détenues.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Elle est l'une des cinq directions du ministère de la Justice. En 2020, le budget annuel s'élève à 4 milliards d'euros, dont près de 1,3 milliard de crédits hors titre 2 regroupés au sein du P107 et  de deux comptes de commerce  - CC909 « régie Industrielle des Établissements Pénitentiaires (RIEP) »  et CC912 - « cantine et travail des détenus dans le cadre pénitentiaire». Le plafond d’autorisation d’emplois inscrit au titre de l’exercice 2020 est de 42 461 agents.
 
@@ -5610,7 +5435,6 @@ Dans l’exercice de ses missions, l’administration pénitentiaire participe �
 - Dans le cadre des mesures d’urgence annoncées le 3 septembre 2019 lors du « Grenelle de lutte contre les violences conjugales », le ministère de la justice s’est engagé à mettre en place un dispositif de bracelet antirapprochement (BAR) permettant de déterminer en temps réel la position du porteur du bracelet par rapport à celle de la personne protégée, à l’aide de dispositifs de géolocalisation remis à chacun. Dès que le porteur s’approche à une distance déterminée de la personne protégée, le système génère un signal qui va déclencher, de la part d’agents de surveillance au sein de pôles dédiés :
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 181 DPT -->
 
 - envers le porteur, une injonction de s’éloigner de la personne protégée qui, en cas de refus, sera suivie d’une demande d’intervention des forces de l’ordre ;
 
@@ -5643,7 +5467,6 @@ La loi n°2006-399 du 4 avril 2006 renforçant la prévention et la répression 
 La loi n°2010-769 du 9 juillet 2010 relative aux violences faites spécifiquement aux femmes, aux violences au sein des couples et aux incidences de ces dernières sur les enfants a créé un délit de harcèlement au sein du couple, consacré la jurisprudence de la Cour de cassation qui assimile les violences psychologiques aux violences physiques et prévu une répression aggravée des violences conjugales habituelles. Elle a en outre, supprimé la présomption de consentement des époux à l’acte sexuel.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L'article 6 de la loi du 9 juillet 2010 a par ailleurs inséré un article 142-12-1 dans le code de procédure pénale et un article 136-36-12 dans le code pénal afin d'élargir la possibilité de placer sous surveillance électronique mobile, d'une part, la personne mise en examen placée en assignation en résidence et, d'autre part, la personne condamnée à une peine de suivi socio-judiciaire.
 
@@ -5670,7 +5493,6 @@ Une fiche FOCUS, présentant le cadre juridique et les modalités de mise en œu
 Outre ces dispositions, la loi du 4 août 2014 a généralisé le dispositif de téléprotection pour les personnes en situation de grave danger (TGD). L’article 41-3-1 du code de procédure pénale permet au procureur de la République, en cas de grave danger menaçant une victime de violences dans le cadre conjugal, d’attribuer à cette dernière, pour une durée de six mois renouvelable, et si elle y consent expressément, un dispositif de téléprotection lui permettant d’alerter les forces de l’ordre en cas de danger. Tous les tribunaux de grande instance sont dotés d’au moins deux appareils.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 183 DPT -->
 
 De nombreux documents pratiques destinés à accompagner la mise en œuvre du dispositif ont été diffusés à l’ensemble des partenaires concernés, notamment le « Guide TGD », qui rappelle le cadre juridique applicable et précise les modalités d’affectation et de suivi du dispositif de téléprotection, ainsi que le traitement des alertes.
 
@@ -5695,7 +5517,6 @@ La loi du 3 août 2018 relative à la lutte contre les violences sexuelles et se
 La loi du 23 mars 2019 de réforme pour la justice a permis la plainte en ligne pour les victimes de violence, étendu les possibilités de placement sous surveillance électronique mobile des condamnés pour violences conjugales, permis l’éviction de l’auteur de violences conjugales du domicile conjugal dans le cadre des alternatives aux poursuites, prévu l’inscription au Fichier des personnes recherchées (FPR) des ordonnances de protection et créé une cour criminelle départementale en première instance, pour trois ans, à titre expérimental pour limiter le recours aux correctionnalisations.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 La loi du 28 décembre 2019 de lutte contre les violences au sein de la famille a élargi les conditions d’octroi du téléphone grave danger, y compris hors interdiction judiciaire de contact entre la victime et l’auteur de violences et a généralisé le bracelet anti-rapprochement à tous les stades de la procédure pénale et dans l’ordonnance de protection prononcée par le juge aux affaires familiales. Ce dispositif permet grâce à un double dispositif mobile équipant la victime et l’auteur et permettant leur géolocalisation, d’éviter tout rapprochement dans le cadre d’une zone d’exclusion déterminée par le juge.
 
@@ -5718,7 +5539,6 @@ Le guide recommande de confier l’ensemble du contentieux des violences au sein
 \6. La circulaire du 9 mai 2019 relative à l’amélioration du traitement judiciaire des violences conjugales et la protection des victimes souligne la nécessité d’assurer une prise en charge globale de la victime, et préconise le recours accru aux dispositifs de protection que sont l’éviction de l’auteur des violences du domicile conjugal en généralisant les dispositifs d’hébergement d’urgence, le TGD ou encore l’ordonnance de protection. Elle préconise de porter une attention particulière aux enfants exposés aux violences conjugales, dès le stade de l’enquête et tout au long de la procédure, Enfin elle insiste sur le traitement prioritaire de ces dossiers au stade de l’exécution des peines afin de permettre une prise en charge rapide et continue des condamnés pour violences conjugales, notamment à l’issue d’une période d’incarcération.
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 185 DPT -->
 
 Dans le prolongement des années précédentes, la forte implication des procureurs dans la lutte contre les violences conjugales se traduit par une volonté de maintenir le principe d’une réponse pénale rapide et systématique dès la première infraction, de pérenniser les dispositifs déjà existants et d’améliorer l’accompagnement des victimes. La politique pénale des parquets en la matière s’articule ainsi autour de trois axes essentiels  : prévenir et détecter les situations de violences, poursuivre et réadapter les auteurs d’infractions, accompagner et protéger les victimes. Cette politique pénale volontariste a permis de constater une libération de la parole des victimes et un meilleur dépistage des situations de violences, ce qui s’est notamment traduit par une augmentation du nombre d’infractions constatées. Conformément aux directives fixées par le ministère de la justice, les parquets veillent à mettre en œuvre, aux différents stades de la procédure, l’éviction du conjoint violent, lorsqu’elle paraît nécessaire.
 
@@ -5766,7 +5586,6 @@ Le nombre de condamnations (y compris compositions pénales) prononcées pour de
 Le taux de récidive légale est stable de 2013 à 2016, compris entre 13,6% et 13,9%. Il atteint 15% en 2018.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### La lutte contre les préjugés sexistes
 
@@ -5802,7 +5621,6 @@ Elle a également étendu la définition du harcèlement sexuel aux propos ou co
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 187 DPT -->
 
 ### La lutte contre la prostitution et le proxénétisme
 
@@ -5839,7 +5657,6 @@ Une circulaire du 18 avril 2016 est venue préciser ces dispositions nouvelles.
 Enfin, la loi du 3 juin 2016 a permis de faciliter l’utilisation des techniques spéciales d’enquête en matière de proxénétisme, notamment s’agissant des perquisitions (art 706-89 et suivants du code de procédure pénale) et de l’interception des communications électroniques (article 706-95 et suivant et 706-95-20 du même code.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p188-t126 pages=188 -->
 | Condamnations | 2013 | 2014 | 2015 | 2016 | 2017 | 2018* |
@@ -5876,7 +5693,6 @@ La loi du 3 juin 2016 a permis d’élargir à certains témoins des infractions
 Cette loi a également permis de faciliter l’utilisation des techniques spéciales d’enquête en matière de traite des êtres humains, notamment s’agissant des perquisitions (art 706-89 et suivants du code de procédure pénale) et de l’interception des communications électroniques (article 706-95 et suivant et 706-95-20 du même code).
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 189 DPT -->
 
 Enfin, la loi du 23 mars 2019 a mis en place, à titre expérimental, pour trois ans, une cour criminelle départementale de première instance composée de 5 magistrats professionnels, afin de limiter le recours aux correctionnalisations. Elle a par ailleurs doté le parquet de Paris d’une nouvelle compétence en matière de très grande criminalité à l’échelle nationale (JUNALCO).
 
@@ -5907,7 +5723,6 @@ Enfin, la DACG a été étroitement associée à l’élaboration du second plan
 Le ministère de la justice, à travers le pôle d’évaluation des politiques pénales, contribue en outre à améliorer la collecte et l’analyse des données en matière de traite en France, à travers des travaux d’analyse statistique visant à mieux cerner les contours et les évolutions de ce phénomène criminel complexe.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ces travaux qui s’appuient notamment sur les chiffres du casier judiciaire attestent de l’impact positif des orientations prises par le ministère de la justice sur le nombre d’infractions constatées et de condamnations prononcées pour TEH au sens strict définies par les articles 225-4-1 et suivants du code pénal :
 
@@ -5943,7 +5758,6 @@ Le législateur a ainsi intégré dans l'article 2-22 les dispositions qui figur
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 191 DPT -->
 
 ### PRÉSENTATION GLOBALE DU PROGRAMME 182
 
@@ -5980,7 +5794,6 @@ La DPJJ a signé le 25 avril 2017 avec la Direction Générale de la Santé (DGS
 L’approche de promotion de la santé se fonde sur le respect de chaque individu et sur le développement de ses compétences psychosociales (conscience de soi et des autres, esprit critique, capacité à communiquer, gestion de ses émotions…). Dans ce contexte, une attention particulière est portée à l’épanouissement de chaque jeune  : respect des droits, accès à l’Éducation, équité et Égalité entre fille et garçon, en cohérence avec les objectifs de la stratégie nationale de santé sexuelle, portée par la DGS.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 De très nombreuses actions sont menées par la PJJ, tout particulièrement sur l’Éducation affective et sexuelle. Dans ce cadre, la DPJJ est signataire de conventions nationales, notamment avec les associations « Je, tu, il… », « Le refuge », l’association nationale des maisons des adolescents, la fédération française des centres ressources pour intervenants auprès des auteurs de violences sexuelles (FFCRIAVS). Les objectifs principaux de ces conventions sont de contribuer à l’évolution des représentations par la mise en place d’actions spécifiques auprès des jeunes et d’actions de formation auprès des professionnels, de développer les pratiques professionnelles visant à promouvoir les principes de mixité et d’Égalité entre les sexes, de respect, de créer et mettre en place des outils adaptés aux jeunes, d’être des lieux ressources ou d’orientation au regard des problématiques repérées. Leurs interventions sont à la croisée de la citoyenneté et de la santé, les méthodes pédagogiques utilisées soutiennent les jeunes dans le développement de leurs compétences psychosociales[6].
 
@@ -6007,7 +5820,6 @@ Dans le champ de l’inclusion par le sport, la DPJJ travaille avec de nombreux 
 Parmi ses propres dispositifs éducatifs que sont par exemple les manifestations nationales, une attention particulière est accordée à la mixité, l’Égalité femmes/hommes et surtout, à l’inscription des filles dans les activités, au même titre que les garçons. A titre d’illustration, sur le champ de l’inclusion par le sport, le challenge Michelet (Olympiades éducatives et sportives) ou le Trophée sport aventure (manifestation axée sur les activités physiques de pleine nature), qui rassemblent chaque année plusieurs centaines de jeunes et qui placent la mixité comme un pilier central de leur projet éducatif : les équipes doivent obligatoirement être mixtes (garçons et filles chez les jeunes comme chez les éducateurs). La grande majorité des épreuves sportives est mixte : escalade, natation, athlétisme, canyoning, spéléologie, rugby à toucher etc. Cette politique de mixité à travers le sport constitue un levier éducatif et pédagogique essentiel pour l'appréhension de l'altérité, de la mixité, du respect pour l’ensemble des participants (jeunes et adultes) et de l’acceptation des différences.
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 193 DPT -->
 
 Le portage de la mixité comme levier d’intégration sociale constitue un enjeu majeur pour l’institution. En effet, le faible nombre de filles (10 % des prises en charge) rend parfois difficile leur intégration dans des structures collectives. Pour ces raisons, si l’intervention éducative autour de la prise en charge des filles et des garçons suit des principes généraux, elle se décline spécifiquement en fonction des prises en charge mais aussi des services et établissements.
 
@@ -6034,7 +5846,6 @@ La DPJJ veille à proposer régulièrement aux professionnels la possibilité de
 En lien étroit avec l’Éducation nationale, la DPJJ participe à la généralisation des séances d'Éducation à la citoyenneté en développant la question du respect mutuel entre les sexes et la prévention des violences à caractère sexiste ou sexuel. À ce titre, les établissements et services utilisent les diverses opportunités créées par la mise en œuvre de l’action éducative pour susciter la réflexion des adolescents sur ces questions. Ils sont amenés régulièrement à participer ou à organiser des actions collectives ou individuelles en collaboration avec les associations et institutions partenariales, repérées comme missionnées à cet effet (centre régional d'information et de prévention du sida et pour la santé des jeunes, association Je, tu, il, plannings familiaux et centres de planification, clubs de prévention, collectivités locales…).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Cet engagement se traduit également par des actions de prévention, notamment en intégrant des séquences sur le thème du respect entre les sexes dans les stages de citoyenneté et dans les animations sur l’accès au droit par le biais, notamment, de l’animation des expositions « 13/18, questions de justice » ou « moi jeune citoyen ».
 
@@ -6061,7 +5872,6 @@ En 2019, dans le cadre des travaux conjoints avec la direction de l’administra
 Dans le cadre du plan de lutte antiterroriste, la DPJJ a créé en avril 2015 la mission nationale de veille et d’information (MNVI). Cette mission est composée d’un réseau de 73 référents laïcité et citoyenneté répartis sur l’ensemble du territoire. Au-delà de lutte contre la radicalisation, la MNVI a également pour mission de poursuivre le travail engagé par la PJJ au titre de la citoyenneté et, notamment, partager et tenter de faire adhérer les mineurs pris en charge à une conception de la société basée sur les valeurs de respect de soi et de l’autre, de vivre ensemble, de solidarité, de tolérance. Dans ce cadre, certaines actions mises en place dans le cadre des financements du plan de lutte contre les actes de terrorisme visent à sensibiliser aux discriminations, notamment celles liées au genre.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 195 DPT -->
 
 Enfin, concernant le dispositif relatif aux mineurs non accompagnés, la proportion de filles se maintient en 2019 (4.5 %) par rapport à 2018 (4.5 %). Il convient de rappeler que leur vulnérabilité les surexpose aux réseaux des passeurs, réseaux d’exploitation et de traite des êtres humains (TEH).
 
@@ -6094,7 +5904,6 @@ La gendarmerie nationale contribue ainsi à la politique transversale de l’Ég
 [^6]: [6] Définition de l'OMS : division de la santé mentale et de la prévention des toxicomanies – 1993 " Les compétences psychosociales sont la capacité d'une personne à répondre avec efficacité aux exigences et aux épreuves de la vie quotidienne. C'est l'aptitude d'une personne à maintenir un État de bien-être mental, en adoptant un comportement approprié et positif à l'occasion des relations entretenues avec les autres, sa propre culture et son environnement." 1-Savoir résoudre des problèmes/ savoir prendre des décisions. 2-Avoir une pensée créative/avoir une pensée critique. 3-Savoir communiquer efficacement/être habile dans les relations interpersonnelles. 4-Avoir conscience de soi/avoir de l’empathie pour les autres. 5-Savoir gérer son stress/ savoir gérer ses émotions.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### I. Combattre les violences :
 
@@ -6121,7 +5930,6 @@ Enfin, afin de répondre plus efficacement aux situations d’urgence rapportée
 Dans la continuité des travaux du Grenelle pour lutter contre les violences conjugales qui se sont tenus du 3 septembre au 25 novembre 2019 et en complément des initiatives déployées localement, le dispositif de formation des gendarmes en matière de lutte contre les violences intra-familiales a été nettement renforcé.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 197 DPT -->
 
 Depuis 2019, les élèves-gendarmes reçoivent une formation initiale spécifique relative à la prise en compte, l’accueil, l’orientation et l’accompagnement des personnes victimes de violences intra-familiales. Les nouveaux outils d’évaluation du danger ont d’ores et déjà été intégrés dans le contenu des formations des élèves incorporés en 2020.
 
@@ -6152,7 +5960,6 @@ Au niveau national, la gendarmerie participe à l'élaboration et la mise en œu
 Depuis le 13 avril 2016, un nouveau dispositif législatif est venu renforcer les moyens de lutte contre le proxénétisme et la traite des êtres humains aux fins d’exploitation sexuelle par la création d’un parcours de sortie de la prostitution, instituant notamment des droits au séjour, des droits sociaux et une protection à l’égard des victimes, ainsi que par la verbalisation des clients. Ces dispositions constituent pour les unités de recherches de la gendarmerie un point d’appui dans le cadre de leurs investigations judiciaires. La gendarmerie participe également au fonctionnement des commissions départementales chargées de coordonner l’action en faveur des victimes de prostitution, de proxénétisme et de traite des êtres humains instituées par la loi du 13 avril 2016 visant à renforcer la lutte contre le système prostitutionnel et à accompagner les personnes prostituées.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### La lutte contre toutes les formes de discriminations, notamment celle entre les hommes et les femmes, est une préoccupation quotidienne des unités de gendarmerie en charge des missions de sécurité publique et de police judiciaire. Elle s'illustre au travers de différents aspects :
 
@@ -6167,7 +5974,6 @@ Pour faciliter la dénonciation des infractions commises à l’encontre des fem
 Sur proposition de la Délégation Interministérielle à la Lutte contre le Racisme et l’Antisémitisme et la Haine anti-LGBT (DILCRAH), le champ infractionnel éligible au dispositif de la pré-plainte en ligne (PPEL) a été étendu à titre expérimental à certaines infractions discriminatoires. Ainsi, les victimes peuvent désormais déposer une PPEL contre un auteur inconnu pour signaler des faits constitutifs de discrimination (art. 225.1 et suivants CP), provocation à la discrimination, à la haine ou à la violence (art 24 de la loi presse du 29 juillet 1881) et diffamation et injure (art. 32 et 33 de la loi presse du 29 juillet 1881).
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 199 DPT -->
 
 - Aide à l'audition
 
@@ -6200,7 +6006,6 @@ La gendarmerie œuvre à promouvoir l’Égalité professionnelle entre les femm
 - l’accompagnement des officières à haut potentiel notamment dans le cadre du programme Ariane (CHEMI) – 2 officières de gendarmerie y participent chaque année.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En 2020, la gendarmerie engage des travaux en vue de la rédaction d’un nouveau plan d’action Égalité professionnelle qui sera étendu à la diversité. L’ensemble des personnels de la gendarmerie est associé à cette réflexion par le biais d’une « boite à idées ». Les RED participeront aux travaux sur la base du volon-tariat.
 
@@ -6231,7 +6036,6 @@ La police nationale a pour missions d’assurer la sécurité des personnes et d
 Acteur essentiel du cinquième plan interministériel 2017-2019 de lutte contre les violences faites aux femmes, la police nationale se mobilise pour apporter son secours aux femmes victimes de violences. Elle s’engage notamment à améliorer leur parcours en facilitant l’accès à leurs droits, à renforcer l’action publique là où les besoins sont les plus importants et à lutter contre la banalisation du sexisme, des violences faites aux femmes et du viol. Elle veille par ailleurs à la formation de ses personnels sur ces thèmes.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 201 DPT -->
 
 ### I. LES ACTIONS MENÉES PAR LA POLICE NATIONALE EN FAVEUR DES VICTIMES
 
@@ -6260,7 +6064,6 @@ Depuis 2014, la police nationale mène des actions pour améliorer l’accueil d
 A la suite des travaux menés à l’occasion du Grenelle de « lutte contre les violences conjugales », lancé le 3 septembre 2019, de nouvelles mesures visant à améliorer l’accueil et la prise en charge des victimes de violences conjugales ont été prises. Une doctrine rédigée par la délégation aux victimes de la direction générale de la police nationale développe précisément l’ensemble des mesures à appliquer au sein des services de police.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Ces mesures s’articulent autour de deux axes principaux :
 
@@ -6291,7 +6094,6 @@ En matière de lutte contre les violences intrafamiliales, l’action de la poli
 - les brigades de protection de la famille (BPF), créées depuis 2009, au sein de chaque département. 196 brigades sont gérées au niveau national par les services de sécurité publique. Les petites circonscriptions de sécurité publique, ne pouvant créer de brigade locale, disposent de référents locaux (165) affectés au sein des brigades de sûreté urbaine. L’ensemble de ce dispositif rassemble 1 317 policiers ayant pour mission la protection de la famille et des personnes particulièrement vulnérables (les femmes, les mineurs et les personnes âgées) victimes de violences ou de maltraitances dans leur sphère familiale ou leur cadre de vie habituel. Les brigades de protection de la famille, qui ont vocation à connaître et à traiter les procédures diligentées à la suite de telles infractions sont le maillon essentiel de cette lutte. Elles assurent aussi la sensibilisation des personnels primo-intervenants, (équipages « police secours ») que de ceux en charge des premiers actes de procédures. Au cours de l’année 2019 les BLPF de l’agglomération parisienne ont traité 24 713 procédures incluant 7 669 pour violences conjugales, 2 350 procédures intra-familliales, 6 960 procédures pour mineurs, et 7 734 autres procédures. Au niveau national, la police nationale est intervenue à 223 612 reprises pour des différends familiaux sur la période juillet 2019 à juin 2020, soit 9,4 % de plus que la période précédente (juillet 2018 à juin 2019).
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 203 DPT -->
 
 - les référents « violences conjugales » à la préfecture de police de Paris : 175 référents « violences conjugales » interviennent en matière d’accueil et de prise en charge des victimes. Leur rôle consiste à former et sensibiliser les policiers sur la législation en vigueur, assurer l’accueil et l’audition des victimes ainsi que le suivi de leur dossier, et constituer des interlocuteurs pour les réseaux d’aide aux victimes implantés localement.
 
@@ -6316,7 +6118,6 @@ La police nationale agit également en faveur de l’Égalité entre les femmes 
 Un effort tout particulier est mis en œuvre pour mieux lutter contre les violences intrafamiliales et notamment conjugales, par une meilleure formation des personnels tant dans le cadre de leur intervention que dans celui de l’élaboration des procédures et des supports pédagogiques.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### 1) La sensibilisation des agents lors de la formation initiale
 
@@ -6343,7 +6144,6 @@ Par ailleurs et depuis le 1er janvier 2018, les personnels de la police national
 En 2019, 10 908 agents ont été formés à la diversité via la formation en ligne. Au total en 2019, 17 943 agents ont suivi une formation relative à la politique de l’Égalité entre les femmes et les hommes.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 205 DPT -->
 
 <!-- tableau id=p205-t152 pages=205 -->
 - **Titre** : P216 CONDUITE ET PILOTAGE DES POLITIQUES DE L'INTÉRIEUR
@@ -6381,7 +6181,6 @@ Elle fixe les orientations prioritaires pour les cinq années à venir autour de
 Parmi les 40 mesures préconisées pour dynamiser la politique de prévention de la délinquance, 7 sont dédiées à la protection, le plus en amont possible, des personnes vulnérables : personnes âgées, personnes en situation de handicap, femmes victimes de violences, mineurs. 8 fiches actions au choix des territoires sont également proposées dans le cadre d’une « boîte à outils » qui permet aux acteurs de terrain de mettre en œuvre concrètement les mesures arrêtées. L’approche pragmatique et territorialisée a été privilégiée conformément aux attentes exprimées par les élus et les praticiens locaux.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Il s’agit en effet de mieux repérer les victimes potentielles, de définir le champ de victimation, de développer les démarches de proximité dans un esprit « d’aller vers » et d’améliorer la prise en charge globale des victimes en s’inscrivant dans la durée. Leur accompagnement doit en particulier être renforcé par le déploiement des postes d’intervenants sociaux en commissariat et en gendarmerie et de nouveaux acteurs doivent être mobilisés.
 
@@ -6406,7 +6205,6 @@ Le PLF 2020 a été le premier exercice pour lequel la DGITM a été sollicitée
 Pour précision, les politiques concernant le personnel du ministère des transports ne relèvent pas de la DGITM mais du secrétariat général du ministère.  Elles ne seront donc pas évoquées dans cette partie consacrée au P203.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 207 DPT -->
 
 ### MANIÈRE DONT LE PROGRAMME CONTRIBUE À LA POLITIQUE TRANSVERSALE
 
@@ -6433,7 +6231,6 @@ Convaincu que la féminisation et la pluralité constituent un facteur de perfor
 En intégrant le « marketing de la mixité » au cœur de la politique RH, la RATP se donne toutes les chances pour attirer de nouveaux talents, sensibles à ces questions de justice et de mixité sociale, et elle contribue également à améliorer la créativité et l'innovation au sein de l’entreprise en diversifiant les modes de pensée et les références culturelles.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’engagement collectif visant à faire progresser cette mixité au sein des organisations se traduit par la mise en place du programme « RATP au féminin » et la signature du 5ème accord en faveur de l’Égalité professionnelle et salariale entre les femmes et les hommes.
 
@@ -6478,7 +6275,6 @@ En matière d’équilibre vie professionnelle/vie privée, une disposition port
 A noter la RATP atteint la note de 85/100 points pour le calcul de l’index. Cette note est le fruit d’une une politique volontariste depuis de nombreuses années visant l’Égalité professionnelle et salariale entre les femmes et les hommes. La RATP obtient le score maximum sur 3 des 5 indicateurs.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 209 DPT -->
 
 ### AXE 4 : Réduire les inÉgalités entre les femmes et les hommes en matière de santé
 
@@ -6521,7 +6317,6 @@ Au niveau européen, elle est associée à différentes études, sous pilotage d
 Membre de l’UITP (Union internationale des transports publics), elle collabore depuis 2012 à l'étude « Wise » qui porte sur l’emploi des femmes et la politique d’Égalité dans les entreprises de transport public en Europe.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### 2 / La SNCF (société nationale des chemins de fer français)
 
@@ -6560,7 +6355,6 @@ Enfin, chaque année, SNCF organise en mars la Semaine de la Mixité qui valoris
 Le 12 mars 2019, SNCF a organisé une journée de « sensibilisation sur les violences sexistes au travail et les violences intrafamiliales et leurs impacts sur le travail » : elle s’est déroulée à St Denis et a été retransmise sur 10 sites en Région afin que 600 managers et acteurs RH soient sensibilisés à cette thématique.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 211 DPT -->
 
 <!-- tableau id=p211-t152 pages=211 -->
 - **Titre** : P185 DIPLOMATIE CULTURELLE ET D'INFLUENCE
@@ -6598,7 +6392,6 @@ Le Directeur général de la mondialisation, de la culture, de l'enseignement et
 Les services de coopération et d’action culturelle à l’étranger sont chargés, sous l’autorité du chef de poste diplomatique, de la conception, de l’animation des actions de coopération dans les domaines afférents au programme 185.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 <!-- tableau id=p212-t152 pages=212 -->
 - **Titre** : P209 SOLIDARITÉ À L'ÉGARD DES PAYS EN DÉVELOPPEMENT
@@ -6646,7 +6439,6 @@ Les données calculées pour le PLF 2021 se fondent sur un taux de réserve supp
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 213 DPT -->
 
 Le programme 209 « Solidarité à l’égard des pays en développement » participe à la mise en œuvre de la politique d’aide publique au développement (APD) de la France, conjointement avec le programme 110 « Aide économique et financière au développement ».
 
@@ -6673,7 +6465,6 @@ Deux actions du programme 209 participent à la politique transversale :
 Afin de mesurer la traduction des engagements politiques et des orientations stratégiques en matière d’Égalité femmes-hommes, le marqueur genre développé par le Comité d’aide au développement (CAD) de l’OCDE est un indicateur politique qui permet d’évaluer l’affectation des ressources des bailleurs de fonds visant à promouvoir l’Égalité de genre. L’objectif spécifique 3 de la Stratégie internationale de la France pour l’Égalité entre les femmes et les hommes 2018-2022 prévoit l’intégration de cet indicateur genre dans tous les instruments de financement du développement. Ceci implique l’analyse de toute l’APD de la France à la lumière de ce marqueur. Le marqueur genre permet de noter chaque année les programmes d’aide au développement selon un système de notation à 3 valeurs qui régit l’application du marqueur du CAD concernant l’Égalité homme-femme : non orienté vers l’objectif (valeur 0) ; objectif significatif (valeur 1), objectif principal (valeur 2).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Seuls les projets/programmes marqués « objectif significatif » ou « objectif principal » (valeurs 1 ou 2) sont comptabilisés par le CAD au titre de l’aide orientée vers l’Égalité homme-femme.
 
@@ -6710,7 +6501,6 @@ En perspectives pour 2020, l’AFD poursuit ses efforts pour atteindre à l’ho
 Le contrat d’objectif et de moyens (COM) 2020-2022 en cours de finalisation comporte 3 indicateurs liés à la réduction des inÉgalités femmes-hommes. Le « pôle genre », créé au cours du dernier trimestre 2019 au sein de la cellule «  Lien Social » de l’Agence, a pour ambition de faciliter l’engagement des équipes sur le terrain et au siège pour augmenter le nombre de projet marqués CAD-2, en mettant en œuvre le plan d’action Égalité femmes-hommes 2019-2022 de l’Agence qui repose sur le triptyque (1) promouvoir l’Éducation et la santé pour toutes les femmes et les filles, (2) protéger les femmes et les filles contre toutes les formes de violences, et (3) émanciper les femmes et les filles.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 215 DPT -->
 
 La mobilisation va s’accroitre en 2020, 2021 et 2022 à travers la contribution de l’AFD au Fonds de soutien aux organisations féministes (FSOF).
 
@@ -6751,7 +6541,6 @@ Par ailleurs, le Fonds français Muskoka créé en 2011 et mis en œuvre par l�
 On peut également citer « l’initiative Priorité à l’Égalité » lancée pendant le G7 français et mise en œuvre par l’initiative des Nations Unies pour l'Éducation des filles (UNGEI) et l’Institut international de planification de l’Éducation de l’UNESCO (IIPE). L’initiative priorité à l’Égalité vise une plus grande prise en compte des spécificités de genre dans les politiques éducatives de huit pays pilotes d’Afrique sub-saharienne dont les pays du G5 Sahel : Niger, Nigeria, Tchad, Sierra Leone, Burkina Faso, Mozambique, Mauritanie et Mali, pour améliorer l’accès et le maintien des jeunes filles dans le système éducatif primaire et secondaire. L’initiative est co-financée par la France (bailleurs principaux, à 4,5 M€), l’Union Européenne, l’Allemagne, l’Italie et la Grande-Bretagne.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### L’action de la France sur les enjeux de « Femmes, Paix et Sécurité »
 
@@ -6770,7 +6559,6 @@ L’Initiative « Affirmative finance action for Women in Africa » (AFAWA), �
 Le « Fonds Mondial pour les Survivant(e)s de Violences Sexuelles liées aux Conflits  » est une initiative créée sous l’égide des Prix Nobel de la Paix 2018, le Dr Denis Mukwege et Nadia Murad. Le Fonds met en œuvre des projets dans différents pays qui visent à mettre en place mesures de réparations intérimaires individuelles et collectives pour les victimes de violences sexuelles dans les conflits. Le Fonds concentre son activité en RDC, en Guinée et en Irak pour l’instant mais pourra étendre son périmètre géographique au fil des années. En 2020, la France a soutenu ce Fonds à hauteur de 1 380 000 €. Pour le  PLF 2021, ce fonds sera doté de 2 620 000 M€ en AE=CP.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 217 DPT -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -6805,7 +6593,6 @@ Le programme 110, dont les crédits s’élèvent dans le projet de loi de fina
 Le programme finance un nombre important d’opérations visant l’Égalité femmes-hommes dans les économies en développement. La très grande majorité des institutions et programmes qu’il soutient intègrent cet objectif dans leurs orientations stratégiques. En particulier, le groupe Banque mondiale, les principales banques régionales de développement et, au niveau national, l’Agence française de développement sont dotés de stratégies « genre ». Ils s’efforcent d’une part d’intégrer de manière transversale une dimension Égalité femmes-hommes dans la majorité de leurs interventions et, d’autre part, ils conduisent des projets ciblant spécifiquement l’Égalité femmes-hommes, notamment en Afrique.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Les montants de crédits retracés dans le tableau ci-dessus correspondent pour l’essentiel (cf. note méthodologique) à la part des interventions financées par le programme étant identifiée dans les statistiques d’aide publique au développement produites par l’OCDE comme ayant un « objectif genre » soit « principal » soit « significatif ». Ces données sont à prendre avec précaution, étant tributaires de la déclaration à l’OCDE par les organismes bénéficiaires des financements du programme de l’objectif genre de leurs actions. L’inclusion de ce « marqueur genre » dans les statistiques reste aujourd’hui inégale selon les organisations.
 
@@ -6840,7 +6627,6 @@ Ainsi, le budget direct consommé en 2019 au titre de la politique « Égalité 
 Pour 2020, le budget pour les actions de formation s’élève à 30 000 € en AE et CP.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 219 DPT -->
 
 Même si le pôle ministériel mène des actions au niveau européen et international en faveur de l’Égalité entre les femmes et les hommes, le budget mobilisé à ce titre ne peut être chiffré.
 
@@ -6873,7 +6659,6 @@ Cette cause est une préoccupation partagée par le pôle ministériel, ses dire
 Le pôle ministériel du MTES et du MCT s’est fortement impliqué dans les démarches d’Égalité et a été l’un des premiers à déployer une rubrique dédiée à la comparaison des chiffres femmes/hommes au sein de son bilan social, il y a plus de 10 ans. Celle-ci a depuis été fortement amplifiée jusqu’à la production, depuis 2014, d’un rapport de situation comparée. Le programme 217 participe à la diffusion de la culture de l’Égalité en proposant un certain nombre d’actions de sensibilisation et/ou de formation à la laïcité et à la diversité. Il a également assuré la production de rapports et d’études portant notamment sur l’écart de rémunération entre les femmes et les hommes, sur le calcul de l’index de rémunération, sur les corps à prédominance féminine. Enfin, il apporte un soutien à l’association « Elles bougent » par l’octroi d’une subvention.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 L’engagement du pôle ministériel s’est également traduit par l’adoption de plusieurs chartes pour la promotion de l’Égalité et de la parité (2010-2013, 2014-2018). Ces documents ont posé les bases de la stratégie ministérielle désormais définie dans le Protocole Égalité entre les femmes et les hommes négocié avec les représentants des personnels. Il a été signé par l’ensemble des organisations syndicales représentatives et les deux ministres le 23 octobre 2019.
 
@@ -6902,7 +6687,6 @@ Le pôle ministériel (secrétariat général - direction des affaires européen
 En prévision de la réunion du G7 Environnement qui s’est réuni à Metz en mai 2019, la DAEI et la haute fonctionnaire à l’Égalité des droits du MTES, ont initié une démarche visant à attester que le sommet du G7 et ses déclinaisons ministérielles ont été préparés et se sont déroulés dans le respect de l’Égalité entre les femmes et les hommes. Cette démarche a contribué à l’obtention d’un label « Évènement Égalité » notamment grâce à la mise à disposition d’un agent auprès du secrétariat général du G7 pour traiter de cette question. Premier outil dédié à l’Égalité femmes-hommes et à l’inclusion pour répondre aux besoins spécifiques du secteur évènementiel, ce label est désormais délivré par AFNOR certification et est obtenu après une procédure d’audit venant attester du haut niveau d’engagement en faveur de l’Égalité sur le fond comme sur la forme : mise en place d’un référent « Égalité hommes-femmes », actions de sensibilisation auprès des équipes, des prestataires et partenaires privés et publics, mise en place d’un dispositif d’écoute. Sous ce label, sont menées des actions de lutte contre les stéréotypes à tous les niveaux, et un travail de terrain avec des associations locales. L’engagement dans ce label a permis la mise en place d’une équipe G7 paritaire, à un effort d’Égalité au niveau des participants aux débats, et à l’évocation de la thématique dans les échanges au niveau des ministres, une exposition en lien avec la société civile, à des partenariats avec des associations de femmes au Maroc.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 221 DPT -->
 
 Au G7 environnement de Metz, la France a également lancé la coalition « genre et environnent » (« Gender responsive environmental action & training » - GREAT). Ses travaux seront repris dans le cadre de l’organisation par la France du Forum Génération Égalité, rassemblement mondial pour l’Égalité entre les femmes et les hommes organisé par ONU Femmes et co-présidé par la France et le Mexique dont la tenue a été reportée à l’été 2021 du fait de la crise sanitaire COVID-19.
 
@@ -6921,7 +6705,6 @@ L'Égalité entre les femmes et les hommes est régulièrement inscrite comme th
 Dans le cadre de la collaboration avec le Ministère chargé de l’Europe et des affaires étrangères au sein de l’équipe interministérielle climat, le MTE a activement participé à la formation à la négociation d’une vingtaine de femmes africaines au Rwanda en fin d’année 2019, lors d’un séminaire organisé en partenariat avec l’Office international de la Francophonie. Le MTE intervient également de manière régulière dans le cadre des conférences mondiales sur les femmes des Nations-Unies pour l’Égalité des sexes et l’autonomisation des femmes, ainsi qu’à la Commission de la Condition de la Femme de l’ONU à New-York en partenariat avec le Secrétariat d’État à l’Égalité (nouvellement Ministère délégué, chargé de l’Égalité entre les femmes et les hommes, de la Diversité et de l’Égalité des chances).
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 En 2019, la DAEI a également organisé, à l’attention des agents du ministère et des réseaux des établissements publics sous tutelle actifs à l’international et des entreprises qu’elle anime, deux tables rondes ciblées sur les actions concrètes dans les zones géographiques prioritaires (Afrique, Amérique latine, Asie du Sud et de l’Est) :
 
@@ -6956,7 +6739,6 @@ Le programme 110, dont les crédits s’élèvent dans le projet de loi de fina
 [^1]: [1] L’émergence et le développement du métier de sténodactylographe, exclusivement exercé par des femmes, au ministère des travaux publics au début du 20ᵉ siècle a aussi fait l’objet d’une étude par Denis Glasson qui a publié l’ouvrage Les dames des ponts et chaussées, ed L’Hamattan, 2017
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 223 DPT -->
 
 Le programme finance un nombre important d’opérations visant l’Égalité femmes-hommes dans les économies en développement. La très grande majorité des institutions et programmes qu’il soutient intègrent cet objectif dans leurs orientations stratégiques. En particulier, le groupe Banque mondiale, les principales banques régionales de développement et, au niveau national, l’Agence française de développement sont dotés de stratégies « genre ». Ils s’efforcent d’une part d’intégrer de manière transversale une dimension Égalité femmes - hommes dans la majorité de leurs interventions et, d’autre part, ils conduisent des projets ciblant spécifiquement l’Égalité femmes-hommes, notamment en Afrique.
 
@@ -6987,7 +6769,6 @@ Le chiffre élevé de la contribution du P110 en AE 2020 s’explique par l’en
 Le programme 215 « Conduite et pilotage des politiques de l’agriculture » est un programme de soutien transversal à l'ensemble des programmes concourant à l'action du ministère de l’agriculture et de l’alimentation. Il assure le pilotage et la mise en œuvre opérationnelle des politiques publiques portées par le ministère, tant à l’échelon national qu’à l’échelon régional, en métropole comme dans les territoires ultramarins.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### CONTRIBUTION DU PROGRAMME À LA POLITIQUE EN FAVEUR DE L’ÉGALITÉ
 
@@ -7024,7 +6805,6 @@ La mise en œuvre de la politique de l’immigration, de l’asile et de l’int
 Le comité interministériel à l'intégration du 5 juin 2018 a validé la mesure, portée par la direction de l'asile, de spécialisation de structures d'hébergement pour les victimes de traite et les femmes victimes de violences demandeurs d'asile et réfugiés au sein du dispositif national d'accueil. Cette mesure, qui figure au second plan d’action national contre la traite des êtres humains 2019-2021, est également inscrite au plan national d'action pour une meilleure prise en compte des vulnérabilités des demandeurs d'asile et des réfugiés tout au long de leur parcours, porté par la Direction générale des étrangers en France (DGEF). Elle vise à faire évoluer le dispositif national d’accueil (un peu plus de 107 000 places au 30/06/2020), à ce jour encore marqué par son caractère généraliste, vers des dispositifs d’hébergement plus spécialisés à même d'offrir un accompagnement renforcé et une mise à l’abri sécurisée pour les personnes demandeuses d’asile et réfugiées victimes de traite et/ou de violences. L’orientation des personnes est gérée par l’OFII, en lien avec les référents vulnérabilités désignés au sein des directions territoriales de l'opérateur, qui peuvent affecter la personne dans un centre dédié ou organiser un transfert de centre pour une mise à l’abri. Un surcoût financier de 13€ par place et par jour alloué à la structure spécialisée permet d’assurer le financement de ce dispositif qui compte à ce jour 300 places réparties sur quatre régions (IDF, Auvergne-Rhône-Alpes, Nouvelle Aquitaine, Provence-Alpes- Côte d’Azur)
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 225 DPT -->
 
 Au total en 2020, 300 places spécialisées sont financées sur le P303 et 104 avec un surcoût à la place de 13€.
 
@@ -7076,7 +6856,6 @@ Par ailleurs, dans le cadre du comité des subventions du programme 105 qui se r
 Ainsi, en 2019 et 2020 deux projets présentés par la Délégation interministérielle à la Méditerranée ont été subventionnés : l’association « Le Forum femmes et Méditerranée » a perçu 20 000 € en 2019 puis la même somme en 2020, « La Fondation des femmes de l’Euro-Méditerranée » a quant à elle été financée à hauteur de 10 000 € en 2020.  Dans ce même cadre, le Cabinet du Ministre a obtenu un financement de 25 000 € en 2019 et de 100 000 € pour le Prix Simone-Veil en 2020.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -7109,7 +6888,6 @@ De la même façon, comme annoncé lors du CIH 2019 et à partir des conclusions
 - Mesure n°5 - Étendre les horaires du 3919 et le rendre accessible, aux personnes en situation de handicap : en 2020, la subvention attribuée à la Fédération nationale solidarité femmes gestionnaire de la plateforme d’écoute et d’orientation des femmes victimes de violence est de 1,8M€. En 2021, pour mieux répondre aux besoins de premier accueil des femmes victimes de violences sexistes et sexuelles, l’État s’est engagé à une évolution de l’offre nationale d’écoute, d’information et d’orientation. Un marché public sera lancé en fin 2020 pour une ouverture de la nouvelle permanence en juin 2021.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 227 DPT -->
 
 - Mesure n°29 Déployer dans chaque région un centre de ressources pour accompagner les femmes en situation de handicap dans leur vie intime et leur parentalité : le coût de la mesure est évalué à 50 000 € par région et par an, à raison d'un centre par région augmenté de crédits supplémentaires selon un critère populationnel. Le financement est établi sur 3 ans. Il est inscrit au Fonds d’intervention régional (FIR) des ARS[1]. 1 M€ a été délégué aux ARS en 2020 avec la reconduction du même montant prévue en 2021 et 2022.
 
@@ -7146,7 +6924,6 @@ Quelques données chiffrées pour caractériser la situation des femmes signatai
 - 39,2 % d’entre elles déclarent avoir fait des études supérieures dans leur pays d’origine. Cette proportion est sensiblement supérieure à celles des hommes (26,9 %).
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Politique de l'égalité entre les femmes et les hommes DPT PRÉSENTATION DES CRÉDITS PAR PROGRAMME PLF 2021 -->
 
 Le profil « type » de la signataire du CIR est le suivant (source : OFII 2018) : elle est une femme de 34 ans, marocaine, mariée et venue en France pour un motif « familial », installée en Ile-de-France et avec un niveau scolaire correspondant au secondaire. Il est probable qu’elle ait eu une expérience professionnelle dans son pays d’origine (61,7% des femmes ont déclaré avoir exercé une activité professionnelle avant leur venue en France).
 
@@ -7171,7 +6948,6 @@ Quelques exemples d’actions menées spécifiquement en direction des femmes, o
 - Le dispositif « Ouvrir l'École aux parents pour la réussite des enfants » (OEPRE Cadre réglementaire : circulaire n° 2017-060 du 3-4-2017 publiée au B.O. n° 15 du 13 avril 2017) est conduit par les ministères de l'intérieur et de l'Éducation nationale depuis 2008. Il vise à offrir aux parents d'élèves primo-arrivants volontaires, un espace d'apprentissage au sein des établissements scolaires centré sur l'enseignement du français, la découverte des valeurs de la République et le fonctionnement du système éducatif. Le bilan de cette action, pour l’année 20182019, indique la participation de 8 778 parents, dont 43 % primo-arrivants et dont 85 % de femmes.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2021 Politique de l'égalité entre les femmes et les hommes PRÉSENTATION DES CRÉDITS PAR PROGRAMME 229 DPT -->
 
 - L’appel à projets national (BOP 104) permet de soutenir des actions structurantes. Certaines visent directement les femmes notamment :
 
@@ -7192,7 +6968,6 @@ Il est articulé autour de 4 axes : mieux connaître la situation de l’insert
 Dans ce cadre, la direction de l’accueil, de l’accompagnement des étrangers et de la nationalité a organisé un temps d’échanges interministériel pour faire un État des lieux des dispositifs de droit commun en faveur de l’emploi des femmes, le 3 juillet 2020. Ont participé : les délégations interministérielles à la prévention et la lutte contre la pauvreté et à l’accueil et l’intégration des réfugiés, la direction de l’asile, la délégation générale à l’emploi et la formation professionnelle, la direction générale de la cohésion sociale (dont le SDFE), la direction générale de l’enseignement scolaire et la MIPROF (la direction générale des entreprises et l’agence nationale pour la cohésion de territoires n’ont pas pu être représentées).
 
 <!-- p. 231 -->
-<!-- entete-page: ANNEXES -->
 
 # Politique de l'égalité entre les femmes et les hommes
 
@@ -7201,6 +6976,5 @@ Dans ce cadre, la direction de l’accueil, de l’accompagnement des étrangers
 ### POLITIQUE DE L'ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Politique de l'égalité entre les femmes et les hommes DPT ANNEXES PLF 2021 -->
 
 ### ORGANIGRAMME DU PAYSAGE INSTITUTIONNEL NATIONAL DES DROITS DES FEMMES ET DE L'ÉGALITÉ ENTRE LES FEMMES ET LES HOMMES

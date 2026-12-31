@@ -182,7 +182,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Travail et emploi
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -203,7 +202,6 @@ Il accompagne la formation des jeunes et des demandeurs d’emploi notamment à 
 La formation continue prud’homale a vu le lancement du nouveau cycle conventionnel 23-25 avec l’agrément de 22 organismes de formation prud’homale. Par ailleurs, la direction générale du travail a poursuivi ses actions en faveur de la démocratie et du dialogue social avec la poursuite de l’adaptation des règles de fonctionnement des comités sociaux et économiques en matière environnementale, les travaux relatifs au transfert de la collecte des contributions conventionnelles de dialogue social au Fonds paritaire national, et la préparation de la mesure de représentativité 2025 avec la poursuite des chantiers de refonte des systèmes d’information dédiés pour améliorer les systèmes existants et développer les outils nécessaires à l’organisation du scrutin TPE de décembre 2024.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 9 -->
 
 Enfin, les services de l’inspection du travail ont poursuivi la mission qui leur est dévolue de mise en œuvre de la politique du travail dans les territoires, sous l’impulsion du nouveau plan d’action national pluriannuel (PNA 23-25), et dans le cadre du plan de lutte contre le travail illégal.
 
@@ -222,7 +220,6 @@ Après les efforts déployés pendant la crise sanitaire sur l’activité parti
 Par ailleurs, l’année 2023 a été marquée par la poursuite du déploiement des dispositions de la loi du 2 août 2021 pour le renforcement de la santé au travail : la réforme vise, en premier lieu, l’amélioration de l’action des services de prévention et de santé au travail (SPST) avec la création d’un ensemble socle de services à fournir aux entreprises adhérentes. L’année a également été consacrée à la poursuite de la mise en œuvre opérationnelle des actions du quatrième plan de santé au travail (PST4), du lancement du plan de prévention des accidents du travail graves et mortels (PATGM) et des plans régionaux de santé au travail (PRST). La réorganisation de l’Agence nationale pour l’amélioration des conditions de travail (Anact), fusionnée avec l’ensemble des associations régionales (Aract) de son réseau, s’est achevée le 31 décembre 2023. Sur le programme 155, s’agissant des crédits de titre 2, la réforme de l’organisation territoriale de l’État pour les ministères sociaux et la crise sanitaire et sociale ont continué à produire des effets en 2023 sur la gestion des emplois et les dépenses de masse salariale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLR – RAP – Budget général / Budget annexe -->
 
 En matière de crédits de fonctionnement hors titre 2, les moyens ont été mobilisés pour financer les dépenses relatives notamment aux campagnes de communication, telle que la campagne relative aux accidents du travail graves et mortels, et aux systèmes d’information « métier » de la sphère Travail/Emploi, résultat de l’engagement du ministère dans sa transformation numérique et de la poursuite du déploiement de la feuille de route ministérielle des données. Enfin, la direction des finances, des achats et des services a entrepris de mutualiser sur le programme 155 en gestion 2023 les crédits hors titre 2 des D(R)(I)EETS issues des programmes 155 et 124 « Conduite et soutien des politiques sanitaires et sociales ».
 
@@ -255,7 +252,6 @@ Ces crédits ont principalement permis de financer les troisièmes versements au
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 11 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -285,7 +281,6 @@ Mode de calcul : L’indicateur mesure l’importance prise par la négociation 
 Les résultats sont issus de l’enquête ACEMO de l’année N qui interroge les entreprises sur l’année N-1.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLR – RAP – Budget général / Budget annexe -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -330,7 +325,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -396,10 +390,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -461,14 +453,12 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 17 -->
 
 # PROGRAMME 102 : Accès et retour à l'emploi
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -493,7 +483,6 @@ Les efforts à l’égard des demandeurs d’emploi de longue durée (DELD) sont
 - Renforcement de la coordination entre les acteurs du SPE Dans le cadre de la préfiguration de France Travail, le lancement de pilotes visant à coconstruire sur un bassin cible une offre rénovée concernant l’accompagnement des bénéficiaires du revenu de solidarité active (RSA) a été proposé aux Départements et 18 territoires sont entrés dans l’expérimentation. Au total, ce sont près de 40 000 allocataires qui seront concernés par ces expérimentations qui ciblent notamment la fluidification d’entrée dans le parcours, un accompagnement socio-professionnel individualisé et intensif (15h minimum d’activités par semaine en cible) et la mobilisation d’outils numériques.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 19 -->
 
 ##### Amélioration et territorialisation des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -516,7 +505,6 @@ En 2023, les entreprises adaptées ont employé 56 716 personnes dont 39 845 él
 Pour 2023, sur les 365 entreprises adaptées habilitées à conclure des CDD tremplin, on décompte 1 422 ETP soit 2 901 salariés. Les 27 EATT en activité ont accompagné près de 220 ETP soit 1 383 personnes. Un nouvel appel à projet du fonds d’accompagnement à la transformation des entreprises adaptées (FATEA) a été ouvert en juillet 2023 sur trois priorités : le soutien des projets de développement économique des entreprises adaptées, la consolidation du modèle des entreprises adaptées de travail temporaire (EATT) et la poursuite de l’accompagnement de la pilote d’implantation des entreprises adaptées en détention. Cet appel à projet a permis de soutenir 207 projets pour un montant de 10,7M d’euros.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLR – RAP – Budget général / Budget annexe -->
 
 Enfin, la phase pilote d’implantation des entreprises adaptées en établissement pénitentiaire s’est poursuivie, 8 structures disposant d’un contrat d’implantation. Ce déploiement s’effectue dans un contexte de mise en place du contrat d’emploi pénitentiaire et de réflexion sur l’évolution du contrat d’implantation de concessionnaire dont le processus d’implantation est plus long qu’en milieu ouvert ordinaire.
 
@@ -531,7 +519,6 @@ Dans le cadre de la réforme des lycées professionnels, progressivement déploy
 En 2023, le nombre de jeunes accueillis à l’EPIDE est en augmentation et l’établissement affiche un taux d’occupation à 90 %. Enfin le développement du réseau des Écoles de la deuxième chance se poursuit avec l’ouverture de deux nouvelles écoles en Nouvelle-Aquitaine et Pays de la Loire, ainsi que de quatre antennes en Provence-Alpes-Côte-D’azur et Occitanie.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 21 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -560,7 +547,6 @@ En 2023, le nombre de jeunes accueillis à l’EPIDE est en augmentation et l’
 ##### INDICATEUR 3.5 : Part des travailleurs handicapés éligibles aux aides dans les entreprises adaptées hors expérimentation sortis en emploi durable
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -626,7 +612,6 @@ Certaines reprises d’emploi ne sont pas repérées par l’indicateur :
 - les missions d’intérim ne sont pas prises en compte, car la durée de mission n’est pas renseignée dans les DPAE.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 23 -->
 
 En outre, une partie seulement de ces reprises d’emploi non repérées par des DPAE sont repérées par le fichier historique (bascules en catégorie C ou E, sortie pour reprise d’emploi déclarée, etc.). Inversement, l’indicateur compte des retours a l’emploi qui n’ont en réalité pas lieu. En effet, toutes les DPAE ne se concrétisent pas par une embauche effective : le taux de transformation en embauche effective est estimé à 90 %.
 
@@ -649,7 +634,6 @@ En 2022, le nombre de retours à l’emploi des demandeurs d’emploi avait cert
 Concernant le nombre de retour à l’emploi durable, la valeur indiquée dans le tableau ci-dessus (2 866 988) est susceptible d’évoluer en cours de l’année 2024. En effet, le résultat de cet indicateur, arrêté à janvier 2023, nécessite encore des travaux complémentaires pour être pleinement stabilisé.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -704,7 +688,6 @@ Mode de calcul : le taux de personnes accédant à l’emploi durable est calcul
 Numérateur : nombre de personnes ayant accédé à un emploi durable dans les 6 mois qui suivent l’inscription,
 
 <!-- p. 25 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 25 -->
 
 Dénominateur : nombre de personnes inscrites sans être présentes le mois précédent l’inscription,
 
@@ -745,7 +728,6 @@ Champ :
 Ensemble des formations suivies par les demandeurs d’emploi inscrits à Pôle emploi, à l’exclusion des formations de remise à niveau/savoirs de base et remobilisation, qu’elles soient financées par Pôle emploi ou par une autre structure, et quelle que soit la rémunération perçue par le demandeur d’emploi. Les formations de « Remise à niveau » et « (Re)mobilisation » sont identifiées à partir d’une nomenclature CNEFOP / CARIF-OREF (les modalités 4 et 5 de la variable relative à l’objectif du plan de formation sont exclues du champ de cet indicateur).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLR – RAP – Budget général / Budget annexe -->
 
 Calcul de la donnée mensuelle :
 
@@ -788,7 +770,6 @@ Le résultat 2023 s’est établi à 56,1 %, soit 1,2 point en-dessous de la cib
 À noter une différence de 5 points sur le taux d’accès à l’emploi 6 mois après la fin d’une formation prescrite par Pôle emploi des hommes (58,5 %) par rapport aux femmes (53,5 %).
 
 <!-- p. 27 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 27 -->
 
 #### INDICATEUR
 
@@ -860,7 +841,6 @@ Ensemble des entreprises ayant vécu au-cours de la semaine précédant la date 
 Taux de réponse à l’enquête : 5,7 % en moyenne en 2022
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLR – RAP – Budget général / Budget annexe -->
 
 Calcul :
 
@@ -891,7 +871,6 @@ L’indicateur prend en effet en compte deux types d’offres d’emploi : avec 
 D’après l’historique sur cet indicateur, il existe, toute chose égale par ailleurs une corrélation entre le niveau atteint et le volume des offres d’emploi déposées. Si la satisfaction des entreprises pour les offres d’emploi avec service enregistre des résultats maintenus à un niveau très élevés (90 %), en période de conjoncture favorable, Pôle emploi se retrouve limité pour améliorer le niveau, du fait du volume plus important des offres sans service et cela malgré la mise en place d’actions pour améliorer l’information globale des employeurs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 29 -->
 
 #### OBJECTIF 3 – Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail
 
@@ -936,7 +915,6 @@ Dénominateur :
 Nombre total de sortants de contrats aidés interrogés au cours de l’année.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLR – RAP – Budget général / Budget annexe -->
 
 Pour les travailleurs handicapés, le Cerfa permet d’identifier les personnes qui déclarent être bénéficiaires d’une allocation pour adulte handicapé (AAH) ou qui déclarent être bénéficiaires de l’obligation d’emploi des travailleurs handicapés (BOETH).
 
@@ -982,7 +960,6 @@ Définition des sortants :
 - Dans les ACI : une personne est considérée « sortie » si son contrat aidé a pris fin et n’a pas été reconduit ni transféré ou a été rompu prématurément au cours de l’année ou du semestre considéré.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 31 -->
 
 - Dans les AI et ETTI, une personne est considérée « sortie » si son contrat avec la structure a pris fin au cours de l’année ou du semestre de l’année considérée et qu’il n’a pas été transféré.
 
@@ -1031,7 +1008,6 @@ Commentaires :
 Les travailleurs handicapés désignent les bénéficiaires d’une reconnaissance administrative du handicap ouvrant potentiellement droit à l’OETH tels que listés à l’article L.5212-13 du Code du travail (titulaires d’une RQTH, pensionnés d’invalidité, titulaires d’une rente pour accident du travail ou maladie professionnelle, militaires de guerre et assimilés, titulaires de la carte d’invalidité ou de l’allocation aux adultes handicapés (AAH)). Le repérage des travailleurs handicapés dans les données de la Statistique du Marché du Travail (STMT) est imparfait, ce qui est susceptible de biaiser le taux de reprise d’emploi estimé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -1071,7 +1047,6 @@ La notion d’emploi durable s’apprécie de la manière suivante : CDI ou CDD 
 Numérateur : nombre de jeunes en PACEA en sortie emploi ou alternance.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 33 -->
 
 Dénominateur : nombre de jeunes sortis de PACEA, c’est-à-dire le nombre de jeunes sortis de PACEA dans la période. Ces jeunes ont une situation de catégorie « Emploi » ou « Contrat en Alternance » (contrat d’apprentissage et contrat de professionnalisation) le jour de la sortie du PACEA ou dans les 30 jours suivant la sortie.
 
@@ -1108,7 +1083,6 @@ Numérateur : nombre total de salariés éligibles aux aides (hors CDD Tremplin 
 Dénominateur : nombre total de salariés éligibles aux aides (hors CDD Tremplin et mise à disposition) employés septembre N-1 et août N.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLR – RAP – Budget général / Budget annexe -->
 
 Définition des sortants : une personne est considérée « sortie » si sa date de fin de contrat (initiale ou suite à un renouvellement) est renseignée sur l’année considérée.
 
@@ -1121,7 +1095,6 @@ Parmi les travailleurs handicapés éligibles aux aides en entreprise adaptée (
 La baisse de l’indicateur et l’écart à la cible attendue de 2 % s’explique d’une part par la diminution du nombre de sorties durables dans un contexte de ralentissement du marché du travail mais également par une augmentation du nombre de salariés éligibles aux aides en EA. Par ailleurs, rappelons que les salariés hors expérimentation sont plus éloignés du marché du travail et nécessitent un suivi plus long. Ce suivi incitatif à la transition professionnelle des travailleurs inscrits dans des contrats durables est encore nouveau et se nourrit des transferts des apprentissages du contrat à durée déterminée (CDD) tremplin. Une professionnalisation de l’accompagnement socle devrait se traduire par une plus forte progression de ces transitions hors de l’entreprise adaptée à moyen terme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 35 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1185,7 +1158,6 @@ La baisse de l’indicateur et l’écart à la cible attendue de 2 % s’expliq
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1215,7 +1187,6 @@ La baisse de l’indicateur et l’écart à la cible attendue de 2 % s’expliq
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 37 -->
 
 <!-- tableau id=p037-t136 pages=37 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -1267,7 +1238,6 @@ La baisse de l’indicateur et l’écart à la cible attendue de 2 % s’expliq
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p038-t170 pages=38 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1309,7 +1279,6 @@ La baisse de l’indicateur et l’écart à la cible attendue de 2 % s’expliq
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 39 -->
 
 <!-- tableau id=p039-t136 pages=39 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1338,7 +1307,6 @@ La baisse de l’indicateur et l’écart à la cible attendue de 2 % s’expliq
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1365,7 +1333,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 41 -->
 
 ## Justification au premier euro
 
@@ -1405,7 +1372,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 La dépense en AE présentée par la DGEFP dans les parties littérales de cette justification au premier euro correspond quant à elle aux engagements Chorus de l’année desquels sont déduits les montants liés aux seuls REJB ayant donné lieu à un recyclage de crédits et aux rétablissements de crédits. Dans le contexte de la réforme des modalités de facturation de l’ASP, l’utilisation de la trésorerie disponible de l’opérateur, issue d’une facturation en partie préalablement réalisée par avance, a permis de réduire fortement la dépense 2023 : la dépense sur le champ ASP a ainsi été de 6,4 Mds € en CP (en intégrant les charges à payer). Sans ces travaux (le montant ci-après est estimé à partir de la dépense de l’ASP facturée selon les anciennes modalités), elle aurait été de 7,3 Mds€ soit une moindre dépense de 836,8 M€ dont 627,2 M€ sur le programme 102.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLR – RAP – Budget général / Budget annexe -->
 
 La généralisation des modalités de facturation à terme échu permet d’améliorer de pilotage de la trésorerie de l’opérateur qui s’élève au 31/12/2023 à 124,1 M€ sur le P102 et 122,6 M€ sur le P103, soit 246,7 M€, là où elle était en 2022 de 309,6 M€ sur le P102 et 690,6 M€ sur le P103, soit 1,0 Mds€. La trésorerie a ainsi été réduite de 753,5 M€. En outre, cette réforme renforce la cohérence de la répartition de la trésorerie avec le montant dépensé sur les dispositifs.
 
@@ -1438,7 +1404,6 @@ Pour cette raison, la DGEFP a mené un projet de refonte construit d’une part 
 Des activités ont donc été créés en 2023 en appliquant ce principe afin d’avoir une nomenclature structurante et pérenne (en accord avec la recommandation de la circulaire du 3 juin 2022 relative à l’élaboration des nomenclatures budgétaires pour le PLF 2023) et non dépendante de plans ponctuels.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 43 -->
 
 Cette évolution explique la différence de nomenclature par activité entre le projet annuel de performance 2023 et celle figurant dans ce document. Afin d’assurer une lisibilité et une traçabilité, les montants ouverts en loi de finances initiale pour 2023 sont présentés dans la justification au premier euro avec la nouvelle nomenclature.
 
@@ -1475,7 +1440,6 @@ La loi de fin de gestion a en complément procédé à une annulation de -753,2 
 Sur le Programme 102, les rattachements sont liés au fonds de concours versé par l’Agefiph au titre du financement des entreprises adaptées. La contribution 2023 s’est élevée à hauteur de 25 M€ en AE=CP alors qu’elle était prévue à 50 M€ dans le cadre de la LFI 2023. L’Agefiph ayant procédé à son paiement tardivement (réception des fonds par l’État le 29 décembre), les crédits n’ont pu être utilisés en gestion 2023 et seront reportés vers 2024.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p044-t151 pages=44 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1491,7 +1455,6 @@ Sur le Programme 102, les rattachements sont liés au fonds de concours versé p
 Le principe d’une réserve initiale uniforme de 5 % des crédits a été appliqué sur l’ensemble des dispositifs du programme 102 (hors subventions pour charges de service public pour lesquelles un taux de mise en réserve minorée est appliqué au titre des dépenses de personnel). Un surgel de 74 M€ en AE et CP a été appliqué pour tenir compte de la révision à la baisse de la prévision d’exécution relative à l’Allocation de solidarité spécifique (ASS). Un second surgel de 66,81 M€ en AE et 66,84 M€ en CP a été appliqué dans le cadre du surgel transverse en mai.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 45 -->
 
 ### Dépenses pluriannuelles
 
@@ -1558,7 +1521,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants, non p
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p046-t166 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1592,7 +1554,6 @@ Le nouveau SI Emploi intègrera dès sa conception les principes suivants, non p
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 47 -->
 
 ### Justification par action
 
@@ -1630,7 +1591,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -1676,7 +1636,6 @@ Les données d’exécution sur la durée (2) ainsi que le coût unitaire moyen 
 Concernant les allocations de solidarité, la LFI 2023 prévoyait 1 847,82 M€ en autorisations d’engagement et crédits de paiement. L’exécution 2023 s’est élevée à hauteur de 1 667,5 M€ € en autorisations d’engagement et crédits de paiement. La sous-exécution provient essentiellement de l’ASS à hauteur de 171,8 M€ en autorisations d’engagement et crédits de paiement mais aussi de l’allocation de professionnalisation et de solidarité (APS) à hauteur de 4,2 M€ en autorisations d’engagement et crédits de paiement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 49 -->
 
 La sous-exécution importante sur l’ASS s’explique par la poursuite de l’amélioration de la conjoncture économique, entraînant moins de basculements de bénéficiaires de l’allocation d’aide au retour à l’emploi (ARE) vers l’ASS ainsi qu’un taux de sortie du dispositif plus important que prévu initialement.
 
@@ -1707,7 +1666,6 @@ DÉPENSES DE FONCTIONNEMENT
 Les crédits inscrits en LFI 2023 pour les dépenses de fonctionnement s’élevaient à 1 250,5 M€ en autorisations d’engagement et en crédits de paiement. La consommation finale s’élève à 1 222,4 M€ en autorisations d’engagement et en crédits de paiement. Ces crédits de fonctionnement correspondent à la subvention pour charges de service public de Pôle emploi après application de la mise en réserve de précaution. À cet égard, il convient de noter que des difficultés liées au classement des codes d’activité affectent la lisibilité de la dépense telle qu’elle ressort des tableaux. Des éléments détaillés sur la gestion de Pôle Emploi sont en outre disponibles dans la partie « Opérateurs » du présent document.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES D’INTERVENTION
 
@@ -1772,7 +1730,6 @@ L’exécution 2023 est de 4,5 M€ en autorisations d’engagement de même qu�
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 51 -->
 
 #### SOUS-ACTION
 
@@ -1787,7 +1744,6 @@ Les contrats aidés dans le Fonds d’inclusion dans l’emploi
 Le fonds d’inclusion dans l’emploi (FIE) permet d’assurer une gestion globale des contrats aidés et des aides à l’insertion par l’activité économique (IAE) et aux entreprises adaptées (EA), en laissant aux Préfets de région des marges de manœuvre au regard des besoins locaux pour proposer, en lien avec les collectivités territoriales et le service public de l’emploi, une offre cohérente d’insertion dans l’emploi durable des personnes éloignées de l’emploi dans les territoires. En 2023, il était possible de fongibiliser une partie des crédits alloués à l’insertion par l’activité économique et aux contrats aidés (dans la limite de 0,59 % des autorisations d’engagement attachées à l’enveloppe notifiée pour l’IAE et les contrats aidés) en faveur d’initiatives territoriales à caractère innovant en matière de création ou d’accès à l’emploi. Cette possibilité a été maintenue afin de consolider la territorialisation des politiques d’insertion permise par la globalisation des moyens au sein du FIE. Le FIE permet également en Outre-Mer et dans certains territoires expérimentaux (en Hauts de France et en Occitanie) de fongibiliser au sein des contrats aidés des crédits dédiés au financement des Parcours Emploi Compétences (PEC) afin de permettre la prescription de contrats initiative emploi
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLR – RAP – Budget général / Budget annexe -->
 
 Le financement des contrats aidés
 
@@ -1808,7 +1764,6 @@ La gestion des enveloppes de contrats aidés est régionale. Une enveloppe de cr
 La gestion en AE différentes des CP conduit l’État à engager les crédits correspondant au coût pluriannuel des contrats prescrits dans l’année. Les paiements en CP sont quant à eux rattachés à un engagement juridique antérieur. Les aides au titre des contrats aidés sont payées par l’Agence de services et de paiement (ASP) pour le compte de l’État, dans une logique de facturation ex-post sur la base de paiements à terme échu. Ce mode de gestion a pour conséquence naturelle un décalage d’un mois entre les montants versés par l’ASP aux employeurs de contrats aidés et leur facturation par l’ASP à l’État. Les engagements sont quant à eux réalisés sur la base d’un prévisionnel correspondant au coût pluriannuel anticipé du volume de contrats attendu. Cette facturation ex-post conduit en pratique l’État à assumer pour une année n les coûts relatifs aux contrats aidés pour la période de décembre n-1 à novembre n.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 53 -->
 
 Bilan de l’exécution 2023
 
@@ -1843,7 +1798,6 @@ L’exécution 2023 pour les PEC s’élève à 199,8 M€ en AE et 59,3 M€ en
 À fin 2023, on recense au total 62 350 PEC prescrits sur l’année (données arrêtées au 27 janvier 2024) financés avec un taux de prise en charge de 50,1 % du SMIC horaire brut, une quotité horaire hebdomadaire de 23,5 heures et une durée moyenne de 9,5 mois. En 2023, environ 17,7 % des PEC ont fait l’objet d’un cofinancement des conseils départementaux, soit une hausse par rapport à l’exécution 2022 (le taux de cofinancement y était alors de 15,2 %). Dans le même temps, la part de bénéficiaires du RSA a augmenté, entre 2022 et 2023 de 27,2 % à 31 % des titulaires d’un PEC.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLR – RAP – Budget général / Budget annexe -->
 
 La saisonnalité 2023 des contrats aidés non-marchands est assez proche de celle observée en 2022. Le premier trimestre 2022 était très dynamique en lien avec le très fort rythme de prescription en 2021. L’année 2023 présente un rythme de prescription assez stable. Au 1er semestre 2022, 46 % (contre 54 % en 2021) du total des PEC prescrits ont été signés. Les prescriptions du 2d semestre s’élèvent à 54 % (contre 46 % en 2022) du total.
 
@@ -1878,7 +1832,6 @@ En LFI 2023, les crédits prévus pour le coût du stock des contrats aidés pre
 En nomenclature, les dépenses relatives aux PEC constituent un transfert aux autres collectivités et les dépenses afférentes aux CIE jeunes constituent un transfert aux entreprises.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 55 -->
 
 #### SOUS-ACTION
 
@@ -1911,7 +1864,6 @@ Un groupement d’intérêt public « Plateforme de l’inclusion » a été cr�
 - locaux ou d’équipements.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLR – RAP – Budget général / Budget annexe -->
 
 En LFI 2023, la subvention pour charges de service public du GIP Plateforme de l’inclusion au titre du programme 102 s’élevait à 8,78 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’élève en 2023 à 8,49 M€ en autorisations d’engagement et crédits de paiement. L’écart de 0,29 M€ par rapport à la LFI s’explique par l’application d’une réserve de précaution sur la subvention pour charges de service public du GIP Plateforme de l’inclusion. Des précisions complémentaires sont apportées dans la partie « Opérateurs ».
 
@@ -1930,7 +1882,6 @@ La dépense 2023 totale s’élève à 1 324,1 M€ en autorisations d’engagem
 L’exécution Chorus 2023 se répartit de la manière suivante :
 
 <!-- p. 57 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 57 -->
 
 L’écart à la LFI 2023 correspond donc à une sur-exécution de 7,74 M€ en autorisations d’engagement et à une sous-exécution de 3,91 M€ en crédits de paiement (hors exonérations ACI).
 
@@ -1959,7 +1910,6 @@ L’État n’est pas le seul financeur. Un cofinancement par les départements 
 Le taux de cofinancement des conseils départementaux au sein des SIAE sur la base du conventionnement est de 8,5 % en moyenne, soit 123,3 M€ sur un conventionnement total de 1 453,9 M€. En 2022, le taux de cofinancement des conseils départementaux au sein des SIAE était de 9,1 %, soit 117,7 M€ sur un conventionnement total de 1 287,7 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLR – RAP – Budget général / Budget annexe -->
 
 La LFI 2023 prévoyait le financement par l’État de 95 364 ETP. Au 1er avril 2024, on recense 93 387 ETP réalisés en 2023, dont 88 185 ETP financés par l’État et 5 201 ETP financés par les conseils départementaux. Il convient toutefois de noter que les chiffres relatifs à l’exécution des ETP ne seront connus de manière définitive qu’à la fin du mois d’avril 2024. La répartition effective de ces ETP entre les différents types de structures de l’IAE diffère de celle initialement affichée dans le PAP pour 2023, en raison principalement du financement d’un nombre plus important d’ETP en ACI (45 % des aides au poste financées contre 39 % initialement inscrits en PAP 2023). L’aide au poste en ACI étant plus élevée que dans les autres types de structures de l’IAE, cette répartition conduit à ce que, à enveloppe budgétaire constante, le nombre total d’ETP réalisés soit inférieur à celui initialement programmé.
 
@@ -1990,7 +1940,6 @@ Les décaissements réels de l’ASP sont de 232,6 M€.
 Au 1er avril 2024, on recense 18 141 ETP réalisés en 2023 dans les EI, dont 18 122 ETP financés par l’État et 19 ETP financés par les conseils départementaux. Le sous-jacent en LFI 2023 était de 17 780 ETP financés par l’État. En nomenclature, cette dépense représente un transfert aux entreprises.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 59 -->
 
 ###### 1.1.4 - Entreprises de travail temporaire d’insertion (ETTI)
 
@@ -2019,7 +1968,6 @@ L’exécution réelle par Pôle emploi s’élève à 81 620 €. Cependant, en
 - CDI inclusion Ce dispositif, créé par la loi n° 2020-1577 du 14 décembre 2020 relative au renforcement de l’inclusion dans l’emploi par l’activité économique et à l’expérimentation « territoire zéro chômeur de longue durée », permet aux ACI, EI, ETTI et AI de recruter des personnes éligibles à l’IAE et âgées de plus de 57 ans en contrat à durée indéterminée d’inclusion. Ce contrat ouvre le droit à une aide au poste, prévue dans le cadre du conventionnement, d’un montant légal à 100 % du montant socle pour les 2 premières années et 70 % du montant socle, versés à la SIAE sans limite de durée, jusqu’au départ en retraite du bénéficiaire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLR – RAP – Budget général / Budget annexe -->
 
 La LFI pour 2023 ne prévoyait aucun crédit pour ce dispositif.
 
@@ -2040,7 +1988,6 @@ En outre, depuis 2019, trois dispositifs expérimentaux, retenus dans le cadre d
 - Convergence Cette expérimentation vise à adapter et renforcer l’accompagnement des personnes en situation de grande exclusion (ayant notamment connu un parcours de rue). L’accompagnement global et renforcé ainsi proposé aux salariés doit permettre d’améliorer de manière significative leur situation sociale et leur bien-être, préalable indispensable à leur insertion professionnelle.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 61 -->
 
 Initialement présent uniquement à Paris, dans 5 ACI, ce dispositif est aujourd’hui déployé dans 12 territoires (Paris, la métropole de Lyon, Lille, Nantes, Strasbourg, le département de la Charente, Marseille, Rouen, la Seine-Saint-Denis, la Somme, Rennes et le Grand Est), au sein de 64 ACI et au bénéfice d’environ 2 660 salariés.
 
@@ -2067,7 +2014,6 @@ La LFI pour 2023 prévoyait 25 M€ en crédits de paiement sur le programme 102
 L’exécution pour ce dispositif sur le volet accompagnement en 2023 est de 20,3 M€ en autorisations d’engagement et de 12,6 M€ en crédits de paiement. Ce dispositif comporte un volet d’allocation aux créateurs d’entreprise. Ce volet consiste dans le versement de primes de 1000 € par an à destination des jeunes de moins de 30 ans les plus fragiles du point de vue de leur profil social et professionnel. Cette prime vise à soutenir le jeune pour la mise en œuvre de son projet et lui faciliter l’accès aux financements (micro-crédits, crédit bancaire) par effet levier dans la phase de démarrage et de développement de son entreprise.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLR – RAP – Budget général / Budget annexe -->
 
 Les publics éligibles à la prime sont les jeunes en insertion de la tranche d’âge de 18 à 30 ans particulièrement fragilisés sur le marché du travail, ayant un projet ou une intention de création ou de reprise d’une activité économique ou d’entreprise.
 
@@ -2100,7 +2046,6 @@ La création du fonds d’inclusion dans l’emploi (FIE) en 2018, et plus préc
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 63 -->
 
 ##### 3. Mesures en faveur de l’emploi des personnes handicapées
 
@@ -2117,7 +2062,6 @@ L’exécution Chorus correspond aux versements de l’État à l’ASP. Initial
 L’exécution des dépenses s’élève à 424,16 M€ en autorisations d’engagement et de 387,17 M€ en crédits de paiement, soit une sous-exécution de 88,25 M€ en autorisations d’engagement et de 125,24 M€ par rapport aux montants prévus en LFI 2023 (462,41 M€ en autorisations d’engagement et en crédits de paiement auxquels s’ajoutent les 50 M€ initialement prévus pour être versés par l’Agefiph). Cette consommation intègre 54,6 M€ au titre des dotations exceptionnelles de trésorerie versée à l’ASP et une consommation négative de 15,5 M€ liée aux réallocations de trésorerie effectuées dans le cadre de la révision des modalités de facturation. Cette dépense correspond à l’exécution Chorus et est retracée par le tableau ci-après :
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLR – RAP – Budget général / Budget annexe -->
 
 Par ailleurs, en LFI 2023 il était prévu une contribution de l’Agefiph à hauteur de 50 M€. Celle-ci s’est élevée à 25 M€. Leur versement tardif a conduit à une non-utilisation de ces crédits et à l’absence de paiements des dernières factures de l’année.
 
@@ -2138,7 +2082,6 @@ Les PRITH définissent les plans d’actions en matière d’accès et maintien 
 Les crédits prévus en LFI 2023 s’élevaient à 4,61 M€ en autorisations d’engagement et en crédits de paiement. L’exécution s’élève à 3,12 M€ en autorisations d’engagement et 3,68 M€ en crédits de paiement. Cette sous-exécution s’explique par l’application de la réserve de précaution de 5 % ainsi que par des besoins des DREETS moins importants que ceux anticipés en LFI 2023. L’écart entre AE et CP résulte des restes à payer sur les marchés passés par les DREETS dans le cadre des PRITH. Cette dépense de titre 6 constitue un transfert aux autres collectivités.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 65 -->
 
 ##### 4. Accompagnement renforcé des jeunes vers l’emploi
 
@@ -2165,7 +2108,6 @@ Les missions locales sont chargées de l’accompagnement des jeunes les plus é
 La dotation prévue en LFI 2023 s’élevait à 633,2 M€ en autorisations d’engagement et en crédits de paiement avant mise en réserve (601,5 M€ en AE et en CP après mise en réserve) pour couvrir le fonctionnement des missions locales. Cette dotation comprend notamment les dépenses liées aux financements de l’union nationale des missions locales (UNML) et des associations régionales des missions locales (ARML), l’accompagnement des jeunes en CEJ avec un objectif de 200 000 entrées en 2023, ainsi que les crédits relatifs au financement de la mise en œuvre de l’obligation de formation prévue par la loi n° 2019-791 du 26 juillet 2019 pour une école de la confiance, à hauteur de 20 M€ en autorisations d’engagement et crédits de paiement.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution 2023, qui s’élève à 614,85 M€ en autorisations d’engagement et 618,6 M€ en crédits de paiement, est répartie comme suit :
 
@@ -2186,7 +2128,6 @@ Les crédits prévus en LFI 2023 au titre de cette allocation étaient de 120,8 
 L’exécution est de 87,95 M€ en autorisations d’engagement et en crédits de paiement en 2023. Concernant les jeunes accompagnés en mission locale, l’exécution 2023 s’élève à 87,95 M€ en autorisations d’engagement et en crédits de paiements. En 2023, 265 557 nouvelles entrées ont été constatées en PACEA et 154 232 jeunes ont touché au moins une fois une allocation dans l’année. Ces crédits intègrent également les dépenses en faveur du Parcours d’intégration par l’acquisition de la langue (PIAL) qui constitue une phase spécifique du PACEA pour de jeunes étrangers extra-européens qui ne disposent pas d’un niveau minimal de maîtrise du français leur permettant d’entrer dans les dispositifs de droit commun d’insertion sociale et professionnelle.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 67 -->
 
 Pour les jeunes accompagnés par Pôle emploi, aucun versement n’a été effectué pour les jeunes que l’opérateur accompagne, dans la mesure où les demandes d’avance présentées par Pôle emploi indiquaient un solde en faveur de l’État. Pour autant, fin décembre 2023, Pôle emploi estime que les prestations versées pour l’allocation ponctuelle sur l’année 2023 s’élèvent à près de 1,2 M€ bénéficiant à environ 350 jeunes par mois.
 
@@ -2219,12 +2160,10 @@ Ce dispositif est également financé par les collectivités locales – en part
 Le tableau ci-dessous reprend, hors produits comptables, les ressources agrégées des écoles de la deuxième chance en 2021 et 2022, dernières données disponibles à date, l’année 2023 n’étant pas encore consolidée.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLR – RAP – Budget général / Budget annexe -->
 
 La dotation inscrite en LFI pour 2023 était de 35,5 M€ en autorisations d’engagement et en crédits de paiement. Le total des crédits disponibles, à la suite de la loi n° 2023-1114 du 30 novembre 2023 de finance de fin de gestion pour 2023 prévoyant une minoration des crédits de 1,78 M€ en AE et CP, s’est élevé à 33,73 M€ en autorisations d’engagement et en crédits de paiement. Les dépenses 2023 s’élèvent à 28,10 M€ en autorisations d’engagement et à 26,56 M€ en crédits de paiement. L’écart d’exécution entre les autorisations d’engagement et les crédits de paiement s’explique par des charges à payer 2023 qui seront honorées en 2024.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 69 -->
 
 Environ 16 876 jeunes ont été accueillis en 2023, conformément à la budgétisation 2023 qui prévoyait un nombre d’entrées à hauteur de 17 000.
 
@@ -2259,7 +2198,6 @@ Le montant de l’allocation est revalorisé le 1er avril de chaque année, par 
 Un montant de 888,20 M€ en autorisations d’engagement et en crédits de paiement a été ouvert en LFI 2023 au titre de l’allocation CEJ, dont 153,20 M€ en autorisations d’engagement et en crédits de paiement pour les jeunes suivis par Pôle emploi, et 735 M€ en autorisations d’engagement et en crédits de paiement pour les jeunes accompagnés en mission locale.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLR – RAP – Budget général / Budget annexe -->
 
 Il est à noter que ces crédits intègrent également le financement des fins de parcours en Garantie jeunes 2022, les dernières entrées dans ce dispositif ayant été réalisées en février 2022 (24 283 entrées en 2022).
 
@@ -2282,7 +2220,6 @@ CEJ-Logement Il est également à noter qu’un montant de 10 M€ en autorisati
 Au total, 3 M€ ont été ouverts en autorisations d’engagement et en crédits de paiement en LFI 2023 pour soutenir la mise en œuvre du plan d’accompagnement « Objectif 1er emploi » déployé par l’APEC pour répondre aux besoins du public des jeunes diplômés. L’exécution 2023 s’élève à 1,80 M€ en crédits de paiement correspondant au solde de la convention 2021-2022, dont l’objectif était d’accompagner 40 000 jeunes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 71 -->
 
 ##### 6. Service public de l’insertion et de l’emploi
 
@@ -2307,7 +2244,6 @@ Dans le cadre de l’accompagnement rénové des bénéficiaires du revenu de so
 L’objectif des expérimentations est de tester sur un bassin d’emploi les modalités opérationnelles induites par les principes prévus par la réforme France Travail, et en particulier les procédures de diagnostic et d’orientation, l’intensification et le suivi dans l’accompagnement socioprofessionnel, la mobilisation des professionnels et des entreprises, une nouvelle gouvernance partagée et la mobilisation d’outils numériques partagés. Les expérimentations concernent 17 conseils départementaux et la Métropole de Lyon qui ont identifié des bassins d’emploi couvrant un nombre de bénéficiaires du RSA entre 800 et 3 000.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution 2023 s’élève à 21,94 M€ en autorisations d’engagement et 13,94 M€ en crédits de paiement, dont 15,68 M€ en autorisations d’engagement et 9,41 M€ en crédits de paiement pour la contractualisation avec les Conseils départementaux. En outre, 6,26 M€ en autorisations d’engagement ont été conventionnés avec Pôle emploi pour l’accompagnement rénové des bénéficiaires du RSA, représentant 4,53 M€ de crédits de paiement en 2023.
 
@@ -2340,7 +2276,6 @@ Les crédits inscrits en LFI 2023 étaient de 44,94 M€ en autorisations d’en
 L’écart entre la LFI 2023 et l’exécution 2023 s’explique par un nombre de bénéficiaires du dispositif moindre que prévu en budgétisation. Le projet annuel de performance 2023 prévoyait 2 480 emplois financés au 31 décembre 2023. À cette date, 60 territoires étaient habilités et 71 entreprises à but d’emploi (EBE) employaient 2 269 équivalents temps plein (ETP), contre 1 320 ETP au 31 décembre 2022, dont 1 932 réellement exécutés (l’écart par rapport au volume d’ETP contractualisés tenant aux absences, pour arrêt maladie par exemple). Les ETP moyens pris en charge au titre du financement de la CDE étaient de 1 631 en 2023.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 73 -->
 
 ##### 8. Mobilité des demandeurs d’emploi Actions en faveur de la mobilité des demandeurs d’emploi
 
@@ -2357,7 +2292,6 @@ Les crédits prévus en LFI pour 2023 s’élevaient à 8,98 M€ en autorisatio
 La dépense sur l’exercice 2023 s’élève à 9,61 M€ en AE et CP. L’écart entre la LFI et la consommation découle de l’actualisation des prévisions des organismes de sécurité sociale.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p074-t167 pages=74 -->
 - **Titre** : ACTION 03 – Plan d'investissement des compétences
@@ -2395,7 +2329,6 @@ Les principales dépenses sont présentées ci-après :
 Dans cette optique, l’appel à projet (AAP) « Repérage » a été lancé en 2019. L’objectif de cet AAP est d’amplifier et structurer les démarches territoriales à visée de repérage et de mobilisation des jeunes de 16 à 25 ans ni scolarisés, ni en emploi, ni en formation. Cet AAP est national mais décliné régionalement par les D(R)EETS, en concertation avec les autres acteurs du territoire pour prendre en compte les spécificités locales.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 75 -->
 
 En 2021, une nouvelle vague de l’AAP a été lancée et de nombreux projets déjà sélectionnés lors de la première vague ont fait l’objet d’un abondement. Certains de ces nouveaux financements ont démarré en 2022. Le PLF 2023 prévoyait donc 21,0 M€ de CP correspondant à des restes à payer sur engagements d’années antérieures.
 
@@ -2419,7 +2352,6 @@ Supplémentaires). La consommation des crédits s’est élevée à 49 000 € e
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2467,7 +2399,6 @@ Supplémentaires). La consommation des crédits s’est élevée à 49 000 € e
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 77 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2519,7 +2450,6 @@ Le schéma d’emplois consolidé des opérateurs rattachés au programme 102 se
 Le schéma d’emplois réalisé en 2023 par les opérateurs rattachés au programme 102 est très en-deçà du schéma d’emplois sous-jacent à la loi de finance pour 2023. Cet écart tient principalement à une réalisation inférieure pour ce qui concerne Pôle emploi. À cet égard, la sous-exécution constatée en 2023 constitue le pendant mécanique de la nette sur-exécution enregistrée en 2022. Pôle emploi respecte cependant en 2023 le plafond d’emplois qui lui est assigné.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -2544,7 +2474,6 @@ L’année 2023 s’inscrit dans la continuité de la forte reprise d’activit�
 La hausse de l’activité de l’établissement s’accompagne du déploiement de plusieurs mesures en année pleine dont l’ouverture des centres le weekend. En 2023, l’EPIDE a accentué son action en faveur des quartiers prioritaires de la politique de la ville, pour atteindre un taux de jeunes résidant en QPV de 33 % (+4 % par rapport à l’année précédente). Par ailleurs, le conseil scientifique de l’établissement a été mis en place par l’arrêté du 13 novembre 2023.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 79 -->
 
 <!-- tableau id=p079-t165 pages=79 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -2585,7 +2514,6 @@ La hausse de l’activité de l’établissement s’accompagne du déploiement 
 - De ressources fléchées PIC à hauteur de 1,3 M€. À noter qu’un versement de 5,9 M€ issu du plan d’investissement dans les compétences (PIC) a été effectué le 29 décembre 2023 à l’EPIDE mais que celui-ci n’a été constaté que début janvier 2024. Aussi, ce montant sera intégré dans les recettes 2024 de l’établissement.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2631,7 +2559,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 81 -->
 
 <!-- tableau id=p081-t141 pages=81 -->
 - **Titre** : TRÉSORERIE
@@ -2689,7 +2616,6 @@ Le niveau de trésorerie non fléchée représente, à fin 2023, 49 jours de fon
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p082-t151 pages=82 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2751,7 +2677,6 @@ Le niveau de trésorerie non fléchée représente, à fin 2023, 49 jours de fon
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 83 -->
 
 <!-- tableau id=p083-t136 pages=83 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2785,7 +2710,6 @@ Le groupement d’intérêt public « Plateforme de l’inclusion » a été cr�
 - participer au développement de démarches numériques innovantes d’intérêt général, en particulier dans le domaine de l’insertion professionnelle.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLR – RAP – Budget général / Budget annexe -->
 
 La liste détaillée des produits gérés par le GIP figure ci-après :
 
@@ -2818,7 +2742,6 @@ Les membres du GIP sont l’État, représenté par le ministre chargé de l’e
 - 4,80 M€ pour des dépenses d’investissement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 85 -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -2870,7 +2793,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 - La quote-part de reprise sur les financements rattachés à des actifs de 439 407 € correspond aux amortissements des financements reçus (pour mémoire 4 797 500 € en 2023).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLR – RAP – Budget général / Budget annexe -->
 
 - D’un produit de 3 031 € de l’assurance prévoyance.
 
@@ -2921,7 +2843,6 @@ Le niveau de trésorerie est de 2,7 M€ fin 2023 contre 2,2 M€ fin 2022, soit
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023. En 2023, la masse salariale représente 2 998 687 €, soit une consommation des crédits disponibles après le vote du budget rectificatif (3,1 M€) à hauteur de 96,7 %.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 87 -->
 
 En 2023, le plafond d’emplois du GIP plateforme de l’inclusion est de 35 équivalents temps plein annuel travaillé (ETPT). La réalisation en termes d’emploi s’élève à 31 ETPT, correspondant à un effectif de 35 agents. Un schéma d’emploi de +5 ETP a été réalisé, correspondant à sept recrutements et à deux départs fin 2023.
 
@@ -2958,7 +2879,6 @@ Dans le cadre du plan d’investissement dans les compétences (PIC), Pôle empl
 - la Préparation opérationnelle à l’emploi individuelle (PŒI), les Aides à la formation préalable au recrutement (AFPR) et les AFEST permettant à un employeur qui ne parvient pas recruter pour un poste donné de bénéficier d’une aide financière, en amont de l’embauche, pour former un demandeur d’emploi ainsi que la fin du challenge DELD, une enveloppe destinée à financer des initiatives innovantes des équipes de Pôle emploi en vue de favoriser le retour à l’emploi des demandeurs d’emploi de longue durée, ont également été financés à hauteur de 124,4 M€ ;
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLR – RAP – Budget général / Budget annexe -->
 
 - la mise en œuvre du marché de formations à distance (FOAD) débuté fin mars 2020 pour 123 M€ en 2023,
 
@@ -3010,7 +2930,6 @@ Au total, le financement des formations et dispositifs supplémentaires dans le 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 89 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En LFI 2023, la subvention pour charges de service public de Pôle emploi au titre du programme 102 s’élevait à 1 250,5 M€ en autorisations d’engagement et en crédits de paiement. La dépense s’élève en 2023 à 1 222,4 M€ en autorisations d’engagement et crédits de paiement. L’écart de 28,1 M€ par rapport à la LFI s’explique par l’application transversale de la réserve de précaution. Par ailleurs, le tableau présenté précédemment est entaché s’agissant de la subvention pour charges de service public d’une erreur d’imputation qui majore à tort le montant correspondant. Une partie des financements versés à Pôle emploi au titre de l’expérimentation de l’accompagnement rénové des bénéficiaires du RSA ont en effet été imputés en subvention pour charges de service public alors qu’ils constituent des transferts.
 
@@ -3021,7 +2940,6 @@ Par ailleurs, Pôle emploi est un des principaux acteurs qui réalise les dépen
 Ces deux éléments expliquent donc l’écart entre le total des financements de l’État du tableau ci-dessus et la subvention de l’État présentée dans le tableau ci-dessous, qui reprend exactement les éléments du compte financier pour 2023 qui a été approuvé par le conseil d’administration de l’opérateur le 29 mars 2024.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -3071,7 +2989,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 - 1 175,5 M€ au titre de crédits d’intervention dont principalement 1 130,9 M€ au titre du plan d’investissement dans les compétences, 19,7 M€ au titre de la revalorisation de la rémunération de fin de formation (pour les entrées en formation débutées en 2022 et se terminant en 2023), 15,7 M€ au titre des prestations d’accompagnement pour le CEJ et 9,2 M€ d’autres financements divers.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 91 -->
 
 Pôle emploi a également inscrit dans ses produits 2023 d’autres subventions à hauteur de 4,9 Md€ dont 4,3 Md€ au titre de la contribution de l’assurance chômage et d’autres produits à hauteur de 641,5 M€ dont 272,3 M€ au titre de financement européens, 60,2 M€ au titre de l’accompagnement dans le cadre du contrat de sécurisation professionnelle (CSP) financé par l’Unédic, 67,6 M€ de reprise sur provision et 241,4 M€ d’autres produits divers.
 
@@ -3105,7 +3022,6 @@ Il est à noter que la trésorerie de l’opérateur a décru fin 2023. La trés
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p092-t151 pages=92 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3129,7 +3045,6 @@ Paradoxalement, le schéma d’emplois sous-jacent à ces effectifs sous plafond
 # PROGRAMME 103 : Accompagnement des mutations économiques et développement de l'emploi
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3150,7 +3065,6 @@ Le programme 103 finance l’accompagnement des branches professionnelles et des
 Lancé en 2018, le premier plan d’investissement dans les compétences (PIC) appuyant notamment le financement de formation des demandeurs d’emploi pour répondre aux besoins des personnes les plus éloignées de l’emploi et aux tensions de recrutement a pris fin en 2023. Le PIC s’est ainsi donné pour objectif de former les peu diplômés et les jeunes décrocheurs, mais aussi d’autres populations vulnérables. Les efforts réalisés sur la période ont permis de former en cinq ans plus d’1,5 millions de personnes distinctes ayant un niveau de diplôme inférieur au baccalauréat, dont 450 000 jeunes peu diplômés. En 2023, les peu diplômés représentent plus de la moitié des bénéficiaires et se composent en majorité de jeunes (57 %). Parmi les entrées en formation, les formations qualifiantes sont celles qui comptabilisent le plus d’entrées en 2023 (46 % des entrées). Par ailleurs, à l’issue des formations d’adaptation aux postes déployées par Pôle emploi, le taux d’accès à l’emploi dans les six mois suivant la fin d’une formation pour les sorties 2023 était de 80 % pour l’action de formation préalable au recrutement (l’AFPR) et de 83 % pour la préparation opérationnelle à l’emploi individuelles (PŒI).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 95 -->
 
 L’État a lancé en 2023 les négociations d’un nouveau cycle pluriannuel de pactes régionaux pour la période 2024-2027 doté d’un budget de 4 Md€ pour renforcer l’effort financier des Régions qui se traduira par la signature en 2024 d’un Protocole cadre pluriannuel entre les régions et l’État et des conventions financières associées, qui vise à prendre en compte les spécificités des situations régionales tout en apportant une réponse renforcée aux besoins des secteurs en tension. Stimuler l’emploi et la productivité
 
@@ -3173,7 +3087,6 @@ Les nouvelles perspectives offertes par la loi du 27 décembre 2023 visant à fa
 Depuis 2020, 63 métiers considérés comme émergents ont été sélectionnés et 91 certifications professionnelles préparant à ces métiers ont fait l’objet d’une procédure d’enregistrement simplifiée dans le RNCP dont 15 au titre de l’année 2023. Les efforts conduits en termes de qualité et volume ont permis une baisse significative du nombre de certifications professionnelles enregistrées : 4 695 certifications professionnelles enregistrées au 31 décembre 2023 contre 7 966 au 1er janvier 2019 et 1 146 certifications et habilitations étaient enregistrées dans le RS au 31 décembre 2023 contre 2 178 actives au 1er janvier 2019. En 2023, France compétences a poursuivi la politique de contrôle des certificateurs et de leurs partenaires en coordination avec celle de la Caisse des dépôts et consignations. 180 procédures de contrôle ont été menées depuis avril 2021, 112 ont abouti à une mise en demeure dont 100 ont fait l’objet d’une mise en conformité et 3 ont fait l’objet d’une décision de retrait des répertoires (dont 2 certifications réactivées à la suite d’un recours gracieux).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLR – RAP – Budget général / Budget annexe -->
 
 ##### L’Agence pour la formation professionnelle des adultes (Afpa)
 
@@ -3228,7 +3141,6 @@ La commission de suivi pour 2023 a constaté la mise en œuvre des actions prév
 ##### INDICATEUR 5.1 : Nombre d'emplois francs signés au 31 décembre de l'année considérée
 
 <!-- p. 97 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 97 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3275,7 +3187,6 @@ Les priorités pour 2022 et 2023 ont été fixées par l’instruction du 18 jan
 - la rédaction de la décision sur recours et le traitement du contentieux administratif.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLR – RAP – Budget général / Budget annexe -->
 
 Un travail conjoint d’identification des dysfonctionnements et des fraudes a été mené avec la Caisse des dépôts et consignations conduisant cette dernière à signaler de nombreux organismes aux services déconcentrés. Ces signalements conduisent à des contrôles complexes et chronophages. Or, il convient de noter que les contrôles engagés à la suite de signalements ou plaintes demandent un important travail de reconstitution des moyens pédagogiques et techniques mis en œuvre pour la réalisation des actions de formation (croisement des données entre présence des stagiaires, présence des formateurs, traçabilité des travaux pédagogiques réalisés notamment en cas de formation à distance et disponibilité des locaux). Lorsqu’il est constaté que les actions n’ont pas été totalement réalisées, les sanctions prises génèrent des contentieux et la production des mémoires diminue d’autant la capacité des services à engager de nouveaux contrôles.
 
@@ -3302,7 +3213,6 @@ Source des données: SI-EDEC (MISI).
 Mode de calcul: comptabilisation des accords nationaux en cours au 31 décembre.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 99 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3337,7 +3247,6 @@ Ces démarches sont également déployées au niveau territorial par les service
 En outre, les actions prévues dans les EDEC ont continué d’être déployées en 2023 pour développer l’emploi de demain, dans le cadre de la transition écologique des transports (EDEC Automobile, EDEC Mobilités) et du secteur agroalimentaire (Charte Emploi alimentaire avec les 50 branches relevant d’OCAPIAT), de la transition énergétique (EDEC Nucléaire), ou encore en prévision des Jeux Olympiques et paralympiques de 2024 (EDEC des grands événements culturels et sportifs). Enfin, certains EDEC sont particulièrement complexes à suivre car multibranches et pluri-OPCO, structurés autour d’enjeux transverses et de problématiques RH partagées, telles que l’accompagnement des mobilités professionnelles. C’est le cas de l’EDEC Grand Âge Autonomie qui réunit les cinq branches professionnelles intervenant dans le champ, quatre organismes relais (l’OPCO Santé, l’OPCO EP, Uniformation et IPERIA) ainsi que de la DGEFP, la DGCS et la DGOS. Cet EDEC qui devait se terminer le 29 décembre 2023 a été prolongé au 30 juin 2025.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3387,7 +3296,6 @@ Commentaires techniques
 Source des données : OPCO, calcul DGEFP
 
 <!-- p. 101 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 101 -->
 
 Mode de calcul : pour la production de la réalisation 2023, l’alimentation des données parcours est toujours issue des données inter OPCO. Alors qu’en 2021 et 2022, l’indicateur parcours était précalculé par les OPCO, l’industrialisation de la production des indicateurs FNE en 2023 par la DGEFP conduit à calculer directement l’indicateur sur la base des données brutes transmises par les OPCO (données arrêtées au 31/12/2023).
 
@@ -3425,7 +3333,6 @@ Le secteur de l’industrie demeure fortement représenté avec près d’un tie
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -3460,7 +3367,6 @@ La libéralisation de l’offre de formation par apprentissage par la réforme d
 Si l’apprentissage doit demeurer une solution privilégiée de formation pour les plus jeunes et les premiers niveaux de qualifications, le développement attendu pour ces derniers n’a pas été atteint, et certains obstacles demeurent, tant pour les potentiels candidats à l’apprentissage que pour les employeurs. Les plus jeunes et les moins qualifiés cumulent ainsi souvent d’autres difficultés, notamment sociales et financières, qui peuvent percuter leur projet de formation en apprentissage et qui pourraient expliquer la stagnation en termes de volume des contrats préparant à des diplômes de niveau 3 et 4. Les territoires sont pleinement mobilisés pour accompagner les jeunes vers l’apprentissage à travers la mise en œuvre des cellules régionales interministérielles d’accompagnement vers l’apprentissage. Des outils sont déployés en lien avec les services d’orientation pour favoriser le choix de l’apprentissage à l’issue du premier cycle de l’enseignement secondaire.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 103 -->
 
 #### INDICATEUR
 
@@ -3493,7 +3399,6 @@ Note : l’emploi mesuré par InserJeunes inclut en janvier 2023 l’emploi sala
 Le taux d’insertion dans l’emploi des salariés ayant bénéficié d’un contrat d’apprentissage s’établit à plus de 63 % pour l’année 2023. Ce taux est supérieur à la cible établie ce qui conforte l’impact positif de l’apprentissage sur l’insertion professionnelle des apprentis qui est une voie d’excellence et dont la qualité est reconnue par les employeurs. En effet, une fois leur titre ou diplôme obtenu, les salariés ayant bénéficié d’un contrat d’apprentissage disposent des compétences nécessaires pour s’intégrer aisément en milieu professionnel, ce qui facilite leur entrée sur le marché du travail notamment par rapport aux sortants de la voie scolaire. Un recul de -0,3 point est toutefois perceptible entre 2022 et 2023 ce qui s’explique par la conjoncture économique marquée par une légère hausse du chômage des jeunes.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3530,7 +3435,6 @@ L’absence de résultats sur l’année 2023 s’explique par un changement de 
 Si les difficultés de recrutement persistent, de nouvelles possibilités de parcours professionnalisants sont ouvertes dans les métiers en tension avec la mise en œuvre de l’expérimentation permettant la conclusion de contrats de professionnalisation associant des actions de validation des acquis de l’expérience qui se poursuivra jusqu’en février 2026.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 105 -->
 
 #### OBJECTIF 4 – Edifier une société de compétences : contribution du Programme d'investissements dans les compétences (PIC)
 
@@ -3576,7 +3480,6 @@ Dans une optique volumétrique visant à atteindre les objectifs additionnels fi
 Dans la grande majorité des Régions, l’obligation de prescription par un opérateur du service public de l’emploi (SPE) a été levée, afin de limiter la dépendance des organismes de formation aux prescripteurs habituels et d’ouvrir le champ de l’orientation à un spectre plus large d’acteurs. Des politiques d’information et de communication massive auprès des acteurs de l’orientation, de la formation et de l’emploi mais aussi des publics visés par les dispositifs ont pu constituer un levier pour la montée en charge de dispositifs.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3632,7 +3535,6 @@ Note : Depuis 2018, la base BREST comporte des données identifiantes permettant
 La formation professionnelle est un instrument de politique publique pertinent pour favoriser l’accès à l’emploi des personnes qui en sont le plus éloignées. Ces personnes sont pourtant celles qui connaissent plus de difficultés pour y accéder. Le PIC s’est ainsi donné pour objectif de former les peu diplômés et les jeunes décrocheurs, mais aussi d’autres populations vulnérables. Les efforts réalisés sur la période ont permis de former en cinq ans plus d’1,5 millions de personnes distinctes ayant un niveau de diplôme inférieur au baccalauréat, dont 450 000 jeunes peu diplômés. La part des peu diplômés a légèrement progressé sur la période pour atteindre 53 % en 2023, en particulier pour les jeunes peu diplômés (57 %).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 107 -->
 
 #### INDICATEUR
 
@@ -3688,7 +3590,6 @@ Dénominateur : Nombre de formations au bénéfice des demandeurs d’emploi lon
 L’effort financier a permis de stimuler une hausse des entrées en formation des personnes en recherche d’emploi sur l’ensemble de la période même si des fluctuations ont eu lieu du fait de la crise sanitaire. L’année 2022 enregistre 850 000 entrées en stages de la formation professionnelle (champ Brest), plus de 180 000 entrées dans les nouveaux programmes nationaux du PIC et 570 000 entrées via le CPF dit « autonome ». Sur le champ des stagiaires de la formation professionnelle (tous financeurs confondus), l’effort s’est concentré sur les formations certifiantes et de préparation courte à l’emploi. Le nombre de formations à visée préparatoire a également augmenté en volume mais plus marginalement. Toutefois, la part des entées en formation certifiante reculent dans la plupart des territoires, les acteurs évoquant un contexte conjoncturel plus favorable à la reprise d’emploi qu’à l’entrée en formation.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -3736,7 +3637,6 @@ Mode de calcul  : Nombre d’emplois franc signés au 31 décembre de l’année
 Les données sont pour le moment provisoires et continueront d’évoluer au cours du premier trimestre 2024.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 109 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3747,7 +3647,6 @@ Entre 2022 et 2023, les objectifs fixés pour les emplois francs ont diminué 30
 La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3792,7 +3691,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 111 -->
 
 <!-- tableau id=p111-t177 pages=111 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -3833,7 +3731,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3873,7 +3770,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 113 -->
 
 <!-- tableau id=p113-t177 pages=113 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -3911,7 +3807,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p114-t152 pages=114 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3949,7 +3844,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 115 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3999,7 +3893,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p116-t136 pages=116 -->
 - **Titre** : DÉCRETS D'ANNULATION DE FDC OU DE ADP
@@ -4047,7 +3940,6 @@ La loi de finance pour 2024 prévoit une cible de 25 000 emplois francs.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 117 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4085,10 +3977,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 119 -->
 
 ## Justification au premier euro
 
@@ -4135,7 +4025,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 PLR – RAP – Budget général / Budget annexe -->
 
 La dépense en AE présentée dans le tableau de synthèse ci-dessus correspond ainsi aux engagements Chorus de l’année desquels sont déduits les montants liés aux retraits d’engagement juridique budgétaire (REJB) et aux rétablissements de crédits. La dépense en AE présentée par la DGEFP dans les parties littérales de cette justification au premier euro correspond quant à elle aux engagements Chorus de l’année desquels sont déduits les montants liés aux seuls REJB ayant donné lieu à un recyclage de crédits et aux rétablissements de crédits.
 
@@ -4166,7 +4055,6 @@ Deux amendements de -5 M€ en AE=CP ont été votés par le Parlement :
 - Un amendement pour diminuer les crédits finançant les emplois francs.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 121 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -4203,7 +4091,6 @@ Les mouvements réglementaires correspondent :
 - Un décret de transfert sortant couvrant principalement les engagements complémentaires au titre du Plan Imprimeries et le financement du Programme AGIR par le Ministère de l’Intérieur.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLR – RAP – Budget général / Budget annexe -->
 
 La loi de fin de gestion a procédé à :
 
@@ -4235,7 +4122,6 @@ Le principe d’une réserve initiale uniforme de 5 % des crédits a été appli
 Les crédits ouverts dans le cadre du plan d’investissement dans les compétences (PIC) n’ont pas fait l’objet d’un traitement particulier et un taux de mise en réserve initiale de 5 % a également été appliqué. Un surgel de 226 M€ en AE en CP a été appliqué pour tenir compte de la révision à la baisse de la dépense relative à l’activité partielle et à l’activité partielle de longue durée. Un second gel de 118,25 M€ en AE et 125,79 M€ en CP a été appliqué dans le cadre du surgel transverse en mai.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 123 -->
 
 ### Dépenses pluriannuelles
 
@@ -4263,7 +4149,6 @@ Les crédits ouverts dans le cadre du plan d’investissement dans les compéten
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -4294,7 +4179,6 @@ Les crédits ouverts dans le cadre du plan d’investissement dans les compéten
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 125 -->
 
 <!-- tableau id=p125-t171 pages=125 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4328,7 +4212,6 @@ Les crédits ouverts dans le cadre du plan d’investissement dans les compéten
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -4372,7 +4255,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 127 -->
 
 #### SOUS-ACTION
 
@@ -4409,7 +4291,6 @@ L’approche peut être sectorielle (exemple : secteur du gaz), transversale (gr
 - EDEC Industrie ferroviaire avec la filière ferroviaire et l’OPCO 2I ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLR – RAP – Budget général / Budget annexe -->
 
 - EDEC inclusion numérique avec 16 branches professionnelles et UNIFORMATION ;
 
@@ -4430,7 +4311,6 @@ Cette dépense constitue, en nomenclature, un transfert aux ménages, aux entrep
 Une partie des crédits des contrats de plan État-région (CPER) permet de financer des actions de gestion prévisionnelle des emplois et des compétences. Cette dépense fait l’objet de plus amples développements dans la partie « Contrats de plan État-région » (CPER). Les crédits prévus en LFI pour 2023 s’élevaient à 14,1 M€ en autorisations d’engagement et 14,4 M€ en crédits de paiement. Ces crédits ont été complétés par un décret de transfert à partir du plan de relance, à hauteur de 0,06 M€ en autorisations d’engagement et 0,01 M€ en crédits de paiement. La loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023 a annulé une partie de ces crédits à hauteur de 0,70 M€ en autorisations d’engagement et 0,72 M€ en crédits de paiement portant le montant total des crédits disponibles à hauteur de 13,4 € en autorisations d’engagement et 13,7 M€ en crédits de paiement. La consommation Chorus s’est élevée à 5,9 M€ en autorisations d’engagement et 7,0 M€ en crédits de paiements. Après correction des retraits d’engagements juridiques basculés (0,7 M€ en AE), la dépense au titre de l’exercice 2023 s’est élevée à 6,7 M€ en autorisations d’engagements et 7 M€ en crédits de paiement, dont 0,06 M€ en autorisations d’engagement et 0,04 M€ en crédits de paiement au titre de la consommation de crédits portée par le plan de relance.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 129 -->
 
 Cette dépense constitue, en nomenclature, un transfert aux entreprises, aux collectivités territoriales et aux autres collectivités.
 
@@ -4453,7 +4333,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux a
 Le dispositif Transitions collectives (Transco) permet aux entreprises d’anticiper les mutations économiques de leur secteur et d’accompagner les salariés afin qu’ils puissent se reconvertir sur des métiers porteurs au sein de leur bassin de vie et d’emploi. Le dispositif a donc pour objectif de protéger les salariés dont l’emploi est fragilisé en leur proposant de développer leurs compétences dans le cadre d’un cycle maximum de 24 mois de formations certifiantes tout en sécurisant la rémunération du salarié pendant la durée du parcours avec un maintien du contrat de travail. Ce dispositif vise ainsi à favoriser la mobilité professionnelle et les reconversions à l’échelle d’un territoire. Le dispositif vient compléter les différents outils visant à accompagner les mutations économiques auxquelles sont confrontées les entreprises et les salariés.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLR – RAP – Budget général / Budget annexe -->
 
 Les crédits ouverts en LFI 2023 s’élevaient à 50 M€ en autorisations d’engagement et 20 M€ en crédits de paiement. Ces crédits ont été complétés par des reports à hauteur de 3,1 M€ en autorisations d’engagement et 8,3 M€ en crédits de paiement. La loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023 a annulé une partie de ces crédits à hauteur de 31,5 M€ en autorisations d’engagement et 17,5 M€ en crédits de paiement portant le montant total des crédits disponibles à hauteur de 21,6 M€ en autorisations d’engagement et 10,8 M€ en crédits de paiement. La consommation Chorus s’est élevée à -22,4 M€ en autorisations d’engagement, dont -42,6 M€ au titre du plan de relance, et 12,3 M€ en crédits de paiement, dont 0,2 M€ au titre du plan de relance. Après correction des retraits d’engagements juridiques basculés (42,6 M€ en AE, dont 42,6 M€ au titre de la relance et 0,02 M€ hors relance), la dépense au titre de l’exercice 2023 s’est élevée à hauteur de 20,2 M€ en autorisations d’engagement et 12,3 M€ en crédits de paiement, dont 0,2 M€ en crédits de paiement au titre du plan de relance.
 
@@ -4476,7 +4355,6 @@ Une évaluation du dispositif a été réalisé sur 2022 et 2023 en trois volets
 L’évaluation « Les emplois francs incitent-ils à embaucher des personnes résidant dans un quartier prioritaire de la politique de la ville ? » menée par la DARES a été publiée en septembre 2023. Le principal résultat réside dans le « fort effet d’aubaine » associé au dispositif : parmi les employeurs ayant eu recours aux emplois francs en 2022, 77 % déclarent qu’ils auraient recruté la même personne, et au même moment, en l’absence d’aide. 6 % des recrutements n’auraient pas eu lieu en l’absence du dispositif et 5 % des recrutements auraient bénéficié à une autre personne.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 131 -->
 
 Les crédits prévus en LFI 2023 sur le programme 103 s’élevaient à 294,7 M€ en autorisations d’engagement et 156,1 M€ en crédits de paiement. La dépense au titre de l’exercice 2023 s’élève à 235,8 M€ en autorisations d’engagement et 115,6 M€ en crédits de paiement, dont 0,89 M€ de crédits issus de la relance.
 
@@ -4507,7 +4385,6 @@ La dépense au titre de l’exercice 2023 s’est élevée, quant à elle, à -1
 Afin de répondre aux conséquences économiques durables de la crise sanitaire, un dispositif spécifique d’activité partielle dit « activité partielle de longue durée » (APLD) a été créé à l’été 2020. L’APLD est un dispositif de soutien à l’activité économique qui offre la possibilité à une entreprise, confrontée à une réduction durable de son activité qui n’est pas de nature à compromettre sa pérennité, de diminuer l’horaire de travail de ses salariés (dans la limite d’une réduction de 40 % de la durée du travail), et de recevoir pour les heures non travaillées une allocation, en contrepartie d’engagements en matière de maintien dans l’emploi et de formation.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLR – RAP – Budget général / Budget annexe -->
 
 L’APLD a été mise en place par l’article 53 de la loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d’autres mesures urgentes ainsi qu’au retrait du Royaume-Uni de l’Union européenne et précisé par le décret n° 2020-926 du 28 juillet 2020 relatif au dispositif spécifique d’activité partielle en cas de réduction d’activité durable.
 
@@ -4538,7 +4415,6 @@ Les actions en faveur du reclassement des salariés regroupent :
 L’allocation temporaire dégressive favorise le reclassement extérieur d’un salarié qui accepte un emploi dont la rémunération est inférieure à son salaire antérieur, au travers d’une compensation différentielle dégressive octroyée sur deux ans et cofinancée par l’ancienne entreprise au minimum à 25 % sous forme de fonds de concours, sauf décision d’exonération dans certains cas de redressement ou en cas de liquidation judiciaire.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 133 -->
 
 Les crédits prévus en LFI pour 2023 s’élevaient à 0,80 M€ en autorisations d’engagement et en crédits de paiement. Une partie de ces crédits a fait l’objet d’une annulation en loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023 à hauteur de 0,04 M€ en autorisations d’engagement et en crédits de paiement portant le montant total des crédits disponibles à hauteur de 0,76 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -4571,7 +4447,6 @@ L’écart entre la prévision et la réalisation s’explique par la sous-exéc
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLR – RAP – Budget général / Budget annexe -->
 
 ##### 2.3 L’exonération de cotisations sociales en bassins d’emploi à redynamiser (BER)
 
@@ -4596,7 +4471,6 @@ Cette dépense constitue, en nomenclature, un transfert aux entreprises.
 Le FNE-Formation est un dispositif dédié à la formation des salariés en cofinancement avec l’employeur. Le taux d’intensité de l’aide dépend de la taille de l’entreprise conformément aux dispositions du Règlement général d’exemption par catégorie. L’objectif est de faciliter la continuité de l’activité des salariés face aux transformations liées aux mutations économiques et de favoriser leur adaptation à de nouveaux emplois en cas de changements professionnels dus à l’évolution technique ou à la modification des conditions de production.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 135 -->
 
 Les crédits ouverts en LFI 2023 s’élevaient à 300,0 M€ en autorisations d’engagement et 305,0 M€ en crédits de paiement. Ces crédits ont été complétés en crédits de paiement, par décret de transfert depuis le programme 364 « Cohésion » de la mission « Plan de relance », à hauteur de 1,35 M€. Une partie de ces crédits a fait l’objet d’une annulation en loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023 à hauteur de 15,0 M€ en autorisations d’engagement et 139,0 M€ en crédits de paiement portant le montant total des crédits disponibles à hauteur de 285,0 M€ en autorisations d’engagement et 167,4 M€ en crédits de paiement, dont 1,35 M€ au titre du plan de relance. En 2023, la consommation s’élève à 265,3 M€ en autorisations d’engagement et 142,0 M€ en crédits de paiement.
 
@@ -4615,7 +4489,6 @@ Le décret n° 2011-524 du 16 mai 2011 prévoit la mise en place, sans limitatio
 Le nombre d’entrées en contrat de professionnalisation seniors est de 3 500 pour 2023.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p136-t181 pages=136 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 02 – Amélioration de l'insertion dans l'emploi par l'adaptation des qualifications et la reconnaissance des compétences
@@ -4655,7 +4528,6 @@ Le nombre d’entrées en contrat de professionnalisation seniors est de 3 500 p
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 137 -->
 
 #### SOUS-ACTION
 
@@ -4688,7 +4560,6 @@ Centre INFFO est un opérateur du ministère du travail, créé par le décret n
 Une présentation de cette association est disponible dans le volet « Opérateurs ».
 
 <!-- p. 138 -->
-<!-- entete-page: 138 PLR – RAP – Budget général / Budget annexe -->
 
 La subvention pour charges de service public prévue en LFI pour 2023 s’élevait à 3,83 M€ en autorisations d’engagements et en crédits de paiement.
 
@@ -4727,7 +4598,6 @@ En 2023, l’Agence a réalisé les activités relevant des missions nationales 
 - l’appui aux opérateurs du conseil en évolution professionnelle (CEP).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 139 -->
 
 L’AFPA a également contribué aux objectifs fixés par le Plan d’investissement dans les compétences (PIC), à travers trois dispositifs :
 
@@ -4756,7 +4626,6 @@ Cette dépense constitue en nomenclature un transfert aux ménages, aux collecti
 Porté par les évolutions de la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel et par la mise en place le 1er juillet 2020 des aides exceptionnelles, le nombre d’entrées en apprentissage a connu une hausse significative au cours des dernières années, conformément à l’objectif présidentiel du million d’apprentis d’ici 2027.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLR – RAP – Budget général / Budget annexe -->
 
 Plusieurs mécanismes d’aides aux employeurs d’apprentis ont été mis en œuvre au cours de cette période : l’aide unique aux employeurs d’apprentis et l’aide exceptionnelle aux employeurs d’apprentis.
 
@@ -4775,7 +4644,6 @@ En loi de finances initiale 2023, le montant dédié aux aides aux employeurs d�
 En CP, l’exécution (189 M€) est également impactée par la révision des modalités de facturation sur le P103. Les dépenses réelles de l’ASP se sont ainsi élevées à 195,8 M€ sur le programme 103.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 141 -->
 
 L’exécution chorus constatée au 31 décembre 2023 concernant l’aide exceptionnelle aux employeurs d’apprentis s’établit à 3 477,4 M€ en AE, après recyclage des REJB d’un montant de 894,6 M€. Retraitée de ces éléments, la consommation s’établirait à 4 372 M€ dont 3 706 M€ au titre de la cohorte 2023 et 284 M€ au titre d’une dotation exceptionnelle de trésorerie à l’ASP afin d’atteindre la cible de trésorerie fixée dans le cadre de la réforme des modalités de facturation (passage d’une facturation par avance à une facturation à terme échu). L’écart avec les crédits ouverts en LFI 2023 repose sur la prolongation de l’AECA, décidée en fin d’année 2022.
 
@@ -4796,7 +4664,6 @@ La loi de finance initiale 2023 prévoyait 237,5 M€ en autorisations d’engag
 Le total des crédits disponibles, à la suite de la loi n° 2023-1114 du 30 novembre 2023 de finance de fin de gestion pour 2023, s’élève 245,3 M€ en AE et 223,9 M€ en CP. L’exécution chorus constatée au 31 décembre 2023 s’établit à 88,1 M€ en AE et 147,5 M€ en CP. La consommation en AE tient toutefois compte du retrait d’engagements juridiques basculés (REJB) à hauteur de 132,6 M€ dont 23,9 M€ ont été recyclés afin de compléter les engagements nécessaires sur les cohortes antérieures à 2023. Retraitée de ces effets et de l’impact de la réforme des modalités de facturation sur le programme 103, l’exécution 2023 en AE s’établit à 283,6 M€, dont 259,7 M€ au titre de la cohorte 2023.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLR – RAP – Budget général / Budget annexe -->
 
 L’exécution en CP (147,5 M€) est également impactée par la révision des modalités de facturation sur le programme 103. Les dépenses réelles de l’ASP se sont élevées à 223,1 M€, soit un niveau cohérent avec celui de la budgétisation en LFI 2023.
 
@@ -4833,7 +4700,6 @@ Ces dépenses constituent, en nomenclature, un transfert aux autres collectivit�
 Aucun crédit n’était prévu en LFI 2023 au titre de cette ligne. L’exécution 2023 est de 1,79 M€ en AE et 2,97 M€ en CP. Après neutralisation des retraits d’engagements juridiques basculés (0,04 M€) et des recyclages (0,02 M€), l’exécution réelle en AE s’élève à 1,81 M€.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 143 -->
 
 ###### CPER DOM - AAQ / DAQ
 
@@ -4868,7 +4734,6 @@ L’exécution 2023 s’est élevée à 0,66 M€ en autorisations d’engagemen
 Les écoles de production sont des établissements d’enseignement technique privés, gérés par des organismes à but non lucratif et reconnus par l’État au titre de l’article L. 443-2 du code de l’éducation. En 2023, ce réseau est composé de 46 écoles et accueille plus de 1 500 élèves. Les écoles de production dispensent, à des jeunes de 15 à 18 ans sous statut scolaire, sans diplôme ou en situation de décrochage scolaire, un enseignement général, technologique et professionnel. Elles les préparent à l’obtention d’une qualification sanctionnée par un diplôme ou un titre à finalité professionnelle enregistré au répertoire national des certifications professionnelles (RNCP), en 2 ans pour le certificat d’aptitude professionnelle ou en 3 ans pour le baccalauréat professionnel.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLR – RAP – Budget général / Budget annexe -->
 
 En loi de finances initiale, les crédits attribués aux écoles de production s’élevaient à 10,54 M€ en autorisations d’engagement et en crédits de paiement. Après l’application de la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023, les crédits disponibles se sont élevés à 10,39 M€ en AE et en CP.
 
@@ -4905,7 +4770,6 @@ L’Agence Nationale de Lutte contre l’Illettrisme (ANLCI) a été créée en 
 - de fédérer les acteurs et d’optimiser les moyens affectés par l’État, les collectivités territoriales, les entreprises, les centres de ressources illettrisme, et la société civile à la lutte contre l’illettrisme et à l’accès aux compétences de base ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 145 -->
 
 - d’accompagner et de professionnaliser les acteurs qui réalisent des actions de lutte contre l’illettrisme et favorisent l’accès aux compétences de base.
 
@@ -4958,7 +4822,6 @@ En 2023, l’exécution des crédits s’est élevée à 3,69 M€ en autorisati
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -4981,7 +4844,6 @@ Reconnues comme fragiles, les zones de revitalisation rurale (ZRR) sont constitu
 ##### Les crédits prévus en LFI pour 2023, pour compenser à la sécurité sociale le coût de l’exonération, s’élevaient à 18,3 M€ en autorisations d’engagements et en crédits de paiement. La loi de finances de fin de gestion n° 2023-1114
 
 <!-- p. 147 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 147 -->
 
 du 30 novembre 2023 a abondé ces crédits à hauteur de 3,6 M€ en autorisations d’engagement et en crédits de paiement portant le montant total des crédits disponibles à hauteur de 21,9 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -5012,7 +4874,6 @@ L’écart entre la LFI et la consommation découle de l’actualisation des pr�
 Ce dispositif vise à favoriser le maintien à leur domicile des personnes en situation de dépendance et à développer l’emploi déclaré dans le secteur des services à la personne. L’exonération est accordée, quelles que soient la forme et la durée du contrat de travail, aux particuliers employeurs « fragiles », au sens de l’article L. 241-10 du code de la sécurité sociale.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLR – RAP – Budget général / Budget annexe -->
 
 L’exonération des cotisations patronales de sécurité sociale, à l’exclusion des cotisations AT-MP, est totale pour les personnes âgées dépendantes ou les personnes handicapées, sans plafond de rémunération. Elle est partielle, limitée à 65 fois le SMIC horaire par mois, lorsque le travailleur intervient auprès d’une personne âgée de 70 ans ou plus non dépendante.
 
@@ -5041,7 +4902,6 @@ Les crédits ouverts en LFI 2023 pour l’ensemble du FCS s’élevaient à 23 M
 L’exécution 2023 est conforme aux crédits disponibles après mise en réserve, soit 21,85 M€ en autorisations d’engagement et en crédits de paiement versés au fonds de cohésion sociale.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 149 -->
 
 Ces dépenses constituent, en nomenclature, un transfert aux entreprises.
 
@@ -5064,7 +4924,6 @@ Depuis le décret n° 2020-1122 du 10 septembre 2020, les GEIQ peuvent recevoir 
 En outre, l’arrêté du 10 mars 2022 a revalorisé l’aide de l’État à hauteur de 1400 € au lieu de 814 € pour les publics correspondants aux critères des services d’insertion par l’activité économique.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 PLR – RAP – Budget général / Budget annexe -->
 
 En LFI 2023, ce dispositif était doté de 6,0 M€ en autorisations d’engagement et en crédits de paiement, soit 5,7 M€ après application de la réserve de précaution.
 
@@ -5101,7 +4960,6 @@ L’exécution 2023 sur cette ligne s’est élevée à 0,11 M€ en autorisatio
 Le dispositif du PIJ-création consiste en une aide financière en capital, exonérée de cotisations sociales ou fiscales, versé aux jeunes âgés de 18 à 30 ans, demandeurs d’emploi porteurs de projets de création ou de reprise d’entreprise dans les départements d’outre-mer. Le montant est déterminé en fonction des caractéristiques financières du projet et du nombre de personnes physiques bénéficiaires de l’aide. Le dispositif est géré par l’Agence de services et de paiement (ASP) pour le versement des primes et par les services déconcentrés de l’État pour le versement des aides à l’accompagnement, à l’exception de Saint-Pierre-et-Miquelon où les crédits sont en totalité versés par l’État.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 151 -->
 
 Les crédits prévus en LFI pour 2023 s’élevaient à 5,0 M€ en autorisations d’engagements et en crédits de paiement auxquels viennent s’ajouter 0,31 M€ en autorisations d’engagements et en crédits de paiement au titre des reports plan de relance et 0,56 M€ en autorisations d’engagements et 0,96 M€ en crédits de paiement en loi de finances rectificative n° 2023-1114 du 30 novembre 2023 portant le montant total des crédits disponibles à hauteur de 5,87 M€ en autorisations d’engagement et 6,27 M€ crédits de paiement.
 
@@ -5126,7 +4984,6 @@ Les crédits ouverts en LFI 2023 prévoyaient 2,5 M€ en autorisations d’enga
 La subvention de l’État versée au GIP en 2023 s’établit à 2,4 M€ en autorisations d’engagement et en crédits de paiement. Les crédits affectés au financement des clubs territoriaux se sont quant à eux élevés à 2,8 M€ en autorisations d’engagement et 2,2 M€ en crédits de paiement, portant la consommation totale de la ligne à 5,2 M€ en autorisations d’engagement et 4,6 M€ en crédits de paiement.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 PLR – RAP – Budget général / Budget annexe -->
 
 #### SOUS-ACTION
 
@@ -5154,7 +5011,6 @@ Des crédits ouverts sur le programme 364 « Cohésion » de la mission « Plan 
 L’exécution 2023 de l’action 04 du programme 103 sur crédits relance est de 13,6 M€ en autorisations d’engagement et 133,2 M€ en crédits de paiement. Ces crédits ont permis de financer des dispositifs tels que l’appel à projets Tiers-Lieux (DEFFINOV), la revalorisation de la rémunération des stagiaires de la formation professionnelle, les parcours qualifiants pour les jeunes à travers les pactes régionaux d’investissement dans les compétences.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 153 -->
 
 <!-- tableau id=p153-t157 pages=153 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5191,7 +5047,6 @@ En 2023, la nomenclature budgétaire de gestion et de suivi des dépenses liées
 En loi de finance initiale pour 2023, des crédits budgétaires ont été ouverts à hauteur de 1 580,36 M€ en autorisations d’engagement et 1 301,05 M€ en crédits de paiement au titre de l’action 04 – « Plan d’Investissement dans les Compétences » du programme 103. L’action a également bénéficié de l’apport du fonds de concours versé par France Compétences à hauteur de 800 M€ en autorisations d’engagement. L’écart avec le tableau supra (4 M€ en AE et 401,6 M€ en CP) est lié à une erreur en LFI de 4 M€ en AE et 1,6 M€ en CP qui auraient dû être imputés sur la sous-action 01-01 sur programme 103 et à la non-perception de 400 M€ en CP au titre du fonds de concours versé par France Compétences, ces crédits n’étant pas nécessaires en 2024 pour le versement des PRIC.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 PLR – RAP – Budget général / Budget annexe -->
 
 Plusieurs reports ont en outre abondé les ressources de l’action, notamment des reports de crédits budgétaires d’un montant de 43,8 M€ en autorisations d’engagement et 71,5 M€ en crédits de paiement. Également, l’action a bénéficié de reports de crédits de fonds de concours d’un montant de 476,0 M€ en autorisations d’engagement et 1 830,8 M€ en crédits de paiement.
 
@@ -5218,7 +5073,6 @@ La consommation des crédits budgétaires s’est élevée à 0,2 M€ en autori
 À cette exécution s’ajoute celle sur le Fonds de concours de France compétences à hauteur de -17,23 M€ en autorisations d’engagement et 17,48 M€ en crédits de paiement. Cette consommation en crédits de paiement couvre un versement à l’AFPA au titre du dispositif Prépa-compétences.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 155 -->
 
 - PIC – Programmes nationaux – formation
 
@@ -5279,7 +5133,6 @@ Le PIC regroupe plusieurs programmes nationaux de formations. Parmi ces programm
 - dépenses relatives aux contrats à impact social (19,48 M€ en AE et 0,03 M€ en CP)
 
 <!-- p. 156 -->
-<!-- entete-page: 156 PLR – RAP – Budget général / Budget annexe -->
 
 Les présentations de ces dispositifs sont détaillées plus loin dans des paragraphes consacrés à chacun d’entre eux.
 
@@ -5320,7 +5173,6 @@ La consommation des crédits en 2023 a été de -1,09 en autorisations d’engag
 Aucun crédit n’a été ouvert en loi de finance initiale pour 2023 au titre du contrat de professionnalisation ciblés sur les DELD, du fait d’un niveau de trésorerie de Pôle emploi élevé au titre de ce dispositif et compte tenu de son extinction programmée. Le total des crédits disponibles, à la suite d’un redéploiement après la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023, s’est élevé à 0,6 M€ en crédits de paiement. In fine, la consommation s’est effectivement élevée à 0,6 M€ en crédits de paiement qui correspondent au versement à Pôle emploi de frais de gestion.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 157 -->
 
 ##### DÉPENSES RELATIVES À DES CONVENTIONS CONCLUES POSTÉRIEUREMENT AU 1ER JANVIER 2023
 
@@ -5353,7 +5205,6 @@ La loi de finances initiale 2023 ne prévoyait pas de crédits pour la mission i
 - PIC Pactes régionaux Les Pactes régionaux d’investissement dans les compétences (PRIC) contractualisés avec 11 régions métropolitaines, 7 territoires ultra-marins et Pôle emploi, permettant le financement de plus de 320 000 formations supplémentaires au bénéfice des personnes non qualifiées en recherche d’emploi. Ces conventions, basées sur le principe d’additionnalité des dépenses des collectivités au-delà de leur action socle dans le domaine de la formation professionnelle, ont engendré une dépense effective de l’État en direction des régions et de Pôle Emploi en 2023 de 1 568,09 M€ en autorisations d’engagement (exécution retraitée des REJB) et 1 111,89 M€ en crédits de paiement. Cette consommation en crédits de paiement intègre des restes à payer au titre des conventions conclues antérieurement au 1er janvier 2023.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 PLR – RAP – Budget général / Budget annexe -->
 
 - Préparations Opérationnelles à l’Emploi Collectives (POEC)
 
@@ -5380,7 +5231,6 @@ La Formation ouverte et à distance (FOAD) est un dispositif de formation qui re
 La loi de finances initiale 2023 prévoyait 50 M€ de crédits en autorisations d’engagement et 20 M€ en crédits de paiement. Le total des crédits disponibles, à la suite de la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023, s’est élevé à 50 M € en autorisations d’engagement et 15 M€ en crédits de paiement.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 159 -->
 
 La consommation des crédits s’est élevée à 50 M€ en autorisations d’engagement et en 30 M€ en crédits de paiement.
 
@@ -5407,7 +5257,6 @@ En ajoutant la consommation sur la ligne « PIC – Programmes nationaux – for
 - Formations bénéficiant aux salariés des Entreprises Adaptées (PIC EA) Le Plan d’Investissement dans les Compétences soutient les Entreprises Adaptées (EA) dans leurs démarches de formation de leurs salariés employés dans le cadre de contrats expérimentaux (CDD Tremplin ou entreprises adaptées de travail temporaire (EATT)) afin de renforcer leur employabilité. Ce programme s’inscrit dans le cadre de la réforme des EA, de l’engagement réciproque « Cap vers l’entreprise inclusive » du 12 juillet 2018 et de la loi n° 2018-771 du 5 septembre 2018 qui vise à favoriser l’accès à la formation professionnelle des personnes les moins qualifiées.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 PLR – RAP – Budget général / Budget annexe -->
 
 La pérennisation des CDD tremplin et des entreprises adaptées de travail temporaire annoncée lors de la conférence nationale du handicap du 26 avril 2023 et la poursuite d’un financement PIC dédié aux entreprises adaptées constitueront un véritable levier pour le développement des compétences des publics en situation de handicap dans les entreprises adaptées.
 
@@ -5432,7 +5281,6 @@ Prépa Compétences, programme déployé dans le cadre du PIC et mis en œuvre p
 La loi de finances initiale 2023 prévoyait 45 M€ de crédits en autorisations d’engagement et 40,50 M€ en crédits de paiement. Le total des crédits disponibles, à la suite de la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 et intégrant un redéploiement de crédits, s’est élevé à 42,11 M € en autorisations d’engagement et 35,9 M€ en crédits de paiement.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 161 -->
 
 La consommation des crédits s’est élevée à 42,1 M€ en autorisations d’engagement et 22,1 M€ en crédits de paiement.
 
@@ -5459,7 +5307,6 @@ La loi de finances initiale 2023 prévoyait 20 M€ de crédits en autorisations
 La consommation des crédits s’est élevée à 33,5 M€ en autorisations d’engagement et 11,1 M€ en crédits de paiement. En ajoutant la consommation sur la ligne « PIC – Systèmes d’information » (13,6 M€ en crédits de paiement), l’exécution totale sur le dispositif s’élève à 33,5 M€ en autorisations d’engagement et 24,8 M€ en crédits de paiement.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 PLR – RAP – Budget général / Budget annexe -->
 
 - Groupement d’intérêt public « Grande École du Numérique » Le groupement d’intérêt public (GIP) à compétence nationale « Grande École du Numérique » vise à apporter une réponse aux besoins en compétences dans les métiers du numérique et à favoriser la formation et l’insertion sociale et professionnelle des personnes éloignées de l’emploi. La Grande École du Numérique fédère ainsi des centaines de formations aux métiers du numérique ouvertes à tous, sans distinction académique, économique ou sociale. La Grande École du Numérique s’attache depuis sa création à répondre, sur le territoire national, à deux enjeux :
 
@@ -5486,7 +5333,6 @@ Le partenariat a induit une consommation de 1,2 M€ de crédits, en autorisatio
 - Certification Cléa Cléa est une certification nationale inscrite au répertoire spécifique des certifications professionnelles, attestant de la maîtrise du socle de connaissances et de compétences professionnelles utiles pour un individu afin de favoriser son accès à la formation professionnelle et son insertion professionnelle.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 163 -->
 
 Le socle de connaissances et de compétences professionnelles comprend :
 
@@ -5517,7 +5363,6 @@ En ajoutant la consommation sur la ligne « PIC – Systèmes d’information »
 - Expérimentation REVA L’État a confié en 2023 la gestion financière des parcours engagés dans le cadre de l’expérimentation « REVA » à l’opérateur de compétences Uniformation. Cette expérimentation a pour objectif de développer et fluidifier l’accès à la validation des acquis de l’expérience (VAE) et de renforcer le système de reconnaissance des compétences tout au long de la vie.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 PLR – RAP – Budget général / Budget annexe -->
 
 Pour rappel, l’objectif de la seconde phase de l’expérimentation de REVA démarrée à l’été 2022, était d’engager 3 000 candidats dans un parcours de VAE à l’horizon de l’été 2023. L’expérimentation s’est terminée en juillet 2023, portant le bilan à 2718 projets initiés et 1 574 candidatures validées (entrées en parcours).
 
@@ -5552,7 +5397,6 @@ Le Ministère du Travail, du Plein Emploi et de l’Insertion finance également
 La loi de finances initiale 2023 prévoyait 2 M€ de crédits en autorisations d’engagement et 0,8 M€ en crédits de paiement sur ce poste de dépense. Le total des crédits disponibles, à la suite de la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023, s’est élevé à 2,2 M€ € en autorisations d’engagement et 1,8 M€ en crédits de paiement.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 165 -->
 
 La consommation des crédits s’est élevée à 1,9 M€ en autorisations d’engagement et 1,7 M€ en crédits de paiement.
 
@@ -5589,7 +5433,6 @@ WorldSkills est une organisation caritative internationale qui organise des cham
 La loi de finances initiale 2023 fléchait 4,4 M€ de crédits en autorisations d’engagement et 1,8 M€ en crédits de paiement sur la branche française de l’organisation.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 PLR – RAP – Budget général / Budget annexe -->
 
 Le total des crédits disponibles, à la suite de la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023 et intégrant un redéploiement de crédits, s’est élevé à 6,6 M€ en autorisations d’engagement et 5,9 M€ en crédits de paiement.
 
@@ -5618,7 +5461,6 @@ En 2023, aucun crédit n’a ainsi été consommé au titre d’engagements nouv
 En outre, des restes à payer au titre d’engagements antérieurs ont été honorés. De fait, en ajoutant la consommation sur la ligne « PIC – Expérimentation / Innovation / Prospective » (17,6 M€ en crédits de paiement), l’exécution totale sur le dispositif s’élève à 17,6 M€, en crédits de paiement uniquement.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 167 -->
 
 - GIP Diag’oriente
 
@@ -5649,7 +5491,6 @@ Le montant de la rémunération des stagiaires de la formation professionnelle (
 Les personnes bénéficiaires d’un dispositif de type appel à projets du Plan d’Investissement dans les compétences sont ainsi éligibles au versement d’une rémunération de stagiaire de la formation professionnelle, si par ailleurs elles ne perçoivent pas de rémunération. Cela concerne les dispositifs Prépa compétences, Insertion Professionnelle pour les Réfugiés, 100 % inclusion, Maraudes Numériques, et plus largement ceux de l’Offre Inclusion ainsi que Promo 16-18 (sur le seul volet de la protection sociale). Par ailleurs, les travaux de préfiguration de France travail ont permis de mettre en évidence la nécessité de pérenniser une offre d’accompagnement spécifique pour ces publics. Une « offre inclusion » doit ainsi permettre de répondre et prolonger les enjeux posés dans ces AAP sur le repérage, la remobilisation et l’accompagnement global en lien avec l’offre de France travail et dans une logique de complémentarité. Le bénéfice de cette offre ouvrira droit à rémunération. En loi de finances initiale pour 2023, 31,6 M€ de crédits en autorisations d’engagement égales aux crédits de paiement ont été ouverts pour financer cette rémunération. Ces crédits se sont cependant avérés insuffisants au regard du besoin matérialisé et une ouverture complémentaire de 22,7 M€ en autorisations d’engagement égales aux crédits de paiement est intervenue en loi de finance de fin de gestion, portant après prise en compte de la réserve le total des crédits disponibles sur la ligne à 54,7 M€ en autorisations d’engagement aussi bien qu’en crédits de paiement.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses de rémunération des bénéficiaires des appels à projets du Pic se sont finalement élevées à 47,8 M€ en 2023.
 
@@ -5670,7 +5511,6 @@ Aucun crédit du budget général de l’État n’a donc été consommé au tit
 En revanche, des restes à payer ont été honorés, ce qui a porté la consommation consolidée au titre du dispositif à 1,0 M€, en crédits de paiement uniquement.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 169 -->
 
 - Hébergement Orientation Parcours vers l’Emploi (HOPE)
 
@@ -5699,7 +5539,6 @@ Cet accompagnement est proposé pendant 24 mois maximum et permet à chacun de f
 À la demande des pouvoirs publics, Bpifrance s’est engagé à renforcer les actions de soutien aux initiatives entrepreneuriales dans les quartiers prioritaires de la politique de la ville (QPV), en couplant l’engagement de terrain des réseaux d’accompagnement et l’offre complète de services de Bpifrance pour soutenir les entreprises dès leur création et dans leur développement. C’est dans le cadre de ces missions que Bpifrance a structuré, en coopération avec l’ensemble des acteurs de l’écosystème entrepreneurial, un programme spécifique intitulé « Entrepreneuriat pour Tous », qui se décline notamment par le biais d’un accompagnement renforcé d’entrepreneurs des QPV, les « accélérateurs Entrepreneuriat pour Tous ».
 
 <!-- p. 170 -->
-<!-- entete-page: 170 PLR – RAP – Budget général / Budget annexe -->
 
 Les accélérateurs « Entrepreneuriat pour Tous » s’articulent autour de deux dispositifs Accélérateurs dédiés :
 
@@ -5726,7 +5565,6 @@ Cette action déclinée depuis 2021 à travers les Pactes régionaux d’investi
 Une convention spécifique a été conclue avec Pôle Emploi en 2021 dans le cadre du Plan de relance. L’exécution 2023 est de 40,9 M€, en crédits de paiement uniquement et correspond au solde définitif de la convention de 2021.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 171 -->
 
 - Revalorisation de la rémunération des stagiaires de la formation professionnelle
 
@@ -5756,7 +5594,6 @@ L’exécution totale du dispositif s’élève en 2023 à 31,8 M€ en crédits
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5807,7 +5644,6 @@ L’exécution totale du dispositif s’élève en 2023 à 31,8 M€ en crédits
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 173 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5864,7 +5700,6 @@ L’exécution totale du dispositif s’élève en 2023 à 31,8 M€ en crédits
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -5897,7 +5732,6 @@ Au total, ces trois dispositifs ont conduit à la consommation de 69,4 M€ en a
 L’année 2023 a été marquée par un contexte inflationniste et notamment une hausse importante des dépenses d’énergie de l’opérateur ainsi que par des difficultés de sourcing sur le marché de la formation des demandeurs d’emplois, apparues en 2022 et conduisant à une baisse du nombre de stagiaires sur la formation des demandeurs d’emplois entre 2021 et 2023. Malgré ce contexte, l’opérateur a poursuivi la mise en œuvre de son plan de transformation à travers différents chantiers structurants tels que la modernisation de ses systèmes d’information (SI commercial/CRM, SI finances et achats, SI immobilier), la poursuite du programme de cession découlant de son schéma pluriannuel de stratégie immobilière (SPSI) encore le déploiement de sa nouvelle politique HSSE (hygiène/santé, sécurité incendie, sûreté, environnement).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 175 -->
 
 Une subvention de 110 M€ en autorisations d’engagement et en crédits de paiement était prévue en LFI 2023 pour financer ces missions, versée à hauteur de 107,5 M€ après application de la réserve de précaution. Avec l’objectif d’accompagner l’opérateur dans son projet de restructuration et dans un contexte de difficultés financières, des versements complémentaires ont été réalisés pour un montant de 195 M€, ouverts en loi de fin de gestion.
 
@@ -5954,7 +5788,6 @@ Au total, l’exécution 2023 s’est élevée à 371,9 M€ en autorisations d�
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 PLR – RAP – Budget général / Budget annexe -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet. En dehors de la subvention pour charges de service publique (SCSP) portée par le programme 103, les éléments retracés dans le tableau relèvent principalement de transferts dont l’opérateur a bénéficié dans le cadre de programmes portés par d’autres ministères que celui de l’emploi, notamment le programme « Hébergement Orientation Parcours vers l’Emploi » (HOPE) d’intégration des réfugiés.
 
@@ -5987,7 +5820,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 177 -->
 
 <!-- tableau id=p177-t141 pages=177 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6036,7 +5868,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 (1) La réalisation reprend la présentation du RAP 2022. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2023.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 PLR – RAP – Budget général / Budget annexe -->
 
 Les effectifs sous plafond de l’EPIC s’élèvent à 5 083 ETPT soit -404 ETPT par rapport au plafond d’emploi prévu dans le cadre de la loi de finances pour 2023. A cela s’ajoutent un total de 1 300 ETPT hors plafond, notamment au titre de la mise en œuvre des dispositifs Prépa-compétence, Promo 16-18, ainsi que du déploiement de la nouvelle stratégie commerciale de l’AFPA.
 
@@ -6067,7 +5898,6 @@ La tutelle de l’État sur Centre INFFO prend également la forme d’une contr
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 179 -->
 
 La subvention de l’État pour charges de service public a permis à Centre Inffo, conformément aux objectifs du COM, de participer activement à l’information, au soutien et à la professionnalisation des acteurs et des bénéficiaires de la formation continue. Elle s’élève à 3,76 M€ en autorisations d’engagement et crédits de paiement en 2023 pour un montant inscrit en LFI 2023 de 3,83 M€.
 
@@ -6115,7 +5945,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p180-t164 pages=180 -->
 - **Titre** : TRÉSORERIE
@@ -6160,7 +5989,6 @@ Le solde de trésorerie s’établit à 3,97 M € au 31/12/2023 soit 152 jours 
 La masse salariale a augmenté de 5 % entre 2022 et 2023.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 181 -->
 
 #### OPÉRATEUR France Compétences
 
@@ -6185,7 +6013,6 @@ Conformément à ses missions, l’opérateur a continué à jouer pleinement so
 Face aux enjeux de soutenabilité financière du système de formation professionnelle et d’apprentissage, France compétences a poursuivi son action de régulation des niveaux de prise en charge des contrats d’apprentissage, avec l’analyse des remontées de comptabilité analytique des centres de formation d’apprentis (CFA) et un exercice général de révision aboutissant à un rapprochement entre les coûts réels portés par les CFA et les niveaux de prise en charge. Les mesures de régulation du compte personnel de formation ont également permis de contenir la dépense à ce titre.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p182-t165 pages=182 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6228,7 +6055,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 183 -->
 
 <!-- tableau id=p183-t141 pages=183 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6282,7 +6108,6 @@ Au regard des engagements passés et nouveaux de France compétences et du dynam
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p184-t136 pages=184 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6314,7 +6139,6 @@ Pour ce faire, il fédère et anime un réseau de 70 000 entreprises (à septemb
 La communauté « Les entreprises s’engagent développe, sur la base d’engagements volontaires portés par les entreprises à travers la mise en place d’actions concrètes de recrutement (ex. en apprentissage, en emploi franc, etc.), de formation (ex. stages, immersions, etc.), d’accompagnement (découverte des métiers, mentorat, etc.) ou encore de mobilisation de leurs collaborateurs, des partenariats entre l’État et les entreprises pour favoriser l’emploi de tous publics, et ce sur l’ensemble du territoire par l’intermédiaire de 101 clubs départementaux co-pilotés par l’État et les entreprises, notamment dans le cadre d’actions de communication. En contrepartie, l’État s’engage à faciliter et à accompagner la mise en œuvre de leurs engagements volontaires. Pour ce faire, la communauté s’appuie sur un réseau de clubs locaux (animés par les directions départementales de l’emploi, du travail et des solidarités - Ddets - et les acteurs du monde économique) permettant aux entreprises de se réunir, de partager et d’agir ensemble.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 185 -->
 
 La récente création du groupement d’intérêt public « Les entreprises s’engagent » vise à concrétiser l’ambition de rassembler d’ici 2026 150 000 entreprises engagées en donnant à chaque entreprise les moyens d’agir concrètement et en l’accompagnant pour faire évoluer ses pratiques.
 
@@ -6362,7 +6186,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p186-t141 pages=186 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6427,7 +6250,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 0 * Étape du processus de validation du compte financier non indiquée
 
 <!-- p. 187 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 187 -->
 
 <!-- tableau id=p187-t151 pages=187 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -6449,7 +6271,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 111 : Amélioration de la qualité de l'emploi et des relations du travail
 
 <!-- p. 190 -->
-<!-- entete-page: 190 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6474,7 +6295,6 @@ Le dispositif d’appel à projets dédié à la réalisation des actions des PS
 Au 1er janvier 2023, l’Agence nationale pour l’amélioration des conditions de travail (Anact) a fusionné avec l’ensemble des associations régionales (Aract) de son réseau, conformément aux dispositions du décret du 22 avril 2022. Les 16 Aract existantes sont devenues des directions régionales de l’Anact. Dans le contexte de la réorganisation du réseau, l’Anact s’est pleinement mobilisée pour diffuser son offre de services et ses outils prioritairement à destination des TPE-PME. Dans la poursuite de la mise en œuvre du COP 2022-2025, elle a veillé à l’accompagnement des transformations durables qui découlent des crises (travail à distance ou hybride, transformation des organisations de travail liée au changement climatique et au numérique, etc.). L’Anact a par ailleurs activement participé à la mise en œuvre du PST4, sur la qualité de vie au travail, la prévention des risques psychosociaux et sur l’attractivité des emplois dans les secteurs en manque de main d’œuvre. D’autres actions ont été conduites sur le champ de la santé au travail.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 191 -->
 
 Au cours du premier semestre 2023, l’application DEMAT@MIANTE, pour l’élaboration et la transmission des plans de retrait d’amiante, et la nouvelle version de l’application SISERI, outil national de suivi de l’exposition des travailleurs aux rayonnements ionisants, ont été généralisées à l’ensemble du territoire national pour la première, et mise à disposition des usagers pour la seconde.
 
@@ -6491,7 +6311,6 @@ Après un premier mandat de quatre années, une grande majorité des 89 934 CSE 
 En matière de financement du dialogue social, la DGT, en lien avec la DGEFP et la DSS, a poursuivi les travaux relatifs au transfert de la collecte des contributions conventionnelles de dialogue social : les Urssaf et les caisses de la Mutualité sociale agricole (MSA) pourront collecter les contributions conventionnelles de dialogue social à compter du 1er janvier 2026, pour leur reversement à l’Association de gestion du fonds paritaire national (AGFPN), qui les redistribuera aux associations de gestion des branches concernées. La DGT veille à la mise en œuvre, par les organismes paritaires nationaux interprofessionnels (OPNI), de l’accord national interprofessionnel (ANI) du 14 avril 2022 « Pour un paritarisme rénové et ambitieux dans une économie en profonde mutation » qui prévoit la possibilité pour les OPNI de confier à l’AGFPN la gestion de leurs dotations d’ici au 1er janvier 2026. En matière de formation syndicale, une reprise claire de l’activité de la formation économique, sociale, environnementale et syndicale (FESES) est constatée sur le cycle triennal achevé en 2023. Les volumes de stages organisés sont revenus aux niveaux d’avant la crise sanitaire et le budget consacré par les instituts du travail à la FESES a progressé : dans l’attente du bilan définitif du cycle, +12,7 % en 2022 (dernière année connue) par rapport à 2020.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 PLR – RAP – Budget général / Budget annexe -->
 
 En matière de démocratie sociale, l’année 2023, troisième année du cycle 2021-2024 de mesure de la représentativité syndicale et patronale, a vu la préparation de la mesure de représentativité 2025 et l’accélération des chantiers de refonte des systèmes d’information dédiés, pour améliorer les systèmes existants et développer les outils nécessaires à l’organisation du scrutin TPE de décembre 2024.
 
@@ -6508,7 +6327,6 @@ Le PNA se décline lors de campagnes thématiques ciblées au niveau national et
 L’année 2023 a également vu le maintien du fort engagement de l’administration du travail dans la lutte contre le travail illégal et la fraude au détachement. L’action des agents de contrôle, portée par l’expertise des unités de contrôles spécialisées, a été orientée sur les situations complexes préjudiciables aux travailleurs : dissimulation d’heures de travail, prêt illicite de main d’œuvre, marchandage, faux statuts excluant les travailleurs des dispositions protectrices du code du travail et emploi d’étrangers sans-titre liés à des situations d’exploitation. Au cours de l’année 2023, 211 886 interventions ont été réalisées par les unités de contrôle du SIT.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 193 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6535,7 +6353,6 @@ L’année 2023 a également vu le maintien du fort engagement de l’administra
 ##### INDICATEUR 4.2 : Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- p. 194 -->
-<!-- entete-page: 194 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6573,7 +6390,6 @@ Un nouveau plan d’action national (PNA) pour l’inspection du travail a été
 De manière opérationnelle, le plan national d’action accorde une grande capacité d’adaptation aux équipes sous l’autorité des directeurs régionaux, départementaux et des responsables d’unités de contrôle, pour organiser l’action de l’inspection du travail en fonction des diagnostics et des besoins locaux. En contrepartie, le plan d’action porte des exigences de présence renforcée sur les lieux de travail, de recherche d’un meilleur impact des actions du système d’inspection du travail par la mise en œuvre d’actions collectives organisées notamment sous forme de campagnes et une exigence en termes de qualité des suites apportées aux interventions.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 195 -->
 
 Dans ce cadre, les objectifs chiffrés ne sont plus fixés par thématiques comme dans le précédent plan (travail illégal, égalité professionnelle, amiante, etc.) mais les indicateurs de pilotage et de suivi sont d’avantage des indicateurs d’impact (le nombre d’entreprises ayant déclaré leur index de l’égalité professionnelle par exemple) ou de mobilisation (la présence sur le terrain et sur les chantiers du BTP des agents de contrôle par exemple).
 
@@ -6608,7 +6424,6 @@ L’ANACT est un acteur-clé de la mise en œuvre de la politique de prévention
 En 2023 la mesure de l’indicateur atteint la cible fixée dans le PAP 2023 soit 65 %, pour la deuxième année de mise en œuvre du PST 4.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 PLR – RAP – Budget général / Budget annexe -->
 
 Les actions conduites par l’Anact ont principalement porté sur la poursuite des travaux engagés avec le pilotage de 9 actions du PST4 : 3 actions RPS, 2 actions QVCT dont une sur le dialogue social, et une autre sur le dispositif « ReflexQVCT », 2 actions sur les transformations du travail et des organisations, 2 actions sur la santé des femmes au travail et les violences sexistes et sexuelles au travail (VSST), mais également avec sa contribution à 12 actions du PST4 et du PATGM et la participation des Aract aux différents PRST. Par ailleurs, en 2023, l’Anact a co-piloté, aux côtés de la DGT, le dispositif d’appels à projet PST/PRST mis en place en 2022 et 2023 grâce à une dotation exceptionnelle (Action 6) de 2,7 millions d’euros. Ce dispositif a permis de soutenir 52 projets répartis sur 5 vagues d’appel à projets (1 en 2022, et 4 en 2023).
 
@@ -6635,7 +6450,6 @@ Mode de calcul : L’indicateur, calculé via les données fournies par le syst�
 Pour les mêmes raisons que précédemment évoquées, relative à l’évolution du pilotage du système d’inspection du travail, l’indicateur n’est pas renseigné pour 2023. Le contrôle des interventions relatives à l’amiante reste néanmoins l’un des sujets prioritaires pour l’inspection du travail pour la période 2023-2025 puisqu’il fait partie intégrante de l’objectif de prévention des risques d’accident du travail et de maladies professionnelles prévu au PNA 2023-2025.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 197 -->
 
 #### OBJECTIF 3 – Dynamiser la négociation collective et améliorer les conditions du dialogue social
 
@@ -6675,7 +6489,6 @@ La place de la négociation d’entreprise a été renforcée par les ordonnance
 C’est dans ce contexte qu’il convient de lire les résultats des indicateurs présentés ci-après.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 PLR – RAP – Budget général / Budget annexe -->
 
 ##### S’agissant de l’indicateur 3.1 « Part des entreprises et des salariés concernés par une négociation collective » dans l’enquête annuelle « Dialogue social en entreprise »
 
@@ -6706,7 +6519,6 @@ Cet indicateur est calculé sur la période comprise entre la demande d’extens
 S’agissant de l’indicateur 3.2 « Délai d’extension par l’administration du travail des accords de branche », l’effort de réduction des délais d’instruction et du stock d’accords à étendre a pleinement porté ses fruits et permet de dépasser de 7 points la cible fixée pour 2023 et d’atteindre un délai moyen d’extension conforme aux attentes des branches professionnelles. Les délais et le stock avaient en effet connu une augmentation importante en 2018 en lien avec le délai d’appropriation des nouvelles règles induites par les ordonnances relatives au renforcement de la négociation collective n° 2017-1385 et 2017-1388, combiné aux évolutions législatives relatives au délai d’extension des accords de salaires. Il doit être précisé que les délais légaux et règlementaires s’imposant dans le cadre de la procédure d’extension permettent difficilement une extension dans un délai inférieur à 2 mois.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 199 -->
 
 #### OBJECTIF 4 – Lutter efficacement contre le travail illégal et la fraude au détachement
 
@@ -6740,7 +6552,6 @@ La lutte contre le travail illégal et la fraude au détachement demeurent une p
 S’agissant du premier indicateur, quelle que soit la forme qu’il revêt, le travail illégal reste l’une des fraudes les plus graves aussi bien sur un plan individuel (privation des droits les plus élémentaires pour les travailleurs) que sur un plan collectif (préjudice aux comptes publics et mise en danger des opérateurs économiques qui respectent les règles communes). L’inspection du travail est l’une des administrations qui concoure à la lutte contre le travail illégal et les fraudes au détachement. Son action s’inscrit notamment dans le cadre du plan national de lutte contre le travail dissimulé (PNLTI) et s’exerce en partie dans le cadre des CODAF. Les agents des URACTI sont particulièrement mobilisés sur les actions de coopération inter administrations mais tous les inspecteurs et contrôleurs du travail doivent s’investir sur cette thématique, pour faire cesser les situations frauduleuses qu’ils constatent au cours de leurs interventions. Leur expertise particulière liée à leur connaissance approfondie des dispositions du code du travail, des entreprises et des relations de travail doit les conduire à ne pas se limiter aux infractions liées à la dissimulation d’activité et d’emploi salarié qui sont également contrôlées par d’autres administrations mais à s’intéresser aux situations complexes qui créent des préjudices aux travailleurs et, en particulier, à : la dissimulation d’heures de travail, le prêt illicite de main d’œuvre et le marchandage, les faux statuts qui excluent les travailleurs des dispositions protectrices du code du travail ainsi que la fraude à l’établissement dans le cadre du détachement.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 PLR – RAP – Budget général / Budget annexe -->
 
 #### INDICATEUR
 
@@ -6770,14 +6581,12 @@ Concernant plus spécifiquement le contrôle des situations de détachement tran
 Pour mener à bien leurs missions, les agents disposent, en sus de cet arsenal législatif assortie de sanctions efficacement mobilisables, d’un SI leur permettant de consulter l’ensemble des déclarations de détachement transmises. Cet outil, SIPSI, est enrichi de plusieurs informations, notamment relatives aux sanctions antérieures prononcées à l’encontre des entreprises étrangères, pouvant permettre un meilleur ciblage de contrôle. En 2023 les inspections conjointes ou staff exchange, réalisées sous l’égide de l’Autorité européenne du travail, se sont poursuivies, notamment avec l’Italie, la Slovaquie, la Suède, la Finlande, l’Espagne, l’Irlande et le Portugal. L’objectif est de vérifier le respect du noyau dur de la réglementation et de lutter contre les entreprises boites aux lettres. Les échanges intra-européens d’agents de contrôles permettent de confronter les méthodes de travail et outils et bases de données à disposition des agents de contrôle pour lutter contre le travail illégal. Le soutien logistique de l’Autorité européenne du travail est apprécié (prise en charge des frais de transport et d’hébergement pour les délégations qui doivent se déplacer, frais d’interprétariat et de traduction).
 
 <!-- p. 201 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 201 -->
 
 Le dispositif de performance du programme 111, en place en 2023, a été élaboré en cohérence avec les priorités de la politique du travail du gouvernement menée depuis 2017. Il a notamment pris en compte les évolutions législatives et réglementaires introduites par les ordonnances travail.
 
 Le nouveau plan national d’action du système d’inspection du travail 2023-2025 (PNA 2023-2025), introduit de nouvelles priorités, qui encadrent l’action du SIT et ne permettent plus de renseigner les 4 indicateurs se référençant aux objectifs fixés au PNA précédent.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 PLR – RAP – Budget général / Budget annexe -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6828,7 +6637,6 @@ Le nouveau plan national d’action du système d’inspection du travail 2023-2
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 203 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6871,7 +6679,6 @@ Le nouveau plan national d’action du système d’inspection du travail 2023-2
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p204-t222 pages=204 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6914,7 +6721,6 @@ Le nouveau plan national d’action du système d’inspection du travail 2023-2
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 205 -->
 
 <!-- tableau id=p205-t136 pages=205 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -6943,7 +6749,6 @@ Le nouveau plan national d’action du système d’inspection du travail 2023-2
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 PLR – RAP – Budget général / Budget annexe -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6975,7 +6780,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 207 -->
 
 ## Justification au premier euro
 
@@ -7020,7 +6824,6 @@ Le montant des crédits non consommés en AE est de 262 467 € en AE.
 Les chiffres du PLF n’ont pas été amendés en LFI.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 PLR – RAP – Budget général / Budget annexe -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -7044,7 +6847,6 @@ Au titre de la Loi de finances de fin de gestion n° 2023-1114 du 30 novembre 20
 Les crédits de mise en réserve initiale de 3 219 987 € en AE et 5 055 410 € en CP, et du surgel de 643 997 € en AE et 1 011 082 € en CP, ont été annulés par la loi de finances de fin de gestion n° 2023-1114 du 30 novembre 2023.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 209 -->
 
 ### Dépenses pluriannuelles
 
@@ -7093,7 +6895,6 @@ Le quatrième cycle de mesure de la représentativité couvre la période 2021-2
 Dans leurs différents cycles, les projets de mesure de la représentativité mobilisent la maîtrise d’œuvre et l’assistance à maîtrise d’ouvrage nécessaires aux développements et aux refontes de systèmes d’informations dédiés afin de permettre les adaptations nécessaires à leurs évolutions.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 PLR – RAP – Budget général / Budget annexe -->
 
 En termes de cadencement, le projet « MARS » présente un rythme de dépenses régulier sur chacune des années du cycle, avec une accélération la dernière année précédant la publication des résultats, soit en 2024 pour le cycle en cours.
 
@@ -7120,7 +6921,6 @@ Le cycle s’achèvera réellement à la mi 2025, à la réception du nouveau SI
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 211 -->
 
 <!-- tableau id=p211-t171 pages=211 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -7154,7 +6954,6 @@ Ces projets génèrent des gains métiers importants. Ils permettent d’optimis
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 212 -->
-<!-- entete-page: 212 PLR – RAP – Budget général / Budget annexe -->
 
 La consommation renseignée pour les autorisations d’engagement (AE) à hauteur de 57 557 145 € est majorée de 4 302 585 € correspondant aux montants des engagements juridiques sur exercices antérieurs clôturés en 2023.
 
@@ -7169,7 +6968,6 @@ Le montant des restes à payer du programme 111 (Engagements non couverts par de
 -le soutien aux acteurs du dialogue social pour 0,56 M€ (0,46 M€ fin 2022). La forte diminution par rapport à 2022 s’explique par la cyclicité de la contribution de l’État au Fonds paritaire national (32,6 M€) et aux instituts du travail dans le cadre de leur activité de formation syndicale (1,4 M€) : fin 2022, les restes à payer, à hauteur de 34 M€, correspondaient à la tranche CP 2023 des conventions couvrant la période 2021-2023.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 213 -->
 
 ### Justification par action
 
@@ -7217,7 +7015,6 @@ Le montant des restes à payer du programme 111 (Engagements non couverts par de
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 PLR – RAP – Budget général / Budget annexe -->
 
 Ont également été imputées, pour 2,21 M€ en AE et CP, en tant que subventions pour charges de service public, l’ensemble des subventions versées à des organismes dès lors que ceux-ci figurent dans la liste des opérateurs de l’État, quels que soient leur statut et leur tutelle.
 
@@ -7256,7 +7053,6 @@ Les dépenses concernent la recherche et l’exploitation des études :
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 215 -->
 
 <!-- tableau id=p215-t157 pages=215 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7296,7 +7092,6 @@ En application des règles communes, les subventions versées à des organismes 
 Dans le cadre des actions de formation continue des conseillers prud’hommes, 0,42 M€ en AE et 0,36 M€ en CP sont versés à des instituts du travail qui dépendent administrativement d’universités caractérisées comme opérateurs de l’État. En AE, la dépense constatée est majorée du montant des engagements juridiques sur exercices antérieurs clôturés en 2022, soient 0,1 M€. La consommation nette au titre de la FCPH est donc de 0,52 M€ en AE, pour les dépenses de fonctionnement. Par ailleurs, 0,24 M€ en CP ont été versés à l’agence de services et de paiements (ASP) pour le financement des frais de gestion du dispositif du défenseur syndical.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p216-t137 pages=216 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7330,7 +7125,6 @@ Par ailleurs, les dépenses liées aux interventions des « conseillers du salar
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 217 -->
 
 <!-- tableau id=p217-t157 pages=217 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7373,7 +7167,6 @@ Les montants versés dans ce cadre s’élèvent à 0,22 M€ en AE et 1,41 M€
 Enfin, les dépenses de fonctionnement dans le cadre du soutien aux acteurs du dialogue social au niveau territorial se sont élevées à 0,38 M€ en AE et 0,23 M€ en CP.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p218-t137 pages=218 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7407,7 +7200,6 @@ L’année 2023 a vu le paiement de la deuxième année de la convention trienna
 L’action 04 « Lutte contre le travail illégal » ne porte pas de crédit. C’est cette action qui sous-tend l’action de l’inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 « Conception, gestion et évaluation des politiques de l’emploi et du travail » de la mission « travail et emploi ».
 
 <!-- p. 219 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 219 -->
 
 <!-- tableau id=p219-t167 pages=219 -->
 - **Titre** : ACTION 06 – Renforcement de la prévention en santé au travail
@@ -7453,7 +7245,6 @@ Pour porter les crédits qui permettent de financer les actions prévues par la 
 L’ensemble des subventions versées à l’Anact ont été imputées comme subventions pour charges de service public en application de la règle qui prévoit cette imputation dès lors que l’établissement figure dans la liste des opérateurs de l’État.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 PLR – RAP – Budget général / Budget annexe -->
 
 Les montants versés sur l’action 06 s’élèvent à 11,19 M€ en AE et en CP, et se répartissent de la manière suivante :
 
@@ -7476,7 +7267,6 @@ Les montants versés sur l’action 06 s’élèvent à 11,19 M€ en AE et en C
 S’agissant de la modernisation des services de santé au travail, l’élaboration du programme de certification des SPST n’a pas démontré de besoin en matière d’équipements : les crédits prévus ont été annulés en fin de gestion.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 221 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7521,7 +7311,6 @@ S’agissant de la modernisation des services de santé au travail, l’élabora
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 PLR – RAP – Budget général / Budget annexe -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -7557,7 +7346,6 @@ S’agissant de la modernisation des services de santé au travail, l’élabora
 Les deux mesures de périmètre prévues en 2022 et 2023 ont conduit à un rehaussement du plafond d’emplois de l’opérateur de +195 ETPT. Le schéma d’emploi est nul, comme prévu en PAP.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 223 -->
 
 ## Opérateurs
 
@@ -7586,7 +7374,6 @@ Contribuant pleinement à la mise en œuvre du PST4 et du PATGM, l’Anact est c
 - Action 3.3 : « Faire des démarches QVCT de véritables leviers d’égalité Femme-Homme ».
 
 <!-- p. 224 -->
-<!-- entete-page: 224 PLR – RAP – Budget général / Budget annexe -->
 
 Les travaux de ces groupes de travail aboutiront à des livrables en 2024.
 
@@ -7637,7 +7424,6 @@ L’Anact a poursuivi ses activités pour répondre aux orientations du COP 2022
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 225 -->
 
 Note : Les subventions d'investissement sont introduites par la LOLF au PAP 2023. Leur réalisation 2022 est sans objet.
 
@@ -7654,7 +7440,6 @@ En LFI 2023, les crédits prévus se répartissent de la manière suivante :
 En réalisation 2023, l’ensemble des crédits versés à l’Anact est comptabilisé en tant que subventions pour charges de service public.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -7700,7 +7485,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 227 -->
 
 Dans le contexte de sa réorganisation, l’opérateur a décalé un certain nombre d’actions sur 2024, occasionnant un bénéfice de 7,49 M€ et une augmentation du fonds de roulement de 7,81 M€.
 
@@ -7754,7 +7538,6 @@ Dans le contexte de la réorganisation de l’opérateur, en raison du décalage
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p228-t151 pages=228 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -7818,7 +7601,6 @@ Dans le contexte de la réorganisation de l’opérateur, en raison du décalage
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 229 -->
 
 Le décalage d’actions sur 2024, en lien avec la réorganisation de l’opérateur occasionne un important abondement de la trésorerie.
 
@@ -7844,7 +7626,6 @@ La consommation d’emplois hors plafond s’est élevée à 14 ETPT pour une au
 # PROGRAMME 155 : Conception, gestion et évaluation des politiques de l'emploi et du travail
 
 <!-- p. 232 -->
-<!-- entete-page: 232 PLR – RAP – Budget général / Budget annexe -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7867,7 +7648,6 @@ Les moyens hors titre 2 ont été mobilisés pour financer des dépenses dans le
 Des crédits ont également été mobilisés dans le domaine de la communication, pour un montant de 7,9 M€ et AE et 7,4 M€ en CP., avec notamment une campagne de communication sur les accidents du travail graves et mortels, visant à promouvoir les bonnes pratiques en matière de prévention des risques professionnels et à encourager une culture de sécurité au travail auprès des employeurs, travailleurs mais aussi du grand public, ou encore en soutien du déploiement du « plan d’investissement dans les compétences » (PIC).
 
 <!-- p. 233 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 233 -->
 
 Les crédits ouverts sur le programme 155 ont également permis de verser une subvention pour charges de service public à l’Institut national du travail, de l’emploi et de la formation professionnelle (INTEFP), dont l’activité de formation statutaire et continue a connu une forte augmentation en 2023, en raison notamment de l’accroissement significatif du nombre d’inspecteurs du travail issus des concours ou du détachement.
 
@@ -7894,7 +7674,6 @@ Enfin, la Direction des finances, des achats et des services a entrepris, sur le
 ##### INDICATEUR 3.1 : Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 234 -->
-<!-- entete-page: 234 PLR – RAP – Budget général / Budget annexe -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7940,7 +7719,6 @@ La direction des ressources humaines (DRH) du secrétariat général des minist�
 Par ailleurs, la gestion RH des corps et des statuts sur les deux programmes (environ une quinzaine de statuts différents) génère toujours une charge de gestion importante pour les services RH des ministères sociaux notamment en termes d’avancement et promotion, de mobilité, de recrutement, de concours, de rémunération et de formation.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 235 -->
 
 Le ratio d’efficience de la gestion des ressources humaines qui est constaté en réalisation 2023 (3,07) est quasiment conforme à l’objectif cible 2023 attendu (3,10). Cela résulte d’une très faible évolution à la hausse du nombre d’effectifs gérés (+2,2 %) et d’un volume d’effectifs gérants stable.
 
@@ -7979,7 +7757,6 @@ La cible légale fixée à 6 % est l’objectif minimal à atteindre pour les mi
 L’atteinte de cette cible repose sur la réalisation du plan d’action de la politique handicap, animé par le référent handicap national des ministères sociaux et les référents Handicap nommés dans chaque direction d’administration centrale et dans chaque service déconcentré. Ils sont chargés du déploiement des différents axes du plan et de l’accompagnement des agents en situation de handicap tout au long de leur carrière. L’axe dédié à la sensibilisation et à la communication doit permettre une lutte efficiente contre les préjugés incitant les bénéficiaires de l’obligation d’emploi à se déclarer auprès de leur administration et de connaître leurs droits associés, permettant ainsi le maintien, voire un accroissement, de la cible. Ces actions s’appuient également sur une politique de recrutements de personnes en situation de handicap via la voie dérogatoire de l’article L 352-4 du Code général de la fonction publique, toutes catégories confondues. Ainsi, chaque année, 6 % des postes ouverts aux différents concours sont accessibles aux personnes éligibles par la voie contractuelle. Le recrutement des apprentis en situation de handicap est un objectif prioritaire du 5e plan handicap des ministères sociaux.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 PLR – RAP – Budget général / Budget annexe -->
 
 Le taux d’emploi de 6,03 % en 2022 était supérieur à la cible prévisionnelle de 6 %. Pour mémoire, il était de 7,05 % en 2021 et 6,56 % en 2020. La campagne actuelle, lancée du 1er février au 30 avril 2024 par le Fiphfp, va permettre d’actualiser le nouveau taux d’emploi 2023 des ministères sociaux dont la cible à atteindre demeure à 6 %.
 
@@ -8020,7 +7797,6 @@ Les gains achat se sont élevés à 1,72 M€ en 2023 contre 1,37 M€ en 2022 e
 Un groupe de travail organisé par la DAE rassemblant tous les Responsables Ministériels Achats (RMA) a conclu à la nécessité d’élaborer une méthodologie plus précise des modalités de calcul des gains. Cette démarche devrait permettre d’améliorer le travail des acheteurs, notamment en expérimentant un calcul des gains achat non plus sur
 
 <!-- p. 237 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 237 -->
 
 12 mois mais sur la durée totale du marché, ce qui permettra de mieux prendre en compte les aléas économiques tels que l’inflation.
 
@@ -8072,7 +7848,6 @@ En 2023, les ministères sociaux ne financent aucun projet retenu dans la défin
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 PLR – RAP – Budget général / Budget annexe -->
 
 Commentaires techniques
 
@@ -8095,7 +7870,6 @@ En 2023, la Dares dépasse légèrement sa cible en termes de nombre de citation
 Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légèrement sa cible en travaillant de façon plus pro-active avec les journalistes et en développant de nouveaux supports sur son site internet (une data visualisation sur les chiffres demandeurs d’emploi, par exemple).
 
 <!-- p. 239 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 239 -->
 
 ## Présentation des crédits
 
@@ -8138,7 +7912,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p240-t177 pages=240 lignes="Prévision LFI 2023|Consommation 2023" -->
 - **Titre** : 2023 / CRÉDITS DE PAIEMENT
@@ -8177,7 +7950,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 241 -->
 
 ##### 2022 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8215,7 +7987,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: 242 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p242-t177 pages=242 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -8251,7 +8022,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 243 -->
 
 <!-- tableau id=p243-t222 pages=243 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8292,7 +8062,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 PLR – RAP – Budget général / Budget annexe -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8338,7 +8107,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 245 -->
 
 <!-- tableau id=p245-t136 pages=245 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -8386,7 +8154,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 PLR – RAP – Budget général / Budget annexe -->
 
 ## Justification au premier euro
 
@@ -8431,7 +8198,6 @@ Pour l’année 2024, la Dares prévoit de maintenir, voire d’augmenter légè
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 247 -->
 
 <!-- tableau id=p247-t136 pages=247 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -8470,7 +8236,6 @@ décret n° 2023-1061 du 20 novembre 2023 portant transferts de crédits :
 - un transfert sortant à destination du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « Administration générale et territoriale de l’État », destiné au financement d’un emploi de conseiller emploi/travail de la délégation interministérielle à l’accueil et à l’intégration des réfugiés (DIAIR), pour un montant de -46 434 € en AE et CP (-1 ETPT).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Hors titre 2 :
 
@@ -8509,7 +8274,6 @@ Hors titre 2 Les crédits de fonds de concours non consommés en 2022 ont été 
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 249 -->
 
 Sur les crédits budgétaires non consommés en 2022, 2 579 101 € en CP ont été reportés sur 2023 par arrêté du 14 mars 2023 portant report de crédits.
 
@@ -8546,7 +8310,6 @@ En 2023, deux fonds de concours destinés à financer des dépenses de titre 2 o
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 PLR – RAP – Budget général / Budget annexe -->
 
 ###### Hors titre 2
 
@@ -8586,7 +8349,6 @@ Un surgel est intervenu à hauteur de 970 267 € en AE et 914 905 € en CP.
 En fin de gestion 2023, la réserve de précaution et le surgel ont été annulés dans leur intégralité par la loi n° 2023-1114 du 30 novembre 2023 de finances de fin de gestion pour 2023.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 251 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -8628,7 +8390,6 @@ La correction technique correspond à l’écart entre l’incidence en ETPT du 
 La correction technique rend par ailleurs compte des décalages entre la gestion administrative et la prise en charge effective en paie sur le programme : ainsi, la correction technique négative traduit principalement l’existence de rémunérations versées par acompte (recrutements) qui ne donnent pas lieu, pour autant, à consommation d’ ETPT dans le plafond d’emplois. A contrario, le schéma d’emploi déclaré décompte des ETPT aux dates d’effet administratives indiquées.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p252-t150 pages=252 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -8673,7 +8434,6 @@ Pour rappel, les recrutements d’agents en renforts dans les DREETS n’impacte
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 253 -->
 
 <!-- tableau id=p253-t127 pages=253 -->
 - **Unité** : (en ETP)
@@ -8716,7 +8476,6 @@ Il s’agit d’une enquête annuelle pilotée par la DFAS permettant de rendre 
 En plus de la comparaison entre la réalisation 2023 et la LFI 2023, le rapprochement de la réalisation 2023 à la réalisation 2022 (répartition basée sur les résultats de l’« Enquête sur les Affectations Opérationnelles » (EAO) au 31 décembre 2021) apporte un éclairage complémentaire.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p254-t389 pages=254 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -8751,7 +8510,6 @@ La consommation des emplois d’apprentis sur le programme 155 en 2023 s’élè
 Les prestations sociales et allocations diverses versées en 2023 s’élèvent à 5,8 M€ dont 1,37 M€ au titre de l’allocation de retour à l’emploi.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 255 -->
 
 L’évolution de l’exécution entre 2022 et 2023 s’explique par différents facteurs, liés à la sur-exécution du schéma d’emplois et aux mesures nouvelles relatives au pouvoir d’achat des gestions 2022 (effet année pleine) et 2023 (hausse du point d’indice de la fonction publique, prime pouvoir d’achat, mesures bas salaires).
 
@@ -8799,7 +8557,6 @@ Les 18,32 M€ inscrits sur la ligne « Autres dépenses de masse salariale » d
 Le glissement vieillesse-technicité (GVT) positif hors CAS Pensions s’élève à 6,83 M€, soit +1,6 % des crédits hors CAS Pensions consommés en 2023. Le GVT négatif, économie réalisée au titre de l’écart de rémunération entre les entrants et les sortants, s’élève quant à lui à -4,43 M€, soit -1 % des crédits hors CAS Pensions consommés en 2023. Le GVT solde est évalué à 0,56 % et à +2,39 M€.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 PLR – RAP – Budget général / Budget annexe -->
 
 ##### Rebasage de dépenses au profil atypique – hors GIPA
 
@@ -8841,7 +8598,6 @@ Le coût global correspond au coût moyen par agent, hors catégorie 23, constat
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 257 -->
 
 Les mesures catégorielles exécutées en 2023 comprennent des mesures statutaires et indemnitaires :
 
@@ -8891,7 +8647,6 @@ Globalement, on observe une augmentation du montant dépensé en Action sociale 
 - 935 548 € pour le poste Famille, vacances, qui regroupe les dépenses liées à la petite enfance, à l’organisation des arbres de Noël, aux bons cadeaux et à la distribution des Chèques Emploi Service Universel préfinancés ; Ce poste est stable par rapport à 2022 ;
 
 <!-- p. 258 -->
-<!-- entete-page: 258 PLR – RAP – Budget général / Budget annexe -->
 
 - 1 024 493 € pour le poste Mutuelles, associations, en forte hausse, qui concerne l’aide du ministère à la protection sociale complémentaire des agents, ainsi que l’ensemble des subventions versées aux associations du personnel pour les activités culturelles et sportives proposées aux agents affectés aussi bien en administration centrale (y compris sur le nouveau site de la Tour Olivier-de-Serres, Paris XVe) qu’en services déconcentrés ;
 
@@ -8900,7 +8655,6 @@ Globalement, on observe une augmentation du montant dépensé en Action sociale 
 - 1 526 179 € pour le poste Autres, en forte hausse, qui correspond en partie à l’accompagnement et l’amélioration des conditions de travail des travailleurs handicapés et à d’autres dépenses d’action sociale.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 259 -->
 
 ### Dépenses pluriannuelles
 
@@ -8936,7 +8690,6 @@ Globalement, on observe une augmentation du montant dépensé en Action sociale 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2023 + reports 2022 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 260 -->
-<!-- entete-page: 260 PLR – RAP – Budget général / Budget annexe -->
 
 ### Justification par action
 
@@ -8973,7 +8726,6 @@ Le programme 155 accompagne depuis 2019 le déploiement du Plan d’investisseme
 En 2023, 17 ETPT ont été mobilisés en administration centrale pour la mise en œuvre du plan d’accompagnement dans les compétences. Le coût 2023 de leur masse salariale s’élève à 1,2 M€ en AE et CP.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 261 -->
 
 ##### Hors titre 2
 
@@ -9020,7 +8772,6 @@ En LFI 2023, une enveloppe de 7,1 M€ en AE et 5,2 M€ en CP était prévue po
 Ces dépenses ont contribué à la modernisation et à la refonte du système d’information de la formation professionnelle, permettant en particulier d’améliorer l’accès à la formation, notamment en articulation avec le SI des missions locales. Elles ont également permis la poursuite des travaux d’optimisation du data hub des données de la formation professionnelle. La sous exécution en AE s’explique par le report de certains projets en 2024 d’une part et par le fait que d’autres ont démarré avec du retard, décalant les besoins en financement.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p262-t140 pages=262 -->
 - **Titre** : 3. Dépenses de communication
@@ -9059,7 +8810,6 @@ Les actions d’évaluation du PIC s’effectuent par le biais d’enquêtes et 
 - et un APR « Évaluation de programmes et dispositifs » visant l’intégration professionnelle des réfugiés.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 263 -->
 
 <!-- tableau id=p263-t167 pages=263 -->
 - **Titre** : ACTION 07 – Fonds social européen - Assistance technique
@@ -9099,7 +8849,6 @@ Les dépenses de fonctionnement exécutées sur cette action en administration c
 - à l’hébergement et au développement des systèmes d’information (SI) : deux SI de gestion des opérations cofinancées (Ma-démarche-FSE pour la programmation 2014-2020, et Ma-démarche-FSE+ pour la programmation 2021-2027) et SI décisionnels de pilotage des programmes ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 PLR – RAP – Budget général / Budget annexe -->
 
 - à des actions de communication qui sont des obligations réglementaires à la charge des autorités de gestion et contribuent à apporter une plus grande visibilité aux actions cofinancées par l’Union européenne en France ;
 
@@ -9131,7 +8880,6 @@ Les dépenses de fonctionnement de l’administration centrale sont en effet por
 - et à l’accompagnement à la modernisation (prestations intellectuelles) des services du ministère en charge du travail.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 265 -->
 
 <!-- tableau id=p265-t157 pages=265 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9167,7 +8915,6 @@ Par 53 ordonnances rendues le 29 août 2023, la Cour administrative d’appel de
 - 125 777 € pour les dépenses relatives à la mise en œuvre de la protection fonctionnelle (honoraires d’avocats, condamnations civiles) des agents publics victimes de violences ou poursuivis devant les juridictions et, plus particulièrement, des agents du service de l’inspection du travail ;
 
 <!-- p. 266 -->
-<!-- entete-page: 266 PLR – RAP – Budget général / Budget annexe -->
 
 - 5 093 € pour les dépenses relatives aux procédures d’huissiers de justice ou d’avocats visant à faire respecter par les sociétés les dispositions de la loi du 9 janvier 2000 sur le repos dominical ;
 
@@ -9205,7 +8952,6 @@ L’action n° 09 porte les dépenses liées aux systèmes d’information dans 
 En LFI 2023, l’action 09 était dotée de à 43,91 M€ en AE et 39,41 M€ en CP. En gestion 2023, les dépenses exécutées s’élèvent à 46,31 M€ en AE et 41,27 M€ en CP. L’écart constaté entre les crédits inscrits en LFI et l’exécution (+2,4 M€ en AE et 1,87 M€ en CP) s’explique notamment par le virement de crédits depuis les programmes 102 et 103 dans le cadre du décret de virement n° 2023-511 du 27 juin 2023 à hauteur de 4,88 M€ en AE et en CP au titre du financement des travaux de refonte et d’évolution de la plateforme « 1 jeune 1 solution », du produit ’Aides Jeunes’, et du groupement d’intérêt public Reva et par l’annulation portée par la loi de finances de fin de gestion pour 2023 de 2,9M € en AE et 2,3M € en CP au titre des systèmes d’information.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 267 -->
 
 <!-- tableau id=p267-t192 pages=267 -->
 - **Titre** : 1 L’essentiel de ces dépenses (43,58 M€ en AE et 38,70 M€ en CP) est exécuté par la Direction du numérique (DNUM)
@@ -9249,7 +8995,6 @@ La DNUM a mené des actions en lien avec la feuille de route data du Ministère,
 Concernant le SI relatif au dépôt et à la centralisation des accords d’entreprises, après l’ouverture de service le 1er août 2023 de la nouvelle version de la téléprocédure permettant le dépôt des accords, les travaux pour la refonte de l’application utilisée par les agents est en cours de développement.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 PLR – RAP – Budget général / Budget annexe -->
 
 3) Sur le domaine CEJ, les dépenses (10,91 M€ en AE et 9,32 M€ en CP) ont permis de financer des projets tels que la plateforme 1 Jeune 1 Solution (1J1S) qui intervient également en soutien des politiques d’insertion dans l’emploi à l’égard des jeunes. Il s’agit d’offrir à la jeunesse un agrégateur de services facilitant le parcours usager et ainsi la lisibilité du service public (plateforme concentrant les offres de services en matière de formations, d’emplois, d’aides ou de logement). 2. L’autre partie de ces dépenses (2,73 M€ en AE et 2,56 M€ en CP) est exécutée par la Direction de l’animation de la recherche, des études et des statistiques (DARES).
 
@@ -9283,7 +9028,6 @@ L’action n° 11 couvre les dépenses de communication se rapportant aux champs
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 269 -->
 
 ##### Dépenses de fonctionnement : 7 869 311 € en AE et 7 430 223 € en CP
 
@@ -9309,7 +9053,6 @@ D’autres actions ont également été menées dans le domaine du travail, de l
 Le reste de la dépense a porté sur des prestations événementielles, graphiques et digitales notamment avec l’organisation de la conférence sur le thème « Avenir du travail et souveraineté européennes des compétences », l’événement des 30 ans de la DARES. Le ministère a également participé au salon nouvelle vie professionnelle et lancé la préparation du salon du travail et de la mobilité professionnelle organisé en janvier 2024. Les prestations graphiques ont concerné l’accompagnement du projet de loi pour le plein emploi et la préfiguration de France Travail. Les prestations digitales ont porté sur des travaux de refonte du site internet du ministère. Enfin, les dépenses de socle se sont élevées à 1 M€ en AE et 0,96 M€ en CP. Elles correspondent à des prestations de communication venant en appui de l’activité des services tout au long de l’année. Ces prestations sont incontournables et recouvrent : la gestion des sites internet et des comptes des ministères sur les réseaux sociaux (maintenance, évolutions techniques, production de contenus), les abonnements à des services d’agence de presse ou de veille média, la production et la diffusion de documents imprimés ou en ligne, la fourniture de prestations de services audiovisuels et photographiques, les dépenses de communication interne. À noter par ailleurs des erreurs d’imputations sur l’action 11 Communication qui s’élèvent à hauteur de 0,03 M€ en AE et en CP.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 PLR – RAP – Budget général / Budget annexe -->
 
 Les dépenses effectuées par les services déconcentrés s’élèvent en 2023 à 277 914 € en AE 297 758 € en CP. Elles ont porté sur des actions locales de communication liées au secteur travail et au secteur solidarités dans le cadre de l’expérimentation de mutualisation des crédits HT2 des services déconcentrés des ministères sociaux sur le programme 155.
 
@@ -9344,7 +9087,6 @@ En LFI 2023, l’action 12 était dotée de 8,15 M€ en AE et 7,75 M€ en CP. 
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 271 -->
 
 ##### 1.Les dépenses de fonctionnement
 
@@ -9389,7 +9131,6 @@ La Dares a contribué en parallèle au programme de travail du Groupement d’in
 Les dépenses de fonctionnement exécutées en 2023 par les DR(I)EETS se sont élevées à 0,46 M€ en AE et 0,45 M€ en CP. Au sein des DR(I)EETS, les Services « Études-Statistique-Évaluation » (SESE) apportent leurs compétences d’expertise statistique, d’analyse socio-économique et d’évaluation, et assurent la qualité des remontées statistiques administratives en appui à l’action des directions régionales. Ces dépenses en études et statistiques ont concerné en 2023 à la fois le périmètre travail et le périmètre solidarités en vertu de l’expérimentation de mutualisation des crédits HT2 des services déconcentrés des ministères sociaux sur le programme 155. Les dépenses du secteur solidarités ont été financées à partir des crédits des deux transferts en provenance du programme 124 au titre de la mutualisation des crédits support des DREETS sur le programme 155 en gestion 2023 (Décrets n° 2023-511 du 27 juin 2023 et n° 2023-1061 du 20 novembre 2023 portant transfert de crédits) dont 0,71 M € en AE et CP au titre de l’action 12.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p272-t192 pages=272 -->
 - **Titre** : 2. Les subventions pour charges de service public (SCSP) : 1,42 M€ en AE et 1,18 M€ en CP
@@ -9414,7 +9155,6 @@ DÉPENSES D’INTERVENTION
 En 2023, les dépenses d’intervention de l’action 12 se sont élevées à 546 199 € en AE et 541 791 € en CP dont 318 698 € en AE et 314 291 € en CP pour la Dares et 227 500 € en AE et CP pour les services déconcentrés. Dans ce cadre, la Dares a notamment attribué des subventions à des organismes de recherche et elle a aussi participé au financement de la Chaire de sécurisation des parcours professionnels à la Fondation du risque et à la création de la Chaire de recherche Travail à l’École d’Économie de Paris. Elle a également versé à l’OCDE la contribution obligatoire de la France à l’enquête PIAAC pour 2023 et un acompte sur la contribution 2024.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 273 -->
 
 <!-- tableau id=p273-t167 pages=273 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 13 – Politique des ressources humaines
@@ -9463,7 +9203,6 @@ Les dépenses de titre 6 (122 425,01 € en AE et 118 175 € en CP) corresponda
 - AS Mutuelles, associations : 115 550 € en AE et CP Elles sont à ajouter aux montants cités ci-dessous.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 PLR – RAP – Budget général / Budget annexe -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -9490,7 +9229,6 @@ En administration centrale, ces dépenses financent les préparations aux concou
 L’augmentation des dépenses de formation et d’action sociale en 2023 dans les services déconcentrés s’explique principalement par l’expérimentation de mutualisation des crédits HT2 des services déconcentrés des ministères sociaux sur le programme 155. En effet, ces dépenses concernent également les agents des D(R)(I)EETS rémunérés sur le programme 124. Ces dernières ont été financées à partir des crédits des deux transferts en provenance du programme 124 au titre de la mutualisation des crédits support des DREETS sur le programme 155 en gestion 2023 (Décrets n° 2023-511 du 27 juin 2023 et n° 2023-1061 du 20 novembre 2023 portant transfert de crédits) dont 1,97 M€ en AE et CP au titre de l’action 13.
 
 <!-- p. 275 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 275 -->
 
 Les dépenses relatives à la gestion RH hors titre 2 s’élèvent à 3,24 M€ en AE et 3,93 M€ en CP, et correspondent principalement :
 
@@ -9507,7 +9245,6 @@ Opérateur de l’État, l’INTEFP est en charge de la formation initiale des i
 Les dépenses exécutées en 2023 correspondent à des erreurs d’imputation sur le groupe de marchandises (GM) en services déconcentrés.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p276-t167 pages=276 -->
 - **Titre** : ACTION 14 – Personnels mettant en oeuvre les politiques d'accès et retour à l'emploi
@@ -9544,7 +9281,6 @@ Constitués d’une partie des effectifs de la délégation générale à l’em
 Constitués d’une partie des effectifs de la DGEFP et d’une partie des effectifs des services déconcentrés, les effectifs de l’action 15 contribuent aux politiques publiques visant à prévenir et à prévoir l’impact des restructurations économiques. Leur nombre s’élève à 1 290 ETPT annuels, soit 16,7 % des emplois consommés en 2023.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 277 -->
 
 <!-- tableau id=p277-t157 pages=277 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9582,7 +9318,6 @@ Les effectifs de l’action 16 sont les plus nombreux. Ils participent à l’ac
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p278-t167 pages=278 -->
 - **Titre** : ACTION 17 – Personnels de statistiques, études et recherche
@@ -9621,7 +9356,6 @@ Leur nombre s’élève à 267 ETPT annuels, soit 3,5 % des emplois consommés e
 Constitués des agents chargés des fonctions d’État-major et de soutien des cabinets ministériels, des agents des directions supports du secrétariat général des ministères chargés des affaires sociales et des agents de l’administration centrale et des services déconcentrés exerçant des fonctions analogues, les effectifs de l’action 18 s’élèvent à 954 ETPT annuels, soit 12,4 % des emplois consommés en 2023.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 279 -->
 
 <!-- tableau id=p279-t170 pages=279 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9638,7 +9372,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 PLR – RAP – Budget général / Budget annexe -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9687,7 +9420,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 281 -->
 
 <!-- tableau id=p281-t168 pages=281 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9699,7 +9431,6 @@ Constitués des agents chargés des fonctions d’État-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 PLR – RAP – Budget général / Budget annexe -->
 
 ## Opérateurs
 
@@ -9730,7 +9461,6 @@ Tout d’abord, l’année 2023, tout comme celle de 2022, a été marquée par 
 D’autre part, cette évolution s’explique par le développement d’une activité de formation continue importante. En 2023, le nombre de journées de stages s’élève à 10 036 (stable par rapport à 2022). L’INTEFP comptabilise 4 238 stagiaires, 1 668 agents formés, 301 sessions organisées, 153 thématiques de formation utilisées.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 283 -->
 
 Par ailleurs, poursuivant la démarche de « virage numérique » que l’opérateur a initiée en 2020 dans le contexte de la crise sanitaire, l’INTEFP a continué à développer son offre de formations à distance, et plus généralement à anticiper sur la transformation numérique de son modèle de formation. En 2023, 25 % de la formation s’est ainsi réalisée en distanciel. Le projet d’établissement de l’INTEFP pour les années 2021 à 2024 se fonde notamment sur l’axe « accélérer le virage numérique » qui vise à développer son offre de formation à distance pour les personnels du ministère.
 
@@ -9757,7 +9487,6 @@ Par ailleurs, poursuivant la démarche de « virage numérique » que l’opéra
 Par ailleurs, le programme 148 « Fonction publique » a versé 0,12 M€ en AE et en CP à l’établissement au titre des classes Prépa talents.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 PLR – RAP – Budget général / Budget annexe -->
 
 ##### COMPTE FINANCIER 2023
 
@@ -9805,7 +9534,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 S’agissant des produits, l’écart du montant de la subvention de l’État entre le budget initial et le compte financier provient notamment de la SCSP complémentaire de 0,5 M€ versée en fin d’année 2023.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 285 -->
 
 <!-- tableau id=p285-t151 pages=285 -->
 - **Titre** : TRÉSORERIE
@@ -9859,7 +9587,6 @@ Cette situation pourra néanmoins permettre à l’opérateur de faire face à l
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 PLR – RAP – Budget général / Budget annexe -->
 
 <!-- tableau id=p286-t151 pages=286 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -9913,7 +9640,6 @@ Cette situation pourra néanmoins permettre à l’opérateur de faire face à l
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: PLR – RAP – Budget général / Budget annexe 287 -->
 
 <!-- tableau id=p287-t151 pages=287 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -128,7 +128,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -147,7 +146,6 @@ Loi n° 2019-1317 du 28 décembre 2018 de finances pour 2019, article 89. Loi n�
 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, article 2 ; Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024, article 135 ; Loi n° 2025-127 du 14 février 2025 de finances pour 2025, article 130.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -170,7 +168,6 @@ Au total, 12,9 millions d’avis de contravention initiaux PVe (forces de sécur
 ##### L’application PVe permet également la verbalisation non seulement de contraventions, mais également de certains délits routiers (conduite sans assurance, conduite sans permis, conduite avec permis non adapté). Cette application
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 permet également la verbalisation de 11 autres délits non routiers et notamment du délit forfaitisé d’usage illicite de stupéfiants ainsi que les délits forfaitisés de la LOPMI.
 
@@ -181,7 +178,6 @@ Dans le cadre de la réforme de la décentralisation et de la dépénalisation d
 Enfin le CAS contribue au désendettement de l’État, une partie du produit des amendes étant reversée au budget général (programme 755).
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Équilibre du compte et recettes
 
@@ -214,7 +210,6 @@ Enfin le CAS contribue au désendettement de l’État, une partie du produit de
 Le solde comptable du compte s’établit au 31/12/2025 à 1 127 M€, soit +37 M€ par rapport au solde au 31/12/2024. Le solde budgétaire positif de 37 M€ en 2025 résulte de recettes (1 902 M€) supérieures aux dépenses (1 863 M€).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -234,7 +229,6 @@ Le solde comptable du compte s’établit au 31/12/2025 à 1 127 M€, soit +37 
 Les recettes constatées en 2025 s’élèvent à 1 902 M€, soit +37 M€ par rapport à prévision de la LFI 2025. Cette hausse est la conséquence de la dynamique constatée sur les amendes forfaitaires majorées et les amendes hors radars.
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -277,7 +271,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -309,7 +302,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 15 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -356,7 +348,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 751 : Structures et dispositifs de sécurité routière
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -395,7 +386,6 @@ Les résultats quasi-définitifs de l’accidentalité routière en 2025 publié
 Les résultats définitifs pour l’année 2025 seront publiés fin mai 2026. Au 31 décembre 2025, le parc des radars est composé de 4 849 équipements, dont 4 075 sur le terrain. La composition du parc a évolué avec une augmentation du parc déplaçable, soit 620 matériels disponibles. Les radars tourelles sont désormais majoritaires et au nombre de 1 478. Le nombre de radars fixes de vitesse d’ancienne génération continue de décroître (605 contre 2 180 fin 2015). Le taux de disponibilité des équipements de contrôle automatisé s’est établi à 83,3 % en moyenne en 2025.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 Le programme 751 est également dédié à la gestion des droits à conduire (restrictions, suspensions, annulations et dispositif du permis à points), ainsi qu’à la modernisation du système national du permis de conduire qui a été décommissionné en 2023 et remplacé par le nouveau SI de gestion nationale des droits à conduire.
 
@@ -414,7 +404,6 @@ Le code de la route prévoit l’envoi de différents types de courriers destin�
 ##### INDICATEUR 1.3 : Disponibilité des radars
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -457,7 +446,6 @@ Les données des années 2021, 2022 et 2023 ont été révisées suite à une no
 En 2024, les moyennes des vitesses pratiquées de jour par les véhicules de tourisme sont en hausse sur les artères en centre-ville d’agglomération et les routes bidirectionnelles hors agglomération. Sur les autres types de réseaux, elles affichent des baisses modérées ou se stabilisent.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 Comme chaque année, il n’est pas possible de fournir des données provisoires concernant l’année 2025, les résultats d’une seule vague n’étant pas considérés comme représentatifs de l’année du fait de la saisonnalité des déplacements. Les résultats définitifs de l’année 2025 devraient être publiés au 3e trimestre 2026.
 
@@ -495,7 +483,6 @@ La valeur de ce sous-indicateur correspond au rapport entre :
 - au numérateur : nombre d’avis de contravention envoyés par l’ANTAI au cours de l’année considérée à l’encontre des contrevenants conduisant un véhicule immatriculé dans l’un des États avec lesquels la France a des échanges d’informations (pays partenaires) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant un véhicule immatriculé dans l’un des pays partenaires, auquel s’ajoute une estimation des plaques étrangères de pays partenaires parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction ré-immatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque étrangère de pays partenaires et estimés avec une plaque étrangère de pays partenaires parmi les plaques non reconnues.
 
@@ -538,14 +525,12 @@ Source des données : Délégation à la sécurité routière (DSR).
 Mode de calcul : il s’agit du ratio moyen annuel entre le nombre d’équipements de terrain en état de fonctionnement et le nombre d’équipements de terrain mis en service. Ce ratio est calculé tous les jours de l’année et fait l’objet d’une moyenne arithmétique. L’objectif est de maintenir ce taux de disponibilité à 93 %, eu égard à la nécessité d’obtenir un juste équilibre entre le taux de disponibilité et les coûts de maintenance pour atteindre ce résultat.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 ##### ANALYSE DES RESULTATS
 
 La moyenne du taux de disponibilité en 2025 est de 83,3 %. La reprise des travaux par rapport à l’exercice 2024 qui avait subi l’impact d’un changement de prestataire a sous-tendu une progression de la disponibilité en cours d’année, toutefois infléchie par plusieurs vagues de vandalisme, très fortes, notamment à l’automne 2025, puis à l’hiver 2025. Le taux de disponibilité demeure particulièrement sensible à l’impact du vandalisme et les matériels les plus anciens deviennent difficilement réparables. Le taux par type d’appareils s’établit à 83 % pour les radars fixes, 78,7 % pour les radars déplaçables, très vandalisés, 95,8 % pour les radars mobiles, et 71,6 % pour les radars de franchissement (du fait de leur ancienneté).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -591,7 +576,6 @@ La moyenne du taux de disponibilité en 2025 est de 83,3 %. La reprise des trava
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -647,7 +631,6 @@ La moyenne du taux de disponibilité en 2025 est de 83,3 %. La reprise des trava
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -669,7 +652,6 @@ La moyenne du taux de disponibilité en 2025 est de 83,3 %. La reprise des trava
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 ## Justification au premier euro
 
@@ -714,7 +696,6 @@ Le programme 751 n’a fait l’objet d’aucun amendement à l’occasion de l�
 Un seul mouvement budgétaire a modifié l’enveloppe ouverte sur le programme 751, il s’agit de l’arrêté de reports de crédits du 10 mars 2025 qui a ouvert 1 589 731 € en CP.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -750,12 +731,10 @@ Un seul mouvement budgétaire a modifié l’enveloppe ouverte sur le programme 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 Les engagements non couverts par des paiements fin 2025 sont essentiellement des restes à payer relevant de l’action 01 « Dispositifs de contrôle ». En effet, les travaux de déploiement et de maintenance des radars s’effectuent sur plusieurs mois. Il est fréquent que la fin des prestations et le paiement interviennent au cours des années suivant celle de la commande. De plus, des commandes ont été passées en fin d’année 2025 afin d’assurer une couverture des premiers mois de l’année 2026 de manière à éviter toute rupture d’activité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -802,7 +781,6 @@ Au 31 décembre 2025, 4 849 appareils étaient disponibles :
 - 69 dispositifs de contrôle de franchissement de passage à niveau ;
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 - 620 radars autonomes (ou radars chantiers), dont 474 sur le terrain ;
 
@@ -856,7 +834,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -893,7 +870,6 @@ Déploiement des nouveaux dispositifs de contrôle : 20,76 M€ en AE et 26,91 M
 - des travaux de génie civil et du raccordement aux différents réseaux.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 Si le coût de l’équipement est globalement stable, celui des travaux de génie civil varie sensiblement en fonction du site retenu.
 
@@ -945,7 +921,6 @@ L’exécution correspond aux dépenses transverses relatives à la fois au dép
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -986,7 +961,6 @@ Ces dépenses portent essentiellement sur le financement d’une convention pass
 L’Agence nationale de traitement automatisé des infractions (ANTAI) est un opérateur de l’État financé à titre principal par les programmes 751 et 753 du compte d’affectation spécial « Contrôle de la circulation et du stationnement routiers ». La situation consolidée de l’Agence est traitée dans le volet « Opérateurs » du programme 753.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 Le programme 751 a versé à l’Agence 98,30 M€ conformément à la LFI 2025 (83,30 M€ de subventions pour charges de service public et 15 M€ de subventions pour charges d’investissement).
 
@@ -1021,7 +995,6 @@ Ce poste de dépenses porte la subvention pour charges de service public versée
 L’action 02 participe également au financement du programme d’investissements de l’ANTAI nécessaire à la sécurisation et à la modernisation de la chaîne de traitement des avis de contravention générés par le contrôle automatisé et au développement de nouveaux projets.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Une subvention pour charges d’investissement de 15 M€ a été versée à l’ANTAI à ce titre par le programme 751.
 
@@ -1069,7 +1042,6 @@ Les données ci-dessus ne tiennent pas compte des erreurs d’imputation et de l
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1100,7 +1072,6 @@ Ces dépenses ont concerné en 2025 :
 Le programme 751 permet également de soutenir des études, recherches, observations et évaluations assurant l’objectivation des mesures prises ou envisagées pour lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées ou blessées sure les routes de France, y compris Outre-mer.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Après correction, le montant des dépenses d’intervention exécutées sur l’action 03 est de 3,24 M€ en AE et de 3,10 M€ en CP.
 
@@ -1136,7 +1107,6 @@ La convention conclue entre le CEREMA et la Délégation à la sécurité routi�
 Les montants ci-dessus ne tiennent pas compte de l’impact des retraits d’AE opérés en 2025. Après correction, le montant des dépenses engagées au titre de l’action 4 atteint 41,2 M€ en AE.
 
 <!-- p. 39 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 39 -->
 
 <!-- tableau id=p039-t114 pages=39 -->
 |  | Autorisations d’engagement | Crédits de paiement |
@@ -1181,7 +1151,6 @@ Le montant des dépenses liées à l’éditique et l’affranchissement des let
 Ce poste porte également les dépenses de fonctionnement du bureau national des droits à conduire générées principalement par le traitement des courriers de réclamation ou de demandes d’explication des usagers.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Il porte également sur les prestations de tri des accusés de réception retournés au ministère de l’intérieur-Centre National de Soutien Numérique et les plis n’ayant pas été remis à leurs destinataires (marché confié au centre départemental de travail protégé d’Isle – CDTPI), ainsi que la destruction des plis. En 2025, ces dépenses se sont élevées à 0,01 M€ en AE et en CP.
 
@@ -1214,7 +1183,6 @@ Les développements de nouvelles fonctionnalités se sont poursuivis durant tout
 - Création d’une attestation de droits à conduire sécurisée (ADCS) ayant valeur de titre de conduite et permettant aux usagers de faire valoir leurs droits à conduire jusqu’à 4 mois en cas de renouvellement pour perte, vol ou lors de l’attribution de nouveaux droits à la suite de formations (notamment le diplôme de conducteur routier), avant la réception de leur titre ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 - Mise en œuvre des évolutions techniques nécessaires à l’entrée en vigueur de la loi homicide routier ;
 
@@ -1227,7 +1195,6 @@ Un nouveau portail a été conçu fin 2025 pour sécuriser la transmission des a
 L’exécution est marginale (8 373 € en AE).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1268,7 +1235,6 @@ Le financement du LNE est dédié à la certification de la métrologie des rada
 # PROGRAMME 753 : Contrôle et modernisation de la politique de la circulation et du stationnement routiers
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1291,7 +1257,6 @@ Fin 2025, près de 5 000 communes utilisaient ainsi une solution de verbalisatio
 Par ailleurs, l’arrêté du 18 décembre 2023 modifiant l’arrêté du 20 mai 2009 portant création d’un traitement automatisé dénommé « Application de Gestion Centrale » (AGC) a permis l’extension de la solution de verbalisation électronique à d’autres agents verbalisateurs que les forces de sécurité intérieure et les polices municipales. Il en est ainsi de nombreux organismes au sein desquels certains agents sont autorisés, par le truchement de dispositions législatives et règlementaires, à constater par procès-verbal des infractions pour lesquelles l’action publique est éteinte par le paiement d’une amende forfaitaire. De nombreuses entités sont devenues éligibles au dispositif de verbalisation électronique et prennent progressivement l’attache de l’ANTAI. À titre d’illustration, l’ANTAI a conventionné en 2025 avec l’Office Français de la Biodiversité (OFB), les Agences Régionales de Santé (ARS), les Réserves Naturelles de France (RNF), la Fédération Nationale de Pêche (FNP), les conseils départementaux, les opérateurs de transport de voyageurs et notamment, la SNCF Gares & Connexions, Transdev Chamonix, Keolis Bassin de Thau, RATP Dev Pays-Basque Adour et Marineo. En 2025, les communes équipées du PVe ainsi que les autres services verbalisateurs ont généré 8,2 millions d’avis de contravention (ACO) initiaux contre 7,8 millions en 2024.
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 Au total, 12,9 millions d’ACO initiaux PVe ont été envoyés en 2025 (forces de sécurité intérieure et collectivités territoriales et autres services), chiffre en progression de +2,3 % par rapport à 2024. Concernant les ACO de non désignation, l’activité a été réduite de près des deux tiers sur les deux dernières années (0,28 million en 2025 et 0,3 million en 2024 contre 0,8 million en 2023), en raison de la mesure de suppression des retraits de point pour les petits excès de vitesse qui a conduit à une réduction de l’obligation de désignation par les entreprises.
 
@@ -1308,7 +1273,6 @@ Au 31 décembre 2025, 661 collectivités ont passé une convention avec l’ANTA
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1349,14 +1313,12 @@ Cet indicateur comprend également les infractions n’impliquant pas de véhicu
 En 2025, les services de l’État ont relevé près de 5 millions d’infractions (DIF), un nombre quasiment stable par rapport à 2024 (5,1 millions), générant un peu moins de 4,7 millions d’avis de contravention (ACO) initiaux, soit une légère baisse de -1,9 % par rapport à 2024 (4,8 millions).
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 Le ratio ACO/DIF du PVe des services de l’État s’élève à 98,5 % en 2025, supérieur à l’objectif de 96 % et relativement stable par rapport au ratio de 2024 de 98,2 %.
 
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (Nouvel Équipement Opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens PDA et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2025, l’Agence comptait, pour les agents des forces de l’ordre nationales (police et gendarmerie) près de 118 000 terminaux NEO opérationnels et utilisant l’application PVe (ayant adressé au moins un message d’infraction en 2025).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1402,7 +1364,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 <!-- tableau id=p049-t136 pages=49 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1431,7 +1392,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1466,7 +1426,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 La dotation prévue dans le projet de loi de finances initiale pour 2025 a fait l’objet d’un amendement du Gouvernement correspondant à une économie liée aux mesures transversales en matière de masse salariale (indemnités journalière, augmentation du nombre de jours de carence).
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 ### Dépenses pluriannuelles
 
@@ -1502,12 +1461,10 @@ La dotation prévue dans le projet de loi de finances initiale pour 2025 a fait 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 La dépense correspond au versement d’une subvention pour charges de service public à l’Agence nationale de traitement automatisé des infractions, opérateur de l’État. Elle s’exécute en AE = CP. Le programme ne présente donc pas de restes à payer en fin d’année.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 ### Justification par action
 
@@ -1549,14 +1506,12 @@ L’intégralité des crédits ouverts pour 2025, soit 26,2 M€, a été versé
 Ces crédits ont permis à l’ANTAI de financer l’ensemble des dépenses de fonctionnement, de structure et de pilotage liées au déploiement du Pvé. Le détail de ces dépenses est présenté dans la partie « Opérateurs » du présent document (cf. infra).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
 1 M€ ont été consommés en subvention pour charges d’investissement afin de financer les investissements.
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1593,7 +1548,6 @@ Ces crédits ont permis à l’ANTAI de financer l’ensemble des dépenses de f
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : SCHEMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPERATEURS DE L'ÉTAT
@@ -1616,7 +1570,6 @@ Le relèvement du plafond d’emplois de l’ANTAI d’un ETPT correspondant à 
 Au 31 décembre 2025, l’exécution du plafond d’emploi législatif de l’ANTAI s’établit à 57,2 ETPT et celle des emplois hors plafond à 14,4 ETPT. Le schéma d’emploi réalisé est de -0,8 ETP en 2025 (arrondi à 1 dans le tableau ci-dessus).
 
 <!-- p. 57 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 57 -->
 
 ## Opérateurs
 
@@ -1633,7 +1586,6 @@ Comme les années précédentes, l’Agence a été fortement mobilisée, avec l
 Les travaux d’industrialisation menés en 2024 ont porté leurs fruits en permettant une accentuation du processus de développement. Ainsi, suite aux travaux interministériels menés au premier semestre 2024, cinq délits introduits par la LOPMI (« outrage sexiste aggravé », vente à la sauvette aggravée et trois délits liés à l’exercice illicite du métier de taxi ou de VTC) ainsi qu’une AFD issue de la loi de programmation et de réforme pour la justice (« vente d’alcool aux mineurs ») ont été mis en production en 2025, d’abord à titre expérimental avec une généralisation en juillet pour les trois AFD « Taxis/VTC ». Ces travaux se sont poursuivis au dernier trimestre avec les AFD « Chiens, Écoles, Tags et Filouteries (CETF) » expérimentées depuis fin novembre 2025. Trente AFD sont, à ce jour, en production au sein de la chaîne délictuelle de l’ANTAI. Parallèlement, l’Agence a été amenée à adapter la chaîne de traitement du contrôle automatisé afin d’intégrer d’une part, les futurs radars des collectivités territoriales prévus par la loi du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique locale (loi dite « 3DS »), d’autre part, la modernisation du parc de radars de l’État, ainsi que de tirer les conséquences de la loi du 9 juillet 2025 créant l’homicide routier et visant à lutter contre la violence routière (loi dit Brugnera) délictualisant l’infraction du grand excès de vitesse (dépassant de 50 km/h ou plus la vitesse maximale autorisée), en outre de préparer le contrôle automatisé du défaut d’assurance en janvier 2026, et enfin de déployer le PVe dans les collectivités de Saint-Martin et de Saint-Barthélemy. L’Agence a poursuivi également le déploiement progressif des dispositifs de contrôle automatisé prévus par la Loi d’Orientation des Mobilités (LOM), et notamment la poursuite de l’expérimentation du dispositif de verbalisation pour les voies réservées (VR), l’achèvement des développements du dispositif ZFEm, afin de pérenniser ces travaux en cas de relance du dispositif ZFEm mais également pour le déploiement d’autres dispositifs ainsi que la poursuite de la mise en place de la verbalisation de la violation au dispositif d’éco-contribution avec la réalisation des travaux de spécification et le début des travaux d’adaptation du système d’information développé pour le dispositif ZFE.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En termes de volumétrie, le niveau global de l’activité de l’année 2025 sur les quatre chaînes de traitement est en progression de +2,2 % par rapport à celui de l’année 2024 et en progression de +1,35 % par rapport à celui de l’année 2023.
 
@@ -1658,7 +1610,6 @@ Concernant la modernisation de la relation avec les usagers, l’année 2025 s�
 Conformément aux règles applicables aux opérateurs de l’État en matière de gouvernance, l’ANTAI poursuit plusieurs objectifs stratégiques décrits dans le Contrat d’Objectifs et de Performance (COP) 2024-2027 adopté par son conseil d’administration le 18 septembre 2024 et structuré autour de cinq axes stratégiques qui s’inscrivent dans une double perspective : mettre en œuvre des dispositifs innovants de traitement automatisé afin de répondre aux nouveaux enjeux de sécurité, de lutte contre les incivilités et de gestion des mobilités tout en garantissant la modernisation continue et la simplification des outils et procédures. L’évaluation des résultats 2025 du COP sera présentée lors d’un conseil d’administration de 2026 et permettra de faire le point sur l’état d’avancement des projets en cours.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 S’agissant du nouveau Schéma Pluriannuel de Stratégie Immobilière (SPSI) de l’Agence, il a été validé par le conseil d’administration du 27 novembre 2025. Les enjeux principaux de ce SPSI portent sur le désengagement du site de secours actuel et l’aménagement du nouveau site secondaire acquis en VEFA le 31 mars 2025, le plan d’investissement et la remise à plat des conditions de sûreté et de sécurité du site principal ainsi que sur un plan de sobriété énergétique ambitieux.
 
@@ -1694,7 +1645,6 @@ En 2025, l’État a versé un financement de 125,5 M€ dont :
 - 1,05 M€ de subvention du ministère chargé des transports au titre des financements de la LOM.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### COMPTE FINANCIER 2025
 
@@ -1749,7 +1699,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 Au 31/12/2025, le niveau de la trésorerie est en hausse (82,2 M€) et est plus élevé que prévu car le budget 2025 a été sous exécuté en crédits de paiement en raison d’une activité inférieure à la prévision sur l’éditique et le centre de ressources et contacts liées à une baisse d’activité au premier semestre 2025 sur la chaîne du contrôle automatisé en lien avec l’indisponibilité d’une partie du parc radars et d’un décalage dans le décaissement des dépenses informatiques ainsi que du non versement de la participation au financement des frais de la location et de fonctionnement des terminaux NEO au titre du Pve.
 
@@ -1818,7 +1767,6 @@ Au 31/12/2025, le niveau de la trésorerie est en hausse (82,2 M€) et est plus
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p062-t363 pages=62 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -1860,7 +1808,6 @@ Au 31/12/2025, le niveau de la trésorerie est en hausse (82,2 M€) et est plus
 Il s’agit du premier poste de dépenses de l’agence (69,1 %) correspondant pour l’essentiel aux dépenses d’éditique, d’exploitation informatique et de support (gestion du CNT et dépenses courantes de l’Agence).
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 ##### Les dépenses d’investissement (37,5 M€ en CP)
 
@@ -1897,7 +1844,6 @@ Les dépenses 2025, qui s’élèvent à un total de 145,6 M€ en CP, se répar
 - Les dépenses d’équipements relatifs au procès-verbal électronique (0,05 M€ en CP) concernent le remboursement des dépenses de mise à jour de la base PVe par l’intermédiaire du centre de production multimédia de la gendarmerie nationale.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Les dépenses de pilotage (11,3 M€ en CP) recouvrent les dépenses de ressources humaines, les dépenses d’assistance à maîtrise d’ouvrage et les dépenses d’équipements administratifs et de logistique ainsi que les dépenses d’immobilier liées au bâtiment du site de Paris.
 
@@ -1925,7 +1871,6 @@ Les dépenses 2025, qui s’élèvent à un total de 145,6 M€ en CP, se répar
 # PROGRAMME 754 : Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1948,7 +1893,6 @@ La stratégie ministérielle pour le programme 754 consiste à rétrocéder aux 
 Le comité des finances locales procède à la répartition du produit des amendes entre les collectivités territoriales. Les modalités de répartition permettent d’assurer une redistribution équitable de ces recettes et leur mutualisation entre collectivités de niveaux différents et aux ressources inégales, notamment pour réaliser des projets de plus grande ampleur en matière de circulation routière. Les sommes ainsi allouées doivent être utilisées pour financer des opérations d’aménagement et d’équipement de nature à améliorer la sécurité des usagers des transports en commun et de la voirie routière. La liste des opérations susceptibles d’être financées par le produit des amendes de la circulation, déterminée par l’article R. 2334-12 du code général des collectivités territoriales, offre aux communes, EPCI et départements une grande latitude pour choisir les opérations d’amélioration des transports en commun et de la circulation routière finançables par le produit des amendes de police en fonction des besoins prioritaires qu’ils identifient au niveau local. Les produits destinés aux conseils départementaux, aux communes de plus de 10 000 habitants et aux groupements éligibles leur sont versés directement. S’ils doivent être affectés au financement des opérations énumérées à l’article R. 2334-12 du code général des collectivités territoriales (pour les communes et groupements) ou à l’article 1er du décret n° 2009-115 du 30 janvier 2009 (pour les départements et métropoles), leur versement direct ne permet pas d’assurer un suivi fiable et précis de leur utilisation. En revanche, les produits destinés aux communes de moins de 10 000 habitants sont attribués par les conseils départementaux qui arrêtent la liste des bénéficiaires et le montant des attributions à leur verser en fonction de l’urgence et du coût des opérations à réaliser.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 Les dernières données disponibles à cet égard concernent l’exercice 2023, au titre duquel plus de 6 500 opérations ont été financées par des communes et groupements de moins de 10 000 habitants.
 
@@ -1959,7 +1903,6 @@ Elles concernent notamment l’installation de radars pédagogiques (près de 27
 S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observatoire des finances et de la gestion publique locales (OFGL), publié au mois de juillet 2024 ne permet pas de savoir combien les communes de 10 000 habitants ou plus ont consacré en 2024 dans l’investissement relatif aux voiries et aux routes. Toutefois, ce rapport précise que les communes de 3 500 habitants ou plus ont consacré en 2024 près de 2 117 M€ dans l’investissement relatif aux voiries et aux routes.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -1994,7 +1937,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observa
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -2038,7 +1980,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observa
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES MOUVEMENTS DE CREDITS (HORS DECRET DE SERVICES VOTES)
 
@@ -2060,7 +2001,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observa
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 ## Justification au premier euro
 
@@ -2097,7 +2037,6 @@ S’agissant des communes de plus de 10 000 habitants, le rapport de l’Observa
 Erreur d’imputation retracée dans les tableaux de présentation des crédits, il n’y a pas de dépenses de fonctionnement sur le programme 754, uniquement des dépenses d’intervention.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -2133,7 +2072,6 @@ Erreur d’imputation retracée dans les tableaux de présentation des crédits,
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 ### Justification par action
 
@@ -2165,7 +2103,6 @@ b) Aménagements de sécurisation des infrastructures et de leurs équipements, 
 c) Équipements assurant l’information des usagers et la gestion du trafic. d) Réalisation, aménagement, rénovation et sécurisation d’itinéraires cyclables ou piétons.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p074-t183 pages=74 -->
 - **Titre** : CONTRIBUTION AU PLAN DE RELANCE
@@ -2194,7 +2131,6 @@ c) Équipements assurant l’information des usagers et la gestion du trafic. d)
 # PROGRAMME 755 : Désendettement de l'État
 
 <!-- p. 76 -->
-<!-- entete-page: 76 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2215,7 +2151,6 @@ La LFI 2025 a ouvert 725 M€ sur le programme 755. Afin de tenir compte des con
 En fin de gestion, les recettes encaissées et affectées au programme 755 en 2025 s’élèvent à 742 M€. Les décaissements depuis le même programme (c’est-à-dire le versement au budget général sur la base des recettes constatées à fin novembre) s’élèvent à 729 M€, respectant ainsi le plafond fixé en LFG pour 2025. Le reliquat de +14 M€ abonde le solde budgétaire du CAS.
 
 <!-- p. 77 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 77 -->
 
 ## Présentation des crédits
 
@@ -2263,7 +2198,6 @@ En fin de gestion, les recettes encaissées et affectées au programme 755 en 20
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p078-t136 pages=78 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -2302,7 +2236,6 @@ En fin de gestion, les recettes encaissées et affectées au programme 755 en 20
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 <!-- tableau id=p079-t136 pages=79 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2313,7 +2246,6 @@ En fin de gestion, les recettes encaissées et affectées au programme 755 en 20
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2352,7 +2284,6 @@ Afin de tirer les conséquences de l’ajustement à la hausse de la prévision 
 Les recettes réellement encaissées et affectées au programme 755 en 2025 s’élèvent à 742 M€. Les décaissements depuis le même programme (c’est-à-dire le versement au budget général sur la base des recettes constatées à fin novembre) s’élèvent à 729 M€, respectant ainsi le plafond fixé en LFG pour 2025. Le reliquat de +14 M€ abonde le solde budgétaire du CAS.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 ### Dépenses pluriannuelles
 
@@ -2388,7 +2319,6 @@ Les recettes réellement encaissées et affectées au programme 755 en 2025 s’
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 

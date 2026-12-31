@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -112,7 +111,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Économie
 
@@ -126,7 +124,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -153,7 +150,6 @@ Au premier semestre, la direction de la législation fiscale (DLF) a rédigé et
 La direction générale du Trésor (DG Trésor) a contribué à la préparation des réformes sociales majeures touchant l’assurance – chômage, la formation ou les régimes de retraite, et a participé à l’élaboration de la loi relative au plan d’action pour la croissance et la transformation des entreprises (PACTE). Au niveau international, elle s’est investie dans les négociations relatives au prochain comité financier pluriannuel de l’Union européenne et a été mobilisée par la préparation de sommets internationaux (G7 au Québec, G20 à Buenos Aires, réunions de l’Eurogroupe et de l’Ecofin…).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 9 -->
 
 ### 2. Un accompagnement des entreprises tourné vers la croissance, la compétitivité, et le soutien à l’exportation
 
@@ -172,7 +168,6 @@ L’Autorité de la concurrence a poursuivi en 2019 ses actions traditionnelles 
 L’Autorité de régulation des communications électroniques et des postes (ARCEP), afin d’assurer un suivi plus fin des déploiements fixes et mobiles, a intensifié sa démarche de régulation par la donnée, en mettant à jour ses dispositifs de cartographie en ligne tels que monréseaumobile.fr et en développant de nouveaux services de cartographie sur le fixe. S’agissant des réseaux mobiles, l’ARCEP a particulièrement œuvré au contrôle du respect des obligations des opérateurs au titre du New Deal. Sur le fixe, elle a rendu les avis dus dans le cadre des processus d’engagement des opérateurs en vue du déploiement du très haut débit.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### BILAN DES RÉFORMES
 
@@ -199,7 +194,6 @@ Engagé dans une démarche ambitieuse d'amélioration de son organisation et de 
 Concernant  la DGE, les services contribuant au développement des entreprises au sein des pôles 3E des DIRECCTE (hors Corse et Outre-Mer) sont réorganisés et leurs missions sont recentrées sur l'accompagnement des entreprises en difficulté, le suivi des filières stratégiques et l'innovation. Ces missions ont été regroupées au sein de nouveaux Services économiques de l’État en région (SEER), créés au premier semestre 2019.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 11 -->
 
 La DGTrésor s'est attachée, au cours des cinq dernières années, à déployer des moyens vers les nouvelles zones de croissance afin de pouvoir répondre au mieux à ses missions tout en réduisant sa présence dans d'autres parties du monde.
 
@@ -231,7 +225,6 @@ Sur les 3,3 Md€ prévus au total par le Gouvernement, la totalité des engagem
 Dans la zone d’initiative publique, la très grande majorité des projets de RIP a déjà finalisé les procédures de mise en concurrence pour la construction et l’exploitation des réseaux FttH (délégations de service public et/ou marchés publics), faisant ainsi basculer le Plan France Très Haut Débit dans sa phase de mise en œuvre opérationnelle et de production de lignes FttH sur tout le territoire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Économie Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -278,7 +271,6 @@ L’indicateur affiche un écart de performance positif en faveur des entreprise
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 BILAN DE LA PROGRAMMATION PLURIANNUELLE Économie Mission 13 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -291,7 +283,6 @@ La France a perdu deux places au classement général depuis 2018. Cette baisse 
 Or, dans un environnement international particulièrement concurrentiel, plusieurs pays de la zone OCDE ont d’ores et déjà engagé des mesures de simplification réglementaires ou administratives susceptibles d’améliorer à plus ou moins brève échéance leur classement au sein de l’étude de la Banque mondiale
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -337,7 +328,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -391,7 +381,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Économie Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -459,10 +448,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Économie Mission 17 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 134 -->
 
 # Développement des entreprises et régulations
 
@@ -479,7 +466,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Développement des entreprises et régulations Programme n° 134 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -506,7 +492,6 @@ En matière d’innovation, pour assurer le rayonnement et l’accompagnement de
 La politique de soutien à l’innovation s’appuie également sur les pôles de compétitivité qui regroupent, dans une démarche partenariale, entreprises, centres de formation et organismes de recherche, sur des projets d’innovation. Ceux-ci, en permettant d’atteindre une taille critique suffisante, ont pour objectifs d'acquérir une visibilité internationale et des positions clés sur les marchés concernés. Les pôles apportent notamment un soutien au montage de projets collaboratifs de R&D. Pour la phase IV de cette politique (de 2019 à 2022), quarante-huit pôles ont été labellisés pour une durée de 4 ans, huit pôles ont été labellisés pour un an, prolongeable à 4 ans sous conditions.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations BILAN STRATÉGIQUE Programme n° 134 21 -->
 
 Les actions de soutien à l’industrie menées par la DGE s’appuient sur les filières industrielles organisées dans des comités stratégiques de filière (CSF) réunis au sein du Conseil national de l’industrie (CNI). Ils ont pour mission d’identifier dans des « contrats de filière » les enjeux clés de la filière et les engagements réciproques de l’État et des industriels, d'émettre des propositions d'actions concrètes et de suivre leur mise en œuvre. Dix contrats de filière ont été signés en 2019 dont les CSF nouveaux : systèmes énergétiques et infrastructures.
 
@@ -531,7 +516,6 @@ Dans ce cadre, la DGCCRF a engagé une revue de ses priorités d’enquêtes en 
 Tirant parti du numérique, la DGCCRF a développé, sous forme de start-up d’État, le site internet SignalConso en expérimentant dans trois régions un nouveau mode de relation entre le consommateur, le professionnel et l’administration. Les consommateurs peuvent ainsi signaler dans cette application des anomalies qu’ils constatent dans leurs actes de consommation, ces signalements sont transmis aux entreprises, qui peuvent ainsi les prendre en compte et remédier aux problèmes signalés. La DGCCRF conserve la visibilité sur l’ensemble du processus et peut intervenir lorsque c’est nécessaire.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Développement des entreprises et régulations Programme n° 134 BILAN STRATÉGIQUE PLR 2019 -->
 
 L’année  2019 a été plus largement l’occasion pour la direction de développer le recours à la dématérialisation de certaines de ses démarches au bénéfice des professionnels, ainsi que de renforcer son recours à l’analyse de données de masse dans le cadre de ses enquêtes, en particulier dans le secteur de l’économie numérique.
 
@@ -572,7 +556,6 @@ En fin d’année, en application de la loi n° 2019-1063 du 18 octobre 2019 de 
 ### INDICATEUR 3.2 Part des suites correctives et répressives dans les suites aux contrôles d'établissements
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -619,7 +602,6 @@ Source des données : Le calcul est effectué par le pôle évaluation de Bpifra
 Modalités de calcul : Ecart en point, entre les taux de survie à 3 ans des entreprises aidées par Bpifrance en garantie l’année de leur création et celui des entreprises similaires créées en France
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Depuis 2012, les règles de calcul de la survie des entreprises bénéficiaires sont harmonisées avec celles retenues par l’INSEE pour calculer la survie des entreprises françaises. Les dates des événements publiées au bulletin officiel des annonces civiles et commerciales / BODACC (disponible à compter de 2005) qui qualifient la cessation d’activité sont désormais utilisées à la place de la date de mise en jeu de la garantie.
 
@@ -670,7 +652,6 @@ L’indicateur pour les années 2016, 2017, 2018 et 2019 est constitué par l’
 A compter du PAP 2020, en lien avec le COM de l’opérateur, il a été décidé de présenter dès 2019 l’indicateur sous forme d'une valeur exprimée en euros. Les montants en euros s'élèvent pour la réalisation 2017 à 16 985 € et, pour la réalisation 2018, à 18 455 €.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Développement des entreprises et régulations Programme n° 134 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -719,7 +700,6 @@ Cet indicateur mesure la part des suites correctives (mesures administratives, p
 Source des données : système d'information de la DGCCRF.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Développement des entreprises et régulations Programme n° 134 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -728,7 +708,6 @@ S'agissant du taux de suite opérationnelle des enquêtes de pratiques anticoncu
 A la hausse depuis son intégration au projet annuel de performance pour 2015, la stabilité de la cible de la part des suites correctives et répressives dans le total des suites (objectif 3.2) prévue pour 2019 traduisait un objectif de maintien d’une action ciblée de suites efficaces, tout en tenant compte des orientations générales de l’action publique visant à développer une relation de confiance entre l’État et les opérateurs économiques. Le renforcement des actions de contrôle sur les secteurs les plus à risques engagée par la DGCCRF dans le cadre de son plan stratégique a mécaniquement augmenté la part des suites correctives et répressives, plus particulièrement la partie corrective consistant à enjoindre à un professionnel de se mettre en conformité avec la réglementation.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -791,7 +770,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -821,7 +799,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 29 -->
 
 <!-- tableau id=p029-t224 pages=29 lignes="Prévision LFI 2018|Consommation 2018" -->
 - **Titre** : 2018 / CRÉDITS DE PAIEMENT
@@ -879,7 +856,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p030-t488 pages=30 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -913,7 +889,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 31 -->
 
 <!-- tableau id=p031-t350 pages=31 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FONDS DE CONCOURS
@@ -946,7 +921,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p032-t136 pages=32 -->
 - **Titre** : ARRÊTÉS DE REPORT DE TRANCHES FONCTIONNELLES
@@ -998,7 +972,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -1027,7 +1000,6 @@ A la hausse depuis son intégration au projet annuel de performance pour 2015, l
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1124,7 +1096,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Développement des entreprises et régulations Programme n° 134 43 -->
 
 <!-- tableau id=p043-t380 pages=43 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1148,7 +1119,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Développement des entreprises et régulations Programme n° 134 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p044-t149 pages=44 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -1161,7 +1131,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1208,7 +1177,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les amendements adoptés lors du débat parlementaire se sont traduits par une augmentation des crédits hors titre 2 du programme de 6 812 531 € en AE et en CP. Ces amendements regroupent :
 
@@ -1255,7 +1223,6 @@ Les crédits votés en loi de finances initiale ont été affectés en cours de 
 - Un transfert entrant de 13 194 € en AE et CP de crédits hors titre 2 du programme 129 « Coordination du travail gouvernemental » (décret n° 2019-1228 du 25 novembre 2019) au titre du remboursement par le Conseil de l’Union européenne des frais de déplacement des délégués français aux réunions du Conseil et de ses instances entre 2015 et 2018 ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 47 -->
 
 - Des transferts entrants en provenance de différents programmes de 2 920 000 € en AE et CP de crédits hors titre 2 au titre de la contribution aux dépenses de fonctionnement du commissariat aux communications électroniques de défense (CCED).
 
@@ -1306,7 +1273,6 @@ Les mouvements relatifs aux crédits de hors titre 2 mis en réserve se décompo
 - un dégel technique de 2 318 € en AE et CP au titre des actions de formation retenues dans le cadre du grand plan d’investissement (GPI), ces dernières ne devant pas faire l'objet d'une mise en réserve ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - dans le cadre du schéma de fin de gestion, 13 905 216 € en AE et 16 106 390 € en CP de crédits ont été annulés par la loi de finances rectificatives pour 2019, soit la totalité des crédits mis en réserve majorée de 1 692 667 € en AE et 3 472 842 € en CP.
 
@@ -1348,7 +1314,6 @@ Le taux de consommation par rapport à la LFI-LFR se situe à 96,78%. L'écart d
 Les corrections techniques représentent principalement les mouvements entre catégories et les promotions inter-catégorielles.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 49 -->
 
 <!-- tableau id=p049-t149 pages=49 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1404,7 +1369,6 @@ La différence entre la prévision et la réalisation s’explique par les raiso
 - Enfin, la majorité des directions connaissent une rotation plus importante des effectifs.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1456,7 +1420,6 @@ Nombre d’apprentis pour l’année scolaire 2018-2019 :  6
 Le recensement correspond au nombre d’apprentis au titre du recrutement pour l’année scolaire 2018/2019.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 51 -->
 
 ### INDICATEURS DE GESTION DES RESSOURCES HUMAINES
 
@@ -1524,7 +1487,6 @@ Le montant des prestations relatives à l’allocation d’aide au retour à l�
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’exécution des crédits de titre 2 hors CAS Pensions du programme s’est élevée en 2019 à 281,09 M€, soit une exécution inférieure de 1,19 M€ à la LFI, résultant d'écarts à la fois positifs et négatifs par rapport à la prévision et notamment :
 
@@ -1545,7 +1507,6 @@ Le montant de la variation de l’indemnité dégressive est de -0,1 M€ (-114 
 La rubrique « autres rebasages » comporte majoritairement des variations des recouvrements de cotisations sociales (CNRACL) et des versements d’allocations de retour à l’emploi et indemnités particulières (astreintes..).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 53 -->
 
 <!-- tableau id=p053-t136 pages=53 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -1589,7 +1550,6 @@ Cette enveloppe a notamment permis de financer, au titre des mesures statutaires
 L'action sociale ministérielle (aide aux familles, logement, restauration, secours...) est portée par le Secrétariat général des ministères économiques et financiers. Les dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économiques et financières » de la mission « Gestion des finances publiques et des ressources humaines ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1618,7 +1578,6 @@ Par ailleurs, le service Guichet Entreprises a mis l’accent sur l’enrichisse
 Le service Guichet Entreprises a entamé la transition de fin de projet pour passer à une phase d’exploitation et d’administration en régime établi (« run ») caractérisée par l’achèvement des développements. En parallèle d’activités d’amélioration continue (revue de l’infrastructure technique, optimisation des performances de la nouvelle chaîne de formalités, etc.), les travaux de maintien en condition opérationnelle ont notamment porté sur la stabilisation des applications informatiques, la consolidation du fonctionnement permanent et le renforcement de l’assistance aux utilisateurs. Ce faisant, le service Guichet Entreprises a conservé son organisation en mode agile (maintien d’un rythme de travail découpé en program increments de deux mois décomposés en sprints de deux semaines, avec des équipes élémentaires de travail).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 55 -->
 
 Il a enfin poursuivi le développement d’initiatives destinées à structurer les relations avec ses partenaires et son environnement.
 
@@ -1670,7 +1629,6 @@ Pour les CPER 2007-2014 de l’ex-action n° 03 « Actions en faveur des entrepr
 Le montant des AE engagées au 31/12/2019 prend en compte les mouvements sur engagements juridiques des années antérieures qui viennent amoindrir les consommations.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p056-t157 pages=56 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1704,7 +1662,6 @@ Le montant des AE engagées au 31/12/2019 prend en compte les mouvements sur eng
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 57 -->
 
 Au 31 décembre 2019, les engagements non couverts par des CP correspondent essentiellement :
 
@@ -1733,12 +1690,10 @@ Au 31 décembre 2019, les engagements non couverts par des CP correspondent esse
 - aux dépenses engagées par la DGE au titre de différentes activités, et notamment des études et expertises industrielles (1,84 M€), de la communication « métiers » (1 M€), des enquêtes statistiques (0,96 M€), du soutien aux services déconcentrés (0,64 M€), de la mission des services à la personne (0,48 M€), du remboursement de la rémunération de personnel mis à disposition (0,33 M€) et des actions régionales (0,08 M€).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 59 -->
 
 ### Action 04
 
@@ -1786,7 +1741,6 @@ En outre, des crédits n’ont pas été consommés à hauteur de 2 934 631 €
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DEPENSES DE FONCTIONNEMENT
 
@@ -1833,7 +1787,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 61 -->
 
 - les subventions versées par la mission « société numérique » de l’agence du numérique aux organismes chargés de la diffusion des outils numériques et du développement de leur usage auprès du grand public (448 000 € en AE et en CP) et au financement du « Pass numérique » (6 100 300 € en AE et 5 745 300 € en CP de transfert aux ménages) ;
 
@@ -1874,7 +1827,6 @@ Des éléments de justification complémentaires figurent dans la partie « Opé
 En 2019, 45,55 M€ en AE et CP ont été versés à Bpifrance Assurance Export au titre de la rémunération des opérations réalisées pour le compte de l’État, retracées sur le compte de commerce « Soutien financier au commerce extérieur », et 0,24 M€ en AE et en CP ont été versés au titre de la rémunération de la Caisse française de développement industriel.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Par ailleurs, 0,18 M€ de dépenses au profit de Bpifrance Assurance Export ont concerné la refacturation de TVA non déductible.
 
@@ -1909,7 +1861,6 @@ Conformément à la convention liant l’État et Bpifrance Assurance Export, 4,
 L’exposition universelle aura lieu à Dubaï du 20 octobre 2020 au 10 avril 2021 sur le thème « Connecter les Esprits, Construire le Futur ». La France y disposera d’un espace d’environ 4 700 m2. L’État a confié à la compagnie française des expositions (COFREX) le mandat d’assurer l’exécution du pavillon et de porter la participation française, sur le fondement de financements provenant d’acteurs publics (20 M€ sur la période 2018-2021) et privés. La participation du ministère de l’économie et des finances s’élève à 6 M€ pour la période 2018-2021, dont 2,4 M€ ont été versés en 2019 à la COFREX pour lui permettre de financer les contrats (communication-marketing, conception-réalisation) et de couvrir ses dépenses de fonctionnement.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 63 -->
 
 ### Action 08
 
@@ -1952,7 +1903,6 @@ La contribution du CGE au fonds pour l'insertion des personnes handicapées dans
 La dotation LFI 2019 au titre du fonctionnement courant s’élevait à 5,03 M€ en AE et 6,86 M€ en CP. Après mise en réserve, reports (0,81 M€ en CP) et transfert en gestion en provenance du programme 129 (0,15 M€ en AE et CP), la ressource s’est établie à 4,93 M€ en AE et à 7,48 M€ en CP, consommée à hauteur de 99,8 % en AE et 84 % en CP. Cette légère sous-consommation porte sur les projets informatiques et les études et a donné lieu à un report de crédits sur 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p064-t145 pages=64 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1993,7 +1943,6 @@ Les dépenses de fonctionnement courant, d’actions sociales et de prévention 
 ### Dépenses pour immobilisations incorporelles de l’État : 0,10 M€ en AE et 0,02 M€ en CP (applications métier)
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 65 -->
 
 ### DÉPENSES D’OPERATIONS FINANCIERES
 
@@ -2044,7 +1993,6 @@ Les dépenses de maintenance immobilière et de travaux d’entretien courant se
 Les dépenses d’énergie et d’eau représentent 0,09 M€ en AE et 0,07 M€ en CP, celles de nettoyage et de gardiennage des locaux 0,21 M€ en AE et en CP.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Dépenses d’expertise, de communication et de documentation : 1,30 M€ en AE et 1,30 M€ en CP
 
@@ -2094,7 +2042,6 @@ La dépense exécutée est relative à des achats complémentaires d’unités d
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 67 -->
 
 <!-- tableau id=p067-t155 pages=67 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2136,7 +2083,6 @@ Ce CIS, porté par l’association SNC propose à des chômeurs de longue durée
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les écarts entre la LFI (156 713 347 € en AE et 164 432 707 € en CP hors FDC « Guichet entreprises ») et l’exécution 2019 hors titre 2 s’expliquent par l’évolution des ressources allouées à cette action du fait :
 
@@ -2187,7 +2133,6 @@ En outre, des crédits n’ont pas été consommés à hauteur de 1 965 751 €
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 69 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -2242,7 +2187,6 @@ Afin de contribuer à la surveillance et à la conformité des produits mis sur 
 Cette dépense est liée à des contentieux en matière d’urbanisme commercial, dont 2,40 M€ pour le financement du versement de dommages et intérêts à la société SOPODIS.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### La subvention pour charges de service public de l’EPARECA (5,43 M€ en AE et en CP)
 
@@ -2292,7 +2236,6 @@ Cette dépense correspond notamment aux travaux de restructuration engagés auto
 Une subvention a été versée au Comité français d’accréditation (COFRAC), afin de couvrir ses missions de   service public : accréditation obligatoire des laboratoires d’essais ou d’étalonnages, activités internationales de reconnaissance mutuelle et ses actions de promotion de la démarche d’accréditation.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 71 -->
 
 ### L'association française de normalisation - AFNOR (6,89 M€ en AE et en CP)
 
@@ -2334,7 +2277,6 @@ La consommation est inférieure de 4,6 M€ (en AE=CP) à la prévision de la LF
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p072-t145 pages=72 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2387,7 +2329,6 @@ Les dépenses d’investissement réalisées en 2019 se sont élevées à 0,32 M
 - à des acquisitions de biens informatiques.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 73 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2418,7 +2359,6 @@ Les subventions versées aux associations nationales ont représenté 92 % du mo
 ### Le centre de recherche pour l’étude et l’observation des conditions de vie (CREDOC) (0,50 M€ en AE et en CP)
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2458,7 +2398,6 @@ Concernant l'ANFr, l’augmentation de la SCSP par rapport à 2018 tient compte 
 Le montant de la SCSP de l'EPARECA, qui s’élève en LFI 2019 à 5,98 M€ en AE et  en CP, a été diminué pour prendre en compte la réserve instituée sur le programme (307 k€ en AE et en CP). Par ailleurs, un redéploiement interne a été effectué (-100 k€ en AE et en CP). La SCSP s’est ainsi élevée à 5,43 M€ intégralement consommée pour mettre en œuvre les actions portées par l’établissement.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations JUSTIFICATION AU PREMIER EURO Programme n° 134 75 -->
 
 Les crédits alloués à Business France correspondent à la SCSP (92,8 M€ en LFI) après application de la mise en réserve au taux réduit de 0,5 %, conformément au contrat d’objectifs et de moyens (COM) pour la période 2018-2022, soit 92,3 M€. Un transfert de 33 k€ a par ailleurs été réalisé au titre du dispositif Entreprises du patrimoine vivant.
 
@@ -2517,7 +2456,6 @@ Les mouvements négatifs en AE relatifs au CEA et à l'INSERM correspondent à l
 Le schéma d'emplois prévu en LFI 2019 de -28 ETP portait pour -20 ETP pour Business France, -5 ETP sur l'INPI et -3 pour l'ANFr.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Développement des entreprises et régulations Programme n° 134 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Ce schéma d'emplois a été à hauteur de -48 ETP :
 
@@ -2528,7 +2466,6 @@ Ce schéma d'emplois a été à hauteur de -48 ETP :
 - et -3 ETP pour l'ANFr.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 77 -->
 
 ## OPÉRATEURS
 
@@ -2565,7 +2502,6 @@ Les faits marquants de l’année 2019 ont été les suivants :
 - l’augmentation de 50 % du nombre des demandes du public pour des mesures de champs électromagnétiques.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 #### Bilan en matière de gouvernance et de pilotage stratégique
 
@@ -2593,7 +2529,6 @@ L’augmentation de la SCSP par rapport à 2018 tient compte du transfert de la 
 L’écart constaté entre la LFI et l’exécution correspond à l’application de la mise en réserve (0,575 M€ en AE et 0,724 M€ en CP) et à l’adoption d’un amendement (- 0,4 M€ en AE et CP) lors des débats parlementaires qui n’a pu être pris en compte que postérieurement à la LFI. Par ailleurs, la SCSP a été majorée de 4,83 M€ en AE pour permettre le versement de la dotation en AE et CP, soit 38,8 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 79 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -2651,7 +2586,6 @@ Pour rappel, le compte financier 2019 fait État du budget « principal » de l�
 Le Fonds de réaménagement du spectre (FRS) n’apparaît pas dans les tableaux budgétaires, hormis le tableau d’équilibre financier, ce fonds ayant un impact uniquement sur la trésorerie de l’ANFr.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 ### COMPTE DE RESULTAT :
 
@@ -2698,7 +2632,6 @@ L’investissement a atteint 4,08 M€ soit un écart de - 0,46 M€ par rapport
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Unité** : (en milliers d'euros)
@@ -2766,7 +2699,6 @@ L’investissement a atteint 4,08 M€ soit un écart de - 0,46 M€ par rapport
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p082-t250 pages=82 -->
 - **Unité** : (en milliers d'euros)
@@ -2807,7 +2739,6 @@ Les facteurs d’évolution des dépenses de personnel ont été les suivants en
 - La variation des autres dépenses : -337 k€ (action sociale, chômage, impôts, etc).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 83 -->
 
 Concernant l’enveloppe fonctionnement : le faible niveau d’exécution par rapport à la prévision correspond à la variation des charges (cf. supra) et porte sur les dispositifs SMO, B 700, FARTV.
 
@@ -2862,7 +2793,6 @@ Le financement des dispositifs a été réalisé sur les ressources accumulées�
 En 2019, pour répondre à une demande de la DGE, l'Agence a décompté les deux emplois de militaires hors plafond
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 Emplois sous-plafond : la réalisation de 292 ETPT est à comparer au 297 ETPT de la LFI 2019 (après correction technique de -2 ETPT sur 299).
 
@@ -2906,7 +2836,6 @@ Les crédits et les emplois relatifs à l’EPARECA étant transférés sur le p
 Le montant de la SCSP versée par le programme 134, qui s’élève en PLF 2019 à 5,98 M€ en AE et  en CP, a été diminué pour prendre en compte la réserve instituée sur le programme (307 k€ en AE et en CP), ainsi qu’un amendement au PLF comptabilisé postérieurement à la LFI (-140 k€ en AE et en CP). Par ailleurs, un redéploiement interne a été effectué (-100 k€ en AE et en CP). La SCSP s’est ainsi élevée à 5,43 M€ intégralement consommée pour mettre en œuvre les actions portées par l’établissement.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 85 -->
 
 L’EPARECA a par ailleurs bénéficié d’un transfert de 528 k€ en provenance du programme 112 qui aurait dû être imputé en dotations en fonds propres et que l'on retrouve en financement de l'actif au tableau de financment abrégé.
 
@@ -2958,7 +2887,6 @@ Le résultat net de l’EPARECA est positif en 2019 de 0,8 M€, alors qu’un d
 Le fonds de roulement s’élève fin 2019 à 4,6 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p086-t177 pages=86 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3023,7 +2951,6 @@ Le fonds de roulement s’élève fin 2019 à 4,6 M€.
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 87 -->
 
 <!-- tableau id=p087-t364 pages=87 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3063,7 +2990,6 @@ Le fonds de roulement s’élève fin 2019 à 4,6 M€.
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p088-t136 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS
@@ -3109,7 +3035,6 @@ Les objectifs du COP programmés en 2019 ont été atteints à 83 %. Parmi les a
 - l’amplification de la politique d’influence française à l’international, avec une représentation plus forte de l’INPI au sein des instances internationales de propriété industrielle et la signature d’accord de coopération avec l’Argentine, le Brésil, la Chine, le Chili, les Emirats Arabes Unis, le Maroc, le Pérou, la Thaïlande, le Vietnam et l’OAPI (organisation africaine de la propriété intellectuelle).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 89 -->
 
 <!-- tableau id=p089-t203 pages=89 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -3149,7 +3074,6 @@ Avertissement Le compte financier de l’opérateur a été certifié par un com
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p090-t141 pages=90 -->
 - **Titre** : TABLEAU DE FINANCEMENT ABRÉGÉ
@@ -3209,7 +3133,6 @@ Le résultat de l’exercice s’explique par la forte croissance des annuités 
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 91 -->
 
 <!-- tableau id=p091-t141 pages=91 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -3269,7 +3192,6 @@ Le résultat de l’exercice s’explique par la forte croissance des annuités 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 ### AUTORISATIONS BUDGETAIRES :
 
@@ -3340,7 +3262,6 @@ L’équilibre financier a été modifié par l’évolution du solde budgétair
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 93 -->
 
 Les recrutements réalisés par l’INPI en 2019 ont principalement concerné les emplois d’ingénieurs brevet (+20) et de juristes marques (+17) dans le cadre notamment, des renforts liés à la mise en œuvre de la loi PACTE. Des recrutements ont également été effectués dans le département des systèmes d’information.
 
@@ -3365,7 +3286,6 @@ Les objectifs et indicateurs assignés par l’État à Business France permette
 Le COM 2018-2022 prend en compte la nécessité d’optimiser les moyens alloués à l’action publique en faveur de l’internationalisation de l’économie française et de renforcer la maîtrise des risques financiers. Il garantit ainsi à l’agence la prévisibilité de ses ressources publiques issues du programme 134 en contrepartie du respect d’engagements de celle-ci portant notamment sur la restructuration de son réseau à l’étranger et la préservation de sa soutenabilité financière. En 2019, ces engagements ont tous été tenus par l’agence.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p094-t177 pages=94 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -3405,7 +3325,6 @@ Les autres financements correspondent à des transferts pour le financement d’
 Le versement en provenance du ministère des sports et le versement résiduel du programme 149 mentionnés supra ont été typés par erreur sous la forme de SCSP. Ceux-ci sont des transferts.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 95 -->
 
 ### COMPTE FINANCIER 2019
 
@@ -3459,7 +3378,6 @@ Les éléments financiers sont présentés hors flux des indemnités relatives a
 En 2019, l’agence a bénéficié d’une subvention pour charge de service public (SCSP) de 101,1 M€, dont 92,30 M€ depuis le programme 134, 5,22 M€ depuis le programme 112 et 3,55 M€ depuis le programme 147 au titre de la reprise des activités BtoB de Sopexa et de l’Adepta.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 761 k€ de subventions en provenance de l'État ont par ailleurs été perçues, dont :
 
@@ -3492,7 +3410,6 @@ Prises dans leur globalité, les dépenses de fonctionnement ont augmenté en 20
 Fin 2019, le fonds de roulement s’élève à 147,1 M€.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations OPÉRATEURS Programme n° 134 97 -->
 
 <!-- tableau id=p097-t144 pages=97 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3555,7 +3472,6 @@ Fin 2019, le fonds de roulement s’élève à 147,1 M€.
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Développement des entreprises et régulations Programme n° 134 OPÉRATEURS PLR 2019 -->
 
 <!-- tableau id=p098-t141 pages=98 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3619,7 +3535,6 @@ La trésorerie s’élève fin 2019 à 113,7 M€.
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2019.
 
 <!-- p. 99 -->
-<!-- entete-page: PROGRAMME 343 -->
 
 # Développement des entreprises et régulations
 
@@ -3635,7 +3550,6 @@ La trésorerie s’élève fin 2019 à 113,7 M€.
 <!-- /sommaire -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Développement des entreprises et régulations Programme n° 343 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3664,7 +3578,6 @@ Le Gouvernement disposait ainsi dès la mi 2018 de moyens permettant de donner d
 Sur le reste du territoire français (zones dites « d’initiative publique »), les réseaux fixes à très haut débit sont majoritairement déployés dans le cadre de projets portés par les collectivités territoriales. L’État s’est engagé à contribuer à hauteur de 3,3 Mds€ en soutien aux collectivités territoriales. La grande majorité des collectivités métropolitaines et ultra-marines concernées par ces zones se sont inscrites dans cette démarche de déploiement de réseaux Internet à très haut débit et ont sollicité un financement de l’État, à travers le guichet «  réseaux d’initiative publique » (RIP) du plan « France très haut débit » (PTHD).
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2019 Développement des entreprises et régulations BILAN STRATÉGIQUE Programme n° 343 101 -->
 
 La totalité des engagements cumulés de l’État s’est élevée, au 31 décembre 2019, à 3,3 Mds€, conformément aux engagements du Gouvernement : 900 M€ portés par les crédits du programme d’investissement d’avenir « PIA I » et 2,4 Mds€ complémentaires portés par le programme 343 de la mission « Économie ». Tous ces crédits abondent le Fond national pour la société numérique (FSN), géré par la Caisse des dépôts et consignations (CdC). Les décaissements cumulés totaux versées aux porteurs de projets de RIP s’élèvent à 626 M€ au 31 décembre 2019.
 
@@ -3679,7 +3592,6 @@ En octobre 2019, le Gouvernement a réaffirmé sa volonté d’aller plus loin e
 ### INDICATEUR 1.1 Part des logements et locaux professionnels de la zone d'intervention des collectivités territoriales qui seront éligibles au très haut débit d'ici 2022
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Plan France Très haut débit Programme n° 343 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3720,7 +3632,6 @@ Les projets instruits au 31 décembre 2019 conduisent à 83 % des logements et 
 Le degré d’avancement de l’instruction de ces projets distingue plusieurs phases d’engagement pour l’État, allant de la phase d’accord préalable de principe, à la phase de décision de financement validés chaque fois par une décision du Premier ministre. Cette décision de financement se traduit ensuite dans une convention de financement entre la Caisse des dépôts et consignations et le porteur de projet pour la phase de mise en œuvre. Pour certains projets, il existe parfois des décisions de financement dites « partielles » portant sur une composante spécifique du projet (généralement pour le financement des montées en débit). Ces décisions de financement partielles donnent également lieu à un conventionnement pour permettre le déploiement en avance de phase de cette composante du projet. Elles ne sont pas incluses dans le paragraphe ci-dessous. A date, et à titre d’information, 15 conventions de financement de ce type sont en cours d’exécution1.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Plan France Très haut débit Programme n° 343 103 -->
 
 Au 31 décembre 2019, 84 dossiers de collectivités territoriales, contre 86 en 2018, recouvrant 93 départements, avaient reçu un accord préalable de principe de l’État. L'écart s'explique par le fait que deux projets ont finalement opté pour des solutions financées par des fonds propres des opérateurs dans le cadre des Appels à manifestation d’engagements locaux (AMEL). Parmi ces 84 dossiers, 75 ont reçu une décision de financement du Premier ministre pour la totalité de leur projet et 50 ont été traduits en conventions de financement.
 
@@ -3729,7 +3640,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 1 Il est à noter que dans le RAP 2018, le nombre de dossiers en phase d’exécution de la convention prenait en compte ces projets partiels relatifs aux montées en débit.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -3762,7 +3672,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Plan France Très haut débit Programme n° 343 105 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3803,7 +3712,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Plan France Très haut débit Programme n° 343 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3825,7 +3733,6 @@ Il convient de noter que l’objectif d’une couverture intégrale du territoir
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 107 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3872,7 +3779,6 @@ Un montant de 71,6 M€ en AE a été reporté de 2018 par arrêté de reports d
 Le programme 343 relève du Grand plan d'investissement (GPI) - Axe 3 "Ancrer la compétitivité sur l'innovation" - Initiative 19 "Soutenir le déploiement du très haut débit" et a été, à ce titre, exonéré de mise en réserve.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p108-t167 pages=108 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3906,17 +3812,14 @@ Le programme 343 relève du Grand plan d'investissement (GPI) - Axe 3 "Ancrer la
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 109 -->
 
 Les autorisations d'engagement non engagées au 31/12/2019 ont été intégralement reportées sur l'exercice 2020. Elles permettront la réouverture de l’appel à projets « Plan France Très Haut Débit – Réseaux d’initiative publique » (AAP RIP) pour accompagner les départements qui ne se sont pas à ce stade engagés dans la généralisation de la fibre optique avec le lancement d’un nouvel appel à projets en février 2020 (arrêté du 7 février 2020).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Plan France Très haut débit Programme n° 343 111 -->
 
 ### Action 01
 
@@ -3956,7 +3859,6 @@ Les crédits de paiement consommés en 2019 sur le P 343, c’est-à-dire versé
 L’intégralité des crédits de paiement non consommés a été reportée sur 2020 (133,4  M€ par arrêté du 12 février 2020) permettant ainsi de procéder aux paiements à hauteur des besoins des collectivités sur 2020.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Plan France Très haut débit Programme n° 343 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p112-t145 pages=112 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -3970,7 +3872,6 @@ L’intégralité des crédits de paiement non consommés a été reportée sur 
 Le programme 343 fait partie des programmes budgétaires relevant du Grand plan d'investissement (circulaire Premier ministre du 3 janvier 2018) au titre de l'axe 3 "Ancrer la compétitivité sur l'innovation" - Initiative n°19 "Soutenir le déploiement du très haut débit".
 
 <!-- p. 113 -->
-<!-- entete-page: PROGRAMME 220 -->
 
 # Statistiques et études économiques
 
@@ -3986,7 +3887,6 @@ Le programme 343 fait partie des programmes budgétaires relevant du Grand plan 
 <!-- /sommaire -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Statistiques et études économiques Programme n° 220 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -4017,7 +3917,6 @@ Le contrat définit trois grands projets stratégiques déclinés en six projets
 En écho à ces projets stratégiques décrits dans ce contrat, et en cohérence également avec les enjeux identifiés dans le plan d’action stratégique à moyen terme « Insee 2025 », l’année 2019 a de nouveau donné lieu à de nombreuses innovations en matière de statistiques, d’études, de méthodes de travail ou encore dans les relations avec le public.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2019 Statistiques et études économiques BILAN STRATÉGIQUE Programme n° 220 115 -->
 
 En matière de production statistique, les statistiques structurelles d’entreprises ont ainsi été publiées complètement pour la première fois en 2019 selon la définition économique de l’entreprise, issue de la loi de modernisation de l’économie de 2008. Cela permet notamment de mieux rendre compte de l’organisation d’un nombre croissant d’entreprises en groupes de sociétés ainsi que de leurs restructurations, sujets sur lesquels la demande sociale est très forte.
 
@@ -4044,7 +3943,6 @@ En 2019, ce processus est maintenant largement engagé pour le recensement de la
 Les enquêtes auprès des ménages font aussi l’objet d’importants travaux méthodologiques et d’expérimentations afin de proposer des modes de collecte innovants et multiples. L’Insee prépare ainsi la bascule d’une partie de l’enquête emploi en continu en interrogation multimode dès 2020, avec l’introduction d’internet comme mode de réponse supplémentaire en cas de ré-interrogation.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Statistiques et études économiques Programme n° 220 BILAN STRATÉGIQUE PLR 2019 -->
 
 Afin de permettre à tous les publics de comprendre les publications de l’Insee, il s’agit également d’améliorer en continu la connaissance des attentes des utilisateurs et d’innover en matière de communication afin d’accroître la visibilité de l’Insee auprès du grand public.
 
@@ -4069,7 +3967,6 @@ L’Insee a en 2019 été particulièrement réactif à l’actualité, réponda
 ### INDICATEUR 3.1 Pertinence de l'Insee du point de vue des utilisateurs du site Insee.fr
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 117 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -4107,7 +4004,6 @@ En septembre 2014, un nouveau règlement du système européen des comptes natio
 Les indices économiques conjoncturels ont également été envoyés à Eurostat aux dates prévues par les engagements européens. Le processus de production de ces indices est très tendu et le respect de ces engagements reste en particulier soumis à la mise à disposition dans les délais de certaines données externes.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Statistiques et études économiques Programme n° 220 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -4148,7 +4044,6 @@ L’intégration des enquêtes auprès des entreprises dans la plateforme de col
 Dans le domaine des enquêtes auprès des ménages, les phases d’expérimentation et de test sont primordiales avant de mettre en œuvre la collecte multimodale. Seules des études méthodologiques très pointues permettront d’assurer une transition sans rupture de séries. En 2019, 70 % des enquêtes auprès des ménages intègrent le mode de collecte Internet ou ont donné lieu à une expérimentation du mode Internet dans le cadre de leur préparation, à comparer à 55 % en 2018.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Statistiques et études économiques Programme n° 220 119 -->
 
 ### OBJECTIF 3
 
@@ -4179,7 +4074,6 @@ C’est un enjeu fort pour l’Insee de maintenir un haut niveau d’appréciati
 Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations favorables a été supérieur au seuil prédéfini de 86 %, s’établissant à 89 %.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -4234,7 +4128,6 @@ Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations f
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 121 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4281,7 +4174,6 @@ Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations f
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
 
@@ -4320,7 +4212,6 @@ Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations f
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 123 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4367,7 +4258,6 @@ Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations f
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Statistiques et études économiques Programme n° 220 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p124-t136 pages=124 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FONDS DE CONCOURS
@@ -4416,7 +4306,6 @@ Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations f
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Statistiques et études économiques Programme n° 220 125 -->
 
 <!-- tableau id=p125-t136 pages=125 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4436,7 +4325,6 @@ Malgré ces contraintes, en 2019 à nouveau, le pourcentage d’appréciations f
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4473,7 +4361,6 @@ Les actions n° 01 « Infrastructure Statistique », n° 02 « Information su
 La sous-consommation de crédits hors titre 2 s’explique par un rattachement sur l’année 2019 de 1,1 M€ d’attributions de produits perçus en janvier 2020 (AE et CP), la finalisation à tort d’un bail courant jusqu’en 2024 pour un montant de 5,4 M€ donnant lieu à un report sur 2020 (AE uniquement) et le retrait d'engagements portant sur des opérations terminées depuis plusieurs années donnant lieu à des remontées de crédits non consommables pour un montant de 3,4 M€ (AE uniquement).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 127 -->
 
 <!-- tableau id=p127-t136 pages=127 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -4531,7 +4418,6 @@ REPORTS DE CRÉDITS
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Après une forte progression en 2018 des attributions de produits liées à la rémunération de certains services rendus par l’Insee du fait de l’extension du périmètre de l’obligation d’immatriculation au «Legal Entity Identifier (LEI) dont l’Insee assure la gestion pour la France et un pic exceptionnel observé pour les fonds de concours perçus au titre de la contribution de l’Union Européenne à certaines études et enquêtes, les recettes tendent à entrer dans une phase de stabilisation. Il est à noter qu’à compter de l'année 2019, les recettes liées à la contribution de l’Union Européenne à certaines études ou enquêtes sont réparties entre le T2 et le HT2.
 
@@ -4568,7 +4454,6 @@ Aucun mouvement de fongibilité asymétrique n’a été réalisé en 2019.
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 129 -->
 
 <!-- tableau id=p129-t127 pages=129 -->
 - **Unité** : (en ETPT)
@@ -4620,7 +4505,6 @@ L’évolution des effectifs de l’exercice 2019 est retracée dans les tableau
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Toutes catégories confondues, 742 départs sont intervenus en 2019, dont 224 au titre des départs en retraite.
 
@@ -4663,7 +4547,6 @@ Les dates moyennes d’entrées sont estimées au 16 août pour les agents de ca
 Les emplois en administration centrale, qui recouvrent les agents en poste à la direction générale à Montrouge, au centre de formation de l’Insee à Libourne (CEFIL) et au centre statistique de Metz, diminuent légèrement (- 4 ETPT) au regard de 2018. A l’inverse, les emplois figurant sur la ligne « Autres » qui correspondent aux élèves fonctionnaires scolarisés à l’ENSAE (corps des administrateurs, catégorie A+) et à l’ENSAI (corps des attachés, catégorie A) augmentent de 4 ETPT. Les services régionaux, quant à eux, diminuent à hauteur de 55 ETPT.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 131 -->
 
 <!-- tableau id=p131-t136 pages=131 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -4709,7 +4592,6 @@ Les effectifs d’apprentis pour l’année scolaire 2018/2019 s’élèvent à 
 - Diplômes de niveau 1 (égal ou supérieur à Bac + 4 ou 5 : master, doctorat, diplôme de grande école …) : 1 contrat, qui s’est achevé en août 2019.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p132-t150 pages=132 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -4763,7 +4645,6 @@ Le montant des allocations de retour à l’emploi s’est élevé à 0,71 M€ 
 La consommation des crédits de personnel pour 2019 est en diminution de 1,9 M€ par rapport à 2018, soit – 0,5 %.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 133 -->
 
 <!-- tableau id=p133-t141 pages=133 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4817,7 +4698,6 @@ L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élev�
 La rubrique « autres dépenses de masse salariale » correspond aux rappels sur exercices antérieurs versés sur l’année 2018. La rubrique « autres rebasages » correspond aux rappels sur exercices antérieurs versés sur l’année 2019.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 La variation de la dépense de l'indemnité exceptionnelle de compensation de la CSG (IECSG) entre 2018 et 2019 est de 0,01M€.
 
@@ -4857,7 +4737,6 @@ Il est à relever que, afin d’éviter une rupture de séries, les coûts pour 
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 135 -->
 
 Les mesures catégorielles de 2019 s'élèvent à 2,0 M€, hors CAS Pensions.
 
@@ -4878,7 +4757,6 @@ L’année 2019 a également enregistré la mise en œuvre de la 3ème phase d�
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours, …) est portée par le secrétariat général des ministères économiques et financiers. Les principaux dispositifs, montants et bénéficiaires sont présentés dans la partie "JPE" du programme 218 " Conduite et pilotage des politiques économiques et financières " de la mission " Gestion des finances publiques et des ressources humaines ".
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4929,7 +4807,6 @@ Le programme ELIRE recouvre deux projets de nature différente au sein de l’In
 - l’initialisation du répertoire à partir des listes communales et consulaires et de l’actuel fichier électoral tenu par l’Insee.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 137 -->
 
 ### GAINS DU PROJET
 
@@ -4948,7 +4825,6 @@ Le programme ELIRE recouvre deux projets de nature différente au sein de l’In
 En budget de fonctionnement le projet devrait, dès 2020, conduire à des économies substantielles, notamment en matière d’éditique et de saisie, variables selon les années : de 502 k€ (années sans scrutins importants) à 747 k€ (années avec scrutin important). De même, les effectifs gestionnaires du fichier électoral devraient diminuer, mais de manière variable selon les années (avec ou sans scrutin important) générant un gain de l’ordre de 1,4 M€ par an, soit 25 ETPT d’agents de catégories B et C.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p138-t157 pages=138 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4982,17 +4858,14 @@ En budget de fonctionnement le projet devrait, dès 2020, conduire à des écono
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 139 -->
 
 En fin d’exercice 2019, le montant des engagements non couverts par des crédits de paiement s’élève à 43,8  M€. 40,8 M€ correspondent à des EJ encore vivants saisis sur les années 2017 à 2019 (dont 6,6 M€ de dépenses de loyers programmées en 2020) et 3 M€ concernent des engagements antérieurs à 2017 (1 M€ devraient être finalisés en 2020 et 2 M€ ne peuvent pas être finalisés en raison d’un blocage d’ordre technique dans CHORUS).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 141 -->
 
 ### Action 01
 
@@ -5037,7 +4910,6 @@ La consommation s’élève à 9,1 M€ en AE et 8,7 M€ en CP.
 ### Crédits relatifs au recensement de la population (5,6 M€ en AE et 5,6 M€ en CP) :
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Les dépenses relatives au recensement de la population comprennent :
 
@@ -5081,7 +4953,6 @@ Ce poste de dépenses comprend la dotation forfaitaire versée aux communes pour
 L’action n° 02 « Information sur les entreprises et synthèse économique » concerne essentiellement les enquêtes auprès des entreprises. Elle comprend les statistiques structurelles - enquêtes de branche et données issues du dispositif d’élaboration des statistiques annuelles d’entreprises (ESANE) - et les statistiques conjoncturelles d’entreprises comme l’indice de la production industrielle, l’indice des prix de vente dans l’industrie, l’observation et le diagnostic de l’industrie française et du tourisme, ainsi que différentes enquêtes de conjoncture.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 143 -->
 
 <!-- tableau id=p143-t145 pages=143 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5133,7 +5004,6 @@ Il faut noter que certaines dépenses sont susceptibles d’être rattachées pa
 L’action n° 03 « Information démographique et sociale » couvre les crédits nécessaires à la réalisation des enquêtes pérennes auprès des ménages comme les enquêtes sur l’emploi, sur les loyers et les charges, sur les revenus et les conditions de vie. Elle regroupe également des enquêtes ponctuelles, ainsi que la production de données et d’études, dans les domaines de l’emploi, des revenus, des ressources et des conditions de vie des ménages, établie à partir de sources administratives, en particulier les déclarations annuelles de données sociales, les données issues de l’État-civil et les résultats du recensement.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p144-t168 pages=144 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5176,7 +5046,6 @@ Il faut noter que certaines dépenses sont susceptibles d’être rattachées pa
 Les dépenses initialement programmées sur cette action pour le plan de renouvellement de l’équipement des enquêteurs ont été rattachées en dépenses de fonctionnement sur l’action n° 05 « Pilotage et soutien »
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 145 -->
 
 ### Action 05
 
@@ -5226,7 +5095,6 @@ Les dépenses de fonctionnement au titre de cette action s’élèvent à 33,8�
 - 0,6 M€ en AE et 1,8 M€ en CP de nettoyage et de gardiennage des locaux ;
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 - 1,2 M€ en AE et 1,1M€ en CP pour l’achat et la location d’équipement et de fournitures et mobilier ;
 
@@ -5274,7 +5142,6 @@ Ces dépenses correspondent à des versements à des associations.
 L’action n° 06 « Action régionale » comprend deux types d’activités à destination des utilisateurs régionaux : la production et les analyses d’informations locales d’une part, les études et collaborations avec les acteurs publics en région, d’autre part.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Statistiques et études économiques Programme n° 220 147 -->
 
 <!-- tableau id=p147-t145 pages=147 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5316,7 +5183,6 @@ Les dépenses sont pour l’essentiel, des dépenses d’impression, d’affranc
 L’action n° 07 « Formation initiale » correspond à la rémunération des élèves fonctionnaires qui suivent leur scolarité initiale au sein d’une des deux écoles du groupe des écoles nationales d’économie et statistique (GENES) : ENSAE et ENSAI . La formation de statisticiens-économistes pour l’administration et le secteur public est une mission de l’Insee  : elle contribue à la diffusion et au développement des connaissances dans les domaines de la statistique, de l’économie, de la finance, de la sociologie quantitative et du traitement de l’information.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Statistiques et études économiques Programme n° 220 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p148-t145 pages=148 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5341,7 +5207,6 @@ Au titre de cette action, 137 ETPT ont été consommés, répartis en 20 ETP
 Les dépenses de fonctionnement correspondent à un marché de formation à destination des élèves contrôleurs du CEFIL de Libourne qui aurait normalement dû être imputé sur l'action 05.
 
 <!-- p. 149 -->
-<!-- entete-page: PROGRAMME 305 -->
 
 # Stratégie économique et fiscale
 
@@ -5357,7 +5222,6 @@ Les dépenses de fonctionnement correspondent à un marché de formation à dest
 <!-- /sommaire -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégie économique et fiscale Programme n° 305 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5384,7 +5248,6 @@ Au niveau international, l’année 2019 a été marquée par la présidence fra
 L'activité de la DLF a été soutenue en 2019, tant au niveau national qu'international.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2019 BILAN STRATÉGIQUE Stratégie économique et fiscale Programme n° 305 151 -->
 
 Au premier semestre, la DLF a rédigé et soutenu le projet de loi instaurant la taxe sur certaines prestations numériques, permettant de faire participer davantage à la solidarité nationale les grandes entreprises du secteur numérique qui monétisent la valeur créée en ligne par la participation d’utilisateurs localisés sur le territoire national.
 
@@ -5403,7 +5266,6 @@ Parallèlement, la DLF a préparé l’article de loi de finances pour 2020 rela
 Enfin, en matière de fiscalité internationale, la DLF a préparé les textes de transposition de la directive 2016/1164 du 12 juillet 2016 dite « ATAD 2 », qui vise à mettre un terme à certaines pratiques d’optimisation d’entreprises multinationales limitant l’imposition de leurs bénéfices au moyen de dispositifs «  hybrides », ainsi que de la directive 2017/2455 du 5 décembre 2017 qui modifie les règles de TVA régissant les ventes à distance intracommunautaires de biens au profit des particuliers (commerce électronique). Elle a également pris une part active aux négociations internationales ayant lieu à l’OCDE sur la réforme des règles de la fiscalité internationale applicables aux entreprises, défendant les positions françaises visant à taxer les profits réalisés dans un État par une entreprise à raison d’activités numériques même lorsqu’elle n’y a pas de présence physique ainsi qu’à instaurer un niveau minimum d’imposition des entreprises multinationales.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie économique et fiscale Programme n° 305 BILAN STRATÉGIQUE PLR 2019 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -5432,7 +5294,6 @@ OBJECTIF 1 Assurer la qualité de l'analyse et des prévisions présentées dans
 ### INDICATEUR 4.3 Efficience du traitement des dossiers de surendettement
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 153 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5464,7 +5325,6 @@ Commentaires techniques
 Source des données : DG Trésor et Insee. Prévision de croissance et d’inflation du Gouvernement : rapport économique, social et financier annexé au PLF 2019 (RESF 2019, octobre 2018). Prévision de croissance et d’inflation des instituts de conjoncture : Consensus forecast, septembre 2018. "Consensus Economics (Forecast)" : organisme privé chargé de collecter et publier des prévisions macroéconomiques réalisées par plus de 700 économistes pour une centaine de pays. Mode de calcul : le tableau fait apparaître les écarts (en points de pourcentage) entre les prévisions de croissance du PIB et d’inflation effectuées par le Gouvernement d’une part, par les instituts de conjoncture d’autre part, et la réalisation constatée.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### INDICATEUR 1.2 Fiabilité des prévisions de recettes fiscales
 
@@ -5511,7 +5371,6 @@ La prévision de croissance du PIB pour 2019 du RESF 2019 était de +1,7 %. Cet
 A l’issue du 4e trimestre, la croissance pour l’année 2019 est estimée à +1,3 % dans les comptes trimestriels publiés par l’Insee le 28/02/2020. Ce chiffre de croissance est susceptible d’être révisé jusqu’aux comptes annuels définitifs pour 2019 qui seront publiés par l’Insee en mai 2022. La prévision du RESF 2019 apparaît donc au-dessus de la croissance estimée pour 2019. L’environnement international s’est en effet avéré moins porteur qu'initialement prévu, avec un ralentissement marqué du commerce international et une faible croissance en zone euro. La croissance a donc pâti d’une demande mondiale peu dynamique malgré la bonne tenue des performances à l’export. Par ailleurs, les gains de pouvoir d’achat enregistrés par les ménages ont pris plus de temps à se traduire dans la consommation que ce qui avait été initialement anticipé.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 155 -->
 
 Indicateur 1.2 :  Fiabilité des prévisions de recettes fiscales
 
@@ -5550,7 +5409,6 @@ Le montant des dépenses fiscales réalisé en 2019 n’est pas disponible. Tout
 [2] Le pétrole est conventionnellement gelé à sa dernière valeur connue lors de la prévision.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 ### OBJECTIF 2
 
@@ -5587,7 +5445,6 @@ Par ailleurs, certaines publications ont été retardées dans l’attente de la
 Enfin, certains retards peuvent s’expliquer par l’ampleur des mises à jour à effectuer comme, par exemple, celles relatives à la gratuité d’enregistrement de certains actes de société. C’est également le cas de la mise à jour consécutive à la transposition de la directive TVA sur le commerce électronique, qui a permis d’actualiser l’ensemble des documents relatifs à la territorialité des prestations électronique en matière de TVA.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 157 -->
 
 ### OBJECTIF 3
 
@@ -5632,7 +5489,6 @@ L’indicateur se stabilise, après plusieurs années de progression (+13 points
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Stratégie économique et fiscale Programme n° 305 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2019 -->
 
 Commentaires techniques
 
@@ -5688,7 +5544,6 @@ Indicateur 4.1 :  Délai moyen de traitement d’un dossier sur l’ensemble de 
 Le maintien des effets positifs, sur les délais de traitement des dossiers de surendettement, des importantes mesures de simplification et d’accélération de la procédure de traitement de ces dossiers entrées en vigueur au 1 er janvier 2018, a été contrarié par un dysfonctionnement informatique. Ainsi, l’allongement d’un mois du délai moyen de traitement des dossiers en 2019 (4,5) par rapport aux prévisions 2019, initiales et actualisées, et aux réalisations des années précédentes, s’explique principalement par une indisponibilité de l’application informatique (SUREN 2) pendant près de 6 semaines courant 2019, suite à la mise en production d’une nouvelle version. D’autres facteurs plus diffus expliquent cette hausse tel que notamment la mise en route en 2019 d’une vingtaine de nouveaux centres de traitement partagés nécessitant une phase d’appropriation des nouveaux outils et des nouvelles méthodes.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Stratégie économique et fiscale Programme n° 305 159 -->
 
 Indicateur 4.2 :  Proportion des mesures permettant l’apurement total et définitif de la situation de surendettement
 
@@ -5701,7 +5556,6 @@ La baisse du nombre de dossiers traités en 2019 (153 453 dossiers), de -17,5% p
 Au total, l’efficience du traitement du surendettement s’améliore de nouveau en 2019 mais dans une proportion moindre qu’initialement envisagée dans un contexte marqué par une réduction plus rapide qu’anticipée du nombre de dossiers traités.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5744,7 +5598,6 @@ Au total, l’efficience du traitement du surendettement s’améliore de nouvea
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 161 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5807,7 +5660,6 @@ Au total, l’efficience du traitement du surendettement s’améliore de nouvea
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p162-t506 pages=162 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5820,7 +5672,6 @@ Au total, l’efficience du traitement du surendettement s’améliore de nouvea
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 163 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5864,7 +5715,6 @@ Au total, l’efficience du traitement du surendettement s’améliore de nouvea
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Stratégie économique et fiscale Programme n° 305 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 <!-- tableau id=p164-t136 pages=164 -->
 - **Titre** : ARRÊTÉS DE REPORT HORS TRANCHES FONCTIONNELLES ET HORS FONDS DE CONCOURS
@@ -5904,7 +5754,6 @@ Au total, l’efficience du traitement du surendettement s’améliore de nouvea
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Stratégie économique et fiscale Programme n° 305 165 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5935,7 +5784,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5980,7 +5828,6 @@ Pour les crédits hors titre 2, les amendements retenus ont permis les opératio
 - une minoration des crédits de l’action 1 (titre 3) de 900 k€ (en AE et CP) et une majoration de ceux de l’action 2 (titre 3) de 130 k€ (en AE et CP) afin de financer la revalorisation des indemnités kilométriques et des barèmes des frais de nuitée.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 167 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6020,7 +5867,6 @@ Afin de permettre le paiement à la fin du premier trimestre de la rémunératio
 En fin de gestion, la totalité de la réserve a été annulée.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -6062,7 +5908,6 @@ Par ailleurs :
 Enfin, les corrections techniques intègrent les effets des promotions intercatégorielles.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 169 -->
 
 <!-- tableau id=p169-t149 pages=169 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -6120,7 +5965,6 @@ En 2019, la consommation d'emplois s'est élevée à 1 467 ETPT, dont :
 - 188 ETPT pour l'action 3 « Élaboration de la législation fiscale » (soit 13 %).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 Par ailleurs:
 
@@ -6168,7 +6012,6 @@ Pour mémoire, le ratio gérants-gérés du programme 305 ne recouvre que les ef
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 171 -->
 
 <!-- tableau id=p171-t136 pages=171 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6230,7 +6073,6 @@ Le montant des prestations relatives aux allocations d’aide au retour à l’e
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 L’exécution 2019 des crédits de titre 2 hors CAS « Pensions » s’est élevée à 120,5 M€, soit -4,5 M€ par rapport à la LFI. Cette moindre dépense est principalement répartie sur :
 
@@ -6268,7 +6110,6 @@ Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et d
 Les coûts afférents aux rémunérations d’activité s’entendent hors cotisations patronales, hors CAS "Pensions" et hors prestations sociales.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 173 -->
 
 L’évolution des coûts moyens constatée entre la LFI 2019 et la réalisation 2019 résulte principalement de la variation du coût de l’indemnité de résidence à l’étranger en fonction, notamment, de la situation administrative et du pays d’affectation des agents du réseau de la DG Trésor.
 
@@ -6302,7 +6143,6 @@ Les mesures catégorielles réalisées en 2019 s'élèvent à 0,3 M€, hors CAS
 Les dépenses d'action sociale (aide aux familles, logement, restauration, secours, etc.) sont portées par le programme 218 « Conduite et pilotage des politiques économique et financière » de la mission « Gestion des finances publiques et des ressources humaines ». Les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE de ce programme dont le responsable est la secrétaire générale des ministères économique et financier.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p174-t157 pages=174 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6336,7 +6176,6 @@ Les dépenses d'action sociale (aide aux familles, logement, restauration, secou
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 175 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2019 augmente significativement par rapport à fin 2018 :
 
@@ -6345,12 +6184,10 @@ Le montant des engagements non couverts par des paiements au 31/12/2019 augmente
 - et d'un certain nombre d'engagements de l'APE qui n'ont pas été entièrement couverts par des paiements dès 2019.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 177 -->
 
 ### Action 01
 
@@ -6393,7 +6230,6 @@ Aux termes de l’article L.141-7 du code monétaire et financier, l’État ré
 Le contrat de performance signé le 21 décembre 2011 entre l’État et la Banque de France, complété par un avenant du 20 octobre 2016, prévoit la fixation d’un objectif annuel de rémunération convenu entre les parties sur la période 2017-2020. La rémunération versée à la Banque de France en 2019 s’est établie à 240,7 M€. Les coûts afférents s’inscrivent dans une tendance baissière favorisée par la diminution de 12,2 % du nombre de dossiers de surendettement déposés en 2019 (143 080 dossiers) par rapport à 2018 (162 936 dossiers), mais aussi par les réformes engagées depuis plusieurs années par la Banque de France et le Gouvernement. Ainsi, la modernisation du traitement du surendettement a été poursuivie en 2019, permettant de réduire encore davantage les effectifs affectés à cette mission. Cette modernisation repose notamment sur le déploiement de nouveaux outils informatiques en vue de la dématérialisation de la procédure de surendettement, ainsi que sur les mesures législatives de simplification et d’accélération de la procédure issues des lois n° 2013-672 du 26 juillet 2013 de séparation et de régulation des activités bancaires, n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique (Sapin II), et n°2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIème siècle,qui produisent désormais leur plein effet.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 2°) Rémunérations des prestations réalisées par les instituts d’émission d’outre-mer pour le compte de l’État (5,19 M€ en AE et en CP)
 
@@ -6430,7 +6266,6 @@ Les dépenses d’intervention correspondent aux contributions de l’État à d
 - à l’association Bruegel s’est élevée à 0,20 M€ en AE et CP ;
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2019 JUSTIFICATION AU PREMIER EURO Stratégie économique et fiscale Programme n° 305 179 -->
 
 - à l’Institut Louis Bachelier (ILB) s’est élevée à 0,7 M€ en AE et CP ;
 
@@ -6480,7 +6315,6 @@ Elles se répartissent en dépenses de fonctionnement courant (1,8 M€ en AE=CP
 La dépense de 230 € correspond à la prise en charge de frais médicaux pour des agents étrangers, de droit local, dans un pays dépourvu d’assurance sociale : le Cambodge.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Stratégie économique et fiscale Programme n° 305 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### Action 03
 

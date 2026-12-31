@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -115,14 +114,12 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 5 -->
 
 # PREMIÈRE PARTIE
 
 ## Les orientations, crédits et lois de finances
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 ### 1. Les orientations de la politique de formation professionnelle en France et dans l’Union européenne
 
@@ -143,7 +140,6 @@ Ce nouvel outil, qui dispose d’un financement dédié de 0,2% de la masse sala
 Le CPF comporte quatre avantages par rapport au DIF : il est universel (chaque actif se voit ouvrir un compte dès 16 ans), il est parfaitement transférable (les heures sont acquises définitivement par la personne), il permet d’accéder à une formation qualifiante et certifiante et, enfin, il est financé par des prélèvements spécifiques.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 7 -->
 
 #### Le droit à l’orientation tout au long de la vie
 
@@ -172,7 +168,6 @@ Cette évolution présente de nombreux avantages pour les entreprises :
 -Elle accorde à l’entreprise une plus grande liberté dans les modalités possibles de la formation professionnelle des salariés, notamment par la suppression de l’imputabilité fiscale des dépenses et par l’introduction dans la loi de dispositions ouvrant les types de formation possibles à la formation ouverte et à distance (FOAD) ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 -Elle place la formation professionnelle au cœur du dialogue social dans l’entreprise, grâce à l’instauration d’entretiens biannuels portant sur l’évolution professionnelle de chaque salarié et aux liens établis avec la gestion prévisionnelle des emplois et compétences dans le cadre du comité d’entreprise.
 
@@ -195,12 +190,10 @@ La mise en place du service public régional de l’orientation, avec les Régio
 Les modalités de gouvernance nationale et régionale se trouvent modifiées au travers de l’acte III de décentralisation. Sur cet aspect, la loi de 2009 a posé les premiers jalons en cherchant à corriger les insuffisances constatées, notamment en matière de pilotage des cartes des formations. En effet, la loi a modifié le pilotage de la définition de la carte en imposant la signature d’un contrat de plan régional de développement des formations professionnelles (CPRDFP) pluriannuel entre le représentant de l’État en Région, le recteur d’académie et le président du conseil régional. La loi d’orientation pour l’École du 8 juillet 2013 a ensuite redéfini les modalités d’élaboration des conventions annuelles d’application, en détaillant précisément les étapes nécessaires à l’élaboration de ces conventions. Elles introduisent explicitement l’avis des branches professionnelles et des partenaires sociaux dans la procédure. Clairement arrêtée par la Région, cette carte est mise en œuvre conjointement par les deux parties dans l’exercice de leur compétences respectives. Fort de toutes ces évolutions, au niveau régional,  le comité de coordination régional de l’emploi et de la formation professionnelle (CCREFP) a vu ses compétences renforcées par la loi. Il est devenu à cette occasion le CREFOP (comité régional pour l’emploi, la formation et l’orientation professionnelles). En effet, il est notamment chargé de coordonner  les travaux préparatoires à l’élaboration des nouveaux « contrats de plan régional de développement des formations et de l’orientation professionnelles »  (CPRDFOP) alors que le code de l’éducation dispose aujourd’hui que le CPRDFOP est « élaboré par la Région au sein du CREFOP», et chargé d’émettre « des avis sur ses conventions annuelles d’application ». Outre les attributions relative à la constitution du CPRDFOP, le CREFOP, et notamment son bureau, est l’instance de concertation relative à la constitution des listes éligibles au compte personnel de formation élaboré par les partenaires sociaux au niveau régional au sein de l’instance COPAREF (comité paritaire régional pour l’emploi et la formation), à la répartition des fonds non affecté de la taxe d’apprentissage par les Organismes collecteurs de taxe d’apprentissage. En conformité avec l’idée selon laquelle les politiques de l’emploi et de la formation professionnelle sont intimement liées et s’appuient sur des acteurs similaires et afin de simplifier la gouvernance au niveau national, la loi a fusionné le Conseil national pour l’emploi (CNE), mis en place en 2008, et le Conseil national de la formation professionnelle tout au long de la vie (CNFPTLV), dont les compétences ont été étendues  par la loi du 24 novembre 2009. Ce dernier, d’une composition plurielle –  avec  des représentants des employeurs, des salariés, des Régions, des chambres consulaires et de l’État - est chargé d’émettre des avis, d’évaluer les politiques et de permettre au niveau national la concertation pour la définition des priorités en matière de formation professionnelle initiale et continue. Le nouveau conseil national de l’emploi, la formation et de l’orientation  professionnelles (CNEFOP) est la nouvelle instance consultative, emportant ainsi les questions d’orientation conformément aux nouvelles compétences transférées aux Régions. La réforme de l’apprentissage
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 9 -->
 
 - En premier lieu, la réforme de l’apprentissage porte sur la clarification du financement de l’apprentissage et de la gouvernance portée par la loi du 5 mars 2014 Au regard de la complexité des circuits de financement de l’apprentissage, de l’absence de lisibilité du financement de la politique publique qui en découlait et du souhait du Président de la République d’allouer des fonds supplémentaires à l’apprentissage, une réforme a été engagée par la loi du 5 mars 2014 selon les trois axes principaux : renforcement du financement de l’apprentissage, simplifier la collecte de la taxe d’apprentissage, appuyer le pilotage par les Régions de cette politique publique. Au titre du renforcement du financement de l’apprentissage, il est prévu une orientation accrue des fonds de la taxe d’apprentissage vers l’apprentissage stricto sensu afin de permettre son développement. La loi du 29 décembre 2013 de finances rectificative pour 2013 a tout d’abord procédé à la fusion de la taxe d’apprentissage et de la Contribution au développement de l’apprentissage. Le taux de la taxe d’apprentissage passe donc de 0,5% à 0,68%. La contribution supplémentaire à l’apprentissage est par ailleurs désormais affectée directement au financement des CFA et sections d’apprentissage afin de mieux cibler vers l’apprentissage les ressources disponibles. Puis ont été déterminés les montants des différentes fractions de répartition du produit de la taxe d’apprentissage, notamment la nouvelle fraction affectée directement aux régions (51%) et la fraction affectée aux CFA et sections d’apprentissage (26%). Enfin, les entreprises peuvent affecter une part plus importante de leur obligation fiscale au titre de la TA et de la CSA au bénéfice du financement des CFA qui recevront 125 M€ supplémentaires à ce titre pour un total de 1 Mds€ en 2015. La création d’une fraction régionale permet de prendre acte de la place centrale des régions dans le développement de l’apprentissage. Le montant de la ressource régionale composée de la fraction régionale complétée par une part de taxe intérieure de consommation sur les produits énergétiques, permet de maintenir le niveau actuel des ressources versées par l’État aux Régions au titre de l’apprentissage (CDA et CAS FNDMA) et de les faire bénéficier du dynamisme de la taxe consécutif à l’évolution de la masse salariale. La simplification de la collecte et le renforcement de la transparence de la répartition de la taxe d’apprentissage se traduit par une réduction de deux tiers du nombre d’organismes collecteurs, avec un passage de 147 OCTA à moins de 50. Au niveau national, seuls les organismes paritaires collecteurs agréés (OPCA) pourront disposer d’une habilitation à collecter et redistribuer la taxe d’apprentissage. Au niveau régional, il est prévu la création d’un collecteur interconsulaire régional unique. Enfin, les Régions sont désormais les seules à pouvoir créer un CFA, elles ont donc une responsabilité première dans la cohérence, le maillage et la disponibilité des formations du territoire. Leur rôle de pilote dans la répartition des fonds de la taxe d’apprentissage dédiée au financement de l’apprentissage est affirmé à travers un rôle de régulation accrue via un avis émis sur la répartition des fonds non affectés de la part quota par les collecteurs et des moyens financiers accrus notamment pour le financement des CFA. A travers ces mécanismes d’affectation des fonds libres, les Régions peuvent faire valoir, auprès des organismes collecteurs, la réalité des besoins des CFA.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 - En second lieu, la Grande conférence sociale des 7 et 8 juillet 2014 a rappelé le rôle de l’apprentissage pour l’intégration des jeunes dans la vie professionnelle et le développement des compétences au sein de nos entreprises. Le Président de la République, dans le prolongement des travaux de la Grande conférence, a présenté le 19 septembre 2014 un plan d’action reposant sur l’engagement collectif du gouvernement, des partenaires sociaux et des Régions. Un point d’étape de son déploiement a été réalisé par le ministre de l’emploi le 7 mai 2015 et le Premier ministre a souhaité mobiliser les acteurs le 12 mai 2015 pour préparer la rentrée 2015. La mise en œuvre du plan d’action s’est traduite dès août 2014 par de premières mesures financières à hauteur de 200 millions d’euros financés par l’État incluant la mise en place d’une aide versée par les Régions au recrutement d’un premier apprenti ou d’un apprenti supplémentaire d’un montant de 1000 euros dans les entreprises de moins de 250 salariés ainsi que la stabilisation de la répartition de la taxe d’apprentissage. Depuis juin 2015, une aide "TPE jeunes apprentis" est par ailleurs mise en place. Elle permet de couvrir les coûts réglementaires pour l’employeur du contrat d’apprentissage la 1ère année pour les entreprises de moins de 10 salariés qui recrutent un jeune de moins de 18 ans, soit 4 400€.
 
@@ -217,7 +210,6 @@ Une réunion des ministres chargés de l’enseignement et de la formation profe
 \1. promouvoir la formation en situation de travail sous toutes ses formes, avec une attention spéciale portée à l’apprentissage, en impliquant l’ensemble des acteurs notamment les partenaires sociaux. La mise en place du CNEFOP et des CREFOP répond en France à cette préoccupation. 2. développer l’assurance qualité en lien avec la recommandation EQAVET. Le décret du 30 juin 2015 relatif à la qualité des actions de la formation professionnelle continue pose un cadre nouveau à respecter pour les financeurs de formation professionnelle. 3. favoriser l’accès de tous à l’enseignement et à la formation professionnelle, notamment par une offre d’orientation efficace et par une validation des apprentissages non-formels et informels. Le déploiement des services publics régionaux de l’orientation et du conseil en évolution professionnelle, s’inscrit dans cette dynamique. 4. renforcer les compétences clé et offrir plus d’opportunités pour les acquérir ou les développer. En France, les formations permettant d’acquérir le socle de connaissance et de compétences professionnelles, défini par le décret du 13 février 2015, sont éligibles au compte personnel de formation. 5. développer la formation professionnelle des professeurs, maîtres d’apprentissage et tuteurs.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 11 -->
 
 - La promotion de la mobilité des jeunes à des fins de formation
 
@@ -252,7 +244,6 @@ Action 02 : Amélioration de l’insertion dans l’emploi par l’adaptation de
 ###### Programme 787 : Répartition régionale de la ressource consacrée au développement de l’apprentissage
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 Programme 790 : Correction financière des disparités de la taxe d’apprentissage et incitations  au développement de l’apprentissage Programme 102 Finalités générales du programme
 
@@ -277,7 +268,6 @@ Le programme « accès et retour à l’emploi » est caractérisé par la mobil
 Afin de garantir le maintien de la cohésion sociale sur l'ensemble du territoire national dans le cadre d’une économie fondée sur l’innovation et les compétences, les mutations économiques et sociales doivent être anticipées et accompagnées. L’action menée par l’État vise à prévenir l’impact des restructurations et à permettre aux personnes, aux entreprises et aux territoires de s'adapter et de se reconvertir de manière positive. Face à un marché du travail en évolution rapide, les trajectoires professionnelles doivent être sécurisées grâce au développement des compétences et l’accès à une qualification reconnue, de nature à faciliter le maintien en activité ainsi que l'accès et le retour à l’emploi.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 13 -->
 
 Ces politiques d’anticipation et d'accompagnement des mutations reposent sur des actions spécifiques en direction des entreprises, des branches professionnelles, des territoires et de l'ensemble des actifs, salariés et demandeurs d’emploi, qui doivent être menées dans un souci de cohérence globale et de pertinence opérationnelle à l'échelon territorial. Ce programme, compte tenu de la relation étroite de l’emploi et de la formation, identifie l’action de l’État et les leviers qui lui sont nécessaires pour faciliter, au plan national, l’atteinte des objectifs d’accroissement global des qualifications et des compétences. L'État est associé, depuis la loi du 24 novembre 2009, à la signature du contrat de plan régional de développement des formations professionnelles (CPRDF) aux côtés de la région, cette dernière ayant une compétence générale en matière d'apprentissage et de formation professionnelle des jeunes et des adultes à la recherche d’un emploi ou d’une nouvelle orientation.  Cette compétence a été réaffirmée par la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. L'État, par une politique d'exonération de charges, joue son rôle de soutien et d'accompagnement du développement de l'emploi et de la qualification des actifs. Il en va ainsi des exonérations de cotisations liées aux contrats en alternance, c’est à dire :
 
@@ -296,7 +286,6 @@ La mise en œuvre du programme s’appuie également sur l’intervention d’op
 Par ailleurs, l’État participe au financement d’organismes de formation professionnelle qui, dans le cadre de leur mission d’aide à l’anticipation des mutations économiques constituent le cadre privilégié des réflexions des acteurs des politiques d'emploi et de formation professionnelle au niveau régional et local.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 ##### Programme 787 Finalités générales du programme
 
@@ -313,7 +302,6 @@ Ce solde fait l’objet d’une péréquation selon des critères prenant en com
 Ce programme permet aux régions de disposer d’une recette dynamique assise sur l’évolution de la masse salariale. La place centrale des régions dans le développement de l’apprentissage est ainsi renforcée en cohérence avec la logique décentralisatrice de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 15 -->
 
 <!-- tableau id=p015-t135 pages=15 -->
 - **Titre** : Budget de la politique de formation professionnelle (périmètre 2016)
@@ -365,7 +353,6 @@ Le projet de loi de finances 2016 Le projet de budget de la formation profession
 - Les exonérations de cotisations sociales des contrats d’apprentissage pour un montant de 1 248,7 M€ ;
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 - L’aide instituée par le décret n° 2015-773 du 29 juin 2015 portant création d’une aide en faveur des très petites entreprises embauchant des apprentis pour un montant de 221,8 M€. Afin de soutenir le développement de l’apprentissage dans les très petites entreprises, l’Etat verse à l’employeur une aide de 4 400€ (1 100€ par trimestre d’exécution du contrat d’apprentissage) pour la première année du contrat d’apprentissage signé par un jeune mineur dans une entreprise de moins de onze salariés. L’aide est versée à l’échéance de chaque période trimestrielle sur la base d’une attestation de l’employeur justifiant l’exécution du contrat.
 
@@ -384,7 +371,6 @@ Le projet de loi de finances 2016 Le projet de budget de la formation profession
 - La subvention de 5,6 M€ destinée à l’opérateur Centre INFFO qui assure au plan national un rôle d’information et de documentation dans le domaine de l’orientation et de la formation professionnelles. Le projet de loi de finances 2016 (PLF 2016) tient compte de la compensation définitive des charges transférées aux conseils régionaux au titre de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l’emploi et à la démocratie sociale. Cette compensation définitive sera opérée dans le cadre de la loi de finances rectificative pour 2015. Les transferts aux régions seront effectués sous forme d’affectation de taxe intérieure sur la consommation de produits énergétiques (TICPE). Les crédits budgétaires associés ont été supprimés en loi de finances initiale pour 2015. En outre, une dotation de 83,5 M€ en autorisations d’engagement et en crédits de paiement était prévue en 2015 pour le financement de la compensation aux Régions de la prime en faveur des contrats d’apprentissage conclus dans les entreprises de moins de onze salariés (23,5M€) et pour la compensation de l’aide au recrutement d’un apprenti supplémentaire pour les entreprises de moins de deux cent cinquante salariés (60M€). À compter de 2016, le financement de ces compensations par affectation d’une part de TICPE entraîne en parallèle la suppression des dotations budgétaires correspondantes.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 17 -->
 
 La refonte du CAS FNDMA en deux programmes, effectuée en 2015, a fait suite aux récentes réformes du financement de l’apprentissage. Pour 2016, le schéma de financement envisagé pour le développement de l’apprentissage, que le CAS FNDMA met en œuvre est le suivant :
 
@@ -407,7 +393,6 @@ Solde 95 M€ (programme 790)
 Le tableau 2 ci-après présente les dotations des programmes 102, 103 et du CAS FNDMA consacrées au financement de la formation professionnelle par public:
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Formation professionnelle LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES PLF 2016 -->
 
 ##### Tableau 2 : budget de la formation professionnelle par public
 
@@ -465,7 +450,6 @@ Le tableau 2 ci-après présente les dotations des programmes 102, 103 et du CAS
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 LES ORIENTATIONS, CREDITS ET LOIS DE FINANCES Formation professionnelle 19 -->
 
 ##### Les dépenses fiscales en faveur de la formation professionnelle
 
@@ -484,14 +468,12 @@ Le tableau ci-dessous retrace le montant estimé (2015 et 2016) des dépenses fi
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 21 -->
 
 # DEUXIÈME PARTIE
 
 ## La dépense nationale pour la formation professionnelle continue et l’apprentissage
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 #### 1. La dépense nationale pour la formation professionnelle continue et l’apprentissage
 
@@ -512,7 +494,6 @@ Les entreprises restent de loin le principal financeur de la formation professio
 1 Suite à la disponibilité de nouvelles données et la non prise en compte des dépenses d’accompagnement, d’insertion et d’orientation (cf. encadré 1), le niveau de la dépense de formation a été révisé par rapport aux publications précédentes : en 2012, le montant de la dépense est désormais de 31 328 millions d’euros et a été révisé à la baisse de 1,3 %. 2 Les ratios sont révisés à la baisse par rapport à ceux publiés précédemment car leur calcul ne prend pas en compte les dépenses d’accompagnement, d’insertion et d’orientation qui ne relèvent pas de la formation professionnelle continue (cf. encadré 1). 3 L’Unédic contribue financièrement à l’accès des demandeurs d’emploi à la formation par la prise en charge du revenu de remplacement des demandeurs d’emploi indemnisés et par sa contribution au budget de Pôle emploi.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 23 -->
 
 <!-- tableau id=p023-t138 pages=23 -->
 - **Titre** : Tableau 1. Dépense globale par financeur final (y compris investissement)
@@ -538,7 +519,6 @@ Les entreprises restent de loin le principal financeur de la formation professio
 Encadré n°1 : un champ restreint à la formation professionnelle continue et à l’apprentissage stricto sensu. La dépense nationale présentée dans cette publication a pour objectif de recenser de façon exhaustive les dépenses relatives à la formation professionnelle continue et à l’apprentissage. Ces dépenses ont pour finalité la rémunération des stagiaires, les coûts pédagogiques et l’investissement. Pour des raisons historiques, les publications précédentes incluaient des financements relevant de l’accueil, de l’’information et de l’orientation (AIO) ainsi que de l’accompagnement des jeunes. A titre d’exemple, il s’agissait notamment des dépenses engagées dans le cadre de l’activité des missions locales, d’actions de parrainage ou de bilans de compétence. Dorénavant, elles sont exclues du champ de la publication, afin d’être plus conforme à un champ strictement limité à la formation professionnelle continue et à l’apprentissage. Ce champ se limite en effet aux périodes de développement des compétences (et lorsqu’il est possible de les séparer, le champ ne doit pas inclure les dispositifs destinés exclusivement à informer, guider ou conseiller les individus sur le marché du travail). Cependant, les frontières ne sont pas forcément étanches. Certains dispositifs peuvent relever à la fois de l’AIO et de la formation professionnelle, comme par exemple les Écoles de la deuxième chance (E2C) ou plus généralement les dispositifs de remobilisation des régions qui mènent à la fois à l’élaboration d’un projet professionnel, et à la remise à niveau des jeunes dans les savoirs de base notamment. Il a été décidé de conserver les E2C et les Établissements publics d’insertion de la Défense (EPIDe) dans le champ de la formation professionnelle, au regard de la durée moyenne passée dans ces établissements et du statut de stagiaire de la formation professionnelle des jeunes. Inversement, les bilans de compétences, qui n’ont pas pour objectif une acquisition de nouvelles compétences, n’ont pas été retenus dans le champ. Au total, la redéfinition du périmètre de la publication entraîne une révision des dépenses de l’ordre de 300 millions à la baisse.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 ##### Graphique 1. Dépense globale pour la formation professionnelle et l'apprentissage
 
@@ -593,7 +573,6 @@ En 2013, la dépense des entreprises atteint 13,8 milliards d’euros (tableau 2
 [^4]: 4 Cette dernière n’alimente qu’en partie les CFA, l’autre part sert au développement de l’enseignement technologique et professionnel. Seule la part revenant aux CFA est ici prise en compte. 5 La loi du 5 mars 2014 a modifié ce système et a supprimé l’obligation de financement au titre du plan de formation pour les entreprises de 300 salariés et plus et l’a réduite pour les entreprises de 10 à 299 salariés. Cette réforme est entrée en vigueur au 1er janvier 2015. 6 Les données provisoires 2013 sont redressées sur la base de données issues de CLAP (connaissance locale de l’appareil productif) de l’année 2012. En conséquence, elles ne prennent qu’imparfaitement les variations dues à la conjoncture de l’année 2012. 7 La formation interne est celle dont la maîtrise d’œuvre est assurée par l’employeur, la formation externe est celle réalisée par un prestataire de formation dûment déclaré auprès du préfet de région territorialement compétent.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 25 -->
 
 Au total, l’effort global de formation réalisé par les entreprises pour leurs salariés8 représente, en moyenne en 2013, 2,6 % de leur masse salariale (graphique 2), soit bien davantage que l’obligation légale fixée à 1,6 % (encadré 3). Ce taux de participation financière, stable depuis 2008, est en baisse en 2013. La part des dépenses des Opca dans la dépense globale des entreprises tous publics confondus augmente de 1,5 point par rapport à 2012 (48 %). Mais l’effort des Opca se porte davantage vers les demandeurs d’emploi, en réponse aux appels à projets du Fonds Paritaire de Sécurisation des Parcours Professionnels (FPSPP) destinés à cette catégorie d’actifs9. Les Opca ont ainsi déboursé 169 M€ pour financer la formation des bénéficiaires de contrats de sécurisation professionnelle (CSP) (contre 117 M€ en 2012 et 67 M€ en 2011) et 62,5 M€ dans le cadre du dispositif de préparation opérationnelle à l’emploi (POE) (contre 53 M€ en 2012 et 2 M€ en 2011). Par ailleurs, les Opca ont mis en œuvre de la POE collective dans le cadre du plan « formations prioritaires pour l’emploi ». Les sommes consacrées par les Opca aux actions en faveur des salariés du secteur privé augmentent de 2,5 % en 2013. Cette hausse s’explique essentiellement par l’effort des entreprises de moins de 10 salariés dont les dépenses pédagogiques au titre du plan de formation croissent de près de 9% et les dépenses de rémunération de 3,2%. Quant aux entreprises de 10 salariés et plus, leurs dépenses pédagogiques baissent en 2013 de 0,4 % même si les rémunérations des stagiaires sont en hausse (+1,8 %). La dépense des Opacif pour le congé individuel de formation (Cif) des CDI10 (hors bilan de compétence) augmente de 2,5 %. Les dépenses relatives à l’ensemble des contrats de professionnalisation (jeunes et adultes) progressent de 8,1 % dans un contexte de hausse du nombre de contrats (+ 2,4 %). Les dépenses relatives au droit individuel à la formation (Dif) prioritaire sont également en hausse (+0,9 %) tandis que les versements effectués au titre des périodes de professionnalisation, après avoir diminué trois années consécutives, progressent de 9%, pour un nombre de stagiaires en hausse de 4,8 %. En 2013, les entreprises, par l’intermédiaire du FPSPP, continuent de cofinancer avec l’État la rémunération de fin de formation (R2F) pour un montant de 69 M€. La R2F a remplacé, en 2011, l’allocation en faveur des demandeurs d’emploi (AFDEF11). La R2F est accordée aux demandeurs d'emploi indemnisés qui entreprennent une action de formation prescrite par Pôle emploi et dont la durée de formation12 excède celle permise par leur durée initiale d’indemnisation. Graphique 2. Taux de participation financière des entreprises à la formation continue selon la taille des entreprises (1)
 
@@ -642,7 +621,6 @@ Lecture : le taux de participation financière est le rapport entre les dépense
 [^8]: 8 Mesuré par le rapport entre les dépenses de formation professionnelle et la masse salariale des entreprises de 10 salariés et plus et également appelé taux de participation financière. 9 Appels à projets mis en place par la loi du 24 novembre 2009 relative à l’orientation et à la formation tout au long de la vie qui a créé le FPSPP. Ces appels peuvent être entièrement financés par le FPSPP ou cofinancés par les Opca et le FPSPP. 10 Les dépenses pour le Cif-CDD bénéficient la plupart du temps à des demandeurs d’emploi au titre de leurs droits acquis au cours de leurs expériences professionnelles antérieures. 11 Créée dans le cadre du plan de relance de 2009, l’Afdef est destinée à remplacer à titre exceptionnel l’allocation de fin de formation (AFF) supprimée fin 2008. Elle a été remplacée par la R2F en 2011, initialement pour la seule année 2011. Le sommet social du 18 janvier 2012 a décidé de proroger le dispositif en 2012, qui est finalement maintenu pour les années à venir. 12 La formation doit être qualifiante, concerner un métier en tension et avoir été prescrite dans le cadre du projet personnalisé d’accès à l’emploi (PPAE).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 <!-- tableau id=p026-t137 pages=26 -->
 - **Titre** : Tableau 2. Dépense des entreprises, des organismes collecteurs et du Fonds paritaire de sécurisation des parcours professionnels (FPSPP) en 2013
@@ -679,7 +657,6 @@ Lecture : le taux de participation financière est le rapport entre les dépense
 En 2013, les régions ont contribué à hauteur de 4,6 milliards d’euros pour la formation professionnelle continue et l’apprentissage (hors dépenses pour leurs propres agents), soit plus que l’État. Leur financement augmente de 3,6 % par rapport à 2012 (tableau 3) : les crédits sont en hausse quel que soit le public bénéficiaire, plus fortement pour les demandeurs d’emploi (+ 5,7 %) et dans une moindre mesure pour les dispositifs ciblés sur les jeunes et pour les actifs occupés du secteur privé (respectivement +2,1 % et +1,5 %). La formation des jeunes, avec notamment l’apprentissage, reste de loin le principal domaine d’intervention des conseils régionaux mais sa part dans l’ensemble de leurs dépenses (60 %) diminue légèrement par rapport à 2012 (-1 point). L’apprentissage représente plus des deux tiers des dépenses de formation des régions en faveur des dispositifs ciblés sur les jeunes. En 2013, les crédits dédiés par les régions à l’apprentissage augmentent de 1,5 %, principalement en raison de la hausse des crédits alloués aux centres de formation des apprentis. L’indemnité forfaitaire versée aux employeurs est quasiment stable. Le nombre de stages de formation suivis par les jeunes, hors apprentissage, augmente également. La rémunération versée progresse fortement (+ 8,8 %) alors que celle des coûts pédagogiques est moins élevée (+ 0,9 %). Deuxième domaine d’intervention pour les conseils régionaux (plus d’un quart de leur dépense), les dépenses de formation à destination des demandeurs d’emploi augmentent de près de 6 % en 2013. Ce poste est à nouveau en hausse après avoir diminué pour la première fois en 2012. Il ne cessait de progresser depuis 2007, suite au transfert par l’État du financement des actions de formation des demandeurs d’emploi autrefois mises en œuvre par l’Afpa. Comme pour les dispositifs ciblés sur les jeunes, la progression des rémunérations pour les demandeurs d’emploi est nettement supérieure à celles des frais pédagogiques (respectivement + 11,2 % et + 2,9%). En effet, la part des stagiaires rémunérés par les régions parmi l’ensemble des stagiaires passe de 38 % en 2012 à 43 % en 2013. Cette hausse est en lien avec la croissance du nombre de demandeurs d’emploi en fin de droit et qui ne sont plus susceptibles de bénéficier de l’AREF pendant leur formation. Enfin, les dépenses à destination des actifs occupés, qui représentent moins de 10 % des dépenses des régions, augmentent légèrement.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 27 -->
 
 #### Tableau 3. Dépense des conseils régionaux par public bénéficiaire en 2013
 
@@ -713,7 +690,6 @@ En 2013, l’État a dépensé 4 milliards d’euros pour la formation professio
 13 Les exonérations de cotisations sociales des contrats de professionnalisation conclus au bénéfice de jeunes de moins de 26 ans avant le 31 décembre 2007 et arrivés à échéance au plus tard le 1er janvier 2010 ont été supprimées. Seuls en bénéficient, désormais, les contrats conclus avec les demandeurs d’emploi de 45 ans et plus ou les jeunes de moins de 26 ans embauchés, pour ces derniers, par des groupements d’employeurs. 14 Détenus militaires en reconversion professionnelle, demandeurs d’emploi reconnus travailleurs handicapés, résidents d’outre-mer en formation en métropole et Français de l’étranger. 15Comme les autres étudiants, ce public, appelé « post-scolaire », a payé ses frais d’inscription. Les autres « post-scolaires » qui bénéficient d’un financement spécifique versé à l’université (salariés inscrits au titre du plan de formation
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 Outre son intervention directe dans la formation continue, l’État a également transféré des crédits en direction aussi bien des entreprises16 que des régions ou encore de Pôle emploi. (tableau B, encadré 2). Tableau 4. Dépense de l’État par public bénéficiaire en 2013
 
@@ -750,7 +726,6 @@ Outre son intervention directe dans la formation continue, l’État a égalemen
 ou du Cif, demandeurs d’emploi relevant d’un dispositif d’aide…) sont pris en compte dans la dépense nationale au titre du dispositif dont ils relèvent. 16 Il s’agit de conventions de formation avec le Fonds National de l’Emploi (dotation globale déconcentrée), de la politique contractuelle de formation et de la gestion prévisionnelle des emplois et des compétences.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 29 -->
 
 #### 1.5 Recul des dépenses de formation de la fonction publique
 
@@ -778,7 +753,6 @@ En 2013, les trois fonctions publiques ont dépensé 5,6 milliards d’euros pou
 17 Y compris l’emploi non salarié. 18 Seule la dépense de fonctionnement est prise en compte pour comparer les quantités de formation afin de neutraliser les écarts de salaire entre les différentes fonctions publiques. Les frais de fonctionnement incluent la rémunération des formateurs en face à face pédagogique, l’achat de matériel, le coût des structures, les frais d'administration générale (suivi des dossiers, gestion des rémunérations), les frais d'information, de conseil ou d'ingénierie en formation. 19 Les dépenses relatives au dispositif de Développement Professionnel Continu des praticiens médicaux sont disponibles pour la première fois en 2013. Elles s’élèvent à 13 millions d’euros (dont 10 pour la rémunération des stagiaires et 3 pour les coûts pédagogiques).Elles ont été prises en compte dans le calcul de la dépense des fonctions publiques pour leurs agents.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 #### 1.6 Les dépenses de Pôle emploi et de l’Unedic sont stables
 
@@ -791,7 +765,6 @@ En 2013, dans un contexte de croissance économique modérée et de chômage él
 #### 22 Les crédits pour les AFC correspondent à des achats collectifs de formations répondant à un besoin de qualification identifié et s’adressant particulièrement à des demandeurs d’emploi de faible niveau de qualification ou de reconversion.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 31 -->
 
 #### Graphique 3. Composantes de la dépense de formation de l’Unédic (1) et de Pôle emploi
 
@@ -832,7 +805,6 @@ Fonctionnement (AFC, AFPR, POE, AIF, AFAF, accompagnement CRP/CTP/CSP)
 En 2013, tous financeurs confondus, la dépense progresse pour les dispositifs ciblés pour les jeunes (+ 3,5 %) et les actifs occupés du secteur privé (+ 0,5 %) et recule pour les demandeurs d’emploi (-0,9 %) et les agents du secteur public (-5,4%) (encadré 2, tableau 6 et graphique 4). Les fonds alloués aussi bien à l’apprentissage qu’à la professionnalisation des jeunes sont en hausse (cf. supra), après avoir diminué en 2012. Le poids de l’État (28 %) et des régions (37,4 %) dans les dépenses en faveur des dispositifs ciblés sur les jeunes, y compris l’apprentissage, sont en léger recul (respectivement -0,6 et -0,5 point) (tableau 7). La participation des entreprises (28,7 %) au financement des mesures en faveur des dispositifs ciblés sur les jeunes progresse de 0,5 point. Les actifs occupés du secteur privé sont toujours les principaux bénéficiaires des fonds de la formation professionnelle continue et de l’apprentissage (43 %). Mais le poids de la dépense des entreprises dans l’ensemble de la dépense consacrée aux actifs occupés poursuit son érosion depuis 2007, avec 82 % contre 86 % en 2007. Dans un contexte de hausse du chômage, l’effort de formation des jeunes s’accroît mais celui en faveur des demandeurs d’emploi recule légèrement, malgré les actions menées par les entreprises (via les Opca) et les administrations publiques (Agefiph, Pôle emploi...). En particulier, l’effort des entreprises en faveur des demandeurs d’emploi a en effet plus que doublé par rapport à 2009 et atteint 12 % de la dépense totale pour ce public.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 <!-- tableau id=p032-t150 pages=32 -->
 - **Titre** : Tableau 6. Dépense globale par public bénéficiaire En millions d'euros
@@ -894,7 +866,6 @@ Pour les actifs occupés du secteur privé*
 Source : Dares pour les effectifs, compte de l'éducation et États Statistiques et Financiers (ESF) pour les dépenses.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 33 -->
 
 #### Tableau 7. Dépense des financeurs finaux par public bénéficiaire, en 2013
 
@@ -917,7 +888,6 @@ Source : Dares pour les effectifs, compte de l'éducation et États Statistiques
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 ### Encadré 2
 
@@ -940,7 +910,6 @@ Source : Dares pour les effectifs, compte de l'éducation et États Statistiques
 - Les actifs occupés Les actifs occupés du secteur privé regroupent les salariés et non-salariés en emploi dans le privé. Les agents du secteur public regroupent les salariés des trois fonctions publiques (d'État, hospitalière et territoriale). La fonction publique d'État comprend les agents titulaires et non titulaires des ministères (à l’exception des enseignants chercheurs, maîtres d’internat et surveillants d’externat compte tenu de la spécificité de leur emploi) et les militaires. Les agents hospitaliers ne comprennent pas les médecins. Pour ces actifs occupés, sont également prises en compte les formations dites post-scolaires qui concernent des étudiants salariés qui reviennent à l’université après une interruption significative dans le cours de leurs études ou bien qui y accèdent pour la première fois après une expérience professionnelle.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 35 -->
 
 ## Encadré 3
 
@@ -985,7 +954,6 @@ Un transfert s’effectue entre un financeur initial, qui utilise ses propres fo
 Depuis plus de 25 ans, la décentralisation de l’apprentissage et de la formation professionnelle se met en œuvre progressivement. La loi du 7 janvier 1983 a donné aux régions la compétence générale en matière d’apprentissage et de formation professionnelle. La loi du 20 décembre 1993 leur a donné la charge de la formation professionnelle continue des jeunes. La loi du 27 février 2002 a étendu aux adultes la compétence des régions pour l’organisation des formations, à travers le plan régional de développement des formations (PRDF), et leur a transféré le versement de l’indemnité compensatrice forfaitaire aux employeurs d’apprentis. Enfin, la loi du 13 août 2004 a organisé la décentralisation de l’organisation et du financement d’une partie des stages de l’association nationale pour la formation professionnelle des adultes (Afpa), avec le transfert de la partie du programme d’activités subventionné s’adressant aux demandeurs d’emploi. Ce transfert devait intervenir avant le 1er janvier 2009, et a été anticipé au moyen d’une convention tripartite entre le conseil régional, l’État et l’Afpa dans une région au 1er janvier 2006, dans dix-sept régions au 1er janvier 2007 et dans deux régions au 1er janvier 2008. Les deux dernières régions de France métropolitaine ont attendu la date butoir (Corse et Lorraine). Après ces décentralisations, l’État intervient comme financeur initial en fournissant des moyens financiers aux régions sous forme de dotation de décentralisation ou, dans le cas de l’Afpa, sous forme de droit à compensation retenu sur la taxe intérieure de consommation sur les produits énergétiques (TICPE) (anciennement « taxe intérieure de consommation sur les produits pétroliers » ou TIPP).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 #### Les transferts de l’État vers les entreprises
 
@@ -1010,7 +978,6 @@ Depuis 1971, les entreprises de 10 salariés et plus sont assujetties à une obl
 La loi fixe des taux de contribution globaux, et relatifs aux différents dispositifs : ces taux sont des seuils ayant valeur de minimum légal, que les entreprises peuvent dépasser. On obtient le montant de la contribution minimale au plan de formation par différence entre le taux global et les taux relatifs aux autres dispositifs. Ces fonds, destinés aux jeunes et aux salariés du privé, sont mutualisés par les organismes paritaires collecteurs agréés (Opca). Les Opca sont des institutions paritaires agréées par l’État pour recevoir les fonds des entreprises et éventuellement être leur intermédiaire pour des actions relevant du plan de formation, du congé individuel de formation ou de la professionnalisation. La mutualisation est obligatoire pour l’ensemble des contributions, à l’exception du plan de formation des entreprises de 10 salariés ou plus. Les entreprises de 10 salariés ou plus peuvent en effet déduire certaines dépenses directes de formation de leur obligation au titre du plan de formation. Certains accords de branche fixent cependant un taux minimum à verser aux Opca, mais celui-ci ne peut concerner l’ensemble de l’obligation. Lorsque l’entreprise a cotisé auprès d’un organisme collecteur, ce dernier peut payer directement le prestataire de formation ou rembourser à l’entreprise les montants que celle-ci a versés au prestataire. Dans la présente étude, les dépenses des Opca sont comptabilisées comme une dépense des entreprises. Suite à la loi du 24 novembre 2009 relative à l’orientation et à la formation professionnelle tout au long de la vie, les entreprises sont tenues de verser au fonds paritaire de sécurisation des parcours professionnels (FPSPP) qui s’est substitué au fonds unique de péréquation (Fup) et dont les modalités de fonctionnement et d’intervention sont fixées par le décret n°2010-155 en date du 19 février 2010, une contribution correspondant à un pourcentage de la participation des entreprises aux Opca. Il s’agit de financer des actions visant à la qualification (ou la requalification) des salariés et des demandeurs d’emploi dont les faibles qualifications ou les carences en compétences fragilisent leur maintien dans l’emploi ou leur réinsertion professionnelle. Le FPSPP doit recevoir, selon la loi, un prélèvement sur l’ensemble des sommes dues au titre de l’obligation légale de formation, dont le taux est fixé annuellement entre 5 % et 13 %. Le taux est fixé annuellement par arrêté ministériel, sur proposition des organisations représentatives d’employeurs et de salariés au niveau national et (1) La loi du 5 mars 2014 a modifié ce système, supprimé l’obligation de financement au titre du plan de formation pour les entreprises de 300 salariés et plus et modifié les contributions pour les entreprises de 10 salariés et plus.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 La dépense nationale pour la formation professionnelle continue et l’apprentissage Formation professionnelle 37 -->
 
 interprofessionnel. Pour le versement 2014 (sur la participation 2013), l’arrêté du 31 décembre 2013 fixe le pourcentage de reversement au fonds paritaire de sécurisation des parcours professionnels à 13 %, comme pour le versement 2013. Il était de 10 % pour lceux de 2012 et 2011 et de 13 % pour celui de 2010. Les 13 % s’appliquent à l’ensemble de l’obligation de financement. Ils sont prélevés sur les sommes déjà collectées. Comme les sommes versées pour la professionnalisation et le Cif transitent nécessairement par un Opca, ce sont ces derniers qui reversent directement au FPSPP. En revanche, les sommes versées pour le plan de formation (0,9 %) n’étant pas nécessairement « mutualisées » via un Opca, le versement au bénéfice du FPSPP doit figurer dans la déclaration 24-83 sur la participation des employeurs d’au moins 10 salariés au développement de la formation professionnelle continue.
 
@@ -1035,7 +1002,6 @@ Le fonds social européen (FSE) intervient en complément de financements nation
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Formation professionnelle La dépense nationale pour la formation professionnelle continue et l’apprentissage PLF 2016 -->
 
 #### Encadré 4
 
@@ -1052,14 +1018,12 @@ Le fonds social européen (FSE) intervient en complément de financements nation
 A la suite de l’actualisation d’un certain nombre de données - certaines dépenses ont été réévaluées à l'aide des données définitives ou recalculées - et de la non-prise en compte des dépenses d’accompagnement, d’insertion et d’orientation (estimées à 340 millions d’euros en 2012), la dépense globale a été révisée par rapport à la publication précédente. Au total, la dépense de l’année 2012 est révisée à la baisse de 1,3 % (31 328 M€ au lieu de 31 749 M€ précédemment).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 39 -->
 
 # TROISIÈME PARTIE
 
 ## Les financeurs de la formation professionnelle
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### 1. Le financement des Régions
 
@@ -1084,7 +1048,6 @@ Dépenses des Régions consacrées à la formation professionnelle, à l'apprent
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 41 -->
 
 () Pour la Martinique, les dépenses pour l’apprentissage et celles pour les formations sanitaires et sociales sont incomplètes.
 
@@ -1108,7 +1071,6 @@ Les dépenses de formation professionnelle continue constituent en 2014 le poste
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p042-t137 pages=42 -->
 - **Titre** : Structure des dépenses de la formation professionnelle par Région en 2014 (en %)
@@ -1126,7 +1088,6 @@ Les dépenses de formation professionnelle continue constituent en 2014 le poste
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 43 -->
 
 #### 1.1.2. Les dépenses des Régions pour la formation professionnelle continue
 
@@ -1171,7 +1132,6 @@ La plus grande partie des financements destinés aux stages pour les personnes s
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### 1.1.3. Les dépenses des Régions pour l’apprentissage
 
@@ -1192,7 +1152,6 @@ En 2014, 60,6 % des dépenses des Régions pour l’apprentissage sont des dépe
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 45 -->
 
 #### 1.1.4. Les dépenses des Régions pour les établissements sanitaires, sociaux et artistiques
 
@@ -1210,7 +1169,6 @@ En 2014, 78,6 % des dépenses pour les établissements de formations sanitaires,
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### 1.2. Les contrats d’objectifs et de moyens (COM) - Apprentissage
 
@@ -1231,7 +1189,6 @@ Le taux de participation financière23 des entreprises de 10 salariés et plus �
 [^23]: 23 Le taux de participation financière (TPF) correspond aux dépenses déductibles : dépenses internes, dépenses externes (conventions avec des organismes), rémunérations des stagiaires et versements aux OPCA ; le tout rapporté à la masse salariale.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 47 -->
 
 <!-- tableau id=p047-t205 pages=47 -->
 |  | 2009 | 2010 | 2011 | 2012 | 2013 (provisoire) |
@@ -1269,14 +1226,12 @@ Depuis 1974 on observe nettement quatre grandes périodes quant aux évolutions 
 [^24]: 24 Les données provisoires 2013 sont redressées sur la base de données issues de CLAP (connaissance locale de l’appareil productif) de l’année 2012. En conséquence, elles ne prennent qu’imparfaitement les variations dues à la conjoncture de l’année 2012.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 - depuis 2004, consécutivement à l’accord national interprofessionnel de 2003 et à la loi de 2004 sur la formation tout au long de la vie, la baisse du taux de participation financière s’interrompt au profit d’une stabilisation. Le taux d’accès, quant à lui, reprend une croissance lente et régulière jusqu’à se stabiliser autour de 42 % de salariés formés depuis 2008. Le nombre d’heures de formation par salarié suit une même progression quelque peu atténuée par des durées de formations en baisse d’une heure sur la période.
 
 Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de redressement qui prend mieux en compte les petites entreprises et augmente leur poids. Cela a pour effet de rectifier le taux de participation financière moyen à la baisse, puisque, leur taux de participation est moindre que celui des plus grandes entreprises, tandis que les montants en valeur absolue sont mieux évalués. 2013 : chiffres provisoires La nature des dépenses En 2013, la hausse du volume des dépenses transitant par les OPCA se poursuit. Les versements aux OPCA augmentent ainsi de 3,7 % en euros courants par rapport à 2012 après une hausse de 4,1 % entre 2011 et 2012. Constituant désormais la moitié de la dépense globale, la part qu’ils représentent est en augmentation. Plus les entreprises sont de petites tailles, plus cette part est importante. Elle correspond ainsi à 80,9 % des dépenses des entreprises de 10 à 49, pour ne représenter que 39,4 % de celles des entreprises de 250 salariés et plus. Au caractère plus externalisé de la fonction formation dans les petites entreprises s’ajoute un effet le volume des dépenses, qui est beaucoup plus près du seuil minimal pour les petites entreprises. Le poids important des versements aux OPCA pour les petites entreprises (dont certaines ne sont d’ailleurs pas formatrices) traduit ainsi le caractère libératoire de ces versements. La part consacrée à la rémunération des stagiaires reste un poste important représentant 23,0 % de la dépense. En revanche le niveau très bas du montant des allocations de formation traduit la faiblesse du nombre de formations se déroulant hors temps de travail.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 49 -->
 
 <!-- tableau id=p049-t147 pages=49 -->
 - **Titre** : Répartition des dépenses déductibles en 2012 et 2013 (en millions euros)
@@ -1302,7 +1257,6 @@ Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de
 (2)Allocation versée aux salariés dans le cadre de formations hors temps de travail.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### La participation selon la taille des entreprises
 
@@ -1311,7 +1265,6 @@ Le poids des très grandes entreprises a un fort impact sur les données d’ens
 Source : Exploitation des déclarations fiscales des employeurs n°24-83, Céreq. 2013: chiffres provisoires
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 51 -->
 
 <!-- tableau id=p051-t159 pages=51 -->
 - **Titre** : Données générales selon la taille de l’entreprise
@@ -1332,7 +1285,6 @@ Source : Exploitation des déclarations fiscales des employeurs n°24-83, Céreq
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p052-t137 pages=52 -->
 - **Titre** : Données selon le secteur d’activité (Na 38), entreprises de plus de 10 salariés
@@ -1381,7 +1333,6 @@ Source : Exploitation des déclarations fiscales des employeurs n°24-83, Céreq
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 53 -->
 
 #### 2.2. L’activité des organismes collecteurs paritaires agréés et des instances de régulation
 
@@ -1433,7 +1384,6 @@ CIF CDD
 Données provisoires 2014- Source DGEFP-SDPFC
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p054-t157 pages=54 -->
 - **Titre** : Le tableau ci-après reprend les principaux chiffres clés des activités exposés par les OPCA au titre de l’exercice 2014. Activité 2014 des organismes collecteurs paritaires agréés (source : ESF 2014)
@@ -1455,7 +1405,6 @@ Données provisoires 2014- Source DGEFP-SDPFC
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 55 -->
 
 Données provisoires 2014. *En italique : progression 2013-2014 Au total : 45 organismes agréés comptabilisent une collecte de 6 992 M€ (+1,5 %) en 2013.
 
@@ -1478,7 +1427,6 @@ En 2014, les 18 organismes nationaux professionnels et 2 organismes nationaux in
 Données provisoires 2014- Source DGEFP-SDPFC
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 L’évolution de l’activité Jusqu’en 2011, les contributions des entreprises de 10 salariés et plus étaient mutualisées au sein d’une section unique. Cette section a été scindée en deux à compter du 1er janvier 2012. Seules les trois dernières années peuvent être comparées. En millions €
 
@@ -1499,7 +1447,6 @@ Depuis le 1er janvier 2012, 20 organismes collecteurs paritaires agréés perço
 En 2014, les 18 organismes nationaux professionnels et 2 organismes nationaux interbranches interprofessionnels f ont collecté près de 881 millions d’euros (cf. tableau détaillé en partie annexe). Cette collecte provient des quelques 132 000 entreprises qui ont effectué un versement au titre du plan de formation auprès d’un Opca. Les entreprises versantes emploient près de 2,8 millions de salariés. La contribution moyenne s’établit autour de 6 686 €.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 57 -->
 
 L’évolution de l’activité
 
@@ -1522,7 +1469,6 @@ Données provisoires 2014- Source DGEFP-SDPFC,
 Les employeurs occupant moins de dix salariés ont l’obligation de verser une contribution minimum de 0,55 % du montant des salaires payés au cours de l'année civile à un Opca – et un seul – parmi les 20 organismes agréés à cet effet. La collecte En 2014, le montant de la collecte s’établit à 477 millions d’euros. Le nombre d’entreprises ayant effectué un versement libératoire au titre du plan de formation auprès d'un Opca se situe autour de 1,2 million. Ces entreprises emploient plus de 6,6 millions de salariés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 L’évolution de l’activité La contribution moyenne était de 394 € en 2012, 378 € en 2013 et 377 € en 2014. Entre 2011 et 2013 les fonds collectés augmentent de 12,6 %, tandis que le coût des actions financées progresse de 11,8 %, notamment  avec l’instauration de la contribution obligatoire à verser au Fond paritaire de sécurisation des parcours professionnels depuis 2012.
 
@@ -1545,7 +1491,6 @@ Données provisoires 2014- Source DGEFP-SDPFC, 2.2.4 L’activité des Opca agr�
 - 18 organismes nationaux professionnels, - 2 organismes nationaux inter-branches, interprofessionnels, (AGEFOS-PME et OPCALIA) Les fonds ainsi collectés auprès des entreprises sont mutualisés et destinés à financer, selon les priorités définies par les accords de branches, des contrats et périodes de professionnalisation, des actions de formation réalisées dans le cadre du droit individuel à la formation, la formation des tuteurs, les dépenses liées à l’exercice de la fonction tutorale, les dépenses de fonctionnement des CFA et des observatoires prospectifs des métiers et des qualifications ainsi que des actions de professionnalisation pour demandeurs d’emploi. La collecte En 2014, les entreprises cotisantes sont constituées à plus de 95 % d’entreprises de moins de 50 salariés qui emploient 36 % des effectifs et contribuent à hauteur de 19,6 % du montant de la collecte des Opca. Le montant de la collecte comptabilisée 2014 (+0,6 %) s’élève à 2,084 Mds €.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 59 -->
 
 L’évolution de l’activité Dans un contexte économique difficile, la collecte professionnalisation augmente de 0,6% entre 2013 et 2014, après 4,5% entre 2011 et 2012 et 0,6% entre 2012 et 2013. Le montant des formations financées confirme la tendance observée depuis 2010 en marquant une hausse significative. Le niveau des dépenses de formation de 2008 a été dépassé pour la première fois ces dernières années. Les dépenses qui augmentent le plus concernent les contrats de professionnalisation et les actions de formation financées pour des demandeurs d’emploi. Les formations pour demandeurs d’emploi, tels que les préparations opérationnelles à l’emploi et autres accompagnements représentent 13% des dépenses de formation sur 2014. En millions €
 
@@ -1565,7 +1510,6 @@ L’évolution de l’activité Dans un contexte économique difficile, la colle
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### 2.2.5 L’activité des Opca agréés au titre du CIF CDI
 
@@ -1591,7 +1535,6 @@ Données provisoires 2014- Source DGEFP-SDPFC
 Les OPACIF collectent la contribution due par les entreprises employant des salariés titulaires d’un contrat de travail à durée déterminée, quelle que soit leur taille, et calculée sur la base de 1 % de la masse annuelle des salaires des titulaires de CDD. Ces fonds sont destinés au financement du congé individuel de formation, de bilan de compétences et de validation des acquis de l'expérience et des actions de formation réalisées dans le cadre du droit individuel à la formation de salariés ou d’anciens titulaires de CDD. Les données des FONGECIF de Franche Comté, Guyane, Guadeloupe et Martinique n’ont pas été communiquées et ne sont donc pas intégrées aux données nationales. La collecte 434 000 entreprises ou établissements ont effectué un versement libératoire au titre du CIF-CDD auprès d'un OPACIF. La collecte assise sur la masse salariale 2014 et comptabilisée au 31/12/2014 (cf. tableau détaillé en annexe) est de 235 M€ soit une hausse de +2,5 % par rapport à 2013. La contribution moyenne est évaluée à 543 €.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 61 -->
 
 L’évolution de l’activité Si les fonds collectés sont en constante augmentation, 2014 est la première année qui enregistre une légère baisse de niveau des dépenses concernant les actions financées (cf. tableau détaillé en annexe). En millions €
 
@@ -1621,7 +1564,6 @@ Les modalités de fonctionnement du FPSPP sont encadrées par les articles R.633
 - le service dématérialisé d’information et d’orientation prévu par l’article L.6111-4 du code du travail.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 ###### 1.2.- les principales évolutions des missions du FPSPP issues de la loi du 5 mars 2014
 
@@ -1642,7 +1584,6 @@ L’affectation des ressources du FPSPP est déterminée par un accord conclu en
 [^25]: 25 Signée le 26 février 2015
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 63 -->
 
 ###### 3 – l’activité du FPSPP pendant les exercices 2012 à 2015
 
@@ -1665,7 +1606,6 @@ Conformément à l’accord national interprofessionnel en date du 7 avril 2011 
 [^26]: 26 Au 22 juin 2015
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 3.3.3 – les affectations résultant de l’application de la loi du 5 mars 2014
 
@@ -1696,7 +1636,6 @@ Le FONGEFOR a pour objet :
 - et de l'attribuer à chacune des organisations.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 65 -->
 
 En effet, ces organisations contribuent collectivement, au niveau national et interprofessionnel, au développement de la formation professionnelle continue, notamment par leur participation  à l'élaboration et à la mise en place du dispositif interprofessionnel concernant l'emploi et la formation professionnelle, et l’évaluation des conséquences des actions interprofessionnelles sur l'insertion, l'adaptation et la promotion des salariés et leur participation aux instances interprofessionnelles de coordination.
 
@@ -1726,7 +1665,6 @@ Instituée en 1925, la taxe d’apprentissage a pour objet le financement des pr
 La loi n° 2002-73 du 17 janvier 2002 de modernisation sociale a comporté un important volet portant réforme du financement de l’apprentissage en visant notamment à introduire plus de transparence dans la collecte. L’article 150 de la loi précitée a rénové le régime juridique de la collecte de la taxe d’apprentissage en définissant les conditions d’habilitation des organismes collecteurs. L’appareil et le dispositif de collecte et de répartition de la taxe d’apprentissage en vigueur avant la réforme présentaient un certain nombre d’insuffisances structurelles : un nombre de collecteurs important, des circuits financiers de collecte et de répartition opaques, une gestion des ressources de toutes natures des CFA et sections d’apprentissage non optimale. La rénovation du régime juridique de la collecte a conduit à une réduction significative du nombre d’organismes autorisés à collecter. La réforme vise ainsi une simplification de l’appareil de collecte, la mise en place de mesures de nature à améliorer la transparence du système (date de mise à disposition des fonds aux établissements bénéficiaires, frais de collecte et de gestion) et une meilleure allocation des ressources dont dispose l’apprentissage.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 L’année de collecte 2014 exposée dans le présent document constitue la dixième année d’exercice du nouvel appareil de collecte. Le nombre d’organismes collecteurs est de 144. Dans ce cadre, une grande partie de l’appareil de collecte résultant de l’ancienne réglementation (organismes consulaires départementaux, organismes agréés par les préfets de département) a disparu au 28 février 2003 en matière de collecte au 30 juin 2003 pour celles liées à la répartition..
 
@@ -1739,7 +1677,6 @@ Les données statistiques présentées ci-après relatives à la campagne de col
 Au titre des salaires versés en 2013, il résulte de l’exploitation des états communiqués par les OCTA que 129 organismes ont collecté 1 988,62  millions d’euros. La collecte moyenne d’un organisme s’établit à 15,42 millions d’euros. La moyenne de collecte des OCTA régionaux s’établit à 11,53 millions d’euros, tandis que celle des OCTA nationaux est de l’ordre de 21,97 millions d’euros. Cet indicateur ne doit pas cacher les fortes disparités qui existent dans le volume de collecte des OCTA. Les OCTA régionaux qui constituent 62,79% de l’appareil de collecte captent 46,97% des fonds ; pour leur part, les OCTA nationaux, qui représentent 37,21% des OCTA, réalisent 53,03% de la collecte totale. Les OCTA d’Ile-de-France, qui constituent 3,9%de l’appareil de collecte, concentrent 20,55% de la collecte totale.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 67 -->
 
 ##### Collecte 2014 de la taxe d’apprentissage assise sur les salaires 2013
 
@@ -1782,7 +1719,6 @@ Au titre des salaires versés en 2013, il résulte de l’exploitation des état
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 Sur le montant total collecté de 1988,62 millions d’euros, 59,71% des fonds relèvent du “quota” et 40,29 % du “hors-quota”. Il est ici rappelé que les versements des entreprises peuvent être partiels au regard des modalités d’acquittement de la taxe d’apprentissage par les employeurs, un versement d’une part résiduelle de la taxe d’apprentissage au Trésor Public pouvant intervenir. Il en résulte qu’il ne peut être constaté une parfaite corrélation entre les pourcentages précités et la fraction de la taxe réservée à l’apprentissage (57%) ainsi que celle restant due au-delà de ladite fraction (43%). Sur le montant total des fonds collectés, 14,17% des fonds n’ont pas fait l’objet de vœux d’affectation de la part des entreprises versantes. Ce pourcentage est minoré lorsque sont examinées les données statistiques se rapportant aux seuls collecteurs régionaux : il s’établit à 13,23%. A contrario, il est constaté que les fonds disponibles auprès des OCTA nationaux représentent 15% de leur collecte.
 
@@ -1827,7 +1763,6 @@ Sur le montant total collecté de 1988,62 millions d’euros, 59,71% des fonds r
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 69 -->
 
 ##### Ventilation du « Hors Quota » au titre de la collecte 2014 de la taxe d’apprentissage
 
@@ -1872,7 +1807,6 @@ En
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 ##### La répartition
 
@@ -1919,7 +1853,6 @@ Le montant des fonds répartis au titre du “quota” et du “hors-quota” s�
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 71 -->
 
 ##### Ventilation du « Hors Quota » au titre de la répartition par les OCTA de la taxe d’apprentissage 2014
 
@@ -1962,7 +1895,6 @@ Le montant des fonds répartis au titre du “quota” et du “hors-quota” s�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### 2.4. L’Unédic
 
@@ -1993,7 +1925,6 @@ La formation statutaire des agents de l'État regroupe la formation obligatoire 
 [^27]: 27 Avant 2008, les formations obligatoires prévues par le statut étaient auparavant incluses dans la catégorie « formation continue ». Il est donc malaisé de comparer les formations initiale et statutaire ainsi que les formations continue et professionnelle dans la mesure où l’enquête Formation auprès des ministères ne permet pas de chiffrer séparément les formations obligatoires prévues par le statut.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 73 -->
 
 <!-- tableau id=p073-t150 pages=73 -->
 - **Titre** : Évolution des dépenses de formation statutaire et professionnelle entre 2012 et 2013 (en millions d'euros)
@@ -2066,7 +1997,6 @@ La formation statutaire des agents de l'État regroupe la formation obligatoire 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 #### 3.2. Les agents territoriaux
 
@@ -2081,7 +2011,6 @@ Au 31 décembre 2012, la fonction publique territoriale compte 1 842 300 agents 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 75 -->
 
 Le conseil d’administration du 5 novembre 2014 a assoupli de manière significative la participation financière des collectivités avec une baisse de l'ordre de 7 M€ des recettes liées aux activités payantes (sur un total de 28 M€). C’est un acte de solidarité que réalise ainsi le CNFPT à l’égard des collectivités dans l’effort financier inédit qui leur est aujourd’hui demandé. L’établissement est en capacité de réinvestir ces marges dans son effort financier pour la formation des agents territoriaux, son cœur de métier. •En 2013, l’activité payante du CNFPT se concentre à 80 % sur 4 secteurs :
 
@@ -2102,14 +2031,12 @@ La formation continue des agents titulaires et non titulaires de la fonction pub
 - la Validation des Acquis de l’Expérience (VAE). L’enveloppe du Congé de Formation Professionnelle (CFP) d’un montant de 0,20 % de la masse salariale donne la possibilité aux agents hospitaliers de suivre des actions de formation à leur initiative (reconversion, réalisation d’un projet individuel…) et en sollicitant auprès de leur employeur un congé de formation professionnelle. Cette enveloppe peut également financer des actions de formation permettant de réaliser un bilan de compétences (BC) ou une validation des acquis de l’expérience (VAE). Depuis 2007, une nouvelle contribution des établissements au Fonds Mutualisé de financement des Études relatives à la Promotion professionnelle a été instaurée pour financer la promotion professionnelle des personnels hospitaliers, dont le taux a été fixé à 0,20 % de la masse salariale en 2007, 0,40 % en 2008 et pour finir, 0,60 % en 2009. L’Association Nationale pour la Formation permanente du personnel Hospitalier (ANFH) se consacre à la formation continue des agents depuis 1974. Fondée sur des valeurs de paritarisme et consacrée organisme paritaire collecteur agrée (OPCA) par le ministère depuis 2007, elle a acquis une place incontournable dans le paysage hospitalier par les divers services qu’elle rend à l’ensemble des établissements relevant de la fonction publique hospitalière (FPH). En 2014, l’ensemble des établissements FPH versent donc de manière obligatoire à l’ANFH : - 0.2% de leur masse salariale pour le financement du congé de formation professionnelle, du bilan de compétences et de la validation des acquis de l’expérience - 0.6% de leur masse salariale pour le financement des études promotionnelles Sont concernés par ces cotisations obligatoires, 2436 établissements et plus d’un million d’agents. En 2014, les établissements FPH versent de manière volontaire à l’ANFH : - 2.1% de leur masse salariale pour le financement de leur plan de formation. L’ANFH compte 2331 établissements adhérents au 2,1% pour 2436 cotisants, soit 95.7% des établissements de la FPH. Selon le rapport d’activité 2014 de l’ANFH : La collecte volontaire du plan de formation de 2,1 % de la masse salariale s’élève à plus de 531 555 K€ et a permis le financement de plus de 1 004 000 départs en formation. Les dépenses relevant des deux cotisations obligatoires, le CFP et le FMEP, s’élèvent, pour la première à près de 57 341K€ et pour la seconde à près de 172 018 K€. De plus, la mobilisation de financements complémentaires constitue un levier important pour développer les prestations en direction des établissements adhérents et de la formation de leurs agents. 17 459 K€ ont ainsi été mobilisés de façon complémentaire par l’ANFH en 2014 :
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 -dans le cadre de la convention de partenariat entre l’ANFH et le fonds pour l’insertion des personnes handicapées (4 471K€ ont été mobilisés) ; - dans le cadre d’une convention avec la CNSA concernant les professionnels prenant en charge les personnes âgées ou handicapées (4 420K€); - dans le cadre d’un partenariat avec le ministère de la santé et des affaires sociales pour soutenir la formation
 
 des jeunes recrutés en emploi d’avenir dans les établissements sanitaires , médico-sociaux et sociaux publics , 11,7M€ ont été délégués à l’ANFH) ; - dans le cadre de projets financés par le Fonds social européen (1388 K€ de fonds européens). En 2014, les financements collectés par l’ANFH et les financements mobilisés auprès de partenaires (CNSA…) ont également permis la prise en charge de 18 202 études promotionnelles (nombre d’études en cours de financement durant l’année). Par ailleurs, l’OPCA ANFH est entré depuis janvier 2013 dans le dispositif du développement professionnel continu (DPC) des professionnels de santé prévu par l’article 59 de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires. Ce dispositif vise d’une part les professionnels de santé paramédicaux (y compris les sages-femmes), d’autre part les professionnels médicaux intervenant dans les établissements publics de santé. S’agissant du DPC des personnels paramédicaux, agents relevant de la fonction publique hospitalière, les actions sont financées au titre de l’enveloppe plan de formation préexistante. En 2014, 240 263 départs en formation sont comptabilisés dans le cadre du DPC non médical. S’agissant du DPC des personnels médicaux (médecins, chirurgiens-dentistes et pharmaciens), il est important de souligner que les centres hospitaliers universitaires et autres établissements publics de santé doivent consacrer respectivement 0.50% et 0.75% du montant des rémunérations des professionnels concernés. Les établissements adhérant à l’ANFH pour ce fonds doivent verser cette cotisation en tout ou partie pour bénéficier de la contribution sur le chiffre d’affaire de l’industrie pharmaceutique. En 2014, l’ANFH compte 605 établissements publics de santé adhérents au DPC médical pour une collecte de 20 331 K€, ce qui a permis de financer plus de 29 000 départs pris en charge au titre de l’agrément du DPC médical (+ 57% des départs par rapport à 2013). 4. Les financements européens
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 77 -->
 
 4.1 Le Fonds social européen (FSE) et ses objectifs structurels 4.2 Les programmes européens 4.3 Niveau d’exécution des programmes communautaires au 31/12/2014 1) Eléments principaux de contexte : Le Fonds social européen, principal levier financier de l’Union européenne pour la promotion de l’emploi, soutient la mise en œuvre de la Stratégie Européenne pour l’Emploi (SEE).  L’année 2014 est marquée par la coexistence de deux programmations : 2007-2013 et 2014-2020. 2) Chiffres clés : Pour 2007-2013 la France bénéficie d’une enveloppe de 5 494 Mds €. Pour 2014-2020 6 Mds d’€ sont prévus auxquels s’ajoutent 216 M€ d’IEJ. 3) Evolution notable : La programmation FSE 2014-2020 est gérée pour 35% des crédits par les conseils régionaux ; les conseils départementaux sont chefs de file sur l’inclusion ; le pilotage est basé sur les résultats et la performance ; la gestion des crédits européens s’opère par voie dématérialisée.
 
@@ -2122,7 +2049,6 @@ Les paiements européens au titre du FSE en France s’élèvent en 2014 à 849,
 - Les programmes européens pour la période 2007- 2013 Pour la période 2007-2013, la France bénéficie d’un montant total de fonds structurels de 13,4 milliards d’euros. Le FSE intervient sur les programmes Convergence et Compétitivité régionale et Emploi (CRE). Le montant du FSE alloué à la France s’élève à 5 494 Mds € après abondement.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p078-t189 pages=78 -->
 - **Titre** : • Convergence Les régions bénéficiaires en France de cet objectif sont la Réunion, la Guadeloupe, la Guyane et la Martinique. Le montant du FSE 2007-2013 par région est le suivant :
@@ -2154,7 +2080,6 @@ Axe 1 : Adaptation des travailleurs et des entreprises aux mutations économique
 - Les programmes européens pour la période 2014- 2020 Pour la période 2014-2020, la France bénéficie d’un montant total de fonds structurels de 16 milliards d’euros. Sur ce total, les financements FSE alloués à la France s’élèvent à 5,995 milliards d’euros répartis entre 32 programmes opérationnels. Sur ce montant, 1,927 Milliards d’euros relèvent des PO FEDER-FSE pour lesquels les conseils régionaux sont autorités de gestion (au sens de l’article 125 du règlement (UE) n°1303/2013).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 79 -->
 
 L’État gère un montant de 4,068 milliards d’euros mis en œuvre au travers :
 
@@ -2177,7 +2102,6 @@ L’État gère un montant de 4,068 milliards d’euros mis en œuvre au travers
 Le montant des dépenses FSE programmées au titre de Compétitivité régionale et emploi s’élève au 31 décembre 2014 à 4,6 milliards d’euros, soit 100 % de l’enveloppe globale. Sur ce montant, 3 803 millions d’euros de crédits FSE ont été déclarées à la Commission européenne au 31.12.2014, soit 83% de la maquette totale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 Le montant FSE programmé au 31/12/2014 au titre des programmes opérationnels Convergence s’élève à 1,070 M€ millions d’euros, soit 117 % de la dotation agréée. Les sous-réalisations qui seront constatées lors des contrôles de service fait permettront de limiter ce taux 100%. 640 millions d’euros de crédits FSE ont été déclarés, soit un taux de 70% de la dotation globale. Sur la période 2007-2013 les crédits du programme FSE Compétitivité régionale et emploi contribuent au financement de la formation professionnelle. Les dotations FSE allouées sur l’ensemble de cette programmation à quelques grands opérateurs de la formation professionnelle sont les suivantes :
 
@@ -2201,7 +2125,6 @@ Le montant FSE programmé au 31/12/2014 au titre des programmes opérationnels C
 Erasmus+ est le nouveau programme 2014-2020 de l’Union européenne en matière d’éducation, de formation et de jeunesse. Appuyant et complétant l'action des États membres, il vise à favoriser, dans le respect du principe de subsidiarité, les échanges, la coopération et la mobilité entre les systèmes d'éducation et de formation au sein de l’Union Européenne. Ce programme a pour objectif d’aider les citoyens d’Europe à acquérir de nouvelles compétences, connaissances et qualifications professionnelles et tend à favoriser la construction d’un marché du travail européen. Il aide et soutient également les innovations et les améliorations apportées aux systèmes de formation et d’enseignement professionnels afin de les rendre plus attrayants. Erasmus+ est doté de 14,7 milliards d’euros à l’échelle européenne sur 7 ans, soit une augmentation de 40% par rapport à la période précédente, avec une répartition annuelle des crédits prévoyant une forte montée en puissance à compter de 2016. Pour la France, l’agence Europe Erasmus France / Éducation Formation, située à Bordeaux, gère les actions de ce programme. Les crédits s’élèvent à 135 millions d’euros en 2015. La génération de programmes 2014/2020 prévoit, pour son volet Éducation et Formation, des actions par public et par niveau de diplôme : l’enseignement supérieur (niveaux I, II et III), la formation professionnelle (niveau IV et V ainsi que les stagiaires de la formation professionnelle), l’enseignement scolaire et l’éducation des adultes. Les publics concernés par la formation professionnelle sont donc pris en compte au sein des trois secteurs : Formation professionnelle et Éducation des adultes essentiellement, ainsi qu’Enseignement supérieur dans une moindre mesure. En 2014 plus de 25 000 stages en entreprises de quelques semaines à plusieurs mois pour des élèves de lycées professionnels, des apprentis, des étudiants et des jeunes demandeurs d’emploi ont pu être financés. Erasmus+ permet de financer deux principaux types de projets pour tous les secteurs et publics :
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2016 Les financeurs de la formation professionnelle Formation professionnelle 81 -->
 
 -des projets de mobilité (action-clé 1) permettant d’accorder des bourses de mobilité ; - les projets de partenariats stratégiques (action-clé 2) qui permettent un échange de pratiques et une
 
@@ -2220,7 +2143,6 @@ Dans le cadre de ce programme, sont également élaborés des outils favorisant 
 -EPALE, plate-forme collaborative d’enseignants, chercheurs, formateurs, décideurs … qui contribue à améliorer la qualité des offres de formation des adultes en Europe.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Formation professionnelle Les financeurs de la formation professionnelle PLF 2016 -->
 
 Résultats de l’année 2015 pour le les projets de l’Enseignement et de la Formation Professionnels 1 - Projets de mobilité (Action-clé 1)
 
@@ -2259,14 +2181,12 @@ Résultats de l’année 2015 pour le les projets de l’Éducation des adultes 
 GIP Erasmus + à Bordeaux
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 83 -->
 
 # QUATRIÈME PARTIE
 
 ## Les interventions en matière de formation professionnelle
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### 1. Les dispositifs
 
@@ -2299,7 +2219,6 @@ Les petites entreprises de moins de 5 salariés ont signé 37 % des nouveaux con
 Dans le secteur public, l’apprentissage poursuit sa baisse (-4%). Les collectivités territoriales y totalisent 68 % des nouveaux contrats. Le niveau de formation préparé y reste plus élevé que dans le secteur privé : près d’un apprenti sur quatre du secteur public prépare un diplôme ou titre de l’enseignement supérieur. Les femmes sont davantage représentées que dans le secteur marchand (46% des entrées).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 85 -->
 
 ##### Les bénéficiaires des nouveaux contrats d'apprentissage
 
@@ -2353,7 +2272,6 @@ Champ : France entière.
 Source : Dares, base de données issue du système Ari@ne de gestion informatisée des contrats d'apprentissage.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p086-t155 pages=86 -->
 - **Titre** : Les employeurs utilisateurs des contrats d'apprentissage (1)
@@ -2390,7 +2308,6 @@ Le contrat de professionnalisation est très majoritairement occupé par des jeu
 Avec 80 % des nouvelles embauches en  2014, le secteur tertiaire est toujours le principal utilisateur du contrat de professionnalisation. En 2014, un tiers des contrats de professionnalisation sont signés dans des entreprises de plus de 250 salariés et 70 % des contrats préparent à une certification enregistrée au Répertoire National des Certifications Professionnelles (RNCP).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 87 -->
 
 ## Nouveaux contrats de professionnalisation
 
@@ -2427,7 +2344,6 @@ total jeune adulte
 *rupture de série due au changement de mode de comptage des nouveaux contrats enregistrés. Champs : France entière. Source : Dares – base de données issu du système Extrapro de gestion informatisée des contrats de professionnalisation, remontées OPCA.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p088-t114 pages=88 -->
 | Tableau : Les bénéficiaires de contrats de professionnalisation | Tableau : Les bénéficiaires de contrats de professionnalisation › 2013 › T o tal | Tableau : Les bénéficiaires de contrats de professionnalisation › 2013 › dont jeunes de moins de 26 ans | 2014 › T o tal | 2014 › dont jeunes de moins de 26 ans | Evolution du total (en %) › 2013/2014 › T o tal | Evolution du total (en %) › 2013/2014 › do nt jeunes de mo ins de 26 ans |
@@ -2474,7 +2390,6 @@ total jeune adulte
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 89 -->
 
 <!-- tableau id=p089-t114 pages=89 -->
 | Tableau : Les employeurs utlisateurs des contrats de professionnalisation | Tableau : Les employeurs utlisateurs des contrats de professionnalisation › 2013 › T o tal | Tableau : Les employeurs utlisateurs des contrats de professionnalisation › 2013 › dont jeunes de moins de 26 ans | 2014 › T o tal | 2014 › dont jeunes de moins de 26 ans | Evolution du total (en %) › 2013/2014 › T o tal | Evolution du total (en %) › 2013/2014 › do nt jeunes de mo ins de 26 ans |
@@ -2518,7 +2433,6 @@ total jeune adulte
 Pour les contrats d’apprentissage, le décompte des nouveaux contrats enregistrés s’appuie sur les remontées mensuelles en provenance d’unités territoriales des Direccte  tandis que l’analyse statistique s’appuie sur  la base issue du système de gestion informatisé des contrats Ari@ne. En 2014, la base Ari@ne couvre 95% des contrats remontés par les unités territoriales. Pour les contrats de professionnalisation, le décompte des nouveaux contrats enregistrés s’appuie jusqu’en 2008 sur le décompte des flux des nouveaux contrats enregistrés par les services déconcentrés de l’État et sur l'exploitation partielle des conventions d'embauche. À partir de 2009 le décompte se fonde sur le système Extrapro de gestion informatisée des contrats de professionnalisation. Depuis 2012 des difficultés techniques ont affecté les dépôts automatisés de fichiers des OPCA au sein de cette application. Des remontées mensuelles des organismes paritaires agréés (OPCA) ont été mises en place pour pallier ces difficultés. Comme le système Extrapro garde une forte couverture des contrats signés (en 2014,
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 Extrapro couvrait environ 90% des remontées des OPCA), il reste utilisé pour l’analyse statistique des caractéristiques des bénéficiaires, des formations. .
 
@@ -2544,7 +2458,6 @@ En 2014, 158 600 jeunes de moins de 26 ans ont bénéficié d’une formation fi
 *** En ajoutant les données estimées pour l'Ile-de-France, la Champagne-Ardenne, le Poitou-Charentes  et la Guyane, le nombre d'entrées serait de l’ordre de 571 700.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 91 -->
 
 Jeunes entrés en formation et rémunérés dans le cadre des stages des Conseils régionaux en 2014 En 2014, 43,3 % des stagiaires en formation financée par les Conseils régionaux sont rémunérés au titre du livre III du code du travail (c’est-à-dire recevant une indemnité de stage spécifique financée par la Région). Parmi ces stagiaires rémunérés, 57,3 % sont des jeunes de moins de 26 ans. En Provence-Alpes-Côte-D’azur, 73,6 % des stagiaires rémunérés ont moins de 26 ans alors qu’ils ne sont que 30,6 % en Martinique. Jeunes entrés en formation et rémunérés dans le cadre des stages des Conseils
 
@@ -2569,7 +2482,6 @@ Jeunes entrés en formation et rémunérés dans le cadre des stages des Conseil
 *** En ajoutant les données estimées pour l'Ile-de-France, la Champagne-Ardenne, le Poitou-Charentes et la Guyane, le nombre d'entrées serait de l’ordre de 233 400. Parmi les stages financés par les Conseils régionaux, les jeunes sont majoritaires dans les formations d’insertion sociale et professionnelle, où ils représentent 58,6 % des stagiaires, contre seulement 35,6 % dans les formations certifiantes et professionnalisantes.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p092-t141 pages=92 -->
 - **Titre** : Part des jeunes selon les niveaux des formations dispensées en 2014
@@ -2599,7 +2511,6 @@ Jeunes entrés en formation et rémunérés dans le cadre des stages des Conseil
 30 Source DARES/CNML 31 au moins un entretien au cours des cinq derniers mois, qu’il s’agisse d’un entretien individuel, d’une information collective ou d’un atelier
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 93 -->
 
 <!-- tableau id=p093-t134 pages=93 -->
 - **Titre** : Tableau 1 : l’accueil des jeunes dans le réseau entre 2007 et 2014
@@ -2648,7 +2559,6 @@ Le "contrat d’insertion dans la vie sociale" (CIVIS) s’adresse à des jeunes
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### 1.1.3.3. La Garantie jeunes, démarche expérimentale
 
@@ -2669,7 +2579,6 @@ Fin 2014, 8 645 jeunes avaient débuté un parcours Garantie jeunes dans les dix
 Les missions locales bénéficient d’un soutien financier de l’État permettant d’accompagner les jeunes. Le coût unitaire de l’accompagnement est de 1 600€ par bénéficiaire pour toute nouvelle entrée. Ce soutien n’est prévu que pour la première année d’accompagnement du jeune. Compte tenu des règles de versement de cette aide, sa budgétisation est en AE≠CP.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 95 -->
 
 Au 31 décembre 2014, 8 645 jeunes ont bénéficié du dispositif. La dépense en accompagnement s’établit à 17M€ en AE et à 12,17M€ en CP. Fin 2015, l’ensemble des régions (hors Mayotte), 72 départements et 273 Missions locales auront rejoint l’expérimentation Garantie jeunes en quatre vagues successives :
 
@@ -2684,7 +2593,6 @@ L’ambition de déploiement de la Garantie jeunes, inscrite dans la feuille de 
 #### 32 2 000 € du forfait est attribué au financement de l’allocation perçue par le jeune
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### 1.1.4. Le renforcement de l’accès à l’offre de formation des jeunes
 
@@ -2703,7 +2611,6 @@ Il a été observé en 2014 une baisse significative du niveau scolaire à l’e
 33 Source réseau E2C France
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 97 -->
 
 Déploiement en 2014 (Sources : Mission d’insertion jeunes / Réseau E2C France activité 2013)
 
@@ -2716,7 +2623,6 @@ o Soutenir le développement territorial dans une logique de complémentarité d
 o Améliorer le pilotage et l’efficience du dispositif à l’occasion de l’élaboration de  la Convention pluriannuelle d’objectifs (CPO)  2016-2018 La révision de la CPO constitue le chantier phare de cette année avec, à la clé, de nouveaux enjeux dictés par un contexte budgétaire contraint. En effet, si la  première génération de CPO 2013 – 2015 entre l’État (DIRECCTE) et les E2C et la mise en place du dialogue de gestion avec les Écoles ont permis de rendre plus lisibles leur action et leurs résultats, la nouvelle CPO  doit permettre d’améliorer le pilotage et de l’efficience du dispositif dans un contexte budgétaire contraint. Cette visée, partagée par tous les financeurs, doit favoriser l’essor de l’activité des Écoles à l’appui d’un budget optimisé. Le développement de la performance corrélé à la maîtrise des coûts nécessite, en amont, une meilleure connaissance de l’activité et des moyens dont disposent les Écoles. À cette fin, de nouveaux indicateurs de mesure de la performance doivent être introduits, suivis et régulièrement analysés. Ces données sont essentielles pour que l’ensemble des acteurs dont les Écoles au premier chef, dégage des leviers de réduction des coûts et d’amélioration de la gestion financière tout en veillant à préserver, voire à développer, les résultats et la qualité de la prestation délivrée. Il s’agit plus globalement de s’assurer, en lien avec les conseils régionaux, de la viabilité du modèle économique notamment en consolidant l’appel aux fonds européens, désormais portés par les conseils régionaux, et en facilitant l’accès à cette ressource par une simplification de la gestion du FSE. Ces perspectives ont été discutées avec l’ensemble des parties prenantes à l’occasion de la table ronde organisée le 3 mars 2015 à l’initiative du ministre chargé de l’emploi.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### L’Établissement Public d’insertion de la Défense (EPIDE)
 
@@ -2738,7 +2644,6 @@ L’établissement dispose d’un siège national et de 18 centres implantés da
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 99 -->
 
 ###### Financement
 
@@ -2767,7 +2672,6 @@ L’établissement dispose d’un siège national et de 18 centres implantés da
 Lors de sa visite au centre EPIDE de Montry, le 16  février 2015, le Président de la République a assigné à l’établissement un objectif de développement : accroître d’ici la fin de l’année sa capacité d’accueil de 570 places pour, compte tenu de la durée moyenne du parcours d’insertion, pouvoir accueillir 1 000 volontaires supplémentaires par an ; cet objectif est repris dans les mesures du CIEC du 6 mars 2015 D’ici la fin 2015, les centres EPIDE disposeront de plus d’un quart de places supplémentaires (2 655 au lieu de 2 085). Le 27 avril 2015, le Président de la République a également annoncé la création, à terme, de deux centres supplémentaires. La nomination d’une nouvelle directrice générale et d’un nouveau président du conseil d’administration en novembre 2014 s’est accompagnée de l’élaboration d’un  nouveau COP, le précédent étant arrivé à échéance en 2011. Le contrat d’objectifs et de performance 2015 – 2017 a ainsi été signé le 12 juin 2015.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### 1.2. Les salariés
 
@@ -2793,7 +2697,6 @@ Le taux d’accès à la formation des femmes en 2012 est de 38,9%, nettement en
 [^34]: 34 Les données ci-dessous concernent l’accès dans le cadre du plan de formation (initiative de l’employeur) et l’accès dans le cadre du DIF (initiative du salarié).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 101 -->
 
 <!-- tableau id=p101-t132 pages=101 -->
 - **Titre** : Répartition des stagiaires et taux d’accès à la formation par sexe et taille d'entreprises en 2013
@@ -2816,7 +2719,6 @@ Taux d’accès à la formation selon la catégorie de salarié et la taille d'e
 Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. 2013: chiffres provisoires
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### Évolution du taux d’accès et de la durée moyenne des formations 1974-2012
 
@@ -2827,7 +2729,6 @@ Note : A partir de 2005 les données font l’objet d’une nouvelle méthode de
 Source : Exploitation des déclarations fiscales des employeurs n° 24-83, Céreq. 2013: chiffres provisoires
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 103 -->
 
 - L’intervention des Opca sur le plan de formation des entreprises
 
@@ -2858,7 +2759,6 @@ Données provisoires 2014- Source ESF – exploitation DGEFP Les objectifs de ce
 Les entreprises de 10 à 49 salariés ont bénéficié de la prise en charge totale ou partielle par les organismes collecteurs paritaires agréés au titre du plan de formation, des dépenses liées à la réalisation d'actions de formation touchant 949 912 personnes, soit plus de 31 millions d'heures-stagiaires (plan de formation des intermittents compris).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 Plus précisément, les Opca sont intervenus dans le cadre des dispositions des articles L. 6331-9 et R. 6332-50 du code du travail à hauteur de :
 
@@ -2893,7 +2793,6 @@ En 2014, les organismes collecteurs paritaires agréés au titre du plan de form
 Données provisoires 2014- Source ESF – exploitation DGEFP
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 105 -->
 
 Les objectifs de ces actions de formation sont en majorité des actions d’adaptation, de développement, d’acquisition, d’entretien ou de perfectionnement des compétences. Les actions pour personnes privées d’emploi sont minoritaires: 0,5% des bénéficiaires pour moins de 0,3% des actions et 1,2% des dépenses engagées dans l’année, ce qui est toutefois une progression du plus du double par rapport à l’exercice 2013. Sur les 649 796 stagiaires, 52% sont des femmes, 52% sont des employés, et 31 % sont des salariés de 25 à 34 ans et 27,5% ont entre 35 et 44 ans
 
@@ -2921,7 +2820,6 @@ L’année 2014 a donc été la dernière année d’utilisation du DIF dans son
 Ainsi, en 2014, les Opca ont pris en charge près de 515 000 stagiaires au titre du DIF que ce soit sur le plan ou la professionnalisation (contre 536 000 en 2013). Parmi ces stagiaires : 48 % sont des femmes ; 34 % sont âgés de 35 à moins de 45 ans et 38 % de 45 ans ou plus ; 48 % sont des employés ou des ouvriers. La part des ingénieurs ou cadres s’établit à 27 % des bénéficiaires. Le DIF a été financé par les Opca majoritairement dans le cadre d’un DIF prioritaire (60%) ; la part du DIF portable des de 11% des DIF financés. Les formations DIF de moins de 20h représentent 47% des DIF financés et ceux de moins de 60 heures plus de 87%. La formation se déroule principalement sur le temps de travail (70 %). Taux d’accès au DIF selon la classe de taille des entreprises en 2013
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p106-t192 pages=106 -->
 |  | Ensemble | 2010 › Ensemble | 2011 › Ensemble | Ensemble | 2012 › Ensemble | 10 – 19 salariés | 2013 | 2013 › 20 – 49 salariés | 2013 › 50 – 249 salariés | 2013 › 250 – | 2013 › 500 – | 2013 › 2000 salariés et plus | 2013 › Ensemble |
@@ -2961,7 +2859,6 @@ Les formations en CIF sont généralement de longue durée (53 % ont une durée 
 Données provisoires 2014. Source ESF – exploitation DGEFP Majoritairement, les bénéficiaires d'un CIF-CDI sont des employés (à 58 %) ; ils sont âgés de 25 à 34 ans pour 37 % d’entre eux et de 35 à 44 ans pour 38%. 59 % d'entre eux sont issus d'entreprises de moins de 200 salariés et 11 % d’entreprises de plus de 2000 salariés. Ce sont des hommes dans plus de 51 % des cas.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 107 -->
 
 <!-- tableau id=p107-t142 pages=107 -->
 - **Titre** : CIF-CDI : catégorie socioprofessionnelle (CSP) selon le dispositif en 2014
@@ -3001,7 +2898,6 @@ Les différents dispositifs financés au profit d'anciens titulaires de CDD sont
 Données provisoires 2014- Source ESF – exploitation DGEFP En 2014 la prise en charge moyenne d'un CIF-CDD (rémunération comprise) s'élève à 22 602 €, celle d'un bilan de compétences à 1 532 €, celle d'une VAE à 1 278 €, et une Formation Hors Temps de travail 2 503€. La durée moyenne d'un CIF est de 754 heures contre 773 en 2013.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 Les formations suivies dans le cadre du CIF-CDD sont généralement de longue durée (près de 20 % ont une durée supérieure à 1 200 heures et 53 % une durée de plus de 800h) et conduisent à 74 % à un diplôme d'État ou à un titre ou diplôme homologué. Majoritairement, les bénéficiaires d'un CIF-CDD sont majoritairement des employés (à 70 %), sont âgés de 25 à 34 ans à 45 % et 51 % sont des femmes.
 
@@ -3027,7 +2923,6 @@ Les formations suivies dans le cadre du CIF-CDD sont généralement de longue du
 Données provisoires 2014- Source ESF – exploitation DGEFP Les salariés bénéficiaires d'un congé de bilan de compétence sont des employés à plus de 71 %, des femmes (74 %), âgés de 25 à 34 ans (à 52 %). Les salariés bénéficiaires d'un congé de validation des acquis de l'expérience sont des employés à près de 75 %, âgés de 25 à 34 ans à 36% et de 35 à 44 ans à 32% et sont des femmes (81 %). Les congés de VAE conduisent à 91 % à un à un titre enregistré au 1er registre du Répertoire national des certifications professionnelles.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 109 -->
 
 #### 1.2.6. Les actions de formation du Fonds national pour l’Emploi
 
@@ -3044,7 +2939,6 @@ Contrat de sécurisation professionnelle (CSP) 1) Eléments principaux de contex
 L’essentiel de la dépense a été porté par les OPCA interprofessionnels et ceux des secteurs de la construction et de l’industrie métallurgique. Ces secteurs ont, en effet, été fortement touchés par les restructurations et les licenciements économiques :
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 La durée moyenne des formations s’est élevée à 242 heures pour un coût moyen de 3 232 € :
 
@@ -3063,7 +2957,6 @@ bénéficiaire
 5) Sources FPSPP
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 111 -->
 
 #### 1.3. Les agents publics
 
@@ -3121,7 +3014,6 @@ Hors ministères de l’enseignement, le nombre moyen de jours de formation stat
 [^35]: 35 Avant 2008, les formations obligatoires prévues par le statut étaient incluses dans la catégorie « formation continue ». Il est donc malaisé de comparer les formations initiale et statutaire ainsi que les formations continue et professionnelle dans la mesure où l’enquête Formation auprès des ministères ne permet pas de chiffrer séparément les formations obligatoires prévues par le statut.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 (1) de 2004 à 2013 hors ministères de l’enseignement Source : enquêtes annuelles Formation, DGAFP, département des études et des statistiques. Champ : Personnels civils des ministères, (hors EPA sous tutelle), hors enseignement. Pour le ministère de la Culture, les EPA sont intégrés. (1) Les concepts de formation ne se recoupent pas entre 2004 et 2013 : initiale et continue avant 2008 ; statutaire et professionnelle à partir de 2008. (2) A partir de 2010, le ministère de l’Intérieur a modifié le périmètre de la formation statutaire en incluant les sessions de formation au tir qui relevaient auparavant de la formation professionnelle. Les données à partir de 2010 sur les effectifs physiques en formation et sur le nombre de jours de formation pour la formation statutaire d’une part, pour la formation professionnelle d’autre part, ne peuvent donc être comparées avec les données des années antérieures.
 
@@ -3181,7 +3073,6 @@ Hors ministères de l’enseignement, les formations techniques spécifiques aux
 [^36]: 36 En 2013, la formation continue représente 81 % du volume de la formation professionnelle (en % du nombre de jours), hors ministères de l’enseignement. 37 Concernent uniquement les formations des informaticiens.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 113 -->
 
 Les agents de catégorie B et C recourent davantage que les A aux formations techniques spécifiques aux missions de chaque ministère : ces formations constituent respectivement 63,6 % et 51,6 % de leur volume de formation continue en 2013 contre 43,4 % pour les A. En dehors de ce type d’actions, les cadres bénéficient plus fréquemment de formations liées au management, tandis que les catégories B suivent davantage des formations en informatique et les catégories C davantage des formations en techniques administratives et bureautiques.
 
@@ -3214,7 +3105,6 @@ Sur la formation statutaire, les données communiquées pour les années scolair
 Sur la formation professionnelle des enseignants, en revanche, il n’a pas été possible à ce stade d’estimer les statistiques pour les années civiles 2012 et 2013 à partir des résultats fournis dans le cadre de l’enquête. La DGAFP continue donc de publier des indicateurs sur la formation professionnelle des agents des ministères de l’enseignement en se basant sur la même méthode d’estimation que les années antérieures : ainsi, à partir d’informations transmises par la DGESCO (nombre de stagiaires, nombre de semaines stagiaires et les dépenses hors rémunération des stagiaires), la DGAFP procède à l’estimation du nombre de stagiaires et du nombre de jours stagiaires par sexe, par catégorie hiérarchique et par type de formation (formation continue, préparation aux examens et concours). L’estimation du traitement des stagiaires repose sur le nombre de jours stagiaires estimé.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p114-t132 pages=114 -->
 - **Titre** : Évolution de la formation de 2004 à 2013 aux ministères de l'enseignement
@@ -3249,7 +3139,6 @@ Le DIF est mobilisé à l’initiative de l’agent et avec l’accord de l’ad
 En 2013, 9 610 personnes ont utilisé leur DIF dans les ministères (hors enseignants) totalisant 26 488 journées de formation. Les systèmes d’informations de certains ministères n’étaient pas en mesure de suivre les ouvertures du DIF notamment lors des deux premières années de son instauration. Hors ministères de l’enseignement et de l’Intérieur, le nombre de jours de formation en 2013 s’établit à 19 392, soit une hausse de 24 % par rapport à 2012. Sur ce champ, le nombre de stagiaires ayant bénéficié du DIF s’établit quant à lui à 7 229 en 2013 contre 5 392 en 2012 (+34 %). En 2013, Les ministères économique et financier sont en tête des ministères où le DIF est utilisé : 2 554 agents formés en 2013 (pour 7 617 jours de formation). Le ministère de la Justice vient en seconde position avec 2 525 agents formés (pour 3 557 jours de formation) et le ministère de l’intérieur, de l’outre-mer, des territoires et de l’immigration en troisième position pour le nombre d’agents (2 134), mais en seconde position pour le nombre de jours de formation (6 423).
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 115 -->
 
 <!-- tableau id=p115-t154 pages=115 -->
 - **Titre** : Nombre de jours de formation et nombre de stagiaires ayant bénéficié du droit individuel à la formation (DIF) selon le ministère entre 2010 et 2013
@@ -3274,7 +3163,6 @@ En 2013, 9 610 personnes ont utilisé leur DIF dans les ministères (hors enseig
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 #### 1.3.4. Les agents territoriaux
 
@@ -3303,7 +3191,6 @@ L’activité a augmenté de 24,9 % en journées formation entre 2008 et 2014, l
 [^38]: 38 Inter : formations issues du catalogue du CNFPT ouvertes à tous les agents territoriaux, intra : formations conçues et réalisées à la demande d’une collectivité, union : formations conçues et réalisées à la demande d’un regroupement de collectivités.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 117 -->
 
 <!-- tableau id=p117-t429 pages=117 -->
 - **Titre** : Évolution des JFS par objectifs de formation stagiaires
@@ -3335,7 +3222,6 @@ L’activité a augmenté de 24,9 % en journées formation entre 2008 et 2014, l
 ##### Source : rapport d’activité du CNFPT 2014
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p118-t136 pages=118 -->
 - **Titre** : Répartition de l’activité de formation par type de collectivité en JFS pour l'année 2014
@@ -3394,7 +3280,6 @@ Source : Rapport d’activité du CNFPT 2014 INSEE, données SIASP au 31 décemb
 Retraitement CNFPT, Observatoire de l'emploi, des métiers et des compétences de la FPT La répartition par type de collectivités, entre effectifs territoriaux et activité, est équilibrée depuis plusieurs années dans l’activité du CNFPT. En 2014, la part des communes et des centres communaux d’action sociale (CCAS) représente 59,4 % de l’activité en JFS du CNFPT.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 119 -->
 
 <!-- tableau id=p119-t157 pages=119 -->
 - **Titre** : Répartition de l'activité de formation par catégorie en JFS pour l'année 2014
@@ -3443,7 +3328,6 @@ INSEE, données SIASP au 31 décembre 2012 Retraitement CNFPT, Observatoire de l
 Le passage, en 2008  (loi du 19 février 2007), de la formation initiale à la formation d'intégration a entraîné une baisse du niveau de l'activité en direction des agents de catégorie A et B. A l'inverse, la création de la formation d'intégration pour les agents de catégorie C a fait fortement progresser l'activité. L’activité, en JFS, en direction des agents de catégorie C a progressé de 46,5 % entre 2008 et 2014. 61 % de l’activité du CNFPT concerne désormais les agents de catégorie C.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p120-t157 pages=120 -->
 - **Titre** : Répartition de l’activité de formation par filière (titulaires) en JFS pour l’année 2014
@@ -3478,7 +3362,6 @@ La formation continue des agents titulaires et non titulaires de la fonction pub
 - les actions d’adaptation à l’emploi et de développement ou d’acquisition des connaissances et compétences, qui ont notamment pour objectif de faciliter la titularisation, l’accès à un nouvel emploi ou le maintien de la qualification requise dans l’emploi occupé ;
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 121 -->
 
 - les actions de conversion qui s’inscrivent dans le cadre d’un changement d’emploi et doivent permettre d’accéder à des emplois exigeant une nouvelle qualification, ou à des activités professionnelles différentes ;
 
@@ -3493,7 +3376,6 @@ compétences et de la validation des acquis de l’expérience -0.6% de leur mas
 -dans le cadre de la convention de partenariat entre l’ANFH et le fonds pour l’insertion des personnes handicapées (4 471K€ ont été mobilisés) ; - dans le cadre d’une convention avec la CNSA concernant les professionnels prenant en charge les personnes âgées ou handicapées (4 420K€); - dans le cadre d’un partenariat avec le ministère de la santé et des affaires sociales pour soutenir la formation des jeunes recrutés en emploi d’avenir dans les établissements sanitaires , médico-sociaux et sociaux publics , 11,7M€ ont été délégués à l’ANFH) ; - dans le cadre de projets financés par le Fonds social européen (1388 K€ de fonds européens).
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 En 2014, les financements collectés par l’ANFH et les financements mobilisés auprès de partenaires (CNSA…) ont également permis la prise en charge de 18 202 études promotionnelles (nombre d’études en cours de financement durant l’année). Par ailleurs, l’OPCA ANFH est entré depuis janvier 2013 dans le dispositif du développement professionnel continu ( DPC) des professionnels de santé prévu par l’article 59 de la loi n° 2009-879 du 21 juillet 2009 portant réforme de l'hôpital et relative aux patients, à la santé et aux territoires. Ce dispositif vise d’une part les professionnels de santé paramédicaux (y compris les sages-femmes), d’autre part les professionnels médicaux intervenant dans les établissements publics de santé. S’agissant du DPC des personnels paramédicaux, agents relevant de la fonction publique hospitalière, les actions sont financées au titre de l’enveloppe plan de formation préexistante. En 2014, 240 263 départs en formation sont comptabilisés dans le cadre du DPC non médical. S’agissant du DPC des personnels médicaux (médecins, chirurgiens-dentistes et pharmaciens), il est important de souligner que les centres hospitaliers universitaires et autres établissements publics de santé doivent consacrer respectivement 0.50% et 0.75% du montant des rémunérations des professionnels concernés. Les établissements adhérant à l’ANFH pour ce fonds doivent verser cette cotisation en tout ou partie pour bénéficier de la contribution sur le chiffre d’affaire de l’industrie pharmaceutique. En 2014, l’ANFH compte 605 établissements publics de santé adhérents au DPC médical pour une collecte de 20 331 K€, ce qui a permis de financer plus de 29 000 départs pris en charge au titre de l’agrément du DPC médical (+ 57% des départs par rapport à 2013).
 
@@ -3502,7 +3384,6 @@ En 2014, les financements collectés par l’ANFH et les financements mobilisés
 Les chefs d’entreprise et plus généralement les travailleurs indépendants, les membres des professions libérales et professions non-salariés de tout secteur ainsi que les auto-entrepreneurs bénéficient du droit à la formation professionnelle. Ils versent une contribution à la formation professionnelle et peuvent en retour bénéficier du financement d’une formation. Les contributions, souvent perçues par les organismes chargés du recouvrement, sont ensuite versées auprès des 5 fonds d’assurance formation habilités ou agréés à cet effet (AGEFICE, FIFPL, FAFPM, AGEFOS PME et VIVEA). Les différents secteurs d’activités des FAF couvrent : le commerce (AGEFICE), la pêche et les cultures marines (AGEFOS-PME), les médecins libéraux (FAF PM), les professions libérales hors médecins (FIF PL), et les chefs d’entreprises du secteur agricole ou forestier (VIVEA). De plus, depuis 2013, les artistes auteurs bénéficient également du droit à la formation professionnelle moyennant une contribution versée à l’AFDAS. L’Article L6331-48, modifié par la loi n°2012-958 du 16 août 2012 - art. 38, a instauré une contribution pour les auto-entrepreneurs et augmenté les taux de contributions minimales des non-salariés adhérents de l’AGEFICE, du FIF PL et du FAF PM. Par ailleurs, le statut des auto-entrepreneurs, qui ne prévoyait initialement aucune contribution pour la formation professionnelle en sont redevables en contrepartie de l’exonération de la CFE (Contribution Foncière des Entreprises) pendant leurs trois premières années d’activité. Cette augmentation du taux de contribution et l’instauration de la contribution pour les auto-entrepreneurs a amené à augmenter les ressources de ces FAF d’environ 75%. Le tableau suivant permet d’apprécier l’activité des FAF. Ces informations sont issues des états statistiques et financiers au titre de l’année 2014 (données provisoires).
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 123 -->
 
 <!-- tableau id=p123-t114 pages=123 -->
 | Nom des organismes collecteurs | AFDAS Artistes Auteurs | AGEFICE | AGEFOS-PME (Pêche et cultures marines) | FAF PM | FIF PL | VIVEA |
@@ -3533,19 +3414,16 @@ Toutefois les actions de moins de 10 heures qui représentaient 42% des actions 
 En 2013, 643 800 stagiaires en recherche d’emploi ont débuté une formation, un niveau stable par rapport à 2012. Le plan des 30 000 formations prioritaires a enrayé la baisse des entrées en formation enregistrée début 2013. En effet, lors de la conférence sociale de juin 2013, le gouvernement, les partenaires sociaux et les régions ont décidé de mettre en place un plan de 30 000 formations prioritaires pour l’emploi. Ce plan avait pour objectif de former rapidement des demandeurs d’emploi à des métiers qui souhaitaient recruter et qui ne trouvaient pas de candidats. Les régions restent en 2013 le financeur majoritaire des formations pour les personnes en recherche d’emploi (54 %). Pôle emploi a financé 23 % des stages et les organismes paritaires collecteurs agréés (Opca) 8 %. La part des formations financées par l’État continue quant à elle de décroître et atteint 7 %.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 La formation professionnelle des personnes en recherche d’emploi est financée principalement par cinq acteurs : les régions, l’État, Pôle emploi, l’Unédic et les organismes paritaires collecteurs agréés (Opca). D’autres financeurs interviennent également, notamment l’association de gestion du fonds pour l’insertion professionnelle des personnes handicapées (Agefiph). Le financement des formations couvre les coûts pédagogiques et, le cas échéant, la rémunération des stagiaires. Certains financeurs comme l’État ou les régions financent à la fois des rémunérations et des coûts pédagogiques, d’autres ne financent que la rémunération, comme l’Unédic pour les demandeurs d’emploi indemnisés par l’assurance chômage. Au total, en 2013, 643 80039 entrées en formation ont été enregistrées. Au 31 décembre 2013, 263 500 personnes en recherche d’emploi, quelle que soit leur année d’entrée en stage, étaient en formation en France entière. Près de la moitié (48 %) des personnes en recherche d’emploi ayant débuté une formation en 2013 sont des femmes ; 39 % des stagiaires ont moins de 26 ans et 18 % ont 45 ans ou plus. Plus de la moitié (53 %) des stages financés par les régions sont destinés aux jeunes de moins de 26 ans. À l’inverse, l’État, Pôle emploi et les Opca financent plus fréquemment des stages pour les plus de 26 ans (76 %, tous financeurs confondus hors Régions). Les stages durent 4,7 mois en moyenne. Ceux financés par Pôle emploi et les Opca sont beaucoup plus courts (respectivement 2,4 et 3,1 mois) car ils répondent aux besoins de main-d’œuvre immédiats et visent à favoriser un accès plus rapide à l’emploi. En revanche, ceux financés par l’État ou les régions sont plus longs (respectivement 4,9 et 5,7 mois). Sur l’ensemble de l’année 2013, en France métropolitaine, les personnes en recherche d’emploi ayant débuté une formation représentent 9,5 % des personnes ayant vécu au moins une période de chômage dans l’année. Cette proportion est stable par rapport à 2012. Les personnes en recherche d’emploi de moins de 26 ans bénéficient plus fréquemment d’une formation que leurs aînés : en 2013, 16,1 % y ont eu accès contre 8,7 % parmi ceux âgés de 26 à 44 ans et 5,4 % de ceux de plus de 45 ans. Les taux d’accès à la formation des hommes et des femmes sont quant à eux similaires. Cette approche sur l’ensemble de l’année peut être complétée par une photographie à une date donnée. Fin 2013, en France métropolitaine, les personnes en recherche d’emploi (inscrites ou non à Pôle emploi) suivant une formation représentaient 6,4 % des personnes se déclarant au chômage, une proportion stable par rapport à la fin de l’année 2012. Les régions restent le principal financeur des coûts pédagogiques de formation. En 2013, elles ont pris en charge 54 % des stages de personnes en recherche d’emploi, soit 347 600 stages, niveau en hausse d’un point par rapport à 2012. La part des stages financés par les régions est en hausse d’un point par rapport à 2012. 62 % des formations financées par les régions sont des formations pré-qualifiantes, qualifiantes ou professionnalisantes. Plutôt ciblées sur l’apprentissage d’un métier, elles ont pour objectif de donner les connaissances théoriques et techniques nécessaires à l’accès à une qualification ou à un emploi. Elles conduisent essentiellement à des certifications professionnelles (diplôme, titre professionnel ou certificat de qualification professionnelle). Les régions prennent aussi en charge des formations d’« insertion sociale et professionnelle », qui constituent la première étape d’un parcours de formation. Il s’agit notamment d’actions de remobilisation et d’aide à la définition d’un projet professionnel. Enfin, les régions financent des formations visant l’acquisition de savoirs de base, notamment des actions de lutte contre l’illettrisme. La part des formations prises en charge par le conseil régional diffère selon les régions. Ainsi, les régions Limousin, Corse et Basse-Normandie financent 63 % ou plus des formations à destination des personnes en recherche d'emploi, tandis que les régions Picardie, Poitou-Charentes et Pays-de-la-Loire en financent moins de 45 %. En 2013, Pôle emploi a financé un peu moins de stages qu’en 2012 (-3 % - toujours élevé par rapport à 2011). Il a ainsi financé 147 600 stages pour des personnes inscrites sur les listes de Pôle emploi, indemnisées ou non. La part des stages financés par Pôle emploi diminue d’un point en 2013, pour s’établir à 23 %.
 
 39 Le mode de comptabilisation des entrées en formation a été modifié par rapport aux années précédentes. Les données ont été rétropolées depuis 2004. Selon ce nouveau mode de calcul, 640 800 entrées en formation ont été enregistrées en 2012, après 591 500 en 2011.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2016 Les interventions en matière de formation professionnelle Formation professionnelle 125 -->
 
 Les stages financés par les organismes paritaires collecteurs agréés (Opca et Opacif) continuent de progresser. En 2013, 51 800 stages ont été financés par les Opca. Cette augmentation de 5 % par rapport à 2012 fait suite à une forte hausse entre 2011 et 2012 (+ 94 %). En 2013, les Opca ont financé, comme l’année précédente, les coûts pédagogiques de 8 % des formations. Ils interviennent dans la formation des personnes en recherche d’emploi via 3 dispositifs : les appels à projets du Fonds paritaire de sécurisation des parcours professionnels (FPSPP), la préparation opérationnelle à l’emploi (POE) collective et le droit individuel à la formation (Dif) portable. L’État a financé les coûts pédagogiques de 7 % des formations débutées en 2013, proportion en baisse d’un point par rapport à 2012. Le nombre de stages financés par l’État (48 500) diminue de 4 % en 2013, après une baisse de 5 % en 2012. Comme les années précédentes, l’État concentre son intervention sur les actions de lutte contre l’illettrisme, grâce au programme « compétences clés », qui est cofinancé par le Fonds social européen (FSE), et sur la formation des publics spécifiques (travailleurs handicapés, migrants, détenus). Enfin, 4 % des formations ont été financées par les stagiaires eux-mêmes et 4 % ont été prises en charge par d’autres financeurs (Agefiph (20 300 formations en 2013), collectivités territoriales autres que les Régions telles que les départements...). En 2013, comme en 2012, 91 % des personnes en recherche d’emploi qui suivent un stage de formation professionnelle sont rémunérées (voir paragraphe sur La rémunération pendant la formation). 52 % d’entre elles sont ainsi rémunérées par Pôle emploi pendant leur stage au titre de l’AREF, des allocations de fin de formation (RFF, AFDEF, AFF), de la RFPE, de l’allocation spécifique de reclassement (ASR) (pour les bénéficiaires de conventions de reclassement personnalisé (CRP)), de l’allocation de transition professionnelle (ATP) (pour les bénéficiaires de contrats de transition professionnelle (CTP)) ou de l’allocation de sécurisation professionnelle (ASP) (pour les bénéficiaires de sécurisation professionnelle (CSP)). Les stagiaires qui n’ont pas été rémunérés par Pôle emploi peuvent percevoir, en tant que « stagiaires de la formation professionnelle », une rémunération du régime public de stage (RPS), versée par l’État ou par les régions (article L.6341-7 du code du travail). 38 % des stagiaires entrés en formation en 2012 ont ainsi perçu la RPS. Moins de 1 % des stagiaires ont perçu une allocation du régime de solidarité. Les 9 % restants n’ont pas été rémunérés pendant leur formation, mais seulement pris en charge au titre de la protection sociale par l’État ou les régions.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Formation professionnelle Les interventions en matière de formation professionnelle PLF 2016 -->
 
 <!-- tableau id=p126-t140 pages=126 -->
 - **Titre** : Caractéristiques des personnes en recherche d’emploi entrées en formation en 2013
@@ -3606,7 +3484,6 @@ Sources : Afpa, ASP, Pôle emploi, régions Bretagne, Haute-Normandie, Picardie,
 Champ : personnes en recherche d’emploi ayant débuté un stage de la formation professionnelle en 2013.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 #### 1.5.2.1. Les actions de formation
 
@@ -3636,7 +3513,6 @@ En 2014, 424 300 personnes ont bénéficié d’une formation financée par les 
 *** En ajoutant les données estimées pour l'Ile-de-France, la Champagne-Ardenne, le Poitou-Charentes  et la Guyane, le nombre d'entrées serait de l’ordre de 571 700.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 129 -->
 
 - Les actions de Pôle emploi 1) Éléments principaux de contexte : loi du 5 mars 2014, convention tripartite État-Unedic-Pôle emploi pour la période 2015-2018. 2) Chiffres clés : 240 477 entrées en formation financées par Pôle emploi et 6,3 millions de formations prescrites en 2014, soit une augmentation respective de 34 % et 9 % par rapport à 2013. 3) Évolution notable : effet du plan 100 000 formations prioritaires pour l’emploi, mise en place du CEP et du CPF.
 
@@ -3655,7 +3531,6 @@ Pôle emploi contribue également aux travaux conduits par les observatoires ré
 Enfin, Pôle emploi rémunère les demandeurs d’emploi stagiaires de la formation professionnelle, lorsqu’ils ne bénéficient pas de l’allocation d’aide au retour à l’emploi (ARE) et qu’ils suivent une de ses actions de formation conventionnées (AFC) ou préalables au recrutement (AFPR) ou préparation opérationnelle à l’emploi (POE).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 #### Encadré : Les actions de formation conventionnées (AFC)
 
@@ -3668,7 +3543,6 @@ Les actions de formations conventionnées (AFC) achetées par Pôle Emploi visen
 - Formation dite « d’adaptation », d’une durée comprise entre 40 et 300 heures, visant à donner les compétences et techniques qui permettent au stagiaire d’être opérationnel sur un poste précis en intégrant, en particulier, la familiarisation avec le milieu de l’entreprise et de compenser un déficit d’expérience professionnelle. Les actions de formation conventionnées ont une durée moyenne de 360 heures, dont une phase obligatoire en centre de formation ainsi qu’une phase d’acquisition des techniques de recherche d’emploi et la possibilité de réaliser un stage en entreprise dans la limite de 30 % de la durée totale de la formation, sauf dérogation pour permettre l’obtention d’une certification, ou de 50 % en ce qui concerne les contrats d’accompagnement-formation. Une phase d’évaluation de la formation pourra inclure des bilans intermédiaires pour faire le point sur les acquis des stagiaires et mettre en œuvre, le cas échéant, le soutien pédagogique nécessaire. Le suivi du devenir des stagiaires sera assuré par le prestataire à 3 mois et à 6 mois après la fin de la formation.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 131 -->
 
 <!-- tableau id=p131-t125 pages=131 -->
 - **Titre** : Tableau 1 : Formations achetées par Pôle emploi
@@ -3730,7 +3604,6 @@ et "Autres statuts de droit privé", ainsi que des organismes dont la catégorie
 (4)   A partir de 2014, il s'agit des aides à la mobilité
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 <!-- tableau id=p132-t125 pages=132 -->
 - **Titre** : Tableau 2 : Formations prescrites par Pôle emploi
@@ -3756,14 +3629,12 @@ et "Autres statuts de droit privé", ainsi que des organismes dont la catégorie
 Sources Pôle emploi
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 133 -->
 
 ### 1.5.2.2. La rémunération pendant la formation
 
 - La rémunération des demandeurs d’emploi indemnisés L'aide au retour à l'emploi-formation (AREF) Depuis la convention d’assurance chômage de 2001, les demandeurs d’emploi indemnisés qui entreprennent une action de formation validée par l’ANPE, aujourd’hui par Pôle emploi, bénéficient du maintien de leur allocation durant cette formation. Ce principe a été reconduit dans les conventions d’assurance chômage successives. Ainsi, en application de l’article 4 du règlement général annexé à la convention d’assurance chômage du 14 mai 2014, les demandeurs d’emploi qui accomplissent une action de formation dans le cadre de leur projet personnalisé d’accès à l’emploi (PPAE) continuent à percevoir leur allocation d’assurance chômage. Cette allocation est alors dénommée « aide au retour à l’emploi-formation » (AREF). L’AREF est versée dans la limite de la durée des droits ouverts au titre de l’ARE. Le nombre de personnes ayant bénéficié de l’AREF au cours de l’année 2014 s’établit à 230 500 personnes, soit une augmentation de 8,8 % par rapport à l’année 2013. Le montant des prestations versées s’élève à 1 milliard d’euros. L'allocation de solidarité spécifique -formation (ASS-F), l’allocation de fin de formation (AFF), l’allocation en faveur des demandeurs d’emploi en formation (AFDEF) et la rémunération de fin de formation (R2F) Plusieurs dispositifs permettent d’indemniser un demandeur d’emploi en formation à l’épuisement de ses droits à l’aide au retour à l’emploi-formation. L’allocation de solidarité spécifique : le versement de l’allocation de solidarité spécifique est maintenu pour le demandeur d’emploi qui suit une action de formation non rémunérée, quelle que soit sa durée, dès lors que la participation à une telle action est constitutive d’une démarche active de recherche d’emploi. Cette allocation est alors dénommée « allocation de solidarité spécifique -formation » (ASS-F). L’allocation de fin de formation (AFF) a été instituée par la loi du 17 juillet 2001. Elle est versée à l’expiration des droits à l’allocation d’assurance chômage (AREF) jusqu’au terme de la formation. Son montant est égal à celui de l’AREF. Ce dispositif garantit ainsi la continuité des revenus du demandeur d’emploi indemnisé pendant toute la durée de sa formation. La loi de finances pour 2009 a supprimé le flux d’entrées concernant l’AFF en vue de simplifier les modalités de prise en charge de l’indemnisation des formations des demandeurs d’emploi. Toutefois, afin de soutenir l’accès des demandeurs d’emploi à la formation, le Gouvernement a créé, à titre transitoire pour les formations prescrites en 2009, une allocation en faveur des demandeurs d’emploi en formation (AFDEF). Cette allocation, qui répondait aux mêmes conditions d’octroi que l’AFF, était attribuée et versée par Pôle emploi. En application de l’accord entre l’État et le Fonds unique de péréquation (FUP) du 21 avril 2009 sur la mise en œuvre d’un dispositif exceptionnel de formation professionnelle en faveur du maintien de l’emploi et du développement des compétences, l’AFDEF était financée à parité par l’État, dans le cadre du Plan de relance, et par le FUP. L’AFDEF a été reconduite pour une année en 2010 par le décret n° 2010-574 du 31 mai 2010. Les coûts relatifs au stock de bénéficiaires de l’AFF et de l’AFDEF sont entièrement à la charge de l’État. En 2014, Pôle emploi a versé moins de 3 M€ au titre de l’AFF et de l’AFDEF 2009 et 2010. Il a également versé 13 M€ au titre de l’ASS-F. En 2011, le Gouvernement et le FPSPP ont décidé de créer un nouveau dispositif, la rémunération de fin de formation (R2F), destiné à assurer un revenu de remplacement aux demandeurs d’emploi suivant une formation dont la durée excède celle de leur droits à indemnisation au titre de l’assurance chômage. Cette aide est attribuée selon les mêmes conditions que l’AFDEF (la formation doit être qualifiante et concerner un métier en tension). Le montant attribué dans le cadre de la R2F est égal au dernier montant journalier de l’ARE formation (AREF), de l’ASR ou de l’ATP perçu par l’intéressé à la date d’expiration de ses droits à cette allocation et dans la limite de 652,02 € par mois. Cette aide est cofinancée par l’État et le FPSPP. Ce dispositif a été reconduit les années suivantes. Pôle emploi a versé 216 M€ aux bénéficiaires de la R2F en 2014 au titre des formations prescrites de 2011 à 2014.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 <!-- tableau id=p134-t155 pages=134 -->
 - **Titre** : Effectifs des bénéficiaires de l’AFF / AFDEF et de la R2F :
@@ -3792,7 +3663,6 @@ Pour les encours, données séries définitives pour 2010 et 2011, et semi-défi
 Le concours de l'État et des conseils régionaux à la rémunération des stagiaires de la formation professionnelle figure aux articles L.6341-1 et suivants du titre IV du livre III de la sixième partie du code du travail. Pour bénéficier de la rémunération du RPS, la formation doit être agréée par l'État au niveau national ou déconcentré (Préfet de région, Préfet de département) ou par les Conseils régionaux (président du Conseil Régional) et comporter, pour un stage à temps plein, une durée maximum de trois ans et minimum de quarante heures. L'agrément constitue la procédure unique d'ouverture du droit à rémunération. Le RPS est exclusif du bénéfice de l'assurance chômage et concerne donc les demandeurs d'emploi non indemnisés et les bénéficiaires du régime de solidarité. La couverture sociale (maladie, maternité, invalidité, décès, vieillesse) est attachée à l'agrément. Les dispositions de l'article L.6342-3 du code du travail prévoient la prise en charge des cotisations de sécurité sociale pour les stagiaires non rémunérés. Par ailleurs, il est prévu la prise en charge des frais de transport et (ou) d'hébergement. Les montants des rémunérations sont fixés par décret, la dernière revalorisation a été effectuée au 1er janvier 2003. Le nombre de barèmes forfaitaires a été réduit et le barème qui concerne le plus grand nombre de stagiaires est passé de 637,74 euros à 652,02 euros. L'État, dans le cadre des crédits de rémunération du ministère en charge de l’emploi, finance la rémunération principalement au titre d'agréments déconcentrés, notamment la prise en charge de la formation des publics spécifiques, principalement des travailleurs handicapés, et d’agréments nationaux. Le montant total des crédits affectés à ces dispositifs s’établit pour l’État à 147 M€ en 2014. Il importe de souligner que la loi du 5 mars 2014 a achevé de transférer cette compétence aux conseils régionaux.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 135 -->
 
 <!-- tableau id=p135-t139 pages=135 -->
 | Financeur | Type agréments | Pourcentage / Type agrément | 2014 (en M€uros) | Nombre de stagiaires | Nombre de mois stagiaires rémunérés |
@@ -3810,7 +3680,6 @@ Le concours de l'État et des conseils régionaux à la rémunération des stagi
 Le faible niveau de qualification des demandeurs d‘emploi handicapés représente le frein principal à leur accès et à leur maintien dans l’emploi : près de 80% d’entre eux ont en effet un niveau de qualification inférieur ou égal au BEP. Faciliter l’accès à la formation professionnelle et à la qualification constitue donc un levier d’action important pour lutter efficacement contre le chômage de ce public fragile. A ce titre, le développement de la formation professionnelle constitue un axe essentiel des plans régionaux pour l’insertion des travailleurs handicapés (PRITH) qui rassemblent les engagements respectifs des acteurs de la politique d’emploi des travailleurs handicapés au niveau régional. De même, il s’agit d’un des principaux objectifs poursuivis par la convention nationale relative à l’emploi des travailleurs handicapés conclue le 27 novembre 2013 entre l’État, Pôle emploi, l’Agefiph, le FIPHFP, la CNSA, la CNAMTS, la CCMSA et l’ARF, en application de l’article L. 5214-1 B du code du travail. En 2014, l’État a financé 30 539 actions de formation pour les personnes handicapées, dont 15 723 actions en centres de rééducation professionnelle et relevant de dispositifs de droit commun, soit une hausse de 17% sur un an. Le nombre de travailleurs handicapés entrés sur le programme Compétences-clés en 2014 est de 14 816 apprenants, soit une hausse de 45 % sur un an. L’État a donc consacré un budget de 164,5 M€ à ses formations, soit une hausse de 2,6 % par rapport à 2013. Dans le cadre du marché national AFPA « formation des publics spécifiques », les parcours de formation professionnelle pré qualifiante et certifiante des demandeurs d’emploi reconnus travailleurs handicapés, commencés avant la clôture du marché en juin 2012 et se poursuivant en 2014, ont représenté un coût pédagogique de 0,3 M€ en 2014, pris en charge par l’Agefiph et le FIPHFP. Les Conseils régionaux ont formé 17 700 stagiaires et ont mobilisé un budget de 141,6 M€ soit une hausse de 4% par rapport à 2013. Enfin, l’Agefiph et le Fiphfp ont financé 44 794 actions de formation pour les travailleurs handicapés (contrats d’alternance primés compris, hors actions cofinancées avec l’État ou les conseils régionaux) pour un budget de 104,1 M€ (+ 7,8 % par rapport à 2013). Ainsi globalement, en 2014, 93 033 actions de formation ont été financées soit une hausse annuelle de 3,6 %, pour un budget total de 410,5 M€ (+ 3,4%). Les données chiffrées ci-dessus, autres que celles relevant de l’Agefiph, ont été fournies par l’ASP. Elles permettent de recenser les formations pour lesquelles les personnes handicapées ont bénéficié d’une rémunération, gérée par l’ASP. Ces données ne sont donc pas exhaustives, des actions de formation ayant pu être réalisées par ailleurs, notamment par exemple au profit de personnes handicapées non rémunérées pour suivre leur formation, de personnes handicapées salariées ou encore dans le cadre de dispositifs de droit commun n’identifiant pas la qualité de travailleur handicapé de leurs bénéficiaires.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 #### 1.6.2 Les interventions en faveur des personnes détenues
 
@@ -3821,7 +3690,6 @@ L’article 2 de la Loi pénitentiaire du 24 novembre 2009 dispose que « le ser
 pénitentiaire ; - prévoir si nécessaire des déclinaisons territoriales spécifiques. Ces conventions s’appliquent à compter du 1er janvier 2015 pour l’ensemble des établissements en gestion publique, et au 1er janvier 2016 la date d’extinction des contrats de marchés pour les établissements en gestion déléguée. S’agissant des mineurs détenus dans les établissements pénitentiaires  pour mineurs ou dans les quartiers mineurs au sein des établissements, les régions peuvent définir des modalités particulières pour leur prise en charge dans le champ de la formation professionnelle.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 137 -->
 
 ### 2. La sécurisation des parcours
 
@@ -3856,7 +3724,6 @@ Il garantit à toute personne :
 Il facilite l'accès à la formation et le recours, le cas échéant, au compte personnel de formation. En outre, il favorise l’égal accès des femmes et des hommes aux filières de formation et contribue à développer la mixité des métiers.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 Tous les organismes contribuant au service public régional de l’orientation conservent leurs rattachements administratifs, leurs spécificités statutaires, leurs missions ainsi que leurs conditions d’exercice. Ils partagent néanmoins les valeurs et les objectifs définis dans l’accord cadre national conclu en novembre 2014 entre l’Etat et l’Association des Régions de France (ARF), déclinés dans les différentes conventions de partenariat et notamment dans les conventions régionales de coordination de l’emploi, de l’orientation et de la formation prévue à l’article L. 6123-4 du code du travail.
 
@@ -3885,7 +3752,6 @@ couverture du territoire national et de leurs missions en matière de conseil et
 régionaux du CEP, après concertation au sein du bureau du Comité régional de l'emploi, de la formation et de l'orientation professionnelles.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 139 -->
 
 Le conseil en évolution professionnelle est déployé au plus près des personnes dans les bassins de vie et d’emploi, dans le cadre du service public régional de l’orientation, en application de l'article L. 6111-6 du code du travail. Sa mise en œuvre fait l’objet d’un suivi aux plans national et régional, organisé au sein du CNEFOP et des CREFOP.
 
@@ -3914,7 +3780,6 @@ L’organisation du réseau est par ailleurs appelée à évoluer pour tenir com
 Leur financement est assuré de manière prédominante par des fonds provenant des contrats de plan entre l’État et la région renégociés en 2014 pour la période 2015-2020. Les autres financements correspondent généralement, soit à des projets spécifiques financés par l’État ou la Région, soit à des projets au titre du FSE. Les Régions restent les premiers financeurs de ces structures.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 Ces structures sont chargées de trois missions essentielles :
 
@@ -3931,7 +3796,6 @@ En outre, ces structures sont sollicitées pour participer à la mise en œuvre 
 D’après l’enquête Information et vie quotidienne de l’Institut national de la statistique et des études économiques en 2011, 7 % des adultes de 18 à 65 ans en France sont illettrés, soit 2,5 millions de personnes qui ne maîtrisent pas suffisamment la lecture, l’écriture, le calcul et les compétences base pour être autonomes dans des situations simples de la vie quotidienne. Ces chiffres démontrent un progrès puisqu’en 2004, 9 % de la population, soit 3,1 millions de personnes, étaient en situation d’illettrisme. Dans le prolongement de la recommandation du Parlement européen et du Conseil n° 2006/962/CE du 18 décembre 2006 sur les compétences clés pour l’éducation et la formation tout au long de la vie, le ministère de l’emploi a mis en place dans les régions le programme Compétences clés, un parcours de formation aux compétences fondamentales dont les dates, le rythme et le contenu sont personnalisés en fonction du projet d’insertion professionnelle de chaque apprenant. Par ailleurs, le site internet ROSACE permet au service public de l’emploi et à plusieurs structures d’insertion par l’activité économique de prescrire en ligne la formation Compétences clés. Les principaux prescripteurs sont : Pôle Emploi, les Missions locales et Cap Emploi. Moins de deux semaines après la prescription, l’organisme de formation invite l’apprenant à un rendez-vous avec son formateur référent, au plus près de son domicile. En 2014, on constate une baisse du taux d’accès à l’emploi ou à une formation qualifiante à l’issue d’une formation aux compétences-clefs est passé de 44% en 2012 et 42% en 2013 à 40,33% en 2014. En termes de profils des apprenants, presque les 2/3 des bénéficiaires étaient des femmes et pratiquement la moitié des apprenants était demandeur d’emploi depuis moins d’un an au moment de la prescription. 30,27% bénéficiaient de minima sociaux au moment de la prescription et 16,55% sont RQTH. Enfin, 42,83% ont un niveau CAP/BEP (88% des apprenants ont un niveau inférieur au bac). La réforme de la formation professionnelle engagée par la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale vise à faciliter l’accès à la formation de ceux qui en ont le plus besoin et aux moins qualifiés, avec des financements ciblés sur les personnes qui ne maîtrisent pas les compétences de base. Le socle de connaissances et de compétences professionnelles, déjà évoqué par les partenaires sociaux dans l’Accord national interprofessionnel du 5 octobre 2009, voit donc sa mise en œuvre concrétisée par la loi du 5 mars 2014. Ainsi, le décret du 13 février 2015 définit le socle comme «l’ensemble des connaissances et des compétences qu’il est utile pour un individu de maîtriser afin de favoriser son accès à la formation professionnelle et son insertion professionnelle (…). Ces connaissances et compétences sont également utiles à la vie sociale, civique et culturelle de l’individu». Par ailleurs, dans le cadre du transfert de compétences entre l’État et la Région en matière de lutte contre l’illettrisme fixé par la loi du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale, les crédits du ministère chargé de l’emploi dédiés au programme Compétences clés ont été transférés aux Régions par la loi de finances pour l’année 2015. Dans ce cadre, par instruction du 22 août 2014, la Délégation générale à l’emploi et à la formation professionnelle a indiqué à ses services déconcentrés que, dans les territoires où la Région souhaiterait s’appuyer de manière temporaire sur les dispositifs qui étaient gérés par les services de l’État, une transition serait possible selon les modalités suivantes : un changement de pouvoir adjudicateur entre l’État et la Région pourrait être effectué avec effet au 2 janvier 2015. Cette décision peut impliquer une prolongation concomitante des marchés publics de l’État pour une durée pouvant s’étendre jusqu’au 31 juillet 2015, date laissant aux Régions un délai raisonnable pour le lancement de leur propre dispositif.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 141 -->
 
 #### 2.3. La politique de certification
 
@@ -3946,7 +3810,6 @@ Conformément aux articles L335-5 et L335-6 du code de l’éducation, les certi
 La Commission nationale de la certification professionnelle (CNCP) a été instituée par la loi du 17 janvier 2002 créant le droit à la validation des acquis de l'expérience et a été chargée notamment de la création du répertoire national des certifications professionnelles (RNCP). Y sont enregistrés de droit les diplômes et titres délivrés au nom de l’État, et sur demande les certifications des autres organismes. Le répertoire national des certifications professionnelles (RNCP) a été ouvert au public sur le portail de la CNCP en mai 2004. Depuis sa création, le RNCP est alimenté par les fiches descriptives des certifications, établies de manière homogène : conformément aux dispositions législatives et réglementaires, les diplômes et les titres sont classés par domaine d'activité et par niveau, les certifications de branche (CQP) par domaine d'activité. Un effort de rationalisation du nombre de fiches, en particulier dans le domaine de l’enseignement supérieur a été entrepris. Le RNCP est aussi depuis 2010, le support du cadre national de référence français pour l’Union Européenne. Par conséquent, la CNCP est  en charge d’un dispositif national qui fait référence dans le domaine de la certification professionnelle et de la formation tout au long de la vie.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 <!-- tableau id=p142-t134 pages=142 -->
 - **Titre** : État des lieux en décembre 2014 (source CNCP)
@@ -3975,7 +3838,6 @@ Répertoire national des certifications professionnelles
 Le ministère chargé de l’emploi développe une politique de certification s’appuyant sur la conception et la délivrance des titres professionnels, essentiellement sur les premiers niveaux de qualification. Par cette politique, le ministère chargé de l’emploi entend permettre un accès à la qualification, en particulier, aux personnes sorties de formation initiale sans qualification reconnue. Les titres attestent de compétences professionnelles qui permettent une opérationnalité directe dans l’emploi. Les jurys, composés uniquement de professionnels, évaluent les candidats sur la base d’une mise en situation professionnelle. Par ailleurs, la construction des titres en modules, appelés certificats de compétences professionnelles (CCP), autorise un accès au titre par capitalisation sur une période de cinq ans. Ceci favorise l’accès au titre pour des publics adultes. Les titres professionnels (TP) sont au nombre de 255. Ils sont créés sous la responsabilité de la DGEFP, après avis des partenaires sociaux au sein de commissions professionnelles consultatives (CPC), et sont inscrits de droit au Répertoire National des Certifications Professionnelles.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 143 -->
 
 Les sessions de validation qui les sanctionnent sont organisées dans des centres autorisés par les préfets de région (AFPA et autres centres) ; le contrôle de conformité des sessions ainsi que la délivrance des certificats obtenus sont assurés par les Unités territoriales des Direccte. En 2014, le dispositif a poursuivi sa croissance, 124 286 candidats se sont présentés au titre et 98 364 l’ont obtenu.
 
@@ -3993,7 +3855,6 @@ Les sessions de validation qui les sanctionnent sont organisées dans des centre
 En 2014, le taux d’accès à l’emploi après l’obtention du titre professionnel a été de 66,6%.  Il enregistre une légère hausse de plus d’un point par rapport à 2013 (64,7%). La détention du titre professionnel demeure, toutefois, un facteur favorable à l’insertion ou à la réinsertion puisqu’un écart de 25 points existe entre les personnes ayant obtenu le titre et qui ne l’ont pas obtenu. Le titre apparaît donc comme un passeport efficace pour l’emploi. Parmi les titres les plus demandés figure l’Assistant de vie aux familles (10 090 candidats dont 984 par VAE) qui contribue à la professionnalisation du secteur des services à la personne. Les titres de la conduite routière comptent également de nombreux candidats (19 378 candidats sur les 3 titres de conducteur routier) avec un taux d’accès à l’emploi de plus 85 %).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 #### 2.4. La validation des acquis de l’expérience
 
@@ -4023,7 +3884,6 @@ En 2014, le nombre de candidats présentés à un titre du ministère en charge 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2014 LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE Formation professionnelle 145 -->
 
 <!-- tableau id=p145-t124 pages=145 -->
 - **Titre** : Nombre de certifications complètes délivrées
@@ -4053,7 +3913,6 @@ Il n’existe pas de système d’information unique pour suivre les candidats �
 - Utilisation de la VAE comme « atout collectif » au sein des politiques d’emploi Depuis la loi du 13 août 2004, une partie des compétences de l’État relatives à la mise en œuvre des différentes étapes du processus de VAE a été transférée au conseil régional : l’information et le conseil sur la VAE, l’accompagnement des demandeurs d’emploi candidats à la VAE excepté pour les titres professionnels du Ministère chargé de l’emploi. La Délégation Générale à l’Emploi et à la Formation Professionnelle (DGEFP) a un rôle reconnu de coordination interministérielle de l’ensemble des ministères certificateurs et de l’ensemble des acteurs intervenant sur la VAE qui se traduit par des groupes de travail et des consultations, notamment sur la procédure, la mise en œuvre et le suivi du dispositif de VAE. Dans le cadre des contrats de plan État/région, l’État (DGEFP) cofinance les centres d’animation, de ressources et d’information sur la formation (CARIF/OREF) ayant pour mission de réaliser des actions de professionnalisation et d’animation des centres de conseil en VAE et de conduire des enquêtes de cohortes sur la VAE. La recommandation européenne du 20 décembre 2012 relative à la validation de l'apprentissage non formel et informel (en France, la VAE) a invité l’ensemble des États membres à mettre en place, d’ici à 2018, des modalités de validation des apprentissages non formels et informels afin de permettre aux citoyens d’obtenir une qualification complète ou partielle. De nombreux rapports remis au Parlement ont depuis émis un certain nombre de préconisations pour permettre à la France de conserver son avancée en matière de VAE. Il s’agit, notamment de se doter d’un système d’évaluation et de suivi des parcours prenant en compte l’ensemble des certificateurs publics et privés, nationaux et locaux mais également de monter en puissance sur ce dispositif.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Formation professionnelle LES INTERVENTIONS EN MATIÈRE DE FORMATION PROFESSIONNELLE PLF 2015 -->
 
 La loi du 5 mars 2014 a parachevé la décentralisation de l’accompagnement à la VAE avec une extension de la responsabilité des régions en matière de VAE. Il est réaffirmé qu’elles peuvent conduire des actions de sensibilisation et de promotion de la VAE et contribuer à des projets collectifs. Le décret du 12 novembre 2014 portant diverses mesures relatives à la VAE apporte une simplification relative aux conditions d’éligibilité à la VAE des personnes d’un niveau infra V. Il détermine le périmètre et le contenu de l’accompagnement et désigne les CREFOP et le CNEFOP comme instances en charge de mettre en place le suivi des parcours des candidats à la VAE et le suivi des effectifs sur chaque étape du processus.
 
@@ -4066,14 +3925,12 @@ En termes d’outillage des démarches, la DGEFP a confié à Centre Inffo la re
 Pôle Emploi…).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 147 -->
 
 # CINQUIÈME PARTIE
 
 ## Les organismes de formation
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 #### Important : La section suivante, portant sur les prestataires de formation continue, est en cours d’actualisation au moment de la publication de l’annexe budgétaire 2016. Sont présentées ici les données 2012. Les données 2013-2014 feront l’objet prochainement d’une publication (Dares).
 
@@ -4090,7 +3947,6 @@ En 2012, 62 658 prestataires de formation continue, à titre principal ou second
 [^40]: 40 Les heures-stagiaires sont le cumul des heures suivies par chaque stagiaire. 41 Certaines données relatives aux années précédentes ont fait l’objet de révisions, notamment les heures-stagiaires et la durée de formation qui ont été sensiblement révisées à la baisse suite aux corrections apportées par certains organismes de grande taille. De ce fait, certaines différences peuvent apparaître par rapport à la publication précédente [1], en particulier le nombre total d’heures stagiaires réalisées par les prestataires de formation en 2011 est de 1 108 582 (contre 1 151 908 initialement publié).
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 149 -->
 
 ##### Graphique 1 : Prestataires de formation et chiffre d'affaires
 
@@ -4127,7 +3983,6 @@ Champ : organismes ayant réalisé des actions de formation continue
 à titre principal ou secondaire ; France entière. Source : bilans pédagogiques et financiers ; traitement Dares. En 2012, comme en 2011, 97 % des organismes de formation relèvent du secteur privé (à but lucratif, non lucratif et formateurs individuels). Ils réalisent 79 % du chiffre d’affaires pour 86 % du total des stagiaires accueillis. Le nombre de stagiaires formés par le secteur privé s’accroît (+2,6 %) ainsi que celui des heures-stagiaires réalisées (+3,2 %), pour un chiffre d’affaires en hausse de 3,4 %. Néanmoins, le bilan des organismes du secteur privé est contrasté selon leur statut : le chiffre d’affaires stagne pour les prestataires à but non lucratif (+0,9 %) et recule pour les formateurs individuels (-4,4 %) alors qu’il progresse pour  les organismes à but lucratif (5,3 %) Les prestataires privés à but lucratif, soit plus d’un organisme privé sur deux, sont parmi les plus dynamiques en 2012. À eux seuls, ils réalisent environ la moitié de l’activité de l’ensemble du secteur, avec 54 % des stagiaires formés, 45 % des heures-stagiaires dispensées et 50 % du chiffre d’affaires réalisé. Le nombre de stagiaires formés et d’heures-stagiaires réalisées progressent (respectivement +5,4 % et 7,4 %), alors qu’il recule quasiment chez tous les autres prestataires du secteur privé. En 2012, les organismes privés à but non lucratif (associations, syndicats, coopératives, fondations…) représentent un prestataire sur cinq mais leur part de marché recule par rapport à 2011 (-1 point en termes de chiffre d’affaires, de stagiaires et d’heures-stagiaires). Le nombre de stagiaires formés recule plus (-3,4 %) que le nombre d’heures-stagiaires réalisées (-0,6 %) alors que le chiffre d’affaires se maintient (+0,9 %). Les prestataires individuels enregistrent un net recul de leur chiffre d’affaires (-4,4 %) qui s’explique notamment par une baisse importante du nombre d’heures-stagiaires (-10 %). La hausse du nombre de stagiaires formés (5,6 %) n’a pu compenser le raccourcissement de la durée de formation. Alors qu’ils représentent 23 % de l’ensemble des prestataires, ils accueillent moins d’un stagiaire sur dix et ne réalisent que 3 % du chiffre d’affaires et 6 % des d’heures-stagiaires dispensées. En 2012, le chiffre d’affaires des organismes publics et parapublics progresse à un rythme légèrement supérieur à l’ensemble des secteurs (+4,5 %). Alors que  le nombre de stagiaires formés recule (-0,7 %), le nombre des heures-stagiaires réalisées est en hausse (+6,5 %) expliquant en partie l’augmentation du chiffre d’affaires : des formations sensiblement plus longues et peut être aussi plus coûteuses. S’ils ne représentent que 3 % du secteur en nombre de prestataires, ils ont formé 14 % des stagiaires, assuré 27 % des heures-stagiaires et réalisé 21 % du chiffre d’affaires du marché des prestataires. L’Éducation nationale, avec le Cnam, le Cned et les Groupements d’établissements publics locaux d’enseignement (Greta), représente un tiers du chiffre d’affaires généré par les organismes publics (soit 7,1 % du chiffre d’affaires de l’ensemble des prestataires de formation continue) (tableau 2). Les grandes écoles et les universités pèsent pour 30 % du chiffre d’affaires de l’ensemble des établissements relevant de l’Éducation nationale. Les autres établissements publics ou parapublics (hors organismes consulaires mais y compris l’association nationale pour la formation professionnelle des adultes (Afpa)42) pèsent pour près de 12 %. La hausse encore soutenue du chiffre d’affaires réalisé par l’Afpa en 2012² s’explique essentiellement par le fait que, suite à la fin du régime des subventions avec les conseils régionaux et le passage accéléré, ces dernières années, à un mode de financement par convention, dans le cadre d’une réponse à appel d’offres, l’Afpa comptabilise dorénavant dans ses bilans pédagogiques et financiers les produits en provenance des régions qui correspondaient précédemment à des subventions et n’étaient à ce titre pas recensées dans ces bilans. Avec environ 62 600 organismes, le secteur de la formation est plutôt atomisé. Néanmoins, les plus gros organismes concentrent une part importante de l’activité. Ainsi, 1 % des organismes ont réalisé en 2012 un chiffre d’affaires supérieur à 3 millions d’euros et 44 % du chiffre d’affaires global en formant 31 % des stagiaires et en assurant 32 % des heures-stagiaires. À l’autre extrême, les organismes réalisant moins de 150 000 euros de chiffre d’affaires représentent 82 % des organismes, mais ne forment que 22 % des stagiaires pour 15 % des heures-stagiaires. Les organismes les plus récents43  (moins de trois ans d’activité) représentent 33 % de l’ensemble des prestataires mais ils ne réalisent qu’un dixième environ de l’ensemble de l’activité des prestataires de formation, en termes de chiffre d’affaires réalisé, de nombres de stagiaires formés et d’heures-stagiaires effectuées. A l’inverse les prestataires de plus de 10 ans (37 % des organismes) réalisent 50 à 60 % de l’activité de formation.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 <!-- tableau id=p150-t333 pages=150 -->
 | Tableau 1 : Les organismes de formation en 2012 | + | Tableau 1 : Les organismes de formation en 2012 › Organismes › (en nombre) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Chiffre d'affaires › (en millions d'euros) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre de stagiaires (2) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) | Tableau 1 : Les organismes de formation en 2012 › Nombre d'heures-stagiaires (3) › (en milliers) | Tableau 1 : Les organismes de formation en 2012 › Évolution 2012/2011 › (en %) |
@@ -4160,7 +4015,6 @@ Champ : organismes ayant réalisé des actions de formation continue
 [^42]: 42 L’Afpa a été maintenue dans le secteur public et parapublic pour des raisons de continuité des données et du fait de ses liens privilégiés avec l’Etat et le service public de l’emploi compte tenu de son histoire. 43 Année de début ou de reprise de leur activité effective (encadré 2).
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 151 -->
 
 Encadré 1
 
@@ -4175,7 +4029,6 @@ La formation continue est un marché ouvert, pour lequel les textes fondateurs n
 En 2012, comme les années précédentes, les achats de formation des entreprises représentent plus de la moitié des recettes des organismes, 38 % étant directement versés par les employeurs et 18 % transitant par les organismes paritaires collecteurs agréés (OPCA) des fonds de la formation continue (tableau 2). Les administrations publiques, de leur côté, représentent la deuxième source de revenu pour les organismes de formation (26 %), après les entreprises. Elles contribuent pour 6 % aux revenus des prestataires en tant qu’employeur mais à hauteur de 20 % pour la formation d’autres publics. Les particuliers participent à hauteur de 7 % du chiffre d’affaires des prestataires. Les produits provenant de contrats conclus avec d’autres organismes de formation en sous-traitance ou en co-traitance contribuent pour 5 %. Enfin, les produits résultant de formations facturées à des entreprises étrangères et se déroulant à l'étranger, de la vente d'outils pédagogiques, des redevances pour concessions et brevets liés à la formation et les autres produits en lien avec la formation professionnelle représentent 7 % des ressources des prestataires de formation représentent 7 % des ressources des prestataires de formation. En 2012, les ressources en provenance des organismes collecteurs (+7,7 %) progressent plus que les ressources en provenance des entreprises (+2,8 %). Les entreprises comme les OPCA s’adressent principalement aux organismes de formation privés à but lucratif (respectivement 69 % et 52 % de leur dépense) et renforcent ce choix par rapport à 2011 (respectivement +0,9 et 0,8 point). Le recours à un prestataire privé à but non lucratif est beaucoup moins fréquent, surtout pour les entreprises (19 % de leur dépense contre 28 % pour les OPCA). Lorsque les administrations publiques renoncent à former en interne leurs agents et utilisent les compétences d’un prestataire, elles se tournent très largement vers les établissements publics (61 %) comme, par exemple, le centre national de la fonction publique territoriale (CNFPT). Quand elles recourent aux prestataires du secteur privé, c’est davantage au secteur à but lucratif (29%, contre 9 % pour le secteur à but non lucratif). En 2012, elles ont accru le recours au secteur privé lucratif (+0,7 point) et réduit l’appel au secteur non lucratif (-0,9 point). Les dépenses de formation des pouvoirs publics en faveur de publics autres que leurs propres agents – généralement des personnes en recherche d’emploi - (près de 20 % des ressources des prestataires de formation) s’orientent à hauteur de 60 % vers des formations réalisées par des organismes privés, essentiellement à but lucratif. En 2012 néanmoins, le recours au public a augmenté (+1,6 points), au détriment du privé. Les dépenses de formation des pouvoirs publics proviennent pour 49 % des régions, 18 % de l’État, 14 % de Pôle emploi, 4 % des instances européennes, notamment le Fonds social européen et 15 % d’autres financeurs publics (départements, communes ou autres collectivités publiques, Agefiph44…). Les achats de formation des particuliers progressent à un rythme inférieur à l’ensemble (+2,4 %).
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 <!-- tableau id=p152-t301 pages=152 -->
 - **Titre** : Tableau 2 Répartition des produits selon le statut des prestataires en 2012 (en %)
@@ -4200,7 +4053,6 @@ En 2012, comme les années précédentes, les achats de formation des entreprise
 [^44]: 44 Agefiph : association de gestion du fonds pour l'insertion professionnelle des personnes handicapées.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 153 -->
 
 Les particuliers (au sens de personnes physiques qui autofinancent leur formation) sont plus nombreux à se former qu’en 2011 : +2,3 %, soit une augmentation du même ordre que l’ensemble des stagiaires, d’où le maintien de leur part dans l’ensemble des stagiaires formés (5,2 %). Contrairement aux années précédentes où ils avaient tendance à privilégier nettement les organismes privés à but non lucratif, ils se partagent à part quasi égale entre les organismes publics et parapublics et ceux privés à but lucratif et non lucratif. Les autres stagiaires (jeunes non-inscrits comme demandeurs d’emploi, travailleurs non-salariés, bénévoles, agents publics de la fonction publique d’État, territoriale ou hospitalière,…) sont à peine plus nombreux à se former en 2012 qu’en 2011 (+0,9 %).
 
@@ -4243,7 +4095,6 @@ Tableau 4 : Répartition des stagiaires selon le statut des prestataires pour ch
 * Les données concernant les objectifs de formation sont présentés pour la première fois depuis le nouveau questionnement mis en place dans le bordereau en 2007 qui a remplacé le niveau de la formation dispensée par les objectifs généraux des prestations dispensées. Jusqu’à présent, les résultats obtenus jusque là indiquaient que les organismes de formation n’avaient pas tous encore intégré cette modification et continuaient de répondre en termes de niveaux visés plutôt que de certifications enregistrées au RNCP. En 2012, les résultats se sont stabilisés en structure et sont donc présentés en structure mais pas encore en évolution. Champ : organismes d'enseignement ou de formation continue ayant réalisé des actions de formation continue ; France entière. Source : Bilans pédagogiques et financiers ; traitement Dares.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 En 2012, une formation dure 48 heures en moyenne (tableau 5). La durée des formations s’accroît ainsi d’1 heure environ, mettant fin à un recul entamé depuis plusieurs années (représentant au total 20 heures depuis dix ans (graphique 2)). Elle augmente surtout pour les demandeurs d’emploi et les particuliers. Parmi les publics formés, les salariés, plus nombreux à se former qu’en 2011, restent à 37 heures de formation en moyenne. Les demandeurs d’emploi ont bénéficié d’un temps moyen passé en stage en forte progression (+10 heures). Il s’accroît dans tous les secteurs, à l’exception du secteur privé à but lucratif (-1 heure). Les particuliers, qui traditionnellement suivent les formations en moyenne les plus longues (117 heures) se sont tournés vers des formations encore plus longues (+13 heures). La durée de formation des autres publics progresse moins (+1 heure). La durée moyenne des formations progresse à un rythme supérieur à la moyenne dans le secteur privé à but lucratif et non lucratif (+1 heure) et le secteur public et parapublic (+7 heures) mais recule fortement chez les formateurs individuels (-8 heures). En 2012, les formations des spécialités des services demeurent les plus suivies, avec 67 % des stagiaires et 62 % des heures-stagiaires (tableau 6) et sont les seuls grands domaines de formation à accroître leur part de marché (respectivement +1,6 et 0,7 point par rapport à 2011). Les formations au développement personnel forment quasiment le même nombre de stagiaires que les disciplines générales (respectivement 13 % et 12 %) mais réalisent traditionnellement un peu moins d’heures-stagiaires (11 contre 14 %)45. Si la proportion de stagiaires formés au développement personnel recule (-1,0 %) celle des heures-stagiaires augmente (+0,4 %) essentiellement en raison du nombre d’heures de formation du Centre national d’enseignement à distance. Enfin, 9 % des stagiaires se forment dans les spécialités de la production mais leur part recule légèrement (-0,3 point).
 
@@ -4288,7 +4139,6 @@ Champ : organismes ayant réalisé des actions de formation continue
 [^45]: 45 Cet ensemble recouvre à la fois des stages visant à l’insertion ou à la réinsertion (aide à la définition de projet, remobilisation) et des stages visant à améliorer les compétences relationnelles, mentales ou organisationnelles.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 155 -->
 
 <!-- tableau id=p155-t128 pages=155 -->
 - **Titre** : Tableau 5 : Durée moyenne des formations selon les publics et le statut des prestataires en 2012 (en heures)
@@ -4322,7 +4172,6 @@ Champ : organismes ayant réalisé des actions de formation continue
 En 2012, les dix spécialités de formation les plus dispensées cumulent 59 % des stagiaires et 50 % des heures-stagiaires (tableau 7). Elles sont en moyenne plus courtes (38 heures) que l’ensemble des formations (48 heures) et leur durée recule de près d’une heure par rapport à 2011. Les neuf premières sont des spécialités de services et la dixième concerne la formation aux disciplines générales. Les formations à la sécurité des biens et des personnes (y compris hygiène et sécurité) arrivent toujours nettement en tête avec 12,7 % des stagiaires. Elles attirent une plus grande proportion de stagiaires qu’en 2011 (+1 point) mais leur durée moyenne diminue (21 heures contre 23 en 2011). Ce sont toujours les formations les plus courtes parmi les dix spécialités. Leur organisation répond aux dispositions légales : la loi du 6 décembre 1976 relative à la prévention des accidents du travail, reprise dans l’article L. 4141-2 du code du travail, oblige en effet l’employeur à organiser une formation pratique et appropriée à la sécurité pour les salariés qu’il embauche ou qui changent de poste. De plus, depuis 2002, toutes les entreprises doivent tenir à jour un document unique d’évaluation des risques professionnels et établir un programme annuel de prévention de ces risques. Enfin, depuis 2004, ces formations sont imputables sur le montant de la participation des entreprises lorsqu’elles s’insèrent dans le cadre d'actions de formation professionnelle continue entendues au sens de l'article L. 6313-1 du code du travail. Les formations aux spécialités de santé viennent en deuxième place, comme en 2011, avec 7,3 % des stagiaires formés, soit près d’un point de plus qu’en 2011 pour des heures-stagiaires réalisées quasi-inchangées. Les formations dispensées y sont plus courtes qu’en 2011 (45 heures contre 50 en 2011). Les spécialités « Informatique, traitement de l'information, réseaux de transmission des données » se placent à la troisième place et forment 6,3 % des stagiaires comme en 2011 pour une durée de formation inchangée (44 heures). Les formations aux spécialités plurivalentes des échanges et de la gestion et le transport, ainsi que celles de la manutention et du magasinage forment un peu moins de stagiaires qu’en 2011 (moins d’un point) mais parviennent à se maintenir aux quatrième et cinquième places. Ce sont les formations au « développement des capacités d'orientation, d'insertion sociale et professionnelle », destinées principalement aux demandeurs d’emploi et dans le trio de tête des spécialités ces dernières années qui reculent le plus. Elles n’attirent plus que 4,8 % des stagiaires (contre 6,5 % en 2011) et passent de la deuxième à la sixième place. Leur durée augmente fortement en 2012 (39 heures contre 29 en 2011). L’ordre des quatre dernières formations est stable par rapport à 2011. A l’opposé des formations à la sécurité formant le plus de stagiaires et le moins longtemps se trouvent les formations générales formant quatre fois moins de stagiaires mais avec traditionnellement des durées de formation parmi les plus longues. En 2012, leur durée moyenne augmente (65 heures, contre 57 en 2011).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 <!-- tableau id=p156-t240 pages=156 -->
 - **Titre** : Tableau 7 : Les dix premières spécialités de formation en 2012
@@ -4346,7 +4195,6 @@ En 2012, les dix spécialités de formation les plus dispensées cumulent 59 % d
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 157 -->
 
 Encadré 2
 
@@ -4369,7 +4217,6 @@ Qu’il exerce son activité de formation continue à titre principal, à titre 
 Dans les bilans pédagogiques et financiers, le vocable « formation » recouvre un champ plus large que son acception courante. Il intègre notamment des prestations d’évaluation ou d’accompagnement, comme l’accompagnement à la validation des acquis de l’expérience ou les bilans de compétence.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 #### Apports et limites des bilans pédagogiques et financiers
 
@@ -4384,7 +4231,6 @@ Les prestations de formation de l’Association nationale pour la formation prof
 En 2014, parmi les 141 487 personnes entrées en formation, 82 076 étaient des demandeurs d’emploi, soit 58 % des entrées. Ils ont représenté 84% des heures de formation dispensées. On constate en 2014 une baisse de 4,3 % du nombre d’entrées en formation mais seulement de 1,3 % des heures de formation dispensées. L’AFPA a accueilli en formation 4 375 personnes handicapées (5 194 en 2013), 1 355 résidents d’outre-mer (1 145 en 2013), 1 363 militaires en reconversion, 446 détenus et 61 Français de l’étranger.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 159 -->
 
 La répartition par financeur des entrées stagiaires et durées moyennes, figure dans les 2 tableaux ci-dessous :
 
@@ -4409,7 +4255,6 @@ La répartition par financeur des entrées stagiaires et durées moyennes, figur
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 ##### (ii) Durée moyenne des formations
 
@@ -4450,7 +4295,6 @@ La répartition par financeur des entrées stagiaires et durées moyennes, figur
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 161 -->
 
 Certification Les prestations de certification, à l’issue d’un parcours de formation ou de validation des acquis de l’expérience, pour les demandeurs d’emploi et les salariés (tous financeurs confondus : État, Fonds social européen, collectivités territoriales, entreprises)
 
@@ -4502,7 +4346,6 @@ En 2014, l’AFPA a assuré, des actions d’anticipation et d’accompagnement 
 - 555 diagnostics collectifs d’employabilité et de transfert de compétences ;
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 <!-- tableau id=p162-t138 pages=162 -->
 | Services initiés | Etat hors PAS | Org. Insti-tutionnels | Collectivités Territor. | CIF | Marché privé | Total 2014 | Rappel 2013 | % évolutio n |
@@ -4540,7 +4383,6 @@ Confirmer son projet professionnel + Objectif emploi + Trajectoire vers l’empl
 (1)Dont 1 500 jours spécifiques SPE ; et 555 jours Diagnostic d’Employabilité.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 163 -->
 
 #### 2.2. Le Conservatoire national des arts et métiers (Cnam)
 
@@ -4568,14 +4410,12 @@ Le Conservatoire national des arts et métiers (CNAM) est un établissement publ
 Le CNAM est à l’écoute des grands enjeux sociétaux et économiques. À travers vingt-deux laboratoires, propres au CNAM ou en partenariat avec d’autres établissements, il contribue à la compétitivité des entreprises, à la création d’emplois et au développement de l’innovation scientifique et technologique. Les recherches menées portent sur des domaines variés couvrant les sciences de l’ingénieur, les sciences économiques, de gestion et sociales. Le CNAM contribue à la diffusion de la culture scientifique et technique, en particulier à Paris, à travers le Musée des arts et métiers, la Bibliothèque centrale, et l’organisation d’expositions, de manifestations et de conférences destinées à tous les publics.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 #### 2.3. Les groupements du second degré public (GRETA)
 
 En 2013, les établissements secondaires publics regroupés au sein de 193 groupements d’établissements (Greta) ont mis en commun leurs moyens en personnels, en locaux et en équipements pour répondre aux besoins de formation continue. Ils ont accueilli 510 000 stagiaires pour un volume global de 51 millions d'heures stagiaires [1]. Le volume des heures stagiaires a reculé de 2 %, moins toutefois que le nombre de stagiaires (- 4 %). Cela se traduit par un allongement de la durée moyenne des stages jusqu'à une centaine d'heures, qui rattrape un peu le recul enregistré entre 2006 et 2010 (de 132 à 95 heures). En 2014, si elle se confirme, la progression de 5 % du nombre de stagiaires ramène la durée moyenne des stages à son niveau de 2011 (95 heures). Le volume financier généré par l'activité des Greta reste stable, avec un peu moins de 497 millions d’euros en 2013. En revanche, Il progresserait légèrement en 2014 (+ 1 point) [2]. Au niveau académique, les évolutions sont plus marquées. En 2013, les résultats financiers des académies de la Martinique, de la Guyane, de la Réunion et de Poitiers sont en recul de 10 % à 20 %, jusqu'à - 35 % pour le Greta de Mayotte. En revanche, les académies de Besançon, Paris, Grenoble, Montpellier, la Guadeloupe, Nancy-Metz et Limoges ont enregistré des hausses de leur chiffre d'affaires de 7 à 14 %. En 2013, 56 % du chiffre d'affaires du réseau national des Greta est alimenté par des fonds d'origine publique (en provenance de l'Etat, des collectivités territoriales ou des instances européennes). Les fonds publics financent des actions de formation continue en direction de publics spécifiques, en particulier les demandeurs d’emploi qui constituent un public cible des Greta (les fonds provenant des pouvoirs publics lorsqu'ils sont destinés à la formation de leurs agents sont assimilés à des fonds privés). La participation des fonds privés (autofinancement des individus ou fonds provenant des entreprises et organismes paritaires collecteurs agréés dans le cadre du financement de la formation continue) au financement des Greta est minoritaire partout, sauf toujours dans les académies de Paris, Bordeaux et Lyon (de 57 à 73 %) [3]. À l’opposé, l'activité des réseaux des Greta des académies de la Guyane, de la Guadeloupe, de la Corse et de Mayotte dépend plus largement des fonds publics : ceux-ci représentent plus de 70 % du financement de leurs actions.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2016 LES ORGANISMES DE FORMATION Formation professionnelle 165 -->
 
 <!-- tableau id=p165-t158 pages=165 -->
 |  | CA fonds publics | CA fonds privés | Total CA | % fonds publics | % CA total | CA hors GIP FCIP |
@@ -4619,7 +4459,6 @@ MENESR DEPP/ Enquête n°63 Bilan des actions de formation continue dans les Gre
 [^3]: [3] Répartition du chiffre d'affaires (CA) par académie selon l'origine du financement en 2013 (en milliers d'euros)
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Formation professionnelle LES ORGANISMES DE FORMATION PLF 2016 -->
 
 ##### Le réseau des Greta
 
@@ -4634,14 +4473,12 @@ Un stagiaire peut être compté autant de fois que de participations à des acti
 - MENESR-DGESCO pour les données 2008. Pour en savoir plus - http://eduscol.education.fr/
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2016 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 167 -->
 
 # SIXIÈME PARTIE
 
 ## Le contrôle de la formation professionnelle
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Formation professionnelle LE CONTROLE DE LA FORMATION PROFESSIONNELLE PLF 2016 -->
 
 #### 1. Présentation du champ d’intervention des services de contrôle des DIRRECTE / DIECCTE et de la DGEFP
 
@@ -4667,7 +4504,6 @@ L’État exerce un contrôle administratif et financier sur les dépenses de fo
 Répartis sur l’ensemble du territoire au sein des Directions (régionales) des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (DIRECCTE et DIECCTE), les services régionaux de contrôle (SRC) s’assurent du respect de la réglementation et de la bonne utilisation des fonds de la formation professionnelle. A cet effet, ils sont coordonnés par la Délégation générale à l’emploi et à la formation professionnelle (DGEFP) via la Mission organisation des contrôles (MOC) de la Sous-direction des politiques de formation et du contrôle (Sd-PFC). Ils réalisent, par ailleurs, le contrôle des opérations cofinancées par le Fonds social européen (FSE) sous l’autorité fonctionnelle de la Commission interministérielle de coordination des contrôles (CICC). Pour mener à bien ces missions, les SRC et la MOC regroupent 180 agents (Etp) dont 158 susceptibles de faire des contrôles. Les agents de contrôles sont des inspecteurs du travail, des contrôleurs du travail et des agents de la fonction publique de l’État de catégorie A assermentés et commissionnés à cette fin.
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2016 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 169 -->
 
 #### 1.3. Les procédures de contrôle
 
@@ -4687,7 +4523,6 @@ Trois programmes de contrôles ont été menés en 2014 : 1) Le programme annuel
 - le contrôle des actions financées par les OPCA, les OPACIF et les FAF de non-salariés Dans ce cadre, les services devaient vérifier tout d’abord la bonne exécution des formations conduites par les employeurs ou par les organismes de formation particulièrement celles financées par les fonds alloués au titre de la professionnalisation (contrats et périodes de professionnalisation, formations réalisées en externe ou en interne, formations peu ou pas qualifiantes), mais également la réalisation des actions de formations dispensées au titre du congé individuel de formation. Ensuite, il convenait de s’assurer que les actions prises en charge par les collecteurs entraient clairement dans le champ de la formation professionnelle continue, ainsi que de prévenir les dérives de type charlatanesque ou sectaire. Ce programme annuel représente la plus grande partie des contrôles (cf. point 2.1). 2) Un programme spécifique de contrôle de la contribution supplémentaire à l’apprentissage (CSA) (cf. point 2.2). Il s’agissait de poursuivre les contrôles ciblés sur les entreprises qui ne respectent pas les obligations mises à leur charge en matière de recrutement de jeunes par la voie de l’alternance (apprentissage, contrat de professionnalisation…). 3) Enfin, à ces deux programmes, s’ajoute le programme annuel de contrôle des opérations cofinancées par le FSE mené sous l’autorité fonctionnelle de la CICC (cf. point 2.3). Au total 1 684 contrôles ont été engagés au titre de ces trois programmes.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Formation professionnelle LE CONTROLE DE LA FORMATION PROFESSIONNELLE PLF 2016 -->
 
 ##### 1 684 contrôles ont été engagés au titre de trois programmes
 
@@ -4733,7 +4568,6 @@ Les contrôles terminés en 2014 ont donné lieu à 254 décisions préfectorale
 Outre l’activité de contrôle administratif et financier a posteriori des prestataires de formation, les SRC examinent l’ensemble des demandes d’enregistrement des nouveaux organismes de formation.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2016 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 171 -->
 
 <!-- tableau id=p171-t152 pages=171 -->
 - **Titre** : En 2014, 14 815 dossiers ont été déposés dans les services. 12 638 ont été enregistrés et 2 177 dossiers ont été refusés. Les grandes catégories de refus sont les suivantes :
@@ -4779,7 +4613,6 @@ Conformément à l’article 230 H du code général des impôts (CGI) devenu l�
 Les contrôles terminés en 2014 ont donné lieu à 46 décisions préfectorales de versement au comptable public pour un montant total de 640 459 euros.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Formation professionnelle LE CONTROLE DE LA FORMATION PROFESSIONNELLE PLF 2016 -->
 
 #### 2.3. Contrôle d’opérations cofinancées par le Fonds social européen
 
@@ -4788,7 +4621,6 @@ Le Fonds social européen (FSE) est le principal levier financier en faveur de l
 -le défaut de pièces justificatives ou probantes intervient dans 55,84 % des cas ; - des clés de répartition des charges mal évaluées ; des dépenses indirectes mal calculées ; des justificatifs des temps non probants, ces types d’irrégularités concernent chacun un peu plus de 7,5 % des cas ; - l’inéligibilité temporelle représente 5,78 % des cas ; - des dépenses non rattachables à l’opération ; des émargements incomplets et des horaires peu probants, sont concernés chacun pour 4,5 % des cas ; - l’absence de publicité adéquate touche près de 3 % des cas ; - à moindre mesure (0,31 % des cas), des dépenses non supportées par le bénéficiaire ; - s’ajoute une catégorie divers pour 3,14 % des cas.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2016 LE CONTROLE DE LA FORMATION PROFESSIONNELLE Formation professionnelle 173 -->
 
 Par ailleurs, à la demande de la CICC, 50 contrôles supplémentaires ont été menés en 2014 dont 46 opérations portées par des PLIE. Ainsi, au total, 170 contrôles opérations cofinancées par le Fonds social européen ont été menés en 2014. Ils portent sur 182,4 millions d’euros.
 
@@ -4805,7 +4637,6 @@ Le contrôle de la participation des employeurs au développement de la formatio
 -de la réalité et de la conformité des dépenses consenties par l’employeur qui venaient en déduction de son obligation de participation, - du respect du montant minimum de participation consacrée par l’employeur à la formation professionnelle, - de la nature et de la réalisation des actions de formation financées par les OPCA, - du respect de la consultation du comité d’entreprise pour les employeurs de 50 salariés et plus. Depuis le 1er janvier 2015, la participation des employeurs au développement de la formation s’appuie sur deux mécanismes de financement de la formation et la création de nouvelles obligations. Ainsi, l’article L. 6331-1 prévoit que tout employeur concourt au développement de la formation en participant, chaque année, au financement des actions mentionnées aux articles L. 6313-1 et L. 6314-1. Ce financement est assuré par : 1° Le financement direct par l'employeur d'actions de formation, notamment pour remplir ses obligations définies à l'article L. 6321-1, le cas échéant dans le cadre du plan de formation prévu à l'article L. 6312-1 ; 2° Le versement obligatoire d’une contribution financière à un OPCA. L’obligation de former (financement) est confirmée. Le financement du plan de formation n’est plus nécessairement lié à une obligation minimale de dépenses. La déclaration « 2483 », support fiscal à l’exposition des dépenses consenties par les employeurs d’au moins 10 salariés pour la formation de leurs salariés, est supprimée (celle des moins de 10 l’avait été au 1er janvier 2008). Il convient de souligner que les dépenses de formation directement assurées par l’employeur, et qui relèvent de sa responsabilité, concernent le financement d’actions de formation. Parallèlement au financement direct de l’entreprise, une contribution obligatoire doit être versée par l’employeur à un OPCA selon la taille de l’entreprise : 0,55% de la masse salariale pour les employeurs de moins de 10 salariés et 1% pour les employeurs d’au moins 10 salariés. En cas d’accord d’entreprise prévoyant la gestion interne du compte personnel de formation (CPF) pour les employeurs d’au moins 10 salariés, le versement obligatoire passe de 1% à 0,8% de la masse salariale. C’est pourquoi le contrôle de la contribution demeure (art. L. 6361-1 et L. 6362-2). Ainsi les SRC devront s’assurer dorénavant du respect des dispositions suivantes :
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Formation professionnelle LE CONTROLE DE LA FORMATION PROFESSIONNELLE PLF 2016 -->
 
 - le versement de la contribution obligatoire à un OPCA conformément aux articles L. 6331-2 et L. 6331-9, - le respect de l’affectation et de l’emploi des ressources dédiées au compte personnel de formation CPF prévues aux articles L. 6331-10 et L. 6331-11 en cas de gestion interne par l’entreprise de ces ressources, - le respect du versement à l’OPCA d’une somme qui correspond à l’abondement supplémentaire au CPF d’un salarié lorsque celui-ci n’a pas bénéficié suffisamment des mesures d’entretiens, de formation, de certification, de validation ou d’évolution salariale ou professionnelle au cours d’une période de six ans (L. 6323-13 et II. du L. 6315-1). Par ailleurs, les services poursuivront le contrôle des actions conduites par les employeurs lorsque ces actions sont financées par des fonds publics ou des fons des organises collecteurs (art. L. 6361-1). Cependant, les SRC n’ont plus vocation à contrôler les dépenses directes de l’entreprise consenties en matière de formation ; cette responsabilité incombe au contrôle social des institutions représentatives du personnel (IRP) en matière de droits collectifs des salariés. Il appartient aussi aux salariés de s’assurer du respect de leurs droits individuels (CPF, entretien professionnel, droit à la qualification, conseil en évolution professionnelle…) sous le contrôle du juge judiciaire le cas échéant. Le contrôle de la participation interviendra donc en cas de plaintes des salariés, des instances représentatives du personnel, des OPCA ou dans le prolongement d’autres contrôles (OPCA et organismes de formation).
 
@@ -4816,12 +4647,10 @@ Ce contrôle s’articule autour de deux types de vérifications :
 -le contrôle de la réalisation des actions de formation professionnelle, - le contrôle de l’emploi des fonds versés aux organismes de formation (dépenses justifiées et utiles à la réalisation des actions et à l’activité du dispensateur des formations). La loi du 5 mars 2014 relative à la formation professionnelle renforce et modifie la mission de contrôle des SRC. En effet, la liberté et la responsabilité qui incombe maintenant directement aux employeurs en matière de formation avec l’obligation de former en lieu et place de la simple obligation de dépenser dans le cadre du plan de formation conduit le contrôle à réorienter sa mission sur la vérification de l’emploi des fonds publics et des fonds mutualisés reçus par les organismes de formation. En ce sens le périmètre d’intervention des services est ciblé. Par ailleurs, la loi du 05 mars 2014 a modifié l’article L.6362-3 du code du travail créant un nouveau pouvoir de sanction conçu pour lutter contre les organismes qui poursuivent d’autres buts que la mise en œuvre d’actions de formation professionnelle continue. Ainsi en cas de contrôle, lorsqu'il sera constaté que des actions financées par des fonds de la formation professionnelle continue ont poursuivi d'autres buts que la réalisation d'actions relevant du champ de la formation professionnelle, ces actions seront réputées inexécutées et donneront lieu à remboursement des fonds auprès de l'organisme ou de la personne qui les a financées. A défaut de remboursement, l'organisme sera tenu de verser au Trésor public un montant équivalent aux sommes non remboursées. De plus, les agents des SRC pourront le cas échéant solliciter des avis ou expertises pour apprécier certains moyens mis en œuvre par un organisme de formation. Cette possibilité est ouverte pour faciliter l’analyse de certaines actions de formation concernant par exemple des professions règlementées, ou encore celles dont l’objet tend à l’enseignement de pratiques non conventionnelles à visée thérapeutique. Ces avis ou expertises pourront être fournies par les Agences régionales de Santé, des autorités professionnelles comme les Ordres professionnels nationaux ou régionaux ou encore de la Mission Interministérielle de Vigilance et de Lutte contre les Dérives Sectaires (Miviludes). Il appartiendra ainsi aux SRC de vérifier que les actions financées par les pouvoirs publics, les OPCA et Pôle-emploi, dans le cadre des dispositifs existants (plan de formation, congé individuel de formation, professionnalisation, compte personnel de formation, formation des demandeurs d’emploi) entrent bien dans le champ de la formation, qu’elles ont été réalisées et que les fonds versés ont été utilement employés. Enfin, s’agissant de la qualité des actions de formation professionnelle continue, les services de l’État examineront les procédures et les règles d’intervention des OPCA et des OPACIF qui permettront à ces derniers de s’assurer de la capacité des prestataires à dispenser des actions de formation de qualité. Les SRC contrôleront par ailleurs directement auprès des organismes de formation le respect des exigences de qualité des formations qui auront été contractualisées et financées par les organismes paritaires agréés (OPCA et OPACIF), les Régions, Pôle-emploi, l’Agefiph et l’État.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 177 -->
 
 # ANNEXES
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Formation professionnelle ANNEXES PLF 2016 -->
 
 #### 1 Les OPCA
 
@@ -4843,7 +4672,6 @@ Ce contrôle s’articule autour de deux types de vérifications :
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 179 -->
 
 <!-- tableau id=p179-t164 pages=179 -->
 - **Titre** : Au cours de la même période, le montant des charges comptabilisées est de 2 893,19 M€, (+0,4% par rapport à 2013). Il se décompose comme suit :
@@ -4873,7 +4701,6 @@ Ce contrôle s’articule autour de deux types de vérifications :
 Les charges de formation représentent 66 % du total des charges alors que le montant des charges de fonctionnement et de paritarisme représente 6,5% du total des charges. Le montant des reversements à opérer par les Opca au FPSPP (transfert de fonds) atteint 12 % du total des charges.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Formation professionnelle ANNEXES PLF 2016 -->
 
 #### Les OPCA agréés pour le plan 10 à 49 salariés Les produits et charges
 
@@ -4897,7 +4724,6 @@ Le montant des produits comptabilisés par les Opca au titre du plan de formatio
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 181 -->
 
 <!-- tableau id=p181-t163 pages=181 -->
 - **Titre** : Au cours de la même période, le montant des charges comptabilisées est de 1097,28M€ (-4% sur un an). Il se décompose comme suit :
@@ -4929,7 +4755,6 @@ Le montant des produits comptabilisés par les Opca au titre du plan de formatio
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Formation professionnelle ANNEXES PLF 2016 -->
 
 - Charges liées aux congés de bilans de compétence, congés pour examen et congés VAE
 
@@ -4970,7 +4795,6 @@ Les charges de formation représentent 64,4 % du total des charges alors que le 
 Données provisoires 2014 - Source ESF : DGEFP-SDPFC
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 183 -->
 
 <!-- tableau id=p183-t164 pages=183 -->
 - **Titre** : Au cours de la même période, le montant des charges comptabilisées est de 665,8 M€ (-2,4% par rapport à 2013). Il se décompose comme suit :
@@ -4999,7 +4823,6 @@ Données provisoires 2014 - Source ESF : DGEFP-SDPFC
 Le montant des charges de formations représente 64% du total des charges, les charges de fonctionnement, 10% du total et 14,5% de la collecte.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Formation professionnelle ANNEXES PLF 2016 -->
 
 #### Les OPCA agréés pour la professionnalisation Les produits et charges
 
@@ -5025,7 +4848,6 @@ Le montant des produits comptabilisés par les organismes collecteurs paritaires
 Données provisoires 2014- Source DGEFP-SDPFC
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 185 -->
 
 <!-- tableau id=p185-t164 pages=185 -->
 - **Titre** : Au cours de la même période, le montant des charges comptabilisées est de 4 267,55 M€ (-0,7% par rapport à 2013). Il se décompose comme suit :
@@ -5059,7 +4881,6 @@ En 2012, manquaient les données des FONGECIF Guyane et Guadeloupe. A celles-ci 
 Le montant des produits comptabilisés par les OPACIF (CIF-CDI) s'élève en 2014 à 1394,10 M€, soit un niveau quasi stable. Il se décompose comme suit :
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Formation professionnelle ANNEXES PLF 2016 -->
 
 <!-- tableau id=p186-t125 pages=186 -->
 | CIF-CDI – Montant des produits (en M€) | 2012 | 2013 | 2014 |
@@ -5105,7 +4926,6 @@ La collecte comptabilisée augmente de +0.7 % par rapport à 2013. La collecte r
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 187 -->
 
 Les charges de formation représentent 53 % du total des charges ; les provisions pour engagement de financement de la formation 33% et les charges de fonctionnement et de paritarisme 5,6%de ce total. Les OPCA agréés au titre du CIF CDD Les produits et charges
 
@@ -5144,7 +4964,6 @@ Le montant des produits comptabilisés par les OPACIF dans la section particuli�
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Formation professionnelle ANNEXES PLF 2016 -->
 
 <!-- tableau id=p188-t113 pages=188 -->
 |  |  |  |
@@ -5162,7 +4981,6 @@ Données provisoires 2014- Source ESF : DGEFP-SDPFC
 Les charges de formation représentent 54% du total des charges, les provisions pour EFF plus de 26%, et les charges de fonctionnement 5,8%.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 189 -->
 
 #### 2. Principaux textes publiés depuis septembre 2014
 
@@ -5171,42 +4989,34 @@ Les charges de formation représentent 54% du total des charges, les provisions 
 Décret n° 2015-652 du 10 juin 2015 relatif aux dispositions réglementaires des livres VIII et IX du code de l'éducation (décrets en Conseil d'État et décrets) Décret n° 2015-384 du 3 avril 2015 relatif au fonds académique de mutualisation des ressources de la formation continue des adultes Décret n° 2015-372 du 31 mars 2015 relatif au socle commun de connaissances, de compétences et de culture Décret n° 2015-270 du 11 mars 2015 relatif au baccalauréat technologique série sciences et technologies de l'hôtellerie et de la restauration Décret n° 2015-193 du 19 février 2015 relatif aux formations d'initiation aux activités aéronautiques et spatiales Décret n° 2014-1511 du 15 décembre 2014 relatif aux diplômes de santé conférant le grade master Décret n° 2014-1100 du 29 septembre 2014 portant création du label « campus des métiers et des qualifications » Arrêtés du ministère de l’Éducation nationale Arrêté du 24 juillet 2015 fixant les conditions d'habilitation à mettre en œuvre le contrôle en cours de formation en vue de la délivrance du certificat d'aptitude professionnelle, du baccalauréat professionnel, du brevet professionnel, de la mention complémentaire, du brevet des métiers d'art et du brevet de technicien supérieur Arrêté du 20 juillet 2015 fixant l'organisation du certificat d'aptitude aux fonctions de formateur académique Arrêté du 9 juillet 2015 modifiant les définitions d'épreuve de prévention santé environnement, d'économie-gestion d'économie-droit, et les règlements d'examens des spécialités de baccalauréat professionnel Arrêté du 2 juillet 2015 portant approbation de la convention constitutive modificative du groupement d'intérêt public « Formation continue et insertion professionnelle de la Guyane » Arrêté du 1er juillet 2015 relatif au parcours Avenir Arrêté du 24 juin 2015 portant création de la spécialité « métiers et arts de la pierre » de baccalauréat professionnel et fixant ses modalités de délivrance Arrêté du 24 juin 2015 portant création de la spécialité « métiers de la pierre » de brevet professionnel et fixant ses modalités de délivrance Arrêté du 12 juin 2015 portant habilitation d'écoles à organiser les épreuves de l'examen conduisant à la délivrance du titre d'ingénieur diplômé par l'État Arrêté du 12 juin 2015 modifiant l'arrêté du 8 juillet 2009 fixant les modalités d'évaluation de l'enseignement général du brevet d'études professionnelles ainsi que les unités constitutives, les règlements d'examen et les définitions d'épreuve figurant dans les annexes des arrêtés de création des spécialités de brevet d'études professionnelles Arrêté du 2 juin 2015 portant création de la spécialité « conducteur d'engins : travaux publics et carrières » de brevet professionnel et fixant ses modalités de délivrance Arrêté du 2 juin 2015 portant création de la spécialité « installateur en froid et conditionnement d'air » de certificat d'aptitude professionnelle et fixant ses modalités de délivrance Arrêté du 28 mai 2015 relatif à l'attribution du grade de master aux titulaires du diplôme d'État de paysagiste ? Arrêté du 26 mai 2015 fixant la liste des spécialités dans lesquelles peut être délivré le titre d'ingénieur diplômé par l'État Arrêté du 28 avril 2015 modifiant l'arrêté du 3 février 2014 portant création de la spécialité « charpentier bois » du brevet professionnel et fixant ses modalités de délivrance Arrêté du 28 avril 2015 modifiant l'arrêté du 12 mars 2014 portant création de la spécialité « menuisier aluminium-verre » du brevet professionnel et fixant ses modalités de délivrance
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Formation professionnelle ANNEXES PLF 2016 -->
 
 Arrêté du 28 avril 2015 modifiant l'arrêté du 9 mai 2006 modifié portant création de la spécialité « menuiserie aluminium-verre » du baccalauréat professionnel et fixant ses modalités de préparation et de délivrance Arrêté du 28 avril 2015 modifiant l'arrêté du 3 février 2014 portant création de la spécialité « menuisier » de brevet professionnel et fixant ses modalités de délivrance Arrêté du 28 avril 2015 relatif à la prise en compte des exigences du Grenelle de l'environnement dans certaines spécialités du certificat d'aptitude professionnelle et du brevet d'études professionnelles relevant de la commission professionnelle consultative « bois et dérivés » Arrêté du 28 avril 2015 portant création de la spécialité « couvreur » de brevet professionnel et fixant ses modalités de délivrance Arrêté du 28 avril 2015 relatif à la prise en compte des exigences du Grenelle de l'environnement dans certaines spécialités de baccalauréat professionnel relevant de la commission professionnelle consultative « bois et dérivés » Arrêté du 28 avril 2015 modifiant l'arrêté du 11 juillet 2005 portant création du baccalauréat professionnel spécialité « technicien constructeur bois » et fixant modalités de préparation et de délivrance Arrêté du 28 avril 2015 modifiant l'arrêté du 11 juillet 2005 portant création du baccalauréat professionnel spécialité « technicien menuisier-agenceur et fixant ses modalités de préparation et de délivrance Arrêté du 18 mars 2015 modifiant l'arrêté du 23 février 2010 modifiant l'arrêté du 6 juillet 2004 portant définition du certificat d'aptitude professionnelle « agent de prévention et de médiation » et fixant ses conditions de délivrance Arrêté du 16 mars 2015 modifiant la nomenclature des mentions du diplôme national de licence professionnelle Arrêté du 10 mars 2015 portant création de la spécialité « propreté de l'environnement urbain - collecte et recyclage » de certificat d'aptitude professionnelle et fixant ses modalités de délivrance Arrêté du 2 mars 2015 portant création de la spécialité « opérateur/opératrice logistique » de certificat d'aptitude professionnelle et fixant ses modalités de délivrance Arrêté du 18 février 2015 portant création de la mention complémentaire « aéronautique » et fixant ses modalités de délivrance Arrêté du 16 février 2015 modifiant l'arrêté du 11 août 2004 portant création du certificat d'aptitude professionnelle « assistant(e) technique en milieux familial » Arrêté du 16 février 2015 modifiant l'arrêté du 27 décembre 2011 portant création de la spécialité « gestion-administration » du baccalauréat professionnel et fixant ses modalités de délivrance Arrêté du 12 février 2015 modifiant l'arrêté du 10 septembre 1997 modifié relatif au brevet professionnel de préparateur en pharmacie Arrêté du 20 janvier 2015 fixant la liste des écoles habilitées à délivrer un titre d'ingénieur diplômé Arrêté du 7 janvier 2015 portant création de la spécialité « arts de la cuisine » de brevet professionnel et fixant ses modalités de délivrance Arrêté du 7 janvier 2015 portant création de la spécialité « ferronnier d'art » de certificat d'aptitude professionnelle et fixant ses modalités de délivrance Arrêté du 7 janvier 2015 modifiant l'arrêté du 30 mars 2012 relatif à la création de la spécialité « pilote de ligne de production » du baccalauréat professionnel et fixant ses modalités de délivrance Arrêté du 7 janvier 2015 portant création de la spécialité « arts du service et commercialisation en restauration » de brevet professionnel et fixant ses modalités de délivrance Arrêté du 17 décembre 2014 portant création de la mention complémentaire « Vendeur-conseil en produits techniques pour l'habitat » et fixant ses modalités de délivrance Arrêté du 12 décembre 2014 modifiant l'arrêté du 4 août 2004 portant définition et fixant les conditions de délivrance du certificat d'aptitude professionnelle « fleuriste »
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 191 -->
 
 Arrêté du 17 novembre 2014 modifiant l'arrêté du 22 janvier 2014 fixant le cadre national des formations conduisant à la délivrance des diplômes nationaux de licence, de licence professionnelle et de master Arrêté du 3 novembre 2014 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « comptabilité et gestion » Arrêté du 3 novembre 2014 modifiant l'arrêté du 26 avril 2011 portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « services informatiques aux organisations », option A « solutions d'infrastructure, systèmes et réseaux », option B « solutions logicielles et applications métiers Arrêté du 3 novembre 2014 modifiant l'arrêté du 15 novembre 2013 modifié portant définition et fixant les conditions de délivrance du brevet de technicien supérieur « systèmes numériques » option A « informatique et réseaux », option B « électronique et communication Arrêté du 22 octobre 2014 portant prorogation de l'habilitation des entreprises du médicament apprentissage à collecter la taxe d'apprentissage Arrêté du 8 octobre 2014 relatif au conseil consultatif académique de la formation continue des adultes Arrêté du 30 septembre 2014 modifiant l'arrêté du 20 mars 2007 portant création du baccalauréat professionnel spécialité « technicien géomètre-topographe » et fixant ses modalités de préparation et de délivrance Arrêté du 30 septembre 2014 modifiant l'arrêté du 19 février 2013 relatif à la création de la spécialité « hygiène et propreté » de brevet d'études professionnelles et fixant ses modalités de délivrance Arrêté du 18 septembre 2014 portant habilitation à délivrer des masters dans les établissements habilités à délivrer le titre d'ingénieur diplômé Décrets du Ministère du Travail Décret n° 2015-1093 du 28 août 2015 relatif aux modalités de dépôt du contrat de professionnalisation Décret n° 2015-998 du 17 août 2015 relatif aux groupements d'employeurs pour l'insertion et la qualification Décret n° 2015-790 du 30 juin 2015 relatif à la qualité des actions de la formation professionnelle continue Décret n° 2015-773 du 29 juin 2015 portant création d'une aide en faveur des très petites entreprises embauchant des jeunes apprentis Décret n° 2015-753 du 24 juin 2015 relatif aux missions des fonds d'assurance formation de non-salariés et à la rémunération des stagiaires de la formation professionnelle Décret n° 2015-742 du 24 juin 2015 relatif au système d'information sur l'offre de formation professionnelle Décret n° 2015-672 du 15 juin 2015 relatif aux modalités de la compensation des charges prévue à l'article 27 de la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale Décret n° 2015-600 du 2 juin 2015 portant suppression des dispositions réglementaires relatives à la déclaration fiscale des employeurs en matière de formation professionnelle Décret n° 2015-515 du 7 mai 2015 relatif à la formation professionnelle continue des conseils en propriété industrielle Décret n° 2015-466 du 23 avril 2015 relatif à la prise en charge des stagiaires de la formation professionnelle Décret n° 2015-444 du 17 avril 2015 modifiant les articles D. 4153-30 et D. 4153-31 du code du  travail Décret n° 2015-443 du 17 avril 2015 relatif à la procédure de dérogation prévue à l'article L. 4153-9 du code du travail pour les jeunes âgés de moins de dix-huit Décret n° 2015-249 du 3 mars 2015 portant diverses modifications des dispositions relatives au contrat de génération Décret n° 2015-172 du 13 février 2015 relatif au socle de connaissances et de compétences professionnelles Décret n° 2015-151 du 10 février 2015 modifiant diverses dispositions relatives à la taxe d'apprentissage
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Formation professionnelle ANNEXES PLF 2016 -->
 
 Décret n° 2015-59 du 26 janvier 2015 autorisant un traitement automatisé de données à caractère personnel relatif à l'accompagnement des jeunes pour l'accès à l'emploi et dénommé « I-MILO » Décret n° 2014-1717 du 30 décembre 2014 portant création d'un traitement automatisé de données à caractère personnel dénommé « Système d'information du compte personnel de formation » relatif à la gestion des droits inscrits ou mentionnés au compte personnel de formation Décret n° 2014-1390 du 21 novembre 2014 relatif à la procédure d'habilitation des organismes chargés d'actions d'insertion et de formation professionnelle Décret n° 2014-1378 du 18 novembre 2014 relatif à la collecte des contributions de la formation professionnelle continue dans les départements d'outre-mer, à Saint- Barthélemy et à Saint-Martin Décret n° 2014-1360 du 13 novembre 2014 relatif aux périodes de mise en situation en milieu professionnel Décret n° 2014-1354 du 12 novembre 2014 portant diverses mesures relatives à la validation des acquis de l'expérience Décret n° 2014-1311 du 31 octobre 2014 relatif au Comité paritaire interprofessionnel régional pour l'emploi et la formation Décret n° 2014-1240 du 24 octobre 2014 relatif aux organismes paritaires agréés mentionnés aux articles L. 6332-1, L. 6333-1 et L. 6333-2 du code du travail Décret n° 2014-1120 du 2 octobre 2014 relatif aux modalités d'alimentation et de mobilisation du compte personnel de formation Décret n° 2014-1119 du 2 octobre 2014 relatif aux listes de formations éligibles au titre du compte personnel de formation Décret n° 2014-1055 du 16 septembre 2014 relatif aux missions, à la composition et au fonctionnement du comité régional de l'emploi, de la formation et de l'orientation professionnelles Décret n° 2014-1046 du 12 septembre 2014 portant majoration de l'aide accordée au titre du contrat de génération Décret n° 2014-1045 du 12 septembre 2014 relatif à l'information et à la consultation du comité d'entreprise en matière de formation professionnelle Décret n° 2014-1032 du 11 septembre 2014 relatif aux attributions du ministre du travail, de l'emploi, de la formation professionnelle et du dialogue social Décret n° 2014-1031 du 10 septembre 2014 modifiant diverses dispositions relatives à l'apprentissage en application de la loi n° 2014-588 du 5 mars 2014 Arrêtés du Ministère du Travail Arrêté du 18 août 2015 portant délivrance, par équivalence, du certificat de compétences de formateur au sauvetage aquatique en milieu naturel Arrêté du 17 août 2015 fixant le montant de l'aide de l'Etat prévue par l'article D. 6325-23 du code du travail relatif au contrat de professionnalisation Arrêté du 17 août 2015 relatif aux modalités de reconnaissance des groupements d'employeurs pour l'insertion et la qualification Arrêté du 14 août 2015 modifiant l'arrêté du 24 juillet 2013 relatif à la revalidation des titres de formation professionnelle maritime Arrêté du 12 août 2015 relatif à la délivrance du certificat de cuisinier de navire et de l'attestation de formation de base à l'hygiène Arrêté du 12 août 2015 modifiant l'arrêté du 12 mai 2011 relatif aux agréments des prestataires délivrant une formation professionnelle maritime Arrêté du 12 août 2015 relatif à l'organisation des évaluations pour l'obtention des modules constitutifs de titres et diplômes de formation professionnelle maritime
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 193 -->
 
 Arrêté du 11 août 2015 relatif à la délivrance des titres et attestations de formation professionnelle maritime Arrêté du 10 août 2015 relatif au titre professionnel de technicien(ne) d'exploitation et de maintenance de remontées mécanique Arrêté du 7 août 2015 portant création d'une demande de prise en charge de l'aide en faveur des très petites entreprises embauchant des jeunes apprentis Arrêté du 17 juillet 2015 portant enregistrement au répertoire national des certifications professionnelles Arrêté du 16 juillet 2015 relatif au titre professionnel de monteur de réseaux électriques aéro-souterrains Arrêté du 9 juillet 2015 relatif au titre professionnel de technicien supérieur de maintenance et d'exploitation en climatique Arrêté du 8 juillet 2015 relatif au montant unitaire annuel d'aide au poste dans les ateliers et chantiers d'insertion Arrêté du 6 juillet 2015 relatif au titre professionnel de technicien d'équipement et de maintenance de piscines Arrêté du 6 juillet 2015 modifiant l'arrêté du 26 mai 2015 relatif au titre professionnel de chaudronnier Arrêté du 6 juillet 2015 relatif au titre professionnel de mécanicien(ne) réparateur(trice) de matériels de chantier et de manutention Arrêté du 3 juillet 2015 modifiant l'arrêté du 15 décembre 2011 portant agrément d'organismes collecteurs paritaires des fonds de la formation professionnelle continue au titre du plan et de la professionnalisation en application des 1°, 2°, 3° et 4° de l'article L. 6332-7 du code du travail (UNIFORMATION) Arrêté du 29 juin 2015 relatif au titre professionnel de gérant(e) en restauration collective (rectificatif) Arrêté du 26 mai 2015 relatif au titre professionnel de technicien(ne) reconstructeur(trice) de moteurs thermiques et d'organes Arrêté du 26 mai 2015 relatif au titre professionnel de chaudronnier(ère) Arrêté du 6 mai 2015 portant enregistrement au répertoire national des certifications professionnelles Arrêté du 27 avril 2015 portant extension d'un accord national professionnel relatif à la formation professionnelle tout au long de la vie conclu dans la métallurgie Arrêté du 27 avril 2015 modifiant l'arrêté du 2 mars 2015 relatif au titre professionnel de chargé d'affaires bâtiment Arrêté du 24 avril 2015 fixant les montants à verser aux fonds de l'assurance formation de non-salariés au titre de la contribution visée au troisième alinéa de l'article L. 6331-48 du code du travail afférente à l'année 2014 conformément aux articles L. 6331-50, L. 6331-51 et L. 6331-52 du code du travail Arrêté du 24 avril 2015 relatif aux modalités d'exercice du contrôle budgétaire sur le Centre d'études et de recherches sur les qualifications (CEREQ), le Centre international d'études pédagogiques (CIEP), le Centre national d'enseignement à distance (CNED), l'Office national d'information sur les enseignements et les professions (ONISEP) et le réseau Canopé Arrêté du 23 avril 2015 portant composition du dossier de demande d'habilitation en qualité d'organisme collecteur de la taxe d'apprentissage et détermination des clauses obligatoires prévues à l'article R. 6242-9 du code du travail Arrêté du 16 avril 2015 relatif à l'agrément de la convention du 26 janvier 2015 relative au contrat de sécurisation professionnelle Arrêté du 14 avril 2015 relatif au titre professionnel de responsable d'établissement touristique Arrêté du 9 avril 2015 relatif au titre professionnel de technicien de bureau d'études en électricité Arrêté du 9 avril 2015 relatif au titre professionnel de technicien en électricité et automatismes du bâtiment Arrêté du 9 avril 2015 relatif au titre professionnel de dessinateur projeteur en béton armé Arrêté du 16 avril 2015 relatif à l'agrément de la convention du 26 janvier 2015 relative au contrat de sécurisation professionnelle
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Formation professionnelle ANNEXES PLF 2016 -->
 
 Arrêté du 27 mars 2015 complétant l'arrêté du 20 juillet 2012 relatif au plafonnement et à l'imputation des frais de collecte et de gestion mentionnés à l'article R. 6242-15 du code du travail des organismes collecteurs de la taxe d'apprentissage habilités au titre des articles L. 6242-1 et L. 6242-2 du code du travail Arrêté du 24 mars 2015 relatif aux critères ouvrant droit à l'aide au poste et à la subvention spécifique dans le cadre des recrutements opérés directement par les entreprises adaptées et les centres de distribution de travail à domicile Arrêté du 18 mars 2015 portant enregistrement au répertoire national des certifications professionnelles de titres de formation professionnelle maritime Arrêté du 3 mars 2015 fixant les montants à verser aux fonds de l'assurance formation de non-salariés au titre de la contribution visée aux premier et deuxième alinéas de l'article L. 6331-48 du code du travail relative aux soldes de l'année 2013 et aux acomptes de l'année 2014 conformément aux articles L. 6331-50, L. 6331-51, L. 6331-52 du code du travail Délibération n° 14-1716-1 du 13 novembre 2014 portant extension du délai de demande de validation des acquis de l'expérience professionnelle des transporteurs publics routiers Arrêté du 2 mars 2015 relatif au titre professionnel de dessinateur d'ouvrages de métallerie Arrêté du 2 mars 2015 relatif au titre professionnel de technicien supérieur d'études en construction métallique Arrêté du 2 mars 2015 relatif au titre professionnel de chargé d'affaires bâtiment Arrêté du 20 février 2015 relatif à l'agrément de l'avenant n° 6 à la convention du 19 juillet 2011 relative au contrat de sécurisation professionnelle ? Arrêté du 18 février 2015 relatif au plafonnement des frais de gestion et d'information et de frais de mission des organismes collecteurs agréés en application de l'article L. 6332-1 du code du travail Arrêté du 17 février 2015 modifiant l'arrêté du 9 mars 2004 modifié relatif au titre professionnel de technicien(ne) supérieur(e) en méthodes et exploitation logistique Arrêté du 17 février 2015 modifiant l'arrêté du 31 juillet 2003 relatif au titre professionnel de cariste d'entrepôt Arrêté du 17 février 2015 modifiant l'arrêté du 31 juillet 2003 relatif au titre professionnel de préparateur(trice) de commandes en entrepôt Arrêté du 17 février 2015 relatif au titre professionnel de technicien installateur en chauffage, climatisation, sanitaire et énergies renouvelables Arrêté du 17 février 2015 relatif au titre professionnel d'installateur en thermique et sanitaire Arrêté du 17 février 2015 relatif au titre professionnel de métreur Arrêté du 16 février 2015 relatif au titre professionnel de technicien(ne) supérieur(e) du transport terrestre de marchandises Arrêté du 16 février 2015 relatif au titre professionnel de technicien(ne) supérieur(e) du transport aérien et maritime de marchandises Arrêté du 10 février 2015 modifiant l'arrêté du 11 décembre 2014 fixant la liste nationale des organismes habilités à percevoir des financements de la taxe d'apprentissage Arrêté du 5 février 2015 portant modification de l'arrêté du 4 avril 2014 relatif au titre professionnel technicien(ne) en montage et vente d'optique-lunetterie Arrêté du 2 février 2015 relatif aux seuils de collecte des contributions de la formation professionnelle continue dans les départements d'outre-mer, à Saint-Barthélemy et à Saint-Martin Arrêté du 2 février 2015 portant agrément d'un organisme collecteur paritaire des fonds de la formation professionnelle continue au titre des contributions dues pour la formation professionnelle continue (AGEFOS-PME) Arrêté du 30 janvier 2015 portant agrément d'un organisme collecteur paritaire des fonds de la formation professionnelle continue au titre des contributions dues pour la formation professionnelle continue (OPCALIA)
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 195 -->
 
 Arrêté du 26 janvier 2015 portant désignation d'un responsable de programme pour le ministère du travail, de l'emploi, de la formation professionnelle et du dialogue social Arrêté du 9 janvier 2015 portant enregistrement au répertoire national des certifications professionnelles Arrêté du 31 décembre 2014 fixant les modalités de recensement à l'inventaire des certifications et des habilitations mentionnées à l'article L. 335-6 du code de l’éducation Arrêté du 23 décembre 2014 modifiant l'arrêté du 15 décembre 2011 portant agrément d'organismes collecteurs paritaires des fonds de la formation professionnelle continue au titre du plan et de la professionnalisation en application des 1O, 2O, 3O et 4O de l'article L. 6332-7 du code du travail (OPCALIM) Arrêté du 23 décembre 2014 modifiant l'arrêté du 20 septembre 2011 portant agrément d'organismes collecteurs paritaires des fonds de la formation professionnelle continue au titre du plan et de la professionnalisation en application des 1°, 2°, 3° et 4° de l'article L. 6332-7 du code du travail (INTERGROS) Arrêté du 23 décembre 2014 modifiant l'arrêté du 6 novembre 2014 portant agrément d'organismes collecteurs paritaires des fonds de la formation professionnelle continue au titre du plan et de la professionnalisation en application des 1°, 2°, 3° et 4° de l'article L. 6332-7 du code du travail (OPCALIA) Arrêté du 23 décembre 2014 modifiant l'arrêté du 29 novembre 2013 portant agrément d'organismes collecteurs paritaires des fonds de la formation professionnelle continue au titre du plan et de la professionnalisation en application des 1°, 2°, 3° et 4° de l'article L. 6332-7 du code du travail (OPCA Transports) Arrêté du 22 décembre 2014 portant enregistrement au répertoire national des certifications professionnelles Arrêté du 11 décembre 2014 fixant la liste nationale des organismes habilités à percevoir des financements de la taxe d'apprentissage Arrêté du 9 décembre 2014 fixant le montant forfaitaire de la créance sur la taxe d'apprentissage définie à l'article L. 6241-8-1 du code du travail Arrêté du 8 décembre 2014 portant reconduction de l'arrêté du 14 février 2005 relatif au titre professionnel de technicien(ne) supérieur(e) de fabrication de l'industrie chimique Arrêté du 8 décembre 2014 portant abrogation de l'arrêté du 14 février 2005 relatif au titre professionnel de technicien(ne) supérieur(e) de laboratoire de chimie Arrêté du 8 décembre 2014 relatif au titre professionnel de technicien(ne) de traitement des eaux Arrêté du 8 décembre 2014 relatif au titre professionnel de monteur (se) de structures aéronautiques métalliques et composites Arrêté du 8 décembre 2014 relatif au titre professionnel d'agent(e) technique de déchèterie Arrêté du 19 novembre 2014 portant enregistrement au répertoire national des certifications professionnelles Arrêté du 14 novembre 2014 relatif à l'agrément de l'avenant n° 1 du 14 octobre 2014 à la convention du 14 mai 2014 relative à l'indemnisation du chômage ? Arrêté du 13 novembre 2014 relatif au modèle de déclaration des conventions de mise en situation en milieu professionnel mentionnées à l'article L. 5135-4 du code du travail ? Arrêté du 8 novembre 2014 portant deuxième répartition entre les régions, la collectivité territoriale de Corse et le conseil général de Mayotte des ressources collectées en 2014 au titre de la contribution au développement de l'apprentissage Arrêté du 6 novembre 2014 portant agrément d'organisme collecteur paritaire des fonds de la formation professionnelle continue au titre du plan de formation et de la professionnalisation en application des 1°, 2°, 3° et 4° de l'article L. 6332-7 du code du travail (OPCALIA) Arrêté du 6 novembre 2014 relatif au titre professionnel de technicien(ne) de laboratoire Arrêté du 17 septembre 2014 portant nomination du secrétaire général du Conseil national de l'emploi, de l'orientation et de la formation professionnelles
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Formation professionnelle ANNEXES PLF 2016 -->
 
 Arrêté du 10 septembre 2014 portant première répartition entre les régions, la collectivité territoriale de Corse et le conseil général de Mayotte des ressources collectées en 2014 au titre de la contribution au développement de l'apprentissage Arrêté du 5 septembre 2014 modifiant l'arrêté du 25 juin 2009 relatif au titre professionnel d'agent(e) de sûreté et de sécurité privée
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 197 -->
 
 #### 3. Principales instances de la formation professionnelle
 
@@ -5245,7 +5055,6 @@ Ce lieu national unique de partage de l'information et d’échanges entre les a
 De même, la loi n° 2014-288 du 5 mars 2014 relative à la formation professionnelle, à l'emploi et à la démocratie sociale a créé le Conseil régional de l'emploi, de la formation et de l'orientation professionnelles (CREFOP), qui, comme au niveau national, procède à une rationalisation et à une simplification des instances existantes au plan régional : le Comité régional de coordination de l’emploi et de la formation professionnelle (CCREFP) et le Conseil régional de l’emploi (CRE). Son périmètre d’intervention couvre, outre les champs de l’emploi et de la formation professionnelle, les problématiques connexes de l’orientation professionnelle et de la nécessaire coordination des politiques et des acteurs sur ces champs. Plus précisément, la CREFOP intervient sur la répartition des fonds de la taxe d’apprentissage non affectés par les entreprises, sur les listes des formations éligibles au compte personnel de formation et la désignation des opérateurs régionaux au titre du compte personnel de formation Il a pour mission d’organiser, au plan régional, la concertation entre les acteurs des politiques d’emploi, de formation et d’orientation professionnelles pour coordonner leurs actions et optimiser les ressources sur le territoire, notamment par la mise en cohérence des programmes de formation dans la région et au moyen du CPRDFOP (contrat de plan régional de développement des formations et de l’orientation professionnelles). Par ailleurs, il évalue les politiques régionales d’emploi, de formation et d’information et d’orientation professionnelles ainsi que leurs conditions de mise en œuvre. Enfin, il émet un avis notamment sur le projet de carte régionale des formations professionnelles initiales et les normes qualités s’imposant aux organismes participant au service public régional de l’orientation. Sa composition réunit les principaux acteurs en Région de l’emploi, notamment, l’Etat, le conseil régional, les partenaires sociaux, et les autres principaux acteurs des politiques de l’emploi, de la formation et de l’orientation professionnelles.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 199 -->
 
 #### 4. Sources et méthodes statistiques
 
@@ -5270,7 +5079,6 @@ Le suivi des stagiaires de la formation professionnelle Les données sur la form
 - l’Agence de services et de paiement (ASP), qui gère la rémunération ou la protection sociale des stagiaires non indemnisés par l’assurance chômage suivant une formation financée par l’État ou par une région (hors Poitou-
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Formation professionnelle ANNEXES PLF 2016 -->
 
 Charentes, Bretagne, Haute-Normandie et Picardie) ou par un autre mode de financement (par exemple, les formations financées par l’Agefiph) ;
 
@@ -5291,7 +5099,6 @@ Direction de l’évaluation, de la prospective et de la performance (DEPP) pour
 (DGAFP) pour la formation des agents civils de l’État. −Les comptes des écoles sous tutelle du ministère de la Défense pour la formation des militaires. −La comptabilité publique des collectivités locales (Direction générale des finances publiques). −Le bilan de l’Association nationale pour la formation permanente du personnel hospitalier (ANFH) pour la formation du personnel hospitalier. −Les bilans pédagogiques et financiers (BPF) des prestataires de formation pour la dépense directe des ménages auprès des organismes de formation. −Les données spécifiques transmises par l’Agefiph pour la formation des personnes handicapées.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 201 -->
 
 ##### Les autres analyses comprenant des dépenses de formation professionnelle
 
@@ -5304,7 +5111,6 @@ Aucune condition juridique particulière n’est imposée pour exercer une activ
 Les bilans sont collectés par les services régionaux de contrôle des Directions régionales des entreprises, de la concurrence, de la consommation, du travail et de l’emploi (Direccte) et sont exploités par la Dares. Ils permettent de connaître l’activité contractuelle de formation continue sur le marché concurrentiel. En revanche, ils ne retracent pas les formations réalisées « en interne » par les entreprises privées ou les administrations. Par ailleurs, ils ne décrivent pas l’activité réalisée directement pour le compte de l’État par certains organismes et financée par une subvention spécifique : Programme d’action subventionné de l’Afpa notamment. L’apprentissage ne fait pas partie de ce champ, les Bilans pédagogiques et financiers le considèrent comme relevant de la formation initiale.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Formation professionnelle ANNEXES PLF 2016 -->
 
 ##### La participation des entreprises à la formation de leurs salariés
 
@@ -5331,7 +5137,6 @@ Le Portail des Applications du Contrôle et de Télédéclaration des Organismes
 Chaque organisme télécharge via le portail PACTOLE les formulaires à renseigner concernant son activité, et retourne ensuite ces formulaires complétés grâce à cette application à fins de contrôle et d’exploitation par les services de l’État.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 203 -->
 
 - Définition des indicateurs utilisés Rappel des définitions
 
@@ -5344,7 +5149,6 @@ Une action de formation (en centre de formation ou en entreprise) se définit co
 Flux d’entrée Nombre d’individus entrés en formation au cours des douze mois de référence. Effectifs rémunérés Ensemble des individus ayant suivi au moins une formation pendant laquelle ils ont été rémunérés et ce au cours des douze derniers mois considérés, année civile ou campagne. Heures-stagiaires Le nombre total d'heures-stagiaires se calcule comme le produit de l'effectif en formation et de la durée moyenne de chaque action (en centre de formation ou en entreprise), et ce au cours des douze derniers mois considérés (année civile ou campagne). Coût de fonctionnement Somme des montants versés aux organismes de formation pour la réalisation d'actions de formation, au cours des douze derniers mois considérés (année civile ou campagne), hors rémunération des stagiaires.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Formation professionnelle ANNEXES PLF 2016 -->
 
 #### 5. Glossaire des principaux sigles
 
@@ -5357,12 +5161,10 @@ BCA : Bilan de compétences approfondi Biaf : Bordereau individuel d’accès à
 Caces : Certificat d’aptitude à la conduite en sécurité CAE : Contrat d’accompagnement dans l’emploi CAE-DOM : Contrat d’accès à l’emploi-DOM CAF : Contrat accompagnement formation CAI : Contrat d’accueil et d’intégration Carif : Centre d’animation, de recherche et d’information sur la formation CBC : Congé de bilan de compétences CCREFP : Comité de coordination régionale de l’emploi et de la formation professionnelle CDAPH : Commission des droits et de l’autonomie des personnes handicapées CDEI : Commission départementale de l’emploi et de l’insertion CDIAE : Conseil départemental de l’insertion par l’activité économique CDPI : Contrat de développement professionnel intérimaire
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 205 -->
 
 CDTD : Centre de distribution de travail à domicile CDVA : Conseil du développement de la vie associative CEC : Contrat emploi consolidé Cedefop : Centre européen pour le développement de la formation professionnelle CEP : Contrat d’études prospectives CES : Contrat emploi solidarité Cése : Comité économique et social européen Ceséda : Code de l’entrée et du séjour des étrangers et du droit d’asile CESR : Conseil économique et social régional CET : Compte épargne temps CEP : Conseiller en évolution professionnelle CFA : Centre de formation d’apprentis CHSCT : Comité d’hygiène, de sécurité et des conditions de travail CIBC : Centre interinstitutionnel de bilan de compétences CICC : Commission interministérielle de coordination de contrôle sur les Fonds structurels CIE : Contrat initiative emploi CIF : Congé individuel de formation CIF-CDD : Congé individuel de formation de contrat à durée déterminée CIO : Centre d’information et d’orientation Cipi : Contrat d’insertion professionnelle intérimaire Cippa : Cycle d’insertion professionnelle par alternance Civis : Contrat d’insertion dans la vie sociale CJCE : Cour de justice des communautés européennes CNCP : Commission nationale de la certification professionnelle CNE : Conseil national de l’emploi CNFPT : Centre national de la fonction publique territoriale CNFPTLV : Conseil national de la formation professionnelle tout au long de la vie CNI : Certificat de navigation sur internet Cnil : Commission nationale de l’informatique et des libertés Code : Comité départemental de l’emploi COE : Conseil d’orientation pour l’emploi COM : Contrat d’objectifs et de moyens Copacif : Comité paritaire des congés individuels de formation Copafor : Comité national paritaire pour la coordination et le développement de la formation professionnelle continue des salariés de l’artisanat Copire : Commission paritaire interprofessionnelle régionale pour l’emploi Cotorep : Commission technique d’orientation et de reclassement professionnel CPC : Commissions paritaires consultatives CPE : Commissions paritaires de l’emploi CPF : Compte personnel formation CPNE : Commission paritaire nationale pour l’emploi CPNEFP : Commission paritaire nationale de l’emploi et de la formation professionnelle CPNFP : Comité paritaire national de la formation professionnelle CPRDFP : Contrat de plan régional de développement des formations professionnelles CQP : Certificat de qualification professionnelle CRDS : Contribution au remboursement de la dette sociale CRIS : Cellules régionales interservices CSG : Contribution sociale généralisée CTP : Contrat de transition professionnelle CUIO : Cellule universitaire d’information et d’orientation CVAE : Congé pour validation des acquis de l’expérience D
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Formation professionnelle ANNEXES PLF 2016 -->
 
 Dares : Direction de l'animation de la recherche, des études et des statistiques DE : Demandeur d’emploi DGAFP : Direction générale de l’administration et de la fonction publique DGEFP : Délégation générale à l’emploi et à la formation professionnelle DIF : Droit individuel à la formation DIF-CDD : Droit individuel à la formation des contrats à durée déterminée DIO : Délégué à l’orientation et à l’information Direccte : Direction régionale des Entreprises, de la concurrence, de la consommation, du travail et de l’emploi DOETH : Déclaration obligatoire d’embauche de travailleur handicapé DPM : Direction des populations et des migrations DSM : Déclaration de situation mensuelle Dude : Dossier unique du demandeur d’emploi E
 
@@ -5371,7 +5173,6 @@ EA : Entreprise adaptée EAO : Enseignement assisté par ordinateur ECTS : Syst�
 FAF : Fonds d’assurance formation FCIL : Formation complémentaire d’initiative locale FCOS : Formation continue obligatoire de sécurité FDI : Fonds départemental pour l’insertion Feader : Fonds européen agricole pour le développement rural Feder : Fonds européen de développement régional FEF : Fondation européenne pour la formation FEM : Fonds européen d’ajustement à la mondialisation FEP : Fonds européen pour la pêche FER : Fonds européen des réfugiés FESS : Formation économique, sociale et syndicale FFP : Fédération de la formation professionnelle FGIE : Fonds de garantie pour les structures d’insertion par l’économique FI : Formation intégrée FIPHFP : Fonds pour l’insertion des personnes handicapées dans la fonction publique FNAL : Fonds national d’aide au logement FNDMA : Fonds national de développement et de modernisation de l’apprentissage FNE : Fonds national de l’emploi FOAD : Formation ouverte et/ou à distance Fongecif : Fonds pour la gestion du congé individuel de formation Fongefor : Association de gestion du fonds national de gestion paritaire de la formation professionnelle continue Fore : Formations ouvertes et ressources éducatives FPC : Formation professionnelle continue FPSPP : Fonds paritaire de sécurisation des parcours professionnels FPTLV : Formation professionnelle tout au long de la vie FRAFP : Fonds régional de l’apprentissage et de la formation professionnelle FSE : Fonds social européen
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2016 Formation professionnelle ANNEXES 207 -->
 
 ##### G
 
@@ -5392,7 +5193,6 @@ Pacte : Parcours d’accès aux carrières de la fonction publique territoriale,
 RAC : Régime d’assurance chômage RAEP : Reconnaissance des acquis de l’expérience professionnelle RGPP : Révision générale des politiques publiques RFPE : Rémunération formation de Pôle emploi RLH : Reconnaissance de la lourdeur du handicap RMA : Revenu minimum d’activité RMI : Revenu minimum d’insertion RNCP : Répertoire national des certifications professionnelles RQTH : Reconnaissance de la qualité de travailleur handicapé RSA : Revenu de solidarité active
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Formation professionnelle ANNEXES PLF 2016 -->
 
 RSP : Régime public de rémunération des stagiaires (ou Rémunération des stagiaires du régime public) S
 

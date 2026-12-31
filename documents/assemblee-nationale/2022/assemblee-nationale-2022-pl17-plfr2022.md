@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R E P U B L I Q U E F R A N Ç A I S E -->
 
 # RECTIFICATIVE POUR 2022
 
@@ -120,7 +119,6 @@ Décret portant ouverture et annulation de crédits à titre d’avance n° 2022
 # Rapport sur l'évolution de la situation économique et budgétaire et exposé général des motifs
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Projet de loi de finances rectificative PLFR -->
 
 ## RAPPORT SUR L'EVOLUTION DE LA SITUATION ECONOMIQUE ET BUDGETAIRE
 
@@ -141,7 +139,6 @@ La croissance en 2022 serait de +2,5  %. Elle serait en particulier soutenue par
 L’inflation atteindrait +5,0 % en moyenne annuelle. Elle serait soutenue par la hausse marquée des prix de l’énergie par rapport à 2021 et par la transmission retardée de la hausse des prix des matières premières aux prix des produits manufacturés et des prix alimentaires. Les prix des services seraient aussi plus dynamiques, en lien avec l’accélération des salaires.
 
 <!-- p. 7 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 7 -->
 
 ## EXPOSE GENERAL DES MOTIFS
 
@@ -176,7 +173,6 @@ S’agissant des recettes, les dernières informations disponibles conduisent à
 ###### Dans le détail, les recettes et les dépenses supplémentaires par rapport au budget initial s’équilibrent :
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de finances rectificative PLFR -->
 
 - l’exécution 2021, la révision de l’environnement macroéconomique, et la prise en compte des remontées comptables disponibles à date conduisent à rehausser sensiblement la prévision de prélèvements obligatoires (PO), pour environ +2,1 % de PIB ;
 
@@ -207,7 +203,6 @@ Enfin, ce PLFR prévoit d’ouvrir +0,2 Md€ pour financer la participation de 
 ###### 2. Poursuivre les baisses de fiscalité engagées durant le précédent quinquennat
 
 <!-- p. 9 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 9 -->
 
 La poursuite des baisses de fiscalité engagées durant le précédent quinquennat est également inscrite dans ce PLFR. Ainsi, la contribution à l’audiovisuel public (CAP), qui tenait insuffisamment compte des capacités contributives des redevables en raison de son montant forfaitaire et ne reflétait plus la réalité des usages du service public de l’audiovisuel, est supprimée à compter de 2022. Cette mesure va permettre dès cette année de soutenir le pouvoir d’achat de près de 23 millions de foyers à hauteur de 138 € par an en métropole et de 88 € par an dans les départements d’Outre-mer. La CAP est également supprimée pour les professionnels.
 
@@ -228,7 +223,6 @@ Concomitamment, le projet de loi portant mesures d’urgence pour la protection 
 Enfin, ce PLFR met en œuvre un ensemble de mesures visant à répondre à la forte hausse des prix de l’énergie pour les particuliers. En complément des mesures déjà prises pour faire face à la hausse des prix du gaz et de l’électricité, le Gouvernement a mis en place une « remise sur les carburants » de 15 centimes hors taxe (18 centimes TTC) par litre entre le 1er avril et le 31 juillet, qui bénéficie tant aux ménages qu’aux entreprises sur tous les produits à usage de carburant. Cette « remise sur les carburants », qui bénéficie à tous les Français, représente 10 € économisés pour chaque plein de 60 litres. Au contraire d’une baisse de TICPE, elle permet d’aider les professionnels même s’ils bénéficient déjà de taux réduits, notamment les transporteurs routiers, les taxis, les voitures de transport avec chauffeur (VTC), le transport public de voyageurs, les professionnels qui interviennent à domicile, les transporteurs sanitaires, les agriculteurs, les acteurs du bâtiment et des travaux publics, ainsi que les pêcheurs. Alors que les prix à la pompe se sont maintenus en juin au-delà de 2 €/L, pour l’essence comme pour le diesel, soit plus de 0,5 €/L au-dessus du niveau de prix observé en 2019, le Gouvernement prévoit de maintenir son soutien aux ménages et entreprises et prévoit d’ouvrir à ce titre 4,6 Md€ sur le programme 174 « Énergie, climat et après-mines », qui permettront de prolonger la « remise sur les carburants » et d’installer un nouveau dispositif plus ciblé sur les travailleurs modestes, l’indemnité carburant pour les travailleurs, ayant vocation à s’y substituer.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de finances rectificative PLFR -->
 
 Ce PLFR prolonge et adapte également les dispositifs dits de « bouclier tarifaire » instaurés par l’article 181 de la loi n° 2021-1900 du 30 décembre 2021 de finances pour 2022. Il s’agit de renforcer et prolonger la protection des consommateurs d’électricité et de gaz sur toute l’année 2022 face à l’augmentation inédite des prix sur les marchés de l’énergie, qui s’articule autour de deux mesures principales : un gel du niveau des tarifs réglementés de vente de gaz naturel (TRVg) à leur niveau toutes taxes comprises d’octobre 2021 ; un plafonnement à 4 % TTC de la hausse du niveau moyen des tarifs réglementés de l’électricité en 2022. Ce bouclier tarifaire a protégé les ménages français d’une flambée des prix, avec des hausses qui auraient atteint +80 % sur le gaz et +35 % sur l’électricité, et a permis d’éviter 2 points d’inflation en France, selon l’estimation de l’Insee publiée le 9 mai.
 
@@ -257,7 +251,6 @@ Cette aide d’urgence temporaire, ciblée et plafonnée s’inscrit en conformi
 Concernant les prêts garantis par l’État (PGE), le Gouvernement propose de prolonger le dispositif de PGE « Résilience » jusqu’au 31 décembre 2022 en raison de la persistance d’une forte incertitude économique, alors que le PGE « Covid » s’arrête. En effet, le PGE « Résilience » a été élaboré pour accompagner les entreprises face aux perturbations économiques liées au conflit en Ukraine.
 
 <!-- p. 11 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 11 -->
 
 Il est opérationnel depuis le 6 avril, pleinement cumulable avec le PGE « Covid » ; il peut atteindre 15 % du chiffre d’affaires moyen constaté au cours des trois derniers exercices de l’entreprise.
 
@@ -282,7 +275,6 @@ Enfin, pour faciliter la diffusion de l’intéressement au sein de toutes les e
 Pour accélérer la procédure, le contrôle de forme opéré par les directions départementales de l’emploi, du travail et des solidarités (DDETS) des accords d’épargne salariale est supprimé. Le délai de contrôle des accords sera ainsi réduit d’un mois. Ceci s’appliquera aux accords et règlements déposés à compter du 1er janvier 2023 pour laisser le temps aux développements informatiques.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de finances rectificative PLFR -->
 
 ##### III. Ce PLFR apporte également des réponses au contexte de la guerre en Ukraine et plus spécifiquement à ses conséquences humanitaires et sociales
 
@@ -305,7 +297,6 @@ L’invasion de l’Ukraine par la Fédération de Russie a un impact dévastate
 Par ailleurs, un abondement à hauteur de +2 Md€ en AE et en CP sur le programme 552 « Dotation pour dépenses accidentelles et imprévisibles » est proposé afin de tenir compte des incertitudes, sanitaires, macroéconomiques et géopolitiques pesant sur la gestion 2022.
 
 <!-- p. 13 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 13 -->
 
 ##### IV. Déficit et solde
 
@@ -320,7 +311,6 @@ Par ailleurs, hors norme de dépenses pilotables, la charge de la dette serait r
 L’exécution des dépenses de l’État pourrait être globalement supérieure à ces ouvertures en loi de finances, compte tenu du niveau à nouveau exceptionnel des reports entrants enregistrés sur la gestion 2022. La mobilisation d’une partie de ces reports (à hauteur de 9,1 Md€) pour faire face à des dépenses exceptionnelles liées aux effets de la crise sanitaire et de la guerre en Ukraine, ainsi qu’aux mesures de résilience économique et sociale porte ainsi la prévision de déficit budgétaire en exécution à 177,6 Md€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de finances rectificative PLFR -->
 
 ###### 2. Recettes fiscales
 
@@ -353,7 +343,6 @@ Le solde des comptes spéciaux se dégraderait de -1,6 Md€ par rapport à la L
 Cette dégradation est portée en premier lieu par les comptes de concours financiers (-1,1 Md€). Elle traduit d’abord la suppression de la contribution à l’audiovisuel public (remplacée par une dotation budgétaire) qui affecte les recettes du compte de concours financiers (CCF) dédié (pour un effet solde total de -2,1 Md€ compte tenu des versements déjà effectués aux sociétés de l’audiovisuel public). Ces mouvements sont neutres pour les organismes de l’audiovisuel public. Elle résulte également du financement des prêts octroyés à l’Ukraine et à la Moldavie sur le CCF « Prêts à des États étrangers » (-0,3 Md€). Enfin, malgré une augmentation des recettes liées à la revalorisation du point d’indice dans la fonction publique à 3,5 % (hausse mécanique des contributions au CAS Pensions pour la fonction publique d’État), la revalorisation des retraites de 4 % induit une dépense qui au total dégrade le solde prévisionnel du CAS Pensions (-0,5 Md€).
 
 <!-- p. 15 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 15 -->
 
 Ces dégradations sont toutefois partiellement compensées par le dynamisme des recettes locales, qui contribuent à améliorer le solde du compte d’avances aux collectivités territoriales (+1,3 Md€).
 
@@ -362,7 +351,6 @@ Ces dégradations sont toutefois partiellement compensées par le dynamisme des 
 # Articles du projet de loi et exposé des motifs par article
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de finances rectificative PLFR -->
 
 ###### PROJET DE LOI
 
@@ -379,7 +367,6 @@ Décrète :
 Le présent projet de loi, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le ministre de l’économie, des finances et de la souveraineté industrielle et numérique et par le ministre délégué auprès du ministre de l’économie, des finances et de la souveraineté industrielle et numérique, chargé des comptes publics, qui sont chargés d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 19 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 19 -->
 
 ###### ARTICLE LIMINAIRE : PREVISION DE SOLDE STRUCTUREL ET DE SOLDE EFFECTIF DE L’ENSEMBLE DES ADMINISTRATIONS PUBLIQUES POUR L’ANNEE 2022
 
@@ -417,7 +404,6 @@ L’intégration de l’ensemble de ces facteurs, tant à la hausse qu’à la b
 - Le coût des mesures déjà inscrites en LFI visant à contenir les effets de l’augmentation des prix énergétiques est revu en hausse en raison de l’ampleur du choc sur ces derniers (révision, notamment, du coût du bouclier tarifaire sur les prix du gaz et de l’électricité, nette de la baisse des dépenses usuelles de charges de service public de l’énergie du fait de la hausse des prix de gros de l’électricité), conduisant à dégrader le solde public de -0,1 % du PIB ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de finances rectificative PLFR -->
 
 - L’intégration des mesures du plan de résilience conduirait à dégrader le solde public de -0,4 % du PIB ;
 
@@ -458,7 +444,6 @@ Le solde structurel et le solde des mesures exceptionnelles et temporaires sont 
 Entre le déficit exprimé en points de PIB effectif, le solde structurel et des mesures exceptionnelles et temporaires exprimés en points de PIB potentiel, la dernière composante est un solde : il s’agit de la composante conjoncturelle présentée dans l’article liminaire. Ainsi, les écarts entre PIB effectif et potentiel jouent au sein de la composante conjoncturelle, ce qui est légitime car l’écart entre ces deux grandeurs est de nature conjoncturelle.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de finances rectificative PLFR -->
 
 ## PREMIERE PARTIE : CONDITIONS GENERALES DE L’EQUILIBRE FINANCIER
 
@@ -515,7 +500,6 @@ Entre le déficit exprimé en points de PIB effectif, le solde structurel et des
 (24) 2° Au 24°, les mots : « et au second alinéa du 1 ainsi que, deux fois, au dernier alinéa du 2 » sont remplacés par les mots : « du 1 ».
 
 <!-- p. 23 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 23 -->
 
 (25) V. – Le montant des mensualités de contribution à l’audiovisuel public versées pour les impositions émises au titre de 2022 est, le cas échéant, imputé sur le montant de taxe d’habitation mis en recouvrement et, s’il y a lieu, restitué. Les dispositions de la seconde phrase du cinquième alinéa du 2 de l’article 1681 ter du code général des impôts ne sont pas applicables à ces mensualités.
 
@@ -574,7 +558,6 @@ Le présent article supprime la contribution à l’audiovisuel public (CAP) due
 La suppression de cette imposition, qui tenait insuffisamment compte des capacités contributives des redevables et ne reflétait plus la réalité des usages du service public de l’audiovisuel, contribuera, dès cette année, à soutenir le pouvoir d’achat de près de 23 millions de foyers, à hauteur de 138 € par an en France métropolitaine et de 88 € par an dans les départements d’outre-mer.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de finances rectificative PLFR -->
 
 De façon corrélative, pour tenir compte de la réforme du mode de financement des organismes de l’audiovisuel public, le présent article supprime la composante résiduelle de la CAP due par les professionnels. La crise sanitaire a révélé les lacunes de cette composante, qui pèse essentiellement sur le secteur de l’hôtellerie, des cafés et de la restauration.
 
@@ -587,7 +570,6 @@ Conformément aux engagements pris, l’article vise à mettre en place des méc
 Les crédits affectés à la mission « audiovisuel public » sont versés aux organismes de l’audiovisuel public en une fois en début d’exercice ; le principe de l’absence de régulation infra-annuelle est donc bien pris en compte.
 
 <!-- p. 25 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 25 -->
 
 ###### ARTICLE 2 : REPORT D’UN AN DE LA SUPPRESSION DU TARIF REDUIT DE L’ACCISE SUR LE GAZOLE NON ROUTIER
 
@@ -628,7 +610,6 @@ En effet, les perspectives de prix se maintiennent à un niveau très élevé su
 Par cohérence, l’entrée en vigueur des mesures visant à préserver certains publics de la hausse de fiscalité est également reportée d’un an : tarif mixte pour les industries extractives exposées à la concurrence internationale et pour la manutention portuaire, tarif réduit propre aux activités en zone de montagne, mesure de répercussion dans les contrats des secteurs du bâtiment et des travaux publics (BTP) et des industries extractives, remplacement du remboursement agricole par un tarif réduit applicable directement à la pompe.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 3 : GENERALISATION DE LA FACTURATION ELECTRONIQUE DANS LES TRANSACTIONS ENTRE ASSUJETTIS A LA TAXE SUR LA VALEUR AJOUTEE ET TRANSMISSION DES DONNEES DE TRANSACTION
 
@@ -669,7 +650,6 @@ Par cohérence, l’entrée en vigueur des mesures visant à préserver certains
 (18) « 3° Les livraisons de biens dont le lieu d’imposition est situé en France conformément aux dispositions de l’article 258 lorsque le destinataire de la livraison est une personne non assujettie ou une personne assujettie qui n’est pas établie en France ou n’y dispose pas de son domicile ou de sa résidence habituelle ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 27 -->
 
 (19) « 4° Les livraisons de biens expédiés ou transportés à partir d’un autre État membre à destination de la France dans le cadre de ventes à distance intracommunautaires de biens situées en France en application du 2° du I de l’article 258 A ;
 
@@ -714,7 +694,6 @@ Par cohérence, l’entrée en vigueur des mesures visant à préserver certains
 (39) « B. – I. – Les plateformes de dématérialisation qui assurent la transmission des factures électroniques ainsi que la transmission au portail public de facturation des données mentionnées aux articles 289 bis, 290 et 290 A sont des opérateurs de dématérialisation identifiés comme partenaires de l’administration dans l’annuaire central mentionné au III de l’article 289 bis.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de finances rectificative PLFR -->
 
 (40) « À cette fin, l’administration fiscale leur délivre un numéro d’immatriculation pour une durée de trois ans renouvelable, le cas échéant assortie de réserves. Un décret en Conseil d’État prévoit ses conditions et modalités de délivrance ainsi que de renouvellement. »
 
@@ -761,7 +740,6 @@ Par cohérence, l’entrée en vigueur des mesures visant à préserver certains
 (61) 1° Du 1er janvier 2025 pour les factures émises par les assujettis relevant de la catégorie d’entreprises de taille intermédiaire ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 29 -->
 
 (62) 2° Du 1er janvier 2026 pour les factures émises par les assujettis relevant de la catégorie des petites et moyennes entreprises et les microentreprises.
 
@@ -794,7 +772,6 @@ L’article organise le cadre d’intervention des plateformes de dématérialis
 En cinquième lieu, il prévoit un dispositif de sanction du non-respect, par les entreprises assujetties, de leurs obligations d’émission et de transmission et, par les plateformes de dématérialisation immatriculées, de leurs obligations de transmission. Il prévoit également les modalités de retrait de l’immatriculation dans le cas où la plateforme commettrait des manquements persistants, manquerait à ses obligations de mise à jour/utilisation de l’annuaire ou ne respecterait plus les conditions de délivrance/renouvellement de l’immatriculation, lorsque la plateforme n’a pas apporté la preuve de sa mise en conformité ou des mesures prises pour assurer celle-ci dans un délai raisonnable après mise en demeure de l’administration.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de finances rectificative PLFR -->
 
 En sixième lieu, il prévoit les dispositions de cohérence et de coordination nécessaires avec le code de la commande publique.
 
@@ -811,7 +788,6 @@ En dernier lieu, il prévoit le calendrier d’entrée en vigueur de la réforme
 * 1er janvier 2026 pour les petites et moyennes entreprises (PME) et les microentreprises.
 
 <!-- p. 31 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 31 -->
 
 ### TITRE II: RATIFICATION D’UN DECRET RELATIF A LA REMUNERATION DE SERVICES RENDUS
 
@@ -826,7 +802,6 @@ Conformément à l’article 4 de la loi organique n° 2001-692 du 1er août 200
 Le décret n° 2022-472 du 1er avril 2022 a eu pour objet la perception d’une redevance due par chaque candidat demandant à s’inscrire aux examens de capacité professionnelle organisés par le préfet de région et le préfet de Mayotte.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de finances rectificative PLFR -->
 
 ### TITRE III : DISPOSITIONS RELATIVES A L’EQUILIBRE DES RESSOURCES ET DES CHARGES
 
@@ -875,7 +850,6 @@ Le décret n° 2022-472 du 1er avril 2022 a eu pour objet la perception d’une 
 ###### (4)
 
 <!-- p. 33 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 33 -->
 
 <!-- tableau id=p033-t114 pages=33 -->
 - **Unité** : (En milliards d’euros)
@@ -915,7 +889,6 @@ Le déficit prévisionnel de l’État pour 2022 après prise en compte des repo
 En conséquence, cet article présente un tableau de financement au sein duquel sont actualisées, par rapport à la loi de finances initiale, les ressources et charges de trésorerie qui concourent à l’équilibre financier de l’année 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de finances rectificative PLFR -->
 
 En besoin de financement :
 
@@ -942,7 +915,6 @@ En ressources de financement :
 En conséquence du maintien du niveau des emprunts de moyen-long terme, le plafond de variation nette de la dette négociable de l’État d’une durée supérieure à un an est inchangé, à 119,2 Md€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 35 -->
 
 ## SECONDE PARTIE : MOYENS DES POLITIQUES PUBLIQUES ET DISPOSITIONS SPECIALES
 
@@ -959,7 +931,6 @@ En conséquence du maintien du niveau des emprunts de moyen-long terme, le plafo
 Les ajustements de crédits proposés au titre du budget général sont présentés globalement dans la première partie du présent document (« Exposé général des motifs »), et analysés et justifiés dans la quatrième partie (« Analyse par mission et programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi »), au I (« Budget général : programmes porteurs d’ouvertures nettes de crédits proposées à l’état B ») et au II (« Budget général : programmes porteurs d’annulations nettes de crédits proposées à l’état B »).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 7 : BUDGETS ANNEXES : OUVERTURES DE CREDITS
 
@@ -970,7 +941,6 @@ Il est ouvert aux ministres, pour 2022, au titre des budgets annexes, des autori
 Les ajustements de crédits proposés au titre des budgets annexes sont présentés globalement dans la première partie du présent document (« Exposé général des motifs »), et analysés et justifiés dans la quatrième partie (« Analyse par mission et programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi ») au III (« Budgets annexes : programmes porteurs d’ouvertures nettes de crédits proposées à l’état C »).
 
 <!-- p. 37 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 37 -->
 
 ###### ARTICLE 8 : COMPTES SPECIAUX : OUVERTURES ET ANNULATIONS DE CREDITS
 
@@ -985,7 +955,6 @@ Les ajustements de crédits proposés au titre des budgets annexes sont présent
 Les ajustements de crédits proposés au titre des comptes spéciaux sont analysés et justifiés dans la quatrième partie (« Analyse par programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi »), au IV (« Comptes spéciaux : programmes porteurs d’ouvertures nettes de crédits proposées à l’état D ») et au V (« Comptes spéciaux : programmes porteurs d’annulations nettes de crédits proposées à l’état D »)
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de finances rectificative PLFR -->
 
 ### TITRE II : DISPOSITIONS PERMANENTES
 
@@ -1018,7 +987,6 @@ Le présent article vise à prolonger de six mois la période pendant laquelle l
 Elle aura vocation à être utilisée pour les seuls « PGE Résilience », dans la mesure où la distribution des PGE lancés lors de la crise sanitaire prendra quant à elle fin au 30 juin 2022.
 
 <!-- p. 39 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 39 -->
 
 ###### ARTICLE 10 : OCTROI DE LA GARANTIE D’ÉTAT POUR DEUX PRETS DE LA BANQUE EUROPEENNE POUR LA RECONSTRUCTION ET LE DEVELOPPEMENT (BERD) AU TITRE DU SOUTIEN A L’UKRAINE
 
@@ -1045,12 +1013,10 @@ Le présent article vise à autoriser le ministre chargé de l’économie à ac
 - Un projet de prêt à l’entreprise d’État ukrainienne Naftogaz (NAK) pour l’achat d’urgence de gaz en vue de couvrir les besoins de la prochaine saison de chauffage, dans la limite d’un plafond de 50 millions d’euros.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de finances rectificative PLFR -->
 
 - Un projet de prêt à la société nationale des chemins de fer ukrainienne UkrZaliznitsa (UZ) en vue d’assurer des services stables et ininterrompus de transport ferroviaire de marchandises et de passagers en dépit de l’impact de la guerre, dans la limite d’un plafond de 50 millions d’euros.
 
 <!-- p. 41 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 41 -->
 
 #### II. - AUTRES MESURES
 
@@ -1083,7 +1049,6 @@ Sont éligibles au dispositif les entreprises qui répondent aux critères cumul
 Sera pris en compte le positionnement économique et industriel de l’entreprise, comprenant son caractère stratégique, l’existence d’un savoir-faire reconnu et à préserver, sa position critique dans une chaîne de valeur, ainsi que l’importance de l’entreprise au sein du bassin d’emploi local. Les besoins de liquidité déjà couverts par des mesures d’aide octroyées au titre de l’encadrement temporaire COVID-19 ne sont pas couverts par le présent dispositif.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de finances rectificative PLFR -->
 
 #### MISSION ÉCOLOGIE, DEVELOPPEMENT ET MOBILITE DURABLES
 
@@ -1128,7 +1093,6 @@ Sera pris en compte le positionnement économique et industriel de l’entrepris
 (19) 1° Pour tout contrat conclu à compter du 1er septembre 2022 ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 43 -->
 
 (20) 2° Pour les contrats en vigueur au 31 août 2022 aux tarifs réglementés de vente de gaz naturel ou pour les contrats en vigueur au 31 août 2022 et dont les stipulations contractuelles relatives aux modalités de détermination du prix de la fourniture prévoient que celui-ci est directement indexé sur les tarifs réglementés de vente de gaz naturel dès lors, pour ces derniers, que :
 
@@ -1157,7 +1121,6 @@ Les compensations sont versées aux fournisseurs en 2023, de manière dérogatoi
 Il est enfin prévu que les fournisseurs répercutent à leurs clients le bénéfice de la compensation versée par l’État.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 13 : DEPLAFONNEMENT DES AVOIRS DES CONTRATS DE COMPLEMENT DE REMUNERATION
 
@@ -1178,7 +1141,6 @@ La situation actuelle, avec des prix de marché de l’électricité particuliè
 Dans ces conditions, il est mis fin au plafonnement susmentionné pour l’ensemble des contrats concernés sur la période du 1er janvier au 31 décembre 2022. Au cours de cette période, les producteurs sont ainsi rémunérés au niveau du tarif de référence fixé par leur contrat.
 
 <!-- p. 45 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 45 -->
 
 #### MISSION RELATIONS AVEC LES COLLECTIVITES TERRITORIALES
 
@@ -1221,7 +1183,6 @@ Le taux d’utilisation est calculé par référence à un nombre de 3 750 deman
 Ces modalités de répartition permettent d’accompagner toutes les communes dont l’effort de réduction des délais de prise de rendez-vous se concentre dans la période critique de 2022, mais aussi celles dont le taux d’utilisation des DR est déjà élevé et qui le maintiennent ou le font progresser au cours de l’année 2022, ce qui correspond à l’objectif annoncé de la mesure. Elles permettent également de soutenir les communes qui acceptent l’installation de nouveaux DR, temporaires ou pérennes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 47 -->
 
 #### MISSIONS COHESION DES TERRITOIRES, IMMIGRATION, ASILE ET INTEGRATION, JUSTICE, SOLIDARITE, INSERTION ET EGALITE DES CHANCES
 
@@ -1284,7 +1245,6 @@ Ces modalités de répartition permettent d’accompagner toutes les communes do
 (28) « 9° Des services mentionnés aux articles L. 123-4 et L. 123-4-1 du même code ;
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Projet de loi de finances rectificative PLFR -->
 
 (29) « 10° Des services de l’aide sociale à l’enfance mentionnés au 2° de l’article L. 123-1 du même code. »
 
@@ -1349,7 +1309,6 @@ Ces modalités de répartition permettent d’accompagner toutes les communes do
 (59) « h) Des services définis au 3° de l’article L. 123-1 du même code;
 
 <!-- p. 49 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 49 -->
 
 (60) « i) Des établissements d’information, de consultation ou de conseil familial mentionnés à l’article L. 2311-6 du code de la santé publique ;
 
@@ -1390,14 +1349,12 @@ La mesure adapte l’article 48 de la loi du 14 décembre 2020 de financement de
 L’extension du champ du CTI s’inscrit dans le cadre des accords issus de la conférence des métiers de l’accompagnement social et médico-social du 18 février 2022, qui engagent les employeurs publics et les employeurs du secteur privé non-lucratif. Elle vise à renforcer l’attractivité des métiers des filières et des métiers concernés ainsi qu’à garantir l’équité de traitement entre les agents publics et les personnels éligibles des structures privées exerçant les mêmes métiers. Suite à son agrément le 14 juin 2022, l’accord du 2 mai 2022 relatif à la mise en place du complément de rémunération aux personnels socio-éducatifs susmentionné sera étendu à l’ensemble des employeurs privés du champ. Toutefois, la transformation de la prime exceptionnelle en CTI permettra également de donner une base législative à l’ouverture de droits à retraite au titre de cette revalorisation pour les agents publics bénéficiaires de la prime.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de finances rectificative PLFR -->
 
 Ce texte étend le complément de traitement indiciaire créé par les lois de financement de la sécurité sociale de 2021 et 2022, qui ont permis d’inscrire dans la loi des revalorisations proposées à la fois dans le secteur privé non lucratif (transposition par accords collectifs) et dans le secteur public, en s’attachant, pour ce dernier, à viser des catégories de professionnels équivalentes à celles en bénéficiant dans le champ privé non-lucratif, exerçant des métiers d’accompagnement et de soin des personnes au sein de structures confrontées à des tensions de recrutement et à un déficit d’attractivité. Le texte étend en particulier le bénéfice du complément de traitement indiciaire à environ 10 000 agents de plusieurs corps de la fonction publique d’État, 80 000 agents de la fonction publique territoriale et 20 000 agents de la fonction publique hospitalière. Des ouvertures de crédits sont prévues dans le cadre du présent projet de loi de finances rectificative afin d’assurer le financement des revalorisations par les programmes budgétaires concernés.
 
 Ce texte a vocation à inscrire dans la loi les dispositions des trois décrets du 28 avril 2022 qui ont mis en œuvre dans la fonction publique les dispositions issues de la conférence du 18 février 2022 (décrets n° 2022-741 pour la fonction publique de l’État, n° 2022-738 pour la fonction publique hospitalière et n° 2022-728 pour la fonction publique territoriale). Cette introduction dans la loi permettra notamment d’ouvrir des droits pour la retraite des agents concernés.
 
 <!-- p. 51 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 51 -->
 
 ### TITRE III : RATIFICATION D'UN DECRET D'AVANCE
 
@@ -1412,7 +1369,6 @@ En application de l’avant-dernier alinéa de l’article 13 de la loi organiqu
 Ce décret d’avance a eu pour objet le financement des dépenses urgentes liées à la guerre en Ukraine, dans le cadre du plan de résilience économique et sociale mis en place face à la hausse des prix de l’énergie et des carburants, et afin d’assurer l’accueil de populations réfugiées.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de finances rectificative PLFR -->
 
 Fait à Paris, le 7 juillet 2022
 
@@ -1433,7 +1389,6 @@ Gabriel ATTAL
 # États législatifs annexés
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de finances rectificative PLFR -->
 
 ## ÉTAT A (ARTICLE 5 DU PROJET DE LOI) VOIES ET MOYENS POUR 2022 REVISES
 
@@ -1542,10 +1497,8 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de finances rectificative PLFR -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 57 -->
 
 <!-- tableau id=p057-t192 pages=57 -->
 - **Titre** : Récapitulation des révisions de recettes du budget général
@@ -1574,7 +1527,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p058-t192 pages=58 -->
 - **Titre** : COMPTES D'AFFECTATION SPÉCIALE
@@ -1597,7 +1549,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 59 -->
 
 <!-- tableau id=p059-t192 pages=59 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -1618,7 +1569,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Projet de loi de finances rectificative PLFR -->
 
 ## ÉTAT B (ARTICLE 6 DU PROJET DE LOI) REPARTITION DES CREDITS POUR 2022 OUVERTS ET ANNULES, PAR MISSION ET PROGRAMME, AU TITRE DU BUDGET GENERAL
 
@@ -1771,10 +1721,8 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Projet de loi de finances rectificative PLFR -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 65 -->
 
 ## ÉTAT C (ARTICLE 7 DU PROJET DE LOI) REPARTITION DES CREDITS POUR 2022 OUVERTS ET ANNULES, PAR MISSION ET PROGRAMME, AU TITRE DES BUDGETS ANNEXES
 
@@ -1792,7 +1740,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de finances rectificative PLFR -->
 
 ## ÉTAT D (ARTICLE 8 DU PROJET DE LOI) REPARTITION DES CREDITS POUR 2022 OUVERTS ET ANNULES, PAR MISSION ET PROGRAMME, AU TITRE DES COMPTES SPECIAUX
 
@@ -1813,7 +1760,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 67 -->
 
 <!-- tableau id=p067-t192 pages=67 -->
 - **Titre** : COMPTES DE CONCOURS FINANCIERS
@@ -1840,7 +1786,6 @@ Gabriel ATTAL
 # Analyse par programme des modifications de crédits intervenues en gestion et motivation des modifications proposées par le projet de loi
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de finances rectificative PLFR -->
 
 ## I. BUDGET GENERAL : PROGRAMMES PORTEURS D'OUVERTURES NETTES DE CREDITS PROPOSEES A L'ETAT B
 
@@ -1894,7 +1839,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 71 -->
 
 ###### Motifs des ouvertures
 
@@ -1950,7 +1894,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de finances rectificative PLFR -->
 
 ###### Motifs des ouvertures
 
@@ -2006,7 +1949,6 @@ Gabriel ATTAL
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 73 -->
 
 ###### Motifs des ouvertures
 
@@ -2051,7 +1993,6 @@ Gabriel ATTAL
 5,1 M€ en AE et en CP sont ouverts sur les crédits sur le programme 158 "Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p074-t140 pages=74 -->
 - **Titre** : Audiovisuel public
@@ -2085,7 +2026,6 @@ Afin de faire face à la concurrence de plateformes mondialisées, la création 
 En matière de jeunesse et d’éducation, France Télévisions a pour objectif de renforcer son ancrage auprès des jeunes publics avec des programmes à la fois ambitieux et accessibles, adaptés à chaque tranche d’âge. La vocation éducative, qui s’est exprimée avec force durant la crise sanitaire du printemps 2020, a en particulier vocation à trouver une place renforcée tant dans les contenus télévisuels qu’à travers Lumni, l’offre éducative commune des sociétés de l’audiovisuel public lancée fin 2019. Parallèlement, France Télévisions déploie un ensemble de contenus divertissants, diversifiés et de qualité destinés aux enfants sur tous les écrans à travers Okoo, offre et application destinés aux enfants, lancée en décembre 2019. A destination des adolescents et jeunes adultes, Slash poursuit son développement autour de nouveaux contenus innovants, notamment en fiction originale française.
 
 <!-- p. 75 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 75 -->
 
 Le maintien de la chaîne France 4 autour de ces deux axes, jeunesse en journée et culture en soirée, permettra de prolonger le succès de l’expérience Culturebox. En journée, la programmation Okoo s’adressera aux enfants, aux jeunes et à leurs parents. En soirée, la programmation de France 4, sous le label Culturebox, continuera ainsi de proposer une offre culturelle composée de spectacles vivants dans toute leur diversité, de manifestations, magazines, documentaires et divertissements culturels ainsi que d’œuvres cinématographiques d’art et d’essai.
 
@@ -2116,7 +2056,6 @@ Indicateurs :
 - Audiences de France Télévisions.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de finances rectificative PLFR -->
 
 - Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -2166,7 +2105,6 @@ Le programme 373 a pour objet le financement de la société ARTE France, défin
 Conformément aux dispositions de l’article 53 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, un contrat d’objectifs et de moyens (COM) signé entre l’État et la société ARTE France définit dans un cadre prospectif et pluriannuel, la stratégie éditoriale et de développement, les améliorations de gestion à mettre en œuvre et les moyens afférents permettant d’y parvenir. L’État et la société ont signé le 19 mai 2021 un COM pour la période 2020-2022. Il s’inscrit dans la continuité du COM 2017-2021, auquel il se substitue pour les années 2020-2021, tout en respectant le cadre de la stratégie du groupe ARTE, formalisée dans le projet de groupe 2017-2021. La stratégie pluriannuelle de la chaîne est ainsi marquée par les engagements suivants :
 
 <!-- p. 77 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 77 -->
 
 - poursuivre l’excellence éditoriale et amplifier le déploiement numérique ;
 
@@ -2213,7 +2151,6 @@ Le programme est composé d’une seule action.
 Après neutralisation des effets fiscaux liés à la suppression de la contribution à l’audiovisuel public, la dotation globale prévue pour 2022 s’élève à 280,8 M€ HT.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de finances rectificative PLFR -->
 
 Dans l’affectation de ce budget, le niveau d’investissements dans les programmes est préservé pour :
 
@@ -2257,7 +2194,6 @@ Premier groupe radiophonique français, Radio France produit et diffuse sept cha
 Conformément aux dispositions de l’article 53 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, un contrat d’objectifs et de moyens (COM) conclu entre l’État et la société Radio France définit dans un cadre prospectif et pluriannuel la stratégie éditoriale et de développement, les améliorations de gestion à mettre en œuvre et les moyens afférents permettant d’y parvenir. A ce titre, un nouveau contrat d’objectifs et de moyens a été signé le 7 mai 2021 entre Radio France et l’État pour la période 2020-2022, sur la base du projet stratégique pour la période 2019-2022 approuvé par le Conseil d’administration de Radio France le
 
 <!-- p. 79 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 79 -->
 
 20 décembre 2019. Préalablement à sa signature, ce contrat a été approuvé par le Conseil d’administration de la société le 16 avril 2021. Il repose sur cinq priorités stratégiques :
 
@@ -2304,7 +2240,6 @@ Indicateur 3.3 : Résultat d’exploitation
 Indicateur 3.4 : Index égalité femmes-hommes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de finances rectificative PLFR -->
 
 Indicateur 3.5 : Nombre d’ ETP (indicateur de suivi)
 
@@ -2350,7 +2285,6 @@ Le programme 375 a pour objet le financement de la société France Médias Mond
 Conformément aux dispositions de l’article 53 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, un contrat d’objectifs et de moyens (COM) signé entre l’État et la société définit, dans un cadre prospectif et pluriannuel, les stratégies éditoriales et de développement, les axes d’amélioration de la gestion financière et des ressources humaines à mettre en œuvre, ainsi que les moyens permettant d’y parvenir. L’État et la société ont négocié un COM pour la période 2020-2022, qui a été signé le 12 mai 2021. Celui-ci s’articule d’abord autour de cinq axes communs à toutes les entreprises audiovisuelles publiques :
 
 <!-- p. 81 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 81 -->
 
 - proposer une offre de service public identifiée qui s’adresse à tous les publics et accélérer la transformation numérique ;
 
@@ -2399,7 +2333,6 @@ Indicateurs :
 - audience des offres numériques.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de finances rectificative PLFR -->
 
 - Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -2449,7 +2382,6 @@ L’année 2022 voit également la poursuite du projet de développement des lan
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 83 -->
 
 ###### Motifs des ouvertures
 
@@ -2496,7 +2428,6 @@ En application des dispositions de l’article 53 de la loi du 30 septembre 1986
 La loi de finances initiale pour 2022 prévoyait une dotation publique de 87,9 M€ HT (89,7 M€ TTC) pour l’INA.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de finances rectificative PLFR -->
 
 La suppression de la contribution à l’audiovisuel public en 2022 et l’abandon du compte de concours financiers « Avances à l’audiovisuel public » conduisent à une modification de la nomenclature budgétaire visant à créer une nouvelle mission du budget général intitulée « Audiovisuel public » composée de six programmes, un par entité de l’audiovisuel public. Les crédits prévus sur le programme 376 « Institut national de l’audiovisuel » correspondent aux crédits qui resteront à verser à l’établissement en application de la loi de finances initiale pour 2022 à la suite du versement mensuel de juillet 2022 (37,4 M€ HT à verser), ajustés en vue de neutraliser les effets fiscaux liés à la suppression de l’assujettissement de la contribution à l’audiovisuel public à la TVA. Pour l’Institut national de l’audiovisuel, cet ajustement correspond à la neutralisation de la fin de la collecte de 2,1 % de TVA sur la dotation perçue par l’établissement (-0,8 M€ sur la dotation TTC) mais n’a pas d’incidence sur le niveau de dotation HT inscrit dans son compte de résultat. Ces montants sont prévisionnels et pourront faire l’objet de corrections à ce titre.
 
@@ -2537,7 +2468,6 @@ En 2022, l’INA prévoit de :
 - poursuivre l’application des axes stratégiques majeurs de sa stratégie d’entreprise, lancée en fin d’année 2016, fondée sur l’adaptation de toutes les offres et services de l’INA, commerciaux ou de service public, aux nouveaux usages numériques, pour tous ses publics et usagers. Ces nouvelles offres seront rendues accessibles de manière renouvelée, augmentée et simplifiée à partir d’un Hub, grand site carrefour auquel seront arrimées toutes les propositions de l’établissement, pour tous ses publics (professionnels, chercheurs, institutions, en France comme à l’étranger, grand public) et qui sera pleinement opérationnel en 2021 pour incarner la transformation numérique de l’Institut ;
 
 <!-- p. 85 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 85 -->
 
 - renforcer son offre de formation initiale et professionnelle afin de faire face aux nouveaux enjeux du domaine, nés de la réforme des modes de financement et des nouveaux moyens de formation dématérialisés en s’appuyant sur ses deux centres de formation ;
 
@@ -2579,7 +2509,6 @@ La société a fondé son budget 2022 sur une dotation publique de 76,2 M€ HT 
 La suppression de la contribution à l’audiovisuel public en 2022 et l’abandon du compte de concours financiers « Avances à l’audiovisuel public » conduisent à une modification de la nomenclature budgétaire visant à créer une nouvelle mission du budget général intitulée « Audiovisuel public » composée de six programmes, un par entité de l’audiovisuel public. Les crédits prévus sur le programme 377 – TV5 Monde correspondent aux crédits qui resteront à verser à la société en application de la loi de finances initiale pour 2022 à la suite du versement mensuel de juillet 2022 (32,4 M€ HT à verser), ajustés en vue de neutraliser les effets fiscaux liés à la suppression de l’assujettissement de la contribution à l’audiovisuel public à la TVA. Pour TV5 Monde, cet ajustement correspond à la neutralisation de la fin de la collecte de 2,1 % de TVA sur la dotation perçue par la société (-0,7 M€ sur la dotation TTC) mais n’a pas d’incidence sur le niveau de dotation HT inscrit dans son compte de résultat. Ces montants sont prévisionnels et pourront faire l’objet de corrections à ce titre.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Projet de loi de finances rectificative PLFR -->
 
 .
 
@@ -2628,7 +2557,6 @@ Lancée le 9 septembre 2020, TV5MONDEplus enregistre au premier semestre 2021 : 
 TV5 Monde entend accentuer la sensibilisation de ses publics aux enjeux environnementaux à travers la poursuite de la mise en œuvre de plusieurs initiatives engagées en 2021. La première est la labellisation des programmes dont le sujet principal est lié au développement durable afin de quantifier l’évolution de leur présence à l’antenne tant au sein des productions propres de la chaîne que des programmes apportés par ses diffuseurs actionnaires et des programmes acquis. La deuxième initiative est le lancement en février 2021 d’une nouvelle case hebdomadaire de 52’ baptisée Oxygène qui propose des documentaires et magazines historiques, culturels ou sociétaux en lien avec les thèmes environnementaux. La troisième est le déploiement d’un nouvel habillage de l’antenne fin 2021- début 2022, visant à refléter cette nouvelle priorité éditoriale.
 
 <!-- p. 87 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 87 -->
 
 3/ Assurer une continuité stratégique sur les points forts développés par TV5 Monde au fil des précédents plans à travers la poursuite des développements éditoriaux et des partenariats ciblant le continent africain, l’adaptation des offres de la chaîne aux usages et attentes des publics jeunes ainsi que l’enrichissement de l’offre pédagogique d’apprentissage du français.
 
@@ -2673,7 +2601,6 @@ Le budget 2022 a été présenté par la société à ses instances de gouvernan
 38,5 M€ en AE et en CP sont ouverts sur les crédits du programme 109 "Aide à l'accès au logement" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p088-t131 pages=88 -->
 - **Titre** : Programme n° 135 : Urbanisme, territoires et amélioration de l'habitat
@@ -2721,7 +2648,6 @@ Le budget 2022 a été présenté par la société à ses instances de gouvernan
 18,9 M€ en AE et CP sont ouverts sur le programme 147 "Politique de la ville", d'une part en vue de la reconstitution de marges en gestion et d'autre part pour le financement des dispositifs "quartiers d'été" et "quartiers solidaires" décidé dans le cadre du comité interministériel des villes. Ces crédits supplémentaires seront délégués à des associations pour la mise en oeuvre d'opérations au sein des quartiers prioritaires de la ville.
 
 <!-- p. 89 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 89 -->
 
 <!-- tableau id=p089-t131 pages=89 -->
 - **Titre** : Programme n° 162 : Interventions territoriales de l'État
@@ -2777,7 +2703,6 @@ Le budget 2022 a été présenté par la société à ses instances de gouvernan
 Ouverture de 0,2 M€ en AE et en CP sur les crédits du programme 126 "Conseil économique, social et environnemental" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p090-t131 pages=90 -->
 - **Titre** : Programme n° 164 : Cour des comptes et autres juridictions financières
@@ -2833,7 +2758,6 @@ Ouverture de 0,2 M€ en AE et en CP sur les crédits du programme 126 "Conseil 
 2 000,0 M€ en AE et CP sont ouverts en crédits de titre 2 afin de financer la revalorisation du point fonction publique à +3,5 % annoncée le 28 juin 2022.
 
 <!-- p. 91 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 91 -->
 
 <!-- tableau id=p091-t131 pages=91 -->
 - **Titre** : Programme n° 552 : Dépenses accidentelles et imprévisibles
@@ -2889,7 +2813,6 @@ Ouverture de 0,2 M€ en AE et en CP sur les crédits du programme 126 "Conseil 
 18,0 M€ en AE et en CP sont ouverts sur les crédits mis en réserve sur le programme 131 "Création" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p092-t131 pages=92 -->
 - **Titre** : Programme n° 361 : Transmission des savoirs et démocratisation de la culture
@@ -2945,7 +2868,6 @@ Ouverture de 0,2 M€ en AE et en CP sur les crédits du programme 126 "Conseil 
 50,0 M€ en AE et en CP sont ouverts sur les crédits du programme 144 "Environnement et prospective de la politique de défense" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 93 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 93 -->
 
 <!-- tableau id=p093-t131 pages=93 -->
 - **Titre** : Programme n° 212 : Soutien de la politique de la défense
@@ -3001,7 +2923,6 @@ Ouverture de 0,2 M€ en AE et en CP sur les crédits du programme 126 "Conseil 
 Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordination du travail gouvernemental" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p094-t131 pages=94 -->
 - **Titre** : Programme n° 308 : Protection des droits et libertés
@@ -3057,7 +2978,6 @@ Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordina
 1 356,6 M€ en AE et 59,5 M€ en CP sont ouverts sur le programme 203 "Infrastructures et services de transports". L'ouverture en AE est rendue nécessaire par la signature de la convention décennale pour les trains d'équilibre du territoire et le plan de résilience en faveur du ferroviaire. L'ouverture en CP couvre les CP du plan de résilience ferroviaire et permet de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 95 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 95 -->
 
 <!-- tableau id=p095-t131 pages=95 -->
 - **Titre** : Programme n° 205 : Affaires maritimes
@@ -3116,7 +3036,6 @@ Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordina
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Projet de loi de finances rectificative PLFR -->
 
 ###### Motifs des ouvertures
 
@@ -3153,7 +3072,6 @@ Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordina
 6,2 M€ en AE et en CP sont ouverts sur les crédits du programme 217 "Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 97 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 97 -->
 
 <!-- tableau id=p097-t140 pages=97 -->
 - **Titre** : Économie
@@ -3209,7 +3127,6 @@ Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordina
 1,6 M€ en AE et en CP sont ouverts sur les crédits du programme 220 "Statistiques et études économiques" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p098-t131 pages=98 -->
 - **Titre** : Programme n° 305 : Stratégies économiques
@@ -3264,7 +3181,6 @@ Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordina
 11 886,0 M€ en AE et en CP sont ouverts sur les crédits du programme 117 pour tenir compte des nouvelles prévisions relatives à la charge de la dette en raison de la hausse de l'inflation et de la hausse des taux d'intérêt.
 
 <!-- p. 99 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 99 -->
 
 <!-- tableau id=p099-t131 pages=99 -->
 - **Titre** : Programme n° 145 : Épargne
@@ -3312,7 +3228,6 @@ Ouverture de 7,5 M€ en AE et en CP sur les crédits du programme 129 "Coordina
 4,4 M€ en CP sont ouverts sur le programme 344 "Fonds de soutien relatif aux prêts et contrats financiers structurés à risque" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p100-t140 pages=100 -->
 - **Titre** : Enseignement scolaire
@@ -3372,7 +3287,6 @@ Ouverture de 12,3 M€ en AE et en CP sur les crédits du programme 143 "Enseign
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 101 -->
 
 ###### Motifs des ouvertures
 
@@ -3428,7 +3342,6 @@ Ouverture de 12,3 M€ en AE et en CP sur les crédits du programme 143 "Enseign
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Projet de loi de finances rectificative PLFR -->
 
 ###### Motifs des ouvertures
 
@@ -3484,7 +3397,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 103 -->
 
 ###### Motifs des ouvertures
 
@@ -3536,7 +3448,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 7,4 M€ en AE et en CP sont ouverts sur les crédits du programme 310 "Conduite et pilotage de la politique de la justice", en vue de reconstituer des marges en gestion pour le ministère de la Justice afin de faire face à d’éventuels aléas.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p104-t131 pages=104 -->
 - **Titre** : Programme n° 335 : Conseil supérieur de la magistrature
@@ -3592,7 +3503,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 4,6 M€ en AE et en CP sont ouverts sur les crédits sur le programme 334 "Livre et industries culturelles" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas.
 
 <!-- p. 105 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 105 -->
 
 <!-- tableau id=p105-t140 pages=105 -->
 - **Titre** : Outre-mer
@@ -3652,7 +3562,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Projet de loi de finances rectificative PLFR -->
 
 ###### Motifs des ouvertures
 
@@ -3704,7 +3613,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 16,4 M€ en AE et en CP sont ouverts sur les crédits sur le programme 193 "Recherche spatiale" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 107 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 107 -->
 
 <!-- tableau id=p107-t131 pages=107 -->
 - **Titre** : Programme n° 190 : Recherche dans les domaines de l'énergie, du développement et de la mobilité durables
@@ -3752,7 +3660,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 3,4 M€ en AE et en CP sont ouverts sur les crédits sur le programme 142 "Enseignement supérieur et recherche agricoles" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p108-t140 pages=108 -->
 - **Titre** : Régimes sociaux et de retraite
@@ -3808,7 +3715,6 @@ Ouverture de 15,3 M€ en AE et CP sur le programme 104 "Intégration et accès 
 25,3 M€ de crédits en AE et CP sont ouverts sur le programme 195 afin de financer la revalorisation anticipée des pensions de retraite et d'invalidité.
 
 <!-- p. 109 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 109 -->
 
 <!-- tableau id=p109-t140 pages=109 -->
 - **Titre** : Relations avec les collectivités territoriales
@@ -3849,7 +3755,6 @@ Ouverture de 10,0 M€ en AE et en CP sur le programme 119 "Concours financiers 
 Ouverture de 5,1 M€ en AE et en CP sur les crédits du programme 122 "Concours spécifiques et administration" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p110-t140 pages=110 -->
 - **Titre** : Remboursements et dégrèvements
@@ -3888,7 +3793,6 @@ Pour rappel, ce programme rassemble des crédits de nature évaluative. 2,8 Md�
 Pour rappel, ce programme rassemble des crédits de nature évaluative. 0,5 Md€ en AE et CP sont ouverts sur le programme 201 pour moitié au titre de la révision à la hausse de la prévision de l'action 201-01 "Taxe professionnelle" (+ 0,3 Md€).
 
 <!-- p. 111 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 111 -->
 
 <!-- tableau id=p111-t140 pages=111 -->
 - **Titre** : Santé
@@ -3948,7 +3852,6 @@ Pour rappel, ce programme rassemble des crédits de nature évaluative. 0,5 Md�
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Projet de loi de finances rectificative PLFR -->
 
 ###### Motifs des ouvertures
 
@@ -4000,7 +3903,6 @@ Pour rappel, ce programme rassemble des crédits de nature évaluative. 0,5 Md�
 7,3 M€ en AE et en CP sont ouverts sur les crédits du programme 161 "Sécurité civile" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 113 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 113 -->
 
 <!-- tableau id=p113-t140 pages=113 -->
 - **Titre** : Solidarité, insertion et égalité des chances
@@ -4056,7 +3958,6 @@ Pour rappel, ce programme rassemble des crédits de nature évaluative. 0,5 Md�
 17,2 M€ en AE et 8,7 M€ CP sont ouverts sur les crédits du programme 124 "Conduite et soutien des politiques sanitaires et sociales". Les crédits ouverts en AE permettront de financer le bail du nouveau site "Tour Olivier de Serres", qui a vocation à accueillir les services centraux des ministères sociaux en 2023. Les crédits ouverts en CP permettront de reconstituer des marges en gestion afin de pouvoir faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p114-t201 pages=114 -->
 - **Titre** : Sport, jeunesse et vie associative
@@ -4097,7 +3998,6 @@ Pour rappel, ce programme rassemble des crédits de nature évaluative. 0,5 Md�
 29,6 M€ en AE et en CP sont ouverts sur les crédits sur le programme 163 "Jeunesse et vie associative" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 115 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 115 -->
 
 <!-- tableau id=p115-t140 pages=115 -->
 - **Titre** : Transformation et fonction publiques
@@ -4153,7 +4053,6 @@ Pour rappel, ce programme rassemble des crédits de nature évaluative. 0,5 Md�
 0,2 M€ en AE et en CP sont ouverts sur les crédits du programme 352 "Innovation et transformation numériques" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p116-t131 pages=116 -->
 - **Titre** : Programme n° 148 : Fonction publique
@@ -4209,7 +4108,6 @@ Il est ouvert 7 133,5 M€ en AE et 2 743,1 M€ en CP sur le programme 103 "Acc
 1,9 M€ en AE et en CP sont ouverts sur les crédits sur le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" en vue de reconstituer des marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Projet de loi de finances rectificative PLFR -->
 
 ## II. BUDGET GENERAL : PROGRAMMES PORTEURS D'ANNULATIONS NETTES DE CREDITS PROPOSEES A L'ETAT B
 
@@ -4236,7 +4134,6 @@ Il est ouvert 7 133,5 M€ en AE et 2 743,1 M€ en CP sur le programme 103 "Acc
 9,0 M€ sont annulés en AE et en CP sur le programme 355 "Charge de la dette de SNCF Réseau reprise par l'État (crédits évaluatifs)" pour tenir compte des nouvelles prévisions relatives à la charge de la dette.
 
 <!-- p. 119 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 119 -->
 
 ## III. BUDGETS ANNEXES : PROGRAMMES PORTEURS D'OUVERTURES NETTES DE CREDITS PROPOSEES A L'ETAT C
 
@@ -4278,7 +4175,6 @@ Il est ouvert 7 133,5 M€ en AE et 2 743,1 M€ en CP sur le programme 103 "Acc
 2,9 M€ en AE et en CP sont ouverts sur le programme 614 "Transports aériens, surveillance et certification" afin de contribuer au financement de la rénovation des locaux de l'organisation de l'aviation civile internationale (OACI).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Projet de loi de finances rectificative PLFR -->
 
 ## IV. COMPTES SPECIAUX : PROGRAMMES PORTEURS D'OUVERTURES NETTES DE CREDITS PROPOSEES A L'ETAT D
 
@@ -4328,7 +4224,6 @@ Il est ouvert 7 133,5 M€ en AE et 2 743,1 M€ en CP sur le programme 103 "Acc
 12 732,0 M€ en AE et CP sur le programme 731 "Opérations en capital intéressant les participations financières de l'État". Cette provision est intégrée pour des opérations de diverses natures susceptibles d’intervenir au second semestre sur des entreprises stratégiques françaises.
 
 <!-- p. 121 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 121 -->
 
 <!-- tableau id=p121-t140 pages=121 -->
 - **Titre** : Pensions
@@ -4369,7 +4264,6 @@ Il est ouvert 7 133,5 M€ en AE et 2 743,1 M€ en CP sur le programme 103 "Acc
 44,2 M€ de crédits en AE et CP sont ouverts sur le programme 742 afin de financer la revalorisation anticipée des pensions de retraite et d'invalidité.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p122-t140 pages=122 -->
 - **Titre** : Prêts à des États étrangers
@@ -4394,7 +4288,6 @@ Il est ouvert 7 133,5 M€ en AE et 2 743,1 M€ en CP sur le programme 103 "Acc
 315,0 M€ sur le programme 853 afin de financer un prêt à l'Ukraine et un prêt à la Moldavie.
 
 <!-- p. 123 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 123 -->
 
 ## V. COMPTES SPECIAUX : PROGRAMMES PORTEURS D'ANNULATIONS NETTES DE CREDITS PROPOSEES A L'ETAT D
 
@@ -4435,7 +4328,6 @@ Annulation de -1 002,8 M€ restant à verser en 2022 à la société France Té
 Annulation de -116,1 M€ restant à verser en 2022 à la société ARTE France depuis le CCF "Avances à l'audiovisuel public" au titre de la rebudgétisation du financement de l'audiovisuel public accompagnant la suppression de la CAP, le financement étant désormais porté, avec un niveau qui permet d’assurer à la société de bénéficier du même niveau de ressource qu’initialement prévu, par subvention depuis la mission "Audiovisuel public" du budget général de l’État.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p124-t131 pages=124 -->
 - **Titre** : Programme n° 843 : Radio France
@@ -4480,7 +4372,6 @@ Annulation de -108,2 M€ restant à verser en 2022 à la société France Médi
 Annulation de -37,4 M€ restant à verser en 2022 à la société INA depuis le CCF "Avances à l'audiovisuel public" au titre de la rebudgétisation du financement de l'audiovisuel public accompagnant la suppression de la CAP, le financement étant désormais porté à due concurrence par subvention depuis la mission "Audiovisuel public" du budget général de l'État
 
 <!-- p. 125 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 125 -->
 
 <!-- tableau id=p125-t131 pages=125 -->
 - **Titre** : Programme n° 847 : TV5 Monde
@@ -4501,7 +4392,6 @@ Annulation de -32,4 M€ restant à verser en 2022 à la société TV5 Monde dep
 # Évaluations préalables
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Projet de loi de finances rectificative PLFR -->
 
 ###### ÉVALUATIONS PRÉALABLES
 
@@ -4526,7 +4416,6 @@ Pour chaque article soumis à une évaluation préalable sont ainsi présentés 
 Ces différentes catégories ont été renseignées avec pour but d’éclairer au mieux l’article auquel elles se rapportent. Chaque évaluation préalable suit ainsi un principe de proportionnalité, en mettant l’accent sur les incidences les plus significatives, variables d’une disposition à l’autre.
 
 <!-- p. 129 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 129 -->
 
 ###### ARTICLE 1 : REFORME DU FINANCEMENT DE L’AUDIOVISUEL PUBLIC - SUPPRESSION DE LA CONTRIBUTION A L’AUDIOVISUEL PUBLIC
 
@@ -4561,7 +4450,6 @@ En dernier lieu, bénéficient d’un dégrèvement les ambassadeurs et autres a
 La CAP des particuliers est due au titre d’une année civile par la ou les personnes au nom desquelles la TH est établie la même année et figure sur le même avis d’imposition. Toutefois, pour les contribuables ayant déjà acquitté la redevance audiovisuelle en 2004, elle est due annuellement et d’avance en une seule fois et pour une période de douze mois. Cette période est décomptée à partir de la date anniversaire du premier jour de la période au titre de laquelle elle était due en 2004. Les contribuables qui ne détiennent aucun téléviseur au 1er janvier de l’année d’imposition doivent le mentionner sur leur déclaration annuelle des revenus souscrite l’année au cours de laquelle la CAP est due.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Projet de loi de finances rectificative PLFR -->
 
 Les montants actuels de la CAP des particuliers s’élèvent à 138 € pour la France métropolitaine et à 88 € pour les départements d’outre-mer. Ils sont indexés sur l’indice des prix à la consommation (IPC) hors tabac prévu dans le rapport économique, social et financier annexé au projet de loi de finances et arrondis à l’euro le plus proche, sauf lorsque la loi de finances de l’année en dispose autrement. Ces montants sont ainsi gelés depuis 2020.
 
@@ -4598,7 +4486,6 @@ Le CCF « Avances à l’audiovisuel public » retrace :
 Le mécanisme de garantie des ressources issues de la CAP pour les organismes de l’audiovisuel public prévoit qu’en cas d’encaissements nets de CAP inférieurs à leur niveau prévisionnel, le montant versé par le budget général au titre des dégrèvements compensés est majoré à due concurrence. Ainsi, les recettes du CCF « Avances à l’audiovisuel public » correspondent systématiquement aux ressources des organismes votées en loi de finances initiale et le compte est équilibré en recettes et en dépenses. Le mécanisme de garantie des ressources a été activé à plusieurs reprises ces dernières années : en 2010 pour un montant de 2,3 M€, en 2016 pour 103,3 M€, en 2017 pour 28,9 M€[5], en 2019 pour 71 M€, en 2020 pour 111 M€ et en 2021 pour 43 M€.
 
 <!-- p. 131 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 131 -->
 
 Le mécanisme de garantie des ressources peut se traduire par une compensation des dégrèvements par l’État supérieure aux dégrèvements effectivement constatés, comme en 2016. À l’inverse, si les encaissements nets de CAP sont plus élevés que le montant prévu en projet de loi de finances (PLF), les dégrèvements de CAP compensés par les crédits de la mission « Remboursements et dégrèvements » sont minorés à due concurrence, comme en 2018 (-5 M€).
 
@@ -4629,7 +4516,6 @@ L’article 298 sexdecies I du CGI prévoit le régime particulier qui s’appli
 Par ailleurs, le IV de l’article 1414 du CGI prévoit que les contribuables âgés de plus de 60 ans ainsi que les veuves et veufs dont le montant des revenus de l’année précédente n’excède pas la limite prévue à l’article 1417 du CGI et qui ne sont pas passibles de l’IFI au titre de l’année précédant celle de l’imposition bénéficient d’un dégrèvement total de la TH afférente à leur habitation principale lorsqu’ils occupent leur habitation avec leurs enfants majeurs et que ceux-ci sont inscrits comme demandeurs d’emploi et disposent, l’année d’imposition, de ressources inférieures ou égales à un certain montant de seuil. Cette disposition est issue de l’article 48 de la loi n° 93-1353 du 30 décembre 1993 de finances rectificative pour 1993. Le IV de l’article 1414 du CGI a été modifié en dernier lieu par l’article 1 du décret n° 2022-782 du 4 mai 2022 portant incorporation au CGI de divers textes modifiant et complétant certaines dispositions de ce code qui a revalorisé les montants de seuils.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Projet de loi de finances rectificative PLFR -->
 
 Le I de l’article 1417 du CGI fixe les montants de seuils de RFR à respecter pour le bénéfice d’allègements de taxe foncière sur les propriétés bâties (TFPB) prévus en faveur des personnes âgées de plus de 65 ans et de condition modeste (CGI, art. 1391 et 1391 B) ainsi que pour le bénéfice de l’abattement à la base de TH sur délibération des communes en faveur des personnes de condition modeste (CGI, art. 1411, 3 du II et III) et pour le dégrèvement de CAP en faveur des personnes âgées de plus de 60 ans, veuves, invalides ou titulaires de l’allocation aux adultes handicapés (CGI, art. 1605 bis, c à e du 2°). Le I bis du même article prévoit des montants de seuils majorés en faveur des contribuables célibataires, divorcés, séparés ou veufs vivant seuls, mais n’ayant pas supporté seuls à titre exclusif ou principal la charge d’un enfant pendant au moins cinq années et qui ont, de ce fait, perdu le bénéfice de la demi-part supplémentaire de quotient familial. Les I et I bis de l’article 1417 du CGI ont été modifiés en dernier lieu par l’article 1 du décret n° 2022-782 du 4 mai 2022 portant incorporation au CGI de divers textes modifiant et complétant certaines dispositions de ce code qui a revalorisé les montants de seuils.
 
@@ -4650,7 +4536,6 @@ L’article L. 61 B du livre des procédures fiscales (LPF) encadre les mesures 
 L’article L. 96 E du LPF prévoit l’obligation pour les établissements diffuseurs ou distributeurs de services payants de programmes de télévision de fournir à l’administration, sur sa demande, les éléments des contrats de certains de leurs clients strictement nécessaires à l’établissement de l’assiette de la CAP. Cet article est issu de l’article 41 de la loi de finances pour 2005 et a été modifié par l’article 32 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, qui a remplacé l’ancienne dénomination de redevance par celle de contribution à l’audiovisuel public.
 
 <!-- p. 133 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 133 -->
 
 L’article L. 172 F du LPF prévoit que le droit de reprise de l’administration s’exerce jusqu’à la fin de la troisième année suivant celle au cours de laquelle la CAP est due. Cet article est issu de l’article 41 de la loi de finances pour 2005 et a été modifié par l’article 32 de la loi n° 2009-1673 du 30 décembre 2009 de finances pour 2010, qui a remplacé l’ancienne dénomination de redevance par celle de contribution à l’audiovisuel public.
 
@@ -4677,7 +4562,6 @@ Par ailleurs, la CAP des professionnels constitue un impôt pesant essentielleme
 Enfin, les programmes de l’audiovisuel public sont, depuis plusieurs années, également accessibles sur les ordinateurs, tablettes ou téléphones connectés. L’évolution des usages, qui conduit un nombre grandissant de foyers utilisant les services de l’audiovisuel public à ne pas détenir de téléviseur ou dispositif assimilé, remet ainsi en cause la pertinence du fait générateur de cet impôt.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Projet de loi de finances rectificative PLFR -->
 
 ###### 1.4. Objectifs poursuivis par la réforme
 
@@ -4726,7 +4610,6 @@ Les articles 1605 à 1605 quater du CGI sont abrogés afin de supprimer la CAP.
 Le 3° du III de l’article 257, les articles 278-0 A, 281 nonies, 298 sexdecies I, 1414, 1417, 1647, 1681 ter, 1681 sexies, 1691 ter, 1840 W ter et 1840 W quater du CGI, les articles L. 61 B, L. 96 E, L. 172 F et L. 252 B du LPF, les articles L. 115-7 et L. 115-8 du
 
 <!-- p. 135 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 135 -->
 
 CCIA ainsi que le E du I de l’article 16 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 sont modifiés ou abrogés afin de tirer les conséquences de la suppression de la CAP.
 
@@ -4757,7 +4640,6 @@ La réforme du financement de l’audiovisuel public aura trois effets fiscaux p
 - la fin de la collecte de la TVA sur la dotation publique qui leur est versée. Ceci n’aura toutefois pas d’incidence financière pour le secteur dès lors que le niveau de dotation fixée en loi de finances prend actuellement en compte cette collecte de TVA et est par conséquent fixé à un montant permettant aux sociétés de percevoir une dotation hors taxe conforme à la trajectoire financière arrêtée avec l’État au sein de leur contrat d’objectifs et de moyens (COM). Par conséquent, l’État devra ajuster le montant de dotation à la baisse pour éviter de trop verser aux sociétés (cf. point 4.2.1.) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Projet de loi de finances rectificative PLFR -->
 
 - le paiement de la taxe sur les salaires à compter de 2023, en application des dispositions de l’article 231 du CGI, dès lors que moins de 90 % des ressources des sociétés sera assujettie à la TVA. Une première estimation évalue l’incidence à environ 100 M€ pour le secteur, mais ce chiffre doit être affiné pour 2023, le montant de la taxe pouvant être inférieur dès lors que la dotation publique versée aux sociétés aura été assujettie à la TVA durant une partie de l’année 2022 ;
 
@@ -4804,7 +4686,6 @@ Afin que la réforme soit neutre pour les sociétés d’audiovisuel public, les
 - la fin de la collecte de la TVA à 2,1 % par les sociétés doit conduire à l’ajustement à la baisse de la dotation (environ -32 M€). En effet, le montant de dotation prévu en loi de finances initiale et versé aux sociétés est un montant « TTC » sur lequel le secteur collecte de la TVA qu’il reverse à l’État (76 M€ prévus initialement en 2022, 45 M€ estimés au moment de la suppression de la CAP et du taux réduit de TVA de 2,10 %).
 
 <!-- p. 137 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 137 -->
 
 En termes de dépenses de toutes les administrations publiques (« toutes APU »), en 2022, la dotation au secteur est ajustée à la baisse de -32 M€ pour prendre en compte la suppression de son assujettissement à la TVA ; et en 2023, la dotation est ajustée à la hausse (environ 100 M€) pour neutraliser le paiement de la taxe sur les salaires.
 
@@ -4819,7 +4700,6 @@ Impact, sur les recettes fiscales des administrations publiques (« toutes APU �
 l’audiovisuel public et de la compensation par le budget de l’État des effets de cette suppression
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Projet de loi de finances rectificative PLFR -->
 
 ###### 4.2.2. Incidences sur l’emploi public et la charge administrative
 
@@ -4864,7 +4744,6 @@ La mesure de suppression de la CAP est pérenne.
 [4] Initialement, l’article 75 de la loi de finances pour 2016 avait neutralisé totalement et définitivement les effets sur les exonérations de fiscalité directe locale et, incidemment, sur le dégrèvement de la CAP, de la suppression progressive, votée en 2008 et pleinement effective en 2014, de la demi-part dont bénéficiaient en matière d’IR les parents isolés ayant eu des enfants, mais ne les ayant pas élevés seuls pendant au moins cinq ans. À cette fin, les seuils de RFR qui conditionnaient les exonérations de TH sur la résidence principale et le dégrèvement de CAP en faveur des personnes âgées de plus de 60 ans ou veuves ont été rehaussés d’une part à une part et demie. Par ailleurs, l’article 75 précité avait prévu, à compter de 2015 et de manière pérenne, que les contribuables dont le RFR dépassait le plafond à respecter, en raison par exemple de la hausse de leurs revenus d’une année sur l’autre, conserveraient pendant deux ans le bénéfice du dégrèvement de CAP auxquels ils avaient eu droit. À l’issue de cette période, la CAP aurait été due dès la troisième année dans les conditions de droit commun. Cependant, à partir de 2017, le bénéfice du dégrèvement de CAP a été prolongé chaque année au profit des foyers qui dépassaient le plafond de RFR. Au titre de l’année 2020, une condition supplémentaire portant sur le RFR a été instaurée, de manière à ce que les contribuables dont les revenus excédaient le seuil prévu pour bénéficier du dégrèvement total de TH – c’est-à-dire ceux comptant parmi les 20 % les plus aisés – ne soient plus dégrevés de la CAP. La mesure a ensuite été reconduite au titre des années 2021 et 2022.
 
 <!-- p. 139 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 139 -->
 
 [5] L’année 2016 revêt cependant un caractère particulier, compte tenu des dégrèvements supplémentaires décidés pour les personnes âgées. En effet, la suppression de la demi-part fiscale supplémentaire dite des « vieux parents » avait rendu certains foyers redevables de la CAP en 2015, ce dont le Gouvernement a tenu compte par une exonération exceptionnelle, comptabilisée en 2016. Il en a résulté une baisse des encaissements nets en 2016, entraînant une activation du mécanisme de garantie. Pour 2017, la progression de l’assiette prévue en loi de finances initiale, ainsi que la baisse des dégrèvements après l’année exceptionnelle de 2016, ont été moindres que prévues, donnant lieu également à une baisse des encaissements nets et à une activation du mécanisme de garantie.
 
@@ -4873,7 +4752,6 @@ La mesure de suppression de la CAP est pérenne.
 [7] Articles 12 et 21 de l’ordonnance n° 2015-1682 du 17 décembre 2015 pour la partie relative aux débits de boissons.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 2 : REPORT D’UN AN DE LA SUPPRESSION DU TARIF REDUIT DE L’ACCISE SUR LE GAZOLE NON ROUTIER
 
@@ -4922,7 +4800,6 @@ Enfin, étaient également prévues diverses mesures visant à éviter le recour
 ###### 1.1.3. Reports successifs de la réforme
 
 <!-- p. 141 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 141 -->
 
 La réforme a été proposée dans le projet de loi de finances pour 2020 et adoptée à cette occasion pour une entrée en vigueur progressive consistant en trois hausses de tarif s’échelonnant du 1er juillet 2020 au 1er janvier 2022.
 
@@ -4965,7 +4842,6 @@ La situation géopolitique prolonge et amplifie cette situation, faisant peser s
 Le prix du GNR a connu une hausse quasi ininterrompue entre le début du mois de janvier 2022 et la mi-mars 2022, passant de 108,34 c€/l le 7 janvier à 172,97 c€/l le 11 mars 2022 (soit une hausse de 60 %), atteignant ainsi un niveau record dans le contexte de la guerre russo-ukrainienne. Depuis la mi-mars, le prix du gazole est très volatile : après une période de baisse entre la mi-mars et le début du mois d’avril, il a ensuite connu de nouveau une période de hausse jusqu’à la fin du mois d’avril, puis une période de baisse jusqu’à la mi-mai. Au 27 mai 2022, le prix du GNR était de 136,29 c€/l, soit 28 c€/l de plus que son prix du 7 janvier 2022 et 44 c€/l de plus que sa moyenne annuelle de 2021 (92,57 c€/l).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Projet de loi de finances rectificative PLFR -->
 
 Afin d’y faire face, le bouclier tarifaire, puis le plan de résilience ont été mis en œuvre, prenant la forme de mesures de tarification, de subventions ou d’allègements fiscaux. Certaines de ces mesures bénéficient aux utilisateurs de GNR, comme la « ristourne carburants » de 15 c€/l hors taxe décidée par le Gouvernement et applicable depuis le 1er avril 2022 pour une période de quatre mois. Elles ne permettent toutefois pas, à elle-seule, de juguler suffisamment ces hausses exceptionnelles de prix pour les publics concernés.
 
@@ -5012,7 +4888,6 @@ La mesure proposée affecte l’équilibre budgétaire de l’année 2023 et se 
 - Article 60 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020 modifié par l’article 7 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 ;
 
 <!-- p. 143 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 143 -->
 
 - Article 37 de l’ordonnance n° 2021-1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l’Union européenne ;
 
@@ -5075,7 +4950,6 @@ Elle aboutit à un maintien de la situation actuelle pour le secteur agricole. E
 La mesure n’a pas d’impact en matière d’égalité entre les femmes et les hommes.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Projet de loi de finances rectificative PLFR -->
 
 ###### 4.1.4. Impact sur la stratégie d’ensemble relative aux personnes en situation de handicap (domaines, moyens à prévoir pour leur mise en œuvre…)
 
@@ -5142,12 +5016,10 @@ Sans objet.
 ###### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 <!-- p. 145 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 145 -->
 
 La mesure proposée est d’application pérenne.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 3 : GENERALISATION DE LA FACTURATION ELECTRONIQUE DANS LES TRANSACTIONS ENTRE ASSUJETTIS A LA TAXE SUR LA VALEUR AJOUTEE ET TRANSMISSION DES DONNEES DE TRANSACTION
 
@@ -5178,7 +5050,6 @@ Hors de l’Union européenne, nombreux sont les États à avoir mis en place de
 Art. 289 § VI du CGI Modifié par le décret n° 2013-463 du 3 juin 2013 – art. 1
 
 <!-- p. 147 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 147 -->
 
 Art. 289 § V du CGI Modifié par le décret n° 2013-463 du 3 juin 2013 – art. 1
 
@@ -5211,7 +5082,6 @@ La généralisation progressive de la facturation électronique aux relations en
 Cette réforme fait l’objet, depuis le 19 février 2021, d’une vaste concertation qui associe l’ensemble des parties prenantes – fédérations professionnelles (Médef, CPME, U2P, etc.), entreprises de toute taille, éditeurs de logiciel, opérateurs de dématérialisation, etc. - autour d’ateliers de travail réguliers, mensuels au cours du premier semestre 2021, puis plusieurs fois par mois depuis le second semestre 2021, qui ont permis de définir le cadre proposé.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Projet de loi de finances rectificative PLFR -->
 
 En cohérence avec ces objectifs, trois obligations nouvelles sont introduites.
 
@@ -5254,7 +5124,6 @@ Pour les assujettis :
 - le non-respect des obligations posées par les articles 290 et 290 A du CGI (e reporting et transmission des données de paiement) donnera lieu à une pénalité prévue dans un nouvel article 1788 D du CGI, qui crée une amende forfaitaire de 250 €, par transmission, appliquée en cas de manquement aux obligations de transmission, le total des amendes ne pouvant excéder 15 000 € au titre d’une même année civile. Cette pénalité ne sera pas applicable en cas de première infraction commise au cours de l’année civile en cours et des trois années précédentes si l’entreprise ou la plateforme sur laquelle repose cette obligation s’est mise en conformité spontanément ou dans les trente jours d’une première demande de l’administration.
 
 <!-- p. 149 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 149 -->
 
 Pour les plateformes immatriculées :
 
@@ -5283,7 +5152,6 @@ Les options possibles ont fait l’objet d’une étude dans le rapport La TVA �
 ###### 2.1.2. Options possibles concernant l’architecture du dispositif de transmission des données
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Projet de loi de finances rectificative PLFR -->
 
 Deux schémas d’architecture ressortent des analyses techniques et des consultations effectuées auprès des acteurs concernés par la réforme.
 
@@ -5330,7 +5198,6 @@ Ces deux avantages, tant du point de vue des finances publiques que de la simpli
 ###### 2.2.2. Options possibles concernant l’architecture du dispositif de transmission des données
 
 <!-- p. 151 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 151 -->
 
 Décrits et documentés dans le rapport La TVA à l’ère du digital, les avantages et inconvénients des options concernant l’architecture du dispositif de transmission des données sont résumés ci-dessous.
 
@@ -5343,7 +5210,6 @@ Décrits et documentés dans le rapport La TVA à l’ère du digital, les avant
 2.3.1. Modèle de transmission des données retenu : modèle mixte associant transmission des données via la facturation électronique pour les transactions domestiques entre assujettis et le e-reporting pour les autres types de transactions (transactions non domestiques entre assujettis, transactions en B2C),
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Projet de loi de finances rectificative PLFR -->
 
 Ce modèle s’appuie à la fois sur la facturation électronique, qui constitue un levier de simplification et d’accélération de la transformation numérique des entreprises, et sur le e-reporting.
 
@@ -5376,7 +5242,6 @@ Ainsi que mentionné plus haut, cette architecture a été présentée au Parlem
 En conclusion, le projet d’article crée deux obligations complémentaires :
 
 <!-- p. 153 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 153 -->
 
 - une obligation de transmission des factures électroniques du fournisseur à son client (e-invoicing) par l’intermédiaire d’une plateforme de dématérialisation partenaire ou via le portail public de facturation qui gère déjà la plateforme de facturation des fournisseurs du secteur public, qui offrira un socle minimum de services et assurera aussi le rôle d’opérateur centralisateur des données de facturation devant être transmises à la DGFiP pour alimenter ses systèmes d’information ;
 
@@ -5435,7 +5300,6 @@ Par décision du 25 janvier 2022 prise sur le fondement de l’article 395 de ce
 La dérogation vise toutes les entreprises, dont les PME et les entreprises soumises à la franchise en base, et est délivrée pour une durée de trois ans du 1er janvier 2024 au 31 décembre 2026, renouvelable sur la base d’un rapport d’évaluation à produire par les autorités françaises.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Projet de loi de finances rectificative PLFR -->
 
 ###### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
@@ -5500,7 +5364,6 @@ Les économies et des gains pour les assujettis soumis à l’obligation de fact
 - l’accélération de la transformation numérique des entreprises.
 
 <!-- p. 155 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 155 -->
 
 ###### 4.1.2. Coûts et bénéfices financiers pour chaque catégorie de personnes physiques et morales concernée
 
@@ -5525,7 +5388,6 @@ L’ensemble des près de quatre millions d’entreprises concernées par la ré
 La généralisation de la facturation électronique concourt à l’amélioration de la compétitivité, en favorisant :
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Projet de loi de finances rectificative PLFR -->
 
 - la réduction des coûts d’envoi et d’archivage papier ;
 
@@ -5580,7 +5442,6 @@ Les mesures n’ont pas d’impact sur l’emploi et le marché de travail.
 La mesure peut contribuer à réduire la consommation de papier en supprimant près de 450 millions de factures papier.
 
 <!-- p. 157 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 157 -->
 
 ###### 4.1.7. Impact sur la jeunesse
 
@@ -5617,7 +5478,6 @@ Le dispositif produira ses effets sur les recettes de TVA de manière progressiv
 [1Belgique, Bulgarie, Espagne, République tchèque, Estonie, Hongrie, Italie, Lettonie, Lituanie, Pologne, Roumanie et Slovaquie]
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Projet de loi de finances rectificative PLFR -->
 
 [2Estonie : réduction de 12 points de son écart TVA ; Portugal : réduction de son écart TVA entre 5 et 10 % ; Italie : réduction de son écart TVA de 2 Mds d’euros (décision d’exécution (UE) 2021/2251 du Conseil du 13 décembre 2021 modifiant la décision d’exécution (UE) 2018/593 autorisant la République italienne à introduire une mesure particulière dérogatoire aux articles 218 et 232 de la directive 2006/112/CE relative au système commun de taxe sur la valeur ajoutée, https ://eur-lex.europa.eu/legal-content/FR/TXT/ ?uri=CELEX %3A32021D2251).]
 
@@ -5655,7 +5515,6 @@ Notification à la Commission européenne : décision du Conseil de l’UE le 25
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 159 -->
 
 <!-- tableau id=p159-t114 pages=159 -->
 | PANEL TPE / PME | Mai 2021 / mai 2022 | 15 participants en moyenne Thématiques : rapport remis au Parlement début novembre 2020 ; architecture et des obligations de facturation électronique et d’e-reporting ; socle minimum de services de la plateforme publique et modalités de mise en œuvre du modèle en Y ; formats informatiques ; spécifications externes du portail public ; leviers d’accompagnement des PME/TPE |
@@ -5679,7 +5538,6 @@ Néant.
 La mesure ne nécessite aucun suivi particulier.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 4 : RATIFICATION DU DECRET N° 2022-472 DU 1ER AVRIL 2022 INSTITUANT UNE REDEVANCE POUR LES EXAMENS ECRITS PERMETTANT L'OBTENTION DE LA CAPACITE PROFESSIONNELLE EXIGEE POUR L'EXERCICE DES PROFESSIONS DU TRANSPORT
 
@@ -5720,7 +5578,6 @@ La redevance sera perçue par le comptable public (DDFIP 94).
 ###### 3. Impacts de la disposition envisagée
 
 <!-- p. 161 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 161 -->
 
 ###### 3.1 Évaluation des incidences budgétaires (coûts/économies) de la mesure proposée
 
@@ -5741,7 +5598,6 @@ Taux d’absentéisme
 Les départements d’Outre-Mer ont été consultés. Il n’y a pas eu d’observation.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 9 : PROLONGATION DE L’OCTROI DE LA GARANTIE DE L’ÉTAT AU TITRE DES PRETS GARANTIS PAR L’ÉTAT, EN APPLICATION DE L’ARTICLE 6 DE LA LOI N° 2020-289 DU 23 MARS 2020 DE FINANCES RECTIFICATIVES POUR 2020 ET MODIFICATION RELATIVE AUX CONDITIONS DE CESSIONS DE PGE
 
@@ -5780,7 +5636,6 @@ La garantie de l’État aide à réduire l’asymétrie d’information et à l
 ###### 1.4 Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
 <!-- p. 163 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 163 -->
 
 Le présent article a pour objectif de prolonger la période d’octroi de la garantie de l’État, et donc en pratique la période de souscription de PGE résilience, jusqu’au 31 décembre 2022.
 
@@ -5825,7 +5680,6 @@ La prolongation de l’autorisation de garantie est d’application immédiate. 
 ###### 4.1 Évaluation des conséquences pour chaque catégorie de personnes physiques et morales intéressées
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Projet de loi de finances rectificative PLFR -->
 
 ###### 4.1.1 Incidences micro et/ou macro-économiques (impact sur la croissance, la compétitivité, la concurrence, modification des comportements...)
 
@@ -5874,7 +5728,6 @@ S’agissant des modifications apportées à ce régime par le présent article,
 Augmente à la marge la charge d’instruction par les services de l’État pour les dossiers relevant des arrêtés d’octroi individuels.
 
 <!-- p. 165 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 165 -->
 
 ###### 4.3 Description synthétique de la méthode d’évaluation utilisée
 
@@ -5907,7 +5760,6 @@ Le présent dispositif ne nécessite pas d’autre modification du droit interne
 Pour rappel, l’octroi de la garantie de l’État ne sera possible que pour des prêts octroyés jusqu’au 31 décembre 2022.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 10 : OCTROI DE LA GARANTIE D’ÉTAT POUR DEUX PRETS DE LA BANQUE EUROPEENNE POUR LA RECONSTRUCTION ET LE DEVELOPPEMENT (BERD) AU TITRE DU SOUTIEN A L’UKRAINE
 
@@ -5947,7 +5799,6 @@ En mars et avril 2022, plus de 5 milliards de dollars de soutien budgétaire ont
 Dans le cadre de la réponse de la communauté internationale, la France a accordé au gouvernement ukrainien un prêt budgétaire de 300 millions d’euros via l’Agence française de développement (AFD). En comptabilisant l’aide humanitaire (100 millions d’euros) et la mise à disposition d’une enveloppe de 1,2 milliard d’euros destinée à financer des projets bilatéraux (200 millions d’euros de prêts du Trésor et 1 milliard d’euros de garanties à l’exportation), le soutien financier de la France à l’Ukraine s’établissait à 1,6 milliard d’euros fin avril.
 
 <!-- p. 167 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 167 -->
 
 Les besoins de financement de l’État et de l’économie réelle sont néanmoins en forte augmentation depuis le début du conflit. Les besoins de financement budgétaire sont estimés à 5 milliards de dollars par mois par les services du Fonds monétaire international, tandis que les entreprises d’État et les entreprises privées ukrainiennes voient leurs revenus chuter brutalement et leurs activités fortement entravées.
 
@@ -5976,7 +5827,6 @@ Compte tenu de son exposition pays élevée (4,2 milliards d’euros de portefeu
 Le projet est une facilité de prêt renouvelable (revolving credit) à 2 ans allant jusqu’à 300 millions d’euros, garanti par l’État ukrainien. L’intégralité des prêts accordés à Naftogaz devront être remboursés au plus tard le 25 mars 2024. Le projet est structuré en plusieurs tranches :
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Projet de loi de finances rectificative PLFR -->
 
 - Une « tranche BERD » dotée d’un plafond initial de 50 millions d’euros et couverte uniquement par la garantie de l’État ukrainien. Dès que lors que les décaissements agrégés au titre de toutes les tranches du prêt auront atteint 150 millions d’euros, au fur et à mesure que d’autres garanties/tranches des actionnaires G7/européens seront mises en place, la tranche BERD augmentera également, dans la limite d’un plafond de 100 millions d’euros.
 
@@ -6017,7 +5867,6 @@ L’intégralité des sommes prêtées à UkrZaliznitsa devront être remboursé
 ###### 2.1 Liste des options possibles
 
 <!-- p. 169 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 169 -->
 
 En lieu et place de la garantie de l’État, il aurait pu être envisagé de solidifier le capital de la BERD par l’émission de capital hybride pour qu’elle prenne davantage de risque, comme proposé par la direction de la BERD.
 
@@ -6066,7 +5915,6 @@ La mesure n’a pas d’incidence budgétaire immédiate pour la France dans la 
 Toutefois, cette mesure représente un risque d’appel de la garantie correspondant au montant qui est couvert par cette même garantie, soit 100 millions d’euros. Dans les circonstances actuelles de grande incertitude, il est très difficile d’estimer les performances de
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Projet de loi de finances rectificative PLFR -->
 
 NAK et UZ, étant entendu qu’elles dépendront de la durée et de l’intensité de la guerre, de la capacité de l’Ukraine à continuer d’exister en tant qu’État indépendant et à se reconstruire après la guerre.
 
@@ -6117,7 +5965,6 @@ La mesure n’a pas d’incidence sur l’emploi public.
 ###### 5. Consultations menées
 
 <!-- p. 171 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 171 -->
 
 ###### 5.1 Consultations obligatoires (collectivités d’outre-mer, commissions administratives...)
 
@@ -6142,7 +5989,6 @@ Le présent dispositif ne nécessite pas d’autres mesures en droit interne.
 Le suivi général de l’activité de la BERD – notamment via la participation du ministre chargé de l’économie à son Conseil des gouverneurs et la participation de la Direction générale du Trésor à son Conseil d’administration – permettra de mesurer l’impact effectif des projets conduits par la BERD.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 11 : ELARGISSEMENT DE LA SECTION 4 DU COMPTE DE CONCOURS FINANCIER « PRETS ET AVANCES A DES PARTICULIERS OU A DES ORGANISMES PRIVES » AUX PRETS A TAUX BONIFIES A DESTINATION DES ENTREPRISES AFFECTEES PAR LE CONFLIT EN UKRAINE
 
@@ -6179,7 +6025,6 @@ Sans objet – le plan de résilience économique et sociale a d’ores et déj�
 Sans objet.
 
 <!-- p. 173 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 173 -->
 
 ###### 2.3 Raisons ayant présidé au choix de l’option proposée
 
@@ -6224,7 +6069,6 @@ Sans objet.
 Sans objet.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Projet de loi de finances rectificative PLFR -->
 
 ###### 4.1.5 Incidences sociales (impact sur l’emploi et le marché du travail en particulier)
 
@@ -6275,7 +6119,6 @@ L’arrêté du 19 juin 2020 fixant le barème des taux d’emprunt des aides de
 ###### 6.2 Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
 <!-- p. 175 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 175 -->
 
 A l’instar des avances remboursables et prêts à taux bonifié dédiés à la crise sanitaire, les demandes de prêts à taux bonifié résilience pourront être formulées via une démarche en ligne, à partir du site « Démarches simplifiées ».
 
@@ -6286,7 +6129,6 @@ Le décret n° 2020-712 du 12 juin 2020 relatif à la création d’un dispositi
 Étant donné que ce dispositif est constitutif d’une aide d’État, il fera l’objet d’un reporting dédié auprès de la Commission européenne.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 12 : EXTENSION TEMPORAIRE DES TARIFS REGLEMENTES DE VENTE DE GAZ (TRVG)
 
@@ -6331,7 +6173,6 @@ La mesure proposée :
 - Précise les modalités de compensation des fournisseurs pour leurs pertes de revenus dans le cadre des charges imputables aux obligations de service public de l’énergie ;
 
 <!-- p. 177 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 177 -->
 
 - Étend la couverture des fournisseurs à tous les types de contrats pour ceux conclus sur la période de prolongation du gel tarifaire ;
 
@@ -6398,7 +6239,6 @@ La prise en charge par l’État d’une partie du coût de fourniture des clien
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Projet de loi de finances rectificative PLFR -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -6447,7 +6287,6 @@ Le volume de consommation des consommateurs résidentiels est de l’ordre de 11
 Les pertes des fournisseurs sont calculées mois par mois en fonction des consommations mensuelles et de la différence entre l’évaluation du niveau des TRVg d’Engie tels qu’ils seraient en l’absence de bouclier tarifaire au regard des cotations de marché au 31 mai 2022 et des TRVg gelés d’octobre 2021, soit 1,5 Md€ sur la période du 1er juillet au 31 décembre 2022. Ce montant est très dépendant de l’évolution des prix du gaz sur les marchés de gros.
 
 <!-- p. 179 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 179 -->
 
 Avec ces mêmes cotations, de l’ordre de 100 M€ seront à verser dans le cadre de l’acompte en novembre 2022 (pour mémoire, 80 M€ ont été versés au titre de la période du 1er novembre 2022 et du 30 juin 2023) pour les fournisseurs ayant moins de 300 000 clients concernés par la mesure. Pour les autres fournisseurs, comme indiqué, les compensations seront versées en 2023 par dérogation aux dispositions du code de l’énergie qui conduiraient à un versement de ces compensations en 2024.
 
@@ -6478,14 +6317,12 @@ Le cas échéant, la mise en œuvre de la faculté de changer la date de fin du 
 Aucun dispositif particulier ne sera nécessaire à la mise en œuvre de la mesure proposée.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Projet de loi de finances rectificative PLFR -->
 
 ###### 6.3. Modalités de suivi de la disposition (durée d’application, évaluation)
 
 La mesure proposée est à caractère exceptionnel.
 
 <!-- p. 181 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 181 -->
 
 ###### ARTICLE 13 : DEPLAFONNEMENT DES AVOIRS DES CONTRATS DE COMPLEMENT DE REMUNERATION
 
@@ -6522,7 +6359,6 @@ Du fait du plafonnement des sommes dues à l’État en cas de complément de r�
 La réforme vise à supprimer le plafonnement entre le 1er janvier 2022 et le 31 décembre 2022. Sur cette période, le producteur verra donc son électricité rémunérée au tarif de référence prévu par son contrat, quel que soit le niveau des prix de marché.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Projet de loi de finances rectificative PLFR -->
 
 Ainsi, lorsque les prix de marché sont peu élevés, le producteur peut bénéficier d’un complément de rémunération positif à hauteur de la différence avec le tarif de référence. En revanche, lorsque les prix de marché sont élevés, les revenus de la vente de l’électricité au-delà du tarif de référence doivent être reversés à l’État.
 
@@ -6567,7 +6403,6 @@ La disposition envisagée est compatible avec le droit européen en vigueur ou e
 ###### 3.4. Modalités d’application dans le temps (mesures transitoires éventuelles) et sur le territoire (justification, le cas échéant, des adaptations proposées et de l’absence d’application de la disposition à certaines collectivités d’outre-mer)
 
 <!-- p. 183 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 183 -->
 
 ###### 4. Impact de la disposition envisagée
 
@@ -6606,7 +6441,6 @@ La disposition proposée n’a pas d’impact direct sur la jeunesse.
 ###### 4.2.1. Incidences budgétaires (coûts/économies nets de la mesure proposée)
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Projet de loi de finances rectificative PLFR -->
 
 La mesure vise les contrats de complément de rémunération conclus en application de certains arrêtés tarifaires, ce qui représente un peu moins de 3 200 contrats. Les recettes publiques générées seraient d’environ 2,4 milliards d’euros pour l’État sur l’année 2022. Les recettes réelles seront fortement dépendantes des prix de marché de l’électricité durant l’année 2022.
 
@@ -6635,7 +6469,6 @@ Sans objet.
 La mesure proposée ne nécessite aucune disposition d’application pour entrer en vigueur.
 
 <!-- p. 185 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 185 -->
 
 ###### 6.2. Le cas échéant, moyens autres que budgétaires et juridiques nécessaires à la mise en place du dispositif proposé (formalités administratives, évolution de l’organisation administrative...)
 
@@ -6646,7 +6479,6 @@ Aucun dispositif particulier ne sera nécessaire à la mise en œuvre de la mesu
 La mesure proposée s’appliquerait en 2022.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 14 : MAJORATION EXCEPTIONNELLE EN 2022 DE LA DOTATION POUR LES TITRES SECURISES
 
@@ -6685,7 +6517,6 @@ L’attribution d’une aide exceptionnelle de 10 M€ aux communes a pour objec
 ###### 2. Options possibles et nécessité de légiférer
 
 <!-- p. 187 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 187 -->
 
 ###### 2.1 Liste des options possibles
 
@@ -6746,7 +6577,6 @@ Le présent article trouve ainsi sa place en seconde partie de la loi de finance
 S’agissant d’une aide exceptionnelle en 2022 n’ayant pas vocation à être reconduite les années ultérieures, le dispositif n’est pas codifié. Aucune disposition législative ou réglementaire n’est donc à créer, à modifier ou à abroger.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Projet de loi de finances rectificative PLFR -->
 
 ###### 3.3 Articulation avec le droit européen en vigueur ou en cours d’élaboration (traités, droit dérivé, jurisprudence, aides d’État)
 
@@ -6809,7 +6639,6 @@ Cette mesure n’a pas d’incidences sociales directes.
 ###### 4.1.6 Incidences environnementales
 
 <!-- p. 189 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 189 -->
 
 Cette mesure n’a pas d’impact environnemental direct.
 
@@ -6856,7 +6685,6 @@ Le dispositif proposé suppose le déploiement par l’Agence nationale des titr
 La présente mesure pourra être évaluée après la répartition de la DTS à l’automne 2022.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Projet de loi de finances rectificative PLFR -->
 
 ###### ARTICLE 15 : EXTENSION DES REVALORISATIONS DE LA MESURE SOCLE DU SEGUR A CERTAINS PERSONNELS SOIGNANTS ET SOCIO-EDUCATIFS DE LA FONCTION PUBLIQUE
 
@@ -6885,7 +6713,6 @@ La mise en œuvre des accords de la conférence des métiers nécessite, dans le
 ###### 1.4. Objectifs poursuivis par la réforme (présentation de la logique de l’intervention)
 
 <!-- p. 191 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 191 -->
 
 L’extension du CTI aux agents exerçant des fonctions d’accompagnement socio-éducatif d’une part, et aux personnels soignants des ESMS qui n’avaient pas encore bénéficié du Ségur d’autre part, s’inscrit dans le prolongement des travaux engagés depuis le Ségur de la santé en vue de revaloriser les métiers de la filière sanitaire, sociale et médico-sociale et d’en accroître l’attractivité. La transformation de la prime temporaire créée suite aux accords de la conférence des métiers en un CTI ouvrant droit à retraite permet d’appliquer un traitement équivalent aux agents publics et aux personnels des ESMS privés non-lucratifs exerçant les mêmes métiers. Elle permettra également, d’un point de vue technique, l’inscription des crédits associés aux fonctionnaires de l’État, sur le compte d’affectation spéciale Pensions.
 
@@ -6924,7 +6751,6 @@ La mesure comporte des dispositions affectant directement les dépenses budgéta
 Le mesure entraîne un effet direct de 19,2 M€ en 2022, correspondant, compte tenu de l’entrée en vigueur au 1er avril 2022, à 75 % du besoin en année pleine sur les dépenses de titre 2 hors-compte d’affectation spéciale « Pensions » sur les programmes budgétaires 107 (0,63 M€ ouverts en PLFR) et 182 (18,53 M€) au titre, respectivement, de l’administration pénitentiaire et de la protection judiciaire de la jeunesse[1]. Le rattachement de cette mesure au dispositif du complément de traitement indiciaire ouvrant des droits à pensions, elle emporte en outre un effet sur les dépenses de titre 2 engagées au titre du compte d’affectation spéciale « Pensions » qui se traduit par des ouvertures en PLFR de 0,2 M€ sur le P107 (droits à pension pour les bénéficiaires relevant des corps des assistants de services sociaux et des psychologues) et de 9 M€ sur le P182 (protection judiciaire de la jeunesse), soit 9,2 M€ en 2022 au total (75 % du total en année pleine).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Projet de loi de finances rectificative PLFR -->
 
 Par ailleurs, bien que le dispositif soit commun aux fonctions publiques d’État, territoriale et hospitalière, une part significative du coût de l’extension des revalorisations de la mesure socle du Ségur est porté par le budget de l’État, en tant qu’employeur ou via le dispositif d’accompagnement financier des conseils départementaux, ce qui justifie son rattachement au domaine de la loi de finances. La fonction publique hospitalière a été rattachée au dispositif afin de conserver une unicité du vecteur législatif, considérant notamment la circonstance que certains ESMS sont susceptibles d’employer des fonctionnaires issus de l’ensemble de la fonction publique. Les crédits ouverts en PLFR 1 2022 au titre de la conférence des métiers (CTI et revalorisations assimilées) s’établissent au total à 214 M€, correspondant aux besoins estimés pour neuf mois compte tenu de l’entrée en vigueur des mesures au 1er avril 2022 : 170,8 M€ au titre du financement par l’État des revalorisations dans le secteur privé non-lucratif subventionné, 28,3 M€ sur le T2 des P107 et P182 au titre de la revalorisation directe d’agents publics de l’État et 15 M€ sur le P304 au titre du mécanisme de compensation de l’extension aux soignants du bloc départemental.
 
@@ -6971,7 +6797,6 @@ La mesure ne soulève pas d’enjeu d’articulation avec le droit européen.
 ###### 4.1.1. Incidences micro et/ou macro-économiques (impact sur la croissance, la compétitivité, la concurrence, modification des comportements...)
 
 <!-- p. 193 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 193 -->
 
 La mesure n’a pas d’incidence micro ou macro-économique directe.
 
@@ -7008,7 +6833,6 @@ L’incidence budgétaire décrite correspond au coût total de l’extension du
 Les dépenses hors personnel de l’État correspondent à l’accompagnement des collectivités pour le financement de la revalorisation des soignants de la protection maternelle et infantile ainsi que des structures de santé départementales qui n’avaient jusqu’à présent pas bénéficié des mesures du Ségur. Les montants indiqués ont été arrondis à 5 M€, l’évaluation du périmètre précis par financeur devant être précisée dans le cadre d’une enquête auprès des financeurs au deuxième semestre 2022.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Projet de loi de finances rectificative PLFR -->
 
 Le coût de la mesure correspond uniquement au périmètre de la fonction publique dans laquelle aura vocation à s’appliquer le complément de traitement indiciaire. Le coût total des mesures issues de la conférence des métiers atteint, en incluant également le secteur privé non-lucratif, environ 1 Md€ en 2022 et 1,4 Md€ en année pleine pour l’ensemble des financeurs publics, dont 0,1 Md€ en 2022 (0,2 Md€ en 2022) au titre de la revalorisation des personnels socio-éducatifs polyvalents des Conseils départementaux et des centres communaux et intercommunaux d’action sociale. Le coût en année pleine pour l’État s’établit à 0,3 Md€ (0,2 Md€ en 2022) et sera porté conjointement par les programmes budgétaires 104, 107, 177, 182, 303 et 304.
 
@@ -7029,7 +6853,6 @@ Le multiplicateur retenu pour les agents des fonctions publiques hospitalière e
 S’agissant plus spécifiquement des soignants exerçant dans le champ de la protection maternelle et infantile (PMI) et dans les autres structures visées par le présent article, le coût, évalué à 60 M€ en année pleine (soit 45 M€ sur neuf mois), est partagé entre les collectivités territoriales (70 % du coût) et l’État (30 % du coût)[3]. Le coût de la revalorisation des personnels non-fonctionnaires employés dans les structures faisant l’objet d’une délégation de service public n’est pas valorisé dans la présente évaluation, qui porte uniquement sur le périmètre des agents publics.
 
 <!-- p. 195 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 195 -->
 
 ###### 5. Consultations menées
 
@@ -7072,7 +6895,6 @@ La mesure proposée est pérenne.
 # Décret portant ouverture et annulation de crédits à titre d’avance n° 2022-512 du 7 avril 2022 dont la ratification est demandée
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Projet de loi de finances rectificative PLFR -->
 
 ###### MINISTERE DE L'ECONOMIE, DES FINANCES ET DE LA RELANCE
 
@@ -7129,7 +6951,6 @@ ANNEXE
 ###### TABLEAU 1
 
 <!-- p. 199 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 199 -->
 
 <!-- tableau id=p199-t113 pages=199 -->
 | INTITULÉ DE LA MISSION, DU PROGRAMME, DE LA DOTATION | Numéro du programme ou de la dotation | AUTORISATIONS d’engagement ouvertes | CRÉDITS de paiement ouverts |
@@ -7272,7 +7093,6 @@ ANNEXE
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p202-t408 pages=202 -->
 - **Titre** : TABLEAU 3
@@ -7299,7 +7119,6 @@ ANNEXE
 # Tableau récapitulatif des textes réglementaires pris en vertu de la loi organique relative aux lois de finances du 1er août 2001
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Projet de loi de finances rectificative PLFR -->
 
 ###### Note
 
@@ -7308,7 +7127,6 @@ Aux termes de l’article 53 de la loi organique relative aux lois de finances, 
 Tel est l’objet du présent document qui récapitule les textes réglementaires publiés au Journal officiel entre le 1er janvier et le 5 juillet 2022 en vertu des articles 11, 12-I, 12-II et 14 de la loi organique du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 205 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 205 -->
 
 <!-- tableau id=p205-t140 pages=205-209 -->
 - **Titre** : Décrets pris en application de l’article 12 de la loi n° 2001-692 du 1er août 2001 - Transferts de crédits
@@ -7492,10 +7310,8 @@ Tel est l’objet du présent document qui récapitule les textes réglementaire
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLFR Projet de loi de finances rectificative 209 -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Projet de loi de finances rectificative PLFR -->
 
 <!-- tableau id=p210-t140 pages=210-212 -->
 - **Titre** : Décrets pris en application de l’article 12 de la loi n° 2001-692 du 1er août 2001 - Virements de crédits
@@ -7596,4 +7412,3 @@ Tel est l’objet du présent document qui récapitule les textes réglementaire
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Projet de loi de finances rectificative PLFR -->

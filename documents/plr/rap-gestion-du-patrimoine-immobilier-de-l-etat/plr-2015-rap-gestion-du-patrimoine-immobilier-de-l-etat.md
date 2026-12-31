@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion du patrimoine immobilier de l'État
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION DU PATRIMOINE IMMOBILIER DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -124,7 +121,6 @@ Le service France Domaine de la Direction générale des finances publiques (DGF
 La réforme des la politique immobilière passe également par l’échelon régional avec les schémas directeurs immobiliers régionaux (SDIR). Une phase d’expérimentation (annoncée par le Premier Ministre par circulaire en date du 16 décembre 2014) a été menée au sein de 4 régions de métropole (Haute et Basse Normandie, Pays de la Loire, Rhône-Alpes) et à La Réunion. Par circulaire en date du 16 décembre 2014, le Premier Ministre a annoncé l'expérimentation des SDIR au sein de 4 régions de métropole (Haute et Basse Normandie, Pays de la Loire, Rhône-Alpes) et à La Réunion. Cette expérimentation a été suivie dans le cadre d'une instance de pilotage présidée par France Domaine, l'instance nationale d'examen des SDIR (INESDIR). À l'issue de quelques mois d'expérimentation, la phase diagnostic du SDIR a été généralisée à l'ensemble des régions par circulaire du Premier Ministre en date du 6 juillet 2015. La démarche SDIR repose sur une méthode pérenne d'analyse, de gestion et de pilotage du parc afin d'éclairer les décisions stratégiques et de répondre aux évolutions constantes du périmètre des missions de l’État et de l'organisation de ses services. La généralisation de cette démarche à l'ensemble des régions doit permettre de dépasser la gestion opération par opération en mettant en œuvre une véritable stratégie de pilotage du parc.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 9 -->
 
 Pour faciliter ces travaux, une méthodologie et des outils (un référentiel technique destiné à stocker la donnée et un outil d’aide à la décision permettant de restituer les données), enrichis des retours d’expériences des 5 régions, ont été déployés à l’ensemble des acteurs locaux en 2015.
 
@@ -153,7 +149,6 @@ Ces objectifs pluriannuels ont ainsi été poursuivis en 2015 :
 a) Elle concerne en premier lieu les principes de meilleure connaissance, de meilleure gestion et d’optimisation du patrimoine immobilier par l’ensemble des administrations publiques qui se sont traduits en 2015 notamment dans la consolidation des données présentées dans le document de politique transversale (DPT) consacré à l’immobilier de l’État annexé au projet de loi de finances de l’année. Ce DPT  « immobilier » présente au Parlement une vision consolidée des coûts de l’immobilier, en fonctionnement et en investissement, sur un périmètre comprenant l’État et ses opérateurs, ainsi qu’un tableau de bord de la politique immobilière de l’État. Afin d’améliorer la connaissance de la dépense immobilière et sa répartition entre les ministères occupants et l’État propriétaire, le DPT regroupe l’ensemble des crédits immobiliers au sein de briques (unités de budgétisation primaires) dédiées. Le périmètre des briques a été défini en coordination avec la direction du budget. Pour chaque programme, sont regroupés les crédits liés aux dépenses du « propriétaire » et les crédits liés aux dépenses de « l’occupant » selon la typologie établie par nature de dépenses : acquisitions/constructions, travaux structurants, entretien lourd, qui relèvent des dépenses du propriétaire ; entretien courant, énergies et fluides, loyers budgétaires, loyers non budgétaires, prestations intellectuelles, services, autres dépenses, qui relèvent des dépenses de l’occupant. Le DPT immobilier constitue ainsi une première approche de l’évaluation des dépenses immobilières.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 b) Dans le cadre de l'expérimentation des schémas directeurs immobiliers régionaux (SDIR), décidée par la circulaire du 16 décembre 2014, le Premier Ministre a annoncé l'expérimentation d'une comptabilité analytique bâtimentaire (CAN bâtimentaire). L’objectif est de rapporter à la maille du bâtiment ou du site les dépenses immobilières, afin d’obtenir le coût d’un bâtiment ou site au m² et d’éclairer ainsi les décisions stratégiques immobilières. L'expérimentation, prévue sur une durée de six mois (janvier à juin 2016), se veut pragmatique. Il s’agit, en dehors du résultat opérationnel, de pouvoir également évaluer les points de blocage, les solutions envisageables pour y remédier et la charge de travail nécessaire au regard des gains et bénéfices attendus. Ainsi, le périmètre fonctionnel a été limité aux bâtiments tertiaires (principalement de bureaux) occupés par les services de la Direction Générale des Finances Publiques, ainsi que, sur certaines zones géographiques, aux bâtiments occupés par les Directions Départementales Interministérielles. De même, l'expérimentation ne portera que sur certains supports budgétaires de la dépense immobilière (programmes 309 « Entretien des bâtiments de l’État », 333 « Moyens mutualisés des administrations déconcentrées », 156 « Gestion fiscale et financière de l’État et du secteur public local » et 723 CAS immobilier « Contribution aux dépenses immobilières », afin de tenir compte des dépenses d’investissement). L'expérimentation sera également conduite sur deux zones géographiques : la région Pays-de-la-Loire et le département de Seine-et-Marne. A l'issue de cette phase d'expérimentation, un bilan détaillé sera réalisé afin de déterminer les modalités de généralisation de la comptabilité analytique bâtimentaire.
 
@@ -168,7 +163,6 @@ De même, le marché public passé par France Domaine en janvier 2014 afin de s'
 En outre, le service France Domaine a élaboré en 2015, en partenariat avec la Direction des Achats de l’État (DAE), une démarche généralisée d'optimisation des baux privés pris par l’État, ses établissements publics et opérateurs. Cette démarche systématique poursuit deux finalités essentielles : d’une part, elle vise à réaliser des économies budgétaires sur la dépense locative immobilière de l’État dans un contexte de marché immobilier favorable aux locataires, en analysant les clauses des contrats pour déterminer des leviers de négociation efficaces, au regard de la stratégie immobilière de l’État traduite dans les Schémas Directeurs Immobiliers Régionaux (SDIR). D’autre part, elle cherche à renforcer le professionnalisme des équipes de France Domaine pour les rendre aptes à mieux défendre les intérêts de l’État-preneur à bail, en les formant et en les engageant au maximum sur le terrain pour pratiquer les renégociations. Les opérations de négociation sont principalement menées par des équipes régionales composées des responsables des plate-formes régionales des achats de l’État et d’agents de la direction générale des Finances publiques et pilotées par les responsables régionaux de la politique immobilière de l’État sous l’autorité du préfet de région, spécifiquement formées à la négociation immobilière. En présence de dossiers complexes ou particulièrement techniques, les équipes régionales peuvent s’appuyer sur l’expertise de cabinets de conseil en immobilier dans le cadre d’un marché d’assistance à la renégociation. Les Ministres chargés des Finances et du Budget ont approuvé cette démarche vertueuse pour les finances publiques. Plusieurs millions d'euros d'économies annuelles, nettes des coûts éventuels d'une prestation d’assistance, sont escomptées.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 Gestion du patrimoine immobilier de l'État PRÉSENTATION DU COMPTE Mission 11 -->
 
 d) S’agissant de la professionnalisation des outils informatiques, en complément des outils déjà déployés par France Domaine sur la période récente (Outil de Suivi des Cessions permettant d'améliorer le suivi des procédures de cession des immeubles de l'État et la qualité des évaluations de recettes issues des cessions immobilières encaissées sur le CAS immobilier ; Info centre immobilier qui permet de croiser et de restituer selon de nombreux axes les données relatives au parc immobilier de l'État et de ses opérateurs), France Domaine a mis en service, en 2015, deux nouveaux outils d'aide à la connaissance du parc immobilier de l’État destinés à accompagner et faciliter la mise en œuvre de la phase de diagnostic des SDIR (Référentiel Technique (RT) qui permet de collecter auprès des ministères et de mettre à jour les données techniques sur le parc immobilier de l’État ; outil d'aide au diagnostic (OAD) qui permet d'exploiter les données mises à jour dans le RT et de bénéficier d'une vision d'ensemble des données immobilières à l'échelle du parc).
 
@@ -193,12 +187,10 @@ Plus globalement, la communication en conseil des ministres annonce l’ouvertur
 Le service France Domaine a maintenu en 2015 une implication forte pour accompagner la mise en œuvre de la loi n° 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social. Son action s’est portée à trois niveaux. France Domaine a d’abord assuré un exercice de pédagogie à l’égard de ses services locaux, que ce soit pour les former au dispositif prévu par les textes ou pour leur donner des instructions sur la manière de les mettre en œuvre. Des directives ont été transmises notamment sur la conduite à tenir à l’égard des biens de l’État en matière de logements cessibles, non éligibles à la décote, et sur la fiabilisation des listes régionales prévues par la loi du 18 janvier 2013. France Domaine a contribué à la rédaction du bilan annuel de la mobilisation du foncier public en faveur du logement présenté par la Commission nationale de l’aménagement de l’urbanisme et du foncier (CNAUF) à la ministre chargée du logement. Enfin, le cœur de l’action de France Domaine réside dans le traitement des dossiers de cessions de biens de l’État en faveur de la production de logements, pour débloquer les difficultés et conduire à des cessions dans des délais optimaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion du patrimoine immobilier de l'État Mission PRÉSENTATION DU COMPTE PLR 2015 -->
 
 Cette mobilisation a ainsi permis, en 2015, que 19 dossiers fassent l’objet de la signature d’un acte de vente dans lequel l’État a consenti des décotes s’échelonnant entre 24 % et 81 % de la valeur des fonciers.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 ÉQUILIBRE DU COMPTE ET RECETTES Gestion du patrimoine immobilier de l'État Mission 13 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -235,7 +227,6 @@ Les montants encaissés en 2015 sur le compte d’affectation spéciale provenan
 Trois ministères représentent à eux seuls plus des trois quarts du montant total des encaissements (Affaires étrangères : 38,6 %, Défense : 30,2 %, Justice : 11,8 %) ; les produits de cession mutualisés pour le financement de la réforme de l’administration territoriale de l’État (RéATE) ont représenté 3,7 % du total des produits encaissés.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion du patrimoine immobilier de l'État Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -259,7 +250,6 @@ Trois ministères représentent à eux seuls plus des trois quarts du montant to
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 Gestion du patrimoine immobilier de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -287,7 +277,6 @@ Trois ministères représentent à eux seuls plus des trois quarts du montant to
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 721 -->
 
 # Contribution au désendettement de l'État
 
@@ -305,7 +294,6 @@ Trois ministères représentent à eux seuls plus des trois quarts du montant to
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au désendettement de l'État Programme n° 721 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -338,7 +326,6 @@ L’écart entre la contribution au désendettement payée en 2015 (86,2 M€) e
 ### INDICATEUR 1.1 Durée moyenne de vente d'un bien immobilier
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution au désendettement de l'État Programme n° 721 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -371,12 +358,10 @@ La durée moyenne de vente en 2015 s’élève à 16,78 mois. Ce résultat est e
 Ainsi, ce résultat reflète la conjoncture attentiste du marché de l’immobilier et notamment l'absence de dynamisme de l'immobilier professionnel sur l’année 2015. L’ensemble des indicateurs du marché sont plutôt mal orientés entre l’offre et la demande. Sur le marché du très haut de gamme parisien, qui représente un segment important pour les ventes immobilières de l’État, les prix évoluent à la baisse. Par conséquent, les biens restent plus longtemps en vente dans l’attente d’acheteurs lorsque la conjoncture est peu porteuse.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au désendettement de l'État Programme n° 721 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Par ailleurs, le stock des biens facilement cessibles diminue au fil des années, ce qui freine parallèlement la progression du résultat de l’indicateur. Les ventes les plus complexes restent donc dans le périmètre des services locaux plus longtemps. Ainsi en 2015, 222 cessions sont réputées difficiles ou très difficiles. Cette forte proportion de cessions complexes (33 %) explique que les délais s’allongent et que les ventes mettent plus de temps pour aboutir. Pourtant, il convient de nuancer la portée de ce résultat. Le constat de l’allongement de la durée de vente ne remet pas en cause la qualité de l’action des services. Bien au contraire, les services locaux des domaines ont œuvré au mieux pour accélérer et faire aboutir autant que possible les ventes en cours. L’efficacité de leur action se vérifie ainsi dans les cessions qualifiées de faciles, soit plus de la moitié du périmètre des cessions 2015. Pour cette catégorie de cessions, la moyenne de durée de vente s’élève à 14,36 mois. Enfin, pour tendre vers une plus grande efficacité en matière de cessions, le service France Domaine, à travers un groupe de travail dédié à la rénovation des procédures de cession, a pour objectif de favoriser une démarche « commercialisateur ». Cette démarche vise en particulier les biens de grande valeur, ou au contraire les biens faiblement liquides pour lesquels il convient de trouver le bon équilibre entre la valeur espérée et les coûts liés à la détention d'un bien vacant. En définitive, il est recherché un rapprochement des stratégies de cession du service France Domaine de celles des professionnels de l'immobilier.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -411,7 +396,6 @@ Par ailleurs, le stock des biens facilement cessibles diminue au fil des années
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -438,7 +422,6 @@ Par ailleurs, le stock des biens facilement cessibles diminue au fil des années
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution au désendettement de l'État Programme n° 721 23 -->
 
 <!-- tableau id=p023-t237 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -455,7 +438,6 @@ Par ailleurs, le stock des biens facilement cessibles diminue au fil des années
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au désendettement de l'État Programme n° 721 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -476,7 +458,6 @@ Par ailleurs, le stock des biens facilement cessibles diminue au fil des années
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -507,7 +488,6 @@ Par ailleurs, le stock des biens facilement cessibles diminue au fil des années
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au désendettement de l'État Programme n° 721 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p026-t161 pages=26 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -542,7 +522,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Contribution au désendettement de l'État Programme n° 721 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -564,7 +543,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 723 -->
 
 # Contribution aux dépenses immobilières
 
@@ -582,7 +560,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution aux dépenses immobilières Programme n° 723 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -611,7 +588,6 @@ Les principales opérations immobilières financées sur le programme en 2015 so
 La part mutualisée (20 % sauf exceptions) des recettes de cessions a permis de financer, depuis 2009, des opérations présentant un caractère interministériel. Ainsi, dans le cadre de la mutualisation de leur financement, les investissements dans les parties communes des cités administratives ont été, en 2015 comme les deux années précédentes, assurés sur l’enveloppe mutualisée.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Contribution aux dépenses immobilières Programme n° 723 31 -->
 
 De même, conformément au dispositif en place depuis 2010, les produits de cession d’immeubles précédemment utilisés par les administrations entrant dans le champ de la RéATE ont été en 2015 mutualisés pour assurer le financement des projets immobiliers des administrations déconcentrées de l’État, préalablement validés par l’Instance Nationale d’Examen des projets Immobiliers (INEI).
 
@@ -622,7 +598,6 @@ De même, conformément au dispositif en place depuis 2010, les produits de cess
 ### INDICATEUR 1.1 Rendement d'occupation des surfaces : nombre de m2 de SUN par poste de travail
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution aux dépenses immobilières Programme n° 723 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -671,12 +646,10 @@ Le résultat de l'indicateur est obtenu en effectuant une moyenne arithmétique 
 Ces bons résultats, qui tendent progressivement vers la norme fixée par l’État propriétaire de 12 m² par poste de travail, démontrent les efforts soutenus sur plusieurs années et menés par les gestionnaires, de rationalisation immobilière et d’optimisation des conditions d’occupation prônées par les circulaires du Premier ministre du 16 janvier 2009. Ces orientations générales du gouvernement, mises en œuvre par le service France Domaine, visent une stratégie immobilière axée sur « moins de surfaces du fait notamment de la réduction des effectifs publics, mieux entretenues, moins chères et plus fonctionnelles ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Contribution aux dépenses immobilières Programme n° 723 33 -->
 
 Par ailleurs, il convient de compléter la lecture du résultat de cet indicateur avec le document de politique transversale (DPT) 2016 dédié à l’immobilier de l’État, qui détaille pour chaque ministère et pour chaque opérateur les surfaces utilisées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -711,7 +684,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 35 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -738,7 +710,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -777,7 +748,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution aux dépenses immobilières Programme n° 723 37 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -822,7 +792,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contribution aux dépenses immobilières Programme n° 723 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p038-t176 pages=38 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -833,7 +802,6 @@ Par ailleurs, il convient de compléter la lecture du résultat de cet indicateu
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -883,7 +851,6 @@ La répartition par BOP des crédits mis à disposition en 2015 ou reportés de 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Parmi les principaux BOP ayant contribué à la dépense sur le programme 723 en 2015, le ministère de la Défense a disposé de l'enveloppe la plus importante (248 461 364 € d'AE, dont 3 286 587 € d'AE-ANE ; 188 219 766 € de CP). Le taux d'engagement des AE mises à disposition est de 94 % ; le taux de consommation des CP s'établit à 99 %.
 
@@ -932,7 +899,6 @@ Les dépenses d’investissement et de fonctionnement augmentent chacune d'envir
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -968,7 +934,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contribution aux dépenses immobilières Programme n° 723 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1003,7 +968,6 @@ Les BOP régionaux, considérés globalement, représentent 15,05 % de la totali
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Contribution aux dépenses immobilières Programme n° 723 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1055,7 +1019,6 @@ Les BOP régionaux, considérés globalement, représentent 15,05 % de la totali
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: ANNEXE -->
 
 # Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2015
 
@@ -1064,7 +1027,6 @@ Les BOP régionaux, considérés globalement, représentent 15,05 % de la totali
 ### SUIVI DES PRISES À BAIL ET DES ACQUISITIONS DE L'ÉTAT ET DES OPÉRATEURS DE L'ÉTAT AU COURS DE L'ANNÉE 2015
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2015 Annexe PLR 2015 -->
 
 L'article 144 de la loi de finances pour 2010 prévoit que le Gouvernement joint au projet de loi de règlement une annexe récapitulant les acquisitions immobilières et les principales prises à bail réalisées au cours de l'année, de l’État et de ses opérateurs. Sont récapitulées les acquisitions de plus de 0,5 million d'euros hors taxes et les prises à bail dont le loyer est supérieur à un million d'euros hors taxes dans la région Île-de-France et à 0,5 million d'euros hors taxes dans les autres régions.
 
@@ -1077,7 +1039,6 @@ En outre, sur la base de deux expérimentations de renégociation de baux – me
 La gestion des prises à bail tient, par ailleurs, compte de la réorganisation territoriale des administrations de l’État et s’inscrit de manière pérenne dans la démarche des Schémas Directeurs Immobiliers Régionaux (SDIR).
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2015 Annexe 47 -->
 
 ### TABLEAU DES ACQUISITIONS DE BIENS IMMOBILIERS PAR L’ÉTAT EN 2015
 
@@ -1090,7 +1051,6 @@ La gestion des prises à bail tient, par ailleurs, compte de la réorganisation 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Suivi des prises à bail et des acquisitions de l'État et des opérateurs de l'État au cours de l'année 2015 Annexe PLR 2015 -->
 
 ### TABLEAU DE SUIVI DES PRISES À BAIL EN 2015
 

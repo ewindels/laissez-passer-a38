@@ -71,7 +71,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 A - Des indicateurs de performance historiques encore peu adaptés ..................................................................... 52 B - Une montée en puissance des sujets extra-financiers encore mal appréhendée par la documentation
 
@@ -100,7 +99,6 @@ Aucune ouverture de crédits supplémentaires n’est intervenue au cours de l�
 [^1]: 1 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 La transformation du modèle de financement du compte dans le sens d’une alimentation budgétaire en lieu et place de recettes tirées de la valorisation des participations de l’État, qui soulève des interrogations au regard du principe même d’un compte d’affectation spéciale, n’est pour autant pas remise en cause. La hausse des recettes non budgétaires est conjoncturelle, du fait de la reprise de la dotation du FII mis en extinction (3,5 Md€, soit 79 % des recettes non budgétaires). Si les produits de cession issus du rachat par Air-France KLM de titres ont été supérieurs à la prévision en LFI (728 M€ contre 500 M€ prévus), cette opération a été neutre pour le solde du CAS, l’État ayant souscrit à due concurrence à de nouveaux titres de la société.
 
@@ -173,7 +171,6 @@ S’agissant des recettes (détaillées dans le chapitre I), les versements du b
 [^4]: 4 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 5 Les conditions d’utilisation du compte, en recettes comme en dépenses, sont définies à l’article 48 de la loi de finances pour 2006.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant des dépenses (détaillées dans le chapitre II), l’exécution est inférieure aux crédits ouverts : le CAS bénéficiait en 2023 d’une autorisation de dépenses de 17,12 Md€ dont seuls 15,57 Md€ ont effectivement été consommés, soit une sous-exécution de - 1,56 Md€ (9 % des crédits ouverts). Cette sous-exécution découle essentiellement de la non-réalisation d’une partie des opérations confidentielles prévues en LFI. La fin de l’opération EDF, initiée en 2022, a représenté la principale dépense du périmètre APE (5,2 Md€). Le périmètre hors APE a significativement augmenté et représenté la majorité des dépenses du compte, du fait de la montée en puissance des opérations de désendettement (6,88 Md€) via le mécanisme de budgétisation de l’amortissement de la dette covid, auquel la Cour recommande de mettre fin.
 
@@ -259,7 +256,6 @@ Source : APE. Note : la taille des cercles est proportionnelle à la part de l�
 [^6]: 6 Contre 82 à fin 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Diverses opérations ont eu lieu au cours de l’année 2023 et expliquent l’évolution du périmètre des participation gérées par l’APE.
 
@@ -284,7 +280,6 @@ UN FINANCEMENT MOINS DÉPENDANT DU BUDGET GÉNÉRAL MAIS TOUJOURS COMPLEXE ET PE
 Source : APE, traitement Cour des comptes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### I - Des recettes budgétaires en net recul et sensiblement inférieures aux prévisions initiales
 
@@ -343,7 +338,6 @@ La part des crédits en provenance du budget général dans les recettes est en 
 [^10]: 10 Article 21 de la LOLF.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : recettes du CAS Participations financières de l’État (2017-2023)
 
@@ -430,7 +424,6 @@ Les 2 Md€ reportés sur le programme 367 n’ont néanmoins pas été annulés
 [^13]: 13 RAP 2022 du programme 358. 14 Sous le nom de Financement des opérations patrimoniales en 2021 et en 2022 sur le compte d’affectation spéciale « Participations financières de l’État ». 15 Ce report était justifié « par le décalage en 2023 d’opérations confidentielles initialement prévues en 2022 » d’après le PAP. 16 L’annulation des 2,078 Md€ restants était indiquée par le projet de loi de règlement du budget et d’approbation des comptes de l’année 2022, qui n’a pas été voté. Contrairement aux reports des soldes des comptes spéciaux qui font l’objet d’un vote en loi de règlement, l’absence de vote de l’article présentant les annulations de crédits n’emporte aucune conséquence budgétaire, mais uniquement l’absence d’approbation du compte de résultat et du bilan en comptabilité générale. 17 Article 176 de la loi de finances pour 2024.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : prévision et exécution des crédits du programme 367 sur l’année 2023
 
@@ -495,7 +488,6 @@ En 2023, cinq programmes budgétaires (144, 363, 423, 424, 425) ont ainsi abond�
 [^18]: 18 L’abondement pour les banques multilatérales et de développement ne fait pas l’objet d’un financement issu d’un programme budgétaire, mais est supposé être financé par les recettes générales du CAS PFE.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Enfin, depuis 2022, le CAS abrite le versement à la Caisse de la dette publique (CDP) en vue de l’amortissement de la dette covid, dont l’abondement de 6,86 Md€, en forte hausse, provient du programme 369 (v. infra).
 
@@ -536,7 +528,6 @@ La reprise de la dotation du FII, prévue par la LFI pour 2023, a constitué la 
 En 2021, l’État a souscrit à 3 Md€ de titres super subordonnés à durée indéterminée (TSSDI) pour soutenir Air France-KLM. Le règlement est intervenu par conversion en TSSDI de l’avance en compte courant d’actionnaire du même montant accordée en 2020. Dans son analyse de la gestion du compte en 2021, la Cour a signalé la spécificité des TSSDI, qui se rapprochent en pratique d’un prêt sans échéance contractuelle : l’émetteur (Air France-KLM) décide en effet du moment auquel il remboursera le prêteur. Tous les autres créanciers détenteurs de dette sont par ailleurs prioritaires sur le détenteur de ces titres, en l’occurrence l’État.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Du fait de cette situation, compte tenu des conditions fixées par la Commission européenne pour bénéficier de cette aide de recapitalisation, Air France-KLM ne pouvait ni verser de dividendes à ses actionnaires, ni procéder à des opérations d’acquisition. La société a donc décidé de procéder à une ouverture de capital pour récupérer des fonds propres. La Commission européenne a demandé que 75 % de cette opération soit consacrée au remboursement des TSSDI de l’État. Le 24 mai 2022, Air France-KLM a lancé une augmentation de capital de 2,3 Md€, à laquelle l’État a souscrit afin de maintenir inchangée sa part dans le capital de la société (28,6 %). Le produit de l’augmentation de capital a été principalement affecté au remboursement accéléré des instruments obligataires hybrides souscrits par l’État en 2021, ainsi qu’au renforcement des fonds propres. Cette souscription s’est réalisée par conversion d’une partie (645 M€) des TSSDI souscrits lors de la première recapitalisation réalisée en avril 2021.
 
@@ -581,7 +572,6 @@ Par comparaison, l’APE ne bénéficie pas des retours en dividendes pour finan
 [^22]: 22 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir – annexe au PLF 2024. 23 Enveloppes de fonds propres prévues au titre des PIA 1 à 4 et de France 2030 (annexe au PLF 2024). 24 Article 3.6 de la convention du 29 décembre 2015 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « Fonds de fonds de retournement ») : « Les produits susvisés identifiés par l'Opérateur au cours de l'année concernée sont reversés par l'Opérateur au compte d'affectation spéciale « Participations financières de l'État », puis reversés à l'État à des fins de désendettement via le programme 732. » Cette convention semble être la seule à avoir ce mécanisme de reversement au programme 732. 25 Conventions du 21 avril 2023 relative au volet « Fonds Métaux critiques », du 31 juillet 2023 relative au volet « Scale-up Europe », du 22 août 2023 relative au volet « Fonds Deep Tech » et du 8 décembre 2023 relative au volet « Fonds national d’amorçage n° 3 ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### D - Les autres recettes non budgétaires : des ressources faibles et non anticipées
 
@@ -623,7 +613,6 @@ Au regard du niveau élevé du solde, sa mobilisation au profit du désendetteme
 Alors que le désendettement, porté par le programme 732, demeure alimenté quasi-exclusivement par le budget général (cf infra), et que les dépenses prévues sur le programme 731 seront plus limitées à l’avenir (3,39 Md€ inscrits dans la LFI pour 2024), les excédents accumulés sur le solde non affectés à des opérations prévues pourraient être mobilisés dès 2024. Plus largement, afin de concilier la mobilisation des ressources du CAS pour le désendettement avec les besoins de financement des opérations patrimoniales, une trajectoire pluriannuelle de sa contribution au désendettement, tenant compte de l’ensemble de ses recettes (retours PIA, solde comptable, cessions, dividendes) pourrait être proposée. Elle permettrait de recentrer le programme 732 sur sa vocation initiale en utilisant les ressources du compte pour le désendettement, à l’inverse du mécanisme des dotations du budget général prévues pour l’amortissement de la dette covid, auquel la Cour recommande qu’il soit mis fin dans son analyse de l’exécution budgétaire de la mission Engagements financiers de l’État et dans son rapport sur les résultats et la gestion du budget de l’État en 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution du solde comptable du CAS depuis 2017 (M€)
 
@@ -707,7 +696,6 @@ Source : Cour des comptes
 [^2]: 2 0 000
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### I - Des dépenses exécutées proches de la prévision hors périmètre APE
 
@@ -780,7 +768,6 @@ Le solde de crédits et de recette affectés à ces opérations s’élève à 1
 [^29]: 29 Une souscription complémentaire au Fonds France Nucléaire de 50 M€ pourrait être réalisée à l’avenir.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t138 pages=36 -->
 - **Titre** : Tableau n° 7 :  paiement des engagements du programme 358 (en M€)
@@ -822,7 +809,6 @@ Unique véhicule financier des opérations patrimoniales, le CAS PFE retrace ég
 [^31]: 31 Le FFRER a souscrit à trois fonds en 2021, six en 2022 et trois en 2023. 32 L’engagement, matérialisé par une décision du comité d’investissement du FFRER, concerne un projet d’un fonds bénéficiaire donné, porté par une société de gestion professionnelle. La souscription intervient dans un deuxième temps, dans la limite du montant de l’engagement et aux côtés des autres souscripteurs du fonds concerné (régions et partenaires privés). Enfin, les appels de fonds sont réalisés, dans la limite du montant souscrit et au rythme des besoins, pour réaliser des investissements dans les entreprises bénéficiaires.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : Tableau n° 8 :  opérations hors APE, hors PIA, fonds divers et désendettement (en M€)
@@ -877,7 +863,6 @@ Faute de détail, il n’est pas possible de savoir, à la lecture des documents
 Sans ainsi être justifiée à l’euro près, la présentation d’un montant prévisionnel par l’APE au sein du programme annuel de performances pourrait au moins préciser les opérations dont l’engagement procède d’une obligation née antérieurement pour l’État (libérations issues d’anciennes augmentations de capital, versements au titre de prêt en cours).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En 2024, le programme annuel de performances annonce déjà 1,83 Md€ de dépenses confidentielles, dont le financement en recettes proviendrait notamment du report de 2 Md€ du programme 367 et d’une cession confidentielle de 45 M€35. Au PLF pour 2024, 97 % d’opérations confidentielles prévues composent les 1 877 M€ d’opérations du champ APE, suggérant que la labellisation « confidentielle » devient le droit commun des opérations de l’APE. Une seule opération du champ APE a été présentée aux parlementaires, portant sur la société pour le logement intermédiaire (SLI).
 
@@ -921,7 +906,6 @@ La mise en œuvre d’une OPAS par l’État a nécessité l’achat quotidien d
 [^37]: 37 Ce retrait obligatoire s’effectue au même prix : 12 € par action et 15,52 € par Océane.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Comme l’avait indiqué la note d’exécution budgétaire en 2022, l’aspect consécutif de l’augmentation de capital d’EDF en mars 2022 suivi de l’offre publique d’achat de l’État sur les actions non détenues a largement bénéficié à certains actionnaires lors du rachat de ces titres. Lors de son augmentation de capital, la société a émis 498 millions d’actions nouvelles dont 80 millions d’actions au bénéfice d’autres investisseurs que l’État au prix de 6,35 € par action (508 M€). Leur rachat ultérieur par l’État au prix de 12 € a coûté ainsi 963 M€ en 2022 et en 2023, soit un surcoût de 454 M€, alors que les premiers travaux autour d’une renationalisation d’EDF étaient envisagés dès mars 202238. Symétriquement, les investisseurs privés ayant souscrit à l’augmentation de capital en début d’année puis cédé leurs actions en fin d’année dans le cadre de l’OPAS ont réalisé une opération à très haut rendement. Contrairement à 2022, aucun dividende n’a été versée par EDF à l’État en 2023 pour l’exercice 2022 ou pour acompte 2023.
 
@@ -956,7 +940,6 @@ Le CAS PFE prévoyait dans la documentation budgétaire pour 2023 quatre opérat
 [^40]: 40 Tribunal de l’Union européenne, 20 décembre 2023, affaire T-494/21 Ryanair et Malta Air / Commission 41 Tribunal de l’Union européenne, 7 février 2024, affaire T-146/22 Ryanair DAC / Commission
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t138 pages=44 -->
 - **Titre** : Tableau n° 11 : opérations du périmètre APE (en M€)
@@ -1015,7 +998,6 @@ L’article 125 de la loi de finances pour 2003 dispose que la Caisse de la dett
 [^42]: 42 En comptabilisant les montants exécutés, le versement de 6 588 M€ représente ainsi 45 % de l’exécution de ce programme depuis 2006 et la création du CAS. Cette part atteint 57,9 % en y ajoutant le versement de 1 885 M€ de 2022. 43 En 2007, l’ERAP a fait l’objet d’une opération de désendettement à hauteur de 3 386 M€ ainsi que Charbonnage de France pour 40 M€. En 2008, seul l’ERAP a fait l’objet d’une opération de désendettement par dotation. Enfin, en 2017 et 2018, le désendettement à hauteur de 200 M€ a fait l’objet d’une dotation au CEA depuis le programme 732.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En 2023, la dotation à la CDP augmente très sensiblement avec un versement de 6 588 M€ (+ 249 % par rapport à 2022). Les produits issus du champ APE, nuls en 2022, ont fortement augmenté également, en raison de la reprise de la dotation du FII et de la cession des titres Air-France KLM. Ils demeurent néanmoins largement inférieurs à l’opération de désendettement, qui, comme en 2022, a été financée en quasi-totalité par le budget général (6,586 M€), via le programme 369, créé à cet effet. Le CAS a, par ailleurs, été abondé en 2023 par les retours du Fonds de fonds de retournement de la CDC, qui sont fléchés vers le désendettement (cf. supra). Cette recette de 1,84 M€, non anticipée en LFI pour 2023, a nécessité l’ouverture en fin d’année de crédits supplémentaires sur le programme 732 via un décret de virement depuis le programme 731, évitant une ouverture de crédits en loi de finances de fin de gestion44. Au total, les dépenses du programme 732 ont représenté 42 % de l’ensemble des dépenses exécutées sur le CAS.
 
@@ -1042,7 +1024,6 @@ Dans son rapport sur l’État actionnaire de février 2022, la Cour soulignait 
 Depuis plusieurs années, l’abondement très majoritairement budgétaire du CAS est venu mettre à l’épreuve la robustesse de l’instrument lui-même, qui n’apparait pas en mesure de servir son objectif initial qui était de retracer la politique patrimoniale de l’État. La moindre dépendance à ces financements budgétaires en 2023 découle de facteurs conjoncturels et ne remet pas en cause ce constat.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### A - De moindres mouvements en cours d’année et des reports en réduction mais toujours peu lisibles
 
@@ -1136,7 +1117,6 @@ De surcroît, le CAS PFE est un véhicule budgétaire qui ne permet pas de retra
 [^48]: 48 Notamment sur le fondement de l’article 48 de la loi du 30 décembre 2005 de finances pour 2006.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Cette réflexion permettrait à la fois de responsabiliser le commissaire des participations de l’État sur son périmètre d’opérations et de clarifier les responsabilités des autres acteurs sur leurs dépenses financées par abondements du budget général. Elle pourrait également être complétée par une réflexion sur les recettes du CAS PFE, notamment l’intégration en recettes des dividendes reçus par l’État (2 236 M€ en numéraire et 107 M€ en titres du groupe La Poste en 2023).
 
@@ -1223,7 +1203,6 @@ Il convient ainsi de revoir et simplifier la nomenclature par actions du program
 Une autre option consisterait, sur le modèle de la plupart des programmes du budget général, à définir les actions en fonction de l’objectif poursuivi par les dépenses plutôt que selon le type de financement. Ces évolutions n’auraient pas d’impact sur la confidentialité requise par une partie des opérations relevant du champ de l’APE, la nature des financements prévus (interventions en capital ou achats d’actions) n’étant pas nécessairement précisée.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### III - Un suivi de la performance enrichi mais toujours perfectible
 
@@ -1270,7 +1249,6 @@ Par ailleurs, le choix de l’indicateur du PAP en matière de participation des
 [^50]: 50 Annexe 7 du rapport APE.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 25 % de femmes dans ces instances. Cet indicateur est peu ambitieux, alors que la loi du 24 décembre 2021 visant à accélérer l’égalité économique et professionnelle vise un objectif de 30 % en 2026 et de 40 % en 2029 de femmes au sein des instances dirigeantes mais également au sein des cadres dirigeants.
 
@@ -1303,7 +1281,6 @@ La Cour formule les recommandations suivantes :
 Annexe n° 1 : Titre de l’annexe.............................................................................................................. 58
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1333,7 +1310,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 L’APE indique que le PLF pour 2024 intègre pour la première fois des indicateurs de performance extra-financiers, pour le programme 731.
 

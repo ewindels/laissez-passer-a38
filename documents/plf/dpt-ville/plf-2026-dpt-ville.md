@@ -140,7 +140,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # La politique transversale
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation stratégique de la politique transversale
 
@@ -159,7 +158,6 @@ L’actualisation des géographies prioritaires en hexagone et outre-mer, donne 
 Le précédent quinquennat a été marqué par de nombreuses avancées en termes de moyens déployés au service des quartiers prioritaires. Lors de son discours à Tourcoing, le 14 novembre 2017, le Président de la République avait en effet lancé un appel à la mobilisation nationale en faveur des habitants : garantir les mêmes droits ; favoriser l’émancipation ; refaire « République ».
 
 <!-- p. 11 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 11 -->
 
 #### La Mobilisation nationale pour les habitants des quartiers, annoncée le 18 juillet 2018 a été complétée par les annonces du Comité interministériel des villes (CIV) du 29 janvier 2021 permettant de renforcer la dynamique interministérielle autour des quartiers prioritaires.
 
@@ -182,7 +180,6 @@ Le plus récent CIV, celui du 6 juin 2025 à Montpellier, s’articule autour de
 - le taux réduit de TVA pour l’accession sociale à la propriété, qui renforce la mixité sociale des quartiers, de façon complémentaire avec les opérations de rénovation urbaine, s’applique depuis 2015 à l’ensemble des
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### nouveaux quartiers prioritaires de la politique de la ville et à une bande de 300 mètres alentours, ainsi qu’aux opérations du NPNRU depuis 2016.
 
@@ -227,7 +224,6 @@ OBJECTIF DPT-128 : Maintenir l'offre de logements sociaux dans le cadre du nouve
 OBJECTIF DPT-132 : Promouvoir la mixité sociale au sein des agglomérations et des intercommunalités
 
 <!-- p. 13 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 13 -->
 
 OBJECTIF DPT-162 : Développer une réponse de qualité aux besoins d'information juridique des citoyens dans les
 
@@ -244,7 +240,6 @@ OBJECTIF P102-914 : Favoriser l'accès et le retour à l'emploi OBJECTIF P102-90
 éloignées du marché du travail
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Évaluation des crédits consacrés à la politique transversale
 
@@ -349,7 +344,6 @@ OBJECTIF P102-914 : Favoriser l'accès et le retour à l'emploi OBJECTIF P102-90
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 17 -->
 
 #### AUTRES PROGRAMMES CONCOURANT A LA POLITIQUE TRANSVERSALE
 
@@ -366,7 +360,6 @@ P137 Égalité entre les femmes et les hommes Axe : Soutenir l'entrepreneuriat e
 # AXE 1 : Soutenir la jeunesse et favoriser la réussite éducative
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -393,7 +386,6 @@ Depuis la mi-juillet 2018, un portail dédié « Mon stage de 3e » est opérati
 A la date du comité interministériel des Villes du 6 juin 2025, 250 cités éducatives étaient labellisées. Au niveau national, cette démarche est pilotée par l’Agence nationale de la cohésion des territoires (ANCT) et la direction générale de l’enseignement scolaire (DGESCO). Elle vise à labelliser et soutenir les stratégies locales d’alliance éducative les plus innovantes pour conforter le rôle de l’école, assurer la continuité éducative de l’enfant, et lui ouvrir le champ des possibles, tout en s’appuyant sur les dispositifs de droit commun préexistants sur les territoires.
 
 <!-- p. 21 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 21 -->
 
 #### 2. Favoriser l’intégration par la lutte contre les discriminations sociales et culturelles
 
@@ -432,7 +424,6 @@ A la rentrée 2024, 46 orchestres en activité étaient recensés (27 orchestres
 - Été culturel
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Avec un budget de 19,2 millions d’euros en 2024 (programme 361), l’opération « Été culturel », pilotée par le ministère de la Culture, permet de soutenir des propositions artistiques et culturelles de proximité, toutes disciplines confondues, ayant lieu en juillet et août, en favorisant des actions gratuites au plus près des habitants, en particulier ceux qui ne partent pas en vacances.
 
@@ -465,7 +456,6 @@ Le CIV du 6 juin 2025 réuni à Montpellier prévoit des mesures en faveur de la
 - 15 000 clubs engagés ;
 
 <!-- p. 23 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 23 -->
 
 - 662 postes d’éducateurs socio-sportifs pérennisés ;
 
@@ -474,7 +464,6 @@ Le CIV du 6 juin 2025 réuni à Montpellier prévoit des mesures en faveur de la
 - 600 clubs en pieds d’immeuble.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -500,7 +489,6 @@ Les parcours personnalisés peuvent comprendre des actions de différentes natur
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 25 -->
 
 Précisions méthodologiques
 
@@ -537,7 +525,6 @@ L’ambition du MEN visant à bâtir une École qui tienne sa promesse républic
 Les indicateurs mesurant les écarts de taux d’encadrement à l’école primaire (nombre d’élèves par classe) et en collège (nombre d’élèves par division) entre éducation prioritaire et hors éducation prioritaire présentent l’effort spécifique consenti en faveur des écoles et collèges de l’éducation prioritaire par l’allègement des effectifs des classes. Ils ne rendent pas compte de l’ensemble des moyens supplémentaires alloués. Le dédoublement des classes de grande section de maternelle, de CP et CE1 en éducation prioritaire se traduit par un écart notable des taux d’encadrement entre EP et hors EP à l’école primaire. Si l’octroi de moyens supplémentaires n’est pas une condition suffisante à l’amélioration des résultats des élèves les plus fragiles et suppose également une transformation des pratiques pédagogiques, elle n’en demeure pas moins une condition nécessaire.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P140-314-309
 
@@ -585,7 +572,6 @@ Cet indicateur mesure les efforts spécifiques en faveur des écoles de l’édu
 Depuis la rentrée 2017, le dédoublement des classes de CP et de CE1 en éducation prioritaire a été réalisé grâce à des postes d’enseignants supplémentaires. Cette mesure a été étendue aux classes de grande section de maternelle à partir de 2020 et le déploiement s’est poursuivi jusqu’à la rentrée 2024. Parallèlement, un plafonnement à 24 élèves des classes de GS, CP et CE1 hors éducation prioritaire a été opéré.
 
 <!-- p. 27 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 27 -->
 
 Le dédoublement des classes en Rep+ et Rep a logiquement accru les écarts de taux d’encadrement entre EP et hors EP. La limitation à 24 élèves de l’effectif des classes de grande section de maternelle, de CP et de CE1 hors EP tend à réduire ces écarts, comme le montrent les réalisations depuis 2021 : l’écart entre Rep+ et hors EP diminue, passant de -5,4 à -5,1 entre 2021 et 2024, celui entre Rep et hors EP restant plutôt stable (-5,0 en 2023, -5,1 en 2024). La poursuite de cet objectif d’écart est également freinée par la baisse démographique observée depuis plusieurs années dans le 1er degré et qui limite les taux d’encadrement de nombreuses structures HEP. Le sous-indicateur mesurant la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » indique la stabilité des équipes en éducation prioritaire. L’amélioration des conditions d’enseignement grâce au dédoublement des classes participe à la hausse progressive de cet indicateur. Depuis 2017, la création du grade de classe exceptionnelle, accessible aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire et la création d’une prime supplémentaire de 3 000 euros nets annuels, déployée progressivement pour les agents des réseaux d’éducation prioritaire renforcés (Rep+), ont également concrétisé une meilleure reconnaissance des équipes exerçant en éducation prioritaire influant sur la stabilité des équipes. Le vivier d’enseignants expérimentés exerçant en éducation prioritaire mesuré par la « proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » s’élève en 2024 à 53,7 % (en hausse de 2,7 points par rapport à 2023) et dépasse la cible fixée pour 2025. Depuis 2021, le taux ne cesse d’augmenter, passant de 44,1 % en 2021, à 46,7 % en 2022 et à 51 % en 2023. Cette progression justifie une cible ambitieuse pour 2028 à 57 %.
 
@@ -625,7 +611,6 @@ La liste des réseaux est arrêtée par le ministre chargé de l’éducation na
 *EP : éducation prioritaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Sous-indicateur : « Proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire »
 
@@ -650,7 +635,6 @@ Ainsi, chaque jeune qui émet le souhait de réaliser une mission de service civ
 Le sous-indicateur 14.1 permet de vérifier que la part des jeunes résidant dans les quartiers prioritaires de la ville (QPV) est représentative de la population générale.
 
 <!-- p. 29 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 29 -->
 
 ### OBJECTIF DPT-165 Développer l'insertion sociale par une plus grande pratique du sport
 
@@ -683,7 +667,6 @@ Le recensement des licences porte sur les licences annuelles des clubs sportifs 
 Le calcul de l’indicateur du taux de licences dans les quartiers prioritaires de la politique de la ville (QPV), et du taux de licences dans les zones de revitalisation rurales (ZRR), s’appuient sur les fichiers transmis par les fédérations sportives agréées par le ministère chargé des sports. Le traitement des données consiste en une affectation du code commune à l’adresse de chaque licence et à la géolocalisation des adresses pour déterminer les licences dans les quartiers prioritaires. Les indicateurs de licences en QPV et ZRR de l’année correspondent aux données 2023, ceux de 2023 sont issus des données 2022. Ce décalage d’un an est dû au traitement des fichiers par l’INSEE et par le ministère chargé des sports.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le site internet « HandiGuide des sports » permet de cibler les structures accueillant réellement des personnes en situation de handicap.
 
@@ -718,7 +701,6 @@ Source des données : Agence nationale du sport (base de données OSIRIS)
 Statistique OSIRIS « Quartiers politique de la ville (QPV) », « Communes ZRR », « Quartier Ultra Prioritaire (PNRU) », « autres territoires ruraux / et urbains carencés en Outre-mer », « Communes ZRR./bassins de vie pop > 5 % ZRR » et « Communes en contrats de ruralité » dans la rubrique « statut du territoire ».
 
 <!-- p. 31 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 31 -->
 
 Mode de calcul : part de crédits de la part territoriale consacré aux publics, territoires et thématiques prioritaires, en % (hors Polynésie française, Wallis et Futuna et Corse).
 
@@ -767,7 +749,6 @@ L’indicateur résulte donc :
 - Au dénominateur, du montant total des crédits de l'action 2 du programme 361.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Source des données : Arpège (logiciel ministériel), OPUS
 
@@ -776,7 +757,6 @@ Source des données : Arpège (logiciel ministériel), OPUS
 L’écart à la cible, en forte réduction par rapport à celui constaté en 2021, s’explique comme les années passées par des difficultés de récolement constatées dans les services déconcentrés au travers des outils budgétaires ministériels. A ce titre, un travail de simplification du référentiel par activités et des axes analytiques du programme 361 et de sensibilisation des DRAC à leur utilisation est en cours, afin de bien identifier ces territoires, de mieux lire les efforts déployés et de parvenir ainsi à une réalisation de 30 % dans les années qui viennent.
 
 <!-- p. 33 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 33 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -809,7 +789,6 @@ L’action 01 regroupe l’ensemble des crédits du programme à destination des
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -832,7 +811,6 @@ Depuis la rentrée 2021, l’enseignement privé sous contrat est associé à l�
 Par ailleurs, l’enseignement privé sous contrat est depuis l’année 2023 pleinement associé à l’objectif de réduction des écarts de mixité sociale et scolaire. Un des principaux axes pour concourir à cet objectif est de prioriser l’allocation de nouveaux moyens vers les établissements s’engageant dans la démarche de promotion de la mixité sociale et scolaire. Le protocole signé avec le Secrétaire général de l’enseignement catholique, le 17 mai 2023, prévoit également, d’ici cinq années, d’augmenter de 50 % le nombre d’établissements proposant des tarifs modulés en fonction du revenu des familles. L’objectif est aussi de doubler le taux d’élèves boursiers dans les établissements où les familles bénéficient d’aides sociales égales, à celles dont elles bénéficient quand elles scolarisent leur enfant dans un établissement public.
 
 <!-- p. 35 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 35 -->
 
 SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME - rectrices et recteurs de régions académiques, rectrices et recteurs d’académie, et inspectrices et inspecteurs d’académie-directrices et directeurs des services départementaux de l’Éducation nationale ;
 
@@ -857,7 +835,6 @@ La politique d’éducation prioritaire, qui concerne un élève sur cinq, a pou
 Le dédoublement des classes de grande section, CP et CE1 des REP et REP+ a été généralisé à la rentrée scolaire 2024. Les élèves scolarisés dans les écoles de l’éducation prioritaire bénéficient par ailleurs d’une meilleure prise en compte de leurs besoins grâce à différents dispositifs d’aide et d’accompagnement. L’opération Vacances apprenantes doit permettre aux élèves du CP à la terminale de bénéficier de soutien scolaire et d’activités éducatives diversifiées pendant les vacances scolaires. Elle repose sur plusieurs dispositifs : École ouverte, Stages de réussite et Colos apprenantes qui s’adressent en priorité aux mineurs résidant en QPV, en zones de revitalisation rurale (ZRR) ou scolarisés en REP/REP+.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les programmes personnalisés de réussite éducative (PPRE) permettent de coordonner des actions pour apporter une réponse efficace à la prise en charge de difficultés rencontrées par les élèves dans l’acquisition des connaissances et des compétences du socle commun. Les activités pédagogiques complémentaires (APC) assurées par les professeurs des écoles (à raison de 36 heures par an et par professeur des écoles) constituent aussi une aide aux élèves volontaires et identifiés rencontrant des difficultés dans leurs apprentissages. L’ensemble de ces dispositifs concernent, en proportion, davantage les élèves relevant de l’EP que les élèves scolarisés hors EP. Ceci s’explique par des besoins plus importants, mais aussi par l’attribution de moyens supplémentaires (meilleur taux d’encadrement, personnels supplémentaires, mesures indemnitaires spécifiques valorisant l’engagement des personnels dans des missions particulières).
 
@@ -892,7 +869,6 @@ Le programme 141 « Enseignement scolaire public du second degré » contribue t
 La carte de l’éducation prioritaire montre que le taux de convergence entre la géographie prioritaire de la politique de la ville et l’éducation prioritaire est particulièrement élevé : actuellement, s’agissant des collèges, 99 % des collèges REP+ de métropole sont implantés en QPV ou à moins d’1 km d’un QPV et 81 % des collèges REP de métropole sont implantés en QPV ou à moins d’un 1 km d’un QPV.
 
 <!-- p. 37 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 37 -->
 
 Pour le second degré, l’éducation prioritaire ne concerne que les collèges et bénéficie à environ un élève sur cinq. Mobilisées autour d’un projet de réseau, les équipes pédagogiques s’appuient sur un diagnostic scolaire partagé pour mettre en place des actions pédagogiques et éducatives centrées sur les besoins des élèves, en veillant à leur articulation avec l’ensemble des dispositifs hors temps scolaire. Comme dans le premier degré, des moyens importants sont mis en œuvre : personnels enseignants supplémentaires et assistants pédagogiques, mesures indemnitaires spécifiques, classes à effectifs allégés, engagement financier plus élevé qu’ailleurs. L’éducation prioritaire entend également faciliter et développer le travail collectif des équipes éducatives grâce à un temps de service devant élèves allégé en REP+. Ce temps de travail dégagé est mis au service d’une meilleure concertation des équipes et de la formation continue.
 
@@ -925,7 +901,6 @@ Les modalités de calcul de la contribution du MEN à la politique de la ville c
 - d’une prime REP+, constituée d’une part modulable visant à reconnaître l’engagement professionnel collectif des équipes en établissement et en école.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P230 – Vie de l'élève
 
@@ -948,7 +923,6 @@ De même, afin de créer les conditions de la réussite scolaire (autonomie et e
 Afin d’intensifier les prises en charges des élèves et des jeunes de 0 à 25 ans, un label d’excellence Cités éducatives a été mis en place en 2019 dans les QPV pour accompagner au mieux chaque parcours éducatif individuel. Le label Cité éducative constitue une stratégie ambitieuse pour la jeunesse qui répond à trois objectifs : conforter le rôle de l’école, organiser la continuité éducative et ouvrir le champ des possibles. Cette démarche vise essentiellement à renforcer les alliances éducatives, en assurant une meilleure coordination des acteurs locaux autour du préfet, de l’inspecteur d’académie et du maire. En juin 2025, la labellisation de quarante nouvelles cités éducatives porte leur nombre à 250, installées sur 600 QPV et bénéficiant à 1,2 millions d’élèves. Aujourd’hui, 513 collèges en éducation prioritaire font partie d’une cité éducative. Dans ce cadre, le ministère contribue en moyens humains de pilotage et de coordination (T2) et au titre des fonds des cités éducatives (HT2), à raison de 15 000 € par cité. Le MEN, en lien étroit avec l’ensemble des acteurs des cités éducatives, intensifie l’accompagnement socio-éducatif des enfants et des jeunes des quartiers prioritaires de la politique de la Ville, de la naissance à l’insertion professionnelle. En juin 2025, la labellisation de quarante nouvelles cités éducatives porte leur nombre à 250, installées au sein de 600 QPV. La territorialisation des politiques éducatives est encore renforcée avec les contrats locaux d’accompagnement (512 CLA sur l’ensemble du territoire national dont 354 écoles, 100 collèges, 57 lycées et 1 EREA du secteur public). Les CLA constituent un outil qui bénéficient aux écoles socialement proches de l’éducation prioritaire ou bien ayant des besoins d’accompagnement, particuliers en permettant d’apporter une réponse proportionnée, différenciée et rapide aux difficultés rencontrées. Les CLA sont donc complémentaires de la carte actuelle des réseaux d’éducation prioritaire. Établis par les autorités académiques pour une durée de 3 ans, les CLA mettent en œuvre une allocation progressive des moyens en faveur des écoles et des établissements situés dans des territoires confrontés à des chocs conjoncturels ou présentant des besoins d’accompagnement particuliers identifiés. Par ailleurs, la santé des élèves est une préoccupation constante pour l’éducation nationale. L’École a pour responsabilité la promotion de la santé, l’éducation à la santé et l’éducation aux comportements responsables. La visite médicale dans la sixième année de l’enfant permet de repérer précocement les troubles de la santé, en particulier ceux liés aux apprentissages, susceptibles de nuire au bon déroulement d’une scolarité. Une attention particulière est portée aux élèves scolarisés dans les écoles classées en éducation prioritaire, majoritairement issus de quartiers défavorisés.
 
 <!-- p. 39 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 39 -->
 
 Toujours dans ce cadre, lors des travaux menés pour bâtir la stratégie nationale de prévention et de lutte contre la pauvreté, l’accès de tous les élèves à un petit-déjeuner équilibré a émergé comme une nécessité pour garantir l’égalité des chances entre les enfants et lutter contre les privations matérielles dont ils sont victimes. Or, plusieurs études ont montré que la prise du petit déjeuner n’est pas systématique chez les enfants et les adolescents et notamment chez ceux qui sont scolarisés en REP et REP+. Pour lutter contre ce phénomène, des petits-déjeuners sont distribués gratuitement dans les écoles.
 
@@ -979,7 +953,6 @@ Les principaux champs d’action du programme « Vie étudiante » sont les bour
 L’effort de démocratisation de l’enseignement supérieur s’articule autour de dispositifs renforcés d’information et d’orientation, de mesures favorisant l’accès des publics défavorisés, de l’amélioration des taux de réussite en premier cycle, et autour des aides sociales aux étudiants.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - L’accompagnement à l’orientation et à l’accès à l’enseignement supérieur : les Cordées de la réussite Le dispositif Cordées de la réussite vise à faire de l’accompagnement à l’orientation un réel levier d’égalité des chances en agissant sur l’autocensure des publics souvent éloignés de l’enseignement supérieur. Ce dispositif associe d’une part un établissement d’enseignement supérieur « Tête de cordée » et d’autre part un ou plusieurs collèges et/ou lycées « encordés ».
 
@@ -992,7 +965,6 @@ La DGESIP et la DGESCO ont lancé en 2024 un appel à projets de recherche pour 
 - Le dispositif des taux boursiers Le ministère de l’enseignement supérieur, de la recherche et de l’espace a mis en place via Parcoursup, une politique destinée à encourager - via des taux minimum - l’accès des élèves boursiers du lycée aux études supérieures, y compris dans les formations les plus sélectives. Le périmètre a été étendu depuis 2019 dans le cadre d’accords contractuels, aux formations privées relevant des établissements labellisés EESPIG, et aux formations supérieures dispensées dans les lycées de l’enseignement privé sous contrat, catholique et laïc. En 2024, plus de 12 607 formations étaient concernées par l’application des taux boursiers. En 2024, plus de 144 548 lycéens boursiers ont reçu au moins une proposition d’admission, soit 90,9 % d’entre eux. 118 615 lycéens boursiers ont accepté une proposition d’admission, soit 82,6 % d’entre eux. On estime à 17 577 le nombre de lycéens boursiers pour lesquels les taux boursiers ont été décisifs dans leur affectation en 2024 (14 580 en 2023).
 
 <!-- p. 41 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 41 -->
 
 - L’aide à la mobilité « Parcoursup »
 
@@ -1017,7 +989,6 @@ La mobilisation de l’ensemble des acteurs pour favoriser la production de loge
 Cette ambition pourra s’asseoir sur un budget d’investissement du réseau des œuvres universitaires maintenu à un haut niveau en 2025, après avoir augmenté de 25 M€ (soit plus de 25 % de hausse) en 2024 pour poursuivre la rénovation de structures de restauration et d’hébergement et en construire de nouvelles. Ces crédits doivent permettre notamment d’amplifier la dynamique de réhabilitation des places d’hébergement, avec un objectif de 12 000 rénovations.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P150 – Formations supérieures et recherche universitaire
 
@@ -1048,7 +1019,6 @@ Depuis 2018, l’État a mobilisé de nouveaux moyens (humains et financiers) po
 - au titre de la reconnaissance de l’investissement pédagogique : 10,9 M€ versés en 2018 et 13,1 M€ depuis 2019 ;
 
 <!-- p. 43 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 43 -->
 
 - au titre de l’investissement (financement de projets pédagogiques) : 7 M€ versés en 2018, 12,8 M€ en 2019, 7,6 M€ en 2020, 4 M€ en 2021 et 4,6 M€ en 2022.
 
@@ -1073,7 +1043,6 @@ En 2024, grâce à cette politique :
 - 21 408 bacheliers technologiques ont accepté une proposition d’admission en IUT, soit 51,6 % d’entre eux. 3/ En outre, l’expérimentation conduite durant 6 ans en faveur des bacheliers professionnels souhaitant poursuivre leurs études en STS (loi n° 2020-1674 du 24 décembre 2020 de programmation de la recherche pour les années 2021 à 2030) qui avait fait l’objet d’une évaluation en 2023 par l’Inspection générale de l’Éducation, du Sport et de la Recherche (IGESR) a conduit le Gouvernement à prendre le décret n° 2024-93 du 8 février 2024 relatif aux modalités d’admission dans une section de techniciens supérieurs ou dans une section de techniciens supérieurs agricoles et portant modification du code de l’éducation et du code rural et de la pêche maritime. Depuis la session 2024, les STS ont l’obligation de classer les élèves ayant bénéficié d’un avis positif, mais ils ne sont plus contraints de les placer en tête de classement. Par ailleurs, cet avis positif a désormais une portée nationale afin de favoriser la mobilité de ces lycéens. Grâce à l’action engagée dans les établissements scolaires pour favoriser l’orientation des lycéens professionnels qui souhaitent poursuivre des études supérieures, parmi les 43 122 lycéens professionnels ayant bénéficié en 2024 d’un avis positif pour la poursuite d’études supérieures en BTS de leur conseil de classe de Terminale, 93 % ont reçu une proposition d’admission en STS. Ce taux est similaire à celui constaté durant l’expérimentation. 4/ La loi ORE encourage la mobilité géographique étudiante en ciblant les licences pour lesquelles la sectorisation d’APB avait des effets de frein à la mobilité. Toutefois, en vue d’éviter de trop fortes distorsions entre académies, tout en encourageant la mobilité, les recteurs fixent des taux « maximums » de candidats non-résidents dans le secteur de chaque formation non sélective en tension.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, la sectorisation unique en Île-de-France au service de la mobilité, mise en place en 2019, donne à tous les futurs étudiants franciliens les mêmes chances d’accéder à toutes les formations d’Île-de-France, sans distinction entre les trois académies concernées.
 
@@ -1096,7 +1065,6 @@ Le nouveau cursus de licence, diplôme dont l’insertion professionnelle consti
 - une individualisation des parcours de formation qui offre la possibilité d’adaptations selon les situations des étudiants (aménagement des rythmes d’études ou des contenus de formation) ;
 
 <!-- p. 45 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 45 -->
 
 - pour faciliter les réorientations en cours du cycle, une licence rendue plus flexible en particulier grâce aux enseignements communs pour les parcours d’une même mention, la définition de passerelles entre parcours ou entre formations de différentes natures, et la mise en place de modules de remise à niveau en présentiel ou à distance.
 
@@ -1125,7 +1093,6 @@ Le statut d’étudiant entrepreneur qui a été adapté en 2021 dans l’esprit
 En 2024, de nouveaux axes de développement du dispositif ont été définis en concertation avec les Pépite pour mieux couvrir les territoires afin de permettre à davantage d’étudiants de se reconnaître dans des formes variées d’entrepreneuriat. Cette couverture territoriale s’appuiera à compter de la rentrée 2025 sur la création de campus assurant localement la mise en œuvre opérationnelle de l’ensemble des missions du Pépite. Par ailleurs, les Pépite sont encouragés à développer des parcours thématiques, liés aux spécificités du territoire en complément du socle commun et en relation avec les stratégies de site et particulièrement les PUI.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Une animation territoriale du dispositif sera déployée dès 2025, afin de mener une concertation plus large et plus régulière avec l’ensemble des partenaires de l’entrepreneuriat sur chaque territoire.
 
@@ -1142,7 +1109,6 @@ Le dispositif des Cordées de la réussite contribue également à la politique 
 Depuis 2020, la formation labélisée « Parcours pour réussir et s’orienter » (PaRéO) offre une réelle chance aux bacheliers qui n’ont pas de projet d’études suffisamment précis. Durant une année, le dispositif PaRéO leur donne la possibilité d’appréhender la diversité des études supérieures et de mûrir un projet d’étude et/ou professionnel, par la découverte de plusieurs disciplines, cursus universitaires et environnements professionnels, et le renforcement de certaines connaissances académiques et compétences fondamentales pour l’enseignement supérieur. Les étudiants sont accompagnés par une équipe spécialisée dans le conseil en orientation et peuvent accéder à tout type de poursuite d’études. L’attribution d’une subvention de 2 000 € par étudiant inscrit après admission via Parcoursup est prolongée jusqu’à l’année universitaire 2025-2026. Pour l’année universitaire 2024-2025, 22 diplômes d’établissement PaRéO ont été ouverts, avec dépôt de 6 160 candidatures sur la plateforme Parcoursup pour une capacité d’accueil totale de 1 426 places offertes, soit 23 % de chance d’être admis à la formation
 
 <!-- p. 47 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 47 -->
 
 ### PROGRAMME P219 – Sport
 
@@ -1165,7 +1131,6 @@ Le ministère des sports, de la jeunesse et de la vie associative sensibilise le
 En janvier 2022, une feuille de route sans limitation de durée a été signée par 4 ministres (Éducation nationale, sport, travail-emploi, insertion) pour favoriser le développement de l’insertion et l’emploi dans et par le sport. Le déploiement de cette feuille de route interministérielle est confié aux deux administrations centrales « métiers » (DGEFP et Direction des sports) avec pour ambition de faciliter l’orientation et l’accès à la formation dans le secteur sportif ; accompagner la professionnalisation des acteurs, et promouvoir le sport comme levier d’insertion. Par ailleurs, l’article 25 de la loi du 2 mars 2022 « démocratiser le sport en France » prévoit que : « Les contrats de ville conclus après la promulgation de la loi définissent des actions stratégiques dans le domaine du sport. ». Cette mesure devra s’appliquer dans le cadre des renouvellements ou des nouveaux contrats de ville.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### 2. Le sport au service de la réussite des jeunes des QPV
 
@@ -1184,7 +1149,6 @@ Après une expérimentation en 2023 auprès de 169 collèges dans 47 départemen
 Les « 2 heures de sport en plus » ont pour objet, au-delà de l’ouverture vers une pratique sportive, de promouvoir la santé et le bien-être des collégiens par l’activité physique. Les collèges volontaires sont invités à faciliter l’accès des collégiens de tous les niveaux du collège de la classe de 6e à la classe de 3e vers les structures sportives de leur territoire. De même, le dispositif contribue à mieux apprendre, à limiter le décrochage des jeunes filles dans le sport et à modifier les représentations des collégiens les plus éloignés de la pratique sportive. Cette phase de déploiement a permis de s’appuyer sur 709 établissements (dont 2/3 en éducation prioritaire) sur le territoire national identifiés comme étant volontaires au dispositif, les remontées en cours de consolidation identifient plus de 7 500 jeunes participant au dispositif à la fin du 1er trimestre 2024 sur un taux de collèges répondants de 54 %. En 2024/2025, le dispositif a été réorienté et articulé comme étant le volet Sport du dispositif 8h-18h pour les collèges en REP/REP+, soit 1 100 établissements concernés. Pour 2026, ce dispositif sera doté de 4,3 M€, avec une orientation sur le sport-santé.
 
 <!-- p. 49 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 49 -->
 
 L’année 2024 ayant été marquée par les Jeux Olympiques et Paralympiques de Paris, le plan « Vacances olympiques et paralympiques » a permis de mettre en place une offre éducative et de loisirs autour du sport et des JOP, à destination des jeunes et de leurs familles, ciblant en particulier les QPV. Une carte interactive de l’offre d’animations autour du sport et des JOP a été créée afin de renforcer la visibilité des actions de l’État et promouvoir la pratique dans les QPV pendant ce temps fort des JOP. Un guide pratique d’animation a été produit à destination des porteurs de projets visant à accompagner les acteurs de terrain dans la réalisation d’animations autour des JOP. Parmi tous les projets en place pendant l’été 2024, les services régionaux ont notamment mis en avant une vingtaine de projets remarquables exemplaires sur le territoire. 3. La formation et le soutien à l’emploi des jeunes des QPV - SESAME
 
@@ -1203,7 +1167,6 @@ Les crédits SESAME sont maintenus à 2,4 M€ en PLF 2026, dont la part dédié
 Compte tenu des preuves établies des bénéfices de l’activité physique et sportive (APS) sur la santé, l’objectif est d’augmenter la pratique en s’adressant prioritairement aux publics éloignés du sport et de l’activité physique, en organisant la mise en réseau des professionnels de santé et du sport, et en accueillant, orientant ou prenant en charge les personnes atteintes de maladies chroniques ou d’affections de longue durée pour lesquelles l’activité physique adaptée (APA) s’intègre au parcours de soins.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les Maisons sport-santé (MSS) – désormais inscrites dans le code de la santé publique et habilitées depuis le 1er janvier 2024 par décision conjointe ARS/DRAJES pour cinq ans, sur la base d’un cahier des charges fixé par arrêté – assurent les missions d’accueil, de sensibilisation, d’évaluation, d’élaboration d’un programme sport-santé personnalisé et d’orientation assorti d’un suivi. Au mois d’août 2025, le territoire compte environ 550 MSS. Depuis 2020, les MSS ont informé et accompagné (hors prise en charge) plus de 870 000 personnes et pris en charge dans un programme sport-santé près de 660 000 personnes (68 % en prévention primaire et 32 % en prévention secondaire et tertiaire).
 
@@ -1236,7 +1199,6 @@ L’ANS a consacré ainsi une partie de ses crédits au soutien à des actions r
 - S’agissant de l’appel à projets « Impact 2024, organisé en partenariat avec le Paris 2024, le CNOSF et le CPSF, mais également FDJ, la ville de Marseille, le Conseil départemental de Seine-Saint-Denis, la Métropole du Grand Paris et la ville de Paris et France Travail ci-après les données 2024 :
 
 <!-- p. 51 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 51 -->
 
 - L’appel à projets « Impact 2024 » édition 2024 a contribué à mettre en lumière des actions structurantes développées notamment dans des quartiers prioritaires, avec des impacts tangibles et mesurables. Étaient éligibles les associations sportives ou non, les collectivités et les fédérations.
 
@@ -1267,7 +1229,6 @@ L’ANS a consacré ainsi une partie de ses crédits au soutien à des actions r
 Enfin, l’ANS a consolidé en 2024 son soutien aux territoires et publics issus des QPV par le financement d’initiatives d’ampleur en sociosport à hauteur d’1 M€, en collaboration avec le Ministère des sports. L’Appel à Manifestation d’intérêts avait pour objectif de financer en priorité les actions et projets privilégiant des méthodes d’intervention précises et s’inscrivant sur le long terme, dans une ou plusieurs des thématiques suivantes : lutte contre le décrochage scolaire, insertion sociale et professionnelle, formation, lutte contre les discriminations et promotion de la diversité. Ces projets, pour être financés, devaient répondre à l’innovation sociale, en réponse à des besoins non couverts par ailleurs, notamment auprès des publics résidants en QPV.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P163 – Jeunesse et vie associative
 
@@ -1311,7 +1272,6 @@ En matière de jeunesse et d’éducation populaire, l’action de l’État pas
 - en finançant les projets de structures associatives agréées JEP apportant, par leurs actions, une contribution à la mise en œuvre des politiques publiques, notamment prioritaires, sur les territoires ;
 
 <!-- p. 53 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 53 -->
 
 - en apportant un soutien à l’emploi de salariés permanents et qualifiés dans les associations agréées jeunesse et éducation populaire par le versement de subventions par l’intermédiaire du Fonds de coopération de la jeunesse et de l’éducation populaire (FONJEP) ;
 
@@ -1334,7 +1294,6 @@ L’engagement des bénévoles est soutenu et valorisé sur l’ensemble du terr
 15 % des crédits du fonds au niveau territorial permettent habituellement de soutenir les associations intervenant en QPV, soit 9,6 M€ en gestion 2025 (incluant les crédits versés en gestion par les Domaines) et 9,15 M€ en exécuté 2023. A défaut de croisement des données avec les outils de l’ANCT, ce montant ne peut être qu’estimatif.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Annexe au projet de loi de finances : Document de politique transversale -->
 
 SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À LA POLITIQUE DE LA VILLE
 
@@ -1367,7 +1326,6 @@ Le ministère des Armées met en place de nombreux dispositifs en faveur du renf
 - maintenir l’effort au profit des établissements scolaires REP pour l’accès aux stages de 3e et généraliser le recours à la plateforme « 1re expérience défense » ;
 
 <!-- p. 55 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 55 -->
 
 - promouvoir le service civique comme forme d’engagement au sein du ministère.
 
@@ -1386,7 +1344,6 @@ Sensible à l’absence de diplôme ou de qualification pour de nombreux jeunes,
 Unité à dimension interarmées, outre son état-major basé en région parisienne, le SMV est réparti entre trois régiments de l’armée de Terre (Montigny-lès-Metz avec une antenne à Châlons-en-Champagne, Brétigny-sur-Orge, La Rochelle) d’un centre de la Marine nationale (Brest) et d’un centre de l’armée de l’Air et de l’Espace (Ambérieu-en-Bugey avec une antenne créée à Marseille). Ces implantations géographiques correspondant aux cinq centres d’accueil régionaux (Grand-Est, Île-de-France, Nouvelle-Aquitaine, Bretagne, Auvergne-Rhône-Alpes) des volontaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ce dispositif militaire s’adresse à des jeunes Français et Françaises, résidant en métropole ou à l’étranger, âgés de 18 à 25 ans, répondant au critère « NEET » (ni en emploi, ni en études, ni en formation). En 2023, près de 14 % de ces volontaires étaient illettrés et 60 % étaient non diplômés.
 
@@ -1412,7 +1369,6 @@ Si la prévention de la délinquance contribue à la promotion de la citoyennet�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 57 -->
 
 Le programme 148 « Fonction publique » porte l’ensemble des crédits d’intervention de la Direction générale de l’administration et de la fonction publique (DGAFP). Il se décline en trois actions, la formation des fonctionnaires (action n° 1), l’action sociale interministérielle (action n° 2) et l’appui et innovation RH (action n° 3).
 
@@ -1439,7 +1395,6 @@ La mise en œuvre des Prépas Talents s’accompagne de l’attribution d’une 
 En 2024-2025, les Prépas Talents ont accueilli 1 521 élèves pour un coût total de 15,73 M€ euros dont 9,88 M€ d’euros au titre du financement des prépas à la place et 5,84 M€ au titre des bourses Talents. Pour l’année 2025-2026, le nombre de places offertes a légèrement diminué, passant de 1 950 à 1 791. Le coût global des Prépas Talents devrait donc s’élever – si toutes les classes sont remplies – à 18,54 M€, composé de 1 726 bourses (1 791 moins 65 places gendarmerie) pour un total de 6,9 M€ et de 1 791 places pour un total de 11,64 M€.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les élèves issus des QPV au sein des Prépas Talents Les jeunes issus de QPV constituent un public prioritaire dans le cadre du plan Prépas Talents. Pour l’année scolaire 2024-2025, 103 classes ont été déployées au sein de 80 structures[2]. Parmi elles, 12 sont situées au sein d’une zone QPV.
 
@@ -1480,7 +1435,6 @@ En dehors du pilotage et du financement des Prépas Talents, le plan Talents est
 Tout d’abord, les Cordées du service public, instituées pour favoriser et promouvoir l’égalité des chances pour l’accès à la fonction publique, sont construites autour d’un partenariat entre une école de service public, « tête de cordée », et des collèges/lycées partenaires dits « encordés ». Les élèves des ESP sont mobilisés pour accompagner les collégiens/lycéens ; cela permet de lutter contre l’autocensure, de susciter de l’intérêt pour la fonction publique et de donner de nouveaux horizons à ces jeunes. Depuis la rentrée scolaire 2021, 81 Cordées ont été mises en place et accueillent environ 2 240 élèves chaque année.
 
 <!-- p. 59 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 59 -->
 
 Ensuite, la DGAFP verse des aides financières aux personnes qui préparent les concours de la fonction publique au sein d’organismes de préparation autres que les Prépas Talents (elles sont également dénommées « bourses Talents »). Ces bourses sont alors d’un montant de 2 000 euros par an et par personne et sont uniquement accessibles sous conditions de ressources, de mérite et de motivation. Chaque année, le ministère verse 560 bourses pour un total de 1 120 000 euros. Les personnes qui candidatent à l’obtention de cette bourse et qui sont issues de QPV sont prioritaires.
 
@@ -1499,7 +1453,6 @@ La liste de ces structures est accessible via la cartographie des Prépas Talent
 [3] Source : enquête DGAFP conduite auprès des Prépas Talents en février 2025.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P361 – Transmission des savoirs et démocratisation de la culture
 
@@ -1537,7 +1490,6 @@ Le ministère de la Culture est impliqué dans les QPV depuis de nombreuses ann�
 Au niveau national, l’action du ministère à destination des QPV s’inscrit dans les engagements pris au sein du Comité interministériel des villes (CIV) du 6 juin 2025 au sein duquel il porte 4 mesures :
 
 <!-- p. 61 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 61 -->
 
 - Poursuivre l’extension des horaires d’ouverture des bibliothèques dans les quartiers ;
 
@@ -1562,7 +1514,6 @@ Les structures labellisées ou conventionnées sont mobilisées pour des actions
 # AXE 2 : Promouvoir la sécurité et prévenir la délinquance
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -1581,7 +1532,6 @@ Concomitamment, l’initiation aux premiers secours a été remplacée par un mo
 La prévention de la délinquance passe également par la transmission des valeurs de la République à la jeunesse, notamment par le développement du service civique, dispositif présenté aux jeunes lors de la JDC. En outre, un accord-cadre entre les directions de la protection judiciaire et de la jeunesse (DPJJ), de l’administration pénitentiaire (DAP) et la DSNJ, portant sur l’organisation de la JDC pour les publics relevant de la justice et les mineurs sous protection judiciaire, a été signé le 1er mars 2016. Ce partenariat a pour objectif de sensibiliser les jeunes concernés au respect des obligations du service national et de favoriser l’organisation des JDC au profit des mineurs et des jeunes majeurs au sein des établissements pénitentiaires.
 
 <!-- p. 65 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 65 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -1598,7 +1548,6 @@ Une cellule de coordination opérationnelle du partenariat (CCOP) conduit des ac
 - Les Quartiers de Reconquête Républicaine (QRR) Depuis septembre 2018, les ZSP trouvent leur prolongement avec la mise en place de 47 quartiers de reconquête républicaines (QRR) : 37 sont situés en zone DCSP, 6 en métropole parisienne et 4 en zone gendarmerie nationale. Chacun de ces QRR dispose d’une stratégie de sécurité spécifique qui engage les partenaires des quartiers ciblés afin de faciliter la résolution des problèmes locaux. Composés de 10 à 35 policiers, les QRR intègrent une cellule de lutte contre les trafics (CLCT) ainsi qu’une cellule du renseignement opérationnel sur les stupéfiants (CROSS). La CROSS alimente en informations la CLCT et lui propose une cartographie des réseaux. Les CROSS se mettent en place progressivement dans les départements qui disposent d’un QRR (30 CROSS au 1er juillet 2019). D’ici 2022, 60 QRR seront mis en place. Dès 2018, 13 circonscriptions de Sécurité Publique bénéficiaient de la création des QRR correspondants pour lesquels 276 policiers étaient affectés en renfort conformément aux engagements ministériels. La seconde vague de 24 nouveaux QRR, lancée en 2019, sera progressivement abondée en effectifs de police au gré des mouvements de personnels entre septembre et décembre 2019.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR DPT-146-8893
 
@@ -1639,7 +1588,6 @@ Afin d’orienter à la baisse le nombre de victimes de violences physiques crap
 - le déploiement de dispositifs d’accompagnement des victimes avec, notamment, la mise en place d’une plateforme de signalement des violences sexuelles et sexistes.
 
 <!-- p. 67 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 67 -->
 
 ### INDICATEUR DPT-146-8892
 
@@ -1682,7 +1630,6 @@ L’action de l’État en matière de médiation sociale se traduit en particul
 La médiation sociale est aujourd’hui reconnue comme un mode efficace de résolution des tensions et de mise en relation entre les populations des quartiers et les institutions. Depuis l’apparition des premières actions de médiation de « femmes-relais » à la fin des années quatre-vingts (notamment à Amiens, Grenoble, Montfermeil ou Marseille), les fonctions qui se revendiquent de la médiation sociale se sont beaucoup développées, avec un soutien important de l’État, via notamment le dispositif adultes-relais dans les quartiers de la politique de la ville.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Annexe au projet de loi de finances : Document de politique transversale -->
 
 On estime aujourd’hui à environ 12 000 le nombre d’emplois existants avec des dénominations variées (médiateurs sociaux, femmes-relais, médiatrices socioculturelles, correspondants de nuit, agents d’ambiance, médiateurs de santé, médiateurs scolaires, médiateurs de ville, etc.) dont environ un tiers de postes adultes-relais. Ils couvrent divers domaines d’activité (habitat, transports, santé, éducation, tranquillité publique, intervention sociale, services à la population) et regroupent différents types d’employeurs (collectivités locales, bailleurs, transporteurs, services publics, secteur privé, associations, etc.). La création de postes d’adultes-relais est destinée à améliorer les relations entre habitants et services publics, ainsi que les rapports sociaux dans les espaces publics ou collectifs des quartiers de la nouvelle géographie prioritaire de la politique de la ville.
 
@@ -1703,7 +1650,6 @@ Selon le code du travail, les missions qui peuvent être confiées à l’adulte
 Les adultes-relais ne peuvent pas intervenir pour exercer des fonctions d’animation ou d’encadrement, ou des actes relevant du maintien de l’ordre public. Ils ne peuvent être embauchés pour exercer l’activité normale d’un service public.
 
 <!-- p. 69 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 69 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -1744,7 +1690,6 @@ Au sein de l’action 1 du programme 147, le dispositif « adultes-relais » fav
 PRÉSENTATION DU PROGRAMME
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La politique publique en matière d’accès au droit et à la justice doit permettre à toute personne qui le souhaite d’avoir connaissance de ses droits et de les faire valoir, quels que soient sa situation sociale et son domicile. Elle concerne tous les domaines de la vie quotidienne (travail, logement, consommation, famille, etc.) que l’usager soit demandeur d’information, de diagnostic juridique ou d’aide aux démarches ou encore concerné par une action en justice ou un contentieux familial. Elle associe l’État, les professionnels du droit, le milieu associatif, les collectivités territoriales et est orientée prioritairement vers les personnes pour lesquelles l’accès au droit et à la justice est le moins aisé. CONTRIBUTION DU PROGRAMME À LA POLITIQUE TRANSVERSALE
 
@@ -1769,7 +1714,6 @@ Les associations, qui peuvent être agréées par le ministère de la Justice, a
 En 2024, les associations ont accompagné près de 410 000 victimes d’infractions pénales (soit une augmentation annuelle de 3 %), dont environ 76 800 dans des quartiers prioritaires de la ville. Des équipes mobiles de proximité chargées « d’aller vers » les victimes là où elles se trouvent, sur les lieux de l’événement ou à leur domicile peuvent intervenir de façon très rapide. Les associations ont également conduit dans les quartiers de la politique de la ville des actions spécifiques en matière de lutte contre les violences intrafamiliales, le racisme et les discriminations.
 
 <!-- p. 71 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 71 -->
 
 Par ailleurs, les comités locaux d’aide aux victimes (CLAV), coprésidés par le préfet et le procureur de la République, sont une instance de pilotage départementale qui veille à la structuration, à la coordination, à la mise en œuvre et à l’amélioration des dispositifs locaux d’aide aux victimes.
 
@@ -1804,7 +1748,6 @@ Service de l’accès au droit et à la justice et de l’aide aux victimes (sec
 La direction de l’administration pénitentiaire (DAP) assure le service public pénitentiaire ; à ce titre, elle participe à l’exécution des décisions pénales, elle contribue à l’insertion ou à la réinsertion des personnes qui lui sont confiées par l’autorité judiciaire, à la prévention de la récidive et à la sécurité publique dans le respect des intérêts de la société, des droits des victimes et des droits des personnes détenues.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Contribution à la politique transversale :
 
@@ -1825,7 +1768,6 @@ Ainsi, les jeunes majeurs de 18 à 24 ans (inclus) représentaient 20,6 % des pe
 Au niveau national, la direction de l’administration pénitentiaire concourt, depuis le début de l’année 2024, à l’élaboration de la nouvelle stratégie nationale de prévention de la délinquance (SNPD). Elle a notamment contribué à l’organisation d’un groupe de travail dédié à la question de la prévention de la récidive, afin que celle-ci soit davantage prise en compte dans la future stratégie. Compte tenu des fortes carences du public sous main de justice, qui agissent comme autant de freins à la réinsertion, l’accent a notamment été mis sur la mobilisation des dispositifs de droit commun (hébergement, logement, insertion professionnelle, accès aux soins notamment psychiatriques, etc.) au service de la prévention de la récidive.
 
 <!-- p. 73 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 73 -->
 
 La participation de l’administration pénitentiaire à cette politique se traduit également par l’existence d’une classe préparatoire talents du service public (CPT) au sein de l’École nationale d’administration pénitentiaire (ENAP). Prévu pour une vingtaine d’auditeurs, ce dispositif leur permet de bénéficier d’une formation spécifique et d’excellentes conditions matérielles (gratuité de l’hébergement et de la restauration, accès aux ressources documentaires de l’école, bourse Talent de 4 000 € en plus des éventuelles bourses CROUS) pour préparer les concours aux postes de cadres de l’administration pénitentiaire, et en particulier le concours de directeur des services pénitentiaires (A+).
 
@@ -1872,7 +1814,6 @@ Les crédits consacrés à cette politique transversale se sont élevés à 5,2 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P182 – Protection judiciaire de la jeunesse
 
@@ -1910,7 +1851,6 @@ Le partenariat cadre avec l’Éducation nationale est formalisé par une circul
 L’accord cadre 2024-2025 entre le ministère de la Justice, le ministère du Travail et l’Union nationale des missions locales est en cours de renouvellement (pour 4 ans), afin de prendre en compte les nouveaux enjeux autour de la mise en œuvre de la loi du 18 décembre 2023 pour le plein emploi. Ce nouvel accord prévoirait notamment une augmentation de la part de financement du ministère de la Justice pour soutenir l’intervention des missions locales auprès des jeunes détenus.
 
 <!-- p. 75 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 75 -->
 
 La DPJJ continue de soutenir les parcours des jeunes sous protection judiciaire dans le cadre de leur obligation de formation, en portant les questions spécifiques à ce public auprès de partenaires, en lien avec les orientations annuelles de la délégation interministérielle à la prévention et à la lutte contre la pauvreté (DIPLP). Elle a également participé au déploiement de la nouvelle offre de remobilisation au bénéfice du contrat engagement jeunes portée par le ministère du Travail. La DPJJ est enfin engagée par le biais de conventions en cours de renouvellement ou de formalisation avec les dispositifs de deuxième chance (AFPA, programme d’accompagnement Promo 16-18, écoles de la 2e chance).
 
@@ -1927,7 +1867,6 @@ Au 31 décembre 2024, la DPJJ comptait 20 personnels (soit 18,41 équivalents te
 La mise en œuvre d’actions visant à transmettre les valeurs qui fondent la loi et la citoyenneté par les acteurs de la société civile et les partenaires institutionnels viennent directement soutenir ou prolonger l’action d’éducation auprès des mineurs sous protection judiciaire. Cette collaboration permet de rendre lisible auprès de ces mêmes acteurs les modalités de l’action judiciaire telles que les stages de citoyenneté, les mesures de réparation, le travail non rémunéré, la mesure d’intérêt éducatif (13-16 ans) et les peines de travail d’intérêt général (TIG) en développant leur fonction d’insertion. Ainsi, la mesure d’intérêt éducatif, instaurée par la circulaire du 30 avril 2024 [1], se décompose en trois volets, les deux premiers pouvant être construits avec la participation des acteurs associatifs et les collectivités territoriales : une activité réparatrice en lien avec l’infraction commise d’une durée maximale de 20 heures, une action de réflexion sur le vivre ensemble d’une durée minimale de 4 heures et une action de soutien pédagogique et éducatif, d’une durée adaptée à la situation et aux besoins de chaque mineur, planifiée avec l’établissement scolaire de ce dernier. La convention signée le 29 avril 2021 entre le la DPJJ, la direction de l’administration pénitentiaire (DAP) et l’Agence du travail d’Intérêt général et de l’insertion professionnelle des personnes placées sous main de justice (ATIGIP) vise à fusionner les réseaux de référents (RT) issus de la DAP et de la DPJJ. L’objectif est de poursuivre la création de postes de TIG et de travail non rémunéré (TNR) adaptés aux mineurs comme aux majeurs et d’optimiser les capacités de prospection, de soutien et d’animation des organismes d’accueil. Le réseau des 72 RT en comprend 11 issus de la PJJ. La DPJJ contribue à la formation initiale et continue des RT TIG afin de les sensibiliser aux missions de l’administration et sur la spécificité du dispositif TIG mineurs. La DPJJ contribue également aux travaux d’évolution et d’expansion de la peine de TIG, notamment par sa participation entre 2024 et 2025 au groupe de travail piloté par l’ATIGIP sur la création d’un parcours de TIG, afin de renforcer la dimension pédagogique, formatrice et (re)socialisante de cette peine. Enfin, la DPJJ a souhaité favoriser l’accès des jeunes suivis par la PJJ en service civique en lançant, en 2022, un appel à projet co-piloté avec l’Agence du service civique (ASC). 18 associations lauréates ont été retenues, permettant la mise en œuvre de 53 missions de service civique sur les années 2023 et 2024. Pour l’année 2025, deux organismes nationaux ont été sélectionnés (l’association nationale des compagnons bâtisseurs et l’association unis-cité) pour bénéficier d’une attribution de 41 missions.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### 6. Aux actions d’insertion soutenues dans le cadre des crédits d’État, des dispositifs « ville, vie, vacances » (VVV)
 
@@ -1942,7 +1881,6 @@ Enfin, la DPJJ participe à différentes instances de travail s’inscrivant dan
 \8. À la promotion de la citoyenneté et à la restauration du lien entre forces de sécurité intérieure et population La DPJJ déploie des actions de promotion des valeurs citoyennes auprès de tous les jeunes qui lui sont confiés. Parallèlement, elle mène des actions ciblées répondant aux exigences d’une décision judiciaire concernant les mineurs poursuivis pour des actes de radicalisation politique, religieuse ou idéologique, qui peuvent être en lien avec les réseaux sociaux. Ces actions s’inscrivent dans le cadre du plan de lutte antiterrorisme et du plan d’action contre la radicalisation et le terrorisme[2].
 
 <!-- p. 77 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 77 -->
 
 Par ailleurs, la DPJJ œuvre au côté de la mission du service national universel (SNU) en qualité de membre du comité de pilotage interservices SNU. Particulièrement sollicitée sur le module citoyenneté, elle a mis à disposition, durant la phase expérimentale, un outil d’éducation à la citoyenneté qui favorise la connaissance des institutions, des droits et des devoirs des citoyens : « l’exposition 13-18 - Ado et Citoyen ».
 
@@ -1974,7 +1912,6 @@ La valorisation financière de la contribution du programme 176 intègre :
 - une partie de l’action 2 « Sécurité et paix publique » calculée au prorata de la population résidente dans les quartiers prioritaires relevant de la politique de la ville (QPV) et situés en zone de compétence de la police nationale, en métropole et outre-mer.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ##### PRÉSENTATION DU PROGRAMME CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -2005,7 +1942,6 @@ Environ 1 000 policiers sont déployés spécifiquement dans ces quartiers. La p
 Les quartiers prioritaires de la politique de la ville (QPV) font face à une délinquance en moyenne plus importante que sur le reste du territoire, notamment pour les atteintes aux personnes et aux biens. Les services de sécurité publique sont présents dans 1 063 QPV et la préfecture de police de Paris dénombre 21 quartiers prioritaires dans 9 arrondissements regroupant 128 800 habitants, soit 5,7 % de la population parisienne. La mise en œuvre des actions se traduit par la participation à l’élaboration des stratégies territoriales de prévention de la délinquance (STPD) et aux conseils locaux de sécurité et de prévention de la délinquance (CLSPD).
 
 <!-- p. 79 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 79 -->
 
 Par ailleurs, des contrats de sécurité intégrée (CSI) formalisent et renforcent les engagements partagés entre l’État et les collectivités territoriales dans le domaine de la sécurité. Les CSI s’adressent prioritairement aux grandes agglomérations ou aux bassins de délinquance les plus importants.
 
@@ -2038,7 +1974,6 @@ Parmi les principales initiatives figurent :
 - le dispositif du service civique poursuit l’objectif de permettre à des jeunes de 18 à 25 ans de s’engager dans une démarche citoyenne et de donner de leur temps à la collectivité. Ils peuvent, aux côtés des forces de sécurité intérieure, participer à la prévention de la délinquance. Cet engagement se matérialise par un contrat d’une durée de 8 mois non renouvelable et par la perception d’une indemnité versée par l’agence du service civique ainsi que par le ministère de l’intérieur. En 2024, la police nationale a recruté 148 jeunes sur ce dispositif ;
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Le rôle des délégués à la cohésion police-population (DCPP), issus des réservistes de la police. Au 31 décembre 2024, on recense 228 DCPP (dont 52 en QRR), dont la mission principale est de constituer, au sein de territoires déterminés, un lien entre la population, les acteurs de terrain et les services de police. Ils constituent un élément de support essentiel pour la mise en œuvre de la sécurité du quotidien.
 
@@ -2055,7 +1990,6 @@ La contribution des services de police nationale à la politique de la ville se 
 Il s’agit pour la préfecture de police de Paris de garantir la tranquillité et la sécurité des habitants, de lutter contre toutes les formes de discriminations et violences sexistes, ainsi que de travailler avec les services sociaux et les associations en direction des publics en situation de grande exclusion, très présents dans les quartiers parisiens.
 
 <!-- p. 81 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 81 -->
 
 ### PROGRAMME P178 – Préparation et emploi des forces
 
@@ -2095,7 +2029,6 @@ De plus les armées participent au dispositif du service militaire volontaire (S
 Enfin l’armée de l’air et de l’espace poursuit la montée en puissance du dispositif des escadrilles air jeunesse (EAJ).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P152 – Gendarmerie nationale
 
@@ -2118,7 +2051,6 @@ La gendarmerie nationale contribue donc à la politique transversale à travers 
 Dans le cadre de la police de sécurité du quotidien (PSQ), entre 2019 et 2021, 6 quartiers de reconquête républicaine (QRR) ont été créés en ZGN (dans les départements 33, 34, 38, 74, 95 et de Mayotte). Pour les créer, la gendarmerie s’est notamment appuyée sur les zones de sécurité prioritaire (ZSP) détenant une délinquance enracinée et recoupant d’autres critères (quartier prioritaire de la politique de la ville (QPPV), violences de type urbain (VTU), radicalisation, importance des trafics). Ils recouvrent le territoire de plusieurs communes. Chacun de ces QRR a été renforcé par 10 gendarmes et certains d’entre eux ont créé une cellule de lutte contre les trafics (CLCT) le 1er octobre 2019. La CLCT est une entité dont la vocation première est de lutter, au plan judiciaire, contre toutes les formes de trafics implantés dans les QRR, en particulier les trafics de stupéfiants qui, au-delà de leurs conséquences d’ordre sanitaire, génèrent d’autres formes de criminalité ou de délinquance (règlements de compte, violences liées à la défense d’un territoire, vols ou prostitution forcée destinés à payer le produit, etc.).
 
 <!-- p. 83 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 83 -->
 
 Dans le même temps, en 2019, les Dispositifs d’Appuis Interdépartementaux (DAI) ont été mis en place pour préserver l’égalité de tous les citoyens à l’accès à un service de sécurité. Ils visent à réduire les délais d’intervention, à garantir la continuité du service sur des territoires ruraux ou situés dans des enclaves départementales en s’affranchissant des découpages judiciaires. Ils permettent également d’optimiser la ressource immédiatement disponible afin de mieux faire face aux situations d’urgence dont la gestion est souvent complexe dans les territoires ruraux. Le décret n° 2023-651 du 21 juillet 2023 porte à 620 le nombre de communes concernées contre 224 en 2019. Par ailleurs, 3 villes témoins faisant partie d’un QRR et possédant des points de deal sur leur territoire, ont été créées à Méru (60), Lunel (34) et Villefontaine (38) dans une volonté d’objectiver l’action de la gendarmerie dans la lutte contre les stupéfiants. Ainsi, sous l’égide d’un commandement unique (groupement de gendarmerie départementale) :
 
@@ -2141,7 +2073,6 @@ La gendarmerie nationale place la population au cœur de son action en assurant 
 Dans les établissements scolaires prioritaires, le dispositif SAGES (sanctuarisation globale de l’espace scolaire) permet la mise en œuvre d’opérations de sensibilisation et de prévention et des actions pédagogiques en concertation avec les chefs d’établissements. Ce dispositif assure une sécurisation adaptée localement aux abords immédiats mais aussi des opérations de dissuasion ciblées pour lutter contre les phénomènes de délinquance locaux et entraver la liberté d’action des délinquants. Par ailleurs, un ensemble d’actions de prévention de la délinquance (formations, sensibilisations) sont réalisées au profit des jeunes des quartiers pour lutter contre le harcèlement et les violences commises en milieu scolaire, les conduites addictives, et l’insécurité routière. Enfin, des « points écoute » sont tenus dans certains établissements afin de permettre, aux élèves et enseignants qui le souhaitent, d’échanger directement, en discrétion, dans un cadre plus propice à la libération de la parole, avec des gendarmes formés aux enjeux de l’enfance.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Il s’agit ensuite de mieux protéger les personnes les plus exposées et notamment les femmes victimes de violences. Un réseau national de référents violences intrafamiliales (VIF), comprenant notamment un référent VIF par brigade de gendarmerie, contribue à mieux lutter contre les violences commises au préjudice des personnes vulnérables, ou perpétrées dans un cadre intrafamilial. Le travail des intervenants sociaux en gendarmerie (ISG) favorise la prise en charge complémentaire de ces situations sur un volet social, avec l’aide des partenaires concernés. La gendarmerie a participé activement aux travaux du « Grenelle des violences conjugales » et au plan égalité qui lui a succédé, visant notamment à mieux prendre en compte les attentes des victimes. Il s’agit enfin d’associer la population en tant qu’acteur de la prévention de la délinquance et de réaffirmer le rôle de chaque échelon territorial. La gendarmerie développe depuis 2011 le dispositif de « participation citoyenne ». Démarche partenariale et solidaire, elle consiste à associer les élus et la population d’un quartier ou d’une commune à la sécurité de leur environnement. S’appuyant sur le lien social et l’échange d’informations avec la population, le dispositif permet aux habitants d’alerter la gendarmerie de tout événement suspect ou de nature à troubler la tranquillité publique.
 
@@ -2154,7 +2085,6 @@ De manière plus générale, la gendarmerie assure la tranquillité publique. De
 Depuis 2014, sont mis en œuvre de nombreux outils tels le code de déontologie, le port apparent du numéro d’identification et les plates-formes Internet de signalement des manquements déontologiques, communs à la police et à la gendarmerie nationales. Depuis 2015, dans le cadre de la circulaire des ministères de l’intérieur et de la ville relative à l’amélioration des relations entre la population et les forces de sécurité dans les ZSP et les quartiers de la politique de la ville, la gendarmerie renforce les actions et les dispositifs favorisant ce rapprochement, notamment avec les jeunes. Concomitamment, l’accueil du public et l’assistance aux victimes sont évaluées chaque année. La gendarmerie s’engage désormais par le concept de redevabilité, c’est-à-dire la faculté à rendre des comptes à la population. Ainsi, par exemple les attentes des élus et des citoyens sont captées à l’aide de questionnaires (dispositif de consultation et d’amélioration du service, Vox usagers) pour orienter, expliquer et communiquer sur l’action de la gendarmerie. Le service civique permet à des jeunes volontaires d’exécuter un contrat de 6 ou 7 mois en appui des militaires chargés des missions de prévention de la délinquance sur le terrain.
 
 <!-- p. 85 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 85 -->
 
 L’amélioration des relations entre la gendarmerie et la population se traduit également par l’engagement de citoyens dans la réserve opérationnelle, ressource complémentaire des unités territoriales, constituée de citoyens volontaires désireux de s’engager pour la sécurité de leurs concitoyens. Dans le cadre du Beauvau de la sécurité et de la loi de programmation du ministère de l’intérieur (LOPMI), les 30 000 réservistes de la gendarmerie seront renforcés, en suscitant l’engagement citoyen des jeunes pour favoriser l’égalité des chances et encourager l’acculturation à la citoyenneté. Afin d’affirmer cet engagement en faveur de la jeunesse et promouvoir un parcours d’engagement sur mesure à son attention, la gendarmerie a créé un bureau jeunesse engagement citoyen au sein du commandement des réserves. Enfin le recrutement est diversifié par la mise en place de dispositifs tels que la Classe Prépa Talents, ouverte aux jeunes de moins de 26 ans issus de milieux modestes.
 
@@ -2179,7 +2109,6 @@ Précisions : La valorisation financière T2 est calculée au prorata de la popu
 La valorisation financière HT2 est réalisée à partir des coûts de fonctionnement et des crédits d’investissement tels que définis par l’exécution A-1, la LFI A et le PLF A+1. Ils sont également obtenus au prorata de la population résidente en QPPV situé en zone de compétence de la gendarmerie, en métropole et outre-mer, et des ETPT travaillant en faveur de la politique transversale.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P212 – Soutien de la politique de la défense
 
@@ -2210,7 +2139,6 @@ Les éléments renseignés dans ce DPT correspondent au dispositif du Plan « É
 - Les préparations militaires d’initiation ou de perfectionnement (PMI/PMP) qui offrent aux jeunes de 16 à 30 ans, une première expérience militaire et une formation. Mixité sociale, parité, effort collectif et dépassement de soi sont valorisés, favorisant l’insertion professionnelle et sociale ;
 
 <!-- p. 87 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 87 -->
 
 - Le réseau des réservistes locaux à la jeunesse et la citoyenneté (RLJC), bénévoles du service public ayant le statut de réserviste citoyen, acteurs de terrain au quotidien et animateurs issus des quartiers sensibles ou actifs en leur sein qui conduisent des actions mémorielles et communiquent sur les différentes possibilités offertes par le ministère des armées, relais et acteurs du lien armées-jeunesse ;
 
@@ -2244,7 +2172,6 @@ Le soutien apporté aux élèves des lycées de la Défense est assuré par le s
 Le programme 216 « Conduite et pilotage des politiques de l’intérieur » porte les fonctions de pilotage du ministère de l’intérieur au travers des activités d’état-major, d’expertise, de conseil et de contrôle qu’il assure. Il veille à la cohérence du soutien apporté par les fonctions support à dimension transversale exercées par le secrétariat général, assurant une gestion mutualisée de différentes prestations au profit des directions et services de l’ensemble du ministère. Enfin, il regroupe l’ensemble des crédits relatifs aux affaires juridiques et contentieuses du ministère et, depuis 2017, ceux du fonds interministériel de prévention de la délinquance (FIPD).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Le pilotage de la politique de prévention de la délinquance et de la radicalisation
 
@@ -2269,7 +2196,6 @@ Concernant la prévention de la radicalisation, le SG-CIPDR a été chargé en 2
 Parmi les priorités fixées par la feuille de route et dont le SG-CIPDR a en charge le pilotage, la prise en charge des mineurs de retour de zone d’opérations de groupement à caractère terroriste est un point nodal de son action. A ce titre, le SG-CIPDR appuie les CPRAF en territoire, arme les professionnels dans ces missions de prise en charge et de prévention.
 
 <!-- p. 89 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 89 -->
 
 Par ailleurs, le FIPD a été mobilisé pour soutenir, dès 2021, les actions de prévention du communautarisme ou de mobilisation républicaine dans les quartiers, regroupé sous le code activité « lutte contre le séparatisme – égalité des chances ». Si depuis septembre 2025, la politique de lutte et d’entrave contre le séparatisme est pilotée par la direction des libertés publiques et des affaires juridiques du ministère de l’intérieur (DLPAJ), le SG-CIPDR reste pilote de ces actions de promotion des valeurs de la République et d’égalité des chances déployés dans les quartiers.
 
@@ -2300,7 +2226,6 @@ En 2025, la réfaction des crédits ne permettra pas, sauf crédits disponibles 
 En 2026, l’action « lutte contre le séparatisme – égalité des chances » sera dotée de 903 k€ en AE et 1,1 M€ en CP pour soutenir l’action des préfectures dans l’ensemble des quartiers politiques de la ville.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Le Contrat d’engagement Budgétaire et financier de Grigny (2024 et 2025). Le FIPD (DEPSA et SG-CIPDR) contribue par ailleurs, sur les fonds libres, au Contrat d’engagement budgétaire et financier de la ville de Grigny. Au titre de 2024, le SG-CIPDR a contribué pour 150 k€ au Contrat d’engagement budgétaire et financier de Grigny, et pour 120 k€ au titre de 2025, sur projet présentés par la commune, conformément aux engagements du Gouvernement.
 
@@ -2309,7 +2234,6 @@ En 2026, l’action « lutte contre le séparatisme – égalité des chances »
 # AXE 3 : Améliorer la vie dans les quartiers
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -2334,7 +2258,6 @@ Ces conférences adoptent, en tenant compte de l’objectif de mixité sociale d
 L’article 97 de la loi ALUR, précise que la convention, mentionnée à l’article 8 de la loi du 21 février 2014, est élaborée dans le cadre de la conférence intercommunale du logement (CIL) dès lors que l’EPCI comprend un ou plusieurs quartiers prioritaires de la politique de la ville et fait l’objet d’un contrat de ville, ce qui rend la création de la conférence obligatoire pour les EPCI concernés.
 
 <!-- p. 93 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 93 -->
 
 La loi « égalité citoyenneté » a étendu cette obligation à tous les territoires de la réforme.
 
@@ -2361,7 +2284,6 @@ Afin, notamment, de faciliter l’atteinte de l’objectif de 25 % des attributi
 La loi Élan rend également obligatoire la gestion en flux des droits de réservation, jusqu’alors gérés soit en « stock » soit en flux, avec une mise en œuvre portée par la loi 3DS au 24 novembre 2023. La gestion en stock consiste à identifier, pour chaque contingent de réservation, des logements mis à disposition du réservataire à leur livraison ou libération. La gestion en flux rompt le lien entre un logement physiquement identifié et un contingent de réservation, et s’exerce sur un flux annuel de logements mis à disposition du réservataire. Le bailleur dispose donc de plus de souplesse pour affecter le logement disponible à un réservataire et permettre une meilleure allocation de l’offre de logements à la demande exprimée. Cette évolution vers une gestion plus qualitative des réservations doit améliorer l’accès des ménages prioritaires au logement social tout en recherchant la mixité et une plus grande fluidité des parcours résidentiels, dans le respect des obligations légales et des conventions de réservation.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La loi ALUR a également modernisé le système national d’enregistrement des demandes de logement social (SNE). Ce système, accessible à tous les bailleurs et réservataires, est géré par un groupement d’intérêt public rassemblant l’État, l’Union sociale pour l’habitat, la fédération des entreprises publiques locales et les représentants des réservataires. Il vise à faciliter le dépôt d’une demande de logement social, possible désormais en ligne, et à améliorer l’information du public et des demandeurs de logement social. Il continue de s’adapter aux évolutions législatives et propose d’ores et déjà un module de cotation à titre gracieux un module de cotation aux EPCI qui le souhaiteront.
 
@@ -2372,7 +2294,6 @@ L’ANRU est un établissement public à caractère industriel et commercial qui
 Le NPNRU vise les quartiers présentant les dysfonctionnements urbains les plus importants. Il peut s’agir de quartiers déjà concernés par le précédent programme, et qui nécessitent des interventions complémentaires pour conforter la dynamique engagée ou l’étendre à des secteurs non traités, ou de quartiers qui n’ont pas encore fait l’objet d’interventions. Parmi les différents quartiers prioritaires de la politique de la ville, en métropole et outre-mer, 216 quartiers d’intérêt national et 264 quartiers d’intérêt régional ont été identifiés et sont donc éligibles à une intervention dans le cadre du NPNRU. Depuis le lancement de la phase opérationnelle du NPNRU, les 448 quartiers prioritaires de la politique de la ville ont un projet validé et disposent désormais d’une convention signée.
 
 <!-- p. 95 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 95 -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -2395,7 +2316,6 @@ Les équipes académiques « Valeurs de la République », renforcées par des �
 Des dispositifs pédagogiques apportent un soutien personnalisé aux élèves. Le programme « Devoirs faits », qui propose aux collégiens de bénéficier gratuitement d’une aide aux devoirs après la classe, ou d’un soutien scolaire pour les élèves des académies d’Outre-mer, contribue à réduire les inégalités d’accès aux savoirs. Depuis la rentrée 2023, tous les élèves de 6e bénéficient de « Devoirs faits », notamment pour renforcer leur capacité à travailler en autonomie. Le réseau des dispositifs relais (classes et ateliers) favorise la rescolarisation et la resocialisation des élèves encore sous obligation scolaire qui rejettent l’institution scolaire et les apprentissages et ont déjà bénéficié de toutes les mesures d’aide et de soutien au collège. L’indicateur retenu permet de retracer l’évolution des manifestations de violence, sur la base des incidents graves, signalés par les inspecteurs chargés de circonscription du premier degré et chefs d’établissement du second degré dans l’enquête SIVIS (système d’information et de vigilance pour la sécurité scolaire). En 2023-2024, les atteintes aux personnes représentaient 76,5 % des signalements pour les collèges et lycées, la part des violences verbales (43 %) étant plus élevée que celle des violences physiques (24 %). Près de la moitié (45 %) des établissements socialement défavorisés déclaraient 10 incidents graves ou plus au cours de l’année scolaire, pour 24 % de l’ensemble des établissements. Les multi-victimations, caractérisées à partir des déclarations des collégiens lors d’enquêtes périodiques réalisées par la DEPP, complètent les données de l’enquête SIVIS. En 2021-2022, le taux de multi-victimation forte (plus de cinq victimations), qui peut s’apparenter à du harcèlement, était un peu plus élevé dans les collèges des réseaux REP+ (7,8 % des élèves) que dans l’ensemble des collèges (5,6 %).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P230-11408-347
 
@@ -2434,7 +2354,6 @@ LP : lycées professionnels.
 La prévention des violences scolaires est étroitement liée au climat scolaire, chaque élément influençant l’autre et réciproquement. Pour améliorer ce climat, une démarche globale s’appuie sur sept axes essentiels : des stratégies collectives, une attention à la pédagogie et à la coopération, la qualité de vie à l’école, la coéducation, le partenariat, la justice scolaire et la prévention du harcèlement avec la mise en œuvre du programme pHARe. Par ailleurs, en complément de l’enquête nationale SIVIS, des enquêtes locales sur le climat scolaire (ELCS) sont proposées aux élèves, aux personnels et aux parents afin de recueillir leurs perceptions, dresser un état des lieux partagé et objectiver la situation au sein de l’établissement.
 
 <!-- p. 97 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 97 -->
 
 En appui à l’amélioration du climat scolaire, le développement des compétences psycho-sociales chez les élèves encourage des attitudes positives envers autrui, adulte et élève et à l’École. L’éducation à la citoyenneté, à l’égalité, et la lutte contre les discriminations renforcent la prévention des violences en favorisant la compréhension des mécanismes de rejet. La lutte contre l’échec scolaire y contribue également. L’enseignement moral et civique (EMC), dont le nouveau programme est déployé de 2024 à 2026, ainsi que le parcours citoyen et l’engagement des élèves (CVC, CVL, éco-délégués), soutiennent cette dynamique. Enfin, la pause numérique à l’école et au collège contribue à limiter les risques de cyberharcèlement.
 
@@ -2453,7 +2372,6 @@ En matière civile ou pénale, prendre connaissance de ses droits et des droits 
 Les maisons de justice et du droit (MJD) ont été conçues comme des sites privilégiés pour la mise en œuvre des procédures judiciaires, apportant des réponses graduées et adaptées au traitement des petits litiges et des infractions par le biais de mesures alternatives aux poursuites. Des actions de prévention de la délinquance et de la récidive, notamment en direction des mineurs et de leurs familles, sont développées au sein des MJD. Elles offrent principalement des services d’aide à l’accès au droit (information juridique et orientation, aide aux démarches). Ainsi, les 147 MJD existant mi-2019, réparties au sein de 30 cours d’appel (66 départements concernés), assurent une présence judiciaire de proximité. En 2018, 757 000 usagers ont été reçus dans l’ensemble des MJD. Ces structures judiciaires locales sont implantées prioritairement (90% d’entre elles) dans les quartiers prioritaires ou à proximité de ceux-ci.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ailleurs, les Conseils départementaux de l'accès au droit (CDAD), que subventionne pour partie le ministère de la justice, animent un réseau de 1 632 points et relais d’accès au droit (PAD et RAD) couvrant l’ensemble du territoire et l’ensemble des publics. Certains PAD sont adaptés à un type de public particulier (jeunes, personnes isolées, détenus, patients hospitalisés sous contrainte, étrangers, etc.). Depuis 2020, l’État poursuit la démarche d’optimisation du maillage territorial des lieux d’accès au droit. Il s'agit à la fois d’accompagner la transformation numérique du service public de la justice par un soutien aux publics les plus en difficulté, et de coordonner le réseau des PAD et des RAD avec la constitution du réseau des maisons France Service que la circulaire du Premier ministre du 1er juillet 2019 a engagée. Ainsi les CDAD sont associés au développement des maisons France services, qui délivrent en un même lieu une offre de proximité à l’ensemble des usagers et au sein desquelles sont créées des permanences d’accès au droit.
 
@@ -2472,7 +2390,6 @@ Si l’effort des communes (à l’échelle nationale) pour construire plus de l
 Face à ce constat, le Gouvernement propose, au travers du projet de loi 3DS (différenciation, décentralisation, déconcentration et diverses mesures de simplification de l’action publique locale) 2022-217 du 21 février 2022, de prolonger le dispositif SRU afin de maintenir l’ambition de développement et de rééquilibrage de l’offre de logements sociaux sur les territoires en fixant les objectifs suivants :
 
 <!-- p. 99 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 99 -->
 
 - assurer la pérennité du dispositif au-delà de l’échéance de 2025 en redéfinissant le rythme de rattrapage applicable aux communes concernées (taux de rattrapage de 33 % qui augmente à mesure que la commune se rapproche de son taux légal) en vue de l’atteinte de leurs obligations de logements locatifs sociaux ;
 
@@ -2491,7 +2408,6 @@ En 2023, si la part des PLAI dans les logements agréés progresse (33,9 %) lég
 Le poids des zones tendues (Abis, A et B1) reste dominant et remonte après trois années de baisse consécutives. Avec 61,8 % des logements construits en zone tendue, il s’établit ainsi au-dessus des niveaux constatés en 2021 (61,3 %) et en 2022 (60,6 %), mais reste en-deçà de la cible fixée.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P135-1008-2619
 
@@ -2537,7 +2453,6 @@ Les prévisions et les cibles ont été calculées en projetant une évolution d
 Les prévisions du tableau intègrent les effets des décrets 2020-1006 du 6 août 2020 et 2022-547 du 13 avril 2022 relatifs aux agglomérations et EPCI soumis aux taux de 20 % et 25 %, et du décret n° 2019-1577 du 30 décembre 2019 relatif aux exemptions, ainsi que la mise à jour des prévisions des taux de logements sociaux dans les communes SRU pour 2023 et 2024, calculées à partir de la réalisation 2022 et selon la méthode indiquée ci-dessus.
 
 <!-- p. 101 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 101 -->
 
 ### INDICATEUR P135-1006-2593
 
@@ -2581,7 +2496,6 @@ Compte tenu de la nécessité de poursuivre l’effort de production avec un obj
 Cette orientation, mise en évidence par l’indicateur qui rend compte de l’évolution de la part de logements sociaux en zone tendue, se traduit dans la programmation des aides à la pierre avec la notification des objectifs de logements locatifs sociaux à financer. Ces objectifs, approuvés par le conseil d’administration du FNAP, sont fixés dans chaque région au regard des consultations locales avec les partenaires (élus, bailleurs sociaux et associations) en tenant en compte des obligations de mixité sociale en application de l’article 55 de la loi SRU.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P135-1006-14945
 
@@ -2616,7 +2530,6 @@ La loi égalité-citoyenneté fixe un objectif de résultat en matière de polit
 Au 31 décembre 2022, 317 EPCI avaient mis en place leur conférence intercommunale du logement (CIL), soit 76 % de ceux pour lesquels c’est obligatoire, et parmi ceux-ci, seuls 158 EPCI, soit 38 % avaient adopté une convention intercommunale d’attribution (CIA).
 
 <!-- p. 103 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 103 -->
 
 ### OBJECTIF DPT-140 Améliorer et adapter la qualité du parc privé
 
@@ -2631,7 +2544,6 @@ En diminuant le coût des travaux restant à la charge des propriétaires, les a
 La transformation du CITE en prime unique « MaPrimeRénov’ » engagée en 2020 a d’ores et déjà permis d’accélérer le rythme des travaux de rénovation énergétique réalisés par les ménages modestes et très modestes. Le montant de l’aide est majoritairement forfaitaire et continue de s’adapter aux revenus des bénéficiaires et aux gains énergétiques permis par les travaux.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P135-1009-14837
 
@@ -2679,7 +2591,6 @@ Le sous-indicateur a été modifié dans son mode de calcul et ne présente plus
 L’objectif de l’indicateur « Taux de logements financés au titre d’opérations programmées » est de mesurer la performance de l’Anah en matière de résorption de l’habitat indigne dans le cadre de ses opérations programmées, l’intervention sur l’habitat indigne nécessitant une ingénierie importante, ingénierie qui est notamment présente dans les opérations programmées. L’indicateur cible les principales opérations programmées qui contribuent à la lutte contre l’habitat indigne (LHI) ou très dégradé, c’est-à-dire les OPAH-RU qui servent de support à la mise en œuvre des grands programmes nationaux traitant l’habitat indigne (NPNRU, PNRQAD et Action cœur de ville), les dispositifs qui sont spécialisés sur la thématique LHI (PIG), les OPAH-CD et PDS (qui interviennent sur les copropriétés rencontrant de graves difficultés), mes ORCOD et les ORCOD-IN. L’indicateur mesure donc la proportion de logements indignes ou très dégradés financés dans l’ensemble des dispositifs programmés traitant l’habitat indigne par rapport à l’ensemble des logements indignes financés la même année en aides aux syndicats et aides individuelles. L’objectif n’est pas d’atteindre 100 % de couverture compte tenu de la pondération des dispositifs. Les taux prévisionnels tiennent compte d’une marge de progression attendue via les opérations programmées d’améliorations de l’habitat (OPAH-RU notamment) et du déploiement des opérations de revitalisation du territoire (ORT) dans le cadre des programmes Action Cœur de Ville et Petites villes de demain, qui sont désormais en phase opérationnelle. L’indicateur « Nombre de logements traités en copropriété dégradées dans le cadre du Plan Initiative Copropriétés porté par l’Anah » vise à mesurer la mise en œuvre opérationnelle du PIC en direction des copropriétés les plus en difficultés qui sont confrontés à de l’habitat dégradé, en remplacement du précédent indicateur qui rendait compte de la première phase de montée en puissance des dispositifs. Ce plan de financement de 3 Mds (dont 2 Mds€ pour l’ANAH), mis en place pour 10 ans, depuis 2018 jusqu’en 2028, s’inscrit dans le cadre de l’objectif de politique publique assigné à l’Anah d’accroître son intervention sur l’habitat collectif. Il est à noter que le Plan Initiative Copropriétés comporte également des financements de travaux pour la rénovation énergétique des copropriétés dites « saines » ou « fragiles » ; ces financements ne sont pas pris en compte dans le cadre de cet indicateur.
 
 <!-- p. 105 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 105 -->
 
 ### OBJECTIF DPT-128 Maintenir l'offre de logements sociaux dans le cadre du nouveau programme national de rénovation urbaine (NPNRU)
 
@@ -2709,7 +2620,6 @@ Lecture : si le taux est supérieur à 100%, l’offre locative reconstituée do
 L’indicateur 4.1 rend compte du taux de couverture des démolitions au titre de la rénovation urbaine par des reconstructions, à la fois au titre de la recherche de mixité par le taux de reconstitution des logements sociaux en dehors des QPV (premier sous-indicateur) et au titre de la reconstitution d’une offre à bas loyer que sont les logements en PLAI (deuxième sous-indicateur).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Contrairement au Programme national de rénovation urbaine (PNRU), qui fixait un objectif d’une reconstruction par démolition, hormis dans certains cas particuliers de l’habitat détendu, dont les critères étaient définis par le conseil d’administration de l’ANRU, le NPNRU doit répondre aux objectifs plus souples fixés par l’article 9-1 de la loi n° 2003 - 710 du 1er août 2003, qui précise : « ce programme doit garantir une reconstitution de l’offre de logements locatifs sociaux démolis compatible avec les besoins structurels en logements locatifs sociaux fixés par les programmes locaux de l’habitat ».
 
@@ -2718,7 +2628,6 @@ Pour le taux de reconstitution du logement social, sur les agglomérations tendu
 En 2025, la part des reconstitutions de l’offre de logements démolis dans le cadre PNRU dont la construction est prévue sur site s’établit à environ 15 % Conformément au règlement général des aides de l’ANRU, la part de reconstitution de l’offre de logements démolis financés en PLAI s’établit à 60 % dans les opérations validées. Toutefois, la part effective dans les opérations engagées est légèrement inférieure (58,5 % en juillet 2025). Ainsi, pour respecter ce taux, les opérations restantes à engager sur certains territoires devront avoir un taux de PLAI un peu supérieur à 60 %.
 
 <!-- p. 107 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 107 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -2753,7 +2662,6 @@ Prévus à l’article 6 de la loi n° 2014-173 du 21 février 2014 de programma
 L’action 03 porte depuis la LFI 2020 uniquement la masse salariale des délégués des préfets. Il s’agit de compenser les structures d’origine des agents occupant les fonctions de délégués du préfet de leurs mises à disposition. Par ailleurs, ces crédits comportent le versement de la prime spécifique de fonctions, encadrée par le décret n° 2016-1972 du 28 décembre 2016. Son montant annuel moyen est de 3 700 € par an, il peut être modulé par le préfet de plus ou moins 40 % (soit un montant variant de 2 220 € à 5 180 € pour une année pleine).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### Action 4 : Rénovation urbaine et amélioration du cadre de vie
 
@@ -2784,7 +2692,6 @@ Le programme 354, placé sous la responsabilité du secrétaire général du min
 Parmi les six actions du programme, l’action 4 relative au « pilotage territorial des politiques gouvernementales » comprend à la fois une fonction de coordination des services de l’État et une fonction de conduite de politiques publiques spécifiques telles que la politique de la ville. Au sein de cette action, se décline la participation active des préfets, des préfets délégués pour l’égalité des chances (PDEC), des sous-préfets chargés de la politique de la ville (SPV), des sous-préfets, des délégués du préfet, des agents des préfectures et des agents des DDI (direction de la cohésion sociale et direction de la protection des populations prises sous le plafond d’emplois du programme 354)
 
 <!-- p. 109 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 109 -->
 
 ainsi que des agents affectés dans les maisons de service public (sous plafond d’emplois du programme 354) qui interviennent dans la mise en œuvre de cette politique.
 
@@ -2820,7 +2727,6 @@ L’ensemble des dépenses de hors titre 2 afférentes à ces agents sont intég
 Placé sous la responsabilité du Secrétaire Général du Gouvernement, le programme 129 « Coordination du travail gouvernemental » rassemble des entités diverses rattachées au Premier Ministre dans un ensemble budgétaire commun. Au sein de ce programme, l’action 15 regroupe les crédits permettant d’impulser et de coordonner les actions de l’État en matière de lutte contre les drogues et les conduites addictives. La question des drogues, qu’elles soient licites ou illicites, constitue en effet un problème de société majeur et complexe qui génère des dommages importants, sanitaires et sociaux, tant pour l’usager que pour la collectivité dans son ensemble.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE LA VILLE Contribution à la politique transversale :
 
@@ -2831,7 +2737,6 @@ Les territoires concernés par les consommations à risque de produits psychoact
 Crédits contribuant à la politique transversale (mode de calcul et d’évaluation adoptés pour rendre compte de la contribution du programme à la politique de la ville) : Dans ce contexte, la MILDECA a réévalué depuis 2019 la part des crédits concourant à la mise en œuvre de politiques publiques sur les territoires prioritaires de la politique de la ville ; elle est de l’ordre de 20 % du montant total des dotations territoriales déléguées. Pour 2026, ce ratio prévisionnel serait maintenu sur la base d’une enveloppe territoriale qui serait abaissée à 7,9 millions d’euros (montant estimatif à ce stade au regard de l’évolution des mesures d’économie annoncées au PLF 2026). La MILDECA accompagne les préfectures (qui constituent son relais territorial) et près de 80 communes et intercommunalités en vue de la mise en œuvre d’actions locales de prévention des conduites addictives et, pour certains d’entre elles, de prévention de la participation des jeunes aux trafics de stupéfiants (thème de l’appel à projets national 2025 à destination des communes et intercommunalités). L’application effective des interdits dits protecteurs, au premier rang desquels l’interdiction de vente aux mineurs d’alcool, de tabac et de jeux d’argent et de hasard, constitue en outre une priorité forte. Le cadre des cités éducatives est fréquemment mobilisé car particulièrement pertinent pour organiser des actions concertées en faveur des enfants et adolescents : développement de programmes de renforcement des compétences parentales et des compétences psycho-sociales des enfants ; mise en place d’actions conjointes visant à prévenir la participation des adolescents aux trafics de stupéfiants.
 
 <!-- p. 111 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 111 -->
 
 ### PROGRAMME P135 – Urbanisme, territoires et amélioration de l'habitat
 
@@ -2858,7 +2763,6 @@ C’est en effet à cette échelle que sont fixées les grandes orientations du 
 - Au moins 50 % des attributions annuelles de logements situés dans les quartiers prioritaires de la politique de la ville doivent être consacrés à des demandeurs des quartiles supérieurs.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Ces territoires doivent se doter des outils de gouvernance et de mise en œuvre de la politique d’attribution dont :
 
@@ -2877,7 +2781,6 @@ Cette évolution vers une gestion plus qualitative des réservations doit améli
 Au-delà de la mobilisation du droit commun de l’État au bénéfice des QPV, un taux réduit de TVA (TVA [BA1] à 5,5 %) s’applique :
 
 <!-- p. 113 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 113 -->
 
 - notamment aux livraisons de logements faisant l’objet d’un contrat d’accession sociale à la propriété, situées en QPV ou dans un pourtour de 300 mètres (500 mètres si le QPV est un quartier ANRU), soit maintenu pour les opérations situées dans un quartier sortant de la géographie prioritaire ayant fait l’objet d’une convention NPNRU signée au plus tard le 31 décembre 2023 et dont le permis de construire a été déposé au plus tard le 31 décembre 2026 (délai de fin des engagements du NPNRU).
 
@@ -2896,7 +2799,6 @@ A la suite de crédits du plan de relance et de l’enveloppe du Fonds national 
 - un objectif de 30 332 logements à rénover hors résidences sociales, pensions de famille et MOI au prorata des 85 120 logements remontés par les DREAL, les fonds étant répartis dans les mêmes conditions. À noter, cette approche conduit à un montant moyen de subvention de 9,8 k€ par logement (hors MOI, résidence sociale et pension de famille), légèrement supérieur aux montants de référence (9,5 k€/logement). Cette marge de 3 % doit permettre d’accompagner les travaux des bailleurs les plus en difficultés et les surcoûts engendrés par les divisions de grands logements. En 2024, 18 387 logements après travaux ont bénéficié de l’aide à la rénovation énergétique et à la décarbonation.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Si une bonne dynamique du NPNRU peut être observée, la reconstitution de l’offre est moins avancée. A juillet 2025, seuls 60 % des logements dont la reconstitution a été validée ont été engagés. Il reste plus de 35 200 logements à engager, d’ici fin 2026, sur les 85 400 validés (hors DROM où la reconstitution est financée sur la ligne budgétaire unique). En 2024, 13 300 logements ont été engagés (soit seulement 69 % de l’objectif), même si ce chiffre est en notable progrès par rapport au résultat de 2023 (9 400 logements). Ce retard est notamment lié à la difficulté de trouver du foncier, à l’acceptabilité des opérations sur certaines communes où elles pourraient pourtant favoriser une meilleure répartition territoriale de l’offre de logement social à l’échelle de l’agglomération et à l’identification encore incomplète sur certains territoires des sites de reconstitution de l’offre. La reconstitution de l’offre ANRU est affichée comme prioritaire dans les lettres de programmation 2024 et 2025 adressées par la ministre chargée du logement aux préfets et son articulation avec la programmation des crédits de droit commun (FNAP) représente un enjeu majeur pour la mise en œuvre du NPNRU. La mobilisation de l’ensemble des acteurs (services de l’État, collectivités locales, bailleurs, etc.) a permis un net progrès dans l’identification des sites de reconstitution dorénavant quasiment achevée sur la grande majorité des sites.
 
@@ -2913,7 +2815,6 @@ Les actions du programme 135 qui concourent également à la politique de la vil
 - Action 5 : cette action finance en majorité le fonctionnement des commissions de médiation pour la mise en œuvre du droit au logement opposable (DALO). L’application des mesures de la loi DALO nécessite la mobilisation d’importantes ressources humaines justifiant, outre des redéploiements d’effectifs et le recrutement de nouveaux agents, le recours à des prestataires externes qui sont chargés de l’instruction d’un nombre croissant de dossiers présentés aux commissions de médiation, de la réalisation de diagnostics sociaux et d’enquêtes sur place pour vérifier l’état des locaux. Sont également financées la réalisation d’études visant à mettre au point des méthodologies pour l’accompagnement des collectivités locales et adapter aux territoires les politiques publiques portées par l’État en matière d’aménagement, d’urbanisme, de construction et de politique du logement, ainsi que les dépenses de soutien informatique afférentes.
 
 <!-- p. 115 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 115 -->
 
 ##### SERVICES MINISTÉRIELS ET OPÉRATEURS PARTICIPANT À LA POLITIQUE DE LA VILLE
 
@@ -2946,7 +2847,6 @@ CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE LA VILLE
 La mobilité constitue l’une des conditions de l’intégration sociale et urbaine. Or de nombreuses études montrent que les populations résidant dans les quartiers prioritaires de la politique de la ville se déplacent moins qu’ailleurs et que leur mobilité présente en outre des spécificités. Plusieurs raisons expliquent cette situation, notamment un taux de motorisation plus faible. La desserte de ces quartiers par les transports publics n’est par ailleurs pas toujours suffisante ou adaptée aux besoins des populations. L’État a donc décidé de mettre en œuvre des mesures visant à réduire ces inégalités de mobilité. En matière de transports collectifs urbains, l’État contribue financièrement, via l’Agence de financement des infrastructures de transport de France (AFITF), au développement des infrastructures de transport. Pour la région Île-de-France les financements s’inscrivent dans le cadre des volets mobilités des contrats de plan État-Région (CPER). Hors Île-de-France ils s’inscrivent dans le cadre des appels à projets relatifs aux transports collectifs en site propre et pôles d’échanges multimodaux (AAP TCSP). Le plan « Marseille en grand » annoncé par le Président de la
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Annexe au projet de loi de finances : Document de politique transversale -->
 
 République en 2021 comporte également un volet transports collectifs urbains qui est financé directement par l’AFITF.
 
@@ -2969,7 +2869,6 @@ Le coût d’objectif du GPE est estimé à 36,1 Md€ (conditions économiques 
 La prévision de dépense 2025 de la SGP est de 4,9 Md€ de CP. Comme évoqué supra, ces crédits SGP ne sont pas comptabilisés dans les tableaux budgétaires annuels du P203 pour ce DPT. Parmi les projets du Nouveau Grand Paris, un nombre important assure le désenclavement de quartiers prioritaires de la politique de la ville. On peut notamment citer le prolongement du RER E à l’Ouest (projet EOLE) dans les
 
 <!-- p. 117 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 117 -->
 
 Yvelines (78), la création de la ligne de métro 16 du Grand Paris Express entre Saint-Denis-Pleyel (93) et Noisy-Champs (93) via Clichy-Montfermeil, Sevran et Aulnay (93), les prolongements du métro 11 jusqu’à Rosny-Bois-Perrier (93), du tram T1 Est jusqu’à Val-de-Fontenay (94), du T1 Ouest entre Asnières-sur-Seine (92) et Colombes (92), et du tram T7 entre Athis-Mons et Juvisy-sur-Orge dans l’Essonne (91). C’est également le cas de nombreuses lignes de transport collectif en site propre, parmi lesquelles figurent le Tzen 3 entre Paris (75) et les Pavillons-sous-Bois (93), les 3 lignes de bus à haut niveau de service du Grand Roissy (95), le Bus Entre Seine reliant les communes d’Argenteuil (95), Bezons (95), Sartrouville (78) et Cormeilles-en-Parisis (95), ainsi que le projet Altival (94). Les financements mis en place directement par l’AFITF (hors P203)
 
@@ -3006,7 +2905,6 @@ La politique de l’État en matière de patrimoine culturel et architectural s�
 Elle s’appuie sur le développement des synergies entre les différents acteurs des politiques culturelles et tout particulièrement sur les partenariats entre l’État et les collectivités territoriales. Dans ce cadre, le programme 175 « Patrimoines » finance les politiques publiques destinées à constituer, préserver, enrichir et mettre en valeur les monuments historiques, les sites patrimoniaux, le patrimoine muséal, archéologique, archivistique, immatériel et le développement de l’architecture et à en assurer la diffusion auprès du public le plus large.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Annexe au projet de loi de finances : Document de politique transversale -->
 
 CONTRIBUTION DU PROGRAMME À LA POLITIQUE DE LA VILLE
 
@@ -3041,7 +2939,6 @@ Ces orientations de la politique architecturale sont en cohérence avec la polit
 Le fonds incitatif pour le patrimoine pour les monuments historiques situés dans les communes à faibles ressources créé en 2018 est pérennisé. Son objectif est de permettre une intervention financière accrue, d’une part, de l’État au travers de taux de subventions majorés et, d’autre part, des régions en les incitant à participer à hauteur de 15 % minimum aux travaux de restauration sur des monuments historiques.
 
 <!-- p. 119 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 119 -->
 
 La promotion de la qualité de la construction et de l’architecture dans les territoires est un enjeu majeur pour que la rénovation énergétique et la transition écologique prennent en compte de la qualité du cadre de vie. L’architecture peut apporter des solutions culturelles, spatiales et techniques pour la définition de la ville de demain, la transition écologique et le logement. Par l’expérimentation, elle permet de renouveler les modes de faire en aménagement et en architecture, dans tous les territoires, notamment dans ceux où l’ingénierie et les moyens financiers sont limités. Les politiques portées par le ministère en faveur du patrimoine et de l’architecture s’inscrivent aussi dans l’accompagnement des politiques d’État relatives à la revitalisation des centres anciens, notamment des programmes interministériels Action cœur de ville et Petites villes de demain. Lancé en 2018 et prolongé jusqu’en 2026, le plan Action cœur de ville accompagne 234 villes moyennes dans le cadre d’une convention sur 5 ans afin de définir leur projet de territoire. Le ministère de la Culture constitue un partenaire essentiel dans la mise en œuvre de ce plan national. Parmi les 234 collectivités territoriales, 65 % sont dotées d’un site patrimonial remarquable, et une très grande partie est concernée par un ou des monuments historiques et leurs abords.
 
@@ -3060,7 +2957,6 @@ Le programme Petites Villes de demain, lancé en 2020, concerne plus de 1 600 co
 \1. Favoriser la connaissance de l’architecture et diffuser la culture architecturale, paysagère et urbaine Plusieurs actions sont menées afin de consolider une véritable culture architecturale et urbaine de rayonnement national et international : l’organisation du grand prix national de l’architecture, des Albums des jeunes architectes et paysagistes (AJAP) et Autres voies de l’architecture, un palmarès des meilleurs exemples de réhabilitations Réhab
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Annexe au projet de loi de finances : Document de politique transversale -->
 
 XXe, le programme de recherche et d’innovation REHA-Héritages. Les actions d’étude et de valorisation des formes architecturales récentes permettent d’ouvrir des partenariats dans le cadre de la politique de cohésion territoriale ou de renouvellement urbain avec des opérateurs tels que l’Agence nationale pour la rénovation urbaine (ANRU), l’Union sociale pour l’habitat (USH) ou la fédération des Parcs Naturels Régionaux. Par ailleurs, la nouvelle stratégie nationale pour l’architecture (SNA 2) prévoit dans sa mesure 17 de valoriser la diversité des étudiants diplômés en architecture. Les écoles d’architecture mettent en œuvre cette mesure en participant activement aux programmes d’égalité des chances.
 
@@ -3089,7 +2985,6 @@ Le ministère chargé de la culture poursuit une politique active dans ce domain
 - un encouragement au développement de dispositifs de médiation à destination des familles dans les établissements patrimoniaux. Afin d’encourager la visite des patrimoines des familles éloignées de la culture, un projet d’action culturelle d’incitation et de médiation pour la visite familiale des lieux patrimoniaux est à l’étude avec différents partenaires (CAF, Comités d’entreprise, Centres sociaux, foyers ruraux, etc.).
 
 <!-- p. 121 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 121 -->
 
 ### PROGRAMME P204 – Prévention, sécurité sanitaire et offre de soins
 
@@ -3131,7 +3026,6 @@ La promotion de la santé incluant la prévention dans tous les milieux et tout 
 Les rapports de l’observatoire national de la politique de la ville montrent que ces publics sont surreprésentés dans les quartiers prioritaires de la ville (QPV). La part des personnes sous le seuil de pauvreté s’élève à 44,0 % dans les QPV, soit un taux trois fois supérieur à celui des territoires de France métropolitaine (14,9 %). La population de ces quartiers est plus jeune, moins souvent scolarisée et plus souvent étrangère ; tandis que les familles monoparentales y sont plus fréquentes que dans les agglomérations où ces quartiers se situent. Les formes d’emploi y sont plus précaires. Ces constats appellent la mise en œuvre précoce d’actions de prévention et d’éducation à la santé renforcées en direction, notamment des jeunes. Il s’agit par ailleurs de développer l’accompagnement des personnes primo-arrivantes ou allophones en difficulté dans leur accès à la santé.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Annexe au projet de loi de finances : Document de politique transversale -->
 
 C’est pourquoi les actions menées en faveur de la santé des publics des quartiers prioritaires visent prioritairement la jeunesse, la prévention et l’éducation en santé avec pour thématiques principales, notamment le dépistage des cancers féminins, le dépistage du VIH et des IST et la santé sexuelle. Conformément au Plan national de santé publique, les conseils locaux de santé mentale, déployés dans 138 territoires en contrats de ville, ont également vocation à renforcer l’information en santé mentale et des actions de prévention des souffrances psychiques en proximité dans les QPV, notamment en direction du public jeune (1,1 million d’enfants et de jeunes de moins de 25 ans résident en QPV dans les périmètres d’intervention des CLSM).
 
@@ -3146,7 +3040,6 @@ La promotion de la démarche « Urbanisme favorable à la santé (UFS) » s’in
 L’évolution du nombre de centres et maisons de santé implantés au sein de QPV ou à proximité de ces derniers fait l’objet d’un suivi annuel dans le cadre de la feuille de route « Mobilisation nationale pour les habitants des quartiers ». Au 30 juin 2025, 287 MSP et 245 centres de santé pluriprofessionnels sont situés dans et à proximité d’un QPV (sur un total national de 2 640 MSP et 674 centres de santé pluri professionnels). En outre, dans le cadre du plan « Ma Santé 2022 » du 18 septembre 2018, la mesure « 400 médecins dans les territoires prioritaires » a permis le recrutement de médecins généralistes dans les territoires sous-denses, y compris en quartiers prioritaires. 413 recrutements ont été effectués depuis le lancement de la mesure, dont 70 % dans le cadre du salariat.
 
 <!-- p. 123 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 123 -->
 
 ### PROGRAMME P112 – Impulsion et coordination de la politique d'aménagement du territoire
 
@@ -3177,7 +3070,6 @@ Le programme 112 participe également à la politique transversale de la ville p
 Renforçant l’accessibilité physique à une vaste gamme de services à l’attention de tous les publics, les France services ont pour objectif de renforcer le maillage territorial et d’homogénéiser l’offre de services proposée par chaque structure pour une montée en gamme de la qualité du réseau.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au 31 décembre 2024, 480 structures avaient été labellisées France Services dans les quartiers prioritaires politiques de la ville en France financées à hauteur de 9 600 000 €.
 
@@ -3206,7 +3098,6 @@ Par ailleurs, l’Agence nationale de la cohésion des territoires (ANCT), opér
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 125 -->
 
 La finalité du programme 123 « conditions de vie outre-mer » est d’améliorer les conditions de vie des populations ultramarines en facilitant notamment :
 
@@ -3231,7 +3122,6 @@ Il repose ainsi avant tout sur la responsabilisation et l’action concertée de
 L’effort financier a été nettement renforcé par les pouvoirs publics avec une croissance de la ligne budgétaire unique (LBU) depuis 2019 (+40 M€), et ce même si la LBU a été mise à contribution en 2025 dans le cadre des efforts budgétaires du gouvernement. En outre, la coordination et le pilotage des acteurs ont été intensifiés. L’action s’est étendue sur un spectre allant de la lutte contre l’habitat indigne jusqu’à la construction et la réhabilitation et au conseil aux collectivités. Les moyens budgétaires que consacre le ministère à la politique du logement outre-mer sont complétés par des mesures d’incitation fiscale à l’investissement, notamment le crédit d’impôt, étendu à toutes les opérations de réhabilitation de logement locatif social afin de soutenir les bailleurs sociaux dans l’équilibre financier de leurs opérations.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au total, sur l’action 01 « Logement », 269,70 M€ en AE et 171,94 M€ en CP ont été consommés en 2024. 261,95 M€ en AE et 186,13 M€ en CP ont été ouverts en LFI 2025.
 
@@ -3258,7 +3148,6 @@ La réglementation relative aux LES est en cours de révision afin de mieux rép
 Cette politique de construction et de réhabilitation de logements s’accompagne d’un effort important pour réhabiliter le cadre de vie des habitants des quartiers les plus dégradés, dont certains centres-villes et pour résorber l’habitat insalubre, en s’appuyant notamment sur les opérateurs nationaux chargés de la rénovation urbaine et de l’amélioration de l’habitat (ANRU et ANAH). Au titre de la politique de la ville, le ministère des outre-mer mobilise les crédits de l’action 01 « Logement » dans le cadre des opérations pilotées par l’ANRU au titre du nouveau programme national de renouvellement urbain (NPNRU). 14 villes ultramarines sont engagées dans ce programme. Concernant la résorption de l’habitat insalubre, le programme finance le déficit des opérations publiques de RHI jusqu’à 80 % (voire 100 % dans le cas de bidonvilles).
 
 <!-- p. 127 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 127 -->
 
 En 2024, 4 278 logements neufs (logements sociaux – PLS, LLS, LLTS et LLTS-A -logements ordinaires et foyers-, accession sociale) et 2 904 logements réhabilités dans les parcs privé et public ont été financés au total. En 2025, l’objectif est le financement de 6 000 logements à vocation sociale (constructions et réhabilitations).
 
@@ -3291,7 +3180,6 @@ Le P137 participe financièrement à de nombreuses actions mises en œuvre par d
 Le Plan interministériel pour l’égalité entre les femmes et les hommes 2023-2027 prévoit des actions spécifiques visant à aller vers les femmes isolées géographiquement, qu’il s’agisse de la lutte contre les violences faites aux femmes, de l’accès aux droits, de l’insertion professionnelle et de l’autonomie économique et de la culture de l’égalité, ou de l’accès et la promotion de la santé et aux soins.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Annexe au projet de loi de finances : Document de politique transversale -->
 
 De manière générale, plus de la moitié des équipes territoriales dans les départements se mobilise auprès des équipes de la politique de la ville en faveur d’un budget intégrant l’égalité. A titre d’illustration, le département du Pas-de-Calais a mis en place une méthodologie en ce sens sensibilisant les acteurs concernés et soutenant la création d’une plateforme ressources sur l’égalité dans les quartiers prioritaires (egalitéfh62.fr).
 
@@ -3310,7 +3198,6 @@ Le premier Plan national d’action visant à éradiquer les mutilations sexuell
 Après une expérimentation dans cinq départements, ce projet a vocation à être poursuivi et étendu via des financements complémentaires, en capitalisant sur les outils pédagogiques et les bilans d’impact de l’expérimentation. En complément, le MEFH soutient l’association la Cimade pour un projet visant à renforcer la protection et l’accès aux droits des femmes étrangères victimes de violences, en particulier celles confrontées à de fortes précarités, comme les femmes roms vivant en bidonville. L’action s’articule autour de l’accompagnement des femmes, de la formation des acteurs et de la sensibilisation sur la situation de ce public.
 
 <!-- p. 129 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 129 -->
 
 #### Le programme 137 soutient d’autres actions de lutte contre les violences faites aux femmes contribuant à la Politique de la Ville :
 
@@ -3335,7 +3222,6 @@ Le P137 contribue également au financement de l’association « Femmes Solidai
 Depuis 2020, le ministère chargé de l’Égalité apporte une réponse de proximité au plus près des lieux de vie des femmes en déployant des dispositifs dits « d’aller-vers », en complément des dispositifs socles en matière d’accès aux droits, de prévention et de lutte contre les violences faites aux femmes. Dans cette lignée, le Plan interministériel 2023-2027 prévoit le développement des dispositifs « d’aller-vers » en zone rurale et en QPV par le renforcement des permanences des associations au sein des « France Services » et de leurs bus, et par et la formation de leur personnel au repérage et à l’orientation. Les dispositifs sont aujourd’hui déployés sur 15 régions en zones rurales et en QPV, 29 permanences délocalisées et 45 dispositifs itinérants, et financés à hauteur de 2 M€ par an sur le P137. Ces permanences délocalisées, mutualisées dans des centres commerciaux, des mairies, des centres sociaux, en France Services ou encore par des vans itinérants permettent, d’une part, un meilleur maillage des espaces d’accueil et d’information, et d’autre part, de créer pour les femmes un espace où elles peuvent se rendre facilement et de manière anonyme. La couverture territoriale importante de « France Services » notamment a contribué à créer de nouvelles possibilités de mutualisation des actions avec les têtes de réseaux associatives (particulièrement la FNCIDFF), appuyées par les équipes territoriales du réseau déconcentré des droits des femmes. Depuis le lancement du plan interministériel pour l’égalité entre les femmes et les hommes (2023-2027), le personnel « France Services » est par ailleurs formé au repérage des violences et à l’orientation des victimes. Fin 2025, il est prévu que 1 600 conseillers soient sensibilisés au repérage des violences faites aux femmes, dans le cadre d’une formation initiale du Centre national de la fonction publique territoriale (CNFPT).
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Annexe au projet de loi de finances : Document de politique transversale -->
 
 #### III. Actions en faveur de l’autonomie économique et professionnelle des femmes et de la culture de l’égalité
 
@@ -3352,7 +3238,6 @@ La diffusion de la culture d’égalité au plus près des élèves et des étud
 - Le mouvement français du planning familial (MFPF) qui transmet la culture de l’égalité à travers l’éducation à la sexualité. Il coordonne le réseau de 154 espaces vie affective, relationnelle et sexuelle (EVARS) qui effectuent des séances d’éducation à la vie affective, relationnelle et sexuelle en milieu scolaire (touchant environ 230 000 élèves et étudiants en 2023), ainsi que des expérimentations en milieu scolaire favorisant la santé sexuelle et menstruelle ;
 
 <!-- p. 131 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 131 -->
 
 - Des projets et initiatives portant sur la déconstruction des stéréotypes sexistes et la valorisation de rôles modèles : des concours éducatifs comme #ZéroCliché (CLEMI), « Buzzons contre le sexisme » (Matilda), des dispositifs éducatifs de Femmes et cinéma ou des plateformes numériques pédagogiques comme Genrimages (Centre audiovisuel Simone de Beauvoir) ;
 
@@ -3375,7 +3260,6 @@ Les contrats de ville s’inscrivent dans une démarche intégrée, faisant de l
 Les crédits d’intervention du programme 137 ont un effet levier d’autant plus important qu’ils permettent d’engager des acteurs et des financements non seulement nationaux mais aussi européens, régionaux, départementaux et locaux, dans une dynamique d’action pour l’égalité réelle. Ils constituent un outil indispensable au service de la politique des droits des femmes et de l’égalité entre les femmes et les hommes.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### PROGRAMME P304 – Inclusion sociale et protection des personnes
 
@@ -3408,7 +3292,6 @@ La politique de la ville visant à restaurer l’égalité républicaine dans le
 - Le soutien financier des associations du secteur de l’aide alimentaire Cette dernière se matérialise par la distribution gratuite de denrées au travers des banques alimentaires et des distributions de repas ainsi que la mise en place d’épiceries solidaires permettant à un public en grande difficulté économique de réaliser ses achats pour un coût financier modique. L’Union européenne est également partie prenante de la lutte contre la précarité alimentaire à travers le Fonds européen d’aide aux plus démunis (FEAD) qui est intégré pour la période 2022-2027 au sein du Fonds social européen Plus (FSE+). Dans le contexte économique inflationniste de l’année 2023, 40 M€ supplémentaires ont été délégués fin 2023 et reportés sur 2024 pour soutenir l’action de ces associations.
 
 <!-- p. 133 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 133 -->
 
 - Le programme « Mieux manger pour tous » (PMMPT), initié en 2023
 
@@ -3431,7 +3314,6 @@ A ce titre, mérité d’être souligné le déploiement du plan des 1000 premie
 Des crédits d’intervention sont également mobilisés pour venir en appui aux associations nationales intervenant dans le domaine de l’enfance et de la jeunesse, en particulier les plus fragiles : aide au départ en vacances, maintien des liens entre enfants et parents lorsqu’un des parents est détenu, lutte contre la maltraitance, information sur la contraception et prévention des grossesses adolescentes, maintien du lien entre parents et enfants après la séparation du couple parental, prévention des dangers liées aux technologies d’information et de communication, etc.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le cadre de la mise en œuvre des mesures de la stratégie de prévention et de protection de l’enfance, une contractualisation tripartite entre l’État, les ARS et les départements est mises en œuvre localement après l’élaboration d’un diagnostic territorial partagé. Cette contractualisation se décline selon les 3 axes d’intervention (protection maternelle et infantile, protection de l’enfance, prise en charge des enfants protégés en situation de handicap) avec le financement d’un plan d’action sur la durée de la contractualisation associant des co-financements de l’État, notamment du programme 304.
 
@@ -3456,7 +3338,6 @@ L’État est engagé à hauteur de 17 M€ par an. En parallèle, le « Pacte p
 Depuis le printemps 2024 le dispositif Pass colo permet par ailleurs de rendre plus accessibles les départs en colonies de vacances des enfants de 11 ans, âge charnière de l’entrée au collège, grâce à une aide financière allant de 200 € à 350 €, avec un objectif de 120 000 enfants en année pleine d’ici 2027. Près de16 000 enfants sont déjà partis en colonies de vacances grâce au Pass colo dont 62 %, pour la première fois.
 
 <!-- p. 135 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 135 -->
 
 Enfin, depuis 2023, 39 territoires mettent en œuvre sur 3 ans l’expérimentation « Territoires zéro non-recours » (TZNR) pour lutter contre le non-recours et faciliter l’accès aux droits sociaux en mobilisant une pluralité d’acteurs (collectivités, associations, caisses de sécurité sociale, bailleurs sociaux…). Parmi eux, 17 des 39 collectivités territoriales impliquées testent notamment des nouvelles modalités d’actions partenariales sur leurs QPV, développant le repérage des non-recourant aux droits sociaux, l’aller-vers, des nouvelles modalités d’organisation. Les collectivités travaillent aussi à mieux associer les habitants sur l’accès aux droits, que ce soit avec des habitants-relais (qui aident les personnes à trouver l’information) et par la participation des habitants à la construction des actions sur leurs territoires (dont des QPV). Cette expérimentation est évaluée par un comité scientifique qui produira un premier rapport en 2026, qui doit permettre d’évaluer les actions les plus pertinentes et de formuler des préconisations sur les suites pouvant en être tirées par les différents acteurs pour favoriser un meilleur accès de tous à ces droits.
 
@@ -3484,7 +3365,6 @@ LFI 2025 et PLF 2026 : les moyens consacrés en 2025 et 2026 aux politiques en f
 # AXE 4 : Soutenir l'entrepreneuriat et favoriser le développement économique
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Présentation
 
@@ -3503,7 +3383,6 @@ Au-delà de la mobilisation de l’ensemble des dispositifs portés par la missi
 Les contrats aidés visent à faciliter l’accès à l’emploi des personnes rencontrant des difficultés professionnelles ou sociales. Depuis 2018, ils prennent principalement la forme du parcours emploi compétences (PEC - contrat d’accompagnement dans l’emploi CAE) dans le secteur non marchand ou du contrat unique d’insertion (contrat initiative emploi CIE) dans le secteur marchand. La circulaire du 4 avril 2025 relative au Fonds d’inclusion dans l’emploi (FIE) en faveur des personnes les plus éloignées du marché du travail (parcours emploi compétences, contrats initiative emploi, insertion par l’activité économique, entreprises adaptées, groupements d’employeurs pour l’insertion et la qualification) recentre le dispositif à destination des publics les plus éloignés du marché du travail et invite à une territorialisation plus forte du fonds d’inclusion dans l’emploi.
 
 <!-- p. 139 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 139 -->
 
 Initialement déployés à des fins expérimentales entre le 1er avril 2018 et le 31 décembre 2019, les emplois francs ont été généralisés à l’ensemble des quartiers prioritaires de la politique de la ville depuis le 1er janvier 2020 par le décret n° 2019-1471 du 26 décembre 2019 portant généralisation des emplois francs et création d’une expérimentation à La Réunion, modifiant le décret n° 2018-230 du 30 mars 2018 relatif à l’expérimentation d’emplois francs. La DARES(DARES Analyses n° 52 du 25 septembre 2023) a estimé à :
 
@@ -3522,7 +3401,6 @@ Pour rappel, le réseau des missions locales est composé de 426 missions locale
 Les missions locales sont chargées de l’accompagnement global des jeunes pour leur insertion sociale et professionnelle. Elles assurent des fonctions d’accueil, d’information et d’accès aux droits ainsi que, dans les conditions prévues par la loi pour le plein emploi, des fonctions d’orientation vers la formation professionnelle ou vers un emploi. Elles ont également la charge du contrôle du respect de l’obligation de formation. Les missions locales déploient une gamme d’outils diversifiés et adaptés à la situation du jeune telle qu’elle a été préalablement évaluée par les conseillers (besoins de formations, apprentissage, E2C, EPIDE…). Elles mobilisent en outre des dispositifs d’accompagnement qui leur sont propres et adaptés à la situation et aux besoins du jeune tels que l’accompagnement des jeunes en contrat d’engagement jeune (CEJ) et en parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA). A cela s’ajoute le nouveau parcours d’appui et d’orientation (PAO) qui cible les jeunes non-demandeurs d’emploi. Le PACEA constitue l’un des cadres contractuels de l’accompagnement vers l’emploi des jeunes de 16 à 25 ans, mis en œuvre par les missions locales. Il s’agit d’un parcours souple, composé de phases d’accompagnement pouvant varier dans leur durée et leur intensité, dans la limite de 24 mois d’accompagnement consécutifs au total. Un jeune accompagné dans ce cadre peut se voir accorder, en fonction de sa situation, de ses ressources et de ses besoins pendant le parcours, le bénéfice d’une allocation ponctuelle pour répondre à des besoins en lien avec son insertion professionnelle. En 2025, 17 % des jeunes en PACEA sont issus des QPV. Les missions locales mobilisent également un parcours d’accompagnement intensif : le contrat d’engagement jeune (CEJ). Le CEJ s’adresse aux jeunes âgés de 16 à 25 ans révolus ou 29 ans révolus lorsqu’ils disposent d’une reconnaissance de la qualité de travailleurs handicapés qui ne sont ni étudiants, ni en formation, ni en emploi durable, et qui sont prêts à s’engager dans un accompagnement intensif. Il se caractérise par un accompagnement d’au moins 15 à 20 heures par semaine, incluant des activités individuelles, collectives et des activités en autonomie visant à l’insertion professionnelle du jeune mais également à lever l’ensemble des freins préalablement identifiés à son insertion. L’objectif d’entrées en CEJ via les missions locales est fixé à 188 840 pour l’année 2026, à comparer à une cible de 80 000 entrées sur le périmètre de France Travail.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Dans le cadre de cet accompagnement, le jeune peut être orienté vers des solutions structurantes portées par d’autres organismes susceptibles de contribuer à son accompagnement social et professionnel, comme les écoles de la deuxième chance (E2C), l’Établissement pour l’insertion dans l’emploi (EPIDE), le Service militaire adapté, ou le Service Militaire Volontaire ou vers des formations, qu’elles soient qualifiantes, certifiantes, ou diplômantes. Le jeune peut également effectuer dans le cadre du contrat d’engagement jeune des missions d’utilité sociale comme le service civique ou des périodes d’emploi aidé. Afin de sécuriser le parcours des jeunes les plus en difficulté, une allocation peut leur être versée. L’éligibilité à l’allocation et son montant dépendent de la situation fiscale du jeune, de son âge et des ressources qu’il a pu percevoir le mois précédent. En 2024, parmi les entrants en CEJ suivis en mission locale, 20,6 % résident en QPV.
 
@@ -3537,7 +3415,6 @@ Les missions locales ont également la charge du contrôle du respect de l’obl
 Les jeunes issus des QPV peuvent également bénéficier d’autres dispositifs tels que l’EPIDE et les E2C. L’Établissement pour l’insertion dans l’emploi (EPIDE) met en œuvre son accompagnement des jeunes éloignés de l’emploi âgés de 17 à 25 ans (4 193 jeunes admis en 2024, représentant un taux d’occupation de 89 %). Depuis 2021, des efforts ont été déployés pour renforcer le recrutement des jeunes issus des quartiers prioritaires de la politique de la ville (QPV). Grâce à une stratégie d’aller-vers et un renforcement de la coopération de l’EPIDE avec les acteurs de la politique de la ville, la part des jeunes issus de QPV parmi les volontaires à l’insertion (VI) est passée de 29,3 % à 35,4 % entre 2021 et 2024. Le COP 2025-2027, signé en juin dernier, prévoit que l’EPIDE poursuive ses projets de développement de nouveaux centres et vise à augmenter la part des jeunes résidant en QPV accueillis au sein de ces centres.
 
 <!-- p. 141 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 141 -->
 
 Enfin, les Écoles de la 2e Chance (E2C) poursuivent leur accompagnement des jeunes âgés de 16 à 25 ans les plus éloignés de l’emploi. En 2024, le nombre de jeunes accueillis a légèrement progressé par rapport à 2023 (17 165 contre 16 789) au sein des 152 lieux d’activité permanents. La formation professionnelle en alternance facilite également l’insertion dans l’emploi des jeunes, mais aussi des demandeurs d’emploi éloignés du marché du travail et génère un double effet de proximité : entre l’alternant et l’entreprise et entre la spécialité de formation et le métier.
 
@@ -3550,7 +3427,6 @@ Si l’apprentissage s’est fortement développé dans l’enseignement supéri
 L’alternance est une voie de formation qui offre un avantage significatif pour les jeunes résidant dans les quartiers prioritaires de la politique de la ville. Confronté à un taux de chômage deux fois supérieur aux autres jeunes, ceux-ci parviennent à s’insérer plus rapidement et plus durablement dans l’emploi à l’issu de leur parcours. C’est la raison pour laquelle le développement de l’accès à l’apprentissage dans les quartiers prioritaires de la ville est suivi et qu’un objectif de 80 000 jeunes apprentis issus des QPV par an d’ici 2027 a été fixé dans le cadre du comité interministériel à la ville. La part d’apprentis résidant en QPV a ainsi évolué de +1 point entre 2019 et 2023 pour atteindre 7,4 % des entrées en apprentissage (soit plus de 63 000 contrats). Par ailleurs, 11,5 % des contrats de professionnalisation conclus en 2023 concernaient des résidents des quartiers prioritaires de la politique de la ville soit près de 13 000 contrats portant ainsi le nombre de contrats d’alternance conclus dans les QPV à plus de 76 000 en 2023.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Objectifs concourant à la politique transversale de cet axe
 
@@ -3601,7 +3477,6 @@ L’indicateur 1.2 « taux d’accès à l’emploi de tous les publics » est l
 La cible 2025 tire les conséquences des orientations données à France travail, notamment par le renforcement de l’accompagnement intensif. Elle s’inscrit dans la trajectoire définie par le COSUI de la convention tripartite et prend acte d’une dégradation de la conjoncture économique.
 
 <!-- p. 143 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 143 -->
 
 ### OBJECTIF P102-903 Mobiliser au mieux les outils d'insertion professionnelle au bénéfice des personnes les plus éloignées du marché du travail-
 
@@ -3635,7 +3510,6 @@ Les cibles de 2024 à 2028 sont réajustées en cohérence avec les résultats o
 Les nouvelles cibles sont donc construites sur la base du résultat précédent et d’une ambition de progression des indicateurs de sortie en emploi et en emploi durable. Le maintien des exigences relatives au socle qualitatif des PEC – systématisation de l’entretien tripartite d’entrée, livret dématérialisé, entretien de sortie pour éviter toute sortie sans solution, mobilisation systématique de l’offre de service de France Travail pour les sortants de PEC en fonction de leurs besoins – a vocation à faire progresser le taux d’insertion professionnelle des sortants de PEC, relativement au profil des personnes traitées. Toutefois, il est à noter que la réduction du nombre de contrats pourra à la fois permettre de cibler ceux-ci sur les publics les plus éloignés du marché du travail, et une plus grande sélectivité des employeurs par les prescripteurs, ces deux effets étant susceptibles de jouer en sens inverses sur les taux d’insertion dans l’emploi observés. La circulaire de 2026 relative au fonds d’inclusion dans l’emploi pourra porter ces orientations.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ### INDICATEUR P102-903-14814
 
@@ -3685,7 +3559,6 @@ S’agissant du contrat d’engagement jeune et du PACEA, aucune cible n’est d
 La fixation de cibles nécessite au préalable un certain recul, dans un contexte de mise en œuvre de la réforme pour le plein emploi, et de profonde rénovation des étapes d’inscription, d’orientation et d’accompagnement des demandeurs d’emploi.
 
 <!-- p. 145 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 145 -->
 
 ## Programmes concourant à la politique transversale de cet axe
 
@@ -3716,7 +3589,6 @@ Le Contrat d’objectifs et de performance (COP) 2025-2027, signé le 30 juin 20
 - Accueillir 40 % de jeunes issus des QPV et renforcer la couverture territoriale de l’EPIDE dans les quartiers de la politique de la ville :
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Création d’un centre EPIDE de 150 places à Neuilly-sur-Marne (Seine-Saint-Denis) dans le cadre du PIC ;
 
@@ -3749,7 +3621,6 @@ Le programme 102 soutient une offre de services adaptée aux besoins des demande
 Un des principaux enjeux de l’année 2026 sera la poursuite de la mise en œuvre opérationnelle de la loi pour le plein emploi, en particulier l’accompagnement rénové des demandeurs d’emploi, dont les allocataires du RSA, pour un retour plus rapide vers l’emploi, et le renforcement de l’offre de services aux employeurs. Par ailleurs, l’opérateur France Travail poursuivra sa transformation en assurant ses nouvelles missions pour le compte commun du réseau pour l’emploi, notamment un appui à la gouvernance du réseau et maîtrise d’œuvre des objets du patrimoine commun (mise à disposition d’outils SI, orientation des demandeurs d’emploi, …).
 
 <!-- p. 147 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 147 -->
 
 - Amélioration des dispositifs en faveur de l’emploi des personnes les plus éloignées du marché du travail
 
@@ -3772,7 +3643,6 @@ En 2026, le ministère poursuivra les travaux engagés dans le cadre de la pére
 Les entreprises adaptées (EA) et les entreprises adaptées de travail temporaire (EATT) sont appelées, en lien avec les autres employeurs de leur territoire et les autres acteurs du réseau pour l’emploi, à poursuivre la professionnalisation de leur organisation en vue de mobiliser de manière optimale d’une part les moyens financiers alloués par les services de l’État et d’autre part des outils dont elles disposent (PMSMP, mise à disposition, CDD tremplin, contrat de mission, priorité de réembauche…) pour préparer et former les travailleurs handicapés qu’elles accompagnent à des embauches durables en lien avec les entreprises classiques du territoire. Elles sont invitées à s’inscrire dans des logiques de filière pour contribuer à consolider leur modèle économique et organisationnel.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Les apprentissages organisationnels en matière d’accompagnement renforcé et de médiation auprès des employeurs doivent à terme, permettre aux EA et EATT de faire cohabiter cycle long (parcours « socle » en CDI) et cycle court (dispositif de transition). De la même façon que pour l’IAE, l’amélioration de la qualité de l’accompagnement pendant le parcours d’insertion et la sécurisation de la transition vers les autres employeurs constituent des axes stratégiques d’action.
 
@@ -3789,7 +3659,6 @@ Contrat d’engagement Jeune (CEJ) et Parcours contractualisé d’accompagnemen
 - Le contrat d’engagement jeune (CEJ), mis en œuvre par les missions locales et France Travail, s’adresse aux jeunes âgés de 16 à 25 ans révolus, ou 29 ans révolus lorsqu’ils disposent d’une reconnaissance de la qualité de travailleurs handicapés, qui ne sont ni étudiants, ni en formation, ni en emploi durable et souhaitent s’engager au sein d’un parcours d’accompagnement intensif exigeant. Il se caractérise par un accompagnement d’au moins 15 à 20 heures par semaine incluant des activités individuelles, collectives et des activités en autonomie visant à l’insertion professionnelle du jeune mais également à lever l’ensemble des freins préalablement identifiés à son insertion. Depuis le 1er janvier 2025, le CEJ constitue l’une des modalités du contrat d’engagement prévu dans le cadre de la loi pour le plein emploi, et l’inscription comme demandeur d’emploi est désormais un préalable à l’entrée en CEJ. L’amélioration de la qualité du parcours en CEJ et notamment la systématisation des expériences en entreprise dans les premiers mois du CEJ seront les priorités stratégiques de l’année 2026 ;
 
 <!-- p. 149 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 149 -->
 
 - Les missions locales poursuivront la mise en œuvre du parcours contractualisé d’accompagnement vers l’emploi et l’autonomie (PACEA), au titre duquel une allocation peut être attribuée pour répondre à un besoin ponctuel dans le cadre du parcours d’insertion. Comme le CEJ, le PACEA est devenu l’une des modalités du contrat d’engagement dont peuvent bénéficier les jeunes demandeurs d’emploi.
 
@@ -3815,7 +3684,6 @@ Contrat d’engagement Jeune (CEJ) et Parcours contractualisé d’accompagnemen
 Le programme 103 vise à accompagner les actifs et les entreprises dans leurs phases de transition et leur montée en compétence, à accompagner des territoires affectés par des mutations économiques ou des restructurations d’entreprises et à stimuler l’emploi et la compétitivité. Il vise également à financer les opérateurs nationaux de la formation professionnelle et assure par le financement de l’apprentissage, le développement des compétences des jeunes. Contribution du programme à la politique transversale de la ville
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Par ses actions sur le volet de la formation professionnelle par l’alternance, le programme 103 contribue à la politique en faveur de la ville.
 
@@ -3842,7 +3710,6 @@ L’action 12 « Allocations et aides en faveur des personnes handicapées » du
 Le travail en milieu protégé constitue l’une des composantes de l’offre pour contribuer à l’emploi des personnes en situation de handicap qui fait partie des priorités du Gouvernement. Ainsi, parmi les différentes politiques publiques conduites à cet effet, il y a notamment la possibilité pour certaines personnes handicapées, au nombre d’environ 120 000 aujourd’hui, d’exercer des activités professionnelles au sein des 1 500 ESAT, tout en bénéficiant d’un accompagnement médico-social et professionnel.
 
 <!-- p. 151 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 151 -->
 
 Cette catégorie d’établissements médico-sociaux accueille, sur orientation de la commission des droits et de l’autonomie des personnes handicapées (CDAPH), des adultes handicapés ayant une capacité de travail inférieure au tiers de la capacité normale. La CDAPH peut également orienter vers les établissements et services d’aide par le travail des personnes handicapées dont la capacité de travail est supérieure ou égale au tiers de la capacité normale lorsque leur besoin d’un ou de plusieurs soutiens médicaux, éducatifs, sociaux, psychologiques le justifie. Un plan ESAT coconstruit en 2021 avec les représentants du secteur vise à moderniser l’offre de prestations et d’activités des ESAT et à renforcer les droits des travailleurs pour les faire converger vers ceux des salariés. Deux mesures phares du plan ESAT inscrites dans l’article 136 de la loi n° 2022 - 217 du 21 février 2022 relative à la différenciation, la décentralisation, la déconcentration et portant diverses mesures de simplification de l’action publique visent à :
 
@@ -3867,7 +3734,6 @@ En conséquence, les crédits destinés à ce dispositif ne seront plus portés 
 # Annexes
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Fonds Européens - la programmation 2021-2027
 
@@ -3882,7 +3748,6 @@ Toutefois, les régions françaises envisagent de mobiliser en moyenne 13 % de l
 Certaines actions cibleront directement les QPV et feront l’objet d’un suivi dédié au niveau national par la DGEFP, autorité de gestion du programme national FSE + concerné par les mesures citées, afin de rendre compte des efforts fournis en leur direction.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Contribution de l'Agence nationale de la cohésion des territoires (ANCT) à la politique de la ville
 
@@ -3905,7 +3770,6 @@ Le rôle de l’agence est d’accompagner les collectivités dans leurs projets
 - les cités éducatives, programme national d’appui aux dynamiques locales de coopération éducative, afin d’intensifier les prises en charges éducatives des enfants et des jeunes, de la naissance à l’insertion professionnelle, avant, pendant, autour et après le cadre scolaire. L’année 2025 a été marquée par la labellisation de 40 nouvelles cités éducatives, portant le nombre à 250 sur l’ensemble du territoire. Depuis 2019, le ministère de la Ville a mobilisé plus 350 millions d’euros pour donner aux Cités éducatives les moyens d’agir, aux côtés du ministère de l’Éducation nationale. Le programme des cités éducatives bénéficie à 261 communes et 600 quartiers prioritaires de la politique de la Ville.
 
 <!-- p. 157 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 157 -->
 
 2) L’ANCT œuvre au renforcement de l’insertion professionnelle des habitants des QPV et vise à promouvoir le développement économique de ces territoires. Les actions conduites par l’agence visent plus spécifiquement à renforcer l’offre d’accompagnement globale des demandeurs d’emploi des QPV en s’attachant à faciliter l’accès de ces derniers aux dispositifs de droit commun ainsi qu’à rapprocher les habitants du tissu entrepreneurial local. Elles appuient les acteurs du service public de l’emploi, les réseaux d’entreprises engagées ainsi que des structures propres à la politique de la ville tels les bailleurs sociaux ou les associations de proximité afin de renforcer l’identification, la remobilisation et l’insertion professionnelle durable des demandeurs d’emplois et salariés précaires des QPV. Parmi les dispositifs déployés, peuvent être mentionnés :
 
@@ -3926,7 +3790,6 @@ Ainsi au sein des instances de validation des projets de l’ANRU, l’ANCT veil
 - le processus de relogement, en veillant à la qualité du relogement des ménages concernés au travers d’objectifs qualitatif fixés localement ;
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - la stratégie scolaire, par l’évolution du bâti, l’adaptation de la carte scolaire, la définition d’un label « cité éducative » ;
 
@@ -3959,7 +3822,6 @@ L’ANCT concourt à l’accès aux droits et à la lutte contre les discriminat
 - Prévention et lutte contre les préjugés et les stéréotypes : appui méthodologique, échanges de pratiques (séminaires, colloques), information en direction des acteurs et des publics. Dans le champ de l’accès à la santé et aux soins, l’ANCT travaille aux côtés du ministère de la santé au maintien et au développement de l’offre de soins dans les QPV identifiés zones de sous-densité médicale.
 
 <!-- p. 159 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 159 -->
 
 Pilotée par le Ministère de la santé, L’expérimentation « Structure d’Exercice Coordonné Participative  » a pour objectifs de soutenir les centres de santé participatifs ainsi que les projets de création de centres de santé communautaire dans les QPV et d’inciter à la mise en réseau des structures. 26 centres et maisons de santé participatifs situés dans ou à proximité d’un QPV étaient recensés et labélisés en 2024. Un objectif de 60 structures labélisées à horizon 2027 a été fixé lors du CIV du 27 octobre 2023. Outre la contribution de l’ANCT à l’élaboration du modèle économique, l’ANCT soutient le réseau des centres de santé participatif dans le cadre du partenariat national. En complément, l’ANCT soutient les démarches territoriales de santé qui contribuent localement à la promotion de la santé, physique et mentale. L’ANCT pilote plusieurs dispositifs ayant vocation à soutenir l’accès à la mobilité, la découverte et les vacances des habitants des QPV.
 
@@ -3982,7 +3844,6 @@ Pilotée par le Ministère de la santé, L’expérimentation « Structure d’E
 Elle apporte ainsi son soutien à l’ensemble des partenaires et acteurs engagés dans sa mise en œuvre : collectivités territoriales et leurs groupements ; associations nationales « têtes de réseaux » ; professionnels spécialisés, tant au niveau national qu’à l’échelle locale.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Au travers des crédits qu’elle mobilise, les objectifs sont :
 
@@ -4009,7 +3870,6 @@ L’outil SIGVILLE, qui permet d’accéder aux adresses situées en QPV, a ét�
 - Appuyer l’ingénierie territoriale dédiée à la co-instruction et au financement des projets à destination des QPV ;
 
 <!-- p. 161 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 161 -->
 
 - Optimiser et outiller le processus de subventionnement de la politique de la ville, simplifier les démarches d’instruction des 54 000 demandes de subvention et 38 000 comptes-rendus financiers déposées annuellement et accélérer les délais de paiement des 13 000 porteurs de projets soutenus ;
 
@@ -4032,7 +3892,6 @@ Par ailleurs, la mission accompagne le secteur de la médiation sociale avec l�
 9) L’ANCT assure enfin le secrétariat permanent de l’Observatoire national de la politique de la ville, créé par la loi précitée du 21 février 2014 pour analyser la situation et les trajectoires des résidents de ces quartiers, mesurer l’évolution des inégalités et des écarts de développement au sein des unités urbaines, contribuer, de manière indépendante, à l’évaluation de la mise en œuvre des politiques en faveur de ces quartiers prioritaires et évaluer les progrès en matière de participation des habitants aux instances décisionnelles de la politique de la ville. L’ONPV édite chaque année un rapport. Son programme de travail 2024 prévoit une analyse des quartiers sortants de la politique de la ville en 2024, ainsi qu’une typologie des nouveaux quartiers prioritaires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Annexe au projet de loi de finances : Document de politique transversale -->
 
 En 2023 et 2024, l’ANCT a participé, aux côtés de nombreux partenaires, aux travaux d’évaluation du programme national de rénovation urbaine piloté par l’ANRU.
 
@@ -4041,7 +3900,6 @@ En 2023 et 2024, l’ANCT a participé, aux côtés de nombreux partenaires, aux
 [2] https ://anct.gouv.fr/ressources/publication-quartiers-2030-vos-projets-pour-les-quartiers
 
 <!-- p. 163 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 163 -->
 
 ## Suivi des mesures du comité interministériel des villes
 
@@ -4062,7 +3920,6 @@ L’instruction du 9 novembre 2023 a précisé les conditions de renouvellement 
 Le déploiement national du label, dans l’hexagone et en Outre-mer, fait apparaître une plus forte représentation régionale en Île-de-France (24 % des Cités éducatives) et dans les Hauts-de-France (15 %). Au niveau départemental, le Nord est le territoire le plus doté avec 15 Cités éducatives, suivi de la Seine-Saint-Denis avec 12 Cités. Toutes les régions comptent au moins une Cité éducative ; 27 départements ne sont pas couverts.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Le CIV du 6 juin 2025 a annoncé la labellisation de 40 nouvelles Cités éducatives en 2025.
 
@@ -4081,7 +3938,6 @@ Lors de la rentrée scolaire de 2023, 75 % des classes de grande section de l’
 Les ministres de la Culture et de la Cohésion des territoires ont encouragé le déploiement de 200 « Micro-folies » dès 2018 dans les territoires culturels prioritaires dont les QPV. Il s’agit de répondre aux disparités territoriales en termes d’équipements culturels publics et de consolider le lien social dans les quartiers par la mise en place de tiers lieux, appropriables par les habitants. Au 31 décembre 2024, sur les 517 Micro-Folies ouvertes, 203 l’étaient dans des communes intégrant au moins un QPV. Augmenter le nombre de jeunes apprentis issus des QPV et améliorer leur accompagnement. L’objectif est d’atteindre la cible de 80 000 jeunes apprentis issus des QPV par an d’ici 2027 (mesures des CIV 2023 et 2025) et 8 000 jeunes issus des QPV ayant bénéficié d’une Prépa-apprentissage jusqu’en 2027 (mesure du CIV 2023).
 
 <!-- p. 165 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 165 -->
 
 En 2022, 63 500 jeunes sont entrés en apprentissage dont 7 % de jeunes issus de QPV. En 2025, 87 % de jeunes bénéficiaires d’un apprentissage étaient issus d’un quartier prioritaire, soit 70 000 jeunes. La cible à atteindre est de 80 000 apprentis issus de QPV par an d’ici 2027.
 
@@ -4106,7 +3962,6 @@ Le CIV du 6 juin 2025 a annoncé une mesure visant à attribuer 9 M€ aux proje
 Doublement de la part du fonds vert investi dans les quartiers, avec un objectif de 15 % du fonds vert alloué à des projets au sein des quartiers (mesure du CIV 2023). Le doublement de la part du fonds vert investi dans les quartiers prévoit un objectif cible de 15 % des crédits en faveur des quartiers prioritaires. Le suivi des crédits bénéficiant aux QPV a été facilité en 2024 grâce à la mise en place d’un outil de suivi au niveau de chaque BOP En 2024, 14,31 % des crédits sont ciblés dans les QPV.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Annexe au projet de loi de finances : Document de politique transversale -->
 
 Intensifier la lutte contre le trafic de stupéfiants, par une approche de terrain pour démanteler les points de deal et par l’action en profondeur des services d’investigation judiciaire et des parquets qui s’attaquent aux réseaux criminels (mesure du CIV 2023).
 
@@ -4133,7 +3988,6 @@ Le lancement du programme « Entrepreneuriat Quartiers 2030 » s’articule auto
 Le CIV du 6 juin 2025 a annoncé accélérer la création d’entreprises en particulier par les femmes.
 
 <!-- p. 167 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 167 -->
 
 Augmentation à 5 000 du nombre d’entreprises partenaires de la démarche « Les entreprises s’engagent » pour les quartiers  », soit 2 000 entreprises de plus (mesure du CIV 2023).
 
@@ -4148,7 +4002,6 @@ Le CIV du 27 octobre 2023 fixe une cible de 15 % de publics QPV accompagnés dan
 Le programme d’inclusion par le travail indépendant a accompagné 3 667 personnes résidantes en QPV (soit 18 % des 20 371 accompagnements) sur la période d’avril 2023 à mars 2024.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Annexe au projet de loi de finances : Document de politique transversale -->
 
 ## Allègements d'impôts et de cotisations sociales dans les zones franches urbaines - territoires entrepreneurs (ZFU-TE)
 
@@ -4173,7 +4026,6 @@ Par ailleurs, le dispositif des ZFU-TE devait initialement cesser de s’appliqu
 Pour les ZFU-TE, les régimes dérogatoires d’exonérations fiscales en vigueur tirent leur origine de la loi n° 96-987 du 14 novembre 1996 modifiée, relative à la mise en œuvre du pacte de relance pour la ville. Des changements importants ont été apportés par la seconde loi n° 2002-1576 du 30 décembre 2002 de finances rectificative pour 2002, qui a rouvert les 44 ZFU-TE dites de première génération pour les activités créées entre le 1er janvier 2002 et le 31 décembre 2007, ainsi que par la loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine, qui a créé 41 nouvelles ZFU-TE, dite « de deuxième génération ». Ce périmètre géographique a été étendu par la loi pour l’égalité des chances du 31 mars 2006, qui a créé, dans le cadre des mesures d’urgence prises par le Gouvernement, 15 nouvelles ZFU-TE. Cette loi a également prolongé jusqu’au 31 décembre 2011 la durée des 85 zones franches déjà existantes, tout en unifiant à l’article 44 octies A du code général des impôts (CGI) le régime fiscal applicable, sous certaines conditions, aux entreprises qui exercent leur activité dans ces zones. La loi n° 2007-290 du 5 mars 2007, instituant le droit au logement opposable et portant diverses mesures en faveur de la cohésion sociale, a étendu le bénéfice de ce nouveau régime fiscal aux entreprises et établissements existant au 1er janvier 2007 dans les parties des communes incluses dans les extensions des ZFU-
 
 <!-- p. 169 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 169 -->
 
 TE dites de première et deuxième générations, résultant des modifications des limites de ces zones intervenues en 2007.
 
@@ -4206,7 +4058,6 @@ Du 1er janvier 2016 au 31 décembre 2023, les créations n’ouvraient droit à 
 À l’issue de cette période, les entreprises bénéficient ensuite d’un abattement dégressif pendant trois à neuf ans, selon que l’entreprise emploie plus ou moins de cinq salariés :
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - les entreprises de cinq salariés et plus bénéficient d’une exonération à taux dégressif pendant trois années supplémentaires (60 %, 40 %, 20 %) ;
 
@@ -4239,7 +4090,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 - le calcul du montant des aides en matière de fiscalité directe des entreprises a été effectué comme suit : le montant de l’IS a été reconstitué en appliquant aux bases exonérées les taux d’imposition applicables aux exercices clos en 2023 pour l’impact budgétaire 2024, dans la limite de 50 000 € pour les entreprises relevant d’une ZFU-TE (article 44 octies A du CGI). Pour les entreprises relevant de l’impôt sur le revenu (IR), le coût de l’exonération a été calculé en appliquant aux bénéfices exonérés le taux marginal moyen d’imposition calculé à partir des données 2023 : il était de 14,99 % pour les bénéfices industriels et commerciaux et de 24,29 % pour les bénéfices non commerciaux. Le montant global des exonérations d’impôts directs et indirects en 2024 est de 110 M€ :
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 171 -->
 
 - 107 M€ au titre de l’impôt sur les sociétés (IS) et de l’impôt sur le revenu ;
 
@@ -4307,15 +4157,12 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Annexe au projet de loi de finances : Document de politique transversale -->
 
 <!-- p. 171 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 171 -->
 
 [^107]: 107 M€ en 2024, 89 M€ en 2025 et 2026
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Annexe au projet de loi de finances : Document de politique transversale -->
 
 - Pour la CVAE [2] : Sur un total de 341 entreprises bénéficiaires représentant un coût de 0,05 M€, les principales activités concernées sont les suivantes :
 
@@ -4340,7 +4187,6 @@ Pour établir le coût pour l’État des exonérations dont bénéficient les e
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 173 -->
 
 #### 2. En matière d’IR (BIC - BNC) et IS au titre des exercices clos en 2023 (impact en 2024)
 
@@ -4379,7 +4225,6 @@ Elle est applicable, dans la mesure où certaines conditions sont remplies :
 Dans les ZFU-TE, les régimes dérogatoires d’exonérations sociales en vigueur tirent leur origine de la loi n° 96-987 du 14 novembre 1996 modifiée, relative à la mise en œuvre du pacte de relance pour la ville, Des changements importants ont été apportés par la loi n° 2002-1576 de finances rectificative pour 2002, qui a rouvert les 44 ZFU-TE dites de première génération pour une durée de cinq ans et par la loi n° 2003-710 du 1er août 2003 d’orientation et de programmation pour la ville et la rénovation urbaine qui a créé 41 nouvelles zones franches urbaines et ouvert l’exonération aux associations, qu’elles appartiennent ou non au secteur marchand,
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Annexe au projet de loi de finances : Document de politique transversale -->
 
 La loi de finances rectificative pour 2002 a renforcé, pour les créations et implantations faites à compter du 1er janvier 2002 dans l’ensemble des ZFU-TE la clause d’embauche locale (qui oblige les employeurs s’installant en ZFU-TE, après deux embauches ouvrant droit à l’exonération, à embaucher ou à employer au moins un tiers de salariés parmi les résidents des ZFU-TE ou des QPV des agglomérations concernées, pour continuer à bénéficier du droit à exonération),
 
@@ -4408,7 +4253,6 @@ Exonération de cotisations sociales patronales d’assurances sociales (maladie
 - l’exonération s’applique aux salariés dont l’emploi entraîne l’obligation d’assurance contre le risque de privation d’emploi en CDI ou CDD conclu pour une durée d’au moins 12 mois, dans la limite de 50 emplois exonérés présents à la date de création ou d’implantation de l’entreprise en ZFU-TE, transférés en ZFU-TE avant le 1er janvier 2015 (ZFU-TE 1997, 2004 et 2006) ou embauchés dans les cinq ans qui suivent la création ou l’implantation de l’entreprise dans la zone ;
 
 <!-- p. 175 -->
-<!-- entete-page: Annexe au projet de loi de finances : Document de politique transversale 175 -->
 
 - l’article 190 de la loi de finances pour 2009 prévoit que lorsque le niveau de salaire est supérieur à 1,4 SMIC, le montant de l’exonération est dégressif, jusqu’à s’annuler lorsque la rémunération est égale à un seuil de sortie (2,4 SMIC en 2009 ; 2,2 SMIC en 2010 ; 2 SMIC à compter du 1er janvier 2011),
 
@@ -4455,6 +4299,5 @@ Données non disponibles à la date d’élaboration du DPT,
 [^269]: 269 M€ en 2009, 172 M€ en 2010, 142 M€ en 2011, 129 M€ en 2012, 111 M€ en 2013,
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Annexe au projet de loi de finances : Document de politique transversale -->
 
 [1] À compter de 2021, la réforme des impôts de production a supprimé la composante régionale de la CVAE, Depuis le 1er janvier 2023, l’État est le seul affectataire de la CVAE et ce, jusqu’à sa suppression définitive en 2030, [2] Il est fait application des règles du secret statistique qui découlent de l’obligation de secret professionnel visée à l’article L,103 du Livre des Procédures Fiscales (LPF), Ces règles prévoient de ne pas communiquer une donnée agrégée dès lors qu’elle concerne moins de trois unités ou lorsqu’elle comprend un élément dominant qui représente plus de 85 % du montant agrégé, Les données sont alors remplacées par l’acronyme NC (non communicable),

@@ -86,7 +86,6 @@ La mission a connu des aléas de gestion d’un montant de + 21,5 M€ qui résu
 Par ailleurs, 17,5 M€ d’économies ont été constatées au cours de l’exercice 2023 dont la majorité relève du programme 169 (17,1 M€). Elles sont principalement dues aux 8,4 M€ de moindres dépenses relatives aux remboursements des majorations des rentes mutualistes du combattant, aux 3,5 M€ de moindres dépenses sur les dispositifs de soins médicaux gratuits, aux 1,8 M€ relevant de la politique de la mémoire et aux 1,1 M€ de dépenses associées et non consommés issus de la subvention pour charge de service public (SCSP) de l’Office national des anciens combattants et des victimes de guerre (ONAC-VG.)
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Enfin, 10,4 M€ ont été reportés de 2023 vers 2024. Ces reports correspondent à la fois la prise en charge de dossiers à fort enjeu relevant du dispositif de spoliations dont l’exécution n’a pas été possible en 2023 ainsi qu’à des fonds de concours « Contribution du FSE au financement du SMV » et « Contributions diverses et taxe d’apprentissage finançant le SMV » (8,2 M€ en CP). S’agissant des reports de crédits relatifs aux victimes de spoliation, il s’est avéré qu’en cours de gestion certains dossiers identifiés comme à fort enjeu financier avaient perdu cette qualité ou seraient examinés en 2024, notamment un dossier évalué à 9,6 M€ susceptible d’être recommandé par la CIVS en 2023 qui sera mis en œuvre en 2024.
 
@@ -129,7 +128,6 @@ Pour réaliser ses objectifs, la mission fait appel à trois opérateurs, l’Of
 La mission se caractérise aussi par le rattachement de cinq dispositifs de dépenses fiscales (exonération, déduction voire réduction fiscale et octroi d’une demie-part supplémentaire) dont le montant est évalué à 621 M€, ce qui représente, par comparaison, 31,9 % des ressources budgétaires.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission anciens combattants, mémoire et liens avec la nation
 
@@ -174,7 +172,6 @@ Plusieurs mesures nouvelles prévues par la LFI affectent le programme 169 en 20
 [^1]: 1 ATHOS est un dispositif de réhabilitation psycho-sociale mis en place en 2021 et dédié à l’accompagnement des militaires blessés psychiques en service Le militaire blessé qui séjourne dans une maison ATHOS bénéficie d'un environnement non-médicalisé et d’un programme combinant accompagnement psycho-social, projet de vie et reprise d’activités.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les mesures de lutte contre l’inflation ont eu des conséquences sur la hausse du point d’indice de la fonction publique de 3,5 % à compter du 1er juillet 2023 qui a affecté les dépenses de personnel des opérateurs de la mission. Par ailleurs, le décret n° 2022-1649 du 23 décembre 2022 modifiant les dispositions transitoires de fixation de la valeur du point de pension militaire d’invalidité a anticipé la prise en compte dès le 1er janvier 2023 (et non 2024 comme prévu initialement). Cette anticipation, dont le coût estimé de 38,1 M€ et qui n’avait pas été pris en compte dans le cadre de la programmation 2023, constitue également une mesure indirecte de lutte contre l’inflation.
 
@@ -238,7 +235,6 @@ Enfin, 10,4 M€ ont été reportés de 2023 vers 2024. Ces reports corresponden
 Sur l’ensemble de la mission, le niveau d’exécution est de 100,9 % dont 101,5 % pour le programme 169 et 89,7 % pour le programme 158, soit une exécution de 1 938,87 M€ en AE et 1 948,09 M€ en CP, niveau légèrement supérieur à 2022.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### de la LFI 2023 à l’exécution (en CP, en M€)
 
@@ -279,7 +275,6 @@ Si la soutenabilité de la mission semble assurée, l’exercice 2024 va connaî
 Enfin, les dépenses de l’opération stratégique « service militaire volontaire » de l’action 8 « Lien armées-jeunesse » sont couvertes à 75 % par des fonds de concours dont il conviendra de s’assurer de la pérennité afin que le financement des SMV perdure.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ### III - Analyse de l’évolution de la dépense et de ses composantes
 
@@ -322,7 +317,6 @@ Les dépenses de fonctionnement (titre 3), deuxième poste de crédits de la mis
 [^4]: 4 La CIVS est la commission chargée d’instruire le bien fondé des demandes d’indemnisation ou de restitution de biens en vue de les soumettre à la décision du Premier ministre. Placée sous l’autorité du SGG, elle est installée à Paris et elle dispose d’une antenne à Berlin.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 D’une manière générale, les subventions pour charges de service public versées aux trois opérateurs5 de la mission au cours de l’année 2023 demeurent structurellement prépondérantes et constituent 62 % des dépenses de fonctionnement.
 
@@ -347,7 +341,6 @@ ANALYSE DE L’EXÉCUTION BUDGÉTAIRE
 Source : Cour des comptes
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -430,7 +423,6 @@ Ce programme rassemble trois dispositifs d’indemnisation en faveur de victimes
 - les orphelins dont les parents ont été victimes de persécutions antisémites en vertu du décret n° 2000-657 du 13 juillet 2000 ;
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - les orphelins dont les parents ont été victimes d’actes de barbarie en vertu du décret n° 2004-751 du 27 juillet 2004.
 
@@ -481,7 +473,6 @@ L’impact de cette revalorisation du point de pension militaire d'invalidité (
 - la moindre exécution sur les majorations des rentes mutualistes (8,4 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Au cours de l’exercice 2023, le programme a bénéficié de ressources supplémentaires : des reports de dépenses de 2022 vers 2023 d’un montant de 11,4 M€ et des fonds de concours à hauteur de 9,5 M€.
 
@@ -542,7 +533,6 @@ Les principaux dispositifs financés par le programme 169 sont les suivants :
 - le volet relatif à la solidarité, qui finance les remboursements des majorations de rentes mutualistes du combattant (RMC), les subventions de charges pour service public de l’Office national des combattants et des victimes de guerre (ONAC-VG) et de l’Institution nationale des Invalides, l’action sociale de l’ONAC-VG ainsi que les subventions aux associations. Cette action porte 312 M€ de crédits budgétaires en LFI. L’exécution s’établit à 311 M€ du fait d’une sous-exécution sur le poste des remboursements de majorations de RMC ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - les actions en faveur des anciens membres des formations supplétives (harkis) et leurs familles : 100,9 M€ prévus en LFI. La dépense s’établit in fine à 100,2 M€, ce qui démontre une bonne prise en compte de ce nouveau dispositif ;
 
@@ -594,7 +584,6 @@ La DSNJ utilise depuis 2023 un nouveau modèle de comptabilité analytique afin 
 [^8]: 8 Voir chapitre 2, partie III consacrée aux dépenses dédiées aux jeunes de 15 à 25 ans p.37. 9 Le différentiel résultant d’une augmentation de 0,5 M€ sur les crédits SMV rattachés par voie de fonds de concours versés par des régions et également issus de la taxe d’apprentissage et d’une diminution de 0,6 M€ sur les crédits SMV rattachés par voie de fonds de concours versés par le fonds social européen. 10 L’écart de +4,3 M€ se rapporte aux dépenses sur le titre 3 sur le périmètre du BOP/crédits budgétaires entre l’UO DSNJ : +5,6 M€ (dont activité d’alimentation et de transports et la diminution de l’UO -1,3 M€ sur divers postes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### coûts de la journée défense citoyenne
 
@@ -645,7 +634,6 @@ de 5,4 M€ afin de renforcer les droits ouverts aux titulaires de PMI :
 Le « Plan Blessés » comporte également un volet dédié aux maisons ATHOS, dispositif de réhabilitation psychosociale pour l’accompagnement des militaires blessés psychiques. Il bénéficie de 2,06 M€ supplémentaires consacrés à l’ouverture des 5ème et 6ème maisons. Ces crédits viendront abonder la SCSP de l’ONAC-VG. Enfin, il comporte une mesure relative à l’assouplissement des conditions d’attribution de la majoration tierce personne dont bénéficient certains titulaires de PMI (0,62 M€).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 b) Les mesures nouvelles confortent le soutien en faveur des rapatriés pour 20 M€
 
@@ -706,7 +694,6 @@ Le programme 169 participe également aux dépenses de fonctionnement du SNU dan
 Le programme 169 supporte par ailleurs la mise en œuvre du plan Ambition Armées Jeunesse (AAJ). Lancé en 2021, le plan AAJ structure les dispositifs jeunesse en 4 phases, autour de la JDC. Hors JDC et JDM, plus de 82 000 jeunes ont été bénéficiaires d’un dispositif jeunesse en 2022. Le ministère des armées n’a pas été en mesure d’apporter des éléments chiffrés pour l’exercice 2023 s’agissant des bénéficiaires. Ce plan concerne principalement les dispositifs suivants : les classes de défenses, les rallyes citoyens, le pass culture et les volontaires de service civique ou encore le programme « Aux sports jeunes citoyens ». Le montant consacré à ce plan hors JDC et JDM est de 0,39 M€ en 2023.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Enfin, le programme 169 porte des crédits en faveur de la jeunesse dans le cadre de la politique de mémoire. Ces dépenses prennent la forme de subventions permettant de financer des projets mémoriels et d’enseignement de défense mis en œuvre par des établissements scolaires (expositions, visite de hauts lieux de mémoire, programmations culturelles, publications ou colloques) ainsi que par des associations ou collectivités territoriales. En 2023, 16 associations ou collectivités territoriales et 283 établissements scolaires ont bénéficié de subventions mémorielles pour un montant total de 0,58 M€.
 
@@ -744,7 +731,6 @@ Les dépenses fiscales qui concernent le programme 169 représentent 31,8 % du b
 Source : Cour des comptes
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t151 pages=38 -->
 - **Titre** : Tableau n° 8 :  les cinq dépenses fiscales rattachées à la mission Anciens combattants, mémoire et liens avec la Nation
@@ -805,7 +791,6 @@ La mise en œuvre des dispositifs de la mission « Anciens combattants, mémoire
 Pour 2023, le montant total des subventions pour charges de service public (SCSP) qui leur a été alloué s’élève à 74,55 M€, en légère hausse (+2,79 M€) par rapport à 2022.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Pour l’INI et le CNCCL, cette évolution correspond à la prise en compte de la revalorisation du point d’indice de la fonction publique de 3,5 %, portant l’augmentation de leur SCSP respectivement à hauteur de + 0,31 M€ et + 0,03 M€.
 
@@ -866,7 +851,6 @@ La trajectoire des effectifs de l’établissement est inscrite au COP 2022-2026
 Les prévisions d’effectifs de l’INI au 31 décembre 2023 s’élèvent à 388 ETPT sous plafond, soit 22 ETPT de moins par rapport au plafond d’emplois de la LFI 2023. L’écart s’explique par les difficultés récurrentes rencontrées par l’établissement pour le recrutement des personnels paramédicaux (personnel aide-soignant et infirmier). L’INI devra entreprendre une politique de ressources humaines ambitieuse pour renforcer son attractivité et la fidélisation de ses agents.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t151 pages=42 -->
 - **Titre** : Tableau n° 12 :  trajectoire des effectifs inscrits au COP 2022-2026 de l’INI

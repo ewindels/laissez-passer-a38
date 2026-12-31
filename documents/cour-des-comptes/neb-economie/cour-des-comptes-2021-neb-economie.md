@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Économie
 
@@ -51,7 +50,6 @@ Programme  367– Financement des opérations patrimoniales envisagées en 2021 
 Source des graphiques n°1 et 2 : Chorus et Cour des comptes. SCSP : subvention pour charge de service public, INPI : Institut national de la propriété intellectuelle, ANFr : Agence nationale des fréquences, FSN : Fonds pour la société numérique, FII : Fonds pour l’innovation et l’industrie.
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ÉCONOMIE 3 -->
 
 ## Synthèse
 
@@ -70,7 +68,6 @@ La mise en œuvre des mesures d’urgence et de relance ayant été transférée
 Les restrictions sanitaires ont par ailleurs ralenti l’exécution de certaines dépenses dont le volume financier n’est pas documenté, relatives notamment à la masse salariale de la DGCCRF, aux prestations du commissariat aux communications électroniques de défense (CCED) et aux frais de déplacement de l’Insee.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 Au niveau de la mission, le plafond d’emplois voté est respecté, avec un nombre d’ETPT inférieur de 130 ETPT au plafond d’emplois autorisé (10 749 contre 10 882 ETPT autorisés). Cette sous-exécution est principalement imputable à la DGCCRF (programme 134) dont le schéma d’emplois a été affecté par la crise. Par ailleurs, le plafond d’emplois de la DG Trésor a été légèrement rehaussé en gestion et la réforme des pôles « Entreprises, Emploi et Économie » des DIRECCTE est demeurée suspendue.
 
@@ -83,7 +80,6 @@ Le contexte particulier de crise n’a pas affecté de façon significative la t
 Hors mesures de périmètre, la masse salariale de la mission diminue de 4,5 M€ (-0,8 %) par rapport à 2020. L’évolution des effectifs poursuit sa trajectoire descendante en lien avec la baisse des effectifs de l’Insee (programme 220) conformément à son contrat d’objectifs.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ÉCONOMIE 5 -->
 
 ###### Une évolution marquée de certaines dépenses de la mission
 
@@ -102,14 +98,12 @@ Le coût des dépenses fiscales rattachées à la mission est six fois supérieu
 Seules 44 mesures sur 70 sont chiffrées dans le PLF 2022. Plusieurs mesures récurrentes, dont le coût cumulé était de 3,1 Md€ en 2020, ne sont chiffrées ni pour 2021, ni pour 2022 dans le projet annuel de performance
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 (PAP) de la mission. L’exonération d’IS concernant les sociétés créées entre 2007 et 2020 pour reprendre des entreprises ou des établissements industriels en difficulté est la seule dépense fiscale ayant fait l’objet d’une évaluation en 2021.
 
 Compte tenu de leur montant total, de leur diversité et de leur fragmentation, les dépenses fiscales de la mission Économie devraient faire l’objet d’un programme d’évaluation plus ambitieux, et voir leur présentation améliorée dans les documents budgétaires de la mission, en regroupant les dépenses fiscales en fonction des objectifs qu’elles poursuivent et présentant des estimations plus exhaustives.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ÉCONOMIE 7 -->
 
 # Recommandations
 
@@ -120,7 +114,6 @@ Compte tenu de leur montant total, de leur diversité et de leur fragmentation, 
 \3. Achever en 2022 le recensement des fonds sans personnalité juridique liés à la mission pour procéder à leur revue d’ensemble, et produire un suivi de leurs décaissements (recommandation reformulée), (direction du budget, responsables de programme).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -144,7 +137,6 @@ Compte tenu de leur montant total, de leur diversité et de leur fragmentation, 
 <!-- /sommaire -->
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ÉCONOMIE 9 -->
 
 ## Introduction
 
@@ -155,7 +147,6 @@ En LFI pour 2021, les crédits de la mission représentent 2,1 Md€ en AE et 2,
 Les dépenses budgétaires de la mission Économie atteignent 3,5 Md€ (CP) en 2021, en hausse de 19,9 % par rapport à 2020. Ce volume inclut les dépenses du nouveau programme 367 créé en LFR n°1 pour 2021 afin d’alimenter le compte d’affectation spéciale des participations financières de l’État (CAS PFE). Les dépenses liées à la crise se sont élevées à 70 M€. La mise en œuvre des mesures d’urgence et de relance ayant été transférée au sein de missions spécifiques en 2021, les dépenses supportées à ce titre par la mission Économie ont donc été limitées.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Chapitre I
 
@@ -186,7 +177,6 @@ Cette hausse est tirée par les programmes 134 – Développement des entreprise
 [^1]: 1 Amendement n° 1234 adopté par l'Assemblée nationale en nouvelle lecture.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ÉCONOMIE 11 -->
 
 La masse salariale enregistre pour sa part une baisse de 1,6 % qui affecte tous les programmes (885,8 M€ contre 900,1 M€).
 
@@ -203,7 +193,6 @@ La LFI pour 2021 prévoit également l’augmentation de la dotation budgétaire
 [^2]: 2 Référé n° S 2016-0336-1 relatif à la Plateforme nationale des interceptions judiciaires. 3 Versement à partir du programme 117 - Charge de la dette et trésorerie de l’État 4 Note d’analyse de l’exécution budgétaire du compte de commerce « Gestion de la dette et de la trésorerie de l'État (903) » (exercice 2018) 5 Arrêté du 8 février 2021. 6 Art. 197 du décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### C - Une hausse des crédits en LFI due pour l’essentiel au plan France très haut débit et à la compensation carbone
 
@@ -220,7 +209,6 @@ Les économies procèdent de mesures antérieurement décidées dont les effets 
 [^7]: 7 En revanche, l’ouverture d’autorisations d’engagement est abaissée à 0,3 M€ contre 3,3 M€ en 2020.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ÉCONOMIE 13 -->
 
 Ces diminutions sont neutralisées par l’apparition de nouvelles dépenses pérennes (+ 3,2 M€) ou présentées comme exceptionnelles (+ 77,1 M€). Il s’agit en particulier de l’abondement précité (+ 66 M€) ou de la dotation à l’Autorité des marchés financiers pour compenser les éventuelles pertes de recettes de taxe affectée dont le plafond a par ailleurs été augmenté en lien avec la crise (+ 5,9 M€).
 
@@ -237,7 +225,6 @@ Des évolutions positives ont cependant permis de répondre à ces limites à pa
 D’une part, l’architecture du programme 220 – Statistiques et études économiques a été simplifiée en 2021 et repose désormais sur 4 actions (contre 6 antérieurement)8. Cette modification concrétise l’engagement pris par l’Insee dans le cadre de son contrat d’objectifs et de moyens (COM) de « faire évoluer sa nomenclature dans le sens d’un rapprochement de ses activités et de ses briques budgétaires »9.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 D’autre part, l’inclusion de l’ensemble des dépenses de soutien à l’ESSR au sein du programme 305 - Stratégies économiques et le transfert de la masse salariale de la DLF hors de ce programme (cf. 1.1.2) ont renforcé sa cohérence à compter de 2021. Enfin, s’agissant de la clarification des dépenses d’intervention du programme 134, le nombre de postes de dépenses a diminué, passant de plus de 20 en 2017 à 14 en 2021.
 
@@ -252,7 +239,6 @@ Cette lisibilité est également confortée par le choix d’isoler dans une mis
 Les crédits ouverts au titre de la mission Économie ont augmenté de façon très importante au cours de la gestion 2021 (+ 108 % en AE et + 79 % 8 La nouvelle action 08 « Information économique, démographique et sociale » correspond à la fusion des anciennes actions 02 « Information sur les entreprises et synthèses économiques » et 03 « Information démographique et sociale », quand la nouvelle action 09 « Pilotage, soutien et formation initiale » correspond à la fusion des anciennes actions 05 « Pilotage et soutien » et 07 « Formation initiale ». 9 Art. 9 du contrat d’objectifs et de moyens conclu entre l’Insee, le secrétariat du ministère des finances et de la relance et la direction du budget.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ÉCONOMIE 15 -->
 
 en CP), compte tenu principalement de la création du programme 367 (+ 2 Md€) et de l’importance des reports de crédits.
 
@@ -267,7 +253,6 @@ L’année 2021 a également été caractérisée par divers mouvements d’un m
 [^10]: 10 Article 102 de la LFI pour 2021. 11 Voir amendement n° II-3526 du Gouvernement adopté en 1re lecture du PLF par l’Assemblée nationale et compte-rendu de la troisième séance du vendredi 13 novembre 2020. 12 L’option consistant à dépenser les crédits à partir du programme 357 - Fonds de solidarité pour les entreprises à la suite de la crise sanitaire aurait impliqué d’établir une convention de délégation de gestion entre la DGFIP, responsable du programme, et la DGE. 13 Décret n° 2021-831 du 28 juin 2021 portant transfert de crédits et décret n° 2021-1509 du 19 novembre 2021 portant transfert de crédits.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Hors programme 343, les annulations ont porté sur 1,5 % des crédits initiaux (1,3 % en 2020) portant les crédits disponibles à 878,7 M€ en titre 2 et 1 363,2 M€ en hors titre 2. Enfin, le montant des crédits non consommés, particulièrement important, concerne les programmes 367 (1 000 M€), 134 (152,7 M€) et 343 (141,5 M€). Hors programmes 367 et 343, le montant des crédits non consommés est comparable au montant constaté en 2019 (176,6 M€ en CP, contre 325,8 M€ en 2020 et 164,19 M€ en 2019). L’exécution totale atteint ainsi un montant de 3 500,9 M€, dont 866 M€ en titre 2 et 2 634,9 M€ en hors titre 2.
 
@@ -282,7 +267,6 @@ L’ensemble des mouvements en gestion est présenté dans l’annexe n° 3.
 La réserve initiale s’est élevée à 58,5 M€ en CP. Deux fois plus importante qu’en 2020, elle est majoritairement constituée par les crédits du programme 343 (32,3 M€) qui a été mis à contribution pour la première année. Un taux homogène de réserve de précaution de 0,5 % a été appliqué aux dépenses de titre 2. La réserve initialement portée sur les crédits hors titre 2 représente 3 % des crédits de la mission mais n’a pas été appliquée uniformément : les dispositifs de compensation carbone et d’aide au transport de presse ainsi que la dotation versée à la Banque de France ont été exonérés, les montants ayant été compensés par des contributions supplémentaires du programme 220 (taux de 11,8 %), en raison de l’annulation d’opérations de recensement14, du programme 343 (taux de 5,6 %) ainsi que d’autres missions15.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ÉCONOMIE 17 -->
 
 Un surgel a porté la réserve de précaution à 77,0 M€ en raison de la sous-exécution du dispositif de compensation carbone (11,7 M€) et du non versement à l’AMF de la subvention exceptionnelle qui devait compenser l’absence éventuelle de recettes propres (5,5 M€) en lien avec la crise.
 
@@ -311,7 +295,6 @@ Les dépenses budgétaires de la mission Économie atteignent 3,5 Md€ (CP) en 
 [^14]: 14 Cette dépense intégrée en budgétisation initiale à hauteur de 20 M€ a fait l’objet d’une diminution de 15 M€ de crédits lors de la discussion au Parlement. Le solde de 5 M€ a permis d’augmenter la réserve de précaution. 15 Il s’agit des missions Aide publique au développement, Gestion des finances publiques et Engagements financiers de l’État.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En neutralisant les montants liés à la crise et au financement du CAS PFE, les dépenses de la mission Économie atteignent 2,4 Md€, soit une augmentation de 15,8 % (331,6 M€) par rapport à 2020. Cette hausse résulte essentiellement de deux dépenses d’intervention : les dépenses liées au plan France très haut débit (PFTHD) sont en hausse de 210 M€ et la compensation carbone augmente de 125 M€. Les autres titres de dépenses sont globalement stables.
 
@@ -324,7 +307,6 @@ Source : RFFiM, Chorus et Cour des comptes
 L’exécution des mesures d’urgence et de relance ayant été basculée au sein de missions spécifiques16 en 2021, les dépenses supportées à ce titre par la mission Économie ont été limitées à 65,8 M€ en 2021 (contre 816,2 M€ en 2020). Elles ont concerné pour la plupart des mesures votées en 2020 et ont été financées par des reports de crédits (cf. tableau n° 3). 16 Il s’agit de la mission Plan de relance (programmes 362 – Écologie et 363 - Compétitivité), et de la mission Plan d’urgence face à la crise sanitaire (programme 366 - Matériels sanitaires face à la crise).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ÉCONOMIE 19 -->
 
 <!-- tableau id=p019-t201 pages=19 -->
 - **Titre** : Tableau n° 3 :  dépenses liées aux mesures d’urgence et de relance en réponse à la crise sanitaire et économique en 2021 (CP en M€)
@@ -351,7 +333,6 @@ Parallèlement à ces dépenses supplémentaires, les restrictions sanitaires on
 Le CAS PFE a été confronté à l’été 2021 à de nouveaux besoins concernant des opérations non liées à la crise sanitaire et économique, pour un montant évalué à 1,4 Md€ excédant ses disponibilités. La prévision d’exécution faisant apparaître un déficit à l’issue de l’exercice, la LFR n° 1 pour 2021 a ouvert 2 Md€ de crédits budgétaires, dont 1 Md€ (en AE et CP) ont été versés au CAS PFE sur cet exercice. Ce financement constitue pour la mission Économie une dépense qui a vocation à demeurer exceptionnelle, car elle ne correspond à aucun de ses objectifs (cf. 2.4).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### C - Hors effets de la crise et hors programme 367, les dépenses de la mission Économie augmentent de 15,8 %
 
@@ -366,7 +347,6 @@ Le coût du dispositif de compensation carbone connaît également une hausse im
 Enfin, la compensation versée à La Poste au titre de sa mission de transport postal de presse atteint 137,8 M€ (+44,1%). En effet, 50 M€, ouverts en LFR n° 2 pour 2021, ont été versés en plus des 87,8 M€ prévus en LFI en lien avec la réforme du transport postal de presse (cf. 2.1.1).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ÉCONOMIE 21 -->
 
 ###### Graphique n° 6 : évolution des dépenses d’intervention de la mission Économie de 2017 à 2022 (CP, en M€)
 
@@ -383,7 +363,6 @@ Les autres dépenses d’intervention du programme 134 diminuent de 39,7 M€. C
 [^17]: 17 Communiqué de presse de l’Insee du 27 novembre 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### 2 - Des dépenses de fonctionnement globalement stables
 
@@ -404,7 +383,6 @@ L’exercice 2022, dernière année du contrat pluriannuel conclu entre l’Inse
 La masse salariale de la mission baisse de 21,6 M€ (-2,4%) en 2021 et s’établit à 866 M€. Cette diminution est notamment liée au transfert des effectifs de la DLF (17,1 M€ en 2020) vers le programme 156. En neutralisant ce transfert, la masse salariale de la mission diminue de 4,5 M€ (-0,8 %) par rapport à 2020.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ÉCONOMIE 23 -->
 
 Le plafond d’emplois de la mission est respecté, avec un nombre d’emplois inférieur de 133 ETPT au plafond autorisé en LFI (10 749 ETPT effectifs contre 10 882 prévus). Si les programmes 134 et 220 ont sur-exécuté leurs schéma d’emplois, la DG Trésor (programme 305) a vu son plafond rehaussé de 27 ETPT en gestion, dont 11 concernent l’administration centrale et 16 le réseau international de la DG Trésor.
 
@@ -428,7 +406,6 @@ En revanche, au sein du programme 134, les effectifs de la DGCCRF demeurent inf�
 Concernant la DGE, les emplois excèdent de 6 ETPT le plafond présenté en loi de finances (1 190 ETPT contre 1 184 indiqués en LFI). En effet, le schéma d’emplois s’établit à – 1 ETP contre – 19 ETP prévus en LFI. Cet écart de 18 ETP s’explique par le report en 2021 de recrutements non réalisés en 2020 (7 ETP) et par la création d’emplois accordés en amont de la présidence française de l’UE en 2022 (2 ETP). Enfin, des recrutements ont été réalisés dans les directions régionales de l’économie, de l’emploi, du travail et des solidarités (DREETS) pour l’accompagnement des entreprises dans le cadre du plan de relance (9 ETP).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La réforme des Pôles « Entreprises, Emploi, Economie » des DIRECCTE est demeurée suspendue en 2021, son achèvement ayant été reporté à 2022 du fait de la crise économique. Le reclassement des agents concernés par la réforme avant sa suspension s’est cependant poursuivi.
 
@@ -441,7 +418,6 @@ Enfin, le schéma d’emplois de l’Insee s’établit à un niveau inférieur 
 Source : Cour des comptes
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ÉCONOMIE 25 -->
 
 ## IV - Perspectives associées à la trajectoire budgétaire
 
@@ -460,7 +436,6 @@ S’agissant du programme 305, le montant des restes à payer qui s’élève à
 S’agissant du programme 220, le montant des restes à payer s’établit à 48,9 M€ et concerne surtout les baux d’occupation des locaux.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t193 pages=26 -->
 - **Titre** : Tableau n° 5 : évolution des restes à payer 2017-2021 (en M€)
@@ -488,7 +463,6 @@ Si les plafonds de la LPFP 2018-2022 ont été respectés en 2018 et en 2019 con
 [^18]: 18 L’article 65 de la loi de finances n° 2021-1900 du 30 décembre 2021 de finances pour 2022 autorise à déroger à la limite de 3 % de reports de CP pour tous les programmes de la mission à l’exception du programme 343.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ÉCONOMIE 27 -->
 
 ###### Graphique n° 8 : évolution des dépenses pilotables de la mission Économie (Md€)
 
@@ -503,7 +477,6 @@ En plus de ces facteurs de hausse concernant les dépenses pilotables, la trajec
 Enfin, le poids de la mission Économie pourrait également croître du fait du dynamisme de certaines dépenses fiscales (cf. 3.1).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -526,7 +499,6 @@ La mission de service public de transport et de distribution de la presse19, rep
 [^19]: 19 Cette mission a été confiée à La Poste par la loi n° 90-568 du 2 juillet 1990 relative à l'organisation du service public de La poste et à France Télécom modifiée par la loi n° 2010-123 du 9 février 2010.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ÉCONOMIE 29 -->
 
 Concernant le transport postal, la compensation versée par l’État était déterminée sur la base d’une évaluation des volumes transportés, des tarifs existants et des gains de productivité prévus. L’Arcep a par ailleurs évalué régulièrement le traitement comptable du transport postal de presse et conclu à l’absence de surcompensation20. Le déficit constaté par La Poste pour le transport postal après compensation était ainsi de 176 M€ en 2018, de 186 M€ en 2019 et 285 M€ en 202021.
 
@@ -547,7 +519,6 @@ Cette réforme devrait permettre, à partir de 2024, de diminuer à nouveau le c
 [^20]: 20 Avis n°2015-0831 en date du 7 juillet 2015 relatif à la demande du Gouvernement sur les coûts de l’offre de transport et de distribution de la presse de La Poste et avis n °2019-1862 en date du 17 décembre 2019 sur l’évaluation du coût net de la mission de transport et de distribution de la presse par La Poste. 21 Avis n° 2021-2706 de l’Arcep du 15 décembre 2021 sur la proposition tarifaire de La Poste relative à l’évolution des tarifs postaux des prestations offertes au titre du service public de transport et de distribution de la presse pour l’année 2022. 22 Rapports remis au Gouvernement en avril 2020 et en mars 2021. 23 Communiqué de presse n° 1409 du 20 septembre 2021. 24 L’accès à ce tarif est soumis à l’appréciation préalable de la Commission paritaire des publications et agences de presse (CPPAP).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : évolution des dépenses de compensation du transport postal et du portage des titres de presse (M€)
 
@@ -595,7 +566,6 @@ En effet, la compensation au titre d’un exercice était versée à La Poste en
 Un protocole d’accord couvrant la période 2022-2026 doit être conclu entre l’État, les organisations représentatives de la presse et La Poste début 2022, qui précisera les conditions de mise en œuvre de cette réforme. En outre, la loi25 confie à l’Arcep la mission d’évaluer le coût net de la mission de service public de transport postal de presse à partir de 2022. La Cour suivra attentivement l’évolution prévisionnelle des dépenses de compensation et les résultats obtenus par la réforme du transport postal de presse.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ÉCONOMIE 31 -->
 
 ###### 2 - La réduction de la CVAE entraîne le versement à La Poste d’une dotation budgétaire de 74 M€
 
@@ -610,7 +580,6 @@ La baisse du rendement de ces taxes en 2020 et la diminution du taux de CVAE en 
 [^25]: 25 Art. 51 de l’ordonnance n° 2021-650 du 26 mars 2021 portant transposition de la directive (UE) 2018/1972 du Parlement européen et du Conseil du 11 décembre 2018 établissant le code des communications électroniques européen et relative aux mesures d'adaptation des pouvoirs de l'Autorité de régulation des communications électroniques, des postes et de la distribution de la presse. 26 Loi n° 2010-123 du 9 février 2010 relative à l'entreprise publique La Poste et aux activités postales. 27 Contrat de présence postale territoriale 2020-2022. 28 Jean Launay, Les mutations du service universel postal, rapport final de mission, avril 2021, p. 43. 29 Le taux des abattements est fixé chaque année par décret, pris après avis du Comité des finances locales, de manière à atteindre le montant prévu dans le contrat. 30 Parallèlement, la loi de finances 2021 a institué l’abattement sur les bases d’imposition à la taxe foncière sur les propriétés bâties (TFBP) des immeubles loués ou mis à disposition de la société La Poste SA par sa filiale immobilière Poste Immo.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Dans l’attente de l’accord de la Commission européenne31, cette subvention a fait l’objet d’une demande de reports pour un versement en 2022. Une dotation de 74 M€ étant également prévue en LFI 2022 pour cet exercice, les versements concernant la mission d’aménagement du territoire de La Poste devraient s’élever à 148 M€ en 2022.
 
@@ -625,7 +594,6 @@ La baisse progressive du volume des courriers depuis 2008 a dégradé l’équil
 [^31]: 31 La pré-notification a été transmise à la Commission européenne le 7 décembre 2021. 32 Jean Launay, op. cit., p. 43. 33 Ce service comprend l’obligation de maintenir un réseau de 17 000 points de contact sur l’ensemble du territoire français, et l’obligation de permettre à au moins 90 % de la population de chaque département d’accéder aux services de La Poste à moins de cinq kilomètres de son domicile et à moins de 20 minutes de trajet automobile. 34 Patrick Chaize, Pierre Louault, Rémi Cardon, Rapport d’information sur l’avenir des missions de service public de La Poste, fait au nom de la commission des affaires économiques du Sénat, avril 2021, p. 13. 35 Patrick Chaize, Pierre Loault, Rémi Cardon, op. cit. p. 29.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ÉCONOMIE 33 -->
 
 L’ouverture de 520 M€ de crédits a ainsi été proposée au PLF 2022 qui mentionne que pour « accompagner la mutation du service universel postal et garantir sa pérennité et son caractère abordable, l’État versera à compter de 2022 une dotation budgétaire annuelle, qui sera modulée en fonction des résultats de qualité de service ». La LFI 2022 dispose ainsi que « le prestataire du service universel postal reçoit de l’État une compensation » au titre de cette mission et prévoit que l’Arcep « évalue chaque année le coût net du service universel postal »36.
 
@@ -642,7 +610,6 @@ D’une part, le nombre de postes de dépenses a diminué - passant de plus de 2
 [^36]: 36 Art. L. 2-2 du code des postes et des communications électroniques modifié par l’art. 183 de la LOI n° 2021-1900 du 30 décembre 2021 de finances pour 2022. 37 Patrick Chaize, Pierre Louault, Rémi Cardon, op. cit., p. 30 38 Idem. 39 Cour des Comptes, Note d’exécution budgétaire de la mission Économie, exercice 2020, avril 2021. Disponible sur www.ccomptes.fr
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 D’autre part, le suivi et l’optimisation des moyens mis en œuvre ont été renforcés dans de nombreux cas. La réforme du transport postal de presse devrait ainsi conduire à partir de 2024 à une nouvelle diminution de son coût (cf. 2.1.1.1). Par ailleurs, le financement des centres techniques industriels (CTI) s’effectue désormais dans le cadre des contrats d’objectifs et de performance (COP) pour la période 2020-2023, qui permettent l’harmonisation de leur mode de financement par des taxes affectées (cf. 3.2). De plus, le contrôle général économique et financier (CGEFI) produit chaque année un rapport pour chaque CTI.
 
@@ -661,7 +628,6 @@ En conséquence, la Cour ne réitère pas la recommandation n°2 adressée dans 
 [^40]: 40 1) mettre en place la Team France Invest/France Export, 2) mettre en place les outils numériques de la Team France Invest/France Export, 3) développer l’activité de Business France, 4) renforcer l’internationalisation de l'économie française, 5) améliorer l’efficience de la dépense publique et contribuer aux efforts de rationalisation de l’État et de ses opérateurs à l’étranger.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ÉCONOMIE 35 -->
 
 ## II - Programme n° 343 – Plan France très haut débit
 
@@ -680,7 +646,6 @@ S’agissant du FSN, 2,98 Md€ d’AE ont été consommées au titre du guichet
 [^41]: 41 Pour mémoire, le montant des crédits disponibles en AE (110 M€) résultait en quasi-intégralité de reports de l’exercice 2020. 42 Une enveloppe de 150 M€ a été définie pour financer les raccordements complexes.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 #### B - Un pilotage et un suivi budgétaire en amélioration
 
@@ -695,7 +660,6 @@ Enfin, afin de donner suite à la recommandation46 de la Cour concernant l’am�
 [^43]: 43 Note d’analyse de l’exécution budgétaire 2019 de la mission Économie, p 45, Note d’analyse de l’exécution budgétaire 2020 de la mission Économie, p.40. 44 Initialement de 550 M€, le montant a été porté à 570 M€ : 110 M€ proviennent des reports d’AE vers 2021, 240 M€ ouverts en LFI 2021 sur le programme 364 – Cohésion de la mission Plan de relance et 220 M€ d’anticipations de crédits recyclés. 45 La Facilité pour la reprise et la relance. 46 Rapport public annuel 2021 – Tome II : « L’héritage de l’ex-agence du numérique : de grandes ambitions, une mise en ordre nécessaire », mars 2021, recommandation n° 2. 47 Convention du 12 décembre 2021 entre l'État et la Caisse des dépôts et consignations relative à la gestion des fonds du plan France très haut débit.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ÉCONOMIE 37 -->
 
 #### C - Une évaluation de la performance améliorée à compter de 2022
 
@@ -708,7 +672,6 @@ Ces éléments constituent des avancées, mais l’amélioration du suivi ne n�
 [^48]: 48 L’état du déploiement peut être appréhendé via « ma connexion internet », un outil proposé par l’ARCEP permettant l’accès à une cartographie. 49 Observatoire des marchés des communications électroniques, « services fixes haut et très haut débit : abonnements et déploiements », 3ème trimestre 2021, résultats provisoires. 50 Le projet annuel de performance pour 2022 ne propose pas cet indicateur. 51 Le rapport annuel de performance pour 2021 a toutefois procédé à cette présentation.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Recommandation n° 1 : (direction générale des entreprises, direction du budget) : Poursuivre l’amélioration des documents budgétaires présentant l’état d’avancement du plan très haut débit et des ressources mobilisées (programme 343 - Plan France très haut débit et programme 364 - Cohésion et crédits du PIA 1) et mettre en œuvre la simplification du pilotage et du suivi des projets en confiant à l’ANCT la gestion administrative et budgétaire des crédits. (recommandation reformulée)
 
@@ -723,7 +686,6 @@ La rémunération de la Banque de France, qui représente la majorité des dépe
 L’avenant de 2016 prévoyait une baisse de la rémunération sur la période 2017-2020 (290,9 M€ en 2017, 238,7 M€ en 2020), pour un nombre de dossiers de surendettement estimé autour de 200 000 sur la période. Elle prévoyait un ajustement de la rémunération, à la hausse ou à la baisse, en cas d’un nombre de dossiers supérieure ou inférieur de plus de 10 000 à cette cible. Le volume effectif des dossiers ne s’est pas vérifié et a été divisé par près de deux en 2020, puis a augmenté en 2021. La rémunération effective a diminué en conséquence52 (137,6 M€, en baisse de 5,3 M€) sans être strictement proportionnelle à la baisse du nombre de dossiers, compte tenu des coûts fixes. 52 La diminution de la rémunération s’effectue cependant de façon différée par rapport à la baisse des dépôts de dossiers.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ÉCONOMIE 39 -->
 
 ###### Graphique n° 10 : évolution du nombre de dossiers de surendettement et de la rémunération de la banque de France (base 100 en 2011)
 
@@ -740,7 +702,6 @@ Les différents dispositifs mis en place n’ayant pas été tous finalisés, le
 [^53]: 53 Reports en provenance du programme 159 - Expertise, Économie sociale et solidaire, information géographique et météorologie (0,8 M€ en AE et 0,04 M€ en CP) et du programme 134 (30,7 M€ en AE et 30 M€ en CP).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### C - L’analyse de la performance
 
@@ -759,7 +720,6 @@ L’indicateur relatif à l’efficience du traitement des dossiers est mesuré 
 [^54]: 54 Quatre objectifs associés à huit indicateurs en 2020. 55 La loi n° 2016-1547 du 18 novembre 2016 met fin à l’homologation par le juge d’instance des mesures élaborées par la commission de surendettement. 56 Le coût unitaire de 970 € indiqué dans les projets annuels de performance des PLF 2021 et 2022 est erroné. Le rapport annuel de performance 2021 corrigera ce montant.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ÉCONOMIE 41 -->
 
 ###### Graphique n° 11 : évolution du coût complet de traitement des dossiers de surendettement traités par la Banque de France entre 2013 et 2021 (en € par dossier)
 
@@ -774,7 +734,6 @@ Indépendamment de la crise sanitaire, la Cour réitère son souhait de réexami
 Le programme 367 relatif au financement des opérations patrimoniales envisagées en 2021 sur le CAS FPE a été créé en cours d’année au sein de la mission Économie. Le PLFR n°1 pour 2021 a présenté cette création comme liée aux conséquences de la crise sanitaire et économique : « le contexte économique et de marché actuel génère en 2021 une impasse budgétaire sur le CAS PFE. Compte tenu du contexte économique, le CAS PFE peut être conduit à réaliser des opérations pour un niveau de dépenses supérieur à la normale sans être en mesure de générer suffisamment de recettes de cessions »57.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Cependant, les crédits versés depuis ce programme (1 Md€) ont essentiellement concerné le rachat à Areva de ses participations dans Orano, une opération sans rapport avec la crise et dont plusieurs volets étaient prévisibles avant le début de l’exercice 2021.
 
@@ -791,7 +750,6 @@ Dès lors, leur réunion au sein d’un même programme n’est pas strictement 
 [^57]: 57 PLFR 1 pour 2021, p. 58. 58 Art. 7 de la loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 59 PLFR n°1 pour 2021, p. 59. 60 PAP 2022 de la Mission Économie, p. 152. 61« En raison de la nature particulière de ce programme, qui vise à abonder le CAS PFE, aucun dispositif de mesure de la performance ne lui est associé en propre, la mesure de la performance de la dépense ne se distinguant pas de celle du CAS PFE. » PLFR n°1 pour 2021, p. 59.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ÉCONOMIE 43 -->
 
 # Chapitre III
 
@@ -816,7 +774,6 @@ Le chiffrage de certaines dépenses fiscales est produit avec deux ans de décal
 [^62]: 62 Il s’agit respectivement des mesures n°230601, n°440104 et n° 200307.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’administration ne présente pas le chiffrage de ces dépenses fiscales au-delà du dernier exercice achevé (soit 2020 au moment de la préparation du PLF 2022), car les données disponibles ne lui permettent pas de chiffrer avec fiabilité le coût estimé pour l’année en cours (2021) et le coût prévisionnel pour l’année à venir (2022). Ainsi, 9 mesures pérennes, dont le coût cumulé était de 3,1 Md€ en 2020, ne sont chiffrées ni pour 2021 ni pour 2022 dans le projet annuel de performance de la mission annexé au PLF 2022.
 
@@ -844,7 +801,6 @@ Enfin, le coût des dépenses fiscales se concentre à 91,3 % sur 7 dépenses su
 [^63]: 63 Voies et Moyens annexés au PLF pour 2021, p. 38, et Voies et Moyens annexés au PLF pour 2022, p. 37.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ÉCONOMIE 45 -->
 
 <!-- tableau id=p045-t213 pages=45 -->
 - **Titre** : Tableau n° 7 :  dépenses fiscales présentées au titre de l’année 2021 dans le projet annuel de performance de la mission Économie annexé au PLF 2022 (en M€)
@@ -873,7 +829,6 @@ Ainsi, les aides versées par le fonds de solidarité (FDS) institué en 202065 
 [^64]: 64 Cour des comptes, Rapport sur l’exécution du budget de l’État en 2019, avril 2020, p 153. 65 Ordonnance n° 2020-317 du 25 mars 2020. 66 Décret n° 2021-1653 du 30 décembre 2021.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 De même, l’exonération concernant les aides exceptionnelles versées par le Conseil de protection sociale des travailleurs indépendants (CPSTI)67  a eu une incidence budgétaire estimé à 160 M€ en 2021.
 
@@ -888,7 +843,6 @@ Par ailleurs, le coût du CICE diminue pour sa part de 1,6 Md€ (17,6 %), en li
 Des versements de CICE relatifs aux créances acquises entre 2015 et 2019 ont été effectués en 2022 pour 7 M€, dont 6,2 Md€ au titres des créances de 2017. L’incidence budgétaire du CICE devrait demeurer jusqu’à la fin de l’année 2024 pour l’essentiel, et ne concernera plus que le 67 Art. 10 de la loi n° 2020-734 du 17 juin 2020 relative à diverses dispositions liées à la crise sanitaire, à d'autres mesures urgentes ainsi qu'au retrait du Royaume-Uni de l'Union européenne.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ÉCONOMIE 47 -->
 
 département de Mayotte après cette date). À cette date, le stock des créances issues de l’année 2018 devrait être liquidé à 98 %.
 
@@ -911,7 +865,6 @@ Hors effets du CICE et des mesures liées à la crise sanitaire, les dépenses f
 Le coût du taux réduit de TVA applicable aux ventes à consommer sur place est ainsi estimé à 3,2 Md€, en hausse de 302 M€ (10,3 %) par rapport à 2020. De même, les taux réduits applicables à la fourniture de logements touristiques voient leur montant total augmenter de 177 M€ (25,1 %) et s’établir à 883 M€. Cette évolution résulte de contraintes sanitaires moins importantes en 2021 et d’une estimation revue à la baisse du coût du dispositif en 2020. Par ailleurs, les dépenses fiscales relatives aux entreprises électro-intensives augmentent de 114 M€ (7,6 %).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : évolution des dépenses fiscales rattachables à la mission Économie de 2013 à 2022 (en M€)
 
@@ -922,7 +875,6 @@ La crise de 2020 a cependant entraîné la diminution des dépenses fiscales rel
 Au sein de ces mesures, les dépenses fiscales créées pour soutenir l’investissement dans les solutions alternatives au gazole non-routier (GNR) n’ont pas eu de bénéficiaire en 2020 (cf. encadré).
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ÉCONOMIE 49 -->
 
 ###### Des mesures fiscales qui n’ont pas permis de diminuer l’utilisation du gazole non routier
 
@@ -943,7 +895,6 @@ De plus, dans le contexte de la crise sanitaire et sur proposition du Gouverneme
 Comme le rappelle la direction de la législation fiscale (DLF), l’évaluation des dépenses fiscales doit impliquer au premier chef les services ministériels spécialisés dans les secteurs concernés par les mesures de la mission Économie, tels que la DGE, la DG Trésor, ou les services des ministères en charge du tourisme ou de l’environnement. 68 Article 32 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. Cette dépense fiscale est rattachée à la mission Écologie, développement et mobilité durables (programme 174 -  Énergie, climat et après-mines), tandis que les deux mesures de soutien à l’investissement dans les alternatives au GNR sont rattachées à la mission Économie. 69 Projet de loi de finances pour 2020, exposé des motifs de l’article 16, p. 106. 70 N°230105, art. 39 déciès F du CGI. 71 N°230106, art. 39 déciès G du CGI. 72 Art. 6 de la loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020 et art. 7 de la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En 2021, la DLF et la direction du budget ont organisé un échange avec les services sectoriels concernant les dépenses fiscales de la mission Economie, en amont des conférences budgétaires et fiscales. Si cette initiative positive a vocation à être reconduite, elle n’a pas eu de conséquences sur l’évaluation des dépenses fiscales à ce stade et n’a pas débouché sur des propositions de suppression.
 
@@ -962,7 +913,6 @@ Cet exemple souligne l’intérêt d’assortir systématiquement les dépenses 
 [^73]: 73 Le comité de suivi et d’évaluation des mesures de soutien financiers aux entreprises confrontées à l’épidémie de Covid-19 (dit « comité Coeuré ») a cependant évalué les effets de certaines mesures fiscales exceptionnelles, cf. Rapport final comité de suivi et d’évaluation des mesures de soutien financiers aux entreprises confrontées à l’épidémie de Covid-19, France Stratégie, juillet 2021. La mise en œuvre des certaines mesures fiscales exceptionnelles est également analysée par la Cour des comptes son Rapport public annuel. Cf. Rapport public annuel 2022, février 2022, pp. 605-624. 74 Mesure n°300111. Les bénéfices exonérés étaient ceux réalisés au cours des 24 mois suivant la création de l’entreprise. 75 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport public thématique, novembre 2020, p. 123. Disponible en ligne : https://www.ccomptes.fr
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ÉCONOMIE 51 -->
 
 Par ailleurs, l’évaluation du crédit d’impôt pour les entreprises de création de jeux vidéo76, entamée en 202077, devait se poursuivre par une mission d’inspection ou une mission parlementaire en 2021. La DLF indique qu’elle n’a cependant pas été poursuivie, compte tenu des priorités imposées par la crise sanitaire.
 
@@ -975,7 +925,6 @@ Recommandation n° 2 (direction du budget, direction de la législation fiscale 
 [^76]: 76 Mesure n°320135. 77 Le rapport établi par le cabinet PricewaterhouseCoopers Advisory (PwC) et financé par la DGE et le centre national du cinéma et de l’image animée (CNC) a été remis au Gouvernement le 29 septembre 2020. Le résumé mis en ligne le 22 mars 2021 ne contient cependant pas d’informations sur l’effet du CIJV sur la croissance du secteur : https://www.entreprises.gouv.fr/fr/l-industrie-du-jeu-video-france-tissu-economique-et-competitivite 78 Article 25 de la loi organique n° 2021-1836 du 28 décembre 2021 relative à la modernisation de la gestion des finances publiques.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ## II - Les opérateurs et les taxes affectées
 
@@ -1006,7 +955,6 @@ Le taux d’exécution s’élève à 99,0 %. Comparable à celui de 2020, hors 
 Hors plan de relance, la subvention versée à Business France poursuit sa trajectoire descendante tant en budgétisation (87,6 M€ en 2021 contre 90,1 M€ en 2020) qu’en exécution (87,2 M€ contre 89,7 M€). La subvention versée à l’ANFr diminue légèrement (-0,13 %).
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ÉCONOMIE 53 -->
 
 ###### 2 - Un plafond d’emplois respecté malgré un schéma d’emplois rehaussé
 
@@ -1019,7 +967,6 @@ Le respect du plafond d’emplois couvre toutefois un relèvement en gestion des
 [^79]: 79 La note d’analyse de l’exécution budgétaire pour 2020 indiquait un différentiel de 70 ETPT. La différence tient à la comptabilisation des effectifs de l’INPI. 80 Cour des comptes, « Les relations entre l’État et ses opérateurs », rapport demandé par le comité d’évaluation et de contrôle des politiques publiques de l’Assemblée nationale, janvier 2021. La recommandation n°2 vise à « réduire les plafonds d’emplois des opérateurs lorsque les emplois vacants dépassent 1 % des emplois autorisé ». 81 L’extension des missions résulte de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et la transformation des entreprises.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 14 : évolution du plafond d’emplois des opérateurs et de leur exécution (en ETPT)
 
@@ -1038,7 +985,6 @@ En 2021, les dépôts de marques ont crû tandis qu’au plan international, des
 [^82]: 82 Un accord a ainsi été signé en matière de délivrance de brevets avec le Japon. Un accord similaire est en cours de négociation avec l’office américain.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ÉCONOMIE 55 -->
 
 L’opérateur n’étant destinataire d’aucune subvention budgétaire, ses recettes proviennent presque exclusivement de redevances pour services rendus85. En 2021, leur montant est estimé à 165,5 M€ (229 M€ l’année précédente). La LFI pour 2021 ayant plafonné ces recettes à 124 M€86, 41,5 M€ de redevances devraient être reversées au budget général de l’État. D’après les derniers chiffres communiqués par la direction du budget, le solde budgétaire s’établit à 5 M€. Il n’a donc pas été nécessaire d’opérer un prélèvement sur les réserves. ’’
 
@@ -1051,7 +997,6 @@ Les recettes de Business France proviennent de ressources propres (75,5 M€ en 
 [^83]: 83 Initialement prévu le 1er janvier 2021, le déploiement a été retardé par la parution tardive du décret selon le deuxième rapport du comité de suivi et d’évaluation de la loi PACTE établi par France Stratégie (septembre 2021). 84 Selon le deuxième rapport du comité de suivi et d’évaluation de la loi PACTE de France Stratégie, « l’INPI signale un certain nombre de difficultés autour du financement de sa mise en place, en lien notamment avec le développement de nouvelles infrastructures et le renforcement de ses ressources humaines ». 85 Ces redevances sont versées par les entreprises à l’occasion de l’accomplissement de ses missions statuaires, telles que le dépôt de marque ou l’enregistrement de brevet, le reste provenant de prestations de services. 86 Le PAP de la Mission Économie pour 2022 prévoit un plafond de 94 M€ en 2023. 87 Référé n° S2019-1262 du 27 mai 2019 sur l’Institut national de la propriété industrielle (INPI). 88 Le montant des ressources propres est issu du compte financier et n’inclut pas les salaires des VIE. En incluant le salaire des VIE, il s’élève à 251,0 M€ et 312,1 M€ respectivement en 2021 et 2020).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Les SCSP sont portées par les programmes 134 (87,2 M€ en exécution 2021), 112 – Impulsion et condition de la politique d’aménagement du territoire (4,7 M€) et 149 – Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture (3,4 M€)89. La SCSP allouée au titre du programme 134 diminue conformément au COM (objectif de 85,1 M€ en 2022) en lien avec des efforts d’optimisation de la dépense. La crise n’a pas conduit à revoir la trajectoire de cette dotation dont le montant a diminué de 2,8 % par rapport à 2020 et de 17,3 % depuis 2015.
 
@@ -1075,7 +1020,6 @@ La crise économique a conduit l’agence à constater un montant de ressources 
 [^89]: 89 Cette subvention est versée par le ministère de l’agriculture et de l’alimentation au titre de la reprise de certaines activités de Sopexa et de l’Adepta (opérations commerciales entre entreprises ou BtoB, salons). 90 Le solde de 6,1 M€ a été versé au Ministère de l’Europe et des affaires étrangères. 91 Les montants n’incluent pas le financement des salaires des VIE qui sont retracés dans les comptes sans en affecter le résultat (équilibre en recettes et dépenses).
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ÉCONOMIE 57 -->
 
 #### C - La fiscalité affectée à certains organismes
 
@@ -1088,7 +1032,6 @@ Pour la mission, leurs principaux affectataires sont l’INPI, les chambres du c
 Les CTI et organismes assimilés rattachés à la mission sont financés essentiellement par des taxes affectées, parfois par dotation budgétaire et, pour l’un d’entre eux par voie de contribution volontaire obligatoire (CVO)95. Les taxes affectées, qui ont été déplafonnées en 2021, pourrait avoir eu un rendement de 145,4 M€ (contre 131,7 M€ en 2020 et 137,8 M€ en 2019). Ce niveau, similaire à ceux constatés en 2017 et 2018, traduit à la fois la reprise économique et le déplafonnement du montant des taxes affectées. En 2021, l’Institut français du textile habillement continue toujours à percevoir des dotations budgétaires (6,8 M€ en LFI 2021)96. 92 Art. 2 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances. 93 Droits et contributions pour frais de contrôle plafonnés à 101,5 M€ en 2021 pour une prévision d’exécution de 95,5 M€. 94 Contributions pour frais de contrôle plafonnés à 195 M€ en 2021 pour une prévision d’exécution de 200 M€. 95 Il s’agit de l’institut technologique Forêt Cellulose Bois-construction Ameublement (FCBA). 96 Le montant concerne également l’Institut français de la mode qui n’est pas un centre technique industriel. En 2021, la dotation budgétaire du centre technique de la teinture et du nettoyage (CTTN) a été supprimée au bénéfice d’un financement par taxe fiscale
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t205 pages=58 -->
 - **Titre** : Tableau n° 11 : évolution des dotations budgétaires et des taxes affectées pour les centres techniques industriels (1)
@@ -1111,7 +1054,6 @@ Les CCI et les CRMA bénéficient de taxes affectées plafonnées. La loi Pacte9
 affectée. Le passage au nouveau financement ayant été suspendu, une dotation budgétaire, non prévue en LFI, pourrait être versée. 97Mme Anne-Laure Cattelot (députée), M. Bruno Grandjean (président Alliance pour l’industrie du futur), M. Tolo, (président groupe SIS) – personnalités qualifiées-, CGE, IGF, rapport « Plateformes d’accélération vers l’industrie du futur : organisation, missions et financements des centres techniques industriels (CTI) et comités professionnels de développement économique (CPDE) », mai 2019.. 98 Les contrats d’objectifs et de performance n’ont pas été signés avec le centre technique du papier (CTP) et l’ITERG. 99 Loi n 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises. 100 La TFC se compose de la taxe additionnelle à la cotisation sur la valeur ajoutée des entreprises (TA-CVAE) et de la taxe additionnelle à la cotisation foncière des entreprises (TA-CFE). Si le taux de TA-CVAE est fixé à 3,46 %, le taux de TA-CFE sera fixé à 0,89 %.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ÉCONOMIE 59 -->
 
 Dans le cadre du protocole d’accord signé entre l’État et le réseau des CCI, ce dernier s’est engagé à renforcer sa mobilisation dans la mise en œuvre du plan de relance par des actions financées via les taxes affectées sans facturation aux entreprises ou à l’État en matière de transformation numérique et écologique et de soutien aux PME industrielles. Le réseau des CCI a signé une convention à hauteur de 1,5 M€ avec l’État dans le domaine numérique et une convention à hauteur de 7,5 M€ pour aider à la transition écologique des artisans. Il a également mis en œuvre l’aide en faveur des entreprises multi-services situées en zone rurale touchées par la crise sanitaire, à hauteur de 3 M€.
 
@@ -1130,7 +1072,6 @@ Le fonds d’innovation sociale (FISO) a été créé en 2014102 pour financer d
 [^101]: 101 Cf. notamment Cour des comptes, Le budget de l’État en 2019, résultats et gestion, avril 2020 p. 159, et Note d’exécution budgétaire de la mission Économie 2019, p 86. 102 Convention du 17 décembre 2014 entre l'Etat et BPI-Groupe relative au programme d'investissements d'avenir (action : « Fonds national d'innovation », « Partenariats régionaux d'innovation ») et convention du 25 août 2015 portant avenant n° 1 à la convention du 17 décembre 2014.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Concernant le FISO 1 (2014-2019), 4,8 M€ d’aides ont été versées pour accompagner 45 projets ayant réuni au total 11 M€ de financements. Pour les années 2019-2022, le FISO 2 devait contribuer au financement de 200 projets pour une cible d’investissement de 21 M€ au total103104.
 
@@ -1147,7 +1088,6 @@ La Cour préconise donc la suppression du FISO 2 et du FIG-FISO 2 et le retour d
 [^103]: 103 Préambule de la Convention du 1er août 2019 entre l’État et Bpifrance Financement relative au fonds d’innovation sociale 2. 104 La convention précitée stipule que « l’intervention publique s’effectue dans le respect de la réglementation européenne en matière d’aides d’Etat » 105 Art. 3.1.1 de la convention du 1er aout 2019 précitée. 106 Art. 3.4 de la convention du 1er aout 2019 précitée. 107 Art. 2.3.1. de la convention précitée. 108 Art. 2.3.3. de la convention précitée.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ÉCONOMIE 61 -->
 
 #### B - Un recensement des FSPJ qui reste à achever
 
@@ -1164,7 +1104,6 @@ Opérationnel depuis 2020, ce fonds a pris la forme d’une fiducie-gestion. La 
 À l’inverse, cette liste mentionne le FISAC, alors que celui-ci est devenu un dispositif d’intervention du fait de son transfert à l’agence de services et de paiement (ASP) en 2020, comme l’indique le contrôle budgétaire et comptable ministériel. Par ailleurs, la DGE considère que le fonds « FrenchTech accélération » n’a pas de lien avec le programme 134. Si ce fonds est rattachable à l’objectif du programme 134 d’apporter « un soutien 109 Cour des comptes, Le budget d’Etat en 2018, résultats et gestion, mai 2019, p. 159, Le budget d’Etat en 2020, résultats et gestion, avril 2021, p. 174. 110 Cour des comptes, Note d’analyse de l’exécution budgétaire du compte d’affectation spéciale participations financières de l’État en 2021. Disponible sur www.ccomptes.fr. 111 Accord du 4 novembre 2014 entre General Electric et l’État relatif à l’acquisition de la branche « énergie » d’Alstom.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 fort à l’investissement et à l’innovation dans les filières industrielles et technologiques »112, il est effectivement financé par les crédits du programme 422 - Valorisation de la recherche et non par le programme 134.
 
@@ -1183,7 +1122,6 @@ Le suivi des décaissements intervenus depuis 2010 en lien avec les PIA et de le
 [^112]: 112 PAP de la mission Économie annexé au PLF 2022, p. 10.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ÉCONOMIE 63 -->
 
 Au 30 juin 2021, la dotation relative aux PIA 1 et 2 s’élève à 46,1 Md€ sans qu’il soit possible de déterminer le montant effectivement décaissé113. Sur la longue période, les actions des deux premiers PIA, lancés en 2010 et en 2014, rattachables à la mission Économie représenteraient une enveloppe totale d’environ 10 Md€114, détaillée en annexe n° 11.
 
@@ -1198,7 +1136,6 @@ La convention entre l’État et la Caisse des dépôts et consignations relativ
 [^113]: 113 Le Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir annexé au PLF pour 2022 fait état de 29 Md€ de crédits décaissés en précisant que ce montant couvre les dotations des PIA 1, 2 et 3 (p. 27). 114 À noter, un redéploiement de 50 M€ en AE et en CP depuis l’action « Développement de l'économie numérique » du PIA 1 au profit l’action « Fonds de fonds de retournement » du PIA 2 qui avait été mobilisée en mars 2020 pour abonder le fonds de renforcement des PME, fonds visant à soutenir les PME ou petites ETI qui ont été confrontées à un choc brutal provoqué par l’épidémie de Covid-19. 115 Note d’analyse de l’exécution budgétaire de la mission Économie en 2019, p. 72, et Note d’analyse de l’exécution budgétaire de la mission Économie en 2020, p. 68.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ## Conclusion
 
@@ -1211,7 +1148,6 @@ La troisième recommandation relative au plan France très haut débit (PFTHD) a
 Enfin, la Cour réitère ses deux dernières recommandations, relatives aux dépenses fiscales et aux fonds sans personnalité juridique (FSPJ). L’absence d’avancée dans l’évaluation des dépenses fiscales constitue une limite à l’évaluation d’ensemble des moyens de la mission Économie. S’agissant des FSPJ, la revue d’ensemble, préalable à la remise en ordre des FSPJ préconisée par la Cour, doit être achevée au cours de l’année 2022.
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION ÉCONOMIE 65 -->
 
 # Annexes
 
@@ -1230,7 +1166,6 @@ Enfin, la Cour réitère ses deux dernières recommandations, relatives aux dép
 <!-- /sommaire -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1255,7 +1190,6 @@ Rapport public thématique : Les réseaux fixes de haut et très haut débit, Un
 Référé du 14 mars 2017 sur la direction générale des entreprises : https://www.ccomptes.fr/sites/default/files/2017-07/20170620-refere-S2017-0713-dge.pdfRéféré du 18 décembre 2017 sur l’action de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) en matière de protection économique du consommateur : https://www.ccomptes.fr/sites/default/files/2018-02/20180305-refere-S2017-3908-DGCCRF-protection-eco-consommateur.pdf
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ÉCONOMIE 67 -->
 
 Rapport du Conseil des prélèvements obligatoires de juillet 2018 : Les taxes affectées, des instruments à mieux encadrer : https://www.ccomptes.fr/fr/publications/les-taxes-affectees-des-instruments-mieux-encadrer-0.
 
@@ -1359,7 +1293,6 @@ Source : Cour des comptes d’après données CBCM et RFFiM
 Source : Cour des comptes
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION ÉCONOMIE 75 -->
 
 <!-- tableau id=p075-t212 pages=75 -->
 - **Titre** : Annexe n° 4 : évolution des dépenses d’intervention du programme 134 –
@@ -1396,7 +1329,6 @@ Source : Cour des comptes
 ### développement des entreprises et régulations
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ### Annexe n° 5 : La trajectoire du schéma d’emploi de la DG Trésor
 
@@ -1409,7 +1341,6 @@ Cette évolution s’explique à la fois par mobilisation de la direction centra
 [^118]: 118 La suppression de 25 ETP prévue en 2021 a été abaissée à 13 ETP pour tenir compte de la création de 12 ETP nécessaires à la mise en œuvre de la présidence française de l’UE.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION ÉCONOMIE 77 -->
 
 ### Annexe n° 6 : La trajectoire budgétaire de la mission Économie
 
@@ -1430,7 +1361,6 @@ Le volume des crédits au titre d’engagements restant à couvrir au 31 décemb
 [^119]: 119 Le service du contrôle budgétaire et comptable ministériel note que cette somme est surévaluée et indique qu’un contrôle en lien avec la DGE a conclu sur le fait que la trésorerie disponible auprès de l’agence de services et paiement (environ 30 M€) serait suffisante pour couvrir les besoins jusqu’à l’extinction du dispositif en 2024. 120 Le montant de 9,6 M€, qui avait été indiqué à la Cour à l’occasion de la NEB 2020, est erroné.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### Programme 220 – Statistiques et études économiques
 
@@ -1499,7 +1429,6 @@ MISSION ÉCONOMIE 81
 ###### Graphique n° 15 : La trajectoire des crédits liés au plan France très haut débit (montants cumulés, en M€)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ### Annexe n° 8 : Évolution de la rémunération de la Banque de France au regard des prestations effectuées
 
@@ -1524,7 +1453,6 @@ MISSION ÉCONOMIE 81
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: MISSION ÉCONOMIE 83 -->
 
 ### Annexe n° 9 : Les dépenses fiscales liées à la mission Économie
 
@@ -1551,7 +1479,6 @@ MISSION ÉCONOMIE 81
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t217 pages=84 -->
 - **Titre** : Tableau n° 19 :  les six dépenses fiscales mises en place en réponse à la crise sanitaire et économique et faisant l’objet d’une présentation au PLF 2022 (en M€)
@@ -1567,7 +1494,6 @@ MISSION ÉCONOMIE 81
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: MISSION ÉCONOMIE 85 -->
 
 <!-- tableau id=p085-t213 pages=85 -->
 - **Titre** : Tableau n° 20 :  Les sept dépenses fiscales dont le coût est supérieur ou égal à 500 M€ ayant fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
@@ -1584,7 +1510,6 @@ MISSION ÉCONOMIE 81
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 <!-- tableau id=p086-t217 pages=86 -->
 - **Titre** : Tableau n° 21 : Les deux dépenses fiscales dont le coût est supérieur à 500 M€ en 2020 mais n’ayant pas fait l’objet d’un chiffrage en 2021 et 2022 (en M€)
@@ -1596,7 +1521,6 @@ MISSION ÉCONOMIE 81
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: MISSION ÉCONOMIE 87 -->
 
 ### Annexe n° 10 : Les taxes affectées relatives à la mission Économie
 
@@ -1621,6 +1545,5 @@ MISSION ÉCONOMIE 81
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ### Annexe n° 11 : Évolution des enveloppes des actions PIA 1 et 2 en lien avec la mission Économie depuis 2010

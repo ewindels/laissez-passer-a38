@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2021
 
@@ -64,12 +63,10 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2021 -->
 
 # INTRODUCTION GÉNÉRALE
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2021 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE 5 -->
 
 La France se caractérise par un niveau élevé d’investissement public par rapport à ses principaux partenaires européens, à la fois en valeur absolue (88,2 Md€ en 2019, montant le plus élevé dans l’Union européenne) mais aussi en part de la richesse nationale (3,6% du PIB en 2019, contre 2,8% en moyenne dans la zone euro).
 
@@ -92,7 +89,6 @@ Cet inventaire repose sur une démarche déclarative. Il n’est aujourd’hui p
 [^1]: 1 L’article 17 de la loi n°2012-1558 du 31 décembre 2012 de programmation des finances publiques pour les années 2012 à 2017 dispose : « Les projets d'investissements civils financés par l'État, ses établissements publics, les établissements publics de santé ou les structures de coopération sanitaire font l'objet d'une évaluation socio-économique préalable. Lorsque le montant total du projet et la part de financement apportée par ces personnes excèdent des seuils fixés par décret, cette évaluation est soumise à une contre-expertise indépendante préalable. Le Gouvernement transmet au Parlement les évaluations et les contre-expertises mentionnées au premier alinéa. Les conditions d'application du présent article sont prévues par décret. » 2 Pour certains, la France disposerait d’investissements publics nombreux et de qualité, mais ne se situant pas dans les secteurs ni sur les segments de marché les plus porteurs sur le plan économique (France Stratégie, septembre 2014, Y a-t-il un retard d’investissement en France et en Europe depuis 2007 ? Fabien Dell, Pierre Douillard, Lionel Janin et Nicolas Lorac).
 
 <!-- p. 6 -->
-<!-- entete-page: 6 Évaluation des grands projets d’investissements publics INTRODUCTION GÉNÉRALE PLF 2021 -->
 
 Cet état des lieux, renforcé par la diffusion progressive de pratiques homogènes d’évaluation ex ante dont certaines progressent à l’occasion des contre-expertises, constitue un outil essentiel pour assurer la cohérence de la politique d’investissement de l’État.
 
@@ -105,14 +101,12 @@ La présente annexe budgétaire est publiée en application de l’article 4 du 
 [^3]: 3 Les informations obtenues dans des fiches standardisées remplies et transmises par les ministères et les établissements publics s’organisent autour de quatre rubriques : 1/ une description rapide du projet et de sa localisation ; 2/ des indications financières simples sur le financement ; 3/ des précisions sur la nature des évaluations déjà constituées et celles en cours ; 4/ un calendrier des étapes décisives du projet. Ont été ajoutées cette année quelques éléments qualitatifs concernant les impacts environnementaux des projets. Les réponses disponibles à ce jour restent trop peu nombreuses pour être exploitées dans ce document et donneront lieu à un travail spécifique dans l’année à venir.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT PLF 2021 -->
 
 # PREMIÈRE PARTIE
 
 ## Les investissements financés par l’État, ses établissements publics, les établissements publics de santé et les structures de coopération sanitaire
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT 9 -->
 
 ## 1. L’investissement public en France
 
@@ -160,7 +154,6 @@ La France se caractérise par un niveau important d’investissement public : en
 Suède Espagne Pays-Bas Italie Royaume-Uni Allemagne France
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT PLF 2021 -->
 
 #### Figure 2 : Investissement public en % du PIB en 2019
 
@@ -197,7 +190,6 @@ Italie Allemagne Royaume-Uni Zone euro Roumanie France Pologne Suède Estonie Ho
 Ce niveau d’investissement public est relativement stable. Il oscille en effet depuis les années 2000 entre 3,3 % et 4,5 % du PIB, après avoir culminé pendant les Trente Glorieuses à près de 6 % (5,8 % en 1968) (figures 3 et 4). Même après la crise économique de 2008, l’investissement public s’est maintenu en France, à la différence de ce qui s’est observé dans les principaux pays européens comparables (figure 5). Ce n’est ainsi qu’en raison d’une augmentation plus marquée des autres dépenses, en particulier des dépenses de protection sociale, que la part de l’investissement dans le total des dépenses publiques a diminué (respectivement 12 %, 8 % et 7 % en 1959, 2000 et 2019) (figure 3). La cyclicité conjoncturelle de l’investissement public local, lié au cycle électoral du bloc communal, explique des variations à la hausse ou à la baisse sans invalider cette stabilité structurelle sur longue période. L’ensemble de ces chiffres est issu des données de la comptabilité nationale et n’inclut donc que les investissements des administrations publiques (APU) au sens strict. Les investissements des entreprises du secteur public, tels que ceux d’EDF, ne sont pas inclus.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT 11 -->
 
 #### Figure 3 : Répartition de la dépense publique par nature (en % de la dépense publique)
 
@@ -254,7 +246,6 @@ Fonctionnement Investissement Charges d'intérêts Prestations sociales autres q
 Fonctionnement Investissement Charges d'intérêts Prestations sociales autres que transferts sociaux en nature Autres
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT PLF 2021 -->
 
 #### Figure 5 : Évolution de l’investissement public dans le PIB en %
 
@@ -293,7 +284,6 @@ Union européenne* Zone euro Allemagne France
 * Le pourcentage 2019 pour l’Union européenne n’a pas encore été publié par Eurostat au moment de la rédaction de ce document.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT 13 -->
 
 ### 1.2. Le rôle des différents acteurs de l’investissement public
 
@@ -336,7 +326,6 @@ Administrations locales* APUC ASSO
 * Les administrations locales incluent les administrations publiques locales (APUL) et les États fédérés. L’État investit essentiellement dans le domaine de la Défense, qui totalise 71 % des investissements réalisés par le budget général (projet de loi de finances pour 2021 - PLF 2021). Les autres missions qui bénéficient de crédits d’investissement importants sont les missions « Plan de relance » (2,2 Md€), « Justice » (1,0 Md€), « Sécurités » (0,5 Md€), « Transformation et fonction publiques » (0,3 Md€), « Gestion des finances publiques » (0,2 Md€) et « Culture » (0,2 Md€). Parallèlement, les opérateurs de l’État, qui relèvent des administrations centrales en comptabilité nationale, réalisent surtout des investissements dans les domaines de l’enseignement supérieur et des affaires économiques. Le projet de loi de finances pour 2021 marquera le lancement d’un quatrième volet du programme d’investissements d’avenir (PIA 4). Doté d’une enveloppe de 20 Md€ sur cinq ans, dont 2,1 Md€ de crédits de paiement ouverts en 2021 sur la mission « Investissements d’avenir » permettront l’amorçage, ce nouvel effort financier de l’État participera à la relance à court terme de notre économie tout en préparant l’avenir et en accélérant l’innovation. À cette somme s’ajoutent également 1,9 Md€ de crédits de paiement sur la mission « Investissements d’avenir » au titre du troisième programme d’investissement d’avenir (PIA), qui seront alloués aux bénéficiaires finaux par les opérateurs chargés de la mise en œuvre de ce troisième volet. Ces montants sont complétés par l’important effort d’investissement à destination des établissements d’enseignement supérieur et de recherche fourni par l’État dans le cadre des deux premiers PIA : 5 Md€ de dotations non consomptibles ont été consacrés à la rénovation et à la réhabilitation de dix campus universitaires dans le cadre du plan Campus, auxquels s’ajoute 1 Md€ pour le projet Paris-Saclay.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT PLF 2021 -->
 
 #### Encadré : le plan Campus
 
@@ -369,7 +358,6 @@ Les collectivités locales investissent essentiellement dans le domaine du BTP, 
 [^5]: 5 L’immobilier représente 50 % de l’investissement des hôpitaux et les équipements 30 %.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT 15 -->
 
 Au niveau de toutes les administrations publiques, les investissements publics en France sont essentiellement destinés aux transports et équipements, ainsi que, dans une moindre mesure, à la santé et à l’enseignement supérieur. Conformément aux priorités définies par le Gouvernement, les investissements dans le domaine des infrastructures de transport privilégieront les transports de la vie quotidienne et le maintien de la qualité et de l’efficacité des réseaux de transport existants et leur optimisation. S’agissant du secteur ferroviaire et du réseau routier national, la priorité porte sur la rénovation et la modernisation du réseau existant par opposition à la construction de nouvelles lignes et de nouveaux axes ; s’agissant des transports collectifs urbains, le principal projet est celui de la Société du Grand Paris, étant précisé que les autorités organisatrices des transports au plan local sont les collectivités locales qui ont chacune leurs priorités ; s’agissant enfin des transports fluviaux, l’amélioration des performances du réseau grand gabarit et le développement des hinterlands des ports constituent aujourd’hui les priorités. Dans le cadre de ces priorités, le Gouvernement a organisé fin 2017 des Assises de la mobilité afin de conduire les acteurs à repenser collectivement la mobilité. Ces Assises ont conduit à l’adoption, le 24 décembre 2019, de la loi d’orientation des mobilités.
 
@@ -410,7 +398,6 @@ Transports Défense Equipements* Santé Enseignement Autres
 * Les dépenses d’équipements regroupent ici les fonctions « Logement et équipements collectifs » et « Protection de l’environnement »
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT PLF 2021 -->
 
 ## 2. La gouvernance des investissements publics
 
@@ -451,7 +438,6 @@ Etat ODAC APUL ASSO
 [^6]: 6 Décret n° 2012-1246 du 7 novembre 2012
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT 17 -->
 
 L’exemple le plus emblématique à ce titre est celui des contrats de plan État-Région (CPER), qui sont entrés dans leur sixième génération avec la signature en 2015 des contrats portant sur la période 2015-2020. Ces documents pluriannuels, signés entre l’État et les conseils régionaux, sont compatibles avec le calendrier relatif aux programmes opérationnels européens, vis-à-vis desquels ils représentent une contrepartie financière importante. Ils ont vocation à jouer un rôle de catalyseur des investissements en assurant la convergence de financements jusqu’alors dispersés. À cette fin, ils sont le fruit d’une négociation menée localement par les préfets de région avec les exécutifs régionaux, ainsi que d’une coordination interministérielle, pour identifier des projets, à forte dimension structurante dans les territoires, propres à exercer un effet de levier pour l’investissement local. Ils peuvent, le cas échéant, être déclinés par les conseils régionaux dans le cadre de conventions associant les collectivités de rang infrarégional. Dans le cadre de la génération 2015-2020, ce sont plus de 28 Md€ qui sont ainsi mobilisés, dont 13 Md€ au titre des programmes, opérateurs et agences de l’État. Parallèlement, certains investissements particulièrement risqués font l’objet d’un contrôle spécifique. C’est notamment le cas des marchés de partenariat, qui se sont substitués aux partenariats public-privé. Aucun acheteur public ne peut recourir à cette forme contractuelle dérogatoire sans avoir recueilli l’avis de la mission d'appui au financement des infrastructures. Pour les ODAC et l’État, le ministre chargé des finances dispose d’un droit de regard accru, et son autorisation est nécessaire dès le lancement de la procédure de passation des contrats, puis de nouveau de façon préalable à leur signature, depuis la loi de programmation des finances publiques pour les années 2014 à 2019 7. Certains ministères ont par ailleurs développé une expertise de haut niveau en centralisant la gestion des projets, comme par exemple le ministère de la justice dont les nombreux marchés de partenariat sont suivis par l’Agence publique pour l'immobilier de la justice (APIJ).
 
@@ -466,7 +452,6 @@ Les investissements à destination des établissements d’enseignement supérie
 [^8]: 8 Le COPERMO a été instauré par la circulaire N°DGOS/PF1/DSS/DGFiP/2013/271 du 5 juin 2013
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Évaluation des grands projets d’investissements publics LES INVESTISSEMENTS FINANCÉS PAR L’ÉTAT PLF 2021 -->
 
 Les investissements d’avenir font également l’objet d’une gouvernance particulière, destinée à mieux cibler l’investissement public. Le PIA n’est en effet pas directement versé à des bénéficiaires finaux par le Gouvernement, mais par des opérateurs spécialistes du domaine d’intervention concerné. Ces opérateurs procèdent alors par appel à projets, sur la base de conventions signées avec l’État, et les décisions sont proposées par des jurys d’experts, souvent internationaux. Il s’agit d’une professionnalisation de la décision d’investir, prise de façon pleinement indépendante sur la base d’un cahier des charges précis. La performance des décisions d’investissement du PIA est également assurée par certaines obligations de co-financements avec des partenaires, privés ou publics. L’implication de ces derniers est considérée comme une garantie de pertinence des projets soutenus dès lors qu’il s’agit d’investissements en fonds propres, dans lesquels l’État agit en investisseur avisé au sens du droit européen. La Cour des comptes et le rapport Barbizet, remis au Premier ministre en novembre 2019, ont ainsi confirmé la pertinence de cette gouvernance particulière9.
 
@@ -483,14 +468,12 @@ Le plan France Relance, doté de 100 Md€ en réponse à la crise sanitaire de 
 [^9]: 9 Rapport public thématique que la Cour des comptes, Le programme d’investissements d’avenir, décembre 2015. Rapport Barbizet : Le Programme d'investissements d'avenir, un outil à préserver, une ambition à refonder, novembre 2019.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2021 -->
 
 # DEUXIÈME PARTIE
 
 ## Inventaire des projets d’investissements publics à l’étude
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 21 -->
 
 ## 1. Les principaux éléments à retirer de l’inventaire 2020
 
@@ -529,7 +512,6 @@ Le taux de renouvellement des projets est de l’ordre de 18 % entre 2019 et 202
 [^10]: 10 Par convention, l’inventaire de l’année conserve les projets dont la réalisation débute cette même année.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2021 -->
 
 ## 2. La répartition des projets inventoriés entre les ministères et entre les territoires
 
@@ -574,7 +556,6 @@ L’interprétation des tableaux et graphiques qui suivent doit en effet intégr
 [^11]: 11 Certains projets concernent souvent plusieurs ministères et certaines agences ont plusieurs tutelles. Les ministères « pilotes » sont ceux qui ont la responsabilité principale du projet.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 23 -->
 
 #### Tableau 3 : Nombre et coûts (en M€) des projets d’investissement par région et par domaine
 
@@ -611,7 +592,6 @@ Figure 10 : Répartition des projets sur le territoire par montant/PIB régional
 La carte de droite présente la disparité des dépenses d’investissement prévues par l’État (issues de l’inventaire) rapportées au nombre d’habitants de chacune des régions : ainsi, sur la base de projets inventoriés, on observe pour l’Ile-de-France, pour Mayotte et pour la Guyane un montant d’investissement prévisionnel supérieur à 1 900 € par habitant. Sur la carte de gauche, les dépenses sont rapportées au PIB régional.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Évaluation des grands projets d’investissements publics INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE PLF 2021 -->
 
 ## 3. Les horizons très divers de mise en service de l’ensemble de ces projets
 
@@ -640,7 +620,6 @@ En faisant l’hypothèse simplificatrice que les dépenses prévues se réparti
 [^12]: 12 Pour construire ce graphique, les montants prévisionnels de dépenses de l’État et de ses établissements sont répartis de façon uniforme sur le nombre d’années envisagé entre le début des travaux et la mise en service.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 INVENTAIRE DES PROJETS D’INVESTISSEMENTS PUBLICS À L’ÉTUDE Évaluation des grands projets d’investissements publics 25 -->
 
 ## 4. La mise en œuvre de l’obligation d’évaluation socio-économique préalable
 
@@ -677,14 +656,12 @@ L’ambition des années qui viennent est de profiter des contre-expertises pour
 [^13]: 13 S’il est légitime qu’une part importante des projets à l’étude ne fassent pas encore état d’évaluation, on peut regretter que cela soit encore le cas pour des projets ayant déjà franchi le stade des études préalables – l’application du décret devrait se traduire à terme par 100 % d’évaluations socio-économiques disponibles pour les projets approuvés.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS PLF 2021 -->
 
 # TROISIÈME PARTIE
 
 ## Les contre-expertises des évaluations socio-économiques des projets
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS Évaluation des grands projets d’investissements publics 27 -->
 
 ## 1. La mise en œuvre effective de la procédure de contre-expertise depuis 2013
 
@@ -715,7 +692,6 @@ Les autres secteurs présentent moins régulièrement des projets supérieurs à
 [^14]: 14 dont 12 projets encore en cours de contre-expertise. Signalons que certains projets ont eu à présenter 2 fois des dossiers à la contre-expertise, comme par exemple les lignes 18 et 15 du Grand Paris. Ces doubles expertises portent ainsi sur une dizaine de Mds d’euros d’investissements. Le « financement de l’État » renvoie dans cette partie au financement de l’État et de ses établissements au sens de la loi et du décret sur l’évaluation socio-économique
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS PLF 2021 -->
 
 #### Tableau 5 : Répartition par domaine des contre-expertises réalisées 2013-2020
 
@@ -745,7 +721,6 @@ La « taille » des projets (en termes de montants du financement de l’État) 
 (registre SGPI des contre-expertises)
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS Évaluation des grands projets d’investissements publics 29 -->
 
 ### 1.2. Les dossiers devraient se multiplier dans les années qui viennent
 
@@ -772,7 +747,6 @@ Les projets susceptibles d’être contre-expertisés dans les années à venir 
 0
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Évaluation des grands projets d’investissements publics LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS PLF 2021 -->
 
 ## 2. Une logique d’accompagnement
 
@@ -826,7 +800,6 @@ Le tableau 5 caractérise les projets dont l’évaluation socio-économique a d
 #### s’adresser à contre-expertise@pm.gouv.fr consulter http://www.gouvernement.fr/ESE
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 LES CONTRE-EXPERTISES DES ÉVALUATIONS SOCIO-ÉCONOMIQUES DES PROJETS Évaluation des grands projets d’investissements publics 31 -->
 
 <!-- tableau id=p031-t134 pages=31 -->
 - **Titre** : Tableau 6 : Les contre-expertises organisées par le SGPI de juillet 2018 à juillet 2019
@@ -848,7 +821,6 @@ Le tableau 5 caractérise les projets dont l’évaluation socio-économique a d
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Évaluation des grands projets d’investissements publics ANNEXE PLF 2021 -->
 
 # ANNEXE
 

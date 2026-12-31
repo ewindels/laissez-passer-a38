@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -98,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l’apprentissage
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L’APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l’apprentissage Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -126,7 +123,6 @@ Le Gouvernement s’est efforcé tout au long de l’année 2013 d’améliorer 
 Cette concertation a abouti à la loi du 5 mars 2014 relative à la formation professionnelle, l’emploi et la démocratie sociale dont les dispositions relatives à l’apprentissage devraient favoriser le développement, tant quantitatif que qualitatif, de l’apprentissage d’ici 2017.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Financement national du développement et de la modernisation de l’apprentissage ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -148,7 +144,6 @@ Cette concertation a abouti à la loi du 5 mars 2014 relative à la formation pr
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l’apprentissage Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -164,7 +159,6 @@ Cette concertation a abouti à la loi du 5 mars 2014 relative à la formation pr
 L’écart entre la budgétisation et la recette effective est très limité à 12M€ de moindre rendement. L’écart le plus significatif par rapport aux prévisions initiales pour 2013 concerne la contribution supplémentaire à l’apprentissage (CSA). Il s’explique par les difficultés d’estimation de la recette fiscale inhérentes notamment à des effets comportementaux des entreprises. Cette contribution étant variable en fonction du pourcentage d’alternants dans l’entreprise, les prévisions de recettes dépendent donc des politiques de recrutement des entreprises
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Financement national du développement et de la modernisation de l’apprentissage RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -192,7 +186,6 @@ L’écart entre la budgétisation et la recette effective est très limité à 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l’apprentissage Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -212,7 +205,6 @@ L’écart entre la budgétisation et la recette effective est très limité à 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Financement national du développement et de la modernisation de l’apprentissage RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -229,7 +221,6 @@ L’écart entre la budgétisation et la recette effective est très limité à 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire
 
@@ -246,7 +237,6 @@ L’écart entre la budgétisation et la recette effective est très limité à 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -259,7 +249,6 @@ L’écart entre la budgétisation et la recette effective est très limité à 
 Ce programme a pour objet de compenser les disparités de taxe d’apprentissage perçue par apprenti dans chaque région. A ce titre, une fraction de la taxe d’apprentissage, soit 200 M€ en 2013, est affectée mécaniquement selon les critères fixés à l’article D.6241-12 du code du travail : -les effectifs régionaux d’apprentis au 31 décembre 2012 -la taxe d’apprentissage perçue par apprenti dans chaque région en 2012 ; Pour l’application de ce critère, les données prises en compte sont celles de l’enquête réalisée, en 2012, par les services du ministère de l’éducation nationale et du ministère de l’agriculture pour les établissements placés sous leurs tutelles respectives.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -296,7 +285,6 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -323,7 +311,6 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 19 -->
 
 <!-- tableau id=p019-t236 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -341,7 +328,6 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -356,7 +342,6 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire JUSTIFICATION AU PREMIER EURO Programme n° 787 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -379,7 +364,6 @@ Ce programme a pour objet de compenser les disparités de taxe d’apprentissage
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -496,7 +480,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^450]: 450 000 000 450 000 000 0
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire JUSTIFICATION AU PREMIER EURO Programme n° 787 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -522,7 +505,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 En 2013, une dépense de 200M€ a été réalisée en autorisations d’engagement et en crédits de paiement au titre de cette action ; ce qui est conforme à la budgétisation de la loi de finances. Le versement auprès des conseils régionaux a fait l’objet d’un acte de gestion unique au mois de décembre 2013 à partir des éléments statistiques fournis notamment par le ministère de l’éducation nationale. La répartition de ce montant forfaitaire est assise à la fois sur une compensation de la taxe d’apprentissage perçue, par région et par apprenti, et également sur le poids de la région en matière d’effectifs des apprentis par région. Il en ressort la répartition suivante :
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire Programme n° 787 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p024-t121 pages=24 -->
 - **Unité** : (Montants en euros)
@@ -580,7 +562,6 @@ En 2013, une dépense de 200M€ a été réalisée en autorisations d’engagem
 Cette action a pour objet le versement en 2013 d’une partie de la compensation au titre du transfert des indemnités compensatrices forfaitaires (ICF), prévues par l’article L. 6243-1 du code du travail.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Péréquation entre régions et compensation au titre du transfert du versement de l’indemnité compensatrice forfaitaire JUSTIFICATION AU PREMIER EURO Programme n° 787 25 -->
 
 Les crédits prévus en LFI 2013, s’élevaient à 250M€ en autorisations d’engagement et en crédits de paiement. En 2013, la dépense s’établit à 250M€ en autorisations d’engagement et crédits de paiement. Les versements auprès des conseils régionaux ont fait l’objet de deux actes de gestion aux mois d’avril et d’août 2013 selon la répartition suivante :
 
@@ -620,7 +601,6 @@ Les crédits prévus en LFI 2013, s’élevaient à 250M€ en autorisations d�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 788 -->
 
 # Contractualisation pour le développement et la modernisation de l’apprentissage
 
@@ -638,7 +618,6 @@ Les crédits prévus en LFI 2013, s’élevaient à 250M€ en autorisations d�
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -657,7 +636,6 @@ Le développement de l’apprentissage est co - financé par l’Etat et les Ré
 ### INDICATEUR 1.2 Cofinancement effectif du conseil régional dans le cadre des COM apprentissage
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 Contractualisation pour le développement et la modernisation de l’apprentissage OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 788 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -704,7 +682,6 @@ Dénominateur : somme nationale du financement total consacré aux COM apprentis
 Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un cofinancement  Etat/Région. Le versement des enveloppes annuelles se fait sur la base de la justification de l’utilisation, par la Région, des crédits versés l’année précédente et du respect du financement paritaire des actions engagées dans le cadre du COM
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -743,7 +720,6 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 Contractualisation pour le développement et la modernisation de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 788 31 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -774,7 +750,6 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p032-t236 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -793,7 +768,6 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 (*) y.c. FDC et ADP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 Contractualisation pour le développement et la modernisation de l’apprentissage PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 788 33 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -814,7 +788,6 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -837,7 +810,6 @@ Commentaires : Les Com 2011-2015 ont été négociés sur le principe d ‘un co
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 35 -->
 
 <!-- tableau id=p035-t170 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -873,7 +845,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -907,7 +878,6 @@ Les crédits de cette action sont consacrés au financement des contrats d’obj
 - amélioration des conditions de vie des apprentis : aides au transport, hébergement, restauration, premier équipement et mobilité européenne. Cette action a été dotée en 2013 de 355 M€ en autorisations d’engagement (AE) et en crédits de paiement (CP) pour la mise en œuvre des Contrats d’objectifs et de moyens. En 2013, la dépense s’établit à 353,6 M€ en autorisations d’engagement et en crédits de paiement, au titre des 26 contrats d’objectifs et de moyens 2011-2015. Ces montants intègrent des restes à payer de 2012 (environ 14,6 M€ en AE et 15,6 M€ en CP). Seules trois régions n’ont pas bénéficié de crédits pour cette action en 2013 en raison d’absence de signature de leurs conventions financières. Les engagements et paiements correspondants seront effectués en 2014 pour un montant d’environ 3,1M€ en AE et en CP. La dépense 2013 est répartie comme suit :
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Contractualisation pour le développement et la modernisation de l’apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 788 37 -->
 
 <!-- tableau id=p037-t114 pages=37 -->
 | Régions | Consommation › AE | Consommation › CP |
@@ -959,7 +929,6 @@ Les crédits de cette action sont consacrés au financement des contrats d’obj
 AE CP 353 597 056 353 597 056 Total gestion 2013
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contractualisation pour le développement et la modernisation de l’apprentissage Programme n° 788 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 <!-- tableau id=p038-t147 pages=38 -->
 - **Titre** : ACTION n° 02 : Modernisation de l’apprentissage dans les CFA à recrutement national
@@ -987,7 +956,6 @@ Les crédits de cette action sont consacrés au financement des mesures de déve
 - CFA des métiers de la musique (Institut technologique européen des métiers de la musique) pour le financement de la réalisation d’actions de développement (appui à la formation de nouveaux apprentis, mise en place d’un progiciel de gestion, financement de semaines de formation délocalisées et dans les pays transfrontaliers…) pour un engagement de 0,25 M€.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 789 -->
 
 # Incitations financières en direction des entreprises respectant les quotas en alternance
 
@@ -1005,7 +973,6 @@ Les crédits de cette action sont consacrés au financement des mesures de déve
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1028,7 +995,6 @@ Deux actions incitent les entreprises à embaucher des apprentis :
 ### INDICATEUR 2.1 Part des entreprises de plus de 250 salariés employant plus de 4 % d’alternants
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 Incitations financières en direction des entreprises respectant les quotas en alternance OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 789 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1081,12 +1047,10 @@ Dénominateur : nombre total d’entreprises de plus de 250 salariés.
 Commentaires : Le nombre total d’entreprises de plus de 250 salariés était de 4 700 en décembre 2011.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2013 -->
 
 Cet indicateur permet de mesurer la part des entreprises de plus de 250 salariés atteignant le quota de 4% d’alternants, sachant que l’atteinte de ce seuil incitatif est sanctionnée par un dispositif de bonus/malus, suite à la réforme de la contribution supplémentaire à l’apprentissage et création d’un bonus par la loi n° 2011-900 de finances rectificative du 29 juillet 2011.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 789 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1129,7 +1093,6 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1160,7 +1123,6 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 Incitations financières en direction des entreprises respectant les quotas en alternance PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 789 45 -->
 
 <!-- tableau id=p045-t236 pages=45 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1182,7 +1144,6 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 (*) y.c. FDC et ADP
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1203,7 +1164,6 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 Incitations financières en direction des entreprises respectant les quotas en alternance JUSTIFICATION AU PREMIER EURO Programme n° 789 47 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1228,7 +1188,6 @@ Cet indicateur permet de mesurer la part des entreprises de plus de 250 salarié
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1349,7 +1308,6 @@ maximal des CP nécessaires après 2014 pour couvrir les engagements non couvert
 [^3]: 3 228 400
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 Incitations financières en direction des entreprises respectant les quotas en alternance JUSTIFICATION AU PREMIER EURO Programme n° 789 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1394,7 +1352,6 @@ La dépense s’est élevée à 1,83 M€ en autorisations d’engagement et 1,7
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Incitations financières en direction des entreprises respectant les quotas en alternance Programme n° 789 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 Le niveau de dépenses de fonctionnement est de 0,02M€ en crédits de paiement. Ces crédits correspondent à des restes à payer au titre de 2012 d’une délégation de gestion auprès du service de communication, sous forme de marché à bons de commande.
 

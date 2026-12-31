@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Médias, livre et industries culturelles
 
@@ -115,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -124,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Dans un environnement de plus en plus concurrentiel et marqué par d’importants bouleversements technologiques, les défis auxquels les médias, le livre et les industries culturelles doivent faire face sont nombreux. Le passage au numérique, la modification des modes de consommation, la concurrence internationale accrue  sont autant de gageures auxquelles les différents bénéficiaires des crédits de la mission « Médias, livre et industries culturelles » ont à répondre. Le monde de la presse (programme 180 « Presse ») doit constamment s’adapter aux nouvelles exigences technologiques et économiques du secteur. Pour accompagner ces mutations, l'État doit également faire évoluer ses dispositifs de soutien en faveur de la presse, avec pour objectif permanent de conforter les conditions de son pluralisme, de soutenir le développement de sa diffusion et d'encourager la modernisation de ses entreprises. Une première réforme des aides publiques directes à la presse décidée en 2009 à l'issue des États généraux de la presse avait connu son aboutissement en 2012, avec notamment la création du Fonds stratégique pour de développement de la presse. Une seconde réforme d’ampleur a débuté en avril 2013 par le rapport du groupe d'experts coordonné par M. Roch-Olivier MAISTRE. Sur la base du bilan dressé et des préconisations formulées dans ce rapport, une communication en Conseil des ministres du 10 juillet 2013 a fixé le cadre de cette réforme, mise en œuvre en 2013-2014 : défense du pluralisme, responsabilisation accrue des groupes de presse – notamment en matière sociale et environnementale –, priorité donnée à l’innovation et à l’investissement, poursuite de la modernisation de la distribution (avec en particulier la réforme de l’aide au portage), renforcement de l’AFP comme pôle d’excellence et de rayonnement. Précédemment répartis sur différents programmes de la mission « Culture », les crédits consacrés aux politiques publiques en faveur du livre, de la lecture et des industries culturelles sont réunis, depuis 2011, au sein d'un programme spécifique nouvellement créé et intégré à la mission « Médias, livre et industries culturelles » (programme 334 « Livre et industries culturelles »). Les crédits plus spécialement dédiés à la politique du livre ont permis en 2014 de poursuivre la mise en œuvre des priorités stratégiques assignées à cette politique, qui sont principalement : la modernisation de la Bibliothèque nationale de France (BnF) et la valorisation du patrimoine des bibliothèques territoriales, qui constituent un enjeu de long terme et mobilisent l'essentiel des crédits du programme 334 ; le développement de la lecture, qui demeure l'une des priorités du ministère de la culture et de la communication, à travers le déploiement des actions innovantes en matière de lecture ; la régulation de l'économie du livre, qui a pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres prévalant entre les différents acteurs de la filière ; enfin, l'accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création que par les institutions patrimoniales, qui reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages. Concernant plus largement l'ensemble des industries culturelles, le nouveau contexte numérique et les nouveaux usages numériques conduisent à la fois les acteurs de ces secteurs à adapter leurs modèles économiques et l’État à repenser fondamentalement les modalités de son intervention avec pour objectifs essentiels de garantir le renouvellement des œuvres, des talents et d'assurer le pluralisme des acteurs. La présente mission complète en outre, à travers le programme 313 « Contribution à l’audiovisuel et à la diversité radiophonique », le financement de France Télévisions, dans le cadre de la réforme de l’audiovisuel public qui depuis 2009 se traduit notamment par la suppression partielle de la publicité sur les antennes du groupe et donc par une évolution importante de son modèle économique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 9 -->
 
 Dans un contexte économique particulièrement difficile, le groupe France Télévisions doit poursuivre la mise en œuvre des efforts économiques prévus par l'avenant 2013-2015 au contrat d'objectifs et de moyens (COM) 2011-2015, signé le 22 novembre 2013, tout en assurant la pleine réalisation de ses missions de service public que cet avenant conforte. Le programme 313 comprend également une composante radiophonique avec les crédits correspondant au soutien des radios associatives qui remplissent, tant en métropole qu'outre-mer, la mission de communication sociale de proximité que le législateur leur a confiée. En 2014, le budget du Fonds de soutien à l’expression radiophonique locale (FSER) a été réduit à 28,8M€, contre 29M€ en 2013, dans un contexte où ce fonds doit continuer à faire face à l’augmentation du nombre de radios associatives autorisées par le Conseil supérieur de l’audiovisuel ces dernières années. Enfin, le programme 115 « Action audiovisuelle extérieure » réunit les crédits budgétaires alloués à France Médias Monde (FMM), à TV5 Monde, et à la radio franco-marocaine Médi1 (Radio Méditerranée Internationale) via la Compagnie internationale de radio et télévision (CIRT). Au travers du financement de ces sociétés, l’objet de ce programme est d’assurer le rayonnement de la France dans le monde et de promouvoir la Francophonie. Ces objectifs sont poursuivis dans un environnement en pleine évolution, marqué par le renforcement de la concurrence au sein du paysage audiovisuel mondial et la nécessaire adaptation aux nouveaux usages et aux nouvelles technologies comme la HD.
 
@@ -133,7 +129,6 @@ Dans un contexte économique particulièrement difficile, le groupe France Tél�
 La mission « Médias, livre et industries culturelles » est marquée par des réformes ambitieuses. Le programme 180 « Presse » regroupe les crédits spécifiquement alloués par l'État à sa politique en faveur de la presse.  2013 avait vu le lancement d'une nouvelle phase de rénovation du régime économique de la presse, avec la remise du rapport issu de la mission coordonnée par Roch-Olivier MAISTRE et une communication en Conseil des ministres le 10 juillet. L’année 2014 a permis de mettre en œuvre les propositions de ce rapport. Ainsi, au 1 er février, le taux de TVA sur la presse en ligne a été aligné sur celui de la presse imprimée, afin d’assurer la neutralité fiscale et d’encourager la transition numérique. Une réforme des aides à la presse, et tout particulièrement du Fonds stratégique pour le développement de la presse, est entrée en vigueur avec le décret n° 2014-659 du 23 juin 2014 : elle parachève l’unification des aides à l’investissement et les concentre sur l’innovation ; elle renforce aussi les conventions-cadres avec les principaux bénéficiaires des aides à la presse, support d’une plus grande transparence et d’une plus grande responsabilisation des éditeurs. En outre, le décret n° 2014-1080 du 24 septembre 2014 réforme l’aide au portage, afin de la rendre plus incitative : elle est ciblée sur le développement des abonnements portés et l’ouverture multi-titres des réseaux de portage. Enfin, Michel Françaix, député, a rendu en avril au Premier ministre son rapport sur l’avenir de l’Agence France-Presse. Comme il le proposait, l’investissement de l’AFP dans ses projets d’avenir s’est concrétisé fin 2014 par la création d’une filiale technique de l’Agence, AFP Blue, financée notamment par le secteur financier public. Les propositions de modernisation de la gouvernance de l’Agence que suggérait M. Françaix sont transcrites dans la loi portant diverses dispositions de modernisation du secteur de la presse, définitivement adoptée par le Parlement en avril 2015. Le programme 334 « Livre et industries culturelles » regroupe désormais les crédits consacrés, d'une part, à la politique en faveur du livre et de la lecture (action 1) et, d'autre part, aux priorités du ministère de la culture et de la communication en matière d'industries culturelles, notamment en matière de musique enregistrée (action 2). La ministre de la culture et de la communication a déclaré 2014, année des bibliothèques. Dans ce cadre, deux événements majeurs ont marqué l’année 2014 en matière de lecture publique ; tout d’abord, en août, l’organisation à Lyon du congrès mondial des associations des bibliothécaires (IFLA) et la tenue en décembre des Assises des bibliothèques à Paris. Dans ce contexte, une attention particulière a été portée à la question de l’extension des horaires d’ouverture.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 La mise en œuvre des actions prioritaires engagées les années précédentes en faveur du développement de la lecture s’est poursuivie, notamment au plan déconcentré avec les contrats territoire lecture qui s'articulent autour de trois axes ; adapter les structures aux nouveaux usages de lecture, soutenir les projets innovants et mettre à disposition des outils d'évaluation. Pour la Bibliothèque nationale de France (BnF), l’année a été marquée par la signature, le 22 mai 2014, d’un nouveau contrat de performance avec le ministère de la culture de la communication pour la période 2014/2016. Ce contrat met l’accent sur les valeurs de confiance, de partage et d’innovations qui fondent l’action de la BnF dans l’exercice de ses missions. Ces axes sont déclinés en trois objectifs :
 
@@ -150,7 +145,6 @@ La mise en œuvre des actions prioritaires engagées les années précédentes e
 - réaffirmer la dimension nationale de la Bpi dans son rôle d’accompagnement des bibliothèques territoriales en matière d’innovation (coopération numérique, handicap, diffusion du film documentaire, autoformation, études). L'action conduite par les pouvoirs publics pour la protection du droit d'auteur sur les réseaux numériques et le développement d'offres légales diversifiées de contenus culturels en ligne (musique, audiovisuel, cinéma, livre, presse) a continué à s’appuyer en 2014 sur l'action de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI). Dans le contexte économique tendu de l’écosystème musical, la « mission musique » créée en octobre 2012 a continué de travailler sur les enjeux communs aux acteurs de l’écosystème musical, qu’ils soient issus du spectacle vivant ou de la filière musique enregistrée. Par ailleurs, comme en 2013, le ministère a mis en place des plans de soutien à la transition numérique de différents acteurs de l’écosystème musical, essentiels à la préservation de la diversité culturelle : pour les labels indépendants (essentiellement TPE), les plates-formes de musique en ligne et les disquaires. En 2014, la réforme de l’audiovisuel extérieur, financé par le programme 115 « Action audiovisuelle extérieure » est achevée. À la suite de la fusion juridique de l'audiovisuel extérieur français (AEF), France 24 et RFI (et sa filiale Monte Carlo Doualiya), le 13 février 2012, la société en charge de l’audiovisuel extérieur de la France a décidé d’abandonner le projet de fusion des rédactions afin de bénéficier de la richesse éditoriale spécifique à chaque antenne et de leur complémentarité. C’est donc dans le cadre d’une entité unique, France Médias Monde (FMM), mais dotée de rédactions autonomes que la mise en place de synergies au sein du groupe, concentrée sur les fonctions support, a permis de gagner en efficacité et de limiter les frais généraux.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 11 -->
 
 FMM et l’État ont signé le premier contrat d’objectifs et de moyens (COM) de la société pour la période 2013-2015 le 9 avril 2014, avec pour objectifs de consolider la couverture mondiale de France 24, de continuer à adapter le programme de RFI et de Monte Carlo Doualiya (MCD) aux publics ciblés, notamment par les langues de diffusion dans un environnement mouvant, de renforcer la diffusion sur tous les supports numériques et enfin d’approfondir les synergies, tant en interne qu’avec les autres acteurs de l’audiovisuel extérieur. S'agissant du programme 313 « Contribution à l'audiovisuel et à la diversité radiophonique » :
 
@@ -182,7 +176,6 @@ En 2014, dans un contexte économique particulièrement difficile, le groupe Fra
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2014 -->
 
 ### OBJECTIF : Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -228,12 +221,10 @@ En 2014, dans un contexte économique particulièrement difficile, le groupe Fra
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 13 -->
 
 S’agissant du secteur de la presse, la stratégie de l’État poursuit deux objectifs fondamentaux : le développement de la diffusion de la presse et la préservation de son pluralisme et de sa diversité. L’indicateur retraçant la diffusion de la presse mesure concrètement l’impact des aides à la presse sur sa diffusion et permet ainsi de s’assurer de l’efficacité des crédits alloués au secteur de la presse au regard de ces deux objectifs fondamentaux. On constate une baisse de la diffusion puisque l’indice entre 2013 et 2014 (base 100 en 2005) passe de la valeur 84,5 à 81,8 pour l’ensemble de la presse « Éditeurs », soit une baisse de 2,7 points, et de la valeur 92,0 à 91,3 pour l’ensemble de la presse d’information politique et générale (quotidiens payants et gratuits et magazines hebdomadaires), soit une baisse de 0,7 point. Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du portage dans le cadre des États généraux de la presse écrite, l’indicateur « Développement du portage de la presse » permet de rendre compte de l’évolution de ce mode de diffusion stratégique pour la presse et de mesurer l’efficacité de l’effort financier entrepris à ce titre par l’État. Les premières estimations de l'année 2014 traduisent un léger recul du portage dont le poids relatif diminue de 0,4 point par rapport à 2013, dans le contexte plus général de recul de la diffusion de la presse. D’après les données provisoires de l’année 2014, le nombre total d'exemplaires portés de presse d'IPG subirait ainsi une baisse de 1,93 % entre 2013 et 2014tandis que la baisse du nombre d’exemplaires postés se limiterait à 0,13%. Dans le cadre d’un pôle audiovisuel extérieur stabilisé à la suite des différentes réformes engagées depuis 2012, l’indicateur retraçant l’audience réelle des médias de l’audiovisuel extérieur permet d’évaluer l’évolution de la présence française et francophone dans le paysage audiovisuel mondial. Dans un contexte de concurrence accrue, cet indicateur rend compte du maintien et de la progression des audiences devant résulter des investissements consentis par l’État en faveur du développement et de la modernisation des entreprises de l’audiovisuel extérieur. De manière générale, les audiences de France 24 sont stables en 2014. La chaîne reste la première chaîne d’information internationale en Afrique francophone, et ce particulièrement auprès des leaders d’opinion, avec des audiences atteignant un niveau élevé. Sur cette cible, France 24 est la chaîne d’information la plus regardée quotidiennement à Douala, Libreville, Bamako, Kinshasa, Abidjan et Dakar. Au Maghreb, elle maintient son positionnement parmi les chaînes d’information leaders de la zone. La chaîne occupe même la première place en audience hebdomadaire en Tunisie devançant ses concurrentes qatarie et saoudienne, elle enregistre ainsi dans les pays du Maghreb des croissances significatives.  RFI renoue en 2014 avec la croissance dans les importantes capitales de Kinshasa et Abidjan. Elle reste l’une des radios les plus écoutées en Afrique francophone. La station conserve son statut de radio de référence dans cette zone et demeure ainsi la plus écoutée quotidiennement à Abidjan, Kinshasa, Libreville et Douala. Elle reste par ailleurs parmi les stations les plus écoutées dans toutes les autres capitales d’Afrique francophone de l’étude Africascope.. TV5 Monde conserve de bonnes audiences en Afrique francophone. L’audience de la chaîne multilatérale en Afrique francophone s’est renforcée, grâce aux gains enregistrés en RDC et en Côte-d’Ivoire. La chaîne reste la télévision internationale la plus regardée selon l’étude Africascope, malgré l’apparition de nouvelles offres panafricaines notamment Nollywood et A+. Les chaînes payantes du groupe Canal+ ont également profité de la Coupe du Monde pour accroître leurs audiences durant l’année. Les résultats sont en progression en Tunisie et au Maroc, mais sans toutefois retrouver les scores de 2011, année des révolutions arabes.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -266,7 +257,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2014 RÉCAPITULATION DES CRÉDITS Médias, livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -300,7 +290,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias, livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -347,7 +336,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 180 -->
 
 # Presse
 
@@ -366,7 +354,6 @@ S’agissant du secteur de la presse, la stratégie de l’État poursuit deux o
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -397,7 +384,6 @@ S’appuyant sur ce rapport, la Ministre de la Culture et de la Communication a 
 [^1]: 1 DC n° 84-181 du 11 octobre 1984
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 19 -->
 
 ### 1. Le taux super réduit de TVA a été maintenu et même étendu à la presse en ligne, en échange d’une participation exemplaire du secteur au financement solidaire du système coopératif de distribution.
 
@@ -424,7 +410,6 @@ L’aide au portage avait fait l’objet de nombreuses critiques, notamment de l
 Enfin, l’État continue à apporter son concours pour pérenniser l’activité de Presstalis et soutenir les diffuseurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ### 4. La prise en compte de la dimension sociale du secteur a été renforcée.
 
@@ -443,7 +428,6 @@ En outre, la mission confiée par le Gouvernement au député Michel FRANCAIX su
 Outre le taux super réduit de TVA, d’autres mécanismes d’aides indirectes complètent le dispositif de soutien à la presse. Sur le plan fiscal, on peut évoquer l’exonération de contribution économique territoriale pour les entreprises de presse, la faculté pour les collectivités locales d’exonérer les diffuseurs de presse de contribution économique territoriale ou l’allocation forfaitaire pour frais d’emploi des journalistes. Sur le plan des cotisations sociales, il convient de mentionner l'exonération de cotisations patronales des rémunérations des vendeurs colporteurs et des porteurs de presse, les modalités de calcul des cotisations sociales des journalistes et le statut social des correspondants locaux de presse. Ce dispositif sera complété en 2015 avec le vote de la proposition de loi de modernisation de la presse.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -470,7 +454,6 @@ Outre le taux super réduit de TVA, d’autres mécanismes d’aides indirectes 
 ### INDICATEUR 4.2 Part de l'aide publique globale accordée à la presse d'information politique et générale
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -502,7 +485,6 @@ Le chiffre d’affaires sur les marchés à fort potentiel de croissance (Améri
 Au total, les résultats commerciaux de l’AFP en 2014 sont très positifs, avec une croissance supérieure à 4 % par rapport à 2013, hors dotations de l’État. Dans un contexte de maîtrise accrue des charges, l’Agence voit sa marge d’exploitation repartir à la hausse, après plusieurs années d’érosion continue. Ces résultats s’inscrivent dans la dynamique du plan de développement 2014-2018 de l’AFP que traduira le prochain contrat d’objectifs et de moyens entre l’Agence et l’État.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 23 -->
 
 ### OBJECTIF N° 2 Contribuer au développement de la diffusion de la presse
 
@@ -551,7 +533,6 @@ Source des données : Tableaux de suivi des éditeurs pour les données relative
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -578,7 +559,6 @@ Le dispositif d’aide au portage existant avait fait l’objet de nombreuses cr
 Le troisième indicateur, l’évolution de l'audience des services de presse en ligne (SPEL), a été créé en PLF 2014 afin de quantifier cette évolution, au moment où le développement de la presse sur ce support prend une importance grandissante dans le secteur. L’office de justification de la diffusion (OJD) publie les chiffres mensuels de fréquentation des sites, ce qui permet de suivre régulièrement ce nouvel indicateur. Le périmètre des sites présentés par l’OJD n’est pas rigoureusement identique d’une année sur l’autre, ce qui peut jouer à la marge sur l’analyse de cet indicateur. Cependant, l’évolution dynamique soutenue de la fréquentation de ces sites est avérée. L’indicateur permet de constater une fréquentation des SPEL plus importante que prévue et en progression croissante : le nombre total de visites des sites d’actualité et d’information généraliste a ainsi augmenté de 16 % entre 2012 (chiffre actualisé en PLF 2015 à 8,95 milliards) et 2013 (10,40 milliards), puis de 13 % entre 2013 et 2014 (11,75 milliards), avec une augmentation estimée à 12 % entre 2014 et la cible 2015 (chiffre prévisionnel actualisé en PLF 2015 à 13,16 milliards). Bien que le nombre de pages vues suive une évolution en forte hausse similaire au nombre total de visites, le nombre de pages vues rapporté au nombre de visites subit en revanche une légère érosion : le ratio a ainsi légèrement diminué de 3,6 % entre 2012 (nombre actualisé lors du PLF 2015 à 4,99) et 2013 (4,81), puis de 7,1 % entre 2013 et 2014 (4,47), avec une diminution estimée à 7,4 % entre 2014 et la cible 2015 (nombre prévisionnel actualisé lors du PLF 2015 à 4,14). Ce sous-indicateur n’a pas été conservé dans la nouvelle présentation des objectifs-indicateurs de performance du programme effectué pour le PLF 2015.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 25 -->
 
 ### OBJECTIF N° 3 Veiller au maintien du pluralisme de la presse
 
@@ -609,7 +589,6 @@ Sources des données : Commission paritaire des publications et agences de press
 Ce troisième objectif assigné à la politique publique des aides directes à la presse est décliné à travers un indicateur et trois sous-indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observés : d’une part, le nombre total de titres nationaux et locaux d’information politique et générale (IPG), toutes périodicités confondues (dits titres ciblés) ; d’autre part, le nombre de quotidiens nationaux et locaux d’IPG et enfin, le nombre de services de presse en ligne d’IPG. Le rôle de l’État en la matière ne saurait être d’agir sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 En 2014, un quotidien a cessé de paraître, « Les nouvelles de Tahiti ». Il est à noter qu’un autre quotidien régional, « L’écho du Roussillon », créé en juin 2014, a cessé dès novembre 2014.
 
@@ -642,7 +621,6 @@ L’effet de levier des aides à l’investissement (aide aux opérations de mod
 Source des données : DGMIC
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
 ### INDICATEUR 4.2 Part de l'aide publique globale accordée à la presse d'information politique et générale
 
@@ -681,7 +659,6 @@ Le bénéfice des aides indirectes reste moins concentré sur la presse quotidie
 Ce système d’aides indirectes contribue à la santé économique de l’ensemble de la presse d’information. Les aides indirectes contrebalancent, de façon horizontale et sectorielle, les difficultés de la presse dans son ensemble, à tous les niveaux de la production et de la distribution. Ce faisant, elles contribuent à assurer, plus particulièrement, la production et la diffusion de la presse d’information politique et générale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -720,7 +697,6 @@ Ce système d’aides indirectes contribue à la santé économique de l’ensem
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 29 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -751,7 +727,6 @@ Ce système d’aides indirectes contribue à la santé économique de l’ensem
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -774,7 +749,6 @@ Ce système d’aides indirectes contribue à la santé économique de l’ensem
 (*) y.c. FDC et ADP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -795,7 +769,6 @@ Ce système d’aides indirectes contribue à la santé économique de l’ensem
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -820,7 +793,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 33 -->
 
 <!-- tableau id=p033-t147 pages=33 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -833,7 +805,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -876,7 +847,6 @@ Les crédits inscrits dans le projet de loi de finances pour 2014 pour le progra
 Un changement important de périmètre est intervenu en 2014 sur le programme 180 “ Presse ”, avec, d’une part, le transfert en LFI de l’intégralité des crédits inscrits au programme et dédiés au transport postal de la presse vers le programme 134 “ Développement des entreprises et du tourisme ” de la mission “ Économie ” (150,5 M€ en lettre-plafond du PLF 2014), et, d’autre part, la suppression de l’aide à la SNCF pour le transport des quotidiens (4,5 M€ en LFI 2013). En outre, 2014 est la première des deux années de sortie progressive du dispositif de compensation à La Poste du moratoire, décidé en 2009, sur les hausses de tarifs postaux de presse (32 M€ en LFI 2013).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 ### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -902,7 +872,6 @@ Au 31 décembre 2014, 252,03 M€ en AE avaient été consommés et 254,88 M€ 
 Un report de 11,99 M€ en AE et 7,00 M€ en CP (incluant les 2 M€ non dégelés) a été demandé pour 2015. Il doit permettre, notamment, de couvrir la contrepartie, en 2015, de la seconde et dernière étape de sortie de la compensation du moratoire sur les tarifs postaux de presse, ainsi que les engagements pris fin 2014 au titre du fonds stratégique pour le développement de la presse (FSDP). Ce report vise aussi quelques versements au titre des dispositifs de l’aide au portage et de l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires, d’un montant total pour ces deux derniers de 4,02 M€ en CP (soit respectivement 1,09 M€ et 2,93 M€ pour chacun de ces deux dispositifs) correspondant à des engagements effectués fin décembre 2014. Pour ce dernier objet, un report anticipé de crédits 2014 sur 2015 a été accordé par arrêté de report du 13 février 2015.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p036-t161 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -938,7 +907,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -973,7 +941,6 @@ Le montant estimé des CP 2015 sur engagements non couverts par des paiements au
 Enfin, les comités d’orientation du FSDP fin 2014 n’ont pas permis, compte tenu de leur date tardive, l’engagement des attributions retenues en 2014. L’ensemble de ces dossiers a donc été traité en 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1010,7 +977,6 @@ Le montant des abonnements de l’État à l'AFP pour 2014 a repris le montant d
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1057,7 +1023,6 @@ Dans le cadre du protocole d’accord, des efforts sont demandés à la presse e
 Afin de compenser les surcoûts de la mission de service public de transport postal de la presse, l’État s’est engagé à apporter à La Poste une contribution annuelle de 242 M€ en 2009, 2010 et 2011, puis 232 M€ en 2012, 217 M€ en 2013, 200 M€ en 2014 et 180 M€ en 2015. Cette contribution faisait jusqu’en 2012 l’objet d’une répartition des crédits entre le programme « Presse » et le programme 134 « Développement des entreprises et du tourisme » de la mission « Économie » puis avait été réunifiée sur le programme Presse en LFI 2013.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 En outre, en raison du changement radical du contexte économique peu après la signature des accords, le Président de la République a décidé le 23 janvier 2009, lors de la clôture des États généraux de la presse écrite, que « la mise en œuvre de l’accord presse – Poste [serait] reportée d’un an, le manque à gagner pour la Poste étant intégralement compensé par l’État ».
 
@@ -1084,7 +1049,6 @@ Ce nouveau dispositif d’aide est désormais divisé en deux sections.
 La première section soutient les entreprises de presse pour le portage de leur propre titre, en fonction du taux de progression du nombre d’abonnés portés entre les années N-3 et N. Le taux de portage est calculé en divisant le nombre total d’exemplaires individuels (hors compagnies aériennes) portés par le nombre total d’exemplaires individuels portés et postés, pour l’année considérée. Pour chaque titre, une aide à l’exemplaire porté est déterminée en multipliant la progression du taux de portage exprimée en point de pourcentage par un coefficient, fixé par arrêté pour trois ans à 0,005 €. Cette aide ne peut être supérieure à 0,08 € par exemplaire porté. L’aide est ensuite déterminée en multipliant l’aide à l’exemplaire porté par le nombre total d’exemplaires portés l’année précédant celle de la demande d’aide.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 41 -->
 
 Une bonification est calculée pour les quotidiens éligibles à l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires ou à l’aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces. Cette bonification est attribuée chaque année en multipliant le nombre total d’exemplaires individuels portés en année N-1 par un coefficient de 0,17 €.
 
@@ -1119,7 +1083,6 @@ En 2014, selon les estimations de l’Agence centrale des organismes de sécurit
 Il s’agit donc d’un dispositif « de guichet ». Les modalités de compensation à l’ACOSS sont définies par la convention financière du 27 juin 2013, un échéancier annuel fixant le montant pour l’année en cours. L’échéancier de 2014 avait prévu un seul versement à mi-année de 19 741 593 €, effectué le 30 juin 2014. Contrairement aux années précédentes, un versement complémentaire en fin d’année n’a pas été nécessaire. La liquidation des cotisations exonérées sur l’exercice 2014 s’est élevée à 18 M€ (montant de février 2015). Un état final consolidé de la liquidation pour 2014 sera transmis avant la fin du premier semestre 2015 par l’ACOSS.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Sous-action n° 2 : Aides au pluralisme
 
@@ -1161,7 +1124,6 @@ Le décret n°2010-1088 du 15 septembre 2010 relatif au développement et à la 
 L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales (moins de 5 %).
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 43 -->
 
 L’aide attribuée au titre de la 2e section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la première section notamment du fait de la part des recettes de petites annonces, mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales (moins de 15 %), et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal.
 
@@ -1200,7 +1162,6 @@ Les crédits prévus pour financer l'aide à la presse hebdomadaire régionale, 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### Sous-action n° 3 : Aides à la modernisation
 
@@ -1237,7 +1198,6 @@ L’aide, instituée initialement par le décret n° 2002-629 du 25 avril 2002 a
 En 2011, dans un contexte d’aggravation de la baisse de la vente au numéro de la presse, la situation de la société Presstalis s'est trouvée toutefois très dégradée.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 45 -->
 
 Presstalis a alors entrepris d'élaborer un nouveau modèle économique et un nouveau plan de développement. Le conseil d'administration de Presstalis a ainsi adopté le 24 novembre 2011 un ambitieux plan de restructuration visant à rétablir l'équilibre financier du groupe à l'horizon 2015.
 
@@ -1264,7 +1224,6 @@ En 2014, l’aide à la modernisation des diffuseurs a été dotée d’une enve
 - Un versement de crédits à l’organisme gestionnaire de l’aide, la société Deloitte Conseil, a été effectué en décembre 2014 pour un montant de 1 684 558 €. Bien que le nombre de subventions attribuées sur l’année pour des projets de modernisation s’élève à 4,46 M€, un certain nombre de ces projets n’est pas mené jusqu’à son terme, ne donnant pas lieu à une décision de versement. De ce fait toutes les subventions attribuées ne sont pas dépensées, et viennent alors réalimenter le solde des crédits disponibles chez l’organisme gestionnaire de l’aide. Le transfert de crédits de 1 684 558 € est ainsi suffisant pour couvrir les décisions de l’année 2014, rémunération de l’organisme gestionnaire incluse, à hauteur de 6,45 % des crédits versés, conformément à la convention de délégation de service public (DSP) du 27 mai 2010.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 - Par ailleurs, la DSP liant la direction générale des médias et des industries culturelles (DGMIC) à la société Deloitte Conseil prenant fin au 31 décembre 2014, une procédure d’appel d’offres pour une nouvelle délégation de service public a dû être lancée. Cette procédure a donné lieu à trois dépenses, conformément à la réglementation : la publication d’un appel à candidatures dans le Bulletin officiel des marchés publiques (BOAMP) pour un montant de 864 €, ainsi que dans un magazine professionnel pour un montant de 3 168 €. La procédure a abouti à la sélection du dossier présenté par la société Deloitte Conseil, déjà gestionnaire de l’aide de la DSP précédente. Afin de finaliser la procédure, un avis d’intention de conclure le marché a été publié au BOAMP pour un montant de 108 €.
 
@@ -1305,7 +1264,6 @@ Peuvent bénéficier des aides du fonds les projets permettant d’atteindre un 
 En 2014, les engagements et paiements réels exécutés au titre du FSDP se sont élevés respectivement à 14,4 M€ en AE et 19,6 M€ en CP (montants comprenant les avances remboursables mentionnées ci-après dans la rubrique « Dépenses d’opérations financières », pour 0,46 M€ en AE et 0,47 M€ en CP). Le montant exécuté en AE, plus faible que l’année précédente, s’explique notamment par la publication en cours d’année du décret de réforme, qui a retardé l’organisation des comités de 2014.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 Pour l'année 2014, 117 projets ont été aidés par le FSDP, pour un montant total d’aide attribuée de 22,9 M€ :
 
@@ -1357,7 +1315,6 @@ Un versement de 200 000 € à l’association UNI-Presse a aussi été effectu�
 Par ailleurs, des crédits issus de la réserve parlementaire et affectés sur le programme « Presse », d’un montant de 245 000 € en AE et en CP, ont été rattachés et mis en paiement sur ce dispositif en 2014.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Il est enfin à noter que des écritures comptables correspondant à des retraits d’engagement d’années antérieures ont été opérées sur le dispositif (cf. Éléments transversaux au programme).
 
@@ -1372,7 +1329,6 @@ Il est enfin à noter que des écritures comptables correspondant à des retrait
 Il s’agit des avances remboursables du fonds stratégique pour le développement de la presse, ainsi que de l’ancien fonds SPEL dont il a pris la suite.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 180 Presse 49 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1420,7 +1376,6 @@ P224 Transmission des savoirs et démocratisation de la culture
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -1470,7 +1425,6 @@ Le programme 180 « Presse » est constitué d’actions de politiques publiques
 Les règles de calcul définies en LFI 2014 (clés de répartition notamment) ont été reconduites.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Programme n° 180 Presse 51 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -1508,7 +1462,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 - Il existe un écart peu significatif entre dépenses directes et coûts directs. Toutefois, le fait que les coûts directs soient supérieurs aux dépenses directes peut s’expliquer par l’augmentation des charges à payer.
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME 334 -->
 
 # Livre et industries culturelles
 
@@ -1528,7 +1481,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1557,7 +1509,6 @@ Au regard des priorités stratégiques ainsi assignées au programme, l'année 2
 - la poursuite des actions destinées à soutenir le développement de l’offre légale de contenus culturels sur Internet et l'amélioration de la rémunération des créateurs et du financement des industries culturelles ;
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Livre et industries culturelles Programme n° 334 55 -->
 
 - les travaux de modernisation des « organismes d’intérêt général » du secteur de la musique (fusion du Bureau export de la musique et de Francophonie diffusion, travaux sur l’IRMA et l’Observatoire de la musique) ;
 
@@ -1584,7 +1535,6 @@ En 2014, l’action publique en matière d’économie du livre s’est articul�
 Afin de mieux encadrer certaines pratiques commerciales non prévues par le législateur en 1981 et apparues chez certains opérateurs avec le développement du marché de la vente en ligne, le Parlement a adopté le 8 juillet 2014 la loi n°2014-779 encadrant les conditions de la vente à distance des livres, qui prévoit l'interdiction de pratiquer la gratuité des frais de livraison des livres à domicile.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 Par ailleurs, et s’agissant du secteur de l’édition, l’article 2 de la loi n° 2014-1348 est venu habiliter le gouvernement à modifier par ordonnance les dispositions du code de la propriété intellectuelle relatives au contrat d’édition. Tel est l’objet de l’ordonnance du 12 novembre 2014 qui transpose les grands principes ayant fait l’objet de l’accord-cadre du 21 mars 2013 entre le Conseil permanent des écrivains (CPE) et le Syndicat national de l’édition (SNE) sur le contrat d’édition dans le secteur du livre à l’ère du numérique. Les modalités d’application de l’ordonnance ont enfin été précisées par l’accord du 1er décembre 2014 entre le CPE et le SNE sur le contrat d’édition dans le secteur du livre. Cet accord a été étendu à l’ensemble des auteurs et des éditeurs du secteur du livre, par un arrêté de la ministre de la culture et de la communication en date du 10 décembre 2014.
 
@@ -1611,7 +1561,6 @@ Enfin, une première personnalité occupant les fonctions de médiateur du livre
 ### INDICATEUR 3.1 Evolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1656,7 +1605,6 @@ Le périmètre du 1er sous-indicateur, qui mesure le nombre cumulé de monograph
 Le 2e sous-indicateur retrace le délai médian entre la date de réception de l’ouvrage en dépôt légal et la date d’affichage de la notice dans le catalogue général des imprimés de la BnF (l’ouvrage n’étant accessible qu'une fois signalé).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le 3esous-indicateur comptabilise les seuls titres sous droits nouvellement bénéficiaires de l'aide à la numérisation allouée aux éditeurs par le Cnl en année n, quelles que soient la date et les modalités de mise en ligne des titres concernés. Il s'inscrit ainsi en cohérence avec le contrat de performance du Cnl et s’avère complémentaire avec le sous-indicateur mesuré par la BnF, centré quant à lui sur les titres effectivement en ligne au 31 décembre de l'année n.
 
@@ -1677,7 +1625,6 @@ S'agissant de la Bibliothèque nationale de France (BnF), le nombre total des en
 Il s’agit bien, pour la BnF, en agissant de front pour le développement et la modernisation des services en ligne (enrichissement de l’offre documentaire, mobilité, médiation et éditorialisation des fonds en ligne…) et sur place (projet Richelieu, rénovation du Haut-de-Jardin, …) de continuer à élargir ses publics en diffusant le patrimoine numérisé bien au-delà du cercle des chercheurs accrédités, tout en répondant de manière plus adaptée aux attentes de ses publics naturels, notamment en favorisant la complémentarité des usages et pratiques sur place et à distance, en s’appuyant sur une politique des publics plus dynamique et plus lisible.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 59 -->
 
 S’agissant de la Bibliothèque publique d'informations (BPI), 1 410 520 entrées ont été enregistrées au cours de l’année 2014 (hors action culturelle et cinéma du réel, qui attirent 40 624 visiteurs, soit une fréquentation totale de 1 45 144). La fermeture partielle de la bibliothèque en juillet et en août, en raison de travaux de rénovation des extincteurs automatiques menés par le Centre Pompidou, ne permet pas la comparaison en données brutes avec l’année précédente. L’évolution peut s’apprécier en comparant les moyennes mensuelles pendant les mois où la bibliothèque offre des services semblables : la moyenne quotidienne des entrées s’établit alors à 4 780 en 2013 et à 4 589 en 2014. Outre cette fermeture partielle, l’écart par rapport aux prévisions du PAP 2014 s’explique par l’allongement accru en 2014 de la durée de visite (atteignant 3h50 contre 3h14 en 2012). Le nombre d’entrées diminue les jours où l'établissement est le plus saturé, notamment le dimanche, jour de grande affluence où les entrées ne s’effectuent plus qu’au rythme des sorties. L’abaissement de la jauge, décidé en 2014, les samedis et dimanches, jours de forte saturation, ainsi que comme en 2013 pendant la période de préparation du baccalauréat en mai et juin, pour améliorer les conditions d’accueil des lecteurs, amplifie encore la tendance à l’érosion. Avec 44 369 visiteurs, l’exposition Marguerite Duras (15 octobre 2014-12 janvier 2015) a eu un impact non négligeable sur la fréquentation annuelle. La fréquentation de l’exposition et de sa programmation associée progresse de 11 % par rapport à l’exposition Claude Simon en 2013. Les variations saisonnières de 2014 sont très proches de celles enregistrées en 2013. Comme le souligne l’impact des expositions, la dynamisation de la fréquentation dépend en grande partie de la rénovation des espaces, de la diversification des publics, de la poursuite du développement de la médiation et de l'action culturelle au sein de la Bibliothèque.
 
@@ -1688,7 +1635,6 @@ D’une manière générale, la tendance lourde en matière de fréquentation de
 À fin 2014, le nombre total de monographies en ligne dans Gallica s’élève à 589 480. Ce total inclut à la fois : les monographies numérisées issues des fonds de la BnF et les monographies de bibliothèques partenaires numérisées dans le cadre des marchés de la BnF (360 000 monographies) ; les monographies de bibliothèques partenaires moissonnées (60 000 monographies) ; les monographies de l’édition contemporaine, mises à disposition par les e-distributeurs (170 000 monographies). La progression de l’offre en ligne est donc globalement conforme aux prévisions en raison de la poursuite du développement de l’offre d’ouvrages de l’édition contemporaine et de l’intensification des relations de coopération avec les bibliothèques partenaires. De même, avec 50 000 nouvelles monographies issues des fonds de la BnF mises en ligne, l’année 2014 traduit la poursuite de la production à grande échelle du programme pluriannuel de numérisation des imprimés bénéficiant de financements du CNL. Il convient cependant de souligner que cette offre documentaire réunit des documents pour lesquels les modalités d’accès sont très différentes : accès intégral au texte via Gallica ou Gallica intra muros pour les documents issus des collections de la BnF ou de bibliothèques partenaires numérisés dans le cadre des marchés de la BnF, indexation dans Gallica et consultation via la bibliothèque numérique partenaire pour les documents moissonnés, indexation et consultation de quelques pages pour les documents de l’édition contemporaine. Au regard du critère de l’accès au texte intégral directement dans Gallica, indicateur qui sera retenu à partir du PAP 2015, l’offre documentaire s’élève à près de 360 000 monographies, résultat supérieur aux prévisions.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Le délai médian de catalogage des monographies entrées par dépôt légal s’élève quant à lui, pour l’année 2014, à 7 semaines. Cette dégradation résulte pour l’essentiel d’une interruption de l’activité de la chaîne de traitement des dépôts survenue en début d’année 2014 du fait d’un incident lié à la qualité de l’air (présence de laine minérale dans les gaines de ventilation) dans la Tour des Temps du site François-Mitterrand qui a conduit à l’évacuation et à la consignation des espaces de travail situés dans cette tour du 4 février au 3 mars. Cette interruption temporaire de l’activité, dans un contexte de poursuite de l’augmentation du nombre de dépôts (plus de 80 000 en 2014) se traduit par une dégradation des délais de traitement malgré une forte mobilisation des personnels de la Bibliothèque (création de plus de 78 000 notices, contre moins de 71 000 en 2013), les renforts en personnels dédiés et la poursuite de la modernisation des circuits de traitement (plus de 38 000 livres déclarés via l’Extranet éditeurs). Ces efforts ont permis de faire décroître très sensiblement le stock d’ouvrages non catalogués au cours des derniers mois de l’année. Cette amélioration, associée à une progression du niveau moyen d’activité mensuelle, devrait permettre d’enregistrer des résultats plus conformes à l’objectif dès les premiers mois de l’année 2015.
 
@@ -1718,7 +1664,6 @@ Commentaires techniques
 Sources des données : 1re ligne : dossiers d’attribution des aides aux auteurs et traducteurs et bilan des aides. 2e ligne : base bibliographique Electre. La classification Dewey, utilisée par la base bibliographique Electre, qui recense tous les ouvrages commercialisés en France, permet de cerner finement les secteurs considérés comme relevant de la vente lente : art et bibliophilie, littérature classique, littérature étrangère, littérature scientifique et technique, philosophie, sciences humaines et sociales, poésie et théâtre.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 61 -->
 
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
@@ -1751,7 +1696,6 @@ L’indicateur relatif au nombre de nouveaux titres publiés dans les secteurs d
 S’agissant enfin de l’indicateur relatif à la part de marché des librairies indépendantes, la réalisation 2014 (part de marché en 2013) s’inscrit dans la tendance de lente érosion qui s’observe depuis plusieurs années sous l’effet, dans un premier temps, du développement des réseaux de grandes surfaces, puis, du développement des ventes en ligne. Pour mémoire, la part de marché des librairies indépendantes est passée de 22,0 % en 1995, à 19,3 % en 2002 puis à 17,6 % en 2010. Les données définitives concernant l’année 2014 ne seront disponibles que fin avril 2015, mais les premiers éléments communiqués par TNS-Sofres indiquent que la part de marché des librairies indépendantes a connu une augmentation, qui mettrait ainsi un terme à l’érosion pluriannuelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### OBJECTIF N° 3 Soutenir la création dans le domaine des industries culturelles
 
@@ -1778,7 +1722,6 @@ Sources des données : FCM et Syndicat National de l’Edition Phonographique (S
 S’agissant de l’indicateur 3.1, le constat demeure que les mécanismes de soutien au renouvellement des productions (aides directes, à travers le FCM, et indirectes, à travers le crédit d’impôt en faveur de la production phonographique) servent d’amortisseurs à la crise du secteur de la musique enregistrée. La part de nouvelles productions soutenues par le FCM par rapport au nombre global de nouvelles productions commercialisées est resté stable.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 63 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1817,7 +1760,6 @@ S’agissant de l’indicateur 3.1, le constat demeure que les mécanismes de so
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1848,7 +1790,6 @@ S’agissant de l’indicateur 3.1, le constat demeure que les mécanismes de so
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 65 -->
 
 <!-- tableau id=p065-t237 pages=65 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1875,7 +1816,6 @@ S’agissant de l’indicateur 3.1, le constat demeure que les mécanismes de so
 (*) y.c. FDC et ADP
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1912,7 +1852,6 @@ S’agissant de l’indicateur 3.1, le constat demeure que les mécanismes de so
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 67 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1964,7 +1903,6 @@ Les crédits initialement inscrits dans la loi de finances pour 2014 pour le pro
 La réserve de précaution initiale constituée en 2014 sur les crédits du programme 334 s’est élevée à 13 619 765 € en AE et 9 854 192 € en CP. L’application de la réserve de précaution a limité en début d’année les montants inscrits sur le programme à 301 972 403 € en AE et 251 944 076 € en CP.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Un surgel intervenu en mai 2014, de 2 900 000 € en AE=CP, a porté sur la subvention de fonctionnement de la BnF ; les crédits du programme 334 ont finalement fait l’objet d’une annulation d’un montant de 2 424 000 € en AE=CP en loi de finances rectificative du 8 août 2014.
 
@@ -2016,7 +1954,6 @@ Compte tenu des montants exécutés sur les différents BOP du programme et des 
 Le montant des subventions pour charges de service public consommé en 2014 s’élève bien à 187 719 267 €. L’écart de 33 262 € avec le montant de la catégorie 32 dans les applications budgétaro-comptables résulte d’une erreur d’imputation d’une subvention versée à la librairie en DAC Mayotte (imputés à tort en catégorie 32).
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 69 -->
 
 <!-- tableau id=p069-t161 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2052,7 +1989,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2093,7 +2029,6 @@ Le montant prévisionnel des CP 2015 sur engagements non couverts au 31/12/2014,
 - 0,2 M€ au titre des autres restes à payer.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2147,7 +2082,6 @@ L’écart entre les montants exécutés et la prévision initiale s’explique 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque nationale de France (BnF) sont intégrés à la sous-action 1 “BnF” de l’action 1 du programme. L’écart entre la subvention effectivement versée (181,26 M€) et le montant inscrit en LFI (188,83 M€) tient pour l’essentiel au montant de la réserve de précaution. Par ailleurs les crédits correspondant à la subvention d’investissement de l’établissement, initialement inscrits au titre des subventions pour charges de service public (titre 3, catégorie 32i), ont été exécutés (à hauteur de 13,6 M€) sous forme de dotation en fonds propres (titre 7, catégorie 72), conformément aux nouvelles règles comptables mises en place en 2012.
 
@@ -2183,7 +2117,6 @@ Le projet de rénovation, dont le coût total actualisé est estimé à 232,4 M�
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 L’écart entre les montants exécutés en 2014 au titre de cette opération (63,53 M€ en AE et 9,7 M€ en CP) et la prévision inscrite en LFI (63, M€ en AE et 9,7 M€ en CP) tient au fait que les AE consommées incluent un montant de 0,075 M€ d'AE antérieures à 2014, reportées.
 
@@ -2225,7 +2158,6 @@ Des crédits centraux et déconcentrés (respectivement 17,6 M€ et 13,2 M€ e
 Ces crédits ont permis de financer trois types d’actions. 1) Interventions en direction des bibliothèques territoriales (205 515 € dont 146 030 € versés au niveau déconcentré) : Les crédits alloués aux bibliothèques municipales ou intercommunales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux d’acquisition des bibliothèques (FRAB), se sont élevés à 59 485 € en 2014. À cette action directement financée sur crédits centraux s’ajoute le versement en 2014 des subventions allouées au titre de l’appel à projets organisé en 2013 dans le cadre du Plan d’action pour le patrimoine écrit (PAPE) : comme les années précédentes, cette opération a été coordonnée et financée au niveau central, pour un montant de 146 030 € délégués en cours d’année.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 2) Soutien à la conservation et à la diffusion du patrimoine écrit (299 900 € en AE dont 128 900 € versés au niveau déconcentré et 362 400 € en CP dont 128 900 € versés au niveau déconcentré) : Ces crédits d’intervention ont été attribués à différentes structures intervenant en faveur du patrimoine écrit, telles que le Centre de recherche et de création Elsa Triolet et Louis Aragon, la Bibliothèque musicale Malher, la Fédération des maisons d’écrivains et des patrimoines littéraires, l’Association française de normalisation (AFNOR) ou le Cercle de la librairie. Il est à noter que les crédits dévolus au Centre de recherche et de création Elsa Triolet et Louis Aragon (128 900 €), initialement programmés au niveau central, ont été délégués en gestion à la direction régionale des affaires culturelles d’Île-de-France et versés par celle-ci à l’association concernée, afin de faciliter la gestion de proximité du dossier. 3) Soutien au développement de la lecture (823 925 € en AE et 1 018 425 € en CP) : Ces crédits sont consacrés, d’une part, à la mise en œuvre de programmes ministériels et au soutien d’associations œuvrant pour le développement de la lecture auprès des publics jeunes, en difficulté ou handicapés. Le montant des subventions attribuées varie entre 1 500 € et 80 000 €. Parmi les principales actions ainsi financées en 2014, peuvent être cités :
 
@@ -2256,7 +2188,6 @@ S’agissant de la sous-action 3 “ Développement de la lecture et des collect
 - le soutien au développement de la lecture et l’aide à la diffusion par les bibliothèques (emplois aidés, formation continue et insertion professionnelle, manifestations littéraires, structures régionales pour le livre).
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ### SOUS-ACTION 04 : ÉDITION, LIBRAIRIE ET PROFESSIONS DU LIVRE
 
@@ -2289,7 +2220,6 @@ Les crédits consommés au titre de la sous-action 4 ont principalement permis :
 Ces crédits correspondent aux subventions d’investissement respectivement versées à la Bibliothèque nationale de France (13,59 M€) et à la Bibliothèque publique d’information (0,65 M€), initialement inscrites en titre 3 (catégorie 32i) mais exécutées en titre 7 (catégorie 72) conformément aux nouvelles règles comptables mises en place en 2012.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p076-t162 pages=76 -->
 - **Titre** : ACTION N° 02 Industries culturelles
@@ -2339,14 +2269,12 @@ Ces crédits correspondent :
 La consommation des crédits déconcentrés en faveur du cinéma a permis de poursuivre le soutien aux festivals et aux associations de diffusion du cinéma ainsi qu'aux nouveaux supports de diffusion des œuvres cinématographiques et audiovisuelles.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 ### SOUS-ACTION 03 : HAUTE AUTORITÉ POUR LA DIFFUSION DES OEUVRES ET LA PROTECTION DES DROITS SUR INTERNET (HADOPI)
 
 Après sa mise en place effective en 2010, la Haute autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) a bénéficié en 2014 d'une subvention de 5,58 M€. Celle-ci constitue la totalité du budget de la HADOPI. Elle permet de financer les missions d'appui au développement de l'offre légale et de protection des œuvres contre le téléchargement illégal confiées par le législateur à la Haute Autorité : dispositif de réponse graduée par l'envoi de messages progressifs d'avertissement aux internautes, mise en place de procédures de labellisation des offres légales et des moyens de sécurisation, observation des usages licites et illicites, ainsi que les frais de fonctionnement de l'autorité publique indépendante (masse salariale, dépenses courantes).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 ## OPÉRATEURS
 
@@ -2387,7 +2315,6 @@ Le montant des subventions pour charges de service public consommé en 2014 s’
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2014 Livre et industries culturelles OPÉRATEURS Programme n° 334 79 -->
 
 <!-- tableau id=p079-t114 pages=79 -->
 | Intitulé de l’opérateur › ETP ETPT › CNL - Centre national du livre | Réalisation 2013 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 49 49 | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 0 0 | Réalisation 2013 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 0 0 | Prévision 2014 (3) › ETPT rémunérés par ce programme (2) | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 50 50 | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 0 0 | Prévision 2014 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 0 0 | Réalisation 2014 › ETPT rémunérés par ce programme (2) | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › sous plafond › 48 48 | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › hors plafond › 0 0 | Réalisation 2014 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 0 0 |
@@ -2429,7 +2356,6 @@ Les données de la LFI 2014 n’intègrent pas les emplois de la Cinémathèque 
 Outre les emplois rémunérés par les opérateurs, des emplois sont directement pris en charge sur les crédits de titre 2 de la mission « Culture », qui sont regroupés sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2448,7 +2374,6 @@ L’année 2014 a été particulièrement riche en acquisitions patrimoniales ma
 En matière de diffusion des collections, de services aux lecteurs et d’accès à la culture, l’année 2014 a été marquée par l’achèvement des travaux de réaménagement de la bibliothèque d’étude du Haut-de-Jardin du site François-Mitterrand et le déploiement de la nouvelle offre de services qui lui est associée, par la conduite d’une réflexion ordonnée pour l’élaboration d’une stratégie de développement des publics et de redynamisation des actions dans ce domaine et par l’élaboration d’un plan formalisant la contribution de la Bibliothèque à l’éducation artistique et culturelle. Gallica continue d’être une bibliothèque numérique toujours plus étendue, avec plus de 3,2 millions de documents indexés ou accessibles directement, plus représentative de la richesse et de la variété des collections, qu’elles soient détenues par la BnF ou par l’un de ses 270 partenaires, plus fréquentée (avec près de 15,3 millions de visites) et plus accessible au grand public avec le développement de pages de médiation et d’éditorialisation des fonds en ligne.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2014 Livre et industries culturelles OPÉRATEURS Programme n° 334 81 -->
 
 La fréquentation des salles de lecture enregistre une nouvelle diminution en 2014, en particulier pour les salles de la Bibliothèque de Recherche, qui invite la BnF à poursuivre sa démarche de simplification de l’accès à ses ressources et à ses services (conditions d’accréditation, notamment) et à lancer une réflexion globale sur sa politique tarifaire pour les expositions. En effet, après le redressement de 2013, la fréquentation des expositions est à nouveau en diminution avec environ 100 000 visiteurs, la programmation n’ayant pas été, cette année, portée par un grand succès public.
 
@@ -2478,7 +2403,6 @@ Dans le domaine des ressources, un important travail d’identification de piste
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -2539,7 +2463,6 @@ Les autres subventions de fonctionnement se déclinent notamment comme suit :
 - des subventions pour d’autres projets spécifiques (482 K€).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2014 Livre et industries culturelles OPÉRATEURS Programme n° 334 83 -->
 
 Les ressources propres comportent notamment :
 
@@ -2586,7 +2509,6 @@ D’autres les diminuent :
 - un montant d’extourne non régularisé (charges à payer des exercices antérieurs tombées au FDR) de 500 K€ sur les charges de fonctionnement courant et de personnel qui vient perturber l’analyse de la consommation 2014.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 Ce compte financier enregistre :
 
@@ -2640,7 +2562,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2014 Livre et industries culturelles OPÉRATEURS Programme n° 334 85 -->
 
 L'importante sous-consommation constatée du plafond d'emplois (66 ETPT vacants par rapport au budget initial) s’explique par plusieurs facteurs :
 
@@ -2679,7 +2600,6 @@ L’année 2014 a été marquée par la nomination et la prise de fonctions, le 
 - réaffirmer la dimension nationale de la Bpi dans son rôle d’accompagnement des bibliothèques territoriales en matière d’innovation (coopération numérique, handicap, diffusion du film documentaire, autoformation, études).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 Le projet de rénovation de la Bpi est inscrit dans la loi de finances initiale 2015 à hauteur de 10 M€ en autorisations d’engagement. Il est prévu un financement complémentaire de 2 M€ prélevés au fonds de roulement.
 
@@ -2710,7 +2630,6 @@ Le programme de recherche de la Bpi pour 2014, décidé avec le service du livre
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2014 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 ### COMPTE FINANCIER 2014 DE L’OPÉRATEUR
 
@@ -2773,7 +2692,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 <!-- tableau id=p088-t128 pages=88 -->
 - **Unité** : (en milliers d’euros)
@@ -2814,7 +2732,6 @@ Le Cnl a fait l’objet de deux réformes d’envergure :
 Le Cnl devra poursuivre ses interventions au bénéfice des acteurs de la chaîne du livre (libraires, auteurs, éditeurs,...).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2014 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
 <!-- tableau id=p089-t144 pages=89 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2874,7 +2791,6 @@ Les 64 K€ d’autres subventions concernent des versements exceptionnels en co
 Concernant les interventions, seuls les comptes 651 et 657 ont été comptabilisés. Au budget initial 2015, les produits de cession d’éléments d’actifs correspondent à la vente d’un appartement décalée de 2014 à 2015 au budget rectificatif n°2 de 2014.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2014 -->
 
 ### DÉPENSES 2014 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2904,7 +2820,6 @@ Avertissement
 (1) La réalisation 2013 reprend la présentation du RAP 2013. (2) La prévision 2014 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2014 ou, le cas échéant, en Loi de finances rectificatives 2014.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Livre et industries culturelles Programme n° 334 91 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2962,7 +2877,6 @@ déconcentrées
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3014,7 +2928,6 @@ Le programme 334 « Livre et industries culturelles » est constitué d’action
 Les règles de calcul définies en LFI 2014 (clés de répartition notamment) ont été reconduites.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2014 ANALYSE DES COÛTS Livre et industries culturelles Programme n° 334 93 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -3050,7 +2963,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 Les dépenses directes supérieures de 24,16 M€ aux coûts directs s’expliquent en partie par des dépenses d’investissement s’élevant à 23,91 M€ n’entrant pas dans les coûts directs d’une politique publique. Les dépenses d'investissement les plus importantes du programme ont concerné le quadrilatère Richelieu et la Bibliothèque nationale de France pour des montants respectifs de 9,7 M€ et 13,6 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PROGRAMME 313 -->
 
 # Contribution à l'audiovisuel et à la diversité radiophonique
 
@@ -3069,7 +2981,6 @@ Les dépenses directes supérieures de 24,16 M€ aux coûts directs s’expliqu
 <!-- /sommaire -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3096,7 +3007,6 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 ### INDICATEUR 2.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d'affaires
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 97 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3128,7 +3038,6 @@ L’indicateur 1.1 « Contribution des subventions sélectives à l’expression
 Le premier sous-indicateur rend compte de la proportion de radios ayant obtenu une subvention sélective par rapport au nombre total de radios ayant reçu une subvention d'exploitation.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Depuis la mise en place de la subvention sélective en 2007, ce sous-indicateur affiche des performances élevées, supérieures à la cible initialement fixée à 90 %. Ces résultats témoignent dans une certaine mesure du succès du dispositif et de la bonne adaptation des radios aux objectifs poursuivis par la subvention sélective. Ils traduisent également l’effet structurel des critères d’attribution introduits avec la réforme de 2007, en particulier le critère lié à la part de programmes produits par la radio demandeuse, qui a contribué à étendre le vivier des bénéficiaires relativement au système antérieur.
 
@@ -3149,7 +3058,6 @@ Le montant consacré aux subventions sélectives correspond au solde des crédit
 L’un des objectifs poursuivi par la nouvelle réforme du FSER est d’augmenter progressivement la part des subventions sélectives au sein des subventions annuelles de fonctionnement, pour l’amener à 20 % d’ici 2017, afin de récompenser les radios les plus engagées dans la communication sociale de proximité.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 99 -->
 
 ### OBJECTIF N° 2 Diversifier les ressources des radios locales associatives
 
@@ -3176,7 +3084,6 @@ L’indicateur 2.1 « Part moyenne des ressources propres des radios locales ass
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60% : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques (autres que celle provenant du FSER). Après un fléchissement enregistré en 2013 (59,2%), la part des ressources propres connaît une légère remontée en 2014 (59,4%).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3215,7 +3122,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 101 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3246,7 +3152,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p102-t237 pages=102 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3266,7 +3171,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 (*) y.c. FDC et ADP
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 103 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3295,7 +3199,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES4
 
@@ -3319,7 +3222,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2014 ou 2013) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 105 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3364,7 +3266,6 @@ Le programme a bénéficié d’une ouverture de crédits de 0,2 M€ au titre d
 0,2 M€ non consommés en fin d’année par le FSER ont été reportés sur l’exercice 2015.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p106-t150 pages=106 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -3380,7 +3281,6 @@ Le programme a bénéficié d’une ouverture de crédits de 0,2 M€ au titre d
 En 2014, la réserve légale de précaution appliquée aux crédits du programme 313 a représenté 7 % du montant total de ces crédits, soit 9,9 M€ pour l’ensemble du programme, dont 7,9 M€ pour France Télévisions et 2 M€ pour le Fonds de soutien à l’expression radiophonique (FSER). Cette réserve a été intégralement dégelée en fin d’exercice budgétaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 107 -->
 
 <!-- tableau id=p107-t161 pages=107 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3415,7 +3315,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3455,7 +3354,6 @@ Les crédits initialement inscrits dans la loi de finances pour 2014 pour l’ac
 Au total, les crédits 2014 consacrés à l’action 3 du programme 313 se sont donc élevés à 29 190 804 €.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 109 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3486,7 +3384,6 @@ Depuis sa création, en 1982, le Fonds de soutien à l'expression radiophonique 
 Ainsi, au 31 décembre 2014, on comptait, en France métropolitaine, 577 radios associatives non commerciales de catégorie A (services associatifs éligibles au FSER, dont les ressources commerciales provenant de messages de publicité ou de parrainage diffusés à l’antenne sont inférieures à 20 % du chiffre d’affaires ; ces radios ont pour vocation d’être des radios de proximité, des radios communautaires, culturelles ou scolaires et consacrent aux programmes d’intérêt local au moins quatre heures quotidiennes entre 6h et 22h) autorisées à titre permanent sur 1 102 fréquences (soit 68 % des radios privées et 21 % des fréquences) et 145 radios associatives détenant 292 fréquences dans les départements et collectivités d’outre-mer (source : Conseil supérieur de l’audiovisuel).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 L'aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par la ministre de la culture et de la communication et versée dans le cadre du FSER. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d'affaires total. Chaque année, près de 700 radios associatives (665 en 2014) bénéficient de l’aide du FSER.
 
@@ -3513,7 +3410,6 @@ Au titre de l’année 2014, en application des arrêtés de barèmes du 26 aoû
 La différence entre le montant des aides accordées au titre de 2014, 28,9 M€, et le montant des crédits consommés, 29 M€, correspond à un décalage de trésorerie hérité du fonctionnement du compte d’affectation spéciale qui abritait le FSER jusqu’au 31 décembre 2008. Il convient de souligner que la gestion stricte des subventions a permis de réduire ce décalage de trésorerie : ainsi, comme en 2013, 3,4 M€ d’aides accordées au titre de 2013 ont été versées en 2014, contre 3,9 M€ en 2012.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique ANALYSE DES COÛTS Programme n° 313 111 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3564,7 +3460,6 @@ P309 Entretien des bâtiments de l’État
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 ANALYSE DES COÛTS PLR 2014 -->
 
 ### PRÉSENTATION DES DÉPENSES COMPLÈTES
 
@@ -3614,7 +3509,6 @@ Le programme 313 « Contribution à l’audiovisuel et à la diversité radiopho
 Les règles de calcul définies en LFI 2014 (clés de répartition notamment) ont été reconduites.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2014 Contribution à l'audiovisuel et à la diversité radiophonique ANALYSE DES COÛTS Programme n° 313 113 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -3648,7 +3542,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 - L’absence de charges à payer, de charges constatées d’avances ou de toutes provisions sur ce programme écarte toute incidence de la différence entre coûts directs et dépenses directes sur cette baisse de 52 %.
 
 <!-- p. 115 -->
-<!-- entete-page: PROGRAMME 115 -->
 
 # Action audiovisuelle extérieure
 
@@ -3666,7 +3559,6 @@ La comptabilité patrimoniale est une comptabilité en droits constatés qui ref
 <!-- /sommaire -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3695,7 +3587,6 @@ Sur le plan éditorial, la société a poursuivi l’amélioration et le renouve
 En matière de distribution, FMM a renforcé la présence de RFI dans des zones stratégiques grâce à l’obtention de trois nouvelles fréquences FM dont deux en Côte d’Ivoire et une au Cambodge. La société a continué le développement de la couverture de France 24 dans les zones de conquêtes, en Asie (Inde, Corée du Sud, Cambodge et Hong Kong) et en Amérique du Nord (New York, San Francisco). Par ailleurs, la chaîne d’information a lancée sa diffusion en TNT en Île-de-France le 23 septembre 2014.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2014 RAPPORT ANNUEL DE PERFORMANCES Action audiovisuelle extérieure Programme n° 115 117 -->
 
 S’agissant des investissements techniques, le principal projet lancé en 2014 correspond au renouvellement du dispositif technique de production et de diffusion de France 24, qui doit permettre à la chaîne d’information internationale d’être capable de diffuser en HD à l’issue du COM. Par ailleurs, la société a poursuivi le renouvellement entamé en 2013 des sites Internet et des applications de ses antennes sur tous les nouveaux supports de diffusion.
 
@@ -3734,7 +3625,6 @@ En 2014, TV5 Monde a mis en œuvre les grands axes du plan stratégique portant 
 ### INDICATEUR 3.3 Part des frais généraux dans les charges d'exploitation
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3772,7 +3662,6 @@ L’augmentation de cet indicateur par rapport à 2013 est due à la forte hauss
 Par rapport à la prévision 2014, la hausse de ce ratio s’explique par une actualité internationale très dense et simultanée pour France 24 ainsi qu’une augmentation importante des remplacements de personnels permanents en longues maladies pour RFI.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 119 -->
 
 ### TV5 Monde
 
@@ -3826,7 +3715,6 @@ Les chiffres fournis sont à apprécier en tenant compte du fait que 46 % des pr
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Commentaires techniques
 
@@ -3853,7 +3741,6 @@ TV5 Monde : TNS SOFRES-Africascope pour l’Afrique francophone / EMS 2014 pour 
 Changement de présentation de l’indicateur 2.1 : en 2014, la présentation des audiences réelles des sociétés de l’audiovisuel extérieur français a été modifiée afin d’en faciliter la lecture. Ce nouvel indicateur, intégré au PAP 2015, présente l’audience réelle cumulée hebdomadaire en millions d’auditeurs /téléspectateurs. Cet indicateur s’appuie sur les mêmes résultats d’études que l’indicateur présenté ci-dessus. Cette nouvelle présentation est ajoutée ici afin de faciliter le suivi des audiences pour les exercices à venir.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 121 -->
 
 <!-- tableau id=p121-t136 pages=121 -->
 - **Titre** : Indicateur d’audience réelle du PAP 2015
@@ -3902,7 +3789,6 @@ TV5 Monde :
 Sur les 200 pays et territoires où TV5 Monde est distribuée, la chaîne ne mesure ses audiences que sur une petite trentaine de pays.   Le nombre de pays sondé diminue  entre 2013 et 2014 de 25 à 24, En effet, en vertu des règles de comptabilisation d’audience, les résultats pour la Pologne ne figurent  plus dans les résultats de 2014. Par ailleurs, la chaîne ne dispose pas de mesures d’audience en Amérique latine, en Asie Pacifique ni aux États-Unis. La somme des 25 pays étudiés sur la période 2011-2013 donne une audience globale mesurée de 35,9 millions de téléspectateurs par semaine.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 <!-- tableau id=p122-t146 pages=122 -->
 - **Titre** : Indicateur de suivi 2-1-1 : Evolution de la notoriété de France 24 et RFI
@@ -3949,7 +3835,6 @@ Mode de calcul : Le pourcentage de notoriété totale est obtenu en divisant le 
 Sources des données : Afrique : TNS Sofres/Africascope. Cible : cadres et dirigeants Maghreb : TNS Sofres/Maghreboscope. Cible : cadres et dirigeants Europe : Ipsos Affluent /EMS. Cible : cadres et dirigeants
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 123 -->
 
 ### INDICATEUR 2.2 Audience des offres numériques
 
@@ -4011,7 +3896,6 @@ Sources des données : Digital Analytix de ComScore.
 Chaque semaine, en audience mesurée, France 24 rassemble 45,9 millions de téléspectateurs (+10,9 % par rapport à 2013), RFI compte 37,3 millions d’auditeurs (+7,5 %) et Monte Carlo Doualiya 7,3 millions (+4,3 %). Les trois chaînes du groupe cumulent 23,5 millions de visites dans leurs univers nouveaux médias chaque mois (versus 22,5 millions en 2013).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 TV5 Monde poursuit son objectif de développer la présence française et francophone dans le paysage audiovisuel mondial. En diffusion linéaire, les résultats de TV5 Monde sont très satisfaisants dans la mesure où l’audience globale cumulée a atteint 35,9 millions de téléspectateurs par semaine, en hausse de 6 % par rapport à l’année précédente. Sur le plan de la diffusion non linéaire, le bilan de l’année 2014 est mitigé. La fréquentation du site de TV5 Monde connaît une seconde baisse consécutive de 20 %. Néanmoins, la consommation d’offre de programmes délinéarisés progresse de 19 % par rapport à 2013, notamment grâce aux sites agrégateurs de contenus.
 
@@ -4044,7 +3928,6 @@ En 2014, l’audience globale mesurée de TV5 Monde est de 35,9 millions de tél
 En 2014, l’audience de TV5 Monde en Afrique francophone s’est renforcée, grâce aux gains enregistrés en République Démocratique du Congo (RDC) et en Côte d’Ivoire. La chaîne reste la télévision internationale la plus regardée selon l’étude Africascope, malgré l’apparition de nouvelles offres panafricaines .
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 125 -->
 
 A Kinshasa, TV5 Monde se hisse à la 3e place des chaînes les plus regardées, en audience hebdomadaire et également en part d’audience. Elle devance très largement les autres chaînes internationales et talonne 2 télévisions locales en rassemblant chaque semaine 78 % de la population âgée 15 ans et +, soit une hausse de 22 points par rapport à 2013. Par ailleurs, TV5 Monde réalise en 2014 dans la capitale congolaise sa plus forte part d’audience depuis 5 ans (8,9 %).
 
@@ -4071,7 +3954,6 @@ En Europe l’audience sur la cible des cadres et dirigeants fléchit très lég
 Globalement, sur l’ensemble des environnements des chaînes de France Médias Monde, on note en 2014 que la fréquentation globale des environnements de France Médias Monde s’établit à 23,5 millions de visites mensuelles en moyenne, 281 millions de visites au total en 2014, soit en deux ans, une croissance de 35 %.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Une analyse plus précise de ce résultat donne les indications suivantes :
 
@@ -4092,7 +3974,6 @@ TV5 Monde : Les usages des internautes ont changé : ils consultent de plus en p
 TV5 Monde continue d’enrichir son offre de contenus vidéos sur ses supports numériques propres (à travers notamment TV5MONDE+INFO, qui permet de suivre l’information en continu ou encore son site d’apprentissage du français, qui propose des contenus renouvelés et enrichis), mais aussi sur les plateformes de partage ou les réseaux tels Youtube, Dailymotion ou Facebook. Au total en 2014, 3,3 millions de vidéos TV5 Monde ont été vues tous les mois, que ce soit sur les sites de TV5 Monde ou sur les réseaux sociaux, en hausse de 1 % par rapport à 2013.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 127 -->
 
 ### OBJECTIF N° 3 Assurer la maîtrise de l'emploi et de la masse salariale et optimiser la gestion
 
@@ -4138,7 +4019,6 @@ Note complémentaire : La part de financement de TV5 Monde ne faisant pas appel 
 Source des données : TV5 Monde.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ### INDICATEUR 3.2 Part des charges de personnel dans les charges d'exploitation
 
@@ -4197,7 +4077,6 @@ Commentaires techniques :
 En 2012, la méthode de décompte des effectifs non permanents en ETP a été revue par France Médias Monde et TV5 Monde. La base annuelle du décompte jour a été harmonisée à 190 jours pour les permanents comme pour les non permanents dont la base annuelle était de 235 jours chez RFI et 214 jours chez France 24.Pour TV5 Monde, le calcul des ETP pour les personnels non-permanents a été aligné sur celui des permanents, soit sur une base de 187 jours par an  Les données 2011 ont été retraitées en conséquence.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 129 -->
 
 Note complémentaire pour TV5 Monde :
 
@@ -4246,7 +4125,6 @@ En 2014, TV5 Monde est parvenue, de façon générale, à optimiser sa gestion, 
 La part des ressources propres dans les produits d’exploitation passe de 3,3 % à 3,1 % entre 2013 et 2014, soit une diminution de 0,2 points.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 Cette évolution est liée à la baisse des subventions européennes et des refacturations de prestations qui trouvent leur contrepartie en diminution de charges à due concurrence. Ces baisses n’ont donc pas d’impact en termes de résultat. En neutralisant ces effets,  l’indicateur 3.1 passe de 3,3 % à 3,5 % entre 2013 et 2014, soit une augmentation de 0,2 points, en raison de la nette amélioration des recettes publicitaires qui passent de 3,1 M€ en 2013 à 3,7 M€ en 2014, ce qui est principalement dû à l’augmentation du chiffre d’affaires publicitaire net de la chaîne de France 24. Après une année 2013 en net repli, le niveau de chiffre d’affaires net chaîne 2014 a retrouvé en 2014 un niveau équivalent à celui de 2012.
 
@@ -4279,7 +4157,6 @@ Les effectifs 2014 s’élèvent à 1762 ETP (permanents + non permanents en éq
 Conformément à ses engagements, France Médias Monde a réduit en 2014 son taux de précarité. Ainsi, le taux de recours au personnel non permanent est passé de 30,6 % en 2013 à 27,6 % en 2014.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Action audiovisuelle extérieure Programme n° 115 131 -->
 
 ### TV5 Monde
 
@@ -4302,7 +4179,6 @@ La part des frais généraux dans les charges d’exploitation de France Médias
 En 2014, la part des frais généraux rapportés aux charges d’exploitation a légèrement progressé (+0,3 points), les frais généraux augmentant de 1,95%, tandis que les charges d’exploitation baissaient de 0,42%. Les fonctions supports ont été fortement impliquées dans les processus de renégociation du bail des locaux de l’Avenue de Wagram, mais l’augmentation des dépenses est essentiellement liée à la gestion des ressources humaines, avec la mise en place du nouvel accord d’entreprise et le processus d’intégration des non-permanents. Ces opérations ont également entraîné des coûts d’experts et de conseils. La renégociation du bail des locaux de l’avenue de Wagram s’est concrétisée par un accord intervenu début 2015, impliquant des économies substantielles à compter de 2015. Par ailleurs, le retour de France Télévisions comme actionnaire principal et l’association de TV5 Monde aux appels d’offres du groupe ont ouvert, dans ce domaine, d’intéressantes perspectives de synergies, dont certaines ont déjà permis de réduire les frais de fonctionnement de l’entreprise et de compenser l’augmentation mécanique de certains postes de dépenses, comme les impôts et taxes.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4339,7 +4215,6 @@ En 2014, la part des frais généraux rapportés aux charges d’exploitation a 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Action audiovisuelle extérieure Programme n° 115 133 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4366,7 +4241,6 @@ En 2014, la part des frais généraux rapportés aux charges d’exploitation a 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Action audiovisuelle extérieure Programme n° 115 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p134-t237 pages=134 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4384,7 +4258,6 @@ En 2014, la part des frais généraux rapportés aux charges d’exploitation a 
 (*) y.c. FDC et ADP
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Action audiovisuelle extérieure Programme n° 115 135 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4432,7 +4305,6 @@ Le montant du PLF a été diminué de -1,5 M€ dans la LFI.
 L’intégralité de la réserve de précaution en AE et en CP a été levée à la fin du mois de novembre.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p136-t161 pages=136 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4467,7 +4339,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Action audiovisuelle extérieure Programme n° 115 137 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4515,7 +4386,6 @@ L’année 2014 s’est inscrite dans le cadre du Contrat d’Objectifs et de Mo
 - le développement des nouveaux médias ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Après la refonte des sites internet des 3 antennes de FMM en 2013 (et début 2014 pour RFI), le groupe a poursuivi en 2014 la mise en œuvre progressive de sites et d’applications dédiées au service de ces mêmes antennes et accessibles sur tous les nouveaux supports de diffusion ainsi que son développement sur les réseaux sociaux (Facebook, Twitter) et plate-formes partenaires (YouTube, iTunes, MSN, etc.) ;
 
@@ -4538,7 +4408,6 @@ Sur le plan financier, France Médias Monde a réalisé en 2014 un résultat net
 - Une baisse des autres ressources propres qui passent de 5,0 M€ en 2013 à 4,1 M€ en 2014. Cette baisse est principalement liée à la diminution des subventions européennes de 0,7 M€ et à la baisse des refacturations de prestations à hauteur de 0,1 M€. Hors ces baisses de recettes (qui trouvent leur contrepartie en diminution de charges à due concurrence et n’ont donc pas d’impact en termes de résultat), les autres ressources propres sont restées stables par rapport à 2013 à 1,2 M€. Les autres produits d'exploitation prennent en compte uniquement les reprises de subvention d’investissement à due concurrence des dotations aux amortissements liées à la quote-part des investissements de France 24 financés jusqu’en 2012 selon cette méthode.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Action audiovisuelle extérieure Programme n° 115 139 -->
 
 En 2014, les charges d’exploitation s’élèvent à 249,4 M€, en augmentation de 1,8 M€ par rapport à 2013, soit +0,7 %. Les principaux facteurs d’évolution entre 2013 et 2014 sont les suivants :
 
@@ -4551,7 +4420,6 @@ En 2014, les charges d’exploitation s’élèvent à 249,4 M€, en augmentati
 - la poursuite en 2014 des efforts d’économies et gains de productivité sur l’ensemble des fonctions supports, les frais de fonctionnement généraux et les provisions de l’entreprise. FMM a également bénéficié en 2014, à titre exceptionnel, d’économies ponctuelles importantes, notamment sur ses charges sociales liées à la récupération de certaines cotisations sociales trop payées sur la période 2011 – 2013 (pour un montant de 2,2 M€) et certains litiges contentieux (pour un montant de 1,6 M€). Outre le fait de diminuer les frais généraux de FMM, les gains de productivité et les économies ponctuelles réalisés en 2014 ont permis à l’entreprise de financer les coûts de fonctionnement exceptionnels liés à la migration en haute définition des équipements TV (formation aux nouveaux outils, renfort de personnels, etc.) et au renouvellement des décors. En matière de charges de personnel, l’année 2014 aura été marquée pour France 24 par une activité conjoncturelle atypique prenant en compte les effets de la migration en HD des outils TV et des nouveaux décors (formation importante ayant entraîné un recours accru aux remplacements), une actualité internationale très dense et simultanée ainsi que l’effet en année pleine des nouvelles grilles de programmes (notamment l’assouplissement du parallélisme des antennes francophone, anglophone et arabophone de France 24). RFI aura dû faire face à une augmentation importante des remplacements de personnels permanents en longues maladies. Sur ces bases, les charges de personnel se sont élevées en 2014 à 132,7 M€ (base comptes 64), en hausse de 6,4M€ soit 5 % par rapport à 2013. Leur augmentation par rapport à 2013 prend en compte, outre les effets décrits ci-dessus, les glissements de la masse salariale (automatismes et mesures individuelles dans le cadre de la NAO), l’internalisation de certains prestataires sur des fonctions stratégiques ainsi qu’une augmentation significative de la variation de provision pour congés. Plus généralement, il convient de rappeler que la masse salariale représente 53 % des charges d’exploitation de l’entreprise, et plus de 70 % du budget des rédactions. Les effectifs 2014 s’élèvent à 1 762 ETP (permanents + non permanents en équivalent temps plein), en hausse de 48 ETP (+2,8%) par rapport à 2013 et 48 ETP au-dessus de l’objectif 2014 du COM. Cette évolution est due aux renforts de personnel dans le cadre du passage à la HD (6 ETP), aux internalisations de certains prestataires (10 ETP), à l’effet en année pleine des nouvelles grilles de programmes et au recours à des personnels non-permanents supplémentaires, non prévus au budget, pour assurer la couverture par France 24 d’une actualité très forte et simultanée en 3 langues (22 ETP) ainsi qu’à l’augmentation des remplacements sur les longues maladies pour RFI (10 ETP). Conformément à ses engagements, France Médias Monde a réduit en 2014 son taux de précarité. Ainsi, le taux de recours au personnel non permanent est passé de 30,6 % en 2013 à 27,6 % en 2014.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Malgré une progression limitée de l’ensemble de ses ressources (+0,5 %), France Médias Monde a pu consolider en 2014 ses acquis et préserver l’essentiel de ses projets de développement grâce à la poursuite de ses efforts d’économies et de productivité ainsi que grâce à des économies ponctuelles, ceci dans le respect d’un résultat net à l’équilibre. Le compte de résultat analytique 2014 de France Médias Monde se présente comme suit :
 
@@ -4562,7 +4430,6 @@ Les ressources En 2014, la dotation publique s’est élevé à 500 K€, en bai
 Les charges Comme en 2013, les charges de la CIRT s’élèvent à 1,25 M€ et correspondent essentiellement aux rémunérations des journalistes francophones mis à la disposition de la radio franco-marocaine Médi1.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Action audiovisuelle extérieure Programme n° 115 141 -->
 
 Le résultat L’exercice 2014 dont les comptes ne sont pas encore disponibles, devrait aboutir selon les dernières estimations à un résultat net déficitaire de 750 K€. Ce déficit sera intégralement absorbé par la trésorerie de la société qui a été abondée du résultat exceptionnel de 1 M€ réalisé dans le cadre de la vente de 35 % des parts de la régie publicitaire marocaine Régie 3 en 2013.
 
@@ -4600,7 +4467,6 @@ Dans le cadre de ce plan stratégique  TV5 Monde s’est employée à :
  renforcer ses liens avec l’Afrique : déclaration des chefs d’états à l’occasion du Sommet de la Francophonie de Dakar en novembre 2014 et de gouvernements francophones soutenant la diffusion de la chaîne, installation d’un troisième relais hertzien de TV5 Monde en République Démocratique du Congo, accroissement des acquisitions de programmes africains (fictions notamment) et de leur présence à l’antenne de TV5 Monde Afrique, opérations spéciales sur le Continent…
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
  déployer la diffusion de ses chaînes en Haute Définition en France (février 2014), au Maghreb et au Moyen-Orient (mars 2014), sur une partie de l’Asie (avril 2014), aux États-Unis  (juin 2014), dans la zone Asie-Pacifique (septembre 2014).
 
@@ -4631,7 +4497,6 @@ Les offres en mobilité, nourries par les productions propres (comme toutes les 
 En 2014, TV5 Monde a poursuivi la mise en œuvre de la nouvelle convention d’entreprise, signée fin décembre 2012 par l’ensemble des organisations représentatives du personnel. Des dispositions complémentaires ont été négociées et signées par l’ensemble des organisations, courant 2014, visant à faciliter et clarifier la mise en œuvre de la convention quant au fonctionnement de la CCMI (Commission de concertation sur les mesures individuelles) et aux modalités de calcul et d’attribution des mesures.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2014 JUSTIFICATION AU PREMIER EURO Action audiovisuelle extérieure Programme n° 115 143 -->
 
 ### 2. LES COMPTES EN 2014
 
@@ -4656,7 +4521,6 @@ Les coûts de diffusion, distribution, promotion et marketing mondiaux apparaiss
 Les dépenses de fonctionnement général (hors taxe sur les salaires) ont légèrement progressé de 0,3M€ (+2,7 %) pour atteindre 12 M€, soit 11,2 % des charges d’exploitation en 2014. Outre la progression de 4,7 % des impôts et taxes, cette progression est principalement imputable aux moyens supplémentaires nécessités par la gestion des ressources humaines (négociation des nouveaux accords, mise en place et conduite du processus d’intégration des intermittents et pigistes), ainsi qu’aux coûts liés à la renégociation du bail des locaux de l’avenue de Wagram qui générera des économies substantielles pour l’entreprise à compter de 2015.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 Par ailleurs, TV5 Monde a dû, par prudence, constituer (en résultat exceptionnel) des provisions importantes pour couvrir les risques liés aux contentieux initiés par certains des personnels intermittents et pigistes pour tenir compte de l’aléa judiciaire. Le compte de résultat 2014 consolidé de TV5 Monde, avec ses filiales nord-américaines et argentine, qui totalise 109,4 M€ de recettes d’exploitation, a été exécuté à l’équilibre.
 

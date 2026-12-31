@@ -71,7 +71,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Médias 7 -->
 
 ### RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
@@ -97,7 +96,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias Mission RÉCAPITULATION DES CRÉDITS PLR 2006 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -112,7 +110,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Médias 9 -->
 
 ### PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -133,7 +130,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 Programme n° 180 Presse 11 -->
 
 ### PROGRAMME 180
 
@@ -149,7 +145,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -162,7 +157,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 Le 17 janvier 2007, Laurence Franceschini a remplacé Patrick Raude en tant que responsable du programme. La presse écrite contribue de manière essentielle à l’information des citoyens et à la diffusion des courants de pensées et d’opinions. Ce support permet en effet une appropriation active de l’information, une mise en perspective des événements, une confrontation des commentaires et des analyses, et à travers cela, la construction d’une véritable conscience culturelle et politique. Sa vitalité et son avenir sont ainsi des enjeux majeurs de notre vie démocratique. C'est la raison pour laquelle l’État s’attache, de longue date, à garantir la liberté de la presse, à soutenir le développement de sa diffusion, à conforter les conditions de son pluralisme et de son indépendance, et à favoriser sa modernisation. La modernisation du secteur constituant un objectif intermédiaire, la stratégie de l’État en matière d’aides à la presse poursuit en définitive deux objectifs fondamentaux : le développement de la diffusion de la presse et la préservation de son pluralisme et de sa diversité. Ces axes majeurs de la politique publique en faveur de la presse se retrouvent dans les principaux objectifs de performance retenus pour le programme. L’année 2006 a été marquée par d’importantes évolutions du cadre d’intervention publique dans le secteur. La budgétisation du fonds d’aide à la modernisation de la presse, répondant au souhait exprimé par un rapport parlementaire en 2004, a permis, d’une part, d’améliorer l’information du Parlement en rassemblant au sein d’un même programme la plupart des crédits d’aides à la presse et, d’autre part, d’instituer un mécanisme comptable (autorisation d’engagement / crédit de paiement) plus adapté au type de dépenses prises en charge par le fonds, à savoir essentiellement des dépenses d’investissement. 2006 a aussi vu l’extension à la presse quotidienne en régions du dispositif d’aide à la modernisation sociale mis en œuvre pour la presse quotidienne nationale en 2005. Ce mécanisme permet de traiter les sureffectifs apparus dans les services chargés de la fabrication des journaux, dans une phase de modernisation accélérée des processus de production. Enfin, 2006 a vu la signature d’un avenant au contrat d’objectifs et de moyens conclu en 2003 avec l’Agence France-Presse afin de permettre à l’Agence de s’engager plus résolument sur les terrains de l’image et du multimédia. Par ailleurs, en accord avec les exigences de transparence et d’efficacité posées par la LOLF, l’effort de rénovation des aides à la presse engagé depuis 2004 s’est poursuivi, répondant au triple souci de simplifier les procédures, de recentrer le soutien public sur le « cœur de cible » que constitue la presse quotidienne d’information politique et générale et de privilégier davantage les aides aux projets. D’un point de vue opérationnel, ce mouvement s’est accompagné en 2006 du lancement du processus de dématérialisation de certaines procédures permettant de fiabiliser et d’accélérer le traitement des dossiers. Comme le montrera l’analyse des indicateurs de performance du programme, malgré les importantes difficultés que connaît toujours le secteur, le bilan qui peut être tiré de l’année 2006 est satisfaisant quant à l’atteinte des objectifs assignés à la politique publique du soutien à la presse écrite. Ainsi, les objectifs de performance poursuivis par le programme « presse » ont été atteints et même dépassés en 2006. L’AFP a connu un résultat net positif pour la première fois depuis 1979, grâce à la cession d’une filiale importante, tandis que le nombre de titres d’information politique et générale a progressé. Quant à la diffusion des titres, les indicateurs démontrent une érosion moins marquée des titres les plus aidés par rapport à l’ensemble de la presse écrite.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 13 -->
 
 Ce rapport annuel de performance est donc l’occasion de constater que les instruments que s’est donné l’État pour atteindre ses objectifs, s’ils restent perfectibles, ont montré leur adéquation aux besoins du secteur et une certaine efficacité. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -189,7 +183,6 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 - INDICATEUR 4.2 : Nombre de quotidiens d’information politique et générale.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -224,7 +217,6 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 180 Presse 15 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -249,7 +241,6 @@ Ce rapport annuel de performance est donc l’occasion de constater que les inst
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -266,7 +257,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 180 Presse 17 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -283,7 +273,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -315,7 +304,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 180 Presse 19 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -354,7 +342,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -386,7 +373,6 @@ Il est indiqué de se référer au tome II de l’annexe au projet de loi de fin
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier, telles que précisées dans le projet annuel de performances. Lorsque le programme de rattachement d'une dépense fiscale a été modifié depuis les PAP pour 2006, cette dernière est présentée dans les RAP 2006 conformément à cette imputation améliorée. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure dans le tableau, la lettre « ε » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de ce document. Dans ce dernier cas, le lecteur pourra se reporter au PAP ou au tome II de l’annexe « Évaluation des voies et moyens » associés au PLF 2007, où il trouvera une première actualisation de l'estimation pour 2006.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 21 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -407,14 +393,12 @@ Action n°01 (32,57%)
 Action n°02 (67,43%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
 Les aides accordées par l’État au secteur de la presse écrite constituent l'un des volets de la politique de la communication, qui vise à faciliter l’exercice de la liberté d’expression et de la liberté d’information indispensables à la vie démocratique. Les aides à la presse écrite prennent la forme d’aides directes et d’aides indirectes. Les aides directes dont les crédits sont inscrits au sein de la mission « Médias » sont destinées à soutenir la diffusion des publications de presse, à permettre le maintien de celles qui bénéficient de faibles ressources publicitaires et à soutenir la modernisation de la presse écrite. Il faut cependant préciser qu’une partie de l’aide au transport postal de la presse, l’aide à la distribution en zones peu denses, voit ses crédits inscrits au sein du programme « Développement des entreprises » de la mission « Développement et régulation économique ». Figurent également au sein de ce programme les crédits consacrés par l’État au financement des abonnements qu’il souscrit auprès de l’Agence France-Presse (AFP). La mise en œuvre de la politique publique présentée dans ce programme s'appuie également sur des dépenses fiscales en faveur de la presse. Le taux « super réduit » de la TVA réservé depuis 1977 aux quotidiens et assimilés a été étendu à tous les périodiques à partir du 1er janvier 1989, par l'article 88 de la loi n° 87-1060 du 30 décembre 1987. L'imposition des publications de presse au taux de TVA de 2,10 % a représenté, par rapport à l'assujettissement au taux réduit de 5,5 %, une dépense fiscale de 190 millions d'euros en 2004, de 200 millions d’euros en 2005 et de 205 millions d’euros en 2006. Les dispositions de l'article 39 bis A du code général des impôts permettaient, jusqu'au 31 décembre 2006, aux entreprises de presse éditant soit un quotidien ou un hebdomadaire, soit une publication mensuelle ou bimensuelle consacrée pour une large part à l'information politique d'affecter en franchise d'impôt une partie de leurs profits à des investissements nécessaires à leur exploitation. Les entreprises concernées pouvaient ainsi retrancher de leur bénéfice imposable, dans certaines limites, soit les dépenses effectuées au cours de l'exercice pour l'acquisition d’équipements, soit une provision destinée à leur permettre de faire face au financement ultérieur de ce type d'investissements. La dépense fiscale relative à cette aide indirecte a correspondu à 3 M€ en 2004 et à moins de 500 000 € pour les années 2005 et 2006. Ce dispositif, a été prorogé jusqu’en 2010 par la loi de finances pour 2007 qui a introduit deux aménagements : le resserrement du champ des bénéficiaires autour de la seule presse d’information politique et générale pour les publications non quotidiennes et l’extension du périmètre des investissements éligibles à la prise de participation dans d’autres entreprises de presse ou des entreprises intervenant dans la chaîne de fabrication ou de distribution de la presse. Par ailleurs, un nouveau mécanisme de réductions d’impôts sur les sociétés est dorénavant prévu pour les entreprises entrant dans le capital des entreprises de presse éditant des publications d’informations politiques et générales (article 220 undecies). La réduction d’impôt est égale à 25 % du montant des sommes versées au titre des souscriptions en numéraire au capital de ces sociétés. D’autres mécanismes n’impactant pas directement les finances de l’État complètent le dispositif de soutien à la presse. Sur le plan fiscal, on peut évoquer l’exonération de la taxe professionnelle pour les entreprises de presse, la faculté pour les collectivités locales d’exonérer les diffuseurs de presse de la taxe professionnelle ou l’allocation forfaitaire pour frais d’emploi des journalistes. Sur le plan des cotisations sociales, on peut mentionner le régime dérogatoire de calcul des cotisations des vendeurs colporteurs et des porteurs de presse, les modalités de calcul des cotisations sociales des journalistes et le statut social des correspondants locaux de presse. Dans le tableau ci-après, ne sont intégrées que les aides ayant une incidence directe sur le budget de l’État dont l’évaluation fine a pu être établie par la direction générale des impôts.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 23 -->
 
 <!-- tableau id=p023-t117 pages=23 -->
 | Dépense fiscale | Estimation définitive pour 2004 | Estimation définitive pour 2005 | Estimation définitive pour 2006 |
@@ -431,7 +415,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -457,7 +440,6 @@ Précisions méthodologiques : Ces données représentent le nombre de clients u
 L’indicateur retenu pour cet objectif (la pénétration commerciale par zone géographique) permet de mesurer le degré de réalisation du contrat d’objectifs et de moyens (COM) qui lie l’État et l’Agence, s’agissant des performances commerciales de celle-ci. La cible fixée est en effet déduite de l’objectif figurant dans le COM, à savoir un accroissement du rayonnement international de l’Agence, à travers une augmentation significative de ses clients directs dans toutes les zones géographiques du monde. L’observation de l’indicateur (à partir des données 2004 retraitées) fait apparaître une progression du nombre de clients toutes zones confondues de 4,5% en 2005, contre 3,46% initialement prévu. Cette tendance s’est confirmée en 2006 avec une progression, de 5,39%, contre 2,40%  initialement prévus. La valeur-cible fixée pour 2007, dernière année du COM, à 3 767 (PAP 2006) puis à 3 950 clients (PAP 2007) a donc d’ores et déjà été dépassée par les résultats 2006.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 25 -->
 
 ### OBJECTIF n° 2 : Veiller à l’efficacité de la gestion de l’AFP (du point de vue du citoyen)
 
@@ -484,7 +466,6 @@ Précisions méthodologiques : les chiffres sur le réalisé sont donnés au tau
 Les indicateurs de cet objectif s’appuient sur les données les plus significatives (résultat net, excédent brut d’exploitation) et permettent de mesurer le degré de réalisation du contrat d’objectifs et de moyens (COM) qui lie l’État et l’Agence, s’agissant de la gestion financière de celle-ci. La cible retenue pour chaque indicateur correspond à l’objectif fixé par le COM pour l’année 2007, dernière année couverte par le contrat. Un avenant au contrat initial ayant été conclu en 2006, les chiffres de prévision pour 2006 et 2007 sont donc différents selon qu’ils font référence au PAP 2006 ou au PAP 2007. L’observation de ces deux indicateurs montre que l’AFP a atteint en 2004 et 2005 les objectifs fixés par le COM en matière de résultat net et d’EBE, aidée en cela par un effet de change favorable sur la période. Pour 2006, le résultat net est positif pour la première fois depuis 1979. Il est cependant en retrait par rapport à la norme prévue dans l’avenant au COM. Cela tient, pour l’essentiel, à l’application de conventions plus strictes de rattachement des charges à l’exercice dans le nouveau format  comptable IFRS. S’agissant de la marge d'exploitation, elle est sensiblement supérieure à l'objectif fixé dans l'avenant au COM, l'Agence ayant bénéficié d'un effet de change favorable (à taux de change constant, la marge d'exploitation est légèrement en retrait par rapport à l'objectif).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ### OBJECTIF n° 3 : Contribuer au développement de la diffusion de la presse (du point de vue du citoyen)
 
@@ -511,7 +492,6 @@ Précisions méthodologiques : L’indicateur présente l’évolution de la dif
 Pour cet objectif, les deux indicateurs visent à mesurer concrètement l’impact des aides à travers l’évolution de la diffusion des titres les plus aidés pris dans leur ensemble et l’évolution de la diffusion des titres aidés à faibles ressources publicitaires et de petites annonces, qui constituent le « cœur de cible » du dispositif d’aides publiques en faveur de la diffusion de la presse. La cible retenue pour ces deux indicateurs, à savoir la stabilité de la diffusion des titres concernés, constitue un objectif très ambitieux compte tenu de la tendance lourde, observable depuis plusieurs années, d’une forte érosion des ventes. S’agissant du premier indicateur, il permet d’observer que la baisse de la diffusion des titres les plus aidés entre 2004 et 2006 est nettement moins accusée que celle qui touche l’ensemble de la presse écrite payante (- 1,30 % contre - 3 % en volume d’après les enquêtes réalisées annuellement par le département des statistiques, des études et de la documentation de la direction du développement des médias), dans un contexte notamment marqué par l’essor de la presse gratuite (d’information en particulier), la concurrence des autres médias (télévision, radio, Internet) et la désaffection des jeunes lecteurs. S’agissant du deuxième indicateur, son évolution sur la période 2004-2006 permet d’observer une érosion des ventes des titres bénéficiant des aides au pluralisme d’un peu plus de 3 %. Toutefois, si l’on exclut la situation particulière du quotidien  France Soir qui a vu ses ventes s’effondrer de près de 55 % en 2006, faute de parutions pendant près de 2 mois, la situation générale est bien plus favorable puisque l’indicateur évolue positivement (+ 3,13 %) sur la même période. OBJECTIF n° 4 : Veiller au maintien du pluralisme de la presse (du point de vue du citoyen)
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
 <!-- tableau id=p027-t246 pages=27 -->
 - **Titre** : INDICATEUR 4.1 : Nombre de titres d’information politique et générale.
@@ -536,7 +516,6 @@ Source des données : Commission paritaire des publications et agences de presse
 Le deuxième objectif assigné à la politique publique des aides directes à la presse est décliné à travers deux indicateurs qui visent à faire apparaître la diversité des titres de presse contribuant le plus significativement à l’information du citoyen et au débat démocratique. Sont ainsi observées : d’une part, l’évolution du nombre total de titres nationaux et locaux d’information politique et générale, toutes périodicités confondues ; d’autre part, l’évolution du nombre de quotidiens nationaux et locaux d’information politique et générale. Le rôle de l’État en la matière ne saurait être d’agir directement sur la création de titres nouveaux, et se limite par conséquent à préserver les conditions actuelles d’expression du pluralisme en luttant contre les disparitions de titres. C’est pourquoi la cible minimale assignée aux deux indicateurs retenus est là encore la stabilité. On peut observer en 2005 comme en 2006 une progression favorable aux deux indicateurs, conformément aux prévisions, révisées à la hausse dans le PAP 2007.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -574,7 +553,6 @@ Le deuxième objectif assigné à la politique publique des aides directes à la
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
 
@@ -639,7 +617,6 @@ sur 2007
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -687,7 +664,6 @@ Les autorisations d’engagement et les crédits de paiements ont été consomm�
 L’accord signé le 22 juillet 2004 entre l’État, la presse et La Poste institue un nouveau dispositif d’aides publiques au transport postal de la presse. L’ancien système, dans lequel une subvention unique de 290 M€ était versée annuellement à l’opérateur postal, fait place à deux aides distinctes, correspondant à deux objectifs clairement identifiés :
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 31 -->
 
 - une aide forfaitaire à l’exemplaire pour la diffusion postale des publications d’information politique et générale et des quotidiens d’information politique et générale à faibles ressources publicitaires ou de petites annonces, destinée à favoriser le pluralisme de l’information (« aide au pluralisme »). Un mécanisme correcteur est associé à cette aide afin de limiter les variations tarifaires les plus importantes et les distorsions liées aux différences de poids entre les titres concernés ;
 
@@ -702,7 +678,6 @@ En application de l’article 41 du cahier des charges de la SNCF, approuvé par
 Un certain nombre de journaux recourent à l’impression décentralisée pour assurer leur impression en province. Cette technique présente pour les quotidiens un triple intérêt : elle permet un bouclage plus tardif pour les quotidiens nationaux, améliorant leur attractivité pour le lecteur ; elle autorise, le cas échéant, la réalisation de pages locales dans les imprimeries satellites ; elle allège les coûts de transport. Les règles régissant le fonds d’aide à l’impression décentralisée sont fixées par le décret n° 2004-595 du 22 juin 2004 modifié. Ce fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. Le bénéfice du fonds est réservé, depuis 2005, aux titres présentant le caractère « d’information politique et générale ». La 1ère section est destinée à alléger les coûts d’impression décentralisée des quotidiens appartenant à une société coopérative d’impression associant au moins trois sociétés éditrices n’ayant aucun lien capitalistique entre elles. Cette section est destinée à répondre aux difficultés spécifiques que rencontre le système coopératif d’impression décentralisée des quotidiens nationaux, dont il importe de préserver la pérennité.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 La 2nde section est destinée, à titre transitoire, à rembourser en partie les dépenses résultant de l’utilisation par les quotidiens des réseaux et services de télécommunications pour leur transmission en vue de leur impression décentralisée. Pour les deux sections, les crédits alloués sont répartis entre les bénéficiaires au prorata du nombre de pages transmises pour le compte de chacun d’entre eux au cours de l’année précédant celle de l’attribution de l’aide. Conformément aux prévisions de la loi de finances initiale, les crédits nécessaires à l’attribution de ces subventions ont atteint, en 2006, 350 000 € et ont été consommés dans leur totalité en AE et en CP.
 
@@ -715,14 +690,12 @@ L’aide à la distribution et à la promotion de la presse française à l’é
 L’aide à la presse hebdomadaire régionale est destinée à favoriser sa diffusion. Les règles régissant le fonds d’aide à la presse hebdomadaire régionale sont fixées par le décret n° 2004-1312 du 26 novembre 2004. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. La 1ère section du fonds est destinée à favoriser la diffusion des publications vendues au numéro et respectant un certain nombre de conditions posées par le décret n° 2004-1312 du 26 novembre 2004 (principalement en matière de contenu, de nombre de parutions et de prix de vente). L’aide attribuée à chaque titre est calculée en multipliant le taux unitaire de subvention par le nombre moyen d’exemplaires effectivement vendus au numéro au cours de l’année précédant l’année d’attribution de l’aide. La diffusion prise en compte ne peut toutefois être inférieure à 2 000 exemplaires, ni supérieure à 20 000 exemplaires par parution. La 2nde section est réservée aux publications qui, ayant satisfait aux conditions de la 1ère section, sont majoritairement diffusées par abonnement postal et dont les numéros pèsent moins de 100 grammes. L’aide attribuée à chaque titre est calculée en multipliant le taux unitaire de subvention par le nombre d’exemplaires effectivement vendus par abonnement postal au cours de l’année précédant l’année d’attribution de l’aide. La diffusion prise en compte ne peut toutefois être supérieure à 10 000 exemplaires par parution. Les aides versées au titre de la 2nde section peuvent se cumuler avec les aides versées au titre de la 1ère. Le total des crédits prévu pour financer l’aide à la presse hebdomadaire régionale en 2006, fixé à  1 420 000 € en LFI, a été consommé à hauteur de 1 352 595 € (en AE et en CP).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 33 -->
 
 ### Sous-action n° 1-6 : Aide au portage de la presse
 
 L’aide au portage, réservée aux quotidiens, est destinée à soutenir le développement de ce mode de distribution des journaux qui présente, pour la presse quotidienne, un intérêt tout particulier en raison des contraintes qu’impose une distribution régulière et très matinale. Les règles régissant le fonds d’aide au portage de la presse sont fixées par le décret n° 98-1009 du 6 novembre 1998. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias (le montant des crédits affectés à la 1ère section ne pouvant être supérieur à 25 % de la dotation globale du fonds). L’aide attribuée au titre de la 1ère section du fonds est fonction du nombre total d’exemplaires portés au cours de l’année précédant celle de l’attribution de l’aide (« aide au stock »). L’aide attribuée au titre de la 2nde section est fonction de la progression du nombre d’exemplaires portés au cours des deux années précédant celle de l’attribution de l’aide (« aide au flux »). Le montant total de la dotation du fonds d’aide au portage de la presse avait été fixé, pour 2006, à 8 250 000 € par la LFI. Le montant total de crédits consommés (en AE et en CP) s’est élevé à 7 858 385 €. Sous-action n° 2 : Aides au pluralisme Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires vise principalement à soutenir, d’une part, les titres qui, du fait de leur positionnement éditorial, bénéficient structurellement de recettes publicitaires faibles, et, d’autre part, les titres qui traversent de façon conjoncturelle des difficultés financières. Les règles régissant le fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires sont fixées par le décret n° 86-616 du 12 mars 1986 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias. L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens qui ne sont pas éligibles à la 1ère section et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. Afin de mieux répondre aux difficultés des quotidiens concernés, un abondement de 550 000 € a été effectué en cours d’année permettant de porter à 7 705 000 € les sommes attribuées et versées au titre des deux sections de l’aide. Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur du développement des médias.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales. L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1ère section mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal. Le total des crédits de l’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces avait  été fixé, pour 2006, à 1 400 000 € par la LFI. Il a été consommé dans sa totalité en AE et en CP. Sous-action n° 3 : Encourager la modernisation Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. Celui-ci peut notamment nécessiter des départs anticipés de salariés ainsi que des actions de formation spécifiques. La participation de l’État au coût des départs anticipés avait été estimée à 31 000 000 € en LFI 2006. Compte tenu du décalage apparu dans les négociations sociales, tant au niveau des branches qu’au niveau des entreprises, notamment s’agissant de la presse quotidienne en régions, le montant des crédits finalement consommés s’est élevé à 9 457 106 €, aussi bien en AE qu’en CP.
 
@@ -735,7 +708,6 @@ Les coûts propres à la distribution des quotidiens vendus au numéro sont actu
 L’aide à la modernisation de la diffusion a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 Initialement centré sur les projets de rénovation de l’espace de vente (mobilier et équipements directement liés à la présentation de la presse), le dispositif a été élargi en décembre 2005 afin de soutenir également les projets de modernisation informatique, à travers l’installation ou la mise à jour de matériels et de logiciels permettant d’optimiser la gestion des produits de presse. Cette extension du dispositif aux projets d’informatisation des points de vente est apparue particulièrement nécessaire dans un contexte où l’informatisation constitue un critère déterminant dans le cadre du plan de revalorisation des rémunérations actuellement mis en place par la profession. Pour 2006, la subvention moyenne avait été estimée à 1 800 € par point de vente pour un nombre de bénéficiaires potentiels estimé à 2 000 points de vente. Le montant de crédits nécessaires pour financer l’aide à la modernisation de la diffusion avait donc été fixé à 3 660 000 €. Il a été consommé dans sa totalité au cours de l’exercice budgétaire.
 
@@ -748,7 +720,6 @@ L’aide au développement des services en ligne a pour objet de soutenir les pr
 Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale permet d’accorder des subventions et des avances remboursables aux entreprises et agences de presse pour la réalisation de projets de modernisation. Depuis sa création, le fonds était adossé à un compte spécial du trésor (compte d’affectation spéciale n° 902-32 – 1ère section) lui-même alimenté par une taxe de 1 % sur certaines dépenses de publicité hors médias. Dans le cadre de la loi de finances pour 2006, il a été procédé à la budgétisation de ce fonds, par ailleurs préconisée dans un rapport effectué au nom de la Commission des finances du Sénat par M. Loridant en 2004. Dans ce contexte, la dotation budgétaire nécessaire compte tenu des besoins de modernisation du secteur avait été estimée, en LFI 2006, à 26,7 M€, dont 4 M€ spécifiquement dédiés aux projets liés au développement du lectorat de la presse quotidienne et assimilée par les jeunes. Ce montant ne concernait cependant que l’attribution de nouvelles aides. Compte tenu, d’une part, de la budgétisation du fonds et, d’autre part, du changement d’application comptable de l’État, il a été nécessaire de réengager « techniquement » en 2006 l’ensemble des conventions actives engagées jusqu’au 31 décembre 2005 dans le cadre du compte d’affectation spéciale. Cela a fortement contribué à l’élévation du niveau d’engagement sur cette sous-action, la consommation finale des crédits en AE s’élevant à 91 120 053 €
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 (22 884 580 € correspondant à des engagements nouveaux et 68 235 473 € aux engagements anciens dont 225 894 € sur le titre 7). S’agissant du montant consommé des crédits de paiement, celui-ci, dépendant finalement du rythme de mise en œuvre des projets par les entreprises, atteint 17 685 634 € (dont 209 491€ sur le titre 7).
 
@@ -761,7 +732,6 @@ Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne e
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 180 Presse 37 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -808,7 +778,6 @@ Aides à la presse
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2006 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -846,7 +815,6 @@ Le déversement externe sur le programme « presse » n’était pas prévu dans
 L’écart entre la LFI et la dépense complète résulte quasi exclusivement de l’exécution budgétaire. Le résultat n’est que très légèrement amendé par le déversement depuis le programme « coordination du travail gouvernemental ».
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2006 ANALYSE DES COÛTS Programme n° 180 Presse 39 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -874,7 +842,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 Les coûts complets du programme « presse » comprennent des charges de fonctionnement et d’intervention et, dans une moindre mesure, les charges à payer à rattacher à l’exercice 2006 (qui expliquent l’essentiel de l’écart avec la dépense complète). Ces dernières, d’un montant de 3 895 173 €, correspondent aux sommes engagées en 2006 au titre de l’aide au transport postal de la presse d’information politique et générale qui, en application de la convention de gestion, ne pourront être réglées qu’en 2007 sur production de justificatifs. Le déversement des charges de personnel et de fonctionnement depuis le programme « coordination du travail gouvernemental » a été effectué selon les mêmes règles que celles appliquées aux dépenses.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2006 Chaîne française d’information internationale Programme n° 116 41 -->
 
 ### PROGRAMME 116
 
@@ -890,7 +857,6 @@ Les coûts complets du programme « presse » comprennent des charges de fonctio
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Chaîne française d’information internationale Programme n° 116 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -923,7 +889,6 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 [^2]: 2 Plus précisément, ce programme a commencé à être diffusé avec 25 % de programmes en français et 75 % de programmes en anglais. A la suite de la signature du second avenant à la convention de subvention le 26 février 2007, ce programme est, hors décrochage, 100% anglais.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2006 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 43 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -964,7 +929,6 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Chaîne française d’information internationale Programme n° 116 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -987,7 +951,6 @@ Moyen Orient ; 100 % anglais au départ2, ce programme a vocation à être décr
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2006 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 45 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1003,7 +966,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Chaîne française d’information internationale Programme n° 116 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### 2005 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS CONSOMMÉS
 
@@ -1019,7 +981,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2006 Chaîne française d’information internationale CRÉDITS DU PROGRAMME Programme n° 116 47 -->
 
 <!-- tableau id=p047-t237 pages=47 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1047,7 +1008,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Chaîne française d’information internationale Programme n° 116 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1069,7 +1029,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 116 Chaîne française d’information internationale 49 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1083,7 +1042,6 @@ Les données des dépenses exécutées en 2005, limitées aux seuls crédits de 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Chaîne française d’information internationale Programme n° 116 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1102,7 +1060,6 @@ Le programme 116 intitulé « Chaîne française d’information internationale 
 ACTION n° 01 : Chaîne d’information internationale
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 116 Chaîne française d’information internationale 51 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1127,7 +1084,6 @@ France 24 cible les 80 millions de foyers disposant d’une offre de télévisio
 - Afrique anglophone : Multichoice Africa - Afrique francophone : CanalSat Horizons - Allemagne : Premiere, Arena, Kabel Deutschland, Kabel BW, ISH/IESY, Kabelkiosk (EWT, Primacom...) - Angleterre, Irlande : SKY – Autriche : Premiere - Belgique : Coditel, TV Vlaanderen - Espagne : Digital +, Orange TV - Etats Baltes : STV, Izzy TV, Balticom, SIOL TV - Europe Centrale : UPC Direct - France : TPS, CanalSat, NOOS-Numéricable, Erenis - Golfe : ADD, Orbit, Showtime, E-Vision - Grèce, Chypre : Nova, Vivodi, Primetel - Israël : Yes, Hot - Italie : Sky Italia - Maroc : Maroc Telecom - Pays-Bas : Canal Digitaal, CAIW - Pologne : Cyfra +, Polsat, Telekom Polska - Portugal : TV Cabo
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Chaîne française d’information internationale Programme n° 116 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 - Roumanie : Max TV, INES - Suisse : Naxoo, Cablecom, DigiTV France 24 a également élargi sa zone de diffusion en parvenant à être distribuée sur le câble à Washington DC sur ComCast Digital (1,2 millions de foyers), et au siège de l’Organisation des Nations Unies à New York. OBJECTIF n° 2 : Développer la reprise des programmes de la CFII par les chaînes étrangères (du point de vue du citoyen)
 
@@ -1154,14 +1110,12 @@ Outre l’achat de programmes notamment à TF1, aux chaînes de France Télévis
 Source des données : FRANCE 24
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 116 Chaîne française d’information internationale 53 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’indicateur « Part de la masse salariale dans le budget total » pour l’année 2006 a été respecté. Toutefois, la valeur de cet indicateur en 2006 n’est pas significative de la performance de l’entreprise sur une année normale. En effet, France 24 a recruté son personnel tout au long de l’année 2006 et n’a donc pas eu à supporter des charges de personnels en année pleine.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1197,7 +1151,6 @@ L’indicateur « Part de la masse salariale dans le budget total » pour l’an
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 55 -->
 
 <!-- tableau id=p055-t174 pages=55 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1221,7 +1174,6 @@ L’indicateur « Part de la masse salariale dans le budget total » pour l’an
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1254,7 +1206,6 @@ Suite à la signature fin 2005 de l’ensemble des textes fondateurs de la chaî
 -43 % liés à la création et au lancement (frais de création et d’installation de la société, frais de recrutement du personnel, frais d’opérations de lancement) ; - 20 % de frais généraux ; - 16 % dédiés aux antennes (achats de droits, partenariats AFP, FTV, TF1…) ; - 15 % de frais d’exploitation des moyens technologiques ; - 5 % de dépenses de distribution (frais de diffusion par satellites, frais de référencement). Les frais de personnel ont représenté 27% du budget total de l’entreprise. Par ailleurs, les investissements de France 24, d’un montant de 25M€, ont été utilisés à hauteur de 67 % pour l’acquisition et l’installation des moyens techniques, de 28 % pour les travaux d’aménagement ainsi que pour des investissements mobiliers (2 %) et de décors (3 %).
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 57 -->
 
 France 24
 
@@ -1314,7 +1265,6 @@ France 24
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Chaîne française d’information internationale Programme n° 116 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 France 24
 
@@ -1332,7 +1282,6 @@ France 24
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 116 Chaîne française d’information internationale 59 -->
 
 France 24
 
@@ -1360,7 +1309,6 @@ TOTAL GENERAL ( I à IV ) 148.846.895,28 - -
 (2) Dont comptes courants Intragroupe -
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2006 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1406,7 +1354,6 @@ Chaine francaise d’information internationale
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2006 Chaîne française d’information internationale ANALYSE DES COÛTS Programme n° 116 61 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION
 
@@ -1437,7 +1384,6 @@ Le déversement externe sur le programme « chaîne française d’information i
 L’écart entre la LFI et la dépense complète résulte quasi exclusivement de l’exécution budgétaire. Le résultat n’est que très légèrement amendé par le déversement depuis le programme « coordination du travail gouvernemental ».
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2006 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 

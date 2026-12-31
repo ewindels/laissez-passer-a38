@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2023
 
@@ -304,7 +303,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # Présentation générale
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Opérateurs de l’État Notion d'opérateur de l’État PLF 2023 -->
 
 ## Notion d'opérateur de l’État
 
@@ -331,7 +329,6 @@ La notion d’opérateur de l’État structure le cadre de gouvernance budgéta
 - un contrôle direct par l’État qui ne se limite pas à un contrôle budgétaire ou économique et financier mais doit relever de l’exercice d’une tutelle ayant capacité à orienter les décisions stratégiques, que cette faculté s’accompagne ou non de la participation au conseil d’administration.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Notion d'opérateur de l’État Opérateurs de l’État 13 -->
 
 Il est également possible de qualifier d’opérateur de l’État un organisme ne répondant pas à tous les critères ci-dessus, mais considéré comme porteur d’enjeux importants pour l’État. Ainsi, d’autres critères peuvent être pris en compte, tels que :
 
@@ -364,7 +361,6 @@ Une information dédiée sur les opérateurs de l’État est fournie au Parleme
 - les emplois des opérateurs présentés dans deux tableaux : un tableau de synthèse au niveau du programme et un tableau identifiant les emplois de chaque opérateur au sein du programme concerné. Ces tableaux distinguent clairement les emplois rémunérés par le programme (qui entrent dans le plafond d’emplois de l’État) et les emplois rémunérés par les opérateurs.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Opérateurs de l’État Notion d'opérateur de l’État PLF 2023 -->
 
 ##### NOTIONS D'ODAC ET D'ORGANISME
 
@@ -379,7 +375,6 @@ Si les notions d’opérateur de l’État et d’ODAC sont proches, tous les op
 Le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique («  décret GBCP ») a créé la notion d’ « organismes ». Entités relevant du champ d’application des titres I et III de ce décret, les « organismes » ont été l’objet d’une refonte de leur régime budgétaire et comptable, avec pour objectif de garantir une meilleure maîtrise de leurs dépenses et la modernisation de leur gestion. Le champ du décret GBCP est adossé à la notion d’APU, mettant ainsi en œuvre les principes de régularité et de sincérité des comptes des APU posé à l’article 47-2 de la Constitution et permettant la mise en œuvre de la stratégie pluriannuelle des finances publiques portant sur ce même périmètre.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Paysage des opérateurs de l’État Opérateurs de l’État 15 -->
 
 ## Paysage des opérateurs de l’État
 
@@ -404,7 +399,6 @@ Le périmètre des opérateurs de l’État est marqué en PLF 2023 par l’entr
 - la COMUE – Université confédérale Léonard de Vinci, dissoute par le décret n° 2021-1832 du 24 décembre 2021 portant dissolution de l’établissement public à caractère scientifique, culturel, et professionnel « Université confédérale Léonard de Vinci ».
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérateurs de l’État Paysage des opérateurs de l’État PLF 2023 -->
 
 ##### DIVERSITÉ ET HÉTÉROGÉNÉITÉ DU PAYSAGE DES OPÉRATEURS DE L’ÉTAT
 
@@ -439,7 +433,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Paysage des opérateurs de l’État Opérateurs de l’État 17 -->
 
 <!-- tableau id=p017-t114 pages=17 -->
 | Opérateurs (hors catégories d’opérateurs) dont les effectifs sont les moins élevés | Opérateurs (hors catégories d’opérateurs) dont les effectifs sont les moins élevés | Opérateurs (hors catégories d’opérateurs) dont les effectifs sont les moins élevés |
@@ -476,7 +469,6 @@ Le champ des opérateurs se caractérise par une grande hétérogénéité quant
 Le champ des opérateurs de l’État se caractérise également par une grande variété de politiques publiques mises en œuvre, couvrant la quasi-totalité du périmètre d’intervention de l’État. Les 438 opérateurs de l’État du PLF 2023 sont rattachés à 56 programmes relevant de 25 missions différentes du budget général.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérateurs de l’État Paysage des opérateurs de l’État PLF 2023 -->
 
 ##### Certaines politiques publiques sont exclusivement mises en œuvre par des opérateurs
 
@@ -523,7 +515,6 @@ Source : PAP 2023 (somme des CP issus du tableau « Récapitulation des crédi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérateurs de l’État Paysage des opérateurs de l’État PLF 2023 -->
 
 ##### DES FINANCEMENTS RÉVÉLATEURS DE LA DIVERSITÉ DES MISSIONS DES OPÉRATEURS
 
@@ -534,7 +525,6 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 ** Cinémathèque française (CNC), ENSMIS - École nationale supérieure des métiers de l’image et du son (CNC), EPRNDP - Établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, FNAP - Fonds national des aides à la pierre (CGLLS).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Paysage des opérateurs de l’État Opérateurs de l’État 21 -->
 
 <!-- tableau id=p021-t114 pages=21 -->
 - **Titre** : Nombre de programmes financeurs
@@ -556,7 +546,6 @@ La diversité des missions confiées aux opérateurs est illustrée par la multi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérateurs de l’État Démarches de rationalisation du paysage des opérateurs PLF 2023 -->
 
 ## Démarches de rationalisation du paysage des opérateurs
 
@@ -575,7 +564,6 @@ Par ailleurs, le nombre des opérateurs peut varier en fonction de la nouvelle o
 Enfin, la création de l’établissement public chargé de la conservation et de la restauration de la cathédrale Notre-Dame de Paris, ne prévoit pas une clause spécifique de limitation dans le temps, cependant le champ de ses missions ayant une fin prévisible, il peut s’entendre que l’Établissement sera dissout passé la livraison des différents chantiers.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérateurs de l’État Financements de l’État et emplois des opérateurs PLF 2023 -->
 
 ## Financements de l’État et emplois des opérateurs
 
@@ -610,7 +598,6 @@ Par rapport à la LFI 2022, les crédits d’intervention (transferts) augmenten
 Depuis le jaune opérateurs de l’État annexé au PLF pour 2022, les modalités de prise en compte des taxes affectées aux opérateurs de l’État ont évolué, le montant retenu prenant désormais en compte le plafonnement des taxes. Le détail des taxes affectées peut être consulté dans le tome I de l’annexe « Voies et moyens » au PLF pour 2023.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Financements de l’État et emplois des opérateurs Opérateurs de l’État 25 -->
 
 <!-- tableau id=p025-t114 pages=25 -->
 | Exécution 2021 | Plafond 2021 | Reversement au BG 2021 | Versements effectifs aux opérateurs en 2021 |
@@ -643,7 +630,6 @@ Le tableau relatif aux taxes affectées présenté en annexe ne présente qu’u
 La création, à compter du PLF 2023, d’une nouvelle catégorie de dépenses -les subventions pour charges d’investissement- pour retracer les subventions accordées par l’État à ses opérateurs pour le financement de leurs investissements, a entraîné une diminution des dotations en fonds propres. Par rapport à la LFI 2022, ces dernières diminuent de -355 M€ (-61 %) et représentent, en PLF 2023, moins de 0,3 % de l’effort financier de l’État en faveur des opérateurs. Les subventions pour charges d’investissement s’établissent quant à elles à 556 M€, soit 0,7 % de l’effort financier en faveur des opérateurs.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérateurs de l’État Financements de l’État et emplois des opérateurs PLF 2023 -->
 
 ##### FINANCEMENT DE L’ÉTAT AUX OPÉRATEURS DE L’ÉTAT À PÉRIMÈTRE CONSTANT
 
@@ -691,7 +677,6 @@ En Euros. Sources : PAP 2022 et annexe du PLF 2022 « Évaluations des voies e
 A champ constant, les financements de l’État à ses opérateurs augmentent de 17 % en PLF 2023 par rapport à à la LFI 2022 mise au format 2023.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Financements de l’État et emplois des opérateurs Opérateurs de l’État 27 -->
 
 ##### EMPLOIS DES OPÉRATEURS DE L’ÉTAT
 
@@ -748,7 +733,6 @@ Cette évolution intègre :
 # Annexes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2023 -->
 
 ## Liste des opérateurs ou catégories d'opérateurs de l’État
 
@@ -954,7 +938,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2023 -->
 
 ##### DÉTAIL DES CATÉGORIES D'OPÉRATEURS
 
@@ -1001,7 +984,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 39 -->
 
 ##### CATÉGORIE : Associations de coordination technique agricole et des industries agroalimentaires
 
@@ -1061,7 +1043,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2023 -->
 
 ##### CATÉGORIE : Communautés d'universités et d'établissements
 
@@ -1110,7 +1091,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 41 -->
 
 ##### CATÉGORIE : Ecoles d'art en Région
 
@@ -1148,7 +1128,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2023 -->
 
 ##### CATÉGORIE : Ecoles et formations d'ingénieurs
 
@@ -1204,7 +1183,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 43 -->
 
 ##### CATÉGORIE : Groupe Mines Télécom
 
@@ -1253,7 +1231,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2023 -->
 
 ##### CATÉGORIE : Parcs nationaux
 
@@ -1312,7 +1289,6 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Liste des opérateurs ou catégories d'opérateurs Opérateurs de l’État 45 -->
 
 ##### CATÉGORIE : Universités et assimilés
 
@@ -1394,10 +1370,8 @@ Pour faciliter la lecture de cette liste, les 438 opérateurs figurant au PLF 20
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Opérateurs de l’État Liste des opérateurs ou catégories d'opérateurs PLF 2023 -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Financement 2022/2023 des opérateurs par le budget de l'État Opérateurs de l’État 47 -->
 
 ## Financement 2022/2023 des opérateurs par le budget de l'État
 
@@ -1438,7 +1412,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p048-t119 pages=48 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 | LFI 2022 › Autorisations d'engagement | Crédits de paiement | PLF 2023 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1490,7 +1463,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Financement 2022/2023 des opérateurs par le budget de l'État Opérateurs de l’État 49 -->
 
 <!-- tableau id=p049-t119 pages=49 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | LFI 2022 › Autorisations d'engagement | LFI 2022 › Crédits de paiement | (en milliers d'euros) PLF 2023 › Autorisations d'engagement | (en milliers d'euros) PLF 2023 › Crédits de paiement |
@@ -1543,7 +1515,6 @@ Les financements prévisionnels apportés par le budget de l’État aux opérat
 P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographique et météorologie | P162 - Interventions territoriales de l'État | P172 - Recherches scientifiques et technologiques pluridisciplinaires | P181 - Prévention des risques
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p050-t119 pages=50 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | LFI 2022 › Autorisations d'engagement | LFI 2022 › Crédits de paiement | (en milliers d'euros) PLF 2023 › Autorisations d'engagement | Crédits de paiement |
@@ -1596,7 +1567,6 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Financement 2022/2023 des opérateurs par le budget de l'État Opérateurs de l’État 51 -->
 
 <!-- tableau id=p051-t119 pages=51 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | Autorisations d'engagement | Crédits de paiement | PLF 2023 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1650,7 +1620,6 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p052-t119 pages=52-57 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | Crédits de paiement | PLF 2023 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1928,10 +1897,8 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Financement 2022/2023 des opérateurs par le budget de l'État Opérateurs de l’État 57 -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p058-t119 pages=58 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | Crédits de paiement | PLF 2023 › Autorisations d'engagement | (en milliers d'euros) › Crédits de paiement |
@@ -1984,7 +1951,6 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Financement 2022/2023 des opérateurs par le budget de l'État Opérateurs de l’État 59 -->
 
 <!-- tableau id=p059-t119 pages=59 -->
 | LFI 2022 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | LFI 2022 › Crédits de paiement | (en milliers d'euros) PLF 2023 › Autorisations d'engagement | (en milliers d'euros) PLF 2023 › Crédits de paiement |
@@ -2037,7 +2003,6 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p060-t119 pages=60-62 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs › Titres et catégories de financement | LFI 2022 › Autorisations d'engagement | LFI 2022 › Crédits de paiement | (en milliers d'euros) PLF 2023 › Autorisations d'engagement | (en milliers d'euros) PLF 2023 › Crédits de paiement |
@@ -2183,10 +2148,8 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Opérateurs de l’État Financement 2022/2023 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Financement 2022/2023 des opérateurs par le budget de l'État Opérateurs de l’État 63 -->
 
 <!-- tableau id=p063-t119 pages=63 -->
 | LFI 2022 › Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Autorisations d'engagement | LFI 2022 › Crédits de paiement | (en milliers d'euros) PLF 2023 › Autorisations d'engagement | (en milliers d'euros) PLF 2023 › Crédits de paiement |
@@ -2209,7 +2172,6 @@ P113 - Paysages, eau et biodiversité | P159 - Expertise, information géographi
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Opérateurs de l’État Financement 2022/2023 des opérateurs par les taxes affectées PLF 2023 -->
 
 ## Financement 2022/2023 des opérateurs par les taxes affectées
 
@@ -2246,7 +2208,6 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Emplois 2022/2023 des opérateurs de l'État Opérateurs de l’État 65 -->
 
 ## Emplois 2022/2023 des opérateurs de l'État
 
@@ -2442,12 +2403,10 @@ Depuis le PLF 2022 du jaune opérateurs de l’État, les modalités de prise en
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Opérateurs de l’État Emplois 2022/2023 des opérateurs de l'État PLF 2023 -->
 
 (1) Emplois pris en compte dans le T2 du ministère de rattachement (ce programme) ou sur la T2 d’un autre ministère (d’autres programmes). Concrètement, il s’agit du personnel mis à disposition (avec ou sans remboursement) de l’opérateur par un ministère.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 71 -->
 
 ## Dettes et engagements hors bilan des opérateurs de l'État (au 31/12/2021)
 
@@ -2487,7 +2446,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p072-t130 pages=72 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2531,7 +2489,6 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 73 -->
 
 ##### Agences de l'eau
 
@@ -2582,7 +2539,6 @@ Opérateur rattaché au programme 111 « Amélioration de la qualité de l'empl
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### ANAH - Agence nationale de l'habitat
 
@@ -2631,7 +2587,6 @@ Opérateur rattaché au programme 112 « Impulsion et coordination de la politi
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 75 -->
 
 <!-- tableau id=p075-t130 pages=75 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2673,7 +2628,6 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### ANGDM - Agence nationale pour la garantie des droits des mineurs
 
@@ -2718,7 +2672,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 77 -->
 
 ##### ANS - Agence nationale du sport
 
@@ -2767,7 +2720,6 @@ Opérateur rattaché au programme 354 « Administration territoriale de l'État
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### ASC - Agence du service civique
 
@@ -2813,7 +2765,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 79 -->
 
 ##### Associations de coordination technique agricole et des industries agroalimentaires
 
@@ -2861,7 +2812,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p080-t130 pages=80 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2906,7 +2856,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 81 -->
 
 <!-- tableau id=p081-t130 pages=81 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -2956,7 +2905,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p082-t130 pages=82 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3006,7 +2954,6 @@ Opérateur rattaché au programme 193 « Recherche spatiale » de la mission �
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 83 -->
 
 ##### CNM - Centre national de la musique
 
@@ -3053,7 +3000,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p084-t130 pages=84 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3098,7 +3044,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 85 -->
 
 ##### ENIM - Établissement national des invalides de la marine
 
@@ -3144,7 +3089,6 @@ Opérateur rattaché au programme 166 « Justice judiciaire » de la mission �
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### ENSTA Bretagne - École nationale supérieure de techniques avancées Bretagne
 
@@ -3189,7 +3133,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 87 -->
 
 ##### Établissement public du Marais poitevin
 
@@ -3236,7 +3179,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -3276,7 +3218,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 89 -->
 
 <!-- tableau id=p089-t130 pages=89 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3313,7 +3254,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### IFPEN - IFP Energies Nouvelles
 
@@ -3359,7 +3299,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 91 -->
 
 ##### INCa - Institut National du Cancer
 
@@ -3401,7 +3340,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### INFOMA - Institut national de formation des personnels du ministère de l'agriculture
 
@@ -3441,7 +3379,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 93 -->
 
 ##### INRIA - Institut national de recherche en informatique et en automatique
 
@@ -3487,7 +3424,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### IRSN - Institut de radioprotection et de sûreté nucléaire
 
@@ -3532,7 +3468,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 95 -->
 
 ##### LNE - Laboratoire national de métrologie et d'essais
 
@@ -3578,7 +3513,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### OFB - Office français de la biodiversité
 
@@ -3628,7 +3562,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 97 -->
 
 ##### ONF - Office national des forêts
 
@@ -3665,7 +3598,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### Opérateurs de soutien à l'enseignement supérieur et à la recherche
 
@@ -3715,7 +3647,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 99 -->
 
 ##### Réseau des œuvres universitaires et scolaires
 
@@ -3744,7 +3675,6 @@ Opérateur rattaché au programme 231 « Vie étudiante » de la mission « R
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 ##### Rmn-GP - Réunion des musées nationaux - Grand Palais
 
@@ -3785,7 +3715,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Dettes et engagements hors bilan des opérateurs Opérateurs de l’État 101 -->
 
 ##### SGP - Société du Grand Paris
 
@@ -3821,7 +3750,6 @@ Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024�
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Opérateurs de l’État Dettes et engagements hors bilan des opérateurs PLF 2023 -->
 
 <!-- tableau id=p102-t130 pages=102 -->
 - **Titre** : Engagements hors bilan (en milliers d'euros)
@@ -3860,7 +3788,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 103 -->
 
 ## Financement 2019/2021 des opérateurs par le budget de l'État
 
@@ -3971,7 +3898,6 @@ Les financements apportés par le budget de l’État aux opérateurs de l’Ét
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations économiques et développement de l'emploi | P107 - Administration pénitentiaire | P111 - Amélioration de la qualité de l'emploi et des relations du travail | P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P122 - Concours spécifiques et administration | P123 - Conditions de vie outre-mer | P131 - Création | P134 - Développement des entreprises et régulations | P147 - Politique de la ville | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P157 - Handicap et dépendance | P162 - Interventions territoriales de l'État | P174 - Énergie, climat et après-mines | P182 - Protection judiciaire de la jeunesse | P205 - Affaires maritimes, pêche et aquaculture | P215 - Conduite et pilotage des politiques de l'agriculture | P219 - Sport | P230 - Vie de l'élève | P303 - Immigration et asile | P304 - Inclusion sociale et protection des personnes | P344 - Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | P349 - Transformation publique | P362 - Écologie | P363 - Compétitivité | P364 - Cohésion | P775 - Développement et transfert en agriculture
 
@@ -3993,7 +3919,6 @@ P102 - Accès et retour à l'emploi | P103 - Accompagnement des mutations écono
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 107 -->
 
 (en milliers d'euros)
 
@@ -4064,7 +3989,6 @@ Transferts
 [^6]: 6 371 5 339 12 011 11 382 61 383 62 958
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p108-t119 pages=108 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4127,7 +4051,6 @@ Transferts
 [^10]: 10 660 4 363 5 774 7 562 52 445 20 931
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 109 -->
 
 <!-- tableau id=p109-t119 pages=109 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4168,7 +4091,6 @@ Transferts
 CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p110-t119 pages=110-111 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4217,7 +4139,6 @@ CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 111 -->
 
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P206 - Sécurité et qualité sanitaires de l'alimentation | P362 - Écologie
 
@@ -4250,7 +4171,6 @@ P107 - Administration pénitentiaire | P112 - Impulsion et coordination de la po
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p112-t119 pages=112 -->
 | Exécution 2019 › Opérateurs ou catégorie d'opérateurs Autorisations Programmes budgétaires financeurs d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4292,7 +4212,6 @@ P107 - Administration pénitentiaire | P112 - Impulsion et coordination de la po
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 113 -->
 
 <!-- tableau id=p113-t128 pages=113 -->
 - **Unité** : (en milliers d'euros)
@@ -4346,7 +4265,6 @@ P103 - Accompagnement des mutations économiques et développement de l'emploi |
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p114-t119 pages=114 -->
 | Exécution 2019 › Opérateurs ou catégorie d'opérateurs Autorisations Crédits Programmes budgétaires financeurs d'engagement de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
@@ -4387,7 +4305,6 @@ P103 - Accompagnement des mutations économiques et développement de l'emploi |
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 115 -->
 
 <!-- tableau id=p115-t119 pages=115 -->
 - **Unité** : (en milliers d'euros)
@@ -4431,7 +4348,6 @@ P103 - Accompagnement des mutations économiques et développement de l'emploi |
 P144 - Environnement et prospective de la politique de défense | P146 - Équipement des forces | P150 - Formations supérieures et recherche universitaire | P190 - Recherche dans les domaines de l'énergie, du développement et de la mobilité durables | P192 - Recherche et enseignement supérieur en matière économique et industrielle | P363 - Compétitivité
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p116-t119 pages=116-118 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs › Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4519,7 +4435,6 @@ P144 - Environnement et prospective de la politique de défense | P146 - Équipe
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p118-t509 pages=118 -->
 |  |  |  |  |  |  |  |
@@ -4542,7 +4457,6 @@ P144 - Environnement et prospective de la politique de défense | P146 - Équipe
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 119 -->
 
 <!-- tableau id=p119-t119 pages=119 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4585,7 +4499,6 @@ Subventions pour charges de service public
 [^171]: 171 578 172 451 173 343 174 496 175 639 175 667
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p120-t119 pages=120 -->
 - **Unité** : (en milliers d'euros)
@@ -4628,7 +4541,6 @@ Subventions pour charges de service public
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 121 -->
 
 <!-- tableau id=p121-t119 pages=121 -->
 | (en milliers d'euros) Exécution 2019 Exécution 2020 Exécution 2021 › Opérateurs ou catégorie d'opérateurs Autorisations Crédits Autorisations Crédits Autorisations Programmes budgétaires financeurs d'engagement de paiement d'engagement de paiement d'engagement | Crédits de paiement |
@@ -4682,7 +4594,6 @@ Transferts
 [^22]: 22 750 22 750 25 802 25 802 28 917 28 877
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p122-t119 pages=122 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4722,7 +4633,6 @@ Transferts
 (titre 3 – catégorie 32)
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 123 -->
 
 <!-- tableau id=p123-t119 pages=123 -->
 | (en milliers d'euros) Exécution 2019 Exécution 2020 Exécution 2021 › Opérateurs ou catégorie d'opérateurs Autorisations Crédits Autorisations Crédits Autorisations Programmes budgétaires financeurs d'engagement de paiement d'engagement de paiement d'engagement | Crédits de paiement |
@@ -4766,7 +4676,6 @@ Transferts
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p124-t119 pages=124-125 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs Titres et catégories de financement | Exécution 2019 › Autorisations d'engagement | Exécution 2019 › Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Exécution 2020 › Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | (en milliers d'euros) Exécution 2021 › Crédits de paiement |
@@ -4841,10 +4750,8 @@ Transferts
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 125 -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p126-t119 pages=126 -->
 | Exécution 2019 › Opérateurs ou catégorie d'opérateurs Autorisations Programmes budgétaires financeurs d'engagement | Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
@@ -4884,7 +4791,6 @@ Transferts
 P112 - Impulsion et coordination de la politique d'aménagement du territoire | P113 - Paysages, eau et biodiversité | P119 - Concours financiers aux collectivités territoriales et à leurs groupements | P123 - Conditions de vie outre-mer | P149 - Compétitivité et durabilité de l'agriculture, de l'agroalimentaire et de la forêt | P174 - Énergie, climat et après-mines | P175 - Patrimoines | P181 - Prévention des risques | P200 - Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) | P203 - Infrastructures et services de transports | P206 - Sécurité et qualité sanitaires de l'alimentation | P349 - Transformation publique | P361 - Transmission des savoirs et démocratisation de la culture | P362 - Écologie | P364 - Cohésion | P723 - Opérations immobilières et entretien des bâtiments de l'État
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 127 -->
 
 <!-- tableau id=p127-t119 pages=127 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2019 › Autorisations d'engagement | Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
@@ -4942,7 +4848,6 @@ Dotations en fonds propres
 [^2]: 2 359 2 617 1 437 1 416 10 233 5 609
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p128-t128 pages=128 -->
 - **Unité** : (en milliers d'euros)
@@ -5011,7 +4916,6 @@ P112 - Impulsion et coordination de la politique d'aménagement du territoire | 
 P350 - Jeux olympiques et paralympiques 2024
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par le budget de l'État Opérateurs de l’État 129 -->
 
 <!-- tableau id=p129-t119 pages=129 -->
 | Opérateurs ou catégorie d'opérateurs Programmes budgétaires financeurs | Exécution 2019 › Autorisations d'engagement | Crédits de paiement | Exécution 2020 › Autorisations d'engagement | Crédits de paiement | (en milliers d'euros) Exécution 2021 › Autorisations d'engagement | Crédits de paiement |
@@ -5051,7 +4955,6 @@ Subventions pour charges de service public
 [^11]: 11 012 229 11 013 109 9 821 329 9 822 458 11 363 132 11 357 902
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Opérateurs de l’État Financement 2019/2021 des opérateurs par le budget de l'État PLF 2023 -->
 
 <!-- tableau id=p130-t128 pages=130 -->
 - **Unité** : (en milliers d'euros)
@@ -5096,7 +4999,6 @@ Transferts
 (titre 6)
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Financement 2019/2021 des opérateurs par les taxes affectées Opérateurs de l’État 131 -->
 
 ## Financement 2019/2021 des opérateurs par les taxes affectées
 
@@ -5133,7 +5035,6 @@ Transferts
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Opérateurs de l’État Ressources propres 2019/2021 des opérateurs de l'État PLF 2023 -->
 
 ## Ressources propres 2019/2021 des opérateurs de l'État
 
@@ -5318,10 +5219,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Ressources propres 2019/2021 des opérateurs de l'État Opérateurs de l’État 135 -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Opérateurs de l’État Emplois 2019/2021 des opérateurs de l'État PLF 2023 -->
 
 ## Emplois 2019/2021 des opérateurs de l'État
 
@@ -5512,10 +5411,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Opérateurs de l’État Emplois 2019/2021 des opérateurs de l'État PLF 2023 -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Masse salariale 2019/2021 des opérateurs de l'État Opérateurs de l’État 141 -->
 
 ## Masse salariale 2019/2021 des opérateurs de l'État
 
@@ -5698,10 +5595,8 @@ Les tableaux qui figurent ci-dessous sont extraits des comptes financiers en com
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Opérateurs de l’État Masse salariale 2019/2021 des opérateurs de l'État PLF 2023 -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Trésorerie 2019/2021 des opérateurs de l’État Opérateurs de l’État 145 -->
 
 ## Trésorerie 2019/2021 des opérateurs de l'État
 
@@ -5900,10 +5795,8 @@ Les données qui figurent ci-dessous sont présentées telle qu’elles ont ét�
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Trésorerie 2019/2021 des opérateurs de l’État Opérateurs de l’État 149 -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Opérateurs de l’État Données immobilières relatives aux opérateurs de l'État PLF 2023 -->
 
 ## Données immobilières relatives aux opérateurs de l'État
 
@@ -5971,10 +5864,8 @@ En 2021, 59 % des surfaces occupées par les opérateurs de l’État sont la p
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Données immobilières relatives aux opérateurs de l'État Opérateurs de l’État 151 -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 ## Somme des dix plus importantes rémunérations brutes totales
 
@@ -6190,10 +6081,8 @@ Le Parlement a rappelé à l'article 179 - 25 (e) de la loi n°2019-1479 du 28 d
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2023 Somme des dix plus importantes rémunérations Opérateurs de l’État 157 -->
 
 Opérateur – Statut
 
@@ -6290,7 +6179,6 @@ CENTRE D'ETUDES ET DE RECHERCHES SUR LES QUALIFICATIONS  –  EPA
 CENTRE DE COOPERATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DEVELOPPEMENT  –  EPIC
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 <!-- tableau id=p158-t114 pages=158-160 -->
 | Opérateur – Statut › Année | Opérateur – Statut › Montant en k€ | Commentaire |
@@ -6443,10 +6331,8 @@ CENTRE DE COOPERATION INTERNATIONALE EN RECHERCHE AGRONOMIQUE POUR LE DEVELOPPEM
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2023 Somme des dix plus importantes rémunérations Opérateurs de l’État 161 -->
 
 Opérateur – Statut
 
@@ -6551,7 +6437,6 @@ COMMISSARIAT A L' ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES  –  EPIC
 2020 1 905 Brut avec intéressement
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 <!-- tableau id=p162-t114 pages=162-184 -->
 | Opérateur – Statut › Année | Opérateur – Statut › Montant en k€ | Commentaire |
@@ -7640,10 +7525,8 @@ COMMISSARIAT A L' ENERGIE ATOMIQUE ET AUX ENERGIES ALTERNATIVES  –  EPIC
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2023 Somme des dix plus importantes rémunérations Opérateurs de l’État 185 -->
 
 Opérateur – Statut
 
@@ -7748,7 +7631,6 @@ UNIVERSITÉ PARIS 1 PANTHEON-SORBONNE  –  EPSCP
 UNIVERSITÉ PARIS DAUPHINE  –  EPSCP
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Opérateurs de l’État Somme des dix plus importantes rémunérations PLF 2023 -->
 
 <!-- tableau id=p186-t114 pages=186-187 -->
 | Opérateur – Statut › Année | Opérateur – Statut › Montant en k€ | Commentaire |
@@ -7819,10 +7701,8 @@ UNIVERSITÉ PARIS DAUPHINE  –  EPSCP
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2023 Somme des dix plus importantes rémunérations Opérateurs de l’État 187 -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Opérateurs de l’État Liste des opérateurs de l'État / ODAC PLF 2023 -->
 
 ## Liste des opérateurs de l'État / ODAC
 
@@ -8270,10 +8150,8 @@ UNIVERSITÉ PARIS DAUPHINE  –  EPSCP
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2023 Liste des opérateurs de l'État / ODAC Opérateurs de l’État 197 -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ## Budget initiaux 2022 des opérateurs de l'État
 
@@ -8303,7 +8181,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 199 -->
 
 <!-- tableau id=p199-t150 pages=199 -->
 - **Unité** : en milliers d'euros
@@ -8352,7 +8229,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -8393,7 +8269,6 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 201 -->
 
 <!-- tableau id=p201-t150 pages=201 -->
 - **Unité** : en milliers d'euros
@@ -8446,7 +8321,6 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -8481,7 +8355,6 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 203 -->
 
 #### OPÉRATEUR AEFE - Agence pour l'enseignement français à l'étranger
 
@@ -8523,7 +8396,6 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p204-t150 pages=204 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8573,7 +8445,6 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 205 -->
 
 #### OPÉRATEUR AFA - Agence française de l'adoption
 
@@ -8613,7 +8484,6 @@ Opérateur rattaché au programme 304 « Inclusion sociale et protection des pe
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p206-t150 pages=206 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8663,7 +8533,6 @@ Opérateur rattaché au programme 304 « Inclusion sociale et protection des pe
 <!-- /tableau -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 207 -->
 
 #### OPÉRATEUR AFITF - Agence de financement des infrastructures de transport de France
 
@@ -8701,7 +8570,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p208-t150 pages=208 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8749,7 +8617,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 209 -->
 
 #### OPÉRATEUR AFPA - Agence nationale pour la formation professionnelle des adultes
 
@@ -8803,7 +8670,6 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR AFR - Académie de France à Rome
 
@@ -8845,7 +8711,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 211 -->
 
 <!-- tableau id=p211-t150 pages=211 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8897,7 +8762,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Agences de l'eau
 
@@ -8936,7 +8800,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 213 -->
 
 <!-- tableau id=p213-t150 pages=213 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -8991,7 +8854,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR AGRASC - Agence de gestion et de recouvrement des avoirs saisis et confisqués
 
@@ -9017,7 +8879,6 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 215 -->
 
 <!-- tableau id=p215-t150 pages=215 -->
 - **Unité** : en milliers d'euros
@@ -9066,7 +8927,6 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9108,7 +8968,6 @@ Opérateur rattaché au programme 111 « Amélioration de la qualité de l'empl
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 217 -->
 
 <!-- tableau id=p217-t150 pages=217 -->
 - **Unité** : en milliers d'euros
@@ -9159,7 +9018,6 @@ Opérateur rattaché au programme 111 « Amélioration de la qualité de l'empl
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9200,7 +9058,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 219 -->
 
 <!-- tableau id=p219-t150 pages=219 -->
 - **Unité** : en milliers d'euros
@@ -9249,7 +9106,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9297,7 +9153,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 221 -->
 
 <!-- tableau id=p221-t176 pages=221 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9347,7 +9202,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ANCT - Agence nationale de la cohésion des territoires
 
@@ -9389,7 +9243,6 @@ Opérateur rattaché au programme 112 « Impulsion et coordination de la politi
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 223 -->
 
 <!-- tableau id=p223-t150 pages=223 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9446,7 +9299,6 @@ Opérateur rattaché au programme 112 « Impulsion et coordination de la politi
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ANDRA - Agence nationale pour la gestion des déchets radioactifs
 
@@ -9488,7 +9340,6 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 225 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9531,7 +9382,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 226 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p226-t150 pages=226 -->
 - **Unité** : en milliers d'euros
@@ -9581,7 +9431,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 227 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9625,7 +9474,6 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 228 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p228-t150 pages=228 -->
 - **Unité** : en milliers d'euros
@@ -9676,7 +9524,6 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 229 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9721,7 +9568,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 230 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p230-t150 pages=230 -->
 - **Unité** : en milliers d'euros
@@ -9775,7 +9621,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 231 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9817,7 +9662,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 232 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p232-t150 pages=232 -->
 - **Unité** : en milliers d'euros
@@ -9867,7 +9711,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 233 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9907,7 +9750,6 @@ Opérateur rattaché au programme 161 « Sécurité civile » de la mission «
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 234 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p234-t150 pages=234 -->
 - **Unité** : en milliers d'euros
@@ -9957,7 +9799,6 @@ Opérateur rattaché au programme 161 « Sécurité civile » de la mission «
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 235 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -9997,7 +9838,6 @@ Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 236 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p236-t150 pages=236 -->
 - **Unité** : en milliers d'euros
@@ -10047,7 +9887,6 @@ Opérateur rattaché au programme 206 « Sécurité et qualité sanitaires de l
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 237 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10088,7 +9927,6 @@ Opérateur rattaché au programme 753 « Contrôle et modernisation de la polit
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 238 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p238-t150 pages=238 -->
 - **Unité** : en milliers d'euros
@@ -10138,7 +9976,6 @@ Opérateur rattaché au programme 753 « Contrôle et modernisation de la polit
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 239 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10179,7 +10016,6 @@ Opérateur rattaché au programme 354 « Administration territoriale de l'État
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 240 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p240-t150 pages=240 -->
 - **Unité** : en milliers d'euros
@@ -10229,7 +10065,6 @@ Opérateur rattaché au programme 354 « Administration territoriale de l'État
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 241 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10280,7 +10115,6 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- /tableau -->
 
 <!-- p. 242 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 242 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p242-t150 pages=242 -->
 - **Unité** : en milliers d'euros
@@ -10329,7 +10163,6 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 243 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10370,7 +10203,6 @@ Opérateur rattaché au programme 124 « Conduite et soutien des politiques san
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 244 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p244-t150 pages=244 -->
 - **Unité** : en milliers d'euros
@@ -10423,7 +10255,6 @@ Opérateur rattaché au programme 124 « Conduite et soutien des politiques san
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 245 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10475,7 +10306,6 @@ Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la 
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p246-t176 pages=246 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10536,7 +10366,6 @@ Opérateur rattaché au programme 163 « Jeunesse et vie associative » de la 
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 247 -->
 
 #### OPÉRATEUR ASP - Agence de services et de paiement
 
@@ -10563,7 +10392,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 248 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 248 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p248-t150 pages=248 -->
 - **Unité** : en milliers d'euros
@@ -10617,7 +10445,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 249 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10662,7 +10489,6 @@ Opérateur rattaché au programme 142 « Enseignement supérieur et recherche a
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 250 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p250-t150 pages=250 -->
 - **Unité** : en milliers d'euros
@@ -10712,7 +10538,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 251 -->
 
 <!-- tableau id=p251-t150 pages=251 -->
 - **Unité** : en milliers d'euros
@@ -10746,7 +10571,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Autres opérateurs d'enseignement supérieur et de recherche
 
@@ -10788,7 +10612,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 253 -->
 
 <!-- tableau id=p253-t150 pages=253 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10855,7 +10678,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR BnF - Bibliothèque nationale de France
 
@@ -10882,7 +10704,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 255 -->
 
 <!-- tableau id=p255-t150 pages=255 -->
 - **Unité** : en milliers d'euros
@@ -10936,7 +10757,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -10978,7 +10798,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 257 -->
 
 <!-- tableau id=p257-t150 pages=257 -->
 - **Unité** : en milliers d'euros
@@ -11028,7 +10847,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -11071,7 +10889,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 259 -->
 
 <!-- tableau id=p259-t150 pages=259 -->
 - **Unité** : en milliers d'euros
@@ -11123,7 +10940,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 260 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p260-t150 pages=260 -->
 - **Unité** : en milliers d'euros
@@ -11173,7 +10989,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 261 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -11215,7 +11030,6 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 262 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p262-t150 pages=262 -->
 - **Unité** : en milliers d'euros
@@ -11269,7 +11083,6 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 263 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -11312,7 +11125,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 264 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p264-t150 pages=264 -->
 - **Unité** : en milliers d'euros
@@ -11363,7 +11175,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 265 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -11406,7 +11217,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 266 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p266-t150 pages=266 -->
 - **Unité** : en milliers d'euros
@@ -11447,7 +11257,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 267 -->
 
 #### OPÉRATEUR CELRL - Conservatoire de l'espace littoral et des rivages lacustres
 
@@ -11489,7 +11298,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p268-t150 pages=268 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11543,7 +11351,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 269 -->
 
 #### OPÉRATEUR Centre info - Centre pour le développement de l'information sur la formation permanente
 
@@ -11597,7 +11404,6 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR CEREMA - Centre d'études et d'expertise sur les risques, l'environnement, la mobilité et l'aménagement
 
@@ -11639,7 +11445,6 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 271 -->
 
 <!-- tableau id=p271-t150 pages=271 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11699,7 +11504,6 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR CEREQ - Centre d'Études et de Recherches sur les Qualifications
 
@@ -11725,7 +11529,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 273 -->
 
 <!-- tableau id=p273-t150 pages=273 -->
 - **Unité** : en milliers d'euros
@@ -11775,7 +11578,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -11814,7 +11616,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 275 -->
 
 <!-- tableau id=p275-t150 pages=275 -->
 - **Unité** : en milliers d'euros
@@ -11864,7 +11665,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -11918,7 +11718,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 277 -->
 
 <!-- tableau id=p277-t176 pages=277 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11970,7 +11769,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Cinémathèque française
 
@@ -12004,7 +11802,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 279 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12057,7 +11854,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12108,7 +11904,6 @@ Opérateur rattaché au programme 174 « Énergie, climat et après-mines » d
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 281 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12151,7 +11946,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 282 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p282-t150 pages=282 -->
 - **Unité** : en milliers d'euros
@@ -12205,7 +11999,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 283 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12240,7 +12033,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 284 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p284-t150 pages=284 -->
 - **Unité** : en milliers d'euros
@@ -12291,7 +12083,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 285 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 285 -->
 
 <!-- tableau id=p285-t150 pages=285 -->
 - **Unité** : en milliers d'euros
@@ -12344,7 +12135,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12387,7 +12177,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 287 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 287 -->
 
 <!-- tableau id=p287-t150 pages=287 -->
 - **Unité** : en milliers d'euros
@@ -12438,7 +12227,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12480,7 +12268,6 @@ Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 289 -->
 
 <!-- tableau id=p289-t150 pages=289 -->
 - **Unité** : en milliers d'euros
@@ -12530,7 +12317,6 @@ Opérateur rattaché au programme 216 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12572,7 +12358,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 291 -->
 
 <!-- tableau id=p291-t150 pages=291 -->
 - **Unité** : en milliers d'euros
@@ -12623,7 +12408,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12668,7 +12452,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 293 -->
 
 <!-- tableau id=p293-t150 pages=293 -->
 - **Unité** : en milliers d'euros
@@ -12719,7 +12502,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12763,7 +12545,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 295 -->
 
 <!-- tableau id=p295-t150 pages=295 -->
 - **Unité** : en milliers d'euros
@@ -12814,7 +12595,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12858,7 +12638,6 @@ Opérateur rattaché au programme 193 « Recherche spatiale » de la mission �
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 297 -->
 
 <!-- tableau id=p297-t150 pages=297 -->
 - **Unité** : en milliers d'euros
@@ -12908,7 +12687,6 @@ Opérateur rattaché au programme 193 « Recherche spatiale » de la mission �
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -12954,7 +12732,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 299 -->
 
 <!-- tableau id=p299-t150 pages=299 -->
 - **Unité** : en milliers d'euros
@@ -13004,7 +12781,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13045,7 +12821,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 301 -->
 
 <!-- tableau id=p301-t150 pages=301 -->
 - **Unité** : en milliers d'euros
@@ -13095,7 +12870,6 @@ Opérateur rattaché au programme 334 « Livre et industries culturelles » de
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13138,7 +12912,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 303 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 303 -->
 
 <!-- tableau id=p303-t150 pages=303 -->
 - **Unité** : en milliers d'euros
@@ -13188,7 +12961,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13230,7 +13002,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 305 -->
 
 <!-- tableau id=p305-t150 pages=305 -->
 - **Unité** : en milliers d'euros
@@ -13285,7 +13056,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p306-t150 pages=306 -->
 - **Titre** : RECETTES DE L'EPST
@@ -13325,7 +13095,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 307 -->
 
 <!-- tableau id=p307-t150 pages=307 -->
 - **Unité** : en milliers d'euros
@@ -13379,7 +13148,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13421,7 +13189,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 309 -->
 
 <!-- tableau id=p309-t150 pages=309 -->
 - **Unité** : en milliers d'euros
@@ -13475,7 +13242,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13517,7 +13283,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 311 -->
 
 <!-- tableau id=p311-t150 pages=311 -->
 - **Unité** : en milliers d'euros
@@ -13571,7 +13336,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13613,7 +13377,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 313 -->
 
 <!-- tableau id=p313-t150 pages=313 -->
 - **Unité** : en milliers d'euros
@@ -13663,7 +13426,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13705,7 +13467,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 315 -->
 
 <!-- tableau id=p315-t150 pages=315 -->
 - **Unité** : en milliers d'euros
@@ -13759,7 +13520,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -13789,7 +13549,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 317 -->
 
 #### OPÉRATEUR Conseil national des communes « Compagnon de la Libération »
 
@@ -13831,7 +13590,6 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- /tableau -->
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p318-t150 pages=318 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13880,7 +13638,6 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 319 -->
 
 #### OPÉRATEUR École de l'air et de l'espace
 
@@ -13921,7 +13678,6 @@ Opérateur rattaché au programme 178 « Préparation et emploi des forces » 
 <!-- /tableau -->
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p320-t150 pages=320 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13976,7 +13732,6 @@ Opérateur rattaché au programme 178 « Préparation et emploi des forces » 
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 321 -->
 
 #### OPÉRATEUR École du Louvre
 
@@ -14018,7 +13773,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p322-t150 pages=322 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14073,7 +13827,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 323 -->
 
 #### OPÉRATEUR École navale
 
@@ -14115,7 +13868,6 @@ Opérateur rattaché au programme 178 « Préparation et emploi des forces » 
 <!-- /tableau -->
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p324-t150 pages=324 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14170,7 +13922,6 @@ Opérateur rattaché au programme 178 « Préparation et emploi des forces » 
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 325 -->
 
 #### OPÉRATEUR Ecoles d'architecture - Ecoles nationales supérieures d'architecture
 
@@ -14212,7 +13963,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p326-t150 pages=326 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14266,7 +14016,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 327 -->
 
 #### OPÉRATEUR Ecoles d'art en Région
 
@@ -14308,7 +14057,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p328-t150 pages=328 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14363,7 +14111,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 329 -->
 
 #### OPÉRATEUR Ecoles d'enseignement supérieur agricole et vétérinaire
 
@@ -14405,7 +14152,6 @@ Opérateur rattaché au programme 142 « Enseignement supérieur et recherche a
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p330-t150 pages=330 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14457,7 +14203,6 @@ Opérateur rattaché au programme 142 « Enseignement supérieur et recherche a
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 331 -->
 
 #### OPÉRATEUR Ecoles et formations d'ingénieurs
 
@@ -14499,7 +14244,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p332-t150 pages=332 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14539,7 +14283,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 333 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -14570,7 +14313,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Ecoles nationales des sports
 
@@ -14612,7 +14354,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 335 -->
 
 <!-- tableau id=p335-t150 pages=335 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14660,7 +14401,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ECPAD - Établissement de communication et de production audiovisuelle de la défense
 
@@ -14702,7 +14442,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 337 -->
 
 <!-- tableau id=p337-t150 pages=337 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14755,7 +14494,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENAC - École nationale de l'aviation civile
 
@@ -14797,7 +14535,6 @@ Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation 
 <!-- /tableau -->
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 339 -->
 
 <!-- tableau id=p339-t150 pages=339 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14849,7 +14586,6 @@ Opérateur rattaché au programme 613 « Soutien aux prestations de l'aviation 
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENAP - École nationale de l'administration pénitentiaire
 
@@ -14890,7 +14626,6 @@ Opérateur rattaché au programme 107 « Administration pénitentiaire » de l
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 341 -->
 
 <!-- tableau id=p341-t150 pages=341 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -14942,7 +14677,6 @@ Opérateur rattaché au programme 107 « Administration pénitentiaire » de l
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENIM - Établissement national des invalides de la marine
 
@@ -14984,7 +14718,6 @@ Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 343 -->
 
 <!-- tableau id=p343-t150 pages=343 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15037,7 +14770,6 @@ Opérateur rattaché au programme 197 « Régimes de retraite et de sécurité 
 <!-- /tableau -->
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENM - École nationale de la magistrature
 
@@ -15079,7 +14811,6 @@ Opérateur rattaché au programme 166 « Justice judiciaire » de la mission �
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 345 -->
 
 <!-- tableau id=p345-t150 pages=345 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15132,7 +14863,6 @@ Opérateur rattaché au programme 166 « Justice judiciaire » de la mission �
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENPC - École nationale des Ponts et Chaussées
 
@@ -15174,7 +14904,6 @@ Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 347 -->
 
 <!-- tableau id=p347-t150 pages=347 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15228,7 +14957,6 @@ Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENSAD - École nationale supérieure des arts décoratifs
 
@@ -15270,7 +14998,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 349 -->
 
 <!-- tableau id=p349-t150 pages=349 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15324,7 +15051,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENSBA - École nationale supérieure des beaux-arts
 
@@ -15366,7 +15092,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 351 -->
 
 <!-- tableau id=p351-t150 pages=351 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15418,7 +15143,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ENSCI - École nationale supérieure de création industrielle
 
@@ -15460,7 +15184,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 353 -->
 
 <!-- tableau id=p353-t150 pages=353 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15514,7 +15237,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Ensemble intercontemporain
 
@@ -15559,7 +15281,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 355 -->
 
 #### OPÉRATEUR ENSM - École nationale supérieure maritime
 
@@ -15601,7 +15322,6 @@ Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquacult
 <!-- /tableau -->
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p356-t150 pages=356 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15653,7 +15373,6 @@ Opérateur rattaché au programme 205 « Affaires maritimes, pêche et aquacult
 <!-- /tableau -->
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 357 -->
 
 #### OPÉRATEUR ENSMIS - École nationale supérieure des métiers de l'image et du son
 
@@ -15695,7 +15414,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p358-t150 pages=358 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15746,7 +15464,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 359 -->
 
 #### OPÉRATEUR ENSPolice - École nationale supérieure de la police
 
@@ -15787,7 +15504,6 @@ Opérateur rattaché au programme 176 « Police nationale » de la mission «�
 <!-- /tableau -->
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p360-t150 pages=360 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15841,7 +15557,6 @@ Opérateur rattaché au programme 176 « Police nationale » de la mission «�
 <!-- /tableau -->
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 361 -->
 
 #### OPÉRATEUR ENSTA Bretagne - École nationale supérieure de techniques avancées Bretagne
 
@@ -15883,7 +15598,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p362-t150 pages=362 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15938,7 +15652,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 363 -->
 
 #### OPÉRATEUR ENSTA Paris - École nationale supérieure de techniques avancées
 
@@ -15980,7 +15693,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p364-t150 pages=364 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16031,7 +15743,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 365 -->
 
 #### OPÉRATEUR ENTPE - École nationale des travaux publics de l'Etat
 
@@ -16073,7 +15784,6 @@ Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p366-t150 pages=366 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16127,7 +15837,6 @@ Opérateur rattaché au programme 217 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 367 -->
 
 #### OPÉRATEUR EPAURIF - Établissement public d'aménagement universitaire de la région Ile-de-France
 
@@ -16167,7 +15876,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p368-t150 pages=368 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16218,7 +15926,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 369 -->
 
 #### OPÉRATEUR EPCCSL - Établissement public Cité de la céramique - Sèvres et Limoges
 
@@ -16260,7 +15967,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p370-t150 pages=370 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16314,7 +16020,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 371 -->
 
 #### OPÉRATEUR EPCMPP - Établissement public de la Cité de la musique - Philharmonie de Paris
 
@@ -16356,7 +16061,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p372-t150 pages=372 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16413,7 +16117,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 373 -->
 
 #### OPÉRATEUR EPIDE - Établissement pour l'insertion dans l'emploi
 
@@ -16455,7 +16158,6 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p374-t150 pages=374 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16508,7 +16210,6 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 375 -->
 
 #### OPÉRATEUR EPMQB - Établissement public du musée du quai Branly
 
@@ -16550,7 +16251,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p376-t150 pages=376 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16607,7 +16307,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 377 -->
 
 #### OPÉRATEUR EPMSM - Établissement public du Mont-Saint-Michel
 
@@ -16649,7 +16348,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p378-t150 pages=378 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16700,7 +16398,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 379 -->
 
 #### OPÉRATEUR EPPD - Établissement public du palais de la porte Dorée
 
@@ -16742,7 +16439,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p380-t150 pages=380 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16796,7 +16492,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 381 -->
 
 #### OPÉRATEUR EPPGHV - Établissement public du parc et de la grande halle de la Villette
 
@@ -16838,7 +16533,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p382-t150 pages=382 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16891,7 +16585,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 383 -->
 
 #### OPÉRATEUR
 
@@ -16933,7 +16626,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p384-t150 pages=384 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16983,7 +16675,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 385 -->
 
 #### OPÉRATEUR EPSF - Établissement public de sécurité ferroviaire
 
@@ -17023,7 +16714,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p386-t150 pages=386 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17075,7 +16765,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 387 -->
 
 #### OPÉRATEUR EPV - Établissement public du musée et du domaine national de Versailles
 
@@ -17117,7 +16806,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p388-t150 pages=388 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17171,7 +16859,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 389 -->
 
 #### OPÉRATEUR Établissement public du château de Fontainebleau
 
@@ -17213,7 +16900,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p390-t150 pages=390 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17269,7 +16955,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 391 -->
 
 #### OPÉRATEUR Établissement public du Marais poitevin
 
@@ -17309,7 +16994,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p392-t150 pages=392 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17360,7 +17044,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 393 -->
 
 #### OPÉRATEUR Établissement public du Mobilier National
 
@@ -17397,7 +17080,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p394-t150 pages=394 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17449,7 +17131,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 395 -->
 
 #### OPÉRATEUR FEI – France éducation international
 
@@ -17491,7 +17172,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p396-t150 pages=396 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17544,7 +17224,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 397 -->
 
 #### OPÉRATEUR FNAP - Fonds national des aides à la pierre
 
@@ -17579,7 +17258,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p398-t150 pages=398 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17635,7 +17313,6 @@ Opérateur rattaché au programme 135 « Urbanisme, territoires et amélioratio
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 399 -->
 
 #### OPÉRATEUR France Compétences
 
@@ -17659,7 +17336,6 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 400 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p400-t150 pages=400 -->
 - **Unité** : en milliers d'euros
@@ -17710,7 +17386,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 401 -->
 
 <!-- tableau id=p401-t176 pages=401 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17764,7 +17439,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -17797,7 +17471,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 403 -->
 
 #### OPÉRATEUR GENES - Groupe des écoles nationales d'économie et statistique
 
@@ -17838,7 +17511,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p404-t150 pages=404 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17887,7 +17559,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 405 -->
 
 #### OPÉRATEUR Génopole
 
@@ -17940,7 +17611,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR GEODERIS
 
@@ -17990,7 +17660,6 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 407 -->
 
 #### OPÉRATEUR GIP - BIO - Agence française pour le développement et la promotion de l'agriculture biologique
 
@@ -18031,7 +17700,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p408-t150 pages=408 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18085,7 +17753,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 409 -->
 
 #### OPÉRATEUR GIP Les entreprises s’engagent
 
@@ -18130,7 +17797,6 @@ Opérateur rattaché au programme 103 « Accompagnement des mutations économiq
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR GIP Plateforme de l’inclusion
 
@@ -18175,7 +17841,6 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 411 -->
 
 #### OPÉRATEUR Grande Chancellerie de la Légion d'Honneur
 
@@ -18230,7 +17895,6 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Groupe Mines Télécom
 
@@ -18272,7 +17936,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 413 -->
 
 <!-- tableau id=p413-t150 pages=413 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18327,7 +17990,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR IERDJ - Institut des études et de la recherche sur le droit et la justice
 
@@ -18382,7 +18044,6 @@ Opérateur rattaché au programme 310 « Conduite et pilotage de la politique d
 <!-- /tableau -->
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 415 -->
 
 #### OPÉRATEUR IFCE - Institut français du cheval et de l'équitation
 
@@ -18424,7 +18085,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p416-t150 pages=416 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18484,7 +18144,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 417 -->
 
 #### OPÉRATEUR IFPEN - IFP Energies Nouvelles
 
@@ -18508,7 +18167,6 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 <!-- /tableau -->
 
 <!-- p. 418 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 418 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p418-t150 pages=418 -->
 - **Unité** : en milliers d'euros
@@ -18544,7 +18202,6 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 <!-- /tableau -->
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 419 -->
 
 #### OPÉRATEUR IFREMER - Institut français de recherche pour l'exploitation de la mer
 
@@ -18586,7 +18243,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p420-t150 pages=420 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18636,7 +18292,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 421 -->
 
 #### OPÉRATEUR IGN - Institut national de l'information géographique et forestière
 
@@ -18678,7 +18333,6 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p422-t150 pages=422 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18734,7 +18388,6 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- /tableau -->
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 423 -->
 
 #### OPÉRATEUR IHEDN - Institut des hautes études de Défense nationale
 
@@ -18775,7 +18428,6 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p424-t150 pages=424 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18826,7 +18478,6 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 425 -->
 
 #### OPÉRATEUR IHEST - Institut des Hautes Études pour la Science et la Technologie
 
@@ -18867,7 +18518,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p426-t150 pages=426 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18913,7 +18563,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 427 -->
 
 #### OPÉRATEUR INAO - Institut national de l'origine et de la qualité
 
@@ -18954,7 +18603,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p428-t150 pages=428 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -19012,7 +18660,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 429 -->
 
 #### OPÉRATEUR INCa - Institut National du Cancer
 
@@ -19052,7 +18699,6 @@ Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et o
 <!-- /tableau -->
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p430-t150 pages=430 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -19113,7 +18759,6 @@ Opérateur rattaché au programme 204 « Prévention, sécurité sanitaire et o
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 431 -->
 
 #### OPÉRATEUR INED - Institut national d'études démographiques
 
@@ -19140,7 +18785,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 432 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p432-t150 pages=432 -->
 - **Unité** : en milliers d'euros
@@ -19198,7 +18842,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 433 -->
 
 <!-- tableau id=p433-t150 pages=433 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19238,7 +18881,6 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- /tableau -->
 
 <!-- p. 434 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 434 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p434-t150 pages=434 -->
 - **Unité** : en milliers d'euros
@@ -19288,7 +18930,6 @@ Opérateur rattaché au programme 181 « Prévention des risques » de la miss
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 435 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -19332,7 +18973,6 @@ Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 436 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p436-t150 pages=436 -->
 - **Unité** : en milliers d'euros
@@ -19382,7 +19022,6 @@ Opérateur rattaché au programme 215 « Conduite et pilotage des politiques de
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 437 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -19424,7 +19063,6 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 438 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p438-t150 pages=438 -->
 - **Unité** : en milliers d'euros
@@ -19475,7 +19113,6 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 439 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -19517,7 +19154,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 440 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 440 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p440-t150 pages=440 -->
 - **Unité** : en milliers d'euros
@@ -19567,7 +19203,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 441 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -19606,7 +19241,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 442 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 442 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p442-t150 pages=442 -->
 - **Unité** : en milliers d'euros
@@ -19655,7 +19289,6 @@ Opérateur rattaché au programme 134 « Développement des entreprises et rég
 <!-- /tableau -->
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 443 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -19697,7 +19330,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 444 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 444 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p444-t150 pages=444 -->
 - **Unité** : en milliers d'euros
@@ -19752,7 +19384,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 445 -->
 
 <!-- tableau id=p445-t150 pages=445 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19791,7 +19422,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 446 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 446 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p446-t150 pages=446 -->
 - **Unité** : en milliers d'euros
@@ -19841,7 +19471,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 447 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -19883,7 +19512,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 448 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 448 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p448-t150 pages=448 -->
 - **Unité** : en milliers d'euros
@@ -19940,7 +19568,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 449 -->
 
 <!-- tableau id=p449-t150 pages=449 -->
 - **Titre** : RECETTES DE L'EPST
@@ -19980,7 +19607,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 450 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p450-t150 pages=450 -->
 - **Unité** : en milliers d'euros
@@ -20033,7 +19659,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 451 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -20060,7 +19685,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR INSERM - Institut national de la santé et de la recherche médicale
 
@@ -20102,7 +19726,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 453 -->
 
 <!-- tableau id=p453-t150 pages=453 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20157,7 +19780,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR INSP - Institut national du service public
 
@@ -20199,7 +19821,6 @@ Opérateur rattaché au programme 148 « Fonction publique » de la mission «
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 455 -->
 
 <!-- tableau id=p455-t150 pages=455 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20253,7 +19874,6 @@ Opérateur rattaché au programme 148 « Fonction publique » de la mission «
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Institut Français
 
@@ -20294,7 +19914,6 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- /tableau -->
 
 <!-- p. 457 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 457 -->
 
 <!-- tableau id=p457-t150 pages=457 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20347,7 +19966,6 @@ Opérateur rattaché au programme 185 « Diplomatie culturelle et d'influence 
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR INTEFP - Institut national du travail, de l'emploi et de la formation professionnelle
 
@@ -20388,7 +20006,6 @@ Opérateur rattaché au programme 155 « Conception, gestion et évaluation des
 <!-- /tableau -->
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 459 -->
 
 <!-- tableau id=p459-t150 pages=459 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20436,7 +20053,6 @@ Opérateur rattaché au programme 155 « Conception, gestion et évaluation des
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR IPEV - Institut polaire français Paul-Emile Victor
 
@@ -20478,7 +20094,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 461 -->
 
 <!-- tableau id=p461-t150 pages=461 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20529,7 +20144,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR IPP - Institut Polytechnique de Paris
 
@@ -20570,7 +20184,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 463 -->
 
 <!-- tableau id=p463-t150 pages=463 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20622,7 +20235,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR IRA - Instituts régionaux d'administration
 
@@ -20663,7 +20275,6 @@ Opérateur rattaché au programme 148 « Fonction publique » de la mission «
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 465 -->
 
 <!-- tableau id=p465-t150 pages=465 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20713,7 +20324,6 @@ Opérateur rattaché au programme 148 « Fonction publique » de la mission «
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR IRD - Institut de recherche pour le développement
 
@@ -20754,7 +20364,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 467 -->
 
 <!-- tableau id=p467-t150 pages=467 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20811,7 +20420,6 @@ Opérateur rattaché au programme 172 « Recherches scientifiques et technologi
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR IRSN - Institut de radioprotection et de sûreté nucléaire
 
@@ -20853,7 +20461,6 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 <!-- /tableau -->
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 469 -->
 
 <!-- tableau id=p469-t150 pages=469 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -20912,7 +20519,6 @@ Opérateur rattaché au programme 190 « Recherche dans les domaines de l'éner
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR ISAE - Institut supérieur de l'aéronautique et de l'espace
 
@@ -20939,7 +20545,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 471 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 471 -->
 
 <!-- tableau id=p471-t150 pages=471 -->
 - **Unité** : en milliers d'euros
@@ -20992,7 +20597,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21034,7 +20638,6 @@ Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission «�
 <!-- /tableau -->
 
 <!-- p. 473 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 473 -->
 
 <!-- tableau id=p473-t150 pages=473 -->
 - **Unité** : en milliers d'euros
@@ -21084,7 +20687,6 @@ Opérateur rattaché au programme 138 « Emploi outre-mer » de la mission «�
 <!-- /tableau -->
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21125,7 +20727,6 @@ Opérateur rattaché au programme 192 « Recherche et enseignement supérieur e
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 475 -->
 
 <!-- tableau id=p475-t150 pages=475 -->
 - **Unité** : en milliers d'euros
@@ -21177,7 +20778,6 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 476 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p476-t150 pages=476 -->
 - **Unité** : en milliers d'euros
@@ -21227,7 +20827,6 @@ Opérateur rattaché au programme 159 « Expertise, information géographique e
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 477 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21274,7 +20873,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 478 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 478 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p478-t150 pages=478 -->
 - **Unité** : en milliers d'euros
@@ -21320,7 +20918,6 @@ Opérateur rattaché au programme 219 « Sport » de la mission « Sport, jeu
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 479 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21362,7 +20959,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 480 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 480 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p480-t150 pages=480 -->
 - **Unité** : en milliers d'euros
@@ -21412,7 +21008,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 481 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21455,7 +21050,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 482 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 482 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p482-t150 pages=482 -->
 - **Unité** : en milliers d'euros
@@ -21506,7 +21100,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 483 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21549,7 +21142,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 484 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p484-t150 pages=484 -->
 - **Unité** : en milliers d'euros
@@ -21600,7 +21192,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 485 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21639,7 +21230,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 486 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p486-t150 pages=486 -->
 - **Unité** : en milliers d'euros
@@ -21693,7 +21283,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 487 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -21729,7 +21318,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 #### OPÉRATEUR Musée des arts décoratifs
 
@@ -21775,7 +21363,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 489 -->
 
 #### OPÉRATEUR Musée du Louvre
 
@@ -21817,7 +21404,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p490-t150 pages=490 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -21872,7 +21458,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 491 -->
 
 #### OPÉRATEUR Musée Guimet
 
@@ -21914,7 +21499,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p492-t150 pages=492 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -21967,7 +21551,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 493 -->
 
 #### OPÉRATEUR Musée Henner-Moreau
 
@@ -22009,7 +21592,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p494-t150 pages=494 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -22061,7 +21643,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 495 -->
 
 #### OPÉRATEUR Musée national de la marine
 
@@ -22103,7 +21684,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p496-t150 pages=496 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -22165,7 +21745,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 497 -->
 
 #### OPÉRATEUR Musée Picasso
 
@@ -22192,7 +21771,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 498 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 498 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p498-t150 pages=498 -->
 - **Unité** : en milliers d'euros
@@ -22242,7 +21820,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 499 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22284,7 +21861,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 500 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 500 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p500-t150 pages=500 -->
 - **Unité** : en milliers d'euros
@@ -22334,7 +21910,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 501 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22377,7 +21952,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 502 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 502 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p502-t150 pages=502 -->
 - **Unité** : en milliers d'euros
@@ -22430,7 +22004,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 503 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22473,7 +22046,6 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 504 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 504 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p504-t150 pages=504 -->
 - **Unité** : en milliers d'euros
@@ -22522,7 +22094,6 @@ Opérateur rattaché au programme 129 « Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 505 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22563,7 +22134,6 @@ Opérateur rattaché au programme 104 « Intégration et accès à la nationali
 <!-- /tableau -->
 
 <!-- p. 506 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 506 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p506-t150 pages=506 -->
 - **Unité** : en milliers d'euros
@@ -22614,7 +22184,6 @@ Opérateur rattaché au programme 104 « Intégration et accès à la nationali
 <!-- /tableau -->
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 507 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22656,7 +22225,6 @@ Opérateur rattaché au programme 303 « Immigration et asile » de la mission
 <!-- /tableau -->
 
 <!-- p. 508 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 508 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p508-t150 pages=508 -->
 - **Unité** : en milliers d'euros
@@ -22705,7 +22273,6 @@ Opérateur rattaché au programme 303 « Immigration et asile » de la mission
 <!-- /tableau -->
 
 <!-- p. 509 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 509 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22746,7 +22313,6 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- /tableau -->
 
 <!-- p. 510 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 510 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p510-t150 pages=510 -->
 - **Unité** : en milliers d'euros
@@ -22800,7 +22366,6 @@ Opérateur rattaché au programme 169 « Reconnaissance et réparation en faveu
 <!-- /tableau -->
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 511 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22844,7 +22409,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 512 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 512 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p512-t150 pages=512 -->
 - **Unité** : en milliers d'euros
@@ -22894,7 +22458,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 513 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -22935,7 +22498,6 @@ Opérateur rattaché au programme 149 « Compétitivité et durabilité de l'ag
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 514 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p514-t150 pages=514 -->
 - **Unité** : en milliers d'euros
@@ -22987,7 +22549,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 515 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 515 -->
 
 <!-- tableau id=p515-t150 pages=515 -->
 - **Unité** : en milliers d'euros
@@ -23037,7 +22598,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23080,7 +22640,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 517 -->
 
 <!-- tableau id=p517-t150 pages=517 -->
 - **Unité** : en milliers d'euros
@@ -23131,7 +22690,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23174,7 +22732,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 519 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 519 -->
 
 <!-- tableau id=p519-t150 pages=519 -->
 - **Unité** : en milliers d'euros
@@ -23225,7 +22782,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23268,7 +22824,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 521 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 521 -->
 
 <!-- tableau id=p521-t150 pages=521 -->
 - **Unité** : en milliers d'euros
@@ -23322,7 +22877,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23365,7 +22919,6 @@ Opérateur rattaché au programme 224 « Soutien aux politiques du ministère d
 <!-- /tableau -->
 
 <!-- p. 523 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 523 -->
 
 <!-- tableau id=p523-t150 pages=523 -->
 - **Unité** : en milliers d'euros
@@ -23415,7 +22968,6 @@ Opérateur rattaché au programme 224 « Soutien aux politiques du ministère d
 <!-- /tableau -->
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23457,7 +23009,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 525 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 525 -->
 
 <!-- tableau id=p525-t150 pages=525 -->
 - **Unité** : en milliers d'euros
@@ -23510,7 +23061,6 @@ Opérateur rattaché au programme 113 « Paysages, eau et biodiversité » de 
 <!-- /tableau -->
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23554,7 +23104,6 @@ Opérateur rattaché au programme 102 « Accès et retour à l'emploi » de la
 <!-- /tableau -->
 
 <!-- p. 527 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 527 -->
 
 <!-- tableau id=p527-t150 pages=527 -->
 - **Unité** : en milliers d'euros
@@ -23605,7 +23154,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 528 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 528 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p528-t150 pages=528 -->
 - **Unité** : en milliers d'euros
@@ -23659,7 +23207,6 @@ Opérateur rattaché au programme 214 « Soutien de la politique de l'éducatio
 <!-- /tableau -->
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 529 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23701,7 +23248,6 @@ Opérateur rattaché au programme 231 « Vie étudiante » de la mission « R
 <!-- /tableau -->
 
 <!-- p. 530 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 530 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p530-t150 pages=530 -->
 - **Unité** : en milliers d'euros
@@ -23754,7 +23300,6 @@ Opérateur rattaché au programme 231 « Vie étudiante » de la mission « R
 <!-- /tableau -->
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 531 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23796,7 +23341,6 @@ Opérateur rattaché au programme 175 « Patrimoines » de la mission « Cult
 <!-- /tableau -->
 
 <!-- p. 532 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE 532 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 (en milliers d'euros) -->
 
 <!-- tableau id=p532-t150 pages=532 -->
 - **Unité** : en milliers d'euros
@@ -23846,7 +23390,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 533 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 533 -->
 
 <!-- tableau id=p533-t150 pages=533 -->
 - **Unité** : en milliers d'euros
@@ -23896,7 +23439,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 534 -->
-<!-- entete-page: 534 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -23921,7 +23463,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 535 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 535 -->
 
 #### OPÉRATEUR SHOM - Service hydrographique et océanographique de la marine
 
@@ -23963,7 +23504,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 536 -->
-<!-- entete-page: 536 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p536-t150 pages=536 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -24018,7 +23558,6 @@ Opérateur rattaché au programme 212 « Soutien de la politique de la défense
 <!-- /tableau -->
 
 <!-- p. 537 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 537 -->
 
 #### OPÉRATEUR SOLIDEO - Société de livraison des équipements olympiques et paralympiques
 
@@ -24056,7 +23595,6 @@ Opérateur rattaché au programme 350 « Jeux olympiques et paralympiques 2024�
 <!-- /tableau -->
 
 <!-- p. 538 -->
-<!-- entete-page: 538 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -24098,7 +23636,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 539 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 539 -->
 
 <!-- tableau id=p539-t150 pages=539 -->
 - **Unité** : en milliers d'euros
@@ -24149,7 +23686,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 540 -->
-<!-- entete-page: 540 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -24190,7 +23726,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 541 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 541 -->
 
 <!-- tableau id=p541-t150 pages=541 -->
 - **Unité** : en milliers d'euros
@@ -24240,7 +23775,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 542 -->
-<!-- entete-page: 542 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -24282,7 +23816,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 543 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 543 -->
 
 <!-- tableau id=p543-t150 pages=543 -->
 - **Unité** : en milliers d'euros
@@ -24333,7 +23866,6 @@ Opérateur rattaché au programme 131 « Création » de la mission « Cultur
 <!-- /tableau -->
 
 <!-- p. 544 -->
-<!-- entete-page: 544 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -24377,7 +23909,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 545 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 545 -->
 
 <!-- tableau id=p545-t150 pages=545 -->
 - **Unité** : en milliers d'euros
@@ -24427,7 +23958,6 @@ Opérateur rattaché au programme 361 « Transmission des savoirs et démocrati
 <!-- /tableau -->
 
 <!-- p. 546 -->
-<!-- entete-page: 546 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -24470,7 +24000,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 547 -->
-<!-- entete-page: ÉVOLUTION DE LA SITUATION PATRIMONIALE PLF 2023 Budgets initiaux 2022 des opérateurs de l’État (en milliers d'euros) Opérateurs de l’État 547 -->
 
 <!-- tableau id=p547-t150 pages=547 -->
 - **Unité** : en milliers d'euros
@@ -24524,7 +24053,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 548 -->
-<!-- entete-page: 548 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 ##### DÉPENSES PAR DESTINATION
 
@@ -24555,7 +24083,6 @@ Opérateur rattaché au programme 150 « Formations supérieures et recherche u
 <!-- /tableau -->
 
 <!-- p. 549 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 549 -->
 
 #### OPÉRATEUR VNF - Voies navigables de France
 
@@ -24597,7 +24124,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 550 -->
-<!-- entete-page: 550 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p550-t150 pages=550 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -24651,7 +24177,6 @@ Opérateur rattaché au programme 203 « Infrastructures et services de transpo
 <!-- /tableau -->
 
 <!-- p. 551 -->
-<!-- entete-page: PLF 2023 Budgets initiaux 2022 des opérateurs de l’État Opérateurs de l’État 551 -->
 
 #### OPÉRATEUR X - École polytechnique
 
@@ -24693,7 +24218,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 552 -->
-<!-- entete-page: 552 Opérateurs de l’État Budgets initiaux 2022 des opérateurs de l’État PLF 2023 -->
 
 <!-- tableau id=p552-t150 pages=552 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -24748,7 +24272,6 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 553 -->
-<!-- entete-page: PLF 2023 Opérateurs de l’État Gouvernance 553 -->
 
 ## Gouvernance
 
@@ -25139,4 +24662,3 @@ Opérateur rattaché au programme 144 « Environnement et prospective de la pol
 <!-- /tableau -->
 
 <!-- p. 567 -->
-<!-- entete-page: PLF 2023 Opérateurs de l’État Gouvernance 567 -->

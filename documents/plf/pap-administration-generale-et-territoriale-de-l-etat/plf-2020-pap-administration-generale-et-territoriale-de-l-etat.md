@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -104,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Administration générale et territoriale de l'État
 
@@ -118,7 +116,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -145,14 +142,12 @@ Ce programme porte les fonctions de pilotage du ministère de l’intérieur. Il
 Le programme poursuivra, en 2020, les efforts engagés par la direction des libertés publiques et des affaires juridiques (DLPAJ) en termes d’amélioration de la prévision et du pilotage des dépenses de contentieux et de protection fonctionnelle des fonctionnaires grâce au plan d’actions mis en œuvre en 2018. Elle veille à identifier le plus en amont possible les contentieux à fort enjeu financier ainsi qu’à la bonne imputation des dépenses de contentieux en identifiant notamment celles qui ne relèvent pas du ministère de l’intérieur.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 9 -->
 
 Le cadre de la gestion budgétaire du FIPD a été modifié en 2019 dans le sens d’une plus grande déconcentration au niveau régional. En 2020, le rôle du préfet de région sera consolidé dans la fonction d’arbitrage de la programmation et de l’exécution des crédits déconcentrés. La stratégie nationale de prévention de la délinquance, qui prendra la suite du programme stratégique, sera remise à jour au cours de l’automne 2019 et sera de nouveau centrée en 2020 sur la prise en charge des mineurs et jeunes majeurs (12-25 ans), et parmi eux en particulier ceux ayant déjà été en contact avec la justice ou sous main de justice.
 
 En outre, le programme continuera en 2020 à veiller à la modernisation et à l’amélioration de l’efficience de la gestion des fonctions support, particulièrement grâce à quatre domaines à fort enjeu  : l’exemplarité en termes de fonctionnement courant des services de l’administration centrale et des services territoriaux avec le rattachement des secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI) au programme 216, la performance des achats avec la mise en place du service de l’achat, de l’innovation et de la logistique du ministre de l’intérieur (SAILMI) dès septembre 2019, le renforcement de la fonction numérique du MI et la création au 1er janvier 2020 d'une direction du numérique (DNUM), les ressources humaines et le patrimoine immobilier en administration centrale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -205,7 +200,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 11 -->
 
 ### OBJECTIF: Améliorer l'efficience de l'administration territoriale de l'Etat (P354)
 
@@ -256,7 +250,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -293,7 +286,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -326,7 +318,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -361,7 +352,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 <!-- tableau id=p015-t128 pages=15 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -394,7 +384,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -408,7 +397,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 354 -->
 
 # Administration territoriale de l'État
 
@@ -427,7 +415,6 @@ En outre, le programme continuera en 2020 à veiller à la modernisation et à l
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale de l'État Programme n° 354 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -460,7 +447,6 @@ Pour l’exercice 2020, la stratégie du programme 354 comprendra trois priorit�
 - La poursuite et l’achèvement des évolutions engagées dans le cadre du « Plan Préfectures Nouvelle Génération ». Cette réforme a permis aux préfectures de recentrer leurs services sur les quatre missions qui font la singularité et la force du réseau préfectoral : la sécurité et l’ordre public, le contrôle de légalité et le contrôle budgétaire des collectivités locales, la lutte contre la fraude en s’appuyant davantage sur les nouvelles technologies et enfin, la coordination territoriale de la mise en œuvre des politiques publiques. Pour armer ces missions reconfigurées, des travaux ont été menés afin de déterminer des socles d’effectifs pour les missions prioritaires et la gestion des parcours professionnels des agents a été modernisée avec la mise en œuvre d’un plan de requalification des emplois qui s’achèvera en 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Administration territoriale de l'État Programme n° 354 19 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -497,7 +483,6 @@ INDICATEUR Taux de dossiers de fraude documentaire détectés par les centres d'
 ### INDICATEUR Taux d'actes transmis via le système d'information @CTES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -524,7 +509,6 @@ Les indicateurs de l’objectif « Moderniser et rationaliser le contrôle de l
 Les actions de modernisation sont une des priorités des services déconcentrés de l’État. Les préfectures se sont engagées depuis désormais plus de dix ans au profit de l’amélioration de l’accueil des usagers et la qualité du service rendu. A partir de 2017, la gestion de la relation usager a fortement évolué dans le cadre de la mise en œuvre du plan « préfectures nouvelle génération ». En s’appuyant sur la généralisation du recours aux téléprocédures ou à des tiers de confiance, le PPNG a transformé les modalités de délivrance des titres réglementaires en limitant les déplacements de l'usager en préfecture. Parallèlement à la modernisation de la relation avec les usagers, une attention toute particulière est portée à ceux qui ne disposent pas ou maîtrisent mal les techniques de communication numérique, par un important effort de médiation, notamment avec un accompagnement à la réalisation de leurs démarches au sein des préfectures, des sous-préfectures ou des maisons de l'Etat au travers du dispositif des points numériques (mise à disposition d’un ordinateur et présence d’un médiateur numérique).
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 21 -->
 
 Le précédent référentiel qualité Qualipref 2.0 étant devenu obsolète, sa mise en œuvre a été suspendue en 2017. De ce fait, cet objectif n’a pas pu être mesuré en 2017 et 2018. Un nouveau référentiel qualité, Qual-e-pref, prenant en compte les nouvelles modalités de délivrance des titres et la relation à l'usager qui en découle, est progressivement déployé depuis 2019. L’indicateur « taux de préfectures labellisées sur le nouveau référentiel » permet de suivre son appropriation par le réseau préfectoral.
 
@@ -578,7 +562,6 @@ Les résultats sont obtenus à partir du quotient suivant :
 - Dénominateur : estimation du nombre de postes de travail bureautique (PC fixes et portables) des services du périmètre considéré d'après une enquête de parc SIDSIC.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -624,7 +607,6 @@ En 2020, la fusion des programmes 333 et 307 dans le programme 354 additionne le
 Dans ce cadre, la montée en charge du dispositif d'harmonisation de la restauration collective en directions régionales métropolitaines de l'ATE, de 4,7 M€ à 9,5 M€, est contrebalancée par le transfert au programme 216 «Conduite et pilotage des politiques de l’intérieur" de financements informatiques à hauteur de 4,6 M€.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 23 -->
 
 ### INDICATEUR mission Optimisation de l'occupation de l'immobilier de bureau
 
@@ -676,7 +658,6 @@ Cette évolution tendancielle est toutefois proportionnellement moindre que la b
 Concernant le ratio entretien courant/SUN, le prévisionnel 2020, augmente d' 1,5 euros par m² de SUN. Cette progression traduit, notamment, l'addition des budgets d'entretien courant des programmes 307 et 333 à périmètre métropolitain soutenu identique.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR mission Taux de sites en multi-occupation sur le périmètre du programme 333
 
@@ -727,7 +708,6 @@ De plus, certaines décisions de regroupement de services ne sont pas encore con
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 25 -->
 
 Précisions méthodologiques
 
@@ -766,7 +746,6 @@ Cet indicateur mesure le niveau de préparation aux crises des préfectures appr
 Ainsi, il est possible de mesurer réellement la préparation aux crises des services au regard de l’effectivité des plans particuliers d’intervention qui sont établis, en vue de la protection des populations, des biens et de l’environnement, pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### La prévention des risques d’incendie et de panique dans les établissements recevant du public (ERP) et les immeubles de grande hauteur (IGH)
 
@@ -807,7 +786,6 @@ Cet indicateur est renseigné semestriellement.
 Au regard de la relative stabilité du résultat de cet indicateur ces dernières années, les prévisions 2019 actualisée et 2020 s’alignent sur la prévision initiale 2019 et la cible 2020, soit à une valeur de 80 %. La majorité des départements parviennent à réaliser un exercice pour chacun des sites soumis à PPI dans les délais réglementaires (3 ou 5 ans selon la nature de l’installation). Cependant, l’évolution permanente de la réglementation (en particulier de SEVESO III), et par conséquent, de la liste des sites soumis à PPI, ainsi que la présence d’un nombre important d’installations à risque dans quelques départements rendent difficile une amélioration significative.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 27 -->
 
 ### INDICATEUR Taux d'établissements recevant du public et d'immeubles de grande hauteur soumis à obligation de contrôle visités par la commission de sécurité
 
@@ -854,7 +832,6 @@ Les processus de modernisation et d’optimisation des conditions de délivrance
 Ce processus de modernisation a porté sur la délivrance du passeport, avec la généralisation du passeport biométrique, le déploiement du permis de conduire au format « carte de crédit » et la carte nationale d’identité (CNI).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Dans le cadre de la mise en œuvre des actions du plan « préfectures nouvelle génération » (PPNG), les services de délivrance de titres ont poursuivi un triple objectif : garantir la fiabilité des titres délivrés, traiter les dossiers dans les meilleurs délais et assurer un service de qualité aux usagers. L’amélioration de la qualité de délivrance des titres constitue un chantier prioritaire du ministère, impliquant les directions d’administration centrale, l’agence nationale des titres sécurisés (ANTS) et les préfectures, tout en optimisant le travail des agents.
 
@@ -899,7 +876,6 @@ Les deux premiers sous-indicateurs modifiés permettent de mesurer le délai de 
 Les réalisés 2017 et 2018, auparavant calculés en % de titres délivrés sous un seuil plafond, sont indiqués «  sans objet » car non comparables aux prévisions 2019 ajustées et 2020 du fait du changement de mode de calcul.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -910,7 +886,6 @@ La prévision actualisée reste également prudente pour les permis de conduire 
 2019 étant pour toutes ces raisons une année de transition pour l’ensemble des CERT, les prévisions pour 2020 laissent apparaître une légère amélioration des cibles attendues.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux de dossiers de fraude documentaire détectés par les centres d'expertise et de ressources titres (CERT) pour la CNI, le passeport, le permis de conduire et le certificat d'immatriculation d'une part et les préfectures pour les titres de séjour d'autre part
 
@@ -953,7 +928,6 @@ Au-delà du contrôle, les services de préfecture ont développé une fonction 
 Pour mesurer l’atteinte des objectifs, deux indicateurs ont été retenus :
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 31 -->
 
 ### Indicateur n° 1 : le taux de contrôle des actes des collectivités locales et établissements publics
 
@@ -972,7 +946,6 @@ Il s’agit de mesurer le déploiement de cet outil permettant de dématérialis
 Le travail de sensibilisation des collectivités, EPCI et établissements publics locaux se poursuit.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux de contrôle des actes des collectivités locales et établissements publics
 
@@ -1014,7 +987,6 @@ La prévision actualisée 2019 du 2ème sous-indicateur apparaît réaliste au r
 La prévision 2020 est fixée de façon prudente au regard de la cible initiale 2020, en attente de la confirmation du réalisé 2019.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale de l'État Programme n° 354 33 -->
 
 ### INDICATEUR Taux d'actes transmis via le système d'information @CTES
 
@@ -1047,7 +1019,6 @@ Cet indicateur a connu des progressions appréciables entre 2016 et 2018. Ainsi,
 La prévision 2019 a été revue à la hausse de 3 points avec une prévision 2020 en cohérence, supérieures donc à la cible initiale 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1082,7 +1053,6 @@ La prévision 2019 a été revue à la hausse de 3 points avec une prévision 20
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale de l'État Programme n° 354 35 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1115,7 +1085,6 @@ La prévision 2019 a été revue à la hausse de 3 points avec une prévision 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale de l'État Programme n° 354 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p036-t226 pages=36 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1136,7 +1105,6 @@ La prévision 2019 a été revue à la hausse de 3 points avec une prévision 20
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1173,7 +1141,6 @@ S'agissant du hors titre 2, l’évolution du périmètre soutenu par le program
 - la reprise de 4,72 M€ correspondant aux projections d'économies qui seront réalisées au titre de la création du service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur (SAILMI).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### MODIFICATIONS DE MAQUETTE
 
@@ -1215,7 +1182,6 @@ Le programme 354 regroupe :
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 39 -->
 
 <!-- tableau id=p039-t259 pages=39 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1256,7 +1222,6 @@ Les personnels administratifs, qui étaient agrégés dans une même catégorie 
 Le plafond d’emplois du programme P. 354 est porté à 28 418 ETPT au PLF 2020. Dans le contexte de fusion des programmes 307 et 333, la reconstitution du plafond autorisé pour 2019 s’établit à 27 319 ETPT et comprend l’abattement au titre de l’article 11 LPFP notifié au P. 333 au titre de 2019 (-3 ETPT).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les variations ci-dessous tracent le chemin du plafond 2019 à celui proposé au titre de 2020 :
 
@@ -1287,7 +1252,6 @@ Ce schéma d’emplois inclut, pour les agents administratifs de catégorie A et
 Enfin, la catégorie des personnels techniques, qui regroupent des corps variés d’adjoints techniques à des ingénieurs SIC, connaîtront également des suppressions d’emplois non négligeables qui pourront être réalisées dans la continuité de l’externalisation des fonctions logistiques, immobilières et résidentielles.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 41 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1341,7 +1305,6 @@ Les services départementaux regroupent les effectifs des préfectures, des sous
 Les emplois au sein des nouvelles actions du programme ont fait l’objet d’une ventilation qui se fonde sur l’outil analytique de suivi des emplois « ANAPREF » pour le panel des emplois relevant de l’ancien programme 307. Les emplois de l’ancien programme 333 ont été ventilés entre l’action 4 pour les emplois des hauts-fonctionnaires et des agents administratifs affectés au sein des SGAR et l’action 5 pour les emplois des SIDSIC.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Cette ventilation analytique des emplois permet de traduire, dans un souci d’intelligibilité, les moyens humains mobilisés au service des missions que le nouveau programme 354 porte.
 
@@ -1377,7 +1340,6 @@ Le nouveau programme 354 poursuit les recrutements des apprentis engagés dans l
 La catégorie de dépenses personnels des prestations sociales et allocations diverses intègre une prévision de dépenses au titre de l'allocation d'aide au retour à l'emploi (ARE) pour un total 9 millions d'euros au bénéfice de 2 400 bénéficiaires.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 43 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -1416,7 +1378,6 @@ Pour 2020, la prévision de consommation de masse salariale intègre notamment 
 - des dépenses de prestations sociales (catégorie 23) à hauteur de 10,55 M€ dont 9,0 M€ prévus au titre de l’allocation de retour à l’emploi (ARE) au bénéfice d'environ 2400 bénéficiaires de l'ARE.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La ligne "Autres (1,07 M€) des "autres  variations des dépenses de personnels" correspond à la mise en œuvre du protocole de fin de conflit à Wallis-et-Futuna au moyen de l'organisation d'un concours de type Sauvadet spécifique permettant à 36 agents permanents employés par l'administration supérieure de Wallis-et-Futuna d'intégrer la fonction publique de l'Etat.
 
@@ -1469,7 +1430,6 @@ Au sein de cette catégorie composée de 4 482 ETPT, les agents présentent un c
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 45 -->
 
 Le P. 354 déploiera 9 mesures catégorielles en 2020 dont 6 relèvent des mesures statutaires et indiciaires. A l’instar de l’ensemble de la fonction publique, la reprise de la mise en œuvre du protocole PPCR concernera l’ensemble de la population d’agents du programme pour un coût estimé à 1,99 M€ de crédits HCAS Pensions.
 
@@ -1498,7 +1458,6 @@ Les crédits d'action sociale concernent:
 - Pour l'ensemble des agents, le financement d'expérimentation de dispositifs de médecine de prévention sur les territoires qui en sont dépourvus. Pour 2020 une expérimentation de télécabine de consultation sera menée par la DRH du ministère de l'intérieur, avec le soutien du fonds pour la transformation de l'action publique.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1547,7 +1506,6 @@ Jusqu’en 2016, les dépenses COMEDEC étaient globalisées avec les autres té
 Les exercices 2018,  2019 et 2020 intègrent les développements complémentaires nécessaires à la mise à niveau de la plate forme, à la mise en place de la part des versements d’aide aux communes (soit 4,13 M€ de 2018 à 2021) en application de l’article 45 du décret relatif à l’état civil n°2017-890 du 6 mai 2017 qui détermine le mécanisme de versement de cette aide aux communes prévues par la loi Justice du XXIème siècle et pour faire face à la dynamique des consultations de la plateforme.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 47 -->
 
 Au total, depuis 2017, les dépenses COMEDEC s’élèvent à 10,5 M€ en AE et 12 M€ en CP pour un total prévisionnel de 25 M € en AE et 25,5 M €en CP incluant des dépenses autres que celles liées à COMEDEC jusqu’à 2016.
 
@@ -1590,7 +1548,6 @@ Dans le cadre de la mise en œuvre effective du Plan préfectures nouvelle gén�
 Les processus de modernisation et d'optimisation des conditions de délivrance des titres engagés depuis quelques années ont significativement fait évoluer cette mission. L'amélioration de la qualité de délivrance des titres constitue un chantier prioritaire du ministère, impliquant les directions d'administration centrale, l'Agence nationale des titres sécurisés (ANTS), les préfectures et les mairies. Les démarches d'amélioration des processus ont porté sur la délivrance des CNI et des passeports (application TES), des permis de conduire (application SNPC) et des certificats d'immatriculation (application SIV).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p048-t140 pages=48 -->
 | Année de lancement du projet | 2016 |
@@ -1633,7 +1590,6 @@ Elles couvrent notamment :
 Toutes les dépenses lourdes de mise en place de PPNG sont réalisées. A partir de 2019 et l’aboutissement du PPNG, l’ANTS intègre les dépenses courantes jusqu’alors fléchées PPNG dans ses dépenses de fonctionnement. Il en sera de même pour les dépenses d’investissement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 49 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1666,7 +1622,6 @@ La plupart des engagements non couverts au 31/12/2019 concernent des loyers issu
 Le rythme des décaissements à venir tient compte, pour les opérations immobilières, de l’état d’avancement des travaux et, pour les baux et les marchés pluriannuels, de l’échelonnement des paiements prévus dans les contrats.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1718,7 +1673,6 @@ Les dépenses prévisionnelles de personnels ventilées sur l'action n°1 sont d
 Cette action bénéficie, pour la dernière année en 2020, d'un renfort en moyens humains au titre du renforcement des missions prioritaires du PPNG.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 51 -->
 
 ### ACTION n° 02 22,5%
 
@@ -1754,7 +1708,6 @@ Cette action couvre les domaines suivants :
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p052-t138 pages=52 -->
 | Titre et catégorie | Autorisations d'engagement | Crédits de paiement |
@@ -1793,7 +1746,6 @@ Par ailleurs, l’action 2 bénéficie de fonds de concours et d’attributions 
 Ces crédits proviennent :
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 53 -->
 
 - de la redevance pour l’acheminement des certificats d’immatriculation (32 M€), qui est ensuite intégralement reversée à l’Agence nationale des titres sécurisés (ANTS) ;
 
@@ -1840,7 +1792,6 @@ Les dépenses de personnels envisagées pour 2020 pour cette action reposent sur
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le pilotage territorial des politiques gouvernementales recouvre à la fois le management stratégique exercé par l'encadrement supérieur des services concernés ainsi que la coordination des services de l’État et la conduite de politiques publiques stratégiques.
 
@@ -1879,7 +1830,6 @@ D'autre part, le premier semestre 2020 est le cadre pour le déploiement des sec
 * liste des départements dont le poste de responsable du secrétariat général commun a vocation à être occupé par un emploi DATE : Rhône, Nord, Gironde, Haute-Garonne, Bas-Rhin, Bouches-du-Rhône, Loire-Atlantique, Seine-Maritime,
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 55 -->
 
 Ille-et-Vilaine, Hauts-de-Seine, Seine-Saint-Denis, Pas-de-Calais, Yvelines, Seine-et-Marne, Val-de-Marne, Essonne, Isère, Val d'Oise, Hérault, Alpes-Maritimes, Var, Moselle, Côte d'Or, Loiret, Corse du Sud et la Réunion.
 
@@ -1935,7 +1885,6 @@ Les dépenses de l’action 05 correspondent aux postes suivants :
 - Action sociale
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Informatique (hors PNI)
 
@@ -1988,7 +1937,6 @@ L'action n°5 est essentiellement composée des effectifs ayant vocation à cons
 Cette réforme est permise par le transfert de 1803 ETP des ministères concernés au niveau déconcentré : le ministère de la transition écologique et solidaire (1 149 ETPT soit 66,0 M€ ), le ministère des solidarités et de la santé (246 ETPT soit 13,9 M€), le ministère de l'économie et des finances (40 ETPT soit 2,3 M€), le ministère de l'agriculture et de l'alimentation (368 ETPT soit 22,2 M€). L'ensemble des emplois transférés a été positionné sur cette action n°5. Enfin, les emplois nécessaires à l'armement des secrétariats généraux communs dans les DROM ne font pas l'objet d'une présentation dans ces travaux et seront transférés dans la loi de finances pour 2021 et en gestion à partir du second semestre 2020.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 57 -->
 
 A ces emplois, s'ajoutent 3 740 ETPT du ministère de l'Intérieur afin que les secrétariats communs soient constitués en 2020 de 5543 ETPT  pour un fonctionnement collégial, interministériel et déconcentré.
 
@@ -2083,7 +2031,6 @@ Cette évolution s’explique tout d’abord par la prise en compte des transfer
 [^5]: 5 %
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Impact négatif du transfert de crédits vers le P216 au titre d’une part du cout de l'accès au réseau interministériel de l'Etat (RIE) pour les DDI et d’autre part du remboursement de l’offre de service de la DSIC au profit des DDI : -2,44 M€ sur la ligne informatique (hors PNI)
 
@@ -2140,7 +2087,6 @@ Par ailleurs, par rapport à la LFI 2019, le P354 enregistre la fin du financeme
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 59 -->
 
 Les crédits de l’action 06 « dépenses immobilières de l’administration territoriale » couvrent deux grands types de postes.
 
@@ -2187,7 +2133,6 @@ Ce poste concerne uniquement les bâtiments préfectoraux (services administrati
 Par ailleurs, l’action 6 bénéficie de fonds de concours et d’attributions de produits d’un montant évalué pour 2020 à 688 831 €. Ces crédits proviennent du fonds de concours « Participation contractuelle au financement de divers travaux d'équipement et dépenses de fonctionnement ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p060-t152 pages=60 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2276,7 +2221,6 @@ Cette évolution s’explique tout d’abord par la prise en compte des transfer
 Dans le détail, et en incluant les effets des transferts précités, les évolutions notables à la hausse sont les suivantes:
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 61 -->
 
 - Fluides-énergie : l’enveloppe dédiée aux charges de fluides est rebasée de + 3,45 M€. Cette augmentation est réalisée afin d’adapter le budget des services aux consommations de fluides constatées à mi-2019;
 
@@ -2350,7 +2294,6 @@ Par rapport à la LFI 2019, les crédits demandés en PLF 2020 au titre de l’a
 La hausse du poste « travaux d’investissement hors PNE est en hausse notable (+2,98 M€), en raison de la prévision des surcoûts liés à la mise en œuvre de projets majeurs de regroupement des services, dont les projets de densification de la préfecture de Melun par la DRIEE (77), ainsi que les travaux de l’occupant requis par la relocalisation de services à Blois (41).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 S’agissant plus particulièrement du PNE, la politique de mise en sécurité des sites et d’amélioration des conditions d’accueil du public, notamment du public étranger, se poursuit en 2020. L’accent est également porté sur le poste « construction neuves et acquisitions, en raison de la prise en charge d’une opération particulièrement structurante pour le réseau préfectoral : le relogement de la préfecture d’Ille-et-Vilaine (28 M€ sur 3 ans)
 
@@ -2367,7 +2310,6 @@ Les principales opérations à signaler sot les suivantes :
 - Travaux structurants : Restructuration globale du site Saint-Sébastien (Marseille), relogement de la sous-préfecture de Boulogne Billancourt, Restructuration du hall d’accueil de la préfecture de Seine-et-Marne.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Administration territoriale de l'État Programme n° 354 63 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2409,7 +2351,6 @@ En LFI 2018, le plafond d’emplois de l’ANTS est resté inchangé par rapport
 En loi de finances pour 2019, le principe d’un relèvement du schéma d’emplois de l’ANTS de + 8 équivalents temps plein (ETP) a été retenu et une augmentation du plafond d’emplois de l’agence à due concurrence de 8 ETPT en 2019 le portant à 137 ETPT.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Ce relèvement du plafond d’emplois a été motivé par la mise en œuvre de la nouvelle organisation de l’agence pour lui permettre de réaliser pleinement les missions qui lui ont été confiées dans le cadre du PPNG et lui permettre de revitaliser sa direction des systèmes d’information et renforcer l’accompagnement managérial de l’agence en mettant en place sans délais deux mesures structurelles d’une part le repyramidage des postes, avec la suppression de postes à moindre valeur ajoutée, d’autre part, la réinternalisation de certaines fonctions à haute valeur stratégique.
 
@@ -2437,7 +2378,6 @@ Le retour au plafond d'emplois de 2018 à hauteur de 129 ETPT n’intègre pas c
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 65 -->
 
 ## OPÉRATEURS
 
@@ -2468,7 +2408,6 @@ Plus de dix années après la création de l’ANTS, les avancées technologique
 - l’obligation faite aux communes sièges d’une maternité de transmettre, uniquement par voie dématérialisée, les données à caractère personnel contenues dans les actes d’état civil pour répondre aux besoins de vérification conformément aux dispositions de la loi n° 2016-1547 du 18 novembre 2016 de modernisation de la justice du XXIe siècle codifiées à l’article 101-1 du code civil. La transmission dématérialisée des données d’état civil existait déjà sur la base du volontariat et l’agence avait conçu un outil informatique à cet effet, pour le compte du ministère de la justice (communication électronique des données d’état civil, COMEDEC). La loi de modernisation de la justice du XXIe siècle prévoit la généralisation du dispositif et la participation de l’Etat au financement du déploiement de COMEDEC.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2020 -->
 
 L’article 44 du décret n° 2017-890 du 6 mai 2017 relatif à l’état civil a ainsi modifié le décret du 22 février 2007 précité en précisant les compétences de l’agence dans les domaines :
 
@@ -2505,7 +2444,6 @@ L’agence poursuivra en 2020 son engagement à la réalisation des évolutions 
 Des fragilités ont été constatées sur certains systèmes d’information. Ces systèmes d’information ont fait l’objet de consolidations. Une refonte technique complète et progressive du système d’immatriculation des véhicules, lancée en 2019, se poursuivra en 2020 dans le cadre d’un schéma directeur pluriannuel.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 67 -->
 
 .II – ACTIVITÉS DE L’AGENCE EN 2020
 
@@ -2540,7 +2478,6 @@ L’ANTS poursuit l’optimisation de la chaîne de délivrance des CNI et des p
 Autres activités de l’Agence : L’ANTS poursuivra, en 2020, ses partenariats pour développer de nouvelles applications en matière de titres sécurisés et de dématérialisation. Il s’agit notamment :
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2020 -->
 
 - Depuis le début du projet, plus de 14 millions de demandes COMEDEC ont été traitées par les communes. Depuis le début de l’année 2019, près de 2 millions de demandes de passeports et de CNI ont été vérifiées grâce à COMEDEC. Par ailleurs, plus de 3,7 millions de demandes d’actes ont été réalisées par des notaires.
 
@@ -2577,7 +2514,6 @@ Un nouveau  COP, couvrant la période 2018-2020 a été signé entre le secrét
 Le contrat d’objectifs et de performance poursuit quatre objectifs principaux :
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Administration territoriale de l'État OPÉRATEURS Programme n° 354 69 -->
 
 - l’amélioration de la qualité du service rendu aux usagers ;
 
@@ -2617,7 +2553,6 @@ Le programme 354 ne verse pas de subventions pour charges de service public à l
 Parmi les ressources de l’agence, les sommes perçues au titre de la redevance d’acheminement destinée à couvrir les frais d’acheminement des certificats d’immatriculation des véhicules (décret n°2008-850 du 26 août 2008) ne sont pas versées directement à l’agence. Elles transitent par une attribution de produits au programme 354 (ex 307) et sont reversées à l’ANTS.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Administration territoriale de l'État Programme n° 354 OPÉRATEURS PLF 2020 -->
 
 Pour 2019, le budget initial de l’agence prévoit une redevance à hauteur de 32 568 000 € sur la base d’une estimation de production de 11,8 millions de certificats d’immatriculation. Pour 2020, la redevance devrait être d’un montant similaire.
 
@@ -2644,7 +2579,6 @@ Le relèvement du plafond d’emplois permet, à missions constantes, la mise en
 Le plafond d’emplois de l’ANTS pour le PLF 2020 a été diminué de -3 ETPT par rapport à la LFI 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 232 -->
 
 # Vie politique cultuelle et associative
 
@@ -2662,7 +2596,6 @@ Le plafond d’emplois de l’ANTS pour le PLF 2020 a été diminué de -3 ETPT 
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2689,7 +2622,6 @@ En matière de vie associative et cultuelle, les missions qu’exerce le minist�
 Les dépenses du plan de lutte contre la radicalisation supportées par le programme 232 permettent l’ouverture de nouveaux diplômes universitaires et le financement de programmes de recherches académiques notamment sur les mouvements extrémistes qui se revendiquent de l’islam.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Vie politique cultuelle et associative Programme n° 232 73 -->
 
 En 2020, les crédits relatifs aux systèmes informatiques et applications nécessaires à la bonne tenue des élections, ainsi que ceux relatifs au fonctionnement et à l'amélioration du Répertoire national des associations, auparavant sous la responsabilité du programme 232, seront transférés à la Direction du Numérique portée par le programme 216.
 
@@ -2700,7 +2632,6 @@ En 2020, les crédits relatifs aux systèmes informatiques et applications néce
 ### INDICATEUR Coût moyen de l'élection par électeur inscrit sur les listes électorales
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2741,7 +2672,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Vie politique cultuelle et associative Programme n° 232 75 -->
 
 Précisions méthodologiques
 
@@ -2776,7 +2706,6 @@ Cette prévision du coût moyen par électeur s’appuie sur une projection réa
 Le coût moyen des élections sénatoriales de 2020 par électeur inscrit est estimé à 0,20 €.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2809,7 +2738,6 @@ Le coût moyen des élections sénatoriales de 2020 par électeur inscrit est es
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique cultuelle et associative Programme n° 232 77 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2840,7 +2768,6 @@ Le coût moyen des élections sénatoriales de 2020 par électeur inscrit est es
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p078-t226 pages=78 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2863,7 +2790,6 @@ Le coût moyen des élections sénatoriales de 2020 par électeur inscrit est es
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 79 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2895,7 +2821,6 @@ Le poste de dépenses consacré au financement public des groupements et partis 
 Une hausse des dépenses de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) est prévue en PLF 2020 en raison de la poursuite des travaux de dématérialisation des comptes de campagne pour atteindre l’objectif de mise en œuvre du système en 2022, du non renouvellement du bail actuel entraînant le déménagement de la structure et de l’examen des comptes de campagne des candidats aux élections municipales de mars 2020 qui seront instruits entre mai et novembre 2020.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p080-t136 pages=80 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -2937,7 +2862,6 @@ Le président de la CNCCFP (haut-fonctionnaire) dont le mandat s'achèvera en av
 En outre, en plus des 43 emplois permanents qui la composeront en janvier 2020, des renforts temporaires (primo-recrutements d'agents contractuels) liés au pic d'activité des élections municipales et au redéploiement temporaire de certains chargés de mission du service de contrôle et des affaires juridiques (SCAJ) sur des missions d'expertise métier et de pilotage du projet de dématérialisation sont nécessaires.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 81 -->
 
 Pour faire face à cette activité intense qui impactera plusieurs services, il est prévu notamment que:
 
@@ -2986,7 +2910,6 @@ L’augmentation de ce plafond d’emploi est liée à 3 facteurs :
 - la CNCCFP aura pour mission de contrôler les comptes de campagne des candidats aux élections municipales. Ces élections sont avec les élections départementales les plus impactantes en termes d’activité, nécessitant un renfort important du service du contrôle et des affaires juridiques pour respecter les délais de contrôle prévus par le code électoral (2 mois après le dépôt pour les élections faisant l’objet d’un contentieux, 6 mois pour les autres scrutins) ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - comme chaque année, la commission aura pour mission de vérifier le respect par les partis politiques de leurs obligations légales telles qu’édictées par la loi du 11 mars 1988 relative à la transparence financière de la vie politique. Or, le nombre de partis politiques astreints au dépôt d’un compte est en augmentation de 35 % sur les 5 dernières années (408 partis en 2014 contre 549 en 2019).
 
@@ -3034,7 +2957,6 @@ Pour la CNCCFP, 3 920 912 € seront consacrés à la rémunération d'activité
 50 750 euros sont dédiés à l’indemnisation du médiateur du crédit.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 83 -->
 
 ### ÉLÉMENTS SALARIAUX
 
@@ -3073,7 +2995,6 @@ Par rapport à 2019, les crédits du programme font l’objet :
 - aux dépenses atypiques de la gestion 2020 de la CNCCFP (1,2 M€).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p084-t136 pages=84 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -3113,7 +3034,6 @@ Le programme 232 ne fait pas l'objet de mesures catégorielles.
 Les dépenses d’action sociale comprennent la médecine de prévention, la formation des agents et l’externalisation de la gestion des dossiers de chômage. Ces dépenses d’action sociale sont à destination des agents permanents et temporaires de la CNCCFP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 85 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3145,7 +3065,6 @@ Les dépenses d’action sociale comprennent la médecine de prévention, la for
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les restes à payer concernent essentiellement les dépenses liées à l’organisation des différents scrutins, au paiement du loyer de la Commission nationale des comptes de campagne et des financements politiques et aux opérations liées à l’entretien et à la sécurisation des bâtiments cultuels en Alsace et en Moselle.
 
@@ -3172,7 +3091,6 @@ Les restes à payer concernent essentiellement les dépenses liées à l’organ
 - 0,05 M€ au titre des dépenses liées au « Répertoire national des associations ».
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 87 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3216,7 +3134,6 @@ La répartition de cette fraction entre les partis bénéficiaires s’effectue 
 La loi n° 2000-493 du 6 juin 2000 modifiée, tendant à favoriser l’égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2 % du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à 150 % de cet écart, depuis l’entrée en vigueur des dispositions de la loi n° 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes. Cette diminution n’est pas applicable aux partis ou groupements politiques n’ayant présenté des candidats qu’en outremer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La seconde fraction de l’aide publique est réservée aux partis et groupements politiques bénéficiaires de la première fraction. Le montant de cette seconde fraction est réparti chaque année proportionnellement au nombre de députés et de sénateurs qui ont déclaré au bureau de leur assemblée, au cours du mois de novembre de l’année précédente, y être inscrits ou s’y rattacher.
 
@@ -3258,7 +3175,6 @@ Les outils informatiques destinés aux opérations électorales étaient jusqu'�
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 89 -->
 
 Les crédits demandés au projet de loi de finances 2020 ont vocation à financer les élections municipales de mars 2020, la deuxième consultation pour l'accession de la Nouvelle-Calédonie à la pleine souveraineté, les élections sénatoriales ainsi que les différentes élections partielles qui pourraient se dérouler au cours de l’année.
 
@@ -3296,7 +3212,6 @@ La mission de contrôle de la commission supporte également les dépenses liée
 Pour autant, la majorité des autorisations d’engagement (AE) sollicitées en 2020 concerneront les dépenses liées à la mission d’administration générale (8,9 M€ d’AE et 1,6 M€ de CP). La commission s’est installée au 36 rue du Louvre (1er) en novembre 2011 pour une durée ferme de six ans. Le bail a été prolongé en 2017 pour trois années optionnelles et arrive à échéance au 31 octobre 2020. La CNCCFP a budgété 8,3 M€ en AE pour pouvoir éventuellement réaliser une prise à bail de neuf années. 1,3 M€ de CP ont été budgétés pour couvrir les dix mois du bail actuel du 36 rue du Louvre, les deux mois du prochain bail (novembre-décembre 2020), les charges ainsi que les taxes foncières et de bureau. Enfin, 0,2 M€ en AE/CP ont été budgétés pour le déménagement. Le reste des dépenses d’administration générale concernera les dépenses de personnel (0,1 M€ en AE/CP) au premier rang desquelles l’action sociale, la médecine de prévention, la formation des agents et l’externalisation de la gestion des dossiers de chômage. Enfin, 0,1 M€ en AE/CP, sont prévus pour les dépenses de fluides, les fournitures et la sécurité physique de la commission.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le pic budgétaire de 2020 lié aux circonstances précitées se poursuivra en 2021, année durant laquelle les comptes de campagne présentés sous format « papier » et ceux présentés sous format dématérialisé cohabiteront selon qu’il s’agisse d’élections générales ou d’élections partielles pour lesquelles une expérimentation devrait être mise en place.
 
@@ -3339,7 +3254,6 @@ Les crédits d’intervention d’un montant de 1,3 M€ sont destinés, d’une
 La mise en œuvre du plan de lutte anti-terrorisme augmente les crédits d’intervention d’un montant de 0,8 M€. Cette enveloppe sera consacrée au financement de diplômes d’universités et de recherches en islamologie.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Vie politique cultuelle et associative Programme n° 232 91 -->
 
 ### 1. Les diplômes d’universités de formation civile et civique :
 
@@ -3371,7 +3285,6 @@ En 2020, le montant de ces crédits de recherche sera identique. Un montant de 0
 L’action 5 « Vie associative » regroupe les activités liées au respect de la législation relative aux associations et aux établissements d’utilité publique.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Vie politique cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3388,7 +3301,6 @@ Plus d’un million six cent mille associations sont recensées dans le RNA. Les
 En 2020, le RNA ne sera plus financé par le programme 232, mais par le programme 216 à l'occasion de la création de la Direction du Numérique.
 
 <!-- p. 93 -->
-<!-- entete-page: PROGRAMME 216 -->
 
 # Conduite et pilotage des politiques de l'intérieur
 
@@ -3407,7 +3319,6 @@ En 2020, le RNA ne sera plus financé par le programme 232, mais par le programm
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3442,7 +3353,6 @@ En termes de gestion et de prévision budgétaire, la DLPAJ assure dans le cadre
 Le cadre de la gestion budgétaire du FIPD a été modifié en 2019 dans le sens d’une plus grande déconcentration au niveau régional. En 2020, le rôle du préfet de région sera consolidé dans la fonction d’arbitrage de la programmation et de l’exécution des crédits déconcentrés.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION STRATÉGIQUE Programme n° 216 95 -->
 
 Dans le cadre du plan national de prévention de la radicalisation de février 2018, la politique nationale de prévention de la radicalisation continuera d’être mise en œuvre à travers ses 5 axes : prémunir les esprits contre la radicalisation, compléter le maillage détection/prévention, comprendre et anticiper l’évolution de la radicalisation, professionnaliser les acteurs locaux,  évaluer les pratiques et adapter le désengagement. L’action conduite au plan local par les préfectures au sein des cellules de suivi pour la prévention de la radicalisation et l’accompagnement des familles continuera d’être le ressort essentiel de la mise en application du plan.
 
@@ -3467,7 +3377,6 @@ Une réflexion portant sur la place des SGAMI dans l’organisation des achats d
 La création au 1er janvier 2020 d'une direction du numérique (DNUM) constitue l’aboutissement d’un des quatre objectifs du plan de transformation numérique du ministère de l’intérieur : organiser une fonction numérique forte. A travers la nouvelle gouvernance, seront assurés un pilotage cohérent des acteurs et la coordination de l'ensemble des systèmes d'informations, tout en favorisant l’efficience de la fonction SIC. La DNUM a ainsi vocation à insuffler la transformation numérique dans l’ensemble des politiques publiques portées par le ministère de l’intérieur, en étant force de proposition pour les métiers et en organisant le processus d’innovation, au service des usagers.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Outre la poursuite des grands projets, tels que « réseau radio du futur » , le cloud « produits de l’intérieur » et le système d’information dédié au suivi et à la gestion des armes (SI-Armes), la direction du numérique orientera en 2020 son action sur deux chantiers : la mise en place d'un dossier pénal numérique unique (PPN) et la refonte des systèmes d'information européens liés au franchissement des frontières et à la gestion des autorisations, dans un objectif d’adaptation aux normes européennes et de renforcement de l'exigence de qualité de service.
 
@@ -3490,7 +3399,6 @@ Le ministère poursuit ses efforts de rationalisation et de regroupement de ses 
 Au niveau de l’administration centrale, le schéma pluriannuel de stratège immobilière (SPSI) 2018-2023 est ambitieux et répond à deux objectifs : assurer de la préservation du bâti afin d’éviter de gros travaux de rénovation et adapter l’immobilier à l’évolution du ministère. À moyen terme, deux projets phares doivent concrétiser cette stratégie : la création d’un site unique du renseignement intérieur et la constitution, en domanial, d’un grand pôle transversal des directions supports du ministère.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION STRATÉGIQUE Programme n° 216 97 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3511,7 +3419,6 @@ Au niveau de l’administration centrale, le schéma pluriannuel de stratège im
 ### INDICATEUR Efficience de la fonction achat
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3546,7 +3453,6 @@ S’agissant du taux de réussite pour les autres contentieux (hors contentieux 
 Concernant les prévisions de ce taux de réussite pour l’année 2019, l'objectif est d'augmenter la prévision d'un point pour être à 80% et de maintenir ce taux pour l’année 2020 conformément à la cible arrêtée ce qui constitue un objectif ambitieux dans un contexte de difficulté croissante des contentieux.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 99 -->
 
 ### INDICATEUR Coût moyen de la fonction juridique du ministère de l'Intérieur
 
@@ -3614,7 +3520,6 @@ Dans la mesure où la dépense contentieuse est globalement maîtrisée en 2018 
 En effet, l’objectif de maîtrise des dépenses nécessite que les actions et outils déjà mis en place soient renforcés afin d’infléchir les tendances génératrices de coûts, et à terme, de réduire la dépense.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Cependant, dans le domaine de la protection fonctionnelle, les prévisions pour 2019 et 2020 sont en hausse limitée bien que le coût du dossier soit maîtrisé. Cette légère hausse se justifie en raison de l’augmentation des violences contre les forces de l’ordre notamment en lien avec le mouvement des gilets jaunes depuis la fin de l’année 2018. Néanmoins, la DLPAJ continue de maîtriser la dépense, par la mise en place de bonnes pratiques telles que des passations de conventions d’honoraires avec les avocats, une expérimentation depuis 2015 de la protection fonctionnelle sans avocat dans deux SGAMI. Au titre des actions du PAM CIF 2019-2020, un nouveau module de l'outil SIAJ (Suivi informatisé des affaires juridiques) relatif au traitement des demandes de protection fonctionnelle est en cours de création afin de renforcer le pilotage des SGAMI en la matière et d’améliorer encore l’identification des déterminants de ce poste de dépenses.
 
@@ -3645,7 +3550,6 @@ Les différents indicateurs transversaux présentés permettent de veiller à la
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
 Précisions méthodologiques
 
@@ -3692,7 +3596,6 @@ En 2020, le taux de couverture des formations à la prise de poste sera plus imp
 - enfin, la fusion des programmes 307 et 333 induira une augmentation de la volumétrie de personnes à former en prise de poste par la sous-direction du recrutement et de la formation (SDRF). Toutefois, à cette date, il est difficile d’effectuer une estimation précise.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 La SDRF met en œuvre deux principaux leviers d’action pour atteindre la cible 2020  : le déploiement de la e-formation en association avec du présentiel. La e-formation permet de toucher un maximum d’agents et a formation de formateurs et le recours à des prestataires extérieurs pour pouvoir assurer la prise en charge de ces nouvelles formations initiales.
 
@@ -3733,7 +3636,6 @@ Mode de calcul  : A compter de 2018, les indisponibilités ont été remontées
 L’indicateur « indisponibilité des applications des centres d'exploitation » est, depuis 2018, calculé selon un « TOP DSIC » correspondant à 32 applications reconnues comme sensibles et définies par la DSIC. Il prend en compte les nouvelles applications importantes du ministère.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 103 -->
 
 Les incidents sont collectés au centre de service national dans une base alimentée par des tickets attribués à chaque incident. Ces tickets individuels numérotés contiennent un certain nombre d’informations notamment l’heure du début et de fin d’incidents, sa durée et son type.
 
@@ -3792,7 +3694,6 @@ Soit la formule : (somme des durées réactualisée ou finales – somme des du
 Taux d’écart budgétaire agrégé
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Source des données :  MI / DEPAFI / SDAI.
 
@@ -3845,7 +3746,6 @@ Les fluctuations marginales des ratios affichés dans les PAP 2018 à 2020 résu
 Ratio entretien lourd / SUB
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 105 -->
 
 L’évolution dynamique de cet indicateur résulte de la mise en œuvre de la stratégie ministérielle qui privilégie les réhabilitations et les mises aux normes par rapport aux constructions neuves. L’écart par rapport à la cible découle des efforts entrepris pour résorber les déficits chroniques de la maintenance du parc. La révision des prévisions entre les PAP 2019 et 2020 résulte du report de lancement d’une opération de l’administration centrale et de la réduction en cours d’année 2019 des crédits de la police nationale dévolus à l’immobilier.
 
@@ -3880,7 +3780,6 @@ La déclinaison ministérielle de cette cible est issue d'un dialogue constructi
 En ce qui concerne le suivi d'exécution du triennal, le ministère recourt pour tout projet d'achat dont le montant est supérieur ou égal à 144 000 € hors taxes, aux fiches IMPACT dès le démarrage du projet (prévisionnel) et ensuite à la sécurisation de cette fiche lors de l'attribution (consolidation du montant). Par ailleurs, le responsable ministériel des achats transmet aux représentants du pouvoir adjudicateur le tableau annuel pré-rempli mentionnant les économies achats pour les marchés à renouveler, à charge pour les services de le compléter en fonction des évolutions de leur stratégie d'achat.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3919,7 +3818,6 @@ En ce qui concerne le suivi d'exécution du triennal, le ministère recourt pour
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 107 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3956,7 +3854,6 @@ En ce qui concerne le suivi d'exécution du triennal, le ministère recourt pour
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p108-t226 pages=108 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3979,7 +3876,6 @@ En ce qui concerne le suivi d'exécution du triennal, le ministère recourt pour
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 109 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4052,10 +3948,8 @@ La maquette budgétaire du programme 216 ne connaît aucune évolution au PLF 20
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 111 -->
 
 <!-- tableau id=p111-t136 pages=111 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4109,7 +4003,6 @@ La maquette budgétaire du programme 216 ne connaît aucune évolution au PLF 20
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les personnels administratifs, qui étaient agrégés dans une même catégorie d'emplois en LFI 2019, sont désormais décomposés en trois catégories d'emplois (personnels administratifs de catégorie A, de catégorie B et de catégorie C) pour en assurer un suivi plus fin.
 
@@ -4142,7 +4035,6 @@ Le détail des 4 356 ETPT transférés est le suivant :
 +1 ETPT en provenance du programme 141 "Enseignement scolaire public du 2nd degré" concernant le renfort du SG-CIPDR ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 113 -->
 
 + 30 ETPT en provenance du programme 112 "Impulsion et coordination de la politique d'aménagement du territoire" dans le cadre de la création de l'agence nationale de la cohésion des territoires ;
 
@@ -4192,7 +4084,6 @@ Les primo-recrutements comprennent les recrutements par voie de concours ainsi q
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le plafond d’emplois des services d’administration centrale s’élève à 4 477 ETPT. L’augmentation entre 2019 et 2020 est principalement liée au transfert sur le programme 216 des effectifs au titre de la création du service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur (SAILMI).
 
@@ -4225,7 +4116,6 @@ La ligne « Opérateurs » regroupe 16 agents portés par le programme 216 en 
 Nombre d'apprentis pour l'année scolaire 2019-2020 :  112
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4265,7 +4155,6 @@ Socle Exécution 2019 retraitée 536,66 Prévision Exécution 2019 hors CAS Pens
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 La ligne « Débasage des dépenses au profil atypique » (-3,48 M€) résulte de :
 
@@ -4306,7 +4195,6 @@ Le montant prévu en 2020 au titre du versement de la garantie individuelle du p
 Les coûts sont calculés sur la base des entrées et sorties constatées sur l’année 2018. A l'exception de trois catégories (personnels administratifs de catégorie A, personnels techniques et hauts fonctionnaires, corps de conception et de direction de la police nationale) les coûts d'entrées constatés sont en moyenne inférieurs aux coûts de sortie en raison de l'arrivée sur le programme de personnels de grade et d’ancienneté inférieurs à celui des personnels sortants.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4351,7 +4239,6 @@ L’action sociale et l’accompagnement du personnel s’adressent à tous les 
 Les politiques d’action sociale du ministère de l'intérieur sont mises en œuvre, soit directement, soit par l’intermédiaire d’organismes partenaires, en matière de restauration, d’aides aux séjours, de secours, de logement, de petite enfance et d’insertion des personnes handicapées. Les services d'action sociale mettent en place les dispositifs d’accompagnement du personnel dont la priorité est l’amélioration des conditions de vie et de santé au travail des agents, dans un contexte de modernisation du ministère de l’intérieur. Ces dispositifs incluent également les réseaux des professionnels de soutien (médecine de prévention, service social, inspection santé et sécurité au travail).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à la restauration collective, aux séjours et actions locales au profit des agents et de leurs familles, au fonctionnement des réseaux des professionnels de soutien, à l’insertion des personnes handicapées et aux actions d'information et de prévention. Des subventions sont également accordées aux opérateurs sociaux à hauteur de 10,7 M€ (associations et fondations) œuvrant pour le compte du ministère dans différents domaines de l’action sociale.
 
@@ -4366,7 +4253,6 @@ La rubrique « Autres » reprend les crédits consacrés à l’insertion des pe
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 119 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -4412,7 +4298,6 @@ Le Cloud PI héberge d’ores et déjà plusieurs applications importantes du mi
 Évolution du coût et de la durée
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p120-t114 pages=120 -->
 |  | Au lancement | Actualisation | Écarts en % |
@@ -4469,7 +4354,6 @@ Le projet France-Visas a pour objet la refonte des applications informatiques de
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 121 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -4524,7 +4408,6 @@ France-Visas sera rentabilisé moins de 2 ans après la fin de son déploiement 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -4584,7 +4467,6 @@ Sa mise en oeuvre s’intègre dans les orientations de la démarche  AP2022. E
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 123 -->
 
 ### GAINS DU PROJET
 
@@ -4633,7 +4515,6 @@ Le SI AEF a plusieurs objectifs dont :
 - la réduction des coûts de fonctionnement.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p124-t115 pages=124 -->
 | Année de lancement du projet | 2015 |
@@ -4684,7 +4565,6 @@ Le nouveau système d’information de l’administration pour les étrangers en
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’intérieur.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 125 -->
 
 <!-- tableau id=p125-t127 pages=125 lignes="Autorisations d'engagement|Crédits de paiement" -->
 - **Unité** : (en millions d'euros)
@@ -4733,7 +4613,6 @@ La direction générale de la sécurité intérieure est installée dans un imme
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -4781,7 +4660,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2019 est
 - 19 M€ au titre des marchés pluriannuels de fluides dont l’engagement interviendra en 2019.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 127 -->
 
 Les CP 2020, 2021 et 2022 qui permettront de couvrir ces opérations sont détaillés ci-après :
 
@@ -4796,7 +4674,6 @@ Les CP 2020, 2021 et 2022 qui permettront de couvrir ces opérations sont détai
 - siège de la DGGN à Issy-les-Moulineaux : 3,4 M€ en 2020, 3,5 M€ en 2021 et 3,7 M€ en 2022 ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4866,7 +4743,6 @@ Elle porte 9 015 ETPT ainsi répartis :
 - 4331 personnels administratifs dont 1 110 personnels de catégorie A, 1 071 personnels de catégorie B et 2 150 personnels de catégorie C ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 129 -->
 
 - 2 521 personnels techniques ;
 
@@ -4923,7 +4799,6 @@ Les crédits de l’action 1 « État-major et services centraux » (56,95 M�
 Les crédits inscrits à l’action 3 « Système d’information et de communication » couvrent, pour l’essentiel, des dépenses récurrentes de maintenance, de maintien en condition opérationnelle (MCO) et d’investissement réalisées au profit de l’ensemble des directions et services du ministère. Ils concernent les infrastructures de communication (réseaux informatiques, téléphonique, messagerie, etc.) ainsi que les moyens d’hébergement et de sauvegarde des applications nationales utilisés par les services centraux et déconcentrés (préfectures, services de police) dans le cadre de leurs missions opérationnelles.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Il convient de noter une augmentation importante des crédits programmés dans le cadre du projet de loi de finances pour 2020 (+ 206,6 M€ en AE et + 198,9 M€ en CP).
 
@@ -4960,7 +4835,6 @@ Les moyens alloués à ce poste sont dédiés au maintien en condition opératio
 - la sécurisation des réseaux et des accès aux systèmes d’information, et aux bâtiments, les opérations de câblage afin de garantir un accès optimal au réseau et le bon fonctionnement de celui-ci ;
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 131 -->
 
 - le développement et la maintenance de la téléphonie sur IP et la maintenance des installations téléphoniques classiques ;
 
@@ -5005,7 +4879,6 @@ Le réseau radio du futur (RRF) est un réseau radio à très haut débit, innov
 Sa mise en oeuvre s’intègre dans les orientations de la démarche  AP2022. Elle contribue à la réforme relative à la police de sécurité du quotidien et à la mise en œuvre d’un continuum de sécurité. L’ouverture pleine et entière du service constitue un objectif stratégique dans la perspective de la sécurisation des Jeux Olympiques de Paris en 2024.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 04 2,9%
 
@@ -5056,7 +4929,6 @@ Les crédits de l’action 4 « Action sociale et formation » (39,6 M€ en A
 En ce qui concerne la formation en 2020, il est important de souligner le déploiement de nouvelles actions de formation qui viendront compléter le plan ministériel de formation (PMF) pour accompagner :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 133 -->
 
 - la mise en place du service de l’achat, de l’innovation et de la logistique du ministère de l’intérieur (SAILMI), de la direction du numérique (DNUM), des secrétariats généraux communs (SGC), et de la nouvelle organisation des services de l’Etat (OSE) en Guyane. Ces nouvelles actions de formation s'inscrivent dans le cadre du plan de transformation ministériel ;
 
@@ -5097,7 +4969,6 @@ Dans le cadre de PPNG, le ministère continuera de recruter des secrétaires adm
 Par ailleurs, un nouvel examen professionnel de C en B sera organisé en 2020 à la suite de la fusion des corps d’adjoints techniques de la Police nationale et avec ceux de l’intérieur et de l’outre-mer.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 2. Action sociale (33,47 M€ en AE et CP)
 
@@ -5129,7 +5000,6 @@ Le renforcement de la politique de santé et sécurité au travail, compte tenu 
 Les crédits relatifs à l’insertion des personnes handicapées sont en hausse par rapport à la consommation constatée en 2018. L’essentiel des actions menées en matière de handicap est financé par les crédits alloués dans le cadre d’une convention avec le fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP), avec lequel la convention triennale sera renouvelée début 2020. La hausse des crédits relatifs à l’insertion des personnes handicapées a pour objectif de financer les actions n’étant pas éligibles au FIPHFP en partie ou en totalité. Il convient de souligner que le ministère de l’intérieur a de nouveau respecté l’objectif de taux d’emploi de 6  % de personnes handicapées pour atteindre 8,16 % en 2018.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 135 -->
 
 S’agissant du partenariat social , le montant des dépenses consacrées aux opérateurs œuvrant dans le domaine de l’action sociale pour le compte du ministère poursuit sa baisse en raison de la réduction du nombre de personnels de police mis à la disposition de certains d’entre eux, depuis l’été 2016, et par voie de conséquence, de la diminution du niveau de leur subvention de fonctionnement annuelle. Toutefois, le recrutement de personnels de droit privé, nécessaire à l’atteinte des objectifs fixés dans le cadre des conventions pluriannuelles d’objectifs et de moyens, devra être pris en charge par le Ministère et conduire à une stabilisation des dépenses.
 
@@ -5173,7 +5043,6 @@ L’action 5 « Affaires immobilières » est dotée de 38,05 M€ d’AE et de 
 - charges de fonctionnement (fluides, entretien, aménagement, maintenance) : 15,30 M€ en AE et 21,08 M€ en CP. Ces charges se déclinent ainsi : 2,19 M€ en AE et 7,96 M€ en CP pour les fluides; 4,65 M€ en AE et en CP pour l’entretien (nettoyage, déchets, manutention, aménagement) et 8,46 M€ en AE et CP pour les contrats de maintenance et les TATE.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits d’investissement (titre 5) de l’action 5 « Affaires immobilières » représentent 0,4 M€ en AE et 28,63 M€ en CP. Ils couvrent les dépenses suivantes :
 
@@ -5225,7 +5094,6 @@ Ces crédits recouvrent les dépenses de contentieux relevant directement de la 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 137 -->
 
 Pour l’ensemble des litiges, la direction des libertés publiques et des affaires juridiques (DLPAJ) du ministère de l’intérieur veille à l’exécution des décisions condamnant l’État à des indemnités compte tenu des conséquences financières qui pourraient résulter de retards de paiement (intérêts majorés, astreintes, procédures de paiement direct). La priorité est, par ailleurs, donnée au règlement amiable aux fins d’éviter à l’État les frais de procédure et les intérêts afférents.
 
@@ -5252,7 +5120,6 @@ Au titre des actions de la DLPAJ dans ce domaine fonctionnel, un nouvel outil in
 La DLPAJ par le biais de cette instruction a établi le processus suivant, les assureurs indemnisent leurs assurés dans la majorité des dossiers, puis mènent ultérieurement une action subrogatoire contre l’Etat. Si des refus leur sont opposés, l’Etat pourrait n’être condamné que dans plusieurs années par le juge administratif. Ainsi, les dépenses s’étaleront sur fin 2019, 2020, 2021 et 2022.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - les indemnisations liées aux accidents de la circulation (9 M€) : La maîtrise de ce poste de dépense est également une action majeure de ce plan d’actions. Pour ce faire, la DLPAJ pilote la création d’une plateforme dédiée au traitement des dossiers d’accidents de la circulation qui sera mise en place en 2020 qui permettra une gestion uniformisée et économe de ces dossiers.
 
@@ -5301,7 +5168,6 @@ L’action 8 « Immigration, asile et intégration » est constituée de 568 �
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 139 -->
 
 L’action 9 « Sécurité et éducation routières », qui regroupe notamment les effectifs de la délégation à la sécurité routière (DSR), compte 2 162 ETPT ainsi répartis :
 
@@ -5354,7 +5220,6 @@ Sous le contrôle du comité interministériel de prévention de la délinquance
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### Dépenses de fonctionnement
 
@@ -5383,7 +5248,6 @@ Le financement des actions menées dans le cadre du plan national de prévention
 Les actions de sécurisation des sites sensibles au risque terroriste, essentiellement lieux de cultes et établissements scolaires, les projets relatifs à la vidéo protection de voie publique - caméras et centre de supervision -et des raccordements aux centres opérationnels de la police ou de la gendarmerie, ainsi que les subventions d’équipements des polices municipales seront financés à hauteur de 20,5 M€.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 141 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5418,7 +5282,6 @@ Les actions de sécurisation des sites sensibles au risque terroriste, essentiel
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p142-t139 pages=142 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -5438,7 +5301,6 @@ Les actions de sécurisation des sites sensibles au risque terroriste, essentiel
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 143 -->
 
 ## OPÉRATEURS
 
@@ -5467,7 +5329,6 @@ Si la part des décisions « cas A » (avis positif sans enquête administrati
 Au contentieux, le taux d’annulation des décisions de la CNAC par les juridictions administratives s’élève pour sa part à 23,3 % contre 20,6 % en 2017.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 OPÉRATEURS PLF 2020 -->
 
 #### 2.2. L’action disciplinaire
 
@@ -5494,7 +5355,6 @@ Au titre de cette période, et donc de l’année 2020, les objectifs de l’ét
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement, qui a pour objet de définir précisément la situation du patrimoine immobilier de l’opérateur et de définir sa stratégie en matière immobilière dans les prochaines années dans une logique d’accroissement de la performance immobilière, est en cours de validation par la tutelle et devrait être soumis à l’approbation du collège de l’établissement à l’automne 2019.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 145 -->
 
 <!-- tableau id=p145-t179 pages=145 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT

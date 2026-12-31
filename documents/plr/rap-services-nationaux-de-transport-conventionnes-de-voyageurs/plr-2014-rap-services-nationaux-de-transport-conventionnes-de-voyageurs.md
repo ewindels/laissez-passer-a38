@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLR 2014 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -121,7 +118,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2014 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -140,7 +136,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2014 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -171,7 +166,6 @@ Le collectif budgétaire de fin d’année a permis l’adoption d’un article 
 La fraction de la taxe d’aménagement du territoire allouée au CAS a été de 19 M€, ainsi que prévu par la LFI 2014.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2014 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -194,7 +188,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLR 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -211,7 +204,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2014 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -226,7 +218,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -244,7 +235,6 @@ La fraction de la taxe d’aménagement du territoire allouée au CAS a été de
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -259,7 +249,6 @@ Enfin, l’année 2014 a été marquée par le lancement de la commission « Ave
 Le comité de suivi de la convention a été réuni à deux reprises en 2014 et a permis de présenter aux représentants nationaux des collectivités territoriales et des fédérations d’usagers les actions ainsi engagées par l’Etat et la SNCF en faveur des trains d’équilibre du territoire, et notamment le lancement de la commission « Avenir des TET ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2014 Exploitation des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 785 17 -->
 
 <!-- tableau id=p017-t164 pages=17 -->
 | RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE | RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE |
@@ -272,7 +261,6 @@ Le comité de suivi de la convention a été réuni à deux reprises en 2014 et 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -319,7 +307,6 @@ Mode de calcul : le remplissage est calculé comme le rapport entre le nombre to
 Pour l’année 2014, sur la base d’une première évaluation du nombre de trains-kilomètres transmise par la SNCF, la contribution à l’exploitation ramenée aux véhicules-kilomètres est estimée à 5,07 €/véhicules-km. La diminution de l’indicateur par rapport à la réalisation 2013 s’explique par la réforme de la tarification des péages d’infrastructure en 2014 qui diminue les charges d’exploitation des TET à hauteur de 16 M€. Cette valeur sera définitivement établie une fois la facture pour l’exploitation des trains d’équilibre du territoire transmise par la SNCF à l’autorité organisatrice, soit au plus tard au 30 avril 2015.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2014 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 19 -->
 
 Pour l’année 2014, les premiers éléments transmis par la SNCF permettent d’évaluer le taux de remplissage à 34 %, en baisse par rapport aux années précédentes. La demande de mobilité est en effet en diminution sur le marché de la clientèle « loisirs ». Ce taux reste à confirmer sur la base des éléments qui seront communiqués par la SNCF à l’autorité organisatrice dans le cadre de son bilan annuel d’activité pour l’année 2014 qui doit être transmis au plus tard le 31 mai 2015.
 
@@ -351,7 +338,6 @@ La régularité des trains Intercités de jour est stable en 2014 par rapport à
 Toutefois, ces résultats encourageants peuvent masquer certains retards vécus par les voyageurs notamment lors d’intempéries exceptionnelles, la SNCF ne prenant pas en compte les trains affectés, conformément aux termes de la convention d’exploitation (cas de force majeure).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -390,7 +376,6 @@ Toutefois, ces résultats encourageants peuvent masquer certains retards vécus 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2014 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 21 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -421,7 +406,6 @@ Toutefois, ces résultats encourageants peuvent masquer certains retards vécus 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p022-t237 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -440,7 +424,6 @@ Toutefois, ces résultats encourageants peuvent masquer certains retards vécus 
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2014 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -469,7 +452,6 @@ Toutefois, ces résultats encourageants peuvent masquer certains retards vécus 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -508,7 +490,6 @@ Par ailleurs, le fonctionnement du compte d’affectation spéciale explique l�
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2014 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 25 -->
 
 <!-- tableau id=p025-t161 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -544,14 +525,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les CP 2015 sur engagements non couverts au 31 décembre 2014 (18,7 M€) correspondent uniquement au solde prévisionnel de la facture 2014 de la convention qui sera versé en 2015. Contrairement à la présentation de l’échéancier, il n’y a pas d’engagements non couverts par des paiements antérieurs à 2014 sur le compte d’affectation spéciale.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2014 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 27 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -591,7 +570,6 @@ Un complément à l’acompte de 90 M€ sera versé début 2015 suite à la per
 La différence entre les crédits prévus en LFI 2014 et ceux effectivement consommés s’explique par l’absence de perception de la TREF.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p028-t174 pages=28 -->
 - **Titre** : ACTION N° 02 Frais d'enquêtes, d'études et de conseil relatifs à l'exploitation des services nationaux de transport conventionnés
@@ -617,7 +595,6 @@ Les crédits de l’action n° 2 ont permis :
 -le recours à un cabinet d’audit extérieur pour assister l’autorité organisatrice dans le suivi du compte conventionnel et plus précisément dans le contrôle exhaustif de l’ensemble des postes du décompte relatif à l’exercice 2013. Cette mission a ensuite été poursuivie par un travail d’actualisation du devis 2014. À cette dépense de 43 260 € (en AE et CP) s’ajoute le paiement de la prestation engagée en 2013 et relative à la construction du devis 2014, d’un montant de 43 115,8 €. - en décembre, un conseil juridique a été recruté par l’autorité organisatrice afin de l’assister dans la négociation de la prochaine convention des TET, mais aussi dans la mise en œuvre de la stratégie de renouvellement du matériel roulant. Un engagement de 213 120 € pour des prestations d’assistance juridique a ainsi été réalisé.
 
 <!-- p. 29 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -635,7 +612,6 @@ Les crédits de l’action n° 2 ont permis :
 <!-- /sommaire -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 RAPPORT ANNUEL DE PERFORMANCES PLR 2014 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -650,7 +626,6 @@ Pour l’année 2014, les investissements réalisés dans le cadre du PPI ont pe
 Conformément à l’annonce du Premier ministre du 9 juillet 2013, une première tranche pour le renouvellement du ma-tériel roulant a été engagée par la signature en décembre 2013 d’une convention de financement entre l’Etat, la SNCF et l’Agence pour le financement des infrastructures de transport de France (AFITF). Ainsi, l’investissement de 510 M€ porté par l’AFITF pour le compte de l’Etat permet d’assurer le renouvellement des anciennes locomotives diesel. Dans ce cadre, une commande de 34 rames Coradia Liner de type Régiolis bi-mode (thermique et électrique) a été souscrite auprès du constructeur Alstom. Les premières livraisons devraient avoir lieu en janvier 2017 compte tenu du retard de plus de 13 mois pris par le constructeur sur le calendrier initial.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2014 Matériel roulant des services nationaux de transport conventionnés RAPPORT ANNUEL DE PERFORMANCES Programme n° 786 31 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -661,7 +636,6 @@ Conformément à l’annonce du Premier ministre du 9 juillet 2013, une premièr
 ### INDICATEUR 1.2 Nombre de trains supprimés du fait d'une cause matériel roulant (du point de vue de l'usager) (nouvel indicateur)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -704,7 +678,6 @@ Précisions méthodologiques
 Les défaillances de matériel roulant sont la première cause de suppression de trains, mettant ainsi en exergue la moyenne d’âge élevée des matériels roulants nécessaires à l’exploitation des trains d’équilibre du territoire. Le plan triennal d’investissement dont l’efficacité sera vue à travers l’évolution des taux d’annulations de trains justifiées par une avarie du matériel, a pour effet de limiter leur nombre. Cet indicateur (le nombre de trains supprimés à cause d’une défaillance du matériel roulant exprimé en pourcentage) est calculé pour une année en faisant le rapport du nombre de trains supprimés du fait d’une défaillance de matériel roulant avec le nombre de trains totaux ayant circulé sur l’année.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2014 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 33 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -717,7 +690,6 @@ Sur la base des premiers éléments transmis par la SNCF, l’indicateur du nomb
 Le projet annuel de performances qui sera établi pour le projet de loi de finances pour 2016 permettra de communiquer la valeur exacte de ces deux indicateurs pour 2014, une fois la facture 2014 reçue. Les premiers éléments d’explication pourront également être complétés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -752,7 +724,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2014 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 35 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -781,7 +752,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2014 -->
 
 <!-- tableau id=p036-t237 pages=36 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -801,7 +771,6 @@ Le projet annuel de performances qui sera établi pour le projet de loi de finan
 (*) y.c. FDC et ADP
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2014 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -838,7 +807,6 @@ Pour les années ultérieures, il a été proposé de modifier l’assiette de l
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLR 2014 -->
 
 <!-- tableau id=p038-t161 pages=38 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -873,7 +841,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2014 + reports 2013 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2014 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 39 -->
 
 ### JUSTIFICATION PAR ACTION
 

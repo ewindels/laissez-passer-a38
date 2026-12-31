@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -131,7 +130,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Médias, livre et industries culturelles
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -158,7 +156,6 @@ S’ajoutant à une situation déjà structurellement fragile, la poursuite de l
 Présentes également sur tout le territoire, au plus près des populations, les radios associatives constituent, depuis la libéralisation des ondes au début des années quatre-vingt, un acteur essentiel du paysage médiatique français, qui là encore contribue de manière décisive à l’expression du pluralisme et à la cohésion sociale. Réformé en 2015 afin d’encourager encore plus efficacement les radios qui remplissent le plus activement la mission de communication sociale de proximité que le législateur leur a reconnue, le fonds de soutien à l’expression radiophonique locale (FSER) a vu ses moyens renforcés en 2021, dans un contexte d’augmentation continue du nombre de radios éligibles autorisées à émettre par l’Autorité de régulation de la communication audiovisuelle et numérique, non seulement en FM mais aussi, désormais, en DAB+.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Médias, livre et industries culturelles Mission 9 -->
 
 S’agissant du livre et de la lecture, la politique de l’État a pour objectif fondamental de soutenir le développement et la diversité de la création littéraire et de promouvoir la diffusion la plus large possible du livre et des pratiques de lecture. La régulation de l’économie du livre et les interventions en faveur du secteur ont ainsi pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres vertueux qui prévalent entre les différents acteurs de la filière, une attention renforcée étant portée au réseau des librairies indépendantes. Le développement de la lecture sur tout le territoire et en faveur de tous les publics, en particulier dans les territoires insuffisamment couverts, est également l’une des priorités du ministère de la culture, de même que l’adaptation de la Bibliothèque nationale de France (BnF) à un environnement en mutation et la valorisation du patrimoine des bibliothèques territoriales, qui constituent des enjeux de long terme. Enfin, l’accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création (éditeurs) et de la diffusion (libraires) que par les institutions patrimoniales, reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages.
 
@@ -179,7 +176,6 @@ En 2021, les crédits du programme 180 affichent ainsi une exécution de 275,8 �
 Dans un contexte de crise pérenne du marché des médias, l’État a poursuivi son soutien à l’Agence France-Presse (AFP). Ce soutien s’inscrit dans la continuité du plan de transformation présenté en 2018 par l’Agence pour assurer la soutenabilité de son modèle économique. Ce plan s’est concrétisé par un nouveau contrat d’objectifs et de moyens (COM) pour la période 2019-2023. Troisième agence de presse mondiale, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. En signant un accord historique avec Google en 2021, l’AFP se positionne comme un acteur pionnier en matière de défense de la rémunération des droits voisins.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Les aides directes à la presse ont connu en 2021 deux élargissements significatifs visant à permettre l’accès au plus grand nombre à une presse de qualité et au pluralisme des idées . Tout d’abord, la création d’une aide au pluralisme des titres ultramarins (2 M€/an) par décret n° 2021-1067 du 10 août 2021, qui a permis de prendre en compte la spécificité des titres ultramarins à travers une aide dédiée. Ensuite, la création d’une aide au pluralisme des services de presse en ligne (SPEL) (4 M€/an), instituée par le décret n° 2021-1666 du 15 décembre 2021 et qui présente un caractère profondément innovant, d’une part en s’adressant spécifiquement aux titres reconnus d’information politique et générale (IPG) édités exclusivement en ligne, et d’autre part en reposant principalement sur les dépenses éditoriales des bénéficiaires.
 
@@ -200,7 +196,6 @@ Les travaux de réhabilitation du quadrilatère Richelieu de la Bibliothèque na
 Le projet de rénovation des espaces publics de la Bibliothèque publique d’information (Bpi) a été revu pour le synchroniser avec les travaux de restructuration du Centre Pompidou, prévus à partir de 2025. Le principe d’un relogement temporaire de la Bpi à Paris, pour la durée des travaux du Centre a été décidé en 2021.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Médias, livre et industries culturelles Mission 11 -->
 
 En matière de développement de la lecture, le choix de la lecture comme Grande cause nationale 2021-2022 a permis la constitution, à la fin 2021, d’une « Alliance pour la lecture », qui regroupe plus de 60 associations du champ social, généralistes ou spécialisées, qui considèrent la lecture comme facteur d’intégration sociale. Cette Alliance constituera un interlocuteur incontournable des pouvoirs publics pour réfléchir aux moyens de mettre la lecture à portée de tous, sous toutes ses formes et partout.
 
@@ -217,7 +212,6 @@ Sur le champ du soutien au secteur de la musique enregistrée, la création du C
 En ce qui concerne le secteur du cinéma et l’audiovisuel, le dispositif de soutien exceptionnel pour répondre aux conséquences de la crise sanitaire s’est traduit par un abondement total de crédits à hauteur de 112  M€ en AE et en CP en loi de finances rectificatives et décret portant ouverture de crédits.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -257,7 +251,6 @@ Concernant l’évolution du nombre de visites des sites d’actualité ou d’i
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Médias, livre et industries culturelles Mission 13 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -277,7 +270,6 @@ La poursuite de la crise sanitaire, qui a entraîné la mise en place en 2021 de
 Ainsi, la Bibliothèque publique d’information (Bpi) a retrouvé en 2021 la moitié de ses entrées 2019, alors qu’elle était descendue, en 2020, à 36 % de son étiage 2019. Ces données sont cohérentes avec l’évolution de la fréquentation moyenne observée pour les bibliothèques universitaires. La situation est en revanche plus difficile à la Bibliothèque nationale de France (BnF), où le retour du public dans les salles de lecture a été moindre en 2021. Les bibliothèques municipales ont connu une progression de 10 points entre 2020 et 2021, avec une remontée de sa fréquentation en 2021 à 66 % de son étiage d’avant crise et un niveau de prêts revenu presque à la normale (87 % de l’activité de 2019).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -311,7 +303,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Médias, livre et industries culturelles Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -339,7 +330,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias, livre et industries culturelles Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -381,7 +371,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 180 : Presse et médias
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -412,7 +401,6 @@ En 2021, les crédits du programme 180 affichent ainsi une exécution de 275,8 �
 Dans un contexte de crise pérenne du marché des médias, l’État poursuit son soutien à l’Agence France-Presse (AFP). Ce soutien s’inscrit dans la continuité du plan de transformation présenté en 2018 par l’Agence pour assurer la soutenabilité de son modèle économique. Ce plan s’est concrétisé par un nouveau contrat d’objectifs et de moyens (COM) pour la période 2019-2023. Troisième agence de presse mondiale, l’AFP représente à la fois un vecteur du rayonnement international de la France et un rempart contre la désinformation, son indépendance et son expertise reconnues apportant le gage d’une information certifiée et de qualité. Avec la signature en 2021 d’un accord historique avec Google, l’AFP se positionne comme un acteur pionnier en matière de défense de la rémunération des droits voisins.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Bilan stratégique Mission 19 -->
 
 Les aides directes à la presse ont connu en 2021 deux élargissements significatifs visant à permettre l’accès au plus grand nombre à une presse de qualité et au pluralisme des idées. Tout d’abord, la création d’une aide au pluralisme des titres ultramarins (2 M€/an) par décret n° 2021-1067 du 10 août 2021, qui a permis de prendre en compte la spécificité des titres ultramarins à travers une aide dédiée. Ensuite, la création d’une aide au pluralisme des services de presse en ligne (SPEL) (4 M€/an), instituée par le décret n° 2021-1666 du 15 décembre 2021 et qui présente un caractère profondément innovant, d’une part en s’adressant spécifiquement aux titres reconnus d’information politique et générale (IPG) édités exclusivement en ligne, et d’autre part en reposant principalement sur les dépenses éditoriales des bénéficiaires.
 
@@ -429,7 +417,6 @@ Après une expérimentation réussie en 2015, un fonds pérenne de soutien aux m
 En matière fiscale, un crédit d’impôt sur le revenu au titre du premier abonnement à un journal, à une publication périodique ou à un service en ligne de presse d’information politique et générale, institué par loi de finances rectificative pour 2020 (LFR3) du 30 juillet 2020, est entré en vigueur le 9 mai 2021, dès sa validation par la Commission européenne, celui-ci devant être préalablement notifié. Il a été prorogé d’un an supplémentaire par la LFI 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Médias, livre et industries culturelles Mission Bilan stratégique PLR 2021 -->
 
 Les crédits du programme 180 « Presse et médias » apportent également un soutien à l’action des radios associatives locales par le biais du Fonds de soutien à l’expression radiophonique locale (FSER) . Créé en 1982 comme un élément essentiel de la politique de libéralisation des ondes radiophoniques, ce fonds finance le soutien à l’installation et à l’exploitation des radios locales associatives accomplissant la mission de communication sociale de proximité que le législateur leur a confiée, tant en métropole qu’outre-mer. L’objectif poursuivi par l’attribution de ces subventions est de contribuer à la pérennité d’un secteur radiophonique de proximité non concurrentiel qui participe au pluralisme, à l’équilibre du paysage radiophonique français et au maintien du lien social. En 2021, les modalités de calcul des aides du FSER ont été adaptées pour tenir compte des circonstances particulières dans lesquelles l’activité des radios associatives s’est inscrite pendant la crise sanitaire.
 
@@ -460,7 +447,6 @@ Enfin, le programme 180 « Presse et médias » porte, depuis 2017, les crédi
 ##### INDICATEUR 4.1 : Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Presse et médias Programme n° 180 21 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -512,7 +498,6 @@ L’AFP enregistre des opérations dans 90 devises différentes environ, chaque 
 Source des données  : AFP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Médias, livre et industries culturelles Mission Objectifs et indicateurs de performance PLR 2021 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -544,7 +529,6 @@ Les charges de personnel progresseraient de 3,5 %.
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Médias, livre et industries culturelles Mission 23 -->
 
 Commentaires techniques
 
@@ -589,7 +573,6 @@ L’effet de levier de l’aide à l’investissement du fonds stratégique pour
 Source des données : DGMIC
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Médias, livre et industries culturelles Mission Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -622,7 +605,6 @@ Le deuxième indicateur (3.2) mesure la part que représentent les aides attribu
 En 2021, 99 % des aides directes ont profité aux titres d’information politique et générale, ce qui correspond à l’objectif fixé pour cette même année, cette proportion restant stable sur les dernières années.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Médias, livre et industries culturelles Mission 25 -->
 
 #### OBJECTIF 4 – Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
@@ -659,7 +641,6 @@ L’objectif « Soutenir les efforts des radios associatives dans leurs missions
 L’indicateur 4.1 « Part des subventions sélectives à l’expression radiophonique locale » rattaché à cet objectif vise à mesurer l’impact de la subvention sélective au regard de la réforme de 2015. Le sous-indicateur retenu correspond au montant total de subventions sélectives rapporté au budget annuel du FSER.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Médias, livre et industries culturelles Mission Objectifs et indicateurs de performance PLR 2021 -->
 
 La part du budget du FSER consacrée aux subventions sélectives traduit le caractère incitatif du dispositif, étant souligné que cette part doit rester limitée, sauf à remettre en cause le principe de soutien automatique destiné aux radios. En 2021, le montant ainsi distribué en subvention sélective a été de 6,4 M€, contre 5,7 M€ en 2020.
 
@@ -678,7 +659,6 @@ Cet indicateur traduit la volonté d’inciter les radios bénéficiaires de l�
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement et reflètent en outre une tendance à la diminution de certaines ressources, notamment les subventions publiques autres que celles provenant du FSER.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Presse et médias Programme n° 180 27 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -729,7 +709,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -772,7 +751,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 29 -->
 
 <!-- tableau id=p029-t152 pages=29 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -815,7 +793,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p030-t136 pages=30 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -826,7 +803,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 31 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -858,7 +834,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p032-t177 pages=32 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -893,10 +868,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 33 -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -947,7 +920,6 @@ Les crédits inscrits en loi de finances initiales pour 2021 pour le programme �
 - une minoration de 1 200 000 € en AE et en CP, qui est affectée sur l’action 2 « Aides à la presse » et supportée par le dispositif « Aide aux publications nationales d'information politique et générale à faibles ressources publicitaires ».
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 35 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -983,7 +955,6 @@ Le reliquat de crédits disponibles sur crédits ouverts, s’élève au terme d
 Les crédits gelés au titre de la réserve de précaution ont fait l’objet d’une annulation de 1,35  M€ en AE et en CP par la loi n° 2021-953 du 19 juillet 2021 de finances rectificative pour 2021 (parue au JO du 20/07), puis le reliquat d’un montant de 10,14 M€ en AE et en CP a été annulé par la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 (parue au JO du 02/12).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p036-t164 pages=36 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1017,7 +988,6 @@ Les crédits gelés au titre de la réserve de précaution ont fait l’objet d�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 37 -->
 
 ** E2 et P2 = Ces montants exécutés sont déterminés par une consommation budgétaire à hauteur de 289,1 M€ en AE et de 280,8 M€ en CP, auxquelles viennent de soustraire les écritures comptables (notamment un rétablissement de crédits de 4,6 M€ en AE et CP et les écritures liées aux REJB pour un montant de 8,6 M€).
 
@@ -1040,7 +1010,6 @@ Le montant estimé des CP 2022 sur engagements non couverts par des paiements a
 - pour 2 009 659 € au FSEIP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1080,7 +1049,6 @@ Le montant versé correspond au coût de la prestation achetée par l’État à
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 39 -->
 
 Selon le même processus de distinction au sein des relations financières avec l’AFP, la compensation des missions d’intérêt général (MIG) assumées par l’Agence est désormais classée dans la catégorie 62 (transferts aux entreprises).
 
@@ -1121,7 +1089,6 @@ Un nouveau COM a été signé pour 2019-2023 dans lequel a été acté le rehaus
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 Les dépenses de fonctionnement exécutées en 2021, soit 226 642 € en AE et 390 342 € en CP, correspondent aux engagements et aux paiements relatifs :
 
@@ -1163,7 +1130,6 @@ L’aide au portage est destinée à soutenir le développement de ce mode de di
 Les règles régissant le fonds d’aide au portage de la presse, fixées par le décret n°  1009 du 6 novembre 1998, ont été réformées à plusieurs reprises. Une modification est intervenue en 2017 (décret n°  2017-1332 du 11 septembre 2017) afin de prendre en compte les recommandations issues du rapport commun de l’IGAC et de l’IGF remis en février  2017 et de rendre le dispositif plus efficace en inscrivant dans la durée le soutien public au portage de la presse, tout en s’adaptant aux évolutions de ce marché.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 41 -->
 
 Le dispositif s’est enrichi de nouveaux principes visant essentiellement à relancer le portage de la presse et notamment celui de la presse quotidienne régionale, à savoir :
 
@@ -1194,7 +1160,6 @@ Comme pour la section éditeurs, les coefficients utilisés dans le calcul de l�
 La dotation allouée à l’aide au portage de la presse, diminuée en LFI 2019 de 5 M€ par rapport à la LFI de 2018, a été maintenue en 2021 au même montant qu’en 2019 et 2020, soit 26,5 M€ (elle avait déjà diminué en 2018 de 4,5 M€ par rapport à la LFI de 2017).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 Aucune avance au titre de 2021, sur le montant attribué in fine, n’a été versée cette année en cours de gestion. Le montant total versé en 2021 aux 144 bénéficiaires (129 publications contre 136 en 2020, 120 en 2019 et 115 en 2018 et 15 réseaux de portage contre 14 en 2020) s’établit à la totalité de la dotation de 26,5 M€ en AE et en CP.
 
@@ -1223,7 +1188,6 @@ L’aide attribuée au titre de la deuxième section est réservée à des quoti
 L’aide attribuée au titre de la troisième section est destinée aux quotidiens bénéficiaires d’une aide au titre de la première section pendant au moins trois années mais qui ne peuvent plus y prétendre du fait de leur prix ou de leurs recettes publicitaires, et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 43 -->
 
 En LFI 2021, la dotation des quotidiens reste stabilisée à 9,155 M€. L’éligibilité du quotidien L’Opinion au dispositif, pour la cinquième année consécutive en 2021, a nécessité d’augmenter la dotation de 1,12 M€ en AE=CP (la dotation avait été augmentée de 1,24 M€ en gestion 2020, 1,11 M€ en gestion 2019 et 0,97 M€ en gestion 2018) pour la partie concernant les quotidiens, par redéploiement interne, afin de pouvoir maintenir au niveau de 2020 l’aide apportée aux trois autres principaux quotidiens bénéficiaires, particulièrement fragiles et centraux pour le maintien d’un paysage pluraliste d’information. La dotation finale du dispositif pour les quotidiens s’est ainsi élevée à 10,273 M€, pour 8 quotidiens éligibles en 2021.
 
@@ -1265,7 +1229,6 @@ Pour être éligibles à la deuxième section du fonds, les publications doivent
 - satisfaire à l’intégralité des conditions permettant d’être éligible à la première section du fonds, à l’exception de la condition relative aux recettes de publicité qui doivent représenter, pour être éligible à la deuxième section, moins de 35 % des recettes totales de l’entreprise.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 L'aide aux publications hebdomadaires à trimestrielles se monte en 2021 à 4 M€ en AE=CP pour 50 bénéficiaires contre 47 en 2020.
 
@@ -1294,7 +1257,6 @@ La première section du fonds est destinée à favoriser la diffusion des hebdom
 La deuxième section est réservée aux hebdomadaires qui, ayant satisfait aux conditions de la première section, sont majoritairement diffusés par abonnement postal et dont les numéros pèsent moins de 100  grammes. L’aide attribuée à chaque titre est calculée en multipliant le montant unitaire de subvention (0,56 € en 2021) par le nombre d’exemplaires effectivement vendus par abonnement postal au cours de l’année précédant l’année d’attribution de l’aide. La diffusion prise en compte ne peut toutefois être supérieure à 10 000 exemplaires par parution. Les aides versées au titre de la deuxième section peuvent se cumuler avec les aides versées au titre de la première section.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 45 -->
 
 La troisième section s’adresse aux publications éligibles autres que les hebdomadaires. Elle a été créée par le décret n° 2016-1161 du 26 août 2016. Elle est destinée à favoriser la diffusion des publications respectant, comme la première section, un certain nombre de conditions (principalement en matière de contenu et de nombre de parutions). L’aide attribuée à chaque titre est calculée en multipliant le montant unitaire de subvention (0,17 € en 2021) par le nombre d’exemplaires effectivement vendus au cours de l’année précédant l’année d’attribution de l’aide. La diffusion totale prise en compte ne peut toutefois être inférieure à 20 000 exemplaires ni supérieure à 200 000 exemplaires.
 
@@ -1323,7 +1285,6 @@ Mise en place par l’article 135 de la loi de finances rectificative pour 2004
 Le décret n° 2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne nationale (PQN). La convention-cadre précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et la branche a été signée le 30 septembre 2005.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 Le décret n° 2006-657 du 2 juin 2006 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale (PQR et PQD). Les conventions-cadres précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1er août 2006.
 
@@ -1348,7 +1309,6 @@ Le taux de la subvention représente 40 % du montant total hors taxes des dépe
 Afin de lutter contre les difficultés accrues rencontrées par les marchands de presse du fait de la baisse continue des ventes, un nouveau plan de soutien public au réseau de marchands de journaux a été annoncé en 2016 et mis en œuvre depuis le 1er janvier 2017. Dans ce cadre, un assouplissement des conditions d’accès à l’aide à la modernisation a été mis en place afin de permettre à davantage de diffuseurs de moderniser leur outil de travail  : raccourcissement du rythme autorisé pour le renouvellement du matériel, extension de la liste des dépenses éligibles, abaissement du plafond minimum d’investissement.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 47 -->
 
 Pour financer cette mesure, les crédits alloués à l’aide à la modernisation des diffuseurs ont été rehaussés à 6 000 000 € par an depuis 2017. Un contrat de concession de service public relatif à la gestion de l’aide, ainsi qu’une convention de mandat de gestion du dispositif, ont été signés au 4 juillet 2019 avec l’organisme gestionnaire de l’aide (Deloitte Conseil). Un montant de 5 752 422 € a été versé en 2020 au titre de ce dispositif.
 
@@ -1373,7 +1333,6 @@ Ces entreprises doivent être établies en France ou dans l’Espace économique
 Les projets aidés doivent représenter une innovation pour l’activité des entreprises concernées et viser à augmenter la productivité, améliorer et diversifier la forme rédactionnelle, ou encore assurer le rayonnement du traitement de l’actualité française et internationale par la presse française dans les pays francophones. La dernière réforme a créé deux nouveaux objectifs que peuvent remplir les projets pour être aidés : assurer la protection de la propriété intellectuelle et améliorer la qualité de l’information, notamment à travers le développement d’outils permettant la protection des contenus contre la contrefaçon, leur suivi, leur marquage et l’identification de leur origine, d’une part, ainsi que favoriser la transition écologique du secteur, d’autre part.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 Pour chaque projet individuel, la subvention peut représenter jusqu’à 40 % des dépenses éligibles et l’avance remboursable 50 %. De plus, un taux bonifié de 60 % maximum des dépenses éligibles (70 % maximum pour les avances remboursables) est accordé pour les projets collectifs, les projets représentant une innovation pour le secteur, les projets portés par des titres fragiles bénéficiant des aides aux publications nationales à faibles ressources publicitaires (PFRP) ou aux quotidiens à faibles ressources de petites annonces (QFRPA), ainsi que les projets portés par des PME de moins de 25 personnes. Ce taux est désormais également ouvert à l’ensemble des dossiers ultra-marins. Un taux « super-bonifié » de 70 % maximum des dépenses éligibles est réservé pour les projets portés par des PME de moins de 25 personnes et de moins de trois ans, et, dans le cadre du plan de filière, également aux projets collectifs reconnus innovants pour le secteur qui visent le nouvel objectif de favoriser la transition écologique du secteur.
 
@@ -1402,7 +1361,6 @@ Ce fonds s’appuie sur trois dispositifs d’intervention complémentaires :
 L’ensemble de ces actions est piloté par le Club des innovateurs, qui rassemble les professionnels de la presse, des experts de l’innovation et des représentants de l’État. Le Club des innovateurs lance les appels à projets et émet un avis sur les attributions d’aide.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 49 -->
 
 La dotation pour le FSEIP a été fixée en LFI 2021 à 5 M€ en AE=CP. Le montant total exécuté en 2021 s’élève à 3,20 M€ en AE et à 2,35 M€ en CP.
 
@@ -1411,7 +1369,6 @@ Le report des crédits de paiement non consommés à fin 2021 aura vocation à c
 En 2021, sur 100 dossiers examinés, 41 dossiers ont été attribués (en 2020, sur 102 projets examinés, 58 ont été soutenus).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p050-t161 pages=50 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Soutien aux médias de proximité
@@ -1441,7 +1398,6 @@ Les pouvoirs publics ont décidé d’engager une politique volontariste et dura
 En 2021, 152 médias ont été soutenus, soit 11 médias de plus par rapport à 2020. Ainsi, 1 870 878 € en AE et 1 885 878 € en CP ont été consommés sur une enveloppe globale disponible de 1 831 660 €, en hausse de 0,25 M€ par rapport à 2020.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 51 -->
 
 <!-- tableau id=p051-t161 pages=51 -->
 - **Titre** : ACTION 06 – Soutien à l'expression radiophonique locale
@@ -1471,7 +1427,6 @@ L’origine des recettes des radios est variable :
 - les recettes publicitaires jouent un rôle non négligeable pour une soixantaine de radios pour lesquelles elles dépassent 10 % de leur chiffre d’affaires ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 - les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par l’Agence de Services et de Paiement (principal bailleur public après le FSER), des aides versées par l’Agence nationale de la cohésion des territoires, des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. Ces autres ressources s’élèvent en moyenne à 49 000 € en 2021.
 
@@ -1511,7 +1466,6 @@ Le montant des frais de fonctionnement de la commission du FSER est fixé chaque
 Toutefois les dépenses de fonctionnement effectives (2 265 en 2021) sont très inférieures à ce montant prévisionnel. Elles correspondent essentiellement aux frais de déplacement des membres de la commission qui délibèrent sur les demandes de subventions sélectives à l’action radiophonique instruites pas les services de la direction générale des médias et des industries culturelles, ces frais étant pris en charge par le FSER. La commission comprend onze membres, qui viennent siéger deux fois par mois, d’avril à mars. Parmi eux, quatre représentants des radios associatives viennent de province ; leurs frais de déplacement et de séjour sont pris en charge, sur justificatif, selon le droit commun des remboursements de frais dans l’administration.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 53 -->
 
 Par ailleurs, les crédits de fonctionnement du FSER peuvent couvrir des frais d’études ou de fournitures courantes, ainsi que les frais afférents aux contrôles sur pièce ou sur place organisés afin de vérifier le respect par les radios demandeuses des dispositions régissant le fonds.
 
@@ -1543,7 +1497,6 @@ S’agissant du dispositif de soutien à la diffusion hertzienne terrestre de se
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p054-t152 pages=54 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1571,7 +1524,6 @@ Pour cet exercice, l’activité de la société a pu se poursuivre jusqu’à f
 Selon les dernières estimations, (les comptes 2020 n’étant pas encore disponibles), le versement de la subvention d’exploitation et la mobilisation du report à nouveau devraient permettre à la société d’atteindre l’équilibre. Au 31 décembre 2020, la société constatait un solde de trésorerie positif de 25 k€.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 55 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1593,7 +1545,6 @@ Selon les dernières estimations, (les comptes 2020 n’étant pas encore dispon
 # PROGRAMME 334 : Livre et industries culturelles
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1618,7 +1569,6 @@ En 2021, l’action publique en faveur de l’économie du livre a été particu
 La chaîne du livre ayant été affectée par les conséquences économiques de la crise sanitaire durant les confinements en 2020, plusieurs actions ont été initiées pour renforcer sa résilience et l’attractivité du livre auprès des publics. Le programme inédit de modernisation des librairies, engagé dès 2020, a été accéléré en 2021 dans le cadre du plan de relance (programme 363 « Compétitivité ») grâce aux soutiens du Centre national du livre (CNL) et des services déconcentrés, qui ont concerné 359 projets (rénovations, extensions, équipements informatiques, etc.) ; ce soutien se poursuivra en 2022 pour des projets relatifs à la vente en ligne. La résilience de la chaîne du livre implique aussi le renouvellement générationnel de la clientèle des librairies. A cet égard, l’expérimentation du dispositif «  Jeunes en librairie », émargeant également sur le programme 363 « Compétitivité », a été généralisée en France, après des expérimentations dans deux régions : il prend la forme de projets conçus par des professeurs et des libraires en vue de présenter aux élèves les grands enjeux de la chaîne du livre ; ils se concrétisent par la visite de la librairie de proximité et l’achat d’un livre. Près de 45 000 élèves dans 16 régions en bénéficient durant l’année scolaire 2021-2022.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Bilan stratégique Mission 59 -->
 
 La présence du livre français à l’international a également été affectée par la crise sanitaire, dans toutes ses composantes. Tout d’abord, le marché des cessions de droits (vente de droits de traduction d’ouvrages français pour qu’ils soient traduits ou adaptés sur un autre territoire) s’est rétracté, notamment à cause de l’annulation des foires internationales. Celles-ci sont habituellement le lieu privilégié des rencontres professionnelles menant à des contrats de cession de droits, et leur bascule en version numérique n’a pas permis la même dynamique. Ensuite, l’export des ouvrages en français a été frappé par la contraction et le renchérissement du transport. La visibilité de ces ouvrages à l’étranger, qui passe notamment par le travail des librairies francophones, a également souffert de la fragilisation de ce réseau. Celui-ci a pâti des différentes restrictions du commerce et des déplacements. Soutenues par des mesures exceptionnelles dans le cadre des plans d’urgence puis de relance mis en œuvre par le Centre national du livre (CNL) à hauteur de 1 M€, les librairies francophones bénéficient toujours des dispositifs habituels du CNL et de l’aide au transport des livres vers les zones géographiquement stratégiques, gérée par la Centrale de l’édition. Cette situation globale nécessitera en 2022 une concertation en association avec le ministère de l’Europe et des Affaires étrangères.
 
@@ -1633,7 +1583,6 @@ Après une année 2020 marquée par l'effet de la crise sanitaire, les première
 Pour les bibliothèques, l’année 2021 a été marquée par l’adoption de loi n° 2021-1717 du 21 décembre 2021 relative aux bibliothèques et au développement de la lecture publique, issue d’une proposition de la sénatrice Sylvie Robert. Cette loi réaffirme les missions des bibliothèques territoriales, la liberté et la gratuité d’accès à leurs locaux et à leurs collections, le caractère pluraliste et diversifié de leurs collections et le rôle essentiel des départements, en soutien aux bibliothèques des petites communes ou intercommunalités.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Médias, livre et industries culturelles Mission Bilan stratégique PLR 2021 -->
 
 La poursuite de la crise sanitaire en 2021 a eu un effet persistant sur le déficit de fréquentation des bibliothèques, du fait des mesures sanitaires. Si les bibliothèques ont vu le retour d’une petite partie de leur public en 2021, il reste encore une part très importante de fréquentation à reconquérir, qui oscille entre un tiers et plus de la moitié des entrées, pour revenir à l’étiage observé avant la crise.
 
@@ -1661,7 +1610,6 @@ Le projet de rénovation des espaces publics de la Bibliothèque publique d’in
 En matière de développement de la lecture, le choix de la lecture comme Grande cause nationale 2021-2022 a permis la constitution, à la fin 2021, d’une « Alliance pour la lecture », qui regroupe plus de 60 associations du champ social, généralistes ou spécialisées, qui considèrent que la lecture est un facteur d’intégration sociale. Cette Alliance a été retenue par le Gouvernement pour bénéficier au printemps 2022 d’une campagne gratuite de communication sur les médias publics, en vue d’un appel au bénévolat et aux dons. Au-delà de cette campagne de communication,
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Bilan stratégique Mission 61 -->
 
 « l’Alliance de la lecture » constituera un interlocuteur incontournable des pouvoirs publics pour réfléchir aux moyens de mettre la lecture à portée de tous, sous toutes ses formes et partout.
 
@@ -1678,7 +1626,6 @@ Dans le champ plus spécifique du soutien au secteur de la musique enregistrée,
 La majorité de ces dispositifs a depuis été confiée au nouveau Centre national de la musique (CNM), créé le 1 er janvier 2020. Conformément à la loi du 30 octobre 2019 portant sa création, l’établissement a désormais compétence en matière de soutien à la création, la distribution, l’exportation ou encore l’innovation pour l’ensemble du secteur musical et des variétés. Depuis le 1er octobre 2020, le CNM délivre, pour le compte du ministre chargé de la Culture, les agréments du crédit d’impôt au titre des dépenses de production et de développement d’œuvres phonographiques, prorogé en loi de finances pour 2021 jusqu’au 31décembre 2024, et renforcé par une augmentation de ses taux, de ses plafonds et de ses dépenses éligibles afin de permettre aux entreprises du secteur phonographique de surmonter les difficultés générées par la crise sanitaire et d’encourager la reprise des investissements afin de défendre la place de la production musicale française.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Médias, livre et industries culturelles Mission Bilan stratégique PLR 2021 -->
 
 Par ailleurs, face à l’impact de la crise sanitaire pour l’ensemble de la filière musicale, le CNM a, quelques semaines seulement après sa création, été pleinement mobilisé pour administrer des dispositifs exceptionnels de soutien, mis en œuvre dès le mois de mars 2020 et tout au long des deux années suivantes. En 2021, l’établissement a ainsi bénéficié de moyens exceptionnels, et notamment de 38 M€ attribués par le décret n°2021-831 du 28 juin 2021 portant transferts de crédits ainsi que de 175 M€ de dotations du plan de relance. En effet, si le secteur de la musique enregistrée affiche en 2021 une croissance de +14,3 % (SNEP), le secteur du spectacle vivant musical pourrait encore accuser une perte de chiffre d’affaires de l’ordre de -80 % par rapport à 2019 (estimation CNM), du fait des multiples contraintes sanitaires, fragilisant l’ensemble de la filière.
 
@@ -1707,7 +1654,6 @@ En ce qui concerne le secteur du cinéma, le dispositif de soutien exceptionnel 
 ##### INDICATEUR 2.2 : Part de marché des librairies indépendantes
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Livre et industries culturelles Programme n° 334 63 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1750,7 +1696,6 @@ Sources des données :
 3e ligne : Rapports annuels des bibliothèques municipales traités dans la base de données du Service du livre et de la lecture et traitements des résultats de l’enquête sur l’impact de la crise sanitaire sur la fréquentation en bibliothèques menée par le Service du livre et de la lecture du 31 janvier au 15 février 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Médias, livre et industries culturelles Mission Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -1781,7 +1726,6 @@ De manière générale, la tendance de fond en matière de fréquentation des bi
 Bien évidemment, la crise sanitaire a profondément impacté les bibliothèques, qui ont fermé leurs locaux au public du 17 mars au 11 mai, puis du 30 octobre au 28 novembre 2020, tout en s’efforçant d’offrir sur Internet des ressources et des animations numériques. Si les bibliothèques n’ont pas connu de fermeture en 2021, elles ont vu leur fréquentation réduite par un certain nombre de mesures sanitaires : réduction de jauges et des horaires d’ouverture ; contrôle du passe par les bibliothèques territoriales, à compter de septembre 2021.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Médias, livre et industries culturelles Mission 65 -->
 
 - S’agissant de la Bibliothèque nationale de France (BnF), le nombre total des entrées enregistrées en 2021 dans les salles de lecture et la fréquentation des espaces de travail aménagés en dehors des salles s’établit à près de 380 000 entrées. Le décalage important entre cette performance, celle réalisée en 2019 et la cible initialement assignée pour 2021 s'explique, comme en 2020, par les mesures prises en réponse à la crise sanitaire : maintien de jauges réduites jusqu’en septembre et aménagements des horaires d’ouverture suivant les mesures de couvre-feu et l’intensité des pics de crise. Par ailleurs, l’ensemble des espaces d’accueil du site Richelieu aurait dû rouvrir en 2021 mais, en raison de retards de travaux depuis mars 2020, cette réouverture est reportée en 2022.
 
@@ -1809,7 +1753,6 @@ Bien évidemment, la crise sanitaire a profondément impacté les bibliothèques
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Médias, livre et industries culturelles Mission Objectifs et indicateurs de performance PLR 2021 -->
 
 Commentaires techniques
 
@@ -1850,7 +1793,6 @@ La part des auteurs et traducteurs bénéficiant pour la première fois des aide
 Cette légère baisse de demandes pour 2021 peut avoir plusieurs causes, notamment : le contexte sanitaire qui a reporté ou annulé des résidences ou des publications, décalant de ce fait la réalisation des projets et reportant les nouvelles demandes de bourses ; les demandes de soutiens exceptionnels (fonds de solidarité et fonds sectoriels) sur lesquelles les auteurs se sont peut-être concentrés au détriment des demandes de bourse de création.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Médias, livre et industries culturelles Mission 67 -->
 
 S’agissant du nombre de nouveaux titres publiés dans les secteurs dits de « vente lente » (littérature, sciences humaines, littérature scientifique, arts, poésie, théâtre), il a retrouvé, après l’évolution atypique de 2020, un niveau presque identique à celui de 2019.
 
@@ -1875,7 +1817,6 @@ Par ailleurs, de nombreuses créations de librairie sont observées depuis débu
 Il convient de rappeler que cette augmentation de la part de marché des librairies recouvre des situations disparates : certaines librairies ont continué de subir les effets de la crise sanitaire en 2021, notamment celles situées à proximité de lieux ordinaires de flux (près des gares, dans les zones touristiques, etc.), celles spécialisées dans des segments tels que le voyage, ou encore celles établies dans les territoires ultra-marins où les restrictions de déplacement ont pénalisé leur fréquentation.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1914,7 +1855,6 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 69 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1969,7 +1909,6 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p070-t289 pages=70 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -2003,7 +1942,6 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 71 -->
 
 <!-- tableau id=p071-t136 pages=71 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -2051,7 +1989,6 @@ Il convient de rappeler que cette augmentation de la part de marché des librair
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Médias, livre et industries culturelles Mission Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2083,10 +2020,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Médias, livre et industries culturelles Mission 73 -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2129,7 +2064,6 @@ En effet, deux amendements ont été adoptés par l’Assemblée nationale et le
 - l’amendement n°II-694 du 26 novembre 2020 pour -3 500 000 € en AE et en CP.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 75 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -2175,7 +2109,6 @@ La réserve de précaution a été dégelée en gestion 2021 puis annulée à ha
 Avant mise en place du schéma de fin de gestion qui prévoyait son dégel intégral, la réserve de précaution du programme 334 s’élevait à 6 806 079 € en AE et 6 054 144 € en CP.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p076-t184 pages=76 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2209,7 +2142,6 @@ Avant mise en place du schéma de fin de gestion qui prévoyait son dégel inté
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 77 -->
 
 Le montant des engagements non couverts par des paiements au 31/12/2020, soit 19 502 003 €, se décompose comme suit :
 
@@ -2254,7 +2186,6 @@ Le montant prévisionnel des CP 2022 sur engagements non couverts au 31/12/2021,
 - 598 963 € au titre des autres restes à payer.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2304,7 +2235,6 @@ Ces crédits sont intégrés au sein des sous-actions 3 « Développement de la
 Les dépenses de fonctionnement exécutées en 2021 correspondent principalement aux dépenses liées au droit de prêt en bibliothèque (9 949 391 €).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 79 -->
 
 Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009).
 
@@ -2344,7 +2274,6 @@ Les crédits dédiés à la subvention pour charges de service public attribuée
 A également été comptabilisée dans les subventions pour charges de service public la subvention de 4 000 € attribuée à l’École nationale des chartes au titre de contribution à la journée d’étude sur le prix unique du livre.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 DÉPENSES D'INVESTISSEMENT
 
@@ -2380,7 +2309,6 @@ DEPENSES D’INTERVENTION
 Les crédits d’intervention, prévus à hauteur de 17 384 979 € en AE et en CP en loi de finances initiale pour 2021, contribuent à la mise en œuvre de la sous-action 03 « Développement de la lecture et des collections », d’une part, et de la sous-action 04 « Édition, librairie et professions du livre », d’autre part.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 81 -->
 
 <!-- tableau id=p081-t158 pages=81 -->
 - **Titre** : Ces crédits sont mobilisés aux niveaux central et déconcentré. La consommation des crédits d’intervention en 2021 s’est établie à 15 818 621 € en AE et 15 817 421 € en CP, répartis comme suit :
@@ -2423,7 +2351,6 @@ Ces crédits sont consacrés à la mise en œuvre de programmes ministériels et
 - le partenariat avec l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), sous tutelle du ministère de l’enseignement supérieur, de la recherche et de l’innovation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 ##### Crédits déconcentrés (5 145 544 € en AE et en CP)
 
@@ -2452,7 +2379,6 @@ L’exécution 2021 a permis de faire face aux différents besoins identifiés d
 - le Syndicat de la librairie française (SLF) qui regroupe aujourd’hui près de 600 librairies de toutes tailles, généralistes ou spécialisées, dont la vente de livres au détail constitue l’activité principale. Au cœur de ses missions figure la défense de la loi du 10 août 1981 relative au prix du livre qui a permis au marché du livre de se développer grâce à des réseaux de diffusion à la fois denses et variés. La multiplicité des canaux de diffusion permet de garantir la diversité de la création éditoriale en favorisant son accès auprès d’un large public sur l’ensemble du territoire. Le SLF a bénéficié en 2021 d’une subvention de 215 000 € pour mettre en œuvre un programme d’actions visant notamment à accompagner la modernisation et le développement ainsi que la promotion et le renforcement du travail qualitatif de la librairie indépendante.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 83 -->
 
 ##### Crédits déconcentrés (2 435 517 € en AE et 2 434 317 € en CP)
 
@@ -2495,7 +2421,6 @@ Conformément à la recommandation formulée par la Cour dans le cadre de la not
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p084-t128 pages=84 -->
 - **Titre** : P361 Transmission des savoirs et démocratisation de la culture :  "EAC Livre et lecture"
@@ -2545,7 +2470,6 @@ Total budget général 447,13 427,51
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 85 -->
 
 <!-- tableau id=p085-t152 pages=85 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2589,7 +2513,6 @@ Ces dépenses correspondent :
 - aux aides versées aux Allumés du jazz (70 000 €), à l’association des Victoires de la musique (75 440 €), à la Fédération nationale des labels indépendants (70 000 €), à la Guilde des artistes de la musique (60 000€) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 - à la contribution au financement de différentes structures ou conventions professionnelles de la filière musicale, telles que le MaMA ;
 
@@ -2622,7 +2545,6 @@ Ces crédits ont également permis à la HADOPI de répondre aux besoins liés �
 La loi n° 2021-1382 du 25 octobre 2021 relative à la régulation et à la protection de l'accès aux œuvres culturelles à l'ère numérique doit permettre un renforcement de ces missions à compter du 1er janvier 2022. Le Conseil supérieur de l’audiovisuel (CSA) et la Haute autorité pour la diffusion des œuvres et la protection des droits sur internet (HADOPI) se regroupent ainsi au sein de l’Autorité de régulation de la communication audiovisuelle et numérique (ARCOM) afin de mettre en place une nouvelle régulation de l'audiovisuel et du numérique, de défendre l’accès du public aux œuvres cinématographiques et audiovisuelles françaises et de mieux protéger les droits des créateurs. Dans ce contexte, les crédits précédemment dévolus au financement de la Hadopi, inscrits jusqu’en 2021 au programme 334, sont transférés au budget des services du Premier ministre (programme 308 « Protection des droits et libertés » de la mission « Direction de l'action du Gouvernement »).
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 87 -->
 
 SOUS-ACTION 04 : SOUTIEN A L’ENTREPRENEURIAT CULTUREL
 
@@ -2647,7 +2569,6 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 - 32 000 000 € destinés à compenser les effets de la mise en place du passe sanitaire attribués dans le cadre de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Médias, livre et industries culturelles Mission Justification au premier euro PLR 2021 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2684,7 +2605,6 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Médias, livre et industries culturelles Mission 89 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2749,7 +2669,6 @@ Ces dépenses correspondent à des dotations exceptionnelles versées au Centre 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 Opérateurs PLR 2021 -->
 
 ## Opérateurs
 
@@ -2800,7 +2719,6 @@ La BnF a entrepris une démarche d’envergure pour repenser sa stratégie immob
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 91 -->
 
 La subvention pour charges de service public connaît un écart par rapport à la LFI 2021 correspondant au montant de la réserve de précaution (- 2 716 864 € en AE et en CP) ajusté d’un transfert de la dotation en fonds propres vers la SCSP pour 2 130 000€ (2 044 800 € nets de gel) validé au budget rectificatif et par deux compléments de subvention versés en gestion : le premier d’un montant de 668 234 € pour contribuer au plan de rattrapage indemnitaire de l’établissement et à la mise à disposition d’un agent au titre de la Présidence française de l’Union européenne  ; le second d’un montant de 356 345€ pour la prise en charge des surcoûts ponctuels relatifs à la réouverture de Richelieu.
 
@@ -2809,7 +2727,6 @@ La dotation en fonds propres connaît une diminution de - 3 152 191 € par 
 Les crédits versés à partir du programme 363 "Compétitivité" de la mission "Plan de relance" correspondent à la grande commande photographique dont la BnF est opérateur.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -2855,7 +2772,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 93 -->
 
 <!-- tableau id=p093-t141 pages=93 -->
 - **Titre** : TRÉSORERIE
@@ -2913,7 +2829,6 @@ La capacité d'auto-financement est nettement supérieure aux prévisions, s’�
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p094-t141 pages=94 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -2975,7 +2890,6 @@ La capacité d'auto-financement est nettement supérieure aux prévisions, s’�
 Le solde budgétaire de l’année 2021 (-9 M€) a été impacté par la crise sanitaire à hauteur de 3 M€ (-2 M€ de recettes et +1 M€ de dépenses). Il est toutefois en amélioration par rapport aux prévisions initiales grâce à une baisse des dépenses (-6,8 % soit -17,1 M€), de l’enveloppe de fonctionnement (-10,8 % soit -6 M€) et d’investissement (-25,6 % soit -13 M€). Au demeurant, la diminution des recettes est marquée (-6,1 % soit -14,7 M€) notamment par une baisse des recettes fléchées (-70,7 % soit -12,2 M€) dont notamment les recettes propres fléchées (-11 M€), correspondant à des dépenses d’investissement. En conséquence, le solde budgétaire, bien que déficitaire, est en amélioration de -11,4 M€ à -9 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 95 -->
 
 Les dépenses de personnel exécutées en 2021 s’élèvent à 147,67 M€ en progression de +3,25 M€ par rapport à 2020 dont +1,6 M€ liés à des facteurs exogènes à l’établissement (rattrapage indemnitaire ministériel (+960 K€), cotisations patronales (+626 K€)) et +345 k€ du fait d'un GVT positif.
 
@@ -3007,7 +2921,6 @@ Le nombre d’équivalents temps plein travaillés (ETPT) en fin d’exercice s�
 Le schéma d'emploi de l'opérateur sur l'exercice 2021 est de -26 ETP.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 #### OPÉRATEUR BPI - Bibliothèque publique d'information
 
@@ -3038,7 +2951,6 @@ Laurent Le Bon a été nommé président du CNAC-GP en juin 2021. Le mandat de l
 Sans attendre la fermeture du Centre, des travaux limités en site occupé, initiés dès la fin 2021 avec l’aménagement de la nouvelle entrée au niveau 2, vont être poursuivis en 2022 afin d’adapter l’aménagement des espaces à ce nouvel accès et d’intervenir sur des éléments nécessitant des interventions urgentes de maintenance : les sols et les sanitaires. L’année 2022 sera également consacrée à la réflexion sur l’évolution du projet de rénovation de la bibliothèque qui devra intégrer les nouvelles orientations programmatiques liées aux orientations stratégiques du nouveau président du Centre Pompidou.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 97 -->
 
 Enfin, en matière de rationalisation des fonctions support, après avoir dématérialisé en 2020 la chaîne de la dépense, la Bpi a entrepris en 2021 de refondre son système d’information de gestion. En 2021, elle a conclu un marché d’assistance à maîtrise d’ouvrage, refondu les processus relatifs à la gestion financière, aux marchés et aux contrats, et lancé un appel d’offres pour le choix d’un progiciel financier.
 
@@ -3062,7 +2974,6 @@ La subvention pour charges de service public connaît un écart de - 169 079 
 La dotation en fonds propres connaît une diminution de -15 032 € en AE et -142 157 € en CP par rapport à la LFI 2021 correspondant au montant de la réserve de précaution ajusté de l’investissement courant (-15 032 € en AE et CP), ainsi que celle concernant les crédits complémentaires attribués au titre des travaux de rénovation de la Bpi (-127 125 €).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3119,7 +3030,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 Comme en 2020, le résultat de l’année 2021 (+1,05 M€) est supérieur aux prévisions initiales en raison de la baisse des charges du fait entre autres de la persistance de la crise sanitaire (-13,8 %, soit -1,1 M€, dont -0,63 M€ au titre des charges de personnel et -0,45 M€ au titre des charges de fonctionnement).
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 99 -->
 
 Les produits sont légèrement en deçà des prévisions initiales (-0,5 %, soit -41 k€), ce qui s’explique par la baisse des ventes de tickets repas aux agents de la Bpi.
 
@@ -3186,7 +3096,6 @@ La capacité d'auto-financement est nettement supérieure aux prévisions, s’�
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p100-t316 pages=100 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3230,7 +3139,6 @@ Le solde budgétaire s’élève à +3 940 825 € à l’issue de l’exerci
 Les dépenses de personnel exécutées en 2021 correspondent à 83,2 % de la prévision du budget initial. L’écart entre la prévision et l’exécution s’explique par la persistance d’une sous-exécution des dépenses de restauration (fermeture des restaurants sur une partie de l’année 2021, mise en place de mesures exceptionnelles liées au travail à distance, etc.) ainsi que la diminution conjoncturelle des dépenses en vacations d’accueil et de rangement, liée à la réduction des plages horaires d’ouverture de la bibliothèque suite aux mesures gouvernementales. Enfin, le contexte de crise n’a pas permis à la Bpi de mener l’ensemble des recrutements prévus (postes de contractuels permanents), conduisant ainsi à une sous consommation des crédits alloués à la masse salariale.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 101 -->
 
 Les dépenses de fonctionnement sont inférieures aux prévisions initiales (-451 k€ en AE et -624 k€ en CP). Cette exécution résulte, du décalage du projet de rénovation (notamment la déprogrammation des opérations de déménagement des collections) et de la crise sanitaire avec l’annulation d’évènements culturels et de médiations. Le taux de consommation s’établit cependant à près de 88,8 % en AE et 84,8 % en CP.
 
@@ -3267,7 +3175,6 @@ Le Centre national de la musique (CNM) a vu le jour au 1er janvier 2020, et a tr
 En 2021, le CNM a ainsi bénéficié de crédits exceptionnels pour animer ces dispositifs d’urgence et de relance, avec 175 M€ correspondant au premier volet du Plan de relance, complétés par 38 M€ issus du programme 334 et de 30 M€ du programme 131 pour renforcer ses interventions en direction des festivals, des captations de spectacles et de la compensation des pertes de billetteries résultant des mesures de réduction de jauges.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 En parallèle, le CNM a pu poursuivre sa structuration administrative, après l’intégration le 1 er novembre 2020 des associations d’intérêt général de la filière musicale : Bureau Export de la musique française (Burex), Fonds pour la Création Musicale (FCM), Club action des labels et des disquaires indépendants français (CALIF), Centre d’information et de ressources pour les musiques actuelles (IRMA). Il a ainsi conclu en mars 2021 un nouvel accord d’entreprise et a réuni ses effectifs au sein d’un nouveau siège dans le 13ème arrondissement de Paris. Il a également, à compter du 1er octobre 2020, commencé à délivrer, au nom du ministre chargé de la culture, les agréments prévus pour le bénéfice du crédit d'impôt pour dépenses de production d'œuvres phonographiques et du crédit d'impôt pour dépenses de production de spectacles vivants.
 
@@ -3304,7 +3211,6 @@ Le CP comporte 40 membres représentants des organisations directement concerné
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 103 -->
 
 La dotation budgétaire 2021 du CNM connaît plusieurs écarts par rapport aux dotations prévues en LFI, en raison :
 
@@ -3343,7 +3249,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p104-t141 pages=104 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -3390,7 +3295,6 @@ Le résultat de l’année 2021 (+96 M€) ainsi que la trésorerie en fin d'ex
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 105 -->
 
 <!-- tableau id=p105-t130 pages=105 -->
 - **Unité** : (en milliers d'euros)
@@ -3456,7 +3360,6 @@ Le résultat de l’année 2021 (+96 M€) ainsi que la trésorerie en fin d'ex
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p106-t140 pages=106 -->
 - **Unité** : (en milliers d'euros)
@@ -3506,7 +3409,6 @@ Il est à noter qu’à fin la du mois de janvier 2021, l’exécution des ETPT 
 Le CNM réalise ainsi en 2021 un schéma d'emploi de +18,1 ETP.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 107 -->
 
 #### OPÉRATEUR CNL - Centre national du livre
 
@@ -3531,7 +3433,6 @@ Afin d’améliorer sa connaissance des pratiques de lecture, en septembre 2020 
 Le CNL a initié en 2021 un programme expérimental de résidences d’auteurs jeunesse dans les colonies de vacances et centres de loisirs qui participent aux « vacances apprenantes », opération portée par le ministère de l’Education nationale, de la Jeunesse et des Sports. Au second semestre 2021 et en 2022, le CNL renforcera plus largement son soutien aux auteurs, priorité ministérielle, en proposant une stratégie adaptée. Dans ce cadre, il mènera à bien un travail spécifique sur les résidences d’écriture. La structuration du réseau de ces résidences et le partage de bonnes pratiques ont en effet été identifiés comme un besoin autant de la part des structures d’accueil que des auteurs.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3564,7 +3465,6 @@ Les recettes du CNL proviennent en majorité, de la subvention pour charges de s
 Dans une année encore fortement marquée par les conséquences économiques de la crise sanitaire, le CNL a continué d’accompagner la filière du livre au-delà de ses dispositifs courants, en prolongeant des aides exceptionnelles et un plan de relance 2021, financés sur le programme 363 à hauteur de 12,2 M€.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 109 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3623,7 +3523,6 @@ Le résultat de l’année 2021 est inférieur aux prévisions initiales et se t
 Le niveau final du fonds de roulement s’élève à 30,8 M€, dont 3,5 M€ fléchés sur le plan de relance pour les librairies et le plan d’urgence en faveur des auteurs, avec un niveau final de trésorerie de 31,3 M€.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p110-t177 pages=110 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -3684,7 +3583,6 @@ Le niveau final du fonds de roulement s’élève à 30,8 M€, dont 3,5 M€ 
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 111 -->
 
 <!-- tableau id=p111-t141 pages=111 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -3743,7 +3641,6 @@ Ce déficit 2021 est imputable au décalage entre l'encaissement de dotations ex
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2021.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 Le CNL s’est vu notifier en 2021 un plafond d’emploi de 50,5 ETPT en plus des 16 ETPT gérés directement par le ministère de la Culture. Le plafond a été augmenté en gestion de 1,5 ETPT pour permettre d’absorber le surcroît d’activités lié à la mise en œuvre du plan de relance notamment pour la gestion du dispositif d’aide aux bibliothèques pour l’acquisition de livres auprès des librairies de proximité.
 
@@ -3766,7 +3663,6 @@ Parallèlement à cette situation de crise, le CNC a conduit plusieurs chantiers
 - l’intégration des plateformes dans l’écosystème français de production, entamée par la transposition de la directive sur les services de médias audiovisuels (dite « directive SMA ») par l’ordonnance du 21 décembre 2020, qui a été complétée par le décret SMAD du 22 juin 2021. Ce dernier prévoit des obligations de contribution à la production ambitieuses et sans équivalent en Europe. Le taux de contribution des plateformes est de 20 à 25 % de leur chiffre d’affaires en France selon leur positionnement dans la chronologie des médias, avec un niveau élevé de préfinancement des œuvres et une part importante réservée aux œuvres d’expression originale française. Le décret SMAD prévoit aussi un couloir d’obligations spécifiques réservé à chacun des genres d’œuvres, audiovisuel et cinéma, afin de préserver la création cinématographique. Enfin, la production indépendante est consacrée par un niveau d’obligation élevé et par une définition stricte de l’indépendance, tant par rapport aux œuvres qu’aux entreprises qui les produisent ;
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 113 -->
 
 - la négociation d’un nouvel accord relatif à la chronologie des médias tout au long de l’année 2021. Celui-ci, signé le 24 janvier 2022 et étendu par un arrêté ministériel du 4 février 2022, parachève l’intégration des plateformes dans l’écosystème français de coproduction, en trouvant un équilibre entre la production et la valorisation de la salle de cinéma et l’impatience croissante du public pour accéder aux films. Ainsi, la salle de cinéma est sanctuarisée, aucune exploitation simultanée n’étant possible et la plupart des diffuseurs avancent dans la chronologie, qui est resserrée, passant de 44 à 36 mois.
 
@@ -3789,7 +3685,6 @@ Dominique Boutonnat a été nommé président du CNC à l’issue du Conseil des
 Concernant l’activité de l’établissement, un service de l’attractivité a été créé et rattaché à la direction du numérique de l’établissement en novembre 2021 à la suite de l’intégration au CNC des activités et du personnel de l’association Film France. Ce nouveau service a pour objectif principal de développer des actions de prospection internationale et de coordonner les réseaux et les professionnels qui participent à cet effort collectif, en particulier le réseau des commissions du film locales, présentes sur tout le territoire. Ce nouveau cadre organisationnel doit permettre, parallèlement au grand plan d’investissement et d’innovation « France 2030 » annoncé par le président de la République et doté de 400 M€ au service de l’appareil de production et des savoir-faire techniques français dans le cinéma et l’audiovisuel, de faire de la France la « grande fabrique des images » du XXIème siècle.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p114-t149 pages=114 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -3828,7 +3723,6 @@ Les deux dotations relatives aux mesures d’accompagnement à la réouverture d
 Les autres crédits enregistrés correspondent aux contributions du ministère de la Culture au titre du dispositif pour la création artistique multimédia et numérique (DICRéAM).
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 115 -->
 
 ##### COMPTE FINANCIER 2021
 
@@ -3874,7 +3768,6 @@ Avertissement Le compte financier de l’opérateur n’a pas été certifié pa
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p116-t141 pages=116 -->
 - **Titre** : TRÉSORERIE
@@ -3916,7 +3809,6 @@ Le niveau du fonds de roulement au 31/12/2021 (804,0 M€) est en augmentation 
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 117 -->
 
 <!-- tableau id=p117-t130 pages=117 -->
 - **Unité** : (en milliers d'euros)
@@ -3986,7 +3878,6 @@ Le niveau du fonds de roulement au 31/12/2021 (804,0 M€) est en augmentation 
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 <!-- tableau id=p118-t250 pages=118 -->
 - **Unité** : (en milliers d'euros)
@@ -4023,7 +3914,6 @@ Dans le détail :
 - les dépenses d’investissement s’élèvent à 77,2 M€ (-2,0 M€ / BI 2021), principalement en raison du report sur 2022 du déploiement de certains chantiers, notamment informatiques.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 119 -->
 
 L’exécution 2021 se traduit par une progression de 109,9 M€ du niveau de la trésorerie par rapport à 2020. Elle s’explique principalement par le solde budgétaire dégagé sur l’exercice 2021 (96,8 M€) mais aussi par la mise sous séquestre de sommes issues de redressements fiscaux (13,6 M€) dans l’attente du dénouement contentieux de ces affaires.
 
@@ -4063,7 +3953,6 @@ Concernant les autres emplois en fonction dans l'opérateur : il s’agit d’u
 Suite à sa fermeture en raison de la crise sanitaire à la fin de l’année 2020, la Cinémathèque française a rouvert ses portes au public le 19 mai 2021, dans un contexte de restriction de ses capacités d’accueil. Les réductions de jauges appliquées dans les salles de cinéma, les espaces d’exposition et l’ensemble des lieux accueillant du public ont été progressivement levées pour un retour à la normale à partir du 1er juillet. Comme en 2020, la fréquentation a été significativement impactée. Ainsi, comparé à 2019, dernière année pleine, il est constaté une baisse globale de la fréquentation de - 50 % (soit - 67% pour le cinéma, - 5% pour les expositions, - 6% pour le musée, - 59  % pour les activités éducatives et - 73 % pour la bibliothèque). Néanmoins, comparativement à 2020, la fréquentation a globalement augmenté de +13%, notamment grâce au succès de l’exposition Cinémode (49.000 visiteurs en 2021), aux bons résultats du nouveau Musée Méliès ouvert pour la première fois le 19 mai (31.000 visiteurs, soit, en un peu plus de sept mois, aussi bien que le précédent musée Passion Cinéma sur une année pleine), ainsi qu’au succès prometteur des nouveaux studios éducatifs qui favorisent une fréquentation en progression de + 19%.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Médias, livre et industries culturelles Mission Opérateurs PLR 2021 -->
 
 Pour la deuxième année consécutive, la crise sanitaire impacte fortement les finances de la Cinémathèque. Il est constaté un impact Covid global de - 258 K€. Celui-ci résulte, d’une part, d’un manque à gagner en recettes de – 2 002 K€ (dont - 1 163 K€ sur les recettes de billetterie et d’abonnements), et d’autre part d’économies liées à la fermeture de l’établissement à hauteur de - 1 743 K€, qui compensent partiellement ce déficit de recettes.
 
@@ -4097,7 +3986,6 @@ De plus, le site de Bercy, mis à disposition par l’État, montre des signes d
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2021 Médias, livre et industries culturelles Opérateurs Mission 121 -->
 
 La subvention principale de la Cinémathèque est versée par le Centre National de la Cinématographie (CNC). En 2021, elle s’élève à 19,2 M€.
 

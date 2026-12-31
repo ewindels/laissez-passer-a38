@@ -29,7 +29,6 @@ errata: []
 ## 2025
 
 <!-- p. 3 -->
-<!-- entete-page: ﻿ ﻿ 3 3 -->
 
 ### Sommaire
 
@@ -61,7 +60,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: ﻿ ﻿ 5 5 -->
 
 ### Trois questions au Commissaire aux participations de l’État
 
@@ -80,7 +78,6 @@ La succession des crises et le nouveau paradigme économique renforcent la légi
 Début 2011, l’Agence est rattachée directement au ministre chargé de l’Économie, une affiliation qui a permis de professionnaliser davantage encore ses fonctions. L’expérience acquise par l’APE auprès de ses propres participations,
 
 <!-- p. 5 -->
-<!-- entete-page: 6 Rapport d’activité 2023 – 2024 de l’APE -->
 
 \2. La doctrine de l’État actionnaire a été précisée ces derniers mois. Quelles en sont les principales nouveautés ?
 
@@ -111,14 +108,12 @@ A contrario la période a été marquée par plusieurs acquisitions importantes 
 Cette année aura été marquée par la mobilisation concrète des entreprises du secteur de l’industrie de défense afin de relever les défis de l’économie de guerre. Nous avons pu constater la montée en cadence des chaînes de production et de l’investissement dans la recherche et le développement et le lancement de projets majeurs de relocalisation d’activités comme la production de poudres à Bergerac afin de permettre à la France et ses alliés de conserver la supériorité capacitaire et technologique de leurs armées.
 
 <!-- p. 6 -->
-<!-- entete-page: ﻿ ﻿ 7 7 -->
 
 Ces initiatives démontrent la pertinence du dispositif humain de l’APE, composé de collaborateurs issus du secteur public et privé, et des compétences sectorielles et techniques variées. Les opérations d’acquisition sont par nature des projets de long terme, complexes, nécessitant des équipes pluridisciplinaires capables de gérer une multitude de problématiques financières, juridiques, opérationnelles notamment.
 
 Au-delà de ces opérations récentes, je veux saluer le travail de mes équipes, dont l’implication et le sens de l’État, la capacité de travail et la curiosité restent des atouts indispensables au fonctionnement de l’Agence que je dirige.
 
 <!-- p. 7 -->
-<!-- entete-page: 8 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ### Les 20 ans de l’Agence des participations de l’État en 20 dates
 
@@ -145,7 +140,6 @@ Créée en septembre 2004, l’Agence des participations de l’État (APE) inte
 26 juillet 2012 : Le décret n° 2012-915 relatif au contrôle de l’État sur les rémunérations des dirigeants d’entreprises publiques plafonne à 450 k€ bruts la rémunération annuelle d’activité de ces dirigeants.
 
 <!-- p. 8 -->
-<!-- entete-page: ﻿ ﻿ 9 9 -->
 
 31 décembre 2012 : Création de la Banque publique d’investissement (Bpifrance), détenue par l’État et la Caisse des dépôts et consignations, par la loi n° 2012-1559 du 31 décembre 2012.
 
@@ -189,7 +183,6 @@ SNCF SA, entièrement détenue par l’État, est désormais la maison-mère d�
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: Panorama général  13 -->
 
 ### Principales participations de l’État
 
@@ -238,7 +231,6 @@ Taux de détention de l’État au 31/12/2023
 Au sein de chaque secteur, la taille des cercles est proportionnelle à la part de l’État dans la capitalisation boursière pour les entreprises cotées (pleins) et dans la valeur des capitaux propres pour les entreprises non cotées (vides).
 
 <!-- p. 12 -->
-<!-- entete-page: 14 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ### 85 entités relevant du périmètre de l’Agence des participations de l’État
 
@@ -257,7 +249,6 @@ Ainsi par exemple, seule l’entité de tête de la SNCF est mentionnée alors q
 Par ailleurs, la liste comprend les participations détenues via une holding transparente dont la totalité du capital est détenu par l’État (ex. KNDS NV détenue via GIAT Industries)
 
 <!-- p. 13 -->
-<!-- entete-page: Panorama général  15 -->
 
 n TRANSPORTS Aéroport de Bordeaux – Mérignac Aéroport de la Réunion – Roland Garros Aéroport de Marseille – Provence Aéroport de Montpellier – Méditerranée Aéroport de Strasbourg – Entzheim Aéroport de Toulouse – Blagnac Aéroport Martinique – Aimé Césaire Aéroports de Paris (ADP) Air France-KLM Caisse nationale des autoroutes Compagnie générale maritime et financière (CGMF) Fonds pour le développement d’une politique intermodale des transports dans le massif alpin (FDPITMA) Grand port maritime de Bordeaux Grand port maritime de Dunkerque Grand port maritime de la Guadeloupe Grand port maritime de la Guyane Grand port maritime de la Martinique Grand port maritime de la Réunion Grand port maritime de La Rochelle Grand port maritime de Marseille Grand port maritime de Nantes Saint‑Nazaire Grand port fluvio-maritime Haropa RATP Société aéroportuaire de Guadeloupe Pôle Caraïbes SNCF Société concessionnaire française pour la construction et l’exploitation du tunnel routier sous le Mont-Blanc (ATMB- Autoroutes et tunnel du Mont-Blanc) Société des autoroutes Rhône-Alpes (AREA) Société des chemins de fer luxembourgeois Société française du tunnel routier du Fréjus (SFTRF) Société internationale de la Moselle
 
@@ -266,7 +257,6 @@ n TRANSPORTS Aéroport de Bordeaux – Mérignac Aéroport de la Réunion – Ro
 Adit, Airbus Defence and Space Holding France SAS, ArianeGroup SAS, Aubert & Duval SAS, Bpifrance SA, Compagnie industrielle des lasers (CILAS), Exxelia International SAS, GEAST SAS, Nexter systems, Safran Ceramics, Société nationale maritime Corse Méditerranée (SNCM), Société de financement local (SFIL), Société Le Nickel SLN, Solinter holding
 
 <!-- p. 15 -->
-<!-- entete-page: Panorama général  17 -->
 
 ### Les entreprises de l’APE mobilisées pour les JOP 2024
 
@@ -283,7 +273,6 @@ EDF s’est notamment engagée à ce qu’une quantité d’électricité d’or
 En plus de cette prouesse, EDF a intégré d’autres innovations au village olympique : ombrière recouverte de panneaux photovoltaïques, centrale solaire flottante mobile, et bien plus encore, démontrant ainsi son engagement pour un futur durable et innovant.
 
 <!-- p. 16 -->
-<!-- entete-page: 18 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ENEDIS s’est également mobilisée aux côtés de Paris 2024 pour décarboner les Jeux en raccordant les sites au réseau de distribution plutôt que sur des groupes électrogènes. Plus de 1 000 chantiers de sécurisation du réseau ont été menés.
 
@@ -298,7 +287,6 @@ France Médias Monde s'est mobilisé pour offrir une couverture exceptionnelle d
 France Télévisions, partenaire historique, est le diffuseur officiel des Jeux jusqu’en 2032. La couverture des JOP 2024 par France Télévisions a été à la hauteur de l’événement, offrant aux Français une expérience sportive exceptionnelle et immersive. France Télévisions a proposé 50 heures de direct quotidien sur plusieurs chaînes, permettant aux 60 millions de téléspectateurs de suivre toutes les disciplines. Les cérémonies d’ouverture et de clôture ont elles aussi été des moments forts, avec respectivement 23,2 millions et 17,1 millions de téléspectateurs. France Télévisions a proposé une large gamme de contenus sur France.tv et l’application France TV Sport, comptabilisant plus d’un milliard de vidéos vues sur les réseaux sociaux, avec des options de sous-titrage, d’audiodescription  pour rendre cette diffusion inclusive.
 
 <!-- p. 17 -->
-<!-- entete-page: Panorama général  19 -->
 
 La Monnaie de Paris , en tant qu'institution de renommée mondiale, a su allier tradition et innovation pour créer des médailles emblématiques pour les Jeux. Chaque médaille intègre un fragment de la Tour Eiffel, symbole puissant de l'héritage et de l'esprit de Paris. La conception des médailles reflète également une forte responsabilité environnementale, avec l'utilisation de matériaux recyclés, et une attention particulière à l'inclusion, grâce à des inscriptions en braille pour les médailles paralympiques. Au total, environ 5 000 médailles ont été créées pour les Jeux de Paris 2024, réparties entre 2 600 médailles pour les Jeux olympiques et 2 400 pour les Jeux paralympiques.
 
@@ -313,7 +301,6 @@ Le groupe RATP s'est engagé aux côtés d'Île-de-France Mobilités pour améli
 SNCF a mis en place un système permettant d’assurer le transport du public et des athlètes pendant les Jeux avec la mise sur rails de 4 500 trains supplémentaires et le déploiement de 50 000 cheminots en gare pour des missions d’accueil.
 
 <!-- p. 18 -->
-<!-- entete-page: 20 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ### Les équipes de l’APE
 
@@ -338,7 +325,6 @@ Figure  2. L’ensemble des équipes de l’APE lors d’un déplacement au Gr
 60 agents à l’APE dont 46 cadres (28 pour les fonctions d’encadrement et de chargés de participations et 18 collaborateurs sur des fonctions d’expertise et de support). 50 % : taux de féminisation (45 % chez les cadres). 42 ans : âge moyen des équipes de l’APE (38 ans pour les cadres). 32 % : pourcentage des cadres ayant eu une expérience en entreprise. 54 % : pourcentage des cadres ayant une expérience professionnelle de plus de 10 ans.
 
 <!-- p. 19 -->
-<!-- entete-page: Panorama général  21 -->
 
 ### Chiffres clés
 
@@ -369,7 +355,6 @@ Frais de gestion de l’APE. Ils ont représenté en 2023 12,88 M €. Ce mont
 ###### Effectif global des collaborateurs rassemblés en 2023 dans les 19 premières entreprises du portefeuille employant plus de 4 000 salariés.
 
 <!-- p. 20 -->
-<!-- entete-page: 22 Rapport d’activité 2023 – 2024 de l’APE -->
 
 43 %
 
@@ -410,7 +395,6 @@ Le Nickel-SLN dont 800 TSDI souscrits par règlement en numéraire à hauteur de
 ###### (mars et mai 2024) au titre de la souscription au Fonds France Nucléaire de 50 M€ de 2021 ; – Deux libérations partielles à hauteur d’un montant global de 17,06 M€ (juin 2024) au titre de la souscription au Fonds Ace Aéro Partenaires de 82,50 M€ de 2020 (6e libération au titre du Compartiment Plateforme et 8e libération au titre du Compartiment Support).
 
 <!-- p. 21 -->
-<!-- entete-page: Panorama général  23 -->
 
 ### Faits marquants
 
@@ -425,7 +409,6 @@ Juillet-octobre 2023 : À Paris, ADP a poursuivi le déploiement d’Extime, s
 4 août 2023 : Engie a réalisé l’acquisition de Broad Reach Power, société basée à Houston et spécialisée dans les activités de stockage par batterie. Engie franchit par cette opération une étape majeure vers son objectif d’atteindre 10 GW de capacité de batteries d’ici 2030 pour accompagner le développement des énergies renouvelables. L’acquisition permet également de renforcer la position d’Engie en tant que leader de la transition énergétique aux États-Unis.
 
 <!-- p. 22 -->
-<!-- entete-page: 24 Rapport d’activité 2023 – 2024 de l’APE -->
 
 25 septembre 2023 : Air France-KLM a annoncé la commande de 50 appareils de la famille Airbus A350 avec des droits d’acquisition pour 40 appareils supplémentaires en vue de poursuivre le renouvellement et la rationalisation de sa flotte long-courrier.
 
@@ -438,7 +421,6 @@ Novembre 2023 : Les équipes d’Enedis ont été fortement sollicitées suite
 9 novembre 2023 : IN Groupe (ex-Imprimerie Nationale) a poursuivi son développement dynamique et sa politique de renforcement technologique en concluant un accord en novembre 2023 avec le groupe européen Nexi pour la reprise de ses activités dans le domaine de l’identité numérique au Danemark. L’opération devrait être finalisée au second semestre 2024.
 
 <!-- p. 23 -->
-<!-- entete-page: Panorama général  25 -->
 
 14 novembre 2023 : L’État et EDF concluent un accord concernant le futur cadre de régulation du prix de l’électricité nucléaire, qui entrera en vigueur en 2026. Cet accord vise à trouver un équilibre entre la compétitivité industrielle, la stabilité des prix pour les ménages et le développement d’EDF.
 
@@ -453,7 +435,6 @@ Le 4 décembre 2023 : L’État et le Groupe ADIT ont signé un contrat de ces
 22 janvier 2024 : FDJ lance une offre publique d’achat sur Kindred pour créer un champion européen des jeux d’argent et de hasard. Kindred est un des leaders européens des paris et jeux en ligne, exploitant notamment la marque Unibet.
 
 <!-- p. 24 -->
-<!-- entete-page: 26 Rapport d’activité 2023 – 2024 de l’APE -->
 
 16 février 2024 : EDF annonce d’excellents résultats 2023. La très bonne performance opérationnelle (+41TWh de production nucléaire en France) permet à l’entreprise de profiter de prix de marché historiquement élevés et de se désendetter de plus de 10 Md€.
 
@@ -466,7 +447,6 @@ Le 4 décembre 2023 : L’État et le Groupe ADIT ont signé un contrat de ces
 Le 11 avril 2024 : A Bergerac, l’un des sites du groupe Eurenco, le Président de la République a posé la première pierre de la nouvelle ligne de production de poudre de gros calibre. Dans le contexte de la guerre en Ukraine et d’économie de guerre voulue par le gouvernement, il s’agit d’un projet majeur dans la reconquête de souveraineté industrielle française. Cette nouvelle ligne permettra de compléter la chaîne de production déjà existante afin de produire jusqu’à 1 200 tonnes de poudre par an, correspondant à 500 000 charges modulaires d’artillerie.
 
 <!-- p. 25 -->
-<!-- entete-page: Panorama général  27 -->
 
 ###### Avril 2024 : Framatome a signé les contrats de fourniture des chaudières nucléaires des 6 EPR2 d’EDF en France et des 2 EPR de Sizewell C au Royaume-Uni.
 
@@ -479,7 +459,6 @@ Juin 2024 : En réunissant chaque jour 6 987 000 auditeurs entre septembre 202
 27 juin 2024 : Le ministre de l’Economie, des Finances et de la Souveraineté industrielle et numérique annonce la signature d’une promesse d’achat par l’État en vue de l’acquisition de 80 % du capital d’Alcatel Submarine Networks (ASN) auprès du groupe Nokia. ASN développe des activités de conception, fabrication, maintenance et pose de câbles sous-marins.
 
 <!-- p. 26 -->
-<!-- entete-page: 28 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ### Missions et doctrine
 
@@ -516,7 +495,6 @@ Dans un contexte de forte contrainte pour les finances publiques, et alors que l
 ###### contribuent à l’indépendance de la France ; – les entreprises participant à des missions de service public ou d’intérêt général
 
 <!-- p. 28 -->
-<!-- entete-page: 30 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ## PERFORMANCE
 
@@ -535,7 +513,6 @@ La valeur totale du portefeuille de l’APE est estimée à 179,5 Md€ au 30 ju
 Sur la période entre juin 2023 et juin 2024, l’Agence des participations de l’État a continué, par l’exercice de ses outils de gestion active de portefeuille et d’influence capitalistique, à prendre sa part dans la défense des intérêts souverains de la Nation.
 
 <!-- p. 29 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 33 -->
 
 ###### Figure 3. Répartition et valeur des participations cotées de l’État
 
@@ -604,7 +581,6 @@ compte la performance des cours de bourse, les dividendes perçus, et est net de
 ###### ** Taux de rendement actionnarial total (total shareholder return ou « TSR ») du portefeuille coté entre le 30/06/2023 et le 30/06/2024. Il prend en
 
 <!-- p. 30 -->
-<!-- entete-page: 34 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### Le portefeuille coté de l’État a été résilient sur les 12 derniers mois
 
@@ -642,7 +618,6 @@ A partir des élections européennes, la tendance s’est inversée et la volati
 Tout d’abord, jusqu’aux élections européennes du 9 juin 2024, les participations de l’État ont pu profiter d’un contexte global porteur sur les marchés actions. Entre le 30 juin 2023 et le 7 juin 2024, le portefeuille coté de l’APE avait enregistré une hausse de 13,3 %, nettement supérieure à celle du CAC 40, de 8,1 %. L’environnement de marché a été favorable aux progressions des cours, avec le ralentissement progressif de l’inflation qui a permis d’entrevoir un assouplissement des principales banques centrales dans les pays développés. La surperformance du portefeuille coté de l’APE s’explique principalement par la forte pondération du secteur de l’aéronautique et de la défense (53,8 % du total à fin décembre 2023), qui
 
 <!-- p. 31 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 35 -->
 
 <!-- tableau id=p031-t137 pages=31 -->
 - **Titre** : Figure 5. Taille du portefeuille coté et performance globale au 30 juin 2024
@@ -677,7 +652,6 @@ Sur la période entre juin 2023 et juin 2024, les autres participations de l’A
 Renault est la deuxième meilleure performance du portefeuille entre juin 2023 et juin 2024 : le cours de la société a progressé de 24 %, à comparer avec l’indice sectoriel Stoxx Europe 600 Auto & Parts qui est en baisse de -2,4 %. L’amélioration continue de la performance opérationnelle et financière de Renault a été saluée par
 
 <!-- p. 32 -->
-<!-- entete-page: 36 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### L’État actionnaire a continué de promouvoir une politique de dividendes responsable
 
@@ -727,7 +701,6 @@ Le lien stratégique entre l’État et ses participations est pris en compte au
 Le montant des dividendes perçus en numéraire a en revanche augmenté de 1,4 à 2,2 Md€, ce qui est essentiellement lié à l’augmentation des dividendes perçus sur le périmètre coté, le montant total des dividendes en numéraire perçus sur ce périmètre ayant augmenté de 0,8 Md€ entre 2022 et 2023. Ceci résulte en le soutien qu’implique la présence de l’État actionnaire. Ainsi, parmi les participations de l’APE, plusieurs bénéficient de crans de soutien qui s’additionnent aux notations intrinsèques des sociétés, permettant d’améliorer les notations de crédit globales. Celles-ci influencent les conditions d’émission de dette.
 
 <!-- p. 33 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 37 -->
 
 un impact contenu sur les notations des sociétés de portefeuille, même si cela a entraîné la perte de crans de soutiens pour trois sociétés. En effet, le nombre de crans de soutien dont bénéficiaient SNCF, La Poste et Aéroports de Paris, respectivement 6, 4 et 1, ont été réduits à respectivement 4, 3 et 0, S&P Global Ratings étant légèrement plus prudent sur sa vision du soutien que l’État pourrait apporter à ces trois sociétés.
 
@@ -761,7 +734,6 @@ L’Agence des participations de l’État a également eu une activité capital
 Dans le cadre du processus de conciliation entre la société Atos et ses créanciers, l’APE a remis le 27 avril 2024 une lettre d’intention non engageante indiquant le souhait de l’État d’acquérir 100 % des activités Advanced Computing, Mission-Critical Systems et Cybersecurity Products d’Atos SE (logées actuellement dans la division Big Data & Security d’Atos), pour une valeur d’entreprise indicative comprise entre 700 M€ et 1 Md€. Ce projet répond à la volonté de l’État de préserver les actifs stratégiques qui, au sein d’Atos, exercent des missions critiques pour la souveraineté nationale notamment – indépendamment de la procédure de conciliation en cours liée à l’endettement excessif d’Atos – et également au souhait d’assurer leur croissance et leur autonomie à l’avenir. L’APE a, par la suite, confirmé son intention, via la remise d’une lettre d’offre confirmatoire non engageante (annoncée en son principe au marché par Atos SE le 14 juin 2024), qui réitère la volonté de l’État de poursuivre ce projet d’acquisition, pour une valeur d’entreprise globale de 700 M€. Atos a également annoncé, en contrepartie d’un prêt de 50 M€ consenti par l’État, son intention d’émettre une action de préférence au niveau de Bull SA au profit de l’État qui, avec les protections contractuelles, accordera des droits de protection sur cette filiale d’Atos SE qui loge une partie des activités souveraines sensibles.
 
 <!-- p. 34 -->
-<!-- entete-page: 38 Rapport d’activité 2023 – 2024 de l’APE -->
 
 fabrication, la pose et la maintenance. ASN dispose de compétences industrielles et technologiques propres mises en œuvre par près de 2 000 collaborateurs (dont 1370 en France), répartis sur plusieurs sites en France et à l’étranger (notamment au Royaume-Uni et en Norvège). Par cette prise de participation, l’État entend donner les moyens à un ASN autonome d’accélérer sa croissance profitable. Il est à noter que les accords discutés avec Nokia prévoient, à terme, la possibilité pour l’État d’acquérir 100% du capital de l’entreprise ; Nokia demeurera actionnaire minoritaire dans une première phase pour faciliter la transition.
 
@@ -772,7 +744,6 @@ Dans la même lignée, l’État a signé le 26 juin 2024 une promesse d’achat
 ###### Ces opérations sont pour l’essentiel toujours en cours d’exécution.
 
 <!-- p. 35 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 39 -->
 
 ###### La performance financière globale du portefeuille de l’État actionnaire a progressé sur l’exercice 2023
 
@@ -801,7 +772,6 @@ consiste à utiliser les comptes combinés en réintégrant les quotes-parts de 
 Le détail par entreprise de ces données est présenté en Annexe 1 du rapport. Les principales évolutions des chiffres sont commentées dans la section «Synthèse des comptes combinés».
 
 <!-- p. 36 -->
-<!-- entete-page: 40 Rapport d’activité 2023 – 2024 de l’APE -->
 
 #### Synthèse des comptes combinés (2023) de l’État actionnaire
 
@@ -838,7 +808,6 @@ L’exercice 2023 est marqué par les conséquences macro-économiques des tensi
 Au 31 décembre 2023, le chiffre d’affaires a diminué de -1,4 Md€ par rapport à l’exercice précédent. Cette stabilité masque une diminution du chiffre d’affaires d’EDF (-4,3 Md€ sur la période) compensée par une croissance générale de 4,6 % dans les autres participations.
 
 <!-- p. 37 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 41 -->
 
 <!-- tableau id=p037-t134 pages=37 -->
 - **Titre** : Figure 12. Chiffre d’affaires par secteur
@@ -882,7 +851,6 @@ L’EBITDA du périmètre combiné s’élève à 49,4 Md€ au 31 décembre 20
 - aux économies sur les achats et charges externes pour +37,5 Md€ : Cette baisse s’explique essentiellement par la forte baisse des volumes des achats d’énergie chez EDF du fait de l’amélioration de la production nucléaire et hydraulique et de la fin des achats pour fournir les volumes supplémentaires d’ARENH aux fournisseurs alternatifs ;
 
 <!-- p. 38 -->
-<!-- entete-page: 42 Rapport d’activité 2023 – 2024 de l’APE -->
 
 <!-- tableau id=p038-t144 pages=38 -->
 - **Titre** : Figure 13. Résultat financier des 3 derniers exercices
@@ -955,7 +923,6 @@ Les investissements d’EDF se sont élevés à 23,2 Md€ (21,2 Md€ en 2022).
 [^19]: 19 987
 
 <!-- p. 39 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 43 -->
 
 connexions, relatifs notamment à la modernisation et la mise en accessibilité des gares, aux projets régionaux de développement financés par le contrat Plan-État-Région (CPER) et au projet EOLE, ainsi que (iii) l’acquisition et la rénovation de matériel ferroviaire et routier (dont TGV UFC, rames Eurostar, wagons, transconteneurs, conteneurs, rénovations de TGV et automotrices électriques).
 
@@ -1018,7 +985,6 @@ Autres
 L’amélioration de la dette financière nette (-11,1 Md€) est la résultante de plusieurs effets : une capacité d’autofinancement positive (-54,4 Md€) qui permet de finan cer les investissements nets des subventions de la période (+30,2 Md€), l’augmentation du besoin en fonds de roulement (+7,5 Md€), les impôts (+4,2 Md€) ainsi que la restitution de la dotation en numéraire à l’EPIC Bpifrance (+3,5 Md€).
 
 <!-- p. 40 -->
-<!-- entete-page: 44 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### Figure 16. Variation de capitaux propres
 
@@ -1082,7 +1048,6 @@ Autres
 Les capitaux propres part du groupe s’élèvent à 148,9 Md€ au 31 décembre 2023 et sont en hausse de +17,6 Md€ sur la période. Cette augmentation est principalement due au résultat net de l’exercice (+16,1 Md€) et aux éléments du résultat global (+6,7 Md€), partiellement compensée par la distribution de dividendes (-4,0 Md€) et la restitution de la dotation en numéraire à l’EPIC Bpifrance (-3,5 Md€).
 
 <!-- p. 41 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 45 -->
 
 #### Performance extra-financière & Responsabilité sociale des entreprises
 
@@ -1119,7 +1084,6 @@ Le tableau de bord se décline sur quatre piliers : Environnement, Achats Respo
 \2. Achats responsables : le déploiement de la notice « Achats responsables » a permis, en 2024, à environ 50 % des entreprises du périmètre de présenter leurs politiques Achats en gouvernance. L’année 2024 a marqué pour l’APE le lancement du Cercle Achats, qui réunit les directions Achats des entreprises du portefeuille à une fréquence bimensuelle pour partager des retours d’expérience sur leurs enjeux spécifiques (engagement des fournisseurs, décarbonation des chaines de valeur, empreinte territoriale).
 
 <!-- p. 42 -->
-<!-- entete-page: 46 Rapport d’activité 2023 – 2024 de l’APE -->
 
 \4. Social : sur les enjeux de féminisation, l’APE encourage les entreprises de son périmètre à s’aligner sur les objectifs de la loi « Rixain » du 24 décembre 2021 en matière de parité dans les instances dirigeantes (30 % à horizon 2030 puis 40 % à horizon 2040). En 2023, 67 % des entreprises indiquaient avoir au moins 25 % de femmes dans les instances dirigeantes, en progression de 10 points depuis l’année précédente. L’APE porte aussi une attention particulière au pourcentage d’actionnariat salarié dans les entreprises cotées, et soutient l’objectif de 10 % d’actionnariat salarié inscrit dans la Loi « PACTE » du 22 mai 2019. En 2023, l’actionnariat salarié représente 3,9% du capital des sociétés cotés du portefeuille de l’APE, en hausse depuis 2021 (3,2 %).
 
@@ -1159,7 +1123,6 @@ L’APE s’assure aussi d’entretenir des échanges réguliers avec les admini
 SBF 120 Portefeuille APE
 
 <!-- p. 43 -->
-<!-- entete-page: Panorama général – Missions et doctrine – PERFORMANCE 47 -->
 
 <!-- tableau id=p043-t142 pages=43 -->
 - **Titre** : Figure 18. Extraits du tableau de bord RSE de l’APE
@@ -1195,7 +1158,6 @@ SBF 120 Portefeuille APE
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 50 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ## RÉSILIENCE
 
@@ -1216,7 +1178,6 @@ Selon l’Agence nationale de la sécurité des systèmes d’information (ANSSI
 Dans ce contexte, les instances de gouvernance doivent s’emparer du sujet pour apprécier les risques et s’assurer de la qualité du dispositif de protection mis en place par les entreprises. Face à la menace croissante que représentent les cyberattaques, l’APE a partagé une notice cybersécurité en 2023 visant à expliciter
 
 <!-- p. 47 -->
-<!-- entete-page: Panorama général – Missions et doctrine – RÉSILIENCE 51 -->
 
 ###### ses attentes quant au traitement en gouvernance des sujets de cybersécurité.
 
@@ -1247,7 +1208,6 @@ La multiplication récente de crises géopolitiques majeures impacte directement
 En parallèle, suite aux annonces des ministres Bruno Le Maire et Christophe Béchu du 8 février 2024 sur l’adaptation au changement climatique des acteurs économiques, l’APE a soutenu la demande faites aux grandes entreprises essentielles pour le fonctionnement de nos systèmes énergétiques et de transport. Celles-ci doivent se doter d’un plan d’adaptation au dérèglement climatique pour assurer que ces équipements vitaux résistent aux fortes chaleurs, inondations, tempêtes et sécheresses.
 
 <!-- p. 48 -->
-<!-- entete-page: 52 Rapport d’activité 2023 – 2024 de l’APE -->
 
 #### Libérer du foncier industriel
 
@@ -1278,7 +1238,6 @@ En janvier 2024, l’APE a lancé le Cercle Achats avec les directions achats de
 - L’importance du digital et de s’équiper de plateformes numériques permettant d’avoir une meilleure compréhension de la profondeur des chaines de valeur des fournisseurs de manière à tracer les acteurs au-delà des rangs 1 & 2.
 
 <!-- p. 49 -->
-<!-- entete-page: Panorama général – Missions et doctrine – RÉSILIENCE 53 -->
 
 - La décarbonation des achats est un sujet clé de la résilience des chaines d’approvisionnement. L’APE soutient, à travers la notice « Achats responsables » le déploiement de critères environnementaux et sociaux dans les appels d’offres et marchés des entreprises de son périmètre. En 2023, d’après les réponses collectées auprès des entreprises du portefeuille APE, environ 60 % des entreprises ont recours à des critères environnementaux et ou sociaux dans leurs politiques d’achats.
 
@@ -1305,7 +1264,6 @@ L’Agence des participations de l’État compte dans son périmètre plusieurs
 En 2024, Les entreprises du portefeuille de l’APE ont notamment été mobilisées pour participer au 1er Observatoire des relations entre startups et grands comptes. L’observatoire a, parmi ses missions, celle de suivre l’ambition fixée par l’initiative « Je choisis la French Tech » de doubler les achats des entreprises et acteurs publics auprès des start-ups d’ici à 2027.
 
 <!-- p. 52 -->
-<!-- entete-page: 56 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ## RESPONSABILITÉ
 
@@ -1334,7 +1292,6 @@ Ces entreprises font partie des 2 % de sociétés françaises atteignant ce r�
 ###### 1 – Baromètre IFA - Ethics & Boards de la mixité des instances dirigeantes 2024 - Institut Français des Administrateurs (ifa-asso.com)
 
 <!-- p. 53 -->
-<!-- entete-page: Panorama général – Missions et doctrine – RESPONSABILITÉ 57 -->
 
 En 2024, l’APE a organisé une réunion d’agence sur la féminisation des métiers industriels, et a reçu comme intervenantes Laura Chaubard, directrice de l’Ecole Polytechnique, et Marie-Ange Debon, présidente du directoire du groupe
 
@@ -1379,7 +1336,6 @@ En tant qu’actionnaire, l’État participe à la nomination de près de 720 a
 Parmi les 20 premières sociétés du portefeuille, 11 d’entre elles ont une gouvernance dissociée (Air France- KLM, Renault, Safran, Airbus, KNDS, Bpifrance, l’État et les collectivités locales2, dans les entreprises publiques. Depuis 2015, l’APE a également professionnalisé le recrutement des administrateurs et des dirigeants que l’État propose ou qu’il désigne dans les entreprises du portefeuille en faisant appel à des cabinets de recrutement sélectionnés par appel d’offres.
 
 <!-- p. 54 -->
-<!-- entete-page: 58 Rapport d’activité 2023 – 2024 de l’APE -->
 
 gouvernement, ou membres du CGEFI). L’objectif de cette nouvelle Communauté est de resserrer les liens pour mieux communiquer sur nos priorités d’action à l’échelle du portefeuille, assurer la cohérence de nos interventions, et surtout créer de la valeur, au bénéfice de nos participations, par l’échange d’expérience et la transversalité. Les réunions organisées en novembre 2023, janvier 2024 et mai 2024 ont ainsi permis d’aborder, entre autres, des sujets aussi variés que la politique Achats de l’État actionnaire, le déploiement de la CSRD dans notre portefeuille, nos attentes en matière de cybersécurité et d’adaptation au changement climatique.
 
@@ -1402,7 +1358,6 @@ L’État actionnaire veille à la bonne application des dispositions de la loi 
 4  –  La loi n° 2019-486 du 22 mai 2019, dite loi PACTE, a habilité le Gouvernement à transposer la directive UE 2017/828 du 17 mai 2017, modifiant la directive 2007-1936 en vue de promouvoir l’engagement à long terme des actionnaires (SRD II). L’ordonnance n° 2019-1234 du 27 novembre 2019 complétée par le décret n° 2019-1235 du même jour a transposé la directive 2007/36/CE.
 
 <!-- p. 55 -->
-<!-- entete-page: Panorama général – Missions et doctrine – RESPONSABILITÉ 59 -->
 
 #### Impact environnemental
 
@@ -1427,7 +1382,6 @@ EDF : le groupe est l’un des principaux investisseurs dans la transition én
 ###### 5 – 9e baromètre financier des énergéticiens européens « Watt’s Next Conseil », juillet 2023 : https://wattsnext. fr/wp-content/uploads/2023/07/9eme-barometre-Watts-Next-Conseil-juill2023.pdf
 
 <!-- p. 56 -->
-<!-- entete-page: 60 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### investissements annuels et anticipe d’atteindre 25 Md€ par an.
 
@@ -1458,7 +1412,6 @@ Empreinte territoriale et accompagnement des PME/ETI. La responsabilité des ent
 ###### En 2023, parmi les onze grands donneurs d’ordres qui ont répondu présents pour la création de l’Alliance Décarbonation, à l’initiative de PACTE PME, sept sont des entreprises du portefeuille de l’APE (EDF, Engie, Groupe ADP, Naval Group, Orano, Safran et Thales). Cette alliance vise à soutenir la décarbonation pour les PME en
 
 <!-- p. 57 -->
-<!-- entete-page: Panorama général – Missions et doctrine – RESPONSABILITÉ 61 -->
 
 leur proposant des échanges entre pairs et experts climats des grands donneurs d’ordres, afin de bénéficier de leurs expertises, et ressources.
 
@@ -1518,7 +1471,8 @@ L’APE soutient le développement de l’actionnariat salarié, principalement 
 # ÉNERGIE
 
 <!-- p. 61 -->
-<!-- entete-page: Panorama sectoriel – Énergie 65 -->
+
+## Panorama sectoriel – Énergie
 
 L’année 2023 et le premier semestre 2024 ont été marqués par une sortie progressive de la crise énergétique en Europe avec une réduction des tensions sur le marché de l’électricité. Par ailleurs, EDF a significativement redressé sa production nucléaire en France en 2023, après les difficultés opérationnelles connues en 2022 du fait du phénomène de corrosion sous contrainte. L’énergie nucléaire, qui a représenté 65 % de la production électrique française en 2023, continuera à jouer un rôle majeur dans le mix de production d’électricité en France, tout en bénéficiant d’un regain d’intérêt à l’international et notamment auprès de nos partenaires européens. S’agissant de la filière nucléaire française, l’année 2024 a été marquée par le démarrage de l’EPR de Flamanville 3, un peu plus d’un an après le démarrage commercial de l’EPR d’Olkiluoto 3 en Finlande (avril 2023). D’autre part, les énergies renouvelables ont poursuivi leur développement en France, comme illustré par la mise en service des parcs éoliens en mer de Saint-Brieuc et Fécamp. Sur la période 2023-2025, le groupe Engie prévoit d’investir plus de 5 Md€ par an dans les énergies renouvelables et les infrastructures énergétiques décentralisées (réseaux de chaleur et de froid).
 
@@ -1537,7 +1491,6 @@ Dans le secteur des métaux critiques, Eramet, désormais recentrée sur son cœ
 Plusieurs jalons importants ont également été franchis par d’autres entreprises de la filière nucléaire française. Ainsi, la livraison provisoire du réacteur nucléaire EPR à
 
 <!-- p. 62 -->
-<!-- entete-page: 66 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### edf.fr
 
@@ -1582,7 +1535,6 @@ Le groupe recrute massivement afin de répondre aux besoins en compétences indu
 Le 14 novembre 2023, le Gouvernement a présenté les modalités envisagées pour garantir la protection, la stabilité et la prévisibilité des factures des consommateurs
 
 <!-- p. 63 -->
-<!-- entete-page: Panorama sectoriel – Énergie 67 -->
 
 ###### rte-france.com
 
@@ -1620,7 +1572,6 @@ Les investissements ont augmenté de 21 % en 2023, dans un contexte de montée
 La dette nette de l’entreprise s’élève à 10,4 Md€ à fin 2023, en hausse de 2,5Md€ sur un an en raison d’une variation importante du BFR. La notation financière de l’entreprise a été confirmée par Standard & Poor’s en
 
 <!-- p. 64 -->
-<!-- entete-page: 68 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### enedis.fr
 
@@ -1664,7 +1615,6 @@ En 2023, et à l’inverse de 2022, RTE n’a pas restitué de manière anticip�
 Les investissements ont augmenté de 11 % en 2023, pour s’établir à 4,9 Md€. L’année 2023 a de nouveau été marquée par une dynamique de raccordement importante : +120 % pour les installations d’énergie renouvelable et +80 %
 
 <!-- p. 65 -->
-<!-- entete-page: Panorama sectoriel – Énergie 69 -->
 
 ###### framatome.com
 
@@ -1703,7 +1653,6 @@ L’année 2023 a également été marquée par l’acquisition, en consortium a
 Au plan financier, l’année 2023 a été marquée par un bon niveau de prises de commandes et par un EBITDA en croissance de 4,7 %, s’établissant à 598 M€ (soit une marge d’EBITDA de 14,7%).
 
 <!-- p. 66 -->
-<!-- entete-page: 70 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### orano. group/fr
 
@@ -1738,7 +1687,6 @@ En outre, en octobre 2023, un accord a été annoncé entre Orano et Stellantis 
 Le groupe vise, pour l’année 2024, la poursuite de sa dynamique favorable avec un chiffre d’affaires stable autour de 4,3 Md€, un taux de marge d’EBITDA compris entre 22 % et 24 % et un cashflow net positif tout en assurant la montée en puissance du programme d’investissement de l’entreprise. Tenant compte du renforcement de la dynamique actuelle, au niveau mondial, en faveur de l’énergie nucléaire, Orano a annoncé en novembre 2023 le projet d’extension de ses capacités d’enrichissement de plus de 30 % sur son site du Tricastin.
 
 <!-- p. 67 -->
-<!-- entete-page: Panorama sectoriel – Énergie 71 -->
 
 ###### sa.areva.com
 
@@ -1763,7 +1711,6 @@ La centrale a connu par ailleurs son premier arrêt de tranche entre mars et mai
 ###### Les équipes d’Areva SA sont pleinement mobilisées pour la réussite de ce projet.
 
 <!-- p. 68 -->
-<!-- entete-page: 72 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### engie.com
 
@@ -1816,7 +1763,6 @@ Après deux années 2022 et 2023 exceptionnelles, le groupe prévoit à moyen te
 Engie Stoxx Europe 600 Utilities CAC 40
 
 <!-- p. 69 -->
-<!-- entete-page: Panorama sectoriel – Énergie 73 -->
 
 ###### eramet.com
 
@@ -1881,7 +1827,6 @@ juin-23 sept.-23 déc.-23 mars-24 juin-24
 Eramet Stoxx Europe 600 Basic Resources SBF 120
 
 <!-- p. 70 -->
-<!-- entete-page: 74 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### groupe-lfb.com
 
@@ -1942,7 +1887,6 @@ Si la livraison d’aéronefs neufs permet déjà une réduction significative d
 La construction de navires de croisières s’appuie sur les savoir-faire déployés par les Chantiers et cette activité d’excellence contribue significativement à la balance commerciale de la France. Cette activité est maintenue au meilleur niveau technologique, pour permettre l’utilisation de motorisation plus respectueuses de l’environnement.
 
 <!-- p. 74 -->
-<!-- entete-page: 78 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### airbus.com
 
@@ -1999,7 +1943,6 @@ Pour 2024, Airbus prévoit 770 livraisons d’avions et un résultat opérationn
 Airbus Stoxx Europe 600 Aerospace and Defense CAC 40
 
 <!-- p. 75 -->
-<!-- entete-page: Panorama sectoriel – Industrie 79 -->
 
 ###### safran-group.com
 
@@ -2058,7 +2001,6 @@ Ses solides perspectives permettent à Safran d’envisager à nouveau pour 2024
 Safran Stoxx Europe 600 Aerospace and Defense CAC 40
 
 <!-- p. 76 -->
-<!-- entete-page: 80 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### thalesgroup.com
 
@@ -2117,7 +2059,6 @@ Les objectifs 2024 restent ambitieux avec un ratio de book-to-bill encore supér
 Thales Stoxx Europe 600 Aerospace and Defense CAC 40
 
 <!-- p. 77 -->
-<!-- entete-page: Panorama sectoriel – Industrie 81 -->
 
 ###### group.renault.com
 
@@ -2188,7 +2129,6 @@ juin-23 sept.-23 déc.-23 mars-24 juin-24
 Renault Stoxx Europe 600 Automobiles & Parts CAC 40
 
 <!-- p. 78 -->
-<!-- entete-page: 82 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### naval-group.com
 
@@ -2231,7 +2171,6 @@ Dans le domaine des bâtiments de surface, Naval Group a livré en novembre 2023
 ###### La société vise un chiffre d’affaires de l’ordre de 5 Md € à la fin de la décennie comparé à 4,26 Md € en 2023.
 
 <!-- p. 79 -->
-<!-- entete-page: Panorama sectoriel – Industrie 83 -->
 
 ###### chantiers-atlantique.com
 
@@ -2276,7 +2215,6 @@ L’entreprise travaille activement à la transition vers des navires plus resp
 Enfin, les commandes passées en 2023 et au premier semestre 2024 dans la construction de navires et dans les énergies marines renouvelables maintiennent une activité très dynamique pour les Chantiers dans les années à venir. En 2024 sont programmées les livraisons de deux navires de croisière d’importance (une première a eu lieu en juin) et d’une sous-station pour champ éolien
 
 <!-- p. 80 -->
-<!-- entete-page: 84 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### knds.com
 
@@ -2319,7 +2257,6 @@ Le développement du futur char franco-allemand dans le cadre du programme MGCS 
 KNDS travaille à la rénovation du char Leclerc et produit le camion équipé d’un système d’artillerie Caesar, autofinancé par l’entreprise, qui connait un très fort succès commercial en France et en Ukraine. En Allemagne, KNDS est de son côté le leader du secteur de l’armement terrestre avec des produits ayant remporté de nombreux
 
 <!-- p. 81 -->
-<!-- entete-page: Panorama sectoriel – Industrie 85 -->
 
 ###### technicatome.com
 
@@ -2358,7 +2295,6 @@ L’activité aura été soutenue sur les quatre grands programmes de la propuls
 Les études pour le SNLE 3G et le porte-avions de nouvelle génération ont avancé de concert, avec l’ambition de favoriser au maximum les choix technologiques communs
 
 <!-- p. 82 -->
-<!-- entete-page: 86 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### eurenco.com
 
@@ -2393,7 +2329,6 @@ Pour 2024, Eurenco vise plus de 500 M€ de chiffre d’affaires, avec une renta
 2023 a de nouveau été une année record pour le groupe Eurenco, avec un chiffre d’affaires de 353 M€ (+28 %). Le carnet de commandes est extrêmement solide, et la guerre russe en Ukraine, confirmant le rôle majeur du combat terrestre et de l’artillerie, nourrit une demande très soutenue des produits d’Eurenco pour les années à venir.
 
 <!-- p. 83 -->
-<!-- entete-page: Panorama sectoriel – Industrie 87 -->
 
 ###### monnaiedeparis.fr
 
@@ -2456,7 +2391,6 @@ Après une année 2023 marquée par un résultat net en recul, notamment du fait
 Enfin, La Française des Jeux poursuit sa stratégie de diversification et d’internationalisation en finalisant l’acquisition de 100 % du capital de Premier Lotteries Ireland en novembre 2023, détenteur des droits exclusifs pour opérer la loterie nationale irlandaise et en annonçant l’ouverture de son offre publique d’achat sur Kindred en janvier 2024. La direction générale de la société a été reconduite dans ses fonctions pour un nouveau mandat par l’assemblée générale après agrément par les ministres.
 
 <!-- p. 86 -->
-<!-- entete-page: 90 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### bpifrance.fr
 
@@ -2485,7 +2419,6 @@ Bpifrance a également renforcé son accompagnement auprès des PME et ETI notam
 Bpifrance a été placée au cœur des grands plans d’investissement du Gouvernement, en tant qu’opérateur du plan France 2030 et gestionnaire du fonds French Tech Souveraineté notamment.
 
 <!-- p. 87 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 91 -->
 
 ###### groupelaposte.com
 
@@ -2528,7 +2461,6 @@ La même année, dans une conjoncture difficile liée notamment à une hausse de
 Le groupe a présenté pour la première fois les indicateurs de sa performance extra-financière. L’objectif de La Poste est de réduire ses émissions de CO2 d’ici à 2030 (soit -42 % entre 2020 et 2030) et d’atteindre la neutralité carbone en 2040. Après avoir obtenu, en 2019, la validation de sa trajectoire par l’organisme Science-Based Targets initiative (SBTi) comme compatible avec l’Accord de Paris pour un réchauffement global à maximum +2°C, La Poste S.A. a réalisé et dépassé dès la fin 2023 les objectifs fixés, avec deux années d’avance.
 
 <!-- p. 88 -->
-<!-- entete-page: 92 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### orange.fr
 
@@ -2589,7 +2521,6 @@ juin-23 sept.-23 déc.-23 mars-24 juin-24
 Orange Stoxx Europe 600 Telecommunications CAC 40
 
 <!-- p. 89 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 93 -->
 
 ###### groupefdj.com
 
@@ -2648,7 +2579,6 @@ juin-23 sept.-23 déc.-23 mars-24 juin-24
 FDJ Stoxx Europe 600 Travel & Leisure SBF 120
 
 <!-- p. 90 -->
-<!-- entete-page: 94 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### dexia.com
 
@@ -2683,7 +2613,6 @@ Pour remplir cette mission, Dexia s’est fixé trois objectifs principaux, qui 
 ###### En outre, les conditions de marché ont également permis des cessions de portefeuilles d’actifs. Dexia assure la gestion
 
 <!-- p. 91 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 95 -->
 
 ###### francetelevisions.fr
 
@@ -2720,7 +2649,6 @@ Face à l’urgence climatique et la crise énergétique, France Télévisions c
 L’audience de France Télévisions se maintient à un haut niveau et a touché 77% de la population en moyenne chaque semaine, tous écrans confondus (télévision, ordinateur, mobile et tablette), soit 48,2 millions de personnes. La couverture hebdomadaire s’élève à 45% chez les 4-14 ans, à 62% chez les 15-24 ans, à 80% chez les actifs et à 95% chez les jeunes retraités.
 
 <!-- p. 92 -->
-<!-- entete-page: 96 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### radiofrance.fr
 
@@ -2763,7 +2691,6 @@ La stratégie portée par Radio France ces dernières années a permis de rencon
 Ces performances témoignent du succès de la transition de Radio France vers un média global qui accompagne les auditeurs dans leur quotidien en intégrant, outre son cœur de métier historique qu’est l’audio, une dimension audiovisuelle et numérique à son offre. Ces moyens audiovisuels sont ainsi déclinés aux usages numériques pour une meilleure diffusion, en particulier sur les réseaux sociaux.
 
 <!-- p. 93 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 97 -->
 
 ###### pro.arte.tv
 
@@ -2806,7 +2733,6 @@ Ce projet stratégique a naturellement été nourri et conforté par les nouveau
 En 2023, l’audience linéaire (c’est-à-dire le fait de regarder la télévision directement au moment de la diffusion du programme, que ce soit en télévision hertzienne, via la TNT ou le câble/satellite) a ainsi très légèrement dépassé, en France, son précédent record historique établi en 2020 (avec 2,9% de part d’audience).
 
 <!-- p. 94 -->
-<!-- entete-page: 98 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### francemediasmonde.com
 
@@ -2851,7 +2777,6 @@ En 2023, tous médias et toutes langues confondues, FMM a enregistré 255,5 mill
 - Le renforcement de France 24 en espagnol comme chaine internationale de référence qui diffuse désormais 24h/24 dans 18 des 19 territoires hispanophones d’Amérique Latine.
 
 <!-- p. 95 -->
-<!-- entete-page: Panorama sectoriel – Services et finance 99 -->
 
 ###### rungisinternational.com
 
@@ -2888,7 +2813,6 @@ La société a poursuivi son plan « Rungis 2035 » pour densifier le marché et
 ###### L’activité à l’international poursuit sa croissance, le chiffre d’affaires atteignant
 
 <!-- p. 96 -->
-<!-- entete-page: 100 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### ingroupe.com
 
@@ -2961,7 +2885,6 @@ Enfin, les entreprises du portefeuille ont continué d’être pleinement mobili
 ###### Pour le groupe SNCF, 2023 a été marquée par la forte progression du transport de voyageurs : +7 % pour le TER, +6 % pour
 
 <!-- p. 100 -->
-<!-- entete-page: 104 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### parisaeroport.fr
 
@@ -3022,7 +2945,6 @@ En février 2024, ADP a initié une concertation du public sur le projet d’am�
 ADP Stoxx Europe 600 Industrial Goods & Services CAC 40
 
 <!-- p. 101 -->
-<!-- entete-page: Panorama sectoriel – Transports 105 -->
 
 ###### airfranceklm.com
 
@@ -3091,7 +3013,6 @@ Malgré ce contexte, et en dépit de l’impact négatif des Jeux olympiques de 
 Air France-KLM Stoxx Europe 600 Travel & Leisure SBF 120
 
 <!-- p. 102 -->
-<!-- entete-page: 106 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### sncf.com
 
@@ -3132,7 +3053,6 @@ En 2023, le groupe a généré une marge opérationnelle (EBITDA) de 6,4 Md€ e
 ###### Fort de ces résultats, le Groupe SNCF a renforcé ses investissements, qui s’élèvent
 
 <!-- p. 103 -->
-<!-- entete-page: Panorama sectoriel – Transports 107 -->
 
 ###### ratp.fr
 
@@ -3173,7 +3093,6 @@ Le groupe s’est doté d’objectifs ambitieux en matière de lutte contre le c
 ###### L’ouverture à la concurrence des marchés historiques de la RATP, prévue entre fin
 
 <!-- p. 104 -->
-<!-- entete-page: 108 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### haropaports.com
 
@@ -3204,7 +3123,6 @@ HAROPA Port constitue le premier port français en termes de trafic, de chiffre 
 En 2023, le chiffre d’affaires de l’établissement public a augmenté d’environ 11 % par rapport à 2022, s’établissant à 422 M€. Les droits de ports passent de 153 M€ à 168 M€ et les recettes domaniales de 202 M€ à 228 M€. Ayant réalisé un excédent brut d’exploitation de près de 160 M€, HAROPA Port présente une trésorerie nette de 150 M€ à fin 2023.
 
 <!-- p. 105 -->
-<!-- entete-page: Panorama sectoriel – Transports 109 -->
 
 ###### marseille-port.fr
 
@@ -3239,7 +3157,6 @@ Le chiffre d’affaires de l’établissement public est en hausse de 11% par ra
 Enfin, à la suite de l’annonce du président de la République de constituer un grand port fluvio-maritime de l’axe Méditerranée-Rhône-Saône, le GPMM continue de participer activement aux discussions avec ses partenaires de l’axe et les services de l’État pour construire un projet adapté au territoire. L’axe poursuit notamment son intégration grâce au lancement d’un projet de numérisation portant sur la digitalisation des flux.
 
 <!-- p. 106 -->
-<!-- entete-page: 110 Rapport d’activité 2023 – 2024 de l’APE -->
 
 ###### dunkerque-port.fr
 
@@ -3272,7 +3189,6 @@ En 2023, le chiffre d’affaires GPM de Dunkerque est en progression de 5 % (1
 Le trafic des vracs liquides est en retrait de 16 % (11,7 Mt) malgré le maintien de volumes importants de gaz naturel liquéfié traités (8,3 Mt). Le trafic de vracs solides enregistre une baisse de 13 % (14,2 Mt) touchant aussi bien les minerais que les céréales et le charbon. Par ailleurs, l’activité de fret transmanche enregistre un recul de 4 % dans un contexte peu favorable tandis que
 
 <!-- p. 107 -->
-<!-- entete-page: Panorama sectoriel – Transports 111 -->
 
 ###### www.sftrf.fr www.atmb.com
 
@@ -3331,7 +3247,6 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 <!-- /sommaire -->
 
 <!-- p. 110 -->
-<!-- entete-page: 114 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 1 Participations directes de l’État
 
@@ -3383,7 +3298,6 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: Annexes 115 -->
 
 <!-- tableau id=p111-t119 pages=111 -->
 | Entreprises › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | % détenu par l’État › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | Chiffre d’affaires › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | Marge opéra­ tionnelle (EBE) › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | Résultat net part du groupe › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | Capitaux propres part du groupe › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | Dettes financières nettes › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - | Capacité d’autofinan­ cement › Aéroport de Strasbourg-Entzheim 62,87% 20 - 1 - 1 44 23 3 › Air France-KLM 27,98% 30 019 1 684 934 - 2 051 712 3 574 › ATMB 67,30% 225 82 63 605 - 136 128 › Caisse Nationale des Autoroutes 100% 0 - - 0 - - |
@@ -3409,7 +3323,6 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 116 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 2 Gouvernance
 
@@ -3448,7 +3361,6 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 ###### * Société cotée
 
 <!-- p. 113 -->
-<!-- entete-page: Annexes 117 -->
 
 <!-- tableau id=p113-t131 pages=113-114 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3495,12 +3407,10 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 118 Rapport d’activité 2023-2024 de l’APE -->
 
 ###### ** Dans le REA 2022-2023, Clare Chatfield a par erreur été listée parmi les Adm proposition de l’État, alors qu’elle aurait dû être mentionnée dans les Autres
 
 <!-- p. 115 -->
-<!-- entete-page: Annexes 119 -->
 
 <!-- tableau id=p115-t131 pages=115 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3542,7 +3452,6 @@ Outre les aspects financiers, les deux sociétés sont engagées dans des travau
 administrateurs nommés par l’AG.
 
 <!-- p. 116 -->
-<!-- entete-page: 120 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p116-t131 pages=116-117 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3598,7 +3507,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: Annexes 121 -->
 
 <!-- tableau id=p117-t625 pages=117 -->
 | Services & finance |  |  |
@@ -3614,7 +3522,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 122 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p118-t131 pages=118-120 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3698,10 +3605,8 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 124 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- p. 121 -->
-<!-- entete-page: Annexes 125 -->
 
 <!-- tableau id=p121-t131 pages=121 -->
 | Entreprise |  | Administrateurs | Autres participants |
@@ -3744,7 +3649,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 126 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p122-t131 pages=122-127 -->
 | Entreprise | Administrateurs | Autres participants |
@@ -3906,10 +3810,8 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: Annexes 131 -->
 
 <!-- p. 128 -->
-<!-- entete-page: 132 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 3 Rémunérations 2023 des dirigeants des entreprises cotées
 
@@ -3930,7 +3832,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: Annexes 133 -->
 
 <!-- tableau id=p129-t125 pages=129 -->
 | Entreprise | Rémunéra­ tion fixe annuelle au titre de l'exercice › 2023 | Rémunération variable au titre de l'exercice 2023 › Montant | Rémunération variable au titre de l'exercice 2023 › Montant Critères | Rémunéra­ tion excep­ tionnelle au titre de 2023 | Indem­ nité de départ | Clause de non concur­ rence | Régime de retraite supplé­ mentaire | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ trateurs au titre de l'exercice 2023 |
@@ -3951,7 +3852,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 134 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p130-t125 pages=130 -->
 | Entreprise | Rémunéra­ tion fixe annuelle au titre de l'exercice 2023 | Rémunération variable au titre de l'exercice 2023 › Montant maximal | Rémunération variable au titre de l'exercice 2023 › Montant attribué | Rémunération variable au titre de l'exercice 2023 › Critères d'attribution | Rémunéra­ tion excep­ tionnelle au titre de 2023 | Indem­ nité de départ | Clause de non concur­ rence | Régime de retraite supplé­ mentaire | Montant attribué d'actions de perfor­ mance au cours de l'exercice 2023 | Rémunéra­ tions › Adminis­ trateurs au titre de l'exercice 2023 |
@@ -3966,7 +3866,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: Annexes 135 -->
 
 <!-- tableau id=p131-t229 pages=131 -->
 - **Titre** : Annexe 4 Rémunérations des dirigeants des entreprises publiques décidées en 2024
@@ -4004,7 +3903,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 136 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p132-t125 pages=132 -->
 | Entreprises La Poste | Prénom Philippe | Nom Wahl | Fonction PDG | Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 450 000 - 450 000 | Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 450 000 - 450 000 | Rémunération décidée en 2024 Part variable (montant Total maximal Fixe (montant qui pourrait maximal) être versé en 2025) 450 000 - 450 000 |
@@ -4034,7 +3932,6 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: Annexes 137 -->
 
 ### Annexe 5 Principales opérations conduites par l’APE depuis 2014
 
@@ -4149,10 +4046,8 @@ administrateurs nommés par l’AG.
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: Annexes 141 -->
 
 <!-- p. 138 -->
-<!-- entete-page: 142 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 6 Recettes et emplois du CAS PFE
 
@@ -4177,7 +4072,6 @@ administrateurs nommés par l’AG.
 ###### *au 30 juin 2024 : recettes effectivement encaissées au CAS PFE ou en cours d’encaissement
 
 <!-- p. 139 -->
-<!-- entete-page: Annexes 143 Rapport d’activité 2022 – 2023 de l’APE 143 -->
 
 <!-- tableau id=p139-t142 pages=139 -->
 - **Titre** : Emplois
@@ -4236,7 +4130,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 ###### e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1°, ainsi qu’aux c) et d) du présent 2°.
 
 <!-- p. 140 -->
-<!-- entete-page: 144 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 7 Féminisation des instances de gouvernance
 
@@ -4277,7 +4170,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: Annexes 145 -->
 
 ###### Parité dans les conseils d’administration ou de surveillance des entreprises non cotées du périmètre de l’APE après les AG 2024 (49 entreprises)
 
@@ -4317,7 +4209,6 @@ Le tableau ci-dessus met en regard les ressources du CAS PFE et l’ensemble des
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 146 Rapport d’activité 2023-2024 de l’APE -->
 
 <!-- tableau id=p142-t125 pages=142 -->
 | Entreprises | Taux de féminisation des administrateurs | Entrée en vigueur des dispositions légales de féminisation | Disposition légale applicable |
@@ -4359,7 +4250,6 @@ Notas :
 ###### Exclues : SOFEMA, Sofresa, SNCM, SIMOSELLE, Chemins de fer du Luxembourg, AREA, Dassault Aviation, Casino Aix-Les-Bains , Airbus DS Holding, Airbus DS Geo, GEAST, Nexter, Safran Ceramics, Arianegroup SAS, Solinter holding
 
 <!-- p. 143 -->
-<!-- entete-page: Annexes 147 -->
 
 ### Annexe 8 Effectifs par entreprise et par secteur
 
@@ -4388,7 +4278,6 @@ Notas :
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 148 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 9 Charte de l’État actionnaire en matière de responsabilité sociale, sociétale et environnementale des entreprises
 
@@ -4431,7 +4320,6 @@ Elles incluent dans leur stratégie d’entreprise des objectifs visant à contr
 Les entreprises dont l’État est actionnaire favorisent les initiatives visant à réduire leur impact environnemental et la production des déchets liés à leur activité. Elles s’efforcent de maximiser le contenu recyclé dans leurs produits.
 
 <!-- p. 145 -->
-<!-- entete-page: Annexes 149 -->
 
 ###### Contribuer à la préservation de la biodiversité
 
@@ -4476,7 +4364,6 @@ La politique d’achat des entreprises du portefeuille doit être attentive aux 
 ###### Les entreprises dont l’État est actionnaire promeuvent des initiatives d’utilité sociale en lien avec leur activité.
 
 <!-- p. 146 -->
-<!-- entete-page: 150 Rapport d’activité 2023-2024 de l’APE -->
 
 ### Annexe 10 L’équipe dirigeante
 
@@ -4511,7 +4398,6 @@ Céline Fornaro est diplômée d’un Master of Science du College of Aeronautic
 Elle siège aux conseils d’administration d’Engie, Orange,  Air France - KLM et Safran.
 
 <!-- p. 147 -->
-<!-- entete-page: Annexes 151 -->
 
 ###### Guillemette Kreis
 
@@ -4560,7 +4446,6 @@ Elle siège en tant que représentante de l’État au conseil d’administratio
 ###### Il siège aux conseils d’administration d’Eramet, Orano, Enedis et Areva.
 
 <!-- p. 148 -->
-<!-- entete-page: 152 Rapport d’activité 2023-2024 de l’APE -->
 
 ###### Gustave Gauquelin
 

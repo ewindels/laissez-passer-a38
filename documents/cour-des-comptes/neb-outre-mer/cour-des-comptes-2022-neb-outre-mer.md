@@ -73,7 +73,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - Stabilité des effectifs de Ladom — p. 63
@@ -107,7 +106,6 @@ Les deux programmes de la mission restent cependant soumis à des difficultés s
 L’importante sur-exécution de la mission par rapport à la dotation en LFI est en grande partie portée par l’action 1 Soutien aux entreprises du programme 138 (+ 248,33 M€ en AE et CP soit 16,8 % par rapport à la dotation initiale). Elle s’explique par les défauts de prévision de l’Acoss pour établir les montants de la compensation des exonérations de cotisations sociales patronales et leur évolution en cours d’exercice. Si ces défauts de prévisions ne sont pas imputables à la DGOM, dès octobre 2021, l’Acoss prévoyait déjà une dépense supérieure aux crédits inscrits en LFR 2021et fondée sur les prévisions faites à l’été. Les très fortes variations en cours de gestion (1 584,4 M€ en février, 1 623,62 M€ en juin et 1707,96 M€ en octobre) témoignent de la variabilité des prévisions fournies. Or, cette insuffisante fiabilité pèse sur la programmation et sur la capacité du responsable de programme à mener sans aléas budgétaires les autres actions relevant de la mission, ainsi que sur la maîtrise des risques du ministère.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Sur le programme 123, l’apurement des restes à payer marque le pas, avec une dimuinution de 59,4 M€ en 2022 contre 111,6 M€ en 2021. Si la progression globale de ces restes  à payer est moindre qu’en 2022 (+ 102 M€ par rapport à + 179M€ en 2021), ils atteignent le niveau exceptionnel de 2,04 Md€, soit un hausse de 5 %.Ces restes à payer rigidifient la dépense sur le long terme et constituent, compte tenu de leur disproportion par rapport aux CP annuels du programme, un risque avéré pour la soutenabilité à terme de la mission Outre-mer.
 
@@ -169,7 +167,6 @@ Pour l’exercice 2022, la mission présente un montant exécuté de 2 828,91 M�
 Source : Cour des comptes d’après les données Chorus
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les crédits de la mission ne représentent toutefois qu’une partie assez faible de l’effort budgétaire global de l’État en faveur des outre-mer puisque les politiques publiques qui y sont consacrées sont portées par 101 programmes relevant de 32 missions du budget général. Les crédits de la mission Outre-mer représentent 12,6 % de l’effort total de l’État en faveur des outre-mer.
 
@@ -279,7 +276,6 @@ La programmation initiale 2022 portait sur un budget de  2 628,42 M€ en AE et 
 Deux amendements ont modifié les crédits de la mission Outre-mer. L’amendement AN n° II-2863 du 9 novembre 2021 a majoré de 6,96 M€ en AE et 5,56 M€ en CP le programme 138, afin de prendre en compte la création d’une nouvelle compagnie du service militaire adapté (SMA) de Polynésie française sur l’atoll d’Hao. L’amendement AN n° 912 du 10 décembre 2021 est venu quant à lui minorer très légèrement en AE et CP de 16  000 € les crédits du programme  123 et de 0,13 M€ ceux du P 138, dans le cadre de la transformation de la fonction achats au sein des ministères.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Au total, en LFI 2022, la mission Outre-mer a été dotée de 2 635,23 M€ en AE et 2 472,36 M€ en CP, soit une augmentation de 0,26 % en AE et 0,22 % en CP par rapport aux crédits inscrits au PLF 2022.
 
@@ -302,7 +298,6 @@ LFI et font l’objet de très importantes variations infra-annuelles dont les m
 Dans le prolongement des efforts consentis en 2020 et 2021 visant à mieux maîtriser les sous-exécutions récurrentes des crédits votés en LFI, une sincérité de la programmation et une budgétisation réaliste étaient encore attendues en 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 ###### Graphique n° 4 : construction de la LFI 2022– détail des mesures nouvelles (CP en M€)
 
@@ -327,7 +322,6 @@ sociales établies par l’Acoss
 En parallèle, l’évolution tendancielle en baisse de 78,5 M€ en AE et CP sur le programme 138 correspond à la moindre prévision des besoins établies par l’Acoss en juin 2021, qui se révèlera fausse au cours de l’exercice.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t138 pages=16 -->
 - **Titre** : Tableau n° 2 : détails des mesures nouvelles (CP en M€)
@@ -362,7 +356,6 @@ Sur le programme 138 Emploi outre-mer, le SMA bénéficie d’une mesure nouvell
 En 2022, les programmes de la mission Outre-mer ne connaissent pas d’évolution de périmètre notable. Pour le programme 123 un seul transfert est intervenu concernant le financement du plan chlordécone pour un montant de 0,11 M€ en AE et CP vers le programme 162 Interventions territoriales de l’État. Concernant le P 138, un transfert anecdotique de
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 0,007 M€ a été mis en œuvre vers le P 148 Fonction publique pour l’adhésion de Ladom à l’action sociale interministérielle.
 
@@ -381,7 +374,6 @@ La gestion de la mission Outre-mer se caractérise par une importante sur-exécu
 Source : Cour des comptes d’après Chorus
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : De la LFI à l’exécution des CP 2022 (en M€)
 
@@ -394,7 +386,6 @@ Les crédits consommés en 2022 pour les deux programmes composant la mission s�
 Les importants mouvements en gestion, particulièrement sur le programme 138, entraînent une sur-exécution notable qui masque des disparités selon les programmes et les actions. Au-delà du problème récurrent et identifié de prévision de l’Acoss concernant les exonérations des cotisations sociales patronales, la direction du budget souligne une sous-consommation des AE et un calibrage insuffisant des besoins en CP qui appellent à un renforcement des dialogues de gestion.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 <!-- tableau id=p019-t138 pages=19 -->
 - **Titre** : Tableau n° 3 : :évolution des crédits en gestion 2022
@@ -427,7 +418,6 @@ Les importants mouvements en gestion, particulièrement sur le programme 138, en
 Le montant de la réserve de précaution initiale de 99,1 M€ en AE et 92,6 M€ en CP a été établi conformément aux taux fixés par la circulaire budgétaire du 26 novembre 2021 relative au lancement de la gestion budgétaire 2022. Le taux de mise en réserve est fixé à 0,5 % pour les crédits ouverts sur le titre 2 et à 4 % pour les crédits ouverts sur les autres titres.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t185 pages=20 -->
 - **Titre** : Tableau n° 4 : évolution de la réserve en gestion 2021
@@ -454,7 +444,6 @@ Le décret d’avance d’avril 2022 a annulé 16,35 M€ en AE et CP afin de fi
 [^1]: 1 Par exemple la dotation spéciale de construction et d’équipement des établissements scolaires à Mayotte ou dotation globale de construction et d’équipement des collèges en Nouvelle-Calédonie. 2 Présenté par le gouvernement le 16 mars 2022, le plan de résilience vise notamment à limiter les effets de la guerre en Ukraine sur les prix à la consommation. Il comporte diverses mesures de soutien financier pour faire face à la hausse des prix et de l’énergie. 3 Cour des comptes, Contrôle des comptes et de la gestion du Territoire des îles de Wallis et Futuna, Observations définitives, janvier 2023. 4 Dans le cadre du contrat de financement signé le 18 janvier 2022 entre l’État et la collectivité de Guyane pour un montant de 40 M€. La DGOM avait initialement sollicité 50 M€ en AE et CP et 20 lui ont finalement été accordés.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 Pour le programme 138, la mise en réserve a concerné 65,2 M€ en AE et 64,8 M€ en CP, dont 0,87 M€ sur les crédits du titre 2.
 
@@ -487,7 +476,6 @@ Enfin, les reports de tranches fonctionnelles se sont élevés à 2,02 M€ en A
 [^5]: 5 En application du III de l’article 15 de la loi organique relative aux lois de finances (LOLF), les AE et CP rattachés par voie de fonds de concours non consommés sont reportables de droit. Les CP ouverts par rattachement de fonds de concours ne sont pas soumis à la règle de plafonnement des reports à 3 % des crédits initiaux. En outre, ils ne sont pas pris en compte dans le calcul de la limite de 3 % des crédits inscrits sur le programme à partir duquel le report est calculé.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Pour le programme 138, les reports s’élevaient à 16,8 M€ en AE et 19,5 M€ en CP. Ces deux reports concernent le SMA, en report d’investissement pour les AE et en non consommation de fonds de concours pour les CP.
 
@@ -521,7 +509,6 @@ Les transferts de crédits, d’un montant net de -19,50 M€ en AE et 17,80 M�
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 <!-- tableau id=p023-t114 pages=23 -->
 | En M€ |  | Montant › AE | Montant | Montant › CP |  | Mouvements › Depuis | Mouvements | Mouvements › Vers | Objet du transfert | Objet du transfert |
@@ -559,7 +546,6 @@ Le ministère chargé des outre-mer a mis en œuvre la circulaire de gestion bud
 [^6]: 6 4,4 M€ pour l’action 1 Logement et 3,7 M€ pour l’action 2 Aménagement du territoire.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 #### B - Une année marquée par des difficultés et incertitudes en gestion
 
@@ -576,7 +562,6 @@ La consommation sur l’année du programme 123 n’appelle pas de remarque part
 [^7]: 7 En application de l’article 36 du décret relatif à la gestion budgétaire et comptable publique du 7 novembre 2012 et de l’arrêté du 17 décembre 2019 modifié par l’arrêté du 17 décembre 2020.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 ###### Graphique n° 7 : évolution de la consommation mensuelle des crédits de la mission Outre-mer (CP, en M€)
 
@@ -607,7 +592,6 @@ Cette sous-consommation des AE est soulignée par la direction du budget. Elle p
 Ces sous-consommation entraînent logiquement des demandes de reports sur 2023 pour 57,1 M€ en AE et 39,5 M€ en CP (voir infra, paragraphe 1.4.1), en nette augmentation (38,9 %) en AE (41,1 M€ en 2021) mais en diminution de 14,9 % en CP (45,4 M€ en 2021).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t138 pages=26 -->
 - **Titre** : Tableau n° 8 :  répartition des crédits disponibles en fin de gestion 2022
@@ -642,7 +626,6 @@ Les dépenses d’intervention (84,7 %) et les dépenses de personnel (6,6 %), s
 Au total, la consommation des crédits de paiement de la mission s’élève à 2 726,45 M€ soit une augmentation de 15 % par rapport à 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 ###### Graphique n° 8 : évolution 2018 – 2022 des dépenses de la mission par titre (CP, en Md€)
 
@@ -688,7 +671,6 @@ Les dépenses les plus rigides, dites « de guichet », correspondent à des dis
 Le programme 123 Conditions de vie outre-mer est essentiellement constitué de dépenses dites « de guichet » (fonds de continuité territoriale), « discrétionnaires » (ligne budgétaire unique, politique contractuelle, actions sanitaires, sociales, éducatives, culturelles et sportives, secours d’urgence et actions de sécurité civile, fonds exceptionnel d’investissement, prêts de l’agence française de développement) et de « dotations réglementées » (dotations aux collectivités, subventions d’équilibre, dessertes), tandis que le programme 138 Emploi outre-mer finance des dépenses « de guichet » (exonérations de charges sociales) et des « dépenses discrétionnaires » (aide au fret, aides aux entreprises, à l’emploi et à la formation).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les dépenses d’intervention se sont élevées, en 2022, à 2 542,47 M€ en AE et 2 434,10 M€ en CP. Les hausses, de 10,3 % en AE et 16,2 % en CP s’expliquent essentiellement par la sur-consommation sur l’action 1 Soutien aux entreprises. En revanche, le reste des actions accuse des sous-consommations, en particulier sur le programme 123.
 
@@ -707,7 +689,6 @@ La LFI 2022 fixe le plafond d’emplois autorisé du SMA10 (qui englobe une augm
 [^8]: 8 Depuis 2012, une convention de gestion entre les ministères de l’intérieur et des outre-mer encadre la gestion des personnels du ministère des outre-mer, gérés par le programme 216 pour les crédits de titre 2. 9 À compter de 2021, le périmètre du programme 354 Administration territoriale de l'État comprend les emplois et la masse salariale de la filière préfectorale portés jusqu’en 2019 par le programme 307 Administration territoriale. Les emplois du programme 354 sont dédiés aux services déconcentrés de l’État en région et en département. Les services départementaux regroupent les membres du corps préfectoral, les directeurs départementaux interministériels et leurs adjoints, les effectifs des préfectures, des sous-préfectures, des secrétariats généraux communs ainsi que les représentations de l’État dans les collectivités d’outre-mer. 10 BOP central SMA-UO 0138-C002-C001 - Masse salariale- Note explicative dans le cadre du CRG2 du programme 138 du 12 septembre 2022.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Cette sous consommation traduit une dégradation de la prévision des effectifs du SMA adossée à de multiples difficultés de recrutement des volontaires stagiaires.
 
@@ -735,7 +716,6 @@ Cette exécution budgétaire démontre une activité de recrutement moins forte 
 [^11]: 11 Chiffre provisoire en cours de fiabilisation par le SMA.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : exécution des ETPT du SMA par rapport au schéma d’emplois
 
@@ -784,7 +764,6 @@ Ainsi, le schéma d’emplois cible fixé en LFI était de + 251 ETP (dont 171 v
 Le SMA avait actualisé sa prévision de schéma d’emplois dès mars 2022 indiquant une prévision volontariste de + 243 ETP plus proche de la cible fixée en LFI. Cependant cette prévision s’est dégradée tout au long de l’exercice budgétaire liée à la fois à des recrutements de volontaires stagiaires plus nombreux sur les derniers mois de l’année 2021 constituant un « stock » de volontaires plus important que programmé initialement ainsi qu’une augmentation des difficultés de recrutement des volontaires stagiaires de Martinique et de Guadeloupe, avec la mise en place de l’obligation vaccinale contre le Covid pour tout nouvel entrant.  De plus, une concurrence s’est créée avec le dispositif du contrat d’engagement jeune (CEJ), entré en vigueur à compter du 1er janvier 2022, comprenant une allocation de 500 € alors que la solde nette du volontaire stagiaire est de 315,95 €, installant une distorsion entre ces deux dispositifs au détriment du SMA. Par ailleurs, le taux moyen d’attrition de 9,75 % met en relief le manque de motivation de certains volontaires stagiaires qui ne vont pas au terme de leurs cursus.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 S’agissant de la population de cadres, sur un plafond d’emplois autorisé de 1 258,5 ETPT, le SMA a totalisé 1 249,5 cadres en 2022 (- 9). Prévus pour une durée allant de deux à trois ans, les postes d’encadrement militaires et civils connaissent des vacances conjoncturelles notamment sur des spécialités déficitaires.
 
@@ -799,7 +778,6 @@ En 2022, l’enveloppe de titre 2 a fortement progressé (+10,8 M€) notamment 
 Les dépenses de personnel du SMA (hors CAS Pensions) sur le programme 138 ont augmenté en 2022 de 6,8 %  par rapport aux dépenses exécutées sur ce poste l’année précédente. Cette hausse s’explique à la fois par l’évolution du schéma d’emplois (un flux générant
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 +  202 ETP de cadres et de volontaires pour un montant global de 4,12 M€)12 mais aussi par des mesures catégorielles pour un montant évalué à 0,72 M€ en 2022 (0,16 M€ au titre de la revalorisation de la solde des volontaires et 0,56 M€ liés aux surcoûts de la mise en œuvre de la NPRM13).
 
@@ -818,7 +796,6 @@ Les dépenses de fonctionnement réalisées pour l’année 2022 sur le programm
 [^12]: 12 La cible de schéma d’emploi fixée en PLF 2022 était de + 202 ETP et un amendement est venu la majorer de +49 ETP en raison de la création d’une compagnie de SMA à Hao, de sorte que la cible de schéma d’emplois fixée en LFI 2023 est de + 251 ETP. 13 La nouvelle politique de rémunération des militaires (NPRM) est déployée en 3 phases, de 2021 à 2023. La première (annuité 2021) concernait l’indemnité de mobilité géographique des militaires (IMGM). La mauvaise évaluation de l’IMGM fournie en 2021 par le ministère des armées lors de sa mise en place a mécaniquement induit une sous-estimation de la prévision 2022. Les travaux menés en 2022 par la direction générale des outre-mer en collaboration avec le ministère des armées ont abouti à un transfert sur la gestion 2022 de 1,342 M€ du P212 vers le P138, correspondant au surcoût à couvrir. Les mesures catégorielles de la LFI 2022 comportent essentiellement l’annuité 2022 de la NPRM qui correspond à la mise en œuvre de l’indemnité de sujétion d’absence opérationnelle (ISAO) pour un surcoût de 200 K€, de la prime de commandement et de responsabilité des militaires (PCRM) pour un surcoût de 332 K€ et de la prime de performance (PERF) pour un surcoût de 33 K€. Les dépenses exécutées ont été maitrisées. L’annuité 2023 devrait voir la mise en œuvre de la dernière tranche indiciaire et indemnitaire au 1er octobre 2023. Elle comportera l’indemnité d’état militaire (IEM), l’indemnité de garnison (IGAR), l’indemnité compensatrice transitoire (ICT), la prime de parcours professionnels des militaires (3PM) et la prime de compétences spécifiques (PCS).
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 ###### programme 123] alors que son exécution ressort sur ces deux années à plus de 10 M€ pourrait, si elle se prolongeait les années prochaines, constituer une insincérité de prévision. »14.
 
@@ -837,7 +814,6 @@ Concernant le programme 123, les montants inscrits en LFI pour le titre 5 s’é
 [^14]: 14 Dans la Note d’exécution budgétaire 2021, la Cour reconduisait ce constat « La quasi absence de dotation en LFI 2019, 2020 et 2021 de cette dernière action alors que son exécution ressort en 2020 à plus de 10 M€ et en 2021 à près de 6 M€, constitue une insincérité de la prévision ». 15 L’exécution 2021 s’élevait elle à 2,14 M€ en AE et 11,53 M€
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ### IV - Les perspectives associées à la trajectoire budgétaire
 
@@ -864,7 +840,6 @@ A ces montants s’ajoutent les reports au titre des fonds de concours se répar
 Le volume des charges à payer reporté de 2021 sur 2022 s’élevait à 22,33 M€. Du fait de la mobilisation à titre exceptionnel et dérogatoire des crédits du plan de relance (40 M€), les charges à payer ont été drastiquement réduites. Au 31 décembre 2022, 0,25 M€ de CP facturés et 0,15 M€ de CP préenregistrés étaient inscrits pour les deux programmes. Cependant, l’impact sur le budget 2023 sera similaire aux années précédentes car les crédits du plan de relance ainsi mobilisés ont été reconstitués dès la programmation initiale 2023.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t138 pages=35 -->
 - **Titre** : Tableau n° 10 : évolution des charges à payer par programme (2020-2022)
@@ -896,7 +871,6 @@ Le caractère pluriannuel ne saurait pleinement justifier la situation, puisque 
 [^16]: 16 Recueil des règles de comptabilité budgétaire de l’Etat, janvier 2023, page 101.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’article 15-1 de la LOLF dispose que « les crédits ouverts (…) au titre d’une année ne créent aucun droit au titre des années suivantes. » Pour autant, les AE consommées peuvent produire leurs effets au-delà de l’année de leur engagement. Il en résulte la nécessité de programmer les dépenses de sorte que les consommations d’AE restent compatibles avec les disponibilités de CP sur l’ensemble des exercices concernés. La DGOM ne dispose pas de la connaissance exhaustive, consolidée et centralisée des lignes budgétaires concernées, compte tenu de l’organisation déconcentrée de leur gestion dans les BOP ultramarins.
 
@@ -931,7 +905,6 @@ La même méthode a pourtant été employée en 2022 et en 2021 : deux instructi
 [^17]: 17 Au cours de l’exercice 2022, seules deux tranches fonctionnelles de plus de deux ans gérées par le SMA, ont fait l’objet de retraits d’affectation pour des sommes modiques (moins de 60 000 €). .
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 <!-- tableau id=p037-t138 pages=37 -->
 - **Titre** : Tableau n° 11 : évolution des retraits d’engagements d’années antérieures (en M€)
@@ -990,7 +963,6 @@ Nouvelle-Calédonie BOP Central P123
 Source : Cour des comptes, d’après Chorus
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t138 pages=38 -->
 - **Titre** : Tableau n° 12 : âge des restes à payer (en M€)
@@ -1021,7 +993,6 @@ La DB propose de supprimer les postes d’engagements juridiques non mouvementé
 [^18]: 18 Ce montant paraît incohérent avec le reste du tableau pour l’année considéré.Selon la DGOM, ce tableau a été établi à partir d'une restitution de l'infocentre Chorus (INF-BUD-53) dans lequel est indiqué pour chaque poste d'engagement juridique la "date de réplication de l'EJ". C'est cette date qui est utilisée pour déterminer l'année d'origine de l'engagement juridique. Cependant, cette date issue automatiquement de Chorus peut être modifiée en cas de modification du poste de l'EJ. Il y a donc des imperfections dans ce tableau mais qui pour autant ne remettent nullement en cause sa validité générale. . 19 Le montant des restes à payer de plus de 5 ans se monte à 337,17 M€ soit 16,5 % du total. Toutefois, le montant exact des engagements non mouvementés sur ce montant doit encore faire l’objet d’un traitement dans Chorus par les BOP déconcentrés.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 La DGOM souhaite fiabiliser les engagements budgétaires, afin de réduire le risque de non-réalisation et fixer, dans les conventions de financement, une échéance de caducité, comme cela existe actuellement pour les financements accordés au titre du fonds exceptionnel d’investissement.
 
@@ -1046,7 +1017,6 @@ connait d’importantes défaillances dans sa gestion et la situation de l’eau
 [^20]: 20 Pour faire face aux besoins, la DGOM avait sollicité un abondement de 50 M€ qui, après arbitrage, ne s’est élevé qu’à 20 M€. En conséquence, et compte tenu de la persistance des difficultés financières de la région, la dépense pourrait être reconduite l’an prochain, s’inscrivant par ailleurs dans le plan d’aide de 40 M€ signé entre l’État et la collectivité.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### V - L’incidence des dépenses budgétaires sur l’environnement
 
@@ -1085,7 +1055,6 @@ Si certaines limites soulignées l’année dernière ont été prises en compte
 [^21]: 21 Ainsi, sur les crédits dédiés au logement, seuls 36 M€ des dépenses ont été cotées défavorables, représentants la « part artificialisante », en cohérence avec la méthodologie retenue pour le logement neuf.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 Par ailleurs considéré comme jaune budgétaire à part entière annexé au PLF, ce document nécessite de s’insérer dans le processus classique de co-construction (ministères et DB) des documents budgétaires.
 
@@ -1118,7 +1087,6 @@ Le programme 123 participe au financement pluriannuel d’investissements pour l
 - un niveau de restes à payer jamais atteint (Cf. point 1.4).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : répartition des CP consommés par action sur le programme 123
 
@@ -1173,7 +1141,6 @@ Si la totalité de la ligne budgétaire unique est prévue en dépenses d’inte
 La consommation de l’action 7 Insertion et coopération régionale a été inférieure à la LFI tant en AE qu'en CP avec 0,8 M€ en AE et 0,5 M€ en CP. La reprise du fonds de
 
 <!-- p. 45 -->
-<!-- entete-page: 45 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1192,7 +1159,6 @@ Source : RAP et Chorus * Pour la Guyane, le montant contractualisé correspond a
 [^23]: 23 Créé par la loi d’orientation pour l’Outre-Mer (LOOM) du 13 décembre 2000, le FCR contribue à l’insertion des collectivités ultra-marines dans leur environnement en soutenant des projets de coopération régionale. Alimenté par des crédits d’État, le dispositif FCR peut recevoir des dotations du département, de la région, de toute autre collectivité publique ou de tout organisme public. Le FCR est géré par la mission diplomatique de la Préfecture. Il fonctionne par appel à projets examinés et sélectionnés en lien avec les services de coopération et d’action culturelle des ambassades dans les pays de la zone concernée. 24 Dont l'exécution est désormais quasiment achevée.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Avenants de prolongation des CCT pour 2023
 
@@ -1211,7 +1177,6 @@ Pour l’action 9 Appui à l’accès au financement bancaire, le dépassement d
 [^25]: 25 Ce prélèvement fait suite à la non perception de subventions de la région La Réunion.
 
 <!-- p. 47 -->
-<!-- entete-page: 47 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1241,7 +1206,6 @@ En plus de ces subventions, les Corom prévoient une assistance technique assur�
 [^26]: 26 Le dispositif Corom, introduit en loi de finances pour 2021 avec une enveloppe de 30 M€ sur trois ans, vise à apporter le soutien de l’État auprès des communes ultramarines souhaitant assainir leur situation financière et réduire les délais de paiement de leurs fournisseurs locaux.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### II - Un programme 138 marqué par les aléas de prévision de l’Acoss
 
@@ -1278,7 +1242,6 @@ La Cour constate une sur-exécution de 248,33 M€ (en AE et CP) de l’action 1
 [^27]: 27 La programmation budgétaire de l’action 1 du programme 138, qui représente plus de 80 % des dépenses du programme, est construite par la DGOM au regard de prévisions transmises par l’Acoss, n’étant pas en mesure elle-même d’en apprécier les déterminants.
 
 <!-- p. 49 -->
-<!-- entete-page: 49 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1316,7 +1279,6 @@ Alors que la crise sanitaire avait conduit l’Acoss à  ajuster ses modèles é
 [^28]: 28 Depuis le 1er janvier 2021, l’Acoss est officiellement dénommée « Urssaf Caisse Nationale ». Elle précise toutefois dans le communiqué de presse rendu public : « L’existence juridique de l’Acoss n’est pas remise en cause ; elle continuera à émettre sur les marchés financiers et à signer les contrats. De la même manière, le conseil d’administration de l’Acoss continuera à porter le même nom ».
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Afin de  mieux comprendre  les paramètres et sous-jacents utilisés pas l’Acoss pour ses hypothèses, la DGOM et la DB ont sollicité une réunion méthodologique qui s’est tenue en juin 2022. Lors de celle-ci, l’Acoss a rappelé la complexité de l’exercice, la fragilité des prévisions et l’impossibilité de fixer des marges d’erreur.
 
@@ -1333,7 +1295,6 @@ L’action 2 vise à favoriser l’insertion et la qualification des jeunes ultr
 L’action 2 abrite l’intégralité du titre 2 de la mission Outre-mer. Cette catégorie de dépense totalise 58,8 % de la consommation de l’action considérée en 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: 51 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1372,7 +1333,6 @@ Au total, la ressource aura été supérieure à l’exécution de 35,34 M€ en
 Le niveau des fonds de concours, comme en 2021, a été sous-estimé en LFI de 47,6 %. La ressource disponible en fin d’exercice amène donc un report  7 M€ en AE et 25 M€ en CP au titre des fonds de concours et de 31,5 M€ au titre des investissements du SMA (AENE). Pour le PLF 2023, les fonds de concours sont attendus à hauteur de 35 M€, un montant plus réaliste en regard des années passées, contribuant à la sincérisation de l’action 2.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 #### C - Action 3 « Pilotage des politiques publiques »
 
@@ -1410,7 +1370,6 @@ Cette action porte des mesures transférées de l’action 1 (aide au fret, sout
 [^29]: 29 Cour des comptes, Les dépenses du cabinet du ministre des outre-mer, mai 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: 53 -->
 
 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -1437,7 +1396,6 @@ L’analyse de l’exécution 2022 de la mission Outre-mer se fonde sur les donn
 [^30]: 30 Dans le tome II Voies et Moyens annexé au PLF 2023, l’annexe recense les dépenses fiscales par mission. Elle présente notamment les coûts totaux prévisionnels 2023 et exécutés 2021 des dépenses fiscales rattachées à la mission Outre-mer. 31 La DLF avait précisé en 2022 qu’à compter de l’année 2023, les DF seraient comptabilisées de la même manière dans le tome 2 du Voies et moyens et dans les PLF.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### A - Le montant des dépenses fiscales continue à peser plus du double de celui des dépenses budgétaires
 
@@ -1501,7 +1459,6 @@ Source : Cour des comptes, d’après Tome II Voies et Moyens 2023 pour les dép
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1537,15 +1494,12 @@ Sur les 30 dépenses fiscales recensées en 2022, soit une de plus qu’en 20213
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- p. 57 -->
-<!-- entete-page: 57 -->
 
 [^32]: 32 Ces montants relèvent d’une comparaison entre les montants réalisés pour 2020 et 2021 renseignés dans le tome II des Voies et moyens annexé au PLF pour 2023. En 2021, les dépenses fiscales exécutées avaient enregistré, à partir des données du PLF 2023, une hausse de 5,08 % par rapport à 2020, marginalement due à une fiabilisation de la méthode d’estimation 33 La DF n° 320 146, Réduction d’impôt sur les sociétés à raison des investissements productifs neufs et des investissements dans le secteur du logement intermédiaire et social réalisés dans les collectivités d’outre-mer et en Nouvelle-Calédonie (codifié dans l’art. 244 quater Y du CGI) a été mise en place à compter du 1er janvier 2022, dans le cadre de la loi n° 2020-1721 du 29 décembre 2020. Cette dépense fiscale ne produira ses effets budgétaires qu’à compter de 2023. 34 Il s’agit de la DF 300 303 Exonération, sur agrément, des bénéfices réinvestis dans l’entreprise pour les sociétés de recherche et d’exploitation minière dans les départements d’outre-mer, dont la dernière incidence budgétaire est 2032.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après Tome II Voies et Moyens 2023
 
@@ -1558,7 +1512,6 @@ Ainsi l’augmentation constatée entre les réalisations 2020 (1  375 M€) et 
 [^35]: 35 En 2021, les sept plus importantes dépenses fiscales de la mission Outre-mer se sont élevées à 6 039 M€ dans l’annexe II Voies et Moyens de 2023 pour un total initialement estimé de 6 493 M€ . En 2020, le montant réalisé des sept dépenses fiscales les plus importantes de la mission, représentait 5 573 M€ des 6 179 M€ de dépenses fiscales réalisées de la mission.
 
 <!-- p. 59 -->
-<!-- entete-page: 59 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1585,7 +1538,6 @@ Les principales évolutions sont les suivantes :
 [^36]: 36 À titre d’illustration, le volume déclaré de consommation de gazole cumulé en Guadeloupe, Martinique et à la Réunion est passé de 6,7 millions d’hectolitres en 2020 à 7,1 millions d’hectolitres en 2021. Le volume consommé de super sans plomb cumulé en Guadeloupe, Martinique et à la Réunion, est passé de 3,3 millions d’hectolitres en 2020 à 3,7 millions d’hectolitres en 2021.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 - augmentation du contingent des ventes de rhum produits dans les DROM (Art 34 et 170) ;
 
@@ -1614,7 +1566,6 @@ Des écarts significatifs perdurent entre le chiffrage constaté en année N (pr
 [^37]: 37 Cf. Annexe n° 5. 38 Cf. Note d’exécution budgétaire de 2021. 39 Cette fiabilisation du chiffrage des principales dépenses fiscales résulte d’un travail annuel de grande ampleur visant à actualiser le chiffrage et le périmètre des dépenses fiscales. Il est piloté par la DLF et mené en association avec la DGFiP, la DGT, la direction générale des douanes et droits indirects (DGDDI) et les ministères responsables des programmes auxquels sont rattachées les dépenses fiscales.
 
 <!-- p. 61 -->
-<!-- entete-page: 61 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1668,7 +1619,6 @@ De plus, l’écart global entre coût prévisionnel et exécuté des dépenses 
 [^40]: 40 DF n° 800401. 41 DF n° 710103. Les écarts constatés entre prévisions au PLF 2021 et réalisations recensées au PLF2022 s’échelonnaient respectivement entre – 910 M€41 et + 220 M€41).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Malgré le souhait maintes fois rappelé du Gouvernement de renforcer l'évaluation des dépenses fiscales42, seules celles soumises à une dérogation au droit communautaire font l’objet d’une programmation d’évaluation sommaire, sous-traitée à des cabinets externes.
 
@@ -1687,7 +1637,6 @@ Ladom intervient sur deux champs des politiques publiques menées par le minist�
 [^42]: 42 Cf. l’article 35 de la LFI 2022.
 
 <!-- p. 63 -->
-<!-- entete-page: 63 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1704,7 +1653,6 @@ Les subventions de l’État se répartissent entre subvention pour charges de s
 [^43]: 43 Cour des comptes, Contrôle de suivi des recommandations sur l’Agence de l’outre-mer pour la mobilité, op.cit.. 44 Ministère du budget et ministère des outre-mer. Ce risque est néanmoins considéré par la direction du budget comme « maîtrisé » compte-tenu de la santé financière de l’agence. 45 Deloitte et Associés, rapport du 11 mars 2022.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t138 pages=64 -->
 - **Titre** : Tableau n° 23 :  évolution de l’exécution des financements de Ladom (CP, en M€)
@@ -1741,7 +1689,6 @@ Les crédits d’intervention sont composés pour l’essentiel de dépenses de 
 Première année du partenariat avec Pôle Emploi, avec 178 mesures réalisées, la diminution de la consommation consécutive est minorée des règlements de formation des années précédentes. Compte-tenu de la montée en puissance du partenariat, cette partie des dépenses de Ladom devrait poursuivre sa réduction pour les exercices à venir – les montants étant par convention versés à Pôle Emploi.
 
 <!-- p. 65 -->
-<!-- entete-page: 65 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1768,7 +1715,6 @@ Au 31 décembre 2022, l’excédent de trésorerie s’établissait à 17,4 M€
 La note d’exécution budgétaire 2020 soulignait la démarche engagée par l’opérateur pour améliorer sa performance avec la mise en place d’un plan d’apurement des dettes et un renforcement de sa démarche de maîtrise des risques. Cette démarche faisait suite aux remarques de la Cour faites dans la NEB 2019 qui rappelait qu’« au regard des sérieuses réserves émises lors de la certification des comptes 2018 par les commissaires aux comptes, l’amélioration de la chaîne comptable et budgétaire constituait en 2019 l’enjeu principal de l’opérateur ». La non certification des comptes 2021 et le risque pesant sur celle de 2022 doit conduire Ladom à accélerer la mise en œuvre de mesures correctrices avec le soutien des administrations de tutelles dans les domaines identifiés de fragilité, tout particulièrement ceux soulignés par les commissaires aux comptes et singulièrement la gestion du fonds social européen. Par ailleurs, alors que Ladom vient de se doter d’un nouveau directeur général, il importe de contenir l’important taux de rotation des personnels.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### III - Le fonds sans personnalité juridique 5.0 et le fonds outre- mer
 
@@ -1795,7 +1741,6 @@ La lettre de cadrage 2022 transmise par le ministère des outre-mer à l’AFD f
 [^46]: 46 Les FSPJ recouvrent des situations variées, mais ont en commun que tout ou partie de leurs recettes ou de leurs dépenses, qui pourraient ou devraient s’exécuter au sein du budget de l’État, ne sont plus retracées entièrement ou fidèlement dans la comptabilité des opérations budgétaires. 47 Dont 1 M € de rémunération pour l’AFD en 2020 qui précise, dans le relevé de conclusions du Copil du 21/10/2021 « les 7 % de rémunération sont insuffisants pour couvrir les charges de mise en place et de suivi du fonds outre-mer. Cela rejoint la nécessité d’adopter une approche analytique pour exposer les charges par types et montants de projet ». 48 Cour des comptes, Note d’analyse de l’exécution budgéaire de la mission Outre-mer pour 2021, avril 2022
 
 <!-- p. 67 -->
-<!-- entete-page: 67 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1826,7 +1771,6 @@ Sur la période 2016 – 2021, le Cour observe une hausse régulière des dépen
 [^49]: 49 Relevé de conclusion du comité de pilotage n°1 du fonds outre-mer du 9 décembre 2022.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : dépenses budgétaire et fiscale de la mission outre-mer 2012-2022 (M€)
 
@@ -1869,7 +1813,6 @@ Source : Cour des Comptes d’après DPT 2022, PLF et LFI 2022, DGOM et Chorus
 En 2022, la politique de l’État en Outre-mer est assurée par 101 programmes et 32 missions, auxquels s’ajoutent les prélèvements sur recettes (d’un montant de  224 M€ en 2022).
 
 <!-- p. 69 -->
-<!-- entete-page: 69 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1900,14 +1843,12 @@ La Cour formule les recommandations suivantes :
 Acoss ............. Agence centrale des organismes de sécurité sociale ACT ............... Aide à la continuité territoriale ADIE ............. Association pour le droit à l'initiative économique ADP ............... Attributions de produits AE ................. Autorisation d’engagement AENE ............ Autorisation d’engagement affectée non engagée AFD ............... Agence française de développement Agirc-Arrco ... Association générale des institutions de retraite des cadres - Association pour le régime de retraite complémentaire des salariés AN ................. Assemblée nationale ASP ............... Agence de services et de paiement BOP ............... Budget opérationnel de programme CABMOM..... Cabinet du ministre des outre-mer CAS ............... Compte d’affectation spéciale CBCM ........... Contrôleuse budgétaire et comptable ministérielle CBR ............... Contrôleur budgétaire régional CCT ............... Contrat de convergence et de transformation CGefi ............. Contrôle général économique et financier CIF ................ Contrôle interne financier Cilom ............. Crédit d’impôt en faveur des organismes de HLM qui réalisent des investissements dans les logements neufs en outre-mer COM .............. Collectivité d’outre-mer Copil .............. Comité de pilotage Corom ............ Contrat de redressement en outre-mer CP .................. Crédit de paiement CRG .............. Compte rendu de gestion CTG ............... Collectivité territoriale de Guyane DB ................. Direction du budget DEAL ............ Direction de l'Environnement, de l'Aménagement et du Logement DEPAFI ......... Direction de l'évaluation de la performance et des affaires financières et immobilières DF .................. Dépense fiscale DGFiP ........... Direction générale des Finances publiques DGOM........... Direction générale des outre-mer DGT .............. Direction générale du trésor DLF ............... Direction de la législation fiscale DPGECP ....... Document prévisionnel de gestion des emplois et crédits de personnel DPT ............... Document de politique transversale
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 DPU ............... Document de programmation unique DROM ........... Départements et régions d'outre-mer DSS ............... Direction de la sécurité sociale EJ ................... Engagement juridique ETPT ............. Équivalent temps plein travaillé FDC ............... Fonds de concours FCT ............... Fonds de continuité territoriale Feder .............. Fonds européen de développement régional FEI ................. Fonds exceptionnel d’investissement
 
 FESI .............. Fonds européens structurels et d’investissement FIPDOM ........ Fonds d’investissement de proximité situés dans les DOM FSE ................ Fonds social européen FSPJ .............. Fonds sans personnalité juridique FSUE ............. Fonds de solidarité de l'Union européenne GBCP ............ Gestion budgétaire et comptable publique GPEEC .......... Gestion prévisionnelle des emplois, des effectifs et des compétences GVT .............. Glissement-vieillesse-technicité HCAS ............ Hors compte d’affectation spéciale HLM .............. Habitation à loyer modéré ICT ................ Indemnité compensatrice transitoire IEM ............... Indemnité d’état militaire Ifcass ............. Institut de formation aux carrières administratives, sanitaires et sociales IGAR ............. Indemnité de garnison IGAS ............. Inspection générale des affaires sociales IGF ................ Inspection générale des finances IMGM ........... Indemnité de mobilité géographique des militaires IR ................... Impôt sur le revenu IS ................... Impôt sur les sociétés ISAO ............. Indemnité de sujétion d’absence opérationnelle Ladom ........... L’agence de l’outre-mer pour la mobilité LBU ............... Ligne budgétaire unique LFI ................. Loi de finances initiale LFR ............... Loi de finances rectificative LLTS ............. Logement locatif très social adapté Lodéom ......... Loi pour le développement économique de l'outre-mer LOLF ............. Loi organique relative aux lois de finances LPFP .............. Loi de programmation des finances publiques MINARM ...... Ministère des armées NEB ............... Note d’analyse de l’exécution budgétaire NPRM ........... Nouvelle politique de rémunération des militaires OFS ............... Office foncier solidaire PAP ............... Projet annuel de performances
 
 <!-- p. 73 -->
-<!-- entete-page: 73 -->
 
 MOYENS CONSACRÉS PAR L’ÉTAT AUX POLITIQUES CONDUITES OUTRE-MER
 
@@ -1918,7 +1859,6 @@ PIA ................ Programme d’investissement d’avenir PITE ..............
 ## Annexes
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1945,7 +1885,6 @@ pour le renouvellement de la flotte d'Air Tahiti Nui, , 13 juillet 2022 - - Cour
 janvier 2023, https://www.ccomptes..fr/fr/publications/le-territoire-des-iles-wallis-et-futuna
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t181 pages=78 -->
 - **Titre** : Annexe n° 2 : suivi des recommandations formulées au titre de l’exécution budgétaire 2021
@@ -1970,7 +1909,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 <!-- p. 81 -->
 
@@ -1989,7 +1927,6 @@ ANNEXES
 * Totalement mise en œuvre, mise en œuvre incomplète, mise en œuvre en cours, non mise en œuvre, refus, devenue sans objet
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : exécution des crédits du Plan de relance sur la mission Outre-mer
 
@@ -2049,7 +1986,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : évolution des dépenses fiscales prévues en LFI 2023
 

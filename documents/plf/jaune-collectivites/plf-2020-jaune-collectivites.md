@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # ANNEXE AU PROJET DE LOI DE FINANCES POUR 2020
 
@@ -118,7 +117,6 @@ I. ― Le Gouvernement présente, en annexe générale au projet de loi de finan
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales INTRODUCTION GÉNÉRALE 5 -->
 
 # Introduction générale
 
@@ -143,7 +141,6 @@ Figure 1 : Décomposition des transferts financiers de l’État aux collectivit
 # Vue d’ensemble sur l’évolution des finances locales
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 7 -->
 
 Introduction Les finances publiques locales constituent un enjeu majeur dans la stratégie de maîtrise des finances publiques portée par le Gouvernement. La dépense publique locale a connu une progression quasi-constante depuis 1983, en partie du fait des transferts de compétences, justifiant pleinement l’effort de maîtrise des dépenses demandé dans le cadre renouvelé d’une contractualisation entre l’État et les collectivités territoriales. En 2018, les dépenses des administrations publiques locales (APUL) s’élèvent à 260,4 Md€2 en comptabilité nationale3 et représentent près de 20 % de la dépense publique totale.
 
@@ -160,7 +157,6 @@ Figure 3 : Part de chaque catégorie de collectivité dans le total de la dépen
 [^2]: 2 Hors transferts courants entre administrations publiques, les dépenses des APUL s’élèvent à 260,4 Md€. 3 Les dépenses et recettes des collectivités locales peuvent être exprimées selon différentes comptabilités : - La comptabilité budgétaire retrace l'exécution des dépenses budgétaires, au moment où elles sont payées et l'exécution des recettes, au moment où elles sont encaissées. - La comptabilité générale recense les opérations prises en compte au titre de l’exercice auquel elles se rattachent par leur fait générateur, indépendamment de leur date de paiement ou d’encaissement. - La comptabilité nationale permet d’agréger et d’extraire les ratios utiles à la compréhension de l’économie nationale, à l’image du PIB. Elle permet également de calculer les capacités ou besoins de financement des APU en fonction du PIB, exigence instituée par le traité de Maastricht. Ainsi, par exemple, les recettes et dépenses portant sur l’emprunt sont neutralisées. 4 Le secteur des administrations publiques (APU) comprend trois sous-secteurs : les administrations publiques centrales (APUC), les administrations publiques locales (APUL) et les administrations de sécurité sociale (ASSO).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 Source : OFGPL, Les finances des collectivités locales en 2019 A. Le dynamisme des dépenses et des recettes locales depuis les années
 
@@ -179,7 +175,6 @@ Figure 5 : Evolution des dépenses des administrations publiques par rapport au 
 Source : INSEE, Comptes nationaux - base 2014 b. La décentralisation n’explique que partiellement la hausse de la dépense locale. La hausse de la dépense publique locale ne s’explique qu’en partie par les transferts de compétences successivement réalisés vers les collectivités territoriales dans le cadre des mesures de décentralisation conduites depuis le début des années 1980. Une part significative de cette hausse ne résulte effectivement pas de la décentralisation mais se produit à champ de compétences constant5, comme l’illustre le graphique ci-dessous.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 9 -->
 
 Figure 6 : Décomposition de l’impact de la gestion locale et des mesures de décentralisation dans l’évolution des dépenses des APUL
 
@@ -194,7 +189,6 @@ fonctionnement, et notamment des dépenses de personnel. Depuis le début de la 
 [^5]: 5 Méthodologie de calcul des dépenses des APUL à champ de compétences constant : La méthode retenue pour calculer les dépenses des APUL à champ de compétences constant s’appuie sur celle développée dans le Rapport Richard de décembre 2006 « Solidarité et performance : les enjeux de la maîtrise des dépenses publiques locales », ainsi que dans le rapport Carrez-Thénault de mai 2010 « La maîtrise des dépenses locales ». Elle consiste à soustraire aux dépenses des APUL en comptabilité nationale les dépenses afférentes aux compétences décentralisées telles qu’elles sont recensées dans le rapport statistique de la direction générale des collectivités locales (DGCL) « Les collectivités locales en chiffres ». Plus précisément, sont retraitées les dépenses liées aux compétences suivantes :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 Figure 7 : Evolution des dépenses de fonctionnement et d’investissement en volume (base 100 en 1980)
 
@@ -205,7 +199,6 @@ Figure 8 : Evolution des dépenses de personnel et des dépenses de fonctionneme
 Source : INSEE, Comptes nationaux - base 2014 La progression des charges de personnel des APUL est par ailleurs nettement supérieure à celle des autres administrations publiques : entre 2003 et 2018, leur taux moyen d’augmentation annuelle s’est donc établi à + 3,5 %, contre + 1,5 % pour les APUC et 2,4 % pour les ASSO. La hausse des dépenses de personnel des collectivités territoriales s’explique notamment par le dynamisme continu jusqu’en 2015 des effectifs de la fonction publique territoriale, et ce malgré l’achèvement des transferts d’effectifs liés à l’acte II de la décentralisation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 11 -->
 
 Figure 9 : Évolution des effectifs des trois fonctions publiques depuis 2002 (hors transferts)
 
@@ -233,7 +226,6 @@ Le rapport Laurent relatif au temps de travail dans la fonction publique, remis 
 - Un meilleur suivi du temps de travail et une plus grande transparence (labellisation, bilans sociaux, etc.). L’article 47 de la loi du 6 août 2019 de transformation de la fonction publique impose une harmonisation de la durée du travail dans la fonction publique territoriale en supprimant les régimes dérogatoires à la durée légale du travail (1 607 heures), sauf sujétions particulières (travail de dimanche, de nuit…), en accord avec les propositions formulées par le rapport Laurent. L’abrogation du fondement législatif des régimes dérogatoires imposera aux collectivités concernées la redéfinition, par délibération et dans le respect du dialogue social local, de nouveaux cycles de travail. Elles disposeront pour
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 <!-- tableau id=p012-t130 pages=12 -->
 |  |
@@ -254,7 +246,6 @@ Source : INSEE, Comptes nationaux - base 2014 Entre 1983 et 2018, l’augmentati
 Figure 11 : Évolution des recettes des administrations publiques par rapport au PIB en base 100 entre 1983 et 2018 Source : INSEE, Comptes nationaux - base 2014
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 13 -->
 
 #### b. Les ressources des collectivités proviennent pour près de la moitié de transferts
 
@@ -273,7 +264,6 @@ fiscalité directe locale et la fiscalité transférée. Les prélèvements obli
 [^7]: 7 Les montants de fiscalité directe locale sont retraités des dégrèvements, pris en charge par l’État et ainsi inclus dans les transferts financiers. 8 Ce chiffre est donné en comptabilité nationale. Il s’élève à 18,2 % en comptabilité budgétaire (cf. partie 4 « Dégrèvements d’impôts locaux et compensations d’exonérations »).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 ##### Encadré thématique La fiscalité locale
 
@@ -305,7 +295,6 @@ Figure 13 : Évolution du produit des impôts directs locaux entre 2003 et 20181
 [^9]: 9 Depuis 2018, cette revalorisation, codifiée à l’article 1518 bis du code général des impôts, n’est plus instaurée par la loi de finances mais est automatiquement indexée sur le taux d’inflation harmonisée constaté. 10 Données exprimées en comptabilité générale. Périmètre : budgets principaux et annexes, y compris syndicats.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 15 -->
 
 Source : DGCL, Les collectivités locales en chiffres (2019) Les ressources fiscales transférées aux collectivités, (36 Md€, hors formation professionnelle et apprentissage) comme la taxe intérieure de consommation sur les produits énergétiques (TICPE), la taxe spéciale sur les conventions d’assurance (TSCA) et les droits de mutation à titre onéreux (DMTO), ont également un rendement élevé (cf. partie 6 « Fiscalité transférée »). Elles ont augmenté de + 2 % entre 2017 et 2018 et constituent un des vecteurs par lesquels l’État soutient les collectivités. Entre 2003 et 2018, l’augmentation des recettes totales des collectivités s’est accompagnée d’une hausse plus que proportionnelle du produit de la fiscalité directe locale et des autres impôts et taxes (+ 5 % en moyenne par an contre + 3 %). En 2003, l’ensemble des ressources fiscales des collectivités représentaient 48,3 % de leurs recettes totales hors emprunts, elles en représentaient 57,4 % en 2018.
 
@@ -320,7 +309,6 @@ Source : OFGPL, Les finances des collectivités locales en 2019
 [^11]: 11 Données exprimées en comptabilité générale. Périmètre : budgets principaux, hors syndicats.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 ### 3. La situation financière des collectivités locales, longtemps déficitaire, constitue un enjeu important pour la maîtrise des finances publiques.
 
@@ -335,7 +323,6 @@ Source : INSEE, Comptes nationaux - base 2014 Après une période d’améliorat
 décentralisation. L’endettement des collectivités a fortement augmenté depuis 1983 (+ 156 Md€). Le montant de l’encours de dette des APUL atteignant 206 Md€ fin 2018, soit près de 9 % de la dette publique française. Du fait de la « règle d’or » qui empêche les collectivités locales d’emprunter pour financer leurs dépenses de fonctionnement, cet endettement résulte entièrement des investissements locaux (qui représentent ainsi 56 % de l’investissement public total).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 17 -->
 
 Figure 17 : Évolution de l’encours de dette des APUL (1983-2018)
 
@@ -354,7 +341,6 @@ financière des collectivités s’améliore depuis 2015. La situation financiè
 [^12]: 12 La capacité d’autofinancement est définie comme la différence entre les recettes réelles de fonctionnement et les dépenses réelles de fonctionnement. 13 Données exprimées en comptabilité générale. 14 Données exprimées en comptabilité nationale. 15 Données exprimées en comptabilité générale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 (+ 0,8 % en moyenne annuelle sur la même période), qui permet l’amélioration de l’épargne brute (+ 4,2 % en moyenne annuelle sur la période 2015-2018 contre - 5,3 % en 2013 et - 7,4 % en 2014). Il est toutefois à noter que les années 2017 et 2018 sont marquées par une reprise de la dépense locale. Elle s’explique, pour 2017, par la revalorisation du point d’indice et la mise en œuvre du dispositif Parcours professionnels, carrières et rémunérations (PPCR), et pour 2017 et 2018, par la hausse des dépenses d’investissement, en cohérence avec le positionnement dans le cycle électoral.
 
@@ -386,7 +372,6 @@ soutien de l’État à hauteur de 22 %. Les dépenses d’investissement des co
 [^16]: 16 Les dépenses totales sont présentées hors remboursements. Les évolutions ne sont pas corrigées des effets de transferts de compétences. 17 Données exprimées en comptabilité générale. Périmètre : Budgets principaux, hors syndicats. 18 Périmètre : Budgets principaux, hors syndicats.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 19 -->
 
 ##### Encadré thématique L’évolution de l’investissement local en 2016, 2017 et 2018 est en grande
 
@@ -399,7 +384,6 @@ Figure 18 : Évolution de l’investissement local en années électorales et po
 Source : INSEE, Comptes nationaux - base 2014 On observe bien une baisse de l’investissement local en 2016 suivi d’une nette hausse en 2017, conformément au dynamisme lié au cycle électoral. Les disparités selon le niveau de collectivité considéré sont marquées : ainsi les dépenses d’investissement du secteur communal, très influencées par le cycle électoral, ont diminué de          - 12 % entre 2014 et 2016 contre - 2,6 % pour les régions. En 2017 et 2018, les dépenses d’investissement des collectivités ont fortement augmenté (+ 6,2 % en 2017 et + 5,2 % en 2018), après trois années consécutives de baisse. Comme cela est précisé dans le rapport annexé à la loi de programmation pour les années 2018 à 2022, cette hausse devrait se poursuivre jusqu’en 2019 puis cesser à partir de 2020, année de l’élection municipale.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 ## B. La démarche contractuelle initiée en 2017 permet d’associer les collectivités locales à la maîtrise des finances publiques.
 
@@ -416,7 +400,6 @@ En 2014, les dotations ont été réduites de 1,5 Md€ dans le cadre du pacte d
 [^19]: 19 Décisions n° 2014-707 DC, 2015-725 DC et n° 2016-744 DC
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 21 -->
 
 <!-- tableau id=p021-t134 pages=21 -->
 | Baisse de la DGF | 2014/2015 | 2015/2016 | 2016/2017 | 2014-2017 |
@@ -446,7 +429,6 @@ Les collectivités territoriales ont également bénéficié d’un renforcement
 \2. Les contrats de Cahors inscrivent la participation des collectivités territoriales au redressement des finances publiques dans une approche partenariale. Le Gouvernement a présenté en 2018 sa stratégie en matière de finances publiques pour le quinquennat. Il s’est notamment fixé comme objectif la maîtrise de la dépense de l’ensemble des administrations publiques. La contraction du ratio de la dépense publique rapportée au PIB permettra ainsi de diminuer les impôts, de baisser les déficits publics et de réduire la dette. Les collectivités territoriales participent à l’objectif de modération de la dépense publique selon des modalités déterminées par la LPFP 2018-2022. L’article 13 dispose ainsi que les dépenses réelles de fonctionnement de l’ensemble des collectivités territoriales et de leurs groupements (budgets principaux et annexes) devront progresser d’au plus + 1,2 % chaque année et que leur besoin de financement devra diminuer de - 2,6 Md€ chaque année (soit une réduction cumulée de -13 Md€ sur la période 2018-2022).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 ##### Encadré thématique L’ODEDEL, un premier outil visant à associer les collectivités au
 
@@ -463,7 +445,6 @@ a. La démarche contractuelle a fait l’objet d’une large adhésion de la par
 [^20]: 20 Pour les collectivités concernées par le dispositif ayant refusé la signature des contrats, une instruction ministérielle du 23 juillet 2018 précise que les préfets doivent leur notifier par arrêté le taux annuel d’évolution des dépenses réelles de fonctionnement, pouvant tenir compte des possibilités de modulation prévues par la loi.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 23 -->
 
 <!-- tableau id=p023-t132 pages=23 -->
 |  | Ensemble | Régions | Départements | EPCI | Communes |
@@ -497,7 +478,6 @@ l’objectif de réduction du besoin de financement n’a pas été atteint. En 
 [^21]: 21 Hors remboursements. Périmètre : Budgets principaux et budgets annexes non consolidés. 22 Périmètre : Comptes consolidés hors syndicats. Source : OFGPL, Les finances des collectivités locales en 2019. 23 Périmètre : Budgets principiaux
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 ##### Encadré thématique Le chantier de la simplification des normes
 
@@ -510,7 +490,6 @@ Si le Gouvernement a impliqué les collectivités dans la maîtrise des finances
 La séparation entre ordonnateurs et comptables publics est la pierre angulaire du système de comptabilité publique français. Elle se traduit par l’existence de deux documents comptables : le compte administratif, correspondant à un arrêté des comptes pour l’ordonnateur local, et le compte de gestion, présentant la comptabilité patrimoniale (dont les comptes de tiers recensant les redevables et les fournisseurs). Cependant, la coexistence de deux états financiers distincts nuit à la lecture et à l’analyse financière des entités locales. C’est pourquoi, en février 2017, l’Inspection générale des finances (IGF) et l’Inspection générale de l’administration (IGA) ont été missionnées pour proposer les modalités de création d’un compte financier unique (CFU) ayant pour but d’améliorer la compréhension et l’intelligibilité des données. Leur rapport propose la création d’une nouvelle maquette qui comprendrait des informations générales, des données relatives à l’exécution budgétaire, des éléments ayant trait à la situation patrimoniale et des annexes simplifiées. L'article 242 de la loi de finances pour 2019 a ouvert l'expérimentation, à partir de 2020 et pour une période de trois exercices budgétaires, du compte financier unique pour les collectivités volontaires. Ce CFU se substituera pour les collectivités retenues, durant la période de l'expérimentation, au compte administratif ainsi qu'au compte de gestion, par dérogation aux dispositions régissant ces documents. À l'issue de cette phase d'expérimentation, un bilan sera transmis par le Gouvernement au Parlement en vue d'une éventuelle généralisation du CFU.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 25 -->
 
 ## C. La réforme de la fiscalité locale, prévue dans le projet de loi de finances pour 2020, vise à rendre la fiscalité locale plus simple, plus juste et plus lisible.
 
@@ -535,7 +514,6 @@ Source : Direction du budget Cette réforme permettra à 80 % des Français, soi
 -Améliorer le pouvoir d’achat des Français ; - Octroyer une compensation à l’euro près aux collectivités ; - Garantir une sécurité durable des ressources tout en respectant l’autonomie financière des collectivités. Ainsi, la part départementale de la taxe foncière sur les propriétés bâties reviendra dorénavant aux communes. La taxe foncière sera alors intégralement affectée au bloc communal, rendant la fiscalité locale plus lisible pour le citoyen et renforçant le lien entre la collectivité et le contribuable. Pour les EPCI à fiscalité propre, la Ville de Paris et les départements, les pertes de recettes seront intégralement compensées par l’affectation d’une recette dynamique, sous la forme d’une fraction de TVA comme il en existe déjà pour les régions. Cette affectation vise à compenser la perte de ressources résultant, pour les EPCI et la Ville de Paris, de la suppression de la taxe d’habitation, et pour les départements, de l’affectation aux communes de leur part  de taxe foncière sur les propriétés bâties. Cette nouvelle architecture fiscale sera effective dès le 1er janvier 2021, afin de donner de la visibilité aux collectivités, notamment aux nouveaux exécutifs municipaux issus des élections de mars 2020.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES PLF 2020 -->
 
 ##### Encadré thématique L’expérimentation de la révision des valeurs locatives des locaux d’habitation est prévue dans le projet de loi de finances pour 2020.
 
@@ -546,7 +524,6 @@ Afin de renforcer l’équité du système fiscal, le projet de loi de finances 
 Figure 19 : Mécanisme correcteur garantissant la neutralité de la réforme de la fiscalité locale
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales VUE D’ENSEMBLE SUR L’ÉVOLUTION DES FINANCES LOCALES 27 -->
 
 Source : Direction du budget Par ailleurs, la part de TVA transférée aux départements compensera à l’euro près l’affectation de la part départementale de la taxe foncière aux communes, et celle transférée aux EPCI compensera également à l’euro près la perte de recettes résultant de la suppression de la taxe d’habitation. Les régions bénéficieront pour leur part d’une dotation budgétaire de l’État visant à compenser la perte des frais de gestion liés à la taxe d’habitation perçus par ces collectivités depuis 2014.
 
@@ -565,7 +542,6 @@ Dans sa déclaration du 25 avril 2019, le président de la République a déclar
 # Synthèse des transferts financiers de l’État aux collectivités locales
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 SYNTHÈSE DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES Transferts financiers de l'État aux collectivités territoriales 29 -->
 
 ## A. Les transferts financiers de l’État aux collectivités territoriales augmentent
 
@@ -578,7 +554,6 @@ Figure 21 : Composition des transferts financiers de l’État aux collectivité
 Source : Direction du budget
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Transferts financiers de l'État aux collectivités territoriales SYNTHÈSE DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 <!-- tableau id=p030-t129 pages=30 -->
 | Évolution PLF Mesure de PLF 2020 à PLF 2020 à LFI 2019 2020 transfert et En AE ; en M€ périmètre périmètre courant constant/ de périmètre constant courant LFI 2019 en PLF | Évolution PLF Mesure de PLF 2020 à PLF 2020 à LFI 2019 2020 transfert et En AE ; en M€ périmètre périmètre courant constant/ de périmètre constant courant LFI 2019 en PLF | Évolution PLF Mesure de PLF 2020 à PLF 2020 à LFI 2019 2020 transfert et En AE ; en M€ périmètre périmètre courant constant/ de périmètre constant courant LFI 2019 en PLF | Évolution PLF Mesure de PLF 2020 à PLF 2020 à LFI 2019 2020 transfert et En AE ; en M€ périmètre périmètre courant constant/ de périmètre constant courant LFI 2019 en PLF |
@@ -630,7 +605,6 @@ Notes de lecture :
 Tableau 9 : Transferts financiers de l’État aux collectivités territoriales dans le PLF pour 2020
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 SYNTHÈSE DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES Transferts financiers de l'État aux collectivités territoriales 31 -->
 
 Source : Direction du budget B. Après une stabilisation entre 2014 et 2017, les transferts progressent depuis 2018. La contribution au redressement des finances publiques (CRPF) mise en place entre 2014 et 2017 s’est traduite par une diminution des concours financiers de l’État aux collectivités (- 10 Md€ en exécution). Toutefois, cette baisse a été compensée par d’autres transferts. En effet, les transferts de l’État hors concours financiers exécutés de 2014 à 2018 sont demeurés très dynamiques sur la période récente. La fiscalité transférée a ainsi progressé de + 5,9 Md€ (hors formation professionnelle et apprentissage). Les contreparties de dégrèvements d’impôts locaux décidés par voie législative ont aussi fortement progressé, en raison du dynamisme de la fiscalité locale. Au total, l’ensemble des transferts financiers de l’État ont globalement été stabilisés sur la période d’application de la CRFP. Le Gouvernement a décidé de mettre fin à la baisse des concours financiers à partir de 2018. Aussi, les données d’exécution font apparaître une forte progression des transferts financiers en 2018 (+ 5,3 Md€ par rapport à 2017), qui atteignent 107,7 Md€ en AE. Cette augmentation importante est portée notamment par les contreparties des dégrèvements (+ 3,8 Md€), dont l’évolution s’explique en 2018 par la mise en œuvre de la première étape de la suppression de la taxe d’habitation.
 
@@ -645,7 +619,6 @@ Figure 22 : Comparaison des transferts financiers prévus et exécutés
 Source : DGFiP, Calculs direction du budget Entre 2014 et 2018, 11,2 Md€ ont été versés aux collectivités au-delà des montants prévus par les lois de finances initiales. Les subventions des ministères, les dégrèvements de fiscalité directe locale et la fiscalité transférée expliquent près de 70 % de l’écart entre prévision et exécution car ils sont difficilement évaluables. Pour les dégrèvements et la fiscalité transférée, les montants inscrits en LFI sont des évaluations reposant sur des prévisions d’évolutions des bases et des taux d’imposition concernés. Pour les subventions ministérielles, l’inscription au stade de l’élaboration du PLF des crédits susceptibles d’être dépensés au bénéfice des collectivités locales correspond également à une prévision de consommation des crédits. Par ailleurs, des écarts peuvent être constatés en ce qui concerne l’exécution du FCTVA par rapport au montant voté en LFI compte tenu du caractère évaluatif des montants de ce dispositif.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Transferts financiers de l'État aux collectivités territoriales SYNTHÈSE DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 <!-- tableau id=p032-t129 pages=32 -->
 | Execution En AE ; en M€ 2013 | Execution En AE ; en M€ 2013 | Exécution Exécution Exécution 2014 2015 2016 | Exécution 2017 | Exécution 2018 |
@@ -685,7 +658,6 @@ Tableau 10 : Transferts financiers exécutés entre 2013 et 2018
 Source : Direction du budget
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 SYNTHÈSE DES TRANSFERTS FINANCIERS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES Transferts financiers de l'État aux collectivités territoriales 33 -->
 
 ## C. La dynamique des transferts financiers de l’État est principalement portée
 
@@ -706,7 +678,6 @@ Source : Direction du budget
 # Concours de l’État aux collectivités locales
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 35 -->
 
 Introduction : Les concours financiers de l’État progressent de + 0,6 Md€ dans le projet de loi de finances pour 2020, principalement sous l’effet du dynamisme du FCTVA et de la TVA des régions. Les concours financiers de l’État aux collectivités locales se composent de trois ensembles :
 
@@ -732,7 +703,6 @@ Figure 24 : Répartition des concours financiers de l’État aux collectivités
 AE) Source : Direction du budget
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 ## A. Les prélèvements sur les recettes de l’État représentent 83 % des concours financiers versés aux collectivités.
 
@@ -749,7 +719,6 @@ Les PSR se définissent comme la rétrocession directe au profit des collectivit
 [^25]: 25 Décision n° 82-154 DC du 29 décembre 1982 26 Décision n° 2001-448 DC du 25 juillet 2001 relative à la LOLF
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 37 -->
 
 ##### 2. Un dispositif caractérisé par sa souplesse
 
@@ -798,14 +767,12 @@ Tableau 12 : Montant des PSR au profit des collectivités territoriales en PLF 2
 Source : PLF pour 2020
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 Mesures de périmètre dans le PLF pour 2020 : Dans le PLF pour 2020, le périmètre des PSR évolue légèrement :
 
 -Au titre de la recentralisation du RSA à la Réunion, le département voit les dotations forfaitaires et compensatrices de sa DGF minorées respectivement de - 46,3 M€ et - 100,7 M€, tandis que le fonds de mobilisation départementale pour l’insertion (FMDI) se voit minorer de - 25,1 M€ ; - Le département de Mayotte a connu une réfaction analogue de sa dotation forfaitaire en 2019 également au titre de la recentralisation du RSA. Conformément à la loi de finances pour 2019, cette minoration est provisionnelle et doit être ajustée en 2020 (- 1,5 M€) ; - Le montant de la DGF est majoré de + 476 619 € à compter de 2020, correspondant au rebasage dans la dotation de compensation des EPCI à fiscalité propre de la compensation de la suppression de la part salaires de la taxe professionnelle devant être versée à la communauté de communes de Lacq-Orthez ; - La DGF est majorée de + 1 500 000 € afin d’abonder le fonds d’aide au relogement d’urgence (FARU). Le niveau des crédits de ce fonds, qui avait été abondé une première fois en 2006 et une seconde fois en 2018 par prélèvement sur la DGF ne permettra en effet plus de faire face aux subventions qui devraient être accordées en 2020 ; - Il est créé un PSR afin de financer la dotation globale d’autonomie perçue par la Polynésie française, actuellement inscrite au programme 123 « Conditions de vie outre-mer » de la mission Outre-mer. Cette dotation vise à compenser les pertes de recettes résultant, pour cette collectivité, de l’arrêt des essais nucléaires dans le Pacifique (+ 90,6 M€) ; - Le PSR au profit de la collectivité de Guyane est transformé en une dotation budgétaire inscrite au programme 123 « Conditions de vie outre-mer » de la mission « Outre-mer » (- 27 M€).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 39 -->
 
 \2. Les PSR constituent un ensemble diversifié dont la DGF et le FCTVA sont les principales composantes. La majeure partie des PSR a pour objet de concourir aux dépenses de fonctionnement des collectivités territoriales bénéficiaires ; tel est en particulier le cas de la dotation globale de fonctionnement (DGF). Toutefois, certains PSR sont versés dans la section d’investissement des collectivités, notamment le FCTVA, la dotation régionale d’équipement scolaire (DRES) ou encore la dotation départementale d’équipement des collèges (DDEC).
 
@@ -818,7 +785,6 @@ Figure 26 : Répartition des PSR au bénéfice des collectivités locales en 202
 Source : PLF pour 2020, calculs direction du budget
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 <!-- tableau id=p040-t135 pages=40 -->
 | AE=CP ; en M€ | LFI 2011 | LFI 2012 | LFI 2013 | LFI 2014 | LFI 2015 | LFI 2016 | LFI 2017 | LFI 2018 | LFI 2019 | PLF 2020 |
@@ -854,7 +820,6 @@ Tableau 13 : Évolution des prélèvements sur recettes inscrits en LFI 2011-201
 Source : LFI pour 2011 à 2019 et PLF pour 2020
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 41 -->
 
 <!-- tableau id=p041-t146 pages=41 -->
 - **Titre** : AE=CP ; en M€ 2011 2012 2013 2014 2015 2016 2017 2018
@@ -882,7 +847,6 @@ Tableau 14 : Montant des PSR versés aux collectivités en gestion entre les exe
 Source : Direction du budget
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 \3. Conformément à l’engagement du Gouvernement, la dotation globale de fonctionnement est stabilisée et renforcée dans ses composantes péréquatrices, à hauteur de 26,9 Md€. La DGF, instituée par la loi du 3 janvier 1979, est un PSR qui a été versé aux collectivités locales pour la première fois en 1979. Cette dotation vise à compenser les charges supportées par les collectivités, à contribuer à leur fonctionnement et à corriger certaines inégalités de richesses entre les territoires. Son montant est établi chaque année par la loi de finances et sa répartition s’opère à partir des données physiques et financières des collectivités. En LFI 2019, la DGF s’est élevée à 26,948 Md€. Dans le PLF pour 2020, la DGF est stable à périmètre constant, son montant étant fixé à 26,950 Md€.
 
@@ -897,7 +861,6 @@ Source : PLF pour 2020
 - La DGF bénéficie aux départements et au bloc communal. La répartition de la DGF entre les différents niveaux de collectivités a été stable entre 2005 et 2017 : le bloc communal (communes et EPCI) recevait près de 59 % du montant total de la DGF, les départements 28 % et les régions 13 %. Malgré la stabilité des concours financiers, ces équilibres sont modifiés depuis la disparition de la DGF des régions en 2018.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 43 -->
 
 Figure 28 : Répartition de la DGF en 2017 et en 2018 et 2019 entre les différentes catégories de collectivités
 
@@ -908,7 +871,6 @@ Source : DGCL La DGF de chaque catégorie de collectivités territoriales est co
 - La CRFP n’a pas été reconduite depuis la LFI 2018. Après quatre années de baisse de la dotation globale de fonctionnement entre 2014 et 2017, le Gouvernement a souhaité rompre avec l’approche consistant à réduire unilatéralement les recettes des collectivités, sans pour autant renoncer à l’objectif d’une meilleure maîtrise des dépenses de fonctionnement locales. Conformément à l’article 13 de la LPFP 2018-2022, celles-ci devront progresser de + 1,2 % par an sur la durée du quinquennat, ce qui devrait engendrer une amélioration de leur besoin de financement de - 13 Md€ par rapport à l’évolution tendancielle d’ici 2022. La maîtrise des dépenses de fonctionnement est envisagée dans le cadre contractuel prévu à l’article 29 de la loi de programmation des finances publiques pour les années 2018 à 2022. Pour autant, il convient de consolider l’existant. C’est pourquoi les prélèvements sur fiscalité acquittés en 2017 par les communes, les EPCI (en tenant compte, le cas échéant, des évolutions de périmètre) et les régions dont la dotation forfaitaire (ou d’intercommunalité) était inférieure à la contribution au redressement des finances publiques sont reconduits depuis 2018. En effet, pour 98,5 % des collectivités, les quatre tranches de contribution au redressement des finances publiques ont été intégrées de manière durable via une baisse de leur dotation. En revanche, pour 1,5 % des collectivités, une partie de la minoration aurait pu disparaître puisque le prélèvement sur la fiscalité n’existe que tant qu’une tranche de contribution est prévue par ailleurs. La LFI 2018 a donc reconduit les prélèvements sur fiscalité opérés en 2017, sachant que les prélèvements sur fiscalité des communes au titre de la contribution au redressement des finances publiques opérés en 2016 ont déjà été reconduits en 2017. Il s’agit là d’éviter de rompre l’égalité des collectivités appartenant à chaque catégorie devant les charges publiques à partir de 2018. Chaque année, depuis 2017, 439 communes et 132 EPCI font l’objet d’un prélèvement sur leur fiscalité. Le montant total de ces prélèvements s’élève à 26,5 M€ par an pour les communes et 36 M€ par an pour les EPCI. S’agissant des régions, trois sont concernées (Corse, Guadeloupe, Guyane) pour un montant total de 4,1 M€ par an. Aucun département n’est concerné par ces prélèvements. Le PLF 2020 s’inscrit pleinement dans cette ligne de stabilité de la DGF et de reconduction des prélèvements sur fiscalité, pour des montants équivalents. Au total, les prélèvements qui seront reconduits devraient s’élever à 66,6 M€. L’existence de ces prélèvements sur la fiscalité n’est pas incompatible, pour les collectivités concernées, avec la perception d’attributions au titre de la DGF si l’évolution de leur situation le justifie, notamment en cas de forte croissance démographique. C’est également le cas pour un certain nombre d’EPCI ayant bénéficié de la mesure de « réalimentation » de leur dotation d’intercommunalité prévue à l’article 250 de la LFI pour 2019.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 - Une augmentation de la péréquation est proposée, dans des proportions comparables à celles votées en 2018 et en 2019. Les composantes péréquatrices de la DGF avaient connu une forte augmentation de 2015 à 2017 (+ 317 M€ en 2015 et en 2016 puis + 380 M€ en 2017). Cette hausse extrêmement rapide avait vocation à accompagner la réduction concomitante des composantes forfaitaires de la DGF en raison de la contribution au redressement des finances publiques (CRFP). Cette augmentation des dotations de péréquation, et notamment de celles d’entre elles qui permettent un ciblage effectif des communes les plus fragiles, avait eu pour effet, en 2017, de neutraliser les effets de la contribution pour 92 % des communes éligibles à la fraction « cible » de la dotation de solidarité rurale et pour 51 % des communes figurant parmi les 280 mieux classées au titre de la dotation de solidarité urbaine. Depuis 2018 et la fin de la CRPF, il n’est plus nécessaire d’augmenter aussi massivement la péréquation. Les lois de finances proposent ainsi une poursuite modérée, mais constante, de la progression de la péréquation afin d’assurer une répartition plus équitable de la DGF entre les collectivités. Ainsi, en 2018, la péréquation verticale a augmenté de + 210 M€, financée, pour les communes, par écrêtement des composantes forfaitaires et compensatrices de la DGF, et, pour les départements, pour moitié par redéploiement au sein de la DGF, et pour moitié par écrêtement des variables d’ajustements, composées de dotations figées de compensation fiscale. En LFI 2019, la péréquation verticale a crû de + 190 M€ à périmètre constant et de + 227 M€ en y intégrant la progression de + 30 M€ de la dotation d’intercommunalité telle qu’elle résulte de la proposition de réforme de cette dotation (cf. encadré). Cette progression a été financée intégralement par redéploiements internes au sein de la DGF.
 
@@ -931,7 +893,6 @@ Tableau 15 : Dotations de péréquation de la DGF en 2019 (LFI) et 2020 (PLF)
 Source : LFI pour 2019 et PLF pour 2020
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 45 -->
 
 Les données pour l’année 2020 sont encore indicatives. Après le vote de la loi de finances, elles seront définitivement arrêtées par le Comité des finances locales lors de sa séance du mois de février 2020, conformément aux articles L. 2334-7-1 et L. 3334-4 du CGCT. Le Comité des finances locales a en effet la possibilité de renforcer la progression de la péréquation en finançant cette majoration par des ajustements internes à la DGF. Ainsi, la plupart des montants péréqués relèvent de la péréquation verticale, c’est-à-dire de dotations de l’État, et notamment de la DGF. En 2019, la péréquation verticale représentait effectivement 67,3 % de l’ensemble des dispositifs de péréquation. Cet équilibre devrait être similaire en 2020 (cf. partie 7 « Péréquation »).
 
@@ -946,7 +907,6 @@ Créée en 1999 dans un objectif de promotion du développement du fait intercom
 -Alors que cette quote-part avait été conçue pour être favorable aux communes d’outre-mer, il apparaît aujourd’hui qu’elle conduit à attribuer aux communes des DOM un montant inférieur à celui qui résulterait de l’application du droit commun. - Les modalités de répartition de cette quote-part ne sont pas péréquatrices. Elle est en effet principalement répartie au prorata de la population des communes. Ainsi, toutes les communes des DOM, même les plus fragiles d’entre elles, bénéficient quasiment de la même DACOM par habitant. Un groupe de travail du Comité des finances locales portant sur les recettes des collectivités d’outre-mer s’est réuni au cours de l’année 2019 et a formulé des propositions qui ont largement été reprises par le Gouvernement. Il s’agit d’une première étape d’un mouvement de réalignement progressif, sur cinq ans, des montants de péréquation revenant à l’outre-mer.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 Le montant de la péréquation versée aux communes des DOM est augmenté d’une dotation de péréquation répartie en fonction de critères de ressources et de charges (potentiel financier, revenus et population). Les communes des DOM bénéficieront ainsi en 2020 d’une attribution au titre de la péréquation verticale supérieure d’environ 17 M € aux montants versés en 2019. Les attributions des communes des collectivités relevant de l’article 74 de la Constitution et de Nouvelle-Calédonie devraient, elles aussi, être en augmentation, en raison de la progression des sommes allouées à la DSR et à la DSU. Cet effort sur la péréquation se double d’une réflexion plus globale sur les modalités d’accompagnement des collectivités présentant une situation financière fragile, notamment pour améliorer les délais de paiement qui pèsent très fortement sur les acteurs économiques des territoires. Les conclusions de la mission parlementaire confiée au député Jean-René Cazeneuve et au sénateur Georges Patient, attendues avant la fin de l’année, seront prises en compte par le gouvernement pour établir le dispositif d’ensemble (péréquation et mesures d’accompagnement) sur les prochaines années
 
@@ -955,7 +915,6 @@ Le montant de la péréquation versée aux communes des DOM est augmenté d’un
 - Le PLF pour 2020 ouvre des possibilités plus larges de répartition de la DGF au sein d’un EPCI. La répartition de la DGF entre les communes fait intervenir un très grand nombre de critères de ressources et de charges. Ces critères sont nationaux, la DGF étant allouée à toutes les communes de France. Pour assurer la répartition de la DGF au 31 mars de chaque année et sa sécurité juridique, il est nécessaire qu’ils soient en nombre limité et juridiquement opposables. De fait, ces critères peuvent, dans certains cas, ne pas s’ajuster complètement aux réalités d’un territoire spécifique. Le Gouvernement propose donc la mise en place d’un mécanisme permettant aux communes, si elles sont d’accord, d’agir sur ce niveau de DGF pour leur permettre de s’accorder sur une répartition qu’elles estiment davantage en adéquation avec les caractéristiques locales, tout en prévoyant des garanties suffisantes pour chacune des communes membres d’un même EPCI. Elle répond à la volonté de laisser les territoires organiser leurs relations de manière plus libre et moins uniforme, conformément à leurs caractéristiques et à leur projet, tout en préservant des règles de majorité garantissant l’association de chaque commune à la décision. Ce dispositif vient s’ajouter au dispositif de mise en commun de la DGF prévu par la loi RCT (article L. 5211-28-2 du CGCT). Le recours à des critères locaux prendrait la forme d’une proposition de l’EPCI aux communes portant sur le quantum de DGF communale à mettre en commun ainsi que sur les critères choisis, dans un délai de deux mois suivant la mise en ligne de la DGF. L’ensemble des conseils municipaux disposerait ensuite d’un autre mois pour accepter cette proposition. À défaut d’accord explicite de chacun d’eux, la dérogation ne serait pas mise en œuvre. Si l’accord était acquis, l’organe délibérant de l’EPCI adopterait, à la majorité des deux tiers, la répartition définitive des sommes ainsi mises en commun selon les critères validés par les communes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 47 -->
 
 ##### Le schéma ci-dessous rappelle la structure de la DGF en 2019 :
 
@@ -964,7 +923,6 @@ Figure 29 : Schéma de synthèse des différentes composantes de la DGF (LFI 201
 Source : DGCL
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 \4. Principal dispositif de soutien à l’investissement local, le FCTVA représente 6 Md€ dans le PLF pour 2020. En droit fiscal, les assujettis à la taxe sur la valeur ajoutée (TVA) sont ceux qui ont la possibilité de déduire la TVA de leurs achats et qui collectent en contrepartie la TVA sur les produits qu’ils vendent. Les non-assujettis sont ceux sur lesquels pèse réellement la TVA. De manière générale, il s’agit des consommateurs et des administrations publiques, dont font partie les collectivités territoriales et leurs groupements. Au regard du droit de l’Union européenne, les collectivités territoriales qui, par principe, ne sont pas assujetties à la TVA, ne disposent pas d’un droit à déduction de cette taxe et conservent la charge de la TVA qui a grevé leurs achats, comme tout consommateur final. C’est dans ce contexte que le fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA)27 a été créé par la loi de finances pour 1978. Il a succédé au fonds d’équipement des collectivités locales (FECL)28.
 
@@ -977,7 +935,6 @@ dépenses d’équipement. Le FCTVA vise à compenser, de manière forfaitaire, 
 [^27]: 27 Aujourd’hui régi par les articles L. 1615-1 à L. 1615-13, R. 1615-1 à R. 1615-6 et D. 1615-7 du code général des collectivités territoriales (CGCT). 28 Institués en 1975, les versements du FECL prenaient la forme d’une subvention annuelle, calculée sur la base d’indicateurs de pression et de richesse fiscale. 29 Source : OFGPL, Les finances des collectivités locales en 2019. Périmètre : budgets principaux et annexes, y compris syndicats.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 49 -->
 
 Taux FCTVA 16,404 % = [(20 / (100+20)) * 100] - 0,263
 
@@ -998,7 +955,6 @@ Figure 31 : Répartition du FCTVA en 2018 par catégorie de collectivités et au
 Source : Direction du budget, sur la base de données de la DGFiP (compte de tiers n° 465112)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 b. Le FCTVA est le principal dispositif de soutien de l’État à l’investissement local. Le FCTVA a été évalué à 5 649 M€ en LFI 2019. Dans le PLF pour 2020, le FCTVA est évalué à 6 Md€ (+ 351 M€ de plus par rapport à la LFI 2019), soit environ 67 % des concours d’investissement versés par l’État aux collectivités territoriales. En 2018, l’État a financé 22 % de l’investissement public local, hors subventions, soit 8,4 Md€. Le FCTVA représente la plus grosse part de cette contribution.
 
@@ -1032,7 +988,6 @@ Le principe de l’automatisation du dispositif de FCTVA a été introduit par l
 - L’évolution de l’investissement des collectivités territoriales est le premier déterminant de la hausse du FCTVA. Les fluctuations observées dans les dépenses d’investissement sont en partie liées au cycle électoral communal qui produit une baisse de l’investissement local l’année du scrutin municipal, et l’année suivante. En parallèle, le cycle implique une hausse de l’investissement local lors des années pré-électorales. L’année 2009, marquée par le doublement du montant de FCTVA versé, fait figure d’exception. Pour lutter contre la crise économique, les administrations publiques locales ont effectivement lancé d’importants programmes d’investissements, qui ont été soutenus par l’État via le FCTVA. La réduction des montants de FCTVA en 2015 et en 2016 s’explique donc par le ralentissement de l’investissement à partir de 2014 (année d’élections municipales) et de 2015 (scrutins départementaux et régionaux). Cet effet a pu être renforcé par les incertitudes liées à la refonte de la carte de l’intercommunalité à la suite de la loi NOTRe du 7 août 2015, et se prolonger sur les années 2016 et 2017. Le PLF pour 2020 évalue la hausse du FCTVA à + 351 M€ par rapport à la LFI pour 2019, en lien avec la reprise de l’investissement local depuis 2017 (+ 5,9 % en 2017 et + 8,6 % en 2018), après trois années consécutives de baisse. Cette hausse devrait se poursuivre en 2019, avant une baisse en 2020, année électorale, avec un impact décalé sur le FCTVA, compte tenu des régimes de versement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 51 -->
 
 Figure 32 : Évolution des dépenses d’équipement par catégorie de collectivités et prévision (base 100 en 2002)30
 
@@ -1043,7 +998,6 @@ Source : Direction du budget, sur la base de données de la DGFiP
 [^30]: 30 Les dépenses d’équipement du graphique correspondent aux dépenses d’équipement direct, hors remboursement d’emprunt et à l’exclusion des subventions d’équipement versées. En effet, ces dernières ne sont en principe pas éligibles au FCTVA, en raison du principe de patrimonialité qui gouverne ce fonds (pour être éligible au FCTVA, la dépense réalisée doit en principe avoir pour conséquence d’augmenter le patrimoine de la collectivité qui en est l’auteur).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 ## B. La mission « Relations avec les collectivités territoriales » comporte les dotations de l’État à destination des collectivités locales.
 
@@ -1084,7 +1038,6 @@ Tableau 17 : Crédits de la mission RCT dans le PLF pour 2020, à périmètre co
 Source : LFI pour 2019 et PLF pour 2020
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 53 -->
 
 ### 2. Le PLF pour 2020 renforce le soutien de l’État à l’investissement local et aux territoires fragilisés.
 
@@ -1095,7 +1048,6 @@ b. Les dotations bénéficiant aux territoires fragilisés sont renforcées dans
 c. Plusieurs mesures de périmètre affectent la mission RCT. Le périmètre de la mission RCT évolue pour intégrer au sein du programme P119 (DGD concours particuliers domaine public fluvial), le versement de la compensation financière résultant du transfert du domaine public fluvial « Eure et Andelle » à la communauté d’agglomération Seine-Europe (+ 40 571 €). Par ailleurs, les crédits alloués à la construction et au maintien des applications structurantes de la direction générale des collectivités locales (DGCL) inscrits sur le programme 122 (DGCL investissements) sont transférés vers les programme P216 « Conduite et pilotage des politiques de l’intérieur » (- 2 227 000 €). Enfin, les crédits de l’ajustement du droit à compensation financière résultant de la prise en charge par la Nouvelle-Calédonie de la police et sécurité de la circulation maritime et de sauvegarde de la vie humaine en mer sont transférés du programme P205 « Affaires maritimes » au programme P122 (dotations outre-mer) pour + 35 208 €.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 \3. Les crédits de la mission bénéficient pour moitié au bloc communal. Les dotations comprises dans la mission RCT se répartissent comme suit entre les différentes catégories de collectivités :
 
@@ -1110,7 +1062,6 @@ Le programme 119 de la mission RCT retrace les crédits budgétaires versés par
 -La dotation globale de fonctionnement des provinces de Nouvelle-Calédonie (83 M€ en PLF 2020) ; - La dotation globale de compensation versée à la Nouvelle-Calédonie au titre des services et établissements publics transférés (54 M€ en PLF 2020) ; - La dotation globale de compensation de la Polynésie française au titre des services et établissements publics transférés (1 M€ en PLF 2020) ; - La dotation globale de compensation versée à Saint-Martin (4 M€ en PLF 2020) ; - Le fonds d’urgence pour Saint-Martin (50 M€ en PLF 2020 en AE).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 <!-- tableau id=p056-t153 pages=56 -->
 | En AE ; M€ ; périmètre courant | LFI 2011 | LFI 2012 | LFI 2013 | LFI 2014 | LFI 2015 | LFI 2016 | LFI 2017 | LFI 2018 | LFI 2019 | PLF 2020 |
@@ -1151,7 +1102,6 @@ Tableau 18 : Crédits de la mission « Relations avec les collectivités territo
 Source : LFI de 2011 à 2019 et PLF pour 2020
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES 57 -->
 
 <!-- tableau id=p057-t133 pages=57 -->
 | En AE ; M€ | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 |  | 2018 |
@@ -1196,7 +1146,6 @@ Tableau 19 : Évolution des crédits consommés de la mission « Relations avec 
 Source : Données d’exécution de la DGFiP
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Transferts financiers de l'État aux collectivités territoriales CONCOURS DE L’ÉTAT AUX COLLECTIVITÉS LOCALES PLF 2020 -->
 
 ## C. Les régions bénéficient du dynamisme de la ressource de TVA transférée
 
@@ -1221,14 +1170,12 @@ Source : Direction du budget
 # Dégrèvements d’impôts locaux et compensations d’exonérations
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 61 -->
 
 ##### Informations liminaires Distinction entre compensations d’exonérations et dégrèvements
 
 Les dégrèvements et les admissions en non-valeur sont des prises en charge par l'État de tout ou partie de la contribution due par les contribuables aux collectivités locales. Cette opération se déroule entre l’État et les contribuables au moment de l’établissement des avis d’imposition ou du recouvrement. Elle n’implique aucunement les collectivités : l’État prend intégralement à sa charge via le programme 201 « Remboursements et dégrèvements d’impôts locaux » le coût des dégrèvements et le montant des impayés et verse le produit correspondant aux collectivités. Le dégrèvement peut avoir pour origine une décision législative (en faveur d’une catégorie de contribuables ou d’un type de biens immeubles) ou constituer une mesure de correction technique de l’impôt. Il intervient après le calcul de l’impôt, et conduit à réduire en tout ou partie le montant dû par le contribuable inscrit au rôle. Les sommes équivalentes aux dégrèvements et admissions en non-valeur (contribuables non solvables, contribuables disparus, etc.) sont donc incluses dans les produits de taxes votés par les collectivités lors de l’établissement de leur budget. L’État verse aux collectivités l’intégralité du produit émis en application des taux votés. Il finance donc de fait la différence, résultant des dégrèvements et admissions en non-valeur, entre le produit émis par les collectivités et le produit qu’il perçoit effectivement. Les compensations d’exonérations sont des allocations annuelles versées par l'État aux collectivités locales pour compenser les pertes de recettes fiscales résultant des exonérations et allègements de bases décidés par voie législative. Les exonérations peuvent être décidées soit par l’État, soit par les collectivités locales (communes, EPCI, départements et régions). À la différence des dégrèvements, elles exonèrent son bénéficiaire de l’impôt concerné en n’inscrivant pas au rôle le montant équivalent à l’allègement consenti. Lorsque les exonérations ou abattements sont soumis à délibération des collectivités, ils ne sont pas compensés par l’État mais sont à la charge des collectivités concernées. À l’inverse, lorsque les exonérations s’imposent aux collectivités, l’État les compense en fonction de règles de calcul propres à chaque compensation et définies par la loi. Ainsi, le mécanisme de compensation dépend de décisions nationales : chaque collectivité ne dispose plus d’un pouvoir direct sur l’évolution de cette recette dans son budget. Cette recette a donc perdu toute nature fiscale pour la collectivité (en particulier, les variations de taux décidées par les collectivités ne sont plus prises en charge par l'État), mais son montant reste lié au montant des ressources fiscales que percevait la collectivité avant l'exonération. À la différence des dégrèvements, les compensations d’exonérations sont retracées de façon comptable en prélèvements sur recettes. Enfin, le point XI de l’article 33 de la loi de finances pour 2017 prévoit la remise, chaque année, au Parlement et au comité des finances locales d’un rapport sur le coût pour les collectivités territoriales des mesures d'exonération d'impôts directs locaux. Ainsi, le rapport transmis en octobre 2017 présente pour chaque niveau de collectivités locales, l’ensemble des allocations compensatrices versées à leur profit au titre de l’année 2016. Il recense, pour chaque taxe et pour chaque dispositif d’exonération, le montant exonéré au titre de 2016 et le montant de l’allocation compensatrice correspondante avant et après minoration.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 <!-- tableau id=p062-t158 pages=62 -->
 - **Titre** : Règles Contribuables Collectivités État
@@ -1252,7 +1199,6 @@ Tableau 21 : Principes fondamentaux des dégrèvements et compensations d’exon
 Source : Direction du budget
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 63 -->
 
 A. L’État est le premier contribuable local. En PLF 2020, l’État assume 25,64 Md€ au titre des dégrèvements et compensations d’exonérations, ce qui représente 18,2 % des recettes globales de fiscalité locale en 2018 (soit 140,84 Md€31). Ils se décomposent de la façon suivante :
 
@@ -1289,7 +1235,6 @@ Cette forte hausse des dégrèvements en 2020 correspond à la troisième année
 [^31]: 31 Recettes de fiscalité directe et indirecte de l’ensemble des collectivités et leurs groupements à fiscalité propre. Source : OFGPL, Les finances des collectivités locales en 2019. 32 Dotation unifiée des compensations spécifiques à la taxe professionnelle (DUCS-TP), et dotation pour transferts de compensations d'exonérations de fiscalité directe locale des départements et des régions (Dot ²).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 ##### Le mécanisme du dégrèvement permet d’assurer de manière transitoire aux
 
@@ -1300,7 +1245,6 @@ Cette forte hausse des dégrèvements en 2020 correspond à la troisième année
 Comme annoncée par le président de la République, la suppression de la taxe d’habitation est réalisée par étapes. Dans un premier temps, l’article 5 de la LFI pour 2018 a instauré un nouveau dégrèvement permettant, de manière progressive sur trois années, aux 80 % des foyers les plus modestes, d'être dispensés du paiement de la taxe d’habitation au titre de leur résidence principale d'ici 2020. Ce nouveau dégrèvement concerne les foyers dont les ressources n'excèdent pas 27 000 € de revenu fiscal de référence (RFR) pour une part, majorées de 8 000 € pour les deux demi parts suivantes, soit 43 000 € pour un couple, puis 6 000 € par demi-part supplémentaire. Pour les foyers dont les ressources se situent entre ces limites et celles de 28 000 € pour une part, majorées de 8 500 € pour les deux demi parts suivantes, soit 45 000 € pour un couple, puis 6 000 € par demi part supplémentaire, le droit à dégrèvement est dégressif afin de limiter les effets de seuil. En 2018, la cotisation de taxe d’habitation restant à la charge de ces foyers, après application éventuelle du plafonnement existant, a été abattue de 30 %. Elle a ensuite été abattue de 65 % en 2019. Pour l'année 2018, le montant de ce dégrèvement a été estimé à 3,2 Md€. Il est de 6,6 Md€ en 2019 puis devrait s’élever à 10,1 Md€ en 2020. De façon à préserver l’autonomie financière des collectivités locales, l’État prendra en charge le coût des dégrèvements sur la base des taux et des abattements en vigueur pour les impositions de 2017. Par conséquent, à compter de 2018, la perte de recettes pour les collectivités locales est prise en charge par l’État via le programme 201 « Remboursements et dégrèvements d’impôts locaux ». En 2018 et 2019, les éventuelles hausses de taux ou diminutions d’abattements ont été supportées par les contribuables. En 2020, la taxe d’habitation étant totalement supprimée pour 80 % de ménages, le produit supplémentaire issu de la hausse des taux entre 2017 et 2020 sera mis à la charge des collectivités. Par ailleurs, l’impact budgétaire de cette mesure pour l’État (10,1 Md€ de dégrèvement à l’horizon 2020) a été intégré à la trajectoire des finances publiques figurant dans la loi de programmation des finances publiques pour les années 2018 à 2022. Dans un second temps, la taxe d’habitation, ne pouvant durablement être acquittée par seulement 20 % des contribuables, sera intégralement supprimée. Cette suppression se fera par étapes de 2021 à 2023 (cf. partie 1 « Vue d’ensemble sur l’évolution des finances locales »).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 65 -->
 
 \2. Les allocations compensatrices permettent aux collectivités de bénéficier d’une couverture par l’État de leurs pertes de recettes résultant de mesures d’exonération fiscale. Les compensations d’exonérations évoluent peu en 2020 par rapport à 2019. À l’inverse des dégrèvements qui évoluent en fonction de l’augmentation des bases exonérées et des mesures nouvelles d’allégement de fiscalité locale, les compensations d’exonérations de fiscalité locale ne varient, en principe, que marginalement en fonction des taux de fiscalité locale car la plupart des compensations sont calculées sur la base de taux figés. En effet, les exonérations de fiscalité locale peuvent être décidées soit par l’État, soit par les collectivités elles-mêmes. Aucune exigence constitutionnelle n’impose, par principe, une compensation des exonérations de fiscalité locale. Pour autant, la pratique a permis de dégager une doctrine budgétaire en matière de compensation des exonérations de fiscalité locale : lorsque les exonérations ou abattements résultent d’une délibération des collectivités, ils ne sont pas compensés par l’État mais sont à la charge des collectivités concernées. À l’inverse, lorsque les exonérations s’imposent aux collectivités, l’État peut faire le choix de les compenser. Lorsqu’il est décidé de compenser une exonération, le mécanisme de compensation est défini par la loi selon des modalités propres à chaque dispositif. Dans la majorité des cas, le calcul de la compensation prend en compte l’évolution des bases fiscales d’une collectivité, en excluant toutefois la dynamique de taux, dont l’évolution demeure à la main de la collectivité. Une exonération poursuit en général des buts liés à une politique nationale (logement, solidarité…) ; si l’État s’engage sur une compensation vis-à-vis des collectivités pour leur préserver un montant de ressources proche de celui perçu avant l’exonération, il ne peut en revanche pas assumer la politique de taux des collectivités. La plupart des compensations d’exonérations sont ainsi calculées en prenant en compte l’évolution des bases de fiscalité multipliées par un taux historique constaté au moment de la mise en place de l’exonération. Dans le cadre de la réforme de la taxe professionnelle, certaines compensations historiques d’exonérations de taxe professionnelle ont été figées : la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) regroupe ainsi la fraction qui revenait aux communes et à leurs groupements à fiscalité propre des anciens PSR de compensation de la taxe professionnelle hors réduction pour création d’établissement (355,9 M€ en LFI 2011) et de compensation de la diminution de la fraction des recettes des titulaires de bénéfices non commerciaux (171,5 M€ en LFI 2011). Cette dotation a été supprimée par la loi de finances pour 2018.
 
@@ -1311,7 +1255,6 @@ Par ailleurs, la dotation pour transferts de compensations d’exonérations de 
 [^33]: 33 Source : OFGPL, Les allégements de fiscalité directe locale et leurs compensations, avril 2018.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 (+ 5,7 point) et 25,5 % pour les EPCI (+ 5,1 point). Le montant total des dégrèvements et compensations d’exonérations assumés par l’État représente au total 24 % des produits émis sur les quatre taxes directes revenant aux collectivités (94,3 Md€34). La part de la fiscalité directe locale prise en charge par l’État augmente donc fortement en 2018 du fait du dynamisme important de la fiscalité locale et de l’inflation importante des dégrèvements au titre de la taxe d’habitation.
 
@@ -1332,7 +1275,6 @@ Source : Données d’exécution (DGFiP), calculs direction du budget Le tableau
 [^34]: 34 Produits émis par les collectivités sur les 4 principaux impôts directs locaux : TH, TF (TFPB et TFPNB), CFE et CVAE. Source : États 1913 et 1389 de la DGFiP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 67 -->
 
 <!-- tableau id=p067-t133 pages=67 -->
 | En M€ | 2009 | 2010 | 2011 | Dégrèvements et Exonérations › 2012 2013 | Dégrèvements et Exonérations › 2014 | 2015 | 2016 | 2017 | 2018 |
@@ -1370,7 +1312,6 @@ Source : Données d’exécution (DGFiP), calculs direction du budget Avant la r
 [^35]: 35 La répartition a été réalisée au prorata des produits hors taxes annexes ou prévisions de produits, sauf en matière de ventilation des dégrèvements d’impôts économiques locaux en 2010 et 2011 pour lesquels la quote-part afférente à la taxe professionnelle et à la cotisation foncière des entreprises a été ventilée en fonction des produits de taxe professionnelle émis en 2009. Il s’agit des dégrèvements hors admissions en non-valeur et des restitutions d’excédents de CVAE.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 ## B. Les variables d’ajustement sont un instrument permettant le respect de la norme de dépense.
 
@@ -1379,7 +1320,6 @@ Source : Données d’exécution (DGFiP), calculs direction du budget Avant la r
 -L’ensemble des prélèvements sur recettes de l’État au profit des collectivités, à l’exception du FCTVA et des dotations de compensation de la réforme de la taxe professionnelle ; - Les crédits budgétaires de la mission « Relations avec les collectivités territoriales » ; - Et les crédits de la dotation de décentralisation de la formation professionnelle inscrite sur la mission « Travail et emploi ». Depuis la loi du 29 décembre 2014 de programmation des finances publiques pour 2014-2019, c’est désormais l’intégralité des concours financiers de l’État aux collectivités qui est incluse dans l’objectif de dépenses totales de l’État (ODETE). Afin de rendre les évolutions des concours financiers aux collectivités territoriales plus compatibles avec les objectifs de maîtrise des dépenses publiques, ceux-ci ont fait l’objet de mesures de maîtrise dès la LFI 2008 qui a prévu la mise en place d’un nouveau « contrat de stabilité » qui réduisait à l’inflation la progression de l’ensemble des concours de l’État. Il prévoyait ainsi que l’évolution des dotations dont les taux de croissance étaient supérieurs à l’inflation était compensée par la baisse corrélative de certaines dotations, dites « variables d’ajustement », dont le montant était ajusté en conséquence. Dans le prolongement de cette logique, conformément aux conclusions du premier rapport du conseil d'orientation des finances publiques, la LFI 2009 a étendu le nombre de ces variables de manière à répartir plus équitablement la charge entre elles. Depuis, dès l’élaboration du projet de loi de finances, les évolutions tendancielles des prélèvements sur recettes au profit des collectivités ou des dotations budgétaires correspondant à la trajectoire constituent un montant à gager au sein des concours financiers, donc au sein des variables d’ajustement. C’est un article de la loi de finances qui définit chaque année le montant cible des variables d’ajustement, de telle sorte que le taux de minoration est égal à ce montant cible rapporté au montant des variables inscrit dans la loi de finances de l’année précédente. Les variables d’ajustement à verser l’année suivante (l’année d’exécution de la loi de finances) doivent en conséquence être minorées d’un montant correspondant aux gages permettant de respecter la norme de dépense des concours financiers. Jusqu’à 2016, les variables d’ajustement étaient constituées d’une partie des compensations d’exonérations de fiscalité locale, la part de la dotation pour transferts de compensation d’exonérations de fiscalité directe locale (« dot² ») qui correspondait à d’anciennes compensations d’exonérations antérieures à la réforme de la taxe professionnelle déjà ajustables, et à la totalité de la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP). En 2017 et 2019, l’assiette des variables a été élargie aux dotations figées issues de la réforme de la taxe professionnelle pour neutraliser la dynamique importante d’un certain nombre de dotations et prélèvements sur recettes en progression au sein l’enveloppe des concours financiers (cf. supra).
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 69 -->
 
 ##### Encadré thématique Le périmètre des variables d’ajustement en 2019
 
@@ -1396,7 +1336,6 @@ Source : Données d’exécution (DGFiP), calculs direction du budget Avant la r
 -Compensations de TH des personnes de condition modeste ; - Compensations de TFPNB des parts communales et intercommunales des terres agricoles ; - Compensations de TFPB, de TFPNB, de CFE et de CVAE liées aux activités exercées dans les zones franches globales d’activités dans les DOM ; - Compensations des dispositifs d’allègement de CVAE en Corse (abattement de la part communale & intercommunale et investissements des PME) ; - Compensation des pertes de recettes pour les collectivités locales consécutives à la suppression de l’impôt sur les spectacles afférents aux réunions sportives, à compter du 1er janvier 2015 ; - Compensation de l'abattement à la base voté par les conseils départementaux dans les zones de revitalisation rurale, de la réduction des seuils des fractions de valeurs taxables des fonds de commerce et  de l'exonération des cessions de fonds de commerce, de clientèles des professions libérales et d’offices en matière de droit d'enregistrement ; - Compensation de l’exonération de la base minimum de CFE au profit des entreprises réalisant un chiffre d’affaires inférieur ou égal à 5 000 € par an.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 <!-- tableau id=p070-t130 pages=70 -->
 |  |
@@ -1420,14 +1359,12 @@ Source : Données d’exécution (DGFiP), calculs direction du budget Avant la r
 [^36]: 36 La DUCSTP a été supprimée dans la LFI pour 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 71 -->
 
 \3. Le taux de compensation des allocations compensatrices soumises à minoration au sein des variables d’ajustement est maintenu au niveau de 2017. Depuis le 1er janvier 2018, les compensations d’exonérations de fiscalité locale soumises à minoration (62 M€ en PLF 2020) ont vu leur taux de compensation figé au niveau de celui l’année 2017. Ces compensations ne se voient donc plus appliquer le taux de minoration voté en LFI 2018 et suivantes. Néanmoins, les taux de minoration votés de 2009 à 2017 restent applicables à ces allocations compensatrices.
 
 Par conséquent, les variables d’ajustement soumises à minoration (et concernées par l’application du taux annuel issu des LFI 2018 et suivantes) sont constituées de la dotation pour transferts de compensation d’exonérations de fiscalité directe locale (DTCE, dite « dot² »), de la dotation unique des compensations spécifiques à la taxe professionnelle (DUCSTP) et des dotations figées issues de la réforme de la taxe professionnelle (FDPTP et DCRTP). Au sein du PSR de compensation d’exonérations de fiscalité locale (items n° 1 à n° 27 dans le tableau ci-après), qui agrège l’ensemble des compensations d’exonérations, seules 8 compensations (suivies d’un « * » dans le tableau) sur 27 étaient précédemment minorées. Il est à noter que l’abattement de 30 % de taxe foncière sur les propriétés bâties dans les quartiers prioritaires de la politique de la ville (item n° 2 dans le tableau) a été figé par la LFI pour 2016 à son taux de compensation de 2014. Par conséquent, les allocations compensatrices anciennement minorées et désormais figées représentent 62 M€ en PLF 2020. Ce montant est à comparer au montant total du PSR de compensation d’exonérations de fiscalité locale : 2 370 M€. On peut donc constater qu’en termes de montant, les allocations compensatrices les plus importantes, en particulier la compensation de l’exonération de taxe d’habitation pour les personnes de condition modeste (1,9 Md€), ne sont pas minorées : ces exonérations sont donc intégralement compensées (2 Md€).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 <!-- tableau id=p072-t129 pages=72 -->
 | En M€ › Taxes foncières sur les propriétés bâties (TFPB) | En M€ › 1 Personnes de conditions modestes (ECF) ** Abattement 30 % dans les quartiers prioritaires politique de la ville - Baux à réhabilitation (minoré depuis 2016) ** 2 Abattement 30 % dans les quartiers prioritaires politique de la ville - Logements (figée au taux de compensation de 2014) ** 3 Abattement travaux antisismiques DOM 4 Exonérations Zones Franches Urbaines (ZFU) ** 5 Exonérations dans les zones franches globales d'activité (DOM) 6 Exonérations : logements à caractère social ** 7 Exonérations : Quartiers prioritaires politique de la ville (commerces) **** 8 Exonérations : Bassin urbain à dynamiser Total TFPB dont variables d'ajustement figées au taux de compensation de 2017 | En M€ › Personnes de conditions modestes (ECF) ** › Exonérations Zones Franches Urbaines (ZFU) ** | Exécution Prévision PLF 2015 2016 2017 2018 2019 2020 › 87 63 26 47 105 66 0 0 0 2 1,2 0,2 8 8 8 34 37 14 6 3 | Exécution Prévision PLF 2015 2016 2017 2018 2019 2020 | Exécution Prévision PLF 2015 2016 2017 2018 2019 2020 | Exécution Prévision PLF 2015 2016 2017 2018 2019 2020 › 26 29 29 › 67 69 70 › 0,2 0,2 0,2 › 0,1 0,1 0,1 | Exécution Prévision PLF 2015 2016 2017 2018 2019 2020 › 26 29 29 › 67 69 70 › 0,2 0,2 0,2 › 0,1 0,1 0,1 | Exécution Prévision PLF 2015 2016 2017 2018 2019 2020 › 26 29 29 › 67 69 70 › 0,2 0,2 0,2 › 0,1 0,1 0,1 |
@@ -1486,7 +1423,6 @@ Source : Direction du budget
 [^2]: 2 729 2 313 6 054 5 977 6 111 6 162 Variables d'ajustement minorées 559 441 2 955 3 920 3 756 3 729 dont allocations compensatrices 194 131 54 0 0 0 dont dotations de compensation 365 309 2 901 3 920 3 756 3 729 Source : Données d’exécution (DGFiP) pour 2015-2018 ; données prévisionnelles pour 2019 et PLF 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 73 -->
 
 ## C. Annexes
 
@@ -1536,7 +1472,6 @@ Tableau 28 : Description des compensations d’exonérations et des dotations de
 Source : Direction du budget
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
@@ -1612,7 +1547,6 @@ Tableau 29 : Description des compensations d’exonérations et des dotations de
 Source : Direction du budget
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 75 -->
 
 Modes d'évolution Références juridiques Modalités de calcul de la compensation Collectivités bénéficiaires
 
@@ -1660,7 +1594,6 @@ compensations et dotations)
 Source : Direction du budget
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 ### 2. Description des dégrèvements
 
@@ -1685,7 +1618,6 @@ Tableau 31 : Description des dégrèvements (TP/CET)
 Source : Direction du budget
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS 77 -->
 
 DEGREVEMENTS
 
@@ -1707,7 +1639,6 @@ Tableau 32 : Description des dégrèvements (TF)
 Source : Direction du budget
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Transferts financiers de l'État aux collectivités territoriales DÉGRÈVEMENTS D’IMPÔTS LOCAUX ET COMPENSATIONS D’EXONÉRATIONS PLF 2020 -->
 
 <!-- tableau id=p078-t129 pages=78 -->
 |  |  |
@@ -1738,14 +1669,12 @@ Source : Direction du budget
 # Subventions des ministères
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 81 -->
 
 ##### Informations liminaires Les subventions des ministères aux collectivités
 
 Depuis l’entrée en vigueur de la loi organique relative aux lois de finances (LOLF) en 2006, les subventions des différents départements ministériels aux collectivités territoriales sont récapitulées par mission et programme et retracées, dans les projets annuels de performances (PAP) et les rapports annuels de performances (RAP), sous les crédits de la catégorie 63 (transferts aux collectivités territoriales). Le périmètre des subventions diverses des ministères aux collectivités territoriales, telles qu’elles sont détaillées ci-après, diffère légèrement de celui des crédits de catégorie 63. Les crédits ouverts au profit des établissements publics locaux d’enseignement (EPLE) de la mission « Enseignement scolaire » relèvent comptablement de la catégorie 63 mais ne sont pas présentés ici. En effet, ces crédits ne peuvent être considérés comme faisant partie des transferts financiers de l’État en faveur des collectivités locales, ces établissements n’étant pas assimilables à des collectivités territoriales mais à des établissements publics locaux. Cette distinction s’applique également aux EPLEFPA (formation professionnelle agricole) dont les crédits sont portés par le programme 143 « Enseignement technique agricole ». À l’inverse, la contribution de l’État à l’Office national des forêts (ONF) au titre de la mise en œuvre du régime forestier des collectivités territoriales est réintégrée au sein du programme 149 « Forêt », ainsi que la contribution de l’État en faveur du financement d’actions relatives au sport dont le montant est, par convention, intégré au sein du programme 219 « Sport » de la mission « Sport, jeunesse et vie associative ». Enfin, les crédits de la mission « Relations avec les collectivités territoriales », ainsi que les dégrèvements d’impôts locaux (programme 201 de la mission « Remboursements et dégrèvements »), ne sont pas retracés dans cette section. Bien qu’il s’agisse de crédits de la catégorie 63, ils font l’objet de fiches de présentation spécifiques dans ce document. De même, les crédits du programme 787 du compte d’affectation spéciale « Financement national de développement et de modernisation de l’apprentissage » qui figurent dans le tableau des transferts financiers de l’État aux collectivités territoriales ne sont pas retracés dans cette partie. Enfin, le produit des amendes de police de la circulation et du stationnement n’est également pas recensé dans cette partie, mais apparaît en partie 2 de ce document, dans la synthèse des transferts à destination des collectivités territoriales.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 ## A. Bien que difficilement prévisibles, les subventions des ministères aux
 
@@ -1758,7 +1687,6 @@ Figure 39 : Évolution de la répartition entre missions des subventions des min
 Source : Direction du budget
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 83 -->
 
 Toutefois, l’évolution de ces dernières années fait apparaître une hausse des subventions accordées par les ministères aux collectivités. Ceux-ci ont plus que doublé entre 2013 et 2018, passant de 1,7  Md€ à 3,1 Md€.
 
@@ -1769,7 +1697,6 @@ Les crédits inscrits dans le PLF pour 2020 au titre de la catégorie 63 s’él
 -4,3 Md€ en CP, soit une augmentation de 20,4 % par rapport au montant prévu par la LFI pour 2019. Cette augmentation s’explique principalement par la montée en charge du plan d’investissement dans les compétences (PIC), qui contribue aux subventions à hauteur de 1 323,6 M€ en AE et 945,5 M€ en CP.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 ## B. Dix missions concentrent l’essentiel des subventions des ministères aux collectivités.
 
@@ -1780,7 +1707,6 @@ Figure 40 : Répartition des principales missions contribuant au versement de su
 CP exécutés) Source : Direction du budget
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 85 -->
 
 <!-- tableau id=p085-t177 pages=85 -->
 - **Titre** : 1. La mission « Travail et emploi » PLF 2020 : 1,4 Md€ en AE et  1,1 Md€ en CP destinés aux collectivités territoriales.
@@ -1807,7 +1733,6 @@ Le programme 102 contribue au financement des contrats aidés dans le secteur no
 -34,9 M€ en AE et 34,6 M€ en CP pour le financement des CPER dont 14 M€ en AE et en CP pour la gestion prévisionnelle des effectifs (GPEC).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 <!-- tableau id=p086-t176 pages=86 -->
 - **Titre** : 2. La mission « Enseignement scolaire » PLF 2020 : 137,6 M€ en AE et en CP destinés aux collectivités territoriales.
@@ -1842,12 +1767,10 @@ Les crédits relevant du programme 214 versés aux collectivités sont principal
 Les crédits relevant du programme 230 versés aux collectivités demeurent principalement constitués des aides du fonds de soutien au développement des activités périscolaires (FSDAP) et tiennent compte de la possibilité offerte par le décret n° 2017-1108 du 27 juin 2017 relatif aux dérogations à l'organisation de la semaine scolaire dans les écoles maternelles et élémentaires publiques, d’adopter une organisation de la semaine scolaire sur quatre jours, qui devrait concerner 85 % des élèves à la rentrée 2019. Depuis la loi de finances pour 2015 qui a pérennisé le fonds de soutien au développement des activités périscolaires, les aides sont versées aux communes et écoles privées sous contrat qui mettent en œuvre les nouveaux rythmes et qui inscrivent les activités périscolaires qu’elles organisent dans le cadre d’un projet éducatif territorial (PEdT). L’aide forfaitaire pour les communes est calculée en fonction du nombre d’élèves éligibles dans les écoles publiques ou privées sous contrat avec la grille suivante (issue des dispositions des décrets et de l’arrêté publiés au Journal officiel du 18 août 2015) :
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 87 -->
 
 -50 € par élève ; - 40 € de majoration par élève pour les communes des départements d’outre-mer et pour les communes éligibles à la dotation de solidarité urbaine et de cohésion sociale « cible » ou à la dotation de solidarité rurale « cible ». L’Agence de services et de paiement (ASP) est chargée d’assurer les versements aux communes pour le compte de l’État. En 2018, 183,4 M€ d’AE et de CP ont été versés au titre du FSDAP aux collectivités territoriales à partir de ce programme. En LFI 2019, 66,4 M€ ont été ouverts à ce titre compte-tenu du nombre important de communes ayant choisi de revenir à une organisation de la semaine scolaire sur quatre jours (80 % des élèves concernés par cette organisation à la rentrée 2018). En PLF 2020, il est prévu d’ouvrir 57,1 M€ d’AE et de CP à ce titre.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 <!-- tableau id=p088-t175 pages=88 -->
 - **Titre** : 3. La mission « Outre-mer » PLF 2020 : 546,5 M€ d’AE et 424,8 M€ de CP destinés aux collectivités territoriales.
@@ -1870,7 +1793,6 @@ conformément aux dispositions de la loi EROM. Restent toutefois exclus, dans le
 spécifiques des personnes en situation de handicap et l’approche intégrée de l’égalité femmes-hommes.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 89 -->
 
 3 M€ d’AE et de CP ont été versés en 2018 aux collectivités au titre des dispositifs de l’action n° 03 « Continuité territoriale ». 2,9 M€ en AE et CP sont prévus pour 2020, au bénéfice de la desserte aérienne des îles Wallis et Futuna. Sur l’action n° 04 « Sanitaire, social, culture, jeunesse et sports », 14 M€ en AE et 13,6 M€ en CP ont été versés en 2018 à la Polynésie française, dont 12 M€ au titre de l’engagement de l’État en faveur du soutien du Régime de Solidarité de la Polynésie française (RSPF). Pour 2020, 5,7 M€ en AE et CP sont inscrits sur les dispositifs concourant aux politiques en faveur du sanitaire, du social, de la culture de la jeunesse et des sports. L’action n° 06 « Collectivités territoriales » regroupe plusieurs dotations versées aux collectivités locales d’outre-mer, qui ont perçu à ce titre, en 2018, 310,5 M€ d’AE et 254,7 M€ de CP. Une partie de ces crédits (150,7 M€ en AE et  149,3 M€ en CP) a été mobilisée au bénéfice des collectivités locales de la Polynésie française, au titre de l’aide à la reconversion de l’économie polynésienne. Jusqu’en 2010, cette aide prenait la forme d’une dotation globale de développement économique (DGDE) qui a été réformée à compter de 2011 et remplacée par trois instruments : une dotation globale d’autonomie, destinée à abonder la section de fonctionnement du budget de la Polynésie française, une dotation territoriale pour l’investissement aux communes et une part de crédits à contractualiser entre l’État et la Polynésie française destinée à financer des projets prioritaires d’investissement. Par ailleurs, conformément au protocole d'accord du 8 décembre 2017 relatif au plan de remboursement des dettes RSA et RSO, une dotation exceptionnelle de 44,2 M€ a été attribuée à la collectivité territoriale de Guyane. Pour 2020, 187,6 M€ d’AE et 160,2 M€ de CP sont prévus au titre de l’action n° 6, confirmant, notamment, la poursuite des dotations de construction et d’équipement scolaires de Guyane (15 M€ en AE et 11,6 M€ en CP) et la poursuite de l'accompagnement de la collectivité territoriale de Guyane, compétente dans la construction des collèges et lycées (50 M€ en AE et 24,4 M€ en CP), initiés en PLF 2018 dans le cadre du plan d’urgence mis en place après les graves troubles sociaux du printemps 2017. En outre, la dotation globale d’autonomie de la Polynésie française est transformée en un prélèvement sur recettes et ne sera plus imputée sur le programme 123. 0,2 M€ en AE et 0,1 M€ en CP ont été versés en 2018 au titre de l’action n° 07 « Insertion économique et coopération régionales ». Ces crédits visent à favoriser l’intégration et l’insertion économique des départements et collectivités d’outre-mer dans leur environnement régional en incitant les collectivités à développer les échanges commerciaux, culturels, éducatifs et à coopérer sur ces enjeux communs avec leurs voisins. En PLF 2020, 0,9 M€ sont prévus en AE et CP. Depuis 2010, l'action n° 08 « Fonds exceptionnel d’investissement » (FEI) contribue au financement de projets structurants d’investissement portés par les collectivités territoriales. En 2020, le ministère des outre-mer maintient un effort majeur au bénéfice du fonds exceptionnel d’investissement, créé par la loi n° 2009-594 du 27 mai 2009 pour le développement économique des outre-mer, en reconduisant l’enveloppe prévue à 110 M€ en AE et 65 M€ en CP. Cet abondement a été rendu possible en 2019 par le rebasage sur le P123 d’une partie des ressources nouvelles dégagées par les réformes de la TVA NPR et de l’IR. Le FEI permet de moderniser les équipements structurants des collectivités d’outre-mer en matière d’environnement et d’autonomie énergétique. Il permet aussi de financer des équipements de proximité, dans les domaines scolaire, sanitaire et culturel notamment. En 2020, les opérations en matière d’eau et d’assainissement continueront d’être priorisées. De plus, ces crédits contribueront à l’effort significatif que la mission outre-mer réalisera en faveur des constructions scolaires du premier degré à Mayotte et des constructions scolaires à Saint-Martin. En 2018, 39,4 M€ d’AE et 29,2 M€ de CP ont été versés aux collectivités territoriales au titre du FEI. Depuis 2010, les crédits destinés à la bonification par l’État des prêts servis par l’Agence française de développement (AFD) à l’outre-mer sont inscrits sur l’action n° 09 « Appui à l’accès aux financements bancaires » conformément à la décision du conseil interministériel de l’Outre-mer. 24,3 M€ en AE et 25,6 M€ en CP ont ainsi été prévus pour 2020 à ce titre. Depuis le 1er janvier 2017, la bonification des prêts aux collectivités territoriales est modulée entre :
 
@@ -1879,7 +1801,6 @@ spécifiques des personnes en situation de handicap et l’approche intégrée d
 enveloppe complétée par une ligne d'assistance à maîtrise d'ouvrage constitue l'« équivalent fonds vert », réservé en 2017 aux PTOM du Pacifique, puis accessible depuis 2018 à l'ensemble des outre-mer. En 2018, 25,3 M€ d’AE et 12,3 M€ de CP ont été versés aux collectivités territoriales.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 <!-- tableau id=p090-t175 pages=90 -->
 - **Titre** : 4. La mission « Cohésion des territoires » PLF 2020 : 359,4 M€ en AE et 387,8 M€ en CP destinés aux collectivités.
@@ -1907,7 +1828,6 @@ a. Programme 112 « Impulsion et coordination de la politique d´aménagement du
 [^37]: 37 Le FNADT est financé par les crédits budgétaires du programme 112. Créé par la loi du 4 février 1995, il a vocation à soutenir, en investissement comme en fonctionnement, les actions qui appuient les choix stratégiques de la politique d’aménagement du territoire et intervient en complément des fonds publics et privés mobilisés pour ces opérations. Il comporte deux sections : l’une générale pour des projets d’envergure issus de programmes nationaux d’État (inscrits au sein des contrats de projets État-régions ou arrêtés par le comité interministériel pour l’aménagement et le développement du territoire) ou des demandes locales adressées par le préfet de région au Commissariat général à l’égalité des territoires (CGET) ; l’autre, locale, gérée de manière déconcentrée par les préfets, finançant certaines opérations des CPER et des opérations spécifiques des collectivités.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 91 -->
 
 -Pour 94,8 M€ en AE et 93,3 M€ en CP, les actions initiées dans le cadre des contrats de projets 2007-2014 et des contrats de plan 2015-2020 ;
 
@@ -1924,7 +1844,6 @@ Le programme 147 « Politique de la ville » est chargé d’assurer l’égalit
 -33 % en Outre-mer (conformément à la dérogation prévue par la loi de programmation) ; - 29 % en Île-de-France : les contrats de ville ayant été signés en 2015, il s’agit majoritairement (plus de 60 %) de communes isolées (avant leur rattachement à la métropole du Grand Paris à compter du 1er janvier 2016) ; - 38 % de communes rattachées à des communautés de communes n’ayant pas fait le choix de se saisir de la compétence « politique de la ville ». Les contrats pilotés à l’échelle communale associent néanmoins l’EPCI auquel ces communes appartiennent. En 2018, 125,3 M€ en AE et 125,4 M€ en CP ont été versés aux collectivités territoriales à ce titre. Ces montants sont évalués à 145,9 M€ en AE et CP dans le PLF 2020.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 #### d. Programme 162 « Interventions territoriales de l'État » - PITE
 
@@ -1937,7 +1856,6 @@ Le ministère de l’Intérieur a été chargé de la gestion de ce programme co
 vulnérables » En 2018, 56,7 M€ en AE et en CP ont été versés aux collectivités territoriales dans le cadre du programme 177. La politique d’hébergement et d’accès au logement des personnes sans abri ou mal logées, soutenue par le programme 177 a pour finalité de permettre l’accès au logement tout en garantissant une réponse aux situations d’urgence qui soit la plus adaptée aux besoins. Cette politique s’inscrit dans un contexte où la demande de mise à l’abri exprimée demeure très élevée. Le Gouvernement affiche l’ambition de sortir de l’urgence et de la réponse purement quantitative en faisant du « logement d’abord » et de l’accompagnement des personnes vers un logement stable et décent les axes directeurs de sa politique à destination des personnes sans abri ou mal logées. Les crédits 2018 sont consacrés au financement du logement adapté. En 2020, la part allouée aux collectivités au titre des dépenses d’intervention du programme 177 restera au même niveau qu’en 2018 et en 2019 (56,7 M€).
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 93 -->
 
 <!-- tableau id=p093-t190 pages=93 -->
 - **Titre** : 5. La mission « Financement des aides aux collectivités pour l'électrification rurale » PLF 2020 : 359,7 M€ en AE et en CP destinés aux collectivités.
@@ -1964,12 +1882,10 @@ Le programme « Electrification rurale » concentre les crédits de la mission �
 d'électricité par des énergies renouvelables ou de production de proximité dans les zones non interconnectées » L’objectif premier de ce programme est le cofinancement d’unités de production décentralisées d’électricité notamment dans les départements et régions d’outre-mer. Ce programme permet de favoriser la production d’électricité via les énergies renouvelables, en évitant des extensions trop coûteuses du réseau de distribution.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 Il offre la possibilité d’encourager diverses autres actions dont l’opportunité fait l’objet d’un examen au cas par cas : installation de production d’électricité à partir d’énergies renouvelables au bénéfice de sites isolés hors outre-mer ; actions de maîtrise de l’énergie permettant de différer, voire d’éviter, une solution classique d’extension ou de renforcement des réseaux. L’ensemble des crédits du programme 794 est transféré aux collectivités locales. En 2018, le programme a versé 1 M€ en CP aux collectivités territoriales. Des retraits d’engagements ont été réalisés, aboutissant à un montant d’exécution en AE de - 0,2 M€. Au titre du PLF 2020, le montant prévisionnel des crédits est de 4,8 M€ en AE et en CP, soit une dotation stable par rapport à la LFI 2019.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 95 -->
 
 <!-- tableau id=p095-t175 pages=95 -->
 - **Titre** : 6. La mission « Culture » PLF 2020 : 315,0 M€ en AE et  300,1 M€ en CP destinés aux collectivités territoriales.
@@ -2001,12 +1917,10 @@ Diverses subventions sont versées par l’État aux collectivités territoriale
 L’État verse des subventions aux écoles supérieures d’art et aux établissements d’enseignement spécialisés des collectivités territoriales placés sous le contrôle pédagogique du ministère de la Culture, ainsi que des subventions destinées au soutien des actions de formation et d’insertion professionnelle et de la politique culturelle territoriale.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 En 2019, 62,7 M€ d’AE et 60,9 M€ de CP ont été versés aux collectivités territoriales à partir de ce programme. En PLF 2020, il est prévu d’ouvrir 62,5 M€ d’AE et  60,9 M€ en CP à ce titre.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 97 -->
 
 ### 7. La mission « Solidarité, insertion et égalité des chances » PLF 2020 : 337,0 M€ en AE et en CP destinés aux collectivités.
 
@@ -2034,14 +1948,12 @@ En 2018, sur les 195,2 M€ d’AE et les 195,4 M€ de CP ayant bénéficié au
 -Les expérimentations œuvrant pour des pratiques innovantes ; - Les crédits d’aide alimentaire ; - Les actions relatives à la qualification en travail social ; - La protection juridique des majeurs ; - La protection et l’accompagnement des enfants, des jeunes et des familles vulnérables ; - L’aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine (ARFS). Les crédits transférés aux collectivités correspondant à la participation de l’État au financement du fonds d’appui aux politiques d’insertion (FAPI) pour 48,5 M€, aux contributions de l’État aux dispositifs de prise en charge des mineurs non accompagnés (MNA) pour 145 M€ ; de façon annexe, des crédits sont dévolus au financement local des points d’accueil et d’écoute jeune, à la mise en place de référents de parcours (0,1 M€), à l’aide alimentaire (0,2 M€), ou au dispositif de protection juridique des majeurs (0,9 M€). Le projet de loi de finances pour l’année 2020 prévoit un renforcement des transferts au profit des collectivités territoriales, pour un montant total de 337 M€ en AE et en CP, principalement au titre de la contractualisation avec les départements dans le cadre de la stratégie de lutte contre la pauvreté et de contribution au titre des mineurs non accompagnés.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 #### b. Autres programmes
 
 Pour le programme 137 « Egalité entre les femmes et les hommes », 126 500 € en AE et CP ont été destinés aux actions de promotion de la culture de l’égalité ainsi que 137 120 € en AE et en CP dédiés à la politique de prévention et de lutte contre les violences sexistes. Pour le programme 157 « Handicap et dépendance », 0,02 M€ de crédits portant sur des dépenses support ont été transférés aux collectivités.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 99 -->
 
 <!-- tableau id=p099-t176 pages=99 -->
 - **Titre** : 8. La mission « Agriculture, alimentation, forêt et affaires rurales » PLF 2020 : 155,4 M€ en AE et 156,4 M€ en CP destinés aux collectivités.
@@ -2065,7 +1977,6 @@ Quatre programmes concentrent les crédits de la mission « Agriculture, aliment
 forêt, de la pêche et de l'aquaculture » En 2018, sur les 149,4 M€ d’AE et les 147 M€ de CP ayant bénéficié aux collectivités territoriales, 146,7 M€ d’AE et 144,5 M€ de CP relevaient du programme 149. Dans le PLF 2020,  sur les 155,4 M€ d’AE et les 156,4 M€ de CP bénéficiant aux collectivités territoriales, 153,6 M€ d’AE et 154,6 M€ de CP relèvent du programme 149, dont 140,4 M€ correspondant à la contribution de l’État à l’ONF au titre de la mise en œuvre du régime forestier des collectivités territoriales. Les forêts publiques, appartenant à l’État et aux collectivités territoriales, représentent environ 25 % de la surface totale métropolitaine et près de 40 % de la récolte de bois. Ces forêts, qui relèvent d’un régime spécial de gestion – le régime forestier – concernent plus de 4,6 millions d’hectares et sont gérées par l’Office national des forêts (ONF), établissement public à caractère industriel et commercial. Comme évoqué plus haut, le montant des subventions aux collectivités territoriales du programme 149 est majoré, par rapport aux données comptables disponibles, par la prise en compte de la contribution de l’État à l’ONF au titre de la mise en œuvre du régime forestier des collectivités territoriales. Cette contribution, dite « versement compensateur », établie à 140,4 M€ par an dans le contrat d'objectifs et de moyens signé par l'ONF avec l'État pour la période 2016 à 2020 s’élèvera à 140,4 M€ en 2020. Conformément à l’article L. 121-3 du code forestier, elle correspond à la différence entre le coût pour l’établissement (frais de personnel notamment) de la mise en œuvre du régime forestier dans les forêts communales et les frais de garderie versés par les communes forestières, composés d’une contribution proportionnelle à l’ensemble des produits forestiers hors taxe de l’année précédente et d’une contribution forfaitaire de 2 € par hectare.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 #### b. Autres programmes
 
@@ -2074,7 +1985,6 @@ Sur les autres programmes de la mission, les montants alloués aux collectivité
 -0,5 M€ d’AE et de CP à partir du programme 215 ; - 1,3 M€ d’AE et de CP à partir du programme 206.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 101 -->
 
 <!-- tableau id=p101-t176 pages=101 -->
 - **Titre** : 9. La mission « Sécurités » PLF 2020 : 121,5 M€ en AE et 130,9 M€ en CP destinés aux collectivités.
@@ -2103,7 +2013,6 @@ En 2018, sur les 124,1 M€ d’AE et les 121 M€ de CP ayant bénéficié aux 
 En 2018, le programme a versé 85,6 M€ en AE et 86 M€ en CP aux collectivités territoriales. Le programme 161 « Sécurité civile » porte, au sein de la mission « Sécurités », l’ensemble des politiques du ministère de l’Intérieur consacrées à la protection des populations et à la gestion de crises. Il concourt à la politique interministérielle de sécurité civile dans les conditions fixées par la loi du 13 août 2004 relative à la modernisation de la sécurité civile qui prévoit que « l’État est garant de la cohérence de la sécurité civile au plan national ; il en définit la doctrine et coordonne ses moyens ». Il est mis en œuvre par la direction générale de la sécurité civile et de la gestion des crises (DGSCGC). À cette fin, la DGSCGC coordonne les actions interservices ou interministérielles et définit la doctrine nationale en matière de sécurité civile. Elle organise, prépare et met en œuvre les moyens nationaux d’intervention de la sécurité civile, notamment en situation de crise. Elle conduit la politique internationale française de sécurité civile. Elle est pleinement engagée dans la lutte contre le terrorisme. Transferts du programme 161 aux collectivités :
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 -304 797 € en AE et en CP ont été consacrés à diverses actions de prévention des feux de forêt ; - 85 578 015 € en AE et en CP ont été consacrés à la participation de l’État au budget spécial de la Ville de Paris – Brigade de sapeurs-pompiers ;
 
@@ -2122,7 +2031,6 @@ En 2018, 28 M€ d’AE et 28 M€ de CP ont été versés aux collectivités te
 En 2018, les collectivités ont reçu 0,6 M€ d’AE et de CP au titre du programme 207. Le programme 207 « Sécurité et éducation routières » vise à lutter contre l’insécurité routière afin de réduire le nombre de personnes tuées et blessées sur les routes de France. Il retrace les actions et les moyens mis en œuvre par le ministère de l’Intérieur en matière de sécurité routière (observation et analyse des causes de l’insécurité routière, communication, actions locales et éducation routière). Le programme 207 est un outil privilégié à la disposition des pouvoirs publics pour mener à bien une politique de pédagogie à destination de tous les usagers de la route. En matière de sécurité routière, l’action locale est portée dans chaque département par le préfet, dans le cadre d’un plan départemental d’actions de sécurité routière (PDASR). Certaines de ces actions sont menées en partenariat avec des collectivités territoriales. Les crédits concernés relèvent alors du titre 6. En 2020, le PLF ne prévoit aucune variation du montant des crédits destinés à financer les PDASR. Dès lors, le montant des AE et CP prévus dans le PLF 2020 se stabilise au montant des AE et CP prévus dans la LFI 2019, c’est-à-dire 650 000 € en AE et CP.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 103 -->
 
 <!-- tableau id=p103-t175 pages=103 -->
 - **Titre** : 10. La mission « Écologie, développement et mobilité durables » PLF 2020 : 132,6 M€ en AE et 174,7 M€ en CP destinés aux collectivités territoriales.
@@ -2146,7 +2054,6 @@ Les programmes ci-après concentrent les crédits de la mission « Écologie, d�
 Le programme 113 a pour objectif de soutenir les politiques appréhendant de façon transversale l’ensemble des questions liées à la préservation et à la valorisation des paysages, des espaces naturels terrestres et marins et la biodiversité avec comme finalité un aménagement concerté et la protection des espaces, des sites et des paysages dans le cadre d’un développement équilibré et durable des territoires. En 2018, le programme 113 a versé aux collectivités territoriales 25,23 M€ en AE et 25,10 M€ en CP, hors fonds de concours. En incluant ces derniers, l’exécution a été de 26,72 M€ en AE et 26,25 M€ en CP. La LFI 2019 prévoit quant à elle des transferts à hauteur de 29,95 M€ en AE et 29,12 M€ en CP. Les crédits sont destinés, d’une part, à financer des opérations en matière de protection et de gestion des sites et des paysages (1,43 M€ en AE et 1,27 M€ en CP) et, d’autre part, des actions de gestion des milieux et de la biodiversité (28,52 M€ en AE et 27,85 M€ en CP). Ces dernières intègrent notamment une enveloppe de 17,03 M€ en AE et 17,12 M€ en CP destinée au fonctionnement et à l’investissement des 53 parcs naturels régionaux et la gestion des 167 réserves naturelles nationales. Par ailleurs, dans le cadre de l’exécution des directives européennes « habitats-faune-flore » et « oiseaux », des crédits, à hauteur de 6,49 M€ en AE et 6,61 M€ en CP, sont destinés au financement de la politique Natura 2000 notamment au travers des aides allouées aux 1 776 sites Natura 2000 existants.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 En PLF 2020, les montants qui doivent être ouverts sous forme de transferts aux collectivités territoriales s’élèvent à 26,53 M€ en AE et 26,49 M€ CP.
 
@@ -2163,7 +2070,6 @@ Les principaux transferts versés par le programme 181 aux collectivités locale
 En 2018, les transferts aux collectivités territoriales se sont élevés à 62,3 M€ d’AE et 77,2 M€ de CP. Le plus important poste de dépenses en matière de transferts aux collectivités territoriales concerne les dépenses relatives aux volets routiers des contrats de plan État-régions routier pour un montant de 48 M€ de CP. Il s’agit ici de financer des opérations sur le réseau routier dont la maîtrise d’ouvrage a été transférée aux départements. En complément, les collectivités territoriales ont bénéficié de 6,4 M€ de CP au titre de la maintenance et de la régénération du réseau routier national. 19,75 M€ de CP transférés en 2018 concernaient les dépenses relatives aux infrastructures de transports collectifs et ferroviaires, dont 14,1M€ au titre des transports collectifs d’Ile-de-France. 1,9 M€ de CP ont été transférés aux collectivités territoriales au titre des dépenses d’infrastructures portuaires et fluviales majoritairement au titre du service annexe des voies navigables-Canal Exutoire du Grand port maritime de Dunkerque (1 M€). Le solde concerne majoritairement des financements relatifs à la ligne d’aménagement du territoire desservant la Guyane et aux enquêtes-ménages-déplacements. Les 4,7 M€ de CP qui avaient été transférés à la région Grand Est en 2017 au titre du montant annuel du droit à compensation financière dû en application de l'article L. 2121-8 du code des transports et induit par la mise en service de la seconde phase de la ligne à grande vitesse Est européenne au 3 juillet 2016, ont été transférés en base vers le programme 11938 dans le cadre de la LFI 2018. Pour 2020, les prévisions de versements aux collectivités par le programme 203 dépendent de la programmation détaillée qui doit être établie d’ici la fin de l’année à la suite du dialogue de gestion 2019 avec les services déconcentrés. En outre, une part importante des crédits transférés aux collectivités provient des fonds de concours versés par l’Agence de financement des infrastructures de transport de France (AFITF) sur le programme 203 dans le cadre des financements des projets d’infrastructures. Or, le budget 2020 de l’AFITF ne sera voté qu’en fin d’année 2019. Il n’est donc possible de donner que de simples ordres de grandeur pour les transferts aux collectivités territoriales de 2020. 38 Programme 119 « concours financiers aux collectivités territoriales et à leurs groupements ».
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 105 -->
 
 Au regard des dépenses exécutées en 2018 et des prévisions de fonds de concours attendues, les prévisions de transferts aux collectivités territoriales en 2020 sont évaluées à environ 121,5 M€ de CP, dont principalement :
 
@@ -2178,7 +2084,6 @@ En 2018, le programme a versé aux collectivités territoriales 4,3 M€ en AE e
 f. Programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables » Ce programme sert de support à la mise en œuvre des politiques publiques des ministères de la transition écologique et solidaire (MTES) et de la cohésion des territoires (MCT). À ce titre, il a à sa charge le financement des activités « soutien » nécessaires aux services pour l'exercice de leurs missions. En 2018, les transferts aux collectivités territoriales se sont élevés à 0,2M€ en AE et 0,2 M€ en CP. Ces crédits ont concerné l’accompagnement des réformes des filières « application du droit des sols » (ADS) et « assistance technique de l’État pour des raisons de solidarité et d’aménagement du territoire » (ATESAT). Cette dépense, qui fait l’objet chaque année d’une mesure de fongibilité asymétrique mise en œuvre en gestion, permet de compenser l’écart de taux des cotisations de pension entre la fonction publique territoriale et la fonction publique d’État, pour les agents de l’État détachés dans les collectivités locales. Ce dispositif a été institué afin de favoriser la mobilité des agents concernés. Pour 2020, les dépenses sont estimées à 0,5 M€ en AE et en CP au titre de l’accompagnement des réformes des filières ADS / ATESAT.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 \11. Les autres missions PLF 2020 : 447,6 M€ en AE et 838 M€ en CP destinés aux collectivités. D’autres missions accordent, de manière plus limitée, des crédits aux collectivités territoriales. Celles, parmi elles, qui versent les subventions les plus importantes sont décrites ci-après.
 
@@ -2195,7 +2100,6 @@ Le programme 785 « Exploitation des services nationaux de transport conventionn
 En 2018, le programme 216 « Conduite et pilotage des politiques de l’intérieur » a versé aux collectivités territoriales 21,9 M€ en AE et 29,6 M€ en CP.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 107 -->
 
 Ces crédits exécutés par le fonds interministériel de prévention de la délinquance (FIPD) ont financé principalement :
 
@@ -2220,7 +2124,6 @@ L’exécution 2018 porte principalement sur l'action 21 (soutien aux actions en
 Le recensement de la population donne lieu chaque année à des dépenses d’intervention à destination des communes. Il s’agit de la « dotation forfaitaire de recensement » (DFR) versée aux communes concernées par le recensement. Elle s’établit en 2020 à 20,6 M€ en AE et en CP. Elle est régie par un décret en Conseil d’État et est établie en tenant compte du volume de la collecte de chaque commune. Les collectivités locales, qui sont les employeurs des agents recenseurs, fixent librement leur rémunération. Le calcul de la dotation forfaitaire est fondé sur des critères simples et objectifs, garantissant l’égalité de traitement des communes dans sa répartition, qui tiennent compte de la population, du nombre de logements, du mode de collecte (exhaustive ou par sondage) et du taux national de réponse par internet.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES PLF 2020 -->
 
 ##### Programme 343 – Plan France Très Haut Débit
 
@@ -2241,7 +2144,6 @@ La mission « Immigration, asile et intégration » est composée des programmes
 La mission « Action extérieure de l’État » ne verse qu’occasionnellement des crédits à des collectivités territoriales. Les crédits du programme 105 « Action de la France en Europe et dans le monde » peuvent être mobilisés dans le cadre de demandes de subventions en provenance de collectivités en soutien de projets ponctuels en lien avec la thématique du programme. Dans le cadre du PLF 2020, il est prévu que 2 M€ soient fléchés pour le CIRC, via la métropole de Lyon.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales SUBVENTIONS DES MINISTÈRES 109 -->
 
 <!-- tableau id=p109-t129 pages=109 -->
 | En milliers d'euros Mission Données › Crédits ouverts Action extérieure de l'État Crédits consommés › Crédits ouverts Administration générale et territoriale de l'État Crédits consommés | 2013 AE CP › 1 747 1 747 952 973 | 2014 AE CP › 21 817 21 817 19 052 19 052 | 2015 AE CP › 0 0 14 19 › 31 226 31 226 15 877 15 514 | 2016 AE CP › 1 276 1 276 15 768 16 043 | 2017 AE CP › 0 0 5 469 136 › 35 352 35 352 44 665 36 301 | 2018 AE CP › 0 0 9 342 › 1 935 1 935 22 953 30 493 | 2019 AE CP › 0 1 000 › 42 986 42 986 | 2020 AE CP › 0 2 000 › 35 981 35 981 |
@@ -2292,7 +2194,6 @@ Source : Jaunes budgétaires « Transferts financiers de l’État aux collectiv
 # Fiscalité transférée
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 111 -->
 
 ## A. La fiscalité transférée est liée à la fois aux transferts de compétences et aux réformes de la fiscalité locale.
 
@@ -2309,7 +2210,6 @@ a. La compensation des transferts de compétences est une obligation constitutio
 transférées. En cas de transfert de compétences, l’État est tenu de consulter une instance de concertation émanant du comité des finances locales : la commission consultative sur l'évaluation des charges (CCEC). Celle-ci est présidée par un représentant élu des collectivités territoriales et réunit paritairement des représentants de l'État et des collectivités territoriales (article L. 1211-4-1 du CGCT). Cette commission est consultée sur les modalités d'évaluation et le montant du droit à compensation attribué aux collectivités concernées pour chaque transfert de compétence entre l’État et les collectivités territoriales. Si la consultation de la CCEC est obligatoire, son avis ne s’impose toutefois pas à l’État. De 2005 à 2018, la CCEC, a examiné 329 projets d’arrêtés constatant les montants des droits à compensation versés au titre des diverses mesures de transfert s’inscrivant dans le cadre de l’acte II de la décentralisation. Après consultation et avis de la CCEC, conformément à l’article L. 1614-3 du CGCT, un arrêté conjoint du ministre de l'Intérieur et du ministre de l’Action et des Comptes publics détermine le montant du droit à compensation attribué à chacune des collectivités concernées par le transfert. Dans l’attente, un montant provisoire est versé, puis il fait l’objet d’une régularisation une fois le montant définitif du droit à compensation connu.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2020 -->
 
 ##### Encadré thématique La fiscalité transférée, le ratio d’autonomie financière et la notion de
 
@@ -2339,7 +2239,6 @@ Source : Direction du budget Chaque année, le Gouvernement remet au Parlement u
 [^39]: 39 Source : Rapport du Gouvernement pris en application de l’article 5 de la loi organique n° 2004-758 du 29 juillet 2004 et relatif à l’autonomie financière des collectivités territoriales, 2005.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 113 -->
 
 <!-- tableau id=p113-t190 pages=113 -->
 | Ratio constaté | Communes et EPCI* | Départements | Régions |
@@ -2384,7 +2283,6 @@ Source : OFGPL, Les finances des collectivités locales en 2019
 [^40]: 40 Source : OFGPL, Les finances des collectivités locales en 2019, annexe 13. 41 La loi du 2 mars 1982 a initié l’acte I de la décentralisation. Chaque catégorie de collectivité territoriale s’est vu reconnaître une mission prioritaire mais non exclusive :
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2020 -->
 
 - Le transfert du RMI et du RSA, hors fonds de mobilisation départementale pour l’insertion (FMDI). Cette part fait l’objet d’une mesure de périmètre de - 405 M€ entre la LFI 2019 et le PLF 2020 afin de tenir compte de la recentralisation du RSA à La Réunion.
 
@@ -2399,7 +2297,6 @@ Le PLF pour 2020 prévoit la recentralisation du revenu de solidarité active (R
 [^43]: 43 Initialement considérée comme une « extension de compétence » au sens de l’article 72-2 de la Constitution, la généralisation du RSA a été qualifiée par le Conseil constitutionnel, dans sa décision n° 2011-142/145 QPC du 30 juin 2011 (cons. 20), de « transfert de compétence » au sens des mêmes dispositions. 44 Pour Saint-Pierre-et-Miquelon, l’entrée en vigueur du RSA socle majoré s’analyse comme une création de compétence dans la mesure où l’API n’existait pas dans cette collectivité avant le 1er janvier 2011.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 115 -->
 
 <!-- tableau id=p115-t130 pages=115 -->
 |  |
@@ -2426,7 +2323,6 @@ Le PLF pour 2020 prévoit la recentralisation du revenu de solidarité active (R
 [^45]: 45 Ces deux mesures résultent des dispositions suivantes : l’article 53 de la loi de finances n° 2004-1484 pour 2005 (services départementaux d’incendie et de secours) et l’article 11-II de la loi n° 2006-1771 de finances rectificative pour 2006 (bataillon de marins pompiers). 46 Article 39 de la loi n° 2011-1977 du 28 décembre 2011 de finances pour 2012. 47 Article 41 de la loi n° 2013-1278 du 29 décembre 2013 de finances pour 2014.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2020 -->
 
 <!-- tableau id=p116-t141 pages=116 -->
 | Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA | Encadré thématique Les transferts de fractions de tarifs de TICPE et de TSCA |
@@ -2441,7 +2337,6 @@ Le PLF pour 2020 prévoit la recentralisation du revenu de solidarité active (R
 - Le transfert par l’Etat d’une fraction de TVA aux régions leur a permis de bénéficier d’une ressource fiscale fortement dynamique (4,4 Md€ en PLF 2020). L’article 147 de la LFI pour 2017 a affecté, à compter du 1er janvier 2018, une fraction du produit net de la taxe sur la valeur ajoutée aux régions, au Département de Mayotte et aux collectivités territoriales de Corse, de Martinique et de Guyane. Cette nouvelle recette étant versée en substitution de la DGF perçue par les collectivités du bloc régional et de la DGD perçue par la collectivité territoriale de Corse, elle figure parmi les concours financiers de l’État aux collectivités (cf. partie 3 « Concours de l’État aux collectivités locales »), bien qu’elle ait le caractère d’une ressource fiscale transférée. Les régions bénéficient ainsi du dynamisme, particulièrement important, de cette recette fiscale. En 2020, la fraction de TVA transférée devrait ainsi progresser de + 128 M€ par rapport à la LFI 2019, faisant apparaître un gain de 404 M€ par rapport à la DGF perçue en 2017.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 117 -->
 
 \2. La fiscalité transférée compense également les pertes de ressources résultant de la réforme de la fiscalité directe de 2010. La suppression de la taxe professionnelle par la LFI pour 2010 s’est accompagnée de nouveaux transferts de fiscalité au profit des collectivités territoriales pour compenser leur manque à gagner. Ces transferts s’élèvent dans le PLF pour 2020 à 7 943 M€. - La réforme de la taxe professionnelle s’est traduite pour l’État par un transfert aux départements et au bloc communal d’une partie des frais de gestion des impôts directs locaux correspondant à la baisse de 8 % à 3 %. En cumulé, le transfert de ces frais de gestion représente un montant de 16,5 Md€ entre 2012 et 2018 en exécution, bénéficiant d’une dynamique moyenne de + 3,4 % par an. Par ailleurs, à compter du 1er janvier 2011, les frais de dégrèvement et de non-valeurs prélevés par l’État sur la fiscalité directe locale sont fixés à 2,0 %, au lieu de 3,60 %, et les frais d’assiette et de recouvrement ont été abaissés de 4,4 % à 1 %.
 
@@ -2458,12 +2353,10 @@ L’article 31 de la loi de finances n° 96-1181 pour 1997 a créé un compte sp
 [^48]: 48 Arrêté du 28 avril 2015 pris pour l'application en 2015 de l'article L. 1614-4 du code général des collectivités territoriales, JORF du 14 mai 2015.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2020 -->
 
 \3. Les régions ainsi qu’Île-de-France Mobilités disposent d’une faculté de majoration des tarifs de TICPE. L’article 94 de la loi de finances pour 2010 a accordé aux conseils régionaux, à compter de 2011, une faculté de majoration supplémentaire des tarifs de TICPE applicables dans chaque région, dans la limite d’un plafond maximal (0,73 € par hectolitre pour les supercarburants sans plomb et 1,35 € par hectolitre pour le gazole). Les recettes issues de cette majoration doivent être exclusivement affectées au financement d’une infrastructure de transport durable, ferroviaire ou fluvial, mentionnée aux articles 11 et 12 de la loi n° 2009-967 du 3 août 2009 de programmation relative à la mise en œuvre du Grenelle de l’environnement. Pour 2020, la prévision de TICPE dite Grenelle versée aux régions est estimée à 593 M€. L’article 24 de la loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017 prévoit une faculté de majoration supplémentaire des tarifs de TICPE à Île-de-France Mobilités (ex-STIF), applicables aux carburants vendus aux consommateurs finals sur le territoire de la région Île-de-France. Cette majoration s’inscrit dans la limite de 1,02 € par hectolitre pour les supercarburants et de 1,89 € par hectolitre pour le gazole. Les recettes issues de cette majoration supplémentaire sont directement affectées au budget d’Île-de-France Mobilités dans la limite globale de 100 M€ par an. La prévision de TICPE pour 2020 s’élève ainsi à 100 M€.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 119 -->
 
 ## B. Le PLF 2020 traduit le caractère dynamique de la fiscalité transférée aux collectivités territoriales.
 
@@ -2506,7 +2399,6 @@ constant pour le PLF 2020)
 Source : Direction du budget
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE PLF 2020 -->
 
 <!-- tableau id=p120-t156 pages=120 -->
 - **Titre** : Les montants de fiscalité transférée exécutés confirment également cette tendance à la hausse :
@@ -2542,7 +2434,6 @@ Tableau 40 : Évolution de la fiscalité transférée exécution entre 2012 et 2
 Source : Direction du budget Les montants inscrits dans le PLF pour 2020 sont établis à partir des prévisions de recettes de TICPE ou de TSCA calculées sur la base des facteurs connus ou anticipés lors de la préparation de la loi de finances. Les recettes réelles pour chaque ressource fiscale permettent une correction a posteriori des montants le cas échéant, l’exécution pouvant ne pas correspondre précisément aux prévisions initiales. Les recettes fiscales transférées évoluent en effet selon des facteurs exogènes difficiles à anticiper : volumes pour chaque type de carburants (gazole, supercarburants, essence, etc.) mis à la consommation s’agissant des fractions de tarifs de TICPE transférées aux collectivités, ventes immobilières s’agissant des droits de mutation à titre onéreux (DMTO), dynamisme des impositions locales sous-jacentes s’agissant des frais de gestion, etc. Comme l’illustre le graphique ci-dessous, l’évolution des recettes de DMTO peuvent connaître des fluctuations particulièrement importantes d’une année sur l’autre.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales FISCALITÉ TRANSFÉRÉE 121 -->
 
 Figure 41 : Évolution des recettes de DMTO prévues en LFI et encaissées, de 2009 à 2019 (en base 100 en 2003)
 
@@ -2563,7 +2454,6 @@ Sources : DGFiP, Insee Par ailleurs, les collectivités disposent de mécanismes
 # Péréquation
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION 123 -->
 
 ## A. Afin de réduire l’inégale répartition des ressources entre les collectivités locales, la hausse de la péréquation est poursuivie en 2020.
 
@@ -2576,7 +2466,6 @@ Sources : DGFiP, Insee Par ailleurs, les collectivités disposent de mécanismes
 [^49]: 49 Les modalités de fonctionnement des différentes dotations de péréquation verticale sont détaillées dans la Partie 3 « Les concours de l’État aux collectivités locales ».
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION PLF 2020 -->
 
 <!-- tableau id=p124-t129 pages=124 -->
 | Type de péréquation | Régions | Départements | Intercommunalités | Communes |
@@ -2597,7 +2486,6 @@ Tableau 41 : Les différents dispositifs de péréquation en 2020
 Source : OFGPL, Les finances des collectivités locales en 2019
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION 125 -->
 
 La plupart des montants péréqués relèvent de la péréquation verticale, c’est-à-dire de dotations de l’État. En 2019, la péréquation verticale représentait effectivement 67,3 % de l’ensemble des dispositifs de péréquation. Cet équilibre devrait être similaire en 2020. Les montants consacrés en 2018 et 2019 aux dispositifs de péréquation horizontale et verticale, pour chaque type de dispositif et dans l’ensemble, étaient les suivants :
 
@@ -2632,7 +2520,6 @@ Source : OFGPL, Les finances des collectivités locales en 2019 Depuis la réfor
 [^50]: 50 Depuis le PLF 2017, les FDPTP sont inclus dans le périmètre des variables d’ajustement des concours financiers de l’État aux collectivités, et ainsi soumis à minoration. Le PLF 2020 les stabilise au niveau de 2019.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION PLF 2020 -->
 
 ## C. Les dispositifs de péréquation horizontale concernent toutes les
 
@@ -2657,7 +2544,6 @@ catégories de collectivités locales. Jusqu’en 2010, la péréquation horizon
 [^51]: 51 Y compris le FNGIR (prélèvement au fonds national de garantie individuelle des ressources issu de la réforme de la taxe professionnelle).
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION 127 -->
 
 -Le potentiel financier agrégé (PFIA) repose sur une assiette de ressources très large, tirant toutes les conséquences de la suppression de la taxe professionnelle : sont prises en compte la quasi-totalité des recettes fiscales autres que les taxes affectées ainsi que les dotations forfaitaires des communes. Afin de tenir compte du poids des charges des collectivités dont le niveau par habitant s’accroît avec leur taille, les populations retenues pour le calcul des potentiels financiers agrégés sont pondérées par un coefficient logarithmique qui varie de 1 à 2 en fonction croissante de la taille de la collectivité ;
 
@@ -2670,7 +2556,6 @@ contre les inégalités territoriales franciliennes. La loi de finances pour 201
 [^52]: 52 Les communes isolées sont celles qui n’appartiennent pas à un ensemble intercommunal.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION PLF 2020 -->
 
 -Pour 20 % de l’écart relatif du revenu par habitant de la commune par rapport à la moitié du revenu moyen par habitant des communes de la région ; - Et pour 80 % de l’écart relatif du potentiel financier par habitant de la commune par rapport à la moyenne régionale. Depuis 2015, la somme des prélèvements subis par un ensemble intercommunal ou une commune isolée au titre du FPIC de l’année n et du fonds de solidarité des communes de la région Île-de-France (FSRIF) de l’année n-1 ne peut excéder 13 % des ressources prises en compte pour le calcul du PFIA. Ce dispositif s’ajoute aux différents mécanismes de plafonnement et d’exonérations du prélèvement au FSRIF qui poursuivent une logique d’équité et de stabilité des contributions. Différents mécanismes de plafonnement, prévus à l’article L.2531-13 du code général des collectivités territoriales permettent en effet de limiter les hausses trop brutales de contributions tout en préservant la qualité péréquatrice du FSRIF :
 
@@ -2683,7 +2568,6 @@ Figure 43 : La montée en puissance de la péréquation horizontale au sein du b
 Source : OFGPL, Les finances des collectivités locales en 2019
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION 129 -->
 
 \3. La péréquation horizontale au profit des départements a été renforcée d’un nouveau fonds de soutien en 2019. Le fonds national de péréquation des droits de mutation à titre onéreux (DMTO) perçus par les départements, mis en place en 2011, est alimenté par deux prélèvements :
 
@@ -2698,7 +2582,6 @@ un produit par habitant de DMTO inférieur à 90% du produit moyen par habitant 
 \4. La péréquation régionale connaît une forte progression. La loi de finances initiale pour 2013 a créé un fonds de péréquation des ressources des régions et de la collectivité de Corse, alimenté à hauteur de 135 M€ en 2019, contre 56 M€ en 2015. La hausse continue des produits post-taxe professionnelle des régions entre 2014 et 2016 explique la forte croissance des ressources du fonds depuis 2015. Les ressources prises en compte dans le calcul sont la CVAE, les IFER, la DCRTP perçues par les régions ainsi que les prélèvements et reversements au FNGIR. Le fonds vise à faire converger les taux de croissance des ressources des régions vers la moyenne. En 2019, treize régions métropolitaines (dont le taux de croissance est inférieur à la moyenne) et d’outre-mer en sont bénéficiaires. Sont prélevées les régions dont le taux de croissance des produits post-réforme de la taxe professionnelle est supérieur à la moyenne. Enfin, une quote-part du fonds est réservée aux régions d’outre-mer.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION PLF 2020 -->
 
 ##### Encadré thématique Les contrats de plan État-région (CPER), un outil en faveur de l’égalité
 
@@ -2707,7 +2590,6 @@ un produit par habitant de DMTO inférieur à 90% du produit moyen par habitant 
 Les contrats de plan État-Région (CPER) constituent un outil de la politique publique d'égalité des territoires. À travers leur dimension territoriale, ils permettent l'émergence d'une vision stratégique de développement, partagée entre l'État et les régions, et traduite par la mise en œuvre de projets structurants. Les régions bénéficient ainsi de moyens renforcés pour l'animation d'une politique d'aménagement au service de l'égalité des territoires. Ensemble, État et collectivités locales fixent les priorités et bâtissent une stratégie commune en faveur de la compétitivité et l'attractivité des territoires pour six ans. Toutes les collectivités sont associées à la démarche autour de la région : les départements, les métropoles, les intercommunalités. À travers les CPER pour les années 2015-2020, ce sont plus de 30 Md€ qui ont été injectés dans l’économie régionale en faveur du développement des territoires et de l’emploi local. L'État contractualise ainsi une enveloppe totale de 14,3 Md€ d'euros et les régions une enveloppe de 15,2 Md€.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Transferts financiers de l'État aux collectivités territoriales PÉRÉQUATION 131 -->
 
 ## D. Plusieurs concours de l’État aux collectivités intègrent également une
 
@@ -2730,7 +2612,6 @@ dimension redistributrice. Au-delà des composantes péréquatrices de la DGF, d
 # Annexes
 
 <!-- p. 133 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 133 -->
 
 ## Annexe 1. Le compte d’avances aux collectivités territoriales
 
@@ -2761,7 +2642,6 @@ Les taxes transitant par le compte et dont le produit revient intégralement aux
 -La cotisation foncière des entreprises (CFE) ; - Les impositions forfaitaires sur les entreprises de réseaux (IFER) ; - La taxe sur les surfaces commerciales (TASCOM) ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 -La taxe additionnelle à la taxe foncière sur les propriétés non bâties (TA-TFPNB) ; - La taxe additionnelle à la CVAE pour frais de chambre de commerce et d’industrie de région (TA-CVAE) ;
 
@@ -2796,7 +2676,6 @@ Source : Direction générale des finances publiques
 financiers transitant par le CAV. Les recettes et les dépenses du compte d’avances ont augmenté progressivement jusqu’en 2009 sous l’effet de la progression des émissions d’impôts locaux et de l’élargissement du compte d’avances (les reversements de TICPE – ex-TIPP – aux départements au titre du RMI/RSA ont transité par le compte d’avances à compter de l’année 2006 : 4,9 Md€ de dépenses en 2006). Après une année 2010 atypique marquée par la réforme de la fiscalité directe locale, les recettes et dépenses du compte d’avances suivent désormais un rythme de progression régulier comme l’illustre le graphique ci-après.
 
 <!-- p. 135 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 135 -->
 
 Figure 44 : Recettes et dépenses du compte d’avances aux collectivités territoriales
 
@@ -2809,7 +2688,6 @@ s’appliquent à la source par l’intermédiaire du CAV. La loi prévoit de no
 -Les prélèvements effectués au titre de dégrèvements d'impôts mis à la charge des collectivités ; - Les prélèvements effectués en application d'un mécanisme de péréquation visant à réduire des écarts de ressources entre les collectivités ; - Les prélèvements appliqués en vertu d'un principe général de participation des collectivités à l'équilibre des finances publiques. Ces prélèvements, représentant un montant global de 6,8 Md€, sont sans incidence sur le solde du compte d’avances. Le tableau ci-après recense l'ensemble de ces prélèvements.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 <!-- tableau id=p136-t132 pages=136 -->
 | Type de prélèvement | Collectivités Description / Base légale concernées | Montant 2018 |
@@ -2850,7 +2728,6 @@ s’appliquent à la source par l’intermédiaire du CAV. La loi prévoit de no
 Tableau 44 : Les prélèvements sur les avances de fiscalité directe locale
 
 <!-- p. 137 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 137 -->
 
 Source : Direction du budget Les collectivités du bloc communal sont celles qui sont concernées par le plus grand nombre de prélèvements – quatorze au total – tandis que les départements et les régions sont concernés par, respectivement, cinq et deux prélèvements. Il ressort de ce recensement que le nombre de prélèvements s'est fortement accru ces dernières années, notamment depuis la réforme de la fiscalité et des finances locales : pour le bloc communal, quatre prélèvements ont ainsi été créés depuis 2011, dont deux sont directement liés à la réforme de la taxe professionnelle (prélèvement FNGIR et prélèvement TASCOM), tandis que pour les départements et les régions, la totalité des prélèvements mis à leur charge sont apparus depuis cette date.
 
@@ -2867,7 +2744,6 @@ versement du produit des impositions directes locales. Le compte d’avances aux
 - Les avances des collectivités prises en charge par l’État au cours de la gestion infra-annuelle génèrent un « effet profil ». En effet, alors que l’État verse chaque mois par douzièmes aux collectivités les recettes correspondant aux produits votés ou aux produits notifiés en début d’année s’agissant des impôts auto-liquidés, il ne recouvre les impôts locaux transitant par le compte d’avances qu’aux échéances fixées pour chaque impôt, essentiellement en mai, juin, septembre, octobre, novembre et décembre (cf. tableau ci-dessus). Ce décalage constitue une charge financière supportée par l’État. Ce système d’avances dont bénéficient les collectivités territoriales leur permet ainsi d’amoindrir leurs coûts de trésorerie et de réduire leurs stocks de dettes. Le graphique ci-après illustre, pour les années post-réforme de la fiscalité directe locale de 2010, le profil infra-annuel des recettes et des dépenses du compte d’avances : si le versement de la fiscalité aux collectivités s’effectue régulièrement tout au long de l’année, on constate que les recettes du compte d’avances progressent par paliers correspondants aux dates de versement des principaux acomptes.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 Figure 45 : Profil infra-annuel des recettes et dépenses post-réforme de la fiscalité directe locale de 2010 (données 2018)
 
@@ -2880,7 +2756,6 @@ Figure 46 : Solde du compte d’avances aux collectivités territoriales
 Source : Direction du budget Note : Les résultats 2010 sont atypiques et ne peuvent être comparés aux résultats des autres années du fait de la suppression de la TP et de la mise en place des nouvelles ressources.
 
 <!-- p. 139 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 139 -->
 
 ##### Encadré thématique Le recouvrement de la fiscalité directe locale
 
@@ -2891,7 +2766,6 @@ Les relations financières entre l’État et les collectivités territoriales r
 -Du point de vue de la trésorerie, l’État ne rémunère pas les dépôts de trésorerie des collectivités territoriales sur le compte de l’État à la Banque de France, alors même que les collectivités territoriales ont une obligation de dépôt de leur trésorerie à la Banque de France. En contrepartie, l’État supporte le coût de trésorerie issu du décalage calendaire, « l’effet profil » entre les recouvrements et les versements infra-annuels de l’État aux collectivités territoriales. Par conséquent, les avances de trésorerie sont un effort porté par l’État au profit des collectivités territoriales ; - Du point de vue du fonctionnement, les coûts pour l’État occasionnés par le recouvrement des impôts à destination des collectivités locales sont compensés sur la base d’un prélèvement complémentaire sur le contribuable au titre des frais d’assiette et de recouvrement et des frais de dégrèvements et de non-valeur. Ainsi, demeurent à la charge de l’État, les frais occasionnés par les dégrèvements courants et les admissions en non-valeur intrinsèques au recouvrement de tout impôt, de même que toute erreur dans le calcul de l’impôt imputable au redevable ou à l’administration, toute réduction gracieuse de l’impôt ou apurement de créance par voie d’admission en non-valeur lorsque cette dernière est jugée irrécouvrable.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 ## Annexe 2. Les dotations de l’État aux collectivités territoriales
 
@@ -2941,7 +2815,6 @@ Les relations financières entre l’État et les collectivités territoriales r
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 141 -->
 
 <!-- tableau id=p141-t129 pages=141 -->
 | Compensation des pertes de bases de contribution économique territoriale (CET) et de redevance des mines |
@@ -2978,7 +2851,6 @@ Les relations financières entre l’État et les collectivités territoriales r
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 #### PSR de l'État au titre de la compensation d'exonérations relatives à la fiscalité locale
 
@@ -3035,7 +2907,6 @@ Modalités d'évolution Évaluation chaque année en loi de finances selon l'év
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 143 -->
 
 <!-- tableau id=p143-t402 pages=143 -->
 |  | Fonds de mobilisation départemental pour l’insertion (FMDI) |
@@ -3063,7 +2934,6 @@ Modalités d'évolution Évaluation chaque année en loi de finances selon l'év
 A champ courant, le montant du FMDI diminue de - 25 M€ pour prendre en compte la recentralisation du RSA à La Réunion.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 <!-- tableau id=p144-t132 pages=144 -->
 |  | Dotation départementale d’équipement des collèges (DDEC) |
@@ -3118,7 +2988,6 @@ Objet Compenser une partie des accroissements nets de charges de Saint-Martin à
 Principales évolutions proposées dans le PLF pour 2020 Aucune évolution proposée.
 
 <!-- p. 145 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 145 -->
 
 <!-- tableau id=p145-t132 pages=145 -->
 - **Titre** : Dotation de compensation de la réforme de la taxe professionnelle (DCRTP)
@@ -3161,7 +3030,6 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 #### Dotation de compensation de la réforme de la taxe sur les logements vacants pour les communes et les établissements publics de coopération intercommunale
 
@@ -3201,7 +3069,6 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 147 -->
 
 <!-- tableau id=p147-t132 pages=147 -->
 | Fonds de compensation des nuisances aéroportuaires |
@@ -3244,7 +3111,6 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 <!-- tableau id=p148-t130 pages=148 -->
 | PSR de l’État au titre de la compensation des pertes de recettes liées au relèvement du seuil d’assujettissement des entreprises au versement transport |
@@ -3287,7 +3153,6 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 149 -->
 
 <!-- tableau id=p149-t130 pages=149 -->
 | PSR de l’État au titre de la dotation globale d'autonomie de la Polynésie française |
@@ -3330,7 +3195,6 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution propo
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 <!-- tableau id=p150-t166 pages=150 -->
 - **Titre** : 2. La mission « Relations avec les collectivités territoriales »
@@ -3397,7 +3261,6 @@ Critères d'éligibilité
 Principales évolutions proposées dans le PLF pour 2020 Aucune évolution significative proposée.
 
 <!-- p. 151 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 151 -->
 
 <!-- tableau id=p151-t130 pages=151 -->
 | Dotation titres sécurisés |
@@ -3457,7 +3320,6 @@ Principales évolutions proposées dans le PLF pour 2020 Aucune évolution signi
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 La LFI 2019 a transformé la DGE en une véritable dotation de soutien à l'investissement des départements (DSID), fonctionnant non plus selon une logique de guichet mais selon une logique d'appel à projets. Une fraction est toutefois maintenue en faveur des départements défavorisés par leur potentiel fiscal. Dans le PLF 2020, la diminution de la dotation de - 84 M€ en AE par rapport à la LFI 2019 s'explique par l'abondement exceptionnel de + 84 M€ effectué en 2019 afin d'apurer les restes à payer des exercices antérieurs de l'ex-DGE.
 
@@ -3478,7 +3340,6 @@ Objet Compenser les charges résultant des transferts de compétences réalisés
 ###### Principales évolutions proposées dans le PLF pour 2020 Aucune évolution significative proposée
 
 <!-- p. 153 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 153 -->
 
 #### Dotation de solidarité en faveur de l'équipement des collectivités territoriales et de leurs groupements touchés par des événements climatiques ou géologiques
 
@@ -3518,7 +3379,6 @@ Modalités d'évolution Attributions individuelles versées aux collectivités e
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 <!-- tableau id=p154-t130 pages=154 -->
 | Dotations d'Outre-mer |
@@ -3543,7 +3403,6 @@ Modalités d'évolution Attributions individuelles versées aux collectivités e
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 155 -->
 
 ## Table des matières : figures et tableaux
 
@@ -3583,7 +3442,6 @@ Modalités d'évolution Attributions individuelles versées aux collectivités e
 <!-- /sommaire -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Transferts financiers de l'État aux collectivités territoriales ANNEXES PLF 2020 -->
 
 Figure 33 : Composition de la mission RCT dans le PLF pour 2020, à périmètre courant (en AE, hors crédits DGCL) ............. 52
 
@@ -3652,7 +3510,6 @@ Tableau 18 : Crédits de la mission « Relations avec les collectivités territo
 Tableau 19 : Évolution des crédits consommés de la mission « Relations avec les collectivités territoriales » (en AE et en CP) 57
 
 <!-- p. 157 -->
-<!-- entete-page: Transferts financiers de l'État aux collectivités territoriales PLF 2020 ANNEXES 157 -->
 
 <!-- sommaire -->
   - Tableau 20 : Fraction de TVA affectée aux régions en 2018 (exécution), 2019 (LFI) et 2020 (PLF) — p. 58

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2017
 
@@ -84,7 +83,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Services nationaux de transport conventionnés de voyageurs
 
@@ -93,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SERVICES NATIONAUX DE TRANSPORT CONVENTIONNÉS DE VOYAGEURS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Services nationaux de transport conventionnés de voyageurs Mission PRÉSENTATION DU COMPTE PLF 2017 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -128,7 +125,6 @@ b) les contributions liées au matériel roulant des services nationaux de trans
 c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de service et aux frais d'études et de missions de conseil juridique, financier ou technique directement liés à l'exercice par l'État de ses responsabilités d'autorité organisatrice des services nationaux de transport conventionnés de voyageurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2017 Services nationaux de transport conventionnés de voyageurs ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -148,7 +144,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Services nationaux de transport conventionnés de voyageurs Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2017 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -163,7 +158,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2017 Services nationaux de transport conventionnés de voyageurs RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -181,7 +175,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Services nationaux de transport conventionnés de voyageurs Mission RÉCAPITULATION DES CRÉDITS PLF 2017 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -197,7 +190,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 785 -->
 
 # Exploitation des services nationaux de transport conventionnés
 
@@ -215,7 +207,6 @@ c) les dépenses relatives aux enquêtes de satisfaction sur la qualité de serv
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Exploitation des services nationaux de transport conventionnés Programme n° 785 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -232,7 +223,6 @@ Sur ces bases, le secrétaire d’État chargé des transports, de la mer et de 
 Le secrétaire d’État confirme par ailleurs qu’une nouvelle convention pour l’exploitation des Trains d’Équilibre du Territoire sera signée cet automne entre l’État et SNCF Mobilités. Elle tiendra notamment compte des préconisations de l’audit confié par le Gouvernement à l’Inspection générale des finances et au Conseil général de l’environnement et du développement durable, en vue de redresser dans la durée l’équilibre économique des TET, notamment par une politique commerciale dynamique et des efforts de productivité de l’opérateur.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2017 Exploitation des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 785 15 -->
 
 Le présent programme a essentiellement vocation à couvrir le financement de la part de la compensation relative à l’exploitation des trains d’équilibre du territoire, la part de la compensation relative à la contribution de l’État aux investissements relatifs à la maintenance de régénération du matériel roulant existant relevant du second programme de ce compte d’affectation spéciale.
 
@@ -253,7 +243,6 @@ Ce programme permet donc de contribuer au financement de l’exploitation des tr
 ### INDICATEUR 2.1 Régularité des services nationaux de transport conventionnés
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Exploitation des services nationaux de transport conventionnés Programme n° 785 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -294,7 +283,6 @@ Pour 2016, le calcul se base sur le montant de la LFI. La cible de l’indicateu
 Pour 2017, les crédits du programme 785 sont en forte hausse pour couvrir la hausse du déficit due notamment aux pertes de recettes constatées sur les TET. Simultanément, l’offre TET devrait être réduite (fermeture de certaines lignes de nuit notamment), d’où l’augmentation forte de cet indicateur prévue pour 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2017 Exploitation des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 785 17 -->
 
 ### INDICATEUR 1.2 Taux de remplissage
 
@@ -348,7 +336,6 @@ Pour 2016, la prévision est établie à partir de la régularité constatée à
 Pour 2017, les objectifs de la précédente convention devraient être maintenus. Étant donné que 2017 sera la première année de mise en service du nouveau matériel, des progrès seront attendus les années suivantes, après une période de déverminage.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -375,7 +362,6 @@ Pour 2017, les objectifs de la précédente convention devraient être maintenus
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2017 Exploitation des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 785 19 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -400,7 +386,6 @@ Pour 2017, les objectifs de la précédente convention devraient être maintenus
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Exploitation des services nationaux de transport conventionnés Programme n° 785 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -415,7 +400,6 @@ Pour 2017, les objectifs de la précédente convention devraient être maintenus
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2017 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -430,7 +414,6 @@ Pour 2017, les objectifs de la précédente convention devraient être maintenus
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -465,7 +448,6 @@ Pour 2017, les objectifs de la précédente convention devraient être maintenus
 La prévision des engagements non couverts par des paiements au 31 décembre 2016 de 18 M€ correspond au reliquat de la facture au titre de 2016 qui sera soldée début 2017, une fois que l’exploitant aura transmis à l’État les justificatifs adéquats, conformément aux modalités définies dans la nouvelle convention.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2017 Exploitation des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 785 23 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -508,7 +490,6 @@ ACTION N° 02 0,4 %
 Conformément à la feuille de route du Gouvernement relative aux trains d’équilibre du territoire en date du 7 juillet 2015, le recours à des compétences extérieures a été renforcé en 2016 et sera maintenu en 2017 pour augmenter la capacité d’expertise de l’État dans l’exercice de sa compétence d’autorité organisatrice des TET.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Exploitation des services nationaux de transport conventionnés Programme n° 785 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 <!-- tableau id=p024-t156 pages=24 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -525,7 +506,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 À cet effet, il est ainsi prévu une dotation de 1 000 000 €.
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 786 -->
 
 # Matériel roulant des services nationaux de transport conventionnés
 
@@ -543,7 +523,6 @@ L’action n° 02 couvre le financement des dépenses relatives aux enquêtes de
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PROJET ANNUEL DE PERFORMANCES PLF 2017 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -566,7 +545,6 @@ Le présent programme 786 a essentiellement vocation à couvrir le financement d
 - les dotations pour amortissements et frais financiers des investissements qui ont été réalisés avant l’entrée en vigueur de la convention mais qui n’ont pas encore été amortis.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2017 Matériel roulant des services nationaux de transport conventionnés PROJET ANNUEL DE PERFORMANCES Programme n° 786 27 -->
 
 Par ailleurs, même si les opérations de régénération financées par le plan d’investissements précédemment évoqué ont permis jusqu’ici d’assurer le plan de transport prévu par la convention, l'âge élevé du parc de matériel roulant pose la question de son remplacement. Compte tenu des potentiels d'utilisation très inégaux des matériels, la priorité a été donnée au renouvellement rapide des locomotives thermiques. Ainsi, en 2013, une première tranche d’investissements pour le renouvellement du matériel des trains d’équilibre du territoire a été lancée par la signature d’une convention de financement entre l’État, la SNCF et l’Agence de financement des infrastructures de transport de France (AFITF). 510 M€ ont été engagés pour assurer l’achat de 34 rames « Coradia Liner », nécessaires au remplacement des locomotives diesel en fin de vie, et adapter les installations de maintenance en conséquence. Ils sont versés à SNCF Mobilités annuellement par tranche de 100 M€ depuis 2014 et jusqu’en 2018.
 
@@ -587,7 +565,6 @@ L’État a en outre déjà prévu d’investir autour d’un milliard d’euros
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2017 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -624,7 +601,6 @@ Pour 2016, le calcul se base sur le montant de la LFI. La cible de l’indicateu
 Pour 2017, les besoins en crédits du programme 786 devraient être moindres qu’en 2016 compte-tenu en particulier des nouvelles modalités conventionnelles, concernant notamment les frais financiers. De même, l’offre TET sera réduite (fermeture de certaines lignes de nuit notamment), mais dans une proportion plus forte. La valeur prévisionnelle de l’indicateur est donc en hausse.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2017 Matériel roulant des services nationaux de transport conventionnés OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 786 29 -->
 
 ### INDICATEUR 1.2 Nombre de trains supprimés à cause d'une défaillance du matériel roulant (du point de vue de l'usager)
 
@@ -647,7 +623,6 @@ Source des données : SNCF Mobilités.
 Pour l’année 2017, un maintien de l’indicateur est anticipé, dans l’attente de la mise en service progressive du nouveau matériel roulant en cours d’année. Pour les années suivantes, après la période de déverminage, un objectif de diminution de cet indicateur pourra être fixé.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -674,7 +649,6 @@ Pour l’année 2017, un maintien de l’indicateur est anticipé, dans l’atte
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2017 Matériel roulant des services nationaux de transport conventionnés PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 786 31 -->
 
 ### 2016 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -699,7 +673,6 @@ Pour l’année 2017, un maintien de l’indicateur est anticipé, dans l’atte
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2017 -->
 
 <!-- tableau id=p032-t237 pages=32 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -714,7 +687,6 @@ Pour l’année 2017, un maintien de l’indicateur est anticipé, dans l’atte
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2017 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -729,7 +701,6 @@ Pour l’année 2017, un maintien de l’indicateur est anticipé, dans l’atte
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Matériel roulant des services nationaux de transport conventionnés Programme n° 786 JUSTIFICATION AU PREMIER EURO PLF 2017 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -762,7 +733,6 @@ Pour l’année 2017, un maintien de l’indicateur est anticipé, dans l’atte
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2017 Matériel roulant des services nationaux de transport conventionnés JUSTIFICATION AU PREMIER EURO Programme n° 786 35 -->
 
 ### JUSTIFICATION PAR ACTION
 

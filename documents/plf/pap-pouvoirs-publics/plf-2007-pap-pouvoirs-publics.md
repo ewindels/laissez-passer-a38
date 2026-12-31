@@ -66,12 +66,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DES CRÉDITS Pouvoirs publics 7 -->
 
 ## PRÉSENTATION DES CRÉDITS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PRÉSENTATION DES CRÉDITS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET ACTION
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DES CRÉDITS Pouvoirs publics 9 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR DOTATION ET TITRE
 
@@ -130,12 +127,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 11 -->
 
 ## RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 L’article 7 de l’ordonnance n°58-1100 du 17 novembre 1958 relative au fonctionnement des assemblées parlementaires est rédigé comme suit : « Chaque assemblée parlementaire jouit de l’autonomie financière. Les crédits nécessaires au fonctionnement des assemblées parlementaires font l’objet de propositions préparées par les questeurs de chaque assemblée et arrêtées par une commission commune composée des questeurs des deux assemblées. Cette commission délibère sous la présidence d’un président de chambre à la Cour des comptes désigné par le premier président de cette juridiction. Deux magistrats de la Cour des comptes désignés par la même autorité assistent la commission ; ils ont voix consultative dans ses délibérations. Les propositions ainsi arrêtées sont inscrites au projet de loi budgétaire auquel est annexé un rapport explicatif établi par la commission mentionnée à l’alinéa précédent. »
 
@@ -154,7 +149,6 @@ La loi de finances pour 2006 a été la première loi qui a reçu une applicatio
 - dotation « La Chaîne Parlementaire », comportant elle-même deux actions (LCP-AN et Public Sénat). Dans le cadre de cette répartition, l’Assemblée nationale n’a pas modifié la présentation de son budget pour 2007, qui reste identique à celle retenue les quatre années précédentes. La présentation adoptée par le Sénat pour l’exercice 2007 n’a pas non plus été modifiée. Cependant, les services du Sénat prévoient de distinguer, pour les opérations les plus significatives et à compter de la préparation du budget 2008, d’un côté les autorisations d’engagement et de l’autre les crédits de paiements. Dans cette perspective, des simulations seront effectuées au cours de l’année 2007. Enfin, pour les deux assemblées, le projet de budget 2008 devrait, compte tenu de l’évolution prévisible du calendrier de leurs commissions spéciales chargées de vérifier et d’apurer les comptes, permettre à la commission commune de disposer de leurs comptes de l’année précédente à l’occasion de l’examen de leur projet de budget. Comme les années précédentes, chacune des deux assemblées prévoit, parmi les ressources, un prélèvement sur ses disponibilités. L’harmonisation des présentations budgétaires et comptables des deux assemblées trouve sa limite dans le principe d’autonomie de chaque assemblée, qui a pour conséquence de maintenir plusieurs différences de nomenclature et de méthode budgétaire. Ainsi, les assemblées gèrent les caisses des retraites des députés, des sénateurs et des agents de leurs services selon des règles qui ne sont pas identiques : d’une part, en effet, les statuts des personnels ne sont pas communs aux deux chambres ; d’autre part, il est nécessaire de tenir compte des différentes conditions d’exercice du mandat selon qu’il s’agit d’un député ou d’un sénateur (âge d’éligibilité, durée du mandat, absence de dissolution pour le Sénat etc.), ce qui n’a pas empêché les assemblées d’établir entre elles les coordinations indispensables pour tenir compte en particulier du fait que rien n’interdit aux parlementaires de se faire élire successivement dans l’une ou l’autre. S’agissant de la gestion financière des caisses de retraites, l’Assemblée nationale a retenu le système de la répartition, tandis que le Sénat a choisi un système mixte en utilisant les revenus des capitaux affectés à ses caisses pour payer une partie des pensions. S’agissant de la nomenclature budgétaire et comptable et toujours en vertu du principe d’autonomie, l’Assemblée regroupe dans le compte 65 « charges parlementaires » les indemnités parlementaires et charges sociales correspondantes d’une part, les frais de secrétariat et autres charges parlementaires d’autre part. Le Sénat classe les rémunérations et charges sociales dans le compte 64 et les charges relatives à l’accomplissement du mandat parlementaire dans le compte 65 « autres charges de gestion courante ». Au sein des « charges parlementaires », l’Assemblée range l’indemnité représentative de frais de mandat dans la rubrique « secrétariat parlementaire », alors que le Sénat, au sein des « autres charges de gestion courante », range cette même indemnité dans la rubrique « aides à l’accomplissement du mandat parlementaire ». L’Assemblée nationale et le Sénat, pour prévoir les dépenses de traitements, indemnités, salaires et charges sociales, ont retenu, pour 2007, une valeur moyenne du point d'indice de la fonction publique de 54,23 €, en augmentation de 0,96 % par rapport à la valeur retenue pour le budget de 2006 (53,71 €).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 # ASSEMBLÉE NATIONALE
 
@@ -195,7 +189,6 @@ L’Assemblée nationale a dû tenir compte pour 2007 des conséquences financi�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 15 -->
 
 ## CHARGES
 
@@ -220,7 +213,6 @@ Avec 297 676 910 €, les charges parlementaires augmentent de 8,08%. Hors dépe
 Les autres charges de fonctionnement représentent, hors dépenses exceptionnelles et imprévues, 66 371 900 € en augmentation de 1,94% (+ 1 261 550 €). Les achats baissent de 131 500 € (- 1,59%), en particulier grâce à la baisse des achats de petits équipements. Après une forte croissance en 2006, les dotations des comptes 61 et 62 relatifs aux services extérieurs progressent de 1 465 050 €, soit + 2,75%, suivant une évolution qui résulte de mouvements divers. Les dotations destinées à financer les locations sont stabilisées. Les crédits d’informatique sont en hausse : les bases de données et le site Internet de l’Assemblée nationale (+ 7,84%) ; la maintenance informatique (+ 30,59%) ; les dépenses prévues au titre des recherches informatiques (+ 20,72%). La croissance de ce dernier poste résulte notamment de l’assistance pour le progiciel de paie, de gestion des ressources humaines et de comptabilité, ainsi que de la conception d’importants projets pour la gestion des archives et le traitement des amendements. Les crédits alloués aux personnels extérieurs à l’Assemblée nationale, aux dépenses d’impression et aux frais d’information baissent de 18,01%. Enfin la progression de 22,88 % des dotations « honoraires et études » (8 293 000 €) est principalement imputable au programme de remise aux normes et de rénovation de l’ensemble immobilier 101, rue de l’Université – 32, rue Saint-Dominique (5 305 000 €)  qui implique le versement d’honoraires au mandataire, au groupement de maîtrise d’œuvre et aux intervenants imposés par la législation (contrôle technique, SSI, SPS). Les impôts, taxes et versements assimilés baissent de 72 000 € (- 2,01%) pour atteindre 3 510 000 €. Cette évolution est due à la baisse du versement au syndicat des transports parisiens en liaison avec la diminution des dépenses des personnels statutaires ; en revanche, les impôts locaux sont prévus en hausse de 30 000 €, soit + 5,26%. La dotation pour charges exceptionnelles a été portée de 157 000 à 549 000 €. Cette augmentation résulte pour la plus grande part du reclassement de certains personnels contractuels employés au Musée du Parlement à Versailles à la suite de la restitution à l’établissement public du château de Versailles des locaux auparavant affectés à l’Assemblée nationale.  La dotation pour dépenses imprévues est inchangée à 400 000 €. Au total, l’évolution des dépenses de fonctionnement pour l’année 2007 hors dépenses exceptionnelles générées par le renouvellement de l’Assemblée nationale (21,33 millions d’euros) a été limitée à + 0,16%, soit une hausse de 825 000 €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 ## SECTION D’INVESTISSEMENT
 
@@ -231,7 +223,6 @@ Les crédits d'investissement, qui s'étaient accrus de 37,92% de 2005 à 2006, 
 Les produits divers augmentent de 1,23% à 3 228 700 €. Le produit des ventes de marchandises, documents parlementaires et publications et les recettes d’activités annexes et de gestion courante sont en baisse de près de 7% à 1 078 700 €. En revanche, les produits exceptionnels devraient croître de 120 000 €, soit + 5,91%, grâce aux remboursements des compagnies de transport et aux reversements d’indemnités journalières par les caisses primaires d’assurance maladie.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 17 -->
 
 ## PRÉLÈVEMENT SUR LES DISPONIBILITÉS
 
@@ -250,7 +241,6 @@ Le prélèvement sur les disponibilités financières de l'Assemblée nationale 
 - une progression nominale de 5,53% de la dotation, soit une croissance en volume de 3,66% intervenant après plusieurs années de stabilité. Globalement, la progression de la dotation nécessaire pour couvrir les charges de l’exercice, soit 27 755 600 €, est imputable pour environ quatre cinquièmes à l’effet du renouvellement (21,33 millions d’euros) et un cinquième aux investissements dont le volume exceptionnel est financé pour l’essentiel par le prélèvement sur les disponibilités.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 # SÉNAT
 
@@ -259,7 +249,6 @@ La dotation du Sénat pour 2007 est fixée à 314 487 165 €, soit une augmenta
 La dotation de l’Etat est fixée à 301 865 785 €, en progression de 2,01 % en valeur et de 0,21 % en volume par rapport à celle inscrite pour 2006. Le prélèvement sur le report à nouveau est arrêté à 7 414 000 €. Il est en augmentation de 36,01 % par rapport au prélèvement retenu pour 2006. Sans être affectée, selon la règle générale, à des dépenses particulières, cette progression sensible correspond notamment aux dépenses engendrées par les travaux d’aménagement de divers bâtiments. Dès lors, pour l’exercice de la mission institutionnelle du Sénat, les charges nettes de fonctionnement et les dépenses d’investissement prévisionnelles s’élèvent, au total, à 309 279 785 € pour 2007. Elles augmentent de 7 924 785 €, soit une progression de 2,63 % en valeur et de 0,83 % en volume par rapport à celles prévues pour l’exercice 2006. Il convient de rappeler que les élections sénatoriales prévues en 2008 porteront le nombre de sénateurs de 331 à 341. Cette perspective rend nécessaire de dégager de nouveaux locaux, ce qui a conduit le Sénat à la location d’un immeuble sis au 4, rue Casimir Delavigne. Par ailleurs, il est prévu de poursuivre la libération et le réaménagement en surfaces de bureaux de logements de fonction. Sur ce point, l’immeuble du 36, rue de Vaugirard sera totalement transformé en bureaux avant la fin de l’année 2006 et celui du 75, rue Bonaparte commencera à être transformé dès 2007. Hors cet effort d’anticipation, le budget du Sénat aurait pu être stabilisé en volume et la dotation demandée à l’Etat réduite. Les charges brutes de fonctionnement sont prévues pour 305 117 285 €, en accroissement de 8 214 385 €, soit une progression de 2,77% par rapport à 2006. Les produits divers de fonctionnement, estimés à 5 065 500 €, sont en augmentation de 6,39 % par rapport à l’année précédente. Il en résulte que la progression des charges nettes de fonctionnement est de 2,71%. Quant aux charges d’investissement, elles s’élèvent à 9 228 000 €, soit une augmentation de 0,16% par rapport à 2006.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 19 -->
 
 <!-- tableau id=p019-t139 pages=19 -->
 - **Titre** : Le tableau qui suit retrace l’évolution détaillée des charges et des produits d’une année sur l’autre :
@@ -300,7 +289,6 @@ Avec 305 117 285 €, les charges brutes de fonctionnement augmentent de 2,77 %,
 - Les rémunérations des personnels titulaires enregistrent pour leur part un taux de progression de 2,33%. Ceci résulte de l’accord précité à hauteur de 1,13%, de l’effet du glissement vieillesse-technicité (GVT) à hauteur de 1 % et pour le solde, soit 0,2%, par la création nette de douze emplois. Ces créations s’expliquent par l’ouverture des locaux évoquée ci-dessus et par l’augmentation transitoire de l’effectif des personnels placés en position de congé spécial, à hauteur de sept personnes. Il est néanmoins prévu que le nombre d’agents en position de congé spécial soit ramené, dès le 1er janvier 2008, de 114 à 100 personnes, soit le niveau atteint en 2002 ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 - Les crédits prévus pour les personnels contractuels et temporaires augmentent de 1,69%, soit une légère diminution en volume. Les dépenses qui concourent à l’accomplissement du mandat parlementaire sont traditionnellement inscrites dans un compte distinct du budget du Sénat (658). Ce compte regroupe pour l’essentiel les moyens mis à la disposition des sénateurs pour recruter des assistants et se doter de moyens matériels divers, notamment bureautiques, ainsi que l’indemnité représentative pour frais de mandat (IRFM). Ces moyens atteignent 93 956 700 € en 2007, en hausse de 4,06% soit une progression de 3 664 700 €. Cette hausse résulte de plusieurs facteurs simultanés dont : une hausse des subventions versées aux groupes politiques (+7,28%) ; une progression sensible de la subvention versée à l’association pour la gestion des assistants de sénateurs (+5,38%) pour tenir compte de l’augmentation de la dotation attribuée aux sénateurs pour la rémunération de leurs assistants ; l’évolution de la valeur du point ; des augmentations de cotisations prévues par les lois et règlements ; différentes mesures nouvelles (prime de départ à la retraite ; financement du droit individuel à la formation…). Les crédits de l’IRFM progressent quant à eux de 0,98%.
 
@@ -313,7 +301,6 @@ Les produits de gestion courante, de cessions d’actifs ou exceptionnels s’é
 Les dépenses d’investissement prévues pour 2007 s’élèvent à 9 228 000 €, en progression de 0,16 % par rapport au chiffre de 2006. Ces dépenses correspondent notamment au financement de travaux d’aménagement de locaux dont 1 M€ destinés à la transformation de plusieurs appartements de fonction en bureaux dans l’immeuble du 75, rue Bonaparte. Les autres projets concernent la rénovation du chauffage de l’immeuble du 77, rue Bonaparte (700 000 €), la restauration des façades de la Cour de jonction du Palais du Luxembourg (700 000 €) et la création d’un studio et d’une régie pour la chaîne « Public-Sénat » (300 000 €). Se poursuit également le programme de rénovation des ascenseurs. 870 000 € sont enfin prévus pour l’aménagement des bureaux dans l’immeuble sis 4, rue Casimir Delavigne. Par ailleurs, est prévu le financement d’autres investissements : poursuite de la mise aux normes des installations de détection incendie ; précâblage ; restructuration des installations électriques ; installation d’équipements audiovisuels etc. Il convient de relever que les crédits du service du patrimoine mobilier et des achats sont en réduction de 7,99% en raison de l’achèvement de l’aménagement de l’immeuble du 46, rue de Vaugirard. Les crédits prévus, à hauteur de 1.448.000 €, permettront de faire face aux dépenses récurrentes d’achat de mobilier, de sièges, de voilage, de linge, d’argenterie et de vaisselle.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 21 -->
 
 ## ACTION n° 02 : Jardin du Luxembourg
 
@@ -335,7 +322,6 @@ Les charges prévues en 2007 pour le jardin du Luxembourg, qui fait partie du do
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 ## ACTION n° 03 : Musée du Luxembourg
 
@@ -356,7 +342,6 @@ Le musée du Luxembourg est inclus dans le domaine du Sénat qui gère l’insti
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES Pouvoirs publics 23 -->
 
 # LA CHAÎNE PARLEMENTAIRE
 
@@ -373,7 +358,6 @@ Pour 2007, la dotation annuelle de la société a été arrêtée à la somme de
 200 000 € d’autofinancement, sont réparties comme suit : 630 000 € correspondent à la tranche 2006 prévue par le plan pluriannuel d’équipement présenté et approuvé en conseil d’administration ; 352 000 € sont dus à l’agence nationale des fréquences au titre du réaménagement des fréquences ; 1 200 000 € correspondent au coût d’aménagement du second plateau et de la régie associée.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES ASSEMBLÉES PARLEMENTAIRES PLF 2007 -->
 
 ## ENSEMBLE DES BUDGETS DES ASSEMBLÉES PARLEMENTAIRES
 
@@ -393,24 +377,20 @@ Pour 2007, la dotation annuelle de la société a été arrêtée à la somme de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN Pouvoirs publics 27 -->
 
 ## INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pouvoirs publics INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN PLF 2007 -->
 
 # INDEMNITÉS DES REPRÉSENTANTS FRANÇAIS AU PARLEMENT EUROPÉEN
 
 Le service des «Indemnités des représentants français au Parlement européen» constitue une nouvelle dotation de la mission Pouvoirs publics. La rémunération des représentants français au Parlement européen était, en 2006, assurée par le programme «Action de la France en Europe et dans le monde» de la mission Action extérieure de l’Etat. Cette rémunération, qui s’apparente aux rémunérations des parlementaires nationaux, ne constitue pas une dépense de l’exécutif. L’imputation de cette charge financière sur la mission Pouvoirs publics constitue donc une mise en conformité de la dépense tant à l’organisation des pouvoirs publics qu’à la réalité de la gestion. Pour 2007, la dotation «Indemnités des représentants français au Parlement européen » s’élèvera à 8.022.500 €.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 31 -->
 
 ## RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES)
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLF 2007 -->
 
 # PRÉSIDENCE DE LA RÉPUBLIQUE
 
@@ -448,7 +428,6 @@ Les charges prévisionnelles pour 2007, d’un montant total de 32 283 988 € (
 - les charges des services, - la dotation du Président de la République, - les charges de personnel, - les impôts et taxes, - les charges exceptionnelles.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 33 -->
 
 ## CHARGES DES SERVICES
 
@@ -465,7 +444,6 @@ Les charges de personnel représentent 45 ,76 % des charges brutes, pour un mont
 - remboursement des rémunérations allouées aux personnels, au nombre de 64, mis à disposition de la Présidence, dans le cadre de conventions conclues avec divers organismes (La Poste, France Télécom, l’Assistance Publique-Hôpitaux de Paris, la Ville de Paris,…) (1 548 300 €) ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLF 2007 -->
 
 - salaires des 91 contractuels rémunérés sur les crédits de l’Elysée ; outre quelques collaborateurs de cabinet, ces contractuels exercent, à titre permanent, des fonctions de personnel de service ou de personnel administratif en remplacement des militaires du contingent (consécutivement à la suspension du service national) ; s’y ajoute un nombre variable de contractuels occasionnels recrutés pour les réceptions officielles (3 295 700 €) ;
 
@@ -484,7 +462,6 @@ Les charges exceptionnelles, d’un montant de 320 000 €, représentent près 
 Les produits divers sont évalués à 365 000 € (sans changement par rapport à 2006). Ce sont notamment les contributions des personnels au fonctionnement de la crèche et les intérêts du compte de dépôt de fonds au Trésor (sur ce compte, dont l’ouverture résulte d’une décision du ministère de l’économie et des finances du 15 juin 1981, sont assignées et effectuées toutes les opérations de recettes et de dépenses de la Présidence de la République). L’ensemble de ces ressources vient en déduction des charges (32 283 988 €) pour la détermination du montant des crédits nécessaires au fonctionnement de la Présidence de la République. Compte tenu du résultat « bénéficiaire » 2005 (135 383 €), la dotation 2007 nécessaire au fonctionnement de la Présidence de la République s’établit à 31 783 605 € (soit - 2,10 % par rapport au budget 2006 et - 0,05 % si l’on ne tient pas compte de l’effet de la taxe sur les salaires).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 35 -->
 
 ## ANNEXE
 
@@ -516,7 +493,6 @@ Les produits divers sont évalués à 365 000 € (sans changement par rapport �
 (*) services comportant plus de 10 collaborateurs
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLF 2007 -->
 
 # CONSEIL CONSTITUTIONNEL
 
@@ -547,7 +523,6 @@ Les dépenses de fonctionnement s’élèvent à 755.000 € au lieu de 765.000 
 - Aucun véhicule ne sera remplacé en 2007. Le parc automobile du Conseil constitutionnel est actuellement composé de neuf véhicules dont deux Renault Safrane et de sept Peugeot 607 dont le dernier acquis en juin 2005.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 37 -->
 
 - Le budget d’entretien des bâtiments est maintenu à 50.000 €.
 
@@ -570,7 +545,6 @@ Une dotation exceptionnelle de 1.709.000 € est demandée pour la deuxième pha
 \1. Contrôle des normes, 2. Elections (présidentielle et législatives), 3. Relations extérieures – formation, 4. Entretien – travaux, 5. Frais généraux. Le tableau ci-joint indique la répartition des cinq actions selon la nature des dépenses (dépenses relatives aux membres – dépenses relatives aux personnels – fonctionnement général de l’Institution).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLF 2007 -->
 
 ## RÉCAPITULATIF
 
@@ -622,7 +596,6 @@ Une dotation exceptionnelle de 1.709.000 € est demandée pour la deuxième pha
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 39 -->
 
 ## RÉPARTITION DES PERSONNELS DU CONSEIL CONSTITUTIONNEL : ANNÉE 2006
 
@@ -653,7 +626,6 @@ c) Service des relations extérieures : 4 personnes dont :
 1 chef de service – catégorie A – contractuel 2 chargées de mission – catégorie A – contractuelles 1 secrétaire – catégorie B – contractuelle.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLF 2007 -->
 
 d) Service de la documentation, de la bibliothèque et de l’Internet :
 
@@ -675,7 +647,6 @@ e) Service Administratif et financier : 6 personnes dont :
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 41 -->
 
 <!-- tableau id=p041-t114 pages=41 -->
 - **Titre** : PREVISIONS BUDGETAIRES POUR 2006 ET 2007
@@ -741,7 +712,6 @@ e) Service Administratif et financier : 6 personnes dont :
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pouvoirs publics RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) PLF 2007 -->
 
 # COUR DE JUSTICE DE LA RÉPUBLIQUE
 
@@ -786,7 +756,6 @@ La somme de 438 580 euros tient compte de l’application en cours d’année de
 Certains postes sont en légère augmentation. Cette augmentation tient compte de l’inflation. D’autres postes restent inchangés.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 RAPPORT RELATIF AUX BUDGETS DES POUVOIRS PUBLICS (HORS ASSEMBLÉES PARLEMENTAIRES) Pouvoirs publics 43 -->
 
 ## FRAIS DE JUSTICE
 

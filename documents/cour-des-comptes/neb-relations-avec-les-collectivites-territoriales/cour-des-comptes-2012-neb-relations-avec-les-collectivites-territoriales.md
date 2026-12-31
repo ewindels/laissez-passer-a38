@@ -34,7 +34,6 @@ errata: []
 #### MAI 2013
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Mission interministérielle
 
@@ -49,7 +48,6 @@ Programme 120 – Concours financiers aux départements
 Programme 122 – Concours spécifiques et administration
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RELATIONS AVEC LES -->
 
 <!-- sommaire -->
     - COLLECTIVITES TERRITORIALES — p. 3
@@ -77,7 +75,6 @@ Programme 122 – Concours spécifiques et administration
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 # Synthèse
 
@@ -100,7 +97,6 @@ Ainsi que la Cour l’a déjà antérieurement relevé, la spécificité de cett
 Si les dépenses des différents programmes sont pour l’essentiel d’intervention, la part des dotations dont l’utilisation n’est pas discrétionnaire est prépondérante. A l’inverse, le mode de gestion particulier appliqué aux crédits relatifs aux subventions pour travaux divers d’intérêt local, pour discrétionnaire que soit l’utilisation de ces crédits, limite également les marges de manœuvre du responsable de programme.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RELATIONS AVEC LES -->
 
 COLLECTIVITES TERRITORIALES                                                                  5
 
@@ -125,7 +121,6 @@ Recommandation 3 : Donner un caractère prioritaire au bon déploiement dans les
 Recommandation 4 : Mentionner en annexe au projet de loi de règlement des informations sur les dépenses imputées sur le programme 122 « Concours spécifiques et administration » au titre des « subventions pour travaux divers d’intérêt local ».
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -142,7 +137,6 @@ S’ajoute un deuxième ensemble dont la réalisation est liée à l’état d�
 Pour autant, la DETR et la DDU, dont les modalités de distributions sont précisément définies par la loi, ne sont pas des dotations discrétionnaires. S’agissant de la DETR, selon  l’article 2334-36 du
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RELATIONS AVEC LES -->
 
 COLLECTIVITES TERRITORIALES                                                                  7
 
@@ -157,7 +151,6 @@ Les dotations de la mission font partie de l’enveloppe des concours de l’Ét
 [^1]: 1 L’enveloppe dite « normée » des dotations dont le montant était stabilisé s’élevait à 50,5 Md€ en 2012.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## I - Une prévision budgétaire et une gestion infra-annuelle perfectibles
 
@@ -195,7 +188,6 @@ Les dotations de la mission font partie de l’enveloppe des concours de l’Ét
 Le total des crédits ouverts pour l’ensemble de la mission s’est élevé à 2,80 Md€ en AE et 2,76 Md€ en CP, soit davantage que les crédits votés en loi de finances initiale du fait de modifications apportées par les lois de finances rectificatives, mais également du fait de mouvements intervenus au cours de la gestion et notamment des reports de crédits.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE RELATIONS AVEC LES -->
 
 COLLECTIVITES TERRITORIALES                                                                  9
 
@@ -232,7 +224,6 @@ La consommation s’élève à 2,72 Md€ en AE et 2,66 Md€ en CP. Elle est en
 Le montant de crédits non consommé s’élève à plus de 50 M€ en AE et plus de 28 M€ en CP pour le programme 119 - Concours financiers aux communes et groupements de commune, soit respectivement 6 % et 4 % des crédits ouverts. Cette sous-consommation est constatée en dépit de plusieurs modifications intervenues au cours de la gestion pour diminuer le montant des crédits ouverts (- 32 M€ de CP). Elle s’explique par une faible consommation des crédits pour la DETR ainsi que pour  la DDU. Pour cette dernière avaient été prévus 50 M€ de crédits, mais seulement 34 M€ ont été consommés, ce qui représente néanmoins le double de la consommation 2011.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 L’exécution du programme 122 - Concours spécifiques et administration est également marquée par une forte sous consommation, 68 M€ en AE et 54 M€ en CP, soit respectivement 11 % et 9 % des crédits ouverts sur le programme. Ce dernier programme a fait l’objet d’accroissement de ses crédits à plusieurs reprises, par loi de finances rectificative et par décret d’avances, pour des montants presque aussi importants que le disponible constaté en fin d’année (45 M€ en AE et 60 M€ en CP). A l’inverse les deux premières lois de finances rectificatives ont annulé un peu moins de 4,8 M€. La consommation est néanmoins globalement en hausse pour ce programme par rapport à 2011 de plus de 40 M€ du fait de l’augmentation de la dotation globale de compensation pour la Nouvelle Calédonie qui est passée de 4 M€ en 2011 à 45 M€ en 2012.
 
@@ -247,7 +238,6 @@ La seule modification de périmètre intervenue en 2012 est la création d’un 
 En 2013, les concours versés aux communes et à leurs groupements au titre de leurs compétences en matière d’urbanisme et la compensation des charges résultant des contrats d’assurance contre les risques contentieux liés à la délivrance des autorisations d’utilisation du sol sont fusionnés au sein d’un seul concours de la dotation générale de décentralisation.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION COLLECTIVITES 11 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 Les crédits de la dotation globale de fonctionnement de la Nouvelle Calédonie, soit 82,5 M€, sont inscrits au sein du programme 122 - Concours spécifiques et administration, à la différence de l’ensemble de la dotation globale de fonctionnement des autres collectivités territoriales, regroupé au sein des prélèvements sur recettes pour un montant de 41,4 Md€.
 
@@ -262,7 +252,6 @@ Le cas de la dotation de développement urbain (DDU) montre qu’il peut exister
 L’action « aides exceptionnelles aux collectivités locales » au sein du programme 122 Concours spécifiques et administration est constituée majoritairement par les subventions versées au titre des travaux divers d’intérêt local, pour lesquelles les crédits sont majoritairement ouverts suite à des amendements au cours de la discussion de la loi de finances initiale. Ces crédits sont votés en AE égales aux CP mais lors de la gestion les AE et les CP sont délégués de manière différenciée. Par ailleurs on constate un écart entre le vote de la loi de finances, la programmation budgétaire initiale, la prévision d’exécution, les crédits ouverts et la consommation finale.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t258 pages=12 -->
 - **Titre** : Programmation et évolution des crédits de « subventions pour travaux divers d’intérêt local »
@@ -287,7 +276,6 @@ Plusieurs autres dispositifs inscrits au sein de la même action de ce programme
 Ceci est particulièrement marqué pour les subventions relatives à la réparation des conséquences calamités publiques. En effet aucun crédit n’est ouvert par la loi de finances initiale pour ces subventions car il est considéré que leur montant de ces subventions, par nature aléatoire, ne peut être estimée a priori, en revanche des crédits sont ouverts au cours de l’année, si besoin est, par décret d’avances. Ce raisonnement trouve une limite dans la mesure où la programmation budgétaire initiale montre une prévision de dépenses, au demeurant très différente en AE (5,3 M€) et en CP (22 M€).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION COLLECTIVITES 13 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 De même, aucun crédit n’a été ouvert en loi de finances initiale pour l’aide aux communes touchées par les restructurations de la défense, ce fonds ayant été doté de 25 M€ par trois lois de finances antérieures. La mise en œuvre progressive des restructurations des sites de défense et le délai d’évaluation de leur impact sur les finances locales expliquent ce décalage entre l’ouverture des crédits et leur consommation. Toutefois, la prévision d’exécution annuelle associée à la programmation budgétaire initiale de 2012 prévoyait une dépense de 16,8 M€ en AE et en CP alors qu’il n’a été attribué qu’un montant de 5,65 M€, à la suite d’un arbitrage tardif, sur lequel 2,79 M€ seulement ont été mandatés. Le solde, qui sera imputé sur la gestion 2013, représente un report de charges d’un montant de 2,86 M€.
 
@@ -315,7 +303,6 @@ La programmation des aides aux communes en difficulté financière, des aides au
 Il existe ainsi un paradoxe dans la programmation du programme 122 - Concours spécifiques et administration. La programmation initiale semble insuffisante au titre des derniers dispositifs cités mais les crédits ouverts au cours de l’année pour l’ensemble du programme, qui visent à couvrir des besoins mieux connus, ne sont finalement pas consommés en totalité.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Recommandation 1 : Adapter la programmation des crédits pour les « aides exceptionnelles aux collectivités locales » du programme 122.
 
@@ -344,7 +331,6 @@ Le programme 122 - Concours spécifiques et administration est exonéré de mise
 S’il peut apparaître difficile de faire porter la mise en réserve sur la seule partie des dotations susceptibles de la supporter in fine, il conviendrait de mesurer plus tôt les besoins de levée de réserve et de procéder à cette levée à une date plus précoce.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION COLLECTIVITES 15 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 Recommandation 2 : mesurer plus tôt les besoins de levée de réserve et procéder à cette levée à une date plus précoce.
 
@@ -363,7 +349,6 @@ Le programme 119 - Concours financiers aux communes et groupements de commune a 
 Pour le programme 120 - Concours financiers aux départements ce report s’est élevé à 26,3 M€ d’AE et 14,75 M€ de CP. Ces deux reports ont été strictement égaux au plafond de 3% autorisé. Le solde non consommé de l’exercice 2011 a ainsi été écrêté en crédits de paiement à hauteur de 11,8 M€ pour le programme 119 - Concours financiers aux communes et groupements de commune et à hauteur de 10,8 M€ pour le programme 120 - Concours financiers aux départements.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le report effectué pour le programme 120 - Concours financiers aux départements devait correspondre à des crédits qui n’avaient pas été délégués au titre du solde de la fraction principale de la dotation globale d’équipement. Certains conseils généraux n’avaient pu fournir à temps les états récapitulatifs relatifs aux dépenses et subventions du dernier trimestre de l’année 2011. La charte de gestion du programme prévoyait une délégation de crédits en début d’année 2012 pour permettre de solder ces dossiers. Cependant un montant équivalent d’AE et de CP a été annulé par la loi de finances rectificative du 14 mars 2012, pour ce même programme, à la même période de l’année. Cette annulation suggère que le report des AE n’était pas indispensable. À cet égard le report des AE devrait être exceptionnel et correspondre au cas où celles-ci ont été affectées sans être consommées.
 
@@ -394,7 +379,6 @@ de fin d’année
 Le décret d’avances n° 2012-1333 du 30 novembre 2012 a conduit à l’annulation de crédits à hauteur de 1,2 M€ en AE et 22 M€ en CP pour le programme 119 - Concours financiers aux communes et groupements de commune, de 5,2 M€ en AE et 8,2 M€ en CP pour le programme 120 - Concours financiers aux départements. Les crédits ainsi annulés étaient sans emploi, car la consommation des différentes dotations d’équipement de ces deux programmes a été inférieure à celle prévue.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION COLLECTIVITES 17 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 Le programme 122 - Concours spécifiques et administration a bénéficié quant à lui d’une ouverture de 19,7 M€ d’AE et 34,5 M€ de CP. Ces crédits étaient destinés, dans leur intégralité pour les AE et à hauteur de 14,3 M€ pour les CP, à financer les dépenses constatées au titre des calamités publiques. Le solde des ouvertures de crédits de paiement était lié à des besoins complémentaires pour couvrir des engagements antérieurs de subventions pour les « travaux divers d’intérêts local » « dont l’étalement dans le temps rendent difficile une estimation précise des besoins de crédits de paiement de l’année ».
 
@@ -409,7 +393,6 @@ Ces deux constats sont à mettre en regard des autres éléments qui ont affect�
 [^2]: 2 La différence est due à des transferts de crédits entre BOP du programme 122 et notamment au remboursement d’un prêt de 6,3 M€ permettant de couvrir les besoins complémentaires en CP de la fin de gestion 2011.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 c) Deux premières lois de finances rectificatives annulant des crédits
 
@@ -426,7 +409,6 @@ La dernière loi de finances rectificative a au contraire ouvert des crédits su
 Les ouvertures en loi de finances rectificative sont traditionnelles pour tenir compte des ajustements de la dotation générale de décentralisation. Cette solution est cependant peu satisfaisante alors  qu’il reste des crédits disponibles au sein des programmes (à l’exception du programme 121 - Concours financiers aux régions) et que ces mêmes programmes ont été soumis à annulation lors de la première loi de finances rectificative. Les montants ouverts au titre des programmes 119 - Concours financiers aux communes et groupements de commune et 120 - Concours financiers aux départements sont très faibles, respectivement 78 946 € et 717 562 €.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION COLLECTIVITES 19 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 L’administration fait valoir qu’elle ne procède que de façon très exceptionnelle à l'abondement des crédits de dotation globale de décentralisation dus aux collectivités, par fongibilité avec ceux disponibles sur d'autres lignes. Elle considère que, les droits à compensation des charges transférées étant constitutionnellement dus, il est nécessaire d’ouvrir les crédits par la loi de finances afin que la Parlement ait les moyens de contrôler le respect par l'Etat de son obligation constitutionnelle. Cette ouverture en loi de finances permet par ailleurs d’utiliser des dispositions opposables pour justifier « légalement » de l'ouverture des compensations dues. Enfin, les besoins en crédits  ne sont très majoritairement connus qu’en fin d'année, lorsque les ministères décentralisateurs ont recueilli et exploité les données nécessaires à leur calcul.
 
@@ -437,7 +419,6 @@ L’ouverture de 25,4 M€ sur le programme 122 - Concours spécifiques et admin
 Les programmes de la mission ne disposant pas de crédits de personnel aucune fongibilité asymétrique n’est possible. La fongibilité interne au sein des crédits autres que ceux de personnel est peu utilisée puisque des ouvertures complémentaires sont demandées au cours de la gestion alors même que des crédits sont disponibles. L’ouverture par décret d’avances de crédits pour le paiement des subventions pour « travaux divers d’intérêt local » en est une illustration. Les gestionnaires ont cependant eu recours à la fongibilité en utilisant les crédits disponibles de la dotation de développement urbain pour compenser les crédits annulés au titre de la dotation générale de décentralisation du programme 119 - Concours financiers aux communes et groupements de commune.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## II - Des dépenses d’intervention de nature spécifique
 
@@ -456,7 +437,6 @@ Elles correspondent aux dépenses de fonctionnement de la direction générale d
 L’essentiel de la dépense de fonctionnement et d’investissement du programme (1,7 M€) est dû au système d’information et de communication. Deux applications informatiques majeures sont en effet essentielles à l’accomplissement des missions de la direction générale des collectivités locales :
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION COLLECTIVITES 21 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 - ACTES (aide au contrôle de légalité dématérialisé) dont le module ACTES BUDGETAIRES a été déployé dans les préfectures depuis 2011 qui permet la transmission nécessaire au contrôle budgétaire simultanément au comptable via HELIOS ; l’administration indique que le déploiement opéré en 2012 a nécessité la formation et le soutien des collectivités et des adaptations ;
 
@@ -471,7 +451,6 @@ L’interface de Colbert départemental avec CHORUS demeure toutefois incomplèt
 Cette absence d’interfaçage complet est une source de difficulté pour le contrôleur budgétaire et comptable (CBCM) du ministère de l’intérieur, chargé depuis 2012 du suivi du versement et des indus au titre des différentes dotations financées par prélèvement sur les recettes de l’Etat.  En l’absence d’interfaçage, le CBCM doit en effet passer manuellement dans CHORUS deux écritures, la première pour constater le prélèvement sur recettes, la seconde pour constater la charge d’intervention. Des décalages sont par ailleurs constatés entre les écritures du comptable central et celles des comptables locaux au titre des fonds de péréquation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Recommandation 3 : Donner un caractère prioritaire au bon déploiement dans les services de l’outil Colbert départemental et veiller à son interfaçage total avec CHORUS.
 
@@ -490,7 +469,6 @@ La gestion de ces diverses dotations s’inscrit dans le cadre de l’enveloppe 
 [^3]: 3 Ces trois dotations représentent environ 90 % des crédits.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION COLLECTIVITES 23 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 #### 2 - Le cas particulier des « subventions pour travaux divers d’intérêt local »
 
@@ -518,7 +496,6 @@ La répartition des crédits par département est donnée en annexe. Elle montre
 La totalité des 32 départements ayant bénéficié en 2012 d’un apport supérieur à 1,5 fois la moyenne (soit plus de 3,12 € par habitant) avait été dans cette situation en moyenne au cours de la période 2008 2012, sans qu’aucune information ne soit donnée sur la situation particulière des communes de ces départements qui pourrait justifier ce traitement durablement plus avantageux.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Par comparaison, la moyenne de DETR par habitant4 s’est établie à 8 € en 2012 pour un maximum de 45,9 € et un minimum de zéro. Le nombre de départements ayant bénéficié d’un montant de subventions compris entre 0,5 et 1,5 fois la moyenne s’est élevé à 45, tandis que 43 départements ont perçu un montant supérieur à 1,5 fois la moyenne nationale. Sur ces 43 départements, 41 ont été en moyenne dans cette situation entre 20105 et 2012.
 
@@ -533,7 +510,6 @@ Une seule dépense fiscale, créée en 2008, est rattachée à un des programmes
 Depuis 2012, le chiffrage s’appuie d’une part, sur le coût des achats de sel nécessaire aux opérations de déneigement et, d’autre part, sur la part de ces achats dans le total des coûts des opérations de déneigement. 4 Pour la DETR l’administration utilise le critère de population « DGF » incluant les résidents secondaires, pour les TDIL l’analyse de la Cour a toujours pris comme référence la population INSEE. 5 Pour 2010, il a été effectué la somme des subventions de dotation globale d’équipement des communes et de dotation de développement rural. 6 En particulier, en application de cet article : « Sont joints au projet de loi de règlement … 4° Les rapports annuels de performances faisant connaître, par programme … les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés. »
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION COLLECTIVITES 25 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 Son enjeu budgétaire est limité ; curieusement le chiffrage n’a pas varié au cours des trois dernières années.
 
@@ -550,7 +526,6 @@ Les crédits nécessaires à ce fonds ont été ouverts par la dernière loi de 
 En outre, le versement à l’agence de services et de paiement de 50 M€ et la délégation de la gestion du « fonds » à celle-ci déroge au principe de l’unité budgétaire ; cette dérogation permettra de reporter de fait des crédits sans autorisation parlementaire. L’information du Parlement sur l’emploi de ce fonds devra néanmoins être assurée, nonobstant le mode de gestion choisi.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### B - Une démarche de performance partielle
 
@@ -569,7 +544,6 @@ La cible a été portée à 65 % en 2010, mais celle-ci n’a jamais été attei
 Le second indicateur se rapporte à l’objectif de accroître le montant financier de la péréquation pour chaque catégorie de collectivité. Il n’est pas lié aux programmes de la mission. Il se rattache aux cinq sous-indicateurs de l’annexe du projet annuel de performance consacrés aux prélèvements sur recettes. Il mesure d’une part la péréquation verticale interne aux dotations de l’État, d’autre part la péréquation horizontale, c'est-à-dire les ressources transférées entre collectivités (cf. infra).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION COLLECTIVITES 27 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 #### 2 - Les autres éléments de performance
 
@@ -590,7 +564,6 @@ Le projet annuel de performance contient une annexe présentant des indicateurs 
 L’objectif « Garantir une gestion des dotations adaptée aux contraintes des collectivités locales » comporte deux indicateurs. Le premier indicateur, auparavant associé à l’action 2 « Administration des relations avec les collectivités territoriales » du programme 122 - Concours spécifiques et administration est établi en fonction du nombre, du montant moyen et du volume des rectifications opérées en cours d’année sur le calcul des dotations. La cible est fixée à moins de deux cent rectifications pour un montant moyen inférieur à 30 000 €. Vingt-deux rectifications avaient été nécessaires en 2010, cent-dix-sept en 2011. Vingt-quatre rectifications ont été effectuées en 2012 pour un montant moyen de 51 010 €.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Le deuxième indicateur porte sur les dates de communication des deux parts de la DGF, soit la part forfaitaire et la part péréquation. La cible, fixée respectivement avant le 15 février et avant le 20 mars n’avait pas été tenue en 2011, puisque ces communications étaient intervenues le 8 et le 14 avril. Elle n’a pas été tenue non plus en 2012 puisque les notifications sont intervenues respectivement le 30 mars et le 12 avril.
 
@@ -605,7 +578,6 @@ Le deuxième indicateur porte sur la péréquation horizontale, il est lui-même
 Le premier indicateur rapporte le montant de péréquation communale au pourcentage de la somme des potentiels financiers agrégés. La cible fixée pour 2012 était de 0,66 % ; le résultat a été de 0,56 % en 2012. Le montant de péréquation au titre du fonds de péréquation communale et intercommunale (FPIC) est fixé par la loi en volume et sa progression est d’ores et déjà fixée, en revanche le potentiel financier des communes et intercommunalités est susceptible d’évoluer. Il semble par ailleurs nécessaire de tenir compte des évolutions législatives qui affectent le calcul du potentiel financier lesquelles sont susceptibles de jouer sur l’indicateur lui-même.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION COLLECTIVITES 29 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 Le deuxième indicateur rapporte le montant de péréquation des droits de mutation à titre onéreux entre les départements au total des droits de mutation perçus par eux. L’objectif a été fixé à 6,22 % en 2012 ; le résultat s’est établi à 6,77 %. Le montant des droits de mutation est directement lié à la conjoncture économique, celui du montant la péréquation résulte des modalités de calcul établis par la loi de finances. En 2012, le fonds de péréquation a été doté de 580 M€ dont 120 M€ ont été mis en réserve par le comité des finances locales.
 
@@ -618,7 +590,6 @@ D’autres dispositifs de péréquation ont été créés par la loi et entreron
 L’annexe précitée contient enfin trois indicateurs liés à l’objectif « Renforcer et achever la couverture du territoire par l’intercommunalité ». Le premier indicateur mesure la proportion de la population et des communes couvertes par l’intercommunalité, le deuxième indique le niveau du coefficient d’intégration fiscale des groupements à fiscalité propre, le troisième mesure le rapport entre la population regroupée dans des intercommunalités à fiscalité professionnelle unique et la population regroupée dans des intercommunalités.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ### C - La soutenabilité budgétaire
 
@@ -651,7 +622,6 @@ Les restes à payer au 31 décembre 2012 s’élevaient à 1,26 Md€ pour le pr
 Les restes à payer s’élevaient à 415,09 M€ au 31 décembre 2012 pour le programme 122 - Concours spécifiques et administration soit un accroissement de 12 % par rapport à ceux constatés au 31 décembre 2011, lesquels s’élevaient à 371 M€. Cette tendance est d’autant plus préoccupante que ces crédits font l’objet de nombreux abondements en loi de finances initiale ou rectificative.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION COLLECTIVITES 31 INTERMINISTERIELLE RELATIONS TERRITORIALES AVEC LES -->
 
 Les charges à payer, ont progressé en 2012, passant de 35 M€ à 50,4 M€ ; elles restent cependant inférieures à celles constatées à la fin de l’exercice 2010 (70 M€).
 
@@ -676,7 +646,6 @@ Au titre de 2011, la Cour avait formulé quatre recommandations :
 -prendre les dispositions pour payer les dettes exigibles avant la fin de la gestion.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les éléments transmis par l’administration permettent de considérer qu’il a été satisfait à la première. La deuxième recommandation, qui n’a pas été suivie d’effet, est réitérée. Par ailleurs, les informations portées à la connaissance de la Cour la conduisent à ne pas réitérer sa quatrième recommandation.
 

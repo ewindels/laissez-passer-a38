@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -124,7 +123,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## MÉDIAS, LIVRE ET INDUSTRIES CULTURELLES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias livre et industries culturelles Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -143,7 +141,6 @@ Des mesures d’urgence ont été mises en place pour garantir la continuité de
 Les aides au pluralisme, qui constituent le cœur du soutien public historique au secteur sont renforcées, avec la mise en place d’une aide au pluralisme des services de presse en ligne d’information politique et générale et d’une aide pérenne à la presse ultra-marine. L’État apporte également un appui transversal à l’ensemble du secteur par le financement de l’Agence France-Presse, laquelle a bénéficié en 2019 et 2020 d’un soutien exceptionnel pour accompagner son plan de transformation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Médias livre et industries culturelles Mission 9 -->
 
 Dans le prolongement de l’appel à projets conduit avec succès en 2015 a été créé en 2016 un fonds de soutien pérenne en faveur des médias d’information sociale de proximité. Ces médias, souvent nouveaux ou de petite taille, sont notamment ceux qui agissent à destination des jeunes et dans les quartiers prioritaires de la politique de la ville, ou encore dans les territoires ruraux. Ils apportent ainsi une contribution essentielle au lien social de proximité. Ils continueront d’être soutenus en 2021.
 
@@ -164,7 +161,6 @@ Enfin, le ministère de la Culture continue de développer le soutien à l’ent
 L’année 2021 sera marquée par la mise en œuvre du plan de relance de la filière presse. Ainsi, en premier lieu, en complément des aides au pluralisme existantes, réservées aux titres papier, une aide pérenne sera instaurée en faveur des services de presse en ligne d’information politique et générale, à hauteur de 4 M€ par an. De plus, une aide pérenne sera créée à destination spécifique des titres de presse ultramarins, à hauteur de 2 M€ par an, tandis que l’aide aux publications à faibles ressources publicitaires sera rehaussée, avec un abondement supplémentaire d’1,2 M€. Ces mesures seront inscrites au PLF 2021. Un crédit d’impôt sur les abonnements à la presse d’information politique et générale a par ailleurs été mis en place des 2020, en loi de finances rectificative (LFR), afin de faire bénéficier les nouveaux abonnés d’une réduction d’impôt de 30 % du montant de l’abonnement. Cette mesure, dont le coût en année pleine est estimé à 60 M€, est destinée à reconstituer le lectorat des titres de presse, dont les recettes d’abonnement représentent les ressources les plus pérennes. Elle sera reconduite dans le PLF 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias livre et industries culturelles Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 Pour ce qui concerne la politique en faveur du livre et de la lecture, outre la priorité accordée au soutien et à la relance de l’activité économique dans le cadre du plan de relance, l’ambition de la politique de l’État en la matière continue à s’incarner à travers l’activité de ses établissements publics. Ainsi, la Bibliothèque nationale de France (BnF) verra ses crédits de fonctionnement augmenter de 1,5 % (+2,8 M€). Cette progression s’explique par l’augmentation de sa subvention pour charges de service public de 2 M€ afin de garantir à l’établissement le bon accomplissement de ses missions et de 0,766 M€ supplémentaires pour contribuer au plan de rattrapage indemnitaire ministériel. Par ailleurs, la dotation d’investissement de la BnF sera augmentée de 4 M€ (en AE/CP) pour contribuer au financement des besoins complémentaires liés au parachèvement des travaux de réhabilitation du site Richelieu. La rénovation du site Richelieu, qui constitue l’un des grands projets immobiliers du ministère de la culture, et dont la seconde phase s’est ouverte en 2017, sera menée à son terme afin d’assurer la restauration complète des bâtiments et des équipements mais également de moderniser l’offre de services aux publics. La fin des travaux de la phase 2 est prévue à la fin du premier trimestre 2021. L’année 2021 sera également marquée par le début des travaux de rénovation partielle des espaces de lecture de la Bibliothèque publique d’information (Bpi), établissement public pilote en matière de lecture publique. Enfin, La budgétisation des ressources du Cnl en 2019 a permis la sécurisation de son financement. Le montant des crédits alloués à l’établissement en 2021 lui permettra de couvrir ses dépenses de fonctionnement comme d’investissement courant et l’ensemble des interventions correspondant à sa mission de soutien au secteur professionnel du livre.
 
@@ -179,7 +175,6 @@ Concernant plus largement l’ensemble des industries culturelles, l’évolutio
 Dans le domaine de la musique enregistrée, le CNM devrait atteindre en 2021 son périmètre de fonctionnement complet dans la mesure où les quatre associations d’intérêt général de la filière, citées dans la loi du 30 octobre 2019 créant le CNM, devraient avoir prononcé à cette fin leur dissolution, permettant à l’établissement de développer l’ensemble de ses missions, notamment dans le soutien à la création, à l’export ou à l’innovation.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Médias livre et industries culturelles Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -215,7 +210,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -245,7 +239,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Médias livre et industries culturelles Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -280,7 +273,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -331,7 +323,6 @@ S’agissant du livre et de la lecture, la stratégie de l’État poursuit deux
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Presse et médias Programme n° 180 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -360,7 +351,6 @@ Pour demeurer pertinent et efficient, le système des aides à la presse continu
 Afin d’élargir le soutien au pluralisme, l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (en 2015) puis l’aide à la presse hebdomadaire régionale (en 2016) ont été étendues aux titres de périodicité plus longue. Ainsi, les crédits consacrés aux aides au pluralisme ont progressé de 40 % entre 2015 et 2017, effort inédit à la hauteur de l’enjeu. Si les LFI 2018, 2019 et 2020 ont stabilisé ces crédits, sanctuarisant ainsi l’aide au pluralisme, cœur de l’action des pouvoirs publics en faveur de la presse, le PLF 2021 prévoit une augmentation de 43 % des crédits alloués aux aides au pluralisme. Cela s’explique par la création de deux nouvelles aides, pour les titres ultramarins et les services de presse en ligne, mais aussi par le renforcement de l’aide aux publications nationales d’information politique et générale à faibles ressources publicitaires.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Presse et médias Programme n° 180 17 -->
 
 Parallèlement, le fonds de soutien à l’émergence et à l’innovation dans la presse, créé en 2016, a atteint sa pleine maturité et intervient à travers trois dispositifs complémentaires : l’accompagnement des titres nouveaux par des bourses d’émergence, le soutien des programmes d’incubation tous médias confondus, ainsi que le lancement de programmes de recherche et développement dans le secteur. Il s’agit d’un changement notable de perspective puisque, désormais, l’action des pouvoirs publics ne vise plus seulement à préserver les conditions existantes du pluralisme, mais également à le renforcer.
 
@@ -379,7 +369,6 @@ Figurent également au sein du programme 180 « Presse et médias » les créd
 Outre l’existence de tarifs postaux spécifiques et bonifiés, les aides indirectes à la presse sont complétées par une série de dépenses fiscales. Les publications de presse sont assujetties au taux particulier de TVA de 2,1 % en métropole (1,05 % en Guadeloupe, en Martinique et à la Réunion). Ce dispositif fiscal, étendu par mesure d’équité depuis 2014 aux services de presse en ligne, a représenté (par rapport au taux réduit de 5,5  %) une dépense réévaluée à 220 M€ en 2017, 180 M€ en 2018 et estimée à 170 M€ pour 2019. Fruit de la mobilisation de la France auprès des instances européennes, cette harmonisation à la baisse du taux de TVA sur les services de presse en ligne a été adoptée en octobre 2018. D’autres dépenses fiscales et sociales concourent par ailleurs au soutien du secteur de la presse telles que l’exonération de contribution économique territoriale, l’exonération d’impôts sur le revenu de l’allocation pour frais d’emploi des journalistes ou diverses exonérations de charges sociales. La mise en place du crédit d’impôt pour les abonnements à la presse d’information politique et générale est quant à elle estimée à 60  M€ par an en année pleine.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse et médias Programme n° 180 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Complémentaires de la presse écrite et des autres médias professionnels, les médias de proximité (publications, sites de presse en ligne, webtélés, webradios...) non professionnels, citoyens et participatifs, contribuent de manière croissante à la vitalité du débat démocratique, en donnant la parole aux habitants des territoires, urbains et ruraux, et en favorisant son partage dans l’espace public. Le ministère de la culture a décidé d’engager une politique volontariste et durable en leur faveur. La dotation du fonds de soutien aux médias d’information sociale de proximité inscrite au PLF 2021 est en augmentation de 0,25 M€ par rapport aux années précédentes (1,8 M€).
 
@@ -410,7 +399,6 @@ Enfin, les crédits alloués à la radio franco-marocaine Médi1 par l’interm�
 ### INDICATEUR 4.1 Part des subventions sélectives au sein du Fonds de soutien à l'expression radiophonique
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 19 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -454,7 +442,6 @@ La croissance de la vidéo devrait continuer en 2020 (+16 %), notamment en rais
 Le chiffre d’affaires dans les régions Hors Europe est marqué par la crise sanitaire et devrait être inférieur de -6,5  % à la prévision initiale, tout en progressant par rapport à 2019. La croissance devrait s’établir à 0,6  % malgré la crise sanitaire, notamment grâce à l'Investigation numérique qui devient l’un des principaux relais de croissance de l’Agence et dont les produits sont supérieurs au budget de 1,2 M€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 À l'exception de l'Asie et d’AFP Services (implantée en Allemagne), l'ensemble des régions devrait être en progression par rapport à 2019 : +5 % pour l’Afrique, +6,9 % pour l’Amérique Latine et +7,7 % pour l’Amérique du Nord. La région Moyen-Orient Afrique du nord est, quant à elle, stable à +0,1 %.
 
@@ -487,7 +474,6 @@ Les charges d’exploitation brutes devraient baisser entre 2019 et 2020 de prè
 Le budget comportait également 2 M€ de charges liées aux événements spéciaux (Euro et JO) qui auront finalement lieu en 2021
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 21 -->
 
 ### OBJECTIF mission
 
@@ -523,7 +509,6 @@ Le second sous-indicateur quantifie l’évolution du nombre de visites des site
 Le contexte actuel, marqué par la crise sanitaire, laisse présager une hausse significative de la « Prévision actualisée 2020 » (confirmée par les chiffres consolidés du premier semestre), qui devrait se poursuivre en 2021.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -564,7 +549,6 @@ L’année 2019 a marqué, à droit constant, une hausse significative de l’ef
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Presse et médias Programme n° 180 23 -->
 
 Précisions méthodologiques
 
@@ -597,7 +581,6 @@ L’objectif « Soutenir les efforts des radios associatives dans leurs mission
 L’indicateur 4.1 « Part des subventions sélectives au sein du Fonds de soutien à l’expression radiophonique » rattaché à cet objectif s’attache à mesurer l’impact de la subvention sélective au regard de la réforme de 2015. Le sous-indicateur retenu correspond au montant total de subventions sélectives rapporté au budget annuel du FSER.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse et médias Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Cet indicateur est complété par des indicateurs de suivi supplémentaires, non assortis de cibles mais dont l’évolution permet d’éclairer le Parlement.
 
@@ -636,7 +619,6 @@ La part du budget du FSER consacrée aux subventions sélectives traduit le cara
 La cible de 20 % des crédits consacrés à la subvention sélective est maintenue en 2021.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -669,7 +651,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -700,7 +681,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 27 -->
 
 <!-- tableau id=p027-t226 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -717,7 +697,6 @@ La cible de 20 % des crédits consacrés à la subvention sélective est mainte
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -749,7 +728,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Presse et médias Programme n° 180 29 -->
 
 <!-- tableau id=p029-t337 pages=29 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -773,7 +751,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse et médias Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p030-t150 pages=30 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -787,7 +764,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 31 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -821,7 +797,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 38 000 € en AE=CP sont transférés vers le programme 131 « Création » pour abonder le fonds photographie du Centre national de la photographie.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -861,7 +836,6 @@ S’agissant des aides à la presse, l’écart entre la consommation d’AE et 
 En effet, les subventions accordées et engagées au titre de ces aides ne sont effectivement payées, par tranches, qu’à réception des factures correspondantes attestant de la réalisation des investissements aidés. Les opérations de paiement s’étendent donc sur plusieurs mois, voire plusieurs années, en fonction du rythme d’investissement des entreprises.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 33 -->
 
 Dans le cadre du nouveau fonds de soutien à l’émergence et à l’innovation dans la presse (FSEIP), les versements sont effectués en deux fois (bourses d’émergence, programmes d’incubation) ou trois fois (programmes de recherche et développement), après remise d’un rapport d’étape par les bénéficiaires, ce qui peut aboutir à des paiements sur plusieurs années.
 
@@ -882,7 +856,6 @@ Le solde des AE 2021 non couverts par des paiements au 31 décembre 2021, esti
 La différence importante observée entre les « Engagements sur années antérieures non couverts par des paiements au 31/12/2019 » du RAP 2019 (42 963 004 €) et l’« Évaluation des engagements non couverts par des paiements au 31/12/2020 » du PAP 2021 (22 202 585 €) s’explique par le travail important de « nettoyage », initié dès 2015 et poursuivi les années suivantes, qui permet d’identifier, parmi les restes à payer du programme, les engagements antérieurs à 2020 qui ne donneront plus lieu à des paiements et qui donc font l’objet de retraits d’engagement avant d’être clôturés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -922,7 +895,6 @@ Le versement au titre de la convention d’abonnement reste stable (21,7 M€).
 La compensation des MIG relève de la catégorie 62 (transferts aux entreprises) et les abonnements relèvent de la catégorie 31 (dépenses de fonctionnement autres que celles de personnel).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 35 -->
 
 ### ACTION 40,9 %
 
@@ -980,7 +952,6 @@ Transferts aux entreprises 117 936 325 117 936 325
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### *SOUS-ACTION 01 : AIDES À LA DIFFUSION (39,39 M€)
 
@@ -1007,7 +978,6 @@ Le montant total de la dotation pour financer le fonds d’aide au portage de la
 En complément de l’aide au portage, le souhait de renforcer le soutien au développement de ce mode de distribution s’est traduit par l’adoption, en loi de finances rectificative du 20 avril 2009, d’un dispositif d’appui à l’activité des vendeurs-colporteurs (VCP) et porteurs de presse. La mesure conduit à compenser à la Sécurité sociale l’exonération de charges patronales sur les rémunérations des VCP et porteurs, ce qui permet de mettre fin aux situations de « travail au noir » et d’accompagner l’aide au portage.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 37 -->
 
 Les bénéficiaires sont les VCP ou porteurs de presse effectuant sur la voie publique ou par portage à domicile la vente de publications quotidiennes et assimilées, au sens de l’article 39 bis A du code général des impôts, ainsi que d’hebdomadaires d’information politique et générale (depuis 2014). L’exonération est applicable aux employeurs pour les porteurs de presse payante et pour les porteurs de presse gratuite, au titre de leur rémunération effective relative à l’activité de portage de presse. Il s’agit ainsi d’une dépense de « guichet », versée automatiquement aux acteurs remplissant les conditions. L’organisme gestionnaire en est l’Agence centrale des organismes de sécurité sociale (ACOSS).
 
@@ -1044,7 +1014,6 @@ L’aide attribuée au titre de la 1ère section du fonds bénéficie aux quoti
 L’aide attribuée au titre de la 2e section bénéficie à des quotidiens qui ne sont pas éligibles à la première section sur la base du critère du prix.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 L’aide attribuée au titre de la 3e section bénéficie à des quotidiens qui ont bénéficié d’une aide au titre de la première section pendant au moins trois années, mais ne peuvent plus en bénéficier du fait de leur prix ou de leurs recettes publicitaires, et dont les recettes de publicité représentent moins de 35 % des recettes totales de l’entreprise.
 
@@ -1092,7 +1061,6 @@ L’aide attribuée au titre de la 2e section bénéficie à des quotidiens loc
 Le total des crédits pour financer l’aide aux QFRPA est fixé à 1,40 M€ en 2021, comme les années précédentes.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 39 -->
 
 <!-- tableau id=p039-t152 pages=39 -->
 - **Titre** : Le nombre de bénéficiaires devrait rester stable en 2020 par rapport à 2019, soit 13  bénéficiaires. Le montant moyen de l’aide sera alors de 107 692 €.
@@ -1140,7 +1108,6 @@ Nouvellement inscrite au PLF 2021, avec une dotation de 2 M€, l’aide au plu
 - une aide spécifique au titres ultramarins créée par décret dès 2020, afin de répondre à la situation particulière de la presse ultramarine et en conformité avec l’article 73 de la Constitution (adaptations pour l’outre-mer). Cette aide sera étendue à l’ensemble des titres d’IPG des DROM, des collectivités d’outre-mer et de Polynésie Française de toute périodicité. Une quinzaine de titres seront a priori concernés. Son attribution pourra être liée au nombre d’exemplaires vendus, qu’il s’agisse de vente au numéro ou d’abonnements portés et postés.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Le montant annuel de cette aide s’élèvera à 1,3 M€, soit une aide moyenne annuelle par titre de 100 000 à 130 000 € par an, qui leur permettra de se rapprocher du niveau d’aides des titres édités dans l’hexagone ;
 
@@ -1171,7 +1138,6 @@ La 1ère section, dotée de 27 M€ en 2021, correspond à l’aide à la dist
 La 2e section de l’aide à la distribution de la presse, qui sera dotée de 0,85 M€ en 2021, correspond à l’aide à la distribution de la presse française à l’étranger. Elle a pour objet d’encourager la réduction du coût de transport à l’étranger des titres diffusés par vente au numéro. Afin de renforcer son impact, cette section est prioritairement ciblée sur des zones géographiques déterminées par le directeur général des médias et des industries culturelles (Afrique sub-saharienne, Europe hors UE et Maghreb) et ne concerne désormais que la seule presse d’information politique et générale. Comme précisé pour la sous-action 2-4, un rehaussement de 0,7 M€ interviendra pour la distribution de la presse nationale dans les territoires ultra-marins (cette enveloppe complémentaire est cependant comptabilisée dans la sous-action 2-4).
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 41 -->
 
 - Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse (6 M€)
 
@@ -1198,7 +1164,6 @@ Le fonds se compose de trois dispositifs d’intervention :
 - le lancement d’appels à projets pour des programmes d’incubation, dédiés aux médias émergents, visant à renforcer le dynamisme et l’attractivité de l’entrepreneuriat de presse. Ces programmes d’incubation sont très attentifs aux moyens d’hébergement, mais aussi de conseil et de formation aux entrepreneurs dans les médias, entendus au sens le plus large (titres de presse papier, sites de presse en ligne, mais aussi radios, télévisions, webradios, webtélés…) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 - le lancement d’appels à projets portant sur la réalisation de programmes de recherche innovants, définis avec les acteurs du secteur de la presse. Ils permettent de développer une expertise sur des thèmes au cœur des mutations du secteur (monétisation de l’information, big data...) et aux retombées positives sur tous les acteurs de la presse.
 
@@ -1237,7 +1202,6 @@ En 2020, 224 demandes ont été instruites et 141 ont obtenu une subvention, soi
 Les dossiers de candidature des structures aidées au titre du fonds de soutien aux médias d’information sociale et de proximité sont pré-instruits par les DRAC qui sont par ailleurs chargées de mettre en paiement les subventions précédemment validées lors d’une commission en administration centrale.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 43 -->
 
 ### ACTION 11,1 %
 
@@ -1263,7 +1227,6 @@ Depuis le 28 février 2007, l’aide publique aux radios locales associatives es
 - les subventions annuelles de fonctionnement, comportant deux aides : i) la subvention d’exploitation, dont l’attribution revêt un caractère automatique, est déterminée par application d’un barème fixé par arrêté conjoint des ministres chargés de la Culture et de l’Action et des Comptes publics ; ii) la subvention sélective à l’action radiophonique, introduite par le décret du 25 août 2006, est attribuée par le ministre de la Culture sur proposition d’une commission consultative. Conçue comme un outil incitatif, elle a pour objet de soutenir les services de radio ayant réalisé des actions particulières dans un certain nombre de domaines tels que l’emploi, l’intégration, la lutte contre les discriminations, la culture et l’éducation ; le barème de cette subvention est fixé par arrêté conjoint des ministres chargés de la Culture et de l’Action et des Comptes publics ; elle représente au plus 25 % du montant total des subventions de fonctionnement attribuées chaque année.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse et médias Programme n° 180 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p044-t150 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1302,7 +1265,6 @@ L’origine des recettes des radios est très variable :
 - les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par l’Agence de Services et de Paiement (principal bailleur public après le FSER), des aides versées par le Commissariat général à l'égalité des territoires (CGET), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. Ces autres ressources s’élèvent en moyenne à 56 000 € en 2019.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Presse et médias Programme n° 180 45 -->
 
 Pour 2021, le montant des crédits alloués à l’action « Soutien à l’expression radiophonique locale » est porté à 31,87 M€, soit une augmentation d’1,25 M€ par rapport à 2020. Cette hausse des moyens du FSER permettra de maintenir l’effort en faveur des radios associatives, tout en faisant face à l’augmentation constante du nombre de radios éligibles (en FM ou en DAB+) autorisées à émettre par le CSA, dans un contexte de fortes contraintes de leurs autres ressources.
 
@@ -1343,7 +1305,6 @@ Le niveau de dotation prévu en 2021, en reconduction par rapport à 2020, perme
 ### MINISTRE CONCERNÉE : ROSELYNE BACHELOT, MINISTRE DE LA CULTURE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Livre et industries culturelles Programme n° 334 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1366,7 +1327,6 @@ L’État joue en outre un rôle moteur en matière d’expérimentation et d’
 L’État s’attache parallèlement à la valorisation des collections patrimoniales dont les personnes publiques sont propriétaires, qu’elles soient conservées au sein de la Bibliothèque nationale de France (BnF) ou bien dans des bibliothèques relevant de collectivités territoriales. L’État soutient ainsi l’enrichissement, le signalement et la numérisation de ces collections, notamment au travers de la politique de coopération de la BnF dont Gallica et le catalogue collectif de France constituent les programmes les plus emblématiques. Il s’emploie aussi à préparer, au travers de l’adaptation du dépôt légal, la conservation de la production numérique, tout à la fois reflet de l’activité des industries culturelles et partie essentielle de notre patrimoine de demain.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Livre et industries culturelles Programme n° 334 49 -->
 
 La politique publique en direction de l’économie du livre a pour finalité la promotion et le maintien de la diversité éditoriale. Elle s’appuie pour cela sur une approche dynamique de la propriété littéraire et artistique, sur une régulation économique spécifique au secteur et sur un ensemble d’interventions ciblées tendant à encourager la diversité des acteurs de la « chaîne du livre », notamment la librairie indépendante qui demeure le principal lieu de diffusion des titres à vente lente.
 
@@ -1399,7 +1359,6 @@ Dans ce contexte, l’année 2021 sera principalement marquée, dans le domaine 
 - de façon transverse aux trois axes de la politique du livre (patrimoine, lecture publique, économie du livre), la poursuite de la mise en œuvre, à la suite du rapport de Pierre Lungheretti, de l’opération « 2020, année de la BD », prolongée jusqu’au 30 juin 2021, dont la réalisation a été confiée au CNL et à la Cité internationale de la bande dessinée et de l’image (CIBDI).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Livre et industries culturelles Programme n° 334 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Dans le secteur de la musique enregistrée, l’année 2021 sera marquée par le renforcement des capacités d’intervention du Centre national de la musique (CNM), qui s’est fortement mobilisé, après son lancement au 1er janvier 2020, pour le soutien à la filière musicale, très largement touchée par la crise sanitaire. Dans ce contexte, et face à un secteur dont la reprise d’activité reste fragile, le CNM sera doté de moyens budgétaires supplémentaires. La dotation du CNM progressera ainsi de +7,5 M€.
 
@@ -1424,7 +1383,6 @@ Enfin, dans le domaine de la lutte contre le piratage des œuvres culturelles en
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1467,7 +1425,6 @@ Sources de données  :
 - 3e ligne : rapports annuels des bibliothèques municipales traités dans la base de données du service du livre et de la lecture du ministère de la culture.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1492,7 +1449,6 @@ Afin de renforcer cette dynamique, le Plan Bibliothèques porté par le ministè
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 53 -->
 
 Précisions méthodologiques
 
@@ -1523,7 +1479,6 @@ La diversité, la vitalité, l’exigence et la plus large diffusion possible de
 - d’autre part, compte tenu du rôle largement reconnu de la librairie indépendante dans la viabilité économique des projets éditoriaux les plus novateurs, une surveillance étroite de sa part de marché est nécessaire au pilotage des politiques publiques du secteur.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.1 – Renouvellement de la création éditoriale
 
@@ -1561,7 +1516,6 @@ Sources des données :
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 55 -->
 
 Précisions méthodologiques
 
@@ -1580,7 +1534,6 @@ La prévision 2020 initiale de l’indicateur prenait acte de la résilience des
 Si les librairies ont été très durement impactées par la crise sanitaire en 2020 en raison de l’interdiction d’accueillir le public pendant près de 2 mois, les premiers éléments relatifs à la reprise d’activité à partir du 11 mai 2020 suggèrent que les ventes en librairie sont proches de leur niveau ordinaire, voire légèrement supérieures. Cependant, la période de confinement a sans doute contribué à accentuer la tendance croissante à l’achat en ligne. C’est pourquoi la prévision actualisée pour 2020 est inchangée, avec une part de marché des librairies indépendantes d’environ 18  %, d’autant que le début d’année 2020 a été marqué par une certaine embellie pour les ventes des librairies. Les mesures de soutien prévues par le Gouvernement, sectorielles et transversales, tendent également à préserver le réseau des librairies en France. La prévision pour 2021 est donc analogue et correspond à la cible, fixée à 18 %.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1607,7 +1560,6 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 57 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1632,7 +1584,6 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p058-t226 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1654,7 +1605,6 @@ Si les librairies ont été très durement impactées par la crise sanitaire en 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 59 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1686,10 +1636,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 61 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1720,7 +1668,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 766 178 € en AE=CP sont transférés au titre des mesures catégorielles depuis le titre 2 du programme 224 «  Soutien aux politiques du ministère de la culture » en faveur des agents de la Bibliothèque nationale de France (BnF).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1760,7 +1707,6 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2020, so
 - 0,3 M€ au titre des subventions octroyées dans le cadre de l’aide à l’innovation et à la transition numérique de la musique enregistrée.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 63 -->
 
 Ce montant sera couvert en CP 2021 à hauteur de 15 M€ et en CP 2022 à hauteur de 2,1 M€. Les CP 2021 demandés sur AE nouvelles s’établissent ainsi à 306,4 M€ (sur un montant total de CP de 321,4 M€ incluant 3,4 M€ attendus sur fonds de concours).
 
@@ -1775,7 +1721,6 @@ Ce montant sera couvert en CP 2021 à hauteur de 15 M€ et en CP 2022 à haute
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1803,7 +1748,6 @@ En ce qui concerne la Bibliothèque nationale de France (35 millions de document
 - produire et mettre en commun des contenus et des services : la BnF conduit un grand nombre d’actions de coopération, à l’échelle nationale et internationale, qui favorisent le partage de ses expertises, la mutualisation de ses infrastructures et la coproduction de contenus. Plus largement, la BnF souhaite construire, avec les bibliothèques françaises, territoriales et universitaires, une présence innovante, durable et normalisée sur le web dans le cadre d’une stratégie orientée "données" autour de trois enjeux majeurs : le référencement des ressources ; la dissémination des contenus ; la constitution de corpus permettant, dans le respect de la réglementation, la fouille de données et de textes ;
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 65 -->
 
 - adopter une gestion exemplaire et responsable, tournée vers l’avenir : la réorganisation de la fonction ressources humaines, en cours, se concentre, d’une part, sur une gestion prévisionnelle des ressources humaines intégrant la dynamique des mutations professionnelles opérées depuis plus de dix ans et, d’autre part, sur la poursuite de l’accompagnement au changement des métiers et des compétences, tout en attachant un soin particulier à l’amélioration des conditions de travail.
 
@@ -1824,7 +1768,6 @@ Pour l’essentiel, cependant, l’action de l’État en faveur de la lecture p
 À cela s’ajoute un soutien aux actions de développement de la lecture, notamment en direction des publics particuliers : jeunes et seniors ; en situation d’exclusion ; publics hospitalisés ; handicapés ; placés sous main de justice. Dans ces secteurs, l’action des associations œuvrant dans le domaine de la lecture est principalement soutenue par des crédits d’intervention, déconcentrés ou centraux.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En 2018, une mesure de périmètre a été opérée en lien avec la structuration du plan ministériel en faveur de l’éducation artistique et culturelle (dit « plan EAC »). L’intégralité des crédits dédiés aux différents dispositifs centraux ou déconcentrés en faveur du développement de la lecture relevant de l’éducation artistique et culturelle est désormais inscrite sur le programme 224 « Transmission des savoirs et démocratisation de la culture ».
 
@@ -1843,7 +1786,6 @@ Les interventions économiques directes en faveur du secteur du livre sont essen
 Jusqu’en 2018, le CNL assurait ces missions en s’appuyant sur les ressources tirées de deux taxes affectées. Ce mode de financement, abandonné à partir de 2019, dans le cadre de la démarche gouvernementale de suppression des taxes à faible rendement, a été remplacé par l’attribution au CNL d’une subvention pour charges de service public. La budgétisation des ressources du CNL a été l’occasion de revoir la répartition des subventions entre l’État et le CNL, libérant ce dernier de l’allocation de certaines subventions, qui à l’origine étaient versées par l’État (financement de la numérisation patrimoniale de la BnF ou du Bureau international de l’édition française notamment). En tout état de cause, cet ajustement de périmètre est sans incidence sur le niveau du soutien apporté au secteur.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 67 -->
 
 <!-- tableau id=p067-t147 pages=67 -->
 - **Titre** : Les crédits de l’action « Livre et lecture » sont répartis en 4 sous-actions, comme suit :
@@ -1892,7 +1834,6 @@ Ces crédits, inscrits aux sous-actions 3 « Développement de la lecture et de
 - au droit de prêt en bibliothèque (9,4 M€). Le droit de prêt en bibliothèque constitue l’un des principaux dispositifs de l’action en faveur de l’économie du livre. La loi du 18 juin 2003 relative à la rémunération au titre du prêt en bibliothèque et renforçant la protection sociale des auteurs a mis en place une rémunération des auteurs et des éditeurs pour le prêt de leurs livres en bibliothèque. Cette rémunération est financée par l’État, sur la base d’un forfait par lecteur inscrit, et par les bibliothèques de prêt, sous la forme d’un versement de 6 % du prix des livres achetés par ces dernières. Ce dispositif permet également le financement d’un régime de retraite complémentaire au profit des écrivains et traducteurs, ainsi qu’aux illustrateurs de livres depuis le 1er janvier 2010 (art. 45 de la loi du 12 mai 2009). Ces dépenses, précédemment inscrites en dépenses d’intervention, sont exécutées depuis 2017 en dépenses de fonctionnement.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p068-t228 pages=68 -->
 - **Titre** : Subventions pour charges de service public et dotations en fonds propres (278,9 M€ en AE et 252 M€ en CP)
@@ -1930,7 +1871,6 @@ Le quadrilatère nécessite une rénovation totale afin de garantir la sécurit�
 Le projet de rénovation, dont le coût total actualisé est estimé à 244,9 M€ (intégrant le coût des études pour la restauration des façades, hors coût de déménagement et de premier équipement), fait l’objet d’un financement interministériel. La participation du ministère de la culture et de la BnF, qui s’élève à 202,2  M€ au total, est financée par le programme 334 à hauteur de 163 M€ (pour la partie aménagement intérieur, incluant un apport de 7,7 M€ de la BnF sur crédits propres issus de mécénat, notamment pour le financement des études et travaux liés à la restauration de la salle ovale ou à des aménagements d’espaces d’exposition), et par le programme 175 « Patrimoines » de la mission « Culture » à hauteur de 39,3 M€ (pour la partie monuments historiques, clos et couvert et façades, aménagement). Le ministère de l’Enseignement supérieur et de la recherche a contribué également pour 42,7  M€, au titre de la tutelle qu’il exerce sur l’ENC et de celle qu’il partage avec le ministère de la culture sur l’INHA.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 69 -->
 
 <!-- tableau id=p069-t211 pages=69 -->
 - **Titre** : S’agissant plus spécialement du programme 334, l’échéancier actualisé de l’opération est le suivant :
@@ -1974,7 +1914,6 @@ Ces crédits permettent de soutenir deux types d’actions.
 Il s’agit en premier lieu de crédits destinés aux bibliothèques territoriales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux d’acquisition des bibliothèques (FRAB). La dotation 2021 s’élèvera à 0,1 M€.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 À cette action s’ajoutent les appels à projet coordonnés au niveau central et pour lesquels les crédits correspondants seront délégués au niveau déconcentré en cours d’année : c’est le cas en particulier de l’appel à projets organisé dans le cadre du Plan d’action pour le patrimoine écrit (PAPE), financé à hauteur de 0,4 M€ en 2021.
 
@@ -2009,7 +1948,6 @@ Par ailleurs, depuis la LFI 2018, sont financées par le programme 224 les actio
 - le déploiement des programmes nationaux « Premières Pages » et « Des Livres à soi » pour promouvoir la lecture auprès des enfants et des jeunes éloignés de la lecture ;
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 - le soutien à des structures de rayonnement national voire international, telles que la Cité internationale de la bande dessinée et de l’image d’Angoulême (CIBDI) et l’Institut de la mémoire de l’édition contemporaine (IMEC).
 
@@ -2049,7 +1987,6 @@ Ces crédits ont principalement vocation à :
 L’action « Industries culturelles » soutient les politiques transversales en faveur du développement des industries culturelles et créatives, de la diversité et du renouvellement de la création, dans un contexte où toutes les industries de contenu (livre, musique, cinéma et audiovisuel) ont vu leur modèle fortement ébranlé par la transition numérique et ont subi à des degrés divers l’impact de la crise sanitaire.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En effet, si la numérisation et la diffusion de contenus sur Internet constituent une opportunité de diffusion et de rayonnement des artistes et de leurs œuvres, y compris au-delà de nos frontières, elles sont également des facteurs de déséquilibre pour les modèles économiques de la filière, en raison du piratage de masse qu’elles sont susceptibles d’induire. Cela constitue une menace pour la rémunération des créateurs et de l’ensemble de la chaîne de valeur et, partant, pour le renouvellement de la création et de la diversité culturelle.
 
@@ -2085,7 +2022,6 @@ Enfin, le soutien à la diversité et au renouvellement des acteurs de ce secteu
 Les crédits centraux destinés à soutenir le secteur de la musique enregistrée sont, en dehors de ceux directement rattachés au CNM, dont la structuration se poursuit en 2021, reconduits par rapport à 2020.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 Ces crédits visent à favoriser le renouvellement de la création, la promotion des nouveaux talents, et la diversité des acteurs au sein du secteur de la musique enregistrée. De ce fait, l’intervention de l’État se concentre principalement en faveur d’organismes réunissant l’ensemble des acteurs de la filière, et œuvrant pour l’intérêt général de celle-ci. Parmi ces derniers, plusieurs sont pressentis pour rejoindre le CNM : le Bureau export de la musique (Burex – contribution budgétaire de 2,7 M€), le Fonds pour la création musicale (FCM – 0,26 M€) ou le Club Action des Labels et des Disquaires Indépendants Français (CALIF - 0,25 M€).
 
@@ -2108,7 +2044,6 @@ Pour mémoire, ces crédits permettent l’organisation des forums « Entreprend
 Au-delà de ces forums, le ministère de la Culture souhaite poursuivre son soutien à la structuration du secteur de l’entrepreneurial culturel par la reconduction de l’appel à projets relatif au développement des actions professionnalisantes au sein des dispositifs d’accompagnement dédiés à l’entrepreneuriat culturel, dont la première édition a été lancée en 2018.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Dépenses de fonctionnement (15,8 M€)
 
@@ -2121,7 +2056,6 @@ Quelques mois après la création de l’établissement, la crise sanitaire, qui
 L’établissement a vocation à achever sa structuration en 2021, en accueillant les personnels et les missions des associations d’intérêt général de la filière pressenties pour le rejoindre. Il pourra alors étendre son périmètre d’intervention à l’ensemble de ses missions, et concourir ainsi au redémarrage de l’activité dans le secteur musical, grâce notamment à une mesure nouvelle de 7,5 M€, qui complétera les 7,5 M€ déjà obtenus en 2020, et à laquelle s’ajouteront les crédits dédiés à l’observatoire de l’économie de la filière musicale (0,3 M€).
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2152,7 +2086,6 @@ L’établissement a vocation à achever sa structuration en 2021, en accueillan
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -2190,7 +2123,6 @@ L’établissement a vocation à achever sa structuration en 2021, en accueillan
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 77 -->
 
 ## OPÉRATEURS
 
@@ -2217,7 +2149,6 @@ En 2021, la BnF poursuivra l’achèvement du chantier de rénovation du quadril
 Enfin, la BnF poursuivra ses démarches de transformation numérique de ses processus (développement du dépôt légal numérique des collections audiovisuelles et cinématographiques mutualisé avec le CNC, dématérialisation intégrale des services d’inscription…) et de gestion prévisionnelle de ses ressources (redéploiement des effectifs nécessaires au fonctionnement de Richelieu à sa réouverture, pilotage exigeant des dépenses).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2265,7 +2196,6 @@ La dotation en fonds propres connaît une évolution de +34 M€ en AE et +4 M
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 79 -->
 
 Le plafond d’emplois LFI de la BnF connait une réduction de –4 ETPT entre 2020 et 2021 au titre de la contribution de l’établissement à l’effort de réduction de l’emploi public.
 
@@ -2290,7 +2220,6 @@ En 2021, la Bpi développera également son offre d’éducation artistique et c
 Enfin, l’année 2021 sera l’année de renouvellement de la convention entre la Bpi et le GIP Cinémathèque du documentaire conclue en 2018, permettant ainsi à la Bpi de poursuivre ses actions de vitrine parisienne du cinéma documentaire notamment en direction du public scolaire.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p080-t150 pages=80 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2343,7 +2272,6 @@ Le plafond des emplois rémunérés par la Bpi est stable par rapport à 2020 et
 Le plafond des emplois de l’opérateur rémunérés par le ministère de la Culture est également stable et s’établit à 206 ETPT.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 81 -->
 
 ### CNM - CENTRE NATIONAL DE LA MUSIQUE
 
@@ -2386,7 +2314,6 @@ Le CA comprend 25 membres : sept représentants de l’État, cinq dirigeants d
 Le CP comporte 40 membres représentants des organisations directement concernées par l'action de l’établissement. Il émet un avis consultatif préalable à l’examen par le CA de certains projets de délibération, et peut également examiner toute question intéressant l’évolution du secteur ou l’activité de l’établissement, organiser des groupes de travail aux fins d’éclairer le CA au titre de son expertise sectorielle et professionnelle ou formuler toutes recommandations utiles au CA.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
 ### Perspectives 2021
 
@@ -2426,7 +2353,6 @@ Au-delà des 8 M€ inscrits en LFI pour 2020, le CNM a reçu, en réponse à l
 - donner les moyens au CNM de déployer une politique de soutien à la filière en réponse à la crise sanitaire et à l’arrêt de l’activité pour le secteur du spectacle vivant sur une grande partie de l’exercice 2020.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 83 -->
 
 Ces crédits complémentaires ont notamment permis la mise en place d’un fonds de sauvegarde pour les entreprises titulaires d’une licence d’entrepreneur de spectacle et affiliées au CNM, d’un fonds de secours à destination de l’édition musicale et des entreprises du secteur de la musique enregistrée (disquaires, distributeurs et producteurs phonographiques), et du déploiement de programmes de soutien à la création.
 
@@ -2461,7 +2387,6 @@ Le plafond d’emplois du CNM correspond aux emplois du CNV transférés en 2020
 Le Centre national du livre (CNL) est un établissement public administratif qui a pour missions de favoriser la création, l’édition, la diffusion et la promotion des œuvres littéraires ou scientifiques les plus qualitatives, à travers des actions de soutien aux professionnels de la chaîne du livre, qu’il s’agisse d’auteurs, de traducteurs, d’éditeurs, de libraires, de bibliothécaires, d’organisateurs de manifestations littéraires ou de structures d’accompagnement ou de valorisation du secteur du livre. Il attribue des subventions et des prêts après avis de commissions spécialisées. Les interventions du
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
 CNL répondent à un double objectif culturel et économique par un soutien à la création littéraire et à la diffusion des œuvres auprès du public ainsi que par un soutien à la prise de risque intrinsèque aux choix des acteurs de la chaîne du livre notamment en matière de création et de diffusion culturelle la plus large. Par ailleurs, le CNL est aussi un lieu d’échanges entre professionnels du livre, lui conférant une place toute particulière au cœur du secteur.
 
@@ -2495,7 +2420,6 @@ La subvention pour charges de service public (SCSP) est stable entre 2020 et 202
 La dotation en fonds propres est reconduite à l’identique en 2021 par rapport à 2020, à 75 k€ en AE=CP.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 85 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -2535,7 +2459,6 @@ Pour remplir sa mission culturelle et économique, le CNC attribue des aides don
 Sa gouvernance répond directement au dualisme de son statut, décidé par le législateur : en effet, le CNC est à la fois l’administration centrale de l’État en charge de la politique du cinéma, et un établissement public placé sous la tutelle des ministres chargés de la culture et du budget. Son Président exerce donc à la fois les fonctions d’un directeur d’administration centrale, placé à ce titre sous l’autorité directe du ministre, et de Président de l’établissement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
 Le président du CNC, nommé par décret du président de la République, dirige l’établissement et préside son conseil d’administration. Le nouveau président du Centre a été nommé le 24 juillet 2019 par décret en Conseil des ministres pour un mandat de trois ans renouvelable.
 
@@ -2556,7 +2479,6 @@ Le CNC prend une part active à l’élaboration des textes législatifs et rég
 La partie du document stratégique de performance du CNC consacrée à l’exécution n-1 sera formalisée dans un rapport stratégique de performance distinct et remis au Parlement dans le cadre de l’examen du projet de loi de règlement, pour s’inscrire pleinement dans le cadre du calendrier d’examen parlementaire des dispositions relatives aux finances publiques.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 <!-- tableau id=p087-t150 pages=87 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2603,7 +2525,6 @@ La partie du document stratégique de performance du CNC consacrée à l’exéc
 En PLF 2021, le plafond des emplois rémunérés par le CNC est en reconduction par rapport à 2020 ; il s’établit à 453 ETPT sous plafond et 12 ETPT hors plafond.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLF 2021 -->
 
 ### CINÉMATHÈQUE FRANÇAISE
 

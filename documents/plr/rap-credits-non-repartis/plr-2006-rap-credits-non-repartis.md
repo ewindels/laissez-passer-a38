@@ -62,7 +62,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS Mission Provisions 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS DE LA MISSION
 
@@ -87,7 +86,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 Provision relative aux rémunérations publiques Programme n° 551 9 -->
 
 ## PROGRAMME 551
 
@@ -105,7 +103,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Provision relative aux rémunérations publiques Programme n° 551 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -119,7 +116,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 551 Provision relative aux rémunérations publiques 11 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -128,7 +124,6 @@ La « Provision relative aux rémunérations publiques », qui correspond aux cr
 ACTION n° 01 : Provision relative aux rémunérations publiques
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -173,14 +168,12 @@ ACTION n° 01 : Provision relative aux rémunérations publiques
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 551 Provision relative aux rémunérations publiques 13 -->
 
 ## COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
 Aucun crédit n’a été voté en 2006 au titre de la présente provision. Tous les crédits de rémunérations des agents de l'État ont été, dès la loi de finances initiale, intégralement répartis entre les missions et programmes supportant les moyens de personnels relatifs aux diverses politiques publiques.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p014-t170 pages=14 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -224,7 +217,6 @@ en 2006
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 Dépenses accidentelles et imprévisibles Programme n° 552 17 -->
 
 ## PROGRAMME 552
 
@@ -239,7 +231,6 @@ en 2006
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -280,7 +271,6 @@ en 2006
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -308,7 +298,6 @@ en 2006
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -338,7 +327,6 @@ en 2006
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 21 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -352,7 +340,6 @@ en 2006
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -382,14 +369,12 @@ Conformément aux dispositions du I-1° de l’article 7 de la LOLF, la présent
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 552 Dépenses accidentelles et imprévisibles 23 -->
 
 Outre les décrets ainsi pris en gestion, 30 153 326 € ont été annulés dans le cadre des redéploiements opérés par la loi de finances rectificative pour 2006. RÉCAPITULATION DES ACTIONS
 
 ACTION n° 01 : Dépenses accidentelles et imprévisibles
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -425,7 +410,6 @@ ACTION n° 01 : Dépenses accidentelles et imprévisibles
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 552 Dépenses accidentelles et imprévisibles 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT

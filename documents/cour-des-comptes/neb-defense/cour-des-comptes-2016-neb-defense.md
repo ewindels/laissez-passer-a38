@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Mission Défense
 
@@ -45,7 +44,6 @@ errata: []
 ###### 13,1 % du budget général hors R & D
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Nombre de dépenses fiscales : 5
 
@@ -58,7 +56,6 @@ errata: []
 - Institut supérieur de l’aéronautique et de l’espace (ISAE)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION DÉFENSE 5 -->
 
 ## Synthèse
 
@@ -79,7 +76,6 @@ Enfin la gestion de la fin de l’exercice budgétaire a été marquée par un g
 L’année 2016 a été caractérisée par une activité opérationnelle intense, tant sur le territoire national qu’en opérations extérieures. Le retour à la hausse des effectifs et des crédits alloués à la mission Défense confirme l’inversion de tendance engagée en 2015 : les dépenses de la mission Défense suivent une évolution dynamique cumulant les effets de la budgétisation des ressources exceptionnelles, de l’actualisation de la LPM et des mesures prises en gestion. Le Conseil de défense d’avril 2016 a identifié des besoins prioritaires dont certains ont fait l’objet de financements en cours d’année.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Si l’amélioration de la gestion du titre 2 est en progrès, la programmation des crédits couvrant les surcoûts OPEX et MISSINT reste manifestement et délibérément sous-évaluée. Les conséquences de l’attente du décret d’avance de fin d’année pour ces dépenses s’ajoutent aux gels de plus en plus massifs et durables, ce qui conduit à des gestions tendues et des risques de ruptures de trésorerie précoces. Le report de charge massif et persistant, associé à une dépense dont le caractère très rigide s’amplifie du fait d’engagements pris sur le long terme, menace la soutenabilité de la mission Défense.
 
@@ -96,7 +92,6 @@ Si certains indicateurs de performance sont améliorables, d’autres indicateur
 \1. Le recours aux ressources extrabudgétaires en programmation, incertaines dans leur montant et dans leur calendrier de réalisation, doit être limité. 2. Le ministère de la défense doit, avec le ministère chargé du budget, améliorer la sincérité de la loi de finances initiale en utilisant des hypothèses réalistes. Cette recommandation concerne la dotation budgétaire des OPEX et des MISSINT. 3. Le ministère doit renforcer le pilotage de ses opérateurs, notamment par la signature de contrats de performance. 4. Les dépenses fiscales doivent être évaluées de manière plus précise et, lorsqu’elles ne sont pas efficaces, être supprimées. 5. Le ministère de la défense doit, en conformité avec l’article 6 de la LOLF, déclarer en recette les intérêts générés par la trésorerie de la
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION DÉFENSE 7 -->
 
 France auprès de l’OCCAr ou d’autres organismes et sociétés publics ou privés. 6. Le ministère de la défense doit se doter des moyens pertinents pour suivre effectivement le coût budgétaire de ses différentes actions, que ce soit par une comptabilité analytique ou par une comptabilité du coût des actions adaptées.
 
@@ -105,7 +100,6 @@ France auprès de l’OCCAr ou d’autres organismes et sociétés publics ou pr
 \7. La trajectoire pluriannuelle actualisée des financements de la mission Défense issue du Conseil de défense d’avril 2016 doit faire l’objet d’une actualisation de la loi programmation militaire en vigueur ou d’une nouvelle loi de programmation. 8. La budgétisation des ressources exceptionnelles comme mesure de périmètre doit être clarifiée, en particulier son impact dans le temps sur la norme de dépense. 9. L’effort d’adaptation et d’explication des indicateurs de performance doit être poursuivi afin de parfaire autant que possible leur lisibilité et leur utilité en gestion.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -128,7 +122,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2015... 48 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2016 ......................................................................... 53
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION DÉFENSE 9 -->
 
 ## Introduction
 
@@ -143,7 +136,6 @@ Le programme 178 – Préparation et emploi des forces, dont le responsable est 
 Le programme 212 – Soutien de la politique de défense, dont le responsable est le secrétaire général pour l’administration (SGA), représente 21,16 Md€ de CP en LFI (53 % des CP de la mission), dont 19,14 Md€ de titre 2 (48 % des CP de la mission). Il finance principalement l’ensemble des personnels civils et militaires du ministère et l’infrastructure de défense, notamment des infrastructures de la dissuasion.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # 1 L’EXÉCUTION DE LA DEPENSE
 
@@ -175,7 +167,6 @@ A la fin de l’exercice  2016, le déploiement opérationnel1 des armées se ch
 [^1]: 1 Ministère de la défense, État-major des armées
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION DÉFENSE 11 -->
 
 Dans ce contexte et à la suite des décisions annoncées depuis novembre 2015, le Conseil de défense du 6 avril 2016 a acté une nouvelle trajectoire d’effectifs et de besoins financiers. Le rapport du ministre de la défense joint au PLF 2017 prend en compte cette nouvelle trajectoire.
 
@@ -207,7 +198,6 @@ Les trois armées sont engagées au-delà de la situation opérationnelle de ré
 [^2]: 2 Les opérations extérieures de la France, Cour des comptes, 14 novembre 2016, p.65
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - Pour l’armée de l’air, le dépassement du contrat opérationnel est particulièrement marqué pour la capacité de transport et les bases aériennes projetées -au nombre de trois en plus de la base pré-positionnée renforcée- alors que le contrat de gestion de crise prévoit une seule base aérienne projetée.
 
@@ -228,7 +218,6 @@ Les conséquences de ces dépassements portent également sur la performance de 
 [^3]: 3 Les opérations extérieures de la France, Cour des comptes 14 novembre 2016, p.54
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION DÉFENSE 13 -->
 
 Le maintien à haut niveau de l’opération Sentinelle a nécessité des annulations de permissions et de journées de préparation opérationnelle. Cet effort n’a pas permis la remontée des activités opérationnelles (indicateur 5.1 des PAP) souhaitée après la chute du nombre de journées d’activité à 64 jours/an en 2015 : la prévision pour 2016 était de 75 et la cible pour 2017 a été revue à la baisse (83 contre les 90 jours estimés nécessaires pour assurer un niveau satisfaisant de préparation opérationnelle).
 
@@ -245,7 +234,6 @@ Pour l’armée de l’air, la très grande consommation d’heures de vol en OP
 4Les opérations extérieures de la France, Cour des comptes, 14 novembre 2016, p.65 alors que la norme fixée en loi de programmation militaire est de 400 heures.).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant de l’armée de l’air, la Cour a déjà relevé l’impossibilité d’une nouvelle intervention majeure à six mois sans une ré-articulation des autres théâtres : 30 mois seraient nécessaires pour permettre la remise à niveau des effectifs préparés au combat aérien. L’indicateur 4.1 du programme 178 dans le PAP 2017 reflète cette situation avec une capacité d’intervention majeure estimée à 84% en 2016 avec une prévision à la baisse en 2017 (81%).
 
@@ -264,7 +252,6 @@ Le terme de « reconnaissance de besoin » est utilisé dans la mesure où ces d
 Au-delà de cette « reconnaissance de besoins » portant sur la période 2017 – 2022, le Conseil de défense a décidé de financer sous enveloppe un « paquet capacitaire » complémentaire dès 2016. Au titre du programme 146, il comprend l’achat d’avions légers de surveillance et de reconnaissance (91 M€ en AE, 37,8 M€ en CP), des kits FELIN (22,9 M€ d’AE et 4,7 M€ de CP, avec des paiements prévus essentiellement en 2017 et 2018) et des roquettes LRU (pour 61,4 M€ en AE et 20,1 M€ de CP en 2016). Sur le programme 178 ont été réalisées dans ce cadre l’acquisition de 500 véhicules légers tactiques polyvalents (35 M€ en AE et 28 M€ en CP), des munitions air-sol (194 M€ en AE) et du premier lot de structures modulaires balistiques – nouveau gilet pare-balles pour un montant de 58 M€ en AE, 12,3 M€ en CP en 2016).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION DÉFENSE 15 -->
 
 S’agissant des dépenses de personnel, la décision du Conseil de défense d’avril 2016 de transformer 2 jours de permissions complémentaires planifiées (PCP) en indemnités pour temps d'activité et d'obligations professionnelles complémentaires (ITAOPC) sera effective dès 2016 : elle porte de 8 à 10 le nombre de jours de PCP indemnisés5 pour un coût annuel évalué à près de 36 M€.
 
@@ -281,7 +268,6 @@ La loi de finances initiale pour 2016 a été votée après l’actualisation de
 [^5]: 5 En application de l’arrêté du 5 décembre 2016 modifiant l’arrêté du 3 mai 2002 fixant les conditions d’attribution et le taux journalier de l’ITAOPC.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### 1.2.1 La mission Défense n’est plus une variable d’ajustement du budget général
 
@@ -300,7 +286,6 @@ La trajectoire d’effectifs a été révisée à la hausse, 2016 étant la prem
 [^6]: 6 Amendement II-311 du 27 novembre 2015 déposé au Sénat par le Gouvernement. 7 Données pour la LPM actualisée en juillet 2015. 8 Amendement II-28 du 13 novembre 2015 déposé à l’Assemblée nationale par le Gouvernement. 9 Document prévisionnel de gestion des emplois et des crédits de personnels du titre 2 (masse salariale et effectifs associés), visé favorablement par le CBCM le 18 février 2016.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION DÉFENSE 17 -->
 
 ###### Schéma n° 2 : Trajectoires d’effectifs de la mission Défense, depuis 2009, en ETPT
 
@@ -333,7 +318,6 @@ La loi de programmation militaire prévoyait une dotation OPEX de 450 M€ par a
 [^10]: 10 1er compte-rendu de gestion. 11 Article 4 de la loi 2013-1168 du 18 décembre 2013 relative à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la défense et la sécurité nationale. 12 Avis 1537 au nom de la commission des finances, de l’économie générale et du contrôle budgétaire sur le projet de loi adopté par le Sénat, relatif à la programmation militaire pour les années 2014 à 2019 et portant diverses dispositions concernant la
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 L’hypothèse de la limitation des engagements à trois théâtres importants n’a pas été confirmée et les surcoûts OPEX ont dépassé 1,1 Md€/an entre 2013 et 2015. La loi d’actualisation de la LPM de juillet 2015 n’a cependant pas modifié la dotation OPEX, la loi de finances initiale a inscrit une dotation volontairement sous-évaluée.
 
@@ -358,7 +342,6 @@ Le retour à la hausse des effectifs de la mission Défense constitue une invers
 défense et la sécurité nationale (n° 1473), par M. Jean LAUNAY, 12 novembre 2013, II. C 13 Indemnité pour sujétion d’alerte opérationnelle.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION DÉFENSE 19 -->
 
 La programmation des crédits couvrant les surcoûts OPEX et
 
@@ -381,7 +364,6 @@ Les crédits reportés de 2015 sur 2016 à la suite de la budgétisation des res
 [^14]: 14 Décret n° 2016-436 du 11 avril 2016 portant virement de crédits 15 598 M€ en CP ont été reportés de 2015 vers 2016, dont 590 M€ au titre du respect de la norme de dépense.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Ainsi, les 590 M€ se rapportant à l’exercice 2015 n’ont pu être consommés ni au titre de l’année 2015, ni au titre de 2016, à nouveau en violation du principe d’annualité budgétaire.
 
@@ -394,7 +376,6 @@ Au-delà des 1,7 Md€ de réserve initiale, les crédits reportés en avril 201
 [^16]: 16 Décret n° 2016-732 du 2 juin 2016 portant ouverture et annulation de crédits à titre d'avance
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION DÉFENSE 21 -->
 
 ###### Graphique n° 1 : Crédits indisponibles pour la mission Défense au cours de l’année 2016, données en M€
 
@@ -427,7 +408,6 @@ Le montant d’ADP perçues en 2016 reste inférieur de 17,8 M€ au montant pr�
 Même si une partie de la moindre activité et des recettes inférieures aux prévisions constatées en 2016 est liée à la mobilisation des équipes médicales sur les théâtres d’opérations extérieures (1,5 M€), cette situation pose la question l’équilibre budgétaire du plan de transformation du modèle hospitalier du SSA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Tableau n° 3 : Attributions de produits (Titre 2) prévues en LFI et perçues pour les années 2012 à 2017, sur le périmètre de la mission Défense
 
@@ -466,7 +446,6 @@ Compte tenu de la date tardive de ce décret, les dépenses OPEX et MISSINT sont
 Si l’urgence de disposer des crédits de titre 2 pour procéder à la paie de décembre est manifeste, il est plus difficile de justifier l’urgence des dépenses hors titre 2 qui sont couvertes par les financements interministériels, faute d’une identification précise de celles-ci.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION DÉFENSE 23 -->
 
 En outre, le résultat de la solidarité interministérielle fait porter une large part du financement sur la mission Défense compte tenu des annulations de crédits massives et récurrentes que subit le P146 (672 M€ fin 2016)17.
 
@@ -500,7 +479,6 @@ Source : Cour des comptes d’après données ministère de la défense Note : l
 [^17]: 17 Les crédits annulés en décret d’avance ont été rouverts en loi de finances rectificative et immédiatement gelés. Ils n’ont de ce fait pas pu être consommés en 2016.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le ministère de la défense rappelle que ces dépenses sont par nature aléatoires, relèvent d’une décision du Président de la République et ne sont pas prises en compte lors de la définition du socle de financement de la mission Défense en LPM ou en LFI.
 
@@ -517,7 +495,6 @@ L’année 2016 marque donc un retour à un fonctionnement de la fongibilité as
 Cet effet semble néanmoins conjoncturel : l’excédent de titre 2 de 43,9 M€ peut être comparé au solde net des indus Louvois (67 M€) et à la sous-exécution du schéma d’emploi (655 ETP soit environ 55 M€). L’écart entre l’excédent attendu (122 M€) et l’excédent constaté (43,9 M€) a été utilisé pour financer de nouvelles mesures générales et indemnitaires décidées en gestion, notamment lors du Conseil de défense d’avril 2016. Le financement de mesures pérennes par des gains conjoncturels contraint la gestion du titre 2 des exercices futurs.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION DÉFENSE 25 -->
 
 ##### 1.3.7 La persistance du recours aux recettes exceptionnelles
 
@@ -542,7 +519,6 @@ La Cour maintient sa recommandation tendant à ce que les surcoûts OPEX et MISS
 Les ressources exceptionnelles résiduelles restent incertaines dans leur montant et leur calendrier. La Cour maintient sa recommandation de ne pas équilibrer le budget d’une mission régalienne par des ressources aléatoires.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ### 1.4 L’évolution de la dépense
 
@@ -561,7 +537,6 @@ La dépense évolue ainsi de façon très dynamique pour la mission Défense, la
 [^18]: 18 Cette variation est calculée au périmètre de l’annuité LPM, c’est-à-dire hors CAS Pensions et hors FDC/ADP, en incluant les REX en 2015 au format PLF 2016 (+ 1,6 Md€) pour éviter l’effet de budgétisation. 19 Loi 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION DÉFENSE 27 -->
 
 ###### Graphique n° 2 : Crédits de paiements hors CAS Pensions et hors FDC/ADP de la mission Défense (en Md€), selon la LPFP et la LFI, comparés à l’exécution budgétaire, pour les années 2015 et 2016
 
@@ -600,7 +575,6 @@ La budgétisation des ressources exceptionnelles de la mission Défense en 2015 
 [^20]: 20 Pour la charte de budgétisation, une mesure de périmètre correspond à une « réintégration concomitante et équilibrée » d’une recette et d’une dépense. Or, si les dépenses réintégrées ici sont bien couvertes par des recettes, celles-ci présentent un caractère non pérenne et leur rythme d’encaissement (qui s’échelonnera jusqu’en 2019) n’a pas permis d’afficher en LFR 2015 une recette symétrique des nouvelles dépenses du budget général.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Défense, tandis que la LPM prévoyait des annuités décroissantes de ressources exceptionnelles de 1,77 Md€ en 2014 à 0,15 Md€ en 2019 (1,25 Md€ en 2016).
 
@@ -623,7 +597,6 @@ Le report de charge s’établit à un niveau qui excède significativement le f
 [^21]: 21 Voir notamment l’exposé de motifs, page 39 du PLF 2017, le tableau récapitulatif des changements de périmètre depuis 2012
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION DÉFENSE 29 -->
 
 <!-- tableau id=p029-t206 pages=29 -->
 - **Titre** : Tableau n° 5 :  Reports de charges22 hors titre 2 de la mission Défense sur 2013 à 2016, ventilées par programme budgétaire
@@ -662,7 +635,6 @@ Les restes à payer de la mission Défense continuent leur croissance régulièr
 [^22]: 22 La notion de report de charge au ministère de la défense ajoute aux dépenses obligatoires les avances dues et non réglées. Le report de charge au sens du décret GBCP tel que modifié le 23 janvier 2017, c’est-à-dire sans les avances dues et non réglées, s’établissent à 3 010,0 M€ en 2016.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les restes à payer sont nécessaires pour conduire des programmes de long terme, en particulier les programmes d’armement, de maintien en condition opérationnelle ou d’infrastructure. Cependant les niveaux préoccupants atteints en 2016 ôtent toute marge de manœuvre en gestion. En cas d’aléa sur la ressource budgétaire, le seul levier de flexibilité en gestion consiste à renégocier les contrats pluriannuels, souvent avec un impact global financier défavorable pour le ministère de la défense. La répartition de ces restes à payer entre les différents programmes budgétaires a évolué : ceux du programme 178 ont progressé de 41 % entre 2013 et 2016, et leur proportion dans les restes à payer de la mission a augmenté de plus de 4 %.
 
@@ -689,7 +661,6 @@ La référence de la LPM actualisée n’est plus à jour depuis le Conseil de d
 Le rapport joint au PLF 2017 justifie le montant des financements associés à ce Conseil de défense, mais un décalage important (0,44 Md€) existe dès cette annuité 2017 entre le montant correspondant à l’annuité de la LPM modifiée (32,11 Md€, hors ressources exceptionnelles) augmentée des « besoins reconnus » en Conseil de défense 2016 (annuité 2017 de 0,77 Md€) qui se monte à 32,88 Md€ d’une part, et les crédits hors CAS Pensions du PLF 2017 qui se montent à 32,44 Md€ d’autre part.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION DÉFENSE 31 -->
 
 Une actualisation formelle de la LPM à chaque décision modifiant les objectifs et jalons physico-financiers serait néanmoins souhaitable afin de respecter les dispositions de l’article 34 de la Constitution (« Les orientations pluriannuelles des finances publiques sont définies par des lois de programmation »).
 
@@ -704,7 +675,6 @@ Le décalage entre les lois de finances annuelles et les exercices de programmat
 La Cour recommande que la trajectoire pluriannuelle actualisée des financements de la mission Défense fasse l’objet d’une loi de programmation ou d’une actualisation de la loi programmation en vigueur.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE
 
@@ -727,7 +697,6 @@ Les dépenses de personnel se scindent en quatre catégories dans les prévision
 Pour une plus grande lisibilité, et au vu des modes de financement des MISSINT, il paraîtrait logique de regrouper les dépenses OPEX et MISSINT, au lieu d’intégrer les MISSINT dans les dépenses de socle. Les dépenses de titre 2 liées au MISSINT sont en effet désormais très dépendantes du niveau d’activité de l’opération Sentinelle. Elles ne devraient pas être considérées comme des dépenses permanentes et automatiques.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION DÉFENSE 33 -->
 
 Les dépenses de socle s’élèvent en 2016 à 40,15 k€/ETPT, contre 40,05 k€/ETPT en 2015, soit une croissance de 0,26 % (+ 27 M€ à iso-effectif). La croissance est liée aux mesures catégorielles issues du Conseil de défense d’avril 2016 et à la revalorisation du point de la fonction publique. Cette faible progression de la dépense par ETPT s’explique par l’importance des nouveaux recrutements.
 
@@ -740,7 +709,6 @@ Le graphique ci-dessous récapitule ces différents effets : le principal est la
 [^23]: 23 Les dépenses de hors-socle croissent de 3 M€ à périmètre constant, le reste de l’augmentation étant lié à l’inclusion en 2016 des cotisations sociales de la réserve et de la non-activité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : Décomposition des causes de la variation des crédits de titre 2 de la mission Défense entre 2015 et 2016, en M€, CAS Pensions inclus
 
@@ -779,7 +747,6 @@ Ce schéma budgétaire historique, compatible avec l’ordonnance 59-2 en vigueu
 La transformation de crédits de titre 3 des P178 et P146 en crédits de titre 2 du P212, au sein de la même mission, semble peu compatible avec les principes de droit budgétaire. Une analyse du schéma budgétaire retenu est détaillée dans la note d’exécution budgétaire relative au compte de commerce 902.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION DÉFENSE 35 -->
 
 ### 2.2 Les dépenses de fonctionnement de l’État
 
@@ -807,7 +774,6 @@ Les dépenses de l’agrégat « fonctionnement » exécutées en 2016 atteignen
 Le ministère ne semble pas considérer que le transfert d’une partie des frais de fonctionnement du SEA sur le compte de commerce 901 (25,5 M€) constitue une mesure de périmètre, bien que ces dépenses soient désormais pour partie remboursées par les clients hors défense du SEA.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ### 2.3 Les dépenses d’intervention
 
@@ -820,7 +786,6 @@ La seconde grande catégorie de dépenses (63,3 M€) est constituée par les co
 Enfin la dernière catégorie porte sur le fonds des restructurations de la défense (FRED) qui finance les contrats de redynamisation des sites de défense (CRSD) et les plans locaux de redynamisation (PLR). Ces dépenses se montent à 22,4 M€, en baisse rapport à 2015 (30 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION DÉFENSE 37 -->
 
 ### 2.4 Les dépenses d’investissement et d’opérations financières
 
@@ -839,7 +804,6 @@ Cette sur-exécution couvre des différences importantes entre programmes, avec 
 [^24]: 24 Le PPP ISAE est sorti du périmètre de la mission Défense car le cocontractant n’est pas le ministère de la défense mais l’école elle-même. 25 L’agrégat « équipement » comprend les opérations stratégiques PEM (programmes à effet majeur), EPM (entretien programmé des matériels), EPP (entretien programmé du personnel), AOA (autres opérations d’armement), EPA (environnement des programmes d’armement), EAC (Équipement d’accompagnement), INFRA (infrastructure de défense), dissuasion, prospective et préparation de l’avenir et renseignement.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les opérations stratégiques dont l’exécution est supérieure à la programmation reflètent les priorités fixées par les Conseils de défense de 2015 et 2016 : 77,5 M€ pour l’OS « renseignement », 457,7 M€ pour l’EPM, 175,2 M€ pour l’EAC et 80,3 M€ sur l’OS « infrastructure » du programme 212.
 
@@ -870,7 +834,6 @@ La cause principale des variations annuelles entre prévision et exécution en 2
 Concernant le programme 178, l’augmentation significative correspond aux efforts supplémentaires en matière de maintien en condition opérationnelle (MCO, OS « EPM ») décidés lors de l’actualisation de la LPM 2014-2019 (§3.2 du rapport annexé, + 500 M€ sur la période 2016-2019) et destinée à pallier les effets de l’utilisation intensive des matériels en OPEX et MISSINT.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION DÉFENSE 39 -->
 
 <!-- tableau id=p039-t145 pages=39 -->
 |  |
@@ -897,7 +860,6 @@ Les SCSP atteignent 332,9 M€, soit 3,4 M€ au-delà de la programmation en LF
 [^26]: 26 Décret n° 2016-1427 du 21 octobre 2016 relatif à l'Ecole navale
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Les DFP sont très au-delà de ce que prévoyait la LFI, atteignant 36,75 M€ contre 12,48 M€ anticipés. Cette sur-exécution de 24,27 M€ combine une dotation à l’ONERA pour le renforcement de sa soufflerie de Modane (15 M€), des dotations aux musées (10 M€) et un renforcement des moyens de l’École Polytechnique (2,4 M€), les autres opérateurs ayant compensé en partie ces dotations supplémentaires.
 
@@ -918,7 +880,6 @@ Le service hydrographique et océanographique de la marine (SHOM) a bénéficié
 [^27]: 27 Rapport de M. Bernard Attali sur l’avenir et la stratégie de l’École polytechnique – 6 juin 2015
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION DÉFENSE 41 -->
 
 ### 2.7 Les dépenses fiscales
 
@@ -935,7 +896,6 @@ La dépense fiscale 120141 (exonération d’impôt de l’indemnité de départ
 [^28]: 28 Arrêté du 8 février 2016 et Arrêté du 2 novembre 2016 relatifs à la délimitation des zones de restructuration de la défense. 29 Loi n° 2016-1917 du 29 décembre 2016 de finances pour 2017, article 76
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t145 pages=42 -->
 |  |
@@ -945,7 +905,6 @@ La dépense fiscale 120141 (exonération d’impôt de l’indemnité de départ
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION DÉFENSE 43 -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -964,7 +923,6 @@ Les prévisions de cessions s’élèvent à 364 M€, dont 200 M€ pour l’î
 [^30]: 30 Loi 2013-61 du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social, article 3 31 Montant porté à 1,94 Md€ par la LPFP 2014-2019. 32 L’annuité 2017 des ressources exceptionnelles était prévue à 0,15 Md€, contre 0,25 Md€ en LFI 2017.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ##### 3.1.2 Le statut des intérêts générés par la trésorerie en dehors de la zone budgétaire
 
@@ -979,7 +937,6 @@ La trésorerie de l’État auprès d’autres organismes ou sociétés publics 
 [^33]: 33 “The Finance Division shall call the contributions from Nations and deposit the funds received in interest bearing bank accounts” 34 Loi n°78-1239 du 29 décembre 1978 de finances pour 1979
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION DÉFENSE 45 -->
 
 <!-- tableau id=p045-t145 pages=45 -->
 |  |
@@ -1002,7 +959,6 @@ De ce point de vue, la construction progressive de la comptabilité analytique m
 Le croisement d’indicateurs de résultat et de coût peut également être un moyen d’améliorer l’information suivie. Ainsi, l’indicateur 5.2 du PAP 2014, relatif au coût annuel de la reconversion par personnel reclassé, complétait utilement l’indicateur relatif au taux de reclassement du personnel militaire. Il a cependant été supprimé à partir du PLF 2015.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 À l’inverse, des indicateurs ne suivant que des allocations de moyens financiers ne permettent pas de fonder une démarche de performance. Ainsi l’indicateur 1.1 du programme 144 relatif au « taux de coopération européenne en matière de prospective, de recherche et de technologie » reflète uniquement la part des contributions financières françaises dans les arrangements techniques bilatéraux ou multilatéraux, sans prendre en compte l’intérêt des retours attendus.
 
@@ -1019,7 +975,6 @@ L’introduction, à la suite des travaux interministériels, des ratios d’ent
 Les résultats de certains des indicateurs de performance tels que définis et suivis actuellement conduisent à des constats préoccupants qui appellent une réflexion de fond sur les moyens d’y remédier. C’est le cas :
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION DÉFENSE 47 -->
 
 - de l’incapacité à atteindre les niveaux d’activité et d’entraînement suivis par l’indicateur 5.1 du programme 178, alors même qu’ils s’appuient sur des normes de l’OTAN et qu’ils font l’objet d’une priorité ministérielle inscrite dans les lois de programmation militaires depuis 2003 ;
 
@@ -1032,7 +987,6 @@ La Cour recommande d’améliorer certains indicateurs de performance trop cibl�
 Certains indicateurs pertinents mettent en lumière des constats préoccupants sur la persistance de normes d’activité non atteintes, de taux de disponibilité faibles et de contrats opérationnels non tenus.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1057,7 +1011,6 @@ Les recettes issues de cessions (« recettes exceptionnelles ») du budget 2016 
 - 200 M€ de ressources de cessions immobilières.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION DÉFENSE 49 -->
 
 <!-- tableau id=p049-t145 pages=49 -->
 |  |
@@ -1077,7 +1030,6 @@ De la même manière, le financement des MISSINT est susceptible de connaître d
 Les dépenses d’interventions de la mission doivent être distinguées entre les crédits destinés à l’action internationale de la France (P144, P146 et P178) et les politiques publiques tournées vers le territoire national (P212).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Dans la première catégorie, les programmes budgétaires 144, 146 et 178 soutiennent des contributions internationales (ONU, OTAN, UE) ou multilatérales (Institut Saint-Louis, Djibouti). Si l’échelle des montants concernés diffèrent tant en programmation qu’en exécution entre le P144 (exécuté 2016 : environ 55 M€), le P146 (exécuté 2016 : 25 M€), d’une part, et le P178 (exécuté 2016 : près de 201 M€), d’autre part, les dépenses d’intervention sur ces trois programmes présentent un point commun selon lequel le décalage constaté entre la programmation et l’exécution de ces dépenses de nature internationale résulte principalement des aléas induits par les schémas de financement où la France n’est pas l’unique financeur, ainsi qu’à une forte sensibilité au contexte international. Ainsi, l’augmentation de la participation française au budget de l’UE suite au référendum britannique n’a pu être anticipée.
 
@@ -1090,7 +1042,6 @@ Le ministère de la défense s’attache à consolider en permanence les hypoth�
 La démarche de contrôle interne budgétaire engagée depuis plusieurs années porte ses fruits à travers les travaux de fiabilisation des imputations budgétaires et la meilleure prise en compte de l’effet des dysfonctionnements de Louvois sur les données budgétaires. A titre d’exemple, la programmation du CAS pensions s’est avérée de plus en plus robuste entre 2014 (excédent en fin de gestion : + 135 M€), 2015 (excédent avant actualisation de la LPM : 90 M€) et 2016 (excédent ramené à 34 M€).
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION DÉFENSE 51 -->
 
 La programmation des dépenses liées aux opérations intérieures et extérieures est effectuée dans le cadre des hypothèses retenues par la LPM actualisée, qui a maintenu la dotation OPEX à un niveau de 450 M€ (dont 170 M€ de masse salariale) et élevé le budget traditionnellement consacré aux opérations intérieures de 11 M€ à 26 M€. En LFI 2017, le budget consacré aux opérations intérieures est porté de 26 à 41 M€. Le niveau de la dépense sur ces opérations est étroitement lié à des décisions politiques allant au-delà des contrats opérationnels sur lesquels est bâtie la LPM actualisée.
 
@@ -1109,7 +1060,6 @@ S’agissant de l’ONERA, le nouveau COP couvre également les années 2017-202
 Concernant l’ECPAD, le COP couvre les années 2016 à 2019.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- tableau id=p052-t145 pages=52 -->
 |  |
@@ -1135,7 +1085,6 @@ Une écriture d’inventaire a été comptabilisée sur les montants les plus si
 Ce traitement comptable, appliqué dès 2015 répond aux recommandations de la Cour, consistant à déclarer en recettes les intérêts générés par la trésorerie de la France auprès de l’OCCAR. »
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION DÉFENSE 53 -->
 
 <!-- tableau id=p053-t145 pages=53 -->
 |  |
@@ -1160,7 +1109,6 @@ La Cour maintient le suivi de sa recommandation.
 \8. La Cour recommande de clarifier la prise en compte de la budgétisation des ressources exceptionnelles comme mesure de périmètre, en particulier son impact dans le temps sur la norme de dépense, pour garantir la sincérité de la programmation budgétaire dont témoigne cette substitution.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 \9. La Cour recommande d’améliorer la lisibilité des indicateurs de performance, trop souvent ciblés sur les moyens, trop complexes, de nature subjective ou qui ne peuvent être mis en regard avec les coûts associés.
 
@@ -1179,10 +1127,8 @@ La Cour maintient le suivi de sa recommandation.
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION DÉFENSE 55 -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t204 pages=56 -->
 - **Titre** : Annexe n° 1 :  Liste des abréviations
@@ -1216,7 +1162,6 @@ La Cour maintient le suivi de sa recommandation.
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION DÉFENSE 57 -->
 
 <!-- tableau id=p057-t178 pages=57 -->
 | ETP | : | Equivalent temps plein |
@@ -1250,7 +1195,6 @@ La Cour maintient le suivi de sa recommandation.
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t179 pages=58 -->
 | OS FAS | : | Opération stratégique – fonctionnement et activité spécifique |

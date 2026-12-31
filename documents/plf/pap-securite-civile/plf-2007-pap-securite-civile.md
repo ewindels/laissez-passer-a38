@@ -76,12 +76,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS SÉCURITÉ CIVILE 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 SÉCURITÉ CIVILE RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS SÉCURITÉ CIVILE 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -113,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 SÉCURITÉ CIVILE RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -143,7 +139,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Intervention des services opérationnels Programme n° 161 13 -->
 
 ## PROGRAMME 161
 
@@ -163,7 +158,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Intervention des services opérationnels Programme n° 161 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -176,7 +170,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Le ministère de l'intérieur et de l'aménagement du territoire a notamment pour mission de développer et d'optimiser la capacité des services opérationnels nationaux dont il a la charge et qui, en complément des moyens départementaux de secours, sont destinés à protéger la population en cas de catastrophe. A cet effet, le programme “Intervention des services opérationnels” retrace le coût de la préparation et de la mise en œuvre des moyens nationaux de défense et de sécurité civiles au profit de la chaîne opérationnelle. Dans ce cadre, le projet de loi de finances 2007 illustre la volonté du gouvernement d’accentuer la spécialisation des services opérationnels en modernisant notamment les moyens aériens et les matériels d’intervention sur les risques naturels et technologiques. Le programme ‘’Intervention des services opérationnels’’ est structuré en quatre actions représentatives des différentes catégories d'interventions opérationnelles. Action 1 “ Participation de l'État à la lutte contre les feux de forêts ” : elle correspond aux moyens  que l’État met en œuvre dans le cadre de la lutte contre les feux de forêt. Elle retrace l’intervention du groupement des moyens aériens et celle des formations militaires de la sécurité civile. Pour ces interventions, on observe que l’État développe des capacités à haute valeur technologique, spécialisées et complémentaires des moyens départementaux. La livraison d’un douzième Canadair pour la saison feux 2007 permettra ainsi à la flotte des bombardiers d’eau amphibies d’atteindre son schéma optimal pour la première fois depuis 1997. Action 2 “ Interventions spécialisées sur les autres catastrophes naturelles et technologiques ” : elle concerne les activités nationales menées en réponse à toutes les autres catastrophes, naturelles ou technologiques (inondations, tempêtes, pollutions maritimes ou industrielles). En 2007, l’acquisition de nouveaux matériels de navigation performants permettra de secourir des personnes en difficulté lors de graves inondations. Action 3 “ Secours à personne par hélicoptère ” : elle  retrace l'activité de secours d'urgence et de sauvetage héliportés aux personnes en détresse et fait intervenir les hélicoptères du groupement des moyens aériens (39 hélicoptères répartis sur 22 bases et un échelon de commandement, de formation et de maintenance à Nîmes). Près de 10 000 personnes ont été secourues à ce titre en 2005. En 2007, l’acquisition de trois hélicoptères EC145, pour le secours aux personnes en détresse et l’intervention sur catastrophes, permettra de poursuivre le remplacement des Alouettes III et de remplacer l’hélicoptère tragiquement accidenté en juin 2006. Action 4 “ Neutralisation des engins explosifs ” : elle retrace toutes les activités de collecte, neutralisation  et destruction de tous types d'engins explosifs (résiduels des dernières guerres, suspects ou improvisés). Elle est réalisée par le service du déminage qui développe parallèlement ses matériels d’intervention NRBC dans le cadre de la lutte anti-terroriste. En 2007, l’acquisition de tenues lourdes et de deux embarcations avec équipements spécifiques pour les visites de coques et l’intervention sur les ferries permettra au service du déminage de poursuivre le programme de modernisation de ses matériels spécialisés d’intervention NRBC. Le responsable du programme est le directeur de la défense et de la sécurité civiles.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 161 Intervention des services opérationnels 15 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -205,7 +198,6 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 - INDICATEUR 6.1 : Délai moyen de satisfaction des demandes d’interventions sur engins de guerre (explosion ordonance disposal ou EOD) - INDICATEUR 6.2 : Délai moyen d’intervention sur colis piégé
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Intervention des services opérationnels Programme n° 161 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -236,7 +228,6 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -265,7 +256,6 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Intervention des services opérationnels Programme n° 161 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -286,7 +276,6 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 161 Intervention des services opérationnels 19 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -302,7 +291,6 @@ Le ministère de l'intérieur et de l'aménagement du territoire a notamment pou
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -329,14 +317,12 @@ Action n°03 (27,50%)
 Action n°04 (13,44%)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 161 Intervention des services opérationnels 21 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
 Des liens très forts unissent les deux programmes qui composent la mission "Sécurité civile". Au-delà de leurs objectifs spécifiques, ceux-ci ont en effet en commun une même finalité – la gestion des crises et la protection de la population – une même direction, et des structures fortement imbriquées.  Ils forment donc un ensemble cohérent, qui a été partagé en distinguant les services opérationnels de ceux qui en assurent la coordination et le soutien. Le programme “ Intervention des services opérationnels” a pour objectif d’organiser et de préparer les moyens nationaux de sécurité civile pour les mettre à disposition de la chaîne opérationnelle. Du fait de la diversité des actions du programme, des objectifs ont été définis pour chacune d’elles. Pour l’action 1, la stratégie consiste à disposer de moyens complémentaires à ceux des SDIS permettant d’obtenir les meilleurs résultats pour les populations, installations et paysages menacés par les incendies. La doctrine de lutte contre les feux de forêts est d’en assurer la détection la plus précoce possible par l’établissement de guets aériens, puis de les attaquer rapidement avec les moyens adaptés à leurs caractéristiques (terrain, conditions aérologiques, risque de propagation, possibilités d’intervention des forces terrestres ou des moyens de guet aérien armé pré-positionnés). Il est par conséquent nécessaire d’être à même de disposer de ces moyens, tant aériens (objectif n° 1 : assurer un appui aérien associé à l’indicateur 1 de disponibilité opérationnelle) que terrestres (objectif n° 3 : optimiser la capacité des moyens terrestres, évalué par l’indicateur 1 en mesurant la disponibilité). Les moyens aériens de l'État constituent l'essentiel des moyens aériens disponibles à l’échelon national. Seuls quelques départements disposent, en effet, temporairement,  de moyens aériens légers, pour la durée estivale. En garantir la disponibilité est donc primordial. Enfin, l’objectif n° 2  “optimiser le coût d’exploitation de la flotte de lutte contre les feux de forêts” traduit la volonté de maîtriser la dépense induite, ce que mesure l'indicateur 1 du coût horaire de la flotte. Il serait en effet de mauvaise gestion de vouloir accroître la disponibilité opérationnelle pour un coût excessivement élevé, tout comme il serait lourd de conséquences d’accepter de baisser cette disponibilité pour des raisons purement financières. Pour l’action 2, la stratégie est de disposer du format d’intervention le plus adapté aux risques et menaces potentiels ou avérés. D’où l’objectif n° 4 consistant à optimiser le potentiel d’engagement des unités d’instruction et d’intervention de la sécurité civile (UIISC) et son indicateur associé. Quant à l’action 3, l'objectif n°5 traduit la volonté d'offrir le meilleur service public de secours aéroporté aux personnes en détresse et sur toute catastrophe tout en respectant la nécessité d'optimiser les moyens, ce que mesure l'indicateur 1 de disponibilité de la flotte du groupement d'hélicoptères. A propos de l’action 4, parallèlement aux interventions sur certains engins de guerre, qui constituent sa principale charge de travail, le service du déminage est de plus en plus sollicité pour intervenir sur des colis ou des engins suspects dont la neutralisation, du fait même des menaces terroristes, est de plus en plus lourde ou complexe, et par conséquent mobilise de plus en plus les personnels. L’indicateur 1 de l’objectif n° 6 permet  de rendre compte de la charge et de la difficulté de travail des démineurs, de leur efficacité, de la pertinence de leurs méthodes, de leur organisation et de leurs équipements pour des engins de guerre, tandis que l’indicateur 2 de l’objectif 6 permet quant à lui de rendre compte de l’activité liée aux interventions sur colis piégés qui est prioritaire en ce sens qu’elle ne peut attendre.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## RÉCAPITULATION DES ACTIONS
 
@@ -349,7 +335,6 @@ ACTION n° 03 : Secours à personne par hélicoptère
 ACTION n° 04 : Neutralisation des engins explosifs
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 161 Intervention des services opérationnels 23 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -364,7 +349,6 @@ Si la lutte contre les feux de forêts relève de la compétence des collectivit
 Les interventions spécialisées sur les autres catastrophes naturelles ou technologiques (inondations, séismes, conséquences d’un accident à cinétique rapide dans un établissement classé SEVESO, par exemple) peuvent nécessiter la mise en œuvre de moyens spécifiques (moyens aériens nationaux, détachements spécialisés des UIISC ou groupements d’intervention logistique). Les moyens aériens nationaux, composés en l’espèce d’hélicoptères de secours aux personnes en détresse, sont mis à disposition des centres opérationnels départementaux d’incendie et de secours (CODIS), selon l'ampleur des sinistres, pour emploi. La direction de la défense et de la sécurité civiles assure leur mise en œuvre par l'intermédiaire de son groupement des moyens aériens. Les détachements spécialisés “catastrophes naturelles et technologiques” des unités d'instruction et d'intervention de la sécurité civile (UIISC) sont mis à disposition des EMZ pour emploi en métropole et dans les DOM TOM. La DDSC en garantit la mise en œuvre. Enfin, des groupements d'intervention logistiques (GIL) peuvent être constitués à partir des trois établissements de soutien opérationnel et logistique (ESOL) de la sous-direction de l'administration et de la logistique, afin d’utiliser les matériels spécifiques de la réserve nationale (unités de pompage de grande capacité pour faire face à de fortes inondations, par exemple). Ces moyens peuvent aussi, à la demande du ministère des affaires étrangères, être fournis dans le cadre de secours à l'étranger.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Intervention des services opérationnels Programme n° 161 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 03 Secours à personne par hélicoptère
 
@@ -387,7 +371,6 @@ Service à compétence nationale depuis l’intégration des artificiers de la p
 - la sécurisation de sites (permanente pour certains aéroports ou gares, ou ponctuelle dans le cadre de voyages officiels) ou de manifestations de grande ampleur (G8, grands rassemblements, etc.). Ces deux derniers types d’interventions s’inscrivent dans le cadre du dispositif anti-terroriste. Pour remplir sa mission, le service du déminage dispose d’un bureau central en charge de gérer et de coordonner les centres (20) et antennes (6) répartis sur l'ensemble du territoire métropolitain et outre-mer (compétence nationale, sauf pour Paris et la petite couronne, qui dépendent de la préfecture de police et les emprises militaires, qui relèvent du ministère de la défense).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 25 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -424,7 +407,6 @@ Cet objectif, qui porte sur l’action 1 « Participation à la lutte contre les
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : Le coût total comprend la maintenance, le carburant, le fonctionnement de la BASC et la rémunération de l'équipage. Le tableau détaille le montant de ces quatre postes pour les années 2004 et 2005. Pour 2005, par rapport au PAP 2006, le périmètre de calcul a été augmenté de certaines dépenses de fonctionnement. Ces corrections permettent de se rapprocher de la notion de coût complet. La montée en puissance de la maintenance des deux Dash 8 Q400, acquis en 2005 et 2006 en remplacement des Fokker, explique en grande partie, hors les changements de périmètres, la croissance en 2005 et en 2006 du coût de l’heure de vol.
 
@@ -454,7 +436,6 @@ Cet objectif répond à l’action 1 du programme, « Participation à la lutte 
 Précisions méthodologiques : Numérateur : nombre de véhicules disponibles. Dénominateur : parc total de véhicules. Les véhicules concernés sont les camions citernes de feux de forêts et les camions citerne incendies. Source des données : collecte via un progiciel de gestion de véhicules et d’engins implanté au bureau de soutien opérationnel et logistique (BSOL) de la sous-direction de l’administration et de la logistique (SDAL) et en cours de déploiement dans les formations militaires de la sécurité civile (FORMISC) de la sous-direction services opérationnels (SDSO).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 27 -->
 
 ## OBJECTIF n°4 : Optimiser le potentiel d’engagement des Unités d’Instruction et d’Intervention de la Sécurité Civile (UIISC) (du point de vue du contribuable)
 
@@ -484,7 +465,6 @@ Cet objectif répond à l’action 3 du programme, relative aux secours à perso
 Précisions méthodologiques : Disponibilité totale : nombre d'appareils de la flotte aptes à voler / totalité de la flotte. Disponibilité opérationnelle : nombre d'appareils armant les sites opérationnels (formation, bases et détachements [permanents ou saisonniers]) aptes à voler / nombre d'appareils armant les sites opérationnels (formation, bases et détachements [permanents ou saisonniers]). Source des données : bases du groupement hélicoptères de la sécurité civile. Centralisation par le groupement des moyens aériens (GMA) de la sous-direction des services opérationnels (SDSO).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Intervention des services opérationnels Programme n° 161 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 <!-- tableau id=p028-t143 pages=28 -->
 - **Titre** : INDICATEUR 5.2 : Coût total de l’heure de vol de la flotte du groupement  d’hélicoptères de la sécurité civile
@@ -520,7 +500,6 @@ Cet objectif répond à l’action 4 du programme, relative à la neutralisation
 - l’optimisation du fonctionnement du service de déminage, - l’optimisation de l’organisation du service de déminage, en termes de couverture aéroportuaire.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 161 Intervention des services opérationnels 29 -->
 
 <!-- tableau id=p029-t166 pages=29 -->
 - **Titre** : INDICATEUR 6.1 : Délai moyen de satisfaction des demandes d’interventions sur engins de guerre (explosion ordonance disposal ou EOD)
@@ -543,7 +522,6 @@ Précisions méthodologiques : L’indicateur prend en compte la moyenne des dé
 Précisions méthodologiques : L’indicateur prend en compte la moyenne des délais écoulés entre les demandes d’interventions et les interventions de neutralisation de colis piégés. Il sera renseigné dans le cadre du projet annuel de performances 2008. Numérateur : somme des délais d’intervention sur colis piégés. Dénominateur : nombre de demandes d'intervention sur colis piégés. Nombre d'interventions du service du déminage en 2005 sur colis piégés : 3 690. Le service de maîtrisant pas ce type d’intervention, il n’y a pas de levier d’action. Toutefois, l’indicateur permettra d’examiner en dynamique le schéma de couverture des grandes infrastructures de transport (aéroports, grandes gares), en net développement, en vue de diminuer le risque d’explosion sur le territoire français. Sources des données : comptages manuels effectués par les antennes et les centres de déminage qui établissent des bilans bimestriels. Centralisation par le service central de déminage de la sécurité civile.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -585,7 +563,6 @@ Précisions méthodologiques : L’indicateur prend en compte la moyenne des dé
 Le programme « Intervention des services opérationnels » comprend 2 139 ETPT, dont 1 386 militaires, 339 personnels techniques, 33 ouvriers d'Etat et 381 fonctionnaires actifs de la police nationale. Les effectifs du programme diminuent de 109 ETPT par rapport au PLF 2006. Cette baisse s’explique principalement par le transfert des 108 militaires servant le centre opérationnel de gestion interministérielle de crise et les états-majors de zone de défense vers le programme « Coordination des moyens de secours ». Ce nouveau positionnement est plus cohérent avec la réalité des missions de ces agents.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 31 -->
 
 La rémunération moyenne indiciaire et indemnitaire hors charges sociales des personnels du programme s’établit à 34 520 €.
 
@@ -612,7 +589,6 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point foncti
 Une enveloppe de 260 000 € est prévue pour le programme au titre des mesures statutaires et indemnitaires, chargées hors CAS pensions. Cette enveloppe est destinée à financer :
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - la revalorisation des régimes indemnitaires dont une mesure relative à la sécurité aérienne (142 000 €) ;
 
@@ -643,7 +619,6 @@ Le programme "Intervention des services opérationnels" regroupe les dépenses d
 - activité des services opérationnels, qui comprend le fonctionnement courant des services (y compris les frais de déplacement, la maintenance des véhicules et les travaux d’aménagement et d’entretien), l'achat de carburant aérien et de produit retardant, la location de l'hélicoptère bombardier d'eau et le financement des moyens militaires mis à la disposition de la sécurité civile par le ministère de la défense dans le cadre de la lutte contre les feux de forêts ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 33 -->
 
 - maintenance des aéronefs (avions et hélicoptères) ;
 
@@ -682,7 +657,6 @@ Les travaux, réalisés sur les différents sites des services opérationnels de
 - rationalisation des implantations des services liée à la mise en œuvre des schémas directeurs immobiliers (déminage, GMA, UIISC et ESOL).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p034-t156 pages=34 -->
 - **Titre** : Les tableaux ci-dessous détaillent la répartition des travaux prévus en 2007 par action et par finalité.
@@ -707,7 +681,6 @@ Les travaux, réalisés sur les différents sites des services opérationnels de
 Le groupement des moyens aériens acquitte des redevances de route auprès de l’organisme EUROCONTROL pour chaque plan de vol déposé pour la réalisation de certaines missions par l’hélicoptère EC 145. Par ailleurs, il acquitte des taxes d'atterrissage et de parking chaque fois qu’un de ses aéronefs se pose sur un aéroport civil, ainsi que des taxes d'usage pour les aéroports où il dispose d'une implantation immobilière. Le coût de ces taxes aéronautiques est estimé à 257 000 €, dont 136 000 € sur l’action 1 et 121 000 € sur l’action 3.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 35 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -741,7 +714,6 @@ Les dépenses de fonctionnement courant de la BASC sont chiffrées à 1 515 000 
 - Déplacements, hébergement et restauration : 3 504 € - Formation : 1 550 € - Travaux d’aménagement et travaux d’entretien : 1 326 € - Coûts énergétiques : 620 € - Informatique : 543 € - Documentation aéronautique : 504 €
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Dépenses téléphoniques : 372 € - Maintenance des véhicules : 160 € - Achats de services, entretien et réparation de matériels, nettoyage, autres : 3 165 € Un montant de 210 000 € d’autorisations d’engagement supplémentaires est inscrit au PLF 2007 afin de financer un marché de prestations multiservices qui sera passé pour une durée ferme de 4 ans.
 
@@ -766,7 +738,6 @@ La maintenance des avions de la sécurité civile sera assurée en 2007 dans le 
 - le marché d’acquisition des deux nouveaux avions polyvalents (Dash 8), livrés en 2005 et 2006, qui comprend la mise en œuvre et le maintien en condition opérationnelle de ces appareils jusqu’au 30 septembre 2007.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 37 -->
 
 Les dépenses de maintenance recouvrent deux types de prestations :
 
@@ -801,7 +772,6 @@ Les crédits d'investissement de l'action 1 relative à la participation de l'Et
 Un programme de révision technique approfondie des neuf Trackers sera engagé en 2007 afin de poursuivre leur exploitation au delà de 2008. Les crédits inscrits en au PLF 2007 permettront de procéder à la révision de trois d’entre eux, avec achèvement des travaux au début de l’année 2008. Les six autres Trackers feront l’objet d’une révision technique, avec un périmètre de travail moindre, en 2008. EQUIPEMENTS ET MATERIELS Parc des véhicules spécialisés des UIISC (2,27 M€ en AE = CP) 2 265 000 € sont prévus au PLF 2007 pour le renouvellement des camions citernes feux de forêts (CCF) des formations militaires de la sécurité civile, qui s'inscrit dans une stratégie pluriannuelle de mise à niveau de la flotte des véhicules lourds de lutte contre les feux de forêts.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Le segment du parc concerné sur la période 2006-2009 est principalement celui des CCF 6000, d'une capacité de 6.000 litres. Les UIISC comprennent 5 sections constituées de ce type d'engins, soit 15 véhicules, d'une moyenne d'âge de 14 ans. Le programme 2007 est de neuf équipements CCF 6000 à 160 000 €/pièce soit 1 440 000 € pour l’ensemble, d’un 1 équipement CCFS à 165 000 €, et de trois châssis CCF 6000 à 220 000 €/pièce, soit 660 000 € pour l’ensemble. Le parc étant constitué de 64 véhicules de lutte contre les feux de forêts, le taux de renouvellement est de 16% .
 
@@ -839,7 +809,6 @@ Les crédits de fonctionnement de l'action 2 couvrent le fonctionnement courant 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 39 -->
 
 Les crédits d'investissement de l'action 2 relative aux interventions spécialisées sur autres catastrophes naturelles et technologiques comprennent :
 
@@ -869,7 +838,6 @@ Les 303 ETPT de l’action 3 se composent des personnels du groupement d'hélico
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Hors taxes aéronautiques (121 000 €), présentées dans la partie relative aux coûts transversaux du programme, les crédits de fonctionnement de l'action 3 relative au secours à personne par hélicoptère se montent à 28 266 400 € en autorisations d’engagement et en crédits de paiement. Ils couvrent :
 
@@ -892,7 +860,6 @@ Le groupement d’hélicoptères possède la capacité technique pour assurer l�
 Le montant des crédits inscrits s’établit à 3 148 200 €, calculé sur la base d’un prix du litre de carburant de 0,72 € , correspondant au prix moyen constaté sur les cinq premiers mois de l’année 2006, d’une consommation moyenne de 265 litres par heure de vol, et d’une prévision de réalisation de 16 500 heures de vol. Le coût du carburant à l’heure de vol est de 214,69 €.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 41 -->
 
 <!-- tableau id=p041-t141 pages=41 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -929,7 +896,6 @@ Les nouvelles normes européennes et l'arrivée de l'EC145 ont conduit la DDSC �
 La flotte d’hélicoptères, actuellement composée de 39 appareils (30 EC 145, 6 Alouette III et 3 Ecureuil B2) passera à 36 appareils en 2008 suite au retrait des 6 Alouette III, compensé en partie par l’acquisition de 2 EC 145 et par le remplacement de l’EC 145 perdu en juin 2006. Cette réduction, qui interviendra alors même que deux nouvelles bases ont été ouvertes ces dernières années en Guadeloupe et à Besançon, sera rendue possible par la mise en service de l’entraîneur de vol au groupement de Nîmes, qui économisera un appareil dédié jusqu’alors à la formation, et par le redéploiement des appareils entre les 22 bases. Le coût de 3 EC 145 est de 22 500 000 € (équipements opérationnels compris). Pour une première livraison en 2008, la totalité du financement est couverte en autorisations d’engagement dans le PLF 2007 ; 1 125 000 € sont inscrits en crédits de paiement afin de payer les avances forfaitaires. L’appel d’offres sera lancé début 2007 et le marché devrait être notifié 10 mois plus tard.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Intervention des services opérationnels Programme n° 161 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## RENOUVELLEMENT DU PARC DE VEHICULES (0,03 M€ EN AE = CP)
 
@@ -959,7 +925,6 @@ Les dépenses de fonctionnement courant des service de déminage, chiffrées à 
 - Déplacements, hébergement et restauration : 3 084 € - Travaux d’aménagement et travaux d’entretien : 1 844 € - Travaux de destruction des munitions : 782 € - Maintenance des véhicules : 732 € - Entretien des sites de stockage : 569 € - Dépenses téléphoniques : 514 € - Fonctionnement du centre de formation de Mort -Mare : 508 € - Coûts énergétiques : 498 € - Etudes : 498 € - Entretien des locaux : 399 € - Péages : 296 € - Entretien des alarmes des centres : 221 € - Informatique : 237 € - Formation : 187 € - Mobilier, fournitures, outillages, autres : 939 €
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 161 Intervention des services opérationnels 43 -->
 
 Le nombre d’interventions sur engins de guerre réalisées en 2005 étant de 12 441, le coût de fonctionnement  rapporté à une intervention ressort à 292 €.
 
@@ -988,7 +953,6 @@ Les 318 000 € inscrits au PLF 2007 permettront le remplacement de 11 véhicule
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1059,7 +1023,6 @@ COORDINATION DES MOYENS DE SECOURS
 COORDINATION DES MOYENS DE SECOURS
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 Intervention des services opérationnels ANALYSE DES COÛTS Programme n° 161 45 -->
 
 <!-- tableau id=p045-t171 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1102,7 +1065,6 @@ Les crédits de l’action « Soutien à la politique de sécurité civile »  d
 - les dépenses de maintenance d’engins spécifiques, reventilées, pour les matériels NRBC, à 50% sur l’action « Interventions spécialisées sur les autres catastrophes naturelles et technologiques » et à 50% sur l’action « Neutralisation des engins explosifs », pour les robots du déminage à 100% sur l’action « Neutralisation des engins explosifs », et pour les engins de travaux publics des formations militaires à 60% sur l’action « Participation de l’État à la lutte contre les feux de forêts » et 40% sur l’action « Interventions spécialisées sur les autres catastrophes naturelles et technologiques »;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Intervention des services opérationnels Programme n° 161 ANALYSE DES COÛTS PLF 2007 -->
 
 - les crédits de titre 2 ont été reventilés à 50% sur l’action « Participation de l’État à la lutte contre les feux de forêts » et à 50% sur l’action « Secours à personne par hélicoptère » pour les agents du bureau central du groupement des moyens aériens, à 100% sur l’action « Neutralisation des engins explosifs » pour les agents du bureau du déminage et au prorata du nombre d’emplois par action sur chacune des actions pour les autres agents de la sous-direction des services opérationnels. Ces modalités de répartition ont évolué par rapport à celles retenues pour le projet de loi de finances 2006, qui étaient basées sur les temps d’activité consacrés par les agents de l’action soutien à chacune des actions, afin d’apporter une plus grande précision dans la répartition des crédits.
 
@@ -1115,7 +1077,6 @@ Le ministère de l’intérieur et de l’aménagement du territoire est doté d
 A la marge, l’action « Commandement, ressources humaines et logistique » du programme « Police nationale » exerce des fonctions de soutien pour l’ensemble du ministère, en matière d’action sociale. Le programme «Intervention des services opérationnels » en bénéficie pour la part qui lui revient.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 Coordination des moyens de secours Programme n° 128 49 -->
 
 ## PROGRAMME 128
 
@@ -1136,7 +1097,6 @@ A la marge, l’action « Commandement, ressources humaines et logistique » du 
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination des moyens de secours Programme n° 128 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1149,7 +1109,6 @@ A la marge, l’action « Commandement, ressources humaines et logistique » du 
 Les risques sont à notre époque tels que leur anticipation, leur prévention et la réponse qui doit être apportée par les pouvoirs publics lorsqu’ils se concrétisent requièrent une forte coordination. Le ministère de l’intérieur et de l’aménagement du territoire (MIAT) anime la politique nationale de défense et de sécurité civiles et coordonne l’action des différents acteurs qui contribuent à sa mise en œuvre, afin de mieux répondre aux menaces et risques en les anticipant davantage. Le projet de loi de finances 2007 illustre la volonté du gouvernement de poursuivre, voire dans certains domaines, de parachever la réforme de la sécurité civile engagée en 2003, afin de favoriser la mutualisation et la coordination des services de secours. Cette volonté est illustrée, en 2007, par l’accent mis sur la modernisation des moyens de communication des services d’incendies et de secours. Les dépenses qui en résultent sont retracées dans le programme “ Coordination des moyens de secours ”, qui est structuré en trois actions. Les deux premières concernent les fonctions de préparation et de gestion des crises et de coordination de l’ensemble des acteurs nationaux et locaux de sécurité civile, la troisième regroupe les fonctions de soutien administratif et logistique des deux programmes de la mission. L’opérateur participant à la mise en œuvre du programme est l’école nationale supérieure des officiers de sapeurs-pompiers, qui participe à la mise en œuvre de l’action 2 ‘’Coordination des acteurs de la sécurité civile’’. L’action 1 “ Préparation et gestion des crises ” correspond aux activités de prospective et d’identification des risques et menaces potentiels ou avérés, et à la préparation et la coordination des différents acteurs et moyens avant, pendant et après la crise. Elle fait intervenir l’ensemble de la sous-direction de la gestion des risques qui comporte en son sein le centre opérationnel de gestion interministérielle des crises. Cette sous-direction anime aussi les travaux du conseil national de sécurité civile. L’action 2 “ Coordination des acteurs de la sécurité civile ” correspond aux activités de coordination et de formation des acteurs de sécurité civile (services départementaux d’incendie et de secours et associations de sécurité civile). Elle fait intervenir l’ensemble de la sous-direction des sapeurs-pompiers et des acteurs du secours. Le programme ANTARES constitue un des leviers de l’activité de coordination. Sa mise en œuvre en 2007 permettra d’accroître la confidentialité, l’efficacité et la coordination des communications opérationnelles de l’ensemble des services publics concourant aux missions de secours, en substituant aux réseaux actuellement dépourvus d’interopérabilité une infrastructure nationale moderne et mutualisée. Ce projet est financé par redéploiement d’une partie des crédits du fonds d’aide à l’investissement des SDIS. L’action 3 “ Soutien à la politique de sécurité civile ” reprend toutes les fonctions de soutien général de la mission. Elle retrace les activités d’état-major et les services de la sous-direction de l’administration et de la logistique, qui assure les fonctions d’administration générale et de support logistique. Le responsable du programme est le directeur de la défense et de la sécurité civiles.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 128 Coordination des moyens de secours 51 -->
 
 ## RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1164,7 +1123,6 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 - INDICATEUR 2.1 : Accidentologie des sapeurs-pompiers en service commandé - INDICATEUR 2.2 : Attrait des formations proposées par l’Ecole nationale supérieure des officiers de sapeurs- pompiers - INDICATEUR 2.3 : Taux d’adhésion des SDIS à l’infrastructure complémentaire Acropol - Antares
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination des moyens de secours Programme n° 128 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -1193,7 +1151,6 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 53 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1220,7 +1177,6 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination des moyens de secours Programme n° 128 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p054-t237 pages=54 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1248,7 +1204,6 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 128 Coordination des moyens de secours 55 -->
 
 ## ÉVALUATION DES DÉPENSES FISCALES2
 
@@ -1264,7 +1219,6 @@ Les risques sont à notre époque tels que leur anticipation, leur prévention e
 [^2]: 2 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « å » signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ». Le cas échéant, les dépenses fiscales sur impôts locaux relatives au programme sont présentées dans un autre tableau. La catégorie de « dépenses fiscales sur impôts locaux », introduite pour la première fois dans les Bleus du PLF 2007, élargit la notion de « dépense fiscale » à certaines mesures présentant un impact direct sur les ressources et les charges de l'État (mesures applicables aux impôts directs locaux compensées par l’État, et dégrèvements d’impôts directs locaux).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -1288,7 +1242,6 @@ Action n°02 (85,44%)
 Action n°03 (10,27%)
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 128 Coordination des moyens de secours 57 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -1301,7 +1254,6 @@ ACTION n° 02 : Coordination des acteurs de la sécurité civile
 ACTION n° 03 : Soutien à la politique de sécurité civile
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination des moyens de secours Programme n° 128 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -1340,7 +1292,6 @@ La coordination des acteurs de la sécurité civile comporte :
 - la participation de l’État aux dépenses des services d’incendie de la ville de Paris (BSPP). Pour le financement de l’école nationale supérieure des officiers de sapeurs-pompiers, le MIAT apporte sa participation aux côtés du centre national de la fonction publique territoriale (CNFPT) et des SDIS.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 128 Coordination des moyens de secours 59 -->
 
 ## ACTION n° 03 Soutien à la politique de sécurité civile
 
@@ -1357,7 +1308,6 @@ L’action de pilotage et de soutien des services regroupe :
 - les fonctions de gestion des ressources humaines, d’optimisation financière, d’analyse juridique, de soutien logistique et informatique, conduites par la sous-direction de l’administration et de la logistique, avec : 1/ le bureau des ressources humaines, en charge du recrutement et de la gestion des personnels spécifiques de la DDSC (personnels navigants techniques et policiers du groupement des moyens aériens et du service du déminage, sapeurs-pompiers mis à disposition de l’État) et de la gestion courante des agents affectés à la DDSC, dont la direction des ressources humaines du secrétariat général du ministère assure la gestion statutaire ; 2/ le bureau des affaires financières et juridiques, auquel incombent notamment la préparation et l’exécution du budget, ainsi que les questions de marchés publics ; 3/ le bureau du soutien opérationnel et logistique, en charge du support matériel et technique et de la maintenance générale opérationnelle, au travers notamment de ses établissements délocalisés (ESOL) ainsi que des achats d’équipements (hors équipements aéronautiques) ; 4/ le bureau des systèmes d’information (BSI) qui assure la maintenance et le développement du réseau informatique et notamment de tous les sites délocalisés.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1385,7 +1335,6 @@ Précisions méthodologiques : Numérateur : cumul des jours d’engagement des 
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 128 Coordination des moyens de secours 61 -->
 
 Précisions méthodologiques : Numérateur : nombre d’hectares brûlés dans les départements méditerranéens pendant la saison feux. Dénominateur : nombre cumulé sur l’ensemble de la saison feux de secteurs classés en risque très sévère. Sources des données : bureau de la coordination interministérielle (BCI) de la sous-direction de la gestion des risques (SDGR). La notion de cible n’a pas de sens pour cet indicateur et doit être entendue comme une référence constituée par la moyenne des cinq dernières années à l’exception de l’année 2003 qui a connu une saison feux d’une intensité exceptionnelle. OBJECTIF n° 2 : Promouvoir les orientations prioritaires de la Sécurité civile par le renforcement de la sécurité des sapeurs pompiers en intervention et l’harmonisation des moyens des services départementaux d’incendie et de secours (du point de vue du citoyen)
 
@@ -1410,7 +1359,6 @@ Cet objectif, qui répond à l’action 2, « Coordination des acteurs de la sé
 Précisions méthodologiques Numérateur : nombre d’accidents en service commandé ayant entraîné un arrêt de travail. Dénominateur : nombre total d’interventions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination des moyens de secours Programme n° 128 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Sources des données : saisie par les SDIS sur une base de données. Centralisation par la sous-direction des sapeurs pompiers et des acteurs du secours (SDSPAS) et le bureau prévention enquêtes accidents (BPEA) de l’inspection de la défense et de la sécurité civiles (IDSC).
 
@@ -1435,7 +1383,6 @@ Précisions méthodologiques : Numérateur : nombre d’officiers sapeurs pompie
 Précisions méthodologiques : Numérateur : nombre de sapeurs-pompiers exploitant l’infrastructure Acropol / Antarès sur la base d’un poste radio pour 3 sapeurs-pompiers. Dénominateur : nombre total de sapeurs-pompiers (SDIS, BSPP, BMPM, moyens nationaux) soit 250 000 (dont 200 000 volontaires). Sources des données : recensement des données par la sous-direction des sapeurs-pompiers et des acteurs du secours (SDSPAS) auprès des SDIS.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 63 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -1477,7 +1424,6 @@ Précisions méthodologiques : Numérateur : nombre de sapeurs-pompiers exploita
 Le programme « Coordination des moyens de secours » compte 459 ETPT, soit une augmentation de 103 ETPT par rapport au PLF 2006. Cette progression de 29% tient au transfert de 108 militaires à partir du programme « Intervention des services opérationnels ». Ces militaires des FORMISC ne servent pas au sein des UIISC mais concourent au fonctionnement du centre opérationnel de gestion interministérielle des crises (COGIC) et des états-majors de zone de défense ; de ce fait, ils sont rattachables au programme « Coordination des moyens de secours ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 L’incidence de ce transfert est minorée de 5 ETPT par les suppressions d’emplois nettes enregistrées sur le programme en 2007, dont 3 au titre de l’effort de productivité de l’administration centrale (1 personnel administratif, 1 personnel technique et 1 ouvrier d’Etat) et 2 au titre de la poursuite de la réforme des mises à disposition d’organismes tiers engagée en 2006 (personnels administratifs). Par ailleurs, quelques modifications sont opérées dans la structure d’emplois du programme, qui se soldent par le remplacement de 7 ouvriers d’Etat par 5 personnels administratifs et 2 agents du corps d’encadrement et d’application de la police nationale. Le coût moyen indiciaire et indemnitaire hors charges sociales des agents composant le programme est de 34 962 €.
 
@@ -1504,7 +1450,6 @@ Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point foncti
 Une enveloppe de 141 500 € est prévue pour le programme au titre des mesures statutaires et indemnitaires, chargées hors CAS pensions. Cette enveloppe est destinée à financer :
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 65 -->
 
 - la revalorisation des régimes indemnitaires (68 500 €) ;
 
@@ -1536,7 +1481,6 @@ Le programme « Coordination des moyens de secours » met en œuvre à compter d
 Le décret relatif à l’interopérabilité des réseaux de communications radioélectriques des services publics qui concourent aux missions de sécurité civile en application de l’article 9 de la loi de modernisation de la sécurité civile du 13 août 2004 a été publié le 3 février 2006. Ce texte a été approuvé à l’unanimité par la conférence nationale des services d’incendie et de secours le 5 juillet 2005. L’interopérabilité des services publics est un des objectifs stratégiques de la loi d’orientation pour la sécurité intérieure que le législateur a entendu décliner, une fois accéléré le déploiement du réseau ACROPOL, à l’ensemble des services publics qui participent aux missions de sécurité civile, afin d’accroître la confidentialité, l’efficacité et la coordination des communications opérationnelles. Elle tend également à rationaliser les dépenses publiques en substituant progressivement aux réseaux actuels à la fois redondants, obsolètes pour certains, et surtout privés d’interopérabilité avec l’avènement du numérique, une infrastructure nationale moderne et mutualisée. Le déploiement du réseau ACROPOL sera achevé fin 2007 conformément aux prévisions. Les 1 100 relais ainsi installés permettront d’assurer au profit de la police nationale une couverture de 70% du territoire. Un audit externe a confirmé qu’une extension de 300 sites radio permettait d’atteindre une couverture quasi intégrale du territoire et l’expérimentation menée en 2005 a validé l’aptitude du réseau à accueillir les communications de services tiers, dont les services départementaux d’incendie et de secours (SDIS). Le coût de cette extension est chiffré à 118,638 M€. En accord avec les élus de la conférence nationale des SDIS, reprenant en cela les orientations du rapport de l’inspection générale de l’administration établi en 2003, l’État en opérera la réalisation matérielle pour garantir sa cohérence technique. L’opération sera financée (sur la période 2007-2015) grâce au fléchage d’une fraction du fonds d’aide à l’investissement (FAI) des SDIS (13,182 M€ en CP au PLF 2007). La maîtrise d’ouvrage de l’opération sera assurée par la direction de la défense et de la sécurité civiles, et la maîtrise d’œuvre par la direction des systèmes d’information et de communication, le rôle respectif des deux directions étant défini et contractualisé par une délégation de gestion. Au delà, la mutualisation de l’infrastructure et son extension aux territoires ruraux engendrera des gains substantiels pour l’ensemble des collectivités publiques ; elle constitue à ce titre une réelle opportunité financière. Par ailleurs, la logique de mutualisation permet d’ores et déjà d’envisager des évolutions jusqu’alors hors des possibilités budgétaires. Tel est le cas du réseau national d’alerte (RNA) pour lequel une expérimentation de refondation exploitant l’infrastructure ACROPOL/ANTARES est lancée. Les départements supportent aujourd’hui un coût de possession élevé de leurs réseaux, qui sera allégé lui aussi grâce à la mutualisation. Ainsi, pour le SDIS expérimentateur de l’Ain, le coût de fonctionnement sera de l’ordre de 150 000 €/an, alors que son coût de possession est actuellement de 250 000 €/an. Le projet ANTARES s’inscrit donc pleinement dans la double logique de modernisation des services publics en charge des urgences et de rationalisation des dépenses publiques voulue à deux reprises par le législateur. Sa déclinaison en fait un outil d’aménagement du territoire garant de l’égalité des citoyens dans la distribution des secours. Un marché dont les modalités de mise en œuvre restent à définir sera élaboré dans les plus prochains mois. L’idée est de découpler le financement du système, sur environ neuf ans, de son déploiement technique, qui doit intervenir sur trois ans, d’ici 2010. Sur la base du montant estimé des dépenses d’investissement le coût moyen d’un site s’établit à 395 433 €.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p066-t648 pages=66 -->
 - **Titre** : (en millions d’euros) Crédits hors dépenses de personnel
@@ -1549,7 +1493,6 @@ Le décret relatif à l’interopérabilité des réseaux de communications radi
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 67 -->
 
 ## COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -1564,7 +1507,6 @@ Le programme "Coordination des moyens de secours" regroupe les dépenses de pers
 - activité de l'état-major et des services centraux. Aucune de ces dépenses ne présente un caractère transversal. Elles seront donc traitées dans chacune des trois actions du programme.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1596,7 +1538,6 @@ D’un montant total de 1,74 M€ en AE et CP, les crédits de fonctionnement de
 Fondé notamment sur l’arrêté du 8 mai 1973 qui établit le service national de l’alerte et le décret du 11 mai 1990 qui porte code de l’alerte national, le réseau national d’alerte (RNA) est constitué d'environ 4 500 sirènes. Il est activé par des réservistes de l’armée de l’air (80 officiers mobilisés 10 jours par an). Aujourd’hui, il ne répond plus complètement à la mission essentielle de protection générale des populations mise en exergue dans la loi n°2004-811 du 13 août 2004 de modernisation de la sécurité civile. Sur proposition de l’inspection générale de l’administration, une expérimentation a été lancée en 2006 dans les départements du Haut-Rhin et du Vaucluse afin de mettre en place un mini réseau de sirènes sur un ou deux bassins de risques. Elle permettra de vérifier la faisabilité opérationnelle d’un tel système et d’en estimer les coûts de fonctionnement (raccordements, liaisons, abonnements, maintenance). Pour sa part, la préfecture de police est chargée de procéder à un inventaire des risques et à une analyse des systèmes d’alerte existants en Ile-de-France. Ces sirènes seront raccordées à un ou plusieurs centres opérationnels. Les résultats de cette expérimentation seront communiqués au cours du second semestre 2006.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 69 -->
 
 La rénovation du RNA doit être accompagnée d’une politique d’information de la population sur les risques encourus et les conduites les plus adaptées. Une campagne structurée de communication à destination de la population sera ainsi menée en 2007. 161 000 € sont inscrits en PLF 2007 afin de financer les expérimentations et la campagne de communication. Dans l’attente de la mise en place du nouveau système d’alerte aux populations, l’actuel RNA doit continuer à fonctionner. Son coût annuel en fonctionnement s’établit à 685 000 €, dont 550 000 € pour l’entretien du réseau et 135 000 € pour l’entretien des matériels. Au total, le coût moyen de fonctionnement d’une sirène s’établit à 152,22 €.
 
@@ -1623,7 +1564,6 @@ En 2007, 86 000 € sont dédiés à l’acquisition de petits matériels pour l
 Les crédits de titre 5 de l'action 1 relative à la préparation et la gestion des risques couvrent les dépenses d’investissement de la réserve nationale. La réserve nationale est constituée de matériels destinés au secours et à la protection des populations. Il s'agit de matériels livrables à tout instant en tous points du territoire. Les trois établissements de soutien opérationnel et logistique disposent à cette fin de 17 000 m3 de capacité de stockage. Les crédits 2007, soit 170 000 € en AE et en CP, sont notamment destinés à l’acquisition de groupes électrogènes.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p070-t141 pages=70 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1658,7 +1598,6 @@ Ces subventions sont versées à des organismes comme le CEDRE (centre de docume
 L’État participe par la voie de transferts à diverses actions de prévention des feux de forêts : 1. un concours aux départements dotés d’unités de forestiers-sapeurs. Ces unités (24 agents chacune) sont constituées par des départements méditerranéens pour participer à l’aménagement des massifs forestiers (réalisation de voies d’accès, de zones pare-feu, de réserves d’eau, etc.) et au dispositif de surveillance et de première intervention en période estivale en application de conventions conclues entre les préfets et les présidents de conseils généraux. Les départements de l’Ardèche, des Bouches-du-Rhône, de Haute-Corse, de Corse-du-Sud, de l’Hérault – qui ont constitué au total une vingtaine d’unités – bénéficient de ce concours (280 000 €) ; 2. une subvention au SDIS des Bouches-du-Rhône pour son soutien à l’état-major de la zone Sud. Cette subvention (129 500 €) rembourse les vacations des sapeurs-pompiers volontaires que le SDIS met à disposition de l’état-major de zone pour effectuer les permanences opérationnelles ; 3. un soutien à la formation (157 900 €) : le centre inter-régional de formation de la sécurité civile de Valabre est le seul centre habilité par la direction de la défense et de la sécurité civiles (DDSC) pour organiser la formation “ feux de forêts ” des responsables d’intervention (chef de site, chef de colonne, chef de groupe). Elle lui alloue une subvention au titre de la modernisation des programmes et des aides pédagogiques (réalisation de dispositifs de simulation) afin de limiter l’impact de ces actions sur les coûts de formation facturés lors des stages (en moyenne, 2 300 stagiaires sont formés annuellement à l’occasion de 13 000 journées - stagiaires) ; 4. le développement des systèmes d’information géographiques (251 600 €). Un SIG “ défense de la forêt contre l’incendie ” a été réalisé en zone Sud grâce à une démarche fédératrice associant les utilisateurs potentiels. Une structure a été constituée sous l’égide de l’Entente interdépartementale en vue de la protection de la forêt méditerranéenne contre l’incendie pour garantir, notamment, la gestion des bases de données communes, l'amélioration des outils, la veille technologique, l'assistance aux utilisateurs, la formation et l'impression des atlas départementaux DFCI. Elle s’avère indispensable pour assurer la pérennité de ce système d’information. En application d’une convention triennale renouvelée en 2004, l'Entente supporte 50 % du coût de ce service, la DDSC, comme le ministère de l'agriculture, la subventionnant à hauteur de 25 % ; 5. le soutien à l’Entente interdépartementale (84 220 €). Établissement public réunissant 14 départements méditerranéens, elle perçoit une subvention au titre d’actions conduites par ses soins (sensibilisation, incitation au débroussaillement, réflexion sur l’aménagement du terrain et l’occupation du sol). Le montant total des dépenses relatives aux actions de prévention des feux de forêts est fixé à 903 220 € pour 2007. ACTION n° 02 : Coordination des acteurs de la sécurité civile
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 71 -->
 
 <!-- tableau id=p071-t536 pages=71 -->
 |  | Titre 2 | Hors titre 2 | Total |
@@ -1678,7 +1617,6 @@ L’action 2 “ Coordination des acteurs de la sécurité civile ” compte 48 
 - 4 ouvriers d’Etat. Ces personnels composent la sous-direction des sapeurs-pompiers et des acteurs du secours (SDSPAS).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1728,7 +1666,6 @@ Les crédits d'intervention de l'action 2 relative à la coordination des acteur
 - des subventions à des associations et organismes concourant à la mission de sécurité civile.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 73 -->
 
 Ces crédits s’élèvent à 123 940 569 € en autorisations d’engagement et  en crédits de paiement. Pensions, prestations rattachées et indemnités aux victimes d’accidents (sapeurs-pompiers volontaires et anciens agents de la défense passive) (11,82 M€ en AE=CP) Un régime d’indemnisation spécifique aux sapeurs-pompiers volontaires (RISP) a été instauré par la loi n° 75-1358 du 27 décembre 1975, qui a rapproché les indemnités des sapeurs-pompiers volontaires de celles perçues par les sapeurs-pompiers professionnels et permis aux titulaires des diverses pensions d’opter ou non pour le changement de régime. A ce jour, le RISP gère donc des pensions d’invalidité et de réversion (loi de 1962), des allocations et des rentes d’invalidité, des rentes de réversion et des pensions temporaires d’orphelins (loi de 1975). Par ailleurs, le préjudice fonctionnel entraîne parfois la non reprise de l’activité professionnelle. La loi du 3 mai 1996 et ses décrets d’application (n°99-697 et 99-698 du 03/08/99) prévoient une compensation financière en instaurant une nouvelle base de calcul. Enfin, l’article 131 de la loi n°2002-276 du 27 février 2002 accorde une majoration de 40 % sur les prestations versées aux ayants droit de sapeurs-pompiers volontaires décédés antérieurement au 1er janvier 1983. Cette mesure a été prise afin de rétablir la justice entre les rentes de réversion majorées par des citations à l’ordre de la Nation à compter du 1er janvier 1983 et celles attribuées antérieurement à cette date. Le tableau ci-dessous fournit une ventilation estimative des prévisions de dépenses pour 2007.
 
@@ -1748,7 +1685,6 @@ Ces crédits s’élèvent à 123 940 569 € en autorisations d’engagement et
 L’article 129 de la loi de finances pour 2003 a instauré un fonds d’aide à l’investissement des SDIS codifié à l’article L.1424-36-1 du code général des collectivités territoriales, destiné à soutenir ces établissements publics dans leurs efforts d’investissement en équipements et matériels nécessaires à l’exercice de leurs diverses missions. Les modalités d’attribution des subventions de ce fonds sont fixées par les articles D.1424-32-3 à D.1424-32-11 du code général des collectivités territoriales. Aux termes de ces articles, le fonds est réparti entre les zones de défense en fonction de la population DGF des départements composant la zone de défense ; le montant alloué à chaque zone est ensuite attribué aux services départementaux d’incendie et de secours sur décision du préfet de zone, après avis d’une commission composée notamment des présidents de conseils d’administration des SDIS de la zone. Pour la première fois, au PLF 2007, une partie des crédits du FAI (13,18 M€ inscrits dans la section « Investissements » de l’action n°2, au-delà des 37,57 M€) sera fléchée pour le projet ANTARES présenté dans la partie relative aux grands projets transversaux du programme « Coordination des moyens de secours ».
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p074-t155 pages=74 -->
 - **Titre** : Le tableau ci-dessous détaille la répartition prévisionnelle par nature de dépenses du FAI pour l’exercice 2007 hors projet ANTARES :
@@ -1793,7 +1729,6 @@ La brigade de sapeurs-pompiers de Paris (BSPP) est une unité militaire de l’a
 - moderniser et rajeunir les matériels en service en procédant à l’acquisition de nouveaux équipements destinés à combler le retard technique et en renouvelant un parc de véhicules vieillissant et très fortement sollicité (cf.infra). Les crédits obtenus en 2007, soit 71 734 115 € en AE et en CP, permettront de financer la fin de la cinquième tranche de modernisation de la BSPP et 75% de la 6ème tranche ainsi que la 2ème tranche de la seconde phase du programme NRBC. Ramenée au nombre d’interventions effectuées en 2005 (427 503), la part de l’Etat dans le coût moyen d’une intervention s’établit à 168 €. La part de l’Etat dans le coût de fonctionnement d’un agent (y compris sa rémunération)
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 75 -->
 
 devrait s’établir à 9 225 € en 2007, sur la base d’un effectif de 7 776 personnels compte tenu du recrutement de 125 agents supplémentaires au titre de la 6ème tranche de modernisation et de 54 agents au titre de la 2ème phase NRBC.
 
@@ -1823,7 +1758,6 @@ Le montant des crédits inscrits en dotation en fonds propres, soit 2,5 M€ en 
 L’action 3 “ Soutien à la politique de sécurité civile ” compte 274 ETPT (soit 59,69 % des ETPT du programme), en fonction à Asnières, dans les locaux de la direction de la défense et de la sécurité civiles, ainsi que dans les établissements de soutien opérationnel et logistique. Ces effectifs se répartissent en 88 personnels administratifs, 79 personnels techniques, 96 ouvriers d’Etat, 7 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale et 4 agents du corps d’encadrement et d’application de la police.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1866,7 +1800,6 @@ Les dépenses de fonctionnement courant des services centraux, qui se montent en
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 77 -->
 
 La distorsion entre le coût de fonctionnement d’un agent affecté en administration centrale et un agent des ESOL s’explique notamment par les particularités des établissements. Leurs surfaces (29 000 m²), leurs spécificités immobilières (nombreux bâtiments et hangars) et leurs activités (ateliers de maintenance et de fabrication) engendrent des coûts de fonctionnement (énergie, fluide, entretien,…) largement supérieurs à ceux nécessaires pour le bâtiment de l’administration centrale dévolu presque exclusivement à des activités administratives. Par ailleurs, l’activité même des ESOL induit des dépenses spécifiques en termes d’outillage et d’habillement des personnels.
 
@@ -1892,7 +1825,6 @@ Les dépenses de soutien logistique, d’un montant de 3 284 880 € en AE et 2 
 Remboursement de mises à disposition (8,87 M€ en AE et 8,69 M€ en CP) 49 sapeurs-pompiers professionnels (SPP) seront mis en 2007 à la disposition de l’État à la DDSC, à titre onéreux, sous couvert de conventions individuelles avec leur service départemental d’incendie et de secours (SDIS). Par ailleurs, 76 sapeurs-pompiers de la BSPP seront mis à disposition du ministère de l’intérieur dont 28 pour assurer la sécurité des différentes emprises ministérielles (Beauvau, Nélaton, Levallois) et 48 au sein des services de la direction de la défense et de la sécurité civiles et des états-majors de zone. Ces mises à disposition donnent lieu à remboursement sur la base de conventions passées entre la DDSC et les SDIS, ainsi qu’entre la DDSC et la préfecture de police, agissant pour le compte de la ville de Paris.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Coordination des moyens de secours Programme n° 128 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p078-t142 pages=78 -->
 - **Titre** : Le tableau ci-dessous établit un coût moyen des sapeurs-pompiers mis à disposition de la DDSC.
@@ -1933,7 +1865,6 @@ La direction de la défense et de la sécurité civiles a décidé d’acquérir
 20 000 € en AE et CP seront versés sous forme de subventions traduisant la reconnaissance de la nation envers les sapeurs-pompiers professionnels et volontaires (amicales de sapeurs-pompiers) et les services opérationnels de la DDSC (amicale des démineurs de France).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 128 Coordination des moyens de secours 79 -->
 
 <!-- tableau id=p079-t198 pages=79 -->
 - **Titre** : ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
@@ -1944,7 +1875,6 @@ La direction de la défense et de la sécurité civiles a décidé d’acquérir
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Coordination des moyens de secours Programme n° 128 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -1969,7 +1899,6 @@ La direction de la défense et de la sécurité civiles a décidé d’acquérir
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 Coordination des moyens de secours OPÉRATEURS Programme n° 128 81 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1996,7 +1925,6 @@ La subvention attribuée par l’Etat permet de réaliser des actions de formati
 - 50 M€ par un emprunt de l’ENSOSP garanti, - 40,8 M€ financés par les partenaires, soit 30,5 M€ par le Conseil Général des Bouches-du-Rhône, 5,8 M€ par le Conseil régional de Provence-Alpes-Côte-d’Azur, 1,8 M€ par la commune d’Aix-en-Provence et 2,7 M€ par la communauté du pays d’Aix.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Coordination des moyens de secours Programme n° 128 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p082-t150 pages=82 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2039,7 +1967,6 @@ L’écart entre les subventions de l’Etat retracées dans le tableau ressourc
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 Coordination des moyens de secours ANALYSE DES COÛTS Programme n° 128 83 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2104,7 +2031,6 @@ POLICE NATIONALE
 POLICE NATIONALE
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Coordination des moyens de secours Programme n° 128 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p084-t171 pages=84 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2150,7 +2076,6 @@ Les crédits de l’action « Soutien à la politique de sécurité civile » du
 Le ministère de l’intérieur et de l’aménagement du territoire est doté d’un programme de soutien, intitulé « Conduite et pilotage des politiques de l’intérieur » (CPPI).
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 Coordination des moyens de secours ANALYSE DES COÛTS Programme n° 128 85 -->
 
 Ce programme regroupe les fonctions de soutien transversales, c’est-à-dire exercées au bénéfice d’au moins deux programmes. Le programme « Coordination des moyens de secours » reçoit, par imputation directe, une part des crédits liés aux systèmes d’information, un déversement relatif à l’Institut National des Hautes Etudes de Sécurité (INHES) et au prorata de ses effectifs, sa part des crédits du programme CPPI.
 

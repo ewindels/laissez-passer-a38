@@ -77,12 +77,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DIRECTION DE L’ACTION DU GOUVERNEMENT 7 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DE LA MISSION
 
 <!-- p. 8 -->
-<!-- entete-page: 8 DIRECTION DE L’ACTION DU GOUVERNEMENT RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PAR PROGRAMME
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2007 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS DIRECTION DE L’ACTION DU GOUVERNEMENT 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -120,7 +117,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 DIRECTION DE L’ACTION DU GOUVERNEMENT RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2007 -->
 
 ## PRÉSENTATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -153,7 +149,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2007 Coordination du travail gouvernemental Programme n° 129 13 -->
 
 ## PROGRAMME 129
 
@@ -172,7 +167,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Coordination du travail gouvernemental Programme n° 129 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -197,7 +191,6 @@ A compter du 1er janvier 2006, la création du programme « Coordination du trav
 - le soutien. Huit autorités administratives indépendantes, intervenant dans divers secteurs et que le législateur a entendu rattacher au budget des services du Premier ministre, relèvent également de ce programme. Héritier d’une structure budgétaire complexe, le programme « Coordination du travail gouvernemental » appelle des actions visant à rendre plus lisibles ses principaux objectifs. A cet égard, le projet de loi de finances pour 2007 traduit à la fois la volonté de renforcer les missions principales des services du Premier ministre et celle de rendre plus cohérente leur organisation. Les principales priorités de ce projet de budget visent à renforcer les fonctions de stratégie et de prospective, à garantir la qualité de la réglementation, à faire progresser la sécurité des systèmes d’information et à accélérer le développement de la télévision numérique terrestre. Des objectifs nouveaux viennent concrétiser l’essentiel de ces orientations. Le projet de loi de finances prévoit également les toutes premières mesures de préparation de la présidence française de l’Union européenne en 2008. Ce projet de loi de finances vise également à rendre plus cohérente l’organisation budgétaire dans des conditions souhaitées par la représentation nationale. Deux mesures principales en témoignent. Les organismes chargés de fonctions de stratégie et de prospective (Centre d’analyse stratégique, Conseil d’orientation des retraites, Conseil d’analyse économique, Conseil d’analyse de la société et Conseil d’orientation de l’emploi) voient désormais leurs dotations regroupées dans une action unique afin de permettre à la fois une meilleure lisibilité des moyens consacrés à ces missions et une meilleure coordination de leurs travaux.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 129 Coordination du travail gouvernemental 15 -->
 
 Les moyens consacrés aux actions d’information et de renseignement administratif sont désormais dissociés du programme « Coordination du travail gouvernemental » et regroupés avec ceux du Journal officiel dans une mission « Publications officielles et information administrative » constituant un budget annexe unique. Enfin, les services relevant du programme « Coordination du travail gouvernemental » participent, comme les ministères, aux programmes d’audit de modernisation décidés par le Premier ministre dans la ligne des objectifs retenus pour le programme, que ce soit en matière d’achats, ou de gestion de ressources humaines ou immobilières. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -226,7 +219,6 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 - INDICATEUR 6.1 : Déploiement de la télévision numérique terrestre (TNT) sur le territoire métropolitain
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -269,7 +261,6 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 129 Coordination du travail gouvernemental 17 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -312,7 +303,6 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Coordination du travail gouvernemental Programme n° 129 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -339,7 +329,6 @@ Les moyens consacrés aux actions d’information et de renseignement administra
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 19 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -384,7 +373,6 @@ Action n°10 (21,94%)
 Action n°11 (6,66%)
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -403,7 +391,6 @@ Présentation des finalités générales du programme : Les services du Premier 
 - chaque organisme disposant d’un ordonnateur spécifique est doté d’un BOP : SGDN, centre d’analyse stratégique et autorités administratives indépendantes ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 21 -->
 
 - un BOP « soutien » sous la responsabilité du directeur des services administratifs et financiers du Premier ministre regroupe les dépenses de personnel, de fonctionnement et d’investissement des structures du programme non dotées d’un BOP spécifique. Présentation de la structuration en actions. La structuration de ce programme en dix actions est le résultat d’une démarche qui vise à regrouper les acteurs autour de finalités d’intérêt général, sans porter atteinte à l’autonomie de gestion des autorités administratives et instances indépendantes. L’action « information administrative » qui regroupe dans la loi de finances pour 2006 la direction de la documentation française et les centres interministériels de renseignements administratifs est supprimée suite à l’intégration proposée de ces deux organismes, dans le projet de loi de finances pour 2007, dans un nouveau budget annexe intitulé « publications officielles et information administrative ». RÉCAPITULATION DES ACTIONS
 
@@ -428,7 +415,6 @@ ACTION n° 10 : Soutien
 ACTION n° 11 : Stratégie et prospective
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -477,7 +463,6 @@ Les crédits inscrits au titre de cette action permettent aussi le financement d
 - la Commission des Archives constitutionnelles de la Vème République (créée par le décret n° 2002-581 du 25 avril 2002).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 23 -->
 
 ## ACTION n° 02 Coordination de la sécurité et de la défense
 
@@ -506,7 +491,6 @@ Le rôle du Secrétariat général de la Défense nationale est orienté autour 
 Cette action regroupe les crédits de rémunérations et certains crédits de fonctionnement du Secrétariat général des affaires européennes (SGAE). Administration de mission placée sous l'autorité directe du Premier ministre, le SGAE couvre l'ensemble des domaines définis par le traité sur l'Union, à l'exception de la politique étrangère et de sécurité commune (PESC) qui reste de la seule compétence du ministère des Affaires étrangères, pour autant que cette politique ne fasse pas appel à des instruments communautaires. Le SGAE est également compétent pour les questions traitées dans le cadre de l'Organisation de coopération et de développement économiques (OCDE) et, depuis quelques années, du Codex alimentarius ; il en va de même pour les questions traitées dans le cadre d'autres institutions ou organisations internationales, lorsqu'elles relèvent de la compétence communautaire et font, à ce titre, l'objet d'une coordination communautaire (Organisation mondiale du commerce – OMC - , Cnuced, etc.).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## ACTION n° 04 Coordination sectorielle
 
@@ -539,7 +523,6 @@ La commission d’accès aux documents administratifs, créée par la loi n° 78
 - d’établir, chaque année, un rapport qui est rendu public ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 25 -->
 
 - de proposer au gouvernement toute modification des dispositions législatives ou réglementaires relatives au droit d’accès aux documents administratifs ou au droit de réutilisation des informations publiques ;
 
@@ -570,7 +553,6 @@ La commission nationale de contrôle des interceptions de sécurité est chargé
 La commission consultative du secret de la Défense nationale, créée par la loi n° 98-567 du 8 juillet 1998, est chargée de donner un avis sur la déclassification et la communication d’informations ayant fait l’objet d’une classification en application des dispositions de l’article 413-9 du code pénal, à l’exclusion des informations dont les règles de classification ne relèvent pas des seules autorités françaises. L’avis de la commission consultative du secret de la Défense nationale est rendu à la suite de la demande motivée d’une juridiction française.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## 3. Commission nationale de déontologie de la sécurité
 
@@ -617,7 +599,6 @@ La direction des services administratifs et financiers assure les missions d’a
 - préparation et organisation des décisions budgétaires ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 129 Coordination du travail gouvernemental 27 -->
 
 - répartition des ressources entre les programmes et à l’intérieur de ceux-ci ;
 
@@ -652,7 +633,6 @@ Le Conseil d’orientation pour l’emploi, créé par le décret n° 2005-326 d
 - d’évaluer les dispositifs existants d’aide à l’emploi, aux parcours professionnels et à la formation, en s’appuyant en particulier sur les expériences locales et les réformes menées à l’étranger, notamment dans les pays de l’Union européenne ;
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Coordination du travail gouvernemental Programme n° 129 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 - de formuler des propositions afin de lever les obstacles de toute nature à la création d’emplois, d’améliorer le fonctionnement du marché de l’emploi et d’accroître l’efficacité des différents dispositifs d’incitation au retour à l’emploi. Il peut en outre être saisi de toute question par le Premier ministre et par les ministres chargés du travail et de l’économie. Ses rapports et recommandations sont communiqués au Parlement et rendus publics.
 
@@ -691,7 +671,6 @@ Cette action comprend les subventions allouées à trois organismes : l’IRES, 
 - l’Institut des relations internationales et stratégiques (IRIS), centre indépendant, est une association régie par la loi de 1901 ayant pour vocation à participer au débat stratégique français et de contribuer à le vivifier, par la voie de ses études, publications et conférences internationales, ainsi que par l’organisation de nombreux séminaires restreints de haut niveau et la participation active de ses chercheurs dans les médias français et internationaux.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 29 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -727,7 +706,6 @@ En vue d’apprécier l’efficience de la gestion assurée par la DSAF, trois i
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Précisions méthodologiques : Cet indicateur vise à mesurer la réduction du coût des achats qui sera générée par la globalisation des achats et la professionnalisation de la fonction achat. La DSAF a entamé la démarche de globalisation des achats en participant dès 2004 au groupe de travail interministériel OPACHE pour l’optimisation de l’achat public. A partir de 2005, la DSAF a poursuivi cette démarche en participant au club des acheteurs publics piloté par le MINEFI. L’action de globalisation des achats se traduit en premier lieu par la mutualisation de certains segments d’achat avec d’autres ministères (téléphonie, informatique, prestations de transport aérien et d’hébergement…). Elle se traduit également à l’intérieur du périmètre des services du Premier ministre par une mutualisation accrue des achats effectués par les différentes personnes responsables des marchés (PRM) sur la base d’une approche par « métier ». Il s’agit notamment de la mutualisation des hébergements de sites, ou de la mutualisation des achats relatifs aux travaux d’impression, par l’utilisation des capacités de production de la Direction des Journaux Officiels. La centralisation et la professionnalisation de la fonction achat est favorisée par la création en 2006 au sein de la DSAF d’un bureau de la commande publique. La maîtrise du coût des achats s’appuie également sur la rationalisation des marchés d’entretien immobilier et de prestations informatiques. Sources des données : les données sont fournies par le bureau de la commande publique de la DSAF. Explications sur la construction de l’indicateur : La valorisation des gains induits par la globalisation des achats suppose de mettre en place un suivi des baisses de prix unitaires obtenues auprès des fournisseurs par produits / marchés. La cible de résultat est fixée pour 2008. La démarche opérationnelle de la DSAF, visant à réaliser ses objectifs d’économies par l’optimisation de ses achats, a supposé qu’elle mette en œuvre les outils et les structures appropriés dont elle ne disposait pas, notamment en raison des spécificités organisationnelles des services rattachés au Premier ministre, lesquelles ont été impactées par les nouvelles structures budgétaires de la LOLF.  A la date de 1er janvier 2006, la DSAF a mis en place une réorganisation permettant, autour d’un bureau de la commande publique, au sein d’une sous-direction unique, la professionnalisation de la fonction d’acheteur et une gestion centralisée des données afférentes. Par ailleurs, dans le cadre d’une première vague d’optimisation de segments d’achats, parmi ceux qui sont budgétairement les plus importants (marchés d’entretien et de travaux immobiliers, reprographie, téléphonie fixe), de nouveaux marchés vont être mis en œuvre durant le second semestre de 2006. Les effets qui en sont attendus ne pourront valablement être appréciés que sur l’année 2007. Les segments de produits et de services, qui feront l’objet d’une amélioration de la stratégie d’achat par des actions de massification et de rationalisation, sont les suivants :
 
@@ -762,7 +740,6 @@ Précisions méthodologiques : Ce ratio rapporte l’ensemble des dépenses immo
 - Immeubles en location : 10%. En 2004, les travaux d’investissement (titre V) ont porté exclusivement sur les immeubles domaniaux classés ou inscrits. Les surfaces gérées en 2005 et 2006 ont été ramenées à 58 358 m² avec une cible pour 2007 de 52 703 m². Les variations des dépenses au m² sont essentiellement liées à des dépenses d’investissement. En 2004, la restructuration d’une partie de l’hôtel Matignon a conduit à un ratio élevé. L’année 2005 a été une année de transition en matière de travaux, étant consacrée essentiellement à l’étude de réalisation à venir en matière d’investissement. La poursuite de l’opération de restructuration de l’hôtel Matignon en 2007 provoquera inéluctablement une augmentation de ce ratio. En 2007, cet indicateur pourrait être éclaté entre les dépenses de fonctionnement et celle d’investissement, ce qui permettrait de souligner l’origine des variations constatées. Sources des données : les données seront issues de la division du patrimoine et de la logistique de la DSAF. Explications sur la construction de l’indicateur : La maintenance immobilière fait l’objet en 2006 d’une redéfinition d’un point de vue de la politique d’achat, des méthodes de suivi de l’exécution financière des opérations immobilières et, en conséquence, les instruments du contrôle de gestion des opérations de maintenance immobilière sont mis en place.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 31 -->
 
 L'utilisation exclusive des marchés d'entretien des bâtiments conduit à payer des travaux courants au prix de l'urgence. Il convient en conséquence de revoir en profondeur l'ingénierie de ces marchés, en distinguant parmi ceux-ci ceux qui relèvent véritablement de l'urgence, ceux qui relèvent de l'entretien courant et ceux qui nécessitent des travaux plus lourds de réhabilitation. A cette fin, la gestion des travaux doit être articulée autour de trois objectifs :
 
@@ -795,7 +772,6 @@ L’accès au droit, la pédagogie du droit, la reconnaissance des droits, l’a
 Précisions méthodologiques : Données de base : de l’enregistrement du premier acte d’instruction à la date de clôture. Sources des données : Système automatisé de gestion des dossiers (Poséïdon) ; saisie manuelle par chaque expert ; comptage statistique automatisé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 ## OBJECTIF n° 4 : Eclairer la décision politique en offrant une expertise reconnue (du point de vue du citoyen)
 
@@ -832,7 +808,6 @@ Outre la participation dans la définition et la mise en œuvre des orientations
 Le SGDN assure la coordination interministérielle de la sécurité et de la défense au profit du Premier ministre mais aussi du Président de la République. Il est donc le point de convergence de nombreux métiers. De fait, il n’est pas possible de présenter un indicateur qui synthétiserait l’ensemble des missions du secrétariat général de la défense nationale. Aussi, l’objectif « Améliorer la sécurité des systèmes d’information de l’Etat » ne recouvre qu’une partie de l’activité d’une des directions du SGDN, à savoir la direction centrale de la sécurité des systèmes d’information (DCSSI). Depuis plusieurs années, la sécurité des systèmes d’information est devenue un des enjeux majeurs de la sécurité et de la défense de l’Etat. Par ailleurs, la DCSSI représente une part importante de l’effectif global du SGDN (30 % de l’effectif hors centre de transmissions gouvernemental) mais également de ses efforts d’investissement. Ces deux facteurs expliquent l’intérêt d’un indicateur lié à la sécurité des systèmes d’information.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 129 Coordination du travail gouvernemental 33 -->
 
 <!-- tableau id=p033-t167 pages=33 -->
 - **Titre** : INDICATEUR 5.1 : Maturité globale en sécurité des systèmes d’information de l’Etat
@@ -858,12 +833,10 @@ L’année 2005 a été marquée par le lancement, le 31 mars, de la télévisio
 - Sous-indicateur 1 « Pourcentage de la population ayant accès à la TNT » Il porte sur le pourcentage de la population métropolitaine situé dans des zones desservies par la TNT. Précisions méthodologiques : Mode de calcul : Le sous-indicateur est obtenu en divisant le nombre d’habitants présents dans le diagramme de couverture des sites TNT ouverts par le nombre d’habitants recensés par l’INSEE en 1999.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Coordination du travail gouvernemental Programme n° 129 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 - Sous-indicateur 2 « Nombre des équipements de réception TNT » Il porte sur le nombre d’équipements de réception TNT et reflète notamment l’attractivité de l’offre de programmes de la TNT. Le nombre indiqué de 1,7 millions dans le tableau précédent en « Réalisation 2005 » est une estimation. Précisions méthodologiques : Mode de calcul : L’indicateur est obtenu en cumulant les ventes et les locations d’adaptateurs TNT, de téléviseurs intégrés et de périphériques informatiques destinés à permettre la réception de la TNT sur des ordinateurs. Le nombre total de foyers bénéficiant effectivement des nouveaux programmes de la TNT est toutefois bien supérieur, dès lors que plusieurs millions d’entre eux y accèdent via le câble, le satellite ou l’ADSL.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 35 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -904,7 +877,6 @@ L’année 2005 a été marquée par le lancement, le 31 mars, de la télévisio
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## ÉLÉMENTS SUR LES EFFETS DE STRUCTURE
 
@@ -938,7 +910,6 @@ L’ancienneté moyenne n’est globalement pas très élevée. Ce phénomène e
 (En euros y compris charges sociales, hors CAS pensions et hors prestations sociales) Données calculées sur les comportements observés les années précédentes. La plus grande part des flux identifiés provient d’agents faisant des passages relativement brefs dans les services du Premier ministre qui font un appel massif à l’accueil en détachement. Hypothèses de sorties : - Sorties définitives : 182 dont 26 départs à la retraite et 156 fins de contrats. Ce chiffre élevé s’explique notamment, par de forts recrutements de collaborateurs occasionnels lors de la période estivale. - Autres départs (promotions, détachement, disponibilité, CLD, congé formation et congé parental...) : 52 Total des sorties : 234 Date moyenne de sortie : - Titulaires : 15 juin - Contractuels : 1er juin Hypothèses d’entrées : - Entrées directes externes (concours, contrat ...) : 143 - Autres entrées (promotions, retour de détachement ou de disponibilité et accueil en détachement) : 94 Total des entrées : 237 Date moyenne d’entrée : - Titulaires : 15 juin - Contractuels : 1er juillet
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 37 -->
 
 GVT : Le GVT solde est estimé à 0,89 %, ce qui représente une progression de la masse salariale de 1,27 M€. En 2007, les événements intervenant sur la structure d’emploi du programme sont principalement le transfert des services figurant en 2006 dans l’action « Information administrative » (Documentation française et CIRA) au budget annexe « Publications officielles et information administrative » ainsi que le regroupement au sein de l’action « Stratégie et prospective », autour du Centre d’analyse stratégique, du Conseil d’orientation de l’emploi, du Conseil d’orientation des retraites, du Conseil d’analyse économique et du Conseil d’analyse de la société. S’agissant du transfert de l’action « Information administrative » l’opération concerne 415 ETPT. Les CIRA ont été intégrés à la Documentation française par le décret n° 2006-531 du 11 mai 2006. S’agissant du Centre d’analyse stratégique, il a succédé, aux termes du décret n° 2006-260 du 7 mars 2006, au Commissariat général au Plan. Renforcée par le regroupement autour du Centre d’analyse stratégique des divers organismes de prospective et de stratégie, l’action n° 11 compte 209 ETPT en 2007.
 
@@ -947,7 +918,6 @@ GVT : Le GVT solde est estimé à 0,89 %, ce qui représente une progression de 
 Mesures générales : Le PLF 2007 a été construit avec l’hypothèse d’une valeur du point fonction publique de 53,9795 € le 1er janvier 2007 puis de 54,2494 € le 1er février 2007. La valeur moyenne du point en 2007 est ainsi en progression de 0,71 % par rapport à la moyenne annuelle de la valeur du point en 2006, ce qui représente un montant total de 1 035 221 €. En outre l’attribution uniforme d’un point au 1er novembre 2006 représente 137 248 €. Mesures catégorielles : Une enveloppe pour les mesures catégorielles de 0,33 M€ a été prévue pour le programme « coordination du travail gouvernemental ». Cette enveloppe intègre 0,11 M€ au titre du protocole d’accord sur l’amélioration des carrières conclu dans la fonction publique le 25 janvier 2006. Elle prévoit par ailleurs 0,22 M€ pour financer la création, par transformation, de 8 emplois de chef de mission, un recrutement exceptionnel de catégorie C en B, ainsi que le financement de la fusion des corps de catégorie A. Mesures exceptionnelles inscrites en loi de finances pour 2007 : Une enveloppe de 0,5 M€ est destinée à couvrir les dépenses inhérentes à un changement de cabinet. Par ailleurs, le CSA a obtenu 0,58 M€ pour couvrir le maintien de la rémunération de 3 membres sortants du CSA pendant un an, en vertu des dispositions légales. CAS Pensions : Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 25 M€, dont 22,4 M€ au titre des personnels civils (taux de 50,74 %), de 2,4 M€ au titre des personnels militaires (taux de 101,05 %) et de 0,2 M€ au titre de l’allocation temporaire d’invalidité (taux de 0,31 %).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Collaborations à l’acte ou à la tâche : Le tableau suivant, donne à titre d’information, la répartition, pour les services directement gérés par la DSAF, des crédits destinés à rémunérer des collaborateurs dont l’activité principale ne s’exerce pas dans les services du Premier ministre :
 
@@ -982,7 +952,6 @@ Collaborations à l’acte ou à la tâche : Le tableau suivant, donne à titre 
 Créations et suppressions d’emplois : Dans le cadre des travaux préparatoires au projet de loi de finances pour 2007, 21 suppressions d’emploi et 15 créations ont été décidées pour le programme. Les suppressions d’emplois se répartissent de la manière suivante : SGDN : 1C ; CAS : 2B et 2C ; DDF : 1A, 2B et 3C; DDM : 1A, 2B et 1C ; DGAFP : 2A ; DSAF : 4C. La masse salariale correspondant à ces suppressions s’élève à 893 445 €. Les créations d’emplois se répartissent comme suit : CADA : 1A ; CCNE : 2C ; CAE : 1A+ ; COE : 1A ; CNDS : 1A ; SGAE : 1A+ ; SGG : 1A+ et 1A ; SGDN : 1A .  A ces mesures proposées à périmètre constant s’ajoute la création du Secrétariat général de l’administration décidée par le décret n° 2006-458 du 21 avril 2006 pour lequel 5 postes sont créés : 3A+ et 2C. La masse salariale correspondant à l’ensemble des créations est de 1 057 188 €. Le solde net est de 6 suppressions d'emplois et porte exclusivement sur les effectifs de la Documentation française. Hors transfert de ses emplois vers le budget annexe "information administrative et publications officielles", le plafond d'emplois du programme reste constant par rapport à 2006. Transferts sortants : Au 1er janvier 2007, 13 ETPT de catégorie A+ de la réserve de gestion du corps interministériel des administrateurs civils seront transférés de l’action « Coordination sectorielle » vers le ministère des Affaires étrangères. La masse salariale correspondant à ces transferts est de 1,14 M€ y compris CAS pensions.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 39 -->
 
 Transferts entrants : Sollicités par les services du Premier ministre, divers ministères ont donné leur accord pour des transferts d’emplois occupés par des personnels mis à disposition de manière structurelle dans les services du Premier ministre. Il s’agit de 2A+, 4A, 1B, 4C. Ces postes sont destinés au Soutien (1A+, 1A et 1B pour 227 430 €), au Médiateur de la République (1A+ et 1A pour 139 677 €) au SGAE (1A et 4C pour 206 826 €), au CCNE (1A pour 70.000 €). Le montant total des crédits ainsi transférés s’élève à 643 999 €. Activité des services : Répartition en % des catégories d’emplois au sein du programme 129.
 
@@ -1005,7 +974,6 @@ Transferts entrants : Sollicités par les services du Premier ministre, divers m
 Au sein du programme se distinguent d’une part, l’ensemble des services concourant directement aux missions constitutionnelles dévolues au Premier ministre, d’autre part, des instances qui lui sont rattachées mais qui jouissent d’une large autonomie fonctionnelle. Cette deuxième catégorie regroupe chacune des autorités administratives indépendantes (Conseil supérieur de l’audiovisuel, Médiateur de la République, notamment), les instances liées à l’action de défense et protection des libertés et, dans un moindre degré d’autonomie, le Centre d’analyse stratégique et le Secrétariat général de la Défense nationale. L’effectif comporte une forte majorité de fonctionnaires (71,11 %). S’écartent de ce schéma l’action 06 « Instances indépendantes » (38,33 %) et l’action 11 « Stratégie et prospective » (28,90 %). S’agissant des instances indépendantes, ce phénomène résulte de la situation particulière de la Commission pour l’’indemnisation des victimes de spoliations, conçue pour être temporaire, qui a été dotée essentiellement de collaborateurs contractuels. Créée en 1999, elle devrait voir s’achever ses travaux aux environs de 2009-2010. S’agissant de l’action « Stratégie et prospective », la forte proportion des contractuels tient au fait que les organismes qui la composent doivent rechercher des compétences extrêmement ciblées avec l’objet des études qui leur sont confiées. Dans les autres services, les contractuels exercent leurs fonctions en majorité dans des métiers pour lesquels n’existe pas de filière organisée au sein de la fonction publique et notamment les métiers de la communication, de la publication et l’informatique de haut niveau. La répartition par catégorie de fonctionnaires fait ressortir un taux de catégories A égale au quart de l’effectif (25,57 %). La proportion particulièrement forte de catégories A observée dans l’action 04 « Coordination sectorielle » s’explique par les activités réglementaires ou de pilotage de projet essentielles dans les missions qui sont confiées aux services qui la compose. Les autorités administratives indépendantes que sont le Médiateur de la République et le Conseil supérieur de l’audiovisuel présentent une caractéristique similaire, leur activité de régulation et de médiation étant également fortement porteuse pour la catégorie A. A l’inverse, présentent un fort taux de catégorie C, l’action 01 « Coordination du travail gouvernemental » dans laquelle pèse le personnel de soutien de l’activité des cabinets (secrétariats et intendance), l’action 08 « Défense et protection des libertés » qui est essentiellement composée d’instances consultatives dont les membres sont rémunérés sur des collaborations. L’action 10 « Soutien », enfin, répond à une logique de mutualisation des services au nombre desquels l’accueil, l’entretien mobilier et immobilier ainsi que la gestion et le fonctionnement du parc automobile.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p040-t184 pages=40 -->
 - **Titre** : VENTILATION DES EMPLOIS - PLAFOND 2007
@@ -1053,7 +1021,6 @@ Au sein du programme se distinguent d’une part, l’ensemble des services conc
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 41 -->
 
 ## AUTRES ÉLÉMENTS
 
@@ -1078,7 +1045,6 @@ Ces prestations sont calculées sur la base de la moyenne observée les années 
 - les autres prestations : Des aides financières non remboursables (plafonnée à 1 500 € par agent) sont accordées après enquête sociale et examen des dossiers par la commission sociale qui se réunit chaque mois. Elles sont destinées à aider les agents à résoudre une difficulté financière ponctuelle. Le montant de ces aides est évalué sur la base des dépenses constatées les années précédentes à 45 000 € . Des aides exceptionnelles sont versées aux retraités, aux veufs et aux orphelins pour un montant de 18 200 €, elles concernent une cinquantaine d’agents. Ces sommes sont versées au moment des fêtes de Noël. Pour les veufs et les retraités, le montant alloué est de 315 € par bénéficiaire disposant d’une faible pension de retraite. L’aide versée aux orphelins est réservée aux enfants de moins de 21 ans dont le parent est décédé alors qu’il était en activité, elle s’élève à 560 € par bénéficiaire. Action sociale du ministère :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - les accidents de service ou de travail : Ces prestations ont été évaluées à 37 000 € sur la base des années précédentes. Elles sont versées aux agents dont les accidents ont été reconnus imputables au service (pour un titulaire) ou au travail (pour un contractuel). En 2006, 270 agents en ont bénéficié.
 
@@ -1087,7 +1053,6 @@ Ces prestations sont calculées sur la base de la moyenne observée les années 
 - les rentes et indemnités en capital : Ces rentes d’un montant total de 45 000 € concernent à ce jour 15 agents, elles sont versées trimestriellement aux agents titulaires, contractuels en activité ou en retraite lorsqu’un taux d’incapacité permanente partielle est égal ou supérieur à 10 % (taux reconnu par la commission de reforme des services du Premier ministre). Si le taux est inférieur à 10 % les agents contractuels bénéficient d’une indemnité en capital versée en une seule fois.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 43 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -1119,7 +1084,6 @@ La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES 
 - Observatoire de l’Opinion : 2,7 M€ , - Information sur l’action du Gouvernement : 1,4 M€ , - Coordination de la communication gouvernementale : 1,9 M€. Soit un total de : 6 M€. L’ensemble des prévisions de dépenses mentionné ci-dessus permet le financement des actions conduites par le SIG à la demande du Premier ministre et de son Cabinet. Ces prévisions répondent aussi aux besoins générés par la mission de coordination interministérielle du SIG : études et sondages, multimédia, campagnes de communication et communication de crise.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Elles ne comprennent pas la part des prévisions des dépenses en termes de personnels et de fonctionnement courant du service mentionné en programmation de soutien.
 
@@ -1155,7 +1119,6 @@ Les crédits d’intervention sont destinés aux subventions aux fondations et a
 - C : 100,5 ETPT. Ce nombre d’ETPT correspond à une stabilisation des effectifs du SGDN. On notera que le personnel du Centre de transmissions gouvernemental (180 agents) n’est pas inclus dans le plafond d’emploi des services du Premier ministre mais intégré dans celui du ministère de la défense.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 45 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1193,7 +1156,6 @@ Les crédits d’intervention sont destinés aux subventions aux fondations et a
 - Les besoins en matériel informatique courant s’élèvent à 1 072 671 € (CP), ce qui représente un coût annuel par agent de 1 954 €. Ce montant prend en compte les consommables informatiques, les postes informatiques ainsi que les périphériques. Les impératifs de sécurité mais aussi l’activité de la direction centrale de la sécurité des systèmes d’information expliquent le montant du coût par agent.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
 
@@ -1225,7 +1187,6 @@ Secrétariat général de la défense nationale (SGDN) : Le budget d’investiss
 - l’intelligence économique. 1 700 000 € (CP) permettront de financer l’acquisition de matériels spécifiques ainsi que la recherche et le développement dans le domaine de la prévention des risques nucléaires, radiologiques, biologiques et chimiques. 14 250 000 € (CP) seront consacrés aux transmissions et réseaux sécurisés. L’importance de ce montant s’explique par la poursuite de deux projets fondamentaux, SIMS et ISIS. Le projet SIMS, lancé en 2005, correspond au renouvellement de la passerelle de messagerie du Centre de transmissions gouvernemental. Le projet ISIS correspond à la conception et au déploiement dans l’ensemble des ministères d’un intranet sécurisé et dédié. Au delà de ces deux projets, plusieurs opérations liées notamment au réseau Rimbaud sont prévues. 3 527 400 € (CP) sont prévus pour des opérations liées à la sécurité des systèmes d’information. Une partie sera consacrée à la réalisation d’études. Une autre partie sera consacrée à l’acquisition de matériels spécifiques nécessaires à la direction centrale de la sécurité des systèmes d’information dans le cadre de son activité. 300 000 € (CP) sont destinés à la réalisation d’études dans le domaine de l’intelligence économique.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 47 -->
 
 300 000 € (CP) correspondent à la participation du SGDN aux travaux de rénovation du restaurant inter-administratif de La Tour-Maubourg. 2 000 000 € (CP) seront consacrés à un programme interministériel. Produits de sécurité. L’année 2007 sera en outre marquée par le lancement d’un programme de développement des produits de sécurité informatique. 35 000 000 € (AE) et 6 000 000 € (CP) serviront à financer ce programme à vocation interministérielle qui profitera à l’ensemble des systèmes d’information gouvernementaux.
 
@@ -1263,7 +1224,6 @@ La ventilation des effectifs est détaillée dans le tableau « VENTILATION DES 
 Les crédits de fonctionnement courant de cette action se décomposent en moyens consacrés essentiellement aux frais de déplacement de l’ensemble des personnels en poste au Secrétariat général des affaires européennes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Ils s’élèvent à 150 000 € (AE=CP).
 
@@ -1308,7 +1268,6 @@ L'article 5 de la décision 56/2004 du 7 avril 2004 du Secrétariat général du
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 49 -->
 
 ## VENTILATION DES EFFECTIFS
 
@@ -1335,7 +1294,6 @@ Accomplissement de la mission du CCNE, élaboration d’avis et de rapports, ré
 Les crédits de fonctionnement de la CVFS s’élèvent à 25 000 €. Les autres instances ont leurs crédits de fonctionnement mutualisés au sein de la fonction soutien de la Direction des services administratifs et financiers (DSAF) au niveau de l’action 10. Elles peuvent justifier de leur utilisation de la façon suivante :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## a. Commission d’indemnisation des victimes de spoliations (CIVS)
 
@@ -1377,7 +1335,6 @@ Les crédits de fonctionnement correspondant à ces dépenses s’élèvent à 2
 Les crédits de fonctionnement correspondant à ces dépenses s’élèvent à 1 343 000 €. Ce montant concerne le coût des indemnités représentatives de frais versées aux 302 délégués du Médiateur. Il intègre la mise en place en 2007 de
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 51 -->
 
 40 délégués supplémentaires (15 pour les établissements pénitentiaires, 15 pour les établissements consulaires, 10 en zones franches urbaines). Le coût complet annuel d’un délégué (intégrant les frais de fonctionnement) s’élève pour mémoire à environ 8 000 €.
 
@@ -1420,7 +1377,6 @@ Les crédits correspondants aux dépenses de fonctionnement sont répartis entre
 - Commission nationale de contrôle des interceptions de sécurité (CNCIS) : 80 000 € portant principalement sur les charges immobilières (21 000 €), les télécommunications (15 000 €) et le fonctionnement courant ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 - Commission consultative du secret de la défense nationale (CCSDN) : 70 000 € ;
 
@@ -1462,7 +1418,6 @@ Les crédits du titre 2, d’un montant de 16,71 M€ pour 2007, hors CAS-pensio
 - des agents du CSA relevant de son PAE (soit 261,24 ETPT hors membres du Collège) ;
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 53 -->
 
 - des personnes mises à disposition contre remboursement par France Télécom (2), par les assemblées parlementaires (2), et, pour assurer le secrétariat des 16 comités techniques radiophoniques, par le ministère de l’Intérieur et de l’Aménagement du Territoire (12) et par le ministère de l’Outre-mer (4) ;
 
@@ -1506,7 +1461,6 @@ Les crédits d’investissement demandés pour le CSA dans le projet de loi de f
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## VENTILATION DES EFFECTIFS
 
@@ -1540,7 +1494,6 @@ Les services soutenus par la direction des services administratifs et financiers
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 55 -->
 
 <!-- tableau id=p055-t139 pages=55 -->
 - **Titre** : -  le petit investissement
@@ -1594,7 +1547,6 @@ Les dépenses d’exploitation - qui comprennent le nettoyage, la maintenance, l
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’un loyer budgétaire.
 
@@ -1627,7 +1579,6 @@ L’hôtel Matignon, résidence du Premier ministre, ne fait pas l’objet d’u
 - la formation : 670 000 € (AE et CP) Ces crédits sont identiques à l’année précédente. En 2006, 2 266 actions de formation ont été organisées (861 actions en faveur d’agents de catégorie A, 492 de catégorie B et 913 de catégorie C). Les formations individuelles ont représenté 520 000 € et les formations collectives 150 000 €. A titre indicatif, le coût moyen par agent inscrit s’est élevé à 208,77 € (541,03 € pour les actions individuelles / 202,62 € pour les formations collectives assurées par des formateurs externes / 11,52 € pour les formations collectives assurées par des formateurs internes). Les axes de formation portent principalement sur la gestion publique (poursuite des formations relatives à la réforme de l'Etat pour renforcer la professionnalisation des agents sur les finances publiques et sur l'achat public), l’administration électronique, la bureautique, les formations juridiques et administratives, la prévention et la sécurité, les aides aux parcours professionnels.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 57 -->
 
 - l’action sociale : 742 000 € (AE et CP) Ces crédits sont destinés aux dépenses suivantes :
 
@@ -1658,7 +1609,6 @@ Les crédits d’investissement  sont destinés à couvrir :
 - les matériels informatiques et de télécommunications : 1 350 000 € en AE et 1 383 000 € en CP, - les logiciels : 400 000 € en AE et 300 000 € en CP, - les prestations de services : 200 000 € en AE et en CP.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p058-t141 pages=58 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1698,7 +1648,6 @@ Les crédits de fonctionnement du Centre d’analyse stratégique s’élèvent 
 - le Centre d’analyse stratégique élabore, soit à la demande du Premier ministre, soit dans le cadre d’un programme de travail annuel, des rapports, recommandations et avis. La spécificité de sa production réside dans sa capacité à concilier les dimensions de l’action et de la réflexion, notamment à travers l’animation du réseau académique. Les dépenses consacrées à l’animation de son site Internet (traductions en trois langues étrangères, diffusion électronique de la revue Horizons stratégiques, animation des réseaux et mise à jour du site) constituent un poste de dépenses essentiel (0,215 M€). L’organisation de colloques (0,300 M€), les dépenses d’impression (0,060 M€) et de communication (0,093 M€) complètent ce dispositif ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 59 -->
 
 - un plan pluriannuel de formation a été lancé en 2006 afin de contribuer au développement des compétences, et à leur adaptation dans un environnement nouveau. Les dépenses de formation s’élèvent à 0,101 M€ ;
 
@@ -1721,7 +1670,6 @@ Les crédits de fonctionnement du Conseil d’orientation pour l’emploi s’é
 Les crédits de fonctionnement du Conseil d’analyse économique s’élèvent à 0,173 M€ en AE et en CP, dont 0,166 M€ de dépenses de fonctionnement courant, et 0,007 M€ de dépenses informatiques.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Coordination du travail gouvernemental Programme n° 129 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 Les dépenses de fonctionnement courant sont consacrées aux frais de déplacement (0,042 M€), aux travaux d’impression (0,040 M€), aux acquisitions documentaires (0,020 M€) et aux autres frais de fonctionnement ordinaire (0,064 M€).
 
@@ -1744,7 +1692,6 @@ Les crédits de fonctionnement du Conseil d’analyse de la société s’élèv
 Les crédits d’intervention de cette action couvrent les subventions accordées à l’Institut de recherches économiques et sociales (IRES : 3,408M€), à l’Institut français de relations internationales (IFRI : 1,516M€) et à l’Institut de relations internationales et stratégiques (IRIS : 0,216M€). 1. L’Institut de recherches économiques et sociales (IRES) est une association régie par la loi de 1901 dont la fonction est de répondre aux besoins exprimés par les organisations syndicales représentatives dans le domaine de la recherche économique et sociale. Conformément aux statuts de l’IRES, les deux tiers de la subvention publique versée sont réservés au financement des études et aux rémunérations des conseillers techniques pris en charge par l’agence d’objectifs. Le dernier tiers revient à l’IRES intra muros. Il couvre ses charges salariales (90% environ) et ses frais de fonctionnement (10%). 2. La subvention à l’ IFRI permet à l'Institut de poursuivre sa mission qui est de réunir acteurs et analystes de la vie internationale et de mener une réflexion libre et approfondie sur les grands enjeux contemporains. Il organise de nombreuses rencontres, tables rondes et conférences (environ 160 en 2005) à destination des différents publics intéressés par les questions internationales (grand public avec des conférences ouvertes, décideurs publics ou privés et experts internationaux avec des séminaires fermés). Parallèlement, ses chercheurs (environ une quarantaine) réalisent des études dans les divers champs des relations internationales, généralement publiées et diffusées, par la Documentation française, le site internet de l' IFRI ou d'autres éditeurs, y compris anglo-saxons et publient des ouvrages. Le nombre des visites de son site (www.ifri.org) témoigne de la qualité et de l'intérêt des études mises en ligne (100 000 visites mensuelles en juin 2006). Par ailleurs, l'Institut publie le rapport annuel RAMSES, qui en en est à sa 25e édition, et la revue trimestrielle Politique étrangère, qui fête en 2006 son 70e anniversaire. 3. L’ IRIS est un des principaux animateurs de débat stratégique en France et s’attache à développer ses actions et sa réflexion sur les questions internationales et stratégiques, par la réalisation de manifestations thématiques, par une politique de publication active et par le développement de formations à l’international de différents milieux socio-professionnels.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 129 Coordination du travail gouvernemental 61 -->
 
 La subvention à l’ IRIS se décompose en dépenses de fonctionnement, pour la prise en charge de deux salaires et d’un responsable des publications (0,075M€) et en dépenses pour l’organisation de colloques, forums et séminaires (0,141M€). ÉCHÉANCIER DES CRÉDITS DE PAIEMENT ASSOCIÉS AUX AUTORISATIONS D’ENGAGEMENT
 
@@ -1757,7 +1704,6 @@ La subvention à l’ IRIS se décompose en dépenses de fonctionnement, pour la
 Les montants indiqués dans les colonnes 1, 2 et 3 comprennent les engagements de la Commission interministérielle de la politique immobilière et de la Documentation Française, qui sont financés à partir de 2007 respectivement sur le CAS "gestion du patrimoine immobilier de l'Etat" et le budget annexe "Publications officielles et information administrative.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Coordination du travail gouvernemental Programme n° 129 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -1791,7 +1737,6 @@ Les montants indiqués dans les colonnes 1, 2 et 3 comprennent les engagements d
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2007 Coordination du travail gouvernemental OPÉRATEURS Programme n° 129 63 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -1824,7 +1769,6 @@ Missions de l’IHEDN : Donner dans des sessions nationales ou régionales, à d
 Le plafond d'emplois 2007 s'établit à 75 ETPT et est composé de 38 militaires et de 37 civils, dont 29 titulaires et 8 contractuels. La variation des effectifs entre 2006 et 2007 correspond à la régularisation d’un transfert effectué lors du projet de loi de finances 2006. Par ailleurs, 10 ETPT travaillent auprès de l'IHEDN et correspondent à des mises à disposition non remboursées en provenance de différents ministères.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2007 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1877,7 +1821,6 @@ AMENAGEMENT DU TERRITOIRE
 Stratégie et prospective
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2007 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 65 -->
 
 <!-- tableau id=p065-t184 pages=65 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1931,7 +1874,6 @@ Au sein du programme « Coordination du travail gouvernemental », l’action «
 - patrimoine et logistique.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2007 -->
 
 L’action « Soutien » comprend les crédits :
 
@@ -1966,7 +1908,6 @@ Le périmètre des crédits à ventiler est le suivant :
 Une partie des crédits de l’action « Instances indépendantes » doit être ventilée sur ce programme rattaché au ministère de la Défense. Le périmètre des crédits correspond à la masse salariale et aux dépenses de fonctionnement de la Commission d'indemnisation des victimes de spoliations. Cette instance est chargée d'examiner les demandes individuelles présentées par les victimes ou les ayants droit pour la réparation des préjudices consécutifs aux spoliations de biens intervenues du fait des législations antisémites prises pendant l'Occupation. Programme « Aménagement du territoire ». Une partie des crédits de l’action « Coordination du travail gouvernemental » doit être ventilée sur ce programme rattaché au ministère de l’Intérieur et de l’aménagement du territoire. Ces crédits correspondent à la masse salariale des secrétaires généraux aux affaires régionales (SGAR). Parallèlement, une partie des crédits de l’action « Soutien » doit également être ventilée sur ce programme. Il s’agit de la masse salariale des agents de la DSAF affectés à la gestion des personnels de la DIACT.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2007 Coordination du travail gouvernemental ANALYSE DES COÛTS Programme n° 129 67 -->
 
 ## MODALITÉS DE RAPPROCHEMENT ET DE VENTILATION DES DÉPENSES DES FONCTIONS DE CONDUITE, DE PILOTAGE ET DE SOUTIEN DANS LES ACTIONS DU PROGRAMME
 
@@ -1981,7 +1922,6 @@ La ventilation des dépenses de fonction de conduite, de pilotage et de soutien 
 - la masse salariale des chauffeurs et des huissiers est affectée en totalité à l’action « Coordination du travail gouvernemental ». b) en ce qui concerne les actions « Coordination de la sécurité et de la défense », « Coordination de la politique européenne », « Médiateur » et « Conseil supérieur de l’audiovisuel », est seule prise en compte la masse salariale des agents de la DSAF affectés à la gestion de certains personnels en fonction dans ces organismes ; les autres composantes du soutien sont déjà intégrées dans les crédits de ces actions ; c) en ce qui concerne l’action « Stratégie et prospective » sont prises en compte sur une base forfaitaire les crédits de fonctionnement correspondant aux prestations effectuées par la DSAF dans les domaines des ressources humaines, du patrimoine, de la logistique et des systèmes d’information définies dans le cadre de la convention de gestion ; cette méthode de ventilation est une estimation qui sera affinée ultérieurement au vu des dépenses réellement constatées au cours de la gestion 2007. 2) Ventilation des crédits vers d’autres programmes : Crédits en provenance de l’action « Coordination sectorielle » : Les moyens de la DGAFP dédiés à la gestion des crédits du programme « Fonction Publique » sont identifiés. Il s’agit d’une quote-part des crédits de fonctionnement et de loyers budgétaires de la DGAFP, de la masse salariale des agents de la DGAFP affectés aux deux actions du programme « Fonction publique » et de la masse salariale des agents de la DSAF affectés à la gestion de ces personnels. La masse salariale est estimée de la manière suivante : (masse salariale globale de la DGAFP/ effectif total) X effectif affecté au programme « Fonction publique ». La quote-part des crédits de fonctionnement et de loyers budgétaires de la DGAFP est rapportée au même effectif. Crédits en provenance de l’action « Instances indépendantes » : La totalité des crédits de rémunération et de fonctionnement (y compris les loyers) de la CIVS est ventilée dans le programme « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ». Variation 2007-2006 : CAS pensions, loyers. Crédits en provenance de l’action « Soutien » : La totalité des crédits de rémunération des SGAR, ainsi que la masse salariale des agents de la DSAF affectés à la gestion des personnels de la DIACT est ventilée sur le programme « Aménagement du territoire ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Coordination du travail gouvernemental Programme n° 129 ANALYSE DES COÛTS PLF 2007 -->
 
 ## COMMENTAIRE DES RÉSULTATS OBTENUS
 
@@ -1994,7 +1934,6 @@ Pour le PLF 2007, les crédits de l’action « Soutien » ne sont pas intégral
 Pour la même raison, il n’a pas été possible de ventiler les crédits de rémunérations et de fonctionnement de la direction du développement des médias sur deux des programmes d’intervention figurant dans la mission « Médias » (« Presse » et « Chaîne française d’information internationale »). Une analyse de ces dépenses sera conduite en vue du PLF 2008. Plus globalement, l’évolution des crédits par action, après ventilation en analyse de coûts, entre la LFI 2006 et le PLF 2007, résulte pour l’essentiel d’une amélioration sensible du calcul des déversements des crédits de soutien vers les actions de politique publique.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2007 Fonction publique Programme n° 148 71 -->
 
 ## PROGRAMME 148
 
@@ -2013,7 +1952,6 @@ Pour la même raison, il n’a pas été possible de ventiler les crédits de r�
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2007 -->
 
 # PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2034,7 +1972,6 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 - d'une part, il souhaite contribuer à l’amélioration de la qualité du service rendu aux usagers en matière d’action sociale interministérielle et à l’optimisation des moyens dédiés. L’action du ministère au titre de la restauration inter administrative en est un exemple. En la matière, cette optimisation se traduira à court terme par la mise en place d’une plate forme dédiée auprès du préfet de la région Centre. La mise en œuvre de cette politique d’optimisation par la déconcentration permet en sus de responsabiliser les acteurs locaux ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2007 PROJET ANNUEL DE PERFORMANCES Programme n° 148 Fonction publique 73 -->
 
 - d'autre part, il souhaite optimiser l’emploi de l’enveloppe des crédits d’action sociale au bénéfice des usagers en maîtrisant l’ensemble des coûts associés à la gestion des prestations d’action sociale interministérielle et facturés par les prestataires externes chargés de celles-ci. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2055,7 +1992,6 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 - INDICATEUR 3.1 : Pourcentage des restaurants inter-administratifs de la région Centre dont le coût de revient d’un repas est ajusté aux normes habituelles de la profession en matière de restauration collective - INDICATEUR 3.2 : Coût de gestion du prestataire extérieur en charge de la gestion de certaines prestations d’action sociale.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 # PRÉSENTATION DES CRÉDITS DU PROGRAMME ET DES DÉPENSES FISCALES ASSOCIÉES
 
@@ -2082,7 +2018,6 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2007 CRÉDITS DU PROGRAMME Programme n° 148 Fonction publique 75 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2107,7 +2042,6 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonction publique Programme n° 148 CRÉDITS DU PROGRAMME PLF 2007 -->
 
 <!-- tableau id=p076-t237 pages=76 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2130,7 +2064,6 @@ Le ministère de la fonction publique mène d’abord des actions importantes da
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 148 Fonction publique 77 -->
 
 # PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2151,7 +2084,6 @@ Action n°01 (40,91%)
 Action n°02 (59,09%)
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonction publique Programme n° 148 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2007 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -2172,7 +2104,6 @@ ACTION n° 01 : Formation des fonctionnaires
 ACTION n° 02 : Action sociale interministérielle
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2007 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 148 Fonction publique 79 -->
 
 ## PRÉSENTATION DES ACTIONS
 
@@ -2197,7 +2128,6 @@ L’assemblée nationale a adopté en première lecture le 28 juin 2006 le proje
 Conformément à l’article 9 du titre Ier du statut général des fonctionnaires, les agents de l’Etat participent à la définition et au suivi des prestations interministérielles d’action sociale par l’intermédiaire de représentants siégeant au comité interministériel consultatif d’action sociale (CIAS) des administrations de l’Etat et dans les sections régionales interministérielles d’action sociale (SRIAS). Les prestations interministérielles d’action sociale, individuelles ou collectives, visent à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’Etat et de leurs familles. Elles s’intègrent dans la politique de gestion des ressources humaines de l’Etat employeur. Le 25 janvier 2006, le ministre de la fonction publique a signé avec trois organisations syndicales représentatives dans la fonction publique (UNSA, CFDT et CFTC) deux protocoles d’accord dont l’un relatif à l’action sociale qui décline les mesures à mettre en oeuvre en la matière. Ces dispositifs concernent notamment l’aide aux familles, le logement et la mobilité, ainsi que la restauration. L’action sociale interministérielle consiste en des prestations facultatives financées à partir de crédits limitatifs. Les prestations interministérielles d’action sociale sont de nature collective (logement, restauration) ou individuelle (aide à l’installation des personnels, aide ménagère à domicile, chèque-vacances…). Au titre des accords du 25 janvier 2006, deux nouveaux dispositifs en matière d’action sociale sont mis en place au bénéfice des agents de l’Etat à compter de 2006 : le chèque emploi service universel (CESU) et l’aide au paiement du dépôt de garantie en matière de logement. Par le biais du CESU, l’Etat employeur participe aux frais liés à la garde des enfants de 0 à 3 ans afin de favoriser le maintien de l’activité professionnelle des jeunes parents qui le souhaitent.  Le nouveau dispositif en matière de logement mettra à disposition des agents de l’Etat une aide au paiement de dépôt de garantie nécessaire pour la location d’un logement afin de faciliter l’installation des agents à la suite d’une mobilité rendue nécessaire, notamment dans les conditions fixées par l’article 18 du décret n°90-437 du 28 mai 1990. Des dispositions en matière de logement avec la revalorisation et l’extension de l’aide à l’installation des personnels de l’Etat ainsi qu’en matière de restauration avec la mise en ouvre d’un plan de réhabilitation des restaurants inter administratifs ont également été arrêtées au titre du protocole du 25 janvier 2006. La DGAFP fait appel à des prestataires extérieurs pour gérer la majorité des prestations individuelles d’action sociale interministérielle.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 81 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2230,7 +2160,6 @@ Précisions méthodologiques : Sources des données : Observatoire de l’emploi
 - Développement de la reconnaissance des résultats : Rémunération à la performance Dans le cadre de la mise en place d’une gestion stratégique de l’encadrement supérieur, et à la suite du rapport remis par M. Silicani au Premier ministre en 2004, un dispositif expérimental de rémunération à la performance pour les directeurs d’administration centrale a été mis en place à partir de juin 2004. Ce dispositif permet d’optimiser l’action de l’encadrement dirigeant en améliorant la définition de ses objectifs et de son mode d’évaluation.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 44 directeurs d’administration centrale issus de six ministères ont participé à cette expérimentation qui a été évaluée en avril 2005 par la Mission interministérielle de pilotage de l’encadrement supérieur (MIPES) mise en place auprès du directeur de cabinet du Premier ministre en octobre 2004. Cette expérimentation a été étendue à tous les directeurs d’administration centrale depuis le 1er janvier 2006. Après validation de cette dernière par la MIPES, une extension d’un dispositif équivalent devrait englober les chefs de services déconcentrés, les chefs de service et les sous-directeurs à partir de 2007. Cette extension pourrait, à nouveau, se décliner auprès de ministères expérimentateurs.
 
@@ -2259,7 +2188,6 @@ Cet objectif porte sur l’action du ministère en matière de maîtrise du coû
 Précisions méthodologiques : La méthode retenue consiste à identifier, à partir du compte financier des établissements, les charges directement imputables aux deux missions essentielles des établissements (formation initiale et formation continue) et à ventiler les charges indirectes ou destination support (amortissement compris) au prorata de la répartition primaire des charges directes des deux destinations. Sources des données : bureau du recrutement et de la formation de la DGAFP (FP5) La prise en compte dans le calcul du coût complet d’un élève des dépenses imputées sur les fonds de roulement des instituts à compter de 2006 a conduit à la révision de l’ensemble des données de l’indicateur.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2007 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 83 -->
 
 <!-- tableau id=p083-t143 pages=83 -->
 - **Titre** : INDICATEUR 2.2 : Dépenses consacrées à la formation initiale à l’ENA
@@ -2286,7 +2214,6 @@ Cet objectif porte sur l’amélioration de la qualité du service rendu aux usa
 Précisions méthodologiques : Le coût de revient d’un repas est calculé sur la base du coût des denrées, du personnel et de l’exploitation. En matière de restauration collective, celui-ci peut être comparé à des normes habituelles dans la profession. En fonction du volume de l’activité journalière et de l’ensemble des dépenses associées à la production et à la distribution de repas, le prix de revient doit être compris entre 6,01 €  (1000 repas/jour) et 7,66 € (100 repas/jour). Sources des données : Enquête réalisée par un prestataire externe / Bureau de l’action sociale de la DGAFP (FP4)
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2007 -->
 
 Ce dispositif fait actuellement l’objet d’une expérimentation en région Centre. Son extension à l’ensemble des régions est prévue. Sur les 7 restaurants inter administratifs implantés en région Centre, les prix de revient de deux restaurants ont été considérés comme au-dessus des normes habituelles dans la profession en matière de restauration collective.
 
@@ -2315,7 +2242,6 @@ Précisions méthodologiques : Le coût de gestion correspond à la rémunérati
 - le dispositif d’aide au paiement du dépôt de garantie. Compte tenu de la mise en place de nouvelles prestations en 2006, l’indicateur est étendu à l’ensemble des prestataires qui seraient susceptibles, d’être chargés de la gestion des prestations d’action sociale. Auparavant, l’indicateur ne concernait que les coûts de gestion de la Mutualité fonction publique Services (MFPS). A l’occasion de la signature d’une nouvelle convention le 1er avril 2005, le coût de gestion de MFPS qui n’avait fait l’objet d’aucune revalorisation depuis 1997 a été réévalué. En 2006, la convention entre l’Etat et MFPS doit être renégociée pour l’une des prestations servies. Cette procédure devrait réduire le coût de gestion. En 2008, au terme de la convention, la gestion de l'ensemble des prestations actuellement confiées à MFPS pourrait faire l'objet d'un appel d'offres, ce qui devrait permettre une nouvelle baisse du coût de gestion des prestations concernées.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 85 -->
 
 # JUSTIFICATION AU PREMIER EURO
 
@@ -2344,7 +2270,6 @@ Précisions méthodologiques : Le coût de gestion correspond à la rémunérati
 Dotation 2007 : 1 200 000 € A compter de 2007, une enveloppe de crédits de titre 2 est ouverte sur le programme « Fonction publique » au titre de la formation interministérielle déconcentrée. Le montant de cette enveloppe a été fixé à 1,2 M€, soit les 2/3 de la dotation estimée pour la formation interministérielle déconcentrée en 2007. La répartition de cette dotation (2/3 en titre 2 et 1/3 en titre 3) a été établie sur la base des dépenses constatées les années précédentes. Les crédits de personnel obtenus doivent permettre de rémunérer les fonctionnaires qui assurent des formations. Cette demande d’ouverture de crédits de personnel répond à l'objectif recherché par la DGAFP d’amélioration de la qualité des formations dispensées et d’optimisation du coût associé en matière de formation interministérielle. Le recours à des fonctionnaires en tant que formateurs permet de baisser le coût des formations et d'organiser des formations plus adaptées aux besoins des services déconcentrés.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -2377,7 +2302,6 @@ Dotation 2007 : 31 500 000 € La subvention de fonctionnement de l’ENA pour 2
 Dotation 2007 : 32 614 821 € La subvention de fonctionnement des IRA pour 2007 est maintenue au niveau de la LFI pour 2006. La légère augmentation de 0,09 M€ correspond à la création dans les IRA de 3 ETPT de catégorie C suite au transfert de ces 3 emplois du ministère chargé de l’éducation nationale au bénéfice des instituts. En 2006 et 2007, la réforme de déconcentration de l’organisation des concours au niveau des cinq IRA aura été accompagnée du transfert dans les IRA de 10 emplois de catégorie B et C du ministère chargé de l’éducation nationale dont 5 de catégorie B à compter du 1er janvier 2006 et de 5 catégorie C à compter du 1er septembre 2006, soit l’équivalent de 7 ETPT. La subvention demandée au titre de l’année 2007 doit permettre aux IRA d’assurer la formation initiale des agents de catégorie A (formation de 700 élèves) et des actions de formation continue (3 000 journées de formation) et de supporter les frais directement liés à :
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 87 -->
 
 - l’importante réforme de déconcentration de l’organisation des concours au niveau des cinq IRA mise en oeuvre en 2006 avec notamment la mise en place en 2007 d’une application informatique de gestion des candidatures aux concours ;
 
@@ -2404,7 +2328,6 @@ Dotation 2007 : 1 819 712 € La dotation consacrée à la formation interminist
 Dotation 2007 : 1 800 000 € En 2007, les crédits de communication et d’études du ministère de la fonction publique seront fixés à 1,8 M€. La plupart des dépenses sont structurelles : la conception, l’impression et la diffusion de la revue Service public (600 000 €), l’élaboration des revues de presse nationales et locales du ministre chargé de la fonction publique (100 000 €), l’impression et la diffusion des rapports et guides méthodologiques élaborés par la DGAFP dont la publication de certains est prévue et fixée par des textes (ex: rapport d’activité  ministériel (RAM), rapports « Faits et chiffres » et rapports de l’observatoire de l’emploi public,...) et autres actions de communication (400 000 €), les subventions accordées annuellement par le ministre chargé de la fonction publique à des associations ou fondations dont les activités appartiennent au champ de la gestion des ressources humaines (150 000 €), la convention conclue avec l’INSEE pour le remboursement de l’utilisation par le bureau des statistiques de la DGAFP des moyens informatiques et des données statistiques détenus par l'INSEE (30 000 €), les études et enquêtes conduites par la DGAFP en matière de gestion des ressources humaines (320 000 €) ainsi que l’organisation de journées d'études et de séminaires dans le domaine de la gestion des ressources humaines et la participation à des colloques et salons (200 000 €).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 <!-- tableau id=p088-t240 pages=88 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2436,7 +2359,6 @@ Dotation 2007 : 2 178 207 € L’attribution de subventions aux organisations s
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 89 -->
 
 ## JUSTIFICATION DES ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2461,7 +2383,6 @@ L’Etat a mis en place, en 2006, une nouvelle prestation d’action sociale des
 Au titre de sa politique d’action sociale en tant qu’employeur, l’Etat s'est engagé en 2005 dans la mise en place à titre expérimental d’une nouvelle prestation individuelle : l’aide à domicile par titres emploi service (adTES). Cette nouvelle prestation fait l’objet d’une expérimentation ouverte au bénéfice des personnels de l’Etat et limitée géographiquement à ceux affectés, pour l'exercice de leur activité, dans trois régions, l’Auvergne, la Franche-Comté et le Nord-Pas-de-Calais. L’adTES permet à des agents de l'Etat placés dans des situations particulières (grossesse, hospitalisation, horaires atypiques, formation éloignée, handicap) de bénéficier de titres emplois services à moindre coût pour les aider à financer des services d’aide à la personne fournis, notamment, par des structures agréées pour le service à domicile. La gestion du dispositif fait l’objet d’une délégation de service public conclue avec MFPS (convention d’une durée de deux ans signée le 4 novembre 2005). Le montant des dépenses prévues au titre de cette prestation est estimé pour 2007 à 0,15 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2007 -->
 
 ## Aide aux retraités
 
@@ -2484,7 +2405,6 @@ L’aide au financement du dépôt de garantie a été mise en place dans le cad
 Dotation 2007 : 1 700 000 €
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2007 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 91 -->
 
 Des crédits sont délégués chaque année aux vingt-six préfectures de région, afin de financer les projets d’action sociale initiés par les sections régionales interministérielles d’action sociale (SRIAS). Chaque SRIAS peut ainsi mettre en œuvre son propre programme d’action sociale au bénéfice des agents de l’Etat dans la région et répondre plus particulièrement aux besoins identifiés localement. Ces crédits délégués permettent, notamment, de financer des actions en faveur des enfants (ex : séjours d’enfants), en faveur des retraités, des actions d’information et de sensibilisation, ou encore des actions tendant à faciliter l’accès des agents de l’Etat aux pratiques et manifestations culturelles, sportives et de loisirs. La mise en place d’une nouvelle procédure budgétaire pour l’exercice 2007 dans le cadre du dialogue de gestion entre le DGAFP, responsable de budget opérationnel (BOP), et les unités opérationnelles (UO - préfectures de région), ainsi que les mesures d’application du décret relatif à l’action sociale devraient conduire à une amélioration du fonctionnement des SRIAS. De ce fait, les crédits consacrés aux SRIAS devraient être maintenus à leur niveau de la LFI 2006, soit 1,70 M€.
 
@@ -2507,7 +2427,6 @@ Dotation 2007 : 10 257 041 € en AE et 8 889 324 € en CP Dans le cadre du pro
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
 # OPÉRATEURS
 
@@ -2542,7 +2461,6 @@ Dotation 2007 : 10 257 041 € en AE et 8 889 324 € en CP Dans le cadre du pro
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 148 Fonction publique 93 -->
 
 ## PRÉSENTATION DES PRINCIPAUX OPÉRATEURS
 
@@ -2571,7 +2489,6 @@ Suite à la communication en conseil des ministres du 22 octobre 2003 qui en a f
 - de construire une scolarité en alternance autour de trois thématiques : l’Europe, l’administration des territoires et la gestion publique. Cette scolarité devait faire une place encore renforcée aux stages, dont un en entreprise ;
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
 - d’organiser, en fin de cursus, un approfondissement des compétences en rapport avec un projet professionnel et de proposer aux élèves, au cours de leur formation, des bilans de compétences. Le principe du classement de sortie étant conservé mais modifié, le choix de l’élève ne portant plus sur un poste déterminé mais sur un corps et, pour le corps des administrateurs civils, sur un ministère ;
 
@@ -2600,7 +2517,6 @@ L’Ecole contribue à l’objectif 2 « Optimiser la formation des fonctionnair
 La subvention au CEES sera financée par prélèvement sur le « fonds de roulement » de l’Ecole.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 148 Fonction publique 95 -->
 
 <!-- tableau id=p095-t150 pages=95 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2644,7 +2560,6 @@ Outre la subvention pour charges de service public, l’ENA bénéficie de subve
 La différence entre les ressources de l’opérateur et ses dépenses sera couverte par un prélèvement sur le « fonds de roulement » de l’Ecole.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p096-t147 pages=96 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2663,7 +2578,6 @@ Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et N
 - Les IRA ont un rôle majeur dans le dispositif interministériel de recrutement et de formation de l’encadrement intermédiaire de la filière administrative de l’État. Ils assurent, en effet, la formation professionnelle et interdisciplinaire, d’une durée de douze mois, préalable à la titularisation, des futurs attachés d’administration recrutés dans vingt huit corps différents. L’IRA de Lille forme, en outre, les attachés chargés du traitement de l’information.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 148 Fonction publique 97 -->
 
 - Les cinq établissements ont également une contribution significative au sein de l’activité de formation continue de l’appareil de la formation de l’État. Une première part de l’activité de formation continue des IRA, financée par la subvention allouée par l’État, est constituée par l’offre de formation à un public interministériel dans le cadre des priorités, en lien avec les différents chantiers de la modernisation et la réforme de l’État, précisées par une circulaire annuelle de la direction générale de l’administration et de la fonction publique (DGAFP). Une seconde part provient de leur activité de prestataire de formation, au sein de leur ressort inter-régional, sur commandes des différentes administrations. Les IRA sont également amenés à jouer un rôle central en tant qu’opérateurs de formation au bénéfice des fonctionnaires en situation de reconversion professionnelle.
 
@@ -2684,7 +2598,6 @@ Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et N
 Ces enquêtes ont été effectuées auprès de deux instituts en 2004 (IRA de Bastia et Nantes). Elles ont été étendues dans les 5 instituts depuis de 2005.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p098-t143 pages=98 -->
 - **Titre** : Indicateur n° 2 : Enquête annuelle externe auprès des anciens élèves des IRA.
@@ -2721,7 +2634,6 @@ Précisions méthodologiques : Sources des données : bureau du recrutement et d
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2007 OPÉRATEURS Programme n° 148 Fonction publique 99 -->
 
 ## 2006 / BUDGET PRÉVISIONNEL DE L’OPÉRATEUR (BUDGET DE FONCTIONNEMENT)
 
@@ -2749,7 +2661,6 @@ L'écart constaté entre le montant LFI et le montant inscrit dans les budgets p
 La différence entre les ressources des opérateurs et leurs dépenses sera couverte par un prélèvement sur le fonds de roulement  des instituts (essentiellement pour des opérations d’investissement). La répartition par nature des dépenses des opérateurs a été effectuée à partir de la nomenclature budgétaire et comptable des établissements. Les dépenses ont été ventilées par destination à partir des éléments de comptabilité analytique des IRA. Par convention, les dépenses non directement imputables de manière primaire sur les destinations « formation initiale » ou « formation continue » ont été affectées à une destination « soutien ». Tel est le cas, en particulier, pour la totalité des dépenses d’investissement. Les charges de personnels représentent 84 % des dépenses des opérateurs. Il convient de noter que 75 % des charges de personnel permettent d’assurer la prise en charge de la rémunération des élèves attachés en formation au sein des établissements. La rémunération des personnels des IRA (19 %), quelle que soit leur situation statutaire, et celle des intervenants et jurys (6%) constituent le solde des charges de personnels.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 OPÉRATEURS PLF 2007 -->
 
 <!-- tableau id=p100-t147 pages=100 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2768,7 +2679,6 @@ Les IRA assurent la rémunération de l'ensemble de leur personnel administratif
 - pour les élèves : l'augmentation du nombre d'élèves des promotions est liée à la suppression du concours direct de recrutement des attachés d'administration scolaire et universitaire par le ministère de l’Education nationale et à leur recrutement et à leur formation en totalité par les IRA.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2007 ANALYSE DES COÛTS Programme n° 148 Fonction publique 101 -->
 
 # ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2799,7 +2709,6 @@ Action sociale interministérielle
 Action sociale interministérielle
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLF 2007 -->
 
 <!-- tableau id=p102-t212 pages=102 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -117,7 +116,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 Gestion des finances publiques et des ressources humaines Mission 9 -->
 
 ### MISSION
 
@@ -128,7 +126,6 @@ Présentation de la programmation pluriannuelle 10
 Récapitulation des crédits 17
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -157,7 +154,6 @@ La mission « Gestion des finances publiques et des ressources humaines » regro
 - le programme 309 « Entretien des bâtiments de l’État » a pour objectif de retracer les crédits d’entretien lourd des bâtiments appartenant à l’État.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 11 -->
 
 L’objectif de la mission est d’offrir à ses usagers un meilleur service au moindre coût, tout en rénovant la fonction publique. Dans ce cadre, les principaux enjeux de la mission « Gestion des finances publiques et des ressources humaines » sont les suivants :
 
@@ -201,7 +197,6 @@ Les montants reprennent les plafonds par mission hors contribution au compte d'a
 (1) Ce montant correspond aux autorisations de crédits pour 2012 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques. (2) Ce montant tient compte des modifications de périmètre et de transferts impactant la mission. Le plafond des crédits de la mission en PLF 2012 s’élève à 11,64 Md€ en autorisations d’engagement et à 11,68 Md€ en crédits de paiement, soit une évolution de -0,7 % et -0,6 % respectivement par rapport à la LFI 2011.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 Cette baisse recouvre des évolutions contrastées :
 
@@ -224,7 +219,6 @@ Au total, la réforme de la DGFiP se met en place comme prévu, voire en avance 
 - la poursuite active de la modernisation par l’administration électronique en vue de simplifier les procédures et de limiter les consommations de papier ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 13 -->
 
 - la mise en place d’une structure permanente de réingénierie des processus afin d’alléger et de simplifier les tâches administratives de production, tout en optimisant à la fois l’efficacité de l’administration, la qualité de service aux usagers et les conditions de travail des personnels ;
 
@@ -245,7 +239,6 @@ La sécurisation des échanges se traduit par la recherche de contrôles douanie
 - la douane veille enfin à être attentive à ses personnels et à placer l'agent au cœur de son processus de modernisation. Elle développe son système d'information sur les ressources humaines (SIRH) dans une optique de dynamisation de la gestion des ressources humaines, de meilleure gestion des carrières et de visibilité accrue par les agents sur leurs perspectives professionnelles. Dans le cadre de la RGPP, la DGDDI a aussi entrepris de rationaliser ses fonctions support avec la mise en place des deux centres de services partagés (CSP), ouverts le 1er janvier 2011 pour permettre la mise en œuvre de Chorus, et de deux centres de services pour la gestion des ressources humaines (CSRH) à l’horizon 2013. Au niveau des services centraux concourant à la mise en œuvre des politiques portées par la mission, le nouveau Secrétariat général des ministères économique et financier créé par décret du 30 avril 2010, voit ses compétences élargies et renforcées en rassemblant la direction des personnels et de l'adaptation de l'environnement professionnel, le service de la communication et l’ancien Secrétariat général.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 Cette nouvelle organisation décloisonnée, plus simple et visible poursuit deux objectifs principaux :
 
@@ -266,7 +259,6 @@ Plusieurs chantiers RGPP de moyen terme portés par le ministère comportent une
 - la modernisation de la fonction financière de l’État, via le système d’information budgétaire et comptable Chorus. Elle intègre la nécessité de repenser l’organisation des fonctions financières. L’enjeu est à la fois qualitatif (du fait de l’implication de Chorus sur la qualité des comptes), et naturellement économique, en favorisant les mutualisations dans les ministères et les services déconcentrés, en particulier avec la création de centres de services partagés mutualisant l’exécution des décisions financières prises par les responsables de programme, de budget opérationnel de programme ou d’unité opérationnelle. Cette nouvelle organisation qui repose sur une répartition claire des rôles entre donneurs d’ordre et centres de prestations financières, formalisée dans des contrats de service précisant les rôles de chacun et fixant des engagements en termes de qualité de service, sera complétée avec l’installation de services facturiers, chargés du traitement direct des factures en lieu en place des donneurs d’ordre (visant à la fois à réduire les délais de paiement et à optimiser la chaîne de paiement). Enfin, s’agissant de la fonction publique, le développement d’instruments de modernisation et de professionnalisation de la gestion des ressources humaines (GRH) et, plus largement, d’instruments de pilotage et d’impulsion de la politique d’ensemble de la fonction publique sera poursuivi et accentué, avec la dynamisation des démarches de gestion prévisionnelle des effectifs et des compétences (GPEEC), la poursuite de la simplification de l’architecture statutaire et du développement d’une meilleure prise en compte de la performance individuelle et collective dans la rémunération des agents, la diversification des recrutements (simplification et professionnalisation des concours, accroissement des échanges public/privé…), la rénovation de la formation initiale et continue, le développement de la mobilité et la diversification des parcours professionnels des agents publics, et l’accélération des démarches en faveur de l’égalité professionnelle entre les hommes et les femmes ainsi que l’aboutissement de chantiers innovants (gestion différenciée des âges, développement du télétravail..).L’amélioration et la rénovation des politiques sociales et des conditions de travail, constitueront également un axe important d’intervention.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Gestion des finances publiques et des ressources humaines 15 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -293,7 +285,6 @@ La rémunération à la performance doit permettre de responsabiliser les agents
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques et des ressources humaines Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ### OBJECTIF : Rendre visible au citoyen la modernisation de l’Etat
 
@@ -329,7 +320,6 @@ La rémunération à la performance doit permettre de responsabiliser les agents
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 Gestion des finances publiques et des ressources humaines RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -380,10 +370,8 @@ La rémunération à la performance doit permettre de responsabiliser les agents
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Gestion des finances publiques et des ressources humaines RÉCAPITULATION DES CRÉDITS Mission 19 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -435,14 +423,12 @@ La rémunération à la performance doit permettre de responsabiliser les agents
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 <!-- p. 22 -->
 
 # PROGRAMME 156
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 23 -->
 
 ### PROGRAMME 156
 
@@ -462,7 +448,6 @@ La rémunération à la performance doit permettre de responsabiliser les agents
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -483,7 +468,6 @@ La DGFiP conduit de façon pragmatique, transparente, progressive et avec une at
 - la mise en œuvre de la politique immobilière de l’État, dont la responsabilité du pilotage est confiée à la DGFiP. La réforme de la gestion du patrimoine immobilier de l’État répond à l’objectif clair de doter l’État d’un parc immobilier plus économe des deniers publics, mieux adapté aux missions de l’État et de meilleure qualité pour offrir de meilleures conditions de travail aux agents publics. Son importance se traduit par l'inscription dans le PAP, depuis 2011, d'un objectif dédié ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local PROJET ANNUEL DE PERFORMANCES Programme n° 156 25 -->
 
 - la poursuite active de la modernisation par l’administration électronique en vue de simplifier les procédures et de limiter les consommations de papier. Après les succès enregistrés ces dernières années, la part de télédéclarants à l’IR devra encore progresser pour atteindre 12,5 millions de télédéclarants en 2012. La télédéclaration de la TVA sera en voie de généralisation à toutes les entreprises. La promotion du règlement des crédits d’impôt et de la prime pour l’emploi par virement continuera d'être développée. L'encouragement à la dématérialisation du règlement de l’impôt sera poursuivi. Le traitement automatisé des déclarations papier sera mis à l'étude. L’administration électronique permettra de moderniser les relations et les échanges avec l’ensemble des partenaires, notamment les collectivités territoriales et les établissements publics locaux, les mutuelles, les trésoreries hospitalières ainsi que les professions réglementées telles que les notaires ou les experts-comptables ;
 
@@ -498,7 +482,6 @@ La DGFiP conduit de façon pragmatique, transparente, progressive et avec une at
 - la mise en place d’un baromètre de la qualité de service au sein de l’administration, afin de rendre compte régulièrement auprès des usagers des évolutions de la qualité du service rendu pour les démarches qu’ils jugent prioritaires. La DGFiP participe activement à cette démarche initiée dans son réseau en 2010, et prolongée depuis 2011 au travers du déploiement du référentiel Marianne au sein de ses services en charge de la fiscalité et accueillant du public. Référentiel dont le respect par les services concernés de la DGFiP est mesuré par un indicateur dédié du PAP (indicateur 3.1).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 L’ensemble de ces réformes tend à renforcer la satisfaction des intérêts du citoyen, de l’usager et du contribuable. S’inscrivant dans une logique de performance, elles visent à mieux répondre à trois axes essentiels du programme :
 
@@ -509,7 +492,6 @@ L’ensemble de ces réformes tend à renforcer la satisfaction des intérêts d
 - améliorer la qualité des services rendus aux usagers, qu’ils soient créanciers ou débiteurs, aux collectivités locales et aux partenaires de l’État. Partagée par tous les services intervenant dans la mise en œuvre du programme, la qualité est au cœur de leur action. Ainsi, la DGFiP propose-t-elle depuis mai 2010 une solution de paiement en ligne des produits locaux que les collectivités peuvent intégrer dans leur propre site internet. D’ores et déjà, près de 200 collectivités ont mis en œuvre ce système. Afin d’offrir un service équivalent aux usagers des organismes publics locaux ne disposant pas de site Internet ou ne souhaitant pas développer leur site à cette fin, la DGFiP offre désormais la possibilité de régler en ligne les titres de recette que ces organismes émettent via un site dédié (www.tipi.budget.gouv.fr). Tous les organismes publics locaux souhaitant offrir un moyen dématérialisé de paiement à leurs usagers peuvent ainsi bénéficier depuis le 15 juin 2011 de cette facilité qui s'inscrit dans la nouvelle offre de services de la DGFiP.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local PROJET ANNUEL DE PERFORMANCES Programme n° 156 27 -->
 
 <!-- tableau id=p027-t150 pages=27 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -548,7 +530,6 @@ L’ensemble de ces réformes tend à renforcer la satisfaction des intérêts d
 ### INDICATEUR 10.1 Taux annuel d’évolution de la mise en oeuvre de la politique immobilière
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -591,7 +572,6 @@ L’ensemble de ces réformes tend à renforcer la satisfaction des intérêts d
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 29 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -632,7 +612,6 @@ L’ensemble de ces réformes tend à renforcer la satisfaction des intérêts d
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -656,7 +635,6 @@ L’ensemble de ces réformes tend à renforcer la satisfaction des intérêts d
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 31 -->
 
 ### DÉPENSES FISCALES1
 
@@ -693,7 +671,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -732,7 +709,6 @@ Action n° 08 (0,87 %)
 Action n° 09 (25,94 %)
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 33 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -767,7 +743,6 @@ Enfin, des modifications formelles sont apportées, en particulier au niveau du 
 La mise en œuvre opérationnelle du programme relève de la responsabilité respective des directeurs départementaux ou régionaux des finances publiques et des responsables de chacune des directions et services à compétence nationale ou spécialisés. Ceux-ci sont en effet responsables de la conduite opérationnelle des actions et disposent pour ce faire de budgets atteignant la taille nécessaire pour permettre la bonne mise en œuvre du principe liberté/responsabilité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Les modalités du pilotage de la performance prévoient un dialogue de gestion qui porte principalement sur des indicateurs issus du projet annuel de performance, déclinés dans les BOP locaux et emblématiques des objectifs stratégiques de la DGFiP.
 
@@ -792,7 +767,6 @@ Les ambitions qui ont présidé à la création de la direction générale des f
 - l’action n°03 « Fiscalité des particuliers et fiscalité directe locale » correspond d’une part, à l’assiette, au recouvrement et au contrôle des différentes recettes fiscales émanant essentiellement des particuliers (impôt sur le revenu, droits d’enregistrement, ISF, droits de mutation, taxe d’habitation, taxes foncières, redevance audiovisuelle) et, d’autre part, au recouvrement des taxes d’urbanisme. La création du guichet fiscal unifié pour les particuliers permet de simplifier les démarches des usagers, de mieux répondre à leurs attentes et d’améliorer l’efficacité des services.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 35 -->
 
 Les actions suivantes recouvrent la gestion financière et comptable, avec une segmentation par interlocuteur : l'État, les collectivités et établissements publics locaux, enfin les usagers, et parmi ceux-ci, les agents de l’État, actifs ou retraités, pour ce qui concerne leur pension. Les actions 7 et 8 sont particulièrement concernées par les mesures qui, dans le cadre de la fusion des réseaux de la DGFiP, visent à mieux répondre aux besoins des collectivités locales :
 
@@ -821,7 +795,6 @@ ACTION n° 08 : Gestion des fonds déposés
 ACTION n° 09 : Soutien
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -838,7 +811,6 @@ La création de la direction générale des finances publiques (DGFiP) prolonge 
 - vis-à-vis de l’usager, engage la DGFiP à progresser dans la qualité des procédures, afin notamment de traiter plus rapidement les litiges, et à rechercher une meilleure acceptation des contrôles en offrant une plus grande sécurité juridique grâce, en particulier, au développement des vérifications ciblées. Le contrôle fiscal des grandes entreprises relève de la compétence de la direction des vérifications nationales et internationales (DVNI) qui compte près de 500 agents. Elle est organisée en brigades spécialisées par domaines d’activité. En 2010, la DVNI a réalisé 1 350 opérations de contrôle (dont 26 % d’opérations ciblées), qui ont représenté 3,475 milliards d’euros de droits nets rectifiés et 481 millions d’euros de pénalités. Le contrôle fiscal des grandes entreprises porte notamment sur la fiscalité internationale, domaine dans lequel la DVNI a réalisé 1,7 milliard d’euros de rectifications en base en 2010.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 37 -->
 
 Ces montants illustrent la finalité essentiellement budgétaire de cette partie du contrôle fiscal. Au demeurant, cette action est menée tant pour les finances de l’État que pour celles des organismes de protection sociale et des collectivités territoriales. Le contrôle fiscal des grandes entreprises présente un enjeu spécifique en matière de fiscalité internationale, qui requiert un renforcement de la coopération entre administrations fiscales grâce à l’assistance administrative internationale. Dans ce domaine, l’année 2010 a été particulièrement marquée par l’entrée en vigueur de 18 accords d’échange de renseignements signés au cours des deux années précédentes avec certains États et territoires non coopératifs. Les premières demandes d’informations ont pu être adressées à ces derniers. La qualité des demandes de renseignements faites ou reçues en 2010 est en constante amélioration. Les services de contrôle français ont en outre participé à 15 opérations de contrôles multilatéraux. Par ailleurs, au cours de l’année 2010, sous l’impulsion de la France, la base juridique du réseau européen d’échange d’informations (Eurofisc) a été intégrée dans le nouveau règlement de coopération administrative et de lutte contre la fraude dans le domaine de la TVA. Cette étape marque la concrétisation de la création de ce réseau européen officiel d’échange rapide et multilatéral d’informations, ciblées sur des opérateurs à risque, et de coordination des enquêtes des États membres, dans le prolongement des travaux de la Présidence française de l’Union européenne en 2008. Afin de tenir compte du rôle moteur de la France dans la mise en œuvre de ce réseau d’échange d’informations, la DGFiP (la direction nationale d’enquêtes fiscales – DNEF) s’est vue confier à l’unanimité des 27 États membres l’animation et la coordination de ce canal d’échange d’informations relatif à l’ensemble des fraudes carrousels. Les dispositions de la loi de finances pour 2010 ont pour leur part permis d’améliorer le renforcement de certains de nos dispositifs anti-abus. Par ailleurs, pour l’ensemble des catégories de contribuables, l’administration a renforcé ses moyens de lutte contre les fraudes fiscales complexes (paradis fiscaux, falsification) contre lesquelles les services de contrôle se trouvaient jusque-là fréquemment démunis. Pour ce faire, la procédure judiciaire d’enquêtes fiscales, adoptée en 2009, est désormais mise en place. Elle permet à des agents issus de la DGFiP et intégrés à la brigade nationale de répression de la délinquance fiscale (BNRDF) de mettre en œuvre des moyens de police judiciaire dans un cadre juridique strictement délimité. A noter enfin que les entreprises qui réalisent des opérations transfrontalières avec des entreprises qui leur sont liées peuvent sécuriser leur politique de prix intra-groupe en sollicitant un « accord préalable de prix ». Cette procédure permet d’asseoir le plus justement possible l’impôt dans chaque État et d’éviter une double imposition (19 accords ont été négociés en 2010 et 24 demandes déposées). ACTION n° 02 Fiscalité des PME
 
@@ -847,7 +819,6 @@ Ces montants illustrent la finalité essentiellement budgétaire de cette partie
 Les PME disposent d’un interlocuteur fiscal unique. Dénommée « service des impôts des entreprises » (SIE), cette structure traite l’ensemble des affaires fiscales courantes des PME, de l’établissement au recouvrement des impôts professionnels (la TVA, l’impôt sur les sociétés, la taxe sur les salaires, la contribution économique territoriale, etc.) et de l’assiette de la cotisation foncière des entreprises. Ces restructurations en profondeur ont permis de mettre en place un véritable service fiscal des professionnels, de nature à améliorer la qualité du service rendu et à mieux exercer les missions fiscales, grâce à une organisation moins cloisonnée, plus souple et plus réactive. Elles doivent contribuer à renforcer le civisme fiscal, par une information plus ciblée et plus proche des entreprises.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Les missions de cet interlocuteur fiscal unique des PME ont été complétées, depuis 2008 :
 
@@ -856,7 +827,6 @@ Les missions de cet interlocuteur fiscal unique des PME ont été complétées, 
 - par le transfert progressif aux SIE du recouvrement de la cotisation foncière des entreprises et de l'imposition forfaitaire sur les entreprises de réseau. Tous les SIE assurent cette mission de recouvrement depuis le printemps 2011. Les travaux de simplification des imprimés destinés aux professionnels ont été poursuivis en 2010 en collaboration avec des représentants des usagers. Les entreprises mono-établissement n’employant pas de salariés et exerçant une activité de plus de 3 mois dans plusieurs communes ont été dispensées pour la première fois en 2011 du dépôt de la déclaration CVAE. Cette mesure devrait concerner 60 % des entreprises assujetties au dépôt de cette déclaration, soit l’équivalent de 600 000 entreprises environ. La mise en place de l’attestation fiscale dématérialisée pour les entreprises soumises à l’impôt sur les sociétés, assujetties à la TVA et attributaires de marchés publics est effective depuis le 18 décembre 2009. Fin mars 2011, 81 341 attestations ont ainsi été délivrées, dont 36 740 directement en ligne via le compte fiscal des professionnels. Au-delà des SIE, interlocuteur fiscal unique des PME, les pôles de compétence permettent de professionnaliser certaines tâches d’expertise, qui nécessitent une technicité et une organisation du travail adaptées. Cette démarche de professionnalisation est aujourd’hui consolidée par la mise en place d’une nouvelle structure autonome dédiée au recouvrement des cotes les plus difficiles portant sur les impôts des particuliers et des professionnels : les pôles de recouvrement spécialisé, mis en place en 2009 dans vingt départements, ont été déployés sur l’ensemble du territoire en 2010. L’administration fiscale s’est également orientée vers la personnalisation des services offerts en faveur notamment des créateurs d’entreprises : une lettre d’accueil est systématiquement envoyée aux nouveaux entrepreneurs. Elle mentionne les coordonnées de l’interlocuteur fiscal et propose un rendez-vous personnalisé pour accompagner l’entreprise dans la phase délicate de son démarrage. Disponible sur le portail usagers, le livret fiscal, prévu par la Charte du contribuable, peut également être joint à cet envoi pour préciser les démarches fiscales à accomplir ainsi que les obligations découlant du régime d’imposition de l’entreprise. Dans le cadre de son activité de contrôle des PME, l’administration fiscale poursuit les mêmes finalités que pour les grandes entreprises et déploie aussi une démarche de « chaîne de qualité ». De la même manière, la procédure d’« accord préalable de prix », offerte dans le cadre de la réalisation d’opérations transfrontalières, est ouverte aux PME, selon des modalités simplifiées. Le contrôle fiscal des PME s’organise dans le cadre des plans interrégionaux de contrôle fiscal (PICF), qui, dans chaque interrégion de la DGFiP, définissent une stratégie portant sur l’ensemble des contribuables concernés (orientations des contrôles, répartition des compétences). Ils combinent les approches en volume (population, bases, etc.), en enjeux (valeur ajoutée, etc.) et en risques fiscaux. En 2010, une nouvelle vague triennale de PICF a été lancée, qui vise à consolider les acquis antérieurs en termes de lutte contre la fraude et de professionnalisation tout en favorisant une couverture plus harmonieuse du tissu fiscal afin qu’une présence suffisante de l’administration soit assurée dans tous les secteurs de l’économie et sur toutes les tailles d’entreprises. Elle intègre également la dimension internationale de coopération entre les administrations. Au plan organisationnel, les entreprises de taille intermédiaire (chiffre d’affaires entre 1,5 million et 152,4 millions d’euros) relèvent des 10 directions de contrôle fiscal (DIRCOFI) qui exercent leur mission dans un ressort géographique interrégional. Les entreprises plus petites sont contrôlées, au niveau départemental, par les brigades départementales de vérification et les pôles et inspections de contrôle et d’expertise des directions locales de la DGFiP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 39 -->
 
 Par ailleurs, les différents services de contrôle renforcent leurs échanges d’informations et de bonnes pratiques professionnelles ce qui permet d’accroître l’efficacité de leur action. Sous l’égide de la délégation nationale de lutte contre la fraude (DNLF), les dispositifs opérationnels de coopération se sont densifiés entre toutes les administrations concernées (DGFiP, douane, organismes sociaux, inspection du travail et forces de sécurité). Au niveau local, des comités départementaux de lutte contre la fraude (CODAF) ont été installés dans chaque département courant 2010. Enfin, la DGFiP apporte aussi une contribution aux procédures judiciaires conduites pour lutter contre l’économie souterraine et la délinquance organisée, au sein des GIR (groupes d’intervention régionaux) pilotés par le Ministère de l’Intérieur. ACTION n° 03 Fiscalité des particuliers et fiscalité directe locale
 
@@ -875,12 +845,10 @@ Cette action est emblématique de la fusion des réseaux qui constituent aujourd
 - une offre de service de plus en plus complète et “ intégrée ”. Depuis 2011, le télédéclarant peut ainsi se voir offrir la possibilité, lors de sa procédure de déclaration en ligne, de modifier ses mensualités lorsque son impôt a sensiblement varié à la hausse ou à la baisse, ou d’adhérer au prélèvement à l’échéance s’il ne dispose pas déjà d’un contrat. Cette nouveauté s’inscrit évidemment dans la politique volontariste conduite par la DGFiP pour la promotion des moyens de paiement dématérialisé.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 La déclaration en ligne continue d’offrir à l’usager des facilités ou des services supplémentaires par rapport à la déclaration papier : après le calcul automatique de l’impôt ou le report de certaines informations foncières télédéclarées l’année précédente, la saisie a encore été facilitée en 2011 avec la possibilité de reporter automatiquement des éléments télédéclarés l’année précédente pour une vingtaine de nouvelles rubriques. La politique de promotion des moyens de paiement dématérialisé continue d’être soutenue par une campagne de communication nationale et locale volontariste, axée sur les impôts locaux pour lesquels les résultats sont en hausse même s’ils restent en retrait par rapport à l’impôt sur le revenu. En 2010, ce sont plus de 10 millions d’encarts promotionnels qui ont ainsi été adressés avec les avis de taxe d’habitation, opération qui sera reconduite en 2011. Cette action a notamment favorisé l’augmentation sensible des télépaiements. Parallèlement, cette politique de promotion est également soutenue par des évolutions législatives. Le seuil de paiement obligatoire par un mode de paiement dématérialisé a ainsi été abaissé de 50 000 à 30 000 euros. Si cet abaissement du seuil reste symbolique en terme quantitatif, il constitue néanmoins une première étape essentielle pour soutenir la progression du paiement dématérialisé sur les cotes d’un montant élevé et favoriser ainsi le civisme fiscal des dossiers à enjeu. Pour les particuliers, l’activité de contrôle de l’administration vise en premier lieu à renforcer la présence sur les dossiers à forts enjeux, ceux des personnes ayant des revenus et patrimoines les plus importants, qui font l’objet d’un contrôle systématique tous les trois ans. Parallèlement, afin de mieux faire accepter les contrôles, l’administration s’engage à faciliter les conditions dans lesquelles ils se déroulent et leurs suites (modalités d’intervention, sécurité juridique, meilleure information sur les conséquences des contrôles, traitement plus rapide des litiges, etc.), en s’appuyant en particulier sur la charte du contribuable. L’activité de contrôle repose sur une organisation adaptée aux enjeux et à la complexité des revenus. Pour les contrôles les plus importants, ces tâches relèvent des brigades spécialisées de contrôle des revenus de la direction nationale de vérification des situations fiscales (DNVSF), dont la compétence s’étend à l’ensemble du territoire. Par ailleurs, s’agissant des trafics, les dispositifs législatifs de taxation forfaitaire ont été mis en œuvre en 2010, en particulier dans le cadre du plan de lutte contre les activités illicites dans les quartiers sensibles. A cet égard, à la demande du Président de la République, 50 agents de la DGFiP sont dédiés, depuis la fin de l’année 2009, au contrôle fiscal des activités illicites dans des quartiers identifiés comme sensibles. Enfin, comme dans le domaine de la fiscalité des entreprises, les particuliers peuvent faire l’objet d’une enquête judiciaire menée par les agents de la brigade nationale de répression de la délinquance fiscale (BNRDF), créée en 2010, dans le cas de fraude fiscale complexe (paradis fiscaux, falsification). Inscrivant leur action dans une démarche de qualité de service à l’usager, les services chargés de la fiscalité appliquent depuis 2011 le référentiel Marianne, qui s’est substitué au programme PVFI (Pour vous faciliter l’impôt). Ce référentiel, destiné à s’appliquer à tous les services de l’État, est composé de 19 engagements dont 15 concernent directement la qualité de service et 4 le pilotage de cette activité. La mise en place du référentiel Marianne au sein de la DGFiP s’accompagne d’un suivi régulier des engagements.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 41 -->
 
 ### ACTION n° 05 Gestion financière de l’État hors fiscalité
 
@@ -911,7 +879,6 @@ L’activité spécifique de paiement des pensions de l’État est quant à ell
 Étroitement liée à l’exigence de transparence des comptes publics, la mission comptable de la DGFiP ne se réduit pas au seul enregistrement comptable des flux financiers. Les différentes restitutions qu’elle produit visent en effet à fournir au Gouvernement, au Parlement, aux ministères et services déconcentrés, à la Cour des comptes ou aux instances européennes les informations qui leur sont nécessaires sur l’exécution budgétaire, sur la comptabilité nationale des administrations publiques et sur la situation financière et patrimoniale de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Par ailleurs, la Constitution et la LOLF fixent un objectif de qualité des comptes de l’État que la Cour des comptes est chargée de certifier. S’agissant des comptes 2010, la Cour des comptes a annoncé en mai 2011, pour la cinquième année consécutive, la certification des comptes de l’État en l’assortissant de sept réserves, deux réserves formulées au cours des années précédentes étant désormais levées.
 
@@ -940,7 +907,6 @@ La DGFiP offre une gamme diversifiée de prestations d’expertise, encadrées p
 Le service France Domaine, rattaché au Directeur général des finances publiques, est chargé d’assister le ministre dans sa fonction de représentant de l’État propriétaire. À ce titre, il évalue et tient à jour le tableau des propriétés de l’État qui permet d’arrêter l’actif immobilier de l’État inscrit à son bilan. Il est responsable de l’établissement de la stratégie immobilière de l’État et de sa déclinaison dans les différentes administrations, afin d’améliorer la performance immobilière (réduction des coûts, amélioration des ratios d’occupation). L’amélioration de la gestion immobilière constitue l’un des chantiers horizontaux de la révision générale des politiques publiques (RGPP) et participe à l’amélioration de la performance de l’État. Elle contribue à la maîtrise des finances publiques par une rationalisation du parc immobilier, à travers la réalisation des schémas pluriannuels de stratégie immobilière (SPSI), la mise en place des loyers budgétaires et des conventions d’utilisation de l’État. Cette dynamisation du patrimoine immobilier doit également permettre de disposer d’un volume significatif de recettes de cessions immobilières qui sont inscrites sur le compte d’affectation spéciale “ Gestion du patrimoine immobilier de l’État ”.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 43 -->
 
 ### ACTION n° 06 Gestion des pensions
 
@@ -957,7 +923,6 @@ La gestion des pensions des agents de l’État (fonctionnaires civils, militair
 Le SRE assure l’accueil multicanal – téléphone, courrier, courriel, site internet – des fonctionnaires en activité, notamment dans le cadre des campagnes droit à l’information retraite et lors d’entretiens approfondis. Les deux centres service retraites (CSR), ouverts en décembre 2010 et avril 2011, sont chargés de recevoir et de traiter en premier niveau les appels et courriels des retraités. Ils effectuent certaines opérations de gestion, comme la prise en compte des changements d’adresse par téléphone, la délivrance d’attestations et l’envoi de formulaires. Le SRE et les CGR assurent, en second niveau et pour les domaines les concernant, un service de renseignements téléphoniques et de traitement des correspondances des usagers ; ils gèrent en outre divers supports d’information.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Par ailleurs, le SRE représente l’État au sein du groupement d’intérêt public, créé dans le cadre du droit à l’information des assurés sur leurs droits à retraite, qui rassemble tous les régimes de retraite. Il est chargé du projet de mise en place des comptes individuels de retraite, qui recensent les carrières des fonctionnaires et leur permettent de bénéficier de ce droit à l’information. Ce compte individuel retraite, utilisé en production depuis 2007 pour les campagnes d’information retraite, s’établit comme le noyau de la gestion future du régime. Le SRE peut ainsi enregistrer les droits acquis au régime par le fonctionnaire au fil de la carrière par les déclarations des divers employeurs, et non à la fin seulement de la carrière sur la base de l’état des services établi par le dernier ministère employeur. 2) le contrôle et la liquidation des droits à pensions de retraite et d’invalidité
 
@@ -974,7 +939,6 @@ Après concession des pensions, de nombreux événements justifient l’interven
 Le directeur du SRE est responsable des programmes 741 et 743 du compte d’affectation spéciale (CAS) « Pensions » ; à ce titre, il veille notamment à la bonne exécution des dépenses suivant la prévision établie et à la rentrée des recettes. Il participe à l’élaboration de la réglementation. Il établit pour le compte de la direction du budget les prévisions nécessaires à la loi de finances. Il est membre du Comité de pilotage des retraites institué par la loi du 9 novembre 2010, participe aux travaux du conseil d’orientation des retraites et conduit la modernisation du service et des processus du régime.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 45 -->
 
 ### ACTION n° 07 Gestion financière du secteur public local hors fiscalité
 
@@ -989,7 +953,6 @@ Des analyses de réingénierie des processus ont permis d’identifier les marge
 - la modernisation des processus d’encaissement, en favorisant le développement, en liaison avec les collectivités, des moyens modernes de règlement (prélèvements, cartes bancaires ou titres interbancaires de paiement) adaptés à la nature des créances. Un plan de développement des moyens de paiement alternatifs au chèque a ainsi été mis en place, dans le cadre des actions du comité consultatif du secteur financier (CCSF), dont la mise en œuvre est assurée par un réseau national de spécialistes en moyens de paiement. A ce titre, un nouveau service en ligne a été lancé en mai 2010, permettant aux collectivités adhérentes, et qui disposent d’un portail de proposer le paiement des produits locaux par carte bancaire sur internet. Ce service est ouvert à toutes les collectivités, même non dotées d’un portail internet, à compter de mai 2011, grâce à l’ouverture du site www.tipi.gouv.fr ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - l’amélioration de l’efficacité de la chaîne du recouvrement précontentieux et contentieux, en s’appuyant sur des moyens juridiques rénovés (opposition à tiers détenteur, renforcement du droit de communication, autorisation préalable des poursuites), mis en œuvre dans le cadre de procédures concertées avec les ordonnateurs. Depuis 2011, le réseau de la DGFiP dispose, grâce à l’application Delphes, d’indicateurs de recouvrement des produits locaux. Le pilotage du recouvrement dans le réseau est ainsi renforcé grâce à des outils de mesure et de suivi de l’activité d’encaissement des recettes et des actions de recouvrement. Dépenses du secteur public local
 
@@ -1020,7 +983,6 @@ La mission d’expertise et d’appui exercée par la DGFiP auprès des élus lo
 - l’aide à l’élaboration des budgets locaux ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 156 Gestion fiscale et financière de l’État et du secteur public local 47 -->
 
 - les analyses financières rétrospectives et prospectives ;
 
@@ -1047,7 +1009,6 @@ Le programme Copernic fait l’objet d’une sous-action dédiée au sein de l�
 Programme emblématique de la modernisation de l’État, COPERNIC a été initié début 2001. Il a pour objectif de faire évoluer les systèmes d’information fiscaux de l’ex-DGI et de l’ex-DGCP vers un nouveau système unique, décloisonné et partagé, centré sur l’usager, via la mise en place du compte fiscal pour les particuliers comme pour les entreprises. COPERNIC comporte aussi une dimension fondamentale d’amélioration et de modernisation des outils et conditions de travail des agents de l’administration fiscale. Il s’appuie sur l’apport des technologies les plus récentes de l’information et de la communication, et vise aussi, plus généralement, à mettre en place une administration fiscale sans papier, multi-accès et multiservices, qui permet à l’usager de choisir librement et à tout moment, le moyen d’entrer en relation avec l’administration fiscale et d’obtenir un service ou un correspondant. Tout en contribuant à l’amélioration du produit de l’impôt recouvré, COPERNIC permet progressivement à l’administration fiscale de rendre un meilleur service au meilleur coût. En cela, il se situe pleinement dans l’esprit de meilleure gestion qui est au cœur de la LOLF. Sous-action 2 : soutien hors Copernic
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Cette sous-action regroupe :
 
@@ -1066,7 +1027,6 @@ Cette sous-action regroupe :
 2) l’ensemble des dépenses indivises mises en œuvre dans le réseau de la DGFiP sur les titres 3 et 5, qu’il s’agisse de dépenses liées aux locaux, au fonctionnement des services, aux frais de justice ou aux dépenses informatiques. Les possibilités d’affectation directe des dépenses en cause sur une seule action de politique étant, par construction, limitées dans un tel réseau, les dépenses indivises représentent de ce fait une part importante des moyens des titres 3 et 5 du programme. Afin d’assurer toute la lisibilité et la transparence requises, la ventilation de ces dépenses indivises est assurée dans le cadre de l’analyse des coûts des actions.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 49 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1095,7 +1055,6 @@ Précisions méthodologiques
 L’indicateur mesure l’avancée du déploiement des services des impôts des particuliers (SIP). L’objectif est d’en réaliser 30 % chaque année sur la période 2009/2011 et le solde (10 %) en 2012. La prévision 2011 a été actualisée à 95 % de la cible globale (contre 90% initialement prévu). Source des données : DGFiP * : 100% attendu dès 2012
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.2 : Amélioration des services rendus aux collectivités territoriales
 
@@ -1137,7 +1096,6 @@ Précisions méthodologiques
 - Sous indicateur : “Taux de paiement des impôts des particuliers” Cet indicateur exprime le pourcentage de recettes totales recouvrées en année N-1 et N sur les prises en charge brutes en principal effectuées en année N-1 des impôts sur rôle des particuliers (impôt sur le revenu, prélèvements sociaux, taxe d’habitation et taxes foncières). Il prend en compte les impositions initiales, supplémentaires et les impositions suite à contrôle fiscal.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 51 -->
 
 - Sous indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives” Exprimé en taux, il mesure le civisme déclaratif en matière de TVA et de déclarations de résultats des professionnels. Il se calcule selon la formule suivante : [(Part d’usagers professionnels s’acquittant dans le délai légal de leurs obligations déclaratives en matière de TVA) + (Taux de non-retardataires des déclarations de résultat annuel des entreprises)] /2. Le second abaissement de seuil en matière de télédéclaration et de télérèglement de la TVA, programmé à compter du 1er octobre 2011 (cf. infra - sous-indicateur 3.2.1), induira des évolutions importantes au niveau des pratiques des entreprises concernées. Ces évolutions nécessiteront une période d'adaptation qui fera peser durant cette phase transitoire le risque d'une augmentation des dépôts tardifs. Concomitamment, le système d'information des téléprocédures de la DGFiP sera fortement sollicité. De même, les nouveaux délais de dépôt qui seront octroyés à compter des exercices clos au 30/09/11 aux entreprises dont l'exercice comptable ne coïncide pas avec l'exercice civil sont également susceptibles d'occasionner des dépôts tardifs durant la phase transitoire que nécessitera leur pleine appropriation. Dans ce contexte, le caractère ambitieux du niveau des prévisions 2012 et cibles 2013 est souligné.
 
@@ -1172,7 +1130,6 @@ La qualité de service en termes de rapidité de traitement des demandes des usa
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Précisions méthodologiques
 
@@ -1207,7 +1164,6 @@ Précisions méthodologiques
 - Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF) Exprimé en taux, ce sous-indicateur rapporte, pour les impôts des particuliers (IR, TH, TF), le nombre de contrats de prélèvement (mensuel ou à l’échéance) et de télépaiements (hors acomptes provisionnels d’IR), au nombre de contribuables imposés sur l’année N-1. Les objectifs fixés restent ambitieux, surtout pour 2012 et 2013, sachant que le taux de paiement dématérialisé est très élevé pour l’IR et que les marges de progression sur cet impôt sont désormais très faibles. À ce titre, on enregistre au premier trimestre 2011 un léger recul du taux de paiement dématérialisé pour l’IR par rapport à 2010. Le seuil de paiement obligatoire par un moyen dématérialisé est désormais de 30 000 euros au lieu de 50 000 euros. Cette mesure marque une évolution importante mais elle reste symbolique quantitativement et ne concerne, notamment pour les impôts locaux, qu’un nombre très limité de cotes. Source de données : DGFiP
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 53 -->
 
 ### OBJECTIF n° 4 : Assurer la lutte contre la fraude fiscale et le recouvrement offensif des impôts et des amendes
 
@@ -1245,7 +1201,6 @@ Exprimé en taux, cet indicateur comprend, au dénominateur, le nombre total des
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Précisions méthodologiques
 
@@ -1274,7 +1229,6 @@ Les taux d’intervention (indicateur 5.1) permettent de mesurer le rapport entr
 Après un ralentissement en 2009 lié aux impacts de la crise économique (diminution du nombre de factures payées par la DGFiP pour le compte de l’État notamment), l’année 2010 a été marquée par une amélioration sensible (+2,7 %) du taux annuel d’évolution de la productivité globale de la DGFiP (indicateur 5.2). Cette tendance devrait se poursuivre sur la période 2011-2013 à un niveau annuel d’environ 3 %. Ce résultat témoigne de la politique ambitieuse de recherche de gains d’efficacité conduite par la DGFiP depuis plusieurs années. Elle se matérialise dans la démarche déjà largement engagée en matière de dématérialisation tant au profit des usagers particuliers que des professionnels et des collectivités locales, ainsi que dans la mise en œuvre d’une réingénierie des processus.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 55 -->
 
 ### INDICATEUR 5.1 : Taux d’intervention sur les recettes et les dépenses
 
@@ -1311,12 +1265,10 @@ Précisions méthodologiques
 L’indicateur traduit l’évolution annuelle de la productivité de la DGFiP. La productivité est mesurée à partir de 12 ratios élémentaires correspondant aux missions de la DGFiP (exemples : le nombre d’articles d’impôt sur le revenu ou de dossiers professionnels gérés par agent, le nombre d’amendes par agent, le nombre de titres de recettes et de mandats du secteur local par agent...). Cet indicateur, en cours de rénovation, a fait l’objet d’un premier aménagement dans le PAP 2011 afin de fusionner le domaine de la gestion des particuliers, propre à l’ex-DGI, avec celui du recouvrement des impôts d’État, propre à l’ex-DGCP. Le nouveau ratio fait le rapport entre le nombre d’articles IR et les effectifs travaillant dans les SIP et les trésoreries mixtes (sur le métier impôts). Les effectifs pris en compte intègrent non seulement les agents affectés à l’exercice des missions considérées, mais aussi la quote-part des effectifs affectés aux fonctions de soutien et reventilés sur chacune des missions. L’estimation de l’évolution du taux de productivité pour 2010 et 2011 est calculée sur la base d’une hausse d’environ 1 % par an de la charge de travail globale et par une diminution de l’ordre de 2 % par an des effectifs. La réalisation 2010 est définitive. Elle est supérieure à la prévision en raison d’un redémarrage des charges du secteur public local après une baisse sensible en 2009. En 2010, d’une manière générale, l’ensemble des charges prises en compte pour le calcul du taux annuel d’évolution de la productivité ont augmenté de 0,5 % et les effectifs ont diminué de 2 %. Les plus fortes hausses de charges ont été enregistrées sur le secteur public local (gestion des recettes et des dépenses des collectivités locales) traditionnellement dynamique, sur le bloc gestion des professionnels (impact du redémarrage économique) et dans une moindre mesure sur l’activité gestion des amendes. Source des données : DGFiP OBJECTIF n° 6 : Assurer la qualité comptable
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Cet objectif, décliné au niveau local dans l’ensemble du réseau de la DGFiP, concerne aussi bien la comptabilité de l’État que celle du secteur public local. En matière de comptabilité de l’État, l’enjeu est de garantir la régularité, la sincérité et la fidélité des comptes et le respect des procédures comptables, selon les termes fixés par les articles 27 à 31 de la LOLF. A cet égard, l’article 31 de la LOLF confie un rôle central aux comptables publics qui doivent s’assurer de la qualité des comptes, soumis à la certification de la Cour des comptes. Cet objectif concerne, dans sa mise en œuvre, autant les gestionnaires que les comptables. Il convient dès lors, pour ces deux catégories d’acteurs, de renforcer le contrôle interne, en particulier la sécurité et l’efficacité des processus supports de l’information comptable. Ainsi, la DGFiP pilote l’amélioration de la qualité comptable de l’État, grâce à la mise en place d’un dispositif complet de contrôle interne comptable, assorti d’indicateurs appropriés. L'indicateur " Indice de qualité des comptes de l’État " se substitue désormais à l'indicateur parvenu en fin de cycle "Indice des jours-anomalies constatés dans la comptabilité de l'État". Ce nouvel indicateur 6.1 s'appuie sur l’anticipation de la détection, en cours d’exercice, des dysfonctionnements et anomalies grâce à l’organisation de points de contrôle de supervision chez le comptable, et la réactivité des services pour procéder aux adaptations et corrections nécessaires. A cet égard, la diminution du nombre d’anomalies constatées dans le cadre de la réalisation de ces contrôles, répond directement au souci de maîtrise de la qualité comptable : par le pilotage de la mission, qui repose sur les divisions comptables et les cellules de qualité comptable des directions régionales ou départementales et des services de contrôle budgétaire et comptable ministériel, la DGFiP se met en mesure d’anticiper et de favoriser la qualité des comptes. En matière de comptabilité du secteur public local, l’enjeu est de consolider les acquis, notamment en renforçant les procédures de contrôle interne et le partenariat comptable autour d’un diagnostic partagé. L’indice agrégé de suivi qualitatif des comptes locaux (indicateur 6.2) s’inscrit pleinement dans cette logique visant à inscrire la fiabilité comptable au cœur des préoccupations à la fois des ordonnateurs et des comptables dans le but d'établir des états financiers qui répondent à l'objectif d'image fidèle. En effet, grâce à la richesse des informations qu’il contient, cet indice permet de mettre en place des plans d’amélioration de la qualité des comptes locaux. L’axe majeur sur le sujet développé en 2011 a été de structurer le partenariat comptable avec les associations nationales représentatives des diverses catégories d'ordonnateurs locaux. L’indicateur voit son périmètre rénové à compter du PAP 2012 : celui-ci intègre désormais de nouveaux types de collectivités comme les régions ou les offices publics de l’habitat, et permet également de valoriser davantage certaines opérations comptables complexes. La base de départ de cet indice rénové est assise sur la qualité des comptes 2010. Le premier résultat (2012) s'appuiera quant à lui sur l'examen de la qualité des comptes 2011.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 57 -->
 
 ### INDICATEUR 6.1 : Indice de qualité des comptes de l’Etat
 
@@ -1353,7 +1305,6 @@ La mise en place d’actions concrètes, telles que le contrôle hiérarchisé d
 La déclinaison de l’indicateur de délai de paiement des dépenses publiques au niveau des dépenses relevant de l’État (sous-indicateur 7.1.1 “ Taux de visa à 15 jours par les comptables des dépenses de l’État (sous Chorus) ”) s’attache à la partie du délai global de paiement imputable au seul comptable (depuis la réception des pièces justificatives de la dépense par le comptable jusqu’à la validation de la demande de paiement par ce dernier). Elle mesure la proportion des demandes de paiement visées par le comptable dans le délai de 15 jours.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Le sous-indicateur “ Délai de paiement par les comptables des dépenses du secteur local (collectivités sous l’application HÉLIOS) " (7.1.2) mesure le délai moyen de paiement par les comptables des dépenses du secteur public local. La première mesure de l’indicateur, réalisée fin 2008, reposait sur un périmètre limité (60 % des budgets locaux étaient passés sous HÉLIOS à cette date) et ne prenait pas en compte la plupart des organismes de taille importante, pour leur part réputés pour avoir des délais de paiement généralement plus longs. Depuis novembre 2010, la totalité des budgets locaux gérés par la DGFiP le sont sous l’application HÉLIOS, renforçant ainsi la fiabilité et l'exhaustivité de l'indicateur.
 
@@ -1381,7 +1332,6 @@ La conduite d’une action résolue en matière de dématérialisation s’appui
 La DGFIP a souhaité mieux faire connaître en 2011 son activité de recouvrement des produits locaux en déclinant l’indicateur 8.2 “ Taux brut de recouvrement des recettes des collectivités locales - hors fiscalité et dotations ”. Cet indicateur qui mesure le pourcentage de recettes effectivement perçues par les comptables publics sur les produits pris en charge l’année précédente présente en effet l’avantage de refléter et valoriser de par sa progression plusieurs démarches vertueuses : en effet, si l’efficacité attendue des services de la DGFiP est directement mesurée par cet indicateur, ce dernier traduit également la qualité du partenariat avec l’ordonnateur fournisseur d’information et véritable directeur des poursuites. C’est aussi la raison pour laquelle la mise en exergue de cet indicateur s’accompagne d’une démarche de réingénierie des procédures conduite en partenariat avec les ordonnateurs.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 59 -->
 
 ### INDICATEUR 8.1 : Dématérialisation dans le secteur public local
 
@@ -1416,7 +1366,6 @@ Le principal dysfonctionnement qui peut affecter la chaîne de traitement des pe
 L'indicateur 9.1 prend en compte, depuis sa modification intervenue en 2009, un périmètre plus large de la chaîne pensions en intégrant, en sus des délais de traitement des dossiers reçus par le seul service des retraites de l’État, le temps de mise en paiement par les centres de gestion des retraites (CGR). Intitulé “ Pourcentage de dossiers de départs en retraite urgents traités dans un délai de deux mois ”, l’indicateur, commun au service des retraites de l’État et aux CGR, inclut donc les délais de mise en paiement. Le champ des dossiers concernés est celui des dossiers réellement urgents, c'est-à-dire ceux arrivés dans le mois précédant la date d'effet de la pension. Enfin, la durée de référence est de deux mois, compte tenu de l'allongement de la période prise en compte pour le calcul, en cohérence avec un objectif similaire du régime général.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 9.1 : Pourcentage de dossiers de départs en retraite urgents traités dans un délai de deux mois
 
@@ -1435,7 +1384,6 @@ L'indicateur porte sur les dossiers qui doivent être traités dans un délai ne
 L’État met en place une véritable politique immobilière, pilotée par France Domaine, service de la DGFiP, afin de disposer d’un patrimoine adapté à ses missions, créer les conditions pour offrir un cadre de travail de qualité pour ses fonctionnaires et en réduire le coût pour le bénéfice de tous les contribuables. Le ministre du budget, des comptes publics et de la réforme de l’État assume les responsabilités de propriétaire pour tous les immeubles appartenant à l’État. Cette mission consiste non seulement à optimiser le parc immobilier, mais également à garantir la bonne gestion du patrimoine de l’État. La généralisation des loyers budgétaires ainsi que la signature de conventions d’utilisation (définissant le loyer, la durée, les obligations des parties, les engagements d’amélioration de la performance immobilière...) répondent à ce dernier objectif. Le sous-indicateur 10.1.1 “ Taux de proposition à la signature des conventions d’utilisation de l’État ” permet d’apprécier, en cohérence avec l’indicateur RGPP qui fixe un objectif de 60 000 conventions à fin 2013, la montée en charge d’ici 2013 de l’établissement de ces conventions qui sont le principal élément de la nouvelle relation entre le bailleur et les administrations occupantes. France Domaine exerce une fonction d’expert du marché immobilier et de gestionnaire des biens publics et privés de l’État. Le sous-indicateur 10.1.2 “ Taux annuel d’augmentation du nombre d’immeubles contrôlés par l’État (dans Chorus) évalués sur place ” reflète l’augmentation annuelle du nombre d’immeubles gérés par France Domaine faisant l’objet d’une évaluation sur place, facteur important de l’amélioration de la connaissance du parc immobilier et de la qualité des comptes de l’État. Les évaluations réalisées par France Domaine, au bénéfice de l’État, des collectivités territoriales ou d’autres services qui doivent nécessairement le consulter avant de réaliser leurs opérations immobilières, sont un gage de transparence et participent aux efforts de bonne utilisation des deniers publics. Ces évaluations qui s’inscrivent pleinement dans la nouvelle offre de service de la DGFiP aux collectivités locales (qu’elles concernent pour un volume représentant près de 60 % des quelque 200 000 demandes d’évaluation reçues par France Domaine en moyenne sur les trois dernières années) n’entraînent tous leurs effets juridiques que lorsqu’elles sont rendues dans le délai d’un mois. La DGFiP mesure sa performance par le niveau de respect de ce délai que traduit le sous-indicateur 10.1.3 “ Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluations réglementaires ”.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 61 -->
 
 ### INDICATEUR 10.1 : Taux annuel d’évolution de la mise en oeuvre de la politique immobilière
 
@@ -1458,7 +1406,6 @@ Précisions méthodologiques
 - Taux de respect du délai d’un mois pour la réponse aux demandes d’évaluations réglementaires Ce sous-indicateur adopte pour périmètre les dossiers réglementaires hors délais négociés ou non contraints. Exprimé en taux, il rapporte le nombre de dossiers réglementaires traités au cours de l’année N en 1 mois au nombre total de dossiers réglementaires traités au cours de cette même année N. Source des données : DGFiP * : 3 232 conventions ont été proposées à la signature en 2010, soit plus de 5 % du nombre total de conventions à proposer à la signature avant la fin 2013
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1515,7 +1462,6 @@ AE = CP
 [^35]: 35 702 157
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 <!-- tableau id=p063-t137 pages=63 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1581,7 +1527,6 @@ Les autres départs définitifs comportent, les radiations, les décès, les dé
 [^6]: 6 666
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les 2 638 autres départs sont relatifs aux départs en détachement d’agents du ministère, aux départs effectués dans le cadre d’une mobilité interne au ministère impliquant un changement de programme, aux départs en congé de longue durée (CLD), en congé formation, en congé parental et enfin en disponibilité.
 
@@ -1640,7 +1585,6 @@ La ligne « Autres » correspond aux effectifs des départements comptables mini
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 65 -->
 
 Le programme comprend 116 251 ETPT :
 
@@ -1690,7 +1634,6 @@ Unités de mesures Les unités de gestionnaires sont exprimées en ETP : l'équi
 - Effectifs consacrés au pilotage des ressources humaines : élaboration du budget des RH et des plafonds de masse salariale et d'emplois, mise en œuvre des outils de suivi, conduite des réformes statutaires, pilotage des processus de gestion, analyse des besoins et prévision des évolutions quantitatives et qualitatives, détermination des emplois-type, anticipation des recrutements et des formations, conseil individuel des agents, élaboration des parcours professionnels.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Périmètre retenu pour les effectifs gérés Le périmètre retenu intègre :
 
@@ -1745,7 +1688,6 @@ Périmètre retenu pour les effectifs gérés Le périmètre retenu intègre :
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
 
 Les coûts moyens d’entrées et de sorties en année pleine sont estimés comme suit. Ces coûts s’entendent hors contribution employeur au compte d’affectation spéciale « Pensions » et hors prestations sociales.
 
@@ -1783,7 +1725,6 @@ Une enveloppe de 55,74 M€ a été prévue pour le programme au titre des mesur
 Un glissement vieillesse technicité (GVT) négatif de 30,37 M€ est prévu au titre de l’économie naturelle due à l’écart de rémunération entre les effectifs sortants et entrants, soit une diminution de 0,61 % de la masse salariale 2011. Seule la population remplacée a été valorisée. Les personnels du programme connaissent une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif des agents présents a été provisionnée pour 65,46 M€ représentant 1,31 % de progression de masse salariale. Le GVT solde du programme s’établit donc à 35,09 M€.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p068-t150 pages=68 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1832,7 +1773,6 @@ Ces crédits de titre 2 sont estimés à 35,7 M€. Ce montant correspond notamm
 L’action sociale ministérielle (aide aux familles, logement, restauration, secours…) est portée par le secrétariat général des ministères économique et financier ; les principaux dispositifs, montants et bénéficiaires sont présentés dans la JPE du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
 
 ### GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -1863,7 +1803,6 @@ La réalisation du nouveau service d’évaluation des biens immobiliers dénomm
 Les téléprocédures rénovées de déclaration et paiement de la TVA (projet EFI-TVA) ont été généralisées mi-2010. Cette rénovation sera poursuivie par la mise en production du projet EDI-TVA, en septembre 2011.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### La modernisation des outils à destination des agents
 
@@ -1898,7 +1837,6 @@ Comme suite aux recommandations des audits de modernisation relatifs aux ressour
 Ainsi, le projet SIRHIUS vise à la création d'un système d'information des ressources humaines (SIRH) unique pour l’ensemble des directions des ministères financiers et du ministère des affaires étrangères et européennes.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
 Cette application est construite sur la base du progiciel HR Access en version 7 pour permettre son raccordement ultérieur à l’Opérateur national de paye (ONP). En effet, le projet SIRHIUS s'inscrit dans la perspective de la modernisation de la paye engagée par l’ONP.
 
@@ -1924,7 +1862,6 @@ Le ratio moyen d'efficience bureautique pour la DGFiP rapporte la somme de dépe
 - les salles de formation des écoles et des services déconcentrés, équipées en permanence de micro-ordinateurs fixes. Ce ratio postes/agents est resté stable à 1,29 entre 2009 et 2010. L’évolution prévisible de ce ratio pour les années 2011 et 2012, est similaire : il devrait se maintenir du fait de la diminution parallèle des effectifs et du parc micro-informatique.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p072-t173 pages=72 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1966,7 +1903,6 @@ Le ratio moyen d'efficience bureautique pour la DGFiP rapporte la somme de dépe
 73 %), qui seront majoritairement liquidées au cours de l’année 2011 (164,2 M€ soit 78 %). La partie résiduelle sera soldée sur les années 2012 (29,9 M€ soit 14 %) et 2013 (16,4 M€ soit 8 %) ; il s’agit notamment de bons de commandes non soldés et des parties fermes sur marchés annuels ou pluriannuels ou encore des minimums des marchés ;
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 73 -->
 
 - des opérations immobilières pour 158,8 M€ : les engagements non couverts par des paiements au 31 décembre
 
@@ -1975,7 +1911,6 @@ Le ratio moyen d'efficience bureautique pour la DGFiP rapporte la somme de dépe
 - des dépenses de fonctionnement courant appelant des engagements pluriannuels (marchés à prix forfaitaire à tranche ferme) et des factures reçues après la date de clôture des transmissions des dossiers au service facturier ou comptable ayant fait l’objet d’un engagement juridique. Le solde prévisionnel des engagements non couverts par des paiements au 31 décembre 2012 est évalué à 504 M€. Cette prévision porte tant sur les crédits de fonctionnement que d’investissement, engagés en centrale comme dans les services déconcentrés. Elle correspond notamment à des engagements pour des dépenses informatiques pour 169 M€, aux engagements pris en matière de dépenses immobilières pour 167 M€, à des engagements pour le projet Copernic à hauteur de 10 M€ ainsi que pour la couverture des baux à durée ferme et des dépenses de fonctionnement courant. Le solde prévisionnel des engagements non couverts par des crédits de paiement tend à augmenter. Cette situation résulte du renouvellement en 2012 de baux à durée ferme.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2028,7 +1963,6 @@ Dans un contexte de poursuite de maîtrise des effectifs de la DGFiP, la contrib
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 75 -->
 
 Les crédits de titre 3 affectés à l’action n°01 « Fiscalité des grandes entreprises » correspondent à la totalité des dépenses de fonctionnement de la direction des grandes entreprises (DGE) et de la direction des vérifications nationales et internationales (DVNI). Il s’agit notamment de loyers et charges locatives (4,9 M€), de dépenses informatiques (0,2 M€) et de frais d’affranchissement (0,1 M€). Les autres dépenses de fonctionnement de ces directions (4,3 M€) concernent des charges courantes telles que les frais de déplacement, les dépenses courantes liées aux locaux, les frais de justice, les frais de documentation ainsi que divers achats de matériels et de services.
 
@@ -2072,7 +2006,6 @@ Le coût direct de gestion d’un dossier par la DGE est le rapport entre les co
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les emplois affectés à l’action n° 02 « Fiscalité des PME » correspondent :
 
@@ -2108,7 +2041,6 @@ Globalement, par rapport au PAP 2011, cette action devrait enregistrer une baiss
 Les crédits de titre 3 affectés à l’action n° 02 « Fiscalité des PME » correspondent à la totalité des dépenses de fonctionnement de la direction nationale des enquêtes fiscales (DNEF) et de l’ensemble des directions interrégionales de contrôle fiscal (DIRCOFI), soit 21,8 millions d’euros en AE et en CP. Il s’agit notamment des loyers et charges locatives (7,7 M€), des frais d’affranchissement (0,5 M€) et des dépenses informatiques (0,4 M€). Les autres dépenses de fonctionnement de ces directions (13,2 M€) concernent des charges courantes (frais de déplacement, dépenses liées aux locaux, frais de justice, frais de documentation et divers achats de matériels et de services).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 77 -->
 
 S’y ajoutent :
 
@@ -2147,7 +2079,6 @@ Les crédits susceptibles d’être rattachés sur cette action par voie de fond
 DGFiP : attribution de produits n° 07-2-2-277, pour un montant estimé de 1,11 million d’euros. Ces versements, à caractère pluriannuel, proviennent de particuliers ou d'organismes privés ou publics et rémunèrent diverses prestations énumérées par le décret n° 2000-817 du 28 août 2000 : la vente ou la cession de droits de reproduction ou de diffusion de publications, de documents et de recueils élaborés par la DGFiP, la mise à disposition d'informations statistiques, la mise à disposition de tiers autorisés à en avoir communication de données individuelles issues de traitements automatisés gérés par la DGFiP, la reproduction par photocopie de documents administratifs, l'usage d'un service télématique pour la mise à disposition de renseignements, la commande d'imprimés fiscaux et l'utilisation d'un logiciel de calcul de l'impôt, la mise à disposition de tiers autorisés à en avoir communication d'informations issues de l'exploitation de la base de données foncières ;
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - de la participation de la Commission européenne aux frais de fonctionnement liés au programme Fiscalis (fonds de concours n° 07-1-1-951) pour un montant estimé à 0,13 million d’euros.
 
@@ -2199,7 +2130,6 @@ BIC/IS : bénéfices industriels et commerciaux/impôt sur les sociétés BNC : 
 Le coût direct de gestion d’un dossier d’une PME établit le rapport entre les coûts directs des services de la DGFiP exerçant des activités d’assiette, de contentieux et de recouvrement sur les impôts des usagers professionnels (hors usagers de la DGE) et le nombre d’entreprises imposables. Les coûts directs correspondent aux dépenses de personnel (hors contribution au CAS pensions), aux dépenses de fonctionnement et aux dépenses d’équipement.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->
 
 La généralisation des loyers budgétaires en 2010 a entraîné une hausse sensible du coût apparent des structures de la DGFiP. Malgré cela, le coût direct de gestion d’un dossier d’une PME  a diminué de 5 % par rapport à 2009, en raison d’une hausse soutenue de l’activité conjuguée à une baisse sensible des effectifs. ACTION n° 03 : Fiscalité des particuliers et fiscalité directe locale
 
@@ -2252,7 +2182,6 @@ Cette action devrait enregistrer une baisse significative de ses effectifs grâc
 - TéléIR (moins de réception, de tâches de tri, de saisie…) et la relance amiable dans le cadre de la déclaration pré- remplie (automatisation des relances et traitement accéléré des dossiers d’origine relance amiable), - progression du paiement dématérialisé de l’impôt (prélèvement, paiement par Internet ou TIP) qui décharge des tâches d’encaissement et réduit l’activité d’accueil des usagers,
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - développement des démarches en ligne, notamment en matière de paiement de l’impôt (modification d’échéances, suspension…).
 
@@ -2296,7 +2225,6 @@ Les crédits de titre 3 affectés à l’action « Fiscalité des particuliers e
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 81 -->
 
 Les autres dépenses de fonctionnement concourant à cette action sont des dépenses indivises inscrites au sein de l’action n° 09 « Soutien ». Elles feront l’objet d’une ventilation analytique dans le cadre de la comptabilité d’analyse des coûts.
 
@@ -2346,7 +2274,6 @@ Les crédits d’investissement affectés à cette action correspondent à des d
 Le coût direct de gestion d’un foyer fiscal représente le rapport entre les coûts directs des services de la DGFiP exerçant des activités d’assiette, de contentieux et de recouvrement sur les impôts des usagers particuliers, et le nombre de foyers fiscaux. Les coûts directs correspondent aux dépenses de personnel (hors contribution au CAS pensions), aux dépenses de fonctionnement et aux dépenses d’équipement. La généralisation des loyers budgétaires en 2010 a entraîné une hausse sensible du coût apparent des structures de la DGFiP. Malgré cela, le coût direct de gestion d’un foyer fiscal est stable par rapport à 2010, les services concernés ayant absorbé une hausse d’activité concomitamment à une baisse très sensible des effectifs.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p082-t177 pages=82 -->
 - **Titre** : ACTION n° 05 : Gestion financière de l’État hors fiscalité
@@ -2409,7 +2336,6 @@ A périmètre identique au PAP 2011, les effectifs sont relativement stables (+2
 L’action n° 05 mobilise 8 % des crédits du titre 2 du programme compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2463,7 +2389,6 @@ Les crédits susceptibles d'être rattachés sur cette action par voie de fonds 
 Les crédits d’investissement affectés à cette action correspondent à des dépenses informatiques directement rattachables à cette action. Ils seront consacrés notamment aux achats de matériels.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2518,7 +2443,6 @@ Le coût direct du contrôle et du paiement d’une dépense de l’Etat après 
 [^3]: 3 La valorisation prend désormais en compte, outre les biens évalués à leur valeur de marché, les biens sans valeur de marché (tels les établissements pénitentiaires) qui sont évalués à leur coût de remplacement. Ces données sont cohérentes avec celles figurant dans le compte général de l’Etat.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 85 -->
 
 <!-- tableau id=p085-t164 pages=85 -->
 - **Titre** : ACTION n° 06 : Gestion des pensions
@@ -2576,7 +2500,6 @@ Les dépenses de fonctionnement qui font l’objet d’une affectation directe s
 L’application Neptune assure la gestion et le paiement des pensions de l’État et émoluments assimilés, le projet financé sur ces crédits consiste à adapter l’application aux processus amont de liquidation des retraites.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p086-t156 pages=86 -->
 - **Titre** : Le total des crédits de fonctionnement de cette action s’élève à :
@@ -2622,7 +2545,6 @@ Par ailleurs, la DGFiP, et plus spécifiquement le SRE, est en charge de la réf
 Les actions 2012 concernent la maîtrise d’ouvrage du projet Neptune au sein du SRE (marché accord cadre AMOA), l'évolution du portail agent, l’assistance au déploiement des centres de service retraite, l’accompagnement des ministères (formation/assistance au déploiement/aide à la reprise) et le pilotage transverse pour instruire et appliquer les décisions du Comité de Coordination Stratégique. Les autres dépenses de fonctionnement contribuant à cette action sont des dépenses indivises, inscrites au sein de l’action « Soutien ». Elles font l’objet d’une ventilation analytique dans le cadre de la comptabilité d’analyse des coûts.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 87 -->
 
 <!-- tableau id=p087-t230 pages=87 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2666,7 +2588,6 @@ Les flux d’activité caractéristiques de l’action n° 06 « Gestion des pen
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p088-t160 pages=88 -->
 - **Titre** : EFFECTIFS
@@ -2711,7 +2632,6 @@ L’action n° 07 mobilise 20,4 % du total des crédits du titre 2 du programme,
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 89 -->
 
 Les dépenses qui font l’objet d’une affectation directe sur cette action concernent :
 
@@ -2751,7 +2671,6 @@ Des crédits susceptibles d'être rattachés sur cette action par voie de fonds 
 - des produits de la rémunération pour services rendus au titre de la mise en place d'une procédure spécifique de débit d'office pour le recouvrement des prêts accordés aux collectivités et établissements publics locaux par des organismes bancaires, d'une part, et de la diffusion d'informations par voie télématique et serveur vocal auprès d'usagers extérieurs à l'administration, d’autre part (attribution de produits n° 07-2-2-383, pour un montant estimé de 0,9 M€).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p090-t154 pages=90 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2803,7 +2722,6 @@ Le coût moyen du contrôle et du paiement d’une dépense du secteur public lo
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 91 -->
 
 L’action n° 08 « Gestion des fonds déposés » est articulée autour de deux missions :
 
@@ -2850,7 +2768,6 @@ Les dépenses de fonctionnement qui font l'objet d'une affectation directe sur c
 Les autres dépenses de fonctionnement contribuant à cette action sont des dépenses indivises, inscrites au sein de l'action n° 09 « Soutien ». Ces dépenses indivises font l'objet d'une ventilation analytique dans le cadre de la comptabilité d'analyse des coûts.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### COÛTS SYNTHÉTIQUES
 
@@ -2895,7 +2812,6 @@ L’augmentation du nombre de comptes DFT entre 2009 et 2010 provient, quant à 
 La diminution régulière des effectifs de la sous-action « soutien Copernic » résulte du transfert croissant des effectifs consécutif à la livraison de nouvelles applications et services vers les bureaux informatiques chargés de la maintenance et de l’évolution de ces applications. La sous-action « soutien autre que Copernic » devrait diminuer d’environ 300 ETPT  grâce à des réformes de procédure réalisées dans le domaine des fonctions de soutien (simplifications, nouvelle organisation, rationalisation des tâches…). L’action n° 09 mobilise 14,5 % des crédits du titre 2 du programme, compte tenu du volume global des ETPT prévus pour cette action et de leur structure par catégorie.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 93 -->
 
 ### Sous-action 1 : Soutien Copernic
 
@@ -2942,7 +2858,6 @@ Les crédits de fonctionnement de la sous-action « Soutien autre que Copernic �
 Les dépenses de fonctionnement non affectées directement sur les actions 1 à 8 relèvent de la notion de “ dépenses indivises ”, c’est-à-dire de dépenses partagées entre plusieurs actions, sans qu’il soit possible d’effectuer une affectation directe à une action de politique publique. Cette particularité, propre aux réseaux de services polyvalents, explique le poids important des dépenses figurant dans l’action « Soutien ». La ventilation de ces dépenses indivises entre les différentes actions de politique est effectuée in fine, dans le cadre de la comptabilité d'analyse des coûts, selon une logique analytique reposant sur des clés différenciées en fonction de la typologie des dépenses concernées.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Globalement, les dépenses indivises s'articulent autour de cinq grands thèmes, dont la consommation prévisionnelle en crédits de paiement est présentée infra : 1) Les loyers budgétaires
 
@@ -2993,7 +2908,6 @@ Ces frais correspondent aux loyers et charges connexes (hors loyers budgétaires
 - les dépenses liées au réseau pour 8,1 % soit 12,67 M€ ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 95 -->
 
 - les dépenses liées à l’éditique, l’acquisition de données et aux centres d’encaissement pour 7 % du total soit 10,95 M€ ;
 
@@ -3038,7 +2952,6 @@ Outre les dépenses d'action sociale, ce poste comprend les autres charges exter
 Les crédits susceptibles d'être rattachés sur cette action par voie de fonds de concours ou d'attributions de produits sont évalués à 0,95 million d'euros. Ils proviennent essentiellement des recettes des produits de cessions de biens mobiliers bénéficiant à la DGFiP (attribution de produit n° 07-2-2-705).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p096-t167 pages=96 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3074,7 +2987,6 @@ Le parc immobilier de la DGFIP au 31/12/10 est composé de 4579 bâtiments dont 
 La moitié des immeubles occupée par les services de la DGFiP a été construite avant 1980. Parmi eux, les immeubles construits dans les années soixante-dix portent notamment la problématique de retrait des matériaux amiantés qui est une priorité pour la DGFIP. En outre, les composants de ces mêmes immeubles sont arrivés au terme de leur période d’amortissement (30 ans au plus – normes Socotec) et nécessitent des travaux de réhabilitation (production de chaleur, isolation thermique, composants électriques…) qui, en améliorant les qualités thermiques et environnementales des bâtiments génèrent des économies sur les coûts de fonctionnement.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 97 -->
 
 3 / La réduction des coûts de fonctionnement :
 
@@ -3116,7 +3028,6 @@ d’une quote-part des produits de cession à hauteur de 65 %. La DGFIP compte p
 La DGFiP procèdera, en 2012, au paiement d’une subvention à l’Association pour l’aide au handicap au sein du ministère des finances (APAH) pour un montant évalué à 86 000 €. De plus, dès lors que la DGFiP participe à l’activité d’organisations internationales telles que l’OCDE (Organisation de coopération et de développement économiques), elle assure la contribution représentative des dépenses de fonctionnement de cet organisme pour un montant estimé à 35 000 € en 2012. En effet, la DGFIP est pleinement associée aux travaux du Comité des affaires fiscales de l’OCDE, qui a notamment pour objectif d’améliorer la conception et le fonctionnement des systèmes fiscaux et de réduire les obstacles fiscaux aux échanges et aux investissements internationaux. Plus particulièrement, elle contribue aux travaux de mise à jour régulière du modèle de convention fiscale sur le revenu et la fortune, d’adaptation des principes applicables en matière de prix de transfert (poursuite des travaux sur les biens incorporels) et de lutter contre la fraude et l’évasion fiscales (amélioration de la coopération entre administrations fiscales…). De surcroît, le Forum sur les pratiques fiscales dommageables, présidé par la France, a lancé un nouvel examen des régimes fiscaux préférentiels des Etats membres et entend étendre ses travaux à certains non membres. Enfin, les principes directeurs pour l’application de la TVA récemment adoptés seront complétés sur les aspects relatifs à la neutralité pour viser les services internationaux et les biens incorporels reçus par les multinationales (poursuite des discussions sur le lieu de la taxation dans l’hypothèse d’une fourniture d’un bien incorporel ou d’un service à destination de plusieurs entités situées dans différents Etats).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 99 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3215,7 +3126,6 @@ STRATEGIE ECONOMIQUE ET FISCALE
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p100-t126 pages=100 -->
 |  |  |
@@ -3255,7 +3165,6 @@ Les crédits de la sous-action n°09-02 « Soutien, autre que Copernic » sont d
 - les crédits prévisionnels de l’école nationale des finances publiques (ENFiP) sont affectés sur les différentes actions correspondant aux métiers de chaque filière, au prorata des effectifs.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2012 Gestion fiscale et financière de l’État et du secteur public local ANALYSE DES COÛTS Programme n° 156 101 -->
 
 2/ Le déversement des crédits de hors titre 2 sur les actions de politique publique s’effectue de la manière suivante :
 
@@ -3296,7 +3205,6 @@ Le fonctionnement de la direction de la législation fiscale, qui participe au p
 - crédits prévisionnels alloués au titre des dépenses de fonctionnement, gérées par le programme 156.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Gestion fiscale et financière de l’État et du secteur public local Programme n° 156 ANALYSE DES COÛTS PLF 2012 -->
 
 ### Interactions avec le programme « Entretien des bâtiments de l’État »
 
@@ -3335,7 +3243,6 @@ La projection pour 2011 tient notamment compte d’une prévision de hausse des 
 # PROGRAMME 221
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État Programme n° 221 105 -->
 
 ### PROGRAMME 221
 
@@ -3355,7 +3262,6 @@ La projection pour 2011 tient notamment compte d’une prévision de hausse des 
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3374,7 +3280,6 @@ Par ailleurs, l’État poursuit la modernisation et la mutualisation du systèm
 L’État poursuit aussi sa politique exigeante en termes de gestion immobilière. Il s’agit pour lui d’être exemplaire dans son train de vie afin de pouvoir disposer des ressources nécessaires au financement des politiques publiques. Cet objectif de maîtrise et de réduction de la dépense publique va de pair avec l’objectif d’amélioration de la qualité de service. Il s’agit d’une part de simplifier les démarches administratives identifiées par les usagers comme prioritaires et d’autre part, de garantir la qualité de l’accueil (réponse au téléphone, délais d’attente). En outre, un travail de revue des processus est engagé pour réduire les délais d’attente dans les administrations traitant de nombreuses demandes d’usagers (préfectures, trésoreries). Il s’agit également de publier régulièrement sous la forme d’un baromètre une mesure de la qualité des services publics. Enfin, la valorisation du travail des fonctionnaires constitue un enjeu majeur. L’engagement de restituer aux agents la moitié des économies générées par le non-remplacement d’un départ à la retraite sur deux est maintenu et l’effort de modernisation de la fonction publique poursuivi à chacune des étapes de la vie administrative : mieux recruter et mieux former les agents des trois fonctions publiques, améliorer la mobilité des agents. Si les réformes sont nécessaires, il n’en demeure pas moins que leur mise en œuvre exige un effort important de la part de chaque agent. Leur implication et leur dévouement en faveur d’un service public de qualité sont des facteurs clés de succès des réformes.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État PROJET ANNUEL DE PERFORMANCES Programme n° 221 107 -->
 
 <!-- tableau id=p107-t150 pages=107 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -3399,7 +3304,6 @@ L’État poursuit aussi sa politique exigeante en termes de gestion immobilièr
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3434,7 +3338,6 @@ L’État poursuit aussi sa politique exigeante en termes de gestion immobilièr
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 221 Stratégie des finances publiques et modernisation de l’État 109 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3467,7 +3370,6 @@ L’État poursuit aussi sa politique exigeante en termes de gestion immobilièr
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p110-t237 pages=110 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3488,7 +3390,6 @@ L’État poursuit aussi sa politique exigeante en termes de gestion immobilièr
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 111 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3521,7 +3422,6 @@ Action n° 07 (5,05 %)
 Action n° 08 (4,27 %)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3550,7 +3450,6 @@ Le programme est structuré en six actions, inchangées depuis la LFI 2009 :
 - action n° 08 « Régulation des jeux en ligne », mise en œuvre par l’Autorité de régulation des jeux en ligne (ARJEL).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 113 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -3567,7 +3466,6 @@ ACTION n° 07 : Politique de la fonction publique et modernisation de la gestion
 ACTION n° 08 : Régulation des jeux en ligne
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -3578,14 +3476,12 @@ ACTION n° 08 : Régulation des jeux en ligne
 La politique des finances publiques vise à assurer le financement soutenable des politiques publiques dans le cadre de la politique économique du Gouvernement et veille à l’amélioration de l’efficacité des dépenses publiques. Cette action est mise en œuvre par la direction du budget. La direction du budget propose au ministre une stratégie relative à la politique budgétaire et à l’évolution des finances publiques pour l’ensemble des administrations publiques. Elle prépare le budget de l’État dans les projets de lois de finances et met en œuvre les lois de finances. Elle contribue également à la préparation du projet de loi de financement de la sécurité sociale en liaison avec la direction de la sécurité sociale (DSS). La formulation de la stratégie des finances publiques trouve son expression lors du débat d’orientation des finances publiques, lors des débats sur le projet de loi de programmation des finances publiques, sur le projet de loi de finances et sur le projet de loi de financement de la sécurité sociale ainsi que dans le programme de stabilité, préparé en liaison avec la direction générale du Trésor et déposé chaque année auprès de la Commission européenne par le Gouvernement. La déclinaison opérationnelle de la stratégie financière des administrations publiques intervient dans le projet de loi de finances et le projet de loi de financement de la sécurité sociale de l’année. La procédure de préparation du budget de l’État est organisée par la direction du budget de façon à respecter les délais constitutionnels. Pour nourrir les objectifs stratégiques, il est nécessaire de pouvoir effectuer des choix sectoriels, et donc des redéploiements au profit des priorités gouvernementales, à partir des dotations budgétaires existantes. Les marges de manœuvre doivent alors être dégagées par un examen critique des dépenses de l’État, en recherchant le meilleur rapport coût/efficacité des actions engagées au regard des objectifs poursuivis. La direction du budget est amenée à proposer au Gouvernement des pistes d’amélioration, en amont des décisions. En outre, pour faciliter la définition et la mise en œuvre de la stratégie financière des administrations publiques, la direction du budget est amenée à proposer des améliorations de la gouvernance globale des finances publiques en s’inspirant notamment d’exemples étrangers. Le passage d’une culture de moyens à une culture de résultat qu’appelle la mise en œuvre de la LOLF repose sur l’instauration, au cœur de la procédure budgétaire, d’un dialogue avec les ministères sur la performance des politiques publiques, centré sur les objectifs de ces politiques, les résultats obtenus et l’efficience des actions menées. Dans ce cadre, la direction du budget pilote la discussion des projets annuels de performances et des rapports annuels de performances (discussion avec les ministères sur les stratégies, les objectifs et les indicateurs retenus, sur les valeurs cibles proposées, analyse des résultats obtenus, amélioration de la qualité méthodologique des indicateurs). En améliorant la lisibilité et le contenu des documents budgétaires, la direction du budget donne également au Parlement et aux citoyens les moyens de mieux contrôler la dépense publique et son efficacité et de mieux suivre la performance des administrations. Au-delà, la direction du budget développe et pilote des outils d'information novateurs comme le site « www.performance-publique.budget.gouv.fr », et, pour le grand public, le tableau de bord des finances publiques ou le nouveau calendrier de la procédure budgétaire. Cette démarche permet d’améliorer la connaissance des citoyens sur les grands enjeux des finances publiques, de faciliter la prise de conscience sur les grands défis à relever et de garantir l'accès à l'information de référence de la communauté financière de l'État. A l’issue du vote du budget, la direction du budget est chargée d’informer le Gouvernement sur les conditions d’exécution du budget voté et également de lui proposer les mesures permettant d’assurer un pilotage conforme aux objectifs stratégiques adoptés en loi de finances. Le suivi de l’exécution budgétaire et la prévision d’exécution à la fin de l’année constituent des éléments « cœur de métier » de la fonction budgétaire. Dans cette mission, elle s’appuie sur le réseau du contrôle financier, dont les missions ont été recentrées sur le contrôle des risques, adossé au contrôle interne des ministères, et l’analyse du caractère soutenable de la dépense. Pouvoir en permanence rendre compte au Gouvernement de la situation budgétaire et proposer les mesures appropriées pour maîtriser la trajectoire des finances publiques nécessite une implication forte dans tous les champs d’activité de l’État. Celle-ci se manifeste en particulier par la participation à des travaux interministériels, éventuellement de nature législative ou réglementaire, ainsi que par l’exercice de la tutelle sur certains établissements et entreprises publics. Au-delà du suivi permanent de l’action des différents ministères, la direction du budget développe également une fonction d’analyse stratégique des différentes politiques publiques, qui se traduit par des propositions de réformes structurelles. La direction du Budget a ainsi accompagné le processus de révision générale des politiques publiques (RGPP) dès l’origine de la démarche, mi-2007, en qualité de membre de l’équipe d’appui, chargée de la mise en place du cadre méthodologique et du suivi des chantiers. Sur le fond, elle a notamment contribué aux travaux par ses analyses, sa capacité de chiffrage et d’expertise ainsi que ses propositions de réforme. Elle assure désormais le suivi du volet budgétaire de la mise en œuvre des réformes et son articulation avec le budget pluriannuel. Par ailleurs, depuis 2008, une mission – la mission gestion financière de l’État – est entièrement dédiée à l’animation de la modernisation de la gestion publique. Le cœur de son activité est l’élaboration de référentiels interministériels en matière de processus, d’organisations et de métiers financiers, et l’accompagnement des ministères dans la mise en œuvre des principes structurants de ces référentiels afin d’optimiser la chaîne de la dépense et professionnaliser les acteurs de la fonction financière de l’État. Sur ce dernier point, un Campus de la gestion publique, regroupant notamment des sessions et ateliers techniques, une offre de formation « gestion financière » et un centre de ressources documentaires dématérialisé, a été mis en place dès 2009 afin de faciliter une meilleure capitalisation des connaissances. ACTION n° 04 Modernisation de l’Etat
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 115 -->
 
 23,1 %
 
 La modernisation de l’État vise à rendre un meilleur service public au meilleur coût, dans l’intérêt des usagers, des contribuables et des agents du service public. La révision générale des politiques publiques (RGPP), décidée par le Gouvernement à l’été 2007, constitue le cadre des actions de modernisation à mettre en œuvre. La modernisation de l’État s’appuie sur un certain nombre de leviers, et notamment sur les leviers juridiques et organisationnels, sur les opportunités offertes par les nouvelles technologies et le développement de l’administration électronique, ainsi que sur la nécessité de mieux répondre aux attentes des usagers en termes de qualité et de simplicité et d’évaluer la satisfaction des usagers. Cette action est pilotée par la direction générale de la modernisation de l’État (DGME), qui a pour mission de coordonner, d’aider et d’inciter, au niveau interministériel, les administrations en vue de moderniser les modes de fonctionnement et de gestion de l’État pour améliorer le service rendu aux usagers, contribuer à une utilisation plus performante des deniers publics et mobiliser les agents pour l’atteinte des objectifs des politiques de l’État. Elle travaille avec l’ensemble des administrations (services centraux et services déconcentrés de l’État, établissements publics et collectivités territoriales) pour construire les référentiels et le cadre de la modernisation, accompagner les expérimentations, veiller à leur généralisation et mutualiser les bonnes pratiques. Il s’agit de s’assurer de la cohérence générale des actions de modernisation, en travaillant avec et pour les administrations. La RGPP et la modernisation associée des administrations imposent un travail coordonné en matière de refonte des processus, des systèmes d’information, des organisations et des métiers. Les travaux interministériels de modernisation de l’État couvrent quatre dynamiques principales : 1) l’innovation pour faire évoluer le service public. Il s’agit d’abord d’écouter et de comprendre les attentes des usagers (particuliers, entreprises, collectivités territoriales et associations), ensuite de s’inspirer des expériences et des meilleures pratiques en France, à l’étranger, dans le secteur public, dans le secteur privé et enfin de transformer l’analyse en propositions opérationnelles de modernisation ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 2) le conseil auprès des ministères pour réussir les transformations. Pour cela, il convient d’animer la mise en œuvre de la RGPP en fournissant un cadre méthodologique et des outils de pilotage communs, en gérant un tableau de bord interministériel qui permet de suivre l’avancement des réformes. Il faut ensuite mobiliser les leviers de transformation adéquats tels que l’évolution des structures, la rationalisation des fonctions de soutien, l’optimisation des processus, l’adaptation du cadre juridique, l’optimisation des systèmes d’information. La DGME apporte un dispositif de formation ou un accompagnement ciblé ; 3) le pilotage de projets interministériels. Il s’agit, par le biais du développement de l’administration électronique, de la simplification administrative et de l’amélioration de l’accueil, de mettre en œuvre certains projets à forte valeur ajoutée et d’apporter ainsi des solutions concrètes pour l’usager dans ses relations avec l’administration ; 4) l’évaluation des politiques publiques. Les travaux menés par la mission d’évaluation des politiques publiques (MEPP), rattachée à la DGME en avril 2010, visent à apprécier l’efficacité des politiques publiques en comparant leurs résultats aux objectifs poursuivis et aux moyens mis en œuvre. La MEPP contribue à l’élaboration des méthodes et au développement de pratiques devant aboutir à des évaluations plus utiles à la prise de décision publique, en particulier en prenant davantage en compte les impératifs de la modernisation de l’État et de la performance accrue des politiques publiques. ACTION n° 05 Information financière de l’Etat
 
@@ -3608,7 +3504,6 @@ Le périmètre fonctionnel du système Chorus comprend :
 - les fonctionnalités dites « avancées », qui correspondent à une amélioration de la productivité et/ou du pilotage de la gestion : demande d’achat ; gestion des stocks, gestion de projet, régies, frais de déplacement, etc. Le développement de toute fonctionnalité avancée est proposé par le comité d’orientation stratégique, sur la base d’études préalables (fonctionnelles, techniques, retour sur investissement) et sous réserve qu’une communauté de ministères, représentant un nombre significatif d’utilisateurs, soit intéressée. La démarche et le calendrier du système Chorus
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 117 -->
 
 Le programme Chorus a été construit et déployé selon trois étapes auxquelles sont associés des marchés publics :
 
@@ -3635,7 +3530,6 @@ Cette sous-action est pilotée par le Conseil de normalisation des comptes publi
 Ce conseil est chargé d’émettre des avis préalables sur tous les projets de normes comptables applicables aux personnes publiques et privées exerçant une activité non marchande et financées majoritairement par des ressources publiques, notamment des prélèvements obligatoires. Le conseil peut proposer des normes, des modifications ou des interprétations de normes applicables à ces personnes. Il peut également participer en son nom aux débats internationaux sur la normalisation comptable et répondre aux consultations des organisations internationales. Tous les avis, recommandations et prises de position du conseil sont rendus publics. ACTION n° 06 Systèmes d’information et production de la paye
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 20,8 %
 
@@ -3656,7 +3550,6 @@ Le COS ONP fixe les orientations relatives à la conception et à la mise en œu
 L’ensemble des directeurs en charge des ressources humaines des ministères, le chef du service des retraites de l’État, la DGFiP, la DGAFP, la DGME et la direction du budget participent à un comité directeur (CODIR), présidé par le directeur de l’ONP et en charge de la définition et du suivi du programme. Ce comité valide l’évolution des spécifications et des référentiels du noyau commun et du système d’information décisionnel et les orientations métier du programme ONP.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 221 Stratégie des finances publiques et modernisation de l’État 119 -->
 
 Ce dispositif assure la participation et l’implication de l’ensemble des ministères aux orientations et aux décisions nécessaires au déroulement du projet et la bonne coordination entre les travaux menés par le SCN et ceux menés par les ministères pour la modernisation de la fonction « ressources humaines / paye » de l’État. ACTION n° 07 Politique de la fonction publique et modernisation de la gestion des ressources humaines
 
@@ -3677,7 +3570,6 @@ En la matière, la DGAFP entend développer la responsabilisation des directeurs
 - redéfinir la politique salariale, en travaillant sur l’ensemble des composantes de la rémunération et de leur rôle en matière de maintien ou de progression du pouvoir d’achat (mesures générales, nouveau dispositif de garantie individuelle, meilleure reconnaissance des qualifications, des responsabilités et des résultats, perspective de progression dans un cadre d’allongement de la durée des carrières) ;
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Stratégie des finances publiques et modernisation de l’État Programme n° 221 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - repenser l’architecture statutaire, en s’appuyant sur les réflexions et propositions tirées du « Livre blanc » sur la fonction publique ;
 
@@ -3700,7 +3592,6 @@ C’est dans ce contexte que le Gouvernement a décidé de procéder à une lég
 La loi n° 2010-476 du 12 mai 2010 a permis l’ouverture – effective en juin 2010 – du marché des jeux d’argent et de hasard à la concurrence sur Internet et a créé l’Autorité de régulation des jeux en ligne (ARJEL). L’ARJEL, qui a le statut d’autorité administrative indépendante, a pour mission de délivrer les agréments (paris sportifs, hippiques et jeux de cercle) permettant aux opérateurs d’exercer en France et de vérifier leur respect des obligations auxquelles ils sont tenus. Elle veille également, en liaison avec les autres acteurs compétents, au respect des dispositions d’ordre public et d’ordre social, en particulier dans le domaine de la lutte contre la délinquance et le blanchiment d’argent, de la répression des sites illégaux, de la santé publique (protection des populations vulnérables, prévention de l’addiction) et de la régularité des épreuves sportives. Compte tenu de la date de création de l’ARJEL en mai 2010, aucun indicateur de performance n’avait été intégré dans le PAP 2011. Le PAP 2012 présente les indicateurs de performance, assis sur les premiers mois de fonctionnement de l’ARJEL, associés aux actions menées par la nouvelle autorité.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 121 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3733,7 +3624,6 @@ La DGME est chargée d’animer et de conduire, en liaison avec les ministères,
 L’indicateur proposé porte sur le niveau de satisfaction des principaux cadres de l’État quant à l’appui apporté aux administrations par la DGME pour la conduite des travaux de modernisation de l’État, au travers d’actions telles que la mise en place des sites Internet et extranet, des lettres d’information, l’animation des réseaux interministériels, la création de modules de formation, de guides méthodologiques, l’élaboration de référentiels, l’appui technique aux services, la participation aux séminaires organisés par les administrations, etc.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Les prévisions pour 2011 et 2012 et la cible 2013 sont fixées à un niveau supérieur à 80 %, soit huit personnes sur dix reconnaissant que la DGME apporte globalement un appui efficace à la modernisation de l’État. La DGME s’engage ainsi à maintenir un haut degré de satisfaction des acteurs de la modernisation.
 
@@ -3772,7 +3662,6 @@ Les deux premiers sous-indicateurs sont calculés en proportion de l’ensemble 
 Sous-indicateur 1 : Est indiquée, pour l’ensemble des indicateurs, la proportion de ceux ayant une cible au minimum égale à la dernière année du budget pluriannuel. Ainsi, la réalisation 2010 s’interprète de la manière suivante : 89,6 % des indicateurs des PAP 2011 ont une année cible au minimum égale à la dernière année du budget pluriannuel en cours, à savoir 2013. Le choix des années et valeurs cibles des indicateurs de performance est discuté chaque année au cours des conférences de performance. Dans le cadre des travaux de finalisation des documents budgétaires, l’effort sera maintenu sur la justification de ces valeurs cibles, qui seront autant que possible commentées au regard des leviers mobilisés et des résultats attendus.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 123 -->
 
 Sous-indicateur 2 : Est précisée, pour l’ensemble des indicateurs, la proportion de ceux considérés comme documentés, c’est-à-dire contenant une prévision pour N+1, une année cible et une valeur cible. La question de la documentation des indicateurs demeure l’une des priorités de la direction du budget et est traitée explicitement au cours des conférences « performance » qui se tiennent avec les ministères. Le taux cible de 96% peut être considéré comme un taux « plafond », étant admis que la disponibilité de certains indicateurs intervient postérieurement à la publication des documents budgétaires.
 
@@ -3799,7 +3688,6 @@ L’enquête porte sur l’ensemble des missions de l’AIFE :
 En 2009, l’indice annuel de satisfaction était à 64 pour un objectif fixé à 70. Ce résultat a été fortement impacté par le déploiement de Chorus. En effet, l’année 2009 a été marquée par 4 vagues de déploiement correspondant à un nombre croissant d’utilisateurs : plus de 4 000 pour les différentes versions déployées (V2, V3, V2-RE et V3-RE pour la gestion immobilière de l’État). Ce déploiement intégrait des services déconcentrés de l’État dont les gestionnaires ont dû, pour la première fois, s’approprier un système d’information intégré basé sur un PGI (Progiciel de Gestion Intégré). En 2010, le résultat de l’indice de satisfaction est à la baisse compte tenu d’un contexte particulièrement sensible avec le déploiement de Chorus à 11 900 utilisateurs supplémentaires et l’appropriation d’un nouvel outil dans un cadre simultané de changements organisationnels. Il se situe à 57 pour un objectif actualisé à 66.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### Prévision 2011 et perspective 2012
 
@@ -3830,7 +3718,6 @@ A la fin 2009, la réalisation du pilote SI-Paye faisait apparaître un taux d�
 Les activités menées par l’ONP au cours de l’année 2010, et plus particulièrement la livraison de la conception générale, ont permis à l’ONP d’atteindre un taux de 43,8 %.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 125 -->
 
 L’exercice 2011 sera marqué par la livraison de la conception détaillée du SI-Paye, livraison permettant à l’ONP d’atteindre le taux de 75 %.
 
@@ -3876,7 +3763,6 @@ Source des données : ONP Mode de calcul : le taux d’avancement du projet est 
 Afin d’améliorer la transparence et la visibilité sur la mise en œuvre des grands programmes, notamment informatiques, lancés par l’État, le ministre du budget, des comptes publics et de la réforme de l’État s’est engagé au début de l’année 2009, devant la commission des finances de l’Assemblée nationale, à mettre en place un indicateur de suivi des délais et des coûts de ces projets.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L’indicateur doit permettre de mettre en évidence, le cas échéant, les dérapages en coût et en délai sur un portefeuille de projets présentant un enjeu budgétaire significatif. Il s’intéresse aux projets de l’année (ceux en cours en fin d’année ou terminés dans l’année) dont le coût initial (titre 3, titre 5, ainsi que titre 2 pour les projets menés par des structures dédiées) est supérieur à 10 M€ et comportant une part substantielle de dépenses immobilisables. Les projets retenus dans le cadre de cet indicateur sont le programme Chorus mené par l’AIFE et les projets de l’ONP. S’agissant du programme Chorus
 
@@ -3912,7 +3798,6 @@ Précisions méthodologiques
 Par convention, la notion de « projet » est définie comme un ensemble d’actions conduisant à une dépense non récurrente, destinées à la réalisation d’un équipement matériel ou d’un service  immatériel, qui s’échelonnent sur deux exercices au moins et exécutées sous maîtrise d’ouvrage publique ; un projet bien mené nécessite en principe un mode de suivi dédié pour s’assurer du respect des objectifs fixés en matière de résultat, de coût et de délai. Il peut s’agir de projets informatiques – exemple : mise en place d’une application nouvelle – ou d’autres types de projets, immobiliers notamment – exemple : déménagement d’un bâtiment. Dans tous les cas, le projet est constitué d’une phase de conception (ou son équivalent) suivie d’une phase de réalisation (ou son équivalent), la date de début de la première phase étant formalisée (la date de lancement du projet) et la fin de la dernière phase étant formalisée (la date de fin du projet).
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 221 Stratégie des finances publiques et modernisation de l’État 127 -->
 
 \1. Définition des coûts et délais dits « initiaux »
 
@@ -3950,7 +3835,6 @@ Sous-indicateur 1 : L’article 8 du décret n°2010-482 du 12 mai 2010 fixant l
 L’indicateur est annuel et constitue une moyenne. Le délai d’instruction court à compter de la date de réception de la demande si le dossier est complet, mais il peut être suspendu si le dossier est incomplet ou même interrompu si le demandeur modifie un élément substantiel de sa demande. Les périodes de suspension ou d’interruption ne sont pas prises en compte. Le délai prend fin à la date de la décision explicite rendue par le Collège de l’ARJEL. Est pris en compte, au titre de l’année n, l’ensemble des procédures d’instruction pour lesquelles la décision du collège a été rendue au cours de l’année n, y compris si les saisines ont eu lieu au cours de l’année n-1.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Stratégie des finances publiques et modernisation de l’État Programme n° 221 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 La valeur 2010 ne peut servir de référence, compte tenu du marché d’assistance à l’instruction des demandes d’agrément qui avait été passé en prévision de l’afflux des dossiers déposés au moment de l’entrée en vigueur de la loi du 12 mai 2010. Deux cabinets d’audit/conseil ont ainsi apporté leurs moyens humains et leur expertise aux services de l’ARJEL pour accélérer l’instruction des premières demandes, afin de permettre l’ouverture du marché du secteur des paris et jeux en ligne dès le mois de juin 2010. Ce marché a cessé d’être utilisé à partir de fin septembre 2010, l’instruction étant internalisée en totalité par les services de l’ARJEL.
 
@@ -3977,7 +3861,6 @@ Précisions méthodologiques
 L'ARJEL doit rendre un avis préalable à la signature des contrats devant être conclus entre les opérateurs agréés et les organisateurs de compétitions ou manifestations sportives, lorsque des paris sont organisés sur leurs événements. Le législateur a fixé le délai pour rendre un tel avis à 15 jours (article 63 de la loi du 12 mai 2010) à compter de la saisine de l’ARJEL. Cette dernière doit s’assurer du respect par le contrat des objectifs de la loi et préparer la tenue de la réunion du Collège afin que l'avis puisse être rendu. L’indicateur est annuel et porte sur le délai de traitement moyen, en jours, de ces demandes d'avis. Le point de départ du délai est la date de saisine de l'ARJEL pour avis. Le traitement est considéré comme réalisé à la date à laquelle le Collège de l'ARJEL rend son avis. Sont incluses dans le calcul pour l’année n les procédures pour avis dès lors que la saisine a été réalisée avant le 1er janvier de l’année n+1, quand bien même les avis auraient été rendus l’année n+1. Source des données : ARJEL.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 129 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4017,7 +3900,6 @@ L'ARJEL doit rendre un avis préalable à la signature des contrats devant être
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p130-t149 pages=130 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4079,7 +3961,6 @@ Toutes catégories confondues, 173 départs sont prévus, dont 6 au titre des d�
 Les dates moyennes de sortie sont estimées à mai pour les agents de catégorie A+, à juillet pour les agents de catégorie A, à juin pour les agents de catégorie B et C.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 131 -->
 
 <!-- tableau id=p131-t150 pages=131 -->
 - **Titre** : HYPOTHÈSES D’ENTRÉES
@@ -4133,7 +4014,6 @@ La rubrique « Autres » reprend les effectifs des deux services à compétence 
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Le programme comprend 1155 ETPT :
 
@@ -4200,7 +4080,6 @@ Par ailleurs, la mise en œuvre du dispositif de garantie individuelle du pouvoi
 Enfin, l’enveloppe prévue en 2012 au titre du rachat de jours de compte-épargne temps (CET) est de 0,28 M€.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 133 -->
 
 <!-- tableau id=p133-t135 pages=133 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4253,7 +4132,6 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement (ta
 Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimé à 14,8 M€ au titre des pensions des personnels civils (taux de 68,59 %), des personnels militaires (taux de 121,55 %) et de l’allocation temporaire d’invalidité (taux de 0,33 %).
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p134-t150 pages=134 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -4281,7 +4159,6 @@ L’action sociale ministérielle (aide aux familles, logement, restauration, se
 Chorus est le système d’information financière de l’État, support technique d’application de l’ensemble des dispositions de la loi organique relative aux lois de finances (LOLF). Chorus vise à mettre à la disposition de l’ensemble des acteurs des services de l’État en administration centrale et dans les services déconcentrés un outil commun et intégré de gestion financière, budgétaire et comptable qui réponde aux attentes prioritaires de la LOLF. Le recours à un PGI (progiciel de gestion intégré) pour gérer l’ensemble des processus financiers de l’État prévus par la LOLF permet une harmonisation des processus de gestion, la traçabilité et l’auditabilité des données budgétaires et comptables, un suivi financier en temps réel et une mise à disposition de restitutions facilitant le pilotage de la gestion et l’analyse des coûts. Depuis 2011, l’exécution du budget de l’État se fait directement dans Chorus ou, dans des cas limités, par interface avec des applications métiers interfacées. L’infocentre Chorus peut être interfacé avec des applications financières en aval (ex. : infocentre ministériel). En 2012, Chorus assurera la production des comptes de l’État en vue de leur certification par la Cour des comptes.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 135 -->
 
 ### Présentation multicritère du projet
 
@@ -4301,7 +4178,6 @@ Une analyse multicritère MAREVA a été réalisée en juillet 2007 sur le proje
 Un groupe de travail, placé sous l’égide de l’AIFE et réunissant la direction du budget, la DGFiP, la DGME et le secrétariat général des ministères économique et financier, a mené entre juillet et décembre 2009 une première actualisation du RSI, en se concentrant sur les axes « Rentabilité » et « Risques ». Les axes « Internalités » et « Externalités » du projet ont également été mis à jour. Cette première actualisation a été publiée dans le RAP 2009. Il avait alors été pris l’engagement de publier tous les ans une actualisation du RSI de Chorus. Le RAP 2010 a ainsi présenté une étude Mareva mise à jour sur la composante des coûts du projet. Cette étude est reproduite ci-après. La prochaine actualisation du RSI Chorus sera publiée au printemps 2012 dans le RAP 2011.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p136-t452 pages=136 -->
 - **Titre** : Outil d’analyse utilisé MAREVA
@@ -4331,7 +4207,6 @@ Les principales internalités identifiées portent sur :
 - la valorisation et la motivation des agents (évolution des fonctions des agents, du contenu de leur travail).
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 137 -->
 
 Par ailleurs, la possibilité d’intégrer et de traiter via Chorus des factures sous format dématérialisé sera source de gain de temps pour l’État et les fournisseurs et devrait permettre une diminution des intérêts moratoires en réduisant mécaniquement le temps moyen de traitement des factures. Évaluation des externalités pour les entités privées (entreprises et établissements) : Maintien de la note B
 
@@ -4358,7 +4233,6 @@ La faible augmentation du coût global de Chorus constatée dans l’évaluation
 2010-2011, - un renforcement du pilotage de la tierce maintenance applicative et technique entre 2011 et 2013, - des évolutions fonctionnelles du SI Chorus pour une mise en œuvre pleine et entière de la LOLF.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La diminution de la VAN et du gain récurrent annuel par rapport aux estimations initiales s’explique par des décalages de coûts et de gains liés à l’évolution de la trajectoire de Chorus. La moitié des investissements sont réalisés au 2ème semestre 2009 alors que dans le scénario 4 de l’IGF, les investissements étaient réalisés pour moitié au 1er semestre 2008.
 
@@ -4411,7 +4285,6 @@ Ces risques sont liés :
 Pour le déploiement et la conduite de changement, la stratégie et les étapes des travaux ont été définies globalement et doivent maintenant être déclinées dans tous les ministères. Les ressources pour mener à bien le déploiement sont suffisantes sous réserve d’une mobilisation optimale des équipes dans les ministères et au sein de la DGFIP. Si les équipes de l’ONP apportent un appui et un accompagnement à chacun des partenaires sur l’ensemble des chantiers, le budget opérationnel de programme de l’ONP ne retrace pas les crédits permettant de financer la conduite du changement au sein des ministères.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 139 -->
 
 Pour ce qui concerne la dimension quantitative des gains attendus à l’issue du raccordement de l’ensemble des ministères, les économies d’échelle concernent principalement les dépenses de personnel. Elles portent sur 3 800 ETP qui se répartissent de la façon suivante :
 
@@ -4420,7 +4293,6 @@ Pour ce qui concerne la dimension quantitative des gains attendus à l’issue d
 - un gain de 800 ETP est attendu au sein du périmètre DGFiP. La réussite du projet et les perspectives de retour sur investissement sont conditionnées par une articulation des facteurs que sont la maîtrise des coûts et des délais, associés à l’acceptation et à l’appropriation par les ministères des évolutions induites par la rénovation de la chaîne de la paye et la mise en œuvre effective des changements de processus et d’organisations associés aux automatisations portées par le modèle ONP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p140-t173 pages=140 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4456,7 +4328,6 @@ Pour ce qui concerne la dimension quantitative des gains attendus à l’issue d
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La consommation des crédits de paiement (CP) destinée à couvrir les engagements antérieurs à 2012 est estimée à 62,2 M€, soit 22 % de la dépense totale en 2012 (titre 2 et hors titre 2) et 33 % de la dépense hors titre 2, le solde des CP soit 223,1 M€ (126 M€ hors dépenses de personnel) correspondant à la couverture d’engagements nouveaux souscrits en 2012.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 141 -->
 
 Ainsi, le programme prévoit en 2012 une baisse de la proportion de CP demandés pour couvrir des engagements antérieurs, qui correspondaient à 38 % des crédits prévus en PLF 2011 (53 % hors dépenses de personnel), qui s’explique principalement par la fin du déploiement de la trajectoire comptable de Chorus en 2012 et la mise en paiement des prestations afférentes. Le solde prévisionnel des engagements non couverts en CP à fin 2012 correspond principalement à des engagements passés par l'AIFE dans le cadre de Chorus (60,2 M€ soit 60 %), des engagements passés par l’ONP (18,8 M€ soit 19 %) et à des engagements pris pour les dépenses informatiques de la DGME (19,8 M€ soit 20 %), et s’établit à un niveau inférieur de près de 20 % à la prévision du solde des engagements non couverts au 31/12/2011 inscrits en PAP 2011 (126,3 M€). Cette évolution est due à la combinaison de plusieurs facteurs :
 
@@ -4465,7 +4336,6 @@ Ainsi, le programme prévoit en 2012 une baisse de la proportion de CP demandés
 - s’agissant de l’ONP, le principal facteur de diminution résulte de la mise en paiement des prestations réalisées sur la partie forfaitaire du marché SI-Paye (environ 88 M€ engagés en 2009).
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4511,7 +4381,6 @@ Cette action porte une dotation de modernisation des outils de gestion budgétai
 - procéder à la réingénierie des processus de gestion liés à la mise en place du système d’information Chorus, - adapter et décliner les processus de gestion financière au sein des ministères, - accompagner d’une part, la mise en place de centres de services partagés financiers au niveau central et territorial et, d’autre part, le déploiement d’un contrôle interne budgétaire dans les ministères candidats.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 143 -->
 
 <!-- tableau id=p143-t151 pages=143 -->
 - **Titre** : ACTION n° 04 : Modernisation de l’Etat
@@ -4561,7 +4430,6 @@ Les crédits de titre 3 portent les projets de la DGME, à l’exception de la p
 Conformément aux orientations définies par le conseil de modernisation des politiques publiques (CMPP) pour la révision générale des politiques publiques (RGPP) le service Innovation – « Stratégie de service aux usagers » élabore la stratégie d’amélioration du service aux usagers dans les trois domaines de l’accueil, du traitement des demandes et des réclamations. Il écoute activement les usagers, analyse des pistes de modernisation et en rédige les mandats pour nourrir le programme « 100 simplifications » décidé par le CMPP du 30 juin 2010. En 2012, les activités du service Innovation portent en termes de consommation de crédits sur : a) la réalisation d’enquêtes sur les attentes des usagers sur les thématiques de modernisation en lien avec les particuliers, les entreprises et les collectivités locales. Ces enquêtes déterminent en fonction d’une segmentation en évènement de vie les sujets à traiter en priorité (complexités vécues et perçues, nombre d’usagers concernés…), identifient les moteurs de satisfaction sur lesquels agir en priorité et alimentent le baromètre de la qualité de service. Sur les événements de vie considérés par les usagers comme prioritaires, le service Innovation réalise des études qualitatives et quantitatives qui lui permettent d’identifier les insatisfactions prioritaires sur lesquelles doivent être définies des mesures d’optimisation du service rendu (par le biais notamment de cartographies du parcours de l’usager) (0,95 M€ AE/CP) ; b) la réalisation de plans d’optimisation. A partir de l’analyse des insatisfactions, le service Innovation identifie les mesures d’optimisation, analyse leur faisabilité en relation avec les ministères concernés, élabore des mandats qui alimentent les vagues semestrielles du plan « 100 simplifications » (0,9 M€ AE/CP) ; c) les travaux sur de nouvelles pistes d’innovation visant à améliorer la qualité de service comme notamment le développement de la relation numérique à l’usager, de la gestion de la relation usager multi-canal, ou l’innovation participative. Ces actions aboutissent à la définition de mandats de mise en œuvre (0,5 M€ AE/CP).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### 2. Conseil
 
@@ -4572,7 +4440,6 @@ Conformément aux orientations du CMPP, le service Conseil – « Mise en œuvre
 Le service Projets – « Pilotage des chantiers interministériels structurants » met en œuvre des projets interministériels à fort enjeux pour les usagers de l’administration (qualité de l’accueil, développement des services en ligne, amélioration de la qualité du service rendu, traitement des réclamations …). L’ensemble des activités du service mobilise des crédits de titre 3 mais aussi des crédits de titre 5. En 2012, les différentes activités du service Projets portent en termes de consommation de crédits de titre 3 sur : a) l’amélioration de la qualité de l’accueil et la poursuite du déploiement du référentiel Marianne dans les départements afin de garantir une qualité et une homogénéité de l’accueil des usagers par les services de l’État (0,9 M€ AE/CP) ;
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 145 -->
 
 b) le déploiement et l’exploitation des guichets uniques d’accès aux démarches administratives en ligne « mon.service-public.fr », « Votre Compte Pro. » et « Votre Compte Asso. ». Ces crédits permettent de financer l’hébergement et la gestion applicative de mon.service-public.fr, Votre Compte Pro. et Votre Compte Asso. (sites de démarches en ligne respectivement pour les particuliers, les entreprises et les associations) et de l’usine à dématérialiser ma démarche en ligne MDEL (dispositif de fabrication de démarches en ligne). Il est prévu en 2012 une augmentation de la fréquentation quotidienne du site ainsi que du nombre de comptes ouverts, avec un premier jalon à 3 millions d’utilisateurs réguliers de mon.service-public.fr à la fin de l’année 2011.
 
@@ -4583,7 +4450,6 @@ De nouvelles collectivités souhaitent par ailleurs offrir en 2012 à leurs habi
 Ce domaine comprend l’ensemble des missions transversales de la DGME. Il regroupe plus particulièrement les activités suivantes qui peuvent se traduire par des marchés d’assistance, essentiellement sur les sujets relatifs à l’évaluation des politiques publiques et à la communication. Les activités du service missions transversales portent en termes de consommation de crédits sur : a) l’évaluation des politiques publiques. La mission d’évaluation des politiques publiques (MEPP) qui avait rejoint le programme 221 en 2009 a été intégrée à la DGME en avril 2010. Les crédits demandés permettront à la MEPP d'être assistée dans ses missions d'évaluation de politiques publiques (2,5 M€ AE/CP) ; b) la communication. Il s’agit de coordonner et d’animer la stratégie de communication sur la modernisation de l’État, en lien avec le service d’information du gouvernement et les services de communication des ministères. Dans le contexte de la RGPP, ce sujet est un levier essentiel de la réussite des transformations administratives attendues et notamment sur les enjeux territoriaux (1,8 M€ AE/CP) ; c) les relations internationales et les fonctions supports. Il s’agit d’une part de représenter la direction générale de la modernisation de l’État dans les enceintes internationales traitant des sujets relatifs à la modernisation de l’État, notamment les groupes de travail de l’Union européenne et le comité de la gouvernance publique de l’OCDE et d’autre part, d’assurer la fonction de synthèse de la direction générale, le suivi des relations institutionnelles et, en lien avec les services du secrétariat général des ministères économique et financier, la gestion des ressources humaines et la politique de formation, la gestion du budget et des marchés, contrats et conventions, ainsi que la logistique et l’informatique (0,2 M€ AE/CP).
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p146-t154 pages=146 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4614,7 +4480,6 @@ d) le développement des autres applications gérés par la DGME telles que « G
 Les subventions accordées par la DGME ont pour objectif de mettre en place un partenariat avec les acteurs de la qualité et de l’innovation publique (études, sondages, etc.).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 147 -->
 
 <!-- tableau id=p147-t151 pages=147 -->
 - **Titre** : ACTION n° 05 : Information financière de l’Etat
@@ -4665,7 +4530,6 @@ Le budget de fonctionnement interne de l’AIFE porte sur les activités support
 - la logistique, - les frais de représentation et de séminaires dans le cadre des relations avec les maîtrises d’ouvrage réglementaires et avec les ministères pour l’assistance et le support de Chorus.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 L’activité « Assistance et matériel informatique interne » porte essentiellement sur des achats et de la maintenance de matériels et de logiciels ainsi que sur les frais de gestion du système d’information interne. Au titre de la communication, les crédits demandés doivent permettre de financer la maintenance et la gestion de l’intranet/extranet de l’AIFE, des frais d’assistance à maîtrise d’ouvrage pour les enquêtes de satisfaction des bénéficiaires des prestations de l’Agence ainsi que toutes actions de communication et d’échange sur le nouveau système d’information financière de l’État. Concernant les prestations support, les besoins couvrent des frais d’assistance à maîtrise d’ouvrage pour la passation des marchés complexes de l’Agence ainsi que des missions, pour la certification « Qualité ISO » par exemple. Le montant des crédits de paiement supérieur à celui des autorisations d’engagement s’explique par un solde à payer sur des marchés passés en 2011.
 
@@ -4703,7 +4567,6 @@ Les engagements nouveaux 2012 sont estimés à 57,41 M €. Ils se répartissent
 - Construction et intégration de la solution (0,31 M€) - Déploiement des fonctions comptables (1,5 M€) - Maintenance des licences applicatives (4,49 M€) - Fonctionnement permanent (51,11 M€)
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 149 -->
 
 Les crédits de paiement demandés en 2012 pour couvrir la tranche annuelle de ces engagements nouveaux sont estimés à 46,62 M€ ainsi répartis :
 
@@ -4732,7 +4595,6 @@ L’année 2011 est également marquée par les travaux de la trajectoire compta
 - le suivi de l’autorisation budgétaire et de son exécution, - la prise en compte de nouveaux faits générateurs, - la mise à jour simultanée des comptabilités budgétaire et comptable, - l’alimentation automatique des données nécessaires à la production de la comptabilité d’analyse des coûts, - une centralisation comptable automatique permettant d’obtenir la situation financière de l’État en temps réel.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La fin des déploiements et le mode « maintenance » de Chorus n’excluent pas, pour autant, des évolutions fonctionnelles à mettre en œuvre par souci d’optimisation du système d’information et pour satisfaire au mieux la communauté interministérielle.
 
@@ -4774,7 +4636,6 @@ Total évaluation du coût de Chorus en CP 469,27 166,15 94,99 64,57 794,98
 Le coût budgétaire prévisionnel du SI Chorus de 2006 à 2013 est estimé à 721 M€ en autorisations d’engagement (AE). Il intègre le coût d’investissement pour un montant de 472 M€ et la maintenance évaluée à 249,4 M€. Ce montant de maintenance se répartit de la manière suivante : 63,4 M€ en coûts « Projet » pendant la phase de développement et 186 M€ en coûts récurrents de fonctionnement permanent à partir de 2011.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 151 -->
 
 Par rapport au PAP 2011, les AE évoluent de 731 à 720 M€ pour tenir compte du changement du rythme des engagements prévus pour la tierce maintenance de Chorus sur 2011-2013, sans affecter le montant global des CP (711 M€ en Titre 5). La hausse du coût de fonctionnement s’explique par un rattachement des coûts de personnel associés au fonctionnement permanent de Chorus au cours de la phase projet (2006-2010) et à une réactualisation à la baisse du pilotage de la tierce maintenance applicative sur 2011-2013. Le réalisé 2006-2010 porte sur les grandes phases du projet Chorus dont les coûts associés en autorisations d’engagement (AE) sont ainsi déclinés :
 
@@ -4789,7 +4650,6 @@ Dans ce contexte, les coûts prévisionnels 2012 en AE sont estimés à 69,51 M�
 - les coûts de fonctionnement en titre 3 (13,3 M€) - les agents mis à disposition en titre 2 (10,3 M€) - l’intégration des coûts connexes associés au SI Chorus (13 M€) - les coûts d’investissement des ministères (55,6 M€) - deux années de maintenance (2014 et 2015) évaluées à 70 M€ par an.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p152-t151 pages=152 -->
 - **Titre** : ACTION n° 06 : Systèmes d’information et production de la paye
@@ -4837,7 +4697,6 @@ Par ailleurs, il est prévu de dépenser 0,15 M€ en remboursement de rémunér
 L’exercice 2012 sera marqué par la poursuite des travaux du SI-Paye, de l’Offre SIRH et de l’outil de gestion des référentiels La construction du système d’information décisionnel débutera et les travaux de « recettage » du SI-Paye (permettant de vérifier que le produit est bien conforme aux spécifications définies dans le projet et donc de l’accepter en l’état) se dérouleront dans la perspective des premiers déploiements. Par ailleurs, un ensemble dépenses transverses telles les dépenses d’hébergement, d’exploitation et d’acquisition d’infrastructures permettront d’assurer le fonctionnement des systèmes d’information dont la construction est portée par l’ONP. L’exécution du nouveau marché d’AMOA stratégique qui sera notifié au cours de l’exercice 2011 permettra d’optimiser le pilotage des activités de l’ONP.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 153 -->
 
 Les principales dépenses sont :
 
@@ -4864,7 +4723,6 @@ Le programme que développe l’ONP a pour finalité la modernisation la fonctio
 - par l’harmonisation des SIRH ministériels autour de spécifications et de référentiels communs ; l’ONP doit donner à cette démarche, initiée par la DGAFP depuis plusieurs années, toute sa dimension opérationnelle pour permettre une bonne articulation entre les SIRH ministériels et les systèmes d’information de paye ou décisionnel interministériels. Cette mise en commun de l’expression des besoins en matière de SIRH doit également contribuer à la réduction du coût des SIRH ministériels en favorisant l’émergence d’offres de progiciels répondant aux attentes des gestionnaires publics. Cette rénovation des outils doit se traduire par des gains qualitatifs et offrir l’opportunité de revoir les organisations et les processus pour gagner en efficience sur la fonction de paye de l’État.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Stratégie des finances publiques et modernisation de l’État Programme n° 221 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p154-t151 pages=154 -->
 - **Titre** : ACTION n° 07 : Politique de la fonction publique et modernisation de la gestion des ressources humaines
@@ -4921,7 +4779,6 @@ Cette action supporte 155 ETPT affectés à la direction générale de l’admin
 Cette action supporte 65 ETPT affectés à l’Autorité de régulation des jeux en ligne (ARJEL).
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État JUSTIFICATION AU PREMIER EURO Programme n° 221 155 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4936,7 +4793,6 @@ Cette action supporte 65 ETPT affectés à l’Autorité de régulation des jeux
 Instituée par la loi du 12 mai 2010, l’Autorité de régulation des jeux en ligne a pour mission, notamment, de délivrer des agréments, de s’assurer de la sécurité et de la sincérité des opérations de jeux, de protéger les consommateurs, de veiller à l’équilibre des filières et de lutter contre les sites illégaux. Afin de pouvoir exercer les contrôles techniques des opérateurs de jeu, l’ARJEL a mis en place une architecture métier de traitements des données, dont les capacités seront renforcées. Des outils seront également acquis afin de mener à bien les audits des systèmes informatiques des opérateurs. D’autre part, un renforcement du niveau de sécurité des architectures d’interconnexion sera mise en œuvre afin de préserver le traitement des données sensibles. Au total, les dépenses liées au contrôle technique des opérateurs s’élèveront à 0,7 M€ en AE et CP. Des prestations d’avocats et d’huissiers seront prévues en cas de contentieux liés aux missions de contrôle et aux décisions de la commission des sanctions. Des études pourront être également commandées pour mieux appréhender certains aspects du secteur des jeux en ligne. Les prestations de conseil et de contentieux s’élèveront donc à 0,9 M€ en AE et CP. Afin de sensibiliser les joueurs aux risques encourus sur les sites illégaux et de lutter contre comportements addictifs, l’ARJEL poursuivra ses actions de communication (1,5 M€ en AE et CP). Enfin, les frais de fonctionnement de la structure s’élèveront à 1,1 M€ en AE et 1,7 M€ en CP composés essentiellement des coûts de loyer et de maintenance du bâtiment situé 99-101 rue Leblanc (Paris XVème).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Stratégie des finances publiques et modernisation de l’État Programme n° 221 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5013,7 +4869,6 @@ Régulation des jeux en ligne FONCTION PUBLIQUE
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2012 Stratégie des finances publiques et modernisation de l’État ANALYSE DES COÛTS Programme n° 221 157 -->
 
 <!-- tableau id=p157-t126 pages=157 -->
 |  |  |
@@ -5054,7 +4909,6 @@ Les coûts de soutien reventilés sur le programme représentent ainsi près de 
 # PROGRAMME 218
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière Programme n° 218 159 -->
 
 ### PROGRAMME 218
 
@@ -5074,7 +4928,6 @@ Les coûts de soutien reventilés sur le programme représentent ainsi près de 
 <!-- /sommaire -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Conduite et pilotage des politiques économique et financière Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5101,12 +4954,10 @@ Le programme « Conduite et pilotage des politiques économique et financière �
 [^4]: 4 depuis la réorganisation gouvernementale du 29 juin 2011
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière PROJET ANNUEL DE PERFORMANCES Programme n° 218 161 -->
 
 Le premier objectif du programme s’inscrit dans l’axe 1. Recouvrant l’action n° 03 « Promotion des politiques économique et financière », il vise à améliorer l’information des publics. Mis en œuvre par le service de la communication du secrétariat général, il comporte un indicateur mesurant le « taux de reconnaissance des projets ou actions ministériels par le grand public ». Le deuxième objectif du programme « Améliorer la qualité des prestations de conseil et d’audit », qui illustre l’axe 2, traduit le souci de développer les démarches qualité dans les structures d’expertise et de contrôle rattachées au programme. Dans ce cadre, une priorité est accordée à la satisfaction des attentes des commanditaires, notamment en matière de contrôle, d’audit et d’expertise juridique. Cet objectif est porté par les actions n° 02 « Expertise, audit, évaluation et contrôle » et n° 04 « Contribution au respect du droit et à la sécurité juridique ». Le troisième objectif du programme, qui vise à mettre en œuvre une gestion personnalisée des ressources humaines et la promotion de la diversité, illustre l’importance attachée à la dynamisation des ressources humaines dans les services et directions accueillant majoritairement des agents relevant de la gestion du secrétariat général. Elle se traduit notamment par la recherche d’une gestion individualisée des agents (entretien professionnel), d’une adaptation de leurs compétences à l’évolution actuelle ou prévisible des emplois, au travers notamment de la formation tout au long de la vie, ainsi que d’une amplification de l’effort de recrutement et d’insertion des personnes handicapées, en lien avec les autres actions développées par les ministères en faveur de la diversité (recrutement par la voie du PACTE, mise en œuvre des classes préparatoires intégrées). Cette politique de ressources humaines, commune aux ministères, est déclinée dans l’ensemble des services au travers de trois indicateurs transversaux : « Nombre d’entretiens d’évaluation et d’entretiens professionnels réalisés au premier trimestre sur l’effectif total », « Part des agents de catégorie C ayant suivi au moins une formation dans l’année » et « Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987 ». Cet objectif est à relier à l’action n° 01 « État-major, médiation et politiques transversales » et à l’axe 1. Les ministères ont engagé une politique volontariste de lutte contre les discriminations et de promotion de la diversité et de l’égalité professionnelle. Cette politique amène à revisiter un grand nombre de procédures RH et s’appuie notamment sur un processus de formation à ces thématiques de tous les managers et de tous les responsables RH (soit plus de 35 000 personnes) sur trois ans. Les ministères ont ainsi obtenu le label « diversité » délivré par l’AFNOR pour trois ans. Ce sont les premières administrations d’État à obtenir cette distinction. Visant à assurer à l’ensemble des agents un environnement de travail adapté et à favoriser une bonne articulation entre vie professionnelle et personnelle, le quatrième objectif « Améliorer les conditions d’emploi, de travail et de vie des agents et de leur famille par la mise en œuvre de prestations d’action sociale adaptées » est composé d’un indicateur représentant les trois secteurs principaux de l’action sociale : la restauration collective, l’aide au logement (pour les familles les plus modestes) et les prestations « vacances enfants ». Cet objectif que porte l’action n° 01 du programme s’inscrit dans les axes 1 et 3. Le souci d’efficience de la gestion est traduit par le cinquième objectif de maîtrise du coût des fonctions support. Cet objectif d’optimisation des fonctions soutien des ministères renvoie aux gains d’efficacité que permet notamment la rationalisation des processus d’achat et de gestion des ressources. Il comporte quatre indicateurs : un indicateur sur les gains réalisés à l’appui de la politique de globalisation et de standardisation des achats, menée par le service des achats de l’État, engagé dans un mouvement d’élargissement de son champ d’intervention ; un indicateur sur la gestion des ressources humaines, dans le contexte d’une profonde réorganisation de la fonction RH portée par le secrétariat général ; un indicateur d’efficience bureautique et un indicateur d’efficience immobilière. Cet objectif, porté par l’action n° 05 « prestations d’appui et de support », correspond à l’axe 3.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Conduite et pilotage des politiques économique et financière Programme n° 218 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 <!-- tableau id=p162-t150 pages=162 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -5131,7 +4982,6 @@ Le premier objectif du programme s’inscrit dans l’axe 1. Recouvrant l’acti
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 Conduite et pilotage des politiques économique et financière 163 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5164,7 +5014,6 @@ Le premier objectif du programme s’inscrit dans l’axe 1. Recouvrant l’acti
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5195,7 +5044,6 @@ Le premier objectif du programme s’inscrit dans l’axe 1. Recouvrant l’acti
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 Conduite et pilotage des politiques économique et financière 165 -->
 
 <!-- tableau id=p165-t237 pages=165 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5223,7 +5071,6 @@ Le premier objectif du programme s’inscrit dans l’axe 1. Recouvrant l’acti
 <!-- /tableau -->
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -5253,7 +5100,6 @@ Action n° 04 (2,46 %)
 Action n° 05 (47,28 %)
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 218 Conduite et pilotage des politiques économique et financière 167 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5286,7 +5132,6 @@ Placé sous la responsabilité du secrétaire général, le programme, qui compr
 - les cabinets des ministres et des secrétaires d’État, y compris celui du ministère de la fonction publique, - les services du secrétariat général, reconfiguré en mai 2010 et intégrant désormais le service de la communication (SIRCOM) et les services de l’ex-direction des personnels et de l’adaptation de l’environnement professionnel (DPAEP). Sont également rattachés au secrétaire général le délégué interministériel à l’intelligence économique, un coordonnateur ministériel à l’intelligence économique et une mission « Parlement européen ». Le Secrétaire général exerce personnellement les fonctions de Haut fonctionnaire de défense et de sécurité (HFDS), - le service du médiateur, - des corps d’inspection et de contrôle : inspection générale des finances (IGF) et contrôle général économique et financier (CGEFI), - la direction des affaires juridiques (DAJ).
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 En outre, trois associations détentrices d’un droit exclusif concourent, au profit de l’ensemble des agents, à la réalisation des prestations sociales dans les domaines de la restauration (AGRAF, principalement à Paris), du logement (ALPAF) et des loisirs (EPAF). Sont également rattachés au programme six services à compétence nationale (SCN) :
 
@@ -5323,7 +5168,6 @@ ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
 ACTION n° 05 : Prestations d’appui et support
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 218 Conduite et pilotage des politiques économique et financière 169 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -5346,7 +5190,6 @@ Cette action vise d’une part à développer et à promouvoir l’unité et la 
 - en vue d’améliorer les performances de ces systèmes, il suscite et, le cas échéant, pilote des projets structurants de convergence sur des domaines transversaux des systèmes d’information des ministères et coordonne les travaux sur la création de nouveaux services de mutualisation des fonctions informatiques au sein des ministères. La politique ministérielle de gestion des ressources humaines vise à adapter de façon continue les effectifs, emplois et compétences à l'évolution des missions et de leurs conditions d’exercice, à promouvoir une gestion individualisée et plus qualitative des ressources humaines ainsi qu’à favoriser le dialogue social. Son pilotage, assuré par le secrétaire général et son adjointe, qui a rang de directeur d’administration centrale, comporte notamment la détermination du cadre dans lequel doivent s'inscrire les actions menées par les directions en matière de gestion prévisionnelle des ressources humaines et de formation. Le secrétaire général et la DRH conduisent par ailleurs le dialogue social aux niveaux ministériel et de l’administration centrale dans l’ensemble des domaines relevant de leur compétence. Ils garantissent l’exercice des droits syndicaux. Ils sont chargés de la définition de la politique de l’encadrement supérieur ainsi que de sa gestion prévisionnelle et personnalisée. Ils sont chargés des politiques ministérielles en matière de diversité, d’égalité professionnelle et d’insertion des personnes handicapées. Ils assurent également le pilotage du développement de projets transversaux liés à la gestion des ressources humaines en liaison avec les directions. La direction des ressources humaines élabore la politique d’action sociale conduite pour l’ensemble des agents des ministères, titulaires et non titulaires, en activité ou retraités, ainsi que la politique de santé et de sécurité au travail pour l’ensemble des agents, titulaires ou non titulaires, en activité. Elle anime ces politiques et veille à leur mise en œuvre. A ce titre, elle anime et coordonne l’action du conseil national et des conseils départementaux de l’action sociale, des organes de liaison propres à l’action sociale des directions à réseau des ministères et des comités d’hygiène et de sécurité ministériels, départementaux, inter-directionnels et spéciaux. Elle assure le pilotage et le fonctionnement des réseaux compétents dans ces domaines et assure également la représentation des ministères au sein des instances interministérielles. Elle gère le budget alloué aux politiques ministérielles d’action sociale, de santé et de sécurité au travail, assure le contrôle de gestion en la matière et la direction d’investissement sur les projets immobiliers la concernant. Elle veille à la mise en œuvre des prestations d’action sociale interministérielles et ministérielles, en particulier dans les domaines du service social, de la petite enfance, de la restauration, du logement, des vacances et des loisirs, et assure la tutelle des associations régies par la loi du 1er juillet 1901 auxquelles la gestion de certaines des dites prestations a été confiée à titre exclusif. Elle est chargée de la mise en œuvre, pour les agents des ministères, du dispositif de protection sociale complémentaire, et en assure le suivi. Les affaires financières sont pilotées par le secrétaire général qui assure la synthèse des budgets des ministères. En liaison avec les directeurs, les chefs de service et les responsables de programme, il conduit la procédure de préparation budgétaire pour l’ensemble des programmes des ministères et propose aux ministres des arbitrages relatifs aux emplois et aux crédits. Il suit l’exécution des programmes budgétaires relevant des ministères. Il contribue à la définition des modalités d’évaluation et du contrôle de gestion dans les services, en coordonne la mise en place et en assure le pilotage. Cette démarche s’appuie notamment sur le volet performance des programmes relevant des ministères. Le secrétaire général coordonne au niveau ministériel la mise en œuvre des nouveaux processus et systèmes d’information budgétaires et comptables. Il assure des prestations spécifiques de gestion budgétaire et financière, en dépenses et en recettes. Il préside le comité ministériel d’audit et assure la coordination et le suivi des audits internes que programme cette instance. Élaborées par le secrétaire général, les orientations stratégiques de la politique immobilière ministérielle sont conduites au profit de l’ensemble des directions des ministères et visent à :
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - définir et coordonner la stratégie d’implantation et de maintenance du parc immobilier ;
 
@@ -5359,7 +5202,6 @@ Le service du haut fonctionnaire de défense et de sécurité placé sous la res
 Le service à compétence nationale TRACFIN a pour missions de recueillir et de traiter le renseignement permettant de lutter contre le blanchiment de l’argent, les circuits financiers clandestins et le financement du terrorisme. Pour ce faire, il anime et coordonne en tant que de besoin, aux niveaux national et international, les moyens d’investigation dont disposent les administrations ou services relevant des ministères économique et financier. Il participe à l’étude des mesures à mettre en œuvre pour faire échec aux circuits financiers clandestins, au blanchiment de l’argent et au financement du terrorisme et développe en relation avec les directions concernées l’action internationale.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 218 Conduite et pilotage des politiques économique et financière 171 -->
 
 Créé en 2009 dans le cadre de la RGPP et rattaché au ministre du budget, des comptes publics et de la réforme de l’État, le service des achats de l’État (SAE) a pour mission d’étendre à l’ensemble des ministères les principes de professionnalisation et de mutualisation mis en œuvre depuis 2005 par l’agence centrale des achats (ACA) pour les ministères économique et financier. Le SAE est un acteur essentiel au service de l’efficacité de la politique d’achat. Il est chargé de définir les stratégies d’achat dans le domaine des achats courants et de l’alimentation de la filière achat. Son action permet de générer d’importants gains quantitatifs et qualitatifs. Il a également pour objectif de mieux prendre en compte les critères de développement durable dans les achats publics ainsi que de faciliter l’accès des PME à la commande publique. ACTION n° 02 Expertise, audit, évaluation et contrôle
 
@@ -5396,7 +5238,6 @@ Cette action, mise en œuvre par le service de la communication, poursuit deux f
 -assurer la communication sur les politiques publiques ministérielles par tout vecteur et support de communication, - garantir la cohérence de la communication en veillant à la coordination et à la complémentarité des opérations conduites à ce titre. Cette action peut concerner tant le grand public que des publics spécialisés, à la fois externes (entreprises, collectivités territoriales, relais professionnels et sociaux, etc.) et internes (les agents, les cadres, etc.).
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Afin d’atteindre ces finalités, le SIRCOM s’appuie sur la combinaison de quatre moyens d’action principaux que sont :
 
@@ -5415,7 +5256,6 @@ Cette action vise quatre finalités :
 -assurer une réglementation simple et efficace ; - livrer une expertise opérationnelle ; - défendre l’État au contentieux ; - diffuser l’information juridique. Ces finalités mobilisent cinq domaines d’activité : l’élaboration du droit interne et la transposition du droit communautaire de la commande publique ; l’expertise et le conseil juridiques ; les activités contentieuses ; la coordination juridique ministérielle ; les études et publications. L’action est mise en œuvre par la direction des affaires juridiques (DAJ) qui intervient au profit de l’ensemble des administrations publiques : les directions et services des ministères économique et financier et de la fonction publique, les autres administrations de l’État et leurs établissements publics, les acteurs de l’achat public (fournisseurs, prestataires de service, entreprises, notamment les PME, collectivités locales), ainsi que les agents des ministères financiers (protection juridique dans le cadre de la loi du 13 juillet 1983).
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 218 Conduite et pilotage des politiques économique et financière 173 -->
 
 La DAJ assure une fonction normative, contentieuse, d’expertise et de coordination :
 
@@ -5428,14 +5268,12 @@ Les services centraux et déconcentrés des ministères économique et financier
 Le service de l’environnement professionnel (secrétariat général) assure l’ensemble des fonctions support de l’administration centrale et des cabinets ministériels, soit en qualité de prestataire de services dans les domaines informatique, logistique et immobilier, soit en recourant à des acteurs extérieurs qu’il pilote et contrôle. La sous-direction de l’informatique des services centraux conçoit et met en œuvre pour les services centraux, et en concertation avec eux, la politique de développement des technologies de l’information, de la téléphonie et du travail en réseau. Elle apporte conseil et expertise dans ces domaines. Elle coordonne et anime le réseau des correspondants informatiques. Elle assure l’équipement des services centraux ; elle met en place, exploite et administre les systèmes. Elle bâtit, gère et pilote les infrastructures de réseaux et de télécommunications. Elle concourt à la mise en œuvre de projets ministériels. La sous-direction « cadre de vie » conçoit et met en œuvre la politique immobilière de l’administration centrale (notamment le schéma d’implantation des services) et assure l’exploitation et la maintenance des ouvrages, des équipements et des infrastructures techniques implantés dans les bâtiments. Elle est chargée de la gestion administrative, financière et technique de son parc immobilier.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Conduite et pilotage des politiques économique et financière Programme n° 218 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Elle assure la préservation du cadre de vie de l’administration centrale (sécurité des personnes et des biens, accueil physique et téléphonique, gestion des espaces communs). Elle conçoit les actions et met en œuvre les moyens logistiques nécessaires au bon fonctionnement de l’administration centrale et des hôtels ministériels. Elle définit, en liaison avec le service des achats de l’État, la politique d’achat dans son domaine de compétence, est responsable des marchés de l’administration et des marchés ministériels qui lui sont confiés. Elle définit la politique documentaire et archivistique de l’administration centrale, gère ses ressources documentaires et ses archives. Elle assure le service de traduction ministériel. La sous-direction des ressources humaines de l’administration centrale (direction des ressources humaines du secrétariat général) assure la gestion des personnels appartenant aux corps d’administration centrale et celle des personnels non titulaires de l’administration centrale ; elle détermine le volume des recrutements. Elle assure ou participe à la gestion d’autres personnels. Sous réserve des attributions de la délégation à l’encadrement supérieur, elle élabore la politique de formation pour l’administration centrale, anime et coordonne les travaux de gestion prévisionnelle des emplois, des effectifs et des compétences pour les personnels dont elle assure la gestion et définit son champ de compétences, les règles générales de gestion en veillant à leur respect par les directions et services. Elle favorise les évolutions professionnelles des agents. Le centre de prestations financières (CPFI), mis en place au 1er janvier 2010 (chantier RGPP), vise à optimiser dans un cadre rationalisé l’organisation de fonctions financières très éclatées jusqu’ici. Il permet de mutualiser les meilleures pratiques financières des services afin d’accroître la qualité, de générer des gains de productivité et de favoriser le déploiement dans des conditions optimales de l’application CHORUS. Il est chargé d’assurer des activités budgétaires et financières pour le compte des services centraux des ministères et, le cas échéant, de service à compétence nationale et autorités administratives indépendantes relevant des deux ministères, ainsi que de services d’autres ministères. Fonctions d’appui au niveau ministériel
 
 Parallèlement, le secrétariat général exerce des fonctions d’appui au bénéfice de l’ensemble des programmes des deux ministères, voire au bénéfice de l’ensemble des administrations de l’État. En matière immobilière, le secrétariat général assure pour le compte des directions des prestations de maîtrise d’ouvrage, d’assistance à la maîtrise d’ouvrage et d’expertise. En outre, il est compétent pour toutes les opérations supérieures à trois millions d’euros et celles intéressant plusieurs directions. L’institut de la gestion publique et du développement économique (IGPDE), service à compétence nationale rattaché au secrétariat général, définit l’essentiel de l’offre de formation inter-directionnelle et ouvre un certain nombre de ses actions aux fonctionnaires des autres départements ministériels. Au-delà de son activité de préparation aux concours et examens pour l’ensemble des agents des deux ministères et d’autres administrations, l’IGPDE est un des principaux opérateurs ministériels de formation permanente aux savoirs et aux métiers de base de l’administration, aux domaines de la gestion publique (LOLF, applications budgétaires, marchés publics, gestion des ressources humaines), du management ou de l’économie. L’IGPDE s’attache, plus particulièrement, à accompagner le mouvement de modernisation en développant son offre sur des métiers émergents et stratégiques (contrôle de gestion, achat, etc.). Il développe par ailleurs, conformément à sa mission, une action envers des publics externes (autres ministères, organismes publics, société civile) sur les thématiques de la gestion publique et du développement économique. Il organise ainsi diverses manifestations, sous forme d’ateliers, séminaires, colloques, etc., ne ressortissant pas de la formation classique mais porteuses d’innovation.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 218 Conduite et pilotage des politiques économique et financière 175 -->
 
 ### Fonctions de soutien spécifique de deux directions à réseaux
 
@@ -5444,7 +5282,6 @@ Le service commun des laboratoires (SCL), service à compétence nationale ratta
 -améliorer la qualité du service rendu en renforçant la réactivité du SCL en terme de réduction des délais d’analyse, d’accompagnement des services des deux directions générales, de développement de la recherche et de suivi de sa politique qualité ; - conforter la mise en place du réseau commun, rationaliser son organisation et son fonctionnement grâce au développement de son outil informatique, à l’optimisation de son organisation et à l’effort porté sur la visibilité de son réseau ; - réunir les conditions de l’efficacité, améliorer le suivi de son activité, de ses performances, de ses coûts au travers d’indicateurs fiabilisés.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5479,7 +5316,6 @@ Précisions méthodologiques
 L’amélioration de la qualité des services rendus à destination des usagers internes aux ministères ou à destination des usagers externes (grand public, autres administrations, entreprises, etc.) constitue l’axe stratégique n° 2 du programme. En effet, la qualité des prestations de services dispensées constitue un enjeu majeur de la performance du programme 218, mais également de l’ensemble des programmes bénéficiaires de ces prestations ; elle constitue de ce fait un enjeu important pour la performance globale des programmes ministériels, dans le cadre des fonctions transversales portées par le programme 218 (voire extra-ministériels, s’agissant des prestations interministérielles comme celles de la DAJ). Cet objectif, rattaché à plusieurs actions du programme, traduit donc la priorité accordée à l’écoute des attentes des commanditaires et au suivi de l’impact des prestations mises en œuvre, tout particulièrement en matière de contrôle, d’audit et d’expertise juridique.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 177 -->
 
 Compte tenu de la diversité de ces prestations et de l’hétérogénéité de leurs destinataires, un indicateur composé de trois sous-indicateurs mesurant le taux de satisfaction des commanditaires pour chacun des trois types de prestations est associé à cet objectif :
 
@@ -5504,14 +5340,12 @@ Précisions méthodologiques
 - la réactivité du service (délais), - la qualité du dialogue, - la qualité de l’information et la pertinence des analyses, - le caractère opérationnel des observations et recommandations. La satisfaction est mesurée sur une échelle à quatre niveaux (« non satisfait », « plutôt satisfait », « satisfait », « très satisfait »). Jusqu’en 2010, n’étaient retenus pour le calcul que les deux niveaux supérieurs. A compter de 2011, le mode de calcul de l’indicateur est modifié, pour se caler sur la méthode de l’IGF. Pour le PAP 2012, la série a été reconstituée et les résultats 2009 et 2010 recalculés. Source des données : CGEFI (3) sous-indicateur de la DAJ : L’indicateur, limité en 2009 aux ministères économique et financier, concerne depuis 2010 la totalité des consultations juridiques adressées par note à tous les bénéficiaires du secteur public (hors cabinets de Bercy) : ministères et autres entités et institutions publiques. Les consultations sont accompagnées d’un questionnaire d’évaluation proposant quatre niveaux de satisfaction : « très satisfaction », « insuffisant », « satisfaisant », « très satisfaisant ». Chaque niveau de satisfaction est affecté d’une note allant de 0 (très insuffisant) à 3 (très satisfaisant). Le sous-indicateur est la moyenne des notes obtenues ramenée à 100. Source des données : DAJ
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 3 : Mettre en oeuvre une gestion personnalisée des ressources humaines
 
 La recherche d’un meilleur exercice des missions, dans un contexte marqué par de nombreuses réformes et le développement d'une culture de la performance, combinée à la volonté de mieux prendre en compte les besoins et les aspirations professionnels des agents, conduisent l'administration à développer une gestion plus qualitative et individualisée des ressources humaines. Cette approche, porteuse de plus de transparence et de responsabilisation pour les services comme pour les agents, facilite l’appropriation de la culture du résultat. Elle vise à donner à chaque agent les moyens d’adapter ses compétences à l’évolution de ses fonctions, d’exprimer ses aspirations professionnelles et d’avoir une meilleure lisibilité sur ses perspectives d’évolution professionnelle. L’entretien annuel d’évaluation, remplacé progressivement par l’entretien professionnel depuis 2009, est un élément essentiel de cette approche plus individualisée de la gestion des ressources humaines. Ce dialogue direct et régulier permet d’aborder la situation de l’agent, son environnement et son évolution professionnels, ainsi que ses besoins de formation. L’entretien permet aussi d’évaluer les agents et de fixer leurs objectifs pour l’année en cours, dont la réalisation sera prise en compte dans sa prochaine évaluation. De ce fait, il importe que ces entretiens aient lieu en début d’année. Par ailleurs, dans un contexte de forte évolution des métiers, la formation doit permettre à chaque agent de s’adapter à l’évolution de ses fonctions et de l’organisation du service, de se préparer à un nouvel emploi, d’accroître ses compétences ou d’en acquérir de nouvelles pour faciliter son évolution professionnelle. La finalité poursuivie est de mieux intégrer la formation continue tout au long de la vie professionnelle, dans la gestion des parcours et l’exercice des responsabilités managériales. Le développement d’une gestion plus qualitative et personnalisée des ressources humaines trouve également sa traduction dans la politique volontariste conduite par les ministères en faveur de l’insertion des travailleurs handicapés. Au-delà de l’effort financier depuis longtemps réalisé en faveur de l’insertion et du renforcement des actions d’information, de formation et de sensibilisation de tous les publics (notamment de la sphère ressources humaines), les ministères se sont engagés à accroître très significativement les recrutements de personnes handicapées dans le cadre d’un plan pluriannuel pour la période 2008-2012. Pour cet objectif, trois indicateurs ont été retenus. Le premier indicateur porte sur l’entretien d’évaluation ou professionnel. Tout en affichant un objectif d’amélioration volontariste par rapport à la réalisation 2010, la prévision 2011 est actualisée à hauteur de 65 % pour tenir compte du contexte de réforme ministériel. Les fusions et restructurations de services mises en œuvre dans le cadre de la RGPP, seront en effet susceptibles d’entraîner de nouveaux décalages dans le temps dans la tenue des entretiens, comme cela a pu être le cas au cours des années précédentes. Les principaux effets induits par la RGPP devant être atténués à partir de 2012, la prévision 2012 a été adaptée en conséquence. Elle a été fixée à 72 %. La cible 2013, maintenue à 80 %, constitue en elle-même un objectif de haut niveau compte tenu des difficultés pratiques, difficilement contournables, rencontrées dans l’application du dispositif. En effet, plusieurs situations peuvent gêner la tenue de l’entretien dans le délai requis : le retour en cours d’année d’agents ayant suivi une formation initiale, l’absence de certains agents (départs à la retraite, détachements, mises à disposition, congés maladie…). Le deuxième indicateur concerne la formation continue des agents de catégorie C, qui représentaient au 1er janvier 2010, 36 % des effectifs des ministères économique et financier, et pour lesquels ont été engagées, depuis 2004, des mesures spécifiques visant à développer leur formation. Les actions de formation continue mises en œuvre pour ces agents répondent à trois grands objectifs : améliorer l’exercice de leur métier, leur permettre de s’inscrire dans les démarches de changement dans les meilleures conditions, les aider à acquérir individuellement des compétences nouvelles pour faciliter leur évolution de carrière. Le contenu et l’ampleur de ces actions est donc largement dépendant de la réalisation de grands projets structurants liés aux évolutions des techniques et procédures « métier » ainsi qu’à la mise en œuvre de la RGPP (par exemple création de la DGFiP, avec la mise en place des services des impôts des particuliers et des entreprises, refonte des outils et processus budgétaires, nouveaux systèmes d’information RH…). Faire en sorte que 70 % des agents de catégorie C suivent chaque année une action de formation dans les différents services des ministères économique et financier représente un enjeu fort. Cet objectif n’a pu être atteint en 2009 et 2010. Le contexte de réorganisation des services, qui impacte la plupart des agents des ministères économique et financier, rend nécessaire de ramener la prévision 2011 à 65 %, les cibles 2012 et 2013 étant fixées respectivement à 67,5 % et 70 %. Par ailleurs, l’expérimentation d’un nouvel indicateur permettant d’apprécier si les objectifs pédagogiques assignés à un stage ont bien été atteints se poursuit. Le troisième indicateur présente le taux d’emploi des personnes handicapées au sein des ministères. La politique ministérielle engagée depuis plusieurs années en faveur de l’insertion des personnes handicapées, qui s’inscrit pleinement dans les orientations de la circulaire du Premier ministre du 27 décembre 2010, a permis une progression constante des recrutements de travailleurs handicapés. Ainsi, sur l’ensemble des agents recrutés par les ministères, la proportion des personnes handicapées a fortement progressé. Elles représentent en moyenne 7 % des recrutements en 2008 et 2009, contre 4,1 % en 2007. Toutefois, malgré une politique de recrutement volontariste menée dans le cadre du plan pluriannuel 2008-2012, le taux d’emploi des personnes handicapées au sein des ministères économique et financier n’a pas évolué avec la même dynamique. Il s’établit à 4,93 % en 2010 contre 4,67 % en 2007. Cette évolution mesurée est due à l’augmentation très sensible du nombre des départs en retraite, quasi équivalent au volume des recrutements réalisés sur la même période. Au regard des effectifs des classes d’âges susceptibles de partir en retraite au cours des prochaines années, la prévision 2011, fixée à 5,75 %, reste ambitieuse. Ce taux devrait cependant être approché grâce aux actions qui continueront d’être développées par les ministères au cours des prochaines années. Elles devraient ainsi permettre aux ministères de respecter le taux légal d’emploi de 6 % en 2012 et de maintenir ce taux en 2013.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 179 -->
 
 ### INDICATEUR 3.1 : Nombre d’entretiens d’évaluation et d’entretiens professionnels réalisés au premier trimestre rapporté à l’effectif total
 
@@ -5550,7 +5384,6 @@ Cet indicateur doit permettre de mesurer les efforts des ministères économique
 - au dénominateur : effectif total des agents de catégorie C (titulaires et contractuels) en fonction au 31 décembre de l’année. Source des données : Secrétariat général.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 3.3 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987
 
@@ -5575,7 +5408,6 @@ La réalisation 2010 communiquée dans le RAP 2010 (4,76 %) était provisoire. L
 L’action sociale ministérielle participe à la politique de gestion des ressources humaines. Elle regroupe l’ensemble des prestations destinées à améliorer, directement ou indirectement, les conditions d’emploi, de travail et de vie des agents et de leurs familles, notamment en les aidant à faire face à diverses situations difficiles et en leur facilitant l’accès à des services collectifs. Leurs caractéristiques ainsi que leurs conditions d’octroi et de tarification les rendent accessibles à l’ensemble des agents, en particulier ceux qui ont des revenus modestes. L’indicateur retenu est composé de trois sous-indicateurs qui illustrent trois principaux domaines d’intervention : la restauration collective, l’aide au logement et les vacances-enfants. Le développement de l’accès des agents à des solutions de restauration collective constitue une priorité, conformément aux choix effectués dans le cadre de l’action sociale interministérielle. Les leviers d’action spécifiques sont les suivants : le maintien et la rationalisation des structures de restauration collectives, la poursuite d’une politique active de restauration interministérielle, par le biais notamment des restaurants inter-administratifs (RIA), le développement d’une politique de conventionnement avec les structures de restauration collective publiques ou privées. Ces actions doivent notamment accompagner l’évolution de la répartition des effectifs sur le territoire et se réalisent à des tarifs harmonisés, conformes à la politique sociale ministérielle. La restauration collective représente ainsi le budget le plus important de l’action sociale (environ 30 %) ; chaque année, de l’ordre de dix millions de repas sont servis par environ 1 000 structures de restauration. La politique d’aide au logement constitue un axe important de l’action sociale ministérielle. Elle se décline en réservations de logements et diverses prestations d’aides et de prêts. L’un des objectifs de cette politique est de faciliter l’installation des agents nouvellement recrutés ou qui font l’objet d’une promotion entraînant une mutation. Parmi les agents nouvellement recrutés, un nombre important est affecté dans les zones à fort potentiel économique où les prix de l’immobilier ont atteint un niveau élevé. En outre, certaines promotions (passage à la catégorie supérieure) se traduisent par un changement de résidence nécessitant un relogement. Une aide spécifique intitulée « aide à la première installation » (API) qui doit être mise en paiement dans un délai rapide (inférieur ou égal à 15 jours) facilite l’accès au logement de ces catégories d’agents.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 181 -->
 
 Enfin, le troisième domaine concerne l’accès des catégories de personnel les plus modestes aux prestations « vacances-enfants ». Ainsi, la tarification des prestations de séjours en colonies de vacances prend en compte le montant des revenus des familles pour permettre aux enfants des agents relevant des catégories les plus modestes d’accéder à des séjours à des prix réduits, sans pénaliser pour autant l’accès des enfants des autres catégories de personnels. Pour 2012 et 2013, les taux fixés confirment la poursuite de l’effort engagé au cours des dernières années pour favoriser l’accès des agents à une solution de restauration collective, tout en tenant compte, toutefois, d’une inflexion de cette progression. La part des agents disposant d’une solution de restauration collective atteignant désormais un niveau élevé, sa progression se poursuivra, mais selon un rythme moins soutenu, comme cela est déjà le cas sur les dernières années. Pour l’indicateur logement, la cible fixée pour les années à venir, qui progresse de manière plus modérée par rapport aux très bons résultats déjà obtenus, traduit néanmoins la volonté de poursuivre les efforts engagés pour l’amélioration du traitement des dossiers afin de toujours mieux accompagner l’installation des agents nouvellement recrutés ou mutés. Enfin, la cible fixée à l’objectif du secteur vacances-enfants vise, au regard de son objet, à confirmer qu’au moins 50 % des familles bénéficiaires appartiennent bien aux six premières tranches de quotient familial fiscal (sur une grille qui en compte 12). L’objectif n’est pas, comme pour les autres indicateurs, d’atteindre une cible évolutive mais plutôt de veiller, en tendance, à la composante sociale de cet indicateur.
 
@@ -5606,7 +5438,6 @@ Précisions méthodologiques
 - au dénominateur, du nombre total de familles inscrites. Les « inscrits » recensent les familles qui ont déposé une demande d’inscription à une prestation « vacances enfants » pour la période considérée, quelle que soit leur tranche d’appartenance. Le quotient familial fiscal mensuel est l’élément déterminant du calcul du tarif du séjour. Le seuil de la 6ème tranche tarifaire de la grille EPAF) a été retenu car il correspond à un revenu net mensuel d’environ 3 000 euros pour une famille avec deux enfants, soit environ trois fois le montant du SMIC (valeur nette au 1er janvier 2011) ou bien deux fois le salaire médian ;
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Source des données : elles sont respectivement issues du secrétariat général, de l’Association pour le logement du personnel des administrations financières (ALPAF) pour la mise en œuvre de la prestation « aide au logement », et de l’Association éducation plein air finances (EPAF) pour la mise en œuvre de la prestation « vacances enfants ». Ces deux associations, qui disposent d’un droit exclusif, sont liées aux ministères par une convention d’objectifs et de moyens. OBJECTIF n° 5 : Maîtriser le coût des fonctions support
 
@@ -5641,7 +5472,6 @@ Plusieurs chantiers importants sont actuellement conduits pour professionnaliser
 - généralisation de dispositifs d’accompagnement de la mobilité interne et externe.
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 183 -->
 
 Les résultats obtenus en 2010 permettent d’ajuster les prévisions 2011 et 2012 dans le sens d’une amélioration attendue du taux d’efficience de la fonction RH ministérielle, mais de plus faible ampleur. En effet, plusieurs facteurs permanents sur les prochaines années, militent pour une progression raisonnée de l’indicateur :
 
@@ -5672,7 +5502,6 @@ Les conseils de modernisation des politiques publiques des 12 décembre 2007 et 
 Par ailleurs, les dépenses d’entretien courant, de maintenance préventive et de travaux d’aménagement légers sont rationalisées dans le cadre de marchés pluriannuels.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 S’agissant de l’entretien lourd, le lancement de nouvelles opérations d’importance, telles que la rénovation des systèmes de sécurité incendie, le renouvellement du câblage informatique de bâtiments et la réfection des restaurants, est programmé pour les années à venir. Une grande partie des travaux d’entretien lourd a vocation à être prise en charge sur le programme 309 « Entretien des bâtiments de l’État ».
 
@@ -5726,7 +5555,6 @@ indicateur transversal
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 Conduite et pilotage des politiques économique et financière 185 -->
 
 Précisions méthodologiques
 
@@ -5766,12 +5594,10 @@ Précisions méthodologiques
 Périmètre : les chiffres mentionnés ici concernent le périmètre de l’administration centrale des ministères économique et financier (immeubles domaniaux et locatifs). Attention : non compris le champ Emploi (surfaces, effectif) à compter de la prévision actualisée 2011, en raison de la modification du périmètre ministériel intervenue en novembre 2010. L’administration centrale des ministères économique et financier ne conduit plus la stratégie sur le devenir et l’occupation des implantations du champ Emploi. Surfaces : les surfaces SHON (surface hors œuvre nette), SUB (surface utile brute) et SUN (surface utile nette) sont calculées conformément aux notes du service France Domaine concernant les définitions des surfaces, mesurages d’occupation et ratios. Effectifs : effectif physique logé dans l’ensemble du parc concerné y compris prestataires, hors agents techniques des services généraux. L’évolution entre 2009 et 2010 de l’effectif hébergé s’explique notamment par la montée en puissance de l’opérateur national de paye, qui a été créé en 2007 et compte dans ses surfaces 400 postes de travail installés (y compris consultants) en 2010 contre 170 fin 2009. La prévision actualisée 2011 tient compte de la sortie du périmètre des ministères économique et financier de l’Emploi, qui représentaient 363 personnes hébergées en 2010 contre 170 fin 2009. A partir de 2012 seront accueillis dans le parc immobilier d’administration centrale deux services à compétence nationale rattachés à la Douane. Ainsi, le Service national de la douane judiciaire (SNDJ) et la Direction nationale du renseignement et des enquêtes douanières (DNRED) s’installeront en 2012 dans le futur immeuble d’Ivry-sur-Seine, aux côtés de services d’administration centrale. Leurs 560 agents sont pris en compte dans les effectifs du parc immobilier en 2013. Commentaires techniques : L’entretien courant est de la responsabilité de l’administration occupante. Il recouvre ici l’exploitation-maintenance (préventive et corrective) relevant de l’occupant, les travaux d’aménagement et les travaux courants, pour l’ensemble des bâtiments domaniaux et locatifs gérés par l’administration centrale des ministères économique et financier.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conduite et pilotage des politiques économique et financière Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 L’entretien lourd est de la responsabilité de l’Etat propriétaire. Il correspond ici aux opérations au profit d’immeubles domaniaux imputables sur le programme 309 « Entretien des bâtiments de l’Etat » (hors plan de relance) depuis sa création par la LFI 2009. Les ressources du programme 309 sont en 2011 et suivants. Les prévisions sont calculées à partir de ces ressources. La charte de gestion du programme 309 donne, par type d’équipement ou de service, la répartition entre responsabilité de l’administration occupante et responsabilité de l’Etat propriétaire. Ce ratio est calculé en divisant le coût de l’entretien lourd (enveloppe 309) par la Surface utile brute (SUB). Sa forte augmentation prévue entre 2010 et 2013 s’explique à la fois par l’augmentation de l’enveloppe de l’entretien lourd et par la diminution des surfaces. L’enveloppe du programme 309 « Entretien des bâtiments de l’Etat » a vocation à financer à terme l’ensemble des travaux et de la maintenance relevant du propriétaire. Elle augmente mécaniquement dans la mesure où elle est calculée sur la base de 20% du montant des loyers budgétaires en 2011 (et suivants) contre 16 % en 2010. En outre, l’assiette (loyers budgétaires) augmentera significativement à compter de 2012 en raison de l’arrivée du loyer budgétaire d’Ivry (estimé à 8-9 M€). Ce double phénomène aboutit à estimer l’enveloppe dédiée à l’entretien-propriétaire à près de 24 M€ en 2013. Compte tenu du vieillissement naturel du parc domanial et des investissements nécessaires en matière de performance énergétique des bâtiments, l’hypothèse retenue est que cette enveloppe sera intégralement consommée. En ce qui concerne la Surface utile brute (SUB), les chiffres 2011 et suivants tiennent compte de la sortie du périmètre des ministères économique et financier de l’Emploi, qui représentait une surface de 8 571 m² en 2010. Par ailleurs, le travail de densification des espaces préconisé par France Domaine et l’installation dans l’immeuble d’Ivry en 2012 permettent d’abandonner de nombreuses surfaces locatives : Catalogne, Tour de Lyon, Reuilly, Diderot, Bervil, etc. Aussi, la SUB passera globalement de plus de 425 000 m² à 389 000 m² (estimation) en 2013. L’évolution de l’assiette (SUB) impacte les ratios entretien courant / SUB et entretien lourd / SUB. Les travaux structurants sont ceux qui ont pour objet de changer radicalement l’usage d’un immeuble. Source des données : Secrétariat général
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 187 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5806,7 +5632,6 @@ L’entretien lourd est de la responsabilité de l’Etat propriétaire. Il corr
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p188-t149 pages=188 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -5864,7 +5689,6 @@ Le programme connaît une évolution de son plafond d’emplois par rapport à 2
 Pour l’année 2012, l’évolution des effectifs est retracée dans les tableaux ci-après.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 189 -->
 
 <!-- tableau id=p189-t135 pages=189 -->
 - **Titre** : HYPOTHÈSES DE SORTIE
@@ -5922,7 +5746,6 @@ Les dates moyennes d’entrée sont estimées au 25 mai pour les agents de toute
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les effectifs des services à compétence nationale rattachés au programme sont retracés sur la ligne « Autres » :
 
@@ -5989,7 +5812,6 @@ Les principales dépenses reprises dans la rubrique « Autres » sont les suivan
 - 0,89 M€ de rachat de jours CET ;
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 191 -->
 
 - 0,23 M€ d’indemnités de départ volontaires ;
 
@@ -6038,7 +5860,6 @@ Une enveloppe de 1,3 M€ a été prévue pour le programme au titre des mesures
 - la mise en œuvre de réformes statutaires telles que le grade à accès fonctionnel (GRAF) pour la catégorie A+, le nouvel espace statutaire de la filière technique et de la filière sociale de la catégorie B.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -6091,7 +5912,6 @@ Ces crédits de titre 2 sont estimés à 8,01 M€. Ce montant correspond notamm
 - au financement de certaines prestations de l’action sociale interministérielle. Ces crédits de titre 2, dont le montant s’est élevé en 2010 à 1,86 M€ pour l’ensemble des ministères économique et financier, permettent la mise en œuvre de prestations interministérielles à réglementation commune (prestations individuelles dont le principe, les modalités et le taux sont fixés par le ministère de la Fonction publique mais gérées par chaque ministère et financées sur son budget propre). Il s’agit d’aides à la famille (aide aux parents en repos accompagnés de leurs enfants) et d’allocations aux parents d’enfants handicapés (enfants handicapés de moins de 20 ans et enfants infirmes poursuivant des études). Au titre des autres dépenses figure le financement d’aides pécuniaires, pour un montant prévu en 2012 de 3,40 M€. Il s’agit de secours d’urgence non remboursables attribués aux agents confrontés à un ou des événements ayant pour conséquence de déstabiliser gravement leur budget (2,94 M€ de dépenses en 2010, payées sur crédits de titre 2, au bénéfice de 2 120 agents, soit un montant moyen de 1 388 euros).
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 193 -->
 
 <!-- tableau id=p193-t274 pages=193 -->
 - **Titre** : ACTION SOCIALE – HORS TITRE 2
@@ -6114,7 +5934,6 @@ Cinq millions d'euros seront répartis sur des actions prioritaires, telles que 
 3) La participation de l’État-employeur en matière de protection sociale complémentaire de ses personnels, actifs et retraités, est fixée à 19 M€ maximum ; elle a vocation à bénéficier à l’intégralité des personnels du périmètre « finances ».
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 4) S’agissant des prestations « vacances », les 55 000 bénéficiaires concernent les personnels actifs et leurs familles, (les enfants participant à des séjours en centres de vacances), ainsi que les retraités.
 
@@ -6144,7 +5963,6 @@ Cinq millions d'euros seront répartis sur des actions prioritaires, telles que 
 Périmètre : les chiffres mentionnés ici concernent le périmètre de l’administration centrale des ministères économique et financier (immeubles domaniaux et locatifs, sauf mention contraire), non compris les implantations relevant du champ Emploi. Au-delà de cet effet de périmètre, la variation des surfaces SHON et SUB s’explique également par les changements de baux prévus dans le cadre du schéma d’implantation défini pour l’administration centrale. (1) Surfaces : les surfaces SHON (surface hors œuvre nette), SUB (surface utile brute) et SUN (surface utile nette) sont calculées conformément aux notes du service France Domaine concernant les définitions des surfaces, mesurages d’occupation et ratios. (2) Effectif : effectif physique logé dans l’ensemble du parc concerné, y compris prestataires, hors agents techniques des services généraux. (3) L’entretien courant est de la responsabilité de l’administration occupante. Il recouvre ici l’exploitation-maintenance (préventive et corrective) relevant de l’occupant, les travaux d’aménagement et les travaux courants, pour l’ensemble des bâtiments domaniaux et locatifs gérés par l’administration centrale des ministères économique et financier. (4) L’entretien lourd est de la responsabilité de l’État propriétaire. Il correspond ici aux opérations au profit d’immeubles domaniaux imputées sur le programme 309 « Entretien des bâtiments de l’État » (hors plan de relance). (5) Les crédits affectés pour l’entretien lourd du parc domanial sont inscrits sur le programme 309. En raison de la prise en compte du parc domanial seul, le ratio entretien / SUB est logiquement différent de celui indiqué à l’indicateur 5.4 du volet performance qui comptabilise tout le parc. (6) Les travaux structurants sont ceux qui ont pour objet de changer radicalement l’usage d’un immeuble.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 195 -->
 
 <!-- tableau id=p195-t150 pages=195 -->
 - **Titre** : RATIO D’EFFICIENCE BUREAUTIQUE
@@ -6158,7 +5976,6 @@ Périmètre : les chiffres mentionnés ici concernent le périmètre de l’admi
 Conformément aux principes retenus pour l’établissement de cet indicateur figurant dans les différents programmes, les nombres indiqués correspondent aux postes de travail des agents rattachés au programme 218, et non à l’ensemble des postes de travail de l’administration centrale gérés par la sous-direction de l’informatique du service de l’environnement professionnel du secrétariat général des ministères économique et financier.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p196-t173 pages=196 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6194,7 +6011,6 @@ Conformément aux principes retenus pour l’établissement de cet indicateur fi
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Le montant des engagements non couverts par des paiements à fin 2010 s’établit à 272,7 M€ à périmètre 2012. En raison d'une exécution prévisionnelle en AE 2011 inférieure aux crédits disponibles du fait de l’échelonnement pluriannuel de la consommation des tranches fonctionnelles d’investissement, la prévision du solde des engagements non couverts par des CP devrait s'établir fin 2012 à 382,8 M€.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 197 -->
 
 Cette prévision de solde est liée principalement :
 
@@ -6205,7 +6021,6 @@ Cette prévision de solde est liée principalement :
 - aux conventions passées par le service du haut fonctionnaire de défense et de sécurité pour permettre le financement des remboursements réalisés au profit des opérateurs de communication pour la mise en place des interceptions légales (art. D. 98-7 IV a et b du code des postes et des communications électroniques).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6247,7 +6062,6 @@ Les crédits de fonctionnement de l’action n° 01 retracent, pour l’essentie
 Le montant des crédits d’action sociale, de santé et sécurité au travail répartis à ce stade est de 171,38 M€ en AE et en CP. Cinq millions d'euros supplémentaires seront répartis sur des actions prioritaires, ce qui portera ce montant à 176,38 M€ en AE et en CP en crédits de fonctionnement.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 199 -->
 
 a) Crédits relatifs aux politiques d’action sociale (152,13 M€ en AE et CP)
 
@@ -6286,7 +6100,6 @@ En 2012, 18,35 M€ seront destinés aux comités d’hygiène, de sécurité et
 Créé dans le cadre de la révision générale des politiques publiques (RGPP), le service des achats de l’État (SAE) est chargé de définir et de mettre en œuvre la politique des achats courants de l’ensemble des administrations. Il anime aussi le programme de professionnalisation des opérateurs et la mission d'appui à la gestion du parc automobile. Ce service, doté du statut de service à compétence nationale, est placé sous l’autorité du ministre chargé du budget.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La dotation attribuée à ce service permettra de financer :
 
@@ -6336,7 +6149,6 @@ Les crédits relatifs aux opérations financières concernent des prêts sociaux
 Cette action regroupe les services d’inspection et de contrôle des ministères économique et financier (services de l’inspection générale des finances et du contrôle général économique et financier).
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 201 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6382,7 +6194,6 @@ L’action n° 03 « Promotion de l’action des politiques économique et finan
 Au service des cabinets des ministres et secrétaires d’État, qui en sont les principaux utilisateurs, le SIRCOM vient également en appui des autres directions de Bercy dont la plupart disposent de leurs propres ressources en communication.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les moyens de fonctionnement courant du SIRCOM, correspondant aux prestations logistiques gérées par le service de l’environnement professionnel du secrétariat général des ministères économique et financier (déplacements professionnels, reprographie, affranchissement, fournitures de bureau, informatique…) restent regroupés sur l’action n°05 « Prestations d’appui et de support ».
 
@@ -6405,7 +6216,6 @@ Les principales actions programmées en 2012 sont les suivantes : 1) Les campagn
 La prévision des recettes rattachées au fonds de concours « Attribution de produits provenant de la rémunération de services rendus par le SIRCOM », qui concernent la rémunération des prestations de cession de licences de réutilisation de données de la base informatique relative aux prix des carburants, s’établit pour 2012 à 150 000 €. Aucune prévision de rattachement de fonds de concours relative à la participation de tiers aux campagnes de communication menées par le SIRCOM n’est envisagée pour 2012 à ce stade.
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 203 -->
 
 <!-- tableau id=p203-t151 pages=203 -->
 - **Titre** : ACTION n° 04 : Contribution au respect du droit et à la sécurité juridique
@@ -6449,7 +6259,6 @@ Les crédits de fonctionnement inscrits sur l’action n° 04 représentent les 
 - rémunération des experts juridiques ponctuellement sollicités par la DAJ dans le cadre de sa mission de conseil (0,4 M€). La dotation en CP de 5,04 M€ inclut, pour 3 M€, les dépenses annuelles prévues au titre de la cinquième année d’exécution du marché passé pour le recrutement d’avocats et avoués.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 De manière générale, l’évaluation de la dépense est particulièrement difficile en matière de frais de justice, la DAJ ne pouvant apprécier, pour une année donnée, le nombre de contentieux à naître, leur typologie, leur complexité ainsi que leur durée. Néanmoins, une augmentation des dépenses obligatoires est anticipée sur 2012 et conduit à une répartition des crédits du programme majorant les AE et CP de l’action n°04 par rapport aux montants 2011 (3 M€ en AE et 4,9 M€ en CP). Il s’agit principalement des dépenses suivantes :
 
@@ -6497,7 +6306,6 @@ Les dépenses de fonctionnement courant (titre 3), inscrites sur l’action n°0
 La sous-direction de l’informatique du service de l’environnement professionnel du secrétariat général conçoit et met en œuvre, pour les directions et services de l’administration centrale, et en concertation avec elles, la politique de développement des technologies de l’information, de l’informatique, de la téléphonie et du travail en réseau.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 205 -->
 
 ### a) Les dépenses de fonctionnement courant
 
@@ -6530,7 +6338,6 @@ Les efforts entrepris les années précédentes permettent de stabiliser le nive
 - postes de travail : 0,56 M€ en AE et CP - impression et reprographie : 0,68 M€ en AE et CP - assistance aux utilisateurs : 1,2 M€ en AE et 1,21 M€ en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les dépenses relatives aux postes de travail et à l’assistance aux utilisateurs devraient être réduites par rapport aux exercices antérieurs mais un certain niveau de dépense demeure toutefois incompressible sur les marchés en cours.
 
@@ -6567,7 +6374,6 @@ L’application MaRHS est le SIRH (Système d’Information de gestion des Resso
 Les services centraux des ministères hébergent 14.341 agents et occupent une surface de 381.214 m² en SUB (surface utile brute). Le ratio d’occupation (surface par agent), calculé par rapport à la surface de bureaux (SUN, surface utile nette), s’établit à 14,2 m²/agent en 2011. Il devrait être ramené à 14,1 en 2012.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 207 -->
 
 Les crédits de fonctionnement consacrés à la gestion immobilière couvrent l’ensemble des dépenses relatives au fonctionnement courant du patrimoine immobilier de l’administration centrale des ministères économique et financier.
 
@@ -6606,7 +6412,6 @@ Les dépenses de logistique sont caractérisées par leur hétérogénéité mai
 Les dépenses courantes de logistique sont de deux natures : la première est liée aux locaux et la seconde correspond à un ensemble de prestations de soutien et d’appui permettant aux services centraux de fonctionner au quotidien. Elles se déclinent en 11 activités.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p208-t113 pages=208 -->
 |  | Nature des dépenses | Activités détaillées (en M€) | AE | CP |
@@ -6645,7 +6450,6 @@ Elles représentent une dotation de 3,92 M€ en AE et de 3,72 M€ en CP géré
 Service à compétence nationale rattaché à la direction des ressources humaines du secrétariat général des ministères économique et financier, l’IGPDE assure la quasi-totalité de l’effort de formation continue de l’administration centrale de ces ministères. L’institut ouvre également ses formations aux autres ministères, notamment pour accompagner la mise en œuvre de réformes majeures (LOLF, Chorus, marchés publics, application « POEMS » pour le pilotage des emplois et de la masse salariale …) ou pour renforcer les compétences dans les domaines de l’économie et de la gestion publique (audit comptable et financier, contrôle de gestion, RH …). Une part importante de l’activité ouverte aux autres départements ministériels relève de la préparation aux concours (PENA, ENA, IRA).
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière JUSTIFICATION AU PREMIER EURO Programme n° 218 209 -->
 
 ### Les dépenses du service à compétence nationale TRACFIN (0,52 M€ en AE et CP)
 
@@ -6699,7 +6503,6 @@ Les dépenses d’investissement se répartissent entre :
 - les dépenses d’investissement sur le projet MaRHS : 0,4 M€ en AE et 0,3 M€ en CP. Elles concernent principalement la production de logiciels en interne dans le cadre du développement de ce projet.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conduite et pilotage des politiques économique et financière Programme n° 218 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### 2) La sous-direction du cadre de vie du service de l’environnement professionnel du secrétariat général (secteur logistique – 0,36 M€ en AE et CP)
 
@@ -6723,7 +6526,6 @@ Les dépenses d’intervention (titre 6) représentent 6,19 M€ en AE et 8,79 M
 - de contributions financières diverses (1,09 M€ en AE et en CP) effectuées par le secrétariat général qui recouvre la participation des ministères économique et financier au fonctionnement du groupement d’intérêt public « Centre d’accueil de la presse étrangère » (CAPE), aux fédérations syndicales ainsi que la subvention à l’Agence nationale pour l’indemnisation des Français d’outre-mer (ANIFOM) et au conseil supérieur de la formation et de la recherche stratégiques (CSFRS).
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 211 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6902,7 +6704,6 @@ TRAVAIL, EMPLOI ET SANTÉ
 TRAVAIL, EMPLOI ET SANTÉ
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p212-t147 pages=212 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -6941,7 +6742,6 @@ TRAVAIL, EMPLOI ET SANTÉ
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 213 -->
 
 ### OBSERVATIONS
 
@@ -6980,7 +6780,6 @@ Les actions du programme portent les fonctions de soutien mutualisées qui ont v
 - la répartition de la fonction informatique est réalisée à l’aide d’une clé prévisionnelle établie à partir de dépenses prévisionnelles directes (dotation de fonctionnement et projets dédiés) et de dépenses indirectes (personnel et fonctionnement) calculées au prorata du nombre de postes informatiques en service pour les dépenses indivises d’informatiques et du nombre de postes téléphoniques pour les dépenses indivises de téléphonie ;
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conduite et pilotage des politiques économique et financière Programme n° 218 ANALYSE DES COÛTS PLF 2012 -->
 
 - la répartition de la fonction « logistique » s’effectue à l’aide d’une clé prévisionnelle établie à partir de dépenses prévisionnelles directes (dotation globale de fonctionnement, dépenses du parc automobile et dépenses spécifiques) et de dépenses indirectes (personnel et fonctionnement) calculées au prorata du nombre d’agents en fonction dans les services centraux ;
 
@@ -7019,7 +6818,6 @@ Sur ces 674,8 M€ :
 - les 3,6 % restant correspondent principalement à des prestations de service à destination de structures n’appartenant pas aux périmètres ministériels du MINEFI, du MBCPRE et du ministère de la Fonction publique et qui ne peuvent donc faire l’objet d’un déversement dans le cadre de la comptabilité d’analyse des coûts. Au regard des crédits du programme, ce sont donc 551,6 M€ qui sont ventilés en externe vers les programmes de politique publique des ministères économique et financier, soit 61,7 % des crédits et ressources non budgétaires inscrits au programme (62,9 % en PLF 2011).
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques économique et financière ANALYSE DES COÛTS Programme n° 218 215 -->
 
 Il convient également de souligner que le responsable du programme s’attache à affiner les modalités d’évaluation des crédits à déverser en améliorant la connaissance des dépenses prévisionnelles directes. L’identification précise des dépenses effectuées par les services prestataires du secrétariat général va faire l’objet d’une évolution par la mise en place progressive d’une affectation des dépenses en lien avec le référentiel d’activité du programme ; dans le cadre du PLF 2012, les dépenses de communication ont d’ores et déjà été définies selon ce mode d’attribution de la dépense.
 
@@ -7028,7 +6826,6 @@ Il convient également de souligner que le responsable du programme s’attache 
 # PROGRAMME 302
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2012 Facilitation et sécurisation des échanges Programme n° 302 217 -->
 
 ### PROGRAMME 302
 
@@ -7048,7 +6845,6 @@ Il convient également de souligner que le responsable du programme s’attache 
 <!-- /sommaire -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -7061,7 +6857,6 @@ Il convient également de souligner que le responsable du programme s’attache 
 Le programme 302 « Facilitation et sécurisation des échanges » regroupe l’ensemble des activités de la direction générale des douanes et droits indirects (DGDDI) depuis 2011. La douane évolue dans un environnement en constante mutation. Dans l'exercice de ses missions, elle doit donc faire preuve d'une capacité d'adaptation permanente. L'ouverture des économies, la libéralisation des échanges, la modification des frontières ont rendu plus que jamais nécessaire une administration douanière modernisée pour réguler les échanges. L'action de la DGDDI s'inscrit dans un environnement désormais globalisé qui dépasse très clairement les frontières nationales et européennes. Le volume des échanges internationaux a plus que doublé au cours des dix dernières années. Les attentes en termes de sécurité et de protection des citoyens sont fortes, de même que les attentes des opérateurs économiques en matière de fluidité des opérations de dédouanement. La DGDDI se doit de favoriser la compétitivité des entreprises et de contribuer à l'attractivité du territoire, à travers des prestations de qualité. Dans le domaine de la lutte contre la fraude, la DGDDI doit faire face à des organisations de fraude imaginatives et à une menace plurielle. Elle doit y répondre en faisant évoluer ses métiers et ses méthodes afin de prendre en compte l'ensemble des risques inhérents au développement d'une économie moderne. Elle doit également considérer les risques liés aux nouvelles sources d'acquisition et aux nouveaux vecteurs d'approvisionnement (Internet, fret express). Par ailleurs, le contexte européen est depuis longtemps un facteur structurant des activités de la DGDDI du fait des principes de libre circulation des personnes, des marchandises et des capitaux au sein de l'espace communautaire. Ce principe trouve une traduction directe sur le plan juridique avec le code des douanes communautaire et le développement de l’interopérabilité des systèmes douaniers européens. Dans ce contexte évolutif, la douane a élaboré une vision stratégique à moyen terme, afin de mettre en perspective des évolutions souhaitées au regard de son identité, de ses missions et de ses modes de fonctionnement et de préciser les chantiers à conduire. Tel était l'objet du contrat pluriannuel de performance 2009-2011. Cette démarche sera poursuivie dans le cadre de l'élaboration du prochain document stratégique pour la période 2012-2013 qui s'inscrira dans la continuité du précédent, avec la poursuite des efforts de modernisation entrepris dans le cadre de la révision générale des politiques publiques (RGPP). Il s'agira notamment de poursuivre et d'approfondir les mesures largement engagées (dématérialisation des procédures, adaptation du réseau de surveillance aux axes de fraude...) et de mettre en œuvre des mesures nouvelles comme l'intégration des formalités préalables au dédouanement dans une logique de guichet unique ou la mutualisation de la fonction « ressource humaine » à travers les centres de services des ressources humaines (CSRH). L'année 2012 sera consacrée à l'approfondissement des engagements suivants : 1) Le premier engagement de la DGDDI est de se positionner comme administration de service et repose sur la personnalisation des prestations offertes, la qualité du service rendu et la confiance raisonnée. En conformité avec les nouvelles orientations communautaires et internationales, la DGDDI s’est engagée, avec le statut d’opérateur économique agréé, dans une démarche d’accréditation des entreprises afin d’apprécier leur fiabilité et de moduler en conséquence les facilités octroyées et les contrôles effectués.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 302 Facilitation et sécurisation des échanges 219 -->
 
 En outre, la DGDDI poursuit le processus de dématérialisation des procédures et prépare le guichet unique national. Ce guichet devra recevoir l'ensemble des documents dématérialisés liés aux réglementations que la DGDDI met en œuvre pour le compte d'autres administrations. La DGDDI complète cette démarche en s'engageant à coordonner les interventions des différentes administrations compétentes lors du franchissement de la frontière en un seul lieu et en une seule fois (objectif communautaire de « one stop shop »). 2) Le deuxième engagement de la DGDDI est d'être une administration fiscale moderne. La mission fiscale comprend la détermination de l'assiette, le contrôle et le recouvrement des contributions perçues par la DGDDI. Il s’agit également d’adapter la fiscalité indirecte aux nouveaux enjeux environnementaux, de moderniser la relation avec le contribuable et de prendre des mesures pour diminuer le coût de perception fiscale. L’émergence des problématiques de développement durable conduit la fiscalité à évoluer. Dans ce cadre, la DGDDI, dont le savoir-faire et la compétence pour les perceptions sur les marchandises sont connus, se positionne comme une administration fiscale de référence, en étroite coopération avec l’ensemble de ses partenaires administratifs et les opérateurs économiques. Elle est ainsi notamment chargée de recouvrer la fiscalité énergétique et environnementale (taxe générale sur les activités polluantes) et s’est vue confier la perception de la future écotaxe poids lourds. Cette modernisation importante doit s’accompagner de relations nouvelles avec le contribuable. Ainsi, ce dernier doit aujourd’hui pouvoir déclarer selon des modalités simples, fluides et bénéficier de ses droits dans des délais raisonnables, sans pour autant obérer les capacités de contrôle des services. A cet égard, la lutte contre la fraude fiscale s’inscrit naturellement comme un objectif à part entière dans la performance d’ensemble de la DGDDI. A ces objectifs d’adaptation et de modernisation de l’impôt, qu’il s’agisse de la déclaration, de la perception ou du remboursement, s’ajoute l’objectif majeur d’efficience afin d’offrir à la collectivité un service efficace au juste coût. Ce devoir d’efficience conduit la DGDDI à poursuivre ses efforts en matière de rationalisation des processus d’établissement de l’assiette, de recouvrement, de contrôle et donc de diminution de son taux d’intervention qui s'établit en 2010 à seulement 0,51 %. 3) Le troisième engagement de la DGDDI est d'être une administration d'action et de protection pour une régulation efficace et dissuasive. Les circuits de fraude se sont fortement déterritorialisés avec l'utilisation de nouvelles technologies. La réponse passe désormais pour partie par la coopération internationale et par une logique de réseau tant en matière de douane administrative que judiciaire. Il s'agit d'empêcher l’entrée, la circulation ou la sortie du territoire national de marchandises prohibées, ne faisant pas l’objet d’échanges identifiés : armes, stupéfiants, espèces menacées, contrefaçons, mais aussi ressources issues du blanchiment d’activités illicites, déchets, marchandises ne respectant pas un embargo. Cette vigilance doit porter sur les normes techniques ou sanitaires, sur les dispositions fiscales, sur les droits de la propriété intellectuelle, et plus généralement sur l’ensemble des règles édictées en France et au niveau communautaire qui, à l’occasion de la circulation d’une marchandise, peuvent être ignorées ou contournées. Administration de régulation des échanges, la douane doit assurer le meilleur niveau de protection sur le commerce déclaré et favoriser une harmonisation européenne des contrôles. Administration de protection du territoire et notamment de ses points d’entrée et de sortie, la douane doit prévenir du mieux possible les mouvements occultes et empêcher que des réseaux criminels ou terroristes n’en tirent profit. La démarche d’analyse de risque et de ciblage est privilégiée, afin de réaliser des contrôles plus efficaces, moins nombreux mais portant sur les aspects les plus sensibles à la fraude. La coordination et l'échange d'informations visent aussi une efficacité optimale des actions de prévention en direction des entreprises et des consommateurs. Les cinq objectifs du programme sont les suivants :
 
@@ -7076,7 +6871,6 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 - maîtriser les coûts de gestion de la douane (objectif n° 5).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Facilitation et sécurisation des échanges Programme n° 302 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 <!-- tableau id=p220-t128 pages=220 -->
 | RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |
@@ -7098,7 +6892,6 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- /tableau -->
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 302 Facilitation et sécurisation des échanges 221 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7133,7 +6926,6 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -7166,7 +6958,6 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 302 Facilitation et sécurisation des échanges 223 -->
 
 <!-- tableau id=p223-t237 pages=223 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -7191,7 +6982,6 @@ En outre, la DGDDI poursuit le processus de dématérialisation des procédures 
 <!-- /tableau -->
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -7224,7 +7014,6 @@ Action n° 06 (17,52 %)
 Action n° 07 (3,65 %)
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 302 Facilitation et sécurisation des échanges 225 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7249,7 +7038,6 @@ Le programme est organisé en six actions :
 - l’action « Perception des droits et taxes » permet d’assurer le recouvrement des droits et taxes perçus par la douane, qui constituent des recettes de l’État, des organismes de sécurité sociale, de l’Union européenne et des collectivités territoriales.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -7266,7 +7054,6 @@ ACTION n° 06 : Soutien des services opérationnels
 ACTION n° 07 : Perception des droits et taxes
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 302 Facilitation et sécurisation des échanges 227 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -7287,7 +7074,6 @@ En outre, la DGDDI est également présente au sein de la mission interministér
 La principale modalité d’action consiste à exercer des contrôles sur les flux de marchandises en vue de vérifier leur situation au regard des réglementations douanières ou fiscales. Les brigades de surveillance douanière présentes sur les frontières terrestres, portuaires, aéroportuaires ainsi que sur les axes et nœuds routiers et autoroutiers majeurs jouent un rôle efficace dans ce domaine et conservent une forte capacité de réaction en situation de crise (crises sanitaires, sécuritaires, financières et économiques). Elles développent un travail de coordination de leurs interventions à partir de logiques d’axes de circulation ou de zones de contrôle.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 Au niveau régional, les services régionaux d’enquête (SRE) exercent une compétence, selon une logique géographique, en matière de contrôles douaniers et fiscaux.
 
@@ -7304,7 +7090,6 @@ Pour répondre au nouveau défi que constituent les ventes de produits prohibés
 Enfin, la loi d’orientation et de programmation pour la performance de la sécurité intérieure de 2011 (LOPPSI 2) a apporté plusieurs réponses juridiques susceptibles de contribuer au succès de cette action, notamment un accès aux images et enregistrements des dispositifs de vidéoprotection, la possibilité de créer ou de participer à des équipes communes d’enquête et de procéder à des investigations en France et à l’étranger en association avec des douaniers d’un ou de plusieurs États membres, et la possibilité de saisir des biens et avoirs (sommes, comptes bancaires, véhicules de luxe, etc.) provenant directement ou indirectement d’un trafic de stupéfiants.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 302 Facilitation et sécurisation des échanges 229 -->
 
 ### ACTION n° 03 Préservation de la sécurité et de la sûreté de l’espace national et européen
 
@@ -7329,7 +7114,6 @@ Les moyens navals et aériens sont actuellement renouvelés ou modernisés, avec
 Le renouvellement en cours de l'ensemble de la flotte des avions de la DGDDI permettra à terme une nette amélioration de l'implication de la composante aérienne dans tous les types de trafics. Dotés de senseurs de nouvelle génération intégrés dans un système de mission modulaire et évolutif, les futurs avions auront la capacité de mener simultanément plusieurs missions. Le premier avion d'une flotte de 8 avions de nouvelle génération sera mis en service en 2012.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 04 Promotion des échanges internationaux et qualité du dédouanement
 
@@ -7346,7 +7130,6 @@ L’action est conduite autour de quatre axes :
 Dans un contexte de concurrence commerciale accrue, la douane doit aujourd'hui répondre avec réactivité aux demandes des entreprises. Elle met en œuvre avec le secteur privé de nouveaux partenariats, à l’image des conventions avec les fédérations et organismes professionnels (TLF, CGPME, FNTR, UBIFRANCE) afin de développer l’information et le conseil aux entreprises adhérentes, ou du « pack PME » en cours d’élaboration par la douane et TLF, conçu comme un vade-mecum recensant les procédures douanières, les simplifications des formalités à l’importation et à l’exportation, les aspects de sécurisation de la chaîne logistique et de traçabilité des flux d’information. La mission des grandes entreprises (MGE) est devenue au sein de la DGDDI l’interlocuteur privilégié des 96 groupes qui représentent près de 47 % du commerce extérieur français hors Union européenne. Elle les conduit à adopter le statut d’opérateur économique agréé (OEA) et d’exportateur agréé et à rationaliser leurs flux en concentrant leur dédouanement et en ramenant en France les opérations de dédouanement que certains groupes avaient localisé dans d’autres États membres. Cette offre est complétée depuis 2009 par une démarche auprès des PME, qui représentent 97 % des 100 000 entreprises exportatrices françaises mais qui ont été particulièrement affectées par la crise économique. Ce plan d’action vise à répondre aux besoins des PME en terme d’information, d’accompagnement personnalisé au travers d’entretiens (811 PME en ont bénéficié en 2009, 1 531 en 2011, et 2 000 sont prévues en 2012), et de simplification des procédures. Chaque entreprise dispose désormais d‘un référent unique douanier (RUD) qui la conseille et l’accompagne dans la mise en place et le fonctionnement des procédures ;
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 302 Facilitation et sécurisation des échanges 231 -->
 
 ### - achever le processus de dématérialisation des procédures et préparer le guichet unique national.
 
@@ -7365,7 +7148,6 @@ La DGDDI produit le chiffre du commerce extérieur français et doit donc dispos
 La mission grandes entreprises et la mission PME s’appuient sur les pôles action économique des directions régionales, au sein desquels est constituée une cellule conseil aux entreprises. Par ailleurs, le réseau des bureaux de douane a été resserré pour s’adapter à la réalité des enjeux économiques. Il repose sur une nouvelle typologie : les bureaux principaux, dotés de toutes les fonctionnalités (gestion des procédures, ciblage des contrôles sur les enjeux de lutte contre la fraude, vérification documentaire et physique des marchandises)
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 et les bureaux de contrôle (ou de fiscalité ouverts au dédouanement) qui n’ont que la fonction de vérification documentaire et physique mais fonctionnent en réseau avec les bureaux principaux. ACTION n° 05 Fiscalité douanière, énergétique et environnementale
 
@@ -7378,7 +7160,6 @@ La DGDDI participe à la création de l’écotaxe poids lourds aux côtés du m
 La DGDDI accompagne le développement de la fiscalité environnementale. Elle participe déjà au maintien de la biodiversité en luttant contre les trafics d’espèces menacées et à la protection de l’environnement par la lutte contre le trafic de déchets et la détection aérienne des pollutions marines. Elle a vocation à devenir l’administration de référence pour répondre avec efficacité aux nouvelles exigences environnementales. Plus de la moitié des taxes liées à l’environnement sont d’ores et déjà perçues par la DGDDI, à travers les taxes intérieures sur la consommation de produits énergétiques (produits pétroliers, gaz naturel, charbon, électricité) et la plupart des composantes de la taxe générale sur les activités polluantes (déchets, huiles de base, lessives et matériaux d’extraction). Traduction de l’un des engagements du Grenelle de l’environnement, l’écotaxe poids lourds doit s’appliquer aux véhicules circulant sur le réseau routier national non concédé et une partie du réseau local. Elle tend à réduire les impacts environnementaux du transport routier de marchandises tout en permettant de financer les nouvelles infrastructures d’une politique de transport durable. La modernisation de la fiscalité douanière est un autre enjeu fort afin que les opérateurs puissent disposer de procédures simples, fluides et sécurisées. Depuis le 1er janvier 2011, le téléservice EMCS-GAMMA a permis la dématérialisation des titres de mouvements de produits soumis à accises (alcools, tabacs et produits énergétiques) dans l’ensemble de l’Union européenne. Le téléservice GILDA permettra également de dématérialiser les déclarations d’assiette d’un nombre croissant de taxes (impôt sur les spectacles, taxe sur les appareils automatiques, taxe sur les eaux minérales et les boissons non alcoolisées, etc.) Les mesures de simplifications se multiplient avec, par exemple, la suppression de la déclaration de profession en matière de débits de boissons, ou l’automatisation du visa des bordereaux de vente en détaxe dans les ports et aéroports.
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 302 Facilitation et sécurisation des échanges 233 -->
 
 La DGDDI a aussi un rôle de régulateur de certaines filières professionnelles :
 
@@ -7407,7 +7188,6 @@ commandement et secrétariat général des directions territoriales régionales,
 La rénovation de la gestion des ressources humaines et des pratiques managériales et l’adaptation de la politique de formation sont des conditions de la réussite de la démarche ambitieuse de modernisation dans laquelle la douane s’est engagée. En 2011, 100 % des agents des bureaux de douane devront avoir reçu une formation professionnelle aux nouveaux métiers du dédouanement. En outre, tous les cadres de proximité et intermédiaires ont été formés aux pratiques modernes de management et l’accent porte désormais sur la gestion des relations interpersonnelles. Les outils informatiques de management et de pilotage sont également modernisés. L’intranet Aladin NG proposera des informations plus accessibles (gestion électronique des données, moteur de recherche) et différenciées en fonction des « publics » d’agents (à travers la page « mon métier »). La DGDDI va également bâtir un système d’information décisionnel douanier (SIDD), c'est-à-dire un infocentre capable de collecter les données provenant des différentes applications métiers et support, de les placer dans un entrepôt commun de données, ces données étant alors homogènes, fiables et justifiables. Elles pourront être croisées, comparées, classées et restituées aux utilisateurs afin d’aider à la prise de décision. Le SIDD a vocation à devenir un outil important d’analyse et de pilotage de l’activité et de la performance des services. La DGDDI vise aussi une meilleure maîtrise de la gestion des moyens. Le dialogue de gestion entre l’administration centrale et les services déconcentrés permettant de fixer les budgets opérationnels de programme (BOP) a été progressivement renforcé et rénové. Des plans de performance sont élaborés par les responsables de BOP : ils s’inscrivent dans les orientations générales posées par le contrat pluriannuel de performance de la DGDDI et font l’objet d’échanges constructifs entre l’administration centrale et les responsables de BOP.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 De nouvelles modalités de calcul des dotations de crédits fondées sur des groupes de budgétisation couvrant l’ensemble des charges des services et reflétant leurs besoins en terme de fonctionnement et d’investissement offrent aux responsables de BOP une plus large autonomie et des moyens de piloter les moyens budgétaires mis à leur disposition. Certains sujets font l’objet d’une attention particulière. A titre d’exemple, le parc automobile connaît une politique nouvelle d’utilisation et de gestion des moyens, qui comprend la fixation de dotations de référence et des gammes de véhicules autorisés par catégorie de personnel et nature des services, la mutualisation et la rotation des véhicules entre services, et la définition de critères d’ancienneté et de kilométrage pour le renouvellement du parc. Le parc immobilier fait aussi l’objet d’une rationalisation dans le cadre de la nouvelle politique immobilière de l’État. Éléments caractéristiques et moyens mobilisés
 
@@ -7422,7 +7202,6 @@ La variété des droits et taxes recouvrés résulte de la diversité des missio
 Le réseau comptable secondaire de la DGDDI, aligné sur l’organisation territoriale de la douane en circonscriptions douanières régionales, compte quarante et une recettes régionales. Celles-ci assurent le recouvrement de l’ensemble des créances de la DGDDI liées à la gestion des droits et taxes, y compris la mise en œuvre des procédures de recouvrement forcé. L’ensemble de ces unités comptables est relié au système de dédouanement et de comptabilité informatisé, tant en métropole que dans les départements d’outre-mer. La totalité des opérations comptables est centralisée par le comptable principal du département du siège de chaque circonscription douanière. Ce réseau comptable de la DGDDI, constitué à l’issue d’un processus de concentration des activités comptables des bureaux de douane auprès des recettes régionales, répond à des objectifs de simplification pour les assujettis, de fiabilité par rapport à la certification des comptes de l’État et de gains de productivité pour l’administration.
 
 <!-- p. 235 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 235 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7443,7 +7222,6 @@ Organisation mondiale des douanes, Union européenne avec Europol ou l’Observa
 - le partage accru des informations et des évaluations des politiques dans ce domaine. Au niveau national, par son action, la DGDDI contribue aux orientations et stratégies interministérielles. L'une des principales orientations concerne la diminution significative de l'offre de produits illicites, par la mutualisation et le partage des moyens de lutte entre les services.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 La Mission interministérielle de lutte contre la drogue et la toxicomanie (MILDT) est responsable du suivi de la mise en œuvre de ces orientations, conformément à sa mission de coordination des administrations dans le domaine de la lutte contre la drogue et la toxicomanie. Le dernier rapport de l’ONU sur les drogues indique que les saisies mondiales d’herbe et de résine de cannabis ont atteint des niveaux record en 2008. Les saisies mondiales de cocaïne se sont stabilisées à 700 tonnes et celles d’opiacés (héroïne, morphine, opium) se sont élevées à 160 tonnes au cours de l’année 2008. En outre, les saisies mondiales d'amphétamine et de méthamphétamine sont restées à des niveaux élevés. Le bilan opérationnel de la DGDDI confirme ces grandes tendances : le cannabis, drogue la plus consommée en Europe, est également celle dont les quantités saisies sont les plus importantes. Les saisies douanières de cocaïne connaissent une forte augmentation, qui reflète la diffusion de ce produit au-delà des cercles habituels. Par ailleurs, la forte hausse des saisies de drogue de synthèse reflète l'augmentation et la diversification de l'offre mondiale dans ce domaine. Les résultats de la DGDDI des trois dernières années sont supérieurs à 300 M€. Il s’agit des trois meilleurs résultats depuis vingt ans. Le niveau de 340 M€ fixé pour 2012 constitue une cible ambitieuse mais les résultats obtenus début 2011 sont très encourageants. Ils tendent à confirmer la pertinence des orientations adoptées. La DGDDI a identifié deux facteurs qui constituent des évolutions majeures de son environnement d’activité et vont rendre plus difficiles les conditions d’intervention des services de contrôle. Il s’agit, d’une part, du démantèlement demandé par la Commission européenne des observatoires douaniers situés à Camphin-Lamain et de Saint-Aybert-Hensies à la frontière franco-belge et du Perthus et de Biriatou à la frontière franco-espagnole et, d’autre part, du développement du télépéage sans arrêt sur les autoroutes. Dans les deux cas, les moyens de transport ne ralentissant plus aux péages ou aux points de passage frontaliers situés sur des axes autoroutiers stratégiques pour la lutte contre la fraude douanière, les contrôles réalisés par les brigades ne peuvent rester statiques mais deviennent dynamiques, c’est-à-dire que les agents des douanes doivent eux-mêmes être en mouvement pour intercepter des véhicules. Cela appelle un renouvellement des schémas tactiques d’intervention, l’expérimentation de nouveaux outils (lecteur automatique de plaques d’immatriculation, vidéosurveillance autoroutière) et l’évaluation des moyens humains et matériels à engager (équipes de motocyclistes, véhicules d'intervention). En matière de tabacs
 
@@ -7460,7 +7238,6 @@ La DGDDI mène une action sur tous ces fronts et porte des coups importants cont
 Le phénomène de la contrefaçon représente aujourd’hui de 5 à 7 % du commerce mondial selon une étude de l’OCDE. Il touche désormais l’ensemble des secteurs de la vie économique, qu’il s’agisse du textile-habillement, de l’industrie du jouet, des médicaments, de la chimie, des produits culturels ou du secteur manufacturier des pièces détachées. En 2010, deux nouveaux secteurs sont apparus : la téléphonie mobile (475 000 articles saisis) et les produits alimentaires (576 000 articles saisis). L’Asie conforte sa position de première région de provenance de contrefaçons (70 % des produits saisis). La contrefaçon représente une menace pour les consommateurs et pour les entreprises, qu’il s’agisse de grandes marques ou de petites entreprises innovantes. La France est particulièrement exposée du fait de la notoriété de ses marques et de la créativité de ses entreprises dans les domaines artistiques. Une même tendance est observée en Europe, où la lutte contre la contrefaçon constitue une préoccupation importante qui s’est traduite par l’adoption d’un plan d’action pour la période 2009-2012. Il est estimé que la contrefaçon coûterait environ 100 000 emplois en Europe, dont 30 000 en France. Le commerce électronique est un vecteur privilégié d’approvisionnement en contrefaçons. Les saisies dans le fret express et postal ont porté en 2010 sur près d’un million d’articles. Pour mieux appréhender ce phénomène et encourager des réponses à l’échelle communautaire, la douane française a organisé en octobre 2010 un séminaire européen de lutte contre la cybercontrefaçon qui a donné lieu aux « Recommandations de La Villette » visant à une harmonisation internationale des réponses juridiques et répressives à ce nouveau vecteur de fraude. L’année 2012 sera placée sous le signe de la révision des législations nationale et communautaire afin de parvenir à une plus grande harmonisation des procédures. Au niveau national, la procédure de retenue devrait être étendue à tous les droits de propriété intellectuelle et à toutes les situations dans lesquelles les marchandises sont placées (alignement sur la réglementation communautaire) et ces marchandises pourraient alors être saisies. Au niveau communautaire, la procédure simplifiée pour les petits envois via Internet devrait être introduite et la procédure de destruction des marchandises contrefaisantes devrait s’appliquer dans tous les États. Parallèlement, le volet coopération avec les parties prenantes (titulaires de droits, autres administrations répressives, acteurs de l'Internet...), devrait être renforcé, à l’image du protocole signé en 2010 entre la DGDDI et la société PriceMinister en vue de prévenir et de réprimer les ventes de contrefaçons sur Internet.
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 237 -->
 
 ### INDICATEUR 1.1 : Contentieux à enjeu et saisies de stupéfiants et de tabacs ou de cigarettes de contrebande et de marchandises de contrefaçon
 
@@ -7481,7 +7258,6 @@ Précisions méthodologiques
 Source des données : système d’information de la DGDDI Mode de calcul : L'indicateur retraçant l'évolution des contentieux à enjeu est calculé à partir du nombre de dossiers contentieux réalisés dans les secteurs des stupéfiants (saisies de plus de 500 €), des tabacs (saisies de plus de 2 000 €), des contrefaçons (saisies de plus de 100 articles), des manquements à l’obligation déclarative (MOD) de sommes, titres ou valeurs lors du franchissement de frontières intra ou extra-communautaires (montant des sommes en jeu supérieur à 37 000 €), des armes de guerre ou de défense (saisies de plus de deux armes) et des articles saisis dans le cadre de la Convention de Washington sur le commerce international des espèces de faune et de flore sauvage menacées d'extinction (saisies de plus de 50 articles). La valeur des cigarettes et tabacs est obtenue en multipliant les quantités saisies par la valeur du produit en fonction de sa catégorie. Cette valorisation s’effectue selon un barème commun à tous les services. La valeur des stupéfiants est obtenue en multipliant les quantités saisies réelles effectives par la valeur du produit en fonction de sa catégorie (cocaïne, héroïne, cannabis, etc.). La valorisation des produits stupéfiants s’effectue selon un barème commun à tous les services. L'indicateur retraçant l'évolution du nombre d'articles de contrefaçon saisis ne comprend pas les contrefaçons de cigarettes et tabacs, qui sont reprises dans les indicateurs portant sur les cigarettes et tabacs. Ces indicateurs sont disponibles trimestriellement et annuellement, au niveau central et déconcentré.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 2 : Augmenter la vitesse de passage en douane
 
@@ -7504,7 +7280,6 @@ Précisions méthodologiques
 Source des données : système d’information de la DGDDI Mode de calcul : Le délai d'immobilisation est le temps qui s’écoule entre le moment où une déclaration en douane est validée par une entreprise dans un télé service douanier de dédouanement (DELTA C ou DELTA D) et le moment où cette déclaration obtient le statut « libéré » ou « marchandise non dédouanée ». Ce délai ne tient donc pas compte des aspects comptables non imputables au service (crédit en attente par exemple), et ne concerne que les déclarations dont le statut « libéré » ou « non dédouané » est obtenu dans la journée de leur dépôt, soit environ 96% de l'ensemble des déclarations DELTA C et DELTA D. L’indicateur est disponible trimestriellement et annuellement, au niveau central et déconcentré.
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 239 -->
 
 ### INDICATEUR 2.2 : Indice global de dématérialisation
 
@@ -7539,7 +7314,6 @@ Précisions méthodologiques
 Source des données : système d’information de la DGDDI Mode de calcul : L’indicateur ne concerne que les services de la surveillance. Il mesure le rapport entre le nombre d'heures consacrées à des missions opérationnelles et le nombre total d'heures dues. L'écart entre les deux provient des activités de support, y compris opérationnel (entraînement au tir, formation professionnelle, entretien des matériels...), des activités de gestion et d'encadrement, ou encore des absences diverses constatées, y compris les congés de maladie. Les données utilisées pour le calcul du numérateur et du dénominateur sont automatiquement extraites de la base SIGRID, elle-même alimentée par l’application de pilotage de l’activité des services de surveillance MATTHIEU. L’indicateur est disponible trimestriellement et annuellement, au niveau central et déconcentré.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 3.2 : Indice de contrôle de navires en mer pour 24 heures en mer
 
@@ -7581,7 +7355,6 @@ Précisions méthodologiques
 Source des données : système d’information de la DGDDI Mode de calcul : L'indicateur 4.1.1 calcule le ratio entre le montant des droits et taxes redressés et le nombre d’enquêtes réalisées a posteriori dans les entreprises par les services d’enquêtes régionaux et nationaux. Il est calculé automatiquement à partir des données provenant de l'application nationale de gestion du contentieux douanier. Il est disponible trimestriellement et annuellement, au niveau central et déconcentré. Afin de limiter l’effet amplificateur et atypique des affaires exceptionnelles, il est également présenté un indicateur 4.1.2 qui plafonne le montant unitaire des affaires à 1 M€ quel que soit leur montant au-delà de ce plafond.
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 302 Facilitation et sécurisation des échanges 241 -->
 
 ### INDICATEUR 4.2 : Efficacité du ciblage des déclarations de douane
 
@@ -7622,7 +7395,6 @@ Mode de calcul : L’indicateur comporte :
 - au dénominateur, le rendement des impôts gérés par l’administration douanière. L’indicateur est disponible seulement annuellement et nationalement. Il n’est pas calculable par taxe. Des travaux en ce sens sont en cours. Source des données : système d’information de la DGDDI.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7658,7 +7430,6 @@ Mode de calcul : L’indicateur comporte :
 <!-- /tableau -->
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 243 -->
 
 <!-- tableau id=p243-t137 pages=243 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -7717,7 +7488,6 @@ Total
 Toutes catégories confondues, 996 départs sont prévus, dont 600 au titre des départs en retraite et 190 au titre des autres départs définitifs.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les autres départs définitifs comportent notamment les radiations, les décès, les démissions d’agents titulaires, les démissions d’agents contractuels et les fins de contrat n’étant pas suivies d’un renouvellement, hors plan de requalification des emplois.
 
@@ -7763,7 +7533,6 @@ Les dates moyennes d’entrée sont estimées au 25 mai.
 Les effectifs repris dans la rubrique « Administration centrale » comprennent le personnel des services centraux de l’administration des douanes. Les services régionaux correspondent aux BOP territoriaux de la douane. Les services à l'étranger regroupent les attachés douaniers, les attachés douaniers adjoints, les contractuels de droits locaux et les volontaires internationaux. Enfin, la rubrique « Autres » réunit les services à compétence nationale de la DGDDI (Centre informatique douanier, Direction nationale du renseignement et des enquêtes douanières, Direction nationale du recrutement et de la formation professionnelle, Direction nationale des statistiques et du commerce extérieur), ainsi que le Service national de douane judiciaire.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 245 -->
 
 <!-- tableau id=p245-t135 pages=245 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -7818,7 +7587,6 @@ Total 17 435 -369 -3 17 063
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Cet indicateur intègre l’ensemble des personnels affectés à la gestion des ressources humaines en administration centrale et déconcentrée (gestion administrative et paye, formation, conditions de travail et pilotage RH), compte tenu de la part d’activité consacrée aux seuls effectifs compris dans le plafond d’emplois et intégralement gérés. Les éléments indiqués ci-dessus correspondent à ceux de l’année 2010 repris dans le rapport annuel de performance. En effet, l’indicateur de gestion des ressources humaines est arrêté au 31 décembre de l'année. Il est élaboré en début d'année N pour l'année N-1, à partir d'une enquête nationale, synthétisée par la direction générale des douanes. L'indicateur gérants/gérés 2011 ne sera donc disponible qu'en février 2012.
 
@@ -7869,7 +7637,6 @@ Cet indicateur intègre l’ensemble des personnels affectés à la gestion des 
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 247 -->
 
 ### MESURES GÉNÉRALES
 
@@ -7922,7 +7689,6 @@ Le montant de la cotisation employeur au Fonds national d’aide au logement (FN
 Le montant de la contribution employeur au compte d’affectation spéciale « pensions » est estimée à 321,8 M€, au titre des pensions des personnels civils (taux de 68,59 %) et de l’allocation temporaire d’invalidité (taux de 0,33 %).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La contribution versée au titre de la subvention d’équilibre au Fonds spécial des pensions des ouvriers des établissements industriels de l’État (FSPOEIE) est estimée à 69 858 €.
 
@@ -7970,7 +7736,6 @@ DELT@ a remplacé le système historique SOFI, qui avait une couverture fonction
 - d'autre part, facilité l'adaptation du réseau des bureaux de douane à la réalité des flux de marchandises, dans un contexte de concurrence accrue entre grandes plateformes logistiques européennes.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 249 -->
 
 Son déploiement a commencé :
 
@@ -8015,7 +7780,6 @@ Contrairement à SOFI, et conformément aux principes du code des douanes commun
 Le coût global des programmes DELT@/e-CUSTOMS depuis leur démarrage en 2004 est de 25 millions d’euros, y compris leur déploiement sur l’ensemble des bureaux de douane.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### EMCS-GAMM@
 
@@ -8052,7 +7816,6 @@ Afin d’améliorer ce taux d’apurement, plusieurs actions sont engagées :
 - meilleure action sur la lutte contre la fraude en matière de droits d'accise. Le coût global du projet GAMM@ est estimé à 6 millions d’euros.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 251 -->
 
 ### AUTRES GRANDS PROJETS
 
@@ -8092,7 +7855,6 @@ Sur la base de l’estimation précise de ces besoins et en fonction du calendri
 (*) L'ensemble des bâtiments de l'administration centrale des ministères économique et financier, y compris ceux abritant les services centraux de la Douane, est pris en charge par le secrétariat général. Les indicateurs immobiliers relatifs à l'administration centrale sont donc retracés au sein du programme 218 « Conduite et pilotage des politiques économique et financière ».
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 (1) La SHON (Surface Hors Œuvres Nette) intègre l'ensemble des surfaces de plateaux des immeubles de bureaux, conformément aux préconisations de France Domaine. (2) La SUB (Surface Utile Brute) est calculée à partir de la SHON dont sont exclus les éléments structurels, les locaux techniques, les caves et sous-sols. (3) La SUN (Surface Utile Nette) intègre les surfaces aménagées ou aménageables en bureau (ou SUB dont sont exclus les hall, circulations horizontales, les sanitaires et vestiaires). (4) Cette case comporte le montant des effectifs physiques réellement abrités par l’ensemble du parc concerné et non les seuls ETPT. (5) Ce ratio concerne le rapport SUN (cf. repère 2) / effectifs physiques (cf. repère 5) (6) Les crédits affectés pour l’entretien lourd du parc domanial sont inscrits en PLF 2012 sur le programme 309. Les chiffres et ratios présentés s’appuient sur des indicateurs immobiliers au 31 juillet 2011 (données issues de l’application ministérielle de gestion immobilière qualitative et quantitative ANTILOPE). Ils permettent de présenter la situation du patrimoine immobilier occupé par la DGDDI au 31 juillet 2011 et de déterminer les caractéristiques de son évolution, mais également d’en évaluer la performance immobilière au regard des orientations nationales. Ainsi :
 
@@ -8122,7 +7884,6 @@ Le tableau ci-dessous a pour objet de compléter la présentation des crédits p
 [^5]: 5 Non retraitée des transferts intervenus en PLF 2012, compte tenu de leur faible montant total (-26 000 €)
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 253 -->
 
 <!-- tableau id=p253-t113 pages=253 -->
 | En crédits de paiement | LFI 2011 | PLF 2012 | Evolution en % |
@@ -8166,7 +7927,6 @@ Le tableau ci-dessous a pour objet de compléter la présentation des crédits p
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### RATTACHEMENTS DE CRÉDITS AU TITRE DES FONDS DE CONCOURS ET DES ATTRIBUTIONS DE PRODUITS
 
@@ -8186,7 +7946,6 @@ Le tableau ci-dessous a pour objet de compléter la présentation des crédits p
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 255 -->
 
 <!-- tableau id=p255-t173 pages=255 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8226,7 +7985,6 @@ Le tableau ci-dessous a pour objet de compléter la présentation des crédits p
 - le solde (soit 4,3 M€) correspond à des marchés afférents à des dépenses de fonctionnement de toute nature (informatique, réseaux, moyens de fonctionnement de la surveillance, baux pluriannuels, …) et charges à payer.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 La prévision du solde des engagements non couverts par des CP devrait s'établir fin 2012 à 41,06 M€. Toutefois, ce montant maximum pourrait être atténué sensiblement en raison  des apurements des engagements de reprise dans l’application CHORUS. Ce solde intègre notamment les engagements résultant :
 
@@ -8261,7 +8019,6 @@ Ce différentiel fait suite à une étude menée par la douane dans le cadre de 
 - comme indiqué ci-dessus de la nécessité de mieux cerner les engagements de l’État.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 257 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8305,7 +8062,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 01 couv
 -des dépenses relatives aux missions opérationnelles (c'est-à-dire les dépenses liées aux équipements de la branche de la surveillance – moyens de détection, uniformes, etc. – les frais de déplacement, le parc automobile des unités de surveillance, les frais de téléphonie et frais postaux ainsi que les dépenses informatiques) pour un montant de 14,25 millions d’euros (AE=CP). Les dépenses retracées au titre du plateau technique de base comportent un montant de loyers budgétaires égal à 1,74 million d’euros (AE=CP).
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p258-t154 pages=258 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8342,7 +8098,6 @@ Le coût d’une heure opérationnelle de contrôle représente le rapport entre
 La « journée d’enquête » constitue l’unité de temps consacré aux contrôles après dédouanement et aux enquêtes de toute nature (douane, PAC, contributions indirectes) diligentées par les services d’enquête de la DGDDI (services régionaux d’enquête et direction des enquêtes douanières). Le niveau d’activité de ces services et les coûts connaissent une amélioration du fait d’une baisse des effectifs et d’un nombre de jours d’enquête en progression.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 259 -->
 
 <!-- tableau id=p259-t151 pages=259 -->
 - **Titre** : ACTION n° 03 : Préservation de la sécurité et de la sûreté de l’espace national et européen
@@ -8388,7 +8143,6 @@ Les crédits de fonctionnement  utilisés dans le cadre de l’action n° 03 cou
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les crédits inscrits en PLF 2012 permettront la poursuite de l’adaptation et de la modernisation du dispositif aéronaval de la douane. Les opérations envisagées concernent : 1) Le parc aérien pour un montant de 4,15 millions d’euros en AE et de 17,60 millions d’euros en CP. Les crédits demandés pour 2012 vont permettre de poursuivre l’opération de renouvellement d’une partie du parc aérien de la douane (six appareils commandés sur la période 2009-2013). Dotés de systèmes de mission intégrés (radars, senseurs optroniques infrarouges et scanner), les futurs aéronefs (avion bimoteur Beechcraft King Air 350 ER) permettront d’améliorer de manière significative l’efficacité de la flotte douanière par des performances aéronautiques accrues et la capacité de mener simultanément plusieurs missions. Les futurs appareils devront permettre :
 
@@ -8410,7 +8164,6 @@ Sur la période 2009-2013, le coût global de cette opération est évalué à 1
 - de poursuivre le plan de renouvellement des vedettes de surveillance rapprochée de la douane (4 vedettes prévues pour un coût prévisionnel de 4,65 M€) pour un montant de 4,65 millions d’euros en AE et de 0,63 million d’euros en CP ; - d’initier les études relatives à l’acquisition d’un patrouilleur pour la façade maritime méditerranéenne pour un montant de 0,2 M€ (AE=CP) ; - de permettre le maintien en condition opérationnelle du parc de VGC de la douane en assurant l’entretien de cette flotte pour un montant de 0,5 million d’euros (AE=CP) ; - d’améliorer le système de communications entre les navires et les services douaniers terrestres et aériens pour un coût de 1 million d’euros (AE=CP) ; - d’adapter les systèmes de rejet à la mer des vedettes douanières pour se conformer à la réglementation en vigueur (MARPOL) pour un coût de 1 million d’euros (AE=CP).
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 261 -->
 
 <!-- tableau id=p261-t147 pages=261 -->
 - **Titre** : COÛTS SYNTHÉTIQUES
@@ -8461,7 +8214,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 04 couv
 -des dépenses relatives au plateau technique de base (c'est-à-dire les dépenses relatives aux loyers, fluides, nettoyage, entretien et aménagements des locaux) pour un montant de 11,83 millions d’euros (AE=CP) ; - des dépenses relatives à l’agent lui-même (c'est-à-dire les achats de mobilier, de matériels ou prestations non spécifiques et courants, les frais de congés bonifiés et de changement de résidence) pour un montant de 3,07 millions d’euros (AE=CP) ;
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 -des dépenses relatives aux missions opérationnelles (c'est-à-dire les dépenses liées aux frais de déplacement, le parc automobile, les frais de téléphonie et frais postaux, les matériels, fournitures et prestations spécifiques ainsi que les dépenses informatiques) pour un montant de 6,01 millions d’euros (AE=CP). Les crédits repris au titre du plateau technique de base comportent un montant de loyers budgétaires égal à 1,77 million d’euros (AE=CP).
 
@@ -8501,7 +8253,6 @@ Enfin, la dotation de titre 5 consacrée à l’action n° 04 comporte égalemen
 - la diminution du nombre d'opérateurs soumis à la déclaration d’échange de biens (DEB) du fait du relèvement du seuil statistique à 460 000 euros. De ce fait, depuis le 1er janvier 2011 un grand nombre d'entreprises est désormais dispensé de toute déclaration statistique.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 263 -->
 
 ### Coût moyen de traitement d’une déclaration de douane : 13,4 € (13,3 € en 2010)
 
@@ -8543,7 +8294,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 05 couv
 -des dépenses relatives au plateau technique de base (c'est-à-dire les dépenses relatives aux loyers, fluides, nettoyage, entretien et aménagements des locaux) pour un montant de 5,05 millions d’euros (AE=CP) ; - des dépenses relatives à l’agent lui-même (c'est-à-dire les achats de mobilier, de matériels ou prestations non spécifiques et courants, les frais de congés bonifiés et de changement de résidence) pour un montant de 1,32 million d’euros (AE=CP) ;
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 -des dépenses relatives aux missions opérationnelles (c'est-à-dire les dépenses liées aux frais de déplacement, le parc automobile, les frais de téléphonie, et frais postaux, les matériels, fournitures et prestations spécifiques ainsi que les dépenses informatiques) pour un montant de 1,78 million d’euros (AE=CP). Les crédits repris au titre du plateau technique de base comportent un montant de loyers budgétaires égal à 0,45 million d’euros (AE=CP).
 
@@ -8577,7 +8327,6 @@ Les crédits d’intervention dédiés à l’action n°05 comportent un montant
 Le dispositif des « parts de redevance des débits de tabac » a été créé en 1810. Conçu originellement comme un dispositif d’aide par l’octroi d’un débit de tabac, le système des parts a ensuite évolué pour devenir à partir de 1967 un régime de secours en numéraire consenti sans contrepartie aux ayants droits d’un fonctionnaire décédé dont les moyens d’existence sont insuffisants. Avec la publication du décret n°2006-875, une refonte complète du dispositif est intervenue en 2006, visant la suppression définitive des procédures administratives permettant l’octroi de nouvelles aides. Le dispositif est fermé à tout nouveau bénéficiaire et ne consiste donc plus qu’à reconduire ou supprimer les secours déjà consentis, en fonction de l’évolution des ressources des intéressés, préfigurant à terme l’extinction du dispositif. Le nombre de bénéficiaires du dispositif s’élève à environ 11 476 à la fin du premier semestre 2011 et est en baisse de 8,7 % par rapport au premier semestre 2010 (12 570). 2) Les versements effectués au profit des débitants de tabac, pour 290 M€ (280,59 M€ dépensés en 2010). Un troisième contrat d’avenir est en cours de discussion entre le ministère du budget, des comptes publics et de la réforme de l’État et les représentants des buralistes. Il pourrait se traduire par une modification des dispositifs d’aide au profit des buralistes sans qu’il soit possible, à ce stade, d’en décrire les nouvelles modalités.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 265 -->
 
 Les crédits demandés pour 2012 sont évalués sur la base du coût des dispositifs actuels qui, pour rappel, sont les suivants : a) les aides prévues par le contrat d'avenir pour les buralistes correspondant à :
 
@@ -8614,7 +8363,6 @@ La « remise nette » est la remise consentie aux buralistes par leurs fournisse
 (*) Le nombre de déclarations vini-viticoles est concentré pour l’essentiel au 3ème trimestre à l’occasion de la récolte annuelle.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p266-t177 pages=266 -->
 - **Titre** : ACTION n° 06 : Soutien des services opérationnels
@@ -8654,7 +8402,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 06 couv
 Remarque : les services bénéficiant de l’utilisation d’un immeuble domanial doivent acquitter un loyer budgétaire en contrepartie. Ce loyer vise à refléter pour l’État le coût de l’immobilisation financière correspondant à la mise à disposition de ces immeubles pour les services concernés, hors dépenses d’entretien. En sensibilisant les occupants du parc domanial de l’État au coût de leur occupation, la mise en place des loyers budgétaires vise à créer, sur la durée, les conditions financières d’une gestion plus rationnelle de l’ensemble du patrimoine immobilier de l’État dans le cadre, posé par la LOLF, d’une autonomie et d’une responsabilité accrue des gestionnaires. Le dispositif des loyers budgétaires représente, pour le programme « Facilitation et sécurisation des échanges », un montant global, toutes actions confondues, de 18,24 millions d’euros.
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 267 -->
 
 Les crédits consacrés aux missions opérationnelles permettront notamment de faire face aux dépenses liées aux opérations d’informatisation des processus supports ou de pilotage de la douane (ressources humaines, gestion) et informatiques communes à l’ensemble des actions (socle technique centralisé et local, et réseaux). Les crédits relatifs aux locaux, recensés dans les actions n° 01 à 07, concernent 1 070 unités administratives (propriété domaniale ou location) pour un total de 539 210 m² (surface SHON). Ces crédits concourent en partie à la politique immobilière poursuivie depuis plusieurs années par la DGDDI pour accompagner la phase de modernisation de ses services. Les réorganisations menées dans ce cadre se traduisent souvent au plan immobilier par un regroupement des unités de travail, ce qui conduit, d’une part, à l’abandon de certains locaux n’abritant plus d’activité ou sous-dimensionnés par rapport à la taille des nouveaux services et, d’autre part, à l’extension d’anciens locaux ou à la recherche d’autres emplacements pour leur installation. Les opérations de regroupement de services sont orientées en priorité vers un relogement dans des bâtiments domaniaux et au moindre coût. Néanmoins, très souvent, seule une solution locative permet de répondre aux besoins, compte tenu des contraintes de délai et de coût. Globalement toutefois, ces opérations de regroupement se traduisent à terme par des recettes tirées de la vente des bâtiments remis à France Domaine et, simultanément, par de moindres charges. Il est rappelé que l'administration centrale a elle-même impulsé le mouvement avec la vente des immeubles parisiens des rues de l’Université et de la Tour des Dames au profit d'une réinstallation en petite couronne, à Montreuil. Les dépenses liées au parc automobile exposées dans les actions n° 01 à 07 concernent un parc composé de 2 710 véhicules (parc cible 2012) et de 430 motocyclettes. Il est prévu de ramener le parc bureautique de la DGDDI à 15 800 micro-ordinateurs au cours de l’année 2012. La Masse des douanes
 
@@ -8671,7 +8418,6 @@ L’EPA finance une partie de ses opérations de programmation immobilière grâ
 Le budget de l'EPA Masse des douanes est approuvé en conseil d'administration après validation du service du contrôle budgétaire et comptable ministériel (CBCM). L'établissement fait également l'objet de contrôles réguliers de la Cour des comptes, de la Recette générale des finances de Paris et de l'inspection des services de la DGDDI avec laquelle une convention de contrôle est mise en œuvre. La commission d'audit et de vérification des comptes (CAVC), présidée par le chef de l'inspection des services de la DGDDI, est ainsi chargée de veiller à la régularité des opérations de gestion et de comptabilité, et d'assurer l'audit interne des procédures des services ordonnateurs et comptables. La
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 CAVC rend annuellement un rapport pour proposer au conseil d'administration d'approuver les comptes de l'établissement public. Conformément aux prescriptions des corps de contrôle auditant l'activité de l'EPA, ce dernier est doté d'une cellule de contrôle de gestion et répond à l'obligation de mise en œuvre d'un contrôle interne formalisé.
 
@@ -8704,7 +8450,6 @@ b) des opérations relevant de plusieurs actions :
 a) amélioration du portail intranet de la douane (« ALADIN ») pour un montant de 0,7 M€ (AE=CP) (coût global du projet : environ 5 M€) : l'Intranet « ALADIN » a été mis en service sous sa forme actuelle en 2001. A titre de comparaison, le site Internet a vu sa 3ème version mise en ligne en 2006. Cet outil, essentiellement conçu de manière descendante comme une base de documentation professionnelle et d'accès à des télé-services, n’est désormais plus totalement adapté aux enjeux d'une communication moderne orientée par métiers et d'une collaboration transverse. Les briques techniques retenues pour sa rénovation serviront également dans la logique d'unification et de simplification de l'éditorial et de mise aux normes d'accessibilité (RGA) pour la rénovation des sites www.douane.gouv.fr et ProDou@ne ;
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 269 -->
 
 b) rénovation technique, amélioration et sécurisation des plates-formes informatiques de la douane (programme LARI-DCI pour un coût global du projet estimé à 12,5 M€) pour un montant de 2,65 M€ (AE=CP) : le système d'information de la Douane fournit un bouquet de télé-procédures (utilisées par les opérateurs déclarants et les administrations douanières des États-membres de l'Union européenne) et des télé-services pour les agents des douanes. Ces télé-procédures et télé-services sont construits comme des assemblages de modules exploités sur des plateformes (ensemble de serveurs, matériels réseau, logiciels systèmes, systèmes de bases de données et serveurs applicatifs) que la douane standardise à l'occasion des projets de refonte de son système d’information. Ces plateformes standardisées constituant l'architecture LARI (Linux Architecture Redondante Intégrée) permettent de :
 
@@ -8725,7 +8470,6 @@ Outre les opérations d’investissement retracées supra, dont le financement e
 - la poursuite des études et travaux relatifs au regroupement en un seul établissement à La Rochelle des deux écoles des douanes de Rouen et de La Rochelle. Ce projet pédagogique de fusion des écoles poursuit l’objectif majeur d’optimiser la synergie opérationnelle de tous les services douaniers afin d’accroître leur efficacité. La mutualisation des formations initiales améliorera en effet la connaissance réciproque des deux branches d’activité (surveillance et opérations commerciales) et enracinera la pratique du travail en commun. Elle se traduira aussi par une nouvelle approche transversale, sans distinction de branche et combinera approches réglementaires ou chronologiques et approches par vecteur (routier, aérien et maritime) ou par type de produits (produits pétroliers, agricoles…). L’échéancier prévisionnel de ce projet de regroupement des écoles de Rouen et de La Rochelle, d’un coût de 16,5 millions d’euros, doit permettre une ouverture du nouvel établissement à l’automne 2014.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p270-t204 pages=270 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8763,7 +8507,6 @@ Les dernières données disponibles relatives au coût d’une journée de forma
 Outre les crédits de rémunération afférents à ces effectifs, cette action porte également les crédits de fonctionnement et d’investissement justifiés ci-dessous.
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 302 Facilitation et sécurisation des échanges 271 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8790,7 +8533,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 07 couv
 Les dépenses d’investissement de l’action n° 07 (0,2 M€ en AE=CP) permettront la poursuite des développements informatiques visant à la réalisation du noyau comptable cible (qui traite les données unitaires saisies via les transactions et génère la comptabilité) qui sera interfacé avec CHORUS (recettes). Le coût global de ces développements est estimé à 1,6 M€. Ce projet comprend, notamment l'étude et la réalisation des interfaces avec CHORUS (INTERCOM) et l'étude et la réalisation de GILDA (Gestion Informatisée des Liaisons et Déclarations Accises). INTERCOM est aujourd'hui le connecteur unifié de la comptabilité des recettes douanières permettant de recevoir l'ensemble des écritures comptables émises par la totalité des télé-services d'assiette de taxes et droits traités par la douane, au travers du système de gestion des garanties (TRIGO), et de tenir la comptabilité auxiliaire de recette opérateurs qui se déverse dans le système comptable de l'État (aujourd'hui via CGL et, à partir de 2012, dans CHORUS).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -8865,7 +8607,6 @@ ECONOMIE ET DÉVELOPPEMENT DURABLE DE L’AGRICULTURE, DE LA PECHE ET DES TERRIT
 ECONOMIE ET DÉVELOPPEMENT DURABLE DE L’AGRICULTURE, DE LA PECHE ET DES TERRITOIRES
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2012 Facilitation et sécurisation des échanges ANALYSE DES COÛTS Programme n° 302 273 -->
 
 <!-- tableau id=p273-t168 pages=273 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -8899,7 +8640,6 @@ Pour la mise en œuvre du régime de contrôle applicable à la politique commun
 Les coûts engagés par la douane pour le contrôle des pêches ont été calculés à partir du nombre d'ETP qui se consacrent à cette tâche, en appliquant le coût moyen d'un agent des unités aéromaritimes (contrôles en mer), celui d'un agent des unités terrestres (contrôle à la circulation) ou celui d'un agent chargé du dédouanement. Le coût annuel moyen d'un agent est établi, pour chaque type de service de la DGDDI (unités aéromaritimes, terrestres, services des opérations commerciales), à partir du dispositif de comptabilité analytique interne. Ce coût se décompose en charges du personnel, charges de fonctionnement et charges d’équipement.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Facilitation et sécurisation des échanges Programme n° 302 ANALYSE DES COÛTS PLF 2012 -->
 
 ### FONCTIONS DE SOUTIEN DU PROGRAMME ET MODALITÉS DE VENTILATION
 
@@ -8940,7 +8680,6 @@ A l’analyse, il apparaît que la part relative des fonctions support du progra
 # PROGRAMME 309
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2012 Entretien des bâtiments de l’État Programme n° 309 277 -->
 
 ### PROGRAMME 309
 
@@ -8960,7 +8699,6 @@ A l’analyse, il apparaît que la part relative des fonctions support du progra
 <!-- /sommaire -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Entretien des bâtiments de l’État Programme n° 309 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -8985,7 +8723,6 @@ Le programme « Entretien des bâtiments de l’État » a pour finalité de reg
 ### INDICATEUR 3.1 Pourcentage des bâtiments de bureaux de l’Etat ayant fait l’objet d’un audit énergétique
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 309 Entretien des bâtiments de l’État 279 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9018,7 +8755,6 @@ Le programme « Entretien des bâtiments de l’État » a pour finalité de reg
 <!-- /tableau -->
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9041,7 +8777,6 @@ Le programme « Entretien des bâtiments de l’État » a pour finalité de reg
 <!-- /tableau -->
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 309 Entretien des bâtiments de l’État 281 -->
 
 <!-- tableau id=p281-t237 pages=281 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9056,7 +8791,6 @@ Le programme « Entretien des bâtiments de l’État » a pour finalité de reg
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9086,7 +8820,6 @@ Action n° 05 (6,98 %)
 Action n° 06 (67,91 %)
 
 <!-- p. 283 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 309 Entretien des bâtiments de l’État 283 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -9097,7 +8830,6 @@ Ce programme a vocation à retracer les dépenses d’entretien relevant du prop
 Le chef du service France Domaine est le responsable du programme. S’agissant des dépenses, à partir d’une analyse de la programmation des opérations d’entretien lourd, il procède à la répartition des crédits entre les budgets opérationnels de programme (BOP) concernés, sur lesquels les crédits seront engagés et exécutés, en application d’une convention de délégation de gestion signée entre le responsable du programme et les responsables de BOP. Les responsables de BOP régionaux étant les préfets, ils sont ordonnateurs secondaires de droit. Chaque responsable de BOP ou d’UO met à jour son plan pluriannuel d’entretien du propriétaire qui commande les mises à disposition de crédits sur son BOP. France Domaine, en tant que responsable de programme, a une approche réactive pour attribuer les crédits complémentaires en cours d’année. Par l’analyse de la programmation des BOP comparée à la consommation effective, il s’appuie sur la rapidité de consommation pour accorder des compléments de crédits aux responsables de BOP (RBOP) les plus diligents (notamment à partir des reports d’autorisations d’engagement) et ajuster éventuellement la dotation des BOP présentant des retards de consommation. Cette démarche est réalisée grâce à un dialogue poussé avec les acteurs et grâce à la fiabilité des restitutions issues du nouveau progiciel de gestion intégrée Chorus. L’objectif est de favoriser une utilisation optimale des crédits. Avec la régionalisation progressive de l’entretien des bâtiments de l’État, les préfets de région devenus RBOP locaux jouent un rôle plus important en terme d’exécution et de programmation. Le ministère du budget, des comptes publics et de la réforme de l’État et le ministère de l’écologie, du développement durable, des transports et du logement pilotent la programmation et la conduite globales des opérations d’entretien au sein de cellules régionales et nationale de suivi de l’immobilier de l’Etat (CRSIE – CNSIE), en liaison avec les ministères occupants. Les représentants locaux de ces ministères mettent en œuvre cette politique localement, pour tous les bâtiments de l’État, sous l’autorité du préfet de région. Le ministère de l’intérieur participe à ces cellules au titre de sa responsabilité dans l’administration territoriale de l’État. Afin de disposer d’une décomposition plus fine des opérations en exécution, France Domaine enrichit l’identification des composantes élémentaires en matière d’entretien lourd en créant cinq actions en 2012 (Contrôles réglementaires - Audits, expertises, diagnostics - Maintenance préventive - Maintenance corrective - Travaux lourds / Mise en conformité et remise en état). Le contenu de ces actions était jusqu’en 2011 suivi par des sous-actions.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -9112,7 +8844,6 @@ ACTION n° 05 : Maintenance corrective
 ACTION n° 06 : Travaux lourds - Mise en conformité et remise en état
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 309 Entretien des bâtiments de l’État 285 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -9147,7 +8878,6 @@ Peuvent notamment être éligible à cette action du programme :
 Par ailleurs, pour parfaire la connaissance du parc immobilier de l’État et pour mieux mesurer les efforts d’audits effectués par les administrations, un nouvel outil de suivi macro-statistique OCAPI (Outil de Centralisation des Audits et de Prévision des Investissements) a été mis en place en début d’année 2011, en partenariat avec le MEDDTL. Cet outil permet de collecter les données principales des audits sur un support fiable et simple d'utilisation, de faciliter leur traitement et d'assurer la conservation des données ainsi collectées sur un serveur dédié à cet effet. Cet outil support comporte également de multiples possibilités d'extraction et de visualisation permettant un suivi également fiable et simplifié des résultats d’audits.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Entretien des bâtiments de l’État Programme n° 309 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### ACTION n° 04 Maintenance préventive
 
@@ -9182,7 +8912,6 @@ Les travaux lourds, à la charge du propriétaire, peuvent être scindés en deu
 Il est précisé que le reliquat des dépenses du plan de relance, auparavant identifié sur une sous-action supprimée en 2012, devra être imputé sur cette action 05.
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 309 Entretien des bâtiments de l’État 287 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9219,7 +8948,6 @@ Le périmètre des contrôles est large et concerne, pour les principaux domaine
 Les schémas pluriannuels de stratégie immobilière (SPSI) ont mis en avant deux types de lacunes : soit les contrôles réglementaires n’ont pas été réalisés, ce qui est à proscrire, soit un constat de non-conformité a été mis en avant, ce qui risque d’impliquer des travaux dont l’enjeu financier peut s’avérer significatif.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Entretien des bâtiments de l’État Programme n° 309 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Ces contrôles réglementaires relevant directement des actions de maintenance préventive, l’indicateur 2.1 a pour objet de s’assurer de leur réalisation, notamment sur les sites soumis à loyer budgétaire en 2010.
 
@@ -9248,7 +8976,6 @@ Pour faire face à ce défi, le Gouvernement a décidé d’engager dès 2008 un
 - à l’issue de cette phase d’audits, une phase de travaux sera engagée pour atteindre les objectifs fixés dans un délai de 8 ans. L’indicateur retenu les premières années porte sur un élément majeur de ce vaste chantier d’audits techniques : les audits énergétiques. La cible retenue est l’achèvement de cette campagne d’audits à la fin de l’année 2012. L’objectif de la réalisation de 100 % des audits a donc été décalé de 2011 à 2012, la prévision 2011 ayant été réduite à 85 %.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 309 Entretien des bâtiments de l’État 289 -->
 
 ### INDICATEUR 3.1 : Pourcentage des bâtiments de bureaux de l’Etat ayant fait l’objet d’un audit énergétique
 
@@ -9265,7 +8992,6 @@ Précisions méthodologiques
 Le recensement des audits est effectué par la cellule nationale de suivi de l’immobilier de l’État (CNSIE). Le pourcentage est calculé en rapportant le nombre d’audits réalisés dans l’année à l’ensemble des immeubles de bureaux de l’État, après pondération par les surfaces. Source : France Domaine et MEDDTL
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9283,7 +9009,6 @@ Le recensement des audits est effectué par la cellule nationale de suivi de l�
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 291 -->
 
 <!-- tableau id=p291-t173 pages=291 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -9319,7 +9044,6 @@ Le recensement des audits est effectué par la cellule nationale de suivi de l�
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. La prévision du solde des engagements non couverts par des CP devrait s’établir au 31 décembre 2012 à 93 M€, ce qui diminue par rapport au solde de fin décembre 2010 pour 106 M€. Cette accélération de la consommation de CP prévue pour 2012 s’explique par la nature pluriannuelle des opérations d’investissement pour lesquelles certains marchés devraient aboutir en 2012 ; par la fin des opérations du Plan de Relance ; et par l’achèvement de la régionalisation et de la mise en place du progiciel de dépenses CHORUS qui ont pu ralentir la consommation de CP en 2011.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -9364,7 +9088,6 @@ Les domaines majeurs des contrôles réglementaires sont les différents types d
 Les domaines majeurs des audits, expertises, diagnostics de contrôles à la charge du propriétaire sont les suivants : des études de faisabilité auprès de sociétés d’audits reconnues, des audits énergétiques afin de déterminer le profil énergétique du bâtiment ce qui s’inscrit dans le cadre du Grenelle de l’environnement, des missions d’études de créations de locaux techniques et de câblages,... Les crédits de cette action sont dans leur intégralité inscrits sur le titre 3, sachant qu’en gestion, les dépenses effectuées pourront également concerner le titre 5.
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 309 Entretien des bâtiments de l’État 293 -->
 
 <!-- tableau id=p293-t151 pages=293 -->
 - **Titre** : ACTION n° 04 : Maintenance préventive
@@ -9407,7 +9130,6 @@ Les dépenses de maintenance préventive à la charge du propriétaire peuvent p
 Les dépenses de maintenance corrective à la charge du propriétaire peuvent porter sur les domaines suivants : le remplacement des chaudières, la réfection des gouttières et grilles usagées et dégradées, la réfection de toiture et de terrasse l’isolation de combles, la rénovation de bâtiments dégradés, la réfection du réseau électrique, des travaux d’étanchéité, le ravalement de mur, la mise en accessibilité extérieure,… Les crédits de cette action sont dans leur intégralité inscrits sur le titre 3, sachant qu’en gestion, les dépenses effectuées pourront également concerner le titre 5.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Entretien des bâtiments de l’État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p294-t151 pages=294 -->
 - **Titre** : ACTION n° 06 : Travaux lourds - Mise en conformité et remise en état
@@ -9431,7 +9153,6 @@ Les dépenses de maintenance corrective à la charge du propriétaire peuvent po
 Les dépenses de travaux lourds, mise en conformité et remise en état à la charge du propriétaire peuvent porter sur tous les domaines éligibles au programme 309 : l’électricité (poste de livraison, TGBT, armoires divisionnaires, éclairage de sécurité…), l’installation de chauffage, de ventilation, le clos et couvert (entretien des terrasses, des chéneaux, des façades, des ouvrants, désamiantage …), les aménagements extérieurs (voiries, clôtures, réseaux d’assainissement), les réseaux d’eaux sanitaires et usées, les appareils élévateurs et électromécaniques (ascenseurs, montes charges, nacelles, portes et barrières automatiques…), la sécurité incendie (détection, désenfumage, RIA, sprinkler…). Par exemple, les dépenses peuvent se matérialiser ainsi : des travaux de mise en sécurité incendie, des travaux structurants sur les bâtiments et sur les façades, la réfection de toitures, la sécurisation d’installations électriques, les travaux sur les menuiseries et huisseries extérieures, les changements des fenêtres, … Les dépenses de travaux lourds correspondent, essentiellement, à des opérations de travaux ou de renouvellement d’équipements conduisant à augmenter la valeur des biens ou à étendre leur durée de vie. Les crédits de cette action sont dans leur intégralité inscrits sur le titre 5, sachant qu’en gestion, les dépenses effectuées pourront également concerner des dépenses de fonctionnement de titre 3.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 295 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9442,7 +9163,6 @@ Sont décrites ici les dépenses prévisionnelles pour chaque action, après ven
 Ce schéma représente les liens entre les actions du programme et avec des actions d’autres programmes.
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p296-t607 pages=296 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -9459,7 +9179,6 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 309 Entretien des bâtiments de l’État 297 -->
 
 <!-- tableau id=p297-t126 pages=297 -->
 |  |  |
@@ -9507,7 +9226,6 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Entretien des bâtiments de l’État Programme n° 309 ANALYSE DES COÛTS PLF 2012 -->
 
 ### OBSERVATIONS
 
@@ -9532,7 +9250,6 @@ Ce programme destinataire du déversement peut lui-même être un programme de s
 # PROGRAMME 148
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2012 Fonction publique Programme n° 148 301 -->
 
 ### PROGRAMME 148
 
@@ -9551,7 +9268,6 @@ Ce programme destinataire du déversement peut lui-même être un programme de s
 <!-- /sommaire -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -9574,7 +9290,6 @@ L’indicateur 1.1, qui mesure le degré de réalisation des engagements récipr
 - poursuivre la refondation de la politique salariale, notamment par une réorientation de la politique indemnitaire afin de mieux prendre en compte la performance individuelle (développement et extension de la prime de fonction et de résultat –PFR) et collective (mise en place et déploiement d’un dispositif d’intéressement collectif), et par la poursuite des travaux de rénovation des grilles indiciaires ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 148 Fonction publique 303 -->
 
 - maintenir et accélérer les étapes de simplification de l'architecture statutaire proposée par le « Livre blanc » sur la fonction publique remis le 17 avril 2008 par M. Jean-Ludovic Silicani. Cette orientation a été confirmée par le conseil de modernisation des politiques publiques de juin 2010 (mesure n°157) dont l’objectif est de ramener le nombre de corps à 230 corps « vivants » constitutifs d’une fonction publique de métiers, corollaire par ailleurs des objectifs poursuivis par la loi sur la mobilité et les parcours professionnels adoptée par le Parlement.
 
@@ -9603,7 +9318,6 @@ désormais déléguée à des opérateurs retenus dans le cadre d’appels d’o
 - traduire concrètement au niveau interministériel le principe de participation des fonctionnaires à la définition et à la gestion de l’action sociale dont ils bénéficient, via le comité interministériel d’action sociale (CIAS) et les sections régionales interministérielles d’action sociale (SRIAS).
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Fonction publique Programme n° 148 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 Le contexte de réorganisation que connaissent les administrations impose que ces finalités soient poursuivies et consolidées, en mettant l’accent sur les dispositifs existants ou le développement de nouveaux dispositifs. Ces politiques sont axées en priorité sur le logement, la famille et la restauration (CESU garde d’enfants et crèches, aide à l’installation et prêt mobilité, mise aux normes des restaurants inter-administratifs).
 
@@ -9635,7 +9349,6 @@ Trois indicateurs mesurent cet axe. Ils portent sur l’avancement du plan de r�
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 148 Fonction publique 305 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9662,7 +9375,6 @@ Trois indicateurs mesurent cet axe. Ils portent sur l’avancement du plan de r�
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -9687,7 +9399,6 @@ Trois indicateurs mesurent cet axe. Ils portent sur l’avancement du plan de r�
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 148 Fonction publique 307 -->
 
 <!-- tableau id=p307-t237 pages=307 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -9710,7 +9421,6 @@ Trois indicateurs mesurent cet axe. Ils portent sur l’avancement du plan de r�
 <!-- /tableau -->
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Fonction publique Programme n° 148 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -9731,7 +9441,6 @@ Action n° 01 (35,80 %)
 Action n° 02 (64,20 %)
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 148 Fonction publique 309 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -9754,7 +9463,6 @@ ACTION n° 01 : Formation des fonctionnaires
 ACTION n° 02 : Action sociale interministérielle
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Fonction publique Programme n° 148 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -9777,7 +9485,6 @@ La DGAFP assure la coordination de l’appareil de formation des fonctionnaires 
 L’action sociale interministérielle revêt une grande importance, à la fois parce qu’elle contribue au bien-être des personnels, en facilitant notamment la conciliation entre vie professionnelle et vie familiale, et parce qu’elle constitue une composante du pouvoir d’achat et de la rémunération globale des agents publics, prise en compte dans les négociations salariales menées par le ministre chargé de la fonction publique avec les organisations syndicales représentatives de la fonction publique. Elle consiste en des prestations visant à améliorer, directement ou indirectement, les conditions de travail et de vie des agents de l’État et de leurs familles. Elle s’intègre dans la politique de gestion des ressources humaines de l’État employeur. Les prestations interministérielles d’action sociale sont de nature collective (logement, crèche, restauration) ou individuelle (aide à l’installation des personnels, chèques-vacances, CESU garde d’enfant, prêt mobilité). Les agents de l’État participent à la définition et au suivi des prestations interministérielles d’action sociale, par l’intermédiaire de représentants siégeant au comité interministériel consultatif d’action sociale (CIAS) des administrations de l’État. Celui-ci propose les orientations de l’action sociale, conformément à l’article 9 du titre Ier du statut général des fonctionnaires. L’action du CIAS est relayée dans les régions par les sections régionales interministérielles d’action sociale (SRIAS). Par ailleurs, la mise en place des plates-formes régionales par le biais des conseillers à l’action sociale et à la gestion de l’environnement professionnel complète les actions menées par les SRIAS, notamment en matière de soutien opérationnel dans la définition et la mise en place du plan d’action arrêté. Les conditions de mise en œuvre de l’action sociale interministérielle ont été significativement améliorées au cours de la période 2006-2008. Ainsi, à la suite des accords de janvier 2006, certains dispositifs préexistants ont été rénovés et améliorés. L’aide à l’installation des personnels (AIP) a été étendue à tout le territoire et augmentée, et deux nouvelles prestations ont vu le jour : le chèque emploi-service universel (CESU) pour garde d’enfant (0 à 3 ans) et le prêt-mobilité. En 2007, le CESU a été étendu aux enfants de 3 à 6 ans et les réservations de logements et de crèches ont repris. En matière de restauration, la mise en œuvre d’un plan de réhabilitation des restaurants inter-administratifs a également été arrêtée au titre du protocole du 25 janvier 2006 sur la période 2007/2008. Par ailleurs, le relevé de conclusions relatif à l’amélioration des politiques sociales, signé par cinq organisations syndicales le 21 février 2008, vise notamment à mieux prendre en compte les besoins des agents dans la fonction publique en matière d’aide au logement. Ainsi, l’aide à l’installation des personnels de l’État et le prêt-mobilité ont été étendus et leurs montants revalorisés à compter du 1er septembre 2008. Par ailleurs, afin d’actualiser l’adéquation entre la demande et l’offre de restauration collective, une étude sur l'adaptation de l'offre de restauration aux besoins de chaque agent a été lancée, devant permettre l’élaboration de schémas directeurs régionaux. Les prestations d’action sociale de nature individuelle sont directement gérées par la DGAFP au niveau central. Les prestations de nature collective font l’objet de délégations de crédits vers le niveau régional et/ou départemental. La période écoulée s’est également traduite par une rénovation des modalités de gestion de la plupart des prestations : dans un souci de sécurité juridique, au regard du droit de la concurrence, et de recherche d’une plus grande efficience (en termes de qualité et de coût de gestion des prestations), celles-ci sont désormais assurées par une pluralité d’opérateurs retenus après appels d’offres.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9806,7 +9513,6 @@ L'indicateur 1.2 rend compte de la progression de ce mode de rémunération parm
 La mise en œuvre de fusions de corps doit contribuer à faciliter les parcours de carrière des agents, en leur permettant d’enrichir leur expérience professionnelle et d’accéder à des emplois correspondant à la famille de métiers dont ils relèvent, dans d’autres administrations ou établissements. En parallèle, de telles fusions permettent d’enrichir les viviers de recrutement des employeurs publics et la mobilité. La poursuite de cet objectif (qui relève d’adaptations réglementaires des statuts particuliers) est, à cet égard, un corollaire de la loi sur la mobilité et les parcours professionnels. La fusion ou l’harmonisation des dispositions statutaires applicables à des corps relevant d’administrations représentées dans une même direction départementale interministérielle (DDI) favorisera les synergies au sein de ces structures. En effet, elle permettra de faire converger les pratiques de gestion d’agents appelés à collaborer dans une même organisation de travail.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 313 -->
 
 Au 31 décembre 2009, le nombre de corps actifs relevant de l’État et des établissements publics administratifs est de 378, contre 700 en 2005.
 
@@ -9860,7 +9566,6 @@ Précisions méthodologiques
 Dans le PAP 2010, l’indicateur, qui portait auparavant sur les directeurs, chefs de service et sous-directeurs d’administration centrale, a été étendu aux attachés. A compter de 2011, la population cible de l’indicateur est élargie pour tenir compte des objectifs d’extension de la prime de fonctions et de résultats (PFR). Elle regroupe les agents de catégorie A et B de la filière administrative, les agents de la filière technique et les agents de la filière sociale. L’assiette est évaluée à 24 000 agents de catégorie A et à 46 000 agents de catégorie B pour la filière administrative, à 42 000 agents pour la filière technique et à 5 000 agents pour la filière sociale. Pour les agents de la catégorie A de la filière administrative, la prévision 2011 a été actualisée à la hausse. En revanche, pour les agents de la filière sociale et de la filière technique, les prévisions 2011 sont revues à la baisse. Le calendrier a en effet été décalé pour les premiers compte tenu du programme de fusions de corps. Pour la filière technique, la complexité technique du dossier entraine des délais complémentaires d’expertise, qui ne permettront pas sa finalisation en 2011. Sources des données : DGAFP, bureau des personnels d’encadrement (B6) et bureau des rémunérations, des pensions et du temps de travail (B7).
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### INDICATEUR 1.3 : Nombre de corps de fonctionnaires relevant de l’Etat ou des établissements publics administratifs concernés par des mesures de fusion ou de mise en extinction ou par un alignement sur des dispositions statutaires communes
 
@@ -9891,7 +9596,6 @@ L’indicateur 2.1 retrace l’évolution du coût de la formation d’un élèv
 L’indicateur 2.2 mis en place pour 2012 vise à mesurer le nombre de stagiaires ayant suivi au moins une action de formation dans le cadre de dispositif interministériel piloté et financé par la DGAFP en complément de l’offre ministérielle.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 315 -->
 
 ### INDICATEUR 2.1 : Dépenses consacrées à la formation initiale dans les IRA et à l’ENA
 
@@ -9939,7 +9643,6 @@ Cet objectif porte sur l’amélioration de la qualité du service rendu aux usa
 Les problématiques de l'action sociale, et notamment la restauration des agents des administrations, sont un volet majeur de la politique de la DGAFP en matière d’action sociale interministérielle. Dans ce cadre, face au constat qu’un certain nombre de RIA n'étaient pas en stricte conformité avec les règles d'hygiène et de sécurité spécifiques à la restauration collective et que des besoins de restauration appelaient la création de plusieurs sites, la DGAFP a élaboré un programme pluriannuel (2007-2012) de remise en conformité du parc et de création de RIA. Le programme a été élaboré dans le cadre du dialogue social au sein du comité interministériel consultatif d’action sociale des administrations de l'État (CIAS). Le programme est mis en œuvre en liaison avec les acteurs locaux, dont, notamment, les préfectures et les collectivités territoriales. Le montant du programme est estimé à 100 millions d'euros (base 2007). Dans ce cadre, l’objectif est de poursuivre l’effort budgétaire année après année pour aboutir à la remise en conformité de la totalité du parc à l’horizon 2014 et, au delà, pour garantir de façon pérenne la conformité de l'ensemble du parc aux règles d'hygiène et de sécurité spécifiques à la restauration collective.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 - Maîtrise des coûts de gestion des prestations d’action sociale
 
@@ -9970,7 +9673,6 @@ Précisions méthodologiques
 La prévision 2011 a été revue à la baisse par rapport à celle indiquée en PAP 2011 : en effet, l’exécution 2010 a entraîné un décalage du calendrier de réalisation du programme, dont l’achèvement, initialement prévu en 2012, est désormais prévu pour 2014. Sources des données : Bureau des politiques sociales de la DGAFP.
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 148 Fonction publique 317 -->
 
 ### INDICATEUR 3.2 : Coût de gestion des prestataires extérieurs chargés de la gestion de certaines prestations d’action sociale
 
@@ -10011,7 +9713,6 @@ Précisions méthodologiques
 Le pourcentage est obtenu en effectuant le rapport du nombre de bénéficiaires constaté en fin d'exercice (numérateur) sur le nombre de bénéficiaires potentiels de l’année (dénominateur). La trajectoire de la cible pour 2012 et 2013 tient compte de la réévaluation de la population cible. Sources des données : bureau des politiques sociales et bureau des statistiques, des études et de l’évaluation de la DGAFP et prestataires extérieurs.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -10037,7 +9738,6 @@ La dotation de titre 2 prévue au PLF 2012 est fixée à 250 000 €. Cette enve
 <!-- /tableau -->
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 319 -->
 
 <!-- tableau id=p319-t173 pages=319 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -10079,12 +9779,10 @@ AE sur la base de l'évaluation annuelle des bons de commandes) pour les marché
 - 13,3 M€ d'AE engagés pour des opérations de réservations de places en crèches (engagement total des AE à la signature des conventions de réservations, mais consommation pluriannuelle des CP) ;
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - 21,5 M€ d'AE engagés pour la rénovation des restaurants inter-administratifs qui seront couvertes par des CP en 2013 et 2014 dans le cadre de l’achèvement du plan de rénovation 2007-2012 dont le terme a été prolongé jusqu’en 2014.
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 321 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10131,7 +9829,6 @@ La dotation consacrée à la formation interministérielle des fonctionnaires do
 - au niveau central, elles sont pour l’essentiel menées par l’« École de la GRH », dispositif de mise en réseau des connaissances destiné à améliorer la formation dans le domaine de la gestion des ressources humaines. Ce dispositif, créé en 2007, est organisé autour de grands chantiers : construction de référentiels de formation, mutualisation des ressources, labellisation des formations. La formation interministérielle au niveau central s’appuie également sur le réseau des écoles de service public (RESP), qui développe un certain nombre d’actions de formation à destination des cadres de ces écoles. Les crédits correspondants s’élèvent à 60 000 € ;
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - à l’échelon déconcentré, elles sont mises en œuvre dans le cadre du réseau constitué des conseillers à la formation des plateformes régionales d’appui à la GRH, élément important de la réforme de l’administration territoriale de l’État. Les besoins de crédits en la matière sont fixés à 1 400 000 € en 2012; - certaines associations ou écoles intervenant dans le domaine de la formation (40 000 €).
 
@@ -10166,7 +9863,6 @@ Seront financés au titre de 2012, les subventions aux organisations syndicales 
 55 000 € seront consacrés au versement d’une subvention à l’Institut européen d’administration publique (IEAP) de Maastricht pour contribution à une action de formation au niveau international.
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 323 -->
 
 <!-- tableau id=p323-t151 pages=323 -->
 - **Titre** : ACTION n° 02 : Action sociale interministérielle
@@ -10198,7 +9894,6 @@ Le chèque vacances est une prestation d’aide aux loisirs ou aux vacances vers
 Afin de faciliter la conciliation entre vie professionnelle et vie familiale, l’État employeur participe avec les prestations « CESU garde d’enfant » au paiement des frais engagés par ses agents pour la garde de leurs enfants de moins de 6 ans. Ouverte à tous les agents de l’État, le montant de l’aide versée sous forme de chèques emploi service universel préfinancés (200 €, 350 € ou 600 €), est déterminé en fonction des revenus et de la situation familiale du ménage. Ils permettent de participer à la rémunération des assistantes maternelles, des gardes à domicile ou au paiement des frais de garde en crèche. Les besoins au titre de 2012 ont été estimés à 56 447 647 € en AE et 54 950 000 € en CP pour les CESU 0-3 ans et 3-6 ans. Ces deux prestations connaissent une montée en puissance significative depuis leur création. A compter du 1er janvier 2012, l’octroi des CESU garde d’enfants sera conditionné à la présentation de justificatifs de frais de garde durant les heures de travail. Cette nouvelle mesure devrait conduire au maintien du nombre de bénéficiaires en 2012, au niveau estimé pour 2011, soit 186 000. En 2010, plus de 177 000 agents en avaient bénéficié, pour un montant moyen d’aide de 306 € par dossier.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### c) Réservations de places en crèches
 
@@ -10221,7 +9916,6 @@ Le dispositif d’aide à l’installation des personnels de l’État est desti
 Les réservations interministérielles de logements sociaux ont vocation à répondre aux besoins de logement de tous les agents publics rémunérés sur le budget de l’Etat dont les ressources n’excèdent pas le seuil fixé par la réglementation régissant les logements sociaux. Ces réservations ont pour effet de leur permettre de bénéficier prioritairement de logements implantés dans des aires géographiques adaptées à leurs besoins. Conclues dans le cadre de l’action sociale interministérielle déconcentrée, elles sont négociées contractuellement auprès des bailleurs sociaux par les préfets de région ou de département en application de l’article R 314-4 du code de la construction et de l’habitation. Leur durée varie de 20 à 30 ans. Le prix des réservations est financé par l’Etat employeur en deux versements de 50% du montant total, le premier à la signature des conventions, le second lors de la mise à disposition effective des logements. Le parc de logement étant maintenu à son niveau actuel, les besoins en financement sont strictement liés aux dépenses obligatoires afférentes aux conventions pluriannuelles conclues précédemment et s’élèvent pour 2012 à 2 240 000 € en CP.
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 148 Fonction publique 325 -->
 
 ### S.R.I.A.S. (SECTIONS RÉGIONALES INTERMINISTÉRIELLES D’ACTION SOCIALE)
 
@@ -10258,7 +9952,6 @@ Cette dotation permettra la poursuite du programme de rénovation des restaurant
 Le montant de la participation annuelle de l’État est fixé chaque année par arrêté du ministre chargé de la sécurité sociale, conformément à l’évolution prévisionnelle des prix à la consommation hors tabac, prévue dans le rapport économique et financier annexé à la loi de finances pour l’année considérée. En 2012, le montant de la participation de l’État est estimé à 2 060 000 €.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Fonction publique Programme n° 148 OPÉRATEURS PLF 2012 -->
 
 ## OPÉRATEURS
 
@@ -10300,7 +9993,6 @@ La subvention pour charges de service public des instituts régionaux d’admini
 - d’autre part, à la diminution du nombre de stagiaires des cycles préparatoires à l’ENA (- 20 ETP).
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 148 Fonction publique 327 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10346,7 +10038,6 @@ L’École contribue à l’objectif n° 2 « Optimiser la formation initiale et
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Fonction publique Programme n° 148 OPÉRATEURS PLF 2012 -->
 
 La subvention pour charges de service public de l’ENA au titre de l’année 2012 est en baisse de 0,84 M€ par rapport à la LFI 2011 (36,31 M€) ; cette baisse est conforme à la trajectoire de rationalisation définie lors de la programmation triennale 2011-2013.
 
@@ -10403,7 +10094,6 @@ La subvention pour charges de service public de l’ENA au titre de l’année 2
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 148 Fonction publique 329 -->
 
 Les charges de personnel extérieur (370 k€) sont retraitées en dépenses de personnel.
 
@@ -10433,7 +10123,6 @@ Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et N
 - ils participent, en dernier lieu, à des actions de partenariat et de coopération européenne et internationale dans le domaine de l’administration publique. La convention d’objectifs et de performance concernant les cinq IRA a été signée le 6 juillet 2009. Ces opérateurs se rattachent à l’action n° 01 « Formation des fonctionnaires » du programme. Les cinq instituts contribuent à l’objectif n° 2 « Optimiser la formation initiale et continue des fonctionnaires » du programme « Fonction publique » au travers d’un indicateur relatif aux dépenses consacrées à la formation initiale : le coût complet du recrutement et de la formation initiale d’un élève.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Fonction publique Programme n° 148 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p330-t144 pages=330 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -10483,7 +10172,6 @@ Le montant de la subvention pour charges de service public des IRA pour 2012 est
 (1) voté
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 148 Fonction publique 331 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10511,7 +10199,6 @@ Le montant de la subvention pour charges de service public des IRA pour 2012 est
 (1) La réalisation 2010 reprend la présentation du RAP 2010. Le plafond de 869 ETP prévu pour 2012 se décompose en 750 ETP d’élèves et 119 ETP de personnels permanents.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Fonction publique Programme n° 148 ANALYSE DES COÛTS PLF 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -10574,7 +10261,6 @@ Action sociale interministérielle
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 148 Fonction publique 333 -->
 
 ### OBSERVATIONS
 

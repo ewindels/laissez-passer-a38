@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2023
 
@@ -155,7 +154,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Administration générale et territoriale de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 ## Présentation stratégique de la mission
 
@@ -178,7 +176,6 @@ En dehors du champ de la réforme de l’organisation territoriale de l’État,
 En 2023, l’évolution des moyens dédiés au fonctionnement de l’administration territoriale de l’État traduit le renforcement de la capacité d’action de l’État sur le terrain souhaité par le Président de la République, mettant ainsi fin à plus de vingt ans de réduction systématique des effectifs départementaux.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Administration générale et territoriale de l'État Mission 9 -->
 
 Le montant des crédits du programme est fixé à 2 790, 1 M€ en autorisations d’engagement et 2 578,9 M€ en crédits de paiement, soit +13,3 % et +6,9 % par rapport à 2022, et les missions préfectorales bénéficient d’un renforcement durable avec la création de 210 ETP sur trois ans, de quoi permettre d’accélérer le rythme de « réarmement » de l’État territoriale à l’œuvre depuis 2021 et poursuivre durant cinq années supplémentaires les efforts de modernisation entrepris en 2018.
 
@@ -201,7 +198,6 @@ Le programme contribue également à la transparence du financement de la vie po
 [2] Par souci de concision, les hauts commissariats (Nouvelle-Calédonie et Polynésie française), hauts commissariats délégués et administrations supérieures (Wallis et Futuna et les terres australes et antarctique françaises) sont inclus dans l’expression « préfectures et sous-préfectures » dans la suite du document.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 <!-- tableau id=p010-t150 pages=10 -->
 - **Titre** : TAXES AFFECTÉES PLAFONNÉES
@@ -252,7 +248,6 @@ Le programme contribue également à la transparence du financement de la vie po
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Administration générale et territoriale de l'État Mission 11 -->
 
 ##### OBJECTIF 2 : Réaffirmer les préfectures en tant que garantes des libertés publiques et du respect de la loi (P354)
 
@@ -302,7 +297,6 @@ Le programme contribue également à la transparence du financement de la vie po
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l'État Mission Présentation stratégique de la mission PLF 2023 -->
 
 ##### Indicateur 3.2 : Délai d'enregistrement des demandes d'asile au guichet unique des demandeurs d'asile (GUDA)
 
@@ -358,7 +352,6 @@ Le programme contribue également à la transparence du financement de la vie po
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2023 Présentation stratégique de la mission Administration générale et territoriale de l'État Mission 13 -->
 
 <!-- tableau id=p013-t142 pages=13 -->
 - **Titre** : Indicateur 5.3 : Taux de véhicules mutualisés entre au moins deux services de l'État sur le périmètre de l'ATE (P354)
@@ -401,7 +394,6 @@ Le programme contribue également à la transparence du financement de la vie po
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Administration générale et territoriale de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -458,7 +450,6 @@ Le programme contribue également à la transparence du financement de la vie po
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Administration générale et territoriale de l'État Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2022, 2023, 2024 ET 2025
 
@@ -530,10 +521,8 @@ Le programme contribue également à la transparence du financement de la vie po
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration générale et territoriale de l'État Mission Récapitulation des crédits et des emplois PLF 2023 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2023 Récapitulation des crédits et des emplois Administration générale et territoriale de l'État Mission 17 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2022
 
@@ -580,7 +569,6 @@ Le programme contribue également à la transparence du financement de la vie po
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale de l'État Programme n° 354 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -607,7 +595,6 @@ Afin d’accompagner ce mouvement, ont été diffusés en 2022, à l’issue d�
 - Le premier définit les missions prioritaires des préfectures et sous-préfectures pour la période 2022-2025 (MPP 22-25), désormais au nombre de cinq ; MPP 22-25 constitue à cet égard pour les préfets une aide à l’amélioration de la qualité du service rendu, au développement de la relation de confiance avec les usagers et à l’allocation de leurs moyens ; ces missions sont (1) assurer le pilotage stratégique et opérationnel des crises et des politiques de sécurité, (2) conforter le rôle des préfectures en tant que garantes des libertés publiques et du respect de la loi, (3) accompagner les missions liées à l’entrée et au séjour des étrangers en France dans un contexte de dématérialisation des procédures, (4) renforcer le pilotage des politiques interministérielles pour fournir une expertise et un conseil adaptés aux acteurs du territoire et (5) élargir et diversifier les conditions d’accueil du public.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Administration territoriale de l'État Programme n° 354 21 -->
 
 - Le second porte le projet stratégique de l’administration territoriale de l’État pour la période 2022-2025 (PSATE), document commun à l’ensemble des ministères du périmètre de l’ATE et qui propose des pistes de réflexion et d’action pour une meilleure qualité de vie au travail ainsi qu’une cohérence et une complémentarité renforcées entre les organisations et les expertises qui concourent aux missions de l’État déconcentré.
 
@@ -636,7 +623,6 @@ La dernière programmation triennale, soutenue par le plan de relance, a permis 
 - Les années 2019 à 2022 ont donné également à un niveau d’investissements nationaux exceptionnel pour le numérique de l’ATE – près de 90 M€ – afin de répondre au développement massif du travail à distance rendu nécessaire par la crise sanitaire, de faire converger et mettre à niveau les infrastructures départementales métropolitaines et ultramarines pour tirer les conséquences de la réforme de l’OTE et d’accompagner les services déconcentrés dans la conduite des chantiers numériques.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale de l'État Programme n° 354 Présentation stratégique PLF 2023 -->
 
 La programmation 2023-2027 vise à poursuivre dans la durée cet effort de modernisation, avec trois objectifs :
 
@@ -681,7 +667,6 @@ La mesure de l’efficience de l’ATE est quant à elle resserrée autour des t
 ##### INDICATEUR 2.4 : Taux de contrôle des actes des collectivités locales et établissements publics
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2023 Présentation stratégique Administration territoriale de l'État Programme n° 354 23 -->
 
 ##### OBJECTIF 3 : Accompagner les missions liées à l'entrée et au séjour des étrangers en France dans un contexte de dématérialisation des procédures
 
@@ -710,7 +695,6 @@ La mesure de l’efficience de l’ATE est quant à elle resserrée autour des t
 ##### INDICATEUR 6.1 : Taux de féminisation dans les primo-nominations
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -751,7 +735,6 @@ les indicateurs retenus doivent permettre de rendre compte de l’évolution des
 cet objectif pour sa part est conservé dans le périmètre préexistant.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 25 -->
 
 #### OBJECTIF mission 1 – Assurer le pilotage stratégique et opérationnel des crises et des politiques de sécurité
 
@@ -796,7 +779,6 @@ Des visites de la commission de sécurité sont périodiquement organisées dans
 À l’issue de la visite, la commission émet un avis, qui peut être favorable (mais est par ailleurs quasi systématiquement assorti de prescriptions), ou, si les conditions d’exploitation de l’établissement constituent un risque pour le public, un avis défavorable. Lorsque l’avis est défavorable, la mise en conformité de l’établissement peut être prescrite sous délais. Dans cette hypothèse, il n’est pas prononcé d’arrêté de fermeture. À l’issue des délais impartis, une nouvelle visite de la commission est organisée. Si elle constate que tous les travaux nécessaires à la mise en conformité de l’établissement ont été réalisés, l’avis défavorable est levé. Dans le cas contraire, le maire ou le préfet peut prendre un arrêté de fermeture sur le fondement de l’article R. 122-11 du code de la construction et de l’habitation.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 La prévention des risques est évaluée par le suivi du « taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des ERP et des IGH » ;
 
@@ -843,7 +825,6 @@ Les préfectures de département ont l’obligation de réaliser quatre exercice
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 27 -->
 
 Précisions méthodologiques
 
@@ -900,7 +881,6 @@ Cet indicateur est renseigné annuellement.
 Le résultat de l’indicateur correspond à la moyenne pondérée des valeurs départementales.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -939,7 +919,6 @@ Les processus de modernisation et d’optimisation des conditions de délivrance
 Ce processus de modernisation a porté sur la délivrance du passeport, avec la généralisation du passeport biométrique, le déploiement du permis de conduire au format « carte de crédit » et celui de la nouvelle carte nationale d’identité (CNI).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 29 -->
 
 L’instruction des titres (passeports, CNI, permis de conduire, certificats d’immatriculation des véhicules) est réalisée au sein des centres d’expertise et de ressources titres (CERT) rattachés aux préfectures. Cette organisation poursuit un triple objectif : garantir la fiabilité des titres délivrés, traiter les dossiers dans les meilleurs délais et assurer un service de qualité aux usagers.
 
@@ -982,7 +961,6 @@ Les deux premiers sous-indicateurs permettent de mesurer le délai de traitement
 Les réalisés 2019, auparavant calculés en % de titres délivrés sous un seuil plafond, sont indiqués « sans objet » car non comparables aux prévisions à partir de 2020 du fait du changement de mode de calcul.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1025,7 +1003,6 @@ Le résultat de l’indicateur est la moyenne pondérée des résultats départe
 Les données chiffrées portant sur les réalisés 2020 et 2021 ainsi que sur les deux premiers trimestres 2022 permettent de maintenir un taux en légère augmentation, démontrant ainsi l’efficacité de l’action du réseau local de lutte contre la fraude dont la professionnalisation s’accroît chaque année et pour lequel l’accompagnement par l’administration centrale apparaît de fait comme opérant.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 31 -->
 
 La prise en compte de ces données permet d’anticiper la poursuite de la hausse du taux de dossiers de fraude documentaire et à l’identité détectés par les centres d’expertise et de ressources titres (CERT) et les préfectures. Cette progression conduit à proposer une hausse de la cible en 2023 et 2024.
 
@@ -1081,7 +1058,6 @@ Mode de calcul :
 1er sous-indicateur : sont comptabilisés les actes relevant des trois domaines (commande publique, urbanisme et fonction publique territoriale) auxquels peuvent s’adjoindre ceux relevant d’une priorité définie localement par le préfet dans le cadre de sa stratégie de contrôle. Ces actes proviennent des communes et de leurs établissements publics, des EPCI, des départements et régions et de leurs établissements publics.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 2e sous-indicateur : sont comptabilisés tous les budgets primitifs (y compris les budgets annexes), ainsi que tous les autres actes budgétaires (budgets supplémentaires, décisions modificatives et comptes administratifs -budgets annexes compris-) provenant des régions, départements, communes, établissements publics locaux, EPCI et services départementaux d’incendie et de secours.
 
@@ -1122,7 +1098,6 @@ Au regard de l’impact récurrent des crises géopolitiques et des flux migrato
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 33 -->
 
 Précisions méthodologiques
 
@@ -1179,7 +1154,6 @@ Le délai minimum est de 1 jour lorsque le rendez-vous en SPADA et au GUDA est f
 Les délais sont comptabilisés en jours ouvrés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1224,7 +1198,6 @@ La mise en place du programme 354 depuis 2020 puis la création au 1 er janvier 
 Les trois indicateurs mis en place pour mesurer les effets de ces réformes budgétaire et organisationnelle doivent traduire les efforts qui sont réalisés au niveau local tant sur le volet immobilier (capacité de rationalisation et de mutualisation de l’occupation de l’immobilier de bureaux) que logistique (capacité de mutualisation du parc automobile des services de l’administration territoriale de l’État).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 35 -->
 
 #### INDICATEUR mission transversal *
 
@@ -1278,7 +1251,6 @@ Les libérations de surfaces en cours au titre de la réforme de l’organisatio
 Parallèlement, le ratio d’entretien courant par mètre carré de surface utile occupée affiche une très légère augmentation pour la prévision 2023, par rapport à la cible 2022, en raison de la conjugaison de la stabilité des prévisions de dépenses d’entretien et d’une légère diminution des surfaces occupées. Les libérations de surfaces prévues pour les exercices 2024 et 2025 dans un contexte de stabilisation des dépenses d’entretien courant conduisent à une augmentation de ce ratio sur cette période.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -1331,7 +1303,6 @@ Cet indicateur traduit l'effort de mutualisation des parcs automobiles conduit p
 Sources des données : synthèse réalisée par la SDAT d'après les données déclaratives réalisées par les SGAR.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 37 -->
 
 Mode de calcul : les résultats sont obtenus à partir du quotient suivant :
 
@@ -1358,7 +1329,6 @@ Depuis 2019, le référentiel Qual-e-pref est déployé dans les préfectures. I
 Ce référentiel qualité est amené à évoluer afin de prendre en compte la refonte profonde de l’administration territoriale de l’État. Aussi, les nouvelles orientations du ministère de l’intérieur et des outre-mer et les évolutions « métiers » seront traduites dans un nouveau référentiel qui sera déployé en 2024.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale de l'État Programme n° 354 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR mission
 
@@ -1411,7 +1381,6 @@ Périmètre pris en compte : la métropole et l’outre-mer. La préfecture de 
 Cet indicateur est calculé au niveau de l’administration centrale (par la DMAT).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Administration territoriale de l'État Programme n° 354 39 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1454,7 +1423,6 @@ Le calcul de la parité est réalisé en tenant compte du nombre de femmes nomm�
 Les nominations dans l’encadrement supérieur de la filière préfectorale et territoriale de l’État sont soumises aux impératifs de nominations équilibrées, avec un objectif légal de 40 % de primo-nominations. Cet objectif a été atteint en 2019, 2020 et 2021. Les prévisions pour l’année 2022 ainsi que les cibles pour les années suivantes sont également conformes à cet objectif et prévoient une progression régulière de l’indicateur.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale de l'État Programme n° 354 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1503,7 +1471,6 @@ Les nominations dans l’encadrement supérieur de la filière préfectorale et 
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Administration territoriale de l'État Programme n° 354 41 -->
 
 <!-- tableau id=p041-t226 pages=41 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -1560,10 +1527,8 @@ Les nominations dans l’encadrement supérieur de la filière préfectorale et 
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale de l'État Programme n° 354 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 43 -->
 
 ## Justification au premier euro
 
@@ -1612,7 +1577,6 @@ Les nominations dans l’encadrement supérieur de la filière préfectorale et 
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p044-t442 pages=44 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -1642,7 +1606,6 @@ Les transferts entrants pour un total de +188 ETPT et 14,57 M€ se regroupent
 - le transfert des emplois de directeurs départementaux des emplois, du travail et de la solidarité, initié en loi de finances 2021 et bénéficiant d’une extension en année pleine à hauteur de 21 ETPT et de 2,89 M€ ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 45 -->
 
 - le transfert de 10 ETPT SIC de la DRIEEAT et 0,59 M€ depuis le programme 217 du ministère de la transition écologique afin de renforcer les SGC-D de grande couronne d’Île-de-France, à la suite de la mise en place du secrétariat général aux moyens mutualisés (SGAMM) d’Île-de-France ;
 
@@ -1671,7 +1634,6 @@ S’agissant des crédits hors titre 2, l’évolution du périmètre soutenu pa
 - la création d’un secrétariat général commun (SGC) en Nouvelle Calédonie suite à la fusion des services des ressources humaines et du centre de services partagés interministériel en provenance du programme 176 (60 k€).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -1718,7 +1680,6 @@ Après deux années de schéma d’emplois neutre et dans le cadre du réarmemen
 Ces créations d’emplois visent à renforcer le réseau de l’administration territoriale et à permettre d’exercer plus efficacement ses missions prioritaires, en particulier au sein des services en charge de l’immigration et de l’intégration.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 47 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1776,7 +1737,6 @@ Les services régionaux représentent 3,73 % des effectifs du programme et regr
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 Dans le cadre des travaux liés au projet de loi de finances 2023, le responsable de programme a souhaité s’engager dans une démarche de chaînage vertueux à partir des données exécutées et présentées en RAP 2021. Ainsi, la répartition du plafond d’emplois par catégorie présentée en 2023 reflète la réalité de la répartition des effectifs au sein de l’administration territoriale.
 
@@ -1815,7 +1775,6 @@ Le coût total chargé par apprenti, constaté en 2021, est de 13 000 euros en 
 Les indicateurs de gestion des ressources humaines sont présentés dans le volet « Performance » du programme 216 « Conduite et pilotage des politiques de l’Intérieur ».
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -1875,7 +1834,6 @@ La catégorie des dépenses de personnels affectées au versement des prestation
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 Pour 2023, la prévision de consommation de masse salariale intègre pour ce qui relève du hors CAS :
 
@@ -1932,7 +1890,6 @@ Ces coûts ne prennent pas en compte l’impact des mesures catégorielles de la
 Pour rappel, la catégorie d’emploi " personnels techniques " regroupe tant des agents de catégorie A, B et C des filières techniques et SIC (services d’information et de communication), ce qui rend la lecture des coûts moyens complexe.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 51 -->
 
 <!-- tableau id=p051-t174 pages=51 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1979,7 +1936,6 @@ Dix mesures catégorielles nouvelles sont prévues en 2023 :
 La mesure concernant les nouvelles grilles des agents de catégorie B, ayant été mise en œuvre en septembre 2022, son coût pour 2023 représente 1,43 M€ pour un coût en année pleine de 2,15 M€.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p052-t136 pages=52 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -2002,7 +1958,6 @@ Les crédits d’action sociale concernent :
 - Pour l’ensemble des agents, le financement d’expérimentation de dispositifs de médecine de prévention sur les territoires qui en sont dépourvus.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 53 -->
 
 ### Dépenses pluriannuelles
 
@@ -2044,7 +1999,6 @@ Au-delà des usages envisagés lors du lancement du projet, de nouveaux cas d’
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p054-t130 pages=54 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2091,7 +2045,6 @@ Le projet Refonte SIV vise une refonte progressive du système d’information a
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 55 -->
 
 <!-- tableau id=p055-t130 pages=55 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2123,7 +2076,6 @@ La refonte du SIV doit permettre de fluidifier le parcours usager et d’amélio
 La refonte du SIV a également pour objectif, la mise à disposition d’un outil aux bases techniques et fonctionnelles saines, capable d’évoluer pour accompagner les évolutions réglementaires et les attentes de l’écosystème
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2161,7 +2113,6 @@ La plupart des engagements non couverts au 31 décembre 2022 concernent les loye
 Le rythme de décaissement à venir tient compte, pour les opérations immobilières, de l’état d’avancement des travaux et pour les baux de marchés pluriannuels, de l’échelonnement des paiements prévus dans les contrats.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 57 -->
 
 ### Justification par action
 
@@ -2211,7 +2162,6 @@ Les dépenses prévisionnelles de personnel ventilées sur l’action 01 sont di
 Par rapport à l’exécuté 2021, cette action a progressé de 35,02 M€, soit une augmentation de 22,70 %.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 #### ACTION (17,4 %)
 
@@ -2261,7 +2211,6 @@ Cette action couvre les domaines suivants :
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 59 -->
 
 ##### Dépenses de personnel
 
@@ -2303,7 +2252,6 @@ Cette action recouvre les missions des préfectures en matière de contrôle de 
 Les préfectures demeurent en effet les interlocuteurs dédiés des élus et des services des collectivités territoriales dans le souci de construire une relation partenariale au service d'une action publique partagée, agile et adaptée à chaque territoire.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p060-t156 pages=60 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2347,7 +2295,6 @@ A cette fin, l’action 04 regroupe les emplois :
 - au niveau départemental, les agents des services des préfectures et des sous-préfectures œuvrant à la conduite de politiques publiques spécifiques nécessitant une forte coordination interministérielle : politique de la ville, rénovation urbaine, logement, lutte contre les exclusions, accompagnement et suivi des mutations économiques, développement durable, aménagement et attractivité du territoire etc.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 61 -->
 
 <!-- tableau id=p061-t156 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2397,7 +2344,6 @@ Enfin, l’action 05 bénéficie de fonds de concours et d’attributions de pro
 - De la participation de l’agence nationale pour la rénovation urbaine et de l’agence nationale pour la cohésion sociale et l’égalité des chances aux frais engagés par l’État dans le concours apporté à son action (650 000 €) ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 - De la participation aux diverses actions menées par les administrations déconcentrées (100 000 €) ;
 
@@ -2444,7 +2390,6 @@ En outre, le PLF 2023 prévoit différents transferts qui concernent tout ou par
 - l’impact négatif du transfert vers le programme 156 des moyens de fonctionnement des agents chargés de la liquidation des taxe urbanisme à la DGFIP (-0,12 M€) et du transfert au profit du programme 113 des crédits liés aux moyens de fonctionnement des agents des laboratoires d’hydrobiologie transférés à l’office français de biodiversité (OFB) (-0,17 M€) ;
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 63 -->
 
 - l’impact positif du transfert des frais de déplacements des agents « enquêteurs » de la CCRF (+0,93 M€), du transfert des moyens de fonctionnement des agents chargés de la gestion des permis de plaisance et du droit annuel de francisation des navires transférés aux DDTM, à la DRIEAT et aux DM (+0,09 M€), du transfert des moyens de fonctionnement des directions régionales du droit des femmes des territoires ultra-marins (+0,03 M€), du transfert relatif à l’intégration de la direction de programme identité numérique à l’ANTS (+0,25 M€), du transfert lié à la création du SGC en Nouvelle-Calédonie (+0,06 M€) et du transfert des crédits d’infrastructures de réseau pour les DRAAF (+0,03 M€).
 
@@ -2484,7 +2429,6 @@ Le périmètre immobilier soutenu s’entend comme celui de l’administration t
 - les 28 services de l’éducation nationale installés en cité administrative, dans des locaux communs avec les précédents services.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 Le programme assure l’entretien immobilier courant du périmètre précité. Les travaux d’investissement de l’occupant (notamment les frais de recloisonnements ou de câblages informatiques) relèvent du P354 pour le seul réseau préfectoral, les dépenses d’investissement immobilier des DDI et DR étant historiquement assurées par d’autres vecteurs budgétaires.
 
@@ -2539,7 +2483,6 @@ S’agissant des CP , les évolutions sont portées sur les mêmes activités :
 Ces augmentations sont liées à la prise en compte de l’inflation prévue pour 2023 qui concernera en tout premier lieu les deux postes de dépense fluides et énergies.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 65 -->
 
 En titre 5
 
@@ -2578,7 +2521,6 @@ Cette évolution, portée sur trois activités budgétaires, doit permettre la m
 - « Travaux d’investissement des services administratifs » : L’augmentation de 2,47 M€ des crédits portés sur cette activité doit permettre de poursuivre l’effort de sécurisation des installations préfectorales entrepris, depuis trois exercices budgétaires, et de l’étendre au périmètre des directions départementales interministérielles sous l’autorité des préfets.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 Dans le détail, et par grande thématique d’investissement, les principales opérations financées sont :
 
@@ -2637,7 +2579,6 @@ Hors activités du PNE, les travaux du propriétaire du réseau préfectoral de 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Administration territoriale de l'État Programme n° 354 67 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2673,7 +2614,6 @@ Parmi les ressources de l’agence, les sommes perçues au titre de la redevance
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Administration territoriale de l'État Programme n° 354 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p068-t140 pages=68 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2697,7 +2637,6 @@ Le plafond autorisé d’emplois de l’ANTS augmentera de 8 ETPT en 2023 : 5�
 Le nombre de contrats d’alternance et d’apprentissage devrait être porté à 8.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2023 Administration territoriale de l'État Opérateurs Programme n° 354 69 -->
 
 ## Opérateurs
 
@@ -2740,7 +2679,6 @@ Le contrat d’objectifs et de performance couvrant la période 2021-2023 s’ar
 - Renforcer le rôle de conseil de l’agence auprès des acteurs de l’écosystème.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Administration territoriale de l'État Programme n° 354 Opérateurs PLF 2023 -->
 
 \2. Du rapport annuel d’activité (cf. rapport annuel de performance pour 2021).
 
@@ -2789,7 +2727,6 @@ Concernant le portefeuille européen, la France et le programme FIN se sont inve
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2023 Administration territoriale de l'État Opérateurs Programme n° 354 71 -->
 
 Précisions :
 
@@ -2831,7 +2768,6 @@ Enfin, le nombre de contrats d’alternance et d’apprentissage devrait être p
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique Programme n° 232 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -2862,7 +2798,6 @@ La Commission nationale des comptes de campagne et des financements politiques (
 ##### INDICATEUR 2.1 : Amélioration de l'acheminement de la propagande à l'électeur à la bonne adresse
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 232 Vie politique 75 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2903,7 +2838,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique Programme n° 232 Objectifs et indicateurs de performance PLF 2023 -->
 
 Précisions méthodologiques
 
@@ -2959,7 +2893,6 @@ L’objectif d’améliorer l’information des citoyens est formalisé lors du 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Programme n° 232 Vie politique 77 -->
 
 Précisions méthodologiques
 
@@ -2992,7 +2925,6 @@ Plusieurs actions sont mises en place pour diminuer le taux de plis non distribu
 - facilitation de l’inscription en ligne sur les listes électorales.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique Programme n° 232 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3029,7 +2961,6 @@ Plusieurs actions sont mises en place pour diminuer le taux de plis non distribu
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Programme n° 232 Vie politique 79 -->
 
 <!-- tableau id=p079-t226 pages=79 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -3090,10 +3021,8 @@ Plusieurs actions sont mises en place pour diminuer le taux de plis non distribu
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique Programme n° 232 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 232 Vie politique 81 -->
 
 ## Justification au premier euro
 
@@ -3134,7 +3063,6 @@ En 2023 auront lieu les élections territoriales en Polynésie française et les
 L’incidence du calendrier électoral sur le budget de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), s’agissant particulièrement des dépenses de titre 2, est illustrée par les exercices budgétaires 2021, 2022 et 2023. La CNCCFP établit ses prévisions au regard des échéances électorales. Les années 2021 et 2022 ont été particulièrement denses pour la CNCCFP en termes d’activité de contrôle : fin du contrôle des comptes des élections municipales en 2021 puis contrôle des comptes des élections départementales et régionales au 1er semestre 2022 et enfin contrôle de ceux de l’élection présidentielle et des élections législatives au second semestre. L’année 2023, sans échéance électorale générale, sera caractérisée par de moindres besoins.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique Programme n° 232 Justification au premier euro PLF 2023 -->
 
 En ce qui concerne les dépenses de personnel, 5,3 M€ sont prévus afin de couvrir les dépenses « structurelles » de la Commission (rémunération du président, du vice-président et des agents permanents), la rémunération des renforts temporaires employés pour le contrôle des comptes de campagne du scrutin présidentiel de 2022 et des élections législatives de 2022 ainsi que l’indemnisation des rapporteurs généraux et des rapporteurs pour le contrôle de ces mêmes scrutins.
 
@@ -3172,7 +3100,6 @@ En 2021, la CNCCFP, engagée dans le projet de dématérialisation de ses proces
 Cet emploi qui, conformément aux dispositions de l’article 2-1 du décret n° 86-83 du 17 janvier 1986 modifié relatif aux dispositions générales applicables aux agents contractuels de l’État, avait été considéré comme un emploi non permanent, doit toutefois être comptabilisé, suite à une nouvelle interprétation du texte ci-dessus mentionné, dans les emplois permanents de 2021 puis de 2022.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 232 Vie politique 83 -->
 
 Par ailleurs, afin d’assurer la nécessaire adaptation de la Commission aux nouvelles stratégies de communication et notamment les nouveaux réseaux sociaux qui génèrent de multiples tâches, le pôle communication-relations extérieures se dotera au second semestre 2022 d’un emploi d’adjoint au responsable du pôle (catégorie A).
 
@@ -3224,7 +3151,6 @@ Les emplois du programme, rattachés à la CNCCFP, relèvent de l’action 03. P
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique Programme n° 232 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p084-t292 pages=84 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3270,7 +3196,6 @@ Outre les dépenses de personnel de la CNCCFP (soit 3,9 M€), ces crédits per
 - les indemnités relatives à la mise sous pli de la propagande électorale ainsi que les autres indemnités liées à la tenue du scrutin (secrétariat de la commission de propagande, membres des commissions de contrôle des votes des opérations, indemnités de recueil des procurations) représentent 0,4 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 232 Vie politique 85 -->
 
 Par rapport à 2022, les crédits font enfin l’objet d’un débasage de 74,11 M€ correspondant d’une part aux indemnités versées au titre des scrutins de l’année 2022 et d’autre part aux dépenses atypiques de la gestion 2022 de la CNCCFP (vacations de rapporteurs et rapporteurs généraux, indemnités de séance, etc.)
 
@@ -3293,7 +3218,6 @@ Le programme 232 ne fait pas l’objet de mesures catégorielles.
 Les dépenses d’action sociale comprennent la restauration, la participation forfaitaire à la complémentaire santé des agents et la médecine de prévention. Ces dépenses sont à destination des agents permanents et temporaires de la CNCCFP.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique Programme n° 232 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -3335,7 +3259,6 @@ Les restes à payer concernent essentiellement les dépenses liées à l’organ
 - 6 M€ au titre des campagnes audiovisuelles des élections de 2021 et 2022, ainsi que des reliquats de dépenses électorales.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 232 Vie politique 87 -->
 
 ### Justification par action
 
@@ -3373,7 +3296,6 @@ La répartition de cette fraction entre les partis bénéficiaires s’effectue 
 La loi du 6 juin 2000 modifiée, tendant à favoriser l’égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2 % du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à 150 % de cet écart, depuis l’entrée en vigueur des dispositions de la loi du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes. Cette diminution n’est pas applicable aux partis ou groupements politiques n’ayant présenté des candidats qu’en outre-mer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique Programme n° 232 Justification au premier euro PLF 2023 -->
 
 La seconde fraction de l’aide publique est réservée aux partis et groupements politiques bénéficiaires de la première fraction. Le montant de cette seconde fraction est réparti chaque année proportionnellement au nombre de députés et de sénateurs qui ont déclaré au bureau de leur assemblée, au cours du mois de novembre de l’année précédente, y être inscrits ou s’y rattacher.
 
@@ -3421,7 +3343,6 @@ Ces règlements concernent :
 - les indemnités dues notamment aux membres des commissions de contrôle des opérations de vote et aux secrétaires des commissions de propagande.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2023 Justification au premier euro Programme n° 232 Vie politique 89 -->
 
 Autres dépenses
 
@@ -3467,7 +3388,6 @@ Les dépenses de hors-titre 2 liées à la mission de contrôle de la Commission
 À ce titre, 0,8 M€ en AE et 1,0 M€ en CP concerneront les dépenses informatiques et particulièrement la poursuite de la mise en œuvre de la dématérialisation du contrôle des comptes de campagne et des développements complémentaires associés (plateforme Fin’Pol).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Vie politique Programme n° 232 Justification au premier euro PLF 2023 -->
 
 Les frais liés à la logistique des comptes et à leur instruction (frais postaux notamment) sont estimés à 0,2  M€ en AE/CP. Enfin, les dépenses de communication s’intègrent également à la mission de contrôle de la Commission (0,1 M€ en AE/CP).
 
@@ -3488,7 +3408,6 @@ Les dépenses d’administration générale sont estimées à 0,6 M€ en AE et
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation stratégique PLF 2023 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -3525,7 +3444,6 @@ Le premier objectif du programme vise à améliorer la gestion des contentieux e
 Dans le cadre de la mise en œuvre du plan Préfectures Nouvelle Génération, sept pôles d’appui juridique ont été créés, en matière de police administrative (trois pôles), de contentieux statutaire (deux pôles) et de concours de la force publique et responsabilité de l’État (deux pôles). Pilotés par la DLPAJ, ils délivrent des prestations à l’ensemble des préfectures et des SGAMI, contribuent très efficacement à une meilleure prévention du contentieux et améliorent ainsi la défense de l’État. De même, la DLPAJ a mis en place, depuis le 1er septembre 2020, un service à compétence nationale (SCN) dédié au traitement des dossiers d’accidents matériels et corporels de la circulation qui permet une gestion professionnalisée, uniformisée et économe de ces dossiers. Par ailleurs, une réflexion est actuellement engagée sur un mode d’organisation plus efficient pour le traitement du contentieux des étrangers privilégiant la professionnalisation des agents, la mutualisation des ressources et la diminution du recours aux avocats.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Présentation stratégique Programme n° 216 93 -->
 
 - Renforcer le pilotage de la dépense contentieuse
 
@@ -3560,7 +3478,6 @@ S’y ajoute le financement d’actions de contre discours sociétal.
 - La stratégie nationale de prévention de la délinquance 2020-2024, succédant à la stratégie précédente de 2013, a été adoptée par le Premier ministre le 5 mars 2020 et fait l’objet d’une diffusion opérationnelle par la circulaire du Premier ministre du 23 décembre 2020. Elle a fixé les orientations gouvernementales de la politique de prévention de la délinquance pour cette période.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation stratégique PLF 2023 -->
 
 Elle a donc vocation à continuer à s’appliquer sur l’ensemble du territoire national, sans pour autant imposer une politique uniforme. Une large place est faite à l’initiative locale et au droit à l’expérimentation.
 
@@ -3593,7 +3510,6 @@ Le service de l’achat, de l’innovation et de la logistique du ministère de 
 La DEPAFI regroupe l’ensemble de la fonction achat, de la stratégie segment jusqu’à la logistique, en passant par la prescription, la passation des marchés et le suivi budgétaire des dépenses mutualisées en administration centrale. Elle couvre tous les achats des directions métiers de l’administration centrale du ministère de l’Intérieur et des Outre-mer.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Présentation stratégique Programme n° 216 95 -->
 
 LA DEPAFI a permis la réalisation de 180 M € d’économies budgétaires pour un objectif de 225 M € sur le triennal 2020-2022, grâce à une optimisation de l’organisation de la fonction et de sa gouvernance, et grâce à la professionnalisation de la chaîne achat. Tous les leviers disponibles seront mobilisés par le service pour atteindre les objectifs : revue des fournisseurs, économies sur les marchés ministériels, interministériels et recherches de nouveaux modes de fonctionnement.
 
@@ -3626,7 +3542,6 @@ Enfin, la DNUM poursuivra ses actions en faveur de la mutualisation des moyens e
 La direction des ressources humaines poursuit les travaux de modernisation et la recherche d’efficacité dans la gestion des ressources humaines. Pour cela, seront approfondies les mesures de déconcentration des actes de gestion mais aussi de l’organisation des concours en lien avec l’ensemble du réseau (SGAMI, préfectures, SGAR…), le lancement progressif de la dématérialisation de la paye dans le SIRH, le développement de la gestion de la paye intégrée, mais aussi la poursuite des travaux de convergence RH avec les autres ministères de l’administration territoriale de l’État au profit des SGCD.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation stratégique PLF 2023 -->
 
 La direction des ressources humaines continuera d’accompagner les territoires dans leur recherche d’attractivité et de fidélisation des personnels avec l’élargissement des territoires concernés par une indemnité temporaire de mobilité.
 
@@ -3653,7 +3568,6 @@ Alors qu’environ trente concours sont organisés annuellement, la mise en œuv
 Dans la continuité des efforts opérés ces dernières années sur l’ensemble du parc immobilier, le ministère de l’Intérieur et des Outre-mer poursuit son action en faveur de l’adaptation de ses emprises selon trois déterminants  : les besoins opérationnels ; les attendus des agents et des usagers ; les dispositions législatives et réglementaires. Cette stratégie immobilière, fondée sur un objectif d’optimisation de la dépense publique et de rationalisation des occupations, se traduit aussi bien par des plans exceptionnels, notamment de nouvelles installations (Universeine, site unique DGSI), qui permettent des changements rapidement perceptibles, que par des efforts moins visibles mais primordiaux, qui visent à assurer un niveau de crédits d’entretien et d’investissement suffisant pour garantir le bon état global du parc.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Présentation stratégique Programme n° 216 97 -->
 
 Le parc immobilier de l’administration centrale du ministère illustre cette ambition, traduite dans son Schéma pluriannuel de stratégie immobilière (SPSI), en cours d’élaboration pour la période 2023-2027. Ce document stratégique promeut les objectifs d’adaptation et de rationalisation du parc. Il établira en outre les actions concrètes à mener pour y parvenir. L’adaptation du parc doit permettre d’accompagner la transition écologique, avec une politique immobilière intégrant pleinement la dimension environnementale dans la conception, la gestion et l’usage des bâtiments, ainsi que dans la programmation des travaux à mener. La rationalisation du parc, facteur de mutualisations et d’efficience accrue au bénéfice du ministère, des services et des dépenses publiques, prendra avant tout deux formes : la construction de sites uniques pour la DGSI et les fonctions supports du ministère ; le regroupement des services sur des emprises domaniales, en tirant les conséquences des nouvelles méthodes de travail, dont le développement du télétravail, sur les surfaces allouées.
 
@@ -3678,7 +3592,6 @@ Le parc immobilier de l’administration centrale du ministère illustre cette a
 ##### INDICATEUR 3.1 : Efficience numérique
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLF 2023 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3717,7 +3630,6 @@ L’activité des sept pôles d’appui juridique mis en place par la DLPAJ à p
 En 2021, les PAJ ont soutenu et apporté leur concours auprès de 68 services (contre 74 en 2020), soit 461 saisines en contentieux (contre 383 en 2020) avec 348 dossiers notifiés (contre 269 en 2020). Sur ces dossiers notifiés, 78,2 % sont des contentieux gagnés, 15,2 % des contentieux perdus et le reste est partiellement gagné, permettant ainsi une meilleure maîtrise de cette dépense.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 99 -->
 
 Pour renforcer l’expertise juridique des services contentieux, seront inscrites au catalogue national de formation du ministère de l’intérieur dès 2023 les formations nécessaires aux techniques du contentieux administratif.
 
@@ -3779,7 +3691,6 @@ Coût moyen des refus de concours de la force publique
 Il s’agit de mesurer le coût moyen des refus de concours de la force publique, notamment en matière d’expulsion locative. En effet, si les préfets peuvent être conduits à opposer des refus de ce type, les refus ne portent que sur des périodes limitées dans le temps (en amont dans la gestion du dossier d’expulsion) et il convient d’opérer un contrôle strict sur les indemnisations effectuées dans ce cadre.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLF 2023 -->
 
 Ce nouveau sous-indicateur intègre également les coûts de gestion des dossiers d’expulsion.
 
@@ -3818,7 +3729,6 @@ Ce sous indicateur inclut l’ensemble des coûts associés à cette fonction as
 Cette activité génère également des recettes permettant notamment des rétablissements de crédits pour les programmes 152 et 176 dont l’indicateur tient également compte.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 101 -->
 
 Cet indicateur, dont la création du SAAMI permet une plus grande fiabilisation et un coût moyen maîtrisé de gestion des dossiers, facilite également la comparaison avec d’éventuelles solutions d’externalisation auprès d’assureurs privés.
 
@@ -3861,7 +3771,6 @@ Source des données   : MI / DRH / SDRF / bureau du pilotage de la politique de
 Mode de calcul   : ne Nombre de personnes ayant été affectées sur un nouveau poste dans l’année et ayant participé au moins à une action de formation au titre de la prise de poste / nombre total de personnes ayant été affectées sur un nouveau poste dans l’année.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3890,7 +3799,6 @@ Les principaux leviers d’action que la SDRF met en œuvre pour atteindre la pr
 - la formation de formateurs en interne et le recours à des prestataires extérieurs afin d’assurer la prise en charge des nouvelles formations initiales.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 103 -->
 
 #### INDICATEUR transversal *
 
@@ -3955,7 +3863,6 @@ Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imput�
 Les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (programmes 104 et 303) et de la délégation à la sécurité et à la circulation routières (programme 207) sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par ce programme.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLF 2023 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -3988,7 +3895,6 @@ Il convient de préciser que les calculs de ces 2 ratios intègrent les revalori
 Il en découle une très forte augmentation du ratio d’entretien lourd. Cette dernière demeure conditionnée à l’adoption à venir de la LOPMI et des revalorisations budgétaires effectives qui y seront associées. A ce stade, il n’a pas paru pertinent de faire évoluer les cibles. Celles-ci seront ajustées dès le vote du projet de loi.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2023 Objectifs et indicateurs de performance Conduite et pilotage des politiques de l'intérieur Programme n° 216 105 -->
 
 #### INDICATEUR transversal *
 
@@ -4027,7 +3933,6 @@ A la demande de la DAE, l’application APPACH s’est substituée aux fiches IM
 Les indicateurs de la direction du numérique
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Objectifs et indicateurs de performance PLF 2023 -->
 
 #### INDICATEUR
 
@@ -4090,7 +3995,6 @@ Le taux d’écart budgétaire des projets numérique est de : 25,24 %.
 L’évolution de cet indicateur s’explique en partie par les augmentations de périmètre parfois exponentielles pour certains projets. Cet indicateur fait l’objet d’un suivi périodique dans un cadre de gouvernance défini.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'intérieur Programme n° 216 107 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4151,10 +4055,8 @@ L’évolution de cet indicateur s’explique en partie par les augmentations de
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2023 Présentation des crédits et des dépenses fiscales Conduite et pilotage des politiques de l'intérieur Programme n° 216 109 -->
 
 <!-- tableau id=p109-t226 pages=109 lignes="LFI 2022|PLF 2023|Prévision indicative 2024|Prévision indicative 2025" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2022, 2023, 2024 ET 2025
@@ -4220,10 +4122,8 @@ L’évolution de cet indicateur s’explique en partie par les augmentations de
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Présentation des crédits et des dépenses fiscales PLF 2023 -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 111 -->
 
 ## Justification au premier euro
 
@@ -4277,7 +4177,6 @@ Le programme 216 intègre en 2023 des mesures liées à la LOPMI, se traduisant�
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p112-t326 pages=112 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -4323,7 +4222,6 @@ Le programme 216 intègre en 2023 des mesures liées à la LOPMI, se traduisant�
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 113 -->
 
 Le plafond d’emplois du programme 216 s’établit en 2023 à 11 094,16 ETPT, contre 11 128,44 ETPT en 2022, soit une évolution de -34,42 ETPT.
 
@@ -4350,7 +4248,6 @@ Le détail des -73 ETPT transférés est par ailleurs le suivant :
 - du programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » au titre de la MOA Exploc (-1 ETPT).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p114-t150 pages=114 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -4399,7 +4296,6 @@ Le schéma d’emplois retraité de cette mesure de rebasage portera sur des cr�
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 115 -->
 
 <!-- tableau id=p115-t141 pages=115 -->
 - **Unité** : (en ETP)
@@ -4450,7 +4346,6 @@ La ligne « Opérateurs » regroupe 14 agents portés par le programme 216 en 
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 ##### Nombre d’apprentis pour l’année scolaire 2022-2023 : 445,00
 
@@ -4516,7 +4411,6 @@ La subvention versée au titre du fonds spécial des pensions des ouvriers des �
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 117 -->
 
 La prévision d’exécution de 2022 a été ajustée des dépenses liées aux nouvelles mesures interministérielles survenues en cours de gestion 2022 dont la revalorisation du point d’indice.
 
@@ -4569,7 +4463,6 @@ Le montant prévu en 2023 au titre du versement de la garantie individuelle du p
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 Les coûts sont calculés sur la base des entrées et sorties constatées sur l’année 2021.
 
@@ -4602,7 +4495,6 @@ Les mesures nouvelles portées par le ministère de l’intérieur portent princ
 - la revalorisation indemnitaire des Ingénieurs SIC;
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 119 -->
 
 - l’extension du nombre de postes éligibles à l’indemnité temporaire de mobilité suite à la mise en œuvre de ce dispositif dans le cadre du PLF 2022;
 
@@ -4641,7 +4533,6 @@ La rubrique « Autres » reprend les crédits consacrés à l’insertion des 
 Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 ### Dépenses pluriannuelles
 
@@ -4698,7 +4589,6 @@ La modernisation du système de gestion des demandes de visas a pour objet la re
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 121 -->
 
 Le coût global du projet indiqué comprend les dépenses d’investissement ainsi que les dépenses de fonctionnement correspondant à deux années de maintien en condition opérationnelle (MCO), une fois le système entièrement déployé.
 
@@ -4742,7 +4632,6 @@ Dans le cadre du règlement européen EES (système entrée sortie aux frontièr
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -4794,7 +4683,6 @@ Aujourd’hui, le projet LOG-MI s’applique avec succès aux munitions ainsi qu
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 123 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -4844,7 +4732,6 @@ Le projet MCIC2 a pour objet de mettre en place un nouveau système d’informat
 MCIC2 permettra également de tirer profit des fonctionnalités offertes par la révolution numérique (réception de photos, vidéos, textes ; utilisation en mobilité…) et accordera une plus grande place à la vidéoprotection.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 MCIC-2 sera déployé sur l’ensemble du territoire, y compris en outre-mer, avec une première version du système reprenant l’essentiel des fonctionnalités existantes dans l’actuel système d’information PEGASE et une seconde version qui fournira des fonctionnalités plus innovantes :
 
@@ -4901,7 +4788,6 @@ Le déploiement de liaisons intersites par faisceaux hertziens (FH) d’une part
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 125 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -4960,7 +4846,6 @@ Il a des adhérences avec les projets suivants :
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p126-t143 pages=126 -->
 - **Titre** : Évolution du coût et de la durée
@@ -5010,7 +4895,6 @@ Sa mise en œuvre s’intègre dans les orientations de la démarche Action publ
 Le projet est suivi par jalons et seul le premier, celui pour l’horizon 2022, et ayant fait l’objet de l’avis conforme DINUM saisine au titre de l’article 3, a été retracé jusqu’ici. Ce jalon concerne les services essentiels du RRF et l’architecture associée, uniquement sur une population limitée du fait d’une stratégie de déploiement progressif.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 127 -->
 
 Au-delà de ce premier jalon, le coût complet de RRF (T2 et HT2) au regard de la Méthode Mareva2 est estimé à 2 211,4 M€ sur la période 2020-2039.
 
@@ -5057,7 +4941,6 @@ Les gains non économiques portent essentiellement sur :
 - des possibilités de géolocalisation fortement améliorées par rapport à l’existant (par exemple, avec le renvoi vers le terminal de l’utilisateur des données de géolocalisation de l’ensemble des membres de son propre groupe de communication) ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 - l’amélioration de l’efficacité des interventions des équipes de sécurité ou de secours doit également permettre de dégager des gains en termes de qualité du service public rendu (par exemple, en vies humaines supplémentaires préservées), même si ces gains ne peuvent pas faire l’objet d’un chiffrage pertinent à ce stade du projet.
 
@@ -5112,7 +4995,6 @@ Les enjeux de ce programme s’inscrivent dans une logique de cohérence avec le
 - simplifier l’accès de l’usager à l’administration et valoriser le travail des agents ;
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 129 -->
 
 - renforcer la lutte contre la fraude et contre l’immigration irrégulière ;
 
@@ -5157,7 +5039,6 @@ Le programme ANEF (SI AEF et SI ANF) permettra de réaliser, à compter de 2023,
 Le ministère de la défense a signé, en 2008, une autorisation d’occupation temporaire – location avec option d’achat (AOT-LOA) pour la construction et l’entretien du siège de la direction générale de la gendarmerie nationale (DGGN) à Issy-les-Moulineaux. La gestion financière de l’AOT-LOA relève du programme 216 depuis son transfert en 2012 par le programme 152 « Gendarmerie nationale », dans le cadre de la rationalisation de la gestion immobilière des sites occupés par les services d’administration centrale du ministère de l’Intérieur
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 ##### MARCHÉ DE PARTENARIAT / CONTRAT DE PARTENARIAT / CREDIT-BAIL IMMOBILIER POLE DE RENSEIGNEMENTS DE LEVALLOIS
 
@@ -5194,7 +5075,6 @@ L’acquisition de l’immeuble « Le Garance », dans le XXe arrondissement, li
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 131 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -5250,7 +5130,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2022 est
 - 5 M€ au titre des opérations de maintenance lourde de l’administration centrale et des SGAMI.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 ### Justification par action
 
@@ -5318,7 +5197,6 @@ L’action 01 « État-major et services centraux » porte les emplois des ser
 - le greffe de la commission du contentieux du stationnement payant.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 133 -->
 
 Elle porte 8 457 ETPT ainsi répartis :
 
@@ -5377,7 +5255,6 @@ Sur l’action 1, des crédits d’investissement ont été alloués à hauteur 
 - l’outillage des garages des SGAMI afin de prendre en compte l’évolution de la maintenance du parc automobile des forces de sécurité vers des véhicules « verts » à hauteur de 2,6 M€ en AE/CP ;
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 - le développement de la R&D et du contrôle qualité sur les équipements de sécurité du Centre de recherche et d’expertise de la logistique (CREL) à hauteur de 0,8 M€ en AE/CP.
 
@@ -5428,7 +5305,6 @@ Les dépenses informatiques s’établissent à 566,8 M€ en AE et 513,5 M€
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 135 -->
 
 ##### 1. Infrastructures réseaux, télécoms et sécurité (108,3 M€ en AE et 87,9 M€ en CP)
 
@@ -5467,7 +5343,6 @@ Cette rubrique intègre les dépenses de maintien en condition opérationnelle e
 Les moyens alloués à ce poste sont dédiés essentiellement aux dépenses de maintien en condition opérationnelles des infrastructures radios avec notamment des loyers points hauts ou liaisons louées.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 #### ACTION (4,1 %)
 
@@ -5507,7 +5382,6 @@ Enfin, ils servent également à financer les CPF des agents d’administration 
 - les dépenses relatives aux politiques sociales dont la sous-direction de l’action sociale et de l’accompagnement du personnel de la direction des ressources humaines a la responsabilité.
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 137 -->
 
 <!-- tableau id=p137-t140 pages=137 -->
 - **Titre** : 1. Formation, concours et promotion professionnelle (8,74 M€ en AE et CP)
@@ -5548,7 +5422,6 @@ Aussi, plusieurs facteurs permettent d’expliquer l’augmentation notable des 
 - L’adhésion de la DRH MI à MENTOR (+0,12 M€) ;
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 - L’adaptation de la formation des hauts fonctionnaires dont les cycles longs avec l’augmentation du nombre de hauts fonctionnaires stagiaires, la formation des DATE (+0,375 M€), la communication en gestion de crise notamment l’utilisation des réseaux sociaux (+0,187 M€), l’intelligence émotionnelle ;
 
@@ -5589,7 +5462,6 @@ Le budget 2023 connaît une augmentation (+9,1 M€ en AE/CP) par rapport à ce
 Concernant l’offre de services collectifs  : La restauration, qui constitue le poste de dépenses le plus important, connaît une forte augmentation par rapport à 2022 (+6,6 M€ en CP). Cette hausse est liée à l’obtention de deux mesures nouvelles afin de poursuivre l’harmonisation du montant de l’aide à la restauration en faveur des personnels de police et à l’équipement et au renouvellement d’espaces sociaux de restauration..
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 139 -->
 
 Les budgets départementaux d’initiative locale et l’arbre de Noël augmentent par rapport à 2022 du fait de l’obtention d’une mesure nouvelle concernant l’arbre de Noël.
 
@@ -5625,7 +5497,6 @@ L’action 05 « Affaires immobilières » comprend les dépenses immobilièr
 Les crédits de l’action 05 couvrent les dépenses de fonctionnement des sites (loyers, loyers LOA et crédits-bails, maintenance, fluides, nettoyage et entretien), ainsi que les travaux d’investissement (construction, et maintenance lourde).
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p140-t156 pages=140 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5670,7 +5541,6 @@ Les crédits d’investissement (titre 5) de l’action 5 « Affaires immobili�
 - 0,68 M€ AE et 0,8 M€ en CP pour couvrir les travaux de pérennisation des quatre implantations cultuelles des départements concordataires d’Alsace et de Moselle (séminaires et palais épiscopaux de Metz et de Strasbourg).
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 141 -->
 
 #### ACTION (4,6 %)
 
@@ -5716,7 +5586,6 @@ Pour l’ensemble des litiges, la direction des libertés publiques et des affai
 La DLPAJ s’attache depuis plusieurs années à renforcer le pilotage de la dépense contentieuse et à maîtriser le volume de cette dépense. Dans ce cadre, elle met en œuvre des actions, qui ne sont pas seulement budgétaires mais visent plus globalement à améliorer la performance juridique du ministère de l’intérieur dans son ensemble et ont été introduites dans le cadre du Plan d’action ministériel du contrôle interne financier.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 Le plan d’actions de la DLPAJ, correspondant à la mise en œuvre des préconisations des rapports de l’Inspection Générale de l’Administration (IGA) de 2013 puis de 2018 consacrés à la dépense contentieuse du ministère de l’intérieur, a permis d’affiner la prévision budgétaire et de détecter en amont les dossiers à fort enjeu financier.
 
@@ -5745,7 +5614,6 @@ Ainsi, les dépenses s’étaleront sur l’exercice en cours (2022) et sur les 
 Ce poste peut, certaines années et sur un nombre restreint d’affaires, générer des dépenses importantes. L’action des pôles d’appui juridique et la mise en œuvre des recommandations des rapports de l’IGA de 2013 et 2018 devraient permettre d’accroître encore la baisse des dépenses liées à ce domaine fonctionnel.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 143 -->
 
 ##### d) Accidents de la circulation (12,5 M€) :
 
@@ -5783,7 +5651,6 @@ L’action 07 « Cultes et laïcité » recouvre le suivi des affaires relatives
 Elle ne compte aucun effectif, les emplois dans les départements du Bas-Rhin, du Haut-Rhin et de la Moselle y concourant étant inscrits sur l’action 01 du programme.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p144-t156 pages=144 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5823,7 +5690,6 @@ Ces crédits ont permis de financer en 2019, douze projets de recherche et un p
 En 2021, 10 projets et un prix de thèse ont été financés par ces crédits.
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 145 -->
 
 En 2023, le montant des crédits de recherche, à hauteur de 0,4 M€ en AE et en CP, permettra de poursuivre le financement de nouvelles actions de recherche, sur l’action 07 « Cultes et laïcité ».
 
@@ -5863,7 +5729,6 @@ L’action 08 « Immigration, asile et intégration », qui regroupe les effec
 - 15 personnels techniques.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p146-t190 pages=146 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5911,7 +5776,6 @@ L’action 09 « Sécurité et éducation routières », qui regroupe notammen
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 147 -->
 
 #### ACTION (4,3 %)
 
@@ -5954,7 +5818,6 @@ Les crédits prévus en LFI à hauteur de 0,27 M€ correspondent au budget de 
 La ventilation des crédits d’intervention est détaillée ci-après. Elle est structurée en 3 thématiques : le financement des actions de prévention de la délinquance, le financement des actions de prévention de la radicalisation, le financement des opérations de sécurisation, portés par des collectivités territoriales ou des associations cultuelles.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 ##### 1. La prévention de la délinquance
 
@@ -5989,7 +5852,6 @@ Un effort particulier est porté en matière de lutte contre les séparatismes, 
 Au total, le financement des actions menées dans le cadre de la prévention de la radicalisation, s’établira à 17,97 M€ en AE et en CP en 2023.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Justification au premier euro Programme n° 216 149 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6024,7 +5886,6 @@ En 2023, le montant demandé de la subvention pour charges de service public s�
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Justification au premier euro PLF 2023 -->
 
 <!-- tableau id=p150-t140 pages=150 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -6048,7 +5909,6 @@ Pour l’année 2023, dans la perspective des grands évènements sportifs, nota
 Pour répondre à ce besoin, un relèvement temporaire du plafond d’emplois annuel du CNAPS de +10 ETPT, à hauteur de 231 ETPT en lieu et place des 221 ETPT actuels sera nécessaire. Ces emplois ne seront pas pérennisés.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Opérateurs Programme n° 216 151 -->
 
 ## Opérateurs
 
@@ -6073,7 +5933,6 @@ Son activité porte sur l’exécution des trois missions de l’établissement,
 Ces missions sont réalisées au niveau local grâce à l’implantation de onze délégations territoriales sous le pilotage et avec le soutien des services centraux de l’établissement. Certaines missions spécifiques peuvent toutefois être directement réalisées par les services centraux sur l’ensemble du territoire notamment en matière de contrôle.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Opérateurs PLF 2023 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -6110,7 +5969,6 @@ En 2023, le CNAPS poursuivra la mise en œuvre des dispositions issues de la ré
 En outre, le cadre législatif et réglementaire des activités privées de sécurité a connu d’autres évolutions majeures avec l’adoption de la loi n° 2021-646 du 25 mai 2021 pour une sécurité globale préservant les libertés.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2023 Conduite et pilotage des politiques de l'intérieur Opérateurs Programme n° 216 153 -->
 
 La mise en œuvre de ces dispositions nouvelles, relatives aux conditions et aux modalités d’exercice du secteur de la sécurité privée, aura un impact fort sur l’activité du CNAPS en 2023 :
 
@@ -6142,7 +6000,6 @@ Sans objet.
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Conduite et pilotage des politiques de l'intérieur Programme n° 216 Opérateurs PLF 2023 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

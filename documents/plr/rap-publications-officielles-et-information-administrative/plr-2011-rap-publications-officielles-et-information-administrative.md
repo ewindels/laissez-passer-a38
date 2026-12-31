@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Publications officielles et information administrative Mission 7 -->
 
 ### MISSION
 
@@ -95,7 +93,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -124,7 +121,6 @@ Cet exercice restera marqué par une bonne progression du chiffre d’affaire (+
 De plus, la direction de l’information légale et administrative (DILA) enregistre en 2011 un bon résultat en termes de réduction des effectifs (-24 ETPT) et confirme ainsi la tendance à la baisse poursuivie depuis 3 ans (-14%). Le chiffre d’affaire de la DILA a progressé l’an passé de 3,25 % pour passer de 210 millions d’€ à 215,8 millions d’€, et ce alors que le basculement des abonnements papier payants vers des formats dématérialisés et gratuits s’est poursuivi. Ce bon résultat est la conséquence du dynamisme des recettes d’annonces. Il est aussi lié au développement des prestations d’éditions et d’impression pour les administrations et de l’offre d’espaces publicitaires en ligne. Les résultats obtenus ont permis à la DILA de se donner les moyens de moderniser à un rythme soutenu sa palette de services gratuits. Les sites internet « Service public » et « Légifrance » sont désormais les deux premiers sites publics en nombre de visites. A eux deux, ils ont reçu plus de 150 millions de visites l’année dernière. Ils sont devenus des outils essentiels et quotidiens de notre État de droit. Le nombre des appels au numéro 3939 a progressé de 9 %, avec des indicateurs de qualité en hausse. De nouveaux services développés en 2011 sont désormais proposés au grand public comme la version mobile de Service public, en complément de « Légimobile », celle du BOAMP (en 2012) ainsi qu’un baromètre BODACC (lancé en 2011). La DILA a aussi contribué à plusieurs projets interministériels. On peut citer les débuts réussis du portail « Etalab », qui propose depuis fin 2011 un accès gratuit aux bases de données publiques. En finançant et en assurant la maîtrise d’œuvre des trois marchés qui ont permis de tenir des délais très courts de ce projet, la DILA a pu montrer sa fiabilité. On peut aussi citer le projet Internet départemental de l’État, dont le site type vient d’être réalisé.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Publications officielles et information administrative 9 -->
 
 D’autres projets réalisés en interne ont été accomplis en 2011 :
 
@@ -151,7 +147,6 @@ SACIJO ;
 - la recherche d’une approche davantage tournée vers les besoins des usagers.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission TABLEAU D’ÉQUILIBRE PLR 2011 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -190,7 +185,6 @@ SACIJO ;
 [^1]: 1 Y compris les frais de restauration administrative des agents des sites du Quai Voltaire et de Ségur et aux versements effectué à la Comité de Gestion des Œuvres sociales et aux associations (624 206€)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 Publications officielles et information administrative RECETTES CONSTATÉES Mission 11 -->
 
 ## RECETTES CONSTATÉES
 
@@ -236,7 +230,6 @@ Total recettes nettes y.c. FDC et ADP 203 500 000 224 449 757 +20 949 757 Le bil
 [^2]: 2 Valeurs en attente d’imputation
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission RECETTES CONSTATÉES PLR 2011 -->
 
 <!-- tableau id=p012-t117 pages=12 -->
 |  | 2011 | 2010 | 2009 |
@@ -299,12 +292,10 @@ Comme énoncé plus haut, les recettes des annonces représentent plus de 90 % d
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 Publications officielles et information administrative RECETTES CONSTATÉES Mission 13 -->
 
 Les ventes d’édition et de publications périodiques au numéro et par abonnement peuvent se regrouper car elles concernent les publications des marques éditrices « Direction des Journaux Officiels » et « Direction de la Documentation Française », pour leurs propres comptes ou bien celui des administrations. Elles représentent 7 694 107 € en 2011. Les ouvrages achetés et revendus (rapports parlementaires, ouvrages de l’Union Européenne, OCDE, etc.) ont été encaissés à hauteur de 559 355 € en 2011. Les recettes liées à la préparation en ligne des concours ont rapportées 550 961 € en 2011. Les travaux d’impression et les prestations de service réalisés pour le compte des administrations ont été encaissés pour 3 908 414 €. Les autres recettes sont constituées notamment des frais de port facturés aux clients pour 3 701 716 €. Globalement, la tendance des recettes autres que les annonces affichent une baisse de 11 % dans un volume de 18,4 M€ en 2011 contre 20,09 M€ en 2010 ce qui traduit la confirmation de l’érosion des ventes de périodiques et d’ouvrages papier et des demandes d’impression pour le compte d’autrui en 2011. Devant ce constat, la DILA proposera, dès 2012, une offre de service d’impression intégrant une gamme élargie en volume, en technique et en conception grâce à l’apport de la nouvelle rotative devenue opérationnelle et répondant à des besoins sans cesse diversifiés. De plus, la refonte de l’offre éditoriale en cours a pour objectif de mieux répondre à la demande du consommateur, tant sur la version papier que sur la version dématérialisée des ouvrages et des publications édités par la DILA. En outre, le développement de nouveaux produits tels que la réutilisation de données publiques payante devrait concourir à la progression des recettes autre que celles des annonces en 2012.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -332,7 +323,6 @@ Les ventes d’édition et de publications périodiques au numéro et par abonne
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Publications officielles et information administrative 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -357,7 +347,6 @@ Les ventes d’édition et de publications périodiques au numéro et par abonne
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -379,7 +368,6 @@ Les ventes d’édition et de publications périodiques au numéro et par abonne
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Publications officielles et information administrative 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -421,7 +409,6 @@ Les ventes d’édition et de publications périodiques au numéro et par abonne
 # PROGRAMME 623
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 Edition et diffusion Programme n° 623 19 -->
 
 ### PROGRAMME 623
 
@@ -438,7 +425,6 @@ Les ventes d’édition et de publications périodiques au numéro et par abonne
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Edition et diffusion Programme n° 623 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -462,7 +448,6 @@ Le programme 623 « Edition et diffusion » retrace les dépenses et mesure les 
 Les effectifs du programme 623 sont ramenés à 419 ETPT, contre 439 réalisés en 2010, soit une réduction de 20 ETPT en 2011. Le montant cumulé de la dépense en 2011 pour ce programme est de 31,897 M€ pour des crédits ouverts de 32,337 M€, soit un taux de consommation de 98,64 %. Les crédits de fonctionnement alloués au programme 623 (62,4 M€) ont été consommés à hauteur de 54,5 M€ en AE, soit un taux de consommation de 87,4 % en 2011 alors que la consommation des CP s’est élevée à 56,4 M€ pour des crédits ouverts de 64,1 M€ (reports inclus), soit un taux d’exécution de 88 % sur le programme 623. La consommation des crédits d’investissement du programme 623 en 2011 s’élève en AE à 6,9 M€ pour 9,8 M€ de crédits ouverts, dont 6 M€ au titre des reports, soit un taux de consommation de 70,3 %. Les paiements effectués en investissement sur le programme 623 se sont élevés en 2011 à 9,14 M€ pour des crédits ouverts à hauteur de 14,4 M€, reports compris. Au total en 2011, c’est plus de 89 % des AE et près de 88 % des CP qui ont été consommés en 2011. Les détails des dépenses sont présentés dans la justification au premier euro du présent rapport annuel de performance 2011 pour le programme 623. La modernisation des secteurs  supportés par le programme 623 se poursuit en 2011 avec, notamment pour le secteur des impressions, le déploiement et la mise en ordre de marche de nouveaux modules de la rotative acquise en 2010, la mise en route définitive de l’ensemble étant programmée dans le courant du premier semestre 2012. Une gamme complète de produits d’impression pourra alors être proposée aux administrations.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 623 Edition et diffusion 21 -->
 
 Le secteur de la publication des annonces légales a également évolué en 2011 avec la nouvelle offre, dès juillet, des forfaits d’unités de publication d’annonces de marchés publics dont le succès a largement contribué au dynamisme des ventes et des recettes dans ce secteur. En outre, la DILA s’est préparée en 2011 à l’arrêt de la production papier du BOAMP au 1er janvier 2012 et à sa dématérialisation totale dont les investissements nécessaires seront effectués en 2012. En outre, la refonte de la gamme éditoriale de La Documentation française et des Journaux officiels s’est poursuivie en 2011 avec réflexion engagée sur les contenus de périodiques (Cahiers français), leur format (numérisation des projetables de la Documentation Photographique), l’arrêt de certaines revues (Problèmes politiques et sociaux, Regards sur l’actualité, Grande Europe), et le lancement début 2012 de nouvelles collections d’ouvrages comme « Doc en poche ». Le renseignement administratif par téléphone continue sa progression en 2011 avec une augmentation de 9% des appels en 2011. La fréquentation des sites de la DILA a également connu en 2011 une progression des visites, avec plus de 160 millions de visites pour les seuls sites Service Public et Légifrance. Enfin, le programme 623 a apporté sa contribution financière afin de soutenir budgétairement la partie du projet ETALAB correspondante à la promotion et à l’attractivité du site data.gouv.fr ouvert au public début décembre 2011 Les commentaires et les résultats des objectifs et des indicateurs 2011 pour le programme 623 sont présentés dans le volet performance. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -489,7 +474,6 @@ Le secteur de la publication des annonces légales a également évolué en 2011
 ### INDICATEUR 2.5 Attractivité commerciale des publications (nouveautés et nouvelles éditions)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Edition et diffusion Programme n° 623 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -532,7 +516,6 @@ Le secteur de la publication des annonces légales a également évolué en 2011
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 623 Edition et diffusion 23 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -557,7 +540,6 @@ Le secteur de la publication des annonces légales a également évolué en 2011
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Edition et diffusion Programme n° 623 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -582,7 +564,6 @@ Le secteur de la publication des annonces légales a également évolué en 2011
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 623 Edition et diffusion 25 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -614,7 +595,6 @@ Le secteur de la publication des annonces légales a également évolué en 2011
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Edition et diffusion Programme n° 623 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -635,7 +615,6 @@ Le secteur de la publication des annonces légales a également évolué en 2011
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 623 Edition et diffusion 27 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -656,7 +635,6 @@ Action n°01 (35,08 %)
 Action n°02 (64,92 %)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Edition et diffusion Programme n° 623 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -667,7 +645,6 @@ ACTION n° 01 : Diffusion légale
 ACTION n° 02 : Edition et information administrative
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -724,7 +701,6 @@ Commentaires : L’enquête statistique est complétée par des questions et des
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -739,7 +715,6 @@ Commentaires : Les téléchargements de la 2e quinzaine de décembre 2011 n’on
 La DILA continue ses efforts de modernisation de la diffusion légale et de développement de l’information administrative sur internet. L’évolution du nombre de visiteurs uniques est positive pour les sites internet, qu’il s’agisse des 2 principaux sites de la sphère publique - Service-Public et Légifrance -, ou des 2 sites plus récents, créés en 2009, « BOAMP.fr » et « Circulaires » retenus pour l’indicateur 1.1. Le site BOAMP est le portail national des annonceurs de marchés publics et des entreprises qui souhaitent candidater lors des appels d’offres. Le nombre de visiteurs uniques mensuels y a progressé de 7 % en 2011, et dépasse 138 000 visiteurs uniques (en moyenne), avec un pic à 155 000 visiteurs uniques en mars 2011 et un creux à 111 000 en août. Le site Circulaires met ces documents normatifs ou d’application des textes réglementaires à disposition du public, qui peut s’en prévaloir dans ses rapports avec les administrations. Le nombre de visiteurs uniques mensuels a progressé de 28% en 2011, et dépasse 36 500 visiteurs uniques (en moyenne), avec un pic à plus de 43 000 en octobre 2011 et un creux à 27 000 en juillet. Cette progression s’explique sans doute en partie par la décision du Conseil d’État du 23 février 2011 confirmant que les anciennes circulaires ne figurant pas sur le site au 1er mai 2009 n’étaient plus applicables (décret du 8 décembre 2008). Administrations et professionnels du droit ont ainsi multiplié leurs visites sur le site. Par ailleurs, la refonte du site, déployée en avril 2011, a facilité la navigation et incité à la consultation. La satisfaction des visiteurs du portail « Service-Public.fr » (indicateur 1.2) est mesurée par un prestataire extérieur à l’administration, sélectionné par appel d’offres. Elle a été mesurée au cours d’une enquête menée en décembre 2010 et janvier 2011, sur plus de 8000 réponses, et le taux de satisfaction est de 94 % (source Harris Interactive). En l’absence d’enquête plus récente, ce taux est utilisé à nouveau pour l’année 2011. Le nombre total de visites sur le portail ayant à nouveau fortement progressé en 2011, à plus de 94,6 millions de visites (+35 %), le nombre des « visites satisfaites » approche les 89 millions, sensiblement au dessus de l’objectif annuel révisé (70,5 millions). L’intérêt du public pour le site internet « Service-Public.fr » progresse d’année en année ; le portail occupe toujours la première place de toute la sphère publique, en nombre de visites, et a reçu en moyenne 5,74 millions de visiteurs uniques chaque mois. La rubrique « Pme.Service-Public », destinée aux professionnels a été enrichie en 2011 et progresse au même rythme. Les fiches pratiques sur les droits des usagers et les démarches administratives sont les plus consultées et indiquent où s’adresser localement. A noter aussi, les télé-procédures et l’annuaire détaillé et nominatif des services de l’Administration. Le nombre de téléchargements de documents numériques est un indicateur significatif de la modernisation entreprise par la DILA (indicateur 1.3). En ouvrant largement et gratuitement l’accès à l’information juridique et administrative sur ses sites internet, la DILA exerce sa mission. Les téléchargements de rapports officiels, d’une part, et d’extraits de codes officiels et conventions collectives, d’autre part, démontrent l’intérêt des citoyens et des usagers pour ces ressources, et une forme d’appropriation, qui prouve que l’usager a non seulement visité le site (indicateurs quantitatifs), mais aussi trouvé l’information qu’il recherche (indicateur qualitatif). Le nombre de téléchargements de rapports officiels s’élève à 1,077 millions en 2011, contre 1,143 en 2010. Cette fluctuation (-6 %) s’explique par la mise en ligne croissante de ces rapports publics sur d’autres sites publics ou privés, notamment des sites de presse, qui signalent parfois quotidiennement les nouveaux rapports à leurs lecteurs, et les commentent en fonction de l’actualité. La DILA met en ligne les rapports sans les commenter, par souci d’objectivité. Mais sa caractéristique est d’en maintenir la consultation possible (depuis 1999) alors que les autres sites ne les conservent pas. A la fin 2011, ce sont ainsi plus de 8 000 rapports numérisés qui sont consultables et téléchargeables sur la bibliothèque des rapports publics (BRP). Le nombre de téléchargements d’extraits de codes officiels et de conventions collectives a progressé de 41 % à 1,851 millions en 2011, contre 1,317 millions en 2010. Cette forte progression dépasse le rythme de progression des visites sur Légifrance (+7 %), et peut s’expliquer par les efforts de consolidation des textes législatifs et réglementaires (au quotidien), avec une rapidité à laquelle tous les usagers sont sensibles. Les mises à jour des conventions collectives sont également quotidiennes sur le site Journal officiel, et disponibles pour les salariés et employeurs concernés avant même l’impression ou la réimpression des brochures (dont 46 000 exemplaires ont encore été vendus en 2011). A la suite du rapport Riester, le développement de l’offre numérique de la DILA s’est inscrit en 2011 dans la logique de diminution du nombre de sites publics, en concertation avec la direction générale de la Modernisation de l’État (DGME) et le Service d’information du gouvernement (SIG). Le site « Circulaires » a été intégré au site Légifrance en fin d’année 2011 ; les premiers jalons d’une fusion entre « Service-Public », le portail de l’Administration, et « Mon.Service-Public », le portail des démarches en ligne, produit par la DGME, ont été posés. OBJECTIF n° 2 : Optimiser la production et la diffusion des données
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 623 Edition et diffusion 31 -->
 
 ### INDICATEUR 2.1 : Coût unitaire de la visite sur les sites « Légifrance », « Journal officiel », « Service-Public »
 
@@ -790,7 +765,6 @@ Commentaires : Le marché avec le prestataire du niveau 1 a été renouvelé fin
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Edition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -841,7 +815,6 @@ Commentaires : Seule l’offre éditoriale propre est prise en compte : ouvrages
 Le second objectif de performance du programme 623 vise à « Optimiser la production et la diffusion des données ». Il comprend 5 indicateurs, dont la vocation est de couvrir les principales activités, dans leur diversité. Le premier indicateur (2.1) permet de suivre le coût moyen des 3 principaux sites internet de la DILA depuis 2009. Le site « Légifrance » est celui qui mobilise le plus de ressources humaines et techniques, avec un enjeu juridique important, car c’est sur ce site qu’est mis en ligne chaque matin, avant 6 heures, le journal officiel électronique. Il y a maintenant 68 000 abonnés au sommaire du JO électronique. Le partage des coûts entre le JO papier et le JO électronique (et l’ensemble des contributions au site Légifrance) a été reformulé fin 2009. Ainsi, le calcul du coût unitaire de la visite sur le site tient compte des coûts directs et indirects exposés en amont de l’impression, ce qui est plus pertinent qu’auparavant, en termes de service rendu à l’usager. Le coût de la visite sur le site « Légifrance » se situe à 0,28 € en 2011, en baisse de 20 % par rapport à 2010 (0,35 €) et en dessous de la prévision 2011 (0,34 €). Ce bon résultat ressort à la fois d’une baisse des coûts identifiés – et de leur répartition (-13 %) – et d’une augmentation significative du nombre annuel de visites sur le site à 70,5 millions de visites (+7 %) ; la méthode de répartition des charges a été améliorée. Outre la maîtrise des coûts, il convient de signaler le développement d’un nouveau service : l’accessibilité de Légifrance à partir d’un téléphone mobile (plus de 463 000 connexions en 2011). Le site « Journal officiel » voit sa consultation diminuer depuis plusieurs années (4,8 millions de visites en 2011), car il n’est plus le portail d’entrée unique aux applications de diffusion légale de la DILA. Outre Légifrance, 3 sites distincts ont été créés depuis 2008 : « BOAMP » (3,3 millions de visites), « BODACC » (1 million de visites) et « Info financière » (pour le BALO), auxquels les usagers accèdent directement. Le coût unitaire du site Journal officiel est pénalisé par la baisse de presque 27 % du nombre de visites en 2011 et se situe à 0,35 € par visite, malgré une baisse des charges afférentes. Cette évolution fait perdre sa pertinence à ce sous-indicateur, qui sera abandonné en 2013. Le nombre d’usagers du site « Service-Public » continue de progresser (94,6 millions de visites) en 2011 (+35 %). Cette progression permet de compenser une augmentation des coûts directs et indirects imputés au site (5,6 M€), après révision des modes de répartition. Le coût unitaire de la visite s’établit à 0,059 € en 2011, contre 0,054 € en 2010 (+9 %), mais reste inférieur à 6 centimes par visite, ce qui est très modique en matière de renseignement administratif. L’indicateur du coût unitaire du renseignement téléphonique sur le 39-39 (indicateur 2.2) permet de mesurer l’écart d’investissement public nécessaire entre le renseignement disponible sur internet et le renseignement administratif par téléphone. Le coût unitaire de l’appel traité s’est élevé à 4,66 € en 2011, contre 4,79 € en 2010 ; soit un coût total de 5,7 M€ divisé par plus de 1 234 000 appels (+5 %). Le dispositif du 39-39 a été entièrement rénové depuis 2008. Il s’appuie sur une plateforme téléphonique – dite niveau 1 - pour répondre aux demandes les plus courantes (sous-traitée par marché) et le centre d’appel interministériel de Metz, fruit de la fusion des centres interministériels de renseignement administratif, qui apporte une réponse personnalisée aux questions plus complexes – dite niveau 2 -, qui agit en partenariat avec d’autres services de renseignement (impôts, concurrence et consommation) et qui développe une expérimentation avec 15 préfectures. La baisse du coût unitaire depuis plusieurs années est satisfaisante sur le plan de la performance. De fait, la DILA joue un rôle pilote dans le domaine du renseignement administratif au plan national et est reconnue comme un acteur de référence, tant en termes d’accessibilité et de service rendu à l’usager, qu’en termes de coûts pour la collectivité. Le pourcentage d’annonces traitées en 5 jours et moins (indicateur 2.3) s’appuie sur le facteur temps pour évaluer la qualité du service. L’obligation de publier les annonces de marchés publics en 6 jours maximum nécessite une bonne organisation tout au long de la chaine éditoriale et est un bon indicateur de performance car le bulletin officiel des annonces de marchés publics (BOAMP) ne paraît que 5 fois par semaine. L’objectif de 90 % d’annonces publiées au BOAMP en 5 jours et moins, fixé pour 2011, n’a pas pu être atteint (82,3 %), contrairement à 2010 (90,1 %). Des incidents électriques et informatiques à répétition ont pénalisé les résultats mensuels entre mars et juillet 2011, faisant apparaître aussi une certaine fragilité des applications. Un plan de sécurisation a été mis en œuvre et la situation a été normalisée au 2e semestre. Le coût moyen de traitement de la page PDF (indicateur 2.4) a remplacé le précédent indicateur, car il est plus représentatif de la diffusion croissante des données numériques par rapport à celle de l’impression papier. Tandis que les volumes de pages imprimées diminuent avec la dématérialisation, la production de pages ou données numériques au format PDF ne connait pas de diminution. Cet instrument de mesure est – certes – un peu technique, mais il peut traduire des gains de productivité. C’est le cas en 2011, où le nombre de pages en équivalent PDF a augmenté de 6 % à près de 183 000 pages, tandis que les coûts de production (en amont de l’impression) n’ont augmenté que de 2 %. Ainsi le coût moyen diminue de plus de 1 % à 100,5 € par page, contre 102 € en 2010. L’attractivité commerciale des publications (indicateur 2.5) permet de mesurer la capacité de la DILA à renouveler au fil des années une production éditoriale de qualité et attractive pour le public. L’indicateur s’appuie sur le chiffre d’affaires moyen des 100 meilleures ventes de nouveautés ou nouvelles éditions (ouvrages et numéros de périodiques), publiées sous les 2 marques Documentation française et Journaux officiels. Les publications éditées pour le compte d’autres administrations ne sont pas prises en considération. Pour cet indicateur, seule l’attractivité des publications dont le contenu est l’œuvre de la DILA, ou choisi par elle, est mesurée. Les années se suivant et ne se ressemblant pas, la DILA enregistre une baisse de cet indicateur en 2011 à 22,3 K€ par titre, contre 24,8 K€ en 2010 (et 23,5 K€ en 2009). C’est précisément un renouvellement de la production moins attractif qui peut être mis en avant, par contrecoup du bon résultat enregistré en 2010, mais aussi des résultats un peu moins bons pour certains périodiques (-12 % pour les abonnements et ventes au détail), alors que les résultats des collections d’ouvrages ont progressé (+2 %). La DILA a mené en 2011 une importante révision de sa politique éditoriale (sous la marque Documentation française) avec l’arrêt de 3 revues, ainsi que la transformation des Cahiers français et de Problèmes économiques (début 2012), la préparation d’une nouvelle collection de poche et la relance de la programmation pour d’autres collections. Malgré les difficultés économiques de l’édition en sciences humaines, la DILA s’appuie sur des équipes expérimentées, qui se mobilisent sur les nouveaux projets. Cet indicateur reste donc intéressant pour pouvoir mesurer statistiquement en 2012 l’effet des efforts en cours.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 35 -->
 
 <!-- tableau id=p035-t127 pages=35 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -883,7 +856,6 @@ Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 20
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -918,7 +890,6 @@ Le plafond d’emplois est fixé pour 2011 à 448 ETPT. Le niveau de consommatio
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 37 -->
 
 <!-- tableau id=p037-t137 pages=37 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -952,7 +923,6 @@ Le socle de l’exécution 2010 correspond au coût total sur 12 mois des effect
 - le versement de l’indemnité spécifique aux agents mis à disposition par les autres ministères du Centre d’Appels Interministériel de Metz (102 K€).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p038-t113 pages=38 -->
 | Catégorie d’emplois | Coûts d’entrée (1) › Prévision | Coûts d’entrée (1) › Réalisation | Coûts de sortie (1) › Prévision | Coûts de sortie (1) › Réalisation |
@@ -998,7 +968,6 @@ En 2011, la seule mesure générale intervenue a été l’augmentation conventi
 La contribution au CAS Pensions pour l’année 2011 est fondée sur un taux de 65,72%, conformément à la circulaire de la direction du budget en date du 22 juillet 2010.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1022,7 +991,6 @@ Le coût des accidents de service, de travail et maladies professionnelles n’a
 Les dépenses d’action sociale de la DILA sont regroupées au sein du programme 624 « Pilotage et activités de développement des publications ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1143,7 +1111,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^8]: 8 902 440
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 41 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1154,7 +1121,6 @@ Les engagements non couverts par des paiements au 31 décembre 2011 s’élèven
 - 12 825 273€ d’engagements 2011 répartis à hauteur de 4 250 000 € en 2012, 5 298 833 € en 2013 et 3 276 440 € en 2014.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1174,7 +1140,6 @@ Les engagements non couverts par des paiements au 31 décembre 2011 s’élèven
 Les crédits consommés en achats et services extérieurs se montent en 2011 à 26 540 561 € en AE et 26 184 192 € en CP. Ces consommations de crédits se décomposent de la manière exposée ci-dessous. Le coût lié à la collecte des annonces effectuée par les greffes des tribunaux de commerce (achats de sous-traitance relative à la collecte, à la composition et à l’impression des annonces) s’élève à 2 533 889 € en AE et 2 276 467 € en CP. Les achats de sous-traitance réalisés auprès de la SACIJO s’établissent à 17 164 416 € en AE et 17 049 538 € en CP. La consommation a été moins forte que prévue, conséquence conjuguée d’une répartition des dépenses entre les taux de TVA à 19,6 % et 5,5 % plus favorable et d’une hausse de la masse salariale moins forte que prévue. Le budget prévisionnel a ainsi été ajusté à la baisse en cours d’année. Comme en 2010, le montant prévu en LFI 2011 pour les dépenses relatives à la collecte des annonces réalisée par les concentrateurs a été dépassé et s’explique par une nouvelle hausse du chiffre d’affaires d’annonces. L’exécution 2011 se chiffre à 6 725 195 € en AE et à 6 712 179 € en CP. Les dépenses relatives à la collecte, à la facturation et au recouvrement des recettes du BODACC se réalisent à hauteur de 87 738 € en AE et 85 391 € en CP, bien au dessus des prévisions en LFI se justifiant également par une hausse du chiffre d’affaires en matière d’annonces. Les dépenses liées aux collaborateurs divers se définissent ainsi : 12 639 € en AE et CP au titre de l’adhésion au syndicat national de l’édition et 30 417 € en CP au titre des paiements sur le marché d’assistance à la rédaction de contrats, marché terminé en février 2011 et non renouvelé pour lesquels les AE ont été engagées les années antérieures. Les frais d’honoraires d’avocats s’établissent à 6 714 € en AE et en CP. Les achats de fournitures pour 4 694 € en AE et 4 711 € en CP. Les frais de documentation se chiffrent à 3 446 € en AE et 3 262 € en CP. Les frais de mission pour 494 € en AE et CP. Les frais de colloques et de séminaires se montent à 698 € en AE et 1 612 € en CP. Les achats de fournitures de bureaux représentent 441 € d’AE et de CP. Les dépenses de produits d’entretien se chiffrent à 82 € en CP. Les fournitures non stockables pour 197 € en AE et CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 43 -->
 
 <!-- tableau id=p043-t147 pages=43 -->
 - **Titre** : ACTION n° 02 : Edition et information administrative
@@ -1252,7 +1217,6 @@ En voici la décomposition :
 - Les réparations du matériel de production : 66 974 € en AE et 81 869 € en CP ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Edition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Les contrats d’entretien et de maintenance des matériels de bureau et d’exploitation : 113 525 € en AE et 65 854 € en CP ;
 
@@ -1319,7 +1283,6 @@ D’un montant de 263 762 € en CP, elles représentent la quote-part d’un fo
 Les dépenses d’investissement s’élèvent, pour l’année 2011, à 6 866 006€ en AE et 9 138 269€ en CP. La répartition des consommations de crédits du titre 5 s’effectue entre les opérations présentées ci-dessous. Les principales opérations concernent essentiellement le regroupement des services, l’aménagement de la salle informatique, la climatisation des locaux d’impression et la création d’un monte-charge.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 623 Edition et diffusion 45 -->
 
 <!-- tableau id=p045-t141 pages=45 -->
 - **Titre** : n° libellé AE EJ Paiements
@@ -1423,7 +1386,6 @@ DF 216-65 18 540,72
 # PROGRAMME 624
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications Programme n° 624 47 -->
 
 ### PROGRAMME 624
 
@@ -1440,7 +1402,6 @@ DF 216-65 18 540,72
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et activités de développement des publications Programme n° 624 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1468,7 +1429,6 @@ Concernant les effectifs, 368 ETPT sont recensés fin 2011, soit une baisse de 4
 - homogénéiser le parc immobilier en le rendant plus efficient. Concernant le second objectif, la vente du site d’Aubervilliers, officialisée en 2011, permet d’harmoniser la superficie des locaux en possession de la DILA et le nombre de ses agents, de réduire les coûts d’entretien et de rassembler géographiquement ses implantations sur les 7ème et 15ème arrondissements.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications RAPPORT ANNUEL DE PERFORMANCES Programme n° 624 49 -->
 
 De plus, le programme de modernisation du parc immobilier des services du Premier Ministre, piloté par la direction des services administratifs et financiers (DSAF) et comprenant un certain nombre de travaux importants, prévoit notamment la réhabilitation de l’immeuble situé au 20 avenue de Ségur à Paris, occupé partiellement par plusieurs équipes de la DILA (110 agents) qui devront être relocalisées sur les sites du Quai Voltaire et de Desaix pendant la durée des travaux.
 
@@ -1493,7 +1453,6 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et activités de développement des publications Programme n° 624 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1536,7 +1495,6 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications CRÉDITS DU PROGRAMME Programme n° 624 51 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1561,7 +1519,6 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et activités de développement des publications Programme n° 624 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -1586,7 +1543,6 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications CRÉDITS DU PROGRAMME Programme n° 624 53 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1617,7 +1573,6 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et activités de développement des publications Programme n° 624 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1638,7 +1593,6 @@ Le programme 624 a également soutenu budgétairement en 2011 le projet ETALAB, 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 624 Pilotage et activités de développement des publications 55 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1659,7 +1613,6 @@ Action n°01 (88,26 %)
 Action n°02 (11,74 %)
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et activités de développement des publications Programme n° 624 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1674,7 +1627,6 @@ ACTION n° 01 : Pilotage, modernisation et activités numériques
 ACTION n° 02 : Promotion et distribution des publications
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et activités de développement des publications 57 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1737,7 +1689,6 @@ Mode de calcul : part des travailleurs handicapés dans l’effectif plafond ;
 Commentaires : La DILA emploie 29 travailleurs handicapés à fin 2011, pour un effectif plafond de 818 ETPT.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et activités de développement des publications Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1766,14 +1717,12 @@ Mode de calcul : Selon les normes de l’indicateur interministériel. Cependant
 Commentaires : Après l’installation du centre d’appel interministériel à Metz (fin 2009) et  le déménagement du site Aubervilliers (fin 2010), la DILA est stabilisée sur les 4 sites : rue Desaix, quai Voltaire et avenue de Ségur, à Paris, et à Metz. Les effectifs travaillant dans les bureaux s’élèvent à : 613 rue Desaix, 162 quai Voltaire, 91 avenue de Ségur et 50 à Metz. La création d’une nouvelle salle informatique rue Desaix est considérée comme « travaux structurants », mais l’identification précise de son coût n’est pas achevée (environ 300 000 €, hors climatisation et environnement électrique).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 624 Pilotage et activités de développement des publications 59 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Retardée par les changements de locaux intervenus fin 2009 et fin 2010, la construction de cet indicateur interministériel a pu être achevée et stabilisée en 2011, et les résultats 2009 et 2010 reconstitués pour permettre les comparaisons. La DILA est installée sur 4 sites distincts (cf. commentaires ci-dessus). Elle exerce des activités industrielles d’impression, de stockage et d’expédition, qui occupent des surfaces non cloisonnées en bureaux et nécessitent de distinguer les activités, surfaces et effectifs correspondants. Afin de faciliter les comparaisons interministérielles, seules les activités et effectifs disposant de bureaux sont mesurées (avec les salles de réunion, circulations et sanitaires). A titre d’illustration de ce retraitement cohérent, la SHON est de 36 638 mètres carrés, la SUB hors locaux spécifiques est de 18 934 mètres carrés et la SUN de bureaux de 10 539 mètres carrés. A fin 2011, 896 personnes travaillaient dans des bureaux ou surfaces assimilées, soit un ratio SUN par poste de travail de 11,76 mètres carrés au lieu de 11,58 mètres carrés en 2010 à périmètre comparable. Cette augmentation du ratio s’explique par une baisse nette des effectifs de 20 personnes travaillant dans des bureaux. Le ratio reste inférieur à 12 mètres carrés par agent. Les travaux d’entretien courant et d’entretien lourd ont diminué en 2011, respectivement de 19 % (à 796 K€) et de 29 % (à 618 K€). Des dépenses plus importantes avaient été comptabilisées en 2010 en raison des travaux d’agencement, d’entrée dans les murs et de peinture sur le site avenue de Ségur à Paris, d’une part, et des travaux de mise aux normes et d’accessibilité sur le site de Metz, d’autre part. Le coût des travaux d’entretien courant et d’entretien lourd est rapporté à l’ensemble des surfaces utiles (bureaux et ateliers). En 2011, le ratio d’entretien courant s’établit à 31 € par mètre carré et le ratio d’entretien lourd à 24 €. C’est un peu plus que prévu (cf. les prévisions révisées 2011 figurant au bleu 2012), car l’installation de la nouvelle rotative a nécessité des aménagements immobiliers dans les ateliers, à la fois pour des raisons fonctionnelles (pour installer 2 modules d’impression) et de sécurité (sécurité des personnels et sécurité environnementale). Ces travaux – difficilement chiffrables à l’avance – n’avaient pas été inscrits dans une opération d’investissement, mais présentent un caractère pérenne. Ils seront achevés en 2012, lors de la mise en fonctionnement du module d’impression en couleur, mais ne sont pas reconductibles en 2013. S’agissant des « travaux structurants », et bien qu’il s’agisse d’un remplacement, la création d’une nouvelle salle informatique rue Desaix peut être considérée comme entrant dans cette catégorie, car elle se situe à un étage différent et s’intègre dans une opération d’investissement très importante de mise aux normes, fiabilisation et renforcement électriques. En outre, cette nouvelle salle informatique va permettre à la DILA de sécuriser ses applications et de proposer des prestations d’hébergement de données à d’autres administrations. Évalué à 300 K€, le coût immobilier des travaux pour cette salle est en cours de consolidation. Tout en rationalisant l’occupation de son parc immobilier, et en menant à bien un programme très important de réaménagement de ses locaux sur le site de la rue Desaix, la DILA est parvenue à surmonter les difficultés de construction et de suivi de cet indicateur d’efficience de la gestion immobilière. Pour information, le site d’Aubervilliers, fermé au printemps 2011, a été vendu par France Domaines pour un montant de 8 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p060-t127 pages=60 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -1817,7 +1766,6 @@ Les variations sensibles des ETPT par catégories entre la LFI 2011 et le RAP 20
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 61 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -1875,7 +1823,6 @@ Janvier : - 20.65 Décembre : - 13,33 2/ Les populations de CDI de droit privé 
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Le socle d’exécution 2010 correspond au coût total sur 12 mois des effectifs présents au 1er janvier 2011. Ce coût total représente le coût de la masse salariale dans le périmètre du plafond d’emplois (23 343 658 €) et les dépenses hors du périmètre du plafond d’emplois (15 737 797 €) L’impact du schéma d’emplois correspond à l’incidence des départs et des arrivées 2011.
 
@@ -1912,7 +1859,6 @@ Les éléments constitutifs de la masse salariale hors périmètre du plafond d�
 -Les versements effectués auprès des mutuelles et des caisses de prévoyance (592 681€).
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 63 -->
 
 Enfin, la différence entre le total des éléments salariaux et l’exécution du titre hors CAS pensions correspond aux dépenses de cantine restantes à la charge de la DILA pour la restauration des personnels des sites du Quai Voltaire et de Ségur (AE = 170 354 € et CP = 242 155 €) et aux versements des subventions effectués auprès de la Commission de Gestion des Œuvres Sociales de la DILA  ainsi qu’à diverses associations (382 051 € en AE = CP). En effet, ces dépenses de personnel (552 003 € en AE et 624 206 € en CP) sont en réalité exécutées en fonctionnement.
 
@@ -1960,7 +1906,6 @@ En 2011, la seule mesure générale intervenue a été l’augmentation conventi
 La contribution au CAS Pension pour l’année 2011 est fondée sur un taux de 65,72 %, conformément à la circulaire de la direction du budget en date du 22 juillet 2011.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p064-t150 pages=64 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1998,7 +1943,6 @@ Les dépenses d’action sociale en fonctionnement ont représentées en 2011 :
 -La restauration des personnels des sites du Quai Voltaire et de Ségur (242 155 €) ; -Le versement au Comité de gestion des Œuvres Sociales de la DILA d’une subvention de 365 551 € ; -Le versement à l’Association Sportive des Journaux Officiels d’une subvention de 14 000 € ; -Le versement à l’association « Culture et Loisirs » d’une subvention de 2 500 €.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 65 -->
 
 <!-- tableau id=p065-t170 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2034,14 +1978,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2011 + reports 2010 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant total des engagements non couverts par des paiements au 31/12/2011 s’élève à 10 390 281 €. La part des engagements 2010 et antérieurs représente 2,3 M€ qui sont couverts par des CP 2012 à hauteur de 2 M€ et par des CP 2013 pour 0,3 M€. La part des engagements 2011 représente 8,1 M€ qui sont couverts pour 4,4 M€ par des CP 2012, 3 M€ par des CP 2013 et 0,7 M€ par des CP 2014.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 67 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2117,7 +2059,6 @@ CP ;
 - La maintenance et les développements des applications informatiques : 2 067 061 € en AE et 1 973 631 € en CP ;
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - L’assistance à maitrise d’ouvrage : 952 075 € en AE et 1 138 103 € en CP ;
 
@@ -2182,7 +2123,6 @@ Les charges exceptionnelles sont composées des intérêts moratoires pour 56 57
 L’exécution des dépenses d’investissement pour l’année 2011 s’élève à 6 515 683 € en AE et 6 532 910 € en CP. Les consommations concernent essentiellement les opérations suivantes : infrastructure globale, portail ETALAB, site internet 2011 et projet SOLON. Le tableau ci-après récapitule la totalité des consommations sur les opérations de l’action 1 du programme 624.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 Pilotage et activités de développement des publications JUSTIFICATION AU PREMIER EURO Programme n° 624 69 -->
 
 <!-- tableau id=p069-t129 pages=69 -->
 - **Titre** : n° libellé AE EJ Paiements
@@ -2289,7 +2229,6 @@ Les consommations de crédits relatives aux achats et services extérieurs repr�
 - Les autres fournitures : 2 393 € en AE et 4 702 € en CP;
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pilotage et activités de développement des publications Programme n° 624 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Les achats d’ouvrages destinés à la revente : 411 671 € en AE et 331 233 € en CP;
 

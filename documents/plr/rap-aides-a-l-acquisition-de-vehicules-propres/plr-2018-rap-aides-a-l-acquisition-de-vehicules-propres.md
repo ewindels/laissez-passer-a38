@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l'acquisition de véhicules propres
 
@@ -101,7 +99,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AIDES À L'ACQUISITION DE VÉHICULES PROPRES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l'acquisition de véhicules propres Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -112,7 +109,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Aides à l'acquisition de véhicules propres Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -135,7 +131,6 @@ Le compte retrace :
 Afin d'aider les ménages propriétaires de véhicules anciens et polluants à acheter un véhicule plus performant, la prime à la conversion permet de remplacer un véhicule essence d’avant 1997 ou diesel d’avant 2001 (2006 pour les ménages non imposables) par des véhicules plus propres (crit’air électrique, 1 ou 2 émettant moins de 122 gCO2/km) ou un scooter électrique. En 2018, près de 300 000 demandes de primes à la conversion ont été enregistrées et plus de 255 000 primes ont été attribuées. Sur l’ensemble du quinquennat, le grand plan d’investissement doit désormais permettre de financer un million de conversions, contre un objectif de 500 000 primes initialement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l'acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -156,7 +151,6 @@ Afin d'aider les ménages propriétaires de véhicules anciens et polluants à a
 (+ : excédent ;   - : charge)
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 ÉQUILIBRE DU COMPTE ET RECETTES Aides à l'acquisition de véhicules propres Mission 11 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -177,7 +171,6 @@ Les recettes du malus automobile ont été nettement supérieures aux prévision
 De plus, on constate un écart important entre les dépenses de prime à la conversion prévues et réalisées. Les modalités et conditions d’éligibilité du dispositif ont été revues en 2018. Une dépense faible avait été anticipée du fait de la faible amplitude du dispositif en 2017 et ne s’est pas vérifiée, ce qui a entraîné des dépenses supplémentaires pour la prime à la conversion.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -196,7 +189,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2018 Aides à l'acquisition de véhicules propres RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -210,7 +202,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Aides à l'acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -225,7 +216,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres
 
@@ -241,7 +231,6 @@ De plus, on constate un écart important entre les dépenses de prime à la conv
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -256,7 +245,6 @@ Le mécanisme incitatif du « bonus – malus » consiste à gratifier, par le v
 ### INDICATEUR 1.1 Émissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides à l'acquisition de OBJECTIFS ET INDICATEURS DE PERFORMANCE véhicules propres Programme n° 791 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -277,7 +265,6 @@ Le mécanisme incitatif du « bonus – malus » consiste à gratifier, par le v
 Suite à l’amélioration des technologies, le niveau moyen des émissions de CO2 d’un même type de véhicule a baissé au cours des dernières années. Cette baisse a diminué le caractère incitatif du malus, qui ne joue donc plus son rôle : les émissions des véhicules se sont donc stabilisées aux alentours de 110 g CO2/km depuis 2016 et ont augmenté en 2018 aux alentours de 112 g CO2/km. Pour l’année 2019, le dispositif a donc été durci avec un seuil du malus abaissé à 117 g et un montant maximal maintenu à 10 500 € afin de lui rendre son caractère incitatif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -312,7 +299,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides à l'acquisition de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES véhicules propres Programme n° 791 19 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -339,7 +325,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -359,7 +344,6 @@ Suite à l’amélioration des technologies, le niveau moyen des émissions de C
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -402,7 +386,6 @@ La politique du Gouvernement en faveur de la transition écologique repose sur u
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -438,14 +421,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides à l'acquisition de JUSTIFICATION AU PREMIER EURO véhicules propres Programme n° 791 23 -->
 
 ### ANALYSE DES RÉSULTATS
 
 L’exercice 2018 n’a pas été exécuté en AE=CP. A la fin 2018, avant traitement des REJB, environ 2,24 M€ d’engagements au titre des frais de gestion du dispositif bonus-malus n’avaient pas encore donné lieu à des mises en paiement. Ils seront couverts ultérieurement à l’exercice 2018.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l'attribution d'aides à l'acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -477,7 +458,6 @@ En 2018, les aides étaient centrées sur les véhicules les moins émetteurs. U
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l'attribution d'aides au retrait de véhicules polluants
 
@@ -492,7 +472,6 @@ En 2018, les aides étaient centrées sur les véhicules les moins émetteurs. U
 <!-- /sommaire -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -514,14 +493,12 @@ De façon complémentaire aux aides définies dans le programme 791, le disposit
 À l’échelle du quinquennat, le grand plan d’investissement vise comme premier objectif d’accélérer la transition écologique. L’enjeu est de mobiliser tous les acteurs, citoyens, entreprises, territoires, pour placer l’économie française sur une trajectoire d’investissements permettant d’atteindre l’objectif de neutralité carbone en 2050. La gouvernance stratégique de ce volet Transports mobilités du GPI s’organise autour d’un comité de pilotage, présidé par le Ministre d’État, Ministre de la transition écologique et solidaire, regroupant les ministères et opérateurs participant à cette action du GPI, le Secrétariat général pour l’investissement, et des personnalités qualifiées extérieures à l’administration. Ce comité de pilotage s’attache à évaluer périodiquement (tous les semestres) le bon avancement de l’action.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides au retrait de véhicules RAPPORT ANNUEL DE PERFORMANCES Programme n° 792 polluants 27 -->
 
 Ainsi, le dispositif de prime à la conversion automobile s’inscrit depuis 2018 dans ce nouveau cadre de gouvernance stratégique, au sein de l’initiative 3Accompagner le remplacement des véhicules polluants du GPI.
 
 Afin d'aider les ménages propriétaires de véhicules anciens et polluants à acheter un véhicule plus performant, la prime à la conversion permet de remplacer un véhicule essence d’avant 1997 ou diesel d’avant 2001 (2006 pour les ménages non imposables) par des véhicules plus propres (crit’air électrique, 1 ou 2 émettant moins de 122 gCO2/km) ou un scooter électrique. En 2018, près de 300 000 demandes de primes à la conversion ont été enregistrées et plus de 255 000 primes ont été attribuées. Sur l’ensemble du quinquennat, le grand plan d’investissement doit désormais permettre de financer un million de conversions, contre un objectif de 500 000 primes initialement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -556,7 +533,6 @@ Afin d'aider les ménages propriétaires de véhicules anciens et polluants à a
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 29 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -583,7 +559,6 @@ Afin d'aider les ménages propriétaires de véhicules anciens et polluants à a
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p030-t237 pages=30 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -601,7 +576,6 @@ Afin d'aider les ménages propriétaires de véhicules anciens et polluants à a
 (*) y.c. FDC et ADP
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides au retrait de véhicules PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 polluants 31 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -633,7 +607,6 @@ Afin d'aider les ménages propriétaires de véhicules anciens et polluants à a
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -676,7 +649,6 @@ Au total, les crédits ouverts en loi de finances initiale sur le programme ont 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 33 -->
 
 <!-- tableau id=p033-t165 pages=33 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -689,7 +661,6 @@ Au total, les crédits ouverts en loi de finances initiale sur le programme ont 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Contribution au financement de l'attribution d'aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p034-t161 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -725,7 +696,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2018 Contribution au financement de l'attribution d'aides au retrait de véhicules JUSTIFICATION AU PREMIER EURO Programme n° 792 polluants 35 -->
 
 ### JUSTIFICATION PAR ACTION
 

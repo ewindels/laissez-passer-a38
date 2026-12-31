@@ -58,7 +58,6 @@ Après l’article 1613 quater du code général des impôts, il est inséré un
 1/3
 
 <!-- p. 2 -->
-<!-- entete-page: APRÈS ART. 9 N° 2185 -->
 
 <!-- tableau id=p002-t086 pages=2 -->
 | QUANTITÉ DE SUCRE (en kg de sucre ajoutés par quintal de produits transformés) | TARIF APPLICABLE (en euros par quintal de produits transformés) |
@@ -93,7 +92,6 @@ Tel est l’objet de cet amendement qui proposer de créer une taxe proportionne
 2/3
 
 <!-- p. 3 -->
-<!-- entete-page: APRÈS ART. 9 N° 2185 -->
 
 L'auteur précise que naturellement cette contribution ne s'appliquerait pas aux laits infantiles pour les premier et deuxième âges, aux laits de croissance et aux produits de nutrition entérale pour les personnes malades.
 

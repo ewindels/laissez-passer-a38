@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -103,7 +102,6 @@ publique.budget.gouv.fr
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Administration générale et territoriale de l'État
 
@@ -117,7 +115,6 @@ publique.budget.gouv.fr
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: Mission 8 Administration générale et territoriale de l'État PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -136,7 +133,6 @@ Pour le programme 232 « Vie politique, cultuelle et associative », l’année 
 Le programme 216 « Conduite et pilotage des politiques de l’intérieur » porte les fonctions de pilotage du ministère de l’intérieur. Il prend notamment en charge les fonctions de pilotage, d’expertise et de soutien exercées par le cabinet du ministre, l’inspection générale de l’administration, le secrétariat général, la direction générale des collectivités locales, la délégation à la sécurité routière et la direction générale des étrangers en France. Il regroupe l’ensemble des crédits relatifs aux affaires juridiques et contentieuses du ministère et, depuis 2017, ceux du fonds interministériel de prévention de la délinquance (FIPD). Il porte également les dépenses de soutien et notamment les dépenses des infrastructures consacrées au numérique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Administration générale et territoriale de l'État Mission 9 -->
 
 Le programme poursuivra, en 2019, les efforts engagés par la direction des libertés publiques et des affaires juridiques (DLPAJ) en termes d’amélioration de la prévision et du pilotage des dépenses de contentieux et de protection fonctionnelle des fonctionnaires grâce au plan d’action mis en œuvre depuis 2014 dont les préfectures et les secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI) sont les principaux acteurs. Les travaux conduits ces derniers exercices sur la connaissance fine des déterminants de la dépense et la réflexion engagée sur des référentiels de coûts conjugués à la remise à niveau des crédits en 2018 sont de nature à poursuivre et amplifier ces efforts. Par ailleurs, la DLPAJ participe à la mise en œuvre du plan « préfectures Nouvelle Génération » par l’animation et le pilotage de sept pôles d’appui juridique qui permettent une meilleure prévention du contentieux et une défense de l’État renforcée.
 
@@ -163,7 +159,6 @@ Enfin dans le cadre du schéma pluriannuel de stratège immobilière (SPSI) 2018
 * hors contribution de l’État au CAS pensions
 
 <!-- p. 10 -->
-<!-- entete-page: Mission 10 Administration générale et territoriale de l'État PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2019 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -203,7 +198,6 @@ Enfin dans le cadre du schéma pluriannuel de stratège immobilière (SPSI) 2018
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -236,7 +230,6 @@ Enfin dans le cadre du schéma pluriannuel de stratège immobilière (SPSI) 2018
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: Mission 12 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS PLF 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -269,7 +262,6 @@ Enfin dans le cadre du schéma pluriannuel de stratège immobilière (SPSI) 2018
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 Administration générale et territoriale de l'État RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -283,7 +275,6 @@ Enfin dans le cadre du schéma pluriannuel de stratège immobilière (SPSI) 2018
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 307 -->
 
 # Administration territoriale
 
@@ -302,7 +293,6 @@ Enfin dans le cadre du schéma pluriannuel de stratège immobilière (SPSI) 2018
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: Programme n° 307 16 Administration territoriale PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -325,7 +315,6 @@ Par ailleurs, l’amélioration de l’accueil des usagers étrangers demeure é
 Toutes ces démarches se sont accompagnées d’un renforcement des effectifs des services en charge des étrangers dans les préfectures, à hauteur de 108 ETP en 2016, 41 ETP en 2017 et 170 ETP en 2018.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Administration territoriale Programme n° 307 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -352,7 +341,6 @@ INDICATEUR 2.1 Taux de dossiers de fraude documentaire détectés par les centre
 ### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées sur le nouveau référentiel
 
 <!-- p. 18 -->
-<!-- entete-page: Programme n° 307 18 Administration territoriale OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -383,7 +371,6 @@ Ainsi, il est possible de mesurer réellement la préparation aux crises des ser
 - l’autre mesurant le taux d’activation des centres opérationnels départementaux des préfectures pour des exercices. La loi de modernisation de la sécurité civile du 13 août 2004, complétée par le décret n° 2005-1157 du 13 septembre 2005 relatif au plan ORSEC, a institué une structure opérationnelle fixe dans la chaîne de commandement départementale appelée centre opérationnel départemental (COD), complétée le cas échéant par un ou plusieurs postes de commandement opérationnel de préparation aux crises de toutes natures. Cet indicateur est centré sur la mesure des exercices, en excluant les activations pour motifs de crises réelles, afin d’appréhender complètement l’intérêt et le recul que donnent les exercices. Pour tenir compte de cette valorisation d’une approche programmée, la cible est fixée à 4 jours.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 19 -->
 
 ### INDICATEUR 1.1 Taux d'établissements recevant du public soumis à obligation de contrôle visités par la commission de sécurité
 
@@ -453,7 +440,6 @@ Sont comptabilisés au dénominateur : tous les PPI (PPI comportant une ou des i
 Cet indicateur est renseigné semestriellement.
 
 <!-- p. 20 -->
-<!-- entete-page: Programme n° 307 20 Administration territoriale OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 2e sous-indicateur :
 
@@ -486,7 +472,6 @@ Le déploiement du plan « préfectures nouvelle génération » a permis l’in
 En matière de lutte contre la fraude, l’objectif demeure de réduire l’hétérogénéité des résultats entre préfectures et d’accentuer l’effort de détection en amont du processus d’instruction, en sécurisant les documents justificatifs fournis à l’appui des demandes de titres (preuves de domicile, actes d’état civil). Cette mobilisation doit permettre d’éviter la délivrance indue d’un titre d’identité ou de permis de conduire. Le fonctionnement en CERT, avec des cellules dédiées à la lutte contre la fraude, permet d’accentuer encore l’effort de détection.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 21 -->
 
 Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 
@@ -527,7 +512,6 @@ L’indicateur d’efficacité « Taux de dossiers de fraude documentaire détec
 Les valeurs-cibles affichées au PAP 2018 sont erronées en ce qu’elles se référaient à une notion de primo-détection et non pas aux données mesurées par l'indicateur. Ces valeurs-cibles doivent être revues en tenant compte de la progression continue constatée depuis 2015 et de la nouvelle organisation de la lutte contre la fraude dans le cadre du plan PPNG. Après cette adaptation les cibles révisées aboutissent ainsi à un doublement de l’efficacité de la détection de la fraude en 2021 par rapport à 2015. Afin de rendre mieux compte de l’activité de lutte contre la fraude, la mise au point d’un indicateur d’activité de primo-détection de dossiers potentiellement frauduleux est à l’étude.
 
 <!-- p. 22 -->
-<!-- entete-page: Programme n° 307 22 Administration territoriale OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 2.2 mission Délais moyens de délivrance des titres
 
@@ -576,7 +560,6 @@ Le sixième alinéa de l’article 72 de la Constitution dispose que « le repr�
 La prévention et la réduction des illégalités entachant les actes des collectivités territoriales et des établissements publics constituent un objectif majeur.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 23 -->
 
 Au-delà du contrôle, les services de préfecture ont développé une fonction de conseil auprès des collectivités et des établissements publics. Ce conseil contribue en amont à la sécurité juridique des actes.
 
@@ -626,7 +609,6 @@ Les résultats nationaux de ces deux sous-indicateurs correspondent à la moyenn
 Ces 2 sous-indicateurs sont renseignés trimestriellement.
 
 <!-- p. 24 -->
-<!-- entete-page: Programme n° 307 24 Administration territoriale OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -667,7 +649,6 @@ Sont comptabilisés au dénominateur : le nombre total d’actes reçus.
 Cet indicateur est renseigné trimestriellement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Administration territoriale Programme n° 307 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -696,7 +677,6 @@ Le référentiel qualité Qualipref 2.0 étant devenu obsolète, sa mise en œuv
 Un nouveau référentiel qualité, prenant en compte les nouvelles modalités de délivrance des titres et la relation à l'usager qui en découle, a été élaboré et sera déployé en 2019. L’indicateur « taux de préfectures labellisées sur le nouveau référentiel » permettra de suivre son appropriation par le réseau préfectoral.
 
 <!-- p. 26 -->
-<!-- entete-page: Programme n° 307 26 Administration territoriale OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ### INDICATEUR 4.1 Taux de préfectures certifiées ou labellisées sur le nouveau référentiel
 
@@ -723,7 +703,6 @@ Cet indicateur est calculé au niveau de l’administration centrale (par la DMA
 Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le nouveau référentiel » s’échelonnent sur 3 ans, avec un objectif à 100 % en 2021.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 27 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -756,7 +735,6 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le n
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: Programme n° 307 28 Administration territoriale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -787,7 +765,6 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le n
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Administration territoriale Programme n° 307 29 -->
 
 <!-- tableau id=p029-t237 pages=29 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -809,7 +786,6 @@ Les valeurs cibles fixées pour le « taux de préfectures labellisées sur le n
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: Programme n° 307 30 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -851,7 +827,6 @@ Les crédits du programme « Administration territoriale » ouverts en 2019, ava
 - transfert sortant à destination du programme 155 « Conception, gestion et évaluation des politiques de l'emploi et du travail » de 47 000 € en AE et en CP dans le cadre du rétro transfert des moyens de fonctionnement courant des agents de la DIECCTE présents à Saint Martin.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 31 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -895,7 +870,6 @@ Ce schéma d’emplois inclut, pour les personnels techniques, la reconduction d
 En ce qui concerne les personnels administratifs, le schéma d’emplois bénéficie d’un allègement de 50 ETP au titre du renfort des préfectures qui auront à assurer la prise en charge des mineurs non accompagnés.
 
 <!-- p. 32 -->
-<!-- entete-page: Programme n° 307 32 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -934,7 +908,6 @@ Ce motif ainsi que l’impact des schémas d’emplois 2018 et 2019 et les trans
 Les personnels du programme « Administration territoriale » sont répartis entre les actions à partir de l’outil ANAPREF de comptabilité analytique des préfectures. Les effectifs consacrés aux fonctions supports sont ventilés sur les actions 1 à 4 en fonction du poids relatif de chacune d’elles au sein du programme. L’action n°5 n’a plus vocation à porter des emplois à partir du 1 er janvier 2019. Les emplois inscrits jusqu’alors dans cette action regroupaient les personnels affectés en administration centrale (la sous-direction de l’administration territoriale, la sous-direction du corps préfectoral et des administrateurs civils et le comité supérieur de l’appui territorial et de l’évaluation) qui font l’objet d’un transfert vers le programme 216 « Conduite et pilotage des politiques de l’intérieur ». La baisse du plafond d’emplois de 512 ETPT par rapport à la LFI 2018 repose de manière significative sur l’action n°2, étant donné que cette diminution est majoritairement corrélée à l’impact du schéma d’emplois 2018 sur 2019. Le schéma d’emplois 2018 constituait la dernière tranche du triennal du plan « préfectures nouvelle génération ».
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 33 -->
 
 <!-- tableau id=p033-t162 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -998,7 +971,6 @@ Les prestations sociales et allocations diverses,  évaluées à 7,74 M€, conn
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: Programme n° 307 34 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 L'évolution de la masse salariale est marquée par l'impact du schéma d'emplois 2018 sur 2019, en cohérence avec l'évolution du plafond d'emplois précédemment décrite. Ainsi, l'extension en année pleine du schéma d'emplois 2018 engendre des économies en crédits de personnels de -11,9 M€ hors CAS Pensions en 2019. L'impact du schéma d'emplois 2019 s'avère nul en 2019 mais produira ses effets intégralement en 2020. La prévision du taux de glissement vieillesse technicité (GVT) indiciaire positif s'élève à 1,78 % pour 2019. Il s'agit d'un taux de GVT projeté calculé à partir du taux de GVT réel constaté en 2017 (1,68%). Cette projection du taux de GVT a été retenue pour prendre en compte les effets du plan de repyramidage des personnels administratifs (PPNG) sur l'évolution de la masse salariale en 2019. Le GVT indiciaire positif (1,78 %), qui exclut les mesures catégorielles, représente une progression de la masse salariale hors CAS Pensions de 13,3 M€. Le GVT indiciaire négatif minore la masse salariale de -6,9 M€, soit -0,67 % de la masse salariale hors CAS Pensions. Le GVT indiciaire solde ressort ainsi à 6,4 M€. Le rebasage de la GIPA s’élève à 0,1 M€ en 2019 au profit de 270 bénéficiaires.
 
@@ -1021,7 +993,6 @@ La ligne « Autres » des « Autres variations des dépenses de personnels » (-
 Les coûts moyens d'entrée et de sortie par catégories d'emplois ont été construits à partir des données retenues pour la budgétisation de la masse salariale dans le cadre du PLF 2019 (coût d'emplois majoré du taux de primes) et sont complétés à partir des taux moyens de cotisations sociales et patronales constatés en 2017 pour chacune des catégories d'emplois pour ce qui concerne la catégorie 22. Les coûts moyens d’entrée et de sortie du programme font état d’une évolution à la hausse pour prendre en compte les effets de l’impact des mesures catégorielles statutaires et indemnitaires dont la mise en œuvre du protocole PPCR.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1066,7 +1037,6 @@ Conformément aux dispositions réglementaires du RIFSEEP, l’indemnité de fon
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: Programme n° 307 36 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les crédits d’action sociale au profit des agents relevant du programme « Administration territoriale » sont principalement portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur ». Des crédits à hauteur de 2,55 M€ sont également consacrés à l’action sociale par le programme 307 au titre des subventions aux œuvres et de l’arbre de Noël.
 
@@ -1098,7 +1068,6 @@ Depuis le début de l’année 2018, près de 1,2 M demandes de passeports et de
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 37 -->
 
 ### COÛT ET DURÉE DU PROJET
 
@@ -1146,7 +1115,6 @@ Elles couvrent notamment :
 - le déploiement des dispositifs de recueil d'empreintes dans les mairies.
 
 <!-- p. 38 -->
-<!-- entete-page: Programme n° 307 38 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 A partir de 2019 et l’aboutissement du PPGN, l’ANTS intégrera les dépenses de fonctionnement jusqu’alors fléchées PPNG dans ses dépenses de fonctionnement. Il en sera de même pour les dépenses d’investissement.
 
@@ -1195,7 +1163,6 @@ A partir de 2019 et l’aboutissement du PPGN, l’ANTS intégrera les dépenses
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 39 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1229,7 +1196,6 @@ A partir de 2019 et l’aboutissement du PPGN, l’ANTS intégrera les dépenses
 La plupart des engagements non couverts au 31/12/2018 concernent des opérations immobilières relevant du PNE ainsi que des marchés pluriannuels passés par le réseau des préfectures et des sous-préfectures. Le reste correspond, d’une part, aux commandes liées à la production de la carte nationale d’identité qui sont facturées en partie sur le début de l’exercice suivant et, d’autre part, aux commandes de fin d’année dont les factures sont reçues après la fin de gestion. Le rythme des décaissements à venir tient compte, pour les opérations immobilières, de l’état d’avancement des travaux et, pour les marchés pluriannuels, de l’échelonnement des paiements prévus dans les contrats. Pour les autres dépenses, les paiements sont entièrement prévus en 2019.
 
 <!-- p. 40 -->
-<!-- entete-page: Programme n° 307 40 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1280,7 +1246,6 @@ Cette action couvre les domaines suivants :
 - le droit des étrangers : demandes d’asile, séjour, reconduites à la frontière et naturalisations ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 41 -->
 
 - les cartes nationales d’identité (CNI) et les passeports biométriques. Dans le cadre du plan « préfectures nouvelle génération » déployé en 2017, l’instruction des demandes de CNI et de passeports est désormais effectuée par les 27 centres régionaux d’expertise et de ressources « titres » dédiés (22 CERT CNI/passeports en métropole, 5 CERT en outre-mer et 1 CERT à la Préfecture de police de Paris ne relevant pas du programme 307). En amont de ces plateformes, les demandes sont déposées en mairie via un dispositif de recueil et, en aval, la production des titres est effectuée par l’ANTS. Le contrôle et la lutte contre la fraude demeurent du ressort des préfectures ;
 
@@ -1311,7 +1276,6 @@ La baisse significative des crédits de titre 2 sur l’action n°2 (-24,5 M€)
 Les dépenses de fonctionnement de l’action 2 concernent principalement les dépenses d’achat de titres et de formulaires d’équipement et de matériel de sécurisation des titres et relèvent des dépenses « métiers » des préfectures.
 
 <!-- p. 42 -->
-<!-- entete-page: Programme n° 307 42 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La ventilation des dépenses de l’action 2 se répartit comme suit :
 
@@ -1358,7 +1322,6 @@ ACTION N° 04 31,0 %
 Le pilotage territorial des politiques gouvernementales recouvre à la fois la coordination des services de l’État et la conduite de politiques publiques spécifiques nécessitant une forte coordination interministérielle (politique de la ville, rénovation urbaine, logement, lutte contre les exclusions, accompagnement et suivi des mutations économiques, développement durable, aménagement et attractivité du territoire…).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 43 -->
 
 Cette mission se traduit notamment par :
 
@@ -1393,7 +1356,6 @@ Par ailleurs, l’action 4 bénéficie du fonds de concours « Participation des
 Les crédits d’investissement de l’action 4 couvrent les dépenses liées à l’acquisition et au renouvellement du parc automobile des préfectures (3,07 M€). Le renouvellement de ce parc privilégie l’acquisition de véhicules répondant aux exigences des normes environnementales.
 
 <!-- p. 44 -->
-<!-- entete-page: Programme n° 307 44 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### FINANCEMENT DES PROGRAMMES EUROPEENS
 
@@ -1435,7 +1397,6 @@ Cette action ne porte plus d’emplois ni de crédits de personnels à compter d
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Administration territoriale Programme n° 307 45 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -1454,7 +1415,6 @@ Sont également rattachés sur le titre 5 par voie de fonds de concours :
 -la valorisation du patrimoine immatériel de l’administration générale et territoriale de l’État (2,5 M€) ; - la participation contractuelle au financement de divers travaux d’équipement (2,15 M€).
 
 <!-- p. 46 -->
-<!-- entete-page: Programme n° 307 46 Administration territoriale JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p046-t153 pages=46 -->
 - **Titre** : S’agissant plus particulièrement du PNE, la ventilation des crédits par finalité est retracée dans le tableau ci-dessous :
@@ -1485,7 +1445,6 @@ Accessibilité (0,39 M€ en AE et 0,42 M€ en CP) : travaux d’accessibilité
 Développement durable (0,31 M€ en AE et 0,22 M€ en CP) : opération de rénovation thermique de la préfecture du Pas de Calais.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Administration territoriale Programme n° 307 47 -->
 
 ## OPÉRATEURS
 
@@ -1525,7 +1484,6 @@ Pour 2018, le budget initial de l’agence prévoit une redevance à hauteur de 
 (1)  La réalisation 2017 reprend la présentation du RAP 2017. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 48 -->
-<!-- entete-page: Programme n° 307 48 Administration territoriale OPÉRATEURS PLF 2019 -->
 
 Sur les emplois de l’ANTS :
 
@@ -1558,7 +1516,6 @@ Le plafond d’emplois de l’ANTS pour le PLF 2019 a été augmenté de 8 ETPT 
 Rappel du schéma d’emplois 2019 en ETP +8
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Administration territoriale Programme n° 307 49 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1587,7 +1544,6 @@ L’article 44 du décret n° 2017-890 du 6 mai 2017 relatif à l’état civil 
 - de la transmission de données à partir de traitements d’informations dont elle est chargée, notamment dans le but de renforcer la lutte contre la fraude sur les justificatifs. Ces modifications répondent aux recommandations conjointes de l’inspection générale des finances et de l’inspection générale de l’administration ainsi que de la Cour des comptes émises lors de l’examen des comptes 2010 à 2014.
 
 <!-- p. 50 -->
-<!-- entete-page: Programme n° 307 50 Administration territoriale OPÉRATEURS PLF 2019 -->
 
 ### Intervention de l’agence dans le cadre du plan « Préfectures nouvelle génération » (PPNG)
 
@@ -1622,7 +1578,6 @@ L’agence poursuivra également l’adaptation de son centre d’appels télép
 Production des titres : L’ANTS poursuit l’optimisation de la chaîne de délivrance des CNI et des passeports en assurant le déploiement de nouveaux dispositifs de recueil. L’ANTS concentre par ailleurs ses efforts sur le suivi de la qualité et du respect des délais de production par l’Imprimerie nationale.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 OPÉRATEURS Administration territoriale Programme n° 307 51 -->
 
 Autres activités de l’Agence : L’ANTS poursuivra, en 2019, ses partenariats pour développer de nouvelles applications en matière de titres sécurisés et de dématérialisation. Il s’agit notamment :
 
@@ -1661,7 +1616,6 @@ Le contrat d’objectifs et de performance poursuit quatre objectifs principaux 
 - du schéma pluriannuel de stratégie immobilière : Ce schéma a été approuvé le 30 novembre 2011 ; son actualisation est en cours. Le SPSI de l’ANTS n’avait pas connu de modification depuis le regroupement des implantations parisiennes de l’Agence en 2014 ; celle-ci a dû procéder à une extension de ses locaux à Charleville-Mezières pour accueillir les nouveaux postes de télé-conseillers. L’ANTS n’est pas propriétaire des locaux qu’elle occupe.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme n° 307 52 Administration territoriale OPÉRATEURS PLF 2019 -->
 
 La qualité comptable : depuis le 1er janvier 2016, l’ANTS applique les dispositions du décret n° 2012-1246 du 7novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP).
 
@@ -1711,7 +1665,6 @@ Ce relèvement du plafond d’emploi lui permettra de réaliser pleinement les m
 - la réinternalisation de certaines fonctions à haute valeur stratégique.
 
 <!-- p. 53 -->
-<!-- entete-page: PROGRAMME 232 -->
 
 # Vie politique, cultuelle et associative
 
@@ -1729,7 +1682,6 @@ Ce relèvement du plafond d’emploi lui permettra de réaliser pleinement les m
 <!-- /sommaire -->
 
 <!-- p. 54 -->
-<!-- entete-page: Programme n° 232 54 Vie politique, cultuelle et associative PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1752,7 +1704,6 @@ En matière de vie associative et cultuelle, les missions qu’exerce le minist�
 Enfin, les dépenses du plan de lutte contre la radicalisation supportées par le programme 232 permettront l’ouverture de nouveaux diplômes universitaires et le financement de programmes de recherches académiques notamment sur les mouvements extrémistes qui se revendiquent de l’islam.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PROJET ANNUEL DE PERFORMANCES Vie politique, cultuelle et associative Programme n° 232 55 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1793,7 +1744,6 @@ L’indicateur retenu est le coût moyen de l’élection par électeur inscrit 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: Programme n° 232 56 Vie politique, cultuelle et associative PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -1828,7 +1778,6 @@ L’année 2019 se caractérisera par le déroulement des élections européenne
 - au rétablissement d’une circonscription électorale unique qui augmente le format du bulletin de vote.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 57 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1861,7 +1810,6 @@ L’année 2019 se caractérisera par le déroulement des élections européenne
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: Programme n° 232 58 Vie politique, cultuelle et associative PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1892,7 +1840,6 @@ L’année 2019 se caractérisera par le déroulement des élections européenne
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Vie politique, cultuelle et associative Programme n° 232 59 -->
 
 <!-- tableau id=p059-t237 pages=59 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1915,7 +1862,6 @@ L’année 2019 se caractérisera par le déroulement des élections européenne
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: Programme n° 232 60 Vie politique, cultuelle et associative JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1949,7 +1895,6 @@ Le poste de dépenses consacré au financement public des groupements et partis 
 Une baisse de 6,3 % en PLF des dépenses de personnel de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP) est prévue en raison du calendrier de contrôle des comptes de campagne moins dense en 2019 (élections européennes, référendum en Nouvelle-Calédonie, élections partielles) qu’en 2018 (élections législatives de 2017, élections sénatoriales de 2017, élection territoriale de Corse de 2017, élection en Polynésie française, élections partielles) générant une baisse du montant des vacations.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 61 -->
 
 <!-- tableau id=p061-t151 pages=61 -->
 - **Titre** : MESURES DE TRANSFERTS
@@ -1996,7 +1941,6 @@ Les emplois du programme, rattachés à la CNCCFP, relèvent de l’action 3. Le
 Les 51 ETPT du programme sont rattachés à la CNCCFP.
 
 <!-- p. 62 -->
-<!-- entete-page: Programme n° 232 62 Vie politique, cultuelle et associative JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 En 2019, la CNCCFP aura pour mission de :
 
@@ -2046,7 +1990,6 @@ Les crédits destinés au financement du CAS Pensions du programme s’élèvent
 Sur les 4 613 509 € de crédits de personnel ouverts pour la CNCCFP, 4 389 509 € seront consacrés à la rémunération de ses emplois et au financement des prestations et allocations sociales diverses dont les allocations d’aide au retour à l’emploi (70 000 € prévus). Le reliquat de crédits demandés, soit 224 000 €, est destiné au paiement des vacations aux rapporteurs et aux membres de la CNCCFP lors du contrôle des comptes de campagne.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 63 -->
 
 13,4 M€ de crédits de personnel sont prévus sur l’action 2 « Organisation des élections ». Ils sont destinés à financer les indemnités pour les travaux supplémentaires et pour les travaux de mise sous pli effectués lors des élections suivantes :
 
@@ -2106,7 +2049,6 @@ Le montant des crédits de titre 2 du programme 232 dépend principalement du ca
 - aux vacations versées aux rapporteurs de la CNCCFP pour l’examen des comptes de campagne des candidats des élections de 2019 et aux vacataires recrutés pour ces opérations ( 724 000 €).
 
 <!-- p. 64 -->
-<!-- entete-page: Programme n° 232 64 Vie politique, cultuelle et associative JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2139,7 +2081,6 @@ Le montant des crédits de titre 2 du programme 232 dépend principalement du ca
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 65 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2177,7 +2118,6 @@ La répartition de cette fraction entre les partis bénéficiaires s’effectue 
 La loi n° 2000-493 du 6 juin 2000 modifiée, tendant à favoriser l’égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2 % du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à 150 % de cet écart avec l’entrée en vigueur des dispositions de la loi n° 2014-873 du 4 août 2014 pour l’égalité réelle entre les femmes et les hommes. Cette diminution n’est pas applicable aux partis ou groupements politiques n’ayant présenté des candidats qu’en outremer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1.
 
 <!-- p. 66 -->
-<!-- entete-page: Programme n° 232 66 Vie politique, cultuelle et associative JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La seconde fraction de l’aide publique est réservée aux partis et groupements politiques bénéficiaires de la première fraction. Le montant de cette seconde fraction est réparti chaque année proportionnellement au nombre de députés et de sénateurs qui ont déclaré au bureau de leur assemblée, au cours du mois de novembre de l’année précédente, y être inscrits ou s’y rattacher.
 
@@ -2226,7 +2166,6 @@ ACTION N° 03 3,1 %
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 67 -->
 
 L’action 3 retrace le budget de la CNCCFP, autorité administrative indépendante chargée de contrôler les comptes de campagne des candidats aux élections et de vérifier que les partis et groupements politiques respectent chaque année leurs obligations comptables.
 
@@ -2261,7 +2200,6 @@ La couverture de ce poste s’effectue uniquement en CP. En effet, la CNCCFP a e
 Ce poste comprend l’ensemble des dépenses liées au fonctionnement de la commission à l’instar de l’entretien, de la maintenance ainsi que de la sécurité des locaux et de leur nettoyage. Les dépenses liées à l’archivage physique et à la gestion électronique des archives. Ce poste inclut également les achats de fournitures courantes ainsi que les dépenses de personnel hors-titre 2 (participation employeur à la restauration des personnels, médecine de prévention…).
 
 <!-- p. 68 -->
-<!-- entete-page: Programme n° 232 68 Vie politique, cultuelle et associative JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 04 1,3 %
 
@@ -2300,7 +2238,6 @@ Les crédits d’intervention d’un montant de 1,3 M€ sont destinés, d’une
 1-     Les diplômes universitaires de formation civile et civique : La qualité de la formation que reçoivent les ministres du culte et les responsables cultuels exerçant sur le sol français est un enjeu majeur pour l’islam de France. Les consultations locales organisées et les instances de dialogue avec les Français de confession musulmane ont permis d’identifier une demande croissante de formation des cadres religieux musulmans. La formation des ministres du culte sera également l’un des trois thèmes abordés dans le cadre des assises territoriales de l’islam de France, organisées dans chaque département, d’ici le 15 septembre prochain. Les imams en France connaissent en effet de grandes disparités de formation, de statut et de compétences. Cette demande rejoint la volonté plus globale du gouvernement de renforcer la formation profane sur le fait religieux et la laïcité, notamment des ministres du culte et des aumôniers. Ainsi, le décret n°2017-756 du 3 mai 2017 a rendu obligatoire l’obtention d’un diplôme universitaire de formation civile et civique (DU) pour les aumôniers rémunérés et nouvellement recrutés à partir du 1er octobre 2017. Le ministère de l’intérieur finance ainsi, depuis 2008, des diplômes universitaires (DU) sur le fait religieux et la laïcité. Jusqu’en 2014, six universités dispensaient ces formations (Institut catholique de Paris, Lyon, Strasbourg, Aix et Bordeaux). D’ici la fin de l’année 2018, le nombre de 22 DU devrait être atteint, permettant d’assurer un maillage territorial conséquent, avec la création de nouveaux DU à Caen, Chambéry, Orléans et Dijon. En 2019, un nouveau DU au plus devrait rejoindre le réseau, pour atteindre un total de 23 DU. Le développement du réseau des DU implique également un maintien du budget lié aux déplacements permettant le suivi et l’évaluation de ces formations financées par le ministère de l’intérieur, ainsi que des réunions bi-annuelles de coordination. En 2019, un montant global de 0,4 M€ en AE et CP est ainsi consacré à la formation profane des ministres du culte.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 JUSTIFICATION AU PREMIER EURO Vie politique, cultuelle et associative Programme n° 232 69 -->
 
 2-     Les recherches en islamologie et sur l’Islam de France, champ universitaire en perte de vitesse en France : En février 2015, le ministre de l’intérieur annonçait la volonté gouvernementale de relancer les études sur l’islam de France et l’islamologie à l’université, dans le cadre d’un pilotage conjoint avec le ministère de l’enseignement supérieur et de la recherche. L’objectif de ces programmes de recherche est de répondre aux besoins de connaissance du ministère de l’intérieur au regard de la diversité des institutions, courants, pratiques et discours relatifs à l’Islam contemporain en France. En 2015 et 2016, ces crédits ont permis de financer deux colloques, un prix de thèse, un cycle de conférence à l’Institut du monde arabe ainsi que douze projets de recherche. En 2017, cette ligne budgétaire a financé à nouveau quatre projets de recherche et un prix de thèse. En 2018, l’enveloppe a permis de financer onze projets de recherche (dont deux d’entre eux, initialement prévus en 2017, n’avaient pas été pourvus à l’époque) et un prix de thèse. En 2019, le montant de ces crédits de recherche sera identique. En 2019, un montant de 0,4 M€ en AE et en CP est prévu sur l’action 04 « Cultes » pour financer ces actions de recherche.
 
@@ -2318,7 +2255,6 @@ ACTION N° 05 0,1 %
 L’action 5 « Vie associative » regroupe les activités liées au respect de la législation relative aux associations et aux établissements d’utilité publique.
 
 <!-- p. 70 -->
-<!-- entete-page: Programme n° 232 70 Vie politique, cultuelle et associative JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p070-t156 pages=70 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2337,7 +2273,6 @@ Les crédits de l’action 05 « Vie associative » sont destinés au répertoir
 Cet outil interministériel a pour objet de permettre aux préfectures, sous-préfectures et directions départementales interministérielles de tenir le greffe des associations dites « loi 1901 » dans le cadre d’un réseau national. Il permet par ailleurs à l’ensemble des services de l’État de consulter les données communicables de ces associations. En outre, depuis le 9 mars 2017, date de modification de l’arrêté relatif à la mise en œuvre du RNA, les collectivités territoriales sont également autorisées à y accéder. Cette mesure sera mise en œuvre concrètement à partir d’une plate-forme d’accès par internet au RNA, en cours de finalisation. Les informations communicables du RNA sont devenues « données de référence » accessibles au grand public, dans le cadre de la mise en œuvre, en 2017, de la loi pour une République numérique du 7 octobre 2016. Depuis 2012, le RNA sert de support à la dématérialisation des déclarations de création, de modification et de dissolution d’associations. En 2014, a été lancé le télé-service « e-modification / e-dissolution » dans tous les départements. Par cette démarche internet, les usagers effectuent les déclarations obligatoires auprès du greffe des associations : modification du titre, de l’objet, du siège social, des statuts, de la liste des personnes chargées de l’administration de l’association, l’actualisation de la situation patrimoniale... En août 2018, plus d’un million six cent mille associations étaient recensées dans le RNA. Les travaux sont réguliers et ont permis  la mise en place en 2018 de nouvelles fonctionnalités et de nouveaux services. S’agissant de la programmation pour l’année 2019, le budget du RNA est évalué à 160 000 €. La priorité a été portée à la réécriture technique du système d’information et le maintien en condition opérationnelle. L’application, datant de 2010, est obsolète : il est donc prévu de réaliser des modifications techniques à périmètre fonctionnel équivalent. Cette opération est estimée aujourd’hui à 90 K€. L’application actuelle sera maintenue jusqu’à la finalisation des travaux de réécriture.
 
 <!-- p. 71 -->
-<!-- entete-page: PROGRAMME 216 -->
 
 # Conduite et pilotage des politiques de l'intérieur
 
@@ -2356,7 +2291,6 @@ Cet outil interministériel a pour objet de permettre aux préfectures, sous-pr�
 <!-- /sommaire -->
 
 <!-- p. 72 -->
-<!-- entete-page: Programme n° 216 72 Conduite et pilotage des politiques de l'intérieur PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2385,7 +2319,6 @@ Enfin, à la suite d’un rapport de l’inspection générale de l’administra
 Dans la continuité du plan national de prévention de la radicalisation du 23 février 2018 et de la circulaire de gestion du FIPD pour 2018, le cadre de la gestion budgétaire du FIPD sera revu en 2019 dans le sens d’une plus grande déconcentration. Le rôle du préfet sera ainsi réaffirmé.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur PROJET ANNUEL DE PERFORMANCES Programme n° 216 73 -->
 
 La prévention de la radicalisation continuera d’être mis en œuvre à travers ses 5 axes : prémunir les esprits contre la radicalisation, compléter le maillage détection/prévention, comprendre et anticiper l’évolution de la radicalisation, professionnaliser les acteurs locaux et évaluer les pratiques et adapter le désengagement. L’action conduite par les préfectures au sein des cellules de suivi pour la prévention de la radicalisation et l’accompagnement des familles continuera d’être le ressort essentiel de la mise en application du plan, tandis que le secrétariat général du comité interministériel de prévention de la délinquance et de la radicalisation (SG CIPDR) amplifiera la politique de lutte contre le discours radical notamment sur internet.
 
@@ -2408,7 +2341,6 @@ Un effort particulier sera consacré en 2019 au soutien du plan de transformatio
 La direction du numérique sera préfigurée dès 2019 et favorisera le développement de projets communs, l'efficience de la fonction SIC et la mutualisation des compétences. Cette nouvelle  gouvernance s’incarnera notamment au travers d’un laboratoire d’innovation, apte à insuffler une dynamique de partenariats pour le développement de nouveaux services. L’intelligence artificielle et le traitement de données de masse, déjà expérimentés dans différents domaines (fraude aux titres, contrôle frontière, analyse vidéo, analyse de certaines délinquances, sécurité routière…) y seront notamment développés, au service des missions opérationnelles du ministère.
 
 <!-- p. 74 -->
-<!-- entete-page: Programme n° 216 74 Conduite et pilotage des politiques de l'intérieur PROJET ANNUEL DE PERFORMANCES PLF 2019 -->
 
 ### La gestion des ressources humaines
 
@@ -2442,7 +2374,6 @@ Le ministère poursuit ses efforts de rationalisation et de regroupement de ses 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 75 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2484,7 +2415,6 @@ Cet indicateur permet de mesurer le coût moyen d’un litige en contentieux des
 La très grande majorité des véhicules du ministère de l’intérieur n’est aujourd’hui pas assurée auprès d’un assureur privé. En effet, le ministère bénéficie d’une dérogation à l’obligation d’assurance prévue par le code des assurances. Ce nouvel indicateur inclut donc l’ensemble des coûts associés à cette fonction assurantielle : coûts assumés par le programme 216 s’agissant de l’indemnisation des tiers mais aussi par le programme 176 pour une partie du coût de gestion des dossiers (instruction des dossiers à faible enjeu financier par les SGAMI). Cet indicateur permet également une comparaison facilitée avec d’éventuelles solutions d’externalisation auprès d’assureurs privés. Sources des données : CHORUS + Données relatives aux ETPT transmises par les services RH du MI + Données performance DLPAJ Mode de calcul : (dépenses BOP216 action 06 relatives aux accidents (contentieux+amiable) + coût moyen des ETPT affectés au traitement des dossiers d’accidents – recettes des programmes 176 et 152 liées à la fonction d’auto-assureur) / nombre de véhicules du parc MI.
 
 <!-- p. 76 -->
-<!-- entete-page: Programme n° 216 76 Conduite et pilotage des politiques de l'intérieur OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 ##### 1.1.4 Coût des refus de concours de la force publique
 
@@ -2513,7 +2443,6 @@ Précisions méthodologiques
 Source des données : Données performance DLPAJ Mode de calcul : (nombre de décisions gagnées/nombre de décisions notifiées) *100
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 77 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2560,7 +2489,6 @@ Mode de calcul : somme des gestionnaires (tous statuts confondus) de chaque dire
 Source des données : MI / DRH / SDASAP / BCVTPH.
 
 <!-- p. 78 -->
-<!-- entete-page: Programme n° 216 78 Conduite et pilotage des politiques de l'intérieur OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Mode de calcul : ensemble des bénéficiaires de l’obligation d’emploi de 6 % rémunérés au 1er janvier de l’année écoulée, complété des unités déductibles liées aux dépenses faites dans l’année écoulée par le ministère, en faveur du recrutement, de l’insertion professionnelle et du maintien dans l’emploi des personnes en situation de handicap, et auprès des établissements du secteur adapté employant des travailleurs en situation de handicap (ESAT…) / effectif physique total du ministère rémunéré au 1 er janvier de l’année écoulée. Le mode de calcul est fixé par la loi n° 2005-102 du 11 février 2005 et le décret n° 2006-501 du 3 mai 2006 relatif au fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP) ; il inclut trois périmètres du ministère (secrétariat général, police nationale et personnels civils de la gendarmerie nationale).
 
@@ -2587,7 +2515,6 @@ L’objectif du ministère de l’intérieur est de poursuivre le recrutement de
 Depuis six ans, le taux d’emploi des 6 % est atteint. Toutefois, il connaît une tendance à la baisse qui s’explique principalement par le départ à la retraite de nombreux agents bénéficiaires de l’obligation d’emploi, mais surtout par l’augmentation des effectifs de policiers, dont les conditions d’accès particulières (liée à l’aptitude physique) rendent difficile, voire impossible, le recrutement d’un policier en situation de handicap. Pour ces mêmes raisons, le ministère prévoit en 2019 un taux d’emploi de 6,00 %. Le ministère de l’intérieur compte désormais 10 507 agents relevant du dispositif de la loi « handicap » du 11 février 2005. Dans le cadre de sa politique de recrutement des travailleurs en situation de handicap, 81 agents reconnus travailleurs handicapés ont été recrutés en 2017, dépassant ainsi l’objectif de 58 agents fixé dans le cadre de la convention triennale passée avec le FIPHFP pour 2017-2019.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 79 -->
 
 Parallèlement à son plan de recrutement, le ministère poursuit ses actions visant à insérer et maintenir dans l’emploi les agents en situation de handicap (financement d’aides à la vie quotidienne, d’aménagements de poste de travail, d’accompagnement des travailleurs handicapés,…). De plus, le ministère s’est orienté vers des actions plus qualitatives visant à favoriser l’insertion professionnelle de ses agents en situation de handicap, comme l’élaboration d’un livret de parcours professionnel, qui sera généralisé au second semestre 2018. Il convient de souligner que le comité interministériel du handicap (CIH) du 20 septembre 2017, présidé par le Premier Ministre et réunissant l’ensemble des membres du gouvernement concernés par cette politique, a inscrit comme engagement du quinquennat de doter tous les agents du ministère de l’intérieur en situation de handicap de ce livret de parcours professionnel. Ces actions plus qualitatives sont inscrites dans la convention que le ministère a renouvelé avec le FIPHFP pour 2017-2019.
 
@@ -2636,7 +2563,6 @@ La cible PAP 2018 et les prévisions des années suivantes (2019 et 2020) rester
 La prévision 2018 est en augmentation par rapport à celle du PAP 2018 du fait d’une fiabilisation des données (meilleure prise en compte de l’ensemble du périmètre police).
 
 <!-- p. 80 -->
-<!-- entete-page: Programme n° 216 80 Conduite et pilotage des politiques de l'intérieur OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 La prévision pour 2019 est en amélioration par rapport à la dernière estimation 2018 du fait d’économies attendues dans le périmètre police et de la Gendarmerie nationale.
 
@@ -2703,7 +2629,6 @@ Mode de calcul :  ratio (en €/ m²) : somme des montants des travaux imputés 
 À compter de 2016, les surfaces dévolues aux services centraux des programmes de la direction générale des étrangers en France (P104 et 303) et de la délégation à la sécurité et à la circulation routières (P207), non prises en compte antérieurement,  sont intégrées dans les données du programme 216 à la suite de leur emménagement dans l’immeuble Garance financé par le programme 216.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 OBJECTIFS ET INDICATEURS DE PERFORMANCE Conduite et pilotage des politiques de l'intérieur Programme n° 216 81 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2746,7 +2671,6 @@ Mode de calcul : dans le cadre de la mise en place de la direction des achats de
 Sur le plan terminologique, il est désormais question « d’économies achats » ou de « pertes achats », ces termes remplaçant ceux de « gains achats » et « gains achats négatifs » précédemment employés. Les économies achats réalisées sur les achats récurrents de fournitures et services (exemples : fournitures de bureau, nettoyage, affranchissement, maintenance des ascenseurs…) continuent à être calculées en base annuelle en prenant en compte les périodes de reconduction éventuelles des marchés, comme c’est le cas dans la plupart des directions achats des grands groupes (en divisant l’économie « achats » sur la durée totale du marché par le nombre d’années).
 
 <!-- p. 82 -->
-<!-- entete-page: Programme n° 216 82 Conduite et pilotage des politiques de l'intérieur OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2019 -->
 
 Cependant, l’économie « achats » calculée en base annuelle est répartie prorata temporis sur deux années civiles à compter de la date de notification du marché et non plus uniquement sur l’année de la notification. Si le prorata temporis permet de rapprocher davantage le calcul des économies achats des économies budgétaires, ces deux notions restent bien distinctes. Le chantier conduit par la direction des achats de l’État, initié en 2016 avec la mise en place d’un contrôle de gestion des achats est en cours.
 
@@ -2765,7 +2689,6 @@ Pour le quadriennal 2019-2022, la DAE instruit une nouvelle approche pour la dé
 Enfin, dans le cadre des chantiers de transformation engagés par le gouvernement, le ministère de l’intérieur va préfigurer en 2019 la création d’un service ministériel des achats (SMA) destiné à regrouper dans un service unique les acheteurs du ministère afin d’accroître l’efficience de la politique achat minstérielle (mutualisation, professionnalisation), sécuriser les processus, et améliorer la qualité de service.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 83 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2804,7 +2727,6 @@ Enfin, dans le cadre des chantiers de transformation engagés par le gouvernemen
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: Programme n° 216 84 Conduite et pilotage des politiques de l'intérieur PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2841,7 +2763,6 @@ Enfin, dans le cadre des chantiers de transformation engagés par le gouvernemen
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Conduite et pilotage des politiques de l'intérieur Programme n° 216 85 -->
 
 <!-- tableau id=p085-t237 pages=85 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2866,7 +2787,6 @@ Enfin, dans le cadre des chantiers de transformation engagés par le gouvernemen
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: Programme n° 216 86 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2907,7 +2827,6 @@ La maquette budgétaire de programme 216 ne connaît aucune évolution au PLF 20
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 87 -->
 
 ### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -2943,7 +2862,6 @@ Le détail des 136 ETPT transférés est le suivant :
 La correction technique de +1 ETPT correspond à la prise en comptedans le calcul de l’impact du schéma d’emplois 2019 sur 2019, de l’arrondi à une décimale des mois moyens d’entrée/sorties.
 
 <!-- p. 88 -->
-<!-- entete-page: Programme n° 216 88 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p088-t149 pages=88 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -2991,7 +2909,6 @@ La ligne « Autres » correspond aux personnels des cultes.
 La ligne « Opérateurs » regroupe 18 agents portés par le programme 216 en poste à l’office français de protection des réfugiés et apatrides (OFPRA), service rattaché au programme 303 « Immigration et asile ».
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 89 -->
 
 <!-- tableau id=p089-t136 pages=89 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -3064,7 +2981,6 @@ La subvention versée au titre du fonds spécial des pensions des ouvriers des �
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: Programme n° 216 90 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 La ligne « Autres » de la rubrique « Débasage des dépenses au profil atypique » (9,49 M€) résulte de :
 
@@ -3102,7 +3018,6 @@ La ligne « Autres » de la rubrique « Autres variations des dépenses de perso
 Les coûts sont calculés sur la base des entrées et sorties constatées sur l’année 2017. Le coût d’entrée prévisionnel des ouvriers d’État est en moyenne supérieur au coût de sortie, ce qui s’explique par le caractère atypique de cette catégorie d’emploi.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 91 -->
 
 <!-- tableau id=p091-t136 pages=91 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -3139,7 +3054,6 @@ L’action sociale et l’accompagnement du personnel s’adressent à tous les 
 Les politiques d’action sociale du ministère de l’intérieur sont mises en œuvre, soit directement, soit par l’intermédiaire d’organismes partenaires, en matière de restauration, d’aides aux séjours, de secours, de logement, de petite enfance et d’insertion des personnes handicapées. Les services d’action sociale mettent en place les dispositifs d’accompagnement du personnel dont la priorité est l’amélioration des conditions de vie et de santé au travail des agents, dans un contexte de modernisation du ministère de l’intérieur. Ces dispositifs incluent également les réseaux des professionnels de soutien (médecine de prévention, service social, inspection santé et sécurité au travail). Concernant le programme 216, les crédits relevant du titre 3 sont consacrés à la restauration collective, aux séjours et actions locales au profit des agents et de leurs familles, au fonctionnement des réseaux des professionnels de soutien, à l’insertion des personnes handicapées et aux actions d’information et de prévention. Des subventions sont également accordées aux opérateurs sociaux à hauteur de 11,3 M€ (associations et fondations) œuvrant pour le compte du ministère dans différents domaines de l’action sociale. Le décompte des effectifs concernés reste peu significatif dans la mesure où il intègre des effectifs qui sont rémunérés sur les programmes du ministère, des agents retraités, voire des enfants d’agents. Par ailleurs, pour certains types de dépenses, la notion d’effectif reste difficile à estimer. Ainsi, les actions d’information et de prévention, l’action des réseaux de santé et sécurité au travail bénéficient à tous les personnels du ministère quel que soit leur programme de rattachement.
 
 <!-- p. 92 -->
-<!-- entete-page: Programme n° 216 92 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les crédits relevant de la rubrique « Famille, vacances » reprennent les actions locales menées à l’initiative des commissions locales d’action sociale. Les effectifs indiqués correspondent au nombre de bénéficiaires, qu’il s’agisse d’agents en activité, de leurs enfants ou de retraités. Les crédits identifiés dans la rubrique « Prévention / secours » concernent les frais de fonctionnement des réseaux des professionnels de soutien. La rubrique « Autres » reprend les crédits consacrés à l’insertion des personnes handicapées et aux actions d’information et de prévention, qui concernent l’ensemble des agents du ministère et parfois les retraités. Enfin, les crédits de titre 5 sont essentiellement destinés à la mise aux normes d’hygiène et de sécurité de l’immobilier social (centres de vacances et restaurants administratifs).
 
@@ -3188,7 +3102,6 @@ Elle disposera d’un système d’information qui remplira 3 objectifs :
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 93 -->
 
 ### RÉSEAU RADIO DU FUTUR
 
@@ -3237,7 +3150,6 @@ Le projet aura également un gain opérationnel conséquent :
 - Le maintien des réseaux actuels dans les années à venir représente un risque opérationnel, notamment au niveau de la plaque parisienne, du fait de l’obsolescence prévisible de ces systèmes.
 
 <!-- p. 94 -->
-<!-- entete-page: Programme n° 216 94 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les gains non économiques portent essentiellement sur :
 
@@ -3294,7 +3206,6 @@ Deux gains qualitatifs sont attendus en matière d’éco-responsabilité :
 - une diminution de 10 % de la consommation électrique par l’installation des câblages courant fort et faible en hauteur.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 95 -->
 
 ### MARCHÉS DE PARTENARIAT
 
@@ -3334,7 +3245,6 @@ Le ministère de la défense a signé, en 2008, une autorisation d’occupation 
 La direction générale de la sécurité intérieure est installée dans un immeuble situé sur la commune de Levallois-Perret, dans les Hauts-de-Seine. Cet immeuble a fait l’objet d’une procédure de location avec option d’achat (LOA) engagée en 2006. Cette option d’achat a été levée le 30 décembre 2016 par le recours à un crédit-bail immobilier dont l’échéancier est détaillé dans le tableau suivant :
 
 <!-- p. 96 -->
-<!-- entete-page: Programme n° 216 96 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p096-t126 pages=96 lignes="Autorisations d’engagement|Crédits de paiement" -->
 - **Unité** : (en millions d’euros)
@@ -3362,7 +3272,6 @@ La direction générale de la sécurité intérieure est installée dans un imme
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 97 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3424,7 +3333,6 @@ Les CP 2019, 2020 et 2021 qui permettront de couvrir ces opérations sont détai
 - siège de la DGGN à Issy-les-Moulineaux : 3,2 M€ en 2019, 3,4 M€ en 2020 et 3,5 M€ en 2021 ;
 
 <!-- p. 98 -->
-<!-- entete-page: Programme n° 216 98 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3496,7 +3404,6 @@ Elle porte 4 869 ETPT ainsi répartis :
 - 7 ouvriers d’État ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 99 -->
 
 - 30 personnels relevant de la catégorie des hauts fonctionnaires, corps de conception et de direction, corps de commandement de la police nationale ;
 
@@ -3547,7 +3454,6 @@ Les crédits inscrits à l’action 3 « Système d’information et de communic
 L’évolution entre 2018 et 2019 résulte du financement de nouveaux projets. Ils contribuent à assurer la maintenance des datacenters. Ils participeront également à la conception d’outils numériques tels qu’un système d’information des armes et un dispositif d’aide à l’évaluation de la minorité. En outre, ces crédits supplémentaires auront pour objet de sécuriser et améliorer les conditions de travail des agents.
 
 <!-- p. 100 -->
-<!-- entete-page: Programme n° 216 100 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p100-t156 pages=100 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3602,7 +3508,6 @@ Les dépenses consacrées aux plates-formes d’exploitation centralisées ont u
 - le renouvellement et la mise à niveau des matériels et des serveurs exigés par l’augmentation et l’évolution des applications exploitées par la direction des systèmes d’information et de communication (DSIC). La maintenance matérielle et logicielle est également nécessaire pour assurer une qualité de service satisfaisante et le bon fonctionnement des systèmes (exemple du système d’immatriculation des véhicules) ;
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 101 -->
 
 - des investissements pour mettre en place et développer la mutualisation des plates-formes et des coûts d’exploitation liés ainsi que pour augmenter les capacités de stockage nécessaires ;
 
@@ -3640,7 +3545,6 @@ ACTION N° 04 4,4 %
 L’action 4 « Action sociale et formation » recouvre les activités de formation des hauts fonctionnaires et des personnels administratifs et techniques hors statuts police et militaire, et contribue à la politique d’action sociale du ministère. La politique de formation s’inscrit dans une gestion qualitative des ressources humaines. Elle repose sur une approche individuelle et collective des compétences des agents dans leur filière professionnelle (administrative, technique, des systèmes d’information ou sociale) et leurs différentes structures d’emploi. Cette politique vient en appui des évolutions des métiers et fonctions ainsi que des changements organisationnels et fonctionnels conduits au sein du ministère de l’intérieur. L’ensemble des dispositifs d’action sociale (restauration collective, logement, petite enfance, aide aux séjours, secours et prévention des risques psychosociaux) accompagnent la mise en œuvre des actions de modernisation du ministère, dans un contexte de priorité donnée aux questions de santé et de sécurité au travail.
 
 <!-- p. 102 -->
-<!-- entete-page: Programme n° 216 102 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p102-t156 pages=102 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3676,7 +3580,6 @@ En 2019, la priorité en matière de formation et de recrutement reste le « pla
 - poursuivre la formation des personnels techniques (immobilier et logistique) et des ingénieurs SIC. Le ministère de l’intérieur organise, au profit d’autres ministères partenaires, les concours et la formation initiale de ces agents ;
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 103 -->
 
 - poursuivre le développement de l’offre d’e-formation et l’appropriation des savoirs et moyens techniques nécessaires pour y parvenir, ce qui implique une part importante d’investissement (mise à jour de la plateforme, nouveaux applicatifs).
 
@@ -3711,7 +3614,6 @@ Les crédits relatifs à l’insertion des personnes handicapées sont légèrem
 S’agissant du partenariat social, le montant des dépenses consacrées aux opérateurs œuvrant dans le domaine de l’action sociale pour le compte du ministère poursuit sa baisse en raison de la réduction du nombre de personnels de police mis à la disposition de certains d’entre eux, depuis l’été 2016, et par voie de conséquence, de la diminution du niveau de leur subvention de fonctionnement annuelle.
 
 <!-- p. 104 -->
-<!-- entete-page: Programme n° 216 104 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 Les dépenses du secteur « missions transversales », qui concernent notamment les campagnes de prévention et d’information à destination des agents, sont stabilisées, la communication et la prévention en matière de santé et sécurité au travail étant un axe stratégique soutenant toutes les politiques développées par la sous-direction de l’action sociale et de l’accompagnement du personnel.
 
@@ -3759,7 +3661,6 @@ Les crédits d’investissement (titre 5) de l’action 5 « Affaires immobiliè
 - immobilier social : 0,3 M€ en AE et en CP ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 105 -->
 
 - immobilier de l’administration centrale : 20 M€ en AE et 48,3 M€ en CP. Les dépenses d’investissement comprennent en CP le remboursement du capital de l’AOT de la DGGN à Issy-les-Moulineaux et du crédit-bail immobilier du site de Garance ainsi que celui du site de Levallois (27,4 M€ en CP). Elles intègrent également les travaux prévus pour l’aménagement du 3 e ite de la DGSI à Neuilly sur Seine (20 M€ en AE/CP) et les études nécessaires à la réalisation du site unique de la DGSI (1 M€ en CP).
 
@@ -3803,7 +3704,6 @@ L’action 6 « Affaires juridiques et contentieuses » est dotée d’un budget
 Ces crédits recouvrent les dépenses de contentieux relevant directement de la compétence du ministre de l’intérieur, résultant d’une condamnation juridictionnelle, d’un règlement négocié à l’amiable, de frais d’expertise ou de frais d’honoraires d’avocat. La dépense contentieuse concerne essentiellement les cas de mise en cause de la responsabilité de l’État, notamment en matière de refus de concours de la force publique.
 
 <!-- p. 106 -->
-<!-- entete-page: Programme n° 216 106 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 <!-- tableau id=p106-t117 pages=106 -->
 | Domaines d’intervention de la dépense | Prévisions 2019 (AE=CP) |
@@ -3831,7 +3731,6 @@ Le plan d’actions porte plus particulièrement sur trois types de dépenses co
 Ce poste de dépenses a connu une forte progression depuis 2015 en raison de l’accroissement du nombre d’affaires nécessitant l’octroi de la protection fonctionnelle (notamment affaires de terrorisme) et du nombre de dossiers donnant lieu à indemnisation de dommages corporels à la suite d’agressions.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 107 -->
 
 La DLPAJ, en lien avec les SGAMI, a mis en œuvre une série d’actions visant à limiter la dépense. Une expérimentation a ainsi été menée dans les zones de défense Sud-ouest et Sud-est tendant à supprimer le recours systématique aux avocats dans le cas d’outrages simples. Des analyses plus ciblées et qualitatives seront menées afin de comprendre les différences constatées entre les SGAMI. Par ailleurs, ceux-ci sont régulièrement alertés sur les bonnes pratiques en matière notamment de règlement des honoraires d’avocats (établissement d’une convention d’honoraires désormais obligatoire pour permettre un véritable plafonnement des frais d’honoraires). Un examen plus approfondi est mis en place concernant les demandes de remboursement du Fonds de garantie des victimes de terrorisme et autres infractions et les refus d’attribuer la protection fonctionnelle pour les fonctionnaires mis en cause dans les hypothèses de faute personnelle dépourvues de tout lien avec le service. Enfin, des travaux sont en cours afin de développer un nouveau module de l’application « Suivi informatisé des affaires juridiques » (SIAJ) pour les dossiers de protection fonctionnelle. Ce module permettra une harmonisation des pratiques entre les SGAMI.
 
@@ -3876,7 +3775,6 @@ L’action 9 « Sécurité et éducation routières », qui regroupe les effecti
 - 1 371 inspecteurs et délégués du permis de conduire.
 
 <!-- p. 108 -->
-<!-- entete-page: Programme n° 216 108 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO PLF 2019 -->
 
 ACTION N° 10 7,6 %
 
@@ -3916,14 +3814,12 @@ La ventilation des crédits d’intervention pour un montant de 70,2 M€ en AE/
 - prévention des violences faites aux femmes, des violences intrafamiliales et de l’aide aux victimes : 7,9 M€ en AE/CP. Dans cette enveloppe, le développement des postes d’intervenants sociaux en commissariat et gendarmerie constitue une priorité. Les actions de prévention des violences intrafamiliales et faite aux femmes comprennent principalement des actions d’accompagnement et d’accueil des femmes victimes, des actions de prise en charge des enfants témoins de la violence conjugale, des actions de prise en charge des auteurs de violence, des actions de sensibilisation et de formation des professionnels, et des postes de référents femmes victimes de violence ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur JUSTIFICATION AU PREMIER EURO Programme n° 216 109 -->
 
 - actions pour améliorer la tranquillité publique / soutien et ingénierie de projets / autres actions de préventions de la délinquance : 17,8 M€ en AE/CP. Les actions pour améliorer la tranquillité publique sont en majorité des installations de dispositifs de vidéoprotection. Les actions de médiation sociales et notamment les actions destinées à l’amélioration du dialogue entre les forces de sécurité de l’Etat et la population sont l’autre volet de la politique d’amélioration de la tranquillité publique. Elles comprennent la prévention situationnelle (études et diagnostics de sécurité), les aménagements de sécurité (travaux de sécurisation limitant les faits générateurs d’insécurité tels que les incendies, les dégradations, les rodéos, les regroupements gênants, les agressions), le soutien et ingénierie de projets et le financement des postes de coordonnateurs de conseil intercommunale ou local de prévention de la délinquance (CISPD/CLSPD) ;
 
 - le financement des actions menées dans le cadre du plan national de prévention de la radicalisation du 23 février 2018, à hauteur de 13,8 M€, en intégrant un transfert de 1,3 M€ vers ministère de la Justice au titre des centres de réinsertion destinés aux personnes sous main de justice. Les actions de sécurisation des sites sensibles au risque terroriste, essentiellement lieux de cultes et établissements scolaires seront financés à hauteur de 18,2 M€, soit au total 32 M€ en AE/CP pour la prévention de la radicalisation.
 
 <!-- p. 110 -->
-<!-- entete-page: Programme n° 216 110 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS PLF 2019 -->
 
 <!-- tableau id=p110-t127 pages=110 -->
 - **Titre** : OPÉRATEURS
@@ -3958,7 +3854,6 @@ La ventilation des crédits d’intervention pour un montant de 70,2 M€ en AE/
 (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 111 -->
 
 <!-- tableau id=p111-t152 pages=111 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -3981,7 +3876,6 @@ Rappel du schéma d’emplois 2019 en ETP 0
 La mesure de périmètre de -93 ETPT correspond à la la dissolution du groupement d'intérêt public (GIP) « Réinsertion et Citoyenneté ».
 
 <!-- p. 112 -->
-<!-- entete-page: Programme n° 216 112 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS PLF 2019 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4012,7 +3906,6 @@ Les trois missions du CNAPS sont les suivantes (cf. article L. 632-1 du code de 
 - une mission disciplinaire : il exerce des missions de contrôle. À ce titre, ses agents accèdent notamment aux locaux à usage professionnel de l’employeur, du donneur d’ordres ou de l’organisme de formation, à l’exclusion des locaux affectés au domicile privé, ainsi qu’à tout site d’intervention des agents visés aux titres Ier et II du livre VI du code de la sécurité intérieure, en présence de l’occupant des lieux ou de son représentant. La mission disciplinaire vise à s’assurer du respect des prescriptions prévues par le livre VI du CSI, incluant le code de déontologie des personnes physiques ou morales exerçant des activités privées de sécurité (articles R.631-1 à R.631-32 du code de la sécurité intérieure).Les manquements aux lois et règlements ou aux obligations déontologiques donnent lieu à des sanctions disciplinaires.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS Programme n° 216 113 -->
 
 - une mission d’assistance et de conseil à la profession. Cette mission prévue par l’article L. 632-1 du code de la sécurité intérieure s’entend comme une mission de pédagogie et d’information sur les lois et règlements en vigueur. Elle exclut toute forme de conseil pouvant être assimilée à une entremise commerciale ou pouvant constituer un avantage indu pour la personne qui bénéficie du conseil.
 
@@ -4047,7 +3940,6 @@ En application de la circulaire du Premier ministre du 23 juin 2015 relative au 
 Le contrat d’objectifs et de performance a été approuvé par le collège du CNAPS le 23 septembre 2014. Il concerne la période 2015-2017 et fait l’objet d’un examen annuel entre la tutelle et l’opérateur ainsi que devant le collège du CNAPS.
 
 <!-- p. 114 -->
-<!-- entete-page: Programme n° 216 114 Conduite et pilotage des politiques de l'intérieur OPÉRATEURS PLF 2019 -->
 
 Le nouveau contrat d’objectifs et de performance a fait l’objet d’une présentation lors du premier collège de l’année 2018. Il sera signé prochainement par le ministre de l’intérieur.
 

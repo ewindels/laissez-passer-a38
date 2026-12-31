@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLF 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -129,7 +126,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 - aux « Prêts à la filière automobile » (ligne de recette n° 07 et programme n° 863 qui retracent le versement et le remboursement des prêts aux constructeurs automobiles ainsi que des prêts pour le soutien à l’innovation du secteur automobile).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -151,7 +147,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2018 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -169,7 +164,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -190,7 +184,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -208,7 +201,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l'État
 
@@ -225,7 +217,6 @@ La première section ne comporte plus, depuis 2014, que les « Avances aux agent
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts et avances pour le logement des agents de l'État Programme n° 861 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -234,7 +225,6 @@ Odile RENAUD-BASSO Directrice générale du Trésor Responsable du programme n°
 Le programme « Prêts et avances pour le logement des agents de l’État » permet le financement d’avances accordées pour favoriser la prise en location d’un logement à l’étranger par les agents de l’État (action 04).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -259,7 +249,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l'État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -282,7 +271,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts et avances pour le logement des agents de l'État Programme n° 861 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -295,7 +283,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -309,7 +296,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Prêts et avances pour le logement des agents de l'État JUSTIFICATION AU PREMIER EURO Programme n° 861 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -368,7 +354,6 @@ Totaux 250 000
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l'État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -401,7 +386,6 @@ Afin de faciliter et d’accélérer la prise de fonction des agents de l’Éta
 - dossier obtenant plus de 15 points : 80 % du montant de l’avance totale demandée. Les dossiers sont présentés par les administrations gestionnaires des agents en poste à l’étranger et instruits par la direction générale du Trésor. Le comptable assignataire est le contrôleur budgétaire et comptable ministériel des ministères économiques et financiers. Les montants versés aux bénéficiaires varient fortement en fonction de la situation du marché immobilier local et du rythme d’affectation des agents de l’État à l’étranger. Ainsi, en 2016, deux avances de 12 816 € et 21 600 € étaient versées. Compte tenu de la diminution du nombre de dossiers constatée en 2016, qui se confirme sur 2017 (aucun dossier déposé au cours du premier semestre), le montant des crédits prévus pour l’exercice 2018 est abaissé à 250 000 €.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -419,7 +403,6 @@ Afin de faciliter et d’accélérer la prise de fonction des agents de l’Éta
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts pour le développement économique et social Programme n° 862 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -436,7 +419,6 @@ Le programme permet de financer des prêts du Fonds pour le développement écon
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Prêts pour le développement économique et social Programme n° 862 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -477,7 +459,6 @@ Le niveau atteint en 2016 est très inférieur aux réalisations des dernières 
 L’objectif pour 2017 et les années à venir est le relèvement de l’effet de levier pour atteindre une valeur de 5, ce qui permettrait de revenir à la situation existant entre 2012 et 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts pour le développement économique et social Programme n° 862 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
@@ -502,7 +483,6 @@ Mode de calcul : L’indicateur est construit sur la base du rapport entre le no
 Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un contexte où le nombre de prêts consentis trois ans auparavant était limité. En 2015, l’indicateur est redescendu à 50 %, ce qui s’explique par le fait (i) que seulement deux prêts du FDES ont été réalisés en 2012 et (ii) que l’un des prêts, remboursé pour partie, a vu son solde étalé (ce qui constitue un incident de paiement). S’agissant de 2016, la sinistralité des prêts accordés en 2013 est conforme à la dernière prévision réalisée, avec une part des prêts n’ayant rencontré aucun incident de paiement qui s’élève à 67 %. S’agissant de 2017, la prévision initiale et actualisée de 33 % s’explique par des événements de crédit (procédures collectives ou restructurations de dette) sur 4 des 6 prêts consentis en 2014. Les deux prêts les plus importants en montant ont toutefois continué de s’amortir courant 2016. S’agissant de 2018, la prévision est de 75 %, 1 prêt sur les 4 accordés en 2015 ayant connu un incident de paiement à date. Aucun autre incident de paiement n’est anticipé pour les 3 autres prêts. Plus généralement, s’agissant de la construction de l’indicateur relatif à la pérennité des entreprises, il convient d’observer qu’une décision d'attribution d'un prêt pour le développement économique et social implique une analyse du plan de restructuration de l'entreprise et de son plan d'affaires à moyen terme, c’est-à-dire sur une période comprenant le plus souvent les trois exercices suivant le lancement de la restructuration. Le taux de remboursement des prêts pour le développement économique et social accordés en n-3 permet ainsi d’apprécier la pertinence des analyses des comités.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -527,7 +507,6 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -550,7 +529,6 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Prêts pour le développement économique et social Programme n° 862 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -563,7 +541,6 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -577,7 +554,6 @@ Le taux de pérennité de 100 % enregistré en 2013 et 2014 intervient dans un c
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 29 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -613,7 +589,6 @@ Totaux 100 000 000 3 300 000 0 0
 Les prêts du FDES sont soumis au décret n° 60-703 du 15 juillet 1960 portant organisation du compte spécial « Prêts pour le développement économique et social ». Ils peuvent se composer de plusieurs tranches dont le paiement peut être prévu sur plusieurs années. Ce paiement peut être conditionné à la réalisation d’événements en fonction du plan de restructuration envisagé. Le versement de l’intégralité du montant peut être suspendu si l’entreprise a trouvé une solution à ses difficultés (cession d’actifs, nouveaux actionnaires…) ou si elle est entrée en procédure collective. Ainsi, certaines tranches ne sont pas encore tirées par les entreprises alors qu’elles ont été engagées.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -641,6 +616,5 @@ ACTION N° 01 100,0 %
 Ce programme a pour finalité d’autoriser une participation publique ponctuelle au plan de financement d’une entreprise par le moyen d’un prêt pour le développement économique et social, dans le cadre de l’accompagnement de sa restructuration financière et commerciale. Les prêts sont rémunérés. Ils s’intègrent dans un plan de financement comprenant, pour l’essentiel, des capitaux privés. En effet, dans le cadre de négociations avec l’ensemble des partenaires privés de l’entreprise (actionnaires, partenaires bancaires et financiers, clients et fournisseurs) visant à apporter un appui au bénéfice d’entreprises rencontrant des difficultés, le CIRI (Comité interministériel de restructuration industrielle ) et les CODEFI (Comités départementaux d’examen des problèmes de financement des entreprises) peuvent, dans certains cas, octroyer des prêts du FDES. Dans une situation où la confiance des tiers a été altérée, les prêts du FDES peuvent permettre de restaurer une dynamique collective de soutien à l’entreprise, en complétant un tour de table financier après des négociations menées sous l’égide du CIRI et des CODEFI avec l’ensemble des partenaires privés de l’entreprise. Ils nécessitent des efforts concomitants des actionnaires ou des créanciers de l’entreprise. Ils sont donc subsidiaires mais déterminants pour l’obtention d’un accord collectif et ont un fort effet de levier sur les financements privés. Les prêts sont accordés par le Comité interministériel de restructuration industrielle et les comités départementaux d’examen des problèmes de financement des entreprises. Le pilotage de ce programme est effectué par la direction générale du Trésor, qui assure le secrétariat général du CIRI. Lorsqu’un CODEFI souhaite accorder un prêt à une entreprise, il adresse au secrétariat général du CIRI un dossier de mise en place du prêt et ce dernier indique en réponse si l’enveloppe disponible permet le financement du prêt.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 31 -->
 
 Le prêt du FDES est rémunéré à un taux égal ou supérieur à celui du marché. Ce taux ne peut être inférieur au taux de référence publié par la Commission européenne. Il s'agit d'exclure tout effet de substitution par rapport aux financements bancaires et de répondre à une problématique qui n'est pas celle du coût du crédit mais de l'accès au crédit. Les conditions du prêt ne doivent pas exposer l'État à des risques supérieurs à ceux supportés par les autres apporteurs de financements privés. Ce cadre d’intervention a été réaffirmé par la circulaire du 9 janvier 2015 relative aux modalités d’accueil et de traitement des dossiers des entreprises confrontées à des problèmes de financement. En gestion, un budget opérationnel de programme unique correspond à cette action. Afin de gérer au mieux la sortie de la crise économique, l’État souhaite maintenir son outil d’accompagnement de la restructuration financière et commerciale d’entreprises en difficultés. En effet, si le niveau de consommation des crédits n’est pas nécessairement élevé, une capacité d’intervention substantielle reste nécessaire. Le CIRI a en effet eu l’occasion de mettre en place dans l’urgence des prêts du FDES d’un montant unitaire très élevé (jusqu’à près de 50 M€). Une dotation budgétaire de 100 M€ est ainsi prévue pour 2018.

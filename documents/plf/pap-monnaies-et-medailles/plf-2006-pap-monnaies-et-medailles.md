@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBABAN94.doc 30/09/05 10:13 -->
 
 # Projet de loi de finances
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 <!-- tableau id=p005-t150 pages=5 -->
 - **Titre** : Tableau d’équilibre
@@ -138,14 +136,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 # Récapitulations des évaluations des recettes
 
 7
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 ### Évaluation des recettes
 
@@ -203,7 +199,6 @@ Le document a été établi à partir du programme notifié par le Directeur gé
 8
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 ###### II- Prix de cession
 
@@ -256,14 +251,12 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 9
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 11
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 <!-- tableau id=p012-t153 pages=12 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -292,7 +285,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 12
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 ### Récapitulation des crédits par programme et action
 
@@ -319,7 +311,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 <!-- tableau id=p015-t181 pages=15 -->
 - **Titre** : Section des opérations en capital
@@ -340,7 +331,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 ### Présentation des crédits selon la nomenclature comptable
 
@@ -364,7 +354,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Mission : Monnaies et médailles -->
 
 <!-- tableau id=p017-t192 pages=17 -->
 - **Titre** : Section des opérations en capital
@@ -381,14 +370,12 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 # Programme 631 :
 
 # Activités régaliennes
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -425,7 +412,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 #### Présentation des crédits, par action et compte,
 
@@ -464,7 +450,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p022-t134 pages=22 -->
 - **Titre** : Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
@@ -495,7 +480,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p023-t133 pages=23 -->
 - **Titre** : Action n° 03 : Fabrication de flans utilisés pour la frappe de certaines monnaies
@@ -509,7 +493,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p024-t134 pages=24 -->
 - **Titre** : Action n° 04 : Prestations de services liées à l’activité monétaire
@@ -541,7 +524,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p025-t134 pages=25 -->
 - **Titre** : Action n° 05 : Lutte contre la contrefaçon
@@ -566,7 +548,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p026-t134 pages=26 -->
 - **Titre** : Action n° 06 : Fabrication d’instruments de marque et de garantie
@@ -592,7 +573,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p027-t134 pages=27 -->
 - **Titre** : Action n° 07 : Conservation des collections du musée et présentations au public
@@ -618,7 +598,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p028-t134 pages=28 -->
 - **Titre** : Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
@@ -650,7 +629,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 #### Présentation des crédits selon la nomenclature comptable
 
@@ -675,7 +653,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p030-t182 pages=30 -->
 - **Titre** : Section des opérations en capital
@@ -690,7 +667,6 @@ La recette attendue au titre du remboursement des prêts consentis dans le cadre
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -729,7 +705,6 @@ Action n°07 (1,72%)
 Action n°08 (8,75%)
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ### Présentation du programme
 
@@ -794,7 +769,6 @@ Le bénéficiaire de cette action est l’Etat français, via la direction gén�
 Sur la base d’un programme de frappe établi chaque année en fonction de l’évolution de la circulation monétaire métallique, déterminée par la direction générale du Trésor et de la politique économique en concertation avec la Banque de France et l’Institut d’émission des départements d’outre-mer, la direction des Monnaies et médailles assure la production des monnaies courantes françaises.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 Une fois le cycle de fabrication achevé, la « délivrance » des pièces de monnaie constitue l’acte juridique par lequel la direction des Monnaies et médailles transfère à la direction générale du Trésor et de la politique économique la propriété desdites pièces. Cette facturation des pièces « délivrées » est assise sur les prix de cession déterminés en concertation avec la DGTPE pour chaque coupure sur la base des résultats de la comptabilité analytique de l’établissement monétaire.
 
@@ -849,7 +823,6 @@ Dans le cadre de ses relations avec la direction générale du Trésor et de la 
 Cette action est organisée principalement à la demande de la direction générale du Trésor et de la politique économique (DGTPE).
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### Description des bénéficiaires de l’action
 
@@ -908,7 +881,6 @@ La mise en œuvre de cette action concerne à la fois les collections du Musée 
 Les collections conservées au sein du musée de la Monnaie sont constituées, pour l’essentiel, d’un fonds monétaire hérité de la Cour des Monnaies d’Ancien Régime, auquel s’est adjoint progressivement un fonds de médailles issues de campagnes de refrappe effectuées sur les outillages des Monnaies et médailles, déplacées du Louvre au quai de Conti sous le Premier Empire.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### Les archives monétaires de la Monnaie et la bibliothèque
 
@@ -959,7 +931,6 @@ Gage de reconnaissance de cette recherche constante de l’excellence dans la r�
 Dans le cadre de la modernisation de la direction des monnaies et médailles, la fin de l’année 2002 et l’année 2003 ont été consacrées à la mise en œuvre d’une stratégie s’intégrant pleinement dans celle définie pour le ministère de l’Économie, des Finances et de l’Industrie. A ce titre, les deux implantations, à Paris et à Pessac ont été restructurées. S’attachant à développer la polyvalence des agents, la direction a mis en œuvre un plan d’économies budgétaires, redéfini sa stratégie industrielle et commerciale et s’est dotée d’un nouvel organigramme.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 Accompagnant ces évolutions fondamentales, les orientations stratégiques du programme s’articulent principalement autour des deux composantes de l’activité régalienne de la direction :
 
@@ -1017,7 +988,6 @@ nombre de coupures d’euros produites non délivrées (au numérateur), rapport
 Source des données : Monnaie de Paris, outil de gestion de production assistée par ordinateur (G.P.A.O.).
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### Objectif n° 3 (du point de vue du citoyen) : Lutter contre la contrefaçon.
 
@@ -1062,7 +1032,6 @@ Chiffre d’affaires généré par la frappe de monnaies métalliques en euros d
 Source des données : Monnaie de Paris, comptabilité analytique.
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ## Projet annuel de performances :
 
@@ -1103,7 +1072,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ##### Éléments sur les effets de structure
 
@@ -1155,7 +1123,6 @@ Au total, les flux d’entrée sont donc estimés à 6 (5 fonctionnaires techniq
 Un autre effet de structure a un impact sur l’évolution de la masse salariale du programme.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 Ainsi la part du GVT positif liée aux avancements d’échelon des agents présents deux années consécutives, est estimé à 0,83 % pour les fonctionnaires techniques et 0,51% pour les ouvriers. L’évolution de la rémunération des agents contractuels étant essentiellement liée aux primes d’atteinte d’objectif, par nature fluctuantes, le GVT n’est pas une notion aisément applicable à cette population.
 
@@ -1214,7 +1181,6 @@ Les crédits permettent la mise en œuvre de prestations interministérielles à
 - prestations pour la garde de jeunes enfants ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 - allocations à personnes handicapées ;
 
@@ -1263,7 +1229,6 @@ Cette organisation de la comptabilité analytique, liée à la nature industriel
 - l’outil de production de la D.M.M. sert indifféremment au traitement des programmes régaliens et commerciaux, et au sein de chaque programme, au traitement de plusieurs actions. Aussi certains déterminants physiques pourront-ils être repris pour toutes les actions où leur rôle est prépondérant.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### Principales hypothèses transversales d’évolution par natures de charge
 
@@ -1300,7 +1265,6 @@ Les investissements 2006 portent sur des immobilisations utilisables sur plusieu
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### VARIATIONS DE STOCKS
 
@@ -1351,7 +1315,6 @@ Ces montants ont été déterminés par programme puis répartis par action en f
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p044-t110 pages=44 -->
 - **Titre** : Ventilation des effectifs
@@ -1423,7 +1386,6 @@ Cf. § « variations de stocks », en tête du chapitre « programme 631 – Act
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 Charges pour une part variable : les achats directs de production, qui sont estimés à partir des historiques de coûts de productions ; et pour une autre part moins proportionnelle aux produits fabriqués car issue de la répartition des achats des sections indirectes de production (énergie, eau, outillages, entretien…) ou des sections de soutien (informatique, fournitures diverses..).
 
@@ -1490,7 +1452,6 @@ Achats issus des répartitions de la comptabilité analytique : 2 021 500 €.
 Les principaux investissements prévus pour 2006 portent sur du matériel industriel (encartoucheuses, chariots de manutention..), l’aménagement d’ateliers et sur le renouvellement du système informatique (remplacement de l’outil actuel de GPAO).
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ##### Action n° 02 : Frappe des monnaies métalliques pour les autres collectivités d’outre-mer
 
@@ -1550,7 +1511,6 @@ Achats issus des répartitions de la comptabilité analytique : 30 000 €.
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ##### Action n° 04 : Prestations de services liées à l’activité monétaire
 
@@ -1610,7 +1570,6 @@ Charges pour une part variable : les achats directs de production, qui sont esti
 Achats issus des répartitions de la comptabilité analytique 112 000 €.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### Autres services extérieurs
 
@@ -1666,7 +1625,6 @@ L’essentiel des charges est constitué de frais de personnel (3 ETPT).
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 <!-- tableau id=p049-t110 pages=49 -->
 - **Titre** : Ventilation des effectifs
@@ -1716,7 +1674,6 @@ La conservation des collections du musée est l’une des activités patrimonial
 L’essentiel des charges est constitué de frais de personnel (11 ETPT). L’importance de son niveau actuel résulte de l’amplitude des horaires d’ouverture.
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ##### Action n° 08 : Gestion du patrimoine et entretien de l’Hôtel de la monnaie
 
@@ -1778,7 +1735,6 @@ Charges pour une part variable : les achats directs de production, qui sont esti
 Achats issus des répartitions de la comptabilité analytique 105 000 €.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 631 : Activités régaliennes -->
 
 ###### Autres services extérieurs
 
@@ -1838,14 +1794,12 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 # Programme 632 :
 
 # Activités commerciales
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1878,7 +1832,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 #### Présentation des crédits, par action et compte,
 
@@ -1919,7 +1872,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p056-t134 pages=56 -->
 - **Titre** : Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
@@ -1956,7 +1908,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p057-t134 pages=57 -->
 - **Titre** : Action n° 03 : Frappe de jetons
@@ -1992,7 +1943,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p058-t134 pages=58 -->
 - **Titre** : Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
@@ -2029,7 +1979,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p059-t134 pages=59 -->
 - **Titre** : Action n° 05 : Fabrication d’instruments de marque et de garantie
@@ -2058,7 +2007,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 #### Présentation des crédits selon la nomenclature comptable
 
@@ -2084,7 +2032,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p061-t182 pages=61 -->
 - **Titre** : Section des opérations en capital
@@ -2100,7 +2047,6 @@ Les principaux investissements prévus pour 2006 portent sur le bâtiment et leu
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2130,7 +2076,6 @@ Action n°04 (32,32%)
 Action n°05 (0,43%)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ### Présentation du programme
 
@@ -2193,7 +2138,6 @@ Les bénéficiaires de cette action sont les Etats étrangers qui s’adressent 
 Depuis la fin de la période de production intensive correspondant à la fabrication de l’euro, les capacités de l’usine de Pessac ont été adaptées pour répondre à une demande de production annuelle d’1,2 milliard de pièces.
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Action n° 02 : Frappe de monnaies de collection, françaises et étrangères
 
@@ -2252,7 +2196,6 @@ La caractéristique des jetons Monnaie de Paris, outre leur revers commun, le po
 La variété des graphismes, la face commune, un prix modique et "l'obligation" de se rendre sur les sites pour se les procurer, en font un objet de collection idéal et à la portée de tous les budgets.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Action n° 04 : Fabrication de médailles, décorations, bronzes d’art, bijoux et autres objets
 
@@ -2331,7 +2274,6 @@ Les bénéficiaires de cette action sont les États et leurs administrations rec
 Les modifications réglementaires intervenues depuis 2001 (relèvement du seuil de poinçonnage des bijoux en métaux précieux et délégation aux opérateurs) et la transposition des directives européennes dans le cadre des appareils à pression pèsent sur une activité répondant dorénavant à des critères concurrentiels.
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Objectifs et indicateurs
 
@@ -2373,7 +2315,6 @@ Aussi, a-t-elle développé depuis plusieurs années la qualité de ses producti
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ###### Précisions méthodologiques :
 
@@ -2415,7 +2356,6 @@ La direction des Monnaies et médailles est tout particulièrement attachée à 
 Cet objectif fondamental est mesuré par le biais de deux indicateurs qui permettent d’apprécier, en amont de la commercialisation la qualité de la prise en compte des demandes des clients via les délais de fabrication dont le respect constitue un élément primordial d’appréciation de la qualité du service rendu et, en aval par le nombre de retours en quantités et en montant qui permet d’apprécier la qualité de la production et son adaptation au besoin de la clientèle, ainsi que son évolution.
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p068-t097 pages=68 -->
 - **Titre** : Indicateur n° 1 : Taux de respect des délais de livraisons
@@ -2475,7 +2415,6 @@ Garante de l’utilisation des deniers publics et soucieuse d’optimiser la ges
 Cette optimisation des coûts est appréciée par l’évolution du chiffre d’affaire dégagé par l’activité commerciale de la direction, dans le domaine de la vente des monnaies de collection françaises et étrangères, rapportée aux effectifs mis en œuvre pour en assurer la production.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p069-t097 pages=69 -->
 - **Titre** : Indicateur n° 1 : Chiffre d’affaires/effectif
@@ -2492,7 +2431,6 @@ Chiffre d’affaires généré par la vente des monnaies de collection français
 Source des données : Monnaie de Paris, comptabilité analytique.
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ## Projet annuel de performances :
 
@@ -2534,7 +2472,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 Il faut rappeler qu’en raison du caractère industriel et commercial de la Monnaie, la plupart des agents effectuent leurs missions alternativement dans les 2 programmes ; de ce fait les répartitions d’effectifs ci-dessus reflètent aussi bien des variations dues à des entrées/sorties dans la mission qu’à des mouvements prévisionnels entre les programmes de la mission en fonction du plan de charge de production.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 Les personnels du programme sont gérés en fonction de leurs différents statuts :
 
@@ -2582,7 +2519,6 @@ Au total, les flux d’entrée sont donc estimés à 1 (agent contractuel).
 Un autre effet de structure a un impact sur l’évolution de la masse salariale du programme. Ainsi la part du GVT positif liée aux avancements d’échelon des agents présents deux années consécutives, est estimé à 0,83 % pour les fonctionnaires techniques et 0,51% pour les ouvriers. L’évolution de la rémunération des agents contractuels étant essentiellement liée aux primes d’atteinte d’objectif, par nature fluctuantes, le GVT n’est pas une notion aisément applicable à cette population.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Éléments salariaux
 
@@ -2640,7 +2576,6 @@ Les crédits permettent la mise en œuvre de prestations interministérielles à
 - allocations aux enfants handicapés (1 700 € pour le programme, 1 allocataire).
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Coûts synthétiques transversaux
 
@@ -2685,7 +2620,6 @@ Cette organisation de la comptabilité analytique, liée à la nature industriel
 - l’outil de production de la D.M.M. sert indifféremment au traitement des programmes régaliens et commerciaux, et au sein de chaque programme, au traitement de plusieurs actions. Aussi certains déterminants physiques pourront-ils être repris pour toutes les actions où leur rôle est prépondérant.
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ###### ANALYSE DES BUDGETS 2006 DES « ACTIONS » DE LA D.M.M.
 
@@ -2724,7 +2658,6 @@ Les investissements 2006 portent sur des immobilisations utilisables sur plusieu
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ###### VARIATIONS DE STOCKS
 
@@ -2775,7 +2708,6 @@ Ces montants ont été déterminés par programme puis répartis par action en f
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p076-t105 pages=76 -->
 - **Titre** : Ventilation des effectifs
@@ -2836,7 +2768,6 @@ Achats issus des répartitions de la comptabilité analytique : 420 000 €
 Cf. § « variations de stocks », en tête du chapitre « programme 632 – Activités commerciales ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ###### Services Extérieurs
 
@@ -2901,7 +2832,6 @@ Cf. § « Investissements », en tête du chapitre « programme 632 – Activit�
 Les principaux investissements prévus pour 2006 portent sur du matériel industriel (encartoucheuses, chariots de manutention..), l’aménagement d’ateliers et sur le renouvellement du système informatique (remplacement de l’outil actuel de GPAO).
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ###### Dotation et Reprise sur provisions
 
@@ -2965,7 +2895,6 @@ La baisse des quantités produites permet de maintenir la valeur des acquisition
 Un ratio du coût d’approvisionnement en flans rapporté au chiffre d’affaires est établi à partir des productions passées, et notamment à partir du programme complet 2005 des monnaies de collection, modélisé avec des simulations de ventes réalistes.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 Les principaux éléments constitutifs du titre « achats » sont les suivants :
 
@@ -3038,7 +2967,6 @@ L’augmentation des amortissements est liée au programme d’investissements d
 Le montant des amortissements est la somme des amortissements linéaires des immobilisations non amorties. Pour le budget 2006, Il prend bien évidemment en compte les investissements prévus, mais ce montant est impacté par la prise en compte en année pleine des investissements de 2005.
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### DÉPENSES D’INVESTISSEMENT
 
@@ -3094,7 +3022,6 @@ Cf. § « Dotations et Utilisations et reprises de provisions », en tête du ch
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3167,7 +3094,6 @@ Achats issus des répartitions de la comptabilité analytique 100 000 €.
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 L’augmentation des amortissements est liée au programme d’investissements dans la chaîne logistique, la rénovation de la boutique et l’acquisition de presses monétaires pour la production de monnaies courantes et de collection.
 
@@ -3218,7 +3144,6 @@ Remarque préliminaire : les fabrications sont suivies analytiquement pour chacu
 L’évolution du nombre d’ETPT (-9%), est corrélée à celui du chiffre d’affaires (-8.5%).
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3291,7 +3216,6 @@ Achats issus des répartitions de la comptabilité analytique 350 000 €.
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 Charges pour une part variable : les achats directs de production, qui sont estimés à partir des historiques de coûts de productions ; et pour une autre part moins proportionnelle aux produits fabriqués car issue de la répartition des achats des sections indirectes de production (énergie, eau, outillages, entretiens…) ou des sections de soutien (informatique, fournitures diverses..).
 
@@ -3356,7 +3280,6 @@ Les principaux investissements prévus pour 2006 portent sur du matériel indust
 Cf. § « Dotations et Utilisations et reprises de provisions », en tête du chapitre « programme 632 – Activités commerciales »
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 ##### Action n° 05 : Fabrication d’instruments de marque et de garantie
 
@@ -3396,7 +3319,6 @@ L’essentiel des charges est constitué de frais de personnel. Le nombre d’ET
 Les autres charges affectées (achat, autres charges extérieures..) sont le résultat des répartitions de la comptabilité analytique.
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 632 : Activités commerciales -->
 
 <!-- tableau id=p086-t125 pages=86 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement

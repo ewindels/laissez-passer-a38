@@ -126,7 +126,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Contrôle de la circulation et du stationnement routiers
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Contrôle de la circulation et du stationnement routiers Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -161,7 +160,6 @@ Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020, arti
 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, article 2.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Contrôle de la circulation et du stationnement routiers Présentation stratégique de la mission Mission 9 -->
 
 ## Présentation stratégique de la mission
 
@@ -198,7 +196,6 @@ Les radars automatiques luttent contre la vitesse excessive ou inadaptée, premi
 Le programme 753 contribue à la modernisation de la chaîne de traitement des infractions par la généralisation du procès-verbal électronique (PVe). Cette modernisation vise à remplacer le carnet à souches par des outils numériques individuels nomades de type tablette ou ordiphone. L’infraction est constatée grâce à cet outil électronique dédié qui transmet directement les données au centre national de traitement (CNT) de Rennes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Contrôle de la circulation et du stationnement routiers Mission Présentation stratégique de la mission PLF 2024 -->
 
 L’avis de contravention, au stade forfaitaire, est édité et envoyé automatiquement par courrier au domicile du contrevenant et, depuis 2018, aux personnes mises en cause pour des délits pouvant faire l’objet d’une procédure d’amende forfaitaire. Avec l’extension de la procédure de l’amende forfaitaire à certains délits, ce traitement contribue à la transformation de la procédure pénale, à l’allègement des tâches des acteurs de la procédure (agents et officiers de police judiciaire, parquets et juridictions) et au désengorgement des tribunaux. Par ailleurs, l’utilisation d’outils modernes et fiables pour constater l’infraction a permis de réduire les risques d’erreurs par rapport au procès-verbal manuscrit, en limitant au strict minimum les tâches de rédaction et en assurant un archivage électronique sécurisé des procès-verbaux.
 
@@ -209,7 +206,6 @@ Enfin, le programme 754 contribue à l’équipement des collectivités territor
 En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de la circulation et du stationnement routiers » ont vocation à contribuer à des dépenses de sécurité routière (751, 753, 754).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Contrôle de la circulation et du stationnement routiers Mission 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -259,7 +255,6 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de l
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Contrôle de la circulation et du stationnement routiers Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -295,7 +290,6 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de l
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Contrôle de la circulation et du stationnement routiers Récapitulation des crédits et des emplois Mission 13 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -350,7 +344,6 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de l
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2024 -->
 
 <!-- tableau id=p014-t040 pages=14 -->
 |  |  |
@@ -405,7 +398,6 @@ En conséquence, plus de 60 % des recettes affectées au CAS « Contrôle de l
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Structures et dispositifs de sécurité routière Programme n° 751 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -444,7 +436,6 @@ A cet effet, le CISR a retenu 7 axes majeurs qui se déclinent en 38 mesures :
 Le programme 751 est financé par une partie des recettes des amendes perçues par la voie du système de contrôle automatisé et versée à la première section du compte d’affectation spéciale « Contrôle de la circulation et du stationnement routiers ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Présentation stratégique Programme n° 751 17 -->
 
 Au niveau national, concourent à la mise en œuvre du programme :
 
@@ -479,7 +470,6 @@ La trajectoire stratégique poursuivie à moyen terme dans le cadre des marchés
 - L’amélioration de l’expérience usagers et utilisateurs à travers principalement du développement de la dématérialisation et de l’amélioration des interfaces, dans un souci à la fois de meilleure ergonomie et de prise en compte des différentes formes de handicap en application du référentiel général d’amélioration de l’accessibilité (RGAA).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Structures et dispositifs de sécurité routière Programme n° 751 Présentation stratégique PLF 2024 -->
 
 En outre, une directive permet la poursuite transfrontalière des conducteurs ressortissants de l’Union européenne en infraction sur le territoire français. La France a également un accord bilatéral avec la Suisse depuis 2009.
 
@@ -506,7 +496,6 @@ Les crédits du programme permettront, essentiellement en 2023 et 2024, de pours
 ##### INDICATEUR 1.3 : Disponibilité des radars
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 19 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -539,7 +528,6 @@ Après une hausse générale des vitesses pratiquées en 2021 par les véhicules
 Les routes en entrée-sortie d’agglomération moyenne connaissent les taux de dépassement de la vitesse maximale autorisée (VMA) les plus hauts pour les VT de jour (49 %). La vitesse moyenne sur les routes bidirectionnelles baisse de 2,2 km/h par rapport à 2021 de jour pour les VT et de 3,3 km/h sur les autoroutes de liaison.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Structures et dispositifs de sécurité routière Programme n° 751 Objectifs et indicateurs de performance PLF 2024 -->
 
 Mis à part les autoroutes de liaison limitées à 130 km/h, la moyenne des vitesses est plus haute de nuit sur l’ensemble des réseaux. On observe notamment une part beaucoup plus importante d’excès de vitesse par rapport aux périodes de jour.
 
@@ -581,7 +569,6 @@ Indicateur 1.2.2. « Pourcentage relatif aux immatriculations étrangères »
 - au dénominateur : nombre de dossiers d’infraction pour des infractions relevées au cours de l’année considérée par les dispositifs de contrôle automatisé des vitesses impliquant un véhicule immatriculé dans l’un des pays partenaires, auquel s’ajoute une estimation des plaques étrangères de pays partenaires parmi les plaques non reconnues et auquel on retire les dossiers d’infraction de non infraction, les dossiers d’infraction réimmatriculés CACIR, les dossiers d’infraction avec règle de non-conformité validée et les dossiers d’infraction avec recatégorisation poids lourds – véhicules légers pour les véhicules reconnus avec une plaque étrangère de pays partenaire et estimés avec une plaque étrangère de pays partenaire parmi les plaques non reconnues.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Structures et dispositifs de sécurité routière Programme n° 751 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -624,7 +611,6 @@ En 2018 et 2019, le taux moyen de disponibilité des radars a été inférieur �
 Pour 2024 et les années suivantes, la cible de disponibilité des radars reste fixée à 93 %.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Structures et dispositifs de sécurité routière Programme n° 751 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -665,7 +651,6 @@ Pour 2024 et les années suivantes, la cible de disponibilité des radars reste 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Structures et dispositifs de sécurité routière Programme n° 751 23 -->
 
 <!-- tableau id=p023-t227 pages=23 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -708,7 +693,6 @@ Pour 2024 et les années suivantes, la cible de disponibilité des radars reste 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -743,7 +727,6 @@ Pour 2024 et les années suivantes, la cible de disponibilité des radars reste 
 0,31 M€ en AE et en CP sont transférés du programme 751 vers le programme 156 « Gestion fiscale et financière de l’État et du secteur public local » au titre de l’application ICAM (Infocentre des amendes).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 25 -->
 
 ### Dépenses pluriannuelles
 
@@ -782,7 +765,6 @@ La modernisation du système d’information de l’éducation routière et du p
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -818,7 +800,6 @@ La modernisation du système d’information de l’éducation routière et du p
 Les restes à payer concernent principalement les dépenses de maintenance, de déploiement et de pilotage des dispositifs de contrôle automatisé.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 27 -->
 
 ### Justification par action
 
@@ -862,7 +843,6 @@ S’agissant des zones urbaines, le parc des radars feux rouges est en décroiss
 Par ailleurs, la délégation à la sécurité routière gère parallèlement un parc de radars pédagogiques (880 environ), qui signalent aux automobilistes leur vitesse, sans sanctionner les éventuelles infractions.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 La dotation prévue pour 2024 doit permettre de financer les dépenses liées :
 
@@ -915,7 +895,6 @@ Ce poste permet d’assurer :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 29 -->
 
 ##### 2. Déploiement de nouveaux dispositifs de contrôle en remplacement de dispositifs anciens (46,3 M€ en AE et en CP)
 
@@ -952,7 +931,6 @@ Le pilotage du déploiement et du maintien en condition opérationnelle se décl
 - l’assistance à maîtrise d’ouvrage confiée à des prestataires chargés de coordonner les différents acteurs de la plupart des marchés, d’assurer le suivi financier ainsi que celui des stocks des pièces de rechange.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p030-t142 pages=30 -->
 - **Titre** : Ces dépenses sont exécutées sur le titre 3 (dépenses de fonctionnement) et se répartissent comme suit :
@@ -1000,7 +978,6 @@ En 2024, le programme 751 prévoit d’allouer à l’ANTAI une dotation global
 Cette dotation est versée pour partie sous la forme d’une subvention pour charges de service public et pour partie sous la forme d’une subvention pour charges d’investissement.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 31 -->
 
 La subvention pour charges de service public s’élève à 74,5 M€, elle permettra à l’ANTAI de couvrir les charges liées :
 
@@ -1048,7 +1025,6 @@ Ces dépenses concernent le fonctionnement courant des services du département 
 La DSR mobilisera en 2024 une enveloppe de 0,89 M€ pour financer des campagnes de communication nationales sur les dangers de la vitesse au volant, en direction des motocyclistes et des automobilistes, et les vecteurs aggravants d’insécurité routière, notamment les conduites addictives.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 La communication constitue un levier de la lutte contre l’accidentalité routière. Elle agit dans un axe de prévention, d’information et d’éducation afin de changer les comportements. Elle permet également de faire la pédagogie de la règle et de favoriser l’acceptabilité sociale des mesures.
 
@@ -1094,7 +1070,6 @@ En 2024, les crédits de cette action ont pour objet de financer :
 - les dépenses de modernisation de l’ensemble de l’écosystème de l’éducation routière et du permis de conduire.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 33 -->
 
 <!-- tableau id=p033-t175 pages=33 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1127,7 +1102,6 @@ La modernisation du système d’information de l’éducation routière et du p
 Enfin, et dans l’attente de l’achèvement de la refonte du SI ERPC, les crédits permettront également de financer les dépenses de maintenance courante et évolutive du système national du permis de conduire (SNPC) : automatisation de certaines procédures, permis dématérialisé, mise en œuvre des accès au système national des permis de conduire prévus par le code de la route (les magistrats, les employeurs de transport public de marchandises et de voyageurs…).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Structures et dispositifs de sécurité routière Programme n° 751 Justification au premier euro PLF 2024 -->
 
 La modernisation et le fonctionnement de l’écosystème de l’éducation routière et du permis de conduire, regroupant à la fois le SNPC, mais également RDVpermis dédié à la gestion des examens..) nécessitent en 2024 les dépenses suivantes :
 
@@ -1140,7 +1114,6 @@ La modernisation et le fonctionnement de l’écosystème de l’éducation rout
 - Dépenses de mise en œuvre du projet d’évolution : 13,45 M€ en AE et en CP. Ces dépenses portent sur la modernisation du SI du permis de conduire et notamment le déploiement progressif du dispositif Rdv permis (plateforme de réservation permettant aux écoles de conduite et aux candidats libres de réserver en ligne des places d’examen).
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Structures et dispositifs de sécurité routière Justification au premier euro Programme n° 751 35 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1172,7 +1145,6 @@ Cette dotation est versée pour partie sous la forme d’une subvention pour cha
 ##### MINISTRE CONCERNÉ : GERALD DARMANIN, MINISTRE DE L’INTÉRIEUR ET DES OUTRE-MER
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1205,7 +1177,6 @@ En 2022, l’ANTAI a ainsi procédé à l’envoi de plus de 286 900 amendes fo
 Depuis 2017, l’ANTAI participe à la modernisation des équipements des forces de l’ordre en finançant les appareils smartphones/tablettes dans le cadre du projet NEO (Nouvel Équipement Opérationnel) porté par les directions générales de la gendarmerie et de la police nationales (12 722 équipements en 2017). À ce titre, la nouvelle convention tripartite 2021-2024 relative au financement de la location et du fonctionnement de terminaux NEO au titre du PVe, tient compte de l’augmentation de l’activité PVe (en contraventionnel et en délictuel) entre 2016 et 2020 sur la base du nombre de messages d’infraction intégrés dans le système d’information (SI) de l’ANTAI. Le nombre de terminaux dont le financement de la location et du fonctionnement est assuré par l’ANTAI passe ainsi à 16 578.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Présentation stratégique stationnement routiers Programme n° 753 39 -->
 
 Au 1er janvier 2018, la décentralisation et la dépénalisation du stationnement payant sont entrées en vigueur en application de l’article 63 de la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles (MAPTAM). Cette réforme donne aux collectivités la pleine compétence en matière de réglementation du stationnement payant et implique la suppression du procès-verbal (PV) à 17 euros en cas de non-respect des règles de paiement du stationnement. Le stationnement payant sur voirie est dépénalisé et l’usager qui ne règle pas son stationnement doit désormais s’acquitter d’une redevance pour occupation du domaine public appelée « forfait de post-stationnement » ou FPS. Dans le cadre de cette réforme, l’ANTAI a développé un nouveau système d’information et mis en place un conventionnement avec les collectivités qui se sont engagées dans la décentralisation du stationnement payant.
 
@@ -1226,7 +1197,6 @@ La DSR s’appuie sur l’ANTAI, opérateur de l’État dont elle assure la tut
 ##### INDICATEUR 1.1 : Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’État en avis de contravention
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1265,14 +1235,12 @@ En 2022, les services de l’État ont relevé un peu plus de 5,5 millions d’i
 Le ratio avis de contravention (ACO) / dossiers d’infractions (DIF) du PVe pour les services de l’État (96,9 %) est supérieur à la cible de 96 %. Ce ratio est inférieur de 1,4 point au ratio de 2021 particulièrement élevé.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Objectifs et indicateurs de performance stationnement routiers Programme n° 753 41 -->
 
 Le taux de transformation en ACO des dossiers d’infraction relatifs au périmètre de la crise sanitaire était plus élevé que celui des dossiers relatifs aux natures d’infractions relevées sans interception du contrevenant (stationnement gênant par exemple). La volumétrie importante d’infractions relevées pour les natures d’infractions Covid-19 en 2021 et 2020 a contribué au résultat élevé du ratio ACO/DIF Pve sur ces deux années.
 
 Depuis fin 2017, les outils de verbalisation ont été remplacés progressivement par des équipements plus performants dans le cadre du projet de mobilité NEO (nouvel équipement opérationnel) visant à mettre à disposition des policiers et des gendarmes des terminaux connectés (smartphones et tablettes) pour accéder aux applications métiers et aux fichiers de la sécurité intérieure. Ces nouveaux dispositifs multi-applicatifs intègrent le logiciel PVe en lieu et place des anciens appareils électronique portables (PDA) et favorisent l’exécution du service en tout temps et en tout lieu, en offrant plus de mobilité aux agents et davantage de proximité avec les citoyens. Fin décembre 2022, on comptait 120 112 terminaux NEO opérationnels et utilisant l’application PVe (ayant adressé au moins un message d’infraction en 2022).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1301,7 +1269,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Présentation des crédits et des dépenses fiscales stationnement routiers Programme n° 753 43 -->
 
 <!-- tableau id=p043-t227 pages=43 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1340,7 +1307,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1356,7 +1322,6 @@ Depuis fin 2017, les outils de verbalisation ont été remplacés progressivemen
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 45 -->
 
 ### Dépenses pluriannuelles
 
@@ -1392,7 +1357,6 @@ Totaux 26 200 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -1440,14 +1404,12 @@ La subvention pour charges de service public permettra de couvrir les charges li
 - à la généralisation des amendes forfaitaires délictuelles (AFD).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 47 -->
 
 La subvention pour charges d’investissement permettra de financer la maintenance évolutive des applications informatiques ainsi que les développements informatiques liés à la généralisation des AFD. Ces crédits étaient perçus sous la forme d’une dotation en fonds propres avant 2023.
 
 En 2024, l’ANTAI bénéficiera au total d’un financement de l’État de 115,7 M€, en tenant compte des dotations versées à partir des programmes 751 et 753.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1485,7 +1447,6 @@ Cette dotation est versée pour partie sous la forme d’une subvention pour cha
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Justification au premier euro stationnement routiers Programme n° 753 49 -->
 
 <!-- tableau id=p049-t140 pages=49 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -1509,7 +1470,6 @@ Le PLF 2024 prévoit de porter le plafond d’emploi de l’ANTAI à 60 ETPT, s
 Les emplois hors plafond financés sur recettes propres s’élèvent à 14 ETPT.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -1546,7 +1506,6 @@ Au titre de la subvention versée par le programme 751, l’ANTAI est chargée 
 L’ANTAI assure également le déploiement du procès-verbal électronique (PVe) au sein des services de l’État et des collectivités ainsi que le traitement des messages d’infractions émis par ce biais. L’objectif principal de cette réforme était de moderniser substantiellement, au profit des forces de l’ordre et des polices municipales, la gestion des amendes en substituant au carnet à souche des outils nomades plus performants.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 51 -->
 
 L’achèvement du déploiement des outils de verbalisation électronique auprès des forces de l’ordre est effectif depuis juin 2012. Le déploiement du dispositif auprès des collectivités territoriales et les partenariats de l’Agence ne cessent quant à eux de progresser.
 
@@ -1581,7 +1540,6 @@ En 2022, l’ANTAI a envoyé 12,8 millions d’avis de paiement initiaux de FPS 
 XXIe siècle, l’ANTAI a désormais pour mission de traiter les contraventions pour non-désignation des conducteurs par les personnes morales ainsi que les nouveaux délits forfaitisés. Ainsi, depuis novembre 2018, l’ANTAI met en œuvre la procédure de forfaitisation des délits pour trois infractions routières : conduite sans assurance, conduite sans permis ou avec un permis ne correspondant pas à la catégorie du véhicule.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLF 2024 -->
 
 Hors du champ routier, le dispositif des amendes forfaitaires délictuelles a été étendu, notamment par la loi du 23 mars 2019 de programmation 2018-2022 et de réforme pour la justice, au délit d’usage illicite de stupéfiants, généralisé le 1er septembre 2020, puis, par d’autres textes votés par la suite élargissant peu à peu la portée de cette procédure. Dernièrement, l’organisation pilotée par l’ANTAI a fait la preuve de sa capacité à accélérer le rythme du cycle d’intégration de nouvelles AFD dans la chaîne délictuelle. À ce jour :
 
@@ -1606,7 +1564,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) de l’Agence a été v
 En matière de qualité budgétaire et comptable, l’ANTAI a souhaité faire du contrôle interne financier une priorité de l’agence. En accord avec la Délégation à la sécurité routière (DSR) et la direction de l’évaluation de la performance, de l’achat, des finances et de l’immobilier (DEPAFI), elle a obtenu l’autorisation d’utiliser l’outil processus-risque-action (OPRA) le 23 octobre 2014. L’ensemble des documents du contrôle interne financier font ainsi l’objet d’une actualisation régulière et d’une validation dans le cadre d’un comité de gouvernance qui se réunit une à deux fois par an. L’ensemble de la démarche a été présenté et validé lors du conseil d’administration du 29 novembre 2016 et repose sur une logique de constante amélioration.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Contrôle et modernisation de la politique de la circulation et du Opérateurs stationnement routiers Programme n° 753 53 -->
 
 Le rapport annuel d’activité portant sur l’exercice 2022 a été adopté par le conseil d’administration du 20 avril 2023. Il a permis notamment de montrer que chacune des quatre chaînes de traitement (traitement automatisé, procès-verbal électronique, forfait post-stationnement, chaîne délictuelle).
 
@@ -1644,7 +1601,6 @@ Dans le cadre du plan de relance – volet « mise à niveau numérique de l’
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Contrôle et modernisation de la politique de la circulation et du stationnement routiers Programme n° 753 Opérateurs PLF 2024 -->
 
 Le PLF 2024 prend en compte les subventions apportées par les programmes 751 (89,5 M€) et 753 (26,2 M€) pour financer les développements informatiques, les ETPT supplémentaires ainsi qu’une assistance à maîtrise d’ouvrage renforcée nécessaires à la généralisation des AFD.
 
@@ -1682,7 +1638,6 @@ Les emplois hors plafond financés sur recettes propres s’élèvent à 14 ETP
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1707,7 +1662,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 [^1]: 1 Le montant de 71 M€ correspond aux 170 M€ reversés en application du b) du 2° du B du I de l’article 49 de la loi n° 2005-1719 du 30 novembre 2005 de finances pour 2006, minorés de 99 M€ représentant la compensation de la perte nette de recettes de l’État constatée en application du VI de l’article 63 de la loi n° 2014-58 du 27 janvier 2014 de modernisation de l’action publique territoriale et d’affirmation des métropoles.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Présentation des crédits et des dépenses fiscales Programme n° 754 57 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1736,7 +1690,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p058-t227 pages=58 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1767,7 +1720,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Justification au premier euro Programme n° 754 59 -->
 
 ## Justification au premier euro
 
@@ -1783,7 +1735,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Programme n° 754 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1819,7 +1770,6 @@ La mise en place d’une politique efficiente en matière de sécurité routièr
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2024 Contribution à l'équipement des collectivités territoriales pour l'amélioration des transports en commun, de la sécurité et de la circulation routières Justification au premier euro Programme n° 754 61 -->
 
 ### Justification par action
 
@@ -1865,7 +1815,6 @@ Le montant de ces dépenses correspond au niveau estimé des recettes encaissée
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Désendettement de l'État Programme n° 755 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1884,7 +1833,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 - il perçoit également une part forfaitaire du produit des amendes forfaitaires issues des systèmes de contrôle automatisé, fixée à 99 M€ par la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021 (LFI).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Désendettement de l'État Programme n° 755 65 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1913,7 +1861,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Désendettement de l'État Programme n° 755 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p066-t227 pages=66 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -1944,7 +1891,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Désendettement de l'État Programme n° 755 67 -->
 
 ## Justification au premier euro
 
@@ -1960,7 +1906,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Désendettement de l'État Programme n° 755 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -1992,7 +1937,6 @@ Les recettes affectées au programme 755, puis reversées au budget général, s
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Désendettement de l'État Programme n° 755 69 -->
 
 ### Justification par action
 

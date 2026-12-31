@@ -19,7 +19,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 # LOIS
 
@@ -68,7 +67,6 @@ Les prévisions de solde structurel et de solde effectif de l’ensemble des adm
 <!-- /tableau -->
 
 <!-- p. 2 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 PREMIÈRE PARTIE
 
@@ -109,7 +107,6 @@ c) A la fin du troisième alinéa, le montant : « 1 002 € » est remplacé pa
 e) A la première phrase du dernier alinéa, le montant : « 1 868 € » est remplacé par le montant : « 1 958 € » ; 3o Au a du 4, le montant : « 833 € » est remplacé par le montant : « 873 € » et le montant : « 1 378 € » est remplacé par le montant : « 1 444 € » ;
 
 <!-- p. 3 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p003-t118 pages=3 -->
 - **Titre** : C. – Le 1 du III de l’article 204 H est ainsi modifié : 1o Le tableau du second alinéa du a est ainsi rédigé : «
@@ -166,7 +163,6 @@ e) A la première phrase du dernier alinéa, le montant : « 1 868 € » est re
 <!-- /tableau -->
 
 <!-- p. 4 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p004-t332 pages=4 -->
 - **Titre** : » ; 3o Le tableau du second alinéa du c est ainsi rédigé : «
@@ -198,7 +194,6 @@ e) A la première phrase du dernier alinéa, le montant : « 1 868 € » est re
 ». II. – Le C du I s’applique aux revenus perçus ou réalisés à compter du 1er janvier 2024.
 
 <!-- p. 5 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 3
 
@@ -243,7 +238,6 @@ I. – Le I de l’article 39 quinquies G du code général des impôts est ains
 b) La seconde phrase est supprimée ; 2o Les deux dernières phrases du troisième alinéa sont remplacées par une phrase ainsi rédigée : « Les dotations annuelles à la provision couvrant le risque atomique, les risques de responsabilité civile dus à la pollution, les risques liés aux attentats ou au terrorisme et les risques liés au transport aérien qui, dans un délai de quinze ans, n’ont pu être utilisées conformément à cet objet sont rapportées au bénéfice imposable de la seizième année suivant celle de leur comptabilisation. »
 
 <!-- p. 6 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le I s’applique aux exercices ouverts à compter du 1er janvier 2024.
 
@@ -276,7 +270,6 @@ I. – Le code général des impôts est ainsi modifié : A. – Le II de l’ar
 - après la première occurrence du mot : « solidaire », la fin est supprimée ; c) Après le mot : « cessionnaire », la fin du b est supprimée ; d) Après le même b, il est inséré un alinéa ainsi rédigé : « Pour l’application du présent 7o, les cessionnaires mentionnés aux a et b s’engagent personnellement, dans un délai respectivement de dix ans et de quatre ans à compter de la date de l’acquisition, par une mention portée dans l’acte authentique d’acquisition, à la construction, le cas échéant à la démolition des constructions existantes suivie d’une reconstruction, à la réhabilitation complète de ces dernières concourant à la production d’immeubles neufs au sens du 2o du 2 du I de l’article 257 ou à la réhabilitation lourde de ces dernières dans des conditions définies par décret et à l’achèvement d’un ou de plusieurs bâtiments d’habitation collectifs, au sens du 6o de l’article L. 111-1 du code de la construction et de l’habitation, dont le gabarit est au moins égal à 75 % du gabarit maximal autorisé tel qu’il résulte de l’application des règles du plan local d’urbanisme ou d’un document d’urbanisme en tenant lieu ainsi qu’à l’affectation, dès leur achèvement, d’un prorata de la surface habitable des logements ainsi réalisés ou réhabilités par rapport à la surface totale des constructions du programme immobilier, à du logement social défini aux 3o, 5o et 6o de l’article L. 831-1 du même code, à du logement faisant l’objet d’un bail réel solidaire défini à l’article L. 255-1 dudit code ou, lorsque les biens ou droits définis au I du présent article se situent pour tout ou partie de leur surface dans des communes classées, par arrêté des ministres chargés du budget et du logement, dans des zones géographiques se caractérisant par un déséquilibre important entre l’offre et la demande de logements, à du logement intermédiaire défini à l’article L. 302-16 du code de la construction et de l’habitation. Lorsque les biens ou les droits sont situés dans une commune mentionnée au I de l’article L. 302-5 du même code et que celle- ci n’atteint pas les seuils fixés aux I et II du même article L. 302-5, le cessionnaire s’engage également à ce que la part de surface habitable de logements sociaux définis à la première phrase du présent alinéa représente un seuil minimal de 25 % de la surface totale des constructions du programme immobilier. » ;
 
 <!-- p. 7 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 e) Après le mot : « habitable », la fin de la première phrase du quatrième alinéa est ainsi rédigée : « que le cessionnaire s’est engagé à affecter à des logements sociaux ou intermédiaires par rapport à la surface totale des constructions du programme immobilier. » ;
 
@@ -325,7 +318,6 @@ B. – L’article 150 VE est ainsi rédigé : « Art. 150 VE. – I. – A. –
 « 2o Elle est réalisée au plus tard le 31 décembre de la deuxième année suivant celle au cours de laquelle la promesse unilatérale de vente ou la promesse synallagmatique de vente a acquis date certaine.
 
 <!-- p. 8 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – Pour l’application de l’abattement prévu au A du I, le cessionnaire s’engage personnellement, par une mention portée dans l’acte authentique d’acquisition, à la construction, le cas échéant à la démolition des constructions existantes suivie d’une reconstruction ou à la réhabilitation complète de ces dernières concourant à la production d’immeubles neufs au sens du 2o du 2 du I de l’article 257 et à l’achèvement, dans un délai de quatre ans à compter de la date d’acquisition, d’un ou de plusieurs bâtiments d’habitation collectifs, au sens du 6o de l’article L. 111-1 du code de la construction et de l’habitation, dont le gabarit est au moins égal à 75 % du gabarit maximal autorisé tel qu’il résulte de l’application des règles du plan local d’urbanisme ou d’un document d’urbanisme en tenant lieu.
 
@@ -362,7 +354,6 @@ d) Au dernier alinéa, les mots : « la rémunération des services » sont remp
 3o Le III est ainsi rédigé : « III. – La personne qui perçoit ces sommes est solidairement responsable, à hauteur de ces dernières, des impositions dues par la personne qui rend les services ou concède l’exploitation des droits ou l’usage des droits mentionnés au I. » ;
 
 <!-- p. 9 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 4o Il est ajouté un IV ainsi rédigé : « IV. – Lorsque la personne domiciliée ou établie hors de France reverse à la personne domiciliée ou établie en France tout ou partie des sommes imposées selon les modalités prévues au I, l’impôt correspondant à ce revenu est réputé avoir déjà été acquitté. »
 
@@ -413,7 +404,6 @@ II. – Le code de l’environnement est ainsi modifié :
 I. – L’article 200 quater C du code général des impôts est ainsi modifié : 1o Aux 1 et 3, après le mot : « charge », il est inséré le mot : « pilotable » ; 2o Au 5, le montant : « 300 € » est remplacé par le montant : « 500 € ».
 
 <!-- p. 10 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le I s’applique aux dépenses payées à compter du 1er janvier 2024. Toutefois, l’article 200 quater C du code général des impôts, dans sa rédaction antérieure à la présente loi, s’applique, sur demande du contribuable, aux dépenses payées en 2024 pour lesquelles le contribuable justifie de l’acceptation d’un devis et du versement d’un acompte entre le 1er janvier et le 31 décembre 2023.
 
@@ -452,7 +442,6 @@ Au premier alinéa du I des articles 732 ter et 790 A du code général des imp�
 I. – Le code général des impôts est ainsi modifié : A. – L’article 787 B est ainsi modifié : 1o Le premier alinéa est ainsi modifié : a) Les mots : « ayant une activité » sont remplacés par les mots : « dont l’activité principale est » ; b) Après le mot : « commerciale », sont insérés les mots : « , au sens des articles 34 et 35 » ;
 
 <!-- p. 11 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 c) Après le mot : « entreprises », la fin est supprimée ; 2o Après le même premier alinéa, sont insérés deux alinéas ainsi rédigés : « Pour l’application du premier alinéa du présent article, n’est pas considérée comme une activité industrielle, commerciale, artisanale, agricole ou libérale l’exercice par une société d’une activité de gestion de son propre patrimoine mobilier ou immobilier. Est néanmoins considérée comme exerçant une activité commerciale la société qui, outre la gestion d’un portefeuille de participations, a pour activité principale la participation active à la conduite de la politique de son groupe constitué de sociétés contrôlées directement ou indirectement, exerçant une activité industrielle, commerciale, artisanale, agricole ou libérale, et auxquelles elle rend, le cas échéant et à titre purement interne, des services spécifiques, administratifs, juridiques, comptables, financiers et immobiliers.
 
@@ -481,7 +470,6 @@ I. – Après l’article 796-0 quater du code général des impôts, il est ins
 « 3o Soit d’une restitution effectuée en application d’une décision de justice rendue sur le fondement de l’ordonnance no 45-770 du 21 avril 1945 portant deuxième application de l’ordonnance du 12 novembre 1943 sur la nullité des actes de spoliation accomplis par l’ennemi ou sous son contrôle et édictant la restitution aux victimes de ces actes de ceux de leurs biens qui ont fait l’objet d’actes de disposition. »
 
 <!-- p. 12 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le I s’applique aux biens dont la transmission résulte d’une restitution prononcée à compter du 22 juillet 2023.
 
@@ -524,7 +512,6 @@ Le taux de la réduction d’impôt prévue au 1 de l’article 200 du code gén
 Ces versements sont retenus dans la limite de 1 000 € par an. Il n’en est pas tenu compte pour l’application de la limite de 20 % du revenu imposable mentionnée au même 1.
 
 <!-- p. 13 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 31
 
@@ -577,7 +564,6 @@ MULTINATIONALES ET DES GROUPES NATIONAUX
 « 9o Entité d’investissement : « a) Un fonds d’investissement ou un véhicule d’investissement immobilier ;
 
 <!-- p. 14 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « b) Une entité détenue à 95 % au moins de sa valeur par une entité mentionnée au a du présent 9o, directement ou par l’intermédiaire d’une chaîne d’entités mentionnées au même a, et dont l’activité consiste exclusivement, ou presque exclusivement, à détenir des actifs ou à investir des fonds pour le compte de ces entités ;
 
@@ -614,7 +600,6 @@ traités par la législation de l’Etat ou du territoire dans lequel est situé
 « b) Ou l’entité principale d’un groupe au sens du b du 26o ;
 
 <!-- p. 15 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 19o Entité publique : une entité qui remplit les conditions cumulatives suivantes : « a) Elle est un organe ou un démembrement d’un Etat, d’une autorité locale ou d’une subdivision politique ou administrative de ceux-ci ou est intégralement détenue, directement ou indirectement, par ceux-ci ;
 
@@ -657,7 +642,6 @@ de corriger les écarts significatifs conformément à l’article 223 VN bis ;
 « b) L’entité ou le dispositif investit conformément à une politique d’investissement définie ; « c) L’entité ou le dispositif permet aux investisseurs de réduire leurs coûts de transaction, de recherche et d’analyse ou de répartir le risque pour qu’il soit assumé collectivement ;
 
 <!-- p. 16 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « d) L’entité ou le dispositif est principalement constitué en vue de générer des plus-values ou des revenus d’investissement ou en vue de couvrir un résultat ou un événement ;
 
@@ -702,7 +686,6 @@ actionnaire.
 « Aux fins du présent d : « – un fonds de pension ou une organisation à but non lucratif est résident de l’Etat ou du territoire dans lequel il est créé et géré ; « – une entité d’investissement est résidente dans un Etat ou territoire dans lequel elle est créée et réglementée ; « – une entreprise d’assurance vie est résidente de l’Etat ou du territoire dans lequel elle est située ;
 
 <!-- p. 17 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 31o Impôt national complémentaire qualifié : un impôt complémentaire mis en œuvre dans un Etat ou territoire et qui prévoit que les bénéfices des entités constitutives situées dans cet Etat ou ce territoire sont imposés conformément aux règles établies au présent chapitre ou dans le modèle de règles adopté par le cadre inclusif de l’Organisation de coopération et de développement économiques le 14 décembre 2021 ;
 
@@ -745,7 +728,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « b) Dont le taux d’imposition est égal ou supérieur au taux minimum d’imposition défini au 45o ; « c) Et qui était en vigueur au plus tard le 1er juillet 2021 ; « 40o Régime fiscal des sociétés étrangères contrôlées : un ensemble de règles fiscales, autres qu’une règle d’inclusion du revenu qualifiée au sens du 41o, en application desquelles l’actionnaire ou l’associé, direct ou indirect, d’une entité étrangère ou le siège d’un établissement stable est soumis dans son Etat de résidence, proportionnellement à sa participation, à une imposition sur tout ou partie du résultat de cette entité ou de cet établissement, que ce résultat soit ou non distribué ;
 
 <!-- p. 18 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 41o Règle d’inclusion du revenu qualifiée : un ensemble de règles mises en œuvre dans le droit interne d’un Etat ou territoire, qui sont équivalentes et appliquées conformément aux règles prévues au présent chapitre ou dans le modèle de règles adopté par le cadre inclusif de l’Organisation de coopération et de développement économiques le 14 décembre 2021, selon lesquelles l’entité mère d’un groupe d’entreprises multinationales ou d’un groupe national calcule et paie la part de l’impôt complémentaire qui lui est attribuable à raison des entités constitutives faiblement imposées du groupe ;
 
@@ -790,7 +772,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Cette option est valable pour une période de cinq exercices à compter de celui au titre duquel elle est exercée.
 
 <!-- p. 19 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Elle est formulée par l’entité constitutive déclarante sur la déclaration mentionnée au II de l’article 223 WW souscrite au titre du premier exercice au titre duquel elle s’applique.
 
@@ -835,7 +816,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 VM sexies. – Pour l’application du présent chapitre, le lieu de situation d’une entité constitutive s’apprécie au premier jour de l’exercice concerné.
 
 <!-- p. 20 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 # « Section III
 
@@ -878,7 +858,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « a) Des titres de portefeuille dont elle a la propriété économique depuis moins d’un an à la date de la distribution ;
 
 <!-- p. 21 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « b) Une participation dans une entité faisant l’objet de l’option mentionnée au I de l’article 223 WV bis ; « c) Des titres pour lesquels la réglementation comptable conduit l’entité constitutive qui les a émis à constater une augmentation du montant des charges prises en compte dans le calcul de son résultat qualifié à raison des dividendes ainsi versés ;
 
@@ -921,7 +900,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 VO bis. – Le résultat net comptable d’une entité constitutive est corrigé des éléments suivants : « 1o La charge fiscale nette ; « 2o Les dividendes exclus ; « 3o Les plus ou moins-values sur participation exclues ; « 4o Les plus ou moins-values incluses au titre de la méthode de réévaluation ;
 
 <!-- p. 22 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 5o Les plus ou moins-values résultant de la cession d’actifs et de passifs exclues en application de la sous-section 3 de la section VI ;
 
@@ -956,7 +934,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « L’option mentionnée au premier alinéa est valable pour une période de cinq exercices, à compter de celui au titre duquel elle est exercée, et s’applique à toutes les entités constitutives situées dans l’Etat ou le territoire pour lequel elle a été formulée. Elle est formulée sur la déclaration mentionnée au II de l’article 223 WW souscrite au titre du premier exercice d’application. Elle est reconduite tacitement, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au même II souscrite au titre du dernier exercice d’application de l’option. En cas de renonciation, une nouvelle option ne peut pas être exercée au titre des cinq exercices suivant le dernier exercice d’application de l’option.
 
 <!-- p. 23 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « En cas de renonciation à l’option, l’entité constitutive réintègre au résultat qualifié du premier exercice au titre duquel l’option cesse de s’appliquer un montant correspondant à la fraction de la rémunération sous forme d’actions qui n’a pas encore été acquittée, déterminé par différence entre le montant de cette rémunération qui a été déduit en application de l’option mentionnée au premier alinéa du présent article et le montant de la charge comptable.
 
@@ -987,7 +964,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Cette option est valable pour une période de cinq exercices à compter de celui au titre duquel elle est exercée. Elle est formulée sur la déclaration mentionnée au II de l’article 223 WW souscrite au titre du premier exercice d’application. L’option est reconduite tacitement, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au même II souscrite au titre du dernier exercice d’application de l’option. En cas de renonciation, une nouvelle option ne peut être exercée au titre des cinq exercices suivant le dernier exercice d’application de l’option.
 
 <!-- p. 24 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Au cours du premier exercice ou de celui suivant le dernier exercice d’application de l’option, les corrections nécessaires sont réalisées afin d’éviter la double comptabilisation ou l’omission d’éléments du résultat qualifié résultant de l’exercice ou de la renonciation à cette option.
 
@@ -1030,7 +1006,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « d) La location coque nue d’un navire destiné au transport de passagers ou de marchandises en trafic international à une autre entité constitutive du même groupe ;
 
 <!-- p. 25 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « e) La participation à un groupement, à une exploitation en commun ou à un organisme international d’exploitation en vue du transport maritime de passagers ou de marchandises en trafic international ;
 
@@ -1073,7 +1048,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 VQ ter. – Lorsqu’une entité constitutive est un établissement stable défini au d du 20o de l’article 223 VK, son résultat net comptable est déterminé en prenant en compte les produits qui ne sont pas imposés et les charges qui ne sont pas déduites fiscalement dans l’Etat ou le territoire où est situé son siège, dans la mesure où ces produits et ces charges peuvent être rattachés aux activités exercées en dehors de cet Etat ou de ce territoire.
 
 <!-- p. 26 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 VQ quater. – Sous réserve de l’article 223 VQ quinquies, le résultat net comptable d’un établissement stable n’est pas pris en compte pour la détermination du résultat qualifié de son siège.
 
@@ -1120,7 +1094,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « 4o Les impôts imputés remboursables non qualifiés ;
 
 <!-- p. 27 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 5o Les impôts acquittés par une entreprise d’assurance au titre des revenus attribués aux assurés.
 
@@ -1161,7 +1134,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Si le groupe ne dispose plus d’entités constitutives dans l’Etat ou le territoire concerné au cours d’un ou de plusieurs exercices, l’éventuel excédent du montant égal à la différence mentionnée au premier alinéa qui n’a pas été intégralement imputé au titre d’exercices antérieurs est reporté et utilisé dans les mêmes conditions à compter de l’exercice au titre duquel le groupe dispose à nouveau d’entités constitutives dans cet Etat ou ce territoire.
 
 <!-- p. 28 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ## « Paragraphe 3
 
@@ -1206,7 +1178,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « 1o Les dotations aux amortissements des actifs corporels ; « 2o Le coût d’une licence ou d’un dispositif de même nature concédé par un Etat en contrepartie de l’utilisation de biens immobiliers ou de l’exploitation de ressources naturelles entraînant des investissements significatifs dans des actifs corporels ;
 
 <!-- p. 29 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 3o Les dépenses de recherche et développement ; « 4o Les dépenses de mise hors service et de réparation ; « 5o Les plus-values latentes résultant de la comptabilisation à la juste valeur ; « 6o Les gains nets de change ; « 7o Les provisions techniques des entreprises d’assurance et les coûts différés de souscription de polices d’assurance ;
 
@@ -1249,7 +1220,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 VV quinquies. – Lorsque l’entité mère ultime est une entité interposée et qu’elle exerce l’option mentionnée à l’article 223 VV, l’actif d’impôt différé est déterminé à partir de la perte qualifiée de cette entité et après application de la réduction définie au III de l’article 223 WQ bis.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ## « Paragraphe 5
 
@@ -1288,7 +1258,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Le résultat qualifié de l’exercice antérieur et, le cas échéant, de tous autres exercices antérieurs est corrigé en conséquence.
 
 <!-- p. 31 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « III. – Sur option de l’entité constitutive déclarante, une diminution non significative du montant corrigé des impôts couverts au titre d’un exercice antérieur peut être prise en compte dans le calcul du montant des impôts corrigés au titre de l’exercice où elle est constatée.
 
@@ -1337,7 +1306,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 VZ. – La déclaration mentionnée à l’article 223 VZ bis s’entend : « 1o Pour les groupes d’entreprises multinationales, d’une déclaration établie, conformément à la directive (UE) 2016/881 du 25 mai 2016 modifiant la directive 2011/16/UE en ce qui concerne l’échange automatique et obligatoire d’informations dans le domaine fiscal ou aux conventions conclues par la France permettant l’échange automatique et obligatoire des informations relatives à la déclaration pays par pays, sur la base des états financiers consolidés de l’entité mère ultime ou, à défaut, des états financiers individuels des entités constitutives, sous réserve qu’ils soient établis à partir d’une norme de comptabilité financière qualifiée ou d’une norme de comptabilité financière agréée et que les informations contenues dans ces états soient fiables, au sens de l’article 223 VN du présent code ;
 
 <!-- p. 32 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2o Pour les groupes nationaux, de la déclaration de résultats. « Art. 223 VZ bis. – L’impôt complémentaire exigible en application des articles 223 WF, 223 WG et 223 WJ n’est pas dû lorsque l’une des conditions suivantes est remplie :
 
@@ -1376,7 +1344,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « 3o Aux entités situées dans un Etat ou territoire pour lequel l’option prévue à l’article 223 WS a été exercée.
 
 <!-- p. 33 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 VZ octies. – I. – Les articles 223 VZ à 223 VZ septies s’appliquent aux exercices ouverts au plus tard le 31 décembre 2026 et clos au plus tard le 30 juin 2028.
 
@@ -1413,7 +1380,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 WA quater. – Pour l’application des articles 223 WA bis et 223 WA ter, les charges de personnel et les actifs corporels d’un établissement stable sont ceux qui figurent dans ses états financiers distincts conformément aux articles 223 VQ et 223 VQ bis, sous réserve que les employés et les actifs se trouvent dans le même Etat ou territoire que l’établissement stable.
 
 <!-- p. 34 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Ils ne sont pas pris en compte pour déterminer la déduction fondée sur la substance applicable au siège de cet établissement.
 
@@ -1466,7 +1432,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ## « Sous-section 2
 
@@ -1507,7 +1472,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 WC quater. – Lorsqu’un impôt complémentaire additionnel est affecté à une entité constitutive en application de la présente sous-section et des articles 223 WB ter et 223 WB quater, cette entité est considérée comme une entité constitutive faiblement imposée pour l’application des sous-sections 2 et 3 de la section V.
 
 <!-- p. 36 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ## « Sous-section 4
 
@@ -1558,7 +1522,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 WF. – I. – Les entités constitutives de groupes d’entreprises multinationales ou de groupes nationaux mentionnées au premier alinéa de l’article 223 VL et situées en France en application de l’article 223 VM sont redevables d’un impôt national complémentaire.
 
 <!-- p. 37 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – L’impôt national complémentaire est assis sur le bénéfice excédentaire réalisé par le groupe mentionné au I du présent article. Il est déterminé conformément aux sections III, IV, VI et VII du présent chapitre.
 
@@ -1605,7 +1568,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « III. – Le montant de l’impôt national complémentaire qualifié non acquitté au cours des quatre exercices suivant celui au cours duquel il est dû est ajouté à l’impôt complémentaire déterminé selon la règle d’inclusion du revenu ou selon la règle relative aux bénéfices insuffisamment imposés prévue à la sous-section 3 de la présente section.
 
 <!-- p. 38 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 WH ter. – I. – En présence d’autres détenteurs de participations, le montant dû en application du 2o de l’article 223 WH est égal au produit de l’impôt complémentaire de l’entité constitutive faiblement imposée, établi conformément à l’article 223 WB bis, par le ratio d’inclusion de l’entité mère à son égard.
 
@@ -1650,7 +1612,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « 2o La moitié du rapport entre, au numérateur, la somme des valeurs nettes comptables des actifs corporels détenus par toutes les entités constitutives du groupe situées en France et, au dénominateur, la somme des valeurs nettes comptables des actifs corporels détenus par toutes les entités constitutives situées dans des Etats ou territoires dont la législation prévoit, au titre de l’exercice, l’application d’une règle relative aux bénéfices insuffisamment imposés qualifiée.
 
 <!-- p. 39 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 WK bis. – I. – Pour l’application du III de l’article 223 WK, dans le cas d’un établissement stable, il est tenu compte des actifs corporels ainsi que des employés dont les coûts salariaux sont comptabilisés dans ses états financiers conformément au paragraphe 4 de la sous-section 1 de la section III.
 
@@ -1691,7 +1652,6 @@ syndicale, organisation agricole ou horticole, organisation civique ou organisme
 « Art. 223 WL ter. – En cas de fusion, au sens du b du 1o de l’article 223 WL, au cours de l’exercice considéré, lorsque l’entité acquise ou l’entité ou le groupe acquéreur ne dispose pas d’états financiers consolidés au cours de l’un des quatre exercices précédant immédiatement l’exercice considéré, le seuil de chiffre d’affaires consolidé du groupe d’entreprises multinationales ou du groupe national est réputé atteint, si la somme des chiffres d’affaires figurant dans chacun des états financiers ou états financiers consolidés de ces entités, pour cet exercice, est égale ou supérieure à 750 millions d’euros.
 
 <!-- p. 40 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 WL quater. – En cas de scission d’un groupe d’entreprises multinationales ou d’un groupe national entrant dans le champ des articles 223 VL à 223 VL ter, le seuil de chiffre d’affaires consolidé est réputé atteint par un groupe issu de la scission :
 
@@ -1732,7 +1692,6 @@ d’entreprises multinationales ou d’un groupe national « Art. 223 WM. – Lo
 « a) La contrepartie du transfert est constituée, en totalité ou en grande partie, de parts de capitaux propres émis par l’entité constitutive cessionnaire ou par une personne liée à cette entité ou, dans le cas d’une liquidation, de l’annulation des parts de capitaux propres de l’entité liquidée.
 
 <!-- p. 41 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Lorsque l’émission de parts de capitaux propres n’a aucune importance économique, le premier alinéa du présent a n’est pas applicable ;
 
@@ -1777,7 +1736,6 @@ d’entreprises multinationales ou d’un groupe national « Art. 223 WM. – Lo
 « Art. 223 WO. – Pour l’application du présent chapitre, est entendu par : « 1o Coentreprise : toute entité dont les titres sont mis en équivalence dans les états financiers consolidés par une entité mère ultime, sous réserve que celle-ci détienne dans cette entité, directement ou indirectement, une participation supérieure ou égale à 50 %.
 
 <!-- p. 42 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « N’est pas considérée comme une coentreprise : « a) L’entité mère ultime d’un groupe d’entreprises multinationales ou d’un groupe national tenue d’appliquer une règle d’inclusion du revenu qualifiée ;
 
@@ -1822,7 +1780,6 @@ application des 2o et 3o de l’article 223 VO bis ;
 « c) Les entités mères ultimes effectuent des distributions de dividendes ou, en cas de liquidation, des répartitions d’actifs sur la base d’un ratio déterminé contractuellement ;
 
 <!-- p. 43 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « d) Les titres émis par les entités mères ultimes parties à l’accord sont cotés, négociés ou transférés de façon indépendante sur différents marchés financiers ;
 
@@ -1867,7 +1824,6 @@ application des 2o et 3o de l’article 223 VO bis ;
 « 2o Il peut être démontré que le montant total des impôts couverts corrigés de l’entité mère ultime et des impôts auxquels est soumis le détenteur à raison de ce bénéfice est égal ou supérieur au montant de ce bénéfice multiplié par le taux minimum d’imposition.
 
 <!-- p. 44 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – Le bénéfice qualifié d’une entité mentionnée à l’article 223 WQ est également réduit, au titre d’un exercice, à raison de la part de ce bénéfice qualifié revenant, directement ou indirectement, au détenteur d’une participation dans l’entité mère ultime, si l’une des deux conditions suivantes est remplie :
 
@@ -1910,7 +1866,6 @@ application des 2o et 3o de l’article 223 VO bis ;
 « IV. – Les impôts couverts de l’entité mère ultime, autres que ceux auxquels s’applique le régime des dividendes déductibles, sont réduits dans les mêmes proportions que le bénéfice qualifié, conformément aux II et III.
 
 <!-- p. 45 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « V. – Lorsque l’entité mère ultime détient une participation dans une entité constitutive également soumise à un régime de dividendes déductibles, directement ou par l’intermédiaire d’une chaîne d’entités constitutives elles-mêmes soumises à un régime de dividendes déductibles, les II à IV s’appliquent à chacune de ces entités constitutives lorsqu’elles sont situées dans le même Etat ou territoire que l’entité mère ultime, à concurrence de la part du bénéfice distribué par ces entités qui est ensuite distribué par l’entité mère ultime à des bénéficiaires remplissant les conditions prévues aux II et III.
 
@@ -1945,7 +1900,6 @@ application des 2o et 3o de l’article 223 VO bis ;
 « Pour le calcul de ce rapport : « 1o Le bénéfice qualifié de l’entité constitutive est déterminé conformément à la sous-section 1 de la section III pour chaque exercice au cours duquel il existe un solde dans les états de suivi de l’impôt sur les distributions présumées pour l’Etat ou le territoire où elle est située ;
 
 <!-- p. 46 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2o Le bénéfice qualifié net pour l’Etat ou le territoire est déterminé conformément au 1o de l’article 223 VK, pour chaque exercice au cours duquel il existe un solde dans les états de suivi de l’impôt sur les distributions présumées pour l’Etat ou le territoire considéré.
 
@@ -1986,7 +1940,6 @@ application des 2o et 3o de l’article 223 VO bis ;
 « 2o Le taux d’imposition applicable au revenu tiré de cette variation est supérieur ou égal au taux minimum d’imposition.
 
 <!-- p. 47 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 WU bis. – Aux fins de l’application du 1o de l’article 223 WU, une entité constitutive qui détient indirectement des titres dans une entité d’investissement ou une entité d’investissement d’assurance à travers une participation directe dans une autre entité d’investissement ou une entité d’investissement d’assurance est considérée comme soumise à l’impôt à raison de la variation de la juste valeur des titres indirectement détenus, si elle est soumise à l’impôt à raison de la variation de la juste valeur des titres directement détenus.
 
@@ -2025,7 +1978,6 @@ application des 2o et 3o de l’article 223 VO bis ;
 « Art. 223 WV quater. – Pour l’application du présent paragraphe, le transfert d’une participation directe ou indirecte dans l’entité d’investissement ou l’entité d’investissement d’assurance à une entité qui n’appartient pas au groupe d’entreprises multinationales ou au groupe national constitue un revenu réputé distribué. Ce revenu réputé distribué est égal à la part du bénéfice qualifié non distribué afférent à cette participation à la date du transfert, déterminée conformément à l’article 223 WV ter.
 
 <!-- p. 48 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. 223 WV quinquies. – L’option mentionnée à l’article 223 WV bis est valable pour une période de cinq exercices à compter de celui au titre duquel elle est exercée. Elle est formulée sur la déclaration mentionnée au II de l’article 223 WW souscrite au titre du premier exercice pour lequel elle s’applique. Elle est reconduite tacitement, sauf renonciation formulée par l’entité constitutive déclarante sur la déclaration mentionnée au même II souscrite au titre du dernier exercice d’application de l’option. En cas de renonciation, une nouvelle option ne peut être exercée au titre des cinq exercices suivant le dernier exercice pour lequel l’option s’est appliquée.
 
@@ -2072,7 +2024,6 @@ pris en compte au titre de l’exercice de transition
 « III. – A. – Par dérogation au 5o de l’article 223 VU quater, les actifs d’impôts différés relatifs aux crédits d’impôt qui figurent dans les états financiers consolidés de l’entité constitutive à l’ouverture de l’exercice de transition sont pris en compte pour la détermination du taux effectif d’imposition au titre de l’exercice de transition et, le cas échéant, des exercices ultérieurs.
 
 <!-- p. 49 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « B. – Lorsque le taux d’imposition appliqué pour déterminer les actifs d’impôts différés de l’entité constitutive mentionnés au A du présent III est inférieur au taux minimum d’imposition, le montant des actifs d’impôts différés est égal aux actifs d’impôts différés qui figurent dans les états financiers consolidés de l’entité constitutive.
 
@@ -2109,7 +2060,6 @@ pris en compte au titre de l’exercice de transition
 « 2o Au titre des cinq premiers exercices à compter de celui au titre duquel un groupe national entre pour la première fois dans le champ d’application de l’impôt complémentaire défini à l’article 223 VL.
 
 <!-- p. 50 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – Une entité constitutive située en France est exonérée de l’impôt complémentaire dû en application de l’article 223 WJ au titre des cinq premiers exercices de la phase de démarrage des activités internationales du groupe d’entreprises multinationales auquel elle appartient.
 
@@ -2152,7 +2102,6 @@ pris en compte au titre de l’exercice de transition
 « II. – Lorsque plusieurs entités constitutives situées en France font partie d’un même groupe d’entreprises multinationales ou d’un même groupe national, au sens respectivement des 27o et 28o de l’article 223 VK, le total des amendes forfaitaires mentionnées au I du présent article ne peut excéder 1 000 000 € au titre d’un même exercice. Ce montant est réparti entre les entités constitutives concernées en tenant compte de la part de chaque entité dans le total des amendes forfaitaires avant plafonnement. »
 
 <!-- p. 51 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Après le I de la section I du chapitre IV du titre II de la première partie du livre des procédures fiscales, il est inséré un I bis ainsi rédigé :
 
@@ -2195,7 +2144,6 @@ I. – Le titre Ier de la première partie du livre Ier du code général des im
 « Art. 244 quater İ. – I. – Les entreprises industrielles et commerciales imposées d’après leur bénéfice réel ou exonérées en application des articles 44 sexies, 44 sexies A, 44 octies A, 44 duodecies ou 44 terdecies à 44 septdecies peuvent bénéficier d’un crédit d’impôt au titre des dépenses d’investissement mentionnées au III du présent article, autres que de remplacement, engagées pour leurs activités contribuant à la production de batteries, de panneaux solaires, d’éoliennes ou de pompes à chaleur, sous réserve de remplir les conditions cumulatives suivantes :
 
 <!-- p. 52 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 1o Elles ne sont pas, à la date de clôture du dernier exercice précédant la délivrance de l’agrément mentionné au VIII, des entreprises en difficulté au sens de l’article 2 du règlement (UE) no 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité ;
 
@@ -2234,7 +2182,6 @@ I. – Le titre Ier de la première partie du livre Ier du code général des im
 « c) L’extraction, la production, la transformation et la valorisation des matières premières critiques correspondantes nécessaires à la production des équipements et des composants essentiels mentionnés aux a et b.
 
 <!-- p. 53 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « B. – Les équipements, les composants essentiels et les matières premières utilisés dans le cadre des activités mentionnées au A du présent II sont déterminés par arrêté conjoint des ministres chargés de l’économie et de l’industrie.
 
@@ -2279,7 +2226,6 @@ I. – Le titre Ier de la première partie du livre Ier du code général des im
 « Le cumul du crédit d’impôt et des autres aides d’Etat reçues au titre des dépenses mentionnées au III du présent article ne peut excéder le taux mentionné au V ni le plafond mentionné au VI. Le montant total de l’aide ne peut excéder 100 % des coûts admissibles.
 
 <!-- p. 54 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « VIII. – A. – Le bénéfice du crédit d’impôt est subordonné à la délivrance d’un agrément préalable du ministre chargé du budget portant sur le plan d’investissement de l’entreprise, dans les conditions prévues à l’article 1649 nonies et sur avis conforme de l’établissement public mentionné au I de l’article L. 131-3 du code de l’environnement. Cet établissement public atteste que les activités exposées dans la demande d’agrément entrent dans le champ des activités éligibles défini au II du présent article.
 
@@ -2320,7 +2266,6 @@ III. – Les I et II s’appliquent aux demandes d’agrément déposées à com
 IV. – Le présent article entre en vigueur à une date fixée par décret, postérieure à la réception par le Gouvernement de la réponse de la Commission européenne permettant de le considérer comme conforme au droit de l’Union européenne en matière d’aides d’Etat, et au plus tard trois mois après cette réception.
 
 <!-- p. 55 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 36
 
@@ -2361,7 +2306,6 @@ b) A la seconde phrase, les mots : « elle n’est acquise » sont remplacés pa
 « Si l’entreprise crédit-preneuse ou locataire acquiert le bien, elle peut continuer à appliquer la déduction. La déduction cesse à compter de la cession ou de la cessation par l’entreprise du contrat de crédit-bail ou de location avec option d’achat ou du bien et ne peut pas s’appliquer au nouvel exploitant.
 
 <!-- p. 56 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « L’entreprise qui donne le bien en crédit-bail ou en location avec option d’achat ne peut pas pratiquer la déduction mentionnée au I bis.
 
@@ -2402,7 +2346,6 @@ II. – A compter du 1er janvier 2024, l’article 39 decies C du code général
 « b) La propulsion est également assurée à partir d’une énergie propulsive décarbonée ; « c) Et l’utilisation de ces énergies permet de respecter le niveau d’exigence environnementale au regard des critères prévus aux c et d du 102 septies de l’article 2 du règlement (UE) no 651/2014 de la Commission du 17 juin 2014 déclarant certaines catégories d’aides compatibles avec le marché intérieur en application des articles 107 et 108 du traité.
 
 <!-- p. 57 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Le taux de la déduction est porté à 75 % lorsque la propulsion principale du navire ou du bateau est assurée à partir de l’une des énergies mentionnées au premier alinéa du présent 3o et qu’elle provient de sources renouvelables ;
 
@@ -2429,7 +2372,6 @@ III. – Après l’article 39 decies C du code général des impôts, il est in
 « 2o Une somme égale à 105 % des coûts supplémentaires immobilisés, hors frais financiers, directement liés à l’installation d’équipements, acquis à l’état neuf, qui permettent l’utilisation du gaz naturel liquéfié comme énergie propulsive principale ou pour la production d’énergie électrique destinée à la propulsion principale des navires de transport de marchandises ou de passagers et qui sont affectés à leur activité, lorsque le contrat d’acquisition de ces équipements ou de construction du navire est conclu à compter de la date prévue par le décret mentionné au même V et jusqu’au 31 décembre 2027.
 
 <!-- p. 58 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Le présent 2o s’applique également, dans les mêmes conditions, aux équipements acquis à l’état neuf permettant l’utilisation du gaz de pétrole liquéfié, du gaz naturel comprimé, de l’ammoniac, du méthanol, de l’éthanol ou du diméthyl éther comme énergie propulsive principale ou pour la production d’énergie électrique destinée à la propulsion principale des navires de transport de marchandises ou de passagers et qui sont affectés à leur activité, lorsque le contrat d’acquisition de ces équipements ou de construction du navire est conclu à compter de la date prévue par le décret mentionné au V de l’article 42 de la loi no 2023-1322 du 29 décembre 2023 précitée et jusqu’au 31 décembre 2027 ;
 
@@ -2456,7 +2398,6 @@ III. – Après l’article 39 decies C du code général des impôts, il est in
 « III. – L’entreprise qui prend en location un bien neuf mentionné au I, dans les conditions prévues au 1 de l’article L. 313-7 du code monétaire et financier dans le cadre d’un contrat de crédit-bail ou de location avec option d’achat conclu à compter de la date prévue par le décret mentionné au V de l’article 42 de la loi no 2023-1322 du 29 décembre 2023 précitée et jusqu’au 31 décembre 2027, peut déduire une somme égale à 125 % des coûts d’investissement supplémentaires s’il s’agit d’équipements mentionnés au 1o du I du présent article, à 105 % des coûts d’investissement supplémentaires s’il s’agit d’équipements mentionnés au premier alinéa du 2o du même I, à 85 % des coûts d’investissement supplémentaires s’il s’agit d’un bien mentionné au premier alinéa du 3o dudit I ou à 20 % de la valeur d’origine, hors frais financiers, s’il s’agit d’un bien mentionné au 4o du même I, au moment de la signature du contrat. Elle peut également déduire une somme égale à 105 % des coûts d’investissement supplémentaires s’il s’agit d’équipements mentionnés au second alinéa du 2o du même I, lorsqu’elle prend en location un bien neuf mentionné au même I dans les conditions prévues au 1 de l’article L. 313-7 du code monétaire et financier, dans le cadre d’un contrat de crédit-bail ou de location avec option d’achat conclu à compter de la date prévue par le décret mentionné au V de l’article 42 de la loi no 2023-1322 du 29 décembre 2023 précitée et jusqu’au 31 décembre 2027. L’entreprise peut déduire une somme égale à 85 % de la valeur d’origine, hors frais financiers, des biens mentionnés au second alinéa du 4o du I du présent article lorsqu’elle prend en location un bien neuf mentionné au même I dans les conditions prévues au 1 de l’article L. 313-7 du code monétaire et financier, dans le cadre d’un contrat de crédit-bail ou de location avec option d’achat conclu à compter de la date prévue par le décret mentionné au V de l’article 42 de la loi no 2023-1322 du 29 décembre 2023 précitée et jusqu’au 31 décembre 2027. Cette déduction est répartie pro rata temporis sur la durée normale d’utilisation du bien à compter de l’entrée en location. Si l’entreprise crédit-preneuse ou locataire acquiert le bien et en remplit les conditions, elle peut continuer à appliquer la déduction. En cas de cession ou de cessation du contrat de crédit-bail ou de location avec option d’achat ou de cession du bien, la déduction n’est acquise à l’entreprise qu’à hauteur des montants déjà déduits du résultat à la date de la cession ou de la cessation, qui sont calculés pro rata temporis.
 
 <!-- p. 59 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Les coûts d’investissement supplémentaires des équipements mentionnés aux 1o à 3o du I du présent article ainsi que la valeur d’origine des biens mentionnés au second alinéa du 4o du même I pris en location dans le cadre d’un contrat de crédit-bail ou de location avec option d’achat sont déterminés dans les conditions prévues aux trois derniers alinéas dudit I.
 
@@ -2491,7 +2432,6 @@ I. – Le 3o de l’article 44 sexies-0 A du code général des impôts est comp
 II. – Le second alinéa de l’article L. 2172-3 du code de la commande publique est complété par une phrase ainsi rédigée : « Sont considérés comme innovants tous les travaux, les fournitures ou les services proposés par les jeunes entreprises définies à l’article 44 sexies-0 A du code général des impôts. »
 
 <!-- p. 60 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 45
 
@@ -2538,7 +2478,6 @@ Le premier alinéa de l’article 1649 bis C du code général des impôts est a
 2o La référence : « 150 VH bis » est remplacée par les mots : « L. 54-10-1 du code monétaire et financier ».
 
 <!-- p. 61 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 48
 
@@ -2579,7 +2518,6 @@ conditions prévues au c du 4 de l’article 21 du règlement (UE) no 651/2014 d
 « 7o Ses titres ne sont pas admis aux négociations sur un marché réglementé ou un système multilatéral de négociation français ou étranger au sens des articles L. 421-1 ou L. 424-1 du code monétaire et financier, sauf si ce marché est un système multilatéral de négociation où la majorité des instruments admis à la négociation sont émis par des petites ou moyennes entreprises au sens de l’annexe I au règlement (UE) no 651/2014 de la Commission du 17 juin 2014 précité ;
 
 <!-- p. 62 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 8o Elle est soumise à l’impôt sur les bénéfices dans les conditions de droit commun ou y serait soumise dans les mêmes conditions si son activité était exercée en France ;
 
@@ -2618,7 +2556,6 @@ conditions prévues au c du 4 de l’article 21 du règlement (UE) no 651/2014 d
 « IV. – Le 5 du I de l’article 197 du présent code est applicable.
 
 <!-- p. 63 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « A. – Le bénéfice de l’avantage fiscal prévu au I du présent article est subordonné à la conservation par le contribuable des titres reçus en contrepartie de sa souscription au capital de la société jusqu’au 31 décembre de la cinquième année suivant celle de la souscription.
 
@@ -2645,7 +2582,6 @@ conditions prévues au c du 4 de l’article 21 du règlement (UE) no 651/2014 d
 « VI. – A. – Les contribuables domiciliés fiscalement en France peuvent bénéficier d’une réduction de leur impôt sur le revenu égale à 18 % des versements effectués au titre de souscriptions en numéraire de parts de fonds communs de placement dans l’innovation mentionnés à l’article L. 214-30 du code monétaire et financier ou de parts de fonds d’investissement de proximité mentionnés à l’article L. 214-31 du même code ou d’un organisme similaire d’un autre Etat membre de l’Union européenne ou d’un Etat partie à l’accord sur l’Espace économique européen ayant conclu avec la France une convention d’assistance administrative en vue de lutter contre la fraude et l’évasion fiscales.
 
 <!-- p. 64 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « L’avantage prévu au premier alinéa du présent A ne s’applique que lorsque les conditions suivantes sont satisfaites :
 
@@ -2680,7 +2616,6 @@ conditions prévues au c du 4 de l’article 21 du règlement (UE) no 651/2014 d
 « Les souscriptions réalisées au capital d’une société holding animatrice ouvrent droit à l’avantage fiscal mentionné au même I lorsque la société est constituée et contrôle au moins une filiale depuis au moins douze mois. Pour l’application du présent alinéa, une société holding animatrice s’entend d’une société qui, outre la gestion d’un portefeuille de participations, participe activement à la conduite de la politique de son groupe et au contrôle de ses filiales et rend, le cas échéant et à titre purement interne, des services spécifiques, administratifs, juridiques, comptables, financiers et immobiliers.
 
 <!-- p. 65 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « X. – Un décret fixe les modalités d’application du VI, notamment les obligations déclaratives incombant aux porteurs de parts ainsi qu’aux gérants et dépositaires des fonds.
 
@@ -2719,7 +2654,6 @@ conditions prévues au c du 4 de l’article 21 du règlement (UE) no 651/2014 d
 « III. – A. – Par dérogation au A du I de l’article 199 terdecies-0 A, le taux de la réduction d’impôt est porté à 50 % pour les souscriptions mentionnées au I du présent article. « B. – Par dérogation au huitième alinéa du D du I de l’article 199 terdecies-0 A, est retenu au numérateur le montant des seuls versements effectués par la société mentionnée au 2o du I du présent article, à raison des souscriptions en numéraire au capital des entreprises mentionnées au 1o du même I avant la date de clôture de l’exercice au cours duquel le contribuable a procédé aux versements correspondants à sa souscription dans cette société.
 
 <!-- p. 66 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « C. – Par dérogation au II de l’article 199 terdecies-0 A :
 
@@ -2784,7 +2718,6 @@ f) La première phrase du dernier alinéa est ainsi modifiée :
 - à la fin, les mots : « 1o du I de l’article 199 terdecies-0 A ou au I de l’article 885-0 V bis dans sa rédaction en vigueur au 31 décembre 2017 » sont remplacés par les mots : « A du même I ».
 
 <!-- p. 67 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le code monétaire et financier est ainsi modifié : A. – L’article L. 214-30 est ainsi modifié : 1o Le I est ainsi modifié : a) Au premier alinéa, les mots : « c, e et i du 1 bis du I de l’article 885-0 V bis du code général des impôts dans sa rédaction en vigueur au 31 décembre 2017 » sont remplacés par les mots : « 3o, 5o et 9o du C du I de l’article 199 terdecies-0 A du code général des impôts » ;
 
@@ -2819,7 +2752,6 @@ IV. – La perte de recettes résultant pour l’Etat du présent article est co
 I. – Le premier alinéa du II de l’article 200 undecies du code général des impôts est ainsi modifié : 1o La première phrase est ainsi modifiée : a) Le taux : « 50 % » est remplacé par le taux : « 60 % » ; b) Le mot : « quatorze » est remplacé par le mot : « dix-sept » ; 2o La deuxième phrase est ainsi modifiée : a) Le taux : « 60 % » est remplacé par le taux : « 80 % » ; b) Après le mot : « maladie », la fin est ainsi rédigée : « , d’un accident du travail ou d’une formation professionnelle. »
 
 <!-- p. 68 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le I s’applique aux dépenses engagées à compter du 1er janvier 2024.
 
@@ -2868,7 +2800,6 @@ Après la section II bis du chapitre Ier bis du titre III de la deuxième partie
 « Pour l’application de la taxe, est assimilée à une activité de location de phonogrammes ou de vidéomusiques la mise à la disposition du public d’un service offrant, à titre autre qu’accessoire, l’accès à titre onéreux ou à titre gratuit à des enregistrements phonographiques ou vidéomusicaux, sur demande individuelle formulée par un procédé de communication électronique. Le présent alinéa n’est pas applicable au service gratuit dont l’objet principal est d’assurer la fourniture d’informations relatives à des œuvres musicales et leur promotion auprès du public.
 
 <!-- p. 69 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – Les services mentionnés au I sont réputés mis à la disposition du public en France lorsqu’ils sont effectués en faveur des personnes qui sont établies ou ont leur domicile ou leur résidence habituelle en France.
 
@@ -2917,7 +2848,6 @@ I. – Au premier alinéa du III des articles 220 quindecies et 220 sexdecies du
 II. – Le I ne s’applique qu’aux sommes venant en déduction de l’impôt dû. III. – La perte de recettes pour l’Etat résultant du I est compensée à due concurrence par la création d’une taxe additionnelle à l’accise sur les tabacs prévue au chapitre IV du titre Ier du livre III du code des impositions sur les biens et services.
 
 <!-- p. 70 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 59
 
@@ -2962,7 +2892,6 @@ A la première phrase du 2 du II de l’article 244 quater L du code général d
 A la fin du VIII de l’article 244 quater O du code général des impôts, l’année : « 2023 » est remplacée par l’année : « 2026 ».
 
 <!-- p. 71 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 67
 
@@ -3005,7 +2934,6 @@ V. – La perte de recettes résultant du I pour l’Etat est compensée, à due
 I. – L’article L. 315-2 du code de la consommation est ainsi modifié : 1o Le premier alinéa est complété par une phrase ainsi rédigée : « Le prêt avance mutation peut financer les frais liés à l’inscription d’une hypothèque et les frais notariés. » ;
 
 <!-- p. 72 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o Après le deuxième alinéa, il est inséré un alinéa ainsi rédigé : « Les prêts avance mutation mentionnés au premier alinéa du présent article peuvent être consentis sans intérêt pour le financement de travaux permettant d’améliorer la performance énergétique du logement, dans les conditions prévues à l’article 244 quater T du code général des impôts. Ces prêts ouvrent droit au bénéfice du crédit d’impôt prévu au même article 244 quater T. »
 
@@ -3047,7 +2975,6 @@ b) La seconde ligne du tableau du dernier alinéa est ainsi rédigée :
 b) Il est ajouté un alinéa ainsi rédigé : « Les loyers et redevances maximaux des conventions conclues en application de l’article L. 831-1 du présent code peuvent être augmentés par avenant, dans des conditions fixées par décret, pour tenir compte de l’amélioration de la performance énergétique et environnementale des logements à l’issue de travaux réalisés dans les conditions prévues à l’article 1384 C bis du code général des impôts. Le décret fixe notamment le taux maximal d’augmentation par avenant des loyers et redevances. »
 
 <!-- p. 73 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 III. – Le code général des impôts est ainsi modifié : 1o Après l’article 199 ter U, il est inséré un article 199 ter V ainsi rédigé : « Art. 199 ter V. – I. – Le crédit d’impôt défini à l’article 244 quater T est imputé à hauteur d’un cinquième de son montant sur l’impôt sur le revenu dû par le contribuable au titre de l’année au cours de laquelle l’établissement de crédit ou la société de financement a versé des prêts avance mutation ne portant pas intérêt dans les conditions prévues au même article 244 quater T et par fractions égales sur l’impôt sur le revenu dû au titre des quatre années suivantes. Si la fraction du crédit d’impôt excède l’impôt dû au titre de chacune de ces années, l’excédent est restitué.
 
@@ -3099,7 +3026,6 @@ III. – Le code général des impôts est ainsi modifié : 1o Après l’articl
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Par dérogation, lorsque les revenus du ménage au titre de l’avant-dernière année précédant celle du paiement de la dépense, appréciés dans les conditions prévues au même IV, sont inférieurs ou égaux à ces seuils, il y a lieu de retenir ceux de l’année précédant celle du paiement de la dépense ;
 
@@ -3134,7 +3060,6 @@ b) A la fin du 3o du II, la référence : « 1609 G » est remplacée par la ré
 « E. – L’emprunteur fournit à l’établissement de crédit, à la société de financement ou à la société de tiers-financement mentionné au A du présent I, à l’appui de sa demande de prêt avance mutation ne portant pas intérêt et pour justifier des travaux réalisés, les documents mentionnés au 5 du I de l’article 244 quater U, dans les conditions et selon les modalités prévues au même 5.
 
 <!-- p. 75 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « F. – Il ne peut être accordé qu’un seul prêt avance mutation ne portant pas intérêt par logement. « G. – La durée du prêt avance mutation ne portant pas intérêt ne peut excéder une durée fixée par décret, qui ne peut être supérieure à dix ans à compter de l’émission de l’offre de prêt.
 
@@ -3173,7 +3098,6 @@ a) Le I est ainsi modifié :
 - au dernier alinéa du 2, les mots : « au 1o ter » sont remplacés par les mots : « aux 1o bis et 1o ter » ;
 
 <!-- p. 76 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 - après le mot : « mentionnés », la fin de la seconde phrase du 4 est ainsi rédigée : « aux 1o bis et 1o ter et au 2o du
 
@@ -3216,7 +3140,6 @@ f) Le VI bis est ainsi rédigé : « VI bis. – A. – L’avance remboursable 
 « F. – Le montant de l’avance remboursable mentionnée au A du présent VI bis ne peut excéder 30 000 € par logement affecté à l’usage d’habitation, utilisé ou destiné à être utilisé en tant que résidence principale et détenu par l’une des personnes mentionnées aux 3o et 4o du 3 du I. Par dérogation, ce montant est porté à 50 000 € lorsque l’avance finance des travaux mentionnés au 2o du 2 du même I ou au 2o du B du présent VI bis.
 
 <!-- p. 77 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « La durée du remboursement de l’avance remboursable mentionnée au A du présent VI bis ne peut excéder cent quatre-vingts mois. Par dérogation, cette durée est portée à deux cent quarante mois lorsque l’avance finance des travaux mentionnés au 2o du 2 du I ou au 2o du B du présent VI bis.
 
@@ -3259,7 +3182,6 @@ construit, soit amélioré, soit acquis et amélioré avec le concours financier
 « c) Les logements résultant de ces travaux respectent les critères de la sécurité d’usage, de qualité sanitaire et à d’accessibilité des bâtiments prévus respectivement au chapitre IV du titre III, au titre V et au titre VI du livre Ier du même code. Un décret détermine les situations et les conditions dans lesquelles le respect de tout ou partie de ces critères n’est pas une condition d’éligibilité au taux réduit en raison d’une incompatibilité avec les contraintes architecturales ou patrimoniales pesant sur le bâtiment ou lorsque les travaux nécessaires font courir un risque à l’intégrité du bâti ;
 
 <!-- p. 78 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « d) Les logements et les travaux font l’objet d’une décision d’agrément délivrée par le représentant de l’Etat. » ;
 
@@ -3318,7 +3240,6 @@ b) Après le même I, il est inséré un I bis ainsi rédigé : « I bis. – Re
 13o Au premier alinéa du II bis de l’article 284, la référence : « c » est remplacée par les mots : « 1o ou 4o du I » ;
 
 <!-- p. 79 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 14o Le 3o du 2 du C du I de la section II du chapitre Ier du titre Ier de la deuxième partie du livre Ier est complété par un article 1384 C bis ainsi rédigé :
 
@@ -3361,7 +3282,6 @@ VIII. – Au premier alinéa du V de l’article 65 de la loi no 2022-1726 du 30
 X. – A. – Le 1o du I et le 8o du II s’appliquent aux offres de prêts avance mutation émises à compter du 1er janvier 2024.
 
 <!-- p. 80 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 B. – Le 2o du I et les 1o, 4o à 6o et 16o du III s’appliquent aux offres de prêts avance mutation ne portant pas intérêt émises à compter du 1er septembre 2024 et jusqu’au 31 décembre 2027.
 
@@ -3406,7 +3326,6 @@ I. – Le code général des impôts est ainsi modifié : 1o Au deuxième aliné
 5o L’article 44 terdecies est ainsi modifié : a) Au troisième alinéa du I, après la référence : « 44 quindecies, », est insérée la référence : « 44 quindecies A, » ;
 
 <!-- p. 81 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 b) Au second alinéa du III, les références : « 44 duodecies, 44 quindecies » sont remplacées par la référence : « 44 quindecies A » ;
 
@@ -3453,7 +3372,6 @@ c) Il est ajouté un article 44 quindecies A ainsi rédigé : « Art. 44 quindec
 « 1o Sa densité de population est inférieure à trente-cinq habitants par kilomètre carré ; « 2o Son revenu disponible médian par unité de consommation est inférieur ou égal à la médiane des revenus médians disponibles par unité de consommation par département.
 
 <!-- p. 82 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « D. – Sont classées en zone France ruralités revitalisation les communes de France métropolitaine dont la population est inférieure à 30 000 habitants et qui sont membres d’un établissement public de coopération intercommunale à fiscalité propre remplissant les conditions suivantes :
 
@@ -3486,7 +3404,6 @@ c) Il est ajouté un article 44 quindecies A ainsi rédigé : « Art. 44 quindec
 « VII. – Les exonérations prévues au I ne s’appliquent pas aux activités bénéficiant ou ayant bénéficié dans les zones France ruralités revitalisation mentionnées aux II et III, au titre d’une ou de plusieurs des cinq années précédant l’année de la création ou de la reprise, des articles 44 sexies, 44 sexies A, 44 septies dans sa rédaction antérieure à la loi no 2021-1900 du 30 décembre 2021 de finances pour 2022, 44 octies dans sa rédaction antérieure à la même loi, 44 octies A, 44 duodecies, 44 terdecies, 44 quaterdecies, 44 quindecies, 44 sexdecies ou 44 septdecies ou d’une prime d’aménagement du territoire.
 
 <!-- p. 83 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Les exonérations ne s’appliquent pas aux créations ou aux reprises d’activité ou d’entreprise consécutives au transfert, à la concentration ou à la restructuration d’activités précédemment exercées dans les zones France ruralités revitalisation et France ruralités revitalisation “plus” mentionnées aux II et III du présent article, sauf pour la durée restant à courir si l’activité reprise ou transférée bénéficie ou a bénéficié de l’exonération prévue au présent article.
 
@@ -3523,7 +3440,6 @@ b) Le II est ainsi modifié :
 - au dernier alinéa, le mot : « cinq » est remplacé par le mot : « huit » ;
 
 <!-- p. 84 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 c) Au IV, la référence : « 44 duodecies, » est supprimée et la référence : « 44 quindecies » est remplacée par la référence : « 44 quindecies A » ;
 
@@ -3566,7 +3482,6 @@ c) Au IV, la référence : « 44 duodecies, » est supprimée et la référence 
 « L’exonération porte sur les éléments déclarés dans le délai prévu aux deux premiers alinéas du présent III. « IV. – Lorsque les conditions requises pour bénéficier de l’une des exonérations prévues aux articles 1382 H, 1383 C ter, 1383 D, 1383 F, 1383 I ou 1383 J et de celle prévue au présent article sont satisfaites, le contribuable doit opter pour l’un ou l’autre de ces régimes avant le 1er janvier de l’année au titre de laquelle l’exonération prend effet. L’option est irrévocable et vaut pour l’ensemble des communes et des établissements publics de coopération intercommunale à fiscalité propre.
 
 <!-- p. 85 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « V. – Le bénéfice de l’exonération est subordonné au respect du même règlement européen que celui appliqué pour l’exonération de l’activité dont le contribuable bénéficie sur le fondement de l’article 44 quindecies A.
 
@@ -3617,7 +3532,6 @@ b) Le I septies est ainsi modifié :
 - la référence : « , I quinquies A » et la référence : « , I sexies » sont supprimées ; 31o La première phrase du dernier alinéa de l’article 1466 D est ainsi modifiée : a) La référence : « 1464 G, » est supprimée ; b) La référence : « 1465 A, » est supprimée ; c) Les mots : « et 1466 B » sont remplacés par les mots : « , 1466 B et 1466 G » ;
 
 <!-- p. 86 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 32o A la première phrase du VI de l’article 1466 F, la référence : « , 1464 G » est supprimée ; 33o Le II de la section V du chapitre Ier du titre Ier de la deuxième partie du livre Ier est complété par un article 1466 G ainsi rédigé :
 
@@ -3656,7 +3570,6 @@ b) Le I septies est ainsi modifié :
 III. – Au second alinéa de l’article L. 211-2 du code de l’éducation, les mots : « de revitalisation rurale visées à l’article 1465 A » sont remplacés par les mots : « France ruralités revitalisation mentionnées aux II et III de l’article 44 quindecies A ».
 
 <!-- p. 87 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 IV. – A l’article L. 221-5 du code forestier, les mots : « zone de revitalisation rurale » sont remplacés par les mots : « zones France ruralités revitalisation mentionnées aux II et III de l’article 44 quindecies A ».
 
@@ -3707,7 +3620,6 @@ XIV. – Au premier alinéa du VII de l’article 130 de la loi no 2006-1771 du 
 XV. – Au second alinéa du 1o du E bis du XV de l’article 59 de la loi no 2015-991 du 7 août 2015 portant nouvelle organisation territoriale de la République, la référence : « , 1465 A » et la référence : « , I sexies » sont supprimées.
 
 <!-- p. 88 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 XVI. – A la fin de l’article 7 de la loi no 2016-1888 du 28 décembre 2016 de modernisation, de développement et de protection des territoires de montagne, la date : « 31 décembre 2023 » est remplacée par la date : « 30 juin 2024 ».
 
@@ -3744,7 +3656,6 @@ I. – L’article 199 undecies B du code général des impôts est ainsi modifi
 2o Le g est ainsi rédigé : « g) Toutes les activités immobilières et les activités de location de meublés de tourisme au sens de l’article L. 324-1-1 du code du tourisme. Toutefois, cette exclusion ne s’applique ni à l’exploitation de meublés de tourisme classés au sens de l’article L. 324-1 du même code lorsque l’exploitant réalise directement l’ensemble des prestations mentionnées au b du 4o de l’article 261 D du présent code, ni à l’exploitation de chambres d’hôtes au sens de l’article L. 324-3 du code du tourisme ; »
 
 <!-- p. 89 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 3o Le quatorzième alinéa est ainsi modifié : a) A la première phrase, après le mot : « classés », sont insérés les mots : « et aux travaux de réhabilitation lourde d’immeubles autres que ceux à usage d’habitation » ;
 
@@ -3779,7 +3690,6 @@ b) A la onzième phrase, après le mot : « hôtelière », sont insérés les m
 2o Le troisième alinéa est ainsi modifié : a) A la première phrase, après le mot : « classés », sont insérés les mots : « et aux travaux de réhabilitation lourde d’immeubles autres que ceux à usage d’habitation » ;
 
 <!-- p. 90 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 b) Après le mot : « indispensables », la fin de la seconde phrase est ainsi rédigée : « à l’exercice d’une activité aquacole, agricole, sylvicole ou minière. » ;
 
@@ -3818,7 +3728,6 @@ C. – A la seconde phrase du dernier alinéa du III, le mot : « dernier » est
 E. – Au 1 du IX, après le mot : « hôtelière », sont insérés les mots : « et de réhabilitation lourde d’immeubles autres que ceux à usage d’habitation ».
 
 <!-- p. 91 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 IV. – L’article 244 quater Y du code général des impôts est ainsi modifié :
 
@@ -3861,7 +3770,6 @@ B. – 1. Le a du 3o et les 4o et 6o du A et les B à E du I, le dernier alinéa
 C. – Pour les investissements réalisés dans les départements d’outre-mer et à Saint-Martin, dans les secteurs des transports et du haut débit, les réductions d’impôt prévues aux I, I bis et I ter de l’article 199 undecies B du code général des impôts et aux I et II de l’article 244 quater Y du même code, la déduction prévue aux I et II de l’article 217 undecies dudit code ainsi que le crédit d’impôt prévu au I de l’article 244 quater W du même code s’appliquent aux investissements mis en service et aux agréments délivrés jusqu’au 31 décembre 2023 et à compter d’une date fixée par décret, qui ne peut être postérieure de plus de trois mois à la date de réception par le Gouvernement de la réponse de la Commission européenne permettant de considérer le dispositif lui ayant été notifié comme conforme au droit de l’Union européenne en matière d’aides d’Etat.
 
 <!-- p. 92 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 76
 
@@ -3910,7 +3818,6 @@ B. – L’article 1586 quater est ainsi modifié : 1o Le I est ainsi modifié :
 - à la fin, le taux : « 0,19 % » est remplacé par le taux : « 0,09 % » ; 2o Le II est ainsi modifié : a) A la fin, le montant : « 250 € » est remplacé par le montant : « 188 € » ; b) A la fin, le montant : « 188 € » est remplacé par le montant : « 125 € » ;
 
 <!-- p. 93 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 c) A la fin, le montant : « 125 € » est remplacé par le montant : « 63 € » ;
 
@@ -3953,7 +3860,6 @@ E. – Le XXVII est ainsi modifié : 1o Le début du G est ainsi rédigé : « G
 5o Après le même I, sont insérés des I bis à I quinquies ainsi rédigés : « I bis. – Le e du 1o du Q s’applique à la cotisation foncière des entreprises due au titre de 2024.
 
 <!-- p. 94 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « I ter. – Le f du 1o du Q s’applique à la cotisation foncière des entreprises due au titre de 2025. « I quater. – Le g du 1o du Q s’applique à la cotisation foncière des entreprises due au titre de 2026. « I quinquies. – Le b du 3o du Q s’applique à la cotisation foncière des entreprises due au titre de 2024 à 2026. » IV. – A. – Le F du I et le II s’appliquent à compter du 1er janvier 2023. B. – Les A et D du I s’appliquent à compter du 1er janvier 2024. C. – Le deuxième alinéa des a, b, c et d du 1o et le a du 2o du B du I s’appliquent à la cotisation sur la valeur ajoutée des entreprises due par les redevables au titre de 2024.
 
@@ -3997,7 +3903,6 @@ c) Le 4 est ainsi modifié :
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 81
 
@@ -4026,7 +3931,6 @@ b) A la première phrase du 1 et au 2, les mots : « à l’article 293 B » son
 6o Le 6 de l’article 287 est complété par un c ainsi rédigé : « c) Les livraisons de biens et les prestations de services couvertes par les franchises prévues aux articles 293 B et 293 B bis. Toutefois, le présent c ne s’applique pas lorsque l’assujetti relevant de l’une des franchises prévues à l’article 293 B bis ne remplit pas, dans l’Etat membre d’établissement, tout ou partie des obligations prévues par les dispositions transposant, dans cet Etat membre, les 1 et 2 de l’article 284 ter de la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée. » ;
 
 <!-- p. 96 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 7o Au second alinéa du A du IV de l’article 289 B, les mots : « à l’article 293 B » sont remplacés par les mots : « aux articles 293 B et 293 B bis » ;
 
@@ -4069,7 +3973,6 @@ b) A la première phrase du 1 et au 2, les mots : « à l’article 293 B » son
 « 2o Les livraisons par les auteurs d’œuvres de l’esprit, à l’exception des architectes, de leurs œuvres mentionnées aux 1o à 12o de l’article L. 112-2 du code de la propriété intellectuelle et la cession des droits patrimoniaux qui leur sont reconnus par la loi ;
 
 <!-- p. 97 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 3o Les opérations relatives à l’exploitation des droits patrimoniaux qui sont reconnus par la loi aux artistes-interprètes mentionnés à l’article L. 212-1 du même code.
 
@@ -4110,7 +4013,6 @@ b) A la première phrase du 1 et au 2, les mots : « à l’article 293 B » son
 « B. – L’assujetti communique les informations énoncées au A du présent III dans un délai d’un mois à compter de la fin du trimestre civil.
 
 <!-- p. 98 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « IV. – L’assujetti mentionné au I informe l’administration française, dans un délai de quinze jours ouvrables, lorsque son chiffre d’affaires annuel dans l’Union européenne dépasse le montant mentionné au 1o du I de l’article 293 B bis.
 
@@ -4153,7 +4055,6 @@ b) A la première phrase du 1 et au 2, les mots : « à l’article 293 B » son
 « En cas de délivrance d’une facture, d’une note d’honoraires ou de tout autre document en tenant lieu par ces assujettis pour leurs livraisons de biens et leurs prestations de services, la facture, la note d’honoraires ou le document doit comporter la mention correspondant à la base légale de la franchise : “TVA non applicable, article 293 B du CGI” ou “TVA non applicable, article 293 B bis du CGI” ou une référence à l’article 284 de la directive 2006/112/CE du Conseil du 28 novembre 2006 précitée. » ;
 
 <!-- p. 99 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 14o L’article 293 G est abrogé ; 15o A la première phrase du II de l’article 302 bis MB, les mots : « à l’article 293 D » sont remplacés par les mots : « au I de l’article 293 D » ;
 
@@ -4192,7 +4093,6 @@ Le code général des impôts est ainsi modifié :
 1o Le 4o de l’article 261 D est ainsi modifié : a) Le a est abrogé ;
 
 <!-- p. 100 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 b) Le b est ainsi rédigé :
 
@@ -4239,7 +4139,6 @@ I. – Le code général des impôts est ainsi modifié : 1o Au b du 2o du III d
 « III. – Pour l’application du 2o du III de l’article 278 sexies aux logements et aux travaux pour lesquels la demande de permis de construire est déposée en 2024 et qui sont situés dans ou à proximité d’un quartier prioritaire de la politique de la ville, la condition tenant à la conclusion d’un contrat de ville est appréciée au 31 décembre 2024. »
 
 <!-- p. 101 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le titre IV du livre IV du code de la construction et de l’habitation est ainsi modifié :
 
@@ -4292,7 +4191,6 @@ II. – Le III de l’article 26 de la loi no 2022-1157 du 16 août 2022 de fina
 « Les catégories mentionnées au deuxième alinéa du présent A sont celles mentionnées à l’article 51 de la loi no 2008-776 du 4 août 2008 de modernisation de l’économie. L’appartenance à une catégorie s’apprécie au niveau de chaque personne juridique au 1er janvier 2025, sur la base du dernier exercice clos avant cette date ou, en l’absence d’un tel exercice, sur celle du premier exercice clos à compter de cette date.
 
 <!-- p. 102 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Le premier alinéa du présent A s’applique après l’obtention de l’autorisation prévue au 1 de l’article 395 de la directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée.
 
@@ -4335,7 +4233,6 @@ Le 9o du VI de l’article 9 de la loi no 2022-1157 du 16 août 2022 de finances
 1o A la fin du premier alinéa, les mots : « est insérée une ligne ainsi rédigée » sont remplacés par les mots : « sont insérées deux lignes ainsi rédigées » ;
 
 <!-- p. 103 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p103-t102 pages=103 -->
 - **Titre** : 2o Le tableau du second alinéa est ainsi rédigé : «
@@ -4381,7 +4278,6 @@ c) Les deux derniers alinéas sont ainsi rédigés : « Lorsque l’activité de
 2o A la première phrase du III, la référence : « a » est remplacée par la référence : « c » ; C. – Au I de l’article 69, le montant : « 91 900 € » est remplacé par le montant : « 120 000 € ». II. – Le code des impositions sur les biens et services est ainsi modifié : A. – Le 2o de l’article L. 133-4 est ainsi rédigé : « 2o Le règlement d’exemption par catégorie pour les petites et moyennes entreprises dans le secteur de la pêche et de l’aquaculture s’entend du règlement (UE) 2022/2473 du 14 décembre 2022 déclarant certaines catégories d’aides aux entreprises actives dans la production, la transformation et la commercialisation des produits de la pêche et de l’aquaculture compatibles avec le marché intérieur en application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne, dans sa rédaction en vigueur ; »
 
 <!-- p. 104 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 B. – La première phrase du dernier alinéa de l’article L. 312-35 est ainsi modifiée : 1o Le montant : « 18,82 € » est remplacé par le montant : « 24,81 € » ; 2o Au 1er janvier 2025, le montant : « 24,81 € » est remplacé par le montant : « 30,8 € » ; 3o Au 1er janvier 2026, le montant : « 30,8 € » est remplacé par le montant : « 36,79 € » ; 4o Au 1er janvier 2027, le montant : « 36,79 € » est remplacé par le montant : « 42,78 € » ; 5o Au 1er janvier 2028, le montant : « 42,78 € » est remplacé par le montant : « 48,77 € » ; 6o Au 1er janvier 2029, le montant : « 48,77 € » est remplacé par le montant : « 54,76 € » ; C. – Au 1er janvier 2030, le même dernier alinéa est supprimé ; D. – L’article L. 312-42 est ainsi rédigé : « Art. L. 312-42. – Le bénéfice des tarifs réduits constitutifs d’une aide d’Etat prévus au présent paragraphe est subordonné au respect des conditions prévues à l’article 44 du règlement général d’exemption par catégorie. » ;
 
@@ -4402,7 +4298,6 @@ J. – L’article L. 312-74 est ainsi modifié : 1o Les mots : « ou SEQE » so
 L. – L’article L. 312-76 est ainsi modifié : 1o Au premier alinéa, les mots : « produits taxables en tant que combustible et » sont remplacés par les mots : « charbons et gaz naturels combustible » ;
 
 <!-- p. 105 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o Le 2o est complété par les mots : « pour les installations fixes » ; M. – L’article L. 312-77 est ainsi modifié : 1o Au premier alinéa, les mots : « produits taxables en tant que combustible et » sont remplacés par les mots : « gaz naturels combustible » ;
 
@@ -4447,7 +4342,6 @@ b) Le tableau du deuxième alinéa du C est ainsi modifié :
 - à la dernière ligne de la troisième colonne, le taux : « 1,1 % » est remplacé par le taux : « 1,2 % » ;
 
 <!-- p. 106 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 c) Au a du 1o du même C, la première occurrence du taux : « 50 % » est remplacée par le taux : « 60 % » et la seconde occurrence du taux : « 50 % » est remplacée par le taux : « 40 % » ;
 
@@ -4504,7 +4398,6 @@ Le II entre en vigueur le 1er janvier 2025. V. – La perte de recettes résulta
 I. – Le code des assurances est ainsi modifié : 1o A la première phrase du 2o de l’article L. 421-4-1, les mots : « proportionnelle aux primes ou cotisations du dernier exercice, accessoires et rappels compris et annulations déduites, relatives à l’assurance des véhicules terrestres à moteur et des » sont remplacés par les mots : « assise sur toutes les primes ou cotisations nettes qu’elles perçoivent pour l’assurance des risques de responsabilité civile résultant d’accidents causés par les véhicules terrestres à moteur et les » ;
 
 <!-- p. 107 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o Le 2o de l’article L. 421-4-2 est ainsi rédigé : « 2o Pour la contribution des entreprises d’assurance, ce taux est compris entre 0 % et 1 % des primes ou cotisations mentionnées au 2o du même article L. 421-4-1 ; ».
 
@@ -4610,7 +4503,6 @@ Le chapitre Ier du titre II du livre IV du code des impositions sur les biens et
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 » ; 8o L’article L. 421-63 est ainsi modifié : a) Au premier alinéa, l’année : « 2013 » est remplacée par l’année : « 2014 » ; b) Le tableau du dernier alinéa est supprimé ; 9o L’article L. 421-64 est ainsi modifié : a) Au premier alinéa, l’année : « 2013 » est remplacée par l’année : « 2014 » ; b) Après le même premier alinéa, il est inséré un tableau ainsi rédigé :
 
@@ -4635,7 +4527,6 @@ Le chapitre Ier du titre II du livre IV du code des impositions sur les biens et
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 » ; c) A la première ligne du tableau du deuxième alinéa, les mots : « les années à compter de » sont remplacés par les mots : « l’année » ;
 
@@ -4676,7 +4567,6 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 16o A la fin du b du 1o de l’article L. 421-94 et au premier alinéa de l’article L. 421-113, les mots : « l’ancienneté » sont remplacés par les mots : « les émissions de polluants atmosphériques » ;
 
 <!-- p. 111 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 17o Après l’article L. 421-119, il est inséré un article L. 421-119-1 ainsi rédigé : « Art. L. 421-119-1. – Le tarif annuel est déterminé au moyen du barème suivant : « 1o Pour le véhicule immatriculé en recourant à la méthode de détermination des émissions de dioxyde de carbone dite WLTP, au sens de l’article L. 421-6, le barème WLTP mentionné à l’article L. 421-120 associant un tarif marginal à chaque fraction de la masse des émissions de dioxyde de carbone ;
 
@@ -4721,7 +4611,6 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
@@ -4774,7 +4663,6 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
@@ -4827,7 +4715,6 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
@@ -4878,7 +4765,6 @@ d) Le tableau du dernier alinéa est supprimé ; 10o L’avant-dernier alinéa d
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Art. L. 421-122. – Le barème en puissance administrative associant un tarif marginal à chaque fraction de la puissance administrative, exprimée en chevaux administratifs, est le suivant :
 
@@ -4930,7 +4816,6 @@ b) Les articles L. 421-134 et L. 421-135 sont ainsi rédigés : « Art. L. 421-1
 I. – La section 5 du chapitre III du titre III du livre III de la troisième partie du code général des collectivités territoriales, dans sa rédaction résultant de l’ordonnance no 2023-661 du 26 juillet 2023 prise en application des dispositions de l’article 137 de la loi du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets et de l’article 128 de la loi du 30 décembre 2021 de finances pour 2022, est ainsi modifiée :
 
 <!-- p. 116 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 1o Au premier alinéa de l’article L. 3333-11, le mot : « départementales » est remplacé par les mots : « de son domaine public routier » ;
 
@@ -4975,7 +4860,6 @@ II. – La section 6 du chapitre Ier du titre II du livre IV du code des imposit
 « Art. L. 421-217-1. – L’autorité compétente peut instituer une exonération applicable à tout poids lourd spécialisé utilisé pour le transport de fonds.
 
 <!-- p. 117 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Le bénéfice de cette exonération est subordonné, au titre du droit européen des aides d’Etat, au respect des conditions prévues par le règlement général de minimis.
 
@@ -5022,7 +4906,6 @@ IV. – L’ordonnance no 2023-661 du 26 juillet 2023 prise en application des d
 V. – Le présent article entre en vigueur le 1er janvier 2024. VI. – A compter d’une date fixée par décret, qui ne peut être postérieure de plus de six mois à la date de réception par le Gouvernement de la réponse de la Commission européenne permettant de considérer ces dispositions lui ayant été notifiées comme conformes au droit de l’Union européenne en matière d’aides d’Etat, le second alinéa de l’article L. 421-217-1 du code des impositions sur les biens et services, dans sa rédaction résultant du 4o du II du présent article, est supprimé.
 
 <!-- p. 118 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 99
 
@@ -5075,7 +4958,6 @@ I. – Le titre II du livre IV du code des impositions sur les biens et services
 « 1o Les contreparties des opérations qui répondent aux conditions cumulatives suivantes : « a) Elles relèvent d’une activité distincte et indépendante de l’exploitation d’une infrastructure de transport de longue distance rattachée au territoire de taxation ;
 
 <!-- p. 119 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « b) Elles ne sont pas réalisées au moyen d’une telle infrastructure ; « c) Elles ne résultent pas d’une valorisation du domaine relatif à une telle infrastructure ou à ses accessoires ; « 2o Les contreparties obtenues au titre de la vente d’électricité produite par l’entreprise mentionnée au premier alinéa à des personnes autres que les usagers des infrastructures de transport de longue distance exploitées.
 
@@ -5140,7 +5022,6 @@ I. – Le titre II du livre IV du code des impositions sur les biens et services
 « Art. L. 425-18. – La taxe est acquittée par acomptes.
 
 <!-- p. 120 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ## « Sous-section 8
 
@@ -5191,7 +5072,6 @@ b) Après le I, il est inséré un I bis ainsi rédigé :
 « I bis. – La redevance ne s’applique pas aux personnes suivantes : « 1o Les propriétaires et les occupants d’immeubles à usage principal d’habitation ;
 
 <!-- p. 121 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2o Les abonnés au service d’eau potable dont les activités impliquent des utilisations de l’eau assimilables aux activités d’élevage prévues au I de l’article L. 213-10-3 ou à un usage domestique des installations, des ouvrages, des travaux et des activités mentionnés à l’article L. 214-1 ;
 
@@ -5242,7 +5122,6 @@ b) Après le I, il est inséré un I bis ainsi rédigé :
 - au quatrième alinéa, les mots : « à l’exception des activités d’élevage, » sont supprimés ;
 
 <!-- p. 122 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 f) Il est ajouté un V ainsi rédigé : « V. – Un décret détermine les modalités d’application du présent article. » ; 5o L’article L. 213-10-3 est ainsi rédigé : « Art. L. 213-10-3. – I. – Les personnes ayant des activités d’élevage sont assujetties à une redevance pour pollution de l’eau par les activités d’élevage.
 
@@ -5290,7 +5169,6 @@ f) Il est ajouté un V ainsi rédigé : « V. – Un décret détermine les moda
 « VI. – Par dérogation à la sous-section 4 de la présente section 3 : « 1o La redevance est perçue par l’agence de l’eau auprès de l’exploitant du service qui assure la facturation de l’eau potable mentionnée à l’article L. 2224-12-4 du code général des collectivités territoriales ;
 
 <!-- p. 123 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2o L’exploitant inclut la redevance dans le prix appliqué aux personnes abonnées au service d’eau potable. Les modalités de cette inclusion et les modalités de facturation sont déterminées par décret ;
 
@@ -5337,7 +5215,6 @@ f) Il est ajouté un V ainsi rédigé : « V. – Un décret détermine les moda
 « IV. – A. – Le montant de la redevance est égal au produit des facteurs suivants : « 1o L’assiette déterminée conformément au III du présent article ; « 2o Le tarif fixé par l’agence de l’eau, dans les conditions prévues à l’article L. 213-9-1, dans la limite d’un euro par mètre cube. Cette limite est indexée sur l’inflation dans les conditions prévues au chapitre II du titre III du livre Ier du code des impositions sur les biens et services ;
 
 <!-- p. 124 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 3o Le coefficient de modulation global égal au quotient entre : « a) Au numérateur, la somme des produits de la charge entrante en demande chimique en oxygène pendant l’année civile mentionnée au III du présent article de chaque système d’assainissement collectif géré par le redevable par le coefficient de modulation de ce même système d’assainissement collectif déterminé dans les conditions prévues au B du présent IV ;
 
@@ -5389,7 +5266,6 @@ b) Le V est ainsi modifié :
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2. Lorsque le prélèvement est destiné au fonctionnement d’une installation hydroélectrique, le montant de la redevance est égal au produit de l’assiette d’imposition, calculée dans les conditions prévues au 3o du VI, et du tarif déterminé, en euros par millions de mètres cube par mètre de chute, par l’agence de l’eau entre le minimum de 0,71 et le maximum de 2,52.
 
@@ -5428,7 +5304,6 @@ f) Au VII, les mots : « en Conseil d’Etat » sont supprimés ; 11o Le III de 
 14o La division : « Paragraphe 8 : Redevance pour protection du milieu aquatique » est supprimée ;
 
 <!-- p. 126 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 15o L’article L. 213-10-12 est complété par des III et IV ainsi rédigés : « III. – Les plafonds mentionnés au II sont indexés sur l’inflation dans les conditions prévues au chapitre II du titre III du livre Ier du code des impositions sur les biens et services.
 
@@ -5473,7 +5348,6 @@ c) Le III est ainsi modifié :
 d) Après le III, sont insérés des III bis et III ter ainsi rédigés : « III bis. – Sauf impossibilité avérée, les volumes d’eau soumis à la redevance, y compris dans le cadre des activités mentionnées au IV du présent article, sont constatés à partir des relevés d’index du dispositif de mesure installé et maintenu en bon état de fonctionnement en application de l’article L. 214-8.
 
 <!-- p. 127 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Le premier alinéa du présent III bis ne s’applique à l’irrigation gravitaire que dans le cas prévu au dernier alinéa du VI.
 
@@ -5514,7 +5388,6 @@ IV. – A. – Le I, à l’exception du c du 2o, et le II entrent en vigueur le
 B. – Le c du 2o du I entre en vigueur le 1er janvier 2028.
 
 <!-- p. 128 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 102
 
@@ -5566,7 +5439,6 @@ Le 1 quindecies du II de l’article 266 sexies du code des douanes est ainsi r�
 « b) D’une installation de stockage autorisée où les déchets transférés ont été préalablement réceptionnés, dont l’exploitation a cessé entre le 1er janvier 1999 et la date de ce transfert et qui ne relève pas du même c ;
 
 <!-- p. 129 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « c) D’un dépôt de déchets situé à moins de 100 mètres du trait de côte dans une zone soumise à érosion ou dans une zone de submersion marine potentielle. Un arrêté du ministre chargé de l’environnement constate les dépôts qui satisfont ces conditions ; ».
 
@@ -5605,7 +5477,6 @@ d) Au c, les mots : « au tableau du a ou » sont supprimés ; e) Les d et e son
 - le premier alinéa est supprimé ;
 
 <!-- p. 130 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 - au second alinéa, le mot : même » est supprimé et le mot : « précitée » est remplacé par les mots : « relative aux déchets et abrogeant certaines directives » ;
 
@@ -5650,7 +5521,6 @@ I. – Le chapitre Ier du titre X du code des douanes est complété par un arti
 « 3o D’électricité d’origine renouvelable utilisée pour l’alimentation, en France, de véhicules routiers au moyen d’infrastructures de recharge ouvertes au public ;
 
 <!-- p. 131 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 4o D’hydrogène renouvelable durable et d’hydrogène bas-carbone durable produit par électrolyse utilisé dans les conditions prévues à l’article 266 quindecies du présent code.
 
@@ -5689,7 +5559,6 @@ b) Les 1o et 2o sont remplacés par un alinéa ainsi rédigé : « Le bénéfice
 b) Les 1o et 2o sont remplacés par un alinéa ainsi rédigé : « Le bénéfice de l’exonération prévue au 1o du I du présent article, pour les constructions ou les aménagements qui ne sont pas réalisés au titre de ce service d’intérêt général, est subordonné au respect du règlement (UE) no 1407/2013 de la Commission du 18 décembre 2013 relatif à l’application des articles 107 et 108 du traité sur le fonctionnement de l’Union européenne aux aides de minimis. » ;
 
 <!-- p. 132 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 4o Le II de l’article 1635 quater I est ainsi modifié : a) Le premier alinéa est complété par les mots : « pour les constructions ou les aménagements réalisés au titre du service d’intérêt général défini aux neuvième à treizième alinéas de l’article L. 411-2 du code de la construction et de l’habitation » ;
 
@@ -5732,7 +5601,6 @@ b) Il est ajouté un alinéa ainsi rédigé : « Les articles L. 6328-3 et L. 63
 b) Il est ajouté un alinéa ainsi rédigé : « Les articles L. 6328-3 et L. 6328-6 sont applicables en Polynésie française dans leur rédaction résultant de la loi no 2023-1322 du 29 décembre 2023 de finances pour 2024. »
 
 <!-- p. 133 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 III. – Le I est applicable dans les collectivités mentionnées aux 1o à 4o de l’article L. 422-16 du code des impositions sur les biens et services.
 
@@ -5781,7 +5649,6 @@ G. – L’article 199 sexvicies est complété par un V ainsi rédigé : « V. 
 H. – L’article 199 septvicies est complété par un XII ainsi rédigé ;
 
 <!-- p. 134 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « XII. – Le présent article est applicable lorsque l’achèvement du logement ou des travaux de réhabilitation ou de transformation intervient au plus tard le 1er juillet 2025. » ;
 
@@ -5822,7 +5689,6 @@ b) Après les mots : « limite de », la fin de l’avant-dernier alinéa est ai
 III. – Le code de la sécurité sociale est ainsi modifié : 1o A l’article L. 245-7, après le mot : « alcooliques », sont insérés les mots : « d’une teneur en alcool supérieure à 18 % » ;
 
 <!-- p. 135 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o L’article L. 245-8 est ainsi rédigé : « Art. L. 245-8. – Les règles relatives au fait générateur, à l’exigibilité, aux personnes soumises aux obligations fiscales, à la constatation et au paiement de la taxe sont celles applicables à l’accise sur les alcools à laquelle sont soumis les produits mentionnés à l’article L. 245-7 du présent code et qui sont déterminées aux sections 2 et 4 à 7 du chapitre III du titre Ier du livre III du code des impositions sur les biens et services. » ;
 
@@ -5851,7 +5717,6 @@ VI. – Le c du 32o de l’article 10 de l’ordonnance no 2021-1843 du 22 déce
 VII. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre, par voie d’ordonnance, toutes les mesures relevant du domaine de la loi nécessaires à la refonte des règles relatives aux impositions frappant, directement ou indirectement, les produits, les services ou les transactions et aux impositions contrôlées ou recouvrées selon les mêmes procédures ainsi que des régimes relatifs à ces produits, services ou transactions, pour :
 
 <!-- p. 136 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 1o Harmoniser les conditions dans lesquelles ces impositions sont liquidées, recouvrées, remboursées et contrôlées, y compris en adaptant les dispositions relatives au fait générateur et à l’exigibilité de l’impôt ainsi qu’aux régimes mentionnés au premier alinéa du présent VII ;
 
@@ -5892,7 +5757,6 @@ D. – Le II de l’article 286 ter A est ainsi modifié :
 E. – L’article 289 A est ainsi modifié : 1o Les II et III sont abrogés ; 2o Au premier alinéa du A du IV, les mots : « des I à III » sont supprimés ;
 
 <!-- p. 137 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 F. – Le D du I de la section VII du chapitre Ier du titre II de la première partie du livre Ier est complété par un article 289 A bis ainsi rédigé :
 
@@ -5929,7 +5793,6 @@ b) Les 2o et 3o sont ainsi rédigés : « 2o Lorsque le bien fait l’objet d’
 distance si elle était localisée en France ;
 
 <!-- p. 138 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 3o Dans les autres situations : « a) Le destinataire de la vente mentionnée à l’article 128 du règlement d’exécution (UE) 2015/2447 de la Commission du 24 novembre 2015 établissant les modalités d’application de certaines dispositions du règlement (UE) no 952/2013 du Parlement européen et du Conseil établissant le code des douanes de l’Union, si la valeur en douane est déterminée à partir de la valeur transactionnelle mentionnée à l’article 70 du règlement (UE) no 952/2013 du Parlement européen et du Conseil du 9 octobre 2013 établissant le code des douanes de l’Union ;
 
@@ -5972,7 +5835,6 @@ II. – Le titre II de la première partie du livre des procédures fiscales est
 « Le présent article est applicable y compris lorsque le redevable de la taxe sur la valeur ajoutée à laquelle est soumise l’importation n’est pas la personne pour le compte de laquelle a été déclarée et acquittée la taxe sur la valeur ajoutée auprès de l’administration des douanes et droits indirects. Dans ce cas, cette autre personne est réputée avoir acquitté la taxe au nom et pour le compte du redevable. » ;
 
 <!-- p. 139 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 4o Le chapitre Ier septies est ainsi rétabli :
 
@@ -6022,7 +5884,6 @@ a) La première phrase du premier alinéa est ainsi modifiée :
 - après le mot : « découlant », sont insérés les mots : « d’une minoration ou d’une dissimulation de recettes ou » ;
 
 <!-- p. 140 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 - après le mot : « contenus », la fin est ainsi rédigée : « manifestement rendus publics par leurs auteurs et publiquement accessibles sur les sites internet des plateformes en ligne définies au i de l’article 3 du règlement (UE) 2022/2065 du Parlement européen et du Conseil du 19 octobre 2022 relatif à un marché unique des services numériques et modifiant la directive 2000/31/CE (règlement sur les services numériques), y compris lorsque l’accès à ces plateformes requiert une inscription à un compte. » ;
 
@@ -6061,7 +5922,6 @@ I. – Le code général des impôts est ainsi modifié :
 2o A la fin du dernier alinéa du II de l’article 1740 A bis, les mots : « de l’article 1742 » sont remplacés par les mots : « des articles 1742 ou 1744 ».
 
 <!-- p. 141 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Le code de procédure pénale est ainsi modifié :
 
@@ -6102,7 +5962,6 @@ b) Le 0I bis de la section II du chapitre IV est complété par un article 238 b
 « 3o L’écart entre la valorisation résultant des prévisions établies au moment de la transaction et celle constatée au vu des résultats réels est inférieur à 20 % ;
 
 <!-- p. 142 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 4o Une durée de commercialisation de cinq ans s’est écoulée après l’année au cours de laquelle l’actif ou le droit a produit pour la première fois des revenus provenant d’une entité non liée au cessionnaire et, durant cette période, l’écart entre les prévisions établies au moment de la transaction et les résultats réels mentionnés au 1o est inférieur à 20 %. » ;
 
@@ -6151,7 +6010,6 @@ L’article 726 du code général des impôts est ainsi modifié : 1o Le dernier
 « 1o Cette personne morale est une société mentionnée à l’article 1655 ter ;
 
 <!-- p. 143 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2o Les participations cédées confèrent au cessionnaire, direct ou indirect, le droit à la jouissance d’immeubles ou de fractions d’immeubles au sens de l’article 728 ;
 
@@ -6202,7 +6060,6 @@ b) Il est ajouté un II ainsi rédigé : « II. – Pour les besoins de l’acco
 b) Il est ajouté un II ainsi rédigé : « II. – Pour les besoins de l’accomplissement de la mission mentionnée au I du présent article, les agents de l’autorité mentionnée au même I, individuellement désignés et habilités par le secrétaire général de cette autorité, disposent d’un droit d’accès direct au fichier contenant les informations mentionnées à l’article 1649 AC du code général des impôts. »
 
 <!-- p. 144 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 125
 
@@ -6243,7 +6100,6 @@ La déclaration unique est déposée au plus tard le dernier jour de chaque pér
 3o La date à laquelle débute le séjour ; 4o La date à laquelle se termine le séjour ; 5o La date de la perception ; 6o L’adresse de l’hébergement ; 7o Le nombre de personnes ayant séjourné ;
 
 <!-- p. 145 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 8o Le nombre de nuitées constatées ; 9o Le prix de chaque nuitée réalisée, lorsque l’hébergement n’est pas classé ; 10o Le montant de la taxe perçue ; 11o La nature et la catégorie de l’hébergement ; 12o Le cas échéant, le numéro d’enregistrement de l’hébergement prévu à l’article L. 324-1-1 du code du tourisme ;
 
@@ -6288,7 +6144,6 @@ C. – Le deuxième alinéa du I de l’article 1648 A du code général des imp
 III. – Pour chacune des dotations minorées en application des XVIII et XIX du 8 de l’article 77 et des 1.5 et 1.6 de l’article 78 de la loi no 2009-1673 du 30 décembre 2009 de finances pour 2010, le montant de la minoration est réparti entre les collectivités territoriales et les établissements bénéficiaires de la dotation au prorata des recettes réelles de fonctionnement de leur budget principal constatées dans les comptes de gestion afférents à l’exercice 2022. Si, pour l’une de ces collectivités ou l’un de ces établissements, la minoration de l’une de ces dotations excède le montant perçu en 2022, la différence est répartie entre les autres collectivités ou établissements selon les mêmes modalités. Pour la minoration de la dotation mentionnée au deuxième alinéa du I de l’article 1648 A du code général des impôts, les collectivités bénéficiaires, au sens de la première phrase du présent alinéa, s’entendent des départements.
 
 <!-- p. 146 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Les recettes réelles de fonctionnement correspondent aux opérations budgétaires comptabilisées dans les comptes de classe 7, à l’exception des opérations d’ordre budgétaires, et excluent en totalité les atténuations de produits et les produits des cessions d’immobilisations.
 
@@ -6327,7 +6182,6 @@ I. – Le III de l’article 112 de la loi no 2022-1726 du 30 décembre 2022 pr�
 4o Le deuxième alinéa est ainsi modifié : a) Au début, la mention : « 1o » est remplacée par la mention : « a) » ;
 
 <!-- p. 147 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 b) Le montant : « 0,013 € » est remplacé par le montant : « 0,012 € » ; 5o Le troisième alinéa est ainsi modifié : a) Au début, la mention : « 2o » est remplacée par la mention : « b) » ; b) Le montant : « 0,007 € » est remplacé par le montant : « 0,006 € » ; 6o A la première phrase du quatrième alinéa, les mots : « premier alinéa » sont remplacés par les mots : « présent 1o » ;
 
@@ -6376,7 +6230,6 @@ b) Le montant : « 0,013 € » est remplacé par le montant : « 0,012 € » ;
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 » ; 10o Le même dernier alinéa est ainsi modifié : a) Les trois occurrences du mot : « régions » sont remplacées par les mots : « collectivités territoriales » ; b) A la fin, les mots : « de l’avant-dernier alinéa du présent III » sont remplacés par les mots : « du dernier alinéa du 1o du présent III en ce qui concerne les régions et au tableau du dernier alinéa du 2o du même III en ce qui concerne les départements ».
 
@@ -6409,7 +6262,6 @@ V. – Le I de l’article 38 de la loi no 2015-1785 du 29 décembre 2015 préci
 2o Au quatrième alinéa, l’année : « 2022 » est remplacée par l’année : « 2024 » ; 3o Au début du 1o, le montant : « 0,163 € » est remplacé par le montant : « 0,201 € » ;
 
 <!-- p. 149 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 4o Au début du 2o, le montant : « 0,122 € » est remplacé par le montant : « 0,151 € » ; 5o A la première phrase et à la seconde phrase, deux fois, du septième alinéa, le mot : « région » est remplacé par les mots : « collectivité territoriale » ;
 
@@ -6469,7 +6321,6 @@ V. – Le I de l’article 38 de la loi no 2015-1785 du 29 décembre 2015 préci
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p150-t374 pages=150 -->
 - **Titre** : ». VII. – Le tableau du dernier alinéa du I de l’article 40 de la loi no 2005-1719 du 30 décembre 2005 de finances pour 2006 est ainsi rédigé : «
@@ -6513,7 +6364,6 @@ V. – Le I de l’article 38 de la loi no 2015-1785 du 29 décembre 2015 préci
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ». IX. – Au titre des années 2016 à 2023, le montant du droit à compensation des régions résultant des modifications réglementaires prévues par l’arrêté du 2 septembre 2015 relatif au diplôme d’Etat de masseur-kinésithérapeute fait l’objet d’ajustements non pérennes répartis conformément au tableau suivant : «
 
@@ -6558,7 +6408,6 @@ V. – Le I de l’article 38 de la loi no 2015-1785 du 29 décembre 2015 préci
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ». XI. – Le II de l’article 39 de la loi no 2011-1977 du 28 décembre 2011 de finances pour 2012 est ainsi modifié : 1o Au k, le montant : « 29 585 € » est remplacé par le montant : « 27 565 € » ; 2o Au treizième alinéa, l’année : « 2022 » est remplacée par l’année : « 2024 ». XII. – Au titre des années 2021, 2022 et 2023, un montant de 6 060 € résultant des modifications réglementaires prévues par l’arrêté du 16 décembre 2020 relatif aux indemnités de stage versées aux étudiants inscrits dans les instituts de formation de certaines professions de santé est repris au Département de Mayotte.
 
@@ -6594,7 +6443,6 @@ XIV. – A. – L’article 41 de la loi no 2013-1278 du 29 décembre 2013 de fi
 <!-- /tableau -->
 
 <!-- p. 153 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ». B. – Le treizième alinéa du II de l’article 46 de la loi no 2005-1719 du 30 décembre 2005 de finances pour 2006 est supprimé.
 
@@ -6628,7 +6476,6 @@ D. – Le II de l’article 76 de la loi no 2019-1479 du 28 décembre 2019 de fi
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ».
 
@@ -6671,7 +6518,6 @@ III. – Le dernier alinéa du A du XXV de l’article 55 de la loi no 2022-1726
 « Le douzième versé à compter du mois de janvier 2026 est calculé sur la base du produit net de la taxe sur la valeur ajoutée encaissé lors du mois précédent. Ce montant donne lieu à régularisation sur le douzième versé au titre du mois suivant. »
 
 <!-- p. 155 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 137
 
@@ -6725,7 +6571,6 @@ Pour 2024, les prélèvements opérés sur les recettes de l’Etat au profit de
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 138
 
@@ -6744,7 +6589,6 @@ I. – Après le 3 de l’article 78 de la loi no 2009-1673 du 30 décembre 2009
 « Les pertes de base ou de produit liées au rattachement d’une commune à un établissement public de coopération intercommunale à fiscalité propre, au changement de périmètre ou de régime fiscal d’un établissement public de coopération intercommunale à fiscalité propre ne donnent pas lieu à compensation.
 
 <!-- p. 157 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – La compensation prévue au I du présent 3 bis est assise, pour les communes et les établissements publics de coopération intercommunale dotés d’une fiscalité propre, sur la perte de produit de taxe foncière sur les propriétés bâties calculée conformément au même I.
 
@@ -6787,7 +6631,6 @@ La section 3 du chapitre unique du titre III du livre V de la deuxième partie d
 « Cette taxe additionnelle est établie et recouvrée selon les mêmes modalités que la taxe à laquelle elle s’ajoute. Lorsque son produit est perçu par une commune ou par un établissement public de coopération intercommunale à fiscalité propre, les montants correspondants sont reversés à la fin de la période de perception à l’établissement public Île-de-France Mobilités. »
 
 <!-- p. 158 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 141
 
@@ -6826,7 +6669,6 @@ I. – Le 01o du 2 du C du I de la section II du chapitre Ier du titre Ier de la
 « Art. 1383-0 B bis. – I. – A. – Les communes et les établissements publics de coopération intercommunale à fiscalité propre peuvent, par une délibération prise dans les conditions prévues au I de l’article 1639 A bis, exonérer de la taxe foncière sur les propriétés bâties, à concurrence d’un taux compris entre 50 % et 100 % et pour la part qui leur revient, les constructions de logements neufs satisfaisant aux critères de performance énergétique et environnementale conditionnant le bénéfice de l’exonération prévue au I bis de l’article 1384 A.
 
 <!-- p. 159 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « L’exonération s’applique pour une durée de cinq ans à compter de l’année suivant celle de l’achèvement de la construction.
 
@@ -6863,7 +6705,6 @@ b) La seconde phrase du second alinéa est supprimée ; 4o Le I de l’article 1
 7o Au a du 2 du II de l’article 1639 A quater, la référence : « 1395 B, » est supprimée ;
 
 <!-- p. 160 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 8o Le1o du II de l’article 1640 est ainsi modifié : a) Au a, la référence : « 1395 B, » est supprimée ; b) Au b, la référence : « 1395 C, » est supprimée.
 
@@ -6906,7 +6747,6 @@ L’article 1460 du code général des impôts est ainsi modifié : 1o Au 2o, ap
 A la fin du premier alinéa de l’article 1499-00 A du code général des impôts, les mots : « à l’article 19 de la loi no 96-603 du 5 juillet 1996 relative au développement et à la promotion du commerce et de l’artisanat » sont remplacés par les mots : « aux articles L. 111-1, L. 111-2, L. 112-1 et L. 131-1 du code de l’artisanat ».
 
 <!-- p. 161 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 150
 
@@ -6949,7 +6789,6 @@ A la fin du I de l’article 103 de la loi no 2022-1726 du 30 décembre 2022 de 
 Le 1.2.4.1 de l’article 77 de la loi no 2009-1673 du 30 décembre 2009 de finances pour 2010 est ainsi modifié : 1o Le septième alinéa est ainsi modifié : a) Au début, sont ajoutés les mots : « A la suite de la création ou d’un changement de régime fiscal d’un établissement public de coopération intercommunale ou » ;
 
 <!-- p. 162 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 b) Les mots : « cette fusion » sont remplacés par les mots : « la création, le changement de régime fiscal ou la fusion » ;
 
@@ -7122,7 +6961,6 @@ I. – Le produit des impositions de toutes natures mentionnées à la colonne A
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Au titre de l’année 2024, le produit des ressources instituées par les dispositions mentionnées à la colonne A du tableau suivant affecté aux bénéficiaires mentionnés à la colonne B est plafonné conformément aux montants inscrits à la colonne C :
 
@@ -7206,7 +7044,6 @@ II. – Au titre de l’année 2024, le produit des ressources instituées par l
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 III. – L’article 46 de la loi no 2011-1977 du 28 décembre 2011 de finances pour 2012 est ainsi modifié : A. – Le I est abrogé ; B. – Au II, les mots : « fixés au tableau du I » sont remplacés par les mots : « appliqués au produit des ressources et des impositions affectées à des personnes morales distinctes de l’Etat » ;
 
@@ -7219,7 +7056,6 @@ D. – Le III bis est ainsi modifié : 1o A la fin du premier alinéa, les mots 
 2o Le 1 est ainsi modifié : a) Au premier alinéa, les mots : « mentionné au I du présent article » sont remplacés par le mot : « annuel » ; b) A la fin de la première phrase du deuxième alinéa, les mots : « prévu au même I » ;
 
 <!-- p. 173 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 c) A la fin de la seconde phrase du même deuxième alinéa, les mots : « mentionné au I » sont remplacés par les mots : « général des agences de l’eau » ;
 
@@ -7238,7 +7074,6 @@ c) A la fin de la seconde phrase du même deuxième alinéa, les mots : « menti
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 14o A l’article 1635 bis A, les mots : « du plafond prévu au I de l’article 46 de la loi no 2011-1977 du 28 décembre 2011 de finances pour 2012 » sont remplacés par les mots : « d’un plafond annuel ».
 
@@ -7281,7 +7116,6 @@ XVII. – L’article 3 de la loi no 48-977 du 16 juin 1948 relative à la taxe 
 2o A l’avant-dernier alinéa, les mots : « prévu au I de l’article 46 de la loi no 2011-1977 du 28 décembre 2011 précitée » sont remplacés par les mots : « du plafond général mentionné au sixième alinéa du présent article » ;
 
 <!-- p. 175 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 3o Au dernier alinéa, les mots : « du même article 46 » sont remplacés par les mots : « de l’article 46 de la loi no 2011-1977 du 28 décembre 2011 de finances pour 2012 ».
 
@@ -7318,7 +7152,6 @@ XXVIII. – La loi no 2017-1837 du 30 décembre 2017 de finances pour 2018 est a
 2o Au premier alinéa de l’article 137, l’année : « 2022 » est remplacée par l’année : « 2024 » et, à la fin, le montant : « 69,7 millions d’euros » est remplacé par le montant : « 74,7 millions d’euros ».
 
 <!-- p. 176 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 XXIX. – Le code monétaire et financier est ainsi modifié : A. – Après le mot : « limite », la fin du premier alinéa de l’article L. 612-18 est ainsi rédigée : « des dotations que la Banque de France lui attribue. » ;
 
@@ -7369,7 +7202,6 @@ b) Après le même premier alinéa, il est inséré un alinéa ainsi rédigé : 
 4o Au 2o de l’article L. 5214-5, le mot : « contributions » est remplacé par le mot : « ressources » ;
 
 <!-- p. 177 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 5o La dernière phrase du premier alinéa de l’article L. 6331-69 est remplacée par deux phrases ainsi rédigées : « Cette contribution conventionnelle est reversée au fonds professionnel pour l’emploi dans le travail temporaire. Elle est collectée par l’opérateur de compétences agréé pour ce champ d’intervention. »
 
@@ -7418,7 +7250,6 @@ I. – Le 9o de l’article L. 131-8 du code de la sécurité sociale est ainsi 
 II. – Le I entre en vigueur le 1er février 2024.
 
 <!-- p. 178 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 164
 
@@ -7482,7 +7313,6 @@ I. – Pour 2024, les ressources affectées au budget, évaluées dans l’état
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Pour 2024 : 1o Les ressources et les charges de trésorerie qui concourent à la réalisation de l’équilibre financier sont évaluées comme suit :
 
@@ -7514,7 +7344,6 @@ II. – Pour 2024 : 1o Les ressources et les charges de trésorerie qui concoure
 b) A l’attribution directe de titres de dette publique négociable à la Caisse de la dette publique ; c) A des conversions facultatives et à des opérations de pension sur titres d’Etat ;
 
 <!-- p. 180 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 d) A des opérations de dépôts de liquidités auprès de la Caisse de la dette publique, auprès de la Société de prise de participations de l’Etat, auprès du Fonds européen de stabilité financière, auprès du Mécanisme européen de stabilité, auprès des institutions et agences financières de l’Union européenne, sur le marché interbancaire de la zone euro et auprès des Etats de la même zone ;
 
@@ -7567,7 +7396,6 @@ I. – Les autorisations de découvert accordées aux ministres, pour 2024, au t
 II. – Les autorisations de découvert accordées au ministre chargé des finances, pour 2024, au titre des comptes d’opérations monétaires sont fixées au montant de 175 000 000 €, conformément à la répartition par compte donnée à l’état E annexé à la présente loi.
 
 <!-- p. 181 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 III. – PLAFONDS DES AUTORISATIONS D’EMPLOIS
 
@@ -7607,7 +7435,6 @@ Le plafond des autorisations d’emplois de l’Etat, pour 2024, exprimé en éq
 Le plafond des autorisations d’emplois des opérateurs de l’Etat, pour 2024, exprimé en équivalents temps plein travaillé, est fixé à 404 930 emplois. Ce plafond est réparti comme suit :
 
 <!-- p. 182 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 (En équivalents temps plein travaillé.)
 
@@ -7700,7 +7527,6 @@ Le plafond des autorisations d’emplois des opérateurs de l’Etat, pour 2024,
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 174
 
@@ -7792,7 +7618,6 @@ Les crédits de paiement disponibles à la fin de l’année 2023 sur les progra
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ## TITRE II
 
@@ -7825,7 +7650,6 @@ L’octroi de cette garantie est subordonné à la conclusion d’une convention
 Le ministre chargé de l’économie est autorisé à accorder, à titre gratuit, la garantie de l’Etat à la Banque européenne pour la reconstruction et le développement au titre des opérations de financement qu’elle met en œuvre en soutien à l’économie ukrainienne. La garantie de l’Etat est accordée, en principal et en intérêts, dans la limite d’un plafond global de 250 millions d’euros.
 
 <!-- p. 187 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 L’octroi de cette garantie est subordonné à la conclusion d’une convention entre l’Etat et la Banque européenne pour la reconstruction et le développement précisant notamment les opérations de financement éligibles, les conditions d’appel de la garantie et la date à laquelle celle-ci prend fin.
 
@@ -7848,7 +7672,6 @@ b) Au 4o, les mots : « les fonds mentionnés » sont remplacés par les mots : 
 III. – Un décret en Conseil d’Etat précise les obligations de service public incombant à la société mentionnée à l’article L. 313-19 du code de la construction et de l’habitation au titre des garanties de loyers impayés et de dégradations locatives ainsi que les conditions d’application du I du présent article, en particulier le seuil d’appel de la garantie de l’Etat et ses conditions d’exercice et de rémunération. Ces conditions sont définies dans le respect des critères prévus par la décision 2012/21/UE de la Commission européenne du 20 décembre 2011 relative à l’application de l’article 106, paragraphe 2, du traité sur le fonctionnement de l’Union européenne aux aides d’Etat sous forme de compensations de service public octroyées à certaines entreprises chargées de la gestion de services d’intérêt économique général.
 
 <!-- p. 188 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 183
 
@@ -7891,7 +7714,6 @@ La garantie de l’Etat est accordée par arrêté conjoint des ministres charg�
 Le ministre chargé de l’économie est autorisé à accorder, à titre gratuit, la garantie de l’Etat aux emprunts obligataires contractés par Bpifrance au cours de l’année 2024 au titre du besoin de financement des opérations de développement des capacités de production et d’investissement les plus intensives en capital identifiées par le plan
 
 <!-- p. 189 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 France 2030 et répondant aux principes mentionnés au B du I de l’article 8 de la loi no 2010-237 du 9 mars 2010 de finances rectificative pour 2010.
 
@@ -7932,7 +7754,6 @@ I. – Le budget et le compte administratif ou le compte financier unique des co
 II. – Cet état présente l’évolution, sur l’exercice concerné, du montant de la dette consacrée à la couverture des dépenses d’investissement qui, au sein du budget, contribuent positivement à tout ou partie des objectifs environnementaux fixés par le règlement (UE) 2020/852 du Parlement européen et du Conseil du 18 juin 2020 sur l’établissement d’un cadre visant à favoriser les investissements durables et modifiant le règlement (UE) 2019/2088 et indique la part cumulée de cette dette au sein de l’endettement global de la collectivité.
 
 <!-- p. 190 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 III. – Les modalités d’application du présent article, notamment le champ des dépenses d’investissement mentionnées au II, sont précisées par décret.
 
@@ -7979,7 +7800,6 @@ b) Il est ajouté un alinéa ainsi rédigé : « Par dérogation au premier alin
 2o Au 2o, l’année : « 2024 » est remplacée par l’année : « 2025 ».
 
 <!-- p. 191 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 197
 
@@ -8030,7 +7850,6 @@ Après l’article 76 de la loi no 2003-775 du 21 août 2003 portant réforme de
 « V. – Pour les fonctionnaires de l’Etat, les magistrats et les militaires en activité à Wallis-et-Futuna, en Polynésie française, à Saint-Pierre-et-Miquelon ou en Nouvelle-Calédonie, le droit de cotiser volontairement au régime mentionné au I à compter du 1er avril 2024 est ouvert pendant une période limitée à six mois à compter de la date d’entrée en vigueur du même I. »
 
 <!-- p. 192 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 202
 
@@ -8079,7 +7898,6 @@ I. – L’article 242 de la loi no 2018-1317 du 28 décembre 2018 de finances p
 « V. – Le compte financier unique est présenté conformément au modèle fixé par arrêté conjoint des ministres chargés des collectivités territoriales et du budget. »
 
 <!-- p. 193 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 II. – Dans les conditions prévues à l’article 38 de la Constitution, le Gouvernement est autorisé à prendre par voie d’ordonnance, dans un délai de dix-huit mois à compter de la promulgation de la présente loi, toutes les mesures relevant du domaine de la loi permettant d’adapter les dispositions en vigueur, notamment les dispositions du code général des collectivités territoriales et du code des juridictions financières, pour généraliser la mise en œuvre du compte financier unique.
 
@@ -8128,7 +7946,6 @@ Avant le 31 décembre 2024, le Gouvernement remet au Parlement un rapport évalu
 Avant le 1er septembre 2024, le Gouvernement remet au Parlement un rapport sur l’opportunité de la création d’une « Eurovignette » pour les poids lourds, associée à un mécanisme permettant d’en déduire les contributions réelles de la fraction d’accise sur les énergies perçue sur les produits énergétiques autres que les gaz naturels et les charbons.
 
 <!-- p. 194 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 213
 
@@ -8179,7 +7996,6 @@ I. – L’article 6 de la loi no 2005-158 du 23 février 2005 portant reconnais
 « Ce complément de capital est versé sous la forme d’une rente viagère dont le montant annuel est égal, au 1er janvier 2024, à celui de la rente viagère mentionnée au 2o du présent II. « L’entrée en jouissance de ce complément est fixée à la date du dépôt de la demande. « Un arrêté conjoint des ministres chargés des rapatriés et du budget fixe les montants annuels de la rente viagère et du complément de capital, indexés sur le taux d’évolution en moyenne annuelle des prix à la consommation de tous les ménages, hors tabac, prévus au présent II. » ;
 
 <!-- p. 195 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o Après le même II, il est inséré un II bis ainsi rédigé : « II bis. – Pour les personnes mentionnées au 2o du I, quelles que soient les modalités de versement de l’allocation de reconnaissance précédemment choisies au titre de la présente loi, celles-ci ne bénéficient à compter du 1er janvier 2024 que de l’allocation viagère servie au titre de l’article 133 de la loi no 2015-1785 du 29 décembre 2015 de finances pour 2016, dont le montant annuel ne peut être inférieur à 8 976 € au 1er janvier 2024. » II. – Au premier alinéa du I de l’article 133 de la loi no 2015-1785 du 29 décembre 2015 de finances pour 2016, les mots : « 4 109 € à compter du 1er janvier 2019 » sont remplacés par les mots : « 8 976 € à compter du 1er janvier 2024 et qui est indexé sur le taux d’évolution en moyenne annuelle des prix à la consommation hors tabac ».
 
@@ -8216,7 +8032,6 @@ Conseil et contrôle de l’Etat
 A la fin du premier alinéa de l’article L. 112-5 du code des juridictions financières, le mot : « six » est remplacé par le mot : « douze ».
 
 <!-- p. 196 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Ecologie, développement et mobilité durables
 
@@ -8257,7 +8072,6 @@ Le cas échéant, le niveau de tarifs applicable est déterminé comme la somme 
 La Commission de régulation de l’énergie transmet à cet effet les données nécessaires aux ministres mentionnés à l’avant-dernier alinéa du présent A.
 
 <!-- p. 197 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 B. – Constituent des charges imputables aux obligations de service public, au sens de l’article L. 121-6 du code de l’énergie, les pertes de recettes supportées en raison de prix de fourniture réduits, entre l’entrée en vigueur des tarifs fixés par arrêté mentionnés au A du présent I et leur première évolution de l’année 2025, par :
 
@@ -8292,7 +8106,6 @@ Les montants afférents de la compensation indûment versée au fournisseur sont
 Toutefois, lorsque le fournisseur a pris toutes les mesures de recouvrement à sa disposition, la déduction des charges mentionnée au troisième alinéa du présent E correspondant aux montants n’ayant pu être recouvrés auprès des consommateurs finals est annulée et le recouvrement de ces montants, majorés de 30 % en cas de manquement délibéré du consommateur final, est effectué par l’Etat.
 
 <!-- p. 198 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Un décret définit les modalités d’application du présent E. F. – Le montant de la compensation répercutée sur un client en offre de marché ne peut être supérieur à la différence, en euros par mégawattheure, entre le prix de l’électricité tel qu’il aurait été facturé à ce client en l’absence de compensation et le tarif réglementé de vente d’électricité fixé par arrêté en vigueur en application du A du présent I.
 
@@ -8327,7 +8140,6 @@ E. – Les gestionnaires de réseaux transmettent aux responsables d’équilibr
 F. – Les pertes de recettes supportées au titre des réductions de prix appliquées par les fournisseurs d’électricité en application du A du présent III, sur cette période, par les fournisseurs d’électricité constituent des charges imputables aux obligations de service public, au sens de l’article L. 121-6 du code de l’énergie. Elles sont compensées par l’Etat, selon les modalités précisées aux deux derniers alinéas du présent F.
 
 <!-- p. 199 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 La compensation ne peut excéder le montant nécessaire à la couverture des coûts d’approvisionnement pour l’activité de fourniture, attestés par leur commissaire aux comptes ou, le cas échéant, par leur comptable public, effectivement supportés par les fournisseurs pour les consommateurs concernés sur l’année 2024.
 
@@ -8358,7 +8170,6 @@ VII. – Le troisième alinéa du II de l’article L. 336-5 du code de l’éne
 2o La seconde phrase est supprimée. VIII. – A. – Le premier alinéa de l’article L. 337-6 du code de l’énergie est complété par deux phrases ainsi rédigées : « En outre, les tarifs réglementés sont établis de manière à ce que le produit total qu’ils procurent couvre, pour l’année en cause et les deux années qui précèdent, l’ensemble des coûts de l’activité de fourniture d’électricité à ce titre. Ce produit total est apprécié, s’il y a lieu, en prenant en compte les sommes perçues en compensation de la fixation des tarifs réglementés à un niveau inférieur à celui résultant de l’application du présent alinéa. »
 
 <!-- p. 200 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 B. – Le A s’applique à compter des mouvements tarifaires de 2024.
 
@@ -8399,7 +8210,6 @@ II. – Le III de l’article 224 de la loi no 2020-1721 du 29 décembre 2020 pr
 « C. – Le Gouvernement présente au Parlement, au plus tard le 27 mars 2024, un rapport d’étape sur l’expérimentation prévue au A du présent III, qui présente notamment le nombre de dossiers déposés au titre de cette expérimentation ainsi que les montants qui sont alloués à ce titre par le fonds de prévention des risques naturels majeurs. »
 
 <!-- p. 201 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 229
 
@@ -8430,7 +8240,6 @@ L’article L. 124-1 du code de l’énergie est ainsi modifié : 1o La seconde 
 « 4o Les professionnels ayant facturé les dépenses d’amélioration de la qualité environnementale ou de maîtrise de la consommation des logements ;
 
 <!-- p. 202 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 5o Pour les logements qui font l’objet de la convention prévue au même article L. 353-1, les organismes d’habitations à loyer modéré mentionnés à l’article L. 411-2 du même code, les sociétés d’économie mixte mentionnées à l’article L. 481-1 dudit code, la société anonyme Sainte-Barbe, l’association foncière logement mentionnée à l’article L. 313-34 du même code, les sociétés civiles immobilières dont les parts sont détenues à au moins 99 % par cette association ou les organismes bénéficiant de l’agrément prévu à l’article L. 365-2 du même code. »
 
@@ -8483,7 +8292,6 @@ B. – Le premier alinéa de l’article L. 1803-2 est ainsi modifié : 1o Aprè
 C. – Après l’article L. 1803-6, il est inséré un article L. 1803-6-1 ainsi rédigé : « Art. L. 1803-6-1. – L’aide destinée à accompagner les projets individuels d’installation professionnelle dans l’une des collectivités mentionnées à l’article L. 1803-2 est dénommée “passeport pour le retour”. Cette aide a pour objet le financement de tout ou partie du coût des titres de transport nécessités par cette installation ainsi que le versement d’une allocation d’installation.
 
 <!-- p. 203 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « L’aide est attribuée, à leur demande, aux personnes résidant en France hexagonale justifiant d’un projet d’installation professionnelle durable dans l’une des collectivités mentionnées au même article L. 1803-2. Son octroi est subordonné à la conclusion d’une convention entre son bénéficiaire et l’établissement mentionné à l’article L. 1803-10, qui prévoit notamment les conditions de remboursement en cas de non-respect de ses engagements par le bénéficiaire.
 
@@ -8522,7 +8330,6 @@ Après le premier alinéa de l’article L. 313-17-1 du code de la construction 
 « Les organismes mentionnés au premier alinéa du présent article peuvent exercer à Saint-Martin et à Saint-Pierre-et-Miquelon, à la demande de ces collectivités, les compétences qui leur sont reconnues par la loi dans des conditions prévues par convention entre l’Etat, Action logement Groupe et les collectivités de Saint-Martin et de Saint-Pierre-et-Miquelon. »
 
 <!-- p. 204 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Recherche et enseignement supérieur
 
@@ -8557,7 +8364,6 @@ b) Après le 4o quater du I, il est inséré un 4o quinquies ainsi rédigé : «
 4o L’article L. 2334-7-1 est ainsi rédigé : « Art. L. 2334-7-1. – I. – Afin de financer, le cas échéant, l’accroissement de la dotation forfaitaire mentionnée au premier alinéa du III de l’article L. 2334-7 et de la dotation d’aménagement des communes mentionnée au quatrième alinéa de l’article L. 2334-13 ainsi que les majorations des dotations communales mentionnées au dernier alinéa du même article L. 2334-13, le comité des finances locales, d’une part, fixe pour chaque exercice le montant global de la minoration appliquée à la dotation forfaitaire des communes en application du dernier alinéa du III de l’article L. 2334-7 et, d’autre part, détermine un taux de minoration appliqué aux montants perçus par les établissements publics de coopération intercommunale en application du deuxième alinéa de l’article L. 5211-28-1.
 
 <!-- p. 205 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « II. – En cas d’insuffisance du solde de la dotation d’aménagement, l’accroissement de la dotation d’intercommunalité prévue à l’article L. 5211-28 est financée par une minoration des montants perçus par les établissements publics de coopération intercommunale en application du deuxième alinéa de l’article L. 5211-28-1.
 
@@ -8592,7 +8398,6 @@ b) Après le 4o quater du I, il est inséré un 4o quinquies ainsi rédigé : «
 15o A la seconde phrase du second alinéa du I de l’article L. 2334-23-1, le mot : « en » est remplacé par les mots : « à compter de » ;
 
 <!-- p. 206 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 16o Le I de l’article L. 2336-2 est ainsi modifié : a) Au b du 2o, les mots : « de la cotisation sur la valeur ajoutée des entreprises, » sont supprimés ;
 
@@ -8649,7 +8454,6 @@ b) Le 1o est abrogé ;
 b) Le 2o est abrogé.
 
 <!-- p. 207 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 V. – La sous-section 2 de la section 6 du chapitre Ier du titre Ier du livre II de la cinquième partie du code général des collectivités territoriales est ainsi modifiée :
 
@@ -8692,7 +8496,6 @@ XI. – De 2024 à 2026, par dérogation au 1o du V de l’article L. 3335-2 du 
 2o L’indice synthétique est également constitué du rapport entre le taux d’imposition de taxe foncière sur les propriétés bâties du département et le taux moyen national d’imposition de taxe foncière sur les propriétés bâties pour l’ensemble des départements. Ce rapport est pondéré par trois douzièmes en 2024, par deux douzièmes en 2025 et par un douzième en 2026. Le taux d’imposition de taxe foncière sur les propriétés bâties pris en compte est celui de 2020.
 
 <!-- p. 208 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Article 241
 
@@ -8731,7 +8534,6 @@ Le chapitre VI du titre III du livre III de la deuxième partie du code généra
 « 1o En calculant la part de l’attribution de l’année précédente afférente à l’établissement public de coopération intercommunale à fiscalité propre et à ses communes membres, par répartition du montant de l’attribution de l’ensemble intercommunal l’année précédente au prorata de l’attribution de l’établissement public de coopération intercommunale à fiscalité propre et de chacune de ses communes membres dans le total de l’attribution de l’ensemble intercommunal l’année précédente ;
 
 <!-- p. 209 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « 2o Puis en multipliant les parts, calculées conformément au 1o du présent II bis, de l’établissement public de coopération intercommunale à fiscalité propre et de chacune de ses communes membres par le montant de l’attribution de l’ensemble intercommunal calculé l’année de répartition conformément au 3o du I. » ;
 
@@ -8772,7 +8574,6 @@ I. – Le code général des collectivités territoriales est ainsi modifié :
 b) Les deuxième et troisième alinéas sont remplacés par un alinéa ainsi rédigé : « A compter de 2024, cette dotation est répartie entre les communes en fonction du nombre de stations d’enregistrement des demandes de passeports et de cartes nationales d’identité électroniques en fonctionnement dans la commune au 1er janvier de l’année en cours, du nombre de demandes enregistrées au cours de l’année précédente, du nombre de mises à disposition d’un moyen d’identification électronique mentionné au premier alinéa du présent article et de l’inscription de ces stations à un module dématérialisé et interopérable de prise de rendez-vous. » ;
 
 <!-- p. 210 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o L’article L. 2573-55 est ainsi rédigé : « Art. L. 2573-55. – Les dispositions du chapitre V du titre III du livre III de la deuxième partie mentionnées dans la première colonne du tableau du second alinéa sont applicables aux communes de Polynésie française, dans leur rédaction mentionnée dans la seconde colonne du même tableau : «
 
@@ -8816,7 +8617,6 @@ b) Le II est ainsi rédigé : « II. – Par dérogation au I du présent articl
 « 2o Les compensations mentionnées au troisième alinéa de l’article L. 2123-34 et au dernier alinéa de l’article L. 2123-35 sont attribuées aux communes comprenant entre 3 500 et 9 999 habitants.
 
 <!-- p. 211 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Ces compensations sont attribuées en fonction de la population de ces communes, selon un barème fixé par décret. » ;
 
@@ -8859,7 +8659,6 @@ b) Les mots : « d’amorçage » sont supprimés ; c) Il est ajouté un alinéa
 « Pour chaque commune nouvelle dont l’arrêté de création a été pris avant le 2 janvier 2023, l’attribution au titre de la part de garantie est égale à la différence, si elle est positive, entre le montant perçu au titre de la dotation globale de fonctionnement mentionnée au premier alinéa de l’article L. 2334-1 la dernière année d’éligibilité de la commune nouvelle au bénéfice des articles L. 2113-20 et L. 2113-22, dans leur rédaction antérieure à la loi no 2023-1322 du 29 décembre 2023 de finances pour 2024, hors les montants perçus en application du premier alinéa de l’article L. 2334-18-3 du présent code par les communes mentionnées au I de l’article L. 2334-22-2, multiplié chaque année par le taux d’évolution de cette même dotation par rapport à l’année précédente, et le montant perçu au titre de cette même dotation par la commune nouvelle l’année de répartition.
 
 <!-- p. 212 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Pour les communes nouvelles dont l’arrêté de création a été pris après le 2 janvier 2023, cette attribution est égale à la différence, si elle est positive, entre la somme des attributions perçues au titre de la dotation globale de fonctionnement mentionnée au premier alinéa de l’article L. 2334-1 par les communes fusionnées l’année précédant la création de la commune nouvelle, multipliée chaque année par le taux d’évolution de cette même dotation par rapport à l’année précédente, et le montant perçu au titre de cette même dotation par la commune nouvelle l’année de répartition. » ;
 
@@ -8906,7 +8705,6 @@ b) Le dernier alinéa est ainsi modifié :
 - après le mot : « communales », sont insérés les mots : « , les règlements locaux de publicité » ;
 
 <!-- p. 213 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 2o La seconde phrase de l’avant-dernier alinéa du A du I de l’article L. 5211-9-2, dans sa rédaction résultant de l’article 17 de la loi no 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets, est supprimée.
 
@@ -8947,7 +8745,6 @@ b) A la fin, les mots : « , et est soumise à cotisation dans des conditions fi
 « La majoration de pension issue de la liquidation de l’indemnité est déterminée, dans des conditions fixées par décret, en fonction de la période pendant laquelle le bénéficiaire a occupé les emplois mentionnés au premier alinéa. Pour le calcul de la majoration, les périodes pendant lesquelles l’indemnité n’a pas été perçue sont distinguées des périodes de perception et de cotisation. »
 
 <!-- p. 214 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Solidarité, insertion et égalité des chances
 
@@ -8984,7 +8781,6 @@ I. – Le code de l’action sociale et des familles est ainsi modifié :
 « Lorsque le remboursement est demandé à l’auteur en application du 1o du présent I, le recouvrement de la créance est effectué selon les procédures, garanties et privilèges applicables au recouvrement des amendes pénales. Un extrait de la décision de justice établi par le greffe de la juridiction qui a prononcé la condamnation et une attestation mentionnant le montant du prêt que l’auteur doit rembourser sont communiqués au comptable public désigné par arrêté du ministre chargé du budget.
 
 <!-- p. 215 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 « Cette demande est possible même si la créance correspondante n’est pas encore exigible auprès du bénéficiaire. « II. – Les juridictions communiquent aux organismes débiteurs des prestations familiales, à leur demande, des informations sur l’absence ou l’existence de procédures pénales en cours engagées pour les faits ayant justifié l’attribution des prêts. Les organismes sont autorisés à conserver ces informations jusqu’à ce qu’ils aient pu recouvrer le prêt auprès du bénéficiaire ou annuler la créance, et pour une durée maximale prévue par décret.
 
@@ -9031,7 +8827,6 @@ A la première phrase du I de l’article 83 de la loi no 2018-771 du 5 septembr
 A la première phrase du premier alinéa de l’article 5 de la loi no 2020-1577 du 14 décembre 2020 relative au renforcement de l’inclusion dans l’emploi par l’activité économique et à l’expérimentation « territoires zéro chômeur de longue durée », le mot : « trois » est remplacé par le mot : « cinq ».
 
 <!-- p. 216 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Pensions
 
@@ -9164,10 +8959,8 @@ I. – BUDGET GÉNÉRAL
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- p. 219 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- tableau id=p219-t068 pages=219-222 -->
 | Numéro de ligne | Intitulé de la recette › 2. Recettes non fiscales | Evaluation pour 2024 |
@@ -9282,7 +9075,6 @@ I. – BUDGET GÉNÉRAL
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 RÉCAPITULATION DES RECETTES DU BUDGET GÉNÉRAL
 
@@ -9352,7 +9144,6 @@ II. – BUDGETS ANNEXES
 <!-- /tableau -->
 
 <!-- p. 223 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 III. – COMPTES D’AFFECTATION SPÉCIALE
 
@@ -9464,7 +9255,6 @@ III. – COMPTES D’AFFECTATION SPÉCIALE
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 IV. – COMPTES DE CONCOURS FINANCIERS
 
@@ -9530,7 +9320,6 @@ IV. – COMPTES DE CONCOURS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ÉTAT B
 
@@ -9771,7 +9560,6 @@ BUDGET GÉNÉRAL
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ÉTAT C
 
@@ -9799,7 +9587,6 @@ BUDGETS ANNEXES
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ÉTAT D
 
@@ -9892,10 +9679,8 @@ II. – COMPTES DE CONCOURS FINANCIERS
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 <!-- p. 237 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ÉTAT E
 
@@ -10410,7 +10195,6 @@ II. – COMPTES D’OPÉRATIONS MONÉTAIRES
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Les chiffrages présentés pour 2024 ont été réalisés sur la base des seules mesures votées avant le dépôt du projet de loi de finances pour 2024. L’impact des dispositions fiscales de ce dernier sur les recettes 2024 est, pour sa part, présenté dans les tomes I et II de l’annexe « Evaluation des voies et moyens ». Ces chiffrages sont établis au moment du dépôt du projet de loi de finances à l’Assemblée nationale et ne sont pas actualisés au cours des débats.
 
@@ -10429,7 +10213,6 @@ Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, 
 Un objectif de niveau mission qui est aussi un objectif de niveau programme, s’accompagne du numéro de programme indiqué entre parenthèses et la mention « [Stratégique] » est adjointe à l’objectif du programme. Idem pour les indicateurs.
 
 <!-- p. 250 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Action extérieure de l’Etat
 
@@ -10480,7 +10263,6 @@ Délai d’enregistrement des demandes d’asile au guichet unique des demandeur
 Optimisation de l’occupation de l’immobilier de bureau (354) Taux de sites en multi-occupation sur le périmètre de l’ATE (354) Taux de véhicules mutualisés entre au moins deux services de l’Etat sur le périmètre de l’ATE (354)
 
 <!-- p. 251 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Assurer la parité des emplois de la filière préfectorale et territoriale de l’Etat (354) Taux de féminisation dans les primo nominations (354)
 
@@ -10537,7 +10319,6 @@ Assurer la parité des emplois de la filière préfectorale et territoriale de l
 Assurer le pilotage stratégique et opérationnel des crises et des politiques de sécurité [Stratégique] Nombre d’exercices réalisés avec activation de la chaîne de commandement ORSEC (COD/CPO) [Stratégique] Taux d’exercices de sécurité civile réalisés sur les sites soumis à PPI [Stratégique] Taux de contrôle des armureries [Stratégique]
 
 <!-- p. 252 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Taux de respect de la périodicité des visites de contrôle obligatoires par la commission de sécurité des établissements recevant du public et d’immeubles de grande hauteur
 
@@ -10586,7 +10367,6 @@ S’assurer de la réactivité et de l’efficience du système de contrôle san
 Mettre en œuvre les actions ministérielles dans des conditions optimales de coût et de qualité de service Efficience de la fonction achat Efficience de la fonction immobilière
 
 <!-- p. 253 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Efficience de la fonction informatique
 
@@ -10645,7 +10425,6 @@ Liquider les dossiers avec la meilleure efficacité et la meilleure qualité pos
 Sensibiliser chaque classe d’âge à l’esprit de défense par une JDC de qualité et pour un coût maîtrisé (169) Taux de satisfaction des jeunes au regard de la JDC (169)
 
 <!-- p. 254 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 158 - Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -10696,7 +10475,6 @@ Diffuser cette offre de programmes au public le plus large, sur tous les support
 Part des investissements dans les programmes dans les dépenses totales
 
 <!-- p. 255 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Volume horaire de programmes inédits engagés par ARTE France 843 - Radio France Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire Charges de personnel Index égalité femmes-hommes Ressources propres Résultat d’exploitation Proposer une offre radiophonique de service public, axée sur la culture, dans un univers de média global Nombre de concerts donnés par les formations musicales Proposer une offre radiophonique et culturelle de service public S’adresser au public le plus large dans un environnement numérique [Stratégique] Audience des antennes de Radio France [Stratégique] Audience des offres numériques Fréquentation des évènements produits à la Maison de la radio 844 - France Médias Monde Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire Index égalité femmes-hommes Maîtrise des charges Ressources propres Résultat opérationnel récurrent Développer la présence française et francophone dans le paysage audiovisuel mondial Audience des offres numériques Audience linéaire Volume de contacts pour France Médias Monde (audience linéaire et numérique) Proposer une offre reflet de la culture et des valeurs françaises et francophones dans un univers de média global
 
@@ -10705,7 +10483,6 @@ Opinions favorables évaluant les valeurs d’expertise, d’objectivité et de 
 Part des dépenses de programmes dans les charges d’exploitation totales 848 - Programme de transformation Contribuer à la transformation de l’audiovisuel public Avancement des projets de transformation prioritaires
 
 <!-- p. 256 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Avances aux collectivités territoriales (Compte de concours financiers)
 
@@ -10754,7 +10531,6 @@ Soutenir efficacement les collectivités en demande d’ingénierie pour accél�
 Performance des dispositifs de l’ANAH traitant des principaux enjeux de l’habitat privé Promouvoir la mixité sociale au sein des agglomérations au travers de la mixité de l’offre Atteinte des objectifs annuels de financement de logements locatifs sociaux (LLS) dans les communes soumises à l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains (SRU)
 
 <!-- p. 257 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Promouvoir la planification, la connaissance et le développement des territoires
 
@@ -10801,7 +10577,6 @@ Suites données aux recommandations de la Cour et des chambres régionales et te
 Délai moyen constaté de jugement des affaires devant le Conseil d’Etat, les cours administratives d’appel, les tribunaux administratifs et la Cour nationale du droit d’asile et délai prévisible moyen de jugement devant la commission du contentieux du stationnement payant (165)
 
 <!-- p. 258 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 126 - Conseil économique, social et environnemental
 
@@ -10864,7 +10639,6 @@ Disponibilité des radars Evolution des vitesses moyennes Taux de transformation
 Taux de transformation des infractions relevées par les dispositifs de verbalisation électronique de l’Etat en avis de contravention
 
 <!-- p. 259 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Contrôle et exploitation aériens (Budget annexe)
 
@@ -10895,7 +10669,6 @@ Réduction des écarts à la réglementation grâce à des contrôles approprié
 Fréquentation des institutions patrimoniales et architecturales (175) Améliorer l’insertion professionnelle des diplômés de l’enseignement supérieur (361) Taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture (361)
 
 <!-- p. 260 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Augmenter la fréquentation du public dans les lieux culturels sur l’ensemble du territoire (131) Fréquentation des lieux subventionnés (131)
 
@@ -10954,7 +10727,6 @@ Taux de satisfaction des visiteurs d’Universcience
 Part des ressources propres d’Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 261 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Défense
 
@@ -11003,7 +10775,6 @@ Mettre les infrastructures à la disposition des forces armées en maîtrisant l
 Rationaliser le développement des projets informatiques Respect des délais et des coûts des projets informatiques
 
 <!-- p. 262 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Renforcer l’efficience du soutien sur des fonctions cibles Efficience de la fonction achat Efficience immobilière du site de Balard
 
@@ -11054,7 +10825,6 @@ Améliorer le délai d’instruction des demandes d’indemnisation des victimes
 Apport des travaux stratégiques et prospectifs pour éclairer l’action des pouvoirs publics et préparer les réformes
 
 <!-- p. 263 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Favoriser l’adoption, dans les meilleurs délais, des décrets d’application des lois et des mesures de transposition des directives européennes [Stratégique]
 
@@ -11111,7 +10881,6 @@ Effort de protection des espaces naturels terrestres et maritimes Préservation 
 IGN : élaborer une description du territoire faisant autorité Appétence pour les données de l’IGN
 
 <!-- p. 264 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Météo-France : disposer d’un système performant de prévision météorologique et d’avertissement des risques météorologiques
 
@@ -11166,7 +10935,6 @@ Contribution à l’exploitation ramenée aux trains-kilomètres Pourcentage de 
 Coût des opérations de régénération et d’entretien du réseau ferré Etat des réseaux routier, ferroviaire et fluvial
 
 <!-- p. 265 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route [Stratégique]
 
@@ -11227,7 +10995,6 @@ Rémunération de référence moyenne des nouveaux contrats de soutien pour les 
 Contribuer à porter à au moins 6,5 gigawatts les capacités installées d’effacements en 2028 Capacités d’effacements installées
 
 <!-- p. 266 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Prix de clearing de l’appel d’offres effacements (AOE) contractualisé pour l’année par le gestionnaire du réseau public de transport public d’électricité (€/MW)
 
@@ -11296,7 +11063,6 @@ Taux de réponse de la DG Trésor aux demandes d’avis adressées aux services 
 Taux de satisfaction des acteurs économiques locaux sur l’action des services économiques
 
 <!-- p. 267 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Assurer la qualité de l’analyse et des prévisions présentées dans le projet de loi de finances, dans le domaine des évolutions économiques et dans celui des recettes fiscales
 
@@ -11351,7 +11117,6 @@ Obtenir un niveau de contrôle des risques de qualité constante et qui minimise
 Optimiser la gestion de la trésorerie en fonction des conditions de marché Rémunération des placements de trésorerie Solde du compte de l’Etat à la Banque de France en fin de journée
 
 <!-- p. 268 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 145 - Epargne Encourager le développement de l’épargne individuelle à long terme afin de contribuer au financement de l’économie
 
@@ -11394,7 +11159,6 @@ Proportion d’élèves venant du privé et entrant en sixième avec au moins un
 Poursuite d’études des nouveaux bacheliers Taux d’emploi 6 mois après la sortie de formation selon le diplôme préparé Répondre aux besoins éducatifs de tous les élèves sur l’ensemble du territoire Nombre d’académies bénéficiant d’une dotation en personnels équilibrée Scolarisation des élèves en situation de handicap dans l’enseignement primaire et secondaire
 
 <!-- p. 269 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 140 - Enseignement scolaire public du premier degré Conduire tous les élèves à la maîtrise des connaissances et compétences du socle commun exigibles au terme de la scolarité primaire
 
@@ -11421,7 +11185,6 @@ Nombre d’académies bénéficiant d’une dotation équilibrée parmi les 30 a
 Taux d’insertion professionnelle Taux de réussite aux examens Optimiser la gestion de la formation initiale scolaire Dépense de l’Etat pour la formation d’un élève de l’enseignement agricole technique 214 - Soutien de la politique de l’éducation nationale Améliorer la qualité de la gestion des ressources humaines Efficacité et efficience du remplacement des personnels enseignants des premier et second degrés publics Efficience de la gestion des ressources humaines Part des surnombres disciplinaires Optimiser les moyens des fonctions support Dépense de fonctionnement par agent Efficience de la fonction achat Efficience de la gestion immobilière Ratio d’efficience bureautique Respect des coûts et délais des grands projets Réussir la programmation et la gestion des grands rendez-vous de l’année scolaire Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
 <!-- p. 270 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Nombre de postes d’enseignants non pourvus à la rentrée scolaire et durée moyenne des vacances de postes (enseignement public)
 
@@ -11476,7 +11239,6 @@ Améliorer l’information budgétaire et la qualité des services rendus aux ad
 Part des agents bénéficiant de prestations d’action sociale dans les secteurs de la restauration, de l’aide au logement et des séjours vacances pour enfants et adolescents
 
 <!-- p. 271 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Maîtriser le coût des fonctions support
 
@@ -11537,7 +11299,6 @@ Part des demandeurs d’asile hébergés Part des places occupées par des deman
 Réduire les délais de traitement de la demande d’asile [Stratégique] Délai de l’examen d’une demande d’asile par l’OFPRA [Stratégique] Taux de transfert des demandeurs d’asile placés sous procédure Dublin
 
 <!-- p. 272 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Investir pour la France de 2030
 
@@ -11564,7 +11325,6 @@ Taux de réussite commerciale des projets soutenus Adapter le capital humain aux
 Taux d’occupation des établissements pénitentiaires (107) Favoriser la réinsertion (107) Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’une mesure sous écrou de DDSE, PE ou SL (107)
 
 <!-- p. 273 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Garantir une aide à la décision efficace et améliorer la qualité des prises en charge éducatives (182) Délais moyens de prise en charge (imputables aux services du secteur public et du secteur associatif habilité) (182)
 
@@ -11615,7 +11375,6 @@ Dépense moyenne de frais de justice par affaire faisant l’objet d’une répo
 Délai théorique d’écoulement du stock des procédures Nombre d’affaires civiles et pénales traitées par magistrat Nombre d’affaires civiles et pénales traitées par personnel de greffe Proportion d’affaires civiles terminées en moins de douze mois sur les douze derniers mois en première instance [Stratégique]
 
 <!-- p. 274 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Proportion d’affaires pénales terminées en moins de douze mois sur les douze derniers mois en première instance
 
@@ -11666,7 +11425,6 @@ Soutenir les efforts des radios associatives dans leurs missions sociales de pro
 Veiller au maintien du pluralisme de la presse [Stratégique] Diffusion de la presse [Stratégique]
 
 <!-- p. 275 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 334 - Livre et industries culturelles
 
@@ -11719,7 +11477,6 @@ Veiller à l’augmentation de la valeur des participations financières de l’
 Contribuer au désendettement de l’Etat et d’administrations publiques (APU) Part des ressources consacrées au désendettement de l’Etat et d’administrations publiques Réduction de la dette des entités entrant dans le périmètre des administrations publiques
 
 <!-- p. 276 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Pensions (Compte d’affectation spéciale)
 
@@ -11736,7 +11493,6 @@ Coût du processus de contrôle d’une liquidation Dépenses de gestion pour 10
 Taux de consommation des crédits Soutenir et transformer l’économie française Créations d’emplois liées aux mesures de relance Réduction des émissions de CO2 en France 362 - Ecologie Améliorer la qualité énergétique du parc de logements Nombre de logements sortis du statut de « passoire thermique » grâce à MaPrimeRénov’ Assurer la mise en œuvre rapide du volet Ecologie du plan de relance Taux de consommation des crédits Assurer la transition énergétique des bâtiments publics Economie d’énergie attendue Développer la part des modes alternatifs à la route Part modale des transports non routiers Réduction des émissions moyennes de CO2 des véhicules neufs Emissions moyennes de CO2 des véhicules neufs 363 - Compétitivité Accompagner les entreprises dans la transition numérique et moderniser l’Etat Rang de la France au sein de l’UE en matière d’intégration des technologies dans les entreprises Assurer la contribution des garanties publiques au soutien de la compétitivité Ecart de taux de pérennité à 3 ans des entreprises aidées Suivi des volumes de capitaux déployés par les véhicules d’investissement bénéficiant de la garantie Bpifrance Assurer la mise en œuvre rapide du volet compétitivité du plan de relance Taux de consommation des crédits Sécuriser nos approvisionnements dans les secteurs stratégiques et soutenir l’emploi industriel Nombre d’emplois créés ou confortés grâce aux dispositifs de relocalisations sectorielles ou territoriales Soutenir les entreprises à l’export Nombre de missions VIE engagées dans les PME et ETI Taux d’impact en termes de courant d’affaire du chèque export 364 - Cohésion Assurer la mise en œuvre rapide du volet cohésion du plan de relance Taux de consommation des crédits
 
 <!-- p. 277 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Contribuer à la sauvegarde de l’emploi dans les secteurs affectés Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle Nombre d’heures chômées financées par l’activité partielle Nombre de salariés concernés par l’activité partielle Offrir une solution à tous les jeunes Faciliter l’insertion dans l’emploi des jeunes
 
@@ -11781,7 +11537,6 @@ Respect de la règle de neutralité budgétaire des opérations, pour l’Etat R
 Taux de consommation des crédits budgétaires dédiés au 30/06/2021
 
 <!-- p. 278 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Taux de remboursement des crédits par les AOM bénéficiaires au 31/12/2021, 31/12/2022 et suivant jusqu’à la date limite de remboursement du 31/12/2030
 
@@ -11834,7 +11589,6 @@ Accès aux services et ressources documentaires de l’ESR Efficience environnem
 Améliorer la réussite des étudiants Admission dans l’enseignement supérieur Assiduité Mesures de la réussite étudiante
 
 <!-- p. 279 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Améliorer le transfert et la valorisation des résultats de la recherche
 
@@ -11863,7 +11617,6 @@ Montant d’autofinancement des dépenses de R&T de la filière aéronautique ci
 Mesure des transferts des technologies NTE auprès des industriels à partir des travaux du CEA et de l’IFP EN
 
 <!-- p. 280 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 191 - Recherche duale (civile et militaire)
 
@@ -11926,7 +11679,6 @@ Coût unitaire d’une primo-liquidation de pensions de retraite
 Coût unitaire d’une primo-liquidation de pensions (tous droits) Dépenses de gestion pour 100 € de prestations servies (caisse des mines) Dépenses de gestion pour 100 € de prestations servies (régime SEITA)
 
 <!-- p. 281 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Optimiser le taux de recouvrement
 
@@ -11959,7 +11711,6 @@ Taux net de réclamations contentieuses en matière d’IR, de prélèvement à 
 Améliorer l’état de santé de la population et réduire les inégalités territoriales et sociales de santé Espérance de vie en bonne santé
 
 <!-- p. 282 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Etat de santé perçue - Pourcentage de la population de 16 ans et plus se déclarant en bonne ou très bonne santé générale
 
@@ -12014,7 +11765,6 @@ Assurer la disponibilité des moyens aériens et leur conformité aux besoins op
 Evolution du nombre de crimes et délits commis à l’encontre des personnes dépositaires de l’autorité publique Evolution du nombre de crimes et délits en matière d’atteintes aux biens (AAB) constatés en zone gendarmerie Evolution du nombre de crimes et délits et de victimes en matière d’atteintes volontaires à l’intégrité physique (AVIP) constatés en zone gendarmerie
 
 <!-- p. 283 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Optimiser l’emploi des forces mobiles
 
@@ -12027,7 +11777,6 @@ Interventions sur objets suspects dans les délais (Improvised Explosive Devices
 Engagement des forces mobiles Renforcer l’activité des services pour mieux combattre la délinquance Délai moyen d’intervention Effort de formation dans la lutte contre la délinquance Généralisation de la police technique et scientifique Lutte contre les filières, l’économie souterraine et les profits illicites Nombre d’heures de patrouille de voie publique effectuées par la police nationale Recentrage des forces sur leur cœur de métier Taux d’élucidation ciblés Renforcer l’efficacité dans la lutte contre l’insécurité routière Accidentologie, infractions et dépistages liés à l’alcoolémie Accidentologie, infractions et dépistages liés à l’usage de stupéfiants
 
 <!-- p. 284 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Renforcer la transparence du service public de sécurité intérieure
 
@@ -12062,7 +11811,6 @@ Qualité des décisions de la commission des droits et de l’autonomie (CDAPH) 
 Développer l’insertion professionnelle des travailleurs handicapés Qualité de l’accueil, de la formation et de l’accompagnement en ESAT
 
 <!-- p. 285 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### 304 - Inclusion sociale et protection des personnes
 
@@ -12129,7 +11877,6 @@ Indépendance financière des fédérations sportives Nombre de fédérations sp
 Pratique sportive des publics prioritaires [Stratégique] Proportion des crédits déconcentrés de l’agence nationale du sport (instruits au plan local et dans le cadre des projets sportifs fédéraux) affectée aux publics, territoires ou thématiques prioritaires
 
 <!-- p. 286 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Renforcer le respect de l’éthique dans le sport et préserver la santé des sportifs
 
@@ -12174,7 +11921,6 @@ Efficience du fonds pour la transformation de l’action publique S’assurer de
 Développer des méthodes de recrutement innovantes pour résoudre des défis publics Nombre de nouveaux agents publics impliqués dans la diffusion de l’approche star-tup d’Etat
 
 <!-- p. 287 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Nombre de profils atypiques dédiés à l’innovation numérique recrutés dans l’administration à la suite de leur mission
 
@@ -12201,7 +11947,6 @@ Taux de formation certifiante Taux de sorties positives 6 mois après la fin de 
 111 - Amélioration de la qualité de l’emploi et des relations du travail Agir pour la réduction des inégalités professionnelles entre les femmes et les hommes Part des entreprises qui déclarent l’index égalité femmes-hommes
 
 <!-- p. 288 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 ### Contribuer à la prévention et à la réduction des risques professionnels
 
@@ -12254,7 +11999,6 @@ Projet de loi considéré comme adopté par l’Assemblée nationale en applicat
 Rapport de M. Jean-François Husson, rapporteur général, au nom de la commission des finances, no 128 (2023-2024) ; Avis de la commission des affaires économiques no 129 (2023-2024). Avis de la commission des affaires étrangères no 130 (2023-2024). Avis de la commission des affaires sociales no 131 (2023-2024). Avis de la commission de l’aménagement du territoire et du développement durable no 132 (2023-2024). Avis de la commission de la culture no 133 (2023-2024).
 
 <!-- p. 289 -->
-<!-- entete-page: 30 décembre 2023 JOURNAL OFFICIEL DE LA RÉPUBLIQUE FRANÇAISE Texte 1 sur 209 -->
 
 Avis de la commission des lois no 134 (2023-2024). Discussion (première partie) les 23, 24, 25, 26, 27, 28, 29 et 30 novembre 2023 et adoption le 30 novembre 2023. Discussion (seconde partie) le 30 novembre et les 1er, 2, 4, 5, 6, 7, 8, 11 et 12 décembre 2023 et adoption le 12 décembre 2023 (TA no 28, 2023-2024). Assemblée nationale :
 

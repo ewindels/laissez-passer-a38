@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -85,7 +84,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Sécurité civile
 
@@ -94,7 +92,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### SÉCURITÉ CIVILE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Sécurité civile DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -112,7 +109,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Directeur général de la sécurité civile et de la gestion des crises
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 9 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -131,7 +127,6 @@ L’une des caractéristiques les plus importantes de la politique de sécurité
 Un opérateur de l’État (Météo-France) et plusieurs autres ministères apportent aussi un concours important à la politique interservices et interministérielle de sécurité civile. L’établissement public Météo-France (programme 159 « Expertise, information géographique et météorologie ») est au centre du dispositif d’alerte en matière de risques d’origine météorologique. Les services du ministère compétents en matière d’écologie (programme 181 « Prévention des risques », programme 205 « Sécurité et affaires maritimes ») tiennent un rôle central dans la prévention des risques naturels et technologiques. Il en est de même du ministère chargé de la santé – pour les urgences sanitaires (programme 204 « Prévention, sécurité sanitaire et offre de soins ») et du ministère chargé de l’agriculture (programme 149 « Forêt ») pour la lutte précoce contre les feux de forêts.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La mise en place du centre national d’alerte aux tsunamis (CENALT – programme 190 « Recherche dans les domaines de l'énergie, du développement et de la mobilité durable »), opérationnel depuis le 1er juillet 2012, a été confiée au commissariat à l’énergie atomique et aux énergies alternatives (CEA) en liaison avec le service hydrographique et océanographique de la marine (SHOM) et le centre national de la recherche scientifique (CNRS). Ce centre est chargé de l'observation, du suivi des phénomènes, du recueil des données en temps réel, ainsi que de l’émission d’avis vers les autorités de sécurité civile (COGIC) en cas de tsunamis en Méditerranée et Atlantique nord-est.
 
@@ -152,7 +147,6 @@ Dans cet esprit, la direction générale de la sécurité civile et de la gestio
 Enfin, il incombe à la DGSCGC d’assurer le maintien en conditions opérationnelles de la cellule interministérielle de crise (CIC) située au centre de crise Beauvau. En cas de crise d’ampleur interministérielle et lorsque son activation est décidée par le Premier ministre, la DGSCGC assure la montée en puissance du centre de crise jusqu’à son activation complète. Afin d’en garantir son fonctionnement interne et ses interactions avec tous les ministères impliqués, elle en assure aussi la fonction de coordination sous l’autorité du Ministre de l’intérieur lors de crises relevant de son champ de compétence ou lorsqu’il est désigné par le Premier ministre pour en assurer la conduite opérationnelle.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 11 -->
 
 ### RÉCAPITULATION DES AXES, SOUS-AXES ET OBJECTIFS DE PERFORMANCE
 
@@ -165,7 +159,6 @@ Améliorer la prévention des risques d'origine météorologique Limiter l’exp
 Améliorer la préparation aux crises des acteurs du secours et de la population exposée Optimiser la lutte contre les feux de forêts en maîtrisant les coûts Améliorer la sécurité maritime Optimiser la neutralisation des engins explosifs
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LA PRÉVENTION DES RISQUES
 
@@ -190,7 +183,6 @@ Depuis septembre 2015, l’ensemble des acteurs de la sécurité civile ont acc�
 Ce nouveau produit renseigne sur la probabilité de survenue de situations pouvant conduire à une mise en vigilance orange ou rouge, ce qui permet de mieux anticiper les situations à risques.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 13 -->
 
 ### INDICATEUR 1.1 Performance des modèles de prévision numérique du temps et de la procédure de vigilance météorologique [Programme 159]
 
@@ -220,7 +212,6 @@ Cet indicateur concerne directement chacune des sept directions interrégionales
 La prévision météorologique repose sur une chaîne complète de moyens techniques et humains. L’indicateur porte sur la performance de la prévision numérique qui est l’un des éléments clés de cette chaîne. Il concerne le modèle Arome qui est le modèle à échelle fine déployé en métropole afin d’améliorer la prévision à courte échéance des phénomènes de petite échelle. Le caractère prévisible de l’atmosphère fluctue selon la période de l’année mais également d’une année à l’autre. Cette variabilité naturelle s’exerce jusqu’à des échelles de temps de plusieurs mois et se traduit par des niveaux de performance de la prévision numérique qui, à qualité de modèle constant, peut varier fortement d’une saison à l’autre, voire d’une année à l’autre. À ce titre, plus que la valeur absolue atteinte, c’est la comparaison avec les autres mo-dèles et la tendance d’évolution sur le long terme qui permettent d’apprécier les progrès atteints.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Au-delà de la variabilité naturelle de ces indicateurs, la tendance de fond est le reflet des travaux de recherche qui nourrissent l’amélioration des modèles numériques et des observations atmosphériques et leur assimilation dans les modèles ; l’augmentation des capacités de calcul numérique disponibles, prévue au long des prochaines années, per - mettra par ailleurs d’affiner la résolution des modèles mis en œuvre et donc de soutenir cette amélioration continue de performance sur le long terme. Les valeurs des cibles de l’indicateur pour les années 2018 et 2019 reflètent cette tendance de long terme d’améliora - tion de la performance des systèmes de prévision numérique, conforme à la trajectoire prévue dans le COP 2017-2021 de Météo-France.
 
@@ -259,7 +250,6 @@ Précisions méthodologiques
 Cet indicateur permet de suivre les résultats d’une action prioritaire du programme stratégique 2014-2017 de l’inspection des installations classées qui consiste à maintenir la présence sur le terrain, à la fois pour assurer une meilleure application des réglementations afin de mieux protéger la santé, la sécurité des personnes et l’environnement et pour garantir une équité des conditions de concurrence entre les entreprises, tout en adaptant le nombre de visites aux enjeux de chaque installation. Ainsi, la programmation des contrôles et le suivi des établissements seront optimisés en tenant compte des risques et nuisances potentiels et des résultats des précédentes inspections, voire des engagements de l’exploitant (ISO 14001, EMAS, etc.) et des coopérations possibles avec d’autres polices.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 15 -->
 
 Dans le cadre plus général de la surveillance des installations, des visites d’inspection seront menées avec les fréquences suivantes :
 
@@ -296,7 +286,6 @@ Cet indicateur permet de suivre l’intensité des contrôles en matière d’in
 En effet, la cible est élaborée « par inspecteur » et n’a donc pas vocation à augmenter (ou à diminuer) chaque année. Elle permet, sous réserve du maintien des effectifs de l’inspection et le non ajout de missions supplémentaires, la mise en œuvre du programme de contrôle des établissements autorisés selon des périodicités maximales (1 an / 3 ans / 7 ans) comme présenté ci-avant. Par ailleurs, le programme stratégique de l’inspection, qui met en œuvre les réglementations européennes et françaises, fixe des priorités qui mobilisent fortement les services de l’inspection et se déclinent sur l’ensemble de leurs missions. La prévision actualisée 2018 est revue à la baisse par rapport à la prévision initiale, en se calant davantage sur les valeurs réalisées en 2016 et 2017. En effet, la mise en place de l’autorisation unique applicable depuis mars 2017 nécessite un investissement très fort en terme de coordination de la part de l’inspection des installations classées. Et s’il s’agit d’une simplification pour les pétitionnaires, l’administration doit absorber la complexification induite en interne : coûts d’appropriation et de montée en puissance de la procédure, en plus des coûts de coordination constatés. La cible de 21 est une cible ambitieuse, compte tenu des missions supplémentaires à réaliser, mais réaliste. Elle est reconduite pour 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 3
 
@@ -319,7 +308,6 @@ Ainsi l’indicateur 2.1 apporte une information complète sur le degré de dép
 Le plan de prévention des risques (PPR) est un document réalisé par les services déconcentrés du ministère chargé de l’environnement, qui réglemente l’utilisation des sols à l'échelle communale, en fonction des risques auxquels ils sont soumis. Cette réglementation va de l’interdiction à la possibilité de construire sous certaines conditions. Les risques pris en compte sont anthropiques et/ou naturels (inondations, mouvements de terrains, incendies de forêt, avalanches, tempêtes, submersions marines, séismes, éruptions volcaniques cyclones….).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 17 -->
 
 Le PPR est un dossier réglementaire de prévention qui fait connaître les zones à risques et définit les mesures pour réduire les risques courus. Il prévoit l’information préventive des citoyens, la protection par les collectivités et l’État des lieux habités, les plans de secours et d’évacuation. Il réglemente l’occupation des sols, tient compte des risques naturels dans l’aménagement, la construction et la gestion des territoires. Le PPR appartient donc aux mesures de sécurité mises en place face aux risques majeurs.
 
@@ -354,7 +342,6 @@ L'indicateur 3.1 traduit la capacité des services à mettre en œuvre le progra
 Le processus d’élaboration d’un PPRN dure en moyenne trois ans. Le nombre de PPRN nécessaires sur l’ensemble du territoire a été estimé en 2009 à 12 500, dont 800 sur des communes de plus de 10 000 habitants. Ces chiffres sont pris comme référence pluriannuelle pour évaluer l’avancement du programme d’élaboration des PPRN.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Sur la base des résultats obtenus ces dernières années et dans un contexte de révision des PPRN approuvés (qui ne sont pas pris en compte dans l’indicateur), de forts contentieux entraînant des annulations des PPRN approuvés ainsi qu’un allongement des délais de concertation avec les collectivités territoriales, une évolution annuelle de l’ordre d’un point de l’indicateur est retenue pour 2017 à 2020.
 
@@ -391,7 +378,6 @@ La sûreté nucléaire s'attache à prévenir les accidents et à en minimiser l
 L’ASN propose au gouvernement la réglementation qui encadre les activités nucléaires civiles et en précise les modalités d’application. Elle autorise et inspecte les installations et les activités nucléaires. Elle veille tout particulièrement à ce que ses décisions soient proportionnées aux enjeux et conduites dans des délais maîtrisés, et qu’elles favorisent le développement d’une culture de sûreté nucléaire et de radioprotection chez tous les acteurs concernés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 19 -->
 
 Le principe fondamental de la sûreté nucléaire et de la radioprotection est celui de la responsabilité première de celui qui entreprend une activité nucléaire ou exploite une installation. Dans ses décisions et ses actions, l'ASN veille au respect de ce principe. En conséquence, la contribution directe de l'ASN à l'évolution des indicateurs quantitatifs de sûreté nucléaire et de radioprotection est rarement dissociable de celle des exploitants.
 
@@ -443,7 +429,6 @@ Précisions méthodologiques
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les demandes sont prises en compte par les divisions territoriales de l’ASN compétentes en fonction de l’installation ou de l’activité concernée et enregistrées dans le système d’information de l’ASN. Quelle que soit la catégorie de la décision, tout dossier d’instruction individuelle porté par les services de l’ASN est à ce stade comptabilisé de manière uniforme sans tenir compte de la durée des délais ou de la complexité de la demande. Source des données : ASN
 
@@ -466,7 +451,6 @@ Autant de dossiers qui demanderont un investissement important et qui sont appel
 Par ailleurs, des modifications réglementaires sont en cours pour transcrire en droit français la directive européenne 2013/59/Euratom du Conseil du 5 décembre 2013 fixant les normes de base relatives à la protection sanitaire contre les dangers résultant de l'exposition aux rayonnements ionisants, induisant des modifications de régimes administratifs, dont la création d'un nouveau régime d'enregistrement.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 21 -->
 
 La transcription de cette directive, initialement prévue pour fin 2017, n’est pas encore effective et les premiers effets sont attendus fin 2018 – début 2019.
 
@@ -475,7 +459,6 @@ Plusieurs activités vont être amenées à changer de régime et l'impact sur l
 Dans ce contexte, la prévision a été réactualisée à 90 % pour 2018. Elle est revue à la hausse à partir de 2019 (91%), avec pour objectif d'atteindre la cible de 92 % en 2020.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LA GESTION DES RISQUES ET DES CRISES DE SÉCURITÉ CIVILE
 
@@ -502,7 +485,6 @@ Il permet :
 Dans le cadre des PPI les préfectures organisent des exercices de sécurité civile. Les Etablissements Recevant du Public (ERP) pour leur part reçoivent des visites périodiques de la commission de sécurité (article GE de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 23 -->
 
 ### INDICATEUR 5.1 Niveau de préparation aux crises [Programme 307]
 
@@ -558,7 +540,6 @@ S’agissant de l’activation des centres opérationnels départementaux, la pr
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Précisions méthodologiques
 
@@ -618,7 +599,6 @@ Nombre d’hectares brûlés en fonction de l’intensité de l’aléa climatiq
 - Dénominateur : nombre de secteurs classés en risque très sévère par Météo France.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 25 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -659,7 +639,6 @@ Mode de calcul : ratio entre :
 - Dénominateur : le nombre de personnes impliquées dans un accident maritime.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Sécurité civile DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Les personnes mises hors de danger (saines et sauves) sont les personnes retrouvées, assistées et secourues (catégories SECMAR – secours maritimes). Les personnes prises en compte par le dispositif sont les personnes retrouvées, secourues, disparues ou décédées. Les personnes sorties d’affaire par leurs propres moyens ne sont pas prises en compte.
 
@@ -708,7 +687,6 @@ stock initial détenu
 - variation de stock (ajustement comptable de fin d’année).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Sécurité civile DPT 27 -->
 
 L’objectif de l’indicateur montre la volonté du service à remplir sa mission de collecte tout en réduisant les stocks afin de garantir la sécurité des populations et du personnel du service de déminage.
 
@@ -750,7 +728,6 @@ Pour la lisibilité de l’historique celui-ci a été converti, par soustractio
 Afin de réduire les délais d’intervention, le groupement d’intervention du déminage a pu obtenir un recrutement de 53 démineurs sur les 3 dernières années, afin de renforcer les centres de déminage implantés dans les villes importantes (Versailles, Lyon, Bordeaux, Lille, Marseille, Strasbourg, Toulouse, Nantes). Ces effectifs supplémentaires permettront de mettre en place une couverture horaire de présence élargie, afin d’intervenir plus rapidement dans les heures les plus critiques. Une présence le week-end est envisagée dans ces villes importantes.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -786,7 +763,6 @@ Afin de réduire les délais d’intervention, le groupement d’intervention du
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 29 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -816,7 +792,6 @@ Cette mission comprend deux grands aspects :
 - le taux d’activation des centres opérationnels départementaux des préfectures pour des exercices de préparation de crises.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### CONTRIBUTION BUDGÉTAIRE DU PROGRAMME À LA POLITIQUE INTERMINISTÉRIELLE DE SÉCURITÉ CIVILE
 
@@ -831,7 +806,6 @@ Les SIDPC et SIRACEDPC : ces structures, généralement placées au sein des cab
 Les COZ et COD supposent des équipements (bureautique en général), des outils (cartographiques notamment), des liaisons (et en particulier des liaisons spécialisées et sécurisées informatiques et téléphoniques) et des locaux dédiés (afin de recevoir l’ensemble des services représentés en situation de gestion de crise et de permettre le travail en commun, le cas échéant sur une longue durée).
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 31 -->
 
 <!-- tableau id=p031-t163 pages=31 -->
 - **Titre** : COMPÉTITIVITÉ ET DURABILITÉ DE L'AGRICULTURE, DE L'AGROALIMENTAIRE, DE LA FORÊT, DE LA PÊCHE ET DE L'AQUACULTURE (149)
@@ -867,7 +841,6 @@ Ces missions sont programmées, réalisées et évaluées suivant deux axes :
 - un axe d’intervention sur site en cas de gestion de crise en appui aux préfets – SDIS et en partenariat avec les services de Météo-France, de l’ONF et de l’INRA permettant de suivre notamment l’évolution de l’état du couvert végétal ou de l’état d’ouvrages de protection contre des risques naturels, organisation des patrouilles de surveillance et d’alerte, voire de première intervention sur les feux en zone méditerranéenne (lors du signalement d’un départ de feu).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ces missions sont reconnues d’intérêt général et peuvent être remplies par des maîtres d’ouvrages publics (conseils généraux, groupement de communes) ; elles peuvent bénéficier du concours technique des services déconcentrés [Directions régionales de l’agriculture, de l’alimentation et de la forêt (DRAAF) et Directions départementales des territoires (DDT)].
 
@@ -903,7 +876,6 @@ Une partie de ces actions est également mise en œuvre par l'ONF notamment dans
 Avec plus de 5 000 kilomètres de côtes et 11 millions de kilomètres carrés de zone économique exclusive (ZEE), la France dispose du 2ᵉ domaine maritime dans le monde. Ses approches maritimes, notamment le long des côtes de Bretagne, de la Manche et de la Mer du Nord, figurent parmi les plus fréquentées du globe. Dans ces conditions, les questions de sécurité maritime, de sûreté, de protection de l’environnement et de pêche revêtent une importance particulière et sont un enjeu de société majeur, dont la prise en compte a un impact sur l’ensemble des missions des affaires maritimes et de la pêche.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 33 -->
 
 L’action en faveur de l’amélioration de la sécurité maritime s’inscrit dans l’effort de protection de la population qui caractérise la politique interministérielle de sécurité civile. Cette action s’appuie notamment sur l’activité des centres régionaux opérationnels de surveillance et de sauvetage (CROSS).
 
@@ -925,7 +897,6 @@ L’action 4 « Action interministérielle de la mer » finance la préparation 
 Les risques naturels, les risques technologiques, les risques miniers et les risques pour la santé d’origine environnementale – domaines de responsabilité de la direction générale de la prévention des risques (DGPR) – se concrétisent par des catastrophes aux conséquences humaines, économiques et environnementales majeures. Les victimes sont particulièrement nombreuses dans les pays où la prévention des risques et la gestion de crise sont insuffisantes tandis que les conséquences économiques se concentrent dans les pays développés.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En France, si les progrès sont réels dans certains domaines, les perspectives incitent à maintenir le niveau de vigilance, avec par exemple le changement climatique et le vieillissement des installations industrielles qui aggravent les risques naturels et technologiques, la complexité croissante de la société qui la rend plus vulnérable en cas de catastrophe, le déni pré-accidentel du risque qui est en hausse avec l'éloignement des catastrophes telles qu’AZF ou Xynthia, et l’acceptabilité sociale post-accidentelle – sur fond médiatique et judiciaire – qui est en baisse avec la prise de conscience légitime de l’importance des responsabilités humaines. Les questions des risques potentiels liés aux nouvelles technologies, aux substances chimiques et plus généralement au sujet santé/environnement sont cruciales tant pour la protection des populations et de l’environnement que pour pouvoir donner un cadre lisible au développement des activités économiques.
 
@@ -952,7 +923,6 @@ Elle vise la mise en œuvre en particulier :
 - des actions pour la mise en place de l’information acquéreur/locataire sur les risques de pollution des sols, en fonction des informations détenues par l’État et mises à disposition. La mise en place du dispositif des secteurs d’information sur les sols (terrains qui nécessiteraient des investigations en cas de réaménagement) introduit pat la loi ALUR rentre dans ce cadre ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 35 -->
 
 - de la mise en œuvre de l’action gouvernementale en matière de santé environnement, notamment pour les produits chimiques (stratégie nationale sur les perturbateurs endocriniens, nanoparticules, produits phytosanitaires…) ;
 
@@ -977,7 +947,6 @@ Une attention particulière est accordée à la mise en œuvre de la réglementa
 Dans le domaine santé-environnement, les actions relevant du Plan National Santé Environnement (PNSE) permettront, notamment en s’appuyant sur les opérateurs du ministère (ANSES, INERIS…), d’améliorer les connaissances en termes d’évaluation des risques (air intérieur, pesticides, nanoparticules, pollution à la  chlordécone, ondes et champs électromagnétiques, programme de bio-surveillance, cohorte « Elfe » de suivi de 20 000 enfants…). La mise en œuvre des troisièmes plans régionaux santé environnement (PRSE), qui déclinent de manière opérationnelle les actions du PNSE3 tout en veillant à prendre en compte les problématiques locales et à promouvoir des actions propres aux territoires, sera poursuivie.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 #### La sûreté nucléaire et la radioprotection (action 09)
 
@@ -1014,7 +983,6 @@ Si le fonds de prévention des risques naturels majeurs (FPRNM) constitue la sou
 Dans le domaine du risque inondations, les événements récents (crues du printemps 2016 ou de l’hiver 2017/2018, orages du printemps 2018)  ont montré l’efficacité du dispositif de surveillance et de prévision mis en place par l’État (Vigicrues et Vigicrues Flash) mais aussi des points d’amélioration à poursuivre. Plusieurs chantiers importants sont ainsi en cours : renouvellement, sécurisation et adaptation (disparition des technologies RTC et GSM employées pour la récupération en temps réel des données) du réseau hydrométrique, généralisation de la prévision des inondations, développement de modèles plus performants. L’action des services de l’État repose également sur les actions des plusieurs opérateurs dont Météo France, IRSTEA, ou le SHOM pour la modélisation des phénomènes surveillés. Ces actions s’inscrivent dans un cadre national renouvelé ces dernières années.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 37 -->
 
 La mise en œuvre de la directive 2007/60/CE du Parlement Européen et du Conseil du 23 octobre 2007 relative à l'évaluation et la gestion des risques d'inondations, dite « directive inondation », a conduit à la mise en place de cycles de gestion de six ans, initiés par l’identification de 122 Territoires à Risque important d’Inondation (TRI), pour lesquels une cartographie des risques a été réalisée. Cette cartographie a permis de mieux connaître la vulnérabilité des territoires afin de déterminer les outils de gestion à privilégier. L’adoption des dernières stratégies locales de gestion des risques inondation s’achève. Le deuxième cycle a démarré et se déroulera tout au long de 2019.
 
@@ -1037,7 +1005,6 @@ Sur le territoire métropolitain, un cadre d’actions pour la prévention du ri
 Enfin, l’importance d’une sensibilisation et d’une information adéquate est avérée afin que chaque acteur adopte le bon comportement en cas d’événements majeurs. Les actions pour le développement de la culture du risque se poursuivent donc. Elles reposent sur la connaissance de l’aléa réalisée par l’État (DDRM, Géorisques, Information acquéreur locataire), le relai effectué par les Maires (DICRIM, affiches réglementaires) et les actions de communication de l’État et des collectivités. L’État réalise depuis 2016 une campagne spécifique d’information sur les crues cévenoles, particulièrement dangereuses pour les vies humaines, et mène en 2018, une campagne d’information spécifique pour la prévention des incendies de forêt.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p038-t164 pages=38 -->
 - **Titre** : PRÉVENTION, SÉCURITÉ SANITAIRE ET OFFRE DE SOINS (204)
@@ -1070,7 +1037,6 @@ Au sein de la direction générale de la santé (DGS), le Centre opérationnel d
 La préparation de la réponse aux situations sanitaires exceptionnelles s’inscrit pleinement dans les objectifs fixés par le livre blanc sur la défense et la sécurité nationale. Il s’agit, dans les cas de menaces graves (catastrophe naturelle, accident technologique de grande ampleur, attentat massif, pandémie, etc.), pour l’État et l’ensemble des pouvoirs publics d’organiser la gestion de la crise et de mettre en œuvre les moyens pour secourir les victimes ou diminuer les risques pour la population. Dans ce cadre, la DGS participe, en lien avec l’ensemble des directions du ministère chargé de la santé et des agences de sécurité sanitaire, à l’élaboration et à l’actualisation de plans ou guides ayant pour finalité de faciliter la mise en œuvre la plus rapide possible des organisations et des actions pertinentes en réponse à une situation sanitaire d’urgence ou d’exception. Ils consistent, pour chaque situation déjà identifiée, en des documents détaillant notamment les procédures à respecter, les actions appropriées à mettre en œuvre et les acteurs responsables. Sont incluses dans ces documents la participation à des exercices, ainsi que l’élaboration et l’exploitation des retours d’expérience. Ces plans ou guides sont mis en œuvre au niveau local par les préfets et les agences régionales de santé (ARS).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 39 -->
 
 ### L’Agence nationale de santé publique (ANSP)
 
@@ -1099,7 +1065,6 @@ Le cyclone passé sur St Barthélémy et St Martin et à proximité de la Guadel
 Par ailleurs, en réponse à l’incendie du 28 novembre 2017 qui a rendu inopérante une partie importante du CHU de Pointe-à-Pitre, la DGS a financé la mise à disposition d’une offre de soins d’urgence, notamment par le biais de l’acheminement de l’ ESCRIM, pour un montant de 0,4 M€ en AE/CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### ACTION 16 : Veille et sécurité sanitaire.
 
@@ -1130,7 +1095,6 @@ Le directeur général de la santé agit en étroite concertation avec d’autre
 Le programme 190 couvre la recherche dans les domaines du développement durable, de l’énergie, des risques, des transports, de la construction et de l’aménagement. Grâce à son caractère transversal, ce programme constitue un levier important de mise en œuvre de la transition écologique et énergétique, en particulier de la loi du 17 août 2015 de transition énergétique pour la croissance verte ; il œuvre également pour les politiques d’atténuation et d’adaptation au changement climatique. En soutenant la production des connaissances scientifiques, ce programme contribue à l’éclairage des politiques publiques sectorielles intégrant les objectifs de développement durable : amélioration énergétique des bâtiments ; harmonisation des outils de planification en matière d’urbanisme et de gestion des territoires ; transports plus respectueux de l’environnement et répondant aux besoins en mobilité ; réduction des consommations d’énergie et de leur contenu en carbone ; développement des énergies renouvelables ; préservation de la biodiversité ; maîtrise des risques.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 41 -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE À LA POLITIQUE TRANSVERSALE
 
@@ -1160,7 +1124,6 @@ La création et l’exploitation du centre national d’alerte aux tsunamis (CEN
 Le programme 159 « Expertise, information géographique et météorologie » regroupe depuis le PLF 2017 les politiques transversales au service de la transition écologique au travers notamment des subventions pour charges de service public des trois opérateurs suivants : le centre d’études et d’expertise pour les risques, l’environnement, la mobilité et l’aménagement (CEREMA), l’institut national de l’information géographique et forestière (IGN) et Météo-France.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ces opérateurs, placés sous la tutelle de la direction de la recherche et de l’innovation (DRI) du commissariat général au développement durable (CGDD), au sein du ministère de la transition écologique et solidaire (MTES) interviennent sur des politiques transversales au service de la transition écologique, en s’appuyant fortement sur l’expertise scientifique et technique, et avec une forte dimension territoriale :
 
@@ -1201,7 +1164,6 @@ Il s’agit d’un domaine sur lequel Météo-France porte un effort particulier
 Cette action constitue la mission principale et le cœur de l’activité opérationnelle de Météo-France, dont elle mobilise l’ensemble des moyens et l’essentiel des compétences.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 43 -->
 
 Cette action couvre différentes activités, décrites ci-après, selon la logique fonctionnelle propre au processus de production météorologique :
 
@@ -1220,7 +1182,6 @@ Cette action couvre différentes activités, décrites ci-après, selon la logiq
 La sous-action 13.2 porte sur la recherche dans le domaine météo-climatique. Bien qu’elle n’intervienne pas directement dans la politique interministérielle de sécurité civile, certaines de ses activités ont néanmoins un apport indéniable pour celle-ci. Il s’agit des travaux de recherche que mène Météo-France pour développer les capacités d’observation et de modélisation qui permettront de mieux anticiper les aléas dans le futur, et pour caractériser l’évolution possible du risque météorologique avec le changement climatique.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p044-t151 pages=44 -->
 - **Titre** : SÉCURITÉ CIVILE (161)
@@ -1263,7 +1224,6 @@ Enfin, pour permettre une continuité dans l’adéquation des réponses apport�
 - le nouveau système d’alerte et d’information de la population (SAIP), succédant ainsi au réseau national d’alerte (sirènes de l’État). Ce système repose sur l’association des sirènes (de l’État, des communes et des industriels soumis à un plan particulier d’intervention) avec d’autres vecteurs tels que les SMS sur téléphones portables et un serveur activant d’autres moyens mis à disposition par des abonnés (panneaux à message variables, radios et télévisions, etc.). L’ensemble de ces moyens sera activé à partir d’un logiciel unique mis à disposition des autorités. L’installation de nouvelles sirènes et la connexion de sirènes existantes sont centrées sur des aires géographiques soumises à des risques à cinétique rapide (industriels, crues torrentielles, etc.) – dit bassins d’alerte.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 45 -->
 
 L’action 12 « Préparation et Interventions spécialisées des moyens nationaux » du programme regroupe les moyens nationaux que l’État met à la disposition de la population, au quotidien ou lors de catastrophes majeures tant naturelles que technologiques. Il recouvre les crédits nécessaires à leur préparation opérationnelle et à leur emploi. Pour 2018, les priorités s’inscrivent dans la continuité des années précédentes et portent sur la mise en place d’un cadre permettant le renforcement de la capacité de pilotage des moyens nationaux par l’identification et la mise en œuvre de trois leviers d’action : développement des synergies entre moyens nationaux, adaptation de la carte des moyens nationaux, développement des partenariats.
 
@@ -1276,7 +1236,6 @@ La sous-action 2 « Préparation et Intervention des moyens nationaux terrestres
 La sous-action 3 « Préparation et Intervention des moyens nationaux aériens – Hélicoptères » présente l’activité des hélicoptères de la sécurité civile lesquels interviennent très majoritairement en milieux difficiles (littoral, montagne). Afin d’assurer leur mission principale de secours à personne, les hélicoptères de la sécurité civile sont répartis dans 23 bases opérationnelles, mettant en œuvre chacune un ou deux appareils, en charge d’assurer une mise à disposition permanente des moyens de secours héliportés 24h sur 24, 365 jours par an au profit des acteurs locaux du secours. Un échelon central (GHSC) situé à Nîmes pourvoit au soutien, à la préparation, à la maintenance de premier et deuxième niveaux des appareils, à la préparation et à la formation des équipages. La maintenance de premier et deuxième niveaux des appareils (cette mission étant assurée avec efficacité en régie). En complément de ces missions de secours, les autorités peuvent faire appel à ces moyens pour d’autres types de missions (lutte contre les feux de forêts, participation à la lutte anti-pollution, assistance technique au profit d’administrations, missions de sécurité en subsidiarité de la gendarmerie nationale).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Sécurité civile DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La sous-action n°4 « Préparation et intervention des moyens nationaux du déminage » englobe les missions de neutralisation et de destruction des munitions de guerre, les interventions sur objets suspects, l’assistance aux services d’intervention spécialisés (RAID, GIGN, BRI, DGSI…) dans le cadre de la lutte antiterroriste, la sécurisation des voyages officiels ainsi que des missions d’expertise au bénéfice des autorités judiciaires ou la réalisation de missions de formation de services spécialisés français ou étrangers. Pour assurer ces différentes missions et être en mesure de les exercer de manière adéquate sur l’ensemble du territoire, 25 centres de déminage, un centre de formation et de soutien et un centre de stockage de munitions chimiques s’attachent à remplir deux objectifs : réduire les stocks de munitions et intervenir dans les meilleurs délais sur les objets suspects notamment dans le cadre de la lutte antiterroriste.
 
@@ -1315,7 +1274,6 @@ Le ministère de l’intérieur contribue également au financement de l’Écol
 Le programme ANTARES, enfin, est l’un des leviers de l’activité de coordination. Son déploiement progressif permet d’accroître la confidentialité, l’efficacité et la coordination des communications opérationnelles de l’ensemble des services publics concourant aux missions de secours, en substituant progressivement aux réseaux analogiques départementaux une infrastructure nationale moderne et mutualisée.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Sécurité civile DPT 47 -->
 
 L’action 14 « Soutien à la politique de sécurité civile » reprend toutes les fonctions de soutien général du programme :
 
@@ -1328,7 +1286,6 @@ L’action 14 « Soutien à la politique de sécurité civile » reprend toutes 
 - les dépenses informatiques mutualisées.
 
 <!-- p. 49 -->
-<!-- entete-page: ANNEXES -->
 
 # Sécurité civile
 
@@ -1337,7 +1294,6 @@ L’action 14 « Soutien à la politique de sécurité civile » reprend toutes 
 ### SÉCURITÉ CIVILE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Sécurité civile DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 

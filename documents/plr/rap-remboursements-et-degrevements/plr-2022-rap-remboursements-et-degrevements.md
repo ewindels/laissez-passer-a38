@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Remboursements et dégrèvements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -150,7 +148,6 @@ Les principales évolutions de l’exécution ont été les suivantes, entre 202
 - L’exécution de l’action 13 (gestion de l’impôt) a augmenté d’environ 1,0 Md€ entre les deux années. Cette hausse s’explique, malgré de moindres dégrèvements d’impôt sur le revenu liés à des erreurs déclaratives en 2022, à hauteur de 0,7 Md€, par une très forte hausse des remboursements et dégrèvements TVA (+1,4 Md€, majoritairement en rectification d’erreurs déclaratives) et sur les autres produits de l’État (+0,9 Md€).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Remboursements et dégrèvements Mission 9 -->
 
 De manière similaire, le programme 201 « remboursements et dégrèvements d’impôts locaux » recense les dépenses correspondant aux dégrèvements d’impôts locaux, ainsi que celles liées à des opérations comptables (remises gracieuses, annulations, admissions en non-valeur de recettes).
 
@@ -163,7 +160,6 @@ In fine, l’exécution des dépenses du programme 201 est inférieure de 13,8 �
 L’évolution entre 2021 et 2022 résulte essentiellement de la baisse des remboursements liés à la contribution économique territoriale, l’action 1 condensant l’essentiel de la baisse du programme (-1,0 Md€). Les deux principales baisses sont celles du plafonnement de la valeur ajoutée (-0,4 Md€), qui traduit la diminution du taux de plafonnement de la CET de 3 % à 2 % de la valeur ajoutée à compter du millésime 2021, et la diminution d’environ 0,7 Md€ des restitutions CVAE et de TA-CVAE, contrecoup de la réforme de 2021 : la moitié des encaissements de 2021 relatifs aux millésimes antérieurs à 2021 sont fléchés vers le budget général de l’État, par conséquent, les restitutions du millésime 2020 sont affectées pour moitié en moindre recettes du compte d’avance aux collectivités territoriales et sont maintenues pour moitié en dépenses du P201. Au contraire, en 2022, les restitutions relatives aux millésimes antérieurs à 2021 affectées au budget général de l’État deviennent très marginales, la majorité ayant été comptabilisée en 2021.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Remboursements et dégrèvements Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -197,7 +193,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Remboursements et dégrèvements Mission 11 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -225,7 +220,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -263,7 +257,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 200 : Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs)
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -296,7 +289,6 @@ INDICATEUR 1.1 : Part des demandes de remboursement de crédit de TVA et des res
 ##### INDICATEUR 1.3 : Taux net de réclamations contentieuses en matière d'IR, de prélèvement à la source (PAS) et de contribution à l'audiovisuel public des particuliers traitées dans un délai de 30 jours par les services locaux
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 200 15 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -339,7 +331,6 @@ Exprimé en jours, cet indicateur mesure l’ancienneté moyenne des demandes de
 Sources des données : Les résultats de l’indicateur sont collectés à partir des applications informatiques de la DGFiP. Les sources sont les mêmes que celles servant au calcul de l’indicateur n°1 du présent programme.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -380,7 +371,6 @@ L’objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jo
 Dans sa composante TVA, le résultat national s’établit à 90,93 % en 2022 contre 91,88 % en 2021. Il est en légère baisse de 0,95 point mais reste très supérieur à l’objectif de 80 %. Ce léger repli ne doit pas être interprété comme une dégradation de l’indicateur, lequel se maintient à un niveau satisfaisant depuis déjà plusieurs années (aux alentours de 90 %).
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 200 17 -->
 
 La variation à la baisse constatée en 2022 s’inscrit dans la continuité de celle observée en 2021, qui succédait à une année 2020 exceptionnelle au niveau du résultat enregistré (92,74 %) compte tenu de la mise en place de consignes spécifiques dans le traitement des demandes de remboursement de crédit de TVA dans le contexte de la crise sanitaire, consignes qui ont pris fin en septembre 2020.
 
@@ -413,7 +403,6 @@ La légère dégradation du résultat de l’indicateur s’explique donc princi
 Cet indicateur mesure le taux net de réclamations contentieuses en matière d’impôt sur le revenu (IR) et de contribution à l’audiovisuel public (CAP) des particuliers traitées dans le délai de 30 jours par les services locaux. Depuis le 1er janvier 2021, il intègre également les réclamations sur le prélèvement à la source (PAS).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Objectifs et indicateurs de performance PLR 2022 -->
 
 Au 31 décembre 2022, 95,3 % des réclamations avaient été traitées dans le délai de 30 jours pour un objectif initial fixé à 94,6 %. Ce résultat, en léger recul par rapport à 2021 (95,4 %), atteste de la mobilisation et de la réactivité des services locaux de la Direction générale des Finances publiques.
 
@@ -424,7 +413,6 @@ En matière de contribution à l’audiovisuel public, 179 000 décisions ont �
 Enfin, la composante portant sur le prélèvement à la source a représenté 16 000 affaires traitées en 2022 (contre 25 000 en 2021), dont 96,1 % dans les 30 jours.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 19 -->
 
 ## Présentation des crédits
 
@@ -497,7 +485,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p020-t396 pages=20-21 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -566,7 +553,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 21 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -614,10 +600,8 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 23 -->
 
 <!-- tableau id=p023-t178 pages=23-24 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -660,7 +644,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p024-t362 pages=24 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -685,7 +668,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 200 25 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -708,7 +690,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -783,7 +764,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 27 -->
 
 <!-- tableau id=p027-t546 pages=27 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -796,7 +776,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p028-t164 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -830,7 +809,6 @@ Enfin, la composante portant sur le prélèvement à la source a représenté 16
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 29 -->
 
 ### Justification par action
 
@@ -872,7 +850,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -913,7 +890,6 @@ La sous-action a été créée en 2013 afin d’accueillir les remboursements et
 L’exécution 2022 de cette sous-action, à 0,2 Md€, comme en 2021, se caractérise donc par une forte corrélation à celle de la sous-action 11-01 : les remboursements d’IS ont diminué de 19,5 % et ceux liés à la CSB de 17,7 %.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 31 -->
 
 #### SOUS-ACTION
 
@@ -955,7 +931,6 @@ L’exécution 2022 s’établit à un niveau in fine assez proche de la prévis
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p032-t152 pages=32 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1003,7 +978,6 @@ Dans ce contexte, l’exécution 2022 se décompose de la façon suivante :
 Pour mémoire, ces montants concernent la seule part restituée de ces crédits d’impôt et ne représentent donc pas le coût total de ces avantages fiscaux.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 33 -->
 
 #### SOUS-ACTION
 
@@ -1041,7 +1015,6 @@ L’article 6 de la première loi de finances rectificative pour 2022 du 16 aoû
 Dès lors, l’exécution 2022 de la sous-action est proche de 0, et les dispositifs de dégrèvements ne devraient plus trouver à s’appliquer.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -1070,7 +1043,6 @@ Ces remboursements des trop-versés de TICFE calculés (1,5 Md€), n’avaient
 In fine, le montant exécuté s’établit à 0,3 Md€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 35 -->
 
 #### SOUS-ACTION
 
@@ -1108,7 +1080,6 @@ En raison de l’élargissement du dispositif en 2022, la dépense de cette sous
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p036-t152 pages=36 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1146,7 +1117,6 @@ En raison de l’élargissement du dispositif en 2022, la dépense de cette sous
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 37 -->
 
 #### SOUS-ACTION
 
@@ -1181,7 +1151,6 @@ La prévision de la LFI pour 2022 (3,9 Md€) a été revue à la baisse dans l
 L’exécution 2022 de la sous-action est de 2,1 Md€ et est inférieure de -0,9 Md€ par rapport à la prévision de LFR1 du fait principalement du non décaissement du contentieux précompte indemnitaire.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 #### SOUS-ACTION
 
@@ -1238,7 +1207,6 @@ La prévision a été revue en forte hausse dans le cadre de la LFR2 (1,7 Md€
 L’exécution 2022 de la sous-action est de 1,8 Md€.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Justification au premier euro Programme n° 200 39 -->
 
 #### SOUS-ACTION
 
@@ -1279,7 +1247,6 @@ La prévision de la LFI pour 2022 (0,2 Md€) a été revue à la baisse dans l
 L’exécution de la sous-action est de 0,1 Md€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d'impôts d'État (crédits évaluatifs) Programme n° 200 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -1309,7 +1276,6 @@ L’exécution de la sous-action est de 0,1 Md€.
 # PROGRAMME 201 : Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs)
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1338,7 +1304,6 @@ Les dépenses des autres actions sont marquées par une grande stabilité : les
 ##### INDICATEUR 1.1 : Taux net de réclamations contentieuses relatives à la taxe d'habitation traitées dans le délai de 30 jours par les services locaux
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Objectifs et indicateurs de performance Programme n° 201 43 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1373,7 +1338,6 @@ Au 31 décembre 2022, l’indicateur affiche un taux de 97,3 %, dépassant ains
 La réforme de la TH sur les résidences principales qui exonère de plus en plus de contribuables (totalement pour 80  % des foyers fiscaux et à 65 % pour les autres) se traduit par une baisse du nombre de réclamations traitées par les services locaux par rapport à 2021 (-11 %). Plus encore qu’en 2021, la majorité des dégrèvements (72 % en nombre d’affaires et 62 % en montants dégrevés) est motivée par l’application de la réforme TH.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -1438,7 +1402,6 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 201 45 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1469,7 +1432,6 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p046-t164 pages=46 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -1515,7 +1477,6 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Présentation des crédits et des dépenses fiscales Programme n° 201 47 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1538,7 +1499,6 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1586,7 +1546,6 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 49 -->
 
 <!-- tableau id=p049-t164 pages=49 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1620,7 +1579,6 @@ La réforme de la TH sur les résidences principales qui exonère de plus en plu
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -1659,7 +1617,6 @@ Entre 2021 et 2022, l’action connaît une baisse d’exécution de 1,0 Md€,
 La baisse de 0,4 Md€ du PVA traduit la diminution du taux de plafonnement de la CET de 3 % à 2 % de la valeur ajoutée à compter du millésime 2021 tel que prévu par l’article 8 de la loi de finances pour 2021, diminution combinée à la diminution de moitié de la CVAE résultant du même article et à la baisse de la cotisation de CFE des établissements industriels consécutif à l’article 29 de la loi de finances pour 2021.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 51 -->
 
 La diminution des restitutions de CVAE, de 0,7 Md€, est un contrecoup de l’exécution 2021. L’augmentation des restitutions de CVAE en 2021 faisait suite à la suppression de la part régionale de CVAE (soit 50  % de la CVAE répartie aux collectivités) à compter de 2021, telle que prévue à l’article 8 de la loi de finances pour 2021. La moitié des encaissements de 2021 relatifs aux millésimes antérieurs à 2021 sont fléchés vers le budget général de l’État, impliquant donc que les restitutions du millésime 2020 soient affectées pour moitié en moindre recettes du compte d’avance aux collectivités territoriales (programme 833) et maintenues pour moitié en dépenses du programme 201. Au contraire, en 2022, les restitutions relatives aux millésimes antérieurs à 2021 affectées au budget général de l’État deviennent très marginales, la majorité ayant été comptabilisée en 2021. Les restitutions inscrites au P201 diminuent en conséquence.
 
@@ -1692,7 +1649,6 @@ La diminution des restitutions de CVAE, de 0,7 Md€, est un contrecoup de l’
 La dépense totale apparaît quasiment stable, à 1,9 Md€ en 2022 comme en 2021.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Programme n° 201 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p052-t161 pages=52 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Taxe d'habitation
@@ -1728,7 +1684,6 @@ La dépense de l’action diminue de 0,8 Md€ à 0,7 Md€ entre 2021 et 2022
 L’action concerne en 2022 les seules dépenses consécutives à des réclamations contentieuses et gracieuses, ces dépenses étant elles-même appelées à diminuer avec la suppression de la taxe d’habitation principale pour la totalité des ménages.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Remboursements et dégrèvements d'impôts locaux (crédits évaluatifs) Justification au premier euro Programme n° 201 53 -->
 
 <!-- tableau id=p053-t161 pages=53 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Admission en non valeur d'impôts locaux

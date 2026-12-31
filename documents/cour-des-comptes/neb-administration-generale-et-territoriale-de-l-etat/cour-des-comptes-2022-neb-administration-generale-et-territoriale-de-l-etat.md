@@ -76,7 +76,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - ANNEXES — p. 57
@@ -103,7 +102,6 @@ Les lois de finances initiale (LFI) et rectificative (LFR)2 de l’année 2022 o
 [^1]: 1 Le programme 354 est issu de la fusion en 2020, dans le contexte de la réforme de l’organisation territoriale de l’État (OTE), du programme 307 – Administration territoriale de la mission AGTE et du programme 333 – Moyens mutualisés des administrations déconcentrées de la mission Direction de l’action du gouvernement. 2 Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 et loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Les montants de reports de crédits de l’exercice 2021 sur celui de 2022 ont abondé les dotations de la LFI et des LFR de 211 M€ en AE et 154 M€ en CP, soit 65 M€ en AE et 87 M€ en CP de reports en plus qu’entre les exercices 2020 et 2021.
 
@@ -152,7 +150,6 @@ Programme  232 – Vie politique
 Programme  354 – Administration territoriale de l’État
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : mission Administration générale et territoriale de l’État - exécution 2022 (CP, en Md€)
 
@@ -211,7 +208,6 @@ L’action 02 Organisation des élections du programme 232 a concentré 84 % des
 [^3]: 3 Prévisions de recettes de fonds de concours et d’attributions de produits incluses.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le périmètre budgétaire des actions du programme 354 a été plus homogène. Trois d’entre elles se sont partagées 75 % des crédits dans des proportions à peu près équivalentes et trois autres le quart restant.
 
@@ -222,7 +218,6 @@ Les actions 01 Coordination de la sécurité des personnes et des biens, 03 Cont
 [^4]: 4 Les élections prises en compte dans la LFI 2022 étaient les élections présidentielles et législatives, ainsi que les élections territoriales à Saint-Pierre-et-Miquelon, Wallis-et-Futuna, Saint-Barthélemy et Saint-Martin. En 2021, la LFI prenait en compte les élections départementales et régionales et les élections territoriales en Corse, Martinique et Guyane. 5 Tel que précisé dans le 4e alinéa du paragraphe 1-A-3-3 du recueil annexé à l’arrêté du 30 juin 2017 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret n° 2012-1246 du 7 novembre 2012 modifié relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 Dans sa réponse à la Cour, la direction du budget se dit favorable à la budgétisation sur l’action 06 Dépenses immobilières de l’ATE des crédits de T2 afférents à la masse salariale et à la gestion des compétences des actions de gouvernance des principaux investissements prévus dans le cadre de l’exécution de la loi d’orientation et de programmation du ministère de l’intérieur (LOPMI). Ces actions seraient conduites par un comité financier interministériel chargé de l’examen contradictoire de la soutenabilité financière et de la programmation pluriannuelle des projets.
 
@@ -254,7 +249,6 @@ Les prévisions de transferts d’ETPT ont également fortement diminué en 2022
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les mesures de transfert et de périmètre intègrent notamment dans le PLF 2022 des modifications de maquette portant sur le transfert des crédits relatifs aux cultes (2,712 M€ en AE et 2,832 M€ en CP), du programme 232, désormais recentré sur le financement de la vie politique et des élections et renommé Vie politique, au programme 216 Conduite et pilotage des politiques de l’intérieur auquel le bureau des cultes de la direction des libertés publiques et des affaires juridiques avait vocation à être rattaché. Le recentrage du P232 sur l’organisation et le soutien de la vie politique s’est en outre accompagné en 2022 de transferts de crédits (12,8 M€ en AE et en CP) à destination du programme 151 Français à l’étranger et affaires consulaires de la mission Action extérieure de l’État dans le cadre des élections organisées pour les français établis à l’étranger.
 
@@ -296,7 +290,6 @@ Le programme 216 enregistre de nombreuses mesures de transfert accompagnant les 
 Les prévisions de transferts de crédits inscrites dans le PLF 2023 confirment dans l’ensemble l’évolution à la baisse amorcée en 2022.
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Il en va différemment des prévisions de transferts d’ETPT qui marquent en 2023 un mouvement de reprise justifié par la poursuite de la réorganisation des services de la mission. Il est toutefois constaté sur le P216 un renversement de tendance avec une accentuation des transferts prévus d’ETPT sortants (- 87), non compensée par les transferts entrants (+ 14), alors que les anticipations de transferts de l’année 2022 (+ 33 et - 3 ETPT) comparées à celles de l’année 2021 (+16 et - 20 ETPT) pouvaient laisser penser que la réorganisation impliquait une montée en charge des effectifs plutôt qu’une diminution.
 
@@ -340,7 +333,6 @@ Ce constat pose la question de la fiabilité des prévisions et de la robustesse
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 La sous-évaluation des prévisions dans les PLF pose également la question de la cohérence du périmètre des politiques publiques à l’aune des transferts internes et externes à la mission, lorsque ces derniers sont majoritaires, comme cela a été le cas en 2021 et en 2022.
 
@@ -369,7 +361,6 @@ Les évolutions organisationnelles se sont traduites par un effort de rationalis
 Toutefois, le programme 216 Conduite et pilotage des politiques de l’intérieur a vu le nombre de ses UO augmenter de 7 ,4 % en 2022, et, malgré une diminution de 8,5 % amorcée en 2023, leur nombre reste supérieur à celui de 2021.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 <!-- tableau id=p017-t138 pages=17 -->
 - **Titre** : Tableau n° 5 :  BOP et UO
@@ -399,7 +390,6 @@ La nomenclature par activité rend compte de l’ensemble des tâches opération
 [^6]: 6 Tel que précisé dans le recueil annexé à l’arrêté du 30 juin 2017 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret n° 2012-1246 du 7 novembre 2012 modifié relatif à la gestion budgétaire et comptable publique.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t138 pages=18 -->
 - **Titre** : Tableau n° 6 :  activités regroupant plus d’un titre et plus d’une action
@@ -424,7 +414,6 @@ La nomenclature par activité rend compte de l’ensemble des tâches opération
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 #### C - Les avis budgétaires de la CBCM
 
@@ -445,7 +434,6 @@ Les lois de finances initiale (LFI) et rectificatives (LFR)8 de l’année 2022 
 Régies par l’arrêté du 17 décembre 2019 portant expérimentation relatives à l’élaboration, au contenu, à la validation et au contrôle des documents de programmation et de répartition budgétaires par le protocole du 20 décembre 2019 relatif à la mise en œuvre de cet arrêté par le ministère de l’intérieur. 8 Loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 et loi n° 2022-1499 du 1er décembre 2022 de finances rectificative pour 2022.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 <!-- tableau id=p020-t138 pages=20 -->
 - **Titre** : Tableau n° 7 : exécution des crédits de la mission en 2022
@@ -483,7 +471,6 @@ Si la mission a faiblement réduit le montant des AE non consommées (297,25 M�
 [^9]: 9 Décret n° 2022-512 du 7 avril 2022 portant ouverture et annulation de crédits à titre d’avance.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 + 100,77 M€ à celui de l’année 2021, en raison d’un volume de CP ouverts, essentiellement abondés par décrets de transferts, de montants en nette augmentation par rapport à 2021 (de respectivement + 202,28 M€ et + 185,75 M€). Le volume des CP non consommés du programme 354 a progressé dans une moindre mesure (à 50,7 M€ soit + 12,12 M€ par rapport à 2021). Le volume de CP non consommés du programme 232 a évolué à la baisse (66,17 M€ soit 24,35 M€ de moins qu’en 2021) en raison du report en 2023 du solde des comptes de campagne des candidats aux élection de 2022.
 
@@ -500,7 +487,6 @@ En réponse à la Cour, la direction du budget fait savoir que le programme 232 
 S’agissant du programme 354, le montant de la réserve de précaution a été fixé à 23,40 M€ en AE et 21,34 M€ en CP sur le HT2. La réserve a porté sur les crédits du BOP central, dont 93 % sur les briques « fonctionnement courant » et « immobilier, dépenses de l’occupant ». Ont donc été exclues les dotations des BOP déconcentrés, ainsi que les crédits consacrés au programme national d’équipement (PNE) et au plan national informatique (PNI). Le montant de la réserve de précaution appliquée au T2 (0,5 % des crédits T2 de la LFI) s’est élevé à 9,39 M€, dont 6,60 M€ en HCAS et 2,80 M€ en CAS pensions. S’il n’a pas été prévu de solliciter la réserve en gestion, 9,39 M€ ont fait l’objet d’un dégel, 14,43 M€ ont été annulés, et un reliquat de 6,91 M€ est resté en fin de gestion. Le dégel aurait contribué au financement du renfort des services préfectoraux chargés des étrangers et des titres (CNI, passeports). La direction du budget indique que le dégel a été rendu nécessaire par l’impact de l’inflation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### C - L’utilisation de la fongibilité asymétrique par le programme 232 dans le cadre des opérations électorales de 2022
 
@@ -515,7 +501,6 @@ Cette fongibilité a permis en 2022 de couvrir des surcoûts de prestations supp
 Des mesures d’économie ont permis de minorer d’au moins 7,8 M€ le surcoût précité de 65,2 M€, soit un reste à charge après fongibilité asymétrique de 19,2 M€ en HT2. Ces mesures, compte non tenu de la baisse du nombre de candidats au premier tour des élections législatives (6 290 en 2022 contre 7 877 en 2017) dont l’impact n’a pas encore été évalué, ont consisté en une baisse de 6,8 M€ du montant du remboursement forfaitaire des candidats à l’élection présidentielle (12 au lieu de 15 prévus dont 4 ayant dépassé le seuil de 5 % des votes au premier tour) et une remise de 1 M€ par le titulaire du marché sur les frais d’acheminement des enveloppes de propagande.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Les étapes de prise en charge et d’envoi de la propagande électorale
 
@@ -536,7 +521,6 @@ En pratique, toutes les préfectures ont pu recourir à l’externalisation des 
 [^10]: 10 Rapport d’information de MM. LE RUDULIER, KERROUCHE, Mme GOULET, M. RICHARD, Mme CUCKIERMAN, MM. ROUX, BENARROCHE et WATTEBLED, du 21 juillet 2021 fait au nom de la commission des lois constitutionnelles, de législation, du suffrage universel, du Règlement et d’administration générale sur les dysfonctionnements constatés lors des élections départementales et régionales de juin 2021.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Au bilan, 51 préfectures ont internalisé la mise sous pli en 2022 (dont 7 le faisaient déjà en 2021 alors que 43 d’entre elles l’avaient externalisée), et 45 préfectures l’ont externalisée (dont 43 qui l’externalisaient déjà en 2021). En outre-mer, les 10 préfectures ont internalisé la mise sous pli, comme elles le faisaient déjà auparavant en l’absence de prestataire sur place.
 
@@ -555,7 +539,6 @@ Dans sa réponse à la commission des finances du Sénat14, le ministère de l�
 [^11]: 11 Mission Cohésion des territoires. 12 112 ETPT en 2021. 13 Le décret n° 2022-934 du 27 juin 2022 a transféré 3,7 M€ en AE et CP et 63 ETPT, et le décret n° 2022-1512 du 2 décembre 2022 a transféré 3,9 M€ en AE et CP et 67 ETPT du P147 au P354. 14 Question de Mme Isabelle Briquet.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 La Cour souligne cette année l’écart de plus de 16 % entre la prévision inscrite dans le DPGECP (6,6 M€) et la réalisation (7,7 M€), alors que le nombre d’ETPT de délégués du préfet et les montants des crédits de masse salariale étaient connus à l’avance. En 2022, une nouvelle fois, la budgétisation par transfert aurait pu être évitée en recourant soit au dispositif du rétablissement de crédits, soit à celui de la délégation de gestion de crédits de T2 conclue entre les responsables des unités opérationnelles concernées du P354, délégataires, et ceux du P147, délégants des crédits, pour une durée limitée éventuellement reconductible dans l’attente d’une redéfinition en LFI des périmètres budgétaires.
 
@@ -570,7 +553,6 @@ La Cour avait déjà, à l’occasion de l’analyse de l’exécution budgétai
 15Question de Mme Isabelle Briquet.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 afin de les mettre en adéquation avec les dispositions de la LOLF », que celle-ci devrait être adressée à la direction du budget.
 
@@ -591,7 +573,6 @@ En 2021, le programme 216 avait bénéficié de 35,7 M€ en AE et de 21,4 M€ 
 [^16]: 16 0,875 M€ en 2021, 0,853 M€ en 2020, 0,860 M€ en 2019, 0,754 M€ en 2018 et 0,692 M€ en 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 En 2022, selon les données transmises à la Cour en réponse au questionnaire, le programme 354 a pu bénéficier de transferts en provenance du programme 363 à hauteur de 21 M€ en AE et de 21,9 M€ en CP pour la réalisation de travaux immobiliers.
 
@@ -616,7 +597,6 @@ La hausse des dépenses de la mission s’explique par une augmentation de 13,3 
 [^17]: 17 Le bail, d’une durée ferme de 9 ans du 1er mai 2023 au 30 avril 2032, implique une franchise de loyer équivalente à 45 mois. Les premières échéances de loyer seront exigibles à compter de février 2027.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 2 : exécution 2018-2022 (Mds €)
 
@@ -678,7 +658,6 @@ LFI (AE) Exécution (AE)
 Source : Cour des comptes – données Chorus
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 ###### Graphique n° 4 : LFI et exécution 2018-2022 (CP, en Md€)
 
@@ -737,7 +716,6 @@ Source : Cour des comptes – données Chorus
 La structure de la mission, restée relativement stable depuis 2015 par titre de dépense, a connu des changements liés à l’évolution des périmètres des programmes. Cette évolution a entrainé, dès 2020, une diminution de la part des dépenses de personnel (de 70 % à 59 % en 2022) tandis que celle des crédits de fonctionnement a augmenté de plus de 13 points, de 21 % des dépenses en 2020 à 33,5 % en 2022.  En 2022, la répartition des crédits par titre est restée stable : les dépenses de personnel représentent 59 % des crédits de la mission, (60 % en 2021), celles de fonctionnement 33,5 % (31 % en 2021) et les crédits d’investissement et ceux d’intervention s’élèvent respectivement à 2,8 % et 4,4 % des crédits (2,3 % et 4,7 % en 2021).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Emplois et dépenses de personnel
 
@@ -784,7 +762,6 @@ Source : Cour des comptes d’après les données du ministère de l’intérieu
 Le plafond d’emplois de la mission augmente de 95 par rapport à 2021. Le plafond d’emplois est exécuté à plus de 100,2 % en 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 ###### Graphique n° 7 : plafond d’emplois et exécution de 2018 à 2022 pour les opérateurs (en ETPT)
 
@@ -832,7 +809,6 @@ Le plafond d’emplois des opérateurs et son exécution sont stables entre 2018
 Depuis 2010, le schéma d’emplois était exigeant pour l’ensemble de la mission et plus particulièrement, en 2020, pour le programme 354. Au total, entre 2017 et 2020, 1571 ETPT de l’administration territoriale à périmètre constant ont été supprimés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le schéma d’emplois de 2022, comme celui de 2021 est porté entièrement par le programme 216 qui l’a réalisé. Le programme 354 ayant recruté 11 ETPT au-delà de son schéma initial qui était nul, le schéma d’emplois de la mission n’est pas entièrement exécuté en 2022.
 
@@ -864,7 +840,6 @@ Par ailleurs, le programme 216 compte en 2021, 86 personnels (87 en 2021,98 en 2
 [^18]: 18 97 ETPT dans le cadre du plan de renforts en réponse à la crise ukrainienne et 85 ETPT dans le cadre du plan d’urgence du printemps 2022 visant à réduire les délais de délivrance des titres d’identité. 19 Manque à gagner estimé à 8,4 M€ par le ministère de l’intérieur selon l’annexe 3 AGTE du rapport fait au nom de la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale sur le PLF 2022.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 La gestion du titre 2 du programme 354 reste encore marquée par la réforme de l’organisation territoriale de l’État mais dans une moindre mesure que les années précédentes. Sa consommation 2022 s’établit à 1 918 M€. Avec 1 878,62 M€ de crédits disponibles en 2022, le taux d’exécution du T2 s’établit à 102 % en AE-CP.
 
@@ -881,7 +856,6 @@ La sous-consommation des crédits de titre 2 du programme 232 s’explique par l
 [^20]: 20 30 transferts en 2021 dont 28 entrants et 2 sortants. 21 Décret n°2022-935 du 27 juin 2022 et décret n° 2022-1517 du 5 décembre 2022.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : variations des dépenses de personnels de la mission - hors CAS Pensions 2021-2022
 
@@ -904,7 +878,6 @@ Source : RAP 2022
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 L’évolution des dépenses de fonctionnement doit s’apprécier à l’aune des modifications de périmètre intervenues au sein de la mission et du calendrier électoral d’une part, mais également, en exécution, à travers les ressources attendues en gestion qu’il s’agisse des reports pour le programme 232 –Vie politique ou des fonds de concours et attributions de produit pour le programme 354 – Administration territoriale de l’État essentiellement.
 
@@ -925,14 +898,12 @@ En 2022 qui a vu le déploiement d’un système d’information dédié de prog
 Pour le programme 354, La mise en place des SGC au 1er janvier 2021 devrait permettre des économies, par le biais de la mutualisation des fonctions support de l’administration de l’État au niveau départemental. Il est cependant encore trop tôt pour mesurer les économies des différentes réformes engagées depuis 2019 alors que l’administration territoriale de l’État ne s’est stabilisée qu’au printemps 2021 (création des DRETS et des DDETS).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En matière de gestion immobilière, les principales économies seront générées par l’aboutissement de la rénovation des cités administratives qui permettra à des services soutenus par ce programme et logés dans le parc locatif de rejoindre une seule et même implantation et donc de réduire la part des loyers. Cependant le montant de ces économies n’a pas été évalué à ce jour.
 
 Pour le programme 232, le contexte de crise du marché du routage et d’augmentation des prix du papier conduit le ministère à considérer qu’il est difficile de mettre en œuvre des économies structurelles. La dématérialisation de la propagande électorale pourrait constituer une alternative permettant de réaliser des économies. Depuis 2015, pour tous les scrutins généraux, le ministère propose aux candidats volontaires, parallèlement à la diffusion par voie postale, la mise en ligne de leurs professions de foi. La DB est favorable à une telle démarche, et indique que des travaux de cotation des dépenses conduisant à la production de déchets papier (élections et titres) sont conduits dans le cadre de la préparation du Budget vert 2024.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 #### D - Les dépenses d’investissement : une tendance à la sous-exécution des crédits de paiement
 
@@ -960,7 +931,6 @@ La Cour déplore cette sous-exécution des dépenses d’investissement récurre
 [^22]: 22 Le RPROG souligne toutefois qu’aucun retard de paiement n’est constaté et que les dépenses sont réglées selon l’échéancier
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### E - Des dépenses d’intervention stables
 
@@ -989,7 +959,6 @@ L’écart entre le tableau n° 9 (176,1 M€) et le graphique n° 7 (202 M€) 
 [^23]: 23 1, 7 M€ dans le cadre du plan « Marseille en grand », 2,6 M€ pour le renforcement du volet vidéoprotection des contrats de sécurité prévu dans la circulaire du Premier ministre du 16 avril 2021 et 0,6 M€ pour soutenir le financement octroyé à la ville de Saint-Denis en vue des JOP 2024.
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 ### IV - Perspectives associées à la trajectoire budgétaire
 
@@ -1012,7 +981,6 @@ Le montant des restes à payer (RAP) en fin d’année 2022 s’élevait pour l�
 La situation des RAP du programme 216 tient pour l’essentiel aux dépenses immobilières (776,2 M€, soit 77 M€ de RAP en plus qu’en 2021, avec en particulier l’effet de la prolongation du bail du site LUMIERE jusqu’au 31 décembre 2027 pour un montant de 121 M€). Un quart des RAP du programme représentent des dépenses numériques, suite en particulier à la création en 2020 de la direction du numérique commune à l’ensemble du ministère de l’intérieur, et pas seulement aux programmes de la mission. L’année 2022 a vu augmenter les dépenses de MCO, d’infrastructures réseaux ainsi que celles du projet RRF.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le programme 232 a vu le montant de ses RAP baisser en fin d’année 2022 (26 M€ contre 27 M€ fin 2021). Les RAP concernent essentiellement les dépenses liées à l’organisation des différents scrutins (16,1 M€) et au paiement des loyers de la CNCCFP (9,57 M€).
 
@@ -1029,7 +997,6 @@ La portée de l’exercice de mesure de l’impact environnemental reste donc, �
 [^24]: 24 Page 14 : « Les dépenses salariales sont considérées comme neutres », sauf lorsqu’elles ont pour objet de rémunérer des agents qui mènent des actions en faveur de l’environnement.
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 ###### ___________________________ RECOMMANDATIONS ___________________________
 
@@ -1062,7 +1029,6 @@ Quoi qu’il en soit, et même si le respect de la norme s’apprécie à l’é
 [^25]: 25 Outre les programmes de la mission AGTE, le ministère de l’intérieur et des outre-mer regroupe les programmes 152 Gendarmerie nationale, 161 Protection civile, 176 Police nationale (mission Sécurités), 104 Intégration et accès à la nationalité française, 303 Immigration et asile (mission Immigration, asile et intégration), 119 Concours financiers aux collectivités territoriales, 122 Concours spécifiques et administration (mission Relations avec les collectivités territoriales), 123 Conditions de vie outre-mer, et 138 Emploi outre-mer (mission Outre-mer).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### II - La nécessité de consolider les besoins et les financements en matière numérique dans le contexte de la mise en œuvre de la LOPMI
 
@@ -1103,7 +1069,6 @@ La Cour observe que la préfecture de police (PP) de Paris a engagé une démarc
 [^26]: 26 Missions relatives à la coordination zonale de la politique d’immigration, la prévention de la radicalisation et de la délinquance, la prévention des crises, le guichet unique pour demandeurs d’asile (GUDA). 27 « La préfecture de police de Paris, réformer pour mieux assurer la sécurité dans l’agglomération parisienne », rapport public thématique, Cour des comptes, décembre 2019, p. 88.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### ______________________ CONCLUSION INTERMÉDIAIRE ______________________
 
@@ -1145,7 +1110,6 @@ Le financement de ces deux opérateurs est très différent. Le CNAPS bénéfici
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### A - Le CNAPS
 
@@ -1198,7 +1162,6 @@ Identité en mai 2022 ;
 - la refonte du système d’immatriculation des véhicules (SIV) dont la notification de l’accord-cadre a été reportée au mois de mars 2023. Les dépenses 2022 (2,49 M€ en AE et
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 1,13 M€ en CP consommés) concernent encore la préparation de la refonte. Il conviendra de rester vigilant sur les conséquences de ce nouveau report29.
 
@@ -1254,14 +1217,12 @@ Les maquettes de performance des programmes de la mission n’ont pas été modi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 <!-- p. 51 -->
 
 [^30]: 30 Prévision PAP 2022 31 Résultats provisoires pour le premier semestre ou les trois premiers trimestres.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Source : RAP 2022
 
@@ -1304,7 +1265,6 @@ Pour les titres de séjour, le délai moyen de traitement des premières demande
 [^34]: 34 Ce délai ne concerne que les demandes qui sont traitées en CERT et qui représentent 5 à 8 % des demandes totales de certificats d’immatriculation, les autres étant traitées automatiquement ou directement par les professionnels de l’automobile.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### B - Programme 216 – Conduite et pilotage des politiques de l’intérieur
 
@@ -1357,7 +1317,6 @@ Il conviendrait que les indicateurs de performance du programme 216 soient chois
 La direction du budget se dit favorable à une réflexion sur la mise en place d’indicateurs de performance plus pertinents, comme en matière de ressources humaines (vacance de postes et durée moyenne), de mesure du résultat des actions de prévention de la radicalisation et de la délinquance, et de comparaison des coûts moyens par agent des SGAMI, des directions et délégations d’administration centrale.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### C - Programme 232 – Vie politique
 
@@ -1387,7 +1346,6 @@ ANNEXES
 ## Annexes
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 1. liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB AGTE
 
@@ -1425,7 +1383,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 <!-- p. 61 -->
 
@@ -1451,7 +1408,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### Annexe n° 4. évolution des flux croisés entre l’ANTS et la mission AGTE
 

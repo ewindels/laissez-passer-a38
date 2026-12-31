@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -92,7 +91,6 @@ Les emplois sont exprimés en équivalents temps plein travaillé (ETPT). On dis
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Administration générale et territoriale de l’État Mission 7 -->
 
 #### MISSION
 
@@ -103,7 +101,6 @@ Présentation de la programmation pluriannuelle 8
 Récapitulation des crédits 11
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Administration générale et territoriale de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -114,7 +111,6 @@ Récapitulation des crédits 11
 A travers cette mission, le ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration met en œuvre deux de ses responsabilités fondamentales : assurer la présence et la continuité de l’État sur l’ensemble du territoire de la République, et mettre en œuvre au plan local les politiques publiques nationales. Chacun des trois programmes y concourt. Le programme « Administration territoriale » rassemble les moyens des préfectures, hauts-commissariats et sous-préfectures, pour la métropole et l’outre-mer, qui sont notamment nécessaires à la coordination de la sécurité des personnes, la garantie de l’identité, la délivrance des titres d’identité, le contrôle de légalité, le conseil aux collectivités territoriales et la coordination des services de l’État sur le territoire. Le programme « Vie politique, cultuelle et associative » assure l’exercice de la démocratie par le biais des crédits dédiés à l’organisation des élections, à l’aide publique aux groupements et partis politiques et au fonctionnement de la commission nationale des comptes de campagne et des financements politiques. Ce programme participe également à la garantie de la liberté d’association et de l’exercice des cultes en Alsace et en Moselle. Enfin, le programme « Conduite et pilotage des politiques de l’intérieur », qui regroupe les moyens de l’administration centrale du ministère (hors programmes opérationnels), prend en charge les fonctions de pilotage, d’expertise et de soutien qui sont exercées par le secrétariat général, l’inspection générale de l’administration, la délégation générale à l’outre-mer, la direction générale des collectivités locales et la direction des libertés publiques et des affaires juridiques, ainsi que les cabinets ministériels. En 2012, la mission « Administration générale et territoriale de l’État » animera plusieurs chantiers d’envergure. Tout d’abord, l’organisation des deux principaux scrutins du quinquennat que représentent les élections présidentielles et législatives. Le ministère s’assurera du bon déroulement de ces scrutins, moment important de la vie démocratique française. Ensuite, la politique de modernisation de la délivrance des titres se poursuivra. Après la mise en place du passeport biométrique et du nouveau système d’immatriculation des véhicules (SIV), 2012 sera l’année du déploiement progressif de la nouvelle application informatique, AGDREF 2, qui, en répondant aux exigences européennes, vise à assurer une meilleure sécurisation, par la biométrie, de la délivrance des titres de séjour aux étrangers (TSE). 2012 pourra être également l’année de la mise en place de la carte nationale d’identité électronique, dont le Parlement débat actuellement. Enfin, l’administration centrale du ministère connaîtra, en 2012, un moment important avec le déménagement des services actuellement situés rue Nélaton. Des travaux de mises aux normes importants et coûteux devant être réalisés sur ce site, le ministère a profité de cette opportunité pour prévoir de reloger ses agents dans un immeuble récent, respectant les critères fixés par le ministère chargé du domaine, et permettant en outre de poursuivre la rationalisation des implantations de différents services d’administration centrale. Par ailleurs, le ministère poursuit sa stratégie de modernisation et de rationalisation des fonctions support, notamment dans le domaine des achats et des systèmes d’information et de communication.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Administration générale et territoriale de l’État 9 -->
 
 #### ÉVOLUTION DES CRÉDITS POUR 2012
 
@@ -158,7 +154,6 @@ En 2012, le ministère poursuivra les efforts menés dans le cadre de la révisi
 - poursuivre les efforts d’optimisation des fonctions support, avec la rationalisation des infrastructures des systèmes d’information et de communication, l’unification de la politique immobilière du ministère en intégrant désormais le volet « sécurité civile » et la professionnalisation de la fonction achat.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Administration générale et territoriale de l’État Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2012 -->
 
 #### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -187,7 +182,6 @@ Concernant la mission « Administration générale et territoriale de l’État 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 Administration générale et territoriale de l’État RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -218,7 +212,6 @@ Concernant la mission « Administration générale et territoriale de l’État 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Administration générale et territoriale de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -255,7 +248,6 @@ Concernant la mission « Administration générale et territoriale de l’État 
 # PROGRAMME 307
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Administration territoriale Programme n° 307 15 -->
 
 #### PROGRAMME 307
 
@@ -276,7 +268,6 @@ Concernant la mission « Administration générale et territoriale de l’État 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Administration territoriale Programme n° 307 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -309,7 +300,6 @@ Les trois dernières années ont constitué pour les préfectures un tournant s�
 - poursuite de la modernisation du contrôle de légalité et développement de l’application ACTES ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 307 Administration territoriale 17 -->
 
 - nouvelles étapes de la modernisation de la délivrance de titres, permettant également de renforcer la lutte contre la fraude : carte nationale d’identité électronique, réforme des droits à conduire (FAETON), mise en place de la biométrie dans les titres de séjour (AGDREF2) ;
 
@@ -358,7 +348,6 @@ Les trois dernières années ont constitué pour les préfectures un tournant s�
 #### INDICATEUR 5.1 Taux de préfectures certifiées ou labellisées
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -391,7 +380,6 @@ Les trois dernières années ont constitué pour les préfectures un tournant s�
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 307 Administration territoriale 19 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -422,7 +410,6 @@ Les trois dernières années ont constitué pour les préfectures un tournant s�
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Administration territoriale Programme n° 307 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -445,7 +432,6 @@ Les trois dernières années ont constitué pour les préfectures un tournant s�
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 307 Administration territoriale 21 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -475,7 +461,6 @@ Action n° 04 (28,03 %)
 Action n° 05 (6,56 %)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Administration territoriale Programme n° 307 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -512,7 +497,6 @@ ACTION n° 04 : Pilotage territorial des politiques gouvernementales
 ACTION n° 05 : Animation du réseau, soutien au service des préfectures et gestion des Hauts-Commissariats et représentations de l’Etat à l’Outre-mer
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 307 Administration territoriale 23 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -549,7 +533,6 @@ Les fonctions relevant de la garantie apportée à l’identité des personnes p
 - les certificats d’immatriculation des véhicules sont désormais traités par les professionnels de l’automobile habilités ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Administration territoriale Programme n° 307 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 - les droits de conduire : l’activité relative aux droits de conduire comprend, en amont de la délivrance du permis de conduire, les opérations d’inscription des candidats et de répartition des places aux examens. En aval, elle recouvre la délivrance du titre puis la gestion des droits tout au long de la vie du conducteur : décisions de suspension de permis, procédure de retrait des points, commissions médicales… L’intervention des préfectures dans la délivrance des titres est en pleine transformation avec la mise en place successive du passeport biométrique et du nouveau système d’immatriculation des véhicules puis prochainement du titre de séjour biométrique et de la carte nationale d’identité électronique. Ces transformations sont complétées par le développement de téléservices et de démarches de rationalisation des procédures. ACTION n° 03 Contrôle de légalité et conseil aux collectivités territoriales
 
@@ -568,7 +551,6 @@ Cette action recouvre les missions des préfectures en matière de contrôle de 
 Le pilotage territorial des politiques gouvernementales recouvre à la fois la coordination des services de l’État et la conduite de politiques publiques spécifiques (politique de la ville, rénovation urbaine, logement, lutte contre les exclusions, relance économique, développement durable, aménagement et compétitivité du territoire…). A ce titre, l’année 2011 a été marquée par l’achèvement de la phase de construction de la réforme de l’administration territoriale de l’État par son extension à 6 collectivités d’outre-mer le 1er janvier dernier et la mise en œuvre de la circulaire du Premier ministre du 13 décembre 2010 portant application du décret modifiant le décret du 29 avril 2004 relatif aux pouvoirs des préfets et à l’organisation des services de l’État dans les régions et les départements. En 2012, le préfet aura tout particulièrement en charge la consolidation du nouvel État territorial ainsi mis en place.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 307 Administration territoriale 25 -->
 
 Cette mission se traduit notamment par :
 
@@ -583,7 +565,6 @@ Cette mission se traduit notamment par :
 L’action 05 recouvre le programme national d’équipement (PNE), qui porte sur les investissements immobiliers des préfectures et des sous-préfectures, ainsi que le plan national informatique (PNI), qui porte sur l’évolution d’applications nationales, sur la maintenance des réseaux et sur certains équipements structurants. En outre, cette action rassemble les dépenses de personnel liées à la représentation de l’État dans les collectivités d’outre-mer (hauts commissariats et administrations supérieures), intégrées au programme depuis le 1er janvier 2008.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -606,7 +587,6 @@ Cet indicateur mesure le niveau de préparation aux crises des préfectures appr
 - l’un assurant un suivi spécifique aux sites donnant lieu à un PPI, qui est conservé pour des impératifs liés au droit communautaire. Cet indicateur mesure le respect par le préfet de l’obligation réglementaire (décret n°2005-31158 du 13 septembre 2005) d’organiser au moins une fois tous les trois ou cinq ans, en fonction du type d’installation, un exercice de sécurité civile. Le préfet est chargé d’établir le programme des exercices de sécurité civile ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 27 -->
 
 - l’autre mesurant le taux d’activation des centres opérationnels départementaux des préfectures. Cet indicateur mesure le taux de préfectures ayant activé leur centre opérationnel départemental au moins 12 jours dans l’année, soit un jour par mois en moyenne. La loi de modernisation de la sécurité civile du 13 août 2004, complétée par le décret 2005-1157 du 13 septembre 2005 relatif au plan ORSEC, a institué une structure opérationnelle fixe dans la chaîne de commandement départementale appelée centre opérationnel départemental (COD), complétée le cas échéant par un ou plusieurs postes de commandement opérationnel de préparation aux crises de toutes natures. Ainsi, il est possible de mesurer la préparation aux crises au regard de l’effectivité des plans particuliers d’intervention qui sont établis, en vue de la protection des populations, des biens et de l’environnement, pour faire face aux risques particuliers liés à l’existence ou au fonctionnement d’ouvrages et d’installations dont l’emprise est localisée et fixe. De même, l’entraînement effectif des équipes est mesuré et garanti pour tous types de crises, ainsi que la visibilité des acteurs de l’État au sein de la communauté des acteurs de gestion de crises, notamment les collectivités locales et les grands opérateurs de services publics.
 
@@ -651,7 +631,6 @@ Sont comptabilisés au numérateur les établissements recevant du public (ERP) 
 Seules les visites périodiques de la commission de sécurité définies à l’article GE 4 de l’arrêté du 25 juin 1980 modifié relatif au règlement de sécurité contre les risques d’incendie et de panique dans les ERP sont prises en compte. Cet indicateur est renseigné annuellement.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 * Les chiffres communiqués ne prennent pas en compte les collectivités d’outre mer intégrées au programme en 2008, ainsi que Paris compte tenu de l’organisation des services spécifiques en ce domaine.
 
@@ -679,7 +658,6 @@ Source des données : Préfectures /SDAT Mode de calcul : 1er sous-indicateur Ce
 La garantie de l’identité est au cœur des compétences des préfectures dont elle constitue une mission prédominante. Les services de délivrance de titres ont un triple objectif : garantir la fiabilité des titres délivrés, traiter les dossiers dans les meilleurs délais et assurer un service de qualité aux usagers. Les processus de modernisation et d’optimisation des conditions de délivrance des titres engagés depuis quelques années ont significativement fait évoluer cette mission. Le renforcement de la sécurité s’est notamment traduit par l’intégration de technologies plus sophistiquées. Tel est notamment le cas du passeport, avec la généralisation du passeport biométrique. Il passe également par une plus grande sensibilisation et formation des agents des préfectures à la détection des tentatives de fraude, que mesure l’indicateur relatif à la fiabilité des titres délivrés par les préfectures.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 29 -->
 
 L’amélioration des délais de délivrance des titres a constitué un chantier prioritaire du ministère en 2010, impliquant les directions d’administration centrale, l’Agence nationale des titres sécurisés (ANTS) et les préfectures. Le ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration s’est engagé dans une démarche d’amélioration des processus selon une méthode adaptée de la méthode « LEAN » afin de réduire les délais de délivrance des CNI, passeports, titres de séjour et permis de conduire sans dégrader la qualité du process. A titre d’illustration des résultats, cette démarche a permis de réduire les délais de délivrance des passeports biométriques de 20% à 50% selon les sites. L’objectif est désormais de stabiliser dans la durée les délais atteints, d’accentuer l’effort en matière de lutte contre la fraude, et de réduire l’hétérogénéité des résultats atteints par les préfectures dans ces deux domaines. Deux indicateurs ont été retenus pour mesurer l’atteinte des objectifs :
 
@@ -719,7 +697,6 @@ Précisions méthodologiques
 Sources des données : ANTS Cet indicateur permet de mesurer l’efficacité de l’ANTS et des services des préfectures, et la qualité du service rendu à l’usager sur les titres impactés par la mise en place de nouvelles procédures. Le premier sous-indicateur est consacré aux opérations d’immatriculation et couvre le périmètre lié à l’activité de l’ANTS depuis la validation de la demande de production du titre enregistrée dans le système d’immatriculation des véhicules (SIV) jusqu’à la date de distribution du titre à l’usager. Le deuxième sous-indicateur a un périmètre plus large et couvre le délai de mise à disposition du titre passeport, depuis la réception de la demande par les services de la préfecture jusqu'à la production et l'acheminement du titre.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Explication des valeurs cibles : les valeurs cibles 2012 et 2013 concernant le délai de mise à disposition des passeports biométriques ont été maintenues au même niveau qu’en 2011 car elles correspondent à un niveau de qualité jugé satisfaisant par les usagers dans le cadre des dernières enquêtes de satisfaction. Le ministère ne souhaite pas entrainer une diminution de ces délais qui serait préjudiciable à la lutte contre la fraude et à la qualité du service rendu à l’usager. Les valeurs cibles 2011, 2012 et 2013 pour le délai de production des cartes grises par l’ANTS ont été réduites à 3 jours au lieu de 5 avec maintien de la qualité de services réalisée en 2010. OBJECTIF n° 3 : Moderniser et rationaliser le contrôle de légalité
 
@@ -750,7 +727,6 @@ Des instructions complémentaires portant d’une part sur les dispositions appl
 La démarche d’amélioration des processus est également progressivement déployée dans les domaines du contrôle de légalité et du contrôle budgétaire. Indicateur n° 2 : le taux d’actes retirés ou réformés après une intervention de la préfecture Indicateur n° 3 : le taux d’actes télétransmis par l’application ACTES
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 31 -->
 
 #### INDICATEUR 3.1 : Taux de contrôle des actes prioritaires reçus en préfecture
 
@@ -797,7 +773,6 @@ Précisions méthodologiques
 Cet indicateur mesure la part des actes des collectivités territoriales reçus par les préfectures et sous-préfectures télétransmis via l’application ACTES. Cette application est progressivement déployée sur l’ensemble du territoire. C’est pourquoi, pour éclairer les données renseignées dans cet indicateur, sera communiqué en commentaires, dans le rapport annuel de performances, le nombre de collectivités raccordées à l’application. Fin 2010, 10 584 collectivités territoriales et établissements publics locaux (EPL) étaient raccordés à ACTES (source DGCL). La base de données étant en cours de requalification, le service ne dispose pas à ce stade de chiffres actualisés.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Administration territoriale Programme n° 307 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Explication des valeurs cibles : La progression de cet indicateur, qui ne peut être linéaire, dépend notamment de l’engagement des préfectures (paramètre dépendant de l’ergonomie des outils mis à leur disposition) et de la volonté des collectivités d’y adhérer. La valeur nationale de cet indicateur de télétransmission, renseigné annuellement pour cause de fluctuations saisonnières, correspond à la moyenne des ratios des départements. OBJECTIF n° 4 : Améliorer la coordination des actions interministérielles
 
@@ -818,7 +793,6 @@ Précisions méthodologiques
 Source de données : Préfectures / SDAT Le délai d’instruction pris en compte est celui compris entre la date de déclaration de recevabilité du dossier par l’inspecteur des installations classées et la date d’arrêté de l’autorisation ou de refus. Il est comptabilisé en jours, et renseigné annuellement. Le résultat national de cet indicateur est la moyenne des résultats départementaux. Explications de la valeur cible : malgré une augmentation des délais constatée ces dernières années, le responsable de programme s’attache à encourager une diminution de ces délais et à favoriser une meilleure coordination des services instructeurs. De plus, quelques dossiers complexes viennent allonger le délai moyen de traitement dans certains départements. La valeur cible 2013 est fixée au regard des résultats constatés en 2010 et prévus en 2011. L’objectif antérieurement fixé pour 2013 s’est avéré trop ambitieux par rapport aux possibilités des différents services compétents et compte tenu des délais procéduraux.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 307 Administration territoriale 33 -->
 
 #### OBJECTIF n° 5 : Développer les actions de modernisation et de qualité
 
@@ -849,7 +823,6 @@ Explication des valeurs cibles : Pour mémoire, le principe du volontariat a ét
 Cet indicateur mesure le pourcentage de préfectures labellisées ou certifiées par rapport au nombre total de préfectures. Il ne porte plus sur l’intégralité des sites (préfectures, sous-préfectures) mais est prioritairement centré sur les préfectures et hauts-commissariats. Dans le rapport annuel de performances, cet indicateur sera complété par le nombre de préfectures et sous-préfectures engagées dans une démarche de certification et par le nombre de sous-préfectures certifiées ou labellisées.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -890,7 +863,6 @@ Le programme « Administration territoriale » compte 27 809 ETPT, dont 590 haut
 - + 23 ETPT en provenance du programme 124 « Conduite et soutien des politiques sanitaires et sociales » au titre du transfert de certaines missions des ex-DDASS (gestion de l’hébergement des demandeurs d’asile, intégration des étrangers…) aux services de l’immigration et de l’intégration (SII) mis en place dans les préfectures ;
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 35 -->
 
 - + 2 ETPT en provenance du programme 216 « conduite et pilotage des politiques de l’intérieur » au titre de l’affectation de deux agents aux services d’information et de communication de la préfecture de Mayotte. Par ailleurs, le programme bénéficie d’un redéploiement de 244 ETPT au sein du plafond d’emplois ministériel pour doter en emplois le conseil national des activités privées de sécurité (214 ETPT) et renforcer les effectifs de l’agence de l’outre-mer pour la mobilité (30 ETPT).
 
@@ -954,7 +926,6 @@ Cat. B 26,6%
 Cat. C 80,5%
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les personnels de catégorie C représentent plus de la moitié des effectifs administratifs des préfectures, les effectifs de catégorie B environ le quart et les effectifs de catégorie A un peu plus d’un agent sur 6. Cette répartition est plus marquée encore pour les personnels techniques avec une sur représentation des effectifs de catégorie C (quatre agent sur cinq) liée en partie à la comptabilisation des agents berkaniens et à un poids moins important des agents de catégories A et B (respectivement 3% et 16,5%, en légère augmentation). Les pyramides des âges des personnels administratifs et techniques se présentent comme suit :
 
@@ -1046,7 +1017,6 @@ L’intégralité du plafond d’emplois du programme est rattachée aux service
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 37 -->
 
 La ventilation par action des ETPT inscrits au programme « Administration territoriale » s’appuie sur la ventilation actualisée des ETPT dans l’outil ANAPREF de comptabilité analytique des préfectures. Un recalage entre actions a été opéré par rapport au PAP 2011, sur la base des effectifs réels constatés en moyenne en 2010 et de la prévision d’exécution 2011, et tirant les conséquences des réformes engagées dans le cadre de la RGPP (réforme de l’administration territoriale de l’Etat, modernisation des titres, centralisation du contrôle de légalité, déconcentration des procédures de naturalisation…). Les réductions d’emplois, principalement au titre des mesures RGPP, et les transferts, entrants ou sortants, ont été imputés sur ces nouvelles bases. Enfin, l'action n°5 ne comprend que les personnels des hauts-commissariats et des représentations de l’État outre-mer (COM). Les dépenses de titre 2 relatives aux collectivités d’outre-mer sont gérées dans leur totalité sur l’action n°5. Cette solution, retenue dans les PAP précédents, a été maintenue. En effet, les règles particulières régissant la gestion, les statuts et les charges salariales des personnels de l’outre-mer nécessitent une expertise complémentaire en vue d’une intégration dans les systèmes d’information.
 
@@ -1088,7 +1058,6 @@ La ligne « Autres » comprend notamment : le rachat des jours CET (1 M€), la 
 (1) y compris charges sociales hors CAS Pensions.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 COÛTS MOYENS
 
@@ -1128,7 +1097,6 @@ Le PLF 2012 a été construit avec l'hypothèse d'une valeur du point fonction p
 Une enveloppe globale de 9,99 M€ (chargée, hors CAS pensions) est prévue pour le programme « Administration territoriale » au titre des mesures catégorielles. Elle s’accompagne d’une réorganisation de la gestion des ressources humaines (dans le cadre d’un périmètre à l’échelle du ministère élargi).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 39 -->
 
 Cette démarche se traduit par la mise en œuvre d’orientations indiciaires, statutaires et indemnitaires destinées à financer les mesures suivantes : 1) les mesures statutaires (2,22 M€) : elles comprennent :
 
@@ -1164,7 +1132,6 @@ CAS PENSIONS
 Le montant de la contribution employeur au compte d'affectation spéciale des pensions est de 432 M€ dont 431,5 M€ au titre des personnels civils (taux de 68,92 %, y compris ATI) et 0,5 M€ au titre des personnels militaires. Le montant de la contribution versée au titre de la subvention d’équilibre du fonds spécial des pensions des ouvriers des établissements industriels de l’Etat (FSPOEIE), soit 11,83 M€, est entièrement porté sur le programme 216 « Conduite et pilotage des politiques de l’Intérieur ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p040-t150 pages=40 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -1198,7 +1165,6 @@ Celles-ci concernent :
 - les systèmes d’information et de communication pour un montant total de 16,09 M€ en AE et 15,8 M€ en CP, comprenant, d’une part, les crédits du programme national d’informatique (PNI) pour un montant de 7,09 M€ en AE et 6,79 M€ en CP et le fonctionnement du centre national de production des titres (CNPT) pour un montant de 7 M€ et d’autre part, la mesure RGPP relative à la mise en place de systèmes de vidéo-protection des bâtiments pour compenser la suppression des gardes statiques pour un montant de 2 M€ (dépenses affectées sur l’action 5) ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 41 -->
 
 - les titres pour un montant de 5,15 M€ en AE et en CP (dépenses affectées sur l’action 2) ;
 
@@ -1215,7 +1181,6 @@ Elles concernent essentiellement :
 CP. Compte tenu du caractère transversal de ces dépenses de fonctionnement et de travaux d’aménagement et d’entretien immobilier, celles-ci sont ventilées sur les actions 1 à 4 du programme en fonction des clefs de l’outil de comptabilité analytique ANAPREF, calculées sur la base des données d’exécution du RAP 2010. Il est à rappeler qu’en 2011, les crédits correspondant aux dépenses relevant de charges immobilières du locataire (locations et charges connexes, entretien immobilier, et fluides) des préfectures ont été transférées au programme 333 « Moyens mutualisés des administrations déconcentrées » pour un montant de 68,66 M€. Le programme 333 inclut ces dépenses immobilières, hors dépenses de nettoyage, de gardiennage et d’agencements, et hors outre-mer. Ce transfert en base a été complété en gestion 2011 et en base 2012 à hauteur de 5,45 M€ en AE et en CP, soit un changement total de périmètre de 74,11 M€ en AE et en CP, par rapport à la LFI 2010.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p042-t173 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1251,7 +1216,6 @@ CP. Compte tenu du caractère transversal de ces dépenses de fonctionnement et 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. L'estimation des CP nécessaires après 2012 pour couvrir les AE non couvertes au 31 décembre 2012 s'explique par des opérations d'investissement, principalement informatiques et immobilières concernant (construction de la nouvelle préfecture de la Région Bretagne à Rennes pour des AE non couvertes au 31 décembre 2012 à hauteur de 24 M€ et autres opérations de moindre envergure, tel le regroupement des services du haut-commissariat de Polynésie française à Bars, avec des AE non couvertes de 1,6 M€).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 43 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -1295,7 +1259,6 @@ Les dépenses de fonctionnement s’élèvent à 23,23 M€ en AE et 19,91 M€ 
 4,37 M€ en CP (périmètre de dépenses non transférées sur le programme 333) ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - les dépenses relatives aux locations immobilières, à l’entretien immobilier, aux charges connexes aux loyers et aux assurances meubles et immeubles (périmètre des dépenses transférées vers le programme 333, hors outre-mer), soit 3,51 M€ en AE et 0,33 M€ en CP. Les crédits de l’action 1 sont minorés de 0,81 M€ en AE et en CP par le transfert complémentaire vers le programme 333, dont le montant total s’élève à 5,45 M€ en AE et en CP.
 
@@ -1331,7 +1294,6 @@ Les crédits hors titre 2 de l'action 1 relative à la coordination de la sécur
 L’action 2 « Garantie de l’identité et de la nationalité, délivrance des titres » recouvre les activités de délivrance des cartes d’identité, des passeports, des certificats d’immatriculation et de la police des étrangers exercées par les préfectures et les sous-préfectures. Un recalage entre actions a été opéré par rapport au PAP 2011, sur la base des effectifs réels constatés en moyenne en 2010 et de la prévision d’exécution 2011, et tirant les conséquences des réformes engagées dans le cadre de la RGPP (réforme de l’administration territoriale de l’État, modernisation des titres, centralisation du contrôle de légalité, déconcentration des procédures de naturalisation…). Les réductions d’emplois, principalement au titre des mesures RGPP, et les transferts, entrants ou sortants, ont été imputés sur ces nouvelles bases.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 45 -->
 
 Cela conduit à rattacher 12 132 ETPT à l’action 2. Ont en particulier été pris en compte le renfort de 110 ETPT au titre d’AGEDREF 2 et les transferts suivants :
 
@@ -1372,7 +1334,6 @@ Les crédits de fonctionnement, d’un montant de 68,67 M€ en AE et 59,61 M€
 - les dépenses relatives aux locations immobilières, à l’entretien immobilier, aux charges connexes aux loyers et aux assurances meubles et immeubles (périmètre des dépenses transférées vers le programme 333, hors outre-mer) soit 9,57 M€ en AE et 0,93 M€ en CP. En outre, est pris en compte sur l’action 2 le transfert entrant de 63 664 € en AE et en CP au titre des frais de fonctionnement liés à la mise en place des services de l’immigration et de l’intégration (SII). Enfin, les crédits de l’action 2 sont minorés de 2,21 M€ en AE et en CP par le transfert complémentaire vers le programme 333 « Moyens mutualisés des administrations déconcentrées ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p046-t154 pages=46 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -1404,7 +1365,6 @@ Les crédits hors titre 2 de l’action 2 relative à la garantie de l’identit
 L’action 3 « Contrôle de légalité et conseil aux collectivités territoriales » retrace les activités de contrôle et de conseil exercées par les préfectures et les sous-préfectures. Un recalage entre actions a été opéré par rapport au PAP 2011, sur la base des effectifs réels constatés en moyenne en 2010 et de la prévision d’exécution 2011, et tirant les conséquences des réformes engagées dans le cadre de la RGPP (réforme de l’administration territoriale de l’Etat, modernisation des titres, centralisation du contrôle de légalité, déconcentration des procédures de naturalisation…). Les réductions d’emplois, principalement au titre des mesures RGPP, et les transferts, entrants ou sortants, ont été imputés sur ces nouvelles bases. Cela conduit à rattacher 2 993 ETPT à l’action 3.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 47 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1447,7 +1407,6 @@ assurances meubles et immeubles (périmètre des dépenses transférées vers le
 Les crédits d’investissement de l’action 3 (1,18 M€ en AE et en CP) couvrent principalement des dépenses d’équipement des préfectures et sous-préfectures. Ces crédits sont programmés afin de tenir compte de l’exécution 2010 de ces dépenses imputées en titre 5 (effets de seuil liés à la nature des marchés passés).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### REPARTITION DES CREDITS DE FONCTIONNEMENT ET D’INVESTISSEMENT PAR SERVICE
 
@@ -1479,7 +1438,6 @@ L’action 4 « Pilotage territorial des politiques gouvernementales » concerne
 Les dépenses de titre 3 de 54,32 M€ en AE et 46,73 M€ en CP concernent le fonctionnement courant, les frais liés aux locaux, ainsi que les crédits relatifs aux actions de mutualisation.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 49 -->
 
 Les dépenses de fonctionnement reventilées sur l’action 4 s’élèvent à 35,32 M€ en AE et 35,36 M€ en CP et se répartissent principalement sur les postes suivants :
 
@@ -1522,7 +1480,6 @@ Les dépenses de fonctionnement reventilées sur l’action 4 s’élèvent à 3
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Les crédits d’investissement (3,92 M€ en AE et en CP) programmés sur l’action 4, couvrent principalement des dépenses d’équipement des préfectures et sous-préfectures. Ces crédits sont programmés afin de tenir compte de l’exécution 2010 de ces dépenses imputées en titre 5 (effet de seuil liés à la nature des marchés passés).
 
@@ -1542,7 +1499,6 @@ Les crédits hors titre 2 de l’action 4 relative au pilotage territorial des p
 L’action 5 « Animation du réseau, soutien au service des préfectures et gestion des hauts-commissariats et représentations de l’État à l’outre-mer » correspond aux effectifs des collectivités d’outre-mer. Un recalage entre actions a été opéré par rapport au PAP 2011, sur la base des effectifs réels constatés en moyenne en 2010 et de la prévision d’exécution 2011, et tirant les conséquences des réformes engagées dans le cadre de la RGPP (réforme de l’administration territoriale de l’État, modernisation des titres, centralisation du contrôle de légalité, déconcentration des procédures de naturalisation…). Les réductions d’emplois, principalement au titre des mesures RGPP, et les transferts, entrants ou sortants, ont été imputés sur ces nouvelles bases. Cela conduit à rattacher 804 ETPT à l’action 5. A en particulier été pris en compte le transfert entrant de 2 ETPT au titre de la prise en charge par le programme de deux emplois historiquement portés par le programme 216 « Conduite et pilotage des politiques de l’intérieur » concernant des agents des systèmes d’information et de communication affectés en collectivité d’outre-mer. La solution consistant à poursuivre le suivi de l’exécution budgétaire de ces entités administratives au sein de l’action 5 a été privilégiée en ce qui concerne les emplois et le titre 2, étant donné les spécificités des statuts et des règles de gestion du personnel des hauts-commissariats et représentations de l’État à l’outre-mer.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 307 Administration territoriale 51 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1582,7 +1538,6 @@ AE et en CP ;
 L’action 5 relative à l’animation de réseau porte l’intégralité des crédits affectés au programme national d’équipement (PNE) immobilier des préfectures et collectivités d’outre-mer. En 2012, ce programme représente 41,47 M€ en AE et en CP.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Administration territoriale Programme n° 307 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p052-t131 pages=52 -->
 - **Titre** : La ventilation de ces crédits par finalité est retracée dans le tableau ci-dessous :
@@ -1606,7 +1561,6 @@ La décomposition qui précède indique la catégorisation d’opérations nouve
 Les dépenses pour immobilisations incorporelles de l’État s’élèvent à 400 000 € en AE = CP. Elles correspondent à des investissements informatiques réalisés dans le cadre de l’évolution des applications réglementaires (AGIL/DALO, AGRIPPA, DRACAR…).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 307 Administration territoriale 53 -->
 
 ## OPÉRATEURS
 
@@ -1637,7 +1591,6 @@ Les dépenses pour immobilisations incorporelles de l’État s’élèvent à 4
 (1)  La réalisation 2010 reprend la présentation du RAP 2010. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2012 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -1680,7 +1633,6 @@ Le budget primitif 2011 est basé sur une prévision de délivrance de 3,2 milli
 L’ANTS a mis en service le SIV le 15 avril 2009 pour les véhicules neufs et le 15 octobre 2009 pour les véhicules d’occasion. Il permet d’attribuer un numéro d’immatriculation dans une série nationale et pour toute la durée d’utilisation du véhicule. Les préfectures et les professionnels de l’automobile qui ont passé une convention avec le préfet de leur département d’exercice sont raccordés au SIV.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 307 Administration territoriale 55 -->
 
 L’élargissement du nombre de points de contact pour les demandes d’immatriculation s’est accompagné de la centralisation et d’une meilleure sécurisation de la production des certificats d’immatriculation à l’Imprimerie nationale, ainsi que d’une expédition des certificats d’immatriculation au domicile du demandeur. Le changement d’adresse ne nécessite plus obligatoirement de démarche en préfecture.
 
@@ -1713,7 +1665,6 @@ Le ministère de l’intérieur a désigné l’ANTS comme maître d’œuvre de
 Les vignettes visas sont réalisées pour le compte du ministère des affaires étrangères et européennes depuis le 1er janvier 2009. Pour l’acquisition de ces vignettes visas, un montant prévisionnel de 2 M€ a été inscrit pour 2011.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2012 -->
 
 g) Autres activités de l’agence
 
@@ -1750,7 +1701,6 @@ Une première réunion a eu lieu entre le ministère et l’ANTS le 29 juin 2011
 - mise en place d’un dialogue de gestion entre le responsable du programme 307 et l’ANTS, qui a vocation à devenir permanent et à mieux intégrer les objectifs du programme 307 en termes de délivrance et de délais de remise de titres ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2012 OPÉRATEURS Programme n° 307 Administration territoriale 57 -->
 
 - amélioration de la gestion du parc immobilier de l’ANTS, qui a fait l’objet d’un schéma pluriannuel de stratégie immobilière (SPSI) présenté à France Domaine en avril 2011.
 
@@ -1800,7 +1750,6 @@ Une première réunion a eu lieu entre le ministère et l’ANTS le 29 juin 2011
 (1) voté
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Administration territoriale Programme n° 307 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p058-t131 pages=58 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -1833,7 +1782,6 @@ Une première réunion a eu lieu entre le ministère et l’ANTS le 29 juin 2011
 (1) La réalisation 2010 reprend la présentation du RAP 2010. En 2012, l’ANTS réalise le schéma d’emplois défini lors de l’adoption du budget triennal 2011-2013 du ministère en réduisant son plafond d’emplois de 2 ETP en 2012, ce qui correspond à un effort de 1,7 % par rapport à l’année 2011.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 59 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1920,7 +1868,6 @@ DÉCONCENTRÉES
 DÉCONCENTRÉES
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Administration territoriale Programme n° 307 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p060-t171 pages=60 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1964,7 +1911,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 répartis au prorata du nombre d’ETPT par action, après une première ventilation de l’enveloppe globale de crédits par application d’un taux d’imputation permettant d’assurer la répartition des crédits entre le présent programme, le programme 176 « Police nationale » et les deux programmes de la mission Outre – Mer, 123 « Conditions de vie outre-mer » et 138« Emploi outre-mer » : 84% du total des crédits « contentieux » ; 8% du total des crédits « protection juridique des fonctionnaires » ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 307 Administration territoriale 61 -->
 
 - des crédits de formation issus de l’action 4 précitée répartis au prorata du nombre d’ETPT par action ;
 
@@ -1985,7 +1931,6 @@ Par ailleurs, le programme « Administration territoriale » bénéficie d’un 
 # PROGRAMME 232
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2012 Vie politique, cultuelle et associative Programme n° 232 63 -->
 
 #### PROGRAMME 232
 
@@ -2005,7 +1950,6 @@ Par ailleurs, le programme « Administration territoriale » bénéficie d’un 
 <!-- /sommaire -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Vie politique, cultuelle et associative Programme n° 232 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2034,7 +1978,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 #### INDICATEUR 3.1 Taux de demandes traitées en moins de six mois
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique, cultuelle et associative 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2067,7 +2010,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2098,7 +2040,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 232 Vie politique, cultuelle et associative 67 -->
 
 <!-- tableau id=p067-t237 pages=67 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2121,7 +2062,6 @@ Les objectifs et les indicateurs choisis pour rendre compte du programme « Vie 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -2151,7 +2091,6 @@ Action n° 04 (0,46 %)
 Action n° 05 (0,02 %)
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 232 Vie politique, cultuelle et associative 69 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -2188,7 +2127,6 @@ ACTION n° 04 : Cultes
 ACTION n° 05 : Vie associative et soutien
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Vie politique, cultuelle et associative Programme n° 232 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -2221,7 +2159,6 @@ L’organisation des élections associe un grand nombre d’acteurs, sous l’au
 - la conception, la mise en place et la maintenance du système de centralisation de l’ensemble des résultats lors des soirées électorales.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 232 Vie politique, cultuelle et associative 71 -->
 
 #### ACTION n° 03 Commission nationale des comptes de campagne et des financements politiques
 
@@ -2242,7 +2179,6 @@ Cette action rassemble les activités liées aux affaires cultuelles générales
 Cette action rassemble les activités liées au respect de la réglementation relative aux associations et aux établissements reconnus d’utilité publique. Les services centraux du ministère de l’intérieur exercent à ce titre plusieurs missions. En premier lieu, ils sont chargés de l’élaboration et du suivi de la réglementation relative à la vie associative, ainsi que du conseil au milieu associatif et aux services de l’État concernés. En second lieu, ils assurent l’instruction des dossiers de reconnaissance d’utilité publique des associations et fondations, et de modification des statuts de ces organismes. Ils sont également chargés de l’instruction des dossiers relatifs aux libéralités consenties à ceux-ci, ou à des États ou établissements étrangers.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2286,7 +2222,6 @@ Commentaire : le coût moyen de l’élection par électeur inscrit doit se comp
 Précautions d’interprétation : Lors d’un changement de mode de scrutin, le nombre de candidats peut provoquer une augmentation ou une diminution mécanique du coût. Chaque scrutin doit donc faire l’objet d’une analyse complète des facteurs de coûts internes et externes aux services.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 232 Vie politique, cultuelle et associative 73 -->
 
 Le coût par électeur de l’élection présidentielle de 2012 est estimé à 4,96 € contre 4,60 € par électeur lors de l’élection présidentielle de 2007. Un élément  essentiel justifie cette augmentation : le marché postal pour les plis de moins de 50 grammes a été intégralement ouvert à la concurrence le 1er janvier 2011, ce qui implique que l’intégralité de l’affranchissement de la propagande électorale est désormais soumise à la TVA ;
 
@@ -2315,7 +2250,6 @@ Précisions méthodologiques
 Le délai est mesuré en prenant en compte la transmission officielle des documents à publier, et non le bon à tirer définitif. À noter que l’objectif de 5 mois correspond à la transmission au JORF avant fin novembre 2011 des comptes des partis politiques de l’exercice 2010 reçus au 30 juin 2011. Source des données : Commission nationale des comptes de campagne et des financements politiques.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Vie politique, cultuelle et associative Programme n° 232 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 #### OBJECTIF n° 3 : Réduire les délais d’instruction des demandes de reconnaissance d’utilité publique des associations et fondations
 
@@ -2338,7 +2272,6 @@ Source des données : ministère de l’intérieur, de l’outre-mer, des collec
 Commentaires : Les demandes d’approbation ministérielle de modifications apportées aux statuts d’établissements reconnus d’utilité publique, numériquement supérieures aux demandes de reconnaissance d’utilité publique, n’entrent pas dans le champ de l’indicateur de performance. Pour autant, le souci de la qualité du service rendu à l’usager est au cœur de l’ensemble de l’activité du bureau des associations et fondations. Pour les seules demandes de reconnaissance d’utilité publique objet de l’indicateur, les délais de traitement en moins de 6 mois sont passés de 50% des dossiers en 2005 à 98 % en 2010.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 75 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2379,7 +2312,6 @@ Les ETPT du programme sont rattachés à la Commission nationale des comptes de 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### ÉVOLUTION DES EMPLOIS
 
@@ -2412,7 +2344,6 @@ Les 41 ETPT de la Commission nationale des comptes de campagne et des financemen
 Leur nombre varie en fonction du surcroît d’activité de la commission, essentiellement lié au contrôle des comptes de campagne lors des scrutins nationaux, et à l’examen dans des délais très contraints des documents comptables transmis par les partis politiques dans le cadre de leurs obligations légales. L’année 2012 sera marquée par des événements politiques majeurs, avec l’élection présidentielle prévue en avril et mai 2012 et les élections législatives en juin. L’activité de la CNCCFP sera donc particulièrement soutenue au cours de cet exercice. L’instruction des comptes des candidats à l’élection présidentielle nécessite un travail lourd et complexe. Ces comptes, peu nombreux, sont en effet très volumineux (nombreuses annexes et pièces justificatives à examiner). Concernant les élections législatives, environ 8 000 comptes sont attendus. La CNCCFP devra parallèlement exercer ses activités permanentes de contrôle du respect des obligations comptables des formations politiques et de publication de leurs comptes simplifiés, ainsi que les comptes des candidats aux élections partielles.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 77 -->
 
 <!-- tableau id=p077-t135 pages=77 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -2457,7 +2388,6 @@ Le montant des crédits de titre II du programme 232 dépend principalement du c
 Aucune revalorisation de la valeur du point d’indice n’est prise en compte pour 2012.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p078-t150 pages=78 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -2479,7 +2409,6 @@ Une nouvelle méthode d’estimation du CAS pensions, basée sur les chiffres d�
 Pour la Commission nationale des comptes de campagne et des financements politiques, les crédits destinés au financement des cotisations sociales s’élèvent à 1 M€. La somme consacrée aux prestations sociales est de 0,06 M€.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 79 -->
 
 <!-- tableau id=p079-t173 pages=79 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -2519,7 +2448,6 @@ Pour la Commission nationale des comptes de campagne et des financements politiq
 - le paiement du loyer annuel de la Commission nationale des comptes de campagne et des financements politiques (CNCCFP), pour 1,2 M€. A l’occasion de son déménagement en 2011, celle-ci a en effet dû engager la tranche ferme de son nouveau bail, pour un montant total de 6 951 311 € en AE. Ces AE 2011 seront couvertes par les paiements successifs des loyers de la CNCCFP (1,2 M€ de CP par an pendant six ans).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2555,7 +2483,6 @@ Cette première fraction de l’aide publique est réservée aux partis politiqu
 La répartition de cette première fraction de l'aide publique entre les partis bénéficiaires s'effectue proportionnellement au nombre des suffrages obtenus au premier tour des élections législatives de référence par les candidats en lice. L’Assemblée nationale ayant été renouvelée en juin 2007, la répartition de la première fraction est déterminée par les candidatures enregistrées et les suffrages obtenus lors de ce scrutin.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 81 -->
 
 Par ailleurs, la loi n°2000-493 du 6 juin 2000, tendant à favoriser l'égal accès des femmes et des hommes aux mandats électoraux et aux fonctions électives, limite le montant de l’aide publique attribuée aux formations politiques méconnaissant l’objectif de parité des candidatures (art. 9-1 de la loi du 11 mars 1988 modifiée). Lorsque, pour un parti, l’écart entre le nombre de candidats de chaque sexe dépasse 2% du nombre total de ces candidats, le montant de la première fraction qui lui est attribué est diminué d’un pourcentage égal à la moitié de cet écart. Cette diminution n’est pas applicable aux partis ou groupements politiques ayant présenté des candidats exclusivement outre-mer, lorsque l’écart entre le nombre de candidats de chaque sexe n’est pas supérieur à 1. La seconde fraction de l’aide publique
 
@@ -2593,7 +2520,6 @@ Cette action ne compte pas d’effectifs. Elle comprend 74,8 M€ de dépenses d
 - 0,6 M€ sont prévus pour les indemnités qui seront versées dans le cadre des élections partielles et des élections territoriales qui seront organisées en 2012 dans les îles de Wallis-et-Futuna, Saint-Barthélemy et Saint-Martin.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2636,7 +2562,6 @@ Les dépenses de fonctionnement concernent, d’une part la fin du paiement des 
 - 2,3 M€ de frais divers (autres frais postaux, impression des bulletins de vote des candidats, etc.). Les prévisions de dépenses relatives à l’organisation de ce scrutin prennent en compte un transfert de 4 M€ sur le programme 151 « Français de l’étranger et affaires consulaires ». Par ailleurs, compte tenu de l'instruction par la CNCCFP et par le CSA, l'achèvement du remboursement des candidats de leurs frais de propagande et de leurs dépenses de campagne, ainsi que le paiement de la campagne audiovisuelle relative à cette élection, seront assurés en 2013, pour un montant prévisionnel de 47,4 M€.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 83 -->
 
 3 - élections cantonales de 2011 : 4,2 M€ au titre des reports de charges ;
 
@@ -2682,7 +2607,6 @@ En 2012, 0,7 M€ en AE et 1,8 M€ en CP sont programmés pour :
 Cette action comprend 41 ETPT, dont 33 emplois permanents, le complément étant utilisé pour le recrutement de renforts sur des contrats de 1 à 5 mois, pour tenir compte des charges d’activité spécifiques aux scrutins nationaux qui se dérouleront en 2012.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2728,7 +2652,6 @@ Cette action ne compte aucun effectif, les emplois y concourant étant inscrits 
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 232 Vie politique, cultuelle et associative 85 -->
 
 Les crédits d’investissement demandés dans le cadre de l’action 4 « Cultes » sont destinés à financer les travaux d’entretien et de mise en sécurité effectués sur les bâtiments cultuels dont l’Etat est propriétaire en Alsace et en Moselle. En 2012, ces crédits permettront de réaliser, notamment, les travaux suivants :
 
@@ -2773,7 +2696,6 @@ Les crédits de fonctionnement sont destinés à la maintenance du « Répertoir
 Par arrêté du 14 octobre 2009, le ministère de l'intérieur a rendu publique la création du répertoire national des associations (RNA, anciennement dénommé Waldec), système d'information national qui contient les données de l'ensemble des associations déclarées dans les départements où s'appliquent les dispositions de la loi du 1er juillet 1901 et de son décret d'application.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Vie politique, cultuelle et associative Programme n° 232 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 Cet outil interministériel, implanté sur le réseau ADER (réseau intranet des services de l'Etat) a pour objet de permettre aux préfectures, sous-préfectures et directions départementales interministérielles de tenir le greffe des associations dites "loi 1901" dans le cadre d'un réseau national, et à l'ensemble des services de l'Etat de consulter les données communicables de ces associations. Le RNA a également pour objectif de simplifier les démarches administratives des associations en réduisant de façon significative le nombre de pièces à fournir dans la constitution des divers dossiers à présenter à l'administration, et de permettre la production de statistiques en matière de démographie associative.
 
@@ -2790,7 +2712,6 @@ Le RNA est désormais opérationnel sur l’ensemble du territoire national, hor
 Instrument à vocation interministérielle, le RNA facilite la dématérialisation des procédures administratives concernant les associations, comme les déclarations de création, de modifications ou de dissolution, mais également l’instruction des demandes de subventions ou d’agréments. A ce titre, le RNA s’inscrit pleinement dans le processus de modernisation de l’Etat. D’ores et déjà, les usagers de trois départements pilotes (Paris, le Nord et la Manche) peuvent déclarer la création de leur association sur Internet grâce à la démarche « e-création » développée par le bureau des associations et fondations de la direction des libertés publiques et des affaires juridiques au ministère de l’intérieur, en collaboration avec les trois départements pilotes, la direction des systèmes d’information et de communication (DSIC) au ministère de l’intérieur et la direction générale de la modernisation de l’Etat (DGME) au ministère du budget. Pour les usagers de ces trois départements, cette démarche est accessible sur le portail « Votre Compte Association » (compteasso.service–public.fr). « E-création » sera généralisé à l’ensemble du territoire à l’automne 2011, à l’exception des départements de la Moselle, du Haut-Rhin et du Bas-Rhin, soumis aux règles locales. Les perspectives d’évolution de la dématérialisation des démarches relatives aux associations sont subordonnées à la réalisation en cours d’un outil performant permettant la restitution de données enregistrées dans le RNA. L’usager sera ainsi dispensé de constituer des dossiers dont l’administration possède déjà les pièces dans le RNA. En outre, les administrations disposeront d’informations fiables et cohérentes. Les développements de différentes applications permettant aux associations de déclarer sur Internet leur modification ou dissolution ou de réaliser leurs demandes de subvention ou d’agrément auprès des différents services ministériels sont actuellement en cours et devraient aboutir durant l’année 2012. En outre, l’application RNA doit s’enrichir de fonctionnalités supplémentaires permettant d’identifier les associations qui ont fait l’objet d’un décret portant reconnaissance d’utilité publique (ARUP) et de recenser les associations qui réalisent des campagnes d’appel à la générosité publique (AGP). Le RNA doit également intégrer les associations d’Alsace-Moselle qui n’y figurent pas actuellement, car soumises au droit local, ainsi que les fondations reconnues d’utilité publique (FRUP) et les fonds de dotation.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2012 ANALYSE DES COÛTS Programme n° 232 Vie politique, cultuelle et associative 87 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2849,7 +2770,6 @@ L’INTÉRIEUR
 L’INTÉRIEUR
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Vie politique, cultuelle et associative Programme n° 232 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p088-t171 pages=88 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -2907,7 +2827,6 @@ Le montant total des crédits du programme « Vie politique, cultuelle et associ
 # PROGRAMME 216
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques de l’intérieur Programme n° 216 91 -->
 
 #### PROGRAMME 216
 
@@ -2928,7 +2847,6 @@ Le montant total des crédits du programme « Vie politique, cultuelle et associ
 <!-- /sommaire -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2953,7 +2871,6 @@ Le nombre et l’ampleur des contentieux sont par nature aléatoires. Les préfe
 Cette volonté d’améliorer la qualité du service et l’efficience du programme représente le second objectif du programme (objectif n° 2 « Rendre la gestion efficiente »). Elle s’applique plus particulièrement à quatre domaines à fort enjeu : les systèmes d’information et de communication (action 3), les ressources humaines (action 4) et le patrimoine immobilier (action 5) ainsi que l’exemplarité en termes de fonctionnement courant (actions 1 et 5). La performance en matière de systèmes d’information et de communication est mesurée au travers des indicateurs de disponibilité des applications et du réseau informatique. Le programme « Conduite et pilotage des politiques de l’intérieur » s’attachera en 2012 au maintien du niveau de service actuel des applications informatiques et des infrastructures réseau afin de garantir la disponibilité et la continuité des services de l’État. Cet objectif est d’autant plus essentiel que des échéances électorales rythmeront l’année 2012 et mobiliseront le système d’information du ministère pour le recensement des résultats électoraux. Les priorités portent également sur le renforcement de la capacité et de la qualité des infrastructures SIC communes du ministère : plateformes d’hébergement, réseau national et réseaux locaux, téléphonie et postes de travail. La recherche de l’efficience de la gestion des ressources humaines, mesurée notamment par le ratio « gérants / gérés », se traduit en 2012 par la consolidation de la gestion de la filière administrative unifiée et la mise en œuvre du nouvel espace statutaire (NES) au profit des personnels de catégorie B des filières technique et SIC. La rémunération à la performance, déployée pour le corps des attachés du ministère en 2011 à travers la prime de fonctions et de résultats (PFR) fera l’objet de réflexions et de concertations en 2012, en vue de son extension au corps des secrétaires administratifs.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2012 PROJET ANNUEL DE PERFORMANCES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 93 -->
 
 L’ensemble des dispositifs d’action sociale (accompagnement du personnel en matière de restauration collective, logement, petite enfance, aide aux séjours, secours et prévention des risques psychosociaux) accompagnent la mise en œuvre des actions de modernisation du ministère. Sur le plan interministériel, 2012 verra se concrétiser des mesures d’harmonisation des prestations aux agents et retraités. En matière de formation, l’objectif de progression du taux de couverture des besoins de formation lors de la prise de poste intègre l’accès généralisé des personnels administratifs en fonction dans les services de la police et des civils de la gendarmerie dans l'offre commune de formation via le plan national de formation. L’amélioration de l’efficience immobilière est mesurée à travers divers indicateurs transversaux relatifs aux livraisons effectuées, à la surface par poste de travail, aux dépenses d’entretien courant et lourd réalisées par m² ou au coût des travaux structurants. Elle se concrétisera en 2012 par le rassemblement sur un nouveau site de divers services d’administration centrale, actuellement localisés sur le secteur Nélaton / Grenelle, dans le respect des préconisations formulées par le ministère chargé du Domaine en la matière (application du ratio de 12 m² par agent). Par ailleurs, par l’intégration de la gestion du patrimoine immobilier de la sécurité civile, l’unification de la politique immobilière du ministère sera achevée en 2012. Enfin, s’agissant de l’impératif d’efficience de la gestion des moyens de fonctionnement courant, le programme poursuit en 2012 ses efforts de rationalisation, notamment dans le cadre du plan « État exemplaire », avec le déploiement au niveau national du marché relatif aux solutions d’impression, le renouvellement de l’opérateur de voyage et la participation à la politique d’achats globalisés développée par le service des achats de l’État, tout en veillant à maintenir un service de qualité répondant aux besoins de ses bénéficiaires. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2970,7 +2887,6 @@ L’ensemble des dispositifs d’action sociale (accompagnement du personnel en 
 #### INDICATEUR 2.3 Efficience immobilière
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3003,7 +2919,6 @@ L’ensemble des dispositifs d’action sociale (accompagnement du personnel en 
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 216 Conduite et pilotage des politiques de l’intérieur 95 -->
 
 #### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3036,7 +2951,6 @@ L’ensemble des dispositifs d’action sociale (accompagnement du personnel en 
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 <!-- tableau id=p096-t237 pages=96 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3059,7 +2973,6 @@ L’ensemble des dispositifs d’action sociale (accompagnement du personnel en 
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 216 Conduite et pilotage des politiques de l’intérieur 97 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -3089,7 +3002,6 @@ Action n° 05 (18,65 %)
 Action n° 06 (12,96 %)
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### PRÉSENTATION DU PROGRAMME
 
@@ -3106,7 +3018,6 @@ ACTION n° 05 : Affaires financières et immobilières
 ACTION n° 06 : Conseil juridique et traitement du contentieux
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2012 PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 216 Conduite et pilotage des politiques de l’intérieur 99 -->
 
 #### PRÉSENTATION DES ACTIONS
 
@@ -3129,7 +3040,6 @@ L’action 4 « Pilotage des ressources humaines » concerne les activités de g
 Dans le domaine financier, l’action 5 « Affaires financières et immobilières » comprend les activités de pilotage et de synthèse budgétaires, ainsi que l’ordonnancement et l’exécution comptable des opérations des différents programmes. En matière immobilière, il s’agit de la conception et de la mise en œuvre de la politique du ministère, de l’entretien et de la gestion du patrimoine de l’administration centrale et de la gestion du patrimoine de l’action sociale. L’action comprend également les activités nécessaires au fonctionnement de l’administration centrale ainsi que les crédits d’études et de recherche. Elle est mise en œuvre par la direction de l’évaluation de la performance, et des affaires financières et immobilières (DEPAFI).
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques de l’intérieur Programme n° 216 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 #### ACTION n° 06 Conseil juridique et traitement du contentieux
 
@@ -3148,7 +3058,6 @@ L’action 6 « Conseil juridique et traitement du contentieux », mise en œuvr
 - une activité de protection juridique des fonctionnaires (frais d’honoraires d’avocats pour les fonctionnaires mis en cause ou victimes).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 101 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3195,7 +3104,6 @@ Précisions méthodologiques
 Source des données : MIOMCTI / DRH / SDRF / Bureau des formations Mode de calcul : [Nb de personnes ayant été affectées sur un nouveau poste dans l’année et ayant participé au moins à une action de formation au titre de la prise de poste / Nb total de personnes ayant été affectées sur un nouveau poste dans l’année]*100
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Commentaire : L’exercice a été réalisé pour 2010 (79,2%) sur le périmètre du secrétariat général. L’intégration de nouveaux personnels liée à la création de la filière administrative unifiée augmente de manière conséquente le public à former dans le cadre des prises de poste. Un nouvel outil de gestion (Dialogue web formation) sera déployé pour assurer la fiabilisation de ce nouveau périmètre. La prévision 2011, basée sur le périmètre élargi, ramène le ratio à 72,5%, qui évolue positivement en 2012 (75%), pour une cible 2013 à 77,5%. 2.1.2. Ratio d’efficience de la gestion des ressources humaines Sources des données : Recensement des effectifs auprès des différents services gestionnaires de RH du ministère et exploitation d’enquêtes spécifiques et des outils de gestion des RH. Mode de calcul : Somme des gestionnaires (tous statuts confondus) de chaque direction exprimée en ETP ou à défaut en ETPT / somme des effectifs physiques intégralement gérés compris dans le plafond d’emploi, non compris les effectifs chargés de la liquidation de la paie et de la gestion des pensions. Commentaire :  Le travail d’harmonisation des services de RH poursuivi en 2010 a permis de réduire le nombre d’applications RH existant au sein des différents univers professionnels du ministère de l’intérieur, de l’outre-mer, des collectivités territoriales et de l’immigration d’en homogénéiser les restitutions et d’en accroître la fiabilité. Le niveau du ratio s’est stabilisé en 2009 et 2010 à 1,8%, soit un gérant pour 55 gérés (hors service de liquidation de la paie et des pensions). Inférieur au niveau moyen constaté par le réseau interministériel du contrôle de gestion des programmes (2%), sa stabilisation à 1,8% à l’horizon 2013 maintient un équilibre entre le nécessaire besoin d’efficience et celui de la qualité du suivi et de la gestion des ressources humaines. 2.1.3. Part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987 Source des données : MIOMCTI / DRH / SDAS Mode de calcul : Enquête de recensement menée tous les ans auprès des directions d’administration centrale et des services déconcentrés. Commentaires : Cet indicateur marque l’engagement du MIOMCTI en faveur du recrutement et de l’intégration des personnes handicapées. En effet, les trois quarts de ses effectifs sont constitués de personnels soumis à des conditions règlementaires d’aptitude. Pour autant, l’engagement dynamique du ministère dans sa politique de recrutement, d’insertion et de maintien dans l’emploi des travailleurs handicapés lui permet d’approcher l’objectif légal de 6% en adaptant son action aux différents périmètres d’activité. Ainsi, si le taux attendu pour 2011 est de 5,94% pour le ministère, il est de 7,51% au niveau du secrétariat général et de 10,68% chez les personnels administratifs de la gendarmerie nationale.
 
@@ -3219,7 +3127,6 @@ Précisions méthodologiques
 Source des données : MIOMCTI / DSIC / SDES / BCPG Mode de calcul : Une extraction automatique des tickets d’incidents relatifs aux critères « ligne coupée » et « utilisateur isolé » est effectuée le dernier jour de chaque mois de la base d’incidents de la DSIC. Ce résultat obtenu, un second filtrage est opéré pour ne conserver que les incidents qui génèrent une réelle interruption du service sur le site utilisateur. Au final, les durées d'indisponibilité des tickets conservés sont additionnées. Ce résultat est ensuite divisé par le nombre de sites physiques raccordés au RGT, ce qui définit la durée d’indisponibilité moyenne mensuelle par site raccordé au RGT (valeur en heures). Commentaires : Le temps d’indisponibilité du RGT peut être réduit par le développement des capacités de secours des sites, dont une partie de la politique appartient aux acteurs locaux en fonction des besoins réels des services territoriaux. Cependant, la faible évolution de la qualité des prestations des opérateurs privés, bailleurs des liens RGT majoritairement à l’origine des incidents, ne permet pas d’envisager une réduction majeure de l’indicateur et conduit à actualiser la cible 2013. 2.2.2 Nombre d’heures d’indisponibilité des applications Source des données : MIOMCTI / DSIC / SDES / BCPG Mode de calcul : L'indicateur « indisponibilité des applications CEL - Centre d'exploitation de Lognes » est, depuis avril 2008, calculé selon un « TOP16 » correspondant à 16 applications reconnues comme sensibles et définies par la DSIC/SDES. Il prend en compte les nouvelles applications importantes du ministère. Le taux est calculé directement à partir, d'une part, de l’exploitation des tickets d’incidents bloquants du CEL et, d'autre part, de la « main courante » du CEL. Cet indicateur reflète un état du temps d'indisponibilité subi par les utilisateurs. Commentaire : Le développement continu depuis 2008 de la performance suivie par ce sous-indicateur a induit une révision ambitieuse des cibles pour la période 2011 – 2012. Cependant, les forts risques d’interruptions inopinées dans les premiers mois d’exploitation liés au basculement de plusieurs applications sur de nouvelles architectures (AGEDREF, NSYS, RAMSES), amènent à établir une prévision 2011 (36h) supérieure au réalisé 2010 (24h04).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 103 -->
 
 2.2.3 Ratio d’efficience bureautique 2.2.4 Nombre de postes bureautiques. * La prévision 2011 initiale correspondait au réalisé 2009, maintenu dans l’attente de la fiabilisation de l’indicateur via, notamment, le déploiement de nouveaux outils de gestion de parc. Source des données : Exploitation d’enquêtes spécifiques et outils de gestion du MIOMCTI, restitutions comptables. Mode de calcul : Somme des dépenses bureautiques payées dans l’année pour l’ensemble du ministère / moyenne (année N-1 et N) du nombre de postes fonctionnels équipés. Commentaire : Le travail de fiabilisation engagé depuis la mise en place de l’indicateur a permis d’affiner la qualité des données, particulièrement en matière de visibilité du parc. Les travaux d’harmonisation et le déploiement d’outils communs dédiés ont compensé la grande diversité des univers professionnels concernés. Le niveau de l’indicateur a donc été amené à évoluer considérablement, passant de 312 € par ETPT en 2008, à 525 € par poste en 2010 suite à une comptabilisation fiabilisée du parc. La cible 2013 (404 € par poste) établie courant 2010 correspondait au niveau d’information disponible. Il est donc nécessaire de l’actualiser au regard des travaux réalisés depuis. Les prévisions se portant à 520 € pour 2011 et 510 € pour 2012, une cible 2013 redéfinie à 500 € par poste est à la fois cohérente et ambitieuse puisque nettement inférieure à la moyenne du ratio (600 € par poste) constatée par le réseau interministériel de contrôle de gestion des programmes.
 
@@ -3258,19 +3165,16 @@ Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC, BAIGN) Mode 
 - des modifications de programme ainsi que des problèmes de fondations spéciales. Cible 2013 : elle a été ajustée à 75% au vu du retard qui a été pris en 2011 et qui est prévu en 2012. 2.3.2 Taux de livraisons ne dépassant pas le budget prévu en nombre 2.3.3 Taux de livraison ne dépassant pas le budget prévu en coût Source des données : MIOMCTI / DEPAFI /SDAI (BAIAT, BAIPN, BAIAC, BAIGN). Mode de calcul : L’indicateur rapporte le nombre de livraisons effectuées dans l’année et respectant le budget prévu, au nombre total de livraisons effectuées dans l’année, pondérées par le coût définitif des projets. Il est également calculé par rapport au coût des livraisons respectant le budget prévu. La valeur de l’indicateur qui figure dans le tableau intègre les projets immobiliers de la gendarmerie nationale.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 Commentaire : 6 opérations livrées dépassent le budget initial : Pour plus d'un tiers d'entre elle, l'origine des surcoûts est liée à des modifications de programme en cours de travaux. Ces modifications représentent un surcoût de 1,61M€ soit 21% du surcoût global des livraisons 2011. Les dépassements de budget des 4 autres opérations sont dus : à des travaux de désamiantage, aux intempéries, à des révisions de prix et à la prise en charge tardive du mobilier. Ratios d’occupation et du coût du parc Les indicateurs et ratios immobiliers retenus par le gouvernement sont répartis en 3 catégories : indicateurs de surface, d’occupation et d’entretien. La distinction entre crédits d’entretien courant (responsabilité de l’occupant) et crédits d’entretien lourd (responsabilité du propriétaire) est opérée sur la base de la convention d’occupation, ou à défaut, de l’annexe 1 de la charte de gestion du programme 309. Le périmètre immobilier couvert par ces ratios inclut les services de l’administration centrale et des services déconcentrés (gendarmerie nationale incluse et hors secrétariat général à l’immigration et à l’intégration). Certaines remarques incluses dans le rapport du CIAP de janvier 2011, concernant les surfaces hors œuvre nette (SHON) et surfaces utiles brutes (SUB) inscrites dans le périmètre de calcul des indicateurs interministériels immobiliers pour la gendarmerie nationale du PAP 2011, ont été prises en compte. En effet, les surfaces intégrées dans le calcul du ratio SUB/SHON pour le programme 152, correspondent désormais au périmètre des locaux de services et techniques (activités/bureaux) et n’intègrent plus les logements de la gendarmerie nationale, ces données étant homogènes avec celles des autres programmes. Les données d’ETPT résultent de l’agrégation des effectifs-résidents communiqués par chaque bureau de la sous–direction des affaires immobilières (SDAI) de la direction de l’évaluation de la performance, et des affaires financières et immobilières (DEPAFI) et du service immobilier de la sécurité civile. Les surfaces prises en compte proviennent des bases de données ministérielles spécifiques. Les données financières sont issues des applications comptables et retraitées afin d’exclure les périmètres non concernés par le ratio. 2.3.4 Ratio SUB / SHON Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : ratio (en %): somme des SUB (programmes : 216, 307, 176, 152, 128 et 161) / somme des SHON (mêmes programmes). Dans les exercices précédents PAP 2011 et RAP 2010, la SUB du programme 152 correspondait à la SUB des locaux de services et techniques hors logement. La SHON du programme 152, en revanche, incluait les logements, particularité propre à l’activité de la gendarmerie nationale. Pour le PAP 2012, le ratio SUB/SHON exclut les logements au numérateur et au dénominateur. La SHON des locaux de service et techniques (LST) est obtenue à partir d’une clé de répartition basée sur la part que représente la surface habitable (logements) dans la surface totale du parc immobilier de la gendarmerie nationale (LST et logements). Commentaire : Dans le PAP 2011 la surface hors œuvre nette (SHON) de la gendarmerie nationale incluait les surfaces relatives aux logements et la surface utile brute (SUB) était limitée à la surface domaniale (location hors périmètre). Pour le PAP 2012, la surface utile brute (SUB) est augmentée du périmètre des surfaces louées (complémentaire au périmètre des surfaces domaniales) et la surface hors œuvre nette (SHON) de la gendarmerie nationale est déterminée hors logement, ce qui explique l’augmentation du ratio de 38%. 2.3.5 Effectif ETPT Source des données : MIOMCTI / DEPAFI / SDAF et SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : somme des effectifs comptés en ETPT des programmes 216, 307, 176, 152, 128 et 161 (prévisions de consommation pour 2011 et 2012 et plafond d’emplois pour 2013). Commentaire : Les restitutions disponibles ne permettant pas de réaliser une sélection fine des données à analyser, les données indiquées correspondent à la somme des ETPT des programmes concernés : 216, 152,176, 307,128 et 161. 2.3.6 Ratio m² SUN par ETPT Les restitutions disponibles ne permettant pas de réaliser une sélection fine des données à analyser, les ETPT utilisés pour le calcul du ratio sont ceux des programmes concernés. Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : ratio (en m² / ETPT) : somme des SUN (programmes : 216, 307, 176, 152, 128 et 161) / ETPT (mêmes programmes). Commentaire : Ce ratio est en cours de fiabilisation. Les restitutions disponibles ne permettant pas de réaliser une sélection fine des données à analyser tant en ce qui concerne le parc immobilier concerné, comprenant un nombre important de m² dédiés au logement qu’il n’est, à ce stade, pas possible d’identifier avec précision, qu’en ce qui concerne les postes de travail, notamment ceux relevant de l’opérationnel, une forte proportion des agents du ministère ayant une activité de voie publique. La valeur utilisée pour le calcul du ratio est donc celle de la somme des ETPT des programmes concernés. Le niveau de l’indicateur, mentionné à titre documentaire, est donc à considérer au regard de ces remarques de méthode. 2.3.7 Ratio coût de l’entretien courant / SUB Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : ratio (en €/ m²) : Pour le PAP 2012, le périmètre des travaux d’entretien courant a été redéfini au vu des nouveaux référentiels budgétaires (groupe de marchandise) et comptables (nouveaux comptes PCE) issus de CHORUS et au regard de l’annexe 1 de la charte de gestion du programme 309. Une liste de comptes PCE a été retenue, commune à l’ensemble des programmes du MIOMCTI afin d’harmoniser les méthodes de calcul du ratio d’entretien courant immobilier : 6115230000, 6115240000, 61154500000, 6115210000, 6115410000, 6062600000, 6065500000. Des retraitements peuvent toutefois être nécessaires à l’intérieur de chaque compte PCE afin d’isoler les travaux relevant de l’entretien lourd. Le ratio résulte du rapport de la somme du montant des travaux imputés sur les comptes PCE précités, hors entretien lourd (programmes : 216, 307, 176, 152, 128 et 161) sur la somme des SUB (mêmes programmes hormis pour 152, programme pour lequel la SUB prise en compte est la SUB domaniale). Commentaire : Le périmètre de la surface SUB correspond à celle du ratio SUB/SHON, hormis pour la gendarmerie nationale (surfaces domaniales). La baisse du ratio par rapport à la prévision initiale 2011, est due à la prise en compte du nouveau périmètre de définition de l’entretien courant ainsi qu’à une réduction générale des budgets de fonctionnement immobilier dans chaque programme du MIOMCTI.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 216 Conduite et pilotage des politiques de l’intérieur 105 -->
 
 ###### 2.3.8 Ratio coût de l’entretien lourd / SUB
 
 Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : ratio (en €/ m²) : somme des coûts de l’entretien lourd (programmes : 216, 307, 176, 152, 128 et 161) / somme des SUB (mêmes programmes hormis pour 152, programme pour lequel la SUB prise en compte est la SUB domaniale). Commentaire : Le périmètre de la surface SUB correspond à celui du ratio SUB/SHON, hormis pour la gendarmerie nationale (surfaces domaniales). La programmation triennale 2011/2013 a fait l'objet d'une contraction très sensible de la ressource budgétaire. Ce fléchissement de la ressource est corrélé avec la baisse du ratio entretien lourd/SUB, la prise en compte de charges supplémentaires intervenant en gestion se faisant au détriment des dotations d'entretien lourd immobilier. 2.3.9 Coût des travaux structurants Source des données : MIOMCTI / DEPAFI / SDAI (BAIAT, BAIPN, BAIAC), DGGN / MPP et le service immobilier de la sécurité civile. Mode de calcul : somme des coûts des travaux structurants hors constructions neuves et acquisitions (programmes : 216, 307, 176, 152, 128 et 161). Commentaire : La lecture de l’indicateur doit être nuancée du fait de l’indisponibilité de données relatives à la gendarmerie nationale pour 2010.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3317,7 +3221,6 @@ Par rapport à 2011, le plafond d’emplois connait une progression de + 71 ETPT
 - - 2 ETPT transférés au profit du programme 307 « Administration territoriale » dans le cadre de l’affectation de deux agents aux services d’information et de communication de la préfecture de Mayotte ;
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 107 -->
 
 - - 1 ETPT transféré au profit du ministère de la santé dans le cadre de la mise en place du centre de service partagé (CSP) chorus du service central des rapatriés (SCR) ;
 
@@ -3362,7 +3265,6 @@ Par rapport à 2011, le plafond d’emplois connait une progression de + 71 ETPT
 Les primo-recrutements s’élèvent à 257 et comprennent les recrutements par concours ainsi que les recrutements de contractuels. L’estimation du nombre de départs à la retraite est portée à 132. Les entrées et sorties sont indicatives en raison des difficultés de prévision des flux sur certaines catégories d’emploi (population restreinte et hétérogène). La spécificité du statut des personnels des cultes ne permet pas de prévoir avec certitude les entrées et sorties ni le nombre de départs en retraite.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3421,7 +3323,6 @@ Cat. B
 18%
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 109 -->
 
 Personnels techniques et ouvriers d'état- programme CPPI
 
@@ -3498,7 +3399,6 @@ ans
 ans
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### Personnels techniques programme CPPI (hors vacataires)
 
@@ -3639,7 +3539,6 @@ L’âge moyen des personnels relevant des cultes est de 52,6 ans. On note une f
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 111 -->
 
 Dans le tableau ci-dessus, la ligne « autres » comprend  notamment :
 
@@ -3688,7 +3587,6 @@ Les coûts salariaux d’entrée et de sortie par catégorie d’emplois sont pr
 (1) Coût d’entrée = coût moyen (aucun recrutement dans le corps des ouvriers d’État). (2) Coût d’entrée = coût de sortie (postulat car les contrats des gendarmes adjoints volontaires sont en règle générale de courte durée)
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### COÛTS MOYENS
 
@@ -3728,7 +3626,6 @@ Le PLF 2012 a été construit avec l’hypothèse d’une valeur du point foncti
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 113 -->
 
 L’enveloppe catégorielle 2012 s’élève à 1,91 M€ (coût chargé hors CAS pensions) et s’accompagne d’une réorganisation de la gestion des ressources humaines dans le cadre d’un périmètre élargi. Cette démarche se traduit par la mise en œuvre d’orientations indiciaires, statutaires et indemnitaires destinées à financer les mesures suivantes : Les mesures indiciaires ou statutaires : 0,67 M€
 
@@ -3766,7 +3663,6 @@ Le montant de la cotisation employeur au fonds national d’aide au logement (FN
 Le montant de la cotisation employeur à la caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère (taux de 5,40 %) est de 7,66 M€.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### CAS Pensions
 
@@ -3808,7 +3704,6 @@ Les prestations sociales (congés longue durée, allocations de retour à l’em
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 115 -->
 
 L’action sociale, collective ou individuelle, vise à améliorer les conditions de vie des agents et de leurs familles, notamment dans les domaines de la restauration, du logement, de l’enfance et des loisirs ainsi qu’à les aider à faire face à des situations difficiles.
 
@@ -3843,7 +3738,6 @@ La rubrique « autres » reprend les crédits consacrés à l’insertion des pe
 Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du ministère, la direction centrale du renseignement intérieur a été installée dans un immeuble situé sur la commune de Levallois-Perret dans les Hauts-de-Seine où avaient été préalablement regroupés plusieurs directions et services spécialisés. Cet immeuble a fait l’objet d’une procédure d’AOT-LOA engagée en 2006. Les crédits consacrés au financement de l’opération sont compris dans les crédits de fonctionnement.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p116-t173 pages=116 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -3885,7 +3779,6 @@ Afin de mettre en œuvre le schéma pluriannuel de stratégie immobilière du mi
 - 9 M€ correspondant à des opérations relevant des différentes actions du programme.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 117 -->
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2012 comprend notamment :
 
@@ -3904,7 +3797,6 @@ Le solde des engagements non couverts par des paiements au 31 décembre 2012 com
 - immeuble « Lumière » et renouvellement de baux concernant d’autres immeubles d’administration centrale (à Nanterre en particulier) : 23 M€ en 2012, 33,8 M€ en 2013 et 35,1 M€ en 2014.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -3953,7 +3845,6 @@ L’action « État-major » comporte 527 ETPT : 61 hauts fonctionnaires dont 3 
 L’action « Etat-major » est dotée de 21,08 M€ en AE et CP affectés au fonctionnement des cabinets ministériels et des services d’état-major, ainsi qu’à la politique de communication du ministère. Elle intègre désormais la subvention au Conseil national des activités privées de sécurité (CNAPS), opérateur créé par la loi de programmation pour la performance de la sécurité intérieure du 14 mars 2011 (10,5 M€ en AE/CP). L’action « Etat-major » comporte dorénavant les dépenses de l’inspection générale de l’administration et du service du haut fonctionnaire de défense qui relevaient précédemment de l’action 2 « Expertise, audit, prévisions, études ».
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 119 -->
 
 A périmètre constant, l’action « état-major » enregistre une diminution de 4% de ses moyens par rapport aux dotations de gestion 2011. Ce niveau de dépenses traduit un effort de réduction d’autant plus important qu’il porte sur un périmètre ministériel aux compétences élargies (immigration, délégation à la sécurité routière). ACTION n° 03 : Système d’information et de communication
 
@@ -3985,7 +3876,6 @@ L’action 3 « Système d’information et de communication » regroupe l’ens
 En fonctionnement, les dépenses d’informatique s’établissent pour 2012 à 40,5 M€ en AE et en CP. En incluant les crédits d’investissement (14 M€ en AE et en CP), ce poste représente 54,5 M€. Les crédits inscrits à l’action 3 du programme « Conduite et pilotage des politiques de l’intérieur » couvrent pour l’essentiel des dépenses récurrentes de maintenance ou d’investissement réalisées au profit de l’ensemble des directions et services du ministère. Ils concernent en effet les infrastructures de communication (réseau informatique, téléphonique, messagerie…) ainsi que les moyens d’hébergement et de sauvegarde des applications nationales utilisés par les services centraux et déconcentrés (préfectures, services de police) dans le cadre de leurs missions opérationnelles.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p120-t152 pages=120 -->
 - **Titre** : Ces dépenses sont présentées en briques techniques cohérentes intégrant les crédits de fonctionnement et d’investissement dans le tableau ci-après :
@@ -4024,7 +3914,6 @@ Ces crédits financent l’acquisition de licences, la maintenance et support lo
 L’exploitation des applications informatiques nationales est regroupée sur quatre sites (un à Beauvau, deux à Lognes et le dernier à Rosny-sous-Bois). Le principal poste de dépenses de fonctionnement concerne la maintenance matérielle et logicielle (16,5 M€). A noter que les prestations d’assistance (5 M€) sont en forte croissance (10 %) en raison notamment de la montée en puissance de nouvelles applications dont les développements sont financés par d’autres programmes. Cette assistance recouvre, d'une part, l'expertise en matière d'architecture technique et, d'autre part, des unités d’œuvre en renfort des équipes d'installation, d'administration, d'intégration et désormais d'exploitation. Les prestataires contribuent notamment à la mise en place de plates-formes de secours pour une partie importante du système d'information, en particulier pour les grands projets tels que le système d'immatriculation des véhicules, les applications de la sphère « immigration/contrôle frontières » et la nouvelle gestion des permis de conduire. De même, ils permettent de sécuriser l'infrastructure de gestion de clés et la plate-forme d'hébergement virtualisé. Il est par ailleurs prévu de consacrer 5 M€ au titre de l’investissement dans de nouveaux équipements destinés à remplacer le matériel obsolète, à optimiser les performances, sécuriser l’exploitation et réduire à moyen terme les coûts de maintien en condition opérationnelle. En particulier, il est nécessaire de prévoir l'évolution des solutions de stockage mutualisé (migration sur l'accord-cadre « stockage » piloté par le SAE), de façon à disposer d'une technologie de virtualisation du stockage apportant flexibilité et évolutivité. Par ailleurs, le renouvellement d'une partie importante du parc de serveurs X 86 et Unix s'avère nécessaire afin de pallier l'obsolescence des équipements qui n'apportent plus la qualité de service requise par les applications. De plus, la consolidation de certaines architectures permettra d'optimiser et de sécuriser les passerelles d'accès aux plates-formes d'hébergement. Enfin, un effort conséquent permettra de professionnaliser l’outillage des processus d’exploitation dans le cadre du programme RGPP de rationalisation des plates-formes d’hébergement du ministère.
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 121 -->
 
 #### 4. Pilotage, outils communs et soutien (2 M€ en AE et en CP)
 
@@ -4062,7 +3951,6 @@ L’action 4 « Pilotage des ressources humaines » compte 2 923 ETPT. Ces perso
 - direction des ressources humaines. La répartition de ces agents par catégorie d’emplois est la suivante : 384 hauts fonctionnaires, 1 069 personnels administratifs, 67 personnels techniques, 3 ouvriers d’État, 3 personnels relevant de la catégorie « hauts fonctionnaires, corps de conception et de direction, corps de commandement » de la police nationale et 4 agents du corps d’encadrement et d’application de la police nationale. Les ministres des cultes, au nombre de 1 393, sont également rattachés à cette action.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4103,7 +3991,6 @@ La politique de formation s’inscrit dans une gestion qualitative des ressource
 Le montant des dépenses hors titre 2 pour l’année 2012 apparaît en légère augmentation par rapport à 2011 (+0,1M€) mais traduit à périmètre constant une inflexion des crédits (-0,3M€) participant à l’effort général de réduction des dépenses du programme.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 123 -->
 
 <!-- tableau id=p123-t122 pages=123 -->
 | Politiques menées | Inducteur de coût | Nombre | Coût unitaire | Montant |
@@ -4131,7 +4018,6 @@ Le montant des dépenses hors titre 2 pour l’année 2012 apparaît en légère
 - une légère majoration de l’aide complémentaire aux repas consentie aux agents ne disposant d’aucune structure de restauration collective ministérielle ou interministérielle (dans certains départements uniquement) ou fréquentant des structures de restauration collective d’autres administrations ou restaurants inter-administratifs (fonction du prix demandé aux usagers) qui intègre notamment la hausse du prix des denrées et du coût de la vie. Il est à noter que les dépenses liées au fonctionnement des restaurants administratifs/inter-administratifs et aux espaces sociaux de restauration (ESR) sont en augmentation pour permettre d’engager dès 2012, le renouvellement d’équipements anciens et poursuivre l’effort de financement de ces espaces utilisés par les agents ne disposant pas d’offre de restauration collective ou travaillant en horaires décalés. Les dépenses relatives aux séjours et actions locales sont maintenues au même niveau que l’an passé. Elles correspondent aux budgets d’initiatives locales (BDIL) gérés par les commissions locales d’action sociale qui en votent l’emploi. Les actions d’initiatives locales s’adressent à l’ensemble des agents du ministère (en activité ou retraités) et à leurs ayants droit (conjoint et enfants), hors personnels relevant de la gendarmerie. 2. Professionnels de soutien : Dans un contexte de renforcement de la politique de santé et sécurité au travail, les dépenses de fonctionnement des réseaux de professionnels de soutien sont globalement en légère hausse. La priorité est portée sur le secteur de la médecine de prévention (poste de dépenses le plus élevé) avec des objectifs quant au nombre de visites médicales (et examens complémentaires) en nette augmentation pour 2012. Dans le même temps, des efforts d’optimisation des moyens dédiés au fonctionnement des réseaux « Service social et Santé et sécurité au travail » (anciennement Hygiène et sécurité) induisent une diminution des dépenses de ces 2 derniers secteurs.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 \3. Insertion des personnes handicapées : Les crédits relatifs à l’insertion des personnes handicapées et aux missions transversales sont reconduits au même niveau que 2011. L’évaluation du nombre d’actions dans ces secteurs reste stable. L’essentiel des actions menées en matière de handicap est financé par les crédits alloués en gestion dans le cadre de la convention avec le fonds d’insertion des personnes handicapées dans la fonction publique (FIPHFP).
 
@@ -4161,7 +4047,6 @@ Les crédits d'investissement de l'action 4 s'établissent pour 2012 à 0,25 M�
 Les effectifs de l’action 5 « Affaires financières et immobilières » sont ceux de la direction de l’évaluation de la performance et des affaires financières et immobilières, soit 466 ETPT (312 personnels administratifs, 129 personnels techniques et 1 agent du corps d’encadrement et d’application de la police nationale, 11 officiers de gendarmerie, 6 sous-officiers de gendarmerie et 7 volontaires de gendarmerie).
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 125 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -4200,7 +4085,6 @@ Marne), ainsi que les dépenses immobilières afférentes à ce site ;
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 #### DÉPENSES D’IMMOBILIER
 
@@ -4251,7 +4135,6 @@ Ces crédits recouvrent principalement les dépenses de contentieux relevant dir
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2012 JUSTIFICATION AU PREMIER EURO Programme n° 216 Conduite et pilotage des politiques de l’intérieur 127 -->
 
 a) Refus de concours de la force publique : les indemnisations devraient se poursuivre sur un rythme soutenu. L’augmentation, ces dernières années, du nombre de décisions d’octroi du concours n’a, en effet, pas permis de réduire la dépense en raison de l’augmentation du nombre de demandes d’expulsion non satisfaites. b) Attroupements : un certain nombre de dossiers d’indemnisation de dommages subis à la suite des dernières manifestations intervenues sur le territoire (manifestations dans les DOM…) sont encore à l’étude et donc susceptibles de faire l’objet d’indemnisations transactionnelles ou contentieuses. Il est cependant difficile, à ce stade, d’évaluer l’existence d’une responsabilité de l’État mais les conditions de réalisation de certains dommages et leur importance permettent de supposer que celle-ci est engagée et que la charge pourrait être importante, de nombreuses entreprises s'étant trouvées en cessation d'activité.  Il n’existe en revanche aucune lisibilité sur l’exercice sur lequel ces dépenses s’imputeront. c) Autres mises en cause de l’État : ce poste supporte le financement de l’ensemble des frais ne relevant pas d’une imputation spécifique au sein de l’action 6. C’est le cas du recours à des avocats constitués pour la défense de l’État dans les contentieux judiciaires concernant les étrangers, ainsi que du règlement des indemnisations amiables ou juridictionnelles et des frais de justice mis à la charge de l’État, dans tous les cas entrant dans le champ de compétence du ministère. d) Accidents de la circulation : ce secteur, encadré par la loi n°85-677 du 5 juillet 1985 dite loi « Badinter » tendant à l’amélioration de la situation des victimes d’accidents de la circulation et à l’accélération des procédures d’indemnisation, ainsi que par l’ordonnance n°59-76 du 7 janvier 1959 relative aux actions en réparation civile de l’État, ne devrait pas connaître d’évolution significative au vu des dossiers en cours de traitement. Il reste en moyenne stable nonobstant quelques dossiers coûteux intervenus en 2009 et 2010 et qui peuvent se représenter. L'enveloppe est répartie entre les services déconcentrés (secrétariats généraux pour l’administration de la police) pour le traitement des dossiers dont l’enjeu financier reste inférieur à 15 000 € et l’administration centrale, le parc automobile géré par les préfectures faisant l’objet d’une couverture assurantielle privée. L'enveloppe nécessaire pour les crédits de gestion centrale est évaluée à 2,5 M€ et celle pour les services déconcentrés à 6,5 M€. e) Litiges relatifs au droit des étrangers : la multiplication des instances contentieuses à l’échelon préfectoral comme ministériel et la conclusion de marchés d’avocats par les pôles interservices d’éloignement nécessaire pour assurer la représentation systématique de l’État devant la juridiction administrative de première instance et devant le juge des libertés et de la détention expliquent, pour une grande part, l’évolution à la hausse enregistrée ces dernières années et certainement à venir. Pour ces litiges, la priorité est donnée au paiement des indemnisations prononcées par jugement, compte tenu des conséquences financières résultant des retards de paiement (intérêts majorés, astreinte, procédure de paiement direct) ainsi qu’au règlement des transactions amiables dont l’intérêt est d’éviter à l’État les frais de procédure et les intérêts résultant de la durée de celles-ci. Le ministère s’efforce, par la mobilisation des acteurs de la dépense, à une meilleure maîtrise de celle-ci :
 
@@ -4264,7 +4147,6 @@ a) Refus de concours de la force publique : les indemnisations devraient se pour
 - assouplissement des conditions de recours à la procédure de transaction amiable et recours privilégié à celle-ci afin de limiter les intérêts moratoires ;
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques de l’intérieur Programme n° 216 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 - élaboration d’outils de suivi et de prévision des consommations locales visant à assurer une meilleure lisibilité de la dépense : mise en place d’une prévision budgétaire sur l’exercice, recensement des dossiers pouvant présenter un risque budgétaire pour l’État, élaboration de bilans d’exécution. Un système d’échanges réguliers avec les préfectures les plus concernées sur leurs besoins et leurs perspectives est également en place depuis 2007 ;
 
@@ -4285,7 +4167,6 @@ Les affaires dans lesquelles la protection fonctionnelle statutaire est accordé
 - frais irrépétibles que le fonctionnaire protégé a été condamné à payer.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 129 -->
 
 ## OPÉRATEURS
 
@@ -4316,7 +4197,6 @@ Les affaires dans lesquelles la protection fonctionnelle statutaire est accordé
 (1)  La réalisation 2010 reprend la présentation du RAP 2010. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLF 2012 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4345,7 +4225,6 @@ Le CNAPS est compétent à l’égard de l’ensemble des activités mentionnée
 Il se voit confier l’instruction, la délivrance et le retrait des autorisations des entreprises de sécurité privées, des agréments de leurs dirigeants et de leurs associés et des cartes professionnelles des salariés, en application de la loi du 12 juillet 1983. Il sera également compétent pour agréer les personnes pouvant pratiquer des palpations de sécurité lors des manifestations sportives, récréatives ou culturelles rassemblant plus de 300 spectateurs.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques de l’intérieur OPÉRATEURS Programme n° 216 131 -->
 
 ##### b) la discipline
 
@@ -4374,7 +4253,6 @@ Le CNAPS sera financé par une subvention de l’État inscrite sur le programme
 Le CNAPS sera installé à compter du 1er janvier 2012 et déployé par région au cours de l’année 2012. Jusqu’à la mise en place effective du CNAPS, les préfectures restent compétentes pour exercer leurs pouvoirs à l’égard des activités privées de sécurité, dans le cadre d’une convention de services conclue entre le ministre de l’intérieur et le président du CNAPS.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques de l’intérieur Programme n° 216 OPÉRATEURS PLF 2012 -->
 
 <!-- tableau id=p132-t144 pages=132 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -4399,7 +4277,6 @@ Le CNAPS sera installé à compter du 1er janvier 2012 et déployé par région 
 (1) La réalisation 2010 reprend la présentation du RAP 2010. Les effectifs nécessaires au fonctionnement du CNAPS ont été estimés à 214 ETP, répartis entre un service central (14 agents) et des implantations métropolitaines déconcentrées (200 agents). 100 personnes seront chargées de la police administrative et 100 assureront le contrôle des sociétés. Une dizaine d’agents issus de ces deux contingents rejoindra le service central pour constituer un échelon de recours des décisions locales.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 133 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -4510,7 +4387,6 @@ ENTRETIEN DES BATIMENTS DE L’ETAT
 ENTRETIEN DES BATIMENTS DE L’ETAT
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLF 2012 -->
 
 <!-- tableau id=p134-t171 pages=134 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -4559,7 +4435,6 @@ Deux actions du programme bénéficient de déversements de crédits : .  l’ac
 - un déversement externe à partir des crédits inscrits à l’action 6 « Commandement, ressources humaines et logistique » du programme « Police nationale », crédits ventilés au prorata des ETPT par action ;
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2012 Conduite et pilotage des politiques de l’intérieur ANALYSE DES COÛTS Programme n° 216 135 -->
 
 . l’action 5 « Affaires financières et immobilières » reçoit un déversement « externe » de crédits inscrits au  programme
 
@@ -4588,7 +4463,6 @@ Le programme est également à l’origine de six déversements de crédits vent
 -pour la mission « Administration générale et territoriale de l’État » : vers les programmes 307 (actions 1 à 4), et 232 (actions 2 et 5) ; - pour la mission « Sécurité civile » : vers le programme 161 (actions 1 à 4) ; - pour la mission « Relations avec les collectivités territoriales » : vers le programme 122 (action 2) ; - pour la mission « Sécurité » : vers le programme 176 (actions 1 à 5) ; - la mission « Outre-mer » : vers les programmes 123 (actions 1 à 8) et 138 « Emploi outre-mer » (actions 1 à 2) ;
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques de l’intérieur Programme n° 216 ANALYSE DES COÛTS PLF 2012 -->
 
 \6. un déversement des crédits de formation provenant de l’action 4 précitée : - vers la mission « Administration générale et territoriale de l’État » sur le programme 307 (action 1 à 4) et 232 (actions 2 et 5) ; - vers la mission « Sécurité civile »sur le programme 161 (actions 1 à 4); - vers la mission « Relations avec les collectivités territoriales » sur le programme 122 (action 2) ; - vers la mission « Outre-mer » sur les programmes 123 (actions 1 à 7) et 138 (actions 1 à 2). Par ailleurs, le programme « Conduite et pilotage des politiques de l’intérieur » est à l’origine de cinq déversements opérés par des affectations directes de crédits inscrits à l’action 4 « Pilotage des ressources humaines » :
 

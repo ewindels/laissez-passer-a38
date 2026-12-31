@@ -68,7 +68,6 @@ Note : le patrimoine moyen par âge évolue au même rythme que le PIB par actif
 ###### Source : France Stratégie, d’après le scénario de croissance central du Conseil d’orientation des retraites et le scénario de population central de l’Insee
 
 <!-- p. 2 -->
-<!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
 
 # INTRODUCTION
 
@@ -144,7 +143,6 @@ La seconde méthode consiste à partir des données de l’admi-nistration, en l
 \4. Piketty T. et Zucman G. (2014), « Capital is back: Wealth-income ratios in rich countries 1700-2010 », The Quarterly Journal of Economics, 129(3), p. 1255-1310. 5. Arrondel L., Masson A. et Verger D. (2008), « Le patrimoine en France : état des lieux, historique et perspectives », Économie et Statistique, n° 417-418. L’Insee pointe de son côté une légère hausse des inégalités de patrimoine, annulée ensuite par une légère baisse : voir Insee (2011), « Les inégalités de patrimoine s’accroissent entre 2004 et 2010 », Insee Première, n° 380, et Insee (2016), « Entre 2010 et 2015, les inégalités de patrimoine se réduisent légèrement », Insee Première, n° 1621. 6. Pour une présentation détaillée, voir Piketty T. (2011), « On the long-run evolution of inheritance: France 1820-2050 », The Quarterly Journal of Economics, 126(3), p. 1071-1131 ; Goupille J. (2016), « Combien ont coûté les réformes de l’impôt sur les successions et les donations mises en place en France depuis 2000 ? », Revue économique, vol. 67, n° 4, juillet.
 
 <!-- p. 4 -->
-<!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
 
 Le poids croissant des flux de transmissions relativement au revenu risque de conduire à ce que les positions sociales soient moins déterminées par l’effort mis par chacun à se former puis à travailler que par des rentes de situations héritées d’une génération à l’autre.
 
@@ -290,7 +288,6 @@ La taxe sur les transmissions d’assurance-vie. Depuis 1998, les assurances-vie
 \10. Enquête Actifs financiers 1992 et enquête Patrimoine 2010. 11. Voir annexe « Projections des transmissions jusqu’en 2070 ». 12. Les frais de notaire sont quant à eux assis sur la valeur totale de la succession et sont en général régressifs. Ils ne dépassent pas 1 % de la valeur du patrimoine, sauf dans les cas de partages successoraux complexes.
 
 <!-- p. 6 -->
-<!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
 
 La structure globale de la fiscalité des transmissions est restée relativement stable depuis une trentaine d’années, même si son barème a fait l’objet d’ajustements répétés. Le nombre de tranches et les taux pratiqués sont les mêmes depuis 1983, à l’exception des taux des deux dernières tranches qui ont été relevés en juillet 2011 (de 35 % à 40 % et de 40 % à 45 %). Le niveau des abatte-ments, soit le montant transmissible sans paiement d’impôt, a été revu à la hausse ou à la baisse par les différents gouver-nements (voir infra).
 
@@ -467,7 +464,6 @@ C40-50 C50-60 C60-70 C70-80 C80-90 C90-95 C95-99 C99-99,5 C99,5-99,9 > C99,9
 \14. Voir la décomposition de l’effet des réformes dans le document de travail associé, intitulé « Microsimulation de la fiscalité des successions (2006-2012) ».
 
 <!-- p. 8 -->
-<!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
 
 ### Des exonérations coûteuses qui profitent aux grosses transmissions
 
@@ -620,7 +616,6 @@ Plus généralement, la progressivité des droits de muta-tion est myope, car el
 \19. L’inégalité de patrimoine entre parents est peu étudiée, faute de données. Son évolution dépend du degré d’homogamie sociale dans la formation des couples, mais aussi des régimes matrimoniaux choisis et de la proportion de parents divorcés ; voir Frémeaux N. et Leturcq M. (2014), « Plus ou moins mariés : l’évolution du mariage et des régimes matrimoniaux en France », Économie et Statistique, n° 462-463, p. 125-151.
 
 <!-- p. 10 -->
-<!-- entete-page: LA NOTE D’ANALYSE JANVIER 2017 - N°51 -->
 
 Le système actuel des droits de mutation souffre donc de nombreuses limites. Il est peu redistributif. Il fait porter la moitié du prélèvement sur les individus sans enfant, avec des taux très élevés y compris pour des transmissions de montant faible. Il incite peu aux transmissions anticipées et la progressivité de l’impôt est mal construite. Compte tenu des enjeux économiques et démographiques des décennies à venir, il est souhaitable de réfléchir à une réforme structurelle de cette fiscalité.
 

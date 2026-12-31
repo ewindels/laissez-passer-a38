@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -106,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts à des États étrangers
 
@@ -121,7 +119,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLR 2019 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -162,7 +159,6 @@ La quatrième section est :
 Nature des crédits inscrits : les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Prêts à des États étrangers Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -213,7 +209,6 @@ L'écart entre le solde prévu et le solde réalisé provient de décaissements 
 Le solde est nul, conformément aux prévisions, en l'absence d'activité en 2019 sur cette section.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2019 -->
 
 ### RECETTES CONSTATÉES ET JUSTIFICATION DES ÉCARTS
 
@@ -246,14 +241,12 @@ Concernant les prêts à des États étrangers pour consolidation de dettes enve
 Il n'y a pas d'écart constaté ; aucune recette n'a été encaissée en 2019, conformément à la prévision de la LFI.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2019 ÉQUILIBRE DU COMPTE ET RECETTES Prêts à des États étrangers Mission 11 -->
 
 ### Justification de l’écart entre le montant des recettes constatées et le montant des recettes prévues au titre de la section n° 4
 
 Il n’y a pas d’écart constaté. L’absence de recette sur la section s’explique par le fait que le prêt à la Grèce ne sera remboursé qu’à partir de 2020. Les intérêts et commissions versées par la Grèce sont comptabilises en recettes non fiscales du budget général.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -294,7 +287,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2019 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Prêts à des États étrangers Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -318,7 +310,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2019 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -348,7 +339,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 851 -->
 
 # Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France
 
@@ -364,7 +354,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -398,7 +387,6 @@ Compte tenu de la multiplicité des secteurs d’intervention, de la grande vari
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2019 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -439,7 +427,6 @@ Différents facteurs exogènes, indépendants de l’activité du programme (év
 En 2019, l’indicateur se situe à 75 %. Quatre protocoles signés en 2017 dans quatre pays (Indonésie, Maroc, Sri Lanka et Tunisie) sont concernés par l’indicateur et trois sur quatre (Maroc, Sri Lanka et Tunisie) ont fait l’objet d’une imputation dans un délai de deux ans après la signature. Le protocole signé avec l’Indonésie devrait faire l’objet d’une imputation au 1er semestre 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -474,7 +461,6 @@ En 2019, l’indicateur se situe à 75 %. Quatre protocoles signés en 2017 dans
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2019 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 19 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -515,7 +501,6 @@ En 2019, l’indicateur se situe à 75 %. Quatre protocoles signés en 2017 dans
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -537,7 +522,6 @@ En 2019, l’indicateur se situe à 75 %. Quatre protocoles signés en 2017 dans
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2019 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -574,7 +558,6 @@ En 2019, l’indicateur se situe à 75 %. Quatre protocoles signés en 2017 dans
 Sur les 480,95 M€ de CP ouverts en LFI, 209,66 M€ ont fait l’objet d’une annulation en loi de finances rectificative pour tenir compte du décalage constaté entre la signature des protocoles et le rythme de déroulement des projets.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p022-t157 pages=22 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -610,7 +593,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Échéancier prévisionnel des CP sur les AE restant à couvrir au 31/12/2019
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2019 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 23 -->
 
 <!-- tableau id=p023-t133 pages=23 -->
 | AE restant à couvrir au 31/12/2019 | CP estimés en 2020 | CP estimés en 2021 | CP estimés en 2022 | CP estimés au-delà de 2022 |
@@ -623,7 +605,6 @@ Le volume des autorisations d’engagement sur années antérieures non couverte
 Par ailleurs, il faut noter que la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volant d’autorisations d’engagement non couvertes par des crédits de paiement.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -669,7 +650,6 @@ Le montant d’engagement présenté (200,75 M€ d'AE) résulte des engagements
 La consommation de CP représente 187,36 M€. Les principaux décaissements ont concerné les projets suivants : au Vietnam, la ligne pilote de transport ferré urbain de Hanoï (56,8 M€), au Sénégal, le TER reliant Dakar à Diamniadio (39,2 M€); au Maroc, le matériel roulant et les équipements pour le TGV Casablanca-Tanger (21,9 M€), en Côte d’Ivoire, l’alimentation en eau potable de la région de Gagnoa (12,4 M€), la fourniture de 30 locomotives électriques à l'ONCF (11,3 M€) et en Ukraine, la fourniture d’hélicoptères (10,2 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2019 services concourant au développement du commerce extérieur de la France Prêts à des États étrangers en vue de faciliter la vente de biens et de JUSTIFICATION AU PREMIER EURO Programme n° 851 25 -->
 
 Les écarts constatés entre la prévision et l’exécution s’expliquent par le fait que la concrétisation des intentions de financement liées à des opérations dans les États étrangers dépend de multiples facteurs exogènes (calendrier et priorités politiques du pays bénéficiaire, durée de la négociation, procédures de désignation des prestataires conformément aux règles locales, déroulement du projet lui-même) qui se répercutent sur les calendriers d’engagement et/ou de tirages.
 
@@ -682,7 +662,6 @@ Enfin, la DG Trésor a sollicité le Contrôle général économique et financie
 - le projet de tramway de Cuenca en Équateur.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 852 -->
 
 # Prêts à des États étrangers pour consolidation de dettes envers la France
 
@@ -698,7 +677,6 @@ Enfin, la DG Trésor a sollicité le Contrôle général économique et financie
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -729,7 +707,6 @@ La détérioration de l’indicateur de performance du programme traduit la situ
 ### INDICATEUR 1.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2019 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -758,7 +735,6 @@ L’indicateur s’est détérioré en 2019, pour atteindre 54 % (57 % en 2018),
 Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans une situation préoccupante de dette insoutenable, malgré les efforts consentis par le passé, et sont pour certains revenus à leur niveau d’endettement antérieur à l’initiative PPTE. Ces pays doivent aujourd’hui mener des politiques de réendettement prudentes, tant en termes de montant que de niveau de concessionnalité. Inversement, seuls quatre pays sur le périmètre (Madagascar, Ouganda, Rwanda et Sénégal) présentaient en 2019 un faible risque de surendettement. Cette dégradation générale de la soutenabilité de la dette est en partie due à la volatilité des cours des matières premières, ainsi qu’à des évènements climatiques et sécuritaires, mais également à des dérapages budgétaires, à la variation des taux de change ou encore au recours à des financements externes auprès du secteur privé ou d’autres créanciers souverains non membres du Club de Paris, afin de financer le développement.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -791,7 +767,6 @@ Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans un
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2019 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 31 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -830,7 +805,6 @@ Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans un
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -852,7 +826,6 @@ Plusieurs pays bénéficiaires de l’initiative PPTE apparaissent ainsi dans un
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2019 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -890,7 +863,6 @@ En loi de règlement, le solde 2019 débiteur de la mission « Prêts à des É
 En l'absence de dépenses, constatée en cours d'année, l'intégralité des crédits ouverts sur ce programme en loi de finances initiale a été annulée dans la loi n° 2019-1270 du 2 décembre 2019 de finances rectificative pour 2019.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p034-t157 pages=34 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -924,7 +896,6 @@ En l'absence de dépenses, constatée en cours d'année, l'intégralité des cr�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2019 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -952,7 +923,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 En 2019, aucune dépense n'a donc été constatée sur le programme. L’annulation de 245,4 M€ en AE et CP de crédits en LFR est liée au report du traitement au Club de Paris de la dette de la Somalie, du Zimbabwe et du Yémen et de l'annulation du traitement de la dette du Congo.
 
 <!-- p. 37 -->
-<!-- entete-page: PROGRAMME 853 -->
 
 # Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers
 
@@ -967,7 +937,6 @@ En 2019, aucune dépense n'a donc été constatée sur le programme. L’annulat
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -992,7 +961,6 @@ Outre les programmes du présent compte de concours financiers (programmes 851, 
 Dans la mesure où le présent programme du compte spécial participe au financement d’instruments d’intervention similaires à ceux mis en place par l’AFD à partir du programme 110, voire dans certains cas cofinancés par le programme 110, ses performances ne peuvent être isolées. De ce fait, il a été décidé que les objectifs structurants définis dans le cadre du programme 110, ainsi que les indicateurs de performance correspondants, seraient communs aux deux programmes et intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2019 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 39 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1027,7 +995,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1067,7 +1034,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2019 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1100,7 +1066,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p042-t157 pages=42 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1134,7 +1099,6 @@ Dans la mesure où le présent programme du compte spécial participe au finance
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2019 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1168,7 +1132,6 @@ En 2019, la consommation de crédits de paiement s’est établie à 240 M€, q
 L’écart entre les CP prévus en LFI et l’exécution provient d’un moindre décaissement des projets financés par l’AFD grâce aux crédits du programme 853. Ces crédits correspondent en effet à des prêts très concessionnels qu’a octroyés l’AFD à des pays en développement. Les prêts de l’AFD aux pays en développement sont décaissés plus ou moins rapidement en fonction de l’avancée concrète des projets (études préalables, avancée des travaux, etc.). Les crédits budgétaires du programme 853 sont eux-mêmes décaissés selon le rythme de décaissement de l’AFD et correspondent aux prévisions d’avancement des projets sur le terrain. En 2019, l’AFD a significativement surestimé sa vitesse de décaissement, conduisant à un besoin de CP moindre. Cet écart sera a priori rattrapé les années suivantes au fur et à mesure des décaissements.
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 854 -->
 
 # Prêts aux États membres de l'Union européenne dont la monnaie est l'euro
 
@@ -1183,7 +1146,6 @@ L’écart entre les CP prévus en LFI et l’exécution provient d’un moindre
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 BILAN STRATÉGIQUE PLR 2019 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1202,7 +1164,6 @@ L’action du FESF et du MES s'est substituée aux prêts bilatéraux du program
 Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement en capital de la Grèce, attendu en 2020.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2019 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 47 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1237,7 +1198,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2019 -->
 
 ### 2018 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1276,7 +1236,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2019 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1310,7 +1269,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLR 2019 -->
 
 <!-- tableau id=p050-t157 pages=50 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1344,7 +1302,6 @@ Aucun mouvement n’est à prévoir sur ce compte avant le premier remboursement
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2019 + reports 2018 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2019 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 51 -->
 
 ### JUSTIFICATION PAR ACTION
 

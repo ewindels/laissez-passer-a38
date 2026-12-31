@@ -320,7 +320,6 @@ Le Conseil des prélèvements obligatoires (CPO) n’est pas compétent pour app
 ##### La fiscalité de l’énergie au double défi des incertitudes géopolitiques et de la décarbonation
 
 <!-- p. 14 -->
-<!-- entete-page: 12 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Bien que confrontée à ce double défi des incertitudes géopolitiques et de la décarbonation, la fiscalité de l’énergie reste d’abord guidée par des logiques de rendement budgétaire et de soutien sectoriel, et peu adaptée à la prise en charge à court terme d’une fonction de lissage des prix ou à plus long terme de considérations climatiques.
 
@@ -331,7 +330,6 @@ Malgré ces nombreux tarifs réduits qui placent la France dans la moyenne de l�
 L’utilisation de l’accise à des fins, non plus conjoncturelles de lissage des prix mais structurelles de politique climatique, connaît également des limites. La composante carbone devait constituer l’outil central de la transformation de cette taxation en un instrument d’incitation à la transition énergétique. Introduite en 2014, elle visait à faire converger progressivement la fiscalité énergétique vers une tarification explicite du CO₂, avec une trajectoire ascendante programmée jusqu’en 2030. Cette trajectoire a toutefois été interrompue en 2019, à la suite des mouvements de contestation sociale. Cet évènement rappelle que la première difficulté de mise en œuvre d’une politique climatique utilisant principalement le levier du renchérissement du prix du carbone est l’acceptabilité de son effet sur le niveau de vie qu’elle entraîne.
 
 <!-- p. 15 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 13 -->
 
 À l’échelle européenne, les systèmes d’échange de quotas d’émission (SEQE ou ETS, en anglais) constituent les vecteurs à privilégier pour augmenter la tarification du carbone sans dégrader la position compétitive de la France dans le marché intérieur.
 
@@ -344,21 +342,18 @@ Le champ de la tarification européenne est en outre appelé à s’élargir ave
 Les fluctuations des prix de l’énergie à court terme ont des effets complexes sur les finances publiques qui dépendent notamment de la réaction de la politique monétaire et des mesures discrétionnaires prises par les autorités budgétaires. Les effets spécifiques de la hausse du prix du pétrole sont différents pour la TVA, assise sur les valeurs vendues et qui augmente donc avec les prix, et pour l’accise, fondée sur les quantités mises à la circulation, dont le produit diminue en cas d’inflation en raison de la diminution de la demande en volume que celle-ci entraîne. Sous l’hypothèse du maintien des prix à leur niveau de mi-mai 2026 et d’une réaction de la demande comparable à celle observée lors du précédent choc de 2022-2023, ces deux effets entraîneraient une hausse du rendement de la fiscalité de l’énergie limitée à 0,2 Md€ en année pleine, soit moins de 0,4 % des recettes totales. Après bouclage macroéconomique et avant les mesures de soutien aux ménages et aux entreprises et les dépenses militaires supplémentaires liées à la crise au Moyen-Orient, l’effet global sur les finances publiques serait fortement négatif, à hauteur de 4,4 Md€ en 2026 selon le Gouvernement, même en faisant l’hypothèse d’un retour du prix du pétrole à 80 $/baril à la fin de l’année.
 
 <!-- p. 16 -->
-<!-- entete-page: 14 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les modifications attendues de la structure énergétique française (mix énergétique et niveau de consommation) auront des impacts beaucoup plus importants à terme sur les recettes fiscales adossées à l’énergie : en utilisant des hypothèses préliminaires de la SNBC 3, la direction générale du Trésor prévoit – à tarifs fiscaux constants – une baisse des recettes nettes d’accise sur les énergies de 7 à 10 Md€ en 2030 et de 15 à 30 Md€ en 2050. Cette baisse porterait principalement sur le secteur du transport. Ces projections devraient être complétées par une analyse de l’évolution des recettes de TVA et par un bouclage macro-économique tenant compte des effets sur l’activité de la transition écologique.
 
 Les marchés carbone européens offrent des relais de recettes, mais de façon transitoire. Pour le premier, la France perçoit une part relativement faible des recettes issues des enchères (6,1 % pour les quotas généraux, 11,3 % pour l’aviation), en raison d’un mix électrique déjà décarboné. En projetant les volumes de quotas alloués à la France à l’horizon 2030 et en retenant un prix entre 110 et 200 € par tonne de CO2, les recettes du premier marché carbone pourraient atteindre 2,6 à 4,8 Md€ en 2030, soit un gain de 1,8 à 4 Md€ par rapport à 2019. Pour le second marché carbone, la France bénéficiera d’une clé de répartition de 16,1 % des recettes. Sur la base des quotas prévus à l’enchère et d’un scénario de prix central de 60 €/tCO₂ (avec une fourchette 40-70 €), les recettes françaises pourraient atteindre 7,3 Md€ en 2030 (entre 4,9 et 8,5 Md€ selon les scénarios de prix) dans l’hypothèse d’un maintien du calendrier de diminution des quotas gratuits. Ainsi, les recettes issues des marchés carbone sont incertaines mais pourraient être comparables aux pertes attendues de recettes d’accise à l’horizon 2030. Elles ne peuvent toutefois pas être considérées comme un substitut durable à la baisse attendue de la fiscalité de l’énergie : les recettes de quotas sont par nature destinées à diminuer à mesure que la transition réussit. En outre, ces recettes issues des marchés carbone doivent être depuis 2024 intégralement fléchées sur des dépenses publiques pour le climat, notamment à des fins d’accompagnement de la transition pour les ménages et les entreprises les plus exposées. Ce fléchage peut prendre ou non la forme d’une affectation. En France, les recettes de quotas carbone affectées représentaient un tiers du total en 2024.
 
 <!-- p. 17 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 15 -->
 
 Une grande partie des entreprises concernées par la diminution des quotas gratuits du premier marché carbone et la mise en place du second bénéficient de tarifs réduits d’accise sur les carburants, le gaz ou l’électricité. En outre, le MACF a vocation à se substituer progressivement aux quotas gratuits alloués aux secteurs les plus exposés, mais suscite des inquiétudes des industriels tant sur sa complexité de gestion que sur ses risques de contournement et sur ses effets sur la compétitivité à l’exportation hors Union européenne pour les entreprises transformant en Europe des intrants frappés par le MACF. Des ajustements récents, notamment l’introduction d’un seuil d’exemption fondé sur la masse annuelle d’importations, visent à alléger les contraintes administratives. Certains secteurs industriels concernés (aluminium notamment) considèrent que ces modifications ne répondent pas à leurs inquiétudes et demandent le maintien des quotas gratuits tant que le MACF n’a pas fait la preuve de son efficacité. En réponse, la Commission a ouvert des discussions sur une possible extension du MACF vers certains produits aval et une diminution plus progressive des quotas gratuits.
 
 À horizon 2030, le déploiement du second marché carbone européen se traduirait également, selon des projections effectuées par le Commissariat général au développement durable (CGDD), par une hausse du prix des énergies fossiles et une augmentation du taux d’effort énergétique moyen des ménages représentant 0,3 point de leur revenu, mais ce taux d’effort diminuerait globalement de 1,4 point grâce à la baisse de la consommation d’énergie et à la substitution des carburants par une source d’énergie moins taxée, l’électricité. Par ailleurs, les ménages qui n’investiraient pas dans l’amélioration de l’efficacité énergétique de leur chauffage ou l’électrification de leur véhicule automobile ou ne réduiraient pas leur consommation verraient leur taux d’effort énergétique augmenter. De fortes incertitudes entourent toutefois ces projections (hypothèses de prix, rythme d’électrification, comportements de consommation). Elles illustrent néanmoins l’intérêt d’accompagner la mise en œuvre du second marché européen par des aides budgétaires à l’investissement des ménages plutôt que par une baisse générale de la composante carbone de l’accise sur l’énergie qui enverrait un signal-prix en sens contraire. Le Fonds social pour le climat (FSC) de l’Union européenne créé pour amortir l’impact social du signal-prix en finançant des mesures nationales ciblant les ménages et micro-entreprises vulnérables pourra être mobilisé à cet effet.
 
 <!-- p. 18 -->
-<!-- entete-page: 16 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Trois orientations pour concilier accompagnement de la transition énergétique, compétitivité économique, équilibre des finances publiques et acceptabilité sociale
 
@@ -369,12 +364,10 @@ Afin de concilier accompagnement de la transition énergétique, compétitivité
 À moyen terme, il convient de réduire les incohérences de la fiscalité afin de ne pas entraver la transition énergétique. Cela passe par une révision des taux normaux de l’accise pour aligner la fiscalité du diesel sur celle de l’essence, par une hausse de la fiscalité des combustibles fossiles et une baisse de celle de l’électricité ainsi que par un réexamen graduel des dépenses fiscales favorables aux énergies fossiles. Il s’agit ici moins de faire jouer un rôle incitatif à la fiscalité énergétique que d’éviter qu’elle n’envoie un signal-prix contraire à celui des marchés carbone. Afin de prévenir toutefois un cumul de mesures qui fragiliserait certains ménages et certaines entreprises, ces dispositions devront être mises en œuvre progressivement, après l’entrée en vigueur du second marché carbone et la sixième période de déploiement des certificats d’économies d’énergie telle que résultant du décret du 30 octobre 2025 pour celles qui concernent les ménages, et en prenant en compte pour les entreprises leur exposition internationale et la maturité des alternatives technologiques aux énergies fossiles. Le déploiement du second marché carbone devra en outre être accompagné par des aides à l’investissement qui favoriseront la transition énergétique, tout en réduisant la vulnérabilité aux chocs sur les prix des énergies fossiles.
 
 <!-- p. 19 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 17 -->
 
 La mise en œuvre de l’ensemble de ces mesures laisserait subsister une perte d’accise sur l’énergie à l’issue de la transition énergétique, dont rien ne permet d’affirmer qu’elle puisse être compensée spontanément par d’autres effets de la transition énergétique. Pour y faire face, les autorités publiques ne pourront se reposer sur un seul instrument. Elles devront combiner une diminution des dépenses publiques, la sollicitation d’autres impositions portant sur les usages de l’énergie, sur d’autres produits dont la demande est peu élastique au prix ou plus globalement sur la consommation. Un arbitrage explicite et précoce permettrait de créer un cadre prévisible pour les ménages et les entreprises.
 
 <!-- p. 21 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 19 -->
 
 # Synthèse des constats
 
@@ -391,7 +384,6 @@ Constat n° 4 : Les mesures fiscales ne sont pas des outils pertinents de compen
 Constat n° 6 : Lorsque les prix de l’énergie hors taxes augmentent, le rendement de l’accise diminue en raison de la baisse de consommation en réaction à la hausse des prix, tandis que les recettes de TVA progressent. En faisant l’hypothèse d’un maintien du prix à son niveau de la mi-mai 2026 et en appliquant les élasticités de la consommation au prix constatées lors du précédent choc de 2022-2023, l’effet de la hausse du prix du pétrole sur la fiscalité des carburants serait de l’ordre de 200 M€ en année pleine. L’effet global sur les finances publiques serait fortement négatif, à hauteur de 4,4 Md€ en 2026 selon le Gouvernement, avant prise en compte des mesures de soutien aux ménages et aux entreprises et des dépenses militaires supplémentaires,
 
 <!-- p. 22 -->
-<!-- entete-page: 20 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### et sous l’hypothèse d’un retour du prix du pétrole à 80 $/baril à la fin de l’année.
 
@@ -410,12 +402,10 @@ Constat n° 12 : La structure actuelle des taux normaux de l’accise sur les é
 ##### Constat n° 13 : L’électrification du parc automobile se traduira par une baisse des externalités négatives liées à l’usage de la route, notamment en matière de pollution atmosphérique, mais aussi par une baisse de la couverture de ces externalités, compte tenu de la diminution de la fiscalité.
 
 <!-- p. 23 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 21 -->
 
 Constat n° 14 : Une différenciation des tarifs d’accise sur l’électricité des particuliers en fonction de l’usage n’est pas souhaitable pendant la transition. À plus long terme, elle nécessiterait une base juridique européenne et des évolutions technologiques des compteurs.
 
 <!-- p. 25 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 23 -->
 
 # Synthèse des recommandations
 
@@ -436,14 +426,12 @@ Recommandation n° 5 : Engager, à l’échéance de l’actuelle période de d�
 Recommandation n° 6 : Pour améliorer l’acceptabilité de la transition énergétique sans freiner son rythme, accompagner la mise en œuvre du second marché carbone européen d’aides directes à l’investissement des ménages plutôt que par une baisse de la fiscalité de l’énergie.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### À long terme
 
 Recommandation n° 7 : Définir une stratégie à long terme pour faire face aux pertes d’accise liées à la sortie des énergies fossiles en combinant une diminution des dépenses publiques avec la sollicitation d’autres impositions portant sur les usages de l’énergie, sur d’autres produits dont la demande est peu élastique au prix ou plus globalement sur la consommation.
 
 <!-- p. 27 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 25 -->
 
 # Introduction
 
@@ -454,7 +442,6 @@ Dans ce contexte, le Conseil des prélèvements obligatoires (CPO) entend poursu
 [^1]: 1 Institut Montaigne, Les Français face à la crise énergétique, avril 2026
 
 <!-- p. 28 -->
-<!-- entete-page: 26 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Encadré 1 : Les principaux rapports récents abordant la fiscalité de l’énergie
 
@@ -463,7 +450,6 @@ Dans ses rapports de 2019 et 20222, le CPO concluait que, malgré l’introducti
 2 CPO, La fiscalité environnementale au défi de l’urgence climatique, 2019. CPO, Redistribution, innovation, lutte contre le changement climatique : trois enjeux fiscaux majeurs en sortie de crise sanitaire, 2022. 3 Conseil économique, social et environnemental, rapport de la convention citoyenne pour le climat, 2021. 4 Cour des comptes européenne, Taxation de l’énergie, tarification du carbone et subventions à l’énergie, 2022. 5 IGF, Adaptation de la fiscalité aux exigences de la transition écologique, 2023. 6 Pisani-Ferry J. & Mahfouz S., Les incidences économiques de l’action pour le climat, mai 2023. 7 Direction générale du Trésor, Les enjeux économiques de la transition vers la neutralité carbone, novembre 2023 et janvier 2025. 8 Cour des comptes, La place de la fiscalité dans la politique énergétique et climatique française, référé et observations définitives, 2024.
 
 <!-- p. 29 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 27 -->
 
 Le rendement de l’ensemble des prélèvements sur les produits énergétiques9 représente, sur la période 2017-2024, entre 50 et 60 Md€ (59,7 Md€ en 2024) par an. Ce rendement est très concentré sur l’accise sur les énergies (39,5 Md€ en 2024) et sur la TVA (17,6 Md€ en 2024).
 
@@ -478,7 +464,6 @@ Il s’appuie sur des échanges avec les différentes administrations concernée
 [^9]: 9 Accise, TVA, octroi de mer, CTA, TIRUERT, CPSSP, à l’exclusion des taxes sur les producteurs et distributeurs d’énergie.
 
 <!-- p. 31 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 29 -->
 
 # Chapitre I - La fiscalité de l’énergie au
 
@@ -491,7 +476,6 @@ La décarbonation de l’énergie utilisée par les ménages et par les entrepri
 La diminution et la décarbonation de la consommation énergétique ont commencé en France dès le premier choc pétrolier de 1973 qui a conduit à la fixation d’un objectif de réduction de 25 % de la consommation énergétique unitaire des bâtiments, pour tenir compte de l’évolution des prix des énergies fossiles et dans une perspective de souveraineté nationale. Elle a connu une impulsion nouvelle avec le développement des politiques de lutte contre le changement climatique. La forte volatilité du prix des énergies fossiles dans un contexte de tensions géopolitiques multiples renforce aujourd’hui l’intérêt économique de l’électrification, tout en limitant les capacités d’investissement des ménages et des entreprises les plus exposés.
 
 <!-- p. 32 -->
-<!-- entete-page: 30 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 1.1. Réduction et décarbonation de la consommation énergétique sont déjà engagées, pour de multiples raisons
 
@@ -504,7 +488,6 @@ La quantité d’énergie consommée en France n’évolue pas de manière liné
 Note : Les données publiées par le service des données et études statistiques (SDES) corrigées des variations climatiques ne sont disponibles qu’à partir de 1990. Source : Données SDES, Bilan énergétique de la France pour 2024.
 
 <!-- p. 33 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 31 -->
 
 Le premier choc pétrolier (1973-1975) interrompt brutalement la dynamique héritée des Trente Glorieuses. La hausse du prix du pétrole provoque un ralentissement de la consommation finale d’énergie et, surtout, engage un mouvement durable de baisse de l’intensité énergétique. Si la consommation d’énergie finale repart fortement à la hausse dans les années qui suivent, elle baisse à nouveau à la suite du second choc pétrolier (1979-1983), pour atteindre un niveau proche de celui connu après le premier choc. Après le contre-choc de la seconde moitié des années 1980, les années 1990 et la première partie des années 2000 correspondent à une phase de reprise de la consommation finale d’énergie. La consommation d’énergie continuera d’augmenter jusqu’à atteindre son pic en 2004.
 
@@ -517,7 +500,6 @@ L’évolution de la quantité d’énergie consommée sur la période 1970–20
 Le premier choc pétrolier a en effet provoqué une réévaluation de la dépendance aux produits pétroliers importés. Le programme électronucléaire français s’accélère avec le plan Messmer du 6 mars 1974, modifiant durablement l’architecture de l’offre d’énergie et, à terme, la structure de la consommation finale par substitution d’électricité à certains usages thermiques.
 
 <!-- p. 34 -->
-<!-- entete-page: 32 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Ainsi, si en 1970, la part des énergies fossiles représentait 84,1 % de la consommation finale d’énergie, cette part a progressivement diminué et est revenue à 60,0 % en 2024. Cette baisse de la part du charbon et du pétrole s’est faite principalement au profit de l’électricité (24,6 % en 2024 contre 8,7 % en 1970) mais aussi du gaz naturel (16,8 % en 2024, contre 4,8 % en 1970) malgré une baisse dans la période récente. Cette déformation du bouquet final est d’abord l’empreinte de la stratégie d’indépendance énergétique et des prix relatifs post-chocs, bien en amont de la contrainte carbone. Cette question d’indépendance énergétique retrouve une forte actualité depuis 2022 dans un contexte de tensions géopolitiques accrues.
 
@@ -526,7 +508,6 @@ Ainsi, si en 1970, la part des énergies fossiles représentait 84,1 % de la con
 Source : Données SDES, Bilan énergétique de la France en 2024.
 
 <!-- p. 35 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 33 -->
 
 ##### 1.1.3. Une mutation de l’économie en lien avec les modifications observées de consommation d’énergie
 
@@ -537,7 +518,6 @@ Cette transformation structurelle pèse à la baisse sur l’intensité énergé
 [^10]: 10 L'ADEME recense 352 data centers en activité en France. Leur consommation électrique totale est de 10 térawattheures (TWh) par an. Pour rappel, 1 TWh équivaut à 1 milliard de KWh. En 2025, la consommation électrique totale en France s’élevait à 449 TWh. Les data centers représentent donc à eux seuls 2,2 % de cette consommation annuelle, soit l’équivalent de l’électricité consommée par 9 à 10 agglomérations de plus de 100 000 habitants pendant un an.
 
 <!-- p. 36 -->
-<!-- entete-page: 34 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 3 : La consommation énergétique finale en France métropolitaine par secteur d’activité de 1970 à 2024
 
@@ -554,7 +534,6 @@ S’agissant de la consommation d’énergie, le HCC met en évidence des mécan
 [^11]: 11 Haut conseil pour le climat, Relancer l’action climatique face à l’aggravation des impacts et à l’affaiblissement du pilotage, rapport annuel 2025
 
 <!-- p. 37 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 35 -->
 
 L’année 2023 confirme que la demande d’énergie recule sous l’effet combiné des prix, des arbitrages de réduction de consommation et d’un contexte industriel sous contrainte. Le HCC note, pour l’ensemble du système énergétique, une consommation d’électricité toujours inférieure à la moyenne pré-Covid, une fois les effets climatiques neutralisés. Il insiste aussi sur l’effet-prix, en particulier dans l’industrie, pour expliquer la moindre demande, en notant que les politiques climatiques jouent un rôle d’appoint mais ne dominent pas l’explication de court terme.
 
@@ -563,7 +542,6 @@ Parmi les politiques publiques d’incitation à la décarbonation, plusieurs é
 [^12]: 12 A. Dechezleprêtre, D. Nachtigall, F. Venmans, The joint impact of the European Union emissions trading system on carbon emissions and economic performance (2023), Journal on environmental economics and management, vol. 118. J. Colmer, R. Martin, M. Muûls (2025), Does pricing carbon mitigate climate change ? Firm -level evidence from the European union trading system, The review of economic studies, vol. 92.3.
 
 <!-- p. 38 -->
-<!-- entete-page: 36 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 1.2. Une évolution appelée à s’accélérer dans un contexte de volatilité des prix de l’énergie
 
@@ -578,7 +556,6 @@ Dans le cadre du Pacte vert pour l’Europe, l’Union européenne a fixé pour 
 [^13]: 13 Cf. Adrien Bilal et Diego R. Känzig (2026) – The macroeconomic impact of climate change – Global versus local temperature – The Quaterly Journal of Economics – Vol. 141 Isssue 2. A. Delahais et A. Robinet (2023), Coût de l’inaction face au changement climatique en France : que sait-on ?, France stratégie, document de travail n° 2023-1 14 Banque de France, rapport sur la stabilité financière, 2025
 
 <!-- p. 39 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 37 -->
 
 \2050. Afin de planifier l’atteinte de ces objectifs, chaque pays doit faire parvenir à la Commission européenne un plan national intégré énergie-climat à jour. Le plan français est construit à partir de trois documents :
 
@@ -593,7 +570,6 @@ Dans le cadre du Pacte vert pour l’Europe, l’Union européenne a fixé pour 
 Le troisième Plan national d’adaptation au changement climatique (PNACC-3), présenté officiellement le 10 mars 2025, est le document de référence pour l’adaptation. Il se fonde sur une trajectoire de réchauffement dite « de référence » – environ +4 °C en France métropolitaine à l’horizon 2100. Pour l’atténuation des émissions de gaz à effet de serre, le cadre juridique reste aujourd’hui la Stratégie nationale bas-carbone de deuxième génération (SNBC-2), adoptée en 2020. C’est elle qui fixe les budgets carbone 2019-2023, 2024-2028 et 2029-2033 et la trajectoire vers la neutralité carbone en 2050. Un projet de SNBC-3 a été mis en consultation le 12 décembre 2025. À ce stade, cependant, la SNBC-3 reste un projet avancé mais non encore adopté par décret. La Programmation pluriannuelle de l’énergie (PPE) détaille la trajectoire du système énergétique (mix, capacités, consommation). La troisième PPE (PPE-3) couvrant 2025-2030 et 2031-2035 a été publiée le 12 février 2026.
 
 <!-- p. 40 -->
-<!-- entete-page: 38 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, le Plan national intégré énergie-climat (PNIEC) est la traduction, vis-à-vis de l’Union européenne, de l’ensemble de cette stratégie. Le premier PNIEC français datait de 2019. La version finale actualisée du PNIEC 2021-2030 de la France a été transmise à la Commission européenne en juillet 2024.
 
@@ -608,7 +584,6 @@ Pour que la France suive une trajectoire compatible avec la neutralité carbone,
 [^15]: 15 Jean Pisani-Ferry & Selma Mahfouz, France Stratégie, « Les incidences économiques de l’action pour le climat », 2023
 
 <!-- p. 41 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 39 -->
 
 Les scénarios prospectifs énergie-climat-air proposent des trajectoires AME et AMS différentes, notamment en ce qui concerne la quantité d’énergie consommée : à horizon 2050, l’écart de consommation d’énergie entre ces deux scénarios est de près de 11%.
 
@@ -641,7 +616,6 @@ Ces différences en termes de quantité consommée d’énergie s’accompagnent
 [^16]: 16 Le scénario AMS présente un niveau de consommation énergétique supérieur à celui du scénario AME à horizon 2030, car la SNBC 3 intègre une trajectoire de réindustrialisation de la France, à laquelle s'ajoute le déploiement des centres de données sur le territoire national.
 
 <!-- p. 42 -->
-<!-- entete-page: 40 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p042-t121 pages=42 -->
 - **Titre** : Tableau n° 3 : Mix-énergétique de la consommation finale à horizon 2050 selon les scénarios AME et AMS
@@ -665,7 +639,6 @@ Constat n° 1 : La décarbonation de l’énergie a commencé dès le choc pétr
 Le budget carbone 2019-2023 fixé par la SNBC-2 a été globalement respecté. Au terme de la période, tous les secteurs sont en avance sur la trajectoire à l’exception des déchets.
 
 <!-- p. 43 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 41 -->
 
 ##### Graphique n° 4 : émissions carbone annuelles en millions de tonnes équivalent CO2
 
@@ -702,7 +675,6 @@ Source : Citepa
 La période 2019-2023 a cependant été marquée par des événements exceptionnels favorisant le respect de la trajectoire. L’épidémie de Covid-19 a entraîné à la fois une rétraction inédite de la consommation et une forte baisse des prix pour toutes les sources d’énergie. Le début de la guerre en Ukraine a correspondu à une période d’indisponibilité de plusieurs centrales nucléaires d’EDF et des conditions de sécheresse limitant la production hydro-électrique, la conjonction de ces trois circonstances ayant pour effet de propulser les prix de toutes les énergies à des niveaux très élevés. Malgré les dispositifs importants de soutien des ménages et des entreprises mis en place par le Gouvernement, ce signal-prix s’est traduit par une diminution de la consommation.
 
 <!-- p. 44 -->
-<!-- entete-page: 42 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 5 : Prix de marché de l’électricité en gros en France et du pétrole (brent) – mai 2021/mai 2026
 
@@ -713,7 +685,6 @@ Les budgets carbone 2024-2028 et 2029-2033, envisagés dans le cadre du projet d
 La nouvelle hausse des prix des énergies fossiles enregistrée à la fin du premier trimestre 2026 dans le contexte de la guerre au Moyen-Orient, contrairement à l’épisode de 2022-2023, n’a pas affecté de façon importante le prix de l’électricité en France, les capacités de production d’origine nucléaire et hydraulique étant pleinement disponibles. Si elle durait, elle pourrait donc renforcer les incitations à la décarbonation par une réduction de la consommation comme en 2022-2023, mais aussi potentiellement par des effets de substitution, compte tenu de l’évolution différenciée des prix de l’électricité et des énergies fossiles.
 
 <!-- p. 45 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 43 -->
 
 ## 2. Une fiscalité de rendement peu adaptée à des objectifs de décarbonation et de stabilisation des prix
 
@@ -730,7 +701,6 @@ Les droits d’accise sur l’énergie ont été conçus principalement autour d
 L’évolution de cette taxe a conduit à y intégrer de nouveaux objectifs, pouvant néanmoins entrer en contradiction entre eux.
 
 <!-- p. 46 -->
-<!-- entete-page: 44 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En premier lieu, un ensemble de régimes d’exonérations et tarifs particuliers et réduits a été prévu pour soutenir divers secteurs économiques (transport, bâtiment et travaux publics, agriculture, etc.).
 
@@ -747,7 +717,6 @@ Une composante carbone a été introduite dans les tarifs des taxes sur les éne
 [^17]: 17 Décision n° 2009-599 DC du 29 décembre 2009. Cf. supra.
 
 <!-- p. 47 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 45 -->
 
 En troisième lieu, pour clarifier les circuits de financement de l’électrification, l’accise a été révisée à plusieurs reprises ces dernières années pour y intégrer d’anciennes taxes ou dispositifs budgétaires, dans une logique de simplification de la taxation de l’énergie et de sécurisation juridique de sa structure au regard du droit de l’Union européenne.
 
@@ -760,7 +729,6 @@ En dernier lieu, l’accise sur les énergies a été mobilisée pour répondre 
 [^18]: 18 Directive (UE) 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d’accise (refonte). 19 CJUE, Messer France SAS c/France, affaire C-103/17.
 
 <!-- p. 48 -->
-<!-- entete-page: 46 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La taxe sur la valeur ajoutée (TVA) s’applique en outre à toutes les ventes de produits énergétiques, y compris pour des prestations portant sur des produits non soumis à l’accise (vente de bois de chauffage, de chaleur commercialisée, etc.)20. Le taux de TVA applicable est de 20 % du prix de vente (intégrant le montant de l’accise), sauf en Corse et dans les territoires ultramarins où certains taux réduits ou exonérations sont appliqués. En outre-mer, la TVA sur les produits pétroliers n’est pas applicable mais l’octroi de mer et l’octroi de mer régional s’y appliquent sur l’ensemble des produits pétroliers importés et vendus dans ces territoires. Leur taux sont définis par chaque collectivité.
 
@@ -771,7 +739,6 @@ La CTA, due sur les tarifs des réseaux de gaz et d’électricité depuis 2004,
 20 Article 78 de la directive 2006/112/CE relative au système commun de taxe sur la valeur ajoutée de l’Union européenne. 21 Les sociétés Accorinvest et Société Générale ont contesté devant le juge administratif la conformité au droit communautaire de ce prélèvement, en considérant qu’il s’agissait d’une taxe indirecte supplémentaire sur les produits soumis à l’accise du fait de l’existence d’un mécanisme légal de répercussion de cet impôt sur le consommateur final d’électricité. Le Tribunal de l’UE a cependant conclu le 28 janvier 2026 que l’existence de ce mécanisme ne suffisait pas à rendre ce prélèvement contraire au droit communautaire.
 
 <!-- p. 49 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 47 -->
 
 M. Roland Lescure, a fait part du souhait du Gouvernement de diminuer d’environ un quart la CTA.
 
@@ -786,7 +753,6 @@ L’imposition forfaitaire sur les entreprises de réseaux (IFER) est une taxe d
 Deux nouveaux prélèvements sont entrés en vigueur en 2026. La politique publique française en matière d’électricité vise plusieurs objectifs dont la conciliation s’avère en pratique difficile : garantir une alimentation en électricité stable, y compris en période de pointe de consommation, promouvoir la production d’électricité à partir de sources d’énergie bas carbone, maintenir la concurrence sur le marché de l’électricité, permettre aux consommateurs de bénéficier de prix bas grâce à l’amortissement du parc nucléaire historique et garantir le nécessaire financement des investissements prévus par EDF pour entretenir et rénover ce parc. Deux mécanismes non fiscaux, prévus pour respecter ces objectifs, ont été remplacés par deux nouveaux dispositifs de nature fiscale dans la loi de finances pour 202522.
 
 <!-- p. 50 -->
-<!-- entete-page: 48 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 D’une part, l’ancien dispositif d’accès régulé à l’électricité nucléaire (ARENH) a été remplacé par un versement nucléaire universel (VNU). L’ARENH, instauré en 201023, a permis de faire bénéficier l’ensemble des consommateurs de la compétitivité du parc nucléaire historique indépendamment du choix du fournisseur. Néanmoins, l’ARENH a peu permis de développer la concurrence sur le marché de la production, selon l’Autorité de la concurrence24. Au surplus, comme l’a notamment relevé la Cour des comptes, ce dispositif a donné lieu à des « comportements opportunistes » de la part des fournisseurs alternatifs25, au détriment du consommateur. Dans ce contexte, le VNU prévoit le prélèvement d’une partie des revenus générés par le parc nucléaire historique de la société EDF au profit des autres fournisseurs qui doivent répercuter ce gain au consommateur final d’électricité.
 
@@ -795,7 +761,6 @@ D’autre part, une taxe de répartition des coûts du mécanisme de capacité e
 [^22]: 22 Articles 17 et 19 de la loi n° 2025‑127 du 14 février 2025 de finances pour 2025. 23 Loi n° 2010-1488 du 7 décembre 2010 portant nouvelle organisation du marché de l'électricité. 24 Autorité de la concurrence, Rapport d'évaluation du 24 décembre 2020 sur le dispositif d'ARENH. 25 Cour des comptes, L'organisation des marchés de l'électricité, 2022.
 
 <!-- p. 51 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 49 -->
 
 Pour répondre à ces défauts, un nouveau dispositif est prévu à compter de novembre 2026. Il reposera sur une acquisition directe, par le gestionnaire de réseau, des engagements de disponibilité correspondant à ses besoins auprès des producteurs. Ce nouveau dispositif sera financé par une taxe de répartition des coûts du mécanisme de capacité, acquittée par les fournisseurs d'électricité, en proportion de la consommation de leurs clients pendant les périodes de tension qui s'exercent sur le système électrique.
 
@@ -806,7 +771,6 @@ Le rendement des prélèvements sur les produits énergétiques26 représente 59
 [^26]: 26 Accise, TVA, octroi de mer, CTA, TIRUERT et contribution au CPSSP, à l’exclusion des taxes sur les producteurs et distributeurs d’énergie.
 
 <!-- p. 52 -->
-<!-- entete-page: 50 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 6 : Évolution du rendement de la fiscalité sur l'énergie entre 2018 et 2024 par type de prélèvement (en Md€)
 
@@ -815,7 +779,6 @@ Source : CPO, d’après les données du SDES et la documentation budgétaire.
 Après un premier recul en 2020 consécutif à la crise sanitaire mais lié surtout à la baisse des déplacements et par voie de conséquence de la consommation de carburants, le rendement total de la fiscalité de l’énergie a de nouveau baissé en 2022 et en 2023 en raison d’un net recul du rendement de la fraction d’accise sur l’électricité, dans le contexte de la mise en place du bouclier tarifaire. Celui-ci a été partiellement levé en 2024, puis complètement en février 2025. Sur la même période, le rendement total de la fiscalité sur les produits pétroliers (accise, TVA, octroi de mer, TIRUERT et contribution au CPSSP) s’est stabilisé en valeur autour de 40 Md€ (avec des évolutions du rendement de la TVA, liées à la volatilité des prix), tandis que celui de la fiscalité sur le gaz naturel (accise, TVA et CTA) s’est stabilisé autour de 4 Md€ sur la période 2021-2023, avant une hausse en 2024 à 5,6 Md€.
 
 <!-- p. 53 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 51 -->
 
 ##### Graphique n° 7 : Évolution du rendement de la fiscalité sur les produits pétroliers raffinés, sur l’électricité et sur le gaz naturel entre 2018 et 2024 (en Md€)
 
@@ -828,7 +791,6 @@ Source : CPO, d’après les données du SDES et de la documentation budgétaire
 Les énergies fossiles ont représenté une part très majoritaire du rendement de la fiscalité sur l’énergie entre 2018 et 2024, de l’ordre de 71 % (en 2020, la crise sanitaire ayant conduit à un recul de la consommation de produits pétroliers raffinés) à 87 % (en 2023, le bouclier tarifaire ayant fortement réduit le rendement de l’accise sur l’électricité).
 
 <!-- p. 54 -->
-<!-- entete-page: 52 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 8 : Évolution du rendement de la fiscalité sur l'énergie entre 2018 et 2024 par grands types de produit énergétique (en Md€)
 
@@ -841,7 +803,6 @@ Le produit de l’accise sur les énergies est partagé. Ainsi, en 2025, sur 43,
 La fiscalité sur les produits énergétiques (accise sur l’énergie, TVA et CTA) représente une part importante du prix de l’énergie, qui est cependant très variable selon le type d’énergie consommée.
 
 <!-- p. 55 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 53 -->
 
 ##### Graphique n° 9 : Ventilation du prix des carburants au détail en France continentale (en €/L)
 
@@ -850,7 +811,6 @@ Source : CPO (données : UFIP)
 Pour les carburants, la fiscalité représentait au 15 mai 2026 environ 50 % du prix de l’essence et 45 % du prix du gazole, en légère diminution par rapport à la proportion constatée avant le début de la guerre au Moyen-Orient (56 % et 52 %). Cette part a tendance à baisser lorsque le prix des carburants hors taxes augmente. Si la TVA est prélevée sur le prix des carburants accise comprise, l’accise a pour assiette les quantités mises à la consommation indépendamment de leur prix. Elle joue ainsi un rôle d’amortisseur automatique des fluctuations des prix hors taxes. Par ailleurs, environ la moitié des coûts de distribution (soit 13 ct par litre) serait imputable aux certificats d’économie d’énergie, dispositif réglementaire et non fiscal qui vise à diminuer la consommation d’énergie.
 
 <!-- p. 56 -->
-<!-- entete-page: 54 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Encadré 7 : Les certificats d’économie d’énergie
 
@@ -859,7 +819,6 @@ Le dispositif des certificats d’économies d’énergie (CEE), créé en 2005,
 Pour l’électricité et le gaz naturel, la fiscalité représentait un peu moins de 30 % du prix de vente aux consommateurs en 2025.
 
 <!-- p. 57 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 55 -->
 
 ##### Graphique n° 10 : décomposition du prix des énergies consommées par les ménages en 2025 (en €/MWh)
 
@@ -868,7 +827,6 @@ Note: tarif réglementé résidentiel pour l’électricité, prix repère du ga
 Constat n° 2 : Mi-mai 2026, la fiscalité représentait 50 % du prix de l’essence et 45 % du prix du gazole. En 2025, elle s’établissait en moyenne légèrement en dessous de 30 % pour le tarif réglementé de l’électricité pour les clients résidentiels et le prix repère de commercialisation du gaz naturel.
 
 <!-- p. 58 -->
-<!-- entete-page: 56 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 2.2. Une volonté contrariée de mise en cohérence de l’accise avec les enjeux environnementaux
 
@@ -883,7 +841,6 @@ Cette directive ne concerne ni les produits énergétiques ne faisant pas l’ob
 [^27]: 27 Directive (UE) 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d’accise. 28 Directive 2003/96/CE du Conseil du 27 octobre 2003 restructurant le cadre communautaire de taxation des produits énergétiques et de l'électricité.
 
 <!-- p. 59 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 57 -->
 
 Cette directive laisse également des marges de manœuvre aux États membres pour prévoir, à la condition qu’ils respectent des minima fixés par la directive, des taux différenciés pour certains produits (électricité d’origine solaire ou hydraulique, gaz naturel liquéfié, biocarburants, etc.), entre consommation professionnelle et consommation non professionnelle, pour les grands consommateurs d’énergie ou pour certaines utilisations (transports publics, taxis, certains services publics, etc.), ou pour des « raisons de politique spécifique », sur autorisation préalable du Conseil.
 
@@ -894,7 +851,6 @@ La DTE actuelle taxe les nouveaux carburants et combustibles à moindre intensit
 [^29]: 29 Cour des comptes européenne (2022), Taxation de l’énergie, tarification du carbone et subventions de l’énergie, document d’analyse n° 2022/01
 
 <!-- p. 60 -->
-<!-- entete-page: 58 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La DTE n’a pas harmonisé la fiscalité au niveau européen. Ainsi, en 2021, avant les mesures mises en place par beaucoup d’États pour faire face à l’augmentation des prix de l’énergie en 2022-2023, la part de la fiscalité de l’énergie dans le PIB des États membres de l’Espace économique européen variait entre 0,7 % (Irlande) et 3,1 % du PIB (Grèce). Avec 1,8 % du PIB, la France était proche de la moyenne de l’Union européenne (1,7 % du PIB).
 
@@ -903,7 +859,6 @@ Le projet de révision de la DTE, en cours de négociation, a pour but de répon
 L’adoption à court terme de cette révision reste toutefois très incertaine dans la mesure où les décisions concernant la fiscalité doivent être prises à l’unanimité des États membres. Une proposition de compromis, aux ambitions sensiblement réduites par rapport aux propositions de la Commission, a fait l’objet d’une discussion au Conseil de l’UE à l’occasion de la présidence danoise, le 10 novembre 2025. Elle prévoit notamment le maintien des exonérations sur le transport maritime et aérien international (en maintenant la possibilité déjà existante de limiter leur champ à l’intérieur de l’Union européenne), l’autorisation de tarifs différenciés pour toutes les activités économiques et la possibilité de prévoir des tarifs réduits et des exonérations partielles ou totales pour les électro-intensifs et les énergo-intensifs, ainsi que pour certains secteurs pour lesquels des accords sont conclus avec le Gouvernement dans l’objectif d’encourager l’efficience énergétique. Ces discussions n’ont toutefois pas abouti et n’ont pas repris depuis. Face à la hausse du prix du pétrole constatée depuis février 2026 dans un contexte de tensions au Moyen-Orient, la Commission européenne a annoncé pour mai 2026 une nouvelle proposition de texte visant à réduire le prix de l’électricité notamment par une baisse de la fiscalité.
 
 <!-- p. 61 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 59 -->
 
 ##### 2.2.2. Un alourdissement des tarifs de l’accise sur les énergies fossiles interrompu entre 2019 et 2023
 
@@ -912,7 +867,6 @@ En France, la « composante carbone » de l’accise sur les énergies a été i
 Suite au mouvement de contestation sociale intervenu à l’automne 2018 (Gilets jaunes), la composante carbone a été gelée à son niveau de 2018, soit 44,6 € par tonne. Après une stabilisation globale des tarifs pour les énergies fossiles entre 2019 et 2023, les lois de finances pour 2024, 2025 et 2026 ont néanmoins procédé à plusieurs modifications des tarifs normaux de l’accise. L’accise sur le gaz naturel a augmenté de 8 €/MWh en 2024. Pour les carburants, les tarifs normaux du gazole et de l’essence ont été relevés pour intégrer dans le tarif légal les majorations régionales préexistantes. Le nouveau tarif conduit néanmoins à un léger rapprochement de l’accise sur le gazole et de celle sur l’essence.
 
 <!-- p. 62 -->
-<!-- entete-page: 60 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p062-t108 pages=62 -->
 - **Titre** : Tableau n° 4 :  Tarifs normaux d’accise sur les carburants
@@ -939,7 +893,6 @@ La France a fait un usage large des possibilités d’exonération ouvertes par 
 Pour l’année 2024, 38 régimes d’exonérations, tarifs particuliers et tarifs réduits ont été recensés, dont 36 dépenses fiscales et deux anciennes dépenses fiscales relatives aux exonérations bénéficiant au transport aérien et maritime international30. Si certains de ces régimes de faveur découlent directement de l’application de la directive sur la taxation de l’énergie, une majorité d’entre eux reflète des choix nationaux, dans le but de soutenir un territoire (Corse et outre-mer), un secteur d’activités (industrie, transports publics, transport routier de marchandises, taxis, etc.), une activité (R&D pour les moteurs d’avions et de bateaux, valorisation de la biomasse, stockage de données, etc.) ou un produit énergétique (gazole non routier, biocarburants, biogaz, etc.).
 
 <!-- p. 63 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 61 -->
 
 ##### Graphique n° 11 : Panorama des exonérations, tarifs réduits et tarifs particuliers
 
@@ -950,7 +903,6 @@ Le montant cumulé de ces différents régimes particuliers d’accise s’élev
 [^30]: 30 L’exonération prévue pour la navigation aérienne internationale résulte de l’application de l’article 24 de la convention de Chicago. Celle prévue pour la navigation maritime internationale repose sur des fondements plus informels.
 
 <!-- p. 64 -->
-<!-- entete-page: 62 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 12 : évolution du coût total des régimes particuliers d’accise sur l’énergie sur la période 2004 – 2024 (M€)
 
@@ -959,14 +911,12 @@ Source : CPO
 Le coût de ces régimes particuliers est concentré sur dix régimes qui représentaient 93 % du montant total en 2024. Les quatre principales dépenses fiscales concernent le transport aérien international, le gazole non routier agricole, les tarifs spécifiques à l’outre-mer (non étudiés dans le cadre de ce rapport) et le transport routier de marchandises.
 
 <!-- p. 65 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 63 -->
 
 ##### Graphique n° 13 : Les dix exonérations, tarifs particuliers et tarifs réduits d’accise sur l’énergie les plus coûteux en 2024
 
 Source : CPO. En raison du déclassement de ces dépenses fiscales depuis 2017, les coûts des exonérations des transports aérien et maritime internationaux sont repris respectivement de la note d’exécution budgétaire du budget annexe « Contrôle et exploitation aériens » et du dernier chiffrage disponible (PLF 2019).
 
 <!-- p. 66 -->
-<!-- entete-page: 64 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 14 : Ventilation sectorielle du coût des exonérations, tarifs particuliers et tarifs réduits d’accise sur l’énergie en 2024 (réalisé) et en 2026 (prévisionnel)
 
@@ -977,7 +927,6 @@ Cette multiplication des taux réduits, qui n’est pas propre à la France, lim
 ##### Constat n° 3 : Le rendement de l’accise sur l’énergie est limité par de nombreux tarifs spécifiques qui visent à atténuer ses effets sur la compétitivité de certains secteurs économiques.
 
 <!-- p. 67 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 65 -->
 
 ### 2.3. Des expériences peu concluantes d’utilisation de l’outil fiscal pour contrer la volatilité du prix de l’énergie
 
@@ -990,7 +939,6 @@ En 2023, dans son rapport sur la TVA32, le CPO avait approuvé la décision du G
 [^31]: 31 Directive 2006/112/CE du Conseil du 28 novembre 2006 relative au système commun de taxe sur la valeur ajoutée, révisée. 32 CPO, La TVA, un impôt à recentrer sur son objectif de rendement pour les finances publiques, décembre 2023. 33 Cette réversibilité dépend des conditions politiques propres à chaque pays. L’Allemagne a ainsi réussi à revenir rapidement sur la baisse temporaire de TVA mise en place pendant l’épidémie de covid-19 (juillet-décembre 2020).
 
 <!-- p. 68 -->
-<!-- entete-page: 66 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Plusieurs États européens (Allemagne, Italie, Portugal, Suède) ont de leur côté annoncé des baisses des tarifs d’accise sur les carburants en réponse à la hausse du prix du pétrole de mars 2026. La France a connu par le passé deux expériences peu concluantes d’utilisation de l’accise pour porter des mesures de soutien du pouvoir d’achat en période d’augmentation du prix de l’énergie.
 
@@ -1001,7 +949,6 @@ Pendant l’épisode inflationniste qui a suivi l’invasion de l’Ukraine en 2
 [^34]: 34 Face à la hausse des prix à la production, les coûts de distribution ont dans un premier temps diminué, passant pour le gazole de 0,28 à 0,257 €/L entre le 27 février et le 27 mars 2026. Entre le 27 mars et le 15 mai 2026, ils ont au contraire remonté à 0,299 €/L, alors que le prix à la production baissait. 35 Conseil des impôts, Fiscalité et environnement, 2005 36 Auxquels s’ajoutaient 30,3 Md€ pour le volet budgétaire. Cour des comptes, Les effets de l’inflation sur les finances publiques (2022-2023), novembre 2025
 
 <!-- p. 69 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 67 -->
 
 Constat n° 4 : Les mesures fiscales ne sont pas des outils pertinents de compensation des fluctuations des prix de l’énergie :  elles ne se répercutent pas intégralement dans la consommation et l’investissement, ne permettent pas de cibler les ménages et les entreprises les plus exposés et sont difficiles à retirer.
 
@@ -1012,7 +959,6 @@ Pour parvenir à l’objectif de neutralité carbone en 2050 que s’est fixée 
 [^37]: 37 Le bouclier gaz a été maintenu en 2024 pour les contrats collectifs signés à un prix élevé avant le 30 juin 2023. La dépense correspondante s’est toutefois limitée à 0,5 Md€. 38 Les études disponibles (Malliet et Saumtally, OFCE, 2023 ; Lemoine, Petronevitch et Zutova, Banque de France, 2024) chiffrent l’impact du bouclier tarifaire sur le PIB réel entre 0,1 et 0,2 point de PIB réel en 2022 et entre 0,2 et 0,5 point en 2023.
 
 <!-- p. 70 -->
-<!-- entete-page: 68 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 (CGDD) permet d’analyser la tarification effective du carbone en France et prend en compte depuis 2023 l’intégralité des émissions de GES.
 
@@ -1023,14 +969,12 @@ Selon ce modèle, la tarification effective moyenne du carbone en 2023 est estim
 [^39]: 39 Ministères chargés des territoires, de l’écologie et du logement, Une tarification des émissions de gaz à effet de serre inégale selon les secteurs, décembre 2024.
 
 <!-- p. 71 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 69 -->
 
 Cette structure centrée sur l’accise a pour conséquence que la tarification carbone effective des émissions d’origine énergétique varie de manière importante selon les secteurs d’activités, du fait des exonérations et des tarifs réduits applicables. Par exemple, pour les gazoles, le gazole non routier (GNR) agricole a une taxation effective d’environ 15 €/tCO2éq, contre 170 pour le gazole utilisé pour le transport routier de marchandises et 230 pour le reste du transport routier.
 
 À l’inverse, l’organisation d’un marché carbone permet l’émergence d’une tarification unique. Le système d’échange de quotas d’émission de l’Union européenne (SEQE-UE 1, Emissions Trading System 1 ou ETS 1 en anglais) s’est progressivement développé et un nouveau marché carbone (SEQE 2 ou ETS 2) est prévu à compter de 2028 pour assurer la tarification carbone d’autres secteurs.
 
 <!-- p. 72 -->
-<!-- entete-page: 70 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 16 : Tarification effective du carbone en France en 2025, ordonnée par niveau croissant de tarification
 
@@ -1039,7 +983,6 @@ Cette structure centrée sur l’accise a pour conséquence que la tarification 
 Le protocole de Kyoto, signé le 11 décembre 1997 et entré en vigueur en 2005, prévoyait, entre autres, la création et le déploiement de marchés carbone. Dès 2005, l’Union européenne a été pionnière en mettant en place son système d’échange de quotas d’émissions.
 
 <!-- p. 73 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 71 -->
 
 ##### Encadré 8 : Marché carbone ou taxe carbone ?
 
@@ -1054,7 +997,6 @@ En 2022, les émissions couvertes s’élevaient à 1 284 MtCO2 à l’échelle 
 Le but du marché carbone est de restreindre le volume des gaz à effet de serre qui peuvent être émis. Les quotas d'émission sont plafonnés à un niveau fixé par l'UE et les entreprises peuvent, soit recevoir à titre gratuit, soit acheter des quotas individuels. Le plafond est abaissé au fil du temps, de manière à réduire progressivement la quantité d'émissions et augmenter le prix du carbone. Afin de pouvoir éviter une volatilité trop importante des prix, une réserve de stabilité du marché (MSR) a été mise en œuvre à partir de 2017, permettant ainsi de faire varier la quantité de quota disponible sur le marché et donc d’intervenir sur le prix de ces quotas.
 
 <!-- p. 74 -->
-<!-- entete-page: 72 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Encadré 9 : Fonctionnement de la réserve de stabilité (SEQE/ETS 1)
 
@@ -1063,7 +1005,6 @@ La Market Stability Reserve (MSR) est un moyen de régulation du SEQE 1. Il ajus
 Pendant une longue période (2013-2017), le prix du quota était faible, autour de 5 €, à cause d’un déséquilibre structurel du marché entre l’offre et la demande. La mise en application de la réserve de stabilité du marché en 2017 a permis une multiplication par quatre du prix du quota en un an, entre septembre 2017 et septembre 2018. Le prix a ensuite fluctué entre 25 et 30 €, avec une baisse importante mais temporaire pendant la crise de la Covid au printemps 2020. En fin d’année 2020, le prix a à nouveau connu une tendance haussière marquée, portée par l’anticipation de sa réforme dans le cadre du Pacte Vert, avec encore une multiplication du prix par près de quatre en un peu plus d’un an, entre novembre 2020 et février 2022 où il a atteint près de 100 €. Après une baisse importante suivie d’un rebond après l’invasion russe de l’Ukraine, le prix a ensuite fluctué autour de 80-90 € de février 2022 à octobre 2023. D’octobre 2023 à fin janvier 2024, le prix a baissé continuellement jusqu’à 48 €. Après être remonté à 85 € en janvier 2025, il varie depuis entre 60 et 80 €.
 
 <!-- p. 75 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 73 -->
 
 ### 3.2. Les finalités du second marché carbone européen (SEQE ou ETS 2)
 
@@ -1076,14 +1017,12 @@ Le second marché carbone applique une logique amont : ce sont les fournisseurs 
 [^40]: 40 Proposition de décision du parlement européen et du Conseil modifiant la décision (UE) 2015/1814 en ce qui concerne la réserve de stabilité du marché pour les secteurs du bâtiment, du transport routier et d’autres secteur. COM(2025)738 41 R. Trotignon, A. Benoist (2025), ETS 2 : un mécanisme d’harmonisation des prix du carbone aux contours flous, Rexecode, repères n° 18
 
 <!-- p. 76 -->
-<!-- entete-page: 74 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Pour y accéder, chaque État membre soumet un plan social pour le climat (PSC). La Commission n’effectue des paiements que si les jalons et cibles fixés dans le plan sont atteints. Les plans devaient être transmis au plus tard le 30 juin 2025 et le Fonds opère de 2026 à 2032. Toutefois, seule la Suède a transmis son plan dans les délais. Le FSC est alimenté par une part des quotas vendus sur le second marché carbone et par 100 millions de quotas prélevés sur le premier. Avec une contribution nationale complémentaire et minimale de 25 % du coût des plans, l’enveloppe publique mobilisée atteint au moins 81,25 Md€ sur la période 2026-2032.
 
 ##### Constat n° 5 : Un marché carbone s’est progressivement mis en place dans l’Union européenne. Un second marché devrait couvrir d’autres secteurs d’activité à partir de 2028.
 
 <!-- p. 77 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 75 -->
 
 # Chapitre II - Les effets du choc conjoncturel de prix et du choc structurel de décarbonation sur la
 
@@ -1096,7 +1035,6 @@ Ce chapitre explore les conséquences sur le niveau et la répartition de la fis
 À plus long terme, la poursuite et l’amplification attendues de la décarbonation diminueront fortement les recettes fiscales énergétiques. Les recettes liées aux quotas carbone, d’un montant incertain, ne viendront que transitoirement compenser ces pertes. Elles devraient de plus être en partie recyclées dans des mesures d’accompagnement de la transition pour les ménages et les entreprises les plus exposés.
 
 <!-- p. 78 -->
-<!-- entete-page: 76 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. Des effets ambivalents de la hausse du prix du pétrole sur les finances publiques
 
@@ -1111,7 +1049,6 @@ L’accise sur les produits raffinés est assise sur les quantités consommées 
 À très court terme, en début de crise, la crainte de pénuries ou l’anticipation d’une poursuite de la hausse peuvent conduire à une hausse temporaire de la consommation. Ainsi, la consommation des vingt premiers jours de mars affichait une augmentation de 1% par rapport à la même période en 2025. De ce fait, le ministre des comptes publics annoncé des recettes supplémentaires de TVA à hauteur de 120 M€ et d’accise représentant 150 M€ pour le mois de mars 2026.
 
 <!-- p. 79 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 77 -->
 
 Mais, assez rapidement, la consommation de carburants a tendance à se réduire quand les prix augmentent fortement. Une étude publiée par l’Insee en 2023 estime l’élasticité de la consommation de carburants pour le transport à son prix TTC entre -0,2 et -0,4 sur la base d’une analyse des données bancaires entre septembre 2021 et janvier 202342. Dans une étude antérieure de 2019, le Conseil d’analyse économique avait retenu une élasticité de -0,4543.
 
@@ -1122,7 +1059,6 @@ En 2025, la consommation de gazole a représenté 27 millions de tonnes sur laqu
 [^42]: 42 Bonnet, Loisel, Wilner, Fize, Comment les automobilistes ajustent leur consommation de carburant aux fluctuations de prix à court terme, Insee analyses n° 83, juillet 2023. 43 Douenne, Les effets de la fiscalité écologique sur le pouvoir d’achat des ménages : simulation de plusieurs scénarios de redistribution, CAE, mars 2019 44 Entre le 1er et le 20 mai 2026, la consommation de carburants a baissé de 14 % par rapport à la même période l’année précédente, selon le Comité professionnel du pétrole (CPDP).
 
 <!-- p. 80 -->
-<!-- entete-page: 78 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En année pleine, compte tenu de ses effets négatifs sur la consommation de ces produits, l’augmentation des prix du pétrole induit donc globalement une augmentation très modérée de la fiscalité des carburants, de l’ordre de 200 M€, sous l’hypothèse d’un maintien des prix à la pompe à leur niveau de mi-mai 2026. Par ailleurs, la TVA et l’accise sont réparties entre l’État, les administrations de sécurité sociale et les collectivités territoriales. En 2026, il était prévu que l’État reçoive 51 % de l’accise et 50,6 % de la TVA. Compte tenu de ces proportions, le gain pour l’État lié aux conséquences de la hausse du pétrole sur la fiscalité des carburants serait de l’ordre de 100 M€ en année pleine avant mesures.
 
@@ -1135,7 +1071,6 @@ Les évolutions de la fiscalité des carburants sont loin d’épuiser les cons�
 45 Doublement de l'aide aux grands rouleurs pour les salariés modestes qui roulent beaucoup, portée de 50 € à 100 € qui pourront être versés sur le trimestre à venir ; intervenants médico-sociaux à domicile qui auront accès à l’aide aux grands rouleurs et verront leurs indemnités kilométriques revalorisées de 20 centimes le litre de carburant ; leasing réservé à ces professionnels du secteur médico-social pour les aider à acquérir un véhicule électrique pour 50 ou 100 € par mois ; revalorisation des indemnités kilométriques des fonctionnaires utilisant leurs voitures pour le travail ; aides aux agriculteurs, aux pêcheurs, aux transporteurs prolongées pour trois mois, aides au secteur du BTP prolongées pour la même durée et élargies à toutes les entreprises de moins de 50 salariés. 46 Cour des comptes, Les effets de l’inflation sur les finances publiques (2022-2023), 2025
 
 <!-- p. 81 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 79 -->
 
 -sur le solde primaire (c’est-à-dire le solde hors charge de la dette), en valeur absolue, par l’augmentation des prélèvements obligatoires assis sur des assiettes en valeur et celle des dépenses obligatoires indexées sur les prix ;
 
@@ -1148,7 +1083,6 @@ Enfin, l’inflation suscite des réponses de politique économique qui ont-elle
 Selon le rapport d’avancement annuel (RAA) du programme budgétaire et structurel à moyen terme (PSMT) transmis par le Gouvernement à la Commission européenne fin avril 2026, dans l’hypothèse d’une redescente progressive du prix du baril de pétrole à 80 $ d’ici la fin 2026, le conflit au Moyen-Orient aurait un coût spontané pour les finances publiques de l’ordre de 4,4 Md€ en 2026 avant prise en compte des mesures discrétionnaires de soutien aux ménages et aux entreprises et des dépenses supplémentaires liées à l’envoi de moyens militaires dans l’Océan indien. L’effet sur les recettes étant quasi-nul, ce coût traduit principalement l’effet du choc inflationniste sur les dépenses, en particulier la hausse de la charge des titres de dette indexés sur l’inflation.
 
 <!-- p. 82 -->
-<!-- entete-page: 80 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Constat n° 6 : Lorsque les prix de l’énergie hors taxes augmentent, le rendement de l’accise diminue en raison de la baisse de consommation en réaction à la hausse des prix, tandis que les recettes de TVA progressent. En faisant l’hypothèse d’un maintien du prix à son niveau de mi-mai 2026 et en appliquant les élasticités de la consommation au prix constatées lors du précédent choc de 2022-2023, l’effet de la hausse du prix du pétrole sur la fiscalité des carburants serait de l’ordre de 200 M€ en année pleine. L’effet global sur les finances publiques serait fortement négatif, à hauteur de 4,4 Md€ en 2026 selon le Gouvernement, avant prise en compte des mesures de soutien aux ménages et aux entreprises et des dépenses militaires supplémentaires, et sous l’hypothèse d’un retour du prix du pétrole à 80 $/baril à la fin de l’année.
 
@@ -1161,7 +1095,6 @@ Selon des simulations effectuées par la direction générale du Trésor47, à f
 [^47]: 47 Direction générale du Trésor, Les enjeux économiques de la transition vers la neutralité carbone, décembre 2025.
 
 <!-- p. 83 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 81 -->
 
 La notion de « double dividende » traduit l’idée que la mise en place d’une tarification du carbone (taxe carbone ou quotas échangeables mis aux enchères) peut permettre simultanément deux améliorations pour la collectivité. Le premier « dividende » est la réduction de dommages de pollution découlant directement de l’effet incitatif du signal-prix sur les comportements. Le second « dividende » serait un gain collectif, disjoint du bénéfice environnemental, permis par une utilisation pertinente des recettes budgétaires générées par la taxe environnementale ou les enchères, sous réserve qu’elle compense la perte de bien-être découlant du prélèvement. Cette utilisation pertinente pourrait être une baisse d’autres impositions jugées plus distorsives48.
 
@@ -1174,7 +1107,6 @@ En 2019, année de référence choisie pour neutraliser les effets des crises sa
 [^48]: 48 F. Gonand, P.-A. Jouvet, The second dividend and the demographic structure, Journal of environnemental Economics and Management, 2015. Dans cet article, l’imposition diminuée est l’impôt sur le revenu et non les accises sur l’énergie.
 
 <!-- p. 84 -->
-<!-- entete-page: 82 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’électrification est le premier moteur micro-économique du recul des recettes, l’électricité étant moins taxée que les énergies fossiles. À ce différentiel de taxation s’ajoute un effet d’assiette : l’électrification s’accompagne de gains d’efficacité qui réduisent la quantité d’énergie finale nécessaire et donc la base taxable. Autrement dit, même à fiscalité équivalente, la montée des véhicules électriques et des systèmes électriques de chauffage érode le rendement des accises.
 
@@ -1183,7 +1115,6 @@ Sur cette base, en prenant en compte l’augmentation des recettes de l’accise
 [^49]: 49 Dans l’hypothèse d’une reprise de la trajectoire de la composante carbone de l’accise prévue avant la crise des gilets jaunes à partir de 2023, une autres étude montre au contraire un accroissement des recettes publiques à l’horizon 2035 : Corbier, Gonand, A hybrid-electricity model to assess the aggregate impacts of low-carbon transition : an application to France, Ecological economics, 2024.
 
 <!-- p. 85 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 83 -->
 
 ##### Graphique n° 20 : Perte de recettes d’accise sur les énergies dans
 
@@ -1196,7 +1127,6 @@ Cette érosion des recettes d’accise est quantifiée sans prendre en compte l�
 En outre, dans le scénario AMS, elles supposent un respect de la SNBC 3. À titre d’exemple, la stratégie AMS prévoit une stabilisation du nombre de kilomètres parcourus par an par personne tous modes confondus, une augmentation du trafic des transports en commun (bus, car, train) de 25 % d’ici 2030, une multiplication par quatre du trafic vélo, une augmentation du nombre de passagers par véhicule (1,51 en 2030 contre
 
 <!-- p. 86 -->
-<!-- entete-page: 84 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 1,43 aujourd’hui) et une augmentation de la part de voitures électriques dans le parc roulant à 15 % en 2030, contre 3,1 % au 30 juin 2025, ce qui suppose que la part de voitures électriques dans les ventes de véhicules neufs augmente rapidement, pour atteindre 66 % en 2030, contre 20 % en 2025. En mars 2026, les ventes de voitures électriques totalisent 49 406 véhicules, soit 28 % de part de marché.
 
@@ -1211,7 +1141,6 @@ Source : CPO (données : Commission européenne)
 La répartition des recettes issues des enchères de quotas d’émission entre les États membres dans le cadre du SEQE/ETS 1 est déterminée par une clé prédéfinie, s’appuyant principalement sur les émissions historiques des secteurs couverts par ce marché. Elle est de 6,1% pour la France en ce qui concerne les quotas généraux (la grande majorité des volumes d’enchères) et de 11,3 % en ce qui concerne les quotas aviation. La part relativement faible de la France (en regard par exemple de la part de son revenu national brut, aux alentours de 17 %) s’explique par son mix électrique historiquement décarboné. En 2023, les recettes du SEQE allouées à la France étaient de 2,1 Md€, dont 0,7 Md€ affectés à l’agence nationale pour l’amélioration de l’habitat pour le financement de Ma Prime rénov’.
 
 <!-- p. 87 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 85 -->
 
 ##### Graphique n° 22 : Recette des enchères de quotas de CO2 pour la France
 
@@ -1220,7 +1149,6 @@ Source : www. ecologie.gouv.fr
 Selon la Commission européenne, les quotas mis aux enchères et alloués à la France devraient s’élever à 24 millions à horizon 2030, soit une hausse de 19 % en 4 ans.
 
 <!-- p. 88 -->
-<!-- entete-page: 86 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p088-t151 pages=88 -->
 - **Titre** : Tableau n° 5 : Quota de CO2 mis aux enchères et alloués à la France sur la période 2026 - 2030
@@ -1248,7 +1176,6 @@ Selon une analyse faite par Carbon Pulse, qui a synthétisé le prix du carbone 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 87 -->
 
 ##### Encadré 10 : La France bénéficie du Fonds pour l’innovation mais pas du Fonds de modernisation
 
@@ -1261,7 +1188,6 @@ En ce qui concerne le second marché carbone, d’après la Commission européen
 [^50]: 50 Cour des comptes européenne, Fonds pour l’innovation – Un potentiel élevé, mais des progrès lents et un impact limité sur la réduction des émissions, rapport spécial n° 11/2026 51 Directive 2003/87/CE du Parlement européen et du Conseil du 13 octobre 2003 établissant un système d'échange de quotas d'émission de gaz à effet de serre dans l'Union (révisée).
 
 <!-- p. 90 -->
-<!-- entete-page: 88 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p090-t127 pages=90 -->
 - **Titre** : Tableau n° 7 :  Recettes françaises potentielles du SEQE 2 en 2030 selon le prix du quota
@@ -1283,7 +1209,6 @@ Par ailleurs, pour les États membres, les recettes des quotas carbone ont un ca
 Au-delà des effets de la décarbonation sur l’accise et des recettes des enchères de quotas carbone, la transition vers la neutralité carbone se traduit par des investissements publics supplémentaires ou des subventions en faveur de la décarbonation et de l’accompagnement, et une réduction de l’activité économique relativement à un scénario fictif sans changement climatique ni politiques de transition. Un renforcement de la tarification carbone génère en revanche des recettes supplémentaires sur la trajectoire de transition.
 
 <!-- p. 91 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 89 -->
 
 Le rapport sur la situation et les perspectives des finances publiques de la Cour des comptes de 202452 estime les effets de la transition bas-carbone sur le ratio d’endettement à horizon 2030, en prenant en compte les effets directs des dépenses publiques de décarbonation et de l’érosion des recettes fiscales sur les énergies fossiles, ainsi que l’effet indirect négatif de la décarbonation sur la croissance du PIB avec une réduction du taux de croissance de 0,1 point par an. Deux scénarios sont proposés : un scénario optimiste sans érosion des recettes d’accise sur les énergies (qui seraient compensées par de nouvelles recettes) et avec une dépense publique modérée ; un scénario pessimiste avec une érosion des recettes d’accise sur les énergies non compensée et une hausse importante des dépenses publiques. Par rapport à un scénario tendanciel sans politique de décarbonation, le scénario pessimiste augmenterait le ratio d’endettement de presque 7 points de PIB en 2030, tandis qu’il augmenterait d’environ 4 points dans le scénario optimiste.
 
@@ -1292,7 +1217,6 @@ Dans son rapport sur les enjeux de la transition économique vers la neutralité
 [^52]: 52 Cour des comptes, Rapport sur la situation et les perspectives des finances publiques, 2024. 53 La direction générale du Trésor reprend l’hypothèse retenue par la Cour d’une réduction forfaitaire de -0,1 point de pourcentage par an de la croissance potentielle par rapport au scénario AME de la SNBC 3.
 
 <!-- p. 92 -->
-<!-- entete-page: 90 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les effets macroéconomiques de la décarbonation et les politiques menées pour l’accompagner auront ainsi des impacts sur les finances publiques qui sont difficiles à tous chiffrer mais qu’il convient de prendre en compte en complément des effets attendus sur la fiscalité de l’énergie.
 
@@ -1307,7 +1231,6 @@ Constat n° 7 : Selon les projections de la Direction générale du Trésor, tou
 En fonction de leur mix énergétique mais aussi des dépenses fiscales dont ils peuvent bénéficier, les différents secteurs affichent des coûts unitaires énergétiques très variables. Les dispositifs de soutien mis en place en 2022-2023 et pour certains prolongés en 2024 ont également affecté différemment ces secteurs. Ainsi, les ménages ont été protégés plus fortement mais moins durablement que l’agriculture ou l’industrie. Entre 2021 et 2023, le prix de l’énergie a augmenté de 28 % dans le secteur résidentiel contre 50 % dans l’agriculture et 88 % dans l’industrie.
 
 <!-- p. 93 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 91 -->
 
 <!-- tableau id=p093-t151 pages=93 -->
 - **Titre** : Tableau n° 8 : Prix de la consommation finale d’énergie par secteur d’activité en €/MWh
@@ -1335,12 +1258,10 @@ Une étude de la Fabrique de l’industrie a tenté de calculer les répercussio
 [^54]: 54 Olivier Sautel, Caroline Mini, Hugo Bailly et Rokhaya Dieye, La tarification du carbone et ses répercussions. Exposition sectorielle au surcoût carbone, Les Notes de La Fabrique, Paris, Presses des Mines, 2022.
 
 <!-- p. 94 -->
-<!-- entete-page: 92 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 17 : Surcoût carbone par secteur, en % du chiffre d’affaires
 
 <!-- p. 95 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 93 -->
 
 Ces données représentent une mesure « brute » de l’impact de la tarification du carbone sans prendre en compte les apports possibles du progrès technologique55, les effets de substitution entre secteurs ni les reports ou les diminutions de la demande finale adressée à chaque secteur. Le déplacement global de l’offre et de la demande sous l’effet du « coût carbone » dépendra également d’autres paramètres tels que l’inflation et ses effets comportementaux, la compétitivité des entreprises face à la concurrence, le coût d’opportunité relatif des investissements pour limiter les émissions de CO2 et les dispositifs d’accompagnement.
 
@@ -1355,7 +1276,6 @@ L'expérience européenne a ouvert la voie à la création d'autres systèmes de
 [^55]: 55 Le prix de l’électricité connaît notamment une forte variabilité journalière en raison des limites des technologies de stockage. Différentes technologies sont à l’étude, mais aucune n’est aujourd’hui rentable. 56 I4CE, Les comptes mondiaux du carbone 2025, juin 2025
 
 <!-- p. 96 -->
-<!-- entete-page: 94 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 À cette date, l’éventail des prix explicites du carbone est très large : il oscille entre 1 centime de USD pour la Basse Californie (Mexique) et 160 USD par tonne de CO2eq en Uruguay. Seules 20 % des émissions couvertes sont tarifées conformément aux recommandations de la commission Stern-Stiglitz57, qui estimait en 2017 qu’un signal-prix pleinement incitatif nécessitait un niveau compris entre 40 et 80 USD/tCO₂e d’ici 2020 et entre 50 et 100 USD/tCO₂e d’ici 2030. Environ 74 % des émissions couvertes sont aujourd’hui soumises à un prix inférieur à 20 USD/tCO₂e.
 
@@ -1366,7 +1286,6 @@ Sous le régime du SEQE/ETS 1, les mécanismes qui existent pour faire face au r
 57 Rapport de la Commission de Haut Niveau sur les Prix du Carbone, 29 mai 2017. 58 Böhringer C., E.J.Balistreri, T.F.Rutherford (2012), The role of border carbon adjustment in unilateral climate policy: overview of an energy modeling forum study (EMF 29), Energy Economics. Branger F., Quirion P. (2014), Would Border Carbon Adjustments prevent carbon leakage and heavy industry competitiveness losses? Insights from a meta-analysis of recent economic studies, Ecological Economics. Aichele R. et G. Felbermayr (2015), Kyoto and Carbon Leakage: An Empirical Analysis of the Carbon Content of Bilateral Trade, Review of Economics and Statistics, vol. 97, n° 1, pp. 104‐115 59 Sartor O. (2013), Carbon Leakage in the Primary Aluminium Sector: What Evidence After 6.5 Years of the EU ETS?, USAEE Working Paper, n° 13‐106. Muûls M., J. Colmer, R. Martin et U.J. Wagner (2016). Evaluating the EU Emissions Trading System: Take it or Leave it? An Assessment of the Data After Ten Years, Grantham Institute Briefing Paper, n° 21. Branger F., P.Quirion et J. Chevallier (2016), Carbon leakage and competitiveness of cement and steel industries under the EU ETS: much soit possible de déterminer avec certitude si ce constat provient de la part relativement limitée des écarts de prix du carbone dans les écarts de compétitivité totaux au moment où les études ont été conduites (dans les premiers années du système, alors que les prix des quotas européens étaient encore bas), des mécanismes correctifs de cet écart de prix (quotas gratuits, subventions et régimes fiscaux dérogatoires) ou d’une innovation plus forte des entreprises soumises à un prix du carbone plus élevé.
 
 <!-- p. 97 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 95 -->
 
 Toutefois, même si elle contribue à prévenir les fuites de carbone, l’allocation de quotas à titre gratuit affaiblit le signal-prix du SEQE/ETS 1 par rapport à la mise aux enchères intégrale et a donc une incidence négative sur l’incitation à investir dans une réduction supplémentaire des émissions de gaz à effet de serre.
 
@@ -1377,7 +1296,6 @@ Dès lors, il est prévu que les secteurs couverts par le MACF subissent une dim
 ado about nothing. Dechezleprêtre A., C. Gennaioli, R. Martin, M. Muûls et T. Stoerk (2019), Searching for Carbon Leaks in Multinational Companies, Centre for Climate Change Economics and Policy Working Paper, n° 187 Naegele H. et A. Zaklan (2019), Does the EU ETS cause carbon leakage in European manufacturing?, Journal of Environmental Economics and Management, v.93, pp.125-147.
 
 <!-- p. 98 -->
-<!-- entete-page: 96 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 premières servant à fabriquer les produits couverts). Ces secteurs ont été sélectionnés pour leur forte intensité carbone et leur exposition à la concurrence internationale, caractérisant leur exposition au risque de fuite de carbone.
 
@@ -1390,7 +1308,6 @@ Le MACF repose, pour l’essentiel, sur des données déclaratives fournies par 
 60, The Energy Journal. Bellora C. et Fontagné L. (2021), Bruxelles et Washington à nouveau en ligne sur le climat, La Lettre du CEPII, n° 415. 61 Korpar, N., Larch, M., & Stöllinger, R. (2023). The European carbon border adjustment mechanism: a small step in the right direction. International Economics and Economic Policy, 20, 95–138.
 
 <!-- p. 99 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 97 -->
 
 2023 sur plusieurs points structurants. Les importateurs dont le volume total d’importations de marchandises MACF n’excède pas 50 tonnes nettes par an sont désormais exemptés de l’ensemble des obligations MACF. Selon les travaux préparatoires, ce nouveau seuil devrait exempter 90% des importateurs, en particulier les petites et moyennes entreprises, tout en conservant la quasi-totalité des émissions couvertes par le MACF, concentrées sur un nombre limité de grands importateurs. Par ailleurs, afin d’alléger la contrainte opérationnelle pesant sur les importateurs, le règlement de 2025 fixe la date limite de dépôt de la déclaration annuelle MACF et de restitution des certificats au 30 septembre de l’année suivant l’année d’importation, offrant ainsi un délai pour la collecte et la vérification des données ainsi que pour l’achat des certificats.
 
@@ -1399,7 +1316,6 @@ Dans ce système, la fraude peut prendre des formes variées. Elle peut résulte
 Au-delà des cas de fraude, il existe un risque de contournement par un déplacement vers les produits aval qui ne sont pas couverts par le MACF. Le dispositif cible aujourd’hui un nombre limité d’intrants de base. Pour certains acteurs, il pourrait être économiquement avantageux de réorganiser les chaînes de valeur de manière à exporter vers l’UE des biens plus élaborés – pièces, sous-ensembles, biens d’équipement – qui incorporent ces intrants très carbonés mais ne sont pas eux-mêmes soumis au MACF. On assiste alors à une forme de « fuite par l’aval » : l’instrument protège l’industrie européenne sur les premiers maillons, mais laisse une fenêtre ouverte plus loin dans la chaîne.
 
 <!-- p. 100 -->
-<!-- entete-page: 98 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En théorie, le MACF est conçu pour compenser la disparition des allocations gratuites : à mesure que les producteurs européens paient pleinement le prix du carbone, les importations doivent supporter un coût carbone équivalent, de manière à préserver un traitement égal. Si, dans la pratique, le MACF venait à être contourné par certains pays tiers, ce compromis serait remis en cause : les entreprises européennes se retrouveraient alors à supporter le plein coût du carbone sans bénéficier de la protection attendue sur le marché intérieur. Les producteurs européens verraient alors leurs marges comprimées et leurs parts de marché menacées, sans qu’il y ait pour autant de bénéfice climatique global, les émissions étant simplement déplacées hors d’Europe.
 
@@ -1410,7 +1326,6 @@ Les industriels souhaitent que soient également pris en compte les effets du MA
 Constat n° 9 : Le mécanisme d’ajustement carbone aux frontières, entré en vigueur le 1er janvier 2026, est critiqué par une partie des industriels ; après de premières mesures, les discussions pour son amélioration se poursuivent au niveau communautaire.
 
 <!-- p. 101 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 99 -->
 
 ### 2.3. À fiscalité inchangée, des taux d’effort énergétiques des ménages appelés à diminuer sous l’effet de la décarbonation mais durablement hétérogènes
 
@@ -1423,7 +1338,6 @@ Le taux d’effort énergétique varie selon l’énergie principale de chauffag
 [^62]: 62 Les résultats sont estimés à l’aide du modèle de microsimulation Prometheus qui mobilise des données de l’Insee et du ministère de la transition écologique. Les indicateurs présentés sont corrigés des conditions météorologiques. Le chèque énergie n’est pas pris en compte dans la définition du taux d’effort énergétique. Pour ces simulations, les hypothèses standard de Prometheus ont été recalées sur celles de la SNBC 3.
 
 <!-- p. 102 -->
-<!-- entete-page: 100 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 23 : Taux d’effort énergétique des ménages français en 2019
 
@@ -1432,7 +1346,6 @@ Selon l’énergie de chauffage
 Par cinquième de niveau de vie
 
 <!-- p. 103 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 101 -->
 
 Selon la catégorie de commune
 
@@ -1445,7 +1358,6 @@ Source : CGDD, modèle Prometheus, hypothèses SNBC 3, avril 2026
 Ainsi le taux d’effort qui était de 8,5 % en 2019 diminuerait dans le scénario AME (7,2 %) et dans le scénario AMS (7,1 %).  Cette diminution recouvre une augmentation de la facture hors taxes (+ 0,3 point dans le scénario AME, + 0,4 dans le scénario AMS), principalement due à la mise en œuvre du SEQE/ETS 2 (+ 0,3 point dans les deux scénarios) et une diminution de l’effort fiscal (-1,7 point dans le scénario AME, -1,9 point dans le scénario AMS) malgré l’absence de compensation des effets du marché carbone par une baisse de la fiscalité dans le scénario retenu par le CPO.
 
 <!-- p. 104 -->
-<!-- entete-page: 102 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 <!-- tableau id=p104-t145 pages=104 -->
 - **Titre** : Tableau n° 9 : Évolution du taux d’effort énergétique entre 2019 et 2030
@@ -1466,7 +1378,6 @@ Cette simulation qui repose sur l’atteinte des objectifs d’efficacité éner
 [^63]: 63 La SNBC n’intègre pas le SEQE 2 dans le scénario AME. Le CPO a fait le choix de l’intégrer dans la mesure où il s’agit d’une mesure actée à ce jour.
 
 <!-- p. 105 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 103 -->
 
 ##### Graphique n° 24 : Répartition du taux d'effort énergétique des ménages français en 2030, scénario AMS avec SEQE 2/ETS2
 
@@ -1477,7 +1388,6 @@ Par zone d’habitation
 Source : CGDD, modèle Prometheus, hypothèses SNBC 3, avril 2026
 
 <!-- p. 106 -->
-<!-- entete-page: 104 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Constat n° 10 : Sous les hypothèses de la troisième stratégie nationale bas carbone, et hors coûts d’investissement pour réaliser la transition, la décarbonation de la consommation énergétique des ménages permettrait une baisse de leur taux d’effort énergétique moyen à horizon 2030 en raison notamment de la moindre taxation de l’électricité par rapport aux carburants. En revanche, le prix de l’énergie et le taux d’effort augmenteraient fortement pour les ménages qui continueraient à utiliser des énergies fossiles et ne réduiraient pas leur consommation.
 
@@ -1488,7 +1398,6 @@ Dans le scénario AMS, 12,3 Md€2024/an supplémentaires seraient investis par 
 Ces éléments tendent à conforter la faisabilité d’un déploiement du second marché carbone européen sans compensation par une baisse de la fiscalité de l’énergie, ce qui permettrait d’en maximiser les effets incitatifs sur la décarbonation. Afin que ce choix puisse rencontrer l’adhésion de la grande majorité des ménages, il impliquerait toutefois des soutiens à l’investissement de ceux qui ne peuvent financer l’amélioration de l’efficacité énergétique de leur logement ou l’acquisition d’un véhicule électrique. Le Premier ministre a annoncé le 10 avril 2026 une augmentation du soutien public à l’électrification qui passerait de 5,5 à 10 Md€ entre 2026 et 2030. Le Fonds social pour le climat de l’Union européenne (doté d’une enveloppe de 6,1 Md€ pour la France) pourra notamment être mobilisé.
 
 <!-- p. 107 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 105 -->
 
 # Chapitre III - Les pistes d’évolution de
 
@@ -1507,7 +1416,6 @@ Afin de concilier accompagnement de la transition énergétique, compétitivité
 La mise en œuvre de l’ensemble de ces mesures laisserait subsister une perte d’accise sur l’énergie liée à la transition énergétique à l’horizon 2050. Pour créer un cadre prévisible, un arbitrage devra être rendu sur ses modalités de financement qui pourraient combiner des économies en dépenses avec la sollicitation d’autres impositions portant sur les usages de l’énergie, sur d’autres produits dont la demande est peu élastique au prix ou plus globalement sur la consommation.
 
 <!-- p. 108 -->
-<!-- entete-page: 106 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ## 1. À court terme, ne pas utiliser l’outil fiscal pour compenser l’augmentation du prix des énergies fossiles
 
@@ -1522,7 +1430,6 @@ Des mesures complémentaires ont été annoncées fin mai 2026. Elles comportent
 De façon générale, la politique monétaire doit rester l’outil privilégié de la lutte contre l’inflation.
 
 <!-- p. 109 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 107 -->
 
 Les éventuelles mesures de soutien aux entreprises et aux ménages les plus exposés doivent prendre la forme d’instruments de trésorerie en cas de choc de très court terme.
 
@@ -1537,7 +1444,6 @@ L’usage de ces aides budgétaires doit néanmoins rester proportionné pour ne
 Face à la hausse des prix de l’énergie consécutive à l’invasion russe de l’Ukraine, le Conseil de l’Union européenne a créé deux nouveaux prélèvements obligatoires en octobre 2022 portant respectivement sur la rente infra-marginale des producteurs d’électricité et sur les bénéfices excédentaires du secteur des hydrocarbures. La notion de rente infra-marginale fait référence à des entreprises qui enregistrent des profits importants en raison de coûts de production très inférieurs au prix de marché. La contribution de solidarité temporaire des entreprises des secteurs du pétrole brut, du gaz naturel, du charbon et du raffinage était appliquée, à un taux de 33 %, sur la part des bénéfices imposables de 2022 (puis 2023) qui excédait de plus de 20 % la moyenne des bénéfices imposables des exercices fiscaux 2018 à 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: 108 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 La contribution de solidarité n’a permis d’encaisser en France que 69 M€ en 2023. Cette situation s’explique par l’importance des pertes reportables du principal acteur du secteur sur son activité française, situation qui reste identique en 2026.
 
@@ -1550,7 +1456,6 @@ La taxation de la rente infra-marginale paraît ainsi une modalité plus adapté
 Les personnes utilisant une voiture privée pour se rendre sur leur lieu de travail peuvent décider d’opter pour les frais réels pour le calcul de l’impôt sur le revenu et bénéficier du barème de remboursement des frais kilométriques. Par ailleurs, les indemnités versées par un employeur en dédommagement de parcours professionnels effectués par un salarié avec son véhicule personnel peuvent être exonérées de cotisations sociales dans la limite des montants fixés par le barème fiscal des indemnités kilométriques64.
 
 <!-- p. 111 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 109 -->
 
 Ce barème forfaitaire, fixé par arrêté du ministre chargé du budget, dépend de la puissance administrative du véhicule en chevaux fiscaux (CV) et de la distance parcourue (article 83 du CGI).
 
@@ -1561,7 +1466,6 @@ La méthode de calcul des frais kilométriques a été critiquée dans un docume
 64 Ces indemnités sont distinctes de la « prime carburant » que les employeurs peuvent verser au titre du trajet domicile-travail qui est exonérée d’impôts et de cotisations sociales dans la limite de 300 € par an et par salarié. Depuis 2025, celle-ci peut uniquement bénéficier aux salariés dont la résidence ou le lieu de travail soit est situé dans une commune non desservie par un transport collectif régulier, soit n'est pas dans une agglomération de plus de 100 000 habitants ainsi qu’aux salariés pour lesquels l'utilisation d'un véhicule personnel est rendue indispensable par des conditions d'horaires de travail décalés et aux salariés qui exercent leur activité sur plusieurs lieux de travail au sein d'une même entreprise qui n'assure pas le transport des salariés. 65 Chancel M., Saujeot M., 2012. Les « frais réels » une niche fiscale inéquitable et anti-écologique ?, IDDRI
 
 <!-- p. 112 -->
-<!-- entete-page: 110 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le barème des indemnités kilométriques est toutefois un outil d’évaluation simplifié permettant une meilleure appréciation de la capacité contributive des ménages. Il n’a donc pas vocation à porter une politique incitative ou redistributive.
 
@@ -1576,7 +1480,6 @@ En revanche, l’étude de cas-types met en évidence que ce barème, censé rep
 [^66]: 66 Une étude de l’ADETEC de 2022 estimait cette surévaluation entre 48 et 121 %, selon le kilométrage parcouru. Cette étude reposait sur une moyenne des coûts du parc, quel que soit le type de motorisation. Elle était antérieure à la dernière revalorisation de 2023 et ne prenait pas en compte le relèvement du barème de 20% pour les véhicules électriques.
 
 <!-- p. 113 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 111 -->
 
 ## 2. À moyen terme, adapter la fiscalité au déploiement des marchés carbone
 
@@ -1593,7 +1496,6 @@ D’autre part, des majorations régionales d’accise optionnelles (mais souven
 [^67]: 67 Cour des comptes, La place de la fiscalité de l’énergie dans la politique énergétique et climatique française, 2024, p.70 et 71. 68 C. Grégoire et P.-A. Veillon, La taxe sur la valeur ajoutée (TVA) face aux défis socioéconomiques, CPO, rapport particulier n° 5, décembre 2022. 69 CJUE, C-463/16, Stadion Amsterdam CV, 18 janvier 2018
 
 <!-- p. 114 -->
-<!-- entete-page: 112 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Malgré ces deux mises en conformité, trois taux réduits d’accise sur les taxis, les aménagements et entretiens de pistes et routes dans les massifs montagneux et les véhicules d’intervention des services départementaux d’incendie et de secours demeurent non-conformes au cadre européen.
 
@@ -1621,7 +1523,6 @@ Afin de soutenir le développement des biocarburants, quatre tarifs réduits d�
 [^70]: 70 La minoration existant en Corse prévue à l’article L. 312-41 CIBS) a cependant été rendue possible par décision d’exécution (UE) 2019/372 du Conseil du 5 mars 2019.
 
 <!-- p. 115 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 113 -->
 
 ED95. La réduction des tarifs par rapport aux carburants « classiques » est comprise entre 2,25 €/MWh (pour le SP95-E10) et 59,753 €/MWh (pour l’E85).
 
@@ -1647,7 +1548,6 @@ En premier lieu, comme l’a déjà relevé la Cour des comptes, la méthode de 
 [^71]: 71 Cour des comptes, La politique de développement des biocarburants, observations définitives, 2021.
 
 <!-- p. 116 -->
-<!-- entete-page: 114 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 En deuxième lieu, ces tarifs réduits favorisent très majoritairement des biocarburants conventionnels, à concurrence alimentaire (à 78 % pour le biodiésel et 69 % pour les bio-essences).
 
@@ -1662,7 +1562,6 @@ D’une part, le tarif réduit des biocarburants pourrait être révisé afin de
 72 Article 44 du règlement (UE) 651/2014 du 17 juin 2014, dit règlement général d’exemption par catégorie, tel que modifié par le règlement (UE) 2023/1315. 73 Directive (UE) 2023/2413 du Parlement européen et du Conseil du 18 octobre 2023 modifiant la directive (UE) 2018/2001, le règlement (UE) 2018/1999 et la directive 98/70/CE en ce qui concerne la promotion de l’énergie produite à partir de sources renouvelables, et abrogeant la directive (UE) 2015/652 du Conseil. 74 Cour des comptes, La place de la fiscalité de l’énergie dans la politique énergétique et climatique française, p.70. 75 Cf. l’article 5 du projet de loi de finances pour 2026.
 
 <!-- p. 117 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 115 -->
 
 objectives de surcoût afin de fonder les réductions d’accise sur les biocarburants sur des données objectives.
 
@@ -1671,7 +1570,6 @@ D’autre part, les incitations au développement des biocarburants pourraient �
 76 La directive (UE) 2023/2413 du Parlement européen et du Conseil du 18 octobre 2023, relative à la promotion de l’énergie produite à partir de sources renouvelables. Dite "RED III", elle vise à simplifier et à accélérer les procédures d'autorisation tant pour les projets d'énergies renouvelables (EnR) que pour les projets de réseaux nécessaires à l'intégration de ces derniers dans le système électrique. La Commission européenne a adressé, le 30 janvier 2026, un avis motivé complémentaire à la France pour n'avoir toujours pas transposé l'ensemble des dispositions de la directive. 77 Évaluations préalables des articles du PLF 2026, p. 150. 78 Article 64 de la loi n° 2026-103 du 19 février 2026 de finances pour 2026. 79 Règlement (UE) 2023/2405 du Parlement européen et du Conseil du 18 octobre 2023 relatif à l’instauration d’une égalité des conditions de concurrence pour un secteur du transport aérien durable (ReFuelEU Aviation).
 
 <!-- p. 118 -->
-<!-- entete-page: 116 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Recommandation n° 2 : Aligner les taux d’accise qui ne respecteraient pas les minima prévus par la directive taxation de l’énergie avec ces minimas et mettre en conformité les incitations au développement des biocarburants avec la directive RED III.
 
@@ -1686,14 +1584,12 @@ Une première option pourrait être de neutraliser la diminution des quotas grat
 [^80]: 80 La composante carbone incluse dans l’accise n’est pas considérée comme une « taxe nationale sur le carbone » au sens du SEQE 2, dès lors qu’elle n’est pas dissociable avec l’accise sur les énergies et qu’elle ne partage pas les caractéristiques du SEQE 2 (champ des activités couvertes, émissions prises en compte, facteurs d’émission, etc.).
 
 <!-- p. 119 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 117 -->
 
 Une seconde option pourrait être de prévoir le maintien à moyen terme des taux réduits et exonérations applicables à certains secteurs concernés par l’évolution de la tarification du premier marché carbone et la création du second. Pour éviter les effets d’aubaine et assurer un cadre de concurrence équitable au niveau international, les taux réduits et exonérations pourraient être ciblés sur les secteurs très exposés à la concurrence internationale et ayant une consommation importante d’énergie rapportée à leur coût de production. Cette option présenterait plusieurs avantages. D’une part, elle permettrait de garantir une plus grande stabilité pour les entreprises concernées. La date exacte de sortie de ce régime pourrait être définie à l’avance par le législateur afin de donner à ces entreprises une visibilité sur le cadre fiscal applicable à leur consommation d’énergie. D’autre part, elle permettrait de renforcer la place des marchés carbone dans la tarification effective du carbone et ainsi de mieux couvrir les émissions non énergétiques de gaz à effet de serre.
 
 Cette option serait également conciliable avec une sortie plus rapide des tarifs réduits d’accise sur les énergies fossiles bénéficiant à des secteurs peu ou pas exposés à la concurrence internationale. Enfin, cette option apparaît conforme au cadre européen fixé par la directive sur la taxation de l’énergie. Le cumul des critères d’énergo-intensivité et d’exposition à la concurrence internationale est en effet déjà mobilisé pour définir le périmètre de certains tarifs réduits bénéficiant au secteur industriel. Une attention particulière devra cependant être portée au ciblage des secteurs concernés, afin de trouver un équilibre entre protection des secteurs exposés et soutien à la décarbonation. Si l’appréciation du ratio consommation d’énergie/coût de production pourra être réalisée sans difficulté avec les données de l’Insee et du SDES, la mesure de l’exposition à la concurrence internationale sera plus délicate, en l’absence d’indicateur statistique unique en la matière81.
 
 <!-- p. 120 -->
-<!-- entete-page: 118 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 25 : Exposition internationale par secteur d’activité en fonction du ratio consommation d’énergie/production en 2023
 
@@ -1704,7 +1600,6 @@ Source : CPO, d’après la méthode de l’Insee Grand Est (exposition internat
 [^81]: 81 Les données présentées dans le cadre de ce rapport ont été établies en reprenant la méthode développée par l’Insee Grand Est que le CPO avait déjà mobilisées pour ses analyses de la fiscalité de l’industrie. CPO, Tracer un cadre fiscal et social pluriannuel pour l’industrie française, septembre 2025.
 
 <!-- p. 121 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 119 -->
 
 Les régimes dérogatoires d’accise sur les énergies fossiles bénéficiant à des secteurs ayant une faible exposition internationale et une faible intensité énergétique auraient vocation à être remises en cause assez rapidement.
 
@@ -1719,7 +1614,6 @@ La transition de ce secteur est en effet essentielle pour garantir le respect de
 [^82]: 82 Prévue à l’article 94 de la loi de finances pour 2024.
 
 <!-- p. 122 -->
-<!-- entete-page: 120 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 26 : Répartition modale du transport intérieur de marchandises en Europe en 2022
 
@@ -1730,7 +1624,6 @@ Compte tenu de l’arrivée à maturité d’une alternative technologique et du
 [^83]: 83 Achim, Chassang, Lopez, Malmendier, Saussay, Schnitzer, Schubert, Schwartz, Werding, Décarboner le transport routier de marchandises, déclaration conjointe du Conseil d’analyse économique et du Conseil franco-allemand des experts économiques, mars 2025. 84 Heining F., Werner M., Schill W., Jöhrens, J., Ruscher M., Pelzeter J. (2024) : « Kriterienset zur Bewertung von Technologiekonfigurationen für elektrische Lkw », ifeu.
 
 <!-- p. 123 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 121 -->
 
 L’engagement d’une hausse anticipée de ce tarif réduit au niveau national risquerait à l’inverse d’aggraver le différentiel de concurrence du transport routier international de marchandises français par rapport à ses concurrents européens. En effet, bien que bénéficiant d’un tarif réduit de 45,19 €/MWh85, le gazole commercial utilisé pour le transport de marchandises est plus coûteux que celui vendu dans le reste de l’UE (37,91 €/MWh en moyenne pour l’année 2024). Seule la Finlande dispose d’un niveau d’un tarif d’accise plus élevé pour le transport routier de marchandises.
 
@@ -1743,7 +1636,6 @@ Les gazoles dits « non routiers » (GNR), également appelés gazoles « rouges
 [^85]: 85 Contre 60,75 €/MWh pour le tarif normal sur les gazoles utilisés comme carburant. 86 Conseil de l’UE, Draft Council Directive restructuring the Union framework for the taxation of energy products and electricity (recast), n° 14451/25 (cf. notamment son article 19§2). Ce projet, discuté le 13 novembre 2025 et dont l’adoption nécessitait l’unanimité au Conseil, n’a pas prospéré.
 
 <!-- p. 124 -->
-<!-- entete-page: 122 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Afin de soutenir la transition écologique, l’article 60 de la loi de finances pour 2020 prévoyait la suppression progressive en trois étapes du tarif réduit sur le GNR agricole et non agricole entre 2020 et 202287, avec en parallèle des mesures d’accompagnement, notamment la mise en œuvre de dispositifs de suramortissement visant à faciliter l’acquisition d’engins recourant à des énergies alternatives et à soutenir les petites et moyennes entreprises distribuant uniquement du GNR.
 
@@ -1756,7 +1648,6 @@ En outre, une révision de l’accise ne répondrait que partiellement aux enjeu
 [^87]: 87 Sauf pour certaines opérations, telles que les usages agricoles, les opérations de damage et de déneigement des routes de montagne, les segments des industries extractives fortement exposées à la concurrence internationale, le transport ferroviaire et la manutention portuaire. 88 I4CE, Les financements publics du système alimentaire français : quelle contribution à la transition écologique ? - septembre 2024.
 
 <!-- p. 125 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 123 -->
 
 Ce maintien à moyen terme du tarif applicable début 202689 ne préjugerait pas de ses modalités de mise en œuvre, le mécanisme de remise intégrale dès la facturation devant faire l’objet d’une évaluation de son efficacité dans la lutte contre la fraude.
 
@@ -1771,7 +1662,6 @@ Au niveau national, la taxe sur les billets d’avion (TSBA) a été révisée d
 [^89]: 89 Dans un contexte de hausse du prix des carburants, le Gouvernement a annoncé que les agriculteurs bénéficieront d’une exonération totale du droit d’accise sur le gazole non routier (GNR) agricole pour le mois d’avril 2026. 90 L’article 142 de la loi n° 2021-1104 du 22 août 2021 portant lutte contre le dérèglement climatique et renforcement de la résilience face à ses effets fixait comme objectif que le transport aérien s’acquitte à partir du 1er janvier 2025 « d’un prix carbone au moins équivalent au prix moyen constaté sur le marché du carbone pertinent ».
 
 <!-- p. 126 -->
-<!-- entete-page: 124 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Au niveau international, plusieurs propositions sont envisagées.
 
@@ -1780,7 +1670,6 @@ D’une part, au niveau de l’Union européenne, le projet de révision initial
 [^91]: 91 Rapport de la convention citoyenne pour le climat du 29 janvier 2021, proposition SD-E1 « Adopter une écocontribution kilométrique renforcée ». 92 DGAC, Premiers retours sur la hausse de TSBA de mars 2025 : baisse de compétitivité du transport aérien français, novembre 2025. 93 Conseil de l’UE, Draft Council Directive restructuring the Union framework for the taxation of energy products and electricity (recast), n° 14451/25 (cf. son article 15).
 
 <!-- p. 127 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 125 -->
 
 D’autre part, plusieurs mécanismes internationaux de réduction ou de compensation des émissions de CO2 ont été adoptés ou sont en cours d’adoption.
 
@@ -1793,7 +1682,6 @@ Ces mécanismes européens ou internationaux, bien qu’imparfaits, sont à priv
 [^94]: 94 Acronyme de Carbon Offsetting and Reduction Scheme for International Aviation (régime de compensation et de réduction du carbone pour l’aviation internationale) 95 Les vols domestiques n’y sont pas soumis. 96 Ce mécanisme ne permettra donc pas à lui seul d’atteindre l’objectif de neutralité carbone fixé par l’Union européenne pour 2050, en raison du seuil d’émission fixé. 97 Organisation maritime internationale, L’OMI approuve la réglementation « net-zéro » pour le transport maritime mondial, 11 avril 2025.
 
 <!-- p. 128 -->
-<!-- entete-page: 126 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### 2.2.4. Des tarifs réduits sur l’industrie déjà conditionnés à des critères d’exposition internationale
 
@@ -1804,7 +1692,6 @@ Dans un contexte où le SEQE/ETS 2 aura vocation à s’appliquer à l’ensembl
 [^98]: 98 Il existe aussi un tarif réduit sur les gaz naturels combustibles pour les installations intensives en énergie exposées à la concurrence internationale non soumises au marché carbone européen mais relevant d’activités soumises à ce marché. 99 Cf. article 20 de la LFI 2025 et article 71 de la LFI 2026. . 100 Inspection générale des finances, Revue des dépenses sur les aides aux entreprises, mars 2024.
 
 <!-- p. 129 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 127 -->
 
 <!-- tableau id=p129-t121 pages=129 -->
 - **Titre** : Graphique n° 27 :  prix de l’électricité et du gaz dans l’industrie en Chine, en Europe et aux États-Unis en 2024
@@ -1826,7 +1713,6 @@ Au sein de l’Union européenne, en 2024, le prix du gaz naturel pour les entre
 Source : SDES, Eurostat
 
 <!-- p. 130 -->
-<!-- entete-page: 128 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Graphique n° 29 : prix du gaz naturel hors TVA (en € par MWh)
 
@@ -1837,7 +1723,6 @@ Source : SDES, Eurostat
 Recommandation n° 3 : Dans le contexte du déploiement du second marché carbone européen et de la diminution des quotas gratuits sur le premier, maintenir les exonérations et tarifs réduits d’accise sectoriels pour les secteurs d’activité à forte intensité énergétique et exposés à la concurrence internationale, le temps que des alternatives technologiques compétitives à l’usage d’énergie carbonée soient développées.
 
 <!-- p. 131 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 129 -->
 
 ### 2.3. Poursuivre graduellement la révision de la structure des taux normaux d’accise sur l’énergie pour accompagner la transition énergétique
 
@@ -1852,7 +1737,6 @@ Un véhicule essence consomme davantage pour une distance similaire et émet 11 
 [^101]: 101 IGF, « Les prix, les marges et la consommation des carburants », novembre 2012. 102 IFPEN, « Etude Emissions Euro 6d-TEMP pour le MTE », Rapport de synthèse, 2020.
 
 <!-- p. 132 -->
-<!-- entete-page: 130 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Dans ce contexte et afin d’atteindre la neutralité carbone en 2050, le plan climat élaboré en 2017 prévoyait notamment en son axe 4 d’assurer « la convergence de la fiscalité essence-diésel au cours du quinquennat ». À partir de 2018 et à la suite du mouvement des gilets jaunes, ce rattrapage n’a pas eu lieu dans le calendrier escompté.
 
@@ -1867,7 +1751,6 @@ Le prix moyen toutes taxes comprises de l’électricité pour les ménages rapp
 [^103]: 103 L’énergie primaire est contenue directement dans les ressources naturelles. Le gaz naturel ou le bois sont des énergies primaires utilisables sans transformation. L’énergie finale consommée représente la quantité d’énergie totale effectivement utilisée par le consommateur, en rajoutant à l’énergie primaire l’énergie nécessaire à sa production et à son transport. L’électricité est obtenue par transformation de ressources naturelles avec un rendement moyen inférieur à 40% et doit être acheminée jusqu’aux lieux d’utilisation, d’où des pertes de transport. Un facteur de conversion de 1,9 est utilisé pour passer de l’énergie primaire à l’énergie finale consommée.
 
 <!-- p. 133 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 131 -->
 
 ##### Graphique n° 30 : décomposition du prix de l’électricité et des combustibles fossiles pour les ménages en 2024
 
@@ -1880,7 +1763,6 @@ La fiscalité participe à ce différentiel de prix. La structure de taux de l�
 Constat n° 12 : La structure actuelle des taux normaux de l’accise sur les énergies, qui repose pour les ménages sur une taxation du gaz et du fioul inférieure à celle de l’électricité et une taxation du diésel inférieure à celle de l’essence, n’est pas cohérente avec les objectifs de transition énergétique.
 
 <!-- p. 134 -->
-<!-- entete-page: 132 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le projet de révision de la directive taxation de l’énergie prévoit notamment de réviser les minima de taxation garantis par la directive, afin de s’assurer que ces minima soient plus cohérents avec la transition énergétique et notamment que le minimum sur l’électricité soit plus faible que celui sur le gaz naturel. Si les débats sur ce projet de directive sont toujours en cours au Conseil, cette disposition figure encore dans le projet de compromis présenté pour discussion au Conseil par la présidence danoise en novembre 2025 et la Commission européenne a annoncé pour mai 2026 une nouvelle proposition de texte visant à abaisser les taxes sur l’électricité et les frais de réseau.
 
@@ -1895,7 +1777,6 @@ Par ailleurs, le début de la trajectoire d’alignement pourrait intervenir en 
 Recommandation n° 5 : Engager, à l’échéance de l’actuelle période de déploiement des certificats d’économie d’énergie, une trajectoire d’augmentation des taux normaux de l’accise sur le gaz et le fioul pour le secteur résidentiel et de baisse de celui applicable à l’électricité consommée par les ménages.
 
 <!-- p. 135 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 133 -->
 
 Pour tenir compte de la situation des ménages qui ne pourraient financer un changement de leur mode de chauffage, des aides à l’investissement devront être déployées (cf. chapitre II).
 
@@ -1908,7 +1789,6 @@ La mise en œuvre du second marché carbone européen, la diminution des quotas 
 En revanche, à l’horizon de la fin de la transition énergétique, même en retenant les orientations proposées par le présent rapport, la décarbonation et l’amélioration de l’efficacité énergétique conduiraient à une baisse mécanique de l’accise sur l’énergie dont rien ne permet d’affirmer qu’elle sera compensée spontanément par d’autres effets. Dans ce contexte, une stratégie de financement devra être explicitée suffisamment tôt. Il ne s’agit pas ici, comme le faisait le rapport Pisani-Ferry-Mahfouz, de trouver des ressources transitoires pour financer un surcroît temporaire d’investissements pendant la transition énergétique, mais de définir un nouvel équilibre financier de long terme. Les choix devront probablement combiner la diminution des dépenses publiques, la sollicitation d’autres impositions, sur les usages de l’énergie, sur d’autres produits dont la demande est peu élastique au prix ou plus globalement sur la consommation.
 
 <!-- p. 136 -->
-<!-- entete-page: 134 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ### 3.1. Une augmentation d’autres taxes indirectes ne doit pas être écartée a priori
 
@@ -1923,7 +1803,6 @@ Au niveau agrégé, le rendement d'une hausse uniforme de TVA serait principalem
 [^104]: 104 M. Gesta (2025), Analyse de la composition des recettes de TVA, Trésor-éco n° 371 105 Une étude sur données 2016 estime que ces effets viennent réduire de 15% le rendement initial au bout de trois ans. André M., Biotteau A.L.,(2021), Effets de moyen terme d’une hausse de TVA sur le niveau de vie et les inégalités, Economie et statistique n° 522-523.
 
 <!-- p. 137 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 135 -->
 
 Cette exposition différente au relèvement de la TVA doit néanmoins être mise en regard des évolutions des taux d’effort énergétique permises notamment par le niveau de taxation plus faible de l’électricité par rapport aux carburants. Les simulations du CGDD présentées au chapitre II mettent en évidence, dans le scénario AMS de la SNBC 3, une baisse moyenne du taux d’effort énergétique de 1,4 point en 2030 ; celle-ci atteint 2,5 points pour le premier cinquième de niveau de vie, malgré la mise en œuvre du SEQE/ETS 2, contre seulement 0,7 point pour le cinquième le plus aisé.
 
@@ -1938,7 +1817,6 @@ Cette propriété qui reste en partie vraie à court terme l’est de moins en m
 À titre illustratif, cette question peut se poser pour la consommation de contenus produits par l’économie numérique. Il ne s’agirait pas ici d’une taxation des entreprises du numérique, mais de la consommation finale des contenus diffusés par ces entreprises. Les éléments de fiscalité d’ores et déjà existants, comme les taxes sur les contenus audiovisuels numériques, illustrent toutefois la difficulté à intégrer dans l’assiette d’une taxe indirecte supportée par le consommateur final (même si elle est collectée par la plateforme) des contenus gratuits dont les plateformes de diffusion sont financées par la publicité. La capacité de ces taxes à se transformer en impositions de rendement de type « accise » reste donc incertaine.
 
 <!-- p. 138 -->
-<!-- entete-page: 136 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 ##### Encadré 11 : Une taxation des contenus audiovisuels numériques au rendement limité
 
@@ -1949,7 +1827,6 @@ Une taxe sur la diffusion de contenus audiovisuels a été créée en France dè
 La fiscalité des carburants joue aujourd’hui un rôle important dans la tarification des externalités négatives liées au transport routier qui ne se limitent pas à la pollution. La décarbonation conduira à une baisse de ces externalités négatives mais aussi paradoxalement à une baisse de leur taux de couverture, sauf si ces coûts externes sont facturés à l’utilisateur par d’autres instruments.
 
 <!-- p. 139 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 137 -->
 
 ##### 3.2.1. Des externalités négatives du transport routier en baisse mais moins bien couvertes par la fiscalité après la décarbonation
 
@@ -1964,7 +1841,6 @@ En milieu urbain, la fiscalité de l’usage passe également par les redevances
 [^106]: 106 Santos, G., Behrendt, H., Maconi, L., Shirvani, T., & Teytelboym, A. (2010). Part I: Externalities and economic policies in road transport. Research in transportation economics, 28(1), 2-45. 107 L’inclusion de la congestion parmi les externalités négatives du transport routier fait l’objet d‘un débat. Dans le présent rapport, elle est considérée comme un coût non marchand qui est supporté par les usagers de la route. 108 Direction générale du Trésor, Les enjeux économiques de la transition vers la neutralité carbone – Rapport intermédiaire, décembre 2023
 
 <!-- p. 140 -->
-<!-- entete-page: 138 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Enfin, l’usage de certaines infrastructures routières fait l’objet de péages, qui sont juridiquement des redevances. Le code de la voirie routière pose le principe de la gratuité des autoroutes, tout en prévoyant la possibilité d’instaurer des péages lorsque la construction ou l’exploitation est concédée à un tiers, ou lorsque le péage est affecté au financement d’ouvrages particuliers. Les péages autoroutiers perçus sur le réseau concédé couvrent ainsi les coûts d’exploitation, d’entretien et d’investissement, ainsi que la rémunération des capitaux investis par les concessionnaires, sous le contrôle de l’État et de l’Autorité de régulation des transports qui veille, notamment, au respect des règles de fixation des tarifs. Ces redevances contribuent à renchérir l’usage de l’automobile sur certains axes, en particulier les grands itinéraires interurbains, et constituent un élément important du coût de la mobilité routière pour les usagers.
 
@@ -1975,7 +1851,6 @@ Enfin, l’usage de certaines infrastructures routières fait l’objet de péag
 [^109]: 109 En l’absence d’électrification, la hausse des émissions de gaz à effet de serre entraînerait une augmentation des externalités négatives et une basse du taux de couverture encore plus importante.
 
 <!-- p. 141 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 139 -->
 
 ##### Graphique n° 31 : Taux de couverture des externalités liées à l’usage des véhicules routiers dans le scénario AMS
 
@@ -1990,7 +1865,6 @@ Cette baisse attendue de la couverture des externalités pourrait justifier éco
 Chaque kilomètre parcouru génère des coûts pour la collectivité : émissions de gaz à effet de serre, pollution atmosphérique locale, bruit, usure des infrastructures, risques d’accidents. Une taxe kilométrique ou un péage constituent des modalités de tarification de ces externalités plus directes que la taxation de l’énergie utilisée par le véhicule. Elles sont toutefois soumises à des fortes contraintes juridiques et en termes d’acceptabilité.
 
 <!-- p. 142 -->
-<!-- entete-page: 140 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Le cadre de toute taxe ou redevance kilométrique applicable aux véhicules routiers est déterminé par la directive 1999/62/CE, dite « Eurovignette », modifiée en dernier lieu par la directive (UE) 2022/362. Ce texte fixe les règles communes applicables aux États membres lorsqu’ils choisissent de faire payer les usagers pour l’utilisation de certaines infrastructures routières. Le texte prohibe le cumul de plusieurs instruments sur un même tronçon pour une même catégorie de véhicules. En revanche, un péage unique peut comprendre plusieurs composantes (coûts d’infrastructure, coûts externes de pollution et de bruit, voire congestion), dès lors qu’elles respectent, s’agissant des poids lourds, les plafonds et les méthodes de calcul fixés par le droit de l’Union et qu’elles n’aboutissent pas à une discrimination directe ou indirecte fondée sur la nationalité ou l’origine des transports. Une « taxe kilométrique » sur les voitures particulières, lorsqu’elle est liée à l’usage de l’infrastructure, s’analyse, au regard de la directive, comme un péage fondé sur la distance parcourue.
 
@@ -2001,7 +1875,6 @@ Du fait de la réforme opérée par la directive (UE) 2022/362, les États membr
 [^110]: 110 La transposition française intervenue en 2023 (Code de la voirie routière, articles L119-11 à 13) se limite aux dispositions obligatoires de la directive et n’est appliqué qu’aux contrats de concession postérieurs à mars 2022.
 
 <!-- p. 143 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 141 -->
 
 ##### Encadré 12 : Les taxes kilométriques en Allemagne, en Islande et au Royaume-Uni
 
@@ -2014,7 +1887,6 @@ Le projet de loi-cadre relatif au développement des transports prévoit le main
 [^111]: 111 Incentives and Legislation | European Alternative Fuels Observatory (europa.eu)
 
 <!-- p. 144 -->
-<!-- entete-page: 142 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les possibilités de développement d’une taxe kilométrique ne concerneraient donc que le réseau non concédé, dans le cadre de projets portés par les collectivités territoriales. L’échec passé de l’écotaxe en France, malgré des réussites à l’étranger, montre l’importance d’une réflexion fine en amont sur les caractéristiques du réseau soumis à taxation pour faciliter l’acceptation de la taxe et, dans le cas d’un système nécessitant des infrastructures lourdes de collecte, l’importance d’une stabilité du droit applicable pour amortir les équipements.
 
@@ -2023,7 +1895,6 @@ Les possibilités de développement d’une taxe kilométrique ne concerneraient
 La création d’une taxe kilométrique pour les poids lourds en Allemagne (LKW-Maut) à partir de 2005 a entraîné une réflexion sur la création d’une taxe analogue en France, notamment en Alsace afin d’éviter le report du trafic. La loi de finances pour 2009 créait une écotaxe poids lourds qui devait s’appliquer à partir de 2014 sur un réseau de 15 000 kms, dont 10 000 kms de routes, hors réseau autoroutier concédé déjà soumis à péage. Pour neutraliser les impacts de l’écotaxe sur la compétitivité des entreprises de transport routier, l’État devait mettre en place un dispositif de répercussion de l’augmentation du prix du transport sur les donneurs d’ordre, c’est-à-dire les chargeurs. Or, il a été très vite confronté à la difficulté de mettre en œuvre un tel mécanisme, dérogatoire au principe de la négociation commerciale. En outre, la logique même de la taxe, fondée sur un barème kilométrique, a été contestée, notamment en Bretagne, qui a une tradition de routes gratuites. La contestation, qui s’est cristallisée à partir de l’installation des portiques de contrôle sur le réseau taxé (mouvement des « Bonnets rouges »), a conduit à la « suspension » de l’écotaxe en octobre 2013, puis à l’abandon du projet un an plus tard, avec un coût important pour l’État. Des possibilités d’expérimentation régionales de taxes poids lourds ont cependant été rouvertes en 2021 sur le réseau de la collectivité européenne d’Alsace, puis sur le réseau national mis à disposition des régions. La collectivité européenne d’Alsace a adopté en octobre 2024 le principe de la mise en œuvre d’une telle taxe en janvier 2027.
 
 <!-- p. 145 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 143 -->
 
 ##### 3.2.3. Des marges d’évolution de la fiscalité des véhicules routiers
 
@@ -2036,7 +1907,6 @@ La fiscalité liée à la détention se caractérise par une dissymétrie marqu�
 [^112]: 112 En 2024, les entreprises représentaient 52 % des véhicules légers neuf vendus en France. Leurs achats conditionnent en large partie le marché de l’occasion quelques années plus tard. 113 La détention des véhicules particuliers reste indirectement imposée par la taxe spéciale sur les conventions d’assurance (TSCA).
 
 <!-- p. 146 -->
-<!-- entete-page: 144 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 1ᵉʳ janvier 2024 la taxe annuelle sur les émissions de polluants atmosphériques. S’y ajoute une taxe annuelle incitative au verdissement des flottes de plus de 100 véhicules, instaurée par la LFI pour 2025. À côté de ces taxes pesant sur les véhicules de tourisme, la détention de véhicules lourds de transport de marchandises reste soumise à une imposition annuelle spécifique (taxe annuelle sur les véhicules lourds de transport de marchandises), héritière de l’ancienne « taxe à l’essieu ».
 
@@ -2049,7 +1919,6 @@ Tout en possédant les mêmes avantages de simplicité de mise en œuvre et de g
 [^114]: 114 La suppression de l’abattement au malus pour les véhicules hybrides non rechargeables pourrait aussi être envisagée.
 
 <!-- p. 147 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 145 -->
 
 ##### 3.2.4. L’augmentation de l’accise sur l’électricité ne saurait être anticipée au risque de bloquer la transition du transport
 
@@ -2058,7 +1927,6 @@ Historiquement, la France taxe moins les énergies de chauffage (électricité m
 Cette perspective se heurte aujourd’hui à l’absence de solution technique permettant de distinguer les flux électriques en fonction de leur usage chez les particuliers. Si cet obstacle était levé, les anticipations d’un tel relèvement pourraient freiner la transition, sauf si le coût de la recharge restait malgré cette hausse significativement inférieure au plein d’essence et si le calendrier du relèvement était défini à l’avance, de façon à garantir la rentabilité des investissements dans les véhicules électriques pour les ménages et pour les entreprises.
 
 <!-- p. 148 -->
-<!-- entete-page: 146 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 L’électricité constitue un flux homogène : le réseau ne distingue pas, par nature, les kWh destinés à l’éclairage, au chauffage, à l’industrie ou à la recharge d’un véhicule électrique. La différenciation ne peut intervenir qu’au niveau des installations terminales et des dispositifs de mesure qui y sont associés. Pour les bornes publiques ou semi-publiques (voirie, parkings, commerces, entreprises ouvertes au public), la quantité d’électricité délivrée à chaque session est déjà mesurée et fait l’objet d’une facturation spécifique, ce qui n’est pas le cas pour l’ensemble des bornes privées. Dans la grande majorité des logements, la recharge s’effectue soit sur des prises domestiques classiques, soit via des bornes murales raccordées au tableau général. Le compteur principal mesure la consommation globale du site sans ventilation par usage. Pour que l’administration fiscale puisse appliquer une accise spécifique à la seule consommation liée aux véhicules, il serait nécessaire d’isoler ces consommations par un dispositif de comptage dédié et certifié.
 
@@ -2067,7 +1935,6 @@ En Californie, le suivi de la recharge résidentielle des véhicules électrique
 Si une solution technique semble donc exister, des obstacles juridiques et pratiques importants subsistent. La directive sur la taxation de l’énergie ne prévoit pas une taxation différenciée de l’électricité selon ses usages. L’exemple californien repose sur un dispositif incitatif et volontaire dont la transposition sous la forme d’une obligation d’équipement liée à un dispositif fiscal peut s’avérer complexe et favoriser la fraude. Le coût de déploiement des compteurs dédiés devrait être balancé avec les avantages attendus.
 
 <!-- p. 149 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 147 -->
 
 En termes de politique publique, une hausse trop précoce de l’accise sur l’électricité pour les recharges de véhicules pourrait entraîner des difficultés dans l’électrification du parc automobile, pourtant indispensable à la décarbonation. Cela réduirait directement l’avantage économique de la voiture électrique à l’usage. Aujourd’hui, une partie de l’attractivité des véhicules électriques repose sur un coût au kilomètre inférieur à celui d’un véhicule thermique, grâce à une électricité moins taxée que les carburants fossiles. En renchérissant l’électricité, on réduit l’écart entre le « plein » électrique et le plein de carburant : le signal prix en faveur de l’électrique devient moins lisible. Pour un ménage, surtout modeste, l’arbitrage entre garder un véhicule thermique amorti ou investir dans un véhicule électrique plus cher à l’achat devient alors moins favorable au basculement.
 
@@ -2078,7 +1945,6 @@ Un relèvement précoce de la fiscalité sur l’électricité créerait égalem
 Si elle est envisageable en fin de période, l’augmentation de l’accise sur l’électricité ne saurait donc être anticipée au risque de bloquer la transition. Une solution possible pour ancrer les anticipations des ménages et des entreprises serait d’adopter dans un instrument législatif une planification de long terme, mettant en regard un relèvement modéré du tarif en fin de période et l’atteinte d’objectifs d’électrification du parc. Dans tous les cas, le tarif-cible de l’accise sur l’électricité devra préserver la rentabilité à long terme de l’investissement dans un véhicule électrique plutôt que dans un véhicule thermique.
 
 <!-- p. 150 -->
-<!-- entete-page: 148 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Constat n° 14 : Une différenciation des tarifs d’accise sur l’électricité en fonction de l’usage n’est pas souhaitable pendant la transition. À plus long terme, elle nécessiterait une base juridique européenne et des évolutions technologiques des compteurs.
 
@@ -2095,7 +1961,6 @@ Au total les choix de finances publiques passent sans doute par la combinaison d
 Recommandation n° 6 : Définir une stratégie à long terme pour faire face aux pertes d’accise liées à la sortie des énergies fossiles en combinant une diminution des dépenses publiques avec la sollicitation d’autres impositions portant sur les usages de l’énergie, sur d’autres produits dont la demande est peu élastique au prix ou plus globalement sur la consommation.
 
 <!-- p. 151 -->
-<!-- entete-page: QUEL AVENIR POUR LA FISCALITÉ DE L’ENERGIE ? 149 -->
 
 # Conclusion
 
@@ -2108,7 +1973,6 @@ La hausse du prix du pétrole observée dans le contexte des tensions au Moyen-O
 Les ménages qui auront pu mener à bien les investissements de d’efficacité énergétique du chauffage et l’électrification de leur mode de transport bénéficieront d’un gain de pouvoir d’achat qui, sous les hypothèses retenues par la stratégie nationale bas carbone 3, serait supérieur à l’augmentation des prix de l’énergie pour les ménages induite par la mise en place d’un second marché carbone européen prévue pour 2028. Ceci doit conduire à privilégier des aides à l’investissement dans la décarbonation ciblées sur les plus modestes et les plus exposés par rapport à des mesures générales de baisse de la fiscalité de l’énergie pour accompagner le déploiement de ce second marché carbone.
 
 <!-- p. 152 -->
-<!-- entete-page: 150 CONSEIL DES PRÉLÈVEMENTS OBLIGATOIRES -->
 
 Les effets de la diminution des quotas gratuits du premier marché carbone et de la mise en place du second se feront également sentir sur les entreprises qui bénéficient aujourd’hui, pour nombre d’elles, de tarifs réduits d’accise sur les carburants, le gaz ou l’électricité. La maturité et la compétitivité des alternatives technologiques aux énergies fossiles dans ces secteurs et l’exposition internationale des entreprises concernées devront être prises en compte dans la réévaluation des dépenses fiscales favorables aux énergies fossiles.
 

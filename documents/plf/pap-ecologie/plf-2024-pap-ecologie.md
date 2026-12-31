@@ -313,7 +313,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Écologie, développement et mobilité durables
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Écologie, développement et mobilité durables Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -344,7 +343,6 @@ Le plan eau, annoncé par le Président de la République le 30 mars dernier, do
 Le fonds pour l’accélération de la transition écologique dans les territoires, créé lors de la loi de finances pour 2023, permet de soutenir les collectivités territoriales, leurs partenaires et leurs opérateurs dans leurs projets de rénovation, d’aménagements et les multiples services aux citoyens qui contribuent à l’adaptation au changement climatique et à l’amélioration du cadre de vie en ville, en campagne, sur le littoral ou en montagne, en métropole ou dans les outre-mer. Le fonds vert a suscité dès les premiers mois de son déploiement une très forte mobilisation des acteurs locaux avec plus de 15 000 projets présentés justifiant ainsi son renforcement en 2024 et sa pérennisation. Il s’adapte aux besoins de chaque territoire dans une logique de souplesse et de fongibilité coordonnant différents champs d’action du pôle ministériel. Chacune des actions peut être accompagnée ou précédée par un appui en ingénierie. Ses procédures seront encore améliorées pour faciliter les demandes des porteurs de projet tout en assurant le respect des objectifs écologiques et un suivi des impacts attendus en relation avec les grands objectifs de la transition écologique.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Écologie, développement et mobilité durables Mission 13 -->
 
 S’agissant de la prévention des risques, les actions de l’État portent sur des problématiques toujours plus d’actualité : la poursuite de la mise en sécurité des logements autour de sites Seveso, la mise en œuvre de la loi relative à la lutte contre le gaspillage et à l’économie circulaire, la prévention des impacts sanitaires liés aux pollutions et nuisances ainsi que la mise en œuvre d’une 4 génération du plan national santé-environnement, ᵉ enfin la poursuite d’une politique structurée contre les risques d’inondation ou les risques sismiques en particulier aux Antilles, avec un accompagnement financier porté principalement par le fonds de prévention des risques naturels majeurs. De nombreux opérateurs appuient l’État dans ces politiques publiques et se rattachent à ce programme comme l’ADEME ainsi que l’ASN, autorité indépendante, sur les enjeux de sûreté nucléaire liés aux installations en production ou à l’EPR en construction.
 
@@ -369,7 +367,6 @@ Ces programmes financent :
 La politique nationale des transports (programme 203 « Infrastructures et services de transport »), dont la première finalité est de répondre aux besoins de mobilité de l’ensemble de nos concitoyens sur tous les territoires et de développement de notre économie, participe largement à la transition écologique et énergétique de la France ainsi qu’à sa cohésion sociale et territoriale. Dans un cadre résolument intermodal et innovant, elle contribue à répondre aux enjeux de préservation de l’environnement et du cadre de vie des Français et d’amélioration de la compétitivité de l’économie française, pour laquelle les réseaux de transport constituent un atout important. Dans le cadre du plan d’avenir pour les transports, les ressources de l’AFITF augmentent de 0,8 Md€ par rapport à 2023, hausse qui sera affectée en priorité aux modes alternatifs à la route et à la régénération des réseaux (y compris routiers). La politique des transports, transformée par la loi d’orientation des mobilités (LOM) en une politique globale de la mobilité, s’inscrit dès 2024 pleinement dans le plan France Nation
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Écologie, développement et mobilité durables Mission Présentation stratégique de la mission PLF 2024 -->
 
 Verte, dont elle constitue un des leviers indispensables pour atteindre les objectifs environnementaux de la France.
 
@@ -409,7 +406,6 @@ Au total, les effectifs portés par la mission EDMD, évolueront en PLF 2024 de 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Écologie, développement et mobilité durables Mission 15 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -443,7 +439,6 @@ Pour l’évaluation de la part modale du vélo dans les trajets domicile-travai
 La part modale du vélo dans les trajets domicile-travail ne bénéficie pas des mêmes sources d’observations que celles permettant d’alimenter l’évaluation des valeurs prévisionnelles des autres parts modales des transports.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Écologie, développement et mobilité durables Mission Présentation stratégique de la mission PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -478,7 +473,6 @@ Par ailleurs, toujours dans le cadre de la SNDFF, l’État finance également d
 L’ensemble de ces financements devrait permettre de capter des trafics supplémentaires. Les objectifs de 2024 à 2026 (11,5 % en 2026) ont ainsi été formulés sur la base des observations du contexte actuel, en intégrant des effets liés aux orientations des politiques publiques en termes de subventions d’exploitation et d’investissement. Ces financements devraient permettre une augmentation de la progression des trafics dans les prochaines années.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Écologie, développement et mobilité durables Mission 17 -->
 
 Le transport fluvial est notamment très lié au déplacement de matériaux de construction, de produits céréaliers et de conteneurs. Ces trafics n’étant pas amenés à évoluer substantiellement dans les prochaines années, une légère augmentation permettant d’atteindre les 2,3 % de l’objectif de la PPE en 2024, notamment portée par les grands travaux en agglomération parisienne (JO et Grand paris express), est une cible cohérente.
 
@@ -519,7 +513,6 @@ La notion de « sécurité industrielle » est directement corrélée aux risq
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Écologie, développement et mobilité durables Mission Présentation stratégique de la mission PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -556,7 +549,6 @@ Depuis l’adoption du plan climat en juillet 2017, l’atteinte de la neutralit
 Objectifs de moyen et long terme : en amont de l’adoption de l’accord de Paris, l’Union européenne a fait partie des premières à déposer à l’ONU sa contribution déterminée au niveau national (CDN) au printemps 2015, par laquelle elle s’engageait à réduire d’au moins 40 % ses émissions de gaz à effet de serre d’ici 2030 comparées à leur niveau de 1990, conformément aux décisions du Conseil européen des 23 et 24 octobre 2014. La France contribuait à cet objectif collectif de l’Union européenne en réduisant ses émissions domestiques de gaz à effet de serre de 40 % en 2030 par rapport à 1990. Cet objectif a été fixé dans la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte puis confirmé par la loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat, qui fixe également l’objectif d’atteindre la neutralité carbone à l’horizon 2050. La trajectoire visée pour y parvenir est précisée par la stratégie nationale « bas carbone » révisée en avril 2020 et les budgets « carbone » publiés en novembre 2015. Ces derniers, qui constituent des plafonds d’émission définis par période de quatre à cinq ans, sont actuellement fixés pour les périodes 2019-2023 et 2024-2028. La stratégie nationale bas-carbone, révisée en 2020, ajoute un quatrième plafond d’émission carbone pour la période 2029-2033. Afin de répondre au rehaussement de l’ambition au titre de l’accord de Paris, l’Union européenne s’est engagée à atteindre la neutralité climatique du continent au plus tard en 2050 (Conseil européen, décembre 2019) et a revu son objectif climatique à la hausse en visant une réduction d’au moins 55 % d’émissions nettes de gaz à effet de serre d’ici 2030 par rapport à 1990 (Conseil européen, décembre 2020). Elle a confirmé ses engagements dans une CDN révisée en décembre 2020 et les a inscrites dans la loi européenne climat de juin 2021.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Écologie, développement et mobilité durables Mission 19 -->
 
 Cette trajectoire rehaussée a donné lieu à la publication en juillet 2021 par la Commission d’un ensemble de propositions, dit « Ajustement à l’objectif 55 » visant à adapter les politiques européennes en matière de climat, d’énergie, de transport et de fiscalité au nouvel objectif de -55 % d’ici 2030. La majorité de ces nouvelles législations ou législations révisées a été adoptée et publiée. L’architecture européenne climatique, tout en continuant de reposer sur un triple pilier, a été renforcée pour atteindre ces nouveaux objectifs climatiques :
 
@@ -575,7 +567,6 @@ L’objectif de réduction de 20 % des émissions de GES de l’Union européen
 La France a contribué à l’effort européen en dépassant l’objectif national qui lui été assigné par l’UE dans le cadre de la décision pour le partage de l’effort (ESD) : -21.5 % pour un objectif national initial de -14 %.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Écologie, développement et mobilité durables Mission Présentation stratégique de la mission PLF 2024 -->
 
 Pour la période 2021-2023, le règlement sur le partage de l’effort révisé dans le cadre de l’ « Ajustement à l’objectif 55 » fixe un nouvel objectif pour la France de -47.5 % des émissions GES d’ici à 2030 par rapport à 2005. Dans le cadre de la future Stratégie française énergie climat, ce nouvel objectif sera traduit dans la Loi de programmation énergie-climat et cadrera l’effort à fournir d’ici à 2030 pour la Stratégie nationales bas-carbone (SNCB3). Le gouvernement a d’ores et déjà communiqué sur une réduction des émissions nettes de gaz à effet de serre de l’ordre de -55 % d’ici 2030 par rapport à 1990. Le secrétariat général à la planification écologique (SGPE) a rendu public en juillet 2023 une synthèse provisoire du plan de transition détaillant les leviers permettant d’atteindre ces nouveaux objectifs.
 
@@ -623,7 +614,6 @@ Mode de calcul :
 Pour les émissions « Réalisation 2022 », ce sont les chiffres de l’inventaire provisoire dit « Proxy 2022 » du Citepa de juin 2023 qui ont été utilisés.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Présentation stratégique de la mission Écologie, développement et mobilité durables Mission 21 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -634,7 +624,6 @@ Après le rebond des émissions constaté en 2021 (+6,4 %), les émissions de g
 Les cibles (projections des émissions de gaz à effet de serre par habitant) reprennent les parts annuelles indicatives des budgets carbone telles qu’approuvées dans le décret n° 2020-457 du 21 avril 2020 relatif aux budgets carbone nationaux et à la stratégie nationale bas-carbone. Comme pour la SNBC, les projections démographiques se fondent sur les travaux de l’INSEE.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -812,10 +801,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Écologie, développement et mobilité durables Mission 25 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -962,10 +949,8 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Écologie, développement et mobilité durables Mission 29 -->
 
 ##### ÉVOLUTION DEPUIS LE PROJET DE LOI DE FINANCES POUR 2023
 
@@ -1019,7 +1004,6 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Écologie, développement et mobilité durables Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -1047,7 +1031,6 @@ Les cibles (projections des émissions de gaz à effet de serre par habitant) re
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Infrastructures et services de transports Programme n° 203 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1082,7 +1065,6 @@ Dès 2024, l’action du programme est renforcée vers l’objectif de report mo
 - Dans le cadre du plan d’avenir pour les transports, les investissements dans les infrastructures de mobilités vertes seront en forte hausse grâce à une augmentation des ressources de l’AFITF de 0,8 Md€ par rapport à 2023 ;
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Infrastructures et services de transports Présentation stratégique Programme n° 203 33 -->
 
 - L’AFITF finance la nouvelle génération des volets mobilité des contrats de plan État Région (CPER), qui mobilisera 8,6 milliards d’euros. Ces contrats permettront notamment l’amorçage de la création des services express régionaux métropolitains, le développement du fret ferroviaire et la modernisation du réseau ferroviaire, ainsi que la mise en accessibilité aux personnes en situation de handicap de l’intégralité des gares nationales prioritaires. L’effort de réorientation des moyens est assumé avec une enveloppe sur les opérations routières qu’il est prévu de réduire de moitié par rapport au CPER précédent ;
 
@@ -1113,7 +1095,6 @@ Ces effectifs sont inscrits à l’action 8 du programme 217 « Conduite et pil
 Les enjeux spécifiques à chaque mode de transport sont présentés dans la partie JPE du PAP.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Infrastructures et services de transports Programme n° 203 Présentation stratégique PLF 2024 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1152,7 +1133,6 @@ Les enjeux spécifiques à chaque mode de transport sont présentés dans la par
 ##### INDICATEUR 5.1 : Niveau des embauches de conducteurs en contrepartie des départs en CFA
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1196,7 +1176,6 @@ Champ : opérations de développement ferroviaires, fluviales et portuaires d�
 Source des données  : maîtres d’ouvrage des projets (SNCF, VNF, grands ports maritimes…)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les opérations ferroviaires et fluviales prises en compte dans le calcul du sous-indicateur sont celles qui doivent faire l’objet d’une convention de réalisation au cours de l’année considérée. Concernant les opérations portuaires maritimes, il s’agit des opérations dont la décision de subvention a été prise.
 
@@ -1239,7 +1218,6 @@ Les opérations routières ayant le plus grand intérêt socio-économique avec 
 La modernisation des réseaux et des infrastructures de transports terrestres et portuaires constitue un facteur essentiel d’amélioration de l’offre, de fiabilisation et de sécurisation des déplacements de personnes et de transport de marchandises. L’objectif poursuivi est de régénérer et améliorer le service des réseaux ferroviaire et routier et à moderniser l’entretien et l’exploitation des infrastructures fluviales et portuaires à coûts maîtrisés, les situations dégradées du réseau existant entraînant des perturbations dans les déplacements et dans l’acheminement des marchandises.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 37 -->
 
 Deux indicateurs sont utilisés :
 
@@ -1279,7 +1257,6 @@ Ce sous-indicateur demeure toutefois sensible aux événements météorologiques
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -1332,7 +1309,6 @@ Elles intègrent plusieurs aspects dans leur calcul :
 Des efforts de performance devraient être effectués par SNCF Réseau sur les travaux d’entretien, permettant d’obtenir une diminution progressive du coût moyen des opérations d’entretien sur la période allant de 2023 à 2026.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 39 -->
 
 #### INDICATEUR
 
@@ -1389,7 +1365,6 @@ Afin de traduire l’indicateur de qualité de service (pour les usagers), l’i
 Cet indicateur s’analyse en complétant l’information avec un autre sous-indicateur présentant le linéaire de chaussées nécessitant un entretien structurel (G à I) qui traduit l’aspect patrimonial et les besoins d’investissement des chaussées du réseau routier national non concédé.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 La mesure est réalisée chaque année sur au moins 90 % du linéaire des chaussées du réseau routier national sur la voie circulée par les poids-lourds. Les données relevées l’année n sont disponibles et exploitables dans l’année suivante (n+1).
 
@@ -1448,7 +1423,6 @@ L’indicateur sur l’entretien des chaussées et la qualité de service aux us
 Les cibles 2023 à 2026 du sous-indicateur traduisant la proportion de chaussées nécessitant un entretien de surface et de structure est évaluée à 50 % au lieu de 45 % proposés au PAP 2023.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 41 -->
 
 La valeur de réalisation de l’indicateur était à 49,2 % en 2022.
 
@@ -1487,7 +1461,6 @@ Pour 2023, la tendance reste identique, avec une réalisation de l’objectif co
 Pour les années suivantes 2024 à 2026, les cibles annuelles sont de l’ordre de grandeur de 98 %. Leurs réalisations seront confrontées aux aléas avérés pendant ces périodes.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF mission 3 – Améliorer la régulation dans les transports routiers et développer la part des modes alternatifs à la route
 
@@ -1531,7 +1504,6 @@ Deux sous-indicateurs permettent de mesurer l’action de contrôle des transpor
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 43 -->
 
 Précisions méthodologiques
 
@@ -1571,7 +1543,6 @@ En complément, sur le fret ferroviaire, la Stratégie Nationale pour le Dévelo
 Les objectifs de part modale vélo sont fixés sur une hypothèse de croissance de 10 % par an à partir de 2022, hypothèses sous-jacentes du plan vélo et marche 2023-2027.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 ###### 3.1.1 Part modale des transports collectifs terrestres dans l’ensemble des transports intérieurs de voyageurs
 
@@ -1604,7 +1575,6 @@ Le nouveau plan vélo et marche 2023-2027 décidé par le gouvernement en 2023 d
 Pour 2022, l’estimation de la part modale dans les trajets domicile-travail est ainsi de 4,2 %. Les cibles prévues en 2023, 2024, 2025 et 2026 sont respectivement de 4,6 %, 5 %, 5,5 % et 6 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 45 -->
 
 #### INDICATEUR
 
@@ -1650,7 +1620,6 @@ Par ailleurs, les projets d’investissement en cours ou projetés dans les GPM 
 Les trafics conteneurs au premier semestre 2023 des 3 GPM significatifs sur ce segment (Haropa, Marseille, Dunkerque) ont chuté de manière assez significative : les ports visent un rattrapage du niveau de 2022 dès 2024. Un réajustement à la hausse en 2025 est prévisible compte tenu notamment des investissements sur les terminaux conteneurs d’Haropa avec 4M d’équivalents vingt pieds (EVP) ciblés en 2026, d’où des cibles fixées à 7 % en 2024, 7,1 % en 2025 et 7,3 % en 2026.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 Néanmoins, un rééquilibrage futur des trafics des ports concurrents du Range nord, plus affectés que les ports français en 2022 par la conjoncture géopolitique, en particulier sur les vracs, conduit à rester prudent sur la part de marché des GPM par rapport aux ports européens de référence pour le trafic total. La cible visée est stable : elle se situe à 12 % et correspond au niveau de 2021.
 
@@ -1690,7 +1659,6 @@ Le sous-indicateur est le rapport du nombre de véhicules en infraction sur le n
 Une note d’orientation sur les priorités et les objectifs de contrôle des transports routiers a été adressée aux DREAL en juin 2023. La réalisation des objectifs sera évaluée en 2024 et pourra conduire, à compter de 2025, à réajuster les indicateurs de performance relatifs à la loi de finances.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 47 -->
 
 ###### 3.3.1 Intensité des contrôles des entreprises de transport routier de marchandises : proportion des entreprises contrôlées parmi les entreprises inscrites au registre des transporteurs
 
@@ -1711,7 +1679,6 @@ Un guide de contrôle élémentaire de l’arrimage des charges a été élabor�
 Enfin, l’objectif d’efficience des contrôles repose également sur un important programme de formation initiale et continue des CTT, permettant de renforcer le niveau de compétence des agents de contrôle et leur capacité à détecter et à traiter les fraudes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 4 – Améliorer l'efficacité, l'attractivité, la régularité et la qualité des services nationaux de transport conventionnés de voyageurs
 
@@ -1758,7 +1725,6 @@ L’offre réalisée, exprimée en trains-kilomètres, est déterminée :
 La forte dynamique de croissance des trafics et donc des recettes permet d’espérer maintenir la contribution publique ramenée au train-kilomètre constante par rapport aux estimations initiales, au moment de la signature de la convention d’exploitation, malgré un contexte d’inflation et de hausse des coûts de l’énergie, et malgré les nouvelles actions de qualité de service que l’État s’est récemment engagé à financer (cf. justification des cibles des indicateurs 4.2 à 4.5).
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 49 -->
 
 #### INDICATEUR
 
@@ -1805,7 +1771,6 @@ Ensuite, des actions portant sur l’amélioration de la qualité de service à 
 - de peindre en blanc le toit des voitures Corail circulant sur la ligne Bordeaux-Marseille, très souvent soumise aux fortes chaleurs entre juin et septembre, de façon à faire baisser la température à bord ;
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 - de renforcer l’accompagnement à bord sur les lignes Bordeaux-Marseille et Nantes-Bordeaux en particulier, pour améliorer le service aux voyageurs, renforcer la sûreté à bord et lutter contre la fraude ;
 
@@ -1846,7 +1811,6 @@ La cible de cet indicateur pour l’année 2024 est établie à 79 %, soit en h
 La régularité de l’année 2022 a été particulièrement basse, de par un certain nombre de facteurs non maîtrisables. Tout d’abord, après plusieurs années marquées par la crise sanitaire liée à la Covid-19, ses impacts sur l’offre TET ont persisté, mais dans une moindre mesure par rapport aux années précédentes. En particulier, le retard accumulé dans la maintenance du matériel roulant du fait des agents absents a engendré des pannes de locomotives lors de leur remise en service et donc des retards, causés par des locomotives en panne notamment. Après une année 2022 difficile, il est fait l’hypothèse que les impacts de la crise sanitaire liée à la Covid-19 seront nuls à partir de 2024.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 51 -->
 
 Ensuite, le matériel roulant Corail des lignes Paris-Limoges-Toulouse, Paris-Clermont et Bordeaux-Marseille est vieillissant, et soumis à un certain nombre de pannes, en particulier lorsque le phénomène du givre se présente ou lors des fortes chaleurs ayant particulièrement impacté les lignes TET sur la période de mai à octobre 2022. A ce titre, des actions portant sur l’amélioration de la robustesse des TET ont été identifiées et vont être mis en place d’ici la fin de l’année 2023. Celles-ci devraient permettre d’une part de diminuer le nombre de retards causés par le matériel roulant, et d’autre part de diminuer l’ampleur de ces retards. Pour cela, il est prévu :
 
@@ -1885,7 +1849,6 @@ La cible 2023 correspond à une prévision à dire d’expert en extrapolant les
 Les cibles 2024 à 2026 correspondent enfin à une prévision à dire d’expert en fonction d’hypothèses de diminution progressive de la part du nombre de trains supprimés, prise pour chaque ligne TET, avec des objectifs plus ambitieux sur les lignes d’aménagement du territoire où le matériel roulant a récemment été renouvelé.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -1922,7 +1885,6 @@ Source des données :
 Les valeurs de l’indicateur pour les exercices 2021 et 2022 ont été établies à partir des données réelles transmises par SNCF Voyageurs.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 53 -->
 
 La cible 2022 correspond à une prévision à dire d’expert en extrapolant les résultats des cinq premiers mois de l’année 2023 en fonction des tendances observées sur l’année 2022.
 
@@ -1947,7 +1909,6 @@ Le congé de fin d’activité (CFA) des conducteurs routiers est géré par deu
 L’accord sur le CFA du 28 mars 1997 modifié, pris dans le cadre de la convention collective nationale des transports routiers et activités auxiliaires du transport routier (CCNTR), spécifie que toute cessation d’activité d’un salarié dans les conditions prévues par cet accord doit donner lieu, dans l’entreprise qui employait le bénéficiaire du CFA, à l’embauche d’un salarié cotisant au dispositif CFA, dans le cadre d’un contrat de travail à durée indéterminée à temps plein. L’accord du 2 avril 1998 instituant le congé de fin d’activité des conducteurs du transport routier de voyageurs prévoit également un dispositif de contrepartie en demandant cependant aux employeurs de privilégier le passage à temps complet des conducteurs à temps partiel puis, à défaut, l’embauche de jeunes de moins de 30 ans ou d’un chômeur.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Infrastructures et services de transports Programme n° 203 Objectifs et indicateurs de performance PLF 2024 -->
 
 Ces deux accords ont notamment été modifiés par un accord conclu entre les partenaires sociaux de la branche le 30 mai 2011 poursuivant deux objectifs dans le contexte de la réforme de 2010 portant progressivement l’âge légal de la retraite de 60 à 62 ans : d’une part permettre aux bénéficiaires du CFA au 1er juillet 2011 de voir leur droit au CFA prolongé jusqu’à l’âge d’ouverture des droits à pension de retraite et d’autre part reporter, pour les conducteurs qui n’avaient pas atteint 55 ans le 1er juillet 2011, de 55 à 57 ans l’âge d’entrée en CFA.
 
@@ -1982,7 +1943,6 @@ Mode de calcul : Cet indicateur rapporte le nombre de conducteurs embauchés au
 Cet indicateur relève du constat. En effet, les contreparties d’embauche ne constituent pas le but premier du dispositif de fin d’activité mais une disposition d’accompagnement. Les prévisions sont des estimations réalisées en fonction des valeurs passées de l’indicateur.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Infrastructures et services de transports Programme n° 203 55 -->
 
 Les comportements des conducteurs routiers dépendent de phénomènes variables : salaires liés à une activité économique très cyclique, secteur d’activité dans lequel le recrutement est en tension, stratégies personnelles de fin de carrière, réformes successives... ce qui entraîne des variations parfois importantes du nombre de conducteurs embauchés par exercice.
 
@@ -1991,7 +1951,6 @@ Les pourcentages de contrepartie d’embauche étaient jugés stables jusqu’en
 Les résultats de l’indicateur étaient établis sur une prévision de 2 100 entrées dans le FONGECFA et 200 entrées dans l’AGECFA, avec une stabilité sur la période 2022 – 2025. Klésia, partant d’une hypothèse de couverture à hauteur de 95 % des départs par des embauches (et donc de 5 % de mise en œuvre de l’exception pour difficultés économiques), déduit un nombre prévisionnel de 2 185 conducteurs embauchés, par exercice, dont près d’un quart de conducteurs de moins de 30 ans. Toutefois, le report de l’âge légal de départ en retraite, et le nouvel accord CFA conclu en conséquence, devraient conduire à des modifications de comportements des conducteurs et à une diminution transitoire du nombre annuel d’entrées en CFA qui n’est pas aujourd’hui précisément connu, susceptibles de remettre en cause la validité des cibles indiquées.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -2029,7 +1988,6 @@ Les résultats de l’indicateur étaient établis sur une prévision de 2 100 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Infrastructures et services de transports Programme n° 203 57 -->
 
 <!-- tableau id=p057-t194 pages=57 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -2059,7 +2017,6 @@ Les résultats de l’indicateur étaient établis sur une prévision de 2 100 
 51 – Sécurité ferroviaire 0 0 0 0 45 000 000
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p058-t227 pages=58 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -2112,7 +2069,6 @@ Les résultats de l’indicateur étaient établis sur une prévision de 2 100 
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Infrastructures et services de transports Programme n° 203 59 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -2162,7 +2118,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Infrastructures et services de transports Programme n° 203 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p062-t376 pages=62 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -2175,7 +2130,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 63 -->
 
 ## Justification au premier euro
 
@@ -2216,7 +2170,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 1 252 900 € en AE/CP sont transférés hors du P203 dans le cadre du PLF 2024. Ce montant se décompose de la manière suivante :
 
@@ -2227,7 +2180,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 * 2 500 000 € sont transférés du P203 vers le programme 217 « Conduite et pilotage des politiques de l’écologie, du développement et de la mobilité durables » pour le renforcement des moyens du Secrétariat général du ministère afin d’améliorer la qualité du service rendu.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 65 -->
 
 ### Dépenses pluriannuelles
 
@@ -2288,7 +2240,6 @@ En effet, le mandat du 23 octobre 2020 donné par le Premier Ministre précisait
 Après revoyure (signature d’avenants aux contrats métropolitains en 2016 et 2017) et avenants de prolongation, les ressources État inscrites aux CPER s’élèvent à 8 012,3 M€ dont 237 M€ au titre des deux contrats de plan interrégionaux Vallée de la Seine et Plan Rhône. Par ailleurs, au titre du volet fluvial, Voies Navigables de France (VNF) disposait d’une enveloppe de près de 320 M€ (CPER et CPIER).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Ce tableau rappelle l’état des engagements (Autorisations d’Engagement) à fin 2022 affichant un taux d’avancement national de 96 % en moyenne.
 
@@ -2327,7 +2278,6 @@ Dans l’attente des contrats signés, 1,1 Md€ d’AE et 0,12 Md€ de CP (h
 *Pour la Guyane, ne sont comptabilisés que les crédits contractualisés au titre du programme 203. Ne sont pas comptabilisés les crédits des opérations du CCT de la Guyane transférées vers le PITE (programme des interventions territoriales de l’État) géré par le programme 162.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 67 -->
 
 <!-- tableau id=p067-t137 pages=67 -->
 - **Titre** : Contrat de convergence et de transformation 2023
@@ -2366,7 +2316,6 @@ Compte tenu de ce transfert et d’un avenant au CCT de Mayotte intervenu en fin
 Le taux d’avancement national des CCT (pour les crédits de l’État mis en place en autorisations d’engagement) fin 2022 est de 88 % en moyenne en tenant compte de l’effet d’accélération des opérations financées par le plan de relance. Les estimations de CP (Crédits de Paiement) à couvrir sur les montants d’AE non payées fin 2022 correspondent aux prévisions de fonds de concours de l’AFITF.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 ##### GRANDS PROJETS TRANSVERSAUX
 
@@ -2397,7 +2346,6 @@ a) Les coûts d’investissement (coûts de conception et de construction de la 
 - i) en période de construction, par les collectivités territoriales qui versent l’intégralité de leur part (coûts+indexation) et par l’État pour le montant correspondant à la seule indexation de la part d’investissement lui revenant ; Il est à noter que les versements effectués en période de construction par l’État comprennent, outre la seule indexation des coûts d’investissement lui revenant, les parts des coûts d’investissement du conseil départemental des Bouches-du-Rhône (22,5 % de l’investissement) et de la communauté urbaine Marseille Provence Métropole (22,5 % de l’investissement) dont l’État fait l’avance au titre d’une convention de fonds de concours.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 69 -->
 
 - ii) à compter de la mise à disposition des ouvrages : uniquement par l’État pour la part des coûts d’investissement lui revenant, via une redevance spécifique versée semestriellement au moyen de fonds de concours de l’AFITF jusqu’à la fin du contrat.
 
@@ -2435,7 +2383,6 @@ Les dépenses varient légèrement des prévisions du fait du retard constaté p
 Par ailleurs est comptabilisé en 2022 le règlement de l’indemnité transactionnelle de 51,293 M€ versée par l’État afin de mettre fin au contentieux indemnitaire l’opposant à la SRL2 concernant les phases de conception et de construction de la L2. Un protocole transactionnel – établi après une phase de médiation fin 2021 / début 2022 et validé par le comité ministériel le 4 juillet 2022 – a été signé en septembre 2022 et homologué par le juge du TA de Paris par décision du 8 décembre 2022. D’autre part, la SRL2 a accepté le principe d’une contribution financière portant sur la mise en œuvre des aménagements d’accompagnement en appui des projets des collectivités locales riveraines pour un montant de 3 M€. Ce montant a été pris en compte dans le calcul de l’indemnité et doit être réparti à partir de 2023 par l’État vers les collectivités concernées.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 La redevance pour l’année 2024 est évaluée à environ 29 M€ de CP.
 
@@ -2474,7 +2421,6 @@ Par un jugement en date du 18 juin 2015, la cour administrative d’appel (CAA) 
 En application de la loi n° 2019-816 du 2 août 2019 relative aux compétences de la Collectivité européenne d’Alsace (CEA), ci-après loi « Alsace », qui transfère à cette dernière les routes et autoroutes non concédées dans les départements du Bas-Rhin et du Haut-Rhin à compter du 1er janvier 2021, le CEI de Fellering, situé sur le territoire de la CEA, relève, en tant que dépendance du domaine public routier transféré à la CEA, de la pleine propriété de cette dernière. Ainsi, la CEA est, à compter de la date du transfert, subrogée à l’État dans les droits et obligations prévus par le contrat en ce qui concerne le CEI de Fellering. Comme l’État doit compenser à la CEA ce transfert selon les modalités de l’article 9 de la loi « Alsace », il versera directement au titulaire du contrat PPP la part de la redevance relative au CEI de Fellering. Si celle-ci est supérieure au droit à compensation de la CEA pour ce CEI, il émettra un titre de perception à l’encontre de la CEA.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 71 -->
 
 ##### Objectifs de performance assignés au partenaire privé
 
@@ -2516,7 +2462,6 @@ L’échéancier AE/CP est issu de la prise en compte des points suivants :
 La redevance pour 2023 est évaluée à environ 26 M€ de CP TTC pour 2023 et pour 2024.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -2556,7 +2501,6 @@ En 2022, l’engagement d’une convention décennale sur le déficit d’exploi
 Ce montant prévisionnel de 8,1 Md€ semble important en valeur (il représente plus de 95 % des crédits annuels prévus en PLF du P203 y compris fonds de concours) mais il correspond à la nature d’une partie des opérations du programme 203 qui finance un nombre important d’opérations d’investissement dans les infrastructures dont les paiements s’échelonnent sur plusieurs exercices. Les paiements prévus sur 10 ans de la convention sur le déficit d’exploitation des TET contribuent à allonger la durée des décaissements sur le programme.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 73 -->
 
 ### Justification par action
 
@@ -2590,7 +2534,6 @@ La réalisation d’opérations sous forme concédée s’effectue, d’une mani
 L’action 01 n’est pas financée par des crédits loi de finances, mais est financée exclusivement par voie de fonds de concours.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 ##### FONDS DE CONCOURS
 
@@ -2641,7 +2584,6 @@ Le coût final est celui de l’opération à la mise en service, intégrant une
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 75 -->
 
 <!-- tableau id=p075-t342 pages=75 -->
 - **Titre** : Principales mises en service prévues en 2023 :
@@ -2690,7 +2632,6 @@ Les opérations routières qui seront inscrites à la future contractualisation 
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 #### ACTION (6,6 %)
 
@@ -2718,7 +2659,6 @@ Enfin, l’année 2024 sera marquée par :
 - La mise en œuvre de travaux spécifiques pour certains itinéraires routiers dans le cadre des Jeux Olympiques et Paralympiques de 2024.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 77 -->
 
 L’action « Routes-entretien » comprend les dépenses relatives à l’entretien courant et préventif du réseau routier national non concédé, à l’exploitation, aux opérations de réhabilitation ou de rénovation et de réparation du patrimoine routier (anciennement régénération routière), aux aménagements de sécurité (notamment relatifs aux tunnels routiers), ainsi qu’à la gestion du trafic et à l’information routière des usagers. Onze directions interdépartementales des routes (DIR) assurent chacune en moyenne l’entretien de 1 000 kilomètres d’axes structurants définis selon une logique d’itinéraire.
 
@@ -2757,7 +2697,6 @@ L’État se doit d’assurer la disponibilité et la sécurité de son réseau 
 - de disponibilité des équipements du réseau concourant à la sécurité en particulier en tunnels mais également en montagne pour lutter contre les risques d’avalanches ou de chutes de blocs sur les chaussées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 - de moyens matériels (camions de viabilité hivernale, fourgons de patrouillage et d’intervention, flèches lumineuses de rabattement, PMV mobiles, tracteurs chargeurs ou de fauchage…).
 
@@ -2804,7 +2743,6 @@ Les premiers paragraphes de cette section présentent les crédits votés en loi
 Les crédits prévus dans le cadre du projet de loi de finances (sous-action 04-02) représentent au total 288,5 M€ d’AE et 299,1 M€ de CP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 79 -->
 
 Les dépenses de fonctionnement comprennent notamment les frais liés à l’entretien courant du patrimoine, au PPP des CEI (financement et maintenance) ainsi qu’au fonctionnement des équipements dynamiques, des tunnels et à l’information routière.
 
@@ -2831,7 +2769,6 @@ Ouvrages d’art : ce poste comprend notamment la maintenance, l’inspection, 
 Ces crédits sont consacrés d’une part à la maintenance des systèmes de gestion du trafic et d’information routière. Il s’agit des dépenses de maintenance préventive et curative des panneaux à messages variables, des caméras et des réseaux de transmission associés. D’autre part, ils concernent la maintenance de l’ensemble des équipements en tunnels tels que l’éclairage, la ventilation, ou les équipements de sécurité, ainsi que les dépenses liées à leur fonctionnement (consommations d’énergie notamment).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 ##### 2) Exploitation, viabilité, acquisition de matériels et entretien des dépendances
 
@@ -2878,7 +2815,6 @@ Il est précisé que les montants de fonds de concours attendus de l’AFITF con
 Les crédits budgétaires de la loi de finances sont complétés par des fonds de concours (sous-action 04-01) apportés par l’AFITF et les collectivités locales.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 81 -->
 
 L’AFITF devrait contribuer en 2024 à hauteur de 700,4 M€ en AE et 701,8 M€ en CP aux programmes d’investissement :
 
@@ -2961,7 +2897,6 @@ Les fonds de concours de l’AFITF pourront notamment être utilisés pour finan
 - mise en sécurité du tunnel de la Grand-Mare (RN28) en Seine-Maritime ;
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Dans le cadre du programme de régénération des ouvrages d’art via les crédits du plan de Relance, les opérations suivantes pourront consommer quelques CP en 2024 :
 
@@ -3022,7 +2957,6 @@ Les travaux sur les aires suivantes se poursuivront en 2024 :
 - Divers travaux de réhabilitation d’aires de repos, pour en améliorer l’hygiène, l’assainissement et la sécurité.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 83 -->
 
 #### ACTION (68,2 %)
 
@@ -3050,7 +2984,6 @@ Les opérations sur le réseau ferré national sont réalisées sous la maîtris
 Les collectivités territoriales, maîtres d’ouvrage ou partenaires selon les projets, sont associées au développement des infrastructures auxquelles l’État participe financièrement. L’action de l’État consiste à piloter les procédures de concertation, à assurer la programmation, à veiller au respect des calendriers ainsi qu’à la réalisation des travaux de maintenance, à travers la tutelle des établissements publics. La participation financière de l’État est apportée pour ce type d’opérations par l’AFITF.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 En cohérence avec la LOM, l’entretien et la modernisation du réseau ferroviaire existant représentent la première des priorités pour le Gouvernement pour renforcer le transport du quotidien et le désenclavement des zones rurales, mais aussi afin d’améliorer la performance et la sécurité de l’offre de services.
 
@@ -3077,7 +3010,6 @@ S’agissant des grands projets, le Gouvernement s’inscrit dans une approche r
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 85 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -3108,7 +3040,6 @@ Les concours de l’État à destination du gestionnaire d’infrastructure se r
 - 229 M€ (TTC) pour le financement de la compensation fret visant à couvrir la différence entre le coût imputable à la circulation de trains de fret et les montants des redevances facturées par le gestionnaire d’infrastructure aux opérateurs afin de s’assurer de la couverture du coût marginal du fret pour SNCF Réseau conformément au cadre européen. Ce montant inclut une aide exceptionnelle de 65 M€ issue de l’enveloppe d’aide complémentaire à l’exploitation du fret ferroviaire pour l’année 2024.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 ##### Services ferroviaires (sous-action 41-07)
 
@@ -3143,7 +3074,6 @@ Bretagne : SERM de Rennes ; études préliminaires du projet LNOBPL
 Centre Val de Loire : traitement du nœud ferroviaire d’Orléans ; modernisation des installations fixes de traction électrique sur la ligne Paris-Chartres ;
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 87 -->
 
 Île-de-France : électrification de la ligne Paris-Troyes (phase 2) ; études du projet de gare TGV d’Orly – Pont-de-Rungis ;
 
@@ -3175,7 +3105,6 @@ La réforme ferroviaire menée par le Gouvernement confirme le reversement à SN
 Dans le domaine fluvial, le contrat d’objectifs et de performance (COP) entre l’État et VNF signé le 30 avril 2021 par le ministre chargé des transports pour la période 2020-2029 traduit les objectifs de la loi d’orientation des mobilités en matière de régénération et de modernisation du réseau géré par VNF, renforcés par le plan de relance de l’économie à hauteur de 175 M€ en 2022 et en 2023. Le contrat intègre une trajectoire d’investissements en régénération et modernisation (127 M€ prévus en 2024), avec un soutien fort de l’AFITF, permettant d’améliorer la sécurité hydraulique du réseau, la fiabilité de la navigation et la compétitivité du mode fluvial en priorité sur le réseau à grand gabarit.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Les premiers résultats tangibles ont été mesurés dans le cadre de la clause dite « de revoyure » triennale du COP. Ils témoignent tant de la mobilisation de l’opérateur que de la pertinence des engagements pris notamment au regard du contexte de stress hydraulique persistant et de la nécessité d’opérer une transition écologique du transport. Ainsi :
 
@@ -3200,7 +3129,6 @@ Le transport fluvial intérieur de marchandises bénéficie des possibilités d�
 La loi d’orientation des mobilités adoptée fin 2019 fixe parmi les priorités nationales en matière de transport la régénération du réseau de voies navigables. Cette priorité est portée par l’établissement public Voies navigables de France (VNF) qui est en charge de l’exploitation, de la maintenance, de la modernisation et du développement de 6 700 km de voies navigables.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 89 -->
 
 <!-- tableau id=p089-t157 pages=89 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3237,7 +3165,6 @@ Le PAMI pour la période 2018-2022 a été approuvé fin mail 2018 par la Commis
 Dans ce contexte, le PAMI permettra d’accompagner la transition énergétique de la flotte fluviale de marchandises et son adaptation à de nouveaux besoins logistiques. Les aides seront attribuées dans le cadre d’appel à projets annuels. Le plan d’aide s’adresse aux exploitants de bateaux de transport de marchandises (artisans ou armateurs) et également, pour son volet innovation, aux transporteurs de passagers, bureaux d’études, chantiers ou autres prestataires techniques, à condition que l’innovation soit transposable aux bateaux de transport de marchandises.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Le nouveau plan 2023-2027 prévoit également la création d’un nouveau volet « Jeux Olympiques et Paralympique 2024 » pour accélérer les opérations de remotorisation et de construction de bateaux propres mobilisés lors des Jeux de Paris 2024, dans la continuité d’un effort exceptionnel de 5 millions d’euros initié sous le précédent plan. L’objectif est de prioriser les remotorisations et construction des bateaux mobilisés pour la cérémonie d’ouverture, ainsi que les projets innovants mis en avant dans le cadre de l’évènement. L’identification d’un budget propre vise à éviter le risque d’assèchement des financements des autres volets ainsi que des autres bassins en dehors du bief parisien.
 
@@ -3269,7 +3196,6 @@ Par ailleurs, 8,5 M€ en AE et en CP seront consacrés à la mise en place d�
 La stratégie portuaire mise en œuvre par l’État vise à inscrire les ports français dans les chaînes logistiques mondialisées afin d’offrir aux industriels et aux logisticiens des solutions à l’import/export et reconquérir des parts de marché, via les trois principales portes d’entrée du commerce extérieur de la France que sont les grands ports maritimes d’HAROPA, de Marseille et de Dunkerque.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 91 -->
 
 L’État continuera également à soutenir en 2024 les investissements des grands ports maritimes visant à renforcer leur rôle dans la décarbonation de l’économie. Les grands ports maritimes français ont un rôle clef dans les politiques de renforcement de la souveraineté du pays, de réindustrialisation verte et d’adaptation au changement climatique.
 
@@ -3308,7 +3234,6 @@ En application de la stratégie nationale portuaire adoptée en 2021, les invest
 Les investissements dans les quatre GPM d’outre-mer en Guadeloupe, Guyane, Martinique et La Réunion sont également essentiels pour maintenir les liaisons de dessertes directes avec la métropole, condition indispensable à la maîtrise du coût de passage portuaire et des dépenses de consommation des ménages. Ces investissements visent aussi à favoriser le développement des trafics de transbordement notamment à La Réunion en forte croissance.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Les importants travaux engagés par les GPM sur leurs infrastructures doivent également permettre de répondre aux enjeux liés à l’adaptation au changement climatique et à la hausse du niveau des océans.
 
@@ -3341,7 +3266,6 @@ L’État a également en charge la politique de sûreté de l’exploitation po
 Les crédits de fonctionnement inscrits sur cette action sont destinés en premier lieu à couvrir les moyens nécessaires à l’entretien des infrastructures et à l’exploitation des ouvrages des ports maritimes de Saint-Pierre et de Miquelon, seuls ports relevant de l’État et non gérés par un établissement public.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 93 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -3381,7 +3305,6 @@ L’action « Transports collectifs » vise à développer et à améliorer la
 En matière d’infrastructures de transports collectifs, l’action de l’État consiste à piloter les procédures de concertation, à assurer la programmation ainsi qu’à veiller au respect des calendriers et à la réalisation des travaux de maintenance et de développement à travers la tutelle des établissements publics. L’État participe également au financement de ces infrastructures, directement via l’AFITF (cas des projets de transports collectifs en site propre (TCSP) de province, indirectement via la Société du Grand Paris (métro du Grand Paris Express) ou via des fonds apportés par l’AFITF au P203 (projets ferroviaires et de transports collectifs en Île-de-France). Les collectivités territoriales, maîtres d’ouvrage ou partenaires selon les projets, sont associées au développement de ces infrastructures.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 En Île-de-France, les enjeux concernent le désengorgement et l’amélioration des réseaux de transports urbains existants. Les financements à mobiliser en 2024 doivent permettre de lancer ou de poursuivre la réalisation des opérations inscrites au volet mobilité du nouveau contrat de plan État-Région 2023-2027 dont les négociations avec les collectivités, menées par le Préfet de Région, sont en cours. Ces négociations permettront de converger sur une première programmation des projets financés sur l’exercice 2024. Les objectifs de mise en service des prolongements de la ligne 14 au sud à l’aéroport d’Orly et au nord à la gare de St Denis Pleyel restent maintenus à la mi 2024. Ces projets de transports collectifs ou ferroviaires régionaux sont réalisés sous la maîtrise d’ouvrage d’Île-de-France Mobilités, de la RATP ou de SNCF Réseau s’il s’agit de leurs réseaux.
 
@@ -3406,7 +3329,6 @@ Sur l’enveloppe de 2,2 M€, 1,75 M€ en AE et en CP sont prévus au titre 
 L’État veille à la prise en compte des objectifs des autres politiques publiques (cohésion sociale, aménagement du territoire, accessibilité des personnes handicapées) dans l’organisation des transports collectifs. À cette fin, il compense aux entreprises ferroviaires le coût de certains tarifs sociaux qu’il leur demande d’appliquer, en faveur notamment des familles nombreuses et des apprentis. En 2024 l’État financera à la fois les tarifs sociaux historiques et la nouvelle mesure « pass jeunes ».
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 95 -->
 
 ##### Plan vélo (sous-action 44-05)
 
@@ -3425,7 +3347,6 @@ L’État poursuit par ailleurs la relance des trains de nuit. Le programme de r
 Enfin, le renouvellement du matériel roulant des lignes se poursuit, tant pour les lignes reprises par les régions que pour les lignes TET du périmètre conventionné. En particulier, le ministre chargé des Transports a annoncé en juin 2023 le renouvellement prochain du matériel roulant pour la ligne Bordeaux – Marseille, par des rames Oxygène du constructeur CAF.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p096-t157 pages=96 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3466,7 +3387,6 @@ Les dépenses du déficit d’exploitation des trains d’équilibre du territoi
 - les dépenses liées à l’exercice par l’État de ses responsabilités d’autorité organisatrice des TET : enquêtes sur la qualité de service, frais d’études et de missions de conseil juridique, financier ou technique (activité n° 03). 1 M€ d’AE et 1 M€ de CP sont prévus en 2024.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 97 -->
 
 ##### FONDS DE CONCOURS
 
@@ -3498,7 +3418,6 @@ Par ailleurs, la mobilisation des collectivités territoriales et de l’Union e
 L’action 45 traduit ainsi le soutien de l’État au développement de modes et de services de transports alternatifs à la route dans le cadre du transport combiné et du fret ferroviaire. Cette action en faveur du report modal a vocation à répondre à l’objectif d’une politique de développement durable de l’économie dans le cadre de la transition énergétique et environnementale de la France.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Dans le cadre du PLF 2024, les crédits inscrits comprennent, outre les soutiens mis en œuvre depuis de nombreuses années (27 M€ d’aide à l’exploitation des services de transport combiné, 4 M€ d’aide au service transitoire d’autoroute ferroviaire alpine), la reconduction depuis 2021 des aides complémentaires à l’exploitation des services de fret ferroviaire pour un montant de 105 M€ afin de soutenir les opérateurs affectés par les récentes crises relatives aux coûts de l’énergie et accompagner la mise en œuvre des objectifs de la Stratégie Nationale pour le Développement du Fret Ferroviaire en améliorant la compétitivité du rail face au mode routier dans l’objectif du développement de sa part modale.
 
@@ -3523,7 +3442,6 @@ Ayant fait la preuve de son attractivité et de son efficacité en matière de r
 L’ouverture de l’axe Atlantique aux services d’autoroute ferroviaire est traité dans le cadre d’un projet d’étude associant la France et l’Espagne financé pour lequel les États ont obtenu une participation financière de l’Union Européenne. Les premiers travaux d’aménagement seront réalisés de 2024 à 2025 dans la perspective de la circulation de premiers convois d’autoroute ferroviaire sur l’axe. Ils sont financés par l’AFITF.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 99 -->
 
 <!-- tableau id=p099-t157 pages=99 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3569,7 +3487,6 @@ Il est prévu une enveloppe de fonds de concours de 195,9 M€ d’AE et 107,4�
 L’action « Fonctions support » comprend les dépenses transversales au programme « Infrastructures et services de transports ».
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Cette action ne comporte pas de crédits de personnels. Elle regroupe :
 
@@ -3609,7 +3526,6 @@ Enfin, sur les 9,5 M€ une enveloppe d’environ 1 M€ en AE et en CP est co
 5,7 M€ en AE et en CP sont consacrés au fonctionnement de la DGITM et de ses services centraux : frais de déplacement des agents, formation continue, remboursement des mises à disposition de personnel et contentieux. Cette ligne contient également les frais de fonctionnement des services techniques centraux de la
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 101 -->
 
 DGITM : le Service technique des remontées mécaniques et des transports guidés (STRMTG), le Centre d’études des tunnels (CETU).
 
@@ -3638,7 +3554,6 @@ Dans cette perspective, la DGITM met en place des infrastructures numériques, n
 La mise en œuvre de la réglementation en matière de services numériques de mobilité sera prochainement complétée en ce qui concerne l’accès aux données, les obligations des fournisseurs de services d’information (articles 109 et 122 de la loi Climat et Résilience), ainsi que l’ouverture des canaux de vente (article 28 de la LOM), avec des propositions d’action qui sont une 1re étape vers une feuille de route nationale des services numériques MAS (Mobilité par Association de Services).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Le projet d’expérimentation du titre unique porté par la DGITM vise à faciliter les déplacements en France, dans une démarche coconstruite avec les AOM. Celle-ci s’inscrit dans une feuille de route d’interopérabilité billettique nationale et de mutualisation des briques techniques pour les services MAS publics. Ces actions impliquent un travail de coordination étroit avec les AOM, les opérateurs de mobilité et l’écosystème. En matière de logistique, le projet européen eFTI permettra de créer une infrastructure nationale essentielle : le point d’accès national pour le contrôle des documents de transport.
 
@@ -3668,7 +3583,6 @@ La prévision d’attributions de produits venant abonder les moyens de l’acti
 Le ministère chargé des transports porte la régulation économique, sociale et environnementale du secteur des transports routiers à travers son activité normative et ses missions de contrôle. Il accompagne également les acteurs du secteur pour répondre aux objectifs d’une mobilité durable et adaptée aux besoins de la population et de l’économie. Dans le secteur du transport routier, fragilisé par la crise sanitaire puis fortement touché par les effets de la crise ukrainienne, il s’agit à la fois de veiller à une concurrence loyale et équilibrée, d’assurer un dialogue social constructif, de contribuer à la compétitivité du pavillon français et d’accompagner résolument le secteur dans ses transitions énergétique et numérique.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 103 -->
 
 D’une façon générale, les services du ministère sont fortement mobilisés pour accompagner les acteurs professionnels dans ces évolutions structurelles majeures, notamment à travers l’animation de travaux prospectifs sur l’évolution du parc de véhicules et de définition des mesures opérationnelles d’accompagnement nécessaires à la levée des freins à la décarbonation du secteur dans toutes ses composantes (véhicules lourds et légers à usage professionnel, transport public particulier de personnes). A ce titre, les travaux de la feuille de route « Décarbonation de la chaîne de valeur des véhicules lourds » menés dans le cadre de l’article 301 de la loi Climat et résilience, ont permis via une concertation de l’ensemble des acteurs de l’écosystème (transporteurs, constructeurs et énergéticiens) d’identifier les freins à lever et les leviers à déployer pour réussir la transition écologique du transport routier. La feuille de route a été publiée le 24 mai 2023. Les conclusions de ces travaux ont fait apparaître la nécessité d’approfondir plusieurs axes d’actions dont l’accélération du verdissement de la motorisation des véhicules en intégrant les conditions de la soutenabilité financière, le développement des infrastructures de recharge, le renforcement du report modal. Une nouvelle phase de travaux avec l’ensemble des parties prenantes s’engage dès septembre 2023 afin de concrétiser les leviers et les mesures d’accompagnement nécessaires à la mise en œuvre des objectifs de décarbonation.
 
@@ -3683,7 +3597,6 @@ Dans ce contexte, les activités de contrôle du secteur des transports routiers
 Enfin, les services poursuivront leur mobilisation pour la préparation des Jeux olympiques et paralympiques de 2024. Cela concerne les mobilités pendant la période des jeux dans l’ensemble de ses composantes et notamment le secteur des transports publics particuliers de personnes avec la mise en œuvre de l’objectif de disposer de 1000 taxis adaptés au transport de personnes en fauteuil roulant en Île-de-France, la lutte contre le racolage dans les gares et aéroports.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 Le secteur des transports routiers représente environ 40 000 entreprises et 400 000 salariés. A ces chiffres s’ajoutent les acteurs du transport public particulier de personnes (T3P). Les professionnels concernés, en particulier les TPE et PME qui représentent la quasi-totalité des entreprises du secteur (84 % des entreprises ont moins de 10 salariés et moins de 1 % comptent 250 salariés ou plus), hors T3P, doivent être en mesure de s’adapter aux évolutions constantes de l’activité en lien avec les évolutions des réglementations européenne, internationale et nationale, celles du marché et des transitions écologiques et numériques.
 
@@ -3704,7 +3617,6 @@ Le contrôle du respect de l’ensemble des règles dont relève le secteur des 
 L’État veille ainsi aux conditions d’emploi, de formation et de travail des salariés, au développement du dialogue social, à la sécurité et au respect des règles de concurrence, de sécurité routière, de lutte contre la pollution. Il assure la mise en œuvre des sanctions prises à l’encontre des entreprises en infraction.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 105 -->
 
 <!-- tableau id=p105-t157 pages=105 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -3733,7 +3645,6 @@ Les professionnels exploitants VTC suivis par le registre sont en nombre croissa
 En 2023, 0,55 M€ en AE et CP sont prévus pour permettre une mise à niveau des équipements informatiques, l’acquisition et le maintien en état des équipements de sécurité des contrôleurs des transports terrestres, la maintenance des terminaux de verbalisation électronique ainsi que le financement des dépenses liées à la coopération européenne en matière de contrôle des transports routiers organisée sous l’égide d’Euro Contrôle Route.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -3771,7 +3682,6 @@ Enfin, concernant les aides au départ à la retraite pour le transport routier 
 L’action « Sécurité ferroviaire » correspond à la définition et au suivi des mesures de prévention contre les accidents pouvant être à l’origine de dommages pour les usagers et les salariés. Elle se traduit par la réalisation de travaux de mise en sécurité ferroviaire.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 107 -->
 
 ##### Sécurité des services de transports ferroviaires
 
@@ -3804,7 +3714,6 @@ En 2023, 144 passages à niveau sont inscrits au programme de sécurisation nati
 Cet effort s’inscrit dans une politique de long terme de suppression et d’aménagements de passages à niveau qui a permis de réduire d’environ 67 % le nombre de passages à niveau inscrits au programme de sécurisation national depuis 1997 (437 en 1997 contre 144 en 2023).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 #### ACTION (1,2 %)
 
@@ -3856,7 +3765,6 @@ Il est prévu :
 - 12 M€ de CP pour la réfection de la piste de l’aérodrome de Wallis-Hihifo (suite à un appel d’offres infructueux en 2023, un nouvel appel d’offre sera lancé. Dans l’attente, des travaux de pontage de fissures vont être réalisés dès 2023) ;
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 109 -->
 
 - les études pour la piste longue de Mayotte (1,9 M€ de CP).
 
@@ -3894,7 +3802,6 @@ Une enveloppe de 0,45 M€ est prévue pour le fonds de compensation des nuisan
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Infrastructures et services de transports Programme n° 203 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -3933,7 +3840,6 @@ Les montants 2024 des subventions pour charges de service public pour l’ESPF e
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Infrastructures et services de transports Programme n° 203 111 -->
 
 <!-- tableau id=p111-t140 pages=111 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -3954,7 +3860,6 @@ Les montants 2024 des subventions pour charges de service public pour l’ESPF e
 La correction technique (-21) concerne uniquement VNF et permet de stabiliser le plafond d’emplois de l’opérateur par rapport à la chronique anticipée pour l’adapter au rythme du déploiement du programme de modernisation.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Infrastructures et services de transports Programme n° 203 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -3987,7 +3892,6 @@ En cohérence avec les annonces de la Première ministre du 24 février 2023, un
 Le statut de l’AFITF est codifié aux articles L1512-19, L1512-20 et R1512-12 à R1512-19 du code des transports. Cet opérateur de l’État est placé sous tutelle du ministre chargé des transports et du ministre chargé du budget. L’Agence est gouvernée par un Conseil d’administration qui réunit élus nationaux et locaux ainsi que les représentants de l’État. Le président du Conseil d’administration est nommé par le Président de la République après avis des deux chambres parlementaires.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2024 Infrastructures et services de transports Opérateurs Programme n° 203 113 -->
 
 ##### Prévision 2023
 
@@ -4013,7 +3917,6 @@ Dans le cadre du PLF 2024, il est ainsi prévu en recette 3,5 Md€ de taxes af
 Il est prévu en 2024 une contribution des programmes budgétaires de la mission relance d’environ 0,41 Md€ pour l’AFITF (0,5 Md€ prévus en 2023).
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Infrastructures et services de transports Programme n° 203 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4051,7 +3954,6 @@ L’année 2023 marque la première année de mise en œuvre du contrat d’obje
 Concernant les ressources 2024 de l’EPSF, la subvention pour charges de service public (SCSP) est stable en 2024 par rapport à 2023 avec un montant prévu de 13,2 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2024 Infrastructures et services de transports Opérateurs Programme n° 203 115 -->
 
 <!-- tableau id=p115-t151 pages=115 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4093,7 +3995,6 @@ La subvention pour charges de service public (SCSP) de l’EPSF est stable en 20
 La Société du Grand Paris (SGP) est un établissement public de l’État, à caractère industriel et commercial, crée par l’article 7 de la loi n° 2010-597 du 3 juin 2010 relative au Grand Paris. Elle a, selon les termes de cette loi, pour « mission principale de concevoir et d’élaborer le schéma d’ensemble et les projets d’infrastructures composant le réseau de transport public du Grand Paris et d’en assurer la réalisation », laquelle comprend notamment la construction des lignes, la construction et l’aménagement des gares, l’acquisition des matériels roulants.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Infrastructures et services de transports Programme n° 203 Opérateurs PLF 2024 -->
 
 Le Grand Paris Express, associé au plan de mobilisation pour les transports porté par Île-de-France Mobilités et la région Île-de-France, constitue un plan unique de modernisation et de développement du réseau de transport francilien qui vise à renforcer la compétitivité et l’attractivité du territoire tout en améliorant la qualité de vie de ses usagers. La réalisation du Grand Paris Express (GPE) dans le schéma qui a été présenté le 6 mars 2013 par le Premier ministre implique la construction de plus de 200 km de lignes de métro et de près de 70 nouvelles gares. Ce projet représente ainsi un défi technique et opérationnel de grande ampleur.
 
@@ -4134,7 +4035,6 @@ Sont directement rattachés au directoire : la direction juridique, la directio
 La SGP a réaffirmé en 2022 son engagement sur la sécurité des chantiers et a déployé de nouvelles actions (contrôles accrus, vigilance renforcée sur la population des intérimaires…).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2024 Infrastructures et services de transports Opérateurs Programme n° 203 117 -->
 
 ##### Perspectives 2024
 
@@ -4183,7 +4083,6 @@ La SGP est financée par endettement et par fiscalité affectée mise en place p
 (1) LFI et LFR le cas échéant
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Infrastructures et services de transports Programme n° 203 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR VNF - Voies navigables de France
 
@@ -4210,7 +4109,6 @@ Outre le financement par l’État de VNF par la subvention pour charges de serv
 Enfin, il est prévu que le budget AFITF 2024 finance des subventions pour des projets investissement de VNF, notamment pour les opérations de de régénération et de modernisation du réseau.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2024 Infrastructures et services de transports Opérateurs Programme n° 203 119 -->
 
 <!-- tableau id=p119-t179 pages=119 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -4261,7 +4159,6 @@ Le schéma d’emplois de l’opérateur est stable entre 2023 et 2024. La hauss
 ##### MINISTRE CONCERNÉE : ÉLISABETH BORNE, PREMIÈRE MINISTRE
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Affaires maritimes, pêche et aquaculture Programme n° 205 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -4292,7 +4189,6 @@ Dans ce contexte, le programme 205 « Affaires maritimes, pêche et aquaculture
 - une gestion durable des ressources halieutiques et aquacoles, s’inscrivant dans une dynamique d’aménagement du territoire ;
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2024 Affaires maritimes, pêche et aquaculture Présentation stratégique Programme n° 205 123 -->
 
 - la recherche d’un meilleur équilibre entre les différents usagers de la mer (commerce, alimentation, nautisme, littoral, etc.), le développement des énergies marines renouvelables et la protection des océans, par une planification et une organisation adaptées.
 
@@ -4323,7 +4219,6 @@ Le dispositif de contrôle et de surveillance (DCS) des affaires maritimes parti
 La politique menée pour le secteur de la pêche et de l’aquaculture s’appuie sur la Politique commune des pêches (PCP). Le programme finance l’acquisition de connaissances, les dispositifs de contrôle des pêches et les cofinancements nationaux du Fonds européen des affaires maritimes, de la pêche et de l’aquaculture (FEAMPA) établi pour la période 2021-2027. Un effort particulier sera fait pour la préservation de la ressource halieutique par l’augmentation de la collecte et l’analyse de données en lien avec les missions confiées à l’IFREMER et les obligations communautaires.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Affaires maritimes, pêche et aquaculture Programme n° 205 Présentation stratégique PLF 2024 -->
 
 ##### 6. L’aménagement de l’espace pour répondre aux besoins de demain.
 
@@ -4370,7 +4265,6 @@ Enfin, l’année 2024 devra permettre de préparer l’accueil en 2025 en Franc
 ##### INDICATEUR 4.3 : Réalisation des inspections sur les besoins identifiés dans le cadre des plans interrégionaux et régionaux de contrôle (PIRC/PRC)
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Affaires maritimes, pêche et aquaculture Programme n° 205 125 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4405,7 +4299,6 @@ ratio entre :
 - le nombre de personnes retrouvées, assistées et secourues (catégories SECMAR – secours maritimes) et mises hors de danger par le dispositif « recherche et sauvetage » coordonné par les CROSS (numérateur),
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Affaires maritimes, pêche et aquaculture Programme n° 205 Objectifs et indicateurs de performance PLF 2024 -->
 
 - et le nombre de personnes impliquées, auquel sont ajoutées les personnes disparues ou décédées, dans un accident maritime (dénominateur).
 
@@ -4452,7 +4345,6 @@ Commentaires : Le taux d’identification des navires pollueurs correspond au n
 La fluctuation entre le réalisé de ces 4 dernières années (5,1 en 2019, 14 en 2020, 8,8 en 2021 et 7,8 en 2022) invite à la prudence. Aussi, un objectif cible médian à 10 % est proposé et demeure volontariste. Il est à noter que l’année 2020 ne peut être retenue comme une année de référence compte tenu du contexte particulier lié à la pandémie.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Affaires maritimes, pêche et aquaculture Programme n° 205 127 -->
 
 #### INDICATEUR
 
@@ -4498,7 +4390,6 @@ Le taux de 1 % est retenu car on constate très peu d’infractions pouvant êt
 L’économie maritime française compte plus de 300 000 emplois directs dans le secteur maritime et para-maritime, toutes activités comprises (commerce, pêche, constructions nautiques, services, hors tourisme littoral). Les marins qui naviguent chaque année au commerce et à la pêche sont au cœur d’un secteur économique d’environ 40 000 emplois qui représente 1,5 % de la population active de la France. La seconde carrière « à terre » des personnels navigants constitue également un vivier de recrutement vital et privilégié pour de nombreux secteurs para-maritimes (assurances, courtage, formation).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Affaires maritimes, pêche et aquaculture Programme n° 205 Objectifs et indicateurs de performance PLF 2024 -->
 
 Concernant la flotte de commerce française, le dispositif de soutien de la flotte de commerce comporte un ensemble de mesures sociales et fiscales en faveur des entreprises de transport maritime, notamment l’exonération de charges sociales patronales.
 
@@ -4539,7 +4430,6 @@ Enfin, pour soutenir, adapter et moderniser l’ensemble du secteur, plusieurs a
 - Simplifier et moderniser les procédures liées à la vie des gens de mer, notamment via la création de portails visant à la dématérialisation des procédures pour les marins et les armateurs (portail du marin, portail de l’armateur).
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Affaires maritimes, pêche et aquaculture Programme n° 205 129 -->
 
 #### INDICATEUR
 
@@ -4588,7 +4478,6 @@ Après l’analyse des réalisations des années précédentes et les échanges 
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Affaires maritimes, pêche et aquaculture Programme n° 205 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -4623,7 +4512,6 @@ Le dispositif de contrôle et de surveillance (DCS) des affaires maritimes const
 Le DCS des affaires maritimes se compose de 27 unités littorales des affaires maritimes (ULAM) dont six en outre-mer, de 4 patrouilleurs hauturiers des affaires maritimes (entre 46 et 52 mètres) en métropole et d’un patrouilleur outre-mer basé à La Réunion. Le DCS totalise 63 moyens nautiques. Les ULAM réalisent principalement, en mer et à terre, des contrôles sur la réglementation des pêches et la protection de l’environnement Les patrouilleurs hauturiers effectuent essentiellement des missions de police des pêches en mer. La DGAMPA pilote au niveau national la politique d’acquisition des moyens nautiques du DCS des affaires maritimes et contribue à la définition des enjeux liés au statut des agents du DCS.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Affaires maritimes, pêche et aquaculture Programme n° 205 131 -->
 
 Le DCS est également composé de deux centres opérationnels : le centre national de surveillance des pêches (CNSP), et le centre d’appui au contrôle de l’environnement marin (CACEM). Le CSNP participe à la coordination de l’ensemble des unités des administrations ou des opérateurs ayant des moyens de contrôle en mer, sur la bande littorale et aériens, dès lors qu’ils sont impliqués dans une opération de police des pêches en mer ou au débarquement. Le CACEM, préfiguré par l’instruction du gouvernement du 13 mars 2015 et créé formellement par l’arrêté du 13 mars 2023, assure la coordination des moyens de contrôle engagés sur une mission de surveillance de l’environnement marin. Il assure également la veille juridique et la centralisation du rapportage des missions.
 
@@ -4670,7 +4558,6 @@ A la suite d’un changement des outils de suivi, on constate une rupture dans l
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Affaires maritimes, pêche et aquaculture Programme n° 205 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -4708,7 +4595,6 @@ Mode de calcul : Le nombre de missions rapportées est la somme de toutes les m
 Une mission sur le terrain à terre ou en mer d’une unité ou plusieurs (dans le cadre d’une mission interservice) sur les thématiques des plans de contrôle et de surveillance de l’environnement marin, pêche à pied et pêche de loisirs est comptabilisée comme une mission CACEM. Un contrôle est défini comme l’action d’une unité envers une personne physique ou morale ou un véhicule terrestre ou nautique.
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Affaires maritimes, pêche et aquaculture Programme n° 205 133 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4743,7 +4629,6 @@ Le Centre national de surveillance des pêches (CNSP) assure par ailleurs la coo
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Affaires maritimes, pêche et aquaculture Programme n° 205 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -4779,7 +4664,6 @@ Mode de calcul : Cet indicateur est un taux rendant compte du nombre d’inspec
 Sources de données : Le centre national de surveillance des pêches (CNSP).
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Affaires maritimes, pêche et aquaculture Programme n° 205 135 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -4810,7 +4694,6 @@ L’objectif est d’aller vers un contrôle orienté vers le bon ciblage en se 
 L’atteinte de cette cible à 60 % serait déjà un niveau satisfaisant car la réalisation de cet indicateur est dépendante d’une part de la bonne adéquation du plan de contrôle avec les réalités du terrain et, d’autre part, des situations et conditions réelles de contrôle rencontrées dans l’année par les unités. Or, ces deux éléments sont soumis à de nombreux aléas.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Affaires maritimes, pêche et aquaculture Programme n° 205 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -4863,7 +4746,6 @@ L’atteinte de cette cible à 60 % serait déjà un niveau satisfaisant car la
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Affaires maritimes, pêche et aquaculture Programme n° 205 137 -->
 
 <!-- tableau id=p137-t227 pages=137 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -4890,7 +4772,6 @@ L’atteinte de cette cible à 60 % serait déjà un niveau satisfaisant car la
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Affaires maritimes, pêche et aquaculture Programme n° 205 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p138-t225 pages=138 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -4924,7 +4805,6 @@ L’atteinte de cette cible à 60 % serait déjà un niveau satisfaisant car la
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Affaires maritimes, pêche et aquaculture Programme n° 205 139 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -4954,7 +4834,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Affaires maritimes, pêche et aquaculture Programme n° 205 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p140-t151 pages=140 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -4967,7 +4846,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 141 -->
 
 ## Justification au premier euro
 
@@ -5007,7 +4885,6 @@ Ces activités sont les suivantes :
 - Activité « BEA Mer » basculée de l’action 1 à l’action 5.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p142-t136 pages=142 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -5030,7 +4907,6 @@ Dans le cadre du PLF 2024, les transferts de crédits en base impactant le progr
 - transfert sortant vers le programme 217 d’un montant de 160 000 € correspondant à la contribution du programme 205 au renforcement des moyens du secrétariat général du pôle ministériel pour les sites de la Défense (action 5).
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 143 -->
 
 ### Dépenses pluriannuelles
 
@@ -5066,7 +4942,6 @@ Totaux 286 785 103 69 778 564 34 797 922 3 079 439
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -5106,7 +4981,6 @@ Toutes natures de crédits confondues, les crédits de l’action 1 se ventilent
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 145 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5133,7 +5007,6 @@ Cette ligne de crédits porte également les dépenses de fonctionnement des se
 Des accords-cadres de fourniture de matériels sont également conclus par l’administration centrale afin de bénéficier de conditions tarifaires plus avantageuses et de mener une politique technique d’harmonisation des matériels. Ils sont exécutés par les services du littoral afin de prendre en compte les aspects opérationnels inhérents à ces achats. Il s’agit notamment des marchés de fournitures de chaînes, de pièces détachées de bouées, de systèmes de cartes électroniques, d’équipements de gestion d’énergie, de sources lumineuses nouvelles générations.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 ##### Systèmes d’information « Surveillance maritime » : 0,87 M€ en AE et CP
 
@@ -5170,7 +5043,6 @@ Les autres crédits d’investissements concernent les opérations de remise a
 - De doter les usagers de nouveaux outils d’aides à la navigation disponibles facilement (sur tablettes) et accessibles (aides à la lecture du balisage, informations sur sa disponibilité etc.). Le développement de tels outils se poursuit en coopération avec le Service hydrographie et océanographique de la marine (SHOM) et l’office français de la biodiversité (OFB).
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 147 -->
 
 ##### Systèmes d’information « Surveillance maritime » : 2 M€ en AE et CP
 
@@ -5212,7 +5084,6 @@ Le programme porte par ailleurs une action sociale et médicale en faveur des m
 Le programme finance également le fonctionnement du service de santé des gens de mer, qui assure la médecine de santé au travail des marins et qui a la responsabilité de délivrer les certificats d’aptitude pour embarquer.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 Enfin, l’action vise le soutien aux associations d’accueil des marins dans les ports, ou qui agissent pour aider les marins sans emploi, dans le cadre des dispositions prévues par la convention du travail maritime de l’organisation internationale du travail. Les moyens consacrés à ce soutien constituent un complément au financement principal qui est issu d’une partie des taxes portuaires.
 
@@ -5249,7 +5120,6 @@ Des crédits sont destinés aux opérations de communication vis-à-vis des 
 Dans le cadre d’une convention pluriannuelle, le financement du centre de consultations médicales maritimes (CCMM) permet de mettre à disposition un service permanent et gratuit pour les navigants, de consultations et d’assistance télé-médicales pour tout navire en mer. Le CCMM assure pour la France, depuis 1983 (environ 3 000 téléconsultations réalisées), une prestation d’assistance, le plus souvent par satellite, avec transmission d’images, d’électrocardiogrammes et de vidéos. La réponse médicale est assurée en continu par les médecins dont l’activité est dédiée au CCMM aux heures ouvrables, par le médecin régulateur du SAMU aux autres moments et, si besoin, par le médecin d’astreinte. Divers praticiens sont régulièrement sollicités pour formuler des avis spécialisés.
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 149 -->
 
 DÉPENSES D’INVESTISSEMENT
 
@@ -5278,7 +5148,6 @@ En complément de ces subventions versées aux LPM, 1 M€ en AE et CP sera con
 Des crédits (0,09 M€ en AE et CP) sont également destinés à la formation continue des personnels des LPM (dans les domaines techniques, évolutions de la réglementation, soutien à l’organisation de formateurs internes pour encourager le travail en réseau dans le cadre des stages obligatoires prévus au référentiel des baccalauréats professionnels maritimes).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 Des crédits (0,72 M€ en AE et CP) sont également employés pour subventionner les établissements offrant une formation maritime secondaire agréée en l’absence de LPM, notamment en outre-mer où cinq établissements accueillent environ 600 élèves chaque rentrée. Des établissements privés d’enseignement maritime agréés en métropole sont également concernés par cette action.
 
@@ -5318,7 +5187,6 @@ Le transport maritime est une activité confrontée à une concurrence internati
 - soutenir l’emploi maritime par des dispositifs d’allègement de cotisations sociales ;
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 151 -->
 
 - favoriser la qualité du pavillon français et l’amélioration de la sécurité maritime grâce au renouvellement et à la modernisation de la flotte de commerce.
 
@@ -5353,7 +5221,6 @@ Par ailleurs, le Comité interministériel de la mer (CIMER) de 2022 a acté l�
 Enfin, depuis 2023, l’action 3 porte les crédits relatifs au contrôle des navires au titre de l’État en port. Le Memorandum d’entente de Paris et la directive européenne 2009/16/CE prévoient en effet l’obligation pour chaque État membre d’effectuer un nombre déterminé d’inspections des navires battant pavillon étranger faisant escale dans les ports de cet État.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 Toutes natures de crédits confondues, les crédits de l’action 3 se ventilent ainsi entre les sous-actions :
 
@@ -5379,7 +5246,6 @@ Ces crédits portent les dépenses de fonctionnement des 16 centres de sécur
 Il s’agit des dépenses en matière d’immobilier (loyers et charges, énergie), de frais de mission des agents ainsi que des dépenses d’analyses en laboratoire (contrôle des émissions d’oxydes de soufre des carburants par exemple). Ils incluent également des actions internationales ou centralisées pour le contrôle des navires. L’adhésion annuelle aux trois memoranda régionaux (ou MoU pour memorandum of understanding : accords entre nations maritimes visant à harmoniser les contrôles des navires) MoU Paris, MoU Océan Indien et MoU Caraïbes, relatifs à l’organisation et à l’harmonisation des contrôles des navires étrangers dans les ports français, est l’opportunité de mettre en commun les données internationales de suivi des navires, et identifier plus efficacement ceux devant faire l’objet d’inspections approfondies. En particulier, l’adhésion au MoU de Paris donne accès à la base THETIS pour le contrôle des navires (obligations communautaires, directive 2009/16/CE). Les actions centralisées permettent également de conduire les marchés nationaux d’analyses pour les hydrocarbures et les eaux de ballast, que les services locaux utilisent. Enfin, le maintien en conditions opérationnelles de la base « GINA » (système de gestion des inspections des navires sous pavillon français), où sont enregistrés 10 000 navires professionnels français, permet également de planifier les visites et contrôles réalisés. La base doit être mise à jour pour tenir compte des évolutions réglementaires qui impactent les modalités de visite et la délivrance des certificats. Elle doit également être modernisée pour faciliter le travail des agents et optimiser le suivi des missions par les services en charge du contrôle de l’activité et de la stratégie. Il est également prévu que cette application puisse fournir des certificats dématérialisés aux usagers.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 153 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -5427,7 +5293,6 @@ L’action civile de l’État en mer (AEM) revêt des formes diverses : poli
 - au contrôle et à la surveillance des pêches maritimes : depuis ces dernières années, faisant suite notamment à la montée en puissance de l’Agence européenne de contrôle des pêches (AECP) et compte tenu d’exigences communautaires réglementaires de plus en plus importantes, la mission de contrôles des pêches s’est renforcée.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 Dans ce contexte, les personnels et les unités du dispositif de contrôle et de surveillance des affaires maritimes (DCS) jouissent d’un statut d’acteurs incontournables du contrôle des pêches en mer comme à terre, en particulier dans le cadre des plans de contrôles conjoints communautaires (cabillaud, thon rouge) mis en œuvre sous l’égide de l’AECP et impliquant les différents États membres concernés par ces pêcheries sensibles.
 
@@ -5444,7 +5309,6 @@ Cette concentration implique à partir de 2023 des transferts de matériels, ain
 Toutes natures de crédits confondues, les crédits de l’action 4 se ventilent ainsi entre les sous-actions :
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 155 -->
 
 <!-- tableau id=p155-t175 pages=155 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5485,7 +5349,6 @@ DÉPENSES D’INVESTISSEMENT
 Ces dépenses d’investissement permettent le renouvellement des moyens nautiques du DCS (ULAM ou unités littorales des affaires maritimes, patrouilleurs) et l’acquisition d’un nouveau patrouilleur hauturier des affaires maritimes.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 Ce nouveau patrouilleur, pour lequel seront mobilisés 25 M€ en AE et 5 M€ en CP, est destiné à remplacer le patrouilleur des affaires maritimes (PAM) IRIS désormais obsolète. Cette acquisition finalise le plan de modernisation et réorganisation du dispositif de contrôle et de surveillance hauturier des affaires maritimes, avec l’atteinte de la cible à quatre navires patrouilleurs efficients, en métropole. Il permettra, notamment, le respect par la France de ses obligations européennes en matière de police des pêches et la montée en puissance continue des enjeux en matière de police de l’environnement marin.
 
@@ -5523,7 +5386,6 @@ Cette démarche comprend 5 volets :
 \2. La maîtrise, la diffusion et la valorisation des données dont la DGAMPA est dépositaire, avec la mise en place d’un portail d’usage des données et d’une gouvernance adaptée aux besoins. Ce volet se concrétise dans le Portail des Usages des Données Maritimes (PUDM) ;
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 157 -->
 
 \3. La transformation technologique du système d’information maritime pour faciliter la maîtrise des données et pour garantir la conformité aux recommandations interministérielles, notamment en matière d’hébergement, avec le projet de rénovation du cœur technologique du SI (RCT) ;
 
@@ -5560,7 +5422,6 @@ Ces dépenses incluent le coût de fonctionnement courant des services déconcen
 - Dépenses mutualisées : l’administration centrale prend également à sa charge, pour l’ensemble du programme, les crédits des frais de changement de résidence des agents mutés sur un poste relevant des services des affaires maritimes, au départ de la métropole ou de l’outre-mer, ainsi que les congés bonifiés et frais liés au dialogue social.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 Sont également concernés les dépenses de fonctionnement des entités rattachées au programme :
 
@@ -5595,7 +5456,6 @@ DÉPENSES D’INTERVENTION
 Ces crédits sont provisionnés afin de pouvoir régler les dossiers des ayants-droits de la SNSM décédés en 2018.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 159 -->
 
 #### ACTION (16,8 %)
 
@@ -5621,7 +5481,6 @@ Enfin la mise en œuvre de la PCP et des fonds européens s’appuie, dans le ca
 Toutes natures de crédits confondues, les crédits de l’action 7 se ventilent ainsi entre les sous-actions :
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p160-t157 pages=160 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5665,7 +5524,6 @@ Ils couvrent également :
 La DGAMPA assure le pilotage du contrôle des pêche qui est un outil essentiel de mise en œuvre de la PCP. La DGAMPA est maître d’ouvrage pour ce qui concerne les systèmes d’informations. Depuis 2014, le financement du contrôle des pêches est entré dans le champ du FEAMP. La DGAMPA est susceptible de recevoir des subventions européennes sous forme de fonds de concours, en remboursement des dépenses préalablement payées.
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 161 -->
 
 Cette enveloppe finance également les systèmes d’information de gestion des pêches et de l’aquaculture. Ces systèmes doivent être particulièrement innovants et performants pour répondre aux obligations réglementaires : à la croisée entre information de consommation des quotas, suivi des contrôles alimentant la connaissance scientifique des stocks, ils sont soumis à des exigences d’interopérabilité entre opérateurs nationaux et européens, de fiabilité et d’accès continu pour les services.
 
@@ -5696,7 +5554,6 @@ Il est à souligner que les moyens dédiés à la collecte et l’analyse des do
 Ces crédits seront dédiés au financement des contributions de la France aux organisations internationales et aux conseils consultatifs régionaux européens.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 ##### Les interventions socio-économiques : 5,34 M€ en AE et CP
 
@@ -5730,7 +5587,6 @@ En lien avec les ministères de la Transition énergétique et de la Transition 
 Enfin, il a été mis en place en 2022 un fonds d’intervention maritime destiné à apporter un soutien financier à des projets maritimes qui ne trouvaient pas de financement dans le cadre européen et national existant. Des appels à projets annuels permettent ainsi de financer des projets participant au traitement des épaves, à la sauvegarde du patrimoine maritime, à la formation maritime, au transport vert, etc. Il est reconduit en 2024.
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 163 -->
 
 Quant à la navigation de plaisance maritime et fluviale et aux loisirs nautiques, le Secrétariat d’État à la Mer met en place des outils de connaissance du secteur et adapte la réglementation pour le développement de cette filière. L’enjeu économique de la filière nautique est important pour l’ensemble du territoire : sur le plan de la construction, la France est le premier constructeur de bateaux de plaisance en Europe et le second au niveau mondial.
 
@@ -5758,7 +5614,6 @@ Toutes natures de crédits confondues, les crédits de l’action 8 se ventilent
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -5797,7 +5652,6 @@ Ce dispositif, mis en place en 2022, s’inscrit désormais dans la durée et re
 Cette ligne de dépense vise à subventionner les associations qui œuvrent dans le domaine de la plaisance.
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Affaires maritimes, pêche et aquaculture Programme n° 205 165 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -5837,7 +5691,6 @@ A noter que l’ENSM bénéficie, depuis 2023, de l’octroi d’une subvention 
 - 2025 : 1,5 M€ en CP.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Affaires maritimes, pêche et aquaculture Programme n° 205 Justification au premier euro PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -5869,7 +5722,6 @@ A noter que l’ENSM bénéficie, depuis 2023, de l’octroi d’une subvention 
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2024 Affaires maritimes, pêche et aquaculture Opérateurs Programme n° 205 167 -->
 
 ## Opérateurs
 
@@ -5902,7 +5754,6 @@ Il est à noter qu’au cours de la période couverte par le COP 2018–2022, s�
 En 2024, l’ENSM poursuit l’augmentation du nombre d’élèves dans la perspective du doublement et mettra en œuvre les orientations du nouveau COP.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Affaires maritimes, pêche et aquaculture Programme n° 205 Opérateurs PLF 2024 -->
 
 Par ailleurs, après les déménagements des sites de Nantes et de Saint-Malo à l’été 2023 vers de nouveaux bâtiments, l’année 2024 sera une année de stabilisation du fonctionnement de ces nouveaux sites. Toujours sur le plan immobilier, les travaux entamés en 2023 sur le site de Marseille pour l’extension capacitaire du site se poursuivront en 2024 et jusqu’en 2025.
 
@@ -5958,7 +5809,6 @@ A noter que l’ENSM bénéficie, depuis 2023, de l’octroi d’une subvention 
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Paysages, eau et biodiversité Programme n° 113 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -5991,7 +5841,6 @@ A partir de 2024, la politique de l’eau s’appuiera notamment sur le plan eau
 - La restauration de la qualité de l’eau, notamment dans les aires d’alimentation de nos captages, et des écosystèmes fonctionnels, en particulier les zones humides.
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Paysages, eau et biodiversité Programme n° 113 171 -->
 
 Le financement de ce plan sera réalisé notamment par un relèvement du plafond de recettes des agences de l’eau de 150 M€ en 2024 et de 325 M€ en 2025. Cette augmentation permettra une augmentation des financements par les agences de l’eau de 475 M€ d’euros, déduction faite des primes pour performance épuratoire, supprimée en 2025. Le plan s’accompagne d’une réforme des redevances affectées aux agences de l’eau, qui poursuit les objectifs suivants :
 
@@ -6022,7 +5871,6 @@ Par ailleurs, l’État mettra en place un plan en direction des circassiens pou
 La politique du paysage financée par le programme 113 repose sur 3 volets : le classement des paysages d’exception, le déploiement des outils pour la gestion des paysages du quotidien et l’encadrement de la publicité extérieure. Près de 40 millions de personnes visitent chaque année ces sites emblématiques (2700 sites classés, 4500 inscrits) qui couvrent 700 000 hectares répartis sur 47 départements. Certains des sites classés, dans le cadre d’un partenariat avec les collectivités territoriales au travers des « Opérations Grands Sites » (54 démarches engagées), font l’objet d’actions de réhabilitation spécifiques visant à limiter l’impact des dégradations liées à la sur-fréquentation. Parmi ces sites, 21 bénéficient du label « Grand Site de France ».
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Paysages, eau et biodiversité Programme n° 113 Présentation stratégique PLF 2024 -->
 
 ##### En 2024, il s’agira de poursuivre l’accompagnement des collectivités à la décentralisation de la police de la
 
@@ -6051,7 +5899,6 @@ La direction générale de l’aménagement, du logement et de la nature œuvre 
 ##### INDICATEUR 2.4 : Retour à la conformité en police de l'eau et de la nature
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 173 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -6080,7 +5927,6 @@ Les sous-indicateurs relatifs au bon état des masses d’eau sont en cours de r
 - « Bon état sur le paramètre ammonium » : La faible évolution de l’indicateur s’explique par l’amélioration de la connaissance des milieux du fait du renforcement de la surveillance depuis la précédente évaluation, notamment par la mise en place du réseau de contrôles opérationnels. Cette amélioration de la connaissance était en effet nécessaire afin de pouvoir répondre à toutes les dimensions exigées par l’objectif de bon état et lever toutes les pressions dégradant l’état des masses d’eau. Du fait de la règle du paramètre déclassant institué par la Directive Cadre sur l’Eau, il faut en effet que l’ensemble des paramètres constitutifs du bon état soit « bon » pour que l’état soit qualifié de « bon » ; ce qui conduit à limiter, par construction, la progression de l’indicateur du bon état. La Commission européenne a engagé des travaux pour identifier au niveau européen des indicateurs complémentaires à l’indicateur du bon état permettant de mettre en avant les progrès accomplis par la politique de l’eau ;
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Paysages, eau et biodiversité Programme n° 113 Objectifs et indicateurs de performance PLF 2024 -->
 
 - « Bon état sur le paramètre biologique invertébrés », indicateur suivi dans le cadre de la mise en œuvre de la DCE : jusqu’au 27 juillet 2018, l’indicateur biologique prescrit réglementairement par l’arrêté du 25 janvier 2010 modifié pour l’élément de qualité invertébrés était l’indicateur biologique global normalisé (IBGN). Il a été remplacé par l’indice invertébrés multi-métrique (I2M2), qui à la différence de l’IBGN est à la fois compatible avec le cadre de la DCE et sensible à une large gamme de pressions anthropiques.
 
@@ -6103,7 +5949,6 @@ Pour maintenir ou restaurer le bon état des eaux, atteindre les objectifs des d
 En 2024, un indicateur spécifique au plan Eau est créé visant à la réduction des fuites et à la sécurisation de l’approvisionnement en eau potable. Il répond à l’objectif « Assurer la gestion intégrée de la ressource en eau ». Il permet de mesurer les solutions trouvées concernant les 2000 communes en tension pour l’approvisionnement en eau potable à l’été 2022.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 175 -->
 
 #### INDICATEUR
 
@@ -6150,7 +5995,6 @@ L’intervention des agences de l’eau a vocation à soutenir les services d’
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Paysages, eau et biodiversité Programme n° 113 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -6195,7 +6039,6 @@ Même si de nombreuses actions ont été mises en œuvre par les acteurs de l’
 - Le sous-indicateur « bon état sur le paramètre ammonium » présente un taux de bon état important proche de 100 % et arrive à un plateau, qui s’explique par l’amélioration de la connaissance des milieux du fait du renforcement de la surveillance depuis la précédente évaluation, notamment par la mise en place du réseau de contrôles opérationnels. Cette amélioration de la connaissance était en effet nécessaire afin de pouvoir répondre à toutes les dimensions exigées par l’objectif de bon état et lever toutes les pressions dégradant l’état des masses d’eau.
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 177 -->
 
 - Le sous-indicateur « nombre de SAGE mis en œuvre » doit s’analyser en tenant compte du fait que cet outil reste un outil de planification territorial, facultatif, avec une longue procédure de concertation et d’appropriation des enjeux de préservation du territoire, estimée à 9 ans. Depuis leur création en 1969, les SAGE ont connu un réel développement pendant une quinzaine d’années puis un ralentissement. En 2022, un peu plus de la moitié du territoire français est recouvert de quelques 200 SAGE approuvés, en cours d’élaboration ou de révision, dont 161 sont mis en œuvre. La mesure 34 du plan d’action pour une gestion résiliente et concertée de l’eau prévoit que les SAGE seront modernisés et encouragés à définir des priorités d’usages de la ressource en eau, ainsi que la répartition des volumes de prélèvement par type d’usage.
 
@@ -6230,7 +6073,6 @@ En 2024, un indicateur spécifique à la SNB2030 est créé. Il concerne la réd
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Paysages, eau et biodiversité Programme n° 113 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -6273,7 +6115,6 @@ Les résultats doivent être appréciés au regard de la tendance pluriannuelle,
 L’indicateur mesure l’abondance d’espèces d’oiseaux spécialistes des milieux agricoles et bâtis. Il traduit la pression anthropique (surexploitation des ressources naturelles, pollutions et espèces exotiques envahissantes, changement climatique) sur les habitats occasionnant leur destruction et fragmentation. Les niveaux atteints actuellement (indice à 64) sont bas, très inférieurs à ceux de 1989, et probablement à ceux des années 1970 si on se réfère aux tendances observées au niveau européen. La situation actuelle est donc préoccupante. Elle devient très préoccupante pour les oiseaux spécialistes des milieux agricoles (indice à 51). Les espèces généralistes présentent quant à elles des effectifs globalement en hausse, avec toutefois un léger tassement ces dernières années. Ces tendances illustrent un phénomène d’appauvrissement de la faune aviaire : les communautés d’oiseaux s’uniformisent vers des compositions d’espèces peu spécialisées, présentes dans tous les milieux. Les mêmes tendances sont observées à l’échelle de l’Europe.
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Paysages, eau et biodiversité Programme n° 113 179 -->
 
 En conséquence, les cibles 2023 et suivantes sont révisées à la baisse par rapport au niveau fixé en PLF 2022 (indice de 73). Les cibles pour 2023 à 2025 de 71, 73, 75 (au lieu de 75, 76, 77) proposées dans le cadre du projet annuel de performance (PAP) sont cohérentes avec l’objectif du projet de règlement européen sur la restauration de la nature. En effet, ce dernier prévoit, pour la France, que l’indice des oiseaux communs des milieux agricoles augmente de 10 % d’ici à 2030 par rapport à l’indice calculé à la date de publication du texte en 2022, soit environ 70 pour 2030.
 
@@ -6316,7 +6157,6 @@ En application de ce décret, l’indicateur est amené à évoluer :
 La stratégie nationale pour les aires protégées 2030 (SNAP) couvre l’ensemble du territoire national : terre, mer, métropole, outre-mer. Elle vise notamment à atteindre 30 % du territoire national en aires protégées, dont un tiers (10 %) sous protection forte. L’extension de la réserve naturelle nationale des terres australes françaises, le 12 février 2022, a conduit à une augmentation significative de cet indicateur, désormais à 33 % soit au-dessus de la cible de la stratégie fixée à 30 %. La création de nouvelles aires protégées demeure une nécessité pour répondre aux ambitions de la SNAP (création de zones sous protection forte, atteinte d’un réseau représentatif de la diversité des enjeux du territoire, proche du citoyen et résilient au changement climatique). La mise en œuvre des deux leviers susmentionnés, notamment par de nouveaux projets de zones de protection forte issus de la démarche de déclinaison territoriale de la SNAP, permettra de faire progresser l’indicateur vers l’objectif stratégique de 10 %.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Paysages, eau et biodiversité Programme n° 113 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -6351,7 +6191,6 @@ La prévision 2023 de l’indicateur a dû être revue à la baisse. La liste de
 La révision en cours de la stratégie nationale de contrôles a notamment vocation à permettre d’éclairer plus avant les résultats obtenus dans le cadre de cet indicateur mis en place récemment et de le faire, le cas échéant, évoluer.
 
 <!-- p. 181 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 181 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -6388,7 +6227,6 @@ La révision en cours de la stratégie nationale de contrôles a notamment vocat
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Paysages, eau et biodiversité Programme n° 113 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p182-t227 pages=182 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -6414,7 +6252,6 @@ La révision en cours de la stratégie nationale de contrôles a notamment vocat
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 183 -->
 
 <!-- tableau id=p183-t225 pages=183 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -6448,7 +6285,6 @@ La révision en cours de la stratégie nationale de contrôles a notamment vocat
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Paysages, eau et biodiversité Programme n° 113 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -6476,7 +6312,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Paysages, eau et biodiversité Programme n° 113 185 -->
 
 <!-- tableau id=p185-t179 pages=185 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (2)
@@ -6501,7 +6336,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -6541,7 +6375,6 @@ Avant transferts entre programmes, le PLF 2024 prévoit pour le programme 113 un
 - Transfert sortant vers le programme 148 pour l’adhésion du Conservatoire de l’espace littoral et des rivages lacustres à l’action sociale interministérielle pour 5 110 € ;
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 187 -->
 
 - Transfert sortant vers le programme 148 pour l’adhésion de l’EPMP à l’action sociale interministérielle pour 168 €.
 
@@ -6580,7 +6413,6 @@ Avant transferts entre programmes, le PLF 2024 prévoit pour le programme 113 un
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -6627,7 +6459,6 @@ Le projet vise à produire les données sources de précision pour l’observato
 Du fait d’une mise en place plus tardive que prévue de la chaîne de production par intelligence artificielle de l’OCSGE, le calendrier du projet, initié en juillet 2021, a vu sa date de fin être décalée de 18 mois, soit le premier semestre 2025.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 189 -->
 
 Initialement, le coût de production strict de l’OCSGE était de 18,576 M€ mais ne comprenait pas le déploiement de l’outil et l’accompagnement des utilisateurs à sa prise en main. Ce coût supplémentaire, de 0,3 M€ par an de 2022 à 2025, a été ajouté.
 
@@ -6658,7 +6489,6 @@ Dès lors que le territoire national sera couvert par le référentiel OCSGE, à
 <!-- /tableau -->
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p190-t156 pages=190 -->
 - **Titre** : Génération 2021-2027
@@ -6708,7 +6538,6 @@ La mise en œuvre des CPER 2021-2027 est retardée du fait de leur contractualis
 Les crédits du CCT Guyane ont été transférés sur le PITE Guyane en 2020.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 191 -->
 
 Ces crédits s’inscrivent dans le cadre de l’objectif n° 3 « reconquête de la biodiversité et préservation des ressources » du volet n° 4 des CCT portant sur la gestion des ressources énergétiques et environnementales.
 
@@ -6748,7 +6577,6 @@ Totaux 517 945 315 73 160 801 63 977 423 0
 <!-- /tableau -->
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -6783,7 +6611,6 @@ L’objectif est d’inciter les acteurs concernés par la conservation et la pr
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 193 -->
 
 \1. La politique du paysage
 
@@ -6822,7 +6649,6 @@ Les actions des services déconcentrés en matière de paysage et de publicité 
 - L’appui aux collectivités en matière de promotion et d’élaboration des RLP, et d’explicitation de la réglementation.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 L’ensemble de ces actions se fait en articulation avec les partenaires du ministère qui interviennent dans le domaine du paysage : Réseau des grands sites de France, Collectif des paysages de l’après-pétrole, écoles supérieures de paysage, Fédération française du paysage, Fédération des parcs naturels régionaux. L’appui de ces partenaires participe à la diffusion de l’approche paysagère, à travers notamment la valorisation d’initiatives exemplaires.
 
@@ -6847,7 +6673,6 @@ Cette action est mise en place avec l’aide de partenaires comme l’Associatio
 Enfin, le ministère apporte également son soutien au Conseil international des monuments et des sites (ICOMOS), à l’Union internationale pour la conservation de la nature (UICN) et à la Convention France-UNESCO (CFU). Ces partenariats contribuent à développer des actions de coopération multilatérale en matière de gestion du patrimoine culturel et naturel et permettent également de donner à la France la réputation d’être un pays pouvant mobiliser son expertise patrimoniale vers l’international.
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 195 -->
 
 #### ACTION (1,7 %)
 
@@ -6894,7 +6719,6 @@ Ces dépenses sont pilotées par les services centraux. Elles recouvrent les act
 Ces crédits sont destinés au règlement des contentieux attribués au programme (sites, publicité, eau et biodiversité), provisionnés dès lors que la probabilité de condamnation de l’État est supérieure à 50 %. Les contentieux européens et certains contentieux des mines ne sont pas budgétisés sur le programme 113 en raison de leur caractère interministériel et de leur montant.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 #### ACTION (96,6 %)
 
@@ -6926,7 +6750,6 @@ Trois leviers d’actions sont mobilisés grâce au programme 113 :
 - Les partenariats : produire des consensus et intégrer la préservation de la biodiversité dans les politiques publiques garantissent la bonne mise en œuvre de la Stratégie Nationale Biodiversité 2030, en mobilisant davantage les partenaires, y compris les collectivités territoriales et les entreprises privées. En particulier, les moyens dévolus pour la mise en œuvre de la stratégie nationale biodiversité seront pour partie affectés aux BOP déconcentrés pour la poursuite de l’accompagnement des projets des acteurs locaux de protection et de restauration de la biodiversité, en poursuivant la dynamique créée par le programme 380.
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 197 -->
 
 Au titre de la politique de l’eau, l’action vise à assurer le bon état écologique des milieux aquatiques en liant préservation des milieux et satisfaction des divers usages de l’eau. Les usages de l’eau sont encadrés par la surveillance de l’équilibre quantitatif des ressources en eau et par la police de l’eau, adossée à la simplification des procédures d’autorisations. L’outil réglementaire constitue un des volets des plans de gestion, en complément de l’action des agences de l’eau (interventions financières, système de redevances). La rédaction des textes communautaires, le pilotage de la mise en œuvre des directives, le rapportage à la Commission européenne sont imputés sur cette action. Enfin, l’État pilote, via l’OFB, le système d’information sur l’eau (SIE).
 
@@ -6951,7 +6774,6 @@ L’action 7 « Gestion des milieux et biodiversité » est composée des cinq
 En 2024, des fonds de concours sont attendus en provenance de l’Agence de financement des infrastructures de transport de France (AFITF, 5 M€ en AE=CP) et des agences de l’eau pour environ 0,973 M€ (AE=CP), confortent respectivement la politique de gestion du trait de côte et les opérations pour la restauration de la continuité écologique des cours d’eau.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p198-t157 pages=198 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -6994,7 +6816,6 @@ Dans ce contexte de consolidation de la construction d’une politique maritime 
 5- Consolidation de la politique nationale de contrôle des activités ayant un impact sur le milieu marin, avec l’adoption de plans de contrôle à l’échelle de chaque façade et bassin maritimes.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 199 -->
 
 L’utilisation des crédits est détaillée ci-après par axe :
 
@@ -7019,7 +6840,6 @@ Le domaine public maritime naturel (DPMn) est l’un des plus vastes domaines pu
 La protection du DPM a pris ces dernières années une acuité particulière. Le caractère naturellement évolutif de ses limites, accéléré et amplifié par le changement climatique, suppose que l’État anticipe ces évolutions en propriétaire garant et responsable. Il y mène ainsi des actions de nature régulatrice, corrective ou incitative en particulier auprès des collectivités (soutien à la création de zones de mouillage et d’équipements légers en dehors des espaces naturels sensibles, participations aux COPIL ’destination France’ notamment France Vue Sur Mer – sentier du littoral). L’État assure ainsi l’encadrement des concessions de plage, la mise en place de servitudes publiques pour les piétons sur le littoral et accompagne le développement de la continuité du sentier du littoral. Enfin, l’État délivre les autorisations d’occupation temporaire sous réserve du respect des usages de domaine et des écosystèmes fragiles et assure la mise en œuvre de poursuites judiciaires des occupations sans titre du domaine public maritime naturel et par la renaturation ou la mise en sécurité.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 Le financement via les crédits budgétaires du programme concerne pour l’essentiel des opérations incontournables d’entretien, de réparation, de mise en sécurité, de délimitation pour lesquels des risques de contentieux importants sont identifiés.
 
@@ -7044,7 +6864,6 @@ La gestion des sites Natura 2000, qui bénéficie de financements par le program
 En 2024, les travaux de consolidation du réseau Natura 2000 se poursuivront, avec notamment la poursuite des analyses de risque des activités de pêche de porter atteinte aux objectifs de conservation des sites Natura 2000 (obligation communautaire d’évaluation des incidences) pour les habitats comme pour les espèces, et leur intégration aux DOCOB à l’occasion de l’adoption ou de la révision de ces derniers. Ces travaux s’appuient sur un projet FEAMPA.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 201 -->
 
 d) Étude et connaissance des milieux marins
 
@@ -7065,7 +6884,6 @@ L’enveloppe totale prévue pour les actions de préservation des espèces mari
 Le plan d’actions (CIMER 2019) a permis d’initier plusieurs actions. Les priorités identifiées concernent en premier lieu la réglementation des dragages en application de la loi biodiversité, la protection réglementaire des coraux et la réglementation des engins de pêche, ainsi que l’articulation du Plan avec les documents et stratégies existants (Documents stratégiques de bassin maritime dans les outremers, future stratégie des aires protégées, 2 plan national d’adaptation au changement climatique, etc.). ᵉ f) Lutte contre les pollutions marines : CEDRE et POLMAR
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 Le Centre de documentation, de recherche et d’expérimentations sur les pollutions accidentelles des eaux (CEDRE), association soutenue par l’État, s’est doté d’une expertise technique en matière de lutte contre les pollutions internationalement reconnue et dont l’excellence doit être maintenue dans une logique de prévention et d’accompagnement continus face à ce type de sinistre.
 
@@ -7090,7 +6908,6 @@ Cette action est notamment constituée :
 - De dépenses consacrées à la mise en œuvre de la politique du grand cycle de l’eau, qui s’appuie sur la préservation et la restauration des fonctionnalités naturelles des écosystèmes aquatiques, avec notamment l’animation des politiques de restauration de la continuité écologique ; le suivi de l’élaboration du règlement européen sur la restauration de la nature et de ses indicateurs ; la mise en œuvre du règlement TAC et Quotas sur l’anguille ; le suivi et la protection des poissons migrateurs amphi halins. En 2024 il est prévu la poursuite du plan exceptionnel pour les DOM doté d’1 M€ par an jusqu’en 2025 ;
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 203 -->
 
 - Des aides accordées à différentes associations de niveau national pour des missions d’appui aux politiques publiques, telles que l’ANEB (association des élus de bassin), la FNCCR (association de collectivités) qui anime le club des bonnes pratiques pour les économies d’eau, l’ASTEE (association de professionnels du petit cycle de l’eau), la FNE, l’office international de l’eau ;
 
@@ -7113,7 +6930,6 @@ Enfin, le programme 113 finance aussi la mise en œuvre du volet méthodologique
 Des études servent à l’évaluation environnementale des programmes d’actions nitrates (programme national, régional) pour une meilleure prise en compte des enjeux de protection de la qualité des eaux souterraines et superficielles. Des associations sont également financées pour leur contribution à l’élaboration et à la mise en œuvre de plans d’actions dans le domaine de l’agriculture (Écophyto, nitrates…). 900 000 € sont dédiés à la mise en œuvre de mesures en application des recommandations du Varenne agricole de l’eau.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 c) Domaine public fluvial (DPF) non navigable
 
@@ -7134,7 +6950,6 @@ Les actions en faveur des milieux aquatiques et humides concernent également de
 Des travaux structurants pour la connaissance des milieux humides, en particulier pour faire avancer les inventaires et la cartographie nationale prédictive, ont été lancés en 2020, et doivent aboutir à la mise à disposition d’outils de connaissance partagée. Ces travaux s’inscrivent dans le schéma national des données sur l’eau, des milieux aquatiques et des services publics d’eau et d’assainissement (SNDE). Ces avancées faciliteront la préservation des milieux humides et permettront de suivre l’efficacité des politiques publiques.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 205 -->
 
 e) Schémas de carrière, études sur les ressources minérales non énergétiques
 
@@ -7163,7 +6978,6 @@ La connaissance relative à la biodiversité dans les milieux terrestres vise à
 - Accompagner et mesurer l’efficacité des politiques en œuvre sur la biodiversité, en particulier les politiques touchant à la gestion et l’aménagement du territoire.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 Pour ce faire, il a été décidé de maintenir un état de connaissance suffisant sur les zones d’intérêt pour la biodiversité sur leur territoire, compléter les informations manquantes sur certains territoires (outre-mer), mettre en place un dispositif de surveillance de la biodiversité terrestre, mettre à disposition une cartographie nationale des habitats naturels terrestres et des forêts subnaturelles, renforcer la connaissance et l’accès aux données sur les sols, accompagner les collectivités pour mieux connaître la biodiversité sur leur territoires (Atlas de la biodiversité communale).
 
@@ -7190,7 +7004,6 @@ Au niveau national, avec les orientations pour la préservation et la remise en 
 Au niveau régional, avec l’élaboration par la région, appuyée par l’État, du schéma régional d’aménagement, de développement durable et d’égalité des territoires (SRADDET), prévu par la loi n° 2015991 du 7 août 2015 portant nouvelle organisation territoriale de la République. Bien que leur élaboration soit désormais placée sous l’unique responsabilité des exécutifs régionaux, la transversalité des SRADDET implique le maintien d’un soutien financier et technique de la part de l’État tant dans leur élaboration que dans leur mise en œuvre, suivi et évaluation.
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 207 -->
 
 Au niveau intercommunal et communal, les documents de planification (SCoT, charte de parc naturel régional, PLU(i) et cartes communales) et les projets des collectivités et de l’État doivent prendre en compte ou être compatibles avec les schémas d’ordre régional. La loi Climat et Résilience du 22 août 2021 est d’ailleurs venue rendre obligatoire les Orientations d’aménagement et de programmation sur la TVB dans les PLU.
 
@@ -7217,7 +7030,6 @@ Les PNR, au nombre de 58 en 2023, couvrent 9,6 millions d’hectares soit plus d
 Les PNR sont également soutenus par l’État, qui contribue au budget des syndicats mixtes de gestion des PNR, via une subvention annuelle de fonctionnement, représentant environ 5 % de leur budget. Le MTECT apporte également un soutien à la Fédération des PNR, la FPNRF.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 Réserves naturelles nationales (RNN)
 
@@ -7240,7 +7052,6 @@ Forêts
 Après l’organisation des assises de la forêt fin 2021 et leur clôture en mars 2022, la politique interministérielle de la forêt au service de la Transition écologique est renforcée via un accroissement conséquent des moyens dédiés aux missions d’intérêt général (MIG) biodiversité portées par l’ONF. Le budget consacré à la gestion écologique des forêts augmente en 2024 via une MIG biodiversité (actions menées par l’ONF en faveur de la biodiversité) et une partie de la MIG interministérielle sur les DOM (gestion des dépendances naturelles des cinquante pas géométriques, suivi et évaluation de l’impact de l’orpaillage sur les milieux en Guyane). Une MIG RENECOFOR, destinée à la surveillance des écosystèmes forestiers, est également financée en 2024.
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 209 -->
 
 Parcs nationaux
 
@@ -7265,7 +7076,6 @@ Plans d’actions espèces terrestres
 L’objectif de la politique nationale et européenne relative à la protection de la faune et de la flore sauvages est d’atteindre un état de conservation favorable des populations d’espèces menacées. L’intervention du programme vise notamment à accompagner les plans nationaux d’actions (PNA). 70 PNA sont aujourd’hui en vigueur au bénéfice de plus de deux cents espèces parmi les plus menacées, ainsi que des insectes pollinisateurs sauvages. La durée moyenne des plans varie entre 5 ans (objectif de rétablissement d’une espèce) et 10 ans (objectif de conservation).
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 En application de la loi biodiversité de 2016, cette politique est progressivement réorientée vers les espèces endémiques les plus en danger, ce qui conduit à un rééquilibrage en faveur de la flore et de l’outre-mer. Ainsi, sur 13 nouveaux PNA dont l’élaboration a débuté depuis 2020, 8 ont concerné la flore et 5 la faune, 7 ont concerné l’outre-mer et 6 la métropole.
 
@@ -7288,7 +7098,6 @@ En complément des mesures prises par le ministère chargé de l’agriculture e
 Une revalorisation de cette enveloppe sera réalisée en 2024, notamment i) pour continuer à indemniser les dégâts, suivant des barèmes qui auront été révisés en 2023 pour tenir compte de l’augmentation des prix, (ii) pour mettre en place, dans le cadre du nouveau Plan national d’action sur le loup et les activités d’élevage 2024-2029, un véritable programme de recherche sur le comportement prédateur du loup, les effets des tirs et l’efficacité des moyens de protection.
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 211 -->
 
 Bien-être animal
 
@@ -7321,7 +7130,6 @@ Le chantier de dématérialisation des procédures de déclaration et d’autori
 En parallèle, la politique de renforcement de l’exercice de la police de l’eau et de la nature et la volonté d’accroître les collaborations entre autorités administrative et judiciaire dans ce domaine vont nécessiter le renforcement de l’outil de rapportage sur les contrôles (interopérabilité, développement d’outils numériques de contrôles pour le terrain). Une enveloppe additionnelle de 0,5 M€ sera dédiée à ces travaux en 2024 en déclinaison des objectifs prévus par la SNB 2030.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 Enfin, dans le cadre de la mise en œuvre du plan eau et de l’adaptation au changement climatique, notamment la gestion de la sécheresse, des moyens sont affectés au maintien en condition opérationnelle des applications OASIS sur l’instruction des demandes d’autorisation de prélèvement en eau et PROPLUVIA sur la communication des arrêtés de restriction et qui permet d’alimenter le site VigiEau.
 
@@ -7338,7 +7146,6 @@ Les dépenses relatives aux actions transversales sont en appui à la mise en œ
 En 2024, ces actions transversales seront enrichies pour accompagner le déploiement de la SNB2030 en direction de la jeunesse avec en particulier un appui à l’essor du service civique et du Service national universel.
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 213 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -7402,7 +7209,6 @@ En 2024, ces actions transversales seront enrichies pour accompagner le déploie
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 Les crédits versés aux opérateurs depuis le budget général représentent une faible partie du financement global des opérateurs du programme 113. Les ressources fiscales affectées constituent l’essentiel du financement des opérateurs que ce soit (les données sont présentées en encaissements budgétaires) :
 
@@ -7421,7 +7227,6 @@ S’agissant des crédits budgétaires, le montant brut des subventions pour cha
 - +4,2 M€ de masse salariale pour financer les 62 ETPT supplémentaires en 2024 pour contribuer à mettre en œuvre les mesures de la SNB à l’OFB pour 47 ETPT, soit 3 M€, et dans les parcs nationaux pour 15 ETPT, soit 1,2 M€ ;
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 215 -->
 
 - -0,305 M€ repositionnés du budget de l’OFB vers le programme 113 pour le financement de la Directive-cadre sur l’eau (DCE) à Mayotte par les services de l’État.
 
@@ -7460,7 +7265,6 @@ Les prévisions de dépenses de transferts du programme 113 aux opérateurs pour
 - le CEREMA pour 1 M€ en AE et CP (notamment au titre du programme d’accompagnement pour l’élaboration des cartes locales d’exposition au recul du trait de côte, de l’accompagnement DEB sur l’expertise DCSMM, l’appel à partenaires GEMAPI 2, l’appui sur l’AAP « Plan Paysage et Énergie » ou encore le Plan Pollinisateur 2023 et la Réutilisation des Eaux Usées Traitées (REUT).
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Paysages, eau et biodiversité Programme n° 113 Justification au premier euro PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -7507,14 +7311,12 @@ Les mesures de transfert et de périmètre concernant les effectifs des opérate
 L’OFB bénéficie d’une hausse de son plafond d’emplois de +47 ETP, le CELRL d’une hausse de +13 ETP et les parcs nationaux voient leurs effectifs augmenter de +15 ETP pour renforcer les parcs des Calanques et des Forêts ainsi que leurs actions dans le cadre de la Stratégie nationale biodiversité (SNB) 2030. Les effectifs des agences de l’eau augmentent de +66 ETP dans le cadre de la mise en œuvre du plan Eau. La hausse du schéma d’emploi des opérateurs s’élève à +141 ETP.
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Paysages, eau et biodiversité Programme n° 113 217 -->
 
 Concernant les prévisions d’emplois hors-plafond, celles-ci s’élèvent pour 2024 à 411 ETPT. Dans le détail, les emplois hors-plafond des opérateurs rattachés au programme 113 comprennent 132 contrats aidés (dont services civiques), 54 apprentis et 225 emplois sur conventions d’opérations fléchées.
 
 A noter en outre une prévision de 46 ETPT d’agents mis à disposition des opérateurs par l’État (5 ETPT du MTECT, 6 ETPT d’autres ministères), des collectivités territoriales ou autres organismes.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -7551,7 +7353,6 @@ Ces programmes intègrent par ailleurs les mesures annoncées lors de la conclus
 - La poursuite et le renforcement des interventions en faveur de la préservation des milieux aquatiques, de la biodiversité et des milieux marins, autrement dit le « grand cycle de l’eau ». Celles-ci poursuivent l’objectif de reconquête du bon état des eaux, fondement des textes communautaires relatifs à la politique de l’eau, notamment la directive cadre sur l’eau (DCE). Sont aussi prioritaires les projets contribuant à l’adaptation au changement climatique, à la lutte contre l’érosion de la biodiversité, à la prévention des impacts de l’environnement sur la santé.
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 219 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -7574,7 +7375,6 @@ La mise en œuvre du plan eau et la hausse des recettes des agences s’accompag
 2024 sera aussi l’occasion de mettre en œuvre des mesures des SDAGE et des plans d’adaptation au changement climatique révisés en 2023.
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 Les agences de l’eau vont également poursuivre l’élaboration des 12es programmes, en conformité avec la lettre de cadrage du MTECT qui mentionne les priorités d’intervention demandées, la méthode pour y parvenir ainsi que les moyens.
 
@@ -7606,7 +7406,6 @@ Dans le cadre du plan France Relance, les agences de l’eau ont engagé fin 202
 Par ailleurs, les agences bénéficient de crédits issus du programme 380 « Accélération de la transition écologique dans les territoires – Fonds vert » via des conventions conclues avec les Préfectures de région et les DREAL, destinés au financement d’opérations de renaturation en ville, pour une enveloppe d’environ 100 M€.
 
 <!-- p. 221 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 221 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7644,7 +7443,6 @@ Cet opérateur de l’État contribue à la sauvegarde et à la gestion durable 
 - Son action passe principalement par l’intervention foncière avec une répartition géographique et écologique des acquisitions de parcelles et une diversité des surfaces à acquérir. Il acquiert, à un rythme annuel moyen situé entre 2 500 et 3 500 hectares, des espaces naturels littoraux soumis à des pressions importantes, dégradés ou menacés, les restaure et les aménage pour en préserver la biodiversité et la qualité patrimoniale tout en veillant à favoriser l’accueil du public et le maintien d’activités économiques traditionnelles.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 - La gestion courante des terrains est confiée en priorité aux collectivités territoriales ou à des associations, fondations et établissements publics. En 2022, 338 structures assuraient la gestion pérenne des sites du Conservatoire, avec près de 1000 agents employés, dont 400 gardes du littoral commissionnés pour assurer la surveillance et l’entretien du domaine qui accueille chaque année plus de 40 millions de visiteurs.
 
@@ -7673,7 +7471,6 @@ L’action du Conservatoire s’inscrit dans les stratégies et plans pilotés p
 - Le 4e plan national zone humides (PNMH) pour 2022-2026 lancé fin 2021. Le Conservatoire du littoral s’est engagé à contribuer notamment à l’action 2 « préserver des zones humides par l’acquisition de 8500 ha d’ici à 2026 » de l’axe 1 « Agir » via son intervention foncière. Ainsi, le COP 2021-2025 du Conservatoire prévoit la poursuite d’une forte dynamique d’acquisition de milieux humides. Sur la période du COP 2016-2020, le Conservatoire avait acquis une surface moyenne en milieux humides de 1000 ha/an. Cette acquisition de terrains se concentre sur les espaces définis par le Conservatoire dans le cadre de son inventaire des zones humides présentant des enjeux écologiques et hydrologiques significatifs et des pressions multiples.
 
 <!-- p. 223 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 223 -->
 
 - Enfin, à la stratégie nationale de gestion du trait de côte (SNGITC) en cours de révision grâce à son projet Life Adapto+ dont l’objectif est de permettre aux acteurs des territoires de mettre en place une gestion résiliente de leurs littoraux, acceptée par la population locale et adaptée aux nouveaux enjeux posés par le dérèglement climatique. Enfin, le conservatoire poursuivra sa contribution à la protection des mangroves des outremers français.
 
@@ -7709,7 +7506,6 @@ En 2024, de nouveaux crédits de fonds de concours AFITF seront attribués au CE
 Dans le cadre du plan France Relance, le CELRL a engagé fin 2022 23,9 M€ et décaissé 12,4 M€. En 2023-2024, il devrait percevoir le solde des crédits de paiement (CP) issus du programme 362 selon le degré d’avancement des projets par les bénéficiaires d’aides.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 ##### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -7750,7 +7546,6 @@ L’établissement prévoit également 13 ETPT mis à disposition par des colle
 L’Établissement public du Marais poitevin (EPMP) est un établissement public de l’État en charge de la gestion de l’eau et de la biodiversité sur la zone humide du Marais poitevin et son bassin versant. Créé par la loi Grenelle 2 du 12 juillet 2010, le décret 2011-912 du 29 juillet 2011 précise le fonctionnement et les missions de l’établissement.
 
 <!-- p. 225 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 225 -->
 
 L’établissement l’EPMP a deux objectifs principaux :
 
@@ -7791,7 +7586,6 @@ Les activités de l’établissement s’inscriront dans la continuité des diff
 - -Créer un observatoire des pratiques agricoles et des actions en faveur de la biodiversité.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p226-t151 pages=226 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -7837,7 +7631,6 @@ Le plafond d’emplois de l’établissement demeure constant à 9 ETPT au PLF 
 Issu du rapprochement de l’Agence française pour la biodiversité et de l’Office national de la chasse et de la faune sauvage, l’Office français de la biodiversité (OFB) a été créé le 1er janvier 2020. L’OFB contribue, s’agissant des milieux terrestres, aquatiques et marins, à la surveillance, la préservation, la gestion et la restauration de la biodiversité ainsi qu’à la gestion équilibrée et durable de l’eau en coordination avec la politique nationale de lutte contre le réchauffement climatique.
 
 <!-- p. 227 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 227 -->
 
 L’article L. 131-9 du code de l’environnement décline ses missions avec notamment :
 
@@ -7874,7 +7667,6 @@ Concernant la SNB 2030, l’OFB sera pilote de 14 actions, copilote de 20, et en
 Concernant le Plan Eau, l’OFB s’investira dans la connaissance de la ressource disponible et dans la mise en œuvre du plan eau dans les Outre-mer. La contribution des agences de l’eau vers l’OFB augmentera à ce titre de 15 M€ en 2024, puis de 35 M€ en 2025.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 Par ailleurs, la SCSP de l’OFB sera augmentée afin de financer la masse salariale des 47 ETPT supplémentaires dont bénéficiera l’établissement en 2024 pour contribuer notamment à la mise en œuvre de la SNB. L’augmentation comprendra également un montant équivalent à la masse salariale pour les 15 ETPT supplémentaires attribués aux parcs nationaux. Le financement, par le programme 113, de mesures de la SNB pour lesquelles l’OFB est concerné se fera en complément de la SCSP.
 
@@ -7918,7 +7710,6 @@ Cette augmentation de 23,9 M€ s’explique ainsi :
 L’OFB devrait par ailleurs recevoir 100 000 € de transferts du programme 113 (hors SNB) en 2024 au titre du cofinancement du Life Marha.
 
 <!-- p. 229 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 229 -->
 
 Hors budget général, l’OFB est également financé par une contribution annuelle des agences de l’eau prévue par l’article 135 de la loi de finances pour 2018, dont le montant était de 382,9 M€ en 2023 et qui sera augmentée de 15 M€ en 2024 puis de 35 M€ en 2025 par rapport à 2023, afin de financer les actions au titre de la solidarité interbassins prévues dans le Plan eau.
 
@@ -7953,7 +7744,6 @@ Les prévisions d’emplois hors plafond de l’établissement pour 2024 s’él
 En 2024 l’OFB prévoit également d’accueillir 27 ETPT mis à disposition, dont un agent en provenance des agences de l’eau, 5 agents du MTECT (4 ouvriers des parcs et ateliers (OPA) et 1 agent des laboratoires d’hydrobiologie), 3 agents du ministère chargé de l’agriculture ou d’un établissement public administratif sous sa tutelle, 3 agents du ministère chargé de l’éducation nationale, et 15 agents des collectivités territoriales ou établissements publics de coopération intercommunale (Brest Métropole, Office de l’environnement de Corse, etc.).
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 #### OPÉRATEUR Parcs nationaux
 
@@ -7980,7 +7770,6 @@ La loi n° 2006-436 du 14 avril 2006 a confirmé les missions fondamentales des
 Les contrats d’objectifs et de performance (COP) 2019-2023 ont été adoptés par les conseils d’administration des établissements en 2019. Depuis leur adoption, les COP ont fait l’objet d’une harmonisation en termes de domaines d’activités mais également d’indicateurs afin d’en faciliter le suivi et l’évaluation. En 2024 seront adoptés les nouveaux COP pour la période 2024-2028. Par ailleurs, le parc national des forêts, créé en 2019, élaborera son premier COP au cours de l’année 2023.
 
 <!-- p. 231 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 231 -->
 
 ##### Perspectives 2024
 
@@ -8028,7 +7817,6 @@ En 2023 de nombreux projets ont pu être finalisés. 2024 devrait donc être l�
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Paysages, eau et biodiversité Programme n° 113 Opérateurs PLF 2024 -->
 
 L’article 137 modifié de la loi de finances initiale pour 2018 a instauré un financement annuel par l’OFB en faveur des parcs nationaux, dans le cadre d’une fourchette comprise depuis 2022 entre 63 M€ et 69,7 M€. Cette contribution financière est fixée par un arrêté ministériel renouvelé chaque année. Depuis 2022, le plafond de 69,7 M€ a été atteint, dans un contexte de fortes augmentations de la masse salariale et d’inflation.
 
@@ -8065,7 +7853,6 @@ Le schéma d’emplois applicable aux parcs nationaux est ainsi de +15 ETP pour
 Concernant les emplois hors plafond, les parcs nationaux prévoient 99 ETPT hors plafond en 2024 et comprennent 1 ETPT de contrats aidés, 9 ETPT de volontaires de services civiques pour mener des actions de sensibilisation à la biodiversité et à la prévention des incendies (15 ETPT en 2023), 16 ETPT d’apprentis et 74 ETPT d’emplois sur conventions après appels à projets et appels d’offres ou sur conventions de recherche (programme « Économie circulaire », programme CICI-Cellule Ingénierie Commune de l’intérieur, FEDER BFC (Prairie, Espèces à enjeux, Forets&Changement Climatique), FEDER GE (Natura 2000), AMI du MASA (Concertation territoriale), RICE, Alcotra (BiodiTourAlpes/ACLIMO), Life WolfAlps/Natura 2000, Life Mahra, FEDER Guarden, Biodiversa, Marittimo, appels à projets LIFE (LIFE Pyrénées_Climate et LIFE Biodiv_Nature), Provence grand large / suivi oiseaux marins, déclaration des pécheurs de loisirs et de leurs capture dans les aires marines protégées, appel à projet ACOLTRA « biodiv tours alps » et « ACLIMO », fonds FEDER pour 5 ABC, emplois sur convention appel à projet Fond Vert (notamment ReMiNat/Esp animales à enjeux /Gestion des Interfaces), Feder/Feader/Fexte (programme PAT, MAEC, coopé AFSud,Sentie Faham, EEE, Paysage).
 
 <!-- p. 233 -->
-<!-- entete-page: PLF 2024 Paysages, eau et biodiversité Opérateurs Programme n° 113 233 -->
 
 Les parcs nationaux prévoient également 6 ETPT mis à disposition dont 3 ETPT mis à disposition par l’État (ministère de l’éducation nationale, SGAR Réunion) et 3 ETPT mis à disposition par les collectivités territoriales ou groupements (commune de La Croix-Valmer, CBN de la Réunion).
 
@@ -8078,7 +7865,6 @@ Les parcs nationaux prévoient également 6 ETPT mis à disposition dont 3 ETP
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Expertise, information géographique et météorologie Programme n° 159 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -8105,7 +7891,6 @@ Cette transformation de l’établissement participe au renforcement de son rôl
 - d’apporter aux acteurs publics l’expertise technique nécessaire à la mise en œuvre des politiques publiques du développement durable et de l’aménagement du territoire et dans la réalisation des projets complexes, innovants ou nécessitant une approche pluridisciplinaire de développement des territoires ;
 
 <!-- p. 237 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Présentation stratégique Programme n° 159 237 -->
 
 - de conduire des activités de recherche et d’innovation en favorisant le transfert d’innovations vers l’ingénierie opérationnelle ;
 
@@ -8132,7 +7917,6 @@ Pour répondre à ces défis, l’IGN entretient les données de description gé
 L’Institut joue un rôle fédérateur avec la mise en place de la Géoplateforme et son interface cartes.gouv.fr. Cette infrastructure, ouverte et mutualisée ouvre à l’automne 2023. Elle permettra l’hébergement en ligne des données,de l’IGN (y compris des données massives telles que le Lidar HD) et de tous les acteurs publics intéressés pour la gestion de leurs données en lien avec leurs commanditaires
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Expertise, information géographique et météorologie Programme n° 159 Présentation stratégique PLF 2024 -->
 
 L’action 13 du programme 159 porte la SCSP de Météo-France, établissement dont la mission première est d’assurer la sécurité météorologique des personnes et des biens. Il a vocation à être à la pointe de la recherche et des dernières avancées scientifiques en matière d’observation, de prévision et de climat.
 
@@ -8179,7 +7963,6 @@ et moyens de stockage associés pour une installation du premier nouveau superca
 ##### INDICATEUR 4.1 : Contribuer à l’information publique relative à l’environnement et au développement durable
 
 <!-- p. 239 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Expertise, information géographique et météorologie Programme n° 159 239 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8210,7 +7993,6 @@ Pour ce faire, l’IGN doit garantir, en particulier avec l’action de l’Éco
 Parallèlement, l’IGN se doit de conduire, au travers de l’ENSG-Géomatique, un projet scientifique visant à dynamiser la recherche française dans le domaine de compétence de l’Institut en lien avec ses priorités de production (indicateur 1.1) et garantir le maintien d’une expertise de très haut niveau notamment sur des disciplines rares et nécessaires à la souveraineté nationale (dont géodésie, géolocalisation de précision, photogrammétrie, métrologie tridimensionnelle, cartographie, géovisualisation, inventaire forestier).
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLF 2024 -->
 
 L’IGN est financé, d’une part, par la subvention pour charges de service public (SCSP), et d’autre part, par des ressources propres, essentiellement des subventions en appui aux politiques publiques (ministères, fonds de relance et FTAP, partenariats avec les collectivités locales…) et du chiffre d’affaires réalisé sur la vente de cartes papier. L’IGN ne vend plus de bases de données et va continuer de réduire son activité de prestations, au profit de partenariats public-public structurants.
 
@@ -8252,7 +8034,6 @@ Numérateur : publications Cerema recensées sur la plate-forme d’archives ou
 Dénominateur : extraction du système d’information des ressources humaines permettant le recensement des chargés de recherche, directeurs de recherche, agents évalués par le comité d’évaluation scientifique des agents de catégorie A exerçant une activité de recherche (CESAAR)
 
 <!-- p. 241 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Expertise, information géographique et météorologie Programme n° 159 241 -->
 
 Sous-indicateur 1.1.2
 
@@ -8307,7 +8088,6 @@ Les équipes de recherche du Cerema constituent un ancrage académique précieux
 Le Cerema s’engage, dans le cadre du nouveau projet stratégique et des réflexions en cours pour le COP à venir, à renforcer la diffusion et la valorisation de sa production en matière de Recherche & Innovation de manière ouverte, conformément au Plan national pour la science ouverte du ministère en charge de la recherche (2018). En matière de leviers d’actions, les publications du Cerema alimentent le portail HAL en complément de leur parution dans les revues à comité de lecture et leur diffusion est élargie via la plateforme numérique du Cerema en plein développement.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLF 2024 -->
 
 La cible 2022 et celle de 2023 ont été fixées à 1,2 et à 1,26 dans le cadre de la mise en place du contrat d’objectifs et de performance.
 
@@ -8346,7 +8126,6 @@ IGN 1.2.2
 La collecte de données s’effectue sur la base du tableau des autorisations budgétaires présenté pour vote lors de l’approbation du compte financier par le conseil d’administration conformément aux dispositions de l’article 2014 du décret du 7 novembre 2012 relatif à la gestion budgétaire et comptable (GBCP). Ces données présentées sous forme d’état budgétaire (tableau des autorisations budgétaires) conforme au recueil des règles budgétaires des organismes (RRBO) sont issues du progiciel de gestion SAP. A partir de ces extractions, l’IGN calcule le ratio de ressources propres par rapport à l’ensemble des recettes de l’IGN.
 
 <!-- p. 243 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Expertise, information géographique et météorologie Programme n° 159 243 -->
 
 La notion de « ressources propres » recouvre ici uniquement les ressources propres issues de grands projets et ne tient pas compte des autres ressources propres de l’établissement. A noter que depuis 2021, la subvention pour charge de service public représente moins de 50 % des ressources de l’établissement.
 
@@ -8387,7 +8166,6 @@ Les données sont issues du compte financier de l’établissement et de son ex�
 - Dénominateur : il est constitué par l’ensemble des recettes de l’établissement, y compris la subvention pour charge de service public (SCSP) et les ressources fiscales sur l’année considérée.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -8424,7 +8202,6 @@ L’évolution de cet indicateur est liée au bon équilibre entre les prestatio
 A ce titre, il est à noter depuis 2021 l’IGN s’est engagé dans de grands projets bénéficiant d’un financement pluriannuel du Fonds pour la transformation de l’action publique (FTAP) ainsi que du plan France relance dans le cas du projet Lidar HD, et que le partenariat avec le ministère des armées a été renouvelé.
 
 <!-- p. 245 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Expertise, information géographique et météorologie Programme n° 159 245 -->
 
 Ainsi, l’IGN est pleinement engagé dans l’appui aux politiques publiques et dans la démarche de « Géocommuns », ce qui induit des formes de contractualisations et de financements diverses. Les types de financement peuvent prendre la forme de levées de fonds importantes versées en début des projets pluriannuels et impliquent une consommation étalée dans le temps ou bien être versés sous condition de réalisation. Ces modalités de financement (Ministère des Armées - FTAP et plan France relance dans le cas du projet Lidar HD) influent sur l’évolution de l’indicateur.
 
@@ -8451,7 +8228,6 @@ Avec le référentiel à grande échelle (RGE), l’inventaire forestier nationa
 Au-delà de l’ouverture complète de ses données depuis janvier 2021, l’IGN s’efforce de permettre aux différents acteurs (utilisateurs, producteurs, communautés ouvertes, industriels, citoyens) de s’en saisir plus aisément et efficacement, en déployant des « lieux » communs qui offrent des solutions de partage et d’exploitation des données ainsi qu’en allant vers les communautés d’acteurs pour les accompagner dans leurs usages ou contributions. S’agissant du stockage et de la diffusion de ces données, l’IGN met en place la Géoplateforme, une infrastructure nationale, ouverte et mutualisée qui regroupe des services d’hébergement, d’exploitation, de partage et de mise en forme des données territoriales au profit de l’ensemble de la sphère publique. Au plan thématique, l’IGN contribue à créer des observatoires ou des portails pour rassembler, à l’instar de l’Observatoire des forêts françaises déployé en juillet 2023, les expertises et la connaissance en un espace partagé en ligne avec les principaux acteurs de la thématique en question.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLF 2024 -->
 
 L’indicateur 2.1 mesure le volume de données consultées via le Géoportail ou téléchargées jusqu’en 2022. Il mesure à partir de 2023, à travers un indicateur rénové, l’appétence pour la nouvelle Géoplateforme et ses services. Cet indicateur mesure donc la qualité et l’adéquation des données descriptives du territoire au travers du niveau d’usage qui en est fait via les infrastructures de diffusion et d’exploitation de l’institut.
 
@@ -8506,7 +8282,6 @@ Avec la mise en place des fonctionnalités socle de la Géoplateforme en 2023, l
 - les partenaires contributeurs à la démarche de co-construction de la Géoplateforme (relecture/contributions aux spécifications, tests utilisateurs, participation à une expérimentation) ;
 
 <!-- p. 247 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Expertise, information géographique et météorologie Programme n° 159 247 -->
 
 - de nouveaux utilisateurs qui vont s’approprier les nouvelles fonctionnalités apportées par la Géoplateforme, notamment les fonctions de chargement/diffusion de données en autonomie (profil producteurs de données).
 
@@ -8529,7 +8304,6 @@ Deux sous-indicateurs traduisent directement la performance atteinte en distingu
 - la qualité intrinsèque de la prévision numérique (sous-indicateur 3.1.2), déterminante pour l’ensemble des prestations de prévision, quels que soient les utilisateurs visés.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -8581,7 +8355,6 @@ L’indicateur traduit la capacité de la prévision d’ensemble AROME à prév
 L’indicateur exprimé en pourcentage mesure la concordance entre les fréquences prévues et les fréquences observées dans les pavés de 50  km de côté pour chacun des évènements météorologiques. Il considère les prévisions jusque 48 h d’échéance. Il combine des évènements de l’ensemble de l’année.
 
 <!-- p. 249 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Expertise, information géographique et météorologie Programme n° 159 249 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -8610,7 +8383,6 @@ L’accès des citoyens à l’information environnementale constitue un droit, 
 Grâce à son positionnement transversal, le CGDD contribue à donner une perspective globale à l’action du ministère de la transition écologique et de la cohésion des territoires. Il pilote notamment le dialogue environnemental sur les choix et priorités politiques à travers le conseil national de la transition écologique. Il assure le secrétariat du conseil de défense écologique. Il est chargé de la supervision générale des données du ministère. Il élabore et diffuse de nombreuses publications, dans deux grandes familles de collections : Datalab, pour faire état des connaissances à un instant donné (données et chiffres-clés) et Théma, pour rendre compte de travaux d’études et d’expertise. Il publie également différents rapports, guides pratiques et documents techniques.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Expertise, information géographique et météorologie Programme n° 159 Objectifs et indicateurs de performance PLF 2024 -->
 
 Lancé en 2021, le site notre-environnement.gouv.fr, géré par le CGDD, ambitionne de répondre aux besoins d’information du public. Il s’adresse à tous les citoyens soucieux de s’informer sur les enjeux environnementaux et du développement durable. Pour ce faire, il met à leur disposition, sur tous les sujets traités, une information claire, fiable, vérifiée, représentative des différents points de vue. L’information qu’il présente est indépendante de la promotion de politiques publiques ou d’intérêts privés.
 
@@ -8655,7 +8427,6 @@ Pour établir une cible en 2023, une progression annuelle de 5 % par an a été
 Le site notre-environnement a été conçu à partir d’une analyse des attentes des utilisateurs. Son pilotage intègre un volet d’amélioration continu basé sur les conclusions d’enquêtes utilisateurs régulières. La première, menée en mars 2022 auprès de plus de 120 utilisateurs, a débouché sur une série d’évolutions à compter de septembre 2022.
 
 <!-- p. 251 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Expertise, information géographique et météorologie Programme n° 159 251 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8696,7 +8467,6 @@ Le site notre-environnement a été conçu à partir d’une analyse des attente
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Expertise, information géographique et météorologie Programme n° 159 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p252-t227 pages=252 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -8737,7 +8507,6 @@ Le site notre-environnement a été conçu à partir d’une analyse des attente
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 253 -->
 
 ## Justification au premier euro
 
@@ -8780,7 +8549,6 @@ Le site notre-environnement a été conçu à partir d’une analyse des attente
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -8824,7 +8592,6 @@ Le pilotage du programme est assuré par l’IGN. Le dossier du programme Géopl
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 255 -->
 
 <!-- tableau id=p255-t130 pages=255 -->
 - **Titre** : Évolution du coût et de la durée
@@ -8870,7 +8637,6 @@ En parallèle de ces premières livraisons, les développements des différents 
 Deux points d’attention concernent en parallèle le chantier de migration des données jusqu’en novembre 2023 et le planning de migration des utilisateurs actuels des Géoservices (depuis l’infrastructure du Géoportail) vers les services équivalents Géoplateforme. Afin de limiter le risque, des modalités contractuelles pour assurer la continuité de service de l’infrastructure Géoportail jusqu’à mi-janvier 2024 ont été mises en place.
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 Afin d’accompagner la bascule des utilisatrices et utilisateurs des géoservices IGN vers la Géoplateforme, plusieurs actions d’information ont été organisées (temps d’information en ligne notamment) et une page dédiée à la bascule est mise à jour régulièrement sur le site Géoservices.
 
@@ -8907,7 +8673,6 @@ Le rythme de travail reste soutenu pour tenir un calendrier ambitieux du projet.
 - une nouvelle offre pour les partenaires permettant d’enrichir l’offre de service Géoplateforme par le partage de nouveaux développements au sein de l’usine logicielle, ouverte aux partenaires.
 
 <!-- p. 257 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 257 -->
 
 ##### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -8933,7 +8698,6 @@ Le rythme de travail reste soutenu pour tenir un calendrier ambitieux du projet.
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -8965,7 +8729,6 @@ Le rythme de travail reste soutenu pour tenir un calendrier ambitieux du projet.
 Le programme 159 se compose principalement de SCSP versées aux opérateurs en AE et CP. L’évaluation des engagements non couverts par des paiements au 31 décembre 2023 ne tient compte que des montants du commissariat général au développement durable. La totalité des restes-à-payer au programme sera donc constituée d’engagements sur l’action 10, correspondant à l’action du CGDD et des DREAL. Ces dépenses sont principalement pluriannuelles et portent sur des projets informatiques et sur le plan national pour des achats durables.
 
 <!-- p. 259 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 259 -->
 
 ### Justification par action
 
@@ -9004,7 +8767,6 @@ Par ailleurs, le CGDD met en œuvre le Plan national pour des achats durables (P
 En matière de dépenses d’intervention, le CGDD soutient les associations qui agissent pour l’éducation à l’environnement et au développement durable dans le cadre de la sensibilisation du public à ces questions.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 Jusqu’en 2023, le CGDD a pris en charge au niveau national le dispositif d’indemnisation des commissaires enquêteurs, qui reposait sur un fonds d’indemnisation géré par la Caisse des dépôts et Consignations. Un décret a clos ce fonds le 30 juin 2023.
 
@@ -9031,7 +8793,6 @@ Il participe au pilotage des volets recherche de plans nationaux (par exemple É
 Il est conduit de façon conjoncturelle à contribuer au financement de travauxde recherche pour des situations d’urgence (i.e ; Sargasses) ou pour soutenir l’émergence d’une capacité de recherche au sein de la communauté scientifique et d’acteurs de l’innovation..Il accompagne les opérateurs scientifiques et techniques du Réseau Scientifique et Technique dans leurs évolutions et transformations, notamment le CEREMA, l’IGN, Météo-France et l’UGE.
 
 <!-- p. 261 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 261 -->
 
 Le CGDD est administrateur ministériel de la donnée. Il organise la communauté ministérielle de la donnée et réalise pour elle des actions d’échange, de coordination, d’appui juridique ou de montée en compétences.ll s’assure de l’application au sein du pôle ministériel de la politique publique de la donnée : ouverture, protection, partage, usage de la donnée.
 
@@ -9056,7 +8817,6 @@ Au titre de l’animation qu’il assure pour le pôle ministérielle de la poli
 Il contribue et accompagne la mise en place, en lien avec les ministères (enseignement scolaire, enseignement supérieur, fonction publique…), d’une offre de formations à destinations des élèves, des étudiants, des enseignants, des cadres dirigeants, managers et agents public, et des élus, et des dispositifs associés pour assurer une montée en compétence des acteurs publics et privés sur les connaissances et la prise en compte des évolutions en cours (changement, climatique, biodiversité, ressources naturelles) et des grands enjeux de transition écologique qui s’y attachent.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 Le CGDD assure le secrétariat et prend en charge les dépenses afférentes de la Commission nationale de la déontologie et des alertes en matière de santé publique et d’environnement (CNDASPE) d’une part et du Comité de la prévention et de la précaution (CPP) qui lui est rattaché d’autre part, ainsi que du Comité d’évaluation statutaire des chercheurs et des comités de domaines thématiques pour l’évaluation des spécialistes et experts.
 
@@ -9092,7 +8852,6 @@ L’action 11 est intégralement constituée de la subvention pour charges de se
 Le Cerema est un établissement public à caractère administratif créé le 1er janvier 2014 par la loi n° 2013-431 du 28 mai 2013 et le décret n° 2013-1273 du 27 décembre 2013. Ce centre de ressources et d’expertise scientifique et technique interdisciplinaire apporte son concours à l’élaboration, à la mise en œuvre et à l’évaluation des politiques publiques du MTECT dans ses différents domaines de compétence, offrant une vision transversale au service du développement durable.
 
 <!-- p. 263 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 263 -->
 
 <!-- tableau id=p263-t215 pages=263 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9133,7 +8892,6 @@ Dans le cadre de sa transformation, le Cerema confirme sa vocation d’expert pu
 - avec un fil conducteur, la transition écologique et l’adaptation au changement climatique.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 #### ACTION (17,9 %)
 
@@ -9169,7 +8927,6 @@ Avec l’entretien de ses données « socle » et l’élaboration de données
 Initié en 2021, le programme de couverture en données Lidar à haute densité (HD) se poursuit et vise à constituer et diffuser un nouveau référentiel sous forme d’un maillage tridimensionnel très fin, sur l’ensemble du territoire français (métropole et DOM, excepté la Guyane) d’ici fin 2025, en vue de permettre une nouvelle appréhension du sol et du sursol, très utile pour adresser un ensemble d’enjeux en matière de politiques publiques.
 
 <!-- p. 265 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 265 -->
 
 Les levés Lidar aéroportés ont été effectués sur près de 50 % du territoire métropolitain à fin 2022 et les premières données classées sont disponibles depuis début 2023. L’ordonnancement des zones à couvrir et le calendrier sont guidés par les attentes des commanditaires nationaux (ministère de la transition écologique et de la cohésion des territoires - MTECT / Direction générale de la prévention des risques - DGPR, Ministère chargé de l’agriculture et des forêts, Office national des forêts, Agence de services et de paiement) et locaux ayant rejoint le programme. Courant 2023, les levés Lidar vont débuter sur les DROM (La Réunion) et la production des données classifiées va s’accélérer. Parallèlement, de nombreuses actions d’accompagnement des utilisateurs permettent de veiller à ce que les données soient exploitées au mieux : elles comprennent l’animation de la communauté d’utilisateurs, intervention lors de journées en région, appui à la prise en main des données…
 
@@ -9188,7 +8945,6 @@ L’Observatoire des forêts françaises a été lancé en juillet 2023. Décid�
 Il a pour vocation de constituer un centre de partage et de production de données indispensables pour le pilotage des forêts françaises en rassemblant les expertises et les connaissances sur la forêt.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 Destiné aussi bien aux professionnels qu’au grand public, son site en accès libre (foret.ign.fr) propose ainsi une information de référence sur les grands enjeux actuels, ainsi que des cartes et des services innovants pour la connaissance et la gestion des forêts à l’échelle des territoires dans le contexte de changement climatique.
 
@@ -9222,7 +8978,6 @@ Les agents de L’ENSG-Géomatique participant à des activités de recherche, i
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 267 -->
 
 L’action 13 représente le financement des attributions de l’État en matière de prévision et de recherche météorologiques et climatiques, confiées à l’établissement public administratif Météo-France.
 
@@ -9257,7 +9012,6 @@ Dans le domaine de la météorologie, où des progrès en matière de prévision
 - le développement d’une prévision probabiliste à même de mieux caractériser les incertitudes des phénomènes.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p268-t174 pages=268 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9270,7 +9024,6 @@ Dans le domaine de la météorologie, où des progrès en matière de prévision
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 269 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9310,7 +9063,6 @@ Dans le domaine de la météorologie, où des progrès en matière de prévision
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Expertise, information géographique et météorologie Programme n° 159 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p270-t140 pages=270 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -9352,7 +9104,6 @@ Le plafond d’emploi de Météo-France est fixé à 2 639 ETPT en 2024, compt
 - des besoins exprimés par le Ministère du logement et de l’aménagement polynésien, visant à ce que les niveaux des services météorologiques apportés à plusieurs aérodromes locaux soient revus à la hausse ;
 
 <!-- p. 271 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Justification au premier euro Programme n° 159 271 -->
 
 - du renforcement des compétences en matière d’analyse des impacts du changement climatique dans les territoires d’outre-mer ;
 
@@ -9367,7 +9118,6 @@ S’agissant des emplois « hors plafond », le besoin est évalué à 100 ET
 - aux apprentis recrutés au sein de l’établissement (20 ETPT).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -9400,7 +9150,6 @@ Il intervient dans les grands domaines techniques des deux ministères, notammen
 Depuis le 1er janvier 2021, le Cerema met en œuvre un nouveau projet d’établissement, Cerem’avenir. En complément, le Cerema s’est doté d’un projet stratégique 2021-2023, adopté en conseil d’administration le 15 avril 2021. Ce projet stratégique oriente l’activité de l’établissement pour accompagner les territoires dans leur adaptation au changement climatique. Il acte une organisation de l’établissement autour de 6 domaines d’activités : expertise et ingénierie territoriale, bâtiment, mobilités, infrastructures de transport, environnement et risques, mer et littoral. Il a pour objectif de renforcer la place du Cerema auprès des collectivités territoriales et leurs groupements par une orientation accrue de l’activité générale d’expertise et d’innovation de l’établissement à leur bénéfice. Il réaffirme la présence de l’établissement dans les territoires et en particulier en Outre-mer. Projet d’établissement et projet stratégique ont nourri le premier projet de Contrat d’objectifs et de performance (COP) 2021-2024 adopté en octobre 2021.
 
 <!-- p. 273 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Opérateurs Programme n° 159 273 -->
 
 En 2023, le Cerema a installé la nouvelle gouvernance, issue de la modification de la loi n° 2013-431 du 28 mai 2013 et du décret n° 2013-1273 du 27 décembre 2013.
 
@@ -9421,7 +9170,6 @@ L’établissement public est administré par un conseil d’administration comp
 Le Cerema pilote « Le programme national ponts » dans le cadre de l’appui en ingénierie proposé par l’ANCT. Ce programme est financé dans le cadre de France Relance à hauteur de 40 M€, sur les années 2021-2023. Coordonné au niveau national et porté localement grâce au maillage territorial du Cerema, ce programme a débuté en janvier 2021. Les communes volontaires bénéficient localement d’une visite de recensement de leurs ponts par un bureau d’études privé missionné par le Cerema et reçoivent un carnet de santé de chacun de leurs ouvrages. Une évaluation plus précise des ouvrages identifiés comme sensibles est également conduite. Grâce à ce programme, le Cerema mettra à disposition une vision nationale du patrimoine d’ouvrages d’art des petites collectivités. Le Cerema accompagne également l’innovation par l’organisation de l’appel à projets « ponts connectés », également financé par France relance ; ces innovations permettront une gestion optimisée et moins onéreuse des patrimoines des collectivités.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLF 2024 -->
 
 Un financement complémentaire de 50 M€ par le MTE a fait l’objet d’une décision attributive de subvention le 14 décembre 2022. Il est dédié aux ouvrages d’art des collectivités territoriales, en particulier des petites communes. Le calendrier opérationnel couvre les années 2023 à 2025.
 
@@ -9463,7 +9211,6 @@ Par ailleurs, le Cerema mobilise 700 k€ du plan France relance pour le dével
 <!-- /tableau -->
 
 <!-- p. 275 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Opérateurs Programme n° 159 275 -->
 
 Pour 2024, le montant de la SCSP annoncé par le P159 s’établit à 197,9 M€, en hausse par rapport à 2023, notamment lié à la hausse du schéma d’emploi.
 
@@ -9499,7 +9246,6 @@ Son cadre juridique et économique est actuellement fixé par le décret n° 20
 Dans l’intérêt de la défense ou de la sécurité nationale, le ministère des armées s’appuie depuis une quinzaine d’années sur l’IGN, dans le cadre d’une relation pluriannuelle, pour approvisionner aussi des socles de données de précision qui servent à la préparation des interventions sur des théâtres extérieurs, ainsi qu’à la mise en œuvre des fonctions automatisées de certains systèmes d’armes.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -9528,7 +9274,6 @@ L’expérience acquise sur ce projet de mise en œuvre d’IA à grande échell
 L’IGN va aussi poursuivre la constitution d’une modélisation tridimensionnelle très fine de la France, basée sur des mesures Lidar à haute densité (HD), qui va amener une appréhension nouvelle du territoire au profit de différentes politiques publiques. Ce projet est financé par le FTAP, le plan France Relance et des conventions avec la Direction générale de la prévention des risques (DGPR) et certaines collectivités. Les levés aériens de nuages de points Lidar HD, initiés depuis 2021, et les traitements de ces nuages de points, initiés en 2023 en vue d’aboutir à des nuages de points classifiés, vont se poursuivre en 2024 selon l’ordonnancement des zones à couvrir guidé par les commanditaires nationaux (DGPR, Ministère chargé de l’agriculture et des forêts, Office national des forêts, Agence de services et de paiement) et locaux, en vue de finaliser la couverture à l’horizon fin 2025.
 
 <!-- p. 277 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Opérateurs Programme n° 159 277 -->
 
 Ces données pourraient constituer un socle en vue de l’élaboration d’un véritable jumeau numérique de la France et de ses territoires, susceptible d’aider à mutualiser les réflexions des acteurs en lien avec le territoire, à faciliter le développement de services d’analyse des phénomènes qui s’y déroulent, et à établir des projections (simulations) au niveau de l’État et des collectivités pour anticiper les effets de certaines décisions et planifier la transition écologique. Un projet de conception et le déploiement progressif d’un tel jumeau numérique de la France est en cours de définition avec le Centre d’études et d’expertise sur les risques, l’environnement, la mobilité et l’aménagement (Cérema) et INRIA en vue d’étudier des modalités de financement qui permettraient un lancement en 2024.
 
@@ -9551,7 +9296,6 @@ Concernant le déploiement des logiques collaboratives, l’IGN travaille à dé
 Pour faciliter l’exploitation des données, le développement du guichet « cartographie du service public » vise à constituer un service d’appui à toutes les administrations locales ou nationales, désireuses d’utiliser la carte comme outil de médiation ou de pilotage des politiques publiques. Ce service facilitera le recours aux fonctionnalités en ligne de géovisualisation et d’hébergement de la Géoplateforme nationale. Un prototype de ce service a été établi en 2023. Il sera consolidé en 2024.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLF 2024 -->
 
 Au niveau du grand public, la carte numérique « Plan IGN », visualisable sur smartphone doit constituer une alternative à celle de Google ou d’Apple. Grâce à l’enrichissement de la BD France et aux données thématiques issues des projets de cartographie de l’Anthropocène, ce fond de plan sera affiné à terme via une démarche de co-construction, afin d’assurer une représentation du territoire plus représentative de sa richesse, conforme à la culture nationale et garante de la liberté des utilisateurs.
 
@@ -9588,7 +9332,6 @@ L’école de l’Institut, l’ENSG-Géomatique, participe activement au recrut
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Opérateurs Programme n° 159 279 -->
 
 La subvention pour charges de service public (SCSP) qui sera versée par le programme 159 pour 2024 à l’IGN est prévue à hauteur de 92,293 M€. Ce montant se répartit de manière prévisionnelle à hauteur de 85 % dans la sous-action 12.1 « Production de l’information géographique » (78 448 782 €) et à hauteur de 15 % dans la sous-action 12.2 « Recherche dans le domaine de l’information géographique » (13 843 903 M€).
 
@@ -9621,7 +9364,6 @@ Le schéma d’emploi de l’IGN est de -25 ETP pour 2024.
 Météo-France, établissement public à caractère administratif, a pour mission d’élaborer et de fournir, en matière de météorologie et de climat, des services adaptés aux besoins des pouvoirs publics, de l’aéronautique, des entreprises et du grand public, afin de leur permettre de gérer les risques en matière de sécurité des personnes et des biens, de mieux organiser et adapter leurs activités et d’anticiper les impacts du changement climatique. Il exerce les attributions de l’État en matière de sécurité météorologique des personnes et des biens. À ce titre, il participe, dans le cadre de la réglementation en vigueur et, s’il y a lieu, de conventions, aux missions des services chargés en métropole et en outre-mer de la prévention des risques de toute nature, en mettant notamment en œuvre la vigilance météorologique pour l’information et l’alerte des populations sur les phénomènes météorologiques à risque. Il exerce auprès de ces services un rôle d’expertise dans les domaines de sa compétence. Il contribue, par ses informations et son expertise apportées à l’État, à l’élaboration des politiques publiques en matière de changement climatique. Il répond aux besoins du ministère chargé de la défense dans les domaines de la météorologie et du climat. Il assure le service météorologique de la navigation aérienne, dans le respect de la réglementation en vigueur et des conventions conclues avec la Direction Générale de l’Aviation Civile. Il contribue au développement économique et à l’innovation, notamment en concevant et commercialisant, dans le respect des règles de concurrence, tout produit ou service réalisé à partir des données recueillies ou des savoir-faire acquis dans le cadre de ses missions de service public.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLF 2024 -->
 
 La mission d’observation et de prévision météorologiques est la mission principale de l’opérateur Météo-France. Elle mobilise l’ensemble des infrastructures et des moyens techniques dont il dispose. Elle regroupe les activités suivantes :
 
@@ -9654,7 +9396,6 @@ La gouvernance de l’établissement comprend :
 - un comité scientifique consultatif « dont les membres sont nommés par le ministre chargé des transports, assiste l’établissement pour la mise en œuvre de la mission de recherche et de développement » (cf. article 3 du décret).
 
 <!-- p. 281 -->
-<!-- entete-page: PLF 2024 Expertise, information géographique et météorologie Opérateurs Programme n° 159 281 -->
 
 Le pilotage stratégique de Météo-France s’effectue, d’une part, par la fixation des objectifs annuels à la présidente directrice générale et le bilan qui en découle et, d’autre part, via un contrat d’objectifs et de performance (COP), conclu entre l’établissement et l’État, établissant les grandes orientations et axes stratégiques de Météo-France ainsi que les indicateurs de suivi des objectifs inscrits dans ce contrat. Le suivi de l’avancement des objectifs du COP fait l’objet d’un bilan annuel, élaboré conjointement avec la tutelle ministérielle de l’établissement, qui est présenté au conseil d’administration au cours du premier semestre de chaque année. Les plans d’action annuels mis en œuvre par Météo-France pour assurer l’atteinte des objectifs inscrits dans le COP sont exposés à la tutelle ministérielle de l’établissement et aux administrateurs lors du dernier trimestre de l’année précédant leur mise en œuvre. Par ailleurs, un bilan global est produit à échéance du contrat.
 
@@ -9694,7 +9435,6 @@ Il est envisagé que les crédits relatifs au calcul intensif suivent la traject
 <!-- /tableau -->
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Expertise, information géographique et météorologie Programme n° 159 Opérateurs PLF 2024 -->
 
 Depuis 2019, la subvention pour charges de services publics versée à Météo-France au titre du programme 159 intègre une dotation spécifique dédiée au renouvellement des moyens de calcul intensif de l’établissement. Celle-ci s’élève à 9,3 M€ en 2024.
 
@@ -9740,7 +9480,6 @@ En 2024, Météo France bénéficie d’un schéma d’emploi de +25 ETP.
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Prévention des risques Programme n° 181 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -9771,7 +9510,6 @@ Plus précisément, le programme 181 « Prévention des risques » élabore et
 ##### Le programme porte le financement de l’Autorité de sûreté nucléaire, autorité administrative indépendante (emplois et moyens de fonctionnement), dont le rôle est central dans le cadre de la relance du programme nucléaire français
 
 <!-- p. 285 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Prévention des risques Programme n° 181 285 -->
 
 Il porte également la subvention pour charge de service public de l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), acteur majeur pour la mise en œuvre de la transition écologique et énergétique, qui soutient notamment :
 
@@ -9814,7 +9552,6 @@ Sept actions contribuent à la prévention des risques portée par le programme 
 ##### INDICATEUR 4.1 : Maîtrise des délais de publication des décisions de l'Autorité de sûreté nucléaire
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -9861,7 +9598,6 @@ Dans le cadre plus général de la surveillance des installations, des visites d
 - au moins une fois par an dans les établissements qui présentent le plus de risques pour les personnes, leur santé et l’environnement ;
 
 <!-- p. 287 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 287 -->
 
 - au moins une fois tous les 3 ans dans les établissements qui présentent des enjeux importants en termes de protection des personnes, de leur santé et de l’environnement, en incluant en particulier tous les établissements soumis à la directive IED relative aux émissions industrielles ; tous les autres établissements autorisés ou enregistrés auront été visités depuis moins de 7 ans ;
 
@@ -9894,7 +9630,6 @@ Afin de limiter l’exposition des personnes, des biens et de l’environnement 
 - la mise en place de filières de « responsabilité élargie des producteurs » (REP), dispositifs réglementaires par lesquels les personnes qui mettent sur le marché des produits sont rendues responsables de financer ou d’organiser la gestion de la fin de vie des déchets issus de ces produits.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -9935,7 +9670,6 @@ La contribution des investissements dans la modernisation et l’augmentation de
 Les projets d’unité de production d’énergie à partir de combustibles solides issus de déchets (0,14 Mt), les projets de réutilisation-réemploi-réparation (0,13Mt) et le soutien aux collectivités pour la mise en œuvre de la tarification incitative (0,03 Mt) complètent ce bilan.
 
 <!-- p. 289 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 289 -->
 
 En 2022 et pour la dernière année, l’abondement du fonds économie circulaire par le plan France Relance se traduit par une hausse du résultat qui atteint 2,9Mt, dont 1,5Mt au titre du fonds économie circulaire et 1,4Mt au titre du plan de relance. Cette hausse n’est toutefois pas directement proportionnelle aux abondements budgétaires, les soutiens par projet étant augmentés pour accélérer la transition et prendre en compte l’impact de la crise sanitaire.
 
@@ -9964,7 +9698,6 @@ Par ailleurs, pour le risque inondation, l’État assure la surveillance d’un
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -9991,7 +9724,6 @@ L’élaboration d’un PAPI est à l’initiative des collectivités : le rôl
 L’indicateur « taux de Territoires à risques importants d’inondation (TRI) couverts par un Programme d’actions de prévention des inondations (PAPI) » a été créé dans le cadre de la budgétisation du FPRNM sur le programme 181. La sensibilisation croissante des élus aux risques d’inondations justifie une évolution croissante de cet indicateur sur 2023 et 2024. Toutefois, ces projets étant à l’initiative des collectivités et ne concernant pas uniquement des TRI, une augmentation progressive est retenue, avec un taux prévisionnel de réalisation de l’indicateur actualisé à 89 % pour 2023, 93 % pour 2024, 96 % pour 2025 et 99 % pour 2026.
 
 <!-- p. 291 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 291 -->
 
 #### INDICATEUR
 
@@ -10040,7 +9772,6 @@ Les valeurs de cet indicateur ont été recalculées avec ce nouveau périmètre
 L’année 2022 a été marquée par un faible nombre d’épisodes hydrométéorologiques dont le caractère a souvent été orageux. Les épisodes orageux sont plus difficilement prévisibles en termes d’intensité (quantité de pluie), de localisation et d’évolution (scénario souvent évolutif en cours d’épisode). Dans ce contexte d’orages localisés, il est privilégié de passer les cours d’eau en vigilance sur un secteur parfois plus large que celui qui sera au final concerné. La contrepartie de ce choix sécuritaire est d’augmenter le taux de fausses alarmes.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLF 2024 -->
 
 Les données météorologiques fournies par Météo-France (cumuls de pluies, intensité des pluies, localisation des pluies notamment) sont essentielles pour la pertinence des modélisations hydrologiques des cours d’eau réalisées par les services de prévision des crues. Les incertitudes associées aux prévisions météorologiques et hydrologiques conduisent à fixer une cible de l’indicateur de 85 %. Ces incertitudes peuvent conduire à des variations de l’indicateur d’une année sur l’autre.
 
@@ -10069,7 +9800,6 @@ La plupart des demandes d’autorisations et d’enregistrement déposées par l
 <!-- /tableau -->
 
 <!-- p. 293 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 293 -->
 
 Précisions méthodologiques
 
@@ -10103,7 +9833,6 @@ Ces changements permettent de poursuivre la mise en œuvre de l’approche gradu
 L’ASN met en œuvre depuis le 1er janvier 2019 une nomenclature de répartition des différentes catégories d’activités nucléaires dans ces trois régimes. Au 1er juillet 2021, est entré en vigueur le nouveau régime de l’enregistrement : il fait également l’objet d’une instruction et se caractérise par un nombre limité de pièces à transmettre. L’installation du nouveau régime de l’enregistrement dans le domaine du nucléaire de proximité s’est poursuivie en 2022 avec un accompagnement renforcé des assujettis dans l’utilisation des téléservices. Ces changements doivent permettre de dégager du temps pour l’instruction des enregistrements ainsi qu’une baisse du nombre de décisions d’autorisation (et une augmentation du nombre de décisions d’enregistrement).
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Prévention des risques Programme n° 181 Objectifs et indicateurs de performance PLF 2024 -->
 
 Dans le domaine des installations nucléaires de base, la décision de l’ASN relative aux modifications notables des installations nucléaires de base (INB) est désormais pleinement applicable et a induit une baisse du nombre d’instructions relatives aux modifications.
 
@@ -10130,14 +9859,12 @@ Au cours des trois prochaines années, l’ASN sera confrontée à des enjeux qu
 - De nombreuses installations nucléaires de première génération ont été mises à l’arrêt et sont désormais suivies par les deux réacteurs de 900 MWe de Fessenheim. Ces chantiers de démantèlement et d’assainissement présentent des risques majeurs et une grande complexité, notamment pour certaines installations de première génération, du fait de leur conception ou d’accidents anciens.
 
 <!-- p. 295 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Prévention des risques Programme n° 181 295 -->
 
 - Les opérations de reprise et de conditionnement de déchets anciens sur les sites de La Hague, de Cadarache et de Saclay demeurent des instructions complexes requérant une mobilisation sur la durée des services de l’ASN.
 
 - Dans le domaine du médical, l’ASN apporte une importance particulière à la technicité croissante des pratiques et des technologies et travaille sur l’évaluation des risques associés aux techniques innovantes (ZAP-X, radiothérapie flash, dispositifs médicaux en périopératoire).
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -10190,7 +9917,6 @@ Au cours des trois prochaines années, l’ASN sera confrontée à des enjeux qu
 <!-- /tableau -->
 
 <!-- p. 297 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 297 -->
 
 <!-- tableau id=p297-t227 pages=297 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -10220,7 +9946,6 @@ Au cours des trois prochaines années, l’ASN sera confrontée à des enjeux qu
 <!-- /tableau -->
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p298-t225 pages=298 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -10258,7 +9983,6 @@ Au cours des trois prochaines années, l’ASN sera confrontée à des enjeux qu
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Prévention des risques Programme n° 181 299 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -10288,7 +10012,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Prévention des risques Programme n° 181 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p300-t151 pages=300 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (1)
@@ -10321,7 +10044,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 301 -->
 
 ## Justification au premier euro
 
@@ -10357,7 +10079,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p302-t136 pages=302 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -10397,7 +10118,6 @@ En 2024, le plafond d’emplois de l’ASN s’élèvera donc à 470 ETPT. Cett
 Afin de déterminerles effectifs globaux de l’ASN, il convient de tenir compte des agents mis à disposition principalement par l’IRSN, le CEA, l’AP-HP, l’ANDRA. Ces agents, conformément aux règles applicables au décompte des emplois de l’État, ne sont pas intégrés dans le plafond d’emplois de l’ASN mais dans celui de l’organisme d’origine . Pour information, le nombre des agents mis à disposition devrait s’établir fin 2023 à 56, portant l’effectif total de l’ASN à 520 agents.
 
 <!-- p. 303 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 303 -->
 
 S’agissant des emplois inclus dans le plafond d’emplois (470 ETPT), la déclinaison par catégorie d’emplois s’effectue de la manière suivante :
 
@@ -10453,7 +10173,6 @@ Le tableau ci-dessus relatif à l’évolution des emplois fait état d’un sch
 A côté des entités du siège, l’ASN dispose de onze divisions territoriales lui permettant d’exercer ses missions de contrôle sur l’ensemble du territoire. Les divisions réalisent l’essentiel du contrôle direct des installations nucléaires, du transport de substances radioactives et des activités du nucléaire de proximité. Compétentes sur une ou plusieurs régions administratives, les onze divisions territoriales de l’ASN sont implantées dans les
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 DREAL (Bordeaux, Caen, Châlons-en-Champagne, Dijon, Lille, Lyon, Marseille, Nantes, Orléans et Strasbourg) à l’exception de la division de Paris installée dans les locaux du siège de l’ASN.
 
@@ -10507,7 +10226,6 @@ L’intégralité des emplois de l’ASN sont inscrits sur l’action 09 du prog
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 305 -->
 
 L’ASN prend en charge la gestion de premier niveau de l’ensemble de son personnel (affectations, régime de travail, gestion des absences, formation, etc.). La gestion sur le plan réglementaire (avancements, mobilités, etc.) est assurée par les gestionnaires des corps des ministères d’origine des personnels considérés.
 
@@ -10580,7 +10298,6 @@ Il est à noter également que le titre 2 de l’ASN intègre les crédits desti
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 Le tableau ci-dessus décompose la masse salariale de l’ASN selon les principaux facteurs d’évolution. La rubrique « Autres variations des dépenses de personnel » correspond au montant prévisionnel de la fongibilité technique asymétrique technique nécessaire pour permettre le remboursement des personnels mis à disposition auprès de l’ASN. Ce montant, budgétisé sur le titre 2 à hauteur de 8 M€, fait l’objet en cours de gestion d’un mouvement de fongibilité afin de procéder sur le titre 3 au remboursement des organismes qui assurent la paie des personnels concernés.
 
@@ -10609,7 +10326,6 @@ Le GVT positif représente 2,4 % de la masse salariale et le GVT négatif repr
 L’estimation des coûts entrée/sortie repose sur l’actualisation des coûts constatés au cours de l’exercice 2022. Les coûts moyens des agents de catégories B et C ne sont pas significatifs en raison du faible nombre de mouvements concernés.
 
 <!-- p. 307 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 307 -->
 
 <!-- tableau id=p307-t164 pages=307 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -10651,12 +10367,10 @@ Par ailleurs, pour assurer la restauration collective de l’ensemble de ses per
 En outre, l’ASN assure les prestations de surveillance médicale (300.000 €) pour ses agents (surveillance médicale pour les agents exposés aux rayonnements ionisants et médecine de prévention). Ces prestations concernent tous les agents en poste à l’ASN (fonctionnaires, contractuels et agents mis à disposition). Des ateliers sur la qualité de vie au travail sont également organisés.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensemble de ses personnels pour leur permettre de mettre en œuvre notamment des actions culturelles, sportives et sociales (ligne « Autres » dans le tableau ci-dessus).
 
 <!-- p. 309 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 309 -->
 
 ### Dépenses pluriannuelles
 
@@ -10697,7 +10411,6 @@ Enfin, l’ASN alloue une subvention à l’association qui regroupe l’ensembl
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p310-t130 pages=310 -->
 - **Titre** : Génération 2021-2027
@@ -10730,7 +10443,6 @@ En ce qui concerne les CPER 2015-2020 de l’ADEME, le taux d’engagement en fi
 La mobilisation des interventions de l’agence se poursuit dans le cadre de la nouvelle génération des contrats (2021-2027) dont les premiers ont été signés depuis le premier semestre 2022. Les données du tableau ci-dessus sont donc prévisionnelles à ce stade et basées d’une part sur les montants effectivement déjà contractualisés, d’autre part, sur les montants prévisionnels repris dans les mandats de négociation adressés aux préfets de région.
 
 <!-- p. 311 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 311 -->
 
 ##### CONTRAT DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -10766,7 +10478,6 @@ Des actions de prévention des risques naturels, notamment pour le risque sismiq
 Pour l’ADEME, tous les contrats de convergence et de transformation ont donné lieu à un avenant de prolongation d’un an sur 2023. Dans le cadre des CCT 2019-2023, les engagements de l’ADEME en 2023 sont estimés à 10,1 M€. À fin 2023, le montant prévisionnel engagé est attendu à hauteur de 66 M€, soit un taux d’exécution de 104 %. Ce taux d’exécution supérieur à 100 % s’explique par un dépassement de l’enveloppe contractualisée dans la contribution de l’ADEME aux CCT de Mayotte et la Réunion. Près de 65 % des engagements concernent le fonds économie circulaire, suivi des approches territoriales (environ 17 % des AE). En matière de crédits de paiement, le taux d’exécution à fin 2022 était de 26 %. Son estimation à fin 2023 est en nette progression avec un taux de paiement prévisionnel de 47 % à cette échéance et un solde d’engagements à couvrir jusqu’en 2027.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -10803,7 +10514,6 @@ Les CP 2024 hors FDC sont en majorité programmés sur les nouvelles AE prévues
 Pour ce qui concerne les crédits de Fonds de concours, les crédits de paiement sont pour partie prévus pour l’apurement d’AE antérieures à 2024 et pour partie programmés sur les AE 2024. Ce décalage entre les AE et les CP concerne plus particulièrement le FDC PLGN dont l’exécution s’inscrit dans un cadre pluriannuel.
 
 <!-- p. 313 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 313 -->
 
 ### Justification par action
 
@@ -10843,7 +10553,6 @@ Elle met en œuvre :
 - des mesures de réduction de la production de déchets et de développement de leur valorisation (réutilisation, recyclage, valorisation énergétique), avec la poursuite de la concertation et de la publication des derniers textes réglementaires d’application de la loi relative à la lutte contre le gaspillage et à l’économie circulaire promulguée en février 2020, notamment pour mettre en œuvre de nouvelles filières à responsabilité élargie des producteurs.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 La DGPR assure par ailleurs l’instruction des « transferts transfrontaliers de déchets ». Le décret du 25 mars 2021 relatif à la traçabilité des déchets, des terres excavées et des sédiments a généralisé au 1er janvier 2022 l’usage du registre électronique pour les déchets, terres excavées et sédiments à travers le « RNDTS » et de la dématérialisation des bordereaux de déchets dangereux et/ou polluants organiques persistants (POP) grâce à la plateforme « Trackdéchets ».
 
@@ -10866,7 +10575,6 @@ La prévision de recettes est de 3 900 000 € et concerne :
 En application de l’article L. 541-10-2-1 du code de l’environnement, l’article R. 541-171 du même code prévoit l’instauration d’une redevance prévue auprès des producteurs en systèmes individuels et des éco-organismes en contrepartie de prestations d’études, de création, de production, de diffusion et d’évaluation des actions de communications fournies par le ministère chargé de l’environnement. En conséquence, il a été créé en 2021 l’ADP « Communication inter-filières » rattachée au programme 181 « prévention des risques » dans le cadre de ses missions de prévention et de gestion des déchets. Le montant des rattachements attendus pour 2024 est estimé à 3 900 000 €.
 
 <!-- p. 315 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 315 -->
 
 <!-- tableau id=p315-t215 pages=315 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10916,7 +10624,6 @@ Concernant la prévention du bruit dans l’environnement, la poursuite de la mi
 4e échéance se poursuivra par la réalisation des plans de prévention du bruit dans l’environnement demandés par cette même directive européenne mais également, si nécessaire, par la substitution aux agglomérations défaillantes par l’État pour la réalisation des cartes de bruit stratégiques non réalisées. Des études, notamment pour l’encadrement du bruit des infrastructures de transport ferroviaire, seront réalisées. Enfin, l’expérimentation sur le développement de radars sonores capables de contrôler automatiquement le niveau sonore des véhicules à moteur sera poursuivie, avec l’objectif de pouvoir dresser des contraventions au premier semestre 2024.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 ##### Gestion des risques chroniques - Santé environnement :
 
@@ -10951,7 +10658,6 @@ Enfin, plusieurs opérations seront également à financer :
 - maintenance et évolution des systèmes d’information mis à la disposition des entreprises et du grand public (r-nano pour la déclaration des substances à l’état nanoparticulaire, application CERTIBIOCIDE) ;
 
 <!-- p. 317 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 317 -->
 
 - travaux de la plate-forme Pepper de statut public-privé de validation des méthodes de test de caractérisation des perturbateurs endocriniens, qui a été développée dans le cadre de la deuxième stratégie nationale sur les perturbateurs endocriniens (SNPE2). Outre l’enjeu de santé-environnement, il s’agit de favoriser la compétitivité de l’industrie en sécurisant les innovations (c’est-à-dire en mettant en place des outils lui permettant de tester plus tôt l’innocuité des solutions développées), en soutenant une filière française de laboratoires BPL (bonnes pratiques de laboratoires) et la place de la France dans les dispositifs internationaux ;
 
@@ -10976,7 +10682,6 @@ S’agissant du registre national des déchets, terres excavées et sédiments (
 Les crédits sont consacrés aux actions d’animation et de pilotage de l’inspection des installations classées à l’échelon national ou local : formations métier des inspecteurs, poursuite du développement et de la maintenance du système d’information des installations classées (GUNenv), mise à disposition d’informations, actions de communication (colloques, édition de documents d’information…) ou études sur la maîtrise des risques ou les pollutions des sols.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 Ces crédits contribuent au maintien et à la modernisation des conditions d’action de l’inspection. Les nouveaux changements de procédure annoncés, dans la suite de la loi « industrie verte », concernant la manière de conduire l’instruction des autorisations environnementales, ainsi que le recrutement nécessaire dans les rangs de l’inspection des installations classées rendent d’autant plus nécessaires les efforts de formation initiale et continue inclus dans le programme stratégique de l’inspection.
 
@@ -11011,7 +10716,6 @@ Le coût de fonctionnement des PPRT est évalué à 3,5 M€ en AE et 9 M€ e
 - l’accompagnement dans la mise en œuvre des mesures prescrites par les PPRT déjà approuvés. Il porte principalement sur l’accompagnement des riverains particuliers dans la réalisation des travaux de renforcement prescrits. Les marchés passés dans ce cadre rendent actuellement 12 000 logements éligibles à ce dispositif sur un total d’environ 16 000 logements. Ces crédits peuvent également se répartir sur le titre 6, lorsque le titulaire du marché d’accompagnement est une entreprise ou une collectivité ;
 
 <!-- p. 319 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 319 -->
 
 - l’élaboration des derniers PPRT (études techniques de vulnérabilité du bâti, reprographie). 378 PPRT sont en vigueur, 21 PPRT ont été abrogés et 1 PPRT reste à approuver au 1er juillet 2023.
 
@@ -11060,7 +10764,6 @@ L’ANSES apporte son expertise pour les règlements REACH et CLP, agit en tant 
 Par ailleurs, l’ANSES organise annuellement l’appel à projet Environnement-Santé-Travail radiofréquences qui sert à financer des projets de recherche sur cette thématique. Elle poursuit également le financement des programmes d’investigation exploratoires sur la thématique des ondes électro-magnétiques.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 Le BRGM contribue à différentes études d’accompagnement de la politique de prévention des sols pollués, des risques chroniques et technologiques du service des risques technologiques, qui mobilisent la plus grande partie de la subvention pour charges de service public.
 
@@ -11092,7 +10795,6 @@ Le BRGM intervient également dans le domaine « santé environnement et écon
 <!-- /tableau -->
 
 <!-- p. 321 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 321 -->
 
 ##### Santé- Environnement et économie circulaire
 
@@ -11136,7 +10838,6 @@ Les montants sont néanmoins très différents sur l’ensemble des 378 PPRT ap
 <!-- /tableau -->
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 ##### Santé- Environnement et économie circulaire
 
@@ -11176,7 +10877,6 @@ Par ailleurs, la DGPR contribue au financement d’associations environnementale
 Cette action a pour finalité d’assurer la protection des personnes et de l’environnement contre les risques liés aux activités nucléaires nécessite un contrôle efficace, adapté et performant des installations et activités mettant en œuvre ou utilisant des rayonnements ionisants (installations nucléaires de base, transports des matières radioactives, gestion des déchets radioactifs, installations médicales, installations de recherche…).
 
 <!-- p. 323 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 323 -->
 
 L’Autorité de sûreté nucléaire (ASN) est une autorité administrative indépendante créée par la loi n° 2006-686 du 13 juin 2006 relative à la transparence et à la sécurité en matière nucléaire (dite « loi TSN », désormais codifiée au code de l’environnement par l’ordonnance n° 2012-6 du 5 janvier 2012 modifiant les livres Ier et Ve du code de l’environnement). Elle est chargée, au nom de l’État, du contrôle de la sûreté nucléaire et de la radioprotection pour protéger les personnes et l’environnement des risques liés aux activités nucléaires civiles. Elle informe le public et contribue à des choix de société éclairés.
 
@@ -11215,7 +10915,6 @@ Les actions engagées en matière de contrôle de la radioprotection, notamment 
 L’ASN possède un collège de cinq commissaires nommés par décret, à raison de trois, dont son président, par le Président de la République, un par le Président de l’Assemblée nationale et un par le Président du Sénat. Le mandat de chaque membre du collège est de six ans non renouvelable. Le collège élabore la stratégie de l’ASN en matière de contrôle dans le domaine de la sûreté nucléaire et de la radioprotection, il définit la politique générale de l’ASN et prend les décisions majeures.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 À cet effet, l’ASN a mis en œuvre et poursuit son plan stratégique pluriannuel 2023-2027, structuré en quatre axes :
 
@@ -11258,7 +10957,6 @@ La prévision de recettes est de 39 000 €. Elle concerne :
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 325 -->
 
 L’ASN comprend un siège et 11 divisions territoriales, lesquelles sont installées dans les locaux des directions régionales de l’aménagement et du logement (DREAL) et au siège de l’ASN pour la division de Paris.
 
@@ -11300,7 +10998,6 @@ L’ASN a une mission d’information du public sur la sûreté nucléaire et la
 L’ASN conduit une politique active d’information du public. Ainsi, elle publie sur son site internet www.asn.fr l’ensemble des lettres adressées aux exploitants d’installations nucléaires de base (INB) et les lettres d’inspection de radiothérapie. L’ASN publie également la revue « Contrôle » ainsi que la lettre mensuelle d’information de l’ASN destinée aux relais d’opinions.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 L’ASN élabore et diffuse chaque année son rapport sur l’état de la sûreté nucléaire et la radioprotection en France. Ce rapport, qui fait le point sur l’état de sûreté nucléaire et de radioprotection des installations et activités contrôlées, permet à l’ASN de rendre compte de ses actions et de présenter les grands dossiers et enjeux à venir. Conformément à la loi « Transparence et à la Sûreté en matière Nucléaire (TSN) », l’ASN présente son rapport annuel à l’Office parlementaire d’évaluation des choix scientifiques et technologiques (OPECST) ainsi qu’à plusieurs commissions parlementaires.
 
@@ -11327,7 +11024,6 @@ Les crédits de fonctionnement des divisions territoriales de l’ASN qui corres
 Ils permettent aux 11 divisions territoriales de l’ASN, hébergées dans les locaux des (DREAL) et du siège de l’ASN pour la division de Paris, de disposer de moyens propres pour exercer leurs missions.
 
 <!-- p. 327 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 327 -->
 
 La gestion de ces moyens est fixée par une convention nationale entre la direction générale de la prévention des risques (DGPR), l’ASN et les 9 DREAL concernées. Elle fixe le mode de gestion des crédits concernés, le dialogue de gestion qui préside à leur répartition et le périmètre des dépenses prises en charge.
 
@@ -11354,7 +11050,6 @@ Depuis la LFI 2012 et à la suite de l’accident de Fukushima, l’ASN bénéfi
 Elle permet de compléter la prise en charge financière afférente au remboursement des personnels mis à disposition, dont l’essentiel est assuré à partir des crédits inscrits sur le titre 2 par des mouvements de fongibilité asymétrique technique du titre 2 vers le hors titre 2 du programme 181. En effet, afin de permettre le remboursement des conventions de mise à disposition de personnels par divers établissements (IRSN, CEA, ANDRA, AP-HP…) auprès de l’ASN, une enveloppe de 8 M€ est budgétisée sur le titre 2 de l’action 9 du programme 181.
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p328-t146 pages=328 -->
 - **Titre** : Dépenses d’investissement
@@ -11400,7 +11095,6 @@ Parmi les crédits d’intervention prévus pour 2024, les transferts au bénéf
 La prévention des risques naturels et hydrauliques vise à assurer la sécurité des personnes et des biens face à des catastrophes naturelles telles que les inondations, les submersions marines, les mouvements de terrain, les avalanches, les séismes, les éruptions volcaniques, les feux de forêt, les cyclones, etc. Elle consiste notamment à anticiper les événements prévisibles et à en atténuer les effets. Cette politique, qui s’articule avec la politique de sécurité civile, permet de préserver des vies humaines, de réduire le coût des dommages aux biens et aux activités économiques.
 
 <!-- p. 329 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 329 -->
 
 A titre d’exemple, une étude faite par l’OCDE en 2014 a montré l’impact économique considérable d’une crue majeure en région Île-de-France qui toucherait directement et indirectement près de 5 millions de citoyens et de nombreuses entreprises. Les dommages d’une telle catastrophe ont été estimés à hauteur de 3 à 30 milliards d’euros pour les seuls dommages directs selon les scénarios d’inondation, assortis d’une réduction significative du PIB qui atteindrait sur cinq ans de 1,5 à 58,5 milliards d’euros soit de 0,1 à 3 % en cumulé. Le coût a atteint 2 milliards d’euros pour le cyclone IRMA qui représente à lui seul le sinistre le plus important en termes de montant à indemniser depuis la mise en œuvre du régime d’indemnisation des catastrophes naturelles.
 
@@ -11429,7 +11123,6 @@ La mise en œuvre de la prévention de ces risques s’appuie sur de nombreux é
 Le financement de la prévention des risques naturels et hydrauliques sur l’action 10 du programme 181 est complété par les crédits du fonds de prévention des risques naturels majeurs (FPRNM) portés par l’action 14 à la suite de la budgétisation du fonds intervenue en 2021. L’utilisation des crédits du FPRNM est encadrée par les articles L. 561-3 et D. 561-12-1 à D. 561-12-11 du code de l’environnement. Les crédits de l’action 10 permettent de financer des actions essentielles à la prévention des risques naturels ne relevant pas de ce cadre législatif et réglementaire, c’est par exemple le cas de la sécurité des ouvrages hydrauliques.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 ##### Prévision de recettes de fonds de concours et d’attributions de produit :
 
@@ -11485,7 +11178,6 @@ Le montant de cette recette prévu à hauteur de 440 000 € en AE et CP, s’
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 331 -->
 
 ##### PRÉVENTION DES RISQUES NATURELS
 
@@ -11532,7 +11224,6 @@ Les actions menées permettent :
 Des crédits sont également consacrés à l’adaptation des appareils de mesure du service VIGICRUES aux nouvelles exigences techniques en matière de collecte et transmission des données.
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 ##### - Entretien des digues domaniales de l’État
 
@@ -11570,7 +11261,6 @@ Par ailleurs, la subvention pour charges de service public attribuée à l’INE
 - de l’évaluation et la maîtrise des risques naturels liés aux mouvements de terrain et aux anciennes exploitations des ressources du sous-sol.
 
 <!-- p. 333 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 333 -->
 
 <!-- tableau id=p333-t146 pages=333 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -11609,7 +11299,6 @@ DÉPENSES POUR IMMOBILISATIONS INCORPORELLES
 Les crédits prévus servent aux investissements en matériel (contribution financière aux réseaux de houlographes ou d’autres dispositifs) pour améliorer la connaissance, la surveillance du littoral et pour compléter, renforcer le dispositif existant en cas de crise.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p334-t146 pages=334 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -11665,7 +11354,6 @@ Les crédits prévus sont dédiés au financement de plusieurs conventions en co
 - la coopération avec l’établissement, dans les domaines de la prévision des crues, des risques côtiers, de l’impact du changement climatique sur les hydro-systèmes et autres sujets d’intérêt commun.
 
 <!-- p. 335 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 335 -->
 
 ##### Accompagnement du troisième cycle de la directive inondation :
 
@@ -11699,7 +11387,6 @@ Un inventaire et une caractérisation des rejets miniers complétés par une car
 L’action vise à limiter le plus possible les séquelles éventuelles des anciennes exploitations minières sur la sécurité des personnes, des biens et de l’environnement en surveillant régulièrement les anciens sites miniers, en gérant les installations hydrauliques de sécurité transférées à l’État par les anciens exploitants à la fin des concessions minières et, si nécessaire, en supprimant les risques miniers résiduels par des travaux de mise en sécurité (comblement de cavités, création d’exutoires empêchant la remontée de nappes d’eau, dépollution des sols, captage de gaz de mine par exemple). Lorsque la suppression des risques n’est pas possible ou trop coûteuse, des mesures de nature à prévenir les conséquences dommageables pour les personnes ou les biens ou l’apparition de désordres d’origine minière peuvent être mises en œuvre comme, par exemple, l’expropriation d’immeubles d’habitation dans le cas où l’aléa minier menace gravement la sécurité des personnes ou encore l’installation de dispositifs de surveillance ou l’interdiction d’accès à certains sites.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 En cas de disparition ou de défaillance de l’ancien exploitant minier, l’État est, de par l’article L. 155-3 du code minier, le garant de la réparation des dommages dus aux anciennes activités minières (travaux de réparation ou indemnisation). L’État répond ainsi à une demande forte des victimes de dommages.
 
@@ -11730,7 +11417,6 @@ L’action est coordonnée au niveau central par le service des risques technolo
 Le groupement d’intérêt public GEODERIS (qui regroupe des compétences du Bureau de recherche géologique et minière (BRGM) et l’Institut national de l’environnement industriel et des risques (INERIS) apporte un appui à l’administration en menant des études et des expertises sur le comportement des ouvrages miniers et leur impact en surface.
 
 <!-- p. 337 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 337 -->
 
 Depuis 2006, le BRGM est chargé, au travers d’un département dédié, le département prévention et sécurité minière (DPSM), d’assurer pour le compte de l’État les missions de surveillance des anciens sites miniers, de gestion des installations hydrauliques de sécurité, et de maîtrise d’ouvrage déléguée des travaux de mise en sécurité.
 
@@ -11774,7 +11460,6 @@ Les travaux de mise en sécurité réalisés par le Département de prévention 
 - la réalisation d’opérations nouvelles ou ponctuelles, du fait de l’apparition des désordres ou d’aléas, ou découlant de la surveillance réalisée par le DPSM ;
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 - des opérations récurrentes ou d’opérations d’ampleur dont la planification permet un étalement, comme certaines opérations de maintenance non courantes, telles la rénovation lourde de stations de relevage ou de traitement des eaux, ou la construction de nouvelles stations (dans les anciens bassins houillers notamment) ;
 
@@ -11813,7 +11498,6 @@ Les charges de surveillances opérationnelles peuvent se subdiviser en trois dom
 - la surveillance passive des sites (inspections, données environnementales…), qui contribue à environ 20 à 25 % des charges opérationnelles ;
 
 <!-- p. 339 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 339 -->
 
 - les autres activités indirectes, dont les études, la gestion des nouvelles installations et les missions connexes (renseignement minier, archives, foncier, gestion du vandalisme), qui se répartissent sur les 5 à 10 % restants.
 
@@ -11854,7 +11538,6 @@ En fonction de l’étude des aléas miniers, et plus généralement de la surve
 Les principales expropriations ont été réalisées, notamment à la suite de l’inventaire national des aléas « mouvements de terrains », au début des années 2000. Ceci a nécessité de mobiliser un montant d’indemnisation de plusieurs dizaines de millions d’euros. Dans les prochaines années, le nombre d’immeubles concernés sera vraisemblablement limité, de l’ordre de quelques habitations (2 à 3 nouvelles procédures d’expropriations totales ou partielles lancées chaque année), hors cas découlant de l’accident géothermique de Lochwiller.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 Plusieurs procédures d’expropriations sont d’ores et déjà en cours, notamment à la suite du désordre survenu sur un immeuble commercial situé dans une zone d’activité commerciale de la commune de Saint-Étienne.
 
@@ -11878,7 +11561,6 @@ Les crédits nécessaires à ces indemnisations sont par nature estimatifs puisq
 L’introduction de la définition du dommage miniers ainsi que l’élargissement de la définition des intérêts protégés dans le cadre de la réforme du code minier ont été votés le 20 juillet 2021 dans le cadre de la loi portant lutte contre le dérèglement climatique et le renforcement de la résilience face à ses effets. Cette mesure, prévue par la loi « Climat et résilience » et par l’ordonnance associée, pourra avoir à terme un impact sur le montant des indemnisations.
 
 <!-- p. 341 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 341 -->
 
 #### ACTION (66,3 %)
 
@@ -11912,7 +11594,6 @@ Ce mode de financement présente également l’avantage d’une plus grande sou
 Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performance du programme 181 pour 2024.
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 #### ACTION (2,4 %)
 
@@ -11948,7 +11629,6 @@ Créé par le décret n° 90-1089 du 7 décembre 1990, l’Institut national de
 L’INERIS contribue également à la réalisation de la recherche sur l’évaluation et la prévention des risques technologiques et des pollutions, au titre du programme 190 « recherche dans les domaines de l’énergie, du développement et de l’aménagement durables ».
 
 <!-- p. 343 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 343 -->
 
 L’exercice 2024 est la quatrième année de mise en œuvre du 5e contrat d’objectifs et de performance (COP) de l’INERIS, COP qui couvre la période 2021-2025. Ce document s’inscrit dans la continuité du précédent COP en se basant sur la revue des activités qui a été conduite en 2019. Ce COP est structuré à partir des orientations stratégiques et des objectifs construits à partir des trois thématiques de la revue des activités (et des 16 activités clés) :
 
@@ -11998,7 +11678,6 @@ Les principaux axes de financement des crédits FPRNM concernent :
 - la mise en conformité des digues domaniales notamment dans le cadre des plans grands fleuves.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 Concernant l’Outre-mer, territoires particulièrement exposés au risque sismique, l’efficacité du plan séisme Antilles (PSA) a été renforcée, notamment via un accroissement des aides du FPRNM, depuis 2019. Une troisième phase du PSA est entrée en vigueur en 2021.
 
@@ -12018,7 +11697,6 @@ Le périmètre des dépenses éligibles au FPRNM est défini par des disposition
 <!-- /tableau -->
 
 <!-- p. 345 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 345 -->
 
 <!-- tableau id=p345-t157 pages=345 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12065,7 +11743,6 @@ Le FPRNM contribue au transfert en gestion de ces digues conformément aux dispo
 Les crédits prévus permettent de financer les campagnes nationales de prévention : la campagne pluie-inondation dans l’Hexagone et sa déclinaison dans les territoires ultra-marins, la campagne de prévention feux de forêt et celle relative aux obligations légales de débroussaillement. L’année 2024 verra la poursuite de la mise en œuvre des actions définies en 2023 à la suite des grands incendies de forêt de l’été 2022, en y intégrant les nouvelles dispositions de la loi de juillet 2023 visant à renforcer la prévention et la lutte contre l’intensification et l’extension du risque incendie.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p346-t208 pages=346 -->
 - **Titre** : DÉPENSES D’ INVESTISSEMENT
@@ -12103,7 +11780,6 @@ Ces crédits prévus sont dédiés aux opérations de renforcement parasismique 
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 347 -->
 
 TRANSFERTS AUX MÉNAGES
 
@@ -12148,7 +11824,6 @@ Les subventions identifiées se décomposent en quatre ensembles d’actions :
 - le financement des études et actions de prévention des risques naturels terrestres (mouvements de terrain, chutes de blocs, avalanches) et pouvant s’inscrire dans le cadre de StePRIM « stratégie pour la prévention des risques en montagne » ou programme d’actions de prévention des risques cavités (PAPRICA).
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 La priorité est donnée aux opérations s’inscrivant dans une démarche globale de prévention des risques, et ayant fait l’objet d’une analyse coût-avantages qui en démontre la pertinence.
 
@@ -12173,7 +11848,6 @@ Les crédits subventionnent des études de connaissance des risques réalisées 
 La mobilisation de ces crédits finance notamment le partenariat de long terme avec une association nationale sur le développement de la culture du risque, mesure identifiée dans le plan d’actions ministériel « Tous résilients face aux risques » en métropole comme en outre-mer, avec l’organisation en particulier de la journée nationale de la résilience inscrite dans le cadre de la journée internationale de la prévention des risques de catastrophe de l’ONU.
 
 <!-- p. 349 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Prévention des risques Programme n° 181 349 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -12218,7 +11892,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 - BRGM : outre les missions du Département de prévention et de sécurité minière impliquant la gestion des installations hydrauliques de sécurité dans le cadre de l’après-mine (voir la justification au premier euro de l’action 11), interventions dans le domaine des mouvements de terrain, effondrements des cavités souterraines, séismes, volcanisme, maintenance d’outils informatiques, affleurements d’amiante, pollution des sols à la chlordécone, etc. Le BRGM assure en outre la maîtrise d’œuvre du site https ://www.georisques.gouv.fr , plateforme permettant de mieux connaître les risques sur le territoire et de fournir une information fiable aux acquéreurs d’un bien immobilier et aux locataires sous forme d’un état des risques englobant l’ensemble des risques naturels, technologiques ou miniers ainsi que les pollutions et nuisances sonores. Le transfert des charges de surveillance des anciennes concessions minières dites « perpétuelles » initié en 2021 et poursuivi sur plusieurs années entraîne des coûts de fonctionnement supplémentaires pour l’opérateur, qui nécessitent une augmentation de la subvention pour charges de service public dont tient compte la programmation 2024.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Prévention des risques Programme n° 181 Justification au premier euro PLF 2024 -->
 
 - ONF : risques en montagne (avalanche, glaciers, risque torrentiel, mouvements de terrain), risques littoraux et incendies de forêts. Une revalorisation de la subvention est programmée pour 2024, pour conforter l’expertise et surtout renforcer prioritairement les capacités d’action du service de restauration des terrains en montagne (RTM) sur les sites déjà identifiés à risques et sur la prise en compte des risques d’origines glaciaire et périglaciaire (ROGP), qui vont s’accroître en raison du changement climatique.
 
@@ -12257,7 +11930,6 @@ Les financements apportés par ce programme aux opérateurs sont décrits dans l
 Le schéma d’emploi des opérateurs du programme est de +101 ETP, soit +99 ETP pour l’ADEME et +2 ETP pour l’INERIS.
 
 <!-- p. 351 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 351 -->
 
 ## Opérateurs
 
@@ -12286,7 +11958,6 @@ L’ADEME opère également plusieurs mesures dans le cadre du fonds d’accél�
 Les orientations stratégiques de l’ADEME sont déclinées dans un contrat d’objectifs et de performance 2020-2023 dans lequel l’État fixe les trois grandes priorités à l’ADEME : amplifier le déploiement de la transition écologique, contribuer à l’expertise collective pour la transition écologique, innover et préparer l’avenir de la transition écologique. Un nouveau contrat sera défini fin 2023 pour la période 2024-2027.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 ##### Perspectives 2024
 
@@ -12331,7 +12002,6 @@ Les crédits du fonds vert sont délégués par la DGALN au titre du Programme 3
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 353 -->
 
 Les crédits confiés à l’agence dans le cadre des programmes d’investissement d’avenir et de France 2030 (programmes 422 et 424) sont gérés en compte de tiers par l’agence et n’apparaissent donc pas en tant que « transferts » dans son compte de résultat. De même pour une partie des crédits confiés à l’agence dans le cadre du plan de relance (décarbonation de l’industrie).
 
@@ -12350,7 +12020,6 @@ Pour répondre aux objectifs ambitieux de la loi énergie-climat adoptée en nov
 Une accélération du déploiement des projets de chaleur renouvelable est néanmoins nécessaire pour atteindre ces objectifs ambitieux. Elle passe par une hausse de près de 60 % par rapport à 2023 du budget (porté en 2024 à 820 M€, ce qui représente une multiplication par 4 du budget annuel depuis 2017) et nécessite la poursuite du plan d’actions permettant d’identifier les gisements, de mobiliser les acteurs et d’améliorer encore l’efficacité des aides et de leur mise en œuvre.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 En complémentarité avec des financements en gré à gré, des appels à projets nationaux ou régionaux permettent de susciter les initiatives et sélectionner des projets performants : notamment les appels à projets BCIAT (Biomasse Chaleur Industrie Agriculture et Tertiaire) visant spécifiquement les installations biomasse dont la production thermique est supérieure à 12 GWh/an, l’appel à projets BCIB (Biomasse Chaleur Industrie du Bois), et l’appel à projets GIST (Grandes Installations Solaires Thermiques) pour l’industrie ou les réseaux de chaleur. Les partenariats avec les régions, dans le cadre notamment des appels à projets régionaux, permettent de mobiliser des crédits complémentaires contribuant ainsi à l’émergence d’un plus grand nombre de projets. Le programme France 2030 - décarbonation de l’industrie, apportera également des financements complémentaires permettant d’élargir le nombre de lauréats des appels à projets BCIAT et BCIB.
 
@@ -12379,7 +12048,6 @@ Un point de vigilance est à noter : l’incertitude induite par le contexte de
 L’État a missionné l’ADEME pour accompagner la mise en œuvre de la politique « économie circulaire et déchets ». La loi de transition énergétique pour une croissance verte de 2015 et la loi relative à la lutte contre les gaspillages et à l’économie circulaire de 2020 précisent le cadre d’actions afin de découpler progressivement la croissance du
 
 <!-- p. 355 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 355 -->
 
 PIB de la consommation de matières premières, et de réduire de moitié les quantités de déchets mis en décharge entre 2010 et 2025.
 
@@ -12422,7 +12090,6 @@ Les actions de l’ADEME sur le bâtiment visent à :
 Plus généralement sur la rénovation, l’ADEME développe une expertise et une action au service des politiques publiques pour promouvoir une rénovation énergétique globale, multigestes, par opposition à une rénovation « partielle » (travaux non coordonnés et mono-gestes), laquelle peut conduire à des impasses techniques incompatibles avec l’atteinte d’un niveau BBC-rénovation.
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 Le contexte actuel est marqué par le transfert du réseau France Renov à l’ANAH afin de consolider un réseau unique de conseillers pour les ménages, et par la prise de conscience progressive par les acteurs institutionnels et professionnels de l’importance de la rénovation performante. Le marché de la rénovation performante (travaux et services d’accompagnement ou de financement) reste cependant encore peu développé, aussi bien du côté de la demande (ménages) que de l’offre. Enfin, la notion même de performance doit évoluer pour prendre en compte des enjeux autres que l’énergie (empreinte carbone, changement climatique, enjeux sociaux…).
 
@@ -12447,7 +12114,6 @@ Ce programme permet à l’ADEME de contribuer au développement d’une experti
 En 2024, il permettra en particulier de financer plusieurs start-up d’État identifiées, ainsi que de lancer la création d’un observatoire EnR et biodiversité associant la thématique de l’agrivoltaïsme conformément à la loi d’accélération des EnR pour 4 M€.
 
 <!-- p. 357 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 357 -->
 
 ##### - Programme « Sites pollués et Friches »
 
@@ -12484,7 +12150,6 @@ En 2024, dans la continuité de 2023, le programme accentuera le financement pou
 - Le financement des conseillers « territoires engagés » et diverses mesures pour accompagner la Planification écologique, et l’ingénierie des collectivités ;
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 - L’amplification de l’action de l’ADEME sur le sujet de l’adaptation au changement climatique afin d’intégrer la dimension adaptation dans l’ensemble des actions de l’agence pour accompagner tous les acteurs dans la définition et la mise en œuvre de trajectoires Climat, conjuguant atténuation et adaptation.
 
@@ -12521,7 +12186,6 @@ En pratique, l’action de l’ADEME se décline notamment via :
 - L’accompagnement des territoires avec le financement et le recrutement de chargés de mission vélo au sein des territoires dans le cadre de l’appel à projet AVELO 3 (programme CEE) ainsi qu’une nouvelle édition de l’appel à projet Marche du quotidien.
 
 <!-- p. 359 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 359 -->
 
 ##### - Programme « Hydrogène »
 
@@ -12554,7 +12218,6 @@ Grâce à des crédits dédiés complétés par une subvention européenne LIFE-
 - Contribuera aux travaux méthodologiques sur l’analyse des risques climatiques ;
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 - Conduira une quatrième campagne de collecte de rapports climat d’institutions financières avec publication d’un nouveau rapport d’analyse en intégrant la dimension biodiversité ;
 
@@ -12589,7 +12252,6 @@ L’ADEME se retrouve ainsi dans l’obligation de faire l’avance de trésorer
 Forte du succès du programme d’Investissements d’avenir (PIA) mis en œuvre depuis 2010 par l’ADEME, et du Plan de relance, l’ADEME s’est vu confirmer par l’État comme opérateur de France 2030. Au total, France 2030 mobilisera au total 54 milliards d’euros dont 8,2 Md€ sont confiés à ce stade à l’ADEME pour une durée de 5 ans.
 
 <!-- p. 361 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 361 -->
 
 Les interventions gérées par l’ADEME vont concerner de nombreuses stratégies d’accélération (hydrogène, recyclage et recyclabilité, biocarburants, décarbonation des mobilités, décarbonation de l’industrie, technologies avancées des systèmes énergétiques, produits biosourcés, ville durable, forêt-bois…) en soutien à l’innovation portée par les entreprises éventuellement associées à des laboratoires publics, en aval des programmes de soutien à la R&D. Son rôle est ainsi d’accompagner les entreprises afin de promouvoir une offre nationale de produits et services performants pour les marchés de la transition énergétique et écologique. L’enjeu est ainsi de favoriser les investissements porteurs d’activité et d’emploi sur le territoire national grâce à des financements portant sur la maturation de technologies, la recherche et l’innovation, et la démonstration en conditions réelles pour préparer le déploiement de solutions innovantes.
 
@@ -12624,7 +12286,6 @@ Au travers la mise en œuvre de France 2030, l’ADEME bénéficie d’un champ 
 Pour 2024, un relèvement du plafond d’emploi de l’ADEME est prévu pour faire face à l’extension de ses missions (augmentation du fonds chaleur et du fonds économie circulaire, nouveaux dispositifs France 2030 confiés, rôle accru de mise en place du bonus-malus par modèle de véhicules, ...) de 99 postes dont 2 ont été réalisés en anticipation en 2023 portant les effectifs sous plafond à 1065 ETPT.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 L’ADEME souhaite continuer à renforcer sa politique de formation par l’alternance (+5 en 2024 à 45 jeunes formés) et à renforcer le portage par l’ADEME de projets importants financés par ressources externes qu’ils soient européens, nationaux, financés par les certificats d’économie d’énergie (CEE), notamment (+10 à 70 ETPT) soit 270 ETPT hors plafond.
 
@@ -12671,7 +12332,6 @@ La baisse des missions « historiques » (risque d’effondrement, d’études
 - la gestion des grands bassins complexes et en évolution (et notamment l’ennoyage du bassin houiller lorrain)
 
 <!-- p. 363 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 363 -->
 
 - la détermination des secteurs d’information sur les sols (SIS) sur les anciens sites miniers à la suite de la réalisation d’études sanitaires et environnementales.
 
@@ -12718,7 +12378,6 @@ Les personnels de GEODERIS sont des personnels mis à disposition par le BRGM et
 L’Institut national de l’environnement industriel et des risques est l’expert public pour la maîtrise des risques technologiques. Ses activités de recherche, d’appui aux politiques publiques et ses prestations de soutien aux entreprises contribuent à évaluer et prévenir les risques que les activités économiques font peser sur l’environnement, la santé, la sécurité des personnes et des biens.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -12761,7 +12420,6 @@ Un autre projet France relance a été retenu qui permet à l’Ineris de poursu
 L’Ineris a par ailleurs souhaité inscrire des actions d’isolation bâtimentaire dans France relance mais ses projets n’ont pas été retenus.
 
 <!-- p. 365 -->
-<!-- entete-page: PLF 2024 Opérateurs Prévention des risques Programme n° 181 365 -->
 
 <!-- tableau id=p365-t151 pages=365 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -12814,7 +12472,6 @@ La SCSP de programme 190 est stable dans le PLF 2024 par rapport à 2023.
 (1) LFI et LFR le cas échéant
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Prévention des risques Programme n° 181 Opérateurs PLF 2024 -->
 
 Le plafond d’emplois de l’Ineris s’est stabilisé à 485 ETPT en 2022 et est remonté à 487 ETPT en 2023. Une augmentation de 2 ETPT complémentaire est prévue dans le PLF 2024 pour le porter à 489 ETPT. Elle doit contribuer à donner à l’institut la capacité de réaliser sa mission et notamment de répondre aux besoins croissants des pouvoirs publics en lien notamment avec les transitions énergétique et numérique, la réindustrialisation de la France et les préoccupations croissantes en matière de santé environnementale.
 
@@ -12827,7 +12484,6 @@ Le plafond d’emplois de l’Ineris s’est stabilisé à 485 ETPT en 2022 et 
 ##### MINISTRE CONCERNÉE : AGNÈS PANNIER-RUNACHER, MINISTRE DE LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Énergie, climat et après-mines Programme n° 174 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -12862,7 +12518,6 @@ En 2024, près de 90 % du programme 174 (5 Md€) financent les trois principa
 L’année 2024 sera également marquée par l’accélération du développement de l’éolien en mer qui participe directement à l’atteinte de l’objectif de 40 % d’énergie renouvelable à l’horizon 2030. Le financement des études techniques, environnementales, juridiques et financières relatives à l’implantation de l’éolien en mer ainsi que le financement des dépenses relatives aux consultations du public sur les projets sont à nouveau nettement renforcés. En application de la loi n° 2023-175 du 10 mars 2023 relative à l’accélération de la production d’énergies renouvelables, dite loi APER, qui pose le principe d’une mutualisation des débats sur le développement de l’éolien en mer et sur les documents stratégiques de façade, un grand débat public se déroulera ainsi concomitamment sur les 4 façades maritimes françaises afin de déterminer les zones de développement de l’éolien en mer à même de permettre à la France de réaliser ses objectifs de 18 GW d’éolien en mer installés en 2035 et de plus de 40 GW installés en 2050. Le programme finance par ailleurs des actions de l’observatoire de l’éolien en mer, créé en 2021 et doté de 50 M€, qui vise à améliorer la connaissance des écosystèmes marins et la compréhension des impacts de l’éolien en mer.
 
 <!-- p. 369 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Énergie, climat et après-mines Programme n° 174 369 -->
 
 ##### En matière de maîtrise de la demande énergétique, la cinquième période de mise en œuvre du dispositif des certificats d’économies d’énergie (CEE), dont l’objet est d’imposer aux vendeurs d’énergie la réalisation
 
@@ -12877,7 +12532,6 @@ La fermeture des mines, à la suite de l’arrêt de l’exploitation minière, 
 Le réseau des directions régionales de l’environnement, de l’aménagement et du logement (DREAL) participe au déploiement de la politique de l’énergie et du climat par l’information et l’accompagnement de l’ensemble des acteurs concernés (démarches de planification, économies d’énergie, développement des énergies renouvelables, etc.). Les DREAL participent également à la politique d’atténuation et d’adaptation au changement climatique (portage auprès des collectivités et des acteurs des objectifs et outils en termes d’énergies, de climat). Elles élaborent avec les régions des schémas régionaux du climat, de l’air et de l’énergie pour l’Île-de-France et la Corse, et participent aux cellules biomasse régionales et à la lutte contre la pollution atmosphérique (élaboration des plans de protection de l’atmosphère et feuilles de route dans les zones polluées notamment), aux contrôles techniques des véhicules et aux instructions de procédures (infrastructures énergétiques, appels d’offres pour le développement des énergies renouvelables etc.).
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Énergie, climat et après-mines Programme n° 174 Présentation stratégique PLF 2024 -->
 
 Des opérateurs interviennent également dans la mise en œuvre du programme 174 :
 
@@ -12924,7 +12578,6 @@ Des opérateurs interviennent également dans la mise en œuvre du programme 174
 ##### INDICATEUR 5.2 : Économies d'énergie conventionnelle par an par logement
 
 <!-- p. 371 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 371 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -12963,7 +12616,6 @@ Au niveau communautaire, le règlement 2019/631 fixe des objectifs assignés aux
 La politique française d’aides à l’acquisition de véhicules peu polluants s’intègre dans cette réglementation communautaire en orientant les choix des consommateurs vers les véhicules à faibles émissions de CO2 et, corrélativement, en incitant les constructeurs automobiles à cibler leur offre sur des véhicules plus propres et moins coûteux à l’usage. Elle s’attache également à assurer un ciblage social fort, en prévoyant des conditions d’éligibilité plus favorables et des montants d’aide renforcés pour les ménages les plus modestes.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -13000,7 +12652,6 @@ En 2022, les émissions moyennes de CO2 des voitures particulières ont baissé
 La valeur inchangée jusqu’à fin 2024 de l’objectif d’émission fixé au niveau européen et le contexte de crise du marché automobile observée en 2022 pourraient entraîner un ralentissement de cette dynamique d’évolution à la baisse des émissions de CO2/km des voitures particulières neuves.
 
 <!-- p. 373 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 373 -->
 
 #### INDICATEUR
 
@@ -13048,7 +12699,6 @@ Méthodologie de définition de l’indicateur par ENEDIS :
 L’indicateur trimestriel estimant le nombre de points de charge « privés » installés chez les particuliers, est basé sur des résultats d’enquêtes intégrant le type de logement, le taux d’équipement en solution de recharge et les habitudes de recharge des utilisateurs de véhicules électriques. Ces analyses sont ensuite croisées avec le nombre de véhicules électriques et hybrides rechargeables détenus par les particuliers et les entreprises.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -13083,7 +12733,6 @@ Ces objectifs sont renforcés dans le cadre du paquet législatif européen « 
 Le développement de la chaleur d’origine renouvelable et de récupération, notamment dans les réseaux de chaleur pour lesquels la loi fixe un objectif de multiplication par 5 du volume de chaleur d’origine renouvelable et de récupération entre 2012 et 2030, participe à ces objectifs. Le fonds chaleur financé par l’Agence de l’environnement et de la maîtrise de l’énergie (ADEME), dont l’efficience est l’objet de l’indicateur 2.1, en est l’un des principaux leviers aux côtés des aides MaPrimeRénov’ à la rénovation énergétique, du mécanisme des certificats d’économies d’énergie (CEE) et du taux réduit de taxe sur la valeur ajoutée pour la fourniture de chaleur majoritairement produite à partir de sources renouvelables.
 
 <!-- p. 375 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 375 -->
 
 #### INDICATEUR
 
@@ -13123,7 +12772,6 @@ Le coût (en €) du MWh du fonds chaleur est en phase d’augmentation malgré
 - l’inflation des coûts des projets : ainsi en 4 ans, le coût des chaufferies biomasse et des réseaux de distribution associés ont augmenté de 50 %, ceux des projets BCIAT de 90 %, ceux des réseaux de chaleur par mètre linéaire de 70 %. Cela est notamment dû à la hausse des coûts des matières premières ; le taux de subvention du Fonds chaleur est quant à lui resté relativement stable sur les dix dernières années, autour de 27 % du coût des projets.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 - des taux de cofinancement des projets divisés par deux par rapport à 2018. Cela peut notamment s’expliquer par le fait que les dernières années ont été marquées par la fin d’une période des fonds FEDER et le commencement d’une nouvelle.
 
@@ -13152,7 +12800,6 @@ Précisions méthodologiques
 Cet indicateur est publié annuellement par le SDES, parmi les chiffres-clés des énergies renouvelables. Il regroupe la production de chaleur renouvelable à partir de biomasse, géothermie, solaire thermique ou pompe à chaleur. S’y ajoute la chaleur de récupération (chaleur fatale issue de rejets industriels, de déchets, d’eaux usées, etc.) qui alimente les réseaux de chaleur. Le SDES publiera prochainement la valeur provisoire pour 2022.
 
 <!-- p. 377 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 377 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -13191,7 +12838,6 @@ Depuis l’adoption du plan climat en juillet 2017, l’atteinte de la neutralit
 Objectifs de moyen et long terme : en amont de l’adoption de l’accord de Paris, l’Union européenne a fait partie des premières à déposer à l’ONU sa contribution déterminée au niveau national (CDN) au printemps 2015, par laquelle elle s’engageait à réduire d’au moins 40 % ses émissions de gaz à effet de serre d’ici 2030 comparées à leur niveau de 1990, conformément aux décisions du Conseil européen des 23 et 24 octobre 2014. La France contribuait à cet objectif collectif de l’Union européenne en réduisant ses émissions domestiques de gaz à effet de serre de 40 % en 2030 par rapport à 1990. Cet objectif a été fixé dans la loi n° 2015-992 du 17 août 2015 relative à la transition énergétique pour la croissance verte puis confirmé par la loi n° 2019-1147 du 8 novembre 2019 relative à l’énergie et au climat, qui fixe également l’objectif d’atteindre la neutralité carbone à l’horizon 2050. La trajectoire visée pour y parvenir est précisée par la stratégie nationale « bas carbone » révisée en avril 2020 et les budgets « carbone » publiés en novembre 2015. Ces derniers, qui constituent des plafonds d’émission définis par période de quatre à cinq ans, sont actuellement fixés pour les périodes 2019-2023 et 2024-2028. La stratégie nationale bas-carbone, révisée en 2020, ajoute un quatrième plafond d’émission carbone pour la période 2029-2033. Afin de répondre au rehaussement de l’ambition au titre de l’accord de Paris, l’Union européenne s’est engagée à atteindre la neutralité climatique du continent au plus tard en 2050 (Conseil européen, décembre 2019) et a revu son objectif climatique à la hausse en visant une réduction d’au moins 55 % d’émissions nettes de gaz à effet de serre d’ici 2030 par rapport à 1990 (Conseil européen, décembre 2020). Elle a confirmé ses engagements dans une CDN révisée en décembre 2020 et les a inscrites dans la loi européenne climat de juin 2021.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 Cette trajectoire rehaussée a donné lieu à la publication en juillet 2021 par la Commission d’un ensemble de propositions, dit « Ajustement à l’objectif 55 » visant à adapter les politiques européennes en matière de climat, d’énergie, de transport et de fiscalité au nouvel objectif de -55 % d’ici 2030. La majorité de ces nouvelles législations ou législations révisées a été adoptée et publiée. L’architecture européenne climatique, tout en continuant de reposer sur un triple pilier, a été renforcée pour atteindre ces nouveaux objectifs climatiques :
 
@@ -13212,7 +12858,6 @@ La France a contribué à l’effort européen en dépassant l’objectif nation
 Pour la période 2021-2023, le règlement sur le partage de l’effort révisé dans le cadre de l’ « Ajustement à l’objectif 55 » fixe un nouvel objectif pour la France de -47.5 % des émissions GES d’ici à 2030 par rapport à 2005. Dans le cadre de la future Stratégie française énergie climat, ce nouvel objectif sera traduit dans la Loi de programmation énergie-climat et cadrera l’effort à fournir d’ici à 2030 pour la Stratégie nationales bas-carbone (SNCB3). Le gouvernement a d’ores et déjà communiqué sur une réduction des émissions nettes de gaz à effet de serre de l’ordre de -55 % d’ici 2030 par rapport à 1990. Le secrétariat général à la planification écologique (SGPE) a rendu public en juillet 2023 une synthèse provisoire du plan de transition détaillant les leviers permettant d’atteindre ces nouveaux objectifs.
 
 <!-- p. 379 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 379 -->
 
 #### INDICATEUR mission
 
@@ -13260,7 +12905,6 @@ Mode de calcul :
 Pour les émissions « Réalisation 2022 », ce sont les chiffres de l’inventaire provisoire dit « Proxy 2022 » du Citepa de juin 2023 qui ont été utilisés.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -13289,7 +12933,6 @@ Pour faire face à la crise du prix des énergies, des chèques énergie excepti
 - Un chèque énergie exceptionnel « opération fioul » pour aider les ménages chauffés au fioul. Pour les ménages connus comme ayant utilisé leur dernier chèque énergie auprès d’un vendeur de fioul, le chèque a été envoyé automatiquement en novembre 2022. Les autres ménages pouvaient le demander sur le portail dédié entre le 8 novembre et le 30 avril 2023 ;
 
 <!-- p. 381 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 381 -->
 
 Les chèques fioul et bois sont valables jusqu’au 31 mars 2024. Ils ne sont pas cumulables.
 
@@ -13344,7 +12987,6 @@ Cet indicateur n’inclut pas l’impact du chèque exceptionnel (-2,5 % avec l
 La part des ménages en précarité énergétique est estimée annuellement par le Commissariat général au développement durable (CGDD) à l’aide du modèle « Prometheus ».
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -13365,7 +13007,6 @@ En 2024, les aides à la rénovation énergétique des logements privés seront 
 - un pilier « Performance », constitué d’aides proportionnelles au coût des travaux visant à soutenir la réalisation de travaux de rénovation globale, avec un financement majoré pour les logements classés F ou G avant travaux ;
 
 <!-- p. 383 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Énergie, climat et après-mines Programme n° 174 383 -->
 
 - un pilier « Efficacité » constitué d’aides forfaitaires définies par type de travaux visant à soutenir la décarbonation du chauffage des locaux et de la production d’eau chaude sanitaire dans les logements - à l’exclusion des logements classés F ou G avant travaux, qui seront réorientés vers le pilier « Performance ».
 
@@ -13410,14 +13051,12 @@ Cet indicateur mesure en MWh/an/logement les économies d’énergies finales co
 L’observatoire national de la rénovation énergétique finalise une méthode d’évaluation, qui permettra de fournir les valeurs pour les années passées, et de définir les cibles pour les années futures. Cette méthode nécessite non seulement d’observer les données relatives aux travaux aidés par MaPrimeRénov’, mais également d’estimer l’état initial des logements qui ont été aidés (type de chauffage avant travaux, consommation avant travaux, etc.) car ces données ne sont pour le moment pas récoltées auprès des ménages, par souci de simplicité du dispositif d’aide. Les valeurs indiquées sont donc provisoires.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Énergie, climat et après-mines Programme n° 174 Objectifs et indicateurs de performance PLF 2024 -->
 
 ##### JUSTIFICATION DES CIBLES
 
 Le dispositif MaPrimeRénov’ génère des gains conventionnels d’énergie finale évalués à 6,2 MWh/an par logement aidé en 2022. Ces résultats sont notamment portés par les économies d’énergie associées à l’installation de pompes à chaleur et à la réalisation de travaux d’isolation (toiture, murs, fenêtres). Compte tenu de la restructuration des aides en deux piliers au 1er janvier 2024, la méthode de calcul et les cibles proposées pour ce nouvel indicateur ont vocation à être affinées en 2024.
 
 <!-- p. 385 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 385 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -13466,7 +13105,6 @@ Le dispositif MaPrimeRénov’ génère des gains conventionnels d’énergie fi
 <!-- /tableau -->
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p386-t227 pages=386 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -13513,7 +13151,6 @@ Le dispositif MaPrimeRénov’ génère des gains conventionnels d’énergie fi
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 387 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -13568,10 +13205,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Énergie, climat et après-mines Programme n° 174 391 -->
 
 <!-- tableau id=p391-t151 pages=391 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -13597,7 +13232,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Énergie, climat et après-mines Programme n° 174 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p392-t180 pages=392 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS LOCAUX PRISES EN CHARGE PAR L'ÉTAT (3)
@@ -13612,7 +13246,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 393 -->
 
 ## Justification au premier euro
 
@@ -13645,7 +13278,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -13661,7 +13293,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 395 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 395 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -13703,7 +13334,6 @@ Les restes à payer au 31 décembre 2023 sont estimés à 2 058,7 M€. Ils pr
 Le paiement de ces 2 058,7 M€ de restes à payer est prévu pour 1 332 M€ en 2024, 6,1 M€ en 2025, 3,5 M€ en 2026 et 0,45 M€ en 2027. Le solde de 716 M€ résulte du taux de chute du chèque énergie 2022, du chèque énergie exceptionnel 2022, du chèque énergie 2023 et du dispositif MaPrimRenov’.
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -13752,7 +13382,6 @@ Les moyens de la politique de l’énergie s’appuient sur la DGEC ainsi que su
 Les dépenses de fonctionnement de l’action « Politique de l’énergie » regroupent des dépenses de fonctionnement autres que de personnel (sécurisation des barrages, frais de débats public, contentieux et études liées aux projets éoliens en mer) et une subvention pour charges de service public (ANDRA). Les dépenses d’intervention correspondent quant à elles principalement à des transferts aux autres collectivités (coopération internationale, CLIS de Bure, Médiateur de l’énergie), à l’exception des dépenses de revitalisation des territoires (transferts aux collectivités territoriales).
 
 <!-- p. 397 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 397 -->
 
 ##### L’Agence nationale pour la gestion des déchets radioactifs (ANDRA) : 3,2 M€ en AE et en CP
 
@@ -13781,7 +13410,6 @@ L’article R. 142-31 du code de l’énergie prévoit que les frais de fonction
 Cette ligne finance principalement les études techniques, environnementales, juridiques et financières relatives à l’identification, la caractérisation et l’attribution des zones propices au développement de l’éolien en mer ainsi que les frais de préparation des débats publics. Fortement renforcée en 2023, cette ligne de dépense est à nouveau en forte augmentation en 2024 afin de répondre à l’engagement de réaliser 18 GW d’éolien en mer installés en 2035 et plus de 40 GW installés en 2050.
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 En 2024, ces études techniques et environnementales se dérouleront a minima sur une dizaine de zones de projets actuels ou potentiels. L’observatoire de l’éolien en mer financera également un appel à projet majeur visant à mieux comprendre les écosystèmes marins et les impacts de l’éolien en mer, afin d’être en mesure de les éviter ou de les réduire.
 
@@ -13816,7 +13444,6 @@ Dans ce cadre, deux dispositifs ont été créés :
 8 novembre 2019 qui limite les émissions de CO2 à compter du 1er janvier 2022 pour les installations de production d’électricité à partir de combustibles fossiles. Cette mesure a conduit à la fermeture en 2022 de trois centrales à charbon : Le Havre, Gardanne et Saint-Avold. Toutefois, en raison des contraintes d’approvisionnement électrique liées à la crise de l’énergie découlant de la guerre en Ukraine et de la faible disponibilité des centrales nucléaires, la loi n° 2022-1158 du 16 août 2022 portant mesures d’urgence pour la protection du pouvoir d’achat et le décret n° 2022-1233 du 14 septembre 2022 ont modifié le plafond d’émission de gaz à effet de serre pour les installations de production d’électricité à partir de combustibles fossiles jusqu’au 31 décembre 2023 afin de permettre le fonctionnement des centrales de Saint-Avold et de Cordemais pendant les périodes de fortes demandes en électricité. Une nouvelle prolongation jusqu’au 31 décembre 2024 a été mise en place par le décret n° 2023-817 du 23 août 2023.
 
 <!-- p. 399 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 399 -->
 
 A l’image de ce qui a été engagé pour Fessenheim, le fonds charbon permet de soutenir la mise en œuvre des pactes territoriaux co-construits avec les partenaires de chacun des territoires, en complément de la mobilisation des crédits de droit commun. Ces pactes territoriaux visent à préparer un nouvel avenir à ces territoires, et à permettre le développement de nouveaux projets économiques et territoriaux, en cohérence avec les objectifs du ministère de la transition écologique.
 
@@ -13852,7 +13479,6 @@ Cette action regroupe le financement de la prime transition énergétique (dite 
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 ##### Prime transition énergétique (MaPrimeRénov’) : 2 697 M€ en AE et 2 065 M€ en CP
 
@@ -13890,7 +13516,6 @@ Ces enveloppes se fondent sur une hypothèse de 5,8 millions de bénéficiaires 
 <!-- /tableau -->
 
 <!-- p. 401 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 401 -->
 
 Cette action porte les crédits dédiés à l’objectif de verdissement du parc automobile poursuivi par les dispositifs d’aides à l’acquisition de véhicules peu polluants à destination des ménages et des personnes morales, parmi lesquelles notamment :
 
@@ -13932,7 +13557,6 @@ La prime à la conversion, le bonus écologique et le dispositif de leasing sont
 L’action « gestion économique et sociale de l’après-mines » assure principalement le financement et le versement de prestations diverses aux retraités ou retraités anticipés des mines fermées et de certaines mines et ardoisières en activité. Sont notamment prises en charge les prestations de chauffage et de logement, les pensions de retraites anticipées, les allocations de raccordement et de pré-raccordement, ainsi que les indemnités conventionnelles de cessation anticipée d’activité. La DGEC exerce, dans ce cadre, la tutelle de l’Agence nationale pour la garantie des droits des mineurs (ANGDM) dont la mission est de garantir les droits sociaux des mineurs en cas de fermeture d’entreprises minières et ardoisières.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 Cette action accompagne par ailleurs, par un soutien financier, la réalisation de plans sociaux en remboursant à la Caisse autonome nationale de la sécurité sociale dans les mines (CANSSM) les dépenses de pensions anticipées découlant de ces plans. Elle finance également les retraites de certains anciens agents des industries électriques et gazières (anciens agents français des établissements publics, offices et sociétés concessionnaires de services publics d’Algérie, du Maroc, de Tunisie et d’Outre-mer).
 
@@ -13968,7 +13592,6 @@ Concernant les dépenses d’intervention du programme 174, l’agence a deux mi
 Au 31 décembre 2022, l’ANGDM gère les droits de 75 459 personnes, anciens personnels ou leurs conjoints, tous régis par le statut du mineur. Les mineurs du charbon représentent plus des trois quarts de cette population. L’âge moyen des bénéficiaires est de 77 ans pour les ayants-droit et de 85 ans pour les veuves. Un même bénéficiaire peut recevoir plusieurs prestations (par exemple, chauffage et logement).
 
 <!-- p. 403 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 403 -->
 
 L’agence gère plus d’une centaine de prestations différentes, dont la diversité peut porter sur la nature, le champ et les conditions d’application. Les facteurs d’évolution des dépenses sont différents selon la nature des prestations et les conventions qui les ont définies. De même, la nature des prestations dont bénéficient les ayants-droit peut varier au fil du temps, en fonction de l’évolution de carrière ou des choix des intéressés.
 
@@ -13999,7 +13622,6 @@ Les droits des mineurs qui relèvent du régime spécial de sécurité sociale s
 - Mines de Salsigne : le plan social a été mis en œuvre à compter du 1er juillet 2004. Les mesures d’âge prises en charge par l’État et servies par la Caisse des dépôts et consignations pour le compte de la CANSSM concernent des pensions de retraite anticipée, des indemnités conventionnelles de cessation anticipée d’activité et des compléments temporaires de carrière mixte.
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 ##### Caisse nationale des industries électriques et gazières (CNIEG) (4,2 M€ en AE et CP)
 
@@ -14024,7 +13646,6 @@ L’ensemble de ces réserves et recommandations seront prises en considération
 L’établissement public à caractère industriel et commercial « Charbonnages de France » a été mis en liquidation en janvier 2008. Cette liquidation a pris fin le 31 décembre 2017. Depuis le 1er janvier 2018, les droits et obligations de Charbonnages de France ont été transférés à l’État.
 
 <!-- p. 405 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 405 -->
 
 ##### Participation de l’État à la dépollution du site de Carling (1 M€ en AE et CP)
 
@@ -14058,7 +13679,6 @@ Concernant la sécurité et l’émission des véhicules, l’action recouvre l�
 La mise en œuvre de l’action mobilise la direction générale de l’énergie et du climat, en particulier la direction du climat, de l’efficacité énergétique et de l’air, les DREAL, des établissements publics et opérateurs (CEREMA, ADEME et INERIS notamment) et les préfectures.
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p406-t175 pages=406 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -14097,7 +13717,6 @@ Les CEE constituent l’un des principaux instruments de la politique de maîtri
 Afin de lutter contre l’utilisation frauduleuse de ce dispositif par certaines sociétés et de s’assurer de la mise en œuvre de travaux de qualité à la fois du point de vue de la sécurité des installations et de l’efficacité énergétique, les moyens financiers dédiés au contrôle ex-post sont maintenus en 2024. Le marché de contrôles sur site passé par le Pôle national des certificats d’économies d’énergie (PNCEE), confié à des organismes accrédités, vise à vérifier l’existence et la qualité des travaux, le respect des exigences techniques de certaines opérations ayant donné lieu à la génération de CEE, ainsi que les caractéristiques des opérations permettant d’établir les volumes de CEE (surfaces isolées, mètres de canalisations isolées, zones climatiques, etc.).
 
 <!-- p. 407 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 407 -->
 
 ##### SURVEILLANCE DE LA QUALITÉ DE L’AIR : 45,2 M€ EN AE ET 43,5 M€ EN CP
 
@@ -14120,7 +13739,6 @@ Enfin, dans le cadre de la mise en œuvre du système d’échange de quotas d�
 Des plans de protection de l’atmosphère (PPA) sont mis en œuvre par les préfets dans les agglomérations de plus de 250 000 habitants ou dans les zones où des dépassements des seuils européens ont été observés ou risquent de l’être. A la suite de la décision du Conseil d’État du 10 juillet 2020 enjoignant le gouvernement à prendre toutes les mesures nécessaires pour améliorer la qualité de l’air, la révision des plans de protection de l’atmosphère dans les huit zones visées par cette décision a été accélérée. Les crédits délégués aux services déconcentrés leur permettent d’assurer les études préalables à l’élaboration des PPA ainsi que l’accompagnement de la mise en œuvre, le suivi et leur évaluation. Depuis 2021, dans le cadre des contentieux européen et national sur la qualité de l’air, une mise à jour a été enclenchée par les préfets sur tous les territoires en contentieux afin de répondre au grief d’insuffisance d’actions permettant de respecter les valeurs limites de qualité de l’air fixées à l’article R221-1 du code de l’environnement. A ces mises à jour s’ajoutent celles requises par l’article L222-4 lorsque le PPA arrive à échéance.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 Les besoins 2024 doivent couvrir :
 
@@ -14157,7 +13775,6 @@ Cette ligne budgétaire permet également de financer les missions de la fédér
 L’augmentation du budget des AASQA en 2024 vise à couvrir la poursuite des investissements exceptionnels réalisés ces dernières années pour compléter la surveillance (en particulier concernant les particules ultrafines, afin de finaliser les investissements nécessaires pour la mise en place de la stratégie nationale sur les particules ultrafines, ou le suivi des sargasses) et engager la mise à niveau du réseau de surveillance compte tenu de la révision en cours de la directive sur la qualité de l’air ambiant.
 
 <!-- p. 409 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 409 -->
 
 ##### ÉTUDES ET ESSAIS VÉHICULES : 5,8 M€ EN AE ET EN CP
 
@@ -14190,7 +13807,6 @@ Ces crédits ont pour objet de financer le marché relatif au contrôle de la qu
 Ce marché met en œuvre les engagements européens de la France sur le contrôle de la qualité des carburants en station-service, sur la teneur en soufre de certains combustibles liquides et sur le déploiement d’une infrastructure pour carburants alternatifs.
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 ##### CENTRE INTERPROFESSIONNEL D’ÉTUDE DE LA POLLUTION ATMOSPHÉRIQUE (CITEPA) : 1,5 M€ EN AE ET EN CP
 
@@ -14228,7 +13844,6 @@ Cette action permet d’assurer le financement des dépenses de fonctionnement t
 Cette ligne finance des prestations externes telles que la location d’espaces, la création de site internet événementiel, l’élaboration d’infographies, de modules d’animation pédagogique, d’études, de sondage, conception de stands, etc.
 
 <!-- p. 411 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 411 -->
 
 ##### Frais de mission et de représentation
 
@@ -14255,7 +13870,6 @@ Ce montant couvre notamment la maintenance des applications informatiques exista
 L’action « Soutien » porte également potentiellement des dépenses substantielles liées à la liquidation d’astreintes dans le cadre de différents contentieux, notamment dans le domaine de la qualité de l’air.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Énergie, climat et après-mines Programme n° 174 Justification au premier euro PLF 2024 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -14287,7 +13901,6 @@ L’action « Soutien » porte également potentiellement des dépenses substa
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Énergie, climat et après-mines Programme n° 174 413 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -14326,7 +13939,6 @@ Le CITEPA, association à but non lucratif, n’est plus qualifié comme opérat
 Le schéma d’emploi de -2 ETP concerne l’ANGDM qui ne procédera pas au remplacement de deux départs à la retraites d’ores et déjà prévus.
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Énergie, climat et après-mines Programme n° 174 Opérateurs PLF 2024 -->
 
 ## Opérateurs
 
@@ -14363,7 +13975,6 @@ L’ANDRA est placée sous la tutelle des ministères chargés de l’énergie, 
 Trois enjeux majeurs structurent le nouveau contrat d’objectifs et de performance : (i) apporter aux pouvoirs publics les moyens de prendre les décisions relatives aux filières de gestion des déchets, en application du Plan national de gestion des matières et déchets radioactifs (PNGMDR) 2022-2026, (ii) organiser l’Andra pour passer d’une maîtrise d’ouvrage de conception à une maîtrise d’ouvrage de réalisation de Cigéo et engager les travaux préalables, et (iii) maintenir un haut niveau de performance de l’Agence en matière de sûreté nucléaire et d’environnement, de santé et de sécurité, de responsabilité sociétale, de dialogue et de concertation, de satisfaction des clients de l’Andra, producteurs de déchets, et de maîtrise des coûts.
 
 <!-- p. 415 -->
-<!-- entete-page: PLF 2024 Énergie, climat et après-mines Opérateurs Programme n° 174 415 -->
 
 ##### Perspectives 2024
 
@@ -14386,7 +13997,6 @@ A ce financement direct de l’État, s’ajoutent deux taxes affectées à l’
 - la contribution spéciale pour la gestion des déchets radioactifs – dite « Conception et travaux préalables » – instaurée par l’article 58 de la loi de finances rectificative du 29 décembre 2013 et versée par les exploitants d’installations nucléaires de base : elle est dédiée au financement des études de conception industrielle et des travaux préliminaires de Cigéo et est estimé à 80 M€ en 2024.
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Énergie, climat et après-mines Programme n° 174 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p416-t151 pages=416 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14432,7 +14042,6 @@ L’Agence nationale pour la garantie des droits des mineurs (ANGDM), établisse
 A ce titre, l’ANGDM verse aux anciens mineurs ou à leurs conjoints survivants les prestations prévues par le statut du mineur et les différents protocoles et règlements applicables dans les entreprises disparues. Les ayants droit reçoivent des indemnités de logement ou de chauffage, des prestations de préretraite ou des indemnités de cessation d’activité. Par ailleurs, l’ANGDM permet à 16 300 personnes environ d’être logées gratuitement et mène à cet effet une politique d’adaptation de ces logements aux populations âgées.
 
 <!-- p. 417 -->
-<!-- entete-page: PLF 2024 Énergie, climat et après-mines Opérateurs Programme n° 174 417 -->
 
 Enfin, l’ANGDM assume les obligations de l’employeur pour les 33 anciens salariés des Charbonnages de France qu’ils soient mis à disposition d’une autre entreprise ou en dispense d’activité (effectif moyen 2022).
 
@@ -14457,7 +14066,6 @@ Les dépenses d’intervention 2024 sont évaluées pour 222 M€ en tenant com
 Les dépenses relatives aux prestations de pré-retraite tiennent compte de l’impact de la réforme des retraites estimée à 0,8 M€ pour 2024.
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Énergie, climat et après-mines Programme n° 174 Opérateurs PLF 2024 -->
 
 <!-- tableau id=p418-t152 pages=418 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14499,7 +14107,6 @@ Créé en 1961, le Centre interprofessionnel technique d’études de la polluti
 Le CITEPA remplit, à la demande du ministère chargé de l’environnement, la fonction de centre national de référence des émissions dans l’air en application de l’arrêté du 24 août 2011 relatif au système national d’inventaires d’émissions et de bilans dans l’atmosphère (SNIEBA). À ce titre, il détermine les quantités de polluants et de gaz à effet de serre rejetées dans l’atmosphère provenant de différentes sources permettant ainsi à la France de répondre aux engagements souscrits en matière d’inventaires et d’audits (Kyoto, Göteborg, directives européennes sur les plafonds d’émissions de polluants, grandes installations de combustion, etc.).
 
 <!-- p. 419 -->
-<!-- entete-page: PLF 2024 Énergie, climat et après-mines Opérateurs Programme n° 174 419 -->
 
 Le CITEPA est une charnière entre l’État, ses administrations et le secteur privé, et rassemble plus de 85 adhérents (industriels, fédérations et syndicats professionnels, producteurs et distributeurs d’énergie, constructeurs automobiles, éco-industries, bureaux d’études, organismes de recherche, associations de mesures de la qualité de l’air (AASQA) et laboratoires de mesure). Son statut associatif confère au CITEPA un cadre juridique non lucratif et indépendant.
 
@@ -14549,7 +14156,6 @@ Pour cette raison, il a été décidé de sortir cette association du périmètr
 ##### MINISTRE CONCERNÉE : AGNÈS PANNIER-RUNACHER, MINISTRE DE LA TRANSITION ÉNERGÉTIQUE
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Service public de l'énergie Programme n° 345 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -14574,7 +14180,6 @@ Les obligations de service public assignées aux entreprises du secteur de l’�
 - à titre exceptionnel, les charges de service public incluent en application de l’article 181 de la loi de finances initiale pour 2023, les surcoûts liés au bouclier tarifaire sur le gaz et l’électricité pour les consommateurs particuliers, les copropriétés, ainsi que - en ce qui concerne l’électricité seulement - pour les microentreprises et l’ensemble des consommateurs en ZNI, ainsi que les surcoûts associés à la mise en place de « l’amortisseur électricité » pour les collectivités, PME ou assimilées et TPE ou assimilées non éligibles au tarifs réglementés de vente.
 
 <!-- p. 423 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Service public de l'énergie Programme n° 345 423 -->
 
 Le programme 345 assure ainsi le financement de sept grandes missions de service public de l’énergie :
 
@@ -14603,7 +14208,6 @@ La péréquation tarifaire permet aux consommateurs des zones non interconnecté
 La cogénération au gaz naturel, qui consiste en la production simultanée d’électricité et de chaleur a fait l’objet en France de dispositifs de soutien depuis la fin des années 1990. Les installations présentent ainsi de meilleurs rendements énergétiques que les centrales électriques classiques (environ 80-90 % contre 50-55 % pour les centrales à cycle combiné au gaz (CCG), 35-40 % pour les centrales au charbon et 30-35 % pour les centrales au fioul) et contribuent de ce fait à l’amélioration de l’efficacité énergétique et à la réduction de la consommation d’énergie primaire. La programmation pluriannuelle de l’énergie, adoptée en avril 2020, prévoit la fin du soutien à cette filière, en cohérence avec l’objectif de neutralité climatique que la France s’est fixée à l’horizon 2050. Il n’est donc plus conclu de nouveaux contrats de soutien à cette technologie.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Service public de l'énergie Programme n° 345 Présentation stratégique PLF 2024 -->
 
 Le soutien du développement des effacements de consommation vise à disposer de moyens de flexibilité efficaces et respectueux de l’environnement pour répondre notamment à la pointe de consommation constatée en hiver, en évitant la construction de moyens de pointe émetteurs de CO2. En outre, ils contribuent à la transition énergétique et accompagnent le développement des énergies renouvelables en apportant une réponse structurelle à l’enjeu croissant de l’intermittence de la production électrique en France et en Europe.
 
@@ -14636,7 +14240,6 @@ Enfin, pour accélérer la décarbonation de certaines industries et participer 
 ##### INDICATEUR 2.2 : Volume de biométhane injecté
 
 <!-- p. 425 -->
-<!-- entete-page: PLF 2024 Présentation stratégique Service public de l'énergie Programme n° 345 425 -->
 
 ##### INDICATEUR 2.3 : Rémunération de référence moyenne des nouveaux contrats de soutien pour l'injection de gaz (€/MWh)
 
@@ -14655,7 +14258,6 @@ Enfin, pour accélérer la décarbonation de certaines industries et participer 
 ##### INDICATEUR 5.1 : Compensation du différentiel entre les coûts de production de l'hydrogène décarboné et les coûts de production de l'hydrogène fossile (€/kg)
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Service public de l'énergie Programme n° 345 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14700,7 +14302,6 @@ L’indicateur se fonde sur l’ensemble de la production électrique renouvelab
 Par ailleurs, l’indicateur est également très sensible aux aléas rencontrés sur les autres filières, notamment la filière nucléaire dont la disponibilité a un impact significatif sur la production totale.
 
 <!-- p. 427 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Service public de l'énergie Programme n° 345 427 -->
 
 Enfin, les données concernant les énergies renouvelables thermiques et l’hydraulique sont retraitées de façon à prendre en compte le fait qu’une fraction de l’électricité produite n’est pas renouvelable (fraction non renouvelable de la biomasse et part de l’hydroélectricité issue du pompage).
 
@@ -14745,7 +14346,6 @@ Concernant l’éolien en mer, les prochaines mises en service attendues ces pro
 - Les parcs de Courseulles-sur-Mer, Yeu-Noirmoutier et Dieppe-Le Tréport (450 MW, 496 MW et 496 MW) devraient être mis en service en 2025.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Service public de l'énergie Programme n° 345 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -14793,7 +14393,6 @@ Enfin pour l’éolien flottant :
 - Deux procédures sont en cours, pour l’attribution d’un projet de 250 MW au large du sud de la Bretagne (valeur cible à 120 €/MWh) et de deux projets de 250 MW en Méditerranée (valeur cible de 110 €/MWh).
 
 <!-- p. 429 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Service public de l'énergie Programme n° 345 429 -->
 
 #### OBJECTIF 2 – Contribuer à porter à 10% la part des énergies renouvelables dans la consommation de gaz d'ici 2030
 
@@ -14838,7 +14437,6 @@ L’indicateur se base sur les données relevées par les gestionnaires de rése
 Les prévisions de volume de biométhane injecté en 2023 et 2024 se fondent sur la capacité de production des installations en service, les contrats d’obligation d’achat signés ainsi que l’estimation de la probabilité de réalisation des projets. Ces prévisions s’inscrivent dans un contexte de fort ralentissement du développement de nouveaux projets en 2020 et 2021, du fait de la crise sanitaire puis de la forte inflation qui a suivi. Des mesures ont été prises en 2023 pour y remédier, mais dont les effets ne devraient apparaître qu’en 2025.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Service public de l'énergie Programme n° 345 Objectifs et indicateurs de performance PLF 2024 -->
 
 La prévision pour 2023 est stable. Dans le cadre des travaux d’évaluation des charges de service public de l’énergie, les fournisseurs de gaz naturel ont transmis des prévisions de production actualisées s’élevant au total à environ 11,9 TWh pour l’année 2023.
 
@@ -14881,7 +14479,6 @@ Précisions méthodologiques
 Le montant pris en charge par la CSPE correspond au surcoût de production (coût de production moins recettes de production). Le ratio est sensible aux fluctuations des prix des intrants (combustibles notamment), une baisse du ratio n’est donc pas synonyme d’une baisse du soutien CSPE en valeur absolue mais plutôt d’une meilleure efficacité des moyens de production d’électricité.
 
 <!-- p. 431 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Service public de l'énergie Programme n° 345 431 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -14925,7 +14522,6 @@ Les capacités d’effacement explicites certifiées ainsi que les capacités d�
 La cible définie pour les années 2023 à 2025 correspond aux objectifs fixés par la programmation pluriannuelle de l’énergie 2019-2028 adoptée en avril 2020. Cette cible est ainsi d’au minimum 4,5 GW de capacités d’effacements installées en 2023 et 6,5 GW en 2028 (jalons cibles de la PPE), les cibles pour les années 2025 et 2026 ont été estimées au moyen d’une fonction linéaire entre ces jalons.
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Service public de l'énergie Programme n° 345 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -14968,7 +14564,6 @@ Le mécanisme de soutien à la production d’hydrogène décarboné prévoit qu
 Le dispositif prend la forme soit d’une aide au fonctionnement, soit d’une combinaison d’une aide financière à l’investissement et d’une aide au fonctionnement, sous des conditions et selon des modalités définies par l’autorité administrative compétente.
 
 <!-- p. 433 -->
-<!-- entete-page: PLF 2024 Objectifs et indicateurs de performance Service public de l'énergie Programme n° 345 433 -->
 
 ##### JUSTIFICATION DES CIBLES
 
@@ -14977,7 +14572,6 @@ Les soutiens accordés devraient courir sur une durée de 10 à 15 ans. Il est s
 Il n’est pas envisagé d’évolution sensible sur les différentiels de coût de production de l’hydrogène décarboné dans les premières années de développement, ce qui explique la stabilité de la cible, à ce stade, à 1,5 €/kg d’hydrogène.
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Service public de l'énergie Programme n° 345 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -15035,7 +14629,6 @@ Il n’est pas envisagé d’évolution sensible sur les différentiels de coût
 <!-- /tableau -->
 
 <!-- p. 435 -->
-<!-- entete-page: PLF 2024 Présentation des crédits et des dépenses fiscales Service public de l'énergie Programme n° 345 435 -->
 
 <!-- tableau id=p435-t194 pages=435 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -15089,7 +14682,6 @@ Il n’est pas envisagé d’évolution sensible sur les différentiels de coût
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Service public de l'énergie Programme n° 345 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p436-t227 pages=436 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -15120,7 +14712,6 @@ Il n’est pas envisagé d’évolution sensible sur les différentiels de coût
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 437 -->
 
 ## Justification au premier euro
 
@@ -15164,7 +14755,6 @@ Il n’est pas envisagé d’évolution sensible sur les différentiels de coût
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 Crédits inscrits sur le programme 345 pour l’année 2024
 
@@ -15179,7 +14769,6 @@ Ainsi, les montants prévus dans le projet de loi de finances pour 2024 correspo
 Les charges prévisionnelles estimées par la Commission de régulation de l’énergie dans sa délibération du 13 juillet 2023 demeurent négatives pour l’action 9 « Soutien aux énergies renouvelables » à hauteur de -2 673 M€. Au niveau des sous actions, l’éolien terrestre et maritime ainsi que les autres énergies présentent des charges négatives tandis que le photovoltaïque et les bio-énergies ont des charges positives pour l’année 2024. Compte-tenu de cette recette cumulée pour le budget de l’État, le total de la dépense sur le programme 345 s’élève à 5 500 000 000 €.
 
 <!-- p. 439 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 439 -->
 
 ### Dépenses pluriannuelles
 
@@ -15206,7 +14795,6 @@ Sur ces montants, le soutien à la production d’électricité (énergies renou
 - le photovoltaïque post-moratoire (entre 13 et 25 Md€).
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 Le soutien à la production de biométhane représente de son côté environ 13 Md€ d’engagements à fin 2021, soit environ de 7 à 11 % du total.
 
@@ -15223,7 +14811,6 @@ Les restes à payer au titre des engagements pris avant fin 2021 se traduisent p
 La détermination des engagements et des dépenses induites sur l’ensemble de la durée d’engagement dépendent fortement de facteurs exogènes et incertains, notamment de l’évolution des prix de marché de l’électricité. Cette sensibilité est d’autant plus forte pour les filières dont les tarifs de soutien sont relativement proches des prix de marché (à l’inverse, le reste à payer relatif à la filière solaire pré-moratoire, très subventionnée, est relativement stable indépendamment du scénario retenu). Ainsi, une variation de 10 €/MWh à la hausse ou à la baisse des prix de marché sur la période 2022 à 2048 se traduit par une variation des restes à payer au titre des engagements pris jusqu’à fin 2021 pour le soutien aux énergies renouvelables électriques et à la cogénération en métropole d’environ 14,3 Md€, soit de l’ordre de 12 % des engagements restant à payer.
 
 <!-- p. 441 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 441 -->
 
 ##### ÉCHÉANCIER DES CRÉDITS DE PAIEMENT (HORS TITRE 2)
 
@@ -15259,7 +14846,6 @@ Totaux 5 500 000 000 67 000 000 117 000 000 471 000 000
 Les crédits de paiements estimés pour les exercices 2025, 2026 et au-delà correspondent à l’ouverture progressive de nouvelles tranches de capacité du mécanisme de soutien à l’hydrogène décarboné. il est prévu une montée en puissance du mécanisme jusqu’en 2030.
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -15289,7 +14875,6 @@ La programmation pluriannuelle de l’énergie fixe un objectif de 24,1 GW en 20
 En 2023, la programmation pluriannuelle de l’énergie prévoyait l’ouverture d’appels d’offres à hauteur de 1 850 MW par an, pour un coût de soutien de l’ordre de 1 500 M€ sur 20 ans. Suite à une faible souscription sur la première période d’appel d’offres de l’année 2023 (seulement 40MW, du fait de non conformités importantes), un appel d’offres supplémentaire a été ouvert durant cette année. Un volume additionnel de 800 MW de nouveaux contrats est également attendu dans le cadre de l’arrêté tarifaire en vigueur, dont les conditions d’éligibilité seront restreintes afin de le réserver aux projets citoyens ou sous contraintes aéronautiques.
 
 <!-- p. 443 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 443 -->
 
 Compte tenu des perspectives les plus récentes de prix de marché de l’énergie, les charges prévisionnelles au titre de 2024 estimées par la Commission de régulation de l’énergie dans sa délibération du 13 juillet 2023 deviennent négatives sur la sous- action « Éolien terrestre » en 2024 à hauteur de -2 963,2 M€. Il n’y a donc pas de crédits sur cette sous-action en 2024.
 
@@ -15318,7 +14903,6 @@ En 2022, la programmation pluriannuelle de l’énergie prévoit l’attribution
 Si les charges prévisionnelles estimées par la Commission de régulation de l’énergie sont positives pour cette sous-action (+597,9 M€), compte tenu d’un montant global de charges négatives sur l’action 9, les crédits inscrits sont nuls pour cette sous-action.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -15341,7 +14925,6 @@ Selon la délibération de la Commission de régulation de l’énergie du 13 ju
 Les charges prévisionnelles estimées par la Commission de régulation de l’énergie sont négatives sur la sous-action « Autres énergies » en 2024 à concurrence de –280,2 M€. Il n’y a donc pas de crédits inscrits sur cette sous-action pour 2024.
 
 <!-- p. 445 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 445 -->
 
 #### ACTION (14,2 %)
 
@@ -15377,7 +14960,6 @@ Au 31 mars 2023, 551 installations produisent du biométhane valorisé par injec
 Dans sa délibération en date du 13 juillet 2023, la Commission de régulation de l’énergie indique, sur la base des déclarations des fournisseurs de gaz naturel, que « 24 fournisseurs ont prévu d’acheter 12,4 TWh de biométhane provenant de 807 installations en 2024, pour un coût d’achat total de 1 492,8 M€. Le coût d’achat unitaire moyen prévisionnel de l’énergie produite est de 120,8 €/MWh, soit une augmentation de +11,4 €/MWh par rapport au coût d’achat unitaire constaté pour 2022 (109,4 €/MWh). Les acheteurs prévoient ainsi une multiplication par 1,2 du nombre d’installations soutenues entre le 31 décembre 2023 et le 31 décembre 2024, qui se traduit par une multiplication par 1,3 du volume injecté »
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 Les charges prévisionnelles au titre de 2024 correspondant au soutien à l’injection de biométhane sont évaluées par la Commission de régulation de l’énergie, sur la base des déclarations des fournisseurs de gaz naturel, à 875,5 M€. Le montant des charges évaluées correspond ainsi à une prévision de production de l’ordre de 11,9 TWh en 2023, soit le dépassement de la production cible visée pour l’année 2023 par la programmation pluriannuelle de l’énergie (6 TWh). La réalisation de cette prévision en nette hausse, qui repose sur les déclarations des opérateurs, demeure toutefois incertaine au regard du taux de chute des projets et de la date de mise en service effective des installations. Le présent projet annuel de performances retient ainsi une prévision de production inférieure, égale à 8,9 TWh en 2023, qui apparaît plus réaliste au regard du nombre d’installations actuellement en service et de la probabilité de réalisation des projets en cours de développement (voir l’indicateur 2.2 ci-dessus). Il n’en reste pas moins que cette prévision s’inscrit dans un contexte de forte accélération des demandes de contrats d’obligation d’achat en 2019 et 2020 pour un nombre d’installations d’injection de biométhane très supérieur au rythme de la programmation pluriannuelle de l’énergie.
 
@@ -15405,7 +14987,6 @@ Plus précisément, les charges liées à la production d’électricité dans l
 - des surcoûts de production d’électricité à partir des installations appartenant aux opérateurs historiques. Les surcoûts de production supportés par EDF Systèmes énergétiques insulaires (EDF SEI), Électricité de Mayotte (EDM) et Eau et Électricité de Wallis-et-Futuna (EEWF) et donnant lieu à compensation sont calculés comme l’écart entre le coût de production « normal et complet pour le type d’installation de production considérée dans cette zone » et la part production du tarif réglementé de vente. Le coût de production normal et complet est calculé annuellement à partir des coûts constatés dans la comptabilité appropriée des opérateurs ;
 
 <!-- p. 447 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 447 -->
 
 - des surcoûts d’achat d’électricité dans le cadre de contrats conclus entre les producteurs tiers et les fournisseurs historiques, qu’ils relèvent de l’obligation d’achat (arrêtés tarifaires et appels d’offre) ou du gré à gré. Les surcoûts d’achat sont calculés comme l’écart entre le prix auquel le fournisseur historique achète l’électricité à un producteur tiers et la part « production » du tarif réglementé de vente.
 
@@ -15448,7 +15029,6 @@ Plus précisément, la sous-action « Soutien à la transition énergétique da
 Le total de cette sous-action s’élève au total à 1 054,1 M€ pour l’année 2024.
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -15484,7 +15064,6 @@ Conformément à la programmation pluriannuelle de l’énergie d’avril 2020, 
 Cette action assure également la compensation des coûts au titre des autres moyens thermiques, notamment le gaz de mine et certaines installations de production de pointe fonctionnant au diesel.
 
 <!-- p. 449 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 449 -->
 
 <!-- tableau id=p449-t157 pages=449 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15528,7 +15107,6 @@ Cette dépense correspond au financement des appels d’offres prévus par l’a
 <!-- /tableau -->
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 #### SOUS-ACTION
 
@@ -15568,7 +15146,6 @@ Les opérateurs peuvent bénéficier de la prise en charge d’une partie de leu
 Les charges prévisionnelles à compenser en 2024 évaluées par la Commission de régulation de l’énergie pour les contributions aux fonds de solidarité logement s’élèvent à 26,7 M€.
 
 <!-- p. 451 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 451 -->
 
 #### SOUS-ACTION
 
@@ -15606,7 +15183,6 @@ Ce montant compense deux dispositifs sociaux :
 Cette action assure le financement de frais divers associés aux missions de service public de l’énergie. Ces frais, détaillés ci-dessous, représentent des recettes totales évaluées à 56,5 M€ en 2024. Seule la sous-action 15.02 – Frais d’intermédiation a des charges prévisionnelles positives (+0,4 M€).
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p452-t175 pages=452 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15635,7 +15211,6 @@ Enfin, la CRE considère qu’elle n’a pas à prendre en compte de défauts de
 Les charges prévisionnelles totales pour la sous-action « Frais financiers et gestion des contrats » sont ainsi négatives à hauteur de -12,7 M€ pour l’année 2024. Il n’y a donc pas de crédits inscrits sur cette sous-action pour 2024.
 
 <!-- p. 453 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 453 -->
 
 #### SOUS-ACTION
 
@@ -15660,7 +15235,6 @@ Ces nouvelles dispositions n’engendrent en principe pas de dépenses nouvelles
 La prévision de dépenses au titre de la sous-action 15-03 est donc nulle pour l’année 2024.
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 #### ACTION (35,0 %)
 
@@ -15698,7 +15272,6 @@ La prévision de dépense sur l’action 17 s’élève à 1,854 Md€ pour l�
 En complément de la baisse de taxes (accise sur l’électricité, ex-TICFE) au minimum communautaire, pour tous les consommateurs sauf ceux qui bénéficient déjà de taux très réduits ou d’une exonération (très gros consommateurs), le bouclier tarifaire pour l’électricité comportait, en 2022 comme en 2023, une limitation de la hausse des tarifs destinés aux consommateurs éligibles aux TRVe (dont les consommateurs en Corse et outre-mer), qu’ils soient clients des fournisseurs historiques ou des fournisseurs alternatifs. En 2023, « l’amortisseur électricité » est venu compléter la palette des aides aux consommateurs d’électricité, pour les collectivités, PME ou assimilées et TPE ou assimilées non éligibles aux tarifs réglementés de vente, en s’appuyant sur l’encadrement temporaire de crise et de transition (TCTF) établi par la Commission européenne.
 
 <!-- p. 455 -->
-<!-- entete-page: PLF 2024 Justification au premier euro Service public de l'énergie Programme n° 345 455 -->
 
 Afin que tous les fournisseurs puissent répercuter à leurs clients les effets des aides sur l’électricité, les lois de finances successives ont prévu une compensation par l’État, au titre des charges de service public de l’énergie, des pertes que les fournisseurs subiraient.
 
@@ -15719,7 +15292,6 @@ Le bouclier tarifaire a été étendu aux logements chauffés par un chauffage c
 Le bouclier individuel a été reconduit en 2023 par la LFI 2023 en limitant la hausse des TRVg à 15 % jusqu’à leur terme au 1er juillet 2023. Le bouclier collectif a été reconduit pour 2023 par le décret 2022-1762 du 30 décembre 2022.
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Service public de l'énergie Programme n° 345 Justification au premier euro PLF 2024 -->
 
 Compte tenu de la baisse des prix sur les marchés de gros, le dispositif pour les particuliers et copropriétés en contrat direct n’a pas été reconduit après le 1er juillet 2023. Seule l’aide pour les contrats pluriannuels signés à un prix très élevé au second semestre 2022 pour les ménages chauffés collectivement au gaz sera reconduite en 2024, pour un montant évalué à 300 M€.
 
@@ -15761,7 +15333,6 @@ Il est envisagé d’apporter un soutien à la production sur une durée de 10 �
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -15786,7 +15357,6 @@ En matière de crédits de fonctionnement et d’investissement nécessaires au 
 - la mise en œuvre des obligations de réduction de la consommation d’énergie finale dans les bâtiments à usage tertiaire prévue par le décret n° 2019-771 du 23 juillet 2019 fixant une obligation d’au moins 40 % de réduction en 2030, 50 % en 2040 et 60 % en 2050 par rapport à 2010 et la mise en œuvre de la circulaire de la Première ministre du 8 février 2023 relative à la nouvelle doctrine d’occupation des immeubles tertiaires de l’État impliquant la transformation des espaces de travail mis à disposition des agents.
 
 <!-- p. 459 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation stratégique mobilité durables Programme n° 217 459 -->
 
 En matière de performance, le programme poursuit les priorités suivantes :
 
@@ -15807,7 +15377,6 @@ En matière de performance, le programme poursuit les priorités suivantes :
 ##### INDICATEUR 1.2 : Efficience de la fonction achat
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -15836,7 +15405,6 @@ Ces actions de sensibilisation et de mobilisation des agents portent sur :
 - l’incitation à réduire l’empreinte numérique avec un accompagnement des agents.
 
 <!-- p. 461 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Objectifs et indicateurs de performance mobilité durables Programme n° 217 461 -->
 
 Concernant le fonctionnement des services, les actions de long cours déjà entamées les années précédentes seront poursuivies et renforcées :
 
@@ -15896,7 +15464,6 @@ Source des données :
 L’intégration de 17 nouveaux bâtiments, courant 2023, dans le périmètre immobilier du programme 217 conduira à accroître les dépenses d’exploitation-maintenance d’environ 800 k€ en 2024, ce qui porte l’estimation de la valeur de l’indicateur à 72,46 € du m².
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Objectifs et indicateurs de performance PLF 2024 -->
 
 Dans le même temps, des réflexions de rationalisation des sites occupés sont initiés afin d’inverser cette tendance haussière pour établit la valeur finale de l’indicateur à 68,05 € du m², soit une projection considérée comme maximale à 4 M€ en exploitation-maintenance, 2,6 M€ en entretien courant des bâtiments et 3,2 M€ en nettoyage.
 
@@ -15939,7 +15506,6 @@ Les données nécessaires au calcul de l’indicateur sont extraites de l’appl
 La direction des achats de l’État (DAE) n’a pas encore défini les objectifs.
 
 <!-- p. 463 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 463 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -15979,7 +15545,6 @@ La direction des achats de l’État (DAE) n’a pas encore défini les objectif
 <!-- /tableau -->
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p464-t194 pages=464 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : CRÉDITS DE PAIEMENTS
@@ -16014,7 +15579,6 @@ La direction des achats de l’État (DAE) n’a pas encore défini les objectif
 <!-- /tableau -->
 
 <!-- p. 465 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 465 -->
 
 <!-- tableau id=p465-t227 pages=465 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -16044,7 +15608,6 @@ La direction des achats de l’État (DAE) n’a pas encore défini les objectif
 <!-- /tableau -->
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p466-t225 pages=466 lignes="LFI 2023|PLF 2024" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE POUR 2023 ET 2024
@@ -16075,7 +15638,6 @@ La direction des achats de l’État (DAE) n’a pas encore défini les objectif
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Présentation des crédits et des dépenses fiscales mobilité durables Programme n° 217 467 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -16102,7 +15664,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 <!-- /tableau -->
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -16137,7 +15698,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses f
 Les transferts affectant le titre 2 sont détaillés ci-dessous dans les sections relatives aux transferts en crédits et en ETPT.
 
 <!-- p. 469 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 469 -->
 
 <!-- tableau id=p469-t136 pages=469 -->
 - **Titre** : TRANSFERTS EN CRÉDITS
@@ -16172,7 +15732,6 @@ Les transferts affectant le titre 2 sont détaillés ci-dessous dans les section
 <!-- /tableau -->
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p470-t136 pages=470 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -16223,7 +15782,6 @@ En 2024, le programme 217 connaîtra une évolution de son plafond d’emplois d
 - le solde des mesures de périmètre et de transferts d’emplois établi à -277,2 ETPT.
 
 <!-- p. 471 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 471 -->
 
 Dans le détail, le plafond d’emplois du programme 217 est construit comme suit :
 
@@ -16256,7 +15814,6 @@ Le schéma d’emplois 2024 est fixé à +250 ETP. Après prise en compte des h
 - le transfert d’1 ETPT depuis l’action 13 « personnels œuvrant pour la politique de l’eau et de la biodiversité » vers l’Office français de la biodiversité (programme 113) en complément du transfert des laboratoires d’hydrobiologie en 2023 ;
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 - le transfert d’1 ETPT depuis l’action 7 « Pilotage, support, audit et évaluations » vers le programme 354 (Administration territoriale de l’État) du ministère de l’intérieur et des outre-mer dans le cadre d’une convention départementale sur la gestion des systèmes informatiques entre la direction régionale de l’environnement, de l’aménagement et du logement de Bretagne et les services interministériels départementaux des systèmes d’information et de communication (SIDSIC).
 
@@ -16303,7 +15860,6 @@ En 2024, il est prévu 3 459 ETP en entrées dont 2 498 ETP de recrutemen
 1 290 entrées sont prévues pour la catégorie B à la date moyenne du 13/07/2024 ;
 
 <!-- p. 473 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 473 -->
 
 925 entrées sont prévues pour la catégorie C à la date moyenne du 16/07/2024.
 
@@ -16343,7 +15899,6 @@ Les services régionaux comprennent : les effectifs des services régionaux et
 Les services départementaux comprennent : les effectifs des directions départementales interministérielles (DDI), des UD DREAL et des préfectures, hors emplois des services mis à disposition des collectivités territoriales.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 Les opérateurs comprennent : les doctorants de l’École nationale des travaux publics de l’État (ENTPE)
 
@@ -16380,7 +15935,6 @@ Les autres services ou entités comprennent : les effectifs des cabinets minist
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 475 -->
 
 <!-- tableau id=p475-t136 pages=475 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -16447,7 +16001,6 @@ Enfin, en application de l’article 10-III de la loi n° 2009-1291 du 26 octob
 <!-- /tableau -->
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 En 2024, le coût de l’augmentation de la valeur du point d’indice de la fonction publique de 1,5 % à compter du 1er juillet 2023 est évalué à 10 M€ HCAS.
 
@@ -16470,7 +16023,6 @@ La rubrique « Rebasage de dépenses au profil atypique – hors GIPA » compr
 <!-- /tableau -->
 
 <!-- p. 477 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 477 -->
 
 <!-- tableau id=p477-t136 pages=477 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -16516,7 +16068,6 @@ Mesures du rendez-vous salarial 2023 :
 - Mesures dites « bas de grille » en faveur principalement des catégories C et B (0,7 M€).
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p478-t136 pages=478 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -16533,7 +16084,6 @@ Mesures du rendez-vous salarial 2023 :
 <!-- /tableau -->
 
 <!-- p. 479 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 479 -->
 
 ### Dépenses pluriannuelles
 
@@ -16571,7 +16121,6 @@ L’évaluation des restes à payer à couvrir au 31 décembre 2023 s’élève 
 L’échéancier ci-dessus précise le rythme de mobilisation des CP nécessaires à la couverture de ces engagements.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -16611,7 +16160,6 @@ Les crédits hors titre 2 sont inscrits sur huit sous-actions, permettant de con
 - moyens consacrés à l’ENTPE et à l’ENPC.
 
 <!-- p. 481 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 481 -->
 
 <!-- tableau id=p481-t157 pages=481 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -16660,7 +16208,6 @@ Enfin, le poste « Autres contentieux » couvre quatre domaines :
 - les sommes mises à la charge de l’État par les juridictions administratives au titre des frais de justice irrépétibles (article L. 761-1 du code de justice administrative).
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p482-t154 pages=482 -->
 - **Titre** : SOUS-ACTION 2 « FONCTIONNEMENT DE L’ADMINISTRATION CENTRALE ET DES SERVICES RATTACHÉS » (17 233 195 € EN AE ET 18 456 198 € EN CP)
@@ -16707,7 +16254,6 @@ Cette sous-action s’inscrit dans l’objectif d’exemplarité et de fonctionn
 <!-- /tableau -->
 
 <!-- p. 483 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 483 -->
 
 Cette sous-action revêt une double finalité :
 
@@ -16751,7 +16297,6 @@ La dotation investissements immobiliers de l’administration centrale permettra
 <!-- /tableau -->
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 La sous-action 4 : « Services numériques - Fonctionnement des infrastructures et évolution des systèmes d’informations » porte l’ambition numérique du ministère de la transition écologique et de la cohésion des territoires (MTECT) et du ministère de la transition énergétique (MTE), pionniers dans le lancement d’une transformation numérique d’ampleur de métiers fortement marqués par l’innovation, proches des préoccupations du citoyen et au cœur des priorités de l’action publique.
 
@@ -16790,7 +16335,6 @@ Le service de sécurité relève de la politique de sécurité des systèmes d�
 Le pôle ministériel poursuit ses actions de sécurisation des SI en accompagnant les services centraux et déconcentrés. Il améliore la résilience du portail d’authentification centralisé, maintient en conditions opérationnelles le service VPN, fournit les cartes agents pour les applications sensibles sur l’ensemble du pôle et protège les postes de travail par un antivirus qualifié.
 
 <!-- p. 485 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 485 -->
 
 En outre, le développement des plans de continuité et de reprise d’activité sur les infrastructures majeures et l’ensemble des services, avec la conduite de tests réguliers des dispositifs de résilience, seront des axes forts du plan d’actions sécurité 2024.
 
@@ -16838,7 +16382,6 @@ Il s’agit :
 <!-- /tableau -->
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 Cette sous-action permet le financement des politiques de ressources humaines, dans un contexte de réformes lourdes, concernant non seulement la formation initiale et continue, le recrutement et l’affectation des agents, le conseil aux services et aux agents, la gestion des cadres dirigeants et des personnels d’encadrement, la gestion des carrières, la gestion des filières, l’organisation du travail, l’accompagnement des agents concernés par les restructurations de service, le dialogue social mais également l’action sociale, avec des évolutions significatives sur la restauration collective ou le soutien aux familles, et la prévention des risques professionnels. Elle contribue aux objectifs fixés en matière de responsabilité sociale du ministère de la transition écologique et de la cohésion des territoires (MTECT), du ministère de la transition énergétique (MTE) et du secrétariat d’État à la mer, notamment dans l’emploi des travailleurs handicapés.
 
@@ -16865,7 +16408,6 @@ Les prestations d’action sociale et comités locaux d’action sociale (CLAS) 
 - aux expertises en matière de protection sociale complémentaire proposée aux agents du pôle ministériel, ainsi qu’à la participation ministérielle due à l’organisme de protection sociale complémentaire référencée (MGEN).
 
 <!-- p. 487 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 487 -->
 
 Le ministère finance également les activités de plusieurs associations nationales d’action sociale (Fédération nationale des associations sportives, culturelles et d’entraide - FNASCE, Comité de gestion des centres de vacances - CGCV, Comité d’aide sociale, Fédération nationale des anciens combattants et victimes de guerre - FNACE) ainsi que les frais de fonctionnement du Comité central d’action sociale (CCAS).
 
@@ -16917,7 +16459,6 @@ La dotation permet le financement des dépenses suivantes :
 Les crédits de cette sous-action sont destinés à contribuer au financement d’actions visant à structurer, coordonner et consolider les réseaux associatifs aux niveaux international, national, régional ou local.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 ##### Dépenses de fonctionnement
 
@@ -16968,7 +16509,6 @@ Au niveau international, la dotation est destinée à assurer la promotion à l�
 Les subventions versées par le programme 217 sont recensées, à la demande du Parlement, dans une annexe budgétaire retraçant l’effort financier de l’État en faveur des associations.
 
 <!-- p. 489 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 489 -->
 
 ##### SOUS-ACTION 7 « FONCTIONNEMENT COURANT DE L’IGEDD » DURABLE » (1 097 101 € EN AE ET EN CP)
 
@@ -17016,7 +16556,6 @@ Ces personnels sont répartis de façon analytique selon les différentes action
 - Infrastructures fluviales, portuaires et aéroportuaires (action 11) ;
 
 <!-- p. 490 -->
-<!-- entete-page: 490 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 - Entretien et exploitation du réseau routier national (action 12) ;
 
@@ -17063,7 +16602,6 @@ Les personnels œuvrant pour les politiques du programme « Affaires maritimes�
 Ces personnels sont répartis entre les budgets opérationnels de programme (BOP) par le responsable du programme « Affaires maritimes ».
 
 <!-- p. 491 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 491 -->
 
 En 2024, les 2 933 ETPT œuvrant à la mise en œuvre de ce programme tout en étant rattachés budgétairement au programme support du MTECT (programme 217, action 11) sont répartis selon les actions opérationnelles suivantes :
 
@@ -17113,7 +16651,6 @@ Le programme comprend les actions 01, 02 et 07 qui portent des ETPT :
 - enfin, l’action 07 « Gestion des milieux et biodiversité ».
 
 <!-- p. 492 -->
-<!-- entete-page: 492 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p492-t157 pages=492 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -17159,7 +16696,6 @@ Pour 2024, les personnels œuvrant pour les politiques du programme représenten
 <!-- /tableau -->
 
 <!-- p. 493 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 493 -->
 
 #### ACTION (9,0 %)
 
@@ -17202,7 +16738,6 @@ Pour 2024, les personnels œuvrant pour les politiques du programme représenten
 <!-- /tableau -->
 
 <!-- p. 494 -->
-<!-- entete-page: 494 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,5 %)
 
@@ -17238,7 +16773,6 @@ L’« effet décentralisation » sur le plafond autorisé d’emplois (PAE), 
 <!-- /tableau -->
 
 <!-- p. 495 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 495 -->
 
 #### ACTION (2,3 %)
 
@@ -17285,7 +16819,6 @@ Autorité administrative indépendante, la Commission nationale du débat public
 Elle organise des débats publics et des concertations préalables et veille à la participation et la bonne information du public, depuis l’engagement des études préliminaires jusqu’à l’ouverture de l’enquête publique sur des plans et programmes et certains projets d’infrastructures ou équipement d’intérêt national, ayant un impact sur l’environnement et fait réaliser, le cas échéant, des expertises complémentaires.
 
 <!-- p. 496 -->
-<!-- entete-page: 496 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 Par ailleurs, la CNDP gère une liste nationale de garants de la concertation (appel à candidatures, sélection, formation). A la demande du porteur d’un projet, plan ou programme relevant de l’évaluation environnementale, elle désigne un ou plusieurs garants chargés de veiller à la participation et à bonne information du public.
 
@@ -17318,7 +16851,6 @@ L’activité de la CNDP dépend de l’initiative des maîtres d’ouvrage ou d
 Des financements de débats publics par voie de fonds de concours sont prévus pour 2024 à hauteur de 7,5 M€.
 
 <!-- p. 497 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 497 -->
 
 #### ACTION (0,1 %)
 
@@ -17364,7 +16896,6 @@ Les dépenses de fonctionnement courant regroupent le matériel et les fournitur
 L’ACNUSA continue la modernisation de ses outils. En 2023, un effort important a été engagé pour la rénovation de deux logiciels de gestion du pôle juridique, et doit être prolongé en 2024. Calqués sur le logiciel Télérecours, ils permettent de simplifier la procédure (et ainsi de réduire les délais de traitement des dossiers) et de renforcer la sécurité juridique de la procédure. De plus, un logiciel doit être mis à la disposition du pôle technique afin de développer et d’approfondir les études de survols qui participent à la transparence des données mises à la disposition des parties prenantes des territoires. Par ailleurs, la maintenance d’autres outils numériques doit être assurée : Dilitrust, logiciel qui permet d’organiser le fonctionnement du collège, et le site internet, élément clé de la communication de l’Autorité, permettant d’assurer les missions d’information de l’ACNUSA et de garantir un accès simple à l’information.
 
 <!-- p. 498 -->
-<!-- entete-page: 498 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 ##### Frais de justice - Contentieux (100 000 € en AE et en CP) :
 
@@ -17400,7 +16931,6 @@ Instance indépendante aux analyses techniques approfondies et reconnues, la CRE
 Très impliquée dans les instances de coopération des régulateurs européens de l’énergie, elle étend cet engagement à l’international. Son expertise, son dynamisme et son ouverture lui ont permis d’adapter son fonctionnement pour accompagner le secteur énergétique dans l’ensemble des évolutions nécessaires pour prendre en compte les contextes économique et environnemental.
 
 <!-- p. 499 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 499 -->
 
 Pour 2024, le plafond d’autorisations d’emplois s’élève à 160 ETPT.
 
@@ -17435,7 +16965,6 @@ Les dépenses de fonctionnement courant regroupent les autres dépenses nécessa
 Les dépenses informatiques de la CRE représenteront en 2024 environ 24 % en AE et 16 % en CP du total des dépenses de fonctionnement. Elles sont en forte hausse en 2024 en raison de raison de contraintes de sécurité liées à la certification OSE (opérateur de services essentiels). En effet, cette certification OSE de la CRE implique des investissements dans le domaine des réseaux informatiques et des matériels (0,5 M€) détaillés comme suit :
 
 <!-- p. 500 -->
-<!-- entete-page: 500 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 - L’homologation de la CRE va entraîner une dépense de 0,3 M€ en 2024 et 0,2 M€ en 2025 ;
 
@@ -17469,7 +16998,6 @@ Les effectifs du Commissariat général au développement durable correspondent 
 <!-- /tableau -->
 
 <!-- p. 501 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Justification au premier euro mobilité durables Programme n° 217 501 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -17508,7 +17036,6 @@ Les subventions pour charges de service public et pour charges d’investissemen
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 502 -->
-<!-- entete-page: 502 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p502-t140 pages=502 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -17532,7 +17059,6 @@ Le schéma d’emplois pour les opérateurs rattachés au programme 217 est de +
 Les emplois hors plafond, financés par des ressources propres, concernent des CDD.
 
 <!-- p. 503 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 503 -->
 
 ## Opérateurs
 
@@ -17575,7 +17101,6 @@ Conseil d’administration (24 membres) :
 Contrôleur budgétaire : CBCM au MTECT (contrôle budgétaire a posteriori)
 
 <!-- p. 504 -->
-<!-- entete-page: 504 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLF 2024 -->
 
 ##### Perspectives 2024
 
@@ -17621,7 +17146,6 @@ En PLF 2024, le montant de la SCSP prévu par le programme 217 pour l’ENPC est
 À noter que pour continuer à consolider son modèle économique, l’école poursuit sa stratégie de développement de ses ressources propres dont le niveau (45 %) est élevé pour ce type d’établissement.
 
 <!-- p. 505 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 505 -->
 
 Enfin, l’ENPC bénéficiera en 2024 d’une subvention pour charges d’investissement de 6 M€ en AE et 0,6 M€ en CP afin de réaliser les travaux prévus à son SPSI et au CPER Île-de-France 2021-2027.
 
@@ -17657,7 +17181,6 @@ Les ingénieurs et docteurs formés à l’ENTPE sont en capacité de répondre 
 Dans les domaines de sa compétence, l’école mène des actions de recherche à travers cinq laboratoires de recherche propres ou communs à d’autres organismes dans lesquels travaille une centaine de doctorants. Elle participe à la diffusion des connaissances et conduit des actions internationales.
 
 <!-- p. 506 -->
-<!-- entete-page: 506 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLF 2024 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -17702,7 +17225,6 @@ Par ailleurs, l’ENTPE ouvrira à la rentrée universitaire 2023-2024 un bachel
 L’ENTPE a obtenu de nombreux financements dans le cadre des différents appels à projets (TIGRE, plan de relance, résilience et résilience 2). A ce jour, restent à réaliser quelques travaux sur la toiture du bâtiment C dans le cadre du plan de relance (fin des travaux prévus en octobre 2023) et les travaux des crédits obtenus dans le cadre de résilience 2 (155 600 €) sont en cours d’achèvement. Dans le cadre de la finalisation en cours du contrat de plan État-Région AURA 2021-2027 (qui a pris du retard), l’ENTPE poursuivra l’amélioration énergétique de ses bâtiments.
 
 <!-- p. 507 -->
-<!-- entete-page: PLF 2024 Conduite et pilotage des politiques de l'écologie, du développement et de la Opérateurs mobilité durables Programme n° 217 507 -->
 
 <!-- tableau id=p507-t180 pages=507 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -17749,7 +17271,6 @@ Enfin, l’ENTPE bénéficiera en 2024 d’une subvention pour charges d’inves
 (1) LFI et LFR le cas échéant
 
 <!-- p. 508 -->
-<!-- entete-page: 508 Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durables Programme n° 217 Opérateurs PLF 2024 -->
 
 En 2024, l’ENTPE bénéficie d’un schéma d’emploi de +2 ETP qui se justifie par la nécessité de mettre en œuvre le COP 2021-2025 dans un environnement concurrentiel national et international. En outre, afin de permettre l’ouverture d’un bachelor à la rentrée 2023, l’ENTPE bénéficiera d’un transfert de 12 ENTPT en provenance de l’ENTE. le plafond d’emplois de l’école s’élèvera ainsi à 185 ETPT.
 
@@ -17764,7 +17285,6 @@ Les emplois hors plafond s’élèveront à 35 ETPT. Financés par des ressour
 ##### MINISTRE CONCERNÉ : CHRISTOPHE BÉCHU, MINISTRE DE LA TRANSITION ÉCOLOGIQUE ET DE LA COHÉSION DES TERRITOIRES
 
 <!-- p. 510 -->
-<!-- entete-page: 510 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -17791,7 +17311,6 @@ Le fonds vert continuera en 2024 à soutenir des projets concrets dans les terri
 De manière transversale, les trois actions comporteront des aides à l’ingénierie afin de soutenir les collectivités qui en ont le plus besoin, soit en amont de la définition de leurs projets, soit à l’appui des projets, par exemple pour identifier les mesures les plus adaptées à leur transition écologique.
 
 <!-- p. 511 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Présentation stratégique Programme n° 380 511 -->
 
 La déconcentration des attributions du fonds vert sera conservée comme principe de fonctionnement. Au niveau local, la mise en œuvre déconcentrée relève de la responsabilité des préfets de région et des préfets de département, en lien avec les opérateurs de l’État (agences de l’eau et ADEME), fortement mobilisés dès l’année 2023. Le recours à la plateforme « Aides-territoires », qui a permis de faciliter le processus de demande, de mettre à disposition des services instructeurs les informations utiles et d’accompagner le déploiement du dispositif, sera conservé.
 
@@ -17814,7 +17333,6 @@ Une exploitation des données relatives aux projets, complété par un retour d�
 ##### INDICATEUR 3.2 : Surface de friches recyclées par million d'euros dépensé
 
 <!-- p. 512 -->
-<!-- entete-page: 512 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Objectifs et indicateurs de performance PLF 2024 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -17849,7 +17367,6 @@ Méthodologie : Les données seront transmises par les préfectures, à partir 
 La cible d’un effet de levier de 4, reprise pour 2024, tient compte de la nouveauté du dispositif sans réduire l’ambition en termes d’impact environnemental. Le ratio de 4 est retenu comme cible afin d’encourager par ailleurs les investissements des autres financeurs dans les projets portés par les collectivités. A titre de comparaison, l’effet de levier cible de la dotation de soutien à l’investissement local (DSIL) est de 4,5, celui de la dotation de soutien à l’investissement des départements (DSID) de 4 et celui de la dotation d’équipement des territoires ruraux (DETR) de 3,5.
 
 <!-- p. 513 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Objectifs et indicateurs de performance Programme n° 380 513 -->
 
 #### OBJECTIF 2 – Rénovation énergétique
 
@@ -17892,7 +17409,6 @@ Le seuil d’éligibilité des dossiers sera fixé parallèlement à 40 % d’�
 <!-- /tableau -->
 
 <!-- p. 514 -->
-<!-- entete-page: 514 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Objectifs et indicateurs de performance PLF 2024 -->
 
 Précisions méthodologiques
 
@@ -17931,14 +17447,12 @@ Méthodologie : L’indicateur traduit la surface de friche recyclée pour un m
 Les cibles fixées correspondent à une première application de l’indicateur, qui vise à traduire l’efficience de la dépense en matière de recyclage foncier. Il pourrait donc évoluer selon la première année d’application.
 
 <!-- p. 515 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Objectifs et indicateurs de performance Programme n° 380 515 -->
 
 Cette cible est à mettre en perspective : elle correspond à un équilibre entre un objectif de recyclage d’une surface importante de friches, d’une part, et un objectif plus qualitatif visant à recycler des friches à enjeu pour le développement urbain mais plus complexes (travaux de dépollution, démolition, remise en état…), avec un coût de recyclage plus élevé.
 
 La cible est en cohérence avec l’indicateur 3.1 – surface de friches recyclées, dont la cible s’élève à 1200 hectares et l’enveloppe à priori consacrée au recyclage des friches en 2024.
 
 <!-- p. 516 -->
-<!-- entete-page: 516 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -17975,7 +17489,6 @@ La cible est en cohérence avec l’indicateur 3.1 – surface de friches recycl
 <!-- /tableau -->
 
 <!-- p. 517 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Présentation des crédits et des dépenses fiscales Programme n° 380 517 -->
 
 <!-- tableau id=p517-t227 pages=517 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -18011,7 +17524,6 @@ La cible est en cohérence avec l’indicateur 3.1 – surface de friches recycl
 <!-- /tableau -->
 
 <!-- p. 518 -->
-<!-- entete-page: 518 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -18035,7 +17547,6 @@ La cible est en cohérence avec l’indicateur 3.1 – surface de friches recycl
 La mesure « Stratégie nationale biodiversité 2030 », suivie en 2023 sur le programme 380, sera poursuivie en 2024 au sein du programme 113 « Paysages, eau et biodiversité ». La maquette budgétaire du programme 380 n’est toutefois pas modifiée à ce stade de manière à continuer à suivre la consommation des crédits de paiements issus des autorisations d’engagement 2023.
 
 <!-- p. 519 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 519 -->
 
 ### Dépenses pluriannuelles
 
@@ -18071,7 +17582,6 @@ La mesure « Stratégie nationale biodiversité 2030 », suivie en 2023 sur le
 <!-- /tableau -->
 
 <!-- p. 520 -->
-<!-- entete-page: 520 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 
@@ -18115,7 +17625,6 @@ L’afflux de dossiers en 2023 confirme le fort intérêt des collectivités (4�
 - Plus de 6 sur 10 incluent un changement de système de chauffage, dont 264 projets avec remplacement d’une chaudière au fioul.
 
 <!-- p. 521 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 521 -->
 
 ###### Contribution au plan de rénovation des écoles
 
@@ -18140,7 +17649,6 @@ Pour 2024, l’objectif est de soutenir financièrement des dossiers déposés e
 Ces soutiens financiers s’inscriront en complémentarité du fonds économie circulaire déjà fortement mobilisé pour soutenir les autres mesures dédiées à l’économie circulaire (telles que la prévention, le recyclage, le développement des combustibles solides de récupération…), qui accompagnera principalement la mise en œuvre du tri à la source et la valorisation des biodéchets produits par les activités économiques.
 
 <!-- p. 522 -->
-<!-- entete-page: 522 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 ##### Éclairage public
 
@@ -18174,7 +17682,6 @@ La reconduction du dispositif et l’évolution de ses critères de sélection e
 En réponse à la fréquence plus soutenue et à l’augmentation de l’intensité de certaines catastrophes naturelles, l’action « adaptation des territoires au changement climatique » accompagne les collectivités dans leurs projets de prévention, en prenant en compte la diversité des risques selon les territoires (inondations, cyclones, incendies, risques de montagnes) ainsi que la gestion du recul du trait de côte). Cette action doit permettre d’accélérer l’adaptation des territoires particulièrement exposés. Elle soutient les collectivités territoriales dans leurs efforts d’équipement et d’aménagement contribuant à protéger les biens et les personnes. Une partie des crédits de l’action sera consacrée à des aides aux diagnostic et à l’ingénierie.
 
 <!-- p. 523 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 523 -->
 
 <!-- tableau id=p523-t157 pages=523 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18211,7 +17718,6 @@ La montée en charge des collectivités gémapiennes, gestionnaires de digues, v
 Le fonds vert apporte un soutien financier pour permettre aux collectivités de montagne d’assurer les actions de prévention face aux risques en montagne, en particulier des risques d’origines glaciaire et périglaciaire (crues/laves torrentielles, avalanches, chutes de blocs…).
 
 <!-- p. 524 -->
-<!-- entete-page: 524 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 Début août 2023, le nombre de dossiers déposés s’élève à 106 pour un total de dépense de 70,6 millions d’euros et 41,5 millions d’euros d’aide demandée. A date, 53 dossiers ont été acceptés pour un montant total de 22,4 millions d’euros et un montant d’aide attribuée de 7 millions d’euros. Le massif alpin est le plus représenté dans le nombre de candidatures, avec des dossiers qui concernent majoritairement des problématiques de chutes de blocs et de torrentiel. Le nombre de dossiers déposés relatifs aux risques d’origines glaciaire et périglaciaire a également augmenté progressivement en 2023.
 
@@ -18240,7 +17746,6 @@ A fin août 2023, le nombre de dossiers déposés s’élève à 33 pour un mont
 Pour l’adaptation au recul du trait de côte, le fonds vert doit financer prioritairement des actions déployées dans le cadre de projets partenariaux d’aménagement (PPA) engagés sur les territoires littoraux exposés, pour garantir la cohérence de l’action et du programme. L’année 2024 portera ainsi notamment sur la concrétisation opérationnelle et financière des études et actions partagées au sein des PPA signés en 2023.
 
 <!-- p. 525 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 525 -->
 
 La mobilisation d’acteurs variés dans la mise en œuvre de cette mesure permettra l’inscription des territoires dans une trajectoire d’anticipation globale et de long-terme (2 à 3 ans pour les études puis 2 à 10 ans pour les premiers travaux).
 
@@ -18265,7 +17770,6 @@ En réaction aux vagues de chaleur observées depuis 2022, la mesure « renatur
 Sont éligibles à cette mesure les actions de renaturation des sols, de végétalisation des bâtiments et équipements publics ou de restauration des milieux aquatiques/humides. Le financement porte prioritairement sur les opérations conduisant à la réalisation de travaux de renaturation mais peut aussi subventionner les études de diagnostic territorial et de stratégie de résilience, ainsi que les études pré-opérationnelles qui conduisent à la mise en œuvre des solutions fondées sur la nature.
 
 <!-- p. 526 -->
-<!-- entete-page: 526 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 Au-delà de la mitigation des effets du changement climatique, la présence de nature en ville apporte de nombreux co-bénéfices environnementaux et sociaux qui en font un levier d’action polyvalent vis-à-vis des politiques publiques prioritaires de l’aménagement :
 
@@ -18300,7 +17804,6 @@ Dans le cadre du Fonds pour l’accélération de la transition écologique, l�
 Le développement d’une offre d’ingénierie lisible et facilement mobilisable sera ainsi un élément clé de la réussite de l’accélération de la transition écologique des territoires.
 
 <!-- p. 527 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 527 -->
 
 Par ailleurs, indépendamment de cette enveloppe d’ingénierie d’animation et de planification, les préfets peuvent financer, de manière transversale et dans le cadre de chacune des mesures du Fonds vert, les prestations d’ingénierie et d’études indispensables à la réalisation des projets éligibles, pour les collectivités qui en ont besoin.
 
@@ -18338,7 +17841,6 @@ La programmation du Cerema prévoit ainsi le développement et le déploiement d
 Cette action permettra le soutien à des projets de sobriété en matière de mobilité (parking-relais, covoiturage, etc.), en matière foncière (renouvellement des friches) ou encore l’accompagnement des collectivités territoriales dans le déploiement des zones à faibles émissions (ZFE). Visant le même objectif d’amélioration du cadre de vie, cette action portera par ailleurs la poursuite de la restructuration des locaux d’activité engagée dans le cadre de la relance, le soutien aux autorités organisatrices de la mobilité en milieu rural et le financement du programme « Territoires d’industries ». Une partie des crédits de l’action sera consacrée à des aides aux diagnostic et à l’ingénierie.
 
 <!-- p. 528 -->
-<!-- entete-page: 528 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p528-t157 pages=528 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -18377,7 +17879,6 @@ L’année 2024 sera cruciale en particulier pour la trentaine de collectivités
 Le fonds vert prolonge le soutien au recyclage des friches mis en place dans le cadre du plan de France relance (programme 362) sur la période 2021-2022, pour répondre aux objectifs de redynamisation des territoires et de maîtrise de l’étalement urbain, en cohérence avec la trajectoire du « zéro artificialisation nette ». Chaque année, la France consomme en effet en moyenne 20 000 ha d’espaces naturels, agricoles ou forestiers, alors que le Cerema estime que les friches représentent un stock de 170 000 ha.
 
 <!-- p. 529 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 529 -->
 
 Toutefois, la réutilisation de friches s’accompagne le plus souvent d’un surcoût. Les opérations de recyclage de friches ou de foncier déjà artificialisés impliquent en effet le plus souvent des coûts supplémentaires de démolition, de dépollution ou de restructuration entraînant également des délais plus longs et des risques plus importants. Ces coûts ne peuvent généralement pas être compensés par les recettes de cession, en particulier en secteur détendu. Le fonds vert s’adresse ainsi aux projets d’aménagement de friches dont les bilans économiques restent déficitaires après prise en compte de toutes les autres subventions publiques et mobilisation des autres leviers d’équilibre. Afin d’être éligibles, les projets devront être suffisamment matures, avec l’identification du maître d’ouvrage, des conditions de maîtrise du foncier, la programmation urbaine de l’aménagement ou le projet de revitalisation économique, ainsi que le bilan économique de l’opération.
 
@@ -18396,7 +17897,6 @@ Dans le cadre des engagements pris le 14 juin 2022 en faveur de la transition é
 Le Fonds de restructuration des locaux d’activité, créé dans le cadre du Plan France Relance pour soutenir le tissu économique des territoires les plus fragiles, finance des actions locales de redynamisation des commerces de proximité, en prenant en charge jusqu’à 50 % des déficits d’opérations de restructuration immobilière nécessaires à l’installation de nouvelles activités. En effet, ces opérations qui visent généralement à réhabiliter un existant sont par nature coûteuses et complexes, générant des déficits. Il s’articule étroitement avec le programme de création des foncières de redynamisation (Banque des territoires) mais est ouvert aux opérateurs spécialisés et aux collectivités qui assurent la maîtrise d’ouvrage de projets de restructuration immobilière nécessaires à la redynamisation économique des centres-villes et quartiers fragiles. Le fonds doit également permettre aux porteurs de projets d’intégrer les exigences du développement durable dans leurs opérations (chantier respectueux de l’environnement - performance énergétique), en phases de conception, de réalisation et d’exploitation.
 
 <!-- p. 530 -->
-<!-- entete-page: 530 Fonds d'accélération de la transition écologique dans les territoires Programme n° 380 Justification au premier euro PLF 2024 -->
 
 Pour 2024, 25 M€ seront mobilisés pour le fonds de restructuration des locaux d’activité.
 
@@ -18421,7 +17921,6 @@ Le soutien en 2024 permettra de déployer massivement cette politique publique e
 Pour concrétiser cette ambition, il est nécessaire d’accompagner, à la fois en ingénierie et en investissement, les autorités organisatrices des mobilités rurales et leurs partenaires, dont les associations, dans le déploiement d’une offre de mobilité durable, innovante et solidaire.
 
 <!-- p. 531 -->
-<!-- entete-page: PLF 2024 Fonds d'accélération de la transition écologique dans les territoires Justification au premier euro Programme n° 380 531 -->
 
 Conformément aux annonces de la Première ministre relatives à France Ruralités le 15 juin 2023, il est prévu de mobiliser 30 millions d’euros pour 2024 au titre du fonds vert. Le fonds vert se donne ainsi pour ambition :
 

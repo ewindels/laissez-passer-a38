@@ -389,7 +389,6 @@ L’objectif national de dépenses d’assurance maladie (ONDAM)2 pour sa part, 
 \1. Notamment en raison du changement de périmètre de l’objectif de branche en 2006, qui intègre les régimes obligatoires de base de moins de 20 000 cotisants. 2. Sur le rapport de l’ONDAM avec l’objectif de branche, voir le rapport de la Cour sur la sécurité sociale de septembre 2005, p. 13-14.
 
 <!-- p. 17 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 supérieure de 669 M€3. La Cour estime que ce dépassement est plus important (cf. infra).
 
@@ -432,7 +431,6 @@ Le périmètre des soins de ville a aussi été modifié en 2005 : les médicame
 [^5]: 5 . Notamment par la transmission annuelle, au ministre et au Parlement, de propositions relatives à l’évolution de leurs charges et produits au titre de l’année suivante et aux mesures nécessaires pour atteindre l’équilibre prévu par le cadrage financier pluriannuel des dépenses d’assurance maladie. 6. Objectif des dépenses d’assurance maladie commun aux activités de médecine, de chirurgie, d’obstétrique et d’odontologie (ODMCO).
 
 <!-- p. 19 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 #### 2 – L’objectif des dépenses de soins de ville a été respecté en 2005 (tous régimes)
 
@@ -479,7 +477,6 @@ Selon les estimations de la CNAMTS, les économies sur les prescriptions des mé
 \9. La contribution forfaitaire est limitée à 50 € par an et par personne et à 1 € par jour et par personne. 10. Convention nationale des médecins généralistes et spécialistes du 12 janvier 2005, signée entre l’UNCAM et trois syndicats et approuvée par arrêté ministériel du 3 février 2005. 11. Voir chapitre V, II, A, p. 136.
 
 <!-- p. 21 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Ainsi, les objectifs d’économies prévues au moment de la fixation de l’objectif de soins de ville n’ont pas été entièrement atteints.
 
@@ -531,7 +528,6 @@ Ces dépenses diminuent de 1 % pour le régime général16. La poursuite de cet 
 [^13]: 13 . Le montant des dépenses remboursables correspond à celui des dépenses remboursées majoré du ticket modérateur. (Source CNAMTS). 14. Le tarif forfaitaire de responsabilité correspond à la base de remboursement maximale de médicaments figurant dans un même groupe de génériques. Il est décidé par le CEPS ou par les ministres concernés (art. L. 162-16 CSS). 15. Source : Outil de simulation partagé par le CEPS, le ministère, la CNAMTS, le LEEM, le GEMME et le GERS. 16. Voir chapitre V, II, D, p. 146.
 
 <!-- p. 23 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 c)  Les honoraires
 
@@ -582,7 +578,6 @@ Ce montant de 3 227 M€ se compose principalement de deux parties : les honorai
 \17. En 2005, selon la commission des comptes de la sécurité sociale du 8 juin 2006, le montant remboursé par le seul régime général, 2 426 M€, est en augmentation de 5,7 % par rapport à 2004 avec un effet volume supérieur à 5 %.
 
 <!-- p. 25 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 L’activité de soins (honoraires hors indemnités de déplacement) se répartit depuis 1992 en deux catégories de prestations : d’une part, des actes techniques cotés en AMI18 (actes médicaux infirmiers) tels les pansements, injections, poses de sonde ou prélèvements, d’autre part les soins de nursing cotés en AIS (actes de soins infirmiers), le plus souvent constitués des séances de soins infirmiers centrées sur la toilette (cotées AIS 3) mais aussi des gardes à domicile (AIS 13 ou 16). En 2002, a été créée la « démarche de soins infirmiers », cotée DI, pour un montant jusqu’à présent peu significatif de 4 M€ en 2004.
 
@@ -619,7 +614,6 @@ Cette politique a également nui à la teneur des négociations conventionnelles
 Face à la pression des organisations professionnelles, les pouvoirs publics ont par ailleurs octroyé des augmentations indirectes de rémunérations, non par la revalorisation des tarifs d’honoraires, mais par divers moyens indirects : revalorisation des frais de déplacement et des majorations, modification de la cotation des actes (augmentation du coefficient de la lettre-clef attachée à un acte) et surtout autorisation de dérogations à la règle générale du non cumul des actes (article 11 B de la NGAP)20. Pour les IDEL qui réalisent souvent plusieurs petits actes techniques au cours d’une même séance, l’octroi d’une dérogation entraîne mécaniquement une augmentation de la rémunération. C’est ce qui s’est produit lors de la refonte des actes techniques en 1999 qui a entraîné une croissance très forte de la quantité d’actes alors qu’on attendait une proportion accrue d’actes plus qualifiés.
 
 <!-- p. 27 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 b)  Une démographie mal maîtrisée
 
@@ -726,7 +720,6 @@ idel médecins population > 65 ans
 Par ailleurs, les quotas de formation des IDE fixés par la DGS en liaison avec la DHOS n’ont pas d’impact sur l’évolution des effectifs libéraux qui sont peu importants. Ceux-ci sont davantage influencés par la situation de l’emploi hospitalier dans les établissements : l’application des 35 heures et les départs en retraite qui ont créé une demande forte d’IDE dans les établissements expliquent par exemple la stabilité des effectifs des IDEL sur la période 2000-2003.
 
 <!-- p. 29 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 évolutions comparées
 
@@ -803,7 +796,6 @@ La négociation avec les IDEL a donc perdu tout intérêt jusqu’à ce que la C
 Aucun bilan comptable de l’OQN des IDEL, fixé et réalisé sur l’ensemble de la période d’application, n’a été établi. Les informations disponibles ne concernent que certains exercices et montrent une déconnexion totale entre les taux fixés et réalisés.
 
 <!-- p. 31 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Enfin, avec la parution de la loi sur la rénovation des outils conventionnels et la nouvelle convention de mars 2002 accordant d’importantes revalorisations, le dispositif de 1992 a été définitivement abandonné. La Cour a analysé dans son rapport de septembre 2005 les nouveaux outils conventionnels (ACBUS, CSP et CBP23). Bien qu’ils conduisent principalement à rémunérer en supplément la bonne application par les professionnels des dispositions obligatoires de leur nomenclature (démarche de soins infirmiers dans le CBP et suivi des personnes insulinodépendantes de plus de 75 ans dans le CSP), les contrats propres aux IDEL n’ont pas suscité leur adhésion : le dernier bilan disponible communiqué par la CNAMTS montre un très faible taux de signatures (3 % pour le CBP contre 40 % initialement ciblés).
 
@@ -840,7 +832,6 @@ Les signataires des protocoles de 1991 (Etat, caisse nationale d’assurance mal
 La conception de la DSI se situe au croisement de deux préoccupations d’actualité, l’une relative à la place des professions paramédicales dans le système de soins, l’autre au rôle des IDEL dans la prise en charge des personnes âgées dépendantes à domicile.
 
 <!-- p. 33 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 a)  La place des auxiliaires médicaux dans le système de soins
 
@@ -881,7 +872,6 @@ La réorganisation visée par les parties conventionnelles consiste donc à opé
 [^25]: 25 . L’article 4 du décret de compétences de 2002 précise le lien juridique de collaboration qui unit les infirmiers aux aides-soignants dans ce cas de figure. 26. Cette question essentielle et générale du partage du financement entre les soins et l’aide à la dépendance se pose également pour les SSIAD financés à 100 % par l’assurance maladie. Quant aux EHPAD, la tarification mise en place par la réforme de 1999 met à la charge de l’assurance maladie 100 % des charges infirmiers et 70 % des charges d’aides-soignants.
 
 <!-- p. 35 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Les critères qui permettent de distinguer les actes relevant de la dépendance ou de la maladie reposent soit sur la nature des actes (les actes élémentaires de la vie quotidienne ne requièrent qu’une aide), soit sur le caractère stabilisé ou non de l’état de dépendance. Faute d’un véritable consensus d’experts sur leur pertinence, ils ont été introduits de manière assez floue dans la fiche de diagnostic que doit établir l’infirmier au cours de la DSI.
 
@@ -926,7 +916,6 @@ Les difficultés de mise en place du dispositif et son échec actuel tiennent es
 \28. Les premières évaluations financières du plan de soins infirmiers réalisées par la CNAMTS en coordination avec la DSS reposaient uniquement sur les informations fournies par la FNI et aboutissaient à une économie générale très favorable qui entraînait une baisse de 16 % des actes AIS 3 (séances de soins infirmiers) soit une économie nette de 123 M€ (143 M€ d’économies pour un coût supplémentaire dû aux nouvelles prestations de 20 M€).
 
 <!-- p. 37 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 tâches et un partage de responsabilités inadéquat (le médecin doit en effet approuver la prescription faite par l’IDEL29).
 
@@ -973,7 +962,6 @@ Le reclassement des dépenses à l’intérieur de la ligne « établissements d
 \30. Voir deuxième partie, chapitre VI. 31. Secteur privé : établissements privés anciennement sous objectif quantifié national (OQN) ; secteur public : établissements publics et privés PSPH anciennement sous dotation globale (DG).
 
 <!-- p. 39 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p039-t146 pages=39 -->
 |  |
@@ -1019,7 +1007,6 @@ D’une part, le suivi de l’ONDAM réalisé dans le cadre de la CCSS est fond�
 D’autre part, les lignes régulées (rappelées précédemment page 32) correspondant aux objectifs de dépenses d’assurance maladie fixés par arrêtés (ODMCO, MIGAC, ODAM, OQN) font l’objet d’un suivi différent : il s’agit d’un suivi statistique particulier, expressément prévu par les textes (articles L. 162-22-2, L. 162-22-9, R. 162-41-4 et R. 162-42-2 du code de la sécurité sociale) et fondé :
 
 <!-- p. 41 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 -dans le secteur privé, sur les statistiques issues soit des caisses centralisatrices des paiements soit du SNIR-AM34 ;
 
@@ -1064,7 +1051,6 @@ b)  Les constats de dépassement faits par la CCSS en juin 2006
 Le montant total des dépenses afférentes aux établissements de santé réalisées en 2005 et figurant dans le rapport de la CCSS de juin 2006 est de 61 595 M€ ce qui représente un dépassement total très important de 669 M€ (soit +1,1 % de l’objectif fixé), inégalement réparti entre les deux secteurs d’établissements : +37 1M€ (soit +0,7 % de l’objectif) dans le secteur public et +298 M€ (soit +3,0 % de l’objectif) dans le secteur privé.
 
 <!-- p. 43 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 En revanche, par rapport au montant du dépassement estimé en septembre 2005 et ayant donné lieu à un rebasement pour 2006, le dépassement supplémentaire (« surdépassement ») de 2005 estimé en juin 2006, considéré globalement, semble modéré puisqu’il n’est que de 44 M€ (8 M€ dans le secteur public et 36 M€ dans le secteur privé) ce qui pourrait conduire à considérer, dans un premier temps, que le risque lié à une minoration de la base est faible pour l’exercice 2006. En réalité, il n’en est rien puisque ce « surdépassement » sera plus élevé.
 
@@ -1131,7 +1117,6 @@ L’objectif hospitalier 2005 a été fixé sur une base de dépenses sous-estim
 La mauvaise estimation de la base a été particulièrement significative pour 2005, en raison notamment d’un quatrième trimestre
 
 <!-- p. 45 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 2004 dont la très forte croissance a été constatée postérieurement à la construction de l’ONDAM 2005.
 
@@ -1176,7 +1161,6 @@ L’arbitrage ministériel rendu dans les arrêtés tarifaires du 30 juin 2005 a
 \36. En 2005, les économies prévues sont de 250 M€ pour les achats et de 130 M€ sur les assurés. En 2006, le montant d’économies prévues est de 1 269 M€ dont 560 M€ pour les achats et la gestion des hôpitaux et 180 M€ sur les assurés. Cet objectif paraît difficile à atteindre. 37. En 2005, la totalité de l’activité MCO était facturée à 100 % des tarifs nationaux dans le secteur privé et à 25 % des tarifs nationaux dans le secteur public (le reste étant financé par une dotation annuelle complémentaire, la DAC, fixée en début d’exercice). 38. Ainsi, dans les dépenses comptabilisées en réalisations 2005, les produits factura-bles en sus ont augmenté de 27,3 % par rapport à la base dans le secteur public.
 
 <!-- p. 47 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 b)  Des mesures nouvelles supplémentaires décidées en cours
 
@@ -1235,7 +1219,6 @@ Le surdépassement probable de 2005, l’extension de la part d’activité MCO 
 \3. Concernant la régulation des dépenses :
 
 <!-- p. 49 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 -clarifier le contenu, la présentation et le suivi comptable des « dépenses autres » dans la ligne « établissements de santé » ; - si la situation l’exige, prendre des mesures infra-annuelles d’ajustement selon des  modalités plus efficaces que celles qui ont été appliquées en 2005.
 
@@ -1291,7 +1274,6 @@ Structures financées par l'ONDAM
 L’art. L. 312-1 du CASF, modifié par la loi susvisée du 11 février 2005, donne une liste des établissements médico-sociaux en général, dont ceux s’adressant aux personnes mineures et majeures handicapées. Mais 40. Il s’agit de la contribution de solidarité pour l’autonomie (CSA) acquittée par les employeurs en compensation de l’abandon d’un jour férié par les salariés et de la contribution additionnelle au prélèvement social sur les revenus du patrimoine et des placements.
 
 <!-- p. 51 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 cela ne suffit pas à préciser les catégories d’établissements et de services entrant dans le champ de l’ONDAM-PH
 
@@ -1342,7 +1324,6 @@ Diverses constatations permettent cependant de douter de cet équilibre apparent
 -surtout, les modes de financement des établissements et services sont structurellement porteurs de dépassements. La plupart des établissements fonctionnent en prix de journée, ce qui est de nature à accroître les dépenses42. Les DDASS reçoivent en début d'exercice des enveloppes de dépenses limitatives mais, au final, les CPAM devront payer au vu des facturations. Dès lors, il est classique de constater que le nombre des journées est sous-estimé, ce qui conduira par la suite à un dépassement des dépenses autorisées pour ces établissements et à un supplément de dépenses pour l’assurance maladie.
 
 <!-- p. 53 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 b)   La réalité des coûts est largement inconnue
 
@@ -1383,7 +1364,6 @@ La définition du handicap donnée par la loi du 11 février 2005 (art. L. 114 d
 -la loi range parmi les structures relevant du sous-objectif PH ceux qui accueillent des adultes handicapés « quel que soit leur âge ». Outre que cette précision n'est pas compatible avec la nécessité, résultant de la loi organique relative aux LFSS d'individualiser un sous-objectif PH et un sous-objectif personnes âgées dans l'ONDAM, elle pose un problème reconnu par le législateur lui-même mais dont il a reporté le traitement. L'article 13 de la loi du 11 février 2005 dispose en effet que devront être supprimées dans un délai de cinq ans « les dispositions de la présente loi opérant une distinction entre les personnes handicapées en fonction de critères d'âge en matière (…) de prise en charge des frais d'hébergement ». Les enjeux financiers d’une telle suppression seront importants ;
 
 <!-- p. 55 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 -relèvent aussi du sous-objectif les structures accueillant « les personnes atteintes de pathologies chroniques », ce qui pose de nouveau le problème de la frontière avec le secteur sanitaire. La loi du 11 février 2005 avait sorti les unités de soins de longue durée (USLD) de l’enveloppe hospitalière pour les rattacher à la sphère des établissements médico-sociaux relevant de la CNSA. Mais la LFSS suivante est revenue provisoirement à la situation antérieure en laissant à l'administration jusqu'au 1er janvier 2007 pour élaborer le référentiel qui permettra, dans chaque région, à l'ARH et au préfet de répartir les capacités d'accueil et les crédits de chaque USLD entre le domaine de l'ONDAM-PH et celui des établissements de santé
 
@@ -1422,7 +1402,6 @@ L’ONDAM-PH pose de très nombreux problèmes, qu’il s’agisse de son mode d
 \43. Articles R. 314-26 et 314-122. 44. Voir sur ce sujet, le rapport public particulier de la Cour « La vie avec un handicap » de juin 2003.
 
 <!-- p. 57 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Il importe d’y remédier dans les meilleurs délais pour permettre à l’assurance maladie de connaître les dépenses qu’elle est appelée à financer.
 
@@ -1471,7 +1450,6 @@ Ces contributions, qui s’élèvent respectivement à 200 M€ et 600 M€, rep
 La progression continue du montant de la contribution au FCAATA 47 s’explique d’une part, par la conception extensive du périmètre des dépenses du fonds48, d’autre part, par l’absence d’autre source importante de financement. La contribution instaurée à compter du 5 octobre  2004 par la LFSS pour 2005 à la charge des entreprises dont les salariés bénéficient de l’allocation versée par le FCAATA est d’un rendement limité (68 M€ incluant le 4ème trimestre 2004). 45. Commission instituée par l’article L. 176-2 du code de la sécurité sociale. 46. Le taux net moyen des cotisations, de 2,185 %, a été porté à 2,285 % pour 2006. 47. La dotation de la branche AT-MP du régime général au FCATAA est portée à 700 M€ en 2006. 48. Voir le rapport de la Cour sur la sécurité sociale de septembre 2005, p. 76-77.
 
 <!-- p. 59 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 b)  L’évolution des prestations légales
 
@@ -1528,7 +1506,6 @@ La progression des prestations légales de retraite du régime général est sup
 Par ailleurs, le déficit de la branche retraite du régime général (1 876,3 M€), constaté pour la première fois depuis 1997, a entraîné une augmentation, de 17,8 M€ à 91,6 M€, des frais financiers payés par la CNAVTS à l’ACOSS, qui gère sa trésorerie.
 
 <!-- p. 61 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 L’augmentation de 77,9 % des charges de compensation généralisée est liée à un changement de méthode comptable : le déficit du régime des salariés agricoles (2 213 M€) est pris en compte en 2005 dans les charges de compensation et non plus sous la forme d’une contribution d’équilibre versée par la CNAVTS audit régime.
 
@@ -1596,7 +1573,6 @@ a)  Les prestations d’entretien (hors petite enfance)
 La base mensuelle des allocations familiales (BMAF), sur laquelle le niveau de la plupart des prestations familiales est indexé, a été revalorisée de 2,2 % au 1er janvier 2005. Les allocations familiales, le complément familial de même que l’allocation de rentrée scolaire ont varié respectivement de +2,2 %, +1,3 % et +0,8 %, ces écarts étant principalement dus à des facteurs démographiques de faible ampleur sur l’année et à l’évolution des ressources des parents pour le complément familial et l’allocation de rentrée scolaire.
 
 <!-- p. 63 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 b)  Les prestations spécifiques à la petite enfance
 
@@ -1637,7 +1613,6 @@ Par ailleurs, les dépenses relatives à l’allocation d’éducation spéciale
 \53. L’API est versée pendant une durée maximale de 12 mois (ou pour une durée plus longue mais limitée aux trois ans de l’enfant pour les parents isolés de très jeunes enfants) aux parents isolés dont les revenus sont très faibles. 54. Allocation renommée « allocation d’éducation de l’enfant handicapé » par la loi du 11 février 2005.
 
 <!-- p. 65 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 #### 2 – Une très forte augmentation des dépenses d’action sociale
 
@@ -1688,7 +1663,6 @@ Les ressources des régimes de base ont été principalement modifiées en 2005,
 -création d’un prélèvement additionnel de 0,3 % sur les revenus du capital (revenus du patrimoine et de placement) au profit de la nouvelle caisse nationale de solidarité pour l’autonomie (CNSA).
 
 <!-- p. 68 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 En outre, à la suite de l’adossement du financement du régime de retraite des industries électriques et gazières (IEG) aux régimes de droit commun, la CNAVTS reçoit, à partir de 2005 et pendant vingt ans, la fraction de la « soulte » relative aux activités régulées. Cette partie de la soulte est financée par la contribution tarifaire d’acheminement (CTA).
 
@@ -1764,7 +1738,6 @@ Par ailleurs, le montant des cotisations prises en charge par l’Etat diminue d
 \57. Pris en application de l’article 56 de la loi de finances.
 
 <!-- p. 70 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Enfin, la progression des transferts entre organismes de sécurité sociale a été de 10 % sous l’effet, d’une part, du versement à la CNAVTS en 2005 de la partie de la soulte des IEG correspondant aux activités régulées (287 M€) et, d’autre part, de l’augmentation des transferts en provenance du FSV (+733 M€).
 
@@ -1815,7 +1788,6 @@ L’évolution des produits et charges du FSV est retracé dans le tableau suiva
 \58. Le produit global de la taxe tabac pour le FFIPSA s’est ainsi élevé à 5 130,8 M€. En 2004, le BAPSA avait reçu 4 814 M€ de taxes tabac plus 775 M€ provenant de la C3S (soit un total de 5 589 M€). 59. Voir le rapport de la Cour sur les comptes de l’Etat, de mai 2006, p. 122. 60. Voir le rapport de la Cour sur les comptes de l’Etat  de mai 2006, page 256.
 
 <!-- p. 72 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p072-t186 pages=72 -->
 - **Titre** : En Md€
@@ -1888,7 +1860,6 @@ Le FRR s’est vu confier en 2005 la gestion financière d’une partie de la so
 Au 31 décembre 2005, le résultat cumulé s’établit à 21,2 Md€ (hors plus values latentes évaluées à 2,05 Md€), en augmentation de 2,25 Md€ sur un an. Celui-ci équivaut à trois mois des prestations légales vieillesse versées par la CNAVTS en 2005 (hors prestations au titre de l’adossement des IEG). Il ne représente que 14 % de l’objectif fixé au FRR lors de sa création en 1999 (152 Md€ en 2020).
 
 <!-- p. 74 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ## III - Les relations entre l’Etat et la sécurité sociale
 
@@ -1947,7 +1918,6 @@ Evolution des dépenses à la charge de l’Etat
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 ### B – Les créances des organismes de sécurité sociale sur l’Etat
 
@@ -2015,7 +1985,6 @@ Les droits sur l’Etat à fin 2005 se sont maintenus au même niveau qu’en 20
 \63. Cf. infra, chapitre VII, V, B, 1.
 
 <!-- p. 78 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 #### 2 – Les mesures emploi : le remboursement des allègements de cotisations sociales
 
@@ -2064,7 +2033,6 @@ Créances et produits à recevoir liés aux mesures en faveur de l’emploi :
 Le tableau ci-dessus retrace le niveau des droits constatés (créances et produits à recevoir) sur l’Etat des régimes de sécurité sociale pour l’année 2005. Il est intégré dans le montant cumulé des droits sur l’Etat constatés au 31 décembre 200565.
 
 <!-- p. 80 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Il est ainsi constaté un accroissement en 2005 des dettes de l’Etat vis-à-vis des organismes de sécurité sociale.
 
@@ -2131,7 +2099,6 @@ Dans ce contexte, ce chapitre examine les modalités de financement des déficit
 Comme l’année précédente, toutes les branches du régime général ont été déficitaires en 2005. Hors opérations exceptionnelles ayant affecté les résultats 2004, les branches AT-MP, famille et retraite accusent une nouvelle dégradation, particulièrement sensible pour les deux dernières. En revanche, la branche maladie amorce un redressement et réduit son déficit de plus de 12 Md€ à 8 Md€. Ce redressement a permis de diminuer le déficit du régime général qui passe de 13,2 Md€ en 2004 à 11,6 Md€ en 2005, soit le niveau atteint en 2003.
 
 <!-- p. 84 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p084-t173 pages=84 -->
 |  | 2004 | 2005 |
@@ -2207,7 +2174,6 @@ Compte tenu de la reprise de dette par la CADES intervenue en 2004, la trésorer
 Sur l’ensemble de l’année, la trésorerie n’a été positive que 159 jours (surtout en début d’année) et a été négative 206  jours. Compte tenu du faible nombre de mois où les encaissements excèdent les tirages, de l’importance des excédents des tirages sur les encaissements, le cumul des soldes aboutit à une dégradation constante. Sans l’intervention de la CADES, le découvert aurait dépassé de 463 M€ le plafond autorisé de 13 Md€.
 
 <!-- p. 86 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 Cumul des soldes
 
@@ -2300,7 +2266,6 @@ Même à taux EONIA constant, la situation très dégradée à fin décembre 200
 La dégradation des comptes du régime général à partir du début des années quatre vingt dix et l’absence des mesures permettant de les redresser ont entraîné le recours à des emprunts de long terme pour financer les déficits. C’est à cette fin qu’a été créée la caisse d’amortissement de la dette sociale (CADES) en 1996. 67. En application de l’article R. 255-7 du code de la sécurité sociale, la différence entre, d’un côté, les intérêts débiteurs et créditeurs résultant de la gestion quotidienne de la trésorerie de chaque branche et, de l’autre, la masse des intérêts issus de la gestion de la trésorerie d’ensemble du recouvrement, vient en déduction des contributions de la CNAMTS, de la CNAF et de la CNAVTS au fonds national de gestion administrative du recouvrement. Ainsi en 2005, la somme des intérêts débiteurs et créditeurs des quatre branches fait apparaître à leurs dépens une charge financière globale de 53,5 M€, alors que la charge débitrice de l’ACOSS n’a été que de 7,4 M€. La différence a été un produit de 46,1 M€ pour le FNGA. 68. Les intérêts en faveur de la sécurité sociale sont calculés à hauteur de 15/16ème du taux EONIA (European OverNight Index Average) ; ceux que la sécurité sociale verse à la CDC à hauteur de 5/4 de ce même taux. Soit, au taux EONIA de 2,06 %, respectivement 1,93125 % et 2,575 %.
 
 <!-- p. 88 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ### A – Le financement des déficits par la CADES
 
@@ -2339,7 +2304,6 @@ D’exceptionnel, le refinancement par la CADES est devenu au fil des décisions
 \69. Voir le rapport de la Cour de juin 2006 sur la situation et les perspectives des finances publiques, p. 92 : « La dette sociale constitue une anomalie des finances publiques françaises. Elle contrevient à la « règle d’or » qui réserve l’emprunt au financement des dépenses d’investissement ».
 
 <!-- p. 90 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 \200570. La reprise des déficits de la branche maladie du régime général a donc concerné tous les exercices depuis 1996.
 
@@ -2399,7 +2363,6 @@ Or, dans le même temps, la dette à amortir a été multipliée par 2,4 et la C
 [^3]: 3 211 3 869 4 034 4 213 4 498 4 599 4 645 4 721 4 896
 
 <!-- p. 92 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 fortement dégradés, passant d’un excédent de 1,14 Md€ en 2000 à un résultat négatif de 400 M€ en 2005.
 
@@ -2442,7 +2405,6 @@ La loi organique du 2 août 2005 relative aux lois de financement de la sécurit
 [^74]: 74 . Dans sa décision n° 2005-519 du 29 juillet 2005, le Conseil constitutionnel, considérant que cette disposition « trouve son fondement dans l’habilitation conférée à la loi organique par le vingtième alinéa de l’article 34 de la Constitution en vertu duquel « les lois de financement de la sécurité sociale déterminent les conditions générales de son équilibre financier dans les conditions et sous les réserves prévues par une loi organique », a conféré à cet article un niveau organique. S’il s’est inscrit dans le droit fil de sa jurisprudence antérieure selon laquelle toute reprise de dette diminue les charges financières des régimes et, à ce titre, trouve sa place dans une LFSS (DC n° 98-104 du 18 décembre 1998), le Conseil intègre désormais directement les dépenses de remboursement de la dette sociale dans le champ de l’équilibre de la sécurité sociale. 75. Cette date n’est plus opposable depuis la loi du 13 août 2004. Elle est estimée par la caisse dans ses travaux de simulation et s’échelonne entre 2020 et 2028.
 
 <!-- p. 94 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Toutefois, en l’absence de terme explicitement défini, l’estimation du niveau de ressources nécessaires ainsi défini peut être divergente selon la prévision du taux de croissance de l’économie ou la corrélation entre le taux de croissance du PIB et le rendement de la CRDS. En outre, en l’absence de borne fixée par la loi, la date précise de terminaison ne peut être connue. Néanmoins, ces dispositions constituent un progrès par rapport aux pratiques passées, le principe d’une hausse de la ressource affectée à la CADES devant limiter son report dans le temps.
 
@@ -2505,7 +2467,6 @@ Besoin de financement du régime général et des fonds de financement
 Fin 2009, les besoins 2004 – 2009 s’établiraient ainsi à 37,05 Md€ pour le régime général et les fonds de financement77, soit un montant du même ordre  que ceux des déficits de 1993 et 1995 (37,7 Md€) qui ont conduit les pouvoirs publics à créer la CADES. 77. Le besoin de financement de l’ensemble des régimes de base se monterait, selon les tableaux annexés, à près de 44 Md€.
 
 <!-- p. 96 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 #### 2 – L’absence de ressources permanentes
 
@@ -2556,7 +2517,6 @@ A l’horizon 2009, les besoins de financement du régime général et des fonds
 [^80]: 80 Articles L. 351 et R. 251-3, 251-15, 251-24 du code de la sécurité sociale.
 
 <!-- p. 98 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Afin de poursuivre dans la voie ouverte par la loi du 2 août 2005, il serait opportun de limiter les avances de trésorerie à la seule couverture du besoin de trésorerie défini strictement par les décalages infra annuels entre les encaissements et les décaissements. Cette décision aurait le mérite de faire apparaître plus nettement la réalité exacte des besoins de financement pour chaque exercice. La situation financière de la sécurité sociale serait rendue ainsi plus transparente et la question de son équilibre financier pourrait alors être posée de manière appropriée.
 
@@ -2595,7 +2555,6 @@ Les modalités du contrôle exercé pour ces organismes sont en train d’évolu
 Les COREC exercent leur contrôle périodique sur l’ensemble des organismes de sécurité sociale, leurs groupements et les organismes qui gèrent par délégation un régime obligatoire (notamment les organismes conventionnés pour les travailleurs indépendants).
 
 <!-- p. 101 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 <!-- tableau id=p101-t198 pages=101 -->
 - **Titre** : Les organismes recensés au 1er janvier 2006
@@ -2645,7 +2604,6 @@ Par comparaison la stabilité de la structure des organismes du régime généra
 L’évolution du nombre des contrôles réalisés en 2005 est présentée dans le tableau suivant.
 
 <!-- p. 103 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 <!-- tableau id=p103-t197 pages=103 -->
 - **Titre** : Répartition par type de contrôle
@@ -2712,7 +2670,6 @@ Si aucun avis défavorable n’a été rendu en 2005, le nombre d’avis rendus 
 Les nombreuses observations relatives à la tenue des comptes montrent que, dans le cadre de la préparation à la certification des comptes, d’importants progrès restent à accomplir. Dans 60 % des organismes ainsi signalés, les recommandations concernent le recouvrement des indus ou les recours contre tiers, pour lesquels la procédure est jugée inexistante, mal appliquée ou inefficace. Selon les rapports, la gestion du contentieux, l’apurement des comptes de tiers83, les états de développements des soldes de comptes présentent des insuffisances.
 
 <!-- p. 105 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Dans plus du quart des organismes, les recommandations visent des défaillances comptables d’une certaine gravité. Elles concernent les dates d’enregistrement des opérations, le rattachement des charges à l’exercice, le calcul des dotations aux amortissements et provisions, l’inventaire des immobilisations ainsi que la tenue des comptabilités auxiliaires.
 
@@ -2757,7 +2714,6 @@ Malgré des efforts indéniables la caisse de mutualité sociale agricole de Cor
 La caisse de Mayotte a, elle aussi, fait l’objet de plusieurs contrôles successifs conclus par des réserves. En dépit d’une forte augmentation des moyens notamment en effectifs, les résultats demeurent insuffisants, en particulier pour le recouvrement des cotisations des entreprises. En outre, l’exercice du contrôle interne sur les dépenses liées aux frais de déplacement traduit un manque de rigueur préoccupant.
 
 <!-- p. 107 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 ### B – Les premiers contrôles effectués dans le cadre du réseau d’alerte
 
@@ -2796,7 +2752,6 @@ Au-delà de cette seule CPAM, il est apparu que la CNAMTS n’avait pas encore d
 La loi du 30 novembre 2001 a créé un régime obligatoire d’assurance contre les accidents de travail et les maladies professionnelles
 
 <!-- p. 109 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 (AT/MP) des exploitants agricoles. Ce régime, désigné indifféremment par l’un des deux sigles ATEXA ou AEXA, est entré en vigueur le 1er avril 2002. Sa gestion est confiée aux deux réseaux d’opérateurs déjà compétents pour la gestion de l’assurance maladie, la MSA, d’une part, et les assureurs privés, regroupés dans le cadre de « l’association des assureurs en AEXA » (AAA), d’autre part. Toutefois, en dehors des missions de gestion (calcul, émission puis recouvrement des cotisations, versement des prestations), qui relèvent des deux réseaux, la loi a distingué des missions dites « pivot », de prévention, de contrôle médical, de centralisation des comptes et de répartition des entreprises en classes de risques, confiées au seul réseau de la MSA.
 
@@ -2829,7 +2784,6 @@ Le classement des exploitations en catégories de risques vise à établir des n
 Les actions de prévention, déjà mises en œuvre par les caisses de MSA en direction des seuls salariés agricoles, sont désormais développées également vers les exploitants agricoles. Progressivement, des thèmes spécifiques pour ceux-ci ont été intégrés dans les programmes pluriannuels de prévention. Même s’il n’est pas toujours aisé de distinguer les actions destinées de manière ciblée aux exploitants, on peut là aussi considérer qu’un autre objectif important de la loi est en cours de réalisation.
 
 <!-- p. 111 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 c)  Les missions de gestion
 
@@ -2866,7 +2820,6 @@ Les COREC ont noté enfin que les outils nationaux destinés à faciliter les co
 \89. Le délai est de 15 jours pour la déclaration des maladies professionnelles. Il n’est pas non plus respecté et les sanctions prévues, ne sont pas ni pour les accidents du travail ni pour les maladies professionnelles. Certes, le constat de retards dans les déclarations n’est pas propre au régime ATEXA, comme l’a montré le rapport public particulier de la Cour sur la gestion du risque accidents de travail et maladies professionnelles. En l’occurrence, cependant, l’importance du retard est telle qu’elle peut priver d’effectivité les contrôles prévus.
 
 <!-- p. 113 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 c)  Le contrôle interne
 
@@ -2907,7 +2860,6 @@ La mutualité sociale agricole a engagé une démarche de contrôle interne et d
 Pour limiter les conséquences de la sous-déclaration, la mise en œuvre de modalités identiques à celles existant dans le régime général conduirait à ce que le conseil supérieur de la protection sociale agricole fixe au profit de la branche maladie une compensation forfaitaire à partir d’expertises préalables. Sans attendre la définition d’une procédure négociée et fondée sur une expertise complète, la régularisation de la situation constatée pour les années 2002 à 2004 dans de nombreux départements entraînerait un versement forfaitaire compensatoire fondé sur les évaluations de la caisse centrale de MSA.
 
 <!-- p. 115 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 Un tel mécanisme de compensation augmenterait les charges du régime ATEXA au moment où l’on s’attend à une diminution de ses excédents. Cela doit conduire à renforcer la responsabilité de présentation et d’équilibre des comptes, confiée à la caisse centrale de la mutualité sociale agricole, sous le contrôle de la tutelle.
 
@@ -2946,7 +2898,6 @@ Pour la branche famille, une démarche plus rigoureuse avait été engagée mais
 - pour la branche famille cinq CERTI sur les huit existants : le CERTIA (Sud Ouest), le CREATIF (Ile-de-France), le CERTI Nord, le CERTIAM (Sud Est) et le CERTIRAA (Rhône–Alpes-Auvergne). 91. Voir, sur ce point, le rapport préparatoire à la certification des comptes de la sécurité sociale, septembre 2006, p. 29.
 
 <!-- p. 117 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 CNAF, un descriptif des procédures a été engagé en 2000 et une méthodologie visant à cerner les risques de gestion devait être formalisée dans les différents CERTI au moyen du logiciel TACITE. Mais cette démarche n’a cependant pas été jusqu’ici consolidée au plan national et chaque centre s’en est inspiré avec une rigueur variable.
 
@@ -2987,7 +2938,6 @@ D’une manière plus générale, la possibilité pour les centres de traitement
 \92. Du moins pour les applications qui ne fonctionnent pas sous UNIX, ce qui est encore le cas de la plupart des applications.
 
 <!-- p. 119 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 informatiques93. Elle va aussi à l’encontre d’une gestion économe des ressources humaines en informatique.
 
@@ -3028,7 +2978,6 @@ b)  Une approbation tacite des applications au plan local
 Devant la persistance des applications locales, une attitude plus volontaire des caisses nationales sur cette question sensible était attendue. Force est de constater qu’elles ont toutes deux adopté en la matière, malgré des contextes différents, une position frileuse voire résignée, tant en ce qui concerne l’utilisation des applications locales existantes qu’en matière de nouveaux développements locaux dans les caisses locales et a fortiori dans les CERTI ou les CTI.
 
 <!-- p. 121 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 Ainsi, au sein de la branche maladie, l’instruction de juillet 2005 sur le contrôle interne des CPAM autorise encore l'élaboration d'applications locales. Elle indique seulement que « la collaboration du directeur et de l'agent comptable de la CPAM est requise pour l'étude préalable à la mise en oeuvre de nouveaux logiciels répondant à des besoins spécifiques des organismes locaux ».
 
@@ -3065,7 +3014,6 @@ Plusieurs outils permettant le pilotage ne sont plus adaptés ou n’ont pas ét
 Enfin il n’existe pas de réelle maîtrise d’ouvrage pour le système d’information principal des URSSAF (le système national de production -SNP-) : faute de moyens et de positionnement correct, le comité national de gestion du SNP, théoriquement en charge de cette mission, n’assure, 94. Sur les huit centres informatiques de la branche du recouvrement, la situation des CERTI de Caen, Lille et Toulouse a été examinée lors du contrôle.
 
 <!-- p. 123 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 qu’un rôle d’animation sans possibilité d’arbitrage entre les différentes priorités.
 
@@ -3114,7 +3062,6 @@ Lors du transfert aux CAF du versement des prestations familiales dues aux fonct
 \97. Les URSSAF, à la suite des contrôles réalisés sous forme de tests en 2004-2005, ont entamé en 2006 le contrôle du rectorat de Nice, des directions régionales du travail, de l’emploi et de la formation professionnelle d’Aquitaine et du Limousin, des directions départementales de Gironde et de Haute-Vienne, de la direction régionale de la jeunesse, des sports et de la vie associative de Champagne-Ardennes, de la direction départementale de la Marne et du centre d’éducation physique et sportive de Châlon-en-Champagne. Ce programme de contrôle sera poursuivi au cours du second semestre par le contrôle d’une préfecture et celui de services déconcentrés du ministère de l’économie, des finances et de l’industrie. Il en sera rendu compte dans le prochain rapport annuel de la Cour. 98. Voir le rapport de la Cour sur la sécurité sociale de septembre 2004, p.71-72
 
 <!-- p. 125 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 ### B – Le contrôle du ministère de la justice
 
@@ -3151,7 +3098,6 @@ En troisième lieu, s’agissant des dépenses de personnel payées sans ordonna
 \100. Les dépenses PSOP représentent la plus grande part des dépenses de personnel.
 
 <!-- p. 127 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 montant de l’avantage en nature est égal à la différence entre la redevance payée par l’agent et la valeur locative.
 
@@ -3204,7 +3150,6 @@ La Cour a entrepris de vérifier les conditions dans lesquelles cette régularis
 La rétrocession de médicaments par les pharmacies hospitalières  à des patients non hospitalisés n’a débuté qu’à la fin des années 80 avec la libération des prix des médicaments à l’hôpital en 1987. Le phénomène a pris de l’ampleur au fil des ans et s’est accéléré au début des années 2000. Les rétrocessions sont ainsi passées de 660 M€ en 2000 à 1,4Md€ en 2004 pour le seul régime général d’assurance maladie102.
 
 <!-- p. 130 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Cette vive évolution s’est traduite par une part croissante des rétrocessions dans les remboursements de médicaments en ville : 5,3% en 2000, 8,7% en 2004. Cette même année, les rétrocessions représentaient 45% des achats hospitaliers de médicaments tous régimes confondus et 32 % pour le seul régime général.
 
@@ -3239,7 +3184,6 @@ Le coût des médicaments rétrocédés n’est pas inclus dans les dépenses de
 [^104]: 104 . Les prix des médicaments vendus en officine sont fixés par le comité économique des produits de santé (CEPS) après évaluation du niveau du service médical rendu (SMR) et de l’amélioration du service médical rendu (ASMR) par la commission de la transparence. Quand l’inscription d’un médicament sur la liste des médicaments remboursables n’est pas demandée par le laboratoire, il reste dans la réserve hospitalière de fait avec des prix libres (depuis 1987). S’il est rétrocédé, il est imputé aux dépenses de soins de ville au prix négocié par l’hôpital, lequel a peu de capacité de négociation quand il s’agit de médicaments innovants et sans concurrent.
 
 <!-- p. 132 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 La déresponsabilisation des établissements est aggravée par l’existence de la marge proportionnelle au prix d’achat. Plus le prix payé au laboratoire par l’établissement est élevé, plus la marge perçue par l’hôpital est importante. D’après le conseil de la concurrence, le coût pour l’assurance maladie du financement de cette marge a dépassé 100 M€ en 2001.
 
@@ -3284,7 +3228,6 @@ La constitution de la liste de rétrocession a été lente, ce qui suggère qu�
 \105. « Art. R. 5143-5-1 - L’autorisation de mise sur le marché, l’autorisation tempo-raire d’utilisation ou l’autorisation d’importation d’un médicament peut classer celui-ci dans une des catégories de médicaments soumis à prescription restreinte suivantes : a) Médicament réservé à l’usage hospitalier ; b) Médicament à prescription hospitalière ; c) Médicament à prescription initiale hospitalière ; d) Médicament à prescription réservée à certains médecins spécialistes ; e) Médicament nécessitant une surveillance particulière pendant le traitement. (…) ». 106. Les médicaments disposant d'une autorisation temporaire d'utilisation (ATU) dite "nominative" et non classés en RH ; certaines préparations magistrales ; certaines préparations hospitalières et certains médicaments importés (hors importations parallèles et non classés en RH).
 
 <!-- p. 134 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 présentations de plus que la première liste107. Cette liste n’est cependant pas exhaustive et d’autres molécules sont rétrocédées sans y figurer.
 
@@ -3327,7 +3270,6 @@ En attendant, la marge proportionnelle continue de s’appliquer et l’absence 
 \108. Cf. le rapport de la Cour des comptes sur la sécurité sociale de septembre 2002, p. 368.
 
 <!-- p. 136 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ### C – Une économie encore limitée pour l’enveloppe des soins de ville de l’assurance maladie
 
@@ -3366,7 +3308,6 @@ Par ailleurs, des médicaments, jusque là uniquement disponibles à l’hôpita
 \109. Voir chapitre VI, IV, A, 1. 110. L’article 21 de la LFSS pour 2006 étend aux médicaments rétrocédés la clause de sauvegarde prévue à l’article l. 138-10 du CSS (contribution due en cas de non respect par les laboratoires pharmaceutiques conventionnés de l’objectif de croissance du chiffre d’affaires fixé par la LFSS).
 
 <!-- p. 138 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 peuvent être obtenus, selon le choix du malade, auprès d’une pharmacie hospitalière ou d’une officine de ville. La répartition des remboursements correspondants sur ces deux postes de dépenses, dont l’un n’est pas codé, n’est de ce fait pas connue. On connaît uniquement les montants remboursés correspondant aux délivrances officinales : en 2005, antirétroviraux, traitement des hépatites et érythropoïétines ont représenté 530 M€ (estimation régime général).
 
@@ -3419,7 +3360,6 @@ Ces quatre postes de dépenses ont tous connu entre 2000 et 2003 une forte crois
 Les dépenses relatives aux ALD se sont certes ralenties mais elles restent le poste de dépenses le plus important et leur poids dans les soins de ville s’est même accru de près de cinq points entre 2003 et 2005 en passant de 35,6 % à 40 %.
 
 <!-- p. 140 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ### A – Les affections de longue durée
 
@@ -3458,7 +3398,6 @@ L’exploitation des données médicalisées effectuée en 2006 a montré que l�
 \113. L’ordonnancier bizone permet de distinguer toutes les prescriptions liées à une ALD et remboursées à 100 % des autres prescriptions qui ne sont pas liées à l’ALD et qui sont remboursées à des taux inférieurs.
 
 <!-- p. 142 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Dépenses remboursées année 2004
 
@@ -3514,7 +3453,6 @@ Compte tenu de ces éléments et en  raison de la nature du sujet, la HAS ne s�
 \115. Dans certains cas, une prévalence plus marquée de certaines ALD s’explique par des données sanitaires et épidémiologiques variant fortement d’une région à l’autre. Ainsi, la répartition géographique des prises en charge à 100 % pour le diabète et les cancers correspond aux données épidémiologiques et reflète donc les mêmes disparités régionales.
 
 <!-- p. 144 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 du dispositif. Elle estime en outre qu’un débat public doit avoir lieu sur ces questions.
 
@@ -3561,7 +3499,6 @@ En pratique, cette réglementation est contournée. En effet, un dispositif qui 
 Le tarif des lignes génériques peut cependant évoluer à la baisse grâce aux négociations que le  CEPS  mène avec les  fabricants. Cela a été le cas des matériels d’oxygénothérapie en juin 2005 et, en février 2006, de plusieurs autres dispositifs (matériels de prévention des escarres, matériels d’auto-surveillance et d’auto-traitement pour les diabétiques, pansements).
 
 <!-- p. 146 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 #### 3 – La réorganisation de la liste
 
@@ -3600,7 +3537,6 @@ Ces dépenses ont concerné 3,4 millions de personnes soit 6,8 % de la populatio
 La hausse globale des dépenses recouvre des évolutions contrastées. Entre 2000 et 2004, les dépenses des ambulances et des taxis ont crû fortement (respectivement de 12 % et 16 %), tandis que celles des véhicules sanitaires légers (VSL) ont stagné (-1,5 %). La faible revalorisation des tarifs de transports en VSL explique en partie cette différence qui s’est traduite par une diminution de près de huit points de la part relative des VSL, passée de 38,6 % à 30,7 % des dépenses de transport entre 2001 et 2004.
 
 <!-- p. 148 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 L’enquête menée en 2004 mettait l’accent sur la nécessité de mieux encadrer la prescription, de revoir la réglementation applicable à l’offre de transport ainsi que l’organisation des transports d’urgence de jour.
 
@@ -3633,7 +3569,6 @@ En définitive, l’offre de transport de malades paraît fortement liée à la 
 \117. Ils n’obéissent pas à la même réglementation et ne dépendent pas du même ministère, les taxis relevant du ministère de l’Intérieur. 118. La réglementation prévoit un ratio différencié selon la densité de la population dans chaque département : un véhicule pour 5 000 habitants pour l’ensemble des communes de plus de 10 000 habitants, un véhicule pour 2 000 habitants dans les communes de moins de 10 000 habitants.
 
 <!-- p. 150 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 revanche le fait que l’offre de taxis ne compense  pas les écarts constatés paraît moins explicable119.
 
@@ -3697,7 +3632,6 @@ La sensibilisation des acteurs, les contrôles accrus effectués par les CPAM on
 Un phénomène identique est constaté pour les arrêts de longue durée (supérieurs à 60 jours). Les contrôles effectués à ce titre ont donné lieu à 17,5 % d’avis défavorables.
 
 <!-- p. 152 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 #### 2 – Mais des problèmes subsistent
 
@@ -3726,7 +3660,6 @@ Le tableau ci-après montre en effet que si l’on considère les 10 départemen
 \124. Mais 12 départements (Aisne, Ariège, Aude, Charente, Drôme, Jura, Lozère, Pas-de-Calais, Haute-Savoie, Haute-Saône, Deux-Sèvres, Yonne) voient le nombre des IJ augmenter.
 
 <!-- p. 154 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Comparaison des départements les plus et les moins performants en
 
@@ -3797,7 +3730,6 @@ Avec le lancement du plan hôpital 2007 en novembre 2002, les pouvoirs publics s
 \125. DREES, « Les établissements de santé, un panorama pour l’année 2003 ». Ces chiffres concernent les activités de médecine-chirurgie-obstétrique (MCO). 126. Rapports de la Cour sur la sécurité sociale de septembre 1999, 2000, 2001 et 2002.
 
 <!-- p. 158 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 ## I - L’accroissement des disparités entre les secteurs hospitaliers depuis dix ans
 
@@ -3845,7 +3777,6 @@ La nature des prises en charge est très différente selon les secteurs. Le sect
 \129. On dénombrait 1 216 cliniques en 1992 et 900 en 2005. 130. « Les cliniques privées d’hier à aujourd’hui ». Graphos UMR CNRS université Jean Moulin Lyon III.
 
 <!-- p. 160 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Le secteur privé prend en charge près de 62 % de l’activité chirurgicale en hospitalisation complète et 75 % de celle en ambulatoire et seulement 30 % des accouchements.
 
@@ -3893,7 +3824,6 @@ Le secteur de l’hospitalisation publique fait valoir qu’il traite à l’int
 \131. Etablissement public administratif crée en 2000.
 
 <!-- p. 162 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 traduit la lourdeur des prises en charge est quasiment identique dans le secteur privé (89) et dans les établissements publics non CHU (85).
 
@@ -3943,7 +3873,6 @@ La mission d’expertise et d’audit hospitaliers (MEAH)136 a étudié en 2004 
 [^134]: 134 . « L’évaluation de la sécurité, de la qualité et de la continuité des soins chirurgicaux dans les petits hôpitaux publics en France ». Rapport du 3 avril 2006 au ministre de la santé. 135. Selon une étude plus ancienne (DREES) de 2002, le nombre d’interventions annuelles par salle de chirurgie variait de 1 245 dans les cliniques à 666 dans les centres hospitaliers et 660 dans les CHU. 136. Rapport publié en avril 2005.
 
 <!-- p. 164 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Une comparaison des établissements publics entre eux montre d’autres écarts : pour un même nombre d’interventions, l’un mobilise 10 % de moyens supplémentaires et son taux d’occupation des salles est de 56 % alors qu’il est de 68 % pour l’autre.
 
@@ -3978,7 +3907,6 @@ Ce constat a été confirmé par l’IGAS140 qui a montré que les deux premièr
 \139. Cf. le rapport de la Cour sur la sécurité sociale de septembre 2001, p 80. 140. Mission d’évaluation de la politique de péréquation des dotations régionalisées des dépenses hospitalières de juillet 2001 (IGAS).
 
 <!-- p. 166 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 (1997-2014), a été allongée à 30 ans (de 1999 à 2029) ce qui lui a fait perdre une grande partie de sa crédibilité.
 
@@ -4021,7 +3949,6 @@ Les moyens nécessaires à ces activités n’ont pas été dégagés sur le bud
 Ce mode de financement a induit un rattachement administratif original, dès lors que les crédits du fonds ne pouvaient être affectés au ministère. Ainsi, les missions ont été rattachées administrativement à l’agence régionale de l’hospitalisation d’Ile-de-France (ARH-IF) en contradiction manifeste avec le principe de spécialité141 des ARH. En effet, une ARH n’a pas vocation à assurer la gestion de missions qui participent à la conduite de politiques publiques nationales. Dans les faits, les missions nationales sont totalement indépendantes de l’ARH-IF. Une délégation de signature a été donnée aux trois directeurs de missions par 141. Selon l’article L. 6115-1 du code de la santé publique, « dans chaque région..., une agence régionale de l’hospitalisation a pour mission de définir et de mettre en œuvre la politique régionale d’offre de soins hospitaliers, d’analyser et de coordonner l’activité des établissements de santé publics et privés, de contrôler leur fonctionnement et de déterminer leurs ressources ».
 
 <!-- p. 168 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 le directeur de l’ARH-IF qui n’a pas connaissance des décisions prises. Les budgets des missions sont fixés par des arrêtés interministériels annuels et s’imposent à l’agence. De plus, l’ambiguïté du statut des missions a suscité des incertitudes sur les règles juridiques appliquées par les missions pour la justification de leurs dépenses. Cela déséquilibre totalement la structure financière de l’ARH, car le montant total des crédits alloués à ces missions (plus de 31 M€ en 2005) est plus de dix fois supérieur à son budget propre (2,42 M€).
 
@@ -4060,7 +3987,6 @@ L’éclatement des responsabilités entre la DHOS et la MAINH concerne égaleme
 En l’absence de définition claire des relations entre la DHOS et la mission, cette dispersion des responsabilités complique les processus de décision et affecte l’efficacité et la cohérence d’ensemble de l’action de l’administration centrale.
 
 <!-- p. 170 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 ## III - Les nouvelles modalités du pilotage de l’offre de soins
 
@@ -4097,7 +4023,6 @@ La mise au point des SROS III s’est avérée plus longue qu’initialement pr�
 [^143]: 143 . L’arrêté du 27 avril 2004 fixe la liste des matières (activités de soins et équipements matériels lourds) devant figurer impérativement dans les SROS. Les activités de soins sont au nombre de seize dont la médecine, la chirurgie, la gynécologie-obstétrique, la psychiatrie, les soins de suite, etc. Les équipements lourds sont au nombre de cinq. 144. Circulaire DHOS du 4 octobre 2005 relative à l’entrée en vigueur de certaines dispositions du code de la santé publique concernant l’organisation sanitaire, les instances de concertation et le régime d’autorisation.
 
 <!-- p. 172 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 Les choix d’organisation ainsi élaborés reçoivent une traduction chiffrée au travers des objectifs quantifiés de l’offre de soins.
 
@@ -4134,7 +4059,6 @@ La force de ce dispositif tient au fait que non seulement toute autorisation acc
 \145. Une obligation identique existait déjà pour les contrats d’objectifs et de moyens prévus par les premiers SROS. En 2004, seul un tiers des contrats avait été signé.
 
 <!-- p. 174 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 s’interroger sur la capacité de l’administration à achever ces travaux dans les délais impartis146.
 
@@ -4177,7 +4101,6 @@ c)  Le suivi : le tableau de bord "PRODIGE"
 Le tableau de bord PRODIGE (pilotage régional opérationnel et dialogue de gestion) est un outil composé de 55 indicateurs, dont la finalité est de disposer de données d’activité régionale quantifiées et d’en structurer la remontée et l’analyse.
 
 <!-- p. 176 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 La première version de PRODIGE, mise en œuvre en octobre 2005, comprend 45 indicateurs immédiatement accessibles. Parmi eux, une dizaine seront intégrés en routine dans la statistique d'activité des établissements (SAE) 2006, les autres nécessiteront une enquête ad hoc des ARH auprès des établissements de santé. Les dix indicateurs non immédiatement accessibles dans les établissements de santé seront construits à compter de 2007.
 
@@ -4226,7 +4149,6 @@ Le nouveau dispositif répond à l’objectif affiché de médicalisation du sys
 \147.  45,9 Md€ sur 63,8 Md€ en 2006, soit 71,9 %.
 
 <!-- p. 178 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 dans le PMSI. Les séjours sont classés en groupes homogènes de malades (GHM) auxquels correspondent des tarifs ou groupes homogènes de séjours (GHS).
 
@@ -4253,7 +4175,6 @@ Les différentes composantes du dispositif de la T2A se répartissent, dans l’
 \151. Les montants présentés dans le schéma ont été estimés par la Cour en appliquant aux enveloppes fixées par les arrêtés du 9 mai 2005 la répartition en sous-ensemble que la DHOS a communiquée en pourcentage.
 
 <!-- p. 180 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Total établissements de santé : 60 Md€
 
@@ -4300,7 +4221,6 @@ La première rubrique concerne ainsi une partie des MERRI et les trois dernière
 -elle comporte un risque de dérapage financier dans la mesure où les actes hors nomenclature ainsi que les médicaments et dispositifs médicaux implantables sous autorisation temporaire d’utilisation 152. Le montants mentionné ici, figurant dans la note de la MT2A d’avril 2005, concerne la base publique avant mesures nouvelles et non la dotation finale arrêtée à 4 657 M€.
 
 <!-- p. 182 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 (ATU) imputés dans la partie non forfaitaire des MERRI pour 248 M€ peuvent offrir aux établissements et aux industriels une échappatoire aux contraintes de la tarification ;
 
@@ -4337,7 +4257,6 @@ Identiques dans les deux secteurs public et privé, les coefficients retenus ne 
 \153. Ces chiffres figurent dans la note de la MT2A d’avril 2005 précitée relative au calcul des tarifs en 2005. Les évaluations sont réalisées sur une base de 577 établissements publics qui seule permet de comparer finement les exercices 2004 et 2005. 154. Les réalisations estimées en juin 2006 par la commission des comptes de la sécurité sociale montrent un dépassement de 7,4 % dans le secteur public. Ces données ne sont pas disponibles dans le secteur privé (cf. partie I, chapitre I, D). 155. Les coefficients géographiques ne s’appliquent pas à toutes les composantes de la T2A : en sont exclus les MIGAC valorisées à partir des coûts constatés, incluant de facto les éventuels surcoûts géographiques, les produits facturés en sus (DMI et MO) dépendant des prix de vente des fabricants, enfin l’ensemble des consultations et actes externes du secteur public facturés selon les tarifs nationaux des nomenclatures.
 
 <!-- p. 184 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 modifiés en 2006 sont les suivants : 7 % en Ile-de-France 156, 5 % en Corse, 25 % aux Antilles et en Guyane et 30 % à la Réunion (arrêté du 30 juin 2005).
 
@@ -4376,7 +4295,6 @@ Pour l’avenir, une base fiable de coûts par GHM calculée sur un échantillon
 Le redéploiement qui a conduit à la fixation des tarifs nationaux n’a cependant pas été opéré sur la totalité des dépenses d’assurance maladie : 200 M€159 en ont été déduits pour maintenir le dispositif, très 157. Expérimentation Languedoc-Roussillon démarrée en 1992 et expérimentation définie par la loi CMU de 1999. 158. Une étude a été commandée à un cabinet privé au printemps 2005 qui doit procéder au retraitement des données comptables de 2004 dans 51 établissements volontaires : l’utilisation qui sera faite des coûts par GHM ainsi recueillis n’est cependant pas clairement définie. 159. Soit 2,5 % de l’ODMCO du secteur fixé à 8 190 M€ et 2,9 % du montant de 6 844 M€ consacré aux tarifs en 2005.
 
 <!-- p. 186 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 discutable en l’occurrence, des suppléments de recettes globales journalières dont bénéficiaient 387 établissements au titre du « classement » de lits en soins particulièrement coûteux de chirurgie (SPC), défini en 1978 (annexe A de l’arrêté du 19 juin 1978)160.
 
@@ -4429,7 +4347,6 @@ Contrairement au secteur privé lucratif, le secteur public dispose depuis 1992 
 [^161]: 161 . Cette préconisation figurait déjà dans le rapport sur l’expérimentation Languedoc-Roussillon de 1995 et dans le rapport de la Cour sur la sécurité sociale de septembre 1997.
 
 <!-- p. 188 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 La méthode a comporté en réalité trois étapes : d’abord le calcul des coûts complets par GHM, ensuite le calcul des « prétarifs » par redistribution de ces coûts complets entre les tarifs forfaitaires par séjour (GHS) et les autres éléments de rémunération (DMI-MO, extrêmes, suppléments…), enfin le calcul des tarifs nationaux.
 
@@ -4464,7 +4381,6 @@ a)  La convergence intrasectorielle
 La convergence ne s’applique qu’à une sous-partie de l’enveloppe MCO, c'est-à-dire à l’enveloppe diminuée des MIGAC, des dépenses de produits facturables en sus et des forfaits annuels versés sous forme de dotation. Elle est fondée sur l’échelle tarifaire établie dans chaque secteur selon les méthodes de valorisation différentes examinées supra.
 
 <!-- p. 190 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 Les mécanismes de progressivité
 
@@ -4517,7 +4433,6 @@ Ainsi en 2005, la fraction de 25 % correspond en réalité à une part de 19,4 %
 La différence de mécanismes de progressivité entre les deux secteurs n’est pas neutre : alors que l’évolution du volume d’activité est totalement prise en compte dans les recettes des établissements privés, elle est limitée à la « fraction » réellement facturée dans le secteur public.
 
 <!-- p. 192 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 L’évaluation des effets redistributifs
 
@@ -4558,7 +4473,6 @@ Fin 2004, trois scénarios théoriques avaient été soumis au ministre par la D
 \164. Le chiffrage de cet écart est devenu une préoccupation dès l’expérimentation conduite en Languedoc-Roussillon en 1995, mais faute d’étude approfondie, celui-ci varie selon les documents. Quand le Parlement a voté une convergence intersectorielle à 100 % en 2012 (LFSS 2005), le chiffrage réalisé par la DHOS mentionnait un surcoût de 40 % des établissements publics (le niveau moyen des tarifs du secteur privé se situe à 60 lorsque celui des tarifs du secteur public est à 100). Un rapport de l’IGAS (n° 2006-009) mentionne un surcoût de 45 % et, dans l’hypothèse de simulation retenue par le HCAAM, le surcoût est de 20 %.
 
 <!-- p. 194 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 -convergence de chaque secteur vers la moyenne (redistribution estimée à 3,7 Md€ se traduisant par une hausse tarifaire de 69 % pour le secteur privé et une baisse de 15 % pour le secteur public),
 
@@ -4601,7 +4515,6 @@ A activité constante, les établissements initialement surdotés peuvent être 
 Les gains de productivité ainsi exigés des établissements surdotés apparaissent globalement très importants : pour les établissements ex DG en particulier, même en l’absence de convergence intersectorielle, la réalisation de ces gains semble d’ici 2012 difficilement compatible avec 166. Hypothèse d’une baisse de 15 % des tarifs publics figurant dans la note DHOS précitée de la fin 2004.
 
 <!-- p. 196 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 leurs marges de manœuvre effectives en raison de leurs contraintes de fonctionnement (les personnels représentent 70 % de leurs charges) et de leur vocation de recours (activité moins spécialisée et peu programmée).
 
@@ -4646,7 +4559,6 @@ Une structure particulière de pilotage a été mise en place fin 2002, composé
 \168. Cette situation a été observée dans le cas des cliniques privées soumises à ce type de régulation depuis 1992 : l’enveloppe allouée à ces cliniques a été dépassée tous les ans bien que, chaque année, le dépassement constaté ait été pris en compte pour définir l’enveloppe de l’année suivante. Le dépassement total constaté de 2000 à 2004 s’est élevé à près de 1 Md€.
 
 <!-- p. 198 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 (MT2A)169 rendant compte directement au ministre et d’un comité de concertation et de suivi qui regroupe les représentants des organisations professionnelles, installé dès février 2003.
 
@@ -4691,7 +4603,6 @@ Les travaux du comité d’évaluation installé en 2005 ont progressé lentemen
 \171. Cf. supra partie I, chapitre I, D.
 
 <!-- p. 200 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 très général destiné à proposer une première grille de lecture de la réforme et des axes possibles d’évaluation, il a défini neuf thèmes et cinq groupes de travail dont les travaux sont laissés à l’initiative d’un animateur, le plus souvent issu d’une organisation professionnelle.
 
@@ -4728,7 +4639,6 @@ décision
 La concertation avec les organisations professionnelles est indispensable à la réussite de la réforme. Mais ces organisations sont en réalité partie prenante à toutes les décisions, parfois même chargées d’animer ou de mener à bien certains travaux de nature apparemment technique. Les pouvoirs publics sont ainsi placés en situation de négociation permanente. Compte tenu des enjeux financiers et politiques que recouvre chacune des questions même techniques, ce mode de pilotage nuit gravement au déploiement rapide de la réforme et lui fait 172. Précédemment, le budget autorisait des dépenses « encadrées » financées à la fois par les recettes en provenance des assurés et de l’assurance maladie : c’est la dotation globale de financement (DGF) qui servait de variable d’ajustement ex post (au cours de l’exercice n + 1) pour couvrir l’ensemble des dépenses encadrées autorisées.
 
 <!-- p. 202 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 courir des risques significatifs en termes de conformité à ses objectifs initiaux.
 
@@ -4777,7 +4687,6 @@ S’agissant de la T2A, la réalisation des conditions préalables à la mise en
 \22.  Intégrer dans la part tarifée à l’activité les composantes des MIGAC qui peuvent y entrer.
 
 <!-- p. 204 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 \23. Expliciter les règles tarifaires et leurs méthodes de calcul de manière à rendre plus lisible pour les acteurs les choix qui sont faits.
 
@@ -4818,7 +4727,6 @@ Le financement de la CMUC repose pour partie sur la création d’une contributi
 La Cour, dans son rapport sur la sécurité sociale de septembre 2001, avait étudié les conditions de la mise en œuvre de la loi du 27 juillet 1999. Elle avait constaté que celle-ci était intervenue dans des délais très brefs et formulait sept recommandations. L’une d’entre elles concernait le passage de l’aide médicale départementale à la CMUC, question aujourd’hui résolue. Une autre concernait le plafonnement des soins dentaires. Ce plafonnement a été supprimé. Les cinq autres recommanda- tions restent partiellement ou totalement d’actualité. Elles seront examinées dans les développements ci-dessous.
 
 <!-- p. 207 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 ## I - La CMUC, un dispositif sur critère de ressources
 
@@ -4867,7 +4775,6 @@ Plafond de ressources mensuelles depuis le 1er juillet 2006 pour un
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 Cette disposition de la loi de finances répond mal au souci de cohérence invoqué dans l’exposé des motifs de la loi. Elle introduit en effet des barèmes différents selon qu’il s’agit d’une première demande ou d’un renouvellement.
 
@@ -4910,7 +4817,6 @@ Le plafond de ressources pour bénéficier de cette aide est fixé au plafond CM
 \175. Il s’agit de contrats d’assurance maladie complémentaire soumis aux dispositions de la loi du 13 août (article L. 871-1 du CSS) visant à responsabiliser les assurés et à instituer un parcours de soins. Sous peine de perdre le bénéfice d’aides publiques, les mutuelles, sociétés d’assurance ou institutions de prévoyance ne doivent pas prendre en charge les pénalités financières (minoration des remboursements ou majoration des honoraires) subies par les assurés en cas de non respect du parcours de soins.
 
 <!-- p. 211 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 d’impôt » est donc en réalité une déduction qu’opère l’organisme complémentaire sur sa contribution au fonds CMU.
 
@@ -4953,7 +4859,6 @@ La compréhension des deux dispositifs d’aide à l’acquisition d’une couve
 \180. Cette proportion est largement estimée, le minimum vieillesse étant acquis à 65 ans sauf en cas d’inaptitude reconnue (11 % des bénéficiaires). 181. Selon l’enquête santé protection sociale 2002, 55,3 % des ménages disposant d’un revenu inférieur à 550 € par unité de consommation étaient couverts par une assurance maladie complémentaire privée hors CMUC, 70 % dans la tranche de revenus entre 550 € et 690 € par unité de consommation.
 
 <!-- p. 213 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 -le contrat de sortie ne dure qu’un an alors que le crédit d’impôt qui n’est pas réservé à une personne sortant de la CMUC peut être accordé tant que la personne remplit la condition de ressources.
 
@@ -5000,7 +4905,6 @@ La complexité du dispositif est particulièrement flagrante à travers les diff
 -bien qu’il ne soit pas exonéré  des majorations de coordination au bénéfice des généralistes ou des spécialistes182, la dispense d’avance de frais dont il bénéficie reporte la charge de la majoration sur un tiers, en l’occurrence l’assurance obligatoire ou complémentaire qui rémunère directement le médecin ; 182. Ces majorations conventionnelles peuvent être pratiquées par les médecins en secteur I et, dans le cas de la CMUC, par tous les médecins qui ne peuvent facturer qu’au tarif du secteur I.
 
 <!-- p. 215 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 -enfin, il n’est pas exonéré des dépassements d’honoraires autorisés en cas de non respect du parcours de soins. Comme pour le précédent, ce cas sera délicat à mettre en œuvre, notamment pour les professionnels de santé, que le bénéficiaire de la CMUC étant dispensé d’avance de frais.
 
@@ -5041,7 +4945,6 @@ Ces refus sont possibles car les honoraires des professionnels de santé sont li
 \185. Le terme de refus de soins recouvre tant les refus catégoriques (rares) que les comportements détournés. Par exemple, le professionnel fixe un rendez-vous à une date très lointaine, renvoie le patient vers un confrère ou un centre de santé (cliniques dentaires des caisses de sécurité sociale ou centres dentaires mutualistes au titre de la prothèse ou de l’orthodontie).
 
 <!-- p. 217 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 honoraires qu’au tarif de secteur 1 et les prix sont plafonnés là où ils sont libres pour les autres patients (dentisterie, orthodontie, article de la liste des produits remboursables).
 
@@ -5076,7 +4979,6 @@ Les bénéficiaires de la CMUC sont un peu plus de 4,8 millions au 31 décembre 
 \188. Ce n’est qu’à compter du 1er janvier 2002 que les statistiques de bénéficiaires de la CMUC cessent de comptabiliser d’anciens bénéficiaires de l’aide médicale départe-mentale. Ceux-ci avaient en effet été transférés automatiquement dans la CMUC au 1er janvier 2000. Ceux qui ne remplissaient pas les conditions de ressources ont été radiés de son bénéfice en juin 2001 ou en décembre 2001. 189. Cet accroissement plus important peut aussi être la conséquence de l’instauration depuis le 1er septembre 2003 d’un plafond de ressources supérieur de 10,8% dans les DOM par rapport à la métropole.
 
 <!-- p. 219 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 <!-- tableau id=p219-t201 pages=219 -->
 - **Titre** : Nombre et évolution des bénéficiaires de la CMUC
@@ -5148,7 +5050,6 @@ Lors de la mise en place de la CMUC, la CNAMTS avait estimé à 2800 postes budg
 \191. DREES. Etudes et résultats n° 381, mars 2005.
 
 <!-- p. 221 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 #### 2 – Une gestion marginale par les organismes complémentaires
 
@@ -5209,7 +5110,6 @@ L’organisation du dispositif CMUC se justifie administrativement par la partic
 Le financement de la CMUC repose à la fois sur une contribution ayant pour assiette les primes perçues au titre des contrats d’assurance maladie complémentaire souscrits par tous les assurés des organismes de 192. A la condition, toutefois, que les SLM aient demandé à être habilitées pour gérer la CMUC (18 sur 270 ne l’avaient pas fait à la date de l’enquête).
 
 <!-- p. 223 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 protection complémentaire maladie et sur une subvention d’équilibre de l’Etat qui a été progressivement et partiellement remplacée par des taxes et fractions de taxes affectées. Les dépenses sont constituées d’un forfait payé aux organismes gestionnaires de la CMUC pour chaque bénéficiaire à leur charge. Ces flux sont retracés dans les comptes du fonds CMU.
 
@@ -5256,7 +5156,6 @@ L’affectation de 1,88 % de la taxe sur les tabacs et de la totalité de la tax
 Les transferts de taxes affectées ont atteint un tel degré de complexité que les documents budgétaires peinent à les retracer. Ainsi le fascicule des voies et moyens du PLF 2006 continue-t-il à affecter à la CNAMTS la taxe sur les alcools de l’article L. 245-7 pourtant affectée au fonds CMU depuis 2004.
 
 <!-- p. 225 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 Le financement de la couverture maladie universelle complémentaire est ainsi un exemple des problèmes de frontières pouvant exister entre la loi de finances et la loi de financement de la sécurité sociale. Ces questions sont d’autant plus importantes en l’espèce que la CMUC revêt un caractère spécifique. Sans être une prestation de sécurité sociale elle en est cependant très proche par nombre de ses caractéristiques.
 
@@ -5295,7 +5194,6 @@ L’assurance maladie a tout d’abord été amenée à supporter une partie des
 L’assurance maladie a ensuite été privée de tout ou partie de recettes qui lui étaient préalablement affectées. En 2005, la totalité de la taxe sur les boissons alcooliques a été transférée de l’assurance maladie au fonds CMU soit 387 M€ (390 M€ en 2006). En 2006, ce montant est complété par un transfert d’une fraction de taxe sur les tabacs (178 M€). Les pouvoirs publics ont justifié ces opérations par les économies d’un montant du même ordre résultant du transfert, de l’assurance maladie aux régions, du financement et de la gestion des instituts de formation aux soins infirmiers.
 
 <!-- p. 227 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 Il conviendrait enfin d’ajouter à ces dépenses et moindres recettes les charges qui pèsent sur le fonds national d’action sociale de la branche maladie (FNASS) au titre de l’aide à l’acquisition d’une couverture complémentaire.
 
@@ -5350,7 +5248,6 @@ Les gains et pertes dus au niveau de remboursement forfaitaire s’équilibrerai
 Les organismes reçoivent du fonds CMU une participation forfaitaire pour chaque bénéficiaire géré. Une des tâches incombant au fonds consiste dans le contrôle des déclarations des organismes afin de s’assurer de leur exactitude. Un premier niveau de contrôle s’exerce au travers des listes nominatives qu’envoient les organismes complémentaires en vue de leur indemnisation. La multiplicité des CPAM, CMR et MSA à l’origine de l’inscription des bénéficiaires dans un organisme complémentaire rend difficile un croisement systématique des données de l’organisme gestionnaire avec celles des organismes ayant procédé à l’examen du droit. Le contrôle demeure donc peu automatisé.
 
 <!-- p. 229 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 Globalement, les demandes de remboursement présentées par les organismes complémentaires au titre de la gestion de la CMUC restent en retrait de ce qu’elles devraient être au vu des déclarations des CPAM. Après analyse des risques, des contrôles approfondis sont menés sur des organismes ciblés.
 
@@ -5389,7 +5286,6 @@ L’article R. 861-8 du code de la sécurité sociale fixe le principe que « le
 \195. La Cour, dans son rapport sur la sécurité sociale de septembre 2001, soulignait les difficultés de mise en œuvre qui découlaient du choix de retenir une évaluation en année glissante. Elle suggérait de réaliser, à la lumière de l’expérience acquise, une étude des coûts et avantages des solutions pour la détermination de la période.
 
 <!-- p. 231 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 #### 2 – L’examen de la déclaration sur l’honneur
 
@@ -5474,7 +5370,6 @@ L’ordonnance d’octobre 1945 créant la sécurité sociale n’a concerné qu
 \196. « Les mutuelles de fonctionnaires gestionnaires du régime obligatoire d’assu-rance maladie », Rapport au Président de la République pour 2002, janvier 2003, p. 245-263.
 
 <!-- p. 235 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 d’assurance maladie prévu par les lois organiques des 14 avril 1924 et 21 mars 1928. Leurs prestations étaient servies par des mutuelles de santé. Celles-ci ont obtenu d’un décret du 31 décembre 1946, confirmé par une loi du 9 avril 1947 dite loi « Morice », le monopole de la gestion de l’assurance maladie des fonctionnaires de l’Etat.
 
@@ -5519,7 +5414,6 @@ En 2003, les mutuelles de fonctionnaires géraient, de manière non-conforme aux
 \199. Les caisses mutuelles complémentaires et d’action sociale (CMCAS) qui gèrent l’assurance maladie des agents des industries électriques et gazières ne sont pas des mutuelles stricto sensu, mais les modalités de leur gestion sont identiques aux mutuelles de l’article L. 211-4. 200. L’article 7 de la convention signée par la CNAMTS avec les mutuelles de fonctionnaires dispose que l’effectif des bénéficiaires ayant reçu au moins un paiement dans l’année n-1 (« bénéficiaires actifs ») est attesté par les commissaires aux comptes.
 
 <!-- p. 237 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 sur la loi, est contestée par les mutuelles de fonctionnaires de l’État, qui invoquent une pratique administrative de tout temps autorisée par une circulaire du 18 février 1947 confirmée par des lettres ministérielles.
 
@@ -5584,7 +5478,6 @@ La gestion simultanée des parts obligatoire et complémentaire rend difficile l
 <!-- /tableau -->
 
 <!-- p. 239 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 ## II - Les relations financières avec l’assurance maladie
 
@@ -5627,7 +5520,6 @@ b)  Les mutuelles d’étudiants
 Jusqu'en 1985, les mutuelles d’étudiants recevaient pour leur gestion 90 % de la cotisation annuelle acquittée par chaque étudiant205. Ce système, intéressant par sa simplicité, présentait l'inconvénient principal d'être inflationniste en période d'augmentation forte du nombre d'assurés étudiants et ne tenait pas compte des gains de productivité. Il a donc été remplacé par un calcul fondé sur le coût des 50 CPAM les plus 205. Le produit de cette cotisation, dont le niveau est modéré, ne couvre chaque année qu’une partie des dépenses de prestations des étudiants, le solde étant pris en charge par une contribution des régimes d’assurance maladie.
 
 <!-- p. 241 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 performantes, avec des abattements pour tenir compte de la différence de charges de travail. Il n’y a pas de dispositif de modulation entre ces mutuelles comme celui qui existe pour les mutuelles de fonctionnaires.
 
@@ -5666,7 +5558,6 @@ Les difficultés d’évaluation du coût exact pour les mutuelles et assureurs 
 En plus de l’élaboration d’une comptabilité analytique, d’autres obligations visant à la transparence des coûts sont inscrites dans la réglementation. Selon l’article 53 du plan comptable unique des organismes de sécurité sociale, les assurances et mutuelles doivent produire aux pouvoirs publics :
 
 <!-- p. 243 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 -« le compte de résultat propre à la gestion des prestations légales obligatoires ;
 
@@ -5722,7 +5613,6 @@ Rémunérations de gestion par bénéficiaire pris en charge par les
 Une autre perspective amène à relativiser le constat précédent : si l’on rapproche la rémunération des organismes en 2004 des prestations qu’ils ont servies cette même année, la hiérarchie des coûts s’en trouve modifiée. Les frais de gestion versés aux OD représentent 3 % des prestations d’AMEXA servies par les assureurs, 4 % de celles servies au titre du régime AMPI et 5 % de celles des mutuelles de fonctionnaires. En 207. Pour les AMEXA et AMPI, 35% de la rémunération ont été déduits afin de ne considérer que la gestion des prestations, à l’exclusion du recouvrement que seuls effectuent les OD de l’AMPI et de l’AMEXA. Cette clé est celle du groupe de travail sur les remises de gestion de l’AMPI. 208. L’étudiant ayant en général peu d’ayants droit, le nombre total de bénéficiaires n’est pas très différent.
 
 <!-- p. 245 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 revanche, s’agissant des étudiants, le ratio frais de gestion sur prestations s’élève à plus de 21 %.
 
@@ -5774,7 +5664,6 @@ En définitive, dans les trois régimes, la délégation de gestion a eu pour fi
 La gestion de l’assurance maladie obligatoire des fonctionnaires par les mutuelles avait permis à celles-ci d’assurer quasi systématiquement la protection complémentaire maladie des fonctionnaires. Ceux-ci ont retiré de cette pratique une perception parfois confuse de leur situation209. Il était en effet pratique pour l’assuré de percevoir en une seule fois et du même organisme les remboursements de soins correspondant aux parts obligatoire et complémentaire. Au contraire, l’assuré rattaché à une CPAM devait envoyer le décompte de la caisse à son assureur complémentaire pour avoir la totalité des remboursements, ce qui engendrait des délais et des frais.
 
 <!-- p. 247 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 La diffusion de la couverture maladie complémentaire, le fait que des conjoints bénéficient d’une protection collective d’entreprise, l’émergence d’un marché de la couverture maladie complémentaire de plus en plus concurrentiel qui a conduit certaines mutuelles à se rapprocher des modes de gestion de l’assurance, font évoluer la perception que les fonctionnaires ont de leur couverture maladie complémentaire. Certaines mutuelles voient en conséquence baisser leur taux de mutualisation global, c’est-à-dire la proportion des bénéficiaires du régime obligatoire qu’elles gèrent et qui sont assurés simultanément auprès d’elles pour la part complémentaire. Ainsi la MGEN dans son rapport moral pour 2004 note que ce taux s’établit à 86,6%, en baisse de 0,9 point en 2004 par rapport à 2003, « confirmant la tendance installée ». Le taux de mutualisation de ses nouveaux affiliés est également en baisse : 68,7 % en 2004 contre 71,2 % en 2003.
 
@@ -5807,7 +5696,6 @@ a)  La participation aux actions de prévention
 Les mutuelles de fonctionnaires consacrent une part de leurs moyens à la gestion du risque et leur rémunération est modulée en conséquence. Le contrat pluriannuel de gestion qui règle les modalités de gestion par « MFP Services » des tâches qui lui sont déléguées prévoit dans son article 15 que la différence entre le taux de réfaction de 22,18 % et le taux de réfaction minoré de 20,95 % correspond à la participation de la mutuelle aux actions de prévention (vaccination ROR, prévention bucco dentaire...). Par exemple, ce taux est réduit de 0,73 point si la majorité des URCAM de rattachement signalent une implication satisfaisante211 pour des obligations peu contraignantes.
 
 <!-- p. 249 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 b)  Une organisation peu adaptée à la liquidation médico-
 
@@ -5848,7 +5736,6 @@ Les OD inscrivent les opérations des gestions techniques qui leur sont délégu
 Les exigences de rapidité et la modicité de chacun des paiements empêchent un contrôle a priori exhaustif. Mais les organismes délégués doivent mettre en place des plans de contrôle interne auditables par les régimes concernés. Le régime général se trouve dépourvu des moyens de faire respecter ses préconisations et peut réitérer pendant plusieurs années les mêmes conseils, sinon injonctions, sans que la section locale mutualiste concernée se mette en conformité.
 
 <!-- p. 251 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 Le régime AMPI se heurte à la difficulté de se procurer ces plans de contrôle et à leur application parfois insuffisante. Quant au régime AMEXA, le contrôle exercé sur les assureurs paraît excessivement restreint. En effet, le positionnement de la MSA en concurrent des sociétés d’assurance et l’absence de texte l’habilitant à intervenir rendent un contrôle de sa part quasiment impossible. La caisse centrale de la MSA enregistre donc dans ses comptes des opérations qu’elle ne contrôle pas, qu’il s’agisse du nombre de bénéficiaires, de l’application de la législation ou de l’encaissement des cotisations.
 
@@ -5883,7 +5770,6 @@ La gestion des prestations d’assurance maladie obligatoire des fonctionnaires,
 \212. L’article L. 611-20 du CSS (ordonnance n° 2005-1529 du 8 décembre 2005) prévoit que la caisse nationale peut également confier le service des prestations maladie à des organismes régis par le code de la sécurité sociale (CPAM). 213. A compter de l’exercice 2008, les comptes des organismes nationaux du régime social des indépendants feront l’objet d’une certification par des commissaires aux comptes (article 31 de la LFSS pour 2006). Les organismes conventionnés du réseau des travailleurs indépendants assurent pour le compte des caisses mutuelles régionales (CMR) des fonctions de recouvrement des cotisations et de paiement des prestations, qui devront faire l’objet, à l’instar de la solution préconisée plus haut pour les mutuelles, d’une mission d’audit confiés à leurs commissaires aux comptes.
 
 <!-- p. 253 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 L’importance des moyens humains des mutuelles (plus de 7 000 agents214) et des CPAM (36 600 ETP en 2003) pour la liquidation des prestations obligatoires conduit à s’interroger sur l’intérêt de disperser ainsi la gestion entre de multiples structures et de se priver de gains de productivité majeurs au sein de l’ensemble de l’assurance maladie215.
 
@@ -5927,7 +5813,6 @@ Si toutefois, pour des raisons diverses, une telle orientation n’était pas re
 \216. Rapport public de janvier 2003, précité. 217. Rapport de la Cour sur la sécurité sociale de septembre 2004.
 
 <!-- p. 255 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 effective, de la levée des obstacles à la certification des comptes de l’assurance maladie, et enfin de la réduction des coûts. Cette dernière condition implique une révision en profondeur du mécanisme des remises de gestion, tenant compte des gains de productivité rendus possibles par la généralisation des feuilles de soins électroniques tant dans les caisses primaires que des mutuelles.
 
@@ -6383,7 +6268,6 @@ L’assignation aux caisses d’enveloppes limitatives de crédits pour honorer 
 La maîtrise de l’évolution des dépenses contractuelles suppose que soit élaboré pour chaque contrat un plan de financement valant plafond d’engagement pour la caisse cocontractante. Elle requiert en outre que soient définis des coûts de référence par type d’action, fût-ce sous forme de fourchettes, et que soit fixée une norme d’évolution stricte des 225. L’article 12-2 précise que « le suivi de l’évolution des prestations de service... est organisé dans le cadre de la procédure annuelle de suivi de la COG. Ce suivi vise à s’assurer que l’évolution est conforme à celle prévue à l’annexe 2 » (qui fixe le montant du FNASS).
 
 <!-- p. 277 -->
-<!-- entete-page: 280 COUR DES COMPTES -->
 
 dépenses relatives aux actions réalisées ou maintenues des contrats précédents qui continuent d’augmenter en raison du renchérissement des coûts unitaires.
 
@@ -6422,7 +6306,6 @@ L’exemple du nombre de places agréées d’accueil des jeunes enfants dans le
 \226. En 2005, 73 caisses déclarent ne pas utiliser le module correspondant pour tous leurs contrats.
 
 <!-- p. 279 -->
-<!-- entete-page: 282 COUR DES COMPTES -->
 
 #### 3 – Un suivi budgétaire et comptable déficient
 
@@ -6465,7 +6348,6 @@ L’action sanitaire et sociale se déploie à tous les niveaux géographiques d
 Le FNASS, alimenté par une fraction du produit des cotisations d’assurance-maladie, retrace des dépenses de plusieurs natures : la CNAMTS distingue les dépenses d’action sanitaire et sociale stricto sensu qui recouvrent des dépenses de fonctionnement (435 M€ en 2005), des dépenses en capital sous forme d’avances (115 M€ en 2005) et les dépenses liées aux actions dites conventionnelles (114 M€). Les dépenses de fonctionnement précitées font masse de dépenses obligatoires et de dépenses facultatives.
 
 <!-- p. 281 -->
-<!-- entete-page: 284 COUR DES COMPTES -->
 
 <!-- tableau id=p281-t178 pages=281 -->
 |  | 2001 | 2005 |
@@ -6513,7 +6395,6 @@ Ainsi, des subventions de fonctionnement au secteur associatif sont attribuées 
 \227. A titre d’exemple, les aides techniques individuelles aux personnes handicapées ne représentent que 7,5 M€.
 
 <!-- p. 283 -->
-<!-- entete-page: 286 COUR DES COMPTES -->
 
 De même, le financement des œuvres et établissements propres de la branche intervient à plusieurs niveaux : les CPAM et les CRAM financent les œuvres créées par elles (centres dentaires, services d’éducation sanitaire, centres de santé228) sous forme de subventions d’équilibre ou d’avances en capital, tandis que les UGECAM (unions pour la gestion des établissements de caisse d’assurance maladie) financent les investissements des établissements sanitaires et médico-sociaux possédés par l’assurance maladie, dont la gestion leur a été transférée en 1999. Les avances en capital accordées aux UGECAM sur les crédits du FNASS se sont élevées à 57 M€ en 2005.
 
@@ -6548,7 +6429,6 @@ La CNAMTS a encadré les pratiques des caisses en matière de subventions au sec
 La CNAMTS poursuit un objectif d’harmonisation des pratiques des caisses en matière de gestion des aides individuelles, tendant à la généralisation des modalités de calcul des ressources du demandeur retenues pour la CMUC (moyennant quelques adaptations de durée et de justificatifs) et à l’alignement des tarifs de remboursement pratiqués par les caisses sur ceux définis réglementairement pour la CMUC, mais les orientations de la CNAMTS en la matière se heurtent à l’autonomie des caisses locales (cf. infra).
 
 <!-- p. 285 -->
-<!-- entete-page: 288 COUR DES COMPTES -->
 
 Pour le reste, les caisses ont une grande liberté d’organisation, notamment pour déterminer leurs effectifs affectés à l’action sociale qui, contrairement à ceux des CAF, émargent en totalité, sauf exception résiduelle, au budget administratif. Le nombre total d’agents travaillant pour l’action sociale est toutefois difficile à cerner car, aux 673 agents administratifs équivalent temps plein préposés à l’instruction et au traitement des aides, il conviendrait d’ajouter les agents polyvalents qui s’occupent à la fois d’action sociale et de prévention dans les caisses.
 
@@ -6589,7 +6469,6 @@ La « nouvelle gouvernance » mise en place par la loi du 13 août 2004, tout en
 Une majorité de caisses utilisent un plafond de ressources et un barème pour l’octroi des aides financières mais se réservent le droit d’y déroger. Le plafond de ressources peut varier de 450 € à 1500 € mensuels pour une personne seule. La plupart des caisses ne retiennent pas les modalités de calcul du niveau de ressources applicables pour l’attribution de la CMUC et les règles adoptées sont très variables d’une caisse à l’autre (utilisation ou non d’un quotient familial, prise en compte ou non des charges), ce qui est susceptible d’engendrer des inégalités de traitement entre assurés. Les barèmes des aides financières adoptés par les caisses en matière de frais optiques, dentaires et auditifs sont souvent supérieurs aux tarifs de la CMUC fixés par les arrêtés du 31 décembre 1999 modifiés.
 
 <!-- p. 287 -->
-<!-- entete-page: 290 COUR DES COMPTES -->
 
 c)  Un positionnement à redéfinir, après la mise en place d’une aide à
 
@@ -6626,7 +6505,6 @@ Les récentes orientations adoptées par la caisse nationale dans la perspective
 -les personnes bénéficiant de la CMUC ou du dispositif légal d’aide à l’acquisition d’une couverture complémentaire santé, pour les prestations sanitaires qui ne seraient pas couvertes par les dispositifs légaux ;
 
 <!-- p. 289 -->
-<!-- entete-page: 292 COUR DES COMPTES -->
 
 -les personnes ayant opté pour le dispositif légal d’aide à l’acquisition d’une couverture complémentaire santé pour compléter, sur une période transitoire, leur participation au paiement de la cotisation d’adhésion à un organisme complémentaire ;
 
@@ -6663,7 +6541,6 @@ La seule source de financement des déficits d’exploitation de ces centres est
 Les associations financées par les caisses au titre de l’action sanitaire et sociale font systématiquement l’objet d’un conventionnement prévoyant les conditions d’un contrôle d’emploi des fonds. En revanche, peu font l’objet d’un contrat d’objectifs. Le transfert du financement des associations oeuvrant dans le domaine de la prévention sur le budget du FNPEIS, qui doit s’achever en 2006, a conduit à un recentrage sur les associations d’aide aux malades et aux personnes handicapées
 
 <!-- p. 291 -->
-<!-- entete-page: 294 COUR DES COMPTES -->
 
 #### 4 – Le travail social
 
@@ -6698,7 +6575,6 @@ La CNAVTS exerce une action sanitaire et sociale en faveur de ses assurés (art.
 \232. Le nouveau contexte créé par la création de l’APA a été analysé de manière approfondie par la Cour dans le rapport particulier sur les personnes âgées dépendantes de novembre 2005. 233. La grille nationale AGGIR (autonomie gérontologie groupes iso-ressources) est destinée à évaluer le degré de perte d’autonomie et le degré de dépendance des personnes âgées dans l’accomplissement de leurs actes quotidiens. Les personnes âgées sont classées en six groupes iso-ressources dits GIR. Seuls les quatre premiers niveaux de GIR de la grille (1 à 4) ouvrent droit à l’APA.
 
 <!-- p. 293 -->
-<!-- entete-page: 296 COUR DES COMPTES -->
 
 ### A – Les modalités classiques de l’action sociale
 
@@ -6743,7 +6619,6 @@ A l’initiative des pouvoirs publics, une convention collective unique de branc
 \234. 232 000 personnes vivant à domicile sont actuellement classées en GIR 4.
 
 <!-- p. 295 -->
-<!-- entete-page: 298 COUR DES COMPTES -->
 
 professionnalisation et à une meilleure rémunération des associations prestataires d’aide ménagère. Le financement de cet accord de branche s’est traduit par une revalorisation progressive de 2,77 € (+19,91 %) du montant de la participation horaire de la CNAVTS entre juillet 2003 et juillet 2006. Le surcoût pour la branche a été financé par une réserve inscrite au budget du FNASSPA dans le cadre de l’avenant à la COG des années 2003 et 2004.
 
@@ -6794,7 +6669,6 @@ c)  La mise en place de plans d’actions personnalisés (PAP)
 La procédure d’évaluation globale des besoins doit déboucher  sur l’élaboration d’un PAP qui peut recourir aux différents types d’interventions classiques de la caisse (aide ménagère, garde à domicile, aides techniques liées au logement) mais aussi à des prestations nouvelles que la CNAVTS cherche à développer.
 
 <!-- p. 297 -->
-<!-- entete-page: 300 COUR DES COMPTES -->
 
 Depuis 2003, elle expérimente deux nouvelles prestations visant à offrir des alternatives à l’hébergement permanent : l’aide à l’hébergement temporaire, destinée à pallier l’absence temporaire des aidants non professionnels (membres de la famille) et l’aide au retour à domicile après hospitalisation.
 
@@ -6835,7 +6709,6 @@ Depuis 2003, les règles budgétaires définies par la COG autorisent les report
 Les règles de répartition des dotations entre caisses et les modalités de gestion des reports appliquées jusqu’à présent conduisent à une distribution des dotations par bénéficiaire potentiel de l’action sociale très inégale d’une caisse à l’autre. Si l’on rapporte la dotation régionale au nombre de personnes âgées de 75 ans et plus, les écarts entre les CRAM dont les données sont homogènes, vont du simple au double. En 2003 elle variait entre 75 € dans la CRAM de Paris, et 153 € dans celle de Lille. Une partie seulement de ces écarts peut s’expliquer par des motifs économiques, puisqu’il s’agit d’aides sous conditions de ressources.
 
 <!-- p. 299 -->
-<!-- entete-page: 302 COUR DES COMPTES -->
 
 #### 2 – Les ressources humaines
 
@@ -6872,7 +6745,6 @@ Les départements ayant un rôle pivot dans ce partenariat, la qualité de ce de
 Le vieillissement de la population et la croissance des besoins d’aide qui en résultera devraient permettre à tous les intervenants de trouver leur place dans le dispositif. A l’action sociale des caisses des différents régimes de sécurité sociale et à l’aide sociale légale des départements s’ajoute en effet une action sociale facultative des collectivités territoriales très mal connue au niveau national. La coopération, la coordination ou la répartition des rôles entre ces acteurs  doivent s’adapter au contexte local et aux besoins de la population.
 
 <!-- p. 301 -->
-<!-- entete-page: 304 COUR DES COMPTES -->
 
 Dès lors que les caisses ne sont pas acteurs de terrain mais financeurs d’actions, elles doivent jouer un rôle déterminant dans l’évaluation des besoins de leurs assurés et la recherche des réponses adaptées avant de se fixer des objectifs de consommation de leurs budgets. Leur action doit être complémentaire et non redondante avec celle des collectivités territoriales.
 
@@ -7729,7 +7601,6 @@ Le déficit structurel des fonds de financement ne peut pas perdurer. La permane
 Le redressement des comptes appelle d’abord la recherche d’économies substantielles, tant dans les modes de gestion qu’en matière de prestations. Le rapport examine certains postes de dépenses qui pourraient faire l’objet de ces économies, qu’il s’agisse de la nécessaire réforme des conditions de la rétrocession des médicaments, des modifications à apporter aux conditions d’exercice des infirmiers libéraux, d’une meilleure maîtrise de certains postes de dépenses tels que celui des affections de longue durée (en raison de l’extension de leur champ) ou encore des très nombreux aménagements à apporter à l’action sociale dans le régime général et en particulier dans la branche famille.
 
 <!-- p. 338 -->
-<!-- entete-page: 344 COUR DES COMPTES -->
 
 L’hôpital représente plus de la moitié des dépenses d’assurance maladie. Dans ce secteur, l’introduction de la tarification à l’activité doit permettre d’ajuster le financement des établissements à la réalité de leur activité mais présente un risque avéré et préoccupant de hausse des dépenses.
 
@@ -7762,7 +7633,6 @@ Il convient en particulier de souligner, comme le fait la haute juridiction, l�
 S’agissant du fonds de financement des prestations sociales agricoles (FFIPSA) et du fonds de solidarité vieillesse (FSV), dont la Cour mentionne l’important déficit, nous souscrivons pleinement au constat porté par la haute juridiction selon lequel c’est à l’Etat que revient la responsabilité d’apurer ces déficits par l'affectation de ressources fiscales pérennes, sans préjudice des ressources de même nature affectées aux régimes de sécurité sociale.
 
 <!-- p. 341 -->
-<!-- entete-page: 348 COUR DES COMPTES -->
 
 La Cour a également consacré d’importants développements à la gestion de l’assurance maladie par des mutuelles et des sociétés d’assurance. L’implication de mutuelles qui assurent le service des prestations d’assurance maladie pour le compte des caisses de sécurité sociale est d’origine ancienne, et le partage des tâches qui en résulte doit être préservé. A ce titre, nous sommes attachés à ce que les conditions d’exercice de ces mutuelles soient pleinement cohérentes avec les missions et les modalités d’intervention des organismes de sécurité sociale, telles qu’elles sont établies par les conventions d’objectifs et de gestion, notamment en termes de transparence des remises de gestion, de tenue des comptes, de gestion du risque et d’efficience.
 
@@ -7801,7 +7671,6 @@ Les craintes de la Cour sur les dépenses hospitalières nécessitent un approfo
 En ce qui concerne la maîtrise de la dépense au titre des affections de longue durée (ALD), nous rejoignons la proposition de la Cour consistant à définir plus strictement les critères d’admission et de dissocier cette dernière de la prise en charge systématique à 100 %. S’agissant des remboursements de transports, nous pouvons préciser que la CNAMTS agit dans le sens préconisé par la Cour en encadrant ces dépenses par un référentiel à l’adresse des prescripteurs hospitaliers. Enfin, la recommandation de corriger le dispositif des indemnités journalières, notamment par le biais de la subrogation par l’employeur, devrait, selon nous, faire l’objet au préalable d’une application plus stricte des recommandations de l’IGAS (règles techniques de calcul et de cumul entre les indemnités journalières et d’autres revenus de remplacement).
 
 <!-- p. 343 -->
-<!-- entete-page: 350 COUR DES COMPTES -->
 
 Sur les ressources des organismes et le financement des déficits sociaux
 
@@ -7834,7 +7703,6 @@ Sur les recommandations résultant des contrôles effectués, notamment les obli
 2) S’agissant de l’État employeur, notre réponse de 2004 sur l’absence d’obligation pour l’État, comme pour tout autre régime spécial, d’aligner les taux et les assiettes des cotisations maladies sur ceux du régime général, reste d’actualité. Au demeurant, l’État est son propre assureur pour les arrêts maladie. Nous avons le plaisir d’indiquer, d’autre part, à la Cour que sa recommandation de transmettre aux URSSAF les pièces justificatives des paiements des cotisations trouvera son application dès le 1er janvier 2007 conformément à la COG 2006-2009 de l’ACOSS. Enfin, la dématérialisation de la déclaration et du paiement des cotisations de l’État employeur qui s’achèvera au terme de cette période conventionnelle permettra des contrôles similaires à ceux opérées sur les employeurs privés.
 
 <!-- p. 345 -->
-<!-- entete-page: 352 COUR DES COMPTES -->
 
 Sur la gestion des risques
 
@@ -7883,7 +7751,6 @@ La Cour relève la décélération des soins de ville en 2005. Les chiffres issu
 S’agissant des dépenses hospitalières, la CNAMTS s’emploie, au travers notamment de sa présence au sein du conseil de l’hospitalisation, à promouvoir la maîtrise des dépenses hospitalières, dans le cadre des objectifs financiers fixés par le Parlement. Néanmoins, les récentes réformes ont entraîné une perturbation importante des outils de suivi du secteur des établissements et nécessitent de repenser les modes de régulation de ce secteur.
 
 <!-- p. 349 -->
-<!-- entete-page: 358 COUR DES COMPTES -->
 
 Les difficultés du suivi des dépenses des cliniques privées en 2005 sont liées aux retards importants de facturation des cliniques suite à la mise en place de la T2A et, dans une moindre mesure, de la nouvelle nomenclature des actes techniques. Ces retards ont donné lieu à des avances aux établissements et perturbé fortement la liquidation et donc les statistiques des dépenses. La facturation retrouvant un rythme régulier, le suivi des dépenses des cliniques devrait être de bonne qualité au cours des prochaines années.
 
@@ -7942,7 +7809,6 @@ D'ores et déjà, comme l'indique le projet de rapport, des décisions ont été
 Les mesures de rééquilibrage structurel devront être prises dans le cadre des lois de finances et des lois de financement de la sécurité sociale, car elles ne peuvent venir que de transferts provenant de l'Etat ou de la sécurité sociale, ou de création de recettes nouvelles. Elles s'inscriront donc dans le cadre des grands équilibres des finances publiques, Ces mesures devront régler non seulement la question du déséquilibre annuel, mais aussi celle de la résorption des déficits cumulés.
 
 <!-- p. 351 -->
-<!-- entete-page: 360 COUR DES COMPTES -->
 
 Cependant, la suppression du FFIPSA envisagée par le projet de rapport ne parait pas être un élément de solution satisfaisant.
 
@@ -7989,7 +7855,6 @@ La Cour note que «  la stabilité de la structure des organismes du régime gé
 Il convient également de remarquer que l'organisation administrative de l'Assurance Maladie a été conçue autour d'une logique de production qui, en revanche, commence à dater ainsi que le signale la Cour et doit évoluer pour accompagner les objectifs stratégiques de la branche dans le domaine de la gestion du risque, de la relation client et de l'efficience.
 
 <!-- p. 353 -->
-<!-- entete-page: 362 COUR DES COMPTES -->
 
 Le nombre de départs à la retraite sur la période 2006-2009 de la prochaine COG constitue à cet égard une opportunité. L'évolution de l'organisation de l'Assurance Maladie devra garantir la continuité d'un service qualité en tous points du territoire, favoriser le développement de la mutualisation des activités et de la coopération entre les organismes.
 
@@ -8042,7 +7907,6 @@ La CARPV est gérée par des professionnels, proches des attentes et des besoins
 Enfin la taille modeste de la CARPV permet d’apporter aux vété-rinaires libéraux un service personnalisé, attentif et humaniste dont la qualité ne pourrait que se dégrader dans le cadre d’un rapprochement de caisses.
 
 <!-- p. 355 -->
-<!-- entete-page: 364 COUR DES COMPTES -->
 
 RÉPONSE DE LA CAISSE DE RETRAITE DES PERSONNELS DE
 
@@ -8101,7 +7965,6 @@ AGRICOLE (CCMSA)
 La CCMSA a engagé un certain nombre d'actions sur le sujet et notamment l'établissement d'un contrat de progrès pluriannuel avec la MSA de la Corse, avec pour objectif à la fois l'amélioration de la qualité de service, la poursuite de l'amélioration du recouvrement et l'accroissement de la performance économique.
 
 <!-- p. 357 -->
-<!-- entete-page: 366 COUR DES COMPTES -->
 
 Au regard de ces trois volets, la MSA de Corse s'est donc engagé à réduire les délais de paiement des prestations, à mettre en oeuvre la récente mesure de désendettement social, et à travailler sur le suivi du recouvrement suite à l'application de ces dispositions.
 
@@ -8156,7 +8019,6 @@ Parallèlement, la gestion des revenus de remplacement (indemnités journalière
 D’une manière générale, la démarche qui sera impulsée sur cette période quadriennale visera à optimiser et rationaliser l’organisation des différentes fonctions en prenant compte l’évolution des missions et, en particulier, la prééminence de celles concernant la régulation.
 
 <!-- p. 359 -->
-<!-- entete-page: 368 COUR DES COMPTES -->
 
 Sur le point concernant la « gestion très insuffisante du patrimoine immobilier » :
 
@@ -8201,7 +8063,6 @@ Compte tenu de la transmission systématique des déclarations des affiliés des
 Le ministre de l’agriculture et de la pêche partage cette analyse et estime que cette saisine systématique est coûteuse et pénalise les assurés relevant des sociétés d’assurance avec un délai supplémentaire d’instruction par rapport aux assurés de la MSA pour lesquels l’avis du contrôle médical n’est pas systématique.
 
 <!-- p. 361 -->
-<!-- entete-page: 370 COUR DES COMPTES -->
 
 Ce constat s’est imposé également aux opérateurs et une expérimentation d’un nouveau mode opérationnel d’échanges entre le groupement APRIA-RSA et la MSA a été menée en 2005 à l’initiative de la CCMSA, dans les régions Pays de la Loire, Bourgogne et Auvergne. Les objectifs généraux de ces nouvelles procédures de travail et d’échanges étaient de clarifier les domaines de compétence de chacun des intervenants, donner au groupement des délégations afin de simplifier les liaisons, éviter la prise en charge de lésions non accidentelles et réorganiser le circuit de reconnaissance des maladies professionnelles par nature complexe.
 
@@ -8242,7 +8103,6 @@ La Cour considère que les démarches de contrôle interne et de comptabilité a
 La stratégie de déploiement du contrôle interne en MSA est engagée.
 
 <!-- p. 363 -->
-<!-- entete-page: 372 COUR DES COMPTES -->
 
 Sur les onze processus relatifs à l’ATEXA, dix d’entre eux étaient décrits en décembre 2005 276  et les bonnes pratiques définies au plan national (3 à 4 par processus) avaient été diffusées aux organismes de MSA pour leur mise en œuvre au plan local.
 
@@ -8297,7 +8157,6 @@ La création d'une « branche » accidents du travail et maladies professionnell
 Tout en maintenant la pluralité d'assureurs et afin d'assurer l'unité du régime, le législateur a confié aux caisses de MSA et à la caisse centrale de la
 
 <!-- p. 365 -->
-<!-- entete-page: 374 COUR DES COMPTES -->
 
 MSA un certain nombre de missions pour lesquelles elles assurent un rôle pivot dans le fonctionnement de l'assurance ATEXA.
 
@@ -8352,7 +8211,6 @@ Au plan technique, il ne nous semble pas que la démonstration de dysfonctionnem
 Sur le plan des principes, nous considérons qu’il serait grave de remettre en cause cette liberté dont il a été prouvé, dans la réponse au relevé de constatations provisoires, qu’elle était effectivement exercée.
 
 <!-- p. 367 -->
-<!-- entete-page: 376 COUR DES COMPTES -->
 
 ## Le contrôle interne dans les centres informatiques
 
@@ -8401,7 +8259,6 @@ Une démarche expérimentale  de « datamining » (analyse multicritères de don
 Pour la sécurisation des paiements les deux dispositifs « feu vert » d’IBM et FANU de Bull seront remplacés en 2007 par un applicatif national et les échanges bancaires seront tous assurés au moyen de l’outil d’échange interbancaire Swiftnet.
 
 <!-- p. 369 -->
-<!-- entete-page: 378 COUR DES COMPTES -->
 
 Une approbation tacite des applications locales.
 
@@ -8460,7 +8317,6 @@ Les applications locales en CTI disparaîtront complètement avec la finalisatio
 Dans les CTI, toutes les applications locales ont été listées et analysées, et les plus pertinentes ont été prise en compte et planifiées dans les versions futures. Quelques adaptations techniques restent cependant incontournables pour les CTI IBM en raison des différences entre les systèmes BULL-IBM.
 
 <!-- p. 371 -->
-<!-- entete-page: 380 COUR DES COMPTES -->
 
 Sur les démarches en cours.
 
@@ -8505,7 +8361,6 @@ S’agissant toujours de la CMUC, la Cour critique ce qu’elle considère comme
 -que les médecins correspondants, lorsqu’ils reçoivent un bénéficiaire de la CMUC dans le parcours de soins, perçoivent les majorations prévues par la convention ; la loi ayant par ailleurs exonéré les bénéficiaires de la
 
 <!-- p. 373 -->
-<!-- entete-page: 382 COUR DES COMPTES -->
 
 CMUC de la participation forfaitaire de 1 €, ceux-ci ne supportent aucun reste à charge à l’intérieur du parcours de soins ;
 
@@ -8544,7 +8399,6 @@ En ce sens les mutuelles constituent un atout pour la protection sociale obligat
 De plus, pour l’année 2004 et selon les propres chiffres de la CNAMTS, le coût de la gestion d’un bénéficiaire actif du régime général s’élevait à 75,20 € alors que, dans le même temps, et ramené à un périmètre de gestion équivalent, la gestion d’un bénéficiaire actif au sein d’une mutuelle de fonctionnaires s’élevait à 66,11 € (soit plus de 9 € de différence).
 
 <!-- p. 375 -->
-<!-- entete-page: 384 COUR DES COMPTES -->
 
 Dans ces conditions, il devient difficile de s’associer aux conclusions de la Cour qui plaide, plus ou moins explicitement, pour la reprise par les caisses primaires des assurés gérés dans les sections locales mutualistes sans jamais démontrer les avantages dont pourrait en retirer la mutualité des assurés (baisse des coûts, amélioration de la qualité de service, système plus efficient, etc.)  Au fond, la Cour ne parvient pas à établir le lieu de causalité entre la reprise de la gestion des assurés des mutuelles et les perspectives d’amélioration pas plus d’ailleurs qu’elle ne s’interroge sur le réceptacle de cette reprise.
 
@@ -8583,7 +8437,6 @@ S’agissant de l’hypothèse d’absorption gestionnaire par le réseau des CP
 La MGEN se déclare tout à fait disposée à examiner positivement les conditions de bon service public et d’intérêt général pour la gestion de l’assurance maladie que pour que sa part elle assume depuis près de 60 ans. A cet égard la « triple condition » émise pour le maintien de la gestion délé- guée trouve à la MGEN de bonnes base de discussion : le gestion du risque est effective, la bonne collaboration à la certification des comptes acquise et les coûts de gestion soutiennent la comparaison avec ceux des CPAM.
 
 <!-- p. 377 -->
-<!-- entete-page: 386 COUR DES COMPTES -->
 
 RÉPONSE DE LA MUTUELLE DES ÉTUDIANTS (LMDE)
 
@@ -8620,7 +8473,6 @@ Quant aux contrôles dont la Cour précise qu’ils sont insuffisants dans une p
 -le contrôle exercé par les autorités de tutelle sur son contrôle interne : ce contrôle est exercé régulièrement chaque année par les CPAM qui auditent les centres de liquidation de la LMDE : pour l’année 2005, trois audits ont été réalisés par les CPAM de Montpellier, de Rennes et  de Bagnolet. Ils n'ont fait l'objet d'aucune critique particulière.
 
 <!-- p. 379 -->
-<!-- entete-page: 388 COUR DES COMPTES -->
 
 La LMDE fait aussi l’objet de contrôles thématiques par les DRASS : en 2005-2006, les DRASS de PACA, d’Aquitaine, de Bretagne, d’Ile-de-France et de la Réunion ont exercé ce contrôle sur les directions déléguées correspondantes quant à la bonne application des conditions de ressources et de résidence nécessaires à l’octroi de certaines prestations et sur les procé-dures mises en œuvre par la LMDE pour lutter contre les fraudes. L’audit des systèmes informatiques : à titre d’information, le commissaire aux comptes a diligenté un audit des systèmes informatiques de la LMDE dans le cadre de sa mission de certification des comptes, au titre de l’année 2005.
 
@@ -8653,7 +8505,6 @@ Mais force est de constater que la traduction dans les coûts de gestion de la p
 Ce poste de dépenses est systématiquement ignoré par la Cour : l'obligation de développer au sein de la population étudiante, qui a certes moins besoin de soins, des actions de prévention et d’éducation à l’assurance maladie, est à l’origine de la création du régime étudiant de sécurité sociale. En appréhendant de manière spécifique les problématiques de santé, les mutuelles étudiantes agissent pour développer des comportements sanitaires vertueux, susceptibles de générer à terme des économies actuelles et futures à l’assurance maladie, et de réduire un taux de morbidité évitable. Dans le cadre de la gestion du risque, la Cour ne mentionne pas cet aspect pourtant déterminant de l’activité des mutuelles étudiantes. Le coût pour la LMDE de ce poste s’élève aujourd’hui à 5.50 % de ses charges pour la gestion du régime obligatoire.
 
 <!-- p. 381 -->
-<!-- entete-page: 390 COUR DES COMPTES -->
 
 Il est également important de rappeler à la Cour qu’aux termes du contrat pluriannuel de gestion (point 6 de l’annexe 1 du contrat) les mutuelles étudiantes « interviennent indirectement, en appui des CPAM » pour ce qui concerne la liquidation médico administrative. Pour autant, la LMDE participe activement à la promotion des médicaments génériques auprès de ses affiliés étudiants, au travers d’une insertion systématique sur tous les documents édités par la LMDE en direction de ses affiliés à propos des avantages de ces médicaments. Une étude menée sur la consommation de janvier 2003 à janvier 2004 montre une nette diminution de la consommation des médicaments non génériques au profit des génériques. Cet effort est actuellement amplifié. Par ailleurs, la LMDE constate la faiblesse de ce dispositif au sein des différentes CPAM. Mais contrairement à ce qui est affirmé par la Cour pour rechercher les causes de l’insuffisance de cette gestion médico administrative, la question n’est pas dans un obstacle nouveau créé par la délégation de gestion mais bien plus dans une insuffisance de l’assurance maladie de mettre en place une gestion médico administrative efficace et respectant les principes du secret médical. D’ailleurs, la Cour a souligné précédemment, la nécessité de « développer cette liquidation médico administrative au sein de tous les organismes d’assurance maladie.»
 
@@ -8684,7 +8535,6 @@ Pourtant la gestion de qualité que remplissent ces différents organismes est e
 L'USEM regrette en effet que ce rapport fasse abstraction de ces enjeux de santé publique, qui sont majeurs dans le public étudiant. Les chiffres suivant le démontrent sans équivoque : 10 % des étudiants, comme l'a montré récemment l'enquête santé nationale USEM/FNORS (fédération nationale des observatoires régionaux de la santé) de juin 2005, sont sujets à des pensées suicidaires au cours de l'année universitaire. L'alcool est de loin la substance psychoactive la plus consommée au cours des trente derniers jours chez les jeunes de 18 ans, 8 sur 10 (76 % pour les filles et 84 % pour les garçons) en déclarent au moins un usage au cours de cette période. Plus de la moitié des jeunes de 18 ans (66 % des garçons et 52 % des filles) ont déjà fumé au moins une fois du cannabis, et ces chiffres sont 2 à 3 fois plus élevés qu'il y a 10 ans. La population de 20 à 29 ans, est celle qui est le plus touchée par le virus VIH.
 
 <!-- p. 383 -->
-<!-- entete-page: 392 COUR DES COMPTES -->
 
 Il eut sans doute été utile dans cette perspective d'insister sur les moyens à mettre en œuvre et sur les méthodes d'action aptes à apporter les bonnes réponses à ces enjeux de santé publique. C'est ainsi que nous pensons que notre organisation fondée sur des liens de proximité avec les étudiants réguliers, tout au long de l'année universitaire, permet d'apporter une réponse à ces enjeux avec une réelle qualité de service. C’est comme cela qu’il faut comprendre les différentes caractéristiques du régime étudiant, développées dans le cadre donné par la CNAMTS, en s’attachant à accompagner l’étudiant dans la gestion de sa santé. Notre métier n’est ainsi plus celui d’un simple guichet de remboursement. Cette proximité des mutuelles étudiantes est déterminante si l'on veut faire évoluer les comportements à risques.
 
@@ -8707,7 +8557,6 @@ Par ailleurs, si l’on recherche des comparaisons en terme de productivité, la
 Aussi nous sommes fondés à penser que l’absorption de ce régime par le régime général, à la lumière de l’évolution prévisible des effectifs de la CNAMTS, avec plus de 10 000 départs prévus entre 2006 et 2009, dans le cadre de la COG entre l'Etat et la CNAMTS, entraînerait de facto un surcoût pour la collectivité, contrairement aux conclusions optimistes vers lesquelles s’achemine de façon trop hâtive la Cour. Et d'autre part, il faut aussi considérer que toutes les activités de proximité, souhaitées par le législateur pour lutter contre les problèmes de santé étudiants, ainsi que toutes les activités d’assurance maladie spécifiques à cette population resteront une charge réelle pour maintenir la qualité de service, dont le coût ne peut être occulté aussi facilement.
 
 <!-- p. 385 -->
-<!-- entete-page: 394 COUR DES COMPTES -->
 
 Un autre ratio utilisé montre bien le décalage d’appréciation quant aux objectifs de santé publique poursuivis et qui laisse entendre que les étudiants consommant moins de prestations de santé, le régime étudiant serait trop rémunéré par rapport aux autres. Ce raisonnement n’est pas abouti, car il omet de préciser que les prestations de soins des étudiants, ne sont pas de même nature que celles du reste de la population : elle concerne des pathologies dont les traitements sont moins onéreux que pour le reste de la population. Par contre, pour ce type de population, les actions de pédagogie, de formation, d’éducation à la santé, ainsi que la répétition des messages notamment en matière de prévention, garantissent l’efficience des soins pratiqués. A titre d’exemple, il faut savoir que les mutuelles étudiantes régionales gèrent la CMU des étudiants, diffusent l’information sur cette aide sociale en matière de santé et surtout aident les candidats à monter les dossiers de demande de CMU ou de crédit d’impôt pour l’acquisition d’une complémentaire santé.
 
@@ -8738,7 +8587,6 @@ La CNAMTS souhaite que les bénéficiaires dont le risque obligatoire est géré
 La multiplicité des systèmes informatiques, nécessitant en cas d’intégration de mesures nouvelles, notamment pour l’application de la réforme de l’assurance maladie, des développements redondants dont le régime général est amené à  supporter le financement, ne semble pas indispensable à l’amélioration du service rendu. L’élargissement de la base d’amortissement des frais fixes du régime général paraît en effet hautement souhaitable dans un contexte d’impérieuse nécessité de réduire les déséquilibres financiers de notre système d’assurance maladie obligatoire. La normalisation des procédures des différentes mutuelles, par exemple pour les relations avec le service médical du régime général pour la mise en œuvre  de la liquidation médico-administrative parait par ailleurs indispensable à l’implication efficace des mutuelles dans la régulation des dépenses de santé.
 
 <!-- p. 387 -->
-<!-- entete-page: 396 COUR DES COMPTES -->
 
 Certes des projets sont en cours afin d’améliorer, à la marge, l’efficience de les gestion entre les différents régimes. Un projet en cours concerne  l’intégration des mutuelles, et notamment des mutuelles d’étudiants, dans un système de mutation inter régimes des dossiers des bénéficiaires et devrait améliorer le service rendu et le respect des dispositions prévoyant le parcours de soins.
 
@@ -8781,7 +8629,6 @@ Concernant la globalité de vos critiques, j'achopperai sur le qualificatif de �
 -la création de nouvelles prestations de service n'a pas conduit à « une dispersion inutile des crédits’ », mais à la prise de conscience de la totalité des besoins.
 
 <!-- p. 389 -->
-<!-- entete-page: 398 COUR DES COMPTES -->
 
 Les effets d'aubaine dont ont pu profiter certaines communes étaient sans doute inévitables, dans le contexte de montée en puissance des plans crèches successifs; et inversement, la recherche d'une sélectivité pertinente ne peut se baser sur le seul potentiel financier des communes.
 
@@ -8830,7 +8677,6 @@ La PSU a rendu obligatoire, pour l’ensemble des gestionnaires, l’application
 En contrepartie de l’application du barème institutionnel des participa-tions familiales, la CAF verse 66 % du prix de revient, dans la limite d’un prix plafond, déduction faite des participations familiales. De ce fait, plus les participations des familles sont faibles, plus le montant de la prestation de service est élevé. Ce système de financement favorise la mixité sociale, sans pénaliser les communes dont les résidents disposent de revenus modestes.
 
 <!-- p. 391 -->
-<!-- entete-page: 400 COUR DES COMPTES -->
 
 L’année 2005 a connu une baisse moyenne des participations familiales. Cette baisse est due, pour partie, à une diminution du nombre d’actes payés par les familles (facturation en fonction des besoins) ainsi qu’à l’accueil de familles à revenus modestes du fait de l’application du barème national des participations familiales. Pour certaines structures, l’augmenta-tion du prix plafond de la PSU n’a pas suffi à compenser la baisse des participations familiales. Un contrat d’objectif de passage à la PSU a alors été mis en place afin de leur garantir une stabilité des recettes durant trois ans. Quelques contrats ont été signés en 2004, mais l’essentiel des gestionnaires ayant adopté la réforme en 2005, ce n’est qu’à la fin de l’année 2006 qu’il sera possible d’avoir une première vision exhaustive du nombre de contrats signés et des montants financiers correspondants.
 
@@ -8885,7 +8731,6 @@ L’objectif était de couvrir progressivement l’ensemble du territoire nation
 Elle a voulu rendre les services plus accessibles aux familles les plus fragilisées. L’application d’un barème national modulé en fonction des capacités contributives des familles a constitué, dès le lancement du contrat enfance, l’une des conditions d’éligibilité à la prestation de service bonifiée.
 
 <!-- p. 393 -->
-<!-- entete-page: 402 COUR DES COMPTES -->
 
 Cette politique a recherché l’équité territoriale en dotant les petites communes de moins de 5 000 habitants d’avantages particuliers.
 
@@ -8942,7 +8787,6 @@ Des lacunes existent effectivement en la matière, auxquelles entendent remédie
 S’agissant des difficultés de procéder à des requêtes, la CNAF est consciente de cette situation. Aussi a-t-elle engagé plusieurs actions en 2005 pour améliorer les instruments de suivi et de pilotage, notamment :
 
 <!-- p. 395 -->
-<!-- entete-page: 404 COUR DES COMPTES -->
 
 -la création d'un tableau de bord du fonds de solidarité logement (FSL) dont la mise en oeuvre est prévue en juin 2006 ;
 
@@ -9003,7 +8847,6 @@ Les travaux relatifs à la mise en œuvre des nouvelles orientations de la polit
 -la refonte du système d’information d’action sociale en cohérence avec les nouvelles orientations ;
 
 <!-- p. 397 -->
-<!-- entete-page: 406 COUR DES COMPTES -->
 
 -l’amélioration de la coordination avec les conseils généraux avec notamment la signature d’une convention avec la CNSA.
 
@@ -9046,7 +8889,6 @@ Compte tenu des modalités de l’adossement qui ont respecté le principe de ne
 Au niveau des régimes, l’adossement a les mêmes effets financiers qu’une intégration pleine et entière : employeurs et salariés des industries électriques et gazières supportent, comme ceux du régime général, les hausses de cotisation nécessaires à l’équilibre des régimes gérés par la CNAVTS, l’ARRCO et l’AGIRC. Seul le recalage initial de la cotisation salariale a fait l’objet d’une compensation.
 
 <!-- p. 399 -->
-<!-- entete-page: 408 COUR DES COMPTES -->
 
 Un régime spécial de sécurité sociale qui joue aussi le rôle d’un ré-gime de retraite d’entreprise, à l’échelle d’une branche professionnelle.
 
@@ -9087,7 +8929,6 @@ De plus, le régime général est pour environ 20 % de ses ressources financé p
 Enfin il convient de rappeler que le régime spécial des IEG est, depuis l’origine, contributeur dans les dispositifs de compensations inter régimes vis à vis des régimes de retraite démographiquement défavorisés. Ceci qu’il s’agisse de la compensation démographique généralisée instituée entre les régimes légaux de retraite en 1974 ou de la compensation spécifique entre les régimes spéciaux instituée en 1986. La charge pour le régime spécial des IEG représentait 122 M€ au titre de l’exercice 2005.
 
 <!-- p. 401 -->
-<!-- entete-page: 410 COUR DES COMPTES -->
 
 3/ Sur les « droits spécifiques » : le régime spécial est intégralement auto financé par le secteur de l’énergie et la contribution tarifaire est neutre pour le client final comme pour le contribuable
 
@@ -9170,7 +9011,6 @@ A cet égard, le financement des droits spécifiques passés afférents aux acti
 <!-- /tableau -->
 
 <!-- p. 403 -->
-<!-- entete-page: 412 COUR DES COMPTES -->
 
 <!-- p. 404 -->
 
@@ -9247,7 +9087,6 @@ GLOSSAIRE
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: 414 COUR DES COMPTES -->
 
 <!-- p. 406 -->
 
@@ -9325,7 +9164,6 @@ GLOSSAIRE
 <!-- /tableau -->
 
 <!-- p. 407 -->
-<!-- entete-page: 416 COUR DES COMPTES -->
 
 <!-- p. 408 -->
 
@@ -9387,4 +9225,3 @@ GLOSSAIRE
 <!-- /tableau -->
 
 <!-- p. 409 -->
-<!-- entete-page: 418 COUR DES COMPTES -->

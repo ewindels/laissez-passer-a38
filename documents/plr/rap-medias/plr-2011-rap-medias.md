@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2011
 
@@ -93,7 +92,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2011 Médias, livre et industries culturelles Mission 7 -->
 
 ### MISSION
 
@@ -104,7 +102,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits 13
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -113,7 +110,6 @@ Récapitulation des crédits 13
 Dans un environnement de plus en plus concurrentiel et marqué par d’importants bouleversements technologiques, les défis auxquels les médias, le livre et les industries culturelles doivent faire face sont nombreux. Le passage au numérique, la modification des modes de consommation et la concurrence internationale accrue sont autant de gageures auxquelles les différents bénéficiaires des crédits de la mission « Médias, livre et industries culturelles » ont à répondre. Dans un même temps, l'Etat a continué à apporter à France Télévisions un financement complémentaire de ses missions de service public du fait de la perte de recettes commerciales occasionnées par la disparition de la publicité en soirée. Le monde de la presse (programme 180 « Presse ») doit s’adapter aux nouvelles exigences technologiques et économiques du secteur. Ces mutations ont été au cœur des débats des États généraux de la presse du dernier trimestre 2008 qui ont abouti aux mesures décidées par le Président de la République le 23 janvier 2009 et mises en œuvre dès l’année 2009. Pour accompagner ces mutations, la réforme des aides publiques directes à la presse, annoncée à l'issue des États généraux de la presse a été débattue en 2011 au sein d'une instance de concertation mise en place par le Ministre de la culture et de la communication. Elle verra le jour en 2012. Dans la fidélité aux principes qui fondent le dispositif français d'aide à la presse - défense du pluralisme, indépendance des entreprises de presse et des rédactions, neutralité, liberté du commerce et de l'industrie -, cette réforme se traduira notamment par l'évolution de plusieurs aides directes. Précédemment répartis sur différents programmes de la mission « Culture », les crédits consacrés aux politiques publiques en faveur du livre, de la lecture et des industries culturelles sont rassemblés, à compter de 2011, au sein d'un programme spécifique nouvellement créé et intégré à la mission « Médias, livre et industries culturelles » (programme 334 « Livre et industries culturelles »). Les crédits plus spécialement dédiés à la politique du livre ont permis en 2011 la mise en œuvre des priorités stratégiques assignées à cette politique, qui sont principalement : la modernisation de la Bibliothèque nationale de France (BnF) et la valorisation du patrimoine des bibliothèques territoriales, qui constituent un enjeu de long terme et mobilisent l'essentiel des crédits du nouveau programme 334 ; le développement de la lecture, qui demeure l'une des priorités du ministère de la culture et de la communication, à travers la poursuite de la mise en œuvre du plan lecture et de ses 14 propositions ; la régulation de l'économie du livre, qui a pour ambition, dans un environnement évolutif, de préserver la diversité et la qualité de la création en maintenant les équilibres prévalant entre les différents acteurs de la filière ; enfin, l'accompagnement des projets de développement numérique, portés aussi bien par les acteurs de la création que par les institutions patrimoniales, qui reste un des axes forts de la politique ministérielle en faveur du livre et de ses usages. Concernant plus largement l'ensemble des industries culturelles, le nouveau contexte numérique et les nouveaux usages numériques conduisent à la fois les acteurs de ces secteurs à adapter leurs modèles économiques et l’État à repenser fondamentalement les modalités de son intervention avec pour objectifs essentiels de garantir le renouvellement des œuvres, des talents et d'assurer le pluralisme des acteurs. La réforme de l’audiovisuel extérieur français, dont une partie des crédits sont retracés au sein du programme 115 « Action audiovisuelle extérieure », a pour objectif d’améliorer la cohérence de la politique audiovisuelle extérieure de la France et l’efficacité de chacune de ses sociétés, afin de leur permettre de rivaliser avec les grands médias internationaux et d’affirmer la présence et l’influence française et francophone dans le paysage audiovisuel mondial. La présente mission complète en outre, à travers le programme 313 « Contribution à l’audiovisuel et à la diversité radiophonique », le financement de France Télévisions, dans le cadre de la réforme de l’audiovisuel public qui depuis 2009 se traduit notamment par la suppression partielle de la publicité sur les antennes du groupe et donc par une évolution importante de son modèle économique.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Médias, livre et industries culturelles 9 -->
 
 Au travers du même programme 313 sont prises en charge les dépenses liées au financement du passage à la télévision tout numérique au travers du Groupement d’intérêt public (GIP) France Télé Numérique. Ce processus est encadré par la loi n° 2007-309 du 5 mars 2007 relative à la modernisation de la diffusion audiovisuelle et à la télévision du futur. Le passage à la télévision tout numérique s'est achevé avec succès le 30 novembre 2011 en métropole et en outre-mer. Il fait rentrer le paysage audiovisuel dans une ère nouvelle, renchérissant considérablement l'offre télévisuelle à disposition de tous les foyers français. Il permet en outre la libération de fréquences au profit des futurs services mobiles à haut-débit. Le financement de cette action a permis d'accompagner les plus défavorisés lors de ces mutations majeures. Enfin, le programme 313 comprend également une composante radiophonique avec les crédits correspondant au soutien des radios associatives qui remplissent, tant en métropole qu'outre-mer, la mission de communication sociale de proximité que le législateur leur a confiée. Le maintien des crédits a permis de faire face aux deux principaux défis de l’année 2011 concernant le soutien à l’expression radiophonique locale : revaloriser les subventions accordées aux radios associatives en respectant l'enveloppe de crédits votée en loi de finances initiale (pérennisation du système d'aides à enveloppes fermées), tout en faisant face à l’augmentation du nombre de radios autorisées par le Conseil supérieur de l’audiovisuel ces dernières années.
 
@@ -122,12 +118,10 @@ Au travers du même programme 313 sont prises en charge les dépenses liées au 
 La mission « Médias, livre et industries culturelles » est marquée par des réformes ambitieuses. Le programme 180 « Presse » rassemble les crédits permettant de mettre en place le plan de réforme de la presse décidé à l’issue des États généraux de la presse écrite. Ce plan sur trois ans (2009-2011) comprend des mesures structurelles, destinées à surmonter les handicaps français en matière de distribution et d’impression, à favoriser la lecture de la presse et à inventer un cadre pour le développement numérique de la presse. Les mesures issues des États généraux de la presse écrite regroupent à la fois des dispositifs de soutien exceptionnel lié à la conjoncture économique et des réformes en profondeur des structures du secteur. La dernière année de ce plan s’est traduite par la poursuite de la mise en œuvre de mesures phares telles que le plan massif d’aide au développement du portage ou l’invention d’un nouveau cadre au développement numérique, grâce à la création d’un statut d’éditeur de presse en ligne et du fonds d’aide au développement de services de presse en ligne. Ce fonds est ouvert aux sites de presse en ligne n’éditant pas de version papier, les « pure players », afin de contribuer au financement de leurs projets de développement numérique. En matière de distribution, les réformes visent à augmenter la capillarité du réseau avec l’ouverture de points de vente supplémentaires et à mieux organiser les relations entre les différents niveaux de la chaîne de distribution (messageries, dépositaires et diffuseurs). Les crédits du programme « Presse » permettent également de fidéliser ou de conquérir de nouveaux lecteurs pour la presse. Outre l’augmentation des crédits du fonds d’aide au portage qui permet d’assurer le développement de ce mode de diffusion, l’abonnement de chaque jeune de 18 ans à un quotidien de son choix, un jour par semaine pendant un an, constitue une mesure d’encouragement à la lecture pour les jeunes. Le programme 334 « Livre et industries culturelles » regroupe désormais les crédits consacrés, d'une part, à la politique en faveur du livre et de la lecture (action 1) et, d'autre part, aux priorités du ministère de la Culture et de la communication en matière d'industries culturelles, notamment en matière de musique enregistrée. L'année 2011 aura vu le déploiement des actions réformatrices initiées dans le cadre des 14 propositions pour le développement de la lecture annoncées par le Ministre en 2010, qui s'articulent autour de 3 axes : adapter les structures aux nouveaux usages de lecture, soutenir les projets innovants et mettre à disposition des outils d'évaluation.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 L'effort de modernisation engagé par la Bibliothèque nationale de France (BnF) dans le cadre du contrat de performance conclu avec le ministère de la culture de la communication en juillet 2009 a été poursuivi en 2011. Parmi les objectifs inscrits au contrat figurent à titre principal : la mise en place d'une bibliothèque numérique de référence, qui bénéficie également de crédits extra-budgétaires affectés par le Centre national du livre ; l'adaptation et le renouvellement de l'offre et des services en direction des publics, qui passe notamment par la réforme de la Bibliothèque du Haut-de-Jardin ; la rénovation du quadrilatère Richelieu, site historique de la BnF, qui constitue une des priorités des grands projets immobiliers du ministère de la culture et de la communication. Enfin, le ministère de la culture et de la communication a poursuivi son action en faveur des différents acteurs de la chaîne du livre, qui s'appuie à la fois sur des interventions directes, sur des mesures de régulation et sur des études intéressant le secteur du livre, et qui s'articule principalement autour des grands axes du « plan livre » initié en 2007. L'année 2011 aura de ce point de vue permis d'importantes avancées, qu'il s'agisse notamment des aménagements apportés au dispositif de labellisation des librairies indépendantes de référence (label LIR) ou de l'adoption de la loi du 26 mai 2011 relative au prix du livre numérique qui reprend, en les adaptant, les principes vertueux de la loi du 10 août 1981 sur le prix unique du livre, ou enfin de l'adoption de la loi du 1er mars 2012 relative à l'exploitation numérique des livres indisponibles du  XXe siècle qui rend possible la mise en œuvre d'un important projet conçu avec les éditeurs, les auteurs, la BnF et le Commissariat général à l'investissement visant à faire renaître un corpus de 500 000 livres sous droits. L'action conduite par les pouvoirs publics pour la protection du droit d'auteur sur les réseaux numériques et le développement d'offres légales diversifiées de contenus culturels en ligne (musique, audiovisuel, cinéma, livre, presse) a enregistré en 2011 de nouvelles avancées, telles que le déploiement de l'action de la Haute Autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) ou encore le lancement de la Carte musique (correspondant à la prise en charge par le ministère de 50 % de son coût dans la limite de 25 euros par bénéficiaire) en faveur des jeunes âgés de 12 à 25 ans. La signature, le 17 janvier 2011, de la charte « 13 engagements en faveur de la musique en ligne » a renouvelé la mobilisation collective de la filière afin de proposer aux amateurs de musique des services en ligne innovants et attractifs, moteurs de la croissance du marché et rémunérateurs pour les ayants droit. Pour autant, le contexte difficile qui continue à impacter négativement l’économie du secteur et la diversité des œuvres a conduit le ministère de la culture et de la communication à engager une mission visant à expertiser la possibilité de créer un Centre national de la musique à l’image de ce qui existe dans les domaines du livre et de la lecture d'une part et du cinéma et de l’audiovisuel d'autre part. Aboutissement de cette mission, le rapport « Création musicale et diversité à l'ère numérique », remis le 30 septembre 2011, a préconisé la mise en œuvre à brève échéance d’une telle structure afin notamment de mieux structurer les acteurs et renforcer la solidarité inter-professionnelle de la filière musicale notamment au regard des enjeux liés au numérique. La préfiguration du nouvel établissement public a été engagée dès la fin 2011. Le programme 115 « Action audiovisuelle extérieure », qui réunit les crédits destinés à la société holding Audiovisuel extérieur de la France et à travers elle France 24, RFI et TV5 Monde, permet de regrouper les crédits nécessaires à la mise en œuvre de la réforme de l’audiovisuel extérieur de la France, décidée par le Président de la République. Cette réforme vise à améliorer la cohérence, la lisibilité et l’efficacité de la politique audiovisuelle extérieure française. Elle a également pour objectif de moderniser et mieux coordonner les actions des sociétés France 24, RFI et TV5 Monde, en particulier à travers la mise en place de synergies entre ces trois sociétés. En 2011, le groupe AEF a poursuivi la mise en œuvre de la réforme de l'audiovisuel extérieur, s'appuyant sur la complémentarité de l'offre de ses sociétés filiales (RFI et France 24) et de sa chaîne partenaire (TV5 Monde). La constitution du groupe audiovisuel extérieur de la France autour de la société holding AEF nécessitait des réorganisations capitalistiques. La société holding AEF, créée en avril 2008, détenait présent 100 % de RFI et France 24, ainsi que 49 % du partenaire TV5 Monde. L'année 2011 a vu la préparation de la réalisation de la fusion juridique entre France 24 et RFI, qui a été entérinée par l'assemblée générale extraordinaire d'AEF du 13 février 2012.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2011 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Médias, livre et industries culturelles 11 -->
 
 ### S'agissant du programme 313 « Contribution à l'audiovisuel et à la diversité radiophonique » :
 
@@ -201,7 +195,6 @@ L'effort de modernisation engagé par la Bibliothèque nationale de France (BnF)
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2011 -->
 
 La réforme de l’audiovisuel extérieur décidée en 2007 constitue une évolution déterminante dans le paysage audiovisuel public français. L’indicateur retraçant l’audience réelle des chaînes de l’audiovisuel extérieur permet d’évaluer les impacts de cette réforme. En mesurant la présence française et francophone dans le paysage audiovisuel mondial, cet indicateur rend compte de l’amélioration des audiences devant résulter des investissements consentis par l’État en faveur du développement et de la modernisation des entreprises de l’audiovisuel extérieur. L’évolution des audiences de France 24 en 2011 s’inscrit dans une dynamique de hausse générale, tandis que celle de RFI diffère selon les zones géographiques. Enfin, l'audience de TV5 Monde affiche une baisse dans les pays marqués par un fort accroissement de la concurrence et de la transition de l’analogique au numérique, mais enregistre une progression sensible au Maghreb.
 
@@ -212,7 +205,6 @@ L’indicateur retraçant la diffusion des titres les plus aidés mesure concrè
 Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du portage dans le cadre des États généraux de la presse écrite, l’indicateur « Développement du portage de la presse » permet de rendre compte de l’évolution de ce nouveau mode de diffusion et de mesurer l’efficacité de l’effort financier entrepris à ce titre par l’État. Les premières estimations de l'année 2011 traduisent ainsi une légère accélération du développement du portage.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS Mission Médias, livre et industries culturelles 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -246,7 +238,6 @@ Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du 
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLR 2011 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -282,7 +273,6 @@ Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2011 RÉCAPITULATION DES CRÉDITS Mission Médias, livre et industries culturelles 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -331,7 +321,6 @@ Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du 
 # PROGRAMME 180
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2011 Programme n° 180 Presse 17 -->
 
 ### PROGRAMME 180
 
@@ -349,7 +338,6 @@ Par ailleurs, compte tenu du soutien massif apporté par l’État en faveur du 
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -394,7 +382,6 @@ S’agissant de l’Agence France-Presse, le contrat d’objectifs et de moyens 
 ### INDICATEUR 4.2 Part de l’aide publique globale accordée à la presse quotidienne d’information politique et générale
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 180 Presse 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -433,7 +420,6 @@ S’agissant de l’Agence France-Presse, le contrat d’objectifs et de moyens 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -468,7 +454,6 @@ S’agissant de l’Agence France-Presse, le contrat d’objectifs et de moyens 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 180 Presse 21 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -485,7 +470,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p022-t236 pages=22 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -511,7 +495,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 180 Presse 23 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -541,7 +524,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -575,7 +557,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 180 Presse 25 -->
 
 <!-- tableau id=p025-t137 pages=25 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D’ÉTAT  (1)
@@ -591,7 +572,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -612,14 +592,12 @@ Action n°01 (27,62 %)
 Action n°02 (72,38 %)
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 180 Presse 27 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
 Les aides accordées par l’État au secteur de la presse écrite constituent l'un des volets de la politique de la communication, qui vise à faciliter l’exercice de la liberté d’expression et de la liberté d’information indispensable à la vie démocratique. Les aides à la presse écrite prennent la forme d’aides directes et d’aides indirectes. Les aides directes, dont les crédits sont inscrits au sein de la mission « Médias, livre et industries culturelles », sont destinées à soutenir la diffusion des publications de presse, à permettre le maintien de celles qui bénéficient de faibles ressources publicitaires et à soutenir la modernisation de la presse écrite. Une partie de l’aide au transport postal de la presse voit ses crédits inscrits au sein du programme « Développement des entreprises et de l’emploi » de la mission « Économie ». Figurent également au sein du programme « Presse » les crédits consacrés par l’État au financement des abonnements qu’il souscrit auprès de l’Agence France-Presse (AFP). La mise en œuvre de la politique publique présentée dans ce programme s'appuie également sur des dépenses fiscales en faveur de la presse. Le taux « super réduit » de la TVA réservé depuis 1977 aux quotidiens et assimilés a été étendu à tous les périodiques à partir du 1er janvier 1989, par l'article 88 de la loi n° 87-1060 du 30 décembre 1987. L'imposition des publications de presse au taux de TVA de 2,10 % a représenté, par rapport à l'assujettissement au taux réduit de 5,5 %, une dépense fiscale de 195 millions d’euros en 2011. Une déduction spéciale d’impôt sur le revenu et d’impôt sur les sociétés est prévue en faveur des entreprises de presse. Les dispositions de l'article 39 bis A du Code Général des Impôts permettent aux entreprises de presse qui exploitent soit un journal quotidien, soit une revue d’une périodicité au maximum mensuelle, consacrée pour une large part à l’information politique et générale, soit un service de presse en ligne reconnu, consacré pour une large part à l'information politique et générale, de bénéficier d’un régime spécial de provisions destinées au financement de leurs investissements. L’article 39 bis A du code général des impôts a par ailleurs été modifié par la loi n° 2009-669 du 12 juin 2009 « Création et Internet » en étendant son champ d’application à la presse en ligne, et en étendant le périmètre des investissements éligibles aux dépenses d’immobilisation imputables à la recherche, au développement technologique et à l’innovation. Le décret n° 2010-412 du 27 avril 2010 relatif à la provision pour investissement en faveur des entreprises de presse a élargi le champ des bénéficiaires de ce dispositif pour y inclure une partie de la presse spécialisée. Le coût de ce dispositif a été pour 2011 de moins de 500 000 €. Un autre mécanisme de réduction d’impôt sur les sociétés existe pour les entreprises entrant dans le capital des entreprises de presse éditant des publications d’information politique et générale (article 220 undecies du CGI). La réduction d’impôt est égale à 25 % du montant des sommes versées au titre des souscriptions en numéraire au capital de ces sociétés. Elle a représenté une dépense fiscale d’un montant de moins de 500 000 € en 2011. D’autres mécanismes d’aides indirectes complètent le dispositif de soutien à la presse. Sur le plan fiscal, on peut évoquer l’exonération de la contribution économique territoriale pour les entreprises de presse, la faculté pour les collectivités territoriales d’exonérer les diffuseurs de presse de la contribution économique territoriale ou l’allocation forfaitaire pour frais d’emploi des journalistes. Sur le plan des cotisations sociales, on peut mentionner le régime dérogatoire de calcul des cotisations des vendeurs colporteurs et des porteurs de presse, les modalités de calcul des cotisations sociales des journalistes et le statut social des correspondants locaux de presse. Dans le cadre des États généraux de la presse écrite, une mesure nouvelle tendant à l’exonération de certaines charges patronales des rémunérations des vendeurs-colporteurs et porteurs de presse a été créée par loi de finances rectificative du 20 avril 2009. Le responsable du programme est le directeur général des médias et des industries culturelles.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -628,7 +606,6 @@ ACTION n° 01 : Abonnement de l’État à l’AFP
 ACTION n° 02 : Aides à la presse
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -669,7 +646,6 @@ Les chiffres sur le réalisé sont donnés aux taux de change réels. NB : Le mo
 Le développement de l’AFP est mesuré par deux indicateurs destinés à évaluer le degré de réalisation du contrat d’objectifs et de moyens qui lie l’État et l’Agence jusqu’en 2013. Le premier indicateur rend compte des performances commerciales de l’Agence sur les produits et les marchés à fort potentiel de croissance. Il est mesuré au travers de deux sous-indicateurs : le chiffre d’affaires provenant des marchés à fort potentiel de croissance et le chiffre d'affaires provenant de l’offre multimédia. L'AFP construit chaque année ses prévisions en partant de chaque contrat et en étudiant au cas par cas s'il existe des risques de désabonnement, de renégociation à la baisse ou, au contraire, des opportunités d'augmentation. Est prise en compte également une prévision non identifiée de nouveaux contrats et/ou de pertes non identifiées de contrats. L'ensemble de ces éléments est analysé à la lumière des performances des années passées et de critères macroéconomiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 La comparaison entre 2010 et 2011 fait apparaître une baisse de 1,4 % du chiffre d’affaires provenant des marchés à fort potentiel de croissance et une augmentation de 9,6 % pour le chiffre d’affaires provenant de l’offre multimédia. Les écarts observés entre 2010 et 2011 s'expliquent par un effet de taux de change (en 2011, la parité de l'euro a baissé sensiblement par rapport à 2010). Hors correction des effets de change, sur les marchés à fort potentiel de croissance, l’écart de 0,5 M€ par rapport à 2010 se décompose en : +0,1 M€ sur l’Amérique du Nord, +0,1 M€ sur l’Amérique Latine, +0,2 M€ sur l’Asie et -0,9 M€ sur le Moyen-Orient. Sur l’offre multimédia, l’écart de 1,9 M€ par rapport à 2010 se décompose en : -0,3 M€ sur l'infographie, -0,1 M€ sur l’audio, +1,3 M€ sur la vidéo et +1 M€ sur le journal internet. Le second indicateur mesure l’impact financier de la dynamique commerciale engagée par l’Agence. La diminution brute du chiffre d'affaires global entre 2010 et 2011 est de 1,2 % en incluant les recettes de la convention d’État, et de 3,2 % hors recettes de la convention d’État. Cette évolution s'explique essentiellement par l'absence de grands événements sportifs au cours de l'année 2011 et par le recul du chiffre d'affaires sur la clientèle traditionnelle française. Le résultat net pour 2011 est supérieur aux prévisions. Il s'explique notamment par la plus-value dégagée sur la vente d'un bien immobilier à Moscou. OBJECTIF n° 2 : Contribuer au développement de la diffusion de la presse
 
@@ -695,7 +671,6 @@ Les règles régissant le fonds d’aide aux quotidiens d’information politiqu
 Les règles régissant le fonds d’aide aux quotidiens d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89-528 du 28 juillet 1989 modifié. Il s’agit de quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyen et pour lesquels le pourcentage de recettes de petites annonces ne dépasse pas 5 % des recettes totales pour la 1re section et 15  % pour la 2nde section. Sources des données : données OJD retraitées par le service statistique DGMIC.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 31 -->
 
 ### INDICATEUR 2.2 : Développement du portage de la presse
 
@@ -716,7 +691,6 @@ L’indicateur mesure le rapport entre les exemplaires de presse d’IPG distrib
 Pour cet objectif, les deux indicateurs visent à mesurer concrètement l’impact des aides directes à la presse à travers l’évolution de sa diffusion. Le premier évalue cet impact sur la diffusion des titres les plus aidés, le second porte plus particulièrement sur la diffusion de la presse par abonnement. Concernant l'indicateur "Diffusion des titres aidés", la cible retenue (stabilité de la diffusion des titres concernés) constitue un objectif très ambitieux compte tenu de la tendance lourde d’une érosion des ventes. Cette tendance est toutefois contrastée selon les familles de presse. On observe ainsi une quasi-stabilité des ventes des quotidiens nationaux en 2011 alors que la diffusion globale des titres régionaux  a diminué sur la même période de -2,8 %. S’agissant du premier sous-indicateur, le tableau fait état d'une augmentation (+8,5 %) de la diffusion des titres les plus aidés entre 2010 et 2011. Cette augmentation est cependant à relativiser car le périmètre des titres ayant servi de base de calcul à la réalisation 2010 n'est pas strictement le même que celui permettant de déterminer la réalisation 2011. A périmètre constant, la diffusion entre 2010 et 2011 est en baisse (-2,3 %). Les publications aidées au titre du pluralisme connaissent une évolution comparable (-2,7 %) à celle de l'ensemble de la presse quotidienne (-2,3 %). En revanche, s'agissant du deuxième sous-indicateur, la baisse de la diffusion des titres bénéficiant de l’aide aux quotidiens à faibles ressources de petites annonces essentiellement présents localement (-1,6 %) est inférieure à celle de l’ensemble des titres les plus aidés de la presse quotidienne en région (-2,7 %). Les titres ayant bénéficié de l’aide aux quotidiens à faibles ressources publicitaires enregistrent une baisse de leur diffusion en 2011 (-1,4 %) légèrement supérieure à celle observée pour les titres aidés de la presse quotidienne nationale (-1,1 %). Le second indicateur ("Développement du portage de la presse") mesure l’évolution de la diffusion par abonnement de la presse d’information politique et générale, au moment où l’État apporte un soutien massif au développement du portage de cette catégorie de presse. Les premières estimations de l'année 2011 traduisent une accélération du développement du portage. Même si cette accélération reste inférieure aux prévisions. Cela s'explique par une migration du postage vers le portage moins importante qu'évaluée initialement. Le nombre total d'exemplaires de presse d'IPG portés a augmenté de 3,7 % entre 2010 et 2011. Pour l'ensemble de la presse d'IPG distribuée par abonnement, la proportion d'exemplaires portés passe ainsi de 66,5 % en 2010 à 67,9 % en 2011. Dans le détail, en matière d'abonnements, la presse quotidienne régionale est portée à 85 % en 2011 contre 84 % en 2010 ; la presse quotidienne nationale d'IPG est portée à 58 % contre 56,5 % en 2010 et la part de la presse hebdomadaire régionale d'IPG portée est restée stable à 22 %.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### OBJECTIF n° 3 : Veiller au maintien du pluralisme de la presse
 
@@ -750,7 +724,6 @@ L’objectif de maintien du pluralisme assigné à la politique publique des aid
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 33 -->
 
 Commentaires techniques
 
@@ -784,7 +757,6 @@ S’agissant des aides directes, 94 % des aides ont été attribuées en 2011 au
 Le bénéfice des aides indirectes demeure en revanche moins concentré sur la presse quotidienne d’information politique et générale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -815,7 +787,6 @@ Le programme 180 « Presse » n’a subi aucun changement de maquette entre la L
 La réserve initiale a été entièrement dégelée en cours de gestion.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 35 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -828,7 +799,6 @@ La réserve initiale a été entièrement dégelée en cours de gestion.
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -949,7 +919,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^50]: 50 398 519
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 37 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -968,7 +937,6 @@ Le montant estimé des CP 2012 sur engagements non couverts au 31/12/2011 de 36,
 -17,2 M€ pour le fonds d’aide à la modernisation de la presse ; - 12,7 M€ pour le fonds d’aide aux services de presse en ligne ; - 1 M€  au titre du reliquat relatif à l’aide au transport postal ; - 5,3 M€  au titre du reliquat de l'aide exceptionnelle aux diffuseurs de presse ; - 0,1 M€ au titre du reliquat de l'aide à la distribution et à la promotion de la presse française à l'étranger.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1013,7 +981,6 @@ Le nouveau contrat d'objectifs et de moyens qui lie l’État et l'Agence France
 Les dépenses de fonctionnement correspondent, en AE, au versement des frais de gestion de l'organisme Deloitte, chargé de la gestion de l'aide exceptionnelle aux diffuseurs.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 <!-- tableau id=p039-t150 pages=39 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1028,14 +995,12 @@ Les dépenses de fonctionnement correspondent, en AE, au versement des frais de 
 Les dépenses recensées sous la catégorie « transferts aux ménages » correspondent aux dépenses effectuées en 2011 au titre de l'aide à la modernisation sociale de la presse. Les dépenses recensées sous la catégorie « transferts aux collectivités » correspondent aux dépenses effectuées en 2011 au titre du FDM, du SPEL et de la réserve parlementaire, à destination d'éditeurs de presse ayant le statut d'association. Les dépenses recensées sous la catégorie « transferts aux entreprises » correspondent aux autres aides à la presse, à l'exception des avances remboursables. Sous-action n° 1 : Aides à la diffusion - Sous-action n° 1-1 : Aide au transport postal de la presse d’information politique et générale Le protocole d’accord signé le 23 juillet 2008 entre l’État, la presse et La Poste convient du futur cadre des relations entre la presse et La Poste pour le transport et la distribution de la presse jusqu’en 2015. L’État y confirme la mission de service public de transport postal de la presse confiée à La Poste et pérennise son engagement financier pour une durée, historiquement longue, de sept ans. L’État souhaite ainsi continuer à garantir le pluralisme de la presse et sa diffusion postale sur l’ensemble du territoire, à des tarifs compatibles avec les équilibres économiques des acteurs. Dans le cadre du nouveau protocole d’accord, des efforts sont demandés à la presse en termes d’augmentation tarifaire, et à La Poste en termes de gain de productivité. Tout en proposant la création d’un tarif de service universel pour les éditeurs qui le souhaitent, l'accord prévoit des tarifs différenciés pour la presse d’information politique et générale, catégorie de presse qui contribue à la vitalité du débat démocratique dans notre pays. Afin de compenser les surcoûts de la mission de service public de transport postal de la presse, l’État s’engage à apporter à La Poste une contribution annuelle de 242 M€ en 2009, 2010 et 2011, et évolue ensuite selon la séquence suivante : 232 M€ en 2012, 217 M€ en 2013, 200 M€ en 2014, 180 M€ en 2015. Cette contribution fait l’objet d’une répartition des crédits entre le programme « Presse » et le programme « Développement des entreprises et de l’emploi » de la mission « Économie ». Toutefois, en raison du changement radical du contexte économique depuis la signature des accords, le Président de la République a décidé le 23 janvier 2009, lors de la clôture des États généraux de la presse écrite, que « la mise en œuvre de l’accord presse – Poste [serait] reportée d’un an, le manque à gagner pour la Poste étant intégralement compensé par l’État ». Le report implique que les tarifs appliqués en 2011 ont été ceux prévus par les accords pour 2010. Cette disposition exceptionnelle n'a pas remis en cause l’accord signé le 23 juillet 2008 entre l’État, les éditeurs et la Poste. En conséquence, les tarifs 2011 prévus par l’accord ont été appliqués, mais les effets des hausses tarifaires (revalorisation et inflation) qui en résultent ont été neutralisés pour tous les éditeurs sur la facture via l’application d’une remise. En 2011, le niveau des crédits de paiement consommés s'établit à 110 260 613 €. Il correspond d'une part au montant versé au titre du reliquat de la compensation intégrale par l’État du moratoire sur les tarifs postaux de presse pour 2010 (673 631 €), d'autre part au montant de la part forfaitaire de l'aide inscrite sur le programme « Presse » (83 000 000 €), et enfin à la compensation intégrale du manque à gagner pour La Poste liée au moratoire sur les tarifs postaux de presse en 2010 (26 592 982 €). Le reliquat au titre de cette compensation, estimé à 0,8 M€, sera versé au cours du second trimestre 2012.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Sous action n° 1-2 : Réduction du tarif SNCF pour le transport de presse En application de l’article 41 du cahier des charges de la SNCF, approuvé par le décret n° 83-817 du 13 septembre 1983, l’État peut demander à la SNCF la fourniture de prestations de transport spécifiques, prévues par des conventions. Une convention déterminant les conditions de prise en charge par l’État d’une partie du coût du transport de la presse par la SNCF lie ainsi chaque année l’État à la SNCF. Le soutien de l’État est, depuis 2005, concentré sur l’acheminement des quotidiens d’information politique et générale dans le cadre d’un plan de transport annuel. Le système de tarification est construit sur les espaces mis à disposition pour le transport de la presse et réservés sur une base annuelle. Ces espaces (soutes ou plates-formes) ont été réservés sur 84 trains (TGV, Corail, et TER) pour les destinations Paris/province (« plan de transport national »), sur 26 trains (TGV, Corail et TER) pour les dessertes province vers Paris (« plan de transport régional »), et 27 trains (TER, TGV et Corail) pour les dessertes inter-régionales (« plan de transport inter-régional »). Le coût annuel du transport des quotidiens pour 2011 a été calculé suivant l’hypothèse d’une reconduction du nombre d’espaces dédiés au transport de presse mis à disposition par la SNCF et du nombre de bénéficiaires entre 2010 et 2011. Plus d’une trentaine de quotidiens bénéficient des remises tarifaires accordées par la SNCF. En 2011, la participation de l’État au financement du plan de transport des quotidiens d’information politique et générale s’est établie à 5 500 000 € (TTC), permettant de couvrir 51 % du coût de transport des quotidiens assurés par la SNCF. Le dispositif de réduction tarifaire SNCF a bénéficié à 34 publications : un quotidien national d’IPG (80 % de l'aide), 32 titres de presse quotidienne régionale et départementale (11,5 %) et 1 quotidien étranger (8,5 %).
 
 - Sous-action n° 1-3 : Aide à la distribution et à la promotion de la presse française à l’étranger L’aide à la distribution et à la promotion de la presse française à l’étranger est destinée à faciliter la diffusion, hors de France, des quotidiens et des publications périodiques français qui apportent une contribution significative au rayonnement de la pensée et de la culture françaises. Les règles régissant le fonds d’aide à la distribution et à la promotion de la presse française à l’étranger sont fixées par le décret n° 2004-1311 du 26 novembre 2004. L’application de ce décret a été prolongée pour l'année 2011 par le décret n°2010-1762 du 30 décembre 2010. Ce fonds est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles. La 1re section est destinée à encourager la réduction du coût du transport à l’étranger des titres diffusés par vente au numéro. Les crédits alloués au titre de cette section sont déterminés en fonction de la diffusion des titres concernés et de son évolution sur des zones géographiques prioritaires. Depuis 2008, cette section est recentrée sur la seule presse d’information politique et générale. La société Presstalis, qui assure le transport à l’étranger de l’essentiel des publications de presse françaises vendues au numéro, a bénéficié en 2009 de la totalité de l’aide attribuée au titre de cette section, pour 49 publications. La 2nde section est destinée à soutenir les actions de promotion de la presse française à l’étranger. L’aide de l’État prend la forme de remboursements partiels de frais liés au manque à gagner dû à la baisse des prix de vente, et de frais liés à la prospection et à la promotion des titres à l’étranger. Le contexte international et géopolitique rend très difficile les prévisions sur la progression de la diffusion dans les différentes zones. Outre le soutien aux abonnements et ventes au numéro à tarif privilégié, le fonds apporte un soutien aux actions de promotion des éditeurs visant à maintenir ou à élargir la présence des publications françaises dans le monde. Les actions de promotion comprennent notamment l’achat de matériel promotionnel, des frais de publicité pour une présence dans les salons et foires, la création d’éditions spéciales pour certaines publications afin de couvrir l’actualité de la zone géographique de diffusion. Elles visent également à la mise en place de correspondants locaux chargés de promouvoir sur place les titres dans les pays prioritaires. Ces actions ne peuvent être pleinement efficaces que si elles s’inscrivent dans la durée. Le montant total de crédits nécessaires pour financer cette aide en 2011, fixé à 1 950 000 € en LFI, a été consommé en totalité en AE : 850 000 € pour la 1re section et 1 100 000 € pour la 2nde section. Le montant des CP consommé est de 1 850 000 €. Un reliquat de 100 000 € sera versé en 2012.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 41 -->
 
 <!-- tableau id=p041-t126 pages=41 -->
 | Bénéficiaires de la 1re section | Nombre de bénéficiaires | Aide totale versée en 2010 | Part de l’aide versée | Aide moyenne par bénéficiaire |
@@ -1072,7 +1037,6 @@ Initialement fixée à 70 M€ en LFI 2011, l’aide au portage a finalement ét
 Le nombre de bénéficiaires (136) est resté stable en 2011.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La formule de calcul de l’aide retenue pour l’année 2011 (N) prend en compte le nombre d'exemplaires portés au cours des années 2007 (N-4) à 2010 (N-1) et se décompose comme suit :
 
@@ -1103,7 +1067,6 @@ La formule de calcul de l’aide retenue pour l’année 2011 (N) prend en compt
 - Sous-action n° 1-5 : Exonération des charges patronales pour les vendeurs-colporteurs et porteurs de presse En complément de l’aide au portage, le soutien massif au développement de ce mode de distribution s’est traduit par l’adoption en loi de finances rectificative du 20 avril 2009 d’un dispositif relatif à l’activité des vendeurs-colporteurs et porteurs de presse. Cette mesure vise à développer un réseau structuré de portage et conduit à exonérer de certaines charges patronales les rémunérations des vendeurs-colporteurs et porteurs de presse. En 2011, le nombre d'établissements ayant bénéficié du dispositif s'est élevé à 356, pour un effectif de 15 250 vendeurs-colporteurs et porteurs de presse. La liquidation des cotisations exonérées sur l'exercice 2011 s'est élevée à 16 300 000 €. Le montant de la compensation versée à l’Agence comptable des organismes de sécurité sociale (ACOSS) s'est élevé en 2011 à 16 089 536 €. Une créance de 4,2 M€ ayant été constituée sur l’ACOSS en 2009, la créance réelle du programme 180 « Presse » à fin 2011 s’établit à 2,9 M€ compte tenu des liquidations de 2009 à 2011. Sous-action n° 2 : Aides au pluralisme - Sous-action n° 2-1 : Aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires L’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires vise principalement à soutenir d’une part les titres qui bénéficient structurellement de recettes publicitaires faibles compte tenu de leur positionnement éditorial, et d’autre part les titres qui traversent de façon conjoncturelle des difficultés financières. Les règles régissant le fonds d’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires sont fixées par le décret n°86-616 du 12 mars 1986 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 43 -->
 
 L’aide attribuée au titre de la 1re  section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de publicité dans leurs recettes totales. L’aide accordée dans le cadre de cette 1re  section ne peut, depuis 2008, dépasser 25 % des recettes totales du titre, hors subventions publiques. L’aide attribuée au titre de la 2nde  section bénéficie à des quotidiens qui ne sont pas éligibles à la 1re  et qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyen et au pourcentage de recettes de publicité dans leurs recettes totales. Les crédits prévus pour financer l'aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires fixés, pour 2011, à 9 155 000 € en LFI ont été consommés en totalité : 99,7 % des crédits (9 34 859 €) ont été alloués à la 1re  section et 0,2 % (20 141 €) à la 2nde  section. En 2011, les trois principaux bénéficiaires de ce dispositif ont perçu 97,1 % de l'aide (contre 87,4 % en 2010).
 
@@ -1118,7 +1081,6 @@ L’aide attribuée au titre de la 1re  section du fonds bénéficie aux quotidi
 - Sous-action n° 2-2 : Aide aux quotidiens régionaux, départementaux et locaux d’information politique et générale à faibles ressources de petites annonces L’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces a pour objet de concourir au maintien du pluralisme et à la préservation de l’indépendance des titres concernés. Les règles régissant le fonds d’aide aux quotidiens locaux d’information politique et générale à faibles ressources de petites annonces sont fixées par le décret n° 89--528 du 28 juillet 1989 modifié. Ce fonds d’aide est divisé en deux sections. La répartition des crédits entre les deux sections est effectuée par le directeur général des médias et des industries culturelles. En 2010, le décret n°2010-1088 du 15 septembre 2010 relatif au développement et à la modernisation de la presse en Nouvelle-Calédonie, Polynésie française et dans les îles Wallis-et-Futuna a admis au bénéfice du fonds les journaux édités dans les collectivités d'outre-mer. L’aide attribuée au titre de la 1re section du fonds bénéficie aux quotidiens locaux répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales. L’aide attribuée au titre de la 2nde section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la 1re section, mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales, et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal. Les crédits prévus pour financer l'aide aux quotidiens locaux d'information politique et générale à faibles ressources de petites annonces fixés, pour 2011, à 1 400 000 € en LFI ont été consommés en totalité : 94 % des crédits (1 316 000 €) ont été alloués à la 1re section et 6 % (84 000 €) à la 2nde section. L'aide allouée aux trois principaux bénéficiaires de ce dispositif représente 43,3 % de la dotation du fonds (39,2 % en 2010).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p044-t126 pages=44 -->
 |  | Nombre de bénéficiaires | Aide versée en 2011 | Montant moyen de l’aide en 2011 |
@@ -1139,7 +1101,6 @@ L’aide attribuée au titre de la 1re  section du fonds bénéficie aux quotidi
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 45 -->
 
 Sous-action n° 3 : Aides à la modernisation - Sous-action n° 3-1 : Aide à la modernisation sociale de la presse quotidienne d’information politique et générale L’aide à la modernisation sociale de la presse quotidienne d’information politique et générale, mise en place par l’article 135 de la loi de finances rectificative pour 2004, a pour objet d’accompagner le processus de modernisation professionnelle et sociale engagé par la presse quotidienne nationale, régionale et départementale, destiné à lui permettre de surmonter ses difficultés structurelles et conjoncturelles. S’agissant de la presse quotidienne nationale, le décret n°2005-1096 du 2 septembre 2005 a déterminé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse parisienne. Une convention cadre qui précise les conditions d’âge des personnels éligibles, formalise l’engagement de non-embauche des entreprises et détermine la clé de répartition du dispositif entre l’État et la branche, a été signée le 30 septembre 2005. S’agissant de la presse quotidienne en régions, le décret n° 2006-657 du 2 juin 2006 a précisé les caractéristiques du dispositif spécifique de cessation d’activité mis en place pour les salariés de la presse quotidienne régionale et départementale. Les conventions cadres précisant les conditions d’âge des personnels éligibles, formalisant l’engagement de non-embauche des entreprises et déterminant la clé de répartition du dispositif entre l’État et les branches ont été signées le 1er  août 2006. En 2011, la participation de l’État au coût des départs anticipés pour la presse quotidienne nationale et la presse quotidienne en région avait été estimée à 27 616 357 € en LFI. Elle s'est finalement élevée à 28 150 583 €. Le surcoût de 534 226 € a été financé par redéploiement au sein du programme. Amorcée en 2010, la diminution du nombre de personnes présentes dans le dispositif de modernisation sociale se poursuit. Cette tendance est liée à l'entrée massive de cadres et d'ouvriers au cours des périodes précédentes et de mouvements de sortie qui s'amplifient. De surcroît, il convient de noter que l'entrée dans le dispositif est close au 31 décembre 2011. Le nombre d’allocataires en 2011 s'est ainsi élevé en moyenne à 300 pour la presse quotidienne nationale et à 853 pour la presse quotidienne en régions, ce qui correspond à une diminution importante par rapport à 2010. Le nombre d'allocataires va continuer à décroître jusqu'en 2021 en raison des départs à la retraite progressifs des bénéficiaires. Mais la date initiale de départ des allocataires est décalée en raison de l'impact de la loi n°2010-1330 du 9 novembre 2010 portant réforme des retraites.
 
@@ -1155,14 +1116,12 @@ Sous-action n° 3 : Aides à la modernisation - Sous-action n° 3-1 : Aide à la
 - Sous-action n° 3-2 : Aide à la modernisation de la distribution de la presse quotidienne nationale La distribution nationale des quotidiens vendus au numéro engendre des coûts spécifiques qui sont assumés par une seule société de messageries, la société Presstalis (anciennement NMPP). De ce fait, Presstalis enregistre depuis plusieurs années d’importants déficits du fait des contraintes logistiques et d’urgence spécifiquement attachées à cette activité, auxquelles s’ajoutent les conditions d’emploi et de rémunération propres à la presse parisienne. La charge financière qui en résulte fragilise le système coopératif de distribution de la presse, qui repose sur la contribution solidaire des éditeurs de quotidiens et de publications.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Dans ce contexte, le décret n° 2002-629 du 25 avril 2002 a institué une aide à la distribution de la presse quotidienne nationale d’information politique et générale. L’objectif initial de cette aide était d’accompagner le plan de modernisation mis en œuvre par les NMPP pour la période 2000-2003, en couvrant une partie des surcoûts spécifiques occasionnés par le traitement des quotidiens nationaux d’information politique et générale. Malgré les progrès réalisés dans le cadre du plan de modernisation 2000-2003, le déficit de la branche « quotidiens » restait préoccupant. L’aide à la distribution a donc été reconduite à l’appui du nouveau plan de modernisation mis en œuvre par les NMPP pour la période 2004-2007 (décret n°2004-1310 du 26 novembre 2004). Celui-ci n’a cependant pas permis d’atteindre les résultats escomptés. L’évolution défavorable du marché de la presse et le retournement de tendance pour les produits multimédias ont donc conduit Presstalis à engager une profonde réflexion stratégique débouchant sur la conception d’un nouveau plan. Celui-ci, intitulé Défi 2010 mais dont les actions s’échelonnent en fait jusqu’en 2012, repose sur trois grands axes : la reconquête des ventes par un dimensionnement du réseau plus adapté aux attentes des lecteurs, la réforme des processus et la rationalisation des structures, le développement de nouvelles ressources. Ce plan implique un montant d’investissement de 150 M€ sur cinq ans. Afin d’assurer son succès, l’État a indiqué qu’il accompagnerait cette démarche, dans un cadre ménageant une large place à la contractualisation et responsabilisant au mieux tous les acteurs. Alors que la situation financière de Presstalis se dégrade du fait de la baisse des ventes de quotidiens (-4,8 % sur la période 2006-2010), l’État a indiqué qu’il soutiendrait le plan Défi 2010 en continuant à prendre en charge une partie des surcoûts liés à la distribution des quotidiens nationaux d’information politique et générale. En 2010, l'entreprise a fait apparaître un besoin de refinancement de 125 M€ qui a pu être réparti de la façon suivante : le groupe Lagardère, actionnaire de Presstalis, a apporté 22,5 M€ en numéraire et 20 M€ d'actifs ; l’État a, au total, apporté 45 M€ en 2010. L'effort consenti par les éditeurs de presse en termes d'augmentation des tarifs de distribution a permis de couvrir le solde, soit plus de 37 M€. La contribution de l’État a consisté, d’une part, à porter et pérenniser le montant d’aide à la distribution à 18 M€ (avec effet rétroactif pour l’année 2009), et, d’autre part, à verser un complément exceptionnel de 20 M€ en 2010. En 2011, l’État a maintenu le niveau d'aide à 18 M€. Le montant des crédits consacrés à cette politique en LFI a été consommé en totalité en AE et CP. En contrepartie, un dispositif de suivi a été mis en place pour évaluer l’état d’avancement du plan Défi 2010 et du nouveau plan d'action initié en 2010. Ce suivi porte notamment sur les actions mises en œuvre à destination des quotidiens d’information politique et générale, ainsi que sur l’impact de ces mesures sur la réduction du déficit d’exploitation de l’activité de distribution de ces publications. Un accord cadre pour le redressement de Presstalis/TP a été signé le 27 mai 2010 entre les coopératives de presse et la société Lagardère. A la suite de cet accord, la totalité des mesures d’urgence prévues ont été mises en place : réforme des barèmes, participation des éditeurs aux augmentations de capital, apport des parts de Lagardère dans Médiakiosk et concours exceptionnel de l’État au titre de l’aide à la distribution de la presse quotidienne nationale, de même, les éditeurs et Lagardère ont respecté leurs engagements financiers. En outre, la gouvernance de l’entreprise a été réformée autour de deux coopératives : la Coopérative de distribution des quotidiens et la Coopérative de distribution des magazines. Après le retrait de la société Lagardère le 30 juin 2011, ces deux coopératives sont devenues au 1er  juillet 2011 actionnaires à 100 % de Presstalis qui est devenue à cette date une société par actions simplifiée. Un nouveau plan de réduction des charges d’exploitation a été engagé par Presstalis dès l'automne 2010, portant notamment sur des réductions d'effectifs au siège et dans sa filiale de distribution SPPS. La définition de ce plan se poursuit aujourd'hui dans l'optique d'un retour à l'équilibre d'exploitation de Presstalis au cours de l'année 2015.
 
 - Sous-action n° 3-3 : Aide à la modernisation des diffuseurs de presse L’aide à la modernisation des diffuseurs de presse a pour objet d’accompagner le réseau des diffuseurs de presse dans l’effort de modernisation qu’ils doivent accomplir pour améliorer leur performance commerciale, dont dépend directement la diffusion de la presse vendue au numéro.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 Initialement centré sur les projets de rénovation de l’espace de vente (mobilier et équipements directement liés à la présentation de la presse), le dispositif a été élargi en décembre 2005 afin de soutenir également les projets de modernisation informatique, à travers l’installation ou la mise à jour de matériels (caisse enregistreuse, ordinateur, imprimante) et de logiciels permettant d’optimiser la gestion des produits de presse. Cette extension du dispositif aux projets d’informatisation des points de vente est apparue particulièrement nécessaire dans un contexte où l’informatisation constitue un critère déterminant dans le cadre du plan de revalorisation des rémunérations actuellement mis en place par la profession. Elle constitue également la majorité (70 %) des projets d’investissement aidés. Après les États généraux de la presse écrite, le dispositif a été réformé pour rendre l'aide plus incitative. Le bénéfice de l'aide a été étendu aux kiosquiers et aux diffuseurs en petite superficie. Le taux de la subvention représente désormais 40 % du montant total hors taxe des dépenses prises en compte contre 30 % auparavant, avec un plafond fixé respectivement à 5 600 € pour les projets de modernisation de l’espace de vente et à 4 500 € pour les projets de modernisation informatique. De même, un diffuseur de presse ayant déjà bénéficié d’une subvention pour un projet de modernisation informatique peut désormais bénéficier pour le même motif d’une nouvelle aide quatre ans après la première attribution. En 2011, 2 278 subventions ont été attribuées pour un montant total de 6 410 646 €. Par ailleurs, l'organisme gestionnaire a prélevé une commission de 6,45 % au titre de sa rémunération, conformément à la convention de délégation de service public du 27 mai 2010, soit 419 250 €. Compte tenu de la trésorerie de l’organisme gestionnaire de ce dispositif, les crédits versés au titre de l’exercice 2011 ont pu être minorés de 329 896 €.  En 2011, 6 500 000 € ont été consommés et versés à l’organisme gestionnaire de ce dispositif.
 
@@ -1180,7 +1139,6 @@ Initialement centré sur les projets de rénovation de l’espace de vente (mobi
 Par ailleurs, le décret n° 2011-1086 du 8 septembre 2011 a mis en place en 2011 une nouvelle aide exceptionnelle pour les diffuseurs de presse spécialistes et indépendants. Face aux difficultés économiques et sociales rencontrées par le niveau 3 de la distribution, et dans l’attente d’une meilleure répartition de la valeur dans la chaîne de distribution de la vente de la presse au numéro, le ministre a décidé la mise en œuvre d'un « plan de soutien conséquent aux diffuseurs de presse », et notamment de renouveler à titre exceptionnel une aide temporaire et transitoire en faveur des diffuseurs de presse spécialistes et indépendants. L’aide forfaitaire donne lieu à un versement unique d’un montant de 1 500 €. Toutefois, ce montant est porté à 2 000 € pour les diffuseurs établis, avant le 23 décembre 2010, à Paris ou dans l’une des onze communes limitrophes déterminées par le décret. En 2011, 12,8 M€ ont ainsi été engagés, dont 248 768 € au titre de la rémunération de l'organisme gestionnaire de l'aide sélectionné par une procédure de marché public, et 12 560 000 € au titre du montant prévisionnel des subventions accordées aux diffuseurs. Sur ce dernier montant, 7 536 000 € ont été transférés en 2011 à l'organisme gestionnaire, pour versement ultérieur aux bénéficiaires de l'aide. Le solde du montant prévisionnel des subventions acceptées sera transféré à l'organisme gestionnaire au cours de l'exercice 2012, en fonction du nombre des aides accordées aux diffuseurs. Par ailleurs, un retrait d'engagement d'un montant de 10,2 M€ a été enregistré en 2011 pour cette sous-action.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 - Sous-action n° 3-4 : Aide au développement des services de presse en ligne A l’issue des États généraux de la presse écrite, le décret n°2009-1379 du 11 novembre 2009 a institué pour trois ans un fonds d’aide au développement des services de presse en ligne. Peuvent bénéficier du fonds les structures juridiques dont les projets se rapportent à un service de presse en ligne reconnu par la commission paritaire des publications et agences de presse. Les services de presse en ligne doivent être publiés pour une part significative en langue française ou dans une langue régionale en usage en France. Les services de presse en ligne qui sont publiés dans une langue étrangère peuvent également être éligibles, si leur contenu est de nature à contribuer au rayonnement de la pensée et de la recherche scientifique française. Les aides accordées au titre du fonds prennent la forme de subventions et/ou d’avances remboursables. La durée de l’avance remboursable est comprise entre 12 et 36 mois. L’aide au développement des services de presse en ligne a pour objet de soutenir les projets des entreprises de presse visant à offrir au public un accès aux contenus rédactionnels des journaux ou des revues sur support numérique. La consommation des crédits en 2011 s'est élevée à 17,5 M€ en AE et 7,9 M€ en CP. Dans le détail, pour les AE, ce montant correspond à 1 990 168 € d'avances remboursables et 15 470 809 € de subventions. En CP, 2 123 664 € d'avances remboursables et 5 784 204 € de subventions ont été consommés en 2011. Des retraits d'engagement d'un montant de 0,4 M€ ont été effectués sur ce dispositif, ramenant la consommation des crédits à 17,1 M€ en AE. Au cours de l'exercice 2011, 122 projets ont reçu un avis favorable du comité pour un montant total de 14 288 890 €, soit 1 440 796 € d'avances remboursables et 12 848 094 € de subventions. Le montant moyen de l'aide attribuée en 2011 est de 117 122 € ; l’aide allouée aux trois premiers bénéficiaires représente 14,8 % des aides accordées. Les principaux postes de dépenses soutenus par le fonds en 2011 concernent les dépenses relatives au recrutement ou à la réaffectation des journalistes dédiés au service de presse en ligne et les investissements immatériels (logiciels, développements informatiques...).
 
@@ -1200,7 +1158,6 @@ Par ailleurs, le décret n° 2011-1086 du 8 septembre 2011 a mis en place en 201
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 49 -->
 
 - Sous-action n° 3-5 : Aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale Créé en 1998, le fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale (FDM) permet d’accorder des subventions aux entreprises et agences de presse pour la réalisation de projets de modernisation. Le décret n°99-79 du 5 février 1999 modifié relatif au fonds d’aide à la modernisation de la presse quotidienne et assimilée d’information politique et générale a été modifié par le décret n°2009-1238 du 15 octobre 2009 sur deux points principaux :
 
@@ -1211,7 +1168,6 @@ Par ailleurs, le décret n° 2011-1086 du 8 septembre 2011 a mis en place en 201
 15 % à 20 % des crédits octroyés par la loi de finances au titre du FDM. Par ailleurs, le décret n°2009-1375 du 11 novembre 2009 relatif au fonds d'aide au développement des services de presse en ligne a modifié le décret du 5 février 1999 pour réserver aux agences de presse la possibilité de financer le développement de leur site internet. En effet, les éditeurs de presse ont désormais accès au fonds SPEL pour le développement de leur site de presse en ligne. La consommation des crédits en 2011 s'est élevée à 18,3 M€ en AE et 17, 7 M€ en CP. La consommation nette d'AE en 2011 au titre de cette aide diffère du montant des AE réservées pour des projets soutenus par le fonds en 2011, dont le montant est de 25,2 M€. Cet écart de 6,9 M€ s'explique d'une part par des retraits d'engagement opérés en 2011 concernant des ressources engagées sur les exercices antérieurs, pour lesquels la dépense effective a été inférieure au montant engagé (1,7 M€) et d'autre part, par les subventions attribuées en décembre (5,2 M€) qui n'ont pu être engagées budgétairement avant la fin de l'exercice 2011. Pour l'année 2011, 71 projets ont été aidés par le fonds, pour un montant total d'aide attribuée de 25,2 M€. L’aide allouée aux trois premiers bénéficiaires représente 48,5 % de la dotation du fonds. Sur ce total, 50 projets ont fait l'objet en 2011 d'un engagement budgétaire, pour un montant d'AE de 20 M€. Le nombre de dossiers aidés a augmenté de 48 % entre 2010 et 2011. Le montant moyen des aides pour les 71 projets soutenus par le fonds en 2011 s’est élevé à 354 742 €. La répartition des aides par nature d'investissement a sensiblement évolué en 2011 : les investissements relatifs à la chaîne de fabrication ont représenté 58 % des investissements aidés, contre 31 % en 2010; les investissements consacrés à la modernisation des rédactions ont diminué représentant 9 % des investissements aidés en 2011 contre 23 % en 2010 ; ceux relatifs à la distribution ont connu une forte diminution (4 % contre 16,5 % en 2010). La fidélisation des lecteurs, voire la conquête de nouveaux lecteurs, ont conduit les éditeurs à faire évoluer leur système de gestion des abonnés. Les projets liés à la chaîne de fabrication en 2011 sont essentiellement des modules complétant les rotatives et des créations de centres d'impression. Enfin, le comité d'orientation a soutenu le développement du réseau de kiosques à journaux. Ces données traduisent la volonté du secteur de faire évoluer ses outils de gestion éditoriale vers de nouvelles fonctionnalités d'aide à la conception (automatisation des processus de production, acquisition de logiciels permettant des couplages éditoriaux ou publicitaires), dans une logique de réduction des coûts et d'amélioration de la qualité rédactionnelle. La part des aides alloués aux projets « jeunes » (opération Mon journal offert notamment) est stable (22 % en 2011 contre 23 % en 2010). La diminution des projets collectifs (intéressant plusieurs familles de presse) doit être également mentionnée (23 % en 2011 contre 26 % en 2010).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 <!-- tableau id=p050-t139 pages=50 -->
 - **Titre** : Projets aidés par le FDM en 2011
@@ -1242,7 +1198,6 @@ Par ailleurs, le décret n° 2011-1086 du 8 septembre 2011 a mis en place en 201
 Les dépenses présentées correspondent aux avances faites au titre du fonds d’aide aux services de presse en ligne.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 180 Presse 51 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1269,7 +1224,6 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Presse Programme n° 180 ANALYSE DES COÛTS PLR 2011 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -1310,7 +1264,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 180 Presse 53 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -1347,7 +1300,6 @@ Le montant des coûts directs indiqué prend en compte une provision pour risque
 # PROGRAMME 334
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2011 Livre et industries culturelles Programme n° 334 55 -->
 
 ### PROGRAMME 334
 
@@ -1364,7 +1316,6 @@ Le montant des coûts directs indiqué prend en compte une provision pour risque
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1389,7 +1340,6 @@ Bibliothèque nationale de France (BnF), s'agissant en particulier, d'une part, 
 Internet et l'amélioration de la rémunération des créateurs et du financement des industries culturelles, avec notamment la mise en place de la « Carte musique » en faveur des jeunes âgés de 12 à 25 ans ;
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 334 Livre et industries culturelles 57 -->
 
 - par la signature par les acteurs de la filière musicale d'une charte intitulée « 13 engagements pour la musique en ligne »
 
@@ -1400,7 +1350,6 @@ ayant vocation à encourager et faciliter le développement de l'offre légale, 
 Chamfort, Daniel Colling, Marc Thonon et Didier Selles, qui a proposé la création d'un Centre national de la musique (CNM), établissement public qui serait dédié à la création musicale, sur le modèle du Centre national du cinéma et de l'image animée. Le ministre de la culture et de la communication a approuvé cette proposition et souhaité à cette fin qu'une mission de préfiguration de ce nouvel établissement public soit engagée dès le début 2012. L'effort important engagé depuis plusieurs années en faveur de la numérisation et de la diffusion dématérialisée du patrimoine écrit, à travers notamment le développement de la bibliothèque numérique de niveau mondial Gallica et la contribution massive apportée au portail européen Europeana, a été poursuivi en 2011. Opérateur de l’État et tête de réseau des bibliothèques françaises en la matière, la BnF a lancé un nouveau marché de numérisation de masse (2011-2014) avec des critères de qualité plus sélectifs correspondant à l'évolution de la technologie et des besoins pour un objectif de numérisation de 60 000 documents par an. La BnF a par ailleurs lancé en juillet 2011 un appel à partenariats auprès d'acteurs privés, français ou étrangers, portant principalement sur douze projets de numérisation de différents corpus (livres anciens, livres du XIXe siècle, presse ancienne du XIXe siècle, disques 78 tours et microsillons, estampes, cartes et plans, etc). Plus d'une vingtaine d'entreprises françaises et étrangères ont répondu à cet appel et formulé des propositions dont les meilleures seront présentées en 2012 au Comité d'engagement des investissements d'avenir placé auprès du Commissaire général à l'investissement. La rénovation complète du quadrilatère Richelieu, site historique de la BnF, a également constitué une des priorités du ministère ces cinq dernières années. L'année 2011 aura ainsi vu l'achèvement des indispensables études préalables et le lancement de la première phase des travaux (2011-2014) tandis que le rapport remis par Jacques Vistel en janvier 2011 aura permis de dégager les grandes lignes du projet scientifique et culturel de l'opération. En matière de lecture publique, l'action du ministère de la culture et de la communication en 2011 s'est inscrite dans la continuité des politiques initiées au moment de la décentralisation, nouvellement mises en perspective dans le cadre des 14 propositions pour le développement de la lecture formulées par le ministre en mars 2010. A fin 2011, 10 des 14 propositions sont concrètement mises en œuvre, les autres faisant l'objet d'expérimentations, de concertations ou d'études préalables, avec des effets attendus dès 2012. Parmi les avancées les plus significatives, l'année 2011 aura ainsi vu la formalisation du nouveau projet d'établissement de la Bibliothèque publique d'information (Bpi), dont l'objectif central est de rendre à l'opérateur son rôle de laboratoire en matière de pratiques de lecture et de médiation culturelle, au service de toutes les bibliothèques. Le ministère de la culture et de la communication a soutenu dès 2011 le lancement de ce projet en consacrant plus de 1,5 M€ au financement des études architecturales préalables au réaménagement des espaces, lesquels permettront d'accueillir de nouveaux services en direction de tous les publics. Le projet de rénovation du Haut-de-jardin de la Bibliothèque nationale de France (BnF) a été engagé fin 2011 à hauteur de 1 M€ (sur un total de 3 M€ gagé sur le fonds de roulement de l'établissement). L’accompagnement des collectivités dans l'extension des horaires d'ouverture de leurs bibliothèques s'est poursuivi en 2011 avec l'achèvement de l'expérimentation pour 4 collectivités et le soutien de 3 autres dans le cadre des appels à projets 2010 et 2011. La contractualisation avec les collectivités territoriales à travers les « contrats territoire lecture », pour lesquels le ministère a mobilisé près de 1 M€ en 2011, a par ailleurs connu un essor important (une cinquantaine de contrats conclus ou en cours de finalisation à fin 2011). Le soutien aux associations de promotion de la lecture, en particulier auprès des plus jeunes, a été renforcé comme prévu en 2011 (400 K€ d'aides allouées au total, contre 300 K€ en 2010). A par ailleurs été renouvelée pour la troisième année consécutive l'opération « Premières pages », conduite avec la Caisse nationale des allocations familiales, tandis que des partenariats en vue de la réalisation de bibliothèques numériques offrant collections et services à distance sont en cours de préparation avec une dizaine de grandes collectivités. Enfin, la modernisation du système d'information national de l'Observatoire de la Lecture publique a connu une avancée significative, avec la mise en place d'une application cartographique permettant la consultation en ligne des principaux résultats d'activité des lieux de lecture publique, en faisant le lien avec les données administratives et démographiques des communes concernées.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 L'action publique en direction de l'économie du livre s'est poursuivie en 2011 selon les grands axes du « plan livre » présenté le 14 novembre 2007 en conseil des ministres. Ce plan prévoyait notamment la mise en place d'un label de librairie indépendante de référence (LIR). Au terme de trois années de mise en œuvre, 514 établissements ont été labellisés. Ce label a acquis une indéniable légitimité dans le secteur. En 2011, des aménagements ont été apportés au dispositif afin de le faire correspondre au plus près au paysage de la librairie de qualité en France. Le « plan livre » prévoyait également la définition d'une économie numérique du livre à travers le soutien à l'émergence d'une offre légale significative et attrayante. Outre le soutien financier apporté aux opérations de numérisation par le Centre national du livre (CNL), une réflexion a été menée sur la base du rapport de Bruno Patino (juin 2008) et du rapport Création et internet (janvier 2010) afin de doter l'économie du livre numérique d'un cadre législatif approprié. La loi du 26 mai 2011 relative au prix du livre numérique reprend ainsi, en les adaptant, les principes vertueux de la loi du 10 août 1981 sur le prix unique du livre. Par ailleurs, le dialogue constructif engagé dès 2010 avec les représentants des auteurs et des éditeurs afin de parvenir à un aménagement novateur du droit d'auteur, permettant la numérisation et la nouvelle exploitation en ligne des livres du XXe siècle aujourd'hui devenu indisponibles, a été poursuivi en 2011, et un texte visant à réformer le code de la propriété intellectuelle à cette fin a été élaboré. Ce texte, qui a emporté l'adhésion de l'ensemble des parties, a été adopté à l'unanimité par le Parlement (loi n°2012-287 du 1er  mars 2012). Perspectives Les orientations stratégiques du programme pour les années 2012 et suivantes s'inscrivent dans le prolongement des chantiers et réformes mis en œuvre au cours des exercices précédents, qu'il s'agisse de la politique patrimoniale et numérique de l'écrit, du développement de la lecture publique (notamment à travers le déploiement des contrats territoires lecture et la mise en œuvre du projet d'établissement de la Bpi), ou encore du soutien apporté à l'économie du livre et des industries culturelles (grâce notamment à la préfiguration du Centre national de la musique, le développement de nouvelles modalités de financement, le soutien à la distribution) et de la modernisation de son cadre normatif. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1423,7 +1372,6 @@ L'action publique en direction de l'économie du livre s'est poursuivie en 2011 
 ### INDICATEUR 3.2 Taux de ressources propres de la cinémathèque française
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 334 Livre et industries culturelles 59 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1462,7 +1410,6 @@ L'action publique en direction de l'économie du livre s'est poursuivie en 2011 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1479,7 +1426,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 334 Livre et industries culturelles 61 -->
 
 <!-- tableau id=p061-t236 pages=61 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1514,7 +1460,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1555,7 +1500,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 334 Livre et industries culturelles 63 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -1576,7 +1520,6 @@ Action n°01 (86,96 %)
 Action n°02 (13,04 %)
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -1593,7 +1536,6 @@ ACTION n° 01 : Livre et lecture
 ACTION n° 02 : Industries culturelles
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 334 Livre et industries culturelles 65 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1636,7 +1578,6 @@ Le périmètre du 1er  sous-indicateur, qui mesure le nombre cumulé de monograp
 Le 2e sous-indicateur retrace le délai moyen entre la date de réception de l'ouvrage en dépôt légal et la date d'affichage de la notice dans le catalogue général des imprimés de la BnF (l’ouvrage n'étant accessible qu'une fois signalé). Le mode de calcul a été ajusté pour le PAP 2012 : le délai moyen a été remplacé par le délai médian, qui reflète davantage la performance régulière de l’établissement en matière de catalogage. La série de données ci-dessus est exprimée en délai moyen.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Le 3e sous-indicateur correspond jusqu'en 2011 inclus à la somme des imprimés (monographies et périodiques) libres de droit numérisés pour le site Gallica de la BnF et des livres sous droits numérisés par les éditeurs avec l'aide du Cnl. Le sous-indicateur ainsi calculé présente cependant l'inconvénient d'agréger deux données hétérogènes quant à leur source, leur mode de collecte et leur date de disponibilité. Il a donc été modifié dans le cadre du PAP 2012 et comptabilisera, à compter de 2012, les seuls titres sous droits nouvellement bénéficiaires de l'aide à la numérisation allouée aux éditeurs par le Cnl en année n, quelles que soient la date et les modalités de mise en ligne des titres concernés. Il s'inscrira ainsi en cohérence avec le contrat de performance du Cnl et apparaîtra davantage complémentaire avec le sous-indicateur mesuré par la BnF, centré quant à lui sur les titres effectivement en ligne au 31 décembre de l'année n.
 
@@ -1651,7 +1592,6 @@ La diffusion du patrimoine écrit et documentaire auprès du public constitue un
 - le second évalue les conditions de l’accès en ligne à ce patrimoine ancien ou contemporain proposé aux différents publics à travers plusieurs grands outils : catalogue général de la BnF, bibliothèque numérique Gallica (y compris pour ce qui concerne l’accès aux œuvres contemporaines sous droits, numérisées et diffusées dans le cadre des politiques commerciales des éditeurs avec le soutien du Centre national du livre depuis 2008). 1) Fréquentation des bibliothèques : S'agissant de la Bibliothèque nationale de France (BnF), le nombre total des entrées enregistrées dans les salles de lecture en 2011 s’établit à 923 627. Si ce niveau de fréquentation est en recul par rapport aux résultats de 2010, il est légèrement supérieur à la prévision révisée (915 000) inscrite au PAP 2012. Ce total regroupe la fréquentation de la bibliothèque de recherche (sites François-Mitterrand, Richelieu, Arsenal, Bibliothèque-musée de l’Opéra et Maison Jean-Vilar, soit un total de 316 742 entrées) et celle de la bibliothèque d’étude du Haut-de-Jardin (536 629 entrées). Concernant la fréquentation de la bibliothèque de recherche, on soulignera la bonne performance du site Richelieu qui connaît une fréquentation stable dans un contexte marqué par le démarrage effectif des travaux de rénovation du site. L’évolution de la fréquentation du rez-de-jardin est plus contrastée, avec une diminution de près de 5 % sur l’ensemble de l’année. Cette évolution à la baisse de la fréquentation, amorcée en fin d’année 2010 après une période de progression régulière, masque cependant l’enregistrement, au cours des derniers mois de l’année, de résultats plus positifs. En effet, si de janvier à août, la fréquentation s’inscrivait en moyenne en diminution de -6 % par rapport à la même période de 2010, l’évolution constatée sur la période de septembre à décembre est une quasi-stabilisation (-2 %). En effet, la BnF a mené en 2011 un travail d’analyse des causes du ralentissement de la fréquentation, en particulier des facteurs exogènes (tendance générale à la diminution de la fréquentation des bibliothèques de recherche dans un contexte de montée en puissance de l’accès à distance aux ressources documentaires, baisse observée à l’échelle nationale du nombre d’étudiants doctorants dans les disciplines de prédilection de la BnF – baisse de 3,3 % entre 2009 et 2010 en sciences humaines et sociales, notamment) et des facteurs endogènes (modifications des règles d’accréditation intervenues au printemps 2010, nouvelle grille tarifaire entrée en vigueur en septembre 2010). Une première série de mesures a ainsi été mise en œuvre dès 2011, comme un ajustement de la grille tarifaire étendant le bénéfice du tarif réduit aux étudiants de plus de 30 ans, ou le renforcement des relations avec les établissements de recherche. D’autres le seront prochainement, suite aux travaux de passage en revue des services offerts aux chercheurs et des règles fonctionnelles (réservation de places et de documents, …) actuellement en cours. S'agissant de la Bibliothèque publique d'informations (BPI), le nombre d'entrées enregistrées en 2011 est en augmentation de 2 % par rapport à 2010, avec toutefois un nombre de jours d'ouverture également supérieur (312 contre 307 en 2010, compte tenu des mouvements sociaux nationaux du mois d'octobre 2010). La moyenne quotidienne des visites s'établit à 4835 contre 4818 en 2010 (+0,4 %). Le phénomène de baisse régulière du nombre d'entrées quotidiennes observé depuis 2002 semble donc avoir atteint un palier. Les variations saisonnières de 2011 sont en effet très proches de celles enregistrées en 2010. Il convient de noter que le nombre d'entrées chute les jours où l'établissement est le plus saturé, notamment le dimanche, jour de grande affluence où les entrées ne s'effectuent plus qu'au rythme des sorties.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 334 Livre et industries culturelles 67 -->
 
 D'une manière générale, la tendance lourde en matière de fréquentation, observée dans la plupart des bibliothèques dans le monde, semble plutôt un tassement, en raison notamment des nombreuses possibilités de recherche à distance (catalogues, bibliothèques numériques, services numériques aux lecteurs) désormais proposées par les grandes bibliothèques. Dans ce contexte, le réseau des bibliothèques municipales affiche une performance satisfaisante, avec une quasi-stabilité de leur fréquentation entre 2010 et 2011. Les bibliothèques municipales restent en tout état de cause l'équipement culturel public le plus fréquenté (plus de 10 millions de personnes par an). 2) Amélioration de l'accès au document écrit : A fin 2011, le nombre de monographies en ligne dans Gallica s’élève à 320 729, soit une progression de près de 30 % par rapport à fin 2010. Cette offre inclut à la fois : les monographies numérisées issues des fonds de la BnF (224 322 monographies, soit +8,8 % par rapport à 2010) ; les monographies de bibliothèques partenaires (20 272 monographies, soit +133,8 % par rapport à 2010) ; les monographies de l’édition contemporaine, mise à disposition par les e-distributeurs (76 135 monographies, soit +125,2 % par rapport à 2010). La progression de l’offre en ligne est donc globalement supérieure aux prévisions du fait de la poursuite du développement de l’offre d’ouvrages de l’édition contemporaine et de l’intensification des relations de coopération avec les bibliothèques partenaires. En revanche, si la progression de l’offre issue des fonds de la BnF apparaît plus en retrait, on notera que l’année 2011 a constitué une année de transition entre l’achèvement du précédent programme de numérisation de masse des imprimés et la définition et le lancement, en cours d’année, d’un nouveau marché pluriannuel. Le délai moyen de catalogage des monographies entrées par dépôt légal s’élève quant à lui, pour l’année 2011, à 4,4 semaines, dans un contexte de stabilité globale des effectifs qui y sont consacrés. La poursuite de l’amélioration de ce délai au cours de la dernière période tient à la bonne maîtrise par les équipes chargées du catalogage des procédures adoptées en 2008 ainsi que des aménagements de traitement et de circuits réalisés. On soulignera aussi les gains de temps et de productivité significatifs liés à l’Internet, notamment pour les demandes de renseignements auprès des éditeurs ou les recherches bibliographiques. S'agissant du nombre d'imprimés numérisés aidés par le Centre national du livre (Cnl), il convient de rappeler que l'année 2009 a constitué un pic pour des raisons essentiellement conjoncturelles. En effet, le marché de numérisation des imprimés de la BnF, financé par le Cnl, a démarré en 2008 en cours d'année, avec un effet report important sur l'année 2009 (rattrapage des retards de mise en ligne de documents numérisés en 2008). Le net décrochage observé par ailleurs entre les résultats 2010 et 2011 s'explique quant à lui par le fait que l'année 2011 a constitué une nouvelle année de transition entre le précédent marché de numérisation de masse et le lancement du nouveau marché, notifié en avril 2011. Il convient enfin de souligner que cet indicateur, qui par construction agrège des données hétérogènes quant à leur source, leur mode de collecte et leur date de disponibilité, et s'avère en outre partiellement redondant avec l'indicateur relatif aux monographies en ligne dans Gallica, a été réformé dans le cadre du PAP 2012 : seront désormais comptabilisés les seuls titres sous droits nouvellement aidés par le Cnl pour une année donnée, quelles que soient la date et les modalités de mise en ligne des titres concernés. OBJECTIF n° 2 : Soutenir la création et la diffusion du livre
 
@@ -1667,7 +1607,6 @@ D'une manière générale, la tendance lourde en matière de fréquentation, obs
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -1702,7 +1641,6 @@ La diversité, la vitalité, l'exigence et la plus large diffusion possible de l
 - d'autre part, compte tenu du rôle largement reconnu de la librairie indépendante dans la viabilité économique des projets éditoriaux les plus novateurs, une surveillance étroite de sa part de marché est nécessaire au pilotage des politiques publiques du secteur, même si un effritement de cette part de marché est inéluctable, compte tenu à la fois des pratiques d'achat des Français et du développement du numérique. S'agissant de la part des auteurs et traducteurs aidés pour la première fois par le Cnl, le fléchissement enregistré entre 2010 et 2011 est à relativiser au regard de la politique d'ensemble menée par l'opérateur. En 2011, l'aide aux auteurs et aux traducteurs n'a représenté que 14 % des projets aidés et 10 % du montant des aides. Par ailleurs les critères de sélection sont prioritairement axés sur la qualité des projets présentés, le caractère de primo-demandeur n'intervenant que subsidiairement. L'indicateur relatif au nombre de nouveaux titres publiés dans les secteurs dits de « vente lente » (littérature et sciences humaines) connaît quant à lui une progression satisfaisante : la réalisation 2011 s'inscrit en hausse de 6 % par rapport à l'année précédente ; elle est par ailleurs supérieure de 4 % aux prévisions figurant dans les PAP 2011 et 2012. S'agissant enfin de l’indicateur relatif à la part de marché des librairies indépendantes, les données concernant l'année 2011 ne sont pas disponibles à ce stade : l'enquête qui servait de source à l'indicateur (achats de livres du panel TNS Sofres de 10 000 consommateurs) a été conduite pour la dernière fois en 2010 et ne sera plus reconduite sous cette forme. Les résultats d'une enquête menée sur un échantillon plus restreint sont en cours de test.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 334 Livre et industries culturelles 69 -->
 
 ### OBJECTIF n° 3 : Soutenir la création dans le domaine des industries culturelles et le développement des ressources propres de la Cinémathèque française
 
@@ -1735,7 +1673,6 @@ Mode de calcul de l'indicateur : N1 / N2 avec : N1 = Nombre de nouvelles product
 S'agissant de l'indicateur 3.1 (évolution du nombre de nouvelles productions soutenues par rapport au nombre global de nouvelles productions commercialisées), le constat est que les mécanismes de soutien au renouvellement des productions (aides directes, à travers le Fonds pour la création musicale (FCM), et indirectes, à travers le crédit d'impôt en faveur de la production phonographique) servent d'amortisseurs à la crise du secteur de la musique enregistrée, puisque le nombre de nouvelles productions se maintient. En parallèle, l'opération « Carte musique » a été mise en œuvre afin d'inciter les internautes, en particulier les plus jeunes d'entre eux, à se détourner du piratage au profit de l'offre légale de musique en ligne. 21 M€ ont été engagés au profit de cette opération pour honorer les conventions signées avec les 16 plates-formes de musique en ligne partenaires et couvrir les frais techniques de l'opération, qui a permis de prendre en charge 50 % des dépenses des internautes de 12 à 25 ans sur ces plates-formes, dans la limite de 50 € par an. Enfin, l'action de la Haute Autorité pour la diffusion d’œuvres et la protection des droits sur Internet en faveur de la lutte contre le téléchargement illégal contribue à créer un contexte plus favorable aux investissements des entreprises en faveur du renouvellement des talents. Quant à l’indicateur 3.2, il a été supprimé à compter du PAP 2012, vu la prise en charge par le CNC. En 2011, la Cinémathèque a augmenté légèrement ses ressources propres, mais le taux est en baisse compte tenu de l’augmentation du budget.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1778,7 +1715,6 @@ Les crédits inscrits en loi de finances initiale pour 2011 au titre du programm
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 71 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1793,7 +1729,6 @@ L'annulation de crédits pratiquée en 2011 sur le programme, à hauteur de 14,2
 - au solde disponible sur les crédits cumulés de la Carte musique et de la Cinémathèque française, compte tenu à la fois des consommations réalisées sur ces deux lignes et du transfert de crédits (1,24 M€) opéré par ailleurs au profit du programme 224 pour le financement de diverses opérations (campagne de communication pour la Carte musique notamment) ; ce solde a également vocation à être intégralement reporté sur 2012, d'une part pour honorer le paiement des conventions conclues en 2011 au titre de la Carte musique, d'autre part pour contribuer au financement des actions déconcentrées de l'action 2 « industries culturelles »en faveur du cinéma.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1912,7 +1847,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^27]: 27 990 749
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 73 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1941,7 +1875,6 @@ Le montant des engagements antérieurs non couverts par des paiements au 31/12/2
 - le solde correspondant à la couverture minimale des engagements antérieurs au titre de la Carte musique et au reste à payer sur des marchés engagés fin 2011 au titre du développement de la lecture (action 1, sous-action 3).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1978,7 +1911,6 @@ Yvelines, propriété de l’État depuis 1984 par legs de Louis Aragon, - à la
 - du lancement d'une d’étude sur les pratiques d’achat et d’emprunt de livres en bibliothèque en 2011, dans le cadre d'un marché conclu avec la SOFRES. L'écart entre les montants respectivement exécutés en AE et en CP correspond pour l'essentiel à des marchés engagés en 2011 mais pour lesquels le service fait n'a pas été constaté ou l'a été partiellement, les crédits correspondants ayant vocation à être reportés sur 2012.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 75 -->
 
 <!-- tableau id=p075-t139 pages=75 -->
 - **Titre** : Subventions pour charges de service public (212,1 M€ en AE et en CP) :
@@ -2014,7 +1946,6 @@ Ces crédits, intégrés au sein de la sous-action 2 « Quadrilatère Richelieu 
 La rénovation du site historique du quadrilatère Richelieu, dont les espaces seront partagés entre la Bibliothèque nationale de France (BnF), l’Institut national d’histoire de l’art (INHA) et l’École nationale des Chartes (ENC), permettra de renforcer le rayonnement de ce pôle scientifique et culturel en matière d’histoire de l’art. Le quadrilatère nécessite une rénovation totale, son état actuel ne garantissant plus de façon satisfaisante la sécurité des personnes et des collections patrimoniales qui y sont conservées. Le programme des travaux, dont la maîtrise d’ouvrage a été confiée à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC), permettra le renforcement de la sécurité ainsi que la restructuration interne du bâtiment.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Le projet de rénovation, dont le coût total actualisé est estimé à 212,8 M€ (hors coût de déménagement et de premier équipement), fait l’objet d’un financement interministériel. La participation du ministère de la culture et de la communication, qui s'élève à 171,5 M€ au total, est financée sur le programme 334 à hauteur de 137,6 M€, et sur le programme 175 (pour la partie MH) à hauteur de 33,8 M€. Le ministère de l'enseignement supérieur et de la recherche contribue également pour 41,4 M€, au titre de la tutelle qu'il exerce sur l'ENC et de celle qu'il partage avec le MCC sur l'INHA.
 
@@ -2063,7 +1994,6 @@ Les crédits d’intervention, prévus à hauteur de 31,5 M€ en AE = CP en loi
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 77 -->
 
 SOUS-ACTION 03 : DEVELOPPEMENT DE LA LECTURE ET DES COLLECTIONS Crédits centraux (1,5 M€) Ces crédits ont permis de financer trois types d'actions : 1) Interventions en direction des bibliothèques territoriales (469 500 €) : Les crédits alloués aux bibliothèques municipales ou intercommunales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux d'acquisition des bibliothèques (FRAB), se sont élevés à 60 K€ en 2011. Ce chiffre en baisse et inférieur aux prévisions initiales tient au nombre des demandes formulées par les bibliothèques territoriales, lui -même en baisse dans un contexte économique plus difficile pour les collectivités. À cette action directement financée sur crédits centraux s'ajoutent les appels à projet coordonnés au niveau central et pour lesquels les crédits correspondants sont délégués et consommés au niveau déconcentré en cours d'année : outre l'appel à projets organisé comme les années précédentes dans le cadre du Plan d'action pour le patrimoine écrit (PAPE), qui a été financé à hauteur de 249,5 K€ en 2011, un autre appel à projets, doté de 160 K€, a été lancé pour soutenir le développement des ressources numériques des bibliothèques. 2) Soutien à la conservation et à la diffusion du patrimoine écrit (312 500 €) : Ces crédits d’intervention ont été attribués à différentes structures intervenant en faveur du patrimoine écrit, telles que le Centre de recherche et de création Elsa Triolet et Louis Aragon, la Bibliothèque musicale Malher, la Fédération des maisons d'écrivains et des patrimoines littéraires, l’Association française de normalisation (AFNOR) ou le Cercle de la librairie. 3) Soutien au développement de la lecture (1 149 864 €) : Ces crédits sont consacrés, d'une part, à la mise en œuvre de programmes ministériels instaurés dans le cadre des 14 propositions pour le développement de la lecture et, d'autre part, au soutien d'associations de développement de la lecture auprès des publics jeunes, en difficulté ou handicapés, le montant des subventions attribuées variant entre 3 000 € et 150 000 €. Parmi les principales actions ainsi financées en 2011, peuvent être cités :
 
@@ -2086,7 +2016,6 @@ Jeunesse ;
 - aides à l’École nationale supérieure des sciences de l’information et des bibliothèques (ENSSIB), sous tutelle du ministère de l’enseignement supérieur et de la recherche.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Crédits déconcentrés (11,6 M€)
 
@@ -2117,7 +2046,6 @@ L'écart entre les crédits consommés et la prévision initiale s'explique prin
 - d'autre part, l'aide aux salons, qui permet notamment aux maisons d'édition de taille modeste d'être présentes lors de rencontres qui constituent des lieux privilégiés pour la diffusion des ouvrages.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 334 Livre et industries culturelles 79 -->
 
 <!-- tableau id=p079-t160 pages=79 -->
 - **Titre** : ACTION n° 02 : Industries culturelles
@@ -2164,7 +2092,6 @@ En 2011, la subvention de la Cinémathèque française devait être prise en cha
 Ces crédits correspondent au soutien apporté aux Allumés du jazz, aux Victoires de la musique, au Django d’or et au Fonds pour la création musicale. Ces aides visent à favoriser le renouvellement de la création et la promotion des nouveaux talents. L'intervention de l'État se fait uniquement au travers de structures réunissant l'ensemble des acteurs de la filière musicale.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Par ailleurs, s'agissant de la Carte musique, 19,2 M€ ont été engagés au profit de cette opération afin d'honorer les conventions signées avec les 16 plates-formes de musique en ligne partenaires. 551 811 euros ont été consommés en 2011. Ce montant ne reflète toutefois pas la réalité de l'activité constatée en 2011, et encore moins le bilan global de l'opération, puisque les paiements aux plates-formes sont différés compte tenu des modalités de remontées d'informations sur la consommation des Cartes musique (en particulier, les paiements liés à la version physique de la Carte musique, lancée en novembre 2011, n'apparaissent pas dans ce chiffre). Par ailleurs, cette opération, qui doit se poursuivre jusqu'en octobre 2012, fera l'objet d'un bilan permettant d'objectiver la consommation des crédits.
 
@@ -2179,7 +2106,6 @@ La consommation des crédits déconcentrés en faveur du cinéma a permis d'accr
 Après sa mise en place effective en 2010, la Haute autorité pour la diffusion des œuvres et la protection des droits sur Internet (HADOPI) a bénéficié en 2011 d'une subvention de 11,4 M€. Celle-ci constitue la totalité du budget de la HADOPI. Elle permet de financer les missions d'appui au développement de l'offre légale et de protection des œuvres contre le téléchargement illégal confiées par le législateur à la Haute Autorité : dispositif de réponse graduée par l'envoi de messages progressifs d'avertissement aux internautes, mise en place de procédures de labellisation des offres légales et des moyens de sécurisation, observation des usages licites et illicites, ainsi que les frais de fonctionnement de l'autorité publique indépendante (masse salariale, dépenses courantes).
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 334 Livre et industries culturelles 81 -->
 
 ## OPÉRATEURS
 
@@ -2225,7 +2151,6 @@ Outre les emplois rémunérés par les opérateurs, des emplois sont directement
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2011 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2236,7 +2161,6 @@ Outre les emplois rémunérés par les opérateurs, des emplois sont directement
 La Bibliothèque nationale de France a défini pour la période 2009-2011 ses orientations stratégiques, qu’elle a formalisées dans un contrat de performance, approuvé par son conseil d’administration en juillet 2009 et signé avec le ministre de la Culture et de la Communication en décembre 2009. Le conseil d'administration du 28 juin 2011 a approuvé un avenant qui, d'une part, prolonge les objectifs du contrat sur la période 2012-2013, en conformité avec le deuxième mandat du président Bruno Racine et le cadre budgétaire triennal (2011-2013), et, d'autre part, prend en compte les recommandations du rapport 2009 de l'inspection générale des finances, notamment en matière immobilière et organisationnelle. L’année 2011 a constitué une année de transition pour la numérisation en nombre des imprimés, avec la mise en place de deux nouveaux marchés de masse concernant, d’une part, les monographies et les périodiques, sur financement du Centre national du livre (CNL), et, d’autre part, la presse. Les programmes de numérisation des livres rares, manuscrits, estampes, photographies et autres documents spécialisés se sont quant à eux poursuivis à un niveau élevé de réalisation, tant en quantité de documents produits et mis en ligne qu’en qualité. A la fin de l’année 2011, ce sont désormais un peu plus de 1,6 millions de documents qui sont en ligne dans Gallica (+24 % par rapport à 2010). La réorientation des actions de coopération nationale sur les axes de la coopération numérique, dans l’objectif de faire de Gallica une bibliothèque numérique véritablement coopérative, s’est intensifiée en 2011 : les actions numériques représentent dorénavant plus de la moitié des opérations partenariales et la coopération numérique s’appuie sur une gamme diversifiée de modalités (aide au financement de projets de numérisation, intégration de documents de bibliothèques partenaires dans les marchés de numérisation financés par le CNL, moissonnage de bibliothèques partenaires, intégration dans Gallica de fichiers numérisés par d’autres bibliothèques). La BnF a poursuivi en 2011 sa contribution à Europeana, à travers la mise à disposition de ses documents numérisés et sa participation active à plusieurs programmes européens de recherche et développement ainsi qu’à des projets collaboratifs visant à enrichir l’offre d’Europeana de corpus thématiques spécifiques. L’enrichissement et la modernisation du catalogue collectif de France (CCFr) se sont également poursuivis, avec l’intégration de 700 000 nouvelles notices dans la base Patrimoine, l’amélioration de l’accès aux documents numériques à partir du CCFr et la mise en œuvre à la mi-année d’une solution technique ayant fortement amélioré l’accessibilité au portail. Par ailleurs, dans le cadre du dispositif des Investissements d’Avenir de l’emprunt national, la BnF a lancé, en juillet 2011, avec le ministère de la Culture et de la Communication et le Commissariat général à l’investissement, un appel à partenariat pour la numérisation et la valorisation de ses collections. Pour la mise en œuvre de ces partenariats, une filiale de droit privé détenue à 100 % par la BnF sera mise en place au premier semestre 2012 : sa création a été approuvée par le conseil d’administration de le Bibliothèque de décembre 2011. Concernant le dépôt légal, plus de 70 000 monographies sont entrées dans les collections au cours de l’année, dans un contexte de modernisation des procédures de collecte, avec la montée en charge de l’extranet permettant aux éditeurs d’effectuer leurs déclarations de dépôt en ligne ,et d’amélioration sensible du délai moyen de catalogage qui s’établit désormais à 4,4 semaines. Le dépôt légal d’Internet, nouvelle mission statutaire de la bibliothèque désormais consolidée avec la parution du décret du 19 décembre 2011, a collecté en 2011 57,16 teraoctets, portant à près de 15 milliards le nombre d’URL conservées au titre des archives du web. Les collections patrimoniales ont bénéficié du soutien de généreux mécènes, avec, notamment, l’acquisition de deux trésors nationaux : les archives de Guy Debord et le manuscrit de la Vie de Sainte Catherine. S’agissant des acquisitions courantes, la Bibliothèque a poursuivi le développement des ressources numériques, périodiques et livres électroniques. A fin 2011, ce sont ainsi près de 110 000 références de ressources électroniques qui sont proposées aux lecteurs.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 334 Livre et industries culturelles 83 -->
 
 L’année 2011 a vu la finalisation et la validation du schéma pluriannuel de stratégie immobilière de la Bibliothèque et l’avancement des réflexions concrétisant le projet scientifique, culturel et pédagogique du site de Richelieu pour la réouverture complète au public (définition d’un scénario muséographique pour la Galerie des Trésors et pour les salles d’exposition des collections du département des Monnaies, médailles et antiques) ; dans le même temps, les travaux de rénovation du quadrilatère ont progressé conformément au calendrier. Les travaux de conception et de définition du programme de refonte de l’offre de services et de réaménagement des espaces de la bibliothèque du Haut-de-Jardin ont également été poursuivis. Ce programme devrait bénéficier désormais de la création d’une nouvelle entrée pour le site François-Mitterrand : elle sera réalisée dans le cadre des travaux d’aménagement de la « réserve foncière » concédée, après mise en concurrence, à un exploitant culturel privé.
 
@@ -2255,7 +2179,6 @@ La consommation d’investissement (81,9 % contre 69,6 % en 2010), est en forte 
 Par rapport au plafond d’emplois budgétaire 2011 qui correspond à la capacité de la BnF à financer les emplois, le plafond voté en BP a été ramené à 2 400 ETPT, en raison du gel de 25 ETPT et de 8 suppressions d’emplois faites par anticipation sur l’échéancier initialement prévu pour le triennal 2011-2013. In fine, la consommation du plafond d’emplois voté pour 2011 s’établit à 2 378 ETPT, soit une vacance de 0,92 % (22 ETPT vacants). Cette différence par rapport à la prévision est principalement due à un recours moins important que prévu aux agents non titulaires à temps incomplet, afin de respecter le plafond de crédits de personnels voté.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p084-t159 pages=84 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2313,7 +2236,6 @@ Par rapport au plafond d’emplois budgétaire 2011 qui correspond à la capacit
 (1) voté
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 334 Livre et industries culturelles 85 -->
 
 ### DÉPENSES 2011 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2354,7 +2276,6 @@ Par rapport au plafond d’emplois budgétaire 2011 qui correspond à la capacit
 Le niveau de fréquentation de la BPI s’est maintenu par rapport à 2010 avec 1,5 millions de visiteurs physiques. Le nombre de visiteurs du site internet a, quant à lui, crû de près de 19 %. L’année 2011 fut l’occasion de conforter des formes renouvelées de médiation et de services aux publics, qu’il s’agisse de la Nuit Blanche, des ateliers de langue, de l’expérimentation de Bibliosésame sur Facebook (service de questions/réponses en ligne), des quatre conférences pour la préparation du Bac (200 participants) ou du partenariat avec France Terre d’Asile. La BPI a proposé une programmation culturelle riche et variée avec 56 conférences dans le cadre de colloques (Mondrian, Céline, Éditeurs) et de différents cycles (Création à l’œuvre, Slam, Territoires de la BD, etc.). L’exposition « Éditeurs, les lois du métier » a attiré environ 2000 visiteurs, et le festival Cinéma du Réel a maintenu la hausse de fréquentation de 30 % déjà constatée en 2010. Enfin, les activités de coopération et de recherche ont été maintenues. En tant qu’opérateur national, la BPI a été chargée de la réalisation de l’étude quantitative sur le lectorat de la bande dessinée.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2011 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -2389,7 +2310,6 @@ L'écart entre le montant exécuté et la prévision en LFI 2011 s'explique par 
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 334 Livre et industries culturelles 87 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -2450,7 +2370,6 @@ L'écart entre le montant exécuté et la prévision en LFI 2011 s'explique par 
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p088-t137 pages=88 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2490,7 +2409,6 @@ Programme 334 : en LFI 2011, le financement public prévisionnel de la Cinémath
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 334 Livre et industries culturelles 89 -->
 
 ### COMPTE FINANCIER 2011 DE L’OPÉRATEUR
 
@@ -2538,7 +2456,6 @@ Programme 334 : en LFI 2011, le financement public prévisionnel de la Cinémath
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2011 -->
 
 <!-- tableau id=p090-t137 pages=90 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -2587,7 +2504,6 @@ Programme 334 : en LFI 2011, le financement public prévisionnel de la Cinémath
 (1) voté
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2011 OPÉRATEURS Programme n° 334 Livre et industries culturelles 91 -->
 
 <!-- tableau id=p091-t131 pages=91 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2625,7 +2541,6 @@ Programme 334 : en LFI 2011, le financement public prévisionnel de la Cinémath
 (1) La réalisation 2010 reprend la présentation du RAP 2010. (2) La prévision 2011 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2011 ou, le cas échéant, en Loi de finances rectificatives 2011. Les emplois rémunérés par l'opérateur sont exprimés en ETPT.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 ANALYSE DES COÛTS PLR 2011 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2652,7 +2567,6 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2011 ANALYSE DES COÛTS Programme n° 334 Livre et industries culturelles 93 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -2693,7 +2607,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 ANALYSE DES COÛTS PLR 2011 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -2726,7 +2639,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 313
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 97 -->
 
 ### PROGRAMME 313
 
@@ -2744,7 +2656,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2765,7 +2676,6 @@ Le programme 313 « Contribution à  l’audiovisuel et à la diversité radioph
 La performance du programme « Soutien à l’expression radiophonique locale » s’articule autour de deux objectifs : « Soutenir les efforts des radios associatives dans leurs missions sociales de proximité » et « Diversifier les ressources des radios locales associatives ». Ces objectifs et les indicateurs qui y sont associés permettent d’une part d’engager les radios associatives à amplifier leurs efforts qualitatifs dans des domaines sensibles particulièrement essentiels au maintien de la cohésion nationale, d’autre part d’inciter les associations bénéficiaires de l’aide (environ 600) à développer leurs ressources propres et de circonscrire ainsi le niveau de subvention publique attribuée par le FSER.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique RAPPORT ANNUEL DE PERFORMANCES Programme n° 313 99 -->
 
 Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 25 août 2006 portant réforme de la gestion du fonds, les services de radio peuvent se voir accorder trois subventions à caractère automatique (subvention d’installation, subvention d’exploitation et subvention d’équipement) ainsi qu’une subvention à caractère sélectif (subvention sélective à l’action radiophonique). Cette nouvelle subvention a pour principal objectif d’inciter les radios à s’engager dans des domaines particulièrement essentiels pour l’intérêt général. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2784,7 +2694,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 ### INDICATEUR 3.1 Part moyenne des ressources propres des radios locales associatives au sein de leur chiffre d’affaires
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2827,7 +2736,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique CRÉDITS DU PROGRAMME Programme n° 313 101 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2862,7 +2770,6 @@ Depuis l’entrée en vigueur, le 28 février 2007, du décret n° 2006-1067 du 
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -2880,7 +2787,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique CRÉDITS DU PROGRAMME Programme n° 313 103 -->
 
 <!-- tableau id=p103-t236 pages=103 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2899,7 +2805,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2931,7 +2836,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique CRÉDITS DU PROGRAMME Programme n° 313 105 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -2959,7 +2863,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2011 ou 2010) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -2983,7 +2886,6 @@ Action n°02 (2,51 %)
 Action n°03 (7,28 %)
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 107 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3000,7 +2902,6 @@ Les crédits du programme 313 contribuent au financement de France Télévisions
 - le groupement d’intérêt public (GIP) « France Télé Numérique » : ce groupement réunissant l’État et les chaînes nationales diffusées par voie hertzienne terrestre en mode analogique (France Télévisions, ARTE France, TF1, Canal+ et M6) est chargé d'accompagner le passage à la télévision tout numérique. Les dépenses du GIP sont réparties entre ses membres de la façon suivante : État (50 %), France Télévisions (15 %), ARTE France (5 %), TF1 (10 %), Canal+ (10 %) et M6 (10 %) ; L'extinction totale du signal analogique en métropole comme en outre-mer au eu lieu, comme prévu, le 30 novembre 2011. Enfin, les crédits du programme 313 contribuent au soutien à l'expression radiophonique locale. L'aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par le ministre de la culture et de la communication et versée dans le cadre du Fonds de soutien à l'expression radiophonique locale (FSER). Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d'affaires total. Chaque année, plus de 600 radios associatives (627 en 2011) bénéficient de l’aide du FSER qui représente en moyenne 40 % de leurs ressources. Depuis le 27 février 2007, l’aide publique aux radios locales associatives est régie par le décret n° 2006-1067 du 25 août 2006 pris en application de l’article 80 de la loi du 30 septembre 1986 modifiée relative à la liberté de communication. Les radios associatives ont une place particulière dans le paysage radiophonique français. Seul média de proximité qui couvre l’ensemble du territoire national, elles s’adressent en priorité à des populations isolées et ont un rôle social primordial. Elles interviennent en effet comme un élément unificateur, animant la vie locale et réservant une large part de leur programmation à des cultures minoritaires, de nouveaux talents artistiques ou encore à des campagnes d’intérêt général. Elles remplissent également des missions d’intégration et de formation et emploient près de 2 000 personnes. Depuis l’année 2009, les crédits du FSER sont inscrits au budget général de l’État, alors qu'ils étaient, jusqu’au 31 décembre 2008, retracés au sein d’un compte d’affectation spéciale (« Cinéma, audiovisuel et expression radiophonique locale »). Le montant de ces crédits correspondait alors au produit d’une taxe sur les recettes publicitaires des radios et télévisions, selon une logique de redistribution des produits du marché publicitaire auquel les radios associatives n’ont que très peu accès.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 Dans le but de soutenir le secteur radiophonique local associatif garant de l’expression du pluralisme et de la communication de proximité, quatre types de subventions sont attribués :
 
@@ -3019,7 +2920,6 @@ ACTION n° 02 : Passage à la télévision tout numérique
 ACTION n° 03 : Soutien à l’expression radiophonique locale
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 109 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3057,7 +2957,6 @@ Les deux sous-indicateurs ont été modifiés en cours d'année 2010 pour reflé
 La loi n° 2007-309 a fixé au 30 novembre 2011 au plus tard le terme de l’extinction de la diffusion hertzienne terrestre de la télévision analogique. Le calendrier des extinctions a été élaboré comme suit : Un schéma national d’arrêt de la diffusion analogique et de basculement vers le numérique a été approuvé le 22 décembre 2008 par le Premier ministre après consultation publique organisée par le Conseil supérieur de l’audiovisuel. Ce schéma a été complété le 22 juillet 2009 avec le calendrier de passage à la télévision tout numérique pour toutes les régions métropolitaines.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Le CSA a déterminé les dates d’arrêt  suivantes : * Nord-Cotentin : 18 novembre 2009 ; * Alsace : 2 février 2010 ; * Basse-Normandie (sauf le Nord-Cotentin) : 9 mars 2010 ; * Pays-de-la-Loire : 18 mai 2010 ; * Bretagne : 8 juin 2010 ; * Champagne-Ardenne : 28 septembre 2010 ; * Lorraine : 29 septembre 2010 ; * Poitou-Charentes : 19 octobre 2010 ; * Centre : 19 octobre 2010 ; * Bourgogne : 16 novembre 2010 ; * Franche-Comté : 16 novembre 2010 ; * Haute-Normandie : 1er février 2011 ; * Nord-Pas-de-Calais : 1er février 2011 ; * Picardie : 2 février 2011 ; * Île-de-France : 8 mars 2011 ; * Aquitaine : 29 mars 2011 ; * Limousin : 29 mars 2011 ; * Auvergne : 10 mai 2011 ; * Corse : 24 mai 2011 ; * Côte-d’Azur : 24 mai 2011 ; * Rhône-Alpes : 14 juin 2011 ; * Provence-Alpe : 5 juillet 2011 ; * Alpes : 20 septembre 2011 ; * Midi-Pyrénées : 8 novembre 2011 ; * Languedoc-Roussillon : 29 novembre 2011. En outre, le schéma national d’arrêt de la diffusion analogique et de basculement vers le numérique a été modifié afin d'inclure le calendrier d'extinction de chaque département et collectivité d'Outre-mer. Les dates de passage à la télévision tout numérique pour les différentes collectivités sont les suivantes : * Polynésie française : 20 septembre 2011 ; * Wallis et Futuna, Nouvelle-Calédonie, Saint-Pierre-et-Miquelon : 27 septembre 2011 ; * La Réunion : 25 octobre 2011 ; * La Martinique, La Guadeloupe, La Guyane, Mayotte, Saint-Barthélémy et Saint-Martin : 29 novembre 2011. Le GIP France Télé Numérique a mené avec succès les préparations de passage à la télévision tout numérique en 2011. Les foyers concernés se sont massivement équipés pour la réception de la TNT. Ils ont bénéficié d'un bon niveau d'information et de compréhension du processus, grâce à l'efficacité de l'action de France Télé Numérique et au dispositif d'aides prévu par les pouvoirs publics à cette occasion. Selon les résultats de la 6e vague d'étude de l'Observatoire de l’équipement des foyers pour la réception de la télévision numérique portant sur le 2nd semestre 2011 :
 
@@ -3068,7 +2967,6 @@ Le CSA a déterminé les dates d’arrêt  suivantes : * Nord-Cotentin : 18 nove
 - la TNT est le vecteur principal de numérisation en France : 60,6 % des foyers ont choisi cette technologie pour numériser au moins un poste.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 Contribution à l’audiovisuel et à la diversité radiophonique 111 -->
 
 ### OBJECTIF n° 2 : Soutenir les efforts des radios associatives dans leurs missions sociales de proximité
 
@@ -3090,7 +2988,6 @@ La part des radios bénéficiant d'une subvention sélective correspond à la pr
 Le soutien aux radios associatives tel que prévu à l’article 80 de la loi du 30 septembre 1986 a pour objectif d’aider les radios qui accomplissent une mission de communication sociale de proximité. Une subvention d’exploitation leur est ainsi attribuée en fonction de leurs produits d’exploitation courante. Une subvention sélective à l’action radiophonique est attribuée aux radios en fonction de la diversification de leurs ressources, de leur participation à des actions collectives en matière de programmes, de la part de programmes propres au sein de leur grille, de leurs actions en matière de formation professionnelle et de consolidation des emplois, de leurs actions culturelles et éducatives, et de leurs efforts en faveur de l’intégration, de la lutte contre les discriminations, de l’environnement et du développement local. La part du budget du FSER consacrée aux subventions sélectives traduit le caractère incitatif du dispositif, étant souligné que cette part doit rester limitée, sauf à remettre en cause le principe posé par la loi de 1986 de soutien automatique aux radios. Depuis 2007, première année d’application de la réforme, le nombre de bénéficiaires de la subvention sélective à l’action radiophonique a fortement augmenté par rapport au système de majoration antérieure. Cette augmentation est notamment due à l’introduction de nouveaux critères d’attribution de la subvention sélective (notamment le critère de la part de programmes produits par la radio). Cette augmentation du nombre de bénéficiaires a conduit mécaniquement à l’augmentation du sous indicateur « Part des radios bénéficiant d’une subvention sélective » à partir de 2007 et l’a porté au-delà de la cible préalablement fixée pour 2011 à 90. Cette part est passée de 91 % en 2010 à 93 % en 2011, soit 10 subventions supplémentaires accordées (sur un total de 586). Par ailleurs, seule une modification du décret régissant le FSER permettrait de mettre fin à l’effet inflationniste directement lié au critère mentionné ci-dessus, constaté depuis 2007 et confirmé en 2011. En 2010, le montant inscrit en LFI était constitué d’une enveloppe à distribuer en aides de 27 M€ et d’un montant de 2 M€ pour soutenir les radios associatives dans le passage à la Radio Numérique Terrestre (RNT). Le lancement de la RNT n’ayant pas eu lieur, les 2 M€ avaient alors servi à résorber le décalage de trésorerie du FSER. En 2011, il a été décidé du marquer une pose dans cette résorption de trésorerie et de distribuer ces 2 M€. Ainsi, la moitié a été consacrée aux subventions automatiques et l’autre moitié à la subvention sélective, dont l'enveloppe a augmenté d'1,1 M€, ce qui a conduit automatiquement à l'augmentation du 2e sous indicateur « part des subventions sélectives au sein du Fonds de soutien à l’expression radiophonique ».
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### OBJECTIF n° 3 : Diversifier les ressources des radios locales associatives
 
@@ -3111,7 +3008,6 @@ L’indicateur est calculé en rapportant le montant du chiffre d’affaires hor
 La part moyenne des ressources propres des radios dans les produits d’exploitation permet de prendre la mesure de l’importance de l’aide versée aux radios associatives. L’indicateur tend à circonscrire le niveau de subvention publique et à mesurer les efforts effectués par les radios pour diversifier leurs ressources. On constate pour 2011 une stagnation par rapport aux années précédentes traduisant la difficulté à diversifier davantage les ressources.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 113 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3140,7 +3036,6 @@ La part moyenne des ressources propres des radios dans les produits d’exploita
 La réserve initiale a été entièrement annulée par les LFR du 19 septembre et du 28 décembre 2011.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -3259,7 +3154,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^87]: 87 687
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 115 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3302,7 +3196,6 @@ Les comptes de résultat métier et nature de France Télévisions pour l'année
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 La dotation 2011 de 10,1 M€ pour l’action « Passage à la télévision tout numérique », a couvert la participation de l’État aux sections opérationnelles du groupement d’intérêt public France Télé Numérique conformément au budget prévisionnel adopté avec les chaînes membres du groupement : il s'agit de la campagne nationale d'information et des actions de communication locale, des fonds d'aides, de l'assistance technique ainsi que de la participation aux frais de fonctionnement du GIP. Ce montant a été revu à la baisse par rapport au montant inscrit en LFI du fait de la surbudgétisation pluriannuelle des fonds d’aides qui a été soldée en gestion 2011. Ce versement a ainsi permis la mise en œuvre par France Télé Numérique des actions nécessaires aux opérations prévues pour l’année 2011, inscrites dans le calendrier de passage à la télévision tout numérique approuvé par le Premier ministre dans le cadre du schéma national d’arrêt de la diffusion analogique et de basculement vers le numérique. Les opérations menées en 2011 ont respecté le calendrier suivant :
 
@@ -3318,7 +3211,6 @@ La dotation 2011 de 10,1 M€ pour l’action « Passage à la télévision tout
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 117 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3353,14 +3245,12 @@ représentent en moyenne 40% de leurs ressources ;
 - les autres ressources dont bénéficient les radios de catégorie A proviennent des aides à l’emploi versées pour le compte de l’État par le CNASEA (principal bailleur public après le FSER), de l’Agence nationale pour la cohésion sociale et l’égalité des chances (ACSE), des subventions des collectivités locales, du produit de certaines activités radiophoniques ou non radiophoniques, des cotisations et des dons. La part des dons des communautés ou institutions religieuses est parfois considérable pour les radios confessionnelles.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 Au titre de l’année 2011, en application des arrêtés de barèmes du 3 août 2011, le montant des engagements de subventions du FSER en faveur des radios locales associatives s’élève à 29 M€, contre 27 M€ en 2010, qui se décompose comme suit :
 
 -64 000 M€ au titre de la subvention d’installation (en faveur de 4 radios), contre 0,25 M€ en 2010 ; - 0,71 M€ au titre de la subvention d’équipement (en faveur de 142 radios), contre 0,57 M€ en 2010 ; - 22,52 M€ au titre de la subvention d’exploitation (en faveur de 628 radios), contre 21,87 M€ en 2010 ; - 5,48 M€ au titre de la subvention sélective à l’action radiophonique (en faveur de 586 radios), contre 4,4 M€ en 2010. L’application des barèmes 2011, en reconduisant le mécanisme d’enveloppe fermé, a permis de ne pas dépasser les crédits votés en LFI, en faisant de la subvention sélective la variable d’ajustement. La différence entre le montant des AE consommées, 29,2 M€, et le montant des aides accordées au titre de 2011, 29 M€, correspond à un décalage de trésorerie, dont le principe a été accepté par la direction du budget, hérité du fonctionnement du compte d’affectation spéciale qui abritait le FSER jusqu’au 31 décembre 2008. Il convient de souligner que si 4,3 M€ d’aides 2010 ont bien été versés par le biais de crédits 2011, la gestion stricte des subventions (aucune revalorisation des barèmes) a permis au terme de la gestion 2011 de ramener ce décalage à 3,9 M€ contre 4,1 M€ en 2010. A noter que le montant des crédits consommées en dépense d’intervention (Titre 6) inscrit au tableau (29 121 115 €) est la différence entre une consommation de CP de 29 130 545 € et un rétablissement de crédits de 9 430 € correspondant à des remboursements de trop perçus de deux radios sur années précédentes.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique ANALYSE DES COÛTS Programme n° 313 119 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3388,7 +3278,6 @@ Ce schéma représente les liens entre les actions du programme et avec des acti
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Contribution à l’audiovisuel et à la diversité radiophonique Programme n° 313 ANALYSE DES COÛTS PLR 2011 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -3436,7 +3325,6 @@ Modalités de déversement
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2011 Contribution à l’audiovisuel et à la diversité radiophonique ANALYSE DES COÛTS Programme n° 313 121 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -3470,7 +3358,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 # PROGRAMME 115
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2011 Action audiovisuelle extérieure Programme n° 115 123 -->
 
 ### PROGRAMME 115
 
@@ -3487,7 +3374,6 @@ L'appropriation progressive de la comptabilité générale conditionne égalemen
 <!-- /sommaire -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Action audiovisuelle extérieure Programme n° 115 RAPPORT ANNUEL DE PERFORMANCES PLR 2011 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3506,7 +3392,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 - enfin, la mise en œuvre du plan stratégique de TV5 Monde a permis de renforcer la distribution de la chaîne, de consolider ses audiences et de proposer une offre média global riche et nourrie.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2011 RAPPORT ANNUEL DE PERFORMANCES Programme n° 115 Action audiovisuelle extérieure 125 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3531,7 +3416,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 ### INDICATEUR 3.3 Frais généraux rapportés aux dépenses totales
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3566,7 +3450,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 127 -->
 
 ### 2010 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3593,7 +3476,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Action audiovisuelle extérieure Programme n° 115 CRÉDITS DU PROGRAMME PLR 2011 -->
 
 <!-- tableau id=p128-t236 pages=128 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3612,7 +3494,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 (*) y.c. FDC et ADP
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2011 CRÉDITS DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 129 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3634,7 +3515,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Action audiovisuelle extérieure Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3648,7 +3528,6 @@ Le programme 115 « Action audiovisuelle extérieure » regroupe les crédits bu
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2011 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 115 Action audiovisuelle extérieure 131 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3665,7 +3544,6 @@ La chaîne française d’information internationale France 24 offre à un publi
 Radio France Internationale est chargée de contribuer à la diffusion de la culture française, par la conception et la programmation d’émissions de radio en français ou en langue étrangère destinées aux auditoires étrangers ainsi qu’aux Français résidant à l’étranger. Cette société assure une mission d’information relative à l’actualité française, francophone, européenne et internationale. La radio diffuse essentiellement de l’information, des magasines d’actualité et des programmes musicaux.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Action audiovisuelle extérieure Programme n° 115 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2011 -->
 
 ### TV5 Monde
 
@@ -3680,7 +3558,6 @@ Née d’une volonté commune franco-marocaine, Médi1 (Radio Méditerranée Int
 ACTION n° 01 : Action audiovisuelle extérieure
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 133 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3734,7 +3611,6 @@ RFI : l'intégralité des programmes diffusés sur l'antenne est proposée en d�
 Source des données : France 24, RFI.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3753,7 +3629,6 @@ Conformément à son plan stratégique, TV5 Monde poursuit l’investissement su
 La quasi intégralité des productions propres de la chaîne (magazines, JT, flash info, émissions spéciales) est accessible en ligne (Internet, mobilité, WebTV, télévision de rattrapage) en intégral ou chapitré. Par ailleurs, une partie des programmes acquis pour l’antenne (cinéma, séries, jeunesse, fictions, documentaires) l’est également en mode gratuit ou payant. Une partie des programmes partenaires l’est désormais dans le cadre de la nouvelle offre de télévision de rattrapage lancée fin 2011.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 135 -->
 
 ### OBJECTIF n° 2 : Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -3802,7 +3677,6 @@ indicateur de la mission
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -3833,7 +3707,6 @@ Commentaires techniques
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque France 24, ne serait-ce que de nom, par le nombre total de personnes interrogées. Pour France24, les données 2009 étant issues du baromètre leaders d’opinion France 24/TNS Sofres, il convient de noter que celles-ci ne sont pas comparables avec celles de 2010 et 2011 issues du Maghreboscope. Source des données : a) Afrique francophone : 2008 à 2009 : TNS Sofres Baromètre France 24 - Leaders d’opinion. 2010 - 2011 : TNS Sofres - Africascope 2010 - Base : Cadres et dirigeants. b) Europe : EMS Survey / Synovate. c) Maghreb : 2008 à 2009: TNS Sofres Baromètre FRANCE 24 - Leaders d’opinion. 2010 - 2011 : TNS Sofres – Maghreboscope 2010 – Base : Cadre et dirigeants. d) Égypte : TNS Sofres Baromètre France 24 – Leaders d'opinion.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 137 -->
 
 <!-- tableau id=p137-t133 pages=137 -->
 - **Titre** : Indicateur de contexte 2.1.2 : Pour TV5 Monde, notoriété totale
@@ -3884,7 +3757,6 @@ RFI : jusqu’à novembre 2009, l’outil de mesure utilisé par RFI était Xiti
 - Monde : E-stat, outil de Médiamétrie pour 2008 et 2009, Nedstat pour 2010-2011.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3905,7 +3777,6 @@ A Kinshasa, RFI se classe au 2
 En Europe, l’audience de TV5 Monde affiche une baisse dans un contexte de fort accroissement de la concurrence et de transition de l’analogique au numérique. Le renforcement du sous-titrage a permis de maintenir l’audience de la chaîne. TV5 Monde devient la chaîne francophone la plus regardée au Maghreb selon la dernière étude  Maghreboscope, réalisée fin 2011 par l’Institut TNS Sofres, son audience augmente de près de 2 points par rapport à l’année précédente sur la cible 15 ans et plus dont 11,4 % (soit 1,3 million de téléspectateurs) regardent la chaîne chaque semaine. TV5 Monde est la première chaîne non arabophone au Maroc, tant en termes de notoriété que d’audience sur les cibles « Ensemble Population et Cadres & Dirigeants », et devance les autres chaînes françaises et les chaînes anglophones internationales. En Tunisie, TV5 Monde réalise de belles performances puisque 94 % des Cadres et Dirigeants connaissent la chaîne, soit une hausse +13 points en un an. L’audience enregistrée auprès des Cadres et Dirigeants tunisiens a doublé par rapport à la vague précédente pour atteindre 47,5 % en audience cumulée hebdomadaire. En Afrique sub-saharienne, TV5 Monde continue de progresser en termes de notoriété globale. Plus de 9 personnes sur 10 connaissent la chaîne en Côte d’Ivoire, au Sénégal, en République démocratique du Congo et au Mali. Une notoriété qui atteint quasiment 100 % sur la cible des « Cadres & Dirigeants » de ces pays. A Abidjan et Bamako, plus de 8 personnes sur 10 (cadres et dirigeants) regardent TV5 Monde chaque semaine, un chiffre qui atteint presque 10 sur 10 à Kinshasa. Le léger fléchissement observé sur les audiences dans certains pays d’Afrique résulte du cryptage opéré par Canal+ Overseas lors de la crise ivoirienne et maintenu depuis sur l’ensemble de l’Afrique francophone, ce qui pose un réel problème d’accessibilité à la chaîne et impacte nécessairement les audiences.
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 139 -->
 
 Plus d’1,4 million de téléspectateurs suivent chaque semaine TV5 Monde Asie en Inde et au Vietnam. En effet, en Inde au premier semestre 2011, 580 000 téléspectateurs ont suivi TV5 Monde chaque semaine, et au Vietnam la chaîne comptait plus de 810 000 téléspectateurs par semaine avant le lancement du sous-titrage. Sur des zones comme les États-Unis, l’Amérique latine ou l’Asie-Pacifique, si TV5 Monde dispose de peu de mesures d’audience, la progression de ses recettes d’abonnements est un baromètre de ses performances : en 3 ans, les recettes de distribution ont progressé de 297 % en Asie, de 15 % en Amérique latine, et de 5 % aux États-Unis où le montant des abonnements perçu par TV5 Monde atteint 5,2 M$ par an. En Europe la progression des recettes de distribution est de 159 % en 3 ans. Globalement, toutes zones confondues, les recettes de distribution (hors publicité) sont en hausse de 32 % sur 3 ans et financent désormais près de 80 % des coûts de distribution de TV5 Monde. Elles sont possibles uniquement parce que la chaîne n’est pas distribuée gratuitement en linéaire sur Internet. NOMBRE DE VISITEURS UNIQUES DU OU DES SITES INTERNET France 24 Le nombre de visiteurs uniques des sites de France 24 s'avère globalement dynamique mais en baisse par rapport à 2010, porté par l’actualité au cours du premier semestre 2011. L’audience des sites dans ses trois langues, en particulier en français et en arabe, a ainsi été soutenue par le traitement de l'actualité, s'agissant par exemple des révolutions arabes, de la crise en Côte d’Ivoire, ou encore du tremblement de terre au Japon.
 
@@ -3930,7 +3801,6 @@ Le total des visiteurs uniques enregistrés sur les sites internet de TV5 Monde 
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 Commentaires techniques
 
@@ -3985,7 +3855,6 @@ La masse salariale prend en compte le total des salaires, des indemnités, des p
 Commentaires techniques La part de l’emploi non permanent dans l’emploi total est égale à la masse salariale des non permanents divisée par la masse salariale totale hors coûts du PSE (correspondant au numérateur de l’indicateur 3.2). Les chiffres du réalisé 2010 ont été actualisés par rapport au RAP 2010 sur la base des comptes définitifs. Les ratios communiqués par RFI étaient calculés sur la base du nombre d'ETP non permanents sur le total des ETP. Ils ont été corrigés depuis 2008 pour se conformer à la méthode demandée. Sources des données : Audiovisuel extérieur de la France, France 24, RFI et TV5 Monde.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2011 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 115 Action audiovisuelle extérieure 141 -->
 
 ### INDICATEUR 3.3 : Frais généraux rapportés aux dépenses totales
 
@@ -4021,7 +3890,6 @@ Les recettes propres de TV5 Monde sont apparemment stables entre 2010 et 2011. M
 Elles sont constituées à 40 % de recettes publicitaires et à 60 % de ressources de distribution, ces dernières étant rendues possibles parce que la chaîne n’est pas distribuée gratuitement en linéaire sur Internet. Par ailleurs, la part de financement de TV5 Monde ne faisant pas appel à la contribution publique française progresse fortement : elle représente, en 2011, 30,5 % des besoins de financements, contre moins de 23 % en 2008. Conformément aux termes de l'entente intergouvernementale d'avril 2008, les gouvernements partenaires francophones ont poursuivi le rééquilibrage du financement des frais communs de TV5 Monde. En 2012, chaque pays contribuera aux frais communs à hauteur de sa part dans le capital de la chaîne.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Action audiovisuelle extérieure Programme n° 115 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2011 -->
 
 PART DE LA MASSE SALARIALE DANS LES CHARGES D'EXPLOITATION Holding AEF En 2011, la part de la masse salariale dans les charges d'exploitation diminue fortement. Elle est liée à une baisse de près de 20 % du coût de la masse salariale entre 2010 et 2011 par les effets conjoints suivants :
 
@@ -4054,7 +3922,6 @@ La légère progression de ce ratio en 2011 prend en compte les coûts de foncti
 Après la baisse de 2010, le ratio des frais de fonctionnement de TV5 Monde est en très légère progression en 2011 (10,1 % contre 9,9 %) mais reste toutefois inférieur à celui de 2009 (11,2 %). En 2011, la chaîne a initié des investissements, qui se prolongeront en 2012, dans de nouveaux outils de gestion financière et de ressources humaines, ainsi que dans la formation des personnels pour améliorer la polyvalence et l’adaptation aux nouvelles technologies. Cependant, les efforts de la chaîne pour réduire ses dépenses de fonctionnement en renégociant ses contrats de prestations ont permis de maîtriser le niveau des frais de fonctionnement.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 143 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4079,7 +3946,6 @@ Après la baisse de 2010, le ratio des frais de fonctionnement de TV5 Monde est 
 La réserve initiale a été entièrement dégelée en cours de gestion.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -4198,7 +4064,6 @@ maximal des CP nécessaires après 2012 pour couvrir les engagements non couvert
 [^251]: 251 486 760 251 486 760 0
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 145 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4233,7 +4098,6 @@ Dans le cadre de la poursuite de la réforme, l’Audiovisuel extérieur de la F
 Préparée en 2011, la fusion en une entreprise unique des sociétés AEF, RFI, Monte Carlo Doualiya et France 24 a été approuvée par les conseils d’administration des différentes sociétés concernées le 2 décembre 2011 et a été entérinée lors de l’assemblée générale extraordinaire de l’AEF du 13 février 2012. Dans le cadre de cette opération, TV5 Monde conserve sa place de télévision partenaire en restant une filiale détenue à 49 % par la nouvelle entreprise unique. La transformation du groupe AEF en une entreprise unique doit permettre le regroupement de tous les moyens au profit d’un ensemble de programmes cohérents sur les différents modes de diffusion tout en accélérant les possibilités de synergies et en gagnant en efficacité et cohérence.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 ### Le plan de réorganisation
 
@@ -4262,7 +4126,6 @@ France 24 a poursuivi en 2011 sa stratégie de développement :
 Après 2010, année de consolidation suite à une restructuration et un plan de départ volontaire, 2011 est une année de préparation à la fusion de RFI avec France 24 et l’AEF. Parallèlement, RFI a consolidé ses audiences, notamment en Afrique, et renforcé sa notoriété. RFI a vendu sa filiale portugaise RFI Lisboa et a consolidé ses projets de développements : stabilisation de la langue swahili, lancée en 2010 sur la zone Tanzanie/Kenya grâce à une rédaction spécifique basée à Dar es Salam, lancement de nouvelles applications multimédias et de nouveaux émetteurs FM au Burundi, au Sénégal, et en Guinée Équatoriale. RFI a également accompagné le développement de la langue arabe au travers de sa filiale Monte Carlo Doualiya (MCD).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 147 -->
 
 #### 4. MCD
 
@@ -4279,7 +4142,6 @@ En 2011, TV5 Monde a poursuivi la mise en œuvre du plan stratégique 2009-2012.
 - le lancement de projets adaptés aux nouveaux modes de consommation : La chaîne a développé en 2011 la « galaxie » TV5 Monde, et notamment son site Internet, ses outils en faveur de l’apprentissage du français, son portail femmes « Terriennes », ses WebTV (jeunesse et Afrique), ses offres de Vidéo à la Demande, sa plateforme de télévision de rattrapage (lancée en 2011), ses sites et applications mobiles, ses offres pour téléviseurs connectés, et sa présence sur les réseaux sociaux.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### 6. La CIRT
 
@@ -4319,7 +4181,6 @@ L’activité de la société holding a bénéficié en 2011 d’un financement 
 La dotation publique (hors versement exceptionnel) s'élève à 115,5 M€ et se décompose en 108,6 M€ de subvention d’exploitation (soit une augmentation de 6,0 % par rapport à 2010), 3,6 M€ de financement dédié à la taxe sur les salaires, et 3,3 M€ de subvention d’investissement liés aux investissements récurrents de France 24 et à l’aménagement de nouveaux locaux dans le cadre du projet immobilier.
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 149 -->
 
 Les ressources propres s’élèvent à 4,2 M€ et sont en progression de 2,0 M€ par rapport à 2010. Les recettes publicitaires externalisées à France Télévisions Publicité (FTP) apportent une contribution nette de 3,2 M€ et les produits de diversification atteignent 0,9 M€. Les charges d'exploitation s’élèvent à 123,9 M€, en hausse de 11,5 M€ par rapport à 2010.
 
@@ -4336,14 +4197,12 @@ En 2011, les ressources publiques (hors éléments exceptionnels) allouées à R
 - Le coût des grilles de programmes s'élève à 75,6 M€, en baisse de 3,6 M€ par rapport à 2010. Les frais de diffusion et de distribution enregistrent également une baisse de 1,8 M€ par rapport à 2010, pour s'établir à 28,3 M€. En revanche, les coûts de fonctionnement général et des fonctions supports progressent de 1,6 M€ pour s'établir 30,3 M€. Ainsi, les économies liées à la mise en œuvre du premier plan de sauvegarde de l'emploi sont partiellement compensées par la création de postes liés au plan global de modernisation pour 0,7 M€ et les glissements inéluctables pour 1,8M€. Le résultat financier 2011 s'établit à -0,2 M€. Il prend en compte la charge liée à la part financière de la dotation aux provisions pour indemnités de départ à la retraite (-0,5 M€) en partie compensé par les produits des placements de la trésorerie de RFI. Le résultat net, hors éléments exceptionnels liés à la comptabilisation du coût du PSE, est à l'équilibre. La quote-part de versement public exceptionnel attribué à RFI s'élève à 19,6 M€, dont 16,4 M€ correspondant à la prise en charge des coûts provisionnés par l'entreprise dans le cadre du plan de départs volontaires et 3,2 M€ de subvention d'investissement pour le projet immobilier.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### 4. TV5 Monde
 
 Le montant de la ressource publique française s’élève à 75,0 M€ en 2011, soit 73,5 M€ hors financement de la taxe sur les salaires, ce qui correspond à une progression de 1,4 % par rapport à 2010. Elle représente 70 % du budget géré par la chaîne (qui n’inclut que les coûts des programmes français achetés, ceux des programmes non français ou ceux dont les droits de diffusion sont cédés gratuitement par France Télévisions n’apparaissent pas dans le budget de TV5 Monde). Dans le cadre de l’objectif de rééquilibrage des financements en frais communs, les contributions des partenaires non français ont progressé de 7,2 % et atteignent 21,6 M€, leur part progressant de 21,8 % à 22,4 %. Les ressources propres sont stables et représentent 10,8 M€. TV5 Monde a par ailleurs perçu en 2011 une dotation exceptionnelle de 6,5 M€ en compensation des conséquences du redressement fiscal (6,5 M€) portant sur le traitement comptable des acquisitions de programmes. A compter de 2012, les subventions finançant les acquisitions de programmes seront qualifiées de subventions d’investissements et rapportées aux bénéfices imposables en même temps et au même rythme que les programmes concernés seront amortis. Le coût des grilles de programmes s’élève à 71,4 M€ et représente 66 % des dépenses de la chaîne, contre 65 % en 2010. Cette augmentation traduit notamment la montée en puissance du volume de sous-titrage désormais en 13 langues, avec le lancement du vietnamien et du polonais en 2011 et les effets en année pleine du coréen lancé fin 2010, l’enrichissement des grilles de programmes et des contenus délinéarisés, l’amélioration de la réactivité de l’information, le lancement de nouvelles émissions comme le magazine hebdomadaire « Maghreb-Orient Express », ou le développement de l’auto-promotion (habillage dynamique et cross-media). Les coûts de diffusion, de distribution et de marketing des 8 chaînes et des développements sur les nouveaux médias s’élèvent à 24,7 M€ et représentent 23 % des dépenses de la chaîne contre 25 % en 2010, en raison principalement de l’économie liée à l’arrêt en année pleine du satellite analogique sur l’Europe. Les dépenses de fonctionnement général (hors taxe sur les salaires) s’élèvent à 10,8 M€. La chaîne bénéficiant d’une ressource exceptionnelle en 2011 (reprise de provisions pour risques et charges devenues sans objet), une partie de la subvention annuelle a été qualifiée en subvention d’investissement (1,4 M€). La chaîne souhaite utiliser cette subvention d’investissement pour financer les travaux qui seraient induits par la mutation du dispositif technique de diffusion et production envisagée en 2013. Le résultat net de TV5 Monde S.A., comme celui de ses filiales américaines (TV5 USA et TV5 Argentina), est à l’équilibre.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2011 JUSTIFICATION AU PREMIER EURO Programme n° 115 Action audiovisuelle extérieure 151 -->
 
 <!-- tableau id=p151-t114 pages=151 -->
 |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
@@ -4376,7 +4235,6 @@ Amortissement / écarts d'acquisition, intérêts minoritaires, autres (0,5) (0,
 (1) hors subvention excetionnelle de 1M€ pour le projet immobilier en 2010
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Action audiovisuelle extérieure Programme n° 115 JUSTIFICATION AU PREMIER EURO PLR 2011 -->
 
 #### 6. La CIRT
 

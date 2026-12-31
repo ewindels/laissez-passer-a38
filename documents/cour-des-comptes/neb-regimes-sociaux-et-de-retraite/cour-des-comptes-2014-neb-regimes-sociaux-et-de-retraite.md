@@ -32,7 +32,6 @@ errata: []
 ## 2014
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 # Régimes sociaux et de retraite
 
@@ -61,7 +60,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 3 -->
 
 ## Synthèse
 
@@ -76,7 +74,6 @@ L’ensemble de ces éléments illustrent un pilotage défaillant du programme 1
 Les dépenses d’intervention comprises dans le champ de la Mission correspondent à des dépenses de caractère obligatoire (dépenses de pensions) peu pilotables. Cependant, la Cour met en évidence comment la part de la solidarité nationale dans l’effort d’équilibrage de ces régimes structurellement déficitaires s’est fortement accrue au cours des cinq dernières années, notamment en raison du coût insuffisamment documenté et anticipé des mesures d’accompagnement des réformes des régimes spéciaux de 2008. Enfin, la Cour, ayant pris connaissance de l’accord du 11 mars 2014 signé par les partenaires sociaux, souligne la nécessité pour l’Etat d’examiner les modalités de sa participation au congé de fin d’activité des transporteurs routiers (CFA) afin de disposer d’un levier de pilotage de cet engagement.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p004-t145 pages=4 -->
 |  |
@@ -100,7 +97,6 @@ L’ouverture de crédits (8,1 M€ en AE=CP) du programme 197 vers le programme
 La Cour observe que ses recommandations relatives à l’élargissement du périmètre de la Mission (recommandation n°1), à la clarification de la justification au premier euro comprise dans les documents budgétaires (recommandation n°3) et notamment la mise en perspective des différents déterminants de la dépense et des effets des réformes des retraites (recommandation n°2) n’ont pas été suivis.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 5 -->
 
 Si la programmation des crédits (recommandation n°4) a donné lieu à une contre-expertise satisfaisante des données à la disposition de la direction du budget – à l’exception des crédits alloués aux fonds CFA –, le dispositif de suivi de la performance (recommandation n°5) n’a fait l’objet d’aucune transformation.
 
@@ -115,7 +111,6 @@ Si la programmation des crédits (recommandation n°4) a donné lieu à une cont
 \4. Rénover le dispositif de suivi de la performance en introduisant un indicateur d’efficience simplifié unique, rapportant les charges nettes de gestion à l’activité réelle des organismes, ainsi que des indicateurs de suivi de l’évolution de la contribution de l’Etat dans la couverture des besoins de financement des régimes subventionnés.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -142,7 +137,6 @@ Si la programmation des crédits (recommandation n°4) a donné lieu à une cont
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 7 -->
 
 ## Introduction
 
@@ -161,7 +155,6 @@ En dépit des recommandations de la Cour, aucune modification du périmètre de 
 [^1]: 1 Le programme 197 comprend également une subvention pour charge de service public à l’ENIM (11 M€ en loi de finances initiale pour 2014) 2 Cette action est désormais regroupée au sein de l’action unique du programme 197. 3 Cette sous-exécution était de -1,4% par rapport aux prévisions de la loi de finances initiale pour 2013.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La Mission, qui s’intitule « Régimes sociaux et de retraite », ne donne donc pas un aperçu complet de l’ensemble des crédits que verse l’Etat pour équilibrer les régimes spéciaux. Outre les crédits de subventions ou de prise en charge de pensions d’autres régimes spéciaux5, cet effort financier de l’Etat comprend également les compensations inter-régimes versées par le service des retraites de l’Etat (SRE) et dont bénéficient principalement les régimes spéciaux intégrés dans le périmètre de la Mission6. L’augmentation forte et continue des crédits de la Mission sur les cinq derniers exercices (cf. infra) ne donne donc qu’une vision imparfaite de l’évolution de l’effort financier consenti par l’Etat pour l’équilibre de tous les régimes spéciaux, dont il apparaît légitime à la Cour que le Parlement suive l’évolution.
 
@@ -172,7 +165,6 @@ Enfin, la clarification souhaitable du périmètre de la Mission autour de la no
 [^4]: 4 Anciens agents des chemins de fer secondaires d’intérêt local (47 M€), complément de retraite des conducteurs routiers (2 M€), anciens agents de chemin de fer d’Afrique du Nord et d’outre-mer (41 M€), régimes ferroviaires d’outre-mer (2,7 M€), ORTF (0,3 M€). 5 Subventions d’équilibre versées pour les pensions de l’Opéra de Paris et de la Comédie Française (programme 131) pour 16,4 M€ et prise en charge intégrale de certaines pensions de la Caisse nationale des industries électriques et gazières (CNIEG) pour 11,9 M€, mais également les crédits versés au FSPOEIE (1,1 Md€), régime spécial au sens du code de la sécurité sociale mais rattaché à l’Etat employeur. 6 La baisse importante de ces crédits au cours des dernières années explique d’ailleurs pour une part non-négligeable la hausse des crédits de la Mission sur la période récente.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 9 -->
 
 ##### 2 - Le pilotage par les responsables de programmes
 
@@ -189,7 +181,6 @@ Afin d’exercer sa pleine responsabilité sur le programme 198, il est urgent q
 Plusieurs décisions sont intervenues en cours de gestion qui ont eu des impacts directs sur les besoins de financement des caisses subventionnées :
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - la loi du 20 janvier 2014 : bien que régimes spéciaux, ceux-ci sont concernés par certaines dispositions de la loi, en particulier l’augmentation de 0,3 point des cotisations jusqu’en 20177, qui concerne les caisses de la SNCF et de la RATP, et le report au 1er octobre de la revalorisation des pensions de retraite (hors pensions de réforme), qui concerne tous les régimes ;
 
@@ -210,7 +201,6 @@ Le tableau suivant présente les autorisations de crédits en loi de finances in
 [^7]: 7 L’augmentation de la durée de service requise ne prend quant à elle ses effets qu’à partir de 2020.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 11 -->
 
 ###### Tableau n° 1 : Crédits programmés, disponibles en exécutés en 2014
 
@@ -233,7 +223,6 @@ La dépense annuelle de la Mission est en progression de +1,06% (+68 M€), apr�
 Si la progression de la dépense exécutée sur les programmes 197 et 198 est représentative de leurs déterminants salariaux et démographiques (cf. partie II), et conforme aux évolutions observées en 2012 et 2013, la hausse constatée sur le P 195 est due, comme sa baisse l’année précédente, à des facteurs exceptionnels sur l’action 1 (subvention au régime des mines, pour 1 385 M€, en hausse de +56 M€ en 2014). Ce ressaut de dépenses constaté en 2014 correspond à la fin du plan de cessions immobilières de la Caisse autonome de la sécurité sociale dans les mines (CANSSM), qui n’a pas permis de réaliser, en fin de cycle, les recettes attendues en LFI, au contraire des années 2012 et 2013. En-dehors de ces facteurs exceptionnels, le besoin de financement de la caisse est tendanciellement en recul.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ###### Tableau n° 2 :
 
@@ -267,7 +256,6 @@ Les dépenses de subvention aux régimes spéciaux contenus dans la Mission ont 
 Concernant l’ENIM (P 197), une sous-exécution de 8 M€ a été prévue dès le mois de mai 2014, confirmée alors par l’établissement. Cette prévision a donné lieu à un gel de 5 M€ en fin d’année8. Cet écart s’explique par le gel de revalorisation des trois derniers mois de pensions, la prise en compte du versement (en 2015) d’une prime forfaitaire de 40€ pour les pensions inférieures à 1200€, et pour le reste par la démographie du régime, au sein duquel les carrières incomplètes représentent une part croissante.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 13 -->
 
 En revanche, concernant le programme 198, l’impact de cette décision de gel ne peut à lui seul expliquer l’écart de 45,8 M€ finalement constaté entre l’exécution des crédits consommés et les prévisions de la LFI sur les actions SNCF et RATP9. Il n’est pas possible, faute de disposer des données d’exécution définitives de la CPRP-SNCF et de la CRP-RATP, de déterminer dans quelle mesure cet écart tient, d’une part, aux ambiguïtés de la budgétisation initiale des crédits de ce programme par les responsables de programme (cf. point B) et, d’autre part, au ralentissement des départs à la retraite.
 
@@ -284,7 +272,6 @@ La budgétisation des subventions aux programmes de la Mission se fait sur la ba
 [^8]: 8 Le reliquat a été imputé à la compensation démographique inter-régimes perçue par l’ENIM. 9 D’après les calculs de la Cour, le seul gel des prestations de retraite sur neuf mois au lieu de six ne pourrait expliquer qu’environ la moitié de la sous-exécution constatée. 10 En particulier pour les dépenses, les flux de départ annuels à la retraite, l’évolution de la pension moyenne, et le taux d’inflation qui détermine le taux de revalorisation annuel des pensions ; pour les recettes, l’évolution de la masse salariale sur laquelle sont assises les cotisations, en particulier dans les secteurs (programme 197) où l’activité est fortement soumise aux aléas de la conjoncture.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 S’agissant des dépenses en revanche, plusieurs événements sont venus perturber la qualité de la budgétisation initiale de la loi de finances pour 2014. Ainsi, il n’apparaît pas d’erreur manifeste d’appréciation dans l’estimation du nombre de départs à la retraite, au vu des connaissances dont disposaient les responsables de programme, sur les principaux déterminants de la dépense, à l’exception notable des départs très élevés en congé de fin d’activité des routiers (cf. point 2 infra) et des départs en retraite à la RATP en 201411. Cependant, s’agissant de la revalorisation prévisionnelle des pensions, le report de la revalorisation du 1er avril au 1er octobre, connu dès le vote de la loi de finances, n’avait pas été pris en compte dans les demandes de la DGITM, responsable du programme 198, avant d’être corrigées par la direction du budget12.
 
@@ -297,7 +284,6 @@ Les conséquences du gel d’une partie des pensions de retraite sur les trois d
 [^11]: 11 Si, pour des raisons que la CRP-RATP ne connaît pas et que l’instruction n’a pu établir, le pic de départs en retraite attendu en 2014 n’a pas eu lieu, les prévisions de pics de départ en retraite pour les années 2012 et 2013 se sont réalisées. Un nouveau pic de départs en retraite est attendu pour l’année 2016 compte-tenu des mesures d’accompagnement. 12 Les demandes formulées par le responsable du programme 198 n’étaient pas cohérentes dans leurs hypothèses d’inflation (1,75%) avec les hypothèses d’inflation retenues par la direction du budget (revalorisation initialement prévue de 0,8% au 1er octobre 2014)12. 13 Mis en œuvre pour le régime général dans la loi de financement rectificative de la sécurité du 8 août 2014 pour un montant de 15 M€ (AE=CP).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 15 -->
 
 ##### 2 - Le congé de fin d’activité des routiers : une sous-budgétisation connue et persistante
 
@@ -308,7 +294,6 @@ L’ampleur de la sous-budgétisation pouvait être connue dès la phase de prog
 [^14]: 14 Selon la DGITM, « les départs anticipés au titre des carrières longues dès 55 ans qui se sont échelonnés sur l’ensemble de l’année 2013 ont également conduit à majorer en base les dépenses du CFA relatives à l’exercice 2014. » 15 Dès le 14 février 2014, le CBCM du ministère de l’Ecologie estimait que la programmation des crédits du P 198 n’était pas soutenable, relevant un besoin de financement des fonds CFA supérieurs de 31 M€ aux crédits inscrits en LFI (107 M€), estimant ainsi nécessaire l’ouverture de crédits en loi de finances rectificative.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Tableau n° 4 : La sous-budgétisation des crédits à destination des fonds
 
@@ -334,7 +319,6 @@ La sous-budgétisation initiale de l’action s’explique par le manque de tran
 Comme la Cour l’avait souligné en 2013, la sous-budgétisation chronique des crédits finançant le congé de fin d’activité des routiers, dispositif non piloté par l’Etat, a continué en 2014 et pourrait se poursuivre en 2015. Les effets de cette sous-budgétisation sur la consommation des crédits ont été aggravés, en 2014, par l’absence de transparence des gestionnaires des fonds CFA vis-à-vis de l’Etat sur les conditions de leur gestion et de leur équilibre financier. En dépit d’une programmation initiale correcte sur les autres actions et programmes, la prise en compte des gels successifs des pensions de retraite (report au 1er octobre 2014 puis gel annuel) dans la programmation de la loi de finances rectificative d’août 2014 ne s’est pas opérée dans des conditions satisfaisantes.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 17 -->
 
 #### C - La gestion des crédits en cours d’exercice
 
@@ -368,7 +352,6 @@ Une annulation, puis une ouverture de crédits et un virement ultérieurs portan
 [^16]: 16 Ce niveau permet la couverture d’environ 10 jours de prestations.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 - le virement de crédits par décret du 17 novembre 2014 de 5,3 M€ du P 197 (Marins) vers le P 198 pour abonder l’action 5 (fonds CFA) ;
 
@@ -387,7 +370,6 @@ a) Une sous-exécution prévisible au sein du triennal
 A mi-parcours de l’exécution du budget triennal 2013-2015, la Mission apparaît globalement en sous-exécution, d’environ -3,6% en 2014 (244 M€).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 19 -->
 
 ###### Tableau n° 6 : Crédits autorisés dans la LPFP 2013-2015 et crédits
 
@@ -422,7 +404,6 @@ La sous-exécution des dépenses de la Mission s’explique en plus grande parti
 Sur la période 2013-2015, la dépense de la Mission Régimes sociaux et de retraite devrait connaître une exécution inférieure de -6,2% aux prévisions du budget triennal. L’inflation beaucoup plus faible que les prévisions sur la période et, dans une moindre mesure, le gel de certaines pensions de retraite en sont les principaux facteurs.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### II - Les grandes composantes de la dépense
 
@@ -443,7 +424,6 @@ Parmi les quatre principaux régimes spéciaux bénéficiant de la subvention d�
 [^17]: 17 La loi n°74-1094 du 24 décembre 1974 relative à la protection sociale commune à tous les Français et instituant une compensation entre régimes de base de sécurité sociale obligatoires a institué la compensation démographique généralisée, principalement calculée sur la base du déséquilibre démographique et des différences de capacité contributive entre les régimes. Si le principal contributeur est le régime général, les régimes spéciaux de la SNCF et de la RATP sont également contributeurs nets. La « sur-compensation » démographique entre régimes spéciaux, instituée par la loi de finances pour 1986, est quant à elle éteinte depuis 2012.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 21 -->
 
 b) Des dépenses de pensions restées majoritairement non impactées depuis
 
@@ -460,7 +440,6 @@ Par rapport aux précédentes prévisions fournies en 2012 par les caisses de re
 [^18]: 18 Afin de compenser les effets de la réforme des régimes spéciaux de 2008, des mesures favorables, en termes de déroulements de carrière et de modalités de calcul des pensions de retraite, ont été prises au bénéfice des actifs de la SNCF et de la RATP.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Tableau n° 7 : Ecart entre les prévisions de 2012 et 2014 des pensions des
 
@@ -484,7 +463,6 @@ A ces mesures aux effets non documentés quoique prévisibles, s’ajoute enfin 
 [^19]: 19 Rapport sur la sécurité sociale en 2012, « Les réformes des régimes de retraite de la SNCF et de la RATP » 20 En particulier, ces mesures d’accompagnement ont compris une période de transition encore inachevée, au cours de laquelle ont été attribuées des majorations de rémunération, qui expliquent les pics de départs observés en 2012. Elles devraient encore produire leurs effets de manière durable avec la création de deux échelons supplémentaires d’ancienneté en 2012 et 2014, et l’attribution cumulée, à partir du second des deux échelons, de points de retraite supplémentaire à partir de 28 ans d’ancienneté, de manière à inciter les agents à atteindre 28,5 années de services. Cette attribution se fait par tiers en 2014, 2015 et 2016. 21 +18% pour la CNAV, pourtant concernée par les départs en retraite anticipée.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 23 -->
 
 ##### 2 - Une évolution pluriannuelle des subventions qui traduit un appel accru à la solidarité nationale
 
@@ -501,7 +479,6 @@ Données : lois de finances et de règlement de 2010 à 2015, calculs Cour des c
 Dans une vision du partage de l’effort d’équilibrage entre la solidarité nationale, la solidarité inter-régimes et les cotisants des régimes spéciaux, cette double augmentation met en évidence que la subvention de l’Etat a représenté, sur la période allant de 2010 à aujourd’hui, la première contribution à la couverture du déséquilibre croissant des régimes spéciaux, même une fois corrigés les déséquilibres liés à la démographie et aux différences de capacité contributive22. En d’autres termes, elle traduit un appel croissant à la solidarité nationale pour couvrir les coûts résultant des conditions de liquidation restées plus favorables au sein des régimes spéciaux par rapport au droit commun de la fonction publique, dans un contexte où la mise à contribution des cotisants est rendue plus difficile par l’accélération de la dégradation des ratios démographiques de certains régimes (ENIM, CANSSM).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Une étude approfondie de l’évolution des modes de calcul de la contribution démographique, comme la Cour l’a déjà recommandé, et des efforts contributifs des salariés des différents régimes au regard de leurs besoins de financement futurs pourrait ainsi être menée pour les régimes dont ces besoins augmentent le plus rapidement à l’avenir (CPRP-SNCF, CRP-RATP).
 
@@ -518,7 +495,6 @@ A l’exception de la CRP-RATP23, les subventions versées aux organismes subven
 [^22]: 22 La compensation démographique généralisée, qui représente la part prépondérante de ces compensations après la suppression en 2012 de la surcompensation entre régimes spéciaux, a vocation à corriger les effets sur le solde des différences de ratio démographique et de capacités contributives entre régimes de salariés. Toutefois, la Cour des comptes a déjà mis en lumière les imperfections des compensations dans son rapport sur la sécurité sociale de 2010 (Chapitre III, Les compensations inter-régimes). 23 Les charges de gestion administrative sont retracées dans un compte de gestion administrative séparé et sont financées intégralement par une contribution de l’entreprise.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 25 -->
 
 L’évolution de ces subventions de fonctionnement doit cependant être rapportée à celle de l’activité réelle des caisses, dont l’organisation et les métiers diffèrent fondamentalement. Ainsi, en rapportant les charges de fonctionnement au nombre de liquidations (de droits directs), il apparaît que ces charges sont relativement stables pour les caisses des Marins et des Mines26, mais croissent en moyenne pour celles de la SNCF et de la RATP. Si ces charges ne peuvent s’ajuster au rythme des départs en retraite, celles de la CPRP-SNCF ont tout de même continué à croître plus rapidement que prévu par la COG27.
 
@@ -531,7 +507,6 @@ Données : lois de finances et de règlement de 2010 à 2015, calculs Cour des c
 [^24]: 24 Seule la subvention versée pour charge de service public à l’ENIM, opérateur de l’Etat, constitue des crédits de titre 3 (dépenses de fonctionnement). Il y a lieu de réfléchir à l’opportunité de faire apparaître la part des subventions couvrant les frais de gestion au sein de dépenses de titre 3 (dépenses de fonctionnement). 25 1,27% en 2012 pour la CNAV (hors FSV) 26 La CANSSM a en outre fait l’objet d’un renouvellement de COG avec la Caisse des dépôts et l’Etat pour la période 2014-2017, qui va au-delà de la cible transversale des organismes de sécurité sociale en prévoyant une baisse de -18% des coûts de fonctionnement. 27 La COG prévoit une stabilisation des coûts de gestion pour 1€ de prestations à 0,41, or il a atteint 0,44 en 2014. Selon la tutelle, les coûts salariaux et les cotisations patronales ont entraîné une hausse des dépenses de personnels plus rapides que les baisses permises par la baisse des ETP programmée par les COG.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Deux organismes présentent également des frais financiers financés par la subvention de l’Etat : d’une part, la CPRP-SNCF, en raison d’un profil de trésorerie déficitaire avant les échéances de paiement trimestriel (le versement de la subvention de l’Etat étant mensuel), et la Caisse autonome nationale de sécurité sociale dans les Mines, en raison d’une situation de trésorerie très dégradée.
 
@@ -557,7 +532,6 @@ Environ 1% des crédits de la Mission finance également les charges de fonction
 [^28]: 28 Encours respectifs de 50 et 200 M€ en 2014 29 Commissions d’engagement et taux EURIBOR 3 mois majorés respectivement de 1,13 et 1,20 points
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 27 -->
 
 #### C - Les opérateurs : l’ENIM
 
@@ -597,7 +571,6 @@ Comme cela avait été mis en évidence dans la NEB pour 2013, l’ENIM s’est 
 En 2014, le rythme de réduction obtenu est supérieur à celui prévu par la COG sur l’ensemble des postes, et les objectifs de la COG pour la période 2013-2015 sont déjà atteints. Cependant les objectifs de départ de 2013 présents dans la COG étaient déjà, pour la plupart, atteints fin 2012. Ce sous-calibrage initial de la COG devra faire l’objet d’une attention particulière au cours du renouvellement de la COG qui entrera en vigueur pour la période commençant au 1er janvier 2016.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 b) Un meilleur ajustement de la subvention pour charge de service public
 
@@ -622,7 +595,6 @@ Le programme 198 a fait l’objet, en 2014, d’une ouverture de crédits de 8,1
 L’ouverture de crédits de 8,1 M€ portée par le décret d’avance du 2 décembre 2014 visait à abonder le dispositif de congé de fin d’activité (CFA) décrit dans les parties I et II, au motif de l’urgence s’attachant à la mise à disposition immédiate des crédits finançant les indemnités de décembre pour les bénéficiaires de ce dispositif de « pré-retraite ». La nature particulière des prestations permet donc d’établir la nécessité des dépenses et le caractère d’urgence de la demande.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 29 -->
 
 Toutefois, le manque de crédits sur cette action était tout à fait prévisible, comme le montrent les éléments dont disposaient les responsables de programme et le CBCM au courant de l’année 2014 (cf. partie I). Le critère d’imprévisibilité ne peut donc être établi.
 
@@ -635,7 +607,6 @@ S’agissant de l’ouverture de crédits (8,1 M€ en AE=CP) du programme 197 v
 Si cette ouverture de crédits ne peut être à proprement parler considérée comme irrégulière, elle souligne donc un manque de vigilance des pouvoirs publics et de transparence des gestionnaires des fonds CFA vis-à-vis de l’Etat. En minorant le montant des annulations de crédits possibles en fin de gestion, elle a par ailleurs contribué négativement à l’équilibre budgétaire. Cette opération souligne ainsi la nécessité, pour le DGITM, de mieux exercer la responsabilité du programme 198 et rappelle la nécessité pour l’Etat de réexaminer les conditions de participation au financement de ces dispositifs de retraite anticipée.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - La démarche de performance
 
@@ -650,7 +621,6 @@ La Cour a reconstitué rétrospectivement l’évolution de ces principaux déte
 [^30]: 30 Les comptes de résultat prévisionnels présentés sont parfois absents (CANSSM). 31 La direction du budget estime qu’une présentation plus exhaustive risquerait, du fait de la complexité des différents paramètres applicables aux régimes spéciaux, d’alourdir les documents budgétaires et de nuire à leur clarté, alors que les rapports de la commission des comptes de la sécurité sociale et les rapports d’activité des organismes présenteraient déjà une information exhaustive.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 31 -->
 
 ###### Tableau n° 11 : Evolution des principaux déterminants des pensions des
 
@@ -693,7 +663,6 @@ et à simplifier
 Les indicateurs de performance suivis dans le cadre la Mission sont essentiellement des indicateurs de gestion issus des travaux de comparaison entre organismes de protection sociale pilotés par la direction de la sécurité sociale. Il en résulte qu’environ 99% des crédits de la Mission demeurent non couverts par la démarche de pilotage par la performance. En 2014, la Cour avait déjà souligné l’absence de corrélation entre les indicateurs de performance et les objectifs de moyen terme de la Mission. Or la présentation stratégique de la Mission, annexée aux lois de finances initiales, précise bien que le rôle de l’Etat consiste à « accompagner les régimes fermés mais surtout [à] faire évoluer les régimes ouverts en cohérence avec les orientations générales sur les retraites ». Comme le rappelle la présentation de la Mission, cette stratégie retenue par le législateur depuis 2008, confirmée par les lois de novembre 2010 et de janvier 2014, est celle d’un alignement progressif des paramètres des régimes des deux régimes de la SNCF et de la RATP sur ceux de la fonction publique.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Les indicateurs de performance de la Mission
 
@@ -710,7 +679,6 @@ La comparaison des résultats entre régimes apparaît peu pertinente : d’une 
 [^32]: 32 Transports terrestres : rapport entre les frais de personnel et le nombre de liquidations effectuées dans l’année ; ENIM : rapport entre la masse salariale des agents affectés au processus de liquidation des pensions de retraite et les primo-liquidations ; Mines, SEITA : rapport entre le montant des rémunérations versées à l’institution gestionnaire et le nombre de dossiers de primo-liquidation de pensions traités.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 33 -->
 
 ###### Tableau n° 12 : Principaux indicateurs de performance de la Mission
 
@@ -736,7 +704,6 @@ La Cour a recommandé en 2014 l’élaboration d’indicateurs permettant d’ap
 [^33]: 33 IGF-IGAS, « La mesure de la performance de gestion des organismes gestionnaires des régimes obligatoires de retraite de base », août 2012 et IGF-IGAS, « Coûts de gestion des organismes de retraite », juillet 2014 34 Le ministère de l’écologie, du développement durable et de l’énergie et la direction du budget sont prêts à participer à la reprise de ces travaux sous l’égide de la direction de la sécurité sociale. 35 Le renseignement des indicateurs de coûts, de productivité ou de performance fait par ailleurs l’objet des rapports d’activité des organismes transmis au Parlement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 La définition de tels indicateurs doit permettre d’obtenir un meilleur niveau d’information du Parlement quant à la charge portée par l’Etat du fait du coût des régimes spéciaux et sa progression, afin d’éventuellement orienter les politiques dans le cadre des objectifs légaux d’harmonisation avec le régimes de base des fonctionnaires.
 
@@ -755,7 +722,6 @@ Cette progression prévisionnelle apparaît, en première approche, difficilemen
 [^36]: 36 Cette projection est réalisée à environnement législatif et réglementaire constant, et sous l’hypothèse de transferts inter-régimes constants.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 35 -->
 
 ###### Graphique n° 4 : Prévision décennale d’évolution des besoins de financement des principaux organismes subventionnés par la Mission
 
@@ -770,7 +736,6 @@ En première approche, ces projections apparaissent donc optimistes par rapport 
 [^37]: 37 Décrets du 2 juillet 2012 et du 27 décembre 2013 38 Le Haut Conseil des finances publiques ayant jugé que la trajectoire macroéconomique contenue dans la LPFP repose sur des hypothèses trop favorables.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Sur la base des prévisions transmises par les caisses et à environnement constant, les crédits de la Mission devraient continuer à progresser en valeur jusqu’en 2020, avant de décroître progressivement pour atteindre un niveau équivalent à aujourd’hui (6,4 Md€) en 2025.
 
@@ -791,7 +756,6 @@ Si la programmation des crédits (recommandation n°4) a donné lieu, en 2014, �
 Cette absence de suite, à la lumière de la croissance de la part de la subvention d’équilibre dans le financement des régimes, amène la Cour à préciser à nouveau ses recommandations en 2015, qui sont récapitulées en synthèse du présent rapport.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 37 -->
 
 ## Annexes
 
@@ -842,7 +806,6 @@ Tableau d’annexe n°1 : régime au ratio démographique très faible, se tradu
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Annexe 2 : Les sources législatives et réglementaires des subventions
 
@@ -859,7 +822,6 @@ Tableau : Cour des comptes
 [^39]: 39 Dans une décision notifiée le 13 décembre 2009, la Commission européenne a estimé que , si la perspective d’adossement avec le régime général était compatible avec les règles d’aides d’Etat, la création d’une caisse autonome pour ce régime était en revanche constitutive d’une telle aide, à moins qu’une harmonisation des règles du régime avec les règles de droit commun des régimes de base soit pleinement mise en œuvre dans le cadre de la réforme des régimes spéciaux.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION INTERMINISTERIELLE REGIMES SOCIAUX ET DE RETRAITE 39 -->
 
 ###### Annexe 3 : Le financement du congé de fin d’activité des routiers : un
 

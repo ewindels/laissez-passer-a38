@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ### Compte d’affectation spéciale « Participations financières de l’État »
 
@@ -41,21 +40,18 @@ errata: []
 ###### Graphique n° 1 : Dépense 2018 (CP, en M€)
 
 <!-- p. 3 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 3 -->
 
 ###### Graphique n° 2 : Recettes (en M€)
 
 ###### Graphique n° 3 : Dépenses (en M€)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : Répartition de la dépense (en % des CP)
 
 ###### Graphique n° 5 : Soldes (en M€)
 
 <!-- p. 5 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 5 -->
 
 ### Synthèse
 
@@ -74,7 +70,6 @@ Son périmètre se distingue toutefois du champ de responsabilité de l’APE, d
 Cette différence de périmètre nuit à la lisibilité du CAS PFE, les opérations relevant ou non de l’État actionnaire n’étant pas clairement distinguées dans la documentation budgétaire.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Un résultat 2018 à nouveau en déficit qui réduit le solde cumulé du CAS PFE
 
@@ -93,7 +88,6 @@ La gestion 2018 comporte trois caractéristiques principales : d’une part, la 
 En 2018, le CAS a doté le fonds pour l’innovation et l’industrie (FII) en numéraire et en titres (10 Md€ au total). Cette opération conduit à exécuter en dehors du budget de l’État les dépenses qui seront financées par les revenus de cette dotation, selon un procédé qui rend plus lourde et moins lisible la gestion du budget de l’État.
 
 <!-- p. 7 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 7 -->
 
 Ce montage a conduit à des opérations inutilement complexes, notamment au sein du CAS, peu proportionnées à l’enjeu budgétaire réel (250 M€), en partie afin d’afficher une dotation de 10 Md€ qui, contrairement à l’objectif revendiqué, n’est pas réellement sanctuarisée, étant réversible et, en outre, déposée sur le compte du Trésor.
 
@@ -114,7 +108,6 @@ La démarche de performance n’a pas connu de modification entre 2017 et 2018. 
 Les conditions d’utilisation du CAS se trouvent sensiblement modifiées depuis plusieurs années, ce qui l’éloigne de plus en plus de l’objet initial que lui avait assigné le législateur organique en 2001. Au cours des dix dernières années, le CAS a été principalement financé par le budget général, et il a été employé en partie pour financer des actions qui ne visent pas toutes et de façon exclusive la valorisation du patrimoine financier de l’État. Or les marges financières du CAS risquent de se révéler de plus en plus étroites, et elles sont désormais destinées à financer en priorité la politique de l’innovation (qui bénéficie par ailleurs d’autres concours budgétaires), ce qui conduit de fait à abandonner l’objectif d’utiliser les recettes de privatisation pour désendetter l’État. L’approche strictement budgétaire du CAS ne permet pas d’appréhender efficacement la performance réelle du patrimoine financier de l’État, et il est nécessaire de l’enrichir avec les informations issues de la comptabilité générale, ce que permettrait une meilleure articulation entre les travaux de la loi de règlement et ceux de la loi de finances.
 
 <!-- p. 9 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 9 -->
 
 # Recommandations
 
@@ -127,7 +120,6 @@ Recommandation n°3 (APE, SGPI) : Documenter les retours financiers des PIA en l
 Recommandation n°4 (DB, DGE) : Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 # Sommaire
 
@@ -148,7 +140,6 @@ Recommandation n°4 (DB, DGE) : Substituer au fonds pour l’innovation et l’i
 4.1 L’équilibre prévu en 2019 .................................................... 50 4.2 Les grandes tendances des recettes et dépenses du CAS au cours des dix dernières années ............................................. 51 4.3 Les contraintes de gestion propres au portefeuille de participations cotées de l’APE ............................................. 53 4.4 De l’utilité de compléter l’approche budgétaire du CAS PFE par l’approche comptable ..................................................... 58
 
 <!-- p. 11 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 11 -->
 
 ### Introduction
 
@@ -163,7 +154,6 @@ La Cour avait publié, en 2017, un rapport public thématique relatif à l’Ét
 [^1]: 1 Créée par le décret du 9 septembre 2004, l’APE est un service à compétence nationale qui : « exerce, en veillant aux intérêts patrimoniaux de l'État, la mission de l'État actionnaire dans les entreprises et organismes contrôlés ou détenus, majoritairement ou non, directement ou indirectement, par l'État ». 2 Le programme 732 a été créé à la suite de la décision du Conseil constitutionnel du 29 décembre 2005 : les comptes spéciaux ne peuvent comporter de programme unique. 3 Cour des comptes, L’État actionnaire, Janvier 2017
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ## 1 Une programmation conventionnelle sur un périmètre distinct de celui de l’État actionnaire
 
@@ -186,7 +176,6 @@ Les recettes liées aux participations financières de l’État sont de trois t
 [^4]: 4 Produits de cessions, reversements de dotations en capital, produits de réduction de capital ou de liquidation, remboursements des avances d’actionnaire et créances assimilées, remboursements de créances résultant d’autres interventions financières de nature patrimoniale de l’État.
 
 <!-- p. 13 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 13 -->
 
 PFE, il n’a été procédé à aucun abondement du budget général depuis ce compte.
 
@@ -205,7 +194,6 @@ Si l’imputation des deux premiers sur le CAS PFE ne soulève pas de difficult�
 [^5]: 5 Sont listées à l’article 48 de la loi de finances pour 2006 les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État, les dotations au Fonds de réserve pour les retraites, les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État, les achats et souscriptions de titres, parts ou droits de sociétés. 6 Taxe sur les transactions financières, frais dus à l’Autorité des Marchés Financiers ou à Euronext en lien avec les opérations de marché (déclarations et franchissements de seuils de détention de capital).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les montants en jeu sont non significatifs au regard du périmètre du CAS PFE.
 
@@ -224,7 +212,6 @@ L’APE compte 6 holdings10 au sein de son périmètre : CGMF, FDPITMA, Sogepa, 
 [^7]: 7 Crédits regroupés sur l’unité opérationnelle 0305-CDGT-C002 direction générale du Trésor – APE. 8 En particulier l’interdiction de procéder à des versements au profit du budget général à partir d’un compte d’affectation spéciale hors dérogation prévue en LFI. 9 Note n°DF-8BEFOM-17-3601 du 16 octobre 2018. En 2018, seule une dépense de frais de conseil est imputée sur le compte pour 3 M€, correspondant à un contrat conclu fin 2015 au titre des opérations d’augmentation de capital d’AREVA. 10 Une holding est une société non financière qui détient des participations dans d’autres sociétés et dont la fonction est d’en assurer l’unité de direction.
 
 <!-- p. 15 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 15 -->
 
 <!-- tableau id=p015-t230 pages=15 -->
 - **Titre** : Tableau n° 1 : Participation de l’État dans les holdings
@@ -246,7 +233,6 @@ Les opérations réalisées par GIAT Industries en 2018 illustrent le contournem
 [^11]: 11 Ces titres sont aujourd’hui intégralement dépréciés dans les comptes de la CGMF.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Des évolutions en 2018
 
@@ -261,7 +247,6 @@ L’APE précise que des scenarios visant à transférer ces engagements sociaux
 [^12]: 12 En 2017, l’État détenait 29 % de cette holding qui détenait elle-même 34 % de l’Adit (Agence pour la diffusion de l’information technologique). Cette cession est conforme à la recommandation formulée par la Cour dans son rapport sur l’État actionnaire : « Redistribuer les participations entre l’Agence des participations de l’État et Bpifrance en transférant les participations industrielles minoritaires de l’Agence à Bpifrance » 13 Engagements individuels, retraites supplémentaires et rentes accidents du travail, mutuelles.
 
 <!-- p. 17 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 17 -->
 
 Afin d’assurer la continuité de la gestion de ces engagements sociaux, l’État a souscrit en 2017 à une augmentation de son capital pour 15 M€. Deux libérations partielles ont été réalisées en 2017 et 2018 pour un montant total de 10,5 M€. Au sens du droit des sociétés, la CGMF n’est pas en situation de liquidation. Sa dissolution, qui n’est pas envisagée par l’APE avant 2020, est une décision à prendre par l’associé unique.
 
@@ -278,7 +263,6 @@ Les versements effectués à partir du CAS PFE ont abondé des fonds créés par
 [^14]: 14 Cour des comptes, Rapport sur le budget de l’État en 2017, résultats et gestion, Juin 2018, p. 147 – p.156. 15 Y compris les versements « grand emprunt » de 2010 (2,39 Md€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Le compte alimente également des fonds hors PIA16, pour des montants cependant beaucoup plus modestes.
 
@@ -301,7 +285,6 @@ Principal instrument budgétaire de la politique de l’État actionnaire, le CA
 [^16]: 16 Le FFT3 (Fonds de Fonds technologique n°3), le FPCR 2000 (Fonds de promotion pour le capital-risque 2000) et le fonds Défense Definvest. 17 Décret n° 2004-963 du 9 septembre 2004 portant création du service à compétence nationale « Agence des participations de l’État ».
 
 <!-- p. 19 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 19 -->
 
 ###### Schéma n° 1 : Ventilation des dépenses 2018 de l’État actionnaire et du CAS PFE
 
@@ -316,7 +299,6 @@ La distinction entre le périmètre de l’État actionnaire et celui du CAS PFE
 [^18]: 18 Décret n° 2019 - 160 du 1er mars 2019 modifiant le décret n° 2004-963 du 9 septembre 2004. Cette actualisation a permis de lister de façon exhaustive chacune des entités relevant juridiquement du périmètre de l’APE, y compris celles qui étaient auparavant englobées de façon générique dans la mention « les participations dans les entreprises dont l’État détient moins de 1 % du capital » ainsi que la liste complète des ports et des aéroports de province dans lesquels l’État détient une participation. Selon la méthodologie retenue dans le rapport de la Cour sur l’État actionnaire, l’APE communique sur un portefeuille de 81 entreprises.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Dans ce cadre, la Cour avait recommandé en 2017 de distinguer dans deux sections du CAS les opérations patrimoniales de l’État actionnaire des autres interventions en capital, et de réserver aux premières les ressources issues de la cession des participations. Cette recommandation n’a pas été retenue. À cadre organique constant, afin d’améliorer la lisibilité du compte comme l’information du Parlement, la Cour recommande de distinguer clairement, dans la documentation budgétaire du CAS PFE, les opérations relevant de l’APE de celles qui n’en relèvent pas.
 
@@ -331,7 +313,6 @@ Dans ce cadre, la Cour avait recommandé en 2017 de distinguer dans deux section
 Les dépenses d’opérations financières (titre 7) relevant du périmètre APE sont enregistrées sur le CAS PFE. Elles sont financées par les produits de cession et par des abondements du budget général. Elles s’élèvent à 2 975 M€ en 2018.
 
 <!-- p. 21 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 21 -->
 
 Les dépenses de fonctionnement (titre 3) de l’APE sont ventilées sur
 
@@ -346,7 +327,6 @@ Au cours des débats parlementaires sur le PLF pour 2018, le Parlement a sollici
 [^19]: 19 À l’exception des dépenses de conseil depuis 2018. 20 Ces dépenses étant imputées sur une UO commune à plusieurs organismes, leur suivi est effectué en dehors du progiciel Chorus par le secrétariat général des ministères économiques et financiers (SG MEF). 21 Sur un amendement du rapporteur spécial du CAS PFE à l’Assemblée nationale en 1ère lecture du PLF pour 2018, avec une position de « sagesse » du Gouvernement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### 1.3 Des recettes et des dépenses programmées de façon conventionnelle, un pilotage par le solde
 
@@ -373,7 +353,6 @@ L’APE comme la direction du budget s’appuient sur deux arguments pour justif
 [^22]: 22 Hormis pour les LFI 2013, 2014 et 2017 – voir partie 4.2. 23 Retours sur investissement pour l’État de plusieurs fonds de capital-risque.
 
 <!-- p. 23 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 23 -->
 
 Au-delà de ces considérations, la programmation 2018 du CAS PFE comporte toutefois des lacunes qui auraient pu être évitées pour une meilleure information du Parlement. Premièrement, elle ne mentionnait pas les opérations relatives au PIA 3 devant transiter par le CAS PFE (dépenses d’opérations financières), pourtant programmées à hauteur de 0,75 Md€ dans le PAP de la mission Investissements d’avenir. L’APE justifie cette omission en indiquant ne pas avoir été informée des mesures PIA 3 envisagées lors de la préparation du PLF pour 2018. Deuxièmement, elle ne comportait aucun chiffre au titre des versements à effectuer en 2018 au profit du fonds pour l’innovation et l’industrie (FII).
 
@@ -388,7 +367,6 @@ La différence entre les recettes et les dépenses forme le solde annuel du comp
 [^24]: 24 L’article 21 de la LOLF dispose que les autorisations d'engagement et les crédits de paiement disponibles en fin d'année sur un compte d’affectation spéciale « sont reportés sur l'année suivante, […] pour un montant qui ne peut excéder le solde du compte ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ## 2 Un résultat 2018 en déficit, des recettes et des dépenses inférieures à la programmation
 
@@ -415,7 +393,6 @@ Suite à l’encaissement de recettes complémentaires liées à la cession de t
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 25 -->
 
 ###### Impact des dépenses et recettes du CAS PFE en comptabilité budgétaire et en comptabilité nationale
 
@@ -432,7 +409,6 @@ Le CAS PFE affiche en 2018 le solde de gestion le plus bas depuis 2011. Ce résu
 Source : Cour des comptes d’après APE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Compte tenu de la faiblesse du solde du CAS PFE à fin 2018, le financement de futures dépenses d’ampleur ne pourrait être assuré que par la réalisation d’opérations de cession significatives ; à défaut, une mobilisation du budget général serait alors nécessaire.
 
@@ -445,7 +421,6 @@ Le solde négatif de la gestion 2018 s’inscrit dans une exécution peu dynamiq
 Source : données APE - retraitement Cour des comptes
 
 <!-- p. 27 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 27 -->
 
 ##### 2.2.1 Les recettes du CAS : des produits de cession en baisse, des versements du budget général pour les PIA
 
@@ -462,7 +437,6 @@ Aux produits de cessions s’ajoute une recette de 84 M€ liée à l’opérati
 [^25]: 25 Produits de cessions par l’État de titres, parts ou droits de sociétés détenus directement ou reversements de produits sous toutes formes, résultant des cessions de titres, parts ou droits de sociétés détenus indirectement par l'État.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : Produits de cessions du CAS PFE (Md€)
 
@@ -477,7 +451,6 @@ Les dividendes en numéraire issus des participations publiques sont affectés a
 [^26]: 26 Une analyse des dividendes versés à l’État en 2017 est présentée dans la NEB Recettes non fiscales de l’État, fonds de concours et attributions de produits.
 
 <!-- p. 29 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 29 -->
 
 ###### Graphique n° 9 : Dividendes versés à l’État par les participations de l’APE (Md€)
 
@@ -496,7 +469,6 @@ En 2018, les opérations inscrites en dépenses sur le CAS PFE concernent, pour 
 Lors de la création de la société en 2013, l’État avait souscrit à une augmentation de capital de Bpifrance SA. Celui-ci avait été partiellement libéré en 2013 et en 2017 ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 -la mise en œuvre du schéma de désendettement du CEA vis-à-vis d’ORANO (367 M€)
 
@@ -521,7 +493,6 @@ Les dépenses ne relevant pas du périmètre APE s’élèvent en 2018 à 1 Md�
 -les versements du PIA3 (750 M€) ; - le renforcement des fonds propres de l’Agence française de développement (AFD) (120 M€) ; - les participations de l’État au capital des Banques multilatérales de développement (135 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 31 -->
 
 La France a pris l’engagement en 2011 de contribuer aux recapitalisations de plusieurs banques multilatérales de développement. À ce titre, des versements sont intervenus en 2018 au profit de la Banque asiatique d’investissement dans les infrastructures (AIIB) (118 M€), la Banque africaine de développement (14,2 M€), la Société interaméricaine d’investissement (SII) (1,8 M€) et la Banque ouest africaine de développement (0,5 M€).
 
@@ -542,7 +513,6 @@ Alors qu’en 2017, plus de 95 % des dépenses du CAS PFE concernaient le périm
 Depuis 2010, le CAS PFE a enregistré une majorité de dépenses ne relevant pas de l’État actionnaire, dont le cumul ne représente que 37 % des dépenses totales du CAS PFE sur cette période (54,9 Md€).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Ventilation des dépenses du CAS PFE entre les périmètres APE et hors APE depuis 2010 (en Md€)
 
@@ -553,7 +523,6 @@ Source : Cour des comptes d’après APE
 En 2018, le CAS PFE a de nouveau été abondé par des versements du budget général, à hauteur de 29 % des recettes du compte en 2018. Depuis 2010, les versements du budget général représentent en cumulé 62 % des recettes totales du compte sur cette période (50,6 Md€). Les versements du budget général sont en général destinés à couvrir des dépenses qui ne relèvent pas du périmètre de l’APE, à l’exception de deux opérations réalisées en 2012 et 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 33 -->
 
 ###### Graphique n° 11 : Part des versements du budget général dans les recettes du CAS PFE depuis 2010 (en Md€)
 
@@ -572,7 +541,6 @@ Si la dépense exécutée en 2018 sur le programme 732 a été réalisée dans l
 Le PIA a été mis en place par la loi de finances rectificative pour 2010. D’un montant initial de 35 Md€, il a été complété en 2014 par le
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 PIA 2 (12 Md€) puis par le PIA 3 en 2017 (10 Md€ en AE couverts par des ouvertures de CP sur 2018-2022). Le pilotage des PIA relève du Secrétariat Général pour l’Investissement (SGPI).
 
@@ -585,7 +553,6 @@ Dans ses travaux, la Cour a formulé des critiques fortes sur les défaillances 
 [^27]: 27 Imputation sur le budget général s’il s’agit de revenus de prêts, d’intérêts versés au titre d’avances d’actionnaire, ou à des revenus liés à des titres de participation ; sur le CAS PFE s’il s’agit de retours sur investissements en fonds propres ou quasi-fonds propres, tels que les remboursements en principal de prêts participatifs, d’avances d’actionnaires, d’obligations convertibles en actions ou encore de tout produit lié à la cession d’éléments d’actifs. Cf. note du ministre chargé du budget du 8 janvier 2014. 28 Voir NEB RNF 2014, 2015, 2016 et 2017.
 
 <!-- p. 35 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 35 -->
 
 Le CAS PFE intervient comme un simple véhicule budgétaire pour le transfert des flux auprès des opérateurs en charge des prises de participation29. Ces opérations ne relèvent pas du périmètre de l’APE qui n’assure ni le contrôle ni le suivi des opérations qu’il s’agisse du PIA (c’est le rôle du SGPI) et demain du FII (ce sera le rôle de l’EPIC Bpifrance). Puisque les dépenses sont considérées comme des participations financières30, il serait utile de documenter les montants de retours financiers en les rapprochant des montants investis, afin d’apprécier la contribution des investissements concernés à la valorisation du patrimoine financier de l’État. Or, ces opérations ne relevant pas du périmètre de l’APE, celle-ci indique n’en assurer ni le contrôle ni le suivi, qui relève principalement du SGPI.
 
@@ -600,7 +567,6 @@ Le fonds pour l’innovation et l’industrie (FII), créé le 15 janvier 2018, 
 [^29]: 29 Préalablement à chaque versement du CAS PFE sur le compte de l’opérateur, un abondement du programme 731 est effectué à due concurrence en provenance du programme du budget général qui porte les crédits de financement des actions concernées. 30 Dans le compte général de l’État, la majorité des investissements d’avenir sont comptabilisés en créances rattachées à des participations financières.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 − à un versement de 1,6 Md€ en numéraire en septembre 2018 à la suite des cessions d’actifs d’Engie et de Renault de septembre et octobre 2017, dont le produit avait été identifié comme devant abonder le FII ;
 
@@ -617,7 +583,6 @@ Les conditions de l’équilibre de cette opération seront à préciser : en fo
 [^31]: 31 La convention du 15 janvier 2018 entre l’APE et l’EPIC Bpifrance ne précise pas la valeur en euro de cet apport de titres. Elle prévoit que l’EPIC ne prendra aucune position en tant qu’actionnaire sans s’être concerté avec l’APE et ne revendiquera pas de siège au conseil d’administration des deux sociétés.
 
 <!-- p. 37 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 37 -->
 
 Les revenus du fonds sont constitués des dividendes reçus des titres qu’il détient et des intérêts sur l’apport en numéraire placé sur un compte au Trésor dont le rendement est fixé à 2,5 % par arrêté32, ce qui devrait produire 250 M€ de revenus, dédiés au financement de l’innovation « de rupture ».
 
@@ -638,7 +603,6 @@ La constitution du fonds pour l’innovation a conduit à des opérations comple
 [^32]: 32 Arrêté du 7 août 2018.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : Fonctionnement comparé fonds/budget État en 2018
 
@@ -653,7 +617,6 @@ La création du fonds a ainsi conduit à de nombreuses opérations qui auraient 
 − élaboration d’une convention cadre avec l’EPIC ;
 
 <!-- p. 39 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 39 -->
 
 − amendement du projet de loi PACTE pour permettre à l’EPIC de percevoir des intérêts.
 
@@ -672,7 +635,6 @@ Ce montage affecte en outre l’unité et la lisibilité du CAS. Ce dernier, qui
 [^33]: 33 La première convention conclue prévoit des subventions et des avances remboursables. 34 La suppression de toute possibilité de vente de titres EDF et Thales (TSA) jusqu’à leur substitution par du numéraire dans la dotation du FII est toutefois assumée par le Gouvernement qui a indiqué que la partie de la dotation en titres serait « constituée de participations publiques n’ayant pas vocation à être cédées ».
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 S’il repose sur une dotation en capital à un EPIC, le FII a la même finalité qu’une grande partie des fonds sans personnalité juridique : il permettra une affectation directe, en dehors du budget de l’État, de recettes de cessions de titres et de dividendes pour réaliser des actions qui auraient pu être financées par des programmes budgétaires. La FII est encore plus complexe que la plupart des fonds sans personnalité juridique du fait de l’étape supplémentaire de dotation de l’EPIC.
 
@@ -685,7 +647,6 @@ Le mécanisme du fonds pour l’innovation s’apparente à celui des PIA 1 et 2
 [^35]: 35 Cour des comptes, Rapport public thématique : Le programme d’investissement d’avenir : une démarche exceptionnelle, des dérives à corriger, décembre 2015 ; Cour des comptes, Le budget de l'État en 2016 Résultats et gestion, mai 2017 ; Cour des comptes, Le budget de l'État en 2017 Résultats et gestion, mai 2018.
 
 <!-- p. 41 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 41 -->
 
 ##### 2.4.4 Un impact négatif sur la lisibilité du pilotage budgétaire de l’innovation
 
@@ -698,7 +659,6 @@ Au total, le FII n’apportera que 250 M€ de plus pour l’innovation, dans un
 [^36]: 36 192 - Recherche et enseignement supérieur en matière économique et industrielle 37 Le FII n’investira au maximum que 250 M€ par an, alors que le PIA 3 doit investir 350 M€ en fonds propres en 2019 (programme n° 731, LFI pour 2019).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 De même, l’action « Nano 2022 », financée sur le budget général par le programme 192, va également l’être en 201938 par le fonds pour l’innovation et l’industrie via des fonds de concours39. Cela confirme bien l’empilement d’outils de financement pour les mêmes dépenses, conduisant même dans certains cas au final à un financement du budget général par le FII (cf. schéma ci-dessous), alors qu’il en a été sorti par les mécanismes complexes exposés ci-dessus.
 
@@ -715,12 +675,10 @@ Au total, le bilan des avantages et inconvénients de ce fonds est manifestement
 [^38]: 38 Cf. annexe au PLF pour 2019 sur le programme 192. 39 En outre cette action sera aussi financée par le PIA et plusieurs programmes du ministère des armées et bénéficiera de contributions de collectivités territoriales volontaires et de fonds de l’UE.
 
 <!-- p. 43 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 43 -->
 
 ##### Recommandation n°4 (DB, DGE) : Substituer au fonds pour l’innovation et l’industrie un dispositif de soutien à l’innovation inclus dans le budget général.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ## 3 La démarche de performance
 
@@ -737,7 +695,6 @@ Les deux indicateurs du programme 732 relèvent de l’objectif unique « Contri
 Les indicateurs sont utilisés dans une discussion de long terme entre la direction du budget et l’APE sur l’efficacité de la gestion et ne servent pas à la budgétisation. Il est difficile dans ces conditions de comprendre la relation entre eux et les mouvements de crédits budgétaires proposés.
 
 <!-- p. 45 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 45 -->
 
 #### 3.2 Des indicateurs de performance essentiellement de nature financière
 
@@ -772,7 +729,6 @@ L’indicateur de poids de la dette donne une information financière qu’il co
 [^40]: 40 Sauf La Poste et la SFIL à compter de 2016.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t312 pages=46 -->
 - **Titre** : Tableau n° 7 : Indicateur TSR
@@ -796,7 +752,6 @@ L’observation faite par la Cour dans la NEB pour 2017 sur le caractère insuff
 [^41]: 41 Dans le PAP 2019, l’indicateur de la dynamique de la dette affiche +17,6 % en 2016, +8,2 % après retraitements, +3,3 % en 2017.
 
 <!-- p. 47 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 47 -->
 
 L’information devrait au minimum être complétée d’un renvoi au dernier compte général de l’État publié qui fournit une information soumise à la certification de la Cour sur la valeur des participations de l’État. S’agissant des participations non cotées les plus importantes, l’information comptable pourrait être complétée en s’appuyant sur les méthodes utilisées couramment par les analystes financiers (actif net, actualisation des flux de trésorerie, comparables, expertises, etc.).
 
@@ -807,7 +762,6 @@ L’information devrait au minimum être complétée d’un renvoi au dernier co
 [^42]: 42 Perspective sans doute théorique pour de nombreuses participations non cotées, mais qui peut néanmoins se produire (cf. la Française des Jeux, aéroports régionaux). 43 Entreprises de taille intermédiaire et grandes entreprises dont une participation dans Orange à hauteur de 9,6 % aux côtés de l’État et une participation de 13,7 % dans PSA acquise auprès de l’État en 2017 pour 1,9 Md€. 44 Orange, PSA ; à l’inverse, Eramet, qui était une participation de Bpifrance, est désormais détenu en direct par l’État.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Bpifrance a été constitué grâce notamment à des crédits du CAS PFE par lequel l’État a versé en 2018, via l’EPIC Bpifrance, une dernière part de capital de 685 M€.
 
@@ -822,7 +776,6 @@ La performance de l’APE du point de vue de l’efficacité et de l’efficienc
 [^45]: 45 Voir la charte des investisseurs publics signés en 2017 par le ministre d’État, ministre de la transition écologique et solidaire, le ministre de l’économie et des finances, le ministre de l’Europe et des affaires européennes, le directeur général de la Caisse des dépôts et consignations, le directeur général de l’Agence française de développement, le directeur général de Bpifrance. 46 Le taux de féminisation des conseils d’administration dépasse 40 % dans les entreprises cotées au CAC 40 détenues par l’État sauf Airbus (25%) et Dexia (31 %) ; il est en moyenne de 33 % dans les entreprises non cotées, avec des disparités significatives (de 7 à 50 %). Par ailleurs, la part d’actionnariat salarié dans les 12 participations cotées varie de 0,5 % à 7 % ; la moyenne des entreprises françaises cotées se situe autour de 3,5 %.
 
 <!-- p. 49 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 49 -->
 
 <!-- tableau id=p049-t203 pages=49 -->
 - **Titre** : Tableau n° 8 : Écart entre les recettes de cessions et la valeur boursière des participations cédées
@@ -852,7 +805,6 @@ Les coûts incluent les frais de conseils pour le compte de l’État préalable
 [^47]: 47 À titre d’exemple, la cession de titres Engie pour 1,5 Md€ en 2017 s’est traduite par une diminution de la valeur nette comptable de cette participation dans les comptes de l’État de 3,2 Md€, soit une moins-value d’1,7 Md€.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ## 4 Les conditions d’utilisation du CAS s’éloignent de son objet initial
 
@@ -871,7 +823,6 @@ La valeur de la participation qui sera cédée par l’État dans ADP n’est pa
 [^48]: 48 1,2 Md€ est déjà disponible en numéraire suite à la cession de titres Safran en octobre 2018. 49 Source : compte général de l’État de 2017.
 
 <!-- p. 51 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 51 -->
 
 Cette incertitude sur le montant des produits de cession conjuguée à la décision du Gouvernement d’affecter ces derniers en priorité au FII conduit à s’interroger sur la crédibilité de la prévision de désendettement à hauteur de 2 Md€ inscrite sur le programme 732.
 
@@ -906,7 +857,6 @@ Depuis 2009, les ressources du CAS PFE proviennent majoritairement des versement
 50 Aux termes de l’article 51 du projet de loi PACTE, le capital de la Française des Jeux pourrait ne plus être détenu majoritairement par l’État, mais le ministre de l’action et des comptes publics a indiqué que l’État conserverait une minorité de blocage.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 la recapitalisation de Dexia (2012), le Mécanisme européen de stabilité (2012, 2013 et 2014), plusieurs opérations en fonds propres des programmes d’investissements d’avenir (2013, 2014, 2015, 2016 et 2018) et une partie des opérations de recapitalisation de la filière nucléaire (2017). Les versements du budget général ont eu tendance à diminuer ensuite, y compris en 2017. Cette diminution a été permise par des opérations de cession et de réduction de capital favorisées par un contexte boursier globalement favorable entre 2013 et 2017.
 
@@ -939,7 +889,6 @@ Source : APE – pour faciliter la lecture, les montants annuels ont été addit
 La contribution du CAS au désendettement de l’État ou d’établissements publics de l’État est devenue marginale et s’est concentrée sur les exercices 2014 et 2015 (respectivement 1 500 M€ et 800 M€). En 2018, le CAS n’a contribué au désendettement qu’à hauteur de 100 M€ au lieu d’1 Md€ inscrit en LFI. L’évolution est notable par rapport à la période antérieure (1997-2011) comme l’illustre le graphique n° 14. Il convient dans ces conditions de s’interroger sur la crédibilité de l’objectif de 2 Md€ de désendettement affiché dans la LFI 2019, alors qu’il est acquis que les recettes de privatisation prévues cette année seront affectées en priorité au FII.
 
 <!-- p. 53 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 53 -->
 
 ###### Graphique n° 14 : L’utilisation des recettes du CAS PFE de 1997 à 2011 (en Md€)
 
@@ -978,7 +927,6 @@ Si la valeur des participations cotées s’est sensiblement redressée et retro
 [^51]: 51 Cf. décision du Conseil constitutionnel 2005-530 DC du 29 décembre 2005 relative à la loi de finances pour 2006, considérant 27.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t147 pages=54 -->
 |  |
@@ -1002,7 +950,6 @@ EDF à elle seule représente 45 % de la valeur totale du portefeuille de partic
 Si la valorisation globale des participations cotées (76,7 Md€ au 31/12/2018) montre que l’État dispose de marges de manœuvre, celles-ci sont contraintes par plusieurs éléments.
 
 <!-- p. 55 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 55 -->
 
 En premier lieu, la loi fixe des seuils de détention minimaux pour plusieurs participations : 70 % pour EDF52, 33,3 % pour Engie53 et 50 % pour ADP. La valeur des participations cotées cessibles représente 32 Md€ au 31 décembre 2018. Ce chiffre devrait toutefois évoluer avec la suppression des seuils pour ADP et pour Engie prévue dans la loi PACTE (« plan d’action pour la croissance et la transformation des entreprises »)54.
 
@@ -1035,7 +982,6 @@ Deux autres contraintes, de nature financière cette fois, doivent également ê
 [^52]: 52 Depuis le transfert à l’EPIC Bpifrance de 13,3 % du capital pour constituer le FII, le seuil de 70 % est atteint. 53 Le seuil légal de détention de l'État est d’un tiers du capital ou des droits de votes. Au 31 décembre 2018, le nombre de droits de vote exerçables étaient de 3 100 664 708. Le nombre de droits de vote État était de 1 044 697 725. Ainsi, 11 142 822 titres étaient cessibles au 31 décembre 2018, pour une valeur de 140 M€. 54 Pour ADP, cf. art. 49 autorisant la cession au secteur privé de la majorité du capital d’ADP et modifiant l’article L. 6323-1 du code des transports ; pour Engie, cf. article 52 visant à supprimer le seuil, l’État ne gardant qu’une action spécifique au capital d’Engie.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Le choix des participations susceptibles d’être cédées sur le marché devrait dépendre de la connaissance de la valeur de chacune d’elle par rapport à sa valeur inscrite dans les comptes de l’État. L’intérêt patrimonial de l’État, comme de tout détenteur de patrimoine financier, est de vendre une participation en plus-value, sauf dans des cas particuliers. Cela implique de pouvoir comparer en permanence les deux valeurs. Pour information, les valeurs de chacune des 12 participations cotées dans le compte général de l’État au 31 décembre 2017 sont les suivantes, à comparer aux valeurs boursières aux 31 décembre 2017 et au 31 décembre 2018 (cf. tableau n°11).
 
@@ -1062,7 +1008,6 @@ Le choix des participations susceptibles d’être cédées sur le marché devra
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PARTICIPATIONS FINANCIÈRES DE L’ÉTAT 57 -->
 
 Enfin, l’anticipation de besoins de financement de la part d’entreprises publiques est importante pour apprécier si le CAS sera en mesure d’y faire face sans devoir faire appel à des versements du budget général. À cet égard, il convient de relever que la dette nette globale des participations de l’État s’est sensiblement accrue au cours de la période récente, faisant apparaître un écart croissant entre la dette nette et les capitaux propres (graphique n° 16). Il convient toutefois d’apprécier ces données avec prudence car elles sont fournies de manière agrégée alors que l’analyse, pour être pertinente, serait à mener entreprise par entreprise.
 
@@ -1101,7 +1046,6 @@ En 2017, un changement de système informatique établissant les comptes combin�
 [^55]: 55 Le principal changement a concerné les actifs liquides d’EDF qui sont des actifs financiers composés de fonds ou de titres de taux de maturité initiale supérieure à trois mois, facilement convertibles en trésorerie et gérés dans le cadre d’un objectif de liquidité (impact de – 22 266 M€). Selon l’APE, le choix de ces retraitements a été guidé par (i) le souci de mieux refléter les variations unitaires des dettes nettes des entités du portefeuille et (ii) la volonté de respecter le cadre normatif établi par les normes IFRS.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### Graphique n° 17 : Évolution pro forma de la dette nette et des capitaux propres des entreprises du périmètre combiné de l’APE (en M€)
 
@@ -1134,7 +1078,6 @@ Source : APE – rapport annuel sur l’Etat actionnaire 2017-2018
 Seule la comptabilité générale permet de disposer d’une vision complète et économique de la performance de la gestion d’un patrimoine financier. Il est par exemple indispensable de rapprocher la valeur nette comptable et la valeur de cession d’un actif financier pour savoir si le patrimoine de l’État s’est accru ou au contraire a diminué. Les valeurs des participations financières de l’État font l’objet tous les ans de tests de dépréciation lors de l’arrêté des comptes pour savoir s’il convient ou non de les revoir, au vu de la valeur actuelle (boursière dans le cas d’une société cotée, valeur d’usage sinon) de la participation. Le cas échéant, des provisions pour dépréciation peuvent être enregistrées, et il convient d’en tenir compte lorsqu’une participation est cédée pour savoir si l’opération se solde par une plus (augmentation du patrimoine) ou moins-value (diminution de patrimoine). L’approche budgétaire par le CAS ne permet pas de disposer de cette information essentielle. Il est certes difficile de faire coexister dans un document budgétaire une logique « d’autorisations de dépenses et de recettes » qui est le programme et une logique de pilotage d’un patrimoine financier. Pour autant, l’information fournie à la représentation nationale au moment du vote du CAS est lacunaire et ne permet pas de disposer d’une vision dynamique de chaque entreprise publique en particulier pour anticiper d’éventuels besoins de capitaux susceptibles d’advenir. Seules les informations comptables présentées lors du vote de la loi de règlement fournissent des informations suffisamment précises et pertinentes pour analyser la performance et la valeur des participations financières et leurs besoins éventuels de financement. Il conviendrait de mieux les exploiter pour éclairer la représentation nationale lors du vote du CAS quelques mois plus tard.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

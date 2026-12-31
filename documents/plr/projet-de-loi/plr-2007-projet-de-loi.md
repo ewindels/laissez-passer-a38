@@ -73,12 +73,10 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 5 -->
 
 # EXPOSÉ GÉNÉRAL DES MOTIFS
 
 <!-- p. 7 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 7 -->
 
 ## I. LA SITUATION ÉCONOMIQUE1
 
@@ -99,7 +97,6 @@ Enfin, la crise des subprime fragilise la situation des institutions financière
 [^1]: 1 Source : Commission économique de la Nation - Perspectives économiques 2008-2009
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 LA SITUATION EN FRANCE
 
@@ -118,7 +115,6 @@ La consommation des ménages a été soutenue par le dynamisme du pouvoir d'acha
 Enfin, le nombre de créations d’entreprises a atteint un record historique en 2007 (+ 321 000), reflet d’anticipations toujours bien orientées chez les agents privés et d’une confiance dans les perspectives de notre économie pour les prochains trimestres.
 
 <!-- p. 9 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 9 -->
 
 ## II. LA SITUATION BUDGETAIRE
 
@@ -160,7 +156,6 @@ réglementaires ; . l’analyse détaillée des opérations exécutées.
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 En 2007, le déficit inscrit en loi de finances initiale (- 42 milliards €) s’établit en exécution à - 38,4 milliards €, hors FMI et produits de cession de titres EDF, contre – 39 milliards € en 2006. Y compris le produit de la cession des titres EDF, le déficit est de – 34,7 milliards €.
 
@@ -195,7 +190,6 @@ Les comptes d’opérations monétaires présentent un excédent de recettes de 
 [^2]: 2 Situation en crédits de paiements.
 
 <!-- p. 11 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 11 -->
 
 <!-- tableau id=p011-t188 pages=11 -->
 - **Titre** : RECETTES DU BUDGET GÉNÉRAL DE LA PREVISION A L’EXECUTION
@@ -226,7 +220,6 @@ Les comptes d’opérations monétaires présentent un excédent de recettes de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p012-t191 pages=12 -->
 - **Titre** : COMPTES SPÉCIAUX DE LA PREVISION A L’EXECUTION
@@ -250,7 +243,6 @@ Les comptes d’opérations monétaires présentent un excédent de recettes de 
 -LFI :   96 498 millions € - LFR :      371 millions € - PLR : 87 582 millions €
 
 <!-- p. 13 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 13 -->
 
 #### B Éléments d’appréciation
 
@@ -317,7 +309,6 @@ L’exécution des lois de finances pour 2007 peut être appréciée par compara
 Pour l'ensemble des administrations publiques, le déficit au sens de Maastricht passe de 42,6 milliards € en 2006 à 50,3 milliards € en 2007.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 ### 2. Evolution des autorisations et prévisions budgétaires
 
@@ -352,7 +343,6 @@ Cette loi de finances rectificative comprend la révision des évaluations de re
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 15 -->
 
 ### 2- Evolution des crédits
 
@@ -393,7 +383,6 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après la
 [^3]: 3 Les ouvertures de remboursements et dégrèvements d’impôts s’élèvent à 3 831 millions €. 4 Décrets d’annulations n°2007-524 du 6 avril 2007, n°2007-1529 du 25 octobre 2007 et n°2007-1666 du 26 novembre 2007. 5 Les annulations de remboursements et dégrèvements d’impôts s’élèvent à 198 millions €.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p016-t129 pages=16 -->
 - **Unité** : (En millions €)
@@ -442,7 +431,6 @@ Le tableau ci-après retrace la situation de la prévision budgétaire après la
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 17 -->
 
 #### B. Les mesures réglementaires
 
@@ -459,7 +447,6 @@ Viennent accroître les dotations, les crédits reportés de 2006 à 2007, les o
 Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 2007 les reports de crédits vers la gestion 2008 prononcés par arrêtés ministériels et les décrets d’annulations non associés aux décrets d’avances et au collectif de fin d’année.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p018-t139 pages=18 -->
 - **Titre** : FONDS DE CONCOURS, PAR
@@ -512,7 +499,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 19 -->
 
 <!-- tableau id=p019-t139 pages=19 -->
 - **Titre** : MISSION, POUR L’ANNEE 2007 (en euros)
@@ -564,7 +550,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p020-t169 pages=20 -->
 - **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
@@ -610,7 +595,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 21 -->
 
 <!-- tableau id=p021-t169 pages=21 -->
 - **Titre** : DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
@@ -655,7 +639,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p022-t169 pages=22 -->
 - **Titre** : REPORTS DE CRÉDITS, PAR MISSION,
@@ -680,7 +663,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 23 -->
 
 <!-- tableau id=p023-t168 pages=23 -->
 - **Titre** : DE 2006 A 2007 ET DE 2007 A 2008 (en euros)
@@ -702,7 +684,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p024-t182 pages=24 -->
 - **Titre** : MODIFICATIONS APPORTÉES AUX LOIS DE FINANCES INITIALE
@@ -732,7 +713,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 (a) Chiffres déterminés sur la base des crédits répartis. (b) Annulations de crédits de paiement ayant fait l’objet de décrets pris en fonction des dispositions de l’article 14 de la loi organique relative aux lois de finances non retenus dans les prévisions rectificatives.
 
 <!-- p. 25 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 25 -->
 
 ## ET RECTIFICATIVE PAR LES MESURES RÉGLEMENTAIRES
 
@@ -756,7 +736,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 #### C Modifications de crédits demandées dans le projet de loi de règlement
 
@@ -811,7 +790,6 @@ Viennent, en revanche, diminuer le volume des crédits au titre de l’exercice 
 Une partie des ouvertures de crédits complémentaires concerne des programmes dotés de crédits évaluatifs (1 665 millions € dont 1 306 millions € au titre des remboursements et dégrèvements d’impôts et 359 millions € sur le programme « charge de la dette »). Les ouvertures complémentaires proviennent de la mise en œuvre de la fongibilité asymétrique. Celle ci ne donnant pas lieu à un mouvement réglementaire modifiant les crédits ouverts, une majoration des dépenses autres que de personnel et dans le même temps une sous-exécution correspondante du titre 2 sont constatées. La demande de crédits supplémentaire tend à rétablir l’équilibre budgétaire induit par cette procédure.
 
 <!-- p. 27 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 27 -->
 
 (En euros)
 
@@ -830,7 +808,6 @@ Une partie des ouvertures de crédits complémentaires concerne des programmes d
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 ### 3. Analyse de l’exécution
 
@@ -847,7 +824,6 @@ Enfin, si l'on tient compte de l'enregistrement au compte d'affectation spécial
 Les recettes du budget général, hors remboursements et dégrèvements d'impôts (R&D) s'élèvent à 232,4 milliards € au lieu de 230,4 milliards € en 2006 (+ 0,9 %). Cette faible progression apparente des recettes s’explique pour une large part par de nombreux transferts de recettes aux collectivités locales et à la sphère sociale ainsi que par les nombreuses mesures d’abaissement de la fiscalité votées notamment dans le cadre de la LFI 2006.
 
 <!-- p. 29 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 29 -->
 
 <!-- tableau id=p029-t159 pages=29 -->
 - **Titre** : Tableau : Changements de périmètre6
@@ -879,7 +855,6 @@ Les recettes nettes des R&D et des prélèvements sur recettes du budget génér
 [^6]: 6 Ces changements de périmètre ne comprennent pas le transfert des recettes fiscales aux recettes non fiscales du prélèvement unique sur le produit brut des paris du PMU qui a été appliqué à compter du 1er janvier en 2007 (article 139 de la LFR pour 2006) en remplacement, entre autres, du droit de timbre prévu à l’article 919 du CGI qui constituait une recette fiscale pour 303 M€ par an.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 a) Les mesures fiscales prises en 2005 et 2006 contribuent à infléchir la progression des recettes fiscales en 2007 : Les recettes fiscales, hors R&D, s'établissent à 266,7 milliards € au lieu de 267,9 milliards € en 2006 (- 0,4 %). Elles se décomposent en 347,7 milliards € de recettes brutes desquelles il faut déduire 81 milliards € de remboursements et dégrèvements.
 
@@ -902,7 +877,6 @@ a) Les mesures fiscales prises en 2005 et 2006 contribuent à infléchir la prog
 (1) Recettes nettes des remboursements et des dégrèvements (2) Hors IS par voie de rôle et CSB. (3) Y compris IS par voie de rôle et CSB. (4) Loi de finances rectificative pour 2007 du 25 décembre 2007 (5) IR net = IR brut - remboursements et dégrèvements d'IR et restitutions relatives à la prime pour l'emploi (PPE) La LFI 2006 a introduit une réforme du barème de l’impôt sur le revenu ainsi qu’une augmentation de la prime pour l’emploi et d’autres crédits d’impôt, notamment le crédit d’impôt pour dépenses d’équipements en faveur des économies d’énergie et du développement durable. L'impôt sur le revenu net, y compris la contribution sur les revenus locatifs, diminue à 50 milliards € (53,8 milliards € en 2006, soit une diminution de près de 7 %). Toutefois, compensant pour partie la baisse du rendement de l’impôt sur le revenu, les recettes nettes d'impôt sur les sociétés, hors la contribution sociale sur les bénéfices de sociétés, restent dynamiques à 50,8 milliards € contre 47,9 milliards € en 2006 (+ 6,3%). Elles sont ainsi en ligne avec les prévisions du collectif de fin d’année, l’écart enregistré (- 0,3 milliard €) restant modeste au regard  de la dégradation de l’environnement économique international et de la forte volatilité traditionnellement observée sur les derniers acomptes de l’année. Les recouvrements bruts d'IS s'élèvent à 62,9 milliards €. Sur ce total s’impute un montant élevé de restitutions d’IS (12,1 milliards € en 2007, soit + 2,7 milliards € entre 2006 et 2007), provenant d’une part de la hausse des remboursements dans le cadre des dispositifs de « carry-back » et, d’autre part des remboursements intervenus au moment de la liquidation du solde de l’IS 2006 d’une fraction du 5ième acompte de décembre 2006 qui avait été surévalué par certaines entreprises. La taxe sur la valeur ajoutée nette s'établit à 131,5 milliards € au lieu de 127,1 milliards € en 2006. Elle dépasse de 0,4 milliard € la prévision du collectif, témoignant ainsi de la bonne tenue de la consommation en fin d’année. Toutefois, l’évolution de la TVA sur l’ensemble de l’année s’établit en retrait par rapport à la LFI. Elle traduit d’une part une révision à la baisse de la croissance en valeur de la consommation des ménages, compte tenu notamment d’une inflation plus faible que prévue, et d’autre part l’impact négatif en comptabilité budgétaire d’un afflux massif de demandes de remboursements de crédits de TVA au début de 2007.
 
 <!-- p. 31 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 31 -->
 
 La taxe intérieure sur les produits pétroliers s'élève à 17,3 milliards € en diminution de 1,6 milliard € par rapport à l'exécution de 2006 (18,9 milliards €) et de 0,2 milliard € par rapport à la prévision du collectif, sous l'effet de transferts supplémentaires aux régions (pour près de 1,4 milliard €) et d'une consommation de carburant plus modérée que prévue du fait de la hausse des prix pétroliers. Le montant des autres recettes fiscales nettes s'élève à 17 milliards € et se révèle être proche des prévisions tant de LFI (16,8 milliards €) que de LFR (17 milliards €), bien qu’en retrait par rapport à fin 2006 (20,3 milliards €, soit une diminution entre les deux années de respectivement - 16,1 % et de - 5 % à périmètre constant). Le dynamisme des recettes d’ISF, des prélèvements sur les revenus de capitaux mobiliers et des droits de successions a compensé, d’une part, l’allègement des droits de succession et de donations au titre de la loi en faveur du travail, de l’emploi et du pouvoir d’achat décidé en cours d’année, et, d’autre part, les transferts de recettes votés en fin d’année.
 
@@ -925,7 +899,6 @@ Par rapport à 2006, la nette hausse des recettes non fiscales est essentielleme
 - Les produits de participation de l’État dans les entreprises non financières et les établissements publics non financiers ont presque doublé à 5,8 milliards €. Cette hausse est due, pour une grande part, à l’augmentation des dividendes reçus des entreprises du secteur de l’énergie (EDF et GDF), au versement d’un dividende de 918 millions par Autoroutes de France et à la mise en place d’un acompte sur dividende versé par la société EDF (acompte de 923 millions € encaissé en novembre 2007).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 On enregistre également en recettes non fiscales les prélèvements sur le produit des jeux de la Française des jeux (1,9 milliard €), dans les casinos (1 milliard €) et sur le Pari Mutuel Urbain (0,7 milliard €). Cette dernière recette est en hausse de 0,3 milliard € suite à la création en 2007 d’un prélèvement unique sur le produit brut des paris du PMU (cf. supra la description des changements de périmètre).
 
@@ -952,7 +925,6 @@ Les intérêts des avances et des prêts s’élèvent cette année à 0,36 mill
 [^7]: 7 Ce versement, qui permet d'assurer la stricte neutralité financière de l'opération pour les deux parties, accompagne la clôture définitive du SAAD. 8 L’autre moitié de la plus value constatée en exécution par rapport au collectif s’explique par le dynamisme de plusieurs recettes non fiscales encaissées en fin d’année. 9 Il est rappelé que les recettes des cotisations salariales et les contributions aux charges de pensions de divers organismes sont transférées au compte d’affectation spéciale « pensions » depuis 2006.
 
 <!-- p. 33 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 33 -->
 
 2.2 Les prélèvements sur recettes augmentent en 2007, essentiellement au profit des collectivités locales : Ils s’élèvent à 66,8 milliards € au lieu de 65,8 milliards € en 2006. L’État a augmenté en 2007 son effort au bénéfice des collectivités territoriales. Les prélèvements sur recettes (PSR) opérés à leur profit atteignent 49,6 milliards € au lieu de 48,2 milliards € en 2006, soit une augmentation de 2,9 %. Le prélèvement au titre de la dotation globale de fonctionnement s’établit à 39,3 milliards € contre 38,3 milliards € en 2006 (+ 2,6 %). Le prélèvement au titre du fonds de compensation pour la TVA atteint pour sa part 5,1 milliards €, en augmentation de 13,3 % sur 2006 (4,5 milliards €), en raison du dynamisme de l’investissement local de ces dernières années. Les prélèvements au profit des Communautés européennes s’élèvent à 17,2 milliards € après 17,6 milliards € en 2006, soit une diminution de 2,3 % qui s’explique essentiellement par la forte sous-exécution du budget communautaire en 2006 (6,3 milliards €), restituée aux Etats membres de l’Union en 2007 sous forme d’une baisse du prélèvement au titre de la ressource basée sur le Produit National Brut (PNB), qui pour la France s’établit ainsi à 10,9 milliards € au lieu de 11,6 milliards € en 2006 (- 7 %).
 
@@ -967,7 +939,6 @@ Les intérêts des avances et des prêts s’élèvent cette année à 0,36 mill
 [^10]: 10 Dénominations correspondant aux périmètres ministériels en LFI 2007.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p034-t148 pages=34 -->
 - **Titre** : Dépenses du budget général par titre (hors R et D) :
@@ -997,7 +968,6 @@ S’agissant de la nature des dépenses de l’État (exprimée en fonction des 
 -18,7 milliards € de dépenses de fonctionnement au sens strict, concernant en premier lieu la mission « défense » (10 milliards €) et plus spécialement les opérations de maintenance des équipements militaires et la mission « gestion des finances publiques et des ressources humaines » (1,8 milliard €). Les charges de la dette de l’État (titre 4) atteignent 39,6 milliards € contre 38,9 milliards € en 2006 (+ 1,8 %) et correspondent au versement par le budget général au profit du compte de commerce de gestion de la dette et de la trésorerie de l’État.
 
 <!-- p. 35 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 35 -->
 
 Représentant une part très importante des politiques publiques en faveur de l’emploi et du pouvoir d’achat, les dépenses d’intervention (titre 6) sont stables à 64,6 milliards €. Elles se répartissent en :
 
@@ -1012,7 +982,6 @@ Représentant une part très importante des politiques publiques en faveur de l�
 - appels en garantie : 0,3 milliard €. Les dépenses d’opérations financières (titre 7) s’établissent à 0,4 milliard €. Elles sont principalement constituées des prêts et avances dans le domaine de l’aéronautique civile (0,2 milliard €). Enfin, le titre 1 qui est constitué des dotations aux pouvoirs publics a bénéficié de 0,9 milliard € dont 0,5 milliard € à l’Assemblée Nationale et 0,3 milliard € au Sénat. L’analyse des dépenses par mission hors remboursements et dégrèvements d’impôts (81 milliards €) met en relief les dépenses consacrées à l’enseignement scolaire avec 58,8 milliards € de dépenses (21,7 % des dépenses hors R&D), aux engagements financiers de l’État avec 41,4 milliards € de dépenses (15,3 % des dépenses hors R&D) et à la défense avec 36,8 milliards € (13,6 % des dépenses hors R&D). Les dépenses de recherche et enseignement supérieur avec 21,3 milliards € (7,9 % des dépenses hors R&D) et celles en faveur de la sécurité (15,6 milliards €, soit 5,8 % des dépenses hors R&D) représentent également une part significative de l’ensemble des dépenses.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p036-t148 pages=36 -->
 - **Titre** : Dépenses du budget général par mission (hors R et D)
@@ -1055,7 +1024,6 @@ Représentant une part très importante des politiques publiques en faveur de l�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 37 -->
 
 ### 3 LES BUDGETS ANNEXES
 
@@ -1068,7 +1036,6 @@ Le solde des comptes spéciaux hors FMI s’établit à - 0,2 milliard €, hors
 [^11]: 11 De 3,7 milliards €
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 #### L’opération d’apurement de la dette de l’État envers la Sécurité sociale
 
@@ -1093,7 +1060,6 @@ Par voie conventionnelle entre l’État, l’ACOSS, la caisse nationale de l’
 Cette opération a ainsi permis à la Sécurité sociale de se désendetter sur les marchés financiers, contribuant in fine à la réduction de la dette publique. Elle s’analyse donc comme une opération de désendettement conforme au principe posé pour l’utilisation des recettes de privatisation.
 
 <!-- p. 39 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 39 -->
 
 Les comptes de concours financiers représentent 86,8 milliards € de dépenses et 87,1 milliards € de recettes, soit un solde de + 0,3 milliard €. Le compte « Prêts à des États étrangers » qui présente un solde de + 0,6 milliard € est le principal contributeur à cet excédent des comptes de concours financiers. En dépense, ce compte enregistre les prêts accordés et, en recette, les remboursements en capital de ces prêts. Le compte d’avances aux collectivités territoriales occupe une place prépondérante dans les comptes de concours financiers avec 77 milliards € de dépenses et 76,5 milliards € de recettes en 2007. Le solde de ce compte est donc négatif en 2007 (- 0,5 milliard €). Il avait enregistré un bénéfice de 0,5 milliard € en 2006. Enfin, les avances à divers services de l’État s’élèvent à 6,9 milliards € et ont essentiellement bénéficié à l’Agence unique de paiement (ex ACOFA) au titre du préfinancement des aides communautaires de la politique agricole commune (6,7 milliards € intégralement remboursés au cours de l’exercice 2007). Les comptes de commerce représentent  47,1 milliards € de dépenses et 47,4 milliards € de recettes, soit un excédent de recettes de 0,3 milliard € (0,6 milliard € en 2006). Les opérations des comptes de commerce sont principalement constituées par celles du compte « Gestion active de la dette et de la trésorerie de l’État » qui s’élèvent à 43,9 milliards € en dépenses et à 44,2 milliards € en recettes, soit un excédent de recettes de 0,3 milliard € au titre de la seconde section de ce compte, qui retrace les opérations de gestion active de la dette. Outre le versement du budget général (39,6 milliards €), les recettes de ce compte comprennent :
 
@@ -1116,7 +1082,6 @@ La gestion active de la dette (deuxième section du compte de commerce « Gestio
 Les comptes d’opérations monétaires sont en excédent de recettes de 0,3 milliard €, après un déficit de 1,1 milliard € en 2006, imputable aux opérations réalisées avec le FMI.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 <!-- tableau id=p040-t151 pages=40 -->
 - **Titre** : 5 LES EFFECTIFS
@@ -1166,7 +1131,6 @@ Au total, l’écart entre l’exécution 2007 et l’exécution 2006 du plafond
 L’écart entre la consommation des emplois et l’autorisation parlementaire est analysé de manière détaillée, programme par programme, dans les rapports annuels de performance.
 
 <!-- p. 41 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 41 -->
 
 <!-- tableau id=p041-t185 pages=41-42 -->
 - **Titre** : III. SYNTHESE GENERALE
@@ -1213,12 +1177,10 @@ L’écart entre la consommation des emplois et l’autorisation parlementaire e
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS -->
 
 \1. Chiffres déterminés sur la base de l’article relatif à l’équilibre des ressources et des charges 2. Chiffres déterminés sur la base des crédits répartis et des évaluations effectives de recettes 3. Cf. Exposé général des motifs : « Les mesures réglementaires ». 4. Y compris les remboursements et dégrèvements d’impôts
 
 <!-- p. 43 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 EXPOSE GENERAL DES MOTIFS 43 -->
 
 ## IV. LA SITUATION PATRIMONIALE
 
@@ -1229,7 +1191,6 @@ Le Compte Général de l’Etat et le Rapport de présentation annexés au proje
 - Le compte de résultat rend compte de l’activité de l’année 2007. Il détermine un solde des opérations de l’exercice de – 41 380 millions €. Intégrant les apports de la comptabilité en droits constatés (notamment le rattachement des charges et produits à l’exercice et les dotations et reprises de provisions), il apporte une vision complémentaire du résultat budgétaire.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ## RAPPEL DES DISPOSITIONS DE LA LOI ORGANIQUE RELATIVE AUX LOIS DE FINANCES DU 1ER AOUT 2001
 
@@ -1244,12 +1205,10 @@ Conformément à l’article 37 de la loi organique relative aux lois de finance
 L’article 54 de la LOLF établit la liste des annexes au projet de loi de règlement : 1er – Le développement des recettes du budget général : développement des recettes du budget général ; 2 – Des annexes explicatives, développant, par programme ou par dotation, le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications de crédits demandées. Elles présentent également l’écart entre les estimations et les réalisations au titre des fonds de concours : développement des crédits ouverts et des dépenses constatées au budget général ; 3 – Une annexe explicative présentant les recettes et les dépenses effectives du budget de l’État selon les conventions prévues au 3° de l’article 51 et compor tant pour chaque programme, les justifications des circonstances ayant conduit à ne pas engager les dépenses correspondant aux crédits destinés à financer les dépenses visées au 5° du I de l’article 5 : recettes et dépenses du budget de l’État par section ; 4 – Les rapports annuels de performances, faisant connaître, par programme, en mettant en évidence les écarts avec les prévisions des lois de finances de l’année considérée, ainsi qu’avec les réalisations constatées dans la dernière loi de règlement : a) les objectifs, les résultats attendus et obtenus, les indicateurs et les coûts associés ; b) la justification, pour chaque titre, des mouvements de crédits et des dépenses constatées, en précisant, le cas échéant, l’origine des dépassements de crédits exceptionnellement constatés pour cause de force majeure ; c) la gestion des autorisations d’emplois, en précisant, d’une part, la répartition des emplois effectifs selon les modalités prévues au e du 5° de l’article 51, ainsi que les coûts correspondants et, d’autre part, les mesures justifiant la variation du nombre des emplois présentés selon les mêmes modalités ainsi que les coûts associés à ces mesures : rapports annuels de performance ; 5 - Des annexes explicatives développant, par programme ou par dotation, pour chaque budget annexe et chaque compte spécial, le montant définitif des recettes et des dépenses constatées, des crédits ouverts ou du découvert autorisé, ainsi que les modifications de crédits ou de découvert demandées. Ces annexes sont accompagnées du rapport annuel de performances de chacun d’entre eux, dans les conditions prévues au 4° : comptes des recettes et dépenses des budgets annexes ; développement des opérations constatées aux comptes spéciaux ; 6 – Des annexes explicatives présentant les résultats de la comptabilité selon les dispositions prévues au deuxième alinéa de l’article 27 : rapports annuels de performance ; 7 – Le compte général de l’État, qui comprend la balance générale des comptes, le compte de résultat, le bilan et ses annexes, parmi lesquelles la présentation du traitement comptable des opérations mentionnées au deuxième alinéa de l’article 8, ainsi qu’une évaluation des engagements hors bilan de l’État. Il est accompagné d’un rapport de présentation, qui indique notamment les changements des méthodes et des règles comptables appliqués au cours de l’exercice : compte général de l’État ; rapport de présentation.
 
 <!-- p. 45 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 45 -->
 
 # ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE
 
 <!-- p. 47 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 47 -->
 
 # PROJET DE LOI
 
@@ -1266,7 +1225,6 @@ L’article 54 de la LOLF établit la liste des annexes au projet de loi de règ
 Le présent projet de loi de règlement des comptes et rapport de gestion pour l’année 2007, délibéré en Conseil des ministres, après avis du Conseil d’État, sera présenté à l’Assemblée nationale par le Ministre du Budget, des Comptes publics et de la Fonction publique qui sera chargé d’en exposer les motifs et d’en soutenir la discussion.
 
 <!-- p. 49 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 49 -->
 
 ### Article 1er:
 
@@ -1321,7 +1279,6 @@ II – Le montant définitif des recettes et des dépenses du budget de l’ann�
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1330,7 +1287,6 @@ Le I de l’article 37 de la loi organique n°2001-692 du 1er août 2001 relativ
 Les résultats définitifs de l’exécution de la loi de finances de l’année 2007 présentés dans le présent article sont à rapprocher de l’article 52 de la loi de finances initiale « Dispositions relatives à l’équilibre des ressources et des charges ».
 
 <!-- p. 51 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 51 -->
 
 ### Article 2
 
@@ -1369,7 +1325,6 @@ Conformément au II de l’article 37 de la loi organique n° 2001-692 du 1 er a
 Le tableau de financement évalue le besoin de financement de l’État et les ressources mobilisées pour y répondre. Il retrace donc les flux de trésorerie ayant concouru à l'équilibre financier de l'État et non son équilibre comptable tel qu'il ressort de la comptabilité générale et budgétaire de l'État.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Le présent article met en évidence l’évolution de l’équilibre financier de l’État entre celui prévu en loi de finances initiale en septembre 2006 et celui arrêté au 31 décembre 2007.
 
@@ -1380,7 +1335,6 @@ Cette réduction des besoins de financement s’est traduite par une diminution 
 Afin d’accroître la lisibilité du tableau de financement et de permettre un rapprochement avec le tableau des flux de trésorerie, un certain nombre de modifications ont été apportées, notamment dans la rédaction des libellés et la distinction entre la variation du solde du compte du Trésor et celle des autres ressources de trésorerie. Ces modifications sont destinées à répondre à certaines des observations formulées par la Cour des comptes.
 
 <!-- p. 53 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 53 -->
 
 ### Article 3
 
@@ -1438,7 +1392,6 @@ I. – Le compte de résultat de l’exercice 2007 est approuvé tel que présen
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p054-t149 pages=54 -->
 - **Titre** : Produits régaliens nets
@@ -1482,7 +1435,6 @@ II. – Le résultat comptable de l’exercice 2007 est affecté au bilan à la 
 2
 
 <!-- p. 55 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 55 -->
 
 III - Le bilan, après affectation du résultat comptable, s’établit comme suit :
 
@@ -1545,7 +1497,6 @@ IV – L’annexe du compte général de l’État de l’exercice 2007 est appr
 4
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1574,7 +1525,6 @@ En outre, le tableau de la situation nette présente deux particularités. Il is
 Le compte de résultat et le bilan font l’objet d’analyses détaillées dans le compte général de l’État annexé à la présente loi, et dans le rapport de présentation qui l’accompagne.
 
 <!-- p. 57 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 57 -->
 
 ### Article 4
 
@@ -1757,10 +1707,8 @@ I. Le montant des autorisations d’engagement engagées sur le budget général
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 61 -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 II. Le montant des dépenses relatives au budget général au titre de l’année 2007 est arrêté par missions et programmes aux sommes mentionnées dans le tableau ci-après. Les crédits de paiement ouverts sont modifiés comme indiqué dans ce tableau.
 
@@ -1939,7 +1887,6 @@ II. Le montant des dépenses relatives au budget général au titre de l’anné
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -1952,7 +1899,6 @@ Les annulations d’autorisations d’engagement et de crédits de paiement conc
 En effet, conformément au 2° de l’article 54 de loi organique n° 2001-692 du 1 er août 2001 relative aux lois de finances, « le montant définitif des crédits ouverts et des dépenses constatées, en indiquant les écarts avec la présentation par titre des crédits ouverts, et les modifications des crédits demandées » ainsi que «l’écart entre les estimations et les réalisations au titre des fonds de concours. » font l’objet d’un développement dans l’annexe citée ci-dessus.
 
 <!-- p. 67 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 67 -->
 
 <!-- tableau id=p067-t122 pages=67-69 -->
 | N° des programmes | Missions | Ouvertures complémentaires demandées (en euros) › Autorisations d’engagement | Ouvertures complémentaires demandées (en euros) › Crédits de paiement | Explications |
@@ -1964,12 +1910,10 @@ En effet, conformément au 2° de l’article 54 de loi organique n° 2001-692 d
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 69 -->
 
 La présente loi contient des données relatives aux autorisations d'engagement consommées durant l'année qui peuvent différer de celles contenues dans les rapports annuels de performance. Le montant figurant dans la loi de règlement retrace en effet le montant global des AE consommées, minoré des retraits d'engagement sur années antérieures. Les rapports annuels de performance détaillent le montant des AE consommés par action et sous-action. Or, ce niveau d'exécution n'existait pas préalablement au 1er janvier 2006. Il n'a donc par construction pas été possible d'imputer rétrospectivement ces retraits d'engagement, que ce soit par destination (action et sous action) ou par nature (titre et catégorie). Il en résulte mécaniquement un écart entre le montant global des AE consommées figurant dans la loi de règlement et le montant des AE consommées par programme, action et sous action présentées dans les rapports annuels de performance annexés à la présente loi.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 5
 
@@ -2010,7 +1954,6 @@ II. Les résultats relatifs aux budgets annexes au titre de l’année 2007 sont
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 71 -->
 
 Exposé des motifs :
 
@@ -2028,7 +1971,6 @@ Par ailleurs, en ce qui concerne les budgets annexes et conformément au 5° de 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 6
 
@@ -2069,7 +2011,6 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 73 -->
 
 <!-- tableau id=p073-t125 pages=73 -->
 | Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de concours financiers | Autorisations d'engagement engagées (en euros) | Ajustements de la loi de règlement › Ouvertures d'autorisations d'engagement complémentaires (en euros) | Ajustements de la loi de règlement › Annulations d'autorisations d'engagement non engagées et non reportées (en euros) |
@@ -2104,7 +2045,6 @@ I. Le montant des autorisations d’engagement engagées sur les comptes spécia
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 2008 sont arrêtés, au 31 décembre 2007, par missions et programmes aux sommes mentionnées dans les tableaux ci-après. Les crédits de paiement ouverts et les découverts autorisés sont modifiés comme indiqué dans ces tableaux.
 
@@ -2168,10 +2108,8 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 75 -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 <!-- tableau id=p076-t125 pages=76 -->
 | Désignation des comptes spéciaux | Désignation des comptes spéciaux › Comptes de commerce B. COMPTES À DECOUVERT | Opérations de l'année › Dépenses (en euros) | Opérations de l'année › Recettes (en euros) | Ajustements de la loi de règlement › Majorations du découvert (en euros) |
@@ -2197,7 +2135,6 @@ II. Les résultats des comptes spéciaux dont les opérations se poursuivent en 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 77 -->
 
 III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 2008 sont arrêtés, à la date du 31 décembre 2007, aux sommes ci-après :
 
@@ -2247,7 +2184,6 @@ III. Les soldes des comptes spéciaux dont les opérations se poursuivent en 200
 IV. Les soldes arrêtés au III sont reportés à la gestion 2008 à l’exception d’un solde débiteur de 144 799 822,37 € concernant le compte de concours financiers «  Prêts à des États étrangers » et correspondant au capital des échéances de l’année 2007 au titre des remises de dettes aux pays étrangers ainsi que d’un solde débiteur de 5 816 039,01 € afférent au compte d’opérations monétaires « Pertes et bénéfices de change ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Exposé des motifs :
 
@@ -2264,7 +2200,6 @@ Par ailleurs, en ce qui concerne les comptes spéciaux et conformément au 5° d
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 79 -->
 
 Le solde débiteur de 144 799 822,37 € se compose de 144 047 446,56 € en capital et de 752 375,81 € en intérêts capitalisés. Il correspond aux montants des échéances de l’année 2007 au titre des remises de dettes aux pays étrangers. Le développement desdites remises de dettes, détaillées par pays, en capital et en intérêts capitalisés, fait l’objet de l’annexe jointe au présent projet de loi et retracée dans le développement des opérations constatées aux comptes spéciaux. Elles sont ventilées comme suit :
 
@@ -2281,7 +2216,6 @@ Le solde débiteur de 144 799 822,37 € se compose de 144 047 446,56 € en cap
 Enfin, le solde débiteur de 5 816 039,01 € concernant le compte d’opérations monétaires « Pertes et bénéfices de change » n’est pas repris en balance d’entrée 2008, il est soldé au 31 décembre 2007, en application de l’article 20 de la loi n°49-310 du 8 mars 1949 rela tive aux comptes spéciaux du Trésor.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 7
 
@@ -2316,7 +2250,6 @@ Le compte spécial 911 « Constructions navales de la marine militaire » est cl
 En l'absence de dispositions particulières prévues par la loi de finances rectificative pour 2005, le solde du compte de commerce à la date du 31 décembre 2007 est apuré par la loi de règlement des comptes et rapport de gestion pour l'année 2007, conformément à l'article 37 de la loi organique du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 81 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 81 -->
 
 ### Article 8
 
@@ -2335,7 +2268,6 @@ L’OFIMER a effectué un remboursement partiel le 30 novembre 2007 d’un monta
 Les avances octroyées ont été imputées sur le compte « Avances à divers services de l’État ou organismes gérant des services publics » qui sera apuré après le vote de la loi de règlement des comptes et rapport de gestion pour l’année 2007.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 ### Article 9
 
@@ -2374,7 +2306,6 @@ Recettes admises : 157 022,49 € (1 030 000 F) ;
 Dépenses allouées : 157 022,49 € (1 030 000 F).
 
 <!-- p. 83 -->
-<!-- entete-page: Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE 83 -->
 
 L’arrêt du 17 octobre 2002 a fixé définitivement la ligne de compte sous réserve de la reconnaissance d’utilité publique des dépenses par le Parlement.
 
@@ -2387,7 +2318,6 @@ Ce même arrêt a condamné à titre définitif les gestionnaires de fait à des
 - la société S.M.A.S.H. : 500 €. Il est enjoint aux gestionnaires de fait de produire une décision prise en la forme constitutionnellement requise pour les lois de finances, reconnaissant le caractère d’utilité publique des dépenses comprises dans la gestion de fait.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Projet de loi de règlement des comptes et rapport de gestion pour l’année 2007 ARTICLES DU PROJET DE LOI ET EXPOSE DES MOTIFS PAR ARTICLE -->
 
 Fait à Paris, le 29 mai 2008 François FILLON PAR LE PREMIER MINISTRE : Le Ministre du Budget, des Comptes publics
 

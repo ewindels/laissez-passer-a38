@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Solidarité, insertion et égalité des chances
 
@@ -57,7 +56,6 @@ prog 304 prog 157 prog 137 prog 124 total mission
 Source : Cour des comptes à partir des extractions Chorus au 22/01/2019
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 3 -->
 
 ## Synthèse
 
@@ -74,7 +72,6 @@ Contrairement aux années précédentes, la mission a connu assez peu de mesures
 Concernant la gestion des ressources humaines, le plafond d’emplois de la mission est sous-exécuté (9 858 ETPT), soit une sous-consommation du plafond de 109 ETPT. La sous-consommation pour l’année 2018 est plus faible que pour l’année 2017 mais le plafond d’emploi voté en LFI 2018 était en baisse de 287 ETPT par rapport à la LFI 2017. L’exécution 2018 du plafond d’emplois des ARS (8 245 ETPT) est pour sa part inférieure de 93 ETPT à ce qui était prévu en LFI.
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### La masse salariale est exécutée à un niveau sensiblement inférieur à la dotation initiale (723 M€, soit 8,2 M€ de moins qu’en LFI).
 
@@ -93,7 +90,6 @@ Il a en particulier été mis fin à la sous-budgétisation récurrente de l’A
 1 Derniers chiffrages disponibles pour 2018 dans le PAP 2019.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 5 -->
 
 Des ouvertures de crédits ont en revanche été nécessaires sur le programme 304 pour financer la prime d’activité (à hauteur de 261,5 M€, c’est-à-dire la totalité des ouvertures de crédits dont a bénéficié la mission), mais dans des proportions moindres que l’exercice précédent où elles atteignaient 840,6 M€. Ce résultat a lui aussi été obtenu par une meilleure prise en compte des notes de prévision de la CNAF : le gouvernement a en effet procédé par amendement à un « rebasage technique » de 240 M€ en LFI 2018, afin de tenir compte d’une évolution entre les deux notes de prévisions annuelles (mai et octobre) de la CNAF et d’éviter une sous-budgétisation importante de la prime d’activité. Cet effort doit être poursuivi pour mettre fin à la sous-budgétisation de la prime d’activité comme cela a été fait pour l’AAH.
 
@@ -102,7 +98,6 @@ Les réformes annoncées pour l’année 2019 concernant ces deux prestations (r
 Les dépenses fiscales de la mission Solidarité représentent un montant considérable ainsi qu’évoqué plus haut, 14,3 Md€ en 2018 selon le dernier chiffrage disponible. Ces dépenses sont en augmentation de près de 20 % depuis dix ans et cette tendance reste à la hausse en 2018 (+3,9 % entre la prévision actualisée pour 2018 et le chiffrage définitif pour 2017). De surcroît, les dépenses fiscales sont très mal connues par les administrations concernées (direction générale de la cohésion sociale, direction de la législation fiscale et direction du budget) et le pilotage interministériel dont elles font l’objet est quasi-inexistant, chacun se renvoyant la responsabilité de ce sujet malgré l’enjeu considérable qu’il représente pour les finances publiques.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandations
 
@@ -111,7 +106,6 @@ Recommandation n°1 (DB/DGCS) : Prendre en compte les prévisions de consommatio
 ##### Recommandation n°2 (DGFIP/DGCS/DB) : Produire une évaluation de l’efficacité et de l’efficience des trois plus importantes dépenses fiscales de la mission (recommandation réitérée).
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 7 -->
 
 ## Sommaire
 
@@ -130,7 +124,6 @@ Recommandation n°1 (DB/DGCS) : Prendre en compte les prévisions de consommatio
 3.1 Les dépenses fiscales ............................................................ 55 3.2 Les opérateurs et les taxes affectées ..................................... 65 3.3 Les fonds sans personnalité juridique .................................. 70 3.4 L’analyse de la performance ................................................ 73
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -149,7 +142,6 @@ L’organisation gouvernementale depuis mai 2017 se traduit par le rattachement 
 ###### Le poids budgétaire des différents programmes est très inégal : le programme 157 représente à lui seul 57,7 % des crédits de paiement (CP) de la mission en LFI 2018 (57,1 % en exécution).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 9 -->
 
 <!-- tableau id=p009-t206 pages=9 -->
 - **Titre** : Tableau n° 1 : Poids de chaque programme au sein de la mission Solidarité
@@ -192,14 +184,12 @@ Source : Cour des comptes d’après PAP 2019 et chorus au 27/03/2019
 2 Dernière estimation figurant dans le PAP 2019
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 92,4 % des dépenses 2018 de la mission (18 337,5 M€) sont des dépenses d’intervention (titre VI). Elles sont concentrées sur un nombre limité de dispositifs, qui sont principalement des dépenses de « guichet », notamment l’allocation aux adultes handicapés (9 690 M€ en exécution 2018), la prime d’activité (5 599,6 M€ en exécution 2018, y compris frais de gestion), la garantie de rémunération des travailleurs handicapés (1 367 M€ en exécution 2018) et les dépenses liées à la protection juridique des majeurs (640,4 M€ en exécution 2018).
 
 La mission Solidarité fait l’objet d’une NEB « prioritaire » selon les termes de la lettre du Premier Président au Président de la commission des finances de l’assemblée nationale du 16 octobre 2018. Elle consacre dans ce cadre des développements thématiques aux dépenses fiscales des programmes 157 et 304 (en partie 3.1).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 11 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -222,7 +212,6 @@ La mission Solidarité fait l’objet d’une NEB « prioritaire » selon les te
 3 La note de la CNAF d’octobre 2017 relative aux prévisions de la prime d’activité est en effet intervenue entre les deux lectures au Parlement ; elle faisait apparaître une dynamique nouvelle (rebond pendant l’été 2018), avec + 420 M€ entre la note de mai et celle d’octobre, qui devait être prise en compte dans la budgétisation pour 2018. C’est pourquoi le gouvernement a décidé de déposer un amendement en cours d’examen du PLF.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- tableau id=p012-t203 pages=12 -->
 - **Titre** : Graphique n° 3 : La budgétisation initiale 2018 (CP en M€)
@@ -244,7 +233,6 @@ La mission Solidarité fait l’objet d’une NEB « prioritaire » selon les te
 - Un transfert en provenance du programme 155 pour tenir compte de la mutualisation au sein d’un secrétariat général commun des fonctions de soutien des administrations centrales des ministères sociaux (24,7 M€ en AE et 36,8 M€ en CP) ;
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 13 -->
 
 - Une mesure de périmètre de 2,6 M€ hors titre 2 (AE=CP) au bénéfice du programme 124, dans le cadre de la poursuite de la régularisation de 26 conseillers techniques et pédagogiques régionaux en soins infirmiers mis à disposition des ARS, financés jusque-là par l’assurance maladie et du recrutement direct de deux agents contractuels à durée déterminée affectés à la DGOS, relevant auparavant de la fonction publique hospitalière ;
 - Un changement de périmètre sur le programme 157 de - 0,9 M€ lié au rattachement de l’Agence nationale de l’évaluation et de la qualité des ESMS (ANESM) à la Haute autorité de santé (HAS) ;
@@ -259,7 +247,6 @@ La mission Solidarité fait l’objet d’une NEB « prioritaire » selon les te
 4 Un transfert sortant de 0,26 M€ vers le programme 129 (AE/CP) destiné à financer le plan LGBT et 0,02 M€ correspond au coût de fonctionnement courant associé au transfert des agents mis à disposition par le ministère des solidarités et de la santé auprès du secrétariat général du comité interministériel du handicap placé auprès du premier ministre. 5 Transfert notamment vers le programme 333-Moyens mutualisés des administrations déconcentrées au titre de l’intégration des équipes informatiques des directions régionales et départementales de la jeunesse, du sport et de la cohésion sociale au sein des services interministériels départementaux des systèmes d’information et de communication.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - L’évolution du mode de financement du dispositif de médiation relatif à la qualité de vie au travail en milieu hospitalier, auparavant pris en charge par l’assurance-maladie et désormais mis en œuvre par les ARS dans le cadre de leur subvention pour charges de service public financée sur le programme 124 (2,37 M€ en AE/CP) ;
 - La couverture par le programme 124 d’une fraction des dépenses liées au Service public d’information en santé (SPIS), notamment une subvention à l’Agence des systèmes d’information partagés (ASIP), en partie financées en 2018 par des crédits d’assurance maladie (2,3 M€ en AE/CP) ;
@@ -277,7 +264,6 @@ La mission Solidarité fait l’objet d’une NEB « prioritaire » selon les te
 6 Le montant inscrit en LFI 2017 pour la prime d’activité était ainsi inférieur à l’exécution 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 15 -->
 
 ###### Sur le programme 157 :
 
@@ -290,7 +276,6 @@ Les deux tableaux ci-dessous illustrent le fait que pour la première fois, les 
 7 Pour l’AAH comme la prime d’activité, l’État rembourse à la CNAF et à la CCMSA les prestations servies avec un décalage d’un mois, ce qui explique un léger décalage entre le montant des décaissements et les montants inscrits au budget de l’Etat. 8 Repenser les minima sociaux – avril 2016 https://www.ladocumentationfrancaise.fr/var/storage/rapports-publics/164000239.pdf
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### calendrier actuel contraint le gouvernement, s’il souhaite les prendre en compte, à procéder par amendement, - comme il l’a fait du reste en 2018 pour la prime d’activité.
 
@@ -329,7 +314,6 @@ Les deux tableaux ci-dessous illustrent le fait que pour la première fois, les 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 17 -->
 
 Recommandation n°1 : Prendre en compte les prévisions de consommation les plus récentes pour la budgétisation en LFI des dépenses de la prime d’activité (recommandation reformulée)
 
@@ -351,7 +335,6 @@ Recommandation n°1 : Prendre en compte les prévisions de consommation les plus
 9 Les droits sont ouverts au 1er septembre mais le versement intervient au 1er octobre.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### Des économies sur les programme 124, 157 et 304 dont les principales sont détaillées ci-dessous :
 
@@ -366,7 +349,6 @@ Le contrôleur budgétaire et comptable ministériel auprès des services du pre
 10 Les couples de bénéficiaires de l’AAH en couple représentent un quart des allocataires. 11 À compter de 2019, sont fusionnés le complément de ressources et la majoration pour la vie autonome, qui permettent de compléter l’AAH pour une personne bénéficiant d’un taux d’incapacité permanente ≥ 80 % et percevant une AAH à taux plein, qui vit dans un logement indépendant sans percevoir de revenus d’activité professionnelle. 12 La baisse des cotisations sociales a pour effet d’augmenter le revenu professionnel des personnes en emploi et donc de diminuer le montant dû au titre de la prime d’activité.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 19 -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -383,7 +365,6 @@ Les crédits consommés en 2018 pour les quatre programmes de la mission s’él
 13 Ouverture de 260,47 M€ en AE et 261,45 M€ en CP sur le programme 304 et annulation de 12,91 M€ en AE et 13,13 M€ en CP sur le programme 124. 14 Les crédits ouverts en LFR l’ont finalement été en totalité sur la prime d’activité, alors que le PLFR prévoyait initialement aussi des ouvertures de crédits pour les mesures d’aide sociale à l’enfance et en faveur des mineurs non accompagnés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### ‐ Des mouvements en gestion limités à 14,9 M€.
 
@@ -400,7 +381,6 @@ Comme les années précédentes, des exonérations partielles de mise en réserv
 15 Hors titre 2, 9 754 € ont été dégelés pour exonérer de réserve les crédits de formation rattachés au grand plan d’investissement dans les compétences. 16 Les frais de gestion de la GRTH font l’objet d’un déport de gel (programme 157) ; les cinq instituts nationaux de jeunes sourds/aveugles bénéficient d’un taux de 0,5 % car leurs subventions couvrent la rémunération des personnels enseignants des cinq instituts ; il en va de même pour les subventions à l’AFA et à FranceAgriMer (programme 304) au titre des dépenses de personnel.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 21 -->
 
 <!-- tableau id=p021-t206 pages=21 -->
 - **Titre** : Tableau n° 4 : Mise en réserve en gestion 2018 des quatre programmes de la mission (M€)
@@ -432,7 +412,6 @@ La mission Solidarité a bénéficié, comme tous les ans, mais dans une plus fa
 17 Ainsi, 1,5 M€ d’AE et 1,8 M€ de CP ont été reportés pour financer les moyens de fonctionnement du Haut-commissariat à la réforme des retraites, non financés en LFI 2017 et 2018.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Le tableau ci-dessous résume les ouvertures de crédits sur les cinq dernières années pour les programmes 304 et 157, seuls programmes concernés par des ouvertures en fin de gestion :
 
@@ -461,7 +440,6 @@ En LFI 2018, les crédits correspondant au transfert du programme 155 vers le pr
 18 Transfert de 173 000 € en AE/CP (décret n°2018-1086) en provenance du programme 219 pour financer la communication autour de la fête du sport ainsi que des projets informatiques liés à la direction des sports ; transfert de 335 181 en AE/CP (décret n° 2018-663) en provenance du programme 148 pour financer l’apprentissage dans la fonction publique de l’État. 19 Transfert de 576 911 € en AE et 1 091 913 € (décret n°2018-976) vers le programme 333 relatif à l’expérimentation « Martinique au périmètre 333 » ; transfert de 526 927 € en AE et 174 315 € en CP vers le programme 129 et 352 612 € en AE/CP vers le programme 217 pour financer les refacturations de prestations informatiques interministérielles (décret n° 2018-976) ; 53 477 € en AE/CP (décret n° 2018-1078) relatif à l’organisation des assises de l’outre-mer et 349 951€ en AE/CP (décret n° 2018-973) vers le programme 101 destiné au financement du dispositif « téléphone grave danger » dont la gestion est confiée au ministère de la justice.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 23 -->
 
 Aucun mouvement de fongibilité au sein du titre 2 entre crédits CAS Pensions et hors CAS n’est intervenu sur le programme 124. Il n’a été procédé à aucun mouvement de fongibilité asymétrique des crédits du titre II vers les autres titres sur ce programme.
 
@@ -480,7 +458,6 @@ Source : Cour des comptes à partir des extractions Chorus du 27/03/2019
 92,4 % des crédits consommés en 2018 sont des crédits de titre VI, soit quasiment le même pourcentage que les années précédentes. Ils représentent un total de 18 337,54 M€, dont 57,1 % relèvent du programme 157 – Handicap et dépendance (la part du programme 157 est en baisse depuis 2016 en raison de la monté en charge de la prime d’activité sur le programme 304).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t145 pages=24 -->
 |  |
@@ -496,7 +473,6 @@ Source : Cour des comptes
 Globalement, les dépenses des quatre programmes de la mission progressent de 4,4 % entre 2017 et 2018. La hausse la plus forte concerne le programme 137 (+30,4 %) devant le programme 304, dont les dépenses sont fortement liées à la dynamique de la prime d’activité.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 25 -->
 
 ###### 1.3.1.1 Les emplois et les dépenses de personnel
 
@@ -559,7 +535,6 @@ Le plafond d’emplois voté en LFI 2018 est fixé à 9 938 ETPT soit -287 par r
 20 Il s’agit du transfert en gestion de + 33 ETPT au titre des délégués du préfet dans les quartiers prioritaires de la politique de la ville et -4 ETPT au titre de la délégation interministérielle aux jeux olympiques et paralympiques.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t206 pages=26 -->
 - **Titre** : Tableau n° 6 : Évolution du plafond d’emplois et de son exécution entre 2015 et 2018
@@ -586,7 +561,6 @@ Le PLF 2019 prévoit un plafond d’emploi de 9 524 ETPT, ce qui représente une
 ###### Le schéma d’emploi 2018 a été respecté grâce à un plus grand nombre de sorties que d’entrées (-140 et +138).
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 27 -->
 
 <!-- tableau id=p027-t193 pages=27 -->
 - **Titre** : Tableau n° 7 :  Le schéma d’emplois 2015-2018
@@ -620,7 +594,6 @@ Les dépenses de personnel (titre II) au titre de l’année 2018 s’élèvent 
 21 Le rétablissement de crédits a pour objet d'annuler une dépense sur le programme qui a supporté la dépense initiale et a pour effet de reconstituer des crédits budgétaires disponibles pour engager et payer à hauteur des remboursements obtenus. Sauf dérogation du ministre chargé du budget, il s'exécute sur l'imputation budgétaire et comptable de la dépense initiale (source : arrêté du 19 juillet 2013 pris en application de l'article 17-IV de la loi organique n° 2001-692 du 1er août 2001 modifiée relative aux lois de finances).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Les éléments relatifs à la décomposition de l’évolution de la masse salariale pour 2018 transmis par le ministère des affaires sociales sont détaillés dans le tableau ci-dessous :
 
@@ -653,7 +626,6 @@ Les dépenses de personnel (titre II) au titre de l’année 2018 s’élèvent 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 29 -->
 
 L’évolution de la consommation des crédits de titre II hors CAS Pensions constatée entre 2017 et 2018 s’explique notamment par l’impact du schéma d’emploi (-6,3 M€), l’écart de GVT solde, et les rétablissements de crédits intervenus en 2018 (5,6 M€).
 
@@ -680,7 +652,6 @@ Les subventions pour charges de service public versées aux opérateurs rattach�
 22 Dépenses de fonctionnement autres que de personnel
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t206 pages=30 -->
 - **Titre** : Tableau n° 11 :  Exécution des dépenses de fonctionnement (catégorie 31) du programme 124
@@ -706,7 +677,6 @@ Les dépenses immobilières recouvrent à la fois les dépenses liées aux loyer
 ###### L’augmentation des dépenses relatives aux systèmes d’information s’explique par le financement des investissements nécessaires à la mise en sécurité des serveurs du ministère.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 31 -->
 
 Les dépenses de communication progressent de 40,1 % en CP entre 201723 et 2018 car l’année 2017 était une année électorale au cours de laquelle les dépenses de communication étaient limitées. Elles recouvrent trois catégories de dépenses : les prestations venant à l’appui de l’activité des services (près de 50%), la conception et réalisation de campagnes nationales d’information (30 %) et l’organisation de manifestations publiques (20%).
 
@@ -723,7 +693,6 @@ Les dépenses d’intervention de la mission Solidarité s’élèvent à 18 337
 23 Elles s’élevaient à 5 M€ en 2016 (CP).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t145 pages=32 -->
 |  |
@@ -741,7 +710,6 @@ Deux dispositifs dominent en montant les dépenses d’intervention, l’allocat
 ###### Les dépenses de guichet, représentant 99,1% des dépenses d’intervention, ne laissent pratiquement aucune marge de manœuvre en gestion au responsable de programme.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 33 -->
 
 ### 1.4 Perspectives associées à la trajectoire budgétaire
 
@@ -770,7 +738,6 @@ Les reports de 2018 sur 2019 s’élèvent théoriquement à 79,9 M€ en AE et 
 ###### Les charges à payer sont en baisse de 8,6 % entre 2017 et 2018. Leur montant élevé s’explique par le fait que le versement de la prime d’activité et de l’allocation adulte handicapé s’effectue non en fin de mois mais au début du mois suivant (le mois de décembre 2018, versé en janvier 2019, est comptabilisé en charges à payer).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ##### 1.4.2 La soutenabilité budgétaire à moyen terme : des restes à payer concentrés sur le programme support
 
@@ -803,7 +770,6 @@ Les restes à payer sur la mission Solidarité sont essentiellement concentrés 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 35 -->
 
 ###### La loi de programmation des finances publiques 2018-2022 définit pour chaque mission une trajectoire pluriannuelle des dépenses de l’État.
 
@@ -820,7 +786,6 @@ Suite au conflit social de la fin 2018, et malgré l’augmentation de la norme 
 La part relative des dépenses budgétaires et fiscale s’est profondément modifiée sur la période : en cinq ans, les dépenses budgétaires de la mission ont augmenté de 53,4 % tandis que les dépenses fiscales progressaient de 7,6 %. Ainsi, alors que les montants des dépenses budgétaires et fiscales étaient quasi-équivalents en 2014 (aux environ de 13 Md€), en 2018 les dépenses budgétaires sont supérieures de 5,5 Md€ aux dépenses fiscales, comme le montre le graphique ci-dessous.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 9 : Évolution des dépenses budgétaires24 et fiscales25 depuis 2014 (en M€)
 
@@ -839,7 +804,6 @@ Source : Cour des comptes (à partir des RAP, PAP 2019 et de Chorus)
 24 Pour établir les dépenses à périmètre constant au format 2018, les dépenses relatives aux ESAT et au fonctionnement des MDPH ont été retranchées des dépenses du programme 157 et les dépenses relatives au FNSA ont été ajoutées aux dépenses du programme 304. 25 Pour les dépenses fiscales, il s’agit des dépenses réalisées pour la période 2014-2017 et des dernières prévisions de dépenses pour 2018 figurant au PAP 2019.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 37 -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -860,7 +824,6 @@ La prime d’activité est un complément de revenu mensuel destiné aux travail
 26 Aide alimentaire (action 14), qualification en travail social (action 15), protection juridique des majeurs (action 16), protection et accompagnement des enfants, des jeunes et des familles vulnérables (action 17), aide à la réinsertion familiale et sociale des anciens migrants dans leur pays d’origine – ARFS (action 18).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Modalités de calcul de la prime d’activité27
 
@@ -887,7 +850,6 @@ Le PLF 2018 estimait les dépenses pour la prime d’activité à 5 140 M€, en
 27 Avant les mesures de revalorisation prises en décembre 2018.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 39 -->
 
 La prévision suivante de la CNAF, intervenue en octobre 2017, s’élevait en revanche à 5,56 Md€. La LFI a par conséquent relevé le niveau de dépenses de la prime d’activité à 5 379,6 M€, afin de tenir compte de ces nouvelles prévisions de la CNAF (« rebasage technique » par un amendement de l’Assemblée nationale comme expliqué plus haut). La recommandation n°1 de la NEB 2017 (« prendre en compte les prévisions de consommation les plus récentes pour la budgétisation en LFI des dépenses de la prime d’activité et de l’allocation aux adultes handicapés ») est donc mise en œuvre de manière incomplète en ce qui concerne la prime d’activité.
 
@@ -904,7 +866,6 @@ Conformément à la promesse faite pendant la campagne présidentielle, il étai
 28 Jusqu’en 2017, les frais de gestion étaient rattachés au RSA Jeunes au sein de l’action 11 suite à la suppression du FNSA; depuis le 1er janvier 2019, ils sont identifiés de manière distincte au sein de l’action 11.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Ces prévisions ont toutefois été totalement remises en cause par la réforme de la prime d’activité annoncée en décembre 2018 suite au mouvement social. Cette réforme consiste à revaloriser la bonification individuelle de 90 € dès 2019 et à modifier les seuils de revenus d’activité conditionnant l’éligibilité à cette bonification. Ces mesures conduisent donc d’une part, à augmenter le montant de la prime d’activité pour les bénéficiaires actuels de la prestation et d’autre part, à ouvrir des droits à de nouveaux bénéficiaires (3,8 millions de bénéficiaires attendus en 2019 contre 2,8 millions en 2018). Le coût de la revalorisation de 90 € du bonus individuel est estimé à 2 800 M€ en 2019 selon la DGCS. Cette estimation repose sur une hypothèse de taux de recours à la prestation de 85 % en masse financière. Au total, la prévision de dépenses pour 2019, frais de gestion compris, s’établit à 8 782 M€, ce qui correspond à une hausse considérable, de près de 57%. Ce montant a été inscrit en LFI 2019 en AE/CP.
 
@@ -921,7 +882,6 @@ Le décret n° 2016-840 du 24 juin 2016 pris en application de cette loi précis
 29 Chiffres 2018 en attente. 30 Créé par l’article 27 de la loi du 5 mars 2007 réformant la protection de l’enfance.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 41 -->
 
 ###### dès lors que le département atteste de la durée de l’accueil provisoire d’urgence. Le décret de 2016 étend ces dispositions à l’outre-mer.
 
@@ -938,7 +898,6 @@ Les réformes intervenues récemment soulèvent des interrogations quant à la c
 31 Rapport du 15 février 2018 remis conjointement par l’ADF, l’inspection générale des affaires sociales, l’inspection générale de l’administration et l’inspection générale de la justice. 32 Le contenu de cet accord devrait être repris dans un décret en Conseil d’État au premier semestre 2019. 33 Arrêté du 23 juillet 2018 fixant le montant du financement exceptionnel de l'État pour la prise en charge des mineurs non accompagnés confiés à l'aide sociale à l'enfance sur décision de justice et pris en charge au 31 décembre 2017.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ###### 2.1.2.2 La consommation en 2018 et les perspectives pour 2019 : des dépenses en forte croissance
 
@@ -953,7 +912,6 @@ Le dispositif d’aide alimentaire vise à mettre à la disposition des personne
 34 Chiffres 2018 en attente. 35 Ce montant est calculé sur l’hypothèse de 40 000 personnes se déclarant MNA (et donc évaluées) et d’un taux de 56 % de mineurs parmi les personnes évaluées.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 43 -->
 
 ###### Les dépenses d’aide alimentaire se décomposent de la façon suivante :
 
@@ -970,7 +928,6 @@ La LFI 2018 prévoyait au titre de l’aide alimentaire 49,7 M€ de dépenses d
 Au total, les dépenses consacrées en 2018 à l’aide alimentaire se sont élevées à 50,24 M€ en AE et 49,27 M€ en CP, soit une hausse de 15,8 % en AE et 12,9 % en CP par rapport à 2017. Cependant, les dépenses 2018 sont en réalité en baisse par rapport à l’année 2017 : le remboursement en 2017 d’une avance consentie à FAM en 2015, d’un montant de 12,2 M€, est en effet venu réduire le niveau de l’exécution des crédits en 2017. Si l’on neutralise ce remboursement, les dépenses d’aide alimentaire diminuent de 9,6 % en AE et 11,2 % en CP, principalement en raison de la baisse de la compensation des refus d’apurement entre les deux exercices.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t206 pages=44 -->
 - **Titre** : Tableau n° 15 :  Décomposition des dépenses d’aide alimentaire (M€)
@@ -998,7 +955,6 @@ Les crédits de compensation des refus d’apurement s’élèvent en exécution
 ###### Les dépenses des campagnes FEAD 2016, 2017 et 2018 doivent faire l’objet d’appels de fonds ultérieurs, en 2019 et 2020, et seront, elles aussi impactées par des taux de correction élevés (la DGCS anticipe un
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 45 -->
 
 taux de correction d’au moins 15 % pour les campagnes 2016 et 2017 et d’environ 10% pour 2018). Des montants de 15 M€ sont à prévoir en 201936 et 2020 selon la DGCS. Pour les deux dernières campagnes (2019 et 2020), la DGCS anticipe des taux de correction plus faibles, en raison de l’adaptation récente des cahiers des charges des marchés aux exigences de l’autorité de certification (DGFIP) et de la Commission interministérielle de coordination des contrôles (CICC). Elle évalue à 8 M€ en 2021 et 2022 l’enveloppe nécessaire pour couvrir les refus d’apurement.
 
@@ -1013,7 +969,6 @@ Depuis la suppression du Fonds national des solidarités actives (FNSA) au 1er j
 36 Le montant inscrit en PLF 2019 est de 9 M€ car la sous-consommation de l’année 2018 a empêché de retenir un montant plus important dans le cadre des discussions budgétaires. La DGCS estime toutefois que le besoin pourrait effectivement se situer à 15 M€ en 2019.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Les estimations en LFI 2018 pour ces dispositifs s’élevaient à 481,1 M€. Les crédits consommés s’établissent à un niveau légèrement inférieur (479,2 M€), en baisse de 2,4 % par rapport à l’exécution 2017.
 
@@ -1043,7 +998,6 @@ Ces dispositifs sont marqués par une progression particulièrement dynamique du
 37 Il s’agit des décaissements opérés par les caisses de sécurité sociale 38 Les 0,3 % restants sont financés par les départements.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 47 -->
 
 <!-- tableau id=p047-t206 pages=47 -->
 - **Titre** : Tableau n° 17 : Nombre de mesures de protection juridique des majeurs
@@ -1077,7 +1031,6 @@ Cette quasi-stabilité s’explique par la mise en place le 1er septembre 2018 d
 ###### Le montant des crédits inscrits en LFI 2019 est de 668,3 M€, en hausse de 3 % par rapport à la LFI 2018 et de 4,4 % par rapport à l’exécution 2018.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### 2.2 Programme 157 : Handicap et dépendance
 
@@ -1094,7 +1047,6 @@ L’allocation aux adultes handicapés (AAH) est une aide financière visant à 
 39 L’action 11 (financement des maisons départementales des personnes handicapées) a disparu de la LFI 2018 en raison du transfert à la CNSA des crédits correspondants à partir du 1er janvier 2017.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 49 -->
 
 Cette dépense, de loin la plus importante en volume de la mission, connaît une dynamique très forte : son montant total est passé de 6,6 Md€ en 2010 à 9,7 Md€ en 2018, soit une hausse de 47 %. Sur la même période, le nombre de bénéficiaires a augmenté de 27 % et le montant moyen mensuel de la prestation de 17 %.
 
@@ -1123,7 +1075,6 @@ La dynamique de l’AAH appelle une réflexion sur la place des différents acte
 Ce constat est d’autant plus préoccupant que les pratiques d’attribution sont très hétérogènes d’un territoire à l’autre. Les décisions nécessitent une analyse fine de la situation du demandeur, notamment pour apprécier la notion de restriction substantielle et durable d’accès à l’emploi. L’indicateur de performance 1.2 du programme 157 porte ainsi sur la « qualité des décisions de la CDAPH des MDPH », avec deux sous-indicateurs relatifs à l’écart-type des taux départementaux d’accord respectivement pour les premières attributions et les renouvellements d’AAH. Or ces deux écarts-types augmentent sur la période 2014-2017 (+0,4 dans les deux cas), ainsi qu’exposé en détail en troisième partie (voir section 3.4.2. relative à l’analyse de la performance).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 L’État a pris des initiatives dans le but de mieux maîtriser l’évolution de la prestation mais ses marges de manœuvre sont étroites dans le cadre d’une prestation attribuée par des structures décentralisées. Le pilotage de l’AAH, lancé par la DGCS en 2010, a abouti à la constitution d’un réseau de référents AAH et à des rencontres annuelles de nombreux acteurs publics concernés par l’AAH (DGEFP, CNAF, CCMSA, CNSA notamment). Un guide pratique sur l’AAH a par ailleurs été diffusé en 2017 à l’ensemble des acteurs impliqués afin d’harmoniser les pratiques : il vise notamment à faciliter l’appréciation de la RSDAE, par des rappels juridiques, des éléments de méthode et des exemples de cas fréquemment rencontrés. Enfin, dans le but d’améliorer et d’harmoniser les processus de décision des MDPH, un projet de système d’information commun des MDPH piloté par la CNSA a été engagé en 2015. Ce projet est conduit en paliers successifs : le premier palier, qui comporte notamment le déploiement d’un tronc commun, a commencé en novembre 2018 et doit s’étendre en 2019 à l’ensemble des MDPH.
 
@@ -1136,7 +1087,6 @@ Une seconde revalorisation exceptionnelle doit intervenir au 1er novembre 2019 e
 40 Cette revalorisation légale est gelée en 2019. 41 L’AAH à taux plein correspond à l’aide touchée par un bénéficiaire sans ressources. 42 Source : note de la CNAF du 18 octobre 2018 : « Actualisation des prévisions de dépenses d’AAH à l’horizon 2022 ».
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 51 -->
 
 ###### 2.2.1.3 Une budgétisation sincère en 2018
 
@@ -1164,7 +1114,6 @@ Il conviendra de s’assurer que cet effort est poursuivi au cours des années p
 43 La note de prévision de la CNAF du 31 mai 2017 prévoyait, en encaissements-décaissements, une dépense de 9,35 Md€ pour l’AAH et ses compléments.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### 2.2.2 L’aide au poste – la garantie de rémunération des travailleurs handicapés (GRTH)
 
@@ -1181,7 +1130,6 @@ L’ASI vise à compléter les ressources des bénéficiaires d’une pension d�
 ###### Le coût de ce dispositif pour l’État s’élève à 245 M€ en 2018, un montant stable par rapport à 2017.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 53 -->
 
 ### 2.3 Programme 137 : Égalité entre les femmes et les hommes
 
@@ -1198,7 +1146,6 @@ Les principaux dispositifs d’intervention portés par le programme 137 sont le
 4444 LFI 2017 au format 2018.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Les crédits du programme 137 contribuent également à soutenir les associations favorisant la progression des trajectoires professionnelles des femmes et l’égalité professionnelle entre les femmes et les hommes.
 
@@ -1207,7 +1154,6 @@ Il convient enfin de noter que l’allocation financière d’insertion sociale 
 45 Source : avis du CBCM en date du 8 février 2018 sur la programmation 2018 du programme 137. 46 Source : Compte-rendu de gestion au 31 août 2018 des programmes 137 et 157.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 55 -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -1238,7 +1184,6 @@ Source : Cour des comptes
 47 20 sont rattachées au programme 157 et 10 au programme 304. 48 Derniers chiffrages disponibles pour 2018. Source : PLF 2019.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ##### 3.1.1 Des dépenses fiscales en augmentation de 20% en dix ans
 
@@ -1259,7 +1204,6 @@ Sur la période 2011-2017, pour l’ensemble des dépenses fiscales de la missio
 ###### Le tableau ci-dessous récapitule les chiffrages 2017 et 2018 pour les huit dépenses fiscales les plus importantes en montant rattachées à la mission.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 57 -->
 
 <!-- tableau id=p057-t206 pages=57 -->
 - **Titre** : Tableau n° 22 :  Les dépenses fiscales rattachées aux programmes 304 et 157 > 500 M€ (en M€)
@@ -1282,7 +1226,6 @@ Sur la période 2011-2017, pour l’ensemble des dépenses fiscales de la missio
 Alors que l’écart entre prévisions et exécution s’était amélioré pour l’année 2017 (23 M€ entre l’estimation initiale et l’exécution et 109 M€ entre l’estimation actualisée et l’exécution), il recommence à se creuser pour l’année 2018. Ainsi, l’écart pour l’estimation initiale en PLF 2018 et l’estimation actualisée en PLF 2019 s’élève à 465 M€ en cumulé pour les huit dépenses fiscales les plus importantes.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Pour cinq d’entre elles, la direction de la législation fiscale (DLF) indique que l’estimation 2018 a dû être revue à la hausse. En particulier, pour la plus importante dépense fiscale de la mission (n°120401 : abattement de 10 % sur le montant des pensions et des retraites), la DLF précise que « la prévision 2017 et 2018 réalisée en PLF 2018 s’appuyait sur une hypothèse de poursuite de la hausse constatée entre 2015 et 2016. Cette hypothèse ne s’est pas vérifiée : le coût de la dépense fiscale augmente de 6,6 % au lieu de 0,4 % initialement anticipé. Un tel dynamisme de la dépense n’a pu être anticipé ». De même, pour la troisième dépense fiscale la plus lourde (n°070101 : exonération de la taxe d’habitation en faveur des personnes âgées, handicapées ou de condition modeste), la DLF indique que « son impact sur 2018 (…) avait été sous-estimé ».
 
@@ -1299,7 +1242,6 @@ Sur le périmètre de dix dépenses fiscales représentant 60,8 % du montant tot
 ‐ Pour l’abattement de 10 % sur le montant des pensions et des retraites (IR ; n°120401 ; 2 480 M€ en 2008, 4 115 M€ en 2017), le montant unitaire par bénéficiaire est passé de 190 à 297 €, soit une hausse de
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 59 -->
 
 56 %, alors que le nombre de bénéficiaires n’a progressé que de 6 % sur la même période ; ‐ Pour le taux à 5,5 % pour la fourniture de logement et de nourriture dans les établissements d’accueil des personnes âgées et handicapées (TVA ; n° 730219 ; 340 M€ en 2008, 800 M€ en 2017), on dénombre 500 entreprises bénéficiaires de plus (+21 %), alors que le coût par entreprise augmentait de 95 % ; ‐ Pour le crédit d’impôt pour frais de garde des enfants âgés de moins de six ans (IR ; n°110203 ; 840 M€ en 2008 ; 1 200 M€ en 2017), le nombre de bénéficiaires a progressé de 15 %, passant de 1,6 million à 1,8 million sur la période (même s’il diminue de près de 65 000 bénéficiaires entre 2016 et 2017), et le coût par bénéficiaire a augmenté de 24 % ; ‐ La demi-part supplémentaire accordée aux parents isolés (IR ; n°110110 ; 390 M€ en 2008 ; 600 M€ en 2017), qui concerne 40 000 bénéficiaires de moins entre 2008 et 2017, a vu son coût unitaire augmenter de 58 % ; ‐ Pour la réduction d’impôt au titre des frais de dépendance et d’hébergement en établissement spécialisé (IR ; n° 110213 ; 140 M€ en 2008 ; 295 M€ en 2017), le nombre de bénéficiaires est passé de 298 100 en 2015 à 459 694 en 2017, soit une hausse de 54 %, et le montant unitaire par bénéficiaire a lui aussi augmenté de 37 %.
 
@@ -1314,7 +1256,6 @@ Les dépenses fiscales rattachées à la mission Solidarité ont des objectifs e
 Cette situation est particulièrement manifeste pour le programme 304 Inclusion sociale et protection des personnes, auquel sont rattachées des dépenses fiscales relevant plutôt de la politique de la famille, telle que l’exonération d’impôt sur le revenu pour les prestations familiales, dont la portée va au-delà de la lutte contre la pauvreté ou de la protection des personnes vulnérables. De la même façon, certaines dépenses fiscales rattachées au programme 157 Handicap et dépendance bénéficient en fait aux personnes âgées à revenus modestes, voire à l’ensemble des personnes retraitées, sans considération particulière liée au handicap ou à la perte d’autonomie. La DGCS reconnaît qu’« il est exact que les dépenses fiscales ne correspondent pas toujours aux objectifs assignés aux programmes budgétaires auxquels elles sont rattachées ».
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### Ces décalages traduisent l’absence d’intégration des mesures fiscales dans une politique globale et cohérente de la mission.
 
@@ -1325,7 +1266,6 @@ Si cette démarche de la DGCS doit être encouragée, il convient de relever qu�
 49 Exonération de l’aide spéciale compensatrice ou pécule de départ allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité. 50 Exonération des allocations, indemnités et prestations d’assistance et d’assurance.
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 61 -->
 
 ###### 3.1.3.2 Une inefficacité constatée pour près de la moitié des dépenses fiscales en 2011
 
@@ -1352,7 +1292,6 @@ Ces dépenses fiscales sont toutes relatives à l’impôt sur le revenu, et rat
 - Exonération de l’aide spéciale compensatrice allouée aux commerçants et artisans âgés, de condition modeste, au moment de la cessation de leur activité (n°180101) : pas d’évaluation pour 2018 (2017 exécuté 1 M€).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### 3.1.4 Un pilotage interministériel défaillant
 
@@ -1373,7 +1312,6 @@ La DGCS a demandé en conférence fiscale l’évaluation des trois dépenses fi
 51 Exonération en faveur des personnes âgées, handicapées ou de condition modeste. 52 Exonération des prestations familiales, de l’AAH ou des pensions d’orphelin, de l’aide à la famille pour l’emploi d’une assistante maternelle agréée, de l’allocation de garde d’enfant à domicile, et depuis le 1er janvier 2004, de la prestation d’accueil du jeune enfant. 53 Abattement de 10 % sur le montant des pensions (y compris les pensions alimentaires) et des retraites.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 63 -->
 
 La DGCS estime nécessaire le maintien des trois principales dépenses fiscales, dans l’attente de leur évaluation, car leur suppression entraînerait une baisse du pouvoir d’achat des retraités (dépenses fiscales n° 070101 et 120401) et dans le cas de la dépense fiscale n°120202, car « elle est un élément incontournable de la politique d’accueil du jeune enfant ».
 
@@ -1390,7 +1328,6 @@ Par ailleurs, la DGCS avait proposé, conformément aux conclusions d’une réc
 54 Mission réalisée en 2017 dans le cadre de la revue de dépenses petite enfance. 55 Le crédit d’impôt famille, prévu aux articles prévu aux articles 244 quater F et 199 ter E du CGI, vise à inciter les entreprises à réaliser des dépenses permettant à leurs salariés ayant des enfants à charge de mieux concilier leur vie professionnelle et leur vie familiale. Le taux du CIF varie en fonction de l’assiette à laquelle il s’applique, soit 50 %, soit 25 %.  Le CIF est plafonné à hauteur de 500 000 euros pour chaque entreprise.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 tenu de la progression très dynamique de cette dépense56 ; toutefois il n’a pour l’instant pas été donné suite à cette proposition en raison de la nécessité d’objectiver le montant proposé57. La DLF indique que cette proposition sera réexaminée lors de l’élaboration du PLF 2020.
 
@@ -1409,7 +1346,6 @@ Enfin, la direction du budget se déclare favorable à une évaluation approfond
 56 Son coût pour 2017 est estimé à 109 M€ pour plus de 8 500 entreprises bénéficiaires, alors qu’en 2012, il s’élevait à 45 M€ pour moins de 5 000 entreprises. 57 Le compte-rendu de la conférence fiscale indique que « des échanges seront engagés (…) pour justifier le montant de plafonnement de 10 000 € ».
 
 <!-- p. 65 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 65 -->
 
 Signe de cette absence de travail interministériel, les courriers adressés par la DGCS à la DB et à la DLF58 suite à la conférence fiscale précitée sont restés sans réponse. La DGCS y demandait notamment la tenue de réunions dès l’été 2018 afin de pouvoir rendre compte à la Cour des travaux engagés sur ce sujet. À ce jour, il n’a pas été donné suite à cette demande. La DLF indique certes que « des travaux internes ont été engagés en 2018 et seront poursuivis en 2019 afin d’élaborer une stratégie de rationalisation des dépenses fiscales » mais elle n’en précise ni le contenu ni le calendrier.
 
@@ -1428,7 +1364,6 @@ Signe de cette absence de travail interministériel, les courriers adressés par
 58 Courriers du 28 juin 2018. 59 Recommandation n°2 : « clarifier les objectifs poursuivis par les dépenses fiscales au regard de ceux assignés à la mission et les assortir d’indicateurs de performance » ; recommandation n°3 : « analyser la cohérence entre les dépenses fiscales et les interventions budgétaires de l’État, des collectivités territoriales et des régimes sociaux » ; recommandation n°4 : « effectuer une évaluation de l’efficacité et de l’efficience des trois plus importantes dépenses fiscales de la mission ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 3.2.1 Les agences régionales de santé : des moyens contraints
 
@@ -1471,7 +1406,6 @@ La subvention pour charges de service public versée aux ARS par la mission Soli
 ###### En 2017, les agences régionales de santé employaient 8 596 ETPT sous plafond. Ces effectifs sont pour environ 80 % des agents de l’État en position d’affectation et pour 20 % des agents de l’assurance maladie.
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 67 -->
 
 Le plafond d’emploi fixé dans la loi de finances 2018 pour les ARS est de 8 338 ETPT. Il résulte de l’application en année pleine du schéma d’emplois 2017 (-50 ETPT), de l’application d’un schéma d’emplois pour 2018 de -215 ETPT (-108 ETPT en 2018 et -107 en 2019) et d’une correction technique correspondant à la vacance structurelle de -100 ETPT. Ce schéma d’emplois de -215 ETPT est imputé aux seuls personnels État et aux flux d’entrées/sorties prévisionnels déclarés par les ARS. Il est ciblé principalement sur les fonctionnaires de catégorie C et les contractuels de droit public de catégorie A.
 
@@ -1486,7 +1420,6 @@ Le plafond d’emploi 2018 est exécuté à hauteur de 8 245 ETPT, contre 8 409 
 ‐ Les charges de personnel, qui baissent de 4,5 % (en raison de la réduction des effectifs) ; ‐ Les charges de fonctionnement, qui progressent de plus de 72 % entre 2017 et 2018 ; ‐ Les charges d’intervention, liées à des financements fléchés, qui augmentent depuis 2016 (elles diminuent de 12,3 % entre 2017 et 2018).
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 <!-- tableau id=p068-t194 pages=68 -->
 - **Titre** : Tableau n° 25 :  Les comptes de résultat des ARS (en K€)
@@ -1517,7 +1450,6 @@ Le fonds de roulement et la trésorerie des ARS font l’objet d’un suivi rég
 60 Les crédits du Fonds d’intervention régional (FIR), qui financent une partie importante des interventions des ARS, font l’objet d’un budget annexe et sont financés à 97 % par des crédits d’assurance maladie.
 
 <!-- p. 69 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 69 -->
 
 Le fonds de roulement estimé dans les budgets initiaux à fin 2018 était de 112,8 M€. Les comptes financiers 2018 des agences permettent de le chiffrer définitivement à 224,9 M€, dont 23,4 M€ de part « structure » et 201,5 M€ de part « intervention hors fonds d’intervention régional ». La DFAS calcule uniquement le nombre de jours de fonctionnement courant sur la part « structure » soit 11 jours (108 jours pour le fonds de roulement global). Onze ARS sur dix-sept ont un nombre de jours inférieur à cette moyenne de 11 jours.
 
@@ -1544,7 +1476,6 @@ Le niveau de trésorerie global atteint 221,6 M€ dont 65 M€ pour la part « 
 ###### Les plafonds d’emplois et la subvention pour charges de service public ont été revus à la baisse en 2018. Suite à l’absence de support législatif pour porter la fusion du GIP AFA et du GIP pour l’enfance en
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 danger61, la décision a été prise d’abandonner ce projet lancé en 201662. Un contrat de performance et d’objectifs sur la période 2019-2021 est en cours de négociation pour l’AFA. Pour sa part, le GIPED va se doter d’un projet stratégique au cours du premier semestre 2019. La subvention prévue pour 2019 s’élève à 2,2 M€ ; elle est financée sur le programme 304.
 
@@ -1565,7 +1496,6 @@ Ces fonds ne sont pas financés par des recettes affectées. Ils ne contribuent 
 [^61]: 61 Le GIP pour l’enfance en danger (GIPED) est constitué du service national d’accueil téléphonique pour l’enfance en danger et de l’observatoire national pour la protection de l’enfance. 62 Les personnels des deux GIP sont néanmoins regroupés sur le même site géographique depuis décembre 2017. 63 L’article 40 de la loi du 20/12/2014 relative à la simplification de la vie des entreprises (dite loi Mandon) et son décret d’application n° 2017-380 précisent les conditions de rédaction des conventions de mandat contraignantes (par exemple montant annuel prévisionnel de dépenses maximal, pas de financement de dépenses de personnel). La première a été conclue avec l’ASP pour le dispositif de gestion du processus de délivrance des certifications professionnelles. Une seconde a été signée en août 2018 avec la Caisse des dépôts au titre de la gestion de l’ARFS. Un projet concernant la GRTH est en cours de finalisation.
 
 <!-- p. 71 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 71 -->
 
 ###### La DGCS reconnaît que la formule extrabudgétaire de ces fonds, sans recette affectée pérenne, présente peu d’intérêt pour la gestion d’un dispositif.
 
@@ -1588,7 +1518,6 @@ Au titre de 2018, 0,38 M€ ont été dépensés, correspondant à une avance co
 La loi du 5 mars 2007 réformant la protection de l’enfance crée (article 27) le fonds national de financement de la protection de l’enfance (FNFPE) au sein de la Caisse nationale des allocations familiales. Son objet était de compenser les charges résultant pour les départements de la mise en œuvre de cette loi et de favoriser des actions entrant dans le cadre de la
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ###### réforme de la protection de l’enfance et définies par voie conventionnelle entre le fonds et ses bénéficiaires.
 
@@ -1609,7 +1538,6 @@ Ce fonds, doté en 2017 par un prélèvement sur les ressources propres de la CN
 ###### En 2019, le FAPI est à nouveau doté à hauteur de 50 M€ et a vocation à disparaître en 2020 pour intégrer le fonds de contractualisation de la stratégie pauvreté rattaché au programme 304.
 
 <!-- p. 73 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 73 -->
 
 ### 3.4 L’analyse de la performance
 
@@ -1635,7 +1563,6 @@ Ce fonds, doté en 2017 par un prélèvement sur les ressources propres de la CN
 Les seules modifications substantielles intervenues en 2018 dans la maquette de performance des programmes de la mission Solidarité concernent le programme 157. La DGCS ne finançant plus directement les MDPH, les deux sous-indicateurs relatifs au respect des délais légaux d’instruction des demandes d’AAH ont été supprimés. Selon la DGCS, le fait que leurs résultats étaient positifs depuis plusieurs années et ne constituaient donc plus un indicateur de performance a également joué dans cette suppression. On peut s’interroger sur la pertinence de cette modification au regard de la réflexion précitée sur la place de l’État dans le dispositif de pilotage de l’AAH : en supprimant deux sous-indicateurs de performance sur cette prestation, l’État se place lui-même encore un peu plus en retrait du dispositif. La dépense d’AAH est pourtant intégralement à sa charge et son pilotage constitue un enjeu majeur pour la mission. Au total, la maquette actuelle des objectifs et indicateurs du programme 157 ne paraît pas à la hauteur des enjeux budgétaires qu’il porte.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Un plus grand nombre de changements a été opéré dans la maquette 2019, principalement dans les programmes 137 et 304.
 
@@ -1648,7 +1575,6 @@ La maquette du programme 304 a elle aussi évolué, principalement dans le sens 
 64 Source : PAP 2019.
 
 <!-- p. 75 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 75 -->
 
 « améliorer le repérage des enfants en danger ou en risque de danger », il a été décidé de recentrer les indicateurs sur ceux jugés les plus pertinents. Ainsi, ont été supprimés les indicateurs suivants : « taux d’appels décrochés par le SNATED pour 100 appels » et « taux d’appels transmis aux conseils départementaux ayant donné lieu à une décision de protection de l’enfance pour 100 appels transmis ».
 
@@ -1665,7 +1591,6 @@ Enfin, les objectifs rattachés à la mission que le ministère considère comme
 65 La DFAS précise toutefois dans sa réponse que le programme 124 a conduit depuis 2015 un effort de rationalisation afin de réduire de façon significative le nombre d’objectifs et d’indicateurs sur les fonctions support. La mesure de la performance est selon elle recentrée sur les indicateurs interministériels d’efficience dans l’emploi des ressources et d’efficacité de l’action publique.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 ##### 3.4.2 L’analyse des résultats obtenus
 
@@ -1689,7 +1614,6 @@ S’agissant de l’AAH, l’indicateur de performance 1.2 du programme 157 port
 En pratique, on observe que les différences dans les taux départementaux de première attribution et de renouvellement de l’AAH augmentent sur la période étudiée. Elles semblent certes se tasser en 2018 mais les chiffres 2018 sont seulement à l’état de prévisions. La cible fixée pour 2020 se situe à 1,5. Les écarts-types effectivement observés depuis 2014 ont toujours été supérieurs à cette cible. Le PLF 2019 prévoit de l’atteindre en 2018 et en 2019 mais ces prévisions demandent à être confirmées car elles se sont souvent révélées trop optimistes par le passé.
 
 <!-- p. 77 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 77 -->
 
 S’agissant de la prime d’activité, l’objectif 1, « inciter à l’activité et au maintien dans l’emploi », est considéré par le ministère comme le plus représentatif de la mission. Il est associé à l’indicateur 1-1 « part des foyers allocataires du RSA en reprise d’activité qui accèdent à la prime d’activité et se maintiennent dans l’emploi », qui se décompose lui-même en trois sous-indicateurs. Il est proposé d’étudier ici les résultats obtenus par les deux suivants66 :
 
@@ -1713,7 +1637,6 @@ S’agissant de la prime d’activité, l’objectif 1, « inciter à l’activi
 66 L’indicateur 1-1-2 non retenu ici est relatif à la « part des couples allocataires du RSA sans emploi dont au moins un des membres accédant à la PA est une femme (en %) ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Les résultats obtenus par le sous-indicateur 1-1-1 sont stables en 2016 et 2017 et significativement inférieurs à la cible fixée pour 2020, qui apparaît ambitieuse. Selon le ministère la cible est portée à 10,5% pour tenir compte de la reprise de la conjoncture.
 
@@ -1728,7 +1651,6 @@ La DFAS considère pour le programme 124 que les indicateurs de performance part
 Le lien entre le dispositif de performance et la budgétisation est ténu. Il n’est pas évoqué par la DGCS pour les trois programmes dont elle est responsable. La DFAS précise pour sa part que les indicateurs LOLF ne sont « pas directement utilisés dans les procédures de programmation et d’exécution budgétaires » mais qu’ils peuvent constituer une « aide à la décision ».  Quant à la direction du budget, elle reconnaît que « l’ensemble des indicateurs de performance ne permettent pas chaque année de proposer des pistes de réformes structurantes », mais estime que « l’analyse des sous-jacents de leur évolution permet d’envisager des leviers d’amélioration d’efficacité de la dépense publique ».
 
 <!-- p. 79 -->
-<!-- entete-page: MISSION SOLIDARITE, INSERTION ET EGALITE DES CHANCES 79 -->
 
 ##### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

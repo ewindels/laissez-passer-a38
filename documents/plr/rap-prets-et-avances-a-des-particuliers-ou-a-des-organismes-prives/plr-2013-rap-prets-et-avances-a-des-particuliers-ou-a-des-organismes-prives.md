@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -99,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Prêts et avances à des particuliers ou à des organismes privés
 
@@ -108,7 +106,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PRÊTS ET AVANCES À DES PARTICULIERS OU À DES ORGANISMES PRIVÉS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts et avances à des particuliers ou à des organismes privés Mission PRÉSENTATION DU COMPTE PLR 2013 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -125,7 +122,6 @@ La seconde section correspond :
 - aux « Prêts à la filière automobile » (ligne de recette n° 07 et programme n° 863 qui retracent le versement et le remboursement des prêts aux constructeurs automobiles ainsi que des prêts pour le soutien à l’innovation du secteur automobile).
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2013 Prêts et avances à des particuliers ou à des organismes privés ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -150,7 +146,6 @@ La seconde section correspond :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts et avances à des particuliers ou à des organismes privés Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2013 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -175,7 +170,6 @@ Le niveau des recettes de l’action 4 est légèrement supérieur à celui init
 Le remboursement a été estimé en fonction des dispositions contractuelles des prêts consentis en 2013 et lors d’années antérieures. Ces prévisions n’intègrent ni les recettes attendues au titre du recouvrement contentieux, dépendant de l’avancement d’actions en justice difficilement prédictibles, ni les éventuels abandons de créance. Ces éléments expliquent l’écart entre la LFI et l’exécution. Ainsi, la créance détenue sur la Société nouvelle du journal L’Humanité au titre d’un prêt de 4 M€ accordé le 28 mars 2002, (réaménagé en 2009) a été abandonnée en LFR 2013.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2013 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -204,7 +198,6 @@ Le remboursement a été estimé en fonction des dispositions contractuelles des
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts et avances à des particuliers ou à des organismes privés Mission RÉCAPITULATION DES CRÉDITS PLR 2013 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -229,7 +222,6 @@ Le remboursement a été estimé en fonction des dispositions contractuelles des
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2013 Prêts et avances à des particuliers ou à des organismes privés RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -249,7 +241,6 @@ Le remboursement a été estimé en fonction des dispositions contractuelles des
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 861 -->
 
 # Prêts et avances pour le logement des agents de l’État
 
@@ -267,7 +258,6 @@ Le remboursement a été estimé en fonction des dispositions contractuelles des
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts et avances pour le logement des agents de l’État Programme n° 861 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -288,7 +278,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 ### INDICATEUR 1.1 Rapidité du traitement des dossiers de demande d’avance des agents de l’État en fonction à l’étranger pour la prise en location d’un logement
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 861 Prêts et avances pour le logement des agents de l’État 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -309,7 +298,6 @@ Le programme « Prêts et avances pour le logement des agents de l’État » pe
 Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonctions au plus tôt et dans des conditions satisfaisantes, l’État leur octroie des avances pour leur permettre d’accélérer les délais de prise en location d’un logement. La qualité du dispositif et la réalisation de son objectif (prise de fonction rapide dans de bonnes conditions) sont conditionnées par la rapidité de traitement des dossiers de demande. La mesure de la performance du dispositif, pour ses bénéficiaires, peut ainsi s’évaluer en termes de délais de traitement. La DGFiP conserve son rôle de service prescripteur mais n’effectue plus directement l’engagement et l’ordonnancement. Ces actions sont prises en charge par le centre de services partagés (CSP) de la DRESG (direction des résidents à l’étranger et des services généraux). Pour l’année 2013, le délai de traitement s’élève à 2,66 jours contre 1,2 jour en 2012. Cette légère détérioration s'explique par de fortes contraintes budgétaires dès le troisième tiers de l'exercice ; lors de cette période, avant toute mise en paiement d'avances, il était dès lors nécessaire de tenir compte des avis et ordres de priorité fixés par la Commission interministérielle chargée d'émettre un avis sur les opérations immobilières de l'État à l'étranger (CIM), au titre du traitement des différents dossiers, y compris pour les demandes qui n'étaient pas soumises de droit à avis de la CIM (inférieurs à 18 000 €).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -348,7 +336,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances pour le logement des agents de l’État 19 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -379,7 +366,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts et avances pour le logement des agents de l’État Programme n° 861 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p020-t236 pages=20 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -396,7 +382,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 (*) y.c. FDC et ADP
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 861 Prêts et avances pour le logement des agents de l’État 21 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -417,7 +402,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -440,7 +424,6 @@ Afin de permettre à ses agents affectés à l’étranger de prendre leurs fonc
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2013 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 23 -->
 
 <!-- tableau id=p023-t170 pages=23 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -476,7 +459,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts et avances pour le logement des agents de l’État Programme n° 861 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -502,7 +484,6 @@ L'article 84 de la loi de finances pour 1960 a instauré un régime d’avances 
 En 2013, 13 prêts à l'amélioration de l'habitat ont été octroyés pour un montant moyen de 1 007,25 €, et un montant total de 16 328,54 € ; contre 19 dossiers pour un montant total de 19 622,10 € en 2012 et 22 dossiers pour un montant total de 22 622,38 € en 2011. Ces résultats confirment la tendance à la baisse constante de ce dispositif et le très faible nombre de dossiers concernés.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2013 Prêts et avances pour le logement des agents de l’État JUSTIFICATION AU PREMIER EURO Programme n° 861 25 -->
 
 <!-- tableau id=p025-t147 pages=25 -->
 - **Titre** : ACTION n° 04 : Avances aux agents de l’État à l’étranger pour la prise en location d’un logement
@@ -526,7 +507,6 @@ Afin de faciliter et d’accélérer la prise de fonction des agents de l’Éta
 La hausse constatée dès le second semestre 2012 au titre des dépenses s’est maintenue en 2013. Malgré l’utilisation de reports de crédits de 2012 (8 477 €) et d’une fongibilité de 7 931 € effectuée entre l’action 2 et l’action 4, le paiement des dossiers les moins urgents a été reporté, en raison d’une insuffisance de crédits budgétaires. Par ailleurs, les difficultés de prévisions budgétaires tiennent à la spécificité de ce dispositif (forte variabilité des dossiers d’une année sur l’autre compte tenu de facteurs très difficilement anticipables : mouvements de mutations vers l’étranger, forte variabilité des loyers suivant les pays d’accueil, situation géopolitique de certains pays). La Cour des comptes avait par ailleurs formulé des recommandations récurrentes visant à réduire les crédits alloués à cette action, au regard de l’exécution des exercices précédents avant que la tendance à la baisse ne s’inverse en seconde moitié de 2012. Le nombre de dossiers présentés avant le constat de l’insuffisance de crédits est en hausse de 21 % par rapport à 2012 (62,5 % ont pu être payés) ; le montant moyen des 15 dossiers payés est de 20 854 € contre 27 729 € en 2012 ; cette baisse relative du montant moyen des dossiers s’explique par la réduction du montant de l’avance versée décidée lors de la CIM d’octobre, afin de compenser partiellement l’insuffisance de crédits. L’augmentation des besoins constatée depuis plus d’un an est donc susceptible de perdurer structurellement lors des futurs exercices. L’ouverture des crédits budgétaires à hauteur de 500 000 € en LFI 2014 a tenu compte de cette situation.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 862 -->
 
 # Prêts pour le développement économique et social
 
@@ -544,7 +524,6 @@ La hausse constatée dès le second semestre 2012 au titre des dépenses s’est
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts pour le développement économique et social Programme n° 862 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -563,7 +542,6 @@ Le programme « Prêts pour le développement économique et social » permet de
 ### INDICATEUR 1.2 Pérennité des entreprises soutenues, à n+3, mesurée par le taux de remboursement des prêts pour le développement économique et social accordés en n-3
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 862 Prêts pour le développement économique et social 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -602,7 +580,6 @@ Source des données : CODEFI et CIRI (suivi des prêts pour le développement é
 Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 génèrent un effet de levier qui permet à un euro public investi de mobiliser 4,2 € privés. Ce niveau est certes inférieur à la réalisation de 2012, mais reste élevé. Deux prêts ont été accordés en 2010 (N-3) qui ont fait l’objet d’un remboursement régulier, d’où un indicateur 1.2 atteint à 100 %, supérieur à l’objectif visé. Il n’est toutefois pas possible d’en tirer une tendance, compte tenu du très petit nombre de prêts considérés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -637,7 +614,6 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 31 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -664,7 +640,6 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts pour le développement économique et social Programme n° 862 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p032-t236 pages=32 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -681,7 +656,6 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 (*) y.c. FDC et ADP
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 862 Prêts pour le développement économique et social 33 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -710,7 +684,6 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -731,7 +704,6 @@ Dans un contexte économique dégradé, les prêts du FDES octroyés en 2012 gé
 (*) hors FDC et ADP pour les montants de la LFI Le programme a bénéficié de reports issus d’engagements antérieurs à 2013.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2013 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 35 -->
 
 <!-- tableau id=p035-t170 pages=35 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -767,14 +739,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Prêts pour le développement économique et social Programme n° 862 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le montant des restes à payer fin 2013 (3,3 M€) a vocation à être annulé. Il n’est donc pas prévu de CP 2014 sur engagements non couverts fin 2013 (donc P5 = 0).
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2013 Prêts pour le développement économique et social JUSTIFICATION AU PREMIER EURO Programme n° 862 37 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -800,7 +770,6 @@ Le montant des restes à payer fin 2013 (3,3 M€) a vocation à être annulé. 
 Les prêts du fonds de développement économique et social sont octroyés par le CIRI (Comité interministériel de restructuration industrielle) et les CODEFI (Comités départementaux d’examen des problèmes de financement des entreprises). Le CIRI et les CODEFI ont un rôle de médiation permettant d’accompagner les entreprises en difficulté dans leurs négociations financières avec leurs principaux partenaires économiques (banques, investisseurs, clients, fournisseurs, assurance-crédit…), sur la base d’un plan d’affaires crédible. Cette action de médiation forme l'activité principale du secrétariat général du CIRI et de la structure permanente des CODEFI. Mais l'octroi d'un financement public, par le biais d'un prêt pour le développement économique et social, permet dans certains cas, de trouver une solution globale de financement assurant la pérennité de l'entreprise. Le prêt n'est alors utilisé que pour finaliser un protocole d'accord avec les partenaires privés de l'entreprise. Il n’a pas vocation à se substituer aux financements bancaires mais a pour but de faciliter l’accès au crédit. Les prêts sont accordés aux mêmes conditions d’intérêt et de garanties que ceux des apporteurs de fonds privés. Le montant des AE des prêts engagés en 2013 s’élève à 22,933 M€, dont la totalité a été versée. L’écart à la prévision de la LFI s’explique par la nature difficilement prévisible des dépenses du programme. En effet, les prêts octroyés annuellement sont peu nombreux et de montants très variables (de l’ordre de 100 000 € jusqu’à plusieurs millions d’euros). Chaque demande fait l’objet d’un examen approfondi et seuls les dossiers répondant à des critères précisément définis (nécessité d’un apport public, perspectives réelles de redressement de l’entreprise, apport concomitant de fonds privés avec un effet de levier conséquent) sont retenus.
 
 <!-- p. 39 -->
-<!-- entete-page: PROGRAMME 863 -->
 
 # Prêts à la filière automobile
 
@@ -818,7 +787,6 @@ Les prêts du fonds de développement économique et social sont octroyés par l
 <!-- /sommaire -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à la filière automobile Programme n° 863 RAPPORT ANNUEL DE PERFORMANCES PLR 2013 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -839,7 +807,6 @@ Un appel à projets a permis de recueillir les demandes. Portés par des entrepr
 INDICATEUR 1.1 Effet de levier sur les capitaux privés des prêts octroyés pour le soutien à l’innovation de la filière automobile.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 863 Prêts à la filière automobile 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -866,7 +833,6 @@ Mode de calcul : Le montant des prêts octroyés est rapporté au montant des fi
 L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’a été engagé en 2013.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -901,7 +867,6 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 43 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -928,7 +893,6 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Prêts à la filière automobile Programme n° 863 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2013 -->
 
 <!-- tableau id=p044-t236 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -945,7 +909,6 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 863 Prêts à la filière automobile 45 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -966,7 +929,6 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -987,7 +949,6 @@ L’appel à projets a été clos le 31 décembre 2011. Aucun nouveau prêt n’
 (*) hors FDC et ADP pour les montants de la LFI Dans le cadre de la LFI 2013, 15 M€ issus de recettes tirées de la rémunération de la garantie accordée à PSA sont venus abonder le fonds pour financer de nouveaux prêts à la filière automobile.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 47 -->
 
 <!-- tableau id=p047-t170 pages=47 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1023,14 +984,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2013 + reports 2012 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Le solde des engagements non couverts par des paiements au 31 décembre 2013 s’élève à 101,65 M€. Il correspond à deux prêts engagés respectivement en 2011 et 2012, et dont le versement n’a pas pu être intégralement réalisé compte tenu du report de leurs investissements par les bénéficiaires, confrontés aux difficultés du marché des véhicules électriques.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2013 JUSTIFICATION AU PREMIER EURO Programme n° 863 Prêts à la filière automobile 49 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1063,7 +1022,6 @@ En 2010, quatre prêts ont été engagés pour un montant total de 161 M€. Ils
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts à la filière automobile Programme n° 863 JUSTIFICATION AU PREMIER EURO PLR 2013 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

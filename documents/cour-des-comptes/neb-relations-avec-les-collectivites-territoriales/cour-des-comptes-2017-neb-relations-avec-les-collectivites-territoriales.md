@@ -32,7 +32,6 @@ errata: []
 # 2017
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Relations avec les collectivités territoriales
 
@@ -41,7 +40,6 @@ errata: []
 ###### Programme 122 – Concours spécifiques et administration
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 3 -->
 
 ## Synthèse
 
@@ -50,12 +48,10 @@ errata: []
 ###### 1 % du budget général hors R & D
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 5 -->
 
 ###### Nombre de dépenses fiscales : 1
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 #### Les principales observations
 
@@ -72,7 +68,6 @@ La première vague des CP du fonds exceptionnel de soutien aux régions et la co
 [^1]: 1 En 2017, les transferts financiers de l’État (fiscalité transférée comprise) s’élevaient à 99,1 Md€ en loi de finances initiale. 2 3,4 Md€ en CP 2017 après 3 Md€ en 2016. 3 4,4 Md€ en 2017 après 3,7 Md€ en 2016. 4 Crédits ouverts par la loi n° 2017-1775 du 28 décembre 2017, 2ème LFR pour 2017. 5 3,4 Md€ en CP après 2,8 Md€ en 2016.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 7 -->
 
 La gestion 2017 a par ailleurs été marquée par les annulations des décrets d’avance n° 2017-1182 du 20 juillet 2017 (58,8 M€ en AE et 216,3 M€ en CP) et n° 2017-1639 du 30 novembre 2017 (48 M€ en CP, exclusivement sur des crédits gelés) tandis que la loi de finances rectificative pour 2017 ouvrait 49,9 M€ d’AE et de CP, en hors titre 2.
 
@@ -95,7 +90,6 @@ Recommandation 2 : (réitérée) Supprimer la dépense fiscale n°730220 « Taux
 Recommandation 3 : (réitérée) Regrouper les crédits de fonctionnement et d’investissement propres de la direction générale des collectivités locales au programme 216 - Conduite et pilotage des politiques de l’intérieur.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Recommandation 4 : (nouvelle) Appliquer la réserve de précaution à un périmètre pertinent au sein de la mission RCT pour ne pas avoir chaque année à décider son dégel sur les dotations juridiquement dues aux collectivités.
 
@@ -122,7 +116,6 @@ La DGCL a précisé qu’en 2018, la réserve de précaution a été abaissée �
 [^6]: 6 Référé sur les recommandations des notes d’exécution budgétaire susceptibles d’être mises en œuvre dans la prochaine loi de finances, 19 juillet 2017.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 9 -->
 
 Le périmètre de la réserve de précaution intègre donc toujours les 40 % de crédits constitutionnellement dus aux collectivités.
 
@@ -143,7 +136,6 @@ Recommandation 5 : (nouvelle) Repenser la gestion des crédits de la DGE des dé
 Recommandation 6 : (nouvelle) Compte tenu des mesures de soutien de l’investissement local par le biais des dotations d’investissement, définir des indicateurs de performance sur ces dotations afin de mesurer l’impact de cette politique.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -164,7 +156,6 @@ Introduction ...................................................................
 ###### 4.1 Le suivi des recommandations formulées au titre de 2016... 55 4.2 Récapitulatif des recommandations formulées au titre de la gestion 2017 ......................................................................... 56
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 11 -->
 
 ## Introduction
 
@@ -181,7 +172,6 @@ En 2017, deux fonds représentant respectivement 10 % et près de 5 % de la miss
 [^7]: 7 3,4 Md€ en CP sur un total de 101,1 Md€. 8 Exécution de CP en 2017. 9 Idem. 10 Doté de 450 M€ en AE et 200 M€ en CP (le solde de 250 M€ étant budgétisé en 2018). 11 Doté de 200 M€ en AE=CP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La mission poursuit deux objectifs principaux. Il s’agit, d’une part, de compenser les charges transférées dans le cadre de la décentralisation. Ainsi, les dotations générales de décentralisation et les dotations aux collectivités d’outre-mer correspondent à des obligations constitutionnelles sur lesquelles les deux ministères concernés n’ont pas de marges de manœuvre. Elles ont représenté 52,3 % des dépenses de la mission12 en 2017.
 
@@ -194,7 +184,6 @@ La diminution des concours financiers de l’État aux collectivités territoria
 [^12]: 12 DGD et dotations outre-mer, données sur la base de l’exécution 2017, en CP. 13 Enveloppe sous norme. 14 Le fonds de soutien à l’investissement local (FSIL) regroupe les crédits de la DSIL et les majorations de la DETR et de la DPV.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 13 -->
 
 # 1 LA MAITRISE DES DEPENSES
 
@@ -227,7 +216,6 @@ Trois dotations du programme 119, à savoir la dotation d’équipement des terr
 En LFI 2017, une enveloppe de 216 M€ (en AE) de la dotation de soutien à l’investissement des communes et de leurs groupements (DSIL) a été transférée du programme 119 sur le programme 112 - Impulsion et coordination de la politique d’aménagement du territoire de la mission Politique des territoires pour cofinancer les contrats de ruralité dont la création avait été annoncée à l’occasion du comité interministériel aux ruralités du 20 mai 2016.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 L’article 141 de la LFI 2017 a reconduit une dotation de soutien à l’investissement local (DSIL) d’un montant de 816 M€, dont 570 M€ portés par le programme 119 et 246 M€ par le programme 112.
 
@@ -242,7 +230,6 @@ La loi organique pour la confiance dans la vie publique17 a supprimé la pratiqu
 [^15]: 15 Convention de délégation de gestion signée par les RPRGOG de la DGCL et du CGET le 28 mars 2017. 16 BOP C 0119-03. 17 Loi organique n° 2017-1338 du 15 septembre 2017 pour la confiance dans la vie politique.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 15 -->
 
 La programmation présentée en 2017 reposait sur l’obtention de l’ensemble des reports de crédits et sur le dégel intégral de la réserve de précaution initiale (321,44 M€ en AE et 254,54 M€ en CP).
 
@@ -265,7 +252,6 @@ Le programme 119 connaît en 2017 plusieurs évolutions significatives :
 [^18]: 18 CBCM du ministère de l’intérieur, avis sur les programmes 119 et 122, 7 février 2017.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Si le rythme de consommation des dotations d’investissement a été plus dynamique qu’en 201619 et si l’on constate une meilleure exécution des dotations d'investissement comme la DETR (582,5 M€ de CP en 2016 contre près de 618 M€ de CP en 2017) et la DSIL (42,4 M€ de CP en 2016 contre 159,5 M€ en 2017), au total, sur les trois dotations d’investissement (DETR, DPV et DSIL), on relève toujours une surbudgétisation de CP en LFI au regard de l’exécution 2017, portée majoritairement par la DSIL20.
 
@@ -280,7 +266,6 @@ Selon la DGCL s’agissant des subventions d’investissement, les paiements int
 [^19]: 19 Le rythme de consommation des crédits au 31 août 2017 par rapport aux crédits disponibles s’établissait à 83 % (AE) et 79 % (CP). Ce rythme de consommation était, selon la DGCL, assez dynamique par rapport aux années antérieures (77 % et 73 % au 31/08/2016). 20 Cf. tableau n°11 page 44 du présent rapport (Crédits en AE et CP dédiés aux DETR, DPV et DSIL).
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 17 -->
 
 La direction du budget a confirmé que c’est l’analyse de surestimation des CP qui a motivé les annulations de crédits de paiement auxquels il a été procédé en gestion 2017. Un approfondissement du travail d’analyse conduit par la DGCL, partagé et contre-expertisé par la direction du budget, serait nécessaire pour affiner la programmation de la DSIL sur l’exercice en cours et les suivants.
 
@@ -291,7 +276,6 @@ S’agissant du programme 122, la budgétisation reste difficile pour les crédi
 Or, ces montants ont été sensiblement revus à la baisse par la mission conjointe d’inspection IGA-CGEDD, puisque les dégâts éligibles ont été ramenés à 37,5 M€, pour un montant final d’indemnisation s’élevant à 13,7 M€.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t194 pages=18 -->
 - **Titre** : Tableau n° 2 :  Crédits destinés aux « calamités publiques »
@@ -336,7 +320,6 @@ Or, ces montants ont été sensiblement revus à la baisse par la mission conjoi
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 19 -->
 
 ##### 1.2.1 La réserve de précaution
 
@@ -363,7 +346,6 @@ Les dotations générales de compensation de Saint-Martin, Saint-Barthélemy, de
 [^21]: 21 Mise en réserve initiale de 16,3 M€ en AE et de 13,5 M€ en CP.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Comme en 2016, l’augmentation de crédits votés en LFI sur le programme 119, notamment sur le soutien à l’investissement local, sur lequel s’applique le pourcentage uniforme de 8 % de gel sur les crédits HT2 induit l’augmentation du montant de réserve initiale à répartir entre les dotations (en AE : de 221,4 M€ en 2015 à 285,3 M€ en 2016 puis 321,4 M€ en 2017 ; en CP : de 202,6 M€ en 2015 à 216,9 M€ en 2016 puis 254,5 M€ en 2017).
 
@@ -384,7 +366,6 @@ Ces dispositions conduisent à rendre juridiquement fragile l’imputation de to
 [^22]: 22 L’article 141 de la loi de finances pour 2017 est venu modifier l’article L2334-40 régissant la DPV.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 21 -->
 
 ###### Un choix politique :
 
@@ -411,7 +392,6 @@ La réserve de précaution initiale sur le programme 119 s’élevant en 2017 à
 − 90,6 M€ en AE et en CP sur la DGD des communes « concours SCHS », soit la totalité des crédits ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 − 15,4 M€ en AE sur la DGD des communes « voirie nationale de la ville de Paris », soit la totalité des AE, gelés pour la deuxième fois seulement ;
 
@@ -432,7 +412,6 @@ Le dégel de fin de gestion intervenu en novembre 2017, à hauteur de 335,2 M€
 Il est à noter que le dégel de fin de gestion, qui a notamment concerné les crédits du programme 119, a été de nouveau tardif, puisque le tamponné de dégel n’a été signé qu’à la fin novembre 2017, deux semaines seulement avant la date de fin de gestion qui était fixée au 8 décembre 2017 pour les CP. Ce délai, sans incidence sur la fin de gestion en 2017, s’est toutefois avéré très court pour procéder à l’engagement des crédits ainsi rendus disponibles, dans la mesure où de nombreuses plateformes Chorus cessent d’accepter de nouveaux dossiers de paiement dès les premiers jours du mois de décembre.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 23 -->
 
 Ces délais réduits introduisent au niveau local un risque d’erreurs susceptibles d’influer le niveau de consommation des crédits et de provoquer des reports sur l’exercice suivant.
 
@@ -458,7 +437,6 @@ La levée intégrale du gel portant sur les DGD, par le tamponné de dégel de n
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 1.2.2 D’importants reports de crédits de 2016 sur 2017
 
@@ -481,7 +459,6 @@ En AE (hors titre 2) : 2 993 475 € dont :
 [^23]: 23 Ce transfert visait à permettre l’ajustement de la compensation due aux régions suite à la création de la redevance de quai en 2014, correspondant à la remise à niveau de la compensation en 2016 et au rattrapage des années 2014 et 2015. Ce décret ayant été publié après la fin de gestion (la date de fin de gestion concernant les AE était fixée au 9 décembre 2016), les crédits transférés ont été demandés en reports au titre de la DGD des régions (action n° 5). 24 - 143 624 € de reports, au titre de la DGD des départements, correspondant à l’ajustement des compensations de plusieurs départements au titre de transferts de services du ministère de l’environnement, de l’énergie et de la mer liées à la première décentralisation ; - 21 854 € de reports sur la DGD des régions; - 164 067 € de reports sur la DGD concours particuliers.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 25 -->
 
 - 2 905 130 € au titre de la dotation politique de la ville (DPV). Ce montant correspondait à des crédits restés sans emploi à la suite d’erreurs commises par la plateforme Chorus pour le département de Seine-Saint-Denis25.
 
@@ -494,7 +471,6 @@ En AE (hors titre 2) : 2 993 475 € dont :
 25 Au total, deux conventions concernant les communes de Sevran et Clichy-sous-Bois représentant 4 580 282 € ont été signées par le préfet de Seine-Saint-Denis au cours du mois de décembre 2016 mais n’avaient pas été engagées par la plateforme Chorus régionale d’Île-de-France avant le 31 décembre. Ces conventions ont pour objet le soutien d’actions, notamment des travaux de rénovation de bâtiments publics (écoles, salles polyvalentes, etc.), dans les quartiers prioritaires de ces deux villes qui comptent parmi les plus en difficulté du département. Des erreurs représentant un tel montant n’auraient su priver ces collectivités de crédits dont elles auraient dû bénéficier. Les crédits restés sans emploi sur l’UO du département s’élevaient seulement à 2 905 130 €, en raison de l’utilisation par la plateforme Chorus d’une partie des AE déléguées sur l’UO du département pour ré-ouvrir des engagements juridiques des exercices antérieurs clôturés par erreur. Ces 2 905 130 € ont donc été demandés en report sur 2017. Le solde sur l’engagement total des deux conventions s’élevait à 1 675 152 €. Il aurait dû faire l’objet d’un recyclage d’AE dans le cadre de la procédure des REJB au titre de l’exercice 2016. Néanmoins, cette procédure était impossible à mettre en œuvre alors que l’exercice était clos. C’est donc un mouvement de fongibilité interne, depuis la DGE des départements, qui a permis le rétablissement des engagements au titre de la DPV de la Seine-Saint-Denis. 26 Ces crédits concernaient la commune de Villecresnes et avaient déjà fait l’objet d’arrêtés d’octroi de subvention. 27 Ces crédits correspondant à des compensations de transferts de compétences, ils étaient constitutionnellement dus au titre de 2016 aux collectivités territoriales. Cette DGD permet le financement de l’élaboration de documents d’urbanisme intercommunaux, notamment les schémas de cohérence territoriale (SCOT) ainsi que le renforcement des moyens d’intervention des préfets dans le soutien aux communes et EPCI en matière d’élaboration des documents d’urbanisme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
  dans le département de Mayotte, l’empêchement du versement des crédits en raison de l’impossibilité de réunir la commission de conciliation, pour 19 145 €.
 
@@ -513,7 +489,6 @@ Par ailleurs, la sous-action « travaux divers d’intérêt local » a été mi
 [^28]: 28 Comité Interministériel de Prévention de la Délinquance et de la Radicalisation.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 27 -->
 
 Les autres crédits demandés en reports s’élèvent à 5 847 587 € en AE et 468 314 € en CP29.
 
@@ -536,7 +511,6 @@ Concernant le programme 119, le décret d’annulation à titre d’avance n° 2
 - Montant demandé en report au titre du CFL : 18 827 € en AE et CP. (Il s’agit de crédits ayant minoré le PSR de la DGF par préciput et qui n’ont pas été utilisés en 2016. Ces sommes seront utilisées par le CFL en 2018). D’autre part aux crédits de paiement demandés en report croisé avec le programme 216 (AGTE) : 449 487 € issus d’une non-consommation des crédits de paiement délégués en 2016 aux préfectures par le SG-CIPDR.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 64 M€ visés par le surgel d’avril 2017, qui portait exclusivement sur les CP de la DSIL.
 
@@ -563,7 +537,6 @@ Elles ont résulté de l’anticipation d’une moindre consommation sur la dota
 [^30]: 30 À titre de comparaison, en 2016, les annulations de crédits de la mission par décrets d’avance s’élevaient à 73,5 M€ HT2 en AE et 189,2 M€ en CP.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 29 -->
 
 (DPV). La Cour, dans le cadre des notes d’analyse de l’exécution budgétaire, déplore, chaque année, la surbudgétisation de ces dotations.
 
@@ -580,7 +553,6 @@ Concernant les CP, le ministère de l'action et des comptes publics a estimé qu
 [^31]: 31 Afin de respecter le délai légal de notification aux collectivités concernant la DETR et afin de satisfaire l'objectif gouvernemental de consommation rapide des crédits de la DSIL.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ces montants ont été déterminés sur la base d'échéanciers prenant en compte les taux de consommation en CP historiques des engagements, année après année, pour chaque millésime d'AE. Cette hausse des ouvertures de CP en LFI 2017 s'explique, ainsi, par l'augmentation progressive des engagements au titre de la DETR et de la DPV depuis 2014, et par la reconduction de la DSIL en 2017.
 
@@ -589,7 +561,6 @@ La direction du budget a considéré que la mécanique de ces échéanciers abou
 Les annulations du décret d'annulation à titre d'avance du 20 juillet 2017 ont porté sur la réserve de précaution à hauteur de 1 675 152 € en CP, sur les 209 M€ annulés au total. Ce montant de CP a concerné la DGE des départements, sur laquelle 34,2 M€ avaient été gelés par la mise en réserve initiale. Il a été imputé sur la DGE car le même montant, en AE (1 675 152 €), avait été déplacé de la DGE vers la DPV en mai 2017 par fongibilité interne, afin de compenser l'absence partielle de report des AE 2016 pour la DPV du département de la Seine-Saint-Denis qui n'avaient pas été engagés suite à une erreur de la plateforme Chorus.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 31 -->
 
 - Les annulations ont porté également sur le programme 122 pour 8,8 M€ d’AE et 7,3 M€ de CP.
 
@@ -608,7 +579,6 @@ Selon la DGCL, le ministère de l’action et des comptes publics a estimé que 
 Compte tenu du gel complémentaire en CP de 64 M€ en avril 2017 (20 % des CP ouverts en LFI au titre de la DSIL dans sa totalité), de l’annulation par le décret d'avance du 20 juillet dernier de 209 M€ de CP, dont une partie sur la DSIL et d’un décret de transfert le 14 novembre 2017 de 8,3 M€ de CP de la DSIL vers le programme 122 afin de financer les demandes excédentaires en CP sur les calamités publiques, et au vu des 32 Voir supra. En AE, l’annulation de crédits d’un montant de 8,8 M€ sur la ligne « dotation de solidarité » a porté sur le surgel de 11,6 M€. Au 31 août, le surgel s’élevait donc à 2 886 134 €. 33 L’actualisation, au début de l’année 2017, des échéanciers utilisés pour déterminer les besoins en CP sur la ligne « travaux divers d’intérêt local » a permis d’identifier un sur calibrage des ouvertures demandées en loi de finances initiale. La ligne « travaux divers d’intérêt local » a fait l’objet d’une annulation en CP de 7,3 M€, dont les 428 865 € de réserve de précaution, les 820 000 € de surgel et 6 M€ de CP sur le solde non délégué.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 demandes de délégation de CP adressées à la DGCL par les préfectures de région (responsables d'UO), il était impératif selon le responsable de programme de ne pas faire peser d’annulations complémentaires sur les crédits non gelés.
 
@@ -629,7 +599,6 @@ Concernant la DGD des régions de droit commun, le décret n° 2017-680 du 28 av
 [^34]: 34 Voir infra sur le fonds d’urgence pour les départements. 35 - une majoration de 345 536 € concernant la DGD affectée aux départements ; - une majoration de 195 250 € concernant la DGD affectée aux régions ; - une minoration de 121 571 € concernant les concours particuliers de la DGD.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 33 -->
 
 8,5 M€ d’AE ont par ailleurs été transférés vers la DETR et la DPV depuis le programme 122 par le décret n° 2017-1563 du 14 novembre 2017 afin de compenser la clôture erronée d’engagements juridiques de 2015 par la plateforme Chorus de l’Île-de-France.
 
@@ -652,7 +621,6 @@ Les mouvements de fongibilité interne au cours de 2017 sont intervenus de la fa
 [^36]: 36 Arrêté du 27 juillet 2017 abondant le BOP ADC du programme 122. Cette attribution de produits concerne les frais de fonctionnement du CFL (81 145 € en AE et CP) et les frais de fonctionnement de l’Observatoire des finances et de la gestion publique locale (27 500 € en AE et CP).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - en CP, la DSIL a contribué à hauteur de 15,8 M€ aux mouvements de fongibilité interne en fin de gestion afin de répondre à des demandes de délégation pour la DETR et la DPV, qui ne disposaient plus de crédits disponibles sur leur ligne suite aux annulations de juillet 2017. Le solde résiduel en CP sur les IRPM et la DTS (0,6 M€) a également permis de financer la DGE et la DPV. La DETR a donc bénéficié en fin de gestion d’un mouvement de fongibilité interne de + 14,1 M€ de CP ; pour la DPV, il s’agit de + 2,3 M€.
 
@@ -665,7 +633,6 @@ Plusieurs mouvements de fongibilité internes ont permis de financer les besoins
 - un mouvement de 21 000 € en AE=CP a été opéré depuis le BOP ADC vers la sous-action 122-01-07 « autres subventions aux collectivités territoriales ».
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 35 -->
 
 ##### 1.2.5 Une meilleure exécution des crédits en 2017
 
@@ -691,7 +658,6 @@ Par ailleurs, la dotation de soutien à l’investissement local des communes et
 [^37]: 37 Sur le programme 119, en AE, la consommation 2016 était de 3 435,4 M€.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En CP, la consommation sur le programme 119 s’est portée à 2 492 M€ en 2016, puis 2 930 M€ en 2017, soit une augmentation de 438 M€. La première vague des CP du fonds exceptionnel de soutien aux régions constituent presque la moitié de cette variation (+ 200 M€). Les CP générés par la DSIL, dans sa 2ème année d’existence en 2017, en représentent ensuite plus du quart (+ 117 M€). Des variations de consommation de CP apparaissent également pour les autres dotations d’investissement du programme 119 entre 2016 et 2017 : la DETR (+ 30 M€) et la DPV (+ 21 M€) voient leur consommation de CP augmenter suite à la montée en charge progressive de leurs engagements depuis 2014 ; la DGE des départements voit naturellement sa consommation de CP augmenter du même montant qu’en AE (+ 59 M€). De la même façon, l’exécution du BOP n° 2 suit parallèlement les mêmes augmentations qu’en AE (+ 11 M€).
 
@@ -704,7 +670,6 @@ S’il est clair que compte tenu des obligations juridiques qui incombent à l�
 [^38]: 38 La consommation des crédits s’élevait à 291,2 M€ en AE et 321,8 M€ en CP en 2016.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 37 -->
 
 <!-- tableau id=p037-t222 pages=37 -->
 - **Titre** : Tableau n° 6 :  Comparaison LPFP – exécution 2016
@@ -732,7 +697,6 @@ Le montant des restes à payer sur l’exercice 2018 constaté au terme de l’e
 L’écart très important relevé entre les données relatives aux restes à payer présentées dans le PAP 2018 et celles transmises par le RPROG dans le cadre de l’instruction de la note d’exécution budgétaire tient à une différence de comptabilisation : le PAP prend en compte les restes à payer sur 2018 au titre de tous les exercices précédents tandis que la DGCL ne mentionne que les restes à payer au titre de l’exercice 2017 sur l’exercice 2018.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Tableau n° 7 : Estimation des restes à payer sur le programme 119
 
@@ -753,7 +717,6 @@ En ce qui concerne le programme 119, le montant total des reports de 2017 sur 20
 Le DRICE de la LFI 2018 et le tableau n° 6 de programmation font état d’un mouvement attendu de report sur 2018 concernant la DGE des départements à hauteur de 301 119 € de CP. Il s’agit de crédits restés sans emploi à la fin de l’exercice 2017 en l’absence de paiement par les plateformes Chorus concernées après mandatement par les préfectures (78 718 € pour le département de la Guadeloupe, 128 980 € pour le département de l’Yonne et 93 421 € pour le département de la Nièvre).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 39 -->
 
 Sur le programme 122, le montant total des reports s’élève à 65,5 M€ en AE et 50,4 M€ en CP, dont 94 795 € (en AE=CP) au titre des fonds de concours.
 
@@ -772,7 +735,6 @@ Si traditionnellement, le 4ème trimestre de cette dotation est délégué au ni
 [^39]: 39 La fraction principale de la DGE (76 % de son montant) est déléguée par trimestre aux préfectures, en AE = CP, sur la base des dépenses éligibles à la dotation (aménagement foncier rural, etc.) engagées par les conseils départementaux (sur présentation des factures). L'État n'a pas la possibilité de piloter ou de réduire unilatéralement la dépense ; à toute facture éligible il est tenu de verser le montant prévu par le CGCT selon un taux de concours, dans une logique de guichet.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 En conséquence, concernant les dépenses éligibles au titre de 2017, seuls le 1er trimestre (21,8 M€) et une avance sur le 2ème (24,8 M€ pour des besoins totaux de 28,7 M€) ont pu être versés après le dégel de fin de gestion. Concernant la fraction principale de la DGE des départements, les restes à charges reportés d’une année sur l’autre se réduisent légèrement mais subsistent donc. En début d’exercice 2018, la notification et le paiement de la fraction principale de la DGE des départements accusent toujours plus d’un trimestre de retard anormal. Les besoins au titre des 3ème et 4ème trimestres 2017, qui seront recensés auprès des préfectures lorsque des crédits seront disponibles, constituent un nouveau report de charges significatif de 2017 sur 2018 (évalué à 63,9 M€ en AE et en CP pour le solde des trimestres 2017 : 3,9 M€ pour le solde du 2ème trimestre et deux fois 30 M€ pour les deux suivants, sur la base de la moyenne des années précédentes).
 
@@ -783,14 +745,12 @@ D’un montant de 210 M€ répartis entre les 101 départements40, la DGE, dont
 [^40]: 40 L’annexe 1 permet de constater la répartition entre les 101 départements des crédits de DGE en 2017. Compte tenu de la diversité des situations financières des départements, la question de la pertinence de verser en moyenne 2 M€ à tous les départements plutôt que de verser 20 M€ à une dizaine de départements peut légitimement se poser. La direction du budget partage cette analyse sur le risque de saupoudrage de ce dispositif et sur la réflexion nécessaire en vue de son éventuelle rénovation.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 41 -->
 
 Par conséquent, il conviendrait de repenser la gestion des crédits de la DGE des départements et de redéfinir la logique générale de répartition de cette dotation en faisant un choix clair entre une dotation sur appel à projets ou un financement globalisé sur critères.
 
 Dans sa réponse à la Cour, la DGCL a confirmé que cette dotation connait des problèmes de soutenabilité budgétaire du fait d’importants reports de charge structurels. Elle a précisé réfléchir actuellement à un projet de refonte de ce dispositif afin de le transformer en dotation de soutien à l’investissement fonctionnant suivant une logique d’appel à projets, sur le modèle de la DETR ou de la DSIL. La DGCL mentionne qu’une telle évolution permettrait en outre d’apporter une contrepartie aux départements s’engageant dans la démarche de contractualisation financière avec l’État définie à l’article 29 de la loi de programmation des finances publiques 2018-2022.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DEPENSE : DES DEPENSES D’INTERVENTION POUR LA PLUPART INELUCTABLES
 
@@ -801,7 +761,6 @@ Comme la Cour le relève depuis 2015, il conviendrait de parachever les transfer
 [^41]: 41 Les dépenses de fonctionnement (Titre 3) et d’investissement (Titre 5) de la mission sont d’un montant très limité et ne font pas l’objet d’un développement spécifique. En 2017, elles représentent respectivement 0,03 % et 0,01 % des AE consommées et 0,05 % et 0,01 % des CP consommés.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 43 -->
 
 ###### Tableau n° 9 : Répartition des dépenses d’intervention de la mission
 
@@ -828,7 +787,6 @@ Dans l’ensemble, les dépenses exceptionnelles de la mission évoluent de la m
 [^42]: 42 Le périmètre des dépenses de guichet et discrétionnaires a été modifié par rapport à 2016 : les dépenses discrétionnaires se limitent aux dotations d'investissement communales (DETR, DPV et DSIL). La DGE des départements et les petites dotations de compensation communales (DTS, IRPM et DI) sont des dépenses de guichet encadrées par la loi dans leurs montants dus et/ou dans la définition des collectivités bénéficiaires.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 <!-- tableau id=p044-t223 pages=44 -->
 - **Titre** : Tableau n° 10 : Programmation et exécution de certaines aides exceptionnelles aux collectivités territoriales sur le programme 122
@@ -855,7 +813,6 @@ Avec la dotation de soutien à l’équipement des communes et de leurs groupeme
 [^43]: 43 Dix communes d’outre-mer ont perçu 55 % des crédits de subventions exceptionnelles en 2017. 44 Lors de la création de la DSIL en 2016, le soutien de l’investissement local a été regroupé sous une seule appellation, le fonds de soutien à l’investissement local (FSIL) qui regroupe donc les crédits de la DSIL et les majorations de la DETR et de la DPV.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 45 -->
 
 Les dotations de fonctionnement qui représentaient 65 % des crédits de la mission en 2015 n’en représentent plus que 48 % en 2017 ; les dotations d’investissement passent dans le même temps de 35 % à 52 % de l’ensemble des crédits.
 
@@ -888,7 +845,6 @@ Associée à la DETR et à la DPV, autres composantes du FSIL, la DSIL devient l
 [^45]: 45 Notamment sur le périmètre de la réserve de précaution.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 En 2017, la DSIL est divisée en deux enveloppes. La première est composée de trois parts, l’une destinée aux projets à inscrire dans les contrats conclus entre l'État et les métropoles, l’autre répartie en fonction de la population des régions et la dernière prévue pour soutenir les grandes priorités d'aménagement du territoire. Une seconde enveloppe est destinée aux pôles d'équilibre territoriaux et ruraux, les EPCI à fiscalité propre et les communes.
 
@@ -913,7 +869,6 @@ Consommation/ montants disponibles 98,0% 96,8% Consommation/ crédits ouverts en
 Source : Cour des comptes d’après données DGCL
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 47 -->
 
 Comme développé supra, une convention de délégation de gestion encadre les relations entre la DGCL et le CGET pour la gestion des crédits relatifs aux pactes État-métropoles dont le positionnement a été maintenu sur le programme 119 (création d’un BOP spécifique) mais dont la gestion incombait au CGET (130 M€ en AE en ouverture de gestion). Ces modalités d'organisation des crédits ne seront pas reproduites en 2018 y compris pour la gestion des restes à payer qui seront basculés sur le BOP employé pour la DSIL de droit commun.
 
@@ -928,7 +883,6 @@ Le recensement au 31 décembre 2017 des collectivités bénéficiaires des diff�
 [^46]: 46 Non disponible au jour du dépôt du présent rapport.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Sur la base de tableaux détaillés, établis par les préfets de région, sur les projets soutenus au titre de l’exercice 2017, la DGCL a transmis à la Cour un tableau de synthèse affichant l’effet de levier de la DSIL par priorité thématique47. En l’absence de précision sur les objectifs visés par la dotation et d’analyse détaillée, il est toutefois impossible d’en tirer des conclusions.
 
@@ -949,7 +903,6 @@ Des clés de paiement sont utilisées afin de déterminer annuellement le besoin
 [^47]: 47 Annexe 5, effet de levier de la DSIL sur les projets financés par priorité thématique en 2017. 48 Le processus est précisé dans la charte de gestion du programme 119.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 49 -->
 
 Ces dotations fonctionnant selon une logique d’appel à projets, il y a nécessairement un décalage entre la consommation des AE et la montée en charge de la consommation des CP qui induit une inscription des CP à partir de l’échéancier de ces dernières et un suivi attentif de l’état d’avancement des échéanciers49 de ces dotations50.
 
@@ -966,7 +919,6 @@ Il comprend deux enveloppes, dont les montants sont répartis par décret, desti
 [^49]: 49 Les années de référence à partir desquelles sont calculées les clefs de paiement en fonction des besoins de CP des années précédentes sont 2009 pour la DPV, 2008 pour la DETR (issue de la fusion en 2011 des DGE/ DDR, pour lesquelles les données étaient recensées depuis 2008). Le modèle propre à la DDU /DPV est un peu plus complexe afin de différencier les dépenses de fonctionnement et d’investissement. Malgré des modalités de gestion sensiblement différentes, le modèle de prévision de la DETR est utilisé comme référence pour la prévision de consommation des besoins en CP de la DSIL pour laquelle la DGCL ne disposait d’aucun recul. 50 Annexe 3, rythme des CP prévisionnels pour les DETR, DPV et DSIL (PAP 2018). 51 L’exécution de cette dépense a été faite en 2017.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 170 millions d'euros ont été versés au bénéfice de 42 départements de métropole et 30 millions d'euros pour 4 départements et collectivités d'outre-mer.
 
@@ -981,7 +933,6 @@ Les critères d’éligibilité et de répartition ont été adaptés par rappor
 Il s’agit, d’une part, d’un critère fondé sur l’évolution des dépenses réelles de fonctionnement, à l’exclusion des dépenses relatives aux bénéficiaires du revenu de solidarité active (RSA), de l’allocation personnalisée d’autonomie (APA), de la prestation compensatrice du handicap (PCH) et de l’allocation compensatrice pour tierce personne (ACTP). Cette évolution, mesurée entre 2015 et 2016, doit être inférieure à 1% pour remplir cette condition. Il s’agit d’autre part d’un effort fiscal appliqué à la taxe foncière sur les propriétés bâties, qui doit être supérieur à 0,75 de l’ensemble des collectivités auxquelles s’adresse le fonds. Ces critères ont pour objectif de s’assurer que les collectivités qui seraient éligibles à cette première part, et qui présentent un taux d’épargne brute fragilisé, ont toutefois mené des efforts de gestion.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 51 -->
 
 S’agissant de la seconde part, les départements et collectivités sont reconnus éligibles s’ils disposent d’un taux d’épargne brute inférieur à 9 % (incluant le fonds versé au titre de la LFR 2016), et d’une moyenne du taux des dépenses en matière d’allocations individuelles de solidarité - regroupant l’APA, le RSA, la PCH, l’ACTP - rapporté aux dépenses réelles de fonctionnement, qui doit être supérieure à la moyenne des taux de l’ensemble des collectivités auxquelles s’adresse le fonds.
 
@@ -996,7 +947,6 @@ Le fonds exceptionnel de soutien aux régions, au Département de Mayotte et aux
 Le fonds a été doté de 450 M€ en AE en 2017, qui ont été engagés par les préfets de région. Le dispositif est organisé en deux temps concernant les CP : 200 M€ ont été prévus et ouverts en 2017, le solde des 250 M€ étant proposé à l'ouverture en 2018. Cette seconde enveloppe de 250 M€ représente un montant de dépenses maximal qui sera réparti entre les régions qui attesteront d’une progression de leurs dépenses en matière de développement économique au 31 décembre 2017.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ### 2.3 Une dépense fiscale non suivie toujours à supprimer
 
@@ -1011,7 +961,6 @@ Le comité d’évaluation des dépenses fiscales et des niches sociales avait, 
 Aucune étude ni analyse n’ayant été faite depuis lors, la Cour renouvelle la recommandation de sa suppression d’autant que son enjeu budgétaire est limité.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 53 -->
 
 # 3 LA DEMARCHE DE PERFORMANCE
 
@@ -1026,7 +975,6 @@ Pour le programme 122, l’objectif unique retenu est de « garantir un traiteme
 Le délai mesuré est celui qui sépare, d’une part, la date d’expiration du délai de deux mois, à partir de la date de l’événement climatique ou géologique, dont bénéficient les collectivités pour adresser leur demande d’indemnisation et, d’autre part, la date de la première délégation de crédits d’autorisation d’engagement. Il est prorogé, le cas échéant, à due concurrence du délai nécessaire à la mission d’évaluation, lorsqu’elle est saisie, pour établir son rapport définitif, ainsi que du délai supplémentaire nécessaire pour arbitrer le montant des subventions à attribuer aux collectivités territoriales.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Selon la DGCL, la cible de délai fixée par le secrétariat général du gouvernement aux ministères, demeure difficile à atteindre compte tenu du processus, parfois complexe, de production des décrets d’application dont plusieurs ministres peuvent être contresignataires. Il est donc difficile et assez aléatoire de s’engager sur une prévision même si l’objectif constant de la direction est de se rapprocher le plus possible du délai de six mois. En 2017, le délai de traitement52 est de huit mois.
 
@@ -1043,7 +991,6 @@ Selon la DGCL, une évaluation de la dotation politique de la ville serait en co
 [^52]: 52 Prévision actualisée à partir du PAP 2018.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 55 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -1070,7 +1017,6 @@ La DGCL a précisé qu’à compter de 2018, les échéanciers de paiement vont 
 Aucune étude n’a été effectuée sur la pertinence de la dépense fiscale qui ne fait l’objet d’aucun suivi de la part de la DGCL. Cette dernière a cependant précisé qu’un contact a été pris avec la DLF pour s’assurer que cette mesure soit mise en œuvre en 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Concernant la recommandation 3 – Refus de mise en œuvre
 
@@ -1095,14 +1041,12 @@ Recommandation 3 : (réitérée) Regrouper les crédits de fonctionnement et d�
 Recommandation 4 : (réitérée) Répartir la réserve de précaution sur un périmètre pertinent au sein de la mission RCT pour ne pas avoir chaque année à décider son dégel sur les dotations juridiquement dues aux collectivités.
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 57 -->
 
 Recommandation 5 : (nouvelle) Repenser la gestion des crédits de la DGE des départements et redéfinir la logique générale de répartition de cette dotation en faisant un choix clair entre une dotation sur appel à projets ou un financement globalisé sur critères.
 
 Recommandation 6 : (nouvelle) Compte tenu des mesures de soutien de l’investissement local par le biais des dotations d’investissement, définir des indicateurs de performance sur ces dotations afin de mesurer l’impact de cette politique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : Répartition de la DGE des départements en
 
@@ -1131,7 +1075,6 @@ Sous sa forme rénovée, la DGE des départements ne comprend donc plus aujourd�
 [^53]: 53 Articles L. 3334-10 à L. 3334-12 du CGCT. 54 Haute-Garonne. 55 Métropole de Lyon.
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 59 -->
 
 ##### Annexe n° 2 : Évolution des crédits dédiés au fonds de
 
@@ -1165,7 +1108,6 @@ Sous sa forme rénovée, la DGE des départements ne comprend donc plus aujourd�
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : Rythme des CP prévisionnels sur le FSIL
 
@@ -1176,7 +1118,6 @@ La couverture des engagements antérieurs et nouveaux en 2018 sera réalisée se
 Source : PAP 2018 mission Relations avec les collectivités territoriales
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION RELATIONS AVEC LES COLLECTIVITÉS TERRITORIALES 61 -->
 
 <!-- tableau id=p061-t225 pages=61 -->
 - **Titre** : Annexe n° 4 : Mesure de la performance
@@ -1195,7 +1136,6 @@ Source : PAP 2018 mission Relations avec les collectivités territoriales
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ##### Annexe n° 5 : Effet de levier de la DSIL sur les projets
 

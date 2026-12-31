@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Médias, livre et industries culturelles
 
@@ -107,7 +105,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -124,7 +121,6 @@ Concernant plus largement l’ensemble des industries culturelles (programme 334
 La présente mission complète en outre, à travers le programme 313 « Contribution à l’audiovisuel et à la diversité radiophonique », le financement de France Télévisions, à la suite de la réforme de l’audiovisuel public qui depuis 2009 a notamment entraîné la suppression partielle de la publicité sur les antennes du groupe, et donc une évolution importante de son modèle économique. Dans un contexte économique particulièrement difficile, le groupe France Télévisions a dû poursuivre la mise en œuvre des efforts économiques prévus par l’avenant 2013-2015 au contrat d’objectifs et de moyens (COM) 2011-2015, signé le 22 novembre 2013, tout en assurant la pleine réalisation de ses missions de service public, que cet avenant conforte par ailleurs.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 9 -->
 
 Le programme 313 comprend également une composante radiophonique avec les crédits dédiés au soutien aux radios associatives qui remplissent, tant en métropole qu’outre-mer, la mission de communication sociale de proximité que le législateur leur a reconnue.
 
@@ -157,7 +153,6 @@ L’année 2015 a vu la poursuite des grands objectifs qui avaient été identif
 [^1]: 1 À partir de 2015 en effet, les sociétés FMM et TV5 Monde sont financées intégralement sur les crédits du compte de concours financiers « Avances à l’audiovisuel public », au travers de deux programmes distincts, le programme 844 « France Médias Monde » et le programme 847 « TV5 Monde ». Les crédits alloués à la CIRT sont quant à eux rattachés au programme 334 « Livre et industries culturelles » à compter de 2016 ; aucun crédit n’a été budgété pour cette ligne de dépense en 2015, en raison de recettes exceptionnelles qui ont permis de couvrir l’intégralité des coûts annuels de fonctionnement de la société.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 La Bibliothèque publique d’information a poursuivi de son côté la préparation de son projet de rénovation avec la réalisation d’une importante étude sur les coûts du projet et divers chantiers de modernisation. La direction du Centre Pompidou a pour sa part validé le principe d’une entrée commune et précisé l’articulation entre le projet de la Bpi et le propre projet de rénovation du Centre. Les travaux de la Bpi devraient se dérouler principalement en 2018-2019.
 
@@ -184,7 +179,6 @@ L’année 2015 a par ailleurs été marquée par la mise en œuvre de la réfor
 - de recentrer la subvention sélective à l’action radiophonique sur les radios qui remplissent le mieux leur mission de communication sociale de proximité, en conditionnant son octroi à la réalisation d’actions culturelles et éducatives et d’actions en faveur de l’intégration, de la lutte contre les discriminations, de l’environnement et du développement local.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2015 BILAN DE LA PROGRAMMATION PLURIANNUELLE Médias, livre et industries culturelles Mission 11 -->
 
 ### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -203,7 +197,6 @@ S’agissant de la Bibliothèque publique d’information (Bpi), la baisse de fr
 Enfin, concernant les bibliothèques publiques, le tassement de la fréquentation doit être nuancé : si les pratiques classiques comme l’emprunt de livres régressent de façon certaine, d’autres pratiques comme la lecture sur place ou les usages de groupe se développent.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Médias, livre et industries culturelles Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2015 -->
 
 ### OBJECTIF MMA.1 (P180.2) : Veiller au maintien du pluralisme de la presse
 
@@ -230,7 +223,6 @@ Enfin, concernant les bibliothèques publiques, le tassement de la fréquentatio
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Médias, livre et industries culturelles Mission 13 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -259,7 +251,6 @@ Enfin, concernant les bibliothèques publiques, le tassement de la fréquentatio
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Médias, livre et industries culturelles Mission RÉCAPITULATION DES CRÉDITS PLR 2015 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -297,7 +288,6 @@ Enfin, concernant les bibliothèques publiques, le tassement de la fréquentatio
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2015 RÉCAPITULATION DES CRÉDITS Médias, livre et industries culturelles Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -344,7 +334,6 @@ Enfin, concernant les bibliothèques publiques, le tassement de la fréquentatio
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Médias, livre et industries culturelles Mission ANALYSE DES COÛTS PLR 2015 -->
 
 ## ANALYSE DES COÛTS
 
@@ -365,7 +354,6 @@ Au RAP 2015, les dépenses complètes de la mission « Médias, livre et industr
 Cet écart s’explique principalement par le déversement des dépenses de support regroupées exclusivement sur l’action 07 « Fonctions de soutien du ministère » du programme 224 « Transmission des savoirs et démocratisation de la culture » vers l’ensemble des actions des programmes rattachés au ministère de la culture et de la communication, soit 39,69 M€  déversés sur la mission « Médias ».
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2015 Médias, livre et industries culturelles ANALYSE DES COÛTS Mission 17 -->
 
 Il est à noter également que les programmes de la mission « Médias » bénéficient de déversements extérieurs du programme 309 « Entretien des bâtiments de l’État » (+0,21 M€) et du programme 333 « Moyens mutualisés des administrations déconcentrées » (+ 0,38M€).
 
@@ -388,7 +376,6 @@ Cet écart s’explique essentiellement par les facteurs suivants :
 - des déversements moindres à ceux prévus en LFI, notamment s’agissant du déversement en provenance du programme 224 (-4 M€).
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Médias, livre et industries culturelles Mission ANALYSE DES COÛTS PLR 2015 -->
 
 <!-- tableau id=p018-t163 pages=18 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -442,7 +429,6 @@ Ces coûts directs résultent donc des données de la comptabilité générale a
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2015 Médias, livre et industries culturelles ANALYSE DES COÛTS Mission 19 -->
 
 Les écarts entre les dépenses directes et les coûts directs ont une double origine :
 
@@ -451,7 +437,6 @@ Les écarts entre les dépenses directes et les coûts directs ont une double or
 - un second bloc est constitué par les charges non décaissables, c’est-à-dire les amortissements, les provisions et les charges à payer, qui n’apparaissent pas dans les dépenses budgétaires (dépenses directes) mais qui sont comptabilisés en charge (coûts directs). Les dépenses d’investissement (premier bloc) expliquent l’essentiel de l’écart présenté entre dépenses directes et coûts directs. Elles s’élèvent à 35,6 millions d’euros et concernent les dépenses afférentes à la Bibliothèque nationale de France (dont 13,23 millions d’euros consacrés au quadrilatère Richelieu). Le second bloc est constitué d’une part par les charges à payer et d’autre part par les provisions pour litige. Les charges à payer sont en baisse par rapport à l’année dernière puisqu’elles ne représentent plus que 2,8 millions d’euros contre 4,4 millions d’euros l’année dernière. Les provisions quant à elles sont en augmentation puisqu’elles passent de 750 000 euros à 3,25 millions d’euros du fait du recensement de deux provisions pour litige entre les fournisseurs d’accès à Internet (FAI) et l’État dans le cadre de contentieux avec la HADOPI. En outre, une partie de cet écart s’explique par une évolution à la baisse des charges du ministère vis-à-vis de l’ACCOS en ce qui concerne le dispositif des porteurs de presse (exonération de cotisations sociales accordée aux porteurs de presse et remboursées par le ministère à la sécurité sociale) pour un montant de 3,9 millions d’euros. Cette diminution a été constatée à la clôture des comptes à l’occasion des travaux de réconciliation État-sécurité sociale. Ainsi, malgré le très léger accroissement du second bloc, l’importance des dépenses d’investissement explique des dépenses directes supérieures aux coûts directs pour un montant de 38,6 millions d’Euros.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 180 -->
 
 # Presse
 
@@ -469,7 +454,6 @@ Les écarts entre les dépenses directes et les coûts directs ont une double or
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -500,7 +484,6 @@ S’appuyant sur ce rapport, une réforme des aides à la presse a été conduit
 [^2]: 2 Décision n° 84-181 DC du 14 octobre 1984.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Programme n° 180 Presse 23 -->
 
 ### portage ; affirmer la dimension sociale du soutien au secteur ; accroître la transparence des aides et la responsabilisation des éditeurs.
 
@@ -531,7 +514,6 @@ S’agissant des aides fiscales, et tout d’abord de la TVA à taux super-rédu
 - de compléter les dispositifs fiscaux de soutien à la modernisation du secteur et à sa consolidation en créant un nouveau dispositif de réduction d’impôt pour les souscriptions en numéraire des particuliers au capital des entreprises de presse (article 199 terdecies-0C du code général des impôts) et en introduisant une réduction d’impôt pour les particuliers effectuant des dons en faveur du pluralisme de la presse (« amendement Charb », consolidé à l’article 200 du CGI) ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Presse Programme n° 180 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 - de créer le statut d’entreprise solidaire de presse d’information. Ce statut permet aux entreprises de presse éditant des publications ou des services de presse en ligne d’information politique et générale et qui souhaitent affecter une part importante de leurs bénéfices au développement de l’entreprise de bénéficier d’avantages fiscaux. Charlie Hebdo est le premier titre à l’avoir adopté ;
 
@@ -562,7 +544,6 @@ En effet, l’année 2014 et le premier semestre 2015 ont été marqués par la 
 ### INDICATEUR 3.3 Développement du portage de la presse
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -614,7 +595,6 @@ Source des données : AFP
 Deux indicateurs, dont un nouveau, et trois sous-indicateurs ont été retenus pour cet objectif. Chacun de ces indicateurs doit permettre de mesurer le degré de réalisation du contrat d’objectifs et de moyens (COM) entre l’État et l’AFP. Le nouveau COM est entré en vigueur le 1er janvier 2015.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Le premier indicateur rend compte des performances commerciales de l’Agence en mesurant le développement de produits et de marchés à fort potentiel de croissance au travers de deux sous-indicateurs : le chiffre d’affaires provenant des marchés à fort potentiel de croissance et celui provenant de l’offre multimédia.
 
@@ -649,7 +629,6 @@ La moindre croissance de 2014 était due à l’impact de l’application des r�
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 27 -->
 
 Commentaires techniques
 
@@ -692,7 +671,6 @@ Source des données : Commission paritaire des publications et agences de presse
 [^44]: 44 titres de publications de périodicité au maximum mensuelle et 30 services de presse en ligne au sens de cet article 39 bis A du CGI ont été comptabilisés en 2015.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -715,7 +693,6 @@ Le troisième sous-indicateur 2.1.3, initialement rattaché à un indicateur sp�
 L’ACPM fournit une publication mensuelle des chiffres de fréquentation des sites qui permet de construire ce sous-indicateur. Une progression croissante de la fréquentation des SPEL est observée : le nombre total de visites des sites d’actualité et d’information généraliste a ainsi augmenté de 37,4 % entre 2011 et 2012, de 16,2 % entre 2012 et 2013, de 13 % entre 2013 et 2014. Ces fortes augmentations étaient liées à l’émergence de ces supports d’information. À partir de 2015, la fréquentation annuelle des sites de presse en ligne semble se stabiliser avec une progression de 0,9 % seulement. Plusieurs raisons peuvent l’expliquer : l’absence d’innovation technologique majeure récente ; les répercussions de la crise économique et le déplacement vers d’autres supports que les sites de presse en ligne proprement dits (applications...). Cette tendance d’augmentation contenue devrait se poursuivre entre 2015 et 2016, même si en 2016 la progression pourrait être plus importante du fait du contexte pré-électoral.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 29 -->
 
 En tout état de cause, la cible 2017 devrait être revue à la baisse, étant estimée maintenant autour de 13,3 milliards de visites.
 
@@ -738,7 +715,6 @@ La presse écrite tend à se développer sur internet, nouveau support de lectur
 Cette augmentation (de 20,5 % de 2014 à 2015) devrait se poursuivre et s’amplifier. En effet, le secteur apparaît dynamique, avec la création régulière de nouveaux sites d’information, tant nationale que locale. La qualification d’IPG permet en outre aux services de presse en ligne d’accéder à différentes aides directes (fonds stratégique pour le développement de la presse) ou indirectes (provision fiscale pour investissement, taux de TVA « super-réduit » de 2,1 %).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### OBJECTIF N° 3
 
@@ -786,7 +762,6 @@ Un nouveau sous-indicateur a été créé en PAP 2014, relatif au ciblage de l�
 Source des données : DGMIC
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 180 Presse 31 -->
 
 ### INDICATEUR 3.3 Développement du portage de la presse
 
@@ -827,7 +802,6 @@ L’écart avec la prévision 2015 du PAP 2016 s’explique par le fait qu’au 
 L’effet de levier de l’aide à la modernisation des diffuseurs est en légère baisse en 2015, comparativement à la tendance des dernières années (3,2 contre 3,4). Ce phénomène peut s’expliquer par la situation économique difficile à laquelle la profession doit faire face, et qui tend à limiter sa capacité d’investissement. Les diffuseurs de presse candidats à l’obtention de la subvention publique réduisent ainsi les investissements de moindre nécessité, qui n’entrent pas dans le périmètre d’éligibilité de l’aide. Ce faisant, la proportion que représente l’aide publique dans l’investissement total de modernisation de leur outil informatique ou de leur espace de vente augmente légèrement.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Presse Programme n° 180 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 Le deuxième indicateur (3.2) mesure la part des aides attribuées chaque année aux titres d’information politique et générale dans les aides à la presse. Faisant l’objet d’une adaptation constante pour donner une vue exacte de la politique de soutien à la presse, l’indicateur distingue aujourd’hui les aides directes (sous-indicateur 3.2.1) et les aides indirectes que constituent le taux « super réduit » de TVA (sous-indicateur 3.2.2) et le transport postal (sous-indicateur 3.2.3).
 
@@ -850,7 +824,6 @@ En effet, les prévisions indiquent que même si le nombre total d’exemplaires
 Dans le détail, la baisse du nombre d’exemplaires portés est due, en grande partie, à la baisse du nombre d’exemplaires collectifs (livres aux compagnies aériennes, hôtels…) portés sur la même période. En effet, en ne tenant compte que des exemplaires portés au titre d’abonnements individuels, la baisse constatée n’est que de -0,86 %.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -889,7 +862,6 @@ Dans le détail, la baisse du nombre d’exemplaires portés est due, en grande 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -920,7 +892,6 @@ Dans le détail, la baisse du nombre d’exemplaires portés est due, en grande 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -943,7 +914,6 @@ Dans le détail, la baisse du nombre d’exemplaires portés est due, en grande 
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -984,7 +954,6 @@ Dans le détail, la baisse du nombre d’exemplaires portés est due, en grande 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 180 Presse 37 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -1009,7 +978,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Presse Programme n° 180 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p038-t147 pages=38 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (1)
@@ -1022,7 +990,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 39 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1067,7 +1034,6 @@ Les reports de crédits, qui ont abondé le programme « Presse » de 11,99 M€
 - au moratoire sur les tarifs postaux de presse (2 M€ en AE/CP), - à l’aide à la modernisation des diffuseurs de presse (3 168 € en CP),
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - à l’aide au portage de la presse (0,08 M€ en AE et 1,17 M€ en CP), - à l’aide aux quotidiens nationaux d’information politique et générale à faibles ressources publicitaires (2,93 M€ en CP).
 
@@ -1102,7 +1068,6 @@ Une levée partielle mais importante de la réserve de précaution en AE et en C
 Au 31 décembre 2015, 238,92 M€ en AE avaient été consommés et 249,33 M€ en CP.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1138,7 +1103,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1185,7 +1149,6 @@ En outre, le montant estimé des CP 2016 sur engagements non couverts par des pa
 Enfin, les comités d’orientation du FSDP fin 2015 n’ont pas permis, compte tenu de leur date tardive, l’engagement des attributions retenues en 2015. L’ensemble de ces dossiers doit donc être engagé en 2016.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1223,7 +1186,6 @@ Le montant versé correspond au coût de la prestation achetée par l’État à
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Selon le même processus de distinction au sein des relations financières avec l’AFP, la seule compensation des missions d’intérêt général (MIG) peut désormais être classée dans la catégorie 62 (transferts aux entreprises).
 
@@ -1259,7 +1221,6 @@ Les dépenses de fonctionnement se décomposent comme suit :
 et du marché de contrôle déjà mentionné (55 309,50 €) ; 972 € relatif à la publication en vue d’un renouvellement de DSP, déjà mentionnée ; - 359 € relatif au remboursement, affecté à cette ligne, d’un trop-perçu pour le FSDP.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 45 -->
 
 <!-- tableau id=p045-t150 pages=45 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1294,7 +1255,6 @@ La réforme des aides à la presse annoncée par la Ministre de la culture et de
 En 2015, le niveau des crédits consommés sur cette sous-action s’est établi à 2 573 800,39 €. Il correspond, d’une part, au reliquat de la mesure d’atténuation pour la presse IPG de la sortie du moratoire en 2014 (73 800,39 €) et, d’autre part, à la seconde partie de cette mesure, au titre de 2015 (2 500 000 €). La contribution de l’État à la mesure d’atténuation en 2015 a été forfaitaire.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 - Sous action n° 1-2 : Réduction du tarif SNCF pour le transport de presse
 
@@ -1325,7 +1285,6 @@ D’autre part, 13 réseaux de portage, qu’ils soient attachés à un groupe d
 Le montant total de la dotation pour financer le fonds d’aide au portage de la presse en 2015 s’est établi à 36 M€. Un montant de 35 999 655 € en AE/CP a été finalement consommé au titre de la répartition 2015. Par ailleurs, des versements au titre de 2014 ont été effectués en 2015 sur report de crédits, pour un montant de 76 955 € en AE et 1 167 870 € en CP.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 47 -->
 
 <!-- tableau id=p047-t140 pages=47 -->
 - **Titre** : La répartition des crédits par famille de presse pour l’aide au titre de l’année 2015 se décompose comme suit :
@@ -1362,7 +1321,6 @@ L’aide aux publications nationales d’information politique et générale à 
 Les règles régissant le fonds sont fixées par le décret n° 86-616 du 12 mars 1986. Ce décret a été modifié en particulier par le décret n° 2015-1440 du 6 novembre 2015 relatif au soutien de l’État au pluralisme de la presse. Cette réforme a étendu l’aide, jusque-là réservée aux quotidiens, à toutes les publications sans distinction de périodicité (hebdomadaires, bimensuels, mensuels, bimestriels et trimestriels). Le fonds est divisé en cinq sections. La répartition des crédits entre les cinq sections est effectuée par le directeur général des médias et des industries culturelles. Cette répartition veille à assurer une dégressivité des aides attribuées à chaque entreprise au titre de la troisième et de la cinquième sections du fonds.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L’aide attribuée au titre de la 1re section du fonds bénéficie aux quotidiens répondant à certaines conditions relatives au prix de vente, à la diffusion et au tirage moyens et, enfin, au pourcentage de recettes de publicité dans leurs recettes totales (moins de 25 %).
 
@@ -1404,7 +1362,6 @@ L’aide attribuée au titre de la 1re section du fonds bénéficie aux quotidie
 L’aide attribuée au titre de la 2e section bénéficie à des quotidiens locaux qui ne sont pas éligibles à la première section notamment du fait de la part des recettes de petites annonces dans leurs recettes publicitaires totales, mais qui répondent tout de même à un certain nombre de conditions relatives au prix de vente, à la diffusion et au tirage moyens ainsi qu’au pourcentage de recettes de petites annonces dans leurs recettes publicitaires totales (moins de 15 %), et dont plus du quart de la diffusion payée est assurée par voie d’abonnement postal.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 49 -->
 
 Les crédits prévus pour financer l’aide QFRPA ont été fixés, pour 2015, à 1 400 000 € en LFI. Ils ont été consommés en totalité : 94 % des crédits (1 316 000 €) ont été alloués à la 1ère section et 6 % (84 000 €) à la 2e section. L’aide allouée aux trois principaux bénéficiaires de ce dispositif représente 40,8 % de la dotation du fonds en 2015 (43,4 % en 2014, 39,7 % en 2013, 39,6 % en 2012 et 43,3 % en 2011).
 
@@ -1441,7 +1398,6 @@ Les crédits prévus pour financer l’aide à la presse hebdomadaire régionale
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### Sous-action n° 3 : Aides à la modernisation
 
@@ -1480,7 +1436,6 @@ En 2011, dans un contexte d’aggravation de la baisse de la vente au numéro de
 Presstalis a alors entrepris d’élaborer un nouveau modèle économique et un nouveau plan de développement. Le conseil d’administration de Presstalis a ainsi adopté le 24 novembre 2011 un ambitieux plan de restructuration visant à rétablir l’équilibre financier du groupe à l’horizon 2015.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 51 -->
 
 Un premier accord cadre d’objectifs, de méthode et de moyens pour la continuité d’exploitation du groupe Presstalis a été signé le 30 juillet 2012 entre l’État, Presstalis et ses coopératives d’éditeurs. Cet accord porte sur la phase 2012-2013 du plan de restructuration de Presstalis. Un second accord cadre pour la continuité d’exploitation du groupe Presstalis dans une nouvelle organisation industrielle des messageries de presse a été signé le 5 octobre 2012 par les mêmes signataires.
 
@@ -1509,7 +1464,6 @@ Par ailleurs, la signature de cette convention a nécessité une publicité de l
 Par ailleurs, au titre de la gestion de l’aide exceptionnelle aux diffuseurs de presse instituée par le décret n° 2013-933 du 17 octobre 2013, à laquelle les diffuseurs candidats pouvaient postuler jusqu’au 30 juin 2014, un titre de perception de 551 626,20 € a été émis au bénéfice du Ministère de la culture et de la communication. En effet, après un transfert de fonds initial de 1,3 M€ versé en décembre 2013 à l’organisme gestionnaire de l’aide, l’Agence de Service et de
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Paiements (ASP), l’ensemble des subventions versées s’est élevé à 714 000 €, et les frais de gestion de l’aide par l’ASP à 34 373,80 €. Le solde de l’aide exceptionnelle a donc été reversé en 2015 au budget de l’aide aux diffuseurs.
 
@@ -1552,7 +1506,6 @@ Peuvent bénéficier des aides du fonds les projets permettant d’atteindre un 
 Le décret du 23 juin 2014 a réaffirmé la priorité au soutien à l’innovation et à la mutualisation dans le secteur de la presse. Cette priorité se concrétise dans les taux des aides du FSDP. Ainsi, pour les projets collectifs ou pour les projets représentant une innovation au regard des pratiques du secteur, le montant de la subvention accordée est fixé à 50 % maximum des dépenses éligibles (60 % pour l’avance remboursable), contre 30 % (40 %) pour les autres projets. Un projet collectif se définit comme une demande soutenue par trois entreprises éligibles (deux outre-mer).
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Programme n° 180 Presse 53 -->
 
 En 2015, les engagements et paiements réels exécutés au titre du FSDP se sont élevés respectivement à 17,6 M€ en AE et 20,4 M€ en CP, y compris le marché des experts du fonds et celui des contrôles a posteriori.
 
@@ -1602,7 +1555,6 @@ Les 4 projets liés à l’exploitation et à la gestion de la donnée (« data 
 La part des aides accordée aux dossiers de « manque à gagner à l’étranger » représente 4 % du total des aides accordées, tout en restant dans l’enveloppe de crédits dédiée à ce type de projets.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Presse Programme n° 180 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En outre, le programme 180 « Presse » a financé en 2015 deux subventions de fonctionnement spécifiques sur les crédits de la dotation du FSDP :
 
@@ -1625,7 +1577,6 @@ Il est enfin à noter que des écritures comptables correspondant à des retrait
 Il s’agit des avances remboursables du fonds stratégique pour le développement de la presse, ainsi que de l’ancien fonds SPEL dont il a pris la suite. La consommation négative affichée en AE provient des écritures comptables de régularisation prises en compte dans le calcul du montant (en 2015, le montant total des engagements juridiques s’élève à 13 517 €, celui des mouvements d’AE sur engagements juridiques d’années antérieures à - 86 245 €).
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 334 -->
 
 # Livre et industries culturelles
 
@@ -1644,7 +1595,6 @@ Il s’agit des avances remboursables du fonds stratégique pour le développeme
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1669,7 +1619,6 @@ En 2015 a également été engagé, en lien avec le Syndicat de la librairie fra
 La réforme du décret relatif aux marchés publics faisant suite à l’ordonnance du 23 juillet 2015 visant à réformer le code des marchés a permis de travailler en interministériel à une redéfinition spécifique des conditions de relèvement du seuil de procédure pour les marchés publics de livres non scolaires. Les mesures adoptées en 2015 pour l’année 2016 permettront de favoriser une meilleure prise en compte de la librairie indépendante dans les achats publics de livres.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Livre et industries culturelles Programme n° 334 57 -->
 
 La politique de modernisation du cadre normatif applicable à l’économie du livre a été également poursuivie, afin notamment de l’adapter aux enjeux du numérique, d’assurer une meilleure application des lois de régulation des prix du livre, de renforcer la transparence de la relation entre auteurs et éditeurs et d’améliorer la protection sociale des artistes auteurs.
 
@@ -1690,7 +1639,6 @@ Parallèlement à ces chantiers, la DGMIC a mené à bien, en partenariat avec d
 Afin de pallier l’insuffisance de l’offre de livres en direction des publics en situation de handicap, des mesures ont été introduites dans le projet de loi relatif à la liberté de création, à l’architecture et au patrimoine (LCAP), visant, d’une part, à introduire une définition plus souple des publics bénéficiaires de l’exception au droit d’auteur (notamment en prenant en compte des besoins des publics « DYS ») tout en laissant toute leur place aux initiatives des éditeurs pour développer une offre commerciale de livres accessibles, et, d’autre part, à élargir l’offre disponible de livres adaptés (normalisation des formats des fichiers déposés sur la plate-forme dédiée Platon de la Bibliothèque nationale de France (BnF), dépôt automatique des fichiers de livres scolaires et dépôt des fichiers d’œuvres adaptées par les structures agréées sur Platon en vue de leur mutualisation).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Livre et industries culturelles Programme n° 334 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 En matière de lecture publique, l’année 2015 a vu la poursuite de la dynamique engagée en 2014, année déclarée « Année des bibliothèques » par la ministre de la culture et de la communication.
 
@@ -1713,7 +1661,6 @@ En matière de soutien aux industries culturelles, l’année 2015 a notamment �
 ### Organisée à Paris, à la Gaîté lyrique, cette première édition a accueilli plus de mille visiteurs (principalement des entrepreneurs et étudiants) qui ont pu y trouver des informations sur les bonnes pratiques et les dispositifs de soutien
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2015 RAPPORT ANNUEL DE PERFORMANCES Livre et industries culturelles Programme n° 334 59 -->
 
 de l’entrepreneuriat culturel. La manifestation a permis de montrer que l’entrepreneuriat culturel était une thématique intéressant un large public, qui n’était plus un tabou pour les acteurs de la culture et que de nouveaux axes de réflexion pouvaient être ouverts (notamment sur la question de l’Économie sociale et solidaire). Le Forum a par ailleurs été décliné dans six villes en région (Lille, Lyon, Strasbourg, Aix-en-Provence, Montpellier et Toulouse). Ces déclinaisons ont mobilisé plusieurs centaines de personnes par région et permis des collaborations entre les acteurs locaux qui ont rarement l’occasion de travailler ensemble.
 
@@ -1740,7 +1687,6 @@ En effet, à travers cet accord, les acteurs de la filière musicale, artistes-i
 ### INDICATEUR 2.2 Part de marché des librairies indépendantes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1784,7 +1730,6 @@ Commentaires techniques
 Le périmètre du 1er sous-indicateur a été modifié dans le cadre du PAP 2015. Il retrace désormais le nombre de monographies présentes à 100 % dans la bibliothèque numérique Gallica et dans Gallica intra muros au 31 décembre de chaque année. S’il exclut les monographies simplement référencées dans Gallica sans accès direct et complet au texte (documents des éditeurs et documents moissonnés des bibliothèques partenaires), il tient compte de la diversification des modes d’enrichissement de l’offre documentaire accessible à 100 % (marchés de numérisation de la BnF financés par le CNL, production interne de la BnF sur fonds propres, programme de numérisation des indisponibles, programmes partenariaux conduits par la filiale BnF-Partenariats). Les valeurs 2013 et 2014 actualisées au regard de ce nouveau périmètre sont respectivement les suivantes : 292 571 et 329 475. De même, le mode de comptage des monographies a été affiné avec la mise en place du nouveau moteur de recherche de Gallica : désormais les œuvres publiées en plusieurs volumes sont décomptées pour une seule monographie et non plus pour autant de volumes.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 61 -->
 
 Le 2ème sous-indicateur retrace le délai médian entre la date de réception de l’ouvrage en dépôt légal et la date d’affichage de la notice dans le catalogue général des imprimés de la BnF (l’ouvrage n’étant accessible qu’une fois signalé).
 
@@ -1807,7 +1752,6 @@ La dynamique de progression de la fréquentation enclenchée en 2015 incite la B
 Il n’en demeure pas moins que la fréquentation sur place des salles de lecture doit s’appréhender en tenant compte de la poursuite de la progression de la fréquentation en ligne des ressources de la Bibliothèque, Gallica enregistrant en 2015 près de 16 millions de visites et jusqu’à plus de 50 000 visites par jour. Il s’agit bien, pour la BnF, en œuvrant pour le développement et la modernisation des services en ligne (enrichissement de l’offre documentaire, refonte de la page d’accueil de Gallica, amélioration du moteur de recherche et du visualiseur de documents, médiation et éditorialisation des fonds en ligne…) et sur place (projet Richelieu, rénovation du Haut-de-Jardin, actualisation de la charte documentaire des acquisitions afin, notamment, de mieux tenir compte d’un environnement documentaire en mutation et d’une connaissance plus fine des pratiques et attentes des publics) de continuer à élargir ses publics tout en répondant de manière toujours plus adaptée aux attentes de ses publics naturels.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 S’agissant de la Bibliothèque publique d'information (BPI), 1 289 211 entrées ont été enregistrées au cours de l’année 2015 ; en outre, les actions culturelles menées en dehors des espaces de la bibliothèque (dont le Festival Cinéma du réel) ont attiré 36 810 visiteurs, soit une fréquentation totale de 1 326 021.Comparées à 2014, les entrées 2015 enregistrent, en chiffres bruts, une diminution de plus de 8 %. Deux raisons principales expliquent cet écart :
 
@@ -1830,7 +1774,6 @@ Enfin, concernant les bibliothèques publiques, la tendance lourde en matière d
 Le délai médian de catalogage des monographies entrées par dépôt légal s’élève quant à lui, pour l’année 2015, à 5,1 semaines. Si ce délai reste supérieur à la cible fixée à quatre semaines, il est en nette amélioration par rapport à 2014, qui avait été marquée par une interruption de la chaîne de traitement des dépôts. Grâce aux renforts en personnels dédiés et à la poursuite de la modernisation des circuits de traitement (mise en place du transfert automatisé des données bibliographiques des éditeurs, progression des déclarations via l’Extranet éditeurs, qui concernent désormais plus de la moitié des volumes déposés), les stocks de documents non catalogués ont été maintenus tout au long de l’année à des niveaux inférieurs à ceux de 2014, dans un contexte de maintien à un haut niveau de la production éditoriale collectée au titre du dépôt légal (76 300 monographies). L’objectif d’un retour à la cible d’un délai de quatre semaines, gage de l’efficacité du signalement et de la fraîcheur des informations publiées à la Bibliographie nationale, reste pertinent à l’horizon 2016.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2015 OBJECTIFS ET INDICATEURS DE PERFORMANCE Livre et industries culturelles Programme n° 334 63 -->
 
 ### OBJECTIF N° 2
 
@@ -1874,7 +1817,6 @@ Sources des données :
 Enquête TNS – Sofres réalisée auprès d’un échantillon représentatif de 3 000 individus de 15 ans et plus, interrogés trimestriellement sur le cumul de leurs achats de livres.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Livre et industries culturelles Programme n° 334 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1901,7 +1843,6 @@ S’agissant enfin de l’indicateur relatif à la part de marché des librairie
 Les données définitives concernant l’année 2015 ne seront disponibles que fin avril 2016.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1940,7 +1881,6 @@ Les données définitives concernant l’année 2015 ne seront disponibles que f
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1971,7 +1911,6 @@ Les données définitives concernant l’année 2015 ne seront disponibles que f
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 67 -->
 
 <!-- tableau id=p067-t237 pages=67 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1998,7 +1937,6 @@ Les données définitives concernant l’année 2015 ne seront disponibles que f
 (*) y.c. FDC et ADP
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Livre et industries culturelles Programme n° 334 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2039,7 +1977,6 @@ Les données définitives concernant l’année 2015 ne seront disponibles que f
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Livre et industries culturelles Programme n° 334 69 -->
 
 <!-- tableau id=p069-t138 pages=69 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2050,7 +1987,6 @@ Les données définitives concernant l’année 2015 ne seront disponibles que f
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2099,7 +2035,6 @@ Les crédits initialement inscrits dans la loi de finances pour 2015 pour le pro
 La réserve de précaution initiale constituée en 2015 sur les crédits du programme 334 s’est élevée à 11 677 688 € en AE et 11 439 839 € en CP. L’application de la réserve de précaution a limité en début d’année les montants inscrits sur le programme à 260 227 455 € en AE et 257 492 188 € en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 71 -->
 
 Les crédits de la réserve de précaution du programme 334 ont fait l’objet d’une première annulation d’un montant de 5 200 000 € en AE et CP, par décret d’avance (décret n° 2015-402 du 9 avril 2015 portant ouverture et annulation de crédits à titre d’avance) puis d’une seconde annulation de 2 200 000 € en AE et CP par décret d’annulation (décret n°2015-639 du 9 juin 2015 portant annulation de crédits). Après annulations, le montant de la réserve de précaution s’élevait à la fin du premier semestre 2015 à 4 277 688 € en AE et 4 039 839 € en CP.
 
@@ -2139,7 +2074,6 @@ Consommation 2015
 Autorisations d’engagement Crédits de paiement
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p072-t191 pages=72 -->
 - **Titre** : SUBVENTIONS AUX OPÉRATEURS
@@ -2165,7 +2099,6 @@ Autorisations d’engagement Crédits de paiement
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 73 -->
 
 <!-- tableau id=p073-t161 pages=73 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2201,7 +2134,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2246,7 +2178,6 @@ Le montant prévisionnel des CP 2016 sur engagements non couverts au 31/12/2015,
 - 0,2 M€ au titre des autres restes à payer.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 75 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2302,7 +2233,6 @@ Ces crédits sont intégrés au sein de la sous-action 3 « Développement de la
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 Les crédits dédiés à la subvention pour charges de service public attribuée à la Bibliothèque nationale de France (BnF) sont intégrés à la sous-action 1 « BnF » de l’action 1 du programme. L’écart entre la subvention effectivement versée (178,55 M€) et le montant inscrit en LFI (188,83 M€) tient, d’une part, au montant de la réserve de précaution et, d’autre part, au transfert en gestion de 5 M€ de la subvention de fonctionnement de la BnF vers celle d’investissement, correspondant à la part de subvention de fonctionnement finançant des acquisitions courantes (voir infra).
 
@@ -2338,7 +2268,6 @@ Le projet de rénovation, dont le coût total actualisé est estimé à 232,4 M�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 77 -->
 
 La livraison de la phase I du chantier, qui a connu des retards après une interruption occasionnée par la découverte d’amiante en 2012, est désormais prévue en avril 2016.
 
@@ -2378,7 +2307,6 @@ SOUS-ACTION 03 : DEVELOPPEMENT DE LA LECTURE ET DES COLLECTIONS
 Crédits centraux (0,9 M€ en AE et en CP) 1) Interventions en direction des bibliothèques territoriales (22 000 €) Les crédits alloués aux bibliothèques municipales ou intercommunales pour des acquisitions d’intérêt national, en particulier dans le cas des régions dépourvues de Fonds régionaux d’acquisition des bibliothèques (FRAB), se sont élevés à 22 000 € en 2015. Ce chiffre, en baisse par rapport aux exercices précédents, tient au nombre des demandes formulées par les bibliothèques territoriales, dans un contexte de tensions financières pour les collectivités. Par ailleurs, un retrait d’engagement sur année antérieure de 7 200 € est intervenu en fin d’exercice. À cette action directement financée sur crédits centraux s’ajoute le versement des subventions allouées au titre de l’appel à projets organisé en 2015 dans le cadre du Plan d’action pour le patrimoine écrit (PAPE) : comme les années précédentes, cette opération a été coordonnée au plan central, pour un montant de 175 000 € délégués au niveau déconcentré en cours d’année.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 #### 2) Soutien à la conservation et à la diffusion du patrimoine écrit (218 000 € en AE et en CP)
 
@@ -2411,7 +2339,6 @@ S’agissant de la sous-action 3 « Développement de la lecture et des collecti
 - le soutien au développement de la lecture et l’aide à la diffusion par les bibliothèques (emplois aidés, formation continue et insertion professionnelle, manifestations littéraires, structures régionales pour le livre).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 79 -->
 
 SOUS-ACTION 04 : EDITION, LIBRAIRIE ET PROFESSIONS DU LIVRE
 
@@ -2450,7 +2377,6 @@ Ces crédits correspondent aux subventions d’investissement respectivement ver
 S’agissant de l’écart observé entre les prévisions LFI et la consommation, il s’explique principalement par un transfert de 5 M€ de la subvention de fonctionnement de la BnF vers celle d’investissement, correspondant à la part de subvention de fonctionnement finançant des acquisitions courantes. Ce transfert a été présenté au premier budget rectificatif 2015 de l’établissement (BR1), à la suite des modifications de comptabilisation des collections physiques demandées par le commissaire aux comptes (compte financier 2014).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Livre et industries culturelles Programme n° 334 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 <!-- tableau id=p080-t175 pages=80 -->
 - **Titre** : ACTION N° 02 Industries culturelles
@@ -2500,7 +2426,6 @@ SOUS-ACTION 02 : SOUTIEN DANS LE DOMAINE DU CINEMA ET PROTECTION DU PATRIMOINE
 Les crédits déconcentrés en faveur du cinéma soutiennent les festivals et les associations de diffusion du cinéma, dans toute sa diversité, en région.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2015 JUSTIFICATION AU PREMIER EURO Livre et industries culturelles Programme n° 334 81 -->
 
 SOUS-ACTION 03 : HAUTE AUTORITÉ POUR LA DIFFUSION DES OEUVRES ET LA PROTECTION DES DROITS SUR INTERNET (HADOPI) (5,6 M€)
 
@@ -2513,7 +2438,6 @@ Après sa mise en place effective en 2010, la HADOPI a bénéficié en 2015 d’
 - réguler l’usage des mesures techniques de protection (MTP).
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 ## OPÉRATEURS
 
@@ -2559,7 +2483,6 @@ Après sa mise en place effective en 2010, la HADOPI a bénéficié en 2015 d’
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 83 -->
 
 <!-- tableau id=p083-t114 pages=83 -->
 | Intitulé de l’opérateur › ETP ETPT › Total ETP Total ETPT | Réalisation 2014 (1) › ETPT rémunérés par ce programme (2) | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › sous plafond › 2 963 2 963 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › hors plafond › 31 30 | Réalisation 2014 (1) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés › 17 17 | Prévision 2015 (3) › ETPT rémunérés par ce programme (2) | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › sous plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › hors plafond | Prévision 2015 (3) › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés | Réalisation 2015 › ETPT rémunérés par ce programme (2) | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › sous plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › hors plafond | Réalisation 2015 › ETP / ETPT rémunérés par les opérateurs › dont contrats aidés |
@@ -2609,7 +2532,6 @@ Après sa mise en place effective en 2010, la HADOPI a bénéficié en 2015 d’
 Rappel du schéma d’emplois 2015 en ETP -20
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2630,7 +2552,6 @@ La fréquentation des salles de lecture affiche une très légère progression p
 L’année 2015 affiche un bon niveau de réalisation des mécénats, partenariats et dons, qui s’élèvent à près de 4,8 M€ en tenant compte de la valorisation des opérations en nature. Plusieurs des acquisitions majeures de l’année 2015 ayant bénéficié de mécénats seront retracées dans les comptes 2016 de la Bibliothèque : l’objectif d’améliorer sur le triennal 2014/2016 le montant de mécénats levés au cours du triennal 2011/2013 est d’ores et déjà acquis. La création en 2015 d’un Fonds de dotation permettra de consolider la stratégie de mécénat de la Bibliothèque.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 85 -->
 
 Les recettes commerciales enregistrent également des résultats en progression, en particulier les services de reproduction des collections – grâce à l’important chantier de modernisation conduit ces dernières années – et les éditions.
 
@@ -2674,7 +2595,6 @@ En vue de l’application de la GBCP, la BnF a conduit une importante réorganis
 (1) voté
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p086-t144 pages=86 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2729,7 +2649,6 @@ Ce compte financier enregistre au final :
 - une augmentation sensible des ressources d’investissement (augmentation de la subvention et transfert de 5 M€ depuis le fonctionnement) et à l’inverse une diminution des emplois à hauteur de 4,3 M€.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 87 -->
 
 Concernant l'enveloppe de personnel : les crédits non consommés s’élèvent à 0,24 M€ contre 1,7 M€ au CF 2014. Cette amélioration trouve son origine dans une meilleure prévision de consommation en fin de gestion (recrutements décalés au 2ᵉ semestre) qui a abouti à ajuster les crédits à la baisse dès le BR 2 (- 0,8 M€).
 
@@ -2794,7 +2713,6 @@ En investissement, les 6,48 M€ d'autres subventions d'investissement correspon
 Les autres ressources, correspondent essentiellement à des mécénats, dons et legs (perçus ou valorisés).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 ### DÉPENSES DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2848,7 +2766,6 @@ L'augmentation importante de la consommation sur l'enveloppe d'investissement de
 L'évolution des ETPT entre 2015 et 2014 est en particulier liée à la nomination au 1er septembre 2015 de 35 magasiniers de bibliothèques issus du recrutement sans concours organisé par la BnF.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 89 -->
 
 Le taux de vacance d’emploi a été ramené à 1,95 %.
 
@@ -2892,7 +2809,6 @@ En outre, le renforcement des actions de coopération nationale s’est poursuiv
 2015 a également vu la mise en œuvre ou la consolidation de nouveaux services, notamment : le webmagazine Balises, l’application Affluences (information sur le temps d’attente pour accéder à la bibliothèque) qui confirme son succès et se développe au-delà de la Bpi, le Wifi documentaire, qui représente une avancée significative pour l’utilisation de l'offre de ressources électroniques, l’installation d’une signalétique dynamique ; progrès important pour l’accueil et l’information des publics. Enfin, l’expérimentation d’outils d'accessibilité et de médiation (table tactile pour la consultation de la presse en ligne ou les tablettes tactilo-visuelles de l'exposition Brétécher).
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 Le renouvellement des collections a pu être assuré nonobstant la défaillance d'un fournisseur de ressources électroniques fin 2014.
 
@@ -2941,7 +2857,6 @@ Conformément aux orientations ministérielles, l'année 2015 a été marquée p
 (1) voté
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 91 -->
 
 <!-- tableau id=p091-t130 pages=91 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2994,7 +2909,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p092-t138 pages=92 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3038,7 +2952,6 @@ L’établissement est doté d’un contrat de performance qui, après approbati
 - l’optimisation et la modernisation de l’organisation et du fonctionnement du CNL.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 93 -->
 
 #### 3. Les contrats territoriaux : des contrats de soutien territorialisé à la filière du livre
 
@@ -3076,7 +2989,6 @@ Le CNL a bénéficié d’une subvention de 20 000 € de la Délégation géné
 Une subvention de 25 000 € a été attribuée par le ministère de la culture et de la communication dans le cadre d’une convention triennale 2015-2017 afin de soutenir l’édition d’ouvrages de référence sur la danse.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 ### COMPTE FINANCIER 2015 DE L’OPÉRATEUR
 
@@ -3127,7 +3039,6 @@ Les dépenses de personnel ont diminué de 2 % par rapport à 2014 pour atteindr
 Le montant des dépenses d'interventions a atteint 24,3 M€, dont 21,2 M€ au titre de la seule année 2015 (3,1 M€ résultant de subventions attribuées les années antérieures). La baisse de 12 % par rapport à 2014 s’explique par des contraintes budgétaires et par un souci accru de l’établissement de procéder à des dégagements de crédits pour des interventions attribuées les années antérieures et qui ne seront pas honorées du fait de la défaillance du bénéficiaire de l’aide.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 95 -->
 
 Enfin les dépenses d'investissements atteignent 157 K€, contre 84 K€ en 2014, notamment du fait de l'achat d'un logiciel adapté aux nouvelles normes budgétaires et comptables.
 
@@ -3175,7 +3086,6 @@ La différence entre le montant de l'investissement prévisionnel et le niveau d
 Le plafond d'emploi notifié au BI 2015 était identique à celui du BI 2014 : 16 ETPT sur Titre 2 et 50 ETPT sur Titre 3. Au 31 décembre 2015, pour le titre 2 des postes sont restés vacants (un adjoint au chef de département, deux chargés de mission et un gestionnaire) du fait de difficultés à recruter. Pour les emplois rémunérés par le CNL, des postes sont restés vacants du fait du départ de deux agents (un instructeur et un chargé de mission).
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 ### CNC - Centre national du cinéma et de l'image animée
 
@@ -3212,7 +3122,6 @@ Sur le plan budgétaire, le niveau des recettes fiscales perçues en 2015 au tit
 (1) voté
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 97 -->
 
 <!-- tableau id=p097-t130 pages=97 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3257,7 +3166,6 @@ Avertissement
 L’écart de 458 K€ s’explique par des opérations non décaissables car n’émargeant pas sur les comptes 68 ou 675 : les créances irrécouvrables pour 115 K€, les créances devenues irrécouvrables pour 307 K€ et les charges exceptionnelles d’annulation d’ordre de recette pour 18 K€.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Livre et industries culturelles Programme n° 334 OPÉRATEURS PLR 2015 -->
 
 <!-- tableau id=p098-t138 pages=98 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3303,7 +3211,6 @@ Plus précisément, il a été constaté en 2015 :
 L’année 2015 a été marquée par le lancement d’un nouveau site internet pour la Cinémathèque, entièrement réinventé et dont la nouvelle architecture permet de reprendre 10 ans de programmation et d’offrir une parfaite synchronisation entre les données de programmation, de billetterie et leur publication sur le site. En outre, l’année 2015 a vu la mise en place courant septembre d’un nouvel outil de billetterie et de gestion des publics.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2015 Livre et industries culturelles OPÉRATEURS Programme n° 334 99 -->
 
 ### Gouvernance et pilotage stratégique
 
@@ -3333,7 +3240,6 @@ Comme en 2014, la Cinémathèque française clôture l’année 2015 avec une ex
 En 2015, la Cinémathèque française s’est encore largement impliquée dans le recrutement d’apprentis et de contrats aidés malgré l’investissement que cela représente pour les tuteurs.
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 313 -->
 
 # Contribution à l'audiovisuel et à la diversité radiophonique
 
@@ -3351,7 +3257,6 @@ En 2015, la Cinémathèque française s’est encore largement impliquée dans l
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 RAPPORT ANNUEL DE PERFORMANCES PLR 2015 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3385,7 +3290,6 @@ Les objectifs et indicateurs de performance relatifs à France Télévisions son
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2015 Contribution à l'audiovisuel et à la diversité radiophonique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 103 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3421,7 +3325,6 @@ L’indicateur 1.1 « Contribution des subventions sélectives à l’expression
 Le premier sous-indicateur rend compte de la proportion de radios ayant obtenu une subvention sélective par rapport au nombre total de radios ayant reçu une subvention d’exploitation.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2015 -->
 
 La subvention sélective est conçue comme un outil incitatif, spécialement dédié au développement de la mission de communication sociale de proximité des radios associatives. Or, depuis la mise en place de la subvention sélective en 2007 et jusqu’en 2014 inclus, le sous-indicateur « Part des radios bénéficiant d’une subvention sélective » affichait des performances élevées, supérieures à la cible initialement fixée à 90 %. Ces résultats témoignaient, dans une certaine mesure, du succès du dispositif et de la bonne adaptation des radios aux objectifs poursuivis par la subvention sélective. Ils traduisent également l’effet structurel des critères d’attribution introduits avec la réforme de 2007, en particulier le critère lié à la part de programmes produits par la radio demandeuse, qui a contribué à étendre le vivier des bénéficiaires relativement au système antérieur. La réforme du décret régissant le FSER, effective depuis le début de l’année 2015, a permis notamment de mettre fin à l’augmentation du nombre de bénéficiaires de la subvention sélective directement liée au critère de la part de programmes produits par la radio demandeuse, constatée de 2007 à 2014. En effet, la part des radios bénéficiant d’une subvention sélective est passée de 90,6 % en 2014 à 56,4 % en 2015, avec 375 subventions sélectives accordées, contre 603 en 2014. La part de radios bénéficiant de la subvention sélective est ainsi légèrement inférieure à la cible actuellement fixée à 60 %.
 
@@ -3454,7 +3357,6 @@ Commentaires techniques
 L’indicateur est calculé en rapportant le montant du chiffre d’affaires hors subvention FSER sur le montant total du chiffre d’affaires. Source des données : DGMIC.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2015 Contribution à l'audiovisuel et à la diversité radiophonique OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 313 105 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3465,7 +3367,6 @@ L’indicateur 2.1 « Part moyenne des ressources propres des radios locales ass
 Depuis plusieurs années, la part moyenne des ressources propres des radios associatives tend à se stabiliser autour de 60 % : les documents budgétaires fournis par les radios traduisent en effet leurs difficultés à diversifier davantage leurs sources de financement. Après un fléchissement enregistré en 2013 (59,2 %), la part des ressources propres connaît une légère remontée en 2014 (59,4 %), confirmée en 2015 (60,1 %).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3504,7 +3405,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 107 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3535,7 +3435,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 <!-- tableau id=p108-t237 pages=108 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3555,7 +3454,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 (*) y.c. FDC et ADP
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2015 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 109 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3576,7 +3474,6 @@ Depuis plusieurs années, la part moyenne des ressources propres des radios asso
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2015 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -3599,7 +3496,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^6]: 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2015 ou 2014) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2015 Contribution à l'audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 111 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3650,12 +3546,10 @@ Le programme a bénéficié de 0,2 M€ de reports entrants en AE=CP pour le FSE
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 En 2015, la réserve légale de précaution appliquée aux crédits du programme 313 a représenté 8 % du montant total de ces crédits, soit 15,2 M€ pour l’ensemble du programme, dont 12,8 M€ pour France Télévisions et 2,3 M€ pour le Fonds de soutien à l’expression radiophonique (FSER). Un gel complémentaire est par ailleurs intervenu sur l’action 1 « France Télévisions » en avril 2015, d’un montant de 4,5 M€, portant le montant total des crédits gelés du programme 313 à 19,7 M€. Cette réserve a été intégralement dégelée en fin d’exercice budgétaire.
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2015 Contribution à l'audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3691,7 +3585,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2015 + reports 2014 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3735,7 +3628,6 @@ Au total, les crédits 2015 consacrés à l’action 10 du programme 313 se sont
 La consommation de crédits s’est finalement élevée à 29 122 234 € en 2015, 221 767 € non consommés ayant été reportés sur l’exercice 2016.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2015 Contribution à l'audiovisuel et à la diversité radiophonique JUSTIFICATION AU PREMIER EURO Programme n° 313 115 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3766,7 +3658,6 @@ Depuis sa création, en 1982, le Fonds de soutien à l'expression radiophonique 
 On dénombrait en France métropolitaine, au 31 décembre 2015 : 567 radios associatives non commerciales de catégorie A autorisées à titre permanent sur 1 100,5 fréquences (soit 68 % des radios privées et 21 % des fréquences) ; et dans les départements et collectivités d’outre-mer : 145 radios associatives autorisées sur 292 fréquences (source : Conseil supérieur de l’audiovisuel).
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Contribution à l'audiovisuel et à la diversité radiophonique Programme n° 313 JUSTIFICATION AU PREMIER EURO PLR 2015 -->
 
 L’aide aux radios associatives, prévue à l’article 80 de la loi n° 86-1067 du 30 septembre 1986 relative à la liberté de communication, est attribuée par la ministre de la culture et de la communication et versée dans le cadre du FSER. Cette aide publique est attribuée aux radios locales associatives accomplissant une mission de communication sociale de proximité, lorsque leurs ressources publicitaires sont inférieures à 20 % de leur chiffre d’affaires total. Chaque année, près de 700 radios associatives (665 en 2015) bénéficient de l’aide du FSER.
 

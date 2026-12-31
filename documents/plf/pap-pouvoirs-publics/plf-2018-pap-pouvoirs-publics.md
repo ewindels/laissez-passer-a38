@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -69,7 +68,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pouvoirs publics
 
@@ -80,7 +78,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Récapitulation des crédits 8
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pouvoirs publics PLF 2018 -->
 
 Mission RÉCAPITULATION DES CRÉDITS
 
@@ -113,7 +110,6 @@ Mission RÉCAPITULATION DES CRÉDITS
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 RÉCAPITULATION DES CRÉDITS Pouvoirs publics 9 -->
 
 Mission
 
@@ -149,7 +145,6 @@ Mission
 ### PRÉSIDENCE DE LA RÉPUBLIQUE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Les dispositions de l'article 115 de la loi n °2001-1275 du 28 décembre 2001 de finances pour 2002 prévoient que la présidence de la République produit un document budgétaire destiné à l'information du Parlement.
 
@@ -172,7 +167,6 @@ D’une façon générale, les efforts qui sont demandés tant en matière de s�
 Les prévisions budgétaires 2018 s’appuient sur des hypothèses conjuguant, d’une part, un niveau soutenu d’activités et, d’autre part, la poursuite d’une gestion stricte des dépenses. Les crédits nécessaires dont le détail vous est présenté ci-après ont été évalués à 104,2 M€ dont 1,2 M€ peuvent être financés sur les recettes propres de l’Élysée. En conséquence, le montant de la dotation demandée est porté à 103 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 13 -->
 
 <!-- tableau id=p013-t132 pages=13 -->
 | DEPENSES | Budget 2017 (1) | BUDGET 2018 › AE | BUDGET 2018 › CP | Part dans le budget › AE | Part dans le budget › CP |
@@ -220,7 +214,6 @@ Les prévisions budgétaires 2018 s’appuient sur des hypothèses conjuguant, d
 (2) Hors recettes calculées
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### DEPENSES
 
@@ -258,7 +251,6 @@ Les dépenses de fonctionnement courant représentent près de 14,40 % du budget
 - les réceptions organisées au palais de l’Élysée dans le cadre de l’activité diplomatique et nationale du Président de la République notamment lors de l’accueil au palais de l’Élysée, des hautes personnalités, françaises et étrangères, reçues par le chef de l’État, à l'occasion d'entretiens, de réunions au sommet, de déjeuners et de dîners, et lors de cérémonies officielles : remise de décorations ; présentation des lettres de créance d'ambassadeurs étrangers accrédités en France ; cérémonies de vœux, ...
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 15 -->
 
 2-  Les dépenses rattachées à l’administration de la présidence :
 
@@ -305,7 +297,6 @@ La capacité opérationnelle du GSPR sera portée au plus haut degré, dans un c
 Le commandement militaire majore quant à lui les crédits de fonctionnement nécessaires à l’achat de petits matériels de sécurité, à la maintenance des nouveaux matériels de contrôle et de détection ou à la formation de ses personnels aux situations de crise.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Toutefois, d’autres facteurs induisent des baisses de dépenses et permettent de contenir la hausse des dépenses de fonctionnement (+3,8 % en 2018). Une baisse de certaines dépenses de fonctionnement est notamment attendue avec :
 
@@ -337,7 +328,6 @@ Le pilotage du budget consacré aux déplacements sera accru afin de garantir l�
 La dotation consacrée aux investissements s’établit à 5,8 M€ en AE et 5,9 M€ en CP soit une augmentation de 45 % en AE et 47,5 % en CP, répondant aux besoins de modernisation des équipements avec pour limite la capacité de financement de la présidence. Pour mémoire, cette dotation s’élevait à 4 M€ en LFI 2014 et 2015 ; 4,1 M€ en LFI 2016 et 4 M€ en LFI 2017.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Présidence de la République 17 -->
 
 Cette dotation recouvre deux catégories de dépenses :
 
@@ -372,7 +362,6 @@ Le projet ciblé lié au plan de protection contre les inondations est prolongé
 Des crédits à hauteur de 750 k€ ont été mobilisés en 2017 en cours d’année pour réaliser une vaste opération de modernisation du câblage informatique de la présidence de la République (hôtel d’Évreux et rue de l’Élysée). Ces travaux de modernisation étaient nécessaires pour accueillir la téléphonie sécurisée déployée par l’ANSSI, résorber la vétusté des câblages, rationaliser et sécuriser les locaux techniques accueillant les équipements réseaux. Une enveloppe de 500 K€ permettra en 2018 de couvrir la fin de ces travaux (sécurisation des locaux techniques) et d’entreprendre le câblage de l'hôtel de Marigny.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Présidence de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Dans le domaine des télécommunications, un crédit de 250 k€ est affecté à la sécurisation des liaisons entre la téléphonie mobile et téléphonie fixe.
 
@@ -417,7 +406,6 @@ Les exigences nouvelles de l’action présidentielle, en termes de sécurité e
 ### ASSEMBLÉES PARLEMENTAIRES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Les Questeurs de l’Assemblée nationale et du Sénat, réunis le 26 juillet 2017 en Commission commune, sous la présidence de M. Christian Babusiaux, président de chambre honoraire à la Cour des comptes, ont arrêté les crédits nécessaires au fonctionnement des Assemblées parlementaires et des chaînes parlementaires à inscrire dans le projet de loi de finances pour 2018, respectivement à :
 
@@ -450,7 +438,6 @@ Les nomenclatures budgétaires (contenu des différentes lignes de compte) peuve
 S’agissant des dotations destinées aux deux chaînes télévisuelles La Chaîne parlementaire-Assemblée nationale (LCP-AN) et Public Sénat, en application de l’article 45-2 de la loi du 30 septembre 1986 relative à la liberté de communication, « chaque société de programme conclut annuellement avec l’Assemblée dont elle relève une convention précisant les modalités d’exécution de sa mission, ainsi que le montant de la participation financière dont elle est dotée par cette Assemblée ».
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 21 -->
 
 Dans les faits, les crédits destinés aux deux chaînes font aujourd’hui l’objet, en loi de finances, d’une dotation distincte des dotations affectées à chaque assemblée. Les dotations au titre des chaînes sont cependant bien versées par l’État à chacune des assemblées. Leur reversement aux chaînes est ensuite inscrit en charges dans les comptes des assemblées.
 
@@ -463,7 +450,6 @@ Elles ont également choisi, comme lors des exercices antérieurs, d’effectuer
 [^1]: 1 Sur la base de l’inflation constatée par l’INSEE pour les années 2012 à 2016 et des prévisions du gouvernement figurant dans le programme de stabilité pour 2017 (+1,0 %) et 2018 (+1,1 %). L’inflation constatée en 2016 (0,2 %) a été conforme à la prévision initiale (0,2 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ## ASSEMBLÉE NATIONALE
 
@@ -500,7 +486,6 @@ Le surplus de dépenses prévu en 2018 par rapport à cette dotation sera financ
 [^5]: 5 Montant exceptionnellement élevé, comme il est traditionnellement observé lors des années de renouvellement (il avait atteint 17 664 142 € en 2012).
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 23 -->
 
 Le tableau suivant détaille l’évolution des prévisions de charges et de ressources d’une année sur l’autre :
 
@@ -536,7 +521,6 @@ Le tableau suivant détaille l’évolution des prévisions de charges et de res
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### CHARGES
 
@@ -577,7 +561,6 @@ Cette progression sensible s’explique principalement par le ressaut des dépen
 [^7]: 7 28 vacances d'une durée d'un mois enregistrées en 2016.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 25 -->
 
 2018, contre 55 975 900 € inscrits au budget de 2017 et 52 706 429 € consommés en 2016. Cette estimation a été établie en tenant compte des hypothèses suivantes affectant l’équilibre budgétaire de la Caisse de pensions :
 
@@ -610,7 +593,6 @@ Les dépenses liées aux voyages et déplacements (prise en charge des frais de 
 [^9]: 9 5 seulement en fin de législature.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Les charges de représentation regroupent quatre grandes catégories de dépenses :
 
@@ -641,7 +623,6 @@ L’objet de la dotation pour frais d’hébergement est de couvrir les besoins 
 [^11]: 11 Équipement téléphonique et informatique des groupes politiques, celui des députés en circonscription, frais d’hébergement et de communication des députés (téléphonie mobile), formations diverses (langues, techniques de communication).
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 27 -->
 
 ### Les charges de personnel
 
@@ -672,7 +653,6 @@ Parmi les autres postes de dépenses, en diminution globale de 5 %, les arrérag
 [^12]: 12 Au 31 décembre : 1 173 fin 2015, 1 189 en 2016, 1 197 en 2017, 1 203 en 2018.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### AUTRES CHARGES DE FONCTIONNEMENT
 
@@ -701,7 +681,6 @@ Les crédits pour le règlement par l’Assemblée des impôts, taxes et verseme
 Enfin, le budget de fonctionnement comprend, comme les années précédentes, une dotation destinée à faire face à des dépenses imprévues, qui pourraient survenir si l’activité parlementaire était plus élevée que prévu. Son montant est maintenu au même niveau que dans le budget de 2017 (2 000 000 €), après une baisse par rapport au budget de 2016. Cette dotation a la nature d’une provision et n’a pas été entièrement utilisée ces dernières années.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 29 -->
 
 ### SECTION D’INVESTISSEMENT
 
@@ -724,7 +703,6 @@ Enfin, le budget d’investissement comprend, comme les années précédentes, u
 [^13]: 13 Le début de cette opération avait été programmé en 2017 et une dotation de 550 000 € ouverte à ce titre. L’opération a été intégralement reportée à 2018, mais la dotation redéployée en 2017 sur d’autres projets informatiques.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### RESSOURCES
 
@@ -755,7 +733,6 @@ En conclusion, la dotation de l’État pour 2018 est stable par rapport à 2017
 [^14]: 14 Ce montant inclut la perception sur décision judiciaire d’un complément d’indemnisation de 905 656 € afférent aux dommages subis par l’Assemblée nationale sous la colonnade du Palais-Bourbon.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 31 -->
 
 ## SÉNAT
 
@@ -802,7 +779,6 @@ Le budget réparti 2017 est de 363 206 664 € (contre 332 524 910 € en 2016).
 - c’est une année de reprise du programme d’investissement (+344 % par rapport aux consommations 2016), l’année 2016 ayant été marquée par un ralentissement, après l’achèvement en 2015 de deux restructurations lourdes.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Le facteur majeur de la forte progression des dépenses de 2017 (+30,68 M€ par rapport au budget 2016), qui les porte à 363,2 M€, soit le montant le plus élevé constaté depuis 2011, est l’augmentation prononcée des investissements, à 35,05 M€ en 2017 (contre 17 M€ dépensés en 2015 et 7,9 M€ en 2016).
 
@@ -843,7 +819,6 @@ Le maintien au même niveau de la dotation de l’État amène à :
 - un prélèvement sur disponibilités à hauteur de 22,2 M€.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 33 -->
 
 ### Les évolutions des trois actions
 
@@ -865,7 +840,6 @@ Le maintien au même niveau de la dotation de l’État amène à :
 L’action n° 1 représente 96,4 % des dépenses et recettes de la mission, pourcentage très légèrement inférieur au précédent exercice (96,6 %).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### ACTION n° 01 : Sénat
 
@@ -904,7 +878,6 @@ La dotation de l’État qui est versée au Sénat au titre de sa mission instit
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 35 -->
 
 ### LES DÉPENSES
 
@@ -943,7 +916,6 @@ Ce troisième poste baisse de 5,43 % par rapport au réparti 2017. Les deux dét
 [^16]: 16 Programme de stabilité arrêté par le Gouvernement et transmis à la Commission européenne : http://www.tresor.economie.gouv.fr/16254_presentation-du-programme-de-stabilite-pstab
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### Les dépenses de personnel
 
@@ -976,7 +948,6 @@ Le budget des achats pour 2018 (compte 60) connaît un tassement (-2,81 %) à 4,
 [^17]: 17 Le Sénat utilise la somme des points rémunérés sur l’exercice (masse indiciaire) pour calculer les traitements et indemnités, et les charges qui s’y rapportent.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 37 -->
 
 ### Les dépenses d’investissement
 
@@ -1009,7 +980,6 @@ Les autres produits sont plus stables : loyers des immeubles dits « non affect�
 [^18]: 18 Par exemple 444 540 € en 2014 dont 417 000 € provenant de la récupération de la trésorerie des groupes interparlementaires d’amitié ; la même année, les caisses de Sécurité sociale avaient reversé leur excédent, d’un montant de 1 323 923 €.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### LES PRÉLÈVEMENTS SUR DISPONIBILITÉS
 
@@ -1018,7 +988,6 @@ En raison du ressaut du programme de travaux, le budget 2017 prévoyait, en plus
 Les immobilisations financières mobilisables du Sénat (Réserve Spéciale d'intervention) représentent 130,1 M€, à la fin de l'exercice 2016. Les prélèvements sur disponibilités prévus par les projets de budgets 2017 et 2018 représentent 39,69 % de cette somme.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 39 -->
 
 ### ACTION n° 02 : Jardin du Luxembourg
 
@@ -1063,7 +1032,6 @@ La réserve de 150 000 € qui avait été créée dans le budget 2017 à l’in
 Les produits, qui étaient de 232 000 € au budget 2017, progressent de 23,7 % dans le budget 2018 (287 000 €) en raison de l’évolution favorable attendue des redevances domaniales versées par les 17 exploitants titulaires de concessions dans le Jardin du Luxembourg (augmentation de la part fixe).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 ### ACTION n° 03 : Musée du Luxembourg
 
@@ -1111,7 +1079,6 @@ Les projections effectuées sur la période 2018-2020 reposent sur les hypothès
 - la poursuite du programme d’investissement en 2019 (22,5 M€) et 2020 (15,5 M€) ;
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 41 -->
 
 - le financement de la plus grande partie des travaux (85,5 M€ sur la période 2017-2020) par les prélèvements sur les disponibilités du Sénat qui pourrait atteindre sur 4 ans 78 M€, soit une consommation d’environ 57 % de la réserve ;
 
@@ -1141,7 +1108,6 @@ L’impact du non cumul des mandats sur l’évolution des pratiques parlementai
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Assemblées parlementaires ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 <!-- tableau id=p042-t141 pages=42 -->
 - **Titre** : LA CHAÎNE PARLEMENTAIRE
@@ -1174,7 +1140,6 @@ Les ressources propres de la chaîne ont été évaluées en 2018 à 144 398 €
 [^19]: 19 Prestataire de services médias regroupant Cognacq Jay Image et d’autres opérateurs européens.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 ÉLÉMENTS RELATIFS AUX DOTATIONS Assemblées parlementaires 43 -->
 
 ### ACTION n° 02 : Public Sénat
 
@@ -1216,7 +1181,6 @@ Le bouclage budgétaire 2018 ne repose plus sur des prévisions d’augmentation
 ### CONSEIL CONSTITUTIONNEL
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil constitutionnel ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 La dotation budgétaire à prévoir dans le projet de loi de finances initiale pour 2018 s’élève à 11,719 M€, identique à celle de 2017 (hors travaux spécifiques de l’année 2017 liés à la tenue des élections présidentielle et législatives).
 
@@ -1250,7 +1214,6 @@ Les dépenses d’investissement, en augmentation, correspondent en particulier 
 ### COUR DE JUSTICE DE LA RÉPUBLIQUE
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Cour de justice de la République ÉLÉMENTS RELATIFS AUX DOTATIONS PLF 2018 -->
 
 Les prévisions budgétaires pour l’année 2018 sont identiques aux sommes allouées pour l’exercice 2017.
 

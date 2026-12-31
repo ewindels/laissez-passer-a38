@@ -175,7 +175,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances à l'audiovisuel public
 
 <!-- p. 8 -->
-<!-- entete-page: 8 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation du compte
 
@@ -206,7 +205,6 @@ La mission que constitue le volet « dépenses » du présent compte de concours
 En raison de la situation contrainte des finances publiques, ce niveau de financement s’est inscrit en-deçà de la trajectoire figurant dans le plan d’affaires des projets de contrats d’objectifs et de moyens (COM) 2024-2028 des entreprises négociés en 2024. Il n’a par ailleurs été définitivement arrêté qu’en cours d’exercice, la loi de finances initiale pour 2025 ayant été adoptée le 14 février 2025 avec un niveau de dotation inférieur de -30 M€ au niveau de dotation pris comme référence par les entreprises pour la construction de leurs budgets initiaux 2025.
 
 <!-- p. 9 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 9 -->
 
 ## Équilibre du compte et recettes
 
@@ -241,7 +239,6 @@ En raison de la situation contrainte des finances publiques, ce niveau de financ
 En 2025, le solde du compte de concours financiers « Avances à l’audiovisuel public » s’établit à +126 €. Les recettes issues de l’affectation d’un montant de TVA prévu en loi de finances, d’une part, et les dépenses, d’autre part, sont équilibrées. Le solde légèrement positif procède de recouvrements après admission en non-valeur sur des créances antérieures à 2005 (126 €).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECETTES CONSTATEES ET JUSTIFICATION DES ECARTS
 
@@ -255,7 +252,6 @@ En 2025, le solde du compte de concours financiers « Avances à l’audiovisuel
 En 2025, les recettes du compte de concours financiers « Avances à l’audiovisuel public » s’établissent à 3 960 M€, soit +10 M€ par rapport au montant prévu par la LFI 2025. Cette évolution s’explique par la régularisation à la hausse en LFG 2025 de la compensation par l’État des effets fiscaux issus de la suppression de la CAP payés en 2024 par les entreprises et, en particulier pour FMM, de la compensation de la TVA payée sur les achats internationaux hors UE au titre des exercices 2022, 2023 et 2024.
 
 <!-- p. 11 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 11 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -310,7 +306,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET ACTION
 
@@ -354,7 +349,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 13 -->
 
 ##### RECAPITULATION DES CREDITS PAR PROGRAMME ET TITRE
 
@@ -414,7 +408,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 841 : France Télévisions
 
 <!-- p. 16 -->
-<!-- entete-page: 16 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -445,7 +438,6 @@ En 2025, France Télévisions a poursuivi la mise en œuvre de ses orientations 
 En 2025, France Télévisions a perçu une dotation de 2 505,8 M€. Ce montant s’inscrit en baisse de -29,7 M€ par rapport aux moyens qui lui ont été alloués en 2024 (France Télévisions avait perçu cette année 2 523,1 M€ du programme 841 au titre de son fonctionnement et 12,4 M€ du programme 848 au titre de sa transformation, soit un total de 2 535,5 M€). En raison de la situation contrainte des finances publiques, ce niveau de financement s’est inscrit en-deçà de la trajectoire figurant dans le plan d’affaires du projet de COM de l’entreprise. Il n’a par ailleurs été définitivement arrêté qu’en cours d’exercice, la loi de finances initiale pour 2025 ayant été adoptée le 14 février 2025 avec un niveau de dotation inférieur de -25,8 M€ à celui inscrit au budget initial adopté en décembre 2025.
 
 <!-- p. 17 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 17 -->
 
 Dans le contexte de réduction de la dotation publique précédemment évoqué et de baisse des recettes publicitaires après une année 2024 marquée par les Jeux Olympiques et Paralympiques de Paris, France Télévisions affiche un résultat net déficitaire de -31 M€ en 2025.
 
@@ -472,7 +464,6 @@ Dans le contexte de réduction de la dotation publique précédemment évoqué e
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 18 -->
-<!-- entete-page: 18 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -509,7 +500,6 @@ Les dépenses de programmes représentent le poste essentiel des charges opérat
 Les dépenses de programmes s’établissent à 2 147,4 M€, soit une diminution de -51,6 M€ (-2,3 %) par rapport à 2024 dans une année sans événements sportifs majeurs et dans un contexte d’optimisation des coûts réalisés afin de réduire le déficit d’exploitation. Les dépenses hors programmes s’établissent à 484,9 M€, soit une baisse de 19,9 M€ (-3,9 %) qui s’explique par les efforts d’économies réalisés sur toutes les activités de l’entreprise notamment les fonctions supports et une optimisation des moyens internes.
 
 <!-- p. 19 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 19 -->
 
 #### INDICATEUR
 
@@ -569,7 +559,6 @@ Mode de calcul : Nombre d’heures de fiction diffusées sur France 2, France 3 
 Données de contexte : France 2, France 3 et France 5 diffusent plus de fictions en 2025 qu’en 2024 (voir légende du tableau précédent).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p020-t135 pages=20 -->
 - **Titre** : Indicateur de suivi 1-2-2 : Dépenses en faveur de la production d’œuvres audiovisuelles européennes et d’expression originale française
@@ -613,7 +602,6 @@ En 2025, 84 % des Français ont une bonne ou une très bonne image de France Té
 Mis en place par France Télévisions depuis 2003, le Quali TV est un outil de mesure de la satisfaction des téléspectateurs à l’égard des programmes. Il permet de mesurer l’impact, les qualités éducatives et l’originalité des contenus.
 
 <!-- p. 21 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 21 -->
 
 Plus de la moitié des cent Prime les mieux notés de l’année 2025 au Quali TV ont été diffusés sur France Télévisions (54 sur 100, un niveau en hausse sensible par rapport à 2024 à 44 programmes), parmi lesquels :
 
@@ -652,7 +640,6 @@ Concernant la qualité perçue de l’offre d’information en 2024 (sur la base
 - L’offre numérique franceinfo enregistre 4,1 millions de visiteurs uniques en moyenne par jour en 2025, en légère baisse par rapport à 2024 (4,2 millions), ce qui lui permet toutefois de demeurer la 1re offre d’information numérique en France. La fréquentation des sites régionaux a de nouveau progressé en 2025 : 2,2 millions de visiteurs uniques quotidiens, soit une hausse de +20 % par rapport à 2024 pour un gain de 360 000 visiteurs uniques quotidiens ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Le média global franceinfo (tv, radio, numérique) est suivi par 28,6 millions d’utilisateurs chaque semaine (moyenne sur les mois de mars, juin et septembre 2025), en progression de +8 % sur un an.
 
@@ -711,7 +698,6 @@ Nombre d’utilisateurs mensuels des offres numériques de France Télévisions 
 Source des données : France Télévisions, AT Internet.
 
 <!-- p. 23 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 23 -->
 
 Mode de calcul : moyenne mensuelle en millions de visiteurs uniques, tous écrans hors interfaces FAI des box internet, offres France.tv, Lumni, Okoo et sites propriétaires.
 
@@ -766,7 +752,6 @@ Mode de calcul : Part d’audience consolidée 24h/24 des antennes nationales de
 Source des données : Médiamétrie et France Télévisions. Base France entière tous écrans tous lieux à partir de 2024 (Base population équipée TV auparavant).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -797,7 +782,6 @@ Dans le détail, en 2025, les audiences numériques sont les suivantes :
 [^3]: [3] Sources : Emplifi, Youtube, eStat Médiamétrie, Video Census Data, Twitch, Snapchat Studio, TikTok Analytics
 
 <!-- p. 25 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 25 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -852,7 +836,6 @@ Personnel Intermittents, cachetiers et pigistes : nombre de jours de prestation 
 Le nombre d’ETP en moyenne annuelle est calculé à partir du nombre d’ETP en moyenne mensuelle.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -903,7 +886,6 @@ Les ressources propres s’établissent à 375,3 M€, en baisse de -100,6 M€ 
 Les recettes commerciales s’établissent à 26,8 M€ en 2025, en baisse de -4,9 M€ par rapport à 2024 qui s’explique principalement par les moindres performances publicitaires de France Télévisions Publicité en contexte hors JOP 2024, limitées par les bonnes performances de France Télévisions Distribution et France Télévisions Studio.
 
 <!-- p. 27 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 27 -->
 
 #### INDICATEUR
 
@@ -954,7 +936,6 @@ Source des données : France Télévisions.
 Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -963,7 +944,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’index se situe au même niveau depuis 2021, à savoir 99 %, traduisant les efforts continus du groupe en faveur de l’égalité salariale.
 
 <!-- p. 29 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 29 -->
 
 ## Présentation des crédits
 
@@ -1009,7 +989,6 @@ L’index se situe au même niveau depuis 2021, à savoir 99 %, traduisant les e
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p030-t136 pages=30 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1038,7 +1017,6 @@ L’index se situe au même niveau depuis 2021, à savoir 99 %, traduisant les e
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 31 -->
 
 ## Justification au premier euro
 
@@ -1073,7 +1051,6 @@ L’index se situe au même niveau depuis 2021, à savoir 99 %, traduisant les e
 - La mise en place d’un comité consultatif interne compétent pour rendre des avis en cas de difficultés rencontrées dans le respect des obligations déontologiques ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Une réflexion approfondie sur le régime de sanction, pour assurer, en cas de manquements à ces obligations, une échelle graduée
 
@@ -1094,7 +1071,6 @@ Le budget initial 2025 a été construit dans un contexte de contrainte sur les 
 Lors du Conseil d’administration du 16 octobre 2025, une nouvelle reprévision a été présentée, ramenant le résultat d’exploitation à -43,1 M€, soit une amélioration de +14,6 M€ par rapport au budget rectificatif de juillet 2025. Cette amélioration est intervenue malgré un retrait des recettes publicitaires et de parrainage à hauteur de -8,6 M€ par rapport au budget rectificatif, en raison de la dégradation du marché. Les efforts supplémentaires, réalisés sans évolution du périmètre des missions, traduisent un pilotage continu de l’ensemble des directions et portent notamment sur une nouvelle baisse des effectifs (-30 ETP par rapport au budget rectificatif ; -61 ETP par rapport au budget initial et -193 ETP par rapport à 2024) ainsi que sur une nouvelle diminution des dépenses externes hors programmes.
 
 <!-- p. 33 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 33 -->
 
 ##### 3 – Réel 2025
 
@@ -1117,7 +1093,6 @@ Dans un contexte budgétaire contraint, France Télévisions a contenu ses dépe
 - Pour les sports, les dépenses sont également légèrement en retrait par rapport au budget rectificatif. Cette évolution s’explique par une optimisation des modalités de production et par une attention renforcée portée aux dépenses de fonctionnement, tout en garantissant la diffusion d’événements majeurs et l’accès du plus grand nombre aux grandes compétitions, qui constituent une mission essentielle du service public.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - S’agissant du programme national, les dépenses sont en légère hausse par rapport aux prévisions, du fait d’un renforcement volontaire de l’offre de fiction et de cinéma en fin d’année. Ce choix vise à maintenir une programmation attractive et fédératrice, à soutenir l’audience sur une période plus concurrentielle et, plus largement, à accompagner les recettes propres de l’entreprise dans un environnement publicitaire plus difficile. Dans ce cadre, France Télévisions a néanmoins ajusté son niveau d’engagement dans la création audiovisuelle par rapport aux exercices précédents (420 M€ contre 440 M€ en 2024), afin de tenir compte des contraintes de l’exercice, tout en demeurant un partenaire structurant de la filière.
 
@@ -1136,7 +1111,6 @@ Le résultat financier s’établit à -7,2 M€, inférieur au budget. Le résu
 Le résultat net s’établit à -30,8 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 35 -->
 
 ##### Compte de résultat de France Télévisions
 
@@ -1157,12 +1131,10 @@ La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 qui a 
 L’impossibilité de financer le secteur par affectation d’un montant de TVA à compter du 1er janvier 2025 a conduit à prévoir dans le texte initial du PLF pour 2025 la création d’une mission « Audiovisuel public » sur le budget général, d’une part, et à ne prévoir aucune ouverture de crédits sur le CCF AVP, d’autre part.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public en parallèle des débats sur le PLF pour 2025 a pérennisé la possibilité d’affecter directement un montant déterminé d’une imposition de toute nature aux organismes du secteur de la communication audiovisuelle. La loi n° 2025-127 du 14 février 2025 de finances pour 2025 a entériné ce mode de financement en affectant un montant de TVA en recettes du CCF AVP et en inscrivant les crédits du secteur sur le compte.
 
 <!-- p. 37 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 37 -->
 
 ### Dépenses pluriannuelles
 
@@ -1197,7 +1169,6 @@ L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réf
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 38 -->
-<!-- entete-page: 38 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -1237,7 +1208,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 842 : ARTE France
 
 <!-- p. 40 -->
-<!-- entete-page: 40 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1270,7 +1240,6 @@ En 2024, l’État et la société ont engagé le processus de négociation du n
 - Optimiser l’organisation et le fonctionnement du groupe, en les rendant plus simples, plus agiles et en maximisant les synergies entre les trois entités (ARTE France, ARTE Deutschland et le GEIE), grâce notamment au développement d’outils informatiques communs.
 
 <!-- p. 41 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 41 -->
 
 Dans un environnement toujours plus concurrentiel, marqué par la croissance rapide des plateformes internationales et le développement numérique des acteurs traditionnels, et dans un contexte global où la consommation audiovisuelle est en baisse sur le linéaire et stagne tout en étant de plus en plus volatile sur le numérique, les résultats atteints par ARTE France en 2025 confirment la pertinence d’une stratégie éditoriale axée vers la création originale et les programmes inédits : les audiences linéaires atteignent un niveau record en France, avec 3,1 % de part d’audience tandis que les audiences numériques continuent leur progression pour atteindre une moyenne de 204,5 millions de vidéos vues par mois (hors formats courts appelés reels), soit +10,1 % par rapport à 2024, tous canaux confondus (i.e. via les environnements dits « propriétaires » comme le site internet, et via les plateformes et médias tiers). ARTE poursuit par ailleurs sa stratégie d’innovation numérique, d’une part, et son développement européen au-delà de l’axe franco-allemand, d’autre part, à travers son offre numérique multilingue « ARTE+ Europe » et ses coproductions européennes. En 2025, ARTE France a perçu une dotation publique de 297,9 M€, en hausse de +4,4 M€ par rapport à 2024. Ce montant représente une baisse de -0,2 M€ par rapport à la LFI pour 2025 qui provient de la différence entre le montant de taxe sur les salaires budgétisé initialement pour 2024 et le montant effectivement décaissée par l’entreprise, régularisée en LFG pour 2025.
 
@@ -1295,7 +1264,6 @@ Ce niveau de dotation a permis à ARTE France de poursuivre en 2025 la montée e
 ##### INDICATEUR 3.2 : Index égalité femmes-hommes
 
 <!-- p. 42 -->
-<!-- entete-page: 42 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1336,7 +1304,6 @@ Le concours financier de l’État et la maîtrise des charges hors programmes o
 La diffusion d’œuvres européennes est en hausse par rapport à 2024, avec 90,4 % du total des œuvres diffusées en 2025, soit un niveau supérieur de +5,4 points à la cible qui était fixée dans le PAP 2025.
 
 <!-- p. 43 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 43 -->
 
 L’effort de financement de la production originale d’œuvres cinématographiques, à travers la filiale ARTE France Cinéma, est lui aussi, comme les années précédentes, à la hauteur des engagements qui avaient été pris dans le cadre de l’avenant 2023-2024 au COM 2020-2022 (a minima 3,5 % des ressources, soit 9,95 M€ en 2025).
 
@@ -1365,7 +1332,6 @@ La stratégie d’investissement dans les programmes a pour objectif de proposer
 Analyse globale des résultats et de la performance de l’objectif n° 1 ARTE France conforte en 2025, avec le soutien financier de l’État, son engagement en faveur des programmes, notamment en matière de production d’œuvres européennes inédites (cinéma, fiction, documentaire et spectacle). ARTE diffuse toujours très majoritairement des œuvres audiovisuelles et des films produits en Europe.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Diffuser cette offre de programmes au public le plus large, sur tous les supports, partout en Europe
 
@@ -1404,7 +1370,6 @@ La hausse de la part d’audience malgré la baisse de l’audience cumulée s�
 S’agissant de l’audience numérique, la chaîne poursuit sa progression avec 204,5 millions de vidéos vues chaque mois en moyenne (hors formats courts dits « reels ») au cours de l’année 2025, soit +10,1 % par rapport au niveau de l’année 2024. En ajoutant les reels, le nombre de vidéos vues chaque mois atteint 274,3 millions, en progression de +16 % par rapport à 2024 (237,2 millions).
 
 <!-- p. 45 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 45 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -1450,7 +1415,6 @@ L’entreprise poursuit sa démarche de maîtrise des charges (grâce notamment 
 Les charges de personnel d’ARTE France s’établissent à 24,8 M€ en 2025, en augmentation de +1,6 M€ par rapport à 2024. Dans un contexte toujours plus concurrentiel, cette hausse a permis à l’entreprise de se doter des moyens humains nécessaires à l’accomplissement durable de ses missions ; les effectifs s’établissent ainsi à 288,3 ETP. Ils visent à soutenir le développement numérique de la chaîne et le développement de ses offres et audiences. Par ailleurs, cette progression a permis également d’accompagner, par des mesures salariales, les salariés d’ARTE France dans le contexte d’inflation et d’engager une réévaluation des rémunérations pour certains métiers en tension pour lesquels les salaires actuellement proposés par ARTE France ne sont plus en ligne avec le marché du travail.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les frais généraux 2025 atteignent 6,7 M€, soit une baisse de -1,8 M€ par rapport à 2024. Cette évolution par rapport à l’exercice précédent est liée au déménagement sur le nouveau site en septembre 2025. Des négociations menées en cours d’année ont permis de réduire significativement le montant du loyer et des charges locatives de l’ancien site, libéré deux mois plus tôt que dans les prévisions initiales. En outre, le nouveau bail bénéficie d’une franchise de loyer en 2025, et de charges locatives moins élevées que le précédent bail.
 
@@ -1479,7 +1443,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoriser la place des femmes dans la société se traduit aussi bien au sein de l’entreprise que dans sa programmation. L’index d’égalité femmes-hommes reste à 99 sur 100, pour la quatrième année consécutive.
 
 <!-- p. 47 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 47 -->
 
 ## Présentation des crédits
 
@@ -1527,7 +1490,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p048-t136 pages=48 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -1568,7 +1530,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 49 -->
 
 <!-- tableau id=p049-t136 pages=49 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1579,7 +1540,6 @@ L’engagement d’ARTE pour promouvoir l’égalité professionnelle et valoris
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -1612,7 +1572,6 @@ Synthèse de l’activité 2025 Les événements marquants de l’année 2025 so
 - les audiences antenne atteignent un nouveau record avec 3,1 % en France et les audiences numériques continuent leur progression, avec 204,5 millions de vidéos vues chaque mois en moyenne sur l’année 2025 (hors formats courts dits reels), soit +10,1 % par rapport au niveau de l’année 2024 et +18,2 % par rapport à 2023 ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 51 -->
 
 - ces résultats s’appuient sur une politique de communication consistant à assurer des actions de promotion éditoriale des programmes à la fois sur les médias classiques et sur les réseaux numériques. Les nombreux prix obtenus dans les festivals audiovisuel, cinéma, numérique, jeu vidéo et radio confortent cet élan éditorial et l’image de qualité des programmes d’ARTE auprès du public ;
 
@@ -1631,7 +1590,6 @@ Les ressources propres sont légèrement inférieures aux prévisions avec un mo
 Les charges d’exploitation (126,6 M€ de charges hors programmes et hors reconstitution du report à nouveau) sont maîtrisées et s’inscrivent en augmentation de +1,3 M€ par rapport à 2024 (cette hausse étant notamment liée à la progression de l’apport d’ARTE France à ARTE GEIE et des charges de personnel) mais en économie significative par rapport aux prévisions initiales (-3,8 M€), notamment en raison des économies réalisées sur le loyer et les charges locatives de l’ancien et du nouveau site sur lequel a emménagé l’entreprise, mais également sur les consommations électriques grâce à un nouveau marché favorable. A cela s’ajoutent des économies sur les impôts et taxes en raison des négociations avec le bailleur d’ARTE France qui ont permis de réduire de plusieurs mois la durée pendant laquelle la société était soumise à des taxes immobilières sur l’ancien site (-0,21 M€), et à une baisse de -0,22 M€ relative à la taxe sur les salaires 2025. ARTE France a poursuivi la gestion responsable de ses charges courantes avec une maîtrise de ses dépenses de personnel et la maîtrise de ses frais généraux, par le moyen d’appels d’offres – lancés de plus en plus souvent avec les autres entités du groupe ARTE et/ou les autres entreprises de l’audiovisuel français et européen --, d’audits et d’un contrôle de gestion rigoureux. La maîtrise des charges en cours d’exercice, ainsi que l’économie de plusieurs mois de certains coûts immobiliers, ont permis à ARTE France d’atteindre un niveau d’investissement direct dans les programmes de 157,99 M€, soit un montant supérieur de +1,6 M€ aux prévisions du budget initial. Par ailleurs, ces éléments ont permis de reconstituer le report à nouveau à hauteur de +1,4 M€ contre un prélèvement de 1 M€ initialement prévu.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Le tableau budgétaire et les comptes sociaux 2025 seront définitivement approuvés par l’Assemblée générale des actionnaires en juin 2026. Ils sont fournis ci-dessous dans leur version provisoire.
 
@@ -1648,12 +1606,10 @@ Le tableau budgétaire et les comptes sociaux 2025 seront définitivement approu
 La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 qui a supprimé la contribution à l’audiovisuel public prévoyait que les recettes du compte de concours financier « Avances à l’audiovisuel public » (CCF AVP) proviendrait, jusqu’au 31 décembre 2024, d’une fraction du produit de la taxe sur la valeur ajoutée (TVA) déterminée chaque année par la loi de finances de l’année.
 
 <!-- p. 53 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 53 -->
 
 L’impossibilité de financer le secteur par affectation d’un montant de TVA à compter du 1er janvier 2025 a conduit à prévoir dans le texte initial du PLF pour 2025 la création d’une mission « Audiovisuel public » sur le budget général, d’une part, et à ne prévoir aucune ouverture de crédits sur le CCF AVP, d’autre part. L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public en parallèle des débats sur le PLF pour 2025 a pérennisé la possibilité d’affecter directement un montant déterminé d’une imposition de toute nature aux organismes du secteur de la communication audiovisuelle. La loi n° 2025-127 du 14 février 2025 de finances pour 2025 a entériné ce mode de financement en affectant un montant de TVA en recettes du CCF AVP et en inscrivant les crédits du secteur sur le compte.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -1688,7 +1644,6 @@ L’impossibilité de financer le secteur par affectation d’un montant de TVA 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 55 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 55 -->
 
 ### Justification par action
 
@@ -1728,7 +1683,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 843 : Radio France
 
 <!-- p. 58 -->
-<!-- entete-page: 58 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1755,7 +1709,6 @@ La stratégie engagée par Radio France depuis 2018 pour renforcer la diversité
 En 2025, Radio France a perçu une dotation de 652,1 M€. Ce montant représente une baisse de -5,0 M€ par rapport à 2024. L’entreprise avait en effet perçu, en 2024, 653,0 M€ du programme 843 au titre de son fonctionnement et 4,1 M€ du programme 848 (programme de transformation). En raison de la situation contrainte des finances publiques, ce niveau de financement s’est inscrit en-deçà de la trajectoire figurant dans le plan d’affaires du projet de COM de l’entreprise. Il n’a par ailleurs été définitivement arrêté qu’en cours d’exercice, la loi de finances initiale pour 2025 ayant été adoptée le 14 février 2025 avec un niveau de dotation inférieur de -7,5 M€ à celui inscrit au budget initial adopté en décembre 2025. Dans ce contexte de réduction de la dotation publique, la prévision d’atterrissage de fin d’année de Radio France affiche un résultat net excédentaire de +0,2 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 59 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1784,7 +1737,6 @@ En 2025, Radio France a perçu une dotation de 652,1 M€. Ce montant représent
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 60 -->
-<!-- entete-page: 60 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1817,7 +1769,6 @@ Les résultats atteints en matière de diversité de la programmation musicale d
 Ces résultats traduisent la politique active de soutien à la création musicale et aux talents, notamment francophones, déployée par Radio France.
 
 <!-- p. 61 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 61 -->
 
 #### INDICATEUR
 
@@ -1848,7 +1799,6 @@ Analyse globale des résultats et de la performance de l’objectif n° 1
 Les indicateurs fixés pour 2025 afin d’évaluer la richesse et la qualité de l’offre de programmes et d’événements culturels de Radio France, ainsi que sa mise à la disposition de tous les publics, ont tous été respectés. Ces résultats illustrent le statut de média public de référence et d’acteur majeur de la musique et de la culture de Radio France, et témoignent de la diversité de son offre radiophonique musicale et culturelle.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – S'adresser au public le plus large dans un environnement numérique
 
@@ -1885,7 +1835,6 @@ L’audience cumulée de France Inter atteint en 2025 12,5 % (retrouvant son niv
 Franceinfo voit son audience cumulée stabilisée avec 8,9 % en 2025. Elle reste cette année la troisième radio de France en audience cumulée avec 4,8 millions d’auditeurs chaque jour, soit un gain de 267 000 auditeurs en 5 ans. France Culture progresse encore en 2025 et atteint à nouveau un niveau record avec une audience cumulée de 3,6 % et des programmes écoutés par près de 2,1 millions d’auditeurs quotidiens (+71 000 auditeurs vs 2024, et +468 000 en cinq ans). La part d’audience de la station atteint à nouveau le niveau record de 3.2 % (stable en un an, +0.7pt en cinq ans).
 
 <!-- p. 63 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 63 -->
 
 Mouv’ voit son audience diminuer très légèrement à 0,5 % d’audience cumulée. Elle est caractérisée par la jeunesse de ses auditeurs (un tiers de ses auditeurs ont moins de 25 ans). En 2025, dans un contexte contraint sur le plan budgétaire, Radio France a décidé de faire évoluer l’antenne de Mouv’, dédiée à la valorisation de la musique urbaine auprès d’un public jeune, vers un format exclusivement musical. A terme, une évolution de sa distribution sera engagée avec une diffusion exclusivement numérique, en adéquation avec les usages de la jeunesse. FIP a atteint un niveau record avec chaque jour 743 000 auditeurs et atteint 1,5 % de part d’audience (stabilisé à 1,5 d’audience cumulée), en dépit d’un nombre limité d’émetteurs. FIP a gagné 9 000 auditeurs en un an.
 
@@ -1923,7 +1872,6 @@ La fréquentation tous supports numériques enregistre une importante progressio
 Les écoutes de podcasts sur les supports Radio France et la présence de la marque sur les réseaux sociaux ont contribué à la progression des écoutes mensuelles à la demande, qui atteignent 280 millions en 2025 contre 238 millions en 2024. Radio France a poursuivi en 2025 le déploiement de ses contenus sur les supports numériques, avec des chiffres historiques faisant de Radio France à la fois le leader sur le live numérique et sur les podcasts. 1 podcast téléchargé en France sur 2 est un podcast Radio France.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 L’audience numérique des offres de Radio France progresse ainsi de manière significative.
 
@@ -1956,7 +1904,6 @@ Analyse globale des résultats et de la performance de l’objectif n° 2
 Avec 14,3 millions d’auditeurs quotidiens et 335 millions de visites par mois tous supports numériques, les sept antennes de Radio France ont enregistré de très bons résultats en 2025 tant sur le linéaire que sur le numérique dans un marché en recul. Ce succès repose sur la qualité et la complémentarité des contenus du service public de la radio, avec une affirmation de la singularité de chacune des antennes, une diversité des productions radiophoniques et des programmes de création, une offre d’information diverse, un renouvellement des formats au regard notamment de l’évolution des usages du public : en 2025, chaque mois, ce sont 41,8 millions de Français qui ont écouté, consulté, podcasté ou visionné un contenu Radio France : 3 Français sur 4 sont ainsi en contact avec Radio France chaque mois.
 
 <!-- p. 65 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 65 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -2011,7 +1958,6 @@ En 2025, les charges de personnel s’élèveraient à 424,1 M€, en augmentati
 S’agissant des personnels permanents, l’écart par rapport au BR (-0,3 M€) s’explique notamment par une diminution de -24 ETP qui s’explique notamment par la transformation numérique de Mouv’. Cette baisse d’effectifs conduit à la baisse de la rémunération des permanents (-2,3 M€) et à la baisse associée des cotisations patronales (-0,8 M€). Les dépenses de personnels occasionnels (-1,0 M€) sont en baisse par rapport au budget rectificatif (diminution des effectifs associées à un effet taux de charges favorable) grâce à la réorganisation permise par le nouveau projet éditorial de Mouv’, malgré la stabilité des charges de cachetiers et des piges et un effet défavorable lié au taux de charges.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 En 2025, le nombre d’ETP en CDI serait de 4 030, contre 4 054 au budget rectificatif 2025 et 4 050 au réel 2024. Les ETP CDD s’établiraient à 350, contre 348 en 2024, et 366 au budget rectificatif 2025.
 
@@ -2072,7 +2018,6 @@ Sources des données : Radio France, comptes 2023 et 2024, Budget Rectificatif 2
 La reprévision 2025 évalue à +0,4 M€ le résultat d’exploitation pour 2025, pour un budget rectificatif 2025 en déficit de -5,4 M€. Cette nette amélioration est rendue possible grâce aux économies sur l’exercice générées par le nouveau projet éditorial de Mouv’, déployé à compter de septembre 2025 pour la saison 2025/2026. Les ressources propres en progression contribuent également à cet équilibre ainsi qu’une bonne maîtrise des charges de personnel. Enfin, on peut noter un niveau de reprises de provisions et des impôts et taxes favorable sur l’exercice.
 
 <!-- p. 67 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 67 -->
 
 #### INDICATEUR
 
@@ -2103,7 +2048,6 @@ Analyse globale des résultats et de la performance de l’objectif n° 3
 La prévision d’arrêté des comptes 2025 (avec un résultat net déficitaire de -0,2 M€ et un résultat d’exploitation bénéficiaire de +0,4 M€) est en nette amélioration par rapport au Budget Rectificatif 2025 qui, compte tenu de la diminution tardive (février 2025) de la dotation publique de fonctionnement, prévoyait un déficit de -5,3 M€. L’entreprise est parvenue, grâce notamment à ses efforts d’économies (sur les charges de personnel et le nouveau projet éditorial de Mouv’) et à des ressources propres en progression à combler l’intégralité du déficit attendu au budget rectificatif pour présenter une prévision 2025 à l’équilibre.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -2149,7 +2093,6 @@ La prévision d’arrêté des comptes 2025 (avec un résultat net déficitaire 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 69 -->
 
 <!-- tableau id=p069-t164 pages=69 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -2178,7 +2121,6 @@ La prévision d’arrêté des comptes 2025 (avec un résultat net déficitaire 
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2215,7 +2157,6 @@ Les achats et charges externes s’établissent à 183,9 M€ dans la PFA, en pr
 La hausse par rapport au BR s’explique principalement des droits d’auteur en hausse (+1,1 M€), justifiés par des taux phonographiques plus hauts qu’attendu et la hausse des droits versés à la SCAM en lien avec les recettes perçues par le biais de l’accord DVP avec Meta.
 
 <!-- p. 71 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 71 -->
 
 Les charges de personnel s’élèvent à 424,1 M€ dans la PFA, en augmentation par rapport aux comptes 2024 (+1,8 M€) et en baisse par rapport au budget rectificatif 2025 (-1,6 M€).
 
@@ -2248,7 +2189,6 @@ Les investissements correspondant aux acquisitions d’immobilisations prévues 
 Les principales données financières issues de la prévision de fin d’année 2025 sont présentées ci-après.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p072-t633 pages=72 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -2263,12 +2203,10 @@ Les principales données financières issues de la prévision de fin d’année 
 La loi n° 2022-1157 du 16 août 2022 de finances rectificative pour 2022 qui a supprimé la contribution à l’audiovisuel public prévoyait que les recettes du compte de concours financier « Avances à l’audiovisuel public » (CCF AVP) proviendrait, jusqu’au 31 décembre 2024, d’une fraction du produit de la taxe sur la valeur ajoutée (TVA) déterminée chaque année par la loi de finances de l’année.
 
 <!-- p. 73 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 73 -->
 
 L’impossibilité de financer le secteur par affectation d’un montant de TVA à compter du 1er janvier 2025 a conduit à prévoir dans le texte initial du PLF pour 2025 la création d’une mission « Audiovisuel public » sur le budget général, d’une part, et à ne prévoir aucune ouverture de crédits sur le CCF AVP, d’autre part. L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public en parallèle des débats sur le PLF pour 2025 a pérennisé la possibilité d’affecter directement un montant déterminé d’une imposition de toute nature aux organismes du secteur de la communication audiovisuelle. La loi n° 2025-127 du 14 février 2025 de finances pour 2025 a entériné ce mode de financement en affectant un montant de TVA en recettes du CCF AVP et en inscrivant les crédits du secteur sur le compte.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -2303,7 +2241,6 @@ L’impossibilité de financer le secteur par affectation d’un montant de TVA 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 75 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 75 -->
 
 ### Justification par action
 
@@ -2343,7 +2280,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 844 : France Médias Monde
 
 <!-- p. 78 -->
-<!-- entete-page: 78 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2376,7 +2312,6 @@ L’entreprise présente une situation budgétaire équilibrée en 2025 (résult
 En outre, la loi de finances de fin de gestion à rehausser les crédits versés à France Médias Monde de +9,9 M€ au titre de la compensation des effets fiscaux, en particulier de la taxe sur la valeur ajoutée payée sur les achats internationaux hors de l’Union européenne payée au cours des exercices 2022, 2023 et 2024. (Ils sont donc sans effet sur l’exercice budgétaire 2025.)
 
 <!-- p. 79 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 79 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2405,7 +2340,6 @@ En outre, la loi de finances de fin de gestion à rehausser les crédits versés
 ##### INDICATEUR 3.4 : Index égalité femmes-hommes
 
 <!-- p. 80 -->
-<!-- entete-page: 80 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2440,7 +2374,6 @@ Cette évolution prend en compte une augmentation des dépenses de programmes de
 Ces facteurs de hausse sont en partie compensés par la diminution en 2025 des opérations exceptionnelles développées en 2024 pour couvrir par exemple les Jeux Olympiques et la Coupe d’Afrique des Nations.
 
 <!-- p. 81 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 81 -->
 
 En parallèle, les charges d’exploitation augmentent de 1,4 % passant de 290,7 M€ en 2024 à 294,6 M€ en 2025.
 
@@ -2498,7 +2431,6 @@ En 2025, les opinions favorables évaluant l’expertise, l’objectivité et la
 - Au Maghreb, France 24 connaît également un léger recul des opinions favorables (-2 points). La chaîne est confrontée à la concurrence d’autres médias internationaux (Al Jazeera / Al Arabya) notamment sur des sujets propres aux conflits au Moyen-Orient. Le score global de FMM reste néanmoins nettement supérieur à celui de 2023, qui avait été marquée par le début du conflit Israël-Hamas pendant le terrain d’étude.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - Au Proche & Moyen-Orient, en 2025, MCD voit son score d’image global progresser à nouveau (+4 points par rapport à 2024).
 
@@ -2536,7 +2468,6 @@ Pour les sources des données, se référer au PAP 2025.
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 83 -->
 
 <!-- tableau id=p083-t124 pages=83 -->
 | Notoriété totale –Grand public | Unité | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 | Réalisation 2019 | Réalisation 2020 | Réalisation 2021 | Réalisation 2022 | Réalisation 2023 | Réalisation 2024 | Réalisation 2025 | Prévision 2026 |
@@ -2565,7 +2496,6 @@ En 2025, les résultats de notoriété de France 24 et de RFI sont globalement s
 L’Europe ne fait plus partie du périmètre d’étude commandée par FMM en 2025.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -2612,7 +2542,6 @@ Pour les sources des données, se référer au PAP 2025.
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 85 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2637,7 +2566,6 @@ En 2025, l’audience hebdomadaire broadcast de Monte Carlo Doualiya, mesurée d
 Tout comme France 24, ces résultats s’inscrivent dans un contexte de poursuite des conflits dans la zone et de polarisation forte des acteurs médiatiques. L’augmentation de l’empreinte numérique de MCD compense ces baisses et stabilise les performances globales de la chaîne.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -2686,7 +2614,6 @@ Tous environnements confondus, France Médias Monde enregistre en tout plus de 4
 - 19,5 millions de contenus délinéarisés consommés mensuellement pour les offres InfoMigrants (17,2 millions, +27 % vs 2024) et ENTR / ZOA (2,3 millions). A noter que l’offre ZOA porte sur 3 mois en 2025. FMM affiche 401,2 millions de lancements vidéo par mois (4,8 milliards de lancements sur l’année et +28 % vs 2024), soit un niveau record, témoignant de la contribution croissante des offres de proximité aux performances du groupe. Les tendances observées au fil de l’année révèlent toutefois un environnement en recomposition constante, en témoigne la reprise soutenue de Facebook (199,3 millions de vidéos par mois et +41 % vs 2024), l’inflexion de YouTube en fin d’année (130,0 millions par mois et +10 % par rapport à 2024), tandis que TikTok (35,5 millions par mois, soit un doublement par rapport à 2024) et Instagram (28,9M par mois et +70 % par rapport à 2024) s’installent progressivement comme des relais majeurs de diffusion.
 
 <!-- p. 87 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 87 -->
 
 Les environnements propriétaires totalisent 39,9 millions de visites mensuelles en 2025, en recul de -8 % par rapport à l’exercice précédent. Cette évolution notamment liée aux évolutions algorithmiques de Google et de l’ensemble de son écosystème – Discover notamment – structurant les parcours d’accès vers les environnements propriétaires de FMM. A noter que l’ensemble des médias internationaux connaissent la même dépendance à l’égard de ces plateformes.
 
@@ -2731,7 +2658,6 @@ Précisions méthodologiques  :
 Sources de données : France Médias Monde
 
 <!-- p. 88 -->
-<!-- entete-page: 88 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -2774,7 +2700,6 @@ Source des données : France Médias Monde.
 Les ressources propres de France Médias Monde s’élèvent en 2025 à 14,1 M€, en légère augmentation de +0,3 M€ par rapport à 2024. Elles prennent en compte 4,9 M€ de recettes publicitaires sur tous les environnements tant
 
 <!-- p. 89 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 89 -->
 
 « broadcast » que numérique (en baisse de 0,4 M€, l’augmentation des recettes publicitaires numériques n’étant pas suffisante pour compenser la baisse des recettes « broadcast »), 3,2 M€ de ressources propres diverses (en hausse de +0,7 M€ du fait de l’augmentation en 2025 des recettes sur les droits voisins sur le numérique) et 6,0 M€ liés à des subventions apportées par des bailleurs de fonds internationaux (niveau globalement stable d’une année sur l’autre). Il convient de rappeler que la progression des recettes commerciales de FMM reste structurellement affectée par le morcellement du marché publicitaire international, d’ores et déjà dominé par les diffuseurs anglophones, du rapport de force déséquilibré vis-à-vis des grands acteurs du numérique qui captent l’essentiel des revenus, et par certaines évolutions réglementaires africaines affectant les décrochages publicitaires locaux (en particulier concernant RFI).
 
@@ -2819,14 +2744,12 @@ Source des données : France Médias Monde.
 Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et comporte cinq paramètres : l’écart de rémunération entre les femmes et les hommes à poste égal et âge comparable, le nombre de femmes parmi les dix plus hautes rémunérations, le pourcentage de salariées ayant bénéficié d’une augmentation dans l’année de leur retour de congés maternité, l’écart de taux de promotions entre les femmes et les hommes ainsi que l’écart de taux d’augmentations individuelles de salaire.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
 L’index égalité femmes-hommes présente un total de 99 points en 2025, stable par rapport à 2024. Ce résultat témoigne de la priorité donnée par FMM quant au respect de la parité.
 
 <!-- p. 91 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 91 -->
 
 ## Présentation des crédits
 
@@ -2874,7 +2797,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2025, stabl
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p092-t136 pages=92 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -2915,7 +2837,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2025, stabl
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 93 -->
 
 <!-- tableau id=p093-t136 pages=93 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -2926,7 +2847,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2025, stabl
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -2961,7 +2881,6 @@ L’index égalité femmes-hommes présente un total de 99 points en 2025, stabl
 - Le lancement d’une plateforme IA interne à l’entreprise, à disposition de l’ensemble des collaborateurs depuis le mois de juin, qui permet d’accéder à tous les outils d’IA rendus accessibles aux salariés de FMM dans un cadre sécurisé (« Chat FMM », outil de transcription, de traduction et de sous-titrage, outil de retouches audio, outil de chapitrage, etc.) ;
 
 <!-- p. 95 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 95 -->
 
 ##### 2 / Les comptes en 2025
 
@@ -2976,7 +2895,6 @@ En outre, la loi de finances de fin de gestion à rehausser les crédits versés
 Dans le détail, le compte de résultat analytique « métier » de France Médias Monde pour l’année 2025 se présente comme suit :
 
 <!-- p. 96 -->
-<!-- entete-page: 96 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2.1 / Analyse des principaux écarts entre le budget initial 2025 et le réalisé 2025
 
@@ -2991,7 +2909,6 @@ Les principales évolutions financières sur l’année 2025 par rapport au budg
 - une augmentation nette des ressources propres de +0,2 M€ en raison de la hausse des recettes liées aux droits voisins des éditeurs sur le numérique (0,9 M€) du fait de la prise en compte en 2025 d’un versement de Meta (avec effet de rattrapage 2019-2024), ainsi que de l’augmentation des recettes numériques (0,2 M€), de distribution payante (0,2 M€) et de la commercialisation des éditions musicales (0,1 M€). Ces ressources supplémentaires permettent de compenser les retraits sur les recettes publicitaires TV (-0,5 M€) et radio (-0,5 M€) ainsi qu’une légère baisse de l’activité de l’Académie de formation (-0,2 M€) ;
 
 <!-- p. 97 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 97 -->
 
 - une économie sur la contribution sociale de solidarité des sociétés (appelée « C3S »). Cette taxe est calculée sur la base du chiffre d’affaires de FMM. Dans un souci d’optimisation de ses coûts, l’entreprise a mené une démarche volontaire auprès de l’URSSAF afin d’exclure les concours publics qui viennent financer les activités et missions de FMM du périmètre de son chiffre d’affaires afin de bénéficier sur 2025 d’une économie de « C3S » de 1,5 M€, dont 1,0 M€ au titre de la rétroactivité sur les années précédentes (non reconductible sur 2026) et 0,5 M€ récurrent chaque année ;
 
@@ -3016,7 +2933,6 @@ Ces facteurs positifs pour 11,1 M€ permettent de compenser certaines augmentat
 Tous les autres produits et charges de l’année 2025 restent globalement stables par rapport au budget initial 2025.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 A noter que, en termes de présentation, les dépenses de transformation engagées en 2024 et reconductibles sur 2025 ont été réaffectées dans les différentes directions concernées (rédactions et directions technique et des environnements numériques), tant dans le budget initial que dans le réalisé 2025.
 
@@ -3045,7 +2961,6 @@ Le résultat net dégagé par FMM en 2025 prend en compte les principales évolu
 - une provision liée au fort risque d’augmentation du coût des fréquences FM de RFI au Sénégal (+0,9 M€) à la suite d’un changement de la réglementation sénégalaise (cf. ci-dessus) ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 99 -->
 
 - diverses autres augmentations de dépenses à hauteur de +2,9 M€ prenant en compte notamment l’augmentation des coûts des litiges et départs négociés (+1,8 M€) et la non reconduction en 2025 de certains ajustements ponctuels favorables (reprises de provisions et engagements antérieurs) comptabilisés en 2024 pour 1,3 M€ ;
 
@@ -3068,7 +2983,6 @@ L’impossibilité de financer le secteur par affectation d’un montant de TVA 
 L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public en parallèle des débats sur le PLF pour 2025 a pérennisé la possibilité d’affecter directement un montant déterminé d’une imposition de toute nature aux organismes du secteur de la communication audiovisuelle. La loi n° 2025-127 du 14 février 2025 de finances pour 2025 a entériné ce mode de financement en affectant un montant de TVA en recettes du CCF AVP et en inscrivant les crédits du secteur sur le compte.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -3103,7 +3017,6 @@ L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réf
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 101 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 101 -->
 
 ### Justification par action
 
@@ -3143,7 +3056,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 845 : Institut national de l'audiovisuel
 
 <!-- p. 104 -->
-<!-- entete-page: 104 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3168,7 +3080,6 @@ Note : Sont présentées ci-après les données prévisionnelles d’arrêté de
 Note 2 : Le rapport annuel de performance (RAP) 2024 comportait une erreur matérielle concernant le niveau de dotation publique octroyé à l’INA. En 2024, l’INA a perçu une dotation publique de 105,2 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 105 -->
 
 ##### RECAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -3191,7 +3102,6 @@ Note 2 : Le rapport annuel de performance (RAP) 2024 comportait une erreur maté
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 106 -->
-<!-- entete-page: 106 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3228,7 +3138,6 @@ Après 90 000 supports physiques (DVD) du dépôt légal dématérialisés et tr
 L’INA atteint ainsi pour cette deuxième année d’activité un total de 240 000 DVD transcrits sur robotique, soit 49,68 % du volume total des supports à traiter sur la période 2024-2027. Les supports DVD restent prioritaires du fait du volume total que représente cette typologie, la plus importante, et en raison également de la capacité de l’INA à mettre en place rapidement cette première chaîne de traitement.
 
 <!-- p. 107 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 107 -->
 
 #### INDICATEUR
 
@@ -3269,7 +3178,6 @@ L’INA fait aujourd’hui partie intégrante du quotidien numérique des Franç
 - près de deux jeunes sur trois (18-34 ans) sont touchés par les contenus de l’INA sur les réseaux sociaux et nos chaînes YouTube ;
 
 <!-- p. 108 -->
-<!-- entete-page: 108 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 - les audiences de l’INA ont un taux de confiance élevé : plus de 91 % au global (18 ans et plus) et de 87 % chez les 18-34 ans.
 
@@ -3310,7 +3218,6 @@ Remarque  : Les données sont prévisionnelles.
 Le taux d’insertion professionnelle pour l’année 2025 atteint 84 % pour l’ensemble des diplômes d’INA Campus, en hausse de +1,5 point par rapport à 2024 (82,5 %).
 
 <!-- p. 109 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 109 -->
 
 #### OBJECTIF 3 – Assurer la maîtrise de la masse salariale, optimiser la gestion et être une entreprise de média exemplaire
 
@@ -3358,7 +3265,6 @@ Pour l’année 2025, la masse salariale (hors charges d’intermittence) s’é
 Le montant des frais généraux de l’INA s’établit à 2,9 M€ en 2025 soit une baisse de -0,2 M€ par rapport au niveau de 2024 (3,1 M€), essentiellement due à la diminution des dépenses énergétiques du fait des travaux des rénovations réalisés. Rapportée aux charges d’exploitation, la part des frais généraux s’établit à 5 %. Cet indicateur confirme l’efficacité de la démarche de maîtrise des charges et plus particulièrement sur celles relevant de la catégorie des frais généraux comme la téléphonie, mobile et fixe, les abonnements ou les fournitures administratives.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -3411,7 +3317,6 @@ Le chiffre d’affaires réalisé s’établit à un niveau de 41,4 M€, en rec
 - les recettes tirées des conventions atteignent 11,8 M€ (stable par rapport à 2024).
 
 <!-- p. 111 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 111 -->
 
 #### INDICATEUR
 
@@ -3436,7 +3341,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’INA suit l’évolution de son index égalité femmes-hommes : cet indicateur doit permettre de mettre en lumière le niveau d’égalité salariale atteint au sein de l’Institut. Ses critères sont définis par la loi du 5 septembre 2018. L’indicateur 3.3 relatif à l’index égalité femmes-hommes est en légère hausse par rapport à 2024 (+1 point) à 99/100 et conforme à la cible qui avait été fixée pour 2025 (≥ 98/10).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -3482,7 +3386,6 @@ L’INA suit l’évolution de son index égalité femmes-hommes : cet indicateu
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 113 -->
 
 <!-- tableau id=p113-t136 pages=113 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -3511,7 +3414,6 @@ L’INA suit l’évolution de son index égalité femmes-hommes : cet indicateu
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -3542,7 +3444,6 @@ En 2025, l’INA a poursuivi ses travaux en fond en matière de numérisation, a
 Afin de renforcer la sécurisation et l’innovation en termes de gestion et de communication des données de documentation et de gestion associées aux archives audiovisuelles conservées par l’INA, le projet d’un nouveau système d’information pour la gestion des collections, permettant de suivre un contenu de la collecte à la mise à disposition des collections pour les publics tant académiques que professionnels (Neva, Notilus, Lac de données) a été poursuivi en 2025. Dans ce contexte, l’INA a accéléré sa réflexion et ses actions en matière d’intégration de traitements à base d’intelligence artificielle dans les processus de gestion des contenus et des données, avec le déploiement d’un moteur de recherche sémantique fondé sur la transcription de l’exhaustivité du fonds à usage professionnel, soit plus de 2 millions d’heures transcrites.
 
 <!-- p. 115 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 115 -->
 
 ###### Enrichissement des collections patrimoniales
 
@@ -3565,7 +3466,6 @@ Le chiffre d’affaires de la direction Data & Technologies (0,6 M€), en lég�
 Les charges d’exploitation, hors personnel, s’élèvent à 53,2 M€, en progression de +1,3 M€ par rapport à celles constatées en 2024 notamment dans les domaines technologiques et de la direction Éditoriale.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 Les charges liées aux amortissements, provisions et à la production immobilisée (19,3 M€) sont en légère diminution par rapport à 2024 (-2,1 M€), en lien avec l’évolution du niveau d’investissement et des reprises de provisions.
 
@@ -3576,7 +3476,6 @@ Les investissements s’élèvent à 21,7 M€ hors projets immobiliers, en repl
 Note : Ces données correspondent aux données prévisionnelles d’arrêté des comptes 2025. La clôture des comptes de l’INA n’étant pas définitive à la date de rédaction du présent document, les chiffres présentés ci-dessous n’ont pas encore été certifiés par les commissaires aux comptes, ni approuvés par les instances de gouvernance de l’établissement.
 
 <!-- p. 117 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 117 -->
 
 <!-- tableau id=p117-t136 pages=117 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -3595,7 +3494,6 @@ L’impossibilité de financer le secteur par affectation d’un montant de TVA 
 L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public en parallèle des débats sur le PLF pour 2025 a pérennisé la possibilité d’affecter directement un montant déterminé d’une imposition de toute nature aux organismes du secteur de la communication audiovisuelle. La loi n° 2025-127 du 14 février 2025 de finances pour 2025 a entériné ce mode de financement en affectant un montant de TVA en recettes du CCF AVP et en inscrivant les crédits du secteur sur le compte.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -3630,7 +3528,6 @@ L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réf
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 119 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 119 -->
 
 ### Justification par action
 
@@ -3670,7 +3567,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 847 : TV5 Monde
 
 <!-- p. 122 -->
-<!-- entete-page: 122 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -3715,7 +3611,6 @@ En 2025 pour la première année de son nouveau plan stratégique 2025-2028 TV5M
 ##### INDICATEUR 3.3 : Index égalité femmes-hommes
 
 <!-- p. 123 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 123 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -3750,7 +3645,6 @@ Source des données : TV5 Monde.
 La part des dépenses de programmes dans les charges d’exploitation totales de TV5 Monde s’inscrit en légère baisse en 2025 par rapport à 2024 (-0,2 pt). Cette diminution s’explique par la croissance des dépenses liées au dispositif technique de diffusion de la chaîne dans le cadre de son renouvellement. Ces charges s’inscrivent au dénominateur du ratio mesuré par l’indicateur.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### OBJECTIF 2 – Développer la présence française et francophone dans le paysage audiovisuel mondial
 
@@ -3800,7 +3694,6 @@ Afrique du Nord et Moyen Orient : Kantar Africascope Maghreb ; Ipsos Lebanon –
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, par le total de personnes interrogées. En Afrique francophone, 98 % des cadres et dirigeants interrogés, et 83 % des 15 ans et plus, déclarent connaître TV5MONDE, ce qui la classe 2e chaîne internationale sur les deux critères.
 
 <!-- p. 125 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 125 -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3838,7 +3731,6 @@ L’indicateur « consommation des contenus délinéarisés » correspond au nom
 Source des données : Piano Analytics, plateformes propriétaires tierces (Youtube, France.tv, Unis.tv et FAST). Pour les réseaux sociaux : jusque fin 2024, données plateformes Facebook, Twitter, Instagram et Tiktok. A compter de janvier 2025, les données issues des réseaux sociaux sont comptabilisées à l’aide d’un nouvel outil, Emplifi, sur la base d’une méthodologie de calculs améliorée. En effet, la définition des vidéos vues, notamment sur Meta, évoluant régulièrement, TV5MONDE a choisi d’homogénéiser et d’aligner les indicateurs des différents réseaux sociaux pour des raisons de justesse. De plus, ce nouvel outil permet désormais d’élargir la mesure à l’ensemble des comptes sociaux de l’entreprise, ce qui n’était pas possible jusqu’à présent.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### ANALYSE DES RESULTATS
 
@@ -3861,7 +3753,6 @@ Maîtrise des charges et des effectifs
 Charges de personnel La maîtrise des coûts rend nécessaire la maîtrise de l’évolution de la masse salariale. Les salaires des correspondants étrangers salariés sont inclus dans cet indicateur.
 
 <!-- p. 127 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 127 -->
 
 Nombre d’ETP (équivalents temps plein) permanents et non permanents Cet indicateur permet de suivre l’évolution des effectifs.
 
@@ -3906,7 +3797,6 @@ En 2025, les ressources propres de TV5 Monde s’établissent à 8,9 M€, soit 
 L’indicateur de suivi « part des ressources propres élargies », qui intègre les ressources versées par les partenaires francophones au budget des « frais communs » de TV5 Monde (chacun d’entre eux finançant son apport en programmes sur son budget propre ou « frais spécifiques » ; autrement dit hors budget de la chaîne), s’élève à 31,2 %. En 2025 le pourcentage devait baisser en raison d’une hausse des frais spécifiques français (financement de 1,3 M€ apporté par le programme 209 – Solidarité à l’égard des pays en développement du Ministère de l’Europe et des Affaires Étrangères pour le développement de Tivi5 au Maghreb, la compensation par la France de la taxe sur les salaires) et de la diminution des contributions par le Canada et le Québec accordées à titre exceptionnel au cours des exercices précédents.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 #### INDICATEUR
 
@@ -3950,7 +3840,6 @@ Source des données : TV5 Monde.
 En 2025, l’effectif total de TV5 Monde s’établit à 396,7 ETP, en légère hausse de +3,6 ETP par rapport à 2024, principalement pour des raisons conjoncturelles (hausses d’activités liées à la réforme de l’offre éditoriale d’information qui ont impliqué ponctuellement des renforts et formations, et à la création d’un nouveau plateau). TV5 Monde a ainsi procédé à des recrutements sur postes permanents (nomination des directeurs des programmes et du marketing stratégique ainsi qu’intégration en fin d’année d’un ETP dans le cadre de la politique de réduction de la précarité). Les effectifs non permanents ont très légèrement augmenté en 2025.
 
 <!-- p. 129 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 129 -->
 
 Évolution des frais généraux En 2025, les frais généraux prévisionnels de TV5 Monde s’établissent à 16,1 M€ et sont en hausse par rapport à 2024 (+1,2 M€), principalement en raison de l’inflation et d’une hausse de charge constituée par la reprise en 2024 d’une provision pour perte de change significative constatée en 2023.
 
@@ -3979,7 +3868,6 @@ Mode de calcul : Cet indicateur est défini par la loi du 5 septembre 2018 et co
 L’index d’égalité femmes-hommes présente un total de 98 points sur un maximum de 100 points atteignables en 2025, l’objectif est ainsi atteint.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Présentation des crédits
 
@@ -4027,7 +3915,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 131 -->
 
 <!-- tableau id=p131-t164 pages=131 lignes="Prévision LFI 2024|Consommation 2024" -->
 - **Titre** : 2024 / CREDITS DE PAIEMENT
@@ -4068,7 +3955,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p132-t164 pages=132 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -4079,7 +3965,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 133 -->
 
 ## Justification au premier euro
 
@@ -4108,7 +3993,6 @@ L’index d’égalité femmes-hommes présente un total de 98 points sur un max
 Le nombre de foyers raccordés à la chaîne a baissé de -3,3 % en 2025, une perte essentiellement imputable à l’arrêt de la distribution sur l’opérateur Vodafone en Allemagne (-13 millions), décidé pour des raisons d’économies. De légères baisses sont constatées également en Asie et en Amérique où la télévision payante recule face aux offres des plateformes. La croissance se poursuit en Afrique subsaharienne (+6,7 %) et au Maghreb Orient (+6 %). La chaîne est de nouveau suspendue au Mali depuis mai 2025 après avoir couvert une manifestation. Dans le même temps, les chaînes FAST de TV5MONDE sont désormais distribuées dans 13,1 millions de foyers, compensant les pertes de foyers traditionnels. La distribution devrait progresser en 2026.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### LES COMPTES EN 2025
 
@@ -4127,7 +4011,6 @@ Les autres charges d’exploitation (coûts liés à la cybersécurité et à la
 Les comptes s’établissent à l’équilibre pour l’année 2025.
 
 <!-- p. 135 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 135 -->
 
 <!-- tableau id=p135-t136 pages=135 -->
 - **Titre** : PASSAGE DU PLF A LA LFI
@@ -4146,7 +4029,6 @@ L’impossibilité de financer le secteur par affectation d’un montant de TVA 
 L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réforme du financement de l’audiovisuel public en parallèle des débats sur le PLF pour 2025 a pérennisé la possibilité d’affecter directement un montant déterminé d’une imposition de toute nature aux organismes du secteur de la communication audiovisuelle. La loi n° 2025-127 du 14 février 2025 de finances pour 2025 a entériné ce mode de financement en affectant un montant de TVA en recettes du CCF AVP et en inscrivant les crédits du secteur sur le compte.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Dépenses pluriannuelles
 
@@ -4181,7 +4063,6 @@ L’adoption de la loi organique n° 2024-1177 du 13 décembre 2024 portant réf
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 137 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 137 -->
 
 ### Justification par action
 
@@ -4221,7 +4102,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 # PROGRAMME 848 : Programme de transformation
 
 <!-- p. 140 -->
-<!-- entete-page: 140 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4236,7 +4116,6 @@ Le programme 848 a vocation à financer des projets de transformation prioritair
 Les versements réalisés au titre de ces projets s’inscrivent dans une démarche incitative : en cas de non-réalisation des projets sélectionnés ou de retard dans leur déploiement, le montant des versements alloués à l’entreprise concernée au titre de cette enveloppe pourra être ajusté. Le « Programme de transformation » n’est pas doté en 2026.
 
 <!-- p. 141 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 141 -->
 
 ## Présentation des crédits
 
@@ -4289,7 +4168,6 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: 142 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ##### 2024 / PRESENTATION PAR ACTION ET TITRE DES CREDITS VOTES (LFI) ET DES CREDITS CONSOMMES
 
@@ -4336,7 +4214,6 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 143 -->
 
 <!-- tableau id=p143-t152 pages=143 -->
 - **Titre** : PRESENTATION PAR TITRE ET CATEGORIE DES CREDITS CONSOMMES
@@ -4352,7 +4229,6 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ## Justification au premier euro
 
@@ -4395,7 +4271,6 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 145 -->
 
 ### Dépenses pluriannuelles
 
@@ -4431,7 +4306,6 @@ Les versements réalisés au titre de ces projets s’inscrivent dans une démar
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2025 + reports 2024 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 146 -->
-<!-- entete-page: 146 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 ### Justification par action
 
@@ -4474,7 +4348,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers 147 -->
 
 <!-- tableau id=p147-t161 pages=147 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 03 – Radio France
@@ -4515,7 +4388,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 PLRG – RAP – Compte d'affectation spéciale / Compte de concours financiers -->
 
 <!-- tableau id=p148-t167 pages=148 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 05 – Institut national de l'audiovisuel

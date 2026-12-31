@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 ANNEXE A U PROJET D E L O I D E FINANCES P O U R 2023
 
@@ -68,7 +67,6 @@ Le titre 2 « Faits et chiffres » offre, entre autres, un panorama chiffré sur
 ##### Caractéristiques des agents de la fonction publique en 2020
 
 <!-- p. 9 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Évolution des effectifs de la fonction publique en 2020
 
@@ -99,7 +97,6 @@ La fonction publique (hors bénéficiaires de contrats aidés) représente 19,9�
 Fin 2020, en France (hors Mayotte), hors contrats aidés, la fonction publique emploie 5,66 millions d’agents, soit 50 100 de plus que fin 2019 (voir Sources et définitions). En moyenne, entre 2011 et 2020, l’emploi public progresse au même rythme que l’emploi total (+ 0,5 % par an) [Figure 2]. Entre 2011 et 2019 et notamment à partir de 2015, l’emploi total a davantage augmenté que l’emploi public, mais en 2020, l’emploi public poursuit
 
 <!-- p. 10 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -164,7 +161,6 @@ Champ emploi FP : Emplois principaux, tous statuts, France (hors Mayotte). Hor
 Champ emploi total : Salariés et non-salariés des secteurs public et privé, y compris bénéficiaires de contrats aidés.
 
 <!-- p. 11 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Évolution des effectifs de la fonction publique en 2020
 
@@ -194,7 +190,6 @@ Enfin, l’évolution des effectifs en fin d’année ne rend pas compte de l’
 (2) Champ : Postes actifs dans l’année, tous statuts, France (hors Mayotte). Hors bénéficiaires de contrats aidés.
 
 <!-- p. 12 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -237,7 +232,6 @@ Globalement, la hausse de l’emploi public est portée par les EPA et les EPLE 
 [^2]: 2 Dans la suite de cette publication et dans les fiches complémentaires associées consultables en ligne sont regroupés sous le terme d’EPA l’ensemble des établissements publics nationaux hors établissements publics industriels et commerciaux, à savoir les EPA proprement dits, les
 
 <!-- p. 13 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Évolution des effectifs de la fonction publique en 2020
 
@@ -292,7 +286,6 @@ Au sein des EPA des ministères sociaux, la hausse des effectifs s’explique pa
 Au ministère de la Culture, un transfert en gestion d’environ 1 000 agents, entre le ministère qui gérait jusqu’à présent ses fonctionnaires en poste au musée d’Orsay et au château de Versailles et ces établissements publics, explique l’écart d’évolution de l’emploi entre le ministère (– 9,8 %) et ses EPA (+ 3,4 %). Au total, au sein de ce ministère, la baisse de 600 postes s’explique par le contexte sanitaire (avec notamment la fermeture des musées en fin d’année) et par un moindre recours aux contractuels.
 
 <!-- p. 14 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -343,7 +336,6 @@ Outre ces évolutions, conformément aux orientations du projet de loi de financ
 Enfin, les effectifs des ministères économiques et financiers (– 3 000, soit – 2,0 %) et de la Transition écologique et solidaire, du Logement et de l’Habitat durable (– 1 200, soit – 1,7 %) continuent de diminuer. Aux ministères
 
 <!-- p. 15 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Évolution des effectifs de la fonction publique en 2020
 
@@ -380,7 +372,6 @@ Un agent sur deux (hors agents affectés au ministère des Armées et dans les s
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -413,7 +404,6 @@ Hors contrats aidés, en 2020, les effectifs de la FPH ont augmenté de manière
 Alors que les années précédentes la hausse de l’emploi concernait davantage les établissements médico-sociaux que les hôpitaux publics, ces derniers, en 2020, voient l’emploi y augmenter à un rythme similaire (+ 1,9 %). La progression de l’emploi dans les établissements d’hébergement pour personnes âgées (EHPA) est moins soutenue que l’évolution moyenne depuis 2010 (+ 4,1 %). À l’inverse, dans les hôpitaux, la hausse est particulièrement prononcée par rapport à la tendance sur dix ans (+ 0,4 %) ; et elle est plus soutenue pour les médecins (+ 2,6 %) que pour le reste du personnel.
 
 <!-- p. 17 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Évolution des effectifs de la fonction publique en 2020
 
@@ -454,7 +444,6 @@ Dans cette publication, les « agents publics » sont les salariés de la fo
 Un contrat aidé est un contrat de travail dérogatoire au droit commun, pour lequel l’employeur bénéficie d’aides qui peuvent prendre la forme d’une subvention à l’embauche, de l’exonération de certaines cotisations sociales, d’une aide à la formation.
 
 <!-- p. 18 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -477,7 +466,6 @@ Dans cette étude, le temps partiel regroupe les postes à temps partiel proprem
 - Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
 
 <!-- p. 19 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Caractéristiques et localisation des postes de la fonction publique en 2020
 
@@ -500,7 +488,6 @@ Par rapport à fin 2019, le nombre de contractuels dans l’ensemble de la fonct
 Le nombre de fonctionnaires se replie de 23 400 dans l’ensemble de la fonction publique, soit une baisse de 0,6 % par rapport à fin 2019. Par versant, c’est dans la FPT que la baisse est la plus importante : – 13 400 fonctionnaires (– 0,9 %), puis dans la FPH : – 3 700 (– 0,5 %) et finalement dans la FPE : – 6 300 (– 0,4 %).
 
 <!-- p. 20 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -528,7 +515,6 @@ Les « autres catégories et statuts » (les enseignants et documentalistes 
 (3) Pour respecter le secret statistique, dans la FPT, les militaires sont regroupés avec les fonctionnaires et les militaires volontaires avec les contractuels.
 
 <!-- p. 21 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Caractéristiques et localisation des postes de la fonction publique en 2020
 
@@ -581,7 +567,6 @@ La FPE emploie davantage de contrats à durée indéterminée (CDI) [59 %] et 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -621,7 +606,6 @@ Dans l’ensemble de la fonction publique, fin 2020, près de 107 800 agents o
 [^2]: 2 Les catégories hiérarchiques de la fonction publique correspondent : pour la catégorie A, à des fonctions de conception, de direction et d’encadrement ; pour la catégorie B, à des fonctions d’application et de rédaction ; pour la catégorie C, à des fonctions d’exécution. 3 Les données présentées dans la figure 2 sont arrondies à l’unité et l’écart n’est que d’un point. Toutefois, l’écart arrondi des données brutes est bien de deux points. De manière générale, dans la suite du document, les répartitions structurelles présentées dans les figures sont arrondies à l’unité. Ainsi, les écarts calculés à partir des données des figures peuvent différer de ceux présentés dans le texte qui eux se rapportent aux données brutes. 4 La liste des corps et cadres d’emploi A+ est publiée dans les définitions, sur le portail de la fonction publique, dans la rubrique « Études et
 
 <!-- p. 23 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Caractéristiques et localisation des postes de la fonction publique en 2020
 
@@ -665,7 +649,6 @@ En outre-mer, entre 2011 et 2020, le nombre d’agents civils a vivement augment
 [^5]: 5 À des fins de comparaisons entre territoires, l’indicateur est construit sans les militaires, car leur localisation géographique n’est pas renseignée dans Siasp. Sur le champ France (hors Mayotte) la prise en compte des militaires fait passer de 74 à 78 le nombre d’agents en ETP pour
 
 <!-- p. 24 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -712,7 +695,6 @@ En 2019, en Nouvelle-Calédonie, le secteur public (hors militaires) emploie 22�
 [^6]: 6 Ici, le taux d’administration correspond au nombre d’agents publics, y compris bénéficiaires de contrats aidés et militaires, au 2e trimestre 2021
 
 <!-- p. 25 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Caractéristiques et localisation des postes de la fonction publique en 2020
 
@@ -753,7 +735,6 @@ Les corps ou cadres d’emplois de fonctionnaires sont classés en trois catégo
 - la catégorie C pour les tâches d’exécution.
 
 <!-- p. 26 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -768,7 +749,6 @@ Bien qu’elle n’ait pas d’existence juridique, la notion de catégorie A+ e
 - Massis D. (2021), « En 2020, le nombre d’agents de la fonction publique territoriale est en recul », BIS n° 160, DGCL, décembre.
 
 <!-- p. 27 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Caractéristiques des agents de la fonction publique en 2020
 
@@ -793,7 +773,6 @@ Les femmes restent relativement peu nombreuses à occuper des postes de catégor
 [^1]: 1 Direction générale de l’administration et de la fonction publique. 2 La part des femmes dans la fonction publique provient ici de la source Siasp, utilisée dans cette publication pour l’ensemble des données sur la fonction publique, tandis que la part des femmes du privé est issue de l’enquête Emploi. Dans cette source, l’estimation de la part des femmes dans la fonction publique est de 65 % (cf. Insee Résultats, « Activité, emploi et chômage en 2020 » : https://www.insee.fr/fr/
 
 <!-- p. 28 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -827,7 +806,6 @@ Dans les trois versants, les agents de catégories A+ sont les plus âgés ; i
 [^3]: 3 L’âge moyen dans la fonction publique est issu de Siasp tandis que celui dans le privé provient de l’enquête Emploi. Dans cette source, l’âge moyen dans la fonction publique est de 45 ans. 4 Le vieillissement des effectifs de la FP est étudié en détail dans la vue « Les départs à la retraite dans la fonction publique » du rapport annuel
 
 <!-- p. 29 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Caractéristiques des agents de la fonction publique en 2020
 
@@ -898,7 +876,6 @@ Dans la fonction publique, comme dans le secteur privé, les jeunes sont plus di
 Dans la FPE et la FPT, les femmes sont plus souvent diplômées du supérieur que les hommes ; cet écart est, comme dans le secteur privé, davantage prononcé chez les moins de 35 ans. À l’inverse, dans la FPH, les hommes sont plus
 
 <!-- p. 30 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’emploi public
 
@@ -957,7 +934,6 @@ Le champ est la France hors Mayotte.
 La qualité des données sur les militaires s’est dégradée à partir de 2018 : les postes des militaires ne disposent notamment plus d’un identifiant individuel commun avec les autres déclarations d’agents publics. Ainsi, lorsqu’un
 
 <!-- p. 31 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Caractéristiques des agents de la fonction publique en 2020
 
@@ -998,7 +974,6 @@ Bien qu’elle n’ait pas d’existence juridique, la notion de catégorie A+ e
 ##### Les départs à la retraite dans la fonction publique
 
 <!-- p. 35 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Les personnels entrant et sortant de la fonction publique en 2020
 
@@ -1027,7 +1002,6 @@ Les mouvements d’entrée-sortie concernent surtout les contractuels, du fait d
 [^1]: 1 Direction générale de l’administration et de la fonction publique. 2 On définit les entrants comme les agents présents dans les décomptes de l’emploi public au 31 décembre 2020 et pas au 31 décembre 2019.
 
 <!-- p. 36 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 <!-- tableau id=p036-t135 pages=36 -->
 - **Titre** : Figure 1 : Nombre d’entrants et de sortants et taux d’entrée et de sortie, par versant, sexe et statut en 2020
@@ -1077,7 +1051,6 @@ Lecture : Au 31 décembre 2020, on compte 468 300 entrants dans la fonctio
 En 2020, dans la FPE, le nombre d’entrants et de sortants hors mouvements inter-versants de la fonction publique diminue légèrement. Le nombre d’entrants s’établit à 181 600 (Figure 2), en baisse de 0,7 % par rapport à 2019. Le taux d’entrée s’établit à 8,3 %. Le nombre d’entrées de contractuels diminue (– 3,4 %) après une augmentation soutenue en 2019 (+ 8,4 %). Cette baisse est imputable à la diminution des recrutements d’anciens bénéficiaires de contrats aidés en tant que contractuels (8 100 contre 17 300 en 2019), ici comptés comme des entrées dans la fonction publique. Les autres recrutements de contractuels continuent de progresser (+ 4,4 %). En outre, le nombre d’entrées de fonctionnaires augmente (+ 5,4 %) après une forte baisse en 2019 (– 11,2 %). Le nombre de sortants de la FPE s’établit à 153 200, en baisse de 6,2 % par rapport à 2019. Cette diminution est portée par les contractuels, qui représentent la moitié des sortants de la FPE et pour lesquels le nombre de sorties baisse. Le taux de sortie est ainsi de 7,0 % (– 0,5 point sur un an). Le taux de rotation s’établit à 7,6 % (– 0,4 point).
 
 <!-- p. 37 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les personnels entrant et sortant de la fonction publique en 2020
 
@@ -1122,7 +1095,6 @@ Dans la FPT, le nombre d’entrants diminue (–  5,6 %) alors que le nomb
 Dans la FPH, dans un contexte marqué par la crise sanitaire, le nombre d’entrants augmente de 12,5 % d’entrée et de sortie s’élèvent à 10,2 % (+ 1,0 point) et à 8,2 % (– 0,3 point). La hausse du nombre d’entrants concerne tous les statuts mais est plus marquée pour les contractuels. Elle concerne notamment les entrées dans la filière soignante (+ 9 500, soit + 14,4 %). Les entrées de personnels médicaux sont en revanche restées stables. Le nombre de sortants baisse au même rythme pour les fonctionnaires et les contractuels. Dans la FPH, le taux de rotation est de 9,2 % (+ 0,4 point).
 
 <!-- p. 38 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 <!-- tableau id=p038-t204 pages=38 -->
 - **Titre** : Figure 2 : Nombre d’entrants et de sortants et taux d’entrée et de sortie, par versant et par statut en 2020
@@ -1144,7 +1116,6 @@ La moyenne d’âge des entrants dans la fonction publique est de 34 ans (Figure
 Les sorties de la fonction publique ne sont pas toutes liées à un départ à la retraite. La moyenne d’âge des sortants est de 45 ans. La moitié des fonctionnaires sortants sont âgés de 60 ans ou plus, mais près d’un tiers a moins de 50 ans. Le flux de fonctionnaires sortants correspond aux départs à la retraite, aux départs pour exercer dans le privé comme salarié ou en libéral, à d’autres formes de disponibilité ou encore à des congés parentaux. Pour les « autres catégories et statuts », en revanche, deux pics de départs sont observés, soit en fin de carrière (25 % ont 60 ans ou plus) soit après un court passage dans la fonction publique (35 % des départs concernent des moins de 30 ans), notamment pour les apprentis et les internes de la FPH. Enfin, les contractuels partent généralement après un passage court dans la fonction publique (et 38 % des contractuels « sortants » ont moins de 30 ans).
 
 <!-- p. 39 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les personnels entrant et sortant de la fonction publique en 2020
 
@@ -1225,7 +1196,6 @@ En 2020, 247 100 agents civils ont travaillé une partie de l’année sans ê
 Au total, 4,2 % des agents civils ayant occupé au moins un emploi dans la fonction publique dans l’année (hors bénéficiaires de contrats aidés) ont occupé des emplois courts qualifiés d’« entrants-sortants », une part en baisse de 0,4 point (après + 0,2 point en 2019). Les agents de la FPT (5,6 %) sont plus concernés que ceux de la FPE (2,9 %) et de la FPH (4,4 %). Il s’agit dans neuf cas sur dix de contractuels (soit 14,5 % des contractuels ayant occupé au moins un emploi dans la fonction publique dans l’année). Les hommes (4,6 %) sont davantage
 
 <!-- p. 40 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 <!-- tableau id=p040-t138 pages=40 -->
 - **Titre** : Figure 4 : Effectifs qui à la fois entrent et sortent de la fonction publique (entrants-sortants) par versant et par statut en 2020
@@ -1263,7 +1233,6 @@ Enfin, dans la FPT, le principal recruteur demeure les communes, où le nombre d
 [^3]: 3 Dans l’ensemble de cet encadré, les données relatives à l’année 2021 sont considérées comme provisoires. Elles sont en effet susceptibles d’être
 
 <!-- p. 41 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les personnels entrant et sortant de la fonction publique en 2020
 
@@ -1310,7 +1279,6 @@ Sur le champ des agents civils des ministères, 2 130 indemnités spécifiques 
 En 2021, sept ISRC sur dix sont attribuées à des femmes (alors qu’elles représentent 64 % des agents civils au sein des ministères). L’âge moyen des bénéficiaires est plus élevé que celui des agents civils dans les ministères : 49 ans contre 45 ans. Trois ruptures sur quatre concernent des agents au sein du ministère de l’Éducation nationale (alors que ce ministère représente 64 % des agents).
 
 <!-- p. 42 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Sources
 
@@ -1329,7 +1297,6 @@ Le taux de rotation est égal à la moyenne des taux d’entrée et de sortie, l
 Les entrants-sortants correspondent à l’ensemble des agents absents au 31/12/2019 et au 31/12/2020 mais présents entre les deux dates. Même si les contrats de moins de un an peuvent être à cheval sur deux années, ces cas sont représentatifs en évolution des contrats de moins de un an.
 
 <!-- p. 43 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Les recrutements externes dans la fonction publique de l’État en 2020
 
@@ -1358,7 +1325,6 @@ Il existe plusieurs voies de recrutement dans les corps de la FPE, chacune dispo
 - un dispositif spécifique aux agents contractuels, au titre de la résorption de l’emploi précaire. La titularisation des contractuels prend alors la forme de « concours réservés » destinés aux seuls agents contractuels remplissant certaines conditions.
 
 <!-- p. 44 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 De nouvelles voies de recrutement ont ensuite été créées afin d’assurer une plus grande diversité des fonctionnaires :
 
@@ -1381,7 +1347,6 @@ Le nombre de candidats présents aux épreuves est en baisse (− 5 %). Les 
 Seul un candidat sur deux se présente en moyenne aux premières épreuves des concours, notamment parce que les inscriptions aux concours de la fonction publique sont gratuites. En outre, une partie des admis se désiste à l’issue du concours, le niveau des candidats présents est parfois insuffisant par rapport aux exigences du concours, et certains postes n’attirent pas suffisamment de candidats. Finalement, 3 000 postes n’ont pas été pourvus en 2020, soit 7 % des postes proposés. Il s’agit souvent de postes dans l’Éducation nationale, le principal recruteur dans la FPE.
 
 <!-- p. 45 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les recrutements externes dans la fonction publique de l’État en 2020
 
@@ -1407,7 +1372,6 @@ Lecture : En 2020, 437 070 personnes se sont inscrites pour un recrutement
 Si le nombre de postes offerts est resté stable entre 2019 et 2020, il est en baisse de 7 % depuis 2017 (Figure 2). Il reste néanmoins nettement plus élevé que sur la période 2009-2013. Le nombre de postes offerts aux recrutements externes avait fortement baissé pendant cette période, suite notamment à la mise en place de la Révision générale des politiques publiques (RGPP), qui avait comme objectif le non-remplacement d’un fonctionnaire sur deux.
 
 <!-- p. 46 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Figure 2 : Évolution du nombre de postes offerts et de recrutés aux recrutements externes dans la FPE
 
@@ -1462,7 +1426,6 @@ En 2020, les trois quarts des postes offerts sont des postes de catégorie A (
 Note : Les données 2019 ont été révisées.
 
 <!-- p. 47 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les recrutements externes dans la fonction publique de l’État en 2020
 
@@ -1587,7 +1550,6 @@ L’enquête menée par la DGAFP concerne 34 gestionnaires de corps au sein des 
 Au 31 décembre 2021, le stock d’agents devant rembourser des sommes au titre de leur rupture d’engagement s’élève à 1 416, dont 1 383 élèves ou anciens élèves des Écoles normales supérieures (ENS) et 28 élèves ou anciens élèves de l’École polytechnique (Figure). L’ENS de Lyon décompte, à elle seule, 1 314 élèves soumis à cette obligation. En 2021, il y a eu 14 remises gracieuses accordées, 39 « pantoufles » remboursées et 34 élèves ayant dépassé le délai de remboursement ou ayant négocié un étalement.
 
 <!-- p. 48 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 <!-- tableau id=p048-t156 pages=48 -->
 - **Titre** : Figure : Rupture de l’engagement à servir des fonctionnaires désignés par l’article 37 de la loi n° 2019-828 de transformation de la fonction publique en fonction de leur école d’origine
@@ -1617,7 +1579,6 @@ Ensuite viennent trois ministères avec un niveau de recrutement équivalent. Le
 En définitive, ces quatre ministères (Éducation nationale, Intérieur, Finances, Justice) concentrent 95 % des recrutements externes.
 
 <!-- p. 49 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les recrutements externes dans la fonction publique de l’État en 2020
 
@@ -1656,7 +1617,6 @@ En 2020, la sélectivité a diminué pour chacune des trois voies d’accès par
 En 2020, la sélectivité diffère sensiblement d’un concours de la FPE à l’autre. En effet, la sélectivité est très faible pour certains concours. Pour le concours de greffier du deuxième grade des services judiciaires, la sélectivité reste basse et s’établit à 2,4 présents pour 1 admis. La sélectivité des concours de professeur des écoles de classe normale, de professeur certifié de classe normale, de professeur de lycée professionnel et de professeur des universités se situe entre 3,2 et 3,7 présents pour 1 admis, soit un niveau nettement inférieur à la moyenne. La sélectivité du concours de gardien de la paix est un peu plus élevée (4,3). Elle est en revanche deux fois plus élevée que la moyenne pour les concours de secrétaire administratif, et encore plus pour le concours de chargé de recherche de classe normale ou le concours d’ingénieur des travaux publics de l’État.
 
 <!-- p. 50 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Figure 6 : Évolution de la sélectivité pour les principales voies d’accès par concours dans la FPE en %
 
@@ -1697,7 +1657,6 @@ En 2020, la sélectivité des concours de catégorie A est plus faible (5,2) q
 Sur longue période, la sélectivité n’a jamais été aussi faible pour tous les niveaux hiérarchiques. Elle a baissé de 40 % environ entre 2010 et 2020 pour les concours de catégorie A. S’il y avait 8,9 présents pour un poste de catégorie A en 2010, il y en a désormais 5,2 (en 2020). La sélectivité a été divisée par plus de deux pour les concours de catégories B et C. La sélectivité des concours est liée à plusieurs facteurs, dont la conjoncture économique et l’attractivité des postes proposés.
 
 <!-- p. 51 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les recrutements externes dans la fonction publique de l’État en 2020
 
@@ -1748,7 +1707,6 @@ Concernant les concours de catégorie B, le niveau baccalauréat est général
 Enfin, les recrutements de catégorie C nécessitent parfois que les candidats soient titulaires d’un diplôme du niveau du brevet des collèges, tandis que, pour certains concours, aucun diplôme n’est exigé. En pratique, sept candidats sur dix ont obtenu le baccalauréat ou un diplôme supérieur au bac.
 
 <!-- p. 52 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Figure 8 : Niveau de diplôme au moment de l’inscription des recrutés externes dans la FPE selon la catégorie hiérarchique en 2020 en %
 
@@ -1829,7 +1787,6 @@ En 2020, 68 % des candidats recrutés n’étaient ni fonctionnaires ni contra
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les recrutements externes dans la fonction publique de l’État en 2020
 
@@ -1882,7 +1839,6 @@ Champ : Recrutés externes de la FPE.
 Lecture : En 2020, parmi les personnes recrutées sur des postes d’enseignants (y compris maîtres de conférences et professeurs des universités), 69 % sont des femmes.
 
 <!-- p. 54 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Source et champ
 
@@ -1915,7 +1871,6 @@ Les recrutements encore non couverts par l’enquête de la DGAFP sont constitu�
 - SDessi-DGAFP (2020), « Quel rôle des déterminants économiques sur les candidatures dans la fonction publique de l’État ? », Dossier du Rapport annuel sur l’état de la fonction publique, édition 2020.
 
 <!-- p. 55 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Les départs à la retraite dans la fonction publique
 
@@ -1950,7 +1905,6 @@ Le vieillissement des effectifs en activité dans les trois versants de la fonct
 [^1]: 1 DGAFP 2 CNRACL, FSPOEIE
 
 <!-- p. 56 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 #### Tous versants confondus, le nombre de départs à la retraite des fonctionnaires augmente après deux années de baisse
 
@@ -1981,7 +1935,6 @@ La CNRACL a octroyé, en 2021, 80 400 nouvelles pensions (de droit direct et
 Le montant des pensions payées en 2021 s’est élevé à 22,9 milliards d’euros.
 
 <!-- p. 57 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2040,7 +1993,6 @@ Sources : DGFiP – SRE ; CNRACL ; FSPOEIE. Traitement DGAFP – SDessi.
 (2) Y compris soldes de réserve et pensions anciennement cristallisées depuis 2010.
 
 <!-- p. 58 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ##### Hausse du nombre des nouveaux retraités à l’Ircantec en 2021
 
@@ -2089,7 +2041,6 @@ des liquidants
 L’Ircantec est un régime de passage pour la majorité de ses affiliés. Les durées de cotisation sont souvent très courtes : cinq ans et moins dans plus de deux tiers des cas, si bien que la durée moyenne de cotisation associée aux pensions attribuées en 2021 est de cinq ans et cinq mois (baisse de un mois par rapport à 2020). Parmi les nouveaux retraités de l’Ircantec ayant liquidé en 2021, ils ne sont que 30 % à avoir cotisé plus de cinq ans dans le champ de la fonction publique4, dont la moitié a cotisé au plus dix ans. Ces nouveaux retraités de l’Ircantec ont généralement quitté l’administration depuis longtemps : en 2021, 11 % des nouveaux pensionnés à l’Ircantec ont quitté la fonction publique depuis un an ou moins, tandis que 43 % l’ont quittée depuis plus de trente ans (Figure 3).
 
 <!-- p. 59 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2122,7 +2073,6 @@ Contrairement aux régimes spéciaux de fonctionnaires, l’Ircantec est un rég
 [^1]: 1 Y compris les praticiens hors établissement hospitalier. 2 Il s’agit d’un nouveau dispositif pour la FPH, le décret n° 2020-791 du 26 juin 2020 fixant les dispositions applicables aux fonctionnaires occupant un emploi à temps non complet dans la FPH. 3 Il s’agit notamment des militaires qui quittent l’armée sans remplir les conditions permettant de bénéficier d’une pension militaire (2 ans de service pour les contrats démarrant à compter du 1er janvier 2014, 15 ans de service au minimum auparavant).
 
 <!-- p. 60 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Figures 3 : Répartition des retraités de droit direct parmi les agents publics du régime salarié de l’Ircantec ayant liquidé en 2021 selon :
 
@@ -2181,7 +2131,6 @@ Champ : Les données présentées ici portent sur les liquidations de droit di
 [^13]: 13 %
 
 <!-- p. 61 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2223,7 +2172,6 @@ Depuis 2015, cet âge s’est accru de quinze mois pour les fonctionnaires hospi
 [^5]: 5 Il y a, en règle générale, moins de un mois d’écart entre la date de radiation des cadres (date de cessation d’activité) et celle de première mise
 
 <!-- p. 62 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Encadré 2 : Les principaux points des réformes des retraites depuis 2003
 
@@ -2264,7 +2212,6 @@ La réforme des retraites opérée en 2010 (loi n° 2010-1330 du 9 novembre 20
 - l’élargissement du champ du dispositif de retraite anticipée pour carrière longue (âge d’accès au dispositif fixé à 58 ou 59 ans pour les assurés ayant commencé leur carrière avant 16 ou 17 ans, ou à 60 ans pour ceux ayant commencé leur activité avant 18 ans) ;
 
 <!-- p. 63 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2307,7 +2254,6 @@ Pour les actifs :
 - la retraite pour handicap est dorénavant ouverte uniquement aux assurés qui totalisent une certaine durée d’assurance alors qu’ils étaient atteints d’une incapacité permanente d’au moins 50 %.
 
 <!-- p. 64 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 Pour les retraités :
 
@@ -2334,7 +2280,6 @@ En 2021, l’âge de départ pour ancienneté progresse de un mois pour les cat�
 La différence d’âge de départ entre les femmes et les hommes, les femmes partant plus tardivement, s’est résorbée avec le temps. Sur l’ensemble des départs, tous motifs confondus, l’âge moyen de radiation des cadres des femmes est cette année, pour la deuxième fois consécutive, égal à celui des hommes (61 ans et 11 mois).
 
 <!-- p. 65 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2439,7 +2384,6 @@ Les effets des réformes des retraites sur les départs des militaires sont glob
 [^59]: 59 ans et moins 60 ans 61 à 64 ans 65 ans et plus
 
 <!-- p. 66 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ##### L’âge moyen de départ à la retraite des fonctionnaires affiliés à la CNRACL radiés des cadres progresse de trois mois
 
@@ -2470,7 +2414,6 @@ L’invalidité est prise en compte différemment pour les fonctionnaires et pou
 Dans le régime général, si le salarié se trouve dans l’incapacité de reprendre ses fonctions et selon que l’incapacité de travail est d’origine professionnelle ou non, il perçoit une rente d’accident du travail (dite « rente AT-MP ») ou une pension d’invalidité, prises respectivement en charge par l’assurance AT-MP ou par l’Assurance maladie, dès la perte
 
 <!-- p. 67 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2541,7 +2484,6 @@ Sources : DGFiP – SRE ; CNRACL. Traitement DGAFP – SDessi.
 Champ : Pensionnés de droit direct dont la pension est entrée en paiement au cours de l’année, pensions civiles (hors La Poste et Orange) et
 
 <!-- p. 68 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ##### Poursuite du recul global des départs avant 60 ans
 
@@ -2580,7 +2522,6 @@ Figure 6 : Part des différents types de départ des fonctionnaires affilié
 [^7]: 7 Seuls les agents partant au titre de l’ancienneté dans la catégorie active sont comptabilisés dans les actifs.
 
 <!-- p. 69 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2627,7 +2568,6 @@ Les taux de départs avec surcote d’agents de la catégorie active sont bien p
 Le montant mensuel moyen de la surcote versée par le SRE (FPE) a diminué chaque année depuis 2015 pour atteindre 225 euros par mois, après avoir augmenté régulièrement de 2004 à 2014, passant de 37 euros par mois à 323 euros. La dépense induite par la surcote, hors économies occasionnées par la prolongation d’activité, augmente. En 2021, elle est estimée à 55 millions d’euros pour le SRE, en hausse de 4 millions par rapport à 2020.
 
 <!-- p. 70 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 En 2021, la surcote versée par la CNRACL baisse également à 153 euros par mois – en baisse de 3 euros depuis 2020. Cette baisse de 3 euros est portée par une baisse équivalente dans la FPT (149 euros, après 152 euros en 2020), alors que la surcote augmente de un euro dans la FPH (166 euros, après 165 euros en 2020).
 
@@ -2660,7 +2600,6 @@ En 2021, la surcote versée par la CNRACL baisse également à 153 euros par m
 En 2021, le SRE a versé 10 100 nouvelles pensions décotées (Encadré 4), soit 17,8 % de plus qu’en 2020. Les femmes partent plus fréquemment avec une décote que les hommes : la différence sexuée baisse de un point en 2021 (− 2 points en défaveur des femmes), après avoir sensiblement augmenté ces dernières années (cet écart était inférieur à 1 point entre 2014 et 2016).
 
 <!-- p. 71 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2703,7 +2642,6 @@ Ces paramètres font l’objet d’une montée en charge progressive à partir d
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 #### Le vieillissement des effectifs en activité se poursuit dans les trois versants de la fonction publique
 
@@ -2750,7 +2688,6 @@ Champ : Agents fonctionnaires au 31 décembre de l’année (hors Mayotte et
 Pour la FPE, la FPT et la FPH, le passage à Siasp en 2009 ne permet pas d’établir d’évolution entre 2008 et 2009.
 
 <!-- p. 73 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2805,7 +2742,6 @@ Champ : Agents fonctionnaires (hors Mayotte et COM). Agents des ministères de
 [^10]: 10 000
 
 <!-- p. 74 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### ￼FPE – Contractuels
 
@@ -2944,7 +2880,6 @@ Champ : Agents relevant des autres catégories et statuts des ministères et E
 [^1]: 1 000
 
 <!-- p. 75 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -2993,7 +2928,6 @@ Champ : Agents fonctionnaires (hors Mayotte et COM). Données CNRACL de 1992 �
 [^9]: 9 Les agents de 50 ans et plus sont plus nombreux parmi les agents directement transférés, aussi bien dans les départements que dans les régions.
 
 <!-- p. 76 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### FPT – Contractuels
 
@@ -3076,7 +3010,6 @@ La pyramide des âges des agents contractuels de la FPH affiche une population n
 La pyramide des âges des agents relevant des autres catégories et statuts (comprenant notamment les praticiens hospitaliers) montre à la fois un pic autour de 26 ans et une pente de plus en plus faible entre 2015 et 2020 pour les 26-40 ans (Figure 12). Cela présage un vieillissement progressif sur les décennies à venir. En attendant, la part
 
 <!-- p. 77 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -3207,7 +3140,6 @@ Champ : Agents relevant des autres catégories et statuts (hors Mayotte et COM
 [^1]: 1 000
 
 <!-- p. 78 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ##### Un âge moyen plus élevé dans le secteur public que dans le secteur privé
 
@@ -3248,7 +3180,6 @@ Le code des pensions civiles et militaires de retraite (pour les fonctionnaires 
 Les sources statistiques intégrées pour l’ensemble des versants de la fonction publique ne permettent pas d’identifier les agents en emploi classés en catégorie active. Aussi, la détection des agents éligibles à la retraite
 
 <!-- p. 79 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -3304,7 +3235,6 @@ Techniciens supérieurs du développement durable (spécialité « navigation, 
 nd Impossibilité de distinguer les agents dans ces spécialités
 
 <!-- p. 80 -->
-<!-- entete-page: Les flux de personnels dans la fonction publique Vues d’ensemble -->
 
 ###### Figure 14 : Effectifs des fonctionnaires occupant ou susceptibles d’occuper un emploi classé dans la catégorie active dans la fonction publique au 31 décembre 2020 (suite)
 
@@ -3331,7 +3261,6 @@ nd Impossibilité de distinguer les agents dans ces spécialités
 nd : non disponible
 
 <!-- p. 81 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les départs à la retraite dans la fonction publique
 
@@ -3362,7 +3291,6 @@ nd : non disponible
 ##### L’évolution des rémunérations dans la fonction publique en 2020
 
 <!-- p. 85 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Les rémunérations dans la fonction publique en 2020
 
@@ -3397,7 +3325,6 @@ En 2020, le salaire brut mensuel moyen pour l’ensemble des agents, y compris l
 [^1]: 1 Direction de la recherche, des études, de l’évaluation et des statistiques. 2 Direction générale des collectivités locales. 3 Direction générale de l’administration et de la fonction publique.
 
 <!-- p. 86 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -3445,7 +3372,6 @@ La comparaison directe des salaires entre les secteurs public et privé est dél
 Tout d’abord, les pratiques salariales des employeurs ne sont pas les mêmes, si bien que la composition des salaires bruts n’est pas directement comparable entre public et privé (en ce qui concerne les primes, notamment). Il existe
 
 <!-- p. 87 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -3520,7 +3446,6 @@ Lecture : Parmi les agents de la fonction publique, 10 % ont un salaire net inf�
 [^1]: 1 000
 
 <!-- p. 88 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -3541,7 +3466,6 @@ Au sein de la fonction publique, les écarts sont plus forts dans la FPH (19,1�
 La majeure partie de l’écart de salaire moyen entre les femmes et les hommes résulte des différences de positions professionnelles. Dans la FPE, à profil identique, c’est-à-dire à âge, qualification (approchée ici par le grade et la catégorie), statut, travail à temps partiel ou non et type d’employeur (EPA ou ministère) identiques, les femmes perçoivent en moyenne 2,9 % de moins que les hommes, un écart en baisse par rapport à 2019 (3,1 %).
 
 <!-- p. 89 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -3583,7 +3507,6 @@ En 2020, au sein de la fonction publique, 1 % des agents, correspondant à 43 
 * Les EQTP de la partie « Effectifs » sont différents des EQTP de la partie « Rémunérations », car les champs sont différents : sont exclus de l’analyse des rémunérations les militaires, mais aussi les apprentis, les internes, les assistants maternels et familiaux. À l’inverse, les bénéficiaires
 
 <!-- p. 90 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -3637,7 +3560,6 @@ Bien qu’elle n’ait pas d’existence juridique définie dans le statut gén�
 Onze pour cent des agents classés en catégorie  A+ sont présents dans le dernier centile de rémunération, et perçoivent donc un salaire net supérieur à 6 718 euros par mois (Figure 3). Dans la FPE, 84 % des corps et emplois à la décision du gouvernement sont rémunérés plus de 6 718 euros net par mois. À l’opposé, parmi les agents de
 
 <!-- p. 91 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -3701,7 +3623,6 @@ L’information sur les dix plus hautes rémunérations des employeurs est obten
 En 2021, la masse salariale des dix plus hautes rémunérations versées par les départements ministériels s’élève en moyenne à 2,2 millions d’euros (Figure 4). La part des femmes y est de 26 %.
 
 <!-- p. 92 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -3737,7 +3658,6 @@ L’hétérogénéité des salaires dans les « Autres catégories et statuts�
 [^4]: 4 Proches des élus locaux, les collaborateurs de cabinet sont les personnes que l’autorité territoriale peut recruter librement pour former son
 
 <!-- p. 93 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -3803,7 +3723,6 @@ Le salaire net médian (D5), qui partage en deux groupes d’effectifs égaux le
 En 2020, le ratio entre le salaire net des 10 % les mieux rémunérés et celui des 10 % les moins bien payés reste stable − à 2,3 − dans la fonction publique (Figure 4). L’écart interdécile est le plus réduit dans la FPT (2,0), puis la FPH (2,1), et plus étendu dans la FPE, où il vaut 2,4. Ces écarts sont stables par rapport à 2019. Si l’on considère l’intégralité de l’échelle de la rémunération, c’est dans la FPH que les écarts se creusent le plus dans le haut de la distribution des salaires. Le rapport entre le dernier centile (niveau au-dessus duquel sont rémunérés les
 
 <!-- p. 94 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -3861,7 +3780,6 @@ Le salaire mensuel net moyen des agents des ministères varie entre 2 581 eu
 Le salaire net moyen des fonctionnaires de la FPE est de 2 823 euros par mois en EQTP. Il y a une très forte différence entre les enseignants et les autres catégories A. Ainsi, les fonctionnaires enseignants (hors contractuel ou enseignant du privé sous contrat) perçoivent en moyenne 2 800 euros net par mois, tandis que les autres fonctionnaires de même catégorie perçoivent 3 797 euros net par mois (Figure 6).
 
 <!-- p. 95 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -3912,7 +3830,6 @@ Le salaire net moyen des fonctionnaires de la FPE est de 2 823 euros par moi
 En 2020, le salaire net moyen des agents de la FPT s’élève à 2 019 euros (Figure 7). Le salaire net moyen varie suivant l’employeur, allant de 1 842 euros pour les agents des centres communaux d’action sociale et des caisses des écoles à 2 714 euros dans les services départementaux d’incendie et de secours (SDIS). Ces différences reflètent des structures d’emplois variées à la fois en termes de statut d’emploi mais aussi de filière. Le salaire net moyen des agents territoriaux des communes, qui emploient la moitié des agents de la FPT, s’élève
 
 <!-- p. 96 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -3955,7 +3872,6 @@ Dans la FPH, le salaire net moyen des personnels des services de soins, qui repr
 Le salaire net moyen dans les hôpitaux publics s’établit à 2 533 euros mensuels, contre 2 010 euros dans les établissements médico-sociaux (ETMS). Cette différence s’explique à parts égales par la répartition différente des agents par filière, mais aussi par les niveaux de salaires différents observés dans les deux types d’établissement. La filière médicale est notamment beaucoup plus représentée dans les hôpitaux que dans les ETMS. De plus, hormis pour les personnels de direction et les personnels administratifs, les salaires nets moyens des ETMS sont tous inférieurs à ceux observés dans les hôpitaux publics.
 
 <!-- p. 97 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -3987,7 +3903,6 @@ La part des primes et indemnités dans le salaire brut (y compris indemnité de 
 Toutefois, la situation est plus hétérogène en fonction de la catégorie hiérarchique de l’agent et entre les différents corps de fonctionnaires : les fonctionnaires de catégorie A, hors enseignants de la FPE, ont un niveau de part des primes de 31,2 % en moyenne, contre seulement 14,3 % pour les enseignants (Voir Données complémentaires). Les fonctionnaires de catégorie A de la FPT ont une rémunération brute composée de 29,3 % de primes et rémunérations annexes, contre 26,9 % pour les fonctionnaires de catégorie A de la FPH. En 2020, la part des primes des fonctionnaires de catégorie B atteint 29,6 %. Elle s’élève à 33,3 % dans la FPE (29,3 % hors policiers et corps d’encadrement de l’administration pénitentiaire, contre 39,2 % en moyenne pour les policiers et encadrants de la pénitentiaire), à 26,4 % dans la FPT et à 24,8 % dans la FPH. La part des primes des fonctionnaires de catégorie C est de 25,2 % en 2020, avec 28,9 % dans la FPE, 28,5 % dans la FPH et 23,2 % dans la FPT.
 
 <!-- p. 98 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4058,7 +3973,6 @@ nd : Résultat non disponible.
 (3) Cotisations retraites.
 
 <!-- p. 99 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique en 2020
 
@@ -4087,7 +4001,6 @@ Le salaire net (de prélèvements sociaux) est le salaire que perçoit effective
 Les corps sont classés en trois catégories hiérarchiques (A, B et C) selon le niveau de recrutement et les fonctions des agents qui les composent. Ces catégories recouvrent en partie les catégories socioprofessionnelles (cadres, professions intermédiaires, ouvriers et employés). Unités de base de la gestion de la carrière des fonctionnaires, les corps sont composés de grades, subdivisés en échelons. La grille indiciaire détermine, à échelon donné, le traitement indiciaire ainsi que la durée et les conditions d’avancement d’échelon dans le grade concerné.
 
 <!-- p. 100 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4110,7 +4023,6 @@ Les corps sont classés en trois catégories hiérarchiques (A, B et C) selon le
 - Sanchez Gonzalez J., Sueur É. (2022), « Les salaires dans le secteur privé en 2020 − Des évolutions atypiques du fait de la crise sanitaire », Insee Première n° 1 898, avril.
 
 <!-- p. 101 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4151,7 +4063,6 @@ Ainsi, la hausse de 2,5 % du salaire net moyen des fonctionnaires est imputable
 [^1]: 1 Direction de la recherche, des études, de l’évaluation et des statistiques. 2 Direction générale de l’administration et de la fonction publique. 3 Direction générale des collectivités locales. 4 Hors mention contraire, l’ensemble des évolutions commentées ici se rapportent aux indicateurs de rémunération en équivalent temps plein
 
 <!-- p. 102 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4195,7 +4106,6 @@ Lecture : Le salaire net moyen a évolué de + 2,5 % en euros courants pou
 Le salaire net moyen de l’ensemble des agents de la fonction publique augmente de 2,5 % : la hausse est générale tout le long de la distribution (Figure 3), plus marquée pour le 1er quartile (+ 3,4 %) et moins marquée pour le 9e décile (+ 1,7 %).
 
 <!-- p. 103 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4241,7 +4151,6 @@ L’évolution de la rémunération des fonctionnaires dépend :
 - des mesures catégorielles, statutaires et indemnitaires (par exemple, les revalorisations des grilles indiciaires de rémunération de certains corps dans le cadre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations [PPCR]).
 
 <!-- p. 104 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4274,7 +4183,6 @@ Les autres mesures exceptionnelles
 D’autres mesures exceptionnelles ont été prises pendant la crise sanitaire liée à l’épidémie de Covid-19, notamment la majoration des heures supplémentaires, du temps de travail additionnel ou des gardes, un relèvement temporaire du plafond d’exonération d’impôt et de cotisations sociales des heures supplémentaires, avec un passage du seuil de 5 000 à 7 500 euros pendant la période d’urgence sanitaire, un doublement des taux de promotion au grade supérieur pour certains corps de métiers, ou encore l’indemnisation des jours de congés non pris en lien avec la crise sanitaire.
 
 <!-- p. 105 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4323,7 +4231,6 @@ Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, e
 Lecture : en 2020, le salaire net moyen des agents de la fonction publique augmente de 2,5 % en euros courants. Dans le même temps, les prix augmentent de 0,5 %.
 
 <!-- p. 106 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4362,7 +4269,6 @@ Dans la FPT, les primes et rémunérations annexes augmentent de 1,9 % en euros
 Lecture : En 2020, le salaire net moyen a augmenté en euros constants de 2,1 % pour les fonctionnaires des trois versants de la fonction publique. Cette évolution globale du salaire net moyen peut se décomposer ainsi : + 2,5 % imputables à l’évolution du salaire brut, dont + 1,0 % à l’évolution du traitement brut indiciaire et + 1,5 % à l’évolution des primes et indemnités ; et − 0,5 % imputable à l’augmentation des prélèvements sociaux.
 
 <!-- p. 107 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4417,7 +4323,6 @@ Champ : agents civils (hors contractuels) de la FPE.
 Lecture : En 2020, la valeur du point est restée stable. L’ITB-GI brut a augmenté de 0,7 % chaque trimestre, tandis que l’ITN-GI a augmenté de 0,4 %.
 
 <!-- p. 108 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4480,7 +4385,6 @@ L’évolution du salaire net moyen en 2021 (+ 2,2 %) est tirée notamment p
 Malgré cette évolution relativement soutenue, le niveau d’inflation plus élevé en 2021 (+ 1,6 %) entraîne un ralentissement de la hausse du pouvoir d’achat des agents de la fonction publique (+ 0,5 %) par rapport à 2020 (+ 2,0).
 
 <!-- p. 109 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4521,7 +4425,6 @@ Les femmes sont moins nombreuses que les hommes à avoir travaillé pour le mêm
 Lecture : 67 % des agents présents dans la FPE en 2019 ont été présents avec la même quotité de travail et chez le même employeur tout au long de 2019 et de 2020.
 
 <!-- p. 110 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4560,7 +4463,6 @@ Conformément à la forme générale des carrières salariales, c’est pour les
 Lecture : Parmi les agents en place en 2019 et 2020, le salaire net moyen a augmenté de 3,0 %. Pour la moitié des agents en place en 2019 et 2020, le salaire net a augmenté d’au moins 2,3 %. Il a diminué de 2,6 % pour 10 % des agents et augmenté de plus de 10,9 % pour 10 % des agents.
 
 <!-- p. 111 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4615,7 +4517,6 @@ Champ : France (hors Mayotte), y compris bénéficiaires de contrats aidés, e
 Lecture : Les 10 % d’agents de la fonction publique présents en 2019 et 2020, qui percevaient en 2019 un salaire net inférieur au premier décile, ont connu en 2020 une évolution de leur RMPP nette de + 5,8 %.
 
 <!-- p. 112 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4654,7 +4555,6 @@ En 2020, la rémunération nette de 74 % des agents en place dans la fonction p
 Lecture : Parmi les agents de la FPE présents avec la même quotité de travail et chez le même employeur tout au long de 2019 et de 2020, le salaire a baissé nominalement pour 25 % d’entre eux, et il a évolué moins vite que l’inflation pour 30 % d’entre eux.
 
 <!-- p. 113 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4707,7 +4607,6 @@ Champ : France (hors Mayotte), en équivalent temps plein mensualisé. Fonctio
 Lecture : En 2020, la RMPP brute des fonctionnaires civils de la FPE a augmenté de 2,9 %. Cette évolution peut se décomposer ainsi : + 1,5 % imputable à l’augmentation du traitement indiciaire relevant de l’effet carrière, + 0,6 % imputable à l’augmentation du traitement indiciaire relevant des mesures générales, catégorielles et statutaires et + 0,8 % imputable à l’augmentation des primes supplémentaires.
 
 <!-- p. 114 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4749,7 +4648,6 @@ Pour les fonctionnaires, la RMPP augmente de 1,4 % en euros constants en 2020 (
 Lecture : En 2020, la RMPP nette augmente de 2,0 % en euros courants et de 1,5 % en euros constants dans la FPT. Parmi les personnes présentes les deux années consécutives (24 mois) chez le même employeur et ayant la même quotité de travail les deux années, 25 % ont eu une évolution négative de leur rémunération, et 32 % une évolution plus faible de leur rémunération que celle de l’inflation.
 
 <!-- p. 115 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4779,7 +4677,6 @@ L’évolution de la RMPP est globalement proche entre les agents en place trava
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4826,7 +4723,6 @@ Les données présentées incluent les bénéficiaires de contrats aidés et exc
 - Dans la fonction publique de l’État (FPE) sont exclus les élus exerçant un mandat politique ou syndical, les militaires, les volontaires du service civique. Les enseignants des établissements privés sous contrat s’ajoutent aux agents des
 
 <!-- p. 117 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### L’évolution des rémunérations dans la fonction publique en 2020
 
@@ -4853,7 +4749,6 @@ Le pouvoir d’achat du salaire est la quantité de biens et de services que l�
 Les corps sont classés en trois catégories hiérarchiques (A, B et C) selon le niveau de recrutement et les fonctions des agents qui les composent. Ces catégories recouvrent en partie les catégories socioprofessionnelles (cadres, professions intermédiaires, ouvriers et employés). Unités de base de la gestion de la carrière des fonctionnaires, les corps sont composés de grades, subdivisés en échelons. La grille indiciaire détermine, à échelon donné, le traitement indiciaire ainsi que la durée et les conditions d’avancement d’échelon dans le grade concerné.
 
 <!-- p. 118 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les rémunérations dans la fonction publique
 
@@ -4884,7 +4779,6 @@ Les corps sont classés en trois catégories hiérarchiques (A, B et C) selon le
 ##### La formation statutaire et professionnelle dans la fonction publique de l’État en 2020
 
 <!-- p. 121 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # La formation statutaire et professionnelle dans la fonction publique de l’État en 2020
 
@@ -4915,7 +4809,6 @@ La formation statutaire est une formation obligatoire définie dans le statut de
 [^1]: 1 Direction générale de l’administration et de la fonction publique. 2 Afin de travailler à champ constant, le nombre de jours de formation de 2019 utilisé dans cette publication n’est pas celui publié dans le Stats Rapides n° 70, « La formation statutaire et professionnelle dans la fonction publique de l’État en 2019 », diffusé en avril 2021 (voir Définitions et
 
 <!-- p. 122 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### La formation statutaire et professionnelle dans la fonction publique de l’État
 
@@ -4966,7 +4859,6 @@ nd : résultats non disponibles. so : sans objet.
 Lecture : En 2020, les agents ont suivi en moyenne 3,4 jours de formation, dont 2 jours pour de la formation statutaire et 1,4 jour pour de la formation professionnelle.
 
 <!-- p. 123 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### La formation statutaire et professionnelle dans la fonction publique de l’État en 2020
 
@@ -5024,7 +4916,6 @@ Le nombre de jours de formation statutaire est en moyenne de 5,1 jours par an po
 La formation professionnelle, en revanche, est une formation facultative, destinée à parfaire les compétences des agents au cours de leur carrière. Il existe plusieurs dispositifs de formation professionnelle. La formation continue est le dispositif de formation professionnelle le plus courant. Elle concentre 84 % des jours de formation professionnelle effectués en 2020 (Figure 3). La préparation aux examens et concours représente 14 % des jours de formation professionnelle, et les congés de formation, 2 %.
 
 <!-- p. 124 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### La formation statutaire et professionnelle dans la fonction publique de l’État
 
@@ -5092,7 +4983,6 @@ Champ : Personnels civils des ministères hors établissements publics, y comp
 Lecture : En 2020, les actions de formation professionnelle suivies par les femmes duraient en moyenne 1,3 jour, contre 1,5 pour les hommes.
 
 <!-- p. 125 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### La formation statutaire et professionnelle dans la fonction publique de l’État en 2020
 
@@ -5145,7 +5035,6 @@ Différents dispositifs de formation professionnelle existent :
 - le compte personnel de formation en vue de réaliser un projet d’évolution professionnelle.
 
 <!-- p. 126 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### La formation statutaire et professionnelle dans la fonction publique de l’État
 
@@ -5166,7 +5055,6 @@ Durée moyenne d’une formation : Nombre de jours de formation rapporté aux e
 ##### Temps et organisation du temps de travail dans la fonction publique
 
 <!-- p. 129 -->
-<!-- entete-page: Vues d’ensemble -->
 
 # Temps et organisation du temps de travail dans la fonction publique
 
@@ -5193,7 +5081,6 @@ La durée moyenne d’absence pour raison de santé est de 12,5 jours dans la 
 La part des agents absents au moins un jour durant la semaine de référence est plus faible dans la FPE hors enseignants (4 %) que dans les autres versants de la fonction publique (7 % dans la fonction publique territoriale [FPT] et dans la FPH). Dans l’ensemble de la fonction publique, 6  % des femmes ont été absentes pour raison de santé au cours de l’année, contre 4 % des hommes. Les agents de la fonction publique âgés de moins de 30 ans sont moins absents (4 %) que ceux âgés de 50 ans et plus (7 %). Enfin, la durée totale des absences pour raison de santé dans la fonction publique est plus faible dans la FPE hors enseignants, avec 10,2 jours en moyenne par agent, soit 4,7 jours de moins que dans la FPT et 5,3 jours de moins que dans la FPH.
 
 <!-- p. 130 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5234,7 +5121,6 @@ Lecture : En 2021, les agents de la FPE (hors enseignants) à temps complet dé
 [^2]: 2 Compte tenu de la difficulté à bien mesurer le temps de travail des enseignants, les informations sur les durées de travail dans la FPE – qui font l’objet de la première partie de cette étude – concernent la FPE hors enseignants, et celles sur la fonction publique portent également sur la
 
 <!-- p. 131 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5287,7 +5173,6 @@ Le forfait annuel en jours
 La durée de travail d’un salarié peut être déterminée sous la forme d’un forfait en jours. Dans ce cas, le décompte du temps de travail repose sur un nombre de jours par an, plutôt que sur un nombre d’heures hebdomadaires. Cette
 
 <!-- p. 132 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5312,7 +5197,6 @@ En 2021, la durée annuelle effective des hommes travaillant à temps complet é
 Ces différences concernent tous les versants de la fonction publique, et particulièrement la FPE et la FPH. L’écart entre les durées effectives de travail pour les salariés à temps complet est le plus important au sein de la FPH (+ 155 heures), avec une durée de 1 725 heures pour les hommes et de 1 569 heures pour les femmes (Figure 4). Dans ces deux versants, l’écart entre le nombre d’heures supplémentaires des hommes et celui des femmes est plus marqué que dans la FPT (106,2 heures contre 71,2 dans la FPE, 108,2 heures contre 72,4 dans la FPH).
 
 <!-- p. 133 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5363,7 +5247,6 @@ Les écarts de durée effective travaillée entre versants de la fonction publiq
 En 2021, les cadres et professions intellectuelles supérieures de la fonction publique déclarent une durée annuelle effective plus longue, à savoir 1 800 heures travaillées, contre 1 547 pour les professions intermédiaires et 1  582  pour les employés et ouvriers (Figure 5). Les cadres effectuent également davantage d’heures supplémentaires sur l’année  : 128,6 heures, soit 59,6 heures de plus que les professions intermédiaires, et 80,4 heures de plus que les employés et ouvriers.
 
 <!-- p. 134 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5416,7 +5299,6 @@ Note : Le calcul des congés payés, RTT ou CET est basé sur les agents ayant 
 Lecture : En 2021, les agents de la fonction publique à temps complet appartenant à la famille de métiers Ouvriers déclarent une durée hebdomadaire
 
 <!-- p. 135 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5449,7 +5331,6 @@ Lecture : En 2021, les agents de la fonction publique à temps complet âgés d
 Les agents ne travaillant pas à temps complet peuvent travailler soit à temps partiel, soit sur un poste où la durée de travail hebdomadaire offerte par l’employeur est inférieure à la durée légale du travail ou à la durée normale chez cet employeur. Dans ce second cas, le poste occupé est qualifié de poste à temps non complet. Ces postes peuvent être proposés à des contractuels dans l’ensemble de la fonction publique, mais également à des fonctionnaires dans la FPT. Dans la suite de cette vue, aucune distinction ne sera faite pour ces deux situations, et le terme de « temps partiel » sera utilisé.
 
 <!-- p. 136 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5484,7 +5365,6 @@ Un agent sur trois à temps partiel dans la fonction publique travaille à 80 %
 [^3]: 3 Les données relatives au temps partiel ainsi que les quotités de temps de travail dans la fonction publique sont issues de la source statistique
 
 <!-- p. 137 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5539,7 +5419,6 @@ Lecture : En 2021, dans la fonction publique (hors enseignants), la durée ann
 Outre la mesure de la durée de travail ou des absences, l’enquête Emploi permet de mesurer les rythmes de travail et le développement du télétravail (Encadré 2). Les indicateurs suivants concernent tous les agents, qu’ils soient à temps complet ou à temps partiel.
 
 <!-- p. 138 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5574,7 +5453,6 @@ Une refonte de la nomenclature PCS en 2020
 À l’occasion de la refonte de l’enquête Emploi en continu, l’Insee a aussi mis en œuvre une refonte de la nomenclature des professions et catégories socioprofessionnelles (PCS). Ce travail a permis d’actualiser et de simplifier la nomenclature tout en l’adaptant aux normes des groupes socio-économiques européens (ESeG). Les deux niveaux les plus agrégés de la PCS 2020 restent les mêmes que ceux de la PCS 2003. L’ancienne version de la nomenclature de métiers n’étant plus compatible avec les codes PCS détaillés, une nouvelle nomenclature visant à mettre en avant des données sur des métiers spécifiques de la fonction publique a été utilisée.
 
 <!-- p. 139 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5691,7 +5569,6 @@ Champ : Agents de la fonction publique (hors enseignants) et salariés du priv
 Lecture : En 2021, 25 % des agents de la FPE (hors enseignants) ont déclaré avoir travaillé au moins un dimanche au cours des 4 dernières semaines.
 
 <!-- p. 140 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5726,7 +5603,6 @@ Enfin, les métiers de la fonction publique dans lesquels la part des agents aya
 Lecture : En 2021, 15 % des ouvriers de la fonction publique ont déclaré avoir travaillé au moins un dimanche au cours des 4 dernières semaines.
 
 <!-- p. 141 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5757,7 +5633,6 @@ En 2021, les pouvoirs publics ont fortement incité à la pratique du télétrav
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5800,7 +5675,6 @@ Champ : France (hors Mayotte), agents de la fonction publique ayant travaillé
 Lecture : En 2021, 20 % des hommes travaillant dans la fonction publique et ayant déclaré avoir travaillé au moins une heure pendant la semaine de référence ont télétravaillé.
 
 <!-- p. 143 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5851,7 +5725,6 @@ Lecture : En 2021, parmi les agents de la fonction publique en emploi au sens 
 Les femmes et les salariés âgés de 50 ans et plus sont davantage absents pour raison de santé, aussi bien dans le secteur public que dans le privé (Figure 15). Dans l’ensemble de la fonction publique, 6 % des femmes ont été absentes pour raison de santé au cours de l’année, contre 4 % des hommes. Ces taux d’absence selon le sexe sont identiques à ceux mesurés pour le secteur privé.
 
 <!-- p. 144 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -5909,7 +5782,6 @@ Note : Sont prises en compte ici les absences pour maladie (y compris garde d�
 Lecture : En 2021, 4 % des hommes en emploi au sens du BIT et travaillant dans la fonction publique ont été absents au moins un jour au cours d’une semaine donnée pour raison de santé.
 
 <!-- p. 145 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 
@@ -5964,7 +5836,6 @@ Note : Sont prises en compte ici les absences pour maladie (y compris garde d�
 Lecture : En 2021, les agents de la fonction publique en emploi au sens du BIT ont été absents en moyenne sur l’année 12,5 jours pour raison de santé.
 
 <!-- p. 146 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Les conditions de travail dans la fonction publique
 
@@ -6026,7 +5897,6 @@ Note : Sont prises en compte ici les absences pour maladie (y compris garde d�
 Lecture : En 2021, les hommes en emploi au sens du BIT et travaillant dans la fonction publique ont été absents en moyenne sur l’année 10 jours pour
 
 <!-- p. 147 -->
-<!-- entete-page: Vues d’ensemble -->
 
 ###### Temps et organisation du temps de travail dans la fonction publique
 

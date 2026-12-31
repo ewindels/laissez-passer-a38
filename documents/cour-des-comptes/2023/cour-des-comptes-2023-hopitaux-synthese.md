@@ -130,7 +130,6 @@ Ce faisant, les ressources des hôpitaux publics ont globalement évolué à la 
 Synthèse du Rapport public thématique de la Cour des comptes
 
 <!-- p. 8 -->
-<!-- entete-page: Pendant la crise sanitaire, des aides -->
 
 ### exceptionnelles qui ont permis un desserrement temporaire des contraintes financières
 
@@ -211,7 +210,6 @@ La nature de l’activité hospitalière a aussi évolué, en raison du dévelop
 et de la prise en charge des soins de réadaptation ou de rééducation en dehors des services d’aigu et de plus en plus à domicile.
 
 <!-- p. 10 -->
-<!-- entete-page: Des distorsions croissantes du modèle financier -->
 
 ### des hôpitaux publics, révélées et amplifiées par la crise sanitaire
 

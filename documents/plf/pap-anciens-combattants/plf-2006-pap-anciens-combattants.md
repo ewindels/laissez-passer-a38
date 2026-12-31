@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNMB.doc 30/09/05 08:52 -->
 
 # Projet de loi de finances
 
@@ -105,12 +104,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Anciens combattants, mémoire et liens avec la nation -->
 
 # Récapitulations des crédits et des emplois de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Anciens combattants, mémoire et liens avec la nation -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits et des emplois par programme
@@ -124,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Anciens combattants, mémoire et liens avec la nation -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -151,7 +147,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Anciens combattants, mémoire et liens avec la nation -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -185,14 +180,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 # Programme 167 :
 
 # Liens entre la nation et son armée
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -223,7 +216,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -252,7 +244,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -280,7 +271,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -307,7 +297,6 @@ Action n°03 (21,24%)
 Action n°04 (14,77%)
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ### Présentation du programme
 
@@ -352,7 +341,6 @@ L’objectif fixé ici est de sensibiliser chaque classe d’âge à l’esprit 
 Le respect de cet objectif est mesuré au moyen de trois indicateurs.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p015-t122 pages=15 -->
 - **Titre** : Indicateur n° 1 : Taux d’une classe d’âge ayant effectué la JAPD
@@ -393,7 +381,6 @@ Ce taux peut être calculé pour chaque site, pour une période donnée. Le ques
 -Explications sur la construction de l’indicateur : Le numérateur ne prend en compte que les réponses « satisfait » ou « très satisfait ». A compter de 2006, le questionnaire de satisfaction sera rénové. De plus, le dénominateur prendra désormais en compte l’ensemble des jeunes présents, qu’ils aient rempli ou non le questionnaire de satisfaction.
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p016-t097 pages=16 -->
 - **Titre** : Indicateur n° 3 : Dépense moyenne par participant
@@ -446,7 +433,6 @@ La politique de mémoire du ministère de la défense, confiée au ministre dél
 -le soutien aux projets pédagogiques dans le cadre d'un partenariat avec l'éducation nationale ;
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 -la production de documents pédagogiques en lien avec l'actualité commémorative ;
 
@@ -491,7 +477,6 @@ Les départements d’archives et les bibliothèques du service historique de la
 Conformément aux orientations de la stratégie ministérielle de réforme (SMR), la gestion et la valorisation des archives sont, depuis le 17 janvier 2005, confiées à un service unique intitulé service historique de la défense et rattaché à la DMPA. Ceci aura pour effet d’optimiser les services rendus, de simplifier l’accès aux archives pour le public et d’obtenir des économies du fait de la restructuration de certaines fonctions et de la rationalisation des procédures.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ##### Objectifs et indicateurs de l’action
 
@@ -538,7 +523,6 @@ Sources des données : comptes de résultat de chacun des trois musées, après 
 Explications sur la construction de l’indicateur : ces pourcentages correspondent pour chacun des trois musées à un ratio entre un numérateur constitué par l’ensemble des recettes propres (produits des ventes et de la billetterie) et un dénominateur constitué par le coût de fonctionnement. La part des coûts de fonctionnement demeurant relativement stable, les pourcentages exprimés sont fortement tributaires des variations à la hausse ou à la baisse de la part des recettes.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 S'agissant du musée de l'armée, la baisse de ces taux constatée entre 2006 et 2008 s'explique par une diminution prévisible des recettes consécutive à la fermeture au public de salles d'exposition nécessitée par les travaux de modernisation du projet "Athéna".
 
@@ -578,7 +562,6 @@ Précisions méthodologiques : il s'agit de poursuivre la démarche de réductio
 - Explications sur la construction de l’indicateur : cet indicateur est constitué à partir d'éléments chiffrés connus de la DICoD (principalement les coûts de fabrication et d'expédition des revues de la défense) et de l'ECPAD (coût de fabrication des produits réalises par l'ECPAD et recettes obtenues pour les produits ECPAD et les revues).
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ## Projet annuel de performances :
 
@@ -619,7 +602,6 @@ Pour cette rubrique, les crédits sont exprimés en autorisations d’engagement
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ##### Éléments sur les effets de structure
 
@@ -654,7 +636,6 @@ L'impact du GVT en 2006 pour l'ensemble du ministère ne peut être précisémen
 Pour le personnel militaire, le budget 2006 permet de poursuivre l'effort d'amélioration de la condition militaire au titre du plan d'amélioration de la condition militaire (PACM), du fonds de consolidation de la professionnalisation (FCP) et de la loi d'orientation et de programmation sur la sécurité intérieure (LOPSI).
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 Les militaires de la mission "Anciens Combattants, Mémoire, liens avec la Nation", présents uniquement sur le programme 167, bénéficient de ces mesures générales du ministère. Une enveloppe de 0,2 M€ leur est consacrée au titre du PACM et du FCP.
 
@@ -690,7 +671,6 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 23
 1 Programme 742 "Ouvriers des établissements industriels de l'État" du compte d'affectation spéciale "Pensions"
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ###### Principales mesures catégorielles
 
@@ -719,7 +699,6 @@ Pour ce programme, les flux d'entrées civils et militaires sont évalués à 23
 Total général 755
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p024-t122 pages=24 -->
 - **Titre** : Effectifs et activité des services
@@ -754,7 +733,6 @@ L'action sociale du ministère, répartie entre les titres II et III en fonction
 Ce programme comprend les crédits suivants ouverts au titre de la loi de programmation militaire (LPM).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p025-t095 pages=25 -->
 - **Titre** : Autorisations d'engagement Crédits de paiement
@@ -804,7 +782,6 @@ Les effectifs concernés sont précisés supra.
 Les crédits de fonctionnement de cette action couvrent les besoins de fonctionnement courant de la direction du service national et des 40 organismes qui lui sont rattachés (directions interrégionales du service national, bureaux du service national, centres du services national et bureau central des archives administratives militaires) ainsi que ceux mobilisés pour l'organisation et la mise en œuvre des journées d'appel de préparation à la défense (JAPD).
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ###### Les dépenses immobilières recouvrent :
 
@@ -855,7 +832,6 @@ Ces crédits doivent permettre le remplacement de 6 véhicules pour les organism
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ##### Action n° 02 : Politique de mémoire
 
@@ -915,7 +891,6 @@ Sauf cas exceptionnel, ces commémorations sont reconduites sous la même forme 
 ###### Les cérémonies nationales conjoncturelles
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 Outre les cérémonies légales, l'activité commémorative est organisée en fonction des orientations données par le Haut conseil de la mémoire combattante (HCMC), présidé par le président de la République.
 
@@ -970,7 +945,6 @@ Les crédits de transferts aux autres collectivités sont consacrés aux différ
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ##### Ventilation des effectifs
 
@@ -1011,7 +985,6 @@ Le musée possède une des collections les plus riches au monde dans le domaine 
 La contribution de la défense au budget du musée de l'air et de l'espace prévue pour 2006 est de 8,21 M€ d'autorisations d'engagement et 8,12 M€ de crédits de paiement. Cette subvention se décompose en 4,15 M€ pour le fonctionnement de l'organisme et 4,06 M€ autorisations d'engagement et 3,97 M€ de crédits de paiement pour des travaux de rénovation et d'extension du musée.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 Le musée national de la marine est devenu un établissement public en 1971. Il comprend, au palais de Chaillot, l'administration centrale et le musée parisien, les musées des ports au nombre de six dont deux à Rochefort et un musée sous gestion municipale à Saint-Tropez.
 
@@ -1061,7 +1034,6 @@ Les crédits de fonctionnement courant de la DICoD concernent notamment :
 -les autres dépenses courantes comprennent principalement les frais de formation des personnels de la défense dans le métier de la communication.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ###### - Les actions d'information ou de communication
 
@@ -1102,7 +1074,6 @@ Les crédits  d'investissement de cette action correspondent à 243 000 € d'au
 Ces crédits doivent permettre l'acquisition de divers équipements notamment de numérisation pour toutes les images relatives à la défense (activité du recueil télévisé de la DICoD) et d'un système documentaire également numérique et évolutif (pour son centre de documentation).
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p032-t105 pages=32 -->
 - **Titre** : Coûts synthétiques
@@ -1136,7 +1107,6 @@ Ces crédits doivent permettre l'acquisition de divers équipements notamment de
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ## Projet annuel de performances :
 
@@ -1175,7 +1145,6 @@ Ces crédits doivent permettre l'acquisition de divers équipements notamment de
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1222,7 +1191,6 @@ Communication
 Communication
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 167 : Liens entre la nation et son armée -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -1258,7 +1226,6 @@ Les crédits des systèmes d'information, d'administration et de gestion concern
 Le montant des crédits du programme « Soutien de la politique de Défense » reversés sur le programme «  Liens entre la nation et son armée » s' élève à 16.608.047 € et a été calculé selon les modalités précisées dans l'analyse des coûts du programme « Soutien de la politique de défense ».
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 # Programme 169 :
 
@@ -1267,7 +1234,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 # combattant
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1300,7 +1266,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p039-t101 pages=39 -->
 - **Titre** : Crédits de paiement
@@ -1329,7 +1294,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1360,7 +1324,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p041-t131 pages=41 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1387,7 +1350,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -1408,7 +1370,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1438,7 +1399,6 @@ Action n°04 (0,32%)
 Action n°05 (1,67%)
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ### Présentation du programme
 
@@ -1477,7 +1437,6 @@ Au niveau central, la DSPRS est chargée de l'élaboration de la législation et
 - l’INI dont la mission est l'accueil des plus grands invalides et la mise en œuvre de soins orientés sur le handicap.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Objectifs et indicateurs du programme
 
@@ -1516,7 +1475,6 @@ La dette viagère recouvre les dépenses relatives au paiement des pensions mili
 L'administration centrale de la DSPRS exerce les attributions relatives à la législation et la réglementation relevant du droit à pensions et à la retraite du combattant, contrôle l'activité des services qui lui sont rattachés et centralise les éléments statistiques. Elle entretient des relations au niveau central avec la Commission consultative médicale, organisme rattaché au secrétaire général pour l’administration, qui intervient dans la procédure d'instruction des pensions.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 Les directions interdépartementales instruisent les demandes de pensions des ayants droit et ayants cause (premières concessions, révisions et aggravations) et liquident les pensions. Elles assurent le fonctionnement des centres de réforme, organisent les expertises médicales et gèrent le contentieux des PMI. Lorsque le demandeur est un militaire de carrière, la fin de l'instruction du dossier est confiée au service des pensions des armées (SPA). La décision est prise par le service des pensions du ministère de l'économie, des finances et de l'industrie à qui le dossier est transmis soit directement, soit par l’intermédiaire du SPA (militaires de carrière). La notification de la décision est dans tous les cas à la charge de la DI.
 
@@ -1561,7 +1519,6 @@ Sources des données : ministère de la défense et des anciens combattants, DSP
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 Précisions méthodologiques : L'indicateur est mesuré trimestriellement et consolidé annuellement. L’objectif fixé (prévision) représente la charge annuelle qu’un agent doit pouvoir assurer sans que la qualité ne s’en ressente. Cette norme établie à partir des conclusions d’un rapport sur l’évolution de l’activité et de l’organisation des directions interdépartementales des anciens combattants permet également de définir l’effectif nécessaire ; elle a été établie en prenant en compte la réduction de la durée annuelle du travail. Le résultat atteint une année ne remet pas en cause cette cible.
 
@@ -1594,7 +1551,6 @@ Explications sur la construction de l’indicateur :
 - Le dénominateur donne le nombre total de dossiers de militaires de carrière clos dans l'année.
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Action n° 02 : Gestion des droits liés aux pensions militaires d’invalidité
 
@@ -1613,7 +1569,6 @@ Explications sur la construction de l’indicateur :
 La DSPRS gère les crédits et propose la politique. Elle assure, grâce au CERAH, un rôle d’information, de formation, de normalisation, d’évaluation technique qui a une portée interministérielle. Les directions interdépartementales des anciens combattants assurent la gestion financière et le remboursement aux prestataires de santé et hôpitaux des dépenses liées aux soins médicaux gratuits après avis d’un médecin conseil sur le lien entre les infirmités pensionnées et les prescriptions. Il en va de même pour les cures thermales, pour les soins et le forfait d’hébergement. Elles fournissent, par leurs centres d’appareillage, les prestations nécessaires : consultation d’appareillage, vérification de la prescription, commande du matériel, réception et vérification, liquidation et mandatement. Les crédits correspondant leur sont délégués à cet effet. Enfin, l’Institution nationale des Invalides dispose d’un atelier d’appareillage spécifique qui développe une coopération avec celui du CERAH.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p049-t078 pages=49 -->
 |  |
@@ -1661,7 +1616,6 @@ Sources des données : Ministère de la défense, DSPRS, services déconcentrés
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 Précisions méthodologiques : L'indicateur est mesuré trimestriellement et consolidé annuellement.
 
@@ -1716,7 +1670,6 @@ Elles concernent des prestations et des avantages particuliers ouverts au titre 
 - l'activité relative à la délivrance des cartes et titres d'ancien combattant ou de victime de guerre et à l'indemnisation des victimes de persécutions antisémites et des actes de barbarie pendant la Seconde guerre mondiale ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 - un organisme de création récente, l'Observatoire de la santé des vétérans (OSV), rattaché à la DSPRS, chargé de la coordination des activités destinées à améliorer la prise en charge médicale des militaires et anciens militaires.
 
@@ -1759,7 +1712,6 @@ Au numérateur : 90 % des rémunérations et charges de fonctionnement de l'acti
 Au dénominateur : nombre de dossiers de secours (aide financière,  prêt, attribution de colis) instruits dans l'année par les services départementaux. Un dossier instruit est un dossier qui a fait l'objet d'une attribution financière ou en nature ou d'un rejet dans l'année.
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p052-t097 pages=52 -->
 - **Titre** : Indicateur n° 2 : Nombre moyen de dossiers de cartes et titres traités par agent
@@ -1820,7 +1772,6 @@ Cet indicateur permet de mesurer, à partir d'une grille d'enquête cotée sur 1
 Sources des données : comité de pilotage de la qualité de l’INI.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ###### Explications (si nécessaire) sur la construction de l’indicateur :
 
@@ -1855,7 +1806,6 @@ Ces dépenses concernent :
 - les rémunérations et charges sociales des personnels civils de l'administration centrale de la DSPRS et de la Commission consultative médicale.
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ## Projet annuel de performances :
 
@@ -1888,7 +1838,6 @@ Ces dépenses concernent :
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Dépenses de personnel (titre 2)
 
@@ -1925,7 +1874,6 @@ Les prévisions de flux d'entrées et de sorties sont réparties de manière ind
 De manière globale au niveau de la mission, les prévisions de sorties, comprenant à la fois les départs définitifs (retraite, démission, non renouvellement de contrats, décès) et d'autres sorties (service détaché, personnels hors budget en vertu du décret 62-925 du 3 août 1962, position de non-activité) sont estimées à 349. Les flux d'entrées seront légèrement inférieurs (270) compte tenu du caractère relativement bas des entrées autres que les recrutements (réintégration, retour de personnels hors budget, retour des personnels mis à la disposition de GIAT Industries et de DCN).
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ###### 3. Glissement vieillesse technicité (GVT)
 
@@ -1952,7 +1900,6 @@ Les crédits consacrés en 2006 au plan de reconnaissance professionnelle du per
 Pour ce programme, qui ne comporte pas de militaires, les flux d'entrées civils sont évalués à 40 pour des flux de sorties de 32, soit un solde de + 8 pour le programme. Ces flux constituent les entrées et sorties prévisionnelles réalisées entre le 1er janvier et le 31 décembre 2006 : afin de les exprimer en ETP, il convient de les réduire de moitié comme explicité en introduction, soit 20 entrées et 16 sorties pour un solde de + 4 ETP.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Éléments salariaux
 
@@ -2004,7 +1951,6 @@ Pyramidage des adjoints administratifs
 Total 108
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p058-t124 pages=58 -->
 - **Titre** : Les principales mesures catégorielles affectant le programme se décomposent comme suit :
@@ -2038,7 +1984,6 @@ Total 108
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 L'action 5 regroupe la masse salariale des agents qui concourent directement à l'activité des actions 1, 2 et 3 du programme 169 ainsi que celle des agents d'administration générale accompagnant les actions 1 à 4 de ce programme. Une ventilation correspondant à la réalité des activités des agents peut être ainsi retracée :
 
@@ -2078,7 +2023,6 @@ L'action sociale du ministère, répartie entre les titres II et III en fonction
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ### Justification par action
 
@@ -2131,7 +2075,6 @@ Le montant des pensions d'invalides est calculé selon le taux d'invalidité, en
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 En effet, le montant des crédits suit deux tendances : l'une en diminution, compte tenu de la baisse des pensionnés ; l'autre en augmentation du fait de l'indexation du point PMI.
 
@@ -2182,7 +2125,6 @@ L'article L. 115 du Code des pensions militaires d'invalidité et des victimes d
 Les bénéficiaires potentiels de ce droit, à savoir les titulaires d'une PMI, étaient 290 044 au 31 décembre 2003 et évalués à 277 573 au 31 décembre 2004 (- 4,3 %). Néanmoins, de manière tendancielle, les bénéficiaires actifs, à savoir les titulaires d'une PMI qui demandent effectivement des prises en charge de soins médicaux, sont moindres et représentent environ 1/3 des bénéficiaires potentiels. Le nombre de bénéficiaires actifs fluctue 80 000 à 100 000.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 La diminution constatée des parties prenantes n'a pas comme corollaire une diminution parallèle des besoins en crédits. En effet, les dépenses de soins médicaux gratuits suivent l'augmentation générale des dépenses de santé.
 
@@ -2225,7 +2167,6 @@ Les titulaires d’une PMI dont le taux est d’au moins 25% bénéficient d’u
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Action n° 03 : Solidarité
 
@@ -2270,7 +2211,6 @@ Afin de compenser l’érosion monétaire, la loi n° 48-777 du 4 mai 1948 prév
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p064-t078 pages=64 -->
 |  | Année | Nombre de bénéficiaires |
@@ -2317,7 +2257,6 @@ L'attribution est effectuée par le cabinet du ministre délégué.
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Action n° 04 : Entretien des lieux de mémoire
 
@@ -2372,7 +2311,6 @@ L'entretien des sépultures à l'étranger représente près de 20 % des dépens
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Ventilation des effectifs
 
@@ -2423,7 +2361,6 @@ Les dépenses de transmission et de télécommunications représentent 35 % des 
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p067-t147 pages=67 -->
 - **Titre** : Échéancier des crédits de paiement associés aux autorisations d’engagement
@@ -2439,7 +2376,6 @@ Les dépenses de transmission et de télécommunications représentent 35 % des 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ## Projet annuel de performances :
 
@@ -2476,7 +2412,6 @@ Les dépenses de transmission et de télécommunications représentent 35 % des 
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ### Présentation des principaux opérateurs
 
@@ -2521,7 +2456,6 @@ Opérateur financé par deux programmes :
 -Programme 158 : "Action en faveur des victimes des législations antisémites en vigueur pendant l'occupation et des victimes d'actes de barbarie durant la deuxième guerre mondiale".
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p070-t103 pages=70 -->
 - **Titre** : Financements de l’État
@@ -2575,7 +2509,6 @@ Les dépenses de transfert retracent l’indemnisation des orphelins et spoliés
 Les chiffres donnés correspondent aux effectifs autorisés. La diminution des emplois constatée correspond à la restructuration des services départementaux de l’ONAC prévu par le contrat d’objectif et de moyens qui lie l’établissement public à ses autorités de tutelle.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ##### Institution nationale des Invalides
 
@@ -2600,7 +2533,6 @@ Performance : Dans le cadre de la stratégie de performance du programme, l'INI 
 (1) Les subventions se répartissent en subvention de fonctionnement et subvention d’investissement, cette dernière étant destinée aux travaux de mise en sécurité.
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 #### Budget prévisionnel 2005
 
@@ -2638,7 +2570,6 @@ Budget prévisionnel 2005
 Emplois de l’opérateur : Le nombre de postes vacants a diminué même s’il demeure élevé en raison de la pénurie des infirmiers, les recrutements ayant juste permis de compenser les départs. Toutefois, la pénurie qui touchait aussi, dans une moindre mesure, les aides-soignants et les kinésithérapeutes s’est résorbée et l’établissement compte même un léger sureffectif en ce qui concerne les aides-soignants.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2701,7 +2632,6 @@ DÉFENSE
 DÉFENSE
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 169 : Mémoire, reconnaissance et réparation en faveur du monde combattant -->
 
 <!-- tableau id=p074-t106 pages=74 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique
@@ -2759,7 +2689,6 @@ Ce programme bénéficie des crédits du programme « Soutien de la politique de
 Le montant des crédits du programme « Soutien de la politique de Défense » reversés sur le programme « Mémoire, reconnaissance et réparation en faveur du monde combattant » s' élève à 9.945.760 € et a été calculé selon les modalités précisées dans l' analyse des coûts du programme « Soutien de la politique de défense ».
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 # Programme 158 :
 
@@ -2768,7 +2697,6 @@ Le montant des crédits du programme « Soutien de la politique de Défense » r
 # actes de barbarie pendant la seconde guerre mondiale
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2799,7 +2727,6 @@ Totaux 207.000.000
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2824,7 +2751,6 @@ Totaux 207.000.000
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 <!-- tableau id=p078-t141 pages=78 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2838,7 +2764,6 @@ Totaux 207.000.000
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2859,7 +2784,6 @@ Action n°01 (39,00%)
 Action n°02 (61,00%)
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 ### Présentation du programme
 
@@ -2898,7 +2822,6 @@ Le décret n°2004-751 du 27 juillet 2004 prévoit une aide financière en recon
 Pour ces orphelins, l'aide financière prend la forme, au choix du bénéficiaire, d'une indemnité en capital de 27 440,82 € ou d'une rente viagère mensuelle de 457,34 €.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 ## Projet annuel de performances :
 
@@ -2940,7 +2863,6 @@ Au 1er août 2005, 21 618 dossiers ont été déposés auprès de la Commission 
 Le montant des indemnités dues au titre de l'exercice 2006 variera en fonction du nombre des dossiers instruits et selon la consistance des patrimoines indemnisés. Les délais d'instruction sont par ailleurs, très étroitement liés à la complexité de chacune des espèces. Dès lors, c'est sur la base de la moyenne des dossiers traités chaque année depuis 2001 et du montant moyen de l'indemnisation par dossier que la dotation budgétaire a été calculée. Elle a été ensuite revalorisée de 10% pour tenir compte du nombre croissant d'indemnisations importantes en valeur.
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 ###### 2 L'indemnisation des orphelins de victimes de persécutions antisémites
 
@@ -2981,7 +2903,6 @@ La dotation de 126,27 M€ inscrite au projet de loi de finances pour 2006 doit 
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3014,7 +2935,6 @@ Indemnisation des victimes d’actes de barbarie durant la Seconde guerre mondia
 COORDINATION DU TRAVAIL GOUVERNEMENTAL
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 158 : Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale -->
 
 <!-- tableau id=p084-t146 pages=84 -->
 - **Titre** : Présentation des crédits de paiement concourant à la mise en œuvre de la politique

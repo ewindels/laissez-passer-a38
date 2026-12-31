@@ -77,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ANNEXES .................................................................................................................................. 71
 
@@ -102,7 +101,6 @@ Dans le cadre de la conclusion des contrats d’objectifs et de performance avec
 Entre le 1er juillet et le 30 septembre 2024, et par rapport à la même période en 2023, le ministère souligne une baisse de 16 % de fréquentation dans les établissements culturels (musées du Louvre, d’Orsay, Quai Branly ou encore Centre Pompidou). Le ministère estime l’impact financier global pour l’ensemble de ses opérateurs à 32,98 M€, dont 82 % de pertes de recettes (26,98 M€), 1 % de dépenses du titre 2 pour le recrutement de renforts durant les JOP (376 961 €) et 17 % d’autres dépenses (5,62 M€). Toujours selon l’estimation du ministère, plusieurs établissements parisiens ont été impactés, essentiellement par des pertes de recettes : l’Opéra national de Paris (1,25 M€), le Jeu de Paume (1,78 M€), la Cité de l’architecture et du patrimoine (1,09 M€), le Centre des monuments nationaux (2,67 M€), le Musée du Louvre (3,73
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 M€), l’Établissement public du musée d’Orsay et du musée de l’Orangerie (1,43 M€), Universcience (1,20 M€).
 
@@ -163,7 +161,6 @@ Fin 2024, la mission Culture comptait 72 opérateurs, qui ont reçu 1 110 M€ (
 Le taux d’exécution des crédits 2024 de la mission Culture, 98% des AE et 99% des CP.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Mission Culture
 
@@ -267,7 +264,6 @@ CP AE
 Source Chorus – retraitement Cour des comptes
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 #### A - Les hypothèses de budgétisation
 
@@ -300,7 +296,6 @@ La lettre-plafond adressée à la ministre de la culture par la Première minist
 - une progression de + 54,8 M€ du plafond de crédits du programme 131 - Création pour renforcer le soutien à l’emploi culturel (+ 12,1 M€) ; financer deux plans de création « Mieux produire, mieux diffuser » (+ 10 M€) et « Métiers d’art » (+ 3 M€) ; poursuivre des travaux1 (réfection des façades du centre national de la danse de Pantin (+ 8 M€), construction d’un bâtiment de stockage de la manufacture de Sèvres (+ 2,3 M€)) ; augmenter la subvention pour charges de service public de l’Opéra national de Paris (+ 1 M€), renforcer les crédits d’investissement déconcentrés en faveur de la création artistique (+ 5 M€), augmenter la subvention d’investissement du Centre national des arts plastiques (+ 0,1 M€) : elle intègre le transfert entrant du ministère des sports et des jeux olympiques et paralympiques de + 2 M€ en faveur de l’établissement public du parc et de la grande halle de la Villette ;
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 - l’évolution du plafond de crédits du programme 175 - Patrimoines de + 88,5 M€ permet de financer plusieurs projets d’investissements dont le schéma directeur technique du Centre Pompidou (+ 7,4 M€), le musée-mémorial du terrorisme (+ 1,5 M€), les restaurations du grand cloitre de l’abbaye de Clairvaux (+ 10M€), de la cathédrale de Nantes (+ 1,9M€), du château de Gaillon (+ 2,8 M€), les travaux du Palais de Justice sur l’Ile de la Cité (+ 5 M€), et des Archives nationales (+ 1,79 M€), les opérations du schéma directeur de l’EP du Palais de la Porte Dorée (+ 1,12 M€), l’engagement du plan pluriannuel du musée Guimet (+ 3 M€), la hausse des crédits des investissements des Services à Compétence Nationale des Musées (+ 2 M€) ; le renforcement du fonds incitatif partenarial (+ 2 M€), la hausse des crédits pour les monuments historiques n’appartenant pas à l’État (+ 2 M€) et le dernier volet salarial de l’INRAP (+ 2,9 M€) ; cette trajectoire intègre la réduction des subventions de charges d’investissements des EP de Versailles et Fontainebleaux (- 3 M€) et la baisse pérenne des subventions pour charges de service public (- 6,5 M€) suite à la réforme des tarifs d’entrée des opérateurs du programme ;
 
@@ -315,7 +310,6 @@ Le budget 2024 s’est construit en tenant compte de la hausse des coûts et des
 [^1]: 1 Le financement de ces mesures est pour partie réalisé suite à l’abandon du projet de construction de Cité du théâtre (- 9,9 M€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - Programme 131 - Création : renforcer le soutien à la croissance et l’emploi artistique et culture ; renforcer les moyens des opérateurs de la création du spectacle vivant et des arts visuels ; valoriser les métiers d’art sur le plan économique, territorial et professionnel ; accompagner des projets d’investissements du programme ;
 
@@ -338,7 +332,6 @@ Le débat parlementaire à l’automne 2023 a apporté des modifications au PLF 
 Le décret n° 2024-124 du 21 février 2024 portant annulation de crédits a eu un impact important sur la mission Culture, en particulier sur les programmes 131 (- 95,87 M€ en AE et CP) et 175 (- 99,54 M€ en A et CP) et, dans une moindre mesure, sur le programme 224 (- 8,85 M€ en AE= CP dont 3,26 M€ sur le T2).
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 Ces annulations ont engendré d’importants virements (décret du 2 avril 2024) vers les programmes 131 et 175 et transferts (décrets des 28 juin et 28 novembre 2024) en direction des programmes 131, 175 et 331 dans le respect du plafond des 2% par programme selon les termes du I de l’article 12 de la LOLF. Le solde des décrets de transfert en faveur du ministère est de + 75,12 M€ en AE et + 38,36 M€ en CP.
 
@@ -378,7 +371,6 @@ Enfin, le ministère participe au financement de projets interministériels, not
 [^2]: 2 *Programme 180 Presse et médias, Programme 334 Livre et industries culturelles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### 2 - Changements d’imputation
 
@@ -399,7 +391,6 @@ Sans évolution significative de ses activités et missions et de son budget par
 [^3]: 3 Circulaire DF-1BE-23-4209 du 21 novembre 2023 (NOR ECOB2329275C).
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Parmi les autres préconisations et réserves, le visa du CBCM soulignait que l’objectif premier était le paiement avant fin janvier des dépenses obligatoires et l’engagement des dépenses contraintes.
 
@@ -422,7 +413,6 @@ Le CBCM estimait que la prévision de consommation demeurait soutenable au regar
 Par ailleurs, une note datée du 15 avril 2024 a été adressée au Sous-directeur des affaires économiques et financières afin de rappeler les règles des actes soumis aux visas du contrôle budgétaire. La DCB a également adressée une note d’alerte le 19 juin 2024 au chef du service des affaires financières et générales relative aux engagements juridiques (EJ) soumis au visa du contrôle où figurait un rappel de l’obligation de visa préalable du contrôle budgétaire et soulignait un défaut de qualité des actes soumis au visa.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 3 - Les avis du CBCM sur les programmes
 
@@ -435,7 +425,6 @@ L’avis sur le programme 224 (hors T2) - Soutien aux politiques du ministère d
 L’avis sur le programme 361 - Transmission des savoirs et démocratisation de la culture, rendu le 26 mars 2024, était favorable avec réserves compte-tenu des incertitudes sur la programmation des dépenses de guichet relative au Pass Culture et sur le financement du dispositif « Eté culturel ». La couverture de l’impasse sur le Pass Culture était estimée à 25 M€. Le CBCM a considéré que la réserve de précaution ne pouvait pas porter sur des dépenses de guichet telles que les bourses et le Pass Culture.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 ### II - La gestion des crédits et sa régularité
 
@@ -456,7 +445,6 @@ Les reports de crédits de 2023 sur 2024 sont encore élevés pour la sixième a
 78,83 M€ en AE et 78,93 M€ en CP pour la restauration de Notre-Dame et pour le programme 361, 3,8 M€ en AE pour le financement de l'opération en cours de construction de l'Institut Méditerranéen de la Ville et des Territoires ENSA Marseille (convention de mandat OPPIC) ;
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 - 19,36 M€ en AE et 3,82 M€ en CP de reports généraux dont, 15,67 M€ en AE et 203 538
 
@@ -477,7 +465,6 @@ Conformément à la circulaire DF-1BE-23-4209 du 21 novembre 2023 (NOR ECOB23292
 L’application de ce taux en 2024 a eu pour conséquence de contraindre plus fortement la gestion budgétaire. Dans le cadre du décret d’annulation du 21 février, il a été procédé au surgel de 60,25 M€ en AE et 61,56 M€ en CP sur le périmètre de la mission Culture. Sur ces montants, 18,5 M€ en AE et 18,79 M€ en CP ont été dégelés après application du décret du 21 février 2024.
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 <!-- tableau id=p021-t146 pages=21 -->
 - **Titre** : Tableau n° 3 : évolution de la réserve de précaution au cours de l’année 2024 (en CP, en M€)
@@ -512,7 +499,6 @@ Le CBCM souligne que le programme 131 a été impacté dès le début de gestion
 Les dépenses de guichet du FONPEPS ont connu une exécution très tendue en 2024. En effet, les appels de fonds de l’ASP sont passés d’une périodicité trimestrielle à mensuelle dès le mois d’octobre 2024. Le responsable de programme a dû également remonter des crédits non consommés, notamment des DRAC, afin de financer l’appel de fonds de début décembre 2024 (3,76 M€ en AE et CP). En 2024, les dépenses constatées dans Chorus s’élèvent au total à 42,80 M€ en AE et CP (41,06 M€ pour les différents dispositifs d’aides du FONPEPS et 1,74 M€ en AE et CP de frais de gestion4 de l’ASP). Dès janvier 2025, 8,24 M€ en AE et CP ont été versés à l’ASP couvrant les dernières dépenses de décembre 2024 (reports de charges) et celles de janvier 2025. Les frais de gestion couvrant le troisième trimestre 2024 sont reportés en 2025.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le programme 175 a été impacté dès le début d’année par le décret d’annulation n° 2024-124 du 21 février 2024 (- 99,54 M€ AE et CP) ; ces annulations ont été couvertes par le dégel intégral de la réserve de précaution (67,50 M€ en AE et 51,80 M€ en CP), une ouverture par décret de virement, décret n° 2024-303 du 2 avril 2024, de 10 M€ en AE et CP et un prélèvement sur crédits disponibles à hauteur de 22,03 M€ en AE et 37,74 M€ en CP (prélèvement de manière homothétique entre les opérateurs, crédits centraux et crédits déconcentrés). Dès lors, les crédits disponibles de la programmation initiale étaient en baisse par rapport au DRICE. Le programme a par ailleurs bénéficié d’ouvertures de crédits de fonds de concours (111 M€ en AE et CP principalement pour l’EP Notre-Dame) et d’attributions de produits (1,4 M€). Les décrets de virement (hors décret n° 2024-303 du 2 avril 2024) ont permis de financer le coût de formation des apprentis et l’organisation des itinéraires culturels du Conseil de l’Europe. Les décrets de transfert (43,2 M€ en AE et 5,5 M€ en CP) intervenus en gestion 2024 ont permis de financer les travaux d’extension du centre des archives nationales de Pierrefitte sur Seine, opération sous convention de mandat OPPIC, le musée mémorial du terrorisme et le plan culture de la ruralité.
 
@@ -525,7 +511,6 @@ Le programme a toutefois bénéficié d’une ouverture en fin de gestion de 892
 [^4]: 4 Convention de gestion du 10/01/2017 et convention de mandat du 28/07/2023 et avenant n° 1 du 31/10/2023.
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Le programme 361 n’a pas été impacté par le décret d’annulation n° 2024-124 du 21 février 2024 mais a été concerné par une annulation de 15,79 M€ en AE et de 16,10 M€ en CP dans le cadre du décret de virement, décret n° 2024-303 du 2 avril 2024. Les crédits du programme 361 ayant été redéployés au profit des programmes 131 et 175. L’annulation a été financée par un prélèvement de 13 M€ sur la subvention pour charge de service public d’Universcience et de crédits CPER. Les décrets de transfert (29 M€ en AE et CP) intervenus en gestion 2024 ont permis de financer la réforme des bourses sur critères sociaux intervenue à la rentrée universitaire 2023 (8 M€), l’été « Culturel » (15,5 M€) et le plan culture de la ruralité (5,25 M€). Les subventions versées au titre des bourses sur critères sociaux se sont élevées à 41,23 M€ et pour le Pass Culture à 219,63 M€. En gestion 2024, des compléments de subventions d’investissement (8,7 M€) ont été versés aux écoles nationales de l’enseignement supérieur, école du patrimoine (ENSA La Villette : 1,05 M€ ; Lille : 1,58 M€, Lyon : 2,97 M€, Paris : 1,1 M€ et Strasbourg : 2 M€). Enfin, la loi de finances de fin de gestion pour 2024 n° 2024-1167 du 6 décembre 2024 a annulé sur ce programme le reliquat de crédits de la réserve de précaution (27,41 M€ en AE et 30,80 M€ en CP).
 
@@ -546,7 +531,6 @@ Pour les opérateurs, il a été convenu que la MCIMR transmette au Département
 [^5]: 5 Validée dans sa dernière version à l’occasion du comité des responsables financiers (COREFI) du 29 janvier 2020 ;
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Concernant l’administration centrale, le CBCM est étroitement associé à la préparation du Comité de maitrise des risques (CMR), instance à laquelle il participe de plein droit. Dans ce cadre, il avait adressé une note à la MCIMR en novembre 2023 avec des propositions d’amélioration de la cartographie des risques financiers qui ont été intégralement prises en compte.
 
@@ -561,7 +545,6 @@ Plusieurs travaux visant à préciser les modalités pratiques du contrôle pré
 Enfin, les modalités techniques de soumission des actes au visa dans Chorus ont été précisées et ont permis fluidifier les modalités de contrôle préalable en fonction de la nature de l’acte et du montant d’autorisation d’engagement (AE). Ces échanges ont également permis de lister les pièces probantes à l’examen du contrôle et la procédure d’échange destinée à l’émission du visa ou de l’avis de contrôle avec les différents acteurs de la chaine de la dépense. Pour mémoire, en application des dispositions de l'article 17 de l’arrêté du 26 décembre 2013 relatif au cadre de la gestion budgétaire et au contrôle budgétaire du ministère de la Culture et dans les conditions définies par la note du CBCM du 20 novembre 2019 relative aux modalités pratiques d’allègement des contrôles a priori des actes d’engagements HT2, une liste d’actes de gestion portant une dépense d’intervention de l’État (T6) visée par le DCB n’est plus soumise à l’exercice du contrôle préalable.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 Ainsi, l’ensemble des 78 actes soumis ont fait l’objet d’un avis favorable in fine. L’ordonnateur souligne que les bonnes relations et les échanges fluides mis en place avec le CBCM perduraient en 2024.
 
@@ -608,7 +591,6 @@ LFI Exécution
 Source : Chorus, retraitement Cour des comptes
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : LFI et exécution 2020-2024 (CP, périmètre courant, en Md€)
 
@@ -665,7 +647,6 @@ En 2024, si les crédits votés en LFI ont progressé de 5 %, passant de 3 718 M
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Le détail par programme permet de constater qu’à l’exception du programmes 175 (+ 144 M€ en CP entre crédits votés en LFI 2024 et crédits disponibles 2024), les autres programmes sont concernés par la baisse entre les crédits votés en LFI 2024 et les crédits disponibles 2024 (-68M€ en CP pour le programme 131, - 16 M€ en CP pour le programme 361 et - 9 M€ en CP pour le programme 224).
 
@@ -696,7 +677,6 @@ La consommation totale des crédits ne pourrait laisser subsister que des report
 [^6]: 6 Les rétablissements de crédits ne donnent lieu à aucun acte réglementaire ou disposition législative, mais, annulant une dépense, ils ont pour conséquence d’augmenter non pas le montant des crédits disponibles mais le solde restant disponible de chaque programme. Le recours aux rétablissements de crédits est une procédure en gestion permettant de pallier les aléas de gestion. Le montant fluctue d’une année sur l’autre en fonction de la gestion et des potentielles difficultés rencontrées au cours de l’année.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t133 pages=28 -->
 - **Titre** : Tableau n° 5 : taux d’exécution des programmes de la mission en 2024
@@ -733,7 +713,6 @@ Titre 7 : dépenses d'opérations financières
 Source : ministère de la culture, retraitement Cour des comptes
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 <!-- tableau id=p029-t146 pages=29 -->
 - **Titre** : Tableau n° 6 : exécution des crédits de la mission Culture depuis 2019 (en M€, CP, y compris fonds de concours)
@@ -782,7 +761,6 @@ Titre 7 : dépenses d'opérations financières
 Source : ministère de la culture, retraitement Cour des comptes
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 2 - Les emplois et les dépenses de personnel
 
@@ -805,7 +783,6 @@ Le décret n° 2024-1219 publié le 27 décembre 2024 porte création de l'étab
 Le ministère estime que ces délégations de gestion successives ont eu un impact positif sur la politique de recrutement des établissements, qui soulignent également une gestion de proximité des agents plus efficiente. Si aucune nouvelle délégation de gestion n’est prévue pour 2025, le service des ressources humaines recense les établissements publics susceptibles de bénéficier d’une délégation de gestion à moyen terme.
 
 <!-- p. 31 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 31 -->
 
 Plafond d’emplois autorisés et exécutés
 
@@ -849,7 +826,6 @@ En 2024, le plafond d’emplois ministériels autorisé par la LFI était de 9 1
 Le plafond exécuté présente une situation comparable à celle des trois années précédentes de sous-exécution de l’objectif législatif, l’écart étant de - 160 ETPT.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 <!-- tableau id=p032-t146 pages=32 -->
 - **Titre** : Tableau n° 8 : évolution et exécution du plafond d'emplois des opérateurs 2023-2024 (en ETPT)
@@ -878,7 +854,6 @@ Du point de vue du suivi des emplois, les outils suivants sont utilisés par le 
 Depuis plusieurs années, la Cour rappelle qu’il est indispensable que le ministère puisse connaître précisément et régulièrement en cours d’année l’exécution des plafonds d’emplois de ses opérateurs. Or, comme les années précédentes, il n’est pas possible à la Cour d’apprécier le respect du plafond d’emplois des opérateurs en février, le ministère affirmant ne pas être en mesure de connaitre cette information à cette époque de l’année.
 
 <!-- p. 33 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 33 -->
 
 L’exécution du schéma d’emplois
 
@@ -918,7 +893,6 @@ La Cour réitère sa préoccupation à l’égard de cette perte d’attractivit
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : ministère de la culture
 
@@ -943,7 +917,6 @@ Les crédits disponibles sur le titre 2 du programme 224 s’élèvent 533,8 M�
 L’exécution 2024 du titre 2 s’est élevée finalement à 538,75 M€ en AE et CP hors CAS pensions. Ce montant est provisoire (même s’il retrace assez fidèlement les grands déterminants de la dépense) en raison du processus de consolidation : seule l’exécution présentée au rapport annuel de performance pourra être considérée comme définitive.
 
 <!-- p. 35 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 35 -->
 
 <!-- tableau id=p035-t133 pages=35 -->
 - **Titre** : Tableau n° 11 : facteurs d'évolution de la masse salariale hors CAS Pensions
@@ -978,7 +951,6 @@ Ces dépenses supplémentaires sont compensées par un :
 - solde du glissement vieillesse technicité (GVT, 1,90 M€) inférieur à la prévision (2,06 M€) ;
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 - un moindre coût des mesures initialement prévues en projet de loi de finances (non reconduction de la garantie individuelle du pouvoir d’achat (GIPA) (économie de 1,48 M€) ;
 
@@ -1009,7 +981,6 @@ Le ministère souligne que la subvention pour charges de service public (SCSP) e
 Le ministère de la culture indique qu’il propose des évolutions du niveau des SCSP permettant de s’ajuster à l’évolution des charges attendues pour chaque opérateur. Cette analyse tient compte, entre autres facteurs, de l’évolution de la masse salariale. Elle repose sur des données recueillies dans le cadre de la saisine annuelle effectué auprès des opérateurs lors de la préparation du PLF. Pour établir les niveaux de SCSP, le niveau du GVT pour les établissements publics administratifs (EPA) et celui de la rémunération moyenne du personnel en place (RMPP) faisant l’objet d’un cadrage salarial pour les établissements publics industriels et commerciaux (EPIC), ainsi que les évolutions du schéma d’emploi et les potentielles mesures nouvelles ou de périmètre sont des déterminants pris en considération, au même titre que d’autres sous-jacents tels que l’inflation ou le taux de ressources propres. Cette méthodologie n’a pas évolué par rapport à l’année précédente.
 
 <!-- p. 37 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 37 -->
 
 ###### Tableau n° 13 : sur-exécution des crédits de fonctionnement ministériels (catégorie 31)
 
@@ -1040,7 +1011,6 @@ L’évolution du périmètre des dépenses d’intervention de la mission Cultu
 Sur le programme 131, l’action 6 « Soutien à l’emploi dans le secteur culturel » s’est également vue dotée de crédits importants, avec l’accompagnement du développement du FONPEPS et de la compensation de la hausse de la CSG pour les artistes auteurs depuis 2019. Sa part a quasiment doublé en trois ans, passant de 38 M€ en LFI 2020 à 72 M€ en LFI 2024.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les dépenses d’intervention sont en augmentation (+ 9,7 % en 2023 et + 5 % en 2024). En 2024, l’action 1 « Soutien à la création, à la production et à la diffusion du spectacle vivant » s’est à nouveau vue dotée de 15 M€ de crédits d’intervention supplémentaires, pour valoriser les différents dispositifs de soutien aux festivals, aux structures labellisées, aux équipes artistiques et aux résidences.
 
@@ -1069,7 +1039,6 @@ Le ministère souligne que ces dépenses, particulièrement contraintes, ont voc
 Depuis 2021, le programme 361 regroupe les crédits précédemment portés par le programme 186 - Recherche culturelle et culture scientifique et par le programme 224 (actions 01, 02 et 09 transférées vers le P 361).
 
 <!-- p. 39 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 39 -->
 
 <!-- tableau id=p039-t133 pages=39 -->
 - **Titre** : Tableau n° 15 : composantes des dépenses d’intervention (CP exécutés en M€)
@@ -1111,7 +1080,6 @@ La programmation de ces grands travaux n’est pas exhaustive puisque ne sont pr
 Bien que les autorisations d’engagement aient diminué de 238,7 M€ entre 2023 et 2024, il reste à verser 659,13 M€ de CP (+ 5,3 M€ par rapport à 2023) sur des opérations engagées parfois depuis 2011, pour une participation globale du ministère de 1 067,51 M€.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 La capacité à réaliser ce programme de grands travaux dans les années à venir mérite d’être examinée. La Cour s’interroge sur le processus de décisions, notamment sur l’échéancier des priorités.
 
@@ -1140,7 +1108,6 @@ La capacité à réaliser ce programme de grands travaux dans les années à ven
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 41 -->
 
 Source : ministère de la culture
 
@@ -1155,7 +1122,6 @@ Pour le Centre national d’art et de culture Georges Pompidou, le schéma direc
 Le projet de réhabilitation d’extension de l’ENSA Toulouse, inscrit dans le CPER 2015-2021 avec un budget à 28,8 M€ TTC TDC, dont 15,4 M€ apportés par la Région Occitanie, le Département de la Haute-Garonne et la Métropole de Toulouse, est à l'arrêt au stade de la validation des offres des entreprises, dans l'attente d'échanges avec les collectivités pour finaliser le bouclage du plan de financement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les travaux pluriannuels de rénovation d’Universcience sont programmés en attendant l'arbitrage sur l'opération d'ensemble nécessaire à la rénovation du site. Le Plan pluriannuel d'investissement de l’Opéra National de Paris est également en attente d’arbitrage. Il concerne les sites de Garnier et Bastille ; l’opération la plus avancée porte sur la rénovation de la cage de scène de Garnier qui nécessitera une fermeture ponctuelle de l'Opéra.
 
@@ -1180,7 +1146,6 @@ Les charges à payer correspondent aux futures dépenses dont le service fait a 
 Le montant des charges à payer en fin d’exercice s’obtient par une restitution produite par l’Agence pour l’informatique financière de l’Etat (AIFE) détaillant les dépenses obligatoires, ensuite retraitées par les directions générales pour obtenir les charges à payer en fin d’exercice au moment des réunions de programmation initiale. Il est de 11,4 M€ fin 2024 et sensiblement identique à celui de fin 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : Tableau n° 18 : charges à payer en fin d’exercice de 2017 à 2024 (en M€)
@@ -1219,7 +1184,6 @@ Le ministère indique que la majorité de l’augmentation des restes à payer s
 La Cour ne peut que formuler les mêmes constats que les années passées sur l’exécution du programme 175 – Patrimoines et observe, au regard de la nette augmentation constatée en 2024, que le ministère ne cherche pas à résorber de façon plus diligente le stock de restes à payer du programme. Il s’expose à un risque de demandes de crédits de paiement dans les années futures très supérieures à ses disponibilités, ce risque étant sans doute aggravé par le fait qu’une grande part des projets d’investissements sont conduits de façon relativement autonome par les opérateurs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Il avait été noté, dans la note d’exécution budgétaire 2023, que face à la reprise des grands chantiers patrimoniaux expliquant la hausse des restes à payer depuis 2020, le ministère avait indiqué avoir mis en place un comité des investissements semestriel et ainsi disposer « d’une vision consolidée des crédits dédiés à ses grands projets immobiliers, des AE déjà engagés et du calendrier de décaissement des CP correspondants sur les cinq prochaines années. ».
 
@@ -1246,7 +1210,6 @@ Le taux d’exécution des crédits 2024 de la mission Culture est proche de 95 
 La LPFP 2023-2027, promulguée le 18 décembre 2023, établissait des plafonds pluriannuels servant de référence pour la trajectoire pluriannuelle. Elle prévoyait +95,7 M€ en CP pour l’annuité 2024 par rapport à la LFI 2023.
 
 <!-- p. 45 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 45 -->
 
 <!-- tableau id=p045-t146 pages=45 -->
 - **Titre** : Tableau n° 21 :  comparaison, par programme des prévisions 2024 de la LPFP 2023- 2027 et LFI 2024, En M€
@@ -1291,7 +1254,6 @@ La trajectoire élaborée en 2023 pour la période 2023-2027 ne prévoyant pas l
 Suite au rejet du projet de loi de finance 2025 par le Parlement le 4 décembre 2024, la loi n° 2024-1188 du 20 décembre 2024 spéciale prévue par l’article 45 de la loi organique du 1er août 2001 relative aux lois de finances, ne remplace pas le budget, mais elle permet de gérer une situation provisoire jusqu’à l’adoption de la loi de finances 2025. Son périmètre est strictement circonscrit : elle autorise la perception des impôts et des ressources publiques nécessaires au financement des dépenses publiques essentielles. Ainsi, le décret n° 2024-1253 du 30 décembre 2024 portant répartition des crédits relatifs aux services votés pour 2025, pris en application de la loi spéciale, prévoit une programmation identique à la LFI 2025.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 <!-- tableau id=p046-t187 pages=46 -->
 - **Titre** : Tableau n° 23 :  crédits ouverts par décret n° 2024-1253 – Mission Culture (en M€)
@@ -1328,7 +1290,6 @@ La loi de finance initiale 2025, adoptée en commission mixte paritaire le 31 ja
 Le Rapport sur l’impact environnemental du budget de l’Etat estime que la mission Culture a un impact sur l’environnement quasi intégralement neutre. Seule la réduction d’impôt sur le revenu au titre des dépenses de restauration d’immeubles bâtis situés dans les sites patrimoniaux remarquables (SPR), les quartiers anciens dégradés, et les quartiers du Nouveau programme national de renouvellement urbain (NPNRU) est cotée favorablement sur les axes « Atténuation climat » et « Adaptation climat » (nouveau dispositif « Malraux »). En effet, cette dépense fiscale (40 M€ en LFI 2024), qui constitue un levier notamment de lutte contre l’habitat indigne, en incitant à l'amélioration, l'entretien, et la réparation d’immeubles bâtis, et notamment d’habitats anciens dégradés, contribue à améliorer le bilan énergétique des sites et bâtiments rénovés.
 
 <!-- p. 47 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 47 -->
 
 Le ministère de la culture considère que la cotation du Rapport sur l’impact environnemental du budget de l’État (« Budget vert »), à l’initiative de la direction du Budget, utilise une nomenclature à la « brique » budgétaire ne correspondant pas à la nomenclature budgétaire du ministère de la Culture. Elle agrège notamment des lignes issues d’actions différentes. Ce choix méthodologique permet uniquement au ministère de faire des ajustements à la marge sur la cotation des briques, sans rentrer finement dans le détail des enveloppes qui, au sein des actions, contribuent à la transition écologique.
 
@@ -1345,7 +1306,6 @@ Dans le cadre du volet écologique de la stratégie « Mieux produire, mieux dif
 [^7]: 7 https://www.culture.gouv.fr/Thematiques/transition-ecologique/guide-d-orientation-et-d-inspiration-pour-la-transition-ecologique-de-la-culture
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Le ministère appuie la sobriété énergétique dans les structures culturelles, à commencer par les établissements publics, y compris via la diffusion de bonnes pratiques rassemblées dans un vadémécum dédié aux spécificités des lieux culturels.
 
@@ -1373,14 +1333,12 @@ Quant aux opérateurs, lors du renouvellement des contrats d’objectifs et de p
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 49 -->
 
 Au 31 décembre 2024, 57 établissements disposaient d’un COP, dont 68% possèdent au moins un indicateur dédié à cette question8. Les domaines couverts par les indicateurs sont très variés. La formalisation d’une démarche interne (34%), les efforts en faveur de la sobriété énergétique (24%) ainsi que la formation des personnels et étudiants à la transition écologique (12%) constituent les deux tiers des actions suivies et évaluées dans le cadre des indicateurs inscrits dans les COP signés avec l’État.
 
 [^8]: 8 Travail réalisé en prenant en compte le périmètre des opérateurs et établissements assimilés du ministère de la Culture, hors écoles nationales supérieures d’architectures.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### ___________________________ RECOMMANDATION ___________________________
 
@@ -1417,7 +1375,6 @@ M€ de crédits associés (soit 15,91 % des crédits de la mission) ;
 - le taux d’insertion professionnelle des diplômés de l’enseignement supérieur Culture (programme 361) : 312,55 M€ associés (soit 11,37 %) ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 - La fréquentation des lieux subventionnés (programme 131) : 62,72 M€ (2,28 %).
 
@@ -1492,7 +1449,6 @@ Ce travail d’équilibrage global sur l’ensemble du périmètre du ministère
 Les amendements gouvernementaux de l’automne 2024 prévoyaient -131 M€ en AE et CP sur la mission Culture et – 26 M€ en AE et CP sur la mission Médias ainsi que - 100 M€ en AE et CP sur les avances à l’audiovisuel public. Les amendements parlementaires adoptés actaient une réduction de 20 M€ en AE et CP des crédits dédiés au Pass Culture sur le programme 361 et un réabonnement du même montant des avances à l’audiovisuel public.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Dans les nouvelles discussions sur le PLF 2025, un nouvel amendement gouvernemental « patrimoine » a réabondé la mission Culture de + 246 M€ en AE et +150 M€ en CP et la mission Médias de + 26 M€ en AE et +22 M€ en CP. Les amendements parlementaires ont reventilé 8 M€ en AE et CP au sein de la mission Culture et 3 M€ en AE et CP dans la mission Médias.
 
@@ -1561,7 +1517,6 @@ Source ministère de la culture
 Entre le 1er juillet et le 30 septembre 2024, le ministère souligne la baisse de fréquentation de 14% en Ile-de-France, par rapport à la même période en 2023, et une baisse de 16% de fréquentation, notamment dans les musées du Louvre et d’Orsay, le Quai Branly ou encore Pompidou.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Pour la période du 1er juillet au 30 septembre, le ministère estime l’impact financier global pour les opérateurs à 32,98 M€ dont 82% de pertes de recettes (26,98 M€), 1% de dépenses sur le titre 2, pour le recrutement de renforts durant les JOP (376 961 €) et 17 % d’autres dépenses (5,62 M€). Toujours, selon l’estimation, du ministère, les établissements parisiens les plus touchés sont l’Opéra national de Paris (- 1,25 M€), le Jeu de Paume (- 1,78 M€), la Cité de l’architecture et du patrimoine (- 1,09 M€), le Centre des monuments nationaux (- 2,67 M€), le Musée du Louvre (- 3,73 M€), l’Établissement public du musée d’Orsay et du musée de l’Orangerie (- 1,43 M€), Universcience (- 1,20 M€).
 
@@ -1588,7 +1543,6 @@ La présentation de la créance fiscale mentionnée dans le tome 2 Voies et Moye
 [^9]: 9 Chiffrages PLF 2024 Évaluation des Voies et moyens tome 2 - dépenses fiscales 10 Chiffrages PLF 2025 Évaluation des Voies et moyens tome 2 - dépenses fiscales.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 <!-- tableau id=p058-t134 pages=58 -->
 - **Titre** : Tableau n° 28 :  dépenses fiscales par programme (en M€)
@@ -1657,7 +1611,6 @@ Trois dispositifs sont rattachés à la mission Culture :
 Certains dispositifs ont connu des évolutions en loi de finances pour 2024 (loi n° 20231322 du 29 décembre 2023 de finances pour 2024).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 En 2024, aucune dépense fiscale rattachée à la mission Culture n’arrivait à échéance.
 
@@ -1700,7 +1653,6 @@ Enfin, certains dispositifs, constituant un soutien économique aux différents 
 Concernant la dépense fiscale n° 580102 (suppression du prélèvement de 20 % sur les capitaux décès lorsque le bénéficiaire est exonéré de droit de mutation à titre gratuit - DMTG), le champ de la mesure est plus étendu que le périmètre culturel. Son évaluation doit également être réalisée dans le cadre d’un travail interministériel.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Plus précisément, le dispositif a été créé par l’article 60 de la loi de finances rectificative pour 2005 notamment pour accorder un avantage fiscal aux « fondations ou associations reconnues d'utilité publique […] et plus particulièrement les associations cultuelles » dans le prolongement de leur exonération de DMTG. En 2007, le dispositif a été étendu aux conjoints survivants, frères et sœurs exonérés de DMTG. Par conséquent, depuis sa création, le dispositif vise l’ensemble des organismes d’intérêt général exonérés de DMTG sans distinguer les seuls organismes à vocation patrimoniale ou muséale comme le laisse cependant penser le rattachement à la mission Culture. A cet égard, l’Inspection générale des finances (IGF) relevait dans son évaluation des dépenses fiscales en 2011 que « la dépense fiscale associée à ce dispositif et bénéficiant à l’enrichissement des collections nationales ne saurait excéder 0,4 M€, soit à peine 2 % du coût de la mesure (stabilisé à l’époque à 20 M€ par an). ». Ainsi, « le dispositif ne bénéficie que très marginalement à l’acquisition d’œuvres par les institutions cultuelles […] Il apparaît qu’il bénéficie surtout (à 98 % ou plus) à des organismes d’intérêt général et non à vocation patrimoniale ou muséale conformément à la volonté du législateur ».
 
@@ -1745,7 +1697,6 @@ Fin 2024, la mission Culture compte 72 opérateurs dont :
 Le tableau ci-dessous met en évidence la progression des crédits budgétaires versés aux opérateurs depuis 2020 : les subventions pour charges de service public (catégorie 32) ont augmenté de + 17 % tandis que les subventions pour charges d’investissement (catégorie 53, anciennement « dotation en fonds propres » cat. 72) ont augmenté de + 75 %.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t148 pages=64 -->
 - **Titre** : Tableau n° 30 : évolution des moyens alloués aux opérateurs de la mission Culture, à périmètre courant en 2024 (CP en M€)
@@ -1809,7 +1760,6 @@ L’Association pour le Soutien du Théâtre Privé (ASTP), bénéficie du produ
 Cependant, cette association n’est pas un opérateur de l’État.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ### III - Des effets encore perceptibles de l’inflation
 
@@ -1870,7 +1820,6 @@ Concernant les dépenses de personnel, des mesures interministérielles issues d
 En 2024, la mesure relative à la garantie Individuelle du pouvoir d’achat (GIPA), visant à compenser la perte de pouvoir d'achat des agents publics lorsque leur traitement indiciaire brut a évolué moins vite que l'indice des prix sur une période de quatre ans, n’a pas été mise en œuvre.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 #### B - Des impacts de l’inflation partiellement atténués
 
@@ -1901,7 +1850,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1935,7 +1883,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 finances et ministère de la culture)
 
@@ -1970,7 +1917,6 @@ A cet égard, il peut être précisé à la Cour qu’une étude « Dons et méc
 [^14]: 14 Dons et mécénat de 2011 à 2021, DGFIP, janvier 2024
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t118 pages=76 -->
 - **Titre** : Annexe n° 3 : montant des crédits ouverts et consommés 2024
@@ -2049,7 +1995,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- p. 79 -->
 

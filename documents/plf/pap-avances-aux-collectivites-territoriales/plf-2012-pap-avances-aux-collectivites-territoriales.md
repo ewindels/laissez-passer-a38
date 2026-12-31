@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -84,7 +83,6 @@ Conformément aux dispositions de la LOLF, cette annexe, relative à un compte d
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités territoriales Mission 7 -->
 
 ### COMPTE DE CONCOURS FINANCIERS
 
@@ -107,7 +105,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006, article 46, I et I
 Avances aux collectivités territoriales rencontrant des difficultés momentanées de trésorerie ou décidant de contracter un emprunt : Ordonnance n° 2002-1450 du 12 décembre 2002, article 6, codifié à l'article L. 2574-18 du CGCT (communes de Mayotte) ; Ordonnance n° 2005-432 du 6 mai 2005, article 29, codifié à l'article L. 2581-1 du CGCT (Saint-Pierre-et-Miquelon) ; Loi n° 2007-224 du 21 février 2007, article 1er (II et IV), codifié aux articles L. 6173-7, L. 6173-8, L. 6473-8 et L. 6473-9 (collectivités de Mayotte et de Saint-Pierre-et-Miquelon).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission PLF 2012 -->
 
 ### Objet :
 
@@ -118,7 +115,6 @@ Ce compte de concours financiers est composé de deux sections :
 - la seconde section retrace les avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2012 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Avances aux collectivités territoriales 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -140,7 +136,6 @@ Ce compte de concours financiers est composé de deux sections :
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2012 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR SECTION ET LIGNE
 
@@ -176,7 +171,6 @@ A partir de 2011, le compte de concours financiers retrace également les revers
 Depuis 2006, la section retrace également le recouvrement et le reversement de la part de la taxe intérieure de consommation sur les produits pétroliers (TIPP) affectée aux départements en compensation du transfert du revenu minimum d’insertion (RMI) puis du revenu de solidarité active (RSA), soit un droit à compensation de 5,929 Md€ pour 2012. De plus, à compter de 2012, le compte de concours financiers retrace également le recouvrement et le reversement de la part de TIPP affectée au Département de Mayotte en compensation de la mise en place du RSA.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2012 RÉCAPITULATION DES CRÉDITS Mission Avances aux collectivités territoriales 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -198,7 +192,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -218,7 +211,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 # PROGRAMME 832
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 15 -->
 
 ### PROGRAMME 832
 
@@ -234,7 +226,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -245,7 +236,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 ### Responsable du programme n° 832 : Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -286,7 +276,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -325,7 +314,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 832 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -338,7 +326,6 @@ Depuis 2006, la section retrace également le recouvrement et le reversement de 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -365,7 +352,6 @@ Action n° 03 (0,00 %)
 Action n° 04 (0,00 %)
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 832 21 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -398,7 +384,6 @@ ACTION n° 03 : Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 
 ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -429,7 +414,6 @@ L'objet de cette action est de permettre au ministre de l'économie, des finance
 En application de l’article L. 2336-2 du CGCT, le ministre chargé de l’économie et des finances est autorisé à accorder les avances susmentionnées. On observe cependant qu’aucune avance n'a été accordée à ce titre depuis plusieurs années. Ces avances, qui doivent être remboursées sur le produit de l'emprunt réalisé et portent intérêt au taux de cet emprunt, sont devenues peu attractives depuis quelques années.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 832 23 -->
 
 ### ACTION n° 03 Avances de l’article 34 de la loi n° 53-1336 du 31 décembre 1953 (avances spéciales sur recettes budgétaires)
 
@@ -448,7 +432,6 @@ Le nouveau dispositif mis en place pour dix ans a introduit un coefficient de d�
 Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -465,7 +448,6 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 25 -->
 
 <!-- tableau id=p025-t173 pages=25 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -501,7 +483,6 @@ Depuis 1990, la Nouvelle-Calédonie est débitrice d'une somme de 289,65 M€.
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -547,7 +528,6 @@ Les avances supérieures à 45 735 € ne peuvent être accordées que par le mi
 Le solde de ces crédits, qui s'élève à 1 243 560 €, est réservé à la procédure centralisée. Ce montant est nécessaire en cas d'une éventuelle demande d'utilisation de ce dispositif par une ou plusieurs collectivités. Il offre une marge de manœuvre immédiate.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2012 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie JUSTIFICATION AU PREMIER EURO Programme n° 832 27 -->
 
 <!-- tableau id=p027-t172 pages=27 -->
 - **Titre** : ACTION n° 02 : Avances de l’article 14 de la loi n° 46-2921 du 23 décembre 1946 et de l’article L. 2236-2 du code général des collectivités territoriales
@@ -592,7 +572,6 @@ Aucun crédit n’est ouvert en 2012 au titre de cette action
 Aucun crédit n’est ouvert en 2012 au titre de cette action.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 <!-- tableau id=p028-t147 pages=28 -->
 - **Titre** : ACTION n° 04 : Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
@@ -620,7 +599,6 @@ Aucun crédit n’est ouvert en 2012 au titre de cette action.
 # PROGRAMME 833
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers Programme n° 833 organismes 31 -->
 
 ### PROGRAMME 833
 
@@ -637,7 +615,6 @@ Aucun crédit n’est ouvert en 2012 au titre de cette action.
 <!-- /sommaire -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PROJET ANNUEL DE PERFORMANCES PLF 2012 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -662,7 +639,6 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 ### INDICATEUR 3.1 Écart entre le montant des avances versées par l’État aux collectivités et le montant des émissions sur rôles, ainsi que des reversements des produits d’impôts auto-liquidés
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -689,7 +665,6 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -714,7 +689,6 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 833 organismes 35 -->
 
 <!-- tableau id=p035-t237 pages=35 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -727,7 +701,6 @@ OBJECTIF 3 Assurer aux collectivités une recette certaine correspondant à la t
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ## PRÉSENTATION DU PROGRAMME ET DES ACTIONS
 
@@ -748,7 +721,6 @@ Action n° 01 (93,43 %)
 Action n° 02 (6,57 %)
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 833 organismes 37 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -767,7 +739,6 @@ ACTION n° 01 : Avances sur le montant des impositions revenant aux régions, d�
 ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 PRÉSENTATION DU PROGRAMME ET DES ACTIONS PLF 2012 -->
 
 ### PRÉSENTATION DES ACTIONS
 
@@ -798,7 +769,6 @@ Cette part est obtenue, pour l’ensemble des départements, par l’application
 Chaque département reçoit un pourcentage du produit des fractions de tarif de gazole et de super sans plomb appliquées aux quantités de carburant consommées l’année de versement. Ces fractions sont par contre calculées sur la base des dépenses exécutées par l’État en 2003, année précédant celle du transfert de la compétence, et des dépenses exécutées par le département en 2004 au titre du RMA, rapporté au montant total de ces dépenses dans l’ensemble des départements.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers PRÉSENTATION DU PROGRAMME ET DES ACTIONS Programme n° 833 organismes 39 -->
 
 Ces versements sont effectués mensuellement, par douzièmes, à raison du montant du droit à compensation du département. Si le produit affecté à chaque département en vertu du pourcentage de la fraction de tarif qui lui est attribuée par la loi de finances représente un montant supérieur au montant de son droit à compensation, la différence fait l’objet d’un versement complémentaire dès ce montant connu.
 
@@ -811,7 +781,6 @@ En 2011, le montant total des versements attachés aux avances aux départements
 En 2012, le montant total des versements attachés aux avances aux départements sur le produit de TIPP s’élève à 5,929 Md€, ce montant comprenant la quote-part versée au bénéfice du Département de Mayotte en compensation de la mise en place du RSA compter du 1er janvier 2012.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -840,7 +809,6 @@ Le ratio est égal au nombre d’opérations réalisées à la date prévue rapp
 Source des données : DGFiP / Comptabilité générale de l’État.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 41 -->
 
 ### OBJECTIF n° 2 : Mettre les avances sur TIPP à disposition des départements à une date certaine
 
@@ -867,7 +835,6 @@ Le ratio est égal au nombre d’opérations réalisées à la date prévue rapp
 Source des données : DGFiP / Comptabilité générale de l’État.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2012 -->
 
 ### OBJECTIF n° 3 : Assurer aux collectivités une recette certaine correspondant à la totalité des taxes et impositions directes locales émises au titre d’une année donnée ainsi que les reversements des produits d’impôts auto-liquidés
 
@@ -890,7 +857,6 @@ En conséquence, il existe un écart entre le montant des avances versées au 31
 La prévision 2012 est calée à 16 862 000 € (maintien d’un taux de 0,02 %, tel que constaté sur les exercices précédents).
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 833 organismes 43 -->
 
 ### INDICATEUR 3.1 : Écart entre le montant des avances versées par l’État aux collectivités et le montant des émissions sur rôles, ainsi que des reversements des produits d’impôts auto-liquidés
 
@@ -909,7 +875,6 @@ Le rapprochement s’effectue au 31 décembre de l’année, au niveau national.
 Source des données : DGFiP / Comptabilité générale de l’État (Infocentre comptable).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -924,7 +889,6 @@ Source des données : DGFiP / Comptabilité générale de l’État (Infocentre 
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 45 -->
 
 <!-- tableau id=p045-t173 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -960,7 +924,6 @@ Source des données : DGFiP / Comptabilité générale de l’État (Infocentre 
 * Cette case est une reprise du montant de la case (8) de l’échéancier des rapports annuels de performances de 2010 « solde des engagements non couverts par des paiements au 31/12/2010 ». ** Cette case correspond à un calcul théorique du solde des engagements non couverts par des paiements au 31/12/2012 en supposant que l’ensemble des ouvertures de crédits accordées en 2011 et demandées au Parlement en PLF 2012 auront été consommées. *** Ces données constituent un calcul arithmétique maximal ne prenant pas en compte les désengagements de crédits rendus nécessaires en gestion. Les dépenses ont vocation à être en AE=CP. Néanmoins, les opérations réalisées en fin de gestion ont généré en 2009 un décalage temporaire entre les AE et les CP au 31 décembre de l’année. En effet, fin 2009, des annulations de dépenses ont été prises en compte en CP mais n’ont pu être prises en compte en AE. Cela génère, dans l’échéancier, des engagements à couvrir au 31 décembre 2009. Or, les annulations d’AE étant réalisées par la suite, ces engagements à couvrir disparaissent. Ces derniers n’ont donc pas à être pris en considération.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 JUSTIFICATION AU PREMIER EURO PLF 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -990,7 +953,6 @@ Les crédits sont ajustés du montant des nouvelles impositions transitant par l
 Les éléments de prévision des émissions d’impôts directs locaux pour 2012 ainsi que ceux de prévision des reversements des produits des impôts auto-liquidés sont fournis dans le cadre de l’évaluation des recettes de la section de ce compte ; la part des crédits correspondants aux remboursements et dégrèvements se trouve justifiée au programme du budget général intitulé : « Remboursements et dégrèvements d’impôts locaux ».
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2012 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers JUSTIFICATION AU PREMIER EURO Programme n° 833 organismes 47 -->
 
 <!-- tableau id=p047-t224 pages=47 -->
 - **Titre** : ACTION n° 02 : Avances aux départements sur le produit de la taxe intérieure de consommation sur les produits pétroliers

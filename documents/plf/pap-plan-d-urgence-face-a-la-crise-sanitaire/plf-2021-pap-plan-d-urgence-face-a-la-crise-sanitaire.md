@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -146,7 +145,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PLAN D'URGENCE FACE À LA CRISE SANITAIRE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Plan d'urgence face à la crise sanitaire Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -165,7 +163,6 @@ Comme indiqué dans l’exposé général des motifs du premier PLFR de 2020, ce
 Il est proposé son maintien en 2021 afin d’assurer le financement des dépenses dues au titre de 2020 et dont le paiement pourrait être décalé à 2021. Ces dépenses seront financées par reports de crédits et aucun crédit n’est donc prévu en budgétisation pour les couvrir.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan d'urgence face à la crise sanitaire Mission 9 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -195,7 +192,6 @@ Il est proposé son maintien en 2021 afin d’assurer le financement des dépens
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Plan d'urgence face à la crise sanitaire Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -214,7 +210,6 @@ Il est proposé son maintien en 2021 afin d’assurer le financement des dépens
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Plan d'urgence face à la crise sanitaire Mission 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -239,7 +234,6 @@ Il est proposé son maintien en 2021 afin d’assurer le financement des dépens
 ### MINISTRE CONCERNÉE : ELISABETH BORNE, MINISTRE DU TRAVAIL, DE L'EMPLOI ET DE L'INSERTION
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -272,7 +266,6 @@ En parallèle, le Gouvernement a adapté l’activité partielle à la relance p
 - A compter du 1er novembre 2020, l’activité partielle de droit commun, pour faire face aux besoins ponctuels tels qu’ils se présentent en période de crise comme de bonne santé économique. Ce dispositif a pour objectif de préserver les emplois, notamment ceux proches du Smic, pour les entreprises subissant une baisse d’activité ponctuelle (3 mois de recours renouvelable une fois). L’indemnité versée aux salariés s’élève à 60% du salaire brut. La prise en charge publique de celle-ci est de 60%, jusqu’à 4,5 SMIC.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de PRÉSENTATION STRATÉGIQUE la crise sanitaire Programme n° 356 15 -->
 
 Ces deux dispositifs d’activité partielle – APLD et activité partielle de droit commun – ont vocation à remplacer l’activité partielle exceptionnelle en 2021, dans le contexte de la relance. Par conséquent, en PLF 2021, l’intégralité des financements de l’activité partielle au titre de 2021 seront portés par le programme «  cohésion sociale et territoriale » (P 356) de la mission « Plan de relance ».
 
@@ -293,7 +286,6 @@ Aucun crédit n’est donc budgété en PLF 2021 sur le programme "Prise en char
 ### INDICATEUR 2.3 Nombre d’heures chômées financées par l’activité partielle
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -336,7 +328,6 @@ L'objectif du dispositif d'activité partiel tel qu'il a été mis en place dès
 La prise en charge à 100% jusqu'à 4,5 SMIC doit permettre un large recours des entreprises à ce dispositif. Toutefois, avec la reprise de l'activité et l'aménagement du dispositif, notamment à compter de juin 2020, l'objectif est de continuer à accompagner les entreprises tout en incitant à la reprise économique. Les cibles pour 2020 sont donc fixées sur la période du confinement, qui correspond donc au nombre maximal d'entreprises et de salariés ayant recours au dispositif sur l'année 2020.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2021 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de OBJECTIFS ET INDICATEURS DE PERFORMANCE la crise sanitaire Programme n° 356 17 -->
 
 ### INDICATEUR 2.1 – Nombre d’entreprises bénéficiaires d’une allocation d’activité partielle
 
@@ -385,7 +376,6 @@ La cible fixée pour 2020 correspond au nombre maximal de salariés ayant été 
 Les crédits dédiés à l'activité partielle en 2021 étant portés par la mission "Plan de relance", aucun objectif n'est fixé pour ce programme au-delà de 2020.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.3 – Nombre d’heures chômées financées par l’activité partielle
 
@@ -413,7 +403,6 @@ La cible fixée pour 2020 correspond au nombre d'heures d'activité partielle to
 Les crédits dédiés à l'activité partielle en 2021 étant portés par la mission "Plan de relance", aucun objectif n'est fixé pour ce programme au-delà de 2020.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la crise sanitaire Programme n° 356 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -438,7 +427,6 @@ Les crédits dédiés à l'activité partielle en 2021 étant portés par la mis
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -459,7 +447,6 @@ Les crédits dédiés à l'activité partielle en 2021 étant portés par la mis
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES la crise sanitaire Programme n° 356 21 -->
 
 <!-- tableau id=p021-t226 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -470,7 +457,6 @@ Les crédits dédiés à l'activité partielle en 2021 étant portés par la mis
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -504,7 +490,6 @@ Sans objet
 Sans objet
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de JUSTIFICATION AU PREMIER EURO la crise sanitaire Programme n° 356 23 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -552,7 +537,6 @@ L'indemnité d'activité partielle versée aux entreprises étant en AE=CP, tous
 Toutefois, les entreprises ayant un an pour formuler leur demandé d'indemnisation, des restes à payer pourront être observés en 2021, au titre de l'activité partielle 2020. Ces restes à payer seront couverts par le report de crédits ouverts en 2020.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prise en charge du dispositif exceptionnel de chômage partiel à la suite de la crise sanitaire Programme n° 356 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -580,7 +564,6 @@ L'intégralité des financements dédiés à l'activité partielle en PLF 2021 �
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -607,7 +590,6 @@ Par ailleurs, les entreprises bénéficiaires du second volet du fonds de solida
 L’aide financière accordée au titre du fonds de solidarité a pu s’ajouter à d’autres mesures de soutien mises en place par l’État, telles que les remises d’impôts directs, le maintien de l’emploi dans les entreprises dans le cadre de l’activité partielle, les mesures de reports de charges fiscales et sociales ou encore les prêts de trésorerie garantis par l’État.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION STRATÉGIQUE Programme n° 357 27 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -628,7 +610,6 @@ L’aide financière accordée au titre du fonds de solidarité a pu s’ajouter
 ### INDICATEUR 2.3 Durée du soutien apporté par le fonds de solidarité
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -680,7 +661,6 @@ Périmètre : l’indicateur mesure le délai entre la date de publication de la
 Modalités de calcul : Nombre de jours séparant les deux dates mentionnées supra.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 357 29 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -731,7 +711,6 @@ Périmètre : l’indicateur mesure le nombre d’entreprises ayant bénéficié
 Modalités de calcul : Nombre d’entreprises ayant bénéficié d’une ou plusieurs aides du fonds de solidarité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -774,7 +753,6 @@ Modalités de calcul : nombre d’aides mensuelles rapporté au nombre d’entre
 Au 20 septembre 2020, la durée moyenne observée est de 2,57 mois (pas nécessairement consécutifs). Ce taux moyen ne devrait pas sensiblement évoluer au 31 décembre 2020 à réglementation constante.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 357 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -799,7 +777,6 @@ Au 20 septembre 2020, la durée moyenne observée est de 2,57 mois (pas nécessa
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -820,7 +797,6 @@ Au 20 septembre 2020, la durée moyenne observée est de 2,57 mois (pas nécessa
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 357 33 -->
 
 <!-- tableau id=p033-t226 pages=33 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -831,7 +807,6 @@ Au 20 septembre 2020, la durée moyenne observée est de 2,57 mois (pas nécessa
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -847,7 +822,6 @@ Au 20 septembre 2020, la durée moyenne observée est de 2,57 mois (pas nécessa
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 357 35 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -893,7 +867,6 @@ sur AE nouvelles en 2021 / AE 2021
 Aucuns restes à payer ne sont prévus sur le programme 357, les paiements étant effectués en AE=CP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds de solidarité pour les entreprises à la suite de la crise sanitaire Programme n° 357 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -923,7 +896,6 @@ Au 31 août 2020, le programme 357 disposait de 8,9 Md€. Les aides versées au
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -962,7 +934,6 @@ Les dépenses prévues sur ce programme présentent les caractéristiques suivan
 - les dépenses se feront au rythme de la réalisation des opérations financières de renforcement des fonds propres des entreprises stratégiques ciblées ;
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION STRATÉGIQUE cadre de la crise sanitaire Programme n° 358 39 -->
 
 - les crédits ainsi ouverts sont précisément destinés au soutien en fonds propres, quasi-fonds propres et titres de créances d’entreprises stratégiques affectées par les conséquences de la crise sanitaire. Il ne peut s’agir de crédits « fongibles » avec des crédits ouverts sur d’autres missions du budget général, et qui permettraient de financer des dépenses ou des dispositifs déjà existants.
 
@@ -991,7 +962,6 @@ INDICATEUR 2.1 Nombre d'entreprises bénéficiaires d'une opération de renforce
 INDICATEUR 2.2 Maîtrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1041,7 +1011,6 @@ En effet, les cessions post-intervention via le Programme 358 et CAS PFE ont voc
 Dans l’hypothèse où le Programme 358 venait à être supprimé, le suivi de cet indicateur pourra être repris dans le Programme 731 relatif aux interventions du CAS PFE.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 Renforcement exceptionnel des participations financières de l'État dans le OBJECTIFS ET INDICATEURS DE PERFORMANCE cadre de la crise sanitaire Programme n° 358 41 -->
 
 ### INDICATEUR 1.2 – Durée en mois entre la date effective de l'opération financière de prise de participation et l'opération de cession des titres acquis.
 
@@ -1092,7 +1061,6 @@ Au-delà de l’indicateur lui-même, pourront être précisés :
 - les engagements éventuels pris par l’entreprise bénéficiaire.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### INDICATEUR 2.2 – Maitrise de l'endettement des entreprises bénéficiaires d'une opération de renforcement exceptionnel des participations financières de l'État mesurée par le poids de la dette (dette nette/capitaux propres)
 
@@ -1138,7 +1106,6 @@ L’intervention de l’État vise à restaurer la capacité des entreprises con
 A travers le CAS PFE, l’objectif de l’État est intervenir en tant qu’investisseur avisé de long terme. L’objectif poursuivi par cet indicateur est de démontrer que le renforcement des fonds propres des entreprises stratégiques fragilisées par la crise sanitaire du COVID 19 était nécessaire pour préserver les entreprises concernées en leur permettant le meilleur accès aux financements et/ou en couvrant rapidement leurs besoins de trésorerie via des avances d’actionnaire. Cette intervention devra plus globalement restaurer la confiance des marchés dans les perspectives de ces entreprises, nécessaire pour enrayer la chute de leur capitalisation boursière qui facilite les prises de participations hostiles ou celles que l’État souhaite éviter afin de préserver le caractère national ou européen de l’actionnariat.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES cadre de la crise sanitaire Programme n° 358 43 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1163,7 +1130,6 @@ A travers le CAS PFE, l’objectif de l’État est intervenir en tant qu’inve
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1184,7 +1150,6 @@ A travers le CAS PFE, l’objectif de l’État est intervenir en tant qu’inve
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Renforcement exceptionnel des participations financières de l'État dans le PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES cadre de la crise sanitaire Programme n° 358 45 -->
 
 <!-- tableau id=p045-t226 pages=45 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1195,7 +1160,6 @@ A travers le CAS PFE, l’objectif de l’État est intervenir en tant qu’inve
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1211,7 +1175,6 @@ A travers le CAS PFE, l’objectif de l’État est intervenir en tant qu’inve
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Renforcement exceptionnel des participations financières de l'État dans le JUSTIFICATION AU PREMIER EURO cadre de la crise sanitaire Programme n° 358 47 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1255,7 +1218,6 @@ sur AE nouvelles en 2021 / AE 2021
 % % % %
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Renforcement exceptionnel des participations financières de l'État dans le cadre de la crise sanitaire Programme n° 358 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1285,7 +1247,6 @@ Aucune ouverture de crédits supplémentaires n’a été demandée au titre de 
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1324,7 +1285,6 @@ Ce dispositif a pour objectif de soutenir l’activité des employeurs particuli
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 360 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1361,7 +1321,6 @@ Indicateur 2.4 : niveau moyen de l'aide au paiement de cotisations et contributi
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -1408,7 +1367,6 @@ Indicateur 2.4 : niveau moyen de l'aide au paiement de cotisations et contributi
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Compensation à la sécurité sociale des allègements de prélèvements pour PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES les entreprises les plus touchées par la crise sanitaire Programme n° 360 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1433,7 +1391,6 @@ Indicateur 2.4 : niveau moyen de l'aide au paiement de cotisations et contributi
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1454,7 +1411,6 @@ Indicateur 2.4 : niveau moyen de l'aide au paiement de cotisations et contributi
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Compensation à la sécurité sociale des allègements de prélèvements pour PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES les entreprises les plus touchées par la crise sanitaire Programme n° 360 55 -->
 
 <!-- tableau id=p055-t226 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1465,7 +1421,6 @@ Indicateur 2.4 : niveau moyen de l'aide au paiement de cotisations et contributi
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1487,7 +1442,6 @@ Indicateur 2.4 : niveau moyen de l'aide au paiement de cotisations et contributi
 Le programme n'est pas concerné par des mesures de périmètre.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 360 57 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1531,7 +1485,6 @@ sur AE nouvelles en 2021 / AE 2021
 % % % %
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire Programme n° 360 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1569,7 +1522,6 @@ Il convient de relever que les URSSAF déploient également des dispositifs comp
 3) En troisième lieu, les artistes-auteurs peuvent également bénéficier d'une mesure exceptionnelle d’exonération de cotisations et contributions de sécurité sociale dues par l'octroi d’un montant forfaitaire d’exonération des cotisations et contributions dues par ces assurés au titre de 2020 en fonction de leur niveau de revenu.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2021 Compensation à la sécurité sociale des allègements de prélèvements pour les entreprises les plus touchées par la crise sanitaire JUSTIFICATION AU PREMIER EURO Programme n° 360 59 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

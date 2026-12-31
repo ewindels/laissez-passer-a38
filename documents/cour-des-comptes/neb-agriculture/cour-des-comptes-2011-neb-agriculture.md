@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -37,7 +36,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 3 -->
 
 # Mission
 
@@ -54,7 +52,6 @@ errata: []
 ## Programme 215 – Conduite et pilotage des politiques de l’agriculture
 
 <!-- p. 5 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 5 -->
 
 ## Sommaire
 
@@ -80,7 +77,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 7 -->
 
 # Synthèse
 
@@ -103,7 +99,6 @@ Or, celle-ci souffre de faiblesses remettant en cause l’efficacité des aides,
 Par ailleurs, les dépenses d’intervention se caractérisent par une grande sensibilité aux aléas climatiques, sanitaires ou conjoncturels qui ne font pas l’objet d’une prise en charge satisfaisante du point de vue budgétaire. Le fonds national de gestion des risques en agriculture (FNGRA) et le refus d’apurement communautaire ne sont toujours pas dotés en loi de finances initiale.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ##### 3. La gestion des crédits de personnel de plus en plus tendue
 
@@ -118,7 +113,6 @@ Cette déconnexion entre effectifs et masse salariale s’explique principalemen
 Le financement de l’apurement communautaire (+37,57 M€) et des mesures d’indemnisation de la sécheresse (+241,7 M€) ont été assurés dans un contexte de réduction des ouvertures nettes de crédits en gestion. Ces deux lignes ont été autofinancées par des levées de la réserve de précaution et par des redéploiements internes. 1 0,49 M€ sur un total de crédits ouverts de 925,49 M€. 2 1,32 M€ sur un total de crédits ouverts de 965,54 M€. 3 Requalification, repyramidage, augmentation des primes due à la mise en œuvre de la prime de fonction et de responsabilité.
 
 <!-- p. 9 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 9 -->
 
 Par conséquent, la gestion 2011 a été moins animée que celle des deux années précédentes. Le ministère a mobilisé les marges dont il disposait sur ses programmes budgétaires ou auprès des opérateurs avant de procéder à des ouvertures par voie législative ou réglementaire. Hors fonds de concours et hors titre 2, les crédits ouverts n’ont augmenté que d’1 % d’AE et de 3 % de CP. Comparativement, l’année 2010 avait été plus mouvementée avec des ouvertures hors fonds de concours et hors titre 2 de 27 % d’AE et de 28 % de CP.
 
@@ -141,7 +135,6 @@ Le jugement de la performance de la mission reste difficile du fait des biais et
 Les vérifications menées à bien dans le cadre de la présente analyse n’ont pas débouché sur le constat d’irrégularités.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### ___________ PRINCIPALES RECOMMANDATIONS __________
 
@@ -160,7 +153,6 @@ différents plans d’urgence mis en place.
 masse salariale. L’introduction d’organigrammes cibles par catégorie d’agents dans le dialogue de gestion et l’amélioration des outils de programmation devraient permettre au MAAPRAT de mieux piloter ses ressources humaines.
 
 <!-- p. 11 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 11 -->
 
 # Introduction
 
@@ -181,7 +173,6 @@ L’année 2011 présente ainsi un retour à la normale après une année 2010 m
 [^4]: 4 Dont plus de 50 % sont dédiés à des dépenses d’intervention dites de titre 6. 5 Le plan de soutien exceptionnel à l’agriculture, la mise en œuvre d’une mesure nouvelle en faveur des travailleurs occasionnels demandeurs d’emploi, le plan de
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Si la mission est systématiquement à replacer dans le contexte des politiques agricoles et de leurs réformes, les crédits budgétaires mobilisés doivent également être relativisés par rapport aux différents concours publics à l’agriculture estimés6, hors enseignement et recherche, à 13,59 Md€ en 2011. Le financement communautaire s’établit à 9,77 Md€ ; le périmètre de la mission APAFAR n’atteint donc que le quart de l’ensemble des moyens dédiés à l’agriculture.
 
@@ -194,7 +185,6 @@ Cette déconnexion entre effectifs et crédits de personnel, responsable de fort
 modernisation des exploitations et la mesure rotationnelle en faveur des céréaliers notamment. 6 Les concours publics à l’agriculture en 2011, Ministère de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire, 20/12/2011. 7 Rapport du comité d’évaluation des dépenses fiscales et des niches sociales, juin 2011. 8 Référé 56313 de la Cour des comptes au sujet des dépenses fiscales rattachées au budget du ministère de l’alimentation, de l’agriculture et de la pêche – Exercices 2002 à 2007. 9 Sur le périmètre ministériel, la marge de titre 2 dégagée en fin de gestion s’amenuise chaque année. De l’ordre de 5,9 M€ en 2009 puis de 1,5 M€ en 2010, elle s’établit à 0,7 M€ fin 2011 sur un total de crédits disponibles de 1,92 Md€.
 
 <!-- p. 13 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 13 -->
 
 La réduction des reports de charges s’est poursuivie et, au terme de l’exercice 2011, ils sont évalués à 1,94 M€ en AE et à 52,74 M€ en CP10. Seul le programme 215 voit son report de charges progresser en 2011 (+1,3 M€ en AE et +0,24 M€ en CP), les tensions d’exécution sur le titre 2 ayant conduit à annuler le mouvement de fongibilité asymétrique prévue lors de la programmation budgétaire initiale pour rembourser les agents mis à disposition par différents opérateurs au MAAPRAT.
 
@@ -221,7 +211,6 @@ Cette amélioration a été permise par la mobilisation partielle des crédits e
 [^10]: 10 Pour rappel, la mission enregistrait des reports de charges de CP de 273,01 M€ en 2008. Ils s’élevaient ensuite à 89,26 M€ en AE et 146,53 M€ en CP fin 2009 puis à 12,67 M€ en AE et 70,45 M€ en CP fin 2010.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t173 pages=14 -->
 |  |  | LFI | Crédits ouverts (a) | Dépenses nettes (b) |
@@ -246,7 +235,6 @@ Ces baisses des dotations sont en partie justifiées par des mesures de périmè
 [^11]: 11 Programme 333 – Moyens mutualisés des administrations déconcentrées.
 
 <!-- p. 15 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 15 -->
 
 − la fin programmée du plan de soutien exceptionnel à l’agriculture (PSEA) décidé en décembre 2009 pour venir en aide aux agriculteurs en difficulté et la fin de l’apurement de la dette aux éleveurs pour le service public de l’équarrissage.
 
@@ -263,7 +251,6 @@ Les dépenses d’intervention de la mission qui relèvent souvent de dispositif
 [^12]: 12 Le MAAPRAT et le CBCM considèrent que le chiffrage des crédits relatifs au transfert des 165 ETPT des directeurs et directeurs adjoints des DDI est surévalué d’environ 3,5 M€, ce qui impacte d’autant l’exécution 2011 de la mission.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 <!-- tableau id=p016-t206 pages=16 -->
 - **Titre** : Evolution de l’exécution par titre des crédits de la mission
@@ -295,7 +282,6 @@ La politique agricole nationale repose sur des priorités destinées à amélior
 La gestion des risques et des crises, c’est-à-dire des aléas climatiques, économiques et sanitaires ne fait pas, en 2011 et à l’instar des années précédentes, l’objet d’une prise en charge satisfaisante d’un point de vue budgétaire. Le fonds national de gestion des risques en agriculture (FNGRA) n’est toujours pas doté en loi de finances, en dépit des dispositions de l’article L.361-2 du code rural incluant dans les ressources de ce fonds une subvention inscrite au budget de l’Etat13.
 
 <!-- p. 17 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 17 -->
 
 De la même manière, le refus d’apurement communautaire n’a toujours pas été budgété en loi de finances initiale pour 2011. Les justifications récurrentes avancées par le ministère soulignent que toute budgétisation d’un montant dédié au refus d’apurement pourrait être interprétée comme une reconnaissance officielle du caractère inéluctable pour les années à venir des pénalités financières imposées par l’Union européenne. Par ailleurs, la question du mode de détermination du montant à budgéter se poserait. Elle aboutirait probablement aux mêmes problèmes de sincérité de la LFI et dégraderait la qualité de la programmation. En effet, le refus d’apurement est fortement variable d’une année sur l’autre (127 M€ en 2006, 23 M€ en 2007, 83 M€ en 2008, 66 M€ en 2009, 99 M€ en 2010 et 37,57 M€ en 2011) et son évaluation demeure difficile.
 
@@ -310,7 +296,6 @@ Le document prévisionnel de gestion consommait ainsi tous les crédits de titre
 [^13]: 13 « Les ressources du fonds national de gestion des risques en agriculture sont […] une subvention inscrite au budget de l’Etat. »
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Cette situation n’a pas été analysée comme une insoutenabilité absolue et le DPGM, calé sur la consommation de la totalité des crédits de titre 2, a finalement été accepté après un premier refus de visa du CBCM lors de la présentation de la 1ère version de la programmation budgétaire initiale du fait de la non-soutenabilité de la programmation des crédits hors gel.
 
@@ -349,7 +334,6 @@ En dépit des risques encourus en termes de soutenabilité autant sur les dépen
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### C - LES DEPENSES DE L’EXERCICE
 
@@ -370,7 +354,6 @@ Depuis 2009, la fongibilité, qui constitue le dernier levier d’ajustement des
 Enfin, seuls les virements de crédits en fin de gestion16 ont permis au ministère d’équilibrer la consommation en titre 2 de l’ensemble de ses programmes. A l’échelle ministérielle, les programmes 142-Enseignement supérieur et recherche agricoles et 206–Sécurité et 15 Diminution de 2,6 % entre les dépenses nettes de CP et leur montant en loi de finances initiale. 16 Décret n°2011-1859 du 10 décembre 2011 portant virement de crédits.
 
 <!-- p. 21 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 21 -->
 
 qualité sanitaires de l’alimentation présentaient des déficits de respectivement 2,40 M€ et 4,56 M€ qui ont été couverts par des crédits provenant des programmes 215-Conduite et pilotage des politiques de l’agriculture (6,91 M€) et 112-Impulsion et coordination de la politique d’aménagement du territoire (200 000 €).
 
@@ -387,7 +370,6 @@ Ainsi, ces deux lignes ont été autofinancées :
 [^17]: 17 Le FNGRA est un fonds utilisé notamment pour l’indemnisation des calamités agricoles, géré par la caisse centrale de réassurance. Il est alimenté chaque année à partir de février par des cotisations professionnelles qui s’élèvent en moyenne à 105 M€/an (primes ou cotisations afférentes aux conventions d’assurance fixées au taux de 11 % des primes versées). Il est prévu que l’Etat assure le solde des indemnisations qui ne pourront être payées par les cotisations. Dans le cadre de la sécheresse, la trésorerie du FNGRA a été mise à contribution à hauteur de 132,07 M€ et le budget de l’Etat à hauteur de 111,81 M€. Depuis la création du fonds, l’Etat participe en moyenne à part égale avec les cotisations professionnelles.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t227 pages=22 -->
 - **Titre** : Financement de la crise de la sécheresse
@@ -416,7 +398,6 @@ Entre 2007 et 2011, l’effectif de la mission APAFAR a connu une baisse de 16 %
 [^18]: 18 Arrêté du 30 janvier 2012. 19 Sur 1 360 agents identifiés fin 2008, 316 ont quitté le MAAPRAT, 670 ont été redéployés sur d’autres filières d’emploi et 374 demeuraient sur des missions d’ingénierie publique au 31/12/2010.
 
 <!-- p. 23 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 23 -->
 
 Cette déconnexion, responsable des difficultés croissantes du ministère pour respecter l’enveloppe de titre 2 qui lui est attribuée, s’explique principalement par le coût de certaines réformes et mesures catégorielles dont la mise en œuvre de la prime de fonction et de responsabilité, les fusions de corps, les recompositions catégorielles des emplois et le repyramidage ayant accompagné la réorganisation territoriale.
 
@@ -439,7 +420,6 @@ La réserve de précaution, respectant les règles de constitution en vigueur (t
 [^20]: 20 Plan mis en œuvre suite à la tempête Klaus de 2009. 21 Le dispositif est destiné à des exploitations endettées disposant d’un outil de travail insuffisamment adapté à l’évolution des marchés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### b) Les crédits « hors titre 2 »
 
@@ -452,7 +432,6 @@ Les crédits gelés au titre du fonds « Etat exemplaire »26 ont été restitu�
 Des dégels ont été effectués pour des besoins en gestion dont notamment 89,88 M€ d’AE et 77,43 M€ de CP pour le programme 154 parmi lesquels 77,34 M€ d’AE/CP ont servi à financer l’indemnisation de la sécheresse. Le transfert de 1,56 M€ effectué vers le programme 333-Moyens mutualisés des administrations déconcentrées pour les moyens de fonctionnement des directions départementales interministérielles a été couvert par l’annulation de crédits mis en réserve 22 Tamponné n°73 : dégel de 4,61 M€ en AE/CP dans le périmètre de la mission APAFAR pour la sécurisation des opérations de paie de fin de gestion. 23 Fonds d’information et de communication pour l’installation en agriculture. Son exécution fait pourtant apparaitre une sous-consommation de 0,41 M€ d’AE et de 2,55 M€ de CP. 24 Tamponné transversal n°7 : « surgel » en faveur de l’emploi. 25 Tamponné n°62 : « surgel » de crédits suite aux arbitrages rendus. 26 1,03 M€ en AE/CP.
 
 <!-- p. 25 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 25 -->
 
 sur le programme 206 (0,27 M€) et sur le programme 215 (1,29 M€). A l’exception de 33,52 M€ de CP, le reste de la mise en réserve de la mission a été mobilisé pour les ouvertures faites en loi de finances rectificative27 de fin d’année pour l’indemnisation de la sécheresse.
 
@@ -473,7 +452,6 @@ Les redéploiements du programme 206, utilisés pour financer les impasses, ont 
 [^27]: 27 LFR n°2011-1978 du 28 décembre 2011. 28 Financement de l’aide aux scieries, de l’aide à la construction de desserts forestières et de la lutte contre les scolytes à partir des crédits consacrés à la tempête Klaus, de ceux destinés à l’acquisition de forêts par l’Etat et à l’animation des filières. 29 Le report de charges de 2010 sur 2011 avait deux origines : 0,80 M€ de dépenses informatiques qui ont été résorbés en gestion 2011 et 1,76 M€ de remboursement des personnels mis à disposition du MAAPRAT.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### 3 - La fongibilité asymétrique, dernière variable d’ajustement du titre 2
 
@@ -500,7 +478,6 @@ Au terme de l’exercice 2011, les reports de charges de la mission APAFAR se so
 [^30]: 30 La fongibilité asymétrique dite technique, qui correspond à des crédits ouverts sur le titre 2 pour une dépense dont on sait par avance qu’elle s’exécutera sur les autres titres, sans que l’on en connaisse nécessairement le montant en construction budgétaire. 31 La fongibilité proprement dite qui correspond à une véritable marge dégagée en gestion sur le titre 2 et qui est employée pour couvrir des dépenses des autres titres.
 
 <!-- p. 27 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 27 -->
 
 Seul le programme 215 voit son report de charges progresser en 2011 (+1,3 M€ en AE et +0,24 M€ en CP) à cause des tensions d’exécution sur le titre 2 ayant conduit à annuler le mouvement de fongibilité asymétrique.
 
@@ -523,7 +500,6 @@ A l’échelle ministérielle, un peu moins de la moitié des réductions d’em
 [^32]: 32 Effectif budgétaire de 1990 : 29 537 ; effectif budgétaire de 2005 : 30 594. MAAPRAT, projet de loi de finances 2009, présentation aux organisations syndicales. 33 Rapport annuel sur l’état de la fonction publique, faits et chiffres 2009 – 2010, évolution des effectifs entre 1988 et 2008. 34 Données en exécution.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La réduction du plafond ministériel des autorisations d’emplois en loi de finances a fortement affecté la mission APAFAR (-19 % d’ETPT entre 2006 et 2011 à périmètre courant).
 
@@ -536,7 +512,6 @@ Le programme 206, sensible à cause de sa mission en termes de maintien de la s�
 Les ouvertures de crédits de titre 2 en loi de finances initiale sont en baisse en 2011. Ils s’élèvent à 922,17 M€ en 2011, soit une diminution de 5,4 % par rapport à 2010. L’année 2010 avait au contraire été marquée par une augmentation des crédits du titre 2 (+2,9 %) due à la révision du plafond ministériel des crédits hors compte d’affectation spéciale Pensions destinée au financement des dépenses exceptionnelles liées au recensement général agricole, à la prise en compte des effets de départs en retraite inférieurs à la prévision en 2009, à l’augmentation de la valeur du point d’indice de 0,5 % au 1er juillet 2010 ainsi qu’à la hausse des taux de cotisation et de contribution aux charges sociales35.
 
 <!-- p. 29 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 29 -->
 
 La période 2006-2011 se caractérise par une déconnexion progressive de l’évolution des ETPT (-18 %) et celle des crédits de titre 2 (-4 %) de la mission. Selon le MAAPRAT, ce décalage serait accru par un surcalibrage, estimé à 3,5 M€ en 2011, des crédits transférés vers les services du Premier ministre pour permettre la prise en charge des directeurs départementaux interministériels et de leurs adjoints, par une erreur d'utilisation du modèle de budgétisation de la direction du budget estimée à 2,1 M€, par une difficulté de calibrage des enveloppes de crédits pour couvrir les dispositifs d'indemnité de départ volontaire  pour 3,9 M€ et de paiement des jours stockés sur les comptes épargne temps pour 0,3 M€36 ainsi que par un remboursement insuffisant par le MEEDTL de l’ordre de 0,5 M€ pour les agents préfinancés sur le budget du MAAPRAT37. Par ailleurs, le taux de la contribution employeur au régime des pensions a fortement augmenté depuis 2006 passant de 49,9 % à 65,39 % en 2011.
 
@@ -545,7 +520,6 @@ Cette déconnexion entre effectifs et crédits de personnel, responsable de fort
 D’après les chiffres communiqués par le MAAPRAT, le retour catégoriel versé (hors CAS) a atteint 5,78 M€ en 2011 pour la mission 35 62,14 % de contribution employeur au CAS Pensions pour 2010 au lieu de 60,14 % en 2009. 36 1,1 M€ budgétés à comparer aux 1,4 M€ exécutés. 37 Agents des centres de prestations comptables mutualisés payés par le MAAPRAT mais travaillant pour le compte du ministère chargé de l’environnement et agents des départements d’Outre-mer.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 APAFAR. Rapportées aux économies générées par les suppressions d’ETPT, les mesures de retour catégoriel sont inférieures à la limite maximum autorisée (50 %). Ces chiffres sont toutefois à prendre avec précaution : les coûts sont présentés hors CAS, alors que les mesures statutaires génèrent un surcoût de CAS ; le suivi de l’emploi de ces mesures est difficile à isoler de l’ensemble de la masse salariale ; le coût de certaines mesures n’est pas toujours imputé intégralement sur le retour catégoriel.
 
@@ -562,7 +536,6 @@ Concernant l’indicateur dédié au plan Ecophyto 2018, le MAAPRAT semble en re
 [^38]: 38 Le soutien à l’agriculture biologique fait l’objet d’un crédit d’impôt estimé à 32 M€ en 2011, de crédits budgétaires à hauteur de 0,11 € –signes de qualité–, de 1,15 M€ de subvention pour charges de service public pour l’agence bio et de 3 M€ pour le fonds avenir bio. Au 1er janvier 2010 puis au 1er janvier 2011, ont été mises en place, dans le cadre du 1er pilier de la politique agricole commune, des mesures de soutien à l’agriculture biologique. Elles avaient pour vocation de répondre aux objectifs du Grenelle et de se substituer aux dépenses préexistantes. Ainsi, en 2011, la majorité des crédits affectés à l’agriculture biologique relève des crédits européens (75 M€).
 
 <!-- p. 31 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 31 -->
 
 Les crédits qui y sont consacrés39 en font toutefois un plan prioritaire et d’envergure.
 
@@ -583,7 +556,6 @@ Les écarts constatés en 2009 et 201041 par rapport à la programmation plurian
 [^39]: 39 141,17 M€ en 2011 dont 35,16 M€ de crédits ministériels, 36,58 M€ de redevance pour pollutions diffuses et 69, 43 M€ d’autres crédits. 40 Notamment les programmes 215 et 154. 41 Dus au sous-calibrage chronique des crédits de cette mission en loi de finances initiale ainsi qu’au contexte de crise généralisée des secteurs agricoles.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ##### Programmations pluriannuelles des crédits de la mission APAFAR
 
@@ -614,7 +586,6 @@ Par ailleurs, le ministère a bénéficié, comme évoqué supra, de mesures de 
 [^42]: 42 Transfert des crédits mutualisés des directions départementales interministérielles aux services du Premier ministre, transfert de dépenses au compte d’affectation
 
 <!-- p. 33 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 33 -->
 
 ### B - LES DEPENSES FISCALES ET LEUR
 
@@ -642,7 +613,6 @@ Le programme 154 regroupe, en 2011, 35 dépenses fiscales mesurées pour un mont
 spéciale Développement agricole et rural, fins programmées du plan de soutien exceptionnel à l’agriculture notamment. 43 Mesure n°800201. 44 Mesure n°800107.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Au sein de ce programme, deux dispositifs fiscaux ciblent l’installation des jeunes agriculteurs. Le principal dispositif45 estimé en 2010 à 42 M€ prévoit un abattement dégressif sur cinq ans du bénéfice imposable des jeunes agriculteurs. Le second46 (12 M€/an) prévoit un dégrèvement de 50 % de la taxe foncière sur les propriétés non bâties.
 
@@ -657,7 +627,6 @@ Pour autant, les dépenses fiscales rattachées au MAAPRAT ont été jugées rel
 [^45]: 45 Mesure n°170201. 46 Mesure n° 006203. 47 Mesure n°400108 – coût de 52 M€ de dépenses fiscales au bénéfice de 60 000 contribuables. 48 Mesure n°520109 – 25 M€ de dépenses fiscales. 49 Référé n°56313 du 4 décembre 2009 de la Cour des comptes. 50 Ce rapport a jugé efficace la grande majorité des mesures du ministère de l’agriculture. Ainsi, sur les trente sept mesures évaluées, neuf d’entre elles représentant un enjeu financier de 147 M€ ont obtenu le score le plus élevé ; sept autres (1,21 Md€) ont eu le score positif de 2 ; douze parmi elles (196 M€) ont obtenu un score de 1 ; enfin, neuf mesures ont été jugées inefficaces avec un score de 0 pour un enjeu financier de 2 M€. Seules huit mesures n’ont pas été évaluées pour un montant de 45 M€.
 
 <!-- p. 35 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 35 -->
 
 Concernant la mesure de la performance, la constatation de 2009 déjà reprise en 2010 reste encore valable en 2011 : les dépenses fiscales sont peu suivies et sont complètement déconnectées du dispositif de performance.
 
@@ -676,7 +645,6 @@ Dans son rapport public de 2012, la Cour remet en cause l’efficacité des aide
 [^51]: 51 1,63 Md€ d’AE et 1,59 Md€ de CP de titre 6. 52 Augmentation de seulement 4 % des AE et des CP entre 2007 et 2011. 53 Augmentation de 30 % entre 2007 et 2010 sur l’ensemble de la mission avec une hausse de 45 % pour le programme 149 et de 33 % pour le programme 154. 54 Ce décalage fait perdre toute pertinence à une aide à la trésorerie lorsque son versement intervient une fois le pic de la crise passé.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Par ailleurs, la Cour n’a pu trouver trace dans les services du ministère de l’agriculture d’aucune évaluation ex post interne ou externe des différents plans d’urgence mis en place. Cette recommandation a pourtant déjà été formulée auparavant, en 2002, par l’Inspection générale de l’agriculture.
 
@@ -693,7 +661,6 @@ Le ministère chargé de l’agriculture, à la recherche d’économies d’éc
 Ainsi, en 2008, l’office national interprofessionnel des grandes cultures a fusionné l’office national interprofessionnel des céréales, l’office national interprofessionnel du lait et le fonds d’intervention et de régularisation du marché du sucre. En 2009, ont été effectives les fusions entre, d'une part, le centre national pour l’aménagement des structures des exploitations agricoles (CNASEA) et l'agence unique de paiement pour créer l'Agence de services et de paiement (ASP), d'autre part, les offices agricoles sauf l'office de développement de l’économie agricole d’outre-mer (ODEADOM) pour créer le nouvel établissement FranceAgriMer (FAM). En 2010, l’institut français du cheval et de l’équitation (IFCE) a été créé suite au rapprochement de l’établissement public des Haras nationaux et de l’école nationale d’équitation. Il devient l’opérateur unique de l’Etat pour la filière cheval. L’agence nationale de sécurité sanitaire de l’alimentation, de l’environnement et du travail (Ansès) est issue de la fusion de l’agence française de sécurité sanitaire des aliments et de l’agence française de sécurité sanitaire de l’environnement et du travail. 55 Ces paramètres sont fixés de manière à épuiser les crédits annoncés mécaniquement.
 
 <!-- p. 37 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 37 -->
 
 En 2011, les enjeux portent sur la consolidation de ces fusions afin d’en tirer tous les bénéfices attendus et sur la création de France Haras, constitué sous la forme d’un groupement d’intérêt public entre partenaires publics (Etat et IFCE) et privés (représentants des associations de race, des éleveurs, des prestataires…)56, à majorité publique, qui regroupe les activités menées dans le champ concurrentiel assumées auparavant par les Haras nationaux, pour les développer avec l’ensemble des partenaires.
 
@@ -716,15 +683,12 @@ Les transferts57 vers les opérateurs et à destination d’autres ministères i
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- p. 37 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 37 -->
 
 [^56]: 56 Convention constitutive du 6 décembre 2010, approuvée par arrêté du ministère chargé de l’agriculture le 26 janvier 2011 et publié au journal officiel du 1er février 2011. 57 Prévus en loi de finances initiale hors décentralisation et dont le solde est récapitulé dans le tableau qui suit. 58 Transfert entrant d’agents de l’INSEE (+157 ETPT) : les moyens en personnel de la statistique agricole sont constitués de deux populations : des agents du ministère de l’agriculture et des agents des corps de l’Insee en situation de mise à disposition. En 2006, il a été établi une délégation de gestion portant sur les dépenses de personnel nécessaires à la rémunération des agents de l’Insee mis à disposition au sein du ministère chargé de l’agriculture. Le MAAPRAT via son programme 215, prend en charge financièrement, sur du titre 2, ces agents qui rentrent sous le plafond d’emplois de ce dernier. 59 Transfert vers l’ASP de 48 ETPT de contractuels pour des missions de contrôle et vers FAM de 9 ETPT de personnel du service des nouvelles de marchés ; transfert de l’inspection du travail en agriculture regroupée, comme celle de l’équipement, au ministère chargé du travail dès le 01/01/2009.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Source : MAAPRAT
 
@@ -741,7 +705,6 @@ Le budget triennal 2011-2013 fait mention d’économies prévues dans le cadre 
 Les opérateurs pour lesquels aucun schéma d’emplois n’avait été fixé pour 2009-2011 se voient appliquer une diminution de leurs effectifs de 1,5 %. Certains établissements contreviennent à cette règle. Les emplois des groupements d’intérêt public Bio et Pulvés et de l’INFOMA sont stables étant donné la faiblesse de leurs effectifs. Le plafond de l’ODEADOM est maintenu au regard du volume de crédits gérés 60 Circulaire du 26 mars 2010. 61 Réduction des dépenses de fonctionnement de 10 %, maintien de la stratégie immobilière pour se mettre en conformité avec les normes immobilières. Les opérateurs doivent mettre en place un plan de réduction des achats pour une économie de 10 % en trois ans. 62 Circulaire relative aux documents prévisionnels de gestion des emplois et des crédits de personnel des opérateurs de l’Etat (DGP), ministère chargé du budget, 10/05/2011.
 
 <!-- p. 39 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 39 -->
 
 (40 M€). Le CNPF reste stable pour lui permettre de répondre aux dispositions de la loi de modernisation de l’agriculture et de la pêche visant à mettre en gestion un nombre plus important d’hectares de forêts pour augmenter la production de bois. L’augmentation observée concernant l’Ansès est en lien avec le transfert du laboratoire national de la protection des végétaux.
 
@@ -778,7 +741,6 @@ Le ministère explique les hausses par des facteurs conjoncturels comme la prise
 [^63]: 63 Centre national de la propriété forestière. 64 Institut national de formation des personnels du ministère de l’agriculture. 65 Institut national de l’origine et de la qualité.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### Evolution des subventions pour charges de service public
 
@@ -808,7 +770,6 @@ La diminution de 5 % des dépenses de fonctionnement est respectée entre 2010 e
 Le MAAPRAT explique les hausses constatées : « concernant FAM, l'augmentation est essentiellement expliquée par le compte 628 « autres prestations de services » mais […] ces dépenses sont partiellement refacturées aux autres occupants du site de l'Arborial à Montreuil (ASP/INAO/ODEADOM) qui respectent l'effort de 5 %. Pour l'ONF, l'augmentation des dépenses de fonctionnement s'explique principalement par l'augmentation des charges d'achat et de sous-traitance prévue en 2011. Les achats de travaux d'exploitation forestière sont en forte hausse, conséquence de la décision d'augmenter des ventes de bois façonnés au détriment des bois sur pied. » 66 ONF par exemple. 67 Institut pour le développement forestier.
 
 <!-- p. 41 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 41 -->
 
 <!-- tableau id=p041-t197 pages=41 -->
 - **Titre** : Evolution des crédits de fonctionnement des opérateurs
@@ -842,7 +803,6 @@ Lors de la gestion 2011, le fonds de roulement de l’ASP ainsi que les taux de 
 [^68]: 68 Depuis 2009. 69 Sur un total de 1,23 Md€ versés en 2010 et de 1,21 Md€ en 2011. La marge de manœuvre dégagée correspond à 13,6 % des crédits d’intervention versés. 70 Financement de la réduction du report de charges de l’IVD (17 M€), AGRIDIF (52,3 M€), dispositif d’installation (54 M€), de modernisation des exploitations (7,7 M€), de crises (13,4 M€), de mesures agro-environnementales rotationnelles (9,6 M€), de soutien de la filière sucre DOM (3,1 M€), de FISIAA (6 M€), diminution
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 De la même manière, le fonds de roulement de FAM a été mis à contribution dans le cadre du financement du plan de soutien à la filière fruits et légumes à hauteur de 22,3 M€.
 
@@ -863,7 +823,6 @@ Enfin, si le MAAPRAT n’a pas réussi à faire apparaitre les fonds communautai
 Cela étant, le ministère chargé de l’agriculture a progressé dans l’usage de ses marges de manœuvre interne et a poursuivi ses efforts de de la SCSP de l’ASP de 2 M€ suite à des produits financiers plus importants que prévus.
 
 <!-- p. 43 -->
-<!-- entete-page: RURALES MISSION AGRICULTURE PECHE ALIMENTATION FORET ET AFFAIRES 43 -->
 
 rationalisation de la trésorerie des opérateurs. Sa gestion des crédits, en rupture avec celle des années précédentes, a fortement marqué l’exécution de l’année 2011 qui a ainsi pu être réalisée conformément aux plafonds définis dans la programmation pluriannuelle.
 

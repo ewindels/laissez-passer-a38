@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Participations financières de l’État
 
@@ -110,7 +108,6 @@ Loi n° 2005-1719 du 30 décembre 2005 de finances pour 2006 :
 - article 48 : création du compte-mission intitulé « Participations financières de l’État ».
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Participations financières de l’État Mission PLF 2014 -->
 
 ### OBJET
 
@@ -125,7 +122,6 @@ a) tout produit des cessions par l’État de titres, parts ou droits de sociét
 a) les dotations à la Caisse de la dette publique et celles contribuant au désendettement d’établissements publics de l’État ; b) les dotations au Fonds de réserve pour les retraites ; c) les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ; d) les achats et souscriptions de titres, parts ou droits de sociétés ; e) les commissions bancaires, frais juridiques et autres frais qui sont directement liés aux opérations mentionnées au a) du 1° (recettes) ainsi qu’aux b) et au c) du 2° (dépenses).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participations financières de l’État 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -145,7 +141,6 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Participations financières de l’État Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2014 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -164,12 +159,10 @@ a) les dotations à la Caisse de la dette publique et celles contribuant au dés
 Ligne n° 01 : La prévision prend en compte le produit des cessions de participations qui seront décidées. Pour des raisons de confidentialité, inhérentes notamment à la réalisation de cessions de titres de sociétés cotées, il n’est pas possible au stade de l’élaboration du projet de loi de finances, de détailler la nature des cessions envisagées. La stratégie de cession dépend très largement de la situation des marchés, actuellement très difficile à anticiper, des projets stratégiques de entreprises intéressées, de l’évolution de leurs alliances ainsi que des orientations industrielles retenues par le Gouvernement. Dans ce contexte, le responsable du programme évalue les opportunités de la meilleure valorisation patrimoniale possible pour l’État et peut proposer au ministre et au Gouvernement de réaliser une opération. Ligne n° 02 : Aucun reversement de produits résultant des cessions de titres, parts et droits de sociétés détenus indirectement par l’État n’est prévu pour 2014 à la date de l’élaboration du présent document. Ligne n° 03 : Aucun reversement de dotations en capital et de produits de réduction de capital ou de liquidation significatifs n’est prévu pour 2014 à la date de l’élaboration du présent document. Ligne n° 04 : Cette ligne couvre les remboursements en principal des avances d’actionnaire. Les intérêts sur avances d’actionnaire sont depuis l’exercice budgétaire 2009 comptabilisés sur le budget général de l’État. A la date de l’élaboration du présent document, seule la troisième tranche de remboursement par la société immobilière de Guyane (SIGUY), via l’Agence française de développement a été identifiée, pour un montant de 2 M€. Ligne n° 05 : Cette ligne couvre les retours sur investissement pour l’État de plusieurs fonds de capital risque (fonds de câblage Internet, fonds de co-investissement pour les jeunes entreprises, fonds de promotion pour le capital risque 2000, fonds public pour le capital risque, fonds de fonds technologique 3), pour 20 M€. Ce montant est indicatif dans la mesure où les recettes afférentes dépendent des décisions prises par les gestionnaires des fonds en fonction des opportunités de réalisation de cessions de participations. Ligne n° 06 : Cette ligne couvre les versements du budget général envisagés. En 2014 sont prévus deux versements du budget général de 5 011 744 000 € au total, afin d’honorer le dernier paiement relatif aux parts libérées du Mécanisme européen de stabilité souscrites par l’État en 2012 d’une part (3 261 744 000 €), et de financer le nouveau programme d’investissements d’avenir d’autre part (PIA 2) (1 750 000 000 €).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Participations financières de l’État 11 -->
 
 Les recettes du compte ne font pas l’objet d’une affectation entre les deux programmes (731 et 732) qui composent la mission.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Participations financières de l’État Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -189,7 +182,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2014 RÉCAPITULATION DES CRÉDITS Mission Participations financières de l’État 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -204,7 +196,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 731 -->
 
 # Opérations en capital intéressant les participations financières de l’État
 
@@ -222,7 +213,6 @@ Les recettes du compte ne font pas l’objet d’une affectation entre les deux 
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -245,7 +235,6 @@ Les participations financières de l’État peuvent être définies comme les d
 \2. Les prestations de service qui visent directement à protéger les intérêts d’actionnaire de l’État ou lui permettre de valoriser, dans les meilleures conditions possibles, son patrimoine financier, dans le cadre défini par le Conseil constitutionnel dans sa décision n° 2005-530 du 29 décembre 2005 (points 29 à 33). Les emplois des recettes du compte d’affectation spéciale décrits dans le programme relèvent directement de la compétence de l’État actionnaire. Les cessions d’actifs sont réalisées principalement dans le cadre des lois n° 86-912 du 6 août 1986 et n° 93-923 du 19 juillet 1993, votées en application de l’article 34 de la Constitution. Lorsque la participation est inférieure à 20 % ou lorsque l’entreprise n’est pas inscrite sur la liste annexée à la loi de 1993, les cessions sont opérées par le ministre de l’économie et des finances. En application des lois du 6 janvier 1948 et du 25 juillet 1949, il a en effet compétence pour exercer les pouvoirs de l’État actionnaire ; il réalise au nom de l’État toutes les opérations patrimoniales intéressant le capital des entreprises. Celles-ci consistent notamment en l’augmentation ou le rétablissement de manière durable des capitaux propres des entités qui entrent dans son champ d’intervention mais aussi, et à titre plus exceptionnel, en des prises de participations. Du fait de son inscription dans un compte d’affectation spéciale, ce programme n’appréhende pas les moyens humains et de fonctionnement utilisés par l’APE, qui sont retracés dans le programme « Stratégie économique et fiscale » de la mission « Économie ». Par conséquent, ceux-ci ne sont pas placés directement en regard des objectifs fixés et des résultats obtenus ; la présentation de ces moyens figure également dans le rapport annuel sur l’État actionnaire, produit par l’APE et annexé chaque année au projet de loi de finances.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État PROJET ANNUEL DE PERFORMANCES Programme n° 731 17 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -268,7 +257,6 @@ Les participations financières de l’État peuvent être définies comme les d
 ### INDICATEUR 2.2 Taux des commissions versées par l’État à ses conseils
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -287,7 +275,6 @@ En termes financiers, la variable clef pour un investisseur est l’évolution d
 - le taux de distribution des dividendes rapporte le montant global des dividendes perçus par l’État au résultat net combiné ; le montant des dividendes perçus par l’État sur un exercice budgétaire donné est également présenté. Après la détérioration des indicateurs de rentabilité opérationnelle et financière sur les exercices 2008 et 2009, marqués par des évolutions significatives de périmètre (notamment la fusion de GDF Suez), création du FSI et de la Société de prise de participation de l’État, l’exercice 2010 avait été plus contrasté avec une amélioration de l’EBITDA et du résultat net. L’exercice 2011 présente une continuité de cette reprise d’activité, avec une légère progression du chiffre d’affaires et une amélioration de l’EBITDA lié à la bonne performance de la SNCF et d’EDF. A noter également la progression de la marge opérationnelle (+2,3 %) qui reste toutefois, pour partie, liée à des effets de dépréciations nettes d’actifs moins significatives sur l’exercice 2011 que sur l’exercice 2010. Le résultat net est quasi stable sur l’exercice 2012 à 5,9 Md€, compte tenu des effets conjugués présentés dans les deux paragraphes suivants.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 19 -->
 
 L’exercice 2012 marque la poursuite de cette amélioration avec une progression de la marge opérationnelle à 9,4 % (8,5 % en 2011) et de la rentabilité des capitaux employés à 8,4 % (7,3 % en 2011). Cette amélioration est liée à l’existence de provisions pour dépréciations significatives enregistrées sur l’exercice 2011 (dépréciation d’actifs miniers d’Areva (2,4 Md€) et actifs TGV France et Europe de SNCF pour un montant s’élevant à 0,7 Md€), que l’on ne retrouve pas au titre de l’exercice 2012. Deux points spécifiques doivent par ailleurs être mis en exergue. La plus-value de cession nette d’impôts sur T&D s’élevait en 2010 à 1,3 Md€ (enregistré sur la ligne  « Résultat net des activités arrêtées ou en cours de cession »), alors qu’il n’y a pas d’opération de ce type en 2011. Par ailleurs, le résultat des sociétés mises en équivalence est en baisse de près de 16 %, passant de 3,9 Md€ au 31 décembre 2010 à 3,3 Md€ au 31 décembre 2011 (Renault, Air France, FSI, France Télécom et EADS). Cette détérioration se poursuit sur l’exercice 2012, le résultat des sociétés mises en équivalence s’élevant à 1 Md€. Cette diminution résulte essentiellement de la détérioration des résultats des sociétés détenues en direct et concerne essentiellement le FSI à hauteur de -1,4 Md€ (pour un résultat de -1 Md€ en 2012), GDF pour -0,9 Md€ (pour un résultat de 0,6 Md€ en 2012). Des explications détaillées sont fournies pour chaque indicateur. Par ailleurs, les indicateurs présentés sont déclinés par grands secteurs d’activité. La comparaison des résultats prévus et réalisés avec ceux de l’ensemble des entreprises françaises de ces mêmes secteurs apparaît néanmoins difficile, faute d’une normalisation de ces indicateurs et étant donné la spécificité des participations de l’État dans plusieurs de ces secteurs (énergie, défense). Pour ces raisons, cette comparaison n’est pas effectuée. Les cibles sont fixées pour 2013, les calendriers de restitution des comptes et des prévisions des entreprises ne permettant pas de construire dès maintenant une cible 2014.
 
@@ -331,7 +318,6 @@ D’un point de vue général, le ratio de rentabilité financière des capitaux
 - sur le résultat net les pertes de valeurs constatées en 2011 sur les activités mines d’Areva (2,4 Md€ secteur Énergie) et les pertes de valeurs sur l’activité TGV France et Europe (0,7 Md€ secteur transport) que l’on ne retrouve pas sur l’exercice 2012 ; le résultat des sociétés mises en équivalence qui diminue de 2,4 Md€ pour s’établir à fin 2012 à 1 Md€. Cette diminution résulte essentiellement de la détérioration des résultats des sociétés détenues en direct et concerne essentiellement le FSI (secteur service) à hauteur de -1,4 Md€ (pour un résultat de -1 Md€ en 2012), GDF (secteur Suez Énergie) pour -0,9 Md€ (pour un résultat de 0,6 Md€ en 2012).
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 - sur les capitaux propres la diminution des capitaux propres d’EDF essentiellement due au changement de méthode de l’enregistrement des écarts actuariels anciennement enregistrés par la méthode du corridor, et enregistrés à compter de l’exercice 2012 par celle du SORIE (4,3 Md€). La prévision 2013 (portant sur les comptes combinés 2013) à la date d’élaboration du PAP 2014 comporte encore de nombreuses incertitudes. Il est par ailleurs très difficile de fixer une cible deux années à l’avance, s’agissant d’un portefeuille très divers de sociétés parfois cotées et donc soumises aux conditions économiques futures.
 
@@ -364,7 +350,6 @@ Explication sur la construction de l’indicateur : le résultat opérationnel e
 Globalement, la marge opérationnelle progresse d’un point par rapport à l’exercice 2011, passant de 8,5 % à 9,4 % en 2012. Le résultat opérationnel évolue essentiellement pour les raisons déjà évoquées au point précédent en 1.1. Le chiffre d’affaires augmente de 9,4 Md€ entre 2011 et 2012 tiré par la croissance significative du chiffre d’affaires du secteur Énergie de 7,5 Md€ (dont 7 Md€ liés à EDF avec 4 Md€ de croissance organique et 2,9 Md€ d’effet périmètre lié essentiellement à l’acquisition d’Edison) et dans une moindre mesure par les augmentations de chiffre d’affaires sur le secteur Transport +0,9 Md€ (SNCF +1,2 Md€ dont 1 Md€ de croissance organique) et sur le secteur Infrastructures de transport +0,6 Md€. Il est par ailleurs très difficile de fixer une cible deux années à l’avance, s’agissant d’un portefeuille très divers de sociétés parfois cotées et donc soumises aux conditions économiques futures.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 21 -->
 
 ### INDICATEUR 1.3 : Rentabilité opérationnelle des capitaux employés
 
@@ -416,7 +401,6 @@ Précisions méthodologiques
 Explication sur la construction de l’indicateur : le résultat opérationnel et le chiffre d’affaires sont ceux des entités qui entrent dans le périmètre de combinaison des comptes des entreprises publiques. Source des données : Comptes combinés (article 142-II de la loi n° 2001-420 relative aux nouvelles régulations économiques), aux normes IFRS.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Commentaires : *La réalisation 2012 ainsi que la prévision 2013 ont été actualisées suite à l’élaboration des comptes combinés 2012 des entités relevant du périmètre de l’Agence des participations de l’État en juin 2013.
 
@@ -451,7 +435,6 @@ Précisions méthodologiques
 La réalisation 2012 a été actualisée, suite à l’élaboration des comptes combinés et à la détermination du résultat net 2012, soit 5,69 Md€. Explication sur la construction de l’indicateur : le résultat net est celui des entités qui entrent dans le périmètre de combinaison des comptes des entreprises publiques. La réalisation et la prévision actualisée de l’année n correspondent, s’agissant du premier sous-indicateur, aux données issues des comptes combinés de cette même année n. Ces données sont présentées dans le rapport sur l’État actionnaire de l’année n+1. Le second sous-indicateur mesure les dividendes reçus par l’État l’année suivante (n+1), qui sont pour la plupart issus des résultats comptables de l’année n, ainsi que des éventuels acomptes sur dividendes au titre de l’exercice comptable n+1, ce qui peut conduire à des évolutions ponctuelles lors du changement éventuel du mode de versement. Le résultat net correspond au résultat net « part du groupe » des comptes combinés et inclut donc les résultats nets négatifs de certaines entités. Une attention particulière doit être portée sur le fait que le périmètre de combinaison inclut des entités atypiques (EPFR, CDF, SFTRF, RFF) entretenant des relations financières récurrentes avec l’État, dont les effets sur les comptes combinés peuvent rendre difficile la lecture du taux de distribution du dividende et ses évolutions. Source des données : le résultat net est celui des comptes combinés (article 142-II de la loi n° 2001-420 relative aux nouvelles régulations économiques) aux normes IFRS ; les dividendes sont ceux qui sont imputés sur la ligne n° 2116 des recettes non fiscales (budget général) correspondant aux entreprises non financières (hors dividendes non économiques) et n’incluent pas les éventuels dividendes des entreprises financières. Commentaires : *Le résultat net 2013 n’est pas connu à ce stade puisque les comptes combinés 2013 de l’APE ne seront établis qu’à la fin juin 2014.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 23 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -482,7 +465,6 @@ La réalisation de ce second objectif passe d’abord par une recherche de l’o
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Opérations en capital intéressant les participations financières de l’État Programme n° 731 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 <!-- tableau id=p024-t113 pages=24 -->
 |  | Unité | 2011 Réalisation | 2012 Réalisation | 2013 Prévision PAP 2013 | 2013 Prévision actualisée | 2014 Prévision | 2015 Cible |
@@ -534,7 +516,6 @@ Explications sur la construction de l’indicateur : les coûts incluent les ét
 - pour 2012 : du fait des conditions de marché défavorables, aucune cession n’a été opérée ;
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 731 25 -->
 
 - pour 2013 : aucune commission de placement n’a été versée d’après les critères des indicateurs.
 
@@ -545,7 +526,6 @@ Source des données : contrats d’études préalables aux placements et contrat
 Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance à la réalisation certaine de cessions au cours de l’année 2014, aucune prévision ne peut être avancée.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -582,7 +562,6 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 731 Opérations en capital intéressant les participations financières de l’État 27 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -617,7 +596,6 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Opérations en capital intéressant les participations financières de l’État Programme n° 731 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -632,7 +610,6 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -650,7 +627,6 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -683,7 +659,6 @@ Compte tenu de la nature de l’indicateur 2.2, et notamment de sa dépendance �
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -727,7 +702,6 @@ Ces opérations intéressent principalement les entreprises suivantes :
 - Le nouveau programme d’investissements d’avenir (PIA 2) : versements de dotations en fonds propres prévus dans le cadre du nouveau PIA à hauteur de 1 750 M€, correspondant aux prises de participation détaillées au sein des programmes suivants : 403 « Innovation pour la transition écologique et énergétique » ; 404 « Projets industriels pour la transition énergétique » ; 405 « Projets industriels » ; 406 « Innovation » ; 407 « Économie numérique » ; 409 « Écosystèmes d’excellence » ; 414 « Villes et territoires durables ». ACTION n° 03 Achats ou souscriptions de titres, parts ou droits de société
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p032-t220 pages=32 -->
 - **Titre** : 4,4 %
@@ -762,7 +736,6 @@ En 2014, un achat de titres Areva auprès du Commissariat à l’énergie atomiq
 L’État peut réaliser des opérations financières qui ne sont ni des prêts ni des avances, mais qui ne peuvent pas non plus être rattachées immédiatement et directement à une de ses participations financières. Seules les opérations qui impliquent, en contrepartie au bilan de l’État, la création d’un actif financier, l’acquisition d’un actif ou la souscription d’un engagement peuvent rentrer dans cette catégorie. L’État doit se comporter comme un investisseur avisé et espérer un retour futur sur son investissement, qu’il s’agisse d’une augmentation de la valeur de son actif, des dividendes ou des intérêts rémunérant la mise à disposition de ressources et/ou la prise de risques.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 Opérations en capital intéressant les participations financières de l’État JUSTIFICATION AU PREMIER EURO Programme n° 731 33 -->
 
 <!-- tableau id=p033-t198 pages=33 -->
 - **Titre** : Les dotations aux fonds publics de capital risque sont une illustration de ce type d’investissement de nature patrimoniale. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -798,7 +771,6 @@ La création de l’Agence des participations de l’État (APE) a permis de ren
 - les cessions de titres, parts ou droits de sociétés détenus directement ;
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Opérations en capital intéressant les participations financières de l’État Programme n° 731 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - les augmentations de capital, les avances d’actionnaires et prêts assimilés, ainsi que les autres investissements financiers de nature patrimoniale de l’État ;
 
@@ -836,7 +808,6 @@ Cette action créée en 2012 au sein du programme 731 a pour but de retracer les
 Conformément au traité instituant le Mécanisme européen de stabilité, il est prévu de procéder en 2014 au dernier des cinq versements lié aux parts libérées du capital initial, d’un montant de 3 261 744 000 €.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 732 -->
 
 # Désendettement de l’État et d’établissements publics de l’État
 
@@ -854,7 +825,6 @@ Conformément au traité instituant le Mécanisme européen de stabilité, il es
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -873,7 +843,6 @@ Ce programme spécifique, créé en 2007, retrace les contributions apportées, 
 ### INDICATEUR 1.2 Réduction de la dette et des charges d’intérêts de l’État
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 Désendettement de l’État et d’établissements publics de l’État OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 732 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -899,7 +868,6 @@ Précisions méthodologiques Explications sur la construction de l’indicateur 
 Concernant la dette nette, les prévisions pour les années 2013 et 2014 sont établies sur la base des informations disponibles au cours du 3ème trimestre 2013. Concernant la charge d’intérêt nette, les prévisions et réalisations sont données au 31 décembre de chaque exercice. La part des recettes du programme affectée au désendettement intègre l’impact éventuel du décalage d’un an entre l’exercice de rattachement en terme budgétaire et l’exercice de rattachement comptable pour l’établissement. Faute de visibilité sur les bilans à venir des ODAC, aucune prévision ne peut être établie au-delà de 2014.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 1.2 : Réduction de la dette et des charges d’intérêts de l’État
 
@@ -931,7 +899,6 @@ Source des données : Bloomberg, Consensus Forecast et AFT.
 Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui dépendent fortement des conditions de marché, aucune prévision ni cible relatives au désendettement de l’État postérieurement à l’année 2014 n’ont pu être établies.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -956,7 +923,6 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -979,7 +945,6 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 732 Désendettement de l’État et d’établissements publics de l’État 41 -->
 
 <!-- tableau id=p041-t237 pages=41 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -992,7 +957,6 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1006,7 +970,6 @@ Faute de visibilité sur les recettes et dépenses du compte à moyen terme, qui
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 Désendettement de l’État et d’établissements publics de l’État JUSTIFICATION AU PREMIER EURO Programme n° 732 43 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1069,7 +1032,6 @@ Totaux 1 500 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Désendettement de l’État et d’établissements publics de l’État Programme n° 732 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 

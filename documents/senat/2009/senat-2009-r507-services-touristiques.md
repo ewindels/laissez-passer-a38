@@ -46,7 +46,6 @@ Sénat : Première lecture : 200, 304, 305 et T.A. 74 (2008-2009) Deuxième lect
 Assemblée nationale (13ème législ.) : Première lecture : 1616, 1722 et T.A. 304
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -81,7 +80,6 @@ Assemblée nationale (13ème législ.) : Première lecture : 1616, 1722 et T.A. 
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - -->
 
 <!-- sommaire -->
 - x Article 9 bis B (Article L. 443-3-1 [nouveau] du code de l’urbanisme) Résidences mobiles de loisirs dans les terrains de camping — p. 39
@@ -107,7 +105,6 @@ Assemblée nationale (13ème législ.) : Première lecture : 1616, 1722 et T.A. 
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
 - x TITRE III FAVORISER L’ACCÈS AUX SÉJOURS TOURISTIQUES — p. 77
@@ -127,7 +124,6 @@ Assemblée nationale (13ème législ.) : Première lecture : 1616, 1722 et T.A. 
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: - 7 - -->
 
 # EXPOSÉ GÉNÉRAL
 
@@ -148,7 +144,6 @@ L’Assemblée nationale, pour sa part, a examiné le projet de loi les 16 et 17
 Au total, le Sénat est ainsi conduit à examiner trente-six articles en deuxième lecture. Aucun d’entre eux ne suscitant cependant d’opposition de la part de votre rapporteure, celle-ci a proposé à votre commission d’adopter le projet de loi dans le texte issu des travaux de l’Assemblée nationale, et suggère au Sénat d’en faire de même.
 
 <!-- p. 8 -->
-<!-- entete-page: - 8 - -->
 
 ## I. LES TRAVAUX DE VOTRE COMMISSION EN PREMIÈRE LECTURE
 
@@ -173,7 +168,6 @@ Par ailleurs, elle a inséré un article 4 bis pour que le Gouvernement remette 
 - elle a détaillé les missions de l’agence tout en ouvrant la faculté à l’Etat, aux collectivités territoriales ainsi qu’à leurs établissements publics de lui confier d’autres missions d’intérêt général compatibles avec son objet ;
 
 <!-- p. 9 -->
-<!-- entete-page: - 9 - -->
 
 - elle a conféré à l’agence le pouvoir d’élaborer et d’actualiser les classements des résidences et des meublés de tourisme, rendu obligatoire la publication et la mise à disposition gratuite de la liste des hôtels classés, et précisé les modalités d’immatriculation et de contrôle des agents de voyage et des exploitants de voitures de tourisme avec chauffeur ;
 
@@ -192,7 +186,6 @@ Par ailleurs, elle a inséré un article 4 bis pour que le Gouvernement remette 
 \6. S’agissant enfin de l’article 12 unique du chapitre III, relatif à la fourniture de boissons dans le cadre d’une prestation d’hébergement ou de restauration, la commission a allégé le contenu et la durée de la formation préalable à la délivrance du permis d’exploitation des établissements fournissant des boissons alcoolisées quand il s’agit des prestations de « table d’hôtes ».
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - -->
 
 \7. A l’article 14 unique du chapitre Ier du titre III, qui vise à ouvrir l’accès des salariés des petites et moyennes entreprises (PME) aux chèques-vacances, la commission des affaires économiques a étendu le bénéfice des chèques-vacances délivrés par l’Agence nationale pour les chèques-vacances (ANCV) aux chefs d’entreprises de moins de cinquante salariés.
 
@@ -221,7 +214,6 @@ Par ailleurs, à l’article 6, il a complété les missions de l’Agence de d�
 Enfin, il a étendu aux actuels titulaires de licences d’exploitants de véhicules de tourisme avec chauffeur l’exonération temporaire de frais d’inscription prévue par l’article 7 au bénéfice des organisateurs de vente de voyages et de séjours.
 
 <!-- p. 11 -->
-<!-- entete-page: - 11 - -->
 
 \2. S’agissant du titre II, le Sénat a procédé à plusieurs modifications.
 
@@ -244,7 +236,6 @@ Enfin, à l’article 12, il a précisé que la formation exigée des exploitant
 - enfin, il a ajouté un article 17 pour que, dans les six mois suivant la promulgation de la loi, le Gouvernement remette au Parlement un rapport sur les difficultés de mise aux normes rencontrées par les petits établissements hôteliers.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - -->
 
 ## III. LES TRAVAUX DE L’ASSEMBLÉE NATIONALE
 
@@ -271,7 +262,6 @@ Ils ont déplacé sous un article 8 bis (nouveau) les dispositions de l’articl
 A l’article 9 (classement des autres formes d’hébergement touristique), l’Assemblée nationale a supprimé la procédure d’évaluation des chambres d’hôtes par un organisme accrédité.
 
 <!-- p. 13 -->
-<!-- entete-page: - 13 - -->
 
 ## Puis elle a inséré sept articles nouveaux :
 
@@ -300,7 +290,6 @@ A l’article 11 (déclaration en mairie des chambres d’hôtes et des meublés
 A l’article 12 (fourniture de boissons dans le cadre d’une prestation d’hébergement ou de restauration), elle a supprimé l’adaptation de la formation sur les boissons alcoolisées prévue pour les personnes exploitant une table d’hôtes tout en maintenant la possibilité pour les fédérations nationales de chambres d’hôtes de dispenser cette formation. Par ailleurs, elle a assoupli la réglementation des transferts de licences de débits de boissons sur le territoire national.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - -->
 
 ## Les députés ont ensuite inséré trois articles nouveaux :
 
@@ -327,7 +316,6 @@ C’est également par coordination avec l’insertion de l’article 8 bis (nou
 - l’article 19 anticipe la prochaine réforme de la législation applicable au réseau des chambres de commerce et d’industrie en prorogeant de quelques mois le mandat de leurs membres, afin d’éviter la succession d’élections à quelques mois de distance seulement.
 
 <!-- p. 15 -->
-<!-- entete-page: - 15 - -->
 
 # EXAMEN DES ARTICLES
 
@@ -358,7 +346,6 @@ Outre une re-rédaction globale de l’article pour en simplifier la lecture et 
 - au f du même article L. 211-3, il a prévu la modulation par décret, en fonction de la nature des activités exercées, du montant de la garantie financière exigée pour les activités accessoires de prestations touristiques ;
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - -->
 
 - au premier alinéa de l’article L. 211-15 du même code, il a précisé que la responsabilité du vendeur à l’égard de l’acheteur concernant la bonne exécution des obligations résultant du contrat s’entend de la même façon que le contrat ait été conclu à distance ou non ;
 
@@ -387,7 +374,6 @@ De plus, et également pour des considérations d’organisation légistique, le
 Par ailleurs, à l’article L. 211-8 du même code, ils ont précisé que les modifications des informations qui engagent le vendeur préalablement à la conclusion du contrat de vente de voyages et de séjours doivent être portées à la connaissance des clients par écrit. Enfin, s’agissant des obligations et conditions d’immatriculation des professionnels, ils ont prévu, au troisième alinéa du c du II de l’article L. 211-17, que l’activité professionnelle pouvant permettre de justifier des conditions d’aptitude professionnelle devrait avoir été exercée pendant une durée minimale fixée par décret.
 
 <!-- p. 17 -->
-<!-- entete-page: - 17 - -->
 
 z Quant au fond, l’Assemblée nationale a modifié le texte adopté par le Sénat sur deux points :
 
@@ -406,7 +392,6 @@ En obligeant les émetteurs à s’immatriculer en tout état de cause, l’Asse
 Pour assurer l’effectivité du dispositif et éviter que le consommateur se heurte à l’impossibilité de déterminer précisément la personne physique ou morale qu’il doit poursuivre, l’émetteur devra faire figurer sur le bon, à l’attention tant de l’acheteur que de l’utilisateur final de la réservation, des informations claires sur son identité (nom, coordonnées et numéro d’ordre au registre du commerce et des sociétés), sur celle du garant (dont le numéro de la garantie financière de l’émetteur) ainsi que sur celle de l’assureur (dont le numéro de police d’assurances de l’émetteur). Ainsi, les touristes qui auront recours à ce type de consommation « coup de cœur », qui complète heureusement les consommations saisonnières traditionnelles et favorise le tourisme domestique, disposeront d’une protection aussi efficace que celle offerte dans le cadre d’une prestation classique.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - -->
 
 z En ce qui concerne par ailleurs la faculté nouvellement reconnue à l’APS de s’exonérer de l’accord exprès du client en situation d’urgence, elle va permettre une plus grande réactivité dans la prise en charge des clients quand l’organisme de garantie financière se substitue au professionnel défaillant.
 
@@ -423,7 +408,6 @@ Article 3
 ## Commentaire : cet article tire les conséquences des modifications apportées par les articles 1er et 2 du projet de loi en organisant un régime transitoire à l’intention des professionnels habilités à pratiquer la vente de
 
 <!-- p. 19 -->
-<!-- entete-page: - 19 - -->
 
 voyages et de séjours sous l’empire de la législation antérieure. Les agents de voyages titulaires d’une licence se voient ainsi reconnaître le droit de déspécialiser leurs baux commerciaux pour exercer une activité complémentaire.
 
@@ -448,7 +432,6 @@ Au-delà de précisions formelles et rédactionnelles, votre commission puis le 
 - à l’article L. 231-2 du code du tourisme avaient été prévues les différentes modalités par lesquelles les chauffeurs de voitures de grande remise doivent justifier de leurs conditions d’aptitude professionnelle (soit la réalisation d’un stage de formation professionnelle ; soit l’exercice d’une activité professionnelle en rapport avec des opérations de transport touristique, soit la réussite d’un examen professionnel ou la possession d’un diplôme, titre ou certificat mentionnés sur une liste fixée par arrêté pris par les ministres chargés du tourisme, de l’éducation et de l’enseignement supérieur) ; en outre, il avait été spécifié qu’au titre desdites conditions devaient notamment figurer des aptitudes linguistiques, eu égard à la nécessité de pouvoir délivrer des informations touristiques à la clientèle étrangère ;
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - -->
 
 - à ce même article L. 231-2 avait également été prescrit que les entreprises mettant à la disposition de leur clientèle des voitures de tourisme à avec chauffeur seraient immatriculées sur un registre tenu par l’Agence de développement touristique de la France ;
 
@@ -469,7 +452,6 @@ Suivant l’avis de votre rapporteure, votre commission a approuvé les modifica
 z S’agissant du renvoi au décret, elle est convenue que le partage entre la loi et le règlement le justifiait, d’autant que, répondant aux interrogations des commissaires, le secrétaire d’Etat leur a indiqué que ce décret préciserait bien la nécessité pour les chauffeurs de disposer de compétences linguistiques et leur ouvrirait la possibilité de justifier de leur aptitude professionnelle par les différents moyens qu’avait prévus le Sénat dans sa rédaction de première lecture.
 
 <!-- p. 21 -->
-<!-- entete-page: - 21 - -->
 
 Tout au plus votre commission s’est-elle interrogée, dans ces conditions, sur l’opportunité de maintenir une précision, ajoutée par l’Assemblée nationale, relative à l’obligation pour les chauffeurs concernés d’être titulaires du permis B : outre que cette mention n’est en effet pas respectueuse du principe formel retenu par les députés, il lui semble qu’elle est en outre parfaitement inutile puisque consubstantielle à la profession même de chauffeur de voiture de tourisme. Mais, du fait même de son caractère inutile, il n’a pas paru nécessaire à votre commission de la supprimer dès lors que cette suppression aurait eu pour conséquence de faire poursuivre la navette parlementaire, ce qui apparaît exagérément lourd pour une simple correction formelle.
 
@@ -490,7 +472,6 @@ CHAPITRE II BIS
 L’Assemblée nationale a complété l’intitulé de cette division insérée par le Sénat en première lecture. Votre commission a adopté cette nouvelle rédaction sans modification.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - -->
 
 Article 4 bis A
 
@@ -519,7 +500,6 @@ Le IV soumettait l’exploitation desdits véhicules à autorisation délivrée 
 Le V de l’article établissait le régime des sanctions. Ainsi, s’agissant de la contravention aux dispositions relatives au stationnement et à la circulation, le préfet pouvait suspendre à titre temporaire ou définitif l’autorisation d’exploitation et ordonner la mise en fourrière, aux frais de son propriétaire, de tout véhicule irrégulièrement exploité jusqu’à décision de la juridiction saisie. En outre, il prévoyait que toute personne exploitant un véhicule motorisé à deux ou trois roues sans autorisation préfectorale ou malgré la suspension de cette autorisation serait punie d’une amende de 4 500 euros et qu’en cas de récidive, le tribunal pourrait ordonner en outre la saisie et la confiscation du véhicule irrégulièrement.
 
 <!-- p. 23 -->
-<!-- entete-page: - 23 - -->
 
 Le VI stipulait qu’en cas de cessation d’activité totale ou partielle, de fusion avec une entreprise analogue ou de scission, les entreprises concernées devaient en aviser dans le délai d’un mois le préfet territorialement compétent ou, à Paris, le préfet de police, afin, dans le cas d’une cessation d’activité totale, de lui restituer l’autorisation et, dans les autres cas, d’obtenir une nouvelle autorisation dans les conditions fixées au IV.
 
@@ -540,7 +520,6 @@ La nouvelle rédaction de cet article est ainsi la suivante :
 - son III interdits à ces véhicules de stationner et de circuler sur la voie publique en quête de clients et ne les autorise à stationner à l’abord des gares et aérogares, dans le respect des règles du code de la route ou des règlements édictés par l’autorité compétente, que si leur conducteur peut justifier d’une réservation préalable ;
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - -->
 
 - son IV punit le fait de contrevenir au III d’un an d’emprisonnement et d’une amende de 15 000 euros. Il prévoit en outre que les personnes physiques coupables de l’infraction prévue à l’article encourent comme peines complémentaires :
 
@@ -569,7 +548,6 @@ Le dispositif adopté par le Sénat créait un régime d’autorisation après a
 A l’inverse, le dispositif proposé par l’Assemblée nationale institue un régime de libre installation encadré, pour assurer la sécurité des personnes transportées et des tiers, par la fixation d’exigences imposant aux entreprises concernées de recourir à des chauffeurs qualifiés et d’utiliser des véhicules sécurisés, dont les caractéristiques seront fixées par voie réglementaire. En outre, tout en posant le principe d’une réservation préalable pour le transport à moto de personnes afin de bien distinguer cette activité de celle des taxis, la rédaction de l’Assemblée nationale n’impose pas la réservation au siège de l’entreprise : cette obligation aurait en effet été de nature à fortement pénaliser cette activité émergente, créatrice d’emplois et qui répond à une véritable demande. A cet égard, il convient de noter que les entreprises du secteur ont conclu ou cherchent à conclure des conventions avec les aéroports pour y ouvrir des guichets.
 
 <!-- p. 25 -->
-<!-- entete-page: - 25 - -->
 
 S’agissant enfin du régime transitoire, le décret d’application fixera les modalités permettant aux entreprises actuellement en activité de se conformer à la nouvelle législation dans les délais les plus brefs.
 
@@ -592,7 +570,6 @@ Votre rapporteure pourrait comprendre ces opinions pour le moins tranchées si, 
 - inséré, toujours sur la proposition de son rapporteur lui-même, un article 9 bis A (nouveau) demandant un rapport relatif au classement dans l’ensemble des hébergements touristiques marchands, dont le délai de rédaction initial de trois ans à compter de la promulgation de la loi a même été réduit en séance publique à deux ans ;
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - -->
 
 - à l’article 10 bis, de nouveau élargi de manière significative, encore sur la proposition du rapporteur, le champ du rapport sur les résidences de tourisme demandé par le Sénat pour le faire porter sur la situation globale de l’offre d’hébergement touristique en France, sans pour autant augmenter le délai de rédaction, demeuré fixé à six mois ;
 
@@ -619,7 +596,6 @@ et L. 133-10-1 [nouveau] du code du tourisme)
 ## Commentaire : cet article tend à simplifier les procédures applicables aux offices de tourisme et prévoir leur classement.
 
 <!-- p. 27 -->
-<!-- entete-page: - 27 - -->
 
 ## I. Le texte voté par le Sénat
 
@@ -648,7 +624,6 @@ Favorable à ces compléments qui comblent deux vides juridiques, votre rapporte
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - -->
 
 CHAPITRE IV
 
@@ -673,7 +648,6 @@ Mais à ces missions traditionnelles, la commission en avait ajouté de nouvelle
 En outre, elle avait prévu que l’Etat, les collectivités territoriales ainsi que leurs établissements publics pourraient, par convention, confier à l’agence d’autres missions d’intérêt général compatibles avec son objet.
 
 <!-- p. 29 -->
-<!-- entete-page: - 29 - -->
 
 Par ailleurs, et toujours à l’article L. 141-2 du code, votre commission avait explicitement autorisé les organismes locaux de tourisme à participer à l’agence, tout comme le texte initial le permettait pour les collectivités territoriales et leurs établissements publics. De plus, par coordination avec l’article 4, elle avait élargi le champ d’activité de la commission chargée d’immatriculer les opérateurs de voyage à l’immatriculation des exploitants de voitures de tourisme avec chauffeur.
 
@@ -692,7 +666,6 @@ z A l’article L. 141-2 du code du tourisme, elle a, à l’initiative de son r
 Par ailleurs, elle a créé, au sein de l’agence, une commission de l’hébergement touristique marchand dont les missions, les conditions de fonctionnement et les modalités de participation à ses travaux des organismes représentatifs du secteur de l’hébergement touristique seront déterminées par décret. Enfin, elle a précisé que l’agence assurerait sa représentation au niveau territorial en s’appuyant, le cas échéant, sur des structures existantes.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - -->
 
 z A l’article L. 141-3, outre de très nombreuses modifications rédactionnelles, les députés ont supprimé la référence explicite à la possibilité pour la commission ad hoc de radier de leur registre correspondant les professionnels en situation d’infraction, considérant que c’est dans le cadre du décret en Conseil d’Etat précisant les conditions d’immatriculation et de radiation sur les registres que serait reconnue cette faculté.
 
@@ -715,7 +688,6 @@ Confirmant cette situation, votre rapporteure a proposé à votre commission d�
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 31 -->
-<!-- entete-page: - 31 - -->
 
 Article 7 bis (Article 21 de l’ordonnance n° 2009-104 et articles L. 520-4, L. 520-6,
 
@@ -732,7 +704,6 @@ Il apparaît donc important que la période transitoire prévue pour le passage 
 Par ailleurs, le II de l’article vise à corriger certaines omissions ou erreurs matérielles relatives aux obligations des bureaux de change dans le cadre du nouveau régime leur étant applicable. Si ces corrections étaient bien prévues par le projet de loi n° 365 (2008-2009) ratifiant diverses ordonnances financières et comptables déposé au Sénat le 22 avril dernier, elles ne figuraient cependant pas dans leur intégralité dans l’amendement visant à ratifier l’ordonnance adopté par le Sénat le 25 mars précédent, lors de l’examen de la proposition de loi de simplification et de clarification du droit et d’allègement des procédure. Aussi est-il nécessaire d’apporter encore une demi-douzaine de corrections, pour l’essentielles formelles et de références, à quelques articles du code monétaire et financier.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - -->
 
 Favorable à cet article technique, votre rapporteure a proposé à votre commission de l’adopter conforme, après avoir donné un avis défavorable à un amendement de suppression déposé par M. Paul Raoult et les membres du groupe socialiste et apparentés, qui considèrent que le délai de deux ans laissé à la profession pour satisfaire aux nouvelles obligations légales est trop long.
 
@@ -755,7 +726,6 @@ Initialement constitué de quatre chapitres comportant six articles 8 à 13, aux
 Ce titre comprend donc en définitive vingt articles répartis en cinq chapitres.
 
 <!-- p. 33 -->
-<!-- entete-page: - 33 - -->
 
 CHAPITRE IER
 
@@ -782,7 +752,6 @@ En première lecture, le Sénat avait apporté à la rédaction de l’article L
 - enfin, il avait autorisé le ministre chargé du tourisme à créer par arrêté un label reconnaissant les caractéristiques exceptionnelles d’un hôtel tenant notamment à la situation géographique, à son intérêt historique, esthétique ou patrimonial particulier ainsi qu’aux services qui y sont offerts, pour distinguer, au-delà de la nouvelle catégorie des hôtels cinq étoiles, les quelques établissements qui sont les fleurons de l’hôtellerie française.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - -->
 
 ## II. Les modifications de l’Assemblée nationale
 
@@ -803,7 +772,6 @@ Article 8 bis
 A l’initiative de M. Paul Raoult et des membres du groupe socialiste et apparentés, le Sénat avait ajouté en première lecture un article 17 demandant au Gouvernement de déposer sur le bureau de chacune des assemblées, six mois après la promulgation de la loi, un rapport portant sur les difficultés de mise aux normes rencontrées par les petits établissements hôteliers.
 
 <!-- p. 35 -->
-<!-- entete-page: - 35 - -->
 
 Chacun était convenu de la fragilité de la situation actuelle de la petite hôtellerie indépendante, confrontée à la fois à la concurrence des grandes chaînes hôtelières et à la nécessité de se moderniser, notamment eu égard aux obligations posées en matière de normes de sécurité par la nouvelle réglementation devant s’appliquer, selon les cas, en 2011 ou en 2015. Très attentif au maillage de proximité assuré par la petite hôtellerie, laquelle procure les emplois de proximité non susceptibles de délocalisation et constitue un élément important pour l’aménagement du territoire, votre commission avait donc donné un avis favorable à l’amendement, formant du reste le vœu que les prêts spéciaux proposés par la Caisse des dépôts et consignations et Oséo pour la mise aux normes du classement puissent également financer la mise aux normes de sécurité.
 
@@ -826,7 +794,6 @@ L. 325-1, L. 332-1 et L. 333-1 du code du tourisme)
 Commentaire : le présent article systématise le recours à des organismes évaluateurs indépendants pour le classement des hébergements touristiques sur le modèle du dispositif prévu à l’article 8 pour les établissements hôteliers.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - -->
 
 ## I. Le texte voté par le Sénat
 
@@ -853,7 +820,6 @@ Au I, ils ont levé une ambigüité rédactionnelle en faisant clairement appara
 Au I bis, après avoir, par coordination, également supprimé les mots « et met en œuvre », les députés ont supprimé la procédure d’évaluation applicable aux chambres d’hôtes. Sans contester l’intérêt du classement nouvellement créé par le Sénat en première lecture, ils ont préféré renvoyer au règlement la détermination de ses modalités pratiques de mise en œuvre afin, au préalable, que l’administration conduise une concertation avec les nombreux et divers acteurs concernés d’un secteur dont l’hétérogénéité est patente et le degré de professionnalisme éminemment variable.
 
 <!-- p. 37 -->
-<!-- entete-page: - 37 - -->
 
 Enfin, comme à l’article 8, ils ont ajouté un IV (nouveau) afin de prévoir l’entrée en vigueur de ces nouvelles dispositions au plus tard six mois à compter de la promulgation de la loi.
 
@@ -878,7 +844,6 @@ et article L. 327-1 [nouveau] du même code)
 A l’initiative de M. Lionel Tardy, député de la Haute-Savoie, l’Assemblée nationale a inséré le présent article afin de créer, au titre II du livre III du code du tourisme, un chapitre VII nouveau intitulé « Dénominations et appellations » et constitué d’un article unique L. 327-1 visant à prohiber et à
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - -->
 
 ## punir l’usage de nature à induire le consommateur en erreur des dénominations et appellations réglementées.
 
@@ -899,7 +864,6 @@ Favorable aux classements, qui permettent la structuration et l’amélioration 
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 39 -->
-<!-- entete-page: - 39 - -->
 
 Article 9 bis B (Article L. 443-3-1 [nouveau] du code de l’urbanisme)
 
@@ -924,7 +888,6 @@ Article 9 bis (Article L. 145-7-1 [nouveau] du code de commerce)
 Commentaire : le présent article, adopté en première lecture par le Sénat en séance publique à l’initiative de nos collègues Michel Bécot, Gérard César, Michel Houel, Pierre Hérisson et Charles Revet, a pour objet de remédier à l’inégalité de fait entre propriétaires et exploitants de résidences de tourisme en matière de résiliation anticipée du bail.
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - -->
 
 ## I. Le droit en vigueur
 
@@ -949,7 +912,6 @@ Votre rapporteure a proposé à votre commission d’adopter cet article conform
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 41 -->
-<!-- entete-page: - 41 - -->
 
 Article 9 ter (Article 1594 J bis [nouveau] du code général des impôts)
 
@@ -970,7 +932,6 @@ Quand bien même il est difficile d’apprécier si cette disposition fiscale es
 [^1]: 1 Ou le feraient sans publier le bail au bureau des hypothèques afin, précisément, d’échapper à l’acquittement de la taxe, cette omission étant préjudiciable à la sécurité juridique de l’opération et à la bonne information des tiers.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - -->
 
 C’est pourquoi votre rapporteure a proposé à votre commission d’adopter cet article 9 ter conforme.
 
@@ -993,7 +954,6 @@ Bien que cet article lui paraisse particulièrement relever des dispositions qu�
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 43 -->
-<!-- entete-page: - 43 - -->
 
 Article 9 quinquies (Article L. 321-3 [nouveau] du code du tourisme)
 
@@ -1010,7 +970,6 @@ C’est pourquoi votre rapporteure a proposé à votre commission d’adopter le
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - -->
 
 Article 9 sexies (Article L. 321-4 [nouveau] du code du tourisme)
 
@@ -1029,7 +988,6 @@ Après l’article 9 sexies, votre commission a rejeté deux amendements portant
 Par ailleurs, un troisième amendement portant article additionnel, présenté par M. Thierry Repentin et les membres du groupe socialiste et apparentés, qui complétait les informations qui devront désormais figurer sur les documents de commercialisation en application de l’article 9 sexies, a été retiré par M. Daniel Raoul.
 
 <!-- p. 45 -->
-<!-- entete-page: - 45 - -->
 
 Article 10 (Chapitre II du titre Ier du livre III du code du tourisme et article L. 362-1 du même code, article  L. 4424-32 du code général des collectivités territoriales, article L. 3335-4 du code de la santé publique ainsi que articles 199 undecies B,
 
@@ -1054,7 +1012,6 @@ Par ailleurs, le contrat d’avenir en faveur des consommateurs, des salariés e
 Pour favoriser cet objectif d’augmentation du nombre des maîtres-restaurateurs, le contrat d’avenir indique que le dispositif du crédit d’impôt sera prorogé pour toute la durée du contrat. Le présent article rend effectif cet engagement de l’Etat en prorogeant ce dispositif jusqu’au 31 décembre 2012.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - -->
 
 LE TITRE DE MAÎTRE-RESTAURATEUR
 
@@ -1083,7 +1040,6 @@ Avant l’article 10 bis A, votre commission a rejeté deux amendements portant 
 - à soumettre la réduction du taux de TVA dans le secteur de la restauration à la signature d’un accord de branche entre les partenaires sociaux sur la formation, les salaires et l’emploi des travailleurs permanents et saisonniers.
 
 <!-- p. 47 -->
-<!-- entete-page: - 47 - -->
 
 Article 10 bis A (articles 39 octies F, 39 AK et 279 du code général des impôts,
 
@@ -1110,7 +1066,6 @@ La réduction du taux dans la restauration est une revendication ancienne des pr
 - l’instauration d’une TVA à 5,5 % dans la restauration est également présentée comme la réparation de deux types d’injustices. Au plan communautaire, d’abord, onze pays européens (dont l’Espagne et l’Italie) pratiquent déjà la TVA à taux réduit dans la restauration : le droit communautaire autorise en effet les Etats membres qui connaissaient un tel régime avant 1991 à le conserver. Cette inégalité de traitement, outre qu’elle introduit des distorsions fortes dans les zones frontalières, n’a plus aujourd’hui beaucoup de justifications. Par ailleurs, au plan intérieur, les restaurateurs traditionnels ressentent une grande injustice à se voir appliquer la TVA à 19,6 % tandis que la restauration rapide à emporter voit ses ventes taxées à taux réduit ;
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - -->
 
 - enfin, la part non utilisée pour réduire les prix de l’effet de la baisse de la TVA permettrait de rétablir l’équilibre économique d’un secteur dont la profitabilité est en diminution constante depuis plus de dix ans, avec même de très grandes difficultés pour les grandes tables françaises à équilibrer leurs comptes. Une partie de cette « bouffée d’oxygène » pourrait ainsi être ainsi utilisée pour améliorer l’emploi et les conditions de rémunération et de travail dans ce secteur. La profession a toujours affirmé vouloir prendre des engagements en ce sens en échange de la baisse de la TVA.
 
@@ -1127,7 +1082,6 @@ Enfin, l’article 106 de la directive de 2006 susvisée a ajouté la possibilit
 [^1]: 1 Article 97 de la directive. Ce taux normal minimum est valable jusqu’au 31 décembre 2010. 2 Articles 98 et 99 de la directive.
 
 <!-- p. 49 -->
-<!-- entete-page: - 49 - -->
 
 Or, en application des traités, le Conseil ne peut prendre de décision en matière d’harmonisation fiscale européenne qu’à l’unanimité. Cette règle de l’unanimité au sein du Conseil n’avait pas permis d’adopter des dispositions dérogatoires pour la restauration, malgré les demandes faites en ce sens par la France depuis 2002. Plusieurs pays appliquant eux-mêmes des taux normaux sur la restauration, tels le Danemark et l’Allemagne, s’opposaient en effet à une mesure qui, bien que facultative, aurait pu les contraindre à suivre la même voie du fait de la pression de leurs opinions publiques.
 
@@ -1156,7 +1110,6 @@ Janvier 2006 : mission donnée par le Conseil de l’Union européenne à la Com
 [^10]: 10 mars 2009 : accord unanime des Etats membres de l’Union européenne, au sein du Conseil ECOFIN, sur une nouvelle liste des produits et services pouvant bénéficier d’un taux réduit de TVA, incluant la restauration, qui se traduit par l’adoption de la directive 2009/47/CE du 5 mai 2009.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - -->
 
 ## II. Le texte voté par l’Assemblée nationale
 
@@ -1189,7 +1142,6 @@ Nombre d’établissements dans la restauration rapide : 28 000
 Cette mesure, attendue depuis longtemps par les professionnels, est aussi très coûteuse pour les finances publiques : elle constitue une dépense fiscale de 3 milliards d’euros en année pleine. Applicable aux ventes effectuées dès le 1er juillet 2009, cette réduction devra être absorbée pour moitié sur le budget 2009 et pour moitié sur le budget 2010.
 
 <!-- p. 51 -->
-<!-- entete-page: - 51 - -->
 
 L’APPLICATION DE LA TVA À 5,5 % DÈS LE 1ER JUILLET
 
@@ -1216,7 +1168,6 @@ Par ailleurs, la loi n° 2006-1771 du 30 décembre 2006 de finances rectificativ
 [^1]: 1 Selon une étude de la direction de l’animation de la recherche, des études et des statistiques (DARES) du ministère du travail, publiée en avril 2009 et intitulée « L’aide spécifique au secteur « hôtels cafés, restaurants » : quels effets sur l’emploi et la productivité ? », l’emploi dans le secteur des HCR n’aurait pas connu depuis 2004 d’accélération spécifique, malgré les efforts budgétaires importants de l’Etat. L’aide, conditionnée à l’abandon du SMIC hôtelier, aurait cependant eu des effets en matière de revalorisations salariales.
 
 <!-- p. 52 -->
-<!-- entete-page: - 52 - -->
 
 ## sécurité, la protection contre l’incendie, la lutte contre le tabagisme, l’insonorisation ou l’amélioration de l’accessibilité des personnes handicapées ;
 
@@ -1241,7 +1192,6 @@ Les cafetiers et limonadiers se sont engagés à répercuter intégralement la b
 [^1]: 1 Union des métiers et des industries de l’hôtellerie (UMIH), Confédération des professionnels indépendants de l’hôtellerie (CPIH), Fédération autonome générale de l’industrie hôtelière touristique (FAGIHT), Groupement national des chaînes hôtelières (GNC), Syndicat national des espaces de loisirs d’attractions et culturels (SNELAC), Syndicat national de l’alimentation et de la restauration rapide (SNARR), Syndicat national de la restauration publique organisée (SNRPO), Syndicat national de la restauration thématique des chaînes (SNRTC) et Syndicat national des hôteliers, restaurateurs, cafetiers et traiteurs (SYNHORCAT). 2 A l’exception de la Corse, qui bénéficiait déjà d’un taux réduit de 8 % sur la restauration : le ministre a indiqué lors des débats à l’Assemblée nationale que les engagements du contrat d’avenir seraient modulés pour tenir compte de cette moindre baisse de la TVA pour les restaurateurs installés en Corse.
 
 <!-- p. 53 -->
-<!-- entete-page: - 53 - -->
 
 Cette baisse de prix sera signalée au client sur la carte de l’établissement avec une mention particulière pour les produits ayant bénéficié de la baisse intégrale de la TVA et par une vitrophanie apposée à l’extérieur de chaque établissement faisant référence à l’engagement pris dans le cadre des Etats généraux de la restauration.
 
@@ -1266,7 +1216,6 @@ Ces engagements attirent certainement encore plus l’attention que les autres c
 La profession s’engage à créer 40 000 emplois supplémentaires par rapport à la tendance, soit un total de 70 000 emplois sur deux ans. Ces 40 000 emplois se répartiraient à parts égales entre des créations pérennes dans les 24 mois de la promulgation de la loi et le recrutement de jeunes en formation en alternance, par la voie de l’apprentissage ou du contrat de professionnalisation, dans les 26 mois de la promulgation de la loi. Ces créations absorberaient environ 500 millions d’euros.
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - -->
 
 (4) Les engagements en faveur de la modernisation des entreprises
 
@@ -1297,7 +1246,6 @@ Ses missions, centrées sur la facilitation de la modernisation, de la mise aux 
 Malgré son coût, cette mesure a recueilli dans son principe l’assentiment de la majorité de votre commission.
 
 <!-- p. 55 -->
-<!-- entete-page: - 55 - -->
 
 Votre rapporteure note que plusieurs collègues avaient souhaité la mise en œuvre de cette réforme1 promise à plusieurs reprises tant par l’actuel président de la République que par son prédécesseur.
 
@@ -1318,7 +1266,6 @@ Une mesure d’un coût net de plus de 2,4 milliards d’euros constituerait un 
 [^1]: 1 Voir notamment la question orale n° 0405S de notre collègue M. Jean Boyer, posée le 22 janvier 2009.
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - -->
 
 - l’aide aux maîtres restaurateurs définie à l’article 244 quater Q du CGI est maintenue et même prolongée2, mais le montant de cette dépense fiscale est très modeste ;
 
@@ -1335,7 +1282,6 @@ Votre rapporteure regrette que les organisations syndicales représentatives des
 [^1]: 1 Rapport n° 1001 (XIIIème législature). 2 Voir supra, commentaire de l’article 10.
 
 <!-- p. 57 -->
-<!-- entete-page: - 57 - -->
 
 LE COMITÉ DE SUIVI DU CONTRAT D’AVENIR ET LES INDICATEURS DE SUIVI
 
@@ -1370,7 +1316,6 @@ Votre rapporteure souhaite que ces contreparties ne produisent pas que des effet
 [^1]: 1 Selon un sondage effectué par Coach Omnium au mois de mai 2009, 55 % des personnes interrogées pensent que les restaurateurs « vont garder le différentiel de TVA pour eux ».
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - -->
 
 La baisse de la TVA sur la restauration est un pari coûteux que, compte tenu des montants en jeu, les pouvoirs publics et la profession ont l’obligation de gagner. Le Parlement devra être très vigilant sur la réalisation des objectifs fixés au secteur des HCR, en particulier en matière d’emploi.
 
@@ -1391,7 +1336,6 @@ Votre rapporteure salue cette amélioration, et se félicite que l’Assemblée 
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 59 -->
-<!-- entete-page: - 59 - -->
 
 CHAPITRE II
 
@@ -1416,7 +1360,6 @@ Souscrivant à cette volonté de simplification, votre commission avait toutefoi
 - enfin, à l’initiative encore une fois de notre collègue M. Philippe Dominati, elle avait estimé opportun de traiter de façon similaire les chambres d’hôtes et les meublés de tourisme, qui correspondent à des formes de tourisme très proches, et créé par conséquent un article L. 324-1-1 dans le code du tourisme étendant aux meublés cette obligation de déclaration préalable à la location, selon les mêmes modalités que pour les chambres d’hôtes, avec notamment un régime simplifié pour les autoentrepreneurs.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - -->
 
 ## II. Les modifications de l’Assemblée nationale
 
@@ -1439,7 +1382,6 @@ Notons que le rapporteur de l’Assemblée nationale a exprimé le souhait que l
 On peut regretter que les députés n’aient pas suivi les sénateurs dans leur volonté, inscrite dès l’origine dans le texte du projet de loi, de permettre aux autoentrepreneurs d’échapper au régime de déclaration préalable obligatoire auprès du maire : le but des CFE est bien d’alléger les autoentrepreneurs du maximum de contraintes administratives pour leur permettre de consacrer tout leur temps à la réussite économique de leur entreprise. Toutefois, la déclaration n’est pas une tâche insurmontable et reste relativement simple, d’autant qu’elle peut être effectuée à l’aide d’un formulaire CERFA disponible sur internet.
 
 <!-- p. 61 -->
-<!-- entete-page: - 61 - -->
 
 Votre rapporteure est cependant attachée à ce que les maires soient bien informés de l’offre touristique de leur commune. L’extension aux meublés de tourisme du régime de déclaration obligatoire, proposé par le Sénat, est demeurée dans le projet de loi à l’issue de sa première lecture à l’Assemblée nationale. La navette ayant ainsi permis d’aboutir à une solution équilibrée, votre rapporteure a proposé à votre commission d’adopter le présent article conforme.
 
@@ -1460,7 +1402,6 @@ Commentaire : cet article dispense les exploitants d’hébergement touristique 
 Cet article visait initialement à effectuer une simplification réclamée par les professionnels en n’obligeant plus les exploitants d’hébergements touristiques servant des boissons non alcoolisées à être titulaires d’une licence I (obtenue sur simple déclaration à l’autorité administrative) pour pouvoir fournir à leurs clients de telles boissons de manière accessoire à une prestation d’hébergement, typiquement dans le cadre d’un petit-déjeuner. Cette mesure, prévue au I et au II de l’article, a fait l’objet d’un consensus large et n’a pas été modifiée en première lecture, ni au Sénat, ni à l’Assemblée nationale.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - -->
 
 Le Sénat a enrichi cet article d’un III portant simplification, au bénéfice des exploitants de chambres d’hôtes couplées avec tables d’hôtes, du régime de formation imposée par l’article L. 3332-1-1 du code de la santé publique (CSP) aux exploitants de débits de boisson sur place ou à emporter ainsi qu’aux restaurateurs. S’interrogeant sur l’opportunité d’imposer une obligation strictement identique pour les tenanciers d’un débit de boisson pourvu d’une licence de 4ème catégorie (qui permet de servir tous types de boissons alcoolisées) et pour les exploitants d’une chambre d’hôtes faisant aussi table d’hôtes, qui ne paraissent pas vraiment avoir le même rapport à leurs clients, votre rapporteure avait proposé que tout en restant obligatoire, cette formation, qui dure actuellement trois jours, soit adaptée aux droits et obligations propres à l’activité de chambres et de tables d’hôtes.
 
@@ -1477,7 +1418,6 @@ Par ailleurs, elle a ajouté un IV visant à compléter l’article L. 3332-11 d
 Il existe environ 60 000 débits de boissons sur le territoire national. Dans sa rédaction actuelle, l’article L. 3332-11 du CSP ne permet les transferts de licences que dans le cadre du même département. Un tel transfert doit être autorisé par le préfet, après avis des maires des communes de départ et d’accueil. Il n’est pas possible de transférer un débit de boissons à consommer sur place disposant d’une licence de 4ème catégorie lorsque celui-ci est le dernier à subsister sur la commune.
 
 <!-- p. 63 -->
-<!-- entete-page: - 63 - -->
 
 Estimant que la restriction départementale à la mobilité des licences était susceptible de favoriser la constitution de rentes de situation notamment dans des départements touristiques sous-dotés, dans lesquels ne pourraient pas venir travailler des cafetiers des départements voisins, le rapporteur de la commission des affaires économiques de l’Assemblée nationale lui a proposé de faire sauter cette limite départementale. La nouvelle possibilité de transfert est toutefois assortie de deux garde-fous :
 
@@ -1498,7 +1438,6 @@ En ce qui concerne la possibilité de transférer des licences de débit de bois
 Le texte issu des travaux de l’Assemblée nationale encadre le rétablissement de cette possibilité de transfert hors du cadre départemental de garanties fortes en maintenant la faculté pour le préfet d’autoriser ou non le transfert. Le texte ne dit cependant pas quel est le préfet compétent : celui du département de départ du débit de boissons ou celui du département d’accueil ? Dans le silence du texte, c’est une décision conjointe des deux préfets, également concernés, qui pourrait être requise. En tout état de cause, l’Etat sera à même de maîtriser les quantités de licences distribuées dans les départements.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - -->
 
 Par ailleurs, le texte précise que ces transferts ne pourront intervenir que dans des cas correspondant à des critères fixés par décret. C’est un garde-fou important mais on peut regretter que la rédaction adoptée par l’Assemblée nationale ne soit pas plus précise, notamment quant aux objectifs que doit poursuivre le décret. Si l’intention du Gouvernement est d’accroître l’offre dans les zones touristiques, il conviendrait qu’elle soit affirmée durant les débats de deuxième lecture. Il appartiendra ensuite au pouvoir réglementaire de fixer des critères en ce sens. A cet égard, on observera que l’article R. 3332-10 du CSP précisait avant la loi de 2007 qu’un transfert ne pouvait avoir lieu que dans un « hôtel classé de tourisme dans une catégorie égale ou supérieure à deux étoiles, sous réserve que les locaux dans lesquels le débit sera exploité n’ouvrent pas directement sur l’extérieur et qu’aucune publicité locale, sous quelque forme que ce soit, ne le signale ». Cette rédaction pourrait être reprise dans le nouveau décret.
 
@@ -1523,7 +1462,6 @@ Cet article a fait l’objet au Sénat en première lecture de modifications ré
 Outre une rectification de son IV visant à corriger une erreur matérielle, l’Assemblée nationale en a supprimé le V, lequel procédait, à l’article L. 3132-25 du code du travail, à une coordination résultant de la réforme du classement des communes touristiques (substitution de la formule générique « stations classées de tourisme » aux diverses formules spécialisées telles que, en l’espèce, « stations thermales »). Or, cet article L. 3132-25 ouvre aux établissements commerciaux situés dans ces stations la possibilité de donner par roulement le repos hebdomadaire pour tout ou partie du personnel pendant la ou les périodes d’activités touristiques et il devrait être totalement réécrit prochainement traitée dans le cadre de la discussion de la proposition de loi sur le travail dominical1. L’examen de cette proposition de loi figurant au programme de la session extraordinaire du mois de juillet 2009, la suppression de coordination du V du présent article peut se comprendre, nonobstant l’opinion qu’on peut avoir sur la légitimité de réformer la législation sur le travail dominical.
 
 <!-- p. 65 -->
-<!-- entete-page: - 65 - -->
 
 C’est pourquoi votre rapporteure a proposé à votre commission d’adopter cet article conforme.
 
@@ -1546,7 +1484,6 @@ Les casinos attirent dans les communes qui en sont pourvues une quantité import
 [^1]: 1 Proposition de loi réaffirmant le principe du repos dominical et visant à adapter les dérogations à ce principe dans les communes et zones touristiques et thermales ainsi que dans certaines grandes agglomérations pour les salariés volontaires (n° 1685, XIIIème législature), déposée par M. Richard Mallié, député, et plusieurs de ses collègues le 19 mai 2009.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - -->
 
 De nature progressive, ce prélèvement est assis sur le produit brut des jeux, diminué d’un abattement général de 25 % ainsi que de divers autres abattements spécifiques. Il est institué au profit de l’Etat qui en reverse 10 % du produit à la Société nationale de sauvetage en mer et 10 % à la commune siège du casino. Les communes ou les EPCI qui exercent la compétence tourisme peuvent en outre instituer une taxe assise sur la même assiette, dont le taux ne peut pas dépasser 15 %.
 
@@ -1569,7 +1506,6 @@ D’après les informations fournies à votre rapporteure, des recours juridicti
 Il y a donc urgence à sécuriser le recouvrement de ce prélèvement en validant les modalités de recouvrement jusqu’ici en vigueur et en lui donnant une base légale désormais incontestable. L’enjeu pour les finances publiques est considérable puisqu’il s’élèverait même à 4,5 milliards d’euros si venaient à être contestés les prélèvements effectués sur les trois dernières années.
 
 <!-- p. 67 -->
-<!-- entete-page: - 67 - -->
 
 C’est à cette sécurisation que procède l’article 13 bis, que votre rapporteure a proposé à votre commission d’adopter conforme.
 
@@ -1596,7 +1532,6 @@ Commentaire : introduit par amendement du Gouvernement à l’Assemblée nationa
 Si les formules juridiques permettant la construction de grandes enceintes sportives sont nombreuses, elles ne répondent cependant pas toujours pleinement aux attentes des clubs sportifs et des collectivités territoriales, qui rencontrent parfois des difficultés à voir aboutir leurs projets.
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - -->
 
 ## 1. La convention d’occupation du domaine public
 
@@ -1627,7 +1562,6 @@ Le contrat de délégation du service public (DSP) confie la gestion d’un serv
 [^1]: 1 Avis n° 92 (2007-2008) de MM. Bernard Murat et Pierre Martin, fait au nom de la commission des affaires culturelles du Sénat, déposé le 22 novembre 2007.
 
 <!-- p. 69 -->
-<!-- entete-page: - 69 - -->
 
 La concession de service public est en effet un contrat qui charge un particulier ou une société d’exécuter un ouvrage public ou d’assurer un service public à ses frais, avec le droit de percevoir des redevances sur les usagers de l’ouvrage ou sur ceux qui bénéficient du service public. La durée du contrat de concession doit être calculée en fonction du temps nécessaire au club pour amortir l’ouvrage qu’il a construit.
 
@@ -1648,7 +1582,6 @@ Le contrat de partenariat, appelé couramment « partenariat public-privé » (P
 [^1]: 1 I de l’article 21 de la loi n° 2009-179 du 17 février 2009 pour l’accélération des programmes de construction et d’investissements publics et privés.
 
 <!-- p. 70 -->
-<!-- entete-page: - 70 - -->
 
 ## 5. Le financement privé
 
@@ -1673,7 +1606,6 @@ Aux termes du I de l’article, elles devront répondre aux caractéristiques al
 [^1]: 1 Cette notion est en pratique bien connue du monde sportif parce qu’elle détermine a contrario la compétence de l’Agence française de lutte contre le dopage qui, en application de l’article L. 232-5 du code du sport, ne peut diligenter des contrôles de son propre chef que dans les compétitions qui ne sont pas internationales.
 
 <!-- p. 71 -->
-<!-- entete-page: - 71 - -->
 
 - soit être « destinées1 à recevoir, à titre habituel, des manifestations sportives organisées par une fédération sportive délégataire au sens de l’article L. 131-14 du code du sport ou par une ligue professionnelle au sens de l’article L. 132-1 » du même code. Si la différence entre les notions de compétitions et manifestations sportives est difficile à définir juridiquement2, il est clair que les spectacles qui ne sont pas régis par le code du sport (corridas, courses de lévriers, etc.) sont exclus du dispositif. Le souhait de l’Assemblée nationale est de viser les compétitions (tournois ou championnats) officielles comme par exemple le championnat de France de Ligue 1 en football ou la Ligue Magnus en hockey, ou encore le championnat de France de cyclisme sur piste. Les compétitions organisées par les ligues professionnelles sont en général les championnats des sports concernés : votre rapporteure précise à cet égard qu’à sa connaissance, des ligues professionnelles ont aujourd’hui été mises en place en football, rugby, basketball, handball, volleyball, et athlétisme.
 
@@ -1686,7 +1618,6 @@ Au vu des informations communiquées à votre rapporteure, il est cependant rais
 [^1]: 1 Les enceintes figurant sur la liste des enceintes d’intérêt général pourront ainsi être achevées ou être seulement à l’état de projet. 2 Voir Droit du sport - Fréderic Buy, Jean-Michel Marmayou, Didier Poracchia, Fabrice Rizzo - LGDJ, 2006, p. 4. 3 Au vu des critères imposés par la Fédération internationale de natation, la France ne peut pas aujourd’hui organiser les Mondiaux de cette discipline.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - -->
 
 ## b. Les équipements connexes
 
@@ -1709,7 +1640,6 @@ Votre rapporteure, consciente de l’intérêt de cette disposition, issue d’u
 - il n’est pas prévu que la commune sur laquelle l’enceinte sportive est implantée soit consultée, alors même qu’elle est concernée au premier chef par l’installation du stade. Il est néanmoins vraisemblable que ladite commune dispose d’outils locaux permettant d’encadrer la construction d’infrastructures sportives ;
 
 <!-- p. 73 -->
-<!-- entete-page: - 73 - -->
 
 - bien que pouvant en pratique être directement concernées par un projet de construction d’enceintes sportives (existence d’une gare ferroviaire, passage de voitures les jours de matchs…), certaines communes qui ne sont pas riveraines de la commune sur laquelle les installations sont implantées ne pourront pas figurer sur la liste établie par le préfet ;
 
@@ -1734,7 +1664,6 @@ Le développement du sport est ainsi indéniablement considéré comme relevant 
 [^1]: 1 CE, 20 juillet. 1971, Ville de Sochaux. 2 CE, 1er février 1980, Bodin et Marzat. 3 CE, 29 novembre 1978, Epoux Nielle. 4 CE, 29 juillet 1994, Ricard. 5 CE, 1er mars 1995, Locuty.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - -->
 
 Si, au vu de ces éléments, on pourrait penser que la disposition est superflue, votre rapporteure estime néanmoins qu’elle confère une sécurité juridique accrue et indispensable à la construction de nouvelles enceintes.
 
@@ -1757,7 +1686,6 @@ Parmi les cinq championnats majeurs de football en Europe, la France dispose en 
 - d’autre part, de stades dont la qualité d’accueil et la fonctionnalité n’est pas suffisante. Dans les années 1990, le stade est devenu un lieu non plus seulement destiné à l’accueil d’une compétition sportive hebdomadaire (ou le plus souvent bimensuelle en raison de l’alternance des matchs à domicile et à l’extérieur), mais aussi susceptible d’accueillir des spectacles sportifs ou musicaux et des congrès ou conventions. Les nouveaux stades allemands ou portugais offrent à cet égard toutes les prestations possibles en matière de fonctionnalités en permettant l’organisation de matchs de football et de rugby, de concerts, d’opéras, ainsi que de multiples conférences dans les annexes des stades, ce qui n’est pas le cas en France. Les conditions de confort et de sécurité comme la mise place d’espaces de réception (loges et sièges premiers) améliorent en outre largement leur rentabilité, la recette moyenne par spectateur s’élevant à 16 euros en France, contre respectivement 22, 24, 33 et 51 euros en Italie, Allemagne, Espagne et Angleterre.
 
 <!-- p. 75 -->
-<!-- entete-page: - 75 - -->
 
 Par ailleurs, force est de constater que la France dispose d’un déficit d’infrastructures dans de nombreuses disciplines comme la natation ou le basketball, où elle perd peu à peu sa capacité à organiser et recevoir de grandes compétitions. La déclaration d’intérêt général des enceintes sportives, outre son caractère symbolique, constitue à cet égard une innovation pertinente qui favorisera l’implantation harmonieuse des stades dans leurs milieux géographiques et économiques.
 
@@ -1768,7 +1696,6 @@ Telles sont les différentes raisons pour lesquelles votre rapporteure a propos�
 Votre commission a adopté cet article sans modification.
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - -->
 
 Article 13 quater (Chapitre IV [nouveau] du titre Ier du livre III du code du tourisme
 
@@ -1793,7 +1720,6 @@ Les députés ont envisagé dans un premier temps d’introduire dans la loi, af
 L’Assemblée nationale a donc adopté un dispositif qui tend vers l’homogénéisation tout en laissant des marges d’appréciation aux préfets. Le nouvel article L. 314-1 du code du tourisme, figurant dans un nouveau chapitre du même code, prévoit ainsi la prise d’un décret pour fixer les règles relatives aux heures de fermeture des discothèques (qui sont en même temps débit de boissons) : c’est dans le cadre de ce décret que les préfets disposeront de marges de manœuvre. Les députés ont également précisé que ce décret pourra prévoir une plage horaire minimale précédant la fermeture de l’établissement pendant laquelle la vente d’alcool sera interdite. Ce dispositif vise à lutter contre les phénomènes massifs de consommation d’alcool dans ces lieux.
 
 <!-- p. 77 -->
-<!-- entete-page: - 77 - -->
 
 ## III. La position de votre commission
 
@@ -1818,7 +1744,6 @@ A ce chapitre qui comprenait initialement un seul article 14 portant réforme du
 [^1]: 1 En effet, le taux d’alcoolémie ne commence à baisser qu’une heure après l’absorption de la boisson alcoolisée et, en l’absence de nouvelle consommation d’alcool, il ne diminue que de 0,15 gramme par heure. Un consommateur dont l’alcoolémie est de 0,75 gramme mettra donc six heures avant d’avoir complètement éliminé l’alcool de son sang, et un peu moins de trois heures avant de passer sous le seuil des 0,5 gramme constituant la limite de l’infraction à la conduite d’un véhicule automobile.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - -->
 
 Article 14 (Chapitre Ier du titre Ier du livre IV du code du tourisme)
 
@@ -1839,7 +1764,6 @@ Les chèques-vacances s’adressent en effet à deux types de publics :
 Le succès des chèques-vacances est indéniable : avec 7,5 millions d’utilisateurs annuels (dont 3 millions de porteurs des chèques, les autres étant des ayants-droit), un montant des chèques émis de 1,2 milliard d’euros par an et 160 000 points d’accueil1 qui les acceptent sur le territoire français, ils ont largement contribué à solvabiliser la demande de services touristiques.
 
 <!-- p. 79 -->
-<!-- entete-page: - 79 - -->
 
 Le projet de loi examiné au Sénat en première lecture visait à favoriser le développement des chèques-vacances en direction principalement des salariés des petites et moyennes entreprises, qui seraient seulement 30 000 aujourd’hui à bénéficier de ce dispositif, à travers trois séries de mesures :
 
@@ -1864,7 +1788,6 @@ Même si son économie générale n’a pas été bouleversée, l’article 14 a
 [^1]: 1 Chiffres 2008 tirés du rapport d’activité de l’ANCV, téléchargeable sur le site : www.ancv.com.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - -->
 
 - elle a ajouté un 4° bis (nouveau) afin de compléter l’article L. 411-9 pour préciser qu’en cas de redressement de cotisation sociale ayant pour origine la mauvaise application de l’exonération de charges prévue par cet article du code du tourisme, ce redressement ne pourrait porter que sur la fraction de cotisations indûment exonérées ou réduites, sauf cas de mauvaise foi ;
 
@@ -1881,7 +1804,6 @@ Les autres dispositions du texte visant à diffuser les chèques-vacances dans l
 L’exonération de CSG et de CRDS, pourtant adoptée en commission, a donc été rejetée en séance publique par l’Assemblée nationale.
 
 <!-- p. 81 -->
-<!-- entete-page: - 81 - -->
 
 ## III. La position de votre commission
 
@@ -1902,7 +1824,6 @@ Article 14 bis
 A l’initiative de M. Michel  Bouvard, l’Assemblée nationale a adopté cet article additionnel demandant au Gouvernement de déposer sur le bureau de l’Assemblée nationale et du Sénat, deux ans après l’entrée en vigueur de la loi, un rapport faisant le point sur le taux de pénétration des chèques-vacances dans les PME et permettant notamment de s’assurer que l’objectif de 500 000 bénéficiaires dans ces entreprises ait été atteint.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - -->
 
 La multiplication de rapports spécifiques du Gouvernement au Parlement n’est certes pas souhaitable car :
 
@@ -1929,7 +1850,6 @@ Ce chapitre comprend quatre articles, dont seuls deux subsistent à l’issue de
 [^1]: 1 Voir supra, commentaire sur l’article 14.
 
 <!-- p. 83 -->
-<!-- entete-page: - 83 - -->
 
 - l’Assemblée nationale ayant achevé cette transposition, l’article 15 bis qui renvoyait le complément de celle-ci à une ordonnance n’a plus lieu d’être et a été supprimé ;
 
@@ -1954,7 +1874,6 @@ Le texte de cet article avait été largement modifié par le Sénat en premièr
 - au 1° du I, votre commission avait complété les modifications à l’article 13 de la loi n° 86-18 du 6 janvier 1986 proposées dans le projet de loi initial pour assurer une meilleure information des associés (possibilité pour tout associé de demander communication à tout moment de la liste des noms et adresses des autres associés, ainsi que de la répartition des parts sociales et droits de jouissance qui y sont attachés) par la communication des comptes sociaux dans les quinze jours précédent une Assemblée générale : il s’agit d’une parade aux difficultés que peuvent rencontrer les associés pour mener une action collective efficace ;
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - -->
 
 - en plus des deux cas de figure déjà prévus par l’article 19-1 nouvellement inséré dans la loi de 1986 par le 2° du I du texte initial du présent article et qui tendaient à permettre à un associé de se retirer de la société, totalement ou partiellement, sur décision unanime des autres associés ou pour justes motifs par une décision de justice, votre commission avait adopté une troisième exception permettant à l’associé de se retirer de plein droit lorsque les parts ou actions qu’il détenait avaient été transmises par succession ;
 
@@ -1969,7 +1888,6 @@ Les députés ont assez substantiellement remanié le dispositif voté au Sénat
 Par ailleurs, elle a supprimé en commission, avec l’avis favorable du Gouvernement, la disposition introduite par le Sénat au 2° du I pour permettre à un associé ayant reçu ses parts par héritage de se retirer de la société de plein droit. Elle n’a pas abandonné pour autant l’idée avancée au Sénat de faciliter le retrait des associés ayant non pas acheté eux-mêmes des parts mais en ayant hérité, en indiquant que parmi les justes motifs auxquels peut se référer le juge pour autoriser le retrait figurera désormais le fait que les parts ou actions détenues par l’associé dans le capital social de la société lui ont été transmises par succession. Pour éviter que l’associé ayant hérité de telles parts ou actions invoque ce motif de manière abusive, notamment après avoir profité pendant quelques années de la jouissance d’un immeuble à temps partagé et souhaitant pour des raisons de convenance personnelle s’en désengager, l’Assemblée nationale a limité à deux ans la durée pendant laquelle l’héritage pourrait être utilement invoqué devant le juge comme juste motif de retrait.
 
 <!-- p. 85 -->
-<!-- entete-page: - 85 - -->
 
 Ainsi, l’héritier ne pourra donc plus se retirer qu’en invoquant devant le juge que le fait d’avoir hérité de ses parts constitue un « juste motif » de retrait. On pouvait en effet estimer qu’en ouvrant la possibilité à un retrait de plein droit, la loi déséquilibrerait les droits des différents associés, le départ massif de certains d’entre eux ayant pour conséquences d’alourdir les charges devant être supportées par un nombre plus réduit de sociétaires.
 
@@ -1986,7 +1904,6 @@ Toutefois, pour permettre aux opérateurs et associés de s’adapter à la nouv
 Votre rapporteure salue le travail réalisé à l’Assemblée nationale sur cet article. Elle souligne que la faculté de retrait des associés n’existe pas aujourd’hui pour les sociétés d’attribution d’immeubles en jouissance à temps partagé, en dehors du cas où le retrait est accepté à l’unanimité des associés. En ouvrant la possibilité d’un retrait pour juste motif prononcé par le juge, et en indiquant expressément que constituent un tel motif la transmission des parts ou actions par succession ainsi que la fermeture ou l’inaccessibilité de la station ou de l’ensemble immobilier, le texte issu des travaux de l’Assemblée nationale présente une avancée pour le consommateur. C’est la raison pour laquelle elle a donné un avis défavorable à un amendement déposé par M. Jean-Pierre Sueur et les membres du groupe socialiste et apparentés visant à rétablir la possibilité pour un héritier de se retirer de droit du capital social de la société.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - -->
 
 Votre rapporteure salue également la transposition complète de la directive qui a pu intervenir dans les six mois de son adoption. Une telle célérité du législateur n’est pas si fréquente et mérite qu’on s’y attarde. Le Sénat s’était attaché à insérer au plus vite dans le droit national les dispositions les plus importantes de la directive : celles définissant le champ d’application du temps partagé, celles étendant le délai de rétractation à quatorze jours, celles sur l’échelonnement des paiements.
 
@@ -2003,7 +1920,6 @@ Article 15 bis (supprimé)
 Inséré au Sénat à l’initiative du Gouvernement pour permettre, au-delà des mesures les plus emblématiques de la directive insérées sous l’article 15 par un amendement de votre rapporteure examiné en séance publique, la transposition complète de la directive 2008/122/CE du Parlement et du Conseil, du 14 janvier
 
 <!-- p. 87 -->
-<!-- entete-page: - 87 - -->
 
 2009, relative à la protection du consommateur en ce qui concerne certains aspects des contrats d’utilisation de biens à temps partagé, des contrats de produits de vacances à long terme et des contrats de revente et d’échange, cet article d’habilitation à légiférer par ordonnance autorisait aussi le Gouvernement à prendre les mesures d’adaptation de la législation à cette transposition, y compris, le cas échéant, celles nécessaires pour rendre les dispositions applicables aux collectivités d’outre-mer.
 
@@ -2026,7 +1942,6 @@ En première lecture, le Sénat avait adopté un amendement de M. Didier Guillau
 L’Assemblée nationale a adopté un amendement insérant un article 8 bis (nouveau) qui, tout en visant le même objet, précise également que ce rapport
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - -->
 
 ## devra évaluer le risque de disparition de ces petits hôtels et l’opportunité de reporter dans le temps l’obligation de mise aux normes qui leur est imposée.
 
@@ -2051,7 +1966,6 @@ Article 18 (Articles 5, 8, 9, 12 et 37 de la loi n° 82-1153 du 30 décembre 198
 Commentaire : cet article, introduit par l’Assemblée nationale, rétablit le statut de transporteurs de marchandises pour les déménageurs professionnels tout en permettant que le délai pour porter réclamation après un déménagement ne soit pas limité à trois jours, comme dans le droit commun du transport de marchandises.
 
 <!-- p. 89 -->
-<!-- entete-page: - 89 - -->
 
 ## I. Le droit existant
 
@@ -2072,7 +1986,6 @@ Le I de cet article rétablit ainsi les articles 5, 8, 9, 12 et 37 de la loi n°
 Son II complète quant à lui l’article L. 133-3 du code de commerce qui prévoit que « la réception des objets transportés éteint toute action contre le voiturier pour avarie ou perte partielle si dans les trois jours, non compris les jours fériés, qui suivent celui de cette réception, le destinataire n’a pas notifié au voiturier, par acte extrajudiciaire ou par lettre recommandée, sa protestation motivée ». Une exception à cette règle est donc introduite pour les prestations de déménagement, permettant ainsi que la réclamation puisse être valablement adressée au-delà de ce délai.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - -->
 
 Cependant une question demeure : quel serait le délai de forclusion du client du déménageur pour présenter une réclamation motivée ? Il ne paraît pas sain de laisser la possibilité de réclamation indéfiniment ouverte, ce qui serait source d’insécurité juridique pour le déménageur, qui n’a plus aucun contrôle sur la chose livrée.
 
@@ -2097,7 +2010,6 @@ Or, le réseau des CCI a engagé une profonde réflexion sur sa réforme. En par
 [^1]: 1 Article L. 713-1 du code de commerce. 2 Article L. 713-6 du même code. 3 Article L. 713-17 du même code.
 
 <!-- p. 91 -->
-<!-- entete-page: - 91 - -->
 
 Cette réforme nécessite une adaptation des dispositions législatives et réglementaires actuellement en vigueur. D’après les informations communiquées à votre rapporteure, le Gouvernement prépare un projet de loi portant réforme du réseau consulaire, qui devrait être présenté au Parlement dans les meilleurs délais, ainsi qu’un décret en Conseil d’État qui doit suivre l’adoption de ce texte pour préciser l’organisation du nouveau système électoral. L’ensemble de la réforme devrait être menée à bien d’ici la fin de l’année 2010.
 
@@ -2118,12 +2030,10 @@ Votre commission a adopté cet article sans modification.
 # * *
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - -->
 
 Réunie le mercredi 1er juillet 2009 sous la présidence de M. Jean-Paul Emorine, président, et en présence de M. Hervé Novelli, secrétaire d’Etat chargé du commerce, de l’artisanat, des petites et moyennes entreprises, du tourisme, des services et de la consommation, la commission de l’économie, du développement durable et de l’aménagement du territoire, sur la proposition de sa rapporteure, Mme Bariza Khiari, a adopté le présent texte sans modification.
 
 <!-- p. 93 -->
-<!-- entete-page: - 93 - -->
 
 # AMENDEMENTS NON ADOPTÉS PAR LA COMMISSION OU RETIRÉS
 
@@ -2156,7 +2066,6 @@ Après le 4ème alinéa du présent article, rétablir un alinéa dans la rédac
 Un même organisme évaluateur ne peut contrôler plus de deux fois successivement un même établissement.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - -->
 
 Article 9
 
@@ -2189,7 +2098,6 @@ Lors de la signature du bail commercial, les exploitants de résidence du touris
 Cette garantie doit résulter de l’engagement d’un organisme de garantie collective, d’un établissement de crédit ou d’une entreprise d’assurance établis sur le territoire d’un État membre de la Communauté européenne ou d’un autre État partie à l’accord sur l’Espace économique européen.
 
 <!-- p. 95 -->
-<!-- entete-page: - 95 - -->
 
 Article additionnel après l’article 9 sexies
 
@@ -2218,7 +2126,6 @@ Avant l’article 10 bis A, insérer un article additionnel ainsi rédigé :
 La réduction du taux de taxe sur la valeur ajoutée dans le secteur de la restauration ne s’applique qu’à compter de la signature d’un accord de branche entre les partenaires sociaux sur la formation, les salaires et l’emploi des travailleurs permanents et saisonniers.
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - -->
 
 Article 14
 
@@ -2245,7 +2152,6 @@ A la fin du texte proposé pour l’article L. 121-64, rétablir une section add
 …« Le consommateur dispose d’un délai de quatorze jours francs pour se rétracter d’un des contrats visés à l’article L. 121-61, sans avoir à indiquer de motifs. Il dispose de ce droit à compter du jour de la conclusion du contrat ou du jour de la réception du contrat, si cette réception est postérieure au jour de la conclusion dudit contrat, sans indemnités ni frais. »
 
 <!-- p. 97 -->
-<!-- entete-page: - 97 - -->
 
 # LISTE DES PERSONNES AUDITIONNÉES PAR LA RAPPORTEURE
 
@@ -2294,7 +2200,6 @@ Weekendtour.fr
 ## Mme Marylène Mourlevat, attachée de presse
 
 <!-- p. 99 -->
-<!-- entete-page: — 99 — -->
 
 ## TABLEAU COMPARATIF
 
@@ -2407,10 +2312,8 @@ Weekendtour.fr
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: — 102 — -->
 
 <!-- p. 103 -->
-<!-- entete-page: — 103 — -->
 
 <!-- tableau id=p103-t082 pages=103-104 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Texte adopté par | Propositions |
@@ -2477,10 +2380,8 @@ Weekendtour.fr
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: — 104 — -->
 
 <!-- p. 105 -->
-<!-- entete-page: — 105 — -->
 
 <!-- tableau id=p105-t082 pages=105-106 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -2564,10 +2465,8 @@ Weekendtour.fr
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: — 106 — -->
 
 <!-- p. 107 -->
-<!-- entete-page: — 107 — -->
 
 <!-- tableau id=p107-t082 pages=107-108 -->
 | Texte du projet de loi |  | Texte adopté | Texte adopté par | Propositions |
@@ -2635,10 +2534,8 @@ Weekendtour.fr
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: — 108 — -->
 
 <!-- p. 109 -->
-<!-- entete-page: — 109 — -->
 
 <!-- tableau id=p109-t082 pages=109-111 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -2717,10 +2614,8 @@ Weekendtour.fr
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: — 111 — -->
 
 <!-- p. 112 -->
-<!-- entete-page: — 112 — -->
 
 Texte du projet de loi
 
@@ -2765,7 +2660,6 @@ spécialement affectée au remboursement des fonds reçus au titre des forfaits 
 Alinéa sans modification
 
 <!-- p. 113 -->
-<!-- entete-page: — 113 — -->
 
 <!-- tableau id=p113-t082 pages=113-127 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3171,10 +3065,8 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: — 127 — -->
 
 <!-- p. 128 -->
-<!-- entete-page: — 128 — -->
 
 <!-- tableau id=p128-t082 pages=128 -->
 | Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
@@ -3204,7 +3096,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: — 129 — -->
 
 <!-- tableau id=p129-t082 pages=129-131 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3282,10 +3173,8 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: — 131 — -->
 
 <!-- p. 132 -->
-<!-- entete-page: — 132 — -->
 
 <!-- tableau id=p132-t082 pages=132 -->
 | Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
@@ -3313,7 +3202,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: — 133 — -->
 
 <!-- tableau id=p133-t082 pages=133 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3353,7 +3241,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: — 134 — -->
 
 <!-- tableau id=p134-t082 pages=134 -->
 | Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
@@ -3381,7 +3268,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: — 135 — -->
 
 <!-- tableau id=p135-t082 pages=135-139 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3531,10 +3417,8 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: — 139 — -->
 
 <!-- p. 140 -->
-<!-- entete-page: — 140 — -->
 
 <!-- tableau id=p140-t082 pages=140 -->
 |  | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3557,7 +3441,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: — 141 — -->
 
 <!-- tableau id=p141-t082 pages=141 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3574,7 +3457,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 142 -->
-<!-- entete-page: — 142 — -->
 
 <!-- tableau id=p142-t082 pages=142 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Proposi |
@@ -3606,7 +3488,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: — 143 — -->
 
 <!-- tableau id=p143-t082 pages=143 -->
 | Texte du projet de loi | + | Texte adopté | Texte adopté par | Propositions |
@@ -3634,7 +3515,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: — 144 — -->
 
 <!-- tableau id=p144-t082 pages=144-149 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3731,10 +3611,8 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: — 149 — -->
 
 <!-- p. 150 -->
-<!-- entete-page: — 150 — -->
 
 <!-- tableau id=p150-t082 pages=150 -->
 | Texte du projet de loi | Texte du projet de loi |  | Texte adopté | Texte adopté |  | Texte adopté par | Propositions |
@@ -3759,7 +3637,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: — 151 — -->
 
 <!-- tableau id=p151-t082 pages=151-152 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3789,10 +3666,8 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: — 152 — -->
 
 <!-- p. 153 -->
-<!-- entete-page: — 153 — -->
 
 <!-- tableau id=p153-t082 pages=153 -->
 | Texte du projet de loi | Texte du projet de loi | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3827,7 +3702,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 154 -->
-<!-- entete-page: — 154 — -->
 
 <!-- tableau id=p154-t082 pages=154 -->
 | Texte du projet de loi | Texte du projet de loi |  | Texte adopté | Texte adopté par | Texte adopté par | Propositions |
@@ -3852,7 +3726,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: — 155 — -->
 
 <!-- tableau id=p155-t082 pages=155-162 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -3996,10 +3869,8 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: — 162 — -->
 
 <!-- p. 163 -->
-<!-- entete-page: — 163 — -->
 
 <!-- tableau id=p163-t082 pages=163 -->
 | Texte du projet de loi | + |  | Texte adopté | Texte adopté par | Propositions |
@@ -4031,7 +3902,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: — 164 — -->
 
 <!-- tableau id=p164-t082 pages=164-183 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -4260,7 +4130,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: — 183 — -->
 
 <!-- tableau id=p183-t660 pages=183 -->
 - **Titre** : ……………...………………………..………………………………..……………………….………………………….……..
@@ -4271,7 +4140,6 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: — 184 — -->
 
 <!-- tableau id=p184-t082 pages=184-187 -->
 | Texte du projet de loi | Texte adopté | Texte adopté par | Propositions |
@@ -4313,4 +4181,3 @@ Alinéa sans modification
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: — 187 — -->

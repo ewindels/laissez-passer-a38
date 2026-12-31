@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2007
 
@@ -78,7 +77,6 @@ Le rapport annuel de performances qui regroupe - Le bilan stratégique du progra
 # ÉTATS RÉCAPITULATIFS
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS Mission Remboursements et dégrèvements 7 -->
 
 ### RÉCAPITULATIONS DES CRÉDITS DE LA MISSION
 
@@ -104,7 +102,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Remboursements et dégrèvements Mission RÉCAPITULATIONS DES CRÉDITS PLR 2007 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -136,7 +133,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2007 RÉCAPITULATIONS DES CRÉDITS Mission Remboursements et dégrèvements 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -165,7 +161,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 # PROGRAMME 200
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 11 -->
 
 ### PROGRAMME 200
 
@@ -182,7 +177,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -201,7 +195,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 - INDICATEUR 1.2 : Taux de réclamations contentieuses en matière d’IR traitées dans le délai d’un mois.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 13 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -300,10 +293,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 15 -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -397,10 +388,8 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 200 19 -->
 
 <!-- tableau id=p019-t237 pages=19 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -421,7 +410,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 (*) y.c. FDC et ADP
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -442,7 +430,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts d’É
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2007 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 21 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -472,7 +459,6 @@ Action n°04 (62,83%)
 Action n°05 (9,95%)
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -489,7 +475,6 @@ ACTION n° 04 : Taxe sur la valeur ajoutée
 ACTION n° 05 : Autres produits directs indirects et divers
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 200 23 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -522,7 +507,6 @@ Commentaires techniques : Exprimé en taux, cet indicateur mesure le pourcentage
 Les réalisations des indicateurs de performance du programme « Remboursements et dégrèvements d’impôts d’État » sont supérieures aux niveaux cibles inscrits dans le projet annuel de performances (PAP). Pour ce qui est de l’indicateur portant sur la célérité de remboursement des crédits de TVA non imputables et de restitutions d’impôt sur les sociétés (indicateur n° 1), la DGI s’est engagée depuis plusieurs années dans une démarche résolue d’accélération de ses délais de traitement pour faire bénéficier les usagers de leurs droits le plus rapidement possible. L’objectif prioritaire de traiter, dans un délai inférieur ou égal à 30 jours, 80 % des demandes de remboursements de crédits de TVA et des restitutions d’acomptes ou de trop-versé d’impôt sur les sociétés est réaffirmé, compte tenu des enjeux de trésorerie pour les entreprises. Le processus de traitement des demandes de remboursement de crédit TVA poursuit toutefois un double objectif qui est, d’un part, de permettre aux usagers de bénéficier de leurs droits dans les meilleurs délais et, d’autre part, de garantir le bien-fondé des décisions au regard de la législation. Ainsi, le niveau cible de cet indicateur est un point d’équilibre entre ces deux axes et la réalisation de l’indicateur en 2006 et 2007 a vocation à être corrigée lors des exercices suivants afin de se rapprocher d’un point d’équilibre, garant à la fois de la qualité de service et du respect de la législation et donc de l’intégrité budgétaire. Approcher ou atteindre une performance de 100 % serait inapproprié du fait du risque budgétaire que représentent des remboursements insuffisamment contrôlés, dans un contexte où la fraude portée par des demandes de remboursement de crédits de TVA doit être surveillée avec attention. L’objectif de 80 % avait été dépassé en 2006, avec 89,5 % des demandes de remboursement de crédit TVA et d’acomptes ou de trop-versé d’IS remboursés en moins de 30 jours. En 2007, l’indicateur, s’il est toujours au-delà de la cible des 80 %, est très proche de la réalisation de l’année précédente, 90,7 % des demandes ayant été traitées dans le délai de 30 jours. Par ailleurs, à titre d’information, l’ancienneté moyenne des remboursements de TVA remboursés dans un délai strictement supérieur à 30 jours a été de 58,1 jours en 2007. Cette ancienneté moyenne est introduite dans le PAP 2008 du présent programme, comme un indicateur nouveau. Elle n’était pas associée à une cible sur l’exercice 2007. Pour les seules demandes de remboursement de crédit TVA, 90,3 % des remboursements versés en 2007 l’ont été dans un délai inférieur ou égal à 30 jours, ce qui témoigne d’un rééquilibrage favorable des objectifs de qualité de service et de contrôle. En effet, la réalisation de l’indicateur en 2007 est inférieure à celle de 2006 (91,0%) et marque une inflexion dans la tendance observée lors des derniers exercices. S’agissant des restitutions d’IS, 92,5 % des remboursements d’acomptes ou de trop-versé réalisés en 2007 ont été effectués dans un délai inférieur ou égal à 30 jours ; ce pourcentage élevé témoigne de la maîtrise de la procédure de remboursement des excédents par les services. Il est en forte progression par rapport à 2006, exercice sur lequel la réalisation a atteint 81,9 %, et explique la progression de l’indicateur agrégé. La part des remboursements d’excédents d’IS effectuée au-delà du délai de 30 jours semble aujourd’hui incompressible puisqu’elle concerne essentiellement des demandes incomplètes, pour lesquelles les justificatifs manquants sont présentés très tardivement par les redevables. S’agissant de l’indicateur portant sur les réclamations contentieuses relatives à l’impôt sur le revenu (indicateur n° 2), ce résultat, qui traduit le maintien à un niveau élevé du rythme de traitement des demandes par les services, est excellent. Le nombre des affaires qui avait fortement augmenté en 2006, notamment en raison de la mise en œuvre, pour la première fois, de la déclaration préremplie, baisse en 2007, tout en restant à un niveau supérieur à celui de 2005. Le nombre de réclamations contentieuses reçues en matière d’impôt sur le revenu s’inscrit en baisse d’environ 30 000 en 2007, alors qu’il avait augmenté de 265 000 en 2006 pour s’établir à quelques 1,24 million. Le nombre de demandes gracieuses en matière d’impôt sur le revenu baisse d’environ 26 000 en 2007, alors qu’il avait augmenté en 2006 ; il est au final proche de 196 800 en 2007. En 2007, le taux des réclamations contentieuses en matière d’impôt sur le revenu traitées dans le délai d’un mois se maintient à un niveau comparable à celui de 2006 (95,3 % en 2007 après 95,4 % en 2006)
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -590,10 +574,8 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 27 -->
 
 <!-- tableau id=p027-t113 pages=27 lignes="Prévision LFI|Consommation" -->
 | Numéro et intitulé de l’action / sous-action |  | Autorisations d’engagement › Titre 2 Dépenses de personnel (*) | Autorisations d’engagement › Autres titres (*) | Autorisations d’engagement › Total y.c. FDC et ADP | Crédits de paiement › Titre 2 Dépenses de personnel (*) | Crédits de paiement › Autres titres (*) | Crédits de paiement › Total y.c. FDC et ADP |
@@ -631,7 +613,6 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 (*) hors FDC et ADP pour les montants de la LFI
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 <!-- tableau id=p028-t170 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -661,7 +642,6 @@ Les réalisations des indicateurs de performance du programme « Remboursements 
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 29 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -704,7 +684,6 @@ Pour l’exercice 2007, la consommation de crédits de cette action se monte à 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) Programme n° 200 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 En 2007, la consommation de crédits de cette action s’élève à 2 304 392 225 €, alors que l’autorisation d’engagement inscrite en LFI pour 2007 se montait à 2 200 000 000 €. L’écart entre l’estimation et la réalisation, proche de 4,7 %, est faible et inhérent au caractère statistique de cette estimation. ACTION n° 03 : Impôt sur les sociétés
 
@@ -747,7 +726,6 @@ La consommation de crédits de cette action au titre de l’exercice 2007 se mon
 L’autorisation d’engagement inscrite en LFI pour 2007 s’élevait à 41 300 000 000 €. La réalisation de cette action se monte à 42 412 580 526 €. Bien que d’un montant conséquent, il convient de noter que l’écart à la prévision est assez faible (2,7 %) en dépit des nombreux aléas susceptibles d’affecter la consommation de crédits de cette action. La croissance plus robuste que prévue des remboursements de TVA est en premier lieu imputable à un environnement macroéconomique plus favorable qu’anticipé s’agissant des fondamentaux dictant l’évolution de la TVA déductible. De plus, le comportement des entreprises a évolué par rapport à l’exercice antérieur. En effet, on observe une poursuite de la tendance à la hausse de la proportion des entreprises qui choisissent préférentiellement la voie de la demande de remboursement plutôt que celle de l’imputation sur la prochaine échéance. Cette évolution de comportement, sans effet sur les recouvrements nets de TVA et, de par sa nature comportementale, difficile à appréhender dans le cadre de la prévision, trouve sans doute son origine dans les progrès sensibles de qualité de service réalisés par l’administration fiscale au cours des dernières années, notamment en termes de délai. ACTION n° 05 : Autres produits directs indirects et divers
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts d’État (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 200 31 -->
 
 <!-- tableau id=p031-t269 pages=31 -->
 | (y.c. FDC et ADP) | Prévision LFI › Titre 2 | Prévision LFI › Autres titres | Prévision LFI › Total | Réalisation › Titre 2 | Réalisation › Autres titres | Réalisation › Total |
@@ -782,7 +760,6 @@ L’autorisation d’engagement de l’action 05 du programme 200 inscrite en LF
 # PROGRAMME 201
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 33 -->
 
 ### PROGRAMME 201
 
@@ -799,7 +776,6 @@ L’autorisation d’engagement de l’action 05 du programme 200 inscrite en LF
 <!-- /sommaire -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPORT ANNUEL DE PERFORMANCES PLR 2007 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -816,7 +792,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 - INDICATEUR 1.1 : Taux de réclamations contentieuses relatives à la taxe d’habitation traitées dans le délai d’un mois.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 35 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -843,7 +818,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### 2006 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -865,7 +839,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) CRÉDITS DU PROGRAMME Programme n° 201 37 -->
 
 <!-- tableau id=p037-t237 pages=37 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -885,7 +858,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 (*) y.c. FDC et ADP
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 CRÉDITS DU PROGRAMME PLR 2007 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -906,7 +878,6 @@ Les crédits du programme « remboursements et dégrèvements d’impôts locaux
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 201 39 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -933,7 +904,6 @@ Action n°03 (22,44%)
 Action n°04 (3,87%)
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2007 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -948,7 +918,6 @@ ACTION n° 03 : Taxe d’habitation
 ACTION n° 04 : Admission en non valeur d’impôts locaux
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 201 41 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -969,7 +938,6 @@ ACTION n° 04 : Admission en non valeur d’impôts locaux
 La réalisation de l’indicateur de performance du programme « remboursements et dégrèvements d’impôts locaux » est supérieure au niveau cible inscrit dans le projet annuel de performances (PAP). Ce  résultat, lié au maintien à un niveau élevé du rythme de traitement des demandes par les services, est excellent. Le nombre de nouvelles affaires contentieuses en matière de taxe d’habitation, qui avait fortement augmenté en 2006 (+ 7,0 %), reflue légèrement en 2007, et demeure donc à un niveau très supérieur à celui de 2005. Le nombre de réclamations contentieuses en matière de taxe d’habitation reçues en 2007 s’établit à environ 916 400, alors qu’il était proche de 919 000 en 2006. Le nombre de demandes gracieuses en matière de taxe d’habitation progresse légèrement en 2007 (+ 1,2 %), alors qu’il avait augmenté de 7,8 % en 2006 ; il est au final d’environ 288 400 en 2007. En 2007, le taux des réclamations contentieuses traitées dans le délai d’un mois en matière de taxe d’habitation se maintient à un niveau comparable à celui de 2006 (96,4 % en 2007 contre 96,3 % en 2006).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -998,7 +966,6 @@ La réalisation de l’indicateur de performance du programme « remboursements 
 Pour l’ensemble des taxes locales, il convient de préciser que le montant des dégrèvements dépend des taux votés par les collectivités locales ; ces taux ne sont pas connus au moment de la préparation de la loi de finances, ce qui obère la précision des évaluations.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1022,7 +989,6 @@ Pour l’ensemble des taxes locales, il convient de préciser que le montant des
 (*) il s'agit d'AE du titre 5, sauf cas particuliers. (**) LFI + reports + LFR + mouvements réglementaires.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) Programme n° 201 JUSTIFICATION AU PREMIER EURO PLR 2007 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1070,7 +1036,6 @@ L’autorisation d’engagement inscrite dans la LFI pour 2007 s’élevait à 9
 L’autorisation d’engagement inscrite en LFI pour 2007 se montait à 588 000 000 €. La consommation de crédits au cours de l’exercice atteint 583 442 395 €. L’écart entre la consommation prévue et la consommation effective est faible et n’appelle pas de commentaire particulier.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2007 Remboursements et dégrèvements d’impôts locaux (crédits évaluatifs) JUSTIFICATION AU PREMIER EURO Programme n° 201 45 -->
 
 <!-- tableau id=p045-t160 pages=45 -->
 - **Titre** : ACTION n° 03 : Taxe d’habitation

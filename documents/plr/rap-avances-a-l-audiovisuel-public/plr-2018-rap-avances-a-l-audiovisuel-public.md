@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -114,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Avances à l'audiovisuel public
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### AVANCES À L'AUDIOVISUEL PUBLIC
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances à l'audiovisuel public Mission PRÉSENTATION DU COMPTE PLR 2018 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -148,7 +145,6 @@ Ce compte retrace :
 - le programme 847 : « TV5 Monde » retrace les crédits alloués à la société TV5 Monde.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2018 BILAN DE LA PROGRAMMATION PLURIANNUELLE Avances à l'audiovisuel public Mission 9 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -184,7 +180,6 @@ Ce compte retrace :
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances à l'audiovisuel public Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2018 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -222,7 +217,6 @@ Ce compte retrace :
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2018 RÉCAPITULATION DES CRÉDITS Avances à l'audiovisuel public Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -260,7 +254,6 @@ Ce compte retrace :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances à l'audiovisuel public Mission RÉCAPITULATION DES CRÉDITS PLR 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -301,7 +294,6 @@ Ce compte retrace :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 841 -->
 
 # France Télévisions
 
@@ -317,7 +309,6 @@ Ce compte retrace :
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 France Télévisions Programme n° 841 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -346,7 +337,6 @@ Dans un environnement audiovisuel bouleversé par la démultiplication de l’of
 En matière d’éducation et de culture, France Télévisions a vocation à renforcer son ambition, avec des programmes à la fois ambitieux et accessibles, adaptés à chaque tranche d’âge et porteurs des valeurs d’intégration, de citoyenneté et d’émancipation. Le groupe doit en outre se tourner davantage vers la jeunesse. Ainsi, l’offre à destination des jeunes adultes lancée en février 2018, Slash, poursuivra son développement en bénéficiant de moyens plus importants. L’offre dédiée aux enfants, qu’elle soit linéaire ou non linéaire, sera entièrement repensée dans la perspective de l’arrêt de la diffusion TNT de France 4 à l’horizon 2020. France Télévisions a initié en 2018 des travaux de coopération avec les autres entreprises de l’audiovisuel public en vue d’un rapprochement des offres éducatives qu’elles proposent.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES France Télévisions Programme n° 841 15 -->
 
 S’agissant de la proximité, l’année 2018 a été marquée par le développement de premières coopérations éditoriales entre les stations de France 3 et de France Bleu parmi lesquelles il convient de retenir la mise en œuvre de deux expérimentations de matinales communes à Toulouse et à Nice, la création d’un rendez-vous politique mensuel commun en Franche-Comté et la production d’une émission sportive commune diffusée sur le numérique et à la radio à Lille.
 
@@ -381,7 +371,6 @@ L’ensemble de ces mesures doit permettre que chaque citoyen trouve demain dans
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 16 -->
-<!-- entete-page: 16 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -421,7 +410,6 @@ Mode de calcul : Pour la qualité de la fiction, les chiffres correspondent à l
 Pour la qualité de l’information, les chiffres sont issus d’une étude annuelle initiée en 2016, réalisée par l’institut IFOP auprès d’un échantillon de 2 000 individus représentatif de la population de 15 ans et plus. Les répondants ont évalué les offres d’information de France Télévisions et de ses principaux concurrents par des notes de satisfaction (note sur 10). L’étude de perception de la qualité de l’offre d’information sera réalisée au premier semestre 2019. Source des données : Harris et IFOP.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 17 -->
 
 <!-- tableau id=p017-t150 pages=17 -->
 - **Titre** : Indicateur de suivi 1-2-1 : Volume d’heures de fiction diffusées sur les antennes de France Télévisions
@@ -465,7 +453,6 @@ La ressource affectée à France Télévisions doit être prioritairement dédi�
 En 2018, dans un contexte de diminution de ses recettes nettes disponibles de 32,1 M€, liées principalement à une baisse des concours publics de 31 M€, l’entreprise a mis en œuvre des mesures d’économies dans l’ensemble de ses activités et directions. France Télévisions a ainsi réalisé une économie de 38 M€ (-1,7 %) sur son coût de grille (2 109,4 M€). Cette économie a été réalisée en priorité sur le flux et les programmes achetés de manière à préserver autant que possible le financement des contenus et missions prioritaires (information, création,  numérique) ainsi que la qualité comme la diversité de l’offre proposée aux téléspectateurs.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Parallèlement, les efforts d’économies structurelles (charges de fonctionnement, nouvelle étape de réduction des effectifs avec -224 ETP par rapport à 2017) et les gains de productivité portés par l’ensemble des activités de l’entreprise n’ont permis de compenser que partiellement des surcoûts non récurrents (provisions pour risques).
 
@@ -496,7 +483,6 @@ Toutefois, cet indicateur ne rend pas compte de l’exposition croissante de la 
 Dans un contexte budgétaire rigoureux, France Télévisions poursuit son engagement aux côtés des créateurs de fiction, documentaire, d’animation et de spectacle vivant. Pour la deuxième année consécutive, France Télévisions a investi près de 420 millions d’euros dans les œuvres patrimoniales. La société a ainsi respecté ses engagements et l’objectif fixé dans son contrat d’objectifs et de moyens.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 19 -->
 
 #### Qualité des programmes d’information
 
@@ -534,7 +520,6 @@ Commentaires techniques
 Audience des chaînes linéaires Mode de calcul : Pourcentage des téléspectateurs ayant regardé les chaînes du groupe France Télévisions sur le poste de télévision pendant au moins quinze minutes consécutives ou non dans la semaine. En 2017, Médiamétrie a modifié la méthode de calcul de l’audience cumulée. Auparavant basée sur les individus du panel ayant répondu tous les lundis au cours de la période étudiée, cet indicateur est désormais calculé sur la base des individus ayant répondu durant au moins 90 % des jours de la période étudiée ainsi que le dernier jour. Source des données : Médiamétrie, France Télévisions. Audience des offres numériques Mode de calcul : nombre de vidéos vues, toutes plateformes et tous supports. Mesure réalisée mensuellement sur les plateformes éditées par France Télévisions et les plateformes externes. Web, mobiles, tablettes et IPTV. Suite à des réajustements de périmètres liés à l’évolution des offres, l’audience des offres numériques réalisée en 2016 a été recalculée. Source des données : France Télévisions, AT Internet.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 <!-- tableau id=p020-t144 pages=20 -->
 - **Titre** : Indicateur de suivi 2-1-1 : Audience 4 écrans
@@ -574,7 +559,6 @@ Sur le seul poste de télévision, en 2018, 70,1 % des téléspectateurs ont reg
 La couverture mensuelle 4 écrans (téléviseur, ordinateur, tablette, smartphone) de France Télévisions en 2018 s’élève à 54,8 millions d’individus en moyenne, soit 89,4 % des 4 ans et plus. Ce résultat est inférieur de 1,4 point à 2017. Cette diminution s’explique par une baisse de la consommation du média télévisuel que la société ne parvient pas totalement à compenser par le développement de ses audiences numériques. Chaque jour, près d’un Français sur deux continue néanmoins à regarder les contenus de France Télévisions (couverture 4 écrans à 49,7 %, soit 30,4 millions d’individus).
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 21 -->
 
 #### Structure de l'audience de France Télévisions par tranche d'âge
 
@@ -595,7 +579,6 @@ En parallèle, France Télévisions a entamé un processus d’assèchement grad
 Cette nouvelle stratégie conduit donc France Télévisions à porter désormais l’effort sur l’amélioration des performances de ses offres franceinfo et France.tv et rend moins pertinente l’appréciation de sa performance numérique à travers l’indicateur « audience des offres numériques tous supports » en million de vidéos vues, fortement tributaire de l’exposition sur les plateformes externes.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 3
 
@@ -638,7 +621,6 @@ Mode de calcul : Somme des lignes « publicité et parrainage », autres recette
 Commentaires techniques Mode de calcul :   Somme des résultats d’exploitation de France Télévisions Publicité (FTP) et France Télévisions Distribution (FTD), du résultat net consolidé de France tv Studios et des reversements de FTD à FTV au titre des activités pour lesquelles FTV la mandate. Source des données :   France Télévisions.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Télévisions Programme n° 841 23 -->
 
 ### INDICATEUR 3.3 Résultat net
 
@@ -675,7 +657,6 @@ A 19,1 M€ en 2018, l’indicateur de développement des recettes commerciales 
 - de la hausse des reversements de la filiale France Télévisions Distribution à France Télévisions. Nets des résultats de francetv.svod (-2,2 M€ vs. 2017), le développement des recettes commerciales est en progression de 2,3 M€ par rapport à 2017.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 France Télévisions Programme n° 841 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Résultat net
 
@@ -684,7 +665,6 @@ France Télévisions a engagé fin 2018 avec ses partenaires sociaux la négocia
 S’agissant du résultat d’exploitation, il s’établit à 0,4 M€, à l’équilibre pour la troisième année consécutive et en ligne avec le budget. Ce résultat a été rendu possible par un pilotage fin de l’activité et des coûts, ainsi que la bonne performance des activités commerciales.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -717,7 +697,6 @@ S’agissant du résultat d’exploitation, il s’établit à 0,4 M€, à l’
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -744,7 +723,6 @@ S’agissant du résultat d’exploitation, il s’établit à 0,4 M€, à l’
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Télévisions Programme n° 841 27 -->
 
 <!-- tableau id=p027-t237 pages=27 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -762,7 +740,6 @@ S’agissant du résultat d’exploitation, il s’établit à 0,4 M€, à l’
 (*) y.c. FDC et ADP
 
 <!-- p. 28 -->
-<!-- entete-page: 28 France Télévisions Programme n° 841 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -787,7 +764,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -818,7 +794,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p030-t161 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -854,7 +829,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -888,7 +862,6 @@ La structure d’exploitation de France Télévisions, à l’instar d’autres 
 - proposer une offre numérique vidéo de référence et adaptée aux nouveaux usages via les améliorations apportées à la plateforme gratuite france.tv, le lancement de la nouvelle plateforme destinée aux 18-30 ans, France.tv Slash, et la conception de Salto, une plateforme de vidéo à la demande par abonnement issue d’un partenariat inédit entre France Télévisions, TF1 et M6, qui fait actuellement l’objet d’un examen par l’Autorité de la concurrence. Ces ambitions ont vocation à être déployées dans un cadre financier équilibré. Dans un contexte de diminution des ressources de près de 44 M€ par rapport à 2017, le budget 2018 a été approuvé par le conseil d'administration de France Télévisions lors de la séance du 21 décembre 2017, avec une prévision de résultat d’exploitation à l’équilibre et un résultat net à +0,8 M€.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Dans ce contexte, le budget 2018 intègre des efforts et des économies dans toutes les directions et activités de l’entreprise afin de répondre à un triple objectif maintenir l’équilibre de l’exploitation, préserver, malgré la démarche d’économie, l’offre proposée au public en donnant la priorité à l’information, à la création et au numérique et poursuivre l’effort de maîtrise de la masse salariale et des charges opérationnelles, afin d’optimiser le fonctionnement de l’entreprise.
 
@@ -909,7 +882,6 @@ Les concours publics (2 517,3 M€) sont en ligne avec le budget. Ils sont en ba
 - le numérique (55 M€) présente une réalisation inférieure de 1,8 M€ par rapport au budget, en raison d’un effet de périmètre budgétaire (transfert de l’activité Télématique à France Télévisions Distribution en début d’année). Hors changement de périmètre, le numérique est supérieur de 2,8 M€ au budget en raison d’une évolution de la stratégie sur les environnements numériques, qui a eu comme corollaires l’amortissement accéléré de certains projets (notamment SVOD) ainsi que le lancement de la plateforme d’information commune (PIC). Les coûts supports s’élèvent à 327,2 M€ et affichent de ce fait une économie de 5,7 M€ par rapport au budget :
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Télévisions Programme n° 841 33 -->
 
 - le support antennes et programmes (201,8 M€) est en économie de 2,4 M€, en raison notamment de charges de communication et publicité inférieures au budget (échanges marchandises, publicité, opérations presse, partenariats …) ;
 
@@ -920,14 +892,12 @@ Les concours publics (2 517,3 M€) sont en ligne avec le budget. Ils sont en ba
 Au 31 décembre 2018, la trésorerie nette de France Télévisions S.A. est positive à hauteur de 36,1 M€.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 France Télévisions Programme n° 841 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### Projet de compte de résultat métier de France Télévisions
 
 * avec retraitements FAI ** avec retraitements FAI et télématique
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 842 -->
 
 # ARTE France
 
@@ -943,7 +913,6 @@ Au 31 décembre 2018, la trésorerie nette de France Télévisions S.A. est posi
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 ARTE France Programme n° 842 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -976,7 +945,6 @@ La progression de la dotation publique allouée à ARTE France en 2018 (279,5 M�
 ### INDICATEUR 3.1 Maîtrise des charges
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1023,7 +991,6 @@ Commentaires techniques
 Les programmes inédits sont ceux diffusés pour la 1re fois à la télévision en France pour les programmes audiovisuels et pour la 1 re fois sur ARTE pour les films de cinéma. N.B. : le COM 2017-2021 prévoit une progression de 10 % du volume horaire de programmes inédits en 2019 par rapport à 2016 et de +15 % en 2021 par rapport à 2016.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1046,7 +1013,6 @@ Conformément à la stratégie décrite dans le cadre du COM 2017-21, les moyens
 ARTE France continue à déployer sa stratégie d’investissements dans la création et les programmes inédits, levier indispensable du développement antenne, numérique et européen d’ARTE. Cette constance éditoriale est incontournable pour donner les moyens à ARTE de s’adresser à un public européen de plus en plus nombreux dont les usages connaissent de profonds bouleversements.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 39 -->
 
 ### OBJECTIF N° 2
 
@@ -1085,7 +1051,6 @@ Par ailleurs, l’audience numérique d’ARTE hors France et Allemagne progress
 L’intérêt du public pour des programmes culturels de qualité ne cesse de s’affirmer année après année et ces bons résultats d’audience (antenne/linéaire et numérique/non linéaire) confirment la pertinence de la stratégie éditoriale et de distribution numérique, en proposant, autant que possible, des formats adaptés à chacun des supports de diffusion.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 ARTE France Programme n° 842 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 La transformation numérique donne corps à l’européanisation d’ARTE, priorité stratégique partagée par les deux membres français et allemand du groupe, en lien avec les partenaires européens auxquels s’ajoutent désormais trois nouveaux pays associés (Italie, Irlande et Luxembourg). L’année 2018 s’est traduite par une série d’actions concrètes : développement des coproductions européennes, triplement de l’audience de l’offre multilingue ARTE Europe, 2 e édition du festival numérique européen ARTE Kino… que la chaîne prolongera et approfondira en 2019.
 
@@ -1127,14 +1092,12 @@ Le niveau de charges de personnel d’ARTE s’établit à 23,3 M€ en 2018, l�
 D’une manière générale, l’entreprise a restructuré ces dernières années ses charges dites courantes (-22 % entre 2011 et 2018 sur les charges, hors programmes et hors investissements numériques et européens portés par le GEIE) et maintenu la dynamique de ses ressources propres. Cette démarche de modération des charges (appels d’offres, le cas échéant avec le groupe ARTE ou d’autres entreprises de l’audiovisuel français et européen, audits et contrôle de gestion) a été poursuivie en 2018. Le niveau de frais généraux d’ARTE s’établit à 5,9 M€ en 2018, un niveau inférieur de 0,5 M€ par rapport à la prévision initiale et conforme à l’indicateur prévu au COM 2017-2021 de la société (part des frais généraux inférieure à 2,4 % des ressources totales de la société).
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 842 ARTE France 41 -->
 
 La démarche de modération des charges de la société s’accompagne de la mise en œuvre d’une stratégie RSE privilégiant les investissements durables et la formation pour adapter métiers et compétences numériques aux besoins de la chaîne.
 
 La transformation de la gestion a permis d’accompagner la stratégie d’investissements dans les programmes et le développement numérique et européen d’ARTE ; l’optimisation des coûts devra prendre en compte les investissements technologiques à venir en matière de cyber sécurité, de renouvellement des technologies de diffusion IP et de tests de diffusion UHD.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1167,7 +1130,6 @@ La transformation de la gestion a permis d’accompagner la stratégie d’inves
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 842 ARTE France 43 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1194,7 +1156,6 @@ La transformation de la gestion a permis d’accompagner la stratégie d’inves
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 ARTE France Programme n° 842 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p044-t237 pages=44 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1212,7 +1173,6 @@ La transformation de la gestion a permis d’accompagner la stratégie d’inves
 (*) y.c. FDC et ADP
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 45 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1243,7 +1203,6 @@ La transformation de la gestion a permis d’accompagner la stratégie d’inves
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p046-t161 pages=46 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1279,7 +1238,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 47 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1317,7 +1275,6 @@ En 2018, Arte réalise les meilleures audiences de son histoire en France (2,4 %
 La transformation numérique d’ARTE permet également de démultiplier sa capacité à s’adresser à tous les publics européens, quels que soient les usages, l’ensemble des programmes (fictions, cinéma, documentaires, magazines, concerts) bénéficiant de la complémentarité des diffusions en ligne et à l’antenne comme en témoignent les succès en 2018 en ligne du documentaire Starbucks sans filtre (2 millions), de la série Ad Vitam (1,2 millions), d’ARTE Concert (2,7 millions par mois) ou des programmations cinéma complémentaires des films présentés à l’antenne. Les succès en ligne début 2019 de la série Il Miracolo (3,2 millions de vues) et du documentaire Religieuses abusées (déjà 1,5 million) confirment l’effet positif de l’offre numérique. Celle-ci atteint au total une moyenne de 55,4 millions de vidéos vues/mois en 2018, soit une hausse de 50 % en un an.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 ARTE France Programme n° 842 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ARTE tire parti de son développement numérique pour innover, développer les usages au sein de ses offres (arte.tv, appli Arte, tv connectées, offres Vod et Svod thématiques) et sur les plateformes tierces (box, réseaux sociaux, OTT) dont la capacité de diffusion ne cesse de croître permettant de toucher un public plus large, quel que soit son âge3 :
 
@@ -1346,7 +1303,6 @@ Ces efforts de transformation de la gestion ont modifié la structure de coûts 
 4Les charges courantes correspondent au total des charges d’ARTE France, hors charges de programmes ARTE France et investissements dédiés au développement numérique et européen (ARTE GEIE).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 842 ARTE France 49 -->
 
 - Cette stratégie a permis d’accroître la part des engagements dans les programmes inédits dont le volume horaire est passé de 903 à 1 066 h sur les deux dernières années et de continuer à donner la priorité aux investissements vers les œuvres européennes de création : elles représentent 90,2 M€ en 2018 (+6,6 M€ par rapport à 2016 et +0,4 M€ par rapport à 2017). La chaîne a programmé près de 90 % d’œuvres européennes sur le total des œuvres diffusées en 2018 ;
 
@@ -1359,7 +1315,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 5Y compris la mobilisation budgétaire du report au nouveau limitée au strict minimum de 0,03 M€ (contre 2,4 M€ prévus au budget).
 
 <!-- p. 55 -->
-<!-- entete-page: PROGRAMME 843 -->
 
 # Radio France
 
@@ -1375,7 +1330,6 @@ Les comptes sociaux seront définitivement approuvés par l’Assemblée génér
 <!-- /sommaire -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Radio France Programme n° 843 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1412,7 +1366,6 @@ L’exercice 2018 marque également le retour des comptes de l’entreprise à l
 Note : les éléments transmis ici sont issus des projets de comptes et rapport financier 2018. À la date d’élaboration du RAP, ces éléments n’ont pas encore été définitivement validés, ni présentés et approuvés par les organes compétents de Radio France. Ils doivent donc être considérés comme provisoires.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES Programme n° 843 Radio France 57 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1439,7 +1392,6 @@ Note : les éléments transmis ici sont issus des projets de comptes et rapport 
 ### INDICATEUR 3.3 Evolution du résultat net
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1482,7 +1434,6 @@ Les objectifs 2018 relatifs à la diversité de la programmation musicale sur le
 Ces résultats sont le reflet de la politique active de soutien à la création musicale et aux talents, notamment francophones, déployée par Radio France.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 59 -->
 
 ### Analyse du résultat de l'indicateur 1.2
 
@@ -1532,7 +1483,6 @@ Sources des données : Médiamétrie (étude 126 000 radio et Médialocales 126 
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Commentaires techniques
 
@@ -1575,7 +1525,6 @@ Avec 6,7 % d’audience cumulée, soit 3 653 000 auditeurs, les résultats d’a
 France Culture n’a jamais réuni autant d’auditeurs qu’en 2018 avec une grille renouvelée consacrée à la transmission des savoirs et de la connaissance et à la compréhension du monde contemporain et de ses évolutions. Elle réunit ainsi en moyenne 1 328 000 auditeurs quotidiens, soit 71 000 de plus qu’en 2017 (+0,1 point en un an) pour une audience cumulée de 2,4 %.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 61 -->
 
 Mouv’ n’a pas atteint l’objectif d’audience global fixé pour 2018 (1,1 %). Pour autant, avec 0.7 % d’audience cumulée, Mouv’ se stabilise en 2018, après avoir gagné 0,2 point par an pendant deux ans, avec plus de 400 000 auditeurs par jour. Surtout, grâce à une stratégie de média global ambitieuse pour assurer une visibilité sur tous les supports et une forte présence sur les réseaux sociaux, la station progresse de 22 % sur son cœur de cible (les 13-24 ans), et s’impose comme la radio la plus jeune de France, avec un âge moyen de 27,2 ans (-1,6 an par rapport 2017).
 
@@ -1610,7 +1559,6 @@ Avec près de 14,6 millions d’auditeurs quotidiens, 157 millions de visites et
 Radio France a ainsi poursuivi en 2018 le travail engagé depuis 2015 en mettant en place une véritable logique de gamme de radios qui repose sur une affirmation de la singularité de chacune des antennes, une diversité des productions radiophoniques et de l’information produite, un renouvellement des voix et des formats de l’antenne et un souci constant du public.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Radio France Programme n° 843 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 Comme sur les antennes, la qualité de l’offre musicale et les résultats de fréquentation obtenus en 2018 ont permis d’affirmer le rôle de Radio France de producteur, de diffuseur et de promoteur de la création musicale auprès du public le plus large.
 
@@ -1665,7 +1613,6 @@ Commentaires techniques
 Source des données : Radio France, comptes 2016 et 2017, budget 2018 et projet de comptes 2018
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 843 Radio France 63 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1688,7 +1635,6 @@ Conformément à la trajectoire de retour à l’équilibre du COM 2015-2018, le
 Radio France atteint ses objectifs de performance en présentant un résultat supérieur aux prévisions actualisées et au COM 2015-2019 avec des charges de personnel en diminution, des ressources propres en forte croissance et enfin, un résultat net en amélioration. L’amélioration de ces indicateurs traduit les actions menées par l’entreprise pour atteindre la trajectoire de résultat du COM 2015-2019, avec des efforts importants de maîtrise des charges.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1721,7 +1667,6 @@ Radio France atteint ses objectifs de performance en présentant un résultat su
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 65 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1748,7 +1693,6 @@ Radio France atteint ses objectifs de performance en présentant un résultat su
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Radio France Programme n° 843 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p066-t237 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1766,7 +1710,6 @@ Radio France atteint ses objectifs de performance en présentant un résultat su
 (*) y.c. FDC et ADP
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 843 Radio France 67 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES6
 
@@ -1789,7 +1732,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^7]: 7 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1820,7 +1762,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 69 -->
 
 <!-- tableau id=p069-t161 pages=69 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1856,7 +1797,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1890,7 +1830,6 @@ Le résultat d’exploitation de Radio France avant provisions, amortissements e
 Les produits d’exploitation avant reprises de provisions et subventions d’équipement s’élèvent à 679,2 M€ en hausse de 14,3 M€ par rapport aux comptes 2017. La contribution à l’audiovisuel public de fonctionnement augmente de 8,6 M€, les ressources propres s’améliorent de 6,6 M€ (soit +8,5 %) et les autres produits d’exploitation sont en hausse par rapport à 2017 de +1,3 M€ L’amélioration des ressources propres est principalement liée à l’augmentation des recettes publicitaires (radiophoniques et digitales) pour 2,3 M€, des partenariats pour 3,1 M€, des recettes de billetterie pour 0,3 M€ et de celles liées aux activités de diversification (concessions et locations d’espaces, livres, disques et applications) pour 1,0 M€.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 71 -->
 
 Les achats et charges externes s’établissent à 175,8 M€ en augmentation de 5,0 M€ par rapport aux comptes 2017. Cette augmentation est essentiellement liée à l’augmentation des partenariats pour 3,0 M€, des locations extérieures pour répondre aux besoins de relocalisation liés aux travaux de la réhabilitation pour 1,1 M€, des besoins opérationnels liés au développement des activités de diversification et des activités musicales pour 1,0 M€ ainsi qu’aux charges liées aux moyens techniques et numériques des antennes et de la musique pour 2,5 M€. Ces augmentations sont compensées par les actions menées pour réduire les dépenses de communication pour 1,8 M€, pour assurer la transition du papier vers le numérique pour 0,3 M€ et par la constatation de prestations d’études directement en immobilisation pour 0,5 M€.
 
@@ -1919,12 +1858,10 @@ Le résultat exceptionnel s’établit à 0,6 M€ en hausse de 0,3 M€. Le Cr�
 L’impôt sur les sociétés s’élève à 1,6 M€.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Radio France Programme n° 843 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Les principales données financières issues du projet de comptes 2018 sont présentées ci-après :
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 843 Radio France 73 -->
 
 Les investissements, correspondant aux acquisitions d’immobilisations réalisées dans l’année 2018, hors programmes prêts à diffuser s’élèvent à 45,3 M€.
 
@@ -1935,7 +1872,6 @@ Le montant des investissements consacrés aux travaux de la réhabilitation s’
 Les dépenses liées aux nouvelles opérations de la Maison de la radio (qui concernent la rénovation et la mise en sécurité des studios de création) se sont élevées à 0,9 M€ pour l’année 2018 (pour un budget de 3,8 M€).
 
 <!-- p. 75 -->
-<!-- entete-page: PROGRAMME 844 -->
 
 # France Médias Monde
 
@@ -1951,7 +1887,6 @@ Les dépenses liées aux nouvelles opérations de la Maison de la radio (qui con
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 France Médias Monde Programme n° 844 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1974,7 +1909,6 @@ En 2018, France Médias Monde a poursuivi la mise en œuvre du COM 2016-2020. La
 La progression de la dotation publique allouée à France Médias Monde en 2018 (257,8 M€ HT, en hausse de 6,2 M€ par rapport à 2017 mais en retrait de 2 M€ par rapport à la trajectoire prévue dans le COM dans un contexte de contribution de la société, au même titre que l’ensemble des entreprises de l’audiovisuel public, à l’effort de redressement des finances publiques), conjuguée aux efforts d’économies engagés par la société, lui permettent de présenter en 2018 un résultat à l’équilibre.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2018 RAPPORT ANNUEL DE PERFORMANCES France Médias Monde Programme n° 844 77 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1999,7 +1933,6 @@ La progression de la dotation publique allouée à France Médias Monde en 2018 
 ### INDICATEUR 3.3 Résultat net
 
 <!-- p. 78 -->
-<!-- entete-page: 78 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2041,7 +1974,6 @@ Mode de calcul Les dépenses de programmes correspondent au coût des grilles de
 FMM propose d’harmoniser l’ensemble des chiffres pour étudier les images non seulement sur les mêmes bases (reprise de l’historique dans le tableau ci-dessus sur une base 30 derniers jours) mais aussi sur la même population (15 ans et plus pour les deux marques et non plus seulement pour RFI). Ceci permet une comparaison toutes choses étant égales par ailleurs. Les items servant de base à cet indicateur restent quant à eux inchangés. A titre d’information, la donnée est actuellement indisponible pour France 24 : zone Maghreb en 2016 en raison des procédures d’archivages de l’institut Kantar et n’a pas été actualisée. En effet, historiquement, les items d’images étaient posés en Afrique aux auditeurs/téléspectateurs au cours des 30 derniers jours alors qu’au Maghreb, ils étaient posés à l’ensemble des téléspectateurs (quelle que soit leur fréquence de consommation). En 2018, dans un souci d’harmonisation des deux études, l’institut Kantar (qui réalise les deux études) a modifié son filtre au Maghreb pour poser les questions d’image aux téléspectateurs au cours des 30 derniers jours (comme en Afrique).
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 79 -->
 
 Cet indicateur a pour objectif d’évaluer l’appréciation des auditeurs et des téléspectateurs quant à la capacité de RFI, France 24 et MCD à porter les valeurs fondamentales que sont l’expertise, l’objectivité et la référence dans leurs zones traditionnelles d’influence. France 24 Pour France 24, l’indicateur d’appréciation globale est mesuré pour la catégorie des cadres et des dirigeants, public cible de la chaîne d’information internationale. → Africascope L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24 → Maghreboscope L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de France 24. RFI Pour RFI, l’indicateur d’appréciation globale est mesuré pour la catégorie grand public (15 ans et plus), public cible de la radio. → Africascope L’indicateur correspond à la moyenne des pourcentages d’opinions favorables (c’est-à-dire les réponses « tout à fait d’accord » et « plutôt d’accord ») pour différentes propositions évaluant l’expertise, l’objectivité et la référence de RFI. MCD
 
@@ -2068,7 +2000,6 @@ Ces augmentations sont en partie compensées par les économies liées au dépar
 Dans les principales zones géographiques étudiées, les différents médias de FMM (France 24 et RFI en Afrique, MCD au Proche et Moyen-Orient) voient les opinions favorables évaluant leur expertise, leur objectivité et leur référence augmenter à l’exception de France 24 au Maghreb qui connaît une diminution de 5 points par rapport à 2017, principalement imputable à la Tunisie.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### OBJECTIF N° 2
 
@@ -2115,7 +2046,6 @@ Commentaires techniques
 La mesure des audiences linéaires est faite à partir de deux types d’études : 1. Des mesures récurrentes de type barométrique dans des pays ou zones de diffusion couverts tous les ans (et même deux fois par an), par exemple via les études Africascope, Maghreb,  Affluent Survey en Europe ou Global Web Index 2. Des mesures dites « ad hoc » dont la mise en place est décidée sur la base de plusieurs critères : a) Validation et soutien à la stratégie éditoriale et/ou aux développements stratégiques (mesure de l’impact des choix éditoriaux, renforcement de certaines langues, ouverture de nouvelles FM, signatures de contrats de diffusion) b) Poids démographique du pays investigué, et représentativité géostratégique dans la zone c) Volonté de renouveler les mesures régulièrement (l’objectif étant de disposer de nouvelles données tous les 3 ans), d) Respect de l’enveloppe budgétaire.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 81 -->
 
 Les résultats d’audience pour l’Afrique francophone sont issus pour l’essentiel de l’étude Africascope souscrite avec RFI, TV5 Monde, France 24, Canal + (et les entités du groupe Vivendi : Havas, Théma, etc.). Elles sont réalisées par l’institut Kantar qui a remporté le marché à l’issue d’un appel d’offres. La mesure des performances de FMM sur les environnements numériques s’appuie sur différents types de mesures complémentaires :
 
@@ -2155,7 +2085,6 @@ Les résultats d’audience pour l’Afrique francophone sont issus pour l’ess
 (*) Les baisses constatées pour France 24 et RFI en Afrique non francophone entre 2017 et 2018 sont dues au retrait du Darfour dans le périmètre des pays mesurés (compte tenu de la trop grande ancienneté de l’étude disponible)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 <!-- tableau id=p082-t134 pages=82 -->
 - **Titre** : Indicateur de suivi 2-2-2 : Evolution des audiences numériques sur les environnements propres de la société
@@ -2204,7 +2133,6 @@ Précisions méthodologiques (2.2.3) Nombre de programmes vidéo et audio consul
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 83 -->
 
 <!-- tableau id=p083-t114 pages=83 -->
 | Notoriété totale – Grand public | Unité | Réalisation 2013 | Réalisation 2014 | Réalisation 2015 | Réalisation 2016 | Réalisation 2017 | Réalisation 2018 |
@@ -2241,7 +2169,6 @@ Trois indicateurs de performance ont été retenus :
 La diffusion des contenus des chaînes de France Médias Monde va aujourd’hui bien au-delà de leur diffusion en linéaire en télévision ou en radio. Les environnements numériques permettent une diffusion plus large des contenus des chaînes et de toucher des publics nouveaux. Ainsi, l’indicateur de quantification du nombre de contacts pour France Médias Monde repose sur une logique de comptabilisation des individus touchés par les contenus des différentes chaînes quels que soient la nature ou le mode de diffusion (linéaire ou via les environnements numériques, tant propres à France Médias Monde que tiers). Cette démarche est partagée avec les autres médias publics internationaux. Cette nouvelle mesure, évolutive, est un complément pertinent aux autres indicateurs quantitatifs et qualitatifs, le but étant de pouvoir quantifier le nombre de personnes que France Médias Monde atteint dans l’univers numérique. Également complémentaire des indicateurs de performance existants pour le linéaire, cette mesure nouvelle s’inscrit aussi dans une logique de construction d’une vision consolidée des univers traditionnels et numériques dont les frontières sont aujourd’hui de plus en plus poreuses.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Audience réelle hebdomadaire (2.2)
 
@@ -2264,7 +2191,6 @@ Chaque semaine, dans les pays où l’audience est mesurée, France 24 rassemble
 En 2018, l’audience hebdomadaire de France 24, mesurée dans 71 pays (sur les 183 dans lesquels la chaîne est diffusée) s’établit à 79,8 millions de téléspectateurs, en hausse de 18,7 millions par rapport à 2018, soit +30 %.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 85 -->
 
 En Afrique francophone, l’audience hebdomadaire de France 24 s’établit à 27,9 millions de téléspectateurs, en hausse de 7 % par rapport à 2017 malgré le contexte concurrentiel local notable. France 24 reste la chaîne d’information internationale la plus regardée dans cette zone et parvient à se maintenir dans le top 10 des chaînes les plus regardées quotidiennement dans la quasi-totalité des capitales mesurées.
 
@@ -2293,7 +2219,6 @@ En 2018, la fréquentation des environnements numériques propres des médias de
 - la fréquentation des environnements propres de RFI augmente de 12 % par rapport à 2017, notamment sur ses sites mobiles. Cette progression s’explique principalement par la hausse de la consommation des contenus en langues étrangères (+2 millions de visites mensuelles) ;
 
 <!-- p. 86 -->
-<!-- entete-page: 86 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 - les environnements propres de MCD enregistrent une hausse de 200 000 visites mensuelles par rapport à 2017.
 
@@ -2334,7 +2259,6 @@ Mode de calcul : Conformément à la présentation adoptée dans le COM 2016 –
 Précisions méthodologiques : Base annuelle du décompte jour harmonisée à 190 jours pour les permanents comme pour les non permanents.  L’indicateur a été recalculé depuis 2013 en excluant les correspondants salariés employés par FMM du nombre global d’ETP non-permanents. La méthodologie de conversion de l’emploi des correspondants pouvait faire apparaître un niveau d’ETP non-permanent plus important qu’en réalité. Tout comme pour les charges de personnel, le périmètre des effectifs ci-dessus ne prend pas compte l’impact en effectifs des développements nouveaux non financés par la CAP. C’est le cas en 2017 et en 2018 avec le portail InfoMigrants et Mashable. Sources de données : France Médias Monde
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE France Médias Monde Programme n° 844 87 -->
 
 ### INDICATEUR 3.2 Ressources propres
 
@@ -2377,7 +2301,6 @@ Hors ces développements non financés par la CAP (portail InfoMigrants et Masha
 Cette augmentation de 2,4 M€ entre 2017 et 2018 (à périmètre comparable) est principalement la conséquence du glissement de la masse salariale dans le cadre de la négociation annuelle obligatoire (NAO) et de la revalorisation des pigistes (après une année 2017 sans mesures salariales individuelles), de l’effet en année pleine de l’accord d’entreprise appliqué à France 24 (mise en place des nouveaux plannings), de l’augmentation de la variation de provision pour congés/CET/récupérations, des évolutions liées aux développements de la société (création postes numériques, hausse de l’activité de France 24) et d’internalisations de prestataires (permettant d’économiser les marges commerciales sur salaires des prestataires en question). Ces facteurs sont en partie compensés par les économies dégagées dans le cadre de départs non remplacés, la baisse du nombre de remplacements de personnels permanents au sein de la rédaction de RFI et de la direction technique rendue possible par l'allongement du temps de travail des CDI dans le cadre de l'accord d'entreprise, ainsi que certaines reprises de provision sur charges de personnel liées à la non application rétroactive de certains accords.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 France Médias Monde Programme n° 844 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Analyse des résultats de l’indicateur 3.2
 
@@ -2392,7 +2315,6 @@ En 2018, le résultat net de France Médias Monde est à l’équilibre, conform
 En 2017, une perte exceptionnelle de -1,5 M€ avait été constatée, consécutivement à un volume important de départs non remplacés qui ont généré le versement de montants d’indemnités qui n’ont pas pu être entièrement couverts par le budget annuel de l’entreprise, mais ont permis de réaliser les gains de productivité nécessaires à l’équilibre financier en 2018, conformément aux décisions du conseil d’administration. France Médias Monde retrouve ainsi en 2018 son équilibre financier comme cela a toujours été le cas chaque année depuis 2012 (année de la fusion).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 89 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2425,7 +2347,6 @@ En 2017, une perte exceptionnelle de -1,5 M€ avait été constatée, consécut
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 France Médias Monde Programme n° 844 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2452,7 +2373,6 @@ En 2017, une perte exceptionnelle de -1,5 M€ avait été constatée, consécut
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES France Médias Monde Programme n° 844 91 -->
 
 <!-- tableau id=p091-t237 pages=91 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2470,7 +2390,6 @@ En 2017, une perte exceptionnelle de -1,5 M€ avait été constatée, consécut
 (*) y.c. FDC et ADP
 
 <!-- p. 92 -->
-<!-- entete-page: 92 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2501,7 +2420,6 @@ En 2017, une perte exceptionnelle de -1,5 M€ avait été constatée, consécut
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 93 -->
 
 <!-- tableau id=p093-t161 pages=93 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2537,7 +2455,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 94 -->
-<!-- entete-page: 94 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2573,7 +2490,6 @@ Les trois médias émettent au total en 15 langues, à destination des 5 contine
 France Médias Monde est depuis 2017 l’actionnaire à 100 % de Canal France International (CFI) dans le cadre de la constitution d’un pôle d’expertise média dans le domaine de l’aide au développement. L’entreprise est également un des actionnaires et partenaires de la chaîne francophone généraliste TV5 Monde.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 95 -->
 
 ### 2) L’activité en 2018 : contexte et faits marquants
 
@@ -2598,7 +2514,6 @@ Il convient de noter que, concernant le partenariat Mashable avec France 24, le 
 La chaîne est désormais diffusée dans 17 des 19 pays hispanophones d’Amérique Latine et est accessible dans 7,5 millions de foyers en 24h/24 auxquels s’ajoutent 12 millions de foyers en diffusion partielle au Mexique. En Colombie, en Argentine et au Mexique, la notoriété de France 24 a progressé de 52 % et son audience a doublé en un an (cf. étude Global Web Index – 1er semestre 2018). En outre, un tiers de ses téléspectateurs a moins de 34 ans, et son public est majoritairement féminin, ce qui la distingue de ses concurrentes internationales. Sur le numérique, France 24 en espagnol compte déjà plus de 6 millions de visites et 12 millions de vidéos vues.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 - Le renforcement du dispositif sécuritaire de l’entreprise au-delà des mesures déjà prévues dans le COM, à la suite des recommandations du ministère de l’Intérieur ;
 
@@ -2613,12 +2528,10 @@ La chaîne est désormais diffusée dans 17 des 19 pays hispanophones d’Améri
 En 2018, le résultat net de France Médias Monde est à l’équilibre, conformément au budget et à la reprévision présentés respectivement aux conseils d’administration des 13 février et 18 octobre 2018. En 2017, une perte exceptionnelle de – 1,5 M€ avait été constatée, consécutivement à un volume important de départs non remplacés qui ont généré le versement de montants d’indemnités qui n’ont pas pu être entièrement couverts par le budget annuel de l’entreprise, mais ont permis de réaliser les gains de productivité nécessaires à l’équilibre financier en 2018, conformément aux décisions du conseil d’administration. France Médias Monde retrouve ainsi en 2018 son équilibre financier comme cela avait toujours été le cas chaque année depuis 2012 (année de la fusion).
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 97 -->
 
 Dans le détail, le compte de résultat analytique 2018 de France Médias Monde se présente comme suit :
 
 <!-- p. 98 -->
-<!-- entete-page: 98 France Médias Monde Programme n° 844 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### 3.1. Analyse des principaux écarts entre le budget 2018 et le réalisé 2018
 
@@ -2659,7 +2572,6 @@ Par rapport à l’année 2017, en perte exceptionnelle de -1,5 M€, France Mé
 - La renégociation du contrat de FMM avec la SPRE qui se traduit en 2018 par une économie globale de 1,1 M€ ;
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO France Médias Monde Programme n° 844 99 -->
 
 - La réalisation d’économies importantes sur les coûts de diffusion et de distribution (1,6 M€). Outre les économies réalisées par rapport au budget (cf. ci-dessus), la baisse des dépenses de diffusion / distribution d’une année sur l’autre prend en compte le retrait de France 24 de New-York et Los Angeles (fin du contrat Time Warner) et de la Scandinavie (arrêt du contrat Telenor), en partie compensée par le passage partiel en HD de la distribution de France 24 en Europe (contrat déjà signé avec Hotbird avant de connaître les arbitrages budgétaires pour 2018), tous ces éléments ayant été prévus dans le budget ;
 
@@ -2686,7 +2598,6 @@ Par rapport à l’année 2017, en perte exceptionnelle de -1,5 M€, France Mé
 En matière de charges de personnel (base comptes 64 après neutralisation des litiges et transactions et, pour l’année 2018, de la réévaluation exceptionnelle de la provision pour congés dans le cadre de l’application de la règle du 10e CP), celles-ci s’élèvent en 2018 à 142,7 M€ versus 140,1 M€ en 2017. L’augmentation de 2,6 M€ entre 2017 et 2018 (à périmètre comparable) prend principalement en compte le glissement de la masse salariale dans le cadre de la NAO et de la revalorisation des pigistes (après une année 2017 sans mesures salariales individuelles), l’effet en année pleine de l’accord d’entreprise appliqué à France 24 (mise en place des nouveaux plannings), l’augmentation de la variation de provision pour congés/CET/récupérations, les évolutions liées aux développements (création de postes dédiés au numérique, extension du portail InfoMigrants financé sur fonds européens, hausse de l’activité de France 24) et les internalisations de prestataires (permettant d’économiser les marges commerciales sur les salaires des prestataires en question). Ces facteurs sont en partie compensés par les économies induites par des départs non remplacés, la baisse des remplacements de personnels permanents au sein de la rédaction de RFI et de la direction technique du fait de l'allongement du temps de travail des personnels en CDI dans le cadre de l'accord d'entreprise, ainsi que certaines reprises de provision sur charges de personnel liées à la non application rétroactive de certains accords. Les effectifs totaux de FMM augmentent très légèrement en 2018, passant de 1766 ETP en 2017 à 1776 ETP du fait de la prise en compte de l’évolution de l’activité (création de postes dédiés au numérique, extension du portail InfoMigrants financé sur fonds européens, augmentation de l’activité de France 24 sur le 1 er semestre) et des internalisations de prestataires qui sont en partie compensées par les économies induites par des départs non remplacés. Le taux de recours au personnel non permanent s’élève en 2018 à 23 %, en baisse par rapport à 2017.
 
 <!-- p. 101 -->
-<!-- entete-page: PROGRAMME 845 -->
 
 # Institut national de l'audiovisuel
 
@@ -2702,7 +2613,6 @@ En matière de charges de personnel (base comptes 64 après neutralisation des l
 <!-- /sommaire -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Institut national de l'audiovisuel Programme n° 845 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -2737,7 +2647,6 @@ Le programme 845 pilote l’action de l’État en matière de conservation, de 
 ### INDICATEUR 3.2 Ressources propres
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 103 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2772,7 +2681,6 @@ Commentaires techniques
 Nombre de vidéos de l'INA vues sur toutes les plateformes en ligne grand public (ina.fr, YouTube, Dailymotion, Facebook, Twitter, etc.). Périmètre : L'indicateur 1.2 cumule le nombre de vidéos vues par an sur les sites du domaine ina.fr (www.ina.fr, boutique.ina.fr, m.ina.fr, sites.ina.fr, fresques.ina.fr, api.ina.fr, *.ina.fr), y compris le player exportable, et sur les plateformes externes grand public sur lesquelles l'INA propose une offre (YouTube, Dailymotion, Facebook, Twitter…). Les vidéos de l’INA publiées sur le site franceinfo.fr dans le cadre de l’offre de chaîne publique d’information en continu sont également prises en compte depuis septembre 2016, date de lancement de la nouvelle offre. Mode de calcul :  Cumul annuel des vidéos vues sur chaque plateforme. Source des données :  Les différentes sources de données sont : ·          pour les vidéos du domaine *.ina.fr : les logs des serveurs de vidéos mp4.ina.fr (données accessibles via http://web.stats-v4.amathieu.devdsi12.ina.fr:8081/) ·          pour les vidéos des plateformes externes : les reporting fournis par chacune de ces plateformes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2803,7 +2711,6 @@ Cette nouvelle orientation stratégique a permis à l’INA d’atteindre de nou
 Il est donc apparu plus pertinent de fonder l’indicateur de performance de valorisation des archives auprès du grand public sur le nombre de vidéos réellement vues sur l’ensemble des plateformes consultées.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 105 -->
 
 AVANCEMENT DU PSN REVISE FIN 2018
 
@@ -2848,7 +2755,6 @@ Commentaires techniques
 Dans le cadre de la préparation du COM 2015-2019, le mode de calcul de l’Indicateur 2.1 a été modifié. À compter de 2015, ce taux d’insertion est calculé sur l’ensemble des diplômés d’une promotion alors qu’auparavant le taux était obtenu en rapportant le nombre de diplômés bénéficiant d’un contrat de travail quel qu’il soit (y compris l’intermittence) en lien avec la formation au nombre d’étudiants ayant reçu un diplôme et depuis 2017, ce calcul est réalisé par un tiers extérieur de confiance (Junior ESSEC). Périmètre : Anciens élèves des formations initiales INA, diplômés l’année précédant la mesure. Mode de calcul :  Nombre de diplômés ayant trouvé un emploi qualifié dans l’année qui suit l’obtention de leur diplôme (1) rapporté à l’ensemble des diplômés de cette promotion (2).
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Institut national de l'audiovisuel Programme n° 845 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 (1) Anciens étudiants ayant exercé une activité professionnelle qualifiée en lien avec la formation dispensée durant au moins 3 mois cumulés, depuis l’obtention de leur diplôme, au moment de l’enquête (N+1) (2) hors anciens étudiants en poursuite d’études ou inactifs (hommes et femmes au foyer, personnes en incapacité de travailler,…) Source des données :  INA.
 
@@ -2901,7 +2807,6 @@ Mode de calcul :
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Institut national de l'audiovisuel Programme n° 845 107 -->
 
 Commentaires techniques
 
@@ -2929,7 +2834,6 @@ L’objectif de cet indicateur est double : maîtriser l’évolution des charge
 Pour l’année 2018, les objectifs de l’indicateur n° 3.1 relatif à la maîtrise des charges et des effectifs sont atteints avec une masse salariale à 66,565 M€. La part des frais généraux rapportés aux dépenses totales est en baisse pour la quatrième année consécutive et s’établit à 2,1 % (-0,2 % par rapport à 2017). Cet indicateur démontre l’efficacité de la démarche de maîtrise des charges engagée depuis 2015 et plus particulièrement sur celles relevant de la catégorie des frais généraux comme la téléphonie, mobile et fixe, les abonnements ou les fournitures administratives. L’indicateur n° 3.2 relatif au montant du chiffre d’affaires réalisé continue de progresser pour la troisième année consécutive et se situe au niveau de la prévision du PAP 2019, à 39,4 M€ (+1,5 M€ par rapport au réalisé 2017) démontrant ainsi les excellents résultats issus des réorganisations et de l’ambition affichée l’INA pour la valorisation de ses contenus et de ses savoir-faire au travers de son projet stratégique d’entreprise. Cette dynamique se retrouve dans les résultats de l’indicateur 3.2.2 qui met en avant la progression constante du CA de la formation depuis 2016 (+0.3 M€ par rapport à l’année dernière) et des cessions de droits qui augmentent de +1,27 M€ par rapport à 2017, soit plus de 2,5 M€ depuis le lancement du projet stratégique d’entreprise. Parallèlement, l’INA poursuit sa politique de maîtrise de ses charges d’exploitation qui restent maintenues en dessous du niveau déterminé dans le plan d’affaires annexé au COM4.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2962,7 +2866,6 @@ Pour l’année 2018, les objectifs de l’indicateur n° 3.1 relatif à la maî
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 109 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2989,7 +2892,6 @@ Pour l’année 2018, les objectifs de l’indicateur n° 3.1 relatif à la maî
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Institut national de l'audiovisuel Programme n° 845 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p110-t237 pages=110 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3007,7 +2909,6 @@ Pour l’année 2018, les objectifs de l’indicateur n° 3.1 relatif à la maî
 (*) y.c. FDC et ADP
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Institut national de l'audiovisuel Programme n° 845 111 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES8
 
@@ -3030,7 +2931,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^9]: 9 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2018 ou 2017) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3061,7 +2961,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 113 -->
 
 <!-- tableau id=p113-t161 pages=113 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3097,7 +2996,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3135,7 +3033,6 @@ L’Institut national de l’audiovisuel est investi, par la loi, de différente
 Le tableau ci-dessous récapitule l’ensemble des grands postes traités en 2018, le cumul actuel et le pourcentage de réalisation par rapport au volume total révisé :
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 115 -->
 
 #### La valorisation des fonds audiovisuels et le développement de l’offre en direction du grand public
 
@@ -3150,7 +3047,6 @@ L’INA s’est également employé à poursuivre le développement de son activ
 Fondée sur le savoir-faire dans ses différentes activités, ancrée dans sa tradition historique de formation des cadres dirigeants de l’audiovisuel dans de nombreux pays africains, l’INA est en mesure de proposer aux entreprises et institutions françaises et étrangères une offre d’expertise de haut niveau, centrée autour de deux thématiques centrales aux activités de l’INA : la gestion dynamique des patrimoines audiovisuels et la formation aux métiers de l’audiovisuel et des médias numériques.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Ainsi, la formation, inscrite dans les missions de l’Institut, constitue en ce qui concerne la formation professionnelle l’une de ses sources de revenus. L’Institut s’affirme aujourd’hui comme un acteur incontournable dans ce domaine, proposant une offre complète de formation initiale et professionnelle dédiée aux métiers de l’audiovisuel et des médias numériques. Pour l’année 2018, la Direction déléguée à l'Enseignement, à la Formation et au Conseil est restée mobilisée autour de 3 axes principaux :
 
@@ -3169,7 +3065,6 @@ La mise en œuvre et l’autofinancement par l'INA d’un nouveau projet immobil
 En préambule, il convient de souligner à la date de rédaction du présent rapport, que les comptes de l’année 2018 n’ont pas encore été soumis à l’approbation du conseil d’administration de l’INA. Les indicateurs financiers de la partie “ Performance ” ont été calculés sur la base des données comptables et financières évoquées supra.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Institut national de l'audiovisuel Programme n° 845 117 -->
 
 L’Institut poursuit le redressement de son chiffre d’affaires qui a progressé ces trois dernières années, inversant ainsi une tendance à la baisse constatée depuis 2012 et la maîtrise de ses charges d’exploitation avec une stabilisation de la masse salariale et des frais de fonctionnement sur les trois derniers exercices.
 
@@ -3196,7 +3091,6 @@ Les charges d’intermittence (comptabilisées en charges d’exploitation et no
 Les charges liées aux amortissements, provisions et à la variation de la production immobilisée atteignent 19,21 M€, en progression de 0,6 M€ par rapport à 2017. Outre l’augmentation des dotations aux amortissements sur investissements (+0,36 M€), cette hausse résulte de la poursuite de la remise à niveau des dotations aux provisions (+0,28 M€), notamment pour engagements de fin de carrière, de moindres reprises de provisions (-0,59 M€) et enfin d’une forte augmentation du niveau des productions immobilisées sur projets informatiques (+0,64 M€).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Institut national de l'audiovisuel Programme n° 845 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Les charges de personnel
 
@@ -3229,7 +3123,6 @@ Les investissements pour la Direction déléguée aux collections s’élèvent 
 La part la plus importante des investissements est réalisée par la Directions des systèmes d’information (DSI) et s’élève au total à 13,3 M€, soit une augmentation de près de 3,5 M€ par rapport à 2017 qui permet de réaliser les investissements nécessaires au développement du projet d’entreprise. Son niveau est supérieur de 2,3 M€ à celui prévu au BI 2017.
 
 <!-- p. 121 -->
-<!-- entete-page: PROGRAMME 847 -->
 
 # TV5 Monde
 
@@ -3245,7 +3138,6 @@ La part la plus importante des investissements est réalisée par la Directions 
 <!-- /sommaire -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 TV5 Monde Programme n° 847 RAPPORT ANNUEL DE PERFORMANCES PLR 2018 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3271,7 +3163,6 @@ TV5 Monde est une chaîne multilatérale francophone basée à Paris, associant 
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 123 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3308,7 +3199,6 @@ En dépit d’une baisse de 1 M€ de la dotation française en 2018 et de la n�
 - les développements africains avec des investissements accrus dans la production africaine ou franco-africaine, dont les produits sont déclinés sur tous supports, notamment en mobilité (application mobile gratuite associée à l’offre thématique « Afrique », encodée dans divers formats afin d’être adaptée aux débits locaux) ;
 
 <!-- p. 124 -->
-<!-- entete-page: 124 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 - les développements numériques avec le développement et l’acquisition de nouveaux formats destinés au jeune public en particulier, et l’enrichissement des offres thématiques de la chaîne. Sur les 7 offres numériques prévues dans le plan stratégique 2017-2020, six ont été développées à fin 2018 : Information, Jeunesse, Afrique, Langue française, Télévision, Culture. L’offre Art de vivre sera développée en 2019. TV5MONDE poursuit également l’enrichissement de son dispositif d’apprentissage et d’enseignement du français via des moyens numériques inédits issus de ses productions propres. La pertinence de cette stratégie se mesure par un triplement du nombre de vidéos consommées dans l’univers numérique en 2 ans.
 
@@ -3351,7 +3241,6 @@ Chaîne mondiale présente sur plus de 200 pays et territoires, TV5 Monde ne peu
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 125 -->
 
 Le pourcentage de notoriété totale est obtenu en divisant le nombre de répondants qui déclarent avoir entendu parler de la marque TV5 Monde, ne serait-ce que de nom, par le nombre total de personnes interrogées.
 
@@ -3387,7 +3276,6 @@ Au Maghreb, TV5MONDE reste première au classement des chaînes francophones les
 En Europe l’audience se maintient à un niveau stable par rapport à 2017 avec 5,5 millions de téléspectateurs hebdomadaires. En Roumanie l’audience cumulée hebdomadaire atteint 1,4 millions, soit un taux de couverture de 8 % sur la cible 15 ans et plus. En Asie, la chaîne rassemble 1,6 million de téléspectateurs, en progression de 55 % depuis la précédente mesure.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 ### Analyse des résultats de l’indicateur 2.2
 
@@ -3426,7 +3314,6 @@ Mode de calcul Les ressources propres sont constituées des recettes publicitair
 Le PAP se plaçant du point de vue du contribuable français, l’indicateur de contexte des « ressources propres élargies » ci-dessus a pour objectif de prendre en compte le mode de financement spécifique de TV5 Monde qui bénéficie de financements complémentaires provenant de ses partenaires francophones. Ce ratio permet de suivre l’évolution des ressources provenant des financements belges, suisses, canadiens et québécois qui sont pris en compte en complément des ressources propres puis rapportés aux ressources totales.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 127 -->
 
 ### INDICATEUR 3.2 Maîtrise des charges
 
@@ -3464,7 +3351,6 @@ En 2018, le niveau de ressources propres dégagées par TV5MONDE est stable par 
 S’agissant des recettes publicitaires, elles se concentrent essentiellement sur deux territoires, la France et l’Afrique. En dépit de la concurrence croissante constatée en Afrique, le chiffre d’affaires publicitaires de TV5MONDE Afrique a progressé de 11,5 % entre 2017 et 2018. En France, le chiffre d’affaires a progressé de 33,6 % grâce notamment à l’assouplissement des règles de parrainage, au couplage des offres avec France Télévisions sur les programmes repris par TV5MONDE ainsi qu’aux résultats d’audience de la chaîne. Globalement, les ressources s’établissent à 3 M€ en 2018, en dépassement de 12 % de l’objectif initial.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 TV5 Monde Programme n° 847 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2018 -->
 
 S’agissant des recettes de distribution, TV5MONDE poursuit sa stratégie de développement de sa rétribution dès lors qu’elle est distribuée « à la carte » et ce, dans un contexte économique  difficile où certains diffuseurs paient pour être inclus dans les offres d’opérateurs commerciaux. Le niveau de ces recettes  diminue globalement de 5,2 % par rapport à 2017. Cette baisse, inférieure à celle anticipée au budget (objectif de recettes de distribution dépassé de 6,7 %), porte principalement sur les deux territoires qui génèrent le plus de revenus, les États-Unis et les Pays-Bas.
 
@@ -3489,7 +3375,6 @@ Compte tenu des effets en année pleine de la création de 6 postes supplémenta
 En 2018, les effectifs permanents théoriques budgétés étaient de 290 CDI. L’effectif réel des CDI en moyenne annuelle, est de 281,4 ETP, soit +3,4 ETP par rapport à 2017, mais inférieur de 8,6 ETP à l’effectif prévu. Cet effectif-cible n’aura encore pas été atteint en 2018, compte tenu des postes vacants à pourvoir et des congés sans soldes, malgré l’intégration, à compter de septembre, de 3 ETP, précédemment pigistes ou CDD, qui affecteront le niveau d’ETP permanents en année pleine en 2019.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 847 TV5 Monde 129 -->
 
 Les postes vacants ont été, pour une large part, occupés provisoirement par des non-permanents, de même que, temporairement, les postes des cadres dont le détachement a pris fin en 2017, et qui ne figuraient précédemment ni dans la masse salariale ni dans les effectifs de la chaîne.
 
@@ -3510,7 +3395,6 @@ Par ailleurs, le propriétaire de l’immeuble a repris à sa charge la gestion 
 D’une manière générale, les efforts de maîtrise des coûts et des effectifs déployés par TV5MONDE, de collecte de ressources propres, ses opérations stratégiques dans le domaine des technologies, ainsi que les contributions additionnelles des partenaires francophones, ont permis à la société de compenser la baisse de la dotation française tout en consacrant des moyens croissants à la réalisation des objectifs prioritaires de son plan stratégique approuvé par ses instances multilatérales : Afrique et Numérique.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3543,7 +3427,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 847 TV5 Monde 131 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3570,7 +3453,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 TV5 Monde Programme n° 847 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2018 -->
 
 <!-- tableau id=p132-t237 pages=132 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3588,7 +3470,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 (*) y.c. FDC et ADP
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 133 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3619,7 +3500,6 @@ D’une manière générale, les efforts de maîtrise des coûts et des effectif
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 <!-- tableau id=p134-t161 pages=134 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3655,7 +3535,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2018 + reports 2017 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 135 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3697,7 +3576,6 @@ En 2018, TV5MONDE a poursuivi le développement des 7 offres numériques thémat
 En 2018, la refonte des offres numériques et leur meilleure adaptation aux usages en mobilité permettent d’accentuer la provenance des audiences de la chaîne depuis les terminaux mobiles, qui passent ainsi de 33 % en 2016 à 55 % en 2018.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 #### Développements des contenus sur le numérique
 
@@ -3726,7 +3604,6 @@ Audiences TV : En 2018, l’audience de TV5MONDE a atteint 42,1 Millions de tél
 Audiences numériques : En termes d’audiences numériques, l’indicateur du nombre de vidéos démarrées est passé 6,3 millions par mois en moyenne en 2016 à 19,7 millions par mois en 2018, tous environnements, numériques confondus Le détail des résultats figure dans l’analyse de l’indicateur n°2.2. En 2018, TV5MONDE continue à performer sur les principaux réseaux sociaux, où elle rassemble une communauté de près de 12 millions de membres.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2018 JUSTIFICATION AU PREMIER EURO Programme n° 847 TV5 Monde 137 -->
 
 ### 2. LES COMPTES EN 2018
 
@@ -3749,7 +3626,6 @@ La progression des frais généraux de 4,8 % en 2018 (+0,5 M€) est intégralem
 Les autres charges d’exploitation, constituées des coûts liés à la cyber-sécurité et à la sûreté des locaux, atteignent 2,8 M€, en progression de 0,1 M€, en raison des travaux réalisés en 2018 pour assurer la sûreté de l’immeuble, de ses installations et de son personnel.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 TV5 Monde Programme n° 847 JUSTIFICATION AU PREMIER EURO PLR 2018 -->
 
 Compte tenu des autres résultats (financier, exceptionnel) qui représentent globalement une charge de 0,1 M€, le compte de résultat 2018 consolidé par métier de TV5MONDE, incluant ses filiales nord-américaine et argentine, a été exécuté à l’équilibre.
 

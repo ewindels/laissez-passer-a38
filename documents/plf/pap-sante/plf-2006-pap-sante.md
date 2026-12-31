@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: DBGNORMALMSNSA.doc 30/09/05 09:09 -->
 
 # Projet de loi de finances
 
@@ -106,12 +105,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: PLF 2006 Mission : Santé -->
 
 # Récapitulations des crédits de la mission
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2006 Mission : Santé -->
 
 <!-- tableau id=p006-t163 pages=6 -->
 - **Titre** : Récapitulation des crédits par programme
@@ -125,7 +122,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2006 Mission : Santé -->
 
 <!-- tableau id=p007-t153 pages=7 -->
 - **Titre** : Récapitulation des crédits par programme et action
@@ -148,7 +144,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2006 Mission : Santé -->
 
 <!-- tableau id=p008-t154 pages=8 -->
 - **Titre** : Présentation des crédits par programme et titre
@@ -173,14 +168,12 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 # Programme 204 :
 
 # Santé publique et prévention
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -211,7 +204,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -240,7 +232,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p012-t131 pages=12 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -262,7 +253,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 #### Évaluation des dépenses fiscales1
 
@@ -284,7 +274,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -311,7 +300,6 @@ Action n°03 (73,65%)
 Action n°04 (2,33%)
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ### Présentation du programme
 
@@ -374,7 +362,6 @@ Cette politique s ‘inscrit dans une perspective de pluri-annualisation des act
 .
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ### Présentation des actions
 
@@ -443,7 +430,6 @@ Pour être efficace, la politique de santé publique doit s’appuyer sur une co
 La mise en œuvre de la politique de santé publique sur le terrain (dans les régions) repose sur l’action des GRSP qu’il convient d’installer et sur des actions territoriales en partenariat notamment avec les collectivités locales.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ###### 3. Observation, programmation, suivi et évaluation des programmes
 
@@ -496,7 +482,6 @@ Il s’agit de lutter contre l’alcoolisme et contre les consommations à risqu
 [^2]: 2 boissons pré-mélangées à base d’alcool additionné de soda, de jus de fruits, d’arôme ou de colorants. Conditionnées de façon attrayante, ces boissons sont souvent à forte teneur en sucre ou édulcorant, destinée à masquer l’amertume de l’alcool.
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ###### 2. Tabac
 
@@ -529,7 +514,6 @@ Des actions programmées sont engagées dans le cadre de la mise en place d’un
 [^3]: 3 Nous ne disposons pas en France de sources d’information permettant de quantifier globalement les impacts en termes de santé publique du phénomène violence tel qu’il est défini par l’OMS. Il existe cependant des données concernant les violences envers des catégories particulières de population (femmes, enfants, personnes âgées, etc.). Celles-ci proviennent de sources aussi diverses que les signalements, enquêtes, remontées de téléphonie sociale, etc.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ##### Action n° 03 : Pathologies à forte morbidité/mortalité
 
@@ -572,7 +556,6 @@ Cette sous action vise notamment à subventionner :
 - le plan de lutte contre la résistance aux antibiotiques.
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ###### 4. Le cancer
 
@@ -607,7 +590,6 @@ Cette sous-action repose sur l’amélioration de la connaissance de l’état d
 Cette action recouvre les pathologies jugées à moindre mortalité qui s’inscrivent dans la durée. Il s’agit de réduire les risques de survenue de handicaps ou de réduire leur gravité sur la vie des personnes malades par des actions de prévention et une meilleure prise en charge.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ###### La politique réglementaire et fiscale
 
@@ -670,7 +652,6 @@ Cette sous-action regroupe deux priorités de l’amélioration de la qualité d
 - Objectif lié Un objectif relatif à la qualité de vie reste à construire.
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ##### Objectifs et indicateurs
 
@@ -710,7 +691,6 @@ Cet objectif porte sur l’implication des usagers et le partenariat avec les as
 ###### Précisions méthodologiques :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 La participation effective d’une association agréée est mesurée par la présence effective aux séances plénières et de travail dans les instances. Les instances concernées sont les principales instances dans lesquelles les représentants des usagers sont prévus par la Loi (CNS, CRS, agences de l’Etat, CNAM, ONIAM, CRCI et instances hospitalières, etc.).
 
@@ -758,7 +738,6 @@ La stratégie d’action retenue consiste à :
 L’indication obtenue permettra de suivre et d’analyser rapidement la mortalité de la population. Le premier sous-indicateur concerne les délais de transmission des certificats de décès à l’INSERM. Lorsque cette transmission sera électronique et quasi-instantanée, cela permettra également à l’InVS de suivre, avec des délais très réduits par rapports aux décès, le nombre de décès. Le deuxième sous-indicateur concerne le temps complet d’analyse des certificats de décès qui permet une connaissance précise des causes de mortalité.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ###### Source des données : INSERM, Direction Générale de la Santé
 
@@ -805,7 +784,6 @@ La difficulté résulte du fait que cet indicateur est également dépendant d�
 Deux sous-indicateurs concernent plus particulièrement  la population féminine et celle des jeunes de 15 à 25 ans.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p025-t097 pages=25 -->
 - **Titre** : Indicateur n° 3 : Prévalence de la consommation régulière de cannabis chez les jeunes scolarisés de 17 ans
@@ -852,7 +830,6 @@ Le ratio du nombre de nouveaux cas de saturnisme sur le nombre de primo dépista
 L’indicateur est en construction : les données de l’année n sont recueillies à l’année n+2. Les dernières données sont disponibles pour 2002. Le taux de rendement observé en 2002 est de 11 %. En se fondant sur le nombre de plombémies de primo-dépistage chez les enfants mineurs envisagé en 2005 (de l’ordre de 7500 nouveaux dépistages annuels) du fait des mesures prises la même année pour l’amélioration de la prise en charge du dépistage, l’évolution en 2005 devrait montrer une baisse du ratio (entre 5 et 10 %, soit 7,5 %). En 2006, on peut se donner comme objectif de mieux cibler les nouveaux cas de saturnisme, dans ce cas, le rendement pourrait se rapprocher de celui de 2002. Des biais sont possibles toutefois notamment ceux inhérents à l’exhaustivité des résultats communiqués par les laboratoires.
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 Source des données : système national de surveillance du saturnisme piloté par l'InVS (les résultats de plombémies transmis par les laboratoires d'analyses aux centres anti-poisons sont collectés par l’InVS).
 
@@ -892,7 +869,6 @@ Les chiffres 2000 résultent du dernier baromètre santé. La valeur de l’indi
 ###### Source des données : InVS.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p027-t097 pages=27 -->
 - **Titre** : Indicateur n° 2 : Pourcentage des jeunes de 18 à 24 ans ayant utilisé un préservatif lors de leur dernier rapport.
@@ -971,7 +947,6 @@ Données 2004 :
 49
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 Le Baromètre santé est une enquête qui porte sur les connaissances, attitudes et comportement en matière de santé des personnes résidant en France. Sa répétition dans le temps permet de suivre les évolutions pour chaque thématique étudiée, au total, plus de douze sujets liés à la santé. Les chiffres 2000 résultent du dernier baromètre santé.
 
@@ -1022,7 +997,6 @@ L’indicateur pour l’année n est disponible à la fin de l’année n+1.
 Source des données : L’INSEE pour le dénominateur, les structures de gestion du dépistage organisé pour le numérateur, l’InVS pour la synthèse des données et la validation de l’indicateur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p029-t097 pages=29 -->
 - **Titre** : Indicateur n° 2 : Coût unitaire du dépistage organisé du cancer du sein.
@@ -1080,7 +1054,6 @@ Cet indicateur est en construction.
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ###### Précisions méthodologiques :
 
@@ -1089,7 +1062,6 @@ Cet indicateur est en cours d’élaboration en concertation avec l’INCA, lui-
 Source des données : A définir avec l’InCA.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ## Projet annuel de performances :
 
@@ -1128,7 +1100,6 @@ Les crédits du programme servent principalement à la mise en œuvre des plans 
 - Loi n° 75-535 du 30 juin 1975 relative aux institutions sociales et médico-sociales.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ### Justification par action
 
@@ -1177,7 +1148,6 @@ Sont également menées des actions portant sur l’observation et l’analyse d
 Ces crédits servent également au développement d’études portant sur les conditions réelles d’utilisation des produits de santé après leur commercialisation.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p033-t108 pages=33 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -1227,7 +1197,6 @@ Il s’agit par ailleurs d’actions relatives aux inégalités sociales de sant
 On trouve parmi ces actions des interventions sanitaires en direction de publics prioritaires : financement d’actions sur l’ensemble des déterminants de la santé et adaptation de ces actions de santé aux populations concernées.
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ##### Action n° 02 : Déterminants de santé
 
@@ -1284,7 +1253,6 @@ Ces crédits correspondent à une part de la subvention à l’INPES, le reste d
 Il s’agit en particulier de mettre en œuvre la partie sanitaire du plan gouvernemental de lutte contre les drogues illicites, le tabac et l’alcool 2004-2008 au travers en particulier d’actions d’éducations pour la santé. L’action passe par le soutien de nombreuses associations nationales ou plus locales œuvrant dans le domaine de l’alcool ou du tabac.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 . 3 502 008 € pour la mise en œuvre du plan national de lutte pour limiter l’impact sur la santé de la violence qui constitue l’un des cinq plans stratégiques prévus par la loi du 9 août 2004 relative à la politique de santé publique.
 
@@ -1337,7 +1305,6 @@ Il s’agit en particulier de la mise en place des dispositifs de surveillance e
 Il s’agit essentiellement de crédits correspondant à des dépenses de fonctionnement liées à l’action « cancer » en régions (609.796 €).
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p036-t092 pages=36 -->
 - **Titre** : SUBVENTIONS POUR CHARGES DE SERVICE PUBLIC
@@ -1384,7 +1351,6 @@ Il s’agit de mettre en œuvre le programme national "hépatites virales B et C
 Sont en particulier conduites des actions de formation au repérage des troubles psychiques chez les enfants et les jeunes. Sont également misent en place en régions des formations pluridisciplinaires à la crise suicidaire. Les crédits servent également à l’élaboration de guide-répertoire sur les acteurs locaux de la prévention du suicide. Enfin, un soutien financier est apporté aux associations nationales œuvrant dans ce champ.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 1,2 M € servent pour tous les plans inscrits dans cette action et en particulier le plan national stratégique maladies rares (pour son volet prévention).
 
@@ -1428,7 +1394,6 @@ Enfin, 42 M € correspondent au financement des actions recentralisées en appl
 Ces crédits correspondent à une part de la subvention à l’INPES, le reste de la subvention est ventilée sur les trois autres actions (voir détail dans la partie “ opérateurs ”).
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -1466,7 +1431,6 @@ Ces 3,7 M € servent au développement des plans et programmes de santé publiq
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ## Projet annuel de performances :
 
@@ -1495,7 +1459,6 @@ Commentaires : Deux opérateurs, l’INPES et l’INCA, reçoivent des crédits 
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p040-t099 pages=40 -->
 - **Titre** : Tableau des emplois des opérateurs – année 2004
@@ -1550,7 +1513,6 @@ Le premier contrat d’objectifs et de moyens de l’INPES est en préparation. 
 Description des principaux objectifs et indicateurs de l’opérateurs qui concourent à la réalisation des objectifs du programme :
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p041-t077 pages=41 -->
 | Objectifs opérationnels | Indicateurs de performance |
@@ -1584,7 +1546,6 @@ Description des principaux objectifs et indicateurs de l’opérateurs qui conco
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 Commentaires : La répartition des crédits par action n’est qu’indicative. Un financement de certaines actions 2006 par la Caisse Nationale de Solidarité Autonomie à hauteur de 3 M€ est envisagé.
 
@@ -1640,7 +1601,6 @@ public ; la coordination et le développement de l’effort de recherche sur le 
 - L’INCA se rattache à l’action n° 3 : Pathologies à forte morbidité / mortalité, sous-action 3-4 : Cancer.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 - L’Institut est constitué, dans des conditions prévues par le décret n° 2005-419 du 3 mai 2005, sous forme d’un groupement d’intérêt public entre l’Etat et les différents acteurs de la lutte contre le cancer (caisses nationales d’assurance maladie, INSERM, CNRS, fédérations hospitalières et associations de patients). L’Etat est représenté par le ministère de la Santé et des Solidarités (directions générales de la Santé, de la Sécurité sociale et de l’Hospitalisation et de l’offre de soins) et par le ministère chargé de la recherche.
 
@@ -1689,7 +1649,6 @@ Budget prévisionnel 2005
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 <!-- tableau id=p044-t102 pages=44 -->
 - **Titre** : Consolidation des emplois de l’opérateur
@@ -1704,7 +1663,6 @@ Budget prévisionnel 2005
 La très forte augmentation du nombre des emplois entre 2004 et 2006 s’explique par la mise en place de l’INCA.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -1752,7 +1710,6 @@ Qualité de la vie et handicaps
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2006 Programme 204 : Santé publique et prévention -->
 
 ##### Observations
 
@@ -1761,14 +1718,12 @@ Modalités de ventilation des dépenses du programme 1/ Le présent programme b�
 répartis analytiquement entre les différents programmes de politique publique de la mission « Santé » en fonction des organigrammes réels des services centraux et déconcentrés. 2/ A l’intérieur du programme, ces dépenses sont réparties au prorata de la masse financière des actions. Les dépenses d’état major et de statistiques, d’études et de recherche sont réparties, sauf affectation directe, au prorata de la masse financière des actions. La subvention au GIP Esther est affectée à l’action “Pathologie à forte morbidité/mortalité“ du programme.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 # Programme 171 :
 
 # Offre de soins et qualité du système de soins
 
 <!-- p. 48 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -1797,7 +1752,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -1824,7 +1778,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 <!-- tableau id=p050-t131 pages=50 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -1844,7 +1797,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 #### Évaluation des dépenses fiscales4
 
@@ -1862,7 +1814,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 [^4]: 4 Les dépenses fiscales sont décrites dans le tome II de l’annexe au projet de loi de finances intitulée « Évaluation des voies et moyens ». Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier et précisées dans le projet annuel de performances. Les montants indiqués sont des estimations. Lorsqu’aucun montant ne figure, la lettre « ε »signifie que le coût est estimé à moins de 0,5 million d’euros ; l’abréviation « nc » signifie « non chiffrable » et l’astérisque « * » signifie que l’évaluation de cette mesure fiscale n’est pas disponible lors de la mise sous presse de cette annexe, mais figure en revanche dans le tome II de l’annexe « Évaluation des voies et moyens ».
 
 <!-- p. 52 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -1886,7 +1837,6 @@ Action n°02 (1,21%)
 Action n°03 (29,25%)
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ### Présentation du programme
 
@@ -1937,7 +1887,6 @@ Un BOP permettra le pilotage de la mise en œuvre du programme par les divers ac
 \1. Finalités En amont, l’Etat doit garantir une formation initiale et continue de haut niveau pour chacune des professions de santé.
 
 <!-- p. 54 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 Il doit veiller à ce que l’offre de soins soit dispensée dans de bonnes conditions et porter son attention sur la sécurité, la qualité et l’adaptation de la prise en charge sanitaire, l’amélioration constante des performances de soins, la sécurité du personnel et des patients et le respect des droits de ces derniers, notamment au travers d’une transparence accrue. Il doit, par ailleurs, anticiper et aider à la diffusion des innovations diagnostiques et thérapeutiques et favoriser le progrès médical (bonnes pratiques, techniques, etc.). Ces objectifs doivent être poursuivis, dans le contexte financier difficile que traverse l’assurance maladie, dans le souci d’une allocation optimale des moyens disponibles et dans la recherche constante d’une amélioration de l’efficience des établissements de santé.
 
@@ -2012,7 +1961,6 @@ Concrètement, les objectifs sont donc de :
 ###### 2. Les principales activités
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 2.1. Simplifier et moderniser le dispositif de l’organisation des soins, pour accroître l’adaptabilité du système de soins à l’évolution des besoins de santé, en tenant compte des ressources humaines et financières disponibles :
 
@@ -2091,7 +2039,6 @@ Dans cette perspective, mener des actions spécifiques dans certains secteurs ou
 - les charges de frais de justice et de réparations civiles éventuelles.
 
 <!-- p. 56 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 A terme et conformément aux orientations retenues pour le traitement des opérateurs de l’Etat dans le cadre de la mise en œuvre de la loi organique du 1er août 2001, les subventions globales aux opérateurs s’imputeront sur les différentes actions conformément à la répartition indicative notifiée à l’opérateur.
 
@@ -2142,7 +2089,6 @@ L’objectif global du programme est de mettre en mesure le dispositif de soins,
 La mesure la plus globale de satisfaction de cet objectif est donc le taux de couverture de ces besoins, tant du point de vue quantitatif que qualitatif. Pour valider la pertinence du programme, il n’est toutefois pas possible de se référer aux données épidémiologiques générales relatives à l’état de santé de la population car elles dépendent d’autres programmes de la même mission mais surtout de facteurs généraux et exogènes (démographie, environnement, etc.). De plus, la diversité des modes d’action concourant à l’objectif interdit de pouvoir trouver un indicateur synthétique qui soit lié directement à l’ensemble des résultats intermédiaires ou finaux du programme. Enfin, malgré la faiblesse relative du financement du système de soins par l’Etat, il est apparu nécessaire de centrer les indicateurs sur les domaines où les crédits de l’Etat interviennent de manière significative. Trois objectifs, développés ci-dessous, ont ainsi pu être proposés pour 2006. Un objectif supplémentaire sera mis en place à l’horizon 2007, en raison du système d’information important qu’il suppose et qui reste à construire. Il portera sur la mesure de la politique de gestion des ressources humaines de la fonction publique hospitalière, qui constitue une part importante des activités de la DHOS.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ###### Objectif n° 1 (du point de vue du citoyen) : Optimiser le pilotage de l’offre de soins.
 
@@ -2181,7 +2127,6 @@ L’amélioration de la qualité et de l’efficacité du système de soins pass
 L’indicateur proposé permet de mesurer dans sa globalité le taux de mise en œuvre des recommandations de la HAS et de donner ainsi la mesure de la réactivité du système de soins à ce qui constitue un ensemble d’évolutions positives pour l’usager.
 
 <!-- p. 58 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 <!-- tableau id=p058-t122 pages=58 -->
 - **Titre** : Indicateur n° 1 : Taux de recommandations de la Haute autorité de santé (HAS) suivies
@@ -2221,7 +2166,6 @@ L’année cible ainsi que les valeurs cible à atteindre par les deux sous-indi
 L’indicateur est en construction. Les premières données, relatives à l’année 2005, seront disponibles dans le PAP joint au PLF 2007.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ## Projet annuel de performances :
 
@@ -2262,7 +2206,6 @@ Les crédits de fonctionnement de cette action correspondent à 4 000 144 € en
 Ils se décomposent en moyens consacrés à l’organisation de concours nationaux de la fonction publique hospitalière (praticiens des établissements publics de santé, épreuves nationales classantes, internats d’odontologie, de médecine du travail, de pharmacie, internat à titre étranger, directeur d’établissement, attaché d’administration hospitalière) et à la réalisation d’études et de projets ou à l’achat de prestation réalisés par la direction de l’hospitalisation et de l’organisation des soins.
 
 <!-- p. 60 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 - Les crédits dédiés à la réalisation des concours s’élèvent à 2 546 000 € en AE et CP. Ils recouvrent les dépenses occasionnées par :
 
@@ -2301,7 +2244,6 @@ Les crédits d’intervention de cette action couvrent les dépenses assumées p
 1 - Les crédits dédiés à la formation médicale initiale des internes sont de 50 998 926 € en AE et CP Ils correspondent à la rémunération des internes de spécialité durant les stages que ceux-ci peuvent effectuer dans des organismes extrahospitaliers ou dans des cabinets libéraux, ainsi qu’aux indemnités de maîtres de stages perçues par les praticiens libéraux comme indiqué dans les deux tableaux ci-dessous. Le CHU dont relève l’interne effectuant un stage extrahospitalier continue pendant ce stage à assurer le versement des émoluments forfaitaires, et des charges sociales y afférentes, de l’interne. Les internes de médecine générale effectuent un stage de six mois auprès de médecins généralistes agréés. Ces derniers, agréés par les UFR en qualité de maître de stage perçoivent des honoraires pédagogique versés par les UFR. Comme la rémunération des internes reversée aux CHU, les honoraires pédagogiques fait l’objet d’un remboursement auprès des UFR. Ces dépenses sont ainsi prévues :
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 <!-- tableau id=p061-t078 pages=61 -->
 | Objet | Nombre | Coût unitaire annuel | Durée annuelle | Coût total | Catégorie |
@@ -2347,7 +2289,6 @@ Les crédits s’élèvent à 1.068.000 € pour 2006.
 En conformité avec la politique du ministère de la santé pour le développement des réseaux de santé, des crédits sont prévus pour apporter un soutien financier aux acteurs contribuant à ce développement, notamment par leur action auprès des professionnels de santé et leur soutien apporté aux promoteurs de réseaux. La Coordination nationale des réseaux (CNR), en raison du rôle important qu’elle tient en matière d’animation et de promotion en ce domaine, bénéficie en premier lieu ce soutien, à hauteur, en moyenne, de 120 000 euros. Par ailleurs, 30 000 euros sont réservés pour des actions ponctuelles.
 
 <!-- p. 62 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ##### Action n° 03 : Soutien
 
@@ -2385,7 +2326,6 @@ La subvention de l’Etat en 2006 pour l’ATIH s’élève à 1 557 100 €.
 Créé en 1993, le GIP CPS a pour objet de créer et de gérer les conditions garantissant l’indépendance et la responsabilité des différents acteurs du secteur sanitaire et social dans l’utilisation des cartes des professionnels de santé qui sont des cartes électroniques individuelle assurant la sécurisation des télétransmissions des documents liés à des actes ou prestations remboursables par l’assurance maladie. Ce GIP est constitué entre les différents acteurs concernés par l’identification des professionnels de santé : Etat, Ordres, régimes d’assurance maladie utilisateurs de Sesam-Vitale (CNAMTS, CCMSA, CANAM)
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ainsi que des représentants de mutuelles et de syndicats professionnels. A l’initiative des membres du GIP, des missions d’intérêt commun relatives à la gestion des données des professionnels de santé peuvent être confiées au groupement.
 
@@ -2419,7 +2359,6 @@ Ces financements concourent à la réhabilitation d’établissements de santé 
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ## Projet annuel de performances :
 
@@ -2458,7 +2397,6 @@ Il est prévu en 2006 la création de 2 emplois pour l’ATIH.
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ### Présentation des principaux opérateurs
 
@@ -2502,7 +2440,6 @@ Le processus de contractualisation contribue à un pilotage rénové des ARH. Il
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 #### Budget prévisionnel de l’opérateur
 
@@ -2556,7 +2493,6 @@ Budget prévisionnel de l’opérateur
 ###### Total autres emplois en fonction dans l’opérateur : 61,4 ETP
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -2601,7 +2537,6 @@ Soutien
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: PLF 2006 Programme 171 : Offre de soins et qualité du système de soins -->
 
 ##### Observations
 
@@ -2610,14 +2545,12 @@ Modalités de ventilation des dépenses du programme 1/ Le présent programme b�
 répartis analytiquement entre les différents programmes de politique publique de la mission « Santé » en fonction des organigrammes réels des services centraux et déconcentrés. 2/ A l’intérieur du programme, ces dépenses sont réparties au prorata de la masse financière des actions. Les dépenses d’état major et de statistiques, d’études et de recherche sont réparties, sauf affectation directe, au prorata de la masse financière des actions. 3/ Les dépenses de l’action “ Soutien ” du programme “ Offre de soins et qualité du système de soins ” sont réparties également entre les deux actions du programme.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 # Programme 136 :
 
 # Drogue et toxicomanie
 
 <!-- p. 70 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ## Présentation des crédits du programme et des dépenses fiscales associées
 
@@ -2646,7 +2579,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 #### Présentation par action et titre des crédits votés pour 2005 (loi de finances initiale)
 
@@ -2673,7 +2605,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 <!-- tableau id=p072-t131 pages=72 -->
 - **Titre** : Présentation des crédits par titre et catégorie
@@ -2691,7 +2622,6 @@ répartis analytiquement entre les différents programmes de politique publique 
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ## Projet annuel de performances : Présentation du programme, des actions, des objectifs et des indicateurs
 
@@ -2715,7 +2645,6 @@ Action n°02 (14,73%)
 Action n°03 (3,21%)
 
 <!-- p. 74 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ### Présentation du programme
 
@@ -2762,7 +2691,6 @@ Le programme s’appuie sur quatre opérateurs : il s’agit des trois groupemen
 Le programme s’articule autour de trois actions prioritaires :
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 - la coordination interministérielle des volets préventif, sanitaire et répressif, tant au niveau national que territorial ;
 
@@ -2805,7 +2733,6 @@ La définition d’un nouveau plan ambitieux de lutte contre les drogues illicit
 Le programme drogue et toxicomanie piloté par la MILDT s’inscrit dans cet objectif global conforme au décret du 15 septembre 1997, qui lui confie le rôle d’animation et de coordination des ministères compétents. Les objectifs retenus sont donc des objectifs secondaires relatifs à la capacité de la MILDT de mobiliser l’ensemble des partenaires institutionnels autour des objectifs du plan, de rendre plus lisible et plus cohérente la politique de lutte contre la drogue au niveau central et territorial, d’améliorer la pertinence des dispositifs expérimentaux d’intervention (la MILDT n’ayant pas vocation à les financer de façon pérenne) et celle des échanges internationaux en matière de lutte contre les drogues.
 
 <!-- p. 76 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ### Présentation des actions
 
@@ -2852,7 +2779,6 @@ Il est demandé à ces chefs de projets de coordonner, sous l’autorité du pr�
 - de toute action entrant dans les grands axes du plan gouvernemental.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 <!-- tableau id=p077-t078 pages=77 -->
 |  |
@@ -2892,7 +2818,6 @@ Cet objectif vise à renforcer le pilotage interministériel de la MILDT :
 -Au niveau territorial, l’ensemble des priorités définies au niveau national est relayé par les chefs de projets départementaux drogues et dépendances auxquels la MILDT demande, dans le cadre de leur mission de coordination et de cohérence des différentes politiques publiques de lutte contre la drogue, le tabac et l’alcool, de traduire les orientations gouvernementales par la mise en place de plans territoriaux drogues et dépendances articulés avec les différents dispositifs et schémas locaux existants.
 
 <!-- p. 78 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 -Au travers de son réseau d’opérateurs et de son réseau des CIRDD, la MILDT offre un ensemble d’outils communs d’information de formation et de connaissances nécessaire à la conduite des actions portées par les ministères et leurs services déconcentrés.
 
@@ -2943,7 +2868,6 @@ Précisions méthodologiques : les plans territoriaux étant en cours d’élabo
 Sources des données : Rapport d’activité des chefs de projet.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ##### Action n° 02 : Expérimentation de nouveaux dispositifs partenariaux de prévention, de prise en charge et d’application de la loi
 
@@ -2999,7 +2923,6 @@ Afin de mesurer l’atteinte de cet objectif a été retenu un indicateur qui pe
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 Précisions méthodologiques : Chaque année la MILDT définit le nombre de dispositifs expérimentaux du plan qu’elle va mettre en œuvre, elle estime la durée d’expérimentation nécessaire ainsi que les modalités de l’évaluation et les repreneurs potentiels du dispositif.
 
@@ -3050,7 +2973,6 @@ A cet effet il convient de favoriser les échanges des compétences et des expé
 L’action internationale revêt une importance particulière dans la mesure où la lutte contre la drogue appelle une approche transnationale. La MILDT, par ce programme, s’attachera à aider les ministères à mieux intervenir dans les zones géographiques sensibles, à exporter l’expérience française et à mieux connaître les expériences étrangères et européennes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 Afin d’améliorer les résultats attendus des actions d’assistance technique internationales, menées conjointement par la MILDT et les ministères des affaires étrangères et de l’intérieur, un comité de pilotage de la coopération internationale définit pour une période de trois ans les zones géographiques prioritaires dans lesquelles des actions d’assistance technique sont requises. Une évaluation au terme de trois années est menée par les administrations, concernant les protocoles d’échange techniques mis en œuvre. Un suivi, à moyen et long terme, des retombées en matière de retour en sécurité intérieure est envisagé.
 
@@ -3067,7 +2989,6 @@ Précisions méthodologiques : zones prioritaires en 2005 : Etats de la CEI, Afr
 ###### Sources des données : Ministère des Affaires Etrangères, Ministère de l’Intérieur., direction des douanes, direction de la gendarmerie, CIFAD, chefs de projet de régions frontalières
 
 <!-- p. 82 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ## Projet annuel de performances :
 
@@ -3107,7 +3028,6 @@ Les dépenses de personnel figurent dans le programme « Conduite et soutien des
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3138,7 +3058,6 @@ Les trois autres opérateurs voient leurs dotations reconduites en 2006 ou très
 L’association Toxibase organise la mise à disposition de nombreuses bases documentaires à l’ensemble du réseau des CIRDD, dont plus de 33.500 références documentaires avec une progression d’environ 2.500 documents référencés par an. Elle gère également une base des outils de prévention qui comporte 687 références dont 44 validées par la commission de validation des outils de prévention mise en place par la MILDT. L’association édite une revue dont les abonnements lui permettent de bénéficier de ressources propres à hauteur de 0,03 M€. Pour 2006, l’association doit permettre la labellisation par la MILDT de 6 CIRDD régionaux supplémentaires et organiser un véritable réseau de ces 12 premiers CIRDD par un pilotage technique performant.
 
 <!-- p. 84 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 Le GIP DATIS est un groupement d’intérêt général interministériel de téléphonie qui a pour vocation de conseiller et de prévenir sur les consommations et de rappeler l’interdit. Le GIP reçoit en moyenne 1.200 appels / jour et traite environ 210 appels à contenu, l’Internet reçoit environ 500 demandes d’informations par mois. En 2005, à la demande de la MILDT, l’ouverture de ligne “ écoute cannabis ”, qui a relayé la campagne menée par les pouvoirs publics, a généré durant cette campagne 44% d’appels supplémentaires à destination d’un large public (particulièrement des parents d’adolescent ayant de réels problèmes de consommation, des jeunes adultes souhaitant arrêter leur consommation..). Le maintien de la subvention 2006 au niveau de 2005 est lié à l’incidence des prochaines campagnes “ cannabis ” qui généreront un accroissement de l’activité similaire à celui de 2005.
 
@@ -3170,7 +3089,6 @@ Cette enveloppe a été calculée sur la base de critères épidémiologiques (p
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ##### Justification des éléments de la dépense par nature
 
@@ -3210,7 +3128,6 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ## Projet annuel de performances :
 
@@ -3249,7 +3166,6 @@ Les crédits d’intervention de cette action couvrent l’approche transnationa
 <!-- /tableau -->
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ### Présentation des principaux opérateurs
 
@@ -3296,7 +3212,6 @@ Budget prévisionnel 2006
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 <!-- tableau id=p088-t088 pages=88 -->
 - **Titre** : Dépenses de l’opérateur
@@ -3346,7 +3261,6 @@ L’Etat est représenté par les ministères chargés : de la santé, des affai
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 #### Budget prévisionnel 2006
 
@@ -3396,7 +3310,6 @@ L'Observatoire Français des Drogues et des Toxicomanies (OFDT) est un Groupemen
 L’Etat est représenté par les ministères concernés par la lutte contre la drogue et les toxicomanies :  Emploi et Solidarité, Santé, Ville, Justice, Défense, Intérieur, affaires étrangères, Economie finances et Industrie, Jeunesse et sports, Education nationale et Recherche.
 
 <!-- p. 90 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 #### Financements de l’État
 
@@ -3442,7 +3355,6 @@ Budget prévisionnel 2006
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ##### Toxibase
 
@@ -3494,7 +3406,6 @@ Budget prévisionnel 2006
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ## Projet annuel de performances : Coûts du programme et des actions
 
@@ -3543,7 +3454,6 @@ Coopération internationale
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2006 Programme 136 : Drogue et toxicomanie -->
 
 ##### Observations
 

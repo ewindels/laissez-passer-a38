@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -158,7 +157,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Conseil et contrôle de l'État
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -189,7 +187,6 @@ Le programme a pour finalité la mise en œuvre des articles 15 et 14 de la Déc
 Le programme 340 « Haut Conseil des finances publiques » (HCFP) regroupe les moyens nécessaires au Haut Conseil des finances publiques. Créé par une disposition de la loi organique n°2012-1403 du 17 décembre 2012 relative à la programmation et à la gouvernance des finances publiques, cet organisme indépendant du Gouvernement et du Parlement est présidé par le Premier président de la Cour des comptes et comprend dix membres.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Conseil et contrôle de l'État Mission 9 -->
 
 Le Haut Conseil des finances publiques est chargé d’une mission spécifique qui contribue à la bonne gouvernance des finances publiques en rendant un avis sur les prévisions macro-économiques ainsi que sur l’estimation de produit intérieur brut potentiel sur lesquelles repose le projet de loi de programmation des finances publiques.
 
@@ -224,7 +221,6 @@ Cette mobilisation a permis d’atteindre puis de dépasser l’objectif assign�
 Par ailleurs, afin de poursuivre et de renforcer la réduction des délais de jugement des tribunaux administratifs et des cours administratives d’appel, les efforts engagés ont été maintenus afin de moderniser la gestion des ressources humaines et améliorer l’efficacité des procédures, en adaptant notamment le mode de traitement des affaires à leur complexité réelle.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Parallèlement, la mise en œuvre d’un plan d’action au bénéfice de la Cour nationale du droit d’asile (CNDA), associée à une modernisation des méthodes de travail et à une nouvelle organisation plus rationnelle, ont permis d’accroître considérablement la capacité de jugement de cette juridiction.
 
@@ -245,7 +241,6 @@ La crise sanitaire, économique et sociale a bouleversé la situation et les per
 L'année 2021 a été également marquée par la mise en œuvre des transformations du plan stratégique JF 2025, initié depuis juin 2020. Il s'agit notamment du renforcement des capacités d’analyse des données produites par l’administration, de l’approfondissement des travaux sur la transition écologique et au renforcement des liens avec le monde du savoir par la signature de conventions avec plusieurs institutions universitaires et scientifiques. Ces actions démontrent la forte volonté qui anime les membres des juridictions financières pour le renforcement de leurs institutions.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Conseil et contrôle de l'État Mission 11 -->
 
 ##### OBJECTIFS ET INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -281,7 +276,6 @@ Source des données :   CESE
 23 travaux ont été produits par le Conseil en 2021. Il convient de rappeler que l’année a été marquée par un changement de mandature, la mandature précédente ayant vu son mandat exceptionnellement prolongé jusqu’au 31 mars 2021. Cette période de transition se traduit généralement par une production plus faible (15 travaux produits en 2016 comme en 2011, première année des deux mandatures précédentes). L’installation d’une nouvelle gouvernance, de nouvelles formations de travail, l’adoption d’un nouveau règlement intérieur conforme à la loi organique du 15 janvier 2021, comme le démarrage des travaux appellent nécessairement du temps. Dès le mois de juin 2021, a par ailleurs été lancée la préparation d’une « Conférence des enjeux » qui s’est tenue en octobre 2021, permettant d’établir collectivement les orientations stratégiques dans lesquelles s’inscrivent désormais les travaux du Conseil.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 ##### OBJECTIF 2 : Contribuer à l'amélioration de la gestion publique et des politiques publiques (P164)
 
@@ -312,7 +306,6 @@ Il en ressort que 78 % des recommandations suivies par les juridictions financi
 Les juridictions financières maintiennent un objectif de 75 % dans la mise en œuvre, partielle ou totale, de leurs recommandations. Cette cible tient compte des caractéristiques parfois très diverses des recommandations : certaines, portant sur la gestion des administrations et organismes contrôlés, sont assez souvent mises en œuvre rapidement alors que celles plus stratégiques, appelant de véritables changements de fond dans les processus ou politiques publiques, sont plus longues et plus difficiles à mettre en œuvre.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2021 Bilan de la programmation pluriannuelle Conseil et contrôle de l'État Mission 13 -->
 
 ##### OBJECTIF 3 : Réduire les délais de jugement (P165)
 
@@ -355,12 +348,10 @@ Mode de calcul: somme des délais de jugement des dossiers de l’année (y comp
 Le nombre de décisions rendues a atteint un nouveau pic historique avec 68  403 décisions, soit une augmentation de 63% par rapport à 2020 et de 3% par rapport à 2019. Ce nombre de décisions n’avait encore jamais été atteint.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Conseil et contrôle de l'État Mission Bilan de la programmation pluriannuelle PLR 2021 -->
 
 Le stock a été maîtrisé malgré la très forte augmentation des recours et s’établit à 33  353 affaires en 2021 contre 33 513 dossiers en 2020. Le délai moyen de jugement, qui s’était dégradé en 2020 sous l'effet de la crise sanitaire, s’est amélioré en 2021 et s’établit à 7 mois et 8 jours contre 8 mois et 8 jours en 2020, soit un gain d’un mois. Pour les affaires relevant de la procédure normale, il a baissé de deux mois pour atteindre 8 mois et 16 jours contre 10 mois et 19 jours fin 2020. Pour les affaires relevant de la procédure accélérée, il passe à 4 mois contre 3 mois et 21 jours en 2020. Quant au délai prévisible moyen de jugement, qui traduit la capacité de la juridiction à juger la totalité des affaires en stock, il baisse significativement. Il s’établit à 5 mois et 25 jours contre 9 mois et 17 jours à la fin de l’année 2020, soit une baisse de près de 4 mois. Une activité normale devrait permettre de se rapprocher des objectifs de délai, tels qu’ils ont été fixés par la loi, en 2022 si aucun événement ne vient perturber la productivité de la Cour.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Conseil et contrôle de l'État Mission 15 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -405,7 +396,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -459,7 +449,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2021 Récapitulation des crédits et des emplois Conseil et contrôle de l'État Mission 17 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -523,7 +512,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Conseil et contrôle de l'État Mission Récapitulation des crédits et des emplois PLR 2021 -->
 
 <!-- p. 19 -->
 
@@ -532,7 +520,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 165 : Conseil d'État et autres juridictions administratives
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Conseil d'État et autres juridictions administratives Programme n° 165 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -561,7 +548,6 @@ A la CNDA, le délai moyen constaté (DMC) des affaires relevant de la procédur
 Par ailleurs, en 2021, les référés jugés en premier ressort par le Conseil d’État ont été près de quatre fois plus nombreux qu’en 2019. Au sein des 936 référés jugés par le Conseil d’État, 412, soit 44%, portaient sur des mesures en lien avec le covid-19.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Bilan stratégique Programme n° 165 21 -->
 
 Le dispositif de question prioritaire de constitutionnalité (QPC), entré en vigueur le 1er mars 2010, a été activement mis en œuvre et continue de représenter une charge significative pour les juridictions administratives, en particulier, pour le Conseil d’État, en tant que filtre des QPC pour le Conseil constitutionnel.
 
@@ -596,7 +582,6 @@ Par ailleurs, la généralisation à la totalité des juridictions d’une déma
 ##### INDICATEUR 4.1 : Proportion des textes examinés en moins de deux mois par les sections administratives du Conseil d'État
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -642,7 +627,6 @@ Mode de calcul: somme des délais de jugement des dossiers de l’année (y comp
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 23 -->
 
 Commentaires techniques
 
@@ -681,7 +665,6 @@ Le nombre de décisions rendues a atteint un nouveau pic historique avec 68  40
 Le stock a été maîtrisé malgré la très forte augmentation des recours et s’établit à 33  353 affaires en 2021 contre 33 513 dossiers en 2020. Le délai moyen de jugement, qui s’était dégradé en 2020 sous l'effet de la crise sanitaire, s’est amélioré en 2021 et s’établit à 7 mois et 8 jours contre 8 mois et 8 jours en 2020, soit un gain d’un mois. Pour les affaires relevant de la procédure normale, il a baissé de deux mois pour atteindre 8 mois et 16 jours contre 10 mois et 19 jours fin 2020. Pour les affaires relevant de la procédure accélérée, il passe à 4 mois contre 3 mois et 21 jours en 2020. Quant au délai prévisible moyen de jugement, qui traduit la capacité de la juridiction à juger la totalité des affaires en stock, il baisse significativement. Il s’établit à 5 mois et 25 jours contre 9 mois et 17 jours à la fin de l’année 2020, soit une baisse de près de 4 mois. Une activité normale devrait permettre de se rapprocher des objectifs de délai, tels qu’ils ont été fixés par la loi, en 2022 si aucun événement ne vient perturber la productivité de la Cour.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2021 -->
 
 1.2. La proportion des affaires de plus d’un an en attente de jugement, qui était de 26,7 % à la fin de l’année 2020, ne s’élève plus qu’à 12,1 % fin 2021. Cette réduction importante du nombre d’affaires anciennes en instance démontre l’effort important fait par la juridiction pour assainir la situation du stock.
 
@@ -725,7 +708,6 @@ Mode de calcul :
 L’évolution des taux d’annulation doit être interprétée avec précaution. En effet, les variations ne sont pas uniquement liées à la qualité des décisions, mais peuvent dépendre de la nature du contentieux (certains contentieux étant davantage susceptibles d'appel ou de recours en cassation) ou de revirements de jurisprudence. Sous ces réserves, l'indicateur constitue un moyen de s’assurer que l’augmentation du nombre de décisions rendues par les juridictions ne se traduit pas par une dégradation de la qualité des jugements.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 25 -->
 
 Le taux d’annulation par les cours administratives d’appel des jugements des tribunaux administratifs est stable pour la cinquième année consécutive. Son niveau est conforme à l’objectif fixé.
 
@@ -773,7 +755,6 @@ Les données brutes désignent l’ensemble des requêtes enregistrées et trait
 Les données nettes désignent l’ensemble des requêtes enregistrées et traitées dans les juridictions au cours d’une période hormis celles référencées comme appartenant aux séries (affaires relatives à une question ayant déjà fait l’objet d’une décision juridictionnelle et n’appelant pas de nouvelle appréciation ou qualification de faits).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -825,7 +806,6 @@ Aussi bien dans les cours que dans les tribunaux, le nombre de dossiers traités
 Le nombre de dossiers traités par agents de greffe est directement corrélé à l’activité des juridictions. En 2021 cet indicateur a augmenté par rapport à 2020. Comme pour les magistrats, les résultats de l’année 2021 sont supérieurs aux prévisions actualisées et aux résultats de l’année 2019.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Objectifs et indicateurs de performance Programme n° 165 27 -->
 
 ###### Devant la Cour nationale du droit d’asile :
 
@@ -867,12 +847,10 @@ Les sections administratives ont connu une activité soutenue en 2021 : elles on
 Les formations administratives ont adapté leur rythme d’activité à l’augmentation de leur charge afin de maîtriser les délais d’examen des textes qui leur étaient soumis : elles ont ainsi rendu plus de 98% de leurs avis dans un délai inférieur à deux mois.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Conseil d'État et autres juridictions administratives Programme n° 165 Objectifs et indicateurs de performance PLR 2021 -->
 
 L’aridité des chiffres ne doit pas dissimuler la complexité croissante du travail des sections, saisies de textes techniques et sensibles qui traduisent la nature des problématiques auxquelles notre pays fait actuellement face. D’importants projets de texte proposant des évolutions institutionnelles et de politiques publiques majeures ont ainsi été soumis à l’examen du Conseil d’État. Tel est notamment le cas du projet de loi constitutionnelle relatif à la protection de l’environnement, du projet d’ordonnance portant réforme de l’encadrement supérieur de la fonction publique de l’État, de la proposition de loi organique relative à la gestion des finances publiques ainsi que des textes intervenus dans les domaines de la sécurité sociale, de la famille, et de la protection des victimes de violence. La tendance, qui semble s’ancrer, de l’élargissement du périmètre et de la complexification des dispositions juridiques envisagées, conduit le Conseil d’État à adapter son travail.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 29 -->
 
 ## Présentation des crédits
 
@@ -931,7 +909,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -982,7 +959,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 31 -->
 
 <!-- tableau id=p031-t346 pages=31 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1017,7 +993,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Conseil d'État et autres juridictions administratives Programme n° 165 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1068,7 +1043,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conseil d'État et autres juridictions administratives Programme n° 165 33 -->
 
 <!-- tableau id=p033-t136 pages=33 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1099,7 +1073,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -1146,7 +1119,6 @@ L’aridité des chiffres ne doit pas dissimuler la complexité croissante du tr
 En LFI 2021, le budget du programme 165 « Conseil d’État et autres juridictions administratives » a été fixé, hors fonds de concours et attributions de produits, à 469,44 M€ en AE et 451,70 M€ en CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 35 -->
 
 ##### MODIFICATIONS DE MAQUETTE
 
@@ -1175,7 +1147,6 @@ Le décret n°2022-106 du 1er février 2022 portant annulation de crédits a ann
 229 440 € en AE et CP, dont 22 867 € pour le titre 2, ont été ouverts au titre des attributions de produits provenant de la vente de documentation contentieuse (abonnements pour recevoir les jugements et arrêts ainsi que les conclusions des rapporteurs publics), de cessions de biens mobiliers et de la valorisation du patrimoine immatériel du Conseil d’État et des juridictions administratives.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1226,7 +1197,6 @@ Au titre de l’exercice 2021, aucune opération de fongibilité asymétrique n�
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 37 -->
 
 La consommation 2021 du plafond d'emplois s'élève à 4 194 ETPT soit une augmentation de 80 ETPT par rapport à la consommation 2020. Cette hausse résulte, d'une part, de l’impact du schéma d’emplois réalisé en 2021 (+70 ETPT pour 42 créations d’emplois) et de l’extension en année pleine du schéma d’emplois 2020 (+11 ETPT), soit un impact pour 2021 de +81 ETPT.
 
@@ -1260,7 +1230,6 @@ Le schéma d’emplois de +28 ETP, initialement prévu pour 2021, a été major�
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p038-t127 pages=38 -->
 - **Unité** : (en ETP)
@@ -1316,7 +1285,6 @@ Les apprentis ont été affectés dans les services centraux du Conseil d'État 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 39 -->
 
 Les agents de greffe titulaires sont gérés conjointement par le Conseil d'État et le ministère de l'intérieur et figurent, à ce titre, dans la colonne des effectifs partiellement gérés. Ainsi, une part importante des activités de gestion des ressources humaines est réalisée pour le compte du ministère de l'intérieur.
 
@@ -1391,7 +1359,6 @@ L'allocation d'aide au retour à l'emploi a concerné 191 personnes en 2021 pour
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 La ligne « Autres » de la rubrique « Débasage de dépenses au profil atypique » comprend le remboursement 2020 des personnels mis à disposition.
 
@@ -1418,7 +1385,6 @@ Le « glissement vieillesse technicité » solde s'est établi en 2021 à 1,17 �
 Les coûts moyens d'entrée et de sortie sont susceptibles de faire apparaître des fluctuations significatives dues au nombre limité d'emplois du programme, aux modalités de recrutement ainsi qu'à l'exigence de mobilité qu'implique la carrière des membres du Conseil d’État et des magistrats administratifs. De plus, les entrées pour les agents de greffe, dont les postes sont soumis aux mouvements du ministère de l'intérieur, se rapportent en partie à des personnels dont la carrière est plus avancée que les personnes concernées par les sorties.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 41 -->
 
 <!-- tableau id=p041-t161 pages=41 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -1455,7 +1421,6 @@ Le programme « Conseil d’État et autres juridictions administratives » ne c
 La ligne « Autres » correspond aux dépenses d'action médicale et sociale (convention pour l'aide à la mobilité, frais de gestion pôle emploi, accompagnement social à travers l'UDAF, produits pharmaceutiques et vaccins, prothèses et matériels pour agents handicapés, honoraires médecin, chèques cadeaux de Noël, bourses d'études, frais de fonctionnement de la Fondation d'Aguesseau).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 ##### COÛTS SYNTHÉTIQUES
 
@@ -1492,7 +1457,6 @@ Le programme pour l’extension du tribunal administratif de Dijon a été achev
 Le marché de maîtrise d’œuvre pour l’opération de réhabilitation énergétique du tribunal administratif de Cergy-Pontoise a dû être dénoncé faute de moyen du maître d’œuvre. Il sera relancé en 2022.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 43 -->
 
 S'agissant du relogement de la CNDA et du tribunal administratif de Montreuil, trois candidats admis à remettre une offre ont été retenus. Pour les sites actuellement occupés par la CNDA, le bail principal avec la caisse des dépôt et consignation a été renégocié pour une durée de 6 ans fermes à compter du 1er janvier 2021, le bail pour les locaux de l’immeuble Héliaque a été signé fin 2020.
 
@@ -1508,7 +1472,6 @@ S'agissant du relogement de la CNDA et du tribunal administratif de Montreuil, t
 Le changement de produit et les modifications apportées à la configuration des postes de télétravailleurs ont permis de contrôler le coût bureautique par poste.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p044-t164 pages=44 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1542,7 +1505,6 @@ Le changement de produit et les modifications apportées à la configuration des
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 45 -->
 
 Le montant des engagements non soldés au 31/12/2021 s'élève à 127,6 M€. Il correspond :
 
@@ -1557,7 +1519,6 @@ Le montant des engagements non soldés au 31/12/2021 s'élève à 127,6 M€. I
 - pour les frais de justice, au report des engagements non soldés relatifs aux prestations d'interprétariat, soit 1,9 M€.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -1585,7 +1546,6 @@ La section du contentieux du Conseil d’État est chargée de mettre en œuvre 
 Le président de la section du contentieux fixe, en liaison avec le vice-président du Conseil d’État, les objectifs à court et moyen terme de l’action juridictionnelle du Conseil d’État. Il contrôle la réalisation de ces objectifs, grâce au suivi d’indicateurs de résultats préalablement définis.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 47 -->
 
 <!-- tableau id=p047-t152 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1625,7 +1585,6 @@ Les cours administratives d’appel sont organisées et se prononcent conformém
 Elles sont présidées par un conseiller d’État et sont composées de présidents de chambre, d’assesseurs, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p048-t172 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1663,7 +1622,6 @@ Les tribunaux administratifs sont organisés et se prononcent conformément aux 
 Ils sont composés d’un président, de présidents de chambre, de premiers conseillers et de conseillers qui exercent les fonctions de rapporteur ou de rapporteur public. Les magistrats sont assistés par des agents de greffe qui assurent notamment la transmission des mémoires et pièces entre les parties et la notification des décisions rendues.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 49 -->
 
 <!-- tableau id=p049-t152 pages=49 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1701,7 +1659,6 @@ L’activité consultative du Conseil d’État a été notablement renforcée p
 L’action consultative du Conseil d’État relève de cinq sections administratives : la section de l’intérieur, la section des finances, la section des travaux publics, la section sociale et la section de l’administration, qui a été créée par le décret n°2008-225 du 6 mars 2008. Les affaires sont réparties entre ces cinq sections, conformément aux dispositions d’un arrêté du Premier ministre et du garde des sceaux, ministre de la justice, pris sur proposition du vice-président du Conseil d’État.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 Les textes les plus importants, notamment la plupart des projets de loi et des projets d’ordonnance (ainsi que les propositions de loi), sont soumis à l’assemblée générale, après avoir été examinés par la section compétente. Enfin, les affaires urgentes sont soumises à la commission permanente.
 
@@ -1739,7 +1696,6 @@ La fonction « études » est exercée par la section du rapport et des études 
 La fonction « expertise » est exercée par les membres du Conseil d’État et les magistrats des tribunaux administratifs et des cours administratives d’appel qui sont mis à disposition des cabinets ministériels, des institutions européennes, des assemblées parlementaires nationales ou des États étrangers.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 51 -->
 
 La fonction « services rendus aux administrations de l’État et des collectivités » est exercée par :
 
@@ -1777,7 +1733,6 @@ La réalisation est supérieure à la prévision en raison notamment d'un nombre
 L’action 6 comprend les dépenses de personnel non affectées directement à une autre action, ainsi que l’ensemble des dépenses hors titre 2 exposées pour le programme au titre des fonctions support (fonctionnement courant, immobilier, informatique, formation, etc.). Elle comprend les 2 sous actions suivantes : 06-01 « frais de justice » et 06-02 « soutien (hors frais de justice) ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p052-t172 pages=52 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1813,7 +1768,6 @@ Les présidents des tribunaux administratifs participent à la fonction « souti
 Dans chaque juridiction, le greffier en chef et le secrétaire du chef de juridiction sont affectés à la fonction « soutien » à hauteur de ½ ETPT chacun. Les agents chargés du budget, les correspondants informatiques, les documentalistes, les personnels d’accueil, les agents chargés de la maintenance et les conducteurs d’automobiles participent également à l’action « soutien ». Au total, ce sont 342 ETPT d’agents de greffe qui ont été affectés à l’action « soutien » en 2021.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 53 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -1850,7 +1804,6 @@ Les dépenses d’investissement affectées à la sous-action 06-02 regroupent l
 En 2021, les dépenses d’investissement ont ainsi financé les travaux immobiliers (16,7 M€ d’AE et 22,4 M€ de CP), les systèmes d’information (3,3 M€ d’AE et 2,4 M€ de CP) et les achats de véhicules (0,18 M€ d’AE et 0,24 M€ de CP).
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Conseil d'État et autres juridictions administratives Programme n° 165 Justification au premier euro PLR 2021 -->
 
 Concernant les dépenses pour immobilisations corporelles, le niveau de consommation des crédits constaté en 2021 est supérieur à la prévision en AE (16,9 M€ d’AE pour 6,3 M€ prévus en PAP 2021). Cet écart s’explique par la consommation importante d’AENE (AE affectées non engagées) au bénéfice particulièrement de l'opération de relogement de la CNDA et du TA de Montreuil. L’exécution en CP (22,8  M€) est également supérieure à la prévision (11,4 M€ de CP en PAP 2021). Cette consommation est notamment due à l’avancée de certains travaux dont notamment les opérations de relogement de la CNDA (5,9 M€ prévus dans le PAP et 7,1 M€ consommés) et de la création de la CAA de Toulouse (2 M€ prévus dans le PAP et 4,8 M€ consommés). Il est à noter également que l’exécution comprend le financement du relogement du tribunal administratif de Marseille, sur des crédits accordés en loi de finances rectificative de 2017 : en 2021, 5 M€ ont été consommés en CP pour cette opération.
 
@@ -1880,7 +1833,6 @@ Les enjeux actuels de la Cour sont doubles :
 - d’autre part, la poursuite du mouvement de modernisation (informatisation, dématérialisation) de son organisation afin notamment de faire face à l’augmentation du contentieux.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2021 Conseil d'État et autres juridictions administratives Justification au premier euro Programme n° 165 55 -->
 
 <!-- tableau id=p055-t152 pages=55 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1905,7 +1857,6 @@ La réalisation est inférieure à la prévision (719 ETPT en PAP 2021) et s'exp
 # PROGRAMME 126 : Conseil économique, social et environnemental
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Conseil économique, social et environnemental Programme n° 126 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1936,7 +1887,6 @@ La réforme du Conseil portée par la loi du 15 janvier 2021 est progressivement
 L’exécution budgétaire de l’année 2021 a été singulière. La crise sanitaire mais surtout la période d’inter-mandature (qui a entraîné des vacances dans la nomination des membres comme dans les recrutements) ainsi que la prise en compte de la réforme du Conseil ont eu des impacts majeurs sur la gestion de l’institution. L’enveloppe dédiée à la « parole citoyenne », d’un montant de 4,2 M€, a permis de financer la fin de la Convention citoyenne pour le climat, les travaux de la commission temporaire « Participation démocratique » et ceux du collectif « vaccination ». Une part du montant sera également utilisée pour engager de nécessaires travaux d’étanchéité au sein du Palais d’Iéna. Enfin, le reliquat, qui s’élève à 0,92 M€ a été annulé par la loi de finances rectificative promulguée le 1er décembre 2021 ainsi qu’une part de la réserve de précaution, le reste ayant été annulé précédemment par la loi de finances rectificative du 19 juillet 2021 pour un total de 0,5 M€.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Bilan stratégique Programme n° 126 59 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1957,7 +1907,6 @@ L’exécution budgétaire de l’année 2021 a été singulière. La crise sani
 ##### INDICATEUR 2.3 : Gestion environnementale de l'institution
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2004,7 +1953,6 @@ Pour le premier indicateur, le CESE dispose de son propre suivi. En ce qui conce
 Source des données :  CESE
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Conseil économique, social et environnemental Programme n° 126 61 -->
 
 #### INDICATEUR
 
@@ -2038,7 +1986,6 @@ La crise sanitaire et un nouveau confinement au cours de l’année 2021, ont en
 Le nombre de visiteurs du site internet du Conseil a sensiblement augmenté par rapport à l’année 2020 (+26%). La saisine vaccination, l’élection du Président et les premiers travaux de la mandature renouvelée ont suscité un intérêt certain des internautes. Le site internet a bénéficié d'une refonte avec un graphisme plus sobre et une navigation simplifiée permettant cette progression des consultations. Les retombées presse sont en forte hausse (+200%). Après une année 2020 difficile, le nombre des retombées retrouve les niveaux d’avant la crise Covid.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Conseil économique, social et environnemental Programme n° 126 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### OBJECTIF 2 – Assurer le bon fonctionnement de l'institution
 
@@ -2098,7 +2045,6 @@ Source des données :  CESE
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Conseil économique, social et environnemental Programme n° 126 63 -->
 
 Commentaires techniques
 
@@ -2121,7 +2067,6 @@ Les dépenses de fonctionnement par membre en 2021 sont en forte hausse par rapp
 La baisse de consommation d'eau en  2021 est justifiée par le fait que la météo estivale pluvieuse n’a pas entraîné la mise en service de l'arrosage automatique des jardins en 2021 (économie de 300 m3 d'eau). La consommation de gaz reste stable par rapport aux années ultérieures. La consommation d’électricité, quant à elle, est en baisse du fait de l’impact des conditions météorologiques (la climatisation des locaux a été moins sollicitée) sans oublier l'absence de manifestations évènementielles sur une grande partie de l'année ainsi que l’effet du télétravail.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Conseil économique, social et environnemental Programme n° 126 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -2164,7 +2109,6 @@ La baisse de consommation d'eau en  2021 est justifiée par le fait que la mét
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conseil économique, social et environnemental Programme n° 126 65 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2199,7 +2143,6 @@ La baisse de consommation d'eau en  2021 est justifiée par le fait que la mét
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Conseil économique, social et environnemental Programme n° 126 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p066-t152 pages=66 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2231,7 +2174,6 @@ La baisse de consommation d'eau en  2021 est justifiée par le fait que la mét
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Conseil économique, social et environnemental Programme n° 126 67 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2273,7 +2215,6 @@ La baisse de consommation d'eau en  2021 est justifiée par le fait que la mét
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2021 -->
 
 ## Justification au premier euro
 
@@ -2314,7 +2255,6 @@ Le programme ne comprend qu’un seul budget opérationnel de programme, piloté
 Les opérations d’investissement, compensées en totalité par les recettes de valorisation du Conseil, sont définies et gérées dans un cadre pluriannuel. Le décret du 10 mai 2017 précité a rénové le régime administratif et financier du CESE en mettant celui-ci en cohérence avec la loi organique n° 2001-692 du 1er août 2001 modifiée relative aux lois de finances (LOLF) et le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique (GBCP). Certaines spécificités de l'institution ont toutefois été préservées, en particulier le rôle des questeurs dans l'exécution budgétaire ainsi que celui du trésorier.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 69 -->
 
 Ainsi, la consommation Chorus, qui alimente les tableaux du présent rapport, correspond aux crédits mis à disposition du trésorier du CESE par le service du contrôle budgétaire et comptable auprès des services du Premier ministre conformément au cadre rappelé ci-dessus, et non pas à la consommation effective de ces crédits par le Conseil. Ainsi la ventilation des crédits par action présentée dans les tableaux supra (issue du système d’information financier de l’État) ne correspond pas à la réalité de l'exécution de ses crédits par le CESE.
 
@@ -2351,7 +2291,6 @@ Les attributions de produits correspondent à l’organisation au CESE de colloq
 Elles se composent à 71% de recettes de location, à 17% du mécénat, en particulier grâce à la mise en place d’un fonds de dotation en 2020, et à 12% du remboursement des frais techniques engagés dans l’organisation des évènements.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p070-t136 pages=70 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -2408,7 +2347,6 @@ L'écart par rapport au plafond prévu en LFI 2021 est principalement dû à :
 - et enfin l'absence d'organisation d'une convention citoyenne et donc les recrutements temporaires dédiés.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 71 -->
 
 Les corrections techniques proviennent essentiellement des catégories B du fait de trois causes :
 
@@ -2466,7 +2404,6 @@ Les corrections techniques proviennent essentiellement des catégories B du fait
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p072-t161 pages=72 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -2509,7 +2446,6 @@ Il convient de préciser que le Conseil économique, social et environnemental a
 Le numérateur ainsi retraité porte les effectifs "gérants" à 4,73 ETP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 73 -->
 
 <!-- tableau id=p073-t136 pages=73 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -2567,7 +2503,6 @@ Le numérateur ainsi retraité porte les effectifs "gérants" à 4,73 ETP.
 L'allocation d'aide au retour à l'emploi a concerné 13 personnes pour un montant total de 142 594 €
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p074-t136 pages=74 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -2630,7 +2565,6 @@ Administration centrale 2021
 [^125]: 125 042
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 75 -->
 
 <!-- tableau id=p075-t164 pages=75 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2666,7 +2600,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 NB : le CESE utilise un logiciel alternatif à Chorus, le caractère pluriannuel des dépenses est ainsi apprécié par un autre échéancier que celui ci-dessus.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -2698,7 +2631,6 @@ Titre 3 : 652 606 € en AE et 651 610 € en CP
 Soit un total de 21 287 774 € en AE et 21 286 778 € en CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 77 -->
 
 <!-- tableau id=p077-t152 pages=77 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2742,7 +2674,6 @@ Sur l’action 2 « Fonctionnement de l’institution », l’exécution 2021 es
 En son sein, les dépenses de personnel (titre 2) se situent en retrait par rapport à la LFI. D’une part, la période de changement de mandature, outre l'absence de personnel au cabinet, a retardé la publication de nouveaux postes. D’autre part, la crise sanitaire a prolongé la durée de transition entre les emplois (phénomène de « vacance frictionnelle »).
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Conseil économique, social et environnemental Programme n° 126 Justification au premier euro PLR 2021 -->
 
 Les dépenses d’investissement (titre 5) demeurent stables par rapport à 2020. Comme l’année dernière, la priorité a été donnée à la modernisation du matériel informatique, notamment par une politique de promotion du nomadisme numérique.
 
@@ -2780,7 +2711,6 @@ Toutefois, la crise sanitaire a grandement limité les réunions et les déplace
 Les dépenses s'élèvent ainsi à 633 377 € en titre 2 et 4 840 € en titre 3, pour un total de 638 217 € en AE et en CP.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2021 Conseil économique, social et environnemental Justification au premier euro Programme n° 126 79 -->
 
 <!-- tableau id=p079-t175 pages=79 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2803,7 +2733,6 @@ Les dépenses s'élèvent ainsi à 633 377 € en titre 2 et 4 840 € en titr
 # PROGRAMME 164 : Cour des comptes et autres juridictions financières
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Cour des comptes et autres juridictions financières Programme n° 164 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2832,7 +2761,6 @@ L'année 2021 a été également marquée par la mise en œuvre des transformat
 Dans ce contexte, l'exécution budgétaire de l'année 2021 s'est soldée par une consommation totale de 215,47 M€ en AE et 218,32 M€ en CP, dont 192,65 M€ (en AE et CP) en dépenses de personnel et 22,81 M€ en AE et 25,66 M€ en CP sur les autres titres. Cette consommation est conforme aux ressources des juridictions financières puisqu'elle représente en CP 98% de la totalité des crédits disponibles, à savoir les crédits prévus en loi de finances initiale, les mouvements de l'année (dont fonds de concours et attributions de produits) et les reports de crédits issus de l'exercice 2020.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Bilan stratégique Programme n° 164 83 -->
 
 La mobilisation des moyens affectés au programme 164 en 2021 a notamment permis :
 
@@ -2875,7 +2803,6 @@ Ces résultats démontrent l’engagement des juridictions financières sur des 
 ##### INDICATEUR 5.1 : Délais de jugement
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2021 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2925,7 +2852,6 @@ Mode de calcul : L'indicateur est constitué par la recension des constats d'aud
 La cible 2023 de cet indicateur a été corrigée entre le PAP 2021 et le PAP 2022, passant de 105 à 124, pour tenir compte de cette extension du périmètre.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 85 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -2956,7 +2882,6 @@ S'agissant de la certification des comptes de l’État, la réalisation 2021 et
 S’agissant des constats d’audits formulés sur les comptes du régime général de sécurité sociale, la hausse sensible du nombre des constats d’audit (+13 par rapport à la réalisation 2020) s’explique principalement par le constat fait par la Cour, dans le contexte de la crise sanitaire, d’une impossibilité de certifier les comptes de l’activité de recouvrement (pour cinq motifs), alors qu’elle avait certifié les comptes 2019 avec des réserves (quatre réserves), et de la certification des comptes des branches de prestations avec un nombre plus élevé de réserves que sur les comptes 2019 (22 au lieu de 16) ; pour leur part, les comptes des organismes nationaux ont été certifiés avec 8 réserves, comme en 2019. Dans le contexte de poursuite de la crise sanitaire, l’exercice 2021 restant affecté par les mesures exceptionnelles prises en 2020, pour certaines prolongées en 2021, le nombre prévisionnel de constats d’audit sur les comptes de l’exercice 2021 reste inchangé par rapport à l’exercice 2020. Cette prévision n’inclut pas les constats que la Cour des comptes pourrait être amenée à formuler sur les comptes de la Caisse nationale de solidarité pour l'autonomie (CNSA) et de la branche autonomie, à l’issue de l’exercice 2021, premier exercice dont les comptes sont certifiés par la Cour des comptes.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2021 -->
 
 À périmètre constant de branches et d’organismes nationaux du régime général, la cible retenue pour l’indicateur relatif à ce régime en 2023 (88 constats, hors branche autonomie) s’inscrit dans le scénario d’une reprise progressive de la trajectoire de levée de réserves à cet horizon. Les évolutions apportées aux dispositifs de contrôle interne mis en œuvre dans les organismes et les branches du régime général, le renforcement des contrôles automatisés et le développement des échanges de données numérisées utilisées pour le recouvrement des prélèvements sociaux et la liquidation des prestations pourraient favoriser une réduction du nombre de constats d’audit. Cette dernière dépendra également d’une meilleure anticipation des incidences que les dispositions législatives et réglementaires relatives au financement de la sécurité sociale peuvent avoir sur les comptes du régime général, afin d’éviter que des traitements comptables irréguliers ou que des mesures nouvelles mises en œuvre sans dispositif de contrôle approprié ne conduisent à la formulation de nouveaux constats d’audit par la Cour des comptes.
 
@@ -2987,7 +2912,6 @@ Mode de calcul :  Le taux est constitué par le rapport entre :
 - au dénominateur : la somme des recommandations suivies par les juridictions financières, correspondant à la fois aux recommandations formulées dans les publications de la Cour de l’année n-3 et ayant pu faire l’objet d’un suivi, et aux recommandations des CRTC suivies dans le cadre de l’application de l’article L. 243-9 du code des juridictions financières.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 87 -->
 
 #### INDICATEUR
 
@@ -3029,7 +2953,6 @@ S’agissant de la Cour des comptes, le résultat pour l’exercice 2021 s’é
 S’agissant des chambres régionales et territoriales des comptes, le délai des travaux d'examen de gestion est légèrement supérieur à la limite haute de la cible fixée (16 mois pour 15 mois maximum souhaités) mais inférieur à la réalisation 2020. Cette année encore, cet indicateur est perturbé par les suspensions des procédures liées à la réserve électorale et/ou à la crise sanitaire qui ont retardé dans un certain nombre de cas les réponses des ordonnateurs aux observations provisoires. Il se réduit toutefois sensiblement de 5 mois par rapport à 2020, année particulièrement impactée par la crise sanitaire.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2021 -->
 
 Pour mémoire, la cible 2023 a été déterminée lors de la construction du projet annuel de performance annexé au PLF 2021. De ce fait, elle ne tient pas compte des actions portées par le projet stratégique JF 2025. En effet, ce dernier projette de faire de la durée des travaux effectués par la Cour des comptes pour les commissions des finances des assemblées parlementaires la norme applicable à tous les contrôles des comptes et de la gestion de la Cour, avant une extension progressive aux chambres régionales. Le délai de production d'un rapport entre sa notification au contrôlé et la réception des observations devra ainsi être de 8 mois.
 
@@ -3072,7 +2995,6 @@ Source des données  : Cour des comptes (SRPP)
 Mode de calcul  : Nombre d'auditions durant l'année civile de membres de la Cour ou des chambres régionales et territoriales des comptes devant les commissions parlementaires permanentes du Parlement, les groupes de travail et les parlementaires dans le cadre de leurs missions. Les membres des chambres régionales et territoriales des comptes peuvent notamment être entendus par le Parlement dans le cadre de leurs travaux au sein des formations inter-juridictions.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 89 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -3116,7 +3038,6 @@ Source des données  : Revue de presse des juridictions financières, Cour des 
 Mode de calcul : Pour la Cour, est recensé le nombre annuel total des retombées presse, toutes citations de la Cour et de son Premier président, sans limitation de délai post-publication. Pour les chambres régionales et territoriales, est recensé le nombre annuel total des retombées presse, toutes citations des juridictions concernées.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Cour des comptes et autres juridictions financières Programme n° 164 Objectifs et indicateurs de performance PLR 2021 -->
 
 #### INDICATEUR
 
@@ -3163,7 +3084,6 @@ La comparaison de la fréquentation du site entre 2021 et 2020 est difficile �
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Objectifs et indicateurs de performance Programme n° 164 91 -->
 
 Commentaires techniques
 
@@ -3180,7 +3100,6 @@ Pour les chambres régionales et territoriales des comptes, le délai moyen de j
 Pour la Cour de discipline budgétaire et financière, le délai moyen de traitement des affaires en 2021 est conforme aux objectifs de performance et il traduit une nette amélioration des procédures de la Cour. Compte tenu du faible nombre de décisions rendues dans l’année (9), l’indicateur est très sensible. Ainsi, sans une affaire dont la durée a été excessivement longue, le délai moyen de traitement aurait été de 26 mois. Cette amélioration sensible de la performance, qui fait suite à deux années marquées par une dégradation de l’indicateur, traduit les efforts conjoints de la Cour et du ministère public afin de maîtriser la durée de chacune des étapes de la procédure.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -3239,7 +3158,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Cour des comptes et autres juridictions financières Programme n° 164 93 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3290,7 +3208,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p094-t405 pages=94 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3318,7 +3235,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Cour des comptes et autres juridictions financières Programme n° 164 95 -->
 
 <!-- tableau id=p095-t152 pages=95 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3361,7 +3277,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Cour des comptes et autres juridictions financières Programme n° 164 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 <!-- tableau id=p096-t136 pages=96 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -3400,7 +3315,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 97 -->
 
 ## Justification au premier euro
 
@@ -3445,7 +3359,6 @@ Pour la Cour de discipline budgétaire et financière, le délai moyen de traite
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -3487,7 +3400,6 @@ Les recettes encaissées en 2021 par voie d’attribution de produits, dont le m
 Conformément aux modalités particulières de gestion des crédits du programme, la réserve de précaution est dégelée au nom de l'indépendance des juridictions financières. La réserve de 2,13 M€ (dont 0,98 M€ sur le titre 2 et 1,15 M€ sur le hors titre 2) a ainsi été intégralement levée dès le début de l’année.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 99 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3534,7 +3446,6 @@ Les corrections techniques se rapportent d’une part, aux promotions internes (
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 SORTIES RÉALISÉES EN 2021
 
@@ -3577,7 +3488,6 @@ Pour ce qui concerne les catégories B et C, le nombre d’entrées réalisées 
 En l’absence de concours direct organisé pour les catégories A, B et C, les voies du détachement entrant et de l’affectation pour le corps interministériel des attachés d’administration de l’État concentrent l’essentiel des recrutements (89,3 ETP). Les autres modes d’entrée restent plus limités (26 agents contractuels et 8,3 réintégrations après détachement, disponibilité ou congé parental). A cela s’ajoute une augmentation des quotités de travail à hauteur de 2,7 ETP. Au total, le nombre de recrutements en catégories A, B et C s’établit à 126,3 ETP pour une prévision initiale de 93 ETP.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 101 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3631,7 +3541,6 @@ Les effectifs de la Cour des comptes sont positionnés sur la ligne "Administrat
 Les 6 apprentis sont accueillis par la Cour des comptes dans les filières informatique et juridique.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p102-t136 pages=102 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -3690,7 +3599,6 @@ Le numérateur ainsi retraité porte les effectifs « gérants » à 31,7 ETP.
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 103 -->
 
 Les taux de contributions employeurs au compte d'affectation spéciale "Pensions" sont de 74,6  % pour les personnels civils et de 126,07 % pour les personnels militaires.
 
@@ -3734,7 +3642,6 @@ Les prestations relatives aux allocations d’aide au retour à l'emploi (ARE) o
 La ligne « débasage des dépenses au profil atypique » correspond, au titre de l’exercice 2020, aux dépenses d’indemnisation des jours de congés non pris via les comptes « épargne-temps » (CET), aux dépenses liées à la garantie individuelle du pouvoir d’achat (GIPA), aux mesures d’accompagnements des restructurations assurées en 2012 et 2013 (décret n°2012-255 du 23 février 2012 relatif au siège et au ressort des CRTC) et de 2015 (loi n°2015-29 du 16 janvier 2015 relative à la délimitation des régions, aux élections régionales et départementales et modifiant le calendrier électoral) ainsi qu’aux remboursements, au profit du programme 164, des rémunérations des agents mis à disposition à l’extérieur des juridictions financières (0,69 M€) et aux dépenses réalisées sur fonds de concours au titre des jumelages avec l’Algérie et le Maroc (-0,20 M€).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 La ligne « rebasage des dépenses au profil atypique – hors GIPA » réintègre, au titre de l’exercice 2021, les dépenses d’indemnisation des jours de CET pour 0,46 M€, les mesures d’accompagnement des restructurations à hauteur de 0,09 M€. La ligne « autres » correspond aux remboursements des agents mis à disposition (-1,06 M€). Par ailleurs, l’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versée à 51 agents pour un montant de 20 412 € et aucun versement n’est intervenu en 2021 concernant les mesures pour les bas salaires.
 
@@ -3770,7 +3677,6 @@ Il convient de noter que les coûts moyens d’entrée et de sortie peuvent conn
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 105 -->
 
 La seule mesure catégorielle intervenue sur le programme 164 est liée à l'application du protocole d'accord relatif à la modernisation des parcours professionnels, des carrières et des rémunérations (PPCR).
 
@@ -3825,7 +3731,6 @@ La restauration est le principal poste de dépenses au titre de l'action social
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 Sur les surfaces :
 
@@ -3856,7 +3761,6 @@ Sur le programme 164, la consommation est principalement issue de l’achèvemen
 Sur le programme 723, la consommation a exclusivement pour origine les travaux de restructuration et de réhabilitation de la CRC Réunion. Cette opération sera réceptionnée au premier semestre de l’exercice 2022.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 107 -->
 
 <!-- tableau id=p107-t136 pages=107 -->
 - **Titre** : RATIO D'EFFICIENCE BUREAUTIQUE
@@ -3872,7 +3776,6 @@ Le ratio d’efficience bureautique 2021 a diminué.
 Ce ratio est justifié par l’exécution de travaux planifiés sur le parc informatique nécessaires à son maintien en condition opérationnelle. Les investissements en postes de travail nomades, liés à la pandémie de covid-19 en 2020, ont permis de diminuer les acquisitions en 2021.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p108-t164 pages=108 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -3906,7 +3809,6 @@ Ce ratio est justifié par l’exécution de travaux planifiés sur le parc info
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 109 -->
 
 Les restes à payer au 31 décembre 2021 s'élèvent à 25,3 M€ et sont en diminution par rapport aux exercices précédents (28,1 M€ en 2020 et 25,8 M€ en 2019). La seule brique immobilière comprend 83 % des restes à payer du fait des engagements pluriannuels des baux immobiliers pour plusieurs sièges de Chambres régionales et territoriales des comptes. Les autres briques connaissent des décaissements réalisés majoritairement l’année suivant la constitution du reste à payer.
 
@@ -3925,7 +3827,6 @@ Le volume des restes à payer du programme (25 256 805 €) intègre des engag
 La couverture des engagements des années 2021 et antérieures nécessitera en 2022 un volume de 9,6 M€ en CP, soit un taux de couverture de 40 % du reste à payer constitué sur cet exercice. Ce taux est conforme à la typologie des dépenses exécutées sur le programme.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 ### Justification par action
 
@@ -3969,7 +3870,6 @@ Les crédits de fonctionnement exécutés sur cette action (soit 0,84 M€ en C
 Les 0,38 M€ restant de consommation sur cette action concernent les dépenses réalisées dans le cadre des activités à caractère international de la Cour des comptes (commissariat aux comptes d’organisations internationales, expertise apportée à des États étrangers pour renforcer leurs institutions supérieures de contrôle, revues par les Pairs, participation aux événements organisés par l'INTOSAI et l'EURORAI). L'activité de commissariat aux comptes d’organisations internationales a été financée sur les recettes perçues par voie d'attributions de produits au titre des honoraires perçus en 2021 (0,97 M€). Les dépenses ont concerné essentiellement les frais de déplacements temporaires des agents concernés par ces activités.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 111 -->
 
 Il convient de noter que les autres dépenses de fonctionnement du programme sont intégralement imputées sur l’action n°27.
 
@@ -4007,7 +3907,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p112-t161 pages=112 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 23 – Contrôle des gestions publiques
@@ -4052,7 +3951,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 113 -->
 
 L'action n°24 « Évaluation des politiques publiques » a mobilisé 308 ETPT en 2021 soit 17 % de l’activité. La répartition des emplois en charge de la réalisation de cette action est la suivante :
 
@@ -4100,7 +3998,6 @@ L'action n°25 « Information des citoyens » a mobilisé 62 ETPT en 2021 soit
 Cette action a impliqué la consommation de crédits de masse salariale uniquement (dont la présentation est effectuée dans la partie spécifique aux éléments transversaux au programme). Les autres dépenses hors-titre 2 sont intégralement imputées sur les actions n°21 et n°27.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p114-t152 pages=114 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4148,7 +4045,6 @@ Cette action a impliqué la consommation de crédits de masse salariale uniqueme
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 115 -->
 
 <!-- tableau id=p115-t180 pages=115 -->
 - **Titre** : ACTION 27 – Pilotage et soutien des juridictions financières
@@ -4198,7 +4094,6 @@ La dépense réalisée est supérieure à la prévision effectuée en loi de fin
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4246,7 +4141,6 @@ L'exécution des crédits de l'immobilier se répartit entre les crédits centra
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 117 -->
 
 ##### Dépenses de fonctionnement courant (5,67 M€ en CP) :
 
@@ -4290,7 +4184,6 @@ Dépenses d’études et d’expertises : 0,63 M€ en CP
 Des expertises ont été commandées en matière de traitement analytique, statistique et graphique de données. Ces actions ont accompagné les juridictions financières dans les évolutions induites par l’utilisation des outils numériques et l'ouverture des données.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 Gestion des liasses : 0,20 M€ en CP
 
@@ -4334,7 +4227,6 @@ Les dépenses informatiques s’inscrivent dans un contexte de développement de
 Par rapport à la prévision (5,37 M€ de CP sur la brique informatique pour le titre 3) la différence de 1,11 M€ s’explique en partie par un transfert vers le titre 3 des dépenses prévues en investissement pour 0,75  M€ dans le projet annuel de performance 2021. En effet, aucune dépense de développement informatique n’a donné lieu à une immobilisation dans le cadre des logiciels produits en interne, la plupart des développements ayant été effectués via des solutions sur étagère. L’écart restant de 0,36 M€ s’explique par des acquisitions supplémentaires de matériels pour assurer une homogénéité du parc informatique des juridictions financières.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2021 Cour des comptes et autres juridictions financières Justification au premier euro Programme n° 164 119 -->
 
 L'exécution des crédits d’informatique et de télécommunications se répartit entre les crédits centraux de la Cour et les crédits déconcentrés au sein des chambres régionales et territoriales des comptes de la manière suivante :
 
@@ -4381,7 +4273,6 @@ Toutes les dépenses d'investissement de la Cour des comptes et des autres jurid
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Cour des comptes et autres juridictions financières Programme n° 164 Justification au premier euro PLR 2021 -->
 
 Le poste « Immobilier », comprend des immobilisations corporelles uniquement. Il correspond à des travaux réalisés au titre du schéma immobilier des juridictions financières.
 
@@ -4408,7 +4299,6 @@ Les consommations correspondent au versement du prix de la thèse, décerné par
 # PROGRAMME 340 : Haut Conseil des finances publiques
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Haut Conseil des finances publiques Programme n° 340 Bilan stratégique PLR 2021 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4437,7 +4327,6 @@ Le programme 340 a été créé et placé sous la responsabilité du président 
 ##### INDICATEUR 1.1 : Avis rendus dans les délais
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2021 Objectifs et indicateurs de performance Haut Conseil des finances publiques Programme n° 340 123 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -4478,7 +4367,6 @@ Au cours de l’année 2021, le Haut Conseil des finances publiques a rendu cinq
 Le Haut Conseil des finances publiques est chargé de rendre des avis sur les projets de textes relatifs aux finances publiques : loi de programmation pluriannuelle des finances publiques, lois de finances et de financement de la sécurité sociale, lois de finances rectificative et de financement rectificative de la sécurité sociale, programme de stabilité.  Les délais fixés au Haut Conseil par la loi organique (une semaine ou moins) sont particulièrement serrés compte tenu de la technicité de la matière traitée et nécessitent une forte réactivité des membres et du secrétariat permanent. Soucieux de contribuer à la qualité de l’élaboration des projets de textes financiers dans le respect des contraintes du Gouvernement, le Haut Conseil s’organise pour rendre systématiquement ses avis dans les délais prévus.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Haut Conseil des finances publiques Programme n° 340 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ## Présentation des crédits
 
@@ -4513,7 +4401,6 @@ Le Haut Conseil des finances publiques est chargé de rendre des avis sur les pr
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2021 Présentation des crédits et des dépenses fiscales Haut Conseil des finances publiques Programme n° 340 125 -->
 
 ##### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4561,7 +4448,6 @@ Le Haut Conseil des finances publiques est chargé de rendre des avis sur les pr
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Haut Conseil des finances publiques Programme n° 340 Présentation des crédits et des dépenses fiscales PLR 2021 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4583,7 +4469,6 @@ Le Haut Conseil des finances publiques est chargé de rendre des avis sur les pr
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 127 -->
 
 ## Justification au premier euro
 
@@ -4622,7 +4507,6 @@ L'évolution des crédits inscrits au PLF 2021 et ceux ouverts en LFI 2021 s'e
 Dans le cadre de la loi de de finances rectificative, le programme 340 a fait l’objet d’une annulation de crédits de titre 2 de 318 083 €, ces crédits étant devenus sans objet en raison d’un retard constaté sur les recrutements prévus et de 2 026 € en AE=CP de crédits hors titre 2, correspondant à l'annulation de la  réserve constituée lors de l'ouverture de la gestion.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Haut Conseil des finances publiques Programme n° 340 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p128-t136 pages=128 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -4663,7 +4547,6 @@ Les emplois rattachés au programme 340 sont occupés par des magistrats de la C
 La masse salariale de ces emplois est exécutée selon la procédure de facturation interne (rétablissement des crédits par atténuation des dépenses) entre le programme 164 et le programme 340.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 129 -->
 
 <!-- tableau id=p129-t149 pages=129 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4713,7 +4596,6 @@ Les entrées correspondent à l'arrivée d'un nouveau rapporteur général adjoi
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Haut Conseil des finances publiques Programme n° 340 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p130-t136 pages=130 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4760,14 +4642,12 @@ Les entrées correspondent à l'arrivée d'un nouveau rapporteur général adjoi
 Le glissement vieillissement technicité positif s'élève à 3 552 €, soit 1 % de la masse salariale totale.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 131 -->
 
 ##### ACTION SOCIALE - HORS TITRE 2
 
 L'action sociale du programme 340 est financée par le programme 164 "Cour des comptes et autres juridictions financières".
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Haut Conseil des finances publiques Programme n° 340 Justification au premier euro PLR 2021 -->
 
 <!-- tableau id=p132-t164 pages=132 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4801,7 +4681,6 @@ L'action sociale du programme 340 est financée par le programme 164 "Cour des c
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2021 +reports 2020 +mouvements réglementaires +FdC +AdP +fongibilité asymétrique +LFR
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2021 Justification au premier euro Haut Conseil des finances publiques Programme n° 340 133 -->
 
 ### Justification par action
 

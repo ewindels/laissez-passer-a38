@@ -30,7 +30,6 @@ errata: []
 # 2016
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Action extérieure de l’État
 
@@ -45,12 +44,10 @@ errata: []
 ###### 1 % du budget général hors R & D
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 3 -->
 
 ###### Nombre de dépenses fiscales : 0
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### Principaux opérateurs :
 
@@ -63,7 +60,6 @@ errata: []
 - Institut français
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 5 -->
 
 ## Synthèse
 
@@ -84,7 +80,6 @@ La hausse des crédits consommés hors titre 2 (HT2) par rapport à 2015 (+9,4 %
 De manière générale, la mission est marquée par la relative rigidité des grands postes budgétaires (CIOMP, SCSP, masse salariale). Le pilotage de la mission a également été contraint par le contexte géopolitique, notamment l’aggravation du risque sécuritaire qui a conduit au renforcement des investissements de sécurisation des emprises françaises à l’étranger.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Alors que la dégradation des taux de change avait fortement contraint l’exécution 2015, la couverture du risque a à nouveau pu être assurée en 2016. La mission a cependant une nouvelle fois témoigné de sa faible flexibilité face aux aléas budgétaires d’envergure, comme cette année le surgel des reports de 2015.
 
@@ -107,7 +102,6 @@ D’autres sources d’économies pourraient être davantage explorées afin de 
 Au titre de 2016, la Cour s’est intéressée plus particulièrement aux indicateurs relatifs à la qualité de service. Seul le programme 151 en comporte à proprement parler, portant sur l’objectif général d’assurer un service consulaire de qualité. Ces indicateurs sont stables depuis plusieurs exercices et permettent d’apprécier les résultats et d’ajuster les cibles. Si ces indicateurs permettent également d’ajuster, à la marge, quelques lignes de la programmation budgétaire, ils servent néanmoins davantage à adapter les dispositifs et effectifs dans les postes consulaires.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 7 -->
 
 De manière générale pour l’ensemble de la mission, la performance reste un outil insuffisamment utilisé par le MAEDI pour allouer leurs budgets aux postes ou piloter les grandes dépenses, même si, selon lui, elle constitue un outil d’aide à la décision, qui permet de mettre en perspective les choix stratégiques effectués dans le cadre de la gestion budgétaire.
 
@@ -130,7 +124,6 @@ A la suite des échanges contradictoires conduits avec le MAEDI dans le cadre du
 Recommandation n° 3 (non mise en œuvre) : Dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État, créer un programme consacré aux contributions internationales obligatoires et volontaires.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La Cour constate également que l’architecture budgétaire de la mission n’a pas évolué en 2016. Pour le MAEDI, la création d’un programme destiné principalement aux contributions internationales obligatoires et volontaires fractionnerait les crédits du ministère sans utilité avérée et entraînerait une perte de lisibilité de l’action publique. La répartition actuelle assurerait une lecture par destination et un pilotage efficace des contributions par les responsables de programmes.
 
@@ -143,7 +136,6 @@ Recommandation n° 1 : Mettre à profit la création d’un outil interministér
 Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État, créer un programme consacré aux contributions internationales obligatoires et volontaires.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 9 -->
 
 ## Sommaire
 
@@ -171,7 +163,6 @@ Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ## Introduction
 
@@ -194,7 +185,6 @@ Le budget global de la mission représente 3,07 Md€ en AE et 3,19 Md€ en CP 
 Le budget de la mission connaît une hausse de 8,0 % à périmètre courant (+ 0,3 % en 2015). A périmètre constant, en excluant le programme 341, la hausse constatée s’établie à 4,8 % (- 1,2 % en 2015).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 11 -->
 
 Cette augmentation a essentiellement compensé la perte au change constatée en 2015 : hors compensation, les crédits hors titre 2 auraient diminué de 0,1 % à périmètre constant. La mission représente 0,8 % du budget de l’État.
 
@@ -219,12 +209,10 @@ Après une exécution 2015 fortement contrainte par l’évolution du taux de ch
 [^1]: 1 Ce montant inclut les attributions de produits reçues trop tardivement pour être utilisées (1,05 M€) et les rattachements effectués en 2017 (0,80 M€).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 [^2]: 2 La direction du budget indique que, s’agissant du seul risque de change, le constat est plus nuancé. S’il fait peser une forte contrainte sur le programme 105, en particulier s’agissant des contributions internationales en devises (57 % des dépenses hors titre 2 en 2016), ce risque devrait être relativisé pour les autres programmes : le rapport conjoint IGF-IGAE sur le risque de change (cf. infra) estime les dépenses en devises à seulement 4 % et 0,4 % des programme 151 et 185 (titre 2 inclus).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 13 -->
 
 # 1 L’EXÉCUTION DE LA DÉPENSE
 
@@ -255,7 +243,6 @@ En LFI 2016, les crédits de la mission (3,193 Md€) augmentent de 235,7 M€ e
 [^3]: 3 Les crédits disponibles négatifs sont dus au fait que des annulations de crédits sont intervenues, à titre dérogatoire, sur des retraits d’AE antérieures (3,7 M€). La consommation est elle aussi négative, en raison de rétablissements de crédits (6 M€), et de retraits d’engagements (3,7 M€) supérieurs aux dépenses en AE. Après correction, le montant de crédits disponibles et de crédits consommés s’élèverait à 6 et 4,97 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t193 pages=14 -->
 - **Titre** : Tableau n° 2 : Écart entre LFI 2016 et LFI 2015 (M€)
@@ -277,7 +264,6 @@ La dotation du programme 151 est de 148,5 M€ en CP hors masse salariale. Les c
 La dotation en LFI du programme 185 (647,4 M€ hors masse salariale) est réduite de 3 % par rapport à 2015. Les crédits dédiés au soutien et à l'animation du réseau, ainsi qu’aux alliances françaises ont été stabilisés. Des économies ont été recherchées sur les crédits dédiés aux bourses de mobilité, aux échanges d’expertise, aux dotations pour fonctionnement et opérations des établissements à autonomie financière (EAF) et sur les autres moyens bilatéraux. Plus encore, les opérateurs du programme ont assumé une baisse de leur subvention pour charge de service public de l’ordre de 3,8 % entre 2015 et 2016.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 15 -->
 
 Le périmètre du programme 341 n’a pas évolué en 2016. Sa budgétisation en LFI, différente en AE (7,7 M€) et CP (139,2 M€), couvre d’une part, les dépenses liées en 2016 à la présidence par la France de la COP 21, et d’autre part, les frais relatifs à la tenue en décembre 2015 de la conférence internationale, dont la majeure partie a été liquidée en 2016.
 
@@ -300,7 +286,6 @@ Le programme 105 comprend une majorité de crédits de rémunération (30 % du p
 La notion de rigidité des dépenses doit toutefois être relativisée, ces dépenses n’étant pas toutes obligatoires, stricto sensu, au sens juridique. Certaines pourraient être revues à la baisse, par exemple dans le cadre de renégociations des contributions de la France4.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Une couverture du risque de change à nouveau assurée en exécution
 
@@ -309,7 +294,6 @@ Face au caractère difficilement pilotable de ces dépenses, l’évolution déf
 4 La direction du budget rappelle notamment la possibilité de réduire le montant des contributions internationales par le renforcement de la dimension budgétaire dans les mandats de négociation au sein des organisations internationales, la promotion d’un paiement des contributions en euros, ou encore une interrogation plus systématique de la présence de la France dans ces organisations en termes de rang, d’efficacité, de contribution à l’influence française et de conformité avec les orientations de la France (à titre d’exemple moins de 500 000 € seraient versés annuellement à une soixantaines d’organisations ou programmes). 5 Elle avait été fixée sur la base d’un taux de budgétisation à 1,36 $/€, alors que le taux d’exécution avait oscillé entre 1,12 $/€ et 1,05 $/€ en 2015. Cette problématique avait été identifiée dès le début de l’exercice comme un risque majeur, principalement pour le programme 105, conduisant le CBCM à émettre un avis défavorable au programme. 6 Le MAEDI estime que ce mécanisme s’est révélé inopérant car le taux de change était moins favorable que le taux de budgétisation : dans ce contexte, l’achat de devises conduirait, selon lui, à une dépense supérieure aux crédits alloués mettant en jeu la responsabilité de l’ordonnateur, notamment en cas d’inversion de la tendance. La direction du budget estime quant à elle qu’aucun texte ne prévoit que le taux de change mentionné de manière indicative dans les documents budgétaires ne constitue un taux-plancher pour recourir à une couverture. Les dispositions applicables lui semblent juridiquement larges et ne pas avoir emporté une impossibilité juridique de se couvrir, au moins partiellement, dans les circonstances de la gestion 2015. 7 La dégradation du taux de change avait également eu un impact sur d’autres postes du programme 105 comme le fonctionnement des postes (- 6 M€) ou l’immobilier à l’étranger (- 2,6 M€). Sur le programme 151, les dépenses d’aide à la scolarité et d’aide sociale sont sensibles à l’effet change-prix (perte sur les bourses de 2,7 M€). Les dépenses de personnel à l’étranger ont été couvertes par des ouvertures en fin de gestion.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 17 -->
 
 Le taux de budgétisation ayant été ramené à un niveau plus proche de celui du marché8, le mécanisme a de nouveau pu être déclenché par l’achat à terme de devises en juillet 20159, avec un effet positif sur la gestion 2016, au travers notamment de la sécurisation du paiement de 80 % des CIOMP. Au final, compte tenu de cette couverture et des pertes enregistrées sur les dépenses hors couverture, le ministère indique qu’un gain de change de 6,9 M€ aurait été effectué sur ce budget.
 
@@ -324,7 +308,6 @@ A cet effet, le MAEDI a contribué aux travaux de la mission conjointe de l’In
 [^8]: 8 La circulaire du 9 avril 2015 relative aux conférences de sécurisation de la trajectoire pour les années 2016 et 2017 a fixé le taux de change à 1,10 $/€, hypothèse maintenue par la circulaire du 20 avril 2016. 9 600 M$ à un taux égal ou supérieur au taux de budgétisation de 1,10 $/€ via l’AFT. Le MAEDI a également pu recourir au mécanisme d’achat à terme en janvier 2016 (80 M$), sur une part des crédits ouverts puis reportés par la LFR du 29 décembre 2015. 10 Dès réception de la lettre-plafond du 25 juillet 2016, le MAEDI a demandé à l’AFT de passer cinq nouveaux ordres d’achat de devises à terme pour un montant de 500 MUSD et 39 M de francs suisses. 11 Les contributions internationales de la France 2007-2014, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, octobre 2015.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 A la lumière des risques importants pour le MAEDI et, plus généralement, pour l’État, la Cour déplore la lenteur des changements à l’œuvre. Elle insiste sur la nécessité d’aboutir au plus vite à la mise en œuvre d’une réponse appropriée sur ce dossier à fort enjeu.  Dans la note d’analyse de l’exécution budgétaire du compte de commerce Couverture des risques financiers de l’État elle recommande, depuis plusieurs exercices, la mise en place d’une politique globale de couverture du risque de change pour l’État en adoptant une stratégie cohérente pour l’ensemble des crédits concernés (au-delà du seul MAEDI) et en centralisant la mise en œuvre du mécanisme de couverture.
 
@@ -343,7 +326,6 @@ Le programme 341 « Conférence Paris Climat 2015 », créé en 2015 et 2016 et 
 L’exécution du programme au titre de 2016 n’appelle pas d’observations particulières. Compte tenu du calendrier de l’événement, la majorité des engagements ont été pris dans les quelques mois précédant sa tenue tandis que les factures sont devenues exigibles a posteriori. La consommation de CP s’est faite essentiellement sur l’exercice 2016 (144 M€). Seule une partie de la dotation (2 M€) était consacrée aux activités de la présidence achevée en novembre 2016 avec la COP 22.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 19 -->
 
 Pour mémoire, au titre de 2015, la Cour avait constaté l’apparition de surcoûts principalement liés, en ce qui concerne l’aménagement du site, à son fonctionnement et aux conditions de sécurité. In fine, l’exécution avait nécessité le dégel de la réserve en AE, d’importants redéploiements et des économies rendues possibles par le mécénat et les contributions en nature des partenaires officiels. La question des ressources extrabudgétaires avait également constitué un facteur d’incertitude, tant par le montant des recettes attendues que par leur date de mise à disposition.
 
@@ -356,7 +338,6 @@ En outre, concernant le programme 105, le loyer du bâtiment des archives du min
 [^12]: 12 Cette règle ayant été partiellement abrogée en fin d’année 2015 (limitation aux baux libellés en euros), les AE prévues en supplément pour les baux libellés dans une devise autre que l’euro ont fait l’objet d’une remontée et d’un blocage au niveau du programme par le CBCM en tout début de gestion 2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1.2 L’exécution des crédits de la mission en 2016
 
@@ -387,7 +368,6 @@ Le programme 105 s’est maintenu dans l’enveloppe prévue en LFI, à l’exce
 Pour le programme 151, l’enveloppe prévue par la LFI et modifiée par les décrets d’avance a pu être tenue sans mesures correctrices particulières. Le programme est même en sous-exécution par rapport aux crédits prévus en programmation (78,0 % en CP). La réduction de la dotation des bourses scolaires (19 M€) résulte de l’annulation des crédits réalisée grâce à l’utilisation de la « soulte » dans la trésorerie de l’AEFE.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 21 -->
 
 En 2016, le programme 185 s’est également maintenue dans l’enveloppe prévue en LFI (98,9 % en CP).
 
@@ -404,7 +384,6 @@ L’exécution totale du programme 151 HT2 est en légère baisse par rapport à
 [^13]: 13 En effet deux types de mouvements techniques ont conduit à couvrir la dépense en AE de 2016 et à minorer les engagements 2016 : un rétablissement de crédits de 6 M€ correspondant aux recettes perçues auprès des délégations étrangères pour l’aménagement de leurs espaces et à un remboursement de la CNUCC. Des retraits d’engagements à hauteur de 3,7 M€ correspondant aux moins-values par rapport aux engagements pris en 2015 constatés lors de la phase de facturation après réalisation d’un travail précis sur la vérification des services faits.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 L’exécution du programme 185 HT2 est globalement en baisse par rapport à 2015 (- 2,1 %) alors que la trajectoire pluriannuelle prévoyait une diminution des crédits de seulement 1,5 %. Les dépenses de fonctionnement ont notamment connu une baisse de 20 M€ par rapport à 2015, dans le cadre de la baisse générale des crédits alloués au programme (- 3 %), et notamment des subventions versées aux opérateurs. Le titre 6 enregistre néanmoins une hausse de 4,5 % du fait principalement d’une allocation de 5 M€ supplémentaires en CP à l’opérateur Atout France.
 
@@ -419,7 +398,6 @@ Le taux global de mise en réserve initiale pour la mission s’élève à 5 % e
 [^14]: 14 En 2016, l’AEFE a pu utiliser le résultat d'exploitation excédentaire constaté dans les comptes 2014 compte tenu du changement de méthode comptable respectant la stricte annualité budgétaire (générant une « soulte »), à hauteur de 15,7 M€. A ce stade, un prélèvement de 7,4 M€ devrait intervenir en 2017 et un autre de 6,7 M€ en 2018. 15 Les résultats du test grandeur nature du système de vote électronique, effectué en fin d’exercice, n’ont pas donné les résultats escomptés. Le service fait n’a donc pas pu être constaté sur plusieurs modules de ce projet, ce qui a entraîné la non-consommation d’une partie des crédits de paiement dégelés. Selon le MAEDI, la non-consommation de l’intégralité des CP s’expliquerait également par l’hébergement et l’exploitation de la solution de vote électronique. Cette prestation récurrente aurait été engagée dans son intégralité fin 2016 et donnerait lieu à des paiements annuels échelonnés jusqu’en 2020. Par conséquent, les engagements non couverts par des paiements en 2016 s’expliqueraient en partie par des engagements pluriannuels (0,3 M€).
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 23 -->
 
 CP et a fait l’objet d’une application différenciée selon les programmes et à l’intérieur de chaque programme.
 
@@ -432,7 +410,6 @@ Aucun programme n’a fait l’objet de dégels initiaux, alors que plusieurs su
 [^16]: 16 Le ministère estime que l’application d’une réserve légale sur les dépenses obligatoires relevant d’engagements juridiques ou internationaux est contraire à la sincérité budgétaire, lui étant par ailleurs impossible de reporter le montant de la réserve sur d’autres lignes du programme en raison de l’importance de ces dépenses. 17 Un taux minoré de 0,5 % est appliqué à la part de la SCSP correspondant aux charges de personnel et un taux normal de 8 % sur le reste de la SCSP. 18 Une demande de mise à disposition anticipée de l’intégralité des reports avait été présentée dès janvier, mais des dégels successifs ont été opérés.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ##### 1.3.2 Une exécution marquée encore une fois par d’importants mouvements budgétaires
 
@@ -455,7 +432,6 @@ Les crédits hors titre 2 ont fait l’objet d’annulations (200,3 M€ en AE e
 [^19]: 19 L’objectif fixé était de couvrir 20 % du coût global de la COP21 par la voie du mécénat. La plupart des contributions des partenaires l’ont toutefois été en nature, avec un effet d’éviction sur les dépenses publiques (contributions estimées à 20 M€).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 25 -->
 
 Les transferts de crédits (solde de 4,7 M€ en AE et 4,8 M€ en CP) ont majoritairement concerné le programme 105. Deux virements ont été effectués entre les programmes du MAEDI : du programme 105 vers le programme 209 (0,4 M€ en AE=CP) portant sur les coûts hors titre 2 associés au transfert de la gestion des experts techniques internationaux vers Expertise France et l’AFD ; du programme 151 vers le programme 185 relatif à la quote-part dédiée en 2016 à la promotion du tourisme depuis l’attribution de produits concernée (4,51 M€).
 
@@ -468,7 +444,6 @@ Le ministère ne fait état d’aucune dépense inhabituelle effectuée en fin d
 [^20]: 20 Dépenses liées notamment au contexte politique (lutte anti-terroriste, sécurisation des emprises), au financement de l’exposition Art de la Paix, ou à la prise en charge de dépenses de maintenance non prévues. 21 Par exemple l’augmentation de la subvention allouée à l’Université franco-allemande ou les crédits supplémentaires alloués à Atout France pour la promotion du tourisme en France (10 M€).
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 <!-- tableau id=p026-t194 pages=26 -->
 - **Titre** : Les cibles fixées en fin de gestion sont les suivantes :
@@ -494,7 +469,6 @@ Alors que la direction du budget précise que le respect des objectifs de financ
 [^22]: 22 Y compris les fonds de concours et attributions de produits, hors reports de charge et hors titre 2.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 27 -->
 
 La direction du budget précise que l’effort (net des 44,7 M€ d’ouvertures sur le titre 2) auquel le MAEDI a contribué dans le cadre du décret d’avance du 2 décembre 2016 correspond à 1,7 % des crédits de la LFI pour 2016 (soit - 52,2 M€ en CP). Ce dernier correspondrait dans son ensemble à des sous-exécutions constatées lors des conférences de fin de gestion. Le niveau d’exécution observé in fine nuancerait encore l’analyse sur d’éventuelles tensions en fin de gestion, dans la mesure où des crédits ont pu être redéployés sur des dépenses non intégrées dans la dernière prévision sous-jacente au schéma de fin de gestion.
 
@@ -511,7 +485,6 @@ Pour le programme 151, on constate une baisse des dépenses plus importante que 
 Pour le programme 185, hors changement de périmètre, les dépenses sont en-deçà du plafond de dépenses inscrit dans la LPFP (- 19,9 M€), en raison notamment d’une baisse plus importante que prévue des subventions versées aux opérateurs (notamment - 13 M€ pour l’AEFE). Les dotations de fonctionnement aux établissements à autonomie financière ont aussi diminué plus fortement que prévu (-2,7 M€).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ##### 1.4.2 Une évolution des dépenses dépassant la trajectoire pluriannuelle prévue par la LPFP
 
@@ -530,7 +503,6 @@ A l’exception du programme 341, les reports de 2015 vers 2016 ont été gelés
 Il en a été particulièrement ainsi du budget des CIOMP, le gel de 190 M€ (soit 20 % de la dotation LFI 2016) ayant fait porter un risque sur la soutenabilité du programme 105. Le dégel n’a été obtenu qu’en octobre 2016, à la faveur de l’arrivée à échéance des offres d’achat à terme de devises destinées à couvrir le risque de change (174,4 M€). En cas d’indisponibilité des crédits au terme fixé dans l’ordre d’achat, le risque était en effet de perdre les devises achetées.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 29 -->
 
 Le programme 185 a dû supporter l’avance de 3 M€ sur le paiement des bourses dû à Campus France au titre de 2015 et reporté vers 2016, ce qui a conduit à différer plusieurs dépenses à la fin de gestion dans l’attente des dégels intervenus en fin d’année. En l’absence de reports anticipés, le programme 341 a également été fortement contraint, compte tenu de l’importance des dépenses à liquider en début d’année. Le recours à la réserve de précaution a été nécessaire pour assurer le paiement des factures dans l’attente de la mise à disposition des reports.
 
@@ -545,7 +517,6 @@ Dans une perspective plus large, le budget de la mission demeure fragile, sa sou
 [^23]: 23 Concernant cette dernière opération, le montant approprié des reports devant être dégelés n’a pu être déterminé qu’à la suite du vote du budget des opérations de maintien de la paix à l’ONU en juin et du renouvellement de leur mandat par le Conseil de sécurité au troisième trimestre 2016. Ce calendrier, qui s’impose, aurait effectivement pu donner lieu à une gestion dans des délais contraints ; la pleine mobilisation de l’ensemble des acteurs de la chaîne aurait toutefois permis le respect des échéances.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les deux déterminants principaux de la soutenabilité de la mission, la masse salariale et les interventions du programme 105, sont aussi les postes de dépenses les plus importants, pour lesquels la Cour, à l’occasion de contrôles récents, a formulé des recommandations.
 
@@ -556,7 +527,6 @@ Les dépenses d’intervention reposent essentiellement sur des engagements poli
 24 Pour mémoire, la note relative à l’exercice 2014 faisait état des faibles économies engendrées par la réorganisation territoriale sous le format des postes de présence diplomatique (évaluées à 250 000 € pour les cinq postes alors déjà mis en œuvre). 25 Le MAEDI ne dispose pas d’une planification détaillant, de manière analytique et pluriannuelle, les sous-jacents à la valorisation du schéma d’emplois (coûts d’emplois, flux et dates de flux) au regard de la stratégie de redéploiement des effectifs. Le ministère précise néanmoins que le schéma d’emplois s’inscrit dans la continuité des adaptations du réseau initié au cours de ces dernières années, notamment du projet MAEDI 21 et des autres axes stratégiques du ministère (l’exercice « grands formats » ; la réforme des postes à présence diplomatique notamment). Dans ce cadre, la mise en œuvre du schéma d’emplois résulte de la programmation des effectifs pour l’exercice à venir et d’un plan de recrutement des agents titulaires et CDI, qui déterminent en gestion les flux à opérer pour adapter les effectifs. La valorisation du schéma d’emplois s’appuie sur des estimations des dates de flux moyennes par catégorie fondées sur les données connues (programmation des effectifs, plan de recrutement) et sur les tendances constatées au cours des exercices précédents. 26 Référé du 21 novembre 2016 relatif à la gestion des ressources humaines du MAEDI.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 31 -->
 
 soutenabilité de la mission. Par ailleurs, l’amélioration du pilotage peut d’ores et déjà passer par la mise au point, dans le mécanisme de suivi budgétaire, d’un système d’anticipation à moyen terme, afin de disposer de perspectives de soutenabilité et formuler clairement les objectifs du ministère, ainsi que de contribuer à la rationalisation des contributions de la France, notamment par une évaluation systématique préalable à tout nouvel engagement.
 
@@ -573,7 +543,6 @@ Le MAEDI indique que ses services et opérateurs s’attacheraient de manière c
 [^27]: 27 Les contributions internationales de la France 2007-2014, communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, octobre 2015.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Dans cette perspective, la Cour souhaitait connaître le bilan, à la fin de l’année 2016, des premiers déploiements de postes à présence diplomatique, en termes d’économies générées tant sur les dépenses de personnel que sur les dépenses de fonctionnement. Toutefois, selon le MAEDI, la restructuration de son réseau ne se traduirait pas par des économies à court terme (investissements liés aux restructurations des locaux lors de regroupement, baux immobiliers, transactions et contentieux liés aux suppressions de postes, transfert de charge entre titre 2 et hors titre 2 lié au remplacement par des prestations de service des ETP supprimés…). A ce titre, le bilan des économies générées par les postes à présence diplomatique ne pourrait être établi qu’une fois passée la phase de restructuration. La Cour ne peut que déplorer l’absence de bilan, même partiel, d’une réforme pourtant mise en œuvre depuis plusieurs années.
 
@@ -586,7 +555,6 @@ Les reports estimés de 2016 à 2017 s’élèvent à 20,2 M€ en AE et 26 M€
 Les charges à payer (dettes juridiquement exigibles en fin d’exercice) s’élèvent à 6,8 M€, soit 0,3 % des dotations de la mission. Elles atteignent 6,66 M€ pour le programme 105, 0,03 M€ pour le programme 151 et 0,17 M€ pour le programme 185. Le MAEDI indique que la programmation a pris en compte la nécessité d’honorer ces dépenses, éventuellement en retardant ou reportant sur la gestion 2018 certaines dépenses initialement prévues en 2017.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 33 -->
 
 Il n’y a pas d’AE affectées non engagées (AENE) reportées sur 2016 concernant les programmes 151, 185 et 341. Concernant les dépenses immobilières du programme 105, le montant des AE affectées non engagées en France est de 13,37 M€. A l’étranger, le total des AE mises en place en 2016 s’élève à 6,1 M€ pour une consommation de 5,4 M€. Le report attendu dans le cadre de la bascule de ces opérations serait de 0,31 M€. En matière de dépenses de sécurité, 1 M€ d’AE affectées non engagées, compte-tenu des évolutions susceptibles d’intervenir au cours de l’année 2017, resteront ouvertes28. Certaines tranches fonctionnelles de plus de 3 ans et sans mouvement (parmi 0,12 M€ répartis sur 37 postes) pourront à l’inverse être fermées en gestion 2017.
 
@@ -597,7 +565,6 @@ Le montant total des restes à payer, estimé au 31 décembre 2016, est de 141,6
 [^28]: 28 0,5 M€ correspondant à des travaux engagés pour le poste de Sanaa, actuellement fermé en raison de la situation locale ; 0,2 M€ correspondant à des travaux engagés pour le poste d’Islamabad retardés suite à des négociations en cours avec les autorités locales ; 0,3 M€ correspondant aux travaux à Tripoli, suspendus en raison de la situation locale.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 # 2 LES GRANDES COMPOSANTES DE LA DÉPENSE
 
@@ -616,7 +583,6 @@ En exécution, le total des dépenses du titre 2 s’élève à 922,34 M€, don
 Source : MAEDI, Chorus présentation Cour.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 35 -->
 
 La Cour note une nouvelle fois que les éléments de réponse sur le titre 2 sont envoyés dans un document unique pour les deux missions du MAEDI (Action extérieure de l’État et Aide publique au développement), le pilotage de la masse salariale étant effectué globalement au niveau du ministère et de fait déconnecté de la nomenclature par programme.
 
@@ -631,7 +597,6 @@ La consommation, supérieure à celle de 2015 (917,03 M€), s’élève à 922,
 [^29]: 29 Les agents expatriés, titulaires ou contractuels, civils ou militaires (depuis 2015) bénéficient d’une indemnité de résidence à l’étranger (IRE) destinée à compenser les charges liées aux fonctions, à leurs conditions d'exercice et aux conditions locales d'existence, notamment le maintien de leur pouvoir d’achat. Les agents sont rémunérés en euros et le mécanisme change-prix consiste à ajuster leur IRE pour compenser les effets de change et de prix. S’y ajoute, depuis 2011, un mécanisme de couverture de perte au change pour les rémunérations, versées en devises, des agents de droit local.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ##### 2.1.2 Une mise en œuvre respectée du schéma d’emplois
 
@@ -652,7 +617,6 @@ L’effort de réduction a porté essentiellement sur la catégorie G5 du résea
 [^30]: 30 Hors schéma d’emplois, le périmètre des emplois du MAEDI a été modifié en 2016 suite à la création de deux postes de contractuels dans le cadre de la création de la cellule interministérielle d’aide aux victimes, au transfert de 93 experts techniques à Expertise France (72) et à l’Agence française de développement (21), au recrutement de 30 apprentis ainsi qu’à la création de 5 postes de conseillers sûreté immigration. 31 Le MAEDI précise que le chiffrage de ces économies pourrait être finalisé pour le RAP 2016 (en 2015, des précisions avaient été fournies au moment de la phase de contradiction).
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 37 -->
 
 Il peut à cet égard être noté que, toutes catégories confondues, l’essentiel des suppressions est réalisé dans le réseau, en particulier sur les fonctions diplomatiques. Sur les 107 ETP supprimés à l’étranger, 72 l’ont été sur le programme 105.
 
@@ -675,7 +639,6 @@ En excluant le programme 341, créé pour les exercices 2015 et 2016, la dotatio
 Cette augmentation de la dotation se retrouve au niveau de l’exécution des dépenses de fonctionnement qui augmente de 109,1 M€ à périmètre courant (12 %) malgré une baisse de de 0,2 M€ des SCSP. A périmètre constant (hors programme 341), les dépenses de fonctionnement de la mission seraient néanmoins en diminution (874 M€ en 2015, 861 M€ en 2016).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 <!-- tableau id=p038-t233 pages=38 -->
 - **Titre** : Tableau n° 4 : Dépenses de fonctionnement
@@ -697,7 +660,6 @@ La maîtrise des dépenses est néanmoins recherchée s’agissant notamment des
 Sur le programme 151, le développement des télé-procédures et l’optimisation de la chaîne de transmission des documents consulaires et de voyages constituent les deux principaux projets visant à la réalisation d’économies à moyen et long terme. Si les dépenses de fonctionnement mobilisent une faible part des crédits du programme (dont plus de 80% correspondent à des dépenses d’intervention dans les domaines des bourses scolaires et de l’aide sociale), les efforts consentis pour rationaliser le fonctionnement du dispositif de représentation des Français de l’étranger (AFE) ont été poursuivis.
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 39 -->
 
 Comme au titre de 2015, la visibilité générale des crédits immobiliers reste limitée, ce qui peut nuire à l’efficacité du pilotage et à la maîtrise de ces dépenses. La Cour a déjà recommandé au ministère de développer une vision pluriannuelle de ses dépenses immobilières, afin de pouvoir les apprécier, au plan physico-financier comme au plan de la pertinence, dans le cadre de la mise en œuvre la stratégie d’implantation du ministère (cf. 4.1 Le suivi des recommandations formulées au titre de la gestion 2015).
 
@@ -716,7 +678,6 @@ Pour les programmes 151 et 185, le ministère considère les dépenses d’inter
 [^32]: 32 Si le programme 341 ne prévoyait pas de crédit d’intervention en LFI 2016, 6 M€ ont été versés à la CNUCC sur le titre 6. 33 Les dépenses discrétionnaires sont résiduelles (17,75 M€) et concernent essentiellement la formation des élites et cadres militaires (9,96 M€), l’ingénierie de sécurité et défense (3,53 M€) et les dépenses d’intervention de l’état-major (2,21 M€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ##### 2.3.2 La difficile maîtrise de l’évolution des dépenses d’intervention
 
@@ -733,7 +694,6 @@ Globalement, les crédits d’intervention du 185 augmentent d’environ 4 % en 
 [^34]: 34 La quote-part de la France au budget ordinaire de l’ONU est passée de 5,593 % en 2015 à 4,859 % pour 2016, 2017 et 2018. Cette quote-part s’applique également à toutes les organisations spécialisées du système onusien. La quote-part au budget des OMP est quant à elle passée de 7,216 % en 2015 à 6,3109 % en 2016. En 2017, elle passera à 6,2878 % et en 2018 à 6,2801 %.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 41 -->
 
 ### 2.4 Les dépenses d’investissement
 
@@ -746,7 +706,6 @@ Les interventions de maintenance curative en France sont ainsi réparties entre,
 [^35]: 35 Celui-ci supporte l’essentiel des dépenses d’investissement immobilier (constructions et entretien lourd). Après deux années marquées par des montants de cessions records (124 M€ en 2014, 235 M€ en 2015 dont 233,3 M€ pour l’étranger), les encaissements ne sont que de 41,3 M€ en 2016. Le BOP du MAEDI a reçu 31 M€ en AE et 47,4 M€ en CP contre 48,4 M€ en AE et 56,7 M€ en CP en 2015, et 93,3 M€ en AE et 103,6 M€ en CP en 2014. La non-utilisation de la totalité de l’enveloppe (44 M€ en AE), s’explique par le retard du lancement de l’opération de relocalisation de l’ambassade de France à Doha, prévu initialement en 2016, et qui nécessitera la mise en place de 12 M€ d’AE en 2017.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant de l’étranger, l’entretien était financé jusqu’en 2016 très majoritairement et de manière dérogatoire sur le CAS 723, en raison de l’insuffisante budgétisation de cette activité sur le programme 105 (2,2 M€ en LFI 2015). Le budget de l’entretien lourd à l’étranger a été porté en LFI 2016 à 7,2 M€ pour une consommation de 5,7 M€ de CP (plus de 200 opérations de rénovation, mise aux norme et remplacement d’équipement).
 
@@ -759,7 +718,6 @@ En-dehors des dépenses immobilières, les dépenses d’investissement ont esse
 [^36]: 36 Pour mémoire, la programmation initiale des investissements en 2015 (98,6 M€) avait été réduite à 48,4 M€ en AE, perturbant l’exécution et occasionnant des surcoûts sur des opérations qui ont dû être reportées. 37 Les conditions de mise en œuvre de la réforme immobilière sont abordées dans le relevé d’observations provisoires de la note d’analyse de l’exécution budgétaire du CAS Gestion du patrimoine immobilier de l’Etat.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 43 -->
 
 Dans ce cadre, des opérations ont également été engagées sur le CAS 723 à hauteur de 10 M€. A partir de 2017, le programme 105 portera l’ensemble des crédits liés à la sécurité des emprises à l’étranger.
 
@@ -776,7 +734,6 @@ La LPFP pour 2014-2019 prévoit une maîtrise des subventions versées aux opér
 Le MAEDI indique que tous les opérateurs ont diminué leurs dépenses de fonctionnement et de personnel par un effort de rationalisation39. Les mesures d’économies réalisées par les opérateurs concernent l’augmentation de la part d’autofinancement ou, dans le cas de l’AEFE, l’augmentation des frais de scolarité. Des conventions d’objectifs et de moyens sont passées avec chacun d’entre eux afin de cadrer leurs activités et budgets (en cours d’élaboration au sein de 38 En raison du transfert des crédits alloués au remboursement des emplois mis à disposition par les ministères économiques et financiers auprès d’Atout France directement dans la SCSP (3,59 M€), la LFI s’établit à 33,35 M€ contre 30,38 M€ en LFI 2015. A périmètre constant, la baisse entre 2015 et 2016 s’établit néanmoins aux - 2 % initialement prévus pour les opérateurs de l’Etat sur le triennal (29,76 M€). 39 Pour mémoire, hormis l’appréciation des montants d’exécution de la dépense pour charge de service public, l’effectivité de la réduction des dépenses de fonctionnement des opérateurs ne peut être précisément contrôlée dans le cadre de la NEB.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Campus France et de finalisation au sein de l’Institut français pour 2017-2019).
 
@@ -805,7 +762,6 @@ Le plafond d’emplois fixé à 6 872 ETPT représente une diminution de 69 ETPT
 [^40]: 40 L’Institut Français a bénéficié du transfert de 2 ETPT et de la masse salariale afférente (216 000 €), permettant de prendre en charge deux commissaires de saison.
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 45 -->
 
 En 2016, les opérateurs du MAEDI ont été inclus dans le périmètre d’analyse d’une revue de dépenses sur le pilotage de la masse salariale des agences et des opérateurs.  Le rapport de l’Inspection générale des finances, rendu en juillet 2016, formule des propositions afin d’améliorer le pilotage de la masse salariale des opérateurs et clarifier les déterminants de leur schéma d’emploi, ainsi que du recours aux emplois hors plafond. Le MAEDI indique que ces résultats contribueront à la réflexion menée sur la masse salariale des opérateurs, d’ores et déjà sollicitée dans le cadre de la maîtrise des dépenses au sein de la mission.
 
@@ -816,7 +772,6 @@ Il n’y a pas de dépenses fiscales rattachées à la mission dans les document
 [^41]: 41 La direction du budget indique que l’indemnité de résidence à l’étranger (IRE) devrait toutefois être mise en regard de la dépense fiscale n° 120124 « exonération totale ou partielle des sommes versées aux salariés détachés à l’étranger ». La question de l’inscription de la dépense IRE sur cette ligne spécifique serait en instance et le montant de l’exonération fiscale au titre de l’IRE ne serait à ce jour pas connu.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 # 3 LA QUALITE DE LA GESTION
 
@@ -833,7 +788,6 @@ De même, quoique le secrétaire d’État chargé du budget a confirmé, par un
 En réponse à cette dernière communication, le ministre des affaires étrangères et le secrétaire d’État au budget ont fait connaître au Procureur général, par une lettre en date du 1er février 2017, leur intention de procéder à la modification du décret précité encadrant le régime des EAF (art. 7) pour y inclure les dépenses d’intervention. Tout en prenant acte de cette réponse, la Cour exprime de sérieuses réserves quant à la possibilité de régulariser ainsi la situation constatée et critiquée.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 47 -->
 
 Par ailleurs, par le même courrier, ces mêmes autorités ministérielles ont informé le Procureur général qu’une réflexion, associant le ministère des affaires étrangères et le ministère des finances, serait conduite pour étudier les modalités d’une adaptation de la LOLF de nature à remédier à la situation juridique des EAF tout en en préservant les spécificités. Tout en prenant acte, là aussi, des termes de cette intention, la Cour, qui maintient sa demande de régularisation d’une situation qui contrevient aux principes d’universalité et d’unicité budgétaires, entend rester attentive aux évolutions envisagées. Elle souhaite être tenue informée des suites qui seront réservées aux démarches entreprises et de leur aboutissement.
 
@@ -846,7 +800,6 @@ Le MAEDI a fait valoir qu’en raison de l’urgence qu’il y avait à réalise
 [^42]: 42 Le MAEDI a indiqué à la Cour que le retard constaté sur l’engagement du marché dans Chorus serait lié à un changement du lieu d’émission de la facture, à la demande du prestataire.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Suite au passer-outre du refus de visa, le MAEDI indique avoir souhaité renforcer le dispositif de contrôle interne budgétaire et comptable. Afin d’améliorer le circuit des dépenses, un audit aurait été réalisé en janvier 2017 par l’Inspection générale des affaires étrangères (IGAE). Les conclusions seraient attendues prochainement.
 
@@ -861,7 +814,6 @@ Certaines évolutions étudiées au cours de l’année 2015 ont été mises en 
 [^43]: 43 Par exemple, l’indicateur 4.4 Respect des coûts et délais des grands projets d’investissement se compose désormais de quatre sous-indicateurs calculant les taux d’écart budgétaire et calendaire des projets, alors qu’il portait auparavant sur le nombre et la proportion de projets en retard ou en dépassement de coût. 44 Par exemple, concernant l’objectif 2 Renforcement du développement international, la mesure des résultats de l’action de l’État en faveur des entreprises françaises à l’export a été enrichi du sous-indicateur « nombre de contrats signés de plus de 10 M€ pour l'obtention desquels l'implication du poste a été significative » qui a remplacé le sous-indicateur « solde du commerce extérieur ».
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 49 -->
 
 Au titre de 2016, la Cour s’est intéressée plus particulièrement aux indicateurs relatifs à la qualité de service. S’agissant du programme 105, les documents budgétaires prévoient plutôt des indicateurs d’efficience de la gestion. Le programme 185 comporte deux objectifs de nature politique, tandis que le troisième fait de la recherche de ressources financières externes un objectif à part entière du programme. Aucun de ces indicateurs n’est à proprement parler un indicateur de qualité de service.
 
@@ -872,12 +824,10 @@ Si ces indicateurs permettent d’ajuster, à la marge, quelques lignes de la pr
 [^45]: 45 La direction du budget précise que le niveau des cibles des indicateurs de performance serait discuté et défini afin de « refléter l’ambition et la dynamique des différentes actions de politiques publiques engagées ». Néanmoins, si le contexte le justifie, des indicateurs à cible plate ou en régression pourraient être envisagés, à condition toutefois que ceux-ci témoignent d’une réelle mesure de la performance. En effet, l’important effort de rationalisation du dispositif de performance à l’occasion du triennal 2014-2017 aurait conduit à réduire le nombre d’indicateurs de suivi, jugés peu pertinents.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Le développement progressif du contrôle interne budgétaire, déployé sur l’ensemble des programmes depuis 2016, marque un progrès important dans la maîtrise des risques et devra permettre de renforcer encore davantage le dispositif de suivi de la performance. Au titre des progrès réalisés, le déploiement d’OASIS (outil d’aide à la saisie des imputations) est désormais effectif et a permis l’amélioration des restitutions budgétaires. Le contrôle interne budgétaire devra trouver une traduction concrète dans l’action des services en charge de l’exécution budgétaire et se poursuivre par un déploiement dans les postes.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 51 -->
 
 # 4 LES RECOMMANDATIONS DE LA COUR
 
@@ -894,7 +844,6 @@ Le ministère précise que la programmation pluriannuelle de l’ensemble de ses
 [^46]: 46 Pour mémoire, la réforme de la politique immobilière de l’État lancée en janvier 2016 s’est traduite par un suivi renforcé de la dépense, une refonte de l’architecture budgétaire du compte d’affectation spéciale, la création du programme 724 et la réalisation d’une nouvelle charte de gestion du CAS.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Par ailleurs, en 2014, le comité interministériel des réseaux internationaux de l'État (CORINTE) a demandé à 21 puis 22 pays, représentant 70 % de la valeur et 55 % des surfaces du parc immobilier du MAEDI, de réaliser un schéma pluriannuel de stratégie immobilière (SPSI).
 
@@ -907,7 +856,6 @@ Cette situation est toutefois en train d’évoluer : les coûts d’entretien d
 [^47]: 47 Le programme 723 est réservé aux opérations immobilières prévues dans les textes fondant le CAS immobilier. Le MAEDI est dans une situation particulière, puisqu’en l’absence de programme support pour l’entretien du propriétaire et du fait des limites des crédits du programme 105 disponibles à cet effet, il lui a été accordé à titre dérogatoire de pouvoir financer l’entretien du propriétaire sur le programme 723 (l’entretien courant relevant pour sa part du fonctionnement sur le programme 105).
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 53 -->
 
 Malgré les difficultés rencontrées par le MAEDI48 et les premiers efforts de celui-ci dans le cadre de sa programmation immobilière49, la Cour constate à nouveau l’absence de présentation d’une vision pluriannuelle, comprenant l’ensemble des opérations immobilières (programmes 723 et 105), déclinant la stratégie d’implantation du ministère et priorisant, dans la mesure du possible, les dépenses correspondantes. La recommandation est renouvelée pour 2016.
 
@@ -924,7 +872,6 @@ A la suite des échanges contradictoires conduits avec le MAEDI dans le cadre du
 [^48]: 48 Le MAEDI signale notamment « la difficulté de gérer ces crédits sur des opérations immobilières pluriannuelles qui sont, pour respecter les règles de l’annualité budgétaires, découpées avec difficulté en tranches ». Une réflexion, pouvant éventuellement déboucher sur une « charte de gestion », serait indispensable pour utiliser ces crédits de la façon la plus rationnelle et efficace. 49 Le MAEDI est conscient que « la mise en place d’un outil centralisé et commun de pilotage et de suivi de la programmation et de la dépense constituerait une réelle avancée pour les services gestionnaires ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Recommandation n° 3 (non mise en œuvre) : Dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État, créer un programme consacré aux contributions internationales obligatoires et volontaires.
 
@@ -943,7 +890,6 @@ Recommandation n° 1 : Mettre à profit la création d’un outil interministér
 Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture budgétaire de la mission Action extérieure de l’État, créer un programme consacré aux contributions internationales obligatoires et volontaires.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 55 -->
 
 ##### Annexe n° 1 : Exécution de la mission
 
@@ -980,7 +926,6 @@ Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t207 pages=56 -->
 - **Titre** : 2. Exécution par titre
@@ -1028,7 +973,6 @@ Recommandation n° 2 : Dans le cadre d’un réaménagement de l’architecture 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 57 -->
 
 Source : MAEDI.
 
@@ -1056,7 +1000,6 @@ Source : MAEDI.
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : Gestion infra-annuelle des crédits
 
@@ -1079,7 +1022,6 @@ Onze fonds de concours sont ouverts mais seulement sept ont été abondés en 20
 Six attributions de produits :
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 59 -->
 
 -Produit de la rémunération de certains services rendus par le MAEDI : 0,02 M€ ; - Valorisation du patrimoine immatériel du MAEDI en métropole (APIE) : 0,10 M€ ; - Produit des cessions de biens mobiliers reçus de tiers situés en métropole (investissements) : 0,11 M€ ; - Produit des recettes perçues au titre de la location d’immeubles diplomatiques et consulaires situés à l’étranger (fonctionnement) : 0,95 M€ ; - Valorisation du patrimoine immatériel du MAEDI à l’étranger (APIE) : 1,40 M€ ; - Produit des cessions de biens mobiliers reçus de tiers situés en outre-mer, à l’étranger ou en Europe (investissements) : 1,56 M€.
 
@@ -1104,7 +1046,6 @@ Un fonds de concours : Participation de tiers métropolitains aux projets liés 
 Deux fonds de concours de contributions respectivement de tiers métropolitains et de tiers étrangers au financement de la conférence « Paris Climat 2015 » (1,89 M€) et deux attributions de produits issus des recettes tirées de la location de locaux et de services à des entreprises françaises et étrangères (0,02 M€).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### 3. Mouvements budgétaires
 
@@ -1127,14 +1068,12 @@ La loi de finances rectificatives votée le 29 décembre 2016 ouvre 4 000 € su
 Les transferts d’ouverture et d’annulation de crédits pour l’année 2016 s’élèvent pour l’ensemble de la mission (dont titre 2) à 4,7   M€ en AE et 4,8   M€ en CP. Ils sont répartis de la façon suivante :
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 61 -->
 
 -Programme 105 : les ouvertures de crédits se sont élevées à 8,99  M€ en AE et 9,0 M€ en CP et les annulations de crédits se sont élevées à 5,05 M€ en AE=CP.
 
 o Participation de la France à l’appel à contribution internationale par la Fondation Auschwitz-Birkenau (0,2 M€) – transfert sortant ; o Participation du ministère de la défense au programme français de soutien des garanties dont bénéficie l’AIEA et au financement du fonctionnement de la Commission nationale pour l’élimination des mines antipersonnel (0,29 M€) – transfert entrant ; o Contribution du ministère de la défense au financement des opérations immobilières dont la construction et la rénovation d’ambassades (1,67 M€) et aux charges communes des services à l’étranger (5,46 M€ en AE et 5,55 M€ en CP) – transfert entrant ; o Participation du MAEDI aux frais relatifs aux actions de formation de soutien des stagiaires militaires étrangers (4,85 M€) – transfert sortant ; o Financement à 50% des coûts de formation des apprentis pour 2016 (0,074 M€). Un transfert couvrant la moitié des coûts de rémunération des apprentis pour les quatre premiers mois de l’année 2016 a également été effectué en titre2 pour un montant de 35 291 € ; o Deux autres transferts en titre 2 ont eu lieu sur ce programme : le transfert de cinq ETPT de conseillers sûreté immigration (CSI) du ministère de l’intérieur (0,9 M€ en AE=CP) et une contribution du ministère de la défense aux dépenses de personnel en poste à l’étranger (0,56 M € en AE=CP). - Programme 185 : les ouvertures de crédits se sont élevées à 0,78 M€ en AE=CP et les annulations de crédits se sont élevées à 0,03 M€ en AE=CP. o Contribution du ministère de la Culture à la restauration de l’église Sainte-Marie des suffrages de l’Aquila (0,69 M€), endommagée lors du séisme de 2009 – transfert entrant ; o Contribution du ministère de la Culture de la mission de préfiguration de la Conférence sur la sauvegarde du patrimoine en danger (0,09 M€) – transfert sortant ; o Participation du MAEDI au financement de la délégation interministérielle chargée de préparer la candidature de la France à l’accueil de l’exposition universelle 2025 (0,03 M€) – transfert sortant.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Deux virements ont été effectués entre les différents programmes du MAEDI :
 
@@ -1145,7 +1084,6 @@ Des rétablissements de crédits (4 M€) ont été perçus correspondant aux in
 Une fongibilité asymétrique du titre 2 vers le hors titre 2 a eu lieu en 2016 sur le programme 185 pour un montant de 0,31 M€. Elle a permis d’assurer le financement des postes d’experts techniques internationaux dont la gestion a été transférée à l’opérateur Expertise France et à l’AFD.
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 63 -->
 
 ##### Annexe n° 3 : Grandes composantes de la dépense
 
@@ -1156,7 +1094,6 @@ Source : Chorus, présentation Cour. 2. Evolution de la masse salariale depuis 2
 Source : Chorus, RAP 2013, 2014, 2015.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 <!-- tableau id=p064-t199 pages=64 -->
 - **Titre** : 3. Mesures catégorielles et mesures diverses en 2016
@@ -1239,7 +1176,6 @@ Source : Chorus, RAP 2013, 2014, 2015.
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Source : MAEDI.
 
@@ -1275,7 +1211,6 @@ Source : MAEDI.
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: MISSION ACTION EXTÉRIEURE DE L’ETAT 67 -->
 
 <!-- tableau id=p067-t189 pages=67 -->
 - **Titre** : 7. Les dépenses d’intervention du programme 341 en 2016

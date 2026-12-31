@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -92,7 +91,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Publications officielles et information administrative
 
@@ -109,7 +107,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Publications officielles et information administrative Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2016 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -118,12 +115,10 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 La mission « Publications officielles et information administrative » est structurée en deux programmes budgétaires composant le budget annexe des publications officielles et de l’information administrative (BAPOIA) géré par la direction de l’information légale et administrative (DILA). Le programme 623 « Édition et diffusion » recouvre les activités de diffusion légale, d’édition et d’information administrative. Le programme 624 « Pilotage et ressources humaines » regroupe les moyens logistiques et humains. L’ambition de la DILA en 2016 est de se positionner comme un acteur moteur de la modernisation de l’État notamment dans le domaine numérique avec pour objectif de simplifier l’accès de l’usager à l’information légale et administrative. Les principales priorités stratégiques de la DILA sont : ·         poursuivre l’amélioration du site « service-public.fr » et le développement de « l’usine à démarches » ; ·         assurer l’adaptation de ses missions aux évolutions techniques en poursuivant notamment la dématérialisation de ses publications ; ·         faire de la DILA un « opérateur de données » en continuant ses travaux dans le domaine de l’ouverture et l’enrichissement des données publiques. La mise en œuvre de projets initiés et pilotés par la DILA contribue activement à la transition numérique de l’État. Ainsi, le projet « SP plus » sera développé en 2016. Il a pour objectif la refonte des sites service-public.fr (SP) et mon.service-public.fr (MSP) et doit permettre la mise en place d’une véritable plate-forme d’orientation et de services en ligne permettant de renforcer la visibilité et l’accès à l’information administrative, d’améliorer l’orientation des usagers sur leurs droits et démarches et de développer l’usage des démarches et services en ligne. La mise en œuvre de cette nouvelle plate-forme d’orientation et de service en ligne s’articule autour de 2 projets : ·         la refonte de SP- MSP ; ·         la rénovation de l’usine à démarches. Cette démarche de modernisation passe par l’évolution des techniques de production et de diffusion de l’information. L’arrêt de l’impression du Journal officiel (JO) a, de fait, incité la DILA à lancer une vaste réflexion pour assurer la dématérialisation complète. Ainsi, l’intégralité du JO sera sur le site légifrance.gouv.fr. La DILA procède en outre à la refonte du site Journal Officiel en lançant le chantier « JO Nouvelle Formule » qui s’inscrit dans une volonté de renforcer les missions d’accès au droit et dans un souci permanent d’innovation. Ce chantier, initié en 2015 et poursuivi en 2016, vise notamment à multiplier les liens entre les données pour faciliter la navigation, permettre le filtrage des informations et la personnalisation des alertes. Il permettra également aux usagers de créer un compte utilisateur pour gérer toutes ces données. Il s’appuie en particulier sur deux projets fondateurs : « JOLoc » et « Jo Mots clés ». Le premier a pour objectif de développer un outil proposant des fonctionnalités de recherche et de consultation des textes selon des critères géographiques et le second proposera un nouveau processus d’indexation. Ces deux projets ont également pour vocation d’enrichir les données grâce à l’ajout de méta données aux textes existants. Avec ces projets, la DILA s’affiche comme un partenaire innovant et un acteur important du paysage numérique français. Il convient de préciser que 3 projets bénéficient d’un financement du programme d’investissement d’avenir (PIA). Il s’agit du projet « JOLoc » précité, du projet de dématérialisation de la procédure de déclaration des installations classées (ICPE) et du projet d’interopérabilité des données publiques sur les entreprises (Dashboard). En outre, les investissements immobiliers sont poursuivis, notamment pour assurer les mises aux normes réglementaires des réseaux électriques, des systèmes incendie et du circuit de production de vapeur.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Publications officielles et information administrative Mission 9 -->
 
 De plus, dans la perspective du déménagement d’une partie des effectifs de la DILA au centre de gouvernement situé avenue de Ségur en 2017, des travaux immobiliers d’optimisation des espaces seront réalisés. Un projet de réfection de l’ancienne librairie située sur le site de Desaix est également programmé dans l’optique de la fermeture de la librairie du Quai Voltaire, compte tenu de la vente prévue de ce site. Enfin, à la suite de la mission d’appui confiée à la direction interministérielle des systèmes d’information et de communication (DISIC) à la fin de l’année 2014 après l’échec du projet SCOP (Simplification commune et opérationnelle des processus) qui devait permettre à la DILA de se doter d’un outil de gestion intégré, la direction a validé le scénario d’intégration au système d’information de l’État, CHORUS pour ce qui concerne les dépenses et de mise à niveau de l'outil Oracle de gestion des recettes. Ce projet de loi de finances pour 2016 du budget annexe publications officielles et information administrative s’inscrit dans le cadre de la loi n° 2014-1653 du 29 décembre 2014 de programmation des finances publiques pour les années 2014 à 2019 (LPFP) et contribue aux ainsi efforts d’économies engagés par l’État. Le budget 2016 de la DILA affiche des réductions de dépenses importantes sur le fonctionnement. Les efforts sont principalement axés sur les dépenses de fonctionnement au travers notamment de trois mesures significatives : l’arrêt de l’impression du Journal officiel et par suite de l'ensemble des productions réalisées sur du papier de 45 grammes, l’internalisation du dispositif de collecte, recouvrement et facturation des annonces au Bulletin officiel des annonces civiles et commerciales (BODACC), assuré jusqu’alors par l’Office spécial de publicité (OSP) et l’arrêt des prestations de formation en ligne. Par ailleurs, des efforts sont d’ores et déjà mis en œuvre dans la politique d’achat pour réduire les dépenses de fonctionnement. En 2014, la DILA a réalisé 1 M€ d’économies sur la passation et le renouvellement de marchés (4 ans). Elle a engrangé 1 M€ supplémentaire au cours du 1er semestre 2015 grâce notamment à une adhésion accrue aux marchés mutualisés. L’effort de maîtrise des dépenses concerne également la gestion des effectifs et de la masse salariale. Un plan de réduction des personnels de la Société anonyme de composition et d’impression du Journal officiel (SACI-JO) a notamment été signé avec les organisations syndicales représentatives. Ce plan « SACI 3M », transposition à la SACI-JO  du dispositif de l’"accord collectif sur un plan filière 2015-2020 des imprimeurs concourant à l’impression de la Presse Quotidienne Nationale" signé le 17 mars 2015, permettra de réduire d’un tiers, d’ici 2019, les effectifs de la SACI-JO.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Publications officielles et information administrative Mission TABLEAU D'ÉQUILIBRE PLF 2016 -->
 
 ## TABLEAU D'ÉQUILIBRE
 
@@ -172,7 +167,6 @@ De plus, dans la perspective du déménagement d’une partie des effectifs de l
 [^2]: 2 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 11 -->
 
 ## ÉVALUATION DES RECETTES
 
@@ -218,7 +212,6 @@ Total recettes nettes du budget annexe 205 380 000 197 000 000 -8 380 000
 Total recettes nettes y.c. FDC et ADP 205 973 328 197 000 000 -8 973 328
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Publications officielles et information administrative Mission ÉVALUATION DES RECETTES PLF 2016 -->
 
 <!-- tableau id=p012-t128 pages=12 -->
 | LIBELLE | PLF 2014 | Prévisions 2014 révisées | exécuté 2014 | PLF 2015 | Prévisions 2015 révisées | PLF 2016 |
@@ -277,7 +270,6 @@ En outre, les bons résultats des recettes 2014 concernant les annonces des asso
 Compte tenu de ce qui précède, la prévision 2016 pour les recettes d’annonces légales s’élève à 183,5 M€.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2016 Publications officielles et information administrative ÉVALUATION DES RECETTES Mission 13 -->
 
 Les autres recettes : Elles sont constituées principalement des ventes de publications et des abonnements, des prestations et travaux d’édition et activités diverses.
 
@@ -294,7 +286,6 @@ En conséquence, ces prévisions s’élèvent à 13,45 M€ pour 2016.
 Compte tenu de ce qui précède, les recettes attendues en 2016 sont de 197 M €.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -317,7 +308,6 @@ Compte tenu de ce qui précède, les recettes attendues en 2016 sont de 197 M �
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION ET PROGRAMME
 
@@ -341,7 +331,6 @@ Compte tenu de ce qui précède, les recettes attendues en 2016 sont de 197 M �
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Publications officielles et information administrative Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -371,7 +360,6 @@ Compte tenu de ce qui précède, les recettes attendues en 2016 sont de 197 M �
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Publications officielles et information administrative RÉCAPITULATION DES CRÉDITS Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -401,7 +389,6 @@ Compte tenu de ce qui précède, les recettes attendues en 2016 sont de 197 M �
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Publications officielles et information administrative Mission ANALYSE DES COÛTS PLF 2016 -->
 
 ## ANALYSE DES COÛTS
 
@@ -416,7 +403,6 @@ Ces déversements sont constitués pour 61 % de la masse salariale de la mission
 Ainsi, le programme 624, de part son objet de soutien à la mission, est vidé presque intégralement au profit du programme 623 (vers les actions de politiques publiques). Les crédits résiduels maintenus sur le programme 624 (25,2 M€, soit 14 % des crédits de la mission) correspondent au déficit des caisses de pension ainsi qu’au coût des plans de départs anticipés des agents DILA et SACIJO mis en œuvre ces dernières années.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Publications officielles et information administrative ANALYSE DES COÛTS Mission 19 -->
 
 Le programme 623 bénéficie quant à lui des déversements du programme 624 et voit ses coûts complets représenter 86 % des coûts complets de la mission (contre seulement 32 % des crédits directs de la mission). Les coûts complets de ses actions de politique publique « diffusion légale » et « information administrative, édition publique et promotion » représentent respectivement 20 % et 66 % des coûts complets de la mission.
 
@@ -453,7 +439,6 @@ La méthodologie n’a pas évolué entre le PLF 2015 et le PLF 2016.
 - Les dépenses de sous-traitance SACIJO, portées à l’action 4 du programme 624, sont déversées sur les actions 1 et 2 du programme 623 sur la base des coûts salariaux des agents de la SACIJO affectés au 1er semestre 2015 à chacune de ces actions.
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 623 -->
 
 # Édition et diffusion
 
@@ -471,7 +456,6 @@ La méthodologie n’a pas évolué entre le PLF 2015 et le PLF 2016.
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Édition et diffusion Programme n° 623 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -516,7 +500,6 @@ Enfin, compte tenu de la baisse des abonnements, l’arrêt de la fabrication et
 Ces réductions de dépenses ne remettent pas en question la politique volontariste et innovante  d’investissements de la DILA. Ainsi, la DILA poursuit le chantier de refonte du site service.public.fr et l’usine à démarches.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Édition et diffusion Programme n° 623 23 -->
 
 La DILA poursuit également ses travaux de recherche et d’innovation dans le domaine du numérique comme en témoignent les récents projets bénéficiant d’un appui financier du programme d’investissements d’avenir (PIA) :
 
@@ -546,7 +529,6 @@ Enfin, compte tenu de la vente des locaux situé Quai Voltaire en 2017, des réf
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -571,7 +553,6 @@ La direction de l’information légale et administrative (DILA) poursuit active
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 25 -->
 
 Précisions méthodologiques
 
@@ -612,7 +593,6 @@ Commentaires : L’enquête statistique auprès des usagers a été menée sur l
 Le taux de satisfaction des visiteurs pour les prévisions de 2015 à 2017 est celui issu de l’enquête réalisée en 2014. Comme attendu, le taux de satisfaction est en baisse compte tenu des changements importants réalisés sur le site qui ont perturbé ponctuellement les repères habituels de navigation des usagers. En effet, dans le cadre du partenariat conclu avec le secrétariat général à la modernisation de l’action publique (SGMAP), un projet de repositionnement de « Service-Public.fr » est en cours, incluant une refonte du parcours proposé aux usagers dans l’accès aux informations et aux démarches administratives, ainsi que la mise en œuvre de nouveaux services en ligne, en lien avec d’autres administrations. Ce projet pourrait avoir comme conséquence de ralentir la forte progression du nombre de visites constatée les années précédentes. En parallèle, l’audience sur la version mobile ne cesse de progresser.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 La DILA contribue activement à l’effort de modernisation et de simplification des relations entre l’administration et les usagers (exemple : « Dites-le nous une fois ») et s’inscrit dans le projet d’État plate-forme (avec la DISIC et France Connect). Les prévisions du nombre de visites de 2015 à 2017 s’appuient sur une fréquentation accrue des usagers car la notoriété du site reste importante.
 
@@ -644,7 +624,6 @@ Au dénominateur : nombre annuel de visites sur chaque site, mesuré via l’app
 1) Les prévisions de 2015 à 2017 du coût unitaire de la visite sur « Légifrance » tiennent compte de la continuité de l’amélioration de la qualité et de l’évolution du site. Au second semestre 2015, l’architecture du site sera modifiée pour intégrer le journal officiel authentique ce qui s’accompagnera de dépenses plus élevées de maintenance évolutive. Néanmoins, les coûts externes restent maîtrisés pendant que le nombre de visites progresse. Cette maîtrise devrait se prolonger en 2016 et 2017.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 27 -->
 
 2) Les travaux de refonte du site « service-public.fr », qui ont débuté au dernier trimestre 2014 et qui concernaient la refonte ergonomique et graphique du site, vont se poursuivre  en 2015 et viseront aussi la fusion du site « service-public.fr » avec le site « mon.service-public.fr ». Le but est de constituer une véritable plate-forme d’orientation et de services en ligne permettant de renforcer la visibilité et l’accès à l’information administrative, d’améliorer l’orientation de l’usager sur ses droits et démarches et de développer l’usage des démarches en ligne. Un nouvel espace de relation numérique personnalisé avec l’administration sera créé, permettant ainsi à l’usager de s’identifier durablement et d’échanger avec l’administration, de gérer ses données personnelles et de bénéficier de services en ligne proactifs. Ce projet de refonte s’inscrit dans le cadre des mesures gouvernementales de simplification des procédures et des démarches et vient élargir le périmètre de prise en compte des coûts du site « service-public.fr » jusque-là retenu en le rendant par conséquent difficilement comparable avec celui des années précédentes. Une hausse des dépenses est prévue entre 2015 et 2018 par rapport à 2014 pour intégrer de nouvelles fonctionnalités au profit des usagers et le développement de démarches interactives, en partenariat avec le SGMAP et les différents ministères. Par ailleurs, certains coûts d’hébergement et de maintenance devraient diminuer lors de la fermeture du site « mon.service-public.fr » en 2016. Par conséquent, les prévisions du coût unitaire du site sont relevées du fait des dépenses « projet » supplémentaires et d’un ralentissement du rythme de progression antérieure du nombre des visites, car les changements importants du site risquent de perturber momentanément les repères habituels des usagers et la mise en avant par les moteurs de recherche.
 
@@ -671,7 +650,6 @@ Commentaires : Le marché a été renouvelé avec le prestataire jusqu’en 2018
 A partir de 2015, les prévisions tiennent compte des nouvelles conditions contractuelles suite au renouvellement du marché avec le prestataire. En effet, la tarification de la durée de communication est plafonnée à 4 minutes par appel et le reversement de recettes par le prestataire sur la tarification des appels du public permettront de réduire les dépenses par rapport aux années précédentes et de les stabiliser sur les quatre années à venir, ce qui contribuera à la diminution progressive du coût unitaire du renseignement téléphonique. Les prévisions à l’horizon 2017 s’inscrivent dans une diminution du coût unitaire dès lors que l’on prévoit une croissance des appels, et donc, des recettes, conjuguées à une diminution de la durée moyenne de communication.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Édition et diffusion Programme n° 623 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### INDICATEUR 2.3 Coût moyen de la page imprimée
 
@@ -706,7 +684,6 @@ Précisions méthodologiques
 La DILA est l’éditeur public de référence dans les domaines des sciences juridiques et des sciences humaines et sociales. Si les usages numériques se développent rapidement, le maintien de l’attractivité commerciale de ses publications auprès d’un large public (et des bibliothèques et des centres de documentation) constitue encore un gage de la performance de la politique éditoriale de la DILA et de la valeur ajoutée des contenus éditoriaux proposés à une clientèle très variée.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Édition et diffusion Programme n° 623 29 -->
 
 Source des données : Mis en œuvre il y a plus de 7 ans (modifié en 2009), l’indicateur mesure l’attractivité commerciale à partir du chiffre d’affaires moyen des 100 meilleures nouvelles publications éditées chaque année sous les marques « Documentation française » ou « Journaux officiels » (ouvrages et périodiques, hors édition des Lois et décrets et hors publications des autres administrations). Les ventes – extraites de l’application statistique commerciale – incluent l’ensemble des réseaux et facturations, y compris les ventes par abonnement.
 
@@ -719,7 +696,6 @@ Commentaires : Les publications des autres administrations, dont la commercialit
 L’objectif est de faire progresser le chiffre d’affaires moyen des nouveautés pour donner une dynamique supplémentaire à l’édition et à la diffusion des publications de la DILA et ainsi élargir son public. La politique éditoriale est orientée depuis 2010 vers des publics plus larges et les actions de promotion ont été diversifiées. Le chiffre d’affaires moyen oscille entre 22 300 € et 24 800 € depuis 2010. Malgré le renouvellement de l’offre éditoriale, les résultats annuels sont inégaux ; certaines années étant plus propices, notamment en cas d’élections nationales. Mais la tendance de long terme n’est pas favorable pour les livres de sciences humaines, dont les sciences juridiques. La prévision 2015 est maintenue (24 000 €) et équivaut au réalisé 2014. Elle s’appuie sur la stabilisation des ventes de périodiques. Les prévisions 2016 à 2017 s’inscrivent dans la tendance baissière du marché de l’édition en France avec, cependant, un espoir de reprise en 2017 (année électorale, habituellement plus propice).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -746,7 +722,6 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 31 -->
 
 ### 2016 / PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -764,7 +739,6 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Édition et diffusion Programme n° 623 PRÉSENTATION DES CRÉDITS PLF 2016 -->
 
 ### ACTION n° 02 : Information administrative, édition publique et promotion
 
@@ -794,7 +768,6 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS Édition et diffusion Programme n° 623 33 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -824,7 +797,6 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -839,7 +811,6 @@ L’objectif est de faire progresser le chiffre d’affaires moyen des nouveaut�
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 35 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -873,7 +844,6 @@ Totaux 58 253 501 39 253 262 16 550 580 8 835 127
 Le programme 623 supporte l’essentiel des dépenses de fonctionnement courant et la totalité des investissements de la DILA. En 2016, 43 % des AE nouvelles devraient être couvertes par des paiements en 2016. Par ailleurs, 66 % des CP demandés en 2016 serviront à couvrir des AE antérieures à 2016. Les dépenses qui seront engagées et payées dans l’année 2016 concernent sur ce programme les achats de consommables pour l’imprimerie, les fluides, les frais postaux, les frais de manutention et de stockage ou encore la rémunération des auteurs. En fonctionnement, la majorité des engagements pluriannuels concernent le domaine informatique (hébergement, maintenance des réseaux et applications...) et la gestion des sites internet. A signaler également le renouvellement du marché de fourniture d’eau glacée pour 4 ans. Parmi les investissements, les paiements relatifs au projet de refonte du site servive-public.fr et la rénovation de l’usine à démarches, estimés à 2 000 000 €, l’acquisition d’outil de gestion technique centralisée (opération relative à la fiabilisation électrique) pour 800 000 € et l’acquisition d’une presse numérique pour 650 000€ constituent les principales demandes de CP sur AE antérieures à 2016.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -911,7 +881,6 @@ ACTION N° 02 90,1 %
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 37 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -944,7 +913,6 @@ Ces budgets tiennent compte du projet d’intégration CHORUS à l’horizon 201
 À ces dépenses informatiques, s’ajoutent celles relatives aux frais de télécommunicationpour 549 000 € en AE et CP. Enfin, les autres dépenses concernent les achats de matériels pour 110 000 € en AE et CP, la veille et expertise pour 12 000 € en AE et CP et la documentation technique pour 10 000 € en AE et CP.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 La gestion des sites internet est assurée par le département des produits et services numériques qui dispose d’un budget de 2 000 000 € en AE et 1 000 000 € en CP. Ce budget regroupe essentiellement des prestations graphiques (500 000 € en AE et 250 000 € en CP), des prestations de mise aux normes (1 000 000 € en AE et 500 000 € en CP) ou les travaux de maintenance des applications ou des sites (500 000 € en AE et 250 000 € en CP).
 
@@ -971,7 +939,6 @@ Le montant des redevances pour 2016 est de 2 778 000 € en AE et 2 816 000 € 
 Les impôts et taxes concernent les taxes foncières des sites de la rue Desaix et du Quai Voltaire pour 2015 à hauteur de 50 000 € en AE et en CP auxquelles s’ajoutent les taxes sur les bureaux de ces mêmes sites pour 100 000 € en AE et en CP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Édition et diffusion Programme n° 623 39 -->
 
 Depuis 2014, la DILA finance, en collaboration avec les greffiers des tribunaux de commerce et la presse, legroupement d’intérêt public « plate-forme de publicité légale des entreprises » (PPLE) pour la réalisation d’un portail public donnant accès à l’ensemble des informations légales sur les entreprises (création, modification et vie des entreprises). En 2016, la subvention sera de170 000 € en AE et CP.
 
@@ -994,7 +961,6 @@ En termes de projets nouveaux, la relance du chantier de mise en place d’un ou
 En outre, une migration technique de la solution de traitement de l’information légale (STILA) est envisagée pour 1 000 000 € en AE et CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Édition et diffusion Programme n° 623 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 En termes de travaux immobiliers ou d’amélioration de l’outil de production, il convient de mentionner la réalisation de travaux sur le site de Desaix en prévision de la fermeture du Quai Voltaire. Des réaménagements du site sont en effet nécessaires pour accueillir des agents qui œuvrent au Quai Voltaire. Le montant des travaux est estimé à 1 200 000 € en AE et 500 000 € en CP.
 
@@ -1045,7 +1011,6 @@ En outre, des travaux de mises aux normes réglementaires sont prévus notamment
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PROGRAMME 624 -->
 
 # Pilotage et ressources humaines
 
@@ -1063,7 +1028,6 @@ En outre, des travaux de mises aux normes réglementaires sont prévus notamment
 <!-- /sommaire -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pilotage et ressources humaines Programme n° 624 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1072,7 +1036,6 @@ Bertrand MUNCH Directeur de l'information légale et administrative Responsable 
 Le programme 624 « Pilotage et ressources humaines » prévoit et exécute les opérations budgétaires liées aux activités suivantes : ·         dépenses de personnel pour l’ensemble de la mission ; ·         dépenses liées à la SACI-JO, principal fournisseur de la DILA de main d’œuvre qualifiée en matière de pré presse et d’impression ; ·         campagnes de communication ; ·         la gestion des moyens logistiques et humains ; ·         innovation, développement et stratégie ; ·         financement des caisses de retraite et des plans sociaux mis en place depuis 2007 pour les agents de l’ex DJO ; ·         les activités financières. Depuis 2015, les crédits de personnel (titre 2) et les effectifs de la DILA sont regroupés sur l’action 3 « Dépenses de personnel » du programme 624 de même que les crédits de fonctionnement dédiés aux prestations assurées par la SACI-JO sont entièrement regroupés sur l’action 4 « Convention État – SACI-JO ». Pour rappel, la Société anonyme de composition et d’impression des Journaux officiels est l’imprimeur historique depuis le XIXème siècle de la DILA (ex DJO et DDF). Les obligations réciproques des deux entités sont régies par une convention de 1945, revue successivement par avenant en 1997 puis en 2007. La nécessaire maîtrise des dépenses publiques a conduit la DILA à mener une réflexion sur les accords qui lient l’État et la SACI-JO notamment sur le financement des dépenses induites dans leur trois composantes, salaires, plans de sauvegarde de l’emploi et financement des caisses de pension. Aujourd’hui forte de 215 agents, la SACI-JO a pour objectif à terme de ramener ses effectifs à 140 agents par un nouveau plan social et de développer la mutualisation au sein de la DILA. Ainsi, à la suite de l’accord collectif sur un plan filière 2015-2020 des imprimeurs concourant à l’impression de la presse quotidienne nationale signé le 17 mars 2015, une transposition de cet accord est en cours de négociation et devrait aboutir dans le courant du deuxième semestre 2015. Ce plan doit générer des économies significatives mais l’impact sera neutre en 2016. La DILA poursuivra en 2016 ses travaux de recherche et développement au service de la stratégie et de l’innovation pour permettre à la DILA de se positionner comme un acteur important de la modernisation de l’action publique comme en témoignent les projets récents qui font l’objet d’un financement du PIA. Enfin, la DILA poursuit ses efforts de réduction des dépenses sur les autres dépenses, notamment à travers sa politique d’achat pour réduire les dépenses de fonctionnement. Ainsi les dépenses de soutien (communication, moyens généraux et ressources humaines) sont revues à la baisse par rapport au PLF 2014.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2016 PROJET ANNUEL DE PERFORMANCES Pilotage et ressources humaines Programme n° 624 43 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1089,7 +1052,6 @@ Le programme 624 « Pilotage et ressources humaines » prévoit et exécute les 
 ### INDICATEUR 2.1 Efficience de la gestion immobilière
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1122,7 +1084,6 @@ Commentaires : Le remplacement des postes informatiques hors service ou amortis 
 La prévision actualisée 2015 est revue à la hausse pour tenir compte du changement des conditions du marché de sous-traitance, prévu fin novembre 2015. Dans le cadre du nouveau marché, la DILA continuera de sous-traiter l’assistance bureautique mais reprendra en charge l’achat de ses postes informatiques qui étaient auparavant loués au prestataire extérieur. L’augmentation de la prévision 2015 correspond au même rythme de dépenses externalisées qu’en 2014, auquel il convient d’ajouter le coût du rachat des postes (à leur valeur résiduelle) précédemment loués et l’acquisition de licences bureautiques (extensions). En outre, le nombre de postes diminue du fait de la remise aux Domaines des postes les plus anciens. À partir de 2016, à la suite d’une nouvelle mise en concurrence, les effets d’économies du nouveau contrat de sous-traitance se feront sentir sensiblement. Disposant d’un parc informatique âgé majoritairement de moins de 4 ans, la DILA devrait acquérir très peu de nouveaux postes en 2016. À partir de 2017, l’indicateur remontera en raison du renouvellement partiel des postes de travail âgés de plus de 4 ans (environ ¼ du parc à renouveler chaque année). Parallèlement, le nombre de postes de travail se réduira progressivement en lien avec la diminution des effectifs.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Pilotage et ressources humaines Programme n° 624 45 -->
 
 <!-- tableau id=p045-t154 pages=45 -->
 - **Titre** : INDICATEUR 1.2 transversal Ratio d'efficience de la gestion des ressources humaines
@@ -1163,7 +1124,6 @@ Source des données : Département des ressources humaines. Mode de calcul : Le 
 L’augmentation prévisionnelle du taux d’emploi des travailleurs handicapés résulte de la conjonction d’une augmentation du nombre d’agents dont la situation a fait l’objet d’une reconnaissance COTOREP ou d’une invalidité par la CRAMIF et de la poursuite de la baisse globale des effectifs.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Pilotage et ressources humaines Programme n° 624 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2016 -->
 
 ### OBJECTIF N° 2 Rationaliser l’occupation du parc immobilier
 
@@ -1210,7 +1170,6 @@ Les dépenses d’entretien courant, stabilisées par rapport à 2014, sont pré
 Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue sur le triennal 2015-2017 ; car les dépenses 2014 avaient dépassé la prévision initiale du fait de dépenses non récurrentes. Des travaux sont envisagés sur le site « Desaix » courant 2017 pour optimiser l’occupation des locaux lors du regroupement des agents sur deux sites en 2018.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 47 -->
 
 ## PRÉSENTATION DES CRÉDITS
 
@@ -1239,7 +1198,6 @@ Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2016 -->
 
 ### 2016 / PRÉSENTATION DES CRÉDITS PAR ACTION ET NATURE
 
@@ -1262,7 +1220,6 @@ Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 49 -->
 
 ### ACTION n° 02 : Promotion et distribution des publications
 
@@ -1278,7 +1235,6 @@ Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2016 -->
 
 ### ACTION n° 03 : Dépenses de personnel
 
@@ -1294,7 +1250,6 @@ Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2016 PRÉSENTATION DES CRÉDITS Pilotage et ressources humaines Programme n° 624 51 -->
 
 ### ACTION n° 04 : Convention Etat - Société anonyme de composition et d'impression des journaux officiels
 
@@ -1310,7 +1265,6 @@ Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Pilotage et ressources humaines Programme n° 624 PRÉSENTATION DES CRÉDITS PLF 2016 -->
 
 ### PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -1342,7 +1296,6 @@ Une diminution des dépenses d’entretien lourd par rapport à 2014 est prévue
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 53 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1383,7 +1336,6 @@ Le montant des dépenses hors plafond d’emplois du programme est constitué du
 Le coût total de ces dépenses hors plafond s’élève à  14 864 970 €, auxquels s’ajoutent 4 739 949 € au titre des contributions au CAS Pensions.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p054-t150 pages=54 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1444,7 +1396,6 @@ Le schéma d’emplois est fixé à -2  ETP au titre de l’effort de restructur
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 55 -->
 
 <!-- tableau id=p055-t140 pages=55 -->
 - **Titre** : Principaux facteurs d’évolution de la masse salariale hors CAS Pensions  (en millions d’euros)
@@ -1492,7 +1443,6 @@ En 2016, une provision de 250 000 € est inscrite au titre des mesures de restr
 Les statuts représentés à la DILA (public et privé) s’accompagnent, à l’instar de ce qui est observé en matière de dispositifs d’avancement mixtes, les uns liés aux dispositifs statutaires des diverses catégories, de titulaires représentées (attachés, secrétaires administratifs …), d’autres à l’application des accords collectifs et conventions collectives de la presse (grilles d’avancement ou de qualifications, ancienneté …). La spécificité de la DILA est de combiner l’application des augmentations de la valeur du point indiciaire de la fonction publique, applicable à ses personnels titulaires et contractuels de droit public avec les augmentations prévues dans le cadre des conventions collectives de la presse quotidienne, dont relèvent les personnels contractuels de droit privé de l’ex-direction des Journaux Officiels. Pour 2016, le montant des crédits inscrits correspond à la reconduction à l’identique des crédits 2015 (400 000 €).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 <!-- tableau id=p056-t150 pages=56 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -1544,7 +1494,6 @@ Les associations suivantes sont subventionnées par la DILA :
 - l’association pour la promotion des activités sportives et socioculturelles interministérielles pour 5 000 €.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 57 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1580,7 +1529,6 @@ Le programme 624 regroupe les activités dites « support » de la DILA et le co
 Par ailleurs, 43 % des CP 2016 demandés pour couvrir des AE antérieures à 2016 serviront principalement aux paiements des loyers et charges de la tour Mirabeau (1 000 000 €) pour lesquels un engagement de 4 000 000 € a été visé en 2013.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1616,7 +1564,6 @@ Les frais de restauration sont chiffrés à 320 000 € en AE et 620 000 € en 
 Les dépenses de communication sont estimées à 283 000 € en AE et en CP. Elles concernent en grande partie des dépenses spécifiques liées à l’événementiel. Les actions réalisées consistent chaque année en l’organisation de deux séminaires et deux à trois salons, la réalisation d’opérations de publicité, l’organisation des « mercredi de la DF » et la réalisation de films.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2016 JUSTIFICATION AU PREMIER EURO Pilotage et ressources humaines Programme n° 624 59 -->
 
 Ladélégation à l’innovation, au développement et à la stratégie (DIDS) dispose, en 2016, d’un budget de 500 807 € en AE et 237 884 € en CP pour l’exercice de ses missions. Elle réalise notamment des travaux d’audits et de veille stratégique. De plus, la DIDS organise la semaine du développement durable et dispose d’un marché de mise aux normes ISO 14001 pour la qualité. Elle organise aussi des colloque et séminaires.
 
@@ -1657,7 +1604,6 @@ Enfin, les intérêts moratoires sont estimés à 25 000 € en AE et CP pour 20
 Il s’agit du coût relatif aux pertes de change pour 200 € en AE et CP.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Pilotage et ressources humaines Programme n° 624 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ACTION N° 03 61,5 %
 

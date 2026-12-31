@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -114,7 +113,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion des finances publiques et des ressources humaines
 
@@ -129,7 +127,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 ## BILAN DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -160,7 +157,6 @@ En 2016, la qualité comptable des organismes publics continue de progresser, co
 L’administration numérique continue à se déployer au profit d'une plus grande qualité de service offerte aux usagers, aussi bien dans les phases de déclaration que de paiement. En 2016, plus de 21,2 millions de déclarations des revenus ont été déposées en ligne, soit une augmentation de 27 % par rapport à l'année 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 9 -->
 
 L'obligation progressive de recourir à la dématérialisation et la qualité de l'offre de service de la DGFiP concourent à la progression constatée dans le domaine du paiement dématérialisé. 8,9 millions de paiements directs en ligne ont été enregistrés en 2016, contre 7,1 millions en 2015,soit une progression de 25 %. Aussi bien dans la sphère de l'État que dans celle du secteur public local, cette démarche de dématérialisation a été renforcée à partir du 1er janvier 2017 par la généralisation progressive de la facturation électronique qui concerne l’ensemble des fournisseurs du secteur public. Fin 2016, 70 % des 176 000 structures publiques visées s'étaient, avec l'aide de la DGFiP, déjà connectées au portail « CHORUS Pro » développé par l’AIFE.
 
@@ -191,7 +187,6 @@ Enfin, en raison de l’absorption, dans des délais très courts, de la gestion
 #### ***
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 Dans les trois domaines à enjeux forts que sont l’amélioration de l’information et de la qualité des services rendus aux administrations, l’amélioration des conditions d’emploi des personnels et la maîtrise du coût des fonctions support, le programme « Conduite et pilotage des politiques économiques et financières » a, pour sa part, permis d’harmoniser et de renforcer la convergence des politiques ministérielles transversales tout en améliorant la qualité des services rendus (création de la direction des achats de l’État, mise en œuvre de la facturation électronique par l’AIFE, etc.).
 
@@ -234,7 +229,6 @@ La stratégie ministérielle de modernisation s’articule autour de deux axes p
 L’usager est au cœur de l'action des services financiers, avec le double objectif d'améliorer le service qui lui est rendu et de réduire la complexité administrative.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 11 -->
 
 Cette démarche se traduit par un vaste programme de simplifications, mis en place dans l’optique de réduire les sollicitations administratives (ex : programme « Dites-le-nous une fois »), d’optimiser la relation avec l’usager (ex : l’amélioration de la lisibilité des formulaires) et de moderniser les processus internes à l’administration.
 
@@ -265,7 +259,6 @@ La Direction des achats de l’État (DAE) a été créée en mars 2016 afin de 
 La Direction de l'immobilier de l’État (DIE), qui se substitue à France Domaine pour renforcer l’État propriétaire, a été créée en septembre 2016 au sein de la DGFiP, création qui s'est accompagnée d'un renforcement des équipes régionales. En charge de la politique immobilière de l’État, la DIE pilote l’instance unique de gouvernance de cette politique publique, la Conférence nationale de l’immobilier public, qui s’est substituée à différents comités nationaux.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion des finances publiques et des ressources humaines Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2016 -->
 
 La recherche d’amélioration de l’organisation et du fonctionnement de l’administration peut également conduire à autoriser une plus grande modularité au sein des services déconcentrés :
 
@@ -301,7 +294,6 @@ La certification « opérateur économique agréé » (OEA) permet au terme d’
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission 13 -->
 
 #### OBJECTIF MGA.2 (P302.2) : Soutenir le développement des entreprises à l'international
 
@@ -316,7 +308,6 @@ La certification « opérateur économique agréé » (OEA) permet au terme d’
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -368,7 +359,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 15 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -437,10 +427,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission 17 -->
 
 #### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -522,10 +510,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Gestion des finances publiques et des ressources humaines Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2016 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines ANALYSE DES COÛTS Mission 19 -->
 
 ## ANALYSE DES COÛTS
 
@@ -542,7 +528,6 @@ Les dépenses complètes sont comparées aux crédits prévisionnels complets de
 #### COMPARAISON PAR ACTION DES DÉPENSES DIRECTES ET DES DÉPENSES COMPLÈTES
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLR 2016 -->
 
 #### SYNTHÈSE DES RÉSULTATS
 
@@ -559,7 +544,6 @@ Au RAP 2016, il ressort de la comparaison des dépenses directes et des dépense
 - Le programme 302 déverse un montant de 2 M€ vers le programme 205 de la mission « Écologie, développement et mobilité durables » dans le cadre du contrôle des pêches.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines ANALYSE DES COÛTS Mission 21 -->
 
 #### COMPARAISON PAR ACTION DES DÉPENSES COMPLÈTES ET DES CRÉDITS LFI COMPLETS
 
@@ -574,7 +558,6 @@ Au RAP 2016, un transfert de crédits est retracé dans le cadre de la comptabil
 Au RAP 2016, les dépenses complètes de la mission « Gestion des finances publiques et des ressources humaines » sont légèrement inférieures (-1 %) aux crédits LFI complets.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLR 2016 -->
 
 <!-- tableau id=p022-t163 pages=22 -->
 - **Titre** : DÉPENSES COMPLÈTES COMPARÉES AUX CRÉDITS LFI COMPLETS
@@ -618,7 +601,6 @@ Au RAP 2016, les dépenses complètes de la mission « Gestion des finances publ
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines ANALYSE DES COÛTS Mission 23 -->
 
 <!-- tableau id=p023-t123 pages=23 -->
 - **Unité** : (en milliers d’euros)
@@ -652,7 +634,6 @@ Au RAP 2016, les dépenses complètes de la mission « Gestion des finances publ
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Gestion des finances publiques et des ressources humaines Mission ANALYSE DES COÛTS PLR 2016 -->
 
 #### COÛTS DIRECTS COMPARÉS AUX DÉPENSES DIRECTES
 
@@ -703,7 +684,6 @@ En 2016, les dotations aux amortissements des immobilisations incorporelles, inc
 En outre, les dépenses directes comprennent un montant de 30 M€ relatifs au titre catégorie 52 (montant identique à l’exercice précédent). S’agissant d’immobilisations incorporelles, ces dépenses ont été imputées en classe 2 : elles sont exclues des coûts directs. Elles concernent les logiciels produits en interne et notamment certaines dépenses ultérieures immobilisables relatives au progiciel Chorus.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2016 Gestion des finances publiques et des ressources humaines ANALYSE DES COÛTS Mission 25 -->
 
 #### Programme 302 « Facilitation et sécurisation des échanges »
 
@@ -720,7 +700,6 @@ En 2016, les dépenses directes comprennent un montant de 49 M€ relatifs au ti
 Ce montant s’élevait à 65 M€ en 2015.
 
 <!-- p. 27 -->
-<!-- entete-page: PROGRAMME 156 -->
 
 # Gestion fiscale et financière de l'État et du secteur public local
 
@@ -736,7 +715,6 @@ Ce montant s’élevait à 65 M€ en 2015.
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -755,7 +733,6 @@ La DGFiP a poursuivi en interne cette démarche de simplification. Plus d'une ce
 Enfin, la création par décret du 19 septembre 2016 de la nouvelle Direction de l’Immobilier de l’État (DIE) a constitué une étape importante dans la réforme de la politique immobilière de l’État. Rattachée à la DGFiP, la DIE se substitue au Service France Domaine. Elle a pour mission de définir la politique immobilière de l'État ainsi que de ses opérateurs et de veiller à sa mise en œuvre. À cet effet, elle s'appuie sur les préfets de région et le réseau de la DGFiP (en particulier, les responsables régionaux de la politique immobilière de l’État). Elle assure la présidence de la conférence nationale de l'immobilier public (CNIP) qui rassemble des représentants de l'ensemble des ministères.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 29 -->
 
 La DGFiP s'organise pour répondre au mieux aux quatre grands objectifs transverses du programme, présentés dans le PAP 2016 :
 
@@ -782,7 +759,6 @@ Dans le domaine de la programmation, les expérimentations engagées depuis octo
 Les évolutions technologiques récentes ainsi que la volonté de décloisonner les sources d’informations ont conduit à envisager de nouvelles modalités d’exploitation des données. Rattachée depuis le 1er septembre 2016 au bureau de la programmation et des affaires internationales du service du contrôle fiscal, la mission requêtes et valorisation met en œuvre des méthodes innovantes de recherche de la fraude fondées sur l’analyse prédictive et la détermination d’indicateurs statistiques. Conformément à l’autorisation donnée par la CNIL, les premiers travaux ont porté sur les fraudes à la TVA réalisées par les professionnels. Ils ont permis l’engagement d’environ 700 contrôles qui ont d'ores et déjà donné lieu à plus de 20 millions d’euros de rappels. L’expérience acquise au cours des trois dernières années en matière de modélisation est désormais mise à profit pour affiner les modèles TVA et couvrir de nouveaux types de fraudes (l’impôt sur les sociétés ou la taxe sur les salaires).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 Les grands principes du droit pénal en matière fiscale ont été confortés par les décisions du Conseil constitutionnel des 24 juin et 22 juillet 2016 (cumul des sanctions fiscales et pénales, dépôt de plaintes pour fraude fiscale par la DGFiP). Pour que l'action pénale soit dissuasive, il convient de couvrir tous les types de fraude et l’ensemble du territoire national. Le déploiement de pôles pénaux interrégionaux a été initié dès 2016 pour une généralisation fixée au 1er janvier 2018. L'objectif consiste à améliorer le pilotage de l'action pénale, depuis la détection des affaires les plus frauduleuses jusqu’aux travaux de rédaction des plaintes. La forte implication de la DGFiP est révélée par le pourcentage des contrôles réprimant les fraudes les plus caractérisées. Les résultats demeurent élevés (31,04 % pour un objectif de 29,5 %) grâce à l’appropriation des schémas et pratiques frauduleuses par tous les acteurs concernés, des services de recherche à ceux de contrôle.
 
@@ -807,7 +783,6 @@ Une connaissance fine du patrimoine immobilier de l’État participe à l’am�
 L’administration numérique se déploie au profit d'une plus grande qualité de service offerte aux usagers, aussi bien dans les phases de déclaration que de paiement. En 2016, le nombre de déclarations des revenus déposées en ligne progresse de 27 % par rapport à l'année 2015. Plus de 21,2 millions de déclarations des revenus ont été déposées en ligne pour une prévision initiale de 17,4 millions. Ces excellents résultats s'expliquent par le début de la généralisation de la déclaration en ligne et surtout par l'amélioration de la qualité de service. Cette dernière a été renforcée en 2016 par la mise à disposition des déclarants en ligne d'un avis intitulé « Avis de situation déclarative à l’impôt sur le revenu » (ASDIR). Ce dernier facilite aux usagers imposables leur démarche auprès des tiers, sans attendre l'envoi des avis d'imposition. Il devient également le document de référence pour les usagers non imposables. En 2016, treize millions de déclarants en ligne ont bénéficié de ce nouveau service.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local RAPPORT ANNUEL DE PERFORMANCES Programme n° 156 31 -->
 
 L’offre « 100 % en ligne » continue également de progresser en 2016. 9,8 millions d'usagers (6,4 millions en 2015) ont renoncé à l’envoi de leur déclaration de revenus papier. 7,7 millions (5,2 millions en 2015) privilégient désormais la dématérialisation de leur avis d'impôt sur le revenu. 7 millions (4,9 millions en 2015) l'ont étendue à leur avis de taxe d'habitation et de taxe foncière. Témoignant des effets positifs de la promotion des services en ligne, le nombre de consultations des comptes fiscaux continue à croître. À l'issue de la campagne déclarative, il s'élève à 22,1 millions contre 14,6 millions en 2015. De même, le paiement dématérialisé progresse. 8,9 millions de paiements directs en ligne ont été enregistrés en 2016, contre 7,1 millions en 2015, soit une progression de 25 %.
 
@@ -824,7 +799,6 @@ Enfin, dans un contexte de diminution des dépenses publiques, la maîtrise du c
 En effet, alors que ses charges ne cessent de croître, la DGFiP contribue significativement, par la baisse continue de son budget de fonctionnement et de ses effectifs, à la réduction des dépenses publiques. Ainsi, les taux d'intervention sur l'impôt et le paiement des dépenses publiques se maintiennent, voire se réduisent, tandis que le taux d'évolution de la productivité s'établit à un niveau élevé.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -853,7 +827,6 @@ En effet, alors que ses charges ne cessent de croître, la DGFiP contribue signi
 #### INDICATEUR 4.1 Taux d'intervention et d'évolution de la productivité
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 33 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -895,7 +868,6 @@ Remarques importantes : la réalisation 2014 a pu être retrocalculée selon les
 - Sous-indicateur : “Taux d’usagers professionnels respectant leurs obligations déclaratives” Mode de calcul : Exprimé en taux, il mesure le civisme déclaratif en matière de TVA et de déclarations de résultats des professionnels. Il se calcule selon la formule suivante : [(Part d’usagers professionnels s’acquittant dans le délai légal de leurs obligations déclaratives en matière de TVA) + (Taux de non-retardataires des déclarations de résultat annuel des entreprises)] /2.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - Sous-indicateur : “Taux de paiement des impôts des particuliers” Mode de calcul : Ce sous-indicateur exprime le pourcentage de recettes totales recouvrées en année N-1 et N sur les prises en charge brutes en principal effectuées en année N-1 des impôts sur rôle des particuliers (impôt sur le revenu, prélèvements sociaux, taxe d’habitation - contribution à l'audiovisuel public, taxes foncières et impôt de solidarité sur la fortune sur rôle). Il prend en compte les impositions initiales, supplémentaires et les impositions suite à contrôle fiscal. En 2012, les créances relatives à l’“ Exit Tax ” (article 167 bis du CGI) ont fait leur entrée dans le champ du taux de paiement des impôts des particuliers pour l’impôt sur le revenu et les prélèvements sociaux. Or, les contribuables concernés peuvent bénéficier d’un sursis de paiement de droit ou sur option. Environ 98 % de ces créances sont en sursis de paiement. En conséquence, l’” Exit Tax” est dans les faits exclue du périmètre de calcul de l’indicateur. Remarque : la prévision 2017 s'établit à ≥ 98,3 % dans le PAP 2017.
 
@@ -941,7 +913,6 @@ Mode de calcul :
 Il comprend, au dénominateur, le nombre total des opérations de contrôle fiscal externe au titre d’une année. Au numérateur, seules sont retenues dans le périmètre les opérations de contrôle fiscal externe ayant détecté des cas de fraude les plus graves par la nature des pénalités appliquées (exclusives de bonne foi ou appliquées en cas de défaillance après mise en demeure) et leur niveau (il est nécessaire qu’elles dépassent soit un montant de 7 500 euros et 30 % des droits éludés, soit 50 % du total des pénalités appliquées intérêts de retard compris).
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 35 -->
 
 - Sous-indicateur : “Part des opérations en fiscalité internationale”
 
@@ -972,7 +943,6 @@ Pour sa part, le taux de recouvrement spontané des impôts des professionnels (
 Le taux de paiement des amendes (sous-indicateur 1.1.5) s’établit à 75,34 % au 31 décembre 2016, au-delà de la prévision actualisée (75 %), dans un contexte économique dégradé. Plusieurs décisions de justice très difficiles à recouvrer ont été prises en charge en 2015 pour plus de 100 millions d'euros (décisions afférentes à de grosses affaires d'escroquerie en bande organisée concernant de la fraude à la TVA). Malgré une annulation partielle, les perspectives de recouvrement demeurent faibles.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 En matière de recouvrement des recettes des collectivités locales, le résultat obtenu en 2016 (sous-indicateur 1.1.6) demeure à un niveau élevé (97,94 %), sensiblement au-dessus de la prévision (96 %). Cette progression repose autant sur l'évolution de la stratégie du recouvrement que sur l'optimisation des procédures et des outils mis en œuvre en 2016. Des travaux ont été menés avec la Cour des Comptes sur la sélectivité du recouvrement des créances publiques. Des mesures spécifiques à la politique de sélectivité des poursuites devraient enrichir les engagements partenariaux et les conventions de services comptables et financiers en 2017.
 
@@ -1004,7 +974,6 @@ Le taux d’abandon contentieux des rappels suite à contrôle fiscal externe (s
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 37 -->
 
 Commentaires techniques
 
@@ -1055,7 +1024,6 @@ Conscients de l'importance de réduire les délais de paiement dans un contexte 
 En matière de paiement des dépenses de l’État, après le léger repli enregistré en 2015, le délai global (sous-indicateur 2.1.1), revient quasiment à son niveau de 2014 (18,31 jours en 2016 contre 18,27 jours en 2014). Cet excellent résultat traduit l’efficacité des actions menées dans la sphère État en vue de moderniser la chaîne de la dépense. L'amélioration constatée en 2016 provient d'une réduction des délais dans la plupart des ministères. Elle peut s’élever jusqu’à 6 jours pour certains d'entre eux.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 En 2016, le délai de paiement par les comptables des dépenses du secteur local (sous-indicateur 2.1.2) se réduit sensiblement, en s'établissant à 6,37 jours pour prévision à 7 jours. Il est très en deçà du plafond prévu par les textes réglementaires (10 jours pour les collectivités territoriales et 15 jours pour les établissements publics de santé). Dans un contexte qui reste marqué par les difficultés de trésorerie de certains établissements publics de santé et collectivités, ce très bon résultat est le fruit de nombreuses actions engagées par la DGFiP et ses partenaires ordonnateurs ces dernières années. Il s'agit en particulier de :
 
@@ -1088,7 +1056,6 @@ Commentaires techniques
 Source des données : DGFiP
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 39 -->
 
 - Sous-indicateur : “Indice de qualité des comptes de l’État” Mode de calcul : Ce sous-indicateur évalue la qualité du dispositif de contrôle interne par la mesure du taux de conformité des opérations comptables contrôlées, au regard des critères de qualité comptable définis par le décret n° 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique. Les résultats de ces contrôles, réalisés par l’encadrement des services de direction et les cellules de qualité comptable (CQC), sont retracés dans l’application de gestion interne des risques (AGIR). Ces résultats peuvent également donner lieu à un plan d’action afin d’améliorer les procédures comptables. Remarque : la prévision 2017 s'établit à 97 % dans le PAP 2017.
 
@@ -1117,7 +1084,6 @@ Source des données : DGFiP
 - Sous-indicateur : “Taux de paiement dématérialisé des impôts des particuliers (IR-TH-TF)” Mode de calcul : Exprimé en taux, ce sous-indicateur rapporte, pour les impôts des particuliers (IR, TH, TF), le nombre de contrats de prélèvement (mensuel ou à l’échéance) et de paiements en ligne (hors acomptes provisionnels d’IR), permettant de solder une imposition, au nombre de contribuables imposés sur l’année N. Ce taux ne prend en compte que les contrats de prélèvement mensuel permettant de solder les impositions par prélèvement mensuel en N, soit les contrats actifs, ce qui a pour effet de neutraliser les contrats existants pour des contribuables non imposés. A compter de 2015, les usagers exclus du prélèvement mensuel ne sont plus prélevés à l'échéance, en raison du traitement complexe auquel donnent lieu les éventuels rejets de prélèvements. Les réalisations 2014 et ultérieures ont pour base ces nouvelles modalités de calcul. Remarque : la prévision 2017 s'établit à 61 % dans le PAP 2017.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 - Sous-indicateur : “Taux de dématérialisation des pièces comptables et des pièces justificatives” Mode de calcul : Ce sous-indicateur rapporte le nombre de feuilles A4 supprimées par le passage à la dématérialisation au potentiel total de feuilles de papier produit par les organismes publics locaux. Ce volume de feuilles A4 se répartit entre les pièces comptables et les pièces justificatives dématérialisées selon les solutions de la convention cadre nationale. Remarque : la cible 2017 s'établit à 65 % dans le PAP 2017.
 
@@ -1154,7 +1120,6 @@ Deux autres facteurs explicatifs sont à mentionner  :
 Ainsi, sur les 3,4 millions de déclarants en ligne supplémentaires comptabilisés en 2016, 2,4 millions d'entre eux n'étaient pas encore concernés par l'obligation.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 41 -->
 
 Le taux de paiement dématérialisé des impôts des particuliers (sous-indicateur 3.2.2) s’établit à 58,37 % pour 2016. Il se situe au-delà de la prévision actualisée (58 %) et progresse de 3,56 points par rapport au résultat 2015. En 2016, le nombre de paiements directs en ligne et de contrats de prélèvement considérés comme actifs (numérateur de l'indicateur) s'est accru de 4,8 %. Parallèlement, le nombre de contribuables imposés en 2016 (dénominateur) a diminué de 1,6 % suite aux mesures gouvernementales en faveur des ménages les plus modestes. Le dynamisme du paiement en ligne (+ 2,42 points entre 2015 et 2016) s'explique par la généralisation progressive du paiement dématérialisé (au-delà de 10 000 € en 2016). A l'image de la déclaration en ligne, la qualité du service et la politique de promotion mise en œuvre par la DGFiP ont eu pour effet d'amplifier cette progression.
 
@@ -1173,7 +1138,6 @@ Ces résultats permettent d'afficher pour cet indicateur un taux moyen de 96,44 
 Le taux de retraites pouvant être calculées à partir des comptes individuels retraite (CIR) (sous-indicateur 3.3.3) s'établit au 31/12/2016 à 100 %, au-delà de la prévision initiale (65 %) et de la prévision actualisée (85 %). La bascule intégrale à partir du second semestre 2015 du ministère de la Défense a permis l'atteinte de cet excellent résultat en fin d'année.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### OBJECTIF N° 4
 
@@ -1239,7 +1203,6 @@ Mode de calcul :
 L’indicateur traduit l’évolution annuelle de la productivité de la DGFiP. Il rapporte les éléments de charge des services de la DGFiP (nombre de demandes de paiement traitées, nombre de bulletins de paye émis, ou nombre de foyers fiscaux par exemple) aux effectifs mobilisés sur ces métiers en intégrant la quote-part des personnels affectés aux fonctions de soutien. La productivité est, depuis le RAP 2015, mesurée à partir de onze ratios élémentaires (auparavant douze) correspondant aux missions de la DGFiP, le ratio de productivité du recouvrement des taxes d’aménagement ayant été rattaché à celui du recouvrement des produits divers.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 156 43 -->
 
 De plus, pour une meilleure harmonisation avec les ratios de coûts synthétiques établis par action, les ratios des domaines de la fiscalité des particuliers et des professionnels ont évolué.
 
@@ -1258,7 +1221,6 @@ Concernant le taux d’intervention sur les dépenses du secteur public local (s
 Le résultat du taux annuel d’évolution de la productivité globale (sous-indicateur 4.1.4) s’élève à 7,4 % pour 2016. Cette forte augmentation est liée au déploiement du projet FIDES (Facturation Individuelle des Établissements de Santé). La facturation de chaque prestation de santé se traduit par l’émission d’un titre individuel de recette. Ainsi, le nombre de titres de recettes pris en charge par les services de la DGFiP pour les Établissements Publics de Santé a augmenté de 19,7 millions entre 2015 et 2016, soit une hausse de 32 %. Hors cette évolution particulière, le taux annuel d’évolution de la productivité globale aurait été en 2016 de 4,25 %. Le résultat reste donc supérieur à celui de 2015, les charges s’accroissant de 2,3 % concomitamment à une baisse de 2 % des effectifs.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1293,7 +1255,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 45 -->
 
 <!-- tableau id=p045-t256 pages=45 lignes="Prévision LFI 2016|Consommation 2016" -->
 - **Titre** : 2016 / CRÉDITS DE PAIEMENT
@@ -1324,7 +1285,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1354,7 +1314,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 47 -->
 
 <!-- tableau id=p047-t256 pages=47 lignes="Prévision LFI 2015|Consommation 2015" -->
 - **Titre** : 2015 / CRÉDITS DE PAIEMENT
@@ -1382,7 +1341,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p048-t237 pages=48 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1424,7 +1382,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 49 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1470,7 +1427,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p050-t138 pages=50 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS
@@ -1521,7 +1477,6 @@ Le résultat du taux annuel d’évolution de la productivité globale (sous-ind
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 156 51 -->
 
 #### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -1545,7 +1500,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2016 ou 2015) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1596,7 +1550,6 @@ Pour le titre 2, l'ouverture supplémentaire de 17,1 M€ était destinée à me
 Pour le hors-titre 2, la minoration de 12,6 M€ en AE et en CP était destinée à gager les mesures prises en cours de débat et garantir ainsi le respect de la norme de dépense en valeur de l’État.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 53 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1625,7 +1578,6 @@ Le programme 156 a été impacté en 2016 par les mouvements réglementaires ou 
 - les décrets n° 2016-1380 du 12 octobre 2016 et n° 2016-1832 du 23 décembre 2016 portant annulation de crédits ont annulé à hauteur de 21 666 € en AE et en CP les rattachements constatés en gestion sur fonds de concours. Ces annulations ont été destinées à permettre le remboursement à l’Union européenne de trop-perçus sur fonds de concours au titre du programme de coopération « Fiscalis ».
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Arrêtés de report de crédits hors fonds de concours
 
@@ -1665,7 +1617,6 @@ Enfin, la DGFiP a bénéficié de libérations de la réserve en cours de gestio
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 55 -->
 
 <!-- tableau id=p055-t126 pages=55 -->
 - **Unité** : (en ETPT)
@@ -1711,7 +1662,6 @@ Entre 2015 et 2016, l'évolution de la consommation d'emplois à périmètre con
 Le schéma d’emploi de la DGFIP a été allégé en cours de gestion de 80 ETP afin de tenir compte de la création de la direction de l’immobilier de l’État, du renforcement de certaines unités et de l’accueil d’agents des chambres régionales des comptes.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### RÉPARTITION DES EFFECTIFS
 
@@ -1761,7 +1711,6 @@ Les recrutements comprennent les concours externes ou internes (dès lors que le
 Les écarts avec la prévision en LFI sur l’administration centrale s'expliquent par un renforcement des effectifs des services en charge de la mise en place du prélèvement à la source, du déploiement du système d’information des ressources humaines « SIRHIUS », ainsi que par la création de la direction de l’immobilier de l’État.
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 57 -->
 
 La ligne « Autres » correspond aux directions et services dits “ hors réseau ” à savoir, les services à compétence nationale et les directions spécialisées, les délégations interrégionales, les départements comptables ministériels (DCM), les stagiaires en formation dans les écoles et les personnels en poste dans les écoles de formation.
 
@@ -1803,7 +1752,6 @@ La DGFiP a poursuivi, depuis le précédent RAP, la fiabilisation de la réparti
 Par ailleurs, la répartition des effectifs de catégorie A+ fait également l’objet d’une révision visant à la fiabiliser. Cette nouvelle répartition conduit à affecter essentiellement aux missions de soutien cette catégorie d’emploi au lieu de les répartir sur les différents métiers. Cette amélioration de la connaissance de l’activité de cette catégorie impacte la plupart des actions du programme.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p058-t150 pages=58 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -1853,7 +1801,6 @@ Le périmètre retenu intègre :
 - agents affectés aux ministères financiers mais gérés par un autre ministère (cas notamment des délégations de gestion).
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 59 -->
 
 <!-- tableau id=p059-t114 pages=59 -->
 | Effectifs inclus dans le plafond d’emplois › intégralement gérés | Effectifs inclus dans le plafond d’emplois › partiellement gérés (agents en détachement, en MAD) (1) | Effectifs hors plafond d’emplois › gérés pour un autre ministère | Effectifs hors plafond d’emplois › gérés pour des organismes autres que les ministères | Effectifs hors plafond d’emplois › gérés pour le ministère (CLD, CFA) (2) |
@@ -1923,7 +1870,6 @@ Le montant des prestations relatives aux allocations pour perte d'emploi a été
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élevée en 2016 à 4 743,4 M€, soit une exécution inférieure de 5,7 M€ par rapport à la LFI, résultant d'écarts à la fois positifs et négatifs par rapport à la prévision et notamment :
 
@@ -1957,7 +1903,6 @@ L'exécution des crédits de titre 2 hors CAS Pensions du programme s'est élev�
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 61 -->
 
 Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et de sortie, ainsi que les coûts moyens globaux à l'issue de la gestion 2016. Ces coûts s’entendent charges patronales incluses, hors CAS "Pensions" et hors prestations sociales. Les coûts afférents aux rémunérations d’activité s’entendent hors charges patronales, hors CAS "Pensions" et hors prestations sociales,
 
@@ -1990,7 +1935,6 @@ Le projet SIRHIUS vise la création d’un système d'information des ressources
 La DGFiP assure, par délégation du Secrétariat général du MEF, la construction, la livraison et l’exploitation de la solution fonctionnelle et technique, conformément aux engagements pris vis-à-vis des directions clientes. À ce titre, elle est chargée de la maîtrise d’ouvrage et de la maîtrise d’œuvre transverses du projet.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 En 2016, l’application SIRHIUS a été déployée dans quatre directions du ministère de l’économie et des finances (INSEE, DGCCRF, DGDDI, administration centrale) et au MAEDI. Ainsi, 60 000 dossiers d’agents sont gérés et payés à travers le nouveau SIRH. La DGFiP prépare activement sa bascule prévue en 2018.
 
@@ -2041,7 +1985,6 @@ Il est considéré que le projet informatique sera terminé avec le raccordement
 L’opération SIRHIUS porte, outre son volet système d’information, la transformation de l’organisation de la filière métier avec la création de centres de services partagés RH-Paye (CSRH). La mise en place des CSRH permettra une économie équivalente à 300 postes de cadres B.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 63 -->
 
 Au niveau interministériel, les coûts de l’opération globale sont suivis sur un périmètre plus large que celui de l’application développée sur HR ACCESS. Sont ajoutés :
 
@@ -2096,7 +2039,6 @@ Dans l'objectif de rendre compte des dernières évolutions sur le coût du proj
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Au lancement du projet, les éléments nécessaires pour construire une prévision fiable n’étaient pas tous connus. L’exécution d’un cycle complet de conversions sur un lot (lot 0 fonctionnel) a permis de préciser le plan projet pour la suite des travaux. Le comité de pilotage chargé du suivi stratégique du projet Paysage (COPIL Paysage) du 6 avril 2016, présidé par le directeur général adjoint de la DGFiP en présence de la direction de programme SIRH-Paye de la direction interministérielle du numérique et du système d’information et de communication de l’État (DINSIC), a validé le nouveau calendrier et le budget associé.
 
@@ -2140,7 +2082,6 @@ Par ailleurs, dans l'objectif de rendre compte des dernières évolutions sur le
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 65 -->
 
 <!-- tableau id=p065-t126 pages=65 -->
 - **Titre** : Évolution du coût et de la durée
@@ -2181,7 +2122,6 @@ Dans l'objectif de rendre compte des dernières évolutions sur le coût du proj
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### COÛT ET DURÉE DU PROJET
 
@@ -2226,7 +2166,6 @@ Pour la DGFiP, le nombre de postes de travail en 2016 s’élève à 132 600 ce 
 La baisse du REB en 2016 s’explique principalement par une diminution des dépenses d’achat de postes de travail suite à une année 2015 marquée par une politique de renouvellement volontariste des postes ainsi que par une baisse des coûts de formation bureautique liée à la fin du cycle de formation aux logiciels libres.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 67 -->
 
 <!-- tableau id=p067-t161 pages=67 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2262,7 +2201,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -2293,7 +2231,6 @@ Au-delà, les engagements non couverts par des paiements au 31 décembre 2016 co
 - des dépenses dites « métier » et de fonctionnement courant (38,4 M€) : sont concernées les dépenses nécessitant des engagements pluriannuels tels que les marchés à prix forfaitaire à tranches fermes et des factures reçues après la date de clôture des transmissions des dossiers au service facturier ou comptable ayant fait l’objet d’un engagement juridique. Ce solde devrait être intégralement apuré en gestion 2017.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 69 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -2342,7 +2279,6 @@ Par rapport au RAP 2015, les effectifs de l’action 01 augmentent de 7 ETPT, so
 Le contentieux du contrôle fiscal est maintenant comptabilisé avec le contentieux et non plus rattaché au contrôle fiscal, ce qui a pour effet de faire augmenter les effectifs affectés au traitement du contentieux et de diminuer ceux du contrôle fiscal.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2394,7 +2330,6 @@ Hormis ces deux postes de dépense, l'exécution est quasi conforme à la LFI :
 Le coût direct de gestion d’un dossier d’une grande entreprise est le rapport entre les dépenses directes associées aux effectifs de la DGFiP œuvrant sur ces dossiers au titre des missions d’assiette, de recouvrement et de contentieux (services informatiques compris), et le nombre de dossiers (avec un dossier pour un établissement, faisant potentiellement l’objet d’une intégration fiscale) de compétence DGE en 2016. Les dépenses directes correspondent aux dépenses de personnel (hors contribution au CAS pensions), aux dépenses de fonctionnement et aux dépenses d’équipement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 71 -->
 
 Entre 2015 et 2016, l’augmentation de 15 % du ratio de coût direct d’un dossier d’une grande entreprise est due à la hausse des effectifs rattachés à la mission de contentieux. Le coût de gestion d'un dossier DGE serait de 58,9 € en 2016 en conservant la méthode du RAP 2015, soit une augmentation de 6 %.
 
@@ -2442,7 +2377,6 @@ Les effectifs de l’action 02 diminuent d’environ 3 % par rapport au RAP pré
 À compter du RAP 2016, les missions d'assiette et de contentieux sont présentées distinctement. Le contentieux du contrôle fiscal est maintenant comptabilisé avec le contentieux et non plus rattaché au contrôle fiscal, ce qui a pour effet de faire augmenter les effectifs affectés au traitement du contentieux et de diminuer ceux du contrôle fiscal.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2478,7 +2412,6 @@ Les dépenses de fonctionnement se ventilent sur les trois domaines d’activit�
 - l’activité « service applicatif de la fiscalité : assiette et taxation des professionnels » pour 3,33 M€ en AE et 1,73 M€ en CP. Ces crédits ont financé notamment les chantiers liés à la prise en compte des nouveautés législatives en matière de TVA ou d’impôt sur les sociétés. Ils ont également été utilisés pour poursuivre l’extension des téléprocédures. À terme, toutes les obligations déclaratives et de paiement des professionnels bénéficieront d’une procédure dématérialisée. Ils ont enfin permis le maintien en conditions opérationnelles de l’application BDRP (base de données des redevables professionnels), placée en tierce maintenance applicative (TMA). Cette application assure la gestion de l’assiette et la relance des impôts professionnels de ces entreprises. Elle sera remplacée progressivement par l’application GEST-PRO (gestion des professionnels). Le compte fiscal des professionnels ADELIE est également financé sur cette action.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 73 -->
 
 - l’activité « service applicatif de la fiscalité : recouvrement des particuliers, professionnels et produits divers » pour 2,66 M€ en AE et 1,88 M€ en CP. Ces crédits ont permis l’adaptation des applications aux évolutions législatives en matière de recouvrement.
 
@@ -2510,7 +2443,6 @@ Les recettes encaissées sur cette action au titre des attributions de produits 
 <!-- /tableau -->
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses d'investissement sur cette action s'élèvent à 8,49 M€ en AE et 5,90 M€ en CP.
 
@@ -2556,7 +2488,6 @@ BIC/IS : bénéfices industriels et commerciaux/impôt sur les sociétés BNC : 
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 75 -->
 
 Évolution du coût direct (en €) de gestion d’un dossier d’une PME :
 
@@ -2602,7 +2533,6 @@ Les effectifs affectés à l’action n° 03 “Fiscalité des particuliers et f
 - aux personnels chargés du contrôle de la fiscalité des particuliers dans les BCR, dans les BDV, de la DNEF et à la direction nationale des vérifications de situations fiscales (DNVSF) ;
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - aux personnels chargés des missions cadastrales des particuliers dans les CDIF, les brigades régionales foncières (BRF) et au service de la documentation nationale du cadastre (SDNC) ;
 
@@ -2646,7 +2576,6 @@ Le niveau de dépense inférieur à la LFI (85 M€ en AE=CP) s'explique par la 
 Sur cette action, la dépense d'affranchissement est également impactée de façon opposée par l'obligation progressive faite pour la première fois en 2016 aux usagers particuliers de télédéclarer et télépayer et par la mise en œuvre du prélèvement à la source (avec la campagne de fiabilisation des NIR) ;
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 77 -->
 
 2- La part des dépenses informatiques est de 3,14 M€ en AE et de 2,79 M€ en CP (prévisions 2,37 M€ en AE et 4,02 M€ en CP).
 
@@ -2685,7 +2614,6 @@ Ces crédits ont financé la maintenance des applications ILIAD (informatisation
 Le montant des recettes sur attributions de produits rattaché en 2016 (712 385,61 €) est inférieur à la prévision figurant en LFI 2016 (940 000 €). Cet écart est lié à la transmission à titre onéreux de données fiscales aux organismes sociaux dans le cadre du centre national de transfert de données fiscales – CNTDF (686 916 €) dont le versement s'est révélé moindre que prévu. Les recettes sont rattachées à l'attribution de produits n° 07-2-2-277 « rémunération pour services rendus au titre de certaines prestations fournies par la DGFiP ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p078-t138 pages=78 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2742,7 +2670,6 @@ Le coût de gestion d’un foyer fiscal représente le rapport entre les dépens
 Le coût direct de gestion d’un foyer fiscal connaît une diminution de 5 % entre 2015 et 2016. Elle s’explique par une progression du nombre de foyers fiscaux conjuguée à une diminution des effectifs.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 79 -->
 
 <!-- tableau id=p079-t162 pages=79 -->
 - **Titre** : ACTION N° 05 Gestion financière de l'État hors fiscalité
@@ -2799,7 +2726,6 @@ Les effectifs de l’action 05 diminuent de près de 2 % par rapport au RAP pré
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2841,7 +2767,6 @@ Hormis cette rectification en AE, les dépenses de ces deux structures sont quas
 4- les frais de justice engagés pour l’exercice des poursuites en matière de recouvrement des amendes et produits divers à hauteur de 0,43 M€ en AE et 0,39 M€ en CP, alors que la prévision avait été établie à 0,8 M€ en AE=CP. Comme indiqué supra, la DGFiP réalise depuis plusieurs années des efforts très importants en matière d'optimisation de l'activité de ses huissiers et de rationalisation du recours aux huissiers de justice.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 81 -->
 
 #### Les attributions de produits et fonds de concours
 
@@ -2884,7 +2809,6 @@ La part des dépenses informatiques de centrale est de 2,46 M€ en AE est de 2,
 (1) Donnée provisoire
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p082-t114 pages=82 -->
 | Domaine mobilier de l’État : | 2015 | 2016 |
@@ -2939,7 +2863,6 @@ Ils correspondent aux effectifs du service des retraites de l’État (SRE), de 
 Par rapport au RAP 2015, les ETPT de l’action 06 diminuent globalement de 2,3 % (927 ETPT en RAP 2015). Cette baisse s’explique par une diminution des effectifs en direction avec un redéploiement partiel vers le SRE.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 83 -->
 
 <!-- tableau id=p083-t140 pages=83 -->
 - **Titre** : Les ETPT de l’action n°06 « Gestion des pensions » se répartissent de la manière suivante :
@@ -2983,7 +2906,6 @@ D’autre part, la définition d’un parcours usagers en matière de retraite, 
 - le SRE, comme l'ensemble des régimes de retraite, participe aux travaux sur la constitution du répertoire des gestions des carrières uniques (RGCU), projet piloté par la direction de la sécurité sociale. Ces travaux très lourds ont déjà commencé au niveau conception générale et se poursuivront sur les prochaines années.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les autres dépenses de fonctionnement du SRE, d'un montant de 0,86 M€ en AE et 0,78 M€ en CP, constituent les charges liées à son activité au service de l’usager dont l'affranchissement pour 0,3 M€ en CP(envois des titres de pension et envois des campagnes du droit information retraite) et les travaux d'impression pour 0,06 M€ en CP. Elles concernent également les charges de fonctionnement courant telles que les dépenses immobilières(0,12 M€), les frais de déplacement (0,13 M€), les frais généraux – formation, fournitures, achats matériels…- (0,17 M€).
 
@@ -3026,7 +2948,6 @@ Le montant de 0,34 M€ en AE et en CP concerne le transfert direct de fonctionn
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 85 -->
 
 <!-- tableau id=p085-t162 pages=85 -->
 - **Titre** : ACTION N° 07 Gestion financière du secteur public local hors fiscalité
@@ -3082,7 +3003,6 @@ Par rapport au RAP 2015, les effectifs de l’action 07 diminuent de 410 ETPT, s
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les dépenses de fonctionnement réalisées sur l’action n° 07 en 2016 (25,37 M€ en AE et 28,90 M€ en CP) sont supérieures au PLF (17,05 M€ en AE et 19,55 M€ en CP) de 8,32 M€ en AE et 9,35 M€ en CP.
 
@@ -3119,7 +3039,6 @@ L’exécution de la DSFP AP-HP est la suivante :
 5- les frais d’huissiers de justice (0,26 M€ en AE et en CP) pour les produits locaux sont inférieurs à la prévision (0,6 M€ en AE et en CP) grâce à la poursuite de l’optimisation de l’activité des huissiers de la DGFiP et à la rationalisation du recours aux huissiers de justice.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 87 -->
 
 #### Les attributions de produits et fonds de concours
 
@@ -3163,7 +3082,6 @@ Evolution du coût direct unitaire (en €) du contrôle et du paiement des dép
 Le coût moyen du contrôle et du paiement d’une dépense du secteur public local représente le rapport entre les dépenses directes (personnel, fonctionnement et équipement) des services de la DGFiP en charge de la gestion de la dépense du secteur public local, calculées hors contribution au CAS pensions, et le nombre de paiements effectués. Ce ratio diminue entre 2015 et 2016, en raison d'une augmentation du nombre de paiements.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p088-t162 pages=88 -->
 - **Titre** : ACTION N° 08 Gestion des fonds déposés
@@ -3223,7 +3141,6 @@ Le partage des effectifs entre les deux activités de l’action n°08 est le su
 Les dépenses exécutées sur cette action en 2016 (0,03 M€ en AE et en CP) sont nettement inférieures à la prévision. Elles concernent principalement des dépenses d'affranchissement imputables directement à cette action (budgétisation en PLF : 0,01 M€).
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 89 -->
 
 En PLF, il était par ailleurs prévu sur cette action des dépenses informatiques pour 0,28 M€ en AE et 0,43 M€ en CP. Elles étaient attendues sur des projets relevant de l'activité « Gestion des fonds déposés » (projets CEP « Collecte de l’Épargne », Mistral « Management Interactif de la Situation au Trésor-Application en Ligne » et VFP « Virements de Fonds Particuliers ») mais l'exécution dans Chorus a été enregistrée de manière erronée sur l'action n° 09 « Soutien ».
 
@@ -3272,7 +3189,6 @@ Les effectifs affectés à l’action « Soutien » comprennent : les personnels
 Cette action inclut également les effectifs ne pouvant être rattachés directement à des fonctions métier (stagiaires des écoles, agents à disposition d’autres programmes, etc.) : le périmètre de l’action est donc plus large que la notion de fonction support. Au titre de 2016, ces effectifs ont augmenté d'un peu plus de 8 % entre 2015 et 2016.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Globalement, les effectifs de l’action 09 augmentent de 0,6 % entre 2015 et 2016 (14 819 ETPT en RAP 2015). Cette évolution s’explique également par la prise en compte de la catégorie A+ sur les seules fonctions d’encadrement qui lui sont dévolues au lieu de comptabiliser une partie d’entre elle sur les actions métiers de la structure à laquelle elle est rattachée.
 
@@ -3308,7 +3224,6 @@ La ventilation de l’exécution sur l'action n° 09 est présentée ci-après :
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 91 -->
 
 #### 1) les dépenses immobilières s'élèvent à 476,77 M€ en AE et 472,85 M€ en CP
 
@@ -3331,7 +3246,6 @@ e) les dépenses dites de service regroupent plusieurs catégories de prestation
 f) les autres dépenses (12,94 M€ en AE et 13,13 M€ en CP) qui couvrent les impôts et taxes liés à l'immobilier sont légèrement supérieures à la prévision (11,90 M€ en AE=CP).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### 2) les dépenses dites « métiers » s'élèvent à 193,35 M€ en AE et 195,55 M€ en CP
 
@@ -3360,7 +3274,6 @@ L'écart constaté (-1,66 M€ en CP) résulte notamment du calendrier de rendu 
 e) des frais bancaires évalués à 14,1 M€ (AE=CP) et exécutés à 15,67 M€ en AE et 15,92 M€ en CP. Plus élevée que prévue, cette dépense est impactée par les orientations de la direction en matière de monétique qui visent d'une partla généralisation des terminaux de paiement (TPE) et d'autre part la mise en œuvre d'un plan de réduction des espèces.Il en résulte une augmentation du nombre d'opérations enregistrées par carte bancaire (CB) qui, associée à la hausse annuelle des tarifs de la Banque de France, conduit à une hausse mécanique du coût en commissionnement CB.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 93 -->
 
 #### 3) les dépenses informatiques s'élèvent à 125,55 M€ en AE et 104,11 M€ en CP
 
@@ -3393,7 +3306,6 @@ b) les frais de réseau s'établissent à 15,54 M€ en AE et 11,32 M€ en CP p
 c) les communications téléphoniques, dont l'exécution (12,59 M€ en AE et 10,73 M€ en CP) est inférieure en CP à la prévision (12,01 M€).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### 4) les dépenses de fonctionnement s'élèvent à 67,82 M€ en AE et 67,20 M€ en CP
 
@@ -3424,7 +3336,6 @@ Le montant des recettes sur fonds de concours et attributions de produits était
 Par ailleurs, les rattachements constatés sur l’attribution de produits n° 07-2-2-277 « recettes provenant de la rémunération de services rendus de certaines prestations fournies par la DGFiP » se sont élevés à 0,35 M€ et les recettes rattachées sur l’attribution de produits n° 07-2-2-705 « produit de cessions de biens mobiliers bénéficiant à la DGFiP » à 0,44 M€.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2016 Gestion fiscale et financière de l'État et du secteur public local JUSTIFICATION AU PREMIER EURO Programme n° 156 95 -->
 
 <!-- tableau id=p095-t150 pages=95 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -3475,7 +3386,6 @@ Ces perspectives d’optimisation, qui s’inscrivent pleinement dans les object
 Ainsi, la réduction des surfaces s'élève, pour 2015, à 54 000 m² et est estimée à 70 000 m² pour 2016.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Gestion fiscale et financière de l'État et du secteur public local Programme n° 156 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La rationalisation du parc immobilier aide aussi la DGFiP à maîtriser et à réduire son ratio surface utile nette (SUN) par poste de travail pour tendre vers la valeur de référence fixée par la direction immobilière de l’État (DIE) à 12 m². Ce ratio est ainsi passé de 17,67 m² en 2012 à 16,26 m² en 2015 pour s'établir à 15,62 m² fin 2016.
 
@@ -3507,7 +3417,6 @@ Par ailleurs, dans le cadre de sa participation à l’activité d’organisatio
 Cette dépense de titre 7 non prévue correspond au versement par la direction spécialisée des finances publiques pour l'étranger (DSFiPE) d'une caution, demandée dans le cadre d'une opération immobilière réalisée pour le compte de la trésorerie de Ouagadougou (Burkina Faso). La caution sera restituée en 2017 lors de la fermeture du poste.
 
 <!-- p. 97 -->
-<!-- entete-page: PROGRAMME 218 -->
 
 # Conduite et pilotage des politiques économiques et financières
 
@@ -3523,7 +3432,6 @@ Cette dépense de titre 7 non prévue correspond au versement par la direction s
 <!-- /sommaire -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Conduite et pilotage des politiques économiques et financières Programme n° 218 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3546,7 +3454,6 @@ Il porte à ce titre une grande partie des effectifs et des crédits corresponda
 Les directions et services d’administration centrale du ministère ont mené à terme de nombreux chantiers en 2016 dans un contexte de contraction des dépenses du programme. D’importants redéploiements ont permis la montée en charge de plusieurs structures du programme en lien avec leurs enjeux et l’actualité de leurs missions. En premier lieu, le service de renseignement financier, Tracfin, a été fortement mobilisé dans le contexte post-attentats et a intensifié son activité en matière de lutte contre le financement du terrorisme. Chargé de recueillir, d’analyser et d’enrichir les déclarations de soupçons des professionnels assujettis (en progression de 44 % en 2016), Tracfin a envoyé 250 notes aux services de renseignements et 36 à la justice concernant des individus radicalisés. C'est près de trois fois plus qu’en 2015. La gouvernance des achats de l’État s’est également renforcée avec la création, le 3 mars 2016, de la direction des achats de l’État (DAE), placée auprès du ministre de l’économie et des finances. L’objectif est de s’assurer que les achats de l’État, de ses établissements publics et autres organismes, sont effectués dans le respect des objectifs de développement durable au regard des conditions économiquement les plus avantageuses. L’accès des petites et moyennes entreprises à la commande publique et la diffusion de l’innovation sont également des priorités. Enfin, l’AIFE a poursuivi ses efforts pour la réalisation de projets ciblés sur la dématérialisation des procédures au profit d’un nombre croissant de bénéficiaires. En particulier, au-delà des services de l’État, son action de concertation et ses travaux se sont étendus au profit de l’ensemble de la sphère publique (collectivités locales, établissements publiques) et des entreprises, fournisseurs de celle-ci. C’est ainsi notamment que la solution mutualisée, Chorus Pro, indispensable à la mise en œuvre de l’obligation de facturation électronique, a pu être expérimentée en 2016 et mise à disposition au 1er janvier 2017.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières RAPPORT ANNUEL DE PERFORMANCES Programme n° 218 99 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3575,7 +3482,6 @@ Les directions et services d’administration centrale du ministère ont mené �
 #### INDICATEUR 3.5 Efficience de la gestion immobilière
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3617,7 +3523,6 @@ La mesure de la satisfaction des deux sous-indicateurs s’appuie sur un disposi
 Mode de calcul : La satisfaction des commanditaires des deux sous-indicateurs est mesurée à travers plusieurs critères. Chaque critère est apprécié sur une échelle à quatre niveaux : « très insuffisant », « insuffisant », « satisfaisant », « très satisfaisant ». Chaque niveau de satisfaction est affecté d’une note allant de 0 (très insuffisant) à 3 (très satisfaisant). Le résultat de chaque sous-indicateur est la moyenne des notes obtenues ramenée à 100.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 101 -->
 
 #### INDICATEUR 1.3 Indice de satisfaction des bénéficiaires des prestations de l'AIFE
 
@@ -3654,7 +3559,6 @@ Le premier sous-indicateur mesure la satisfaction des commanditaires du CGEFI en
 Le résultat du deuxième sous-indicateur, relatif à la satisfaction des structures clientes sur les consultations juridiques de la DAJ, se maintient à 93 %, quasiment au même niveau qu'en 2015, marquant sans doute la limite objective de la performance réalisable. Il est le signe de la qualité reconnue de l’expertise de la direction. Ce résultat est d'autant plus notable que le taux de retour des questionnaires, en hausse continue depuis 2013, atteint 51 % en 2016, ce qui représente 298 questionnaires renseignés.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### Indicateur 1.3 : Indice de satisfaction des bénéficiaires des prestations de l’AIFE
 
@@ -3687,7 +3591,6 @@ Mode de calcul: (1) Le premier sous-indicateur est calculé par la mise en rappo
 Le développement de l’accès des agents à des solutions de restauration collective constitue une priorité de la politique ministérielle d’action sociale. Chaque année, près de neuf millions de repas sont servis par plus de 900 structures de restauration. Le sous-indicateur « part des agents ayant accès à une solution de restauration collective » traduit l’effort engagé au cours des dernières années pour accompagner l’évolution des services sur le territoire. En 2016, la part des agents disposant d’une telle solution atteint un niveau significatif, en progression modérée mais régulière depuis plusieurs années. Au regard des enjeux en matière de politique sociale, les résultats obtenus confirment l’importance de la restauration collective et concrétisent les actions menées en ce domaine.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 103 -->
 
 La politique d’aide au logement constitue également un axe important de l’action sociale ministérielle. Elle se décline en réservations de logements et diverses prestations d’aides et de prêts servies sous conditions de ressources, à l’exception du prêt pour l’amélioration du logement des personnes handicapées et du prêt sinistre immobilier qui répondent à des situations particulières et à un périmètre beaucoup plus limité. Le sous-indicateur « logement » permet de s’assurer que le parc immobilier est prioritairement dédié aux familles les plus modestes. Son objectif s’inscrit dans la politique engagée en matière d’amélioration des conditions de travail et de vie des personnels. Depuis 2015, l’indicateur doit rester supérieur au taux de 60 % de l’ensemble des réservations de logements. À cet égard, le résultat 2016 est quasiment identique à celui de 2015 et avec 71,17 % la cible est à nouveau atteinte.
 
@@ -3722,7 +3625,6 @@ Mode de calcul : la méthodologie de calcul a été définie depuis 2010 au nive
 - en 2018, seront pris en compte pour le calcul du résultat : le prorata temporis 2018 des projets achats 2017 et le prorata temporis 2018 des projets achats 2018.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### INDICATEUR 3.2 transversal Indicateur d'efficience de la fonction achat
 
@@ -3775,7 +3677,6 @@ Source des données : Secrétariat général. Le ratio d’efficience bureautiqu
 - au matériel : achats des postes de travail (unités centrales fixes, portables, écrans, tablettes, assistants personnels dont les smartphones, autres périphériques tels que scanners, dispositifs de sauvegarde, voire éventuelles locations d’équipements) et leurs coûts annexes (masterisation, étiquetage, électricité, maintenance et recyclage), achats d’imprimantes individuelles ou réseau, locations de copieurs multifonctions en réseau et leurs coûts annexes (électricité, consommables tels que toners, cartouches sans prendre en compte le papier), achats des serveurs bureautiques (impression, partage de fichiers, messagerie, sauvegarde) et les périphériques associés, les télécommunications individuelles (matériels et abonnements -facturation individuelle ou collective- des services de solution de téléphonie fixe et mobile et audiovisuel pour visioconférence ; solutions de mobilité hybride type voix-données) ;
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 105 -->
 
 - aux logiciels : achats des systèmes d’exploitation (sauf s’il est déjà compris dans l’achat du poste de travail), achats des suites bureautiques, achats des autres logiciels (antivirus, partie serveur et client de la messagerie, autres logiciels bureautiques) ;
 
@@ -3808,7 +3709,6 @@ Source des données : Secrétariat général Périmètre : administration centra
 1  er   sous-indicateur : Gains relatifs aux actions achat interministérielles animées par la DAE En 2016, des gains d’achat de 111 M€ ont été obtenus par les acheteurs de la DAE au travers de 39 projets d'achats interministériels associant l'ensemble des ministères ainsi que par les actions de l'UGAP : conception et construction d’accords-cadres, de marchés ou de conventions interministérielles, préparation et suivi du déploiement d’actions de progrès et de bonnes pratiques. Les projets achats de la DAE représentent une économie achat globale de 73 M€, dont 51 M€ au titre de 2016 et 22 M€ au titre des projets relatifs à des plans d’actions achat (PAA) antérieurs. Ils représentent un potentiel de gains d’achat mis à disposition des ministères qui sont appelés à le décliner au travers des projets achats ministériels. Au titre des projets réalisés en 2016, figurent notamment dans le domaine immobilier : la mise en place des marchés mutualisés régionaux de maintenance des bâtiments, les marchés de maintenance chauffage ventilation climatisation, l’action de progrès concernant l’optimisation tarifaire d’électricité et le marché de fourniture de gaz. Dans le domaine informatique et de la télécommunication, les gains ont été réalisés grâce au projet de téléphonie fixe et au marché de fourniture de postes de travail bureautique. Les gains réalisés sur les marchés de colis et de transport de fonds ainsi que sur le déploiement de la carte achat sont également notables. Enfin, la mise en œuvre d'un marché d'assurance pour la flotte automobile de l’État a dégagé un gain significatif.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Conduite et pilotage des politiques économiques et financières Programme n° 218 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 À ces 73 M€ de gains d’achat engendrés par la DAE par ses actions propres, s’ajoutent 38 M€ de gains d’achat produits par l’UGAP sous l’impulsion et le pilotage de la DAE. Ces gains résultent de la combinaison de 3 facteurs : économies réalisées par l’UGAP auprès de ses fournisseurs lors du renouvellement de ses marchés, rendus de facto accessibles aux ministères, pour un montant de 21 M€ ; économies résultant du recours aux offres massifiées de l’UGAP par les services achetant précédemment de manière isolée, pour un montant de 16 M€ ; économies nées de l’alignement progressif des ventes sur le taux de marge de l’UGAP négocié avec la DAE, pour un montant de 1 M€.
 
@@ -3831,7 +3731,6 @@ L’indicateur  3.4 « Ratio d’efficience bureautique » dispose d’une anté
 Le ratio 2016 marque une diminution de 47€ entre 2016 et 2015 (et de 6062 postes).
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 218 107 -->
 
 Les principales caractéristiques de l’exercice 2016 sont une diminution du ratio entre 2015 et 2016 à périmètre constant (-6,7 % en montant et -3,5 % en volume), qui s’analyse principalement par :
 
@@ -3854,7 +3753,6 @@ Le ratio entretien courant / SUB a diminué en 2016. Cette évolution traduit à
 La baisse significative du ratio d’entretien lourd / SUB entre la réalisation 2015 et le résultat de l’exercice 2016 se justifie principalement par la baisse des crédits mis à disposition au titre du programme budgétaire 309.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3901,7 +3799,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 109 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3940,7 +3837,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p110-t237 pages=110 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3972,7 +3868,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 (*) y.c. FDC et ADP
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 111 -->
 
 <!-- tableau id=p111-t237 pages=111 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3985,7 +3880,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4031,7 +3925,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 218 113 -->
 
 <!-- tableau id=p113-t138 pages=113 -->
 - **Titre** : ARRÊTÉS DE REPORT DE CRÉDITS OUVERTS PAR VOIE DE FONDS DE CONCOURS
@@ -4089,7 +3982,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Conduite et pilotage des politiques économiques et financières Programme n° 218 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p114-t150 pages=114 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -4108,7 +4000,6 @@ La baisse significative du ratio d’entretien lourd / SUB entre la réalisation
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 115 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4151,7 +4042,6 @@ Pour le titre 2, l'ouverture supplémentaire de 0,63 M€ était destinée à me
 Pour le hors-titre 2, la minoration de -4,06 M€ en AE et en CP était destinée à gager les mesures prises en cours de débat pour garantir le respect de la norme de dépense en valeur de l’État.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -4190,7 +4080,6 @@ Le programme 218 a été impacté en 2016 par les mouvements réglementaires ou 
 - annulation de 13,55 M€ en AE et en CP sur le hors titre 2 destinée à financer plusieurs dépenses urgentes (décret n°2016-732 du 2 juin 2016).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 117 -->
 
 #### Lois de finances rectificatives
 
@@ -4242,7 +4131,6 @@ Les dotations du programme 218 pour l’année 2016 ont fait l’objet de mises 
 - 42,34 M€ en AE et 39,5 M€ en CP pour la dotation hors titre 2.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Les mouvements sur les crédits mis en réserve sur le hors titre 2 se décomposent ainsi :
 
@@ -4296,7 +4184,6 @@ Entre 2015 et 2016, l'évolution de la consommation d'emplois à périmètre con
 - l’impact des corrections techniques (+52 ETPT), liées aux promotions inter-catégorielles, à la prise en compte dans la consommation d’ETPT des apprentis (+27 ETPT), à l’abandon du retraitement effectué sur la population des chefs de service intérieur (+25 ETPT) et à l’écart constaté entre les transferts prévus par décrets en LFI ou en gestion 2016 et ceux effectivement réalisés.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 119 -->
 
 Au terme de la gestion, la consommation moyenne annuelle s'établit à 5 320 ETPT dont 14 % de catégorie A+, 35 % de catégorie A, 33 % de catégorie B et 18 % de catégorie C.
 
@@ -4347,7 +4234,6 @@ Le PLF 2016 prévoyait 469 entrées. In fine, les mouvements réellement interve
 Le solde des entrées/sorties s’établit donc à -123 ETP en 2016, hors transferts.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4407,7 +4293,6 @@ Le programme comprend 5 320 ETPT :
 - les effectifs de l’action n° 07 correspondent à 15,6 % de l’ensemble des ETPT du programme.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 121 -->
 
 <!-- tableau id=p121-t138 pages=121 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -4470,7 +4355,6 @@ Par ailleurs, en 2016, 1 792 275 € ont été versés à 72 bénéficiaires au 
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 L’exécution des crédits de titre 2 hors CAS pensions du programme s’est élevée en 2016 à 347,3 M€, soit une exécution inférieure de -7,1 M€ au PLF 2016, en raison notamment :
 
@@ -4516,7 +4400,6 @@ Concernant l’impact des mesures générales, l’indemnité dite de « garanti
 Les coûts d’entrée-sortie du programme 218 sont le reflet du très important turn-over des effectifs du programme, qui regroupe les cabinets ministériels, des directions d’état-major ou de projet et un nombre important de petites structures de statuts divers. Ces coûts ont été actualisés en tenant compte des données de gestion, notamment en catégorie A+ et C.
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 123 -->
 
 <!-- tableau id=p123-t135 pages=123 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -4577,7 +4460,6 @@ Le projet SIFT2 consiste en la refonte du système d’information de l’Agence
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le projet SIFT2 de l’Agence France Trésor (AFT) a été mis en production à la fin du 1 er trimestre 2016. La consommation 2016 affiche un différentiel de +0,07 M€ en AE et +0,3 M€ en CP par rapport à la prévision tous titres confondus. L’écart en CP s’explique par des reports de CP de 2015 sur 2016.
 
@@ -4628,7 +4510,6 @@ Plusieurs catégories d’usagers sont impactées par le projet : plus d’un mi
 L’écart constaté entre la prévision et le réalisé 2016 est dû principalement à un report de livrables en 2017, qui seront notamment consacrés au déploiement des fonctionnalités concernant les marchés de travaux, à la poursuite des opérations de migration et aux évolutions de la solution permettant l’ouverture du portail aux entreprises de taille intermédiaire le 1er janvier 2018.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 125 -->
 
 #### CISIRH - RENOIRH
 
@@ -4669,7 +4550,6 @@ Concernant les crédits hors-titre 2, la consommation en autorisations d’engag
 Le décalage de coût et de durée est lié au ralentissement des projets relatifs à la chaîne RH-Paye durant la période de refondation du programme, qui s’est étendue du printemps 2013 à la décision d’arrêt du SI Paye en mars 2014. La validation des missions du service, dont la construction et le déploiement de RenoiRH, est intervenue en février 2015 avec la création du centre interministériel de services informatiques relatifs aux ressources humaines. La hausse des coûts s’explique également par une réévaluation des coûts de maintenance de l’application, des coûts de maintien en condition opérationnelle, ainsi que des coûts liés au déploiement au sein des services du Premier Ministre.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### INFORMATIQUE DES SERVICES CENTRAUX - SIRANO
 
@@ -4708,7 +4588,6 @@ Ce projet a pour finalité d'exploiter de manière plus efficiente et juridiquem
 Le programme SIRANO a connu une accélération de sa mise en œuvre en 2016, notamment afin de tenir compte du vieillissement du système d’information actuel devant être remplacé et de l’augmentation significative des informations reçues par Tracfin. De ce fait, des engagements sur le projet SIRANO ont été réalisés plus tôt que prévus dans l’année et des paiements conséquents effectués (2,5 M€ au lieu de 1,65 M€ prévus au PAP).
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 127 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -4737,7 +4616,6 @@ L’entretien lourd est de la responsabilité de l’État propriétaire. Il rec
 Les crédits affectés pour l’entretien lourd du parc domanial étaient inscrits sur le programme 309 jusqu’en 2016. En raison de la prise en compte du parc domanial seul, le ratio entretien lourd / SUB est différent de celui indiqué à l’indicateur immobilier du volet performance de ce programme, qui comptabilise l’ensemble du parc.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p128-t161 pages=128 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -4773,7 +4651,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 129 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -4786,7 +4663,6 @@ Le montant des engagements non couverts par des crédits de paiement au 31/12/20
 - ·aux engagements pris auprès des opérateurs de communication pour permettre la mise en place des interceptions légales en application du décret 98-7 IV a et b du code des postes et télécommunication électroniques (24 M€). À noter que 37,7 M€ de retraits sur engagements juridiques des années antérieures (REJB) ont été effectués au cours de l’année 2016.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -4821,7 +4697,6 @@ Au sein du budget « action sociale et santé-sécurité au travail », les dép
 Elle demeure un axe majeur de la politique sociale ministérielle, notamment en ce qui concerne la restauration collective, qu’elle soit ministérielle, interministérielle ou le fruit d’un conventionnement avec des structures collectives ou privées. Sur l’exercice considéré, 62,04 M€ en AE et 61,56 M€ en CP ont été consacrés à la politique ministérielle de restauration. D’un montant de 30,86 M€ en AE et CP, la dépense relative aux titres restaurants traduit un exercice annuel exceptionnel sur seulement 11 mois de gestion (février à décembre), en raison de la modification en 2016 des modalités de commandes des titres dans le cadre de la mise en place de la dématérialisation des titres et du changement de prestataire. Ainsi 5,2 millions de titres restaurants ont été commandés en 2016. En parallèle, en 2016, l’AGRAF (association pour la gestion des restaurants des administrations financières) a bénéficié d’une subvention de fonctionnement de 10,86 M€, en augmentation de 0,74 M€ par rapport à 2015. Les dépenses de restauration effectuées par les structures déconcentrées de l'action sociale ont représenté 20,28 M€ en AE et 19,82 M€ en CP. Elles couvrent la subvention interministérielle repas (financée sur crédits ministériels), mais surtout les subventions de restauration versées dans le cadre de conventions avec des associations et des prestataires de restauration collective, ainsi que les dépenses d’acquisition de petits matériels et de mobiliers de restauration au profit des structures de restauration locales. En 2016, environ  8.3 millions de repas ont été servis dont environ 2,27 millions dans les structures AGRAF d’Île-de-France. D'autre part, 0,04 M€ en AE et 0,02 M€ en CP ont été dépensés dans le cadre de petits travaux et d'achat de mobiliers pour les restaurants.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 131 -->
 
 ##### Les vacances « enfants et familles »
 
@@ -4842,7 +4717,6 @@ Dans le cadre du dispositif de protection sociale complémentaire défini par le
 En 2016, le financement des prestations logement, qui visent à faciliter l’installation des agents, notamment ceux nouvellement recrutés, a été assurée par la trésorerie disponible de l’ALPAF, sans impact sur le niveau des prestations services. Les dépenses se sont limitées à 0,25 M€ en AE et 0,33 M€ en CP dans le cadre d’un marché pluriannuel de gestion domaniale de logements sociaux (hors ALPAF – association pour le logement des personnels des administrations financières). Par ailleurs, 0,40 M€ en AE et CP ont été remboursés par l’ALPAF suite à des prestations remboursées sur convention par le ministère de l’environnement, de l’énergie et de la mer.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### La consommation des crédits relatifs à la politique ministérielle de santé et sécurité au travail
 
@@ -4879,7 +4753,6 @@ Ces dépenses représentent principalement des remboursements d’agents mis à 
 Les recettes sur fonds de concours et attribution de produits regroupent les aides financières des caisses d’allocations familiales (0,5 M€ en AE et CP).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 133 -->
 
 <!-- tableau id=p133-t138 pages=133 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4922,7 +4795,6 @@ La consommation de crédits d’intervention correspond principalement à la sub
 Les prêts délivrés dans le cadre du dispositif d’aides et de secours au profit d’agents en difficultés se sont élevés en 2016 à 0,35 M€ en AE et CP.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p134-t162 pages=134 -->
 - **Titre** : ACTION N° 02 Expertise, audit, évaluation et contrôle
@@ -4967,7 +4839,6 @@ Le remboursement des agents mis à disposition par des organismes extérieurs à
 L’autorité de régulation des jeux en ligne a consacré 0,05 M€ en CP pour l’achat de licences PALO-ALTO, de matériel cluster et pour l'acquisition d'un nouveau véhicule.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 135 -->
 
 <!-- tableau id=p135-t150 pages=135 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -5024,7 +4895,6 @@ Cette action regroupe les moyens affectés au pilotage des finances publiques et
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE FONCTIONNEMENT LIEES A L’INFORMATIQUE, LA TELEPHONIE ET L’AUDIOVISUEL : 20,19 M€ EN AE ET 24,34 M€ EN CP
 
@@ -5068,7 +4938,6 @@ Les écarts de + 107,29 M€ en AE et de + 29,67 M€ en CP par rapport au PLF s
 - pour les loyers budgétaires, par l’application d’un taux de revalorisation des loyers inférieur à celui prévu en PLF (0,39 % au lieu de 0,56 %) - pour les dépenses de fonctionnement immobilier, par la prise à bail avec option d'achat de l’immeuble White à Montrouge afin de reloger les services de l’INSEE (89,59 M€ pour une durée de 9 ans), et par les renégociations anticipées des baux de l'immeuble Vincennes (31 M€ pour une durée de 12 ans) et de celui du Valmy (9,8 M€ pour une durée de 21 mois au lieu de 3 ans prévus initialement, soit une réduction de 8,20 M€ par rapport aux 18 M€ inscrits en PLF). En CP, l’écart de +26,28 M€ s'explique par le paiement du bail de l'immeuble occupé par l’Autorité de sûreté nucléaire (ASN) à Montrouge (4,43 M€), qui a fait l’objet d’un transfert de crédits en gestion, et par la prise en compte des besoins réels (coûts de maintenance, taxes, achats de matériels techniques, frais de déménagement et gestion des fluides) générés par l’entretien des bâtiments de l’administration centrale du ministère de l’économie et des finances, notamment celui du site de Bercy, en service depuis près de 30 ans.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 137 -->
 
 - pour les dépenses relatives aux opérations de travaux, par l’imputation en titre 5 de travaux lourds initialement prévus en travaux d’entretien courant. Ces dépenses ont fait l’objet d’une immobilisation. En CP, l’écart s’explique par le paiement des engagements pluriannuels antérieurs.
 
@@ -5101,7 +4970,6 @@ Pour assurer ses missions, l’IGPDE a disposé en 2016 d’une dotation prévis
 Des dépenses à hauteur de 0,21 M€ en AE et CP, réparties entre des dépenses de logistiques pour 0,15 M€ et des dépenses informatiques pour 0,06 M€ ont été réalisées. Elles sont supérieures au niveau des dépenses faites en 2015 (0,17 M€) du fait de l’augmentation d’activité du service.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DEPENSES DE FONCTIONNEMENT DU SERVICE COMMUN DES LABORATOIRES (SCN LABORATOIRES) : 6,37 M€ EN AE ET 6,04 M€ EN CP
 
@@ -5149,7 +5017,6 @@ L’action n° 05 a bénéficié de 2,04 M€ en AE et CP correspondant à plusi
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 139 -->
 
 #### DEPENSES EN INFORMATIQUE, TELEPHONIE ET AUDIOVISUEL: 5,35 M€ EN AE ET 4,95 M€ EN CP
 
@@ -5189,7 +5056,6 @@ Le montant total des dépenses du HFDS s’élève à 16,25 M€ en AE avant ret
 Des contributions financières aux fédérations syndicales ont été effectuées pour un montant de 0,30 M€ en AE et CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p140-t150 pages=140 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -5231,7 +5097,6 @@ Les dépenses de fonctionnement liées aux systèmes d’information, qui concer
 Certaines dépenses prévisionnelles, notamment les dépenses de maintenance, ne peuvent être déclinées en dépenses de fonctionnement et en dépenses d’investissement, ce qui explique principalement les écarts entre les prévisions en PLF (7,24 M€ en AE et en CP) et la consommation effective.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 141 -->
 
 #### AGENCE POUR L’INFORMATIQUE FINANCIERE DE L’ETAT (AIFE) : 58,72 M€ EN AE ET 51,79 M€ EN CP
 
@@ -5284,7 +5149,6 @@ Les dépenses de la direction du budget recouvrent essentiellement le développe
 Elles recouvrent également les frais de fonctionnement courant de la direction : communication, informatique, et formations spécifiques.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Conduite et pilotage des politiques économiques et financières Programme n° 218 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### DIRECTION DES ACHATS DE L’ETAT (DAE) : 0,31 M€ EN AE ET 0,85 M€ ET CP
 
@@ -5322,7 +5186,6 @@ Pour les mêmes raisons que pour le fonctionnement, le détail des dépenses pr�
 Les dépenses d’investissement de l’AIFE ont porté sur les évolutions fonctionnelles et techniques de Chorus et la mise en œuvre de projets concernant principalement la dématérialisation, avec en particulier la mise en œuvre de la solution mutualisée indispensable à l’application de l’ordonnance sur la facturation électronique, mais aussi la poursuite du déploiement du projet « Chorus Déplacements temporaires » et les chantiers relatifs au décisionnel, à la comptabilité analytique et à l’immobilier.
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2016 Conduite et pilotage des politiques économiques et financières JUSTIFICATION AU PREMIER EURO Programme n° 218 143 -->
 
 <!-- tableau id=p143-t114 pages=143 -->
 | Catégorie | AE › Prévision PLF | AE › Consommation | CP › Prévision PLF | CP › Consommation |
@@ -5341,7 +5204,6 @@ Les dépenses d’investissement de l’AIFE ont porté sur les évolutions fonc
 Evolutions métier et réglementaires : l’écart au budget prévisionnel des évolutions techniques du SI Chorus résulte de dépenses plus importantes liées à des évolutions réglementaires ou décidées dans le cadre de la gouvernance interministérielle. L’ensemble des évolutions demandées par les ministères n’a pu cependant être réalisé en 2016 et un fort volume est à prévoir en 2017. Dématérialisation : la consommation de crédits supérieure à la prévision s’explique principalement par des dépenses supplémentaires destinées à mieux répondre aux exigences de la mise en place de la facturation électronique, suite à la concertation réalisée tout au long du projet avec les représentants des entreprises, les associations d’élus des collectivités territoriales, les établissements publics et les ministères. Chorus déplacements temporaires : la moindre consommation de crédits pour la solution Chorus DT correspond à un volume de prestations d’accompagnement au déploiement moins important que prévu, celles-ci ayant en partie été réalisées en interne. Décisionnel : l’écart constaté en AE et en CP est dû au décalage de dépenses concernant la finalisation des outils décisionnels du SI achats permettant une optimisation des performances. Comptabilité analytique :les prévisions de consommation reposaient sur l’hypothèse du remboursement par le ministère de la défense des dépenses réalisées pour la mise en place de la comptabilité analytique dont la perception de la recette n’a été effective qu’en janvier 2017. Autres projets connexes : l’écart constaté en AE est dû aux évolutions apportées à l’outil de rédaction des marchés de l’État (ORME) dans le cadre du projet dit « Marché Public Simplifié » (MPS) piloté par le secrétariat général pour la modernisation de l’action publique (SGMAP). Gestion du patrimoine immobilier : le projet Chorus Contrats Immobiliers (Chorus-CI) a été lancé en janvier 2016. L’évolution du contexte de la politique immobilière de l’État a induit une modification du périmètre fonctionnel défini initialement et n’a pas permis la validation de la phase de conception par la maîtrise d’ouvrage. Une mission de diagnostic et de propositions confiée en novembre 2016 à l’Inspection Générale des Finances (IGF) a préconisé une stabilisation des règles de gestion avant la poursuite des travaux et a recommandé l’arrêt du marché.
 
 <!-- p. 145 -->
-<!-- entete-page: PROGRAMME 302 -->
 
 # Facilitation et sécurisation des échanges
 
@@ -5357,7 +5219,6 @@ Evolutions métier et réglementaires : l’écart au budget prévisionnel des �
 <!-- /sommaire -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5392,7 +5253,6 @@ Enfin, la douane collecte et traite des renseignements opérationnels utiles à 
 En 2016, les services douaniers ont saisi 83,4 tonnes de produits stupéfiants. Cette performance s’appuie sur une amélioration constante des techniques de renseignement et d’analyse ainsi qu’une collaboration opérationnelle efficace des services soutenus par le réseau des attachés douaniers à l'étranger et les dispositifs aéromaritimes. Ces résultats sont aussi le fruit d’une coopération de qualité tant au niveau national, notamment avec l’office central de répression des trafics illicites de stupéfiants, qu’au niveau international avec les administrations partenaires. Ils témoignent enfin de la volonté de la DGDDI de participer activement, dans le cadre administratif ou judiciaire, à l’identification et / ou au démantèlement d’organisations criminelles.
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Facilitation et sécurisation des échanges Programme n° 302 147 -->
 
 Les résultats en matière de lutte anti-contrefaçons restent très élevés avec 9,2 millions d’articles saisis en 2016. Ce volume atteste la mobilisation de l’ensemble des services douaniers contre ces fraudes qui présentent une menace pour la santé, la sécurité et les emplois de nos concitoyens.
 
@@ -5421,7 +5281,6 @@ L’accroissement significatif des recettes douanières et fiscales conjugué à
 Enfin, les services douaniers ont également participé à l’objectif gouvernemental de lutte contre la fraude fiscale en redressant 415,1 millions d’euros de droits et taxes et en relevant un montant de 363,6 millions d’euros de préjudice financier pour le Trésor français dans le cadre d’investigations judiciaires.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Facilitation et sécurisation des échanges Programme n° 302 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5448,7 +5307,6 @@ Enfin, les services douaniers ont également participé à l’objectif gouverne
 #### INDICATEUR 3.4 Indice de coopération opérationnelle
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 149 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5498,7 +5356,6 @@ Source des données : système d’information de la DGDDI
 Mode de calcul : le sous-indicateur relatif au nombre d'articles de contrefaçon saisis ne comprend pas les contrefaçons de tabacs et de cigarettes, qui sont reprises dans le sous-indicateur portant sur les saisies de tabacs et de cigarettes de contrebande. Le sous-indicateur relatif au nombre de contentieux protection du consommateur comptabilise les infractions aux normes techniques, sanitaires, de santé et phytosanitaires. Il reprend également les fiches de dessaisissement établies par les services lors du contrôle des denrées alimentaires présentes dans les bagages des voyageurs et lors du contrôle du fret express et postal.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -5519,7 +5376,6 @@ Après une année 2015 marquée par un niveau de performance sans précédent (r
 Avec 441,3 tonnes de tabacs et cigarettes de contrebande saisies en 2016, les services douaniers enregistrent le troisième meilleur résultat de ces 25 dernières années. Cette performance souligne avant tout la qualité du travail et le fort investissement des services opérationnels douaniers (259 tonnes saisies sur le territoire national, contre 236,2 en 2015). Ainsi, avec 13 874 constatations, le niveau d’efficacité des services douaniers reste élevé. Il s'agit de la seconde meilleure performance historique de la DGDDI (record en 2014 avec 14 403 constatations). Ce score en progression (+0,3 % par rapport à 2015) démontre la forte mobilisation de l'ensemble des services douaniers, tout au long de l'année, dans la lutte contre les trafics de tabac et de cigarettes, qu'il s'agisse d'actions visant le démantèlement d'organisations criminelles agissant sur le plan international ou national ou de la lutte contre les trafics illicites de revente, notamment sur les zones transfrontalières. Ce résultat atteste en outre de la qualité des dispositifs de renseignement et de coopération internationale développés par la DGDDI avec les administrations partenaires européennes. Le niveau des affaires réalisées à l'étranger sur renseignement de la DGDDI, dans le cadre de la stratégie du bouclier (marchandises de fraude destinées au marché communautaire) a permis la saisie de 182,3 tonnes de tabac en 2016.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 151 -->
 
 #### Indicateur relatif au nombre d’articles de contrefaçon saisis
 
@@ -5550,7 +5406,6 @@ Source des données : système d’information de la DGDDI
 Mode de calcul : l’indicateur est un ratio entre, d’une part, la valeur des marchandises dédouanées à l’importation et à l'exportation en fret traditionnel (hors fret postal et fret express) dans le cadre d’une opération de dédouanement réalisée par un opérateur bénéficiant du statut d'Opérateur Économique Agréé et, d’autre part, la valeur des marchandises dédouanées à l'importation et à l'exportation en fret traditionnel par l'ensemble des importateurs et exportateurs.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Remarque : en 2016, cet indicateur a changé de périmètre afin d'être aligné sur le mode de calcul retenu par la Commission européenne. Dans les instruments de mesure qu'elle déploie pour évaluer l'activité douanière des États membres, la Commission a fait le choix, pour évaluer la part du commerce extérieur représentée par les OEA, d'intégrer dans le périmètre de calcul, les opérations de dédouanement prises en compte par un intermédiaire OEA pour le compte d'un importateur/exportateur non OEA. Or, le mode de calcul retenu jusqu'en 2015 par la DGDDI ne prenait en compte que les opérations des entreprises destinataires/expéditrices (fret traditionnel) bénéficiant du statut d'OEA. Ainsi, en 2016, les opérations de dédouanement import/export réalisées en France prises en charge par des professionnels du dédouanement ont été incorporées. Cette évolution a entraîné d'une part, une révision des cibles 2016 et 2017 (la cible initiale 2016 étant devenue sans objet) et, d'autre part, un calcul rétroactif des résultats 2014 et 2015 selon cette méthodologie afin de pouvoir disposer de repères historiques.
 
@@ -5577,7 +5432,6 @@ Mode de calcul : l'indicateur est un ratio entre, d’une part, les déclaration
 La certification d’opérateur économique agréé (OEA), qui permet au terme d’une démarche projet douane-entreprise, d’obtenir un label de confiance douanier européen, est reconnue sur la scène internationale. Elle permet de bénéficier, sous réserve de répondre aux critères requis, de facilités en matière de procédures douanières et/ou de contrôles douaniers liés à la sûreté et à la sécurité. Elle offre enfin, un important avantage commercial et concurrentiel. Avec 200 nouveaux certificats délivrés (contre 174 en 2015), le nombre de certificats a progressé de 14,4 % au cours de l'année 2016. Ainsi, la France totalise désormais 1 589 certificats OEA et concentre le tiers des certificats « OEA-Sécurité » délivrés au sein de l'Union européenne. Ce chiffre place la France au 2e rang de délivrance des statuts OEA dans l'UE en 2016, derrière l'Allemagne. Elle conserve sa 3e place derrière l'Allemagne et les Pays-Bas en nombre total d'autorisations OEA délivrées. Cette progression du nombre de certificats OEA permet à la DGDDI de dépasser la cible fixée (73 %) avec un score de 81,7 % (exprimé en nombre de déclarations, ce chiffre est de 76,2 %). Les 1 589 certificats délivrés correspondent pour 14,5 % à des OEA « sûreté-sécurité », 28,3 % à des OEA « simplifications douanières » et 57,2 % à des OEA combinant les deux types d'autorisation. L'entrée en application du nouveau Code des Douanes de l'Union (CDU), le 1 er mai 2016, a permis de réaffirmer le principe d'un accès à de nouvelles facilitations et simplifications douanières pour les opérateurs certifiés OEA. Le CDU réserve notamment certains avantages aux seuls opérateurs OEA, puisque ce statut est obligatoire pour bénéficier d'un dédouanement centralisé impliquant un autre État membre, pour réaliser tout acte de représentation douanière dans un autre État membre ou bien encore pour se voir consentir une dispense de garantie globale en matière de transit. En outre, l'entrée en application du CDU a ouvert une période de transition de 3 ans, qui s'achèvera en mai 2019. Pendant cette période, tous les certificats délivrés avant le 30 avril 2016 doivent être réexaminés, ce qui constitue une charge de travail importante pour les services douaniers. Afin de faire face à cette exigence réglementaire, de nouveaux outils et une nouvelle méthodologie d'audit sont en cours d'élaboration. Il s’agit en effet d'alléger autant que possible le formalisme des audits à réaliser tout en préservant un haut niveau de qualité.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 153 -->
 
 #### Indicateur relatif à l’indice global de dématérialisation du dédouanement (indicateur 2.2)
 
@@ -5612,7 +5466,6 @@ Mode de calcul : l’indicateur est un ratio qui comporte :
 - au dénominateur, le rendement brut des impôts gérés par la DGDDI. Il est disponible annuellement, au niveau central.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 Montant des droits et taxes redressés Source des données : système d’information de la DGDDI Mode de calcul : l’indicateur correspond à l’addition des droits et taxes redressés par les services de la DGDDI, toutes catégories de taxes et d’imposi - tions fiscales confondues. Il est calculé automatiquement à partir des données provenant de l'application nationale de gestion du contentieux douanier. Il est disponible mensuellement, trimestriellement et annuellement, au niveau central et déconcentré.
 
@@ -5661,7 +5514,6 @@ Le dénominateur reprend le nombre d'heures théoriques allouées à des activit
 - pour les moyens aériens, le potentiel est calculé par moyen aérien en tenant compte du potentiel d'heures de vol par équipage, des opérations de maintenance programmées sur l'année et des moyens budgétaires. Les moyens en cours de rodage (première année d'utilisation) sont exclus de l’indicateur.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 155 -->
 
 #### INDICATEUR 3.4 Indice de coopération opérationnelle
 
@@ -5694,7 +5546,6 @@ Le taux d’intervention sur les recettes douanières correspond aux coûts de c
 Outre la progression des recettes fiscales et douanières, ce bon niveau du taux d’intervention de la DGDDI est également lié aux travaux de réingénierie des processus fiscaux menés par l’administration douanière. Il s’agit de rationaliser et simplifier la gestion des perceptions douanières. Dans cette perspective et en s’appuyant sur les progrès de la dématérialisation, la DGDDI souhaite centraliser la gestion de plusieurs blocs de fiscalités en pôles de compétence afin d’améliorer la professionnalisation des services tout en maîtrisant ses coûts. À cet égard, l’installation de plusieurs pôles « fiscalité énergétique » régionaux et interrégionaux s’est d’ores et déjà avérée concluante et sera poursuivie. Appuyée sur la dématérialisation des procédures, la constitution de ces pôles permet de garantir aux opérateurs une meilleure qualité de gestion et d’assurer une professionnalisation et une capacité de contrôle accrue aux services douaniers, ce qui est essentiel compte tenu des enjeux fiscaux élevés de ce secteur. Après plusieurs vagues de centralisation opérées avec succès en 2016, la DGDDI devrait également achever en juillet 2017 le processus de centralisation de la gestion de la taxe sur les véhicules routiers (TSVR) et des remboursements de fiscalité énergétique au sein du service national douanier de la fiscalité routière (SNDFR) à Metz. La création de ce service permettra d’assurer une cohérence dans la gestion commune de deux procédures fiscales qui concernent quasiment les mêmes opérateurs et mettra à disposition de ces derniers un interlocuteur douanier unique spécialisé. Ce mouvement se poursuivra avec la concentration de la gestion des débitants de tabacs. Enfin la concentration au niveau interrégional des postes comptables qui sera engagée sur un plan opérationnel en 2017 et le développement de l’offre de télédéclaration et de téléréglement constituent des éléments clés des évolutions en cours.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Facilitation et sécurisation des échanges Programme n° 302 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### Montant des droits et taxes redressés (indicateur 3.1b)
 
@@ -5723,7 +5574,6 @@ Ce sous-indicateur introduit au sein du programme 302 dans le PAP 2016 vise à v
 En 2016, le taux d’efficacité du ciblage est de 4,7 % (meilleur score historique). Il est en forte progression et la cible est atteinte. Cet indicateur stratégique permet de rendre compte de l’efficacité des services de la DDGDI à détecter dans un flux déclaratif en progression constante (fret traditionnel et postal), les irrégularités dans le cadre de la mission protection des citoyens, des consommateurs et des intérêts financiers de l’État et de l’Union Européenne. Dans un contexte de mondialisation des échanges, d’exigence de fluidité et de massification des flux, la douane ne peut prétendre à l’exhaustivité dans les contrôles qu’elle opère alors même que l'exigence en matière de sécurisation des flux de marchandises ne cesse d’augmenter. Le développement des techniques de ciblage par les services douaniers est ainsi la seule réponse possible à cette problématique de gestion optimisée des risques. La redéfinition de la chaîne de contrôle du dédouanement vise l’émergence d’une politique des contrôles intégrée par la professionnalisation des fonctions d’analyse de risque et de ciblage, l'amélioration de l’orientation, du pilotage et de l’exécution des contrôles. En ce sens, la douane a installé en 2016, le service national d’analyse de risque et de ciblage (SARC), qui est en charge de la production de l’intégralité des analyses de risques et études à vocation opérationnelle portant sur l’avant dédouanement, le dédouanement et la fiscalité. La DGDDI s’engage également dans le développement des techniques du data-mining qui permettent, par le traitement de grandes masses de données, de repérer les combinaisons de critères et les schémas de fraude atypiques, non identifiables par les outils actuels.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Facilitation et sécurisation des échanges Programme n° 302 157 -->
 
 #### Taux d’utilisation opérationnel des moyens aériens et navals (indicateur 3.3)
 
@@ -5734,7 +5584,6 @@ Cet indicateur, qui rend compte de la capacité de la douane à mobiliser les mo
 Après plusieurs années de progression, le résultat pour cet indice se stabilise à un haut niveau (9 555) et la cible est atteinte. Il s'agit de la seconde meilleure performance historique de la DGDDI sur cet indicateur qui mesure l'implication des services dans la démarche de coopération opérationnelle non seulement entre services douaniers mais également avec les administrations partenaires (notamment de la DGPN et de la DGGN). L’optimisation des collaborations entre les différents services opérationnels de la DGDDI est une priorité stratégique. En effet, plusieurs projets engagés ont pour objectif la mise en place de chaînes opérationnelles intégrées. Ces dernières reposent sur une définition précise et limitée des rôles des différents services intervenants ainsi que sur une spécialisation accrue des agents.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5785,7 +5634,6 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Facilitation et sécurisation des échanges Programme n° 302 159 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5828,7 +5676,6 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p160-t237 pages=160 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5868,7 +5715,6 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Facilitation et sécurisation des échanges Programme n° 302 161 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5915,7 +5761,6 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Facilitation et sécurisation des échanges Programme n° 302 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p162-t138 pages=162 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -5961,7 +5806,6 @@ Après plusieurs années de progression, le résultat pour cet indice se stabili
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 163 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6008,7 +5852,6 @@ Le montant de crédits demandés en projet de loi de finances pour 2016 était d
 Ainsi, les crédits votés en loi de finances pour 2016 étaient de 1 588,52 M€ en autorisations d’engagement et de 1 546,42 M€ en crédits de paiement.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -6059,7 +5902,6 @@ Par arrêté en date du 25 mars les reports de 2015 sur 2016 ont été ouverts �
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 165 -->
 
 <!-- tableau id=p165-t150 pages=165 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -6111,7 +5953,6 @@ En fin de gestion, 32,8 M€ en AE ont été dégelés et 6,1 M€ en CP ont ét
 En LFI 2016, le plafond autorisé d'emplois s'élevait à 16 473 équivalent temps plein travaillé (ETPT). Au terme de la gestion, la consommation moyenne annuelle du plafond d'emplois s'établit à 16 258 ETPT, dont 0,95 % de catégorie A+, 24,78 % de catégorie A, 43,43 % de catégorie B  et 30,84 % de catégorie C.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le taux de consommation se situe à 98,7 %. L'écart en emplois entre la réalisation et la LFI 2016 (après transferts en gestion) de 214 ETPT s'explique notamment par une date avancée des départs définitifs.
 
@@ -6166,7 +6007,6 @@ Les moindres sorties ont été compensées par un volume réduit d’entrées.
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 167 -->
 
 Les recrutements comprennent les concours externes ou internes (dès lors que les lauréats étaient extérieurs au programme), ainsi que les contrats, qu'ils soient supérieurs ou inférieurs à un an.
 
@@ -6215,7 +6055,6 @@ Enfin, la rubrique « Autres » réunit les services à compétence nationale de
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le programme comprend 16 258 ETPT :
 
@@ -6275,7 +6114,6 @@ Cet indicateur intègre l’ensemble des personnels affectés à la gestion des 
 <!-- /tableau -->
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 169 -->
 
 Les recrutements réalisés dans le cadre du plan de lutte contre le terrorisme et la revalorisation du point fonction publique documentent la hausse de 12, 2 M€ dont 6,4 M€  (hors CAS « Pensions »), de la masse salariale, entre 2015 et 2016. Les prestations sociales enregistrent un repli en 2016 de 0,6 M€ (par rapport à 2015) et de 0,8 M€ par rapport à la LFI suite aux réformes sur le capital-décès et sur le remboursement transports. Le montant des prestations relatives à l’allocation d’aide au retour à l’emploi (ARE) a été de 0,24 M€ et a concerné 43 agents.
 
@@ -6325,7 +6163,6 @@ L'exécution des crédits de titre 2 hors CAS « Pensions » du programme s'est 
 - une variation à la hausse des mesures générales (1,78 M€) consécutive à la revalorisation du point d'indice au 1er juillet 2016 (2,02 M€). A contrario, l'indemnité dite de garantie individuelle de pouvoir d'achat, prévue par le décret n° 2008-539 du 6 juin 2008, versée à 86 agents du ministère pour un coût de 0,08 M€ représente une moindre dépense de 0,23 M€ par rapport à la LFI,
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - un GVT solde à 2,88 M€, soit 0,36 % de la masse salariale. Le GVT négatif de -9,68 M€ représente l'économie due à l'écart de rémunération entre les agents sortants et entrants du programme. Il représente une diminution de 1,21 % de la masse salariale. Les personnels ont par ailleurs connu une évolution de leur rémunération liée au GVT positif (effet de carrière). Cette évolution du GVT positif s'est élevé à 12,56 M€, représentant 1,6 % de progression de la masse salariale,
 
@@ -6365,7 +6202,6 @@ Le tableau ci-dessus détaille par catégorie les coûts moyens d’entrée et d
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 171 -->
 
 Les mesures catégorielles de 2016 (y compris l'extension en année pleine des mesures intervenues en 2015) s'élèvent à 4,28 M€, hors CAS Pensions. Cette enveloppe a notamment permis de financer, au titre des mesures statutaires, la mise en œuvre pour les fonctionnaires de la catégorie B du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (protocole PPCR), ainsi que la deuxième revalorisation de l’indemnité mensuelle de technicité (IMT) à compter du 1er mars 2016, prévue par l’accord majoritaire d’accompagnement social et financier du 2 mars 2015 et l’arrêté du 27 mai 2015.
 
@@ -6412,7 +6248,6 @@ Le téléservice a été mis en production au profit des agents douaniers en mai
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### GUICHET UNIQUE NATIONAL DU DÉDOUANEMENT (GUN)
 
@@ -6465,7 +6300,6 @@ Depuis novembre 2016, une nouvelle architecture technique de ce projet est mise 
 Le Conseil restreint de défense et de sécurité nationale du 13 décembre 2010, consacré à la lutte contre le terrorisme, a décidé de doter la France d’une plate-forme interministérielle (Intérieur, Douane, Défense et Transports) d’exploitation des données des passagers aériens. Une mission interministérielle placée sous l’autorité du Premier ministre a été constituée en 2011 afin de piloter ce projet. La DGDDI est chargée d’assurer le portage administratif et financier du projet.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 173 -->
 
 La démarche française s’inscrit dans le cadre de la directive adoptée en avril 2016, relative à la création d’unités d’informations passagers (UIP) dans les États membres pour la collecte, le traitement, l’analyse et l’échange de données des dossiers passagers (données API et PNR), en vue de la prévention, la détection, l’investigation et la poursuite des infractions terroristes et celles relatives à la grande criminalité (trafic de stupéfiants, mouvements financiers, criminalité organisée, etc.).
 
@@ -6514,7 +6348,6 @@ Pour l’année 2016, les dépenses hors masse salariale relatives au projet « 
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 Le décalage important entre les AE et les CP de 2016 relève essentiellement d’un engagement tardif de deux bons de commande, respectivement d’un montant d’environ 4M€ (novembre et décembre 2016). Les CP seront rapidement consommés sur le début de l’année 2017.
 
@@ -6555,7 +6388,6 @@ Dans le cadre de son projet stratégique Douane (PSD) 2018, la direction génér
 La création du service à compétence nationale SARC (service national d’analyse de risque et de ciblage) a été entérinée par arrêté du 29 février 2016 et le service est pleinement opérationnel depuis le 1 er septembre 2016.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 175 -->
 
 Le SARC est chargé de la production de l’intégralité des analyses de risque et des études à vocation opérationnelle portant sur l’avant-dédouanement, le dédouanement et la fiscalité et de l’orientation des contrôles ex post et fiscaux à réaliser.
 
@@ -6588,7 +6420,6 @@ Le télérèglement représente désormais 20 % des moyens de paiement traités 
 Au regard de la pluralité des droits et taxes perçus par la DGDDI et des différents publics de redevables concernés, à compter du 1er avril 2014, le télépaiement par carte bancaire a été ouvert à destination des redevables de la taxe spéciale sur les véhicules routiers (TSVR) pour lesquels les montants à acquitter sont inférieurs à 1 500 €. Le télé-paiement par carte bancaire a été étendu en 2016 au secteur des contributions indirectes. Par ailleurs, la DGDDI continue à étoffer son parc de terminaux carte bancaire disponibles auprès des brigades, des bureaux et des postes comptables. En 2016, le paiement par carte bancaire a représenté plus de 3 % des moyens de paiement.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -6632,7 +6463,6 @@ Le ratio 2016 s’établit à 833 €. Il est en légère diminution au regard d
 L’écart avec la prévision en LFI provient d’une sous-estimation des effectifs affectés aux équipes support.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 177 -->
 
 #### AUTRES COÛTS SYNTHÉTIQUES
 
@@ -6653,7 +6483,6 @@ Malgré le PLAT, les dépenses d’investissement ressortent plus basses qu’en
 La consommation des crédits de fonctionnement affiche une légère hausse par rapport à l’exécution 2015 (+1,12 % soit 1,9 M€). Elle est en revanche nettement inférieure à la LFI (-9,6 %), à cause du changement d’imputation des crédits PLAT entre la budgétisation, uniquement en titre 3 et son exécution à hauteur de 7,5 M€ en crédits de paiement qui s’est répartie entre investissement et fonctionnement.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p178-t113 pages=178 -->
 | Dépenses de fonctionnement/Crédits de paiement | Exécution 2015 | LFI 2016 | Exécution 2016 | Ecart Exécution 2016-LFI 2016 | Ecart Exécution 2016-Exécution 2015 |
@@ -6696,7 +6525,6 @@ La consommation des crédits de fonctionnement affiche une légère hausse par r
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 179 -->
 
 <!-- tableau id=p179-t161 pages=179 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -6732,7 +6560,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -6743,7 +6570,6 @@ La forte augmentation enregistrée par rapport à fin 2015 (81,2 M€) correspon
 Le solde (4,74 M€) représente les restes à payer sur des marchés afférents à des dépenses diverses de fonctionnement (baux et marchés pluriannuels notamment).
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 181 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -6775,7 +6601,6 @@ Les effectifs correspondant à cette action sont ceux des brigades de surveillan
 L’écart entre les effectifs prévus en LFI et l’exécution s’explique par les recrutements réalisés au titre du renforcement de la lutte contre le terrorisme. Avant de rejoindre leur affectation définitive en surveillance, les nouveaux agents ont suivi une formation initiale comptabilisée sur l’action 06.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -6826,7 +6651,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 01 couv
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 183 -->
 
 #### Moyens de la surveillance terrestre (1,98 M€ en AE et 1,94 M€ en CP)
 
@@ -6870,7 +6694,6 @@ En matière de sûreté, la DGDDI audite et supervise les opérateurs privés ch
 En mer, la DGDDI exploite un dispositif aéronaval qui concourt à la lutte contre la fraude douanière dans le cadre de missions de surveillance générale et de contrôle de navires et aux autres missions de l’État en mer, principalement de police des pêches, détection de pollutions du milieu marin, sauvetage et assistance en mer. Elle est associée au dispositif de sûreté maritime et de lutte contre le terrorisme maritime et participe aux opérations de contrôle de l’immigration menées sous l’égide de l’agence européenne FRONTEX.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p184-t158 pages=184 -->
 - **Titre** : EFFECTIFS
@@ -6917,7 +6740,6 @@ Les crédits de fonctionnement utilisés dans le cadre de l’action n° 03 couv
 -des dépenses relatives aux missions opérationnelles (c’est-à-dire les dépenses liées aux équipements de la branche de la surveillance, les frais de fonctionnement des parcs naval et aérien, les frais de déplacement, le parc automobile, les frais de téléphonie et les dépenses informatiques) pour un montant de 30,21 M€ en AE et 27,23 M€ en CP. Au sein de ce montant, les dépenses de fonctionnement dédiées au projet PNR s’élèvent à 3,47 M€ en AE et 2,15 M€ en CP et correspondent à l’assistance à maîtrise d’ouvrage du projet.
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 185 -->
 
 <!-- tableau id=p185-t150 pages=185 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6967,7 +6789,6 @@ Les deux opérations annoncées dans le PAP 2016 sont maintenues mais ont pris d
 Par ailleurs, d’autres sites abritant des services relevant de l’action n° 03 ont fait l’objet de travaux : il s’agit des locaux des brigades de surveillance du Havre, Porto Vecchio, Royan, Lorient et La Rochelle.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Domaine informatique (10,13 M€ AE et 1,35 M€ en CP)
 
@@ -7012,7 +6833,6 @@ Les effectifs correspondant à cette action sont ceux des services et acteurs en
 <!-- /tableau -->
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 187 -->
 
 <!-- tableau id=p187-t139 pages=187 -->
 - **Titre** : L’exécution retraitée des dépenses de fonctionnement de l’action n° 04 est la suivante :
@@ -7063,7 +6883,6 @@ Enfin, des développements informatiques ont été réalisés relatifs à :
 - La mise en œuvre du nouveau code des douanes de l’Union : les développements informatiques induits par la mise en place du code de l’Union ont été conduits en 2016 avec, notamment, la prise en compte du dédouanement centralisé national dans les applications.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - L’évolution de l’ergonomie du référentiel intégré tarifaire automatisé (RITA) afin de répondre aux demandes des primo-opérateurs et aux besoins des professionnels en matière de réglementation douanière. En 2016, l’encyclopédie tarifaire a été modernisée pour proposer à l’utilisateur un service rénové de consultation de la nomenclature et de son historique et un nouveau service de recherche par mot clé. Les travaux se poursuivront en 2017 afin de fournir un service d’estimation des droits et taxes et de moderniser le cœur de l’application.
 
@@ -7099,7 +6918,6 @@ Sont enfin recensées dans l’action n° 05 les subventions aux débitants de t
 Les effectifs correspondant à cette action sont ceux des services liés à la fiscalité douanière, énergétique et environnementale (services de contributions indirectes ; pôle fiscalité, bureaux, etc.).
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 189 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7154,7 +6972,6 @@ Les investissements informatiques réalisés sur l’action n°05 représentent 
 - SIDECAR-WEB pour la dématérialisation des demandes de remboursement de taxe intérieure de consommation sur les produits énergétiques (TICPE) déposées par les transporteurs routiers de marchandises et de voyageurs. La téléprocédure a été ouverte aux opérateurs en février 2016 et des ajouts fonctionnels ont été réalisés fin 2016 ;
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 - Le nouveau casier viticole informatisé (nCVI) consacré à la gestion de la production viti-vinicole française réglementée par l’Union européenne. L’année 2016 a permis de mettre en production les modules concernant la gestion des parcelles. L’interconnexion avec les systèmes d’information partenaires (France AgriMer et le Comité Interprofessionnel du Vin de Champagne) sera finalisée en 2017 et le recours obligatoire aux téléprocédures par les opérateurs est prévu au 1er janvier 2020. Le budget consacré au nCVI s’élève à 0,15 M€ en AE et 0,13 M€ en CP ;
 
@@ -7193,7 +7010,6 @@ Le dispositif est fermé à tout nouveau bénéficiaire et ne consiste plus qu�
 Le troisième contrat d’avenir, signé entre l’État et les représentants des buralistes le 23 septembre 2011, se traduit par un maintien et un aménagement des dispositifs d’aide au profit des buralistes les plus en difficulté.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 191 -->
 
 Ces versements sont constitués par :
 
@@ -7226,7 +7042,6 @@ Auparavant totalement alimenté par les crédits du programme, le RAVGDT est fin
 Cette modification du dispositif de financement du RAVGDT a entraîné une diminution de la part versée par le programme 302 d’environ 68,5 %.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p192-t162 pages=192 -->
 - **Titre** : ACTION N° 06 Soutien des services opérationnels
@@ -7275,7 +7090,6 @@ Les effectifs correspondant à cette action sont ceux des services impliqués da
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 193 -->
 
 Les crédits de fonctionnement utilisés dans le cadre de l’action n° 06 couvrent :
 
@@ -7324,7 +7138,6 @@ Les dépenses immobilières relevant de l'action n°6 visent principalement à l
 - création d’un centre d’expertise à l’Isle d’Abeau.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Facilitation et sécurisation des échanges Programme n° 302 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### 2) Les investissements informatiques (6,2 M€ en AE et 3,8 M€ en CP)
 
@@ -7361,7 +7174,6 @@ Poursuite des développements sur le système d’information décisionnel douan
 Les évolutions les plus significatives en 2016 concernent le quartier fiscalité avec la prise en compte des évolutions liées à la nouvelle application CIEL, la refonte des données viticoles (en lien avec le nouveau casier viticole informatisé) et les cadrages et spécifications pour l’intégration en 2017 des produits énergétiques et de la détaxe électronique. Le budget est de 0,4 M€ en AE et 0,3 M€ en CP.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Facilitation et sécurisation des échanges Programme n° 302 195 -->
 
 Le dataminig au service de la lutte contre la fraude
 
@@ -7398,7 +7210,6 @@ Les consommations de crédits de titre 6 de l’action n°06 représentent des t
 - autres subventions (0,05 M€ en AE et 0,03 M€ en CP).
 
 <!-- p. 197 -->
-<!-- entete-page: PROGRAMME 309 -->
 
 # Entretien des bâtiments de l'État
 
@@ -7414,7 +7225,6 @@ Les consommations de crédits de titre 6 de l’action n°06 représentent des t
 <!-- /sommaire -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Entretien des bâtiments de l'État Programme n° 309 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7437,7 +7247,6 @@ La DIE s’assure du respect des grandes orientations du programme définies ann
 Le programme 309 est supprimé au 31 décembre 2016. Les dépenses relatives à l'entretien du propriétaire seront supportées dès 2017 par le compte spécial d'affectation « Gestion du patrimoine immobilier de l’État ».
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Entretien des bâtiments de l'État Programme n° 309 199 -->
 
 #### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7446,7 +7255,6 @@ Le programme 309 est supprimé au 31 décembre 2016. Les dépenses relatives à 
 #### INDICATEUR 1.1 Taux de couverture des opérations d'entretien lourd à caractère réglementaire ou préventif
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Entretien des bâtiments de l'État Programme n° 309 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7475,7 +7283,6 @@ Le taux de couverture de la part réglementaire préventive pour l'entretien lou
 La part des dépenses des contrôles réglementaires et des audits et expertises dans la consommation 2016 est restée stable par rapport à 2015 (respectivement 13 % en 2016 contre 12,5 % en 2015, et 2,5 % en 2016 et 2015) et la part des dépenses de maintenance préventive a moins diminué que prévu, alors que celle des dépenses des opérations correctives a baissé au profit des travaux lourds. Les RBOP ont privilégié le maintien d’un niveau important de travaux préventifs, en exécutant les travaux correctifs absolument nécessaires et en repoussant d'autres opérations moins prioritaires.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Entretien des bâtiments de l'État Programme n° 309 201 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7526,7 +7333,6 @@ La part des dépenses des contrôles réglementaires et des audits et expertises
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Entretien des bâtiments de l'État Programme n° 309 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7569,7 +7375,6 @@ La part des dépenses des contrôles réglementaires et des audits et expertises
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Entretien des bâtiments de l'État Programme n° 309 203 -->
 
 <!-- tableau id=p203-t237 pages=203 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7603,7 +7408,6 @@ La part des dépenses des contrôles réglementaires et des audits et expertises
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Entretien des bâtiments de l'État Programme n° 309 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7644,7 +7448,6 @@ La part des dépenses des contrôles réglementaires et des audits et expertises
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Entretien des bâtiments de l'État Programme n° 309 205 -->
 
 <!-- tableau id=p205-t138 pages=205 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -7672,7 +7475,6 @@ La part des dépenses des contrôles réglementaires et des audits et expertises
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Entretien des bâtiments de l'État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -7721,7 +7523,6 @@ La consommation des crédits s’élève à 125,7 M€ en AE, soit 70 % de la re
 Le taux d’exécution en AE (70 %) est en concordance avec la prévision du responsable de programme dans le PAP 2016 et reste dans la moyenne générale constatée sur le programme 309 depuis sa création (70 %).
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Entretien des bâtiments de l'État Programme n° 309 207 -->
 
 Le taux d’utilisation (affectation + engagement) des AE est de 94 %.
 
@@ -7758,7 +7559,6 @@ En 2016, le montant total encaissé au titre des recettes de fonds de concours (
 La consommation des fonds de concours en 2016 est de 2 345 645 € en AE et 1 894 721 € en CP.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Entretien des bâtiments de l'État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p208-t150 pages=208 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -7791,7 +7591,6 @@ En fin de gestion, les opérations suivantes ont été passées :
 En fin d'exercice le montant de la réserve est nul en AE et de 2 777 278 € en CP.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Entretien des bâtiments de l'État Programme n° 309 209 -->
 
 <!-- tableau id=p209-t161 pages=209 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -7827,7 +7626,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Entretien des bâtiments de l'État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -7850,7 +7648,6 @@ Si on considère qu’environ 88 % des restes à payer au 31 décembre 2016 donn
 Parmi les opérations de travaux lourds entamées en 2016 ou antérieurement et restant à couvrir par des paiements en 2017, on peut citer : 1,6 M€ de CP pour des opérations de restauration de la préfecture du Doubs, 2,5 M€ pour le désamiantage et le réaménagement du centre des finances publiques de Cergy, 1,6 M€ pour la rénovation énergétique de l’Hôtel des Finances de Lyon, et 1,2 M€ pour la restauration des façades et des couvertures de l'hôtel Bourvallais (ministère de la justice) et des décors de la salle Peyronnet.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Entretien des bâtiments de l'État Programme n° 309 211 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -7899,7 +7696,6 @@ Cette orientation a pour but d'optimiser le coût de l'entretien propriétaire, 
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Entretien des bâtiments de l'État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7945,7 +7741,6 @@ Ces dépenses concernent donc principalement des études préalables à des opé
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Entretien des bâtiments de l'État Programme n° 309 213 -->
 
 <!-- tableau id=p213-t150 pages=213 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -7997,7 +7792,6 @@ Les dépenses en AE portant sur la maintenance préventive (19 % de la ressource
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Entretien des bâtiments de l'État Programme n° 309 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Dépenses de fonctionnement et d’investissement
 
@@ -8045,7 +7839,6 @@ Plusieurs raisons sont à l'origine de cette baisse :
 - le report de dépenses urgentes effectuées sur la maintenance corrective (action 05).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Entretien des bâtiments de l'État Programme n° 309 215 -->
 
 <!-- tableau id=p215-t150 pages=215 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8059,7 +7852,6 @@ Plusieurs raisons sont à l'origine de cette baisse :
 La consommation négative en AE correspond à des retraits d’engagements d’années antérieures.
 
 <!-- p. 217 -->
-<!-- entete-page: PROGRAMME 148 -->
 
 # Fonction publique
 
@@ -8076,7 +7868,6 @@ La consommation négative en AE correspond à des retraits d’engagements d’a
 <!-- /sommaire -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8105,7 +7896,6 @@ Les moyens financiers alloués portent en effet uniquement, dans leur dimension 
 - l’apprentissage.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Fonction publique Programme n° 148 219 -->
 
 S’agissant de la formation des fonctionnaires, les crédits portés par le programme correspondent essentiellement aux subventions pour charge de service public versées aux opérateurs en charge de la formation initiale des futurs cadres supérieurs de l’État - l’École nationale d’administration (ENA) – ainsi que des futurs attachés d’administration formés dans les instituts régionaux d’administration (IRA). Une part des crédits est, par ailleurs, consacrée à la formation continue des agents afin de favoriser, notamment via l’échelon interministériel déconcentré, le développement des politiques de professionnalisation selon une logique de « métiers ». S’agissant des crédits couvrant les dépenses de l’action sociale interministérielle, ils s’articulent autour de dispositifs permettant de financer :
 
@@ -8130,7 +7920,6 @@ La DGAFP a, en 2016, conduit des chantiers de grande envergure pour mieux répon
 Le protocole « parcours professionnels, carrières et rémunérations », traduit la priorité du gouvernement d’améliorer la situation des agents et de moderniser la fonction publique de carrière, en prévoyant notamment la rénovation des carrières et la revalorisation des grilles de rémunérations des agents de toutes les catégories, dans les trois versants de la fonction publique. Ainsi, au 1er janvier 2016, a débuté la première phase de revalorisation au bénéfice des agents de catégorie B et des agents de catégorie A relevant des filières paramédicale et sociale. Près de770 000 fonctionnaires ont été concernés par ces mesures qui s’échelonneront entre 2016 et 2018 ou entre 2016 et 2019 selon les corps. Au 1er janvier 2017, débute la seconde phase de revalorisation concernant l’ensemble des corps et cadres d’emplois de catégorie C, les corps et cadres d’emplois de catégorie A ne relevant pas de la filière sociale et paramédicale et les personnels sous statuts spéciaux. L’application du protocole PPCR, qui produira des effets jusqu’en 2020, fixe également pour priorité le rééquilibrage progressif des éléments de rémunération au profit de la rémunération indiciaire (décret n°2016-588 du 11 mai 2016).
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Fonction publique Programme n° 148 RAPPORT ANNUEL DE PERFORMANCES PLR 2016 -->
 
 #### 2) La simplification de l’architecture statutaire et du paysage indemnitaire
 
@@ -8157,7 +7946,6 @@ Parmi les actions en matière de lutte contre les discriminations dans la foncti
 - renforcement de la professionnalisation de la fonction de recrutement dans la fonction publique.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2016 RAPPORT ANNUEL DE PERFORMANCES Fonction publique Programme n° 148 221 -->
 
 Enfin, la DGAFP a été mobilisée pour accompagner les ministères dans leur démarche d’obtention du label Diversité : aide à la constitution de leur équipe projet, définition des périmètre et champ labellisables et mobilisation de tous les services autour de ce projet fédérateur et porteur de valeurs.
 
@@ -8196,7 +7984,6 @@ INDICATEUR 1.2 Nombre de corps de fonctionnaires relevant de l'Etat ou des étab
 #### INDICATEUR 3.2 Taux de pénétration des prestations CESU garde d'enfant
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8226,7 +8013,6 @@ Concernant les données mentionnées ci-dessus, les précisions suivantes doiven
 - la notion d’« agents de catégorie B de la filière administrative » cible principalement les corps des secrétaires administratifs. L’ensemble des quelques 56 000 agents relevant de ces corps ont intégré le nouveau dispositif au 1er janvier 2016, - la notion d’« agents de catégorie C de la filière administrative » fait essentiellement référence aux corps d’adjoints administratifs. L’ensemble des quelques 172 665 agents relevant de ces corps ont intégré le nouveau dispositif au 1er janvier 2016, - sur la filière sociale, sont ici concernés les corps des assistants et conseillers techniques de service social, soit 4 420 agents qui ont intégré le nouveau dispositif au 1er janvier 2016. A noter que pour les trois « catégories » mentionnées supra, des corps homologues mais non recensés à ce stade existent. Ils ne sont pas pris en compte dans les chiffres figurant dans le tableau. Sur la filière technique, l’ensemble des corps techniques devra avoir adhéré au plus tard au 1 er janvier 2019. En 2016, ce sont plus de 12 600 agents relevant des corps des adjoints techniques qui ont adhéré au RIFSEEP, ainsi que de nombreux corps ministériels (techniciens d’art relevant du ministère de la culture, ingénieurs et techniciens d’études et de fabrications du ministère de la défense,…) représentant près de 17 200 agents. Les adhésions de l’ensemble des autres corps techniques sont planifiées d’ici au 1 er janvier 2019 mais leurs effectifs n’étant à ce jour pas connus précisément, l’indicateur ne peut être complété à ce stade.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 223 -->
 
 #### INDICATEUR 1.2
 
@@ -8265,7 +8051,6 @@ Enfin, l’arrêté du 27 décembre 2016 pris en application du décret portant 
 - 1er juillet 2017 et 1er septembre 2017 : 79 corps et emplois, - 1er janvier 2018 : 17 corps et emplois, - 1er janvier 2019 : 13 corps et emplois.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### Indicateur 1.2 Nombre de corps de fonctionnaires relevant de l’État ou des établissements publics administratifs concernés par des mesures de fusion ou de mise en extinction ou par un alignement sur des dispositions statutaires communes :
 
@@ -8299,7 +8084,6 @@ Commentaires techniques
 Source des données : IRA, ENA Mode de calcul : pour les IRA, la méthode retenue consiste à identifier, à partir du compte financier des établissements, les charges directement imputables aux deux principales missions des établissements (formation initiale et formation continue) ainsi que celles afférentes au recrutement de l’élève suite à la déconcentration des concours et à ventiler les charges indirectes ou destination support (amortissement compris) au prorata de la répartition primaire des charges directes des deux destinations. Il s’agit donc d’un coût complet. Les éléments de rémunération des élèves représentent une part prépondérante de ce coût complet, dont l’évolution est étroitement corrélée aux mesures salariales et sociales à caractère général ainsi qu’à la variation du nombre d’élèves recrutés et formés. En ce qui concerne l’ENA, la méthode d’élaboration de l’indicateur a évolué vers un coût complet depuis 2010 avec l’intégration des charges indirectes dans la formule de calcul, conformément à l’annexe 6 de la circulaire de la direction du budget du 15 mars 2010 visant à harmoniser les méthodes de calcul des coûts de formation. Pour l’essentiel, il s’agit d’un coût complet qui consiste, à partir des comptes financiers des opérateurs, à identifier les charges directement imputables à la formation initiale des élèves avec deux composantes : la rémunération des élèves et la scolarité comprenant les stages et les enseignements ainsi que des missions périphériques afférentes au recrutement de l’élève, puis à ventiler les charges indirectes, notamment supports, au prorata de la répartition des charges directes précitées.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 225 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8318,7 +8102,6 @@ La mise en œuvre de la GBCP a permis d’obtenir une lecture plus fine des dép
 - d’autre part, il agrège de nombreuses dépenses avec un champ très large allant du coût direct d’un élève aux frais de fonctionnement liés à l’organisation des concours. Ce dernier point constitue une disparité importante par rapport à d’autres écoles de service public et rend toutes comparaisons complexes.
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2016 -->
 
 #### OBJECTIF N° 3
 
@@ -8363,12 +8146,10 @@ Le ratio 2016 est supérieur à celui de la réalisation 2015 ainsi qu’à celu
 La réalisation 2016 est en légère diminution par rapport à celle de 2015, en raison d’une baisse du nombre de bénéficiaires plus importante que prévue résultant de l’impact, prolongé en 2016, de la modification des conditions d’attribution intervenue depuis le 1er janvier 2014 (suppression de la tranche d’aide à 220 €). Cette baisse n’a pas été compensée par les nouvelles mesures instaurées à compter du 1 er janvier 2015 (création d’une tranche à 265 € sans plafond de ressources pour les familles monoparentales et d’un barème spécifique aux agents ultra-marins) qui ont connu une montée en charge plus progressive que prévu.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2016 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 227 -->
 
 Il convient de préciser que l’indicateur « taux de pénétration des prestations CESU garde d’enfant » est supprimé à compter de 2017. Compte tenu d’une trajectoire de performance plate et d’une réalisation proche de la cible, son maintien est en effet apparu inutile. Un nouvel indicateur est introduit en 2017 : « coût moyen annuel de réservation d’une place en crèche ». Il s’agit de s’assurer que ce coût moyen est maîtrisé sur la durée voire en diminution en fonction des conditions de réservation obtenues par l’administration auprès de prestataires extérieurs.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8409,7 +8190,6 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 229 -->
 
 #### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8440,7 +8220,6 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p230-t237 pages=230 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8480,7 +8259,6 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2016 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 231 -->
 
 #### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8522,7 +8300,6 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2016 -->
 
 <!-- tableau id=p232-t138 pages=232 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS
@@ -8551,7 +8328,6 @@ Il convient de préciser que l’indicateur « taux de pénétration des prestat
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 233 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8601,7 +8377,6 @@ Les mouvements réglementaires ayant affecté les crédits votés en loi de fina
 - le décret n° 2016-1652 du 2 décembre 2016 portant ouverture et annulation de crédits à titre d'avance a annulé 0,08 M€ sur les crédits de titre 2 et 15,9 M€ en AE et 9,4 M€ en CP en hors titre 2. Cette annulation est permise par une sous-consommation des crédits hors titre 2 alloués en faveur de l’action sociale interministérielle et une sous-consommation des crédits de titre 2 sur les indemnités de formation.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -8646,7 +8421,6 @@ En fin de gestion, sur les crédits HT2, 15 455 608 € en AE et 5 522 697 € e
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 235 -->
 
 <!-- tableau id=p235-t141 pages=235 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -8701,7 +8475,6 @@ Les crédits de titre 2 du programme 148 correspondent à la formation intermini
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p236-t161 pages=236 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8737,7 +8510,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2016 + reports 2015 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 237 -->
 
 #### ANALYSE DES RÉSULTATS
 
@@ -8764,7 +8536,6 @@ Les engagements non couverts par des paiements au 31 décembre 2016 sont évalu�
 - 0,49 M€ pour la communication, les colloques, les étude et les dépenses informatiques.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### JUSTIFICATION PAR ACTION
 
@@ -8813,7 +8584,6 @@ La dotation consacrée à la formation interministérielle des fonctionnaires a 
 - l'organisation des concours d’entrée aux IRA pour 0,9 M€ en AE et 0,13 M€ en CP. L’engagement des dépenses liées à l’organisation de ces concours intervient sur deux années ;
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 239 -->
 
 - les actions de formation interministérielle :
 
@@ -8848,7 +8618,6 @@ NB : À ce montant, il convient de rajouter 0,37 M€ en AE et en CP comptabilis
 Ces dépenses ont été comptabilisées à tort en investissement, il s'agit de dépenses de fonctionnement qui concernent la communication et l'informatique,
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 <!-- tableau id=p240-t150 pages=240 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8886,7 +8655,6 @@ FORMATION INTERMINISTERIELLE / ALLOCATIONS POUR LA DIVERSITE DANS LA FONCTION PU
 Ces allocations constituent une part importante des actions menées en faveur de la promotion de l’égalité des chances dans la fonction publique en apportant une aide aux étudiants (certains par ailleurs admis en CPI) et aux demandeurs d’emploi, sous conditions de ressources, pour la préparation aux concours de catégorie A ou B. Leur versement est également conditionné à des critères d’assiduité des candidats dans leur préparation au concours. La réalisation est en deçà de la prévision du fait du nombre de bénéficiaires attendus, notamment en classe de CPI, inférieur aux prévisions.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 241 -->
 
 <!-- tableau id=p241-t162 pages=241 -->
 - **Titre** : ACTION N° 02 Action sociale interministérielle
@@ -8927,7 +8695,6 @@ Afin de faciliter la conciliation entre vie professionnelle et vie familiale, l�
 Le barème d’attribution tient compte du revenu fiscal de référence et du nombre de parts fiscales du foyer de l’agent. Il comprend deux tranches d’aides dont le plafond, pour douze mois de droits, a été revalorisé en 2014 à 400 € et 700 €. Pour les agents en situation monoparentale, l’aide est délivrée sans plafond de ressources et son montant, en année pleine, est de 265 €, 480 € ou 840 €. Un barème spécifique à destination des agents affectés dans les départements d’outre-mer (DOM), jusqu’ici, dans les faits, largement exclus du bénéfice de la prestation, a été mis en place à compter de 2015.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 La consommation en AE et en CP (34,5 M€, correspondant à 68 000 ouvertures de droits) en 2016 est inférieure à la dotation initiale et à la réalisation 2015. Elle s’inscrit dans la baisse de la dépense observée depuis 2014, qui résulte de la modification des conditions d’attribution en 2014 (suppression de la tranche d’aide à 220 €) ainsi que d’une montée en charge plus progressive que prévu des nouvelles mesures instaurées à compter du 1er janvier 2015 pour les familles monoparentales et pour les agents ultra-marins.
 
@@ -8960,7 +8727,6 @@ Les crédits dédiés aux projets d’action sociale interministérielle déconc
 La dépense 2016 est conforme à la LFI.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 243 -->
 
 NB : il convient d’ajouter à la consommation au titre de ce dispositif 0,4 M€ en AE et en CP imputés à tort en dépenses d’intervention. Au total, la prestation a généré une dépense de 3,6 M€ en AE et 3,5 M€ en CP.
 
@@ -9002,7 +8768,6 @@ NB : il convient d’ajouter à la consommation au titre de ce dispositif 0,2 M�
 <!-- /tableau -->
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLR 2016 -->
 
 #### Restauration Prévision LFI : 6,5 M€ en AE et 8,6 M€ en CP Réalisé : 3,5 M€ en AE et 3,4 M€ en CP
 
@@ -9046,7 +8811,6 @@ Dans le cadre de la politique de prévention et d’accompagnement du risque dé
 Les crédits versés en 2012 à la CNAV (10 M€ en AE et en CP), gestionnaire pour le compte de l’État du dispositif, ont permis de couvrir la dépense 2016 (aucune dotation n’avait été demandée).
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2016 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 245 -->
 
 <!-- tableau id=p245-t193 pages=245 -->
 - **Titre** : ACTION N° 03 Apprentissage
@@ -9064,7 +8828,6 @@ Aucune dépense directe n'a été réalisée sur cette action. Les crédits vot�
 Ce transfert correspond à la prise en charge à hauteur de 50 % des frais de rémunération, pour les 4 premiers mois de l’année 2016, et 50 % des coûts de formation de 2016. Il ne s’est pas révélé nécessaire en fin de gestion de réaliser un nouveau décret de transfert.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Fonction publique Programme n° 148 OPÉRATEURS PLR 2016 -->
 
 ## OPÉRATEURS
 
@@ -9095,7 +8858,6 @@ L’écart entre les subventions pour charges de services public et le montant r
 (1) La réalisation 2015 reprend la présentation du RAP 2015. (2) Emplois des opérateurs inclus dans le plafond d'emplois du ministère. (3) La prévision 2016 fait référence aux plafonds votés en Loi de finances initiale 2016 ou, le cas échéant, en Loi de finances rectificative 2016.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Fonction publique Programme n° 148 247 -->
 
 <!-- tableau id=p247-t138 pages=247 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -9118,7 +8880,6 @@ Prévision Réalisation
 Schéma d’emplois 2016 en ETP
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Fonction publique Programme n° 148 OPÉRATEURS PLR 2016 -->
 
 #### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -9156,7 +8917,6 @@ L’école a poursuivi un travail approfondi de ses métiers afin de dégager de
 <!-- /tableau -->
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Fonction publique Programme n° 148 249 -->
 
 #### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -9223,7 +8983,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Fonction publique Programme n° 148 OPÉRATEURS PLR 2016 -->
 
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
@@ -9274,7 +9033,6 @@ Le passage en GBCP a permis à l’école, en 2016, de réaliser un important tr
 Les charges de fonctionnement sont en diminution de 1 819 K€ du fait des efforts de gestion notamment sur les dépenses logistiques (fluides, etc.), les déplacements, mais également sur les dépenses pédagogiques, avec la négociation et la diminution des prestations de formation au bénéfice des intervenants nommés (charges de rémunération).
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Fonction publique Programme n° 148 251 -->
 
 <!-- tableau id=p251-t164 pages=251 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9329,7 +9087,6 @@ Les chiffres relatifs à l’abondement de la trésorerie du compte financier 20
 Pour l’année 2016, le schéma d’emplois de l’école constate 472 ETPT sous plafond (92, % des autorisations ETPT / 514) et 479 ETP (93 % des autorisations ETP / 514) pour des charges de personnel de 27 686 661 €. Auxquels s’ajoutent 16 ETPT de personnels hors plafond (conventions de recettes, contrats d’insertion, apprentis) pour une masse salariale de 417 030 €. Le périmètre budgétaire est porté à 488 ETPT couvrant les élèves, les stagiaires des cycles préparatoires et le personnel permanent pour une masse salariale de 28 103 691 €. Il faut ajouter également, les charges de rémunération des intervenants (2 200 817 €), le chômage versé (112 388 €), les gratifications des stagiaires (33 310 €) et les compléments indemnitaires des MAD gratuites (31 233 €). Les charges de personnel sont impactées par la baisse d’activité avec une diminution des dépenses d’intervenants (cette diminution s’explique par le report des actions de formation sur l’exercice 2017), une moindre prise en charge du nombre de stagiaires des cycles préparatoires et des reports de scolarité.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Fonction publique Programme n° 148 OPÉRATEURS PLR 2016 -->
 
 #### Instituts régionaux d'administration
 
@@ -9355,7 +9112,6 @@ Les IRA se sont enfin vus confortés en tant qu’opérateurs de la fonction RH 
 Le montant des subventions pour charges de service public allouées aux instituts régionaux d’administration en 2016 correspond au montant des crédits figurant en LFI minoré de la mise en réserve (38,338 M€), abondé de 0.5 M€ en fin de gestion 2016 en lien avec l’élaboration du schéma directeur des politiques de formation et la politique de ressources humaines dans la fonction publique. Cet abondement de 0.5 M€, encaissé début janvier 2017 par chacun des instituts, ne figure donc pas dans les comptes financiers de l’exercice 2016 des établissements.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Fonction publique Programme n° 148 253 -->
 
 #### COMPTE FINANCIER 2016 DE L’OPÉRATEUR
 
@@ -9416,7 +9172,6 @@ Avertissement
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Fonction publique Programme n° 148 OPÉRATEURS PLR 2016 -->
 
 La destination « formation initiale » couvre l’ensemble des moyens humains et budgétaires permettant d’assurer le recrutement, y compris le fonctionnement des classes préparatoires intégrées (CPI), et la formation initiale des futurs attachés d’administration de l’État. Celle-ci est constituée à 94.3 % de charges de personnel du fait du poids de la rémunération des élèves-attachés durant leur formation.
 
@@ -9462,7 +9217,6 @@ Solde budgétaire (déficit)       (D2 = B - C) 1 133 520
 (1) Voté ou soumis à l’approbation du conseil d’administration ou soumis à certification du commissaire aux comptes
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2016 OPÉRATEURS Fonction publique Programme n° 148 255 -->
 
 <!-- tableau id=p255-t150 pages=255 -->
 - **Titre** : ÉQUILIBRE FINANCIER

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2009
 
@@ -97,7 +96,6 @@ Le rapport annuel de performances de chaque programme qui regroupe - Le bilan st
 # MISSION
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2009 Agriculture, pêche, alimentation, forêt et affaires rurales Mission 7 -->
 
 ### MISSION
 
@@ -108,7 +106,6 @@ Bilan de la première année de la programmation pluriannuelle 8
 Récapitulation des crédits et des emplois 10
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Agriculture, pêche, alimentation, forêt et affaires rurales Mission BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE PLR 2009 -->
 
 ## BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -119,12 +116,10 @@ Récapitulation des crédits et des emplois 10
 2009 constituait la première année de la programmation pluriannuelle 2009-2011 du ministère de l’alimentation, de l’agriculture et de la pêche (MAAP). Ce nouveau cadre budgétaire – qui vise à donner davantage de visibilité sur les dépenses publiques et les objectifs qu’elles servent – était adossé à des réformes ambitieuses issues de la révision générale des politiques publiques (RGPP). Ces réformes placent aujourd’hui les services du MAAP dans une configuration qui les rend aptes à mieux assurer leurs missions et à faire face aux nouveaux enjeux de l’alimentation et de l’agriculture. La cohérence de l’architecture budgétaire du ministère s’est trouvée renforcée du fait de la fusion des anciens programmes 154 « Gestion durable de l’agriculture, de la pêche et développement rural » et 227 « Valorisation des produits, orientation et régulation des marchés » en un nouveau programme 154 « Économie et développement durable de l’agriculture, de la pêche et des territoires » et de l’intégration du programme 206 « Sécurité et qualités sanitaires de l’alimentation » à la mission « Agriculture, pêche, alimentation, forêt et affaires rurales ». Le resserrement de l’administration centrale, la consolidation du pilotage des politiques du ministère au sein d’une direction régionale unique, le développement de l’interministérialité au niveau départemental, le regroupement des établissements publics sous tutelle avec, d’une part, la création de l’Agence de services et de paiement (ASP) et, d’autre part, la fusion des offices d’intervention agricoles au sein de l’établissement national des produits de l’agriculture et de la mer (FranceAgriMer) ont permis de conforter l’action du ministère et d’améliorer le service rendu aux usagers, tout en optimisant les moyens humains et financiers. Il convient de souligner que 99,7 % des autorisations d’engagement et 98,7 % des crédits de paiements ouverts sur le budget du MAAP ont été consommés au cours de l’année 2009. L’année 2009 a également été marquée par de nombreuses crises qui ont touché la quasi-totalité des secteurs qui relèvent des politiques menées par le ministère de l’alimentation, de l’agriculture et de la pêche. Ces évènements, imprévisibles au moment de l’élaboration du budget 2009, ont nécessité la mobilisation de crédits complémentaires, et notamment des ouvertures de crédits en loi de finances rectificative et par décret d’avance. L’agriculture française a notamment connu sa crise la plus grave au cours 30 dernières années avec des revenus en chute de 34%, après une baisse de 20% en 2008. Cette situation exceptionnelle a justifié la mise en œuvre d’un plan d’urgence annoncé par le Président de la République le 27 octobre 2009 à Poligny, qui prévoyait 650 millions d’euros de soutiens budgétaires pour prendre en charge des intérêts d’emprunts, des cotisations sociales et des mesures fiscales ainsi qu’un milliard d’euros de prêts aidés sur 5 ans (prêts de trésorerie, de consolidation et de restructuration). Une partie de ce plan a été financé dès 2009 grâce à l’ouverture en loi de finances rectificative de 110 millions d’euros et un très grand nombre d’agriculteurs a d’ores et déjà pu en bénéficier. La filière sylvicole a également dû faire face aux conséquences du  passage de la tempête Klaus dans les départements du sud-ouest le 24 janvier 2009. Au lendemain de cet évènement climatique, qui a fortement affecté la forêt landaise à peine dix ans après la grande tempête de 1999, l’État s’est immédiatement mobilisé pour mettre en œuvre un plan chablis sur 8 ans incluant des mesures d’urgence, des aides au stockage et au transport du bois, des mesures de reconstitution et de nettoyage des forêts, et le déblocage de 600 M€ de prêts bonifiés pour la filière. En 2009, 76 millions d’euros de crédits de paiement ont été consacrés à ce plan, dont la majorité pour la mesure de stockage et de transport.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2009 BILAN DE LA PREMIÈRE ANNÉE DE LA PROGRAMMATION PLURIANNUELLE Mission Agriculture, pêche, alimentation, forêt et affaires rurales 9 -->
 
 La tempête Klaus a également remis en cause l’équilibre financier du budget 2009 de l’Office National des Forêts (ONF), déjà contraint par la crise économique et financière et le recul de ses recettes d’exploitation du bois. Pour compenser les baisses importantes de ses recettes « bois », l'ONF a engagé un programme vigoureux d'économies sur ses charges externes et mis en place un gel de toute embauche, associé au report de plusieurs mesures catégorielles. L’État a, quant à lui, versé à l’établissement une subvention exceptionnelle d'équilibre de 19 millions d’euros et accepté le remboursement des taxes foncières acquittées en 2007. Enfin, dans un souci de lever toutes les restrictions de circulation des animaux en France, le Gouvernement a décidé fin 2009 de reconduire pour un an la campagne de vaccination obligatoire contre la fièvre catarrhale ovine (FCO), en prenant en charge sa réalisation à hauteur de 98 millions d’euros. Le financement de cette campagne a été assuré par l’Union européenne (30 M€), des crédits du programme « Sécurité et qualités sanitaires de l’alimentation »  (8 M€) et une ouverture de crédits en loi de finances rectificative (60 M€). Le ministère de l’alimentation, de l’agriculture et de la pêche a également contribué aux actions du plan de relance de l’économie au travers du plan de performance énergétique (PPE) des exploitations agricoles. Ce sont ainsi 30 millions d’euros qui ont été transférés depuis le programme 315 « Programme exceptionnel d’investissement public » vers le programme 154 « Économie et développement durable de l’agriculture, de la pêche et des territoires » pour financer la réalisation d’investissements destinés à améliorer l’efficacité énergétique des exploitations agricoles. Dans un contexte particulièrement difficile, l’exécution du budget de l’année 2009 a démontré la capacité de l’État et du ministère à faire preuve de la réactivité nécessaire pour surmonter les crises traversées par le monde agricole. .
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Agriculture, pêche, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -165,12 +160,10 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Agriculture, pêche, alimentation, forêt et affaires rurales 11 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Agriculture, pêche, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -244,10 +237,8 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Agriculture, pêche, alimentation, forêt et affaires rurales 13 -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Agriculture, pêche, alimentation, forêt et affaires rurales Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2009 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -315,14 +306,12 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2009 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Agriculture, pêche, alimentation, forêt et affaires rurales 15 -->
 
 <!-- p. 16 -->
 
 # PROGRAMME 154
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 17 -->
 
 ### PROGRAMME 154
 
@@ -343,7 +332,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -356,7 +344,6 @@ Avertissement Le présent document contient des données relatives aux autorisat
 L’année 2009 est la première année du nouveau programme 154 issu de la fusion des programmes 227 « Valorisation des produits » et 154 « Gestion durable de l’agriculture, de la pêche et développement durable ». Le nouveau programme a pour finalité de contribuer au développement de la compétitivité des filières agricoles et agroalimentaires et de la pêche et de faciliter leur adaptation aux exigences environnementales et sociales. La crise économique qui a atteint les filières agricoles à la fin de l’année 2008 a été l’élément marquant de l’année 2009. Les effets de cette crise majeure sur l’exécution du programme se sont traduits par un abondement des crédits destinés aux mesures de crises (Fonds d’allègement des charges – FAC, prêts bonifiés et aides aux agriculteurs en difficulté) et par un ralentissement des demandes d’aides à l’installation ou à la modernisation. Suite à la conférence du revenu du 12 novembre 2008, 40M€ de FAC ont ainsi été mis en place en début d’année. Ces crédits ont été complétés en fin d’année par 30M€ de FAC. La mise en place du nouveau programme, qui assure une complémentarité entre les instruments de gestion de crise et les politiques structurelles, a permis de faciliter les redéploiements pour financer ces mesures. Dans le cadre du plan de soutien exceptionnel à l’agriculture (PSEA) annoncé par le Président de la République le 27 octobre 2009, 110 M€ ont également été ouverts en LFR de fin d’année pour financer la bonification de prêts de reconstitution de fonds de roulement et de prêts de consolidation (60 M€) ainsi que la compensation à la mutualité sociale agricole (MSA) de mesures exceptionnelles d’allègements de charges sociales. La crise s’est traduite par un moindre recours, par les exploitants, aux dispositifs structurels en leur faveur. Ces dispositifs ont toutefois été impactés d’une manière inégale. Ce sont les aides à l’installation et à la modernisation des exploitations, les prêts bonifiés notamment, qui ont le plus marqué le pas après plusieurs années de progression. En revanche, l’attrait pour les mesures agroenvironnementales et l’agriculture biologique s’est confirmé : dix nouveaux producteurs par jour se sont engagés en 2009 en agriculture biologique et la contractualisation en zone NATURA 2000 ne cesse de progresser et la part des exploitations en zone défavorisée reste également stable. La crise a également eu un effet négatif sur les industries agroalimentaires dont l’activité, sur les marchés extérieurs notamment, s’est ralentie. Enfin, la qualité de mise en œuvre des politiques agricoles communautaires et nationales a continué à s’améliorer, tandis que son coût restait maîtrisé.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires RAPPORT ANNUEL DE PERFORMANCES Programme n° 154 19 -->
 
 <!-- tableau id=p019-t150 pages=19 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -388,7 +375,6 @@ L’année 2009 est la première année du nouveau programme 154 issu de la fusi
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -419,7 +405,6 @@ L’année 2009 est la première année du nouveau programme 154 issu de la fusi
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 21 -->
 
 <!-- tableau id=p021-t254 pages=21 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -446,7 +431,6 @@ L’année 2009 est la première année du nouveau programme 154 issu de la fusi
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -479,7 +463,6 @@ L’année 2009 est la première année du nouveau programme 154 issu de la fusi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 23 -->
 
 <!-- tableau id=p023-t254 pages=23 lignes="Prévision LFI 2008|Consommation 2008" -->
 - **Titre** : 2008 / CRÉDITS DE PAIEMENT
@@ -510,7 +493,6 @@ L’année 2009 est la première année du nouveau programme 154 issu de la fusi
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -531,7 +513,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 25 -->
 
 <!-- tableau id=p025-t236 pages=25 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -557,7 +538,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p026-t237 pages=26 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -570,7 +550,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 27 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -622,7 +601,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p028-t230 pages=28 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -643,7 +621,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 29 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -787,15 +764,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 29 -->
 
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 33 -->
 
 <!-- tableau id=p033-t124 pages=33 -->
 - **Unité** : (En millions d’euros)
@@ -854,15 +828,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires CRÉDITS DU PROGRAMME Programme n° 154 33 -->
 
 [^2]: 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 154 35 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -895,7 +866,6 @@ Action n°15 (18,18%)
 Action n°16 (6,26%)
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -914,7 +884,6 @@ Conformément aux axes stratégiques, le programme vise à intervenir en synergi
 - de l’établissement national des produits de l’agriculture et de la mer FranceAgriMer, créé le 1er avril 2009 par rapprochement des offices agricoles (ONIGC, ONIEP, VINIFLHOR, OFIMER et ONIPPAM), à l’exception de l’office de développement de l’économie agricole des départements d’Outre Mer (ODEADOM), - de l’Agence de services et de paiement (ASP), établissement unique chargé du paiement et du contrôle des aides aux exploitations agricoles créé le 1er avril 2009 par rapprochement de l’AUP et du CNASEA, - de l’INAO, du GIP BIO, de l’ODARC et des Haras nationaux. La mise en œuvre de certaines de ces actions est assurée par les services déconcentrés du MAAP, dont les moyens sont classés dans le programme 215 « Conduite et pilotage des politiques de l’agriculture ». Dans le domaine des pêches maritimes, le programme développe une politique cohérente avec les objectifs généraux de la politique commune de la pêche (PCP), qui vise à assurer une exploitation durable des ressources halieutiques conciliant préservation de la biodiversité et rentabilité des entreprises de pêche. Il s’inscrit dans le contexte de l’adaptation de la filière pêche à la raréfaction de la ressource des pêcheries sensibles. L’action « Gestion durable des pêches et de l’aquaculture » permet, entre autres, de mettre en œuvre les actions prévues par le plan pour une pêche durable et responsable (PPDR) afin d’améliorer la connaissance scientifique, la sélectivité des techniques de pêche, la sécurité des navires et la compétitivité des entreprises.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 154 37 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -931,7 +900,6 @@ ACTION n° 15 : Moyens de mise en oeuvre des politiques publiques et gestion des
 ACTION n° 16 : Gestion durable des pêches et de l’aquaculture
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -975,7 +943,6 @@ Source des données : INAO – MAAP SSP.
 La croissance de la surface cultivée en agriculture biologique a été sensible en 2009 par rapport à 2008 (+15,5%), avec un indicateur atteignant 2,45 (contre 2,12 en 2008 et 2,03 en 2007). Cette accélération est liée au renforcement des mesures d’accompagnement pour favoriser la diffusion de l’agriculture biologique : près de 50M€ de subventions ont été versés en 2009 à cet effet. Le constat d’une augmentation des conversions en 2009 avec plus de 10 nouveaux producteurs engagés par jour et une augmentation de 23% du nombre de producteurs bio démontre l’intérêt des agriculteurs pour les MAE. Bien que favorable, le résultat 2009 demeure inférieur à la prévision de 2,75% de la SAU, en raison notamment des délais de mise en place des nouvelles mesures à la conversion biologique. L’effet de levier amorcé en 2009 devrait se poursuivre en 2010. Les données 2009 de l’indicateur 1.2 ne seront disponibles que fin avril 2010. Ce décalage dans la mise à disposition des données a motivé la suppression de cet indicateur dans le PAP 2010. OBJECTIF n° 2 : Renforcer l’organisation économique et la compétitivité des acteurs des filières agricoles et agroalimentaires
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 39 -->
 
 ### INDICATEUR 2.1 : Évolution des regroupements d’organisations de producteurs
 
@@ -1017,7 +984,6 @@ Mode de calcul : Le taux de pénétration de l’assurance récolte est mesuré 
 Source des données : Données du SSP et des compagnies d’assurances.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1055,7 +1021,6 @@ Sources des données : données issues des relevés annuels fournis par  la SOPE
 Le contexte de crise économique internationale en 2009 a eu un fort impact sur la participation des entreprises aux actions de promotion. Les budgets des entreprises et notamment des PME consacrés à la prospection de marchés à l'export ont été très réduits, avec l'objectif de se recentrer sur les marchés nationaux. C'est dans ce contexte qu'il faut appréhender les résultats à la baisse par rapport à 2008 de la participation globale des entreprises et plus encore de la proportion de PME qui ont participé. En revanche, on note un taux de satisfaction en hausse, ce qui démontre que le soutien accru de l'État sur ces actions et les efforts spécifiques qui ont été déployés par les opérateurs de l'Etat (SOPEXA, UBIFRANCE, ADEPTA) pour soutenir les entreprises sur les marchés export ont été appréciés. Enfin, pour certaines de ces opérations (les mini-expositions), la SOPEXA a réduit volontairement le nombre de participants afin de créer les meilleures conditions d'échanges possibles face à une assemblée d'acheteurs étrangers elle-même réduite par la crise. Cet indicateur ne permettant pas de mesurer directement la part de marché des entreprises, il a toutefois été supprimé dans le PAP 2010. OBJECTIF n° 4 : Concilier activités économiques et préservation des milieux
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 41 -->
 
 ### INDICATEUR 4.1 : Part des surfaces contractualisées en zone Natura 2000 dans le total des surfaces contractualisées en mesures agro-environnementales
 
@@ -1088,7 +1053,6 @@ L’indicateur permet de mesurer, en zone vulnérable, la part d’azote pouvant
 Mode de calcul : Poids de l’azote maîtrisé sur l’azote maîtrisable. Sources des données : DDT, ASP, DGPAAT.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 4.3 : Contrôles menés dans le cadre de la politique commune des pêches
 
@@ -1139,7 +1103,6 @@ Source des données : Douanes pour le volume de consommation du carburant et DPM
 Les résultats témoignent de l’effort consenti par les agriculteurs pour concilier leurs activités et la préservation des milieux. On constate ainsi que la part des surfaces contractualisées en zone Natura 2000 n’a cessé d’augmenter depuis 2007. La réalisation de 2009, de 2,23 points supérieure à celle de 2008, confirme cette tendance et traduit bien l’intérêt des exploitants pour les  mesures agro-environnementales (MAE). On peut penser, au vu de ces résultats, que le rapport restera stable dans le temps du fait des entrées et des sorties des dispositifs à venir, dont les effets devraient se neutraliser. L’indicateur « Part d’azote maîtrisée par rapport à l’azote maîtrisable » a été supprimé dans le PAP 2010 en raison de la fin du PMPOA. Les données 2009 fournies par l’ASP montrent que l’indicateur n’a pas progressé par rapport à la réalisation 2008 et qu’il reste en deçà de la prévision. Cette baisse s’explique par le fait qu’en fin de programmation PMPOA2, il a été intégré un grand nombre de petites et de moyennes exploitations. Ces exploitations contribuent moins à la maîtrise de l’azote que les plus grosses sur lesquelles ont été calculées les prévisions initiales. Par ailleurs, l’effet de la crise conjoncturelle a contribué au ralentissement du rythme des travaux de mise aux normes. L’indicateur  mesurant le nombre de contrôles menés en mer, au débarquement ou à terre, est en nette augmentation tant par rapport à la réalisation 2008 que par rapport aux prévisions inscrites dans le plan national de contrôle (PNC) 2009. Le nombre de contrôles réalisés en mer en 2009  progresse de 10,2 % par rapport à 2008. La hausse est de 45,2 % par rapport  aux prévisions contenues dans le plan annuel de contrôle 2009. Le nombre de contrôles réalisés au débarquement en 2009 augmente de 35,3 % par à rapport 2008. La progression atteint 49,3 % par rapport aux prévisions contenues dans le plan annuel de contrôle. Le nombre de contrôles réalisés à terre en 2009  est en baisse de 0,3 % par rapport à 2008. Toutefois, il est supérieur de 62 %  aux prévisions contenues dans le PNC 2009. Les écarts tant par rapport à l’année précédente que par rapport aux prévisions du PNC 2009 résultent de la mobilisation toujours plus importante des différents acteurs concernés afin de répondre au mieux à nos obligations réglementaires mais également à la pression exercée par les instances communautaires. Alors que l’objectif de l’indicateur « volume de consommation de gazole rapporté à la capacité », était une baisse de 2%, le ratio consommation sur puissance exprimée en KW affiche une augmentation significative de 13,6 % en 2009 par rapport à 2008. Cet écart pourrait s’expliquer par différents facteurs : une reprise de l’activité après la crise de 2008 (activité supérieure à l’activité « moyenne », les entreprises ayant cherché à compenser en 2009 les moindres recettes de 2008),  la nécessité d’aller sur des zones de pêche plus éloignées et / ou l’obligation de faire des marées plus courtes et plus fréquentes. Il convient également de tenir compte du fait que de nombreux navires sont sortis de flotte. Leur consommation de carburant est prise en compte alors que la flotte 2009, arrêtée au 31 décembre 2009, ne tient pas compte de ces navires. En conséquence, la puissance des navires sortis de flotte n’entre pas dans le calcul du ratio qui se trouve de ce fait augmenté : la consommation de carburant figurant au numérateur concerne plus de navires que la puissance  figurant au dénominateur. OBJECTIF n° 5 : Favoriser l’attractivité des territoires ruraux
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 43 -->
 
 ### INDICATEUR 5.1 : Taux de renouvellement des chefs d’exploitation aidés
 
@@ -1160,7 +1123,6 @@ Mode de calcul : Nombre d’installations aidées sur le nombre de départs.
 Sources des données : ASP, MSA
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 5.2 : Part des exploitations en zones défavorisées dans l’ensemble des exploitations
 
@@ -1193,7 +1155,6 @@ Le calcul de cet indicateur prend en compte les aides suivantes : DJA, stages, P
 Le taux de renouvellement des chefs d’exploitation aidés a sensiblement diminué entre 2008 et 2009 puisqu’il est passé de 42,8% à 35,9%. L’année 2009 a en effet été marquée par des crises conjoncturelles dans la quasi totalité des secteurs de production agricoles, ce qui a entraîné une baisse du revenu moyen des exploitations. Dans ce contexte, nombre de jeunes agriculteurs ont préféré différer leurs projets d’installation. L’année 2010 permettra de vérifier s’il s’agit d’un effet conjoncturel ou d’une tendance structurelle. On constate donc une réduction du coût moyen par installation aidée de 17,42 € par hectare, qui fait suite à l’action conjuguée de trois facteurs : la diminution du différentiel entre les taux du marché du crédit et les taux bonifiés, la rationalisation du coût de la DJA en zone périurbaine et le recul des projets faisant appel à l’emprunt en raison de la crise. La part des exploitations en zones défavorisées reste en revanche stable d’une année sur l’autre.
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 45 -->
 
 ### OBJECTIF n° 6 : Mettre en oeuvre les politiques nationales et communautaires dans des conditions optimales de coût et de qualité de service
 
@@ -1234,7 +1195,6 @@ Cet indicateur a pour objet de mesurer le respect du calendrier de versement des
 La date prévue pour le paiement est définie en fonction du type d’aide. Pour les aides faisant l’objet d’une période de dépôt des demandes uniques (aides aux productions végétales, PB), il s’agit de la date de début de paiement arrêtée au niveau national, en application de la réglementation communautaire. Pour la PMTVA, compte tenu des dispositions spécifiques régissant le délai entre le dépôt du dossier et le versement de la prime, cette date est déterminée en fonction de la date de dépôt du dossier de demande. Compte tenu de la procédure simplifiée applicable à la Prime à l’abattage (dématérialisation du dossier demande), celle-ci n’est pas intégrée dans le calcul de l’indicateur. En revanche, celui-ci prend en compte depuis 2006 le versement du « paiement unique », aide découplée prévue par la réforme de la PAC de 2003. Mode de calcul : Ratio entre le nombre de dossiers payés dans le délai fixé rapporté au nombre de dossiers éligibles déposés en DDT. Sources des données : Organismes payeurs des aides et DGPAAT.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 6.3 : Délai moyen de mobilisation des aides d’urgence dans le cas des calamités agricoles
 
@@ -1272,7 +1232,6 @@ Cet indicateur rend compte de l’importance relative des pénalités financièr
 Source des données : DGPAAT.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 154 47 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1287,7 +1246,6 @@ La tendance à l’amélioration de la performance en matière de refus d’apur
 - concernant le 2nd pilier, les mesures de l’ancienne programmation ont été peu auditées, ce qui explique en partie le niveau relativement faible des refus d’apurement sur ces dispositifs. A contrario, la nouvelle programmation connaît un nombre d’audits communautaires nettement plus significatif, en particulier sur les dispositifs « prêts bonifiés», ce qui pourrait occasionner une augmentation des refus d’apurement sur les résultats des indicateurs 2010 et suivants.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1331,7 +1289,6 @@ Le décret 2009-203 du 19 février 2009 a transféré du programme 315 « Progra
 L’intégralité des crédits transférés, en AE et en CP, a été versée à l’Agence de services et de paiement (ASP). Au sein de cet opérateur, 29,29 M€ d’AE ont ainsi été engagées en 2009 et ont permis de financer des unités de méthanisation (17,1 M€), des bancs d’essais moteurs (0,9 M€) ainsi que des investissements permettant de réaliser des économies d’énergies ou de produire de l’énergie renouvelable dans les entreprises agricoles (11,29 M€). Les crédits de paiement seront versés par l’ASP aux bénéficiaires finaux au fur et à mesure de la réalisation de projets ; 14,6 M€ devraient être payés en 2010, 10 M€ en 2011 et 4,69 M€ en 2012. DÉPENSES HORS PERSONNEL
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 49 -->
 
 Les montants de consommation en AE et en CP du programme doivent être examinés au regard des crédits de la LFI (1 577 117 519 € en AE et 1 755 703 513 € en CP) et des mouvements réglementaires intervenus en gestion.
 
@@ -1358,7 +1315,6 @@ La dotation nette du programme 154, en prenant en compte ces divers mouvements, 
 La mise en réserve initiale opérée sur les crédits ouverts en LFI était de 72 533 885 € en AE et de 81 463 185 € en CP.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Plusieurs dégels ont été autorisés en cours de gestion :
 
@@ -1407,7 +1363,6 @@ La mise en réserve résiduelle au 31 décembre 2009 était donc nulle. Les éca
 Les montants indiqués ci-dessus sont issus de l’outil PRESAGE. Ils correspondent aux montants d’autorisations d’engagement (AE) engagées et de crédits de paiements (CP) payés au titre des CPER 2007 – 2013. Le MAAP continue à verser des crédits de paiement au titre du stock de dossiers des CPER  2000 – 2006 mais il n’est pas possible d’en retracer le montant, aucun outil informatique ne permettant d’isoler ces crédits de paiement.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 51 -->
 
 <!-- tableau id=p051-t180 pages=51 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -1446,7 +1401,6 @@ Les CP consommés en 2009 ont concerné, pour 70 % environ, la couverture d’AE
 -les indemnités compensatoires de handicap naturel ; - l’indemnité viagère de départ ; - les subventions aux établissements publics ; - la compensation des exonérations de cotisations sociales ; - les conventions pour le sucre des DOM ; - certains dispositifs comme la PNSVA, dont le paiement s’étale sur deux ans, avec des paiements importants dès l’année d’engagement ; - une partie des aides à la pêche et à l’aquaculture ;
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Plusieurs dispositifs mis en œuvre par le MAAP sont pluriannuels et génèrent le plus souvent des besoins de CP sur une période allant de 2 à 5 ans (les charges de bonification se caractérisent cependant par des échéanciers de paiement beaucoup plus étalés pouvant aller jusqu’à 15 années). Le solde des engagements non couverts par des paiements au 31 décembre 2009 (cellule 8) comprend notamment  (pour un montant total de 1 778,8 M€) :
 
@@ -1483,7 +1437,6 @@ PHAE et des mesures agro-environnementales Natura 2000 par le FEADER, ce taux es
 - du taux de chute constaté sur certains dispositifs : plusieurs dispositifs pluriannuels payés par les opérateurs, et en particulier les prêts bonifiés, enregistrent un taux de chute significatif (de 5 à 15 % selon les dispositifs). La constatation de ces taux de chute devra donner lieu à des désengagements dans les systèmes d’information comptable.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 53 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1526,7 +1479,6 @@ Ces crédits financent des conventions ou des marchés dont l’objectif est d�
 - 23 920 € en AE=CP pour la convention avec CM international qui accompagne le MAAP dans la définition de priorités nationales de recherche et de développement agro-industriel permettant d’ouvrir de nouveaux espaces de marché,
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - 9 284 € en AE=CP pour le marché « CYBEL PIPAME » : pôle interministériel de prospective et d’anticipation des mutations économiques dans le secteur des industries agroalimentaires (paiement du solde de la convention), - 59 800 € en AE et 19 735 € en CP pour la convention avec le crédit coopératif (études et analyses financières d’entreprises susceptibles de bénéficier de concours financiers de l’État).
 
@@ -1570,7 +1522,6 @@ Par ailleurs, des crédits ont été versés pour le paiement de restes à payer
 Initialement non dotée, cette ligne a été abondée à hauteur de sa consommation, soit 1 142 273 € en AE et 1 314 892 € en CP.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 55 -->
 
 ### Relations internationales (stratégie économique) : AE = 17 102 500 € CP = 17 102 500 €
 
@@ -1613,7 +1564,6 @@ Ces crédits financent l’ensemble des actions en faveur des entreprises de tra
 - 1 017 128 € en AE et 922 927 € en CP ont été engagés et payés au niveau déconcentré pour financer des procédures collectives et de prestations individuelles de conseil ;
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - 2 529 661 € en CP ont été payés au titre du solde d’une convention avec l’ADEME sur les industries agroalimentaires ;
 
@@ -1650,7 +1600,6 @@ Le montant de 2 843 653 € en CP payé par l’Agence de services et de paiemen
 L’écart entre la LFI 2009 (3 040 000 € en CP) et l’exécution s’explique par l’annulation de la mise en réserve (196 647 € en
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 57 -->
 
 CP) et un redéploiement en fin de gestion.
 
@@ -1693,7 +1642,6 @@ Le GIP ADECIA est une structure associant tous les acteurs concernés par la coo
 Il a également été procédé au paiement de 200 904 € en AE et 227 337 € en CP, pour le financement d’opérations de coopération technique bilatérale afin d’assurer les conventions passées avec des organismes oeuvrant pour le développement des échanges internationaux de produits avec des pays en voie de développement ou des pays en transition économique.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Relations internationales (fonds fiduciaires des organisations internationales) : AE = 2 990 702 € CP = 2 990 702 €
 
@@ -1732,7 +1680,6 @@ L’écart entre la LFI et la consommation fait apparaître une sous-exécution 
 - Reliquat en fin de gestion : - 0,3 M€ en AE et - 0,6 M€ en CP.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 59 -->
 
 <!-- tableau id=p059-t147 pages=59 -->
 - **Titre** : ACTION n° 12 : Gestion des crises et des aléas de la production
@@ -1769,7 +1716,6 @@ En AE, les crédits réellement exécutés s’élèvent à 2 119 076 en AE. Par
 La sous exécution par rapport aux crédits de la LFI 2009 a permis de procéder à l’annulation de la mise en réserve (281 660 € en AE et 258 272 € en CP) et de réaliser un redéploiement vers d’autres dispositifs (1 600 264 € en AE et 549 960 € en CP).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Fonds d’allègement des charges (FAC) : AE = 70 000 000 € CP = 53 000 000 €
 
@@ -1816,7 +1762,6 @@ L’écart entre la LFI et l’exécution fait apparaître une sur-exécution de
 - Autres redéploiements en gestion : + 26,8 M€ en AE et - 13,7 M€ en CP ;
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 61 -->
 
 <!-- tableau id=p061-t173 pages=61 -->
 - **Titre** : ACTION n° 13 : Appui au renouvellement et à la modernisation des exploitations agricoles
@@ -1860,7 +1805,6 @@ Ces crédits financent des actions de formation au regard du profil du candidat 
 L’écart entre la LFI 2009 et l’exécution a permis d’annuler la mise en réserve (422 490 € en AE et 484 260 € en CP) et de redéployer des crédits vers d’autres dispositifs du programme (1 388 209 € en AE et 4 493 394 € en CP), comme la dotation jeune agriculteur (DJA) et l’aide à la filière sucre dans les DOM.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 TRANSFERT AUX ENTREPRISES AE  = 201 307 209 € CP = 204 757 100 €
 
@@ -1893,7 +1837,6 @@ Les crédits réellement exécutés s’élèvent à 1 680 840 € en AE et 7 66
 Ce dispositif comprend l’aide à la réinsertion professionnelle (ARP), la préretraite dans les DOM et l’indemnité de retrait volontaire (IRV). Ces dispositifs permettent aux exploitants agricoles contraints de cesser leur activité, en raison des crises notamment, de se reconvertir ou de partir à la retraite par anticipation. L’année 2009 était une année de transition, les préretraites ne restant possibles que dans les DOM. Ces modifications ont freiné les demandes d’aide à la cessation d’activité.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 63 -->
 
 L’écart entre la LFI 2009 et l’exécution a permis d’annuler la mise en réserve (422 490 € en AE et 944 057 € en CP) et de redéployer des crédits vers d’autres dispositifs (3 896 670 € en AE et 6 008 276 € en CP).
 
@@ -1930,7 +1873,6 @@ TRANSFERT AUX  AUTRES COLLECTIVITÉS AE = 121 000  €   CP = 121 000 €
 L’écart entre la LFI 2009 (52 000 € en AE et CP) et l’exécution correspond à un abondement de 70 000 € en AE et CP en LFR(2) et à une sous-consommation de 1 000 en AE et CP.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 BILAN DE L’ACTION 13
 
@@ -1984,7 +1926,6 @@ Délégués en services déconcentrés, ces crédits ont permis d’assurer l’
 Ces crédits financent la réalisation d’études dans le domaine de la gestion quantitative et qualitative de l’eau (irrigation, pollutions diffuses…), de la connaissance des sols, de la préservation de la biodiversité en lien avec les activités agricoles ou encore des relations entre l’agriculture et le changement climatique (adaptation, réduction des émissions…).
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 65 -->
 
 En fonction des modalités pratiques de mise en œuvre de ces études, les crédits sont exécutés en dépenses de fonctionnement ou d’intervention, ce qui explique l’écart entre l’exécution et la prévision (500 000 € en AE=CP).
 
@@ -2032,7 +1973,6 @@ Ces crédits sont consacrés à l’entretien des ouvrages domaniaux (canaux d�
 - 125 000 € en AE et 150 000 € en CP pour la réfection du canal de Beauregard (Martinique) suite au cyclone Dean).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 IMMOBILISATIONS INCORPORELLES DE L’ÉTAT AE = 125 000 €
 
@@ -2078,7 +2018,6 @@ Le programme de maîtrise de la pollution d'origine agricole (PMPOA) est une aid
 L’écart entre la LFI 2009 et l’exécution résulte de l’annulation de la mise en réserve (1 543 176 € en CP) et de redéploiements de CP vers la prime herbagère agro-environnementale (3 656 238 €). Par ailleurs, 50 000 € ont été transférés à Mayotte pour le financement du programme de modernisation des exploitations.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 67 -->
 
 ### ICHN : AE = 235 100 000 € CP = 243 939 231 €
 
@@ -2111,7 +2050,6 @@ La mesure rotationnelle a pour objectif d'éviter la simplification des assoleme
 L’écart entre la LFI 2009 et l’exécution résulte de l’annulation de la mise en réserve (237 062 €) compensée par un abondement de 1 349 957 € en CP à partir du dispositif des prêts de crise.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Autres actions environnementales et pastoralisme : AE = 9 404 554 € CP = 4 111 888 €
 
@@ -2156,7 +2094,6 @@ Ces crédits ont financé des investissements d’hydraulique agricole à la ré
 Suivant la nature des dépenses engagées en 2009, les crédits relatifs à l’hydraulique agricole sont également imputés en titre 3 « dépenses de fonctionnement », en titre 5 « dépenses d’investissement », en catégorie « transferts aux entreprises » et en catégorie « transferts aux collectivités territoriales ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 69 -->
 
 Au total les crédits exécutés au titre du dispositif « hydraulique agricole » représentent 1 829 393 € en AE et 14 289 635 € en CP, soit une sur-exécution de 158 032 € en AE et 2 589 635 € en CP, due principalement au paiement d’engagements dont le MAAP avait prévu la couverture en 2009.
 
@@ -2195,7 +2132,6 @@ L’exécution réelle est de 1 211 823 € en AE et 1 015 010 € en CP. Un mon
 Ces crédits financent le réseau rural régional. Ce dispositif est payé par l’ASP ou, en Corse, par l’ODARC. L’écart entre les crédits exécutés en 2009 et la LFI (400 000 € en AE=CP) résulte d’abondements depuis les crédits du « réseau rural national ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Réglementation et sécurité au travail : AE = 112 794 € CP = 112 794 €
 
@@ -2234,7 +2170,6 @@ L’écart entre la LFI 2009 (930 000 € en AE=CP) et l’exécution résulte d
 Ces crédits financent le soutien apporté à certaines catégories d'opérations réalisées par les SAFER eu égard aux surcoûts qu'elles induisent. Ce dispositif est payé par l’ASP ou, en Corse, par l’ODARC.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 71 -->
 
 Ils financent également, à hauteur de 370 000 € en AE=CP, les opérations foncières (achats de terre, rétrocessions de terres, opérations de développement rural) réalisées par l'Agence de développement rural et d'aménagement foncier de Nouvelle Calédonie (ADRAF),
 
@@ -2289,7 +2224,6 @@ AE=CP) et la mise en place du PSEA (aides sociales : 50 M€ AE=CP),
 - Reliquats en fin de gestion : -0,05 M€ en AE et -0,4M€ en CP.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p072-t160 pages=72 -->
 - **Titre** : ACTION n° 15 : Moyens de mise en oeuvre des politiques publiques et gestion des interventions
@@ -2326,7 +2260,6 @@ Les dépenses effectuées sur cette ligne ont concerné :
 Il convient de noter que 2 000 € en AE=CP correspondant au paiement d’une réserve parlementaire ont été imputés par erreur dans cette catégorie. Par ailleurs, 13 194 € de CP ont été imputés par erreur dans les dépenses de fonctionnement de cette action. Subvention de fonctionnement aux haras nationaux : AE = 44 500 000 € CP = 44 500 000 € La subvention pour charges de service public allouée aux haras nationaux en 2009 s’est élevée à 44,5 M€ en AE=CP, conformément à la LFI. Subvention de fonctionnement à l’INAO : AE = 15 494 000 € CP = 15 494 000 € La subvention pour charges de service public allouée à l’INAO s’est élevée en 2009 à 15,5 M€ en AE=CP.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 73 -->
 
 ### Subvention de fonctionnement au GIP Bio : AE = 1 201 440 € CP = 1 201 440 €
 
@@ -2365,7 +2298,6 @@ Il convient de noter que 2 000 €  en AE=CP correspondant au paiement d’une r
 La subvention allouée aux ADASEA pour le financement de leurs dépenses de personnel et de fonctionnement s’est élevée en 2009 à 16 500 000 € en AE=CP, correspondant au montant prévu en LFI (17 000 000 € en AE=CP) soustrait du montant de la mise en réserve redéployée vers d’autres dispositifs du programme (500 000 € en AE=CP).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### BILAN DE L’ACTION 15
 
@@ -2414,7 +2346,6 @@ Le montant des crédits prévus en LFI s’élevait à 8 218 000 € en AE et 7 
 - le développement opérationnel des systèmes d’information des pêches (SATI, SACAPT et SATORO notamment), permettant au MAAP d’assurer le recueil et le traitement des données relatives à l’activité des navires de pêche et des unités de contrôle : 259 069 € en AE et 239 387 € en CP ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 75 -->
 
 - l’achat de jauges électroniques (ou jauges « OMEGA ») permettant de mesurer les mailles des filets et l’achat de licences informatiques : 309 879 € en AE=CP ;
 
@@ -2429,7 +2360,6 @@ Le montant des crédits prévus en LFI s’élevait à 13 215 000 € en AE et 1
 - 390 796 € en AE et 266 931 € en CP dans la catégorie « dépenses d’intervention ». Au total, le montant des crédits consommés au titre du suivi scientifique et scientifique pour le compte de la Commission européenne s’élève à 13 623 888 € en AE et 10 656 445 € en CP. Pour une meilleure lisibilité, l’intégralité des dépenses est justifiée dans la catégorie « dépenses de fonctionnement ». En 2009, le montant des crédits rattachés par voie de fonds de concours s’est élevé à 4 965 801 € en AE=CP, dont 96 215 € de reports de fonds de concours tardifs et 4 869 586 € rattachés au cours de la gestion 2009. La grande majorité des crédits de suivi scientifique et scientifique pour le compte de la Commission européenne est consacrée au recueil de données statistiques et économiques, nécessaire pour répondre aux obligations communautaires. Comme en 2008, cette enveloppe avait été augmentée dans le cadre du plan pour une pêche durable et responsable (PPDR) au titre de la mesure 2 « Renforcer la connaissance scientifique », afin de poursuivre et de renforcer les programmes d’observations embarquées conclus avec l’Institut français de recherche pour l'exploitation de la mer (IFREMER), l’Institut de recherche pour le développement (IRD) et le Muséum national d’histoire naturelle (MNHN).
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Le montant total de 13 623 888 € en AE et 10 656 445 € en CP de dépenses 2009 de suivi statistique et scientifique se répartit de la manière suivante :
 
@@ -2464,7 +2394,6 @@ Le montant des crédits prévus en LFI s’élevait à 2 100 305 € en AE=CP, d
 - les commandes d’achat divers : 148 622 € en AE et 193 896 € en CP. Des dépenses ont par ailleurs été enregistrées au niveau local pour un montant de 28 892 € en AE et 30 900 € en CP.
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 77 -->
 
 <!-- tableau id=p077-t150 pages=77 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2511,7 +2440,6 @@ Ces crédits recouvrent des dépenses réalisées en cofinancement du Fonds Euro
 - Le solde correspond aux crédits délégués par anticipation à l’ASP (4,2 M€ en AE=CP) et à FranceAgriMer (1 M€ en AE=CP) pour financer en 2010 les contreparties de l’État du Fonds Européen de la Pêche (FEP). L’écart par rapport aux 5 850 000 € en AE=CP prévus en LFI correspond pour 296 377 € en AE et à 290 896 € en CP au prélèvement pratiqué sur cette enveloppe pour financer le paiement de la lettre de débit émise par la Commission européenne en date du 15 juin 2009 au titre de l’apurement du programme IFOP 1994-1999 ainsi qu’à la mise en réserve (292 500 € en AE=CP). Interventions menées en-dehors du cadre des CPER : 24 867 237 € en AE et 2 061 974 € en CP Ces crédits correspondent à :
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - Une dépense de 914 000 € en AE et 461 974 € en CP, au titre des aides de minimis versées dans les départements d’outre-mer ;
 
@@ -2532,7 +2460,6 @@ Interventions menées dans le cadre des CPER : 308 144 € en AE et 746 512 € 
 En 2009, les arrêts temporaires, dont le paiement est assuré par FranceAgriMer, ont pu être financés par les reliquats de trésorerie 2008 disponibles chez l’opérateur. Le montant de 2,2 M€ correspond à un versement anticipé à FranceAgrimer pour financer les arrêts temporaires 2010. Le solde des crédits disponibles par rapport aux crédits ouverts en LFI (5 000 000 € en AE=CP) a permis de prélever une partie de la lettre de débit émise par la Commission européenne en date du 15 juin 2009 au titre de l’apurement du programme IFOP 1994-1999.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires JUSTIFICATION AU PREMIER EURO Programme n° 154 79 -->
 
 ### Suivi Statistique et Scientifique pour le compte de la Commission européenne : 390 796 € en AE et 266 931 € en CP
 
@@ -2569,7 +2496,6 @@ La dépense correspond :
 - à des dépenses diverses d’assistance technique : 1 245 577 € en AE et 1 678 248 € en CP les plus significatives correspondant aux versements aux organisations internationales (OPANO, IOTC, CIEM, CGPM, CCPOC, IATTC et CICTA (657 330 € en AE=CP), aux conseils consultatif régionaux de pêches dans le cadre de la contribution financière de la France, à l’ASP au titre du protocole de gestion du FEP (420 000 € en AE=CP), à l’Institut Maritime de Prévention (474 000 € en CP), aux organismes bénéficiaires de réserves parlementaires ou aux dépenses de communication. Les crédits d’assistance technique ont été budgétés au sein de la LFI à la fois en dépenses de fonctionnement courant et en dépenses d’intervention. Les dépenses ont été finalement réalisées pour une plus large part en dépenses d’intervention, ce qui explique l’écart par rapport aux crédits prévus en LFI (532 2720 € en AE=CP).
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Intervention Socio-économiques : 12 847 000 € en AE=CP
 
@@ -2600,7 +2526,6 @@ Les dépenses de l’action 16 s’élèvent en 2009 à 135 573 440 € en AE et
 - 0,7 M€ en AE et 52,9 M€ en CP crédits non consommés ; les CP ont été reportés en 2010 pour poursuivre le financement du plan pour une pêche durable et responsable.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 81 -->
 
 ## OPÉRATEURS
 
@@ -2654,12 +2579,10 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 83 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2711,7 +2634,6 @@ Avertissement
 Les données 2009 du budget prévisionnel sont celles de la décision modificative n° 2 du 9 juillet 2009. Une décision modificative n° 3 a été adoptée le 3 décembre 2009.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -2753,7 +2675,6 @@ En recettes, l'écart est du même ordre sur les crédits d'intervention (encour
 Les ressources propres et autres (33,628 M€ en 2009) sont en faible diminution par rapport à 2008 (-0,9 %) dont le montant s'élevait à 33,934 M€. Cependant, cette quasi-stabilité se traduit par une diminution des recettes propres de 1,2 M€ et une augmentation des produits exceptionnels et reprises de provisions de 1 M€.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 85 -->
 
 En effet, l'année 2009 est marquée par une diminution de l'activité étalonnage et de l'activité SIRE (système d'information relatif aux équidés) après une année 2008 exceptionnelle due à l'identification généralisé des ONC (origine non constatée).
 
@@ -2798,7 +2719,6 @@ A noter que l'année 2009 est marquée par la préparation de la fusion des Hara
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 <!-- tableau id=p086-t131 pages=86 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2841,7 +2761,6 @@ A noter que l'année 2009 est marquée par la préparation de la fusion des Hara
 Le budget primitif de l'établissement, présenté en équilibre à hauteur de 20,484 M€ prévoyait en produits une subvention pour charges de service public (SCSP) de 15 M€ et des recettes professionnelles estimées à 5,484 M€. Un budget modificatif a intégré une augmentation des charges de 150.000 € financée par prélèvement sur le fonds de roulement. La subvention pour charges de service public allouée par le MAAP à l'INAO a subi une faible mise en réserve en début d'année (0,057 M€) et a été abondée à hauteur de 0,551 M€ en fin d'année par redéploiement de crédits du programme. L'année 2009 s'est terminée en léger déséquilibre (- 0,117 M € ), malgré le versement en fin d'année par le MAAP du complément de SCSP. Cette situation résulte de moindres encaissements au titre des recettes professionnelles qui n'ont pas atteint le niveau escompté (5,017 M€ réalisés à comparer à 5,484 M€ attendus). Cette sous réalisation est notamment imputable au secteur "vins". Au 31/12/2009, les capitaux propres de l'Institut s'élèvent à 2,928 M € et le fonds de roulement à 1,417M €. Le plafond d'emplois de l'établissement, fixé à 263 ETP au 31/12/2009, a été respecté.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 87 -->
 
 ### AGENCE DE SERVICES DE PAIEMENT
 
@@ -2918,12 +2837,10 @@ Le budget primitif de l'établissement, présenté en équilibre à hauteur de 2
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 Il convient de noter que seul le ministère de l'alimentation, de l'agriculture et de la pêche (MAAP) a expressément demandé à l'ASP d'assurer un suivi des autorisations d'engagement (AE). Ce suivi est opéré par l'ASP notamment grâce à l'application informatique OSIRIS, qui permet de tracer l'ensemble de la chaîne de la dépense publique depuis la décision d'octroi de l'aide jusqu'au paiement au bénéficiaire final. Une présentation détaillée des crédits alloués à l'ASP par les programmes 102 et 103 figure dans le RAP de la mission "Travail et emploi'" (parties JPE et opérateurs). S'agissant de ces deux programmes, les crédits inscrits dans le tableau "Financement de l'État" sont ceux extraits d'INDIA.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 89 -->
 
 Le montant total des crédits de paiement (CP) figurant en exécution 2009 dans le tableau de financement de l'État (6.566.649 k€) est supérieur au montant des subventions de l'État repris dans le compte de résultat (6.463.703 k€). Cet écart entre les fonds délégués par les ministères et les titres de recette émis dans la comptabilité de l'ASP peut avoir différentes origines : 1. Le mode de gestion des crédits d'intervention (ressources affectées ou budgétées). Les crédits d'intervention mis en œuvre par l'ASP sont gérés soit en ressources affectées, soit en ressources budgétées, selon le cadre contractuel de réalisation de la mission. Pour les crédits gérés en ressources budgétées, les titres de recettes sont émis au vu des arrêtés notificatifs transmis par le donneur d'ordre. Comme indiqué plus haut, seul le MAAP a choisi cette procédure (et le MEIE pour la seule subvention pour charges de service public). Pour ce qui est des crédits gérés en ressources affectées, les titres de recettes sont émis au fur et à mesure de la réalisation des dépenses, dans la limite de la trésorerie versée. Concernant ce dernier mode de gestion, il peut y avoir un décalage entre les versements de trésorerie et leur constatation budgétaire (titre de recette) chez l'opérateur. 2. Les écritures relatives aux opérations de réconciliation des dettes et créances de l'État. Les écritures d'inventaire de réconciliation des dettes et créances de l'État sont de deux natures :
 
@@ -2953,7 +2870,6 @@ Le montant total des crédits de paiement (CP) figurant en exécution 2009 dans 
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 <!-- tableau id=p090-t131 pages=90 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -2971,7 +2887,6 @@ Le montant total des crédits de paiement (CP) figurant en exécution 2009 dans 
 L'ordonnance n° 2009-325 du 25 mars 2009 a créé l'Agence de services et de paiement (ASP) par fusion du Centre national d'aménagement des structures des exploitations agricoles (CNASEA) et de l'Agence unique de paiement (AUP). L'activité de l'ASP a débuté le 1er avril 2009. Les éléments figurant dans le tableau "Compte de résultat" et "Tableau de financement abrégé" présentent une situation consolidée des budgets et des comptes des deux établissements AUP et CNASEA pour la période du 1er janvier 2009 au 31 mars 2009, ainsi que du budget et des comptes de l'ASP pour la période du 1er avril 2009 au 31 décembre 2009 pour tous les financements nationaux (État et collectivités) et pour le Fonds européen de la pêche (FEP) géré en année civile. Les données figurant dans la colonne "Budget prévisionnel" correspondent au budget de référence 2009 sur 12 mois avant application des règles de proratisation qui ont conduit à l'état prévisionnel des recettes et des dépenses (EPRD), qui a été approuvé par l’arrêté interministériel du 1er avril 2009 (JO du 3 avril) et présenté au Conseil d'administration du 23 juin 2009. Ces données sont celles qui figurent dans le PAP 2010. La colonne "Compte financier" reprend les données du compte rendu d'exécution budgétaire de l'exercice 2009 présenté au Conseil d'administration du 30 mars 2010. Certains fonds européens étant gérés du 16 octobre N au 15 octobre N+1 (FEADER, FEOGA et FEAGA), cette spécificité a été intégrée pour la détermination des données du RAP. Les éléments figurant dans le présent document sont donc en décalage par rapport aux comptes financiers stricto sensu qui sont établis sur l'année civile. Cette méthode est cohérente avec celle retenue les années précédentes pour le CNASEA et conforme à la présentation du compte-rendu d'exécution budgétaire de l'exercice 2009 présenté au Conseil d'administration de l'ASP du 30 mars 2010. Les aides du 1er pilier de la PAC font l'objet d'un préfinancement national avant remboursement par l'Union européenne. La France assure ce préfinancement par recours à des avances du Trésor pour éviter, dans la mesure du possible, un financement bancaire ou de marché par l'ASP. En 2009, le financement de ces aides a été assuré en combinant les avances du Trésor avec des emprunts bancaires. Il convient de préciser que le montant figurant en emplois du tableau de financement intègre 1,5 milliards d'€ au titre du préfinancement des aides du 1er pilier de la PAC.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 91 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3025,7 +2940,6 @@ L'ordonnance n° 2009-325 du 25 mars 2009 a créé l'Agence de services et de pa
 Les données de l'exécution 2009 sont issues du compte-rendu d'exécution budgétaire de l'exercice 2009 présenté au Conseil d'administration du 30 mars 2010. Les dépenses de personnel du tableau des dépenses par destination n'intègrent ni les rémunérations des personnels mis à disposition et remboursés, ni les mesures liées au protocole Raffi. C'est ce qui explique l'écart par rapport au montant des dépenses de personnel figurant dans le compte de résultat. Les dépenses d'investissement n'intègrent pas le coût de l'emprunt lié à la délocalisation.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 <!-- tableau id=p092-t150 pages=92 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3060,7 +2974,6 @@ S'agissant des dépenses de fonctionnement (259,4 M€), il convient de retenir 
 - 165,8 M€ au titre des SCSP, dont 124,56 M€ versés par le MAAP et 41,24 M€ versés par le MEIE. La SCSP versée par le MAAP intègre les 28,4 M€ reversés à FranceAgriMer au titre de l'opération de répartition du patrimoine rappelée ci-dessus. La SCSP versée par le MEIE à l'ASP en 2009 diffère du montant inscrit dans le tableau "Financement de l'État" en raison de la comptabilisation en 2008 au sein de l'ASP de produits à recevoir relatifs aux frais de gestion des contrats aidés précédemment gérés par le ministère de l'Outre-mer et transférés au MEIE. Ces produits à recevoir, comptabilisés en 2008 dans les comptes de l'ASP, sont extournés en 2009 ;
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 93 -->
 
 - 16,5 M€ au titre du financement annuel des moyens de fonctionnement des ODASEA ;
 
@@ -3091,7 +3004,6 @@ Pour ce qui concerne les opérations en capital hors crédits d'intervention (22
 - 4,8 M€ viendront abonder ce fonds de roulement au titre de la cession d'éléments d'actifs (immeubles de Lyon et du Cherche-Midi à Paris). Au final, le fonds de roulement "de référence" au 1er janvier 2010 s'établit à 27,6 M€.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 ### OFFICES D’INTERVENTION AGRICOLES
 
@@ -3135,7 +3047,6 @@ Pour ce qui concerne les opérations en capital hors crédits d'intervention (22
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires OPÉRATEURS Programme n° 154 95 -->
 
 <!-- tableau id=p095-t131 pages=95 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3189,7 +3100,6 @@ Les données figurant dans les tableaux ci-dessus "Compte de résultat" et "Tabl
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 OPÉRATEURS PLR 2009 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3224,7 +3134,6 @@ Des ajustements sont intervenus en décision modificative pour prendre en compte
 L'exécution 2009 s'est traduite par un résultat bénéficiaire de 1,202 M€. La part nationale de ce résultat, soit 0,140 M € affectée aux réserves porte le total des capitaux propres à 0,904 M€ et le niveau du fonds de roulement à 0,805 M €.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires ANALYSE DES COÛTS Programme n° 154 97 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3353,7 +3262,6 @@ DE L’AGRICULTURE
 DE L’AGRICULTURE
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p098-t171 pages=98 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3392,7 +3300,6 @@ Modalités de déversement
 L’action « Moyens de mise en œuvre des politiques publiques et gestion des interventions » intègre l’ensemble des dotations de fonctionnement (subventions pour charges de service public) des opérateurs rattachés au programme ainsi que la gestion des activités de versement des aides des premier et second piliers de la PAC. Le regroupement des offices agricoles et la fusion de l’Agence unique de paiement (AUP) et du Centre national pour l’aménagement des structures des exploitations agricoles (CNASEA) pour créer l’Agence de services et de paiement (ASP), établissement unique chargé du paiement et du contrôle des aides versées aux exploitations agricoles, ont pris effet au 1er avril 2009. Si les opérateurs interviennent majoritairement dans la mise en œuvre des mécanismes et le paiement des aides de la PAC, une partie de leur activité contribue également à la réalisation d’actions de politique publique. Une partie des crédits correspondant à ce type de missions est donc ventilée vers ces actions, sur la base d’une enquête d’activité au sein de ces établissements, par une affectation des crédits de fonctionnement directement imputables (déplacements, applications informatiques spécifiques, …) et une répartition des autres crédits au prorata des ETP. Les déversements internes au programme concernent également les refus d’apurement communautaire.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires ANALYSE DES COÛTS Programme n° 154 99 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -3424,7 +3331,6 @@ Les dépenses après ventilation interne sont supérieures aux prévisions pour 
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 ANALYSE DES COÛTS PLR 2009 -->
 
 Modalités de déversement
 
@@ -3457,7 +3363,6 @@ Les dépenses complètes du programme sont supérieures de 523 M€ à la prévi
 Les dépenses complètes sont supérieures de 335,4 M€ aux dépenses complètes de 2008. Cette situation résulte exclusivement de la hausse des crédits directs (+396 M€), les déversements à destination du programme diminuent nettement (-60,6 M€). Ce recul est essentiellement dû à l’action « Gestion durable des pêches et de l’aquaculture » qui avait bénéficié en 2008 d’un déversement au titre de l’aide sociale d’urgence sur le gazole d’un montant de 40 M€. Le déversement en provenance du programme soutien est également inférieur à celui enregistré en 2008 (404,2 M€ en 2009 après 417,1 M€ en 2008) en raison de la baisse des crédits directs du programme soutien et bien que la part des déversements externes que le programme soutien consacre au programme « Économie et développement durable de l’agriculture, de la pêche et des territoires » soit un peu plus élevée qu’en 2008. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2009 Économie et développement durable de l’agriculture, de la pêche et des territoires ANALYSE DES COÛTS Programme n° 154 101 -->
 
 Avertissement
 
@@ -3489,7 +3394,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Économie et développement durable de l’agriculture, de la pêche et des territoires Programme n° 154 ANALYSE DES COÛTS PLR 2009 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -3500,7 +3404,6 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 # PROGRAMME 149
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2009 Programme n° 149 Forêt 105 -->
 
 ### PROGRAMME 149
 
@@ -3521,7 +3424,6 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 <!-- /sommaire -->
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Forêt Programme n° 149 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3534,7 +3436,6 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 L’actualité de l’année 2009 a été marquée par la fin du plan chablis (1999-2009) de reconstitution des forêts, la tempête Klaus qui a dévasté les forêts du sud ouest de la France et par la fin du plan triennal de relance de la compétitivité des scieries. Elle a par ailleurs donné l’occasion au Président de la République de fixer les grandes orientations à la politique de la forêt et du bois pour les années à venir lors d’un discours prononcé à Urmatt en mai 2009. Fin 2009, le plan chablis mis en œuvre après les tempêtes Lothar et Martin de 1999 s’est achevé. Ce sont en totalité 741M€ qui ont été engagés et 630M€ payés au titre de ce plan dont 385M€ de crédits communautaires. Les paiements devraient s’étaler jusqu’à 2014. Le 24 janvier 2009, une nouvelle tempête, Klaus, a frappé les forêts des régions Aquitaine, Midi-Pyrénées et Languedoc Roussillon. Le volume des bois endommagés ou détruits par la tempête est estimé à 43 millions de m3. Pour faire face aux destructions, l’Etat a mobilisé 169M€ d’autorisations d’engagement (AE) et 92M€ de crédits de paiement (CP). L’essentiel de ces crédits est venu abonder le programme 149. Le programme a toutefois été obligé de redéployer une partie de ses crédits 2009 (8M€ en AE, 15M€ en CP) ce qui s’est traduit par une diminution des crédits d’intervention. Au titre de cette nouvelle tempête, le programme 149 devrait être sollicité à hauteur de 572M€ dont 415M€ sur 8 ans pour le nettoyage et la reconstitution des forêts. Par ailleurs, le 19 mai 2009, le Président de la République a annoncé un certain nombre de mesures visant à développer la filière bois. La création d’un fonds stratégique destiné à la filière bois, l’augmentation du tarif de rachat d’électricité pour les unités moyennes de production à partir de bois ou le conditionnement des aides fiscales à l’exploitation effective de la forêt ont notamment été annoncés. Les objectifs fixés par le PAP 2009 visent à accroître la récolte de bois, à améliorer la gestion des forêts domaniales et des collectivités territoriales, à dynamiser la gestion des forêts privées et à développer la prévention des risques. Compte tenu du contexte particulier de l’année 2009, on peut considérer que ces objectifs ont globalement été remplis. Seuls l’augmentation de la récolte en bois et le coût de gestion des forêts publiques ne sont pas conformes aux prévisions. La récolte de bois a en effet subi le double effet de la tempête Klaus et du ralentissement économique. Compte tenu des moyens mis en œuvre après la tempête Klaus, cet objectif devrait être satisfait dans les années à venir. Pour le coût de gestion des forêts publiques, sa légère augmentation est directement liée à celle du CAS pension de l’ONF qui influe sur les gains de productivité effectués par l’office. Cet indicateur a donc été supprimé dans le PAP 2010.
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 149 Forêt 107 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3557,7 +3458,6 @@ L’actualité de l’année 2009 a été marquée par la fin du plan chablis (1
 ### INDICATEUR 4.1 Taux d’extinction des feux de forêt « naissants »
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3604,7 +3504,6 @@ L’actualité de l’année 2009 a été marquée par la fin du plan chablis (1
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 109 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3643,7 +3542,6 @@ L’actualité de l’année 2009 a été marquée par la fin du plan chablis (1
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -3662,7 +3560,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 111 -->
 
 <!-- tableau id=p111-t236 pages=111 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3698,7 +3595,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -3747,7 +3643,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 113 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES3
 
@@ -3802,15 +3697,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2009 CRÉDITS DU PROGRAMME Programme n° 149 Forêt 113 -->
 
 [^3]: 3 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Forêt Programme n° 149 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p114-t460 pages=114 -->
 - **Titre** : DÉPENSES FISCALES PRINCIPALES SUR IMPÔTS LOCAUX, PRISES EN CHARGE PAR L’ÉTAT  (1)
@@ -3830,7 +3722,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 149 Forêt 115 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -3857,7 +3748,6 @@ Action n°03 (14,88%)
 Action n°04 (9,33%)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Forêt Programme n° 149 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -3874,7 +3764,6 @@ ACTION n° 03 : Amélioration de la gestion des forêts
 ACTION n° 04 : Prévention des risques et protection de la forêt
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 117 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3910,7 +3799,6 @@ La réalisation de l’année 2009 n’est pas encore connue puisque les chiffre
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Commentaires techniques
 
@@ -3939,7 +3827,6 @@ Précisions méthodologiques : Le coût concerne la mise en œuvre du régime fo
 La proportion des forêts publiques aménagées était en progression de 1% en moyenne par an depuis 2007 (première année du contrat d’objectifs et de moyens 2007-2011 signé entre l’Etat et l’ONF). Elle a augmenté de 1,5% entre 2008 et 2009. Ces bons résultats s’expliquent par la volonté de l’ensemble de la structure ONF de faire face aux engagements pris en 2007 ainsi qu’aux engagements de la certification PEFC (programme de reconnaissance des certifications forestières). Les objectifs fixés aux directions territoriales et les nouveaux cadrages qu’elles ont mis en place pour la réalisation des aménagements ont contribué efficacement à l’atteinte de ces résultats. En revanche, le «coût de gestion des forêts publiques» à l’hectare de l’année 2009, bien que provisoire, semble légèrement supérieur à celui de 2008 et tend à s’accroître en 2010 s’éloignant ainsi de la stabilité qui est la cible recherchée en 2011. En effet, la baisse des charges salariales consécutives à la réduction des effectifs de l’ONF a été limitée par l’augmentation du CAS (Compte d’affectation spéciale) pension partiellement compensée par l’Etat. Les gains de productivité réalisés n’ont, par conséquent, pas contribué à stabiliser les coûts de gestion des forêts.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 149 Forêt 119 -->
 
 ### OBJECTIF n° 3 : Dynamiser la gestion des forêts privées
 
@@ -3980,7 +3867,6 @@ Commentaires techniques
 Précisions méthodologiques : L’indicateur ne tient compte que des feux de forêt et non des feux de l’espace rural et périurbain. De plus, il ne prend pas en compte les reprises de feu. Enfin, les feux à objectif de prévention (brûlage dirigé, feux tactiques) ne sont pas comptabilisés. Les départs de feux de forêt qui nécessitent l’intervention des services de secours sont répertoriés et décrits dans les bases de données tenues par les ministères chargés de l’intérieur et de l’agriculture. Ces feux sont statistiquement répartis en classes de surface : moins de 1 ha, de 1 à 10 ha, de 10 à 100 ha, plus de 100 ha. Les feux de moins d’un hectare représentent la catégorie des « petits feux », ou feux « naissants », éteints avant de prendre de l’ampleur. La réalisation 2007  a été actualisée en raison d’un retard de saisie dans la base de données nationale « incendies de forêt » (BDIFF) concernant les territoires des 2/3 Nord de la France.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Forêt Programme n° 149 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Mode de calcul : Nombre de départs de feux qui ont été éteints avant de dépasser la surface d’un hectare, sur le nombre total de feux déclarés.
 
@@ -3989,7 +3875,6 @@ Sources des données : Base de données nationale «  feux de forêt » aliment�
 La valeur obtenue pour 2009 (à la date du 18 février 2010) est une valeur provisoire, certains services déconcentrés du MAAP n’ayant pas encore clôturé la campagne de collecte des données 2009. Toutefois, les conditions météorologiques moyennes de l’année 2009 permettent d’espérer des résultats satisfaisants. La cible devra être revue à l’occasion du PAP 2011 afin de tenir compte de ces résultats positifs.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 121 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4030,7 +3915,6 @@ Les dépenses du programme 149 s’élèvent en 2009 à 460 462 138 € en AE et
 - la LFR (3) n° 2009-1674 du 30/12/2009 : + 19 000 000 € en AE=CP pour permettre le versement d’une subvention complémentaire à l'ONF en 2009.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Suite à ces mouvements, la dotation du programme 149 a augmenté de + 175 197 757 € en AE et 89 677 072 € en CP et s’est élevée finalement à 466 059 738 € en AE et 397 966 515 € en CP. Ainsi, la consommation des crédits sur le programme 149 (462 605 099 € en AE et 397 192 530 € en CP) représente-t-elle 99,26 % en AE et 99,81 % en CP des crédits effectivement disponibles sur le programme 149 en 2009. Le reliquat de 3 454 639 € en AE recouvre :
 
@@ -4060,7 +3944,6 @@ Suite à ces mouvements, la dotation du programme 149 a augmenté de + 175 197 7
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 123 -->
 
 <!-- tableau id=p123-t184 pages=123 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -4102,7 +3985,6 @@ Suite à ces mouvements, la dotation du programme 149 a augmenté de + 175 197 7
 Précision technique : Les soldes des restes à payer fin 2008 et fin 2009 ont été mis à jour sur la base des données figurant dans les applications informatiques. La majorité des crédits de paiement du programme a pour objet de couvrir les autorisations d’engagement de l’année : il s’agit des subventions pour charges de service public allouées aux opérateurs (ONF, centres de la propriété forestière, Inventaire forestier national) ou de dispositifs comme la restauration des terrains en montagne (RTM) et la défense des forêts contre les incendies (DFCI). Les engagements pluriannuels correspondent aux dispositifs d’investissements forestiers comme le plan de reconstitution des forêts mis en place suite aux tempêtes de 1999, le financement de dessertes, le plan de relance de la compétitivité des scieries auxquels il faut ajouter le plan Klaus mis en place pour faire face aux conséquences de la tempête survenue le 24 janvier 2009.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -4139,7 +4021,6 @@ LFI : 872 965 € en AE et 1 119 182 € en CP Il convient d’ajouter à ces d�
 LFI : 12 114 130 € en AE et en CP Les dépenses de l’IFN en SCSP s’élèvent à 11 670 000 € en AE = CP auxquelles s’ajoutent pour l’évaluation des dégâts occasionnés par la tempête KLAUS 780 000 € en AE = CP. L’écart par rapport à la LFI s’explique par l’application en début de gestion de la mise en réserve de précaution de 444 130 € en AE=CP, dégelée en cours de gestion pour financer les actions du plan Klaus, et d’un abondement ultérieur de 780 000 € en AE=CP en faveur des dispositifs d’évaluation des dégâts de la tempête Klaus financé par dégel et redéploiement au sein de l’action 1.
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 125 -->
 
 ### Subvention de l’Arboretum des Barres (Nogent-sur-Vernisson) : 265 246 € en AE=CP
 
@@ -4179,7 +4060,6 @@ Il s’agit d’une erreur d’imputation en services déconcentrés. Ces dépen
 LFI : 9 148 948 € en AE et 9 410 012 € en CP Il convient d’ajouter à ce montant les autres dépenses en faveur de la compétitivité des scieries réalisées en transferts aux ménages (914 231 € en AE et 6 163 € en CP), aux autres collectivités (2 311 322 € en AE et 1 958 580 € en CP) et aux collectivités territoriales (15 000 € en AE et 18 000 € en CP) qui ont été imputées dans des catégories autres que celle de transferts aux entreprises. Le montant réel des crédits consommés s’élève ainsi à 6 057 443 € en AE et à 8 030 555 € en CP. Compte tenu de la conjoncture économique, certains investissements prévus en 2009 ont été repoussés. L’écart avec la LFI de -3 091 505 € en AE et -1 379 457 € en CP provient de l’application de la mise en réserve initiale en début de gestion (572 679 € en AE et de 569 370 € en CP) et du reploiement effectué en faveur de Klaus pour le financement des dispositifs d’urgence Klaus, soit 2 518 826 € en AE et 810 087 € en CP, redéploiement rendu possible par la baisse conjoncturelle du besoin 2009 au titre de cette mesure. Ces crédits ont financé la modernisation des scieries (investissements matériels pour moderniser les entreprises, création de valeur ajoutée pour les sciages, réponses aux besoins des industries de la 2ème transformation et investissements immatériels soutenant notamment les actions collectives améliorant l’environnement technologique et commercial des entreprises).
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### Plan tempête Klaus - mesures de transport, transbordement et stockage : 134 585 026 € en AE et 70 926 125 € en CP
 
@@ -4200,7 +4080,6 @@ LFI : 4 627 234 € en AE et 3 686 805 € en CP L’écart de 479 206 € en AE
 23 000 € en AE et 31 698 € en CP imputés en « transferts aux entreprises» correspondent en fait à des études à imputer en « transferts aux autres collectivités » (cf. infra). Retrait d’engagement sur AE antérieures à 2009 : - 305 689 € en AE
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 127 -->
 
 ### TRANSFERTS AUX COLLECTIVITES TERRITORIALES (AE = 15 000 € CP = 18 000 €)
 
@@ -4227,7 +4106,6 @@ LFI : 67 000 € en AE et en CP La dotation LFI se limitait à 67 000 € en AE=
 Ces dépenses imputées en « transferts aux autres collectivités » au lieu de « transferts aux entreprises» ont été justifiées dans ce cadre (cf. supra). Par ailleurs, 116 123 € en CP ont été exécutés en local par erreur sur cette action. Retrait d’engagement sur AE antérieures à 2009 : - 12 534 € en AE.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### BILAN SYNTHÉTIQUE DE L’ACTION 1
 
@@ -4272,7 +4150,6 @@ Klaus (-1 772 647 € en AE et -1 415 609 € en CP de mise en réserve appliqu�
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 129 -->
 
 ### DÉPENSES DE FONCTIONNEMENT AUTRES QUE CELLES DE PERSONNEL : 15 € EN CP
 
@@ -4300,7 +4177,6 @@ Cette opération doit être ajoutée aux autres opérations prises en compte pou
 La dotation en LFI pour les dépenses d’investissement s’élevait à 1 040 863 € en CP, auxquels devait s’ajouter le rattachement de 350 000 € en AE=CP au titre de la participation des collectivités locales à l’acquisition de forêts par l’État et à des travaux de restauration de terrains en montagne, soit une dotation totale prévue de 350 000 € en AE et 1 390 863 € en CP. La dépense réalisée (-4 854 € en AE) correspond à un retrait d’engagement sur AE antérieures à 2009. L’écart avec la prévision de la LFI s’explique par l’absence, d’une part, de rattachement de fonds de concours dont le besoin n’a pas été confirmé et, d’autre part, de demandes de paiement au titre de l’acquisition de forêts par l’État en raison du retard technique pris dans l’acquisition du massif de la Commanderie. Il convient de préciser que les crédits destinés aux acquisitions de forêts par l’État sont également supportés par le Compte d’Affectation Spéciale « Gestion du patrimoine immobilier de l’État », lui même abondé par le produit des aliénations de forêts domaniales.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p130-t150 pages=130 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4342,7 +4218,6 @@ Ce montant est supérieur aux 162 613 999 € en AE et 172 454 862 € en CP ouv
 CP - le redéploiement complémentaire de 2 158 692 € en CP
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 131 -->
 
 <!-- tableau id=p131-t198 pages=131 -->
 - **Titre** : 2) A des reliquats de crédits de 14 204 € en AE correspondant à des AE du titre V affectées en local et non engagées fin 2009. ACTION n° 03 : Amélioration de la gestion des forêts
@@ -4381,7 +4256,6 @@ LFI : 17 874 676 € en AE et en CP La consommation des crédits est conforme à
 Cette dépense est justifiée dans la partie transferts aux entreprises ci-dessous. Retraits d’engagements sur AE antérieures à 2009 : - 2 919 € en AE
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p132-t163 pages=132 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -4419,14 +4293,12 @@ LFI : 150 000 € en CP Pour faire face aux conséquences de la tempête Klaus 8
 Cette opération s’ajoute aux dépenses de garantie des prêts bonifiés Klaus justifiées ci-dessus dans la partie dépenses de fonctionnement courant.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 133 -->
 
 ### Investissements forestiers : 27 310 309 € en AE 36 758 008 € en CP
 
 LFI : 26 677 633 € en AE et 34 808 463 € en CP. A ce montant de dépenses de transferts aux entreprises, il convient d’ajouter 9 675 896 € en AE exécutés en dépenses de transferts aux autres collectivités. Le montant total des dépenses s’élève donc à 36 986 205 € en AE et 36 758 008 € en CP. Les actions en faveur des investissements forestiers regroupent le plan chablis 99, la création de dessertes, l’investissement sylvicole et les chartes forestières de territoires établies dans le cadre de stratégies locales de développement. Des opérations de nettoyage et de reconstitution des forêts suite à la tempête Klaus ont également été mises en œuvre dans ce cadre. * Plan chablis 99 : 11 134 429 € en AE et 14 284 211 € en CP LFI : 16 930 713 € en AE et 24 427 161 en CP Les crédits ont soutenu financièrement les propriétaires forestiers autres que l’Etat qui ont reconstitué leurs forêts après la tempête de 1999. S’agissant de travaux lourds sur les peuplements forestiers, ceux-ci s’étalent généralement sur plusieurs années, générant des demandes de paiements réparties sur plusieurs exercices. Ce plan est cofinancé par l’Union européenne. L’écart de -5 M€ en AE et de – 10 M€ en CP par rapport à la LFI s’explique par l’arrivée à terme du plan chablis en 2009, un taux de chute important des engagements constatés par rapport à la prévision initiale du plan, l’ensemble des sylviculteurs touchés par la tempête de 99 n’ayant finalement pas demandé la reconstitution de leurs forêts détruites. * Dessertes forestières : 7 382 503 € en AE et 3 735 106 € en CP LFI : 4 371 822 € en AE et 3 653 115 € en CP Ces crédits financent la création de dessertes forestières pour améliorer l’accès aux parcelles forestières. La subvention permet le financement d'études préalables et de travaux et correspond à 20 % du coût total (35 % pour les dossiers s'inscrivant dans un schéma directeur ou dans le cadre d'une démarche territoriale). Ce dispositif est cofinancé par l'Union européenne. * Investissements sylvicoles : 1 645 273 € en AE et 1 471 691 € en CP LFI : 1 885 591 € en AE et 3 426 193 € en CP Ces crédits ont financé les investissements liés à la conversion de taillis ou taillis sous futaie en futaie et à l’amélioration des peuplements : élagage, dépressage, éclaircie consécutive à une sélection des tiges d’avenir. L'objectif de cette aide est d'améliorer la qualité et la stabilité de la forêt. Les bénéficiaires sont les propriétaires de forêts privées et leurs associations ainsi que les communes et leurs groupements. La subvention correspond à 50 % du coût total (60 % en zone de montagne ou NATURA 2000). Ce dispositif est cofinancé par l'Union européenne. * Stratégies locales de développement : 255 000 € en AE et 0 € en CP LFI : 322 580 € en AE et 137 605 € en CP Les stratégies locales de développement permettent de financer des chartes forestières de territoires et des plans de développement de massif. Les chartes forestières (article L. 12 du code forestier) sont des partenariats entre les acteurs du milieu forestier, afin de mener un programme d'actions pluriannuel donné destiné à faciliter le développement de la filière forêt - bois sur un territoire. Compte tenu de leur dimension multifonctionnelle, l’État et les collectivités territoriales apportent leur soutien aux efforts de coordination entrepris au niveau local à travers ces chartes. Celles-ci sont au nombre de 90 et concernent 20 % de la forêt métropolitaine. * Nettoyage et reconstitution des forêts dans le cadre de la tempête Klaus : 16 569 000 € en AE et 15 243 650 € en CP notifiés à l’ASP. LFI : 0 € en AE et en CP Ces dépenses correspondent essentiellement à des opérations de nettoyage pour préparer les replantations qui ont démarré sur une dizaine de milliers d’hectares, l’objectif sur 8 ans étant le nettoyage et le reboisement de 150 000 ha avec une aide moyenne par hectare de 2 750 € pour l’ensemble de l’opération nettoyage/reconstitution. Il s’agit d’aides directes qui n’étaient pas prévues en LFI et qui ont par conséquent été financées par le dégel de 452 162 € en AE et 1 294 283 € en CP, les reports de crédits de l’année précédente de 677 512 € en AE, le redéploiement au sein du programme 149 de 3 730 451 € en AE et 13 949 367 € en CP et des crédits ouverts dans le cadre du décret d’avance n° 2009-1368 du 09 novembre 2009 à hauteur de 11 708 875 € en AE.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 * Dispositifs forestiers anciennement gérés dans le cadre du programme des interventions territoriales de l’État (PITE) : 2 023 350 € en CP LFI : 3 166 927 € en AE et 3 164 389 € en CP Cette consommation correspond uniquement au paiement des restes à payer des dispositifs forestiers du PITE repris par le ministère de l’agriculture en 2009. Les dossiers nouveaux au titre de ces actions sont ventilés parmi les dispositifs d’investissement forestiers présentés ci-dessus (dessertes forestières, en particulier), ce qui explique l’écart entre cette donnée d’exécution et la LFI. Animation des filières régionales : 2 282 941 € en AE et 1 126 033 € en CP
 
@@ -4445,7 +4317,6 @@ LFI : 4 163 588 € en AE et 2 917 781 € en CP Compte tenu de la diversité de
 La dépense est justifiée avec les dépenses de transferts aux entreprises ci-dessus. Acquisitions de forêts par les collectivités : 48 903 € en CP Retraits d’engagements sur AE antérieures à 2009 : - 118 798 € en AE
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 135 -->
 
 ### TRANSFERTS AUX AUTRES COLLECTIVITES : 12 617 234 € EN AE ET 2 470 462 € EN CP
 
@@ -4480,7 +4351,6 @@ Ce montant est supérieur aux 48 997 897 € en AE et 56 653 820 € en CP ouver
 - environ 602 245 € en AE de sous-consommation en local.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p136-t147 pages=136 -->
 - **Titre** : ACTION n° 04 : Prévention des risques et protection de la forêt
@@ -4519,7 +4389,6 @@ LFI : 8 000 000 € en AE et en CP Il convient d’ajouter à ces 5 693 014 € 
 - de formation et d’information.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 137 -->
 
 L’écart avec la LFI est lié au gel et aux mouvements de fongibilité effectués au niveau des services déconcentrés entre les différents dispositifs. Retraits d’engagements sur AE antérieures à 2009 : - 220 920 € en AE
 
@@ -4555,7 +4424,6 @@ LFI : 8 920 029 € en AE et 8 584 147 € en CP Cette dépense est justifiée d
 Cette dépense est justifiée dans la partie transferts aux collectivités territoriales ci-dessous. Retraits d’engagements sur AE antérieures à 2009 : - 1 435 € en AE
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p138-t150 pages=138 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -4599,7 +4467,6 @@ Compte-tenu des contraintes de nomenclature du programme 149 pour laquelle des d
 - 2 600 407 € en AE et 183 432 € en CP de transferts aux autres collectivités. * Dont dépenses cofinancées transitant par l’ASP : 2 016 922 € en AE et 894 363 € en CP LFI : 3 630 568 € en AE et 3 161 049 € en CP Défense des forêts contre les incendies (DFCI) : 1 780 718 € en AE et 867 936 € en CP Travaux de restauration des terrains en montagne (RTM) : 236 204 € en AE et 26 427 € en CP * Dont dépenses non cofinancées transitant par les services déconcentrés : 11 542 867 € en AE et 9 087 139 € en CP LFI : 11 775 451 € en AE et 11 839 466 € en CP Les travaux de DFCI concernent les subventions, majoritairement accordées aux collectivités territoriales, pour la construction des infrastructures de défense contre les incendies (pistes d’accès, points d’eau, tours de guet, pare-feux etc.).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 149 Forêt 139 -->
 
 Les dépenses de RTM constituent des subventions, majoritairement accordées aux collectivités territoriales, pour :
 
@@ -4632,7 +4499,6 @@ Elles incluent -1 528 762 € de retraits d’engagements sur AE antérieures à
 La consommation effective de l’enveloppe 2009 s’élève donc à 44 511 441€ en AE et 40 092 470 € en CP.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Forêt Programme n° 149 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Ce montant est supérieur aux 42 235 020 € en AE et inférieur aux 42 229 517 € en CP ouverts par la LFI 2009, hors prévision de fonds de concours. Cet écart de 2 276 421 € en AE et -2 137 046 € en CP est lié : 1) A une évolution de la dotation de 5 016 558 € en AE et – 1 867 556 € en CP à l’issue des mouvements suivants :
 
@@ -4651,7 +4517,6 @@ Ce montant est supérieur aux 42 235 020 € en AE et inférieur aux 42 229 517 
 - 2 731 692 € en AE en local hors Klaus, comprenant 2 231 692 € d’AE du titre 5 affectées non engagées fin 2009 et environ 500 000 € de sous-consommation en local.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 149 Forêt 141 -->
 
 ## OPÉRATEURS
 
@@ -4701,7 +4566,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Forêt Programme n° 149 OPÉRATEURS PLR 2009 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -4749,7 +4613,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 149 Forêt 143 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -4798,7 +4661,6 @@ Les dépenses d'intervention (0,7 M€) comprennent, outre 0,4 M€ de dotation 
 Les recettes (38,7 M€) sont en hausse de 2 %. A noter, la diminution des ressources de l'État (- 0,9 M€) qui est largement compensée par la hausse de 24 % (+ 1,4 M€) des conventions passées par les CRPF avec les collectivités territoriales. Parmi celles-ci, les conventions passées avec les régions "Nord-Pas-de-Calais - Picardie" : + 42 %,
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Forêt Programme n° 149 OPÉRATEURS PLR 2009 -->
 
 Lorraine - Alsace : + 33 % et  Pays de la Loire : + 94 %. Les recettes fiscales (9,2 M€) correspondent à la taxe additionnelle sur le foncier non bâti boisé (les CRPF et le CNPPF sont financés par 50 % de la taxe additionnelle reversée par le fonds national de péréquation de l'association permanente des chambres d'agriculture).
 
@@ -4840,7 +4702,6 @@ S'agissant de la réalisation 2009 :
 Les montants figurant sur la ligne "action 01" intègrent la subvention de fonctionnement versée à l'IFN (12,450 M€) et les crédits alloués à l'ONF au titre de l'Arboretum des Barres (0,265 M€) ainsi que les conventions passées par le MAAP avec l'ONF et l'IFN.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 149 Forêt 145 -->
 
 Les subventions pour charges de service public de l'action 02 ne concernent que l'ONF. Elles comprennent le versement compensateur TTC (144 M€) et la subvention destinée à compenser la hausse du taux de CAS pensions (18,521 M€).
 
@@ -4895,7 +4756,6 @@ Les subventions pour charges de service public relatives aux MIG ONF figurent su
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Forêt Programme n° 149 OPÉRATEURS PLR 2009 -->
 
 <!-- tableau id=p146-t137 pages=146 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4945,7 +4805,6 @@ Globalement, l'année 2009 ressort en déficit de 12,2 M€, soit quasiment l'é
 - Plan d'économies sur les charges (achats externes, sous-traitance et dépenses de personnel) ;
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2009 OPÉRATEURS Programme n° 149 Forêt 147 -->
 
 - Versement par le ministère de l'alimentation, de l'agriculture et de la pêche d'une subvention exceptionnelle de crise de 19 M€ ;
 
@@ -4980,7 +4839,6 @@ Compte de résultat 2009 : Globalement, les dépenses s'élèvent à 14,679 M€
 - Un prélèvement sur le fonds de roulement de 0,505 M€ (à comparer à 0,171 M€ en 2008). Il en résulte un fonds de roulement au 31/12/2009 de 2,639 M€. Le projet de fusion de l'ONF avec l'IFN décidé le 11 juin 2008 par le conseil de la modernisation des politiques publiques est abandonné, l'autorité de la concurrence ayant rendu un avis défavorable (avis n° 09-A-33 du 29 septembre 2009).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -5049,7 +4907,6 @@ Prévention des risques et protection de la forêt
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 149 Forêt 149 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -5092,7 +4949,6 @@ Modalités de déversement
 Les déversements externes vers le programme correspondent à la part des moyens en personnel et en fonctionnement d’une part de l’Agence de services et de paiement (ASP) (programme « Économie et développement durable de l’agriculture, de la pêche et des territoires », d’autre part des services déconcentrés (directions régionales et départementales) ainsi que de l’administration centrale et des moyens communs du ministère de l’alimentation, de l’agriculture et de la pêche (MAAP) (programme « Conduite et pilotage des politiques de l’agriculture ») mobilisée pour la réalisation du programme « Forêt ». Au total, les moyens mobilisés pour ce programme sont de 566 ETPT environ. Pour les services déconcentrés et l’administration centrale du MAAP, 61 % sont en provenance des DDAF-DDEA, 31 % des DRAAF-DAF et 8 % de l’administration centrale. Ces évaluations sont issues d’enquêtes d’activités menées dans les structures concernées. Pour les services déconcentrés, le champ couvert est l’ensemble de la communauté de travail, y compris les mises à disposition en provenance d’autres administrations. Les opérateurs ne sont pas inclus.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Forêt Programme n° 149 ANALYSE DES COÛTS PLR 2009 -->
 
 Répartition des ETPT des services déconcentrés et de l’administration centrale (programme « Conduite et pilotage des politiques de l’agriculture ») entre les actions du P149 « Forêt »
 
@@ -5113,7 +4969,6 @@ Les fonctions « support » ont été réparties entre les actions au prorata du
 En 2009, les dépenses complètes s’élèvent à 444,3 M€. Les actions de politique publique de ce programme bénéficient des moyens en provenance du programme soutien 215 « Conduite et pilotage des politiques de l’agriculture » pour un montant de 46,7 M€ et des moyens de l’Agence de services et de paiement (ASP) en provenance du programme « Économie et développement durable de l’agriculture, de la pêche et des territoires » pour un montant de 0,4 M€. Ces déversements représentent chacun de l’ordre de 7 % des déversements de chaque programme. Sur les 46,7 M€ en provenance du programme soutien, 38,2 M€ sont des dépenses de personnel, essentiellement des services déconcentrés (55,5 M€). Les dépenses complètes du programme sont supérieures de 88,1 M€ à la prévision. Cette supériorité reflète largement les variations de crédits par rapport à ceux inscrits en LFI 2009, pour financer les mesures de soutien à la filière bois à la suite de la tempête Klaus de janvier 2009. L’abondement du programme a surtout concerné l’action « Développement économique de la filière forêt-bois », pour laquelle l’écart des dépenses complètes à la prévision est la plus forte. Seule l’action « Prévention des risques et protection de la forêt » affiche des dépenses complètes inférieures à la prévision en raison d’une évolution négative des crédits directs alors que les déversements sont plus importants que prévus. Des déversements supérieurs à la prévision n’expliquent qu’1,5 M€ de l’écart sur l’ensemble des dépenses complètes du programme : les déversements en provenance du programme soutien sont plus élevés que prévus tandis que les déversements de l’ASP vers le présent programme sont inférieurs à la prévision. Par rapport à l’exécution 2008, les dépenses complètes sont supérieures de 91,4 M€. Cette situation résulte de la hausse des crédits directs (+ 92,1 M€) tandis que les déversements à destination du programme diminuent faiblement. Ce léger recul recouvre une baisse des déversements en provenance du programme « Économie et développement durable de l’agriculture, de la pêche et des territoires » et une faible hausse des déversements en provenance du programme soutien. Par action, seule la « Prévention des risques et protection de la forêt » affiche des dépenses complètes moins élevées qu’en 2008.
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2009 ANALYSE DES COÛTS Programme n° 149 Forêt 151 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -5154,7 +5009,6 @@ Par action, les écarts sont nettement positifs pour les actions « Développeme
 # PROGRAMME 206
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 153 -->
 
 ### PROGRAMME 206
 
@@ -5175,7 +5029,6 @@ Par action, les écarts sont nettement positifs pour les actions « Développeme
 <!-- /sommaire -->
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -5202,7 +5055,6 @@ Conformément aux recommandations de l’audit interne de 2007, une mission des 
 La rationalisation des ordres de service, qui traduisent les actions du programme, s’est poursuivie. Ce travail, qui devrait s’achever en 2010, permettra à l’administration centrale d’évaluer l’impact en termes d’effectifs des instructions données aux services déconcentrés, qui pourront ainsi mieux suivre leur programmation et mieux gérer les priorités en situation de crise. La réalisation des actions du programme dans les services déconcentrés mobilise en effet plus de cinq mille personnes (5 203 ETP) qui assurent le contrôle de plus de 400 000 établissements où sont manipulées des denrées alimentaires et de plus de 300 000 exploitations agricoles.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 155 -->
 
 <!-- tableau id=p155-t154 pages=155 -->
 | RÉCAPITULATION DES | + | OBJECTIFS ET INDICATEURS DE PERFORMANCE |  |  |  |
@@ -5226,7 +5078,6 @@ La rationalisation des ordres de service, qui traduisent les actions du programm
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5259,7 +5110,6 @@ La rationalisation des ordres de service, qui traduisent les actions du programm
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 157 -->
 
 <!-- tableau id=p157-t254 pages=157 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -5288,7 +5138,6 @@ La rationalisation des ordres de service, qui traduisent les actions du programm
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5337,7 +5186,6 @@ La rationalisation des ordres de service, qui traduisent les actions du programm
 <!-- /tableau -->
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 159 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -5359,7 +5207,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p160-t236 pages=160 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5401,7 +5248,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 161 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -5450,7 +5296,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p162-t137 pages=162 -->
 - **Titre** : OUVERTURES PAR VOIE DE FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUIT
@@ -5513,7 +5358,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation CRÉDITS DU PROGRAMME Programme n° 206 163 -->
 
 <!-- tableau id=p163-t230 pages=163 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5524,7 +5368,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES5
 
@@ -5549,7 +5392,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^5]: 5 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 6 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2009 ou 2008) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 165 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -5585,7 +5427,6 @@ Action n°06 (44,99%)
 Action n°08 (0,38%)
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -5596,7 +5437,6 @@ er
 janvier 2010, à l’échelon départemental, par la mise en place de directions départementales interministérielles associant les services de contrôles vétérinaires et phytosanitaires, les unités départementales de la répression des fraudes et le champ de l’action sociale relevant de l’action sanitaire et sociale, de la jeunesse et des sports sous l’angle commun de la protection des populations.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 167 -->
 
 ### RÉCAPITULATION DES ACTIONS
 
@@ -5615,7 +5455,6 @@ ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sani
 ACTION n° 08 : Qualité de l’alimentation et offre alimentaire
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5646,7 +5485,6 @@ Cependant l’analyse de risque mise en place a eu un plein effet à partir de 2
 L’interdiction de certaines substances actives, actée dans le cadre du plan ECOPHYTO 2018, a pu conduire à une nouvelle augmentation des non-conformités en 2009 liée au temps nécessaire d’adaptation des utilisateurs à ces retraits. Malgré sa révision en PAP 2010, la cible 2011 (18 %) sera difficile à atteindre dans ce contexte.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 169 -->
 
 ### OBJECTIF n° 2 : Améliorer et préserver l’état sanitaire du cheptel dans l’intérêt de la santé publique tout en maîtrisant les dépenses publiques dans les filières animales
 
@@ -5682,7 +5520,6 @@ Les régions d’outre-mer ne sont pas comptabilisées dans cet indicateur en ra
 La réduction de l’incidence de l’ESB se confirme depuis 2005 mais reste d’une interprétation incertaine : 31 cas en 2005, 8 cas en 2006, 9 cas en 2007, 8 cas en 2008 et 10 cas en 2009. Ces résultats témoignent d’une tendance à l’éradication de la maladie issue de la consommation de farines de viande. La poursuite de la surveillance, fortement encadrée dans un dispositif communautaire, permet de s’assurer que le plancher à moins de 10 cas observés depuis 2006 correspond bien à l’incidence naturelle de la maladie. Ce résultat est la conséquence des mesures de prévention (arrêt de l’utilisation des farines de viande dans l’alimentation animale et élimination spécifique des matériaux à risques spécifiés - MRS - en abattoir) associées à une politique d’éradication appuyée sur un dépistage systématique en abattoir (2 240 490 tests en 2006, 2 163 410 tests en 2007, 2 163 135 tests en 2008, 1 526 862 tests en 2009) et en équarrissage (257 372 tests en 2006, 258 588 tests en 2007, 314 555 tests en 2008, 300 013 tests en 2009), et l’élimination des animaux probablement contaminés en même temps que l’animal positif (abattage de la cohorte). Au 1er janvier 2009, par application d’une décision communautaire de novembre 2008 fortement soutenue par la France, les pays dont la situation sanitaire est bonne pourront porter l’âge de test des bovins à l’abattoir de 24 mois à 30 mois. La baisse du coût unitaire de la surveillance commence à être visible en 2009 du fait d'une réduction de la part du coût de tests à l'abattoir alors que la part du coût des tests à l'équarrissage reste relativement stable. La baisse est engagée par rapport à 2008. L’état sanitaire global du cheptel français est très satisfaisant à l’égard des maladies classiques (tuberculose, brucellose, leucose bovine…), malgré le constat de quelques résurgences locales persistantes de tuberculose. De nombreux efforts ont été accomplis pour faire face à l’épidémie de fièvre catarrhale ovine (FCO) qui sévit, sous une forme nouvelle, sur l’ensemble des ruminants depuis la fin de l’année 2006. Une campagne de vaccination simultanée des bovins contre les sérotypes 1 et 8 a été engagée en 2008 et poursuivie en 2009. Une fois de plus, la capacité des services déconcentrés à assurer une réponse rapide et efficace à toute suspicion de maladie épizootique se révèle essentielle. C’est pourquoi a été créée, lors de la réorganisation de l’administration centrale en 2008, une mission des urgences sanitaires en charge notamment de la coordination des plans d’urgence. L’objectif 2009 d'évaluation de ces plans n’a pas été atteint mais le retard pris a néanmoins été rattrapé partiellement. Ce résultat laisse présager pour 2010 un taux de réalisation proche de la cible. OBJECTIF n° 3 : S’assurer que les conditions de vie et d’utilisation des animaux soient conformes aux normes de santé publique vétérinaire
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### INDICATEUR 3.1 : Taux d’élevages ne respectant pas les normes de santé publique vétérinaire dans les domaines
 
@@ -5703,7 +5540,6 @@ Cet indicateur est un indicateur d’effet plus que de résultat étant donné q
 L’identification bovine reste source de nombreuses non conformités qui sont imputables pour plus de 80 % à l’éleveur et pour moins de 20% au système d’identification (erreurs de saisie, retards divers…). Le renforcement de la tutelle des établissements départementaux de l’élevage (EDE), qui prendra son plein effet sur la période 2011-2013, devrait permettre par le biais d'indicateurs de suivi et d'audits techniques des EDE de parvenir à faire baisser les taux de non conformité. Les voies d’amélioration restent le renforcement de l’encadrement de la délégation de service public de l’identification. Le taux de non-conformités augmente en 2009 par rapport à 2008 : le taux est de 18,16 % pour la seule métropole (contre 13,48 % en 2008) ; le taux d’anomalie des DOM-COM est de 42,86 % (contre 39,07 % 2008). La cible 2011 en PAP 2010 avait été révisée à 12 % au lieu de 10 % en PAP 2009 afin d'anticiper cette évolution. L’Outre-mer présente une situation particulière du fait d’une identification du cheptel souvent défaillante. Des efforts particuliers de communication sont réalisés dans ces territoires pour modifier des pratiques très traditionnelles. L'interprétation de l'indicateur reste difficile en 2009 du fait du transfert des contrôles vers l'ASP (Agence de service et de paiement) et du décalage de la date de début de campagne en 2009 ayant des conséquences sur les saisies des anomalies dans les applications. Néanmoins, même si le taux d'anomalie par élevage augmente entre 2008 et 2009, on constate que le taux d'anomalies global à l'animal ne suit pas la même tendance. En effet, même si on observe un léger tassement dans l'amélioration de la traçabilité bovine confirmée par les données portant sur la conformité globale de l'identification de l'animal, le taux de conformité global de l'animal reste élevé. En 2008, 98,0% des animaux sont conformes (97,9 % en 2007) sur les point suivants : cohérence des données de la BDNI avec les animaux présents sur le terrain, présence de boucles, présence de passeports. Ces résultats peuvent s'expliquer par l'amélioration de la qualité des contrôles et l'allègement des sanctions.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 171 -->
 
 En 2009, les non-conformités les plus graves, liées à l’utilisation d’activateurs de croissance et résultant de la volonté de frauder, restent absentes malgré une pression de contrôles maintenue à un niveau élevé (5 315 analyses en 2008, 4675 en 2009). L’usage incorrect des antibiotiques en élevage ou le non respect des délais d'attente avant envoi à l'abattoir a été détecté sur deux cas parmi les 4 325 analyses effectuées sur des porcs contrôlés en 2009 (4 237 analyses en 2008). Le maintien à bas niveau des non-conformités de santé publique vétérinaire en élevage passe par le renforcement du ciblage de contrôles, un meilleur encadrement des structures en charge de l’identification et la diffusion des règles applicables à l’utilisation du médicament vétérinaire. OBJECTIF n° 4 : Réduire les facteurs de risques des maladies transmises par les aliments d’origine animale
 
@@ -5724,7 +5560,6 @@ Commentaires techniques
 La réduction des facteurs de risques des maladies transmises par les aliments impose de réduire la première cause de toxi-infection alimentaire que constituaient jusqu’à présent les salmonelloses. On constate en 2009 la poursuite de la baisse du taux d’infection. Parallèlement, le nombre de cas humains détectés dans le réseau sentinelle de laboratoires baisse depuis 2004 (3 897 cas), passant de 2 645 cas en 2006 à 2 187 cas en 2007, et diminuant encore en 2008 à 1 913 cas et en 2009 à 1 177 cas. Cela traduit l’impact favorable du programme en matière de santé publique, même s’il convient de considérer ces chiffres avec prudence compte tenu du fait que tous les cas ne sont pas identifiés par les réseaux de laboratoires. Par ailleurs, compte tenu de la survenue de plusieurs toxi-infections alimentaires à partir d'œufs de poules originaires d'autres pays de l'Union européenne en 2009, les cas relevés ne se rattachent pas tous à la production d'œufs de poule d'origine française, témoignant ainsi des progrès de la qualité de la production nationale. L’efficacité de ce programme de lutte a progressé avec la mise en œuvre des recommandations issues de l’audit interne de fin 2006. Ainsi, l’évolution du taux peut être liée aux évolutions réglementaires nationales survenues le 15 mars 2007 qui ont conduit à une plus grande vigilance dans ce domaine. Par ailleurs, la sensibilité des tests bactériologiques a augmenté d’environ 10 % du fait de la mise en cohérence de la norme d’analyse utilisée avec la norme européenne. Enfin, les contrôles de l’État ont été renforcés par un nombre supérieur de prélèvements à réaliser lors de contrôles inopinés ou lors des enquêtes consécutives aux toxi-infections alimentaires. La cible 2011 (1,5 %) révisée en PAP 2010 est plus ambitieuse que la cible 2011 du PAP 2009 (2 %) qui était prudente en raison de l’augmentation sensible des contrôles induite par l’évolution de la réglementation européenne. Les excellents résultats montrent que l’assainissement du cheptel est réalisé en profondeur et que les perspectives d'atteinte de la cible 2011 révisée sont réalistes.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ### OBJECTIF n° 5 : S’assurer de la fiabilité des systèmes d’inspection dans le cadre d’une organisation efficiente
 
@@ -5745,7 +5580,6 @@ Ce coût est un coût complet par inspection qui intègre : la masse salariale, 
 La démarche qualité a harmonisé les méthodes d’inspection en généralisant l’usage de grilles d’inspections dans les différents domaines de la portée d’accréditation. Les données collectées lors des inspections sont systématiquement enregistrées dans le système d’information. Le coût moyen d'une inspection réalisée sous assurance qualité baisse fortement entre 2008 et 2009. Plus que de la baisse du coût réel, il s’agit de l’effet de la montée en charge du dispositif de mesure de l’indicateur : la réalisation 2008 a été sans doute surestimée. La mise en place des outils de mesure et notamment de l’outil de gestion des affectations opérationnelles des agents du programme 206 s’achèvera en 2010. Pour 2009, 137 000 inspections sont prises en compte dans cet indicateur (contre 82 000 en 2008). Le nombre total d’inspections réalisées et susceptibles d’être comptabilisées par cet indicateur est d’environ 300 000.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 173 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5792,7 +5626,6 @@ La démarche qualité a harmonisé les méthodes d’inspection en généralisan
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p174-t113 pages=174 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -5830,7 +5663,6 @@ Les sorties du programme 2006 ont été moindres que prévues : 142 ETP pour une
 Le nombre de recrutements réalisé s’est élevé à 64 ETP (80 % en catégorie B et C et 20 % en catégorie A), soit un nombre très inférieur aux 171 ETP prévus en LFI 2009.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 175 -->
 
 Les dates moyennes d’entrée sont les suivantes :
 
@@ -5875,7 +5707,6 @@ Les dates moyennes d’entrée sont les suivantes :
 En 2009, le montant des dépenses de personnel hors cotisation au CAS pensions s’est élevé à 207,05 M€, pour une dotation prévue en LFI 2009 de 205,9 M€, soit une sous-exécution de 1,15 M €.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Les principaux facteurs d'évolution de la masse salariale en 2009 permettent d'expliquer l'exécution des crédits de titre 2 hors CAS pensions par :
 
@@ -5924,7 +5755,6 @@ Les coûts moyens indiciaire et indemnitaire (y compris charges sociales mais ho
 Les mesures catégorielles 0,7 M€, comprennent (cf. tableau ci-dessous pour les détails) : les mesures statutaires (0,009 M€), les mesures indemnitaires (0,48 M€) et la poursuite des plans de requalification (0,25 M€).
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 177 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -5965,7 +5795,6 @@ Les chiffres du bilan social 2009 n'étant pas connus, les données concernant l
 Les dépenses hors personnel du programme 206 s’élèvent en 2009 à 379 626 350 € en AE et 442 320 412 € en CP. Ces dépenses incluent 4 642 908 € de retraits d’engagements sur AE antérieures à 2009, qui diminuent d’autant la consommation réelle des AE de 2009. La consommation effective de l’enveloppe 2009 s’élève donc à 384 269 258 € en AE et 442 320 412 € en CP. Ce montant est supérieur aux 253 157 324 € en AE et 308 657 324 € en CP ouverts par la LFI 2009, hors prévision de fonds de concours.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Cet écart de + 131 111 934 € en AE et + 133 663 088 € en CP est lié pour l’essentiel aux mouvements de crédits intervenus en cours de gestion :
 
@@ -6016,7 +5845,6 @@ Le reliquat de 27 147 380 € en CP recouvre :
 3 022 337 € en local).
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 179 -->
 
 <!-- tableau id=p179-t184 pages=179 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -6058,7 +5886,6 @@ Le reliquat de 27 147 380 € en CP recouvre :
 Le calcul des CP consommés en 2009 sur engagements antérieurs à 2009 (6) a été effectué comme suit : Action 1, 2 et 3 du programme : 7,59 M€ Ce différentiel correspond principalement à la construction du laboratoire national de la protection des végétaux et aux créances nées à l’encontre des laboratoires d’analyses dans le cadre de la lutte contre les ESST et de la réalisation des plans de contrôle et de surveillance. Action 5 du programme : 56,79 € Ce montant concerne le service public de l’équarrissage (cf infra) dont la dette au 31/12/2009 s'élève à 9,8 M€ et devrait être apurée début 2011 par le biais de la subvention annuelle, la totalité de la subvention SPE 2010 devant servir à rembourser les lignes de crédits ayant  financé l’avance 2009 de 20 M€.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6094,7 +5921,6 @@ LFI : 1 773 227 € en AE=CP Aux termes de la Convention Internationale pour la 
 - à la surveillance renforcée des végétaux, notamment au titre de la recherche d'OGM dans les semences à l'importation.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 181 -->
 
 Au niveau central, les actions menées par le MAAP (2 781 745 € en AE et 3 059 554 € en CP) recouvrent principalement :
 
@@ -6117,7 +5943,6 @@ LFI : 2 452 500 € en AE=CP L’action réalisée dans le domaine des intrants 
 - diverses conventions relatives à l’acquisition de références sur les propriétés des produits stimulateurs de croissance et développement des plantes, au suivi des évolutions réglementaires en matière de mise sur le marché de matières fertilisantes organiques ou encore à la mise au point d'une méthodologie de contrôle de la qualité des composts à base d'ordures ménagères et de boues (30 000 € en CP).
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Par ailleurs, des achats de documents sécurisés (certificats phytosanitaires d’exportation ou de réexportation) ont été réalisés, la législation imposant une protection contre la falsification (graphisme, support fiduciaire, éléments de traçabilité, contremarque). L’Imprimerie nationale, dépositaire des maquettes, assure un tirage annuel (91 000 exemplaires/an, soit 28 479 €). Outre les moyens mobilisés au niveau central, les services de la protection des végétaux participent activement au contrôle des conditions de production des végétaux à hauteur de 2 074 897 € en AE et 1 762 173 € en CP. Les dépenses supportées localement concernent à titre principal :
 
@@ -6134,7 +5959,6 @@ Par ailleurs, des achats de documents sécurisés (certificats phytosanitaires d
 LFI : 1 280 000 € en AE=CP Expérimentation de bonnes pratiques agricoles : 446 195 € AE ; 398 195 € en CP Au niveau déconcentré, les DRAAF ont la charge de l’expérimentation de bonnes pratiques agricoles et d’itinéraires techniques induisant des modes de production plus respectueux de la santé et de l’environnement, réalisée chez des agriculteurs volontaires. Celle-ci consiste en la mise en place d’essais de mise au point de méthodes de lutte ayant pour objectifs : - la substitution de pesticides retirés du marché en raison de leur profil toxicologique, - une meilleure protection de l’opérateur, du consommateur et de l’environnement, - la recherche de méthodes alternatives à la lutte chimique, notamment grâce à des solutions adaptées à l’agriculture biologique. Ecophyto 2018 : 490 246 en AE ; 215 578 € en CP Le MAAP a installé le 26 juin 2008 une commission des usages orphelins chargée de piloter des actions entre différents partenaires pour résoudre la problématique des usages mineurs ou orphelins mal pourvus et supporter une production française de qualité dans le cadre des ambitions du Grenelle de l'environnement. En effet, pour les industries phytopharmaceutiques, la lutte contre certaines maladies des plantes, notamment pour les petites filières peu rentables, présente aujourd'hui des insuffisances, voire des impasses techniques que le seul jeu du marché des produits phytopharmaceutiques pourrait ne pas satisfaire. Ces usages orphelins impliquent une attitude proactive dans la recherche de solutions durables de protection des cultures et une mobilisation coordonnée des différentes parties prenantes (filières professionnelles, instituts techniques, firmes, administration, AFSSA). Pour ce faire, la commission des usages orphelins s'appuie sur un comité technique opérationnel et sur les travaux de groupes thématiques par filière où sont impliqués les professionnels, les instituts techniques, les firmes et l'AFSSA (bonnes pratiques des laboratoires / appui à l'expérimentation). Dans le cadre de la commission des usages orphelins, ont été considérés comme prioritaires les travaux visant à caractériser les différentes souches de Beauvaria et d’obtenir des AMM en France sur les cultures mineures ou orphelines. Par ailleurs, des essais d’efficacité biologique ont été mis en place sur les principaux ravageurs (charançons du palmier, insectes du sol…), actuellement dépourvus de solutions (137 540 € en AE et 41 256 € en CP).
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 183 -->
 
 #### POSEIDOM : AE=CP=117 824 €
 
@@ -6149,7 +5973,6 @@ LFI : 1 453 184 € en AE=CP Le laboratoire national de la protection des végé
 LFI : 800 000 € en AE=CP Créé en 1989, le Département de la santé des forêts a pour mission de surveiller les forêts de la métropole. Il est sollicité par les gestionnaires forestiers pour tous problèmes relatifs à la santé des arbres et leur apporte diagnostic et conseil. Toutes les informations collectées au travers des différents réseaux de surveillance sont rassemblées dans une base de données, véritable mémoire phytosanitaire de la forêt française. Leur analyse contribue à développer la capacité d'expertise du Département de la santé des forêts et fournit des éléments pour l'information des partenaires forestiers, et du citoyen en général. Les dépenses de fonctionnement correspondent principalement aux actions du Département de la santé des forêts (impressions - dont celle du bilan annuel - matériel, analyses mycologiques, réunion des correspondants à l'occasion des 20 ans du DSF). La consommation des crédits de fonctionnement est inférieure à celle initialement prévue dans la mesure où un certain nombre de dépenses ont été, en gestion, effectuées en dépenses d’intervention (cf infra AE : 628 463 € ; CP : 539 355 €).
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p184-t150 pages=184 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -6186,7 +6009,6 @@ LFI : 230 000 € en AE=CP Ces crédits ont été dépensés sous la forme de d�
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 185 -->
 
 ### DEPENSES D’INTERVENTION : 11 982 370 € EN AE ET 12 566 806 € EN CP
 
@@ -6199,7 +6021,6 @@ LFI : 8 000 € en AE et 1 508 000 € en CP Surveillance du territoire : 583 47
 LFI : 1 640 000 € en AE=CP Dans le domaine de la santé végétale, la gestion de foyers consiste à assurer non seulement le traitement obligatoire des productions végétales mais également dans certains cas l'indemnisation des producteurs. En cas d'arrachage ordonné par l'administration par mesure de précaution, une indemnisation peut être opérée dans les conditions prévues à l'article L. 251-9 du code rural qui prévoit notamment de responsabiliser les professionnels quant à la qualité sanitaire de leur production via la mise en place de caisses de solidarité. Chrysomèle du maïs : Dans le secteur maïs, les modalités de participation de l'État pour la lutte contre la Diabrotica virgifera virgifera (Le Conte) ont été fixées par arrêté du 24 juillet 2009. Les mesures mises en place en 2009 suite aux foyers intervenus en 2008 et 2009 seront indemnisées en 2010. Sharka : La sharka est une grave maladie virale, qui affecte principalement les vergers de pêchers, abricotiers et pruniers des régions Languedoc-Roussillon, Rhône-Alpes, et Provence-Alpes-Côte-d’Azur. En raison de l’importance des risques encourus par les cultures (maladie non guérissable qui induit des défauts d’aspect empêchant la commercialisation des fruits), tout arbre isolé contaminé doit être détruit et toute parcelle infestée (en fonction d'un seuil par région) doit être arrachée. Mouche du brou de la noix : indemnisations accordées aux nusiculteurs de l'Isère et de la Drôme
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Meloidogyne chitwoodi et Meloidigyne fallax (nématodes à galles) : l'État a participé au préjudice économique subi pour 231 ha contaminés en Picardie. Des destructions de pommes de terre ont été nécessaires dans le cadre de la lutte obligatoire contre ces organismes nuisibles. Organisation européenne et méditerranéenne pour la protection des plantes (OEPP) : Le décret de transfert n° 2009-1448 du 24 novembre 2009 a transféré 95 000 € en AE=CP du programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire » de la mission « Ecologie, développement et aménagement durables » vers le programme 206. Ce transfert permet le remboursement partiel au ministère de l’alimentation, de l’agriculture et de la pêche de la contribution française au financement de l’Organisation européenne et méditerranéenne pour la protection des plantes (104 200 €).
 
@@ -6224,7 +6045,6 @@ L’écart à la LFI s’explique par le fait que les dépenses ont été financ
 - une convention avec l’Université d’Orléans relative aux ravageurs sur conifères (10 000 €). Le différentiel AE-CP (89 109 €) correspond à des conventions relatives à l’identification des marqueurs physiologiques précoces de vulnérabilité chez les arbres, aux évolutions des communautés de champignons parasites et aux ravageurs sur conifères introduits.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 187 -->
 
 ### Suivi des risques sanitaires et phytosanitaires FREDON : AE : 8 374 712 € ; CP : 8 201 201 €
 
@@ -6237,7 +6057,6 @@ Les dépenses de l’action 1 s’élèvent en 2009 à 23 624 684 € en AE et 3
 - le rattachement des reports de 2008 sur 2009 : 148 928 € en AE et 2 524 925 € en CP, dont 148 928 € en AE=CP de fonds de concours tardifs, - le rattachement de fonds de concours : 285 084 € en AE et 2 537 747 € en CP, - le décret de transfert n° 2009-1448 du 24 novembre 2009 : + 95 000 € en AE=CP depuis le programme 217 « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire » pour permettre au MAAP de payer la contribution française au financement de l’Organisation européenne et méditerranéenne pour la protection des plantes (OEPP), - l’annulation de la mise en réserve initiale appliquée lors de la programmation initiale des crédits : -827 245 € en AE et -974 791 € en CP, - l’affectation du dégel au financement des impasses supportées par cette action : 2 000 000 € en AE et 1 600 000 € en CP, - le redéploiement de crédits, essentiellement depuis l’action 3 du programme 206 : +6 044 705 € en AE et +4 721 471 € en CP, principalement au titre des transferts aux FREDON.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p188-t147 pages=188 -->
 - **Titre** : ACTION n° 02 : Lutte contre les maladies animales et protection des animaux
@@ -6282,7 +6101,6 @@ LFI : 35 255 850 € en AE=CP Dont crédits Etat : 18 299 227 € en AE=CP Dont 
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 189 -->
 
 L’Union européenne participe aux programmes d’éradication et de surveillance des encéphalopathies spongiformes transmissibles via un cofinancement des tests réalisés en année n-1. Pour 2009, le cofinancement communautaire est de 16 907 414 € au titre :
 
@@ -6307,7 +6125,6 @@ Le maintien pour la campagne 2009-2010 du caractère obligatoire de la vaccinati
 - filière porcine et sangliers : Les actions phares concernent la lutte contre la maladie d’Aujeszky, la réalisation d’enquêtes sur la prévalence de la trichinellose et la lutte contre les pestes porcines, et plus récemment, le H1N1nv. Comme en 2008, une campagne de vaccination orale des sangliers contre la peste porcine classique (PPC) a été menée. L’objectif d’éradication de cette maladie dans la faune sauvage des départements de la Moselle et du Bas-Rhin ne semble pas atteint, même si le dernier cas déclaré dans cette zone date de mai 2007 (sur plus de 10 000 analyses réalisées dans la zone chaque année). Au niveau central, ont été payées à titre principal des conventions avec l'AFSSA (maladie d’Aujeszky, évaluation de la vaccination orale du sanglier sauvage contre la PPC, activité de LNR pour les virus influenza porcins), l’ONCFS (efficacité de la vaccination orale du sanglier sauvage contre la PPC, plan de surveillance relatif à la trichine) et l’Agence de sélection porcine (dépistage en sélection-multiplication).
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - filière avicole : Les dépenses sont liées à la réalisation d’enquêtes sérologiques et virologiques sur l’influenza aviaire dans l’avifaune et dans les élevages, notamment dans les élevages de canards reproducteurs.
 
@@ -6350,7 +6167,6 @@ Le maintien pour la campagne 2009-2010 du caractère obligatoire de la vaccinati
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 191 -->
 
 L’écart entre AE et CP sur le dispositif de gestion des maladies hors EST (4 939 659 €) correspond à l’engagement de conventions en administration centrale (1 166 174 €) et aux visites sanitaires au sein de la filière bovine (4 773 485 €) dont le paiement interviendra en 2010. 17 601 539 € en AE=CP de fonds communautaires ont été rattachés à la gestion 2009 :
 
@@ -6385,7 +6201,6 @@ Ces crédits ont financé la réalisation d’un certain nombre d’études scie
 Ces crédits ont également financé différentes actions de communication (élaboration d'un guide de bonnes pratiques pour l’élevage des chiens et chats, QCM d’évaluation de connaissances pour l’obtention du certificat de capacité d’entretien des animaux de compagnie, rédaction d’un vade-mecum sur l'animal de compagnie, rédaction d’un document destiné à responsabiliser les propriétaires de chiens etc.).
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Contrôle de l’alimentation animale et du médicament vétérinaire : AE = 9 264 599  € ; CP = 8 963 153 € LFI : 9 453 450 € en AE=CP
 
@@ -6438,7 +6253,6 @@ Ces dépenses intègrent notamment l’achat de matériel pour l’équipement e
 Les crédits d’intervention de la LFI s’élèvent pour l’action 2 à 30 526 034 € en AE=CP (+648 755 € en AE= CP) suite à une erreur de saisie sous farandole de l'amendement gouvernemental en faveur de l'emploi de minoration de crédits sur le programme 206 (impacté sur l'action 2 au lieu de l’action 3).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 193 -->
 
 ### Lutte contre les EST : AE = 3 168 735 € ; CP = 2 481 430 €
 
@@ -6459,7 +6273,6 @@ LFI : 33 899 149 € en AE=CP Dont crédit Etat : 16 942 525 € en AE=CP Dont p
 - au suivi de la vaccination contre la fièvre catarrhale ovine avec la Fédération Nationale des Groupements de Défense Sanitaire (1 204 000 €) - des études ou conventions (638 348 €), notamment avec l’Office National de la Chasse et de la Faune Sauvage (ONCFS) dans le cadre de la lutte contre la rage et l'échinococcose alvéolaire, le suivi sérologique des élevages de canards reproducteurs contaminés par le virus influenza, la réalisation d’une étude épidémiologique sur la tuberculose bovine, la surveillance de la tuberculose sur les animaux sauvages, la surveillance du virus Influenza dans l'avifaune en 2009…
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 En service déconcentré : 25 044 018 € en AE et 26 222 027 € en CP Les postes de dépenses correspondent à l’indemnisation des éleveurs dans le cadre d’abattage total ou partiel d’un troupeau suite à la reconnaissance par un expert d’un foyer d’une maladie réglementée par le code rural. Le tableau ci-dessous indique le montant des crédits de paiement délégués spécifiquement aux DRAAF sur leur demande en sus du montant programmé dans leur budget opérationnel de programme. En effet, au moment où est construite la programmation budgétaire initiale, il est impossible de prévoir l’endroit où peuvent apparaître des foyers de maladie réglementée. C’est pourquoi il est constitué une réserve nationale afin de faire face à ces dépenses.
 
@@ -6510,7 +6323,6 @@ En service déconcentré : 25 044 018 € en AE et 26 222 027 € en CP Les post
 Tuberculose : La situation actuelle est globalement favorable en France, qui a obtenu le statut d’Etat officiellement indemne de la maladie reconnu par la Commission européenne (moins de 0,1 % de cheptels infectés). L’éradication n’est cependant pas totale avec la persistance voire la résurgence inquiétante de foyers dans certains départements : Côte d'Or, Dordogne, Gard, Hérault, Bouches-du-Rhône, Pyrénées-Atlantiques, Eure et Seine-Maritime.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 195 -->
 
 Fièvre catarrhale ovine : La fièvre catarrhale ovine est une maladie présente en France depuis l'année 2006. Elle s'est fortement développée sur le territoire en 2007, avec plus de 15 000 foyers déclarés, et en 2008, avec plus de 30 000 foyers déclarés. La maladie a eu un impact considérable sur les exploitations agricoles, à la fois d'un point de vue sanitaire, avec des signes cliniques importants sur les animaux, et d'un point de vue économique, avec des pertes de production importantes et des mortalités. La vaccination massive du cheptel français a permis l'amélioration de la situation sanitaire vis-à-vis de cette maladie en 2009. L'efficacité de cette vaccination à caractère obligatoire a été démontrée par le recul majeur du nombre de foyers en France : plus de 32 000 en 2008 ; 84 en 2009. L’Union européenne participe au financement du programme d’éradication des maladies (12 504 895 € pour la gestion des maladies animales hors EST).
 
@@ -6543,7 +6355,6 @@ Cet écart de 100 893 539 € en AE et 98 757 42 € en CP est lié aux mouvemen
 - le report automatique des AE du titre V affectées non engagées à fin 2008 : 72 165 € en AE, - le report de 2008 sur 2009 : 46 772 905 € en AE et 50 317 295 € en CP correspondant essentiellement à des fonds de concours tardifs, - la LFR (3) n° 2009-1674 du 30 décembre 2009 : +60 000 000 € en AE=CP pour le financement de la campagne de vaccination FCO 2009-2010, - le décret d’avance n° 2009-862 du 13 juillet 09 : annulation de –160 000 € en AE=CP au titre de la contribution du MAAP à l’achat des masques grippe A, - la LFR (2) n° 2009-431 du 20 avril 2009 : +28 000 € en AE=CP de réserve parlementaire,
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - l’application de la mise en réserve de précaution en programmation budgétaire initiale sur l’action : -3 897 477 € en AE et -3 942 311 € en CP, - la mobilisation du dégel de la mise en réserve de précaution pour financer les impasses de gestion supportées par cette action (FCO et tremblante) : 2 300 000 € en AE et 9 800 000 € en CP, - le dégel des crédits de titre 5 en début de gestion conformément à la circulaire 1BE-08-3004 du 31 décembre 2008 dans le cadre des mesures d’accompagnement du plan de relance : 167 799 € en AE et 240 345 € en CP, - des redéploiements, essentiellement vers l’action 5 pour les CP, ainsi que des reliquats de crédits représentant au global : -4 389 853 € en AE et -17 525 909 €. ACTION n° 03 : Prévention et gestion des risques sanitaires liés aux denrées alimentaires
 
@@ -6580,7 +6391,6 @@ Dans le cadre de la politique de sécurité sanitaire des aliments, des inspecti
 Ces établissements, en amont des chaînes alimentaires, bénéficient d’une inspection permanente qui, outre les contrôles physiques et documentaires, s’appuie, en tant que de besoin, sur des contrôles analytiques.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 197 -->
 
 <!-- tableau id=p197-t117 pages=197 -->
 |  | CP |
@@ -6638,7 +6448,6 @@ Le taux national applicable au contrôle aléatoire par sondage est de 3 %. Il c
 L’écart à la LFI (442 000 € en AE=CP) s’explique par une redéfinition des priorités dans le choix des analyses à conduire, au regard de l'analyse de risque élaborée par le service d'inspection vétérinaire et phytosanitaire aux frontières, service à compétence nationale créé fin 2009 dont l’objectif est d'assurer un pilotage centralisé des postes frontaliers pour une meilleure efficacité des contrôles à l'importation.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Lutte contre les salmonelles en élevage : AE = 2 760 250 € ; CP = 814 410 € LFI : 1 343 923 € en AE=CP
 
@@ -6679,7 +6488,6 @@ Les non-conformités se traduisant par des alertes sanitaires nécessitent souve
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 199 -->
 
 Le différentiel AE/CP (422 555 €) s’explique, à titre principal, par la gestion de la pollution environnementale survenue dans le département de la Loire (engagements des analyses PCB, des frais de transports concernant les abattages et d'honoraires vétérinaires pour les prélèvements d'analyses). Début 2010, 500 000 € de crédits de paiements ont été délégués à la direction départementale de la protection des populations de la Loire afin de lui permettre de faire face aux engagements pris en 2009.
 
@@ -6713,7 +6521,6 @@ Missions réalisées en 2009 :
 Le montant de 79 800 € en AE, imputé à tort en dépense de transfert aux ménages, est analysé dans les transferts aux entreprises.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 DEPENSES D’INTERVENTION : 3 805 032 € EN AE ET 5 586 648 € EN CP
 
@@ -6732,7 +6539,6 @@ BILAN SYNTHÉTIQUE DES DÉPENSES HORS PERSONNEL DE L’ACTION 3
 Les dépenses de l’action 3 s’élèvent en 2009 à 15 609 813 € en AE et 15 046 933 € en CP. Elles incluent 1 434 258 € de retraits d’engagements sur AE antérieures à 2009 en services déconcentrés, ce qui diminue d’autant la consommation réelle des AE de 2009. La consommation effective de l’enveloppe 2009 s’élève donc à 17 044 071 € en AE et 15 046 933 € en CP. Ce montant est inférieur aux 25 644 245 € en AE=CP ouverts par la LFI 2009, hors prévision de fonds de concours.
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 201 -->
 
 Cet écart de -8 600 174 € en AE et -10 597 312 € en CP est lié aux mouvements suivants :
 
@@ -6767,7 +6573,6 @@ LFI : 1 674 708 € en AE=CP Maintien de la fiabilité des réseaux de laboratoi
 - du développement, de l'optimisation et de la validation de méthodes d'analyse et de la participation à leur normalisation, - de la réalisation d'analyses officielles et notamment de la confirmation de résultats d'analyses réalisées par des laboratoires agréés ou reconnus, - d'assurer une veille scientifique et technique.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Dans ce cadre, la DGAL apporte son soutien financier aux laboratoires de référence suivants :
 
@@ -6789,7 +6594,6 @@ S’agissant du plan interministériel d'actions sur les polychlorobiphényles (
 - à un plan national d’échantillonnage de poissons sur 107 sites, assuré par l’Office national de l'eau et des milieux aquatiques (Onema). Le financement de ce plan, qui a débuté en 2008, est assuré à 50% par le Ministère de l’écologie, de l’énergie, du développement durable et de la mer et 15% par le ministère de la santé et des sports. La participation financière du MAAP a été établie à 35%, soit 158 524 € en CP en 2009, - à une convention d’appui scientifique et technique avec l’Ecole nationale vétérinaire de Nantes (LABERCA) dans le cadre d’une situation de crise portant sur des teneurs anormales en contaminants (dioxines, PCB dioxin-like et PCB indicateurs) dans des échantillons d’espèces aquatiques pêchées en baie de Seine (134 012 € en AE ; 104 231 € en CP), - à des prélèvements et échantillonnages de poissons, crustacés et coquillages en baie de Seine avec l’IFREMER (voir supra), - aux dépenses supportées localement et détaillées dans l’action 3 (plan de surveillance et de contrôle PCB, plans d’échantillonnages complémentaires pour préciser les espèces de poissons contaminées suite aux avis de l’AFSSA et afin de pouvoir prendre des mesures de gestion différenciées). Les autres dépenses liées à la qualité sanitaire des ressources aquacoles figurent dans les dépenses d’intervention.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 203 -->
 
 Accès à l’information : 40 000 € en AE ; 48 250 € en CP Les dépenses visent à donner les moyens à l'Institut national de formation des personnels du ministère de l'agriculture (INFOMA) d’assurer la maîtrise d'œuvre de la base informatisée d'informations législatives réglementaires et infra-réglementaires "Galatée". La DGAL, qui en assure la maîtrise d'ouvrage, et ses services déconcentrés, peuvent accéder à tout moment à l'ensemble des "ordres de services" dont ils sont destinataires ou émetteurs (48 250 € en CP pour la mise à jour, l'amélioration et le développement du fond législatif et réglementaire Intranet Galatée et de son site miroir Internet Galatée Pro ; développement dans SIGAL d'un accès au fonds législatif et réglementaire du site Intranet Galatée). Formations : 33 553 € en AE ; 36 276 € en CP En complément des actions de formation continue menées en services déconcentrés (plans locaux de formation de l’action 6), la DGAL a financé en 2009 un certain nombre de formations relatives à :
 
@@ -6823,7 +6627,6 @@ Qualité sanitaire des ressources aquacoles : 4 405 979 € en AE ; 2 907 292 �
 - la convention définissant les conditions techniques suivant lesquelles le ministère confie à l’IFREMER la réalisation des actions de surveillance sanitaire (phycotoxines, microbiologie et chimie) assurées par le REPHY (réseau de surveillance phycotoxinique), le REMI (réseau de contrôle microbiologique des zones de production de coquillages) et le ROCCH (réseau de surveillance des contaminations chimiques) en 2009 (2 118 000 € en AE ; 1 059 000 € en CP) ;
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 - les conventions AFSSA/IFREMER relatives à la mise en place des analyses chimiques CL-SM/SM dans le cadre de la surveillance régulière des zones de production conchycoles et des plans de surveillance dédiés à cette production. Ces analyses chimiques remplacent les bio-essais sur souris, qui ne seront maintenus que dans le cadre de la vigilance vis-à-vis des toxines émergentes (2 007 006 € en AE ; 1 605 604 € en CP) ;
 
@@ -6838,7 +6641,6 @@ Qualité sanitaire des ressources aquacoles : 4 405 979 € en AE ; 2 907 292 �
 - la vérification périodique de ces thermomètres. Fin 2009, le deuxième lot de ce marché a été attribué. Production de connaissances scientifiques nécessaires à l’analyse des risques : 397 256 € en AE ; 454 927 € en CP Le MAAP est amené par ailleurs à établir des conventions d’études et de recherche avec des organismes disposant des compétences scientifiques ou techniques requises (INRA, Institut Pasteur, etc.) pour la gestion des risques.
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 205 -->
 
 En 2009, les principales conventions ont été réalisées dans les domaines suivants :
 
@@ -6855,7 +6657,6 @@ Les dépenses de l’action 4 s’élèvent en 2009 à 62 989 674 € en AE et 6
 - l’application de la mise en réserve initiale en début de gestion, mise en réserve dont le dégel a servi à financer des impasses 2009 sur d’autres actions du programme : -664 290 € en AE=CP, - le décret d’avance n° 2009-1368 du 09 novembre 2009 : +8 390 000 € en AE=CP suite à la pollution PCB dans la Loire, - un redéploiement depuis l’action 3 : +833 701 € en AE et +867 0662 € en CP.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p206-t173 pages=206 -->
 - **Titre** : ACTION n° 05 : Elimination des farines et des coproduits animaux
@@ -6885,7 +6686,6 @@ LFI : 20 200 000 € en AE et 44 000 000 € en CP Compte tenu de l’évolution
 - une subvention d’Etat de 20,2 M€ en AE et 44 M€ en CP (23,8 M€ en CP au titre du dernier semestre du marché, 17,7 M€ en AE=CP au titre de la dette du marché et 2,5 M€ en AE=CP au titre du nouveau marché relatif à l’élimination des cadavres d’animaux relevant de l’intérêt général et celle des cadavres d’animaux trouvés morts dans les exploitations d’outre-mer) - le produit de la taxe d’abattage (88 M€)
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 207 -->
 
 - la participation directe des éleveurs. Afin de permettre aux filières de partir sur des bases financières saines, l'Etat leur a apporté une aide exceptionnelle de 24 M€ afin de prendre en charge la dette des éleveurs envers les équarrisseurs. Cette aide a été financée par des crédits mobilisés sur le programme 206 (à partir des crédits prévus pour le déstockage des farines animales) et par un complément de crédits ouverts par la loi de finances rectificative du 20 avril 2009. Le rythme d’apurement de la dette de l’Etat envers les équarrisseurs au titre de l’ancien marché a par ailleurs été accéléré avec le versement dès 2009 des 20 M€ prévus en 2010. Ce remboursement anticipé a été rendu possible par le décalage de dépenses de l’action 2 de 2009 sur 2010. Le solde de la dette de l’Etat au 31/12/2009 s'élève par conséquent à 9,8 M€ et devrait être apuré en 2011. Le montant des intérêts moratoires atteint 1,6 M€ en 2009 compte tenu de l'importance de la dette à la fin du marché. Grâce au remboursement anticipé réalisé fin 2009, le montant des intérêts dus au titre des dernières prestations impayées (9 M€) devrait fortement diminuer par rapport aux prévisions initiales (2 M€) pour s'élever à environ 0,6 M€ sur la base des taux actuellement en vigueur. Stockage et élimination des farines animales accumulées jusqu’en 2003 : AE = 8 490 000€ ; CP = 34 213 500 € LFI : 10 000 000 € en AE et 38 330 000 € en CP A la suite de la suspension de l’utilisation des farines animales dans l’alimentation des animaux à partir du 14 novembre 2000, il a fallu constituer des stocks dans l’attente de pouvoir les détruire. Ces stocks ont été constitués entre novembre 2000 et le 31 décembre 2003. 780.000 tonnes de farines animales ont ainsi été entreposées sur des sites répartis pour l’essentiel dans l’Ouest de la France. En 2009, 3 sites supplémentaires (à Chatillon-sur-Thouet, Coulombiers et Somsois) ont été libérés et leurs farines (70 000 tonnes) détruites. Ainsi, au 31 décembre 2009, il ne subsistait plus que deux sites au Havre (150 000 tonnes sur un total initial de 300 000 tonnes) dont le déstockage a commencé respectivement en décembre 2007 et mai 2008. La fin du déstockage et de la destruction des farines est prévue en décembre 2010. Les sites seront alors rendus à leurs propriétaires qui pourront à nouveau les destiner au stockage de céréales notamment. Le protocole de nettoyage/désinfection élaboré par l’AFSSA et appliqué aux opérations de chaque site, tenait effectivement compte du probable retour de céréales dans les entrepôts ayant contenu des farines animales pendant plusieurs années.
 
@@ -6896,7 +6696,6 @@ Les dépenses de l’action 5 s’élèvent en 2009 à 49 490 493 € en AE et 1
 - la mobilisation de crédits mis en réserve : 6 000 493 € en AE et 4 209 447 € en CP, - la LFR (2) n° 2009-431 du 20 avril 2009 : +16 310 000 € en AE et +12 910 000 € en CP ouverts pour permettre la prise en charge d’une partie de la dette des éleveurs envers les équarrisseurs, - un redéploiement depuis l’action 2 : +15 060 000 € en CP pour anticiper l’apurement de la dette du SPE prévue en 2010.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p208-t147 pages=208 -->
 - **Titre** : ACTION n° 06 : Mise en oeuvre de la politique de sécurité et de qualité sanitaires de l’alimentation
@@ -6950,7 +6749,6 @@ L’écart à la LFI concerne principalement les transports (731 675 €), l’e
 LFI : 5 854 172 € en AE et 5 376 589 € en CP Les crédits concernent le paiement des loyers, charges, fluides et tout autre dépense liée à l’occupation des sites sur le territoire national.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 209 -->
 
 <!-- tableau id=p209-t116 pages=209 -->
 | Gestion immobilière | CP |
@@ -7002,7 +6800,6 @@ LFI : 1 247 110 € en AE=CP Les crédits de formation continue financent les pl
 - en matière de politique de l'offre alimentaire, un plan d'action du ministère chargé de l'agriculture a été défini en 2008. Le volet de ce plan relatif à la qualité nutritionnelle est mis en œuvre au niveau régional et justifie la mise en place de formations relatives à la qualité nutritionnelle de l'alimentation.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Pour mémoire, la dotation est calculée en fonction des effectifs de la structure et d’un forfait par agent. Pour les services de l'alimentation ultramarins, une dotation complémentaire est prévue pour tenir compte de leur spécificité notamment en matière de transport. Des réserves pour les plans locaux de formation (88 000 €) ainsi que pour l’adaptation statutaire à l’emploi (46 800 €) ont été constituées. Le financement des mesures d’accompagnement liées à la révision générale des politiques publiques avait également été programmé (119 000 €).
 
@@ -7036,7 +6833,6 @@ LFI : 1 659 980 € en AE=CP Les crédits d’investissement correspondent à de
 Les autorisations d’engagement imputées à tort en transfert aux ménages et aux entreprises ont été analysés dans les dépenses de fonctionnement.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 211 -->
 
 ### Actions nationales de communication : 5 000 € en AE = CP
 
@@ -7069,7 +6865,6 @@ Les dépenses de l’action 6 hors titre 2 s’élèvent en 2009 à 22 289 277 �
 Le montant porté en AE dans la partie subventions pour charges de service public a été imputé à tort dans cette catégorie. Il correspond à des dépenses de fonctionnement courant.
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 DÉPENSES DE FONCTIONNEMENT COURANT : 700 495 € EN AE ET 251 536 € EN CP
 
@@ -7090,7 +6885,6 @@ LFI : 919 000 € en AE=CP L’action « Qualité de l’alimentation et offre a
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2009 JUSTIFICATION AU PREMIER EURO Programme n° 206 Sécurité et qualité sanitaires de l’alimentation 213 -->
 
 ### DÉPENSES D’INTERVENTION : 1 775 397 € EN AE ET 1 325 861 € EN CP
 
@@ -7113,7 +6907,6 @@ Les dépenses de l’action 8 s’élèvent en 2009 à 2 475 892 € en AE et 1 
 - l’application de la mise en réserve initiale en début de gestion, mise en réserve dont le dégel a servi à financer des impasses 2009 sur d’autres actions du programme : -110 950 € en AE=CP, - un redéploiement en AE de +353 842 € en AE et un redéploiement de -544 653 € en CP.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -7162,7 +6955,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 215 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -7189,7 +6981,6 @@ Avertissement
 La subvention pour charges de service public (SCSP) s'élève pour le programme 206 à 52 200 000 € en AE= CP pour 2009. Cette évolution traduit la volonté du responsable de programme de concilier le respect des engagements financiers du contrat d’objectif et de moyens et la mise en œuvre de la politique de maîtrise des dépenses publiques. Cette dotation exécutée correspond au montant voté en loi de finances initiale déduction faite de la mise en réserve (555 K€) qui n'a pas été levée en cours de gestion. Il est à noter que les versements intervenus au titre des transferts d'activités des laboratoires de Rungis (500.000 €) et de Lyon (670.000 €) ne sont pas compris dans le montant de la SCSP. Ces transferts de charge seront définitivement inclus dans la SCSP à compter du 01/01/2010. À la suite d’un changement de nomenclature, la subvention qui était versée jusqu’en 2008 par le programme 228 est désormais portée par le programme 204 (qui englobe notamment l’ancien programme 228). A noter qu'un certain nombre de subventions de l'État liées à des conventions passées avec l'AFSSA n'apparaissent pas dans ce tableau. Elles sont détaillées dans la JPE des programmes 204 et 206. Ces conventions passées avec l'État sont enregistrées dans le compte de résultat de l'AFSSA sur la ligne "autres subventions" ou dans les "ventes de produits et prestations de services" en "ressources propres et autres".
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLR 2009 -->
 
 ### COMPTE FINANCIER 2009 DE L’OPÉRATEUR
 
@@ -7242,7 +7033,6 @@ Dans le compte de résultat, les subventions de l'État correspondent aux subven
 L'AFSSA a mis en place un dispositif de budgétisation par activité qui permet de rendre compte de la mobilisation des moyens financiers au regard des missions prévues par la loi et formalisées dans le contrat d'objectif et de moyens.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation OPÉRATEURS Programme n° 206 217 -->
 
 Ces dépenses sont par ailleurs rattachées aux programmes qui portent les subventions pour charges de service public versées à l'AFSSA, et permettent ainsi d'assurer l'articulation entre les objectifs associés aux dépenses budgétaires de l'État présentés dans les programmes annuels de performance et les objectifs de l'opérateur identifiés par le contrat d'objectif et de moyens.
 
@@ -7279,7 +7069,6 @@ La hausse des ressources fiscales s'expliquent par l'augmentation exceptionnelle
 Les autres subventions 2009, d'un montant global de 13,3 M€, comprennent outre les subventions des collectivités publiques et organismes internationaux (UE : 4,3 M€), les versements des ministères de tutelle (6,1 M€) pour des actions ponctuelles (3,7 M€ au titre de la convention "DiVE" relative à la gestion des stocks pour l'évaluation des produits phytosanitaires). Par ailleurs, les conventions non prises en compte au stade du budget primitif de l'agence (5 M€) car non encore signées au moment de l'élaboration du budget primitif, justifient l'écart sensible de 5,7 M€ avec ce dernier.
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 OPÉRATEURS PLR 2009 -->
 
 Les autres ressources (19,2 M€) comprennent 0,6 M€ au titre des ventes, études et prestations de services. Sont également comptabilisés 7,5 M€ de quote-part des subventions d'investissement virées au compte de résultat dont le montant 2009 a quasiment doublé à la suite de la correction du décalage d’un an dans la comptabilisation des amortissements ainsi que la régularisation définitive de la modification du régime de TVA qui a conduit à un dernier versement en 2009 de 4,4 M€. En dépenses, le budget prévisionnel n'a pas pris en compte les dépenses de personnel et de fonctionnement liées aux conventions non encore signées au moment de l'élaboration du budget primitif. Ces dépenses ont été intégrées dans les décisions budgétaires modificatives de l'exercice 2009. Par rapport au budget de la DM n° 2, le taux d'exécution des dépenses de personnel atteint 98,7 %. L'augmentation des dépenses de personnel de 7,7 % entre 2008 (59,3 M€) et 2009 (63,9 M€) est principalement liée à des effets de périmètre (transfert des laboratoires de Rungis et de Lyon, attribution de nouveaux mandats communautaires de référence au laboratoire de Dozulé pour les maladies équines et à celui de Nancy pour la rage).
 
@@ -7304,7 +7093,6 @@ Le taux d'exécution 2009 s'élève à 77 % et s'explique par le glissement de c
 L'exercice 2009 se termine avec un résultat de fonctionnement de 0,2 M€, dû aux recettes exceptionnelles enregistrées en 2009, et une capacité d'autofinancement de 9,9 M€. Au final, l'établissement réalise un abondement du fonds de roulement à hauteur de 1,8 M€. Le niveau du fonds de roulement est ainsi porté à 19,9 M€ au 31/12/2009.
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 219 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7409,7 +7197,6 @@ URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 URBANISME, PAYSAGE, EAU ET BIODIVERSITÉ
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2009 -->
 
 <!-- tableau id=p220-t168 pages=220 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7450,7 +7237,6 @@ Modalités de déversement
 L’action « Mise en œuvre de la politique de sécurité et de qualité sanitaires de l’alimentation » regroupe les crédits de personnel et de fonctionnement des services de contrôles vétérinaires, des services régionaux de l’alimentation (SRAL) au sein des directions régionales de l’alimentation, de l’agriculture et de la forêt (DRAAF), dont le transfert des effectifs du programme soutien « Conduite et pilotage des politiques de l’agriculture » a été initié au début de l’année 2009, ainsi que les crédits de la direction générale de l’alimentation relatifs aux actions de communication. Ces moyens sont intégralement répartis entre les actions du programme et celles du ministère de l’écologie, de l’énergie, du développement durable et de la mer (MEEDDM). Le système d’informations SIGAL permet de suivre la répartition de l’activité des personnels des services déconcentrés.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 221 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7481,7 +7267,6 @@ Les dépenses après ventilation interne sont supérieures aux prévisions pour 
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2009 -->
 
 Modalités de déversement
 
@@ -7508,7 +7293,6 @@ Les fonctions « support » ont été réparties entre les actions au prorata du
 En 2009, les dépenses complètes s'élèvent à 770,5 M€, soit 58,2 M€ de plus que les dépenses directes. Les actions de politique publique du programme bénéficient des moyens en provenance du programme soutien « Conduite et pilotage des politiques de l'agriculture » pour un montant de 70,1 M€, soit 10 % des ventilations opérées depuis le programme soutien. Sur ces 70,1 M€, 43,5 M€ sont des dépenses de personnel de l’administration centrale et des moyens communs ainsi que des services déconcentrés du ministère de l’alimentation, de l’agriculture et de la pêche (MAAP). L’action « Prévention et gestion des risques inhérents à la production végétale » est la première attributaire des déversements externes (+26,7 M€). Les actions « Lutte contre les maladies animales et protection des animaux » et « Élimination des farines et des coproduits animaux » reçoivent la part des moyens de l’Agence de services et de paiement (ASP), inscrits sur le programme « Économie et développement durable de l’agriculture, de la pêche et des territoires », consacrée respectivement aux opérations de vaccination contre la fièvre catarrhale ovine (FCO) à hauteur de 4,1 M€ et à la mise en œuvre du service public de l’équarrissage à hauteur de 1 M€. Par ailleurs, la participation du programme « Sécurité et qualité sanitaires de l'alimentation » à la mise en œuvre des politiques pour le compte du MEEDDM (programmes « Urbanisme, paysages, eau et biodiversité » et « Prévention des risques ») s'élève à 15,4 M€. Le déversement opéré vers le programme « Enseignement supérieur et recherche agricoles » de la mission « Recherche et enseignement supérieur » au titre des prestations de recherche de l’AFSSA est de 1,6 M€.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 223 -->
 
 #### Écarts à la prévision 2009 :
 
@@ -7517,7 +7301,6 @@ Les dépenses complètes du programme sont supérieures de 109,1 M€ à la pré
 Les dépenses complètes sont supérieures de 52,7 M€ aux dépenses complètes de 2008. Cette situation résulte exclusivement de la hausse des crédits directs (+74 M€). En effet, les déversements à destination du programme diminuent nettement, en particulier en provenance du programme soutien (70,1 M€ en 2009 après 95,7 M€ en 2008) en raison de la baisse des crédits directs du programme soutien et d’une part inférieure de ses déversements consacrée au programme « Sécurité et qualité sanitaires de l’alimentation ». A l’inverse, le présent programme bénéficie en 2009 des moyens de l’ASP au titre de la vaccination contre la FCO contrairement à 2008 et les déversements vers les programmes du MEEDM sont inférieurs à 2008. Toutes les actions, à l’exception de l’action « Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires », affichent des dépenses complètes supérieures à 2008. L’action « Acquisition et mobilisation des moyens scientifiques et techniques pour maîtriser les risques sanitaires » enregistre notamment le déversement vers le programme « Enseignement supérieur et recherche agricoles » nouvellement affiché en 2009.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Sécurité et qualité sanitaires de l’alimentation Programme n° 206 ANALYSE DES COÛTS PLR 2009 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -7550,7 +7333,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2009 Sécurité et qualité sanitaires de l’alimentation ANALYSE DES COÛTS Programme n° 206 225 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 
@@ -7561,7 +7343,6 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 # PROGRAMME 215
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture Programme n° 215 227 -->
 
 ### PROGRAMME 215
 
@@ -7582,7 +7363,6 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 <!-- /sommaire -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Conduite et pilotage des politiques de l’agriculture Programme n° 215 RAPPORT ANNUEL DE PERFORMANCES PLR 2009 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -7595,7 +7375,6 @@ L’analyse en coûts complets a intégré les charges ayant donné lieu à déc
 L’année 2009 est la première année de bilan dans le cadre du budget triennal 2009-2011, c’est aussi une année charnière dans le mode de pilotage et de gestion du programme. Néanmoins, les quatre axes de performance du programme ont pu être maintenus. L’objectif ambitieux de dématérialisation et de simplification  des procédures a connu une avancée significative. A titre d’exemple, le recensement agricole de 2010, projet phare de ce budget triennal, sera réalisé suivant des modalités nouvelles de collecte de l’information. Ainsi, en 2009, l’indicateur « Taux d’utilisation d’un identifiant unique » a dépassé largement (66%) la cible fixée pour 2011 (61%). Les exploitations sont désormais identifiées par un numéro Siret, issu du répertoire inter administratif des entreprises (Sirène), répertoire géré par l’Insee. Les informations relatives aux exploitations agricoles seront disponibles en temps réel à partir des données administratives des banques de données du MAAP (ASP, BDNU, BDNI) ou d’autres services (Douanes, Insee). La collecte et mise à jour des informations par saisie mobile (collecte assistée par informatique ou CAPI) sans ressaisie des données, sera l’une des grandes nouveautés du recensement agricole de 2010. La politique de gestion des ressources humaines au MAAP a été fortement impactée par les réformes mises en œuvre par la Fonction Publique de l’Etat et les réorganisations de l’administration territoriale. Anticiper les besoins en ressources humaines rendues nécessaires par l’évolution des missions et accompagner les agents dans cette période de restructuration du ministère sont devenus des objectifs prioritaires du responsable de programme. La mise en œuvre du « Plan Emplois, Métiers, Horizon 2012 » et la constitution dès le 11 février 2009 d’un réseau d’appui aux parcours professionnels et au management des structures (RAPS) permet d’envisager un saut qualitatif dans la gestion individualisée des ressources humaines. Cette nouvelle politique a conduit le MAAP à réviser à la hausse sa cible au PAP 2010 (1,70% en 2011). Le résultat de l’indicateur en 2009 est conforme à cette stratégie. La préparation de la bascule vers Chorus du programme 215 a modifié la gestion de ce programme et a nécessité une révision de la cartographie des budgets et des unités opérationnels du programme 215, afin de l’adapter aux fonctionnalités et aux exigences du nouveau progiciel. Une réorganisation structurelle des services régionaux a été réalisée dans des délais très courts de mise en œuvre générant de fortes contraintes logistiques puisque les fonctions financières assurées précédemment au niveau départemental ont été transférées au niveau régional pour être mutualisées avec le MEEDDM au sein de nouveaux centres de prestations comptables mutualisés (CPCM). Ces centres ont été positionnés, soit dans les DRAAF, soit dans les DREAL. Dans ce contexte l’effort de rationalisation des dépenses de fonctionnement a été poursuivi. Enfin, le rôle de pilotage des nouvelles directions régionales de l'alimentation, de l'agriculture et de la forêt (DRAAF) a été significativement renforcé. Ces services ont joué pour la première fois en 2009 le rôle de RBOP pour le programme 206 de «Sécurité et qualité sanitaire de l'alimentation », rattaché à cette date à la mission ministérielle. Ce renforcement s'est traduit par de plus grandes responsabilités financières et la mise en place d'une déconcentration régionale accrue dans le cadrage et le contrôle des moyens nécessaires à la mise en œuvre des politiques du MAAP. De manière plus large, les DDE et  DDAF ont été regroupées en 2009 avec succès dans 55 départements pour donner localement à l'Etat une lisibilité accrue dans les questions concernant les territoires, qu’ils soient urbains, périurbains ou ruraux. Ces 55 départements ont servi de socle de préfiguration des nouvelles directions départementales des territoires (et de la mer dans les départements maritimes), constituées en 2010, avec l'apport notamment des services environnement des préfectures et des directions départementales des affaires maritimes (DDAM) pour les départements littoraux. Ce grand service départemental qui repose sur des objectifs partagés dans les champs larges de l’aménagement et du développement durable, de l’agriculture, de la mer offrira une plus grande expertise technique aux usagers. Le pilotage des services déconcentrés du MAAP s’appuie désormais sur un dialogue soutenu avec le
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2009 RAPPORT ANNUEL DE PERFORMANCES Programme n° 215 Conduite et pilotage des politiques de l’agriculture 229 -->
 
 <!-- tableau id=p229-t214 pages=229 -->
 - **Titre** : niveau régional s’assurant notamment de la cohérence des politiques portées par le Ministère de l’alimentation de l’agriculture et de la pêche avec les autres politiques publiques. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
@@ -7615,7 +7394,6 @@ L’année 2009 est la première année de bilan dans le cadre du budget trienna
 <!-- /tableau -->
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -7642,7 +7420,6 @@ L’année 2009 est la première année de bilan dans le cadre du budget trienna
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 231 -->
 
 <!-- tableau id=p231-t254 pages=231 lignes="Prévision LFI 2009|Consommation 2009" -->
 - **Titre** : 2009 / CRÉDITS DE PAIEMENT
@@ -7665,7 +7442,6 @@ L’année 2009 est la première année de bilan dans le cadre du budget trienna
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 ### 2008 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -7704,7 +7480,6 @@ L’année 2009 est la première année de bilan dans le cadre du budget trienna
 <!-- /tableau -->
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 233 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -7723,7 +7498,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p234-t236 pages=234 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7764,7 +7538,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 235 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7812,7 +7585,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Conduite et pilotage des politiques de l’agriculture Programme n° 215 CRÉDITS DU PROGRAMME PLR 2009 -->
 
 <!-- tableau id=p236-t137 pages=236 -->
 - **Titre** : ARRÊTÉ DE REPORT
@@ -7876,7 +7648,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture CRÉDITS DU PROGRAMME Programme n° 215 237 -->
 
 <!-- tableau id=p237-t242 pages=237 -->
 - **Titre** : LOI DE FINANCES RECTIFICATIVE
@@ -7895,7 +7666,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Conduite et pilotage des politiques de l’agriculture Programme n° 215 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2009 -->
 
 ## RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -7922,7 +7692,6 @@ Action n°03 (59,78%)
 Action n°04 (10,52%)
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2009 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 215 Conduite et pilotage des politiques de l’agriculture 239 -->
 
 ### PRÉSENTATION DU PROGRAMME
 
@@ -7937,7 +7706,6 @@ ACTION n° 03 : Moyens des directions régionales de l’alimentation, de l’ag
 ACTION n° 04 : Moyens communs
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -7981,7 +7749,6 @@ Cet indicateur mesure l’utilisation effective de l’identifiant SIRENE dans l
 Le développement des services pour le compte des  usagers est un axe fort  du schéma directeur national des systèmes d’information. Le développement des téléprocédures répond à une exigence de simplification des démarches administratives et à un enjeu d’importance pour le MAAP en terme de gains d’efficience.
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 241 -->
 
 En 2009, le développement des téléprocédures s'est poursuivi selon les orientations stratégiques retenues. Dans le domaine de l'économie agricole, en particulier, une nouvelle téléprocédure permettant aux agriculteurs de déclarer les calamités agricoles (Télécalam) a été expérimentée dans le département du Vaucluse. Le taux d'utilisation s'est établi à un niveau très encourageant (26%). L'usage de cette téléprocédure sera généralisé lors des prochaines calamités. Le domaine de la sécurité sanitaire des animaux a également fait l'objet d'investissements destinés à permettre les échanges dématérialisés avec les équarrisseurs, les éleveurs et les vétérinaires sanitaires. En particulier, une téléprocédure a été développée à l'attention des vétérinaires sanitaires, leur permettant, dans le cadre de la vaccination contre la fièvre catarrhale ovine, de disposer en ligne de leur plan de vaccination et de saisir au fur et à mesure les opérations effectuées. Cette téléprocédure a été ouverte en toute fin d'année 2009. Le niveau de l'indicateur s'établit toutefois légèrement en dessous de la prévision. En effet, le déploiement du projet AIDA initialement prévu pour 2009, s'opèrera en 2010. Ce projet, qui permet aux agriculteurs de visualiser l'état de leurs dossiers d'aides, a été expérimenté en 2009 dans quelques départements, permettant de constater l'intérêt des usagers pour un tel service. Par contre, l’offre de télé services liés à Télépac progresse de manière satisfaisante.  En effet, depuis la campagne 2009, Télépac s'est enrichi de nouvelles fonctionnalités et offre aux agriculteurs la possibilité de télédéclarer l’ensemble des types d’aides directes dites de masse. Le taux d’utilisation d’un identifiant unique progresse quant à lui de manière très satisfaisante par rapport à la prévision. Cet indicateur n’a pas été reconduit  au PAP 2010. OBJECTIF n° 2 : Optimiser l’efficience de la gestion des ressources humaines
 
@@ -8003,7 +7770,6 @@ L’indicateur mesure le pourcentage d’agents affectés à la gestion des ress
 Le résultat de l’indicateur est conforme à la prévision mi-2009. L’analyse de ce résultat montre une évolution de la politique des GRH au MAAP ; en effet, jusqu’en 2008 l’effort a porté sur l’efficience de la fonction RH avec une diminution très significative des effectifs « administrant et gérant» compte tenu d’une part des diminutions d’effectif et du nombre de corps gérés et de l’effort de rationalisation dans la gestion. En la matière, le MAAP s’est montré exemplaire et remplit les critères quantitatifs fixés pour le transfert de la gestion de la paye à l’Opérateur National de Paye (ONP). A partir de l’année 2009, on entre dans une nouvelle dynamique de gestion des ressources humaines du MAAP avec la création du réseau des IGAPS (Ingénieurs et Inspecteurs Généraux chargés de l’appui aux personnes et aux structures) et la mise en œuvre du plan Emploi Mobilité Horizon 2012 (EMH 2012). Ceci explique la variation de l’indicateur d’efficience de la GRH par rapport à 2008 (1,63 au lieu de 1,58) conformément à la stratégie du responsable du programme 215. Il s’agit de mieux anticiper les évolutions des missions en terme de « métiers et compétences » et de répondre aux deux questions suivantes :
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 - quels seront les besoins du MAAP dans trois ans ? - comment favoriser l’accompagnement des agents face à la restructuration du ministère et les aider à se positionner sur de nouveaux emplois ? OBJECTIF n° 3 : Optimiser la gestion des moyens de fonctionnement
 
@@ -8039,7 +7805,6 @@ L’indicateur mesure la dépense moyenne de fonctionnement par agent. Pour l’
 Par construction, le résultat de l’indicateur « Coût immobilier et d’entretien du poste de travail en AC » se dégrade mécaniquement en dehors de toute réforme puisque les charges d’exploitation du numérateur augmentent alors que le nombre d’agents diminue. L’indicateur ne peut afficher un bien meilleur résultat qu’à l’occasion d’une modification importante de la localisation des agents. A cet égard, le projet immobilier de relocalisation des agents des services parisiens devrait aboutir en 2014. Toutefois, pour l’année 2009, le résultat de l’indicateur est meilleur que la prévision et témoigne des efforts continus de rationalisation des dépenses : meilleure maîtrise des contrats de maintenance, des dépenses d’énergie, des dépenses de petites réparations et d’une plus faible augmentation des loyers par rapport à la prévision. L’indicateur d’efficience des dépenses de fonctionnement courant par agent reprend des types de dépenses dont les augmentations sont inéluctables d’une année sur l’autre ou fortement impactées par les réorganisations de l’administration centrale. Ainsi, les dépenses de logistique commune ayant connu une augmentation significative sont :
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2009 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 215 Conduite et pilotage des politiques de l’agriculture 243 -->
 
 - les dépenses relatives au marché de gardiennage, dans la mesure où les agents d’accueil du ministère partant à la retraite sont remplacés par des agents d’une société de gardiennage ;
 
@@ -8063,7 +7828,6 @@ Commentaires techniques
 Le modèle d'allocation annuelle des moyens des services déconcentrés du MAAP s'appuie depuis 2005 sur une comparaison d'efficience des services, par grands blocs d'activités homogènes. Chaque service, en fonction de ses contraintes et priorités locales, veille à rechercher à partir de cette mesure dans un cadre contraint de réduction d'effectifs, l'organisation optimale des activités. L'indicateur de gains d'efficience donne une information sur le niveau de redéploiement des activités mis en œuvre. L'unité est base 100 en 2006 et non % comme indiqué dans le tableau en PAP 2009.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2009 -->
 
 Sources des données : Les données sont issues des enquêtes d'activité des services concernés : enquête annuelle pour les DRAAF et suivi mensuel d'activités commun avec le MEEDDM pour les directions départementales. L'indicateur régional correspond au nouveau périmètre 2009 des activités dont le responsable de programme a directement la charge au niveau régional : en effet, les moyens des services de la protection des végétaux, traditionnellement rattachés au 215 ont été regroupés à partir de 2009 avec ceux de la santé animale, sur le programme 206 ; par ailleurs, les activités de pilotage et de support des directions régionales ont été significativement renforcées pour leur permettre d'assurer la gouvernance sur la totalité des missions et enjeux portés par le MAAP, tant dans les domaines de sécurité alimentaire que ceux de l'enseignement technique agricole.
 
@@ -8104,7 +7868,6 @@ L'année 2009, avec seulement 55 DDEA sur l'ensemble du territoire métropolitai
 Pour le niveau régional, dont les capacités de pilotage et de gestion ont été accrues, l'année 2009 est  la première année de fonctionnement des nouvelles DRAAF avec en particulier la création de services régionaux de l'alimentation placés sous leur autorité ; à ce titre, il convient de noter que les ETPT correspondants à l'activité sécurité sanitaire ayant été  regroupés sur le programme 206 avec les moyens du secteur vétérinaire l'indicateur d'efficience, limité aux seuls effectifs du programme  215, n'a pu être calculé sur une base identique aux années antérieures.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 245 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8147,7 +7910,6 @@ Pour le niveau régional, dont les capacités de pilotage et de gestion ont ét�
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p246-t113 pages=246 -->
 | Catégorie | Prévision LFI (AE = CP) | Consommation (AE = CP) |
@@ -8192,7 +7954,6 @@ Le solde des transferts entrants et sortants est positif de 18. Il correspond à
 Concernant les moyens permanents, 25 ETPT avaient été réservés pour assurer le transfert final de personnel lié à la décentralisation de l'aménagement foncier afin de couvrir les postes vacants et les postes libérés en cours d'année.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 247 -->
 
 ### SORTIES RÉALISÉES
 
@@ -8248,7 +8009,6 @@ Les dates moyennes d’entrée sont les suivantes :
 Les services régionaux et départementaux du ministère de l'alimentation, de l'agriculture et de la pêche sont globalisés dans le suivi en ETPT effectué par India ODE, ils n'ont donc pas été ventilés par niveau territorial dans cette présentation. Les autres structures sont essentiellement les établissements de formation des élèves fonctionnaires. Les agents mis à disposition sont également inclus dans cette catégorie.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p248-t135 pages=248 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -8293,7 +8053,6 @@ L’action 01 regroupe l’ensemble des effectifs de l’administration centrale
 En 2009, le montant des dépenses de personnel hors CAS pensions s’est élevé à 513,6 M€, pour une dotation prévue en LFI 2009 de 507,1 M€, soit une sous-exécution de -6,5 M€.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 249 -->
 
 Les principaux facteurs d'évolution de la masse salariale en 2009 permettent d'expliquer l'exécution des crédits de titre 2 hors CAS pensions par :
 
@@ -8340,7 +8099,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### MESURES INDIVIDUELLES
 
@@ -8390,7 +8148,6 @@ Les chiffres du bilan social 2009 n'étant pas connus, les chiffres des effectif
 Au titre du plan de relance de l’économie, le programme 215 hors titre 2 a été abondé par un décret de transfert à hauteur de 1 200 000 €, en crédits de paiement uniquement. Ces crédits étaient destinés au financement de la majoration temporaire du taux des avances sur les marchés publics de l’État. Ils ont été utilisés sur des marchés pilotés exclusivement par l’administration centrale.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 251 -->
 
 <!-- tableau id=p251-t130 pages=251 -->
 - **Titre** : Tableau n°1
@@ -8454,7 +8211,6 @@ Hors titre 2, les crédits ouverts en loi de finances initiale se sont élevés 
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 Il en résulte une dotation nette pour le programme hors titre 2 de 167 392 211 € en autorisations d’engagement et de 161 319 411 € en crédits de paiement. Cette dotation, rapprochée d’une exécution de 157 105 285 € en autorisations d’engagement et de 159 982 169 € en crédits de paiement, engendre un différentiel en AE de 10 286 926 € et en CP de 1 337 242 €. En retenant les AE du titre V affectées mais non engagées fin 2009 (4 364 192 € pour l'ensemble du programme), l'écart entre la dotation nette en AE et l'exécution est de 5 922 734 €. En déduisant les fonds de concours tardifs, qui représentent un montant de 644 520 €, de ces montants, les crédits non consommés s’élèvent à 5 278 214 € en AE et de 692 722 € en CP. A noter cependant qu’il convient de soustraire aux 5 278 214 € d’AE « non consommées » le montant des retraits d’engagements sur années antérieures à 2009 (2 308 641 €), qui viennent artificiellement diminuer la consommation d’AE, d’où une sous consommation de 2 969 573 € en AE et de 692 722 € en CP. La gestion du programme a été marquée par le souci d’optimiser l’utilisation des crédits disponibles, ce qui s’est traduit par la réalisation en cours d’exercice d’une série de redéploiements entre les différentes actions du programme. C’est ainsi que, dans un souci de limitation des impasses sur le programme, le responsable du programme a souhaité, avec l’accord du contrôleur budgétaire et comptable ministériel, redéployer les crédits de paiement non exécutés pour le paiement des frais judiciaires vers le poste de dépense relatif au remboursement des agents mis à disposition du ministère et de ce fait, diminuer le report de charge du programme 215. La justification au premier euro détaillée pour les dépenses de fonctionnement reprend en réalité l’ensemble des dépenses exécutées tous titres confondus, hors dépenses de personnel (titre 2). GRANDS PROJETS TRANSVERSAUX ET CRÉDITS CONTRACTUALISÉS
 
@@ -8478,7 +8234,6 @@ Le programme de refonte et de modernisation du système d'information des ressou
 - étendre le périmètre fonctionnel du SIRH.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 253 -->
 
 Après une phase d'analyse conduite en 2007, le programme a été lancé en 2008. Il est constitué de trois projets :
 
@@ -8502,7 +8257,6 @@ Après une phase d'analyse conduite en 2007, le programme a été lancé en 2008
 L'évaluation du coût du projet de migration a été revue au cours de l'année 2009 pour plusieurs raisons. Le choix du MAAP comme ministère pilote pour le raccordement ONP a obligé le ministère à conduire simultanément en 2009 et 2010 les deux projets de migration et raccordement ONP. Pour ce faire, un recours accru à la sous-traitance a été engagé en particulier pour des prestations d'assistance à maîtrise d'ouvrage (AMO). La mise en conformité avec l'ONP a entraîné, dans le cadre du projet de migration, une évolution de certaines fonctionnalités qui se distinguent de la migration iso-fonctionnelle stricto sensu prévue initialement. Enfin, le marché de sous-traitance a fait l'objet d'un renouvellement, entraînant une augmentation relative de certaines prestations. Le chiffrage du coût du raccordement à l'ONP, non prévu dans le PAP 2010 en raison de l'absence de spécification, devra être ajusté, le cas échéant, selon les conclusions de l'étude de raccordement en cours de réalisation. Cette étude sera rendue fin juin 2010.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -8522,7 +8276,6 @@ Précisions méthodologiques - Sources des données : Le ratio a été calculé 
 - Explications sur la construction de l’indicateur : le périmètre couvert par le ratio d’efficience bureautique concerne l’administration centrale et les services déconcentrés (DRAAF, DDAF, DDEA, DAF, DDSV). L’indicateur rapporte les dépenses au nombre de postes fonctionnels. Ce nombre de postes fonctionnels est calculé en ajoutant à l’effectif budgétaire du MAP les agents mis à disposition des secteurs d’emploi du ministère concernés par le ratio. Le ratio s'établit à un niveau inférieur à celui qui avait été estimé. Cette différence est essentiellement due à des acquisitions de matériels (postes de travail, imprimantes, PDA...) moins coûteuses que prévues. Cela s'explique en particulier par un recours accru des services déconcentrés au marché bureautique interministériel porté par le ministère de l'éducation nationale. La mise en œuvre d'une politique d'impression nationale préconisant l'utilisation d'équipements multifonctions par nature mutualisés, permet également des gains sensibles.
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 255 -->
 
 <!-- tableau id=p255-t180 pages=255 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -8575,7 +8328,6 @@ Vaugirard ;
 - le remboursement des personnels mis à disposition du ministère de l’alimentation, de l'agriculture et de la pêche (3 M€ pour les agents des caisses de Mutuelle Sociale Agricole (MSA) et 4,8 M€ pour les autres agents).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8617,7 +8369,6 @@ La sous consommation enregistrée en CP sur cette sous action provient du non ve
 Concernant les autorisations d’engagement, la sur consommation relève d’un besoin non programmé en loi de finances relatif à une subvention à un organisme de restauration.
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 257 -->
 
 ### FORMATION CONTINUE
 
@@ -8657,7 +8408,6 @@ Les crédits consommés ont permis de couvrir des dépenses obligatoires de logi
 La majoration de crédits constatée par rapport à la LFI provient du choix restrictif fait en matière de caractérisation comptable des dépenses qui a conduit à des redéploiements des crédits sectoriels des actions 2 et 4 ou d’autres postes de dépenses de l’action 1 vers ce poste « autres moyens de fonctionnement », notamment pour la couverture de frais de formation des directions d’administration centrale, des frais de déplacement, l’achat de matériel de téléphonie et de bureautique ou la réalisation de travaux d’impression.
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p258-t163 pages=258 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -8702,7 +8452,6 @@ Des dépenses ont été exécutées sur du titre 6 à hauteur de 269 920 € en 
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 259 -->
 
 L’action 2 « Évaluation de l’impact des politiques publiques et information économique » regroupe les dépenses suivantes :
 
@@ -8735,7 +8484,6 @@ La sous-consommation constatée provient de dépenses exécutées sur d’autres
 Les dépenses engagées s’élèvent à 6 098 055 € en AE et à 3 495 741 € en CP. Elles sont supérieures aux crédits inscrits en LFI de 489 710 € en AE et inférieures en CP de 559 016 €. Des annulations de crédits ont impacté ce poste à hauteur de 245 225 € en AE et de 343 707 € en CP. Le montant total des crédits ouverts en gestion est donc de 5 363 120 € en AE et de 3 711 050 € en CP et les dépenses exécutées supérieures à ceux-ci de 734 935 € en AE et inférieures en CP de 215 309 €. Ces crédits ont été redéployés vers l’action 1 poste « autres moyens de fonctionnement », notamment les dépenses liées aux frais de déplacement imputées sur le marché globalisé du ministère.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 A signaler qu’ont été exécutées des dépenses sur du titre 5 à hauteur de 4 635 727 € en AE et de 2 731 366 € en CP ainsi que sur du titre 6 à hauteur de 5 800 € en AE uniquement. Les crédits ont été principalement utilisés pour le développement d’applicatifs et l’achat de matériel. Hors informatique, la dépense s’est élevée à 781 610 € en AE et à 296 500 € en CP. La différence entre AE et CP est liée aux marchés d’impression et au marché de communication pour le recensement agricole (respectivement 70 000 € et 299 718 €). Ces marchés seront essentiellement payés en 2010 et 2011. Les délégations en services déconcentrés se sont élevées à 117 170 € en AE=CP. L’essentiel de ces dépenses concerne les frais de fonctionnement et de déplacement des agents des SRISE dans le cadre des commissions communales permettant l’établissement de la liste des exploitations à enquêter lors du recensement agricole de 2010 (opération Source). Les autres dépenses concernent les frais de déplacement pour les agents de l’administration centrale travaillant sur le recensement et les frais de fonctionnement qui lui sont directement liés. Les crédits informatiques ont permis d’accompagner les enquêteurs sur le terrain dans la première opération du recensement agricole (opération Source) et d’anticiper l'achat de matériel pour l'opération finale en 2010. Le développement d’applicatifs (réalisation d'outils de collecte et de diffusion) a représenté 1 006 108 € en AE et 665 129 € en CP et les achats de matériel 4 973 880 € en AE et 2 609 705 € en CP (achat de machines type « Tablet PC » nécessaires au bon déroulement de l'opération Source). L’écart à la LFI correspond à une commande anticipée de « Tablet PC » fin 2009 pour le recensement 2010.
 
@@ -8744,7 +8492,6 @@ A signaler qu’ont été exécutées des dépenses sur du titre 5 à hauteur de
 Les dépenses engagées s’élèvent à 1 009 963 € en AE et à 777 407 € en CP. Elles sont supérieures aux crédits inscrits en LFI de 107 073 € en AE et inférieures de 77 403 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 45 148 € en AE et de 42 741 € en CP. Le montant total des crédits ouverts est donc de 857 742 € en AE et de 812 069 € en CP et les dépenses exécutées supérieures à ceux-ci de 152 221 € en AE et inférieures de 34 662 € en CP. Ces crédits ont été redéployés vers l’action 1 poste « autres moyens de fonctionnement » et vers l’action 4. A signaler qu’ont été exécutées des dépenses sur du titre 6 à hauteur de 66 000 € en AE et de 19 250 € en CP. La programmation initiale comportait 23 études à près de 40 000 € en moyenne, soit 920 000 € au total. L'environnement et le climat constituent les thèmes majeurs de cette programmation initiale avec près de la moitié des montants programmés. Environ un quart des études comportait une dimension prospective, qui constituait l'un des axes prioritaires de la programmation 2009. La totalité des études initialement programmées ont été engagées, et sont réalisées ou en cours de réalisation. En cours d'année, les crédits disponibles ont été mobilisés pour financer des travaux de groupe d'élèves de l'ENGREF et mener des études complémentaires sur l'organisation et l'optimisation des filières de production, ainsi que sur l'évolution du site Internet du ministère. Au total, ce sont donc 27 études qui ont été engagées pour un montant moyen d'environ 37 000 €. Ce nombre est en légère diminution, tandis que le montant moyen des études augmente sensiblement. Malgré un calendrier perturbé, la totalité des études initialement programmées a été engagées. Les crédits de paiement ont été consommés à hauteur de 777 407€. La sous consommation des CP s'explique par le retard pris en début d'année pour la mise en œuvre de la nouvelle gestion du programme des études. Les études 2009 ont ainsi débuté plus tardivement, réduisant le nombre de celles qui ont pu se terminer et être soldées dans l'année. Ainsi seulement 3 des études engagées en 2009 ont été payées dans l'année. Par ailleurs une vingtaine d'études des programmes 2007 et 2008 ont été soldées.
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 261 -->
 
 ### INFORMATIONS SUR LES MARCHÉS
 
@@ -8778,7 +8525,6 @@ Les dépenses ont été exécutées à hauteur de 4 635 727 € en AE et de 2 73
 Ces dépenses ont été imputées à tort en titre 6. Leur justification est donnée dans la partie dépenses de fonctionnement.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p262-t171 pages=262 -->
 - **Titre** : ACTION n° 03 : Moyens des directions régionales de l’alimentation, de l’agriculture et de la forêt; directions départementales de l’agriculture et de la forêt; directions départementales de l’équipement et de l’agriculture et directions de l’agriculture et de la forêt
@@ -8822,7 +8568,6 @@ Les dépenses engagées s’élèvent à 2 157 174 € en AE et à 2 195 564 €
 Le montant total des crédits ouverts est donc de 3 160 586 € en AE et en CP et les dépenses exécutées inférieures à ceux-ci de 989 262 € en AE et de 965 022 € en CP. Ces crédits ont été redéployés au sein de l’action pour faire face à l’augmentation des dépenses immobilières (loyers et charges) et aux dépenses incompressibles de fonctionnement.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 263 -->
 
 ### GESTION IMMOBILIÈRE
 
@@ -8860,7 +8605,6 @@ Les crédits de ce poste de dépense servent à financer le fonctionnement coura
 Les dépenses d’investissement ont été exécutées à hauteur de 1 615 257 € en AE et de 2 938 727 € en CP. Ces dépenses représentent 5 % du total de l’exécution, en légère diminution par rapport aux années précédentes (6 %).
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 <!-- tableau id=p264-t150 pages=264 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -8905,7 +8649,6 @@ L’action 4 correspond aux moyens mis au service de l’ensemble de la communau
 Les dépenses engagées s’élèvent à 1 786 643 € en AE et à 2 318 676 € en CP. Elles sont supérieures aux crédits inscrits en LFI de 156 593 € en AE et de 556 213 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 81 503 € en AE et de 88 123 € en CP, annulations compensées par des fonds de concours rattachés pour un montant de 102 401 € en AE et CP, dont 18 498 € de fonds de concours tardifs.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 265 -->
 
 Le montant total des crédits ouverts en gestion hors fonds de concours tardifs est donc de 1 632 450 € en AE et de 1 758 243 € en CP et les dépenses exécutées supérieures à ceux-ci de 154 193 € en AE et de 560 433 € en CP. A signaler qu’ont été exécutées des dépenses sur du titre 6 à hauteur de 146 400 € en AE et de 152 020 € en CP. Le différentiel constaté sur l’exécution des dépenses de ce poste provient :
 
@@ -8926,7 +8669,6 @@ Les dépenses engagées s’élèvent à 416 512 € en AE et à 404 793 € en 
 Sur ce poste, le suivi de la dépense a été opéré titres 3 et 5 confondus. Les dépenses engagées s’élèvent à 12 742 161 € en AE et à 17 602 725 € en CP. Elles sont supérieures aux crédits inscrits en LFI de 1 278 143 € en AE et inférieures de 4 090 152 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 969 917 € en AE et 1 352 753 € en CP, annulations compensées pour partie par des fonds de concours rattachés pour un montant de 157 200 € en AE=CP. Le montant total des crédits ouverts est donc de 10 651 301 € en AE et de 20 497 324 € en CP et les dépenses exécutées supérieures à ceux-ci de 2 090 860 € en AE et inférieures de 2 894 599 € en CP.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 A signaler qu’ont été exécutées des dépenses sur du titre 5 à hauteur de 5 789 960 € en AE et 4 524 175 € en CP et sur du titre 6 à hauteur de 24 588 € en AE uniquement. Le suivi des dépenses, par titre, est résumé dans le tableau ci-dessous.
 
@@ -8959,7 +8701,6 @@ Le résultat de l’exécution en AE et en CP résulte principalement des mouvem
 - dispositifs de sécurité : CP = 0,65 M€
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 267 -->
 
 Infrastructures fonctionnelles : AE = 2,39 M€ et CP = 3,62 M€ - référentiels de données : CP = 0,72 M€ L’augmentation des dépenses est liée aux modifications techniques, essentiellement d'origine réglementaire, de la BDNI (base nationale d'identification des animaux) qui permet de garantir la sécurité sanitaire et la traçabilité des animaux.
 
@@ -8984,7 +8725,6 @@ Les dépenses engagées s’élèvent à 1 700 000 € en AE et en CP. Elles son
 Les dépenses engagées s’élèvent à 8 886 190 € en AE et à 9 613 566 € en CP. Elles sont supérieures aux crédits inscrits en LFI de 5 573 885 € en AE et de 6 301 261 € en CP. Les annulations de crédits ont impacté ce poste à hauteur de 100 615 € en AE et de 70 615 € en CP. Par ailleurs, un mouvement de fongibilité asymétrique à hauteur de
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage des politiques de l’agriculture Programme n° 215 JUSTIFICATION AU PREMIER EURO PLR 2009 -->
 
 5 000 000 € en AE et CP a été opéré. Le montant total des crédits ouverts est donc de 8 211 690 € en AE et de 8 241 690 € en CP et les dépenses exécutées supérieures à ceux-ci de 674 500 € en AE et de 1 371 876 € en CP. Ce poste de dépense concentre l’intégralité des reports de charges du programme 215. C’est pourquoi les disponibilités en crédits de paiement constatées sur le programme ont été redéployées pour couvrir une partie de ce report de charges qui s’élève à 3,27M€ en CP fin 2009.
 
@@ -9017,7 +8757,6 @@ Le suivi de la dépense a été opéré titres 3, 5 et 6 confondus Les dépenses
 - un transfert en provenance du programme 316 « Soutien exceptionnel à l’activité économique et à l’emploi» de 1 200 000 € en CP pour le financement des avances sur marchés publics dans le cadre du plan de relance. En incluant les autorisations d’engagement affectées sur des opérations d’investissement en 2008 et reportées en 2009 sur ce poste, soit 5 704 377 €, le montant total des crédits ouverts est donc de 20 895 819 € en AE et de 12 111 551 € en CP. De même, en incluant dans l’exécution les AE affectées mais non engagées sur des opérations d’investissement en 2009, soit 4 221 496 €, les dépenses exécutées sont inférieures aux crédits ouverts de 6 136 813 € en AE et supérieures en CP de 3 713 032 €.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture JUSTIFICATION AU PREMIER EURO Programme n° 215 269 -->
 
 Le fonds de concours attendu de la part du conseil général des Yvelines, pour la construction de la direction départementale de l’équipement et de l’agriculture dans le département a été reporté à 2010. Les crédits concourent à l’achat, la construction et la rénovation des bâtiments tant de l’administration centrale que des services déconcentrés. Ils se répartissent de la façon suivante :
 
@@ -9039,7 +8778,6 @@ Le fonds de concours attendu de la part du conseil général des Yvelines, pour 
 Les dépenses engagées s’élèvent à 226 130 € en AE et 152 020 € en CP, soit un différentiel de 533 870 € en AE et 607 980 € en CP par rapport à la LFI. Outre des erreurs d’imputation, l’écart résulte principalement de la subvention au gouvernement de Polynésie française au titre du personnel du CEAPF non remplacé, qui n’a pas été versée en 2009 en raison de l’absence des justifications d’emploi de personnel local au titre de ladite convention.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OPÉRATEURS PLR 2009 -->
 
 ## OPÉRATEURS
 
@@ -9084,7 +8822,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévu en LFI 2009.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture OPÉRATEURS Programme n° 215 271 -->
 
 ### EMPLOIS DES OPÉRATEURS
 
@@ -9102,7 +8839,6 @@ Avertissement
 (1) La réalisation 2008 reprend la présentation du RAP 2008. (2) Emplois des opérateurs inclus dans le plafond d’emplois du ministère.
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage des politiques de l’agriculture Programme n° 215 OPÉRATEURS PLR 2009 -->
 
 ### PRÉSENTATION DES OPÉRATEURS PRINCIPAUX (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -9150,7 +8886,6 @@ Avertissement
 <!-- /tableau -->
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture OPÉRATEURS Programme n° 215 273 -->
 
 ### DÉPENSES 2009 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -9177,7 +8912,6 @@ Avertissement
 (1) Pour la « Prévision 2009 », il s’agit du plafond des autorisations d’emplois prévues en LFI 2009. Les 7 ETP rémunérés par l’opérateur correspondent d’une part aux 3 permanents et d’autre part aux intervenants occasionnels en formation initiale et continue représentant 4 ETP (rapport entre le nombre d’heures réalisées et un temps complet).
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage des politiques de l’agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2009 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9310,7 +9044,6 @@ L’AMENAGEMENT DU TERRITOIRE
 L’AMENAGEMENT DU TERRITOIRE
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 275 -->
 
 <!-- tableau id=p275-t171 pages=275 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -9349,7 +9082,6 @@ En 2009, les dépenses directes exécutées s’élèvent à 825,1 M€. Elles s
 Les dépenses après ventilation interne sont inférieures aux prévisions pour toutes les actions à l’exception de l’action « Moyens communs ». Ces écarts reflètent pour partie ceux constatés sur les dépenses directes. Pour les actions des moyens de l’administration centrale et des services déconcentrés, les montants de déversements inférieurs à la prévision conduisent à des écarts négatifs sur la dépense après ventilation interne moins élevés que sur la dépense directe. L’action « Évaluation de l’impact des politiques publiques et information économique » reçoit moins que prévu, ce qui conduit à un écart négatif sur la dépense après ventilation interne plus élevé que celui enregistré sur la dépense directe.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage des politiques de l’agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2009 -->
 
 Par rapport à l'exécution 2008, les dépenses directes sont inférieures de 65,3 M€. Seule la dépense directe de l’action « Évaluation de l’impact des politiques publiques et information économique » est supérieure à celle de 2008. Après ventilation interne, les dépenses sont inférieures à celles de 2008 à l’exception de l’action « Évaluation de l’impact des politiques publiques et information économique ». Cette dernière reçoit plus que l’année précédente (+45,6 M€ après +42,6 M€) ; les moyens communs déversés et les moyens des services déconcentrés sont plus élevés qu’en 2008.
 
@@ -9385,7 +9117,6 @@ Modalités de déversement
 Les trois actions de soutien du programme se déversent dans les autres actions des programmes du ministère de l’alimentation, de l’agriculture et de la pêche (MAAP) et les programmes « Urbanisme, paysages, eau et biodiversité » et « Prévention des risques » du MEEDDM. Les fonctions d’état-major, inspection, audit (cabinet, corps d’inspection, secrétaire général) ne sont pas réparties ; leurs crédits restent affectés à l’action « Moyens de l’administration centrale ».
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 277 -->
 
 <!-- tableau id=p277-t130 pages=277 -->
 - **Titre** : Répartition des ETPT des services déconcentrés et de l’administration centrale en 2009
@@ -9410,7 +9141,6 @@ En 2009, les dépenses complètes s'élèvent à 117,1 M€.  Elles sont inféri
 Deux transferts de crédits ont été opérés entre les programmes soutien des deux ministères. L’un correspond au transfert d’agents relevant de corps gérés par le MAAP mais qui sont affectés sur des emplois du MEEDDM : 37 ETPT sont concernés pour un montant de 788 039 €. L’autre, de sens inverse, concerne le solde de la participation du MAAP à la réhabilitation de la caserne Lariboisière, à Bourges, en vue du relogement de la direction départementale de l’équipement et de l’agriculture du Cher ; son montant est de 1 485 274 €. Au total, un déversement est opéré du programme « Conduite et pilotage des politiques de l’agriculture » vers le programme « Conduite et pilotage des politiques de l’écologie, de l’énergie, du développement durable et de l’aménagement du territoire » pour un montant de 1,3 M€. Les dépenses complètes sont supérieures de 6,4 M€ à celles de 2008. Cette situation résulte de la baisse du total des déversements hors du programme (-71,7 M€), les crédits directs étant inférieurs à 2008. Les déversements moins élevés qu’en 2008 concernent les programmes du MEEDM ainsi que les programmes « Économie et développement durable de l’agriculture, de la pêche et des territoires » et « Sécurité et qualité sanitaires de l’alimentation ».
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage des politiques de l’agriculture Programme n° 215 ANALYSE DES COÛTS PLR 2009 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9444,7 +9174,6 @@ La construction de coûts complets assis exclusivement sur des données de compt
 <!-- /tableau -->
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2009 Conduite et pilotage des politiques de l’agriculture ANALYSE DES COÛTS Programme n° 215 279 -->
 
 ### ANALYSE DES COÛTS COMPLETS
 

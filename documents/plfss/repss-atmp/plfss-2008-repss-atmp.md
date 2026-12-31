@@ -158,7 +158,6 @@ procédures de recours contre tiers 9
 # PARTIE I DONNÉES DE CADRAGE
 
 <!-- p. 12 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 <!-- tableau id=p012-t147 pages=12 -->
 - **Titre** : Indicateur n°1 : Evolution et répartition des prestations d'AT-MP versées par régime
@@ -256,7 +255,6 @@ Précision sur certains sigles du tableau précédent :
 FCAT = Fonds commun des accidents du travail MSA = Mutualité sociale agricole FCATA = Fonds commun des accidents du travail agricole ATIACL = Allocation temporaire d’invalidité des agents des collectivités locales CANSSM = Caisse autonome nationale de Sécurité sociale dans les mines EDF- IEG = Caisse des industries électriques et gazières ENIM = Etablissement national des invalides de la marine Enfin, les « Autres régimes spéciaux » comprennent, pour le risque accident du travail considéré ici, le régime des ouvriers des établissements militaires (RATOCEM) et ceux des collectivités locales de Paris.
 
 <!-- p. 14 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°2 : Répartition et évolution du nombre d’accidents du travail, de maladies professionnelles et d’accidents du trajet reconnus par la CNAMTS
 
@@ -382,7 +380,6 @@ Les statistiques présentées ici mesurent les accidents déclarés sur l’ann�
 La ventilation des résultats concernant les maladies professionnelles est établie en tenant compte des modes complémentaires de reconnaissance mis en place par la loi n°93-121 du 27 janvier 1993. On rappelle à ce titre qu’une victime qui ne remplit pas une ou plusieurs des conditions expressément prévues par un tableau peut être reconnue au titre du système complémentaire dès lors qu’un lien direct est établi entre la maladie et le travail habituel de la victime (voir indicateur n°2-1 de la partie II).
 
 <!-- p. 18 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°2 : Répartition et évolution du nombre d’accidents du travail, de maladies professionnelles et d’accidents du trajet reconnus par la CNAMTS
 
@@ -460,7 +457,6 @@ Les données présentées ci-dessus, pour le régime général, sont issues des 
 S’agissant des Fonctions publiques d’Etat et hospitalières, les données présentées proviennent de la DGAFP et de la DHOS ; elles sont reprises du bilan 2006 des conditions de travail (source : DGT). Elles portent sur les années 2000 à 2004. Elles concernent exclusivement le champ des accidents du travail avec arrêt.
 
 <!-- p. 20 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°3 : Répartition des AT-MP par secteur d’activité au regard des effectifs de salariés affiliés au régime général dans ces secteurs
 
@@ -833,7 +829,6 @@ Le compte spécial « maladies professionnelles » est un compte faisant l’obj
 - de maladies relevant d’expositions au risque successivement dans plusieurs établissements d’entreprises différentes, sans qu’il soit possible de déterminer celle dans laquelle l’exposition au risque a provoqué la maladie … - sont également inscrites au compte spécial les dépenses relatives aux MP consécutives à l’inhalation de poussières d’amiante ou provoquées par elles et indemnisées en application des II et III de l’article 40 de la loi du 23 décembre 1998.
 
 <!-- p. 26 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°4 : Évolution et structure des dépenses d’AT/MP servies par la CNAMTS
 
@@ -920,7 +915,6 @@ Ces montants reflètent les dépenses de l’ensemble des prestations légales v
 Ces comptes ne permettent pas d’isoler les dépenses inhérentes à chacun des risques « accident du travail », « accident de trajet » et « maladie professionnelle » qui sont donc présentés de manière agrégée.
 
 <!-- p. 28 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°5 : Répartition, par âge, des nouveaux bénéficiaires de rentes AT-MP attribuées par la CNAMTS
 
@@ -1124,7 +1118,6 @@ La ventilation des sinistres par classe d’âge est issue des statistiques tech
 L’effectif des actifs occupés, utilisé pour déterminer la distribution de la sinistralité par âge, a été estimé à partir de l’enquête emploi 2005 (INSEE). Les données de la CNAMTS ne concernant que le régime général, ont été retranchés des actifs occupés totaux : les actifs non salariés et ceux travaillant pour l’Etat ou une collectivité locale.
 
 <!-- p. 30 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°6 : Niveaux moyens des flux de rentes et de capitaux d’AT-MP servis par la CNAMTS par bénéficiaire
 
@@ -1189,7 +1182,6 @@ Lorsque le taux est égal à 10 % ou plus, l’indemnisation est versée sous fo
 Les montants des indemnités en capital et en rente sont revalorisés chaque année de manière analogue aux pensions de retraite.
 
 <!-- p. 32 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°7 : Nombre et ventilation par pathologie des maladies professionnelles reconnues par les CPAM
 
@@ -1240,7 +1232,6 @@ Sont prises en compte les maladies professionnelles ayant entraîné l’imputat
 Puisque elle ne porte que sur les flux de reconnaissance ou d’indemnisation de l’année 2006, la part des différentes pathologies ne reflète pas nécessairement celle mesurée sur l’ensemble des personnes indemnisées par la CNAMTS au titre d’une maladie professionnelle.
 
 <!-- p. 34 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°8: Nombre de victimes indemnisées par le FIVA et/ou par le FCAATA, et montants moyens versés
 
@@ -1283,7 +1274,6 @@ Le nombre de victimes indemnisées par le FIVA est estimé en faisant la différ
 Pour plus de détails sur le barème indicatif d’indemnisation du FIVA, la gestion des dossiers par le Fonds et les caractéristiques des victimes qu’il indemnise, se rapporter au rapport d’activité du FIVA (juin 2006 / mai 2007), téléchargeable sur le site internet de l’organisme.
 
 <!-- p. 36 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°8: Nombre de victimes indemnisées par le FIVA et/ou par le FCAATA, et montants moyens versés
 
@@ -1377,7 +1367,6 @@ L’allocation des travailleurs de l’amiante est calculée en fonction de la m
 - 50 % de ce salaire pour la fraction comprise entre une et deux fois ce plafond. Toutefois, le montant de l’allocation ne peut être inférieur au montant minimal de l’allocation spéciale du fonds national de l’emploi (AS-FNE), soit 879,35 € bruts mensuels en 2007, sans toutefois être supérieur à 85 % du salaire de référence de la personne. Une fois liquidée, l’ACAATA est revalorisée chaque année comme les pensions.
 
 <!-- p. 38 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°9 : Part des contributions de la branche AT-MP consacrée à l’indemnisation des victimes de l’amiante (tableaux 30, 30 bis et dotations aux fonds FIVA et FCAATA) rapportée à l’ensemble des dépenses de la branche
 
@@ -1447,7 +1436,6 @@ L’ensemble de ces données concerne uniquement le régime général de Sécuri
 Pour mémoire : Tableau 30 : affections professionnelles consécutives à l’inhalation de poussières d’amiante ; Tableau 30bis : cancer broncho-pulmonaire provoqué par l’inhalation de poussières d’amiante.
 
 <!-- p. 40 -->
-<!-- entete-page: Programme « AT-MP » - Données de cadrage -->
 
 Indicateur n°10 : Répartition des salariés et du nombre d’accidents avec arrêt en fonction du mode de tarification (individuelle / mixte / collective)
 
@@ -1591,7 +1579,6 @@ Précisions méthodologiques : les sinistres avec arrêt sont dénombrés de la 
 Le nombre de salariés correspond à la moyenne du nombre de salariés présents à la fin de chaque trimestre. L’indice de fréquence des sinistres ayant entraîné une IP ou un décès sont des « sous-ensembles » de l’indice de sinistralité avec arrêt.
 
 <!-- p. 46 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -1652,7 +1639,6 @@ Construction de l’indicateur : le taux moyen d’une incapacité permanente ra
 Précisions méthodologiques : lorsque les séquelles d’un accident sont consolidées, la victime se voit attribuer un taux d’incapacité permanente compris entre 1% et 100%. Le taux moyen d’une incapacité permanente correspond à la moyenne des taux observés au sein de chaque catégorie de sinistres ayant donné lieu à une incapacité permanente.
 
 <!-- p. 48 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -1685,7 +1671,6 @@ Précisions méthodologiques : les indices de fréquence présentés ne couvrent
 L’indicateur couvrant le périmètre des trois secteurs retenus a été calculé par la DSS à partir des données en provenance de la CNAMTS (nombre de sinistres de chacun des trois secteurs et effectifs salariés correspondants). Cet indicateur est comparé, à titre indicatif, à l’indicateur moyen tous secteurs confondus.
 
 <!-- p. 49 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -1714,7 +1699,6 @@ Si après une première visite ayant conduit à des observations, une seconde vi
 Précisions méthodologiques : la fiabilité de l’indicateur repose sur la qualité et l’exhaustivité de la saisie des données de base dans l’application SITERE (gérée par la Direction Générale du Travail). Elle est aujourd’hui partielle. Le biais principal de cet indicateur d’impact tient à la comptabilisation des observations. Si, par exemple, lors d’un contrôle, un agent réalise 4 observations, dont au final 3 seront levées lors de la contre visite, dès lors l’entreprise s’est mise en conformité sur les trois quarts des points soulevés (les cas de mise en conformité partielle étant fréquents) mais pas en totalité. Or, l’indicateur comptera cette contre visite comme étant « avec observation », car il reste un quart des observations ; il ne mesure donc pas l’amélioration du respect de la réglementation lorsqu’il est partiel et non intégral.
 
 <!-- p. 50 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -1739,7 +1723,6 @@ Construction de l’indicateur : l’indicateur portera sur la comparaison du ni
 Précisions méthodologiques : dans ce domaine également, la pratique de l’évaluation est encore peu répandue ; il s’agira donc en premier lieu de se doter d’une méthodologie d’évaluation des outils utilisés par les services Prévention dans leurs relations avec les entreprises et de décliner cette méthode en fonction de la nature de ces outils. Parallèlement il s’agira d’appliquer la ou les méthodes mises au point aux divers outils utilisés  (contrats de prévention, majorations et ristournes sur cotisations, aide à l’achat de matériels présentant des « plus » en matière en sécurité ou santé au travail, recommandations des CTN et CTR …) de sorte que dans les trois années à venir (2008-2010) une méthode d’évaluation soit définie pour chaque type d’intervention.
 
 <!-- p. 52 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -1800,7 +1783,6 @@ Précisions méthodologiques : les cas présentés ici correspondent à des situ
 Les taux s’entendent avant abattements liés à d’éventuels dispositifs d’allègement ; ces abattements seraient opérés au prorata du taux global de cotisation.
 
 <!-- p. 54 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°1 : Réduire la fréquence et la gravité des accidents du travail, des accidents du trajet et des maladies professionnelles grâce à la prévention
 
@@ -1866,7 +1848,6 @@ A la différence des cas présentés dans le premier sous-indicateur, on suppose
 Les taux s’entendent avant abattements liés à d’éventuels dispositifs d’allègement ; ces abattements seraient opérés au prorata du taux global de cotisation.
 
 <!-- p. 56 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation. Air la viabilité financière de la branche accidents du travail / maladies professionnelles. Indicateur n°2.1 : Évolution de la reconnaissance des maladies professionnelles par des voies non standard
 
@@ -1914,7 +1895,6 @@ Construction de l’indicateur : l’indicateur consiste à rapporter, pour les 
 Précisions méthodologiques : le champ des CRRMP est plus large puisqu’il couvre le régime général et d’autres régimes (MSA, mines…). Ces comités peuvent être saisis au titre de l’alinéa 3 de l’article L 461-1 du code de la Sécurité sociale qui prévoit que si une ou plusieurs des conditions tenant au délai de prise en charge, à la durée d’exposition ou à la liste limitative des travaux ne sont pas remplies, la maladie telle qu’elle est désignée dans un tableau de maladies professionnelles peut être reconnue d’origine professionnelle lorsqu’il est établi qu’elle est directement causée par le travail habituel de la victime.
 
 <!-- p. 58 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation. air la viabilité financière de la branche accidents du travail / maladies professionnelles.
 
@@ -1948,7 +1928,6 @@ Précisions méthodologiques : le champ couvert est celui du régime général p
 Les comités régionaux de reconnaissance des maladies professionnelles (CRRMP) peuvent être saisis au titre de l’alinéa 4 de l’article L 461-1 du code de la Sécurité sociale qui prévoit que peut être également reconnue d’origine professionnelle une maladie caractérisée non désignée dans un tableau de maladies professionnelles lorsqu’il est établi qu’elle est essentiellement et directement causée par le travail habituel de la victime et qu’elle entraîne le décès de celle-ci ou une incapacité permanente d’un taux évalué à au moins 25 %.
 
 <!-- p. 60 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation.
 
@@ -1982,7 +1961,6 @@ Précisions méthodologiques : en 2008 (pour le PLFSS 2009), la remontée des st
 Par ailleurs, en vue d’une éventuelle future généralisation de l’outil de gestion DIADEME, un test sera réalisé au sein d’une caisse ayant un taux de reconnaissance faible, ce qui permettra de mesurer l’impact de l’outil sur le niveau de reconnaissance.
 
 <!-- p. 61 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°2 : Améliorer la reconnaissance des AT-MP et l’équité de la réparation.
 
@@ -2009,7 +1987,6 @@ Précisions méthodologiques : en 2008 (pour le PLFSS 2009), seront étudiés pr
 En 2009 (pour le PLFSS 2010), de nouveaux axes d’action pourront être décidés en fonction des résultats des études réalisées en 2008.
 
 <!-- p. 62 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°3 : Garantir la viabilité financière de la branche accidents du travail / maladies professionnelles. air la viabilité financière de la branche accidents du travail / maladies professionnelles.
 
@@ -2037,7 +2014,6 @@ Construction de l’indicateur : fondé sur les comptes du régime général de 
 Précisions méthodologiques : champ CNAMTS AT-MP, milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et ANV sur actifs circulants (admissions en non-valeur de dettes qui n’ont plus de chances raisonnables d’être recouvrées). Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et sont diminués des dotations aux provisions et ANV sur actifs circulants.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°3 : Garantir la viabilité financière de la branche. air la viabilité financière de la branche accidents du travail / maladies professionnelles. Indicateur n°3.2 : Part du taux de cotisation AT/MP non liée à la sinistralité propre des entreprises.
 
@@ -2081,7 +2057,6 @@ Le « coût du risque » servant à déterminer le taux de cotisation brut recou
 Les sigles utilisés dans la description de l’indicateur sont : - FCAT : fonds commun des accidents du travail - FCAATA : fonds de cessation anticipée d’activité des travailleurs de l’amiante - FIVA : fonds d’indemnisation des victimes de l’amiante - FNASS : fonds national d’action sanitaire et sociale - FNCM : fonds national du contrôle médical - FNGA : fonds national de la gestion administrative - FNPAT : fonds national de prévention des accidents du travail et des maladies professionnelles - PNPEIS : fonds national de prévention, d’éducation et d’information sanitaire
 
 <!-- p. 66 -->
-<!-- entete-page: Programme « AT-MP » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°3 : Garantir la viabilité financière de la branche. air la viabilité financière de la branche accidents du travail / maladies professionnelles.
 

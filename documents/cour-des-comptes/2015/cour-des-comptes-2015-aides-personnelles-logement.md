@@ -67,7 +67,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
   - A - Un système peu favorable au retour sur le marché du travail — p. 56
@@ -122,7 +121,6 @@ Un projet de rapport a été préparé sur cette base en tenant compte des répo
 Des auditions du directeur de l’habitat, de l’urbanisme et des paysages, de la directrice générale de la cohésion sociale, du directeur de la sécurité sociale, du directeur du budget ainsi que de représentants de la CNAF ont été réalisées par la formation interchambres le 10 avril 2015 en application de l’article L. 143-9 du code des juridictions financières, après communication du relevé d’observations provisoires et réception de leurs réponses écrites.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le présent rapport a été délibéré le 13 mai 2015 par la formation interchambres présidée par M. Duchadeuil, président de chambre, et composée de MM. Clément, Baccou, Antoine, Sépulchre et Diricq, conseillers maîtres.
 
@@ -143,7 +141,6 @@ Malgré le recours à des mécanismes de sous-indexation, les dépenses publique
 La capacité à poursuivre le financement des aides, dont le montant pourrait dépasser 19 Md€ en 2017, n’est cependant pas assurée. Elle dépend non seulement des crédits budgétaires mais aussi d’une mise à contribution de la participation des employeurs à l’effort de construction, appelée en principe à diminuer fortement à partir de 2015. Malgré les annonces faites en avril 2015 par le Gouvernement dans le cadre du programme de stabilité, les mesures d’économie avancées par les ministères concernés - qui n’ont pas retenu à ce jour les recommandations émises par les inspections ministérielles en août 2014 dans le cadre de la modernisation de l’action publique (MAP) - ne sont pas clairement identifiées, à l’exception du changement de mode d’indexation du paramètre de prise en compte des revenus des bénéficiaires intervenu en décembre 2014.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Malgré leur caractère globalement redistributif, les aides personnelles laissent subsister des inégalités entre les ménages au regard de leur situation de logement. Bénéficiant également aux occupants du parc social, elles leur permettent de cumuler cette aide avec l’existence de loyers plafonnés (qualifiée parfois d’« avantage HLM »), ce qui conduit à une différence marquée des taux d’effort des bénéficiaires en fonction des deux parcs, alors même que les allocataires à faibles revenus sont sensiblement plus nombreux dans le parc privé que dans le parc social. Depuis 1993, les étudiants bénéficient des aides personnelles sans aucune condition de ressources. Enfin, le régime actuel d’aide ne permet pas de couvrir les besoins des propriétaires disposant de faibles revenus, ni même ceux de l’ensemble des bénéficiaires potentiels (situations de non-recours).
 
@@ -200,7 +197,6 @@ Entre 2007 et 2013, le montant total des trois aides personnelles au logement a 
 [^1]: 1 Cour des comptes, Rapport public annuel 2007, Tome I. Les aides personnelles au logement, p. 381-412. La Documentation française, février 2007, 955 p., disponible sur www.ccomptes.fr 2 Commission des comptes de la sécurité sociale, prévisions 2014 et 2015 - septembre 2014. 3 Rapport IGAS-Mission nationale de contrôle et d’audit des organismes de sécurité sociale (MNC) sur les aides personnelles au logement - mai 2012. 4 « Les prestations légales au 31 décembre 2013 » - CNAF. 5 Elise Amar, « les dépenses d’aide sociale départementale en 2012 » - DREES Études et résultats n° 870, février 2014.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les trois aides personnelles au logement
 
@@ -245,7 +241,6 @@ Par la suite, la réforme dite du « bouclage » a favorisé, à partir de 1985,
 Dans sa rédaction modifiée en dernier lieu par la loi du 5 mars 2007, l’article L. 301-1 du code de la construction et de l’habitation rend compte de la pluralité d’objectifs visant à satisfaire un droit au logement, conçu par la loi de 1990 qui l’a institué comme « un devoir de solidarité pour l’ensemble de la Nation » (article 1). Si elle ne distingue pas les aides personnelles des autres aides au logement, cette disposition législative définit une liste d’objectifs, qui comprend la satisfaction des besoins en logements, la promotion de leur décence, la qualité de l'habitat, la prise en charge d’une partie des dépenses de logement en tenant compte de la situation de famille et des ressources des occupants, ainsi que l’émergence d’une offre de nature à assurer la liberté de choix pour toute personne de son mode d’habitation. De ce fait et comme l’a relevé l’OCDE9, ces objectifs sont aujourd’hui si nombreux que la mesure de leur atteinte est devenue en soi impossible.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 S’agissant des seules aides à la personne, la loi de finances continue de donner comme orientation majeure au programme 109 – Aide à l’accès au logement, qui assure leur financement budgétaire, d’« aider les ménages les plus modestes à accéder au logement et à s’y maintenir ». Comme le montre le graphique ci-dessous, les aides personnelles doivent donc satisfaire de nombreux objectifs relevant aussi bien du volet social (aides aux ménages peu favorisés) que du volet économique (politique de soutien au logement).
 
@@ -309,7 +304,6 @@ Cette double évolution confirme les aides personnelles (17,4 Md€ en 2013) com
 [^14]: 14 Les différentes aides comprennent les aides aux consommateurs (aides personnelles au logement et autres prestations sociales liées au logement) et les aides aux producteurs (subventions d’exploitation et d’investissement versées aux bailleurs sociaux, avantages de taux, avantages fiscaux). 15 Service de l’observation et des statistiques (SOeS) du ministère du développement durable, Compte du logement 2013 - février 2015.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Comme le montre le tableau ci-dessus, tiré du compte du logement pour 2013, les aides publiques au logement sont constituées de différentes catégories de dépenses supportées par l’État, la sécurité sociale ou les collectivités territoriales :
 
@@ -369,7 +363,6 @@ Ainsi, si un ménage sur cinq bénéficie aujourd’hui d’une aide personnelle
 [^16]: 16 Programme de qualité et d’efficience (PQE) de la branche famille de la sécurité sociale, annexé au PLFSS 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 #### B - Une singularité au sein de l’OCDE
 
@@ -444,7 +437,6 @@ Plus de la moitié des bénéficiaires des aides personnelles résident dans le 
 [^17]: 17 Peter A. Kemp et Stefan Kofner (2010) Contrasting varieties of private renting: England and Germany - International Journal of Housing Policy, Oxford. 18 Le tiers payant peut être une contribution importante au maintien des ménages dans leur logement en cas de retard de paiement des loyers : il permet aux bailleurs d’accepter des étalements de remboursements plus longs. Dans des départements où les défauts de paiement des loyers sont particulièrement nombreux, il arrive même que la CAF le propose à des bailleurs privés dès lors qu’ils s’engagent à signaler rapidement les retards de paiement, condition nécessaire pour mettre en place des plans d’apurement des dettes de loyer et éviter l’expulsion. Ainsi en Seine-Saint-Denis, environ un tiers des ALF et des ALS, très majoritairement attribuées à des locataires de bailleurs privés, sont versées selon ce système.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Pour les bailleurs, l’importance de ces aides varie en fonction du type de ménage hébergé, de son niveau de revenu et de la localisation du parc. Ainsi, selon un test du degré de dépendance des bailleurs sociaux aux aides au logement, les aides personnelles versées sont plus importantes, en comparaison des loyers, là où la part du parc social est faible et où il est concentré sur les ménages les plus défavorisés. La carte des départements de France ci-dessous montre que des régions, comme le Languedoc-Roussillon, ont un parc social particulièrement dépendant des aides personnelles de ses occupants.
 
@@ -479,7 +471,6 @@ Le taux d’effort net moyen des locataires calculé à partir des cas-types19, 
 [^19]: 19 Le calcul se fonde sur des simulations de cas-types en zone 2, et non sur l’exploitation des bases de données. Il a pour seul objectif d’afficher une tendance.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ###### Tableau n° 4 : évolution du taux d’effort net moyen des locataires (2007-2013)
 
@@ -539,7 +530,6 @@ Le tableau ci-dessous illustre la difficulté du zonage à harmoniser les taux d
 [^22]: 22 Le rapport d’analyse sur l’évaluation de la territorialisation des politiques du logement, établi pour le Premier ministre en septembre 2013 par François Delarue, Alain Lecomte et Patrice Vergriete, estime que « le classement des communes au titre du zonage I, II et III n'apparaît plus en adéquation avec la réalité des marchés locatifs tel qu’a essayé d’en tenir compte, sans doute de manière imparfaite, le zonage A,B, C introduit par un arrêté du 19 décembre 2003 pour fixer les plafonds de loyers au titre de l’aide fiscale à l’investissement locatif privé ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 La carte de Paris, ci-dessous exposée, présente les taux d’effort des ménages bénéficiaires d’une aide au logement dans cette ville selon le découpage infra-communal IRIS de l’INSEE (quartiers d’environ 2 000 habitants). Elle fait apparaître des différences de taux d’effort significatives au sein d’un même arrondissement. Ces écarts subsistent pour les trois aides et montrent que les coûts de location varient fortement sur des espaces très réduits.
 
@@ -580,7 +570,6 @@ Source : CNAF-DSER  ;  Nota : en ordonnée : montant mensuel de l’aide ; le po
 [^23]: 23 En 2011, 19,4 % de ses bénéficiaires avaient moins de 25 ans, 60,7 % entre 25 et 60 ans et 20 % plus de 60 ans, soit une proportion assez stable depuis dix ans (source : étude BIPE pour la DHUP). 24 Lorsqu’on ordonne la distribution des revenus, les déciles sont les valeurs qui partagent cette distribution en dix parties égales. Ainsi, le premier décile est le revenu en-dessous duquel se situent 10 % des revenus. 25 Définies en termes de revenu par ménage, les classes moyennes sont exclues des aides personnelles mais, définies en termes de niveau de vie (revenu après prise en compte des transferts socio-fiscaux) par unité de consommation, elles représentent plus de 23 % des bénéficiaires.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Comme l’ont établi les travaux de l’IGAS et du Haut Conseil de la famille (HCF), les aides personnelles se révèlent particulièrement redistributives puisque, pour les seuls allocataires de la CNAF, 76,2 % des ménages du 1er décile en bénéficient alors que ceux-ci ne sont que 43,4 % à recevoir des prestations familiales et 56,9 % à percevoir un minimum social.
 
@@ -636,7 +625,6 @@ Près de 53 % des bénéficiaires des aides sont des personnes isolées. Mais l�
 [^28]: 28 Les quintiles de revenus partagent la distribution ordonnée des revenus en cinq parties égales. Ainsi, le premier quintile est le revenu au-dessous duquel se situent 20 % des revenus, le deuxième est le revenu au-dessous duquel se situent 40 % des revenus, etc. (INSEE).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -661,7 +649,6 @@ La sous-indexation des loyers-Plafonds et du forfait pour charges, dont la progr
 [^29]: 29 La notion de « stabilisateur automatique » renvoie à un ajustement spontané de la dépense publique par rapport à la conjoncture pour « amortir » les chocs négatifs et diminuer la dépense en cas de reprise. Les prestations sociales dans leur ensemble constituent classiquement de tels stabilisateurs. 30 Cette indexation a été rétablie par le Parlement à compter du 1er octobre 2014.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 6 : évolution du montant des aides en euros constants
 
@@ -712,7 +699,6 @@ Malgré ces divergences et des résultats assez différents, les totaux consolid
 [^31]: 31 Selon le ministère du travail et de l’emploi, le nombre de demandeurs d’emploi a en réalité cru de 189 000 au cours de l’année 2014 (DARES Indicateurs – janvier 2015).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 <!-- tableau id=p036-t185 pages=36 -->
 - **Titre** : Tableau n° 7 : prévisions de dépenses d’aide au logement 2014-2017
@@ -754,7 +740,6 @@ Le FNAL, outil principal de financement des aides au logement, centralise les re
 [^32]: 32 Le tableau n° 9 infra présente l’évolution intervenue à la suite de la loi de finances initiale pour 2015.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 #### B - Une programmation budgétaire insuffisante pour faire face au dynamisme de la dépense
 
@@ -799,7 +784,6 @@ Comme le montre le graphique n° 7, le FNAL a fait ainsi l’objet d’une progr
 [^36]: 36 Cf. notamment les notes d’exécution du budget de la Mission Égalité des territoires et logement pour 2013 et pour 2014. 37 Source : lettre-plafond de juin 2012. 38 Source : documents DHUP, échanges avec la direction du budget, présentés en mai 2014 pour la conférence de sécurisation et « brique APL » pour le budget pluriannuel 2015-2017. 39 Source : « Brique APL ». Les économies attendues étaient celles tirées de l’absence de revalorisation des barèmes au 1er octobre 2014, de la transformation de l’aide personnelle à l’accession en une aide de sécurisation ainsi que de mesures générales en matière de lutte contre la fraude.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Pour l’exercice 2013, la dérive s’explique par une augmentation des charges (210 M€) par rapport aux prévisions conjuguée à des recettes revues à la baisse, réévaluées postérieurement à la LFR de décembre 2013.
 
@@ -840,7 +824,6 @@ Au total, cette révision du mécanisme de financement a ajouté à la charge du
 [^40]: 40 La soustraction des deux montants ne donne pas exactement 5 722 Md€ car les deux chiffres présentés prennent comme référence les lois de finances initiales, et ne tiennent pas compte des ouvertures de crédits supplémentaires sur le programme 109 dans les lois de finances rectificatives de 2014.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ### IV - Une perspective de financement incertaine
 
@@ -881,7 +864,6 @@ Les aides au logement représentent une dépense croissante en volume, la France
 Dans ce contexte, la prévision des dépenses d’aide au logement semble trop fragile. Si les deux modèles employés par les administrations aboutissent à des résultats proches, force est de constater que les déterminants réels de la dépense demeurent insuffisamment connus. À modalités de prévision inchangées, le travail accompli devrait être fiabilisé par une collaboration mieux établie entre les différentes administrations en charge de la prévision.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Pour l’État, cette question de la prévision de la dépense se révèle d’autant plus importante que la programmation budgétaire du programme 109 s’avère systématiquement insuffisante. Pour l’ensemble des parties intéressées, la lisibilité du système de financement des aides au logement demeure perfectible.
 
@@ -904,7 +886,6 @@ C’est dans cette perspective qu’il convient de souligner l’impact des nive
 [^43]: 43 Corentin Trévien « Habiter en HLM : quels avantages, quelles différences », INSEE - juillet 2013.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Enfin, le graphique suivant décline la subvention moyenne mensuelle perçue par les locataires d’un logement social, selon leur quintile de niveau de vie. Par exemple, pour ceux du premier quintile, la subvention est d’environ 240 € par mois, contre 310 € environ pour ceux du dernier quintile.
 
@@ -981,7 +962,6 @@ Lecture : Pour un ménage du deuxième décile, l’aide publique annuelle moyen
 Cette orientation n’est pas sans conséquences. Comme l’indiquait en 2014 l’Observatoire départemental des données sociales de Seine-Saint-Denis, dans ce département, « le parc privé abrite des populations plus précaires qui voient leur taux d’effort exploser avec la combinaison d’un loyer très élevé et de faibles ressources ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### II - Le maintien d’inégalités entre ménages selon la nature de leurs ressources et de leur situation de logement
 
@@ -1033,7 +1013,6 @@ Pour tenir compte de cette spécificité, la réglementation (article R. 351-7 d
 Comme le montre le tableau ci-après, les planchers de ressources appliqués aux étudiants ont progressé au cours des dernières années.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t151 pages=50 -->
 - **Titre** : Tableau n° 11 : planchers de ressources annuels retenus dans le calcul des aides au logement depuis 2007
@@ -1084,7 +1063,6 @@ Ces aides ont augmenté de plus de 18 % de 2007 à 2011 sous l’effet conjugué
 En plus des aides au logement, les aides sociales et fiscales en faveur des étudiants se composent des bourses sur critères sociaux (1,78 Md€ en 2013) et des aides fiscales (1,7 Md€) comprenant notamment la demi-part fiscale accordée pour un étudiant rattaché au foyer fiscal, le régime de la pension alimentaire en faveur des jeunes adultes ainsi que la réduction d’impôt au titre des frais de scolarité. Pour chacun de ces trois groupes d’aides, il existe des effets de seuils importants, particulièrement défavorables aux classes moyennes, ainsi que le montre le graphique suivant.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : répartition des différentes aides monétaires aux étudiants par décile
 
@@ -1117,7 +1095,6 @@ En l’absence d’enquête plus récente, les travaux conduits par la Cour aupr
 [^50]: 50 Estimation de la DREES de décembre 2014. 51 Bouches-du-Rhône, Creuse, Paris, Val-de-Marne, Vaucluse, Seine-Saint-Denis.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les aides personnelles au logement en Seine-Saint-Denis
 
@@ -1162,7 +1139,6 @@ Cette aide a aussi un moindre pouvoir de redistribution verticale. Les revenus d
 [^52]: 52 Par comparaison, les bénéficiaires d’une aide à la location sont 35 % à résider en zone III, 49 % en zone II et 16 % en zone I.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Au total, et bien que le ministère chargé du logement s’en défende, ce dispositif n’est pas sans mérites mais se révèle aujourd’hui de moins en moins pertinent. L’absence d’effet déclencheur des aides à l’acquisition a ainsi été mise en évidence par plusieurs études53.
 
@@ -1201,7 +1177,6 @@ Scénario n° 1 : personne isolée, salariée à temps plein au SMIC en 2012 (so
 Scénario n° 2 : couple avec deux enfants de moins de 14 ans, l’un des deux adultes étant salarié à plein temps au SMIC en 2012 et l’autre salarié à temps partiel percevant 300 € par mois (soit 16 900 € de revenus annuels), le foyer percevant par ailleurs 2 292 € par an de prestations familiales (allocations familiales et allocation de rentrée scolaire) ; le couple habite un appartement loué vide pour un loyer mensuel de 600 € hors charges locatives ; le salarié à temps plein subit un licenciement économique au début de 2014 et se retrouve au chômage intégral depuis plus de deux mois ; les prestations familiales ont été introduites pour le calcul du reste à vivre, sachant également qu’elles pèsent sur le RSA.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Ces deux simulations conduisent aux constats suivants :
 
@@ -1268,7 +1243,6 @@ Compte tenu de son mode de calcul, le montant des aides au logement perçu dépe
 [^57]: 57 Cf. « Mission présidentielle sur l’amélioration du RSA et le renforcement de son volet insertion » Marc-Philippe Daubresse (2011) ; rapport IGAS-MNC sur l’évaluation des aides au logement (2012).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Une part significative de l’aide au logement serait en effet captée par les propriétaires bailleurs. Dès 2002, Anne Lafferère et David Le Blanc ont montré, dans une étude souvent citée58, que pour la période 1992-1994, les loyers des logements dont le locataire était aidé avaient progressé plus vite que les autres et qu’une grande partie de l’aide était captée par les propriétaires qui augmentaient les loyers. En 2005, dans une autre étude de référence59, Gabrielle Fack a estimé, en étudiant la réforme des aides au logement du début des années 1990, qu’un euro d’aide supplémentaire se traduisait par une augmentation de 78 centimes du loyer, laissant seulement 22 centimes au bénéficiaire. Ce résultat suggérait également une inélasticité de l’offre de logement par rapport au prix.
 
@@ -1305,7 +1279,6 @@ D’autres constats confortent cette présomption. En premier lieu, dans le sect
 [^61]: 61 Selon l’INSEE, le parc inconfortable, au sens traditionnel du recensement général de la population (absence d’eau courante, de WC et/ou d’installation sanitaire dans les logements), ne représentait plus que moins de 1 % des logements en 2013 contre 2,1 % en 2005 et 39 % en 1973. 62 A. Caldera Sanchez et A. Johansson (2011), « The Price Responsiveness of Housing Supply in OECD Countries », OECD Economics Department Working Papers, n°837. 63 Une augmentation de 1 % des prix se traduit par une augmentation de l’offre de 0,36 %. 64 M. Eriksen et H. Ross (2014), « Housing Vouchers and the Price of Rental Housing » (document de travail).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### _______________________________ CONCLUSION ______________________________
 
@@ -1336,7 +1309,6 @@ L’analyse du barème permet d’appréhender plus précisément cette complexi
 [^65]: 65 Pour la seule opération de mise à jour de 2013, 173 valeurs différentes ont dû être corrigées (164 par arrêté et 9 par décret ; 79 dans le code de la construction et de l’habitat et 94 pour le code de la sécurité sociale) en fonction de l’IRL ou de l’IPC hors tabac calculés par l’INSEE. 66 Il est généralement estimé que ces charges couvrent des dépenses hétérogènes (chauffage, eau, entretien, …), qu’elles varient fortement selon l’état des locaux et leur situation géographique et qu’elles sont parfois intégrées dans les loyers eux-mêmes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 - abattement de 30 % sur les revenus d’activité professionnelle en cas de chômage indemnisé ou de chômage partiel ou de cessation d’activité professionnelle lors de l’admission au bénéfice d’un avantage vieillesse, d’une pension d’invalidité, d’une rente d’accidents du travail, de l’AAH ou de la prestation de compensation du handicap, ou encore en cas d’interruption de l’activité professionnelle supérieure à six mois ;
 
@@ -1391,7 +1363,6 @@ Le nombre de foyers concernés par une mesure d’abattement ou de neutralisatio
 [^68]: 68 Il doit être rappelé qu’en raison du principe de fongibilité des indus, des trop versés liés à d’autres prestations prestations familiales, RSA, …) peuvent être imputés sur les allocations logement dues aux bénéficiaires.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 <!-- tableau id=p066-t151 pages=66 -->
 - **Titre** : Tableau n° 15 : ménages concernés par un abattement ou une neutralisation des ressources en décembre 2013
@@ -1461,7 +1432,6 @@ La CNAF mesure la fraude par une enquête spécifique sur « la fraude et le pai
 Cette enquête n’est pas pour autant exempte de faiblesses : en particulier, son protocole méthodologique laisse à penser qu’elle sous-estime fortement les anomalies de liquidation dites « erreurs métiers », c’est-à-dire celles commises par les CAF elles-mêmes. Il convient de souligner que la nature même de ces erreurs les exclut a priori du champ de la fraude, dont l’estimation apparaît dès lors non perturbée par cette faiblesse méthodologique.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La fraude aux aides au logement représentait environ 288 M€ en 2013, niveau légèrement supérieur à celui de l’année précédente (280 M€), soit 25 % de l’ensemble des fraudes estimées par la CNAF (1 143 M€), et 1,7 % du montant des allocations sous revue. Les aides au logement constituent la troisième catégorie de prestations la plus fraudée, derrière le RSA (6,4 %) et l’allocation de soutien familial (2,2 %).
 
@@ -1510,7 +1480,6 @@ La Cour a déjà eu l’occasion, dans son rapport annuel de 2009, de mettre en 
 [^71]: 71 Cour des comptes, Rapport public annuel 2009, Chapitre II. L'assiette des impôts locaux : la détermination des bases cadastrales et leur gestion par les services de l’État, p. 35-54. La Documentation française, février 2009, 768 p., disponible sur www.ccomptes.fr
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Une base de données devrait être construite sur la base d’un échange de données informatiques tel qu’il existe aujourd’hui entre la DGFiP et la CNAF pour les revenus des allocataires. La CNAF centraliserait les listes des allocataires, identifiés avec leur numéro d’inscription au répertoire (NIR), leur nom et leur adresse, et l’enverrait à la DGFiP qui, à partir d’un fichier de correspondance entre le NIR et le numéro fiscal, fournirait les caractéristiques demandées des logements occupés. Il est important que cet échange prenne la forme d’un échange massif de données et non d’une simple consultation des bases de données de la DGFiP, qui existe déjà pour les agents assermentés des CAF, afin que puisse se mettre en place un dépistage systématique de la fraude et des logements indignes.
 
@@ -1537,7 +1506,6 @@ Le contrôle de la décence du logement pour l’attribution des aides est cepen
 74Cette obligation de décence incombe au propriétaire bailleur. Outre l’absence de risque pour la santé ou la sécurité physique du locataire, le décret du 30 janvier 2002 relatif aux caractéristiques du logement décent a introduit une notion de surface minimale, 9 m² minimum pour une personne seule, 16 m² pour un couple, et 9 m² par personne supplémentaire. 75 Seulement environ 5 800 logements étaient repérés en 2014 au sein des CAF par l’intermédiaire des codes « indécence constatée » ou « diagnostic lancé ».
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 La situation à la CAF du Val-de-Marne
 
@@ -1594,7 +1562,6 @@ S’agissant de l’impact des aides sur la politique du logement, la Cour recom
 La Cour suggérait par ailleurs en 2007 d’« accroître l’efficacité sociale des aides en les centrant sur les personnes en ayant le plus grand besoin pour se loger et, s’agissant des étudiants, sur les étudiants boursiers ». Seules sont intervenues des mesures techniques ou de portée limitée. La revalorisation des barèmes en fonction de l’IRL au 1er janvier de chaque année, de même que le remplacement de la déclaration de ressources par une exploitation par les services des déclarations fiscales, sont de nature à limiter les indus. La participation personnelle minimale à la dépense de logement a été légèrement augmentée en 2007 et en 2008. S’agissant des étudiants, alors que la Cour estimait que les aides pourraient faire l’objet d’un recentrage significatif, la seule mesure les concernant a été l’indexation sur l’IRL à partir du 1er janvier 2009 du plancher de revenu forfaitaire qui leur est applicable. La question centrale de la prise en compte des revenus réels des étudiants et de leurs familles pour l’attribution des aides au logement, souvent évoquée dans le débat public, est ainsi restée en suspens, malgré une tentative de réforme au printemps 2014.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 Enfin, en 2007, la Cour constatait des inégalités croissantes entre les allocataires du parc social et ceux du parc privé et préconisait d’y « remédier au besoin par le découplage des loyers-Plafonds des allocations de logement et des aides personnalisées au logement ». Cette recommandation ne correspondait pas aux orientations stratégiques du ministère en charge du logement, qui entendait grâce aux dispositions de la loi du 25 mars 2009 de mobilisation pour le logement et la lutte contre l’exclusion, améliorer la gestion du parc locatif social, développer les parcours résidentiels vers le parc privé et donc réduire à terme les inégalités entre allocataires du parc privé et du parc social.
 
@@ -1629,7 +1596,6 @@ En second lieu, le HCF, dans un rapport de septembre 2013 consacré à la réduc
 [^81]: 81 Si cette condition n’était pas remplie, la mission conduite en 2014 par l’IGF, le CGEDD et l’IGAS dans le cadre de la MAP a estimé que le maintien d’un taux d’effort net des locataires au niveau de 2001 aurait conduit à un montant supplémentaire de dépenses de 2,8 Md€ en 2014. 82 Haut Conseil de la famille « La réduction des taux d’effort abusifs supportés par les locataires modestes » - septembre 2013.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Piloter les aides au logement par le taux d’effort pourrait paraître séduisant d’autant que cette réforme permettrait de remédier à une iniquité déjà relevée par la Cour. Toutefois, cette orientation n’est pas pertinente pour plusieurs raisons :
 
@@ -1672,7 +1638,6 @@ La comparaison avec la procédure prévalant pour le RSA permet d’anticiper le
 [^85]: 85 La simplification de la prise en compte des ressources des bénéficiaires a fait l’objet d’une mission confiée au CGEDD et à l’IGAS en 2015.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ### II - Des réformes nécessaires pour améliorer le régime existant
 
@@ -1713,7 +1678,6 @@ Les conditions de mise en œuvre d’une telle réforme mériteraient d’être 
 Cette piste semblant prometteuse pour redonner de la prévisibilité aux allocataires, la Cour recommande d’expertiser les conditions de mise en œuvre de la réforme permettant de figer le montant de l’aide au logement pendant six mois.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 ###### 3 - Simplifier la prise en compte des changements de situation professionnelle
 
@@ -1758,7 +1722,6 @@ Dans ces conditions, l’amélioration de l’équité entre les allocataires de
 [^88]: 88 Évaluation faite par l’IPP dans le cadre de l’étude réalisée pour la Cour.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 - « appliquer sans dérogation ni plafonnement les suppléments de loyer de solidarité (…) ;
 
@@ -1799,7 +1762,6 @@ En revanche, il peut être préconisé d’introduire les ressources des famille
 Si la création d’une allocation d’autonomie sous conditions de ressources se heurte à l’absence de coordination actuelle entre le système des bourses et le régime des aides au logement, qui répondent à des logiques différentes, il pourrait être envisagé dans le système actuel de permettre aux familles de choisir entre le rattachement au foyer fiscal parental des allocataires étudiants et l’aide au logement, ce qui interdirait de cumuler une aide au logement pour un enfant étudiant avec la demi-part fiscale. Compte tenu du décalage d’une année, et pour éviter une partie des surcoûts engendrés par cette réforme, une solution transitoire pourrait être de prendre en compte une partie des revenus des parents pour le calcul de l’aide lors de la première ouverture d’un dossier, puis de mettre fin au rattachement de l’étudiant au foyer fiscal de ses parents l’année suivante. Cette piste a également la préférence des auteurs du rapport conjoint IGF/CGEDD/IGAS d’août 2014 sur l’évaluation de la politique du logement90. La CNAF fait cependant valoir des difficultés techniques de deux ordres pour sa mise en œuvre : les différences de période de référence et les modifications des situations familiales qui peuvent produire des effets sur le rattachement des étudiants. Elle estime que la gestion du dispositif ne pourrait être gérée que par la DGFiP. Le ministère chargé du logement identifie pour sa part un risque potentiel de hausse des indus du fait de l’interdiction de cumul du bénéfice de l’aide au logement et de la demi-part fiscale. Ces difficultés, qui ne sont pas insurmontables, ne paraissent néanmoins pas de nature à justifier le maintien d’une situation dérogeant aux principes généraux des aides personnelles au logement.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Ainsi pourrait-il être institué un droit d’option entre le bénéfice des aides personnelles au logement pour l’étudiant et le rattachement de celui-ci au foyer fiscal parental.
 
@@ -1840,7 +1802,6 @@ Un tel changement impliquerait nécessairement une redéfinition importante du s
 Or, le pilotage des aides personnelles ne permet pas, dans sa configuration actuelle, de prendre en compte leur impact territorial. Les différents outils de la politique du logement au niveau local sont en effet mobilisés de manière dispersée, sans qu’une approche transversale ne s’impose aux divers acteurs locaux. Ainsi les directions départementales des territoires se focalisent sur les objectifs de construction de logements sociaux, au moyen des agréments délivrés aux bailleurs, sans aucune connaissance réelle de l’impact des aides personnelles, tandis que les informations sur les montants et la répartition des aides personnelles dans un département sont confinées aux organismes payeurs, eux-mêmes tenus à l’écart des enjeux du développement du parc social. L’ensemble des CAF visitées par la Cour confirme la faiblesse des liens entretenus par elles avec les services territoriaux de l’État et les communes.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Si une logique de pilotage différente devait être promue, elle devrait combiner les instruments de la politique du logement fondés sur la stimulation de l’offre (aides à la pierre de type prêt locatif à usage social, prêt locatif aidé d’intégration et prêt locatif social) et ceux fondés sur la solvabilisation de la demande (principalement les aides à la personne). Une évolution de ces deux instruments en cohérence avec les besoins des territoires analysés pourrait être étudiée, afin, par exemple, d’éviter la croissance parallèle du montant des aides et du taux de vacance du parc social sur un même territoire. Les aides à la pierre pourraient ainsi être concentrées sur les besoins qui demeureraient non couverts après l’intervention des aides à la personne.
 
@@ -1886,7 +1847,6 @@ Ainsi parait-il possible de réduire les facteurs d’inefficacité et d’inég
 [^92]: 92 L’article L. 152 A du livre des procédures fiscales dispose qu’« en application des articles L. 583-3 et L. 831-7 du code de la sécurité sociale et L. 351-12 du code de la construction et de l’habitation, l’administration des impôts est tenue de communiquer aux organismes débiteurs de prestations familiales toutes les informations nécessaires à l’appréciation des conditions d’ouverture, au maintien des droits et au calcul de ces prestations ainsi qu’au contrôle des déclarations des allocataires et des bailleurs ».
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ### III - L’intérêt d’une nouvelle approche systémique
 
@@ -1927,7 +1887,6 @@ Plusieurs sous-scénarios sont envisageables. Un découplage partiel maintiendra
 [^96]: 96 Dans la limite d’un plafond à définir.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Toutefois, l’impact sur les prix des loyers de ce découplage reste difficile à modéliser. On ne peut ainsi prendre en compte le parc locatif social, en l’absence d’estimations disponibles sur l’effet inflationniste des aides dans ce parc. Selon les hypothèses médianes retenues par l’IPP, les différentes variantes testées n’entraîneraient qu’une diminution modeste des prix des loyers, comprise entre 0,85 % et 1,9 % si l’on se limite au seul impact statique de la réforme97. L’effet dynamique, qui tient au fait que la modification du barème est susceptible de modifier la manière dont les loyers réagissent aux revalorisations ultérieures des aides au logement, serait beaucoup plus limité puisqu’il serait de l’ordre de deux à quatre fois plus faible que l’effet statique, 7 % seulement des ménages bénéficiaires des aides - ceux qui paient un loyer inférieur au loyer-Plafond dans le parc privé -, étant touchés par cette réforme.
 
@@ -1962,7 +1921,6 @@ La mise en place de la réforme a connu des difficultés. Initialement prévue p
 [^98]: 98 Respectivement: allocation chômage, aide au logement, allocation d’emploi et de soutien réservée aux personnes présentant une incapacité totale ou partielle de travail, et enfin le soutien au revenu dont le principe rejoint celui du RSA. 99 Respectivement : le crédit d’impôt travail qui peut être assimilé à la PPE et le crédit d’impôt enfant. 100 Sont classés sous ce terme les revenus de transferts justifiés par des cotisations ou des contributions préalables. 101 National Audit Office, Universal Credit : progress update, 26 novembre 2014.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Du fait des retards pris, la nouvelle prestation concernait seulement 17 850 personnes en octobre 2014, soit 0,3 % du total visé pour décembre 2019102. En tout état de cause, l’introduction de l’universal credit montre que notre voisin britannique, confronté à des problématiques similaires aux nôtres, a décidé de s’engager dans une réforme globale. S’il convient de prendre en compte les difficultés rencontrées dans la mise en œuvre de la réforme britannique, ainsi que son coût (700 M£103de frais engagés depuis 2010, selon la Chambre des communes), celle-ci constitue un point utile de comparaison. Mise en œuvre de manière trop récente, il est cependant encore trop tôt pour juger de sa capacité à corriger les imperfections du système précédent.
 
@@ -2003,7 +1961,6 @@ Les difficultés de mise en place d’une telle prestation ne sauraient être m�
 Si les simulations réalisées sont précieuses pour évaluer l’impact d’une telle fusion, elles pourraient être ultérieurement enrichies de telle manière qu’elles puissent inclure également d’autres minima sociaux comme l’ASS, voire l’allocation de solidarité aux personnes âgées - la question des étudiants pouvant être traitée par ailleurs -, afin d’améliorer la redistributivité globale du système sans laisser de populations cibles en dehors du nouveau dispositif.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Toutefois, il convient de ne pas s’arrêter à ces complexités. Comme au Royaume-Uni, la perspective de l’intégration des aides au logement dans cette nouvelle prestation fusionnant certains minima sociaux devrait contribuer à une simplification accrue des dispositifs sociaux en faveur des bas revenus. Cela rendrait une certaine liberté d’utilisation de la somme versée à l’allocataire tout en limitant la connaissance par le propriétaire bailleur de l’aide versée affectée à la dépense de logement, ce qui permettrait de lutter contre l’effet inflationniste. Cela améliorerait également la cohérence du « bouclier social » et réduirait les interférences constatées entre les divers dispositifs. Enfin, une fusion permettrait de corriger les effets déstabilisateurs liés aux interactions entre des aides multiples et, vraisemblablement les effets désincitatifs, en termes de retour à l’emploi, résultant de taux marginaux d’imposition élevés pour les ménages les plus modestes.
 
@@ -2056,7 +2013,6 @@ Un tel constat est partagé par la plupart des administrations et organismes con
 [^106]: 106 Avis sur le logement du Haut Conseil à la famille – mai 2012.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 C’est pourquoi il conviendrait d’étudier dès maintenant, comme d’autres pays voisins l’ont fait, une refonte des aides personnelles au logement qui s’inscrirait dans une vision plus large et rapprocherait celles-ci des minima sociaux.
 
@@ -2127,7 +2083,6 @@ PTZ : Prêt à taux zéro
 RMI : Revenu minimum d’insertion
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 RSA : Revenu de solidarité active
 
@@ -2170,7 +2125,6 @@ Tiers-payant : possibilité pour le bailleur de recevoir directement l’aide au
 ## Annexes
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 ###### Annexe n° 1 : lettre de saisine du président de la commission des finances du Sénat
 
@@ -2181,7 +2135,6 @@ ANNEXE 105
 ###### Réponse du Premier président de la Cour des comptes au président de la commission des finances du Sénat
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : les réformes britanniques de l’aide au logement
 
@@ -2220,7 +2173,6 @@ La maîtrise des dépenses, devenue prioritaire, a entraîné d’autres ajustem
 Par ailleurs, un débat sur l’indexation du housing benefit sur l’inflation a eu lieu. Le Welfare Reform Act de 2012 a ainsi prévu une indexation sur l’inflation et non plus sur l’évolution du prix des loyers à partir d’avril 2013. L’indexation a ensuite été modifiée pour être fixée à 1 % par an. Des exceptions ont toutefois été prévues dans les zones où l’augmentation du niveau des loyers est très importante. Lors de la première année d’application 35 BMRAs, dont plusieurs du Grand Londres, ont obtenu une dérogation et bénéficié d’une revalorisation de 4 %. Les gains attendus de la réforme, revus à la baisse, devaient atteindre 225 M£ d’ici 2014/2015.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Parallèlement, une réforme du housing benefit dans le parc social est intervenue. Elle vise
 

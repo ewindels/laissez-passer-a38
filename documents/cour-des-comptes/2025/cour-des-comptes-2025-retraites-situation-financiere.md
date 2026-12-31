@@ -63,7 +63,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 III - AGIR SUR LES CONDITIONS D’INDEXATION DES PENSIONS DE RETRAITE ........................... 77
 
@@ -94,7 +93,6 @@ Par une lettre datée du 20 janvier 2025, le Premier ministre a confié à la Co
 [^1]: 1 La Cour comprend aussi une chambre contentieuse, dont les arrêts sont rendus publics.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le rapport comprend, conformément à la commande, plusieurs axes d’analyse, portant sur
 
@@ -133,7 +131,6 @@ Un système complexe, une forte hétérogénéité entre les situations financi�
 Le système de retraites français se caractérise par une importante complexité, liée au foisonnement de régimes auxquels les actifs doivent obligatoirement cotiser. Ces régimes couvrent les pensions de base et les assurances complémentaires. Fondées sur le principe de la capitalisation, des « surcomplémentaires », pour les assurés volontaires, peuvent venir compléter le montant de la pension2.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Bien qu’ils ne soient pas étanches financièrement, six groupes de régimes ont été identifiés par la Cour, car ils ont des modalités d’organisation et des situations financières spécifiques. Le régime général et le régime des salariés agricoles représentent 42 % du montant total des pensions ; ils sont, globalement, dans une situation financière précaire et constituent l’enjeu principal de l’équilibre financier du système. Bien que le déficit de ces régimes et du fonds de solidarité vieillesse (FSV) soit faible en 2023 (0,2 Md€), il s’accroît dès 2024. La caisse de retraite des fonctionnaires territoriaux et des hôpitaux représente 7 % du total des pensions. Elle se trouve dans une situation critique du fait d’une dégradation rapide de son rapport cotisants/retraités. Son déficit atteint 2,5 Md€ en 2023.
 
@@ -172,7 +169,6 @@ Les résultats de ces projections ne sont pas similaires selon les régimes. Le 
 [^3]: 3 Régime général de base en particulier des salariés du secteur privé, des travailleurs indépendants et des contractuels de la fonction publique. Il contribue également le régime des salariés agricoles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Les régimes dans une situation positive en 2023 devraient le rester, notamment ceux des non-salariés. Les régimes complémentaires devraient conserver un solde légèrement positif jusqu’en 2037, avant une nouvelle amélioration pour atteindre 2 à 3 Md€ d’excédent en 2045. Enfin, la contribution de l’État pour équilibrer le régime de ses fonctionnaires devrait rester stable, autour de 50 Md€ en euros 2024. En effet, le nombre de fonctionnaires retraités atteindrait un pic en 2028 puis diminuerait, tout comme le montant de la pension moyenne, en raison de la maîtrise des effectifs et des salaires des fonctionnaires. Les dépenses de ce régime seraient donc amenées à baisser, tout comme celles des régimes spéciaux.
 
@@ -223,7 +219,6 @@ Agir sur le montant des cotisations prélevées sur les actifs
 Les actifs et leurs employeurs s’acquittent de cotisations sociales qui financent le système de retraites. En 2023, ces ressources représentaient deux tiers des ressources allouées aux dépenses de retraites.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Le montant des ressources annuelles supplémentaires issues d’une augmentation d’un point du taux de cotisations serait compris entre 4,8 et 7,6 Md€ – selon que la mesure serait appliquée sur la part patronale ou sur la part salariale des cotisations et selon qu’elle serait appliquée aux salaires sous le plafond annuel de la sécurité sociale ou à ceux qui le dépassent.
 
@@ -264,7 +259,6 @@ L’organisation du système de retraites est complexe. Les droits acquis pendan
 [^4]: 4 Par exemple un salarié agricole qui occupe en parallèle un mi-temps dans une entreprise, un acteur de métier qui fait, par ailleurs, des prestations de technicien (lumière, caméra ou son), etc.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 - la caisse de retraite des fonctionnaires des collectivités locales (CNRACL), dont relèvent les agents des collectivités territoriales et ceux de la fonction publique hospitalière, applique aussi des règles particulières pour l’âge d’ouverture des droits de certains des agents qui en dépendent (sapeurs-pompiers, égoutiers, aides-soignants, sages-femmes, etc.) ;
 
@@ -307,7 +301,6 @@ Favorable aux pensionnés, notamment par comparaison aux autres pays d’Europe 
 [^8]: 8 Année la plus récente pour laquelle les données d’ensemble sont disponibles. 9 Pensions versées aux personnes qui ont acquis des droits à la retraite. Au titre des situations particulières, elles comptent 6 % de pensions pour inaptitude ou invalidité, 2 % pour majorations d’enfants, 1,3 % de pensions anticipées pour carrière longue et 1,2 % de pensions dites pour « minimum vieillesse ». 10 Pensions versées aux survivants de pensionnés qui avaient acquis des droits propres. 11 Direction de la recherche, des études, de l’évaluation et des statistiques (Drees), Les retraités et les retraites, édition 2024. 12 Les comptes 2024 des régimes de retraite de base seront arrêtés et consolidés en avril 2025.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 #### A - Un système favorable aux retraités en comparaison internationale
 
@@ -340,7 +333,6 @@ Les dépenses de retraite évoluent selon plusieurs facteurs : l’augmentation 
 [^18]: 18 Donnée calculée par la Cour des comptes à partir du rapport à la commission des comptes de la sécurité sociale, octobre 2024 (charges et produits de la branche vieillesse tous régimes et du FSV et comptes consolidés des régimes complémentaires obligatoires). Les transferts entre les régimes de retraite de base et les régimes complémentaires sont aussi retraités afin d’éviter des doubles comptes. 19 Données Eurostat. 20 Commission européenne, European Commission, 2024 Ageing Report, April 2024. 21 Ces règles peuvent différer pour les régimes complémentaires obligatoires.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les ressources allouées au paiement des retraites se sont élevées à 396,9 Md€ en 202325, dont deux-tiers de cotisations sociales acquittées par les actifs et leurs employeurs. Ces cotisations sont constitutives des droits futurs à retraite (droits dits contributifs). Par ailleurs, certains droits à retraite sont dits non-contributifs car ils n’ont pas de travail pour contrepartie. La branche famille de la sécurité sociale finance ainsi les cotisations pour l’assurance vieillesse des parents au foyer (AVPF) et des majorations de pensions pour enfants à charge (comptabilisées dans le solde des transferts représentant 4 % des ressources du système de retraites).
 
@@ -365,7 +357,6 @@ Note : les transferts entre les régimes de base, d’une part, et les régimes 
 Depuis 2004, au sein des ressources des régimes de retraite de base, la part des cotisations est stable et celle des impôts et taxes affectés a doublé (de 7 % à 14 %), notamment sous l’effet de l’augmentation des exonérations de cotisations décidées par l’État. À l’inverse, la part de la contribution de l’État stagne pour les régimes spéciaux et décroît pour le financement du régime des fonctionnaires civils et militaires de l’État (de 14 % à 11 %).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution de la part de chaque ressource de l’ensemble des régimes de retraite de base, focus hors cotisations sociales (entre 2004 et 2023, en %)
 
@@ -398,7 +389,6 @@ De 2011 à 2023, sous l’effet d’une dynamique des recettes (+ 3,1 % par an) 
 [^31]: 31 Calculé sur la base des seuls pensionnés de droit direct afin d’assurer la comparabilité entre les régimes. 32 Loi n° 2010-1330 du 9 novembre 2010 portant réforme des retraites (réforme dite Fillon). 33 Loi n° 2014-40 du 20 janvier 2014 garantissant l'avenir et la justice du système de retraites (réforme dite Touraine). 34 Drees, Op.cit. 35 Calcul fondé sur les ressources et dépenses des régimes de base (hors FSV) et régimes complémentaires.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : évolution des produits et des charges bruts du système de retraites obligatoires (en part de PIB) et solde (en Md€)
 
@@ -427,7 +417,6 @@ Les régimes complémentaires se trouvent dans une situation excédentaire, en p
 [^36]: 36 Estimation à partir du solde prévisionnel des régimes de base et du FSV inscrit dans le projet de loi de financement de la sécurité sociale pour 2025 et du solde prévisionnel des régimes complémentaires indiqué dans le rapport à la commission des comptes de la sécurité sociale d’octobre 2024. 37 Le taux de cotisation employeur du secteur privé sur l’assiette déplafonnée a été augmenté en 2024 de 1,9 % à 2,02 % en contrepartie d’une baisse équivalente de la cotisation accidents du travail et maladies professionnelles. Le taux de cotisation employeur à la CNRACL a été majoré de 1 point. 38 Selon l’art. L. 161-25 du CSS, le taux appliqué correspond à l’écart entre l’indice moyen de novembre 2021 à octobre 2022 et celui de novembre 2022 à octobre 2023. 39 Cour des comptes, Les réserves des caisses de retraite, 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Au titre de ses missions de reprise des dettes des régimes de la sécurité sociale, la caisse d’amortissement de la dette sociale (Cades) assume le remboursement des déficits accumulés par le régime général (Cnav), la Mutualité sociale agricole (MSA), le FSV et, à titre exceptionnel, de la CNRACL. À fin 2023, la part de la dette relevant des régimes de retraite au sein du total de la dette de la Cades peut être estimée à 38 Md€40 sur un total de dette restant à amortir fin 2023 de 145 Md€ et a représenté une charge de remboursement de 5,5 Md€ en 2023, dont 0,7 Md€ de charge d’intérêts. En outre, le cumul des déficits de la Cnav non repris par la Cades et refinancés à court terme par l’Acoss s’élevait fin 2023 à 2,4 Md€.
 
@@ -462,7 +451,6 @@ Pour leurs retraites de base, les pensionnés relèvent en majorité du régime 
 [^41]: 41 Acquittée en contrepartie de l’adossement financier du régime spécial au régime général à compter du 1er janvier 2005. 42 Hors les indépendants (artisans et commerçants) qui sont affiliés au régime général.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : répartition des dépenses de prestations de retraite par catégorie de régimes en 2023 (376,8 Md€)
 
@@ -497,7 +485,6 @@ Source : Cour des comptes à partir des données des LFSS et des rapports à la 
 [^45]: 45 Cour des comptes, L’épargne retraite, Entre produit financier et complément de retraite, un dispositif coûteux aux objectifs à clarifier, évaluation de politique publique, 2024. 46 En 2023, la CNRACL a vu sa contribution au système de compensation démographique se réduire par rapport à 2022 (- 23,8 %) du fait de la croissance de la masse salariale du secteur privé qui améliore la capacité contributive de la Cnav au regard des autres régimes et de la dégradation de la démographie de la CNRACL. Entre 2023 et 2025, le montant de transferts de compensation démographique qui pèse sur le solde de la CNRACL devrait être divisé par deux. Cf. Rapport à la commission des comptes de la sécurité sociale, octobre 2024 (page 186). 47 Cour des comptes, La compensation démographique entre régimes de retraite : un dispositif complexe, artificiel et mal géré, 2024.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### B - Un équilibre financier précaire pour le régime général, le régime des salariés agricoles et le fonds de solidarité vieillesse
 
@@ -526,7 +513,6 @@ Le faible déficit de 2023 (0,2 Md€) est l’aboutissement des réformes mais 
 Les régimes de base des non-salariés se caractérisent par des situations démographiques très différentes. Les ratios démographiques vont de 0,4 pour les exploitants agricoles à 2,3 pour les professions libérales, et même 3,7 pour les avocats. De ce fait, la situation financière du régime des professions libérales et du régime des avocats est structurellement excédentaire. Par contraste, l’équilibre financier du régime des exploitants agricoles n’est assuré que grâce à l’affectation de taxes sur les alcools et à un important transfert de compensation démographique pour un montant similaire (2,6 Md€ pour chacune de ces ressources). Plus de 75 % des recettes du régime sont couvertes par ces deux seules ressources.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Schéma n° 3 : charges et produits des régimes de retraite de base des non-salariés en 2023 (en Md€)
 
@@ -563,7 +549,6 @@ La prévision et l’exécution du CAS Pensions sont présentées en loi de fina
 [^52]: 52 Notamment Orange, La Poste, les établissements publics hospitaliers et les collectivités territoriales pour les fonctionnaires de l’État qu’ils emploient. 53 Le régime représente 95 % des dépenses du CAS et la quasi-totalité du solde. Les autres dépenses concernent le régime spécial des ouvriers de l’État et les pensions militaires d’invalidité et des victimes de guerre.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Les deux comptabilités obéissent à des règles différentes mais justifiées et stables dans le temps. Elles conduisent à présenter des montants différents de contribution de l’État qui ne peuvent être rapprochés, ce qui nuit à la lisibilité financière du régime.
 
@@ -598,7 +583,6 @@ Par ailleurs, compte tenu du vieillissement de la population et de la maîtrise 
 [^58]: 58 Des taux d’équité concurrentielle sont calculés chaque année. Ils étaient en 2023 de 51,45 % pour Orange et 18,40 % pour La Poste. 59 Le taux appliqué est celui de la CNRACL depuis 2020 (décret n° 2019-1180 du 15 novembre 2019). 60 La mesure du solde du système de retraite dans les rapports du COR, conseil d’orientation des retraites, janvier 2025. 61 Pour le régime général, les taux de cotisation des employeurs sur les rémunérations sous le plafond de la sécurité sociale sont de 11,74 % pour le régime de base et 4,72 % pour le régime complémentaire. 62 En particulier la nouvelle bonification indiciaire et certaines primes des certains agents (policiers, douaniers et gendarmes notamment). 63 Source : service de retraites de l’État, traitements Cour des comptes. 64 Il exclut les pensions de réversion perçues par les veuves et les veufs. 65 Cour des comptes, La compensation démographique entre régimes de retraite : un dispositif complexe, artificiel et mal géré, 2024.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : ratios démographiques du régime des fonctionnaires civils et militaires de l’État et du régime général
 
@@ -635,7 +619,6 @@ La contribution de l’État mêle à la fois une cotisation similaire à celle 
 [^70]: 70 Direction de la recherche, des études, de l’évaluation et des statistiques (Drees), Retraite : règles de la fonction publique et du privé, Les dossiers de la Drees n° 103, novembre 2022.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’identification de ces limites avait conduit la Cour à recommander en 201671, d’une part, de créer une caisse de retraite des fonctionnaires civils et militaires de l’État afin notamment d’améliorer la transparence financière du régime et, d’autre part, de mieux identifier les dépenses non-contributives et de leur affecter des financements spécifiques.
 
@@ -684,7 +667,6 @@ Cette évolution tient principalement à la dégradation rapide du ratio entre l
 [^74]: 74 Notamment dans le compte d’affectation spéciale Pensions pour le FSPOEIE (ouvriers de l’État) et dans la mission Régimes sociaux et de retraite. 75 Article 15 de la loi n° 2023-1250 du 26 décembre 2023 de financement de la sécurité sociale pour 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 (0,7 Md€)76. Enfin, la CNRACL couvre, par ses seules cotisations, les droits non contributifs liés à des dispositifs de solidarité, comme les majorations pour enfants (0,8 Md€, soit 3 % des prestations, une part identique à celle du régime général) alors que le régime général bénéfice à ce titre d’un transfert de la caisse nationale des allocations familiales (4,9 Md€).
 
@@ -721,7 +703,6 @@ Depuis 1993, les partenaires sociaux, qui gèrent l’Agirc-Arrco, ont décidé 
 [^79]: 79 Dans le cadre de la réduction générale de cotisations sociales sur les salaires inférieurs à 1,6 fois le Smic, la perte financière de l’Agirc-Arrco est intégralement compensée par l’État et, à titre subsidiaire, par la sécurité sociale. En 2023, la perte de l’Agirc-Arrco a atteint 7,2 Md€ et lui a été compensée par l’affectation d’une fraction de TVA (6,3 Md€) et par le régime général déjà pourtant déficitaire (0,9 Md€). 80 Pour un euro cotisé, les droits acquis en contrepartie sont deux fois moins importants actuellement qu’en 1993.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Outre ces réformes, les régimes complémentaires ont aussi bénéficié des réformes paramétriques des régimes de base ainsi que des produits financiers de leurs réserves financières qui au total leur ont permis de dégager un excédent croissant atteignant 9,9 Md€ en 2023. Pour l’Agirc-Arrco, l’excédent de 6 Md€ en 2023 a pu être réalisé malgré un ratio démographique qui se dégrade de 1,64 cotisant par retraité en 2017 à 1,59 en 2023, tendance appelée à se poursuivre81.
 
@@ -748,7 +729,6 @@ Afin de construire sa projection, la Cour a réduit à deux le nombre d’hypoth
 [^82]: 82 Selon l’Insee, la productivité est définie comme le rapport, en volume, entre une production et les ressources mises en œuvre pour l’obtenir. La productivité peut aussi être calculée par rapport à un seul type de ressources, le travail ou le capital. On parle alors de productivité apparente. 83 Dans son rapport de juin 2024, le COR a retenu comme hypothèse de long-terme de son scénario de référence une croissance de la productivité horaire du travail de 1 % par an et un taux de chômage de 5 %. Les variantes à l’hypothèse de productivité sont de 0,4 %, 0,7 % et 1,3 % et au taux de chômage de 7 %.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ### I - Des projections globalement dégradées dès 2024, un besoin de financement durable du système de retraites
 
@@ -802,7 +782,6 @@ La réduction de la part des ressources du système de retraites dans le PIB est
 [^84]: 84 Cet apport financier correspond à la contribution de l’État au régime de ses fonctionnaires civils et militaires, aux contributions d’équilibre à certains régimes spéciaux et, à partir de 2025, aux versements de la Cnav pour équilibrer les régimes spéciaux fermés qui lui sont intégrés financièrement – en principe compensés par l’État. 85 La baisse de l’apport financier moyen s’explique par les hypothèses restrictives retenues pour la progression du nombre et des traitements des fonctionnaires de la fonction publique d’État (voir l’annexe 2).
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 13 : contribution de l’État au régime de ses fonctionnaires civils et militaires et aux régimes spéciaux (en Md€ 2024)
 
@@ -827,7 +806,6 @@ Note : solde hors produits et charges financières, hors dotations et reprises s
 Ces perspectives globalement défavorables s’inscrivent dans un contexte de poursuite du vieillissement de la population. Le rapport entre le nombre de cotisants et le nombre de retraités de droit direct continuerait à diminuer, malgré le recul de l’âge moyen de départ à la retraite. Ce rapport passerait d’environ 1,77 en 2025 à 1,66 en 2035 puis à 1,54 en 2045.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ###### Graphique n° 15 : rapport entre le nombre de cotisants et le nombre de retraités de droit direct (tous régimes)
 
@@ -891,7 +869,6 @@ Les différences de financement et de pilotage – en particulier, les régimes 
 [^89]: 89 Pour rappel (cf. chapitre I), cette contribution couvre les cotisations employeurs de l’État au régime des pensions civiles et militaires de l’État, le financement de certaines dépenses de solidarité et une éventuelle contribution à l’équilibre de ce régime. Pour les régimes spéciaux, elle constitue seulement une contribution d’équilibre.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### 1 - Le régime général
 
@@ -924,7 +901,6 @@ Les régimes de base des non-salariés (exploitants agricoles90, professionnels 
 [^90]: 90 Il n’est pas tenu compte dans ces projections de la réforme des retraites des exploitants agricoles intégrée à la loi de financement de la sécurité sociale pour 2025 du 10 février 2025. 91 Il s’agit d’un régime en points dont la valeur d’achat du point, indexé de fait sur les revenus d’activité, évolue moins vite que la valeur de service du point, indexé sur les prix.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ###### Graphique n° 18 : solde des régimes de base des non-salariés (en Md€ 2024)
 
@@ -953,7 +929,6 @@ Compte tenu de la fermeture des principaux régimes spéciaux, leurs dépenses d
 [^93]: 93 C’est notamment le cas de la Banque de France et du Sénat, qui s’auto-équilibrent. 94 Le nouveau schéma de financement des régimes spéciaux fermés prévoit de remplacer les contributions d’équilibre versées par l’État par des transferts d’équilibrage versés par la Cnav, qui recevra en contrepartie un financement de l’État pour que l’opération soit neutre pour elle. Au total, la reprise par la Cnav des besoins de financement de ces régimes spéciaux sera compensée par l’État.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ###### Graphique n° 20 : dépenses des régimes spéciaux et contribution de l’État (en Md€ 2024)
 
@@ -988,7 +963,6 @@ Compte tenu d’une dette à fin 2023 non reprise par la caisse d’amortissemen
 [^96]: 96 On néglige ici les excédents des régimes de base des non-salariés.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : dette du régime général (en Md€ 2024)
 
@@ -1021,7 +995,6 @@ Source : Cour des comptes, projections actualisées par le secrétariat généra
 La Cour a examiné les différents effets des dernières réformes de retraite, et en particulier de celle de 2023. Leur impact peut être analysé sous trois aspects, l’âge effectif de départ et de la durée de vie à la retraite (A) ; le montant des pensions et le niveau de vie des retraités (B) ; l’équilibre financier du système de retraites et de l’ensemble des finances publiques (C).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 #### A - Un départ à la retraite plus tardif mais une durée de vie à la retraite qui ne devrait pas diminuer à terme
 
@@ -1050,7 +1023,6 @@ Le recul de l’âge effectif de départ à la retraite lié à la réforme de 2
 Source : secrétariat général du COR, par rapport au scénario de référence du COR de juin 2024
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 ###### 2 - Une durée moyenne passée à la retraite qui diminuerait jusqu’aux générations nées à la fin des années 1960, avant de réaugmenter
 
@@ -1081,7 +1053,6 @@ Source : Insee et Drees, traitements Cour des comptes
 La pension nette moyenne des retraités progresserait de 0,2 à 0,3 % par an entre 2025 et 2045 alors que le revenu net d’activité moyen augmenterait de 0,8 à 0,9 % par an selon le scénario de productivité. Cette moindre progression est en grande partie liée aux réformes des retraites successives qui ont modéré l’évolution des pensions.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Graphique n° 28 : pension nette moyenne et revenu net d’activité moyen par mois (en € 2024)
 
@@ -1108,7 +1079,6 @@ Le niveau de vie107 moyen des retraités a fortement progressé depuis 1970 et e
 [^107]: 107 Le niveau de vie prend ici en compte tous les revenus (salaires, pensions, patrimoine, etc.) – hors l’avantage financier que procure le fait d’être propriétaire de son logement –, les prestations sociales, les impôts et la taille des ménages.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Graphique n° 30 : niveau de vie moyen des retraités rapporté à celui de l’ensemble de la population
 
@@ -1149,7 +1119,6 @@ Pour apprécier l’impact de la réforme de 2023 sur les finances publiques, il
 [^108]: 108 Le surcroît de dépenses en 2023 et 2024 s’explique par la revalorisation des petites pensions. 109 L’effet de la hausse de la pension moyenne l’emporterait à partir de 2047, conduisant à un surcroît de prestations pour le régime général.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 Le recul de l’âge de départ à la retraite permis par la réforme devrait augmenter le taux d’emploi des personnes âgées de 60 à 64 ans110. De ce fait, la croissance de l’économie s’accélérerait et l’État bénéficierait de recettes supplémentaires. Cependant, le recul de l’âge de départ augmente aussi le nombre de personnes en congé maladie, au chômage, ou inactives, ce qui atténue les effets positifs attendus.
 
@@ -1188,7 +1157,6 @@ Il est nécessaire, en outre, d’évaluer l’impact de la réforme sur les aut
 [^118]: 118 Ainsi, le chômage augmente à horizon de 10 ans de 0,7 point dans Mesange et de 0,5 point dans e-mod.fr. 119 Insee Analyses, n° 30, 5/1/2017. Pour une cohorte de 100 personnes âgées de 60 ans, 50 étaient à la retraite, 33 en emploi, 13 inactives et 4 au chômage avant la réforme de 2010. Après la réforme, 25 étaient en retraite, alors que 49 étaient en emploi, 15 inactives et 11 au chômage. 120 Michaël Zemmour, Les effets du report de l’âge minimal de la retraite à 62 ans : une approche par catégories socio-professionnelles, 2024. 121 Rexecode, centre de recherche pour l’expansion de l’économie et le développement des entreprises, est un institut d’études économiques privé. Il est financé, notamment, par le Medef et l’UIMM. 122 Drees, Évaluation de l’augmentation des dépenses de certaines prestations sociales induite par un relèvement de l’âge légal d’ouverture des droits à la retraite, Note Drees-BRET n° 21-43, janvier 2022 et Note DARES – SD-EMT – DSIDE, Estimation des dépenses d’ARE/AREF supplémentaires suite à un relèvement de l’âge d’ouverture des droits, janvier 2022. 123 L’âge de départ à la retraite pour invalidité n’a pas été modifié par la réforme de 2023, ce qui conduit à retraiter les travaux de la DRESS pour exclure les impacts mesurés sur les pensions d’invalidité ainsi que sur l’allocation aux adultes handicapés.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Enfin, une part importante de l’impact sur les finances publiques est liée à la hausse des recettes induite par l’augmentation de l’activité. La direction générale du Trésor et Rexecode ont supposé que la croissance du PIB associée à la réforme (estimée à 1,1 %) serait proportionnelle à l’emploi additionnel124, ce qui est conforme aux observations sur longue période. Elles en ont déduit l’impact de la réforme sur les finances publiques. En retenant une telle hypothèse, la hausse des recettes publiques en 2030, hors cotisations pour le système de retraites, est estimée à 10,9 Md€ par Rexecode.
 
@@ -1239,7 +1207,6 @@ L’autre caractéristique du système de retraites est que la plupart des mesur
 Enfin, dans un système de retraites composé de plusieurs régimes ayant des modalités de pilotage différentes, il ne suffit pas de se fixer une cible d’équilibre global mais il faut également se fixer des objectifs d’équilibre pour ses principales composantes, notamment pour les régimes de base.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 Les trois leviers analysés sont ceux qui permettent d’agir sur l’âge et les conditions de départ à la retraite (I), sur le montant des pensions versées (II) et sur les prélèvements opérés sur les cotisants125 (III). Les mesures qui influent sur le rapport entre le nombre de cotisants et le nombre de retraités (notamment les actions sur l’âge d’ouverture des droits ou sur la durée d’assurance requise), telles qu’elles ont été définies après la dernière réforme des retraites, ont été analysées de façon symétrique entre leur relèvement et leur abaissement. Les mesures qui permettent d’agir sur l’évolution des pensions servies aux retraités et des cotisations prélevées sur les actifs et sur les entreprises qui les emploient ont uniquement été analysées dans le sens d’une diminution des dépenses ou d’une augmentation des ressources du système de retraites.
 
@@ -1272,7 +1239,6 @@ Source : Cour des comptes à partir des données du modèle « Prisme » de la C
 La montée en puissance des effets financiers est rapide mais elle ne s’amplifie pas à moyen terme. On constate en outre que les moindres dépenses liées à l’augmentation de l’âge d’ouverture des droits seraient 50 % plus importantes que les dépenses supplémentaires subies en cas d’arrêt de la montée en charge. Cette différence s’explique par les hypothèses retenues sur le dispositif de départ anticipé pour carrière longue : en cas de hausse de l’âge d’ouverture des droits, il a été supposé que les bornes d’âge du dispositif seraient augmentées d’un an, ce qui conduirait les assurés concernés à reporter la liquidation de leur pension. À l’inverse, en cas d’arrêt de la montée en charge, les bornes d’âge actuelles du dispositif resteraient inchangées, les intéressés ne pouvant donc pas partir plus tôt.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 L’effet macro-économique des trois scénarios, prenant en compte à la fois leurs effets sur les recettes de cotisations pour le système de retraite et pour les autres recettes publiques128 a été chiffré par la direction générale du Trésor à l’horizon 2035, terme le plus éloigné de ses analyses. Une baisse à 63 ans de l’âge d’ouverture des droits diminuerait la population active, alors qu’une augmentation à 65 ans permettrait de conserver un plus grand nombre de salariés seniors sur le marché du travail129. Le premier scénario et les deux suivants auraient donc des effets inverses sur la croissance économique et sur les recettes des administrations publiques qui en découlent.
 
@@ -1325,7 +1291,6 @@ Les effets sont proches de ceux d’une modification de l’âge d’ouverture d
 [^130]: 130 Le scénario de poursuite de l’augmentation de l’âge d’ouverture des droits à l’issue de la réforme de 2023 suppose en effet un décalage de cinq ans, avec un début de mise en œuvre en 2032. Elle ne serait donc pas pleinement montée en charge en 2035. 131 Les personnes qui n’ont pas obtenu tous leurs trimestres perçoivent une retraite proratisée d’autant plus faible que la durée d’assurance requise augmente.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ###### Graphique n° 33 : moindre dépense (+) ou dépense supplémentaire (-) tous régimes pour le système de retraites en cas de modification de la durée d’assurance requise (en Md€ constants 2024)
 
@@ -1374,7 +1339,6 @@ Les taux de cotisations retraite salariales et patronales de base (hors complém
 [^133]: 133 Voir en annexe n° 3 les scénarios symétriques à la hausse et à la baisse d’ajout ou de retrait d’un trimestre.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 <!-- tableau id=p076-t246 pages=76 -->
 - **Titre** : Tableau n° 8 : rendement brut d’une augmentation d’un point des cotisations retraites de base au régime général en 2025
@@ -1438,7 +1402,6 @@ La contribution de l’État pour financer les retraites de la fonction publique
 ###### Pour sauvegarder ces points positifs et rétablir les équilibres financiers du système de retraite, les partenaires sociaux et l’État disposent de plusieurs leviers. Ceux-ci diffèrent
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 dans leurs effets financiers et dans leurs impacts sur l’âge effectif de départ à la retraite ou encore sur le niveau de vie des actifs et des retraités.
 
@@ -1455,7 +1418,6 @@ AAH .............. Allocation aux adultes handicapés (prestation sociale versé
 et des familles)
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Énim .............. Établissement national des invalides de la marine ETP ................ Équivalent temps plein FPE ................ Fonction publique de l’État FPH ............... Fonction publique hospitalière FRR ............... Fonds de réserve pour les retraites (établissement qui investit les sommes qui lui sont confiées pour participer au financement du système de retraites) FPT ................ Fonction publique territoriale FSPOEIE ....... Fonds spécial des pensions des ouvriers des établissements industriels de l’État FSV ............... Fonds de solidarité vieillesse (établissement qui assure le financement des allocations du minimum vieillesse et d’autres avantages de retraites relevant de la solidarité nationale, qui doit être supprimé à compter du 1er janvier 2026) GVT .............. Glissement vieillesse technicité (effet sur la masse salariale des avancements dans la grille indiciaire et des remplacements des fonctionnaires partant en retraite par des fonctionnaires plus jeunes) Insee .............. Institut national des statistiques et des études économiques HCFP ............. Haut conseil des finances publiques (institution indépendante du Gouvernement et du Parlement, chargée de rendre des avis sur les trajectoires budgétaires) Ircantec .......... Institution de retraite complémentaire des agents non titulaires de l’État et des collectivités publiques PLF ................ Projet de loi de finances PLFSS ........... Projet de loi de financement de la sécurité sociale Medef ............ Mouvement des entreprises de France Md€ ............... Milliards d’euros M€ ................. Millions d’euros MSA .............. Mutualité sociale agricole (sécurité sociale des professions agricoles) OCDE ............ Organisation de coopération et de développement économiques Pass ................ Plafond annuel de la sécurité sociale (montant maximum des rémunérations ou gains pris en compte pour le calcul de certaines cotisations) PIB ................ Produit intérieur brut PSMT ............ Plan budgétaire et structurel à moyen terme (document du Gouvernement présentant la trajectoire des finances publiques et transmis à la Commission européenne) Rafp ............... Retraite additionnelle de la fonction publique (régime de retraite obligatoire par points des fonctionnaires de l’État, territoriaux, hospitaliers) RATP ............ Régie autonome des transports parisiens RCI ................ Retraite complémentaire des travailleurs indépendants RSA ............... Revenu de solidarité active Risp ............... Régime d’indemnisation des sapeurs-pompiers volontaires Seita ............... Société d’exploitation industrielle des tabacs et des allumettes SNCF ............. Société nationale des chemins de fer SRE ............... Service des retraites de l’État (service à compétence nationale rattaché à la direction générale des finances publiques, en charge de la gestion des retraites des fonctionnaires de l’État) UIMM ........... Union des industries et métiers de la métallurgie Urssaf ............ Union de recouvrement des cotisations de sécurité sociale et d’allocations familiales
 
@@ -1468,7 +1430,6 @@ Annexe n° 1 : hypothèses de construction des projections du chapitre II ......
 des droits ou de la durée d’assurance requise.................................................................. 94
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : hypothèses de construction des projections du chapitre II
 
@@ -1520,7 +1481,6 @@ De la même façon, par rapport au scénario central de l’Insee d’une immigr
 [^138]: 138 À plus long terme, les migrations ont aussi un impact sur la population des pensionnés, ce qui rééquilibre l’effet sur le système de retraites, mais ce phénomène reste négligeable à horizon de vingt ans. Les projections prennent principalement en compte la structure par âge des migrants.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### 2. Des hypothèses économiques de court terme qui reprennent celles du Gouvernement les plus récentes
 
@@ -1578,7 +1538,6 @@ Le raccordement de l’hypothèse de court terme du Gouvernement et des deux tra
 [^140]: 140 En prenant en compte toutefois le fait que les actifs bénéficient alors de pensions plus élevées, lorsqu’ils partent en retraite, que les retraités plus âgés. 141 « À la recherche des gains de productivité perdus depuis la crise sanitaire », blog de l’Insee, juillet 2024. 142 La productivité par tête a augmenté de 1,3 % par an en moyenne entre 2000 et 2019 aux États-Unis.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 Graphique n° 35 : trajectoire de la productivité du travail par tête (en %)
 
@@ -1635,7 +1594,6 @@ En termes de rémunération des fonctionnaires, les hypothèses établies par la
 [^144]: 144 Le glissement-vieillesse-technicité (GVT) décrit les effets sur la masse salariale des avancements dans la grille indiciaire et des remplacements des fonctionnaires partant en retraite par des fonctionnaires plus jeunes.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Les rémunérations des agents publics progresseraient ainsi moins vite que l’ensemble des rémunérations de l’économie jusqu’en 2032. À rémunération égale en 2024, il en résulterait une différence de l’ordre de 3,5 % en 2045.
 
@@ -1666,7 +1624,6 @@ partenaires sociaux gestionnaires du régime, qui trace les perspectives de ces 
 En revanche, la dernière loi de financement de la sécurité sociale pour 2025 du 10 février 2025, incluant notamment des dispositions de revalorisation des retraites agricoles, n’a pas été prise en compte en raison de contraintes de délai pour le présent rapport.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : hypothèses des scénarios du chapitre III de modification de l’âge légal d’ouverture des droits et de la durée d’assurance requise
 
@@ -1715,7 +1672,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 3 : scénarios symétriques de modification d’un trimestre de l’âge légal d’ouverture des droits ou de la durée d’assurance requise
 

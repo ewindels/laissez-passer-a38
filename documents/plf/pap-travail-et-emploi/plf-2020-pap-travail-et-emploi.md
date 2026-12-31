@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2020
 
@@ -109,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Travail et emploi
 
@@ -123,7 +121,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -154,7 +151,6 @@ Il s’inscrit en articulation avec l’engagement de transformations structurel
 Ces réformes s’accompagnent, s’agissant du budget de l’emploi, d’un recentrage des moyens de l’insertion vers les publics et territoires qui le nécessitent le plus en termes de solidarité nationale. En effet, et particulièrement dans un contexte économique plus favorable, la politique de l’emploi doit amplifier son action, pour le retour à l’activité et à l’inclusion dans l’emploi des publics durablement éloignés du marché du travail qui ne bénéficient pas spontanément de la reprise, ainsi qu’en direction des territoires les plus fragiles. C’est pourquoi l’Etat entend soutenir le développement du secteur de l’Insertion par l’activité économique (IAE) au prix d’un effort sans précédent d’un milliard d’euros en 2020, avec l’objectif de permettre à 100 000 personnes supplémentaires de bénéficier du dispositif à l’horizon 2022. Cette trajectoire de croissance du secteur s’appuie sur la formalisation d’un pacte d’ambition, établi en 2019 sous l’égide du Conseil de l’inclusion dans l’emploi (CIE) et la Délégation générale à l’emploi et la formation professionnelle (DGEFP), qui présente cinq engagements et trente propositions. De même, les effets tangibles de cette ambition se matérialiseront, en 2020, notamment s’agissant de la transformation de la politique de l’emploi des travailleurs en situation de handicap avec la montée en charge, au sein du Fonds d’inclusion pour l’emploi (FIE), de la réforme des entreprises adaptées, ainsi que le déploiement de la stratégie nationale de prévention et de lutte contre la pauvreté.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 9 -->
 
 A ce titre, la mission porte des leviers d’intervention directs en faveur de l’insertion professionnelle des personnes sans emploi rencontrant des difficultés particulières (jeunes sans qualification, chômeurs de longue et très longue durée, travailleurs handicapés, bénéficiaires de minima sociaux, seniors), ou des territoires présentant des situations particulièrement défavorables :
 
@@ -183,7 +179,6 @@ La mission s’appuie sur les acteurs du service public de l’emploi (SPE) pré
 Le financement des structures du SPE compte parmi les priorités du budget de la mission, dans la mesure où celles-ci sont en charge notamment d’assurer, de façon adaptée à chaque personne, une stratégie efficace d’accompagnement dans et vers l’emploi. Outre ce financement de structures, des dispositifs innovants sont directement financés auprès des acteurs, notamment s’agissant des jeunes (PACEA (parcours contractualisé d’accompagnement vers l’emploi et l’autonomie) dont la modalité la plus intensive est la Garantie jeunes, mais également l’expérimentation territoriale contre le chômage de longue durée - ETCLD).
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 La mission mobilise en outre des moyens plus ciblés au profit des entreprises et des salariés :
 
@@ -216,7 +211,6 @@ Sur le programme sont également imputés les crédits d’études et statistiqu
 En revanche, les moyens de fonctionnement courant et les crédits immobiliers des Dieccte seront transférés en 2020 au nouveau programme  354 « Administration territoriale de l’Etat ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 11 -->
 
 ### ÉVOLUTION DES CRÉDITS
 
@@ -247,7 +241,6 @@ Le déploiement des mesures figurant dans la loi n°2018-771 du 5 septembre 2018
 Par ailleurs, la mise en œuvre des dispositions adoptées dans le cadre de la loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises en matière d’épargne salariale, d’intéressement et de participation se poursuivra et la prime exceptionnelle de pouvoir d’achat sera reconduite en 2020.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 L'année 2020 sera également caractérisée par le maintien du fort engagement de l’administration du travail dans la lutte contre le travail illégal et la fraude au détachement.
 
@@ -284,7 +277,6 @@ Enfin, l’année 2020 sera une année de transition pour les services déconcen
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Travail et emploi Mission 13 -->
 
 Le Premier ministre a présenté le 25 septembre 2017 un Grand plan d'investissement ayant vocation à mobiliser 57Md€ sur la durée du quinquennat. La ministre du travail porte la partie de ce plan qui vise à rehausser le niveau de qualification en édifiant une société de compétences : le plan d'investissement dans les compétences (PIC). Doté de près de 14 Md€ sur la période 2018-2022, ce plan doit permettre de former et accompagner 2 millions de jeunes et demandeurs d'emplois peu ou pas qualifiés, tout en accélérant par l'investissement la transformation du système de formation professionnelle continue.
 
@@ -319,7 +311,6 @@ Sur le périmètre de la mission « Travail et emploi », le PIC est porté pa
 - Le programme 155 accompagne le déploiement du PIC, en termes de communication et d’évaluation ainsi que par la poursuite de la modernisation des systèmes d’information du ministère, pour un volume de 11,8 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Travail et emploi Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2020 -->
 
 Au total, ce sont 1,5 Md€ en autorisations d’engagement et 1,1 Md€ en crédits de paiement qui sont consacrés au PIC pour 2020.
 
@@ -357,7 +348,6 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Travail et emploi Mission 15 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -397,7 +387,6 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- tableau id=p016-t215 pages=16 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2020 | Autorisations d'engagement › FDC et ADP attendus en 2020 | Crédits de paiement › Demandés pour 2020 | Crédits de paiement › FDC et ADP attendus en 2020 |
@@ -433,7 +422,6 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Travail et emploi Mission 17 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -490,10 +478,8 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Travail et emploi Mission RÉCAPITULATION DES CRÉDITS PLF 2020 -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2020 RÉCAPITULATION DES CRÉDITS Travail et emploi Mission 19 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -508,7 +494,6 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PROGRAMME 102 -->
 
 # Accès et retour à l'emploi
 
@@ -527,7 +512,6 @@ Ces montants ne tiennent pas compte de la participation de France compétences a
 <!-- /sommaire -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -556,7 +540,6 @@ Le programme 102 structure l’aide aux demandeurs d’emploi, notamment de long
 Cette recherche de complémentarité connaitra une impulsion nouvelle dans le contexte à forts enjeux d’Action Publique 2022. En particulier, il s’agira de :
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 23 -->
 
 - renforcer la coordination des différents acteurs du SPE dont l’action est aujourd’hui éclatée, grâce à une meilleure articulation entre Pôle emploi, les missions locales et les Cap emploi. L’objectif sera à la fois de simplifier le fonctionnement du SPE pour les usagers, de favoriser les mutualisations et d’accélérer la mise en œuvre des transformations structurelles nécessaires à la lutte contre le chômage ;
 
@@ -585,7 +568,6 @@ Par ailleurs, le renforcement du volet qualitatif passera par le déploiement de
 En contribuant à l’accès à l’emploi des personnes les plus vulnérables, les structures de l’insertion par l’activité économique (IAE) constituent un maillon essentiel de la politique de lutte contre le chômage et la pauvreté tout en contribuant au développement économique des territoires. À ce titre, les moyens déployés par l’État sont significativement augmentés dès l’année 2019 et intensifiés en 2020 avec plus d'un milliard d'euros de crédits budgétaires, dans le cadre de la stratégie nationale de prévention et de lutte contre la pauvreté, qui vise à  permettre à près de 100 000 personnes supplémentaires de bénéficier du dispositif à l’horizon 2022.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 Une expérimentation élargissant l’IAE au travail indépendant a par ailleurs été lancée en 2019 à la suite de la loi du 5 septembre 2018 liberté de choisir son avenir professionnel permettant de faire du travail indépendant un nouveau vecteur d’inclusion dans l’emploi et de construction de parcours d’insertion.
 
@@ -614,7 +596,6 @@ Enfin, plusieurs programmes du PIC renforceront l’efficacité de ces démarche
 Afin de réduire le chômage des personnes en situation de handicap, qui est deux fois plus élevé que celui de la population active, le Gouvernement a engagé une transformation de la politique d’emploi des travailleurs handicapés sur l’ensemble de ses segments (obligation de l’emploi des travailleurs handicapés, réforme des entreprises adaptées, offre de services aux bénéficiaires et aux entreprises, etc.).
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION STRATÉGIQUE Accès et retour à l'emploi Programme n° 102 25 -->
 
 Ainsi, la réforme des entreprises adaptées, entrée en vigueur au 1er janvier 2019, porte des évolutions majeures. Elle permet, tout en confortant la vocation économique et sociale des entreprises adaptées, de faire évoluer le modèle dans une optique plus inclusive à travers une plus grande mixité et diversité des publics accueillis. Elle permet aussi l’expérimentation de nouvelles formes de réponse à l’accompagnement des personnes handicapées vers l’emploi en facilitant les passerelles entre entreprises adaptées et employeurs hors secteur adapté. Ainsi, deux expérimentations ont été lancées en 2018 et 2019 (CDD Tremplin et entreprise adaptée de travail temporaire) et une nouvelle expérimentation sera lancée en 2020 (EA-pro inclusive). Enfin, la réforme doit assurer que les personnes les plus éloignées du marché du travail, et notamment les bénéficiaires de l’allocation adulte handicapée (AAH) puissent avoir accès à ces emplois.
 
@@ -641,7 +622,6 @@ L’année 2020 concrétisera donc ces avancées pour une politique de l’emplo
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -700,7 +680,6 @@ La performance de Pôle emploi au regard de cet indicateur est appréciée «  
 Ainsi, les cibles annuelles s’interprètent par rapport à un niveau de référence [2016-2017 (4 135 046 retours à l’emploi) ou cumul Octobre 2017- Juillet 2018 (3 432 321 retours à l’emploi) ] et à conjoncture et structure de la demande d’emploi en fin de mois (DEFM) constantes.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 27 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -751,7 +730,6 @@ L’emploi durable correspond aux reprises d’emploi en CDI, en contrat tempora
 Un nouveau sous indicateur a été ajouté ; il s’agit des demandeurs d’emploi de longue durée (inscrits en catégories A, B, C, depuis un an ou plus).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -804,7 +782,6 @@ Certains accès à l’emploi durable ne sont pas couverts par cet indicateur :
 - pour les missions d’intérim, car la durée de mission n’est pas renseignée dans les DPAE.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 29 -->
 
 Ne sont pas prises en compte les sorties pour reprise d’emploi déclarée ou les bascules en catégorie C, dans la mesure où on ne connaît pas la durée du contrat. On sous-estime ainsi les accès à l’emploi durable.
 
@@ -868,7 +845,6 @@ Des évolutions méthodologiques ont été apportées à cet indicateur avec :
 - une fréquence d’interrogation plus élevée et une taille de l’échantillon plus importante ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 - une cible élargie avec l’ajout de 3 nouveaux « événements déclencheurs » (la visite, la promotion de profil, la proposition de contact) ;
 
@@ -925,7 +901,6 @@ Les objectifs stratégiques de Pôle emploi sont définis dans la cadre de la co
 Dans le but d’améliorer l’accès et le retour à l’emploi durable, une diversité d’outils a été mise en place pour répondre spécifiquement aux besoins des personnes sans emploi et éloignées du marché du travail. La politique de l’emploi est réorientée vers les dispositifs et les modalités d’accompagnement les plus efficaces en matière d’insertion professionnelle durable.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 31 -->
 
 ### INDICATEUR Taux d'insertion dans l'emploi 6 mois après la sortie d'un contrat aidé
 
@@ -968,7 +943,6 @@ Dans la continuité des efforts engagés depuis la refonte des contrats aidés e
 L’ensemble de ces actions doit permettre d’améliorer les conditions d’insertion dans l’emploi des salariés recrutés en PEC.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux d'insertion dans l'emploi à la sortie des structures d'insertion par l'activité économique
 
@@ -1006,7 +980,6 @@ On note une amélioration des taux d’insertion dans l’emploi particulièreme
 Compte tenu du rythme d’évolution constaté lors des années précédentes, les prévisions 2019-2020 ont été revues à la hausse par rapport aux cibles initialement retenues, en cohérence avec les objectifs fixés par la stratégie de prévention et de lutte contre la pauvreté du Gouvernement et le pacte d’ambition pour l’IAE présenté par le Conseil de l’inclusion dans l’emploi, qui visent à faire de l’IAE un levier important de l’inclusion des personnes éloignées de l’emploi.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 33 -->
 
 ### INDICATEUR Taux de retour à l'emploi durable des travailleurs handicapés suivis par le service public de l'emploi
 
@@ -1056,7 +1029,6 @@ Les objectifs stratégiques de Pôle emploi sont définis dans la cadre de la co
 La réalisation 2018 est en baisse par rapport à 2017 (- 4%). L'accord-cadre sur le partenariat renforcé signé entre l'Etat, Pôle Emploi, Cheops, l'Agefiph et le Fiphfp est entré en vigueur en 2015 avec le passage de 70 000 à 77 500 demandeurs d'emploi bénéficiaires de l'obligation d'emploi des Th orientés par Pôle emploi vers les Cap emploi. Le nombre total de personnes accompagnées à très légérement augmenté entre 2017 et 2018 (+0.7%), tout comme le nombre de placements (+0.2%), dont 51% en placements durables (CDI et CDD de 6 mois et plus). Le fléchissement du taux est à relier à la baisse volumétrique des Parcours emploi compétences qui ont connu une baisse significatives, et par conséquent entrainé une forte baisse de prescription des CDD de plus de 6 mois, tandis que le nombre de CDI a progressé de 2,3%. L'année 2019 se situera dans le prolongement de l'année 2018 qui a vu les missions des Cap emploi élargies au maintien dans l'emploi des travailleurs handicapés (loi Travail du 8 aout 2016). A ce titre, une convention d'objectifs est signée entre l'Etat, l'Agefiph, le FIFPHFP, Pôle emploi et chaque Cap emploi, pour la période de 2018-2022. Par ailleurs, la concertation nationale dédiée à la rénovation de l'offre de services relatives à l'insertion professionnelle et au maintien dans l'emploi des personnes handicapées et des employeurs ainsi que les travaux relatifs au rapprochement des deux opérateurs Cap emploi/Pôle emploi pourraient avoir un impact sur l'offre de services des Cap emploi.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Accès et retour à l'emploi Programme n° 102 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux de sortie vers l'emploi ou l'alternance des jeunes ayant bénéficié d’un parcours d’accompagnement
 
@@ -1112,7 +1084,6 @@ Les modifications apportées aux indicateurs présentés s’inscrivent en cohé
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2020 OBJECTIFS ET INDICATEURS DE PERFORMANCE Accès et retour à l'emploi Programme n° 102 35 -->
 
 Précisions méthodologiques
 
@@ -1135,7 +1106,6 @@ Le Gouvernement soutient pleinement le rôle joué par les entreprises adaptées
 Cet engament porte notamment sur l'accompagnement des transitions professionnelles et le développement de passerelles entre entreprises adaptées et autres employeurs publics ou privés. Aussi a-t-il été fixé un objectif national de sortie en emploi durable des personnes handicapées travaillant en entreprises adaptées (hors expérimentations). Pour atteindre cet objectif, les entreprises adaptées pourront compter sur l'appui de l'ensemble des acteurs intervenants dans le champ de l'emploi des personnes handicapées (notamment l'Agefiph et le service public de l'emploi) et elles sont incitées à nouer des partenariats avec d'autres employeurs et avec les branches professionnelles présentes sur leur territoire.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1172,7 +1142,6 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 37 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1217,10 +1186,8 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2020 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Accès et retour à l'emploi Programme n° 102 39 -->
 
 <!-- tableau id=p039-t226 pages=39 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1241,7 +1208,6 @@ Cet engament porte notamment sur l'accompagnement des transitions professionnell
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Accès et retour à l'emploi Programme n° 102 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -1270,7 +1236,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1308,12 +1273,10 @@ Le transfert sortant de 7 368 euros correspond à l'adhésion de l'EPIDE, opéra
 En effet, l’article 4-1 du décret n°2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des personnels de l’Etat prévoit la possibilité pour les établissements publics qui le souhaitent d’intégrer le champ de l’action sociale interministérielle afin de faire bénéficier leurs agents des prestations correspondantes. L'opérateur adhère aux prestations suivantes : réservation de logements temporaires, actions SRIAS, aide à l'installation des personnels de l'Etat.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L'EPIDE a donc fait le choix d'une telle adhésion pour ses employés (plafond d'emplois de 1090 ETPT en 2020) ce qui motive ce transfert.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 43 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -1343,7 +1306,6 @@ L'EPIDE a donc fait le choix d'une telle adhésion pour ses employés (plafond d
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1381,7 +1343,6 @@ Cette action a également pour objet le financement des allocations de solidarit
 Les dépenses de cette action recouvrent à la fois les dépenses d'intervention que sont la participation financière de l'Etat aux allocations versées aux demandeurs d'emploi, ainsi que les dépenses de fonctionnement relatives à Pôle emploi (essentiellement le versement de la subvention pour charges de service public).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 45 -->
 
 ### Sous-action n° 01-01
 
@@ -1424,7 +1385,6 @@ Les allocations dites de solidarité sont versées aux demandeurs d’emploi qui
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p046-t114 pages=46 -->
 |  |  |
@@ -1465,7 +1425,6 @@ Il est prévu un montant de dépenses pour 2020 de 21,6 M€ en autorisations d�
 L’ASS-ACCRE permet aux bénéficiaires de l'ASS, par ailleurs créateurs ou repreneurs d’entreprise et bénéficiaires du dispositif ACCRE, de continuer à percevoir leur allocation pendant une période de 12 mois. Pour les personnes ayant obtenu le bénéfice de l’ACCRE pendant leur indemnisation en ARE, le bénéfice de l’ASS-ACCRE prendra fin lors de l’expiration des droits à l’ACCRE (attribués pour une durée totale de douze mois).
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 47 -->
 
 Il est prévu un montant de dépenses pour 2020 de 40,5 M€ en autorisations d’engagement et en crédits de paiement. Les bénéficiaires de l’ASS-ACCRE en 2020 passeront 345 jours en moyenne dans le dispositif (6 941 allocataires effectivement mandatés).
 
@@ -1506,7 +1465,6 @@ Il n'y a pas de dépenses d'intervention dans cette sous-action.
 Ces dépenses retracent les frais de gestion facturés par Pôle emploi pour les dispositifs dont il assure la gestion.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le montant des crédits prévus pour 2020 s’élève à 0,01M€ en autorisations d’engagement et en crédits de paiement. Ces crédits concernent la seule allocation complémentaire (cf. supra), la couverture des frais de gestion au titre des autres dispositifs traités par Pôle emploi (cf. tableau ci-dessous) étant retracée dans la partie «  Intervention » de la justification au premier euro :
 
@@ -1539,7 +1497,6 @@ Le montant des crédits versés à Pôle emploi au titre de la subvention pour c
 Le tableau ci-dessous détaille les montants prévisionnels des dispositifs gérés par Pôle emploi pour le compte du ministère en charge de l’emploi.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 49 -->
 
 Une nouvelle convention tripartite entre l’État, l’Unédic et Pôle emploi est en cours de finalisation. Elle s’inscrira en cohérence notamment avec la mise en œuvre de la réforme du régime d’assurance chômage.
 
@@ -1577,7 +1534,6 @@ Plus précisément, le Fonds d’Inclusion dans l’Emploi :
 En 2020, le Fonds d’Inclusion dans l’Emploi continue son déploiement autour de trois axes :
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 1/ En premier lieu, dans un contexte de retour d’une croissance créatrice d’emplois, le recentrage des emplois aidés vers le secteur non marchand et les personnes les plus éloignées du marché du travail, pour lesquelles les actions de formation qualifiante ne constituent pas une solution immédiate ou suffisante, est confirmé.
 
@@ -1600,7 +1556,6 @@ Pour réduire l’écart de taux de chômage des personnes en situation de handi
 La réforme des entreprises adaptées, qui s’accompagne d’un effort budgétaire important de l’Etat – avec un financement de 407,47 M€ (y compris les plans régionaux pour l’insertion des travailleurs handicapés), vise plus particulièrement à :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 51 -->
 
 - ancrer les EA dans la logique d’entreprise avec un renforcement de leur responsabilité économique et du caractère inclusif de leur modèle par le biais de :
 
@@ -1637,7 +1592,6 @@ Portée par le PIC, la Garantie jeunes s’inscrit dans le cadre de l’initiati
 Le PLF 2020 vise ainsi à donner une pleine traduction à ce droit ouvert depuis le 1er janvier 2017 à tous les jeunes de seize à vingt-cinq ans qui vivent hors du foyer de leurs parents ou au sein de ce foyer sans recevoir de soutien financier de leur part, qui ne sont pas étudiants, ne suivent pas une formation et n’occupent pas un emploi et dont le niveau de ressources ne dépasse pas un montant fixé par décret.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Deux dispositifs dits de « deuxième chance » sont également destinés aux jeunes de moins de 26 ans éloignés de l’emploi et / ou sortis du système scolaire sans qualification ni diplôme  : les écoles de la deuxième chance (E2C) et l’établissement public d’insertion de la défense (EPIDe).
 
@@ -1658,7 +1612,6 @@ La prise en charge d’une fraction des rémunérations versées par les entrepr
 Dans le contexte de la stratégie nationale de prévention et de lutte contre la pauvreté, l’État poursuit l’accompagnement de cette expérimentation par le biais de sa contribution au fonds national d’expérimentation territoriale contre le chômage de longue durée et au fonctionnement de l’association gestionnaire.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 53 -->
 
 <!-- tableau id=p053-t166 pages=53 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1706,7 +1659,6 @@ Un montant de 2 135,74 M€ en autorisations d’engagement et de 2 103,47 M€ 
 - mesures en faveur de l'emploi des personnes handicapées (407,47 M€ en autorisations d’engagement et en crédits de paiement) ;
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - l’expérimentation territoriale visant à résorber le chômage de longue durée (28,5 M€ en autorisations d’engagement et en crédits de paiement) ;
 
@@ -1743,7 +1695,6 @@ Cette sous-action intègre également les subventions versées à l'agence de se
 La subvention pour charges de service public versée à l’ASP vise à couvrir le coût d’exercice par l'établissement, en personnel et en fonctionnement, des missions de gestion des dispositifs de la politique de l'emploi et de la formation professionnelle qui lui sont confiées. L’ASP poursuivra sa participation à la mise en œuvre opérationnelle de la réforme du financement des entreprises adaptées, au déploiement des nouvelles formes d’emploi dans l’insertion par l’activité économique et des aides à l’apprentissage avec la gestion de la nouvelle aide unique créée par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 55 -->
 
 Les crédits prévus en 2020 en vue de couvrir les frais de gestion des dispositifs s’établissent à 43,50 M€ en autorisations d’engagement et en crédits de paiement. Ce montant prend en compte la réduction en 2020 des charges de gestion attachées au dispositif d’aide à l’embauche pour les PME, celui-ci étant arrivé à échéance le 30 juin 2016, ainsi que la baisse des volumes de paiements des contrats aidés.
 
@@ -1754,7 +1705,6 @@ Des éléments complémentaires figurent dans la partie « opérateurs » du p
 Liste et montants des différents dispositifs gérés par l'ASP et financés par la mission "Travail et emploi"
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -1797,7 +1747,6 @@ Les crédits prévus en PLF 2020 au titre des CUI-CIE s’élèvent à 2,38  M�
 Le calcul de ce coût repose sur des entrées 2018-2019 dont le financement a été assuré par fongibilité de crédits PEC. Les paramètres de calcul sont les suivants :
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 57 -->
 
 - la conclusion en 2018 de 2 530 contrats dont environ 7,8 % ont été financés avec les conseils départementaux en faveur des bénéficiaires du RSA ;
 
@@ -1848,7 +1797,6 @@ En plus des dispositifs précités, le programme 102 porte également une mesure
 Au total les crédits afférents à la sous-action 2 s'élèvent à 1 764,4 M€ en autorisations d'engagement et en crédits de paiement.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1879,7 +1827,6 @@ La modalité de financement est commune aux cinq catégories de structures d’i
 Le financement par l’État du secteur de l’insertion par l’activité économique s’élève à 1 021,06 M€ en autorisations d’engagement et en crédits de paiement, répartis ainsi en prévision entre les différentes structures de l’IAE :
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 59 -->
 
 - les associations intermédiaires (AI) à hauteur de 25,55 M€ en autorisations d’engagement et en crédits de paiement ;
 
@@ -1932,7 +1879,6 @@ Les aides au poste indiquées ci-dessous tiennent compte du fait que les ETTI on
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 25,55 M€ sont prévus en autorisations d’engagement et en crédits de paiement.
 
@@ -1991,7 +1937,6 @@ Cette dépense constitue un transfert aux entreprises.
 La loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a donné à l’Etat à titre expérimental la capacité de conclure des conventions avec une nouvelle structure de l’insertion par l’activité économique  : l’entreprise d’insertion par le travail indépendant (EITI). Le financement de ces conventions sera réalisé sur l’enveloppe du Programme 102 consacrée à l’IAE.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 61 -->
 
 <!-- tableau id=p061-t132 pages=61 -->
 - **Titre** : ETTI
@@ -2030,7 +1975,6 @@ Ils reposent sur la mise à disposition, par la SIAE, de salariés en insertion 
 Avec une aide au poste réduite en remplacement du dispositif actuel de renouvellement de CDDI avec une aide à taux plein, les personnes de plus de 55 ans en parcours en ACI et en EI bénéficient avec ce contrat d’une dérogation à la limitation de durée de l’agrément de 24 mois, afin de les amener jusqu’à leur départ en retraite. Plutôt que d’y parvenir par une succession de CDDI, il est proposé de supprimer cette dérogation et de la remplacer par un «  CDI inclusion pour les publics seniors », dont l’aide au poste serait équivalent à 70% de l’aide actuelle, ce qui aboutit à un effet prix de 30%. Cette mesure aura également pour effet de garantir que les postes d’insertion financés à 100% soient intégralement utilisés à un effet « tremplin » ;
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p062-t114 pages=62 -->
 | Effectifs (1) | Montant aide au poste (2) | Modulation moyenne (3) | Montant des allocations (4) = (1) x (2) x [1 +(3)] |
@@ -2083,7 +2027,6 @@ En revanche, les ACI dont les structures porteuses sont publiques ne sont pas é
 Pour ces ACI, les embauches réalisées en contrat à durée déterminée dits « d’insertion » (CDDI) donnent ainsi lieu, pendant la durée d’attribution des aides et sur la part de la rémunération n’excédant pas le SMIC, à l’exonération des cotisations patronales de Sécurité sociale hors AT-MP dans la limite du produit du SMIC par le nombre d’heures rémunérées.
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 63 -->
 
 Par ailleurs, l’ensemble des ACI reste exonéré de la taxe sur les salaires, de la taxe d’apprentissage et des participations dues par les employeurs au titre de l’effort de construction.
 
@@ -2124,7 +2067,6 @@ Les montants d’aide au poste déterminés pour l’année 2020 sont les suivan
 4/ L’aide au poste finançant l’accompagnement réalisé par les Entreprises adaptées de travail temporaire (EA TT) dans le cadre de placements de travailleurs handicapés en intérim. L’aide au poste s’élève à 4 548 € en 2020.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 5/ L’aide au poste finançant les ETP dans un nouveau type d’entreprise adaptée innovante et expérimentale dite « Entreprise adaptée pro-inclusion ». Ces entreprises seront créées en 2020 sur le principe d’une mixité entre public en situation de handicap et travailleurs valides : pour un ETP Travailleur handicapé créé, un ETP Travailleur valide devra également être recruté. L’aide au poste constitue une subvention salariale et s’élève à 12 183 € en 2020.
 
@@ -2159,7 +2101,6 @@ Cette dépense constitue un transfert aux autres collectivités.
 Les missions locales sont chargées de l’accompagnement des jeunes les plus éloignés du marché du travail. Elles mettent en œuvre un accompagnement global des jeunes accueillis, en prenant en compte les freins professionnels et les freins « périphériques » à l’emploi (liés au logement, à la mobilité à la santé etc.). Les missions locales sont notamment chargées de mettre en œuvre le PACEA.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 65 -->
 
 Les missions locales bénéficient d’un financement de l’Etat à double titre :
 
@@ -2188,7 +2129,6 @@ Plus précisément, l’État (y compris le CGET) participe au financement des 
 En 2018, les écoles de la deuxième chance ont ouvert 6 nouveaux sites. Elles ont ainsi accueilli au total 15  009 jeunes sur les 130 sites-Écoles du réseau des E2C implantées dans 12 régions, 57 départements en métropole et 5 régions ultramarines. Ce développement se poursuit en 2019 avec 12 sites et 6 nouvelles écoles qui ont d’ores et déjà ouvert ou qui devraient ouvrir d’ici la fin de l’année (données prévisionnelles) sous l’impulsion du Plan d’investissement dans les compétences.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En 2018, 7 368 jeunes sont sortis des E2C dont 51% en sorties positives (emploi ou formation qualifiante). En 2020, il est prévu sur le Programme 102, le co-financement par la mission « Travail et emploi » d’un minimum de 15  000 parcours en E2C sur la base d’un coût moyen annuel par place établi à 5 340 €, soit un coût total pour l’État en 2020 de 24 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -2221,7 +2161,6 @@ Pour ce faire, la participation de l’Etat pour 2020 s’établit à 28,5 M€
 Les structures agréées au titre de l'aide sociale, également dénommées structures de réinsertion socio-professionnelle, bénéficient d'une exonération de cotisations patronales de sécurité sociale (à l'exception des cotisations ATMP) dans la limite des rémunérations inférieures ou égales au SMIC.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 67 -->
 
 Les crédits inscrits en PLF 2020 au titre de cette exonération s'élèvent à 10,43 M€ en autorisations d'engagement et en crédits de paiement.
 
@@ -2266,7 +2205,6 @@ Ce parcours constitue le nouveau cadre contractuel de l’accompagnement de jeun
 La Garantie jeunes est une modalité spécifique, la plus intensive, du PACEA.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - PACEA Garantie jeunes
 
@@ -2301,7 +2239,6 @@ Les missions locales bénéficient d’un financement de l’Etat à double titr
 - Les crédits finançant l’accompagnement réalisé au titre de la Garantie Jeunes dans l’action 3 « Grand plan d’investissement », s’élèvent à 160 M€ en autorisations d’engagement et en crédits de paiement pour le PLF 2020.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 69 -->
 
 La séparation en nomenclature budgétaire des financements de l’activité d’accompagnement des missions locales financée par l’Etat par deux actions différentes se justifie par le besoin d’un suivi spécifique des crédits liés au PIC. Toutefois, depuis 2019, les crédits versés aux missions locales au titre de la CPO intègrent l’accompagnement de la Garantie Jeunes et sont ainsi globalisés au sein d’une enveloppe unique. Cette globalisation financière tire les conséquences de l’intégration durable de la Garantie jeunes dans l’offre de service des missions locales et favorise le décloisonnement des dispositifs tout en permettant aux missions locales d’avoir davantage de souplesse dans la gestion de leurs crédits qu’elles peuvent affecter librement en tenant compte des coûts engagés au titre des actions d’accompagnement et notamment de la Garantie Jeunes. Cette mesure permet également de simplifier les circuits financiers et d’alléger les charges administratives des missions locales.
 
@@ -2332,7 +2269,6 @@ Ce cofinancement est établi à partir des entrées en Garanties jeunes entre le
 ### Déduction faite du cofinancement communautaire, le PLF 2020 prévoit ainsi, pour la Garantie Jeunes, 524,47 M€ en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - L’allocation PACEA
 
@@ -2354,7 +2290,6 @@ L’action n°3 est exclusivement dédiée aux dépenses du plan d’investissem
 Sur le programme 102, le PIC finance depuis 2018 les dépenses liées à la Garantie jeunes, dans ses volets accompagnement et allocation, pour un total de 524,47 M€ en autorisations d’engagement et en crédits de paiement. Depuis 2019, le PIC finance également les dépenses au titre de l’allocation PACEA, pour un montant de 65 M€ en AE et CP. Au total, l’enveloppe des crédits du PIC sur le programme est de  589,47 M€ en AE et en CP.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2020 JUSTIFICATION AU PREMIER EURO Accès et retour à l'emploi Programme n° 102 71 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2394,7 +2329,6 @@ Sur le programme 102, le PIC finance depuis 2018 les dépenses liées à la Gara
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Accès et retour à l'emploi Programme n° 102 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p072-t139 pages=72 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2418,7 +2352,6 @@ Le schéma d'emplois 2020 prévoit une augmentation de 1 000 ETP sur le périmè
 En termes d'effet sur le plafond d'emplois, ce recrutement ce matérialisera par une augmentation de 950 ETPT pour Pôle emploi et la fin de la baisse amorcée en 2019 dont l'effet en année pleine s'élevait à -400 ETPT. En revanche, l'EPIDe verra son plafond d'emplois abaissé de -14 ETPT ce qui correspond à l'extension en année pleine du schéma d'emplois prévu en 2019. Au total, le plafond d'emplois des opérateurs du programme 102 augmente donc de +936 ETPT.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 73 -->
 
 ## OPÉRATEURS
 
@@ -2456,7 +2389,6 @@ Cette dotation doit permettre la poursuite de l’activité des 19 centres. Les 
 Pour rappel, le total des SCSP inscrites en LFI 2019 est supérieure au montant effectivement versé dans le compte de résultat du fait de la mise en réserve d'une partie des crédits.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2020 -->
 
 Aucune dotation en fonds propres n'est prévue en 2020 sur le Programme 102, ni sur le programme 147. En effet, le financement des investissements liés à la création du 20e centre d'Alès est intégralement assuré par les dotations versées entre 2016 et 2019.
 
@@ -2501,7 +2433,6 @@ En application de l’article L. 5312-3 du code du travail, une convention pluri
 Conformément à l’article L. 5312-7 du code du travail, l’activité de Pôle emploi est retracée dans le cadre des quatre sections budgétaires non fongibles suivantes :
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 75 -->
 
 - la section 1, « assurance chômage », retrace les opérations d’allocations d’assurance chômage versées pour le compte de l’UNEDIC aux demandeurs d’emploi ;
 
@@ -2534,7 +2465,6 @@ Pôle emploi sera également amené à poursuivre le développement des partenar
 En termes de conduite opérationnelle, Pôle emploi se dotera dans les prochains mois d’un nouveau projet stratégique, Pôle emploi 2022, visant à décliner opérationnellement les objectifs de la convention tripartite.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Accès et retour à l'emploi Programme n° 102 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2580,7 +2510,6 @@ Des écarts existent entre le tableau de financement de l'Etat et le budget init
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2020 OPÉRATEURS Accès et retour à l'emploi Programme n° 102 77 -->
 
 Dans le cadre de la réforme de l’assurance chômage, le Gouvernement a annoncé que la transformation de l’accompagnement des demandeurs d’emploi et des entreprises serait rendue possible par :
 
@@ -2591,7 +2520,6 @@ Dans le cadre de la réforme de l’assurance chômage, le Gouvernement a annonc
 Ce recrutement se traduit en plafond d’emplois par une hausse en moyenne sur l’année 2020 de 950  ETPT, soit un plafond d’emplois de 46 995 ETPT.
 
 <!-- p. 79 -->
-<!-- entete-page: PROGRAMME 103 -->
 
 # Accompagnement des mutations économiques et développement de l'emploi
 
@@ -2610,7 +2538,6 @@ Ce recrutement se traduit en plafond d’emplois par une hausse en moyenne sur l
 <!-- /sommaire -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -2639,7 +2566,6 @@ Annoncé en 2017 et lancé au cours de l’année 2018, le plan d’investisseme
 A la fin août 2019, 476 351 attestations d’inscription en stage (AIS) ont été comptabilisées contre 371 101 à la même période en 2018, soit une augmentation de 28.4%. Une dynamique est donc lancée et, en parallèle des Pactes régionaux et des dispositifs nationaux, des fonds dédiés seront déployés en 2020 pour expérimenter de nouvelles modalités d’intervention des politiques publiques (orientation tout au long de la vie, reconnaissance et montée en compétence, appariement sur le marché du travail) qui devront permettre de capter les effets des actions engagées et les différences significatives engendrées pour les bénéficiaires de la politique de l’emploi et de la formation professionnelle.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION STRATÉGIQUE Programme n° 103 l'emploi 81 -->
 
 ### - Anticiper et accompagner les conséquences des mutations économiques sur l’emploi
 
@@ -2668,7 +2594,6 @@ Les choix d’orientation vers l’apprentissage pour les jeunes et leur famille
 ### - Intensifier l’action de l’État en direction des habitants des quartiers prioritaires de la politique de la ville par la généralisation des emplois francs.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 L’expérimentation des emplois francs, lancée le 1er avril 2018 dans 200 quartiers métropolitains, s’est poursuivie en 2019 pour apporter une réponse aux barrières à l’emploi que peuvent rencontrer de nombreux habitants des quartiers populaires. L’expérimentation a été étendue à de nouveaux territoires par l’arrêté du 22 mars 2019 modifiant l’arrêté du 30 mars 2018 fixant la liste des territoires éligibles au dispositif expérimental «emplois francs» permettant d’inclure la moitié des quartiers prioritaires de la ville de France (740 quartiers y compris dans les territoires ultra-marins).
 
@@ -2700,7 +2625,6 @@ Afin de simplifier et rendre plus transparent le système de formation professio
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION STRATÉGIQUE Programme n° 103 l'emploi 83 -->
 
 ### dans les compétences (PIC)
 
@@ -2711,7 +2635,6 @@ INDICATEUR Part des personnes en recherche d'emploi peu ou faiblement qualifiés
 ### INDICATEUR Taux de formation certifiantes
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2758,7 +2681,6 @@ Biais connu : le numérateur intègre les contrôles réalisés dans le cadre d
 Commentaires : L’année 2018 est la première année prenant en compte le recentrage des activités de contrôle sur les dispensateurs de formation puisque les résultats des années antérieures reposaient pour moitié sur des contrôles sur pièces de la participation des employeurs. En pratique, les contrôles des dispensateurs de formation sont plus longs et plus complexes que les contrôles de participation des employeurs, le nombre total de contrôles visé avait donc été revu en fonction de ces paramètres. La prévision pour 2017 avait été ajustée, à 1,85 %, en fonction des modalités de mise en œuvre des contrôles sur le terrain.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 85 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2787,7 +2709,6 @@ Afin de maintenir les emplois et de prévenir les licenciements économiques, le
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Unité 2017 Réalisation
 
@@ -2848,7 +2769,6 @@ Le dispositif de l'activité partielle est désormais bien connu des entreprises
 De fait, les TPE/PME restent la cible prioritaire du dispositif.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 87 -->
 
 ### OBJECTIF
 
@@ -2887,7 +2807,6 @@ Numérateur : volume cumulé des créations d’emplois effectives dans les con
 Dénominateur : volume cumulé des objectifs de création d’emplois des conventions de revitalisation terminées dans l’année.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Pour le 2 e    sous indicateur :
 
@@ -2950,7 +2869,6 @@ La prévision actualisée 2019 est maintenue, l'année 2019 s'inscrivant dans la
 La formation professionnelle par la voie de l’alternance présente des statistiques favorables d’insertion dans l’emploi de ses jeunes diplômés. Le développement de l’apprentissage est au cœur des priorités gouvernementales. Après une concertation étendue menée de novembre 2017 à janvier 2018, le Gouvernement a engagé la transformation de l’apprentissage dans le cadre de la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Les mesures présentes dans la loi pour simplifier le recours à l’apprentissage se mettent en place depuis le 1er janvier 2019.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 89 -->
 
 Le sous-indicateur relatif au nombre de contrats d’apprentissage conclus au 31 décembre est éclairé par la part des apprentis préparant un diplôme de niveau IV (baccalauréat) et V (certificat d’aptitude professionnelle ou brevet d’études professionnelles).
 
@@ -2998,7 +2916,6 @@ Les effets de la mise en œuvre de la loi seront pleinement constatés en 2020 c
 La part des apprentis préparant un diplôme de niveau IV et V est fixée à 71% afin de prendre en compte l’effet de la mise en œuvre à compter du 1er janvier 2019 de l’aide unique aux employeurs d’apprentis.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### INDICATEUR Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat d'apprentissage
 
@@ -3041,7 +2958,6 @@ La loi « pour la liberté de choisir son avenir professionnel » comprend des
 Les effets de la mise en œuvre de la loi seront pleinement constatés en 2020 compte tenu des mesures d’application déployées en 2019. S’agissant d’une réforme systémique dont l’ensemble des acteurs doit désormais s’emparer, une prévision de hausse modérée est affichée sur l’année 2020.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 91 -->
 
 ### INDICATEUR Taux d'insertion dans l'emploi des salariés ayant bénéficié d'un contrat de professionnalisation
 
@@ -3082,7 +2998,6 @@ Ainsi, les prévisions relatives aux taux d’insertion dans l’emploi en contr
 La formation initiale ou continue est le meilleur atout pour lutter contre le chômage. Les diplômés du supérieur ont près de deux fois plus de chances d’être en emploi que les actifs sans qualification. La formation est également un ferment décisif de la compétitivité, à l’heure où notre pays connaît aujourd’hui, comme l’ensemble des pays de l’OCDE, une ère de transformation sans précédent, marquée par la globalisation des marchés, le développement du numérique, de la robotique et la nécessité d’adapter les modes de production et de consommation à la préservation des ressources naturelles et au réchauffement climatique. Dans ce contexte où la rapidité de l’évolution des métiers menace d’obsolescence les savoir-faire de nombreux actifs et où l’investissement dans les compétences constitue un levier de compétitivité, le gouvernement a décidé de déployer un effort sans précédent dans le cadre d’un Plan d’investissement dans les compétences en cinq ans, de 2018 à 2022.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 L’ambition du Plan d’investissement dans les compétences se traduit par deux défis majeurs :
 
@@ -3149,7 +3064,6 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 103 l'emploi 93 -->
 
 Précisions méthodologiques
 
@@ -3209,7 +3123,6 @@ Source des données  : Base BREST DARES- retraitement DARES
 Mode de calcul : ratio entre numérateur et dénominateur
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Est définie comme formation certifiante, une formation ayant comme objectif : « certification ».
 
@@ -3242,7 +3155,6 @@ Dénominateur : Nombre de formations au bénéfice des demandeurs d’emploi lo
 Compte tenu de la tendance observée sur les dernières années et de la priorité du plan d’investissement dans les compétences de mettre en place les conditions de sécurisation de parcours d’accès à la qualification pour les personnes éloignées de l’emploi, les prévisions pour 2019 et 2020 ont été révisées à la hausse.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 95 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3285,10 +3197,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 97 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3333,10 +3243,8 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 103 l'emploi 99 -->
 
 <!-- tableau id=p099-t226 pages=99 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3355,7 +3263,6 @@ Compte tenu de la tendance observée sur les dernières années et de la priorit
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -3394,10 +3301,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 103 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3434,7 +3339,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### TRANSFERTS EN ETPT
 
@@ -3471,7 +3375,6 @@ Dans le cadre de la réforme de l'apprentissage, il est pris une mesure de péri
 ### RATIO D'EFFICIENCE BUREAUTIQUE
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 105 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -3502,7 +3405,6 @@ La loi du 5 septembre 2018 (article 1er) et ses décrets d’application, vient 
 La Caisse des dépôts et consignations est ainsi désignée, à compter du 1er janvier 2020, comme l’organisme gestionnaire du compte personnel de formation sur le plan financier et technique pour l’ensemble des actifs hors fonction publique. Elle reçoit de France compétences (décret n°2018-1331 du 28 décembre 2018) et mutualise l’ensemble des fonds dédiés au financement du compte personnel de formation collectés par les opérateurs de compétences. La Caisse des dépôts et consignations, qui était jusque-là gestionnaire technique du système d’information du compte personnel de formation, se voit donc attribuer un rôle plus étendu, encadré par les articles L. 6333-1 à L. 6333-7 et R. 6333-1 à R. 6333-14 du code du travail.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En 2019, le SI CPF s’est adapté aux évolutions majeures portées par la loi du 5 septembre 2018 pour la liberté de choisir son avenir professionnel. Au vu d’une alimentation du compte qui s’effectue désormais en euros, il s’agit notamment de faciliter l’utilisation du CPF en permettant à ses bénéficiaires de disposer d’un accès direct à l’offre de formation et de gérer en totale autonomie leur dossier de prise en charge (sans intermédiaire de gestion), de l’inscription au paiement de l’organisme de formation qu’ils auront choisi. A ce titre, les informations relatives à l’offre de formation sont agrégées dans une base de données gérée par la Caisse des dépôts.
 
@@ -3541,7 +3443,6 @@ Pour 2020, le budget de fonctionnement et d’évolution du SI PCF ne sera plus 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 107 -->
 
 ### CONTRATS DE PROJETS ÉTAT-RÉGION (CPER)
 
@@ -3596,7 +3497,6 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -3630,7 +3530,6 @@ CPER 2007-2014
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 109 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3678,7 +3577,6 @@ Les crédits d’intervention destinés à cette sous-action s’élèvent à 29
 - de l’aide à l’embauche dans les PME pour un montant de 20 M€ en crédits de paiement;
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - d'un appui aux filières, aux branches et aux entreprises pour un montant de 57,12 M€ en autorisations d’engagement et de 64,18 M€ en crédits de paiement dont 13,66 M€ au titre des contrats de plan Etat-régions;
 
@@ -3709,7 +3607,6 @@ Une majorité de TPE/PME déclare être régulièrement en situation de sous-eff
 Ces outils viennent compléter les actions conduites dans le cadre du Plan d’investissement dans les compétences, qui visent principalement l’accompagnement de la formation des personnes éloignées de l’emploi, et ainsi de porter une démarche globale d’accompagnement et de développement de l’emploi. Ils peuvent être mobilisés également le cas échéant pour compléter le plan d’action porté dans le cadre des territoires d’industrie ou des contrats de transition écologique.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 111 -->
 
 L’offre de services regroupe ainsi différents dispositifs que les DIRECCTE mobilisent et articulent au regard des besoins et priorités territoriales :
 
@@ -3740,7 +3637,6 @@ Le dispositif des emplois francs a été conçu comme une réponse innovante aux
 Ainsi, une entreprise ou une association, où qu’elle soit située sur le territoire national, bénéficie d’une prime pour l’embauche en contrat à durée indéterminée (à hauteur de 5 000 euros par an sur 3 ans maximum) ou en contrat à durée déterminée de plus de six mois (à hauteur de 2 500 euros par an sur 2 ans maximum) d’un demandeur d’emploi résidant dans un quartier prioritaire de la politique de la ville. Le montant de l’aide, qui est versé semestriellement à terme échu, est proratisé le cas échéant selon la quotité de travail et la durée effective du contrat.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Introduit par l’article 175 de la loi de finances pour 2018, sous la forme d’une expérimentation courant du 1 er avril 2018 au 31 décembre 2019, le dispositif des emplois francs a vu son périmètre géographique initial étendu par un arrêté du 22 mars 2019. Depuis cette date, l’expérimentation s’applique aux QPV des territoires suivants : les Hauts-de-France, l’Île-de-France, les Ardennes, les Bouches-du-Rhône, la Guadeloupe,la Guyane, la Haute-Garonne, le Maine-et-Loire, la Martinique, Mayotte, La Réunion, le Vaucluse, Saint-Martin.
 
@@ -3785,7 +3681,6 @@ Elle est négociée au cas par cas avec l’État selon les trois critères suiv
 Le salarié contribue au financement du dispositif en renonçant à la différence entre l’indemnité conventionnelle de licenciement et l’indemnité de départ à la retraite ou l’indemnité légale de licenciement. La part de la contribution du salarié ne peut toutefois excéder 40 fois le salaire journalier de référence (45 fois, si le départ a lieu entre 56 ans et 57 ans).
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 113 -->
 
 Les dépenses d’intervention s’établissent par conséquent à 0,2 M€ en autorisations d’engagement et en crédits de paiement.
 
@@ -3828,7 +3723,6 @@ Ce dispositif s’adressait à l’ensemble des entreprises et de leurs salarié
 - Une aide d’un montant de 4 000 euros par an pendant 3 ans pour les recrutements en CDI de jeunes de moins de 26 ans (ou moins de 30 ans pour les travailleurs reconnus handicapés) et le maintien en emploi des salariés de 57 ans et plus (ou recrutés à partir de 55 ans) ou de 55 ans et plus pour les travailleurs reconnus handicapés;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Une incitation à négocier un accord collectif sur le contrat de génération, pour créer une dynamique collective de valorisation des salariés âgés, à travers le repérage et la transmission de leurs compétences clés, et d’intégration durable de jeunes dans l’emploi.
 
@@ -3869,7 +3763,6 @@ L’activité partielle est un dispositif qui permet aux entreprises, confronté
 L’entreprise assure aux salariés une indemnisation en compensation de la perte de rémunération qui en découle et bénéficie d’une prise en charge forfaitaire de l’indemnisation des heures dites chômées par l’État et l’Unédic.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 115 -->
 
 L’allocation d’activité partielle est cofinancée par l’État et l’Unedic selon la répartition suivante :
 
@@ -3914,7 +3807,6 @@ Cette dépense constitue, en nomenclature, un transfert aux ménages.
 Les cellules d’appui à la sécurisation professionnelle (CASP), qui complètent l’offre de service du contrat de sécurisation professionnelle (CSP), interviennent en amont des licenciements économiques. Elles sont réservées aux entreprises de plus de 50 salariés en redressement ou en liquidation judiciaire qui envisagent le licenciement d’au moins 20 salariés dans le cadre d’un plan de sauvegarde de l'emploi (PSE). Ces salariés, dont le licenciement pour motif économique est envisagé, bénéficient le plus en amont possible d’un appui administratif et psychologique et se voient aider à initier leur projet professionnel dès l’annonce du PSE. Le dispositif est géré par Pôle Emploi, à qui l’État rembourse le montant de la rémunération forfaitaire fixée par le prestataire. Ces crédits sont gérés directement par la DGEFP.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p116-t245 pages=116 -->
 - **Titre** : Une dotation de 1,2 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2020 pour financer ce dispositif. Cette budgétisation s’appuie sur les sous-jacents suivants :
@@ -3947,7 +3839,6 @@ L’avantage consiste en une exonération de cotisations patronales d’assuranc
 L’exonération est accordée pendant 5 ans à partir de la date d’implantation ou de création de l’entreprise dans la ZRD, le montant de l’exonération faisant l’objet d’une réduction d’un tiers la quatrième année et de deux tiers la cinquième année de son bénéfice.
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 117 -->
 
 Une dotation de 2,01 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2020 pour financer ce dispositif d’exonération.
 
@@ -3987,7 +3878,6 @@ Il comprend également :
 Les crédits de l’action n°2 intègrent enfin la compensation par l’État des missions de service public mises en oeuvre par l’Agence nationale pour la formation professionnelle des adultes (AFPA) et de de Centre INFFO.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p118-t152 pages=118 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4023,7 +3913,6 @@ Une dotation de 1 M€ en autorisations d’engagement et en crédits de paieme
 Cette dépense constitue, en nomenclature, un transfert aux entreprises et aux autres collectivités.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 119 -->
 
 ### Sous-action n° 02-04
 
@@ -4066,7 +3955,6 @@ La tutelle de l’État sur Centre INFFO prend la forme d’une contractualisati
 Dans un contexte d’évolution majeure du paysage institutionnel de la formation professionnelle continue et de l’apprentissage, consécutive au déploiement de la loi pour la liberté de choisir son avenir professionnel du 5 septembre
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 2018, le contrat d’objectif et de moyens pour la période 2020-2023, en cours d’élaboration, envisagera l’avenir des missions de Centre INFFO en synergie avec la création de France compétences, les opérateurs de compétences et les nouvelles impulsions données au dialogue social dans les branches et les entreprises.
 
@@ -4107,7 +3995,6 @@ Cette dépense constitue en nomenclature un transfert aux ménages, aux collecti
 La loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel a prévu le remplacement, à compter du 1er janvier 2019, de quatre dispositifs d’aide aux employeurs d’apprentis par une nouvelle aide unique, ciblée sur les entreprises de moins de 250 salariés et sur les apprentis préparant un diplôme ou un titre à finalité professionnelle équivalant au plus au baccalauréat (niveau IV ou V).
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 121 -->
 
 L’aide unique aux employeurs d’apprentis, prévue par le décret n° 2018-1348 du 28 décembre 2018, a vocation à apporter de la lisibilité et à simplifier les démarches des entreprises puisqu’elle regroupe plusieurs dispositifs existants versés à la fois par l’Etat et les régions selon des critères différents : l’aide « TPE Jeunes apprentis » la prime à l’apprentissage, l’aide au recrutement d’un apprenti supplémentaire et le crédit d’impôt Apprentissage.
 
@@ -4142,7 +4029,6 @@ En outre, en 2016, une partie des crédits relatifs aux publics qui restent de l
 - des crédits relatifs aux publics suivis par la protection judiciaire de la jeunesse (PJJ),
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - des crédits relatifs aux publics suivis par l’administration pénitentiaire dans les établissements à gestion déléguée.
 
@@ -4185,7 +4071,6 @@ Le programme franco-allemand d’échanges de jeunes et d’adultes en formation
 Une dotation de 0,7 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2020 pour assurer le financement de ce dispositif.
 
 <!-- p. 123 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 123 -->
 
 En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
@@ -4235,7 +4120,6 @@ Les crédits d'intervention destinés à cette sous-action permettent le finance
 - des exonérations en faveur de services d’aide à domicile employée par une association ou une entreprise auprès d’un particulier « fragile » (prestataire).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 1- La déduction forfaitaire sur les heures supplémentaires (TEPA)
 
@@ -4268,7 +4152,6 @@ Cette dépense constitue en nomenclature un transfert aux entreprises.
 Ce dispositif vise à favoriser le maintien à leur domicile des personnes en situation de dépendance et à développer l’emploi déclaré dans le secteur des services à la personne.
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 125 -->
 
 L’exonération est actuellement accordée, quelles que soient la forme et la durée du contrat de travail, aux particuliers employeurs « fragiles », au sens du I de l’article L. 241-10 du code de la sécurité sociale :
 
@@ -4305,7 +4188,6 @@ Il est prévu une dotation de 600,09 M€ en PLF 2020 pour assurer le financemen
 Cette dépense constitue en nomenclature un transfert aux ménages.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### 6- Les exonérations en faveur de services d’aide à domicile employée par une association ou une entreprise auprès d’un particulier « fragile » (prestataire)
 
@@ -4342,7 +4224,6 @@ Les crédits d'intervention destinés à cette sous-action permettent le finance
 - des dispositifs propres à l'outre-mer.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 127 -->
 
 ### 1 – aides à la création et à la reprise d’entreprises
 
@@ -4371,7 +4252,6 @@ En outre, il est proposé de rationaliser les modalités du dispositif relevant 
 Enfin, le PLF 2020 propose d’étendre le bénéfice de l’exonération au conjoint collaborateur, afin que la déclaration de l’activité du conjoint ne soit pas un frein à la création d’activité du fait du coût des cotisations sociales à acquitter. Ainsi, lorsque le conjoint exercera sous le statut de conjoint collaborateur, il pourra bénéficier du dispositif qui s’appliquera sur la totalité des revenus du couple, dans les mêmes conditions pour le conjoint et pour le chef d’entreprise. Les droits des conjoints collaborateurs seront ainsi renforcés.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Une dotation de 743,25 M€ en autorisations d’engagement et en crédits de paiement est prévue en PLF 2020 au titre de la compensation à la Sécurité sociale de cette exonération.
 
@@ -4416,7 +4296,6 @@ Les crédits prévus en PLF 2020 sont de 3 M€ en autorisations d’engagement
 Ces dépenses constituent un transfert aux entreprises.
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 129 -->
 
 ### Les subventions de promotion de l’emploi
 
@@ -4459,7 +4338,6 @@ Dans le cadre de sa départementalisation, l’île de Mayotte se voit progressi
 L’aide est due pendant cinq années à compter de la réduction du temps de travail et, dans tous les cas, au plus tard jusqu’au 31 décembre 2023 pour les entreprises d’au moins vingt salariés et au 31 décembre 2024 pour les entreprises de moins de vingt salariés. Lorsque l’entreprise est éligible, le montant de l’aide est forfaitaire. Il est fixé, par salarié et par an, par le barème suivant :
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p130-t159 pages=130 -->
 | Année de bénéfice de l’aide | Première | Deuxième | Troisième | Quatrième | Cinquième |
@@ -4497,7 +4375,6 @@ Le PIC est co-financé par l’État et les entreprises à travers un financemen
 L’année 2019 a été marquée par une montée en charge du PIC. Près d’une trentaine de programmes aura été engagée au cours de l’exercice. L’année 2019 est également celle de la finalisation des négociations avec les régions pour la contractualisation des Pactes pluriannuels d’investissement dans les compétences. Au final, plus de 475 000 entrées en formation et 200 000 prestations d’accompagnement sont financées dans ce cadre.
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 131 -->
 
 Ainsi, l’année 2020 doit constituer, dans la continuité de 2019, l’année du plein déploiement des actions, lesquelles se répartissent en cinq axes stratégiques :
 
@@ -4522,7 +4399,6 @@ Ainsi, l’année 2020 doit constituer, dans la continuité de 2019, l’année 
 - Le dispositif « Emile » qui cherche à proposer à 2 620 personnes, mal logés et en difficultés d’insertion professionnelle en Ile de France, un nouveau projet de vie dans un territoire d’accueil ayant des besoins de main d’œuvre et de logement disponible. Cette action est assurée par le GIP Habitat et Intervention Sociales en collaboration avec des opérateurs d’amont et d’aval (Aurore, Groupe SOS, Nouvelle Ville Vie Nouvelle, Association des Cités du Secours Catholique).
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 - Axe 5 : Développer et assurer l’interconnexion entre les systèmes d’information de la formation professionnelle par le biais des projets
 
@@ -4535,7 +4411,6 @@ Ainsi, l’année 2020 doit constituer, dans la continuité de 2019, l’année 
 Les principales cibles d’entrées en formation et de prestations d’accompagnement portées par les programme 102 et 103, sont détaillées ci-dessous :
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 133 -->
 
 <!-- tableau id=p133-t152 pages=133 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4565,12 +4440,10 @@ Au total, ce sont donc 3,1 Mds€ en autorisations d’engagement et 2,72 Mds€
 Le programme 103 contribue au Grand plan d'investissement (GPI) par le biais du Plan d'investissement dans les compétences (PIC) qui en constitue la déclinaison sur le champ de l'emploi et de la formation professionnelle.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits du PIC sont entièrement regroupés au sein de l'action 4 dédiée à sa mise en oeuvre. La contribution au GPI de l'action 4 s'élève donc à 864,90M€ en autorisations d'engagements et 495,72M€ en crédits de paiements. Par ailleurs, un fonds de concours de 1581,2M€ provenant de France compétences complètera cette dotation budgétaire en 2020, en application de l'artcile L. 6123-5 du code du travail.
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de JUSTIFICATION AU PREMIER EURO Programme n° 103 l'emploi 135 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -4614,7 +4487,6 @@ En plus des trois opérateurs rattachés au programme (AFPA, Centre inffo et Fra
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Le schéma d'emploi des opérateurs du Programme 103 connaît une baisse de 576 ETPT. Celle-ci est due aux mesures de resctructuration de l'Agence nationale pour la formation professionnelle des adultes (AFPA) prises afin de pérenniser les actions de l'établissement indispensables aux politiques de l'emploi.
 
@@ -4636,7 +4508,6 @@ Le schéma d'emploi des opérateurs du Programme 103 connaît une baisse de 576 
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 137 -->
 
 ## OPÉRATEURS
 
@@ -4688,7 +4559,6 @@ Dans le respect des compétences des régions chargées du service public régio
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2020 -->
 
 Le plan d’actions relatif à la mise en œuvre des missions nationales de service public (MNSP) au titre de l’année 2019 par l’Afpa a été notifié à la directrice générale de l’Agence par le délégué général à l’emploi et à la formation professionnelle le 22 août 2019. Comme en 2017 et 2018, la subvention pour charges de service public allouée à l’Afpa s’est élevée à 110 M€. Le plan d’actions 2019 est construit autour des quatre piliers suivants :
 
@@ -4721,7 +4591,6 @@ Le plan d’actions relatif à la mise en œuvre des missions nationales de serv
 Compte tenu de sa situation financière et de l’évolution structurelle de son chiffre d’affaires, un plan de transformation a été annoncé au Conseil d’administration de l’Afpa le 18 octobre 2018. L’Etat s’est engagé à soutenir l’Agence dans son effort de restructuration tout en fixant des objectifs financiers précis. Ce plan de transformation se matérialise notamment par la mise en œuvre d’un plan de sauvegarde de l’emploi (PSE) qui fait actuellement l’objet d’une procédure d’information-consultation.
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 139 -->
 
 ### CENTRE INFFO - CENTRE POUR LE DÉVELOPPEMENT DE L'INFORMATION SUR LA FORMATION PERMANENTE
 
@@ -4743,7 +4612,6 @@ Le Centre pour le développement de l’information permanente (Centre INFFO) es
 La subvention pour charges de service public de l’État à Centre INFFO s’élève pour 2020 à 4,10 M€ en autorisations d’engagement et en crédits de paiement. L'écart entre le montant de la SCSP inscrite en LFI 2019   et celle figurant dans le compte de résultat est dû à la mise en réserve d'une partie des crédits LFI.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Accompagnement des mutations économiques et développement de l'emploi Programme n° 103 OPÉRATEURS PLF 2020 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4791,7 +4659,6 @@ La convention d’objectifs et de performance de France compétences est en cour
 <!-- /tableau -->
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2020 Accompagnement des mutations économiques et développement de OPÉRATEURS Programme n° 103 l'emploi 141 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 
@@ -4812,7 +4679,6 @@ La convention d’objectifs et de performance de France compétences est en cour
 Pour 2020, le plafond d’emplois de France compétences s’élève à 70 ETPT. Cette dotation est identique au plafond d’emplois de 2019 et correspond à la reprise des agents du fonds paritaire de sécurisation des parcours professionnels (44 ETPT), du conseil national de l’emploi, de la formation et de l’orientation professionnelle (4 ETPT) et de la commission nationale de certification professionnelle (22 ETPT).
 
 <!-- p. 143 -->
-<!-- entete-page: PROGRAMME 111 -->
 
 # Amélioration de la qualité de l'emploi et des relations du travail
 
@@ -4831,7 +4697,6 @@ Pour 2020, le plafond d’emplois de France compétences s’élève à 70 ETPT.
 <!-- /sommaire -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -4862,7 +4727,6 @@ En matière de démocratie sociale, 2020 constitue la dernière année du cycle 
 L’organisation et la tenue de ce scrutin vont largement mobiliser les services compétents de l’État en administration centrale et en services déconcentrés avec :
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 145 -->
 
 - la mise en place du système d’information pour le dépôt et l’instruction des candidatures des organisations syndicales,
 
@@ -4895,7 +4759,6 @@ Lorsque cette note est inférieure à 75 points, l’employeur doit négocier de
 - informer l’encadrement et les services des ressources humaines des entreprises, et des voies de recours possibles ;
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 - accompagner les victimes en mettant en place des référents formés et identifiables pour tous les salariés ;
 
@@ -4932,7 +4795,6 @@ Par ailleurs, l’année 2020 sera la dernière année d’exécution du 3ème 
 Concernant plus particulièrement les risques majeurs identifiés dans le PST 3, le ministère du travail poursuivra les efforts menés en partenariat avec les autres départements ministériels et les organismes de sécurité sociale et de prévention, afin de mieux cibler son action, notamment vers les plus petites entreprises et certains secteurs professionnels plus exposés aux risques. En outre, le ministère du travail déploiera, en direction de ses services déconcentrés et des professionnels concernés, une action d’accompagnement à la mise en œuvre des évolutions réglementaires.
 
 <!-- p. 147 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 147 -->
 
 ### L’ensemble de ces actions sera mené en cohérence avec la convention d’objectifs et de gestion de la branche accidents du travail – maladies professionnelles (AT-MP) de la Caisse nationale d’assurance maladie (CNAM) pour 2018 - 2021.
 
@@ -4955,7 +4817,6 @@ En matière de lutte contre la fraude au détachement, la mobilisation des servi
 ### L’objectif prioritaire de contrôles de la prestation de services internationale est fixé à 2 000 par mois au niveau national ce qui implique une augmentation de l’effort à fournir. Chaque DIRECCTE propose la part qu’elle est en
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 mesure de prendre en charge en fonction du contexte régional, et en intégrant néanmoins le poids que représente le détachement sur son territoire.
 
@@ -4984,7 +4845,6 @@ Le projet est mené dans le cadre de l’incubateur des ministères sociaux par 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION STRATÉGIQUE Programme n° 111 149 -->
 
 ### INDICATEUR Délai d'extension par l'administration du travail des accords de branche
 
@@ -4995,7 +4855,6 @@ Le projet est mené dans le cadre de l’incubateur des ministères sociaux par 
 ### INDICATEUR Part des interventions des services de l'inspection du travail en matière de lutte contre les fraudes au détachement
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -5031,7 +4890,6 @@ Source des données  : DGT
 Mode de calcul  : Le premier sous-indicateur, calculé via les données fournies par le système d’information WIKI’T, porte sur la synthèse des contrôles effectués sur les priorités de la politique du travail par rapport à l’ensemble des contrôles effectués par l’inspection du travail.
 
 <!-- p. 151 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 151 -->
 
 Le second sous-indicateur calculé via les données fournies par le système d’information WIKI’T, porte sur la synthèse des contrôles effectués sur les priorités de la politique du travail par rapport à l’ensemble des interventions effectuées par l’inspection du travail sur ces mêmes priorités. L'intervention concerne une palette d'actes plus étendue que le simple contrôle, comme les décisions administratives, les réunions de comité d'entreprise, où les enquêtes suite à accident du travail. Il s’agit de sujets sur lesquels une présence sur les lieux de travail pour observer les situations est plus fortement requise en raison des enjeux identifiés.
 
@@ -5062,7 +4920,6 @@ L’indicateur relatif à l’amiante a lui pour objet de mesurer le renforcemen
 <!-- /tableau -->
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -5105,7 +4962,6 @@ Mode de calcul  : L’indicateur, calculé via les données fournies par le sys
 Pour 2019, et dans la poursuite de la mise en œuvre du plan d’action interministériel de trois ans relatif à l’amiante et du 3ème plan santé travail (2016-2020), les démarches stratégiques des DIRECCTE sur le sujet ont été renforcées. Elles se sont inscrite dans le cadre organisationnel du système d’inspection du travail. Pour ce faire, l’activité spécifique des réseaux des risques particuliers a été confortée et intensifiée, notamment en renforçant veillant au contrôle des organismes de formations des salariés pour s’assurer d’une bonne et réelle formation délivrée aux opérateurs les plus exposés.
 
 <!-- p. 153 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 153 -->
 
 L’action vis-à-vis de tous les acteurs, et non des seules entreprises de BTP en charge de procéder à du désamiantage, doit se poursuivre afin de sensibiliser au mieux l’ensemble des secteurs concernés et de tendre à une prévention plus efficace. Le résultat 2018, à hauteur de 4% et les premiers résultats 2019, en légère hausse, permettent d’envisager une remontée mesurée de la cible, à hauteur de 4,5 % en 2019 et 5 % en 2020.
 
@@ -5128,7 +4984,6 @@ S’agissant des entreprises de moins de cinquante salariés, en l’absence de 
 Les innovations du dialogue social des entreprises portent également sur son organisation institutionnelle, avec la fusion des instances représentatives du personnel, prévue par l’ordonnance n°  2017-1386 du 22 septembre 2017 relative à la nouvelle organisation du dialogue social et économique dans l'entreprise et favorisant l'exercice et la valorisation des responsabilités syndicales. D’ici le 1er janvier 2020, l’ensemble des entreprises d’au moins 11 salariés devront avoir mise en place le comité social et économique, instance unique de représentation du personnel dans l’entreprise se substituant aux comités d’entreprise, délégués du personnel et comités d’hygiène et de sécurité. Cette réforme vise à optimiser l’efficacité du dialogue social en entreprise en ouvrant, là encore, les moyens du possible pour définir le cadre et les modalités les plus adaptées à leurs activités et à leur organisation. Les partenaires sociaux disposent ainsi d’une marge de manœuvre plus importante pour adapter les instances représentatives du personnel aux réalités sociales et économiques de l’entreprise.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Dans le même temps, la représentativité des acteurs et la légitimité des accords sont renforcées. S’agissant des accords d’entreprise, l’ordonnance n° 2017-1385 du 22 septembre 2017 relative au renforcement de la négociation collective a anticipé la généralisation de l’accord majoritaire au 1er mai 2018. Initialement prévue au 1er septembre 2019 dans le cadre de la loi n° 2016-1088 du 8 août 2016 relative au travail, à la modernisation du dialogue social et à la sécurisation des parcours professionnels, celle-ci est ainsi désormais en vigueur sur tous les thèmes depuis le 1er mai 2018.
 
@@ -5166,7 +5021,6 @@ En raison du temps de traitement des informations sur ce champ d’investigation
 En 2015 et en 2016, le gouvernement a entrepris des réformes structurelles importantes afin de favoriser la négociation collective au niveau de la branche et de l’entreprise (loi du 17 août 2015 réorganisant la négociation en l’absence de délégué syndical et loi du 8 août 2016 rénovant le rôle de la branche tout en donnant plus de place à la négociation collective d’entreprise en matière de durée du travail). Les effets de ces lois seront enregistrés à partir de 2018 et 2019 car les données recueillies en année N sont celles de l'année N-2, compte tenu des délais de consolidation des données.
 
 <!-- p. 155 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 155 -->
 
 La loi du 17 août 2015 a également introduit plus de souplesse pour les entreprises dans l’organisation des négociations, et de leur périodicité, en donnant la possibilité de regrouper les thèmes de négociation au sein d’un même accord et de modifier leur périodicité par accord majoritaire.
 
@@ -5205,7 +5059,6 @@ La mise en œuvre de ces mesures et leur délai d'appropriation par les partenai
 En outre, le décalage de l’extension des accords de 2018 à 2019 aura également un impact sur les résultats de l’année 2019, ce qui justifie une actualisation de l’indicateur par rapport à la prévision initiale établie pour le PAP du PLF 2019, mais supérieure à la réalisation 2018, à hauteur de 70 %. En 2020, l’indicateur atteindra le niveau cible fixé initialement, à hauteur de 80 %
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ### OBJECTIF
 
@@ -5240,7 +5093,6 @@ Ainsi, l’indicateur a été modifié au PLF 2019, en appréciant la part des i
 2- Nombre de sanctions administratives et/ou de procès-verbaux en matière de PSI par rapport au nombre total d'interventions en matière de PSI.
 
 <!-- p. 157 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 111 157 -->
 
 ### INDICATEUR Part des interventions des services de l'inspection du travail en matière de lutte contre le travail illégal
 
@@ -5281,7 +5133,6 @@ Initialement, la part des interventions des services de l’inspection du travai
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Précisions méthodologiques
 
@@ -5296,7 +5147,6 @@ La part des interventions des services de l’inspection du travail portant sur 
 La mise en œuvre d’opérations de ciblage permet d’orienter plus efficacement les actions de contrôle vers les entreprises gravement en infraction sur ce sujet et ainsi contribuer à une plus grande efficacité de l’action des services. En 2018, une intensification des interventions sur le contrôle des PSI (doublement des interventions sur le 2 ème semestre) et un pilotage resserré afin de tenir les objectifs fixés, ont conduit à une augmentation très nette des sanctions administratives prononcées sur ce terrain. Le renforcement du pilotage aux différents niveaux de la ligne hiérarchique, ainsi que les effets des contrôles intensifs (qui font diminuer les infractions déclaratives), permettront de revenir dans la ligne des objectifs prévus.
 
 <!-- p. 159 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 159 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -5327,7 +5177,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- /tableau -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -5354,7 +5203,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- /tableau -->
 
 <!-- p. 161 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 161 -->
 
 <!-- tableau id=p161-t226 pages=161 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -5372,7 +5220,6 @@ La mise en œuvre d’opérations de ciblage permet d’orienter plus efficaceme
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### DÉPENSES FISCALES
 
@@ -5405,10 +5252,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 111 163 -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -5425,7 +5270,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 165 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 165 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -5478,7 +5322,6 @@ Après leur mise en place en 2017, le renouvellement des membres des commissions
 Le SI Représentativité a permis la mesure de l’audience des organisations syndicales (projets « MARS » et « TPE ») à l’issue du 1er cycle 2009-2012 et du 2ème cycle 2013-2016, complétée par la mesure de la représentativité des organisations professionnelles (projet RP ») à l’occasion du premier cycle 2013-2016. En 2017, a été lancé le troisième cycle de la mesure de l’audience des organisations syndicales et le deuxième cycle de la mesure de la représentativité des organisations professionnelles, pour une publication des résultats prévue au début de l’année 2021.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 L’année 2020 est donc la dernière année cycle 2017-2020 de mesure de l’audience des organisations syndicales et patronales, mais des dépenses relatives à ce cycle sont également prévues en 2021, en lien avec la période programmée pour la publication des résultats.
 
@@ -5499,7 +5342,6 @@ Le montant total du projet s’élève à 36,7 M€. L’écart avec le coût du
 Ces projets génèrent des gains métiers importants. Ils permettent d’optimiser la connaissance de la représentativité des OS et des OP dans les entreprises, ainsi que la qualité des données et leur collecte, en garantissant la fiabilité des résultats des différentes représentativités. En revanche, ils ne génèrent pas de gains quantitatifs (en crédits ou ETPT) pour le ministère.
 
 <!-- p. 167 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 167 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -5547,7 +5389,6 @@ Les engagements non couverts par des paiements au 31 décembre 2019, évalués �
 - 0,9 M€ correspondant aux soldes d'actions engagées par l'administration centrale et les services déconcentrés au titre de l'action 1 "sécurité et santé au travail" ainsi qu'au titre de l'action 3 "Dialogue social et démocratie sociale".
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5586,7 +5427,6 @@ Les crédits de fonctionnement (cat 32) de l'action n°1 sont destinés au verse
 - L'Agence nationale pour l'amélioration des conditions de travail (ANACT), à hauteur de 9,91 M€ en AE et CP. La mission principale de l’établissement est de concevoir, promouvoir et transférer, auprès des acteurs de l’entreprise, des outils et des méthodes permettant l’amélioration des conditions de travail. Les priorités et les objectifs sont définis dans le cadre d’un contrat d’objectifs et de performance (COP) pluriannuel, en fonction de l’évolution des priorités gouvernementales et après concertation des partenaires sociaux. Du fait de sa mission, l’ANACT est un acteur principal de la mise en œuvre du plan santé au travail 3 (PST 3).
 
 <!-- p. 169 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 169 -->
 
 Les crédits d'intervention, 6,35 M€ d'AE et 6,05 M€ de CP, permettront de financer les études destinées à la connaissance des risques professionnels et les interventions du Fonds pour l'amélioration des conditions de travail (FACT).
 
@@ -5624,7 +5464,6 @@ Le droit du travail doit répondre à une double exigence : assurer le respect d
 C'est pourquoi il importe de définir des règles équilibrées conciliant efficacité économique et progrès social, de les rendre accessibles aux usagers et de veiller à leur pleine application, en prévenant et corrigeant les situations illégales.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p170-t152 pages=170 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -5665,7 +5504,6 @@ La formation des conseillers prud'hommes est assurée par des établissements pu
 - 0,08 M€ en AE et en CP serviront à payer les cotisations pour la couverture du risque « accident du travail » des conseillers du salarié pendant l'exercice de leur mission. Dans la nomenclature, cette dépense constitue un transfert aux autres collectivités ;
 
 <!-- p. 171 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 171 -->
 
 - 0,06 M€ en AE et en CP permettront de verser des subventions au bénéfice d'associations menant des actions ciblées dans le domaine du droit du travail. En nomenclature, cette dépense constitue un transfert aux autres collectivités.
 
@@ -5709,7 +5547,6 @@ La place croissante accordée à la négociation collective dans l'élaboration 
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits de fonctionnement de l'action n°3, à hauteur de 23,51 M€ en AE et de 19,44 M€ en CP serviront à financer en 2020 les projets liés à la mesure de la représentativité patronale et syndicale.
 
@@ -5754,7 +5591,6 @@ La participation du programme 111 est encadrée par une convention entre la DGT 
 2 M€ en AE et en CP sont prévus pour le financement d'actions nationales ou locales visant à développer le dialogue social, notamment pour favoriser la négociation collective là où, du fait de la faiblesse des acteurs locaux, le dialogue social éprouve des difficultés à naître (petites entreprises, artisanat, secteur agricole). Le financement du dispositif " appui aux relations sociales » (ARESO) permet également d’intervenir auprès des entreprises et organisations qui sont en situation de conflit récurrent ou souhaitant améliorer la qualité des relations collectives du travail.
 
 <!-- p. 173 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 173 -->
 
 ### Accompagnement à l'extension du dispositif "Ega-pro".
 
@@ -5778,7 +5614,6 @@ Il est prévu la mise en œuvre d’une action d’appui collectif aux entrepris
 L'action 04 "Lutte contre le travail illégal" ne porte pas de crédit. C'est cette action qui sous-tend l'action de l'inspection du travail, dont les crédits de rémunération et les moyens de fonctionnement sont portés désormais par le programme 155 "Conception, gestion et évaluation des politiques de l'emploi et du travail" de la mission "travail et emploi".
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -5808,7 +5643,6 @@ L'action 04 "Lutte contre le travail illégal" ne porte pas de crédit. C'est ce
 L’ANACT et l’ANSES sont les 2 opérateurs bénéficiant d’une subvention pour charge de service public sur le P111. Par ailleurs, plusieurs opérateurs de l’Etat bénéficient d’un financement du P111 pour mener des actions fléchées : l’ANSP, le CNRS, l’INERIS, l’INSERM dans le cadre de conventionnements pour l’étude et la recherche en santé et sécurité au travail (action 01), l’INTEFP et diverses universités dans le cadre de la formation continue des conseillers prud’hommes et de la formation syndicale (actions 02 et 03). En gestion 2018, et avec retranscription au RAP 2018, l’application de règles prônées par les services du CBCM a conduit à imputer comme subventions pour charges de service public les subventions versées à des organismes dès lors que ceux-ci figurent dans la liste des opérateurs de l’Etat, quels que soient leur statut et leur tutelle, dans la mesure où l’opérateur ne redistribuait pas la subvention à un bénéficiaire final.
 
 <!-- p. 175 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail JUSTIFICATION AU PREMIER EURO Programme n° 111 175 -->
 
 ### CONSOLIDATION DES EMPLOIS
 
@@ -5841,7 +5675,6 @@ L’ANACT et l’ANSES sont les 2 opérateurs bénéficiant d’une subvention p
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -5860,7 +5693,6 @@ Axe programmatique – Améliorer les conditions de travail en s’inscrivant da
 Cet axe comporte également les priorités suivantes : Inscrire l’égalité professionnelle dans les réflexions et actions menées sur l’organisation du travail et les conditions de travail et concevoir des démarches de prévention adaptées à la révolution numérique et aux transformations du travail pour promouvoir la qualité du travail et la qualité de vie au travail. Le 3ème Plan Santé au travail 2016-2020 constitue la feuille de route partagée de l’ensemble des acteurs de la prévention des risques professionnels. Il porte une ambition renouvelée pour la santé au travail, en mettant l’accent sur la prévention primaire et l’amélioration de la qualité de vie au travail comme levier de santé, de maintien en emploi des travailleurs et de performance sociale et économique de l’entreprise. Dans ce cadre, l’agence et les ARACT se mobiliseront de manière privilégiée sur les dix actions du PST 3 pour lesquelles elles sont positionnées en responsabilité de pilotage, en lien étroit avec les partenaires concernés et conformément aux feuilles de routes et calendriers détaillés dans les fiches-actions. Adoptées en septembre 2017, les ordonnances réformant le code du travail ont modifié en profondeur les modalités de dialogue social, notamment en élargissant le champ de la négociation collective et en refondant le paysage des institutions représentatives du personnel. Cet impact est d’autant plus effectif que les acteurs du dialogue social, plus particulièrement dans les TPE-PME, sont en mesure de s’approprier ce nouveau cadre. L’ANACT aura donc comme responsabilité première de poursuivre le développement et l’accompagnement de la mise en œuvre de nouveaux outils de nature à faciliter cette appropriation par les petites et moyennes entreprises, afin que les espaces ouverts aux accords collectifs soient davantage investis, qu’ils soient sources d’innovation sociale et que soient menées des démarches efficaces de négociation sur les enjeux d’organisation et de conditions de travail. Par ailleurs, l’agence poursuivra la coordination et l’animation du réseau des
 
 <!-- p. 177 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 177 -->
 
 ANACT-ARACT autour des outils existants d’appui et d’accompagnement que les ARACT peuvent déployer en direction des acteurs du dialogue social, dans les TPE-PME et dans les territoires, en lien avec les DIRECCTE ou différents partenaires institutionnels (INTEFP, caisses d’assurance retraite et de santé au travail – CARSAT, Institut national de recherche et de sécurité – INRS).
 
@@ -5883,7 +5715,6 @@ Cette stratégie est formalisée dans un document d’orientation dont une premi
 Dans le cadre du précédent COP, l’agence a engagé et mené à bien plusieurs actions de modernisation de son pilotage interne et en réseau. Le présent COP s’inscrit pleinement dans une démarche d’amélioration continue visant à la recherche d’opportunités pour concilier efficacité de ses processus, maîtrise des coûts, meilleure allocation des ressources, maîtrise des risques, motivation et reconnaissance de l’ensemble des agents. L’ANACT et les ARACT se sont engagées depuis 2016 dans une réflexion sur le développement de la mutualisation au sein du réseau et ont confirmé leur attachement à cette démarche. La mise en place de leviers d’optimisation des ressources au sein du réseau constitue un moyen essentiel pour maintenir la qualité des démarches et outils proposés aux entreprises et aux travailleurs, compte tenu notamment du déséquilibre existant entre ARACT de tailles différentes. La mutualisation doit permettre d’optimiser les ressources consacrées aux fonctions dites « support » pour augmenter la part des ressources dédiées aux fonctions « opérationnelles ». C’est dans ce contexte que l’ANACT, partie prenante du dispositif de mutualisation et agissant en qualité de pilote du réseau, poursuivra son engagement dans le processus de mutualisation. En 2020, et sur la base des travaux engagés en partenariat avec les ARACT (septembre 2018 à juillet 2019), elle poursuivra la consolidation d’une démarche de gestion prévisionnelle des emplois et des compétences communes à l’ANACT et au réseau des ARACT. En parallèle, pour pouvoir soutenir et pérenniser cette démarche elle continuera de structurer la gestion mutualisée des moyens au sein du réseau. Elle pilotera les prochaines étapes de la création d’un centre de services partagés (CSP) dont la mise en œuvre a été suspendue en septembre 2018 - dans l’attente de l’engagement d’une éventuelle réforme du système de santé au travail - ou tout autre processus  visant à parachever le développement d’un réseau encore plus intégré. Par ailleurs, dans un contexte d’accroissement des volumes d’informations disponibles, d’échanges de données et de rapidité des échanges, l’ANACT doit pouvoir fournir l’assurance du bon fonctionnement de l’ensemble de ses processus. L’agence poursuivra ainsi son action sur la maîtrise des risques en renforçant les dispositifs afférents et les outils de contrôle interne. En 2020, à partir de la cartographie des processus et de celle recensant les principaux risques auxquels elle est réellement exposée, soumises au conseil d’administration début 2019, l’agence poursuivra la mise en œuvre du plan d’action global sur la maîtrise des risques. Pour apprécier l’adéquation entre les objectifs initialement définis et les résultats effectivement atteints, l’ANACT développera également la pratique de l’évaluation afin de gagner en efficacité et en valorisation.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Amélioration de la qualité de l'emploi et des relations du travail Programme n° 111 OPÉRATEURS PLF 2020 -->
 
 <!-- tableau id=p178-t288 pages=178 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -5921,12 +5752,10 @@ Les crédits alloués à l'ANACT se répartissent en 9,91 M€ au titre de la su
 (1) LFI ou LFR le cas échéant
 
 <!-- p. 179 -->
-<!-- entete-page: PLF 2020 Amélioration de la qualité de l'emploi et des relations du travail OPÉRATEURS Programme n° 111 179 -->
 
 La réduction de 2 ETPT des emplois sous plafond correspond à l'application de la norme gouvernementale de réduction des moyens en personnels de l'Etat et de ses opérateurs (-2,5 %).
 
 <!-- p. 181 -->
-<!-- entete-page: PROGRAMME 155 -->
 
 # Conception gestion et évaluation des politiques de l'emploi et du travail
 
@@ -5945,7 +5774,6 @@ La réduction de 2 ETPT des emplois sous plafond correspond à l'application de 
 <!-- /sommaire -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION STRATÉGIQUE PLF 2020 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -5990,7 +5818,6 @@ Enfin, s’agissant de l’Outre-Mer, les moyens de fonctionnement et les crédi
 ### INDICATEUR Efficience de la fonction achat
 
 <!-- p. 183 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION STRATÉGIQUE Programme n° 155 183 -->
 
 ### INDICATEUR Respect des coûts et délais des grands projets
 
@@ -6001,7 +5828,6 @@ Enfin, s’agissant de l’Outre-Mer, les moyens de fonctionnement et les crédi
 ### INDICATEUR Notoriété des travaux d'études, statistiques, recherche et évaluation
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6037,7 +5863,6 @@ Les ministères sociaux mènent une politique volontariste, qui s’inscrit dans
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 185 -->
 
 Précisions méthodologiques
 
@@ -6086,7 +5911,6 @@ Précisions méthodologiques
 S
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Source des données : direction des ressources humaines (DRH) / sous-direction de la qualité de vie au travail / mission de la diversité et de l’égalité des chances
 
@@ -6121,7 +5945,6 @@ Les ministères sociaux se sont engagés depuis plusieurs années dans une strat
 Le premier axe de rationalisation est basé sur des réductions des surfaces occupées qui se traduisent par le regroupement des services ou par des renégociations des baux lorsque cela est possible. Cet effort est engagé depuis 2013.
 
 <!-- p. 187 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 187 -->
 
 Par ailleurs, les ministères sociaux sont actuellement engagés dans la démarche de renouvellement de leur schéma pluriannuel de stratégie immobilière (SPSI) d’administration centrale, qui vise à regrouper les agents sur deux sites domaniaux au lieu des quatre occupés actuellement. En accord avec le ministre de l’action et des comptes publics, le site de Malakoff (ex terrain de l’INSEE) a été retenu et les études sont engagées dans un objectif de livraison du nouvel immeuble en 2025. Les effets de cette relocalisation en termes de surface et de coût de fonctionnement seront visibles à partir de cette date.
 
@@ -6173,7 +5996,6 @@ Le numérateur comprend également les coûts internes de titre 2, calculés sur
 - d’un coût moyen agent par catégorie chargé hors CAS Pensions.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 Le dénominateur est établi à partir de l’inventaire des comptes nominatifs de messagerie.
 
@@ -6221,7 +6043,6 @@ La prévision actualisée du ratio SUN/poste de travail est conforme à la prév
 En effet, il est prévu de réduire le nombre de sites actuellement occupés par les différents services des ministères et de réduire le nombre de m² occupés en appliquant les nouveaux ratios plafond demandés par la DIE. Dans le même temps, le site de Duquesne qui a déjà fait l’objet d’une densification en 2013, sera à nouveau densifié. Ainsi le ratio d’occupation cible préconisé par la DIE pourrait, selon le calendrier de mise en œuvre du scénario retenu dans le SPSI, être atteint en 2025.
 
 <!-- p. 189 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 189 -->
 
 ### INDICATEUR Efficience de la fonction achat
 
@@ -6267,7 +6088,6 @@ Source des données :
 secrétariat général des ministères sociaux / DSI / BRHAF pour les SI. Tableau de bord des projets SI sensibles pour le gouvernement.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2020 -->
 
 secrétariat général des ministères sociaux / DFAS / SGI pour l’immobilier
 
@@ -6308,7 +6128,6 @@ Mode de calcul :    l’indicateur mesure, pour les publications faisant l’obj
 La programmation annuelle des publications récurrentes de la DARES est publiée sur son site Internet. Le nombre important de publications, des retards dans la disponibilité des données mobilisées ou bien le souci de diffuser certaines publications non récurrentes en lien avec l’actualité économique et sociale, peuvent conduire à ajuster les dates de publication par rapport au calendrier prévu. Cependant, la trajectoire d’amélioration de cet indicateur, confirmée depuis 2015 devrait se poursuivre à horizon 2020. Dans ce contexte, la prévision actualisée 2019 et la prévision 2020 restent quasi-inchangées.
 
 <!-- p. 191 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 155 191 -->
 
 ### INDICATEUR Notoriété des travaux d'études, statistiques, recherche et évaluation
 
@@ -6335,7 +6154,6 @@ Les prévisions s’appuient sur le développement et la valorisation d’action
 Dans ce contexte très évolutif, et en l’état actuel des données connues, il est proposé de confirmer en prévision l’objectif global 2019 pour envisager une amélioration de la notoriété en 2020.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6382,10 +6200,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 193 -->
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 ### 2019 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -6430,10 +6246,8 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 155 195 -->
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2020 -->
 
 <!-- tableau id=p196-t226 pages=196 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -6453,7 +6267,6 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 <!-- /tableau -->
 
 <!-- p. 197 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 197 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6493,7 +6306,6 @@ Dans ce contexte très évolutif, et en l’état actuel des données connues, i
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p198-t136 pages=198 -->
 - **Titre** : TRANSFERTS EN ETPT
@@ -6543,7 +6355,6 @@ a) la poursuite de l’effort de maîtrise des effectifs de l’Etat sur le qui
 - impact du schéma d’emplois 2020 sur 2020 : -154 ETPT b) du transfert sortant (-1 ETPT) décrit au paragraphe précédent.
 
 <!-- p. 199 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 199 -->
 
 Par ailleurs, les corrections techniques tiennent compte de la répartition des postes structurellement vacants et supprimés par amendement en LFR 2018 au titre de l'article 11 de la LPFP, ainsi que des effets de repyramidage liés à la poursuite du plan de requalification concernant les contrôleurs du travail (qui a conduit à diminuer les effectifs de B techniques, cf. mesures catégorielles infra).
 
@@ -6602,7 +6413,6 @@ Les entrées prévues en 2020 (hors promotions vers la catégorie d'emplois sup�
 La répartition présentée à ce stade entre l’administration centrale et les services déconcentrés est totalement indicative.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Elle a été calculée non pas à partir du PAP 2019, mais à partir du RAP 2018 pour être au plus près possible de la dernière réalité connue.
 
@@ -6643,7 +6453,6 @@ Nombre d'apprentis pour l'année scolaire 2019-2020 :  92
 L’indicateur 11669 du volet performance précise le ratio d'efficience de la gestion des ressources humaines du programme 155.
 
 <!-- p. 201 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 201 -->
 
 <!-- tableau id=p201-t161 pages=201 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -6681,7 +6490,6 @@ Socle Exécution 2019 retraitée 423,46 Prévision Exécution 2019 hors CAS Pens
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les mesures de restructurations (-0,4 M€) correspondent aux versements prévisionnels de l’indemnité de départ volontaire (IDV) et de la prime d'accompagnement de la réorganisation régionale de l'Etat (PARRE).
 
@@ -6734,7 +6542,6 @@ Les mesures catégorielles prévues en 2020 s’élèvent à 3,35 M€ hors CAS 
 - la mise en œuvre du protocole relatif aux parcours professionnels, aux carrières et aux rémunérations (PPCR) au titre de 2020, pour un coût estimé à 1,45 M€
 
 <!-- p. 203 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 203 -->
 
 - enfin une mesure indemnitaire d’un montant de 1,61M€ HCAS, destinée essentiellement à accroître la rémunération au mérite des agents.
 
@@ -6764,7 +6571,6 @@ Les crédits d’action sociale -hors titre 2- se composent de cinq postes :
 \5. Le poste Autres correspond majoritairement aux prestations d’action sociale liées à l’insertion professionnelle des agents handicapés.
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
 
@@ -6810,7 +6616,6 @@ L'évaluation des engagements non couverts par des paiements au 31 décembre 202
 L'essentiel de ces restes à payer concernerait les dépenses liées aux études, statistiques, évaluations et recherches et aux systèmes d'information.
 
 <!-- p. 205 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 205 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -6859,7 +6664,6 @@ Ces crédits permettent également, pour 2,8 M€, de rémunérer 60 agents cont
 L'action n°08 ne porte plus que les dépenses de fonctionnement courant de la collectivité de Wallis-et-Futuna ainsi que les frais de justice et la subvention à Expertise France. Elle inclut également les crédits Plan  d'investissement dans les compétences (PIC) mobilisés au titre d'actions de modernisation.
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 En effet, à compter du 1er janvier 2020, les dépenses de fonctionnement et d'immobilier des DIECCTE seront portées par le nouveau programme 354 "Administration territoriale de l'Etat" et ont donné lieu à un transfert au bénéfice de ce programme.
 
@@ -6898,7 +6702,6 @@ Les frais de contentieux et, de manière générale, les réparations civiles co
 Une contribution d’un montant de 194 389 € en AE et CP est prévue en 2020 en faveur de l’opérateur de coopération technique internationale Expertise France (projets « travail »).
 
 <!-- p. 207 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 207 -->
 
 <!-- tableau id=p207-t148 pages=207 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -6945,7 +6748,6 @@ La part des crédits mobilisables pour l'informatique statistique pilotés par l
 Le projet de suivi de l’insertion des apprentis et lycéens sortant de formation professionnelle, initié en 2019 et réalisé conjointement avec la Direction de l’évaluation, de la prospective et de la performance (DEPP) du ministère de l’éducation nationale se poursuit en 2020. Il bénéficie de financements provenant du Fonds de transformation de l’action publique (FTAP) et a vocation à être déployé jusqu’en 2021.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 <!-- tableau id=p208-t171 pages=208 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -6991,7 +6793,6 @@ En 2020, l'action n°10 n'est plus abondée suite au transfert en base des créd
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 209 -->
 
 L'action n°11 couvre les dépenses de communication se rapportant aux champs du travail, de l'emploi, de la formation professionnelle et du dialogue social.
 
@@ -7027,7 +6828,6 @@ Le programme 155 accompagne le déploiement du Plan d'investissement dans les co
 L'action n°11 contribue à hauteur de 3,64 M€ en AE et CP au financement des actions de communication liées au déploiement et à la mise en oeuvre du PIC.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 12 2,2%
 
@@ -7074,7 +6874,6 @@ Afin d’éclairer le débat économique et social et d’apporter un appui à l
 Il est prévu d’accorder une subvention pour charges de service public d’un montant de 914  141 € au Centre d’études et de recherches sur les qualifications (CEREQ). Des éléments de justification complémentaires figurent dans la partie « Opérateurs » du projet annuel de performances du programme 214 « Soutien de la politique de l’éducation nationale » de la mission « Enseignement scolaire ».
 
 <!-- p. 211 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 211 -->
 
 <!-- tableau id=p211-t148 pages=211 -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D'INVESTISSEMENT
@@ -7130,7 +6929,6 @@ La ventilation de ces crédits est décrite dans la partie « Emplois et dépens
 ### La formation : 1,06 M€ en AE et 0,88 M€ en CP
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 Les crédits de la formation continue sont destinés à financer l’offre ministérielle pilotée et organisée par le bureau de la formation (administration centrale et services territoriaux). Le budget de la formation couvre également les dépenses de formation mises en œuvre par les directions régionales au titre de leur plan régional de formation.
 
@@ -7172,7 +6970,6 @@ Constitués d'une partie des effectifs de la délégation générale à l'emploi
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 213 -->
 
 ### ACTION n° 15 12,5%
 
@@ -7211,7 +7008,6 @@ Constitués d'une partie des effectifs de la délégation générale à l'emploi
 Dans le cadre du plan d'investissement dans les compétences (PIC), 1 155 990 € sont destinés au recrutement temporaire de 15 emplois (dont 2 statisticiens) financés sur la durée du plan.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### ACTION n° 16 49,7%
 
@@ -7252,7 +7048,6 @@ Les effectifs de l'action n° 16 sont les plus nombreux. Ils participent à l'ac
 Les effectifs de l'action n°17 participent, en administration centrale (direction de l’animation de la recherche, des études et des statistiques – DARES) et dans les services en charge des études, des évaluations et des statistiques des services déconcentrés, aux activités de production et de mise à disposition d’informations statistiques sur l’emploi, le travail et la formation professionnelle, à la conduite et à la diffusion de travaux d’évaluation des politiques publiques de la mission et au développement de travaux de recherche et d’études. Leur nombre est estimé de façon indicative à 3% du plafond d'emplois autorisé pour 2020, soit 265 ETPT annuels.
 
 <!-- p. 215 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 215 -->
 
 <!-- tableau id=p215-t152 pages=215 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -7292,7 +7087,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 JUSTIFICATION AU PREMIER EURO PLF 2020 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -7330,7 +7124,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 (1) Emplois des opérateurs inclus dans le plafond d'emplois du ministère
 
 <!-- p. 217 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail JUSTIFICATION AU PREMIER EURO Programme n° 155 217 -->
 
 <!-- tableau id=p217-t139 pages=217 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -7350,7 +7143,6 @@ Constitués des agents chargés des fonctions d’état-major et de soutien des 
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Conception gestion et évaluation des politiques de l'emploi et du travail Programme n° 155 OPÉRATEURS PLF 2020 -->
 
 ## OPÉRATEURS
 
@@ -7382,7 +7174,6 @@ Il a été confié à l’INTEFP, par la loi n°2016-1088 du 8 août 2016, une n
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLF 2020 Conception gestion et évaluation des politiques de l'emploi et du travail OPÉRATEURS Programme n° 155 219 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

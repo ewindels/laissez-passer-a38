@@ -80,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: PLR 2006 TABLEAU D’ÉQUILIBRE Journaux officiels Budget annexe 7 -->
 
 ## TABLEAU D’ÉQUILIBRE
 
@@ -119,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 [^1]: 1 Résultat d’exploitation et dotation aux amortissements
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Journaux officiels Budget annexe RECETTES CONSTATÉES PLR 2006 -->
 
 ## RECETTES CONSTATÉES
 
@@ -167,7 +165,6 @@ Totaux recettes nettes y.c. FDC et ADP 171 181 902 161 863 686 -9 318 216 L’ex
 - La mise en place du budget annexe commun à la Direction des Journaux officiels et à la Documentation française conjuguée au déploiement d’une gestion de la relation clients, ont nécessité l’arrêt de la facturation et des encaissements la dernière semaine de décembre 2006. Tous ces éléments pris en considération, les annonces du BOAMP (Bulletin officiel des annonces des marchés publics) demeurent en progression de 2,3 millions d’euros sur la prévision 2006. Le BODACC (Bulletin officiel des annonces civiles et commerciales) suit une progression quasiment identique à + 2,4 millions d’euros.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2006 RECETTES CONSTATÉES Journaux officiels Budget annexe 9 -->
 
 Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces légales obligatoires) ne se sont pas réalisées, ceci est dû notamment au changement de mode de tarification dans le cadre et la saisie du nombre de lignes facturées (-50%) en lien avec le numérisation de cette publication. Les produits exceptionnels (7,7 millions d’euros) correspondent à 3,3 millions d’euros de produits ayant un caractère non renouvelable (remboursement de TVA de la SACI-JO notamment) et à 4,4 millions d’euros de produits courants dont l’imputation n’a pu être identifiée avant la clôture de l’exercice (produits d’annonces, frais de port…). Globalement la réalisation 2006 (161,8 millions d’euros) est en diminution de 8,7 millions d’euros sur les recettes estimées (170,5 millions d’euros).
 
@@ -203,7 +200,6 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Journaux officiels Budget annexe RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -242,7 +238,6 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2006 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Journaux officiels Budget annexe 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -258,7 +253,6 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Journaux officiels Budget annexe RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2006 -->
 
 ## PRÉSENTATION DES CRÉDITS CONSOMMÉS SELON LA NOMENCLATURE COMPTABLE
 
@@ -296,7 +290,6 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2006 Journaux officiels Programme n° 621 15 -->
 
 ## PROGRAMME 621
 
@@ -313,7 +306,6 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Journaux officiels Programme n° 621 RAPPORT ANNUEL DE PERFORMANCES PLR 2006 -->
 
 # BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -326,7 +318,6 @@ Les recettes supplémentaires escomptées pour le BALO (Bulletin des annonces l�
 Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis dans l’introduction du plan stratégique de la Direction des Journaux officiels pour cette année (Plan Horizon 2006) . En effet, 2006 a été le début de nouvelles transformations en profondeur de la Direction des Journaux officiels (DJO). Une étape essentielle de cet avenir a été franchie à partir de la mise en œuvre progressive mais déterminée des « chantiers de modernisation » issus de l’audit général conduit l’année précédente. Ces chantiers, qui concernent l’ensemble des services, devraient les doter en particulier d’outils de pilotage et de gestion sensiblement améliorés. Ils s’appuient aussi sur une politique de ressources humaines qui, tout en assurant les redéploiements et les mobilités indispensables, s’attacherait à définir pour chaque salarié les voies et moyens de son devenir. Le premier fait marquant de l’année 2006 est la poursuite de la numérisation. Des avancées importantes ont été établies dans ce domaine ; ainsi, l’édition du BALO a été entièrement numérisée en février 2006, permettant une baisse des tarifs sensible répondant aux souhaits des annonceurs et conforme à la volonté de diminution des coûts, objectif majeur pour la  DJO. Plus généralement, le taux moyen de saisie à la source a atteint 66,6% (alors qu’il était de 41% en 2004) et s’est accompagné d’une meilleure efficacité dans le traitement des annonces (3,5 jours en moyenne en 2006, contre 4 en 2004), d’une baisse des coûts de traitement de la page publiée (estimée à 7% entre 2005 et 2006) et d’une meilleure attractivité des sites Legifrance et Journal-officiel, dont le nombre de visiteurs uniques a connu un développement considérable (+50% entre 2004 et 2006 pour Legifrance), même si la satisfaction des visiteurs du site Journal-officiel a peu varié. La baisse du nombre des abonnements « papier », passés de 71 000 à 46 000 entre 2004 et 2006, est également révélatrice du succès de la diffusion de la norme et du droit par le canal informatique. Second fait à souligner : la collaboration accrue avec la Direction de la Documentation Française. La diffusion des publications est désormais assurée par le canal unique de la DDF, auprès de laquelle ont été mis à disposition des agents de la DJO, première étape avant d’autres évolutions déjà en marche : budget annexe commun (janvier 2007), agence comptable sans doute unifiée et organisation informatique commune. Enfin, des réformes structurelles et de gestion des personnels ont été engagées en 2006, dont les effets sont attendus sur le moyen terme : création d’un service « Budget, gestion économique et pilotage » dédié à la gestion budgétaire, mise en place de la polyaptitude pour certains personnels, signature fin 2006 de plans de départs anticipés à la DJO et à la SACI-JO et perspective de mutualisation entre certaines équipes de la DJO et de la SACI à court terme. L’ensemble a été soutenu par une politique d’investissements, notamment informatiques, très appuyée. Les coûts des services « transverses » restent en conséquence importants : 20% environ du total des charges. A ce souci d’alléger la charge budgétaire des contribuables  correspond, sur le plan de l’exécution budgétaire, un arrêt de la progression des dépenses (125 M€ de crédits de paiement consommés en fonctionnement en 2006 contre 136 M€  d’exécution budgétaire en fonctionnement pour 2005). De fortes économies de papier et de sous-traitance ont été réalisées en 2006 par rapport aux prévisions faites en loi de finances.  Une gestion des ressources humaines rigoureuse a garanti le respect du plafond d’emplois autorisé (574 ETPT prévus hors CDD, étudiants et apprentis, pour 565 réalisés). La suspension du principe de l’adhésion aux régimes AGIRC-ARRCO, compte tenu des plans de départs anticipés pour 2007/2012, a abouti en outre à la non réalisation d’une dépense de 9 M€ inscrite au PLF 2006. Les investissements se sont déroulés en  grande partie selon le planning prévu (9,3 M€ consommés sur les 12 M€ demandés) et ont porté essentiellement sur la modernisation informatique - dont l’évolution du système d’information comptable et budgétaire - et la mise à niveau des chaînes de production. Face à ces dépenses, les recettes, légèrement inférieures en encaissement (161 M€) aux prévisions 2006 (170 M€), même si les facturations émises restent conformes à celles-ci, ont permis de dégager un excédent budgétaire d’exploitation de 35 M€, qui après déduction du financement des investissements, aboutit à une hausse du fonds de roulement du budget annexe de 26 M€. C’est donc forte de cette réalisation répondant aux efforts déployés en 2006 que la DJO espère poursuivre en 2007 l’optimisation des moyens matériels et humains dont elle est responsable. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2006 RAPPORT ANNUEL DE PERFORMANCES Programme n° 621 Journaux officiels 17 -->
 
 ## OBJECTIF 1 : Recueillir, traiter et conserver à moindre coût et sans altération les données
 
@@ -345,7 +336,6 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 - INDICATEUR 3.1 : Coût global de soutien.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Journaux officiels Programme n° 621 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 # PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -390,7 +380,6 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 621 Journaux officiels 19 -->
 
 ## 2006 / PRÉSENTATION PAR ACTION DES CRÉDITS CONSOMMÉS
 
@@ -417,7 +406,6 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Journaux officiels Programme n° 621 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DES CRÉDITS SELON LA NOMENCLATURE COMPTABLE
 
@@ -449,7 +437,6 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2006 CRÉDITS DU PROGRAMME Programme n° 621 Journaux officiels 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -462,7 +449,6 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Journaux officiels Programme n° 621 CRÉDITS DU PROGRAMME PLR 2006 -->
 
 ## RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -475,7 +461,6 @@ Le bilan d’activité pour 2006 est globalement conforme aux objectifs définis
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2006 RAPPEL DE LA PRÉSENTATION DU PROGRAMME Programme n° 621 Journaux officiels 23 -->
 
 # RAPPEL DE LA PRÉSENTATION DU PROGRAMME
 
@@ -499,7 +484,6 @@ Action n°02 (35,54%)
 Action n°03 (20,89%)
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Journaux officiels Programme n° 621 RAPPEL DE LA PRÉSENTATION DU PROGRAMME PLR 2006 -->
 
 ## PRÉSENTATION DU PROGRAMME
 
@@ -512,7 +496,6 @@ ACTION n° 02 : Diffusion des données
 ACTION n° 03 : Soutien technique, administratif et commercial
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Journaux officiels 25 -->
 
 # OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -555,7 +538,6 @@ Commentaires techniques : La cible étant atteinte et même dépassée dès 2006
 Commentaires techniques : Cet indicateur permet de suivre le coût des textes édités (coûts complets des services éditoriaux, de pré-presse, de photocomposition et correction) rapporté à  la page publiée (support papier ou support électronique) faisant l’objet d’un traitement. Les réalisations sur 2004/2005/2006 font apparaître certains écarts par rapport aux estimations initiales pour 2006, effectuées début 2005 en l’absence de données analytiques précises. L’observation sur 3 années permet de cerner une diminution globale des coûts (50,7 M€ en 2004, 49,8 M€ en 2005 et 47,1 M€ estimés pour 2006) et un maintien du nombre de pages traitées entre 2004 et 2006, l’année 2005 étant au contraire marquée par une baisse. La baisse du coût par page se situe aux alentours de 7 % si l’on compare 2004 à 2006 (chiffres estimés au 15/04/2007). Si cet indicateur, maintenu en 2007, permet de mettre en évidence une baisse tendancielle des coûts par page, il ne prend toutefois pas en compte la complexité du traitement de certaines pages. C’est pourquoi, en s’appuyant sur 4 critères (volume, valeur ajoutée, modernisation et qualité de service), la DJO souhaite mettre en place pour 2008 un nouvel indicateur « coût moyen de la page traitée pondérée », mieux à même de traduire l’activité de production dans les équipes mutualisées DJO et SACI-JO.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Journaux officiels Programme n° 621 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2006 -->
 
 ## OBJECTIF n° 2 : Diffuser les données le plus largement possible en ayant recours aux vecteurs appropriés (du point de vue de l’usager et du contribuable)
 
@@ -603,7 +585,6 @@ Commentaires techniques : A partir de 2006 a été mis en place un accord de dif
 Commentaires techniques : Le suivi de cet indicateur à partir de 2007 ne semble plus adapté. Le support papier, bien que toujours présent, est en baisse progressive, tandis que l’audience du site journal-officiel.gouv.fr est en constante augmentation. A partir de 2007, les indicateurs retenus mesurent la pertinence et la qualité des outils de diffusion dématérialisée.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2006 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 621 Journaux officiels 27 -->
 
 <!-- tableau id=p027-t154 pages=27 -->
 - **Titre** : INDICATEUR 2.5 : coût de diffusion.
@@ -628,7 +609,6 @@ Objectif rattaché à l’action n° 03 : Soutien technique, administratif et co
 Commentaires techniques : Cet indicateur reprend l’ensemble des coûts des services transverses et des frais généraux. Une estimation à ce jour confirme la tendance à la baisse enregistrée depuis 2004 ; l’évaluation définitive devrait être établie dans le courant du mois de mai 2007.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Journaux officiels Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p028-t127 pages=28 -->
 - **Titre** : JUSTIFICATION AU PREMIER EURO
@@ -671,12 +651,10 @@ A fin 2006, les effectifs réalisés à la Direction des Journaux officiels s’
 a) éléments salariaux : Les augmentations générales pour les agents gérés sous la convention collective de la presse parisienne, se sont élevées à 1,6 % en 2006. L’année 2006 a été marquée par la création de la filière poly-aptitude au service des annonces officielles et surtout, par les effets des reclassements et avancements liés à la refonte de la grille des cadres administratifs.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 621 Journaux officiels 29 -->
 
 b) autres éléments financiers : Le principe de l’adhésion aux régimes de retraite AGIRC/ARRCO a été suspendu, compte-tenu de la mise en place d’un plan de départs anticipés à la retraite de 2007 à 2012 (DJO et SACI-JO). Les crédits de paiement de 9,3 M€ prévus à cet effet n’ont donc pas été consommés.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Journaux officiels Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT
@@ -708,7 +686,6 @@ b) autres éléments financiers : Le principe de l’adhésion aux régimes de r
 Les CP consommés en 2006 pour couvrir des engagements juridiques antérieurs à 2006 ne concernent que le titre 5, pour un montant de 8 265 634 €. Les principales opérations sont relatives à des projets informatiques : -2 582 052 € pour la nouvelle plate-forme de production éditoriale ; -1 653 081 € pour la refonte du système de production des bases de données juridiques implanté à la DJO et sur l’étude de la solution de diffusion du site internet Légifrance ; -835 188 € pour la gestion de la relation clients ; -767 655 € pour la comptabilité générale et budgétaire.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 621 Journaux officiels 31 -->
 
 ## JUSTIFICATION PAR ACTION
 
@@ -741,7 +718,6 @@ Les dépenses de fonctionnement  réalisées en 2006 sont de 47 millions en auto
 Les crédits d’équipement de cette action ont couvert, conformément à la prévision, le projet informatique NPPE (nouvelle plate-forme de production éditoriale) pour 3,3 millions d’euros en autorisations d’engagement auquel s’est ajouté un complément de 1,3 million d’euros  pour le projet Légifrance.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Journaux officiels Programme n° 621 JUSTIFICATION AU PREMIER EURO PLR 2006 -->
 
 <!-- tableau id=p032-t173 pages=32 -->
 - **Titre** : ACTION n° 02 : Diffusion des données
@@ -772,7 +748,6 @@ Les dépenses de fonctionnement 2006 pour l’action 2 « diffusion des données
 Les dépenses d’investissement  (482 959 € en AE et 2 538 343 € en CP) ont permis de financer l’acquisition de machines servant à la production ainsi que la rénovation de la rotative. La programmation des investissements destinés à la sécurisation de l’approvisionnement électrique a été décalée à 2007/2008 ce qui explique principalement les écarts entre la prévision et la réalisation 2006.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2006 JUSTIFICATION AU PREMIER EURO Programme n° 621 Journaux officiels 33 -->
 
 <!-- tableau id=p033-t173 pages=33 -->
 - **Titre** : ACTION n° 03 : Soutien technique, administratif et commercial

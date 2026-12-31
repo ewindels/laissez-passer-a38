@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Justice
 
@@ -140,7 +138,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ## BILAN DE LA DEUXIÈME ANNÉE DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -165,7 +162,6 @@ Pour lutter contre la récidive, la garde des sceaux, a souhaité mettre en plac
 Parallèlement, le ministère de la justice a mis en œuvre un programme immobilier d’urgence dès l’été 2012 tourné vers l’amélioration de la dignité des conditions de détention des personnes détenues et des conditions de travail des personnels. Des programmes d’urgence ont été lancés quand cela était nécessaire, par exemple aux Baumettes. Dans le même temps, un programme pluriannuel a été arrêté dès le mois de juin 2012 marqué par de grands projets de rénovation, la fermeture d’établissements vétustes et l’augmentation des crédits de rénovation des autres établissements.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 BILAN DE LA PROGRAMMATION PLURIANNUELLE Mission Justice 9 -->
 
 La ministre de la justice a également souhaité un chantier permettant de définir une organisation judiciaire plus simple, plus efficace permettant un meilleur service aux justiciables.
 
@@ -205,7 +201,6 @@ Le ministère a amplifié son programme de modernisation informatique. Le déplo
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Justice Mission BILAN DE LA PROGRAMMATION PLURIANNUELLE PLR 2012 -->
 
 ### OBJECTIF : Développer les aménagements de peine
 
@@ -231,7 +226,6 @@ Le ministère a amplifié son programme de modernisation informatique. Le déplo
 La maîtrise des délais de traitement des procédures civiles constitue un enjeu important pour une bonne administration de la Justice et répond à une préoccupation essentielle pour chaque requérant. Rendre des décisions de qualité dans des délais raisonnables constitue ainsi le premier objectif des juridictions civiles (indicateur 166-1.1 présenté ici). Il en va de même pour les juridictions pénales (indicateur 166-2.1). Le taux de réponse pénale traduit les efforts du ministère public pour répondre de manière systématique, dans le cadre du traitement en temps réel des procédures, à tout acte de délinquance (indicateur 166-3.1 présenté ici). Pour les actes les moins graves, le ministère public a recours à des alternatives aux poursuites (indicateur 166-3.2). Le développement des aménagements de peine constitue un objectif majeur de toute politique de prévention de la récidive et de réinsertion sociale (indicateur 107-3.1 présenté ici). La loi pénitentiaire tend notamment à faciliter le recours aux aménagements de peine en particulier au travers du placement sous surveillance électronique. La prise en charge des mineurs délinquants a une dimension éducative essentielle. Il s’agit en particulier pour les services de la protection judiciaire de la jeunesse de rendre possible l’intégration sociale de ces mineurs par l’insertion scolaire et professionnelle. L’efficacité de l’intervention éducative est mesurée ici (indicateur 182-1.3) au travers de la prévention de la réitération et de la récidive.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Justice 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -285,12 +279,10 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 (*) Répartition indicative par programme du plafond ministériel d’emplois
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Justice 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -364,10 +356,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Mission Justice 15 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -454,10 +444,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Justice Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLR 2012 -->
 
 <!-- p. 17 -->
-<!-- entete-page: PROGRAMME 166 -->
 
 # Justice judiciaire
 
@@ -477,7 +465,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /sommaire -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -502,7 +489,6 @@ La numérisation des procédures pénales a également connu un essor particulie
 La direction des services judiciaires a été sollicitée, pendant l’année 2012, sur les conséquences prévisibles de l’intégration dans notre ordre judiciaire de textes internationaux (juridiction unifiée du brevet, textes sur la traduction des principales pièces pénales à destination des prévenus étrangers…), de réformes rendues nécessaires par les décisions du Conseil constitutionnel (réforme pénale en matière maritime…).
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 166 Justice judiciaire 19 -->
 
 Par ailleurs, elle a assuré le suivi de la mise en œuvre ou de l’application de réformes comme l’hospitalisation d’office et les tutelles. La loi relative à la participation des citoyens au fonctionnement de la justice pénale a été expérimentée dans les deux cours d’appel pilotes (Toulouse et Dijon). ). Conformément à la méthode mise en œuvre par la garde des sceaux, cette expérimentation a été évaluée par une mission composée de deux avocats généraux. Cette mission a permis d’établir qu’en dépit de certains aspects positifs, la réforme des citoyens assesseurs a augmenté le coût de la justice et allongé les délais d’audiencement sans que l’image de celle-ci ne s’en trouve améliorée. Cette réforme a donc été abandonnée.
 
@@ -521,7 +507,6 @@ Par ailleurs, le dialogue de gestion annuel, organisé entre chacun des responsa
 Comme l’année précédente, les juridictions ont été invitées à se livrer préalablement, à partir de grilles fournies par la direction des services judiciaires, à un travail d’auto analyse confronté ensuite aux travaux d’analyse détaillée effectués par la cellule de contrôle de gestion de l’administration centrale. Cette démarche a permis des échanges riches sur tous les points entre les chefs de cour et la responsable du programme, en vue d’une allocation plus pertinente des moyens des juridictions, en particulier dans le domaine des ressources humaines. Il en ressort également que d’importants progrès ont été réalisés sur l’intégration de la culture de performance et l’appropriation des indicateurs statistiques. Elle a été rendue possible par la poursuite du développement de l’infocentre Pharos dont la dernière version, déployée en juillet 2012, a permis la mise à disposition de restitutions détaillées pour chaque type de juridiction (y compris les tribunaux d’instance et les conseils de prud’hommes) et l’intégration d’indicateurs de qualité des saisies, destinés à responsabiliser les juridictions dans leur rôle clé de fiabilisation de la chaîne statistique.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Justice judiciaire Programme n° 166 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 Malheureusement, le bilan 2012 ne traduit pas les améliorations attendues, car il reste fortement marqué, d’une part, par l’accroissement du contentieux lié à la crise économique dont le traitement judiciaire est lourd et complexe (notamment le contentieux du surendettement et le contentieux social), d’autre part, par l’irruption du contentieux de l’hospitalisation sous contrainte pour lequel les tribunaux de grande instance ont dû mettre en place, à moyens constants, des filières de traitement en urgence.
 
@@ -538,7 +523,6 @@ Les frais médicaux qui se sont élevés à près de 160 M€ en 2012, soit 36 %
 Cette réforme se traduit par un très fort surcoût comparé à une stricte application des tarifs du code de procédure pénale aux examens réalisés par les établissements de santé payés à l’acte (+37 M€). Par ailleurs, les examens non réalisés par les établissements de santé sont pris en charge sur les crédits frais de justice des cours d’appel.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 166 Justice judiciaire 21 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -587,7 +571,6 @@ Cette réforme se traduit par un très fort surcoût comparé à une stricte app
 ### INDICATEUR 5.1 Nombre d’utilisations de la visioconférence
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -648,7 +631,6 @@ Seule l’interprétation parallèle de l’évolution de la durée moyenne des 
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 23 -->
 
 Commentaires techniques
 
@@ -706,7 +688,6 @@ Mode de calcul : Il s’agit du nombre d’affaires faisant l’objet d’une ca
 Ne sont pas comptabilisées dans ce mode de calcul, dans l’ensemble des affaires pouvant faire l’objet d’une cassation, les décisions rendues par les juridictions du premier degré, en premier et dernier ressort. En effet, il n’existe pas à ce jour d’information centralisée concernant ces décisions prises par les juridictions du premier degré. Le nouveau mode de calcul a été appliqué rétroactivement aux valeurs des années antérieures afin d’obtenir une lecture homogène de l’indicateur.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 1.5 : Nombre d’affaires civiles traitées par magistrat du siège ou par conseiller rapporteur (en emplois équivalents temps plein travaillé)
 
@@ -762,7 +743,6 @@ Pour les tribunaux de grande instance et d’instance, les actes de greffe sont 
 Pour le dénominateur, il s’agit d’une exploitation des données issues de l’infocentre ressources humaines du ministère de la justice (IRHIS). Ce travail permet de déterminer, en ETPT, la part des personnels affectés, par type de juridiction, aux différentes actions.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 25 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -803,7 +783,6 @@ Les tribunaux d’instance sont soumis à la contrainte de renouveler l’ensemb
 On peut ainsi penser que ce délai devrait se stabiliser, voire s’améliorer, à l’issue de la période de renouvellement obligatoire des mesures de protection des majeurs antérieures à 2009.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### 5/ Conseils de prud’hommes
 
@@ -844,7 +823,6 @@ L’âge moyen du stock se dégrade encore, conséquence logique de son accroiss
 Il convient de rappeler que ces juridictions sont sensibles au contexte de crise économique et au poids des « séries » liées à des licenciements économiques collectifs. 2013 devrait voir la sortie des ‘séries’ entrées en 2010 mais l’âge moyen du stock ne pourra baisser légèrement que lorsque le contexte économique s’améliorera.
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 27 -->
 
 ### INDICATEUR 1.4 : Taux de cassation des affaires civiles
 
@@ -883,7 +861,6 @@ Les données relatives à ces tribunaux ne sont pas disponibles avant fin mai 20
 Les ETPT disponibles restant constants, le ratio diminue mécaniquement du fait de la baisse des arrêts de cassation rendus et plus généralement de la baisse des décisions rendues (qui intègrent les rejets, désistements, irrecevabilité) et ce, en raison des éléments déjà évoqués.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 #### 2/ Cours d’appel
 
@@ -942,7 +919,6 @@ Mode de calcul : Il s’agit du nombre de décisions pénales rejetées par le C
 Le taux de rejet correspond aux décisions dont le contenu fait obstacle à leur enregistrement par le Casier judiciaire national. Il peut s’agir d’erreur sur la forme (erreur sur l’état civil, fautes de frappes, ...) ou sur le fond (erreur sur la légalité de la peine, sur sa durée,...).
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 29 -->
 
 ### INDICATEUR 2.3 : Taux de cassation des affaires pénales
 
@@ -1009,7 +985,6 @@ Ce nouveau mode de calcul, élargissant l’assiette de l’activité des tribun
 Pour le dénominateur, les données sont issues de l’infocentre ressources humaines du ministère de la justice et des libertés (IRHIS).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -1044,7 +1019,6 @@ Par ailleurs, deux activités, qui ne sont pas prises en compte dans le ratio, c
 Comme les tribunaux de grande instance entrent maintenant dans une phase stabilisée en termes d’activité et d’outils métiers et vont pouvoir s’appuyer sur leurs nouvelles organisations, il semble possible d’envisager une nouvelle amélioration de leur efficience sur 2013.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 31 -->
 
 ### INDICATEUR 2.5 : Nombre d’affaires pénales traitées par magistrat du siège ou par conseiller rapporteur (en ETPT)
 
@@ -1092,7 +1066,6 @@ La mesure de l’indicateur est annuelle : une mesure évaluative est faite en j
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires techniques
 
@@ -1149,7 +1122,6 @@ Il convient à ce titre de rappeler que les taux sont calculés à partir des do
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 33 -->
 
 Commentaires techniques
 
@@ -1184,7 +1156,6 @@ Les chefs de juridiction, dans leurs contributions aux dialogues de gestion annu
 La mise en œuvre à l’initiative du ministère de la justice d’un document de politique transversale pour 2011 relatif aux mineurs a conduit à la création de sous-indicateurs spécifiques, notamment celui relatif aux taux d’alternatives aux poursuites. On note en 2012 un tassement du recours aux mesures alternatives, certains parquet ayant augmenté leur taux de poursuites, ces derniers affichant une hausse de +3 points à 38,5 % pour 35,5 % en 2011.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Justice judiciaire Programme n° 166 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 3.3 : Taux de mise à exécution
 
@@ -1225,7 +1196,6 @@ En 2012, à périmètre constant, les dépenses de frais de justice pénale sont
 Cette baisse globale, combinée à l’augmentation des affaires ayant reçu une réponse pénale (+6,5 %) permet une diminution du ratio.
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 166 Justice judiciaire 35 -->
 
 On se situe loin de la cible de 250 euros par affaires, dont il faut rappeler qu’elle a été fixée alors que le mode de comptage des affaires poursuivables était différent. Le déploiement de Cassiopée à partir de 2010 a ainsi fait passer le nombre d’affaires poursuivables d’environ 1,5 million d’affaires en 2009 à 1,3 million ensuite, sans que l’activité pénale des tribunaux de grande instance ait baissé dans les mêmes proportions. OBJECTIF n° 5 : Développer la communication électronique
 
@@ -1251,7 +1221,6 @@ Mode de calcul : Cet indicateur a pour objet de mesurer l’utilisation de ce no
 La progression globale du recours à la visioconférence est de 65 %. Dans les cours d’appel, elle atteint un peu moins de 24 % et le taux de visioconférence avec personne détenue se stabilise à 77 %. En ce qui concerne les tribunaux de grande instance, le recours à la visioconférence est en hausse de 82,7 %. Cette augmentation résulte pour l’essentiel de l’adoption de la visioconférence en matière de contentieux de l’hospitalisation sous contrainte, qui représente 24,4 % du total, soit 4 920 utilisations, et comme alternative à la présentation physique pour les gardes-à-vue (23,6 % des cas soit 4 760 utilisations). Elle ne concerne des détenus que dans environ 45 % des cas. Bien que l’économie attendue en temps de travail au bénéfice des cours et des tribunaux n’apparaisse pas substantielle, la visioconférence permet de diminuer les coûts de transfèrement des détenus, des personnes gardées-à-vue et des personnes hospitalisées au bénéfice de la direction de l’administration pénitentiaire, du ministère de l’intérieur et du ministère de la santé. De même, le recours à la visioconférence aux assises (environ 11 % des utilisations) pour l’audition des témoins ou des experts est de nature à faire diminuer les frais de justice criminelle.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1284,7 +1253,6 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 166 Justice judiciaire 37 -->
 
 <!-- tableau id=p037-t254 pages=37 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -1313,7 +1281,6 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1368,7 +1335,6 @@ La progression globale du recours à la visioconférence est de 65 %. Dans les c
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 166 Justice judiciaire 39 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -1391,7 +1357,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p040-t236 pages=40 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1432,7 +1397,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 166 Justice judiciaire 41 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1479,7 +1443,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Justice judiciaire Programme n° 166 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p042-t137 pages=42 -->
 - **Titre** : ARRÊTÉ DE REPORT DE CRÉDITS HORS FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -1534,7 +1497,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 166 Justice judiciaire 43 -->
 
 <!-- tableau id=p043-t137 pages=43 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -1545,7 +1507,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1596,7 +1557,6 @@ Entre le projet de loi de finances et la loi de finances initiale pour 2012, les
 - une minoration de 500 000 € portée sur la subvention pour charges de service public de l’opérateur École nationale de la magistrature ;
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 45 -->
 
 - une minoration de 9 500 000 € correspondant à l’ajustement de la programmation des crédits d’investissement au plus proche des besoins. Cette mesure tient compte des aléas de nature à retarder certaines opérations ;
 
@@ -1647,7 +1607,6 @@ Le décret de virement n°2012-1376 du 10 décembre 2012 est venu abonder la dot
 Le décret n°2012-1399 en date du 13 décembre 2012 portant virement de crédit est venu minorer les crédits relatifs aux investissements immobiliers en partenariat public-privé à hauteur de 4 000 000 € en autorisations d’engagement aux fins de financement du programme 101 « Accès au droit et à la justice ».
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ARRÊTÉ DE REPORT
 
@@ -1686,7 +1645,6 @@ Les fonds de concours recouvrés au titre de l’année 2012 se sont élevés à
 Les attributions de produit au titre de l’année 2012 se sont élevées à 3 344 626 € suite à l’annulation de 35 288 € au titre de rattachements en erreur sur le programme. La somme de 272 097 € en AE et 258 531 € en CP ont été mis à la disposition des BOP. Le solde de ces attributions de produit, soit  3 072 529 € en AE et 3 086 095 € en CP, a fait l’objet d’une demande de report sur l’exercice 2013 en raison de la date tardive de leur rattachement au programme, n’ayant pas permis une mise à disposition des BOP. Il s’agit, pour l’essentiel, d’une part des recettes issues de l’attribution de produits dont le bénéfice est réservé au tribunal mixte de commerce de Nouméa pour 668 209 €, et d’autre part du rattachement de la recette issue de l'affichage publicitaire sur les façades du palais de justice de Paris pour 2 261 575,44 €.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 47 -->
 
 ### RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
 
@@ -1752,7 +1710,6 @@ Aucune fongibilité asymétrique n’a été effectuée en 2012.
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En conclusion, suite aux différents mouvements budgétaires qui sont intervenus et qui sont retracés supra, le montant des crédits mis à disposition de la Direction des services judicaires s’est élevé pour l’exercice 2012 à :
 
@@ -1779,7 +1736,6 @@ La consommation des crédits de personnel s’établit à 2 046,7 M€.
 Les crédits consommés, tels que figurant dans le présent document, s’élèvent à 2 253 725 994 € en autorisations d’engagement et à 952 227 279 € en crédits de paiement. Toutefois, s’agissant des autorisations d’engagement, la consommation restituée par l’application budgétaire et comptable « Chorus » apparaît minorée de 13,9 M€ du fait de l’impact d’une mesure technique intervenant dans le cadre de la clôture des engagements juridiques des années antérieures devenus sans objet. Aussi, la consommation des crédits telle qu’elle résulte de l’exécution effectivement constatée s’établit à 2 267,6 M€ en autorisations d’engagement et 952,2 M€ en crédits de paiement, soit, rapportée à la dotation telle que décrite ci-avant, 88 % des autorisations d’engagement et 99 % des crédits de paiement.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 49 -->
 
 <!-- tableau id=p049-t160 pages=49 -->
 - **Titre** : Elle se décompose par brique de budgétisation, en crédits de paiement, comme suit :
@@ -1832,7 +1788,6 @@ Le poids respectif de chacun de ces regroupements dans le budget de fonctionneme
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 OP Entretien et fonctionnement des batiments 48%
 
@@ -1871,14 +1826,12 @@ Cette stabilité dans l’exécution des dépenses est corroborée par le double
 Chaque opération programmée a peu varié, notamment grâce à une compensation interne entre les opérations budgétaires (OB).
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 51 -->
 
 L’opération programmée « Entretien et fonctionnement des bâtiments » (164 M€) connaît une très légère augmentation de +0,3 %. Celle-ci résulte d’une hausse de 2,6 % des dépenses de structure (152 M€) compensée par la baisse de 22 % de l’entretien immobilier (12 M€). En effet, les responsables de budget opérationnel de programme ont été conduits à modérer certaines dépenses au profit d’autres postes de dépenses. Ainsi, en raison des difficultés rencontrées par ces responsables à substituer le recrutement d’effectifs retraités de l’administration pénitentiaire et de réservistes de la police nationale aux prestations des sociétés de gardiennage privées, les dépenses de gardiennage ont augmenté de +19 %. Cette hausse a généré un effet d’éviction sur les dépenses d’entretien immobilier qui connaissent un infléchissement sensible (-22 %). Les responsables mettent ainsi en œuvre des efforts de rationalisation afin de réaliser des économies concernant certaines dépenses, y compris les dépenses de structure. Cette démarche a permis, pour la deuxième année consécutive, de diminuer le poste « loyers et charges » qui représente 30 % des dépenses de structures de -1,3 % par rapport à 2011, grâce à la renégociation de certains baux. L’opération programmée « Fonction logistique » (120,9 M€), qui comprend les dépenses de fonctionnement et frais de véhicules, a quasiment doublé entre 2011 et 2012 (+89,9 %). Cependant, cette variation s’explique par la nouvelle imputation des dépenses d’affranchissement liées aux procédures juridictionnelles, désormais imputées en fonctionnement courant, comme indiqué supra. Hormis ce changement de périmètre, la variation n’est que de 1,3 %. Constituée essentiellement des « dépenses de fonctionnement », celles-ci évoluent peu (+2,6 M€), soit 1,2 %. Cette augmentation tient en grande partie à la revalorisation des tarifs postaux. Les frais de véhicules augmentent quant à eux de 4,5 %.Toutefois le faible poids de cette dépense (1 %) permet de limiter l’impact de cette augmentation (+0,07 M€). L’opération programmée « Fonction de pilotage », qui correspond aux dépenses relatives aux fonctions support, formation et informatisation des services (58,7 M€), connaît une augmentation de 1,4 % par rapport à 2011. Cette légère variation se caractérise par une hausse de 18,7 % des dépenses « formation » compensée par les baisses respectives des dépenses « fonctions support » (-6,3 %) et « informatisation des services » (-21,5 %). Pour ce qui est des dépenses de formation, leur évolution s’explique par un niveau de recrutement plus élevé qu’en 2011 qui a conduit les écoles, en particulier, à accueillir un nombre plus important de stagiaires en ce qui concerne l’ENG (+878 stagiaires en formation initiale), et d’auditeurs en ce qui concerne l’ENM (+88). En revanche, la baisse des dépenses relatives aux fonctions support et à l’informatisation des services est liée à l’amplification des efforts de rationalisation déjà évoqués supra tendant notamment à la réduction des dépenses de frais de déplacements administratifs (-8 %), d’achat de matériel et de logiciels (-29 %) ou encore de prestations de services informatiques (-14,6 %).
 
 Les évolutions des différentes dépenses du fonctionnement courant sont explicitées dans les rubriques « justification par action ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### AU TITRE DES FRAIS DE JUSTICE
 
@@ -1911,7 +1864,6 @@ Cette consommation est répartie par action comme suit :
 Les crédits imputés en titre 6 s’élèvent à 65 000 447 € en autorisations d’engagement et à 65 556 014 € en crédits de paiement, dont 53,9 M€ au titre de la réforme de la médecine légale.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 53 -->
 
 <!-- tableau id=p053-t143 pages=53 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -1956,7 +1908,6 @@ Il convient de noter que les dépenses hors plafond d’emploi telles que les in
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p054-t149 pages=54 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1994,7 +1945,6 @@ Le schéma d’emploi initial 2012 reposait sur la création nette de 282 emploi
 L’amélioration du ratio greffiers / magistrat était ainsi privilégié afin de renforcer l’efficience de la justice judiciaire.
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 55 -->
 
 Le schéma d’emploi réalisé est globalement conforme à celui inscrit au PAP 2012. Toutefois, on constate des écarts aux prévisions par catégorie d’emploi.
 
@@ -2038,7 +1988,6 @@ En intégrant ces transferts, le schéma d’emploi réalisé s’élève à +16
 Les effectifs de l’administration centrale sont en très légère baisse par rapport à la réalisation 2011, soit -4 ETPT. La catégorie « Opérateurs » correspond aux auditeurs de justice de l’ENM. La consommation constatée est en hausse de +88 ETPT par rapport à la réalisation 2011, correspondant à l’augmentation des recrutements sur concours de magistrats. La catégorie «Autres » correspond aux effectifs du casier judiciaire national. Les effectifs de ce service sont en baisse de -14 ETPT par rapport à la réalisation 2011.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p056-t135 pages=56 -->
 - **Titre** : RÉPARTITION DU PLAFOND D’EMPLOIS PAR ACTION
@@ -2083,7 +2032,6 @@ S’agissant de l’action 08 « Support à l’accès au droit et à la justice
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 57 -->
 
 S’agissant plus particulièrement des juges de proximité, une sous-consommation chronique des ETPT fléchés sur ces emplois a été constatée au cours de la gestion 2012, en raison d’une pratique en gestion de regroupement par période de deux à trois mois du paiement des vacations aux intéressés. Ce regroupement réduisait mécaniquement la consommation des ETPT dédiés à cette catégorie d’emploi, mais la masse salariale était intégralement consommée. Des instructions ont été données par le responsable de programme pour éviter en 2013 la persistance de ce déséquilibre.
 
@@ -2125,7 +2073,6 @@ Par ailleurs, n’ont pas été comptabilisés les agents permettant le fonction
 Au total, 170,87 ETP ont été inscrits au titre des personnels qui se consacrent aux conditions de travail.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En ce qui concerne les effectifs gérés, ceux-ci sont décomptés en effectifs physiques à la date du 31 décembre 2012. Seuls les effectifs décomptés au titre du plafond autorisé d’emplois ont été retenus. Cependant, ont été exclus de ce décompte, en application des règles transversales de présentation, les personnels faisant l’objet d’une gestion partagée avec une autre administration : agents détachés entrants ou sortants, agents mis à disposition entrants ou sortants. Il est précisé que les agents non titulaires décomptant du plafond autorisé d’emplois (juges de proximité, assistants de justice, agents contractuels dits vacataires) sont intégrés dans l’assiette des effectifs gérés.
 
@@ -2167,7 +2114,6 @@ La consommation des crédits s’est élevée à 2 046 665 244  €.
 En fin de gestion, l’excédent constaté de 4 955 012 € représente 0,24 % des crédits disponibles sur l’exercice 2012.
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 59 -->
 
 Le changement de périmètre entre 2011 et 2012 correspond aux transferts sortants internes au profit :
 
@@ -2212,7 +2158,6 @@ L’indemnité de garantie individuelle de pouvoir d’achat (GIPA) a été vers
 Par ailleurs, les mesures bas salaires ont représenté un coût de 1,10 M€.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p060-t135 pages=60 -->
 - **Titre** : PRINCIPALES MESURES CATÉGORIELLES
@@ -2264,7 +2209,6 @@ Le montant des cotisations versées par l’employeur à la Caisse nationale d�
 Le montant de la cotisation employeur au Fonds national d’aide au logement s’est élevé à 4,39 M€.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 61 -->
 
 <!-- tableau id=p061-t150 pages=61 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -2310,7 +2254,6 @@ Le contrat de partenariat public privé a été signé le 18 décembre 2012. Dan
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### CONTRAT DE PARTENARIAT / CONSTRUCTION DU FUTUR PALAIS DE JUSTICE DE PARIS
 
@@ -2353,7 +2296,6 @@ La construction du futur palais de justice de Paris répond, d’une part, à l�
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 63 -->
 
 Les précisions suivantes doivent être apportées s’agissant du périmètre pris en considération :
 
@@ -2388,14 +2330,12 @@ et d’extension lourde ainsi que les travaux liés au Grenelle de l’environne
 Il est précisé que la direction des services judiciaires et la sous-direction de l’immobilier du secrétariat général ont engagé une démarche de fiabilisation des données patrimoniales.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 De manière générale, il convient de souligner que l’indicateur SUB / postes de travail est peu significatif pour les bâtiments judiciaires. En effet, la SUB comprend les espaces judiciaires ouverts au public (salles des pas perdus, salles d’audience) et les espaces spécifiques tels que les dépôts, l’attente gardée, les salles d’archives et des services techniques. Ainsi, la comparaison à une cible relative aux surfaces tertiaires est inopérante. En ce qui concerne le coût de l’entretien courant, comme pour 2011, près de 45 % de ces dépenses sont relatives au nettoyage des structures judiciaires. Au regard de la diminution de 0,9 M€ du coût de l’entretien courant par rapport au RAP 2011, on constate une baisse du ratio entretien courant / SUB de 2,5 %, et ce d’autant que la surface SUB augmente de 18 225 m2 explicité supra. Cette baisse porte notamment sur les dépenses d’entretien liées aux terrains ainsi qu’aux bâtiments, les autres dépenses d’entretien relatives notamment au nettoyage, au matériel de chauffage et de climatisation, aux ascenseurs et au matériel de sécurité incendie sont quant à elles stables.
 
 Au regard de la prévision en PAP 2012, la baisse est encore plus marquée (-1,1 M€) traduisant le fait, qu’au-delà des efforts de rationalisation de la dépense en la matière, il y a un impact de la contrainte budgétaire pesant sur le programme sur ce type de dépense plus facilement reportable que d’autres. Les dépenses relatives à l’entretien lourd traduisent l’effort réalisé afin d’assurer la pérennité du patrimoine. Ces dépenses intègrent, outre l’entretien normal des bâtiments, des opérations de mise en accessibilité et de mise aux normes auxquelles est soumis le patrimoine judiciaire. En 2012, les crédits consommés s’élèvent à 46 M€ en AE et 32 M€ en CP. Ces montants sont inférieurs aux prévisions inscrites au PAP 2012 (48,9 M€ en AE et 46,2 M€ en CP) mais également à la réalisation en RAP 2011 (48,1 M€ en AE et 41,9 M€ en CP) particulièrement en CP en raison de la réduction de la ressource disponible (transfert au bénéfice des autres BOP du programme 166). Cette diminution, corrélée avec l’augmentation de la SUB du parc domanial, a entraîné la baisse du ratio entretien lourd/SUB du parc domanial. Ainsi, en CP, ce ratio recule de près de 6 points par rapport au RAP 2011 (18,7 au lieu de 24,6). S’agissant des travaux structurants, l’augmentation substantielle des montants (ils étaient de 68 M€ en AE et 30,5 M€ en CP en 2011) traduit la poursuite de l’effort d’adaptation du patrimoine judiciaire (360,2 M€ en AE et 115,9 M€ en CP). Ces chiffres sont hors engagement en 2012 au titre des PPP, qui font l’objet de développements par ailleurs dans le présent RAP, et qui ne commenceront à être couverts en CP qu’en 2015. En 2012, la totalité des autorisations d’engagement dédiées aux opérations confiées à l’APIJ a été engagée. Ces opérations (réhabilitations lourdes, acquisitions et constructions neuves) ont mobilisé 320,9 M€ en AE et 77,7 M€ en CP. Cela concerne notamment les opérations sur les sites de Poitiers (redéploiement des juridictions sur le site des feuillants), de Strasbourg (réhabilitation/reconstruction du Palais de justice), de Béziers (construction d’un nouveau Palais de Justice). Enfin, pour les opérations conduites en déconcentré par les départements immobiliers, les crédits dédiés aux opérations de constructions neuves et de restructurations lourdes ainsi que ceux relevant de la réforme de carte judiciaire s’élèvent à 39,3 M€ en AE et 36,9 M€ en CP. En outre, 1,3 M€ de CP ont été délégués au bénéfice de l’établissement public pour le Palais de justice de Paris dans le cadre des opérations accessoires au contrat de PPP pour le futur Palais de justice de Paris.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 65 -->
 
 <!-- tableau id=p065-t170 pages=65 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -2431,7 +2371,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -2457,7 +2396,6 @@ S’agissant des opérations d’investissement, elles représentent 25,5 % du t
 - 50 % sont payés dans les années suivantes.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 67 -->
 
 ### Répartition de la consommation des frais de justice par millésime de prescription
 
@@ -2517,7 +2455,6 @@ Le montant des engagements juridiques en cours non couverts par des crédits de 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Concernant le fonctionnement courant
 
@@ -2566,7 +2503,6 @@ Il convient de préciser qu’il ne s’agit ici que des restes à payer « budg
 Le montant des charges à payer présente une légère hausse par rapport à 2011 (107 M€). À périmètre constant, en réintégrant la part des charges à payer d’affranchissement, qui depuis 2012 ne sont plus comprises dans les dépenses de frais de justice (7,8 M€), le montant réel des charges à payer s’établit à 117,5 M€, soit une croissance de plus de 10 %. Ce résultat traduit la baisse du niveau l’exécution des crédits de frais de justice en 2012 par rapport à 2011.
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 69 -->
 
 Compte tenu des particularités propres au circuit de paiement des frais de justice, l’échéancier suivant peut être envisagé :
 
@@ -2595,7 +2531,6 @@ Ces opérations concernent d’une part la construction du nouveau palais de jus
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2648,7 +2583,6 @@ Les dépenses de fonctionnement courant contribuant à l’action n°01 sont imp
 Il convient toutefois de noter que des dépenses de fonctionnement courant à hauteur de 14 917 € ont été imputées par erreur sur cette action par les cours d’appel, erreur qui n’a pu être corrigée.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 71 -->
 
 ### FRAIS DE JUSTICE EN MATIÈRE CIVILE, COMMERCIALE ET PRUD’HOMALE
 
@@ -2693,7 +2627,6 @@ La dépense est passée de 4,66 M€ en 2011 à 4,67 M€ en 2012 (+0,2 %).
 Cette stabilisation après les baisses constatées est le résultat de la tarification de l’enquête sociale et de la forfaitisation des frais de déplacement (décret n° 2009-285 du 12 mars 2009 modifié par décret n° 2011-54 du 13 janvier 2011).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p072-t163 pages=72 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -2746,7 +2679,6 @@ Ont contribué à cette action 3 421 ETPT de magistrats et 6 599 ETPT de fonctio
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 73 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2787,7 +2719,6 @@ L’analyse de l’évolution de ce poste de dépense nécessite la reconstituti
 Les frais médicaux constituent le premier poste de dépense de frais de justice pénale. Ainsi reconstituée, la dépense est passée de 149,7 M€ en 2011 à 159,3 M€ en 2012 (+6,4 %).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 L’augmentation des versements aux établissements de santé s’explique par la mise en œuvre du dispositif dès le 1er janvier 2012 et non au 15 janvier comme en 2011, mais également par la création de 15 équipes mobiles destinées à la prise en charge des examens de garde à vue. Il faut souligner que cette réforme se traduit sur le programme 166 par un surcoût de près de 37 M€ par rapport à une prise en charge à l’acte sur frais de justice des examens effectués dans les établissements de santé appartenant au schéma mis en place par la réforme de la médecine légale.
 
@@ -2832,7 +2763,6 @@ Les frais de réquisitions aux OCE correspondent aux frais de production et de f
 Ces frais sont particulièrement importants en matière de téléphonie mobile. Ils sont en augmentation dans le domaine des échanges internet.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 75 -->
 
 Avant 2005, la très forte progression des frais de justice était due avant tout à cette catégorie de dépense.  Entre 2006 et 2009, ces frais ont connu une tendance à la baisse en raison des efforts importants déployés en vue de la maîtrise des coûts. La dépense était repartie à la hausse à partir de 2010. Elle était passée de 35,6 M€ en 2010 à 36,7 M€ en 2011 hors transactions, (68,2 M€ avec transactions), soit une progression de +3,09 %.
 
@@ -2863,7 +2793,6 @@ Ils ont diminué de 2,2 % entre 2011 (13,5 M€) et 2012 (13,2 M€).
 Cette évolution est à mettre en perspective avec l’augmentation des stocks d’états de frais en instance de règlement, signalée par la chambre nationale des huissiers de justice.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -2915,7 +2844,6 @@ Cette action regroupe les affaires, civiles et pénales, qui donnent lieu à un 
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 77 -->
 
 12 374 € en crédits de paiement ont été imputés sur l’action 3 au titre des dépenses de fonctionnement de la Cour de cassation.
 
@@ -2961,7 +2889,6 @@ Le CJN a bénéficié de 3 ETPT de magistrats et 228 ETPT de fonctionnaires et a
 129 ETPT étaient dédiés à la saisie et 54 ETPT sont intervenus dans l’envoi des bulletins. Ainsi, par agent, 8 956 décisions ont été enregistrées et 31 421 demandes de bulletins traitées.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p078-t143 pages=78 -->
 - **Titre** : Ventilation des effectifs par catégorie d’emplois :
@@ -3009,7 +2936,6 @@ La masse salariale consommée au titre de cette action est supérieure de 2,79 %
 Cette action a bénéficié de 558 ETPT magistrats, dont les chefs de cour et les secrétaires généraux pour la totalité de leur activité. D’autres magistrats, dont notamment les chefs de juridictions et les magistrats délégués à l’équipement, sont rattachés à l’action « Soutien » à hauteur de leur concours à celle-ci.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 79 -->
 
 Les effectifs de fonctionnaires et d’agents contractuels affectés à cette action ont représenté 5 256 ETPT. Certaines fonctions sont rattachées intégralement à l’action « Soutien », en particulier celles regroupées au service administratif régional de la Cour d’appel, dans les pôles Chorus ou les cellules de gestion d’arrondissement judiciaire, et celles de chef de greffe. D’autres fonctions sont comptabilisées à hauteur de leur concours à l’action, telles que les fonctions de régisseur.
 
@@ -3060,7 +2986,6 @@ Les crédits de fonctionnement consommés au titre de cette action s’élèvent
 Préalablement, il est rappelé que l’année 2012 est marquée par un changement de périmètre. Les dépenses de frais postaux liés aux procédures judiciaires, auparavant imputées sur les crédits de frais de justice, sont depuis le 1er janvier 2012 traitées en crédits de fonctionnement courant sur la fonction logistique, au titre des dépenses d’affranchissement. Ce changement de périmètre explique les fortes variations constatées entre 2011 et 2012 sur l’action 6.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Par rapport à la consommation de 2011, les dépenses de fonctionnement courant se sont accrues de 27 %. Cette hausse s’explique par le changement de périmètre évoqué supra. A périmètre constant, la variation entre 2011 et 2012 n’est que de +2 %. Les dépenses « entretien et fonctionnement des bâtiments » qui correspondent aux dépenses de structure et d’entretien immobilier (164 M€) représentent près de 51,9 % des dépenses de fonctionnement courant. Ce poste connaît une hausse de 5 % par rapport à 2011. Cette hausse s’explique par la hausse de deux charges représentant une part prépondérante au sein cette dépense :
 
@@ -3071,7 +2996,6 @@ Par rapport à la consommation de 2011, les dépenses de fonctionnement courant 
 Pour la fonction support, la dépense est en hausse de 14 % du fait de l’évolution des frais de stage qui passent de 1,9 M€ en 2011à 5,2 M€ en 2012, soit une augmentation de +174 %. Celle-ci est liée à l’augmentation déjà évoquée du nombre de stagiaires accueillis notamment par l’ENG et dont les frais sont désormais imputés sur l’action 6.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 81 -->
 
 S’agissant de la formation, la dépense est en hausse de 74 % en raison notamment de l’augmentation des dépenses de formation initiale prises en charge par les BOP des cours d’appel (91 185€ en 2012).
 
@@ -3098,7 +3022,6 @@ Il convient de rappeler que la direction des services judiciaires a passé, depu
 Il s’agit de marchés aux fins d’alimentation du FNAEG, les marchés « traces » concernant la délinquance de masse.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Ces mises en concurrence ont permis d’obtenir une réduction significative du coût unitaire des analyses, qu’il s’agisse du coût des analyses « individus » (67 € HT en 2005, 23 € HT en 2007, 17 € HT en 2008 et 2009) ou de celui des analyses « traces » (92 € HT en 2009, , au lieu du coût moyen hors marché de 265 € HT, moins de 74 € HT en moyenne dans le cadre du marché alloti 2011). Indemnisations de la détention provisoire
 
@@ -3132,7 +3055,6 @@ S’agissant de la dépense en crédits de paiement, 140,9 M€ ont été consom
 Les crédits consommés sur cette action au titre des dépenses d’investissement immobilières s’élèvent à 1,2 M€ en autorisations d’engagement et 1,9 M€ en crédits de paiement. Il s’agit d’une part, de la réalisation de travaux d’entretien en deçà du seuil de 60 000 €, et, d’autre part, d’immobilisations mobilières (renouvellement du parc de véhicules et gros matériel de reproduction essentiellement).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 83 -->
 
 <!-- tableau id=p083-t150 pages=83 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -3180,7 +3102,6 @@ La circulaire interministérielle JUSD1221959C du 25 avril 2012 instaure, en con
 - dans 7 structures, les effectifs médicaux de l’UMJ et l’IML sont mutualisés.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Cette circulaire prévoit en outre que des prestations médico-légales supplémentaires telles que les examens liés à la route (examens cliniques et prélèvements biologiques), les levées de corps ou les examens externes de corps puissent être confiées aux IML et/ou UMJ, dans le cadre du financement forfaitaire. Le nouveau schéma directeur maintient le « réseau de proximité », dont la prise en charge est toujours assumée par les frais de justice, hors financement forfaitaire. Les transferts aux collectivités territoriales (2 M€ en AE=CP) correspondent au montant versé par le ministère de la justice au département du Calvados au titre sa participation financière à la restauration de l’aile du palais de justice de Lisieux incendiée en mars 2000. ACTION n° 07 : Formation
 
@@ -3210,7 +3131,6 @@ Ont contribué à cette action 441 ETPT de magistrats et 1 156 ETPT de fonctionn
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 85 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -3234,7 +3154,6 @@ Au total, les dépenses de fonctionnement imputées sur l’action 07 se sont é
 Les dépenses de l’École nationale des greffes se sont élevées en 2012 à 1,3 M€ en AE et en CP. À cet égard, il convient de préciser que les dépenses de fonctionnement courant de l’ENG, hors formation, s’exécutent désormais sur l’action 6 « Soutien », conformément à la nouvelle architecture budgétaire Chorus. Seules subsistent sur l’action 7 « Formation » les dépenses de formation et de frais de déplacement liées à la formation stricto sensu (frais occasionnés par les déplacements effectués par les maitres de conférence, les formateurs en informatique, les intervenants extérieurs). Ainsi, certaines dépenses rattachées à l’action 6 ont été imputées à tort sur l’action 7 générant des erreurs d’imputation pour un montant de 0,2 M€.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Justice judiciaire Programme n° 166 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, les dépenses de formation de l’ENG s’établissent in fine à 1,1 M€ en AE et en CP. Elles se répartissent comme suit :
 
@@ -3247,7 +3166,6 @@ Les dépenses de formation dispensées par les cours d’appel se sont élevées
 - Formation initiale : 16 460 € en AE et 18 710 € en CP - Formation continue : 931 248 € en AE et 954 208 € en CP - Formation informatique : 249 386 € en AE et 241 100 € en CP - Frais de déplacement formation : 1 808 143 € en AE et 1 767 682 € en CP
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 166 Justice judiciaire 87 -->
 
 <!-- tableau id=p087-t147 pages=87 -->
 - **Titre** : ACTION n° 08 : Support à l’accès au droit et à la justice
@@ -3275,7 +3193,6 @@ La masse salariale consommée sur cette action s’élève à 25,9 M€, soit un
 <!-- /tableau -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -3317,7 +3234,6 @@ Les subventions versées à l’École nationale de la magistrature s’élèven
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation La consommation d’ETPT est stable et s’établit à 174,5 en 2012. Il est à noter que l’ENM a été autorisée à dépasser son PAE de 2 ETPT de magistrats afin de renforcer les effectifs de la formation initiale suite à l’augmentation du nombre de recrutements d’auditeurs de justice.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 166 Justice judiciaire 89 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3342,7 +3258,6 @@ Dans le même temps, l’ENM poursuit ses efforts concernant l’infrastructure 
 Enfin, la mise en œuvre d’indicateurs de performance sans cesse actualisés et l’utilisation permanente des ressources de son contrôle de gestion témoignent de la volonté d’évaluer en permanence la qualité du fonctionnement de l’établissement et d’en optimiser la gestion.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p090-t159 pages=90 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -3392,7 +3307,6 @@ La différence de 3,19 millions d’euros constatée entre le montant voté en L
 (1) soumis à l’approbation du conseil d’administration Le montant de la subvention pour charges de service public prévu en LFI a été ajusté au nouveau périmètre du budget de dépenses de l’École nationale de la magistrature qui ne comprend plus la rémunération des auditeurs de justice depuis 2009.
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 166 Justice judiciaire 91 -->
 
 Le montant total des dépenses, investissement compris, pour l’exercice 2012 s’est élevé à 29,1 M€ et se décompose de la façon suivante :
 
@@ -3417,7 +3331,6 @@ Dans un souci d’optimisation de ses ressources, l’École nationale de la mag
 Au final, l’exécution 2012 fait apparaître un résultat déficitaire de 1,71 M€, contre 2,12 M€ en 2011, qui a lui-même généré, compte tenu des investissements réalisés, un prélèvement sur le fonds de roulement de l’École de 4 M€, ramenant celui-ci à 5,43 M€. Le niveau actuel du fond de roulement représente 2,5 mois de dépenses de fonctionnement.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2012 -->
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -3468,7 +3381,6 @@ L’action couvre l’ensemble des moyens humains et budgétaires permettant d�
 Les moyens humains se composent de l’ensemble des personnels des services « études », « stages », du département des langues de l’ENM pour son activité dédiée à la formation des auditeurs, des directeurs de centre de stage, des intervenants, des magistrats enseignants associés, ainsi que les étudiants en droit exerçant des fonctions d’assistant pédagogique rémunérés par l’ENM. Les coordonnateurs régionaux de formation, pour la part consacrée à la validation des compétences des auditeurs, font également partie de ces moyens.
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 166 Justice judiciaire 93 -->
 
 La masse salariale comprend les salaires des personnels magistrats et non magistrats ainsi que les vacations versées aux intervenants, aux magistrats enseignants associés et les indemnités des directeurs de centres de stage. L’écart constaté entre la prévision et la réalisation en charges de personnel correspond principalement à une sous-évaluation des crédits de vacations aux intervenants (+198 000 €), aux étudiants en droit (+70 000 €) et des bourses versées aux personnes bénéficiant d’une intégration directe (+169 000 €).
 
@@ -3503,7 +3415,6 @@ Les dépenses de fonctionnement comprennent les frais liés aux sessions de form
 Une réduction des crédits de fonctionnement (-88 000 €) a été décidée en cours de gestion. Les dépenses d’activité et de structure ventilées sur cette action avaient été inscrites initialement au budget prévisionnel de l’action « soutien » (+34 000 €). Leur ventilation en fin d’exercice contribue à expliquer l’écart entre la prévision et la réalisation. Il résulte également d’une augmentation des dépenses sur conventions de formation (+12 000 €).
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Justice judiciaire Programme n° 166 OPÉRATEURS PLR 2012 -->
 
 Action n°6
 
@@ -3534,7 +3445,6 @@ En investissement, au cours de l’année 2012, les crédits d’investissement 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. La consommation d’ETPT est stable et s’établit à 174,5 en 2012. Il est à noter que l’ENM a été autorisée à dépasser son PAE de 2 ETPT de magistrats afin de renforcer les effectifs de la formation initiale suite à l’augmentation du nombre de recrutements d’auditeurs de justice. Les autres emplois en fonction dans l'opérateur correspondent aux auditeurs de justice, dont la consommation est depuis 2010 imputée sur le plafond d'autorisation d'emplois du programme 166 « Justice judiciaire ». La consommation constatée en 2012 est en hausse de +88 ETPT par rapport à la réalisation 2011, correspondant à l’augmentation des recrutements sur concours de magistrats. Toutefois, les recrutements n'ont pas été réalisés à hauteur du schéma initial (-70 ETPT).
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 166 Justice judiciaire 95 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3595,7 +3505,6 @@ DES RESSOURCES HUMAINES
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p096-t157 pages=96 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -3646,7 +3555,6 @@ Les crédits de titre 2 correspondent au coût des personnels de services judici
 Les crédits de titre 3 correspondent, d’une part, aux crédits de fonctionnement courant des juridictions, lesquels sont exclusivement rattachés à l’action « Soutien » en raison de la difficulté à les répartir entre les actions de politique publique et, d’autre part, à des crédits de frais de justice non directement rattachables aux actions civile et pénale. Par ailleurs, les dépenses de fonctionnement courant de la Cour de cassation et de l’École nationale des greffes, hors formation, autrefois rattachées respectivement à l’action « Cassation » et à l’action « Formation » s’exécutent désormais sur l’action « Soutien », conformément à la nouvelle architecture budgétaire Chorus.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 166 Justice judiciaire 97 -->
 
 Les crédits de titre 5 concernent le financement d’opérations d’investissement sur des bâtiments judiciaires sans que celles-ci puissent être considérées comme étant réalisées au bénéfice d’une seule activité.
 
@@ -3681,7 +3589,6 @@ L’exécution 2012 permet globalement de justifier cette structuration. Les act
 L’exécution 2012 conforte par ailleurs la pondération constatée en 2011 entre ces deux actions de politique publique, soit, respectivement, 45,9 % et 50,4 % des crédits consommés du programme. Ainsi, la pertinence de cette ventilation des crédits tend à être corroborée plus étroitement par les résultats de l’exécution budgétaire des services judiciaires.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLR 2012 -->
 
 Entre 2011 et 2012, la consommation des crédits affectés à ces actions présente une augmentation de 4 % pour l’action « Traitement et jugement des contentieux civils » et de 2,9 % pour l’action « Conduite de la politique pénale et jugement des affaires pénales ». Les éléments permettant d’expliquer ce résultat ont été précisés dans la partie du rapport annuel de performances relative à la justification au premier euro.
 
@@ -3726,7 +3633,6 @@ Crédits de soutien ventilés sur le programme 101 « Accès au droit et à la j
 Le programme « Justice judiciaire » contribue au fonctionnement des services de ce programme, à hauteur de 27 789 842 €, par la prise en charge du personnel affecté sur l’action 8 « Support à l’accès au droit et à la justice » et par le financement des dépenses de fonctionnement courant nécessaires à l’activité des bureaux d’aide juridictionnelle et des centres départementaux d’accès au droit installés dans les locaux des juridictions.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 166 Justice judiciaire 99 -->
 
 Ainsi, les crédits de titre 2 inscrits directement à l’action 8 « Support à l'accès au droit et à la justice » du programme « Justice Judiciaire », soit 25 963 065 €, font l’objet d’un déversement intégral, en analyse des coûts, sur les 4 actions du programme « Accès au droit et à la justice » dans la mesure où ils permettent exclusivement les rémunérations d’agents concourant à la mise en œuvre de la politique de ce programme.
 
@@ -3775,7 +3681,6 @@ Ces crédits font l’objet d’une ventilation sur les actions « Traitement et
 Le poids de chaque action de politique publique demeure globalement constant après la ventilation externe en prévision 2012 comme en exécution 2011 et 2012.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLR 2012 -->
 
 ### SOMMES VENTILÉES VERS ET EN PROVENANCE D’AUTRES PROGRAMMES
 
@@ -3806,7 +3711,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 <!-- /tableau -->
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 166 Justice judiciaire 101 -->
 
 <!-- tableau id=p101-t113 pages=101 -->
 |  |  |
@@ -3839,7 +3743,6 @@ Concernant les charges d’investissement, celles-ci sont en nette augmentation 
 Concernant les charges de fonctionnement courant, l’évolution de +9,3 M€ résulte principalement du changement d’imputation budgétaire des frais postaux relevant jusqu’en 2011 des frais de justice, comme explicité supra. Malgré ce nouveau périmètre budgétaire, il est par ailleurs relevé une augmentation des charges à payer en matière de frais de justice, soit 2,5 M€.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Justice judiciaire Programme n° 166 ANALYSE DES COÛTS PLR 2012 -->
 
 Pour mémoire, la migration sous Chorus des services judiciaires au 1er janvier 2011 avait entraîné un ralentissement de l’exécution des dépenses « autres titres ». Ce retard de traitement des dépenses n’avait été que partiellement couvert en fin de gestion. Le rythme de paiement 2012 étant désormais acquis, des abondements en cours de gestion 2012 de la dotation des budgets opérationnels de programme destinés à la couverture des dépenses de « hors titre 2 » auraient permis de constater une baisse du volume de ces charges à payer.
 
@@ -3854,7 +3757,6 @@ Entre 2011 et 2012, l’exécution en coûts complets est en légère diminution
 À cet égard, les mêmes tendances à la baisse soulevées dans le cadre de l’analyse des dépenses complètes sont constatées au titre des coûts complets.
 
 <!-- p. 103 -->
-<!-- entete-page: PROGRAMME 107 -->
 
 # Administration pénitentiaire
 
@@ -3874,7 +3776,6 @@ Entre 2011 et 2012, l’exécution en coûts complets est en légère diminution
 <!-- /sommaire -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -3891,7 +3792,6 @@ La loi pénitentiaire n° 2009-1436 du 24 novembre 2009 a fixé les missions du 
 Le nombre de personnes détenues écrouées était de 66 572 au 1er janvier 2013, soit une hausse de 1,76 % par rapport au 1er janvier 2012. Le taux d’occupation était de 116,81 % au 1er janvier 2013. La population mensuelle moyenne a été en 2012 de 66 661 personnes détenues, soit presque 3 000 personnes de plus par rapport à 2011. La population détenue écrouée a dépassé les 67 000 à cinq reprises au cours de l’année 2012. Cependant, en dépit de ces niveaux maximum de population pénale, l’administration pénitentiaire a su maintenir la sécurité dans les établissements pénitentiaires. Le nombre d’évasions n’a pas dépassé les seuils envisagés et le taux d’incidents a très largement diminué. La circulaire pénale du 19 septembre 2012 n’a pas pu encore produire ses effets. Un travail d’analyse direction interrégionale par direction interrégionale de sa mise en œuvre a été lancé fin 2012. Au-delà, les préconisations de la conférence de consensus de prévention de la récidive aboutiront à la présentation d’une loi pénale d’ici fin 2013. Dans le même temps, les mesures de prévention de lutte contre le suicide en milieu carcéral se sont poursuivies selon les mêmes axes qu’en 2011 : formation des personnels, application de mesures particulières pour les détenus les plus fragiles.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 107 Administration pénitentiaire 105 -->
 
 Ces bons résultats ont été rendus possibles grâce aux efforts pour améliorer les conditions de détention. Ces efforts se sont concentrés sur 3 axes :
 
@@ -3908,7 +3808,6 @@ L’administration pénitentiaire a conduit en 2012 une politique de développem
 -56 sont destinés à des auteurs d’infractions sexuelles ; - 85 concernent les violences dont 40 plus précisément les violences conjugales et intrafamiliales ; - 44 sont relatifs à des délits routiers ou autres délits commis sous l'emprise de l'alcool ou de stupéfiants. Les services pénitentiaires d'insertion et de probation continuent d'évoluer dans leur organisation, notamment au travers de l'objectif de pluridisciplinarité. Ainsi, au-delà de l'arrivée de personnels de surveillance participant au développement de la surveillance électronique, l'ouverture de postes de psychologues au sein de ces services devrait permettre aux personnels d'insertion et de probation de compléter leurs pratiques professionnelles et les modalités de prise en charge. Ces psychologues interviendront également en soutien auprès des animateurs de programmes de prévention de la récidive. Enfin, le positionnement d'assistants de service social spécifiques et le renforcement des personnels administratifs complèteront prochainement cette pluridisciplinarité.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Administration pénitentiaire Programme n° 107 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 De plus, l'évaluation de l'activité des SPIP est progressivement renforcée : un nouvel indicateur évaluant la part de proposition d'aménagements de peine avec avis favorable du SPIP figure dans le projet annuel de performance au titre de l'année 2013 et d’autres indicateurs sont suivis dans le cadre du dialogue de gestion interrégional. III. La reprise des missions d’extractions judiciaires
 
@@ -3939,7 +3838,6 @@ En 2012, l’administration pénitentiaire a poursuivi la reprise des missions d
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 107 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3990,7 +3888,6 @@ Source des données : DAP/Sous-direction des ressources humaines et des relation
 Fréquence : annuelle
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 1.3 : Taux de formation à la prévention suicide (formation « TERRA »)
 
@@ -4028,7 +3925,6 @@ Au 31 décembre 2012, 406 évasions hors établissements pénitentiaires en amé
 Le nombre d’évasions hors établissements pénitentiaires en sorties sous escortes pénitentiaires comptabilise toutes les évasions survenues sous garde pénitentiaire dans le cadre des extractions judiciaires ou médicales, des sorties sportives et des chantiers extérieurs. Au 31 décembre 2012, 12 évasions hors établissements pénitentiaires en sorties sous escortes pénitentiaires sont dénombrées (8 extractions judiciaires ou médicales, 2 sorties sportives et 2 chantiers extérieurs), soit un taux de 1,6 pour 10 000 détenus. Cet écart négatif de 0,6 point par rapport à la prévision 2012 s’explique par un changement du périmètre considéré. En effet, depuis le 1er janvier 2012 les évasions des personnes détenues survenues dans le cadre d’un  chantier extérieur sont désormais prises en compte dans le calcul de cet indicateur.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 109 -->
 
 ### Indicateur 1.2
 
@@ -4059,7 +3955,6 @@ Source des données : DAP/ Sous-direction des personnes placées sous main de ju
 Fréquence : annuelle
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 2.2 : Taux de places spécialisées créées depuis 2008
 
@@ -4116,7 +4011,6 @@ Au 1er janvier 2013, la direction de l’administration pénitentiaire comptabil
 En 2012, le taux d’occupation des places de CSL/QSL est inférieur à celui enregistré en 2011 (-3 points) et aux prévisions 2012 (-8 points). Ce taux d’occupation varie d’une part selon le type de structure, il est en effet de 100,5 % pour les CSL et de 71 % pour les QSL et d’autre part en fonction de la localisation géographique et de la politique menée en matière d’aménagement de peine par les juges d’application des peines (ce taux atteint par exemple 212 % au CSL de Gagny et 40 % au CSL de Briey).
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 111 -->
 
 Comme souligné les années précédentes, il est en effet important que les structures de semi-liberté soient situées en centre-ville ou à proximité et qu’elles soient bien desservies par les transports en commun, afin que les personnes écrouées puissent facilement se rendre sur leur lieu de travail ou de formation. Ces conditions sont généralement mieux remplies pour les établissements autonomes que pour les QSL. De même, les conditions de détention des semi-libres (notamment les horaires d’accès) influent fortement sur le prononcé de la mesure par les magistrats. Afin de contribuer au développement de la semi-liberté, la direction de l’administration pénitentiaire a engagé au dernier trimestre 2012, un état des lieux visant à  un diagnostic de l'utilisation de cette mesure, pour en identifier les obstacles, améliorer le recours à cette mesure et proposer des leviers en vue de son développement.
 
@@ -4135,7 +4029,6 @@ En 2013, 458 places nettes et 160 places UHSI / UHSA seront créées. Indicateur
 Il est à noter que l’indicateur peut rester constant puis varier fortement d’une année sur l’autre en fonction des programmes immobiliers. Pour la projection 2013-2015, la population des personnes écrouées détenues est une projection moyenne susceptible de fortement varier en fonction de la mise en œuvre du placement sous surveillance électronique en fin de peine (SEFIP) et de mesures relatives aux aménagements de peine.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Au 31 décembre 2012, le réalisé s’inscrit dans une continuité cohérente avec la prévision recalée à mi-2012. La faible différence constatée entre la réalisation et la prévision s’explique par la forte croissance du nombre de détenus hébergés (+2,8 % entre le 1er janvier 2012 et le 1er janvier 2013) au regard de l’évolution du nombre de cellules mises en service (+0,1 % entre le 1er janvier 2012 et le 1er janvier 2013), ainsi que par l’écart négatif (-1 point) entre la prévision et la réalisation des aménagements de peine.
 
@@ -4171,7 +4064,6 @@ L’administration pénitentiaire a poursuivi en 2012 la politique de développe
 C’est la mesure de placement sous surveillance électronique qui connaît, cette année encore la plus forte augmentation. À noter toutefois, qu’après une augmentation de 36,8 % en 2011, cette augmentation est cependant moins forte en 2012 (14,5 %). Après avoir connu une baisse en 2011 (-7,4 %), la mesure de placement à l’extérieur augmente en 2012 (+3 %) et la tendance s’inverse pour la semi-liberté qui après avoir connu une hausse en 2011 (+10,7 %), enregistre une baisse en 2012 (-4 %).
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 113 -->
 
 Parallèlement, la mesure de surveillance électronique de fin de peine (SEFIP), entrée en vigueur au 1er janvier 2011, modalité d’exécution de peine hors de détention, qui intervient si aucun aménagement de peine n’a pu être préalablement mis en place, a augmenté de 18 % au cours de l’année 2012 (624 SEFIP au 1er janvier 2013 contre 528 mesures au 1er janvier 2012).
 
@@ -4233,7 +4125,6 @@ Source des données : DAP/Sous-direction des personnes placées sous main de jus
 Fréquence : annuelle
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 4.3 : Taux d’établissements pénitentiaires labellisés dans le processus de "prise en charge et accompagnement des personnes détenues"
 
@@ -4272,7 +4163,6 @@ Le taux d’actualisation des protocoles entre les établissements pénitentiair
 Le taux d’occupation des UHSI est en progression par rapport aux années précédentes. Il demeure néanmoins faible. Le ministère en charge de la santé et le ministère de la justice ont confié en 2011 aux inspections générales des affaires sociales et des services judiciaires la mission d’évaluer le dispositif d’hospitalisation en soins somatiques des personnes détenues. Le rapport des inspections, rendu en 2011, propose plusieurs recommandations qui ont fait l’objet d’une analyse par les ministères concernés. Ces recommandations tendent à améliorer l’efficience et le fonctionnement interne des UHSI, à augmenter l’attractivité de ces structures en revoyant le découpage territorial et en renforçant les liens entre UHSI et UCSA, à diversifier les activités. La mise en œuvre en 2012 des recommandations émises par le rapport devrait porter ses fruits en 2013.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 115 -->
 
 Pour les UHSA, la tendance à la hausse du taux d’occupation se confirme. Le taux d’occupation élevé de 84 % est dû à un besoin clairement identifié en matière de prise en charge psychiatrique à temps complet. Pour mémoire, les UHSA accueillent des personnes détenues (hommes, femmes, mineurs) en hospitalisation avec consentement ou à la demande d’un représentant de l’État. L’ouverture de 4 unités supplémentaires est prévue dans le courant de l’année 2013 : Orléans en mars 2013, Villejuif en avril 2013, Lille en mai 2013 et Rennes en septembre 2013. Indicateur 4.3
 
@@ -4306,7 +4196,6 @@ Le premier indicateur de contexte mesure le nombre d’heures stagiaires de la f
 Le deuxième indicateur de contexte mesure le nombre d’heures professeurs de l’Éducation nationale (heures de cours collectifs)
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Source des données : les données sont extraites de l’applicatif ATF de GIDE déployé en octobre 2006 et des remontées statistiques fournies par les services déconcentrés pour l’élaboration des rapports d’activité des pôles enseignement et formation professionnelle du bureau du travail, de la formation professionnelle et de l’emploi de la DAP. Plus précisément, les établissements transmettent à leur direction interrégionale respective les données collectées lors de la semaine d’enquête de référence ; chaque direction interrégionale communique ensuite ces données à la DAP/Sous-direction des personnes placées sous main de justice/Bureau du travail, de la formation et de l’emploi (bureau référent).
 
@@ -4349,7 +4238,6 @@ Consécutivement à ce conflit social, une réflexion est actuellement menée af
 Les résultats enregistrés au titre de l’année 2012 connaissent un repli par rapport à l’année passée. En effet, 37,7 % des personnes détenues ont exercé, en moyenne mensuelle, une activité rémunérée sur l’ensemble des établissements, contre 39,1 % en 2011. La cible 2012 actualisée a cependant été atteinte (réalisé 2012 en hausse de +0,5 point), en dépit d’une conjoncture économique nationale défavorable et d’une augmentation de la population incarcérée (+4,5 % par rapport à l’année 2011).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 107 Administration pénitentiaire 117 -->
 
 Notons également que les enveloppes de financement contraintes dévolues à la formation professionnelle (stagnation des crédits attribués par le Ministère en charge du Travail, de l’Emploi et de la Formation Professionnelle et du Dialogue Social) ont aussi pesé sur le taux d’activité des personnes détenues.
 
@@ -4388,7 +4276,6 @@ Source des données : extraction de l’application informatique APPI.
 Fréquence : annuelle
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Administration pénitentiaire Programme n° 107 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -4401,7 +4288,6 @@ En 2012, 57,7 % des personnes ont respecté totalement l’obligation d’indemn
 En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en fonction de ses facultés contributives, les dommages causés par l’infraction. La situation des PPSMJ contraintes par cette obligation peut évoluer au cours de leur prise en charge et conduire à la limitation des capacités de remboursement de celles-ci. L’indicateur mesure donc les efforts de réparation des condamnés et le respect de l’échéancier fixé et non le volume des sommes versées.
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 119 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -4444,7 +4330,6 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -4479,7 +4364,6 @@ En effet, le Code pénal précise que la PPSMJ réparera en tout ou partie, en f
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 121 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -4497,7 +4381,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p122-t236 pages=122 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -4532,7 +4415,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 123 -->
 
 <!-- tableau id=p123-t237 pages=123 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -4545,7 +4427,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Administration pénitentiaire Programme n° 107 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -4592,7 +4473,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 107 Administration pénitentiaire 125 -->
 
 <!-- tableau id=p125-t163 pages=125 -->
 - **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
@@ -4642,7 +4522,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -4691,7 +4570,6 @@ Au PLF 2012, les crédits du titre 2 du programme s’élevait à 1.879,8 M€ (
 Un premier amendement au titre de la mise en œuvre du plan d’économies supplémentaires d’un milliard d’euros annoncé par le Premier ministre est venu réduire de 10 M€ le montant des autorisations d’engagements (AE) et des crédits de paiement (CP). Ces crédits ont été imputés à hauteur de 500 000 € sur la subvention à l’ENAP et à hauteur de 9,5 M€ sur les crédits immobiliers.
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 127 -->
 
 Un second amendement au titre des mesures d’économies supplémentaires dans le cadre du plan de retour à l’équilibre des finances publiques est venu annuler 4 410 218 €, dont 410 218 € ont été prélevés sur les autres moyens de fonctionnement et 4 M€ sur les crédits immobiliers. Enfin, les crédits de l’action 2 « Accueil et accompagnement des personnes placées sous main de justice » (titre 6) ont été majorés à hauteur de 3 500 €. Après prise en compte des amendements portant minoration et majoration des crédits, les crédits ouverts en LFI s’élèvent à 2 813,3 M€ en AE et 1 136,1 M€ en CP.
 
@@ -4722,7 +4600,6 @@ Par ailleurs, le programme 107 a également dû faire face, au cours de la gesti
 En application de l’article 51 de la LOLF, le programme a fait l’objet d’une réserve de précaution établie en début de gestion à 0,5 % des crédits inscrits en titre 2, soit un  montant de 9,4 M€. Ces crédits ont été dégelés en fin de gestion.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### Crédits hors titre 2 :
 
@@ -4770,7 +4647,6 @@ La réserve de précaution sur le HT2 a entièrement été annulée :
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 129 -->
 
 <!-- tableau id=p129-t113 pages=129 -->
 | Catégorie d’emplois | Mesures de transfert 7 | Mesures de périmètre 8 | Corrections techniques 9 | Total 6 = 7 + 8 + 9 |
@@ -4804,7 +4680,6 @@ Conformément au décret n°2012-1278 du 20 novembre 2012 portant transfert de c
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p130-t149 pages=130 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -4838,7 +4713,6 @@ Le tableau ci-dessus, à l’égal de celui inscrit dans le PAP, ne tient pas co
 Au total, en prenant en compte la mesure de transfert, le schéma d’emploi qui découle des mouvements d’entrées et de sorties réalisés au cours de l’exercice (y compris les entrées et sorties provisoires et les arrivées et départs d’agents contractuels aumôniers inclus) fait apparaître un solde de 358 ETP.
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 131 -->
 
 ### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -4901,7 +4775,6 @@ Au total, en prenant en compte la mesure de transfert, le schéma d’emploi qui
 (1) mise à disposition (MAD) (2) congé de longue durée (CLD), congé de fin d’activité (CFA)
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p132-t137 pages=132 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4961,7 +4834,6 @@ L’exécution n-1 a fait l’objet d’un débasage d’un montant de 4,7 M€ 
 - le rebasage du report de charges de 2011 sur 2012 (+1,2 M€) comprenant notamment des indemnités et des prestations sociales qui n’ont pu être versées compte tenu de la date de fin de gestion 2011.
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 133 -->
 
 Le montant de la ligne « Autres » de 14,7 M€ hors CAS Pensions s’explique essentiellement par les facteurs suivants :
 
@@ -5024,7 +4896,6 @@ Le montant de la ligne « Autres » de 14,7 M€ hors CAS Pensions s’explique 
 L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par le décret n° 2008-539 du 6 juin 2008, a été versé à 2 037 agents du programme pour un coût de 0,6 M€.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les mesures bas salaire du 1er janvier 2012 et du 1er juillet 2012 ont été mises en œuvre pour un coût annuel de 5,3 M€ hors CAS Pensions ce qui représente un surcoût par rapport aux crédits ouverts en LFI 2012 de 4,6 M€ hors CAS Pensions.
 
@@ -5072,7 +4943,6 @@ Le montant de la contribution employeur au compte d’affectation spéciale des 
 L’assiette du CAS Pensions s’est élevée à 907,2 M€.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 135 -->
 
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du programme (taux de 5,4 %) a été de 38,5 M€.
 
@@ -5129,7 +4999,6 @@ Le premier lot a été lancé fin juillet 2004 avec un premier lot AOT-LOA de 2 
 - centre pénitentiaire de 810 places à Béziers (site de Gasquinoy).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Un deuxième lot de construction en AOT-LOA d’établissements pénitentiaires pour majeurs a permis la réalisation de 1 650 places réparties sur trois établissements :
 
@@ -5168,7 +5037,6 @@ Ils ont commencé à être versés en 2009 pour les premiers sites des lots 1 et
 En 2012, les prévisions relatives aux loyers des 10 établissements en service s’élevaient à 88,5 M€ en autorisations d’engagement et à 114 M€ en crédits de paiement.
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 137 -->
 
 Le reparamétrage des engagements juridiques dans Chorus a eu un impact sur les consommations d’AE, ce qui fausse dans le progiciel leur répartition entre titre 3 et titre 5 et entraine des consommations négatives. Le montant des AE consommées dans Chorus s’établit à 64,9 M€.
 
@@ -5196,7 +5064,6 @@ Les loyers versés s’élèvent à 111,4 M€ en CP. L’écart avec la budgét
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -5317,7 +5184,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^3]: 3 485 651 343
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 139 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -5332,7 +5198,6 @@ La DAP évalue le montant prévisionnel des AE qui restent à couvrir par des CP
 - le marché relatif au placement sous surveillance électronique, dans sa partie « location de la solution logicielle », puisqu’elle a un caractère pluriannuel. S’agissant des marchés de gestion déléguée (MGD), les AE destinées à couvrir les marchés sur toute leur durée ont été engagées au début des marchés pour les MGD 01, MGD 03 et MGD 04, MGD 51, MGD 52 et MGD 07. Ces AE ont vocation à être couvertes par des CP au fur et à mesure du déroulement du marché, soit jusqu’en 2017 pour les derniers marchés. Les taux d’occupation constatés et la révision des taux d’indexation peuvent venir consommer les AE positionnées sur les engagements juridiques à un rythme plus élevé qu’initialement prévu. En conséquence, une étude a été réalisée début 2013 pour connaître le montant exact des AE restant ainsi positionnées. Au 31 décembre 2012, les restes à payer pour la gestion déléguée sont ainsi évalués à 1 071,7 M€. Concernant la part investissement et les intérêts intercalaires des loyers des établissements construits en contrat de partenariat, celle-ci a vocation à être couverte par des CP au fur et à mesure du paiement des loyers des établissements. En revanche, la part fonctionnement relève d’un cadre annuel et n’apparaît donc pas ici. Pour les établissements des lots 1, 2 et 3, les loyers PPP étant payés pendant vingt-sept ans, les dernières AE devraient être couvertes en 2038. Le total des engagements non couverts par des crédits de paiement au 31 décembre 2012 s’élève, pour les PPP hors programme « 63 500 », à 1 239,9 M€. Cela comprend 451,8 M€ d’AE de dédit qui n’ont pas à être couvertes en CP lorsque le contrat est mené à son terme. En dehors de ces trois lots, des écarts importants existent entre le PAP 2013 et le RAP 2012. En effet, le PAP 2013 incluait des restes à payer importants au titre du nouveau programme immobilier (NPI). La programmation immobilière du ministère de la justice ayant été revue en 2012, seuls les AE correspondant aux opérations de Valence, Riom et Beauvais ont été engagées au titre du programme « 63 500 places». Pour ces établissements, aucun loyer n’ayant encore été payé, les restes à payer correspondent aux AE engagées en 2012, soit 433 M€. En outre, les AE nécessaires aux opérations de Lutterbach et de la maison d’arrêt Paris La Santé n’ont pas fait l’objet d’un engagement et ne sont donc pas retracées dans cet échéancier. 664,3 M€ ont néanmoins fait l’objet d’une affectation sans engagement sur l’exercice 2012. Les autres AE non couvertes par des CP au 31 décembre 2011 ont été engagées dans le cadre d’opérations immobilières hors NPI. Les AE devant être couvertes et correspondant à des opérations immobilières hors NPI sont estimées à 1 303,9 M€. Enfin, les restes à payer correspondant au marché pluriannuel relatif au placement sous surveillance électronique sont de 16,2 M€.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -5371,7 +5236,6 @@ La différence de consommation des AE s’explique par l’engagement d’un nou
 -intégration de nouvelles fonctionnalités : fourniture d’une solution logicielle de gestion des approvisionnements et fourniture d’une solution logicielle de gestion des informations nominatives des personnes placées ; - exigence accrue en termes de sécurité du système d’information et de disponibilité de l’application.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 141 -->
 
 b) Le placement extérieur
 
@@ -5417,7 +5281,6 @@ Les crédits de fonctionnement sont budgétés en AE=CP, alors que - concernant 
 Les engagements juridiques servant de support pour le paiement des loyers PPP ont souvent été re-paramétrés dans Chorus, faussant ainsi les consommations d’autorisations d’engagement.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, le total des loyers des 10 établissements en service (Roanne, Lyon Corbas, Nancy, Béziers, Poitiers, Le Havre, Le Mans, Lille-Annœullin, Sud francilien et Nantes), titre 3 et titre 5 confondus, se répartit de la façon suivante :
 
@@ -5495,7 +5358,6 @@ G = cession de créance F = solde de l’investissement et du financement E = fl
 Outre les loyers, une somme de 2,2 M€ a été consacrée aux crédits d’ouverture et d’accompagnement (dégradations individuelles commises par les détenus, uniformes des personnels, dépenses des services administratifs non pris en charge par le prestataire).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 143 -->
 
 <!-- tableau id=p143-t150 pages=143 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -5536,7 +5398,6 @@ En 2012, ces crédits ont permis la réalisation des opérations suivantes :
 -poursuite des opérations de rénovation et de maintenance lourde des établissements pénitentiaires : 63,4 M€ de CP ; - sécurisation des établissements : 13,1 M€ de CP ont été dépensés (pose de filins anti-hélicoptère et de filets anti-projection, mise aux normes de miradors, développement de la vidéosurveillance, etc.) ; - mise aux normes réglementaires : 6,1 M€ de CP (risque incendie, désamiantage, etc.) ;
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 -mise en œuvre des opérations spécifiques pénitentiaires : 5,1 M€ de CP (règles pénitentiaires européennes, ergonomie, cellules de protection d’urgence, interphonie, etc.) ; - services pénitentiaires d’insertion et de probation : 4,7 M€ ; - lancement d’opérations permettant le maintien des liens familiaux en détention, la création d’abris familiaux, de parloirs familiaux et d’unités de vie familiale : 0,3 M€ de CP.
 
@@ -5587,7 +5448,6 @@ Pour la mise en œuvre de ce programme de rénovation, la Direction de l’admin
 Le coût final de cette opération est estimé à 25,7 M€. Sur l’exercice 2012, 6,3 M€ de CP ont été consommés.
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 145 -->
 
 ### INVESTISSEMENTS IMMOBILIERS EN MAITRISE D’OUVRAGE PRIVÉE
 
@@ -5628,7 +5488,6 @@ Une circulaire interministérielle DAP/DGOS du 13 mars 2006 a prévu la réalisa
 L’actuelle maison d’arrêt de Rodez, située au cœur de la vieille ville, n’est plus adaptée aux exigences fonctionnelles pénitentiaires. La communauté d’agglomération du Grand Rodez (CAGR) a proposé à l’État d’assurer la maîtrise d’ouvrage de la construction d’un nouvel établissement. En contrepartie, le ministère de la Justice a convenu de lui céder le site de l’actuelle maison d’arrêt et de participer au financement de cet investissement sous la forme d’une subvention à hauteur de 80 % du montant prévisionnel de la dépense.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 En 2012, la participation à la construction du nouvel établissement a donné lieu au versement d’une subvention d’investissement de 8,1 M€ en CP portant le montant total des CP versés à 10,5 M€ pour cette opération par l’administration pénitentiaire depuis son démarrage, ceci pour une participation globale à hauteur de 13,5 M€. Le solde sera versé en 2013. ACTION n° 02 : Accueil et accompagnement des personnes placées sous main de justice
 
@@ -5666,7 +5525,6 @@ Par ailleurs, les autres dépenses de fonctionnement des établissements en gest
 Le montant global des crédits de paiement consommés sur ce poste s’élève en 2012 à 163,1 M€ en AE et à 285 M€ en CP, pour une prévision initiale de 105,3 M€ en AE et de 294,6 M€ en CP. Au sein de ces montants, 17,5 M€ en AE=CP ont été consacrés aux crédits d’ouverture et d’accompagnement (COA).
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 147 -->
 
 S’agissant des crédits de marché, de nombreux engagements juridiques ont été re-paramétrés par les gestionnaires, faussant ainsi les consommations d’AE dans Chorus. La consommation 2012 est estimée à 84,4 M€, correspondant aux engagements suivants :
 
@@ -5700,7 +5558,6 @@ Les dépenses de réinsertion des personnes placées sous-main de justice se ré
 En 2012, 0,6 M€ en AE=CP ont été consommés par les DISP dans le cadre des programmes de prévention de la récidive (PPR) pour une budgétisation initiale de 0,8 M€. L’écart s’explique par le report de certains PPR. Ces programmes, à visée criminologique centrés sur le passage à l’acte, consistent à réunir un groupe de personnes présentant une problématique commune, liée au type de délit commis (délinquance sexuelle, violences familiales, délinquance routière…).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 #### Service général (19,5 M€)
 
@@ -5733,7 +5590,6 @@ Des dépenses apparaissent sur le titre 5 alors qu’aucune dépense n’était 
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 149 -->
 
 ### SANTÉ DES PERSONNES DÉTENUES
 
@@ -5764,7 +5620,6 @@ Le développement et la diversification du réseau partenarial de l’administra
 Quelques dépenses ont été imputées à tort sur le titre 7 de l’action 2, pour un montant total de 2199 € en AE et 296 € en CP.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Administration pénitentiaire Programme n° 107 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p150-t147 pages=150 -->
 - **Titre** : ACTION n° 04 : Soutien et formation
@@ -5800,7 +5655,6 @@ Les dépenses de fonctionnement imputées sur le titre 3 de l’action 4 s’él
 Ces dépenses sont réparties selon les postes suivants : Le fonctionnement des SPIP (24 M€) Les dépenses de fonctionnement des services pénitentiaires d’insertion et de probation se sont élevées en 2012 à 24 M€, pour une prévision de 20,5 M€. L’écart s’explique notamment par la hausse du nombre de personnes suivies en milieu ouvert et en milieu fermé, ainsi que par l’augmentation des loyers acquittés par les SPIP. Outre les dépenses de fonctionnement, les SPIP financent des actions de réinsertion qui figurent dans l’action 02. Le fonctionnement des sièges des DISP (18,4 M€) Les directions interrégionales des services pénitentiaires ont consommé 18,4 M€ en CP pour financer leurs dépenses de fonctionnement en 2012. Les dépenses liées au marché télé, qui en prévision étaient affichées ici sur l’action 04, figurent en dépense dans l’action 02 (« entretien des personnes détenues »).
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 107 Administration pénitentiaire 151 -->
 
 Le fonctionnement de l’administration centrale (12,6 M€) Les dépenses de fonctionnement de l’administration centrale s’élèvent à 12,6 M€. Au-delà des dépenses de fonctionnement courant, l’administration centrale participe également au financement de dépenses « métier » : conventions avec des partenaires socio-éducatifs, transfèrement des personnes détenues en outre-mer et à l’international, paiement des frais liés aux décisions de justice. Outre les dépenses de fonctionnement, l’administration centrale finance également des crédits de réinsertion qui apparaissent dans l’action 02. Les dépenses de fonctionnement de l’action 04 comprennent également certaines dépenses mutualisées des établissements (ex : formations, informatique) et la dotation du service de l’emploi pénitentiaire (SEP).
 
@@ -5836,7 +5690,6 @@ Aucune dépense n’était prévue pour les dépenses d’intervention de l’ac
 Quelques dépenses ont été imputées à tort sur le titre 7 de l’action 04, pour un montant total de 300 € en AE.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -5878,7 +5731,6 @@ Le montant de la subvention pour charges de service public versé à l’ENAP s�
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation Au 31 décembre 2012, les ETPT effectifs au sein de l’ENAP étaient de 231,7. Cet écart s’explique essentiellement par les vacances de poste durant l’année, en fonction des départs et arrivées des agents.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2012 OPÉRATEURS Programme n° 107 Administration pénitentiaire 153 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -5925,7 +5777,6 @@ Le schéma pluriannuel de stratégie immobilière de l’école a été approuv�
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Administration pénitentiaire Programme n° 107 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p154-t131 pages=154 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -5958,7 +5809,6 @@ Le schéma pluriannuel de stratégie immobilière de l’école a été approuv�
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 107 Administration pénitentiaire 155 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -6025,7 +5875,6 @@ associative
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Administration pénitentiaire Programme n° 107 ANALYSE DES COÛTS PLR 2012 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -6069,7 +5918,6 @@ L’écart de 49,7 M€ constaté entre la LFI et l’exécution 2012, soit 1,7 
 L’écart constaté de 151,9 M€ entre l’exécution 2012 et l’exécution 2011 porte principalement sur l’action 1 « Garde et contrôle des personnes placées sous main de justice ». En effet, les dépenses directes en 2012 s’élèvent à 1 800,8 M€ contre 1 635,9 M€ en 2011. La majeure partie de cet écart s’explique par l’augmentation du titre 2 liée à la poursuite de la reprise des missions d’extractions judiciaires (près de 200 ETP supplémentaires) et par les recrutements dans le cadre des ouvertures d’établissements. De plus, la hausse du nombre de personnes placées sous main de justice et le niveau record du nombre de personnes détenues atteint en 2012 ont impacté mécaniquement à la hausse le titre 3 pour l’ensemble des actions.
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 107 Administration pénitentiaire 157 -->
 
 <!-- tableau id=p157-t156 pages=157 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -6110,7 +5958,6 @@ Les déversements externes en provenance des programmes 310 et 309 sont inférie
 À noter, il a été procédé au retraitement des transferts de crédits entre le programme 124 et le programme 107 qui correspondent à des mises à disposition d’agents de la direction de l’administration pénitentiaire assurant la fonction de délégués des préfets (0,4 M€).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Administration pénitentiaire Programme n° 107 ANALYSE DES COÛTS PLR 2012 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -6144,7 +5991,6 @@ Dans un contexte de trajectoire comptable finalisée au 1er janvier 2012, l’ap
 Les coûts directs des actions comprennent des charges décaissées (personnel, fonctionnement, subventions, interventions et charges financières) auxquelles ont été ajoutées des charges non décaissées calculées en fin d’exercice. Ces dernières correspondent aux charges à payer nettes (-12,3 M€), aux provisions pour risques et charges nettes des reprises (17 M€), aux dotations aux amortissements (2,7 M€), aux dépréciations (181,7 M€) et aux variations de stock (12,5 M€). Ainsi, les coûts complets du programme s’élèvent à 3 033 M€ après déversements externes, soit une diminution de 2,9 % par rapport à l’exécution 2011. Il convient de préciser que l’ensemble des charges à payer de cet exercice n’ont pu été recensées par action. En effet, certaines charges de titre 2 ont été imputées au niveau du programme (13 M€). Celles-ci ont été intégralement réparties entre les différentes actions et sous actions au prorata du poids économique de chacune sur le montant total.
 
 <!-- p. 159 -->
-<!-- entete-page: PROGRAMME 182 -->
 
 # Protection judiciaire de la jeunesse
 
@@ -6163,7 +6009,6 @@ Les coûts directs des actions comprennent des charges décaissées (personnel, 
 <!-- /sommaire -->
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Protection judiciaire de la jeunesse Programme n° 182 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -6186,7 +6031,6 @@ Pour ce faire, la DPJJ dispose de deux réseaux de services :
 -Renforcer l’intervention de la DPJJ en direction des jeunes confiés au pénal en leur assurant sans délai une prise en charge de qualité.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 182 Protection judiciaire de la jeunesse 161 -->
 
 -Garantir à l’autorité judiciaire, aux usagers et aux citoyens, par le contrôle, l’audit et l’évaluation, la qualité de l’aide aux décisions et celle de la prise en charge dans les services publics ou associatifs habilités par la DPJJ.
 
@@ -6223,7 +6067,6 @@ Pour ce faire, la DPJJ dispose de deux réseaux de services :
 ### INDICATEUR 4.1 Part des audits des établissements et services réalisés conjointement avec les Conseils généraux
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -6258,7 +6101,6 @@ Commentaires techniques
 La PJJ a pour objectif que les actions d’éducation qu’elle conduit permettent à chaque jeune qui lui est confié une inscription dans les dispositifs de droit commun. L’indicateur, qui affiche le taux des jeunes qui ont une réponse en termes d’accompagnement scolaire ou professionnel pendant leur passage à la PJJ mesure les efforts dans ce domaine. Source des données : Les données 2010 et 2011 ont été extrapolées à partir d’une estimation faite en 2009 par l’Inspection des services de la DPJJ dans un rapport d’évaluation sur les activités de jour et d’insertion de 2007. Ces chiffres sont avant tout indicatifs. Afin de mettre en place un reporting automatisé, les items relatifs à l’alimentation des données servant à la construction de l’indicateur ont été intégrés dans le logiciel GAME 2010. Toutefois, ce n’est que courant 2012 que toutes les directions interrégionales ont disposé de la dernière version de l’application Game. En conséquence, le niveau d’alimentation de ces nouvelles données à renseigner n’a pas été suffisant pour permettre de renseigner l’indicateur. Mode de calcul : ratio entre le nombre de mineurs pris en charge par les services du secteur public de la PJJ, en milieu ouvert et en hébergement, et inscrits dans un dispositif d’insertion de la PJJ ou de formation de droit commun (Éducation nationale, formation professionnelle, formations proposées par les missions locales…) et le nombre total de jeunes pris en charge par ces services et établissements.
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 163 -->
 
 ### INDICATEUR 1.3 : Part des jeunes âgés de moins de 17 ans à la clôture d’une mesure pénale qui n’ont ni récidivé, ni réitéré dans l’année qui a suivi
 
@@ -6314,7 +6156,6 @@ Le logiciel GAME 2010 a été modifié afin de permettre la saisie de ces donné
 <!-- /tableau -->
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Commentaires techniques
 
@@ -6345,7 +6186,6 @@ L’indicateur 1.2 s’inscrit dans la démarche d’amélioration de la qualit�
 Une des finalités de l’action éducative auprès des mineurs délinquants est de participer à la diminution des actes de délinquance en prévenant la réitération et la récidive. Le niveau observé de l’indicateur 1.3 en 2012 est très positif avec 86 % de mineurs dont la prise en charge a cessé au cours de l’année 2009, alors qu’ils étaient âgés de moins de 17 ans, qui n’ont pas réitéré ni récidivé, c'est-à-dire ayant fait l’objet de nouvelles poursuites ni de mesures alternatives, dans l’année qui a suivi. Il doit cependant être interprété avec précaution. En effet, dans l’attente d’un module mineurs de l’applicatif judiciaire Cassiopée, le panel des mineurs utilisé pour interroger les bases de données des juridictions constitue un échantillon extrêmement réduit au regard du nombre total de mineurs pris en charge ce qui en limite la portée (l’observation porte en effet sur un panel de 642 mineurs, sur lequel on enregistre 555 mineurs non réitérants ou récidivistes). Il convient surtout de retenir la tendance générale avec une moyenne de taux élevés depuis plusieurs années et en progression continue.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 165 -->
 
 L’indicateur 1.4 relatif au niveau d’accompagnement éducatif des mineurs détenus, vise à évaluer de façon qualitative l’accompagnement éducatif proposé à tous les mineurs détenus. Il ne mesure cependant pas la globalité de l’intervention éducative en détention laquelle ne se limite pas aux activités socio-éducatives. Les éducateurs de la PJJ assurent aussi l’élaboration et la mise en œuvre des projets de sortie pour chaque mineur, les aménagements de peine, le lien avec les familles et avec les services extérieurs, la participation aux commissions, ainsi que le partenariat avec les intervenants externes en détention. Outre cette limitation du périmètre de l’indicateur qui en réduit la pertinence, le système d’information actuel de la DPJJ ne permet pas de produire de résultats significatifs.
 
@@ -6372,7 +6212,6 @@ La réforme de l’investigation au moyen d’une mesure unique et composite app
 La MJIE permet de croiser de manière interdisciplinaire les analyses des éducateurs, psychologues, assistants sociaux et psychiatre. Le magistrat peut choisir les axes de l’investigation qu’il souhaite privilégier pour éclairer sa décision. Au civil, il s’agit d’évaluer l’existence et la nature du danger d’une part et la capacité de la famille à y faire face d’autre part. Au pénal, il s’agit d’évaluer la personnalité du mineur et le contexte du passage à l’acte ainsi que la capacité de la famille à y faire face.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Comme pour les mesures dites de milieu ouvert en matière pénale (Cf. indicateur 1.1) le délai de prise en charge n’intègre pas les recueils de renseignements socio-éducatifs (RRSE). Ces mesures sont réalisées exclusivement par les services du secteur public de la PJJ en matière pénale. La brièveté de leur durée, leur spécificité procédurale et leur volume important rendrait peu pertinent l’indicateur. Leur délai moyen de mise en œuvre est de 1 jour.
 
@@ -6408,7 +6247,6 @@ L’amélioration observée depuis plusieurs années s’inscrit dans une dynami
 Les modalités d’hébergement non-collectifs, individualisées ou diversifiées intégrant notamment des placements en FJT ou en familles d’accueil ne sont pas comptabilisées dans les ratios. Mode de calcul : croisement des journées prescrites ou réalisées avec les journées théoriquement permises par les capacités des établissements Sources des données : Logiciels  GAME 2010 et IMAGES 6 (journées théoriques et journées réalisées), données d’inventaire sur les capacités théoriques et opérationnelles des établissements  pour le SP et le SAH. Une refonte du mode de décompte des taux sera mise en place en 2013, en automatisant et fiabilisant le recensement des capacités opérationnelles des établissements.
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 167 -->
 
 ### INDICATEUR 3.2 : Taux d’activité des éducateurs en milieu ouvert
 
@@ -6451,7 +6289,6 @@ c – secteurs public et associatif habilité Concernant les centres éducatifs 
 La masse salariale représente, de très loin, l’essentiel des dépenses. Pour les mesures de milieu ouvert ou les investigations notamment, les salaires représentent plus de 80 % du coût complet. Une baisse de 3 % des dépenses de fonctionnement ne se traduit donc que par une baisse de moins de 1 % du coût total. A l’inverse, même en l’absence d’évolution du point d’indice, la masse salariale peut continuer à évoluer à la hausse du fait de la structure des emplois ou d’autres éléments comme le GVT notamment. Les actions qui peuvent être conduites sur les charges de fonctionnement des établissements et services sont donc très limitées, sauf à réduire le niveau d’encadrement et, par voie de conséquence, la qualité des prises en charge.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Protection judiciaire de la jeunesse Programme n° 182 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Le levier principal est donc l’optimisation de l’utilisation des équipements. Or, celle-ci est déjà effective pour le MO puisque la cible de 25 jeunes / éducateur est déjà atteinte. L’objectif est donc de stabiliser les coûts plutôt que de les réduire. En revanche, les taux d’occupation des foyers peuvent encore être améliorés et conduire ainsi à une baisse des coûts unitaires. Sources de données : logiciels GAME2010 et Chorus pour le secteur public; IMAGES 6 pour le secteur associatif habilité. ANALYSE DES RÉSULTATS
 
@@ -6478,7 +6315,6 @@ Le prix de journée en milieu ouvert est stabilisé à 11 euros la journée pour
 Le prix d’une mesure judiciaire d’investigation éducative dans les services d’investigation du secteur associatif est légèrement en deçà des prévisions. Ce résultat doit être interprété avec prudence car il s’agit d’une année de transition durant laquelle cette nouvelle mesure a totalement remplacé les enquêtes sociales (ES) et les mesures d’investigation et d’orientation éducative (IOE) - (Cf. infra JPE action 5).
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 182 Protection judiciaire de la jeunesse 169 -->
 
 L’augmentation du coût des UEHC est liée aux transformations qui ont affecté les taux d’occupation (Cf. supra) et également à des travaux pour certaines d’entre elles. Il ne traduit pas une augmentation significative et structurelle des charges de fonctionnement.
 
@@ -6507,7 +6343,6 @@ En 2012 trente-six audits ont été réalisés dans les établissements et servi
 Il faut également mentionner que cette coordination et cette collaboration avec les conseils généraux se traduit par l’élaboration de conventions. Une cinquantaine avait été signée à la fin 2012.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -6554,7 +6389,6 @@ Il faut également mentionner que cette coordination et cette collaboration avec
 <!-- /tableau -->
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 182 Protection judiciaire de la jeunesse 171 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -6597,7 +6431,6 @@ Consommations sur le titre 4 : 22
 Consommations sur le titre 4 : 22
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -6617,7 +6450,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 182 Protection judiciaire de la jeunesse 173 -->
 
 <!-- tableau id=p173-t236 pages=173 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -6659,7 +6491,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Protection judiciaire de la jeunesse Programme n° 182 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -6706,7 +6537,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 182 Protection judiciaire de la jeunesse 175 -->
 
 <!-- tableau id=p175-t163 pages=175 -->
 - **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
@@ -6750,7 +6580,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -6802,7 +6631,6 @@ Les crédits inscrits au projet de loi de finances 2012 s’élèvent à 792 646
 <!-- /tableau -->
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 177 -->
 
 Concernant le titre 2, les crédits disponibles pour 2012, après application de la réserve à hauteur de 0,5 %, étaient de 430 781 677 €. Ils ont été augmentés de 1 753 200 € en AE et CP par le décret n° 2012-1278 du 20 novembre 2012 pour aboutir à une dotation totale de 432 534 877 €. Ce transfert effectué par le ministère chargé des affaires sociales, est destiné à rembourser la PJJ de la paye des délégués du préfet mis à sa disposition.
 
@@ -6850,7 +6678,6 @@ Les crédits ouverts ont fait l’objet de différentes décisions de mise en r�
 - la réserve de précaution sur les autres titres : 22 396 286 € en AE et 21 196 286 € en CP ; cette réserve a été uniformément répartie sur les différentes actions du programme à l’exception de l’action n° 04 Formation (École nationale de Protection judiciaire de la jeunesse).
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p178-t161 pages=178 -->
 - **Titre** : Concernant le titre 2, la réserve de 2 164 732 € a été levée totalement le 18 décembre 2012 (cf. supra). Bilan du hors titre 2 avec les AENE
@@ -6895,7 +6722,6 @@ Précisions méthodologiques
 La répartition des dépenses résulte de ratios déterminés par catégorie d’emplois (coût chargé). Les montants n’incluent pas les frais de jurys et de conférences, congés de longue durée, allocation de retour à l’emploi, accidents de service, de travail, maladies professionnelles et capital décès. Ces dépenses représentent un montant de 5,9 M€.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 179 -->
 
 Les 33 emplois transférés en gestion correspondent à 33 emplois transférés du ministère de la ville au profit de la PJJ pour la régularisation des mises à disposition d’agents de la PJJ comme délégués du Préfet. La consommation des emplois constatée par la PJJ a été de 8 361 ETPT en 2011 et de 8 187 ETPT en 2012 (source : remontées des directions interrégionales via l’outil POEMS) - et non de 8 373 ETPT et de 8 201 ETPT, comme indiqué dans le tableau ci-dessus (source Chorus). Ces très légers écarts sont dus à la traduction en ETPT des contrats non indicés.
 
@@ -6944,7 +6770,6 @@ Le schéma d’emploi réalisé hors transfert à +38 ETP, résulte en partie du
 En tenant compte des transferts opérés, le schéma d’emploi réalisé s’établit à -18 ETP.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SORTIES RÉALISÉES EN 2012
 
@@ -6980,7 +6805,6 @@ Enfin, la prévision est complexifiée par le fait que la « plage d’appel » 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 181 -->
 
 ### ENTRÉES RÉALISÉES EN 2012
 
@@ -7017,7 +6841,6 @@ Il convient de souligner le faible écart entre les prévisions de recrutement d
 Les effectifs des services régionaux comprennent, outre ceux des services éducatifs, les effectifs des neuf directions interrégionales ainsi que les effectifs de l’École nationale de protection judiciaire de la jeunesse.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p182-t143 pages=182 -->
 - **Titre** : Répartition du plafond d’emplois (données PJJ) :
@@ -7063,7 +6886,6 @@ L’action n° 01 regroupe l’ensemble des effectifs des établissements et ser
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 183 -->
 
 <!-- tableau id=p183-t150 pages=183 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -7116,7 +6938,6 @@ Cette évolution diminue sensiblement le ratio gestionnaires / effectifs gérés
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 L’exécution n-1 fait l’objet d’un « débasage » d’un montant de 4,6 M€ comprenant les rachats de jours sur les comptes épargne-temps, la garantie individuelle du pouvoir d’achat (0,12 M€), le montant de la prime de restructuration de service (4,5 M€).
 
@@ -7173,7 +6994,6 @@ L’indemnité dite de garantie individuelle de pouvoir d’achat, prévue par l
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 185 -->
 
 Le total des crédits consommés en 2012 (dont effets extension année pleine des mesures 2011 à hauteur de 835 501 €) s’élève à 1 803 938 €. Le montant des mesures 2012 versé en 2012 est donc de 968 437 €. Par ailleurs, le coût en année pleine de ces mesures 2012 est de 1 880 434 €, ce qui occasionne une EAP de 911 997 € de 2012 sur 2013.
 
@@ -7186,7 +7006,6 @@ Deux mesures nouvelles ont été décidées en 2012 et sont exécutées partiell
 Une mesure exceptionnelle a été décidée dans le cadre de la PFR pour l’ensemble des agents de l’administration centrale en compensation de la non variation de la part « résultat » de la PFR ainsi qu’une mesure de rattrapage indemnitaire pour les adjoints administratifs et techniques en direction territoriale.
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p186-t150 pages=186 -->
 - **Titre** : CONTRIBUTIONS ET COTISATIONS SOCIALES EMPLOYEURS POUR LES PENSIONS
@@ -7226,7 +7045,6 @@ L’unité de décompte des bénéficiaires est exprimée en personne physique. 
 L’action sociale de la mission Justice est entièrement financée par le programme 310 « Conduite et pilotage de la politique de la justice ».
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 187 -->
 
 ### COÛTS SYNTHÉTIQUES TRANSVERSAUX
 
@@ -7254,7 +7072,6 @@ L’action sociale de la mission Justice est entièrement financée par le progr
 En 2012, le ratio théorique SUN/ETPT de l’ensemble des services déconcentrés s’établit à 23 m2. Compte-tenu de la spécificité du parc immobilier de la protection judiciaire de la jeunesse, ce ration ne peut évidemment être comparé à la cible relative aux seuls immeubles de bureau afin d’évaluer leur bonne utilisation.
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -7375,7 +7192,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^9]: 9 771 463
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 189 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -7386,7 +7202,6 @@ Les engagements non couverts au 31 décembre 2012 par des CP s’élèvent au to
 - 9,7 M€ qui devraient être couverts par des CP après 2013. Les 21,8 M€ correspondent à des restes à payer sur le Service Associatif Habilité (SAH) (4,9 M€), sur le Service Public (SP) (11,8 M€) et sur des opérations immobilières (5,1 M€) qui se poursuivent sur 2013. Après 2013, il devrait rester 9,7 M€ de CP à couvrir sur des engagements antérieurs dont 6,1 M€ relatifs à des AE pluriannuelles engagées en 2012 sur le secteur public (essentiellement des baux et contrats de restauration et résidence hôtelière à l’ENPJJ) et 3,6 M€ relatifs à des opérations immobilières.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -7426,7 +7241,6 @@ Les effectifs du secteur public affectés à la seule mise en œuvre des décisi
 <!-- /tableau -->
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 191 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7456,7 +7270,6 @@ Il s’agit d’une part des dépenses dédiées directement à la prise en char
 - loyers budgétaires : 2,1 M€ - autres locations : 9,1 M€ - dépenses directes pour les jeunes confiés : 9,2 M€ dont notamment 3,6 M€ pour l’alimentation des jeunes et 1,2 M€ pour la formation et l’insertion - frais de déplacement : 7,6 M€ - travaux d’entretien courant : 5,4 M€ - frais postaux : 2,2 M€ - autres dépenses liées aux locaux (énergie, fluides, nettoyage…) : 7,9 M€ - autres dépenses de fonctionnement : 7,1 M€
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Ces dépenses de fonctionnement courant du secteur public (50,6 M€ en CP) s’avèrent supérieures à la prévision qui s’élevait à 48,9 M€. Ce dépassement est lié principalement au financement de travaux d’entretien courant de bâtiments du secteur public qui ont dû être assurés par un mouvement de fongibilité des crédits initialement prévus en investissement (cf. supra). Cette dépense supplémentaire s’explique d’une part par l’état du bâti et les travaux d’aménagement à y effectuer prioritairement faute de pouvoir y programmer des restructurations lourdes, et d’autre part par un besoin récurrent de faire face aux dégradations causées par les jeunes dans les hébergements. Cette priorisation des réparations conduit à une substitution de la consommation des crédits du titre 5 par des crédits du titre 3 du secteur public et explique une grande partie de la sous-consommation des crédits d’investissement immobilier (titre 5). Concernant les AE, l’écart avec la prévision est plus important dans la mesure où des régularisations d’engagements pluriannuels ont été effectuées cette année pour mise en conformité avec la réglementation en la matière.
 
@@ -7482,7 +7295,6 @@ Les crédits justifiés sous cette rubrique concernent des dépenses uniquement 
 <!-- /tableau -->
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 193 -->
 
 Prévision des charges rattachées à l’exercice 2012
 
@@ -7534,7 +7346,6 @@ La charge concernant les frais de restructuration s’élève à 1 M€ au titre
 Au total, le coût des prises en charge par le SAH des mineurs délinquants ayant fait l’objet d’une décision de justice s’élève en 2012 à 161,7 M€ contre 173 M€ en 2011, soit une diminution de 6,6 %.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p194-t142 pages=194 -->
 - **Titre** : Exécution des crédits de paiement 2012 :
@@ -7572,7 +7383,6 @@ L’estimation de la charge de l’année 2012 (1) est établie à partir des d�
 <!-- /tableau -->
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 195 -->
 
 Les dépenses d’investissement se décomposent comme suit :
 
@@ -7600,7 +7410,6 @@ Ces dépenses sont destinées aux opérations immobilières de la PJJ rattachée
 Ces dépenses concernent les gratifications allouées aux jeunes placés dans les établissements du secteur public, ainsi que des aides ponctuelles versées directement aux jeunes pris en charge par les établissements et services de la PJJ. La prévision 2012 avait été surestimée. La consommation 2012 est en revanche comparable à la consommation 2011 qui s’élevait à 0,77 M€ en AE et 0,76 M€ en CP.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SYNTHESE DES CREDITS DU SECTEUR PUBLIC
 
@@ -7641,7 +7450,6 @@ Afin de donner une vision plus globale des crédits de fonctionnement de l’ens
 Concernant les crédits hors titre 2, l’écart entre la prévision et la réalisation s’explique notamment par des difficultés d’imputation comptable. En effet, des dépenses mutualisées, qui nécessiteraient une ventilation entre plusieurs actions, sont enregistrées par commodité dans l’action n° 03 au lieu de l’action n° 01, ce qui augmente artificiellement l’action n° 03. Au-delà des difficultés d’imputations, il convient de signaler qu’une partie de ces dépenses sont un effet direct de la mutualisation opérée par les directions interrégionales qui prennent en charge certaines dépenses liées au fonctionnement et à l’activité des services. Cette réalité a d’ailleurs été prise en compte dans le PAP 2013 où la fonction soutien a été estimée à 23,4 M€ en AE et 21,7 M€ en CP, ce qui est proche de la consommation 2012. On peut estimer que cette  problématique des imputations comptables est un effet transitoire de la mise en place progressive en 2012 des plateformes interministérielles et du temps d’appropriation inhérent à leur montée en charge. Les travaux engagés dans le cadre du contrôle interne comptable devraient permettre d’enregistrer de nettes améliorations en 2013.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 197 -->
 
 <!-- tableau id=p197-t166 pages=197 -->
 - **Titre** : EFFECTIFS
@@ -7685,7 +7493,6 @@ La majeure partie de ces dépenses sont des dépenses d’équipement.
 Ces dépenses ont servi à entretenir les bâtiments administratifs (directions interrégionales et territoriales de la PJJ). Elles s’élèvent à 0,282 M€ en AE et 0,324 M€ en CP et sont donc conformes à la prévision.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p198-t150 pages=198 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7719,7 +7526,6 @@ Cette action couvre les dépenses relatives à la formation initiale et continue
 En 2012, pour obtenir la totalité de l’action n° 04 doivent être ajoutés 186 795 € (diplôme universitaire « adolescents difficiles » et bilans de compétence réalisés par les DIR). Le nombre de journées de formation est en hausse dans la mesure où l’école a du accueillir deux promotions sur son site central. En revanche, la charge rattachée est en baisse, ce qui a un fort impact sur le prix de journée.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 199 -->
 
 ### EFFECTIFS
 
@@ -7758,7 +7564,6 @@ Ces dépenses de fonctionnement concernent :
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p200-t150 pages=200 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -7805,7 +7610,6 @@ Ces dépenses ne concernent que le secteur associatif habilité. Or, comme indiq
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 182 Protection judiciaire de la jeunesse 201 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -7860,7 +7664,6 @@ Exécution des charges rattachées à l’exercice 2011
 Analyse des résultats : La réforme de l’investigation a été achevée en 2012. La mesure judiciaire d’investigation éducative (MJIE) a ainsi remplacé les enquêtes sociales (ES) et les mesures d’orientation éducatives (IOE). Cette réforme a permis une rationalisation du dispositif d’investigation du secteur associatif, en regroupant les services d’ES (SES) et d’IOE (SIOE) au sein de services d’investigation éducative (SIE). Des modalités de tarification transitoires ont été mises en place à cette fin. Par ailleurs des excédents importants sur les budgets des services ont été repris en 2012, ce qui rend difficile une comparaison des coûts par rapport à l’exécution 2011 ou à la prévision 2012 et minore certainement la charge 2012 au regard du coût de revient des services d’investigation. Un bilan complet ne pourra être effectué qu’en 2013 où ne seront financées que des MJIE.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Protection judiciaire de la jeunesse Programme n° 182 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Il est cependant possible d’affirmer que la charge de l’investigation financée dans le secteur associatif a significativement diminuée. Les mesures mises en œuvre par le secteur associatif concernent quasi exclusivement des mineurs en danger. Cette baisse de l’activité et surtout de la charge ne résulte pas d’une moindre prescription des magistrats, mais d’une optimisation des moyens résultant d’une amélioration de la complémentarité avec les services du secteur public d’une part et de la rationalisation du dispositif précité d’autre part. La charge concernant les frais de restructuration s’élève à 0,1 M€ au titre l’action n° 05 pour 2012. Exécution des crédits de paiement 2012 :
 
@@ -7877,7 +7680,6 @@ Il est cependant possible d’affirmer que la charge de l’investigation financ
 Le montant du report de charge 2011 sur 2012 correspond à 9 355 715 €. Il représente 15,4 % de la charge mandatée en 2012. Le report de charge de 2012 sur 2013 est en légère augmentation, ce qui peut s’expliquer par le contexte de mise en œuvre de la réforme.
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 203 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -7934,7 +7736,6 @@ associative
 P310 Conduite et pilotage de la politique de la justice
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Protection judiciaire de la jeunesse Programme n° 182 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p204-t194 pages=204 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -7976,7 +7777,6 @@ Un premier déversement interne, corrigeant en gestion les crédits des services
 La formation initiale et continue concerne le personnel qui intervient soit en services éducatifs au titre des actions de politique publique (n° 01 et n° 05), soit en services administratifs au titre de l’action soutien (n° 03). La prise en compte de l’impact des dépenses de formation dans les deux actions de politique publique résulte de la nécessité pour la PJJ de former ses personnels aux métiers très spécifiques de prise en charge des mineurs qui lui sont confiés. Le déversement de ces dépenses de formation est effectué au prorata des effectifs des actions n° 01 et n° 05 et de l’action soutien (hors administration centrale).
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 205 -->
 
 FONCTION SOUTIEN (déversement 3)
 
@@ -8012,7 +7812,6 @@ La part consacrée à la mise en œuvre des décisions de justice pour les mineu
 Les dépenses globales exécutées par la PJJ sont inférieures de 17,5 M€ par rapport à la LFI. Ce chiffre est abaissé à 7,2 M€ si on prend en compte les crédits ouverts. Cependant, il convient d’indiquer qu’à l’issue des déversements internes le poids respectif des deux actions de politique publique (82,7 % et 17,3 %) est conforme à la prévision (82,8 % et 17,2 %).
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Protection judiciaire de la jeunesse Programme n° 182 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p206-t154 pages=206 -->
 - **Titre** : Au final, les parts respectives du secteur public et du secteur associatif habilité du programme PJJ sont présentées dans le tableau suivant :
@@ -8057,7 +7856,6 @@ La ventilation des crédits des actions « État-major » et « Évaluation, con
 Les crédits du programme 309 « Entretien des bâtiments de l’État » relevant de la mission « Gestion des finances publiques et des ressources humaines » représentent la contribution prévisible de ce programme à l’entretien lourd des propriétés de l’État affectées à la direction de la protection judiciaire de la jeunesse. Ces crédits sont répartis au sein du programme « Protection judiciaire de la jeunesse » au prorata des dépenses des deux actions de politique publique en tenant compte de la part du secteur public, les crédits du programme 309 ne concernant que ce secteur.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 182 Protection judiciaire de la jeunesse 207 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8095,7 +7893,6 @@ Tout d’abord, comme indiqué supra, les dépenses budgétaires ont baissé de 
 De plus, les soldes des charges à payer et des provisions pour risques et charges sont en très forte baisse entre les deux exercices (respectivement 43 M€ et 12 M€). Il convient d’indiquer que la mise en place de chorus en 2010 n’a pas permis jusqu’en 2011 un recensement très fiable des charges à payer. L’écart entre 2011 et 2012 est donc à relativiser de ce point de vue.
 
 <!-- p. 209 -->
-<!-- entete-page: PROGRAMME 101 -->
 
 # Accès au droit et à la justice
 
@@ -8114,7 +7911,6 @@ De plus, les soldes des charges à payer et des provisions pour risques et charg
 <!-- /sommaire -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Accès au droit et à la justice Programme n° 101 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -8131,7 +7927,6 @@ La politique menée en matière d’accès au droit et à la justice doit permet
 -l’amélioration des délais de traitement des demandes d’aide juridictionnelle ; - la maîtrise du coût de gestion de l’aide juridictionnelle ; - l’amélioration du taux de mise en recouvrement des frais avancés par l’État au titre de l’aide juridictionnelle ; - l’amélioration du service rendu en matière d’accès au droit ; - le renforcement des dispositifs d’aide aux victimes en particulier au sein des juridictions. En ce qui concerne les délais de traitement des demandes par les bureaux d’aide juridictionnelle (BAJ), la valeur cible de 60 jours est atteinte depuis 2007. Le délai moyen national de traitement est descendu en 2012 à 43 jours contre 48 jours en 2011. Cette amélioration se traduit également par la proportion des BAJ qui dépassent la valeur cible de 60 jours : ils représentent 12 % de l’effectif contre 19 % en 2011. Le taux de mise en recouvrement des frais avancés par l’État est sensiblement inférieur à celui de 2011 (3,9 M€ mis en recouvrement en 2012 contre 10,9 M€ en 2011) en raison de la parution tardive de la circulaire précisant les modalités de traitement de ces recettes non fiscales dans Chorus. Les coûts de gestion, estimés par le coût moyen en personnel de traitement d’une demande d’aide juridictionnelle, baissent sensiblement en raison notamment de la réduction des effectifs et de la masse salariale affectée à cette action, conjuguée avec une hausse de l’activité des bureaux d’aide juridictionnelle. Le coût moyen de traitement d’une décision passe de 17,45 € en 2011 à 16,10 € en 2012.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 101 Accès au droit et à la justice 211 -->
 
 La politique de développement de l’accès au droit et du réseau judiciaire de proximité a amélioré l’offre d’accès au droit de proximité, notamment grâce à plus de 1 200 structures d’accès au droit développant la couverture du territoire national pour tous les usagers du service public, et aux conventions passées avec des collectivités locales pour la réalisation de nouvelles maisons de la justice et du droit (MJD). Trois nouvelles MJD ont ouvert leurs portes en 2012. Ainsi, 136 MJD accueillent désormais plus de 730 000 personnes par an dont près de 504 000 sollicitent une réponse dans le cadre de l'accès au droit, représentant environ 69 % de l'activité totale. L’installation des contacts Visio-Justice dans les nouvelles MJD s’est poursuivie pour permettre aux usagers de contacter la juridiction distante et d’échanger des documents avec cette dernière. Les points d’accès au droit (PAD) ont été pérennisés et de nouveaux PAD ont été ouverts en milieu hospitalier et en établissements pénitentiaires. Par ailleurs, parallèlement à la prise en compte du décret n° 2012-91 du 26 janvier 2012 relatif aux groupements d’intérêt public qui modifie le fonctionnement des conseils départementaux de l’accès au droit, les actions menées ont visé à mieux structurer le réseau d’accès au droit afin d’assurer des prestations et un niveau de qualité harmonisé sur l’ensemble du territoire au plus près de la population.
 
@@ -8157,7 +7952,6 @@ Enfin, en matière de médiation familiale et d’espaces de rencontre, le souti
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -8196,7 +7990,6 @@ L’amélioration du résultat entre 2011 et 2012 se traduit également par la r
 Sur les 30 BAJ qui dépassaient la valeur plafond de 60 jours en 2011, 16 s’inscrivent en 2012 en-deçà de cette valeur. En revanche, 6 BAJ qui en 2011présentaient des délais inférieurs à 60 jours franchissent cette valeur cible.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 101 Accès au droit et à la justice 213 -->
 
 ### OBJECTIF n° 2 : Maîtriser les coûts de gestion d’un dossier d’aide juridictionnelle
 
@@ -8245,7 +8038,6 @@ Mode de calcul :
 Le montant des sommes saisies dans Chorus par les pôles Chorus et validées avant transmission aux DDFIP au cours de l’année est divisé par le montant des dépenses recouvrables de l’année n-1. Depuis 2009, les dépenses recouvrables intègrent les dépenses d’assistance de partie civile.
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8277,7 +8069,6 @@ L’enquête de satisfaction est conduite depuis 2009 à l’échelon national.
 Compte tenu de la constance dans le temps et du niveau élevé de cet indicateur, la valeur de 2011 a été reportée dans le tableau ci-dessus.
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 101 Accès au droit et à la justice 215 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -8314,12 +8105,10 @@ Dans le cadre de l’enquête menée en 2012, 2 697 victimes ont répondu à l'e
 L‘amélioration de la prise en charge des victimes d’infractions pénales par l’institution judiciaire (information, garantie de l’effectivité des droits de la victime tout au long de son parcours judiciaire, amélioration des conditions d’indemnisation) est l’un des axes prioritaires du programme « Accès au droit et à la Justice ». La mise en œuvre de la politique menée en faveur des victimes repose en majeure partie sur les associations d’aide aux victimes qui interviennent gratuitement pour l’usager et de manière confidentielle sur plus de 1 450 lieux de permanences (dans les tribunaux, les bureaux de l’exécution des peines – BEX –, les commissariats, les services des urgences des hôpitaux, les mairies, etc.). Ces associations sont aussi présentes en particulier au sein des 50 bureaux d’aide aux victimes – BAV – installés dans des tribunaux de grande instance, où elles ont informé, orienté et accompagné plus de 41 000 victimes. L’extension des BAV à 100 nouveaux tribunaux de grande instance d’ici la fin de l’année 2013 doit entraîner un renforcement de leur présence au sein de ces structures.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Accès au droit et à la justice Programme n° 101 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d’infractions, de s’assurer que les dispositifs mis en œuvre pour l’accompagnement et l’indemnisation des victimes apportent une réponse adaptée au plus près du besoin des victimes, de réajuster les dispositifs en vue d’améliorer l’information, l’accueil, le soutien et l’indemnisation des victimes, et d’aider en particulier celles qui sont les plus fragilisées et ont subi les atteintes les plus graves. Au total, parmi les personnes s'estimant victimes d'atteintes personnelles, 27 % ont été informées de l'existence d'associations d'aide aux victimes, 6 % ont contacté une telle association, 76 % considèrent qu'elles ont été totalement satisfaites par rapport à leurs attentes et 22 % pas du tout. Avec 6 points de plus par rapport au réalisé 2011, ces résultats font ressortir que les associations d’aide aux victimes offrent une disponibilité et une proximité permettant des réponses adaptées aux attentes des victimes en matière d’information, d’orientation et d’accompagnement de ces dernières. La cible de 60 % de victimes satisfaites pour 2013 inscrite au PAP 2012, rehaussée à 70 % au PAP 2013, est ainsi d’ores et déjà dépassée.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 101 Accès au droit et à la justice 217 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -8366,7 +8155,6 @@ Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d�
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8405,7 +8193,6 @@ Dans ce cadre, il s’agit de mesurer l’indice de satisfaction des victimes d�
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 101 Accès au droit et à la justice 219 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -8424,7 +8211,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p220-t236 pages=220 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -8447,7 +8233,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 (*) y.c. FDC et ADP
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 101 Accès au droit et à la justice 221 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -8494,7 +8279,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Accès au droit et à la justice Programme n° 101 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### ÉVALUATION DES DÉPENSES FISCALES1
 
@@ -8519,7 +8303,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 223 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -8566,7 +8349,6 @@ Seule la réserve de précaution de 6 % est applicable à ce programme qui ne g�
 - décret n° 2012-1399 du 13 décembre 2012 portant virement de crédits de 4 000 000 € en AE.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les crédits disponibles s’élevaient ainsi en fin d’exercice à 311 523 143 € en AE et 311 500 000 € en CP répartis comme suit :
 
@@ -8591,7 +8373,6 @@ Les crédits du programme ont été consommés à hauteur de 99,9 % en AE (311 0
 - 102,6 % en AE et en CP (2 804 350 €) pour la médiation familiale et les espaces de rencontre.
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 225 -->
 
 <!-- tableau id=p225-t170 pages=225 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -8627,14 +8408,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 La gestion du programme 101 s’effectue annuellement en AE = CP à l’exception des crédits correspondant aux subventions d’investissement attribuées aux collectivités territoriales pour l’aide à la réalisation de MJD. Sur les 132 733 € d’AE non couvertes par des CP fin 2012, seuls 41 235 € devraient être utilisés pour le paiement du solde des subventions d’investissement qui interviendra en 2013 ; 91 498 € correspondent à des AE surnuméraires en raison d’aménagements techniques.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 227 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -8683,14 +8462,12 @@ Les dépenses au titre du fonctionnement résultent d’erreurs d’imputation.
 - d’un report de crédit de 3 976 857 € en CP.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### MOBILISATION ET UTILISATION DES CREDITS DISPONIBLES
 
 La dépense budgétaire de l’action en 2012 est de 292 918 908 € en AE et 292 907 627 € en CP. La baisse de la dépense budgétaire de 14,9 % par rapport à 2011, qui concerne principalement les dotations aux CARPA, ne traduit pas l’évolution de la dépense réelle. En matière d’aide juridictionnelle, la majeure partie de la rémunération des avocats par les CARPA est assurée par la dotation budgétaire ; elle est complétée par des ressources extra-budgétaires (contribution pour l’aide juridictionnelle, prélèvement sur le fonds de roulement des CARPA) ainsi que, jusqu’en 2012, par des rétablissements de crédits. Les latitudes entre consommations budgétaires et dépense effective. L’évolution de la dépense budgétaire doit prendre en compte trois particularités permettant d’assumer une dépense d’un montant supérieur aux crédits inscrits : le rétablissement de crédits d’abord, le paiement des avocats par les CARPA sur la base d’une avance qui leur est consentie par l’État ensuite et enfin la prise en charge d’une partie de la rétribution des avocats par le conseil national des barreaux (CNB) à partir du produit d’un droit de timbre qui lui est directement affecté. La procédure de rétablissement de crédits autorisée en matière d’aide juridictionnelle jusqu’en 2012 permet une dépense supérieure aux crédits inscrits. En effet, la dépense d’aide juridictionnelle est minorée des sommes recouvrées par les services du Trésor sur la partie perdante lorsque le jugement lui impute les dépens et qu’elle n’est pas elle-même bénéficiaire de l’aide juridictionnelle, ces sommes donnant lieu à un rétablissement de crédit. En 2012 le montant des crédits rétablis, en toute fin de gestion, a été de 4,42 M€ (contre 6,7 M€ en 2011). L’essentiel des crédits de l’action majorés des rétablissements de crédits permet de rétribuer les avocats par l’intermédiaire des CARPA ; ces dernières, pour faire face à cette dépense, disposent d’une dotation annuelle versée par le ministère de la Justice, à laquelle s’ajoutent les versements au titre de la contribution pour l’aide juridique (CPAJ) et l’excédent de trésorerie constitué par la différence entre les dotations des années antérieures et les paiements effectués au profit des avocats. En raison de l’existence d’un volant de trésorerie au 1er janvier, la dépense assumée dans l’année par les CARPA peut être différente des dotations versées par le ministère. Cet excédent de trésorerie représentait 2 mois environ de fonds de roulement soit 56 M€ en fin d’année 2012 (contre 71,4 M€ fin 2011). Ce volant de trésorerie est destiné à permettre aux CARPA de faire face aux demandes de paiements des avocats en début d’année alors que le versement de la provision initiale par les cours d’appel n’est pas encore effectué. La rétribution des avocats pour l’aide juridictionnelle et les aides à l’intervention a été assurée en partie par un prélèvement de 15,4 M€ sur le fonds de roulement. Enfin, pour compléter les crédits budgétaires destinés au règlement des missions d’aide juridictionnelle aux avocats, la loi de finances rectificative pour 2011 a instauré une contribution pour l’aide juridique, taxe que doit acquitter chaque justiciable qui intente une procédure en matière civile et administrative. La contribution est affectée au Conseil national des barreaux qui la répartit entre les barreaux et confie, dans le cadre d’une convention, à l’Union nationale des caisses des règlements pécuniaires des avocats (UNCA) la gestion du versement du produit de la contribution aux Caisses des règlements pécuniaire des avocats (CARPA). En 2012 le produit de la contribution au CNB s’est élevé à 54,39 M€.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 229 -->
 
 ### La dépense effective
 
@@ -8736,7 +8513,6 @@ La dépense 2012 concerne :
 - les droits de plaidoirie.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Les dotations aux CARPA
 
@@ -8777,7 +8553,6 @@ Aide à l’intervention de l’avocat au cours de la garde à vue : 36,62 M€ 
 <!-- /tableau -->
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 231 -->
 
 Aide à l’intervention de l’avocat au cours d’une médiation ou d’une composition pénale : la dépense budgétaire est de 0,25 M€ pour un versement par les CARPA aux avocats à hauteur de 0,24 M€ (contre 0,23 M€ dans le PAP soit 4 181 missions à 55 €). Aide à l’intervention de l’avocat pour l’assistance d’un détenu : des crédits ont été attribués aux CARPA pour 4,29 M€ pour un montant de versement par ces dernières de 4,42 M€ (contre 3,4 M€ dans le PAP, soit 32 380 missions à 105 €). Le montant de la TVA a augmenté de 0,104 M€ en 2012. Rétribution des autres auxiliaires de justice : Les principales dépenses en CP concernent la rétribution des experts (11,55 M€), la rétribution des avoués et des avocats à la Cour de cassation et au Conseil d’État (8,69 M€), la rétribution des enquêteurs (5,42 M€), la rétribution des huissiers (4,63 M€). La dépense budgétaire de 30,69 M€, à peu près équivalente à celle de 2011, est inférieure de près de 6 M€ à la prévision. On constate une baisse de 1,44 M€ (-14 %) des rétributions versées aux avoués et avocats à la Cour de cassation en raison de la suppression au 1er janvier 2012 de la profession d’avoué. Cette dépense n’a pas eu cependant d’effet en année pleine, les mémoires continuant à être payés en 2012 au titre des années antérieures. En revanche, les dépenses d’experts progressent de 0,5 M€ (+5 %), ainsi que celles concernant les enquêteurs de 0,65 M€ (+13 %) et celles afférentes aux huissiers de 0,25 M€ (+6 %). Protocoles d’amélioration de la défense des justiciables conclus entre les juridictions et les barreaux : La dépense est de 5,67 M€ correspondant au règlement de 38 protocoles. La prévision dans le PAP portait sur 41 protocoles avec un montant moyen de 137 000 € par protocole soit 5,6 M€ auquel s’ajoute un montant de 0,07 M€ au titre des années antérieures. Convention pour l’organisation matérielle de la garde à vue et de la retenue douanière : La dépense est de 2,35 M€ correspondant au règlement de 41 conventions. Il était prévu 0,75 M€ dans le PAP au titre de cette dépense. Les droits de plaidoirie : 1,33 M€ ont été versés à la caisse nationale des barreaux français au titre des sommes dues par l’État aux missions achevées avant le 1er janvier 2011 et ayant fait l’objet d’un règlement en 2012. ACTION n° 02 : Développement de l’accès au droit et du réseau judiciaire de proximité
 
@@ -8789,7 +8564,6 @@ Aide à l’intervention de l’avocat au cours d’une médiation ou d’une co
 <!-- /tableau -->
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### CRÉDITS OUVERTS SUR LES TITRES 3 ET 6
 
@@ -8820,7 +8594,6 @@ Selon les données Chorus, les montants consommés pour l’équipement des MJD 
 Par ailleurs, 26 000 € en AE et CP qui avaient été mis à disposition des BOP de Douai et de Bordeaux pour la dotation de premier équipement des nouvelles MJD de Château-Thierry et d’Ussel ont finalement été utilisés, avec l’accord du SADJAV, pour les associations de médiation familiale et d’espaces de rencontre, en raison de la suspension de ces deux projets de création.
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 233 -->
 
 Utilisation des crédits de fonctionnement courant pour les contacts Visio-Justice Les Contacts Visio-Justice sont des équipements qui permettent aux usagers accueillis dans les MJD de contacter la juridiction distante et d’échanger des documents avec cette dernière. 141 084 € en AE et en CP mis à la disposition des cours d’appel ont été destinés à 4 contacts visio-justice des nouvelles MJD (Romilly-sur-Seine, Romorantin-Lanthenay, Saint-Lô et Loudéac), ainsi qu’à l’installation d’une borne usager CVJ à la MJD de Faulquemont permettant de relier le TGI de Sarreguemines à cette MJD.
 
@@ -8846,7 +8619,6 @@ Les crédits de l’action 2 sur le titre 6 sont utilisés pour la participation
 Le montant des crédits utilisés sur le titre 6 pour cette action s’est élevé en 2012 à 4 997 880 € en AE et à 5 043 224 € en CP (contre 4 804 088 € en AE et 4 870 887 € en CP en 2011, soit +3,5 % en CP par rapport à 2011). Le montant des AE 2012 utilisées s’est élevé à 5 094 063 € avec le montant des reprises de 96 183 € en AE utilisées au titre des années antérieures. La consommation des crédits 2012 s’élève ainsi à 4 974 929 € en AE et à 5 020 273 € en CP. Les CDAD Un montant total de crédits de 4 631 380 € en AE et en CP (contre 4 547 633 € en 2011, soit +1,84 %) a été mis à disposition des BOP locaux.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Cette dotation totale de 4 631 380 € en AE et en CP a été dédiée pour :
 
@@ -8863,7 +8635,6 @@ Cette dotation totale de 4 631 380 € en AE et en CP a été dédiée pour :
 - 4 réserves parlementaires mises à exécution au profit d’associations locales intervenant en matière d’accès au droit, suite à l’adoption au titre de la LFI 2012 de l’amendement de majoration du 16 novembre 2011 de l’Assemblée nationale (n° II-26) de 5 500 € en AE et en CP.
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 235 -->
 
 ### Analyse des déterminants de la dépense en exécution et écarts avec la prévision initiale (PAP 2012)
 
@@ -8903,7 +8674,6 @@ Les dépenses au titre du fonctionnement résultent d’erreurs d’imputation.
 La dotation LFI initiale pour l’action 03 « aide aux victimes » s’élève à 10 212 504 € en AE et en CP suite à l’amendement de majoration de 25 000 € en AE et en CP (n° II-26 de l’Assemblée nationale), en date du 16 novembre 2011. Pour pérenniser les bureaux d’aide aux victimes existants et pour éviter la disparition d’une quarantaine d’associations locales d’aide aux victimes qui étaient confrontées à de sérieuses difficultés financières notamment suite au désengagement financier du FIPD, de la politique de la ville et des collectivités territoriales, la dotation LFI 2012, en diminution de -1,21 % en CP par rapport à la dotation finale de 2011 pour l’aide aux victimes (10 337 519 € en CP), n’a pas fait l’objet de réserve de précaution.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### Mobilisation et utilisation des crédits disponibles
 
@@ -8930,7 +8700,6 @@ Les crédits ouverts de 10 212 504 € ont été affectés en AE et CP à hauteu
 - 22 760 € en AE et CP pour le soutien de l’association d’aide aux victimes de Seine-Saint-Denis, SOS VICTIMES 93, qui poursuit la dernière année du dispositif expérimental « Femmes en très grand danger», et des associations SOS Aide aux Habitants et Viaduq qui participent à Strasbourg à la deuxième année d'expérimentation de la téléprotection des femmes. Les associations ou fédérations nationales Les crédits consommés pour les actions nationales d’aide aux victimes et pour les réserves parlementaires se sont élevés en 2012 à 1 649 700 € en AE et CP (contre 1 599 694 € en AE et 1 660 000 € en CP en 2011 hors accidents collectifs et procès exceptionnels, soit une diminution de -0,62 % par rapport à 2011). Aucun crédit du fonds de réserve pour les accidents collectifs et les procès exceptionnels n’a été utilisé au niveau national en 2012 ; les crédits ont été mis à disposition des BOP locaux pour le soutien des associations locales concernées.
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 237 -->
 
 La dotation de 1 624 700 € en AE et en CP utilisée pour les actions nationales d’aide aux victimes s’est décomposée en :
 
@@ -8950,7 +8719,6 @@ L’exécution du budget de l’action 03 est globalement conforme aux crédits 
 <!-- /tableau -->
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Accès au droit et à la justice Programme n° 101 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -8990,7 +8758,6 @@ Les crédits disponibles ont été affectés à hauteur de :
 - 42 000 € en AE et en CP pour les réserves parlementaires. Le montant des crédits consommés selon les données de Chorus s’est élevé à 2 804 350 € en AE et en CP et a excédé, suite à des mouvements de fongibilité, de 70 078 € en AE et en CP le montant total des crédits mis à disposition des cours d’appel.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 101 Accès au droit et à la justice 239 -->
 
 Les associations locales Les associations de médiation familiale et d'espaces de rencontre sont confrontées à une demande croissante, et à des difficultés financières principalement en raison du désengagement financier des autres partenaires (CAF, DDCS, collectivités territoriales), qui mettent en péril la poursuite de leur activité et le service rendu aux familles. Le total de la dotation 2012 mise à disposition des cours d’appel (2 605 272 € en AE et en CP contre 2 588 996 € en AE et en CP en 2011, soit +0,63 %) a permis de soutenir le réseau des 93 associations locales de médiation familiale, des 79 espaces de rencontre parent(s)/enfants et des 85 structures qui ont une activité mixte regroupant la médiation familiale et les espaces de rencontre. Des cours d’appel ont redéployé des crédits au profit de cette action ; les consommations se sont avérées de ce fait légèrement supérieures (2 675 350 € en AE et en CP) aux crédits qui ont été mis à disposition des cours d’appel pour cette action. Les Fédérations et associations nationales Un montant de 87 000 € en AE et CP a été alloué aux fédérations et aux associations nationales de médiation familiale et d’espaces de rencontre dans le cadre de conventions annuelles d’objectifs conclues par le ministère de la Justice avec ces dernières. Partenaires privilégiés du ministère de la Justice, ces fédérations et associations nationales participent soit à des instances de concertation, soit à des groupes de travail et de réflexion et animent des réseaux locaux d’associations spécialisées dans ces missions de service public. La dotation accordée en 2012 a été en progression de +14,47 % par rapport à celle de 2011 (76 000 € en AE et en CP). Les réserves parlementaires Suite à l’amendement de majoration (n° II-26 de l’Assemblée nationale), en date du 16 novembre 2011, 5 réserves parlementaires, gérées au niveau central, ont été mises à exécution au profit de 5 associations locales pour un montant de 42 000 € en AE et CP.
 
@@ -8999,7 +8766,6 @@ Les associations locales Les associations de médiation familiale et d'espaces d
 Les écarts avec la programmation initiale résultent du transfert des crédits effectué au titre de la fongibilité qui a été rendu nécessaire par le souci de permettre aux associations de poursuivre leur activité qui constitue un des moyens de la politique des juridictions en matière familiale.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Accès au droit et à la justice Programme n° 101 ANALYSE DES COÛTS PLR 2012 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -9053,7 +8819,6 @@ P166 Justice judiciaire
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 101 Accès au droit et à la justice 241 -->
 
 ### DÉPENSES EXÉCUTÉES APRÈS VENTILATION OU « DÉPENSES COMPLÈTES »
 
@@ -9101,7 +8866,6 @@ Les crédits issus du programme 166 « Justice judiciaire» relatifs aux dépens
 \1. -des ETP travaillant respectivement dans les bureaux d’aide juridictionnelle (BAJ) et dans les maisons de justice et du droit (MJD) ; 2. -des surfaces occupées par les conseils départementaux d’accès au droit (CDAD). Les crédits issus du programme 310 « Conduite et pilotage de la politique de la justice » concernent les charges de direction, d’administration, de gestion, de contrôle ou d’analyse, ainsi que les dépenses de fonctionnement qui s’y rattachent. Ces charges sont liées au personnel d’administration centrale du programme 310 qui concourt indirectement à la mise en œuvre des actions du programme 101. Les crédits afférents sont répartis au prorata des ETPT que compte chacune des actions du programme « Accès au droit et à la justice ».
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Accès au droit et à la justice Programme n° 101 ANALYSE DES COÛTS PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9126,7 +8890,6 @@ Le montant des crédits déversés par les autres programmes, constitués à 89 
 S’agissant de l’impact de l’ensemble des déversements, la contribution des autres programmes à l’action 02, et plus particulièrement celle du programme 166 « Justice judiciaire », double très largement, comme à l’accoutumée, la consommation de cette action. L’action 02 représente 3,9 % du programme après déversement contre 1,8 % avant. Cela s’explique par le fait que ce sont, pour 78 %, des personnels judiciaires de catégorie B (greffiers) qui sont affectés dans les structures locales d’accès au droit et en particulier les MJD, contre 21 % de personnels de catégorie C.  Cette politique d’affectation des personnels en MJD répond ainsi aux exigences des objectifs du programme d’apporter une information de qualité aux usagers.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2012 ANALYSE DES COÛTS Programme n° 101 Accès au droit et à la justice 243 -->
 
 Enfin, après contribution, seul le poids de l’action 02 « accès au droit et développement du réseau judiciaire de proximité » varie de manière sensible pour les raisons évoquées sur le titre 2 lié à cette action. Le poids des autres actions reste relativement stable, notamment celui de l’aide juridictionnelle qui représente 92 % du programme après déversement contre 94 % avant. COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -9164,7 +8927,6 @@ L’analyse des coûts complets laisse apparaître les éléments suivants :
 - pour les charges à payer, se conforte toujours la tendance qui s’affichait depuis 2006. En effet, la quasi-totalité de l’impact des charges calculées en fin d’exercice se concentre sur les crédits d’intervention de l’aide juridictionnelle qui représentant en coûts complets également plus de 90 % des crédits du programme. Désormais totalement comptabilisées dans Chorus, les charges à payer tendent vers une fiabilisation de leur volume qui s’explique toujours par le fait que les admissions à l’aide juridictionnelle donnent lieu à une dépense lors de l’achèvement de la mission de l’avocat, de l’officier public ou ministériel ou de l’auxiliaire de justice, et que compte tenu de la durée moyenne des procédures, seule une partie des admissions donne lieu à paiement l’année même où l’aide est accordée ;
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Accès au droit et à la justice Programme n° 101 ANALYSE DES COÛTS PLR 2012 -->
 
 - pour les charges constatées d’avance, les montants qui étaient anciennement comptabilisés en compte 486 pour le programme 101, sont, depuis l’exercice 2012, retracés dans des comptes qui ne sont pas repris dans le cadre de la CAC. Ce changement d’imputation comptable génère un montant nul des charges constatées d’avance pour le programme ;
 
@@ -9181,7 +8943,6 @@ Après intégration des déversements des autres programmes, et à l’instar du
 Cette année encore, l’exercice de l’analyse des coûts complets permet d’effectuer le constat que le calcul du montant des coûts directs, associé aux déversements des autres programmes, n’est pas en mesure de bouleverser significativement la hiérarchie des actions tant l’aide juridictionnelle domine le programme de l’accès au droit et à la justice.
 
 <!-- p. 245 -->
-<!-- entete-page: PROGRAMME 310 -->
 
 # Conduite et pilotage de la politique de la justice
 
@@ -9201,7 +8962,6 @@ Cette année encore, l’exercice de l’analyse des coûts complets permet d’
 <!-- /sommaire -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Conduite et pilotage de la politique de la justice Programme n° 310 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -9222,7 +8982,6 @@ La politique immobilière du ministère a été modifiée au cours de l’année
 Le programme a également mis en œuvre l’impulsion souhaitée en matière informatique et présentée dans le cadre de la politique de modernisation de l’action publique et du budget triennal 2013-2015. Le déploiement de l’application pénale Cassiopée s’est achevé avec le passage sur ce logiciel des tribunaux de grande instance franciliens. La sous-direction de l’informatique et des télécommunications du secrétariat général a commencé à faire évoluer ses indicateurs afin de suivre la performance des projets informatiques de la Chancellerie (plateforme nationale des interceptions judiciaires, Genesis, système d’information décisionnelle). Dans le même temps, un chantier spécifique est mené pour assurer une disponibilité 7 jours sur 7, 24 heures sur 24, des applications qui alimentent les juridictions et les services du ministère.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 310 Conduite et pilotage de la politique de la justice 247 -->
 
 La décision de relogement des services centraux du ministère a été prise fin 2011. Les services centraux du ministère seront regroupés, au cours du second semestre 2015, sur deux sites : Vendôme et le Millénaire 3 (Paris 19e) dont la construction débutera en 2013. Cette opération immobilière d’envergure a déjà eu un important impact sur le programme 310, notamment en termes de conduite de projet ; elle constitue un enjeu majeur pour un meilleur fonctionnement et la rationalisation des services du ministère, notamment en ce qui concerne les implantations immobilières et les fonctions support. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9253,7 +9012,6 @@ La décision de relogement des services centraux du ministère a été prise fin
 ### INDICATEUR 5.2 Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -9281,7 +9039,6 @@ Pour chaque année de référence N, est calculé le pourcentage de décrets d�
 En matière pénale, la direction des affaires criminelles et des grâces (DACG) n’a été à l’initiative d’aucun texte d’application au cours de l’année 2012, car les décrets d’application qu’appelaient les lois adoptées en 2011 avaient été pris au cours de cette même année. En matière civile, la direction des affaires civiles et du sceau (DACS) a élaboré ou participé à la rédaction de vingt-cinq décrets d’application des lois. Ces textes font application de trente-huit dispositions contenues dans des normes législatives et nécessaires à leur application. Parmi ces vingt-cinq décrets, sept ont été pris dans un délai de six mois et neuf dans un délai compris entre six et douze mois. En revanche, neuf décrets ont été pris au-delà du délai d’un an. Ils portent principalement sur l’application de la loi n°2010-1609 du 22 décembre 2010 relative à l'exécution des décisions de justice, aux conditions d'exercice de certaines professions réglementées et aux experts judiciaires et de la loi n° 2011-331 du 28 mars 2011 de modernisation des professions judiciaires ou juridiques et certaines professions réglementées. Ces décrets ont nécessité une concertation plus importante avec les professions judiciaires, ce qui a entraîné un allongement certain du délai de publication.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 310 Conduite et pilotage de la politique de la justice 249 -->
 
 ### OBJECTIF n° 2 : Optimiser la gestion des projets immobiliers
 
@@ -9323,7 +9080,6 @@ En matière pénitentiaire, le nombre d’opérations confiées à l’agence po
 En revanche, le nombre d’opérations en dépassement de coût est inférieur aux prévisions du PAP. De même, le pourcentage de surcoût des opérations confiées à l’APIJ est en baisse par rapport à 2011.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 3 : Optimiser la gestion logistique des services centraux
 
@@ -9364,7 +9120,6 @@ Source : secrétariat général, Sous-direction de l’informatique et des tél�
 Ce taux est constitué du rapport entre le nombre pondéré des sites déployés au 31 décembre de l’année et le nombre pondéré total de sites (ces derniers incluent tous les TGI, hors Paris, Nouvelle-Calédonie et Polynésie française qui font l’objet d’un traitement spécifique). Les 19 plus grands sites se sont vus affectés d’un coefficient d’augmentation de 1,5 en raison de leur taille plus importante et du délai de migration nécessaire pour assurer l’accompagnement adéquat des utilisateurs. Il est rappelé que, dans le cadre des travaux du PAP 2011 conduits en 2010, le mode de calcul de l’indicateur avait été révisé pour inclure les six plus gros sites de l’Ile de France (hors Paris) qui n’étaient pas, jusque là, dans le périmètre du projet.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 310 Conduite et pilotage de la politique de la justice 251 -->
 
 ### INDICATEUR 4.2 : Ratio d’efficience bureautique
 
@@ -9412,7 +9167,6 @@ La publication d'un tel indicateur a été rendue possible par la mesure de la q
 La durée moyenne d'indisponibilité est calculée de la manière suivante. Pour chacune des applications, le nombre de minutes d'indisponibilité pendant lesquelles un événement a rendu l'application inutilisable partiellement ou totalement est cumulé sur le mois. Cette mesure est ramenée en heures et est effective chaque mois. Une moyenne est ainsi calculée pour l'ensemble de ces 6 applications sur l'année.
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Conduite et pilotage de la politique de la justice Programme n° 310 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -9449,7 +9203,6 @@ Il s’agit d’un ratio entre les effectifs gérants en ETPT (c'est-à-dire les
 L’indicateur d’efficience de la gestion des ressources humaines traduit les spécificités de la mission « Justice », notamment l’intégration de la gestion des ressources humaines au sein de chacun des programmes et des niveaux de déconcentration de cette gestion différents d’un programme à l’autre.
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 310 Conduite et pilotage de la politique de la justice 253 -->
 
 ### INDICATEUR 5.2 : Part des bénéficiaires de l’obligation d’emploi prévue par la loi n°87-517 du 10 juillet 1987
 
@@ -9472,7 +9225,6 @@ Commentaires techniques
 Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires de l’obligation d’emploi prévue par la loi n° 87-517 du 10 juillet 1987. Les données relatives à la réalisation 2012 seront disponibles à la fin du premier semestre 2013.
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -9527,7 +9279,6 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 310 Conduite et pilotage de la politique de la justice 255 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -9574,7 +9325,6 @@ Cet indicateur mesure annuellement et en pourcentage la part des bénéficiaires
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### PRÉSENTATION PAR ACTION DES CHARGES CONSTATÉES
 
@@ -9595,7 +9345,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 310 Conduite et pilotage de la politique de la justice 257 -->
 
 <!-- tableau id=p257-t236 pages=257 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9634,7 +9383,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Conduite et pilotage de la politique de la justice Programme n° 310 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9681,7 +9429,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 310 Conduite et pilotage de la politique de la justice 259 -->
 
 <!-- tableau id=p259-t162 pages=259 -->
 - **Titre** : OUVERTURE PAR VOIE DE FONDS DE CONCOURS
@@ -9721,7 +9468,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -9771,7 +9517,6 @@ Sont reportés dans le tableau ci-dessous les coûts directs par action arrêté
 En fin d’année, le programme 310 a fait l’objet de diverses mesures d’annulation et d’ouverture de crédits de titre 2 : Décret d'avance n°2012-1333 du 30 novembre /2012 au profit de la DAP –4 070 000 Décret n°2012-1376 du 10 décembre 2012 portant virement de crédit 200 000 Décret de transfert n°2012-1411 du 18 décembre 2012 au profit du CAS »Pensions » –2 480 000
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 261 -->
 
 Le décret d’avance du 30 novembre 2012 a eu pour objet, en partie, le remboursement de la masse salariale des agents du programme 107 « administration pénitentiaire » mis à disposition sur les plates-formes interrégionales mises en place au 1er janvier 2012 à hauteur de 1,3 M€. DÉPENSES DE PERSONNEL
 
@@ -9827,7 +9572,6 @@ Les crédits par catégorie n’incluent pas les prestations sociales ne décomp
 <!-- /tableau -->
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Le tableau ci-dessus, à l’égal de celui inscrit dans le PAP, ne tient pas compte des transferts d’emplois opérés en gestion 2012.  Le schéma d’emploi prévu en PAP 2012 comprenait en parallèle une diminution de 30 ETP et plusieurs mesures de transfert à hauteur de 388 ETP, soit un solde de création de 358 ETP. Les mesures de transfert se déclinent ainsi : 381 ETP au titre de la constitution des plateformes interrégionales, 10 ETP au titre de la réforme de l’inspection générale des services judiciaires et 3 ETP transférés vers d’autres ministères. Les transferts en provenance des autres programmes pour la constitution des plateformes interrégionales s’étant révélés moins importants que prévu, le programme a dû procéder à des recrutements de nouveaux personnels expliquant l’écart à la prévision initiale. Le schéma d’emploi réalisé s’élève à 332 ETP dont 195 ETP par transfert des autres programmes de la mission, Le solde correspond à des recrutements d’agents non titulaires au profit de ces plateformes interrégionales.
 
@@ -9852,7 +9596,6 @@ Cette méthode de décompte avait pour conséquence de compter plusieurs fois de
 - 11,62 % de magistrats de l’ordre judiciaire, - 41,53 % de personnels d’encadrement, - 5,08 % de personnels de catégorie B, métiers du greffe, de l’insertion et de l’éducatif, - 11,56 % de personnels de catégories B, administratifs et techniques, - 30,21 % de personnels de catégorie C administratifs et techniques.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 263 -->
 
 Il convient de noter que tous les magistrats sont classés dans la catégorie « magistrats » à l’exception de ceux qui sont détachés sur des fonctions d’encadrement supérieur telles que directeur, chef de service ou sous-directeur, qui sont classés comme « personnels d’encadrement ».
 
@@ -9900,7 +9643,6 @@ Il convient de noter que tous les magistrats sont classés dans la catégorie «
 L’écart entre la prévision et la réalisation sur l’action 4 gestion de l’administration centrale est principalement liée au fait que les transferts d’emplois au titre des plateformes interrégionales de service de la part des autres programmes de la mission justice ne se sont pas réalisés comme initialement prévu. Les transferts en provenance de la DSJ ont été moins importants que prévu compte tenu du maintien de pôles Chorus spécifiques pour la direction des services judiciaires. Les transferts en provenance de l’administration pénitentiaire ont été moins nombreux que prévus, ce qui a nécessité de procéder à des recrutements, ce qui a entraîné une moindre consommation du plafond d’emplois. L’écart entre la prévision et la réalisation sur l’action 10 est liée au mode de décompte par Chorus des médecins vacataires employés par le ministère pour la médecine du travail.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p264-t150 pages=264 -->
 - **Titre** : INDICATEURS DE GESTION DES RESSOURCES HUMAINES
@@ -9943,7 +9685,6 @@ Effectifs gérants: Il s'agit des effectifs du département des ressources humai
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 265 -->
 
 <!-- tableau id=p265-t248 pages=265 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -9976,7 +9717,6 @@ Les mesures prises en faveur de la garantie individuelle du pouvoir d’achat (0
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### GLISSEMENT VIEILLESSE-TECHNICITÉ
 
@@ -10026,7 +9766,6 @@ Les congés longue durée, initialement budgétés sur la catégorie 23 (prestat
 <!-- /tableau -->
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 267 -->
 
 Les dépenses d'action sociale sont retracées dans l'action 10 du programme. Les types de dépenses « Mutuelles, associations » et « Prévention / secours » comprennent les dépenses facultatives et obligatoires correspondant à des actions de nature distincte.
 
@@ -10058,7 +9797,6 @@ Enfin, il convient de noter que le type de dépenses « Autres » est constitué
 <!-- /tableau -->
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -10179,7 +9917,6 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^313]: 313 605 780
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 269 -->
 
 ### ANALYSE DES RÉSULTATS
 
@@ -10190,7 +9927,6 @@ Les engagements sur années antérieures non couverts par des crédits de paieme
 - Les projets informatiques : 10 M€ engagés sur tranche fonctionnelle - Les baux immobiliers : 40 M€ En 2012, les CP liquidés sur engagements des années antérieures se sont établis à 19 M€, montant en forte baisse par rapport à 2011 où 32,5 M€ avaient été liquidés sur des engagements antérieurs.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -10228,7 +9964,6 @@ Il s’agit des frais de représentation de l’État-major et des dépenses li�
 Ces dépenses d’intervention du programme 310 correspondent aux subventions aux associations de la Garde des Sceaux pour un montant de 653 063 €. Ces dépenses s’élevaient à 685 440  € en 2011 elles ont connu une baisse de 5 % en 2012.
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 271 -->
 
 <!-- tableau id=p271-t147 pages=271 -->
 - **Titre** : ACTION n° 02 : Activité normative
@@ -10264,7 +9999,6 @@ Les personnels (137 ETPT) de l’action n°03 se répartissent entre l’inspect
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les dépenses de fonctionnement courant rattachées à l’action n°03 sont réparties de la manière suivante :
 
@@ -10296,7 +10030,6 @@ Les personnels (597 ETPT) de l’action n° 04 se répartissent entre :
 - les agents du secrétariat général (hors sous-direction de la statistique et des études, sous-direction de l’informatique et des télécommunications et bureau de l’action sociale et des conditions de travail), - ceux mis à disposition d’organismes extérieurs. Les crédits d’accompagnement des magistrats de liaison correspondant à la rémunération des secrétariats de ces personnels à l’étranger et les effectifs afférents (6 ETPT représentant 12 agents à 50 %) sont inscrits sur cette action.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 273 -->
 
 Les effectifs de cette action sont pour l’essentiel sur statut d’administration centrale comme la plupart des effectifs du programme 310. Les personnels de la sous-direction de l’immobilier exercent leur activité au sein de la sous-direction et des plateformes interrégionales de services. Depuis le 1er janvier 2012, cette action comprend les agents transférés des programmes 107 et 182 en vue de la mise en place des plateformes Chorus. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -10340,7 +10073,6 @@ Dépenses CP Effectifs Ratio dépenses
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p274-t136 pages=274 -->
 - **Titre** : La répartition des autorisations d’engagement pour 2012 est la suivante :
@@ -10379,7 +10111,6 @@ Il s’agit des dépenses liées au fonctionnement des sites parisiens et des pl
 - les dépenses d’entretien, de maintenance et d’aménagements intérieurs des bâtiments (le nettoyage, la maintenance, le gardiennage, les fluides, la téléphonie fixe et mobile, les fournitures de bureaux, le remplacement de mobilier, la reprographie, les frais de correspondance, les déménagements et les dépenses liées au parc automobile, remplacement de véhicules, carburant, réparations) ; Il convient cependant de noter que les dépenses de téléphonie, d’impressions et de fournitures de bureau ont diminué en 2012. De nombreux gains ont également été réalisés du fait de la réduction du parc automobile ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 275 -->
 
 - les rémunérations des personnels mis à disposition auprès de l’administration centrale par les organismes (ASP-CNASEA, RATP, SNCF) représentent 175 150 € pour un semestre. La réalité du coût 2012 de ces rémunérations avoisine 350 000 € ;
 
@@ -10418,7 +10149,6 @@ L’augmentation de la dépense de ce poste entre 2011 et 2013 s’explique nota
 Ces crédits, relevant du programme 310, ne couvrent pas l'intégralité des actions communication dont une partie relève d'autres programmes (directions de réseaux). Ils couvrent cependant l'ensemble de la communication ministérielle institutionnelle, visant à expliquer et à valoriser la Justice auprès des Français, selon des axes définis qui correspondant à des cibles spécifiques : un axe pédagogique auprès des enseignants ou des jeunes pour faire connaitre le fonctionnement et les principes de la justice, un axe juridique auprès des juristes et professionnels du droit pour accompagner les évolutions normatives,  un axe grand public pour diffuser des réformes de société ou organiser les recrutements, un axe interne auprès des magistrats et personnels pour la conduite du changement et la modernisation des pratiques.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les temps forts de la communication ministérielle 2012 ont été :
 
@@ -10459,7 +10189,6 @@ Ces dépenses couvrent le fonctionnement courant du Casier judiciaire national, 
 - le développement des compétences au travers des actions de professionnalisation visant d’une part à favoriser l’adaptation immédiate au poste de travail des agents nouvellement recrutés (formation d’adaptation à l’emploi et formations prises de poste) et d’autre part à répondre à l’évolution prévisible des métiers.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 277 -->
 
 Ces actions se distinguent par différents dispositifs de formation tels que les dispositifs organisés pour renforcer les compétences en matière de management et de gestion des ressources humaines (89 874 €), d’accueil et de sensibilisation à l’environnement professionnel ou des dispositifs de formation métier destinés à accompagner la modernisation des services et axés sur les missions spécifiques du ministère (31 972 €). En 2012, ces actions de formation ont concerné 285 stagiaires pour un volume total de 867 journées de formation.
 
@@ -10480,7 +10209,6 @@ Les éléments relatifs aux subventions pour charge de service public figurent d
 - l’Établissement public du palais de justice de Paris (EPPJP) : 1 286 254 € en AE et CP. Les dépenses s’élevaient à 12 368 585 € en AE=CP en 2011. L’évolution entre 2011 et 2012 est due à la fin de l’assujettissement à la TVA de la subvention versée à l’APIJ.
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p278-t150 pages=278 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10513,7 +10241,6 @@ Il s’agit d’une part, du versement des « Prix initiative Justice 2011 » po
 Cette action constitue le support budgétaire des crédits de la sous-direction de l’informatique et des télécommunications (SDIT) qui relève du Secrétaire général. Ses moyens se composent essentiellement de crédits de personnel, de fonctionnement et d’investissement. En particulier, les crédits en faveur des grands projets informatiques sont inscrits sur cette action. Dans le cadre de la politique de modernisation de l’action publique, les systèmes d'information et de télécommunication constituent un levier majeur, destinés tout à la fois à améliorer l’efficacité de l’action de la justice et les conditions de travail des agents du ministère. Les orientations retenues ont vocation à développer la dématérialisation, à améliorer la transversalité entre les différentes directions du ministère, l’urbanisation des systèmes d’informations, la méthodologie et le pilotage des projets. En effet, l'un des plus importants leviers d’action pour le bon fonctionnement de la justice réside dans l'extension, la fiabilisation et l'interconnexion des systèmes d’information.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 279 -->
 
 La conduite de ces chantiers informatiques nécessite en particulier la réalisation d’importants investissements pour la sécurisation des infrastructures de réseau et des plateformes techniques de production utilisées par le ministère de la Justice et à la mise en place d’outillage technique adapté (signature électronique, éditique, archivage, téléprocédures, plate-forme d'échanges, etc.…). Toutefois, il est difficile dans la programmation budgétaire en LFI de distinguer finement les éléments de la dépense qui relèvent des crédits de fonctionnement de ceux qui relèvent des crédits d’investissement, compte-tenu des règles d'immobilisation comptables qui s'appliquent commande par commande. C’est pourquoi, si le taux de consommation en AE des dépenses totales hors titre 2 s’élève globalement à 99,32 % (pour des crédits ouverts à hauteur de 80,97 M€), il est au final inégalement réparti entre titre 3 (122 % de la prévision) et titre 5 (40 % de la prévision). Il est à noter en particulier que certaines dépenses effectuées au titre des grands projets et des travaux d'infrastructure sous-jacents viennent s’ajouter aux dépenses de fonctionnement habituelles. EFFECTIFS
 
@@ -10534,7 +10261,6 @@ Les dépenses de fonctionnement portent sur le maintien en condition opérationn
 Les tierces maintenances applicatives correspondent au maintien en condition opérationnelle des applications qui sont déjà déployées sur les sites du ministère. Ces prestations comprennent notamment la correction des anomalies, la prise en compte des améliorations technologiques, et les évolutions diverses, qu'il s'agisse de la règlementation, des métiers ou des outils. Il est à noter que, pour des raisons comptables, ce poste inclut aussi la part de maintenance standard et corrective des grandes applications informatiques, ce qui explique d'un côté le volume important de ce poste au sein des dépenses de fonctionnement en titre 3, et de l'autre côté, à l'inverse, la part plus faible des dépenses d’investissement sur le titre 5 qui ne prennent en compte que la part de maintenance touchant aux évolutions fonctionnelles majeures de ces applications.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Ainsi, il est important de souligner le poids des dépenses en titre 3 concourant à la réalisation de certains grands projets : 8,62 M€ en AE et 3,4 M€ en CP pour la plate-forme des interceptions judiciaires (PNIJ) et 4 M€ en AE et 4,4 M€ en CP pour le projet Cassiopée.
 
@@ -10565,7 +10291,6 @@ Ce poste couvre les dépenses relatives aux droits d’usage et redevances des p
 Les coûts relatifs à ce poste de dépense assurent au ministère la disponibilité de ces applicatifs et d’une manière plus générale la qualité de service du système d'information. Au regard de leur montant, mais également des très importantes difficultés rencontrées dans la fixation des engagements de niveau de service avec la plupart des éditeurs, le ministère s'oriente depuis plusieurs années vers un recours toujours plus important à des prestations de service autour des logiciels libres. Ceci présente par ailleurs l'avantage d'accroître la part de la dépense orientée vers des sociétés de service directement intégrées au sein du tissu économique national ou européen, pour une qualité de service rendue au moins équivalente à celle obtenue par le biais des grands éditeurs.
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 281 -->
 
 Trois types de prestations sont regroupés :
 
@@ -10602,7 +10327,6 @@ Les projets de qualité de service techniques ont pour vocation d'améliorer la 
 En effet, ces opérations de fiabilisation sont rendues nécessaires par le déploiement de projets informatiques centralisés nécessitant un fonctionnement continu, en horaires ouvrés et non-ouvrés, tant pour le territoire métropolitain que l'outre-mer, tels que la plate-forme des interceptions judiciaires (PNIJ), la chaîne pénale nationale (Cassiopée), et le système d'information pénitentiaire (Genesis).
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p282-t150 pages=282 -->
 - **Titre** : DÉPENSES D’INVESTISSEMENT
@@ -10632,7 +10356,6 @@ STIJ. Le marché de réalisation a été notifié au quatrième trimestre 2010 e
 L'application Cassiopée (Chaîne applicative supportant le système d’information opérationnel pour le pénal et les enfants) a vocation à constituer le système d’information complet des juridictions de première instance pour leurs activités pénale et mineurs. Elle comprend un infocentre.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 283 -->
 
 Sa maîtrise d’ouvrage est formée principalement par la direction des services judiciaires et la direction des affaires criminelles et des grâces, et complétée par le secrétariat général pour les statistiques et la direction de la protection judiciaire de la jeunesse pour l’activité des juges pour enfants. La maîtrise d’œuvre est assurée par la sous-direction de l’informatique et des télécommunications.
 
@@ -10663,7 +10386,6 @@ Le projet Genesis doit permettre de refondre cette application pour permettre l�
 Pour mémoire, les dépenses en titre 3 relatives à GENESIS représentent par ailleurs 1,1 M€ en AE et 1,5 M€ en CP.
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### PROJET CASIER JUDICIAIRE : 0,18 M€ en AE et CP
 
@@ -10684,7 +10406,6 @@ Ces autres projets concernent principalement : - NPP « numérisation des procé
 Les dépenses d'intervention, d’un montant de 1 000 000 €, couvrent le financement du GIP-ADAJ (Actes dématérialisés entre les acteurs de la justice), groupement d'intérêt public formé avec la Caisse des dépôts et consignations pour promouvoir la dématérialisation des actes entre acteurs de la justice.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 285 -->
 
 Ce GIP porte essentiellement la réalisation de trois projets :
 
@@ -10718,7 +10439,6 @@ Les personnels (205 ETPT) de l’action n° 10 « action sociale ministérielle 
 Les dépenses en fonctionnement de l’action sociale et de l’action en faveur des personnes handicapées se sont élevées à 21,4 M€ en AE et 21,6 M€ en CP. Ces chiffres comprennent notamment une dépense de 103 446 € en AE et CP ayant été imputée par erreur sur l’action n°4 et non sur l’action n°10.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Conduite et pilotage de la politique de la justice Programme n° 310 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 La dotation 2012 pour l’action sociale hors titre 2, correspond à des prestations assurées par des organismes tiers et a été utilisée comme suit :
 
@@ -10753,7 +10473,6 @@ La dotation 2012 pour l’action sociale hors titre 2, correspond à des prestat
 - Logements (hors Fondation d’Aguesseau) : 0,57 M€ ont été utilisés pour le paiement d'entrées dans les lieux correspondant à des réservations faites les années antérieures.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 310 Conduite et pilotage de la politique de la justice 287 -->
 
 - Petite enfance : 0,15 M€ ont été dépensés au titre :
 
@@ -10768,7 +10487,6 @@ La dotation 2012 pour l’action sociale hors titre 2, correspond à des prestat
 Le budget consacré aux actions en faveur des personnels handicapés au sein du ministère provient exclusivement d'une contribution versée annuellement sur fonds de concours par le fonds pour l’insertion des personnes handicapées dans la fonction publique dans le cadre d'une convention triennale prolongée par accord entre le F.I.P.H.F.P. et le ministère pour tenir compte du fait que le fonds était en cours de réévaluation de sa procédure de référencement et ne souhaitait pas conclure de nouvelles conventions. En 2012, 1 M€ en AE/CP ont été rattachés par voie de fonds de concours au programme 310. Ce rattachement, ainsi que les ressources du programme, ont permis de mobiliser 1,58 M€ en AE et 1,53 M€ en CP pour le financement d'actions se rapportant essentiellement à la formation, à la communication et au recrutement d’auxiliaires de vie, de transport ou de travail ainsi qu'aux aménagements de postes.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2012 -->
 
 ## OPÉRATEURS
 
@@ -10812,7 +10530,6 @@ Le budget consacré aux actions en faveur des personnels handicapés au sein du 
 (*) Source : plafond voté en LFI 2011 ou le cas échéant en LFR pour la prévision et RAP 2011 pour la réalisation
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 289 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -10834,7 +10551,6 @@ L’Agence publique pour l’immobilier de la justice est un établissement publ
 La subvention versée à l’opérateur correspond à la LFI minorée des mises en réserve.
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2012 -->
 
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -10871,7 +10587,6 @@ La subvention versée à l’opérateur correspond à la LFI minorée des mises 
 (1) soumis à l’approbation du conseil d’administration Précisions sur le Tableau de financement abrégé : Dans la partie « Emplois » du « Tableau de financement abrégé », il manque 53 000 € dans le compte financier, qui se décomposent en 57 000 € de « produits exceptionnels » et 4 000 € en moins de « produits de cession », le montant total d’apport au fonds de roulement s’élève donc à 1 246 000 € au lieu de 1 299 000 €. Dans le cadre de conventions de mandat ou au titre du protocole attribuant la maitrise d’ouvrage de plein exercice à l’établissement conclu le 3 avril 2007 et renouvelé le 13 avril 2012, afin de financer les opérations immobilières qui lui ont été confiées, l’APIJ a reçu 23,1 M€ de crédits de paiement sur le programme 166 tandis que, compte tenu des crédits précédemment reçus, 34 M€ ont été dépensés pour des opérations judiciaires. De même, 112 M€ de crédits de paiement sur le programme 107 tandis que, compte tenu des crédits précédemment reçus, 151 M€ ont été dépensés pour des opérations judiciaires. Ces emplois et ressources relatifs aux opérations judiciaires constatés au compte financier ont été retraités afin de tenir comptes des quitus des opérations relatives au palais de justice de Meaux et aux établissements pour majeurs de Bourg-en-Bresse, Mont-de-Marsan et Rennes pour un montant total de près de 206 M€.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 291 -->
 
 ### DÉPENSES 2012 DE L’OPÉRATEUR PAR DESTINATION
 
@@ -10900,7 +10615,6 @@ La subvention versée à l’opérateur correspond à la LFI minorée des mises 
 L’Etablissement public du palais de justice de Paris (EPPJP) est un établissement public administratif dont la tutelle est exercée par le ministère de la justice. Ses modalités d’organisation et de fonctionnement sont déterminées par le décret n°2004-161 du 18 février 2004, modifié par le décret n°2010(43 du 12 janvier 2010 afin de recentrer la mission de l’établissement sur la construction du futur palais de justice de Paris. Dans ce cadre, les missions de l’établissement public et ses relations avec le ministère de la justice sont précisées par une convention d’assistance. La subvention versée à l’EPPJP en 2012 s’établit à 1 850 524 € toutes taxes comprises. Depuis 2011, le budget de l’établissement est rattaché à l’action n° 04 « Gestion de l’administration centrale » du programme 310 « Conduite et pilotage de la politique de la justice ». Le site des Batignolles a été retenu comme lieu d’implantation du futur palais de justice de Paris. L’acquisition de la parcelle par l’État est intervenue en décembre 2009. La procédure de consultation des entreprises en vue de l’attribution du contrat de partenariat a été lancée en juin 2010. Deux groupements, sélectionnés en juillet, ont proposé chacun trois projets conçus par des architectes de grand renom en novembre. Un projet par groupement a été retenu en mars 2011 et une phase de dialogue compétitif s’est engagée en juin. La désignation de l’attributaire pressenti a été réalisée au cours du quatrième trimestre 2011 et le contrat de partenariat a été conclu le 15 février 2012. S’agissant de la politique immobilière, le schéma pluriannuel de stratégie immobilière de l’EPPJP a été transmis à France Domaine, qui l’a jugé conforme et approuvé sans réserve en mai 2011.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2012 -->
 
 En application du décret n° 2006 208 du 22 février 2006, modifié par le décret n° 2010 43 du 12 janvier 2010 qui a conféré à l’APIJ la responsabilité de gérer directement les personnels et moyens de fonctionnement de l’Établissement public du palais de justice de Paris (EPPJP), les recettes comme les dépenses de fonctionnement de l’EPPJP sont désormais incluses dans les comptes de l’APIJ. L’EPPJP rembourse à l’APIJ les crédits correspondants dans les conditions prévues par une convention de gestion passée entre les deux établissements. Dans ce cadre, au cours de la gestion 2012, après la signature du contrat de partenariat, trois emplois ont été réaffectés à l’APIJ, d’une part, et des dépenses de fonctionnement ont conséquemment été revues à la baisse, d’autre part.
 
@@ -10952,7 +10666,6 @@ La subvention versée à l’opérateur correspond à la LFI minorée des mises 
 (1) soumis à l’approbation du conseil d’administration
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 293 -->
 
 Sont recensés au titre de l’investissement uniquement les crédits de paiement consommés au titre de l’opération : depuis 2010, en vertu de la convention conclue en application du décret du 12 janvier 2010 visé ci-dessous, aucune dépense d’investissement n’est en effet comptabilisée hors de l’opération. Figurent également au titre des ressources la subvention d’investissement correspondant aux crédits de paiement reçus au titre du programme 166 « Justice judiciaire », y compris les reports de crédits. Avant le rattachement du budget de l’établissement au programme 310 « Conduite et pilotage de la politique de la justice », ces éléments ne figuraient pas dans les précédents documents budgétaires. Les dépenses au titre de l’exercice 2012 sont notamment destinées à :
 
@@ -10993,7 +10706,6 @@ L'EPPJP n'a plus de personnels en gestion directe et rembourse à l'APIJ le coû
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. L'EPPJP n'a plus de personnels en gestion directe et rembourse à l'APIJ le coût des agents recrutés et gérés pour son compte par cet établissement.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2012 -->
 
 ### MISSION DE RECHERCHE "DROIT ET JUSTICE"
 
@@ -11017,7 +10729,6 @@ Cinq appels d’offres ont été lancés au cours de l’année 2012 :
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice OPÉRATEURS Programme n° 310 295 -->
 
 ### COMPTE FINANCIER 2012 DE L’OPÉRATEUR
 
@@ -11070,7 +10781,6 @@ Ainsi, en 2012, les paiements étant supérieurs aux ressources, la différence 
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Conduite et pilotage de la politique de la justice Programme n° 310 OPÉRATEURS PLR 2012 -->
 
 <!-- tableau id=p296-t137 pages=296 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -11087,7 +10797,6 @@ Ainsi, en 2012, les paiements étant supérieurs aux ressources, la différence 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. (2) La prévision 2012 fait référence aux plafonds des autorisations d'emplois votés en Loi de finances initiale 2012 ou, le cas échéant, en Loi de finances rectificatives 2012. 1 ETP était prévu en 2012 pour rémunérer des contractuels de courte durée, recrutés pour faire face à des besoins ponctuels, de type appels d’offre en matière de recherche ou aide matérielle pour l’organisation d’une manifestation. L’activité du GIP n’a pas conduit à de tels besoins ponctuels, d’où la non utilisation de l’emploi en réalisation.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice ANALYSE DES COÛTS Programme n° 310 297 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -11146,7 +10855,6 @@ P101 Accès au droit et à la justice
 P309 Entretien des bâtiments de l’Etat
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Conduite et pilotage de la politique de la justice Programme n° 310 ANALYSE DES COÛTS PLR 2012 -->
 
 <!-- tableau id=p298-t157 pages=298 -->
 - **Titre** : VENTILATION PRÉVISIONNELLE PAR ACTION DES CRÉDITS
@@ -11192,7 +10900,6 @@ En 2012, le programme a connu une exécution inférieure aux crédits votés : 2
 La ventilation interne en exécution est très proche de celle prévue dans le PAP. Le poids des actions bénéficiant d’un abondement est très peu modifié par rapport à la prévision initiale.
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice ANALYSE DES COÛTS Programme n° 310 299 -->
 
 <!-- tableau id=p299-t156 pages=299 -->
 - **Titre** : DÉPENSES EXÉCUTÉES APRÈS VENTILATION EXTERNE
@@ -11234,7 +10941,6 @@ La dépense ventilée vers les autres programmes est, comme dans les précédent
 Ainsi, le programme, qui prévoyait de déverser vers les autres programmes de la mission « Justice » 249 M€ en LFI 2012 déverse 233 M€, soit une différence de 16 M€. Malgré cela, le niveau de ce déversement progresse par rapport à celui observé en RAP 2011 de 5 M€.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Conduite et pilotage de la politique de la justice Programme n° 310 ANALYSE DES COÛTS PLR 2012 -->
 
 ### COÛTS COMPLETS PAR ACTION DE POLITIQUE PUBLIQUE
 
@@ -11279,7 +10985,6 @@ Le passage des dépenses directes aux coûts directs augmente l’exécution de 
 Le montant 2012 des coûts directs du programme est globalement très proche du coût 2011 (276,6 M€ contre 275,4 M€ dans le RAP 2011).
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2012 Conduite et pilotage de la politique de la justice ANALYSE DES COÛTS Programme n° 310 301 -->
 
 #### Ventilation des coûts complets
 
@@ -11288,7 +10993,6 @@ La ventilation interne des coûts directs au sein du programme des actions n°1,
 Le déversement des coûts directs du programme vers les autres programmes est supérieur de 8,5 M€ au déversement en dépense budgétaire  et il progresse de 7,2 M€ par rapport à 2011.
 
 <!-- p. 303 -->
-<!-- entete-page: PROGRAMME 335 -->
 
 # Conseil supérieur de la magistrature
 
@@ -11306,7 +11010,6 @@ Le déversement des coûts directs du programme vers les autres programmes est s
 <!-- /sommaire -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Conseil supérieur de la magistrature Programme n° 335 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -11331,7 +11034,6 @@ L’enjeu pour le Conseil est de disposer de toutes les données pertinentes rel
 Une des innovations de la réforme constitutionnelle est l’institution de la saisine directe par les justiciables du Conseil supérieur de la magistrature. Ce nouveau dispositif, par la fonction de transparence qu’elle réalise, est de nature à renforcer la confiance des justiciables dans l’institution judiciaire. Le Conseil supérieur de la magistrature exerce principalement une mission de Conseil de l’État, mission qui se prête difficilement à une mesure de performance. L’indicateur le plus pertinent pour mesurer sa performance serait en effet un indicateur de qualité des nominations, lequel est difficile à construire et à documenter. Aussi, les indicateurs ci-dessous ne reflètent que partiellement et donc imparfaitement la mission principale du Conseil.
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 335 Conseil supérieur de la magistrature 305 -->
 
 Le premier défi pour le Conseil supérieur de la magistrature est de contribuer à la continuité du fonctionnement de l’institution judiciaire par des nominations rapides et de qualité. Le Conseil s’assure, en effet, de la haute qualité des nominations de magistrats, selon des critères de professionnalisme et d’adéquation du profil à la fonction et veille à ce que ces nominations interviennent dans un délai réduisant au maximum le temps de vacance d’un poste. A cet égard, la mise en œuvre de la réforme de l’article 65 de la Constitution par la loi n°2008-274 du 23 juillet 2008 de modernisation des institutions de la Vème République, offre au Conseil des possibilités nouvelles, marquées par le pouvoir qui lui est dorénavant confié de fixer son propre ordre du jour. L’année 2013, dans la continuation de l’année 2012 devrait être marquée par cette souplesse de fonctionnement, propre à réduire les délais de vacances de postes parfois importants. Le second défi est d’assurer la transparence de l’exercice de l’autorité judiciaire tout en garantissant le respect de son indépendance. Il est nécessaire que le dispositif de traitement des plaintes des justiciables, résultant de la réforme constitutionnelle, permette un traitement dans un délai raisonnable de ces réclamations. Le troisième défi, pour garantir la continuité du fonctionnement de l’institution judiciaire et la transparence de son exercice, est d’assurer un niveau élevé d’activité des membres du Conseil supérieur de la magistrature en optimisant la gestion de l’institution. RÉCAPITULATION DES OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11348,7 +11050,6 @@ Le premier défi pour le Conseil supérieur de la magistrature est de contribuer
 ### INDICATEUR 3.1 Dépense de fonctionnement par membre
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Conseil supérieur de la magistrature Programme n° 335 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -11384,7 +11085,6 @@ Il y a lieu de rappeler que le délai utile commence à courir à compter du mom
 Ce chiffre s’explique par un nombre beaucoup plus significatif de plaintes complexes et plus argumentées par rapport à l’année 2011, certaines étant notamment présentées par des avocats dans des mémoires très complets et dont le traitement attentif a nécessité un examen tout particulier. Ce constat amène les présidents à assurer pour les années suivantes une attention toute particulière au respect de la cible déterminée de 120 jours.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 335 Conseil supérieur de la magistrature 307 -->
 
 ### OBJECTIF n° 3 : Optimiser la gestion du Conseil supérieur de la magistrature
 
@@ -11403,7 +11103,6 @@ Ce chiffre s’explique par un nombre beaucoup plus significatif de plaintes com
 La prévision des dépenses de fonctionnement relatives à l’exercice 2012 avait été réalisée sur la base d’un transfert du siège du Conseil (1 031 668 euros de CP). Le déménagement du Conseil a été reporté en 2013 ce qui explique cet écart entre la prévision et la réalisation de la dépense de fonctionnement par membre.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -11438,7 +11137,6 @@ La prévision des dépenses de fonctionnement relatives à l’exercice 2012 ava
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 335 Conseil supérieur de la magistrature 309 -->
 
 <!-- tableau id=p309-t236 pages=309 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -11459,7 +11157,6 @@ La prévision des dépenses de fonctionnement relatives à l’exercice 2012 ava
 (*) y.c. FDC et ADP
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Conseil supérieur de la magistrature Programme n° 335 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -11488,7 +11185,6 @@ La prévision des dépenses de fonctionnement relatives à l’exercice 2012 ava
 <!-- /tableau -->
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 335 Conseil supérieur de la magistrature 311 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -11537,7 +11233,6 @@ Précisions méthodologiques
 Seule est répartie par catégories d’emplois la masse salariale liée aux emplois. Le Conseil supérieur de la magistrature verse aussi des indemnités aux membres siégeant dans ses différentes formations.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p312-t137 pages=312 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -11589,7 +11284,6 @@ Seule est répartie par catégories d’emplois la masse salariale liée aux emp
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 335 Conseil supérieur de la magistrature 313 -->
 
 <!-- tableau id=p313-t137 pages=313 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -11637,7 +11331,6 @@ Seule est répartie par catégories d’emplois la masse salariale liée aux emp
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p314-t150 pages=314 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -11654,7 +11347,6 @@ Seule est répartie par catégories d’emplois la masse salariale liée aux emp
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 335 Conseil supérieur de la magistrature 315 -->
 
 <!-- tableau id=p315-t170 pages=315 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -11690,14 +11382,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les CP consommés en 2012 sur AE antérieures correspondent aux charges à payer résultant de la gestion 2011 et précédemment inscrites sur le programme 166. Ces charges à payer ont totalement été soldées.
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 335 Conseil supérieur de la magistrature 317 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -11715,7 +11405,6 @@ Organe constitutionnel, le Conseil supérieur de la magistrature a des attributi
 L’effectif du secrétariat général du Conseil supérieur de la magistrature est de 18 ETPT en 2012 entièrement rémunérés sur la base du budget du Conseil. Les autres dépenses du titre 2 comprennent la rémunération des 22 membres du Conseil supérieur de la magistrature, en application du décret n°95-735 du 10 mai 1995 modifié relatif à la rémunération des membres du Conseil de la magistrature.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Conseil supérieur de la magistrature Programme n° 335 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 

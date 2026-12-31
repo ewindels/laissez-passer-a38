@@ -118,7 +118,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 # PRÉAMBULE
 
@@ -143,7 +142,6 @@ Les dépenses fiscales du programme 135 poursuivent trois grands objectifs :
 [^1]: 1 Coûts prévisionnels 2024 des dépenses fiscales rattachées au programme 135 avec application de la convention consistant à, lorsqu’une dépense est non chiffrée, reprendre le dernier montant chiffré pour cette dépense lorsqu’il existe (source : Tome II des Voies et moyens annexé au PLF 2024), et en prenant en compte le changement de méthode de comptabilisation des dépenses fiscales en matière de TVA. 2 Communication à la Commission des finances du Sénat, "la gestion des dépenses fiscales en faveur du logement", mars 2019, et note sur l'exécution budgétaire de la mission "cohésion des territoires" pour 2020, recommandation n°8.
 
 <!-- p. 7 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ### 1. Inciter à l’amélioration de l’habitat
 
@@ -166,7 +164,6 @@ A cet égard, la politique d’accroissement de l’offre se combine avec sa div
 [^3]: 3 Dernier chiffre connu 2021.
 
 <!-- p. 8 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 2014, substitution d'une exonération de vingt ans de taxe foncière sur les propriétés bâties (TFPB) par une créance à l'impôt sur les sociétés (IS) de même durée et de même montant pour les logements achevés à compter du 1er janvier 2023). Ces mesures ne produisant d'effet budgétaire, en complément de la dépense fiscale liée au taux réduit de TVA, qu'à compter de l'année 2024, le dispositif "LLI" fera l'objet d'une présentation détaillée lors de la prochaine édition du présent document.
 
@@ -183,7 +180,6 @@ Ainsi, au travers des douze dépenses fiscales retenues dans ce document, ce son
 Il faut par ailleurs rappeler que les anciens dispositifs d’aide à l’investissement locatif, ainsi que d’autres dispositifs aujourd’hui éteints, continuent d’engendrer une dépense fiscale (celle-ci étant étalée sur plusieurs années après la décision d’investissement). Tel est notamment le cas du dispositif d’investissement locatif dit « Scellier » et de son volet « intermédiaire », applicables entre 2009 et 2013, qui aura un impact budgétaire jusqu’en 2024 (2030 pour le volet « intermédiaire »), évalué à 3 Md€ en 2024. L’évaluation détaillée de cette dépense fiscale ainsi que celle du dispositif «Robien» et du crédit d’impôt sur le revenu au titre des intérêts d’emprunt supportés à raison de l’acquisition ou de la construction de l’habitation principale, est disponible dans les rapports des années précédentes, dans la mesure où ces dispositifs sont désormais éteints.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 # I - AMÉLIORATION DE L’HABITAT
 
@@ -221,7 +217,6 @@ La baisse constatée entre 2016 et 2017 s’explique par un changement de métho
 La hausse constatée entre 2017 et 2019 résulte de la progression du montant de travaux.
 
 <!-- p. 10 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 La très forte baisse constatée entre 2021 et 2022 s’explique par un changement de méthode dans la comptabilisation des dépenses fiscales portant sur la TVA : ainsi, à compter du PLF2024, les coûts indiqués ne correspondent plus aux diminutions totales de recettes de TVA mais à la dépense fiscale restant à la charge de l’État après transferts aux collectivités territoriales et aux administrations de sécurité sociale.
 
@@ -246,7 +241,6 @@ Du point de vue du bénéficiaire final, c’est-à-dire la personne physique r�
 Du point de vue du contribuable, l’efficience de ce dispositif est plus discutable. Le Conseil des prélèvements obligatoires, dans son rapport de décembre 2015 sur la taxe sur la valeur ajoutée, conclut ainsi que : « dans les limites des évaluations disponibles, le bilan économique des effets économiques de la mesure paraît faible : une augmentation certes positive du nombre d’emplois (32 000 emplois, dont 14 000 dans le bâtiment), mais pour un coût élevé (5 Md€ par an en moyenne) et une concentration du bénéfice du dispositif sur les ménages les plus aisés ».
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Dans son rapport sur la gestion des dépenses fiscales en faveur du logement remis en mars 2019, la Cour des
 
@@ -255,7 +249,6 @@ Comptes estime que « la réduction du taux de TVA pour les travaux réalisés d
 Pour autant, la Cour note l’importance de la dépense fiscale instaurant un « taux de TVA de 10 % pour les travaux d’amélioration des logements achevés depuis plus de deux ans » comme incitation à la rénovation et à la réparation des logements privés mais aussi comme élément de lutte contre le travail non déclaré qui touche le secteur du bâtiment.
 
 <!-- p. 12 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE N° 130201 - Déduction des dépenses de grosses réparations et d’amélioration (impôt sur le revenu)
 
@@ -292,7 +285,6 @@ L’outil fiscal apparaît le plus adéquat, dans la mesure où il s’agit de c
 [^4]: 4 Année de la dernière enquête nationale Logement dont les résultats ont été publiés. 5 Source : Insee, enquête Logement 2013.
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ### Estimation de l'efficience
 
@@ -305,7 +297,6 @@ Au sein du parc locatif privé, la part de logements de classement cadastral mé
 [^7]: 7 Les résultats non encore publiés de l’enquête Logement de l’Insee en 2022 devraient permettre d’actualiser ces données.
 
 <!-- p. 14 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE n° 210321 – Eco-prêt à taux zéro - crédit d’impôt au titre d’une avance remboursable ne portant pas intérêt destinée au financement de travaux de rénovation afin d’améliorer la performance énergétique des logements anciens (impôt sur les sociétés)
 
@@ -339,7 +330,6 @@ Le principal frein identifié à la distribution de l’éco-prêt à taux zéro
 2015, cette responsabilité a été transférée de la banque à l’entreprise, ce qui a favorisé l’éclosion d’entreprises spécialisées dans les travaux de rénovation thermique, gage d’expertise pour les usagers. Ainsi, depuis le 1er septembre 2014, les options « bouquet de travaux » et « performance énergétique globale » n’ouvrent droit à l’éco- prêt que si les maîtres d’œuvre des travaux sont titulaires d’un signe de qualité (principe « d’éco-conditionnalité »).
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 De surcroît, les ménages bénéficiaires de l’aide MaPrimeRénov’ Sérénité (ex Habiter Mieux Sérénité) (piloté par l’ANAH) peuvent souscrire un éco-PTZ spécifique. Il simplifie le recours au dispositif pour les propriétaires occupants ou les bailleurs bénéficiant des aides de l’ANAH en faveur de la performance énergétique. Cette mesure répond à deux grands enjeux : financer le reste à charge engendré par des travaux de rénovation énergétique et renforcer la distribution d’éco-prêts à taux zéro. La performance de ces nouveaux travaux finançables est garantie par les conditions d’octroi des aides de l’ANAH.
 
@@ -366,7 +356,6 @@ A partir du 1er janvier 2022, le plafond de l’éco-PTZ « performance énergé
 Le projet de finances pour 2024 proroge jusqu’au 31 décembre 2027 l’éco-PTZ afin de maintenir le soutien apporté aux ménages réalisant des travaux de rénovation énergétique dans leur logement. Cette prorogation est assortie de plusieurs ajustements visant à simplifier le recours au dispositif et à le renforcer, consistant en l’extension de sa distribution aux sociétés de tiers-financement, au couplage de l’éco-PTZ « Copropriétés » avec le dispositif
 
 <!-- p. 16 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 MaPrimeRénov’ Copropriétés, et à la révision à la hausse des plafonds d’aide et de la durée de remboursement maximale applicables à certaines opérations.EFFICIENCE DE LA DÉPENSE
 
@@ -395,7 +384,6 @@ Par ailleurs, l‘ouverture à la réalisation d’une seule action à compter d
 Celles-ci sont particulièrement encouragées au regard des objectifs de réduction de la consommation énergétique précisés dans la Stratégie nationale bas carbone, qui fixe un objectif pour le secteur résidentiel de réduction de la consommation d‘énergie finale de 7 TWh par an en moyenne entre 2015 et 2030, soit une réduction de 1,5 % par an (par rapport au niveau observé en 2015).
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ### Estimation de l'efficience
 
@@ -416,7 +404,6 @@ S’agissant d’une dépense versée à un faible nombre d’acteurs profession
 [^8]: 8 Res-IRF : outil d’évaluation économique de la transition énergétique développé par le Centre international de recherche sur l’environnement et le développement – CIRED – et utilisé par le ministère en charge de l’énergie 9 Cumulé et actualisé 10 Cumulé et actualisé 11 CIRED, 2018, Évaluation prospective des politiques de réduction de la demande d’énergie pour le chauffage résidentiel. 12 L’effet de levier recouvre le rapport de l’efficacité de l’instrument mesurée en termes de dépenses d’investissement, au coût de l’incitation : un effet levier de 1 implique qu’un euro d’argent public induit un surcroît d’investissement d’un euro. 13 Aides à la rénovation énergétique des logements privés, rapport IGF-CGEDD, avril 2017
 
 <!-- p. 18 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE n° 730223 - Taux de 5,5 % pour les travaux d'amélioration de la qualité énergétique des locaux à usage d'habitation achevés depuis plus de deux ans ainsi que sur les travaux induits qui leur sont indissociablement liés (taxe sur la valeur ajoutée)
 
@@ -453,7 +440,6 @@ Les travaux éligibles au taux réduit de TVA à 5,5 % sont la pose, l’install
 Le taux réduit de TVA à 5,5 % concerne également les travaux induits, c’est-à-dire les travaux indissociablement liés aux travaux d'efficacité énergétique, qui figurent sur la même facture que les travaux principaux (déplacement de radiateurs ou dépose de sols par exemple). Les autres travaux de rénovation ou d'ordre esthétique ne sont pas concernés (habillage d'un insert, pose de papier peint, etc.).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Dans le cadre du projet de loi de finances pour 2023, le Gouvernement a mis en œuvre une mesure ayant pour objet d’actualiser et de rationaliser le champ d’application du taux réduit de 5,5 % aux travaux de rénovation énergétique des logements ainsi que sur les travaux de pose, d’installation et d’entretien des infrastructures de recharge pour véhicules électriques dans les locaux d’habitation. La définition actuelle du périmètre des travaux de rénovation énergétique des logements éligibles au taux réduit de la TVA s’avère en effet peu lisible pour les opérateurs et apparaît obsolète, notamment au regard de l’évolution récente d’autres dispositifs de soutien à la transition énergétique (« éco-PTZ »). Cette rationalisation s’effectuera avec la prise d’un arrêté fin 2023, après concertation avec les filières professionnelles concernées.
 
@@ -480,7 +466,6 @@ D’après le modèle Res-IRF14 le rapport coût-efficacité en énergie convent
 [^14]: 14 (Outil d’évaluation économique de la transition énergétique développé par le Centre International de Recherche sur l’Environnement et le Développement – CIRED – et utilisé par le ministère en charge de l’énergie),
 
 <!-- p. 20 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ### Comparaison coûts-avantages entre dépense fiscale et dépense budgétaire
 
@@ -493,7 +478,6 @@ TVA comme instrument de politique économique, rapport particulier n°4 au CPO, 
 Ce mécanisme est en outre d’une plus simple application qu’un dispositif de subvention.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 # II - DÉVELOPPEMENT DE L'OFFRE DE LOGEMENTS
 
@@ -530,7 +514,6 @@ L’engagement locatif, et donc le bénéfice de l’avantage fiscal, sont ainsi
 3 % pour la seconde. Lors d’un engagement initial de neuf ans, la réduction complémentaire s’établit à 3 % pour la seule période de prorogation autorisée ;
 
 <!-- p. 22 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 - la location est ouverte aux ascendants ou aux descendants des propriétaires bailleurs n’appartenant pas à leur foyer fiscal ;
 
@@ -555,7 +538,6 @@ L’article 168 de la loi de finances pour 2021 prévoit la prolongation du disp
 2022 précise le niveau de qualité requis pour ces logements en France métropolitaine et un décret à paraître sera consacré aux logements situés outre-mer.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 <!-- tableau id=p023-t107 pages=23 -->
 - **Titre** : Réduction progressive de l’avantage fiscal
@@ -594,7 +576,6 @@ Au titre de l’imposition des revenus de l’année 2014, l’investissement da
 2 % du nombre de logements déclarés achevés en France métropolitaine.
 
 <!-- p. 24 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Il convient enfin de noter que 18 % des contribuables ayant déclaré des dépenses au titre du dispositif sont devenus non imposables après leur première déclaration.
 
@@ -623,7 +604,6 @@ En effet, le coût pour l’État du soutien à la construction neuve était est
 Ces éléments ont conduit le Gouvernement à planifier une sortie progressive du dispositif d’ici fin 2024, le relais devant être pris notamment par la mobilisation des investisseurs institutionnels sur le segment du logement locatif intermédiaire.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ### Estimation de l'efficience
 
@@ -634,7 +614,6 @@ Parlement depuis 2019, auxquels s’ajoute le rapport sur l’expérimentation r
 [^15]: 15 « Évaluation du dispositif d’aide fiscale à l’investissement locatif Pinel » -IGF/CGEDD - Novembre 2019 « Propositions sur l’évolution du dispositif d’aide fiscale à l’investissement locatif Pinel – IGF/CGEDD - Juillet 2020 « Développement de l’offre de logement locatif intermédiaire par les investisseurs institutionnels » – IGF/CGEDD – Avril 2021
 
 <!-- p. 26 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURES n°130218 et 110269 – Déduction spécifique sur les revenus fonciers des logements donnés en location dans le cadre d'une convention ANAH : dispositif « Louer abordable » - Réduction d’impôt sur le revenu en faveur des logements donnés en location dans le cadre d’une convention ANAH : dispositif « Loc’Avantages »
 
@@ -669,7 +648,6 @@ En zones tendues (A, A Bis et B1), la déduction s’élevait à :
 - 30 % des revenus fonciers bruts pour les logements mis en location dans le cadre d’une convention (avec ou sans travaux) à loyer intermédiaire ;
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 - 70 % des revenus fonciers bruts, pour les logements mis en location dans le cadre d’une convention (avec ou sans travaux) à loyer social ou très social.
 
@@ -708,7 +686,6 @@ L’article 67 de la loi de finances pour 2022 a transformé le dispositif « Lo
 « Loc’Avantages », codifié au nouvel article 199 tricies du CGI. Ce dispositif s’adresse aux contribuables personnes physiques et aux associés des sociétés de personnes non soumises à l’IS qui mettent en location des logements nus à usage de résidence principale. L’avantage fiscal est subordonné à la signature d’une convention avec l’Anah dans un délai compris entre le 1er mars 2022 et le 31 décembre 2024.
 
 <!-- p. 28 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Tous les baux conclus à compter du 1er janvier 2022 sont éligibles au nouveau dispositif, sous réserve que l’enregistrement par l’Anah de la demande de conventionnement intervienne entre le 1er mars 2022 et le 31 décembre
 
@@ -744,7 +721,6 @@ Le dispositif « Louer abordable » ne prenant effet qu’à partir de l’impos
 dispositifs « Borloo ancien » et « Besson ancien »
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 <!-- tableau id=p029-t132 pages=29 -->
 - **Titre** : ÉVOLUTION DU COÛT DE LA DÉPENSE ET DU NOMBRE DE BÉNÉFICIAIRES (N°110269) Loc Avantages
@@ -780,7 +756,6 @@ La massification du conventionnement n’est pas encore constatée. Il convient 
 S’agissant d’une aide annuelle allouée à des particuliers bailleurs, il semble difficile de remplacer la dépense fiscale par une subvention budgétaire. Le choix a été fait de remplacer le dispositif Louer abordable par un dispositif plus lisible et plus accessible pour les investisseurs.
 
 <!-- p. 30 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE n° 210313 - Crédit d'impôt au titre d'une avance remboursable ne portant pas intérêt (prêt à 0 %) et crédit d'impôt sur les bénéfices au titre de prêts ne portant pas intérêts destinés à financer l'acquisition d'une résidence principale en première accession à la propriété (prêt à taux zéro plus) (impôt sur les sociétés)
 
@@ -816,7 +791,6 @@ Dans le cadre du plan de relance de l’économie, le montant du prêt à taux z
 Le PTZ+, distribué à compter du 1er janvier 2011, est issu de la fusion des dispositifs du PTZ, du « Pass-foncier », et du crédit d’impôt sur les intérêts d’emprunts (TEPA). Réservée aux primo-accédants, l’aide apportée par le PTZ+ a été renforcée par rapport au prêt à taux zéro afin d’apporter la solvabilisation nécessaire : d’une part, les montants ont été revalorisés pour mieux retranscrire la réalité des prix de l’immobilier, d’autre part, les durées de remboursement, dépendant des ressources et de la composition familiale du ménage, ont été augmentées, pouvant ainsi atteindre 25 ans.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Dans le cadre du plan pour la relance de la construction de logements du 29 août 2014, le PTZ a été renforcé avec effet au 1er octobre 2014 dans les zones assez ou peu tendues, où son effet de levier est le plus grand pour les classes moyennes et modestes. Le plafond d’opération a été rehaussé en zones B1, B2 et C et diminué en zone A. Les seuils des tranches de ressources, et notamment la condition de ressources, ont été rehaussés en zones B2 et C et diminués en zone A. Les profils de remboursement ont également été modifiés, en particulier en allongeant la période de différé.
 
@@ -843,7 +817,6 @@ La loi de finances pour 2021 a prorogé le dispositif pour une année supplémen
 La loi de finances pour 2022 a prorogé le dispositif pour une année supplémentaire, soit jusqu’au 31 décembre 2023.
 
 <!-- p. 32 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Le projet de loi de finances pour 2024 proroge le PTZ jusqu’au 31 décembre 2027. Cette prorogation, qui permet de maintenir le soutien à la première accession à la propriété des ménages dont les revenus sont modestes, est assortie d’un recentrage du dispositif visant à en renforcer l’efficacité et à limiter son impact en matière d’artificialisation des sols et d’étalement urbain. De même, la prorogation exclut des travaux finançables par le PTZ l’installation d’un dispositif de chauffage fonctionnant aux énergies fossiles. Pertinence et degré d'atteinte de l'objectif
 
@@ -870,7 +843,6 @@ Concernant le zonage, près de 61 % des PTZ 2022 ont été émis en zones B2 et 
 53 % des PTZ ont été émis en zones B2 et C (contre 56 % en 2021). La production de PTZ à destination de logements collectifs s’élevait à 29% en 2022, et ne représente que 7% des PTZ émis en zones B2 et C.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 <!-- tableau id=p033-t126 pages=33 -->
 - **Titre** : Estimation de l'efficience (résultats sur moyens engagés)
@@ -905,12 +877,10 @@ l’application des mesures fiscales et présenté par M. Giraud rapporteur gén
 [^16]: 16 Rapport d’information déposé en application de l’article 145 du règlement par la commission des finances, de l’économie générale et du contrôle budgétaire sur
 
 <!-- p. 34 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 budgétaire) permet de lisser le coût de la mesure. Néanmoins, la mobilisation du prêt une année donnée impacte les cinq années suivantes, alors qu’une dépense budgétaire a un impact sur une seule année. La maîtrise budgétaire du dispositif est donc moins aisée.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE n° 110265 - Réduction d'impôt sur le revenu au titre des investissements locatifs réalisés dans l’ancien - Dispositif «Denormandie dans l’ancien »
 
@@ -943,7 +913,6 @@ Ils doivent améliorer la performance énergétique du logement d’au moins 30 
 [^17]: 17 Le plan Action cœur de ville a été lancé en décembre 2017 pour revitaliser les villes moyennes dans tout le territoire métropolitain et ultramarin. 18 Les ORT ont été créées par la loi portant évolution du logement, de l’aménagement et du numérique (Elan) du 23 novembre 2018. 19 Arrêté du 26 mars 2019 codifié à l’article 18-0bis D de l’annexe 4 au code général des impôts.
 
 <!-- p. 36 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 La réduction fiscale est calculée sur le montant net de l’investissement qui comprend l’acquisition et les travaux.
 
@@ -976,7 +945,6 @@ Le Gouvernement doit par ailleurs remettre un rapport d'évaluation du dispositi
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 EFFICIENCE DE LA DÉPENSE
 
@@ -995,7 +963,6 @@ La dépense fiscale permet de mobiliser les investisseurs particuliers assujetti
 [^20]: 20 Source DHUP
 
 <!-- p. 38 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 # III - SECTEUR DU LOGEMENT SOCIAL
 
@@ -1036,7 +1003,6 @@ L'augmentation du coût de la dépense fiscale entre 2015 et 2016 résulte essen
 L’article 12 de la loi de finances pour 2018 a porté le taux de TVA applicable au logement social et aux logements- foyers à 10 % à compter du 1er janvier 2018. Ont toutefois continué de bénéficier du taux à 5,5 % une partie du secteur social et médicosocial (hébergement et   établissements accueillant des personnes âgées ou handicapées) et l’accession à la propriété (dans les quartiers politique de la ville/ANRU, sous prêt social de location-accession ou dans le cadre d’un bail réel solidaire). Par ailleurs, pour les opérations soumises au taux de 10 %, le délai de liquidation des livraisons à soi-même est réduit à 3 mois (porté à 6 mois par la loi de finances pour 2021).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 La baisse de la dépense en 2018 s’explique par le transfert à la mesure n° 730216 rattachée au programme 147 «
 
@@ -1069,14 +1035,12 @@ L’avantage perçu par les organismes constructeurs est proportionnel au prix d
 Grâce notamment à ce dispositif et aux aides complémentaires de l’État et des collectivités territoriales (subventions, exonération de taxe foncière, prêt bonifié de la CDC), le nombre de logements sociaux financés (qui se voient appliquer ce taux de TVA réduit à 10 %) est de 60 442 en 2021, hors outre-mer, contre 57 417 en 2020, la production globale de logements locatifs sociaux ayant elle-même augmenté de 9 % entre 2020 et 2021.
 
 <!-- p. 40 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ### Comparaison coûts-avantages entre dépense fiscale et dépense budgétaire
 
 En termes de finances publiques, les taux réduits de TVA conduisent à une diffusion rapide et large de l’aide fiscale qu’ils représentent. Pour autant, les logements sociaux étant soumis à un agrément de l’État ou du délégataire des aides à la pierre, la programmation annuelle du volume de logements permet une maîtrise de la dépense.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE N° 730216 - Taux de TVA de 5,5 % dans le secteur de l’accession sociale à la propriété et dans le secteur du logement locatif social pour les logements financés par un prêt locatif aidé d’intégration
 
@@ -1109,7 +1073,6 @@ S’agissant de l’année 2021, en proforma selon la nouvelle méthode, la dép
 Le Pacte d’investissement pour le logement social a été signé le 25 avril 2019 par le Gouvernement, l’Union Sociale pour l’Habitat (USH), la Caisse des Dépôts et Consignations et Action Logement pour la période 2020-2022. Ce pacte, issu de la « clause de revoyure » sur l’impact sur le secteur de la mise en œuvre de la réduction de loyer de solidarité (RLS) prévue par la loi de finances pour 2018, retient notamment des objectifs de production annuelle de 120 000 logements sociaux et de rénovation énergétique de 100 000 logements sociaux par an. Dans ce contexte, le Pacte d’investissement prévoit un retour à une TVA au taux de 5,5 % pour certaines opérations de logement social.
 
 <!-- p. 42 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Ces objectifs sont traduits par l’article 30 de la loi de finances pour 2020, qui prévoit une baisse de taux de TVA de 10 % à 5,5 % sur les livraisons et livraisons à soi-même de logements locatifs sociaux auxquels s’applique l’aide personnalisée au logement, conformément aux 3° ou 5° de l’article L. 831-1 du code de la construction et de l’habitation. Cette baisse de taux s’applique aux constructions achevées à compter du 1er décembre 2019 et concerne :
 
@@ -1136,7 +1099,6 @@ Pour mémoire, depuis 1979, le statut de logement social est issu de la signatur
 - le prêt locatif aidé d’intégration (PLAI) réservé aux personnes en situation de grande précarité cumulant des difficultés sociales et économiques. Les loyers sont compris entre 4,72 €/m2 et 6,18 €/m2 selon les régions ;
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 - le prêt locatif à usage social (PLUS) correspondant aux habitations à loyers modérés traditionnelles. Les loyers sont compris entre 5,32 €/m2 et 6,94 €/m2 selon les zones. Plus de 80 % des logements sociaux sont régis par ce plafond de loyer et de ressources ;
 
@@ -1165,7 +1127,6 @@ Elle s’ajoute aux autres aides financières nationales : les prêts à taux bo
 1384 A, 1384 C et 1384 D du CGI. A ce titre, les dispositions de l’article 177 de la loi de finances pour 2022 prévoient la compensation intégrale par l’Etat aux collectivités locales de la perte de recettes liée aux exonérations de TFPB pendant dix ans et pour les logements dont les agréments ont été délivrés de janvier 2021 à juin 2026. Le
 
 <!-- p. 44 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 Gouvernement doit remettre un rapport d’évaluation de ces dispositions au Parlement avant le 30 septembre 2024.
 
@@ -1198,7 +1159,6 @@ Les produits très sociaux (PLAI) en offre nouvelle (hors logements démolis dan
 En termes de finances publiques, les taux réduits de TVA conduisent à une diffusion rapide et large de l’aide fiscale qu’ils représentent. Pour autant, les logements sociaux étant soumis à un agrément de l’État ou du délégataire des aides à la pierre, la programmation annuelle du volume de logements permet une maîtrise de la dépense.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 ## MESURE N° 300102 - Exonération des organismes d’HLM (impôt sur les sociétés)
 
@@ -1232,7 +1192,6 @@ La baisse de la dépense fiscale à compter de 2019 s’explique par la réducti
 [^21]: 21 Les organismes HLM restent assujettis à l'IS pour leurs activités hors service d’intérêt économique général (SIEG). 22 Source : Les organismes de logement social – Chiffres clés 2021 – Chiffres clés 2020 – Chiffres clés 2019 – Chiffres clés 2018 – DGALN/DHUP.
 
 <!-- p. 46 -->
-<!-- entete-page: PLF 2024 - Rapport évaluant l’efficacité des dépenses fiscales en faveur du développement et de l’amélioration de l’offre de logements -->
 
 EFFICIENCE DE LA DÉPENSE
 

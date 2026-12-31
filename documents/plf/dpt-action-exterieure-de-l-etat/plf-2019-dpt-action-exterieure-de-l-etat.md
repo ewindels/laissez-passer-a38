@@ -21,7 +21,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2019
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: LA POLITIQUE TRANSVERSALE -->
 
 # Action extérieure de l'État
 
@@ -99,7 +97,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Action extérieure de l'État DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### LISTE DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -128,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Directeur général de la gendarmerie nationale
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2019 LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 9 -->
 
 <!-- tableau id=p009-t114 pages=9-10 -->
 | Numéro et intitulé du programme | Responsable | Mission | (cf. page) |
@@ -160,10 +156,8 @@ Directeur général de la gendarmerie nationale
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Action extérieure de l'État DPT LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 11 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE
 
@@ -198,7 +192,6 @@ La démarche qui continue de guider l’élaboration du DPT est la réalisation 
 - la gravité de la menace terroriste contre notre sécurité, nos intérêts et la sécurité régionale. Deux grandes zones continueront de concentrer nos efforts dans la lutte contre le terrorisme : la Syrie et l’Irak d’une part, la Libye et le Sahel d’autre part ;
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 - le risque d’escalade au Moyen-Orient, dans le contexte notamment du retrait américain de l’accord sur le nucléaire iranien et de l’accroissement des tensions entre l’Iran et Israël en Syrie ;
 
@@ -227,7 +220,6 @@ La démarche qui continue de guider l’élaboration du DPT est la réalisation 
 - d’intensifier notre engagement au Sahel (appui au processus de paix malien, soutien à « l’Alliance pour le Sahel » et à la force conjointe du G5 Sahel, qui entrera en 2019 dans sa deuxième année d’exercice et dont la pérennité doit être assurée) et, de manière générale, de poursuivre nos efforts pour renforcer les capacités africaines de gestion de crise (financement prévisible et durable des opérations militaires africaines, dans le cadre de la mise en œuvre de l’engagement pris par le Président de la République à Ouagadougou). La France suivra par ailleurs les processus électoraux et les situations politiques et/ou sécuritaires qui restent fragiles ;
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 13 -->
 
 - de rester pleinement mobilisé dans le cadre du format Normandie (France, Allemagne, Russie, Ukraine) pour aboutir à une solution qui permette la stabilisation de l’Ukraine dans le respect de sa souveraineté et de son intégrité territoriale ;
 
@@ -266,7 +258,6 @@ Les missions diplomatiques accueillent outre les agents du MEAE, de nombreux per
 [^1]: 1 Incluant les ambassades françaises au Yémen et en Lybie, temporairement fermées. Une représentation est néanmoins assurée par la présence de deux ambassades en résidence à Ryad et à Tunis.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 A l’issue de plusieurs vagues de transferts par les ministères économiques et financiers des activités de nature commerciale vers Ubifrance, cet opérateur, devenu Business France le 1er janvier 2015, disposait, au 31 décembre 2016, d’un réseau à l’étranger implanté dans 68 pays permettant de couvrir un ensemble de 122 pays.
 
@@ -301,7 +292,6 @@ Appuyer les entreprises françaises à l'étranger
 Maintenir l'influence de la France et du français Promouvoir l'enseignement et la recherche française
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 15 -->
 
 ### POURSUIVRE LA CONSTRUCTION DE L'EUROPE
 
@@ -337,7 +327,6 @@ Sous indicateur « Taux de coordination » : on observe ici le nombre de projets
 Sous indicateur « Nombre de candidatures françaises » : cet indicateur est le dénombrement du nombre de candidats français aux projets proposés par l'ensemble des laboratoires des pays européens et admis au processus de sélection des appels d'offres de la Commission européenne. Ce dénombrement porte sur les candidatures relatives aux appels clos lors de l’année considérée. L'évolution de l'indicateur mesure directement la mobilisation des acteurs français pour accéder ainsi à des ressources, financières et partenariales essentielles.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Sous indicateur « Taux de sélection des projets des équipes françaises » : cet indicateur (en %) est le ratio, pour les projets comportant un participant français,  entre le nombre de propositions acceptées et le nombre de propositions évaluées, pour les appels à propositions clos lors de l’année considérée. Il reflète la qualité et la pertinence des projets proposés en réponse aux appels d'offres.
 
@@ -354,7 +343,6 @@ Sous-indicateur « Nombre de candidatures françaises » Le sous-indicateur port
 Sous-indicateur « Taux de sélection des projets des équipes françaises » Le sous-indicateur montre des taux supérieurs à la moyenne communautaire (11,5%), témoignant de la qualité des propositions à participation françaises. En termes d’objectifs, il conviendra de maintenir cette moyenne tout en augmentant le dépôt de propositions. Par ailleurs, il importe de noter que le programme Horizon 2020 connaît une très forte sursouscription qui a fait chuter le taux de succès moyen de 21,8% lors du 7 e PCRD à 11,5%. Si la France reste l’État membre présentant le meilleur taux de succès moyen, ses équipes pâtissent de cette concurrence exacerbée ce qui explique la cible inchangée.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 17 -->
 
 ### GARANTIR LA SÉCURITÉ DES FRANÇAIS ET LA SÉCURITÉ INTERNATIONALE
 
@@ -397,7 +385,6 @@ Les précisions et la cible ont été déterminées en tenant compte des résult
 Au regard de l’évolution géostratégique, il demeure difficile de fixer une cible pour les années à venir. Dans le cadre de la stratégie nationale définie et de ses objectifs opérationnels déclinés, la gendarmerie doit malgré tout concentrer ses efforts sur le volet européen civil et militaire de la gestion des crises.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### OBJECTIF N° 3
 
@@ -447,7 +434,6 @@ Source des données : Direction des Français de l’étranger et de l'administr
 Mode de calcul : * : les indicateurs mesurés sur le réseau sont calculés en jours ouvrés sur la base d’un outil de contrôle de gestion mis en place dans un ensemble de postes pilotes (57 postes) : Agadir, Amman, Amsterdam, Bamako, Bangalore, Bangkok, Barcelone, Berlin, Beyrouth, Bombay, Brasília, Bratislava, Bruxelles, Budapest, Buenos Aires, Calcutta, Canton, Casablanca, Chicago, Copenhague, Dakar, Dubaï, Francfort, Genève, Hong-Kong, Houston, Jakarta, Libreville, Londres, Madrid, Marrakech, Mexico, Miami, Montréal, Moscou, Munich, New Delhi, New York, Oran, Pékin, Pondichéry, Prague, Québec, Rabat, Rio de Janeiro, Saint-Pétersbourg, São Paulo, Shanghai, Singapour, Sydney, Tel-Aviv, Tokyo, Toronto, Vancouver, Vienne, Washington, Wellington.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 19 -->
 
 Passeports et CNIS (cartes nationales d’identité sécurisées) : Les délais de délivrance des passeports et des CNIS sont calculés entre la date de dépôt de la demande auprès du poste consulaire et la date de mise à disposition des documents au demandeur.
 
@@ -476,7 +462,6 @@ Le délai de délivrance des visas de court séjour s’établit à 4,3 jours en
 Le déploiement de France-Visas (back office) à partir de 2020 aura un effet positif sur les délais d’instruction et devrait permettre de réduire ce délai.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### CONTRIBUER À L'ORGANISATION D'UNE MONDIALISATION ÉQUILIBRÉE
 
@@ -511,7 +496,6 @@ Mode de calcul :  le marché « ouvert » est celui accessible à Arianespace et
 Depuis 2006 Arianespace a pu avoir une cadence réellement opérationnelle avec le lanceur « Ariane 5 ECA ». Au 1er juillet 2018, plus de quatre-vingt-cinq lancements d’affilée d’Ariane 5 ont été réussis. Le marché connaît des évolutions potentiellement majeures, avec la propulsion électrique des satellites qui permet une forte diminution de la masse au lancement et l’arrivée des constellations de télécommunication en orbite basse qui rend les opérateurs classiques prudents dans leurs prises de commande de satellites géostationnaires. L’objectif est qu’Arianespace conserve une part proche de 50 % du marché mondial ouvert des lancements, notamment grâce aux contrats déjà proposés sur Ariane 6. Face aux nouveaux lanceurs américains, ou encore indiens (GSLV) et chinois (Longue Marche), le marché reste très concurrentiel et l’objectif 2020 ne sera vraisemblablement pas atteint. En 2017, Arianespace a réalisé 11 lancements, dont six Ariane 5, deux Soyouz et trois Vega, représentant un chiffre d’affaires de plus de 1,3 milliard d’euros. En 2018, la société prévoit le lancement de six Ariane, trois Soyouz et deux Vega.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 21 -->
 
 ### ASSURER LE RAYONNEMENT DE LA FRANCE
 
@@ -555,7 +539,6 @@ Le sous-indicateur fait référence au nombre d’élèves inscrits dans un curs
 Périmètre: Établissements ayant reçu le Label FrancÉducation.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 Sous indicateur 1.2.3 « Nombre d'élèves inscrits aux cours de langue des établissements du réseau culturel et de coopération et du réseau des Alliances françaises »
 
@@ -598,7 +581,6 @@ Afin de juguler cette tendance, des mesures sont prises au sein des postes notam
 Produits haut de gamme répondant aux standards internationaux de l’enseignement des langues, les certifications de langue française permettent de renforcer l’attractivité des centres de langue des Instituts français et des Alliances françaises et participent ainsi à l’amélioration de leurs résultats. Dans la continuité des « Plans certifications » lancés en 2017 et dans un objectif de déploiement du dispositif de développement des certifications et des diplômes de langue française, les actions des postes seront renforcées afin de conforter la hausse de candidats pour les prochaines années.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 23 -->
 
 ### INDICATEUR 5.2 Audience réelle [Programme 847]
 
@@ -640,7 +622,6 @@ Le pourcentage de notoriété totale est obtenu en divisant le nombre de répond
 TV5MONDE poursuivra en 2018 son programme d’études visant à conserver le même nombre de pays sondés pour la chaîne généraliste, tout en continuant à développer en parallèle de nouvelles mesures pour la chaîne jeunesse Tivi5. L’objectif de stabilisation des audiences pour les années 2018 et 2019 est maintenu sur le périmètre des 24 pays, malgré un environnement de distribution qui concourt à fragiliser les audiences sur plusieurs marchés, notamment en Afrique et en Europe.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 AFRIQUE FRANCOPHONE
 
@@ -653,7 +634,6 @@ Peu de changements sont anticipés sur la zone Maghreb Orient pour les 2 prochai
 TV5MONDE a renforcé en 2018 sa distribution en Inde, deuxième marché pour la télévision payante en Asie après la Chine. La chaîne généraliste est désormais présente dans 71 M de foyers indiens soit une hausse de +11% par rapport à 2017. Les derniers chiffres d’audience publiés de mars à juin 2018 sur la base du nouveau panel national BARC India, comptabilisent 1,5 M de téléspectateurs hebdomadaires en moyenne sur TV5MONDE, soit un gain d’un demi-million depuis la précédente mesure réalisée sur un autre panel.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 25 -->
 
 ### INDICATEUR 5.3 Rang sportif de la France [Programme 219]
 
@@ -691,7 +671,6 @@ Sous-indicateur 3.1.1 « Rang sportif apprécié à partir des résultats des fi
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 La France était représentée dans 37 sports sur les 39 proposés au programme de Rio. La France ne s’était pas qualifiée en hockey et en beach-volley. La France se maintient à la 7ème place au tableau des médailles et à la 6ème place à l’indice POP. On constate une stabilité des nations composant le Top 10, par rapport aux Jeux Olympiques de Londres. La France est bien représentée en finales dans les sports dans lesquels elle était engagée, en revanche la réussite française en termes de médailles est moins importante que les nations classées devant elle au général à l’exception du Japon. Pour l’obtention de titres olympiques, elle a obtenu un taux de réussite de 19% de sports médaillés d’or par rapport au nombre de sports disputés (6ème nation du Top 10 sur ces 2 indicateurs). On note une légère amélioration par rapport à Londres, puisque la France présente dans 36 sports en 2012 avait été médaillée dans 15 d’entre eux (42%) et titrée dans 6 (17%). A Rio, la France a été médaillée dans 17 sports (46%) et titrée dans 7 sports (19%). Au final, la France n’a pas réussi à intégrer le Top 5. Son objectif de 40 médailles a été dépassé mais le nombre de titres Olympiques n’a pas atteint la fourchette espérée « entre 12 et 15 ». Néanmoins, au regard du tableau des médailles, l’atteinte des 15 titres espérés n’aurait pas été suffisante pour permettre à la France d’intégrer le Top 5.
 
@@ -717,7 +696,6 @@ Concernant les Jeux d’hiver de PyeongChang, au classement des nations, la Fran
 Concernant l’effort accompli par la France, il peut être mesuré, non seulement par l’importance du soutien financier au développement du sport de haut niveau dans les fédérations sportives, en particulier les fédérations olympiques, mais également à travers la contribution du réseau des établissements du ministère des Sports (Institut national du sport, de l’expertise et de la performance (INSEP), Institut français du cheval et de l’équitation (IFCE), Ecole nationale des sports de montagne (ENSM), École nationale de voile et des sports nautiques (ENVSN) ou Centres de ressources, d’expertise et de performance sportives (CREPS) à cette performance sportive. La France ambitionne de maintenir son 5ème rang mondia aux Jeux de Tokyo de 2020.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 27 -->
 
 Sous-indicateur 3.1.2 « Rang sportif apprécié à partir des résultats des médaillés aux Jeux Paralympiques hiver+été » : Ce sous-indicateur n'est réactualisé que tous les deux ans, à l'occasion des Jeux paralympiques d'hiver ou d'été, soit à la fin de chaque année paire. La réalisation 2017 est donc, par construction, identique à la réalisation 2016 déterminée par le cumul des performances réalisées à Sotchi (2014) et à Rio (2016) et situe la France au 11 e rang mondial :
 
@@ -757,7 +735,6 @@ A PyeongChang, la France termine 4ème au tableau des médailles avec 7 titres e
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 <!-- tableau id=p028-t135 pages=28 -->
 - **Titre** : Selon l’indicateur 3.1.2, la hiérarchie des 10 premières nations mondiales en 2018 est la suivante :
@@ -817,7 +794,6 @@ Sous-indicateur 3.1.3 « Rang sportif apprécié à partir des résultats des m�
 La France ambitionne le maintien de son 5e rang mondial en 2019 et 2020.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE Action extérieure de l'État DPT 29 -->
 
 ### OBJECTIF N° 6
 
@@ -866,7 +842,6 @@ Pour approcher la population des étudiants étrangers venus en France spécifiq
 Deux facteurs amènent à modérer les perspectives en matière d’attractivité au niveau master et doctorat. Tout d’abord, particulièrement en doctorat, la part des étrangers est déjà très élevée. Ensuite, on observe aux deux niveaux de formation une stabilisation de ces indicateurs car l’attractivité du pays pour les étudiants étrangers est à mettre en rapport à l’augmentation globale de la population étudiante. De nombreuses dispositions législatives et réglementaires ont contribué au renforcement de l’attractivité des établissements d’enseignement supérieur français, dont la loi du 7 mars 2016 relative au droit des étrangers en France qui assouplit les formalités de délivrance des titres de séjour des étudiants, doctorants et chercheurs étrangers en créant notamment le passeport talent (cf. mesure 32 du plan de simplification de l’ESR : "Faciliter et améliorer l’accueil des chercheurs étrangers").
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Action extérieure de l'État DPT PRÉSENTATION STRATÉGIQUE DE LA POLITIQUE TRANSVERSALE PLF 2019 -->
 
 ### INDICATEUR 6.2 Chercheurs étrangers recrutés ou accueillis temporairement dans les laboratoires [Programme 172]
 
@@ -898,7 +873,6 @@ Des mesures en faveur de l'attractivité sont inscrites dans la loi n°2016-274 
 Concernant le deuxième sous indicateur, la prévision actualisée de 2018 est supérieure à la prévision initiale. Les mesures récentes doivent permettre, sur les titres de séjour ainsi que l’initiative « Make Our Planet Great Again » lancée par le Président de la République le 1er juin 2017, afin de consolider l’attractivité de la France, de stabiliser en 2019 le nombre de chercheurs accueillis autour de 2 400.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1085,10 +1059,8 @@ Concernant le deuxième sous indicateur, la prévision actualisée de 2018 est s
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 37 -->
 
 ### PRÉSENTATION DES PROGRAMMES CONCOURANT À LA POLITIQUE TRANSVERSALE
 
@@ -1123,7 +1095,6 @@ Le programme 105 « Action de la France en Europe et dans le monde » constitue 
 Globalement, les moyens du programme représentent 36 % des crédits et 59 % des emplois du ministère. Il est à noter que l’essentiel des crédits liés au fonctionnement du réseau diplomatique, consulaire, culturel et de coopération figure sur ce programme. Sont également inscrits au programme 105 les crédits de rémunération et de fonctionnement des services d’état-major du ministère et des directions dédiés à la conduite d’ensemble de la diplomatie (directions politiques et géographiques ainsi que les crédits des services fonctionnels qui ont vocation à soutenir l’action diplomatique (notamment communication et porte-parolat, affaires juridiques, archives, protocole). S’y ajoutent les fonctions « Soutien », assurées par la direction générale de l’administration (DGA) pour le compte commun des cinq programmes placés sous la responsabilité du MEAE, afin de gérer au mieux ses ressources humaines et ses autres moyens (logistique diplomatique, ressources humaines, systèmes d’information et de télécommunications, politique immobilière, sécurité). Le programme inclut en outre les crédits correspondant aux contributions de la France aux organisations internationales et aux opérations de maintien de la paix (OMP) décidées par l’ONU, ainsi que les crédits de la direction de la coopération de sécurité et de défense (DCSD).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Enfin, le programme comprend les crédits de sécurité des communautés françaises affectés au centre de crise et de soutien (CDCS). Son action est orientée autour de trois priorités : veille et alerte sécuritaires (anticipation, conseils aux voyageurs, conseil aux entreprises et opérateurs de la coopération internationale intervenant dans des environnements de sécurité dégradés), réponse aux crises consulaires et traitement des affaires individuelles sensibles.
 
@@ -1144,7 +1115,6 @@ Action 5 – Coopération de sécurité et de défense Sont inscrits sur cette a
 Action 6 – Soutien Les crédits de cette action correspondent aux fonctions support du MEAE dans son ensemble pour le compte des cinq programmes placés sous sa responsabilité (soit les quatre programmes de la mission « Action extérieure de l’État » et le programme 209 « Solidarité à l’égard des pays en développement » de la mission « Aide publique au développement»). Ainsi l’action 6 « Soutien » se révèle être une action de regroupement des dépenses de fonctionnement de l’administration centrale (y compris les directions politiques, géographiques et fonctionnelles) et de soutien aux autres programmes.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 39 -->
 
 Action 7 – Réseau diplomatique Cette action regroupe, en premier lieu, l’ensemble des moyens des postes à l’étranger :
 
@@ -1172,7 +1142,6 @@ L’activité du programme s’inscrit dans le cadre des décisions et orientati
 Le programme 151 « Français à l'étranger et affaires consulaires » relève du ministère de l’Europe et des affaires étrangères. Il a pour objet de fournir aux Français établis ou de passage hors de France des services essentiels et de participer à la définition et à la mise en œuvre de la politique en matière d'entrée des étrangers en France.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -1217,7 +1186,6 @@ Une mission de gestion administrative et financière (MGP) assure le suivi régu
 La mission l’adoption internationale (MAI) est l’autorité centrale française pour l’adoption internationale, instance prévue par la convention de La Haye relative à la protection de l’enfance et la coopération en matière d’adoption internationale, dont la France est signataire.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 41 -->
 
 La DFAE assure le secrétariat général de l’assemblée des Français de l’étranger. Elle siège au conseil d’administration de l’AEFE.
 
@@ -1255,7 +1223,6 @@ La stratégie culturelle et d’influence à l’étranger et de développement 
 - Promouvoir l’image de la France auprès des étudiants étrangers en s’appuyant sur la coopération universitaire et scientifique. Il faut encourager la mobilité entrante et sortante des meilleurs étudiants dans les disciplines prioritaires en offrant un nombre de bourses conséquent. L’insertion de la recherche française au cœur des réseaux en pointe, en lien avec les entreprises, est un élément indispensable au succès de cette démarche ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - Renforcer l’attractivité touristique de notre pays par une meilleure articulation entre notre action culturelle extérieure et le souci constant d'informer les publics étrangers sur les mesures prises pour leur sécurité. Dans le cadre d’une nouvelle « stratégie tourisme », la promotion de l’attractivité de notre territoire doit être intégrée à tous les niveaux des politiques traditionnellement menées par les services de coopération et d’action culturelle (SCAC) (coopération universitaire, éducative, culturelle) du réseau, en partenariat étroit avec Atout France ;
 
@@ -1280,7 +1247,6 @@ L’action n° 04 « Enseignement supérieur et recherche » s’articule autour
 L’action n° 05 « Agence pour l’enseignement français à l’étranger » est entièrement dédiée à la SCSP allouée à l’AEFE : l’opérateur chargé de l’enseignement français à l’étranger.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 43 -->
 
 L’action n° 06 « Dépenses de personnel concourant au programme Diplomatie culturelle et d’influence » regroupe les dépenses de personnel du programme 185.
 
@@ -1322,7 +1288,6 @@ En parallèle, plusieurs opérateurs contribuent à la mise en œuvre du program
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme  305 « Stratégie économique et fiscale » relève du ministère de l’économie et des finances.Il est le programme support de la direction générale du Trésor (DG Trésor).
 
@@ -1366,7 +1331,6 @@ En 2019, les crédits de l’action n° 02 « Développement international de l�
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 45 -->
 
 Le programme 134 relève du ministère de l’économie et des finances. Celles de ses actions qui contribuent à la politique transversale relèvent de la DGE (direction générale des entreprises) et la DGT (direction générale du Trésor).
 
@@ -1387,7 +1351,6 @@ Les crédits du programme 134 concourant à la politique extérieure de l’Éta
 - action 07 « Développement international des entreprises et attractivité du territoire :une subvention pour charges de service public imputée sur les crédits de l’action 7 est en effet versée chaque année à l’opérateur Business France au titre de sa contribution à la mise en œuvre des politiques publiques visant à promouvoir l’internationalisation de l’économie française : le développement international des entreprises, en particulier les PME et ETI, et de leurs exportations, la gestion du Volontariat International en Entreprise (VIE), le développement des projets d’investissements étrangers en France, par la détection de projets et la prospection d’investisseurs étrangers, et la promotion de l’image économique de la France. Le montant de sa subvention pour charge de service public (SCSP) prévue au PLF 2019 s’élève à 92,76 M€ ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - action 21 «Développement du tourisme» : en 2017, cette action a permis de financer les cotisations annuelles de la France à l’Organisation internationale du tourisme social (OITS) ainsi que la participation au Comité du tourisme de l'OCDE qui coordonne au niveau international les politiques et les actions.
 
@@ -1424,7 +1387,6 @@ Les services à l’étranger de la direction générale des finances publiques 
 - un réseau de postes comptables , rattachés à la direction spécialisée des finances publiques pour l’étranger. Il est chargé d’encaisser les recettes publiques et de payer les dépenses publiques (sans ordonnancement ou assignées sur leur caisse par les ordonnateurs de l’État), d’exécuter les opérations de trésorerie et d’effectuer les recettes et dépenses qui leur sont confiées par les autres comptables publics et par les correspondants du Trésor ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 47 -->
 
 - un réseau de sept attachés fiscaux , installés à Berlin, Bruxelles, Londres, Madrid, Rome, Washington et Pékin, qui représentent la DGFiP dans vingt pays.
 
@@ -1467,7 +1429,6 @@ L’adaptation du réseau se poursuivra en 2019 avec les fermetures des trésore
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme 302 « Facilitation et sécurisation des échanges » relève du ministère de l’Action et des comptes publics. La direction générale des douanes et droits indirects (DGDDI) met en œuvre ce programme 302 en poursuivant notamment deux objectifs :
 
@@ -1494,7 +1455,6 @@ Outre la coopération technique, la DRI a pour missions d’assurer :
 - la participation à des actions de gestion civile de crise dans le cadre de la politique de sécurité et de défense commune de l’Union européenne (participation à différents projets dans la zone Sahélo-saharienne contribuant à la lutte contre le terrorisme, la criminalité organisée et les grands trafics) ainsi que des projets d’appui à l’aide humanitaire via l’OMD ;
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 49 -->
 
 - le renforcement de la recherche de financements multilatéraux, notamment européens. A ce titre, la DGDDI a signé en mai 2018 une convention cadre avec l’opérateur Expertise France.
 
@@ -1525,7 +1485,6 @@ De plus, la douane dispose d’officiers de liaison dans différentes institutio
 Par ailleurs, dans le cadre des programmes de coopération de l’Union européenne « Fiscalis 2020 » et « Douane 2020 », 131 agents ont été missionnés. Ces deux programmes européens donnent aux administrations fiscales et douanières nationales les moyens d’échanger des informations et du savoir-faire. Ils permettent d’élaborer et de gérer en partenariat de grands systèmes informatisés trans-européens, ainsi que d’établir des réseaux interpersonnels en mettant en relation des fonctionnaires nationaux de toute l’Europe
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Autres services douaniers contribuant principalement à l’action extérieure :
 
@@ -1557,7 +1516,6 @@ Le programme  212 « Soutien de la politique de la défense » constitue le prog
 Plusieurs actions du programme ont trait à l'action extérieure de l’état selon diverses modalités en fonction des actions concernées :
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 51 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -1602,7 +1560,6 @@ Le responsable du programme est le secrétaire général pour l'administration. 
 Le programme 144 « Environnement et prospective de la politique de défense » dépend du ministère des armées.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -1629,7 +1586,6 @@ La stratégie qui l’inspire consiste à développer une capacité d’influenc
 Ce programme est placé sous la responsabilité du directeur général des relations internationales et de la stratégie, qui peut être assisté dans ses fonctions, en tant que de besoin, par des représentants de différentes entités qui participent à ses missions, notamment l'état-major des armées (EMA), la direction générale de l'armement (DGA), la direction générale de la sécurité extérieure (DGSE) et la direction du renseignement et de la sécurité de la défense (DRSD).
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 53 -->
 
 <!-- tableau id=p053-t164 pages=53 -->
 - **Titre** : PRÉPARATION ET EMPLOI DES FORCES (178)
@@ -1670,7 +1626,6 @@ Pour conserver son autonomie de décision et d’action, la France doit disposer
 La France entend également être partie prenante des évolutions en cours chez ses alliés pour conserver la capacité à mener des opérations avec eux et pour maintenir son aptitude à s’insérer dans des dispositifs militaires multinationaux, voire à les commander.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### Action n° 2 : « Préparation des forces terrestres » ;
 
@@ -1718,7 +1673,6 @@ Le programme 146 « Équipement des forces » a pour objet principal de mettre �
 Bien qu’ayant une vocation principalement orientée vers la satisfaction de besoins nationaux, une partie du programme 146 est également au cœur d’actions servant de moteur à la construction européenne. La défense, et plus particulièrement l’équipement des forces, constitue l’un des domaines où l’Union européenne a progressé avec des réalisations concrètes, comme la mise en œuvre de programmes d’armement en coopération gérés par l’Organisme Conjoint de Coopération en matière d’Armement (OCCAR), ou plus récemment, l’initiative européenne d’intervention (IEI).
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 55 -->
 
 ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -1756,7 +1710,6 @@ Le volet international de la politique de mémoire permet de contribuer au rayon
 - les actions de mémoire partagées avec d'autres pays.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 A l’étranger (hors Afrique du Nord), l’entretien et à la rénovation des sépultures de guerre sont assurés grâce au concours des postes diplomatiques dans plus de quarante pays. Ces opérations ont représenté 1,1 M€ de dépenses en 2017.
 
@@ -1796,7 +1749,6 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant 
 Les actions du programme 169 concernent de nombreux ressortissants étrangers, issus de territoires anciennement français lors des guerres mondiales et des conflits du siècle dernier (1914-1918, 1939-1945, Indochine, Algérie, combats de Tunisie et du Maroc), et qui ont depuis accédé à l'indépendance.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 57 -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -1833,7 +1785,6 @@ Les dépenses de solidarité à l’étranger, sur l’action 3 « Solidarité �
 Pour l’action 11, la mise en œuvre des dépenses réalisées à l’étranger incombe à la direction des patrimoines, de la mémoire et des archives (DPMA), au service parisien de soutien de l’administration centrale (SPAC) et au service d’infrastructure de la défense (SID).
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 - **Titre** : CONDUITE ET PILOTAGE DE LA POLITIQUE DE LA JUSTICE (310)
@@ -1868,7 +1819,6 @@ Les crédits de fonctionnement, d’un montant de 0,9 M€ en 2017, recouvrent p
 Pour accompagner le transfert des fonctions support du réseau de l’État à l’étranger au ministère de l’Europe et des affaires étrangères, le projet de loi de finances 2019 intègre un transfert de 10 ETPT correspondant à 0,33 M€ en titre 2 ainsi que 0,21 M€  de crédits en titre 3.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 59 -->
 
 ### Crédits d’intervention (Titre 6)
 
@@ -1911,7 +1861,6 @@ Le programme 129 «Coordination du travail gouvernemental » dépend des Service
 Au titre de l’action n° 2 « Coordination de la sécurité et de la défense »le SGDSN (secrétariat général de défense et de la sécurité nationale), de par son rôle interministériel, s’intéresse aux aspects internationaux des problématiques de défense et de sécurité nationale.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Au titre de l’action n°3, « Coordination de la politique européenne » le SGAE(secrétariat général des affaires européennes) fédère, sous la responsabilité du secrétaire général du Gouvernement, les fonctions d’état-major, de stratégie et de prospective, de coordination et de soutien exercés par les services du Premier ministre dans sa responsabilité de direction de l’action du gouvernement. Le SGAE est en outre chargé, en lien avec la MILDECA (mission interministérielle de lutte contre les drogues et les conduites addictives) et le ministère de l’Europe et des affaires étrangères, de l’élaboration des positions françaises en matière de lutte contre les drogues et les conduites addictives.
 
@@ -1936,7 +1885,6 @@ Parmi les actions qui composent ce programme, se rattachent plus directement à 
 - l’action n° 15 « Mission interministérielle de lutte contre les drogues et les conduites addictives ».Les crédits de titre 6 versés au titre de l’action internationale de la MILDECA sont imputés sur l’action 15 du programme 129 « impulser et coordonner les actions de l’État en matière de lutte contre les drogues et les conduites addictives ».
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 61 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -1979,7 +1927,6 @@ Conformément au décret n° 2005-1283 du 17 octobre 2005, le secrétariat gén�
 France Stratégie a pour mission d’évaluer, d’anticiper, de débattre et de proposer dans une grande variété de domaines, grâce à des échanges continus avec les partenaires économiques et sociaux, locaux, nationaux et internationaux.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Au sein des organismes du réseau associé à France Stratégie, et qui lui sont budgétairement rattachés, le Centre d’études prospectives et d’informations internationales (CEPII) fait figure aujourd’hui de principal centre français d’études et de recherches en économie internationale. Ses thèmes de travail portent principalement sur les projections macroéconomiques, les questions monétaires et financières, le commerce international, ainsi que l’analyse des économies des pays émergents. Des collaborations avec les instituts de recherche étrangers comme avec les grands organismes internationaux (Commission européenne, Organisation mondiale du commerce, Fonds monétaire international, Banque mondiale) lui assurent une place de premier rang sur la scène internationale et contribuent à une présence active des recherches françaises dans les débats internationaux de politique économique.
 
@@ -2011,7 +1958,6 @@ La MILDECA dispose de deux opérateurs (groupements d’intérêt public) pour a
 [^2]: 2 https://www.incb.org/
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 63 -->
 
 Le programme « Impulsion et coordination de la politique d’aménagement du territoire » vise à préparer et à mettre en œuvre les décisions du Gouvernement en matière d’aménagement, d’égalité et de compétitivité des territoires, aussi bien en faveur des territoires les plus performants qu’en appui à ceux qui rencontrent le plus de difficultés.
 
@@ -2044,7 +1990,6 @@ Ce programme s’appuie sur plusieurs services ou organismes liés au CGET. Les 
 La coopération au niveau régional fait l’objet d’une convention pluriannuelle avec chaque région. L’agence s’appuie sur un réseau de partenaires territoriaux parmi lesquels figurent notamment les agences régionales de développement, afin de proposer une chaîne de compétences aux investisseurs.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p064-t164 pages=64 -->
 - **Titre** : ADMINISTRATION TERRITORIALE (307)
@@ -2075,7 +2020,6 @@ Ne sont pas intégrés à cette évaluation les frais de fonctionnement des cons
 La contribution du programme 307 est en diminution entre 2017 et 2018 en raison de la mise en œuvre du plan « préfectures nouvelle génération » qui a produit des effets significatifs en 2017 avec la généralisation des téléprocédures et le déploiement de centres d’expertise et de ressources titres pour l’instruction et la délivrance des titres d’identité et des droits à conduire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 65 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -2115,7 +2059,6 @@ La valorisation financière est obtenue à partir des dépenses de personnel aux
 Le total obtenu est ensuite réparti entre les cinq actions principalement concernées par le DPT « Action extérieure de l’Etat », à savoir : 01 « Ordre public et protection de la souveraineté », 02 « Sécurité et paix publiques », 04 « Police des étrangers et sûreté des transports internationaux », 05« Missions de police judiciaire et concours à la justice » et 06« Commandement, ressources humaines et logistique ».
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
  Toutes les actions du programme 176 participent à l’action extérieure de l’État.
 
@@ -2142,7 +2085,6 @@ La coopération technique, en matière de police, consiste à concevoir, program
 En matière opérationnelle, les policiers et les gendarmes français recueillent des informations au titre de leur mission de sécurité intérieure ou participent à des opérations de protection de personnalités. Ils participent également à des exercices européens communs et peuvent être intégrés à des forces de police multinationales. La coopération opérationnelle relève des initiatives des directions de la police nationale et de la gendarmerie nationale concernées qui la financent sur leur budget de fonctionnement ou, dans le cadre de l’exécution de commissions rogatoires internationales, sur les frais de justice.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 67 -->
 
 S’agissant de la coopération institutionnelle, la création de la DCI a permis :
 
@@ -2171,7 +2113,6 @@ En 2017 et au premier semestre 2018, l’activité de coopération international
 - la poursuite du projet européen ADEP (« Automation Data Exchange Process ») destiné à rendre possible une interopérabilité de bases de données des pays membres, en vue d’un meilleur partage de l’information sur les délinquants itinérants. Conduit par la France et associant l’Allemagne, la Finlande, l’Espagne, l’Irlande, la Hongrie et Europol, ce projet devrait entrer en production en octobre 2018.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’unité de coordination de la lutte antiterroriste (UCLAT), seule ou accompagnée des services de police, de sécurité, de renseignement et de gendarmerie compétents, est chargée de représenter la DGPN en qualité de chef de délégation et de défendre les intérêts français en matière de lutte contre le terrorisme à l’occasion des nombreuses réunions européennes et internationales, aussi bien bilatérales (comme les groupes de haut niveau) que multilatérales : réseau des centres de coordination antiterroriste, dit « groupe de Madrid », Europol, Police Working Group on Terrorism (PWGT), OSCE, Interpol, etc.).
 
@@ -2198,7 +2139,6 @@ Le programme 152 (Gendarmerie nationale) relève du ministère de l’Intérieur
 Outre ses engagements opérationnels à l’étranger à travers ses missions militaires, la gendarmerie nationale inscrit son action internationale dans le cadre de la stratégie du ministère de l’Intérieur dont les axes prioritaires sont principalement la lutte contre le terrorisme, la criminalité organisée et l’immigration irrégulière. La gendarmerie nationale contribue ainsi à l’action extérieure de l’État au travers de l’axe stratégique du DPT « garantir la sécurité des Français et la sécurité internationale ».
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 69 -->
 
 ### I) La coopération bilatérale et institutionnelle
 
@@ -2229,7 +2169,6 @@ Les processus européens et la coopération transfrontalière La gendarmerie nat
 - une participation accrue de la GN à des équipes communes d’enquête (ECE) internationales.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En troisième et dernier lieu, la SDPJ/DGGN a développé trois piliers pour appuyer les unités territoriales de gendarmerie qui sont confrontés quotidiennement à des investigations ou situations nécessitant la prise en compte de la dimension internationale :
 
@@ -2254,7 +2193,6 @@ Force armée, la gendarmerie participe aux opérations extérieures (OPEX) dans 
 - de participation aux interventions extérieures de secours d’urgence (sécurisation des actions humanitaires). En 2018, la gendarmerie nationale contribue aux côtés des armées françaises, à la réalisation des engagements de la France principalement dans la bande sahélo-saharienne. Au sein des missions conduites par des organisations internationales (ONU, UE), la gendarmerie déploie des contingents au Mali, au Niger, en Libye, en République centrafricaine, en République démocratique du Congo, en Haïti et au Kosovo. Certains de ces déploiements opérationnels s’effectuent dans le cadre de la force de gendarmerie européenne (FGE). Créée en 2004 sous impulsion française, la FGE est un instrument de gestion de crises extérieures adapté à la diversité des crises internationales, qui repose sur la spécificité des forces de type gendarmerie des neuf États qui la composent (la France, l’Italie, l’Espagne, le Portugal, les Pays-Bas, la Roumanie, la Pologne, la Lituanie et la Turquie, ces deux derniers Etats étant respectivement membres associés et observateurs). Ses engagements opérationnels démontrent sa polyvalence : NTM-Afghanistan, puis NATO Resolute Support Mission en Afghanistan (depuis 2010), EUFOR RCA (2014-2015), EUCAP Sahel Mali (depuis 2015) et équipe de lutte contre la criminalité organisée de la MINUSMA (depuis 2018), participation aux travaux de la cellule de planification et de liaison de l’UE pour la Libye (2015-2017), conduite d’un projet de renforcement de la garde nationale tunisienne en matière de lutte contre le terrorisme (depuis 2017), etc. Forte de sa capacité de mobilisation, en appui de la réponse de l’UE aux crises, elle a également permis à la France de ne pas supporter seule la responsabilité politique d’un engagement et de mutualiser les coûts avec ses partenaires.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 71 -->
 
 En sus des militaires détachés temporairement de leurs unités, la gendarmerie nationale dispose de personnels préparés et immédiatement disponibles, affectés au sein du groupement des opérations extérieures (GOPEX). Enfin, sur décision des plus hautes autorités de l'État, la gendarmerie peut également mobiliser et projeter rapidement des unités constituées, tels les pelotons ou escadrons de gendarmerie mobile. Dans le cadre de la sécurisation des frontières extérieures de l’Union européenne, un escadron de gendarmerie mobile est désormais en alerte pour répondre aux sollicitations de l’agence Frontex. 12 personnels sont engagés dans les points d’accès (« hotspots ») grecs, italiens ou espagnols pour enregistrer l’identité des migrants. 59 personnels sont en alerte 5 jours en cas d’activation de la réserve de réaction rapide (force projetable de Frontex de 1 500 personnels). Enfin, 22 personnels sont susceptibles d’être déployés dans les points d’accès pour raccompagner les migrants illégaux vers des pays tiers.
 
@@ -2286,7 +2224,6 @@ Le programme 161 « Sécurité civile » comporte quatre actions, dont l’une r
 Les interventions de secours à l’étranger (missions d’assistance) témoignent de la qualité des capacités de projection humanitaire reconnues à notre pays et de l’importance de son savoir-faire en matière d’expertise et d’équipements. Outre les interventions en Europe sur des inondations et des feux de forêts, la direction générale de la sécurité civile et de la gestion des crises (DGSCGC) a participé entre 2008 et 2017 à des opérations de rapatriement au Tchad, au Liban et en Côte d’Ivoire. Elle est intervenue à la suite des séismes à Haïti, au Japon, au Népal et en Équateur, pour un cyclone aux Philippines ainsi que des feux de forêt au Chili et au Portugal. La réception de nombreuses délégations étrangères en France pour étudier l’organisation de la sécurité civile française (en 2017 : République tchèque, Chine, Norvège, Arménie...) permet l’établissement de liens institutionnels et opérationnels.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 En matière de coopération bilatérale, l’action de la DGSCGC s’inscrit dans le cadre d’accords de coopération, d’arrangements administratifs ou de lettres d’intention dans le domaine de la sécurité civile conclus avec plus d’une quarantaine d’États. La coopération transfrontalière est également très développée (secours en montagne, lutte contre les feux de forêt, inondations, risques technologiques, NRBC, etc.) avec l’ensemble des pays limitrophes. L’ensemble des missions d’audit, d’assistance, de formations, de conférences ou séminaires représente en 2017 près de 600 actions dans le cadre de financement bilatéral ou européen et d’autofinancement.
 
@@ -2305,7 +2242,6 @@ La DGSCGC participe au groupe « protection civile » du Conseil de l’Union eu
 La politique de sécurité civile française est promue à l’étranger par le biais de la MREI qui s’inscrit dans le cadre de l’action n° 14 « Fonctionnement, soutien et logistique » de ce programme. La MREI travaille en étroite liaison avec le réseau des attachés de sécurité intérieure et des coopérants de sécurité civile des ambassades de France à l’étranger, la direction de la coopération internationale, le ministère de l’Europe et des affaires étrangères, les partenaires d’autres pays et les organisations internationales précitées.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 73 -->
 
 <!-- tableau id=p073-t164 pages=73 -->
 - **Titre** : CONDITIONS DE VIE OUTRE-MER (123)
@@ -2349,7 +2285,6 @@ Les territoires français d’outre-mer doivent produire un effort d’adaptatio
 Pour la programmation 2014-2020, le montant des crédits destinés à la Coopération Territoriale Européenne s’élève à 168 M€. Cette enveloppe est répartie entre cinq programmes de coopération territoriale comprenant les trois de la précédente programmation (Caraïbe, Guyane et Océan Indien) auxquels viennent s’ajouter deux nouveaux espaces (Saint-Martin/Sint-Maarten et Mayotte/Comores) dont l’État est autorité de gestion.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les crédits sont essentiellement fléchés vers la compétitivité des entreprises, la capacité de réponse aux risques naturels, la protection et la valorisation de l’environnement naturel et culturel, les problématiques communes de santé publique, le développement des énergies renouvelables et le renforcement du capital humain. Les fonds européens mobilisés, au titre des programmes Interreg, cofinancent les projets jusqu’à 85 %, les montants restants étant financés par les conseils régionaux, l’État et le secteur privé au titre des contreparties nationales.
 
@@ -2394,7 +2329,6 @@ En dépenses d’intervention (411 805 M€ en AE et 526 448 M€ en CP), les cr
 - l'animation du Forum annuel des prévisions climatologiques saisonnières pour le bassin Sud-ouest de l’océan Indien – South West Indian Ocean Climate Outlook Forecast ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 75 -->
 
 - la contribution à l’étude des zingibéracées des pays de la zone océan Indien, plus particulièrement la caractérisation chimique et biologique des extraits provenant du gingembre spécifique des îles des Comores ;
 
@@ -2450,7 +2384,6 @@ Parmi les acteurs, il convient de citer :
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme 214 (Soutien de la politique de l’éducation nationale) dépend du ministère de l’éducation nationale (MEN) et du ministère de l’enseignement supérieur, de la recherche et de l'innovation (MESRI).
 
@@ -2491,7 +2424,6 @@ Les objectifs couvrent des missions qui concourent à l’action extérieure de 
 Dans le cadre de la politique de l’enseignement des langues vivantes étrangères (LVE), la priorité est donnée à la pratique orale par les élèves pour favoriser leur mobilité. Le programme franco-allemand d’échange d’élèves en formation professionnelle initiale et continue, dont la mise en œuvre a été confiée au secrétariat franco-allemand (SFA) de Sarrebruck, bénéficie d’un fort soutien financier de la DREIC dans le cadre d’une convention intergouvernementale. Dans ce contexte, une formation en Allemagne a été organisée par le centre international d’études pédagogique (CIEP) à destination des professeurs de la section ABIBAC (obtention simultanée de l’Abitur et du baccalauréat).
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 77 -->
 
 ### 2) Des actions de coopération et le développement de partenariats prometteurs, à travers le monde
 
@@ -2522,7 +2454,6 @@ Lors des états généraux de la coopération éducative entre la France et la T
 Le MEN et le MESRI apportent également leur appui financier à des actions européennes et internationales de l’académie des sciences, concernant l’enseignement des sciences et notamment le développement de réseaux tels que « All european academies » (ALLEA), « African-European-Mediterranean academies for science education » (AEMASE)… ainsi qu’une mission pédagogique en Haïti, dans le cadre du programme « Pour la transformation de l’enseignement en Haïti ».
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - Aux niveaux européen et national, la DREIC contribue au fonctionnement et au programme d’activités de l’agence européenne pour l’éducation adaptée et inclusive, qui constitue une plateforme de coopération à ses 29 pays membres. Cette contribution est destinée à la mise en œuvre de politiques et de pratiques sur l’éducation des élèves à besoins particuliers. L’Institut national supérieur de formation et de recherche pour l’éducation des jeunes handicapés et les enseignements adaptés (INSHEA) participe à ces activités.
 
@@ -2551,7 +2482,6 @@ Pour l’administration centrale, la direction générale de l’enseignement sc
 Le Centre international d’études pédagogiques (CIEP) est l’un des opérateurs qui contribue à l’ouverture et au rayonnement internationaux du système éducatif. Il convient de mentionner également l’Agence Erasmus+ France / Education Formation , l’INSHEA et CANOPE.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 79 -->
 
 <!-- tableau id=p079-t164 pages=79 -->
 - **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU PREMIER DEGRÉ (140)
@@ -2585,7 +2515,6 @@ Le programme d’échange des assistants de langues vivantes étrangères consti
 Cf. programme 214 «  Soutien de la politique de l’éducation nationale ».
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p080-t164 pages=80 -->
 - **Titre** : ENSEIGNEMENT SCOLAIRE PUBLIC DU SECOND DEGRÉ (141)
@@ -2628,7 +2557,6 @@ Cf. programme 214 «  Soutien de la politique de l’éducation nationale ».
 Le programme 230 (Vie de l‘élève) dépend du ministère de l’Education nationale (MEN).
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 81 -->
 
 ### ACTION SUR LAQUELLE LES CREDITS SONT IMPUTES
 
@@ -2664,7 +2592,6 @@ A ce titre, le processus intergouvernemental de Bologne, qui réunit 48 pays adh
 Forum », qui en constitue l’ouverture et le dialogue international, faisait partie intégrante.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Pour l'Union européenne, l’enseignement supérieur constitue également un axe majeur pour soutenir le développement économique.
 
@@ -2693,7 +2620,6 @@ Le programme « Make Our Planet Great Again » (MOPGA), lancé par le Président
 « MOPGA », coordonnés par l'ambassade de France à Washington et par Campus France, ont été lancés. Le MESRI qui en cofinance quatre, est en charge de l’évaluation scientifique de ces programmes.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 83 -->
 
 L’objectif de mise en place d’un espace européen de la recherche a été porté par les chefs d’État et de gouvernement des pays membres de l’Union européenne lors des Conseils européens de Lisbonne en 2000 puis de Barcelone en
 
@@ -2720,7 +2646,6 @@ Les principales actions ainsi développées sont les suivantes, en Europe et à 
 Hanoï (USTH) constitue un exemple majeur de développement d’une université étrangère en partenariat avec un consortium de plus de 35 établissements d’enseignement supérieur et d’organismes de recherche français.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Elle délivre des diplômes de masters vietnamiens et français (co-diplomation) dans six domaines scientifiques.
 
@@ -2745,7 +2670,6 @@ S’agissant du Québec, le programme Samuel de Champlain du Conseil franco-qué
 (CFQCU) permet de soutenir, d'une part, la mobilité professorale et, d'autre part, l'élaboration de partenariats stratégiques en matière d'enseignement supérieur et de recherche. Le CFQCU coordonne de plus la tenue d'une rencontre périodique entre les acteurs de la coopération universitaire franco-québécoise, qui se tient alternativement au Québec et en France. Le CFQCU remplit enfin une mission « politique » en tant qu’instance chargée d’émettre des recommandations pour l’orientation de la coopération universitaire bilatérale auprès de la Commission permanente de coopération franco-québécoise.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 85 -->
 
 En Asie, le MESRI aide également au démarrage de l’exportation des formations d’ingénieurs :
 
@@ -2776,7 +2700,6 @@ Unis d'Amérique.
 De manière transversale, l’appui à la numérisation des systèmes d’enseignement supérieur irrigue nos coopérations et contribue au renforcement des réseaux (initiative IDneuf en Francophonie, appui à l’université virtuelle de Côte d’Ivoire, à l’université du Liban, etc…).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Enfin, il convient de souligner le soutien apporté par le MESRI au programme d’accueil des universitaires en situation d’exil (PAUSE), dont la gestion est confiée au Collège de France. Son objectif est de contribuer à l’accueil en établissement de chercheurs persécutés dans leur pays d’origine. L’amélioration de l’accueil des étudiants migrants est également un enjeu dont le MESRI s’est notamment saisi en soutenant l’appel à projet de l’Agence universitaire de la francophonie (AUF) relatif à l’accueil de ces étudiants en cours de français langue étrangère (FLE) à l’université.
 
@@ -2803,7 +2726,6 @@ et le Centre national des œuvres universitaires et scolaires (CNOUS) sont des a
 Par ailleurs, Campus France, opérateur sous la double tutelle du MEAE et du MESRI, mène une action visant à renforcer la promotion à l’étranger de l’enseignement supérieur français, à développer et à améliorer, au service de la politique de la France et des établissements d’enseignement supérieur français, l’attractivité des études dans notre pays.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 87 -->
 
 <!-- tableau id=p087-t164 pages=87 -->
 - **Titre** : RECHERCHES SCIENTIFIQUES ET TECHNOLOGIQUES PLURIDISCIPLINAIRES (172)
@@ -2829,7 +2751,6 @@ Le programme met en œuvre la stratégie nationale de recherche France-Europe 20
 Élaborée à partir du printemps 2013 de manière interministérielle et collaborative, sous la coordination du ministère chargé de la recherche et, au plan opérationnel, de la direction générale de la recherche et de l’innovation (DGRI), la stratégie nationale de recherche France-Europe 2020 a été publiée en mars 2015 et remise officiellement au Premier ministre le 14 décembre 2015. La SNR identifie d’une part des orientations de recherche répondant aux grands défis de société cités plus haut, d’autre part des programmes d’actions interdisciplinaires (biologie des systèmes, « Big data », climat, recherche et soins, culture et Homme) qui ont été soutenus par différents axes de recherche de l’appel à projets de l’ANR ou des actions du programme d’Investissements d’avenir (PIA). D’une manière générale, la SNR s’attache à développer des travaux de recherche permettant de produire des connaissances et savoir-faire nouveaux qui permettent de faire face aux défis de la société, au travers du développement de l’interdisciplinarité, d’une vision systémique des recherches et du développement du numérique.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Le programme 172 s’appuie sur six éléments essentiels :
 
@@ -2854,7 +2775,6 @@ Le premier est de maintenir l’excellence scientifique de la recherche françai
 - le nombre et surtout la qualité des publications scientifiques : la France est le 7 e pays en nombre d’articles publiés dans des revues de référence mondiale, son indice d’impact et sa part dans les articles les plus cités se renforcent. L'indicateur 1.1 relatif aux publications scientifiques des opérateurs du programme, qui comprend quatre sous-indicateurs bibliométriques, rend compte de cet objectif sous les angles quantitatifs (les trois premiers sous-indicateurs) et qualitatifs (4e sous-indicateur) ;
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 89 -->
 
 - les prix internationaux : depuis 2011, les chercheurs français ont obtenu différentes hautes distinctions internationales : prix Nobel (médecine, physique, économie, littérature, chimie), médaille Fields (mathématiques), prix Breakthrough (sciences de la vie et mathématiques), prix Lasker (médecine) et prix Kavli (nanosciences) ;
 
@@ -2895,7 +2815,6 @@ Elle finance :
 - les actions européennes liées à Horizon 2020.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 L’Agence nationale de la recherche - action 2 prévoit  des appels à projets transnationaux dans le cadre de sa programmation. Il s’agit de la composante 3 des appels à projets « construction de l’EER et attractivité internationale ».
 
@@ -2924,7 +2843,6 @@ La France participe par ailleurs à des organisations scientifiques internationa
 - le Centre international de recherches sur le cancer (CIRC), dont le siège est basé à Lyon, est l’une des composantes de l’Organisation mondiale de la santé (OMS). Sa mission consiste à coordonner et à mener des recherches sur les causes de cancer chez l’homme et sur les mécanismes de la cancérogenèse, ainsi qu’à élaborer des stratégies scientifiques de lutte contre le cancer. Le Centre comprend 21 pays, participe à des recherches épidémiologiques et expérimentales, et assure la diffusion de l’information scientifique au moyen de publications, de conférences, de cours, et de bourses d’études ;
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 91 -->
 
 - le Centre international de rencontres mathématiques (CIRM) a été créé en 1970 afin de permettre la tenue de séminaires internationaux de recherches en mathématiques. Le Centre peut accueillir environ 40 personnes ;
 
@@ -2941,7 +2859,6 @@ La France participe par ailleurs à des organisations scientifiques internationa
 - Human Frontier Science Program Organization (HFSPO) est une organisation internationale de recherche dont le but est d'encourager la coopération internationale et interdisciplinaire dans la recherche sur les fonctions cérébrales supérieures et les fonctions biologiques à l'échelle moléculaire. Les membres actuels de l'organisation sont les nations du G7 (G8 sans la Russie), l'Australie, l'Inde, la République de Corée, la Suisse, la Nouvelle-Zélande, la Norvège et les membres de l'Union européenne qui sont représentés par la Commission européenne. Son siège est situé à Strasbourg.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p092-t151 pages=92 -->
 - **Titre** : RECHERCHE SPATIALE (193)
@@ -2977,7 +2894,6 @@ Le programme 193 finance également la contribution française à l’Organisati
 Malgré le rôle de plus en plus important des investisseurs privés dans le secteur spatial, la contribution directe ou indirecte des États au financement des programmes et systèmes spatiaux reste essentielle. Les utilisations commerciales, bien qu’indispensables, ne suffisent en général pas à couvrir l’ensemble des coûts de développement, de déploiement et d’opération. Dès lors, les orientations retenues par la puissance publique en matière d’orientation de la recherche spatiale sont primordiales.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 93 -->
 
 Le programme multilatéral du CNES tel qu’il figure au contrat d’objectifs et de performance vise à mettre en place un grand nombre de missions scientifiques pertinentes ainsi que des technologies en soutien à notre industrie à l’export, à accompagner la politique étrangère française et à contribuer au rayonnement de la France dans le domaine spatial.
 
@@ -2992,7 +2908,6 @@ L’État suit également avec attention le développement des projets de conste
 C’est à l’échelle européenne que peut être définie une politique spatiale d’envergure. Historiquement, la maîtrise d’ouvrage est assurée par l’Agence spatiale européenne (ESA) ou Eumetsat. L’Union européenne (UE), qui finance Copernicus, Galileo et « Horizon 2020 », avec l’appui de l’ESA pour le développement, joue désormais un rôle majeur dans ce domaine. La stratégie spatiale française en Europe est définie en cohérence avec les résolutions prises par les ministres européens lors des différentes réunions du Conseil espace conjoint entre l’UE et l’ESA, de la stratégie spatiale de l’UE publiée en 2016 et à l’occasion des conseils ministériels de l’ESA (décembre 2014 et décembre 2016) dont le prochain aura lieu en 2019. L’année 2019 verra la poursuite de la montée en puissance des programmes financés par l’Union européenne : Copernicus qui compte 7 satellites en orbite mi 2018 et qui sera complété en 2019 par Sentinel 4 (instrument en passager sur Meteosat Third Generation) et Galileo, avec 22 satellites en orbite depuis décembre 2017 (4 satellites supplémentaires seront lancés en 2018) et la mise en place des premiers services opérationnels depuis fin 2016. Désormais, l’UE prépare un règlement spatial européen qui s’imposera à tous les États membres à partir de 2019 et la France s’implique dans la rédaction de ce texte pour y défendre ses intérêts.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Du côté de l’ESA, le programme Ariane 6 a été engagé en 2014 et confirmé en 2016 avec un premier vol prévu en 2020. La conférence ministérielle tenue en 2016 a validé la programmation d’ensemble pour les trois années à venir. Compte tenu des engagements pris lors de cette réunion, la France reste le premier contributeur à l’ESA, devant l’Allemagne et le Royaume–Uni. Hors lanceurs, la France est le troisième contributeur à l’ESA : la concurrence industrielle dans le domaine des satellites de l’Allemagne et du Royaume-Uni peut constituer une menace à terme pour l’industrie française.
 
@@ -3019,7 +2934,6 @@ Action 7
 Les crédits de cette action permettent de financer la participation française à l’organisation européenne EUMETSAT.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 95 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3047,7 +2961,6 @@ Il s’articule autour d’aides allouées directement aux étudiants : bourses 
 Ce programme comporte également des crédits destinés aux services de médecine préventive et aux services d’activités physiques et sportives dans les universités.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ces aides participent à l’action extérieure de l’État par le financement, en faveur d’étudiants étrangers venus en France pour y effectuer des études supérieures, de bourses et autres aides et d’actions ayant pour objectif l’amélioration des conditions de vie des étudiants. Ainsi trois des quatre actions du programme 231 contribuent directement à l’accueil d’étudiants étrangers. Favoriser une meilleure réussite des étudiants dans leur cursus de formation suppose également une amélioration de leurs conditions de vie et d’étude notamment au sein des campus qui les accueillent.
 
@@ -3074,7 +2987,6 @@ Par ailleurs, les étudiants étrangers non ressortissants de l’Union europée
 Les principaux opérateurs du programme sont le réseau des œuvres universitaires et les établissements publics à caractère scientifique, culturel et professionnel. Concernant le programme « Vie étudiante », ils ont pour mission d’améliorer et de faciliter les conditions de vie et d’études, d’accueillir les étudiants étrangers et de favoriser la mobilité. Les principaux champs d’action des CROUS sont le logement, la restauration, les aides sociales, la culture et les emplois temporaires.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 97 -->
 
 <!-- tableau id=p097-t185 pages=97 -->
 - **Titre** : CONDUITE ET SOUTIEN DES POLITIQUES SANITAIRES, SOCIALES, DU SPORT, DE LA JEUNESSE ET DE LA VIE ASSOCIATIVE (124)
@@ -3114,7 +3026,6 @@ Cette action regroupe les crédits nécessaires aux missions de coopération et 
 - coordonner les activités européennes et internationales des directions opérationnelles des ministères sociaux ;
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - veiller à la représentation des ministères sociaux et à la défense des positions françaises ou les assurer elle-même dans les organisations internationales (ONU, OIT, OMS, OCDE, ASEM, UE, G20-G7...) ainsi qu’au Conseil de l’Europe ;
 
@@ -3173,7 +3084,6 @@ En 2018, le réseau des CAS, animé et piloté par la DAEI, est constitué de 18
 - six postes bilatéraux dans le reste du monde : Washington (2), Montréal (Province du Québec), Pékin, Moscou et Argentine (pays du cône Sud).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État DPT 99 -->
 
 ### Agences
 
@@ -3217,7 +3127,6 @@ Sa contribution à l’action extérieure de l’État réside, en exécution 20
 - transversaux et de soutien ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - en titre 3 (action 8) : dans les dépenses de fonctionnement relatives aux thématiques européennes et internationales des directions concernées (DGT, DARES, DGEFP), soit 340 053 € ;
 
@@ -3257,7 +3166,6 @@ Le ministère soutient la Conférence des ministres de la jeunesse et des sports
 Une subvention de 259 478 € en autorisations d’engagements et en crédits de paiements est inscrite en PLF 2019 (même montant qu’en LFI 2018).
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 101 DPT -->
 
 ### Les relations bilatérales
 
@@ -3298,7 +3206,6 @@ La coordination, sur le champ de l’éducation formelle, non formelle, la forma
 - mieux accompagner les jeunes vers et dans la mobilité.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Ces projets pour la plupart se sont terminés à l’été 2017, ils sont accessibles sur le site du FEJ : http://www.experimentation.jeunes.gouv.fr/.
 
@@ -3349,7 +3256,6 @@ Les services et opérateurs sont les suivants :
 - l’Office franco-québécois pour la jeunesse (OFQJ).
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 103 DPT -->
 
 <!-- tableau id=p103-t159 pages=103 -->
 - **Titre** : SPORT (219)
@@ -3381,7 +3287,6 @@ La population de sportifs concernés par cette politique est  de 5073 sportifs d
 Les interventions du ministère concernent tant les parcours de l’excellence sportive que les aides directes aux sportifs de haut niveau en matière financière (aides personnalisées), d'orientation, de formation et d'insertion professionnelle, ou le soutien financier aux fédérations sportives pour la préparation et la participation aux grandes compétitions sportives par le biais des conventions d’objectifs.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Conformément aux dispositions du code du sport (articles R.131-16 à R.131-24), des agents du ministère exercent des missions de conseillers techniques sportifs (CTS) auprès des fédérations sportives. Au nombre de 1 563 au 31 juillet 2018, ils jouent un rôle essentiel dans la mise en œuvre de la politique du sport de haut niveau. La direction des sports, avec le concours des autres services du ministère et de l’Institut national du sport, de l’expertise et de la performance (INSEP), pilote leur formation continue en l’adaptant sans cesse aux évolutions de l’environnement technique et socio-économique du sport.
 
@@ -3410,7 +3315,6 @@ La coopération multilatérale recouvre principalement les travaux conduits au s
 La coopération sportive internationale intègre aussi un volet bilatéral, qui couvre les cinq continents, et de manière plus formelle une dizaine de pays, dont la Chine, des pays d’Europe occidentale, centrale et orientale et du Maghreb.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 105 DPT -->
 
 Les priorités thématiques des programmes d’échanges bilatéraux correspondent aux grands enjeux de la politique ministérielle et se traduisent pour l’essentiel par une coopération institutionnelle entre ministères et par des échanges d’experts, de cadres techniques et de formateurs des fédérations sportives.
 
@@ -3443,7 +3347,6 @@ Au niveau du ministère, sont ainsi notamment impliqués :
 Les fédérations sportives sont également concernées, en tant que partenaires du ministère, pour leur action internationale. En effet, outre l’action des fédérations dans le cadre des programmes d’échanges bilatéraux cités supra, l’Etat attribue au Comité national olympique et sportif français (CNOSF), pour répartition auprès des fédérations, une dotation leur permettant de prendre en charge les frais relatifs à la représentation des fédérations nationales aux réunions conduites par les fédérations internationales. Ces réunions ont principalement pour objet l’harmonisation de la réglementation, la définition des règlements sportifs internationaux, l’établissement des calendriers de compétitions ou peuvent concerner des groupes thématiques (financement, santé, médias, équipements, etc.) selon les disciplines placées sous l’égide d’une même fédération.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p106-t164 pages=106 -->
 - **Titre** : TRANSMISSION DES SAVOIRS ET DÉMOCRATISATION DE LA CULTURE (224)
@@ -3471,7 +3374,6 @@ L’Union européenne est par ailleurs conduite à légiférer ou à conclure de
 A la suite des destructions et pillages de biens culturels qui ont dernièrement fait l’actualité mondiale, le ministère de la culture a initié des démarches avec des partenaires européens afin de demander des actions européennes pour protéger les biens culturels, initiative qui a donné lieu à une annonce de la Commission européenne et à des actions allant dans le sens de la sauvegarde des biens menacés.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 107 DPT -->
 
 ### Favoriser les échanges interculturels
 
@@ -3494,7 +3396,6 @@ C’est l’action 6 « action culturelle internationale » qui porte les crédi
 Depuis 2011, les actions internationales pour lesquelles le Centre national du cinéma et de l’image animée (CNC) recevait 8,4 M€ sont directement prises en charge par l’établissement (contribution au fonds Eurimages, programme Aide aux Cinémas du monde).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3522,7 +3423,6 @@ Remarques concernant le tableau des crédits.
 2) Pour la deuxième ligne du tableau relative à l'action 2 du programme 180, qui concerne les aides à la presse : les modalités de gestion des aides ne permettaient pas avant 2015 de fournir une évaluation précise des crédits destinés au soutien de la presse française à l'étranger, ces données n'étant disponibles qu'en fin de gestion. Les montants mentionnés en exécution 2017, en LFI 2018 et au PLF 2019 se rapportent à la section internationale (section 2) de l'aide à la distribution de la presse (850 000 €) et à l'action du fonds stratégique pour le développement de la presse (FSDP) concernant l'aide au développement du lectorat à l'étranger. En 2017, cette dernière aide a été plafonnée à un montant de 450 000 € dans le total des crédits disponibles pour attribution du FSDP, entraînant une consommation probable en AE=CP de 450 000 € en 2018. En revanche, en 2018, les crédits  attribuables devraient être égaux à 0, entraînant une consommation probable en AE=CP de 0 € en 2019, car ceux-ci bénéficient traditionnellement à des titres diffusés par Presstalis. Or, dans le cadre du protocole de conciliation signé en mars 2018, les éditeurs membres des coopératives de Presstalis ont renoncé à déposer des dossiers auprès du FSDP de 2018 à 2021.
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 109 DPT -->
 
 Par ailleurs, l’État a subventionné en 2017 et devrait subventionner en 2018 et 2019, probablement à hauteur de 200.000 €, l’action de l’association UNI-Presse dans le cadre d’une convention annuelle, compte tenu des missions d’intérêt général dont elle s’acquitte en mutualisant pour toute la presse française la promotion et la recherche d’abonnés à travers le monde.
 
@@ -3541,7 +3441,6 @@ L’action 01 « Relations financières avec l’AFP », qui retrace les crédit
 Au sein de l’action 02 « Aides à la presse », la politique publique en faveur de la distribution et de la promotion de la presse française à l’étranger était prévue par le décret n° 2004-1311 du 26 novembre 2004 relatif au fonds d’aide à la distribution et à la promotion de la presse française à l’étranger. Le décret n° 2012-484 du 13 avril 2012 relatif à la réforme des aides à la presse et au fonds stratégique pour le développement de la presse est venu abroger le décret de 2004, sans toutefois supprimer cette politique publique. Celle-ci est en effet dorénavant répartie entre deux dispositifs distincts d’aide à la presse. Ainsi, la subvention permettant d’encourager la réduction du coût du transport à l’étranger des titres diffusés par vente au numéro constitue désormais une section internationale (section 2) de l’aide à la distribution de la presse. La compensation partielle de la baisse des prix de vente des titres de presse à l’étranger et le soutien aux actions de promotion des éditeurs à l’étranger sont quant à eux intégrés au fonds stratégique pour le développement de la presse.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 Les modalités d’attribution de ces deux aides sont les suivantes :
 
@@ -3571,7 +3470,6 @@ Le responsable du programme est le directeur général des médias et des indust
 Le programme 844  « France Médias Monde »retrace les crédits issus de la contribution à l’audiovisuel public alloués à la société France Médias Monde.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 111 DPT -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -3594,7 +3492,6 @@ Le programme s’appuie sur la seule société « France Médias Monde », dont 
 Le programme est placé sous la responsabilité du ministre de l’action et des comptes publics.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p112-t164 pages=112 -->
 - **Titre** : TV5 MONDE (847)
@@ -3628,7 +3525,6 @@ Le programme s’appuie sur la seule société « TV5 Monde », dont la tutelle 
 Le programme est placé sous la responsabilité du ministre des finances et des comptes publics.
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 113 DPT -->
 
 <!-- tableau id=p113-t171 pages=113 -->
 - **Titre** : CONDUITE ET PILOTAGE DES POLITIQUES DE L'ÉCOLOGIE, DU DÉVELOPPEMENT ET DE LA MOBILITÉ DURABLES (217)
@@ -3682,7 +3578,6 @@ La dotation d’intervention demandée pour 2019 (8 008 K€) est destinée au f
 - mise en place d’une gouvernance rénovée de l’environnement et du développement durable ;
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 - préservation de la biodiversité marine et terrestre, et de la qualité des milieux ;
 
@@ -3734,7 +3629,6 @@ L’essentiel des crédits destinés à l’action extérieure de la France est 
 Le programme 613 « Soutien aux prestations de l’aviation civile » dépend du ministère de la transition écologique et solidaire et du ministère de la cohésion des territoires.
 
 <!-- p. 115 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 115 DPT -->
 
 ### MANIÈRE DONT LE PROGRAMME PARTICIPE A LA POLITIQUE TRANSVERSALE
 
@@ -3766,7 +3660,6 @@ L’activité aéronautique civile a, par essence, une vocation internationale. 
 Eurocontrol, organisation européenne pour la sécurité de la navigation aérienne, est une organisation intergouvernementale européenne aux activités multiples. Elle développe et coordonne les plans de mise en œuvre de la stratégie de gestion du trafic aérien en Europe dans un cadre collectif impliquant notamment, les autorités nationales civiles et militaires, les prestataires de services de la navigation aérienne et les utilisateurs civils et militaires de l’espace aérien.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 La CEAC (Conférence européenne de l’aviation civile) est une organisation intergouvernementale fondée en 1955. Elle a pour objectif de promouvoir le développement d'un système de transport aérien européen sûr, efficace et durable.
 
@@ -3800,7 +3693,6 @@ Le programme 149 « Compétitivité et durabilité de l'agriculture, de l'agroal
 Le développement économique des filières agricoles ne peut être conduit sans une intégration forte dans son environnement communautaire et mondial (concurrence, marchés potentiels, synergies possibles).
 
 <!-- p. 117 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 117 DPT -->
 
 ### ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 
@@ -3839,7 +3731,6 @@ Cette action s'appuie également sur les ambassades, consulats généraux et rep
 Elle est également menée en concertation avec les principaux établissements publics du domaine agroalimentaire sous tutelle du MAA qui ont une action significative à l'étranger, tels FranceAgriMer, l'INAO et l'Agence française pour le développement et la promotion de l’agriculture biologique (dite « Agence BIO »).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 <!-- tableau id=p118-t164 pages=118 -->
 - **Titre** : PRÉSIDENCE FRANÇAISE DU G7 (347)
@@ -3877,7 +3768,6 @@ ACTIONS SUR LESQUELLES LES CRÉDITS SONT IMPUTES
 La logistique de la préparation et de l'organisation du sommet du G7 en France concerne tout ce qui permet de préparer le sommet du G7 de 2019.
 
 <!-- p. 119 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 119 DPT -->
 
 Cette action est destinée à assurer la préparation ainsi que la logistique de l'organisation du sommet du G7 en France.Elle concerne ainsi les dépenses correspondant à la location des espaces, aux transports, à la restauration, aux équipements et prestations de sécurité, à l'aménagement des espaces, aux études dont l'assistance à maîtrise d'ouvrage.
 
@@ -3915,7 +3805,6 @@ Le programme 347 ne comprend pas de crédits de titre 2, les collaborateurs du s
 Le programme 350 « Jeux Olympiques et Paralympiques 2024 » dépend du ministère des Sports.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Action extérieure de l'État DPT PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES PLF 2019 -->
 
 ### MANIÈRE DONT LE PROGRAMME CONTRIBUE A LA POLITIQUE TRANSVERSALE
 
@@ -3946,7 +3835,6 @@ Les actions 2, 3 et 4, respectivement « Comité d’organisation des jeux Olymp
 [^3]: 3 Etude d’impact du Centre de Droit et d’Économie du Sport de Limoges (2016)
 
 <!-- p. 121 -->
-<!-- entete-page: PLF 2019 PRÉSENTATION DES CRÉDITS ET DES PROGRAMMES Action extérieure de l'État 121 DPT -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT A LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -3957,7 +3845,6 @@ Son conseil d’administration comporte 50 % de représentants de l’État (11 
 Les autres personnalités participant à ce conseil sont les responsables exécutifs des 12 autres financeurs publics précités, le président du COJO, du Comité national olympique et sportif français (CNOSF), du Comité paralympique et sportif français (CPSF), deux représentants du personnel et deux personnalités qualifiées désignées par le Premier ministre choisies, l’une, parmi les représentants des organisations représentatives des salariés et l’autre parmi les représentants des organisations représentatives des employeurs.
 
 <!-- p. 123 -->
-<!-- entete-page: ANNEXES -->
 
 # Action extérieure de l'État
 
@@ -3966,7 +3853,6 @@ Les autres personnalités participant à ce conseil sont les responsables exécu
 ### ACTION EXTÉRIEURE DE L'ÉTAT
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### TABLE DE CORRESPONDANCE DES OBJECTIFS DU DPT ET DES OBJECTIFS DES PAP
 
@@ -3989,7 +3875,6 @@ Les autres personnalités participant à ce conseil sont les responsables exécu
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 125 DPT -->
 
 ### QUOTE-PART DE LA FRANCE DANS LE BUDGET DE L’ACTION EXTÉRIEURE DE L’UNION EUROPÉENNE
 
@@ -4010,7 +3895,6 @@ Dans la position agréée par le Conseil le 11 juillet, le projet de budget pour
 S’agissant plus particulièrement du budget PESC, le montant global des crédits qui y seraient alloués en 2019 s’élève dans la proposition initiale à 334,9 M€ en crédits d'engagements et 305,5 M€ en crédits de paiement, ce qui est conforme aux prévisions du cadre financier. Les dépenses de la PESC sont consacrées pour les trois quarts à la résolution des conflits ainsi qu'au soutien aux processus de paix et à la stabilisation. Comme en 2018, une part importante des ressources devrait être consacrée à la mission « État de droit » de l’UE (EULEX) au Kosovo (comprenant l'appui aux chambres spécialisées pour le Kosovo), tandis que la mission de police en Afghanistan (EUPOL Afghanistan) a terminé ses opérations fin 2016.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### SERVICES ET OPÉRATEURS PARTICIPANT À LA MISE EN ŒUVRE DU PROGRAMME
 
@@ -4021,7 +3905,6 @@ La Commission est chargée de l'exécution du budget. Les États membres y sont 
 En France, les positions défendues par la Représentation permanente de la France auprès de l’UE dans le cadre de la procédure budgétaire sont définies sous l'égide du SGAE. Le ministère de l’Europe et des Affaires étrangères (direction de l'Union européenne/DUE) participe à la définition de ces positions et au suivi de la mise en œuvre du budget, dans les instances compétentes (Comité des représentants permanents – Coreper, Comité politique et de sécurité – Cops, groupes de travail du Conseil). La DUE siège, avec la Direction générale du Trésor du ministère de l’Économie aux comités de gestion.
 
 <!-- p. 127 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 127 DPT -->
 
 ### CONTRIBUTIONS AUX ORGANISATIONS INTERNATIONALES
 
@@ -4032,7 +3915,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 #### Ministère de l'Europe et des Affaires étrangères (Direction Générale des Affaires Politiques et de Sécurité – DGP-P105)
 
 <!-- p. 129 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 129 DPT -->
 
 ### Programme 123 « Conditions de vie outre-mer »
 
@@ -4058,7 +3940,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### Programme 129 « Coordination du travail gouvernemental »
 
@@ -4107,7 +3988,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 131 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 131 DPT -->
 
 ### Programme 144 « Environnement et prospective de la politique de Défense »
 
@@ -4146,7 +4026,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### Programme 152 « Gendarmerie nationale »
 
@@ -4176,7 +4055,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 133 DPT -->
 
 ### Programme 172 « Recherches scientifiques et technologiques pluridisciplinaires »
 
@@ -4212,7 +4090,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### Programme 193 « Recherche spatiale »
 
@@ -4241,7 +4118,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 135 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 135 DPT -->
 
 ### Programme 217 « Conduite et pilotage des politiques de l'écologie, du développement et de la mobilité durable »
 
@@ -4286,7 +4162,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### Programme 219 « Sport »
 
@@ -4320,7 +4195,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 137 DPT -->
 
 ### Programme 302 « Facilitation et sécurisation des échanges »
 
@@ -4348,7 +4222,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 ### Programme 614 « Transports aériens, surveillance et certification »
 
@@ -4362,7 +4235,6 @@ Cette annexe présente les contributions aux organisations internationales, vers
 <!-- /tableau -->
 
 <!-- p. 139 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 139 DPT -->
 
 ### PILOTAGE DU RÉSEAU DE L’ÉTAT À L’ÉTRANGER
 
@@ -4375,7 +4247,6 @@ L’enquête CORINTE prend en compte pour chaque ministère, la totalité des cr
 En 2016, le réseau de l’État à l’étranger recouvrait, selon les États d’accueil, 17 catégories d’implantations avec un total de 703 services, répartis sur un ensemble de 176 pays. Ce réseau est plus ou moins dense, pouvant atteindre jusqu’à 39 implantations pour un seul pays (États-Unis), pour une seule implantation dans une quarantaine de pays. Il est relayé par d’autres réseaux institutionnels français comme ceux de BUSINESS FRANCE (92 bureaux et antennes permettant de couvrir 108 pays au total), de l’Agence française de développement (AFD - 67 implantations),  de l’Agence pour l’enseignement français à l’étranger (AEFE - 228 établissements scolaires, dont 74 établissements en gestion directe – EGD - et 154 établissements conventionnés, présents dans 114 pays.) On dispose également de 266 établissements partenaires, dont 87 établissements de la Mission laïque française, (soit un total de 494 établissements scolaires), des 94 Instituts français à l’étranger, des 4 EAF à compétences spécifiques et de leurs137 antennes et des 27 instituts français de recherche à l’étranger et de leurs 17 antennes, ainsi que des réseaux des alliances françaises et des chambres de commerce et d’industrie françaises à l’international.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 <!-- tableau id=p140-t140 pages=140 -->
 - **Titre** : Le réseau de l’État à l’étranger était réparti de la façon suivante au 31 décembre 2016 :
@@ -4421,7 +4292,6 @@ Suite à la dévolution initiée en 2009 des activités d’appui aux entreprise
 Au 31 décembre 2016, le réseau Business France compte 92 bureaux et antennes permettant de couvrir au total 122 pays.
 
 <!-- p. 141 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 141 DPT -->
 
 En 2016, le réseau des attachés douaniers comprend 19 implantations dont 8 au sein de l'UE et 2 en Europe continentale, 4 aux États-Unis et en Amérique du Sud, 2 en Afrique du Nord et au Moyen-Orient, une en Afrique et une en Asie. Le réseau des attachés fiscaux comprend 7 agents implantés dans les principaux pays européens, les États-Unis et la Chine. Ils sont le plus souvent intégrés au sein des services économiques de l’ambassade. La direction générale des finances publiques (DGFIP) gère le réseau du Trésor public à l’étranger qui comprend en 201612 trésoreries rattachées à la Trésorerie générale pour l’étranger, dont 3 au Maghreb, 5 dans les pays d’Afrique, 4 dans les pays occidentaux (États-Unis, Allemagne, Espagne et Italie).
 
@@ -4454,7 +4324,6 @@ Source : Enquête CORINTE 2016
 AME : Amériques et Caraïbes ; ANMO : Afrique du Nord et Moyen-Orient ; AOI : Afrique subsaharienne et Océan indien ; AS : Asie et Océanie ; UE : Union européenne et Europe ; EUC : Europe continentale.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 Le montant des dépenses inclut l’aide publique au développement sur la base des déclarations des ministères.
 
@@ -4492,7 +4361,6 @@ Une part importante de l’action extérieure de l’État et de l’aide publiq
 Certaines institutions, qui n’entrent pas totalement dans le périmètre de l’action extérieure ou ne répondent pas aux critères fixés par la LOLF pour les opérateurs de l’État, disposent toutefois de réseaux à l’étranger. Les principaux sont l’Agence française de développement (AFD), le Commissariat à l’énergie atomique et aux énergies alternatives (CEA) qui anime un réseau de 17 conseillers nucléaires implantés au sein des ambassades et de deux représentations permanentes (Union européenne à Bruxelles et AIEA à Vienne) et le centre national de la recherche scientifique (CNRS) qui dispose à l’étranger de 8 bureaux, 37 unités mixtes internationales et 29 unités mixtes des Instituts français de recherche à l’étranger en partenariat avec le MEAE.
 
 <!-- p. 143 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 143 DPT -->
 
 A noter également Expertise France qui est, depuis janvier 2015, l'agence française de coopération technique internationale, crééeà la suite de la fusion de six opérateurs (dont le GIP Esther et France Expertise internationale). Elle est placée sous la double tutelle du ministère de l’Économie et du ministère de l’Europe et des Affaires étrangères. En 2016, elle disposait d’un réseau dans 35 pays. L’enquête CORINTE 2016 a permis de recueillir les éléments suivants sur la présence des principaux opérateurs et de ces institutions:
 
@@ -4546,7 +4414,6 @@ Avec 6 083 ETPT en 2016, dont 5 921 à l’étranger, l’AEFE, représente les 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Action extérieure de l'État DPT ANNEXES PLF 2019 -->
 
 Le total des dépenses de l'action extérieure de l'État (AEE) et de l’aide publique au développement (APD) des 9 opérateurs de l’État (LOLF) s’est élevé à 2,163 Md € en 2016, soit +3,95 % par rapport à l’année 2015 (à noter qu'Expertise France ne figure pas dans le tableau limité aux opérateurs LOLF).
 
@@ -4571,7 +4438,6 @@ L’interministériel est renforcé, tant pour le pilotage central (CORINTE) que
 A l’instar du réseau diplomatique, les réseaux consulaires et culturels sont également concernés par des évolutions et une mise en cohérence. L’adaptation permanente du réseau consulaire, engagée depuis plusieurs années, permet le renforcement de ce dispositif, en priorité dans les pays émergents. Cet exercice s’est également traduit par la mise en place d’expériences de regroupements d’activité (visas, état-civil, nationalité) dans des pays à réseau ou à travers la constitution de pôles consulaires régionaux (Guatemala, Buenos Aires, San José et Riga).
 
 <!-- p. 145 -->
-<!-- entete-page: PLF 2019 Action extérieure de l'État ANNEXES 145 DPT -->
 
 Parallèlement, le ministère de l’Europe et des Affaires étrangères a poursuivi la modernisation de son réseau culturel et de coopération, engagée en 2009 et achevée en 2013, avec la fusion des services de coopération et d’action culturelle (SCAC) et des établissements à autonomie financière (EAF) au sein d’un seul établissement disposant d’une grande autonomie financière et permettant une meilleure visibilité sur le terrain :
 

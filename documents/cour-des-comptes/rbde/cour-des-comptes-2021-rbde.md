@@ -68,7 +68,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - Chapitre III Les dépenses du budget général de l’État — p. 103
@@ -127,7 +126,6 @@ Ces rapports ainsi que l’acte de certification des comptes de l’État s’ap
 Ces travaux et leurs suites sont réalisés par les six chambres thématiques que comprend la Cour, le pilotage et la synthèse étant assurés par une formation commune associant ces six chambres.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Trois principes fondamentaux gouvernent l’organisation et l’activité
 
@@ -180,7 +178,6 @@ La réponse est publiée à la suite du rapport. Elle engage la seule responsabi
 Ont participé au délibéré : M. Moscovici, Premier président, M. Andréani, Mme Podeur, M. Charpy, Mmes Camby, Démier, M. Bertucci, présidents de chambre, Mme Moati, M. Terrien, présidents de chambre maintenus en activité, MM. Barbé, Courtois, Lair, Mme Trupin, MM. Mousson, Viola, Le Mer, Glimet, Albertini, Aulin, Potton, Mmes de Coincy, Coudurier, Faugère, M. Appia, Mmes Hamayon, Mondolini, M. Allain, Mme Riou-Canals, MM.   Sitbon, Savy, Lion, Hervio, Turenne, conseillers maîtres, M.   Bouvier, Mme Prost, M. Baert, conseillers maîtres en service extraordinaire, MM. Diringer, Serre, Mmes Daussin-Charpantier, Renet, présidents de chambre régionale des comptes.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Ont été entendus :
 
@@ -213,7 +210,6 @@ En 2021, les dépenses nettes du budget général de l’État, y compris fonds 
 [^1]: 1 Le montant total de 44,7 Md€ tient compte de l’incidence de la crise sur les autres missions du budget général, au-delà de la seule mission Plan d’urgence face à la crise sanitaire. Elle a été estimée par la Cour à 10,3 Md€.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 - l’année 2021 a vu la montée en charge du plan de relance, engagé dès l’été 2020 mais qui n’avait donné lieu cette année-là qu’à un faible montant de décaissements (2,2 Md€). Elle s’est traduite en 2021 par une nette augmentation des dépenses de relance, qui s’élèvent à 19,6 Md€, en progression de 17,5 Md€ par rapport à 2020. Ces dépenses sont en grande partie portées par la nouvelle mission Plan de relance (15,1 Md€) ;
 
@@ -248,7 +244,6 @@ Le déficit budgétaire pour 2021 s’établit à 170,7 Md€, en légère baiss
 Le déficit constaté (170,7 Md€) est très proche de la prévision de la LFI (173,3 Md€), en dépit du niveau élevé des reports de crédits de l’année 2020 qui, avec les ouvertures de crédits en cours d’année, ont porté les dépenses du budget général très au-delà de la prévision initiale (+ 36,1 Md€). Ce surcroît de dépenses a été compensé par le dynamisme des recettes fiscales, qui ont nettement dépassé la prévision de la LFI (+ 37,9 Md€).
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Le niveau très élevé du déficit en 2021 s’est traduit par une nouvelle augmentation significative de l’endettement de l’État. Le besoin de financement s’est élevé à 285 Md€, en baisse de seulement 24 Md€ par rapport au niveau très élevé constaté en 2020 (310 Md€).
 
@@ -283,7 +278,6 @@ En outre, la gestion budgétaire 2021 a été marquée par plusieurs cas d’uti
 - pour compenser l’insuffisance des recettes du CAS Participations financières de l’État, la première loi de finances rectificative a créé, au sein de la mission Économie, un nouveau programme 367 – Financement des opérations patrimoniales envisagées en 2021, doté de 2 Md€ (en AE et CP), et visant à abonder les recettes du CAS. Dès lors qu’une seule opération a été financée à partir de ces crédits, il aurait été plus conforme au principe de spécialité budgétaire de les ouvrir non pas dans la mission Économie mais au sein de la mission portant la politique publique concernée, en l’occurrence la mission Écologie, développement et mobilité durables.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Au total, ces entorses constatées aux principes d’annualité et de spécialité budgétaire affectent la portée de l’autorisation parlementaire et nuisent à la lisibilité des lois de finances.
 
@@ -340,7 +334,6 @@ Une analyse détaillée de l’exécution budgétaire en 2021 est présentée da
 [^4]: 4 L’analyse d’ensemble des finances publiques fera l’objet d’une publication de la Cour en juin 2022 (le rapport sur la situation et les perspectives des finances publiques).
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le premier chapitre analyse les résultats de l’année. Il examine l’évolution du solde budgétaire et de ses grandes composantes, recettes et dépenses du budget général, budgets annexes et comptes spéciaux. Conséquence du niveau élevé du déficit budgétaire, la dette de l’État de nouveau progressé fortement en 2021. Ce chapitre souligne enfin les entorses constatées aux principes d’annualité et de spécialité que doivent respecter les lois de finances.
 
@@ -367,7 +360,6 @@ Si le besoin de financement est en léger recul en 2021, il demeure à un niveau
 L’examen de la gestion budgétaire en 2021 conduit la Cour à constater plusieurs entorses aux principes budgétaires d’annualité et de spécialité énoncés par la loi organique relative aux lois de finances du 1er août 2001 (III).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t198 pages=24 -->
 - **Titre** : Tableau n° 1 : formation du solde budgétaire 2021 (en M€)
@@ -427,7 +419,6 @@ Par ailleurs, d’importantes modifications ont été apportées aux prévisions
 [^5]: 5 Le budget de l’État en 2020, Résultats et gestion, avril 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La prévision de déficit pour 2021 intégrait dès le PLF les dépenses liées au plan de relance présenté par le Gouvernement à l’automne 2020 : en particulier, sur les 100 Md€ prévus sur deux ans, 22 Md€ de crédits de paiement étaient prévus sur 2021 sur la nouvelle mission Plan de relance, et 10 Md€ de baisse des impôts de production étaient pris en compte sous la forme de moindres recettes.
 
@@ -480,7 +471,6 @@ Elle a également ouvert 16,6 Md€ de crédits nouveaux pour des mesures d’ur
 [^7]: 7 Cour des comptes, Rapport sur les crédits ouverts par décret d’avance, juin 2021.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 - 2,0 Md€ sur le nouveau programme 367 – Financement des opérations patrimoniales envisagées en 2021 de la mission Économie.
 
@@ -527,7 +517,6 @@ Le solde budgétaire de l’État en 2021 s’élève en exécution à ‑ 170,7
 [^8]: 8 L’amélioration hors prise en compte de la consommation prévisionnelle des reports était de 9,9 Md€.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : solde budgétaire de l’État 2008-2021 (Md€)
 
@@ -572,7 +561,6 @@ En s’établissant à ‑ 170,7 Md€ en exécution, le solde budgétaire de l�
 Le faible écart à la loi de finances initiale recouvre toutefois deux écarts de prévisions importants qui se compensent. Les recettes fiscales sont en effet très supérieures (+ 37,9 Md€) à la prévision de la loi de finances initiale. Cet écart est principalement lié à une forte sous-estimation de l’évolution spontanée des recettes fiscales. Ce gain en recettes est presque totalement compensé par une exécution des dépenses du budget général très supérieure à la prévision initiale (+ 36,1 Md€) : cette dernière ne tenait pas compte des reports de crédits de 2020 d’un niveau très élevé (28,8 Md€ pour la mission Plan d’urgence face à la crise sanitaire), auxquels se sont ajoutés des crédits supplémentaires votés dans les lois de finances rectificatives.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 L’amélioration significative du solde par rapport à la seconde loi de finances rectificative (+ 34,4 Md€) s’explique principalement par trois effets qui jouent dans le même sens : un rendement des recettes fiscales supérieur à la prévision (+ 18,2 Md€), pour plus de la moitié du fait d’un cinquième acompte d’impôt sur les sociétés particulièrement élevé (10,1 Md€) ; des dépenses du budget général moins élevées que prévu (- 8,7 Md€), avec une sous-consommation importante sur la mission Plan de relance (6,2 Md€)9 ; un solde des comptes spéciaux légèrement positif alors que la seconde loi de finances rectificative prévoyait un solde fortement négatif (amélioration de 5,9 Md€).
 
@@ -611,7 +599,6 @@ Le résultat de l’État en 2021 en comptabilité générale qui, comme la comp
 13 De nombreuses opérations relèvent de cette catégorie. Deux d’entre elles contribuent fortement à l’amélioration du solde en comptabilité nationale. Un effet positif de 9,3 Md€ résulte du traitement des recettes enregistrées au titre du financement européen du plan France relance, de 14,4 Md€ en comptabilité nationale (soit le montant des dépenses bénéficiant d’un financement par l’Union européenne), contre 5,1 Md€ en comptabilité budgétaire (soit le montant du versement reçu en 2021). Par ailleurs, l’enregistrement des dépenses de crédit d’impôt pour la compétitivité et l’emploi (CICE) au moment de la reconnaissance de la créance par l’administration, et non au moment de son utilisation par les entreprises, améliore le résultat en comptabilité nationale de 6,3 Md€ par rapport au solde budgétaire. 14 L’enregistrement des charges d’intérêts en droits constatés améliore le solde de 7,1 Md€. À l’inverse, la conversion du prêt de 3,0 Md€ accordé en 2020 à Air France en instrument de capital est comptabilisée en dépenses de l’année 2021 en comptabilité nationale. 15 Dans son acte de certification du compte général de l’État, la Cour a fait état de désaccords et d’insuffisances d’éléments probants affectant certains postes des états financiers. 16 Dont 13,8 Md€ au titre des acquisitions d’immobilisations incorporelles et corporelles, 9,2 Md€ au titre des opérations sur immobilisations financières et 11,0 Md€ pour les opérations sur comptes de tiers. 17 Ces opérations concernent notamment les produits/recettes, le compte général de l’État enregistrant en produits les restes à recouvrer sur les produits de l’année courante (15,3 Md€), mais pas les recettes sur les produits des années antérieures (10,7 Md€) ni les recouvrements des impôts et taxes par acomptes (9,1 Md€) qui constituent des recettes budgétaires en 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 - certaines opérations de comptabilité générale n’ont pas d’impact en comptabilité budgétaire : il s’agit des opérations d’inventaire qui améliorent le résultat comptable de 23,5 Md€18, et d’» autres opérations à impact patrimonial » qui pèsent sur le résultat comptable pour 20,6 Md€.
 
@@ -656,7 +643,6 @@ L’évolution spontanée des recettes fiscales, particulièrement dynamique en 
 [^19]: 19 L’élasticité se calcule comme le rapport du taux de croissance des recettes fiscales au taux de croissance du PIB en valeur. 20 Cet effet sur les seules recettes fiscales est en partie compensé par d’autres mouvements, notamment par la disparition d’un PSR compensant des exonérations de TH. L’incidence globale pour l’État de l’opération est de - 3,5 Md€ (cf. Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 des recettes fiscales de l’État, juin 2022). 21 Il s’agit de l’effet sur les seules recettes fiscales. La réforme des impôts de production se traduit également par la création de deux nouveaux PSR pour un coût de 3,5 Md€. Le coût total de la réforme pour l’État s’élève à 10,3 Md€ (cf. Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 des recettes fiscales de l’État, juin 2022).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : prévisions et exécution des recettes fiscales en 2021 (Md€)
 
@@ -699,7 +685,6 @@ Du fait de la poursuite de crise sanitaire en 2021, les dépenses de soutien (ou
 [^23]: 23 Les dépenses nettes sont obtenues à partir des dépenses brutes, en déduisant les remboursements et dégrèvements.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 La diminution des dépenses de soutien a été plus que compensée par deux facteurs d’augmentation :
 
@@ -748,7 +733,6 @@ Outre cet écart sur la mission Plan d’urgence, la différence entre la prévi
 [^26]: 26 soit la somme des crédits ouverts après la LFR 1 (15,8 Md€) et de la totalité des reports (28,8 Md€). 27 soit la somme des crédits ouverts après la LFR 2 (13,7 Md€) et d’une partie des reports (22,9 Md€). 28 Les crédits disponibles en fin d’année sur cette mission sont légèrement inférieurs (6,2 Md€), en raison d’une consommation de crédits pour un transfert (1,9 Md€) partiellement compensée par un report de crédits entrant (0,3 Md€).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 #### D - Une nette amélioration du solde des comptes spéciaux
 
@@ -798,7 +782,6 @@ Au sein des dépenses du budget général (cf. chapitre III), comme en 2020, ces
 [^31]: 31 Dans sa note d’analyse de l’exécution budgétaire du compte d’affectation spéciale Participations financières de l’État en 2021, la Cour s’interroge sur la faiblesse des annulations de crédits dans la LFR 2 (de 0,1 Md€) alors que simultanément les recettes font l’objet d’une forte révision à la baisse (- 2,9 Md€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 S’agissant des comptes spéciaux, l’incidence de la crise est évaluée à - 3,2 Md€. Cet effet résulte principalement (pour - 2,6 Md€) du compte de concours financiers Avances à divers services de l’État ou organismes gérant des services publics, qui a pris en charge d’importantes aides pour le secteur des transports (autorités organisatrices de la mobilité, aéroports) et de nouvelles aides au budget annexe Contrôle et exploitation aériens. La crise a dans, une moindre mesure, pesé sur quelques autres comptes spéciaux, dont le compte de concours financiers Prêts et avances à des particuliers ou à des organismes privés (- 0,4 Md€32) ou le compte de commerce Soutien financier au commerce extérieur (- 0,3 Md€) du fait de moindres recettes. À l’inverse, la surmortalité constatée en 2020 s’est traduite par une diminution de 0,2 Md€ des dépenses du CAS Pensions.
 
@@ -841,7 +824,6 @@ LES RÉSULTATS DE L’ANNÉE
 D’un montant total de 100 Md€, le plan de relance doit, selon la ventilation annoncée à son lancement en septembre 2020, être financé par l’État à hauteur de 86 Md€, les administrations de sécurité sociale pour 9 Md€, les autres actions relevant pour 3 Md€ de la Banque des territoires et 2 Md€ de Bpifrance. S’agissant de l’État, le montant de 86 Md€ inclut une baisse des impôts de production, dont le coût est évalué à 20 Md€ (soit 10 Md€ par an en 2021 et 2022). Les 66 Md€ restants sont pour un peu plus de moitié portés par la mission Plan de relance (36 Md€) créée en 2021. Le nouveau programme d’investissements d’avenir (PIA 4), doté de 20 Md€, finance une partie des mesures de relance, pour 11 Md€. Enfin, les autres mesures de relance sont financées par d’autres missions du budget général, des comptes spéciaux, ou par des prélèvements sur recettes au profit des collectivités territoriales.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Le plan de relance, initié à l’automne 2020, a connu une montée en charge progressive au cours de l’année 202133. Son incidence sur le budget général de l’État s’élève à 23,6 Md€. La moitié du coût du plan en 2021 (28,7 Md€) relève de la mission Plan de relance (15,1 Md€), et un tiers de la baisse des impôts de production (8,6 Md€34). Ce coût est partiellement compensé par le premier versement de l'Union européenne (5,1 Md€) au titre du financement du plan national de relance et de résilience (PNRR) présenté par la France à l’été 2021.
 
@@ -891,7 +873,6 @@ En 2021, le besoin de financement de l’État36, qui dépend essentiellement du
 [^35]: 35 En comptabilité nationale. 36 Le besoin de financement de l’État correspond à ses charges de trésorerie au cours de l’année. Il doit être financé par des ressources de trésorerie. Le tableau de financement de l’État, présenté en loi de finances conformément à l’article 34 de la Lolf, rend compte de l’équilibre entre les ressources et les charges de trésorerie. 37 Il s’agit encore d’une version de travail du tableau de financement, susceptible d’être actualisée.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : besoin de financement de l’État (en Md€)
 
@@ -937,7 +918,6 @@ S’agissant des ressources de financement, le montant en exécution des émissi
 D’une part, le faible niveau des taux de moyen-long terme et la réémission d’anciennes souches ont occasionné l’encaissement de 18,8 Md€ de primes à l’émission, contre 1,9 Md€ de décotes, soit un montant net de primes d’environ 16,9 Md€.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 D’autre part, l’AFT a recouru à une diminution des émissions de titres d’État de court terme (baisse de 6,2 Md€ de l’encours net de BTF en 2021, après une augmentation de 54,7 Md€ en 2020) alors qu’une hausse de près de 20 Md€ était prévue en LFI.
 
@@ -970,7 +950,6 @@ Source : Cour des Comptes à partir de données de l’Agence France Trésor Not
 La maturité moyenne de la dette française était de 8,4 ans en 2021 après 8,2 ans en 2020, en forte augmentation par rapport à 2003 (5,8 ans). L’évolution observée en 2021 résulte de la diminution de la part relative des BTF dans l’encours total, mais aussi de l’allongement de près d’un an de la maturité moyenne des titres de moyen-long terme émis en 2021 (12,4 années contre 11,5 années en 2020).
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 En 2020, la durée de vie moyenne de la dette française se situait au-dessus de celle des pays de la zone euro comparables à la France comme l’Allemagne (6,7 ans), l’Espagne (7,7 ans), l’Italie (7 ans) et les Pays-Bas (7 ans et 3 mois). Elle est en revanche nettement inférieure à celles de l’Autriche (10,1 ans) et du Royaume-Uni (17,8 ans). Tous les pays européens ont vu cette durée de vie moyenne augmenter depuis 20 ans.
 
@@ -1003,7 +982,6 @@ Les émissions de titres donnent lieu à l’encaissement de primes ou de décot
 [^41]: 41 La part de la dette détenue par la Banque de France dans le cadre des programmes d’achats de la BCE est classée dans la dette détenue par les résidents. Elle comprend des titres qui auparavant étaient détenus par des résidents ou des non-résidents. Les achats de dette par la Banque de France font donc mécaniquement diminuer la part de la dette détenue par des non-résidents.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 En raison de la baisse tendancielle des taux d’intérêt au cours des dernières années, l’État a enregistré des montants importants de primes (et versé des montants limités de décotes). Dans ce contexte de baisse des taux, l’émission de titres de souches anciennes se traduit en effet mécaniquement par des primes à l’émission, dans la mesure où le taux de coupon est supérieur au taux de marché actuel. L’apparition de primes est également liée au contexte de taux négatifs : le taux de coupon ne pouvant être inférieur à zéro, les titres émis à taux négatifs génèrent mécaniquement des primes à l’émission, même lors de l’émission inaugurale du titre.
 
@@ -1041,7 +1019,6 @@ L’encaissement de primes a pour conséquence de réduire, de manière temporai
 43 Un titre émis sur une souche ancienne possédant un coupon plus élevé que le taux actuariel du marché a une valeur de marché supérieure à sa valeur faciale en raison de la perspective pour l’investisseur de bénéficier pendant sa durée de détention d’un paiement d’intérêts supérieur à celui qui aurait prévalu avec le taux actuariel du marché au moment de l’émission. Par neutralité financière, les investisseurs paient une prime au moment de l’émission qui correspond à l’écart entre la valeur de marché et la valeur nominale du titre. En comptabilité nationale, l’endettement au sens de Maastricht comptabilise la valeur nominale des titres (plus faible que la valeur de marché dans ce cas d’espèce) mais prend en compte le taux de marché à l’émission pour le calcul de la charge de la dette (et non le coupon budgétaire). Cet effet baissier sur le ratio de dette publique au sens de Maastricht est temporaire. Il s’estompe au fur et à mesure du paiement des coupons plus élevés de la souche ancienne, conduisant à un déficit budgétaire plus important comparé à la situation prenant en compte le taux de marché lors de l’émission. En cas d’émission sur une souche avec un coupon plus faible que le taux de marché à l’émission, c’est l’effet inverse qui se produit, hausse temporaire de la dette au sens de Maastricht, puis diminution progressive. 44 Le chiffre pour 2021 sera connu au moment de l’arrêté des comptes de l’État en comptabilité générale. Le chiffre de 4,3 points de PIB est obtenu en additionnant pour chaque année jusqu’en 2020 le montant des primes nettes des décotes auquel est soustrait leur amortissement. Ce dernier représente la différence entre les charges d’intérêts supportées par le budget de l’État et retracées en comptabilité budgétaire d’une part, et les charges d’intérêt évaluées en comptabilité nationale d’autre part. 45 Cf. Cour des comptes, La gestion de la dette publique et l’efficience du financement de l’État par l’Agence France Trésor, communication à la commission des finances, de l’Assemblée nationale, février 2022.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 #### B - Pour la première fois depuis 2011, un ressaut de la charge de la dette dû à l’augmentation de l’inflation
 
@@ -1072,7 +1049,6 @@ De ce fait, le taux apparent de la dette, c’est-à-dire le rapport entre la ch
 [^47]: 47 La charge de la dette est sensible à l’inflation pour deux raisons : l’indexation du capital des obligations indexées est enregistrée chaque année comme une dépense budgétaire (3,0 Md€ en 2021 après 0,5 Md€ en 2020), même si la dépense n’intervient pour l’État qu’au moment du remboursement des obligations, à leur date d’échéance ; les intérêts versés chaque année (2,5 Md€ en 2021 après 3,0 Md€ en 2020) sont calculés sur la valeur du capital indexé. 48 Pour évaluer l’effet taux, l’AFT applique au volume amorti en 2020 (130,5 Md€) l’écart entre le taux de coupon moyen des titres amortis en 2020 (1,77 %) et le taux de coupon moyen des titres émis en 2020 (0,69 %). Le refinancement en 2020 à des taux de coupon moindres aboutit ainsi à un allègement de la charge de coupon de 1,4 Md€ en 2021. 49 Le calcul réalisé ici rapporte la charge d’intérêts budgétaire à l’encours de dette en fin de période. Il est différent du taux apparent publié par l’AFT (1,5 % en 2021) qui utilise les chiffres de la dette négociable en comptabilité maastrichtienne et rapporte la charge d’intérêts à l’encours de début de période.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 ###### Graphique n° 11 : encours de dette de l’État (% du PIB), charge de la dette (Md€) et taux apparent associés
 
@@ -1099,7 +1075,6 @@ Source : PAP du programme 117 – Charge de la dette et trésorerie de l’État
 [^50]: 50 Les rachats, par ailleurs nécessaires pour lisser les tombées d’échéances de souches de volume important, sont susceptibles d’accélérer légèrement l’effet affiché d’une hausse des taux sur la charge d’intérêts. 51 La charge d’intérêts au sens du traité de Maastricht diffère de la charge budgétaire sur la comptabilisation des intérêts versés (les charges sont enregistrées en continu et non au moment de leur décaissement), des primes et décotes qui font l’objet d’un étalement sur la durée de vie du titre quand la comptabilité budgétaire n’enregistre aucune écriture et de la charge d’indexation du capital des titres indexés.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ## III - Une gestion en 2021 qui soulève des questions quant au respect des principes budgétaires
 
@@ -1134,7 +1109,6 @@ La plus grande partie des crédits non-consommés en 2020 a été reportée vers
 [^54]: 54 Sans compter les crédits non consommés du fonds de concours SNCF Réseau, 2,4 Md€ fin 2021 après 4,1 Md€ fin 2020. 55 Sur de nombreux programmes, les reports dépassent le plafond de droit commun de 3 % des crédits initiaux. En application de la Lolf, ce dépassement a été autorisé par une disposition spécifique dans la loi de finances initiale pour 2021 (article 102) : pour 51 programmes, le plafond de reports a été porté au niveau des crédits ouverts sur ces programmes par les lois de finances initiale et rectificatives de 2020.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 Une grande partie des reports de 2020 sur 2021 (28,8 Md€) concerne la mission Plan d’urgence face à la crise sanitaire qui, dans le même temps, n’a bénéficié que d’un montant limité de crédits ouverts en loi de finances initiale pour 2021 (6,0 Md€56). La Cour avait souligné dans le RBDE 2020 « une certaine confusion des exercices budgétaires, en contradiction avec le principe d’annualité budgétaire ». Il aurait en effet été plus conforme à ce principe d’annuler les crédits non consommés en 2020 et d’ouvrir dans la loi de finances initiale pour 2021 des crédits à hauteur des dépenses prévisibles à cette date pour l’année.
 
@@ -1172,7 +1146,6 @@ Pour l’année 2021, compte tenu du montant très élevé de reports, les créd
 [^60]: 60 La prévision de solde des comptes spéciaux après la LFR 2 (-5,1 Md€) s’écarte du solde ressortant du tableau d’équilibre (-4,1 Md€) pour deux raisons : la prise en compte d’une prévision de consommations de crédits reportés de 2020 (2,3 Md€) et, en sens inverse, une prévision de sous-consommation des crédits ouverts en 2021 (-1,2 Md€) notamment sur le CAS Participations financières de l’État.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 #### B - Des entorses à la spécialité des crédits
 
@@ -1201,7 +1174,6 @@ Au total, ces entorses constatées au principe de spécialité budgétaire nuise
 [^62]: 62 Son intitulé a en conséquence été modifié, il devient en 2022 : Financement des opérations patrimoniales envisagées en 2021 et 2022 sur le CAS PFE.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### ____________CONCLUSION ET RECOMMANDATION__________
 
@@ -1264,7 +1236,6 @@ En 2021, les recettes du budget général de l’État se sont élevées à 255,
 Cour des comptes – données direction du budget
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Les recettes du budget général de l’État ont augmenté de 38,2 Md€ par rapport à 2020, année au cours de laquelle elles avaient au contraire diminué de 22,2 Md€. Cette augmentation provient des recettes fiscales (+ 39,8 Md€) et des recettes non fiscales (+ 6,5 Md€), dont la croissance est partiellement compensée par celle des prélèvements sur recettes au profit de l’Union européenne (+ 2,7 Md€) et des collectivités territoriales (+ 1,4 Md€), et par la diminution des fonds de concours et attributions de produits rattachés en cours d’année (- 4,0 Md€).
 
@@ -1295,7 +1266,6 @@ Deux grands impôts, TVA et TICPE sont donc désormais partagés, avec les colle
 [^63]: 63 Les recettes fiscales nettes se calculent en déduisant des recettes fiscales brutes les remboursements et dégrèvements. 64 Cf. infra. 65 Cf. annexe n° 2 « Les relations financières entre l’État et la protection sociale » et annexe n° 3 « Les impôts affectés à des tiers autres que les organismes de sécurité sociale et les collectivités territoriales ».
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 ###### Graphique n° 16 : part État dans les recettes de TVA et de TICPE
 
@@ -1326,7 +1296,6 @@ Les prévisions de recettes fiscales ont fait l’objet de révisions significat
 Source : ministère de l’économie, des finances et de la relance
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Au cours des débats parlementaires du PLF 2021, d’importantes modifications ont été apportées aux prévisions macroéconomiques afin de tenir compte de l’allongement de la crise sanitaire fin 2020 et de son impact sur 2021. Les prévisions de recettes fiscales du projet de loi de finances (271,2 Md€) ont alors été abaissées de plus de 13 Md€ en loi de finances initiale (257,9 Md€).
 
@@ -1361,7 +1330,6 @@ L’évolution spontanée des recettes fiscales a donc in fine été nettement s
 [^66]: 66 Cette prévision, disponible en fin d’année 2020, est celle qui a été utilisée pour construire la prévision de recettes fiscales de la LFI 2021. 67 La fraction de TVA affectée à la sécurité sociale a été augmentée de 1,4 Md€, pour financer le don de vaccins à des pays tiers (0,66 Md€), et pour transférer à la sécurité sociale un financement en provenance de l’Union européenne pour le volet investissements du Ségur de la Santé (0,77 Md€). 68 L’élasticité des recettes fiscales correspond au rapport de leur taux de croissance spontanée à celui du PIB en valeur. 69 Et un peu auparavant, au mois d’octobre 2021, dans la prévision révisée pour 2021 du PLF 2022.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 ##### 3 - Un écart substantiel à la dernière loi de finances rectificative
 
@@ -1392,7 +1360,6 @@ Source : ministère de l’économie, des finances et de la relance.
 [^70]: 70 Les cinquièmes acomptes nets d’autolimitations se sont établis, depuis 2008, entre ‑ 3,5 Md€ et + 3,5 Md€.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 De nombreuses mesures nouvelles sont intervenues en 2021, avec une incidence globale négative sur le montant des recettes fiscales (‑ 6,3 Md€).
 
@@ -1434,7 +1401,6 @@ En neutralisant ces mesures nouvelles, l’évolution spontanée des recettes fi
 [^71]: 71 L’élasticité des recettes fiscales avait été cependant supérieure à 3 en 2009, sous l’effet massif de la crise économique sur l’évolution spontanée (à la baisse) des principaux impôts (IS et TVA notamment). Par rapport aux autres périodes de croissance positive en revanche, l’élasticité constatée en 2021 constitue un point haut par rapport aux élasticités des vingt dernières années.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 ###### Graphique n° 21 : élasticité des recettes fiscales nettes (2001-2021)
 
@@ -1465,7 +1431,6 @@ Elle serait alors comparable à ce qui a été constaté sur certaines années r
 [^73]: 73 En supposant notamment que l’écart entre la TVA brute et la TVA déductible est homogène entre les entreprises. 74 1,4 Md€ votés en LFR II pour compenser le coût des dons à des pays tiers de vaccins contre la covid 19 (660 M€) et le transfert de la quote-part des financements européens reçus en 2021 au titre des mesures de soutien de l’investissement dans les établissements de santé et médico-sociaux (soit 765 M€ au titre des mesures dites « Ségur Investissement »). 75 D’autres facteurs peuvent expliquer, dans le passé, la décorrélation entre l’évolution de l’impôt et celle des emplois taxables : l’amélioration du recouvrement, de paiements tardifs, ou encore le développement de nouveaux marchés non pris en compte dans le calcul de l’assiette économique mais taxés à la TVA. À titre d’exemple certains marchés secondaires comme celui des certificats d’énergie ou les quotas carbone ne sont pas intégrés au calcul de l’assiette économique mais peuvent faire l’objet d’un assujettissement à la TVA.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 ##### 2 - Des recettes d’IS dont les facteurs d’explication ne sont que partiellement identifiés
 
@@ -1506,7 +1471,6 @@ Corrigée d’effets transitoires, la croissance spontanée du rendement de la T
 [^77]: 77 Et en tenant compte également des exonérations d’IS et d’IR des aides versées par le fonds de solidarité (2,5 Md€ de moindres recettes fiscales en 2021). 78 Source Acoss, moyenne annuelle annoncée lors de la publication du quatrième trimestre 2021
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 L’évolution de la TICPE totale, de 11 % environ79, est cohérente avec celle des consommations (+ 10 %).
 
@@ -1543,7 +1507,6 @@ Après être restées stables pendant près de dix ans83, les recettes non fisca
 [^82]: 82 Cour des comptes, Les prévisions de recettes fiscales de l’État – Référé n° 68282, décembre 2013. 83 Excepté en 2016 du fait d’importants reversements consécutifs à la réforme des procédures de soutien financier au commerce extérieur.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### Graphique n° 22 : évolution des recettes non fiscales de l’État
 
@@ -1600,7 +1563,6 @@ Ces évolutions par rapport à la prévision ont été partiellement compensées
 Après s’être maintenues à un niveau relativement stable depuis 2013, les recettes non fiscales ont connu en 2021 une forte augmentation (+ 43,2 %), ainsi que l’illustre le graphique suivant.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 ###### Graphique n° 23 : évolution des recettes non fiscales depuis 2013
 
@@ -1646,7 +1608,6 @@ Ces éléments ont rendu la prévision difficile à réaliser. Initialement éva
 [^84]: 84 « Les commissions de garantie, supportées par l'emprunteur, sont perçues pour la quotité garantie […] : une première fois à l'octroi de la garantie, et en une seconde fois, le cas échéant, lors de l'exercice par l'emprunteur de la clause permettant d'amortir le prêt sur une période additionnelle ».
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### 3 - Les dividendes des entreprises financières
 
@@ -1689,7 +1650,6 @@ Il est attendu de la mise en œuvre des programmes d’investissements d’aveni
 [^87]: 87 Les cessions de titres de participation et les plus ou moins-values constatées à cette occasion, sont retracées par le compte d’affectation spéciale (CAS) Participations financières de l’État. 88 Uniquement pour ceux d’entre eux qui n’entrent pas dans le champ d’un compte de concours financier ou du CAS précité.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Les données d’exécution de ces retours sont publiées depuis le PLF pour 2015 dans le document d’information (« jaune ») relatif aux investissements d’avenir. Ils représentent au total 2,7 Md€ depuis 2011 et 0,8 Md€ en 2021.
 
@@ -1730,7 +1690,6 @@ Le prélèvement sur recettes en faveur de l’Union européenne (PSR-UE) attein
 [^90]: 90 S’agissant de ce fonds de concours, la Cour s’est interrogée sur la justification du financement par la sécurité sociale des dépenses concernées. Une recommandation a été formulée à ce titre dans son rapport de juillet 2021 Les dépenses publiques pendant la crise sanitaire et le bilan opérationnel de leur utilisation communiqué à la commission des finances de l’Assemblée nationale.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ###### Graphique n° 25 : prélèvement sur recettes en faveur de l’Union européenne en 2020 et 2021 (Md€)
 
@@ -1765,7 +1724,6 @@ Par ailleurs, la France bénéficie en 2021 et 2022 des conditions négociées d
 La contribution nette de la France au financement de l’UE, calculée par la Commission européenne par différence entre les ressources versées par la France et les dépenses européennes réalisées en France (hors mesures de relance financées par la Facilité pour la reprise et la résilience) devrait augmenter en 2021. Les chiffres définitifs seront connus dans le courant de l’année 2022.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Pour les prochaines années, l’évolution de la contribution nette dépendra aussi de la capacité de la France à utiliser les fonds européens disponibles, notamment lorsque ceux-ci sont répartis sur la base d’appels à projets.
 
@@ -1808,7 +1766,6 @@ Ces réformes sont financièrement neutres pour les collectivités locales, leur
 [^92]: 92 Cour des comptes, Rapport sur la situation financière et la gestion des collectivités territoriales et de leurs établissements, fascicule 2, 2021.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Elles modifient en profondeur les modalités de financement des administrations publiques locales. À cet égard, leur incidence ne se limite pas aux transferts de l’État, tels que définis dans l’annexe aux projets de loi de finances qui leur est consacrée. Elle porte également sur les ressources propres des collectivités, parmi lesquelles sont comptabilisées, outre les produits de fiscalité locale, les nouvelles fractions de TVA.
 
@@ -1849,7 +1806,6 @@ Ces hausses ont été atténuées par des diminutions modérées d’autres tran
 [^93]: 93 La perte pour les collectivités territoriales des contreparties de dégrèvements et des compensations d’exonérations de taxe d’habitation leur est compensée par un montant équivalent de TVA (dans le cadre de la nouvelle affectation de TVA en 2021).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### 3 - Les prélèvements sur recettes au profit des collectivités territoriales : une moindre mobilisation des mesures de soutien, une nouvelle hausse du FCTVA
 
@@ -1888,7 +1844,6 @@ Dans un rapport publié en 2020 consacré au cadre organique et à la gouvernanc
 [^94]: 94 Les montants trop perçus en N donnent également lieu à des reprises en N+ 1. Celles-ci, comptabilisées comme des moindres dépenses, minorent donc les consommations constatées sur les PSR. En 2021, les acomptes ont été établis à 30 % de la dotation 2020 de manière à limiter le risque de reprises. 95 Le principe de l’automatisation consiste à substituer à une procédure déclarative, dans laquelle les collectivités doivent procéder à la déclaration manuelle de leurs dépenses d'investissement éligibles, une procédure dans laquelle l’éligibilité d’une dépense au FCTVA est basée sur son imputation comptable. 96 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, rapport public thématique, novembre 2020.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 Les récentes réformes fiscales contribuent à l’accroissement de la complexité de la contribution de l’État au financement des collectivités locales, préjudiciable à l’appréhension et au contrôle par les parlementaires et les citoyens des moyens alloués au secteur public local.
 
@@ -1917,7 +1872,6 @@ Les prélèvements sur recettes de l’État se sont élevés globalement à 69,
 Le prélèvement sur recettes au profit de l’Union européenne (26,4 Md€) a augmenté de 2,7 Md€ et ceux au profit des collectivités territoriales (43,4 Md de 1,4 Md€).
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Sur le champ plus large des transferts de l’État aux collectivités territoriales, les montants perçus par ces dernières en 2021 ont diminué de 9,2 Md€ mais cette réduction n’est qu’apparente car elle est en partie liée à la suppression de transferts qui sont compensés par une affectation de TVA. En excluant ces transferts du calcul, le montant reçu par les collectivités augmente en réalité de 3,7 Md€ en 2021.
 
@@ -1940,7 +1894,6 @@ Source : Cour des comptes
 [^97]: 97 Les dépenses sont nettes des remboursements et dégrèvements. Ce périmètre est retenu pour l’ensemble du chapitre III. 98 La rebudgétisation des comptes d’affectation spéciale Transition énergétique et Services nationaux de transports conventionnés de voyageurs explique la quasi-intégralité du changement de périmètre (6,9 Md€).
 
 <!-- p. 104 -->
-<!-- entete-page: 104 COUR DES COMPTES -->
 
 L’exercice budgétaire 2021 a été marqué par une hausse soutenue des dépenses (I) et plus particulièrement des dépenses d’intervention et d’investissement (II). De même qu’en 2020, il a également présenté une forte sous-consommation des crédits (III).
 
@@ -2000,7 +1953,6 @@ Le maintien à un haut niveau des dépenses de la mission s’explique notamment
 [^99]: 99 En 2021, une partie des dépenses au titre de l’activité partielle d’urgence (3,7 Md€) a été portée par le programme 364 – Cohésion de la mission Plan de relance.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Au cours de l’année 2021, les décaissements du Fonds de solidarité ont été massifs durant le premier semestre (près de 80 % des dépenses annuelles) avant de décroître sensiblement au second semestre avec l’amélioration de la situation sanitaire.
 
@@ -2037,7 +1989,6 @@ Les dépenses de crise prises en charge sur d’autres missions que la mission P
 [^102]: 102 Prise en charge par l’État d’une fraction des congés payés pris entre le 1er janvier et le 7 mars 2021 par des salariés des établissements accueillant du public dont l’activité a été interrompue totalement ou partiellement durant au moins 140 jours en 2020 ou dont l’activité a été réduite de plus de 90 % pendant les périodes où l’état d’urgence était en vigueur, en 2020. Cette aide est limitée à 10 jours de congés payés. 103 Aide aux actifs dits « permittents » travaillant comme saisonniers ou comme extras afin de garantir des ressources de 900 € par mois jusqu’en août 2021 à tous ceux ayant travaillé au moins 138 jours en 2019 mais insuffisamment en 2020 pour recharger leurs droits à l’assurance chômage.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 2 Md€ à France compétences pour compenser ses moindres recettes dues à la crise mais également son sous-financement structurel104, la dotation de 1 Md€ au CAS Participations financières de l’État105 pour financer le rachat à Areva de ses participations dans Orano106, le coût de l’ouverture de places d’hébergement d’urgence et de la veille sociale (0,6 Md€) et celui des appels de garantie (0,2 Md€) pour les prêts garantis par l’État mis en place au début de la crise sanitaire.
 
@@ -2082,7 +2033,6 @@ Hors de la mission Plan de relance, les dépenses de relance (2,4 Md€) ont pri
 La mission Investissements d’avenir a également porté 2,1 Md€ de crédits de relance.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 #### C - Une progression encore très soutenue des autres dépenses
 
@@ -2121,7 +2071,6 @@ Les dépenses dans le champ de la norme pilotable ont excédé de 3,0 Md€ l’
 [^110]: 110 Hormis l’exclusion de certaines opérations exceptionnelles comme le versement de l’État à SNCF Réseau (1,6 Md€) et le versement au compte d’affectation spéciale Participations financières de l’État à partir du nouveau programme créé en LFR 1 pour 2021 (1 Md€). Le renforcement des fonds propres de l’AFD (1,4 Md€) est également exclu.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 <!-- tableau id=p112-t223 pages=112 -->
 - **Titre** : Tableau n° 18 : dépenses de l’État dans le champ des normes pilotable et totale en 2021 (en Md€ hors fonds de concours et attributions de produits)
@@ -2165,7 +2114,6 @@ En ce qui concerne la dépense pilotable, l’écart entre la programmation et l
 [^112]: 112 Loi n° 2018-32 du 22 janvier 2018 de programmation des finances publiques pour les années 2018 à 2022.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### Graphique n° 33 : programmation et exécution de la dépense pilotable (à champ constant 2021, Md€)
 
@@ -2204,7 +2152,6 @@ La loi organique du 28 décembre 2021 consacre aux dépenses d’investissement 
 - l’article liminaire des lois de finances présente les prévisions des principales dépenses publiques d’investissement ;
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 - le tableau d’équilibre des lois de finances distingue ressources et charges de fonctionnement et d’investissement.
 
@@ -2269,7 +2216,6 @@ La mission Investissements d’avenir a été créée en LFI pour 2017, afin de 
 Le PIA 4 est porté par les programmes budgétaires 424 – Financement des investissements stratégiques et 425 – Financement structurel des écosystèmes d’innovation, créés en 2021. Ils ont consommé, en 2021, 14,3 Md€ d’autorisations d’engagement et 2,1 Md€ de crédits de paiement.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 La mise en place d’une nouvelle doctrine d’investissement dans la
 
@@ -2300,7 +2246,6 @@ Le recul des dépenses d’intervention de la mission Cohésion des territoires 
 [^118]: 118 Elle compense la réduction de la taxe spéciale d’équipement (TSE), taxe additionnelle aux impôts locaux, dont le rendement diminue sous l’effet de la disparition progressive de la taxe d’habitation sur les résidences principales (THRP), et de la baisse de moitié de la taxe foncière sur les propriétés bâties (TFPB) et de la cotisation foncière des entreprises (CFE) des établissements industriels dans le cadre de la baisse des impôts de production.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 #### B - Un rebond des dépenses d’investissement
 
@@ -2337,7 +2282,6 @@ Comme en 2019, l’exercice 2021 est marqué par une baisse des effectifs. La LF
 [^119]: 119 ETPT : équivalent temps plein travaillé, soit une personne qui travaille à temps plein toute l’année. 120 Comme pour les précédents rapports sur le budget de l’État, le périmètre retenu pour l’analyse de la masse salariale est celui des ministères et exclut les budgets annexes.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 ###### Graphique n° 35 : évolution du nombre de postes en exécution entre 2012 et 2021
 
@@ -2368,7 +2312,6 @@ Source : Cour des Comptes (données Direction du Budget)
 [^121]: 121 L’écart entre les périmètres courant et constant s’explique par des mesures de transfert et de périmètre. Il s’est essentiellement creusé entre 2008 et 2011, du fait des transferts de personnels en lien avec la mise en œuvre de la loi sur l’autonomie des universités (2009 à 2011) et des mesures de décentralisation, qui correspondent pour l’essentiel à la décentralisation des personnels techniciens, ouvriers et de service (TOS) vers les collectivités territoriales (2008 et 2009).
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 Une part importante de la hausse de la masse salariale en 2021 (1 670 M€ à périmètre constant) s’explique par les mesures catégorielles (+ 727 M€). Si le protocole « parcours professionnels, carrières et rémunérations » (PPCR)122 signé en novembre 2015 ne produit désormais plus que des effets résiduels (moins de 100 M€ en 2021), des mesures catégorielles ciblées ont été mises en œuvre en 2021 dans plusieurs ministères, notamment ceux de l’Éducation nationale (162 M€ au titre du versement de la prime d’attractivité) et des armées (nouvelle politique de rémunération des militaires, + 38 M€).
 
@@ -2403,7 +2346,6 @@ La progression de la masse salariale a ensuite ralenti en 2018, exercice toutefo
 L’évolution de la masse salariale en 2021 n’est pas uniforme d’un ministère à l’autre. Un examen rétrospectif sur la période 2012- 2021 met lui aussi en évidence des disparités entre ministères, l’augmentation de la masse salariale ayant été portée principalement par les ministères de l’Éducation nationale (+ 7,8 Md€), de l’intérieur (+ 2,2 Md€) et de la justice (+ 1,0 Md€), ce qui reflète la priorité qui leur est accordée. Toutefois, sur les dernières années, plusieurs de ces ministères ont connu des difficultés de recrutement.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 ###### Graphique n° 38 : évolution de la masse salariale par ministère entre 2012 et 2021 (Md€)
 
@@ -2432,7 +2374,6 @@ Source : RAP 2012 à 2020 et MEN pour 2021 – données en ETP depuis la LFR 2 2
 [^125]: 125 La prime d’attractivité, instaurée par le décret n° 2021-276 du 12 mars 2021, a été versée à compter du mois de mai 2021 aux enseignants en début de carrière et qui ont jusqu’à quinze ans d’ancienneté, pour un montant compris entre 41 et 116 euros par mois selon les échelons.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 b) Ministères de la justice et de l’intérieur
 
@@ -2463,7 +2404,6 @@ Au ministère de l’intérieur, les créations nettes d’emplois en 2021 ont �
 Les créations nettes d’emplois de la mission Justice ont atteint 1 900 ETP, soit 400 emplois de plus que prévu en LFI pour 2021. Comme en 2020, cet écart s’explique principalement par la création de 500 emplois supplémentaires au titre de la « justice de proximité », suite à un arbitrage du Premier ministre en juin 2021 (cf. supra). L’équivalent de 119 emplois ont toutefois pu être redéployés au titre des économies induites par la dématérialisation des procédures et la simplification des procédures civiles réglementaires.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 c) Ministère des armées
 
@@ -2502,7 +2442,6 @@ Les dépenses du CAS Pensions progressent de 1,4 % en 2021, en accélération pa
 La succession d’exercices excédentaires depuis 2013 (solde de + 0,36 Md€ en 2021) conduit à un solde cumulé de 9,5 Md€ fin 2021, représentant près de deux mois de prestations. La croissance du solde cumulé du CAS Pensions marque toutefois un net ralentissement en 2021. Il est ainsi prévu que les dépenses du CAS devraient excéder les recettes à partir de 2023 (la croissance tendancielle des premières étant plus rapide), ce qui conduirait à une diminution du solde cumulé.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 #### D - Une stabilité des dépenses de fonctionnement
 
@@ -2550,7 +2489,6 @@ La hausse des dépenses de fonctionnement de la mission Économie de 0,6 Md€ r
 [^128]: 128 Programme 365 – Renforcement des fonds propres de l’Agence française de développement. 129 Entrée en vigueur du règlement Capital requirement regulation 2 (CRR2). 130 Sur le programme 853 – Prêts à l’agence française de développement en vue de favoriser le développement économique et social dans des États étrangers du compte de concours financier Prêts à des États étrangers. 131 Programme 367 – Financement des opérations patrimoniales envisagées en 2021 créé au sein de la mission Économie. 132 Le support du programme 358 – Renforcement exceptionnel des participations financières de l’État dans le cadre de la crise sanitaire ne pouvait être utilisé car les opérations envisagées ne relevaient pas du soutien à des entreprises stratégiques fragilisées du fait des conséquences économiques de la crise sanitaire.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 La non reconduction de l’achat de masques en 2020 (0,4 Md€) sur la mission Économie atténue la progression de ses dépenses de fonctionnement.
 
@@ -2601,7 +2539,6 @@ Les dépenses favorables137 à l’environnement concernent notamment :
 135 Green Budgeting : proposition de méthode pour une budgétisation environnementale, Conseil général de l’environnement et du développement durable et Inspection générale des finances, 25 septembre 2019. 136 Celle ligne est davantage détaillée dans la partie du présent rapport relative aux dépenses fiscales. 137 Cette cotation peut susciter des interrogations sur certaines dépenses, par exemple dans le cas du chèque énergie, mesure à vocation d’abord sociale pour lutter contre la précarité énergétique, alors qu’il ne participe pas à adapter le bâti au changement climatique (cf. Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 de la mission Écologie, développement et mobilité durables, juin 2022).
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 - la recherche scientifique et technologique en matière d’environnement et d ’énergie (2,0 Md€) ;
 
@@ -2646,7 +2583,6 @@ Source : Chorus Note : Le montant en LFI inclut la prévision pour les fonds de 
 L’exercice budgétaire 2021 a bénéficié de reports de crédits d’une ampleur inédite (36,7 Md€), dont 28,8 Md€ au titre de la mission Plan d’urgence face à la crise sanitaire. Ces reports ont été rendus possibles par une sous-consommation massive de crédits à la fin de l’année 2020. Comme la Cour l’avait relevé dans son rapport sur l’exécution du budget de l’État en 2020, ces reports importants de crédits sur l’année 2021 ont conduit à une certaine confusion des exercices budgétaires, en contradiction avec le principe d’annualité budgétaire.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 Deux lois de finances rectificatives ont également majoré les crédits de la LFI de presque 22 Md€, soit des niveaux très sensiblement supérieurs à ceux observés hors période de crise.
 
@@ -2679,7 +2615,6 @@ Si les crédits non consommés sont principalement concentrés sur les deux nouv
 [^140]: 140 Ce chiffre, ainsi que le suivant, ont été calculés en soustrayant les sous-consommations des missions en lien avec la crise (Plan d’urgence face à la crise sanitaire et Plan de relance) et du fonds de concours versé par la SNCF à la sous-consommation totale.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 <!-- tableau id=p140-t199 pages=140 -->
 - **Titre** : Tableau n° 23 : sous-consommation des crédits en 2021 (Md€)
@@ -2733,7 +2668,6 @@ La consommation moindre que prévu sur le programme 362 – Écologie résulte d
 La sous-consommation du programme 363 – Compétitivité porte principalement sur les volets industrie du futur (0,4 Md€), mise à niveau numérique de l’État (0,3 Md€) et renforcement des fonds propres des TPE- PME et ETI (0,4 Md€). Elle résulte pour partie d’inscriptions volontaristes pour des dispositifs ayant démarré plus lentement et tardivement que prévu.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 COUR DES COMPTES -->
 
 Le coût moindre de l’activité partielle de longue durée prise en charge par le programme 364 – Cohésion explique la plus grande partie de sa sous-consommation (1,9 Md€).
 
@@ -2772,7 +2706,6 @@ La sous-consommation des crédits de la mission Cohésion des territoires résul
 [^143]: 143 Compétitivité et durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ##### 2 - Des dépenses d’investissement à nouveau moins fortes qu’anticipé
 
@@ -2820,7 +2753,6 @@ Les crédits mis en réserve se sont élevés à 5,2 Md€ en 2021144, résultan
 [^144]: 144 Contrairement à la pratique antérieure du rapport sur le budget de l’État, les surgels techniques préalables à des annulations de crédits en LFR ne sont plus comptabilisés parmi les surgels. 145 Ce taux réduit a, pour la même raison, été appliqué aux subventions pour charges de service public des opérateurs portant des crédits de masse salariale et aux crédits d’intervention versés aux établissements publics locaux d’enseignement (EPLE) par les académies afin de rémunérer les personnels d’assistance éducative directement recrutés par ces établissements. 146 Programmes 109 – Aide à l’accès au logement, 157 – Handicap et dépendance et 304 – Inclusion sociale et protection des personnes.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Une partie des crédits mis en réserve (0,1 Md€) provient des gels supplémentaires (surgels) décidés en cours d’exécution.
 
@@ -2871,7 +2803,6 @@ Note : de 2021 vers 2022, le montant de 7,8 Md€ est celui des crédits report�
 [^149]: 149 6,6 Md€ sont reportés sur cette même mission, 1,2 Md€ sur d’autres missions (dont 1,0 Md€ sur le programme 367 – Financement des opérations patrimoniales envisagées en 2021 et en 2022 sur le compte d’affectation spéciale Participations financières de l’État).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Ces reports massifs résultent d’une disposition de la loi de finances pour 2022 qui permet de s’affranchir du plafond de report de crédits de droit commun de 3 %150. En LFI pour 2022, 46 programmes sont ainsi concernés par le déplafonnement, soit un niveau très élevé au regard des exemptions accordées ces dernières années : 24 en moyenne entre 2015 et 2020 avant la survenue de la crise sanitaire. Cette situation qui s’explique en partie par la persistance de la crise aurait pu être évitée si davantage de crédits avaient été annulés à l’occasion de la seconde LFR.
 
@@ -2904,7 +2835,6 @@ La mise en place du PIA 4 a conduit à une consommation d’autorisations d’en
 [^152]: 152 Cour des comptes, La loi de programmation militaire 2019-2025 et les capacités des armées, rapport public thématique, mai 2022.
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 Enfin, la progression des restes à payer de la mission Travail et emploi (+ 2,5 Md€) s’explique notamment par les engagements pluriannuels dans le cadre du plan d’investissement dans les compétences.
 
@@ -2943,7 +2873,6 @@ Si cette opération permet d’identifier la dette « covid » et son amortissem
 [^153]: 153 Projet annuel de performance 2022 de la mission Engagements financiers de l’État. 154 Cf. Cour des comptes, Une stratégie de finances publiques pour la sortie de crise, juin 2021.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 Si la hausse particulièrement prononcée des restes à payer témoigne d’une volonté de renforcer les dépenses d’investissement, elle induira des décaissements ultérieurs importants qui obéreront significativement les budgets des années à venir. Les restes à payer constituent un indicateur de soutenabilité utile qu’il convient de mieux prendre en compte et de davantage mettre en évidence dans la conduite de la politique budgétaire.
 
@@ -2976,7 +2905,6 @@ Les effectifs de l’État ont légèrement diminué en 2021 (- 3 750 emplois), 
 Les instruments de pilotage que constituent la norme de dépense et la trajectoire pluriannuelle de la loi de programmation des finances publiques n’ont pas joué leur rôle en 2021, pas plus que l’année précédente. La norme de dépense pilotable a ainsi fait l’objet de nombreux retraitements qui l’ont rendue très instable et peu lisible. L’absence renouvelée de respect de la trajectoire de la loi de programmation des finances publiques a érodé un peu plus la crédibilité de cet instrument de pilotage.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 L’année 2021 a été marquée par des ouvertures de crédits à l’occasion de deux lois de finances rectificatives et du report de crédits non consommés en 2020. Les crédits ouverts ont ainsi excédé de plus de 60 Md€ les crédits votés en LFI. Pour la seconde année consécutive, une partie importante (24,6 Md€) de ces crédits n’a pas été consommée. Une fraction significative (un tiers environ) de cette sous-consommation n’a pas de lien avec la crise.
 
@@ -3005,7 +2933,6 @@ En outre, les moyens consacrés par l’État à la conduite de politiques publi
 [^160]: 160 Somme des dépenses des budgets annexes et comptes spéciaux, hormis neuf comptes spéciaux exclus du champ d’analyse, deux retraçant des flux financiers temporaires (Avances aux collectivités territoriales, Avances à divers services de l’État ou organismes chargés d’un service public), quatre étant très majoritairement financés par le budget général (Pensions, Gestion de la dette et de la trésorerie de l’État, Participations financières de l’État et Exploitations industrielles des ateliers aéronautiques de l’État) et trois ne pouvant être considérés comme retraçant de véritables dépenses (Participation de la France au désendettement de la Grèce, Cantine et travail des détenus dans le cadre pénitentiaire et Opérations avec le Fonds monétaire international).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Le champ étendu des moyens financiers de l’État consacrés à la mise en œuvre de ses missions peut être évalué à au moins 571,3 Md€ en 2021, soit 5,4 % de plus qu’en 2020.
 
@@ -3055,7 +2982,6 @@ Cette situation a conduit la Cour, dans son récent rapport relatif à la réfor
 L’importance des montants des budgets annexes et comptes spéciaux justifie la poursuite de leur rationalisation (I). Parallèlement, la simplification de la fiscalité que l’État affecte à des opérateurs ou à d’autres organismes doit être approfondie (II). Les dépenses fiscales, à l’évaluation et au pilotage insuffisants, devraient être mieux suivies et systématiquement évaluées (III). Enfin, une revue d’ensemble des fonds sans personnalité juridique devrait être effectuée, compte tenu de leur opacité (IV).
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 ## I - Les budgets annexes et les comptes spéciaux :
 
@@ -3104,7 +3030,6 @@ Source : Cour des comptes à partir de données de la direction du budget Note :
 [^162]: 162 Cour des comptes, Compte d’affectation spéciale Transition énergétique, note d’analyse de l’exécution budgétaire 2018, mai 2019. 163 Cour des comptes, Compte d’affectation spéciale Services nationaux de transport conventionnés de voyageurs, note d’analyse de l’exécution budgétaire 2019, avril 2020. 164 Les dépenses du budget annexe Contrôle et exploitation aérien, responsable de cette politique, ont atteint 2,2 Md€ en 2021. 165 Les dépenses du compte de commerce Soutien financier au commerce extérieur, porteur de cette politique, ont atteint 0,5 Md€ en 2021. 166 Les dépenses du compte d’affectation spéciale Participations financières de l’État retraçant cette politique se sont établies à 5,5 Md€ en 2021.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Compte tenu de leur caractère dérogatoire aux principes budgétaires d’unité et d’universalité, les budgets annexes et comptes spéciaux affectent potentiellement la lisibilité et l’examen des moyens mis en œuvre par l’État pour conduire les politiques publiques. En dépit de rebudgétisations récentes (en 2020, deux comptes d’affectation spéciale avaient été supprimés167 en plus des deux déjà mentionnés, clos en 2021), la Cour recommande de poursuivre ce mouvement.
 
@@ -3143,7 +3068,6 @@ Source : Fascicule Voies et moyens, Tome I annexé au PLF pour 2022
 [^168]: 168 Article 36 de la Lolf. 169 Les données citées dans cette partie sont issues de l’annexe Voies et moyens au PLF pour 2022, les montants pour 2021 sont provisoires.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Le poids prépondérant des taxes affectées au secteur social résulte de l’importance de la contribution sociale généralisée (CSG) et à un degré moindre de la fraction de TVA affectée à la sécurité sociale. Les droits de mutation à titre onéreux (DMTO) et la TICPE constituent les principales impositions affectées au secteur local.
 
@@ -3180,7 +3104,6 @@ Si le plafonnement de certaines taxes affectées constitue un progrès, il gagne
 -les taxes affectées à des tiers autres que les collectivités territoriales, les établissements de coopération intercommunale et la sécurité sociale soient plafonnées. Cette disposition n’a pas été suivie d’effet puisqu’une cinquantaine de taxes affectées à d’autres bénéficiaires que le secteur local et social ne sont pas plafonnées ;
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 -le plafond d’une taxe affectée à l’un de ces bénéficiaires ne puisse excéder de plus de 5 % le rendement attendu de l’imposition. Cette disposition n’est pas respectée puisque, selon le Gouvernement170, « sur la base des plafonds et des rendements évalués par le projet de loi de finances (PLF) pour 2021, il apparaît qu’en 2020 sur 78 affectations, 15 étaient plafonnées à un niveau supérieur de 5 % au rendement prévisionnel ».
 
@@ -3229,7 +3152,6 @@ Entre 2014 et 2021, les dépenses fiscales hors CICE ont progressé de 11,4 Md�
 [^173]: 173 Cf. Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 relative aux dépenses fiscales, juin 2022, pour le détail de la hausse. 174 Cette variation ne tient pas compte des absences de chiffrage ou des éventuels effets de périmètre.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 ##### 2 - Des dispositifs nombreux et hétérogènes
 
@@ -3287,7 +3209,6 @@ La LPFP pour 2014-2019 prévoyait un double plafonnement indicatif, en montants,
 La LPFP pour 2018-2022 rompt avec cette logique : son article 20 fixe aussi un plafond annuel, mais exprimé en pourcentage, défini comme le rapport entre le coût annuel des dépenses fiscales et la somme des recettes fiscales du budget général nettes des remboursements et dégrèvements d’une part, et des dépenses fiscales d’autre part. Ce plafond, fixé à 28 % pour l’année 2018, a progressivement été abaissé au cours de la période de programmation, pour atteindre 25 % en 2022.
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 <!-- tableau id=p168-t210 pages=168 -->
 - **Titre** : Tableau n° 31 : évolution des dépenses fiscales au regard des plafonds inscrits dans la LPFP 2018-2022 (en %)
@@ -3332,7 +3253,6 @@ Ces décalages traduisent l’absence d’intégration des mesures fiscales dans
 [^177]: 177 Cour des comptes, Les finances publiques : pour une réforme du cadre organique et de la gouvernance, novembre 2020 (recommandation n° 13).
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ##### 3 - Une programmation des évaluations à conduire, une efficience des dépenses fiscales mal connue
 
@@ -3373,7 +3293,6 @@ Quelques fonds ont été supprimés en 2021, tels que le fonds d’aide à la r�
 [^179]: 179 Cf. Cour des comptes, Le budget de l’État en 2017, résultats et gestion, mai 2018 et Les finances publiques : pour une réforme du cadre organique et de la gouvernance, op.cit. 180 Cour des comptes, Note d’analyse de l’exécution budgétaire 2018 de la mission Cohésion des territoires, mai 2019, p. 121.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Certains fonds sont par ailleurs maintenus alors qu’ils ne remplissent pas les missions assignées lors de leur création. C’est le cas du fonds d’innovation sociale n° 2 (Fiso 2), qui n’a accordé aucune aide depuis sa création en 2019181.
 
@@ -3410,7 +3329,6 @@ L’ordonnance du 21 décembre 2021 a mis fin cette affectation partielle de la 
 [^185]: 185 Cour des comptes, Note d’analyse de l’exécution budgétaire 2017 de la mission Aide publique au développement, mai 2018, p. 7 et p. 59. 186 Ces crédits ne sont pas versés au FSD, mais financent directement les dépenses finales que le FSD devait prendre en charge – Cour des comptes, Note d’analyse de l’exécution budgétaire 2021 de la mission Aide publique au développement, juin 2022 p. 6. 187 Art. 27 de l’ordonnance n° 2021‑1843 du 22 décembre 2021 portant partie législative du code des impositions sur les biens et services et transposant diverses normes du droit de l’Union européenne.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 Enfin, la nature des dépenses du FSD ne justifie pas leur exécution en dehors du budget de l’État, comme en atteste la prise en charge récurrente de ces dépenses par des crédits budgétaires. La Cour préconise donc d’achever la réintégration des recettes et des dépenses du FSD au sein du budget de l’État188. Elle souligne d’ailleurs que loi organique du 28 décembre 2021 interdit, à compter de 2025, l’affectation d’une taxe à un tiers non doté de la personnalité morale (cf. supra).
 
@@ -3456,7 +3374,6 @@ Les redéploiements de crédits entre les fonds ont aussi contribué à ralentir
 [^190]: 190 Cour des comptes, op. cit., p. 53. 191 Art. 1.4 de la convention du 29 novembre 2017 entre l'État et la Caisse des dépôts et consignations relative au programme d'investissements d'avenir (action « fonds à l'internationalisation des PME »). 192 Article 4.2 de la convention précitée.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 Par ailleurs, la précision des informations communiquées au Parlement concernant la mise en œuvre des crédits confiés à ces FSPJ peut encore être améliorée. En effet, les versements des crédits depuis le budget de l’État sont présentés dans les documents annexés aux lois de finances, tandis que l’utilisation effective des crédits par les opérateurs est retracée dans un rapport annuel193 et dans des bilans financiers trimestriels distincts. Ces bilans trimestriels mentionnent pour chaque fonds une « enveloppe », sans indiquer l’origine des crédits qui la composent, ni la distinction en autorisations d’engagement et en crédits de paiement. Les dispositifs, dont les FSPJ, y sont présentés selon des « finalités » constituant un référentiel sui generis qui n’est pas articulé avec la nomenclature des lois de finances (mission, programme, action). Par ailleurs, un même fonds peut être présenté plusieurs fois lorsqu’il est utilisé pour différentes actions. Le rapprochement entre les données budgétaires et les états de consommation des crédits par les opérateurs reste donc difficile.
 
@@ -3485,7 +3402,6 @@ Comme les années précédentes, la Cour fait le constat d’un pilotage insuffi
 Enfin, les ressources et les dépenses des fonds sans personnalité juridique, véhicules financiers contrôlés par l’État et dont la gestion est confiée à des tiers, échappent le plus souvent au contrôle de l’État, du Parlement et même parfois des instances de décision des organismes qui en sont pourtant gestionnaires. Ces fonds ne font l’objet ni d’un suivi précis, ni d’une stratégie de remise en ordre. Le Fonds de solidarité pour le développement illustre la porosité entre ces fonds et le budget de l’État, avec un risque croissant pour l’État de devoir prendre en charge une partie des dépenses lorsque le rendement des taxes affectées au fonds n’est pas à la hauteur attendue. Par ailleurs, l’insuffisance du suivi s’observe particulièrement dans le cas des FSPJ mobilisés pour la mise en œuvre des programmes d’investissement d’avenir, qui ne font l’objet que d’une information limitée.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 À l’issue de l’examen des différents moyens autres que les crédits du budget général, la Cour formule la recommandation suivante :
 
@@ -3520,7 +3436,6 @@ Le suivi porte sur la mise en œuvre des cinq recommandations formulées dans le
 <!-- /tableau -->
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 ##### 1 - Recommandation relative au principe d’annualité budgétaire
 
@@ -3559,7 +3474,6 @@ La recommandation n° 4 du RBDE 2020 sur la définition du périmètre des dépe
 La recommandation n° 5 du RBDE 2020 relative au fonds pour l’innovation et l’industrie n’est pas mise en œuvre. Si la direction du budget indique réfléchir à l’option d’une rebudgétisation du fonds au sein des PIA, la situation de ce fonds reste aussi contestable que lors des années précédentes. La recommandation figurant depuis plusieurs années dans le RBDE, elle n’est pas reconduite cette année, mais elle est maintenue dans la note d’analyse de l’exécution budgétaire du compte d’affectation spéciale Participations financières de l’État.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 #### B - Le suivi des recommandations des NEB pour 2020
 
@@ -3590,7 +3504,6 @@ Parmi les 169 recommandations formulées sur l’exécution 2020, la Cour a déc
 AE ....................... Autorisation d'engagement AFD ..................... Agence française de développement Afitf ........................ Agence de financement des infrastructures de transport de France AFT ..................... Agence France Trésor APU ..................... Administrations publiques BA ....................... Budget annexe CAS ..................... Compte d’affectation spéciale CCF ..................... Compte de concours financiers CDC .................... Caisse des dépôts et consignations CICE ................... Crédit d'impôt pour la compétitivité et l'emploi CIR ...................... Crédit d’impôt recherche CITE .................... Crédit d’impôt transition énergétique CP ........................ Crédit de paiement CS ........................ Compte spécial DGEFP .................. Délégation générale à l’emploi et à la formation professionnelle DGF ..................... Dotation globale de fonctionnement DGFiP ................. Direction générale des finances publiques DGOM ................ Direction générale des Outre-mer ETP ..................... Équivalent temps plein ETPT ................... Équivalent temps plein travaillé FCTVA ............... Fonds de compensation de la taxe sur la valeur ajoutée FSPJ .................... Fonds sans personnalité juridique GVT .................... Glissement vieillesse-technicité HCFP ................... Haut conseil des finances publiques IR......................... Impôt sur le revenu IS ......................... Impôt sur les sociétés LFI....................... Loi de finances initiale LFR ..................... Loi de finances rectificative Lolf ...................... Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances LPFP ................... Loi de programmation des finances publiques
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 Missint ................. Mission intérieure, réalisée par les forces armées sur le territoire national NEB ..................... Note d’exécution budgétaire OAT .................... Obligations assimilables du Trésor ODAC ................. Organismes divers d’administration centrale Odete ................... Objectif de dépenses totales de l’État Opex .................... Opération extérieure PAP ..................... Projet annuel de performances PIA ...................... Programme d’investissements d’avenir PLF ...................... Projet de loi de finances PPCR ................... Protocole sur les parcours professionnels, les carrières et les rémunérations RAP ..................... Rapport annuel de performances RBDE ..................... Rapport annuel de la Cour des comptes sur le budget de l’État prévu par le 4° de l’article 58 de la Lolf (présent rapport) RSPFP ................. Rapport annuel de la Cour des comptes sur la situation et les perspectives des finances publiques, prévu par le 3° de l’article 58 de la Lolf SGPI .................... Secrétariat général pour l’investissement T2 ........................ Titre 2 (dépenses de personnel) TICPE ................. Taxe intérieure de consommation sur les produits énergétiques
 
@@ -3601,7 +3514,6 @@ Missint ................. Mission intérieure, réalisée par les forces armées
 Annexe n° 1 : les subventions exceptionnelles accordées aux communes .............................................................................................186 Annexe n° 2 : les relations financières entre l’État et la protection sociale ........ 188 Annexe n° 3 : les impôts affectés à des tiers autres que les organismes de sécurité sociale et les collectivités territoriale .........................................191
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ### Annexe n° 1 : les subventions exceptionnelles accordées aux communes
 
@@ -3664,7 +3576,6 @@ En application de l’article L. 2335- 2-1 du code général des collectivités 
 <!-- /tableau -->
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 ### Annexe n° 2 : les relations financières entre l’État et la protection sociale
 
@@ -3720,7 +3631,6 @@ ANNEXES
 * Le coût 2021 est celui supporté par les régimes au titre des mesures faisant l’objet d’une compensation. Les versements budgétaires de l’État au titre de 2021 permettent d’apprécier le respect du principe de neutralité en trésorerie fixé par l’art. L. 139-2 du code de la sécurité sociale. Source : Cour des comptes à partir de l’état semestriel des relations financières entre l’État et la sécurité sociale au 31 décembre 2021 (champ : tous régimes de base)
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 <!-- tableau id=p190-t210 pages=190 -->
 - **Titre** : Tableau n° 39 : les principales exonérations de cotisations sociales prises en charge par l’État (coût* et compensation)
@@ -3793,7 +3703,6 @@ Sur le fond, nous avons poursuivi la mise en œuvre des réponses les plus effic
 Concernant le Plan de relance, les efforts constants de lisibilité des mesures financées, de célérité de l'exécution, de réallocation des moyens vers les mesures les plus pertinentes, ont permis de tenir les cibles fixées en termes, tant d'engagements budgétaires (plus de 70 % des crédits du plan ayant été engagés fin 2021), que de soutien à la reprise. Nous ne pouvons que nous réjouir que l'effet attendu sur le niveau d'activité ait été atteint puisque le niveau de Pl B d'avant crise a été retrouvé dès le 3ème trimestre 2021 et dépassé au 4ème trimestre.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 Sur la forme et sur la procédure, nous avons maintenu la plus grande transparence vis-à-vis du Parlement et opéré dans le respect constant du droit budgétaire. Nous avons ainsi présenté deux projets de lois de finances rectificatives qui ont été adoptés. Le Gouvernement a aussi été amené à recourir à un décret d'avance, pleinement motivé et justifié par l'urgence : la priorité était alors de prendre les mesures budgétaires immédiatement nécessaires à éviter toute rupture de trésorerie, sur des dispositifs vitaux pour les entreprises et protecteurs pour les salariés.
 
@@ -3824,7 +3733,6 @@ S'agissant des recettes, l'évolution spontanée des recettes fiscales a été n
 En dehors de ces points de désaccord, peu nombreux mais significatifs, nous souhaitons mettre en exergue les éléments de constats positifs qui peuvent être tirés de l'exercice 2021. Les principes de gestion apaisée promus depuis 2017 ont été maintenus. Le taux de mise en réserve a été en moyenne de 3 % sur les crédits hors masse salariale, avec des modulations permettant de crédibiliser la réserve de précaution dans sa fonction de couverture des aléas de gestion, dans la continuité des efforts de sincérisation du budget. La reconduction d'une mise en réserve réduite a ainsi contribué à maintenir à destination des gestionnaires des marges de manœuvre, dont la contrepartie nécessaire doit être une responsabilisation accrue sur le respect des plafonds votés. Par ailleurs, l'exécution des dépenses de masse salariale a été maîtrisée. Dans le détail, l'évolution des dépenses de masse salariale traduit une réelle priorisation des renforts en termes de personnels et de rémunération, au sein de l'objectif global de stabilisation des effectifs de l'État et des opérateurs sur le quinquennat. Les hausses constatées s'expliquent principalement par la progression des dépenses des ministères prioritaires (Éducation nationale, + 2,2 % ; Intérieur, + 2,0 % ; Armées, + 1,2 % ; Justice, + 4,2 %) ; elles ont été atténuées par des efforts notables sur d'autres ministères, à l'image du ministère de l'Économie, des Finances et de la Relance (- 1,0 %).
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 Au-delà de cette réponse budgétaire inédite à la crise, nous partageons le point d'attention de la Cour pour l'avenir: une fois la crise sanitaire définitivement surmontée et la relance de l'économie assurée, il conviendra, dans un contexte de hausse des taux d'intérêt, de porter une attention particulière à la soutenabilité de notre dette publique, ce qui doit conduire à éviter tout effet de cliquet sur le poids de la dépense publique dans le PIB et à engager, dans les périodes de croissance plus favorable, un réel effort d'examen de la qualité et de la pertinence de la dépense publique. En ce sens, la loi organique du 28 décembre 2021, qui constitue une évolution notable du cadre juridique budgétaire, est de nature à renforcer pleinement notre capacité de pilotage de l'exécution.
 

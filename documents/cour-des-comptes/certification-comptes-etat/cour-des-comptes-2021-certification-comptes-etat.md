@@ -92,7 +92,6 @@ L’exercice par la Cour de sa mission de certification des comptes de l’État
 - la contradiction, qui implique que toutes les constatations et appréciations faites lors d’un contrôle ou d’une enquête, de même que toutes les observations et recommandations formulées ensuite, sont systématiquement soumises aux responsables des administrations ou organismes concernés ; elles ne peuvent être rendues définitives qu’après prise en compte des réponses reçues et, s’il y a lieu, après audition des responsables concernés ;
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 - la collégialité, qui intervient pour conclure les principales étapes des procédures de contrôle et de publication. Tout contrôle ou enquête est confié à un ou plusieurs rapporteurs. Le rapport d’instruction, comme les projets ultérieurs d’observations et de recommandations, provisoires et définitives, sont examinés et délibérés de façon collégiale, par une formation comprenant au moins trois magistrats. L’un des magistrats assure le rôle de contre-rapporteur et veille à la qualité des contrôles.
 
@@ -129,7 +128,6 @@ Ont été entendus :
 - en son rapport, Mme Camby, rapporteure générale, rapporteure du projet devant la chambre du conseil, assistée de M. Soubeyran, conseiller maître, rapporteur général, de MM. Clappier et Zérah rapporteurs généraux adjoints devant la formation interchambres chargée de le préparer, et de M. Viola, conseiller maître, contre-rapporteur devant cette même formation ;
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 - en ses observations orales, sans avoir pris part au délibéré,
 
@@ -164,7 +162,6 @@ Parmi les vingt-deux « constats d’audit » de l’acte de certification des c
 - quatre, relatifs aux systèmes d’information et aux dispositifs de maîtrise des risques, sont mentionnés à l’appui d’autres observations et dans le compte rendu des vérifications ;
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 - treize sont repris, avec des ajustements et des regroupements, dans les fondements de l’opinion de la Cour sur le compte général de l’État en 2021.
 
@@ -205,7 +202,6 @@ Une anomalie est un écart entre :
 - et le montant, le classement, la présentation ou les informations exigés pour cet élément selon les normes comptables applicables.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 #### 1 - La sous-évaluation des provisions et dépréciations liées aux matériels militaires
 
@@ -252,7 +248,6 @@ Aujourd’hui, si l’État ne détient pas la majorité des droits de vote dans
 [^1]: 1 C’est-à-dire des obligations « hybrides » qui offrent des options de remboursement et de rémunération sous le seul contrôle d’EDF. 2 Loi n° 2019-486 du 22 mai 2019 relative à la croissance et à la transformation des entreprises.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le contrôle exercé désormais par l’État sur la section générale de la CDC devrait conduire à inscrire cette dernière à l’actif du bilan de l’État pour sa valeur d’équivalence, soit 48,2 Md€ fin 2021, et non pour la valeur historique de 23,9 Md€ établie au 1er janvier 2006.
 
@@ -299,7 +294,6 @@ Pour ses émissions sur les marchés financiers, la société anonyme Bpifrance 
 [^4]: 4 Instrument extrabudgétaire qui a pour objectif d’améliorer la capacité de l’Union européenne à prévenir les conflits, à consolider la paix et à renforcer la sécurité internationale.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 La fusion par voie d’absorption de la société anonyme Bpifrance par sa filiale Bpifrance Financement, intervenue en 2020, est sans conséquence sur l’engagement pris par l’État. La société qui résulte de cette opération conserve le bénéfice de la garantie accordée par l’établissement public Bpifrance, dont elle est désormais la filiale. Cet engagement est d’ailleurs mentionné dans les prospectus d’émission visés par l’Autorité des marchés financiers.
 
@@ -346,7 +340,6 @@ Après cette évaluation initiale, il a été décidé de ne pas tenir d’inven
 [^9]: 9 C’est-à-dire en retenant la valeur à neuf d’infrastructures similaires et en déduisant de celle-ci les coûts estimés de remise en état.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Par ailleurs, des insuffisances dans le modèle d’évaluation rendent incertaine la valeur nette du réseau routier en service :
 
@@ -389,7 +382,6 @@ Les entités contrôlées par l’État relèvent de statuts juridiques variés 
 Or, à cette diversité de statuts juridiques correspondent de multiples référentiels comptables, dont certains comportent des dispositions différentes des normes comptables de l’État, s’agissant par exemple de l’évaluation des actifs immobiliers.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 En l’absence de retraitement des comptes des principales entités concernées par ces divergences, les valeurs inscrites à l’actif du bilan ne sont pas homogènes.
 
@@ -438,7 +430,6 @@ En application, notamment, du code de l’environnement, l’État doit, sauf ex
 Un correct provisionnement des charges susceptibles d’être engagées pour satisfaire à cette obligation supposerait la constitution d’une base de données unique recensant de manière exhaustive les faits de pollution et leurs caractéristiques. À défaut, il n’est pas possible de se prononcer sur le caractère exhaustif de la provision comptabilisée fin 2021, soit 0,3 Md€.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 De même, les bâtiments de l’État exposés au risque d’amiante, parmi les 90 000 environ qu’il contrôle, ne sont pas correctement recensés, faute de disposer d’un outil adapté à cette fin. De ce fait, le montant des provisions constituées au titre des coûts de désamiantage, soit 32 M€ fin 2021, est manifestement sous-évalué, sans qu’il soit possible de donner un chiffre alternatif.
 
@@ -481,7 +472,6 @@ En dépit du risque élevé d’erreurs dans les comptes que cette situation fai
 [^13]: 13 Application Intercom s’agissant, notamment, de la taxe sur la valeur ajoutée, de la taxe intérieure de consommation sur les produits énergétiques (TICPE) et des droits d’enregistrement et de timbre. 14 Application Rec, concernant l’impôt sur le revenu et la taxe foncière.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 - certains comptes de charges et de produits, comme ceux de bilan utilisés pour la gestion des impositions et taxes affectées, ne font pas l’objet d’une revue formalisée suffisante ;
 
@@ -512,7 +502,6 @@ Conformément à l’arrêté du Premier président n° 19-1022 du 3 janvier 202
 [^15]: 15 Conformément à la norme ISA 200 « Objectifs généraux de l’auditeur indépendant et conduite d’un audit selon les normes internationales d’audit ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ainsi, dans le cas de la certification des comptes de l’État de l’exercice 2021, les normes suivantes n’ont pas trouvé à s’appliquer, pour tout ou partie de leurs dispositions :
 
@@ -563,7 +552,6 @@ Les opérations retracées par ces comptes annuels sont celles des services, des
 Outre les administrations centrales et déconcentrées de l’État, ce périmètre comprend les Pouvoirs publics au sens de la Constitution (principalement les assemblées parlementaires, la présidence de la République et le Conseil constitutionnel), les budgets annexes, les comptes spéciaux et tous les fonds qui n’ont pas la personnalité juridique et sur lesquels l’État détient des droits.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Les entités dotées de la personnalité juridique (les établissements ou entreprises publics, par exemple) ne sont intégrées à l’actif du bilan de l’État qu’à hauteur d’une valeur représentative des droits qu’il détient sur elles.
 
@@ -610,7 +598,6 @@ S’agissant de Chorus, des facteurs de risque pèsent sur la fiabilité des enr
 - un nombre très élevé d’utilisateurs a accès à Chorus ; or, si le contrôle des accès à l’outil est désormais satisfaisant, les vérifications destinées à limiter les risques résultant de la réalisation, par une même personne, d’opérations qui relèvent de fonctions distinctes (par exemple, autorisation, enregistrement et contrôle d’une dépense) sont encore insuffisantes ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 - le nombre de schémas comptables mis en œuvre pour enregistrer les opérations effectuées par l’État, près de 20 000, qui font en particulier appel à de nombreux comptes intermédiaires, peu propices à un suivi satisfaisant des opérations comptables ; la documentation des schémas, qui sont antérieurs pour la plupart à la mise en place du progiciel et n’ont pas été réexaminés depuis lors, est insuffisante ; de surcroît, les fonctionnalités de rapprochement des écritures comptables n’offrent pas toujours la possibilité d’analyser a posteriori le correct dénouement des soldes et, le cas échéant, de s’assurer de leur bien-fondé.
 
@@ -659,7 +646,6 @@ Ces vérifications ont confirmé que le dispositif de maîtrise des risques fina
 Ces lacunes rendent indispensables, lors de l’audit, des travaux approfondis, tels que décrits ci-après, sur les enregistrements comptables et les données de gestion sous-jacentes.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 #### 3 - Les enregistrements comptables et l’information financière
 
@@ -710,7 +696,6 @@ La Cour a par ailleurs vérifié la cohérence et l’articulation du résultat 
 Conformément à la norme ISA 580 – « Déclarations écrites », la Cour a été destinataire d’une lettre d’affirmation, datée du 2 mai 2022, de la part du comptable centralisateur des comptes de l’État. Celui-ci y indique notamment avoir satisfait à ses responsabilités relatives à l’établissement des comptes de l’État et y confirme, par ailleurs, les informations et les hypothèses importantes ayant concouru à l’arrêté des comptes de l’État de l’exercice 2021.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 Enfin, la Cour a examiné les événements significatifs intervenus entre le 31 décembre 2021 et le 9 mai 2022, date d’approbation de l’acte de certification par la chambre du Conseil, afin de vérifier que, le cas échéant, leurs incidences ont été correctement traitées dans les comptes de l’État de l’exercice 2021.
 
@@ -787,7 +772,6 @@ et d’allocations familiales.
 Annexe n° 1 : résumé du CGE pour 2021 ......................................................42
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 ## Annexe n° 1 : résumé du CGE pour 2021
 

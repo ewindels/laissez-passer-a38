@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -82,7 +81,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## CRÉDITS NON RÉPARTIS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Crédits non répartis Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -114,7 +112,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Crédits non répartis Mission 9 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -142,7 +139,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Provision relative aux rémunérations publiques Programme n° 551 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -187,7 +183,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Provision relative aux rémunérations publiques Programme n° 551 13 -->
 
 <!-- tableau id=p013-t226 pages=13 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -200,7 +195,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -230,7 +224,6 @@ La dotation du programme 551 « Provision relative aux rémunérations publiques
 - prime de 500 € des maîtres d'apprentissage.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2022 Provision relative aux rémunérations publiques JUSTIFICATION AU PREMIER EURO Programme n° 551 15 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -266,7 +259,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Provision relative aux rémunérations publiques Programme n° 551 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -302,7 +294,6 @@ Totaux 0 0 0 0
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Dépenses accidentelles et imprévisibles Programme n° 552 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -347,7 +338,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Dépenses accidentelles et imprévisibles Programme n° 552 19 -->
 
 <!-- tableau id=p019-t226 pages=19 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -360,7 +350,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -384,7 +373,6 @@ En projet de loi de finances pour 2022, le montant de la dotation est fixé à 4
 La différence de 300 M€ entre AE et CP est liée à la constitution d'une provision spécifique en AE uniquement destinée à faire face à des besoins d'engagements imprévisibles non encore connus et donc non intégrés aux demandes de crédits des programmes du budget général. Cette provision peut, par exemple, être mobilisée lors des éventuelles prises à bail privées des administrations centrales et déconcentrées. De telles situations, non prévisibles dès lors qu'elles peuvent résulter des décisions urgentes de relocalisation de certaines administrations, à l'initiative des bailleurs ou de l'administration, lorsqu'une opportunité plus efficiente de localisation se présente, ont été constatées à plusieurs reprises sur la période récente. La signature d'un bail privé nécessite, dans ce cas, de disposer rapidement d’AE couvrant la totalité de la durée de ce bail, soit généralement six ou neuf ans, et dans certains cas 10, voire 25 ans.
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 JUSTIFICATION AU PREMIER EURO Dépenses accidentelles et imprévisibles Programme n° 552 21 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -420,7 +408,6 @@ Totaux 124 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Dépenses accidentelles et imprévisibles Programme n° 552 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -96,7 +95,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Pensions
 
@@ -105,7 +103,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### PENSIONS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Pensions Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -148,7 +145,6 @@ La première section retrace principalement :
 La troisième section retrace, en recettes et dépenses, les opérations relatives aux pensions militaires d’invalidité et des victimes de guerre ainsi qu’aux pensions ou équivalents de pensions financés par l’État au titre d’engagements historiques et de reconnaissance de la Nation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Pensions 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -176,7 +172,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR SECTION ET LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -262,7 +257,6 @@ La troisième section retrace, en recettes et dépenses, les opérations relativ
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### Justification de l’écart entre le montant de recettes constaté et le montant de recettes prévu, au titre de la section n° 1 :
 
@@ -277,7 +271,6 @@ Par ailleurs, le solde des comptes d'imputation provisoire dédiés au CAS Pensi
 L’exécution des recettes de retenues pour pensions sur les revenus des agents, c’est-à-dire les cotisations salariales, est inférieure de 1 M€ (soit - 0,02 %) à la LFI. Cet écart s’explique par deux effets de sens opposé :
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Pensions 13 -->
 
 - l’application du décret n° 2012-847 du 2 juillet 2012 relatif à l'âge d'ouverture du droit à pension de vieillesse, non prévu lors de la rédaction de la LFI, qui a relevé de 0,10 point le taux de cotisations salariales sur les deux derniers mois de l’année 2012, augmentant ainsi les recettes d’environ 8,3 M€ ;
 
@@ -320,7 +313,6 @@ Les recettes encaissées sont supérieures de 107 M€ aux montants inscrits en 
 - d’autre part pour -18 M€, d’une baisse plus rapide que prévu de la masse salariale soumise à cotisation au titre des agents propres de France Télécom et détachés à France Télécom.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 #### Cotisations salariales et contributions de l’employeur La Poste (lignes 12+32) :
 
@@ -361,7 +353,6 @@ Enfin, l’exercice de prévision sur ces lignes est rendu difficile du fait de 
 Les montants imputés en 2011 sur ces lignes s’élèvent à 4 M€, ils sont inférieurs de 1 M€ aux montants LFI. La part des personnels civils (ligne 9) représente près des deux tiers du total des recettes.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Pensions 15 -->
 
 #### Recettes diverses de l’EPGCEFT (ligne 60) :
 
@@ -398,7 +389,6 @@ Cette ligne comptabilise en 2012 :
 - la participation du budget général à l'équilibre du CAS pour compenser l'érosion des assiettes de cotisations et contributions employeurs (126,3 M€). Afin de remédier à l’érosion des assiettes de contribution des employeurs ministériels constatée courant 2012, un versement supplémentaire du budget général s’est avéré nécessaire fin décembre 2012. Ce versement avait pour objet de maintenir un niveau de solde cumulé fin 2012 compatible avec le respect de l’équilibre du CAS Pensions début 2013. Il correspond à des crédits de titre 2 destinés aux pensions ouverts en LFI mais non consommés par application du taux CAS sur l’assiette de contribution.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### Justifications des recettes affectées à la section n° 2 :
 
@@ -425,7 +415,6 @@ Cette contribution au programme « Ouvriers des établissements industriels de l
 - par ailleurs, afin de couvrir le besoin de financement du programme 742 en 2012, d’une part, une opération de réconciliation budgétaire des réserves du FSPOEIE et des RATOCEM a permis d’enregistrer un produit exceptionnel de 49,9 M€. En effet, à la création du CAS Pensions en 2006, la quasi-totalité des opérations du FSPOEIE et des RATOCEM a été intégrée dans la comptabilité budgétaire de l’État tant en recettes qu’en dépenses. Toutefois, certaines opérations rattachées aux capitaux propres de chacun des deux fonds n’avaient jamais fait l’objet d’une intégration dans le suivi budgétaire du programme. D’autre part, la section 2 du CAS Pensions a reçu une partie de la contribution exceptionnelle au CAS Pensions, provisionnée sur le programme 195 et inscrite en LFI pour 250 M€ sur la ligne de recettes 69, pour un montant de 30,1 M€.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 ÉQUILIBRE DU COMPTE ET RECETTES Mission Pensions 17 -->
 
 A noter : des recettes d’un montant de 18 584,50 €, qui auraient dû faire l’objet d’une imputation sur cette ligne, l’ont été de manière erronée sur la ligne n° 74.
 
@@ -462,7 +451,6 @@ Ce constat est à mettre en relation avec le mode de fonctionnement du programme
 En pratique, le responsable de programme ajuste, dès l'exécution du mois de novembre connue, le montant de la subvention complémentaire que devra éventuellement verser le programme support afin de couvrir l'intégralité des dépenses dont il assure le financement. Cette logique d'adaptation de la recette à la dépense explique que certaines recettes puissent différer des prévisions sans que cela ne pose un problème de couverture de la dépense.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Pensions Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 #### Lignes 81 et 82, 87 et 88 :
 
@@ -499,7 +487,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 Cette recette se trouve inscrite en dépenses du programme du budget général n° 195 « Régimes de retraite des mines, de la SEITA et divers » de la mission « Régimes sociaux et de retraite », à l’action n° 7 « Versements liés à la liquidation de l’ORTF ».
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Pensions 19 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -528,7 +515,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Pensions Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET ACTION
 
@@ -559,7 +545,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 RÉCAPITULATION DES CRÉDITS Mission Pensions 21 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR SECTION, PROGRAMME ET TITRE
 
@@ -583,7 +568,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 741 -->
 
 # Pensions civiles et militaires de retraite et allocations temporaires d’invalidité
 
@@ -601,7 +585,6 @@ Cette recette se trouve inscrite en dépenses du programme du budget général n
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -641,7 +624,6 @@ Les recettes encaissées au titre de la section 1 du CAS Pensions, appréhendée
 [^1]: 1 Augmentations des âges d’ouverture du droit et d’annulation de la décote qui découlent de la loi du 9 novembre 2010 portant réforme des retraites. 2 Article 88 de la Loi n°2011-1906 du 21 décembre 2011 de financement de la sécurité sociale pour 2012.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité RAPPORT ANNUEL DE PERFORMANCES Programme n° 741 25 -->
 
 Les recettes de cotisations salariales et de contributions employeurs pour les personnels civils des ministères et des établissements publics et les fonctionnaires de l’État détachés dans les établissements publics et les collectivités locales sont en sous-exécution par rapport à la LFI (- 267 M€) du fait d'une érosion importante des assiettes. Comme pour l’année 2011, la réduction des contributions employeurs liée à la contraction des assiettes ministérielles a été compensée par une contribution exceptionnelle au CAS Pensions versée via le programme 195 afin de conserver le niveau de recettes prévu en LFI.
 
@@ -674,7 +656,6 @@ L’âge moyen de départ à la retraite augmente nettement en 2012 pour les per
 En matière d’optimisation de la prévision de dépenses, la performance est évaluée à travers l’écart entre la prévision et l’exécution des dépenses de pensions civiles et militaires de retraite et d’allocations temporaires d’invalidité, avec et sans prise en compte de la revalorisation. L'écart total observé en 2012 (0,47 %) est très en deçà de la cible inscrite dans le PAP. L’écart hors effet de la revalorisation et hors effets comportementaux est proche de la cible de 0,3 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ### Voie d’amélioration de la stratégie du programme
 
@@ -698,7 +679,6 @@ L'action de la DGFiP en termes de contrôle des versements au CAS Pensions s'est
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 27 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -734,7 +714,6 @@ Les coûts complets de gestion et de paiement des pensions civiles et militaires
 Les coûts complets de gestion propres au Service des retraites de l’Etat (SRE) sont quant à eux inférieurs de 2,5 % à ceux de l’année précédente, en résultat de la diminution conjuguée des dépenses de personnel et de fonctionnement du service (- 1,6 % pour l’ensemble), ainsi que du montant des déversements issus du programme soutien (- 9 %).
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 2 : Maîtriser le besoin de financement du programme
 
@@ -798,7 +777,6 @@ Chiffres provisoires pour la réalisation 2012, définitifs pour celle de 2011.
 Cet indicateur est établi sur la base de l’ensemble des départs à la retraite. Les décotes ou surcotes relatives aux pensions élevées au minimum garanti (article L. 17) ne sont pas prises en compte dans l’indicateur.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 29 -->
 
 * Ainsi qu’indiqué dans le PAP 2012, la cible n’est pas renseignée, car l’indicateur ne reflète pas le résultat d’action menées par le responsable de programme.
 
@@ -842,7 +820,6 @@ Tout confondu, l’âge moyen de départ des femmes reste supérieur à celui de
 L’âge moyen de radiation des cadres des militaires augmente peu en 2012. Les départs à la retraite des militaires sont largement déterminés par des facteurs propres à la politique de gestion des personnels militaires. Ainsi, les plans qui sont intervenus et les mesures d'incitation au départ qui les accompagnaient ont entraîné un fort volume de départs enregistrés annuellement entre 1996 et 2002 (de l’ordre de 13 000 départs notamment en 2000, 2001 et 2002). Puis, jusqu'en 2006, le nombre de mises à la retraite diminue régulièrement, par simple contrecoup du mouvement d'accélération qui a précédé. Le nombre de pensions militaires d’ayants-droit entrées en paiement repart ensuite fortement à la hausse (+ 11 % en 2007, puis + 15 % en 2008, + 8% en 2010, + 3% en 2011). En 2012, le nombre de pensions militaires s’est réduit à 11 500 entrées en paiement, en baisse de 14 % par rapport à 2011. En 2011, la stabilité de l’âge moyen de radiation résultait d’une poursuite de la progression pour les officiers (+ 9 mois) et d’une anticipation des départs des non-officiers (- 2 mois). En 2012, elle correspond à une modeste régression de l’âge de départ des officiers (- 2 mois) et à une très légère progression de celui des non-officiers de moins d’un mois. Âge moyen à la radiation des cadres pour les militaires officiers et non officiers
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 <!-- tableau id=p030-t226 pages=30 -->
 |  | 2004 | 2005 | 2006 | 2007 | 2008 | 2009 | 2010 | 2011 | 2012 |
@@ -877,7 +854,6 @@ La durée moyenne retenue de services et bonifications des militaires progresse 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 741 31 -->
 
 Source : DGFiP – Service des Retraites de l'État, bases des pensions 2006 à 2012 (provisoire pour 2012). Champ : nouveaux retraités militaires ayants droit entrés en paiement en 2006 à 2012 ayant liquidé leur pension pour ancienneté (hors soldes de réserve ou pensions d’anciennes soldes de réserve).
 
@@ -904,7 +880,6 @@ Comme exposé plus haut, en raison de l’importante contraction du flux de nouv
 La perte mensuelle moyenne de pension est de l’ordre de 96 € pour les retraités concernés. L’économie globale induite par la décote, hors effet des reports de départ, est estimée à 9 M€ en 2012, en légère régression.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 3 : Optimiser la prévision de dépenses et recettes des pensions
 
@@ -937,7 +912,6 @@ La sous-exécution tient, pour une grande part, aux comportements de départs qu
 Par ailleurs, les décès ont été plus nombreux que prévu en 2012. Ce phénomène s’observe pour les fonctionnaires retraités comme au niveau national (Insee première n°1429, « Bilan démographique 2012 »). Cela induit une réduction de la dépense de pensions évaluée à 12 M€ et ramène l’écart non expliqué à 0,30 %. En tenant compte de ce phénomène imprévisible sur les décès, l’erreur de prévision atteint la cible fixée dans le projet annuel de performance. 3 Les volumes de courriers reçus et en attente de traitement sont conformes aux prévisions (voir Jaune Pensions pages 110 à 112 pour plus de détail).
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 33 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -980,7 +954,6 @@ Par ailleurs, les décès ont été plus nombreux que prévu en 2012. Ce phénom
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1015,7 +988,6 @@ Par ailleurs, les décès ont été plus nombreux que prévu en 2012. Ce phénom
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 741 35 -->
 
 <!-- tableau id=p035-t236 pages=35 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1038,7 +1010,6 @@ Par ailleurs, les décès ont été plus nombreux que prévu en 2012. Ce phénom
 (*) y.c. FDC et ADP
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1075,7 +1046,6 @@ Par ailleurs, les décès ont été plus nombreux que prévu en 2012. Ce phénom
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 37 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1112,7 +1082,6 @@ Cet ajustement ne pouvait être réalisé par décret de virement en raison du p
 Par ailleurs, le décret n° 2012-1333 du 30 novembre 2012 portant ouverture et annulation de crédits à titre d’avance a permis l’ouverture de crédits en AE et CP sur le T2 du programme 742 pour 60 M€ afin de financer une majoration des dépenses sur ce programme et l’annulation de 60 M€ en AE et CP sur le T2 du programme 741.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p038-t167 pages=38 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1138,7 +1107,6 @@ Par ailleurs, le décret n° 2012-1333 du 30 novembre 2012 portant ouverture et 
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 39 -->
 
 <!-- tableau id=p039-t170 pages=39 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1174,14 +1142,12 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les montants indiqués pour les restes à payer constatés au 31 décembre 2012 (58 884 euros) sont dus à des erreurs de saisie comptable dans Chorus n’ayant pas permis une consommation concomitante des AE et CP. Aucun reste à payer n’a été constaté.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 41 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1225,7 +1191,6 @@ Le coefficient de revalorisation des pensions appliqué en 2012 a été de 2,1 %
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 Les dépenses de compensations démographiques pour le personnel civil sont inférieures de 136 M€ au montant prévu en LFI.
 
@@ -1248,7 +1213,6 @@ Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel c
 Les dépenses exécutées sur ce titre correspondent au paiement des frais de justice et intérêts de retard faisant suite à des contentieux relatifs aux pensions civiles. Les consommations d’AE sont supérieures de 1 676 € aux consommations de CP en raison d’une erreur d’imputation dans Chorus.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2012 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité JUSTIFICATION AU PREMIER EURO Programme n° 741 43 -->
 
 <!-- tableau id=p043-t173 pages=43 -->
 - **Titre** : ACTION n° 02 : Militaires relevant du code des pensions civiles et militaires de retraite
@@ -1294,7 +1258,6 @@ Cet écart s’explique, comme pour les civils, par des chiffrages définitifs p
 Les dépenses relatives aux affiliations rétroactives (AFR) pour le personnel militaire sont en sur-exécution de 27 M€ par rapport aux prévisions LFI, compte tenu du montant de la dépense forfaitaire versée à l’ACOSS. Cette sur-exécution résulte d’un nombre plus élevé que prévu de militaires de l’armée de Terre mettant fin à leur engagement avant la durée de service de 15 ans.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Pensions civiles et militaires de retraite et allocations temporaires d’invalidité Programme n° 741 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1330,7 +1293,6 @@ Les dépenses exécutées sur ce titre correspondent au paiement des frais de ju
 La prévision des dépenses d'allocations temporaires d'invalidité pour 2012 est égale à la prévision LFI, avec une dépense exécutée de 143 M€.
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 742 -->
 
 # Ouvriers des établissements industriels de l’État
 
@@ -1348,7 +1310,6 @@ La prévision des dépenses d'allocations temporaires d'invalidité pour 2012 es
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Ouvriers des établissements industriels de l’État Programme n° 742 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1379,7 +1340,6 @@ Le programme « Ouvriers des établissements industriels de l’État » retrace
 - une légère hausse des autres recettes (divers produits techniques, produits financiers, cotisations rétroactives, FSI, FSV) : + 1 M€ ;
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2012 RAPPORT ANNUEL DE PERFORMANCES Programme n° 742 Ouvriers des établissements industriels de l’État 47 -->
 
 - des recettes supplémentaires du fonds RATOCEM (+ 6 M€ du fait d’un décalage de versement de la subvention en janvier 2012 au titre des rentes de décembre 2011) ;
 
@@ -1408,7 +1368,6 @@ Le programme « Ouvriers des établissements industriels de l’État » retrace
 ### INDICATEUR 4.1 Dépenses de pensions des ouvriers des établissements industriels de l’État: écart entre la prévision et l’exécution
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1459,7 +1418,6 @@ Le champ couvert est le flux annuel des pensionnés de droit direct vieillesse d
 Suite à la réforme de 2010, il était anticipé que l’âge moyen (indicateur 1.1) progresse pour tenir compte du relèvement de l'âge de départ à la retraite pour la partie du flux annuel concerné par les nouvelles dispositions de la loi. La progression du nombre des départs de parents de 3 enfants en 2011 (multiplié par 2,4 par rapport à 2010) a contrecarré la progression initialement prévue de l’âge moyen. À 58,4 ans, l'indicateur connaissait même en 2011 une très légère diminution de 0,4 an par rapport à 2010 (l’âge moyen hors départs au titre des parents de 3 enfants ressortait à 58,9).
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 49 -->
 
 Suite à la réforme de 2010, il était également anticipé que la durée moyenne de cotisations (indicateur 1.2) progresse. La durée moyenne de cotisations sur les pensions a évolué de 134 trimestres en 2010 (établie au 30/04/2012 sur 2 213 titres définitifs) à 135,9 trimestres en 2011 (au 28/02/2013 sur 2 249 titres définitifs) : l’anticipation de la baisse de la durée en raison de la part importante des départs au titre des parents de 3 enfants et plus (111 trimestres en moyenne) a été compensée par les départs carrières longues (142,5 trimestres en moyenne). Il y a lieu de noter que sur le périmètre hors parents de 3 enfants et hors carrières longues, la durée moyenne de cotisations évolue de 134,5 en 2010 à 137 en 2011 soit + 2,5 trimestres. Les données 2012 sont provisoires. En effet, au moment de l’élaboration du RAP, 45 % des liquidations vieillesse 2012 sont payées sous avance, pensions pour lesquelles le FSPOEIE ne dispose pas encore des éléments définitifs. Cela est notamment lié à la complexité du calcul de la pension des ouvriers de l’État, et à la nécessité d’attendre la date de radiation pour disposer de l’ensemble des paramètres à prendre en compte pour déterminer le montant définitif de la pension. La durée moyenne de cotisations sur les pensions 2012 (1 079 titres définitifs émis) ressort à 132,9 (131,4 trimestres au 31/01/2012 sur les pensions 2011). Cette durée moyenne n’est pas significative et la prévision 2012 est maintenue à 135 trimestres. Ainsi qu’indiqué au PAP 2012, les valeurs cibles ne sont pas renseignées, car l’évolution de ces indicateurs ne reflète pas le résultat d’actions menées par le responsable de programme. OBJECTIF n° 2 : Maîtriser les coûts de la gestion administrative inclus dans la dépense totale
 
@@ -1480,7 +1438,6 @@ Commentaires techniques
 Source des données : Caisse des dépôts et des consignations (CDC). Les premières opérations de liquidation des pensions ne sont pas réalisées par la Caisse des dépôts et consignations (CDC) mais par les services des ministères (notamment le service des pensions du ministère de la défense qui représente 80 % du flux de liquidation annuel). La CDC effectue un contrôle des éléments transmis par les ministères et valide les propositions de liquidation. Aussi, il s’agit plutôt ici d’apprécier le coût du processus de contrôle de liquidation plutôt que le coût d’une primo-liquidation à proprement parler. Par ailleurs, la CDC ne peut valoriser que le coût du processus tel que mis en œuvre par ses soins. Le coût du processus de contrôle de liquidation correspond au coût complet des moyens humains et matériels (y compris investissements informatiques) mis en œuvre par la CDC pour le contrôle de la liquidation et l'attribution des titres définitifs de pension (hors traitement des avances). Ce coût est déterminé selon la cartographie des processus retenue par la CDC et n’intègre pas d’autres processus, tels l’information et les réponses aux demandes des employeurs, pensionnés et actifs (périmètre du droit à l’information), ou encore les coûts relatifs au droit à l’information. A périmètre d’activité constant, le coût global (hors investissements informatiques) doit évoluer à la baisse, hors éléments exogènes du type relèvement des contributions retraite, revalorisation du point Fonction publique, inflation… pour tenir compte de la baisse prévue des flux annuels. Le gestionnaire n’est en revanche pas toujours en mesure d’opérer une parfaite adéquation de ses moyens à la baisse inopinée des flux de dossiers de liquidation à contrôler. Il est nécessaire de noter la part des investissements informatiques spécifiques notamment au titre des projets règlementaires et de place lesquels peuvent conduire à une progression du coût du processus global et du coût unitaire du fait de l’absence de corrélation entre les investissements et le nombre de liquidations contrôlées dans l’année.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### INDICATEUR 2.2 : Dépenses de gestion pour 1€ de pension
 
@@ -1509,7 +1466,6 @@ L’indicateur est établi en droits constatés.
 Le coût unitaire 2012 d’un contrôle de liquidation (indicateur 2-1) est en retrait de – 17 % par rapport à 2011 sous l’effet de l’impact conjugué de la progression du nombre de contrôle de liquidation mis en œuvre (+ 9 %) et de la baisse du coût du processus. A noter que la baisse du coût unitaire est expliquée par les coûts non récurrents mis en œuvre en 2011 au titre de la réforme 2010 (coût unitaire hors réforme en 2011 à 301 €) ainsi que par l’accroissement de la productivité. Le coût du processus de liquidation 2012 est supérieur à la prévision du fait d’un nombre de contrôles de liquidations qui s’est avéré plus important que prévu initialement (dû principalement aux départs anticipés pour carrières longues). S’agissant du rapport entre la rémunération versée par l’État et le montant des prestations servies (indicateur 2-2), les frais de gestion de la CDC en 2012 ressortent à 8,1 M€, au-delà de la prévision en raison des développements informatiques imposés par la mise en œuvre du Droit à l’information. Par rapport à 2011, le ratio s’améliore, passant de 0,454 % à 0,450 %, compte-tenu de la progression des prestations.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2012 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 742 Ouvriers des établissements industriels de l’État 51 -->
 
 ### OBJECTIF n° 3 : Optimiser le taux de recouvrement
 
@@ -1552,7 +1508,6 @@ La date d’exigibilité des déclarations de cotisations récapitulatives au ti
 Malgré une baisse sensible du montant recouvré en 2012 (267 k€ vs 503 k€ en 2011), le taux de recouvrement 2012, à 95,4 %, est en progression par rapport à 2011, en raison de la baisse sensible du montant des créances abandonnées (13 k€ vs 53 k€ en 2011).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Ouvriers des établissements industriels de l’État Programme n° 742 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLR 2012 -->
 
 ### OBJECTIF n° 4 : Optimiser la prévision de dépenses et recettes des pensions
 
@@ -1581,7 +1536,6 @@ La fiabilité de la prévision dépend de la pertinence des valeurs de paramètr
 L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur de prévision sur la valeur de la pension moyenne (+ 1,5 % dont + 0,26 % lié à la revalorisation), à l’effet réforme des retraites 2010 qui a occasionné des flux de départ plus importants en 2011 et dont les effets se prolongent en 2012 cumulé à l’impact de la mesure carrières longues qui n’avait pas été intégrée auparavant (au titre de la réforme de 2010 et de l’élargissement de la mesure en 2012, suite à la parution du décret n° 2012-847 du 2 juillet 2012 relatif à l’âge d’ouverture du droit à pension de vieillesse), ce qui engendre des dépenses de prestations supplémentaires.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1628,7 +1582,6 @@ L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur d
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1669,7 +1622,6 @@ L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur d
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 742 Ouvriers des établissements industriels de l’État 55 -->
 
 <!-- tableau id=p055-t236 pages=55 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1690,7 +1642,6 @@ L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur d
 (*) y.c. FDC et ADP
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Ouvriers des établissements industriels de l’État Programme n° 742 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1719,7 +1670,6 @@ L’écart constaté en 2012, à + 2,8 %, est lié à l’impact de l’erreur d
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 57 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1756,7 +1706,6 @@ Par arrêté en date du 26 mars 2012, le programme 742 a bénéficié de l’ouv
 Un mouvement de fongibilité asymétrique vers le titre 3 a été effectué en fin d’année 2012 afin d’assurer la réintégration des opérations budgétaires de HT2 des deux fonds sur le programme 742.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p058-t162 pages=58 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -1782,7 +1731,6 @@ Un mouvement de fongibilité asymétrique vers le titre 3 a été effectué en f
 <!-- /tableau -->
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 59 -->
 
 <!-- tableau id=p059-t170 pages=59 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1818,7 +1766,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2
 (*) LFI 2012 + reports 2011 + mouvements réglementaires + FDC + ADP + fongibilité asymétrique + LFR
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1853,7 +1800,6 @@ L’exécution est supérieure à la LFI notamment en raison de la hausse de la 
 Le titre 2 de cette action regroupe les prestations diverses et les allocations supplémentaires au titre de la vieillesse et de l’invalidité, telles les transferts de cotisations réalisés avec le régime général d’assurance vieillesse (CNAVTS) et le régime complémentaire des agents non titulaires des collectivités publiques (IRCANTEC), au titre des titulaires sans droit. L’exécuté 2012 comptabilise des dépenses supérieures de 0,15 M€ à la LFI liées à des charges pour transferts de cotisations vers la CNAVTS plus importantes que la prévision.
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 742 Ouvriers des établissements industriels de l’État 61 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1887,7 +1833,6 @@ Le titre 2 de cette action regroupe les prestations diverses et les allocations 
 Les crédits demandés au titre de cette action correspondent aux dépenses dévolues à la gestion administrative du FSPOEIE et engagées par la Caisse des dépôts et consignations. Ces dépenses sont pour partie corrélées aux volumétries à traiter mais recouvrent également des dépenses d’investissements notamment informatiques. Les frais de gestion de la CDC en 2012 ressortent à 8,2 M€, au-delà de la prévision du fait des investissements informatiques supplémentaires mis en œuvre pour répondre aux exigences du droit à l’information individuel sur la retraite institué par l’article 10 de la loi du 21 août 2003 et étendu par l'article 6 de la loi du 9 novembre 2010.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Ouvriers des établissements industriels de l’État Programme n° 742 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p062-t173 pages=62 -->
 - **Titre** : ACTION n° 05 : Rentes accidents du travail des ouvriers civils des établissements militaires (RATOCEM)
@@ -1913,7 +1858,6 @@ Les crédits consommés au titre de cette action correspondent en titre 2 aux d�
 Les crédits consommés correspondent aux frais de gestion engagés par la CDC au titre du régime des rentes accidents du travail des ouvriers civils des établissements militaires.
 
 <!-- p. 63 -->
-<!-- entete-page: PROGRAMME 743 -->
 
 # Pensions militaires d’invalidité et des victimes de guerre et autres pensions
 
@@ -1931,7 +1875,6 @@ Les crédits consommés correspondent aux frais de gestion engagés par la CDC a
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -1960,7 +1903,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 - l’association pour la prévoyance collective, qui assure la gestion, pour le compte de l’État, des allocations surcomplémentaires de retraite versées à certains anciens agents non journalistes de l’ORTF. Ce programme, compte tenu de sa nature, ne comporte ni objectifs ni indicateurs. Les crédits finançant les actions dont il est composé sont issus des crédits de divers programmes du budget général et s’inscrivent dans leurs objectifs et indicateurs respectifs. Les références au programme et à l’action source sont signalées dans la présentation de chacune des actions dans le cadre de la justification au premier euro de leurs crédits.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 65 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1993,7 +1935,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p066-t254 pages=66 lignes="Prévision LFI 2012|Consommation 2012" -->
 - **Titre** : 2012 / CRÉDITS DE PAIEMENT
@@ -2022,7 +1963,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 67 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -2073,7 +2013,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 <!-- tableau id=p068-t236 pages=68 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -2095,7 +2034,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 (*) y.c. FDC et ADP
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 743 69 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -2116,7 +2054,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2153,7 +2090,6 @@ Ce programme est composé de deux ensembles de dépenses de pensions et autres a
 Par arrêté en date du 26 mars 2012, le programme 743 a bénéficié de l’ouverture des crédits de report de la gestion 2011 sur la gestion 2012 pour un montant de 67 371 493 € en autorisations d’engagement et en crédits de paiement.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 71 -->
 
 <!-- tableau id=p071-t162 pages=71 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE
@@ -2178,7 +2114,6 @@ Par arrêté en date du 26 mars 2012, le programme 743 a bénéficié de l’ouv
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2299,14 +2234,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^2]: 2 305
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 73 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Parmi les engagements de 7 962 € non couverts par des paiements au 31 décembre 2011, 5 657 € ont été payés au cours de l’année 2012 (voir justification des dépenses d’intervention de l’action n° 04). 2 305 € se retrouvent au 31 décembre 2012. Au cours de l’année 2012, 518 € d’engagements non couverts par des paiements ont été réalisés (voir justification des dépenses d’intervention de l’action n° 04), portant le total des engagements non encore couverts à 2 823 €. En raison d’erreurs d’imputation dans Chorus (voir justification des dépenses d’intervention de l’action n° 01), le total affiché est de 3 871 €.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2349,7 +2282,6 @@ Les crédits consommés sur ce titre correspondent :
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 75 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2397,7 +2329,6 @@ Les crédits ouverts en titre 2 en 2012 ont été suffisants pour couvrir les d�
 La justification des crédits consommés pour cette action est retracée au programme 216 : « Conduite et pilotage des politiques de l'intérieur » de la mission « Administration générale et territoriale de l'État ».
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p076-t160 pages=76 -->
 - **Titre** : ACTION n° 04 : Allocations de reconnaissance des anciens supplétifs
@@ -2445,7 +2376,6 @@ Cet écart se décompose en deux parties :
 La justification des crédits consommés afférents à cette action est développée dans le rapport annuel de performance du programme n° 177 du budget général : « Prévention de l'exclusion et insertion des personnes vulnérables » de la mission ministérielle « Ville et logement ».
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 77 -->
 
 <!-- tableau id=p077-t147 pages=77 -->
 - **Titre** : ACTION n° 05 : Pensions des anciens agents du chemin de fer franco-éthiopien
@@ -2481,7 +2411,6 @@ Ces dépenses correspondent strictement aux pensions des anciens agents du chemi
 Les crédits inscrits à cette action sont retracés au programme du budget général n° 198 : « Régimes sociaux et de retraite des transports terrestres » relevant de la mission interministérielle « Régimes sociaux et de retraite ». La justification des crédits consommés relatifs à la présente action est développée au sein de ce programme du budget général.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Pensions militaires d’invalidité et des victimes de guerre et autres pensions Programme n° 743 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 <!-- tableau id=p078-t190 pages=78 -->
 - **Titre** : ACTION n° 06 : Pensions des sapeurs-pompiers et anciens agents de la défense passive victimes d’accident
@@ -2517,7 +2446,6 @@ Ces dépenses correspondent strictement aux pensions des sapeurs-pompiers volont
 Les crédits consommés à cette action sont retracés au programme du budget général n° 128 : « Coordination des moyens de secours » relevant de la mission interministérielle « Sécurité civile ». La justification des crédits consommés relatifs à la présente action est développée au sein de ce programme du budget général.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2012 Pensions militaires d’invalidité et des victimes de guerre et autres pensions JUSTIFICATION AU PREMIER EURO Programme n° 743 79 -->
 
 <!-- tableau id=p079-t178 pages=79 -->
 - **Titre** : ACTION n° 07 : Pensions de l’ORTF

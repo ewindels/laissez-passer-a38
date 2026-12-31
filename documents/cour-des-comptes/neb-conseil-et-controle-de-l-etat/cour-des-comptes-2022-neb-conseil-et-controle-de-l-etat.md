@@ -87,7 +87,6 @@ L’exercice 2022 ne fait pas ressortir de dérives des dépenses par rapport au
 [^1]: 1 Décret n° 2017-934 du 10 mai 2017 relatif au régime administratif et financier du Conseil économique, social et environnemental.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Entre 2017 et 2022, les dépenses de la mission se sont accrues de 17,1 % en CP, mais de plus d’un quart en AE. Cette croissance est tirée par le programme 165 – Conseil d’État et autres juridictions administratives, dont les dépenses ont augmenté de 88,2 M€ (+ 22,7 %). Les dépenses du programme 164 – Cour des comptes et autres juridictions financières ont augmenté de 7,9 %.
 
@@ -130,7 +129,6 @@ La mission ne comporte ni dépenses fiscales, ni financement d’opérateurs, ni
 ###### Programme 340 – Haut conseil des finances publiques
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : mission Conseil et contrôle de l’État – exécution (CP, M€)
 
@@ -183,7 +181,6 @@ Pour le programme 126 – Conseil économique, social et environnemental (CESE),
 [^2]: 2 Loi organique n°2021-27 du 15 janvier 2021 relative au Conseil économique social et environnemental
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’autonomie budgétaire du CESE : vers la mise en place d’une procédure d’audit financier
 
@@ -206,7 +203,6 @@ Le programme 164 – Cour des comptes et autres juridictions financières a bén
 [^3]: 3 Lettre du 27 mai 2021 du président du CESE au Premier Président de la Cour des comptes et réponse du 20 juillet 2021.
 
 <!-- p. 13 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 13 -->
 
 #### C - La programmation des dépenses et ressources de la mission
 
@@ -231,7 +227,6 @@ Depuis 2019, la dotation globale du CESE a bénéficié d’une enveloppe compl�
 [^4]: 4 Pour mémoire, en 2020, sur cette enveloppe, 2,5 M€ de crédits ont été annulés en LFR. 5 Lettre du 8 août 2022 de la Première ministre à l’attention de Mme la secrétaire générale du Gouvernement, annexe 1 Quater.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Jusqu’en 2021, les crédits de cette enveloppe étaient délégués sur demande motivée du CESE. Depuis 2022, elle est agrégée à la délégation globale de crédits de début d’année.
 
@@ -272,7 +267,6 @@ En 2022, 1,3 M€ de CP ont été inscrits en LFI, contre 1,1 M€ en 2021 et 0,
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 15 -->
 
 <!-- tableau id=p015-t096 pages=15 -->
 | Décrets de virements |  |  |  |  |  |  |  |  |  |  |
@@ -298,7 +292,6 @@ Source : responsables des programmes
 Source : Cour des comptes
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### A - Les mouvements de crédits
 
@@ -321,7 +314,6 @@ Les attributions de produits du programme 126 – CESE correspondent aux montant
 [^6]: 6 L’article 140 de la loi de finances pour 2023 confirme le principe de ces reports mais introduit un plafond global de 5 % de l’ensemble des crédits ouverts. L’existence de ce plafond est susceptible à l’avenir de contraindre les volumes de crédits présentés lors des demandes de reports.
 
 <!-- p. 17 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 17 -->
 
 Le CESE a lancé un programme de mécénat par la création de son fonds de dotation « Co-construire ». Une vingtaine d’entreprises a déjà contribué à ce fonds. Le financement, à partir de 2023, des travaux du CESE par le fonds (terrasse Albert de Mun, sol de la salle hypostyle ou rénovation du mobilier Pierre Paulin) a vocation à faire l’objet d’une attribution de produits sur le programme 126, estimée à 0,8 M€.
 
@@ -342,7 +334,6 @@ L’exercice 2022 se caractérise par des montants d’exécution importants par
 [^7]: 7 Ce principe d’indépendance, posé par les déclarations de Lima (1977) et de Mexico (2007) de l’organisation internationale des ISC des finances publiques (INTOSAI), a été réaffirmé par la résolution de l’assemblée générale des Nations Unies A/66/209 du 22 décembre 2011 relative à la promotion d’une administration publique efficace, transparente et sujette à la reddition des comptes. Ce principe implique notamment que les ISC disposent des ressources humaines et financières nécessaires à l’exercice de leurs missions, sans que l’accès à ces ressources puisse être contrôlé ou encadré par le pouvoir exécutif.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t110 pages=18 -->
 - **Titre** : Tableau n° 2 :  LFI et exécution (AE et CP, en Md€)
@@ -364,7 +355,6 @@ Le programme 164 – Cour des comptes et autres juridictions financières affich
 [^8]: 8 Le CESE ne dispose pas de Chorus et mobilise les services de la Première ministre pour effectuer ses opérations dans Chorus, qui sont très peu nombreuses : en début d’année, le versement en deux opérations (T2 et HT2) de la dotation annuelle du CESE sur un compte ouvert à la DGFiP ; en cours d’année, une ou deux demandes de reversement des attributions de produits résultant de la mise à disposition du Palais d’Iéna.
 
 <!-- p. 19 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 19 -->
 
 La faiblesse du taux d’exécution du programme 340 – HCFP (62,2 % en AE et 62,8 % en CP), liée à un retard de recrutement, justifie le prochain rattachement de ses crédits au programme 164.
 
@@ -409,7 +399,6 @@ Les effets de la crise sanitaire sur les dépenses de la mission ne sont plus pe
 Source : Cour des comptes
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : LFI et exécution 2018-2022 (AE, Md€)
 
@@ -483,7 +472,6 @@ LFI (CP) Exécution (CP)
 Source : Cour des comptes
 
 <!-- p. 21 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 21 -->
 
 ###### Graphique n° 6 : les dépenses 2018-2022 de la mission par titre (CP, en Md€)
 
@@ -532,7 +520,6 @@ Le détail par type de dépenses est présenté ci-dessous. La ventilation des d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 (1) Autorisation du schéma d’emplois 2017 : 60 + 73 (reports) = 133 ETP (2) Autorisation du schéma d’emplois 2018 : 54 (dont 3 transferts) + 38 (reports) + 49 (RIM mai 2018) (3) Autorisation du schéma d’emplois 2019 : 132 + 32 (reports) = 164 ETP (4) Autorisation du schéma d’emplois 2020 : 93 en LFI+ 56 reports = 149 ETP (5) Autorisation du schéma d’emplois 2021 : 28 en LFI+ 45 reports = 73 ETP (6) Autorisation du schéma d’emplois 2022 : 41 en LFI + 31 reports = 72 ETP Source : CE, CESE, CC
 
@@ -583,7 +570,6 @@ Les créations d’emploi en 2022 sont destinées au renforcement des cours d’
 [^5]: 5 6 600
 
 <!-- p. 23 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 23 -->
 
 Sur les effectifs, trois agents ont été mis à disposition de la commission européenne et de la cour européenne des droits de l’homme à titre gratuit.
 
@@ -610,7 +596,6 @@ A l’échelle de l’ensemble de la mission, la masse salariale hors CAS pensio
 [^9]: 9 Lettre du 8 août 2022 de la Première ministre à l’attention de Mme la secrétaire générale du Gouvernement, annexe 1 Quater.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t123 pages=24 -->
 - **Titre** : Tableau n° 4 : décomposition de l’évolution de la masse salariale (hors CAS « Pensions »)
@@ -642,7 +627,6 @@ La revalorisation du point d’indice de 3,5 % au 1er juillet 2022 a engendré u
 Le schéma d’emplois se traduit par une augmentation de 2,24 M€ pour le programme 165 et de 2,03 M€ pour le programme 164.
 
 <!-- p. 25 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 25 -->
 
 #### B - Les dépenses de fonctionnement
 
@@ -671,7 +655,6 @@ Le CESE indique par ailleurs avoir lancé une politique de réinternalisation de
 Les dépenses de fonctionnement du programme 164 – Cour des comptes et autres juridictions financières ont augmenté de 8,4 % (+ 2,1 M€). Cette progression est pour moitié liée au nouveau mandat de commissariat aux comptes de l’ONU. Elle touche cependant d’autres postes de dépenses, dans un contexte de retour à une situation sanitaire normale et de reprise d’activité, dont témoignent les postes frais de mission (+ 45 %), action sociale (+ 38 %), réceptions et colloques (+ 67%), frais de transport (+ 40 %) et dépenses de fonctionnement courant (+ 11 %). Les frais d’études, en revanche, diminuent de deux tiers. La Cour indique s’efforcer de réduire ses frais de fonctionnement courant.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La réforme de la responsabilité des gestionnaires publics devrait avoir pour effet, en 2023, la restitution de nombreux locaux d’archives, aujourd’hui en location. Le stockage de liasses comptables ne sera en effet plus nécessaire.
 
@@ -701,7 +684,6 @@ Les seules dépenses d’intervention de la mission concernent le programme 164 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 27 -->
 
 Les dépenses d’investissement représentent en 2022, à l’échelle de la mission, 16 % des AE et 4,7 % des CP, contre 4% en 2021. Elles résultent essentiellement du programme 165 – Conseil d’État et autres juridictions administratives.
 
@@ -718,7 +700,6 @@ S’agissant du programme 164 – Cour des comptes et autres juridictions financ
 Concernant le programme 126 – CESE, la lettre du 8 août 2022 de la Première ministre à l’attention de Mme la secrétaire générale du Gouvernement (annexe 1 Quater) précise que « les dépenses d’investissement devront être financées prioritairement par les attributions de produits liées à la valorisation du Palais d’Iéna et tout ou partie de la sous-exécution de l’enveloppe de 4,2 M€ évoquée précédemment ».
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Les crédits du programme ont été consommés à hauteur de 1,5 M€ d’AE et 1 M€ de CP. Les travaux de mise en accessibilité du Palais d’Iéna se sont poursuivis (0,3 M€, pour un coût d’opération de 2,3 M€), ainsi que la rénovation des plafonds de la salle hypostyle et de salles de réunion. Le CESE a commencé en 2022 la rénovation de sa chaufferie (coût total de 0,4 M€), au moyen d’un marché d’efficience énergétique. L’opération de rénovation et de mise en accessibilité de la terrasse Albert de Mun a été engagée à hauteur de 0,1 M€. La rénovation de cette terrasse, idéalement située, avant la tenue des Jeux Olympiques de 2024, devrait permettre des produits de location importants.
 
@@ -753,7 +734,6 @@ Les charges à payer du programme 165 – Conseil d’État et autres juridictio
 Les reports de crédits en 2022 ont atteint 138 M€ d’AE et 9,3 M€ de CP. Le Conseil d’État a obtenu la totalité des reports d’AE non consommés en 2021, afin de permettre le financement d’opérations non budgétisées en LFI (restructuration du rez-de-chaussée de l’aile Colette, traitement des façades du TA de Nîmes, extension du TA de Dijon, renouvellement du bail du TA de Toulon, projets informatiques). Les reports généraux en CP correspondaient principalement au décalage d’opérations de travaux initialement prévues en 2021, mais également l’opération de relogement du TA de Marseille.
 
 <!-- p. 29 -->
-<!-- entete-page: ANALYSE DE L’EXÉCUTION BUDGÉTAIRE 29 -->
 
 Alors que les reports d’AE non engagées (AENE) de 2021 sur 2022 atteignaient 121,2 M€, principalement affectés à la tranche fonctionnelle relative à l’opération de relogement de la CNDA et du TA de Montreuil, les demandes de reports d’AENE sur 2023 ne représentent plus que 10,9 M€.
 
@@ -798,7 +778,6 @@ La réforme de l’institution aura été partiellement financée par le passage
 Afin d’accompagner le changement de ses missions, le CESE a modifié considérablement sa maquette de performance. Désormais, l’évaluation de ses missions repose notamment sur la mesure de la visibilité médiatique de l’institution, l’importance des dispositifs de participation citoyenne, mais également sur le suivi de l’impact carbone du bâtiment et des déplacements.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 La mise en extinction annoncée de la caisse de retraite du CESE.
 
@@ -835,7 +814,6 @@ Le nombre de décisions rendues s’est réduit à 67 142 décisions contre 68 4
 Le délai moyen constaté (DMC) global a baissé de presque un mois (6 mois et 16 jours, contre 7 mois et 8 jours en 2021 et 8 mois et 8 jours en 2020). Le délai prévisible moyen de jugement s’établit à 4 mois et 29 jours, contre 5 mois et 25 jours en décembre 2021 et 9 mois et 17 jours en 2020.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Le marché global de performance relatif à la relocalisation de la CNDA et du TA de
 

@@ -30,7 +30,6 @@ errata: []
 # 2018
 
 <!-- p. 2 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Justice
 
@@ -49,7 +48,6 @@ errata: []
 ###### Graphique n° 1 : Dépenses budgétaires et fiscales par programme (en M €)
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION JUSTICE 3 -->
 
 ## Synthèse
 
@@ -68,7 +66,6 @@ Le montant des autorisations d’engagement (AE) est de 9 Md€ en 2018, en bais
 [^1]: 1 La LFR a ramené le plafond d’emplois à 84 770, abaissant de facto les emplois supplémentaires à + 1 554)
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ###### de la mission à pouvoir engager ses projets d’investissements est un enjeu budgétaire important.
 
@@ -87,7 +84,6 @@ Les schémas d’emplois des programmes 182 et 310 sont quasi réalisés, ce qui
 Les mesures indemnitaires prises en sortie des mouvements de grève de janvier 2018 ont pesé sur la gestion des dépenses du titre 2 du programme 107 et de la mission. Ces dépenses, qui de fait n’avaient pu être budgétées, conjuguées à la bonne réalisation des schémas d’emplois (n’offrant plus de marges), ont nécessité la mobilisation de la réserve ainsi qu’un transfert de crédits de 11 M€ de la part des autres programmes de la mission.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION JUSTICE 5 -->
 
 Le montant des frais de justice continue sa progression (6%). Ces dépenses, de nouveau sous budgétisées en LFI, ont nécessité la levée de la réserve et la mobilisation de crédits de titre 2 du programme 166 par fongibilité asymétrique (9 M€).
 
@@ -108,7 +104,6 @@ Recommandation n° 3 : Présenter l’AGRASC parmi les opérateurs du ministère
 La Cour maintient cette recommandation. Cet établissement, est référencé en tant qu’organisme public dans le « jaune opérateurs ». En outre, la nature de ses missions, son organisation et sa contribution aux ressources du budget de la mission justice lui confèrent la nature d’opérateur, même s’il ne reçoit pas de subvention pour charge de service public.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Recommandation n° 4 : Mettre en place un suivi détaillé de l’emploi des crédits ouverts depuis 2015 à la mission Justice au titre des plans de lutte antiterroriste et anti-radicalisation, afin d’en rendre compte de manière transverse et spécifique dans les rapports annuels de performance.
 
@@ -119,7 +114,6 @@ Recommandation n° 5 : Améliorer la connaissance des frais de justice en optimi
 Du fait de l’importance budgétaire et de la croissance continue de ce poste de dépense, la Cour reconduit sa recommandation dont elle estime la mise en œuvre incomplète.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION JUSTICE 7 -->
 
 # Recommandations
 
@@ -132,7 +126,6 @@ Recommandation n°2 (Direction des services judiciaires et direction de l’admi
 Recommandation n° 4 (Direction des services judiciaires et direction de la protection judiciaire de la jeunesse): Disposer d’indicateurs de la performance de la réponse pénale, qui mesurent et rendent compte du taux de récidive ainsi que, par catégorie de peines, de leur taux et de leur délai d’application
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -151,7 +144,6 @@ Introduction ...................................................................
 3.1 Les dépenses fiscales ................................................... 50 3.2 Les opérateurs et les taxes affectées ............................ 51 3.3 Les programmes d’investissements d’avenir ............... 54 3.4 L’évolution de la dépense totale (budgétaire, fiscale, extrabudgétaire) sur moyenne période (5 ans au moins) .......................................................................... 54 3.5 L’analyse de la performance ........................................ 55
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION JUSTICE 9 -->
 
 ## Introduction
 
@@ -178,7 +170,6 @@ Deux programmes transversaux :
 Le programme 335 - Conseil supérieur de la magistrature permet d’assurer l’autonomie budgétaire de cette institution en vertu des dispositions de l’article 65 de la Constitution.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Deux comptes de commerce sont également rattachés à la mission Justice (cf. NEB spécifique):
 
@@ -189,7 +180,6 @@ Deux comptes de commerce sont également rattachés à la mission Justice (cf. N
 La mission Justice connait depuis 2012 une progression régulière de ses crédits quoique plus mesurée en 2018. Elle constitue 1,95 % du budget général de l’Etat en LFI (en baisse de 0,7 point par rapport à 2017) et 1,2% des crédits consommés (niveau stable). Les dépenses de personnel constituent près des 2/3 des dépenses de la mission et 4,3% du plafond d’emplois de l’Etat.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION JUSTICE 11 -->
 
 # 1 ANALYSE DE L’EXECUTION BUDGETAIRE
 
@@ -219,7 +209,6 @@ Une seule mesure de périmètre est venue affecter les crédits de la mission Ju
 La mission justice a bénéficié en loi de finances initiale d’une hausse des crédits programmés, mais deux fois moins importante par rapport à la précédente LFI et uniquement en CP (+2,11%). Les AE ont en revanche nettement diminué (- 16,53%). Hors CAS pensions, les crédits passent de 6 850 Md€ à 6 978 Md€, soit une hausse de 1,84% (contre 4,2% en 2017).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La très forte augmentation en AE du programme relatif à la conduite et au pilotage de la justice (P 310) ne parvient pas à compenser la diminution en AE du programme relatif à l’administration pénitentiaire (P107).
 
@@ -230,7 +219,6 @@ En CP, c’est également le P 310 qui bénéficie de la plus forte hausse.
 Source : Cour des comptes d’après les LFI, hors FDC et ADP
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION JUSTICE 13 -->
 
 ### 1.2 La gestion des crédits et sa régularité
 
@@ -264,7 +252,6 @@ Le tableau ci-dessous récapitule les différents mouvements opérés sur les di
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Les crédits consommés en 2018 s’élèvent à 8,45 Md€ en AE et 8,6 Md€ en CP. Si le montant des CP consommés progresse de 2,73%, le taux de consommation marque une diminution (99% contre 99,8%), le niveau de crédits disponibles étant bien supérieurs à celui de l’exercice précédent marqué par une réserve plus importante et des annulations en cour de gestion. Les sous consommations portent essentiellement sur les dépenses HT2 et sur les programmes 310 et 182. Le montant des crédits consommés en AE marque un repli de 6% et le taux de consommation diminue fortement (passant de 83% à 76%) en partie du fait d’un volume important de reports d’AE et de difficultés à engager toutes les AE sur des opérations complexes. Le programme 107 – Administration pénitentiaire est le programme ayant consommé le plus de crédits tant en AE qu’en CP.
 
@@ -275,7 +262,6 @@ L’année 2018 est une année marquée par la stabilité des crédits en gestio
 Source : Chorus
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION JUSTICE 15 -->
 
 ###### 1.2.1 Fongibilité et auto-assurance
 
@@ -304,7 +290,6 @@ Les crédits relatifs à l’action sociale (25 M€ du programme 310) ont été
 Dans le cadre du renforcement du mécanisme d’auto-assurance lié à l’abaissement du taux de mise en réserve, une réserve interne pour aléas de gestion (crédits non répartis) d’1,5 % a été mise en place au sein des programmes. Cette dernière a été libérée en milieu d’année.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, sur le titre 2 du programme 166, en raison d’incertitudes sur la prévision d’exécution de la masse salariale des agents non titulaires en juridictions liée à l’analyse des rappels payés au titre de l’année 2017, une réserve a été constituée à la demande du CBCM. Ainsi, une partie de l’enveloppe a été conservée au niveau du programme et libérée en deux temps : 4 M€ en juillet et 4 M€ en septembre, la soutenabilité du programme permettant d’utiliser ces crédits.
 
@@ -324,7 +309,6 @@ Un seul mouvement de crédits par virement a été opéré en fin d’exercice s
 [^2]: 2 Décret n°2018-1112 du 10 décembre 2018
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION JUSTICE 17 -->
 
 ###### 1.2.2 Les outils de la gestion des crédits
 
@@ -344,7 +328,6 @@ Le montant global de ces ressources s’élève à 10,97 M€ et reste très mar
 [^3]: 3 Agence de Gestion et de Recouvrement des Avoirs Saisis et Confisqués
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ###### 1.2.2.3 Les transferts de crédits en gestion
 
@@ -359,7 +342,6 @@ Ces transferts concernent principalement:
 [^4]: 4 Décret n° 2018-641 du 20 juillet 2018 5 Décret n° 2018-663 du 26 juillet 2018 6 Décret n° 2018-973 du 9 novembre 2018
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION JUSTICE 19 -->
 
 - 2,36 M€ de crédits supplémentaires, issus du programme 147 - Politique de la ville de la mission « Cohésion des territoires », à destination principalement du programme 182 - Protection judiciaire de la jeunesse,7 afin d’assurer le remboursement des agents mis à disposition pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.
 - 0,82 M€ de crédits issus du programme 216 - Conduite et pilotage des politiques de l'intérieur, vers le programme 107 - Administration pénitentiaire, en vue du financement des centres de prévention et de radicalisation (mesure du plan national de prévention de radicalisation)8.
@@ -373,7 +355,6 @@ Concernant les emplois, le plafonds d’ETPT autorisé est réduit de 199 (s’�
 [^7]: 7 Décret n° 2018-981 du 12 novembre 2018 8 Décret n° 2018-1050 du 28 novembre 2018
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ### 1.3 L’évolution de la dépense et de ses composantes
 
@@ -382,7 +363,6 @@ Concernant les emplois, le plafonds d’ETPT autorisé est réduit de 199 (s’�
 ###### Graphique n° 5 : LFI et exécution 2018 (Mds €)
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION JUSTICE 21 -->
 
 Le taux de consommation des crédits par rapport à la LFI en 2018 s’élève à 76,8% en AE et près de 99% en CP. Rapporté aux crédits disponibles, le taux de consommation est en baisse par rapport aux dernières années comme en témoigne le graphique suivant. Cette baisse est particulièrement notable pour les crédits d’AE dont la dotation a pourtant diminué en 2018. Ces baisses de consommation, constatées sur une année pourtant stable en gestion, sont à corréler avec une forte progression des crédits de la mission depuis plusieurs années mais aussi à des difficultés d’engagement sur les crédits d’investissements.
 
@@ -423,7 +403,6 @@ Source : RAP et Chorus
 Par rapport à l’exercice précédent, les dépenses de personnel progressent encore en proportion (0,2 point) et se situent à près des 2/3 des crédits de la mission. Les dépenses de fonctionnement progressent également d’un point, s’élevant à près d’1/4 de la mission alors que celles relatives à l’intervention et à l’immobilier diminuent respectivement de 0,6 et 0,5 point.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : Les dépenses de la mission par titre (% des CP)
 
@@ -442,7 +421,6 @@ Ces créations sont concentrées au sein des programmes 107 et 166 et sont pour 
 [^9]: 9 La loi rectificative n° 2018-1104 du 10 décembre 2018 a ramener le plafond d’emplois de 84 969 à 84 770 .
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION JUSTICE 23 -->
 
 <!-- tableau id=p023-t211 pages=23 -->
 - **Titre** : Tableau n° 3 : Évolution du plafond d’emplois par programme en ETPT
@@ -464,7 +442,6 @@ En 2018, la mission Justice a exécuté 83 552 emplois, soit un taux d’exécut
 Le ministère fait valoir la limitation de son plafond d’emploi du fait de celle de la masse salariale insuffisante pour absorber l’ensemble des dépenses afférentes au plein emploi. Les prévisions de début d’année (DPGECP) établissaient ainsi une cible inférieure (84 445 ETPT).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ###### Graphique n° 8 : Plafond d’emplois et exécution (en ETPT pour l’État et ses opérateurs)
 
@@ -475,7 +452,6 @@ Source : ministère de la justice
 Les schémas d’emplois de la LFI 2018 prévoyaient une hausse de 1000 ETP, portés à 1 278 ETP en gestion, intégrant la création de 100 emplois de surveillants supplémentaires prévus par le relevé de conclusions signé le 29 janvier 2018 au sein de l’administration pénitentiaire et le rattrapage de la sous-exécution du schéma d’emploi constatée en 2017, soit 178 ETP. La réalisation globale du schéma d’emplois se situe à 1 136 ETP. La sous-exécution du schéma d’emplois (142 ETP), moins importante qu’en 2017, provient à titre principal d’un recrutement de personnels de surveillance, de conseillers d’insertion et de probation et de greffiers moindre qu’escompté.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION JUSTICE 25 -->
 
 <!-- tableau id=p025-t194 pages=25 -->
 - **Titre** : Tableau n° 4 : Exécution du schéma d’emplois de 2016 à 2018
@@ -499,7 +475,6 @@ Pour le programme 107 – Administration pénitentiaire, 732 créations d’empl
 [^10]: 10 Les 148 créations résultent d’une économie de 183 emplois induite notamment par certaines réformes de la loi de modernisation de la justice du XXIème siècle et par la création de 331 emplois pour l’amélioration des délais de traitement et la résorption des vacances de postes. 11 Données du ministère de la Justice
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La réalisation s’est élevée à 873 ETP, soit une sous-réalisation de 81 ETP. Même si la cible n’est pas atteinte, ce résultat traduit un progrès significatif par rapport aux exercices précédents : le schéma d’emplois 2018 et le rattrapage de la sous-exécution 2017 ont été réalisés et une partie de la création des 100 emplois supplémentaires de surveillants autorisés en cours d’exercice a pu être réalisée.
 
@@ -512,7 +487,6 @@ Pour le programme 310 – Conduite et pilotage de la politique de la justice, 80
 [^12]: 12 Cf. § 2.2 La mise en œuvre des mesures suite au mouvement de grève de janvier 2018 pour le programme 107.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION JUSTICE 27 -->
 
 ###### 1.3.1.2 La masse salariale et la gestion des crédits de titre 2
 
@@ -529,7 +503,6 @@ Le P107 a donc bénéficié du dégel de la réserve de précaution et de l’ab
 [^13]: 13 La sous-exécution est majoritairement due à la non réalisation du schéma d’emplois par les programmes. 14 Cf. § 2.2 La mise en œuvre des mesures suite au mouvement de grève de janvier 2018 pour le programme 107.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 #### 1.3.2 Les dépenses de fonctionnement
 
@@ -558,7 +531,6 @@ Fin août, l’intégralité de la dotation déléguée au titre des frais de ju
 [^15]: 15 Les chiffres de la LFI 2017 et de l’exécuté 2017 correspondent à ceux de 2017, format 2018, dans la mesure où les mesures de transfert et de périmètre ayant affecté la mission justice concernent essentiellement du Titre 2.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION JUSTICE 29 -->
 
 La soutenabilité budgétaire du programme 166 avait d’ailleurs reçu du CBCM un avis favorable avec réserves, s’agissant notamment des frais de justice, considérant qu’il existait des incertitudes relatives au montant des charges à payer et à la dette liée à la réforme de la médecine légale16.
 
@@ -575,7 +547,6 @@ Au vu de cette situation persistante, la Cour, qui avait déjà formulé une rec
 [^16]: 16 Avis du 8 février 2018 relatif à la soutenabilité de la programmation budgétaire du programme 166. 17 Cf. l’article 29 du PLFSS 2019
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 ###### 1.3.2.2 Les autres dépenses de fonctionnement
 
@@ -594,7 +565,6 @@ Les crédits d’investissements (titre 5) en LFI 2018 s’élèvent à 1 Md€ 
 [^18]: 18 « Les dépenses de fonctionnement courant des juridictions »
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION JUSTICE 31 -->
 
 La capacité à consommer ces crédits sur l’exercice est un enjeu important chaque année pour la mission, les nombreuses opérations programmées (tant en immobilier qu’en informatique) sollicitent fortement les fonctions de programmation et de pilotage du ministère.
 
@@ -637,7 +607,6 @@ Source : RAP et Chorus
 Les taux de consommation varient fortement chaque année pour les AE sans que le rythme se stabilise. La consommation des CP est également variable, sans être forcément corrélée avec l’évolution des crédits budgétés en LFI.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 ###### Graphique n° 10 : Evolution des crédits d’investissements en CP depuis 2012 (en M€)
 
@@ -686,7 +655,6 @@ En 2018 le taux de consommation progresse significativement pour les AE (20 poin
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION JUSTICE 33 -->
 
 ###### 1.3.3.1 L’investissement immobilier
 
@@ -703,7 +671,6 @@ Pour la justice judiciaire, les crédits immobiliers ont permis de finaliser la 
 Pour la protection judiciaire de la jeunesse, dont la gestion de l’immobilier a été reprise par le secrétariat général, la consommation des CP est relativement stable (passant de 5,55 M€ à 5,87 M€), en revanche celle des AE est en progression (74 %) du fait de nouveaux projets
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### 1.3.3.1.2 Les contrats de partenariats publics - privés
 
@@ -730,7 +697,6 @@ La revue des dépenses des PPP pénitentiaires20 comprenait un certain nombre de
 [^19]: 19 RPT de la Cour « la politique immobilière du ministère de la justice : mettre fin à la fuite en avant » décembre 2017 20 « Revue des dépenses » Annexe au PLF 2018
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION JUSTICE 35 -->
 
 La mission Justice continue d’effectuer sa programmation annuelle des dépenses de fonctionnement et de financement relatives aux partenariats public-privé en AE=CP, en vertu des prescriptions de la direction du budget21qui considère que cette comptabilisation est pertinente.
 
@@ -741,7 +707,6 @@ Projet de recommandation n°2 (Direction des services judiciaires et direction d
 [^21]: 21 Arrêté du 30 juin 2017 relatif aux règles de la comptabilité budgétaire de l’État pris en application de l’article 54 du décret no 2012-1246 du 7 novembre 2012 modifié relatif à la gestion budgétaire et comptable publique 22 Article 8 de la LOLF et article 159 du décret 2012-1246 du 7 novembre 2012 relatif à la gestion budgétaire et comptable publique
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 ###### 1.3.3.2 L’investissement informatique
 
@@ -760,7 +725,6 @@ Elle permet également de poursuivre le développement et le déploiement des ap
 [^23]: 23 Données Chorus 11/02/2019
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION JUSTICE 37 -->
 
 - Le SI GENESIS (gestion des personnes écrouées) qui connait également des évolutions (2,1 M€ de CP).
 
@@ -790,7 +754,6 @@ Les dépenses d’intervention constituent moins de 10% des dépenses de la miss
 Portée par le programme 101, 1’aide juridictionnelle recouvre l’ensemble des moyens permettant de favoriser la défense des justiciables aux ressources financières modestes. Cette action inclut également les aides à l’intervention de l’avocat (garde à vue, médiation, assistance aux détenus). Ces crédits sont versés aux caisses des règlements pécuniaires des avocats (CARPA) sur la base de leurs besoins en trésorerie (tableaux mensuels de suivi). L’aide juridictionnelle a fait l’objet d’un référé de la Cour en 201624.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 En LFI, les crédits affectés à l’aide juridictionnelle se sont élevés à 395,8 M€ en progression de 7%. Le montant des crédits consommés sur cette enveloppe s’élève à 388,7 M€, avec un taux de consommation de 98% et une progression de 13%. L’aide juridictionnelle est par ailleurs financée à 18% par des ressources extrabudgétaires (83 M€, un montant stable par rapport à 2017) issues d’une partie de la taxe spéciale sur les contrats d’assurance de protection juridique (45 M€) et des amendes acquittées par les auteurs de certaines infractions pénales.
 
@@ -801,7 +764,6 @@ Le taux de recouvrement des sommes avancées par l’État au titre de l’aide 
 [^24]: 24 Référé du 23 décembre 2016 « La gestion et financement de l’aide juridictionnelle et des aides à l’intervention de l’avocat ». 25 Données du ministère de la justice
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION JUSTICE 39 -->
 
 ###### 1.3.3.2 La justice des mineurs
 
@@ -822,7 +784,6 @@ Le programme 101 - Accès au droit et à la justice finance également le dispos
 [^26]: 26 Décret n° 2017-1072 du 24 mai 2017 relatif aux attributions du ministre d'Etat, garde des sceaux, ministre de la justice
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ###### 1.3.3.4 L’accès au droit et la médiation
 
@@ -841,7 +802,6 @@ Afin d’assurer une meilleure visibilité sur l’utilisation de ces crédits, 
 [^27]: 27 Rapport relatif au « développement de l’accès au droit et du réseau judiciaire de proximité » décembre 2016.
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION JUSTICE 41 -->
 
 Le RAP de 2017 dresse une synthèse de la consommation des crédits en 2017 (près de 158 M€ en AE et 167 M€ en CP (y compris reports)) affectés à des dépenses d’équipements et d’investissements, à des mesures de prévention et de prise en charge des victimes, des mesures indemnitaires et au recrutement de plus de 1 550 emplois supplémentaires. Un focus particulier sur les actions entreprises est réalisé pour chaque programme, cette description étant assez peu détaillée.
 
@@ -858,7 +818,6 @@ La mise en œuvre de la recommandation est donc jugée incomplète. Cependant, d
 Le montant des reports entrants sur l’exercice s’élève à 10,9 M€ dont plus de la moitié sur fonds de concours. Il est en nette diminution par rapport aux montants des années précédentes et concerne principalement les programmes 166, 182 et 310. Compte-tenu de leur faible montant, les reports en CP (hors ressources non fiscales) n’ont que faiblement participé à la couverture des charges à payer (estimée à 429 M€).
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t194 pages=42 -->
 - **Titre** : Tableau n° 9 :  Évolution des reports de crédits (M€)
@@ -883,7 +842,6 @@ Les évolutions sont contrastées d’un programme à l’autre avec une baisse 
 [^28]: 28 Arrêtés du 4 et 13 mars 2019 portant report de crédits
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION JUSTICE 43 -->
 
 #### 1.4.2 La soutenabilité budgétaire à moyen terme
 
@@ -914,7 +872,6 @@ Pour l’administration pénitentiaire, la part représentée par les CP liés �
 [^29]: 29 Les restes à payer ont diminué de 113,4 M€ entre 2017 et 2018, en raison principalement de l’absence d’engagement nouveau au titre des marchés de gestion déléguée compensés par des opérations immobilières lancées en 2018.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Pour les services judiciaires, la part représentée par les CP liés à des engagements antérieurs représente 18,5% des CP 2018 et 1,04 Md€ de CP devront être ouverts au-delà de 2021, ce qui grève d’autant les perspectives à moyen terme.
 
@@ -931,7 +888,6 @@ Cette forte prégnance des reports d’AE fragilise considérablement la gestion
 [^30]: 30 Cf. 1.3.3.1.2 Les contrats de partenariats publics privés
 
 <!-- p. 45 -->
-<!-- entete-page: MISSION JUSTICE 45 -->
 
 #### 1.4.3 Le respect de la norme de dépenses
 
@@ -955,7 +911,6 @@ En 2018, si la norme de dépenses n’a pas été respectée (écart de 40 M€)
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 # 2 POINTS D’ATTENTION PAR PROGRAMME
 
@@ -970,7 +925,6 @@ Le ministère de la justice évoque la difficulté à identifier les économies 
 Autre mesure de la « loi justice du XXIème siècle », 308 services d’accueil unique du justiciable (SAUJ) ont été mis en service à fin 2018 (sur 340), les trois quarts sous le pilotage des chefs de cour d’appel. Si en 2017, la mesure avait bénéficié de moyens en titre 3 et 5, les opérations de 2018 ont été financées à partir de l’enveloppe globale de titre 5 dédiée aux opérations déconcentrées.  En parallèle, le portail du Service d’accueil unique du justiciable (SAUJ) qui permet aux agents de renseigner le justiciable sur l’état d’avancement de leur procédure civile après une phase d’expérimentation a commencé à être déployé.
 
 <!-- p. 47 -->
-<!-- entete-page: MISSION JUSTICE 47 -->
 
 ### 2.2 Le mise en œuvre des mesures suite au mouvement de grève de janvier 2018 pour le programme 107 – Administration pénitentiaire
 
@@ -985,7 +939,6 @@ Les dépenses hors T2 ont permis l’acquisition d’équipements et de matérie
 Les conséquences du mouvement de grève ont été également une forte hausse des heures supplémentaires (+6 M€) liée à la sortie du mode dégradé. La mise en place de la prime de fidélisation a été repoussée en 2019 à la fois en raison d’un retard de mise en œuvre du dispositif et de la contrainte financière. Le budget 2019 intègre également d’autres dépenses (notamment des aménagements immobiliers spécifiques).
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ### 2.3 Les réformes d’organisation et de modernisation portées par le programme 310 – Conduite et pilotage de la politique de la justice
 
@@ -998,7 +951,6 @@ La transformation des plates-formes interrégionales du secrétariat général (
 Elle se traduit également par un nouveau mode de gouvernance avec la mise en place de feuilles de routes communiquées aux directeurs interrégionaux et de contrats de services locaux, déclinés à partir des contrats de service nationaux élaborés par le SG avec les réseaux du ministère de la justice. Ces contrats sont en cours de rédaction et devraient être mis en place en 2019.
 
 <!-- p. 49 -->
-<!-- entete-page: MISSION JUSTICE 49 -->
 
 Le programme 310 porte également le plan de transformation numérique (PTN) dont la définition initiale a été conçue au printemps 2017 et les travaux se sont poursuivis ensuite dans le cadre de plusieurs chantiers ministériels ou interministériels : chantiers de la justice et préparation de la LPJ (loi de programmation 2018-2022 et de réforme pour la justice), procédure pénale numérique avec le ministère de l’intérieur et le chantier transverse de transformation numérique d’Action publique 2022.
 
@@ -1011,7 +963,6 @@ Ce plan sur cinq ans s’articule en trois axes : l’adaptation du socle techni
 ###### La question de la capacité d’engagement de ces crédits reste un enjeu budgétaire fort pour le programme 310.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 # 3 AUTRES ELEMENTS EN VUE DE L’EVALUATION BUDGETAIRE D’ENSEMBLE
 
@@ -1038,7 +989,6 @@ Le coût de ces quatre mesures étant négligeable, il n’est pas estimé par l
 Aucun indicateur de performance n’est associé aux dépenses fiscales.
 
 <!-- p. 51 -->
-<!-- entete-page: MISSION JUSTICE 51 -->
 
 ### 3.2 Les opérateurs et les taxes affectées
 
@@ -1072,7 +1022,6 @@ L’année 2018 a également vu la préparation de changements d’organisation 
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Depuis 2015, les deux écoles bénéficient d’emplois supplémentaires dans le cadre de la lutte contre le terrorisme afin d’accompagner les recrutements d’élèves supplémentaires (+ 51 emplois pour l’ENM et + une trentaine pour l’ENAP).
 
@@ -1097,7 +1046,6 @@ Tous les opérateurs de la mission ne figurent pas dans les documents budgétair
 Par ailleurs, il est de nouveau constaté par la Cour que l’agence de gestion et de recouvrement des avoirs saisis et confisqués (AGRASC) n’est pas intégrée aux opérateurs de la mission malgré une recommandation en ce sens des NEB précédentes. Cette entité figure en effet dans le « jaune opérateurs » au titre de la somme des dix plus importantes rémunérations brutes totales. Même si elle ne reçoit pas de subvention pour charge de service public, la nature de ses missions, de son personnel, l’organisation de son activité en lien avec les juridictions et sa contribution au budget de la mission justice lui confèrent la nature d’opérateurs. L’AGRASC a fait l’objet d’un 31 Contrôle en cours de la Cour contrôle de la Cour en 2016 ayant donné lieu à un référé le 29 juin 2016, rappelant notamment pour la tutelle, la nécessité de définir une stratégie claire pour l’établissement et d’en renforcer le pilotage. Son intégration dans les documents budgétaires servirait cet objectif. Le ministère de la justice indique engager une réflexion sur cette question, dans le cadre du contrat d’objectifs de l’établissement qui devrait être signé en 2019. La recommandation d’intégrer l’AGRASC aux opérateurs de la mission est donc reconduite.
 
 <!-- p. 53 -->
-<!-- entete-page: MISSION JUSTICE 53 -->
 
 Pour 2018, la trésorerie non fléchée de l’AGRASC s’élève à 8 673 812€, grâce aux intérêts perçus sur les fonds déposés à la Caisse des dépôts et consignations et à la sous-exécution des dépenses de personnel, compte tenu notamment de décalage dans les dates de recrutements. L’agence a permis le financement des mesures de lutte contre la délinquance et la criminalité ainsi que les fonds de concours « stupéfiants », « protection des collaborateurs de justice et témoins » et « prévention de la prostitution », pour un montant prévu à hauteur de 3,1 M€, sur le P166. Le P310 a bénéficié quant à lui de 1,52 M€ qui se sont répartis entre la délégation aux affaires européennes et internationales, la direction des affaires criminelles et des grâces et le service des systèmes d'information et de communication.
 
@@ -1108,7 +1056,6 @@ En 2018, le plafond d’emploi a été porté de 34 à 35 ETPT, avec une consomm
 Projet de recommandation n°3 (Direction des services judiciaires) Faire figurer l’AGRASC parmi les opérateurs du ministère de la justice dans les documents budgétaires à destination du Parlement.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 ### 3.3 Les programmes d’investissements d’avenir
 
@@ -1121,7 +1068,6 @@ Le taux de consommation des AE est faible (25 %), celui des CP est meilleur. Ces
 La mission Justice, mission régalienne, n’a pas de fonds sans personnalité juridique, ni de dépenses extra budgétaires significatives par rapport au budget général (0,4% du budget). Les dépenses des opérateurs constituent par ailleurs une très faible part du budget général.   Les moyens affectés à cette politique publique sont donc bien quasi exclusivement ceux de son budget général. Leur évolution est importante depuis 2012 (17%) avec un rythme accru en 2016.
 
 <!-- p. 55 -->
-<!-- entete-page: MISSION JUSTICE 55 -->
 
 ###### Graphique n° 11 : Evolution des dépenses de la mission
 
@@ -1163,7 +1109,6 @@ La maitrise des délais constitue un enjeu important pour améliorer la qualité
 Les résultats prévisionnels pour 2018 confirment la dégradation continue des résultats depuis 2012. Cette dégradation est particulièrement préoccupante pour les TGI avec un allongement des délais de près de 70% en six ans. L’allongement des délais est également sensible (près de 30%) sur les conseils de Prud’hommes, les cours d’appel et les tribunaux de commerce. Les résultats sont très inférieurs aux prévisions volontaristes (baisse générale) affichées dans le PAP 2018.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 Ainsi, malgré les importants efforts budgétaires apportés aux moyens humains et matériels des juridictions, les délais ne parviennent pas encore à être maitrisés et ce alors que la hausse des nouvelles affaires semble se ralentir. Cet allongement du délai s’accompagne d’une hausse des stocks et de l’âge moyen des affaires en stock. Ces constats ont été relevés par la Cour dans l’enquête32 menée à la demande de l’Assemblée nationale sur l’approche méthodologique des coûts de la justice.
 
@@ -1186,7 +1131,6 @@ Ainsi, malgré les importants efforts budgétaires apportés aux moyens humains 
 [^32]: 32 « Approche méthodologique des coûts de la justice » Enquête sur la mesure de l’activité et l’allocation des moyens des juridictions judiciaires (Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale, décembre 2018)
 
 <!-- p. 57 -->
-<!-- entete-page: MISSION JUSTICE 57 -->
 
 ###### 3.5.1.2 Le taux d’occupation des places en maison d’arrêt
 
@@ -1210,7 +1154,6 @@ Cette analyse répond à la demande de l’assemblée nationale, conduite dans l
 Si le ministère de la Justice a développé des indicateurs permettant d’apprécier les délais de jugement et d’exécution des peines ainsi que les mesures alternatives et les actions d’insertion, la mesure de la récidive reste un sujet difficile.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ###### 3.5.2.1 Des indicateurs de suivi de la réponse pénale en juridictions mais pas d’indicateur de récidive
 
@@ -1225,7 +1168,6 @@ Le délai de traitements des délits concernant les mineurs n’est pas systéma
 [^33]: 33 Données du ministère de la justice
 
 <!-- p. 59 -->
-<!-- entete-page: MISSION JUSTICE 59 -->
 
 - Le taux d’alternative aux poursuites
 
@@ -1246,7 +1188,6 @@ Cet indicateur répond en partie à la recommandation de la Cour. Le taux de mis
 [^34]: 34 Données du PAP 2019
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 - Le délai moyen de transmission des décisions au casier judiciaire national
 
@@ -1263,7 +1204,6 @@ Concernant la justice des mineurs, si l’indicateur est bien intégré au PAP (
 [^35]: 35 Dans le cas de la réitération, l’infraction pénale n’est pas forcément de même nature que la ou les précédentes infractions
 
 <!-- p. 61 -->
-<!-- entete-page: MISSION JUSTICE 61 -->
 
 Au vu de ces éléments, la Cour estime que sa recommandation est mise en œuvre de façon très incomplète. Considérant que la récidive est un élément éclairant sur l’efficacité des peines et dans la perspective d’une refonte partielle annoncée de la maquette des indicateurs de performance pour l’exercice 2020, la Cour maintient sa recommandation en l’état. L’évolution des systèmes d’information métiers dans le sens d’une meilleure systématisation de l’agrégation des données est également une action à mener pour améliorer la performance d’ensemble.
 
@@ -1280,7 +1220,6 @@ Deuxième indicateur prioritaire de la mission, le taux relatif aux aménagement
 Ce taux se situe autour d’une moyenne de 21% depuis cinq ans, la prévision d’exécution pour 2018 reste stable à 21,5% malgré la volonté de l’administration pénitentiaire (matérialisée par un objectif 2018 de 24%) de favoriser la diversification des peines et d’encourager le placement à l’extérieur qui outre la meilleure individualisation de la mesure permet également de réduire la surpopulation carcérale.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 <!-- tableau id=p062-t235 pages=62 -->
 - **Titre** : Tableau n° 17 : Pourcentage de personnes placées sous écrou et condamnées bénéficiant d’un aménagement de peine ou d'une libération sous contrainte (en %)
@@ -1305,7 +1244,6 @@ Si le secrétariat général du ministère de la justice ainsi que les grandes d
 [^36]: 36 « Approche méthodologique des coûts de la justice : Enquête sur la mesure de l’activité et l’allocation des moyens des juridictions judiciaires » Communication à la commission des finances, de l’économie générale et du contrôle budgétaire de l’Assemblée nationale Décembre 2018
 
 <!-- p. 63 -->
-<!-- entete-page: MISSION JUSTICE 63 -->
 
 Ainsi les données statistiques utilisées pour piloter l’activité sont notamment :
 
@@ -1317,7 +1255,6 @@ Ainsi les données statistiques utilisées pour piloter l’activité sont notam
 Les indicateurs de performance sont susceptibles d’évoluer l’année prochaine, une réflexion étant engagée pour adapter la maquette ainsi que les cibles aux objectifs fixés dans la loi de programmation et de réforme pour la justice.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 #### Annexe n° 1 : Liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 

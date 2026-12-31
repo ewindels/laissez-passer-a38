@@ -59,7 +59,6 @@ Alors que le Gouvernement entend, d’une part, apporter les premiers gages d’
 1/3
 
 <!-- p. 2 -->
-<!-- entete-page: ART. 14 N° I-CF2105 -->
 
 D’après les données produites par le WWF, une telle évolution emportera des co-bénéfices à la fois pour les constructeurs et le budget de l’État : elle favorisera la compétitivité prix des constructeurs français et génèrera, pour l’État, près de 2 milliards de recettes fiscales au titre de l’année 2024.
 
@@ -84,7 +83,6 @@ Si certains modèles français seraient aussi concernés par la taxe — tels qu
 2/3
 
 <!-- p. 3 -->
-<!-- entete-page: ART. 14 N° I-CF2105 -->
 
 - La Peugeot 2008 II (le SUV le plus vendu en France et la 3ème voiture la plus vendue en France, toute gamme confondue) ne paierait aucun malus au titre du poids, quel que soit le modèle.
 

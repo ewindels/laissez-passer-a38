@@ -1079,7 +1079,6 @@ En 2007, la majorité des régimes sont équilibrés qu’ils bénéficient ou n
 # PARTIE II « OBJECTIFS / RÉSULTATS »
 
 <!-- p. 50 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Assurer un niveau de vie adapté aux retraités. Indicateur n°1-1 : Comparaison entre ressources des retraités et des actifs occupés.
 
@@ -1105,7 +1104,6 @@ Le ratio montre qu’en 2006, le montant médian des pensions perçues par un «
 Les revenus d’activité et les pensions, tous régimes confondus, sont évalués nets des prélèvements sociaux, mais bruts des impôts. Cet indicateur présente l’avantage de ne pas reposer sur des situations nécessairement arbitraires comme c’est le cas lors d’études par cas-types. Il rapporte des pensions et des revenus d’activité perçus à la même date par des générations distinctes, et non des pensions et des revenus d’activité perçues par la même génération à des dates distinctes, ce qui avantage relativement les générations actives qui bénéficient des gains de productivité enregistrés au cours de cette période. Compte tenu de sa source, cet indicateur est fourni avec retard : les données relatives à l’année n ne sont pas disponibles avant l’automne de l’année N+ 2 (pour le projet de LFSS de l’année N+ 3).
 
 <!-- p. 52 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Assurer un niveau de vie adapté aux retraités. Indicateur n°1-1 : Comparaison entre ressources des retraités et des actifs.
 
@@ -1131,7 +1129,6 @@ Dans une acception purement monétaire, le rapport des niveaux de vie relatifs e
 Précisions méthodologiques : l’indicateur est calculé à partir des données de l’enquête Revenus fiscaux élaborées par l’INSEE, la DGFiP, la CNAF, la CNAV et la CCMSA. Le champ retenu est celui des personnes vivant dans des ménages dont le revenu est non nul et dont la personne de référence n’est pas étudiante. Jusqu’aux revenus 2005, les données reposaient exclusivement sur la source fiscale, ce qui soulevait des difficultés quant à la précision des estimations des pensions, des revenus sociaux et des revenus du patrimoine. A titre d’exemple, les pensions étaient estimées à l’aide du poste « pensions » de la déclaration de revenus, ce qui ne permettait pas de distinguer entre pensions de droit direct ou dérivé. Les revenus sociaux non déclarables – minima sociaux, prestations familiales et de logement… - n’étaient pas disponibles, et devaient être imputés sur barème ou à l’aide de méthodes économétriques. Enfin, les revenus du patrimoine ne tenaient pas compte des revenus soumis à prélèvement libératoire ni des revenus financiers défiscalisés. La nouvelle série d’enquêtes réalisée à compter des revenus 2006 apporte à cet égard des améliorations sensibles, d’une part en appariant les données relatives aux pensions et aux allocations versées par la CNAF, la CNAV et la CCMSA aux données fiscales, d’autre part en proposant une estimation plus complète des revenus du patrimoine par imputation à partir des informations contenues dans l’enquête « Patrimoine » réalisée par l’INSEE en 2004. Toutefois, les « loyers fictifs » liés à la détention d’un logement restent non pris en compte. Afin de faciliter le lien entre l’ancienne et la nouvelle série d’enquêtes, une estimation pour 2005 avec les nouvelles méthodes a été réalisée. Il est probable que ces changements méthodologiques conduisent à améliorer la situation relative des retraités en termes de niveau de vie, du fait de l’importance relative des revenus du patrimoine au sein de ce groupe. Par ailleurs, l’appariement des données fiscales et de celles des régimes sociaux a eu pour effet de faire entrer dans l’échantillon de l’enquête des ménages relativement plus pauvres.
 
 <!-- p. 54 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Assurer un niveau de vie adapté aux retraités. Indicateur n°1-2 : Taux de remplacement net pour une carrière entière au SMIC.
 
@@ -1154,7 +1151,6 @@ Ces cas-types montrent que l’objectif serait atteint en 2008 pour les assurés
 Précisions méthodologiques : tous les montants sous-jacents sont en euros courants. Les taux de remplacement atteints en 2008 sont sensibles à l’hypothèse de revalorisation des pensions au 1er janvier 2008 ; ils sont légèrement différents de ceux publiés dans le quatrième rapport du COR, ces derniers étant fondés sur des montants en euros constants.
 
 <!-- p. 56 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Assurer un niveau de vie adapté aux retraités. Indicateur n°1-3 : Evolution des prix et revalorisation des pensions.
 
@@ -1175,7 +1171,6 @@ Finalité : tous les retraités doivent pouvoir bénéficier d’une garantie du
 Une pension du régime général liquidée en 1993 a bénéficié de légers gains de pouvoir d’achat jusqu’en 2007, dont le cumul s’élève à +2,3 %. En revanche, une retraite de la fonction publique liquidée la même année a bénéficié de revalorisations cumulées jusqu’en 2007 inférieures de 1,7 % à l’évolution des prix. La tendance a été identique pour une pension versée par l’ARRCO, mais a été encore plus défavorable pour une pension versée par l’AGIRC - le régime de retraite complémentaire des cadres -, qui a accumulé une perte de pouvoir d’achat de 5,8 % entre 1993 et 2007. Le tableau ci-dessus montre toutefois que la garantie du pouvoir d’achat prévue par l’article 27 de la loi du 21 août 2003 a été effective dans le régime général et de la fonction publique entre 2003 et 2007, et qu’au surplus un gain cumulé de pouvoir d’achat des pensions liquidées a pu être enregistré au cours de cette période : +0,7 % dans le régime général, et + 0,5 % dans la fonction publique. La situation a été identique dans les deux régimes de retraite complémentaire des salariés. Pour l’année 2008, les hypothèses d’inflation disponibles à la fin 2007 s’établissant à + 1,6 %, une revalorisation de +1,1 % est intervenue au 1er janvier, compte tenu d’une correction négative de -0,5 % au titre de 2007. Cependant, en conséquence du renchérissement des prix de l’énergie et des matières premières, l’évolution effective des prix pour l’année 2008 sera plus importante que prévu. Conscient du décalage entre inflation prévue et réalisée, le Gouvernement a décidé une revalorisation exceptionnelle de + 0,8 % des pensions au 1er septembre 2008, sans attendre 2009. Par ailleurs, afin de disposer de chiffres plus fiables, il est envisagé de revaloriser désormais les pensions le 1er avril de chaque année, comme dans les régimes complémentaires. Construction de l’indicateur : les indices sont construits à partir des revalorisations annuelles des pensions et des IPC mensuels hors tabac publiés par l’INSEE (champ métropole + DOM). Aux termes de la loi du 21 août 2003, le coefficient de revalorisation des pensions du régime général, des régimes alignés et de la Fonction publique est égal à l’évolution prévisionnelle des prix hors tabac pour l’année N prévue dans le rapport économique, social et financier annexé au projet de loi de finances pour N, corrigé, le cas échéant, de la révision de la prévision d’inflation pour l’année N-1. C’est la loi du 22 juillet 1993 qui avait introduit ce mode d’indexation pour le régime général et les régimes alignés, pour une durée de cinq ans. Entre 1999 et 2003, chaque loi de financement de la Sécurité sociale fixait une revalorisation des pensions en gardant la référence à ce mécanisme, mais sans nécessairement l’appliquer. Les pensions servies par les régimes complémentaires sont indexées selon un mécanisme semblable. Précisions méthodologiques : l’indicateur retenu permet d’approcher l’évolution du pouvoir d’achat des pensions à condition que le niveau des prélèvements pesant sur celles-ci – CSG, CRDS et, pour les régimes complémentaires, cotisation d’assurance maladie – reste stable.
 
 <!-- p. 58 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°1 : Assurer un niveau de vie adapté aux retraités. Indicateur n°1-4 : Ecart de niveau de pension de droit direct entre hommes et femmes.
 
@@ -1200,7 +1195,6 @@ En 2006, l’ensemble des avantages de retraite de droit direct perçu par une f
 Construction de l’indicateur : l’enquête annuelle sur les retraites réalisée annuellement par la Drees à partir des données collectées auprès des différents régimes de retraite (cf. précisions méthodologiques) permet de déterminer le montant moyen des pensions versées aux assurés selon leur genre, et d’en mesurer l’évolution. Précisions méthodologiques : l’enquête annuelle auprès des caisses de retraites repose sur des données recueillies auprès de onze régimes de base et cinq complémentaires. Cette enquête couvre la quasi-totalité du champ des retraités. Les données relatives à l’année n sont disponibles au 4ème trimestre de l’année n + 1 ; la distinction par genre l’est à partir de l’année 2004. Il est à noter que les montants présentés ici sont sensiblement inférieurs pour les hommes à ceux publiés par le COR dans son quatrième rapport. En effet, l’indicateur prend en compte ici l’ensemble des retraités et non les seuls retraités nés en France et âgés de 60 ans et plus. L’écart s’explique par le fait que les retraités d’une caisse française nés à l’étranger, qui sont majoritairement des hommes, ont des pensions moyennes nettement moins élevées du fait de carrières incomplètes effectuées en France.
 
 <!-- p. 60 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-1 : Proportion des relevés individuels de situation (RIS) envoyés aux assurés des générations ciblées par le droit à l’information.
 
@@ -1218,7 +1212,6 @@ Plus de six assurés sur sept d’un régime de retraite français se sont vu ad
 Précisions méthodologiques : le fait de retenir un indicateur sous forme de proportion permet de neutraliser, d’une année à l’autre, l’impact dû à la variabilité des effectifs des cohortes des populations éligibles à la mesure.
 
 <!-- p. 61 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-2 : Proportion des estimations indicatives globales de pension (EIG) envoyées aux assurés des générations ciblées par le droit à l’information.
 
@@ -1237,7 +1230,6 @@ Plus de trois assurés sur quatre d’un régime de retraite français se sont v
 Précisions méthodologiques : de même que pour l’indicateur n°2-1, le fait de se référer à une proportion permet de neutraliser, d’une année à l’autre, l’impact dû à la variabilité des effectifs des cohortes des populations éligibles à la mesure.
 
 <!-- p. 62 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-3 : Nombre de retraites anticipées « longues carrières ».
 
@@ -1273,7 +1265,6 @@ Il convient de noter que près de 20% des assurés qui partent actuellement en r
 Construction de l’indicateur : l’indicateur reprend les départs en retraite anticipée « longues carrières » tels que projetés par la CNAV pour le régime général dans le cadre des travaux de projection de court terme pour la Commission des comptes de la sécurité sociale. Il s’agit de données de flux de nouveaux bénéficiaires par date d’effet de la pension de retraite. Les effectifs relevant des autres régimes concernés par le dispositif sont également mentionnés. Précisions méthodologiques : champ CNAV, RSI, MSA, régimes de la fonction publique. S’agissant en particulier du régime général, les chiffres sur les effectifs de nouveaux bénéficiaires de retraites anticipée « longues carrières » en fin d’années 2004, 2005, 2006 et 2007 sont issus du Système national des statistiques prestataires (SNSP). La donnée pour 2008 découle des prévisions menées pour la Commission des comptes de la sécurité sociale de septembre 2008.
 
 <!-- p. 64 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-4 : Part des pensions attribuées avec surcote et gain moyen procuré par la surcote.
 
@@ -1297,7 +1288,6 @@ Les premières années d’évolution de la part des pensions attribuées avec s
 Précisions méthodologiques : les données sont issues des statistiques de la CNAV, disponibles chaque année pour l’année N-1. La statistique porte sur les droits directs contributifs gérés par les caisses de métropole et des DOM. L’indicateur ne donne qu’une description imparfaite de l’impact de la réforme, puisqu’il n’est pas possible de distinguer les « effets d’aubaine » (personnes qui auraient de toute manière prolongé leur activité même en l’absence de surcote) des effets propres à la réforme.
 
 <!-- p. 66 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-5 : Part des pensions attribuées avec décote au régime général.
 
@@ -1334,7 +1324,6 @@ Construction de l’indicateur : l’indicateur retenu donne la répartition du 
 Précisions méthodologiques : champ CNAV – métropole. Pour les années 2003 à 2007, il s’agit de taux mesurés l’année d’attribution de la pension, qui peut être différente de celle de la date d’effet. Les données sont issues des statistiques de la CNAV, disponibles chaque année pour l’année N-1.
 
 <!-- p. 68 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-6 : Durée moyenne tous régimes validée lors du départ en retraite par les affiliés de la CNAV, par genre.
 
@@ -1365,7 +1354,6 @@ Les valeurs marquées d’un astérisque ne sont pas inscrites dans la loi du 21
 Précisions méthodologiques : champ CNAV – métropole et DOM. Il s’agit de la durée moyenne tous régimes non limitée des assurés (droit commun et retraites anticipées), dont la pension de droit direct contributif prend effet au cours de l’année considérée. Les durées moyennes sont issues des projections réalisées pour la Commission des comptes de la Sécurité sociale de septembre 2008. Elles sont observées en 2004, 2005 et 2006, partiellement projetées en 2007 et projetées pour 2008.
 
 <!-- p. 70 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-7 : Nombre de bénéficiaires de la mesure de retraite progressive.
 
@@ -1382,7 +1370,6 @@ Précision sur le dispositif : la retraite progressive permet aux salariés âg�
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-8 : Nombre d’assurés du régime général cumulant le bénéfice d’une pension de retraite avec un emploi. Finalité : la possibilité pour un assuré de pouvoir cumuler des revenus d’activité avec une pension liquidée constitue une autre modalité permettant le maintien en emploi des travailleurs âgés. Les règles présidant au cumul emploi-retraite après 60 ans ont été assouplies au 1er janvier 2007, et le document d’orientation sur les retraites remis par le Gouvernement aux partenaires sociaux le 28 avril 2008 comporte la proposition d’en libéraliser l’accès dès lors que l’assuré totaliserait la durée d’assurance requise pour obtenir une retraite à taux plein au régime général. Construction de l’indicateur : dans la mesure où il n’existe pas de limitation du cumul emploi-retraite pour les personnes ayant liquidé leur pension avant 60 ans – à l’exception, à partir du 1er janvier 2005, des personnes ayant bénéficié du dispositif de retraite anticipée (cf. indicateur 2.3) -, et où les règles de cumul sont très différentes selon les régimes de retraite de base, il n’est de fait possible de dénombrer les personnes qui cumulent le bénéfice d’une pension de retraite avec un emploi que dans les cas des assurés du régime général. Résultats : le tableau suivant donne le nombre de personnes occupant un emploi en 2006 et ayant liquidé leur pension de retraite de base au régime général avant le 31 décembre 2005, par année d’effet de la pension.
 
@@ -1401,7 +1388,6 @@ Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de d�
 Précisions sur les règles de cumul emploi-retraite : Les dispositions en vigueur jusqu’en 2008 stipulent que les assurés du régime général peuvent cumuler le bénéfice de leur pension de retraite avec la perception de revenus d’activité, sous une double condition de rupture du lien avec le dernier employeur avant la liquidation de la pension, et de plafond de ressources totales (revenus d’activité + pensions). Un assuré ne peut reprendre une activité dans la dernière entreprise qui l’employait avant son départ en retraite qu’à l’issue d’une durée minimale de six mois après la liquidation de la retraite. Les ressources totales dont il dispose au titre de ses pensions de base et complémentaires et de ses revenus d’activité ne peut excéder la moyenne de ses salaires bruts mensuels soumis à la CSG au cours de ses trois derniers mois d’activité, ou, si elle lui est inférieure, un plafond égal au Smic jusqu’au 31 décembre 2006 et à 1,6 Smic à partir du 1er janvier 2007. Lorsque l’assuré reprend une activité chez son dernier employeur moins de six mois après avoir liquidé sa pension, ou lorsque ses ressources totales excèdent l’une ou l’autre de ces limites, le versement de la pension du régime général est suspendu. Les régimes de retraite complémentaire appliquent des règles légèrement différentes, tout en veillant à une bonne coordination avec le régime général, conformément aux orientations de la réforme des retraites de 2003. Le projet de loi de financement de la sécurité sociale pour 2009 prévoit la libéralisation du cumul emploi retraite, sans aucune restriction autre que celle d'avoir liquidé toutes ses pensions des régimes obligatoires de retraite, et ce pour tous les retraités à partir de 60 ans s'ils ont cotisé la durée nécessaire pour bénéficier d'une retraite à taux plein ou, à défaut, à partir de 65 ans. Les règles de cumul emploi retraite actuellement en vigueur pour chaque régime seront maintenues pour les assurés ne respectant pas ces conditions Précisions méthodologiques : les données présentées au tableau ci-dessus sont tirés d’une étude réalisée en 2007 par la Caisse nationale d’assurance vieillesse (CNAV), portant sur les assurés du régime général ayant liquidé leur pension avant 2006, et qui occupaient un emploi en 2006. Il convient de noter que, si le cumul d’une pension du régime général avec des revenus d’activité n’est en principe possible qu’à partir de 60 ans, la création de la retraite anticipée en 2004 a pu engendrer des cas de cumul avant 60 ans au cours de cette année, le décret adaptant le dispositif du cumul emploi-retraite n’étant entré en vigueur que pour les pensions à effet du 1er janvier 2005.
 
 <!-- p. 74 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°2 : Offrir une plus grande liberté de choix quant à l’âge de départ en retraite. Indicateur n°2-9 : Nombre de rachats de trimestres pour la retraite.
 
@@ -1420,7 +1406,6 @@ Finalité : parmi les modalités nouvelles introduites par la loi portant réfor
 En 2007, 7 623 versements pour la retraite ont été notifiés par les assurés du régime général – en forte hausse par rapport aux années précédentes –, soit 17 801 depuis l’origine de la mesure. C’est là l’effet de la pleine application des textes parus en juillet 2006 fixant le barème pour 2006 des versements au titre des rachats de trimestres. Au-delà des différences de barème, les évolutions du montant moyen versé s’expliquent par les variations du nombre moyen de trimestres rachetés. Il est à noter que près de 15% des assurés déclarent racheter des trimestres en vue d’un départ en retraite anticipée. La loi de financement de la Sécurité sociale pour 2007 a prévu un barème spécifique qui leur est applicable, établi dans le respect du principe de neutralité actuarielle. Le projet de loi de financement de la sécurité sociale supprime la possibilité d’accéder à la retraite anticipée en rachetant des trimestres, considérant qu’ils ne correspondent pas à des périodes validées au titre d’une activité professionnelle effective. Construction de l’indicateur : le nombre de versements pour la retraite comprend les versements soldés ou en cours de paiement ; les montants versés correspondent au total des sommes dues (versements effectués et sommes restant à verser). Précisions méthodologiques : le barème appliqué lors du calcul du montant du rachat dépend de la date de la demande d’évaluation. Ainsi, une partie des versements effectués une année donnée font référence aux barèmes des années précédentes.
 
 <!-- p. 76 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°3 : Garantir la solidarité entre retraités
 
@@ -1451,7 +1436,6 @@ Précisions méthodologiques : l’indicateur est calculé à partir des donnée
 Jusqu’aux revenus 2005, les données reposaient exclusivement sur la source fiscale, ce qui soulevait des difficultés quant à la précision des estimations des pensions, des revenus sociaux et des revenus du patrimoine. A titre d’exemple, les pensions étaient estimées à l’aide du poste « pensions » de la déclaration de revenus, ce qui ne permettait pas de distinguer entre pensions de droit direct ou dérivé. Les revenus sociaux non déclarables – minima sociaux, prestations familiales et de logement… - n’étaient pas disponibles, et devaient être imputés sur barème ou à l’aide de méthodes économétriques. Enfin, les revenus du patrimoine ne tenaient pas compte des revenus soumis à prélèvement libératoire ni des revenus financiers défiscalisés La nouvelle série d’enquêtes réalisée à compter des revenus 2006 apporte à cet égard des améliorations sensibles, d’une part en appariant les données relatives aux pensions et aux allocations versées par la CNAF, la CNAV et la CCMSA aux données fiscales, d’autre part en proposant une estimation plus complète des revenus du patrimoine par imputation à partir des informations contenues dans l’enquête « Patrimoine » réalisée par l’INSEE en 2004. Afin de faciliter le lien entre l’ancienne et la nouvelle série d’enquêtes, une estimation pour 2005 avec les nouvelles méthodes a été réalisée.
 
 <!-- p. 78 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°3 : Garantir la solidarité entre retraités
 
@@ -1483,7 +1467,6 @@ Même si l’âge moyen des allocataires a tendance à baisser de 2005 à 2006 (
 Construction de l’indicateur : le nombre de bénéficiaires de l’allocation supplémentaire du minimum vieillesse est estimé chaque année par la Direction de la recherche, des études, de l’évaluation et des statistiques (DREES) en collaboration avec la Caisse des dépôts et consignations, la CNAMTS et le Fonds de solidarité vieillesse. Alors que les effectifs totaux sont connus pour la France entière, la ventilation de ces effectifs par sexe est estimée grâce à une enquête annuelle de la DREES effectuée en collaboration avec les principaux organismes prestataires de l’allocation sur le champ de la France métropolitaine. Les effectifs par sexe présentés ci-après constituent donc une estimation réalisée en appliquant aux effectifs totaux (France métropolitaine + DOM) la structure par sexe observée en France métropolitaine. Pour l’année 2006, la proportion des titulaires de l’allocation supplémentaire du minimum vieillesse parmi les 60 ans et plus est estimée par la DREES sur le champ de la France métropolitaine en rapportant les effectifs de titulaires de l’allocation au 31 décembre 2005 aux effectifs de la population âgée de 60 ans ou plus projetée par l’INSEE au 1er janvier 2006. Précisions méthodologiques : source DREES L’allocation supplémentaire du minimum vieillesse – bénéficiaires au 31 décembre 2006 n°121, avril 2008 et numéros précédents. Effectifs France entière, arrondis au millier près. Les effectifs présentés portent sur les régimes suivants : CNAVTS, Mutualité sociale agricole (exploitants et salariés agricoles), Caisse des Dépôts et Consignations (Service de l’allocation spéciale vieillesse, FSPOEIE pour les ouvriers de l’État, CNRACL pour les personnels fonctionnaires des collectivité locales et des hôpitaux), ORGANIC (commerçants), CANCAVA (artisans), ENIM (marins), CAVIMAC (cultes), SNCF et CANSSM (mines) et sur les fonctionnaires de l’État et les autres régimes spéciaux (RATP, EDF/GDF, SEITA, CRPCEN, CCIP…).
 
 <!-- p. 80 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°3 : Garantir la solidarité entre retraités
 
@@ -1510,7 +1493,6 @@ Il est à noter que le fait de bénéficier du minimum contributif au titre d’
 Dans le cadre du « rendez-vous » de 2008, le Gouvernement a proposé la reconduction de la garantie d’une pension minimale égale à 85 % du SMIC pour une carrière complète à plein temps, et souhaité trouver avec les partenaires sociaux le moyen d’atteindre cet objectif de la façon la plus efficiente, le minimum contributif avec ses règles actuelles n’étant pas forcément l’outil le plus approprié pour y parvenir, comme l’a souligné le COR. Par souci de clarté, il serait souhaitable de définir les responsabilités respectives des régimes de base et des régimes complémentaires dans le respect de cet objectif. Comme l’ont montré les travaux du COR et le rapport de la Cour des comptes de septembre 2008, le minimum contributif doit en effet être recentré pour bénéficier réellement aux assurés ayant une petite retraite malgré une durée de cotisation significative. La mesure proposée dans le projet de loi de financement de la sécurité sociale en matière de revalorisation du minimum contributif va dans ce sens . Construction de l’indicateur : l’indicateur consiste à rapporter le nombre de pensions nouvellement liquidées par la CNAV qui sont portées au niveau du minimum contributif au flux total des nouvelles pensions (droits contributifs directs) de l’année. Ces deux grandeurs sont estimées en projection à l’aide du modèle PRISME de la CNAV, en cohérence avec le cadrage quadriennal associé au PLFSS. Les pensions au minimum sont ainsi exprimées en date d’effet sur toute la période, en étant observées jusqu’en 2006 et une partie de 2007 et projetées pour le reste. Précisions méthodologiques : champ CNAV uniquement – métropole et DOM. En projection, excepté les revalorisations programmées des périodes cotisées du minimum contributif, il est fait l’hypothèse que les pensions sont indexées sur les prix, conformément à la loi.
 
 <!-- p. 82 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°4 : Accroître l’emploi des salariés âgés Indicateur n°4-1 : Taux d’emploi des 55-64 ans.
 
@@ -1567,7 +1549,6 @@ Cependant, en raison d’un important effet de structure démographique, l’év
 Ainsi, en 2007, corrigé des effets démographiques, le taux d’emploi des seniors a augmenté plus rapidement que les années précédentes (+1,0 point). Cette évolution est homogène entre hommes et femmes. Cependant, sur l’ensemble de la période 2003-2007, le taux d’emploi des femmes âgées de 55 à 64 ans a plus fortement progressé (+ 3,4 points) que celui des hommes du même âge (+ 1,2 point) en raison, d’une part, de l’augmentation continue de la participation des femmes à l’activité économique et, d’autre part, de la part très minoritaire de femmes parmi les bénéficiaires de la retraite anticipée. Les différentes mesures prévues dans le projet de loi de financement de la sécurité sociale pour 2009 ont pour objectif d’amplifier les tendances à l’amélioration du taux d’emploi des 55-64 ans observées sur la période récente. Elles feront l’objet d’un point d’étape en 2010. Précisions méthodologiques : Le taux d’emploi d’une classe d’âge est le nombre de personnes en emploi rapporté à la population totale de la classe d’âge. Le taux d’emploi « sous-jacent » vise à corriger des fluctuations d’effectifs des différents âges qui composent cette classe d’âge, et à cette fin il est égal à la moyenne arithmétique des taux par âge détaillé. En ne pondérant pas par la taille des différentes cohortes, on neutralise ainsi les effets de composition démographique particulièrement importants, comme avec l’arrivée depuis 1996 des cohortes du baby-boom dans la tranche d’âge des 50 ans et plus qui a provoqué une élévation du taux d’emploi brut, sous l’effet de l’augmentation du poids des 55-59 ans, dont le taux d’emploi est plus élevé, dans l’ensemble de la classe 55-64 ans. Les données proviennent des enquêtes « Emploi » réalisées en continu par l’INSEE, et portent sur l’ensemble de la population active occupée, salariée et non salariée, dans les secteurs privé et public.
 
 <!-- p. 84 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°4 : Accroître l’emploi des salariés âgés Indicateur n°4-2 : Age effectif moyen à la cessation d’activité.
 
@@ -1599,7 +1580,6 @@ L’indicateur diffusé par Eurostat renseigne sur l'âge moyen auquel les perso
 Le taux d'activité représente la population active (population en emploi et au chômage) en pourcentage de la population totale pour un âge donné. Il est dérivé de l'enquête communautaire sur les forces de travail (EFT), qui couvre l'ensemble de la population vivant dans des ménages privés. Les définitions utilisées se fondent sur les recommandations de l'Organisation internationale du travail (OIT).
 
 <!-- p. 86 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°4 : Accroître l’emploi des salariés âgés
 
@@ -1752,7 +1732,6 @@ Précisions sur la dispense de recherche d’emploi : la loi prévoit une obliga
 Sous l’effet de l’amélioration du marché du travail et les effets de la réforme des filières intervenue en 2003, le nombre de chômeurs indemnisés de plus de 55 ans se replie nettement en 2006 après avoir continûment augmenté de 2003 à 2005. Le nombre de dispensés de recherche d’emploi indemnisés diminue depuis 2005. Cette baisse s’accentue nettement en 2007. Globalement, par rapport à l’effectif total de la classe d’âge des 55-64 ans, la proportion de DRE tend aussi à diminuer : 5,5% en 2006 contre 5,7% en 2005. Cette évolution n’est pas due à un effet démographique, mais à la baisse de la part des chômeurs indemnisés parmi les personnes âgées de plus de 55 ans. La part des personnes dispensées de recherche d’emploi (DRE) parmi les chômeurs indemnisés de 55 ans et plus, stable de 2003 à 2005, augmente en 2006 et passe de 73 % à 77 %. Cette augmentation traduit la nette hausse de la part des DRE parmi les bénéficiaires du régime de solidarité, qui passe de 92 % à 96 %. Face à ces évolutions, le Parlement a adopté en juillet 2008 une disposition qui élève progressivement l’âge à partir duquel un demandeur d’emploi peut être dispensé de recherche d’emploi, cette possibilité de dispense devant être supprimée au 1er janvier 2012, sous réserve des conclusions d’un rapport transmis au Parlement avant le 30 juin 2011, évaluant l’impact des relèvements du seuil d’âge. Construction de l’indicateur : l’indicateur vise à suivre le nombre de personnes âgées de 55 ans ou plus indemnisées par le régime d’assurance chômage (RAC) ou par le régime de solidarité (SOL), et le nombre de dispensés de recherche d’emploi indemnisés au 31 décembre de chaque année. Les allocations du régime de solidarité sont l’allocation spécifique de solidarité (ASS) et l’allocation équivalent retraite (AER). Précisions méthodologiques sur l’indicateur retenu : Source : Fichier national des allocataires des ASSEDIC ; champ France métropolitaine, données brutes arrondies ; les données relatives à l’année 2006 sont provisoires. La dispense de recherche d’emploi peut en principe être prononcée dès 50 ans. C’est pourquoi le tableau ci-dessus compare l’évolution du nombre de chômeurs dispensés de recherche d’emploi au nombre de demandeurs d’emploi indemnisés âgés de 50 ans et plus. Cependant, le nombre de dispensés de recherche d’emploi âgés de 50 à 54 ans est très faible : moins de 2000 sur 383 000 dispensés de recherche d’emploi en 2007. En conséquence, le commentaire porte exclusivement sur l’évolution des demandeurs d’emploi indemnisés ou dispensés de recherche d’emploi âgés de 55 ans et plus.
 
 <!-- p. 94 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°5 : Garantir la viabilité financière des régimes de retraite Indicateur n°5-1 : Taux d’adéquation des dépenses avec les recettes…
 
@@ -1789,7 +1768,6 @@ Toutefois, cette importante extension de champ ne se traduit pas par un accroiss
 Précisions méthodologiques : milliards d’euros courants. Les charges et produits présentés ici sont cohérents avec la définition retenue pour la LFSS : il s’agit de grandeurs nettes. Ainsi, les charges nettes sont diminuées des reprises de provisions sur prestations et n’intègrent pas les dotations sur provisions et ANV sur actifs circulants. Les produits nets ne prennent pas en compte les reprises de provisions sur prestations et sont diminués des dotations aux provisions et ANV sur actifs circulants.
 
 <!-- p. 96 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 Objectif n°5 : Garantir la viabilité financière des régimes de retraite Indicateur n°5-2 : Ratio de durée d’activité sur durée moyenne de retraite.
 
@@ -1819,7 +1797,6 @@ Au-delà de cette période, l’évolution de la durée d’assurance sera condi
 Précisions méthodologiques : données de source INSEE, La situation démographique en 1999 (et numéros suivants relatifs aux années 2000 à 2005) pour les valeurs de l’espérance de vie à 60 ans, tous sexes confondus, utilisées dans le calcul du ratio (champ métropole). Il convient de noter que l’espérance de vie qui sert de référence au titre de l’année n, publiée cinq ans auparavant (n - 5), porte sur une période triennale antérieure (n - 7 à n - 9). En effet, l’INSEE publie avec quasiment deux ans de décalage ces données ; celles-ci sont relatives à une triennale pour des raisons de lissage, qui permet de neutraliser l’effet d’évènements exceptionnels tels une épidémie de grippe ou une canicule.
 
 <!-- p. 98 -->
-<!-- entete-page: Programme « retraites » - Partie II « Objectifs / Résultats » -->
 
 ### Objectif n°5 : Garantir la viabilité financière des régimes de retraite
 

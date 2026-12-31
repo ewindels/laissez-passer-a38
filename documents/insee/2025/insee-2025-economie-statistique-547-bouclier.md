@@ -80,7 +80,6 @@ quotidiennes mensuelles annuelles Fréquences des données (moyennes) :
 Note : les lignes horizontales représentent les moyennes annuelles (noir) et mensuelles (gris clair). Source : ICE.
 
 <!-- p. 3 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 Entre décembre 2020 et décembre 2021, le prix à l’importation de l’énergie dans la zone euro a plus que doublé, entraînant une hausse de l’inflation dans les pays européens. L’inflation moyenne dans les pays de l’Union européenne s’est établie à 9,2 % en 2022, soit un triplement par rapport à l’année précédente. La France, avec un taux d’inflation de 5,9 %, fait figure d’exception, avec des taux d’inflation de 8,3 % en Espagne, 8,7 % en Allemagne et en Italie, 11,6 % aux Pays‑Bas et 13,2 % en Pologne.
 
@@ -141,7 +140,6 @@ Note : les lignes en pointillés correspondent aux moyennes annuelles. Sources�
 [^1]: 1 000
 
 <!-- p. 5 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 jusqu’à dix fois le prix avant crise en moyenne journalière) après être restés à des niveaux histo­ riquement bas en 2020 au milieu de la pandémie de Covid‑19. Alors que les économies redémar­ raient rapidement, en particulier en Asie, et que l’Europe connaissait un hiver froid, la tension sur la demande de gaz naturel a entraîné une première hausse importante des prix de gros. Cette crise de l’inflation énergétique n’a fait que s’aggraver en 2022 en raison de la seconde inva­ sion russe de l’Ukraine le 24 février 2022. Un embargo sur le gaz russe ayant été décrété par l’Union européenne, quoique très difficilement en raison de la forte dépendance de certains États membres, le coût des alternatives (principale­ ment le gaz liquéfié (GPL)) a augmenté d’autant plus. Sur le marché néerlandais spot pour le gaz naturel (Dutch TTF), point de référence pour les prix de gros en Europe du gaz comme de l’électricité, les prix intra‑journaliers ont atteint des sommets ponctuels au‑dessus de la barre des 1 000 euros/MWh.
 
@@ -210,7 +208,6 @@ Comme mentionné et mis en évidence par la figure III, les prix réglementés 
 ### Par ailleurs, nous notons que l’évaluation des coûts de ces mesures par le gouvernement a subi
 
 <!-- p. 7 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 ##### Figure IV – Évaluation des coûts de la mesure du bouclier tarifaire par exercice budgétaire
 
@@ -334,7 +331,6 @@ Ce modèle maximise l’utilité de chaque agent à la période t sous réserve
 différentes élasticités de substitution. La SAM est une base de données complète couvrant une économie nationale, qui enregistre l’ensemble des transactions entre les agents économiques pour une date donnée (Kehoe, 1996). Les prévi­ sions relatives à la population et à la croissance économique déterminent la disponibilité de la main‑d’œuvre et les gains de productivité tendanciels. Les élasticités définissent le degré de substitution entre les facteurs de production dans les fonctions de production. Dans une fonc­ tion Constant Elasticity of Substitution (CES), la substitution entre les facteurs de production peut suivre soit une fonction de production linéaire, soit une fonction de production à proportion fixe (c’est‑à‑dire Leontief), soit une fonction de production de Cobb‑Douglas. La fonction de production linéaire représente un processus de production dans lequel les facteurs de produc­ tion sont des substituts parfaits (par exemple, le travail peut être complètement remplacé par le capital). La fonction de production à proportion fixe reflète un processus de production dans lequel les facteurs de production sont requis dans des proportions fixes. Dans la fonction de production Cobb‑Douglas, les intrants peuvent être substitués, même si ce n’est pas parfaitement. ThreeME repose sur une fonction de production CES imbriquée (Reynès, 2019) pour décrire la substitution entre les facteurs de production. Cette fonction de produc­ tion CES, dite KLEM, combine quatre facteurs de production, le capital  (K), le travail  (L), l’énergie (E) et les matières (M ). Les facteurs de production peuvent être substitués les uns aux autres, les paramètres d’élasticité de substitu­ tion déterminant le niveau de substitution entre chacun d’entre eux. Chaque paire (c’est‑à‑dire
 
 <!-- p. 9 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 prise en compte de ce choc consiste à intégrer la hausse du Dutch TTF avec un coefficient de transmission de 50 %11. Afin de modéliser les prix à la consommation de l’énergie en France, une modification supplémentaire est apportée aux mécanismes de formation des prix à la consommation pour refléter la structure de régulation des prix mentionnée ci‑dessus. Toutes les autres équations conservent la spécification canonique du modèle ThreeME standard pour la France.
 
@@ -391,7 +387,6 @@ Le scénario de référence correspond ici à un monde sans aucune mesure d’at
 12.  Le TRVe déterminé par la CRE est défini pour les tarifs réglementés dits « de base », mais aussi pour les contrats Heures pleines / Heures creuses et plus récemment les contrats de l’offre « Tempo ». 13.  Soit le niveau de prix applicable au plus grand nombre des consomma­ teurs dans la classification interne à la CRE. 14.  La consommation d’électricité est fixée à un niveau de 414  TWh (contre 435 TWh en 2021) et celle de gaz à 431 TWh (contre 471 TWh en 2021).
 
 <!-- p. 11 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 ##### Figure VI – Aperçu de la calibration des prix énergétiques dans le modèle ThreeME
 
@@ -525,7 +520,6 @@ des prix de l’énergie. Cela nous indique que la politique permet en effet de 
 ### Pour compléter la lecture de ces résultats, la figure VII nous indique que le bouclier
 
 <!-- p. 13 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 tarifaire divise presque par deux la baisse de la consommation des ménages en 2023, et annule quasiment la perte d’activité en 2022 et 2023 engendrée par le choc des prix.
 
@@ -649,7 +643,6 @@ points de PIB
 Note : les montants en euros affichés sont calculés dans le cadre des simulations ThreeME et ne peuvent être directement comparés aux coûts réels. Source : simulations ThreeME.
 
 <!-- p. 15 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 pas à l’inflation. Ainsi, bien que l’inflation aggrave le déficit pendant la crise, la baisse des prix observée après celle‑ci exerce un effet favo­ rable sur la charge de la dette accumulée dans le calcul du solde primaire. Cependant, cet effet demeure transitoire. Par la suite, une nouvelle dégradation légère mais durable du déficit rapporté au PIB nominal est observée, attri­ buable à une relance économique insuffisante.
 
@@ -806,7 +799,6 @@ A – PIB B – Consommation des ménages
 Source : simulations ThreeME.
 
 <!-- p. 17 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 le gouvernement, sans ciblage retenu. Comme nous l’observons dans nos résultats, la consom­ mation des ménages est plus élevée lorsque le bouclier est en place. Le ciblage de la mesure permettrait d’éviter de subventionner la consom­ mation de ménages relativement insensibles aux variations des prix de l’énergie, tout en aidant des ménages à faibles revenus à sortir de la pauvreté énergétique, conformément aux conclusions de Chaton & Gouraud (2020). Afin de simuler une telle spécification dans ThreeME, il aurait fallu intégrer dans le modèle une distinction entre les ménages par classe selon leur niveau de revenu, ce que la version du modèle utilisée ici n’a pas permis. Des résultats similaires, sinon meilleurs, auraient sans doute pu être obtenus si les condi­ tions de ressources des ménages avaient pu être prises en compte.
 
@@ -841,7 +833,6 @@ Ce travail constitue une première approche de modélisation tirant partie d’u
 Il ressort de ce travail de simulation que le système de bouclier tarifaire a préservé l’activité économique avec, relativement à un scénario de référence sans bouclier tarifaire, un PIB plus élevé de 0,2 % en 2022 et de 0,4 % en 2023, pour un coût budgétaire relativement élevé estimé à 0,5 % du PIB nominal en 2022 et 0,7 % en 2023. Nous estimons un multiplicateur budgétaire sur les huit années suivant la mise en place de cette
 
 <!-- p. 19 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 ##### BIBLIOGRAPHIE
 
@@ -852,7 +843,6 @@ Ari, A., Arregui, N., Black, S., Celasun, O., Iakova, D., Mineshima, A., Mylonas
 Loulou, R., Remme, U., Kanudia, A., Lehtila, A. & Goldstein, G. (2005). Documentation for the TIMES model part II. Energy Technology Systems Analysis Programme. Malliet, P., Reynès, F., Landa, G., Hamdi‑Cherif, M. & Saussay, A. (2020). Assessing short‑term and long‑term economic and environmental effects of the COVID‑19 crisis in France. Environmental and Resource Economics, 76(4), 867–883. https://link.springer.com/article/10.1007/s10640‑020‑00488‑z Reynès, F. (2010). The Phillips curve as a more general model than the Wage Setting curve. OFCE, Working Paper 2010‑28. Reynès, F. (2019). The Cobb–Douglas function as a flexible function: A new perspective on homogeneous functions through the lens of output elasticities. Mathematical Social Sciences, 97, 11–17. https://doi.org/10.1016/j.mathsocsci.2018.10.002 Reynès, F., Callonnec, G., Saussay, A., Landa, G., Malliet, P., Gueret, A., Hu, J., Hamdi‑Cherif, M. & Gouëdard, H. (2021). ThreeME Version 3 Multi‑sector Macroeconomic Model for the Evaluation of Environmental and Energy Policy: A full description. February 2021. Sgaravatti, G., Tagliapietra, S., Trasi, C. & Zachmann, G. (2023). National policies to shield consumers from rising energy prices. Bruegel Datasets. https://www.bruegel.org/dataset/national‑policies‑shield‑consumers‑rising‑energy‑prices
 
 <!-- p. 21 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 ANNEXE 1_ ____________________________________________________________________________________________
 
@@ -1099,7 +1089,6 @@ L
 t n L t n ( ) = ( ) + + ( ) − − λ λ λ 1 1 2 1 3  (7)
 
 <!-- p. 23 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 ∆ ∆ ∆ ∆ log log log ) log L L L L t e L
 
@@ -1360,7 +1349,6 @@ TM
 n TM t où PYt
 
 <!-- p. 25 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 n sont respective­ ment les taux de marge réels et notionnels.
 
@@ -1638,7 +1626,6 @@ La calibration des paramètres retient les valeurs suivantes dans le cadre de ce
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: Les effets macroéconomiques associés au bouclier tarifaire : une évaluation conduite à l’aide du modèle multisectoriel ThreeME -->
 
 <!-- tableau id=p027-t085 pages=27 -->
 - **Titre** : Tableau A2‑2 – (suite)

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: MISSION PROVISIONS 1 -->
 
 ## ANALYSES DE L’EXECUTION DU BUDGET DE
 
@@ -35,7 +34,6 @@ errata: []
 #### MAI 2012
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION PROVISIONS 3 -->
 
 # Mission
 
@@ -46,7 +44,6 @@ errata: []
 ## Programme 552 – Dépenses accidentelles et imprévisibles
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION PROVISIONS 5 -->
 
 ## Sommaire
 
@@ -66,7 +63,6 @@ errata: []
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION PROVISIONS 7 -->
 
 # Synthèse
 
@@ -85,7 +81,6 @@ La mission Provisions regroupe les crédits des deux dotations suivantes :
 Depuis sa création en 2006, la mission a donné lieu à des usages inappropriés au regard des règles budgétaires. Cet état de fait a été facilité à la fois par la dénomination impropre de la mission et l’absence d’une doctrine d’emploi permettant une budgétisation cohérente et une exécution régulière de la mission. En 2011, hors décrets non publiés, aucune dépense n’a été financée sur la dotation pour dépenses accidentelles ou imprévisibles, signe d’une meilleure anticipation des besoins budgétaires des autres missions et de prise en compte du principe d’auto-assurance.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La notion de dépenses imprévisibles, ainsi que les conditions dans lesquelles la dotation peut être utilisée méritent toujours d’être précisées dans le cadre d’une réflexion d’ensemble sur les souplesses en matière de redéploiement de crédits prévues par la loi organique. Cette doctrine d’emploi permettra de mieux anticiper les besoins budgétaires de la mission.
 
@@ -104,7 +99,6 @@ La Cour formule deux principales recommandations au titre de l’exercice 2011 :
 - Préciser la doctrine d’emploi des différentes composantes de la mission à l’occasion de la prochaine loi de programmation des finances publiques.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION PROVISIONS 9 -->
 
 # Introduction
 
@@ -129,7 +123,6 @@ Lors de la discussion du projet de loi de finances initiale pour 2008, le minist
 [^1]: 1 Rapport en deuxième lecture n° 413 (2000-2001) de M. Alain Lambert, au nom de la commission des finances du Sénat, déposé le 26 juin 2001. 2 Le 1er décembre 2007.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Au-delà de la lettre de la LOLF, la seconde dotation paraît avoir été conçue pour couvrir le coût global des mesures générales non encore réparties ou même non encore décidées, mais au moins déjà prévues. Selon le rapporteur du Sénat, « il s’agit là de la provision salariale de la fonction publique, qui ne peut être répartie entre les programmes au moment du vote de la loi de finances en raison du non-achèvement des négociations salariales3».
 
@@ -152,7 +145,6 @@ En 2011, comme en 2010, aucune ouverture de crédits n’a été inscrite en LFI
 Des crédits n’ont été ouverts sur cette dotation qu’en 2008 et 2009 afin de financer les exonérations de cotisations sociales sur les heures 3 Rapport en première lecture n° 343 (2000-2001) de M. Alain Lambert, au nom de la commission des finances du Sénat.
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION PROVISIONS 11 -->
 
 supplémentaires de l’Etat prévues par l’article 1er de la loi n°2007-1123 du 21 août 2007 en faveur du travail, de l’emploi et du pouvoir d’achat et par le décret n° 2007-1430 du 4 octobre 2007.
 
@@ -169,7 +161,6 @@ Les consommations de crédits de la dotation pour dépenses accidentelles et imp
 La loi de finances rectificative du 2 novembre 2011 a constaté une baisse de 596,16 M€ des prélèvements sur les recettes de l’Etat au profit des collectivités territoriales en raison d’une nouvelle prévision du fonds de compensation pour la taxe sur la valeur ajoutée (FCTVA). A titre temporaire et afin de conserver cette marge de manœuvre budgétaire, ces crédits ont été inscrits sur la mission Provisions, en plus des 22,8 M€ de crédits non consommés par celle-ci. Ces crédits ont été annulés lors du 4ème collectif budgétaire.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 ##### Crédits ouverts et consommés depuis 2006 sur la dotation pour
 
@@ -201,7 +192,6 @@ La loi de finances rectificative du 2 novembre 2011 a constaté une baisse de 59
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION PROVISIONS 13 -->
 
 #### 2 - L’exécution
 
@@ -222,7 +212,6 @@ A l’exception de ces dépenses, la non consommation de la dotation pour dépen
 [^4]: 4 Article 56 : « Les décrets et arrêtés prévus par la présente loi organique sont publiés au Journal officiel. Il en est de même des rapports qui en présentent les motivations, sauf en ce qui concerne les sujets à caractère secret touchant à la défense nationale, à la sécurité intérieure ou extérieure de l'Etat ou aux affaires étrangères. »
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 ## II - L’EVOLUTION DE LA MISSION
 
@@ -243,7 +232,6 @@ Cette année encore, la mission Provisions a connu une baisse de 145 M€ en AE 
 [^5]: 5 Rapport sur les résultats et la gestion budgétaire de l’État pour l’exercice 2006, p. 135. 6 Rapport sur les résultats et la gestion budgétaire de l’État pour l’exercice 2007, p. 153.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION PROVISIONS 15 -->
 
 ##### La cour réitère sa recommandation que la doctrine d’emploi des différentes composantes de la mission soit précisée, notamment pour rationnaliser sa budgétisation.
 
@@ -278,7 +266,6 @@ Si le caractère imprévisible des catastrophes sanitaires ou climatiques permet
 [^7]: 7 Annexe à la loi n°2010-1645 du 28 décembre 2010 de programmation des finances publiques pour les années 2011à 2014
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 #### 2 - L’évolution de la dotation pour dépenses accidentelles ou imprévisibles
 
@@ -293,7 +280,6 @@ L’inscription de 300 M€ en AE correspond à l’anticipation de besoins simi
 Dans le même esprit et dans le cadre d’une réflexion sur la doctrine d’emploi de la mission Provisions, on pourrait envisager que celle-ci puisse servir de réserve provisionnelle d’AE susceptibles d’être engagées dès l’engagement juridique de l’Etat constaté, après répartition au profit des missions concernées. Serait ainsi assuré le lien entre comptabilité générale et comptabilité budgétaire en matière de comptabilité des engagements, sans risque de perte de maîtrise des AE en question par la direction du budget.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION PROVISIONS 17 -->
 
 La faiblesse des crédits alloués à la mission peut paraître un signe de bonne budgétisation et de prise en compte dans l’ensemble des programmes concernés du principe d’auto-assurance budgétaire. Néanmoins, le principe d’auto-assurance suppose que les programmes particulièrement concernés par les catastrophes naturelles ou sanitaires soient suffisamment budgétés. Les dépenses de location devront également gagner en prévisibilité afin d’anticiper les dépenses futures de chacun des ministères.
 
@@ -310,7 +296,6 @@ La Cour a recommandé que l’appellation “dotations” soit préférée, car 
 Il est donc proposé de substituer « crédits non répartis » à l’intitulé actuel.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 En effet, ces crédits ont pour caractéristique commune de ne pouvoir être répartis au moment de la préparation du projet de loi de finances :
 
@@ -335,7 +320,6 @@ En 2010, la Cour avait formulé les trois recommandations suivantes :
 − ne pas utiliser la dotation pour dépenses accidentelles et imprévisibles pour se soustraire à la procédure des décrets d’avance ;
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION PROVISIONS 19 -->
 
 − préciser la doctrine d’emploi des différentes composantes de la mission à l’occasion de la prochaine loi de programmation des finances publiques afin d’en améliorer sa budgétisation.
 

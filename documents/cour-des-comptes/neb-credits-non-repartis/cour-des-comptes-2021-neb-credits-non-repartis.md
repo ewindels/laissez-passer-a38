@@ -30,7 +30,6 @@ errata: []
 # 2021
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 1 -->
 
 ## Crédits non répartis
 
@@ -43,7 +42,6 @@ errata: []
 Source : Cour des comptes
 
 <!-- p. 4 -->
-<!-- entete-page: 2 COUR DES COMPTES -->
 
 ## Synthèse
 
@@ -66,7 +64,6 @@ Sur les 198,5 M€ ouverts en LFI, 83,5 M€ ont été répartis, le 3 novembre 
 [^1]: 1 Par décret pour les crédits de la dotation pour dépenses accidentelles ou imprévisibles, par arrêté du ministre chargé des finances pour la dotation pour mesures générales en matière de rémunérations.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 3 -->
 
 Cette ouverture correspond au financement de diverses mesures salariales, mentionnées partiellement dans les documents annexés au projet de loi de finances pour 2021 : prime de fidélisation en Seine-Saint-Denis, « forfait mobilités durables », poursuite de la revalorisation du régime indemnitaire des filières administrative et sociale interministérielles, aussi appelée convergence indemnitaire, annoncée lors des rendez-vous salariaux annuels depuis 2019 entre le ministère de la fonction publique et les organisations syndicales, revalorisation du capital décès, revalorisation des médecins du travail et relèvement du minimum indiciaire du fait de l’inflation et de la hausse du Smic.
 
@@ -81,7 +78,6 @@ En pratique, le recours au programme 552 n’a pas été nécessaire en 2021. La
 [^2]: 2 Missions (programmes) : Enseignement scolaire (2, 140, 141, 214, 230), Recherche et enseignement supérieur (150), Écologie, développement et mobilité durables (217), Défense (212), Direction de l’action du gouvernement (129), Sécurités (176, 152, 161), Administration générale et territoriale de l’État (354 et 216), Travail et emploi (155), Solidarité, insertion et égalité des chances (124), Agriculture, alimentation, forêt et affaires rurales (215), Action extérieure de l’État (105), Culture (224), Gestion des finances publiques (156, 218), Économie (220, 305), Justice (166, 107, 182, 310).
 
 <!-- p. 6 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 #### Une mission qui regroupe des programmes dont l’emploi aisé des crédits impose la vigilance et une information préalable plus complète des parlementaires
 
@@ -96,14 +92,12 @@ En LFI pour 2021 (198,5 M€) et 2022 (423,7 M€), la dotation pour mesures gé
 En ce qui concerne la dotation pour dépenses accidentelles et imprévisibles (programme 552), l’année 2020 avait été l’occasion de réaffirmer sa pertinence. Disposant en gestion d’un niveau de crédits jamais atteint (1 644 M€ en CP) depuis sa création, du fait d’un abondement décidé en loi de finances rectificative, elle avait permis de couvrir des besoins de financement pour faire face aux conséquences de la crise. L’amélioration relative de la situation économique et sanitaire au second semestre 2021 a permis de ne pas avoir recours cette année aux crédits du programme 552, au même titre qu’en 2020, mais la pertinence de cette dotation pour parer aux aléas de ce type a été confirmée.
 
 <!-- p. 8 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 # Recommandation
 
 \1. Préciser, en annexe du projet de loi de finances, les objectifs et les enjeux budgétaires des mesures de rémunération susceptibles d’être financées par le programme 551 (recommandation nouvelle). (direction du budget).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 7 -->
 
 ## Sommaire
 
@@ -121,7 +115,6 @@ En ce qui concerne la dotation pour dépenses accidentelles et imprévisibles (p
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction
 
@@ -140,7 +133,6 @@ Simple et rapide, sans plafond autre que les crédits ouverts au sein des progra
 [^3]: 3 « […] une mission regroupe les crédits des deux dotations suivantes : 1° Une dotation pour dépenses accidentelles, destinée à faire face à des calamités, et pour dépenses imprévisibles ; 2° Une dotation pour mesures générales en matière de rémunérations dont la répartition par programme ne peut être déterminée avec précision au moment du vote des crédits. […] » (art. 7 de la loi organique n° 2001-692 du 1er août 2021 relative aux lois de finances).
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 9 -->
 
 # Chapitre I
 
@@ -172,7 +164,6 @@ Avec 622,5 M€ en AE et 322,5 M€ en CP en loi de finances initiale (LFI), le 
 [^4]: 4 Montant des crédits répartis vers d’autres programmes en cours de gestion.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### Graphique n° 2 : Mission Crédits non répartis – crédits votés en LFI 2010 - 2021 (M€)
 
@@ -205,7 +196,6 @@ Le recours à la dotation pour mesures générales en matière de rémunération
 Le montant des crédits de la provision relative aux rémunérations atteint, de surcroît, un niveau inédit en 2021 (198,5 M€ en AE = CP).
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 11 -->
 
 ##### Graphique n° 3 : Crédits ouverts en LFI sur la dotation pour mesures générales en matière de rémunération, 2006 – 2021 (M€)
 
@@ -234,7 +224,6 @@ Le Premier ministre a annoncé, à l’automne 2019, un plan spécifique destin�
 [^5]: 5 Note d’analyse de l’exécution budgétaire (NEB) 2020 de la mission Crédits non répartis, Cour des comptes (avril 2021). 6 Plan « l’État plus fort en Seine-Saint-Denis » présenté par Édouard Philippe, Premier ministre, lors d’un déplacement à Bobigny (93), le 31 octobre 2019.
 
 <!-- p. 14 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 L’entrée en vigueur de cette mesure n’est intervenue qu’à l’automne 2020, un an après son annonce officielle, une fois arrêtés plus précisément ses contours techniques7. Les textes de mise en œuvre8, publiés le 24 octobre 2020, ont notamment prévu une application rétroactive au 1er octobre 2020 et un droit d’option, pour les agents déjà en fonction à cette date, entre un versement de la prime en une seule fois au bout des cinq ans de services effectifs et un versement, dit exceptionnel, proratisé en fonction de la durée des services restant à effectuer pour atteindre ces cinq années.
 
@@ -247,7 +236,6 @@ Le « forfait mobilités durables » a été créé par la loi d’orientation d
 L’utilisation de la dotation du programme 551 s’agissant de cette mesure est conforme à son objet. L’estimation des crédits nécessaires pour financer cette mesure a été contrainte, en pratique, par le calendrier 7 Les critères d’éligibilité ont été établis à la suite d’une mission de l’Inspection générale des finances (IGF), achevée en juillet 2020. 8 Décret n° 2020-1299 du 24 octobre 2020 portant création d’une prime de fidélisation territoriale dans la fonction publique de l’État et les arrêtés, pris le même jour, en application de l’article 3 (montant de la prime) et de l’article 2 (liste des services et emplois concernés) du décret. 9 Loi n° 2019-1428 du 24 décembre 2019 d’orientation des mobilités. 10 Les transports concernés, dans le secteur public, sont le vélo (électrique ou classique) et le covoiturage (en tant que conducteur ou passager). 11 Décret n° 2020 – 543 du 9 mai 2020 relatif au versement du « forfait mobilités durables » dans la fonction publique de l’État. Deux décrets du 9 et 10 décembre 2020 ont étendu le dispositif aux fonctions publiques territoriale et hospitalière.
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 13 -->
 
 d’entrée en vigueur et par la difficulté à estimer la montée en charge de ce nouveau dispositif incitatif qui dépend du comportement des bénéficiaires et des modes de transports choisis individuellement par l’ensemble des agents de l’État. Son inscription dans les crédits budgétaires s’est déroulée en plusieurs étapes :
 
@@ -258,7 +246,6 @@ d’entrée en vigueur et par la difficulté à estimer la montée en charge de 
 3/ La dépense a une nouvelle fois été provisionnée au programme 551 en LFI pour 2021. L’estimation du montant correspondant au versement de ce forfait n’est, en revanche, pas renseignée dans les documents budgétaires. Bien que décidée huit mois avant le vote de la LFI 2021, l’administration n’a pas été en mesure, dans l’intervalle, de recenser le nombre de bénéficiaires potentiels dans les différents ministères. Cette période a, de fait, été fortement perturbée par la crise sanitaire. La pandémie a, en outre, eu des répercussions importantes mais délicates à quantifier à l’époque, sur les modes de transport domicile – travail. Le dispositif du « forfait mobilités durables » est appelé, de surcroît, à connaître une montée en charge par paliers, du fait de mesures transitoires d’application, prévues par le décret du 9 mai 2020. Son article 10 précise que « le montant du « forfait mobilités durables » et le nombre minimal de jour prévus à l'article 2 sont réduits de moitié au titre des déplacements réalisés au cours de l'année 2020 en application du présent décret ». Sans méconnaître le contexte et ces difficultés, la Cour note l’absence 12 Loi n° 2020-1473 du 30 novembre 2020 de finances rectificative pour 2020. 13 Projet de quatrième loi de finances rectificative pour 2020.
 
 <!-- p. 16 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 d’estimation, ni même d’ordre de grandeur, du financement de la mesure dans les documents budgétaires 2021, alors même que des estimations avaient été apportées dans les annexes au projet de loi de finances pour 2019.
 
@@ -273,7 +260,6 @@ Les mesures du rendez-vous salarial ont été discutées à la toute fin du mois
 [^14]: 14 Le protocole « Parcours professionnels, carrières et rémunérations » (PPCR) est mis en œuvre par étapes depuis 2016 dans les trois fonctions publiques. Il mêle diverses mesures de revalorisation salariale (transfert « primes/points, refonte de grilles indiciaires, reclassement dans de nouveaux corps ou cadres d’emploi). 15 Dont certaines doivent être, de surcroît, plus finement expertisées et discutées avec les parties prenantes concernées.
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 15 -->
 
 Le provisionnement initial de la dotation pour mesures générales en matière de rémunération pour 2021 a été élaborée, en pratique, à partir d’une proposition de la direction du budget d’une estimation globale des mesures attendues à hauteur de 150 M€ à laquelle s’ajoutait une marge prudentielle de 50 M€. Le montant provisionné in fine dans le projet de loi de finances a été arbitré à hauteur de 198,5 M€ (AE=CP).
 
@@ -282,7 +268,6 @@ Le provisionnement initial de la dotation pour mesures générales en matière d
 Le rapport sur le budget de l’État (RBDE) en 2017 avait souligné la baisse, depuis sa mise en place par la LOLF en 2006, de l’utilité de la DDAI en même temps que celle de ses crédits de paiement, résultat de l’importance grandissante de l’auto-assurance et de la mise en réserve. En 2018, année de la réduction du taux de mise en réserve de 8 à 3 %, la dotation a été majorée par rapport à ses niveaux précédents de 100 M€, atteignant 424 M€ en AE et 124 M€ en CP. Ce niveau de crédits, plus en rapport avec son objet, a depuis été maintenu en LFI y compris en 2021, malgré une utilisation importante du programme 552 en 2020 et la persistance de la crise sanitaire au moment du vote de la loi de finances pour 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ##### Graphique n° 4 : Crédits ouverts en LFI sur la dotation pour dépenses accidentelles et imprévisibles, 2006 – 2021 (M€)
 
@@ -329,7 +314,6 @@ AE votées en LFI AE réparties en exécution
 Source : Cour des comptes
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 17 -->
 
 En 2016 puis en 2017, la Cour avait recommandé de réduire le niveau des AE pour les prises à bail à un montant proche du maximum exécuté au cours des cinq derniers exercices, afin de responsabiliser les gestionnaires dans leur programmation immobilière. La direction du budget a toujours souhaité garder, sur ce point, une marge prudentielle à hauteur de la dépense imprévue de 2011. En outre, en n’y consacrant que des AE, elle estime que cela n’affecte pas l’équilibre financier global du budget de l’État. En 2018, la Cour a pris acte de la position de la direction du budget, tout en soulignant que les autorisations d’engagement non consommées de la DDAI doivent continuer à faire l’objet d’une annulation sans report en loi de règlement, comme c’est le cas jusqu’à présent, et qu’elle restera attentive à la réalité du caractère imprévisible des prises à bail qui feraient appel aux crédits de la DDAI.
 
@@ -342,7 +326,6 @@ L’exécution des crédits de la mission est présentée, pour les AE et les CP
 Source : Cour des comptes
 
 <!-- p. 20 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### Graphique n° 7 : Exécution des crédits de la mission en 2021 (CP, M€)
 
@@ -357,7 +340,6 @@ Cette ouverture correspond au financement de diverses mesures salariales dont ce
 [^16]: 16 Pris en application de l’article 11 de la LOLF « […] Les crédits ouverts sur la dotation pour mesures générales en matière de rémunérations sont, par arrêté du ministre chargé des finances, répartis par programme. Cet arrêté ne peut majorer que des crédits ouverts sur le titre des dépenses de personnel. » 17 Missions (programmes) : Enseignement scolaire (2, 140, 141, 214, 230), Recherche et enseignement supérieur (150), Écologie, développement et mobilité durables (217), Défense (212), Direction de l’action du gouvernement (129), Sécurités (176, 152, 161), Administration générale et territoriale de l’État (354 et 216), Travail et emploi (155), Solidarité, insertion et égalité des chances (124), Agriculture, alimentation, forêt et affaires rurales (215), Action extérieure de l’État (105), Culture (224), Gestion des finances publiques (156, 218), Économie (220, 305), Justice (166, 107, 182, 310).
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 19 -->
 
 #### 1 - Les mesures citées dans le PLF 2021, ayant fait l’objet d’une répartition de crédits (novembre 2021)
 
@@ -374,7 +356,6 @@ Au total, ces mesures de convergence indemnitaire des corps interministériels o
 [^18]: 18 Assistants de service social (ASS) et conseillers techniques de service social (CTSS). 19 L’arrêté du 25 septembre 2020 portant répartition de crédits a annulé 5 992 908 € sur le programme 551, et a ouvert cette somme au profit du titre 2 de sept programmes de quatre missions du budget général de l’État dans le cadre de la convergence indemnitaire de la filière sociale interministérielle. (Cf. Cour des comptes, NEB Crédits non répartis – 2020)
 
 <!-- p. 22 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 #### 2 - Les mesures non mentionnées dans le PLF 2021, ayant fait l’objet d’une répartition de crédits (novembre 2021)
 
@@ -387,7 +368,6 @@ Au total, ces mesures de convergence indemnitaire des corps interministériels o
 Le décret n° 2021-1270 du 29 septembre 2021 portant relèvement du minimum de traitement dans la fonction publique a augmenté le minimum indiciaire, à cette même date, en portant l’indice majoré de 309 à 34023, pour éviter que certains agents publics à temps complet ne soient rémunérés en dessous du minimum légal du secteur privé. Du fait de cette mesure, 3,54 M€ du programme 551 ont été répartis à destination de quatre programmes de la mission Justice. Le ministère de la justice est le principal 20 Décret n° 2021 – 176 du 17 février 2021 portant modification temporaire des modalités de calcul du capital décès de l’agent public décédé. 21 En cas de décès avant l’âge légal de départ à la retraite, le montant était de 13 888 € (majoré de 833,36 € par enfant à charge) ; après l’âge légal de départ à la retraite, le montant versé était de 3 472 €, sans majoration. 22 En cas de décès avant l’âge légal de départ à la retraite, le montant est égal à la dernière rémunération annuelle d’activité, indemnités comprises ; au-delà de l’âge de départ à la retraite, le montant versé est égal à 25 % de cette rémunération. 23 Il est mis fin corrélativement à la pratique de l’indemnité différentielle qui compensait la différence entre le traitement indiciaire minimal et le Smic. En pratique, la hausse salariale d’octobre 2021 a représenté pour les agents de catégorie C concernés une hausse brute de 37 €/mois.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 21 -->
 
 concerné, du fait du nombre des agents de catégorie C (surveillants pénitentiaires) qu’il emploie. Les autres ministères ont assumé sous enveloppe cette charge imprévue en loi de finances initiale.
 
@@ -400,7 +380,6 @@ Le solde de fin d’exercice du programme 551 pour l’année 2021 est de 13 135
 [^24]: 24 Loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 (LFR-2). 25 Le décret n° 2021 – 1749 du 22 décembre 2021 a porté l’indice majoré minimal de 340 à 343, à compter du 1er janvier 2022, à la suite de cette hausse du Smic de 0,9 %.
 
 <!-- p. 24 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ##### Graphique n° 8 : Évolution des crédits du programme 551 pour l’année 2021 (CP, M€)
 
@@ -417,7 +396,6 @@ La première loi de finances rectificative pour 202126 a augmenté, le 19 juille
 [^26]: 26 Loi n° 2021 – 953 du 19 juillet 2021 de finances rectificative pour 2021 (LFR-1).
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 23 -->
 
 1/ la nécessité « de faire face à d’éventuelle dépenses imprévues pour pallier les effets économiques et sociaux de la crise ». Il est patent que la crise sanitaire et ses conséquences n’étaient pas arrivées à leur terme à l’été 2021. La Cour avait, d’ailleurs, constaté que le contexte de l’année 2020 avait été « l’occasion pour la dotation pour dépenses accidentelles et imprévisibles de réaffirmer sa pertinence29 ». Dans son rapport sur le budget de l’État en 2020, la Cour avait même regretté que la LFI pour 2021 n’ait pas, dans un contexte de persistance des conséquences budgétaires de la crise sanitaire, quelque peu rehaussé le niveau de la dotation par rapport à la période d’avant-crise.
 
@@ -428,7 +406,6 @@ Comme l’a souligné la Cour dans son rapport sur les crédits ouverts par déc
 [^27]: 27 Loi n° 2020-473 du 25 avril 2020 de finances rectificative pour 2020. 28 Projet de loi de finances rectificative pour 2021, n° 4215, déposé le 2 juin 2021 à l’Assemblée nationale. 29 Cour des comptes, NEB Crédits non répartis (2020). 30 Décret n° 2021-620 du 19 mai 2021 portant ouverture et annulation de crédits à titre d’avance. 31 Cour des comptes, Rapport sur les crédits ouverts par décret d’avance (S 2021 – 1221 / juin 2021), en application de l’article 58 (6°) de la LOLF. 32 723,5 Md€ de crédits ouverts par la LFI 2021.
 
 <!-- p. 26 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Le Gouvernement a pris acte de cette impossibilité de prendre un nouveau décret d’avance en urgence33, au-delà du seuil maximal de 1 % des crédits ouverts, fixée par la LOLF34. Cette situation l’a conduit, en juillet 2021, à demander aux parlementaires, au moyen de la première loi de finances rectificative pour 2021, le vote de crédits supplémentaires au titre de la DDAI afin de couvrir d’autres éventuelles dépenses liées aux conséquences de la crise sanitaire.
 
@@ -443,7 +420,6 @@ En fin d’exercice 2021, le programme 552 affiche un solde équivalent à son m
 [^33]: 33 Le décret d’avance pris en urgence doit respecter l’équilibre budgétaire initial (les ouvertures de crédits sont gagées par des annulations de crédits) et le seuil maximal de de 1 % de mouvements de crédits. La LOLF ouvre la possibilité d’ouvrir des crédits supplémentaires (sans gage et sans seuil), sous la double condition d’urgence et de « nécessité impérieuse d’intérêt national », et sous réserve d’une ratification parlementaire immédiate. 34 Article 13 de la LOLF : « En cas d'urgence, des décrets d'avance pris sur avis du Conseil d'État et après avis des commissions de l'Assemblée nationale et du Sénat chargées des finances peuvent ouvrir des crédits supplémentaires sans affecter l'équilibre budgétaire défini par la dernière loi de finances. À cette fin, les décrets d'avance procèdent à l'annulation de crédits ou constatent des recettes supplémentaires. Le montant cumulé des crédits ainsi ouverts ne peut excéder 1 % des crédits ouverts par la loi de finances de l'année. […] » 35 La LFR-2 pour 2021 a également annulé 2,1 Md€ en crédits de paiement sur la mission Plan d'urgence face à la crise sanitaire.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 25 -->
 
 ##### Graphique n° 9 : Évolution des crédits du programme 552 pour l’année 2021 (CP, M€)
 
@@ -456,7 +432,6 @@ L’étude de l’évolution de la dépense de la mission Crédits non répartis
 La nature du programme 551 suppose une consommation totale des crédits alloués, sous couvert de la qualité de l’estimation, parfois complexe, des besoins finaux par l’administration. Eu égard au caractère accidentel ou imprévisible des dépenses supportées par le programme 552, il n’y pas de corrélation entre pertinence d’emploi des crédits et taux d’utilisation.
 
 <!-- p. 28 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## IV - Perspectives associées à la trajectoire budgétaire
 
@@ -477,7 +452,6 @@ La direction du budget a mis en avant, lors de l’instruction, la difficulté d
 [^36]: 36 Loi 2021 – 1900 du 30 décembre 2021 de finances pour 2022. 37 Amendement n° II-253 déposé par le Gouvernement le 2 novembre 2021, adopté à l’Assemblée nationale le 5 novembre 2021. Le décret n° 2021-1623 du 11 décembre 2021 relatif aux modalités de versement de l'aide exceptionnelle prévue à l'article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021, fixe les modalités de versement de cette aide exceptionnelle de 100 €, sous conditions de ressources, à 38 millions de personnes résidant en France, pour faire face aux hausses de prix.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 27 -->
 
 Son calcul se fonde, en pratique, sur les éléments suivants, communiqués à la Cour lors de l’instruction, qui ne figurent pas dans les documents destinés aux parlementaires :
 
@@ -498,7 +472,6 @@ Excepté la justification apportée par voie d’amendement gouvernemental à la
 38 https://www.lemonde.fr/politique/article/2021/07/07/le-gouvernement-debloque-250-millions-d-euros-pour-augmenter-les-fonctionnaires-les-moins-bien-payes_6087346_823448.html (Le Monde.fr, 7 juillet 2021). 39 Décret n° 2021-1164 du 8 septembre 2021 relatif au remboursement d’une partie des cotisations de protection sociale complémentaire destinées à couvrir les frais de santé des agents civils et militaires de l’État.
 
 <!-- p. 30 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 L’annexe au projet de loi de finances pour 2022 concernant la mission Crédits non répartis, ne mentionne pas la liste exhaustive des mesures censées être financées. Elle se contente d’indiquer, comme l’année précédente, que la dotation du programme 551 « intègre notamment les mesures annoncées dans le cadre du rendez-vous salarial 2021 » sans expliciter l’objectif attendu de ces mesures et sans ordre de grandeur de leur montant :
 
@@ -511,7 +484,6 @@ L’annexe au projet de loi de finances pour 2022 concernant la mission Crédits
 [^40]: 40 Cf. Communiqué de presse relatif à la conférence sur les perspectives salariales de la fonction publique : « Amélie de Montchalin annonce des mesures nouvelles en faveur du pouvoir d’achat des agents publics », ministère de la transformation et de la fonction publiques (6 juillet 2021). 41 Décret n° 2021-1834 du 24 décembre 2021 modifiant l’organisation des carrières des fonctionnaires de catégorie C de la fonction publique de l’État et portant attribution d’une bonification d’ancienneté exceptionnelle. 42 Les ratios pro-pro (promus - promouvables) sont fixés par arrêtés. Ils définissent le niveau maximal de promotions ou d’avancements de grade dans les différents départements ministériels pour chacune des catégories d’agents. Le nombre de promus est proportionnel au nombre de promouvables (vivier).
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 29 -->
 
 - « la convergence indemnitaire des catégories A et B ». Les éléments communiqués à la suite de la conférence salariale 2021 ne permettent pas de détailler cette mesure. Le communiqué de la ministre a évoqué « un effort inédit de 130 millions d’euros consacré en 2022 à la réduction des écarts salariaux entre les ministères, afin de mettre fin à certaines situations injustes et favoriser les mobilités. En particulier, les agents appartenant à la filière administrative, très largement composée – toutes catégories confondues – de femmes, bénéficieront de ces augmentations ».
 
@@ -524,7 +496,6 @@ Sans contester d’une part, l’utilité de la dotation et d’autre part, les 
 [^43]: 43 Décret n° 2021-1123 du 26 août 2021 portant création d'une allocation forfaitaire de télétravail au bénéfice des agents publics et des magistrats et son arrêté d’application, pris le même jour. 44 Décret n° 2021-1861 du 27 décembre 2021 portant création d’une allocation forfaitaire attribuée aux maîtres d’apprentissage. L’allocation annuelle de 500 € est versée par tranche de 250 €, pour chaque période de tutorat d’une durée minimale de 6 mois. Le dispositif entre en vigueur au 1er janvier 2022 avec une rétroactivité pour les conventions en cours : « pour les conventions d’apprentissage en cours à cette date, le versement des tranches de l’allocation forfaitaire sera calculé à partir du 1er janvier 2021 ».
 
 <!-- p. 32 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### 2 - Les crédits ouverts au sein du programme 552
 
@@ -543,7 +514,6 @@ Ce choix s’explique :
 [^45]: 45 Prévu par l’article 179 de la loi n° 2019-1479 du 28 décembre 2019 de finances pour 2020. 46 L’annexe « jaune », publiée en 2022, réitère cette classification d’impact environnemental « neutre » pour une quinzaine de missions, dont celle au titre des Crédits non répartis. 47 Cf. p. 74 et suivantes du « jaune » environnemental 2021. 48 IGF – CGEDD, rapport « Green Budgeting : proposition de méthode pour une budgétisation environnementale », 25 septembre 2019. 49 À l’exception de la masse salariale des services et des autorités administratives ayant explicitement un objectif environnemental.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 31 -->
 
 Cette convention méthodologique, excluant par nature les crédits de masse salariale, ne semble pas totalement adaptée à l’objectif d’analyse de l’impact environnemental des dépenses de l’État.
 
@@ -556,7 +526,6 @@ Ce nouvel impératif d’analyse de l’impact environnemental des dépenses de 
 [^50]: 50 Cf. p. 21 du rapport IGF – CGEDD précité. 51 Cf. p. 11 et 15 du « jaune » environnemental 2021.
 
 <!-- p. 34 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 # Chapitre II
 
@@ -575,7 +544,6 @@ En 2020, la Cour avait noté que la dotation avait financé une mesure décidée
 [^52]: 52 Note d’analyse de l’exécution budgétaire de la mission Crédits non répartis pour l’année 2019, Cour des comptes, avril 2020. 53 L’article 7 créant la dotation n’interdit pas d’y placer des crédits autres que de titre 2 mais l’article 11, qui concerne la ventilation des crédits placés sur la dotation, précise que ces crédits ne peuvent majorer que des crédits de titre 2.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION CRÉDITS NON RÉPARTIS 33 -->
 
 Enfin, la Cour constate que dans la LFI pour 2021 (cf. 1.1.1) et pour 2022 (cf. 1.4.1), la dotation du programme 551 accueille des montants inédits et croissants de crédits depuis la mise en place de la LOLF, sans que ceux-ci soient entièrement justifiés.
 
@@ -592,6 +560,5 @@ Cet enjeu d’information du Parlement se justifie d’autant plus qu’il est d
 L’année 2020 avait été l’occasion pour la dotation pour dépenses accidentelles et imprévisibles de réaffirmer sa pertinence. Disposant en gestion d’un niveau de crédits jamais atteint depuis sa création (1 644 M€ en CP), la DDAI avait permis de couvrir des besoins de financement pour faire face aux conséquences de la crise sanitaire, dans l’attente de l’adoption des lois de finances rectificatives successives.
 
 <!-- p. 36 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Dans son rapport sur le budget de l’État en 2020, la Cour avait regretté que la LFI pour 2021 n’ait pas, dans le contexte de la persistance de la crise sanitaire, quelque peu rehaussé le niveau de la dotation par rapport à la période d’avant-crise. La Cour constate ex-post que la gestion budgétaire a, de nouveau, été affectée par les conséquences de cette crise en 2021, ce qui a conduit à l’ouverture de crédits par décrets d’avances (mai 2021) puis à une augmentation du montant des crédits de la DDAI (juillet 2021). L’amélioration relative de la situation économique et sanitaire au second semestre a permis de ne pas avoir recours au programme 552. L’exercice 2021 confirme malgré toute la pertinence de cette dotation pour parer aux aléas de ce type.

@@ -58,7 +58,6 @@ errata:
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- sommaire -->
 - CHAPITRE III LES AJUSTEMENTS NÉCESSAIRES DU DISPOSITIF FACE À L’ÉCHÉANCE DE 2025 — p. 67
@@ -93,7 +92,6 @@ Le Parlement peut demander à la Cour des comptes la réalisation d’enquêtes,
 Le président de la commission des finances du Sénat a saisi le Premier président de la Cour des comptes le  20 janvier 2020, d’une demande d’enquête portant sur la mise en œuvre de de l’article 55 de la loi du 13 décembre 2000 relative à la solidarité et au renouvellement urbains, en application de l’article 58-2 de la loi organique relative aux lois de finances. Cette demande a été acceptée par le Premier président par une lettre du 22 janvier 2020, il a annoncé une remise de la communication au mois de janvier 2021. Ce courrier a été suivi d’une note de cadrage adressée par la doyenne des présidents de chambre faisant fonction de Premier président, le 19 février 2020, afin de préciser le contenu de l’enquête.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Le lancement des travaux de la Cour a été notifié aux administrations et organismes publics concernés par lettres en date des 13, 24 et 27 mars 2020. Une notification complémentaire en vue de mener d’autres entretiens est intervenue le 20 juillet. D’abord fixée au mois de janvier 2021, la date de remise du présent rapport a été prolongée d’un mois, en février 2021, en raison des circonstances sanitaires qui ont rendu plus difficile en pratique le déroulement de la procédure d’instruction et de contradiction.
 
@@ -124,7 +122,6 @@ Au 1er janvier 2019, 2 091 communes étaient comprises dans le périmètre d’a
 En termes d’efficacité, le mécanisme de quotas prévu par l’article 55 a incontestablement eu un effet positif sur la production globale de logements locatifs sociaux dans les communes concernées. Selon le dernier bilan effectué pour la période 2017-2019, 210 737 logements sociaux, soit plus de la moitié des logements construits sur le plan national, l’ont été dans les communes soumises à la loi SRU. Calculé globalement au plan national, l’objectif triennal fixé pour cette période a ainsi été atteint à hauteur de 107 %. La grande majorité des personnes rencontrées par la Cour, qu’il s’agisse d’élus, de représentants des administrations, des associations et des bailleurs, saluent cet effet positif sur la production de logement social. S’ils souhaitent parfois des adaptations du dispositif de l’article 55, ils n’entendent pas le remettre en cause dans son principe qui est aujourd’hui accepté.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 La production globale de logements sociaux au sein de l’ensemble des communes soumises recouvre cependant de grandes disparités entre les régions et, au sein des différentes régions, entre les communes. En région Provence-Alpes-Côte d’Azur, par exemple, 79 communes, sur un total de 158 communes soumises, n’ont pas atteint l’objectif quantitatif fixé pour la période. Au sein des 1 035 communes relevant de ce bilan triennal 2017-2019 pour l’ensemble de la France1, seules 485, soit 47 % de l’ensemble, ont atteint leur objectif quantitatif. Ces résultats différenciés sont significatifs des difficultés et des tensions rencontrées dans l’application de l’article 55.
 
@@ -159,7 +156,6 @@ Un juste équilibre doit donc être trouvé entre, d’une part, la cohérence g
 Enfin, si le mécanisme de l’article 55 paraît avoir eu un effet indéniable sur la production de logement social, il est moins évident qu’il ait significativement contribué à développer la mixité urbaine et sociale, objectif premier de la loi SRU. Le « taux SRU », rapport entre le nombre de logements sociaux et le total des résidences principales, implicitement érigé en taux de mixité sociale par le législateur, n’a que faiblement progressé - d’environ cinq points entre 2002 et 2016. Il est vrai, comme le relève certains chercheurs, que la mixité sociale demeure difficile à définir et qu’elle dépend de multiples facteurs, le logement n’en étant qu’un parmi d’autres. Il est certain aussi dans la pratique qu’il peut y avoir opposition entre deux objectifs de la loi, celui de la production de logement et celui de la mixité sociale, dans les cas où la volonté d’atteindre rapidement un objectif quantitatif de logements sociaux conduit à concentrer le logement social dans certains quartiers ou certains espaces dans lesquels le foncier demeure moins cher et plus disponible, renforçant ainsi la ségrégation et la « ghettoïsation ».
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ###### La nécessité d’anticiper l’échéance de 2025 en corrigeant les faiblesses du dispositif
 
@@ -224,7 +220,6 @@ Une commune est dite « soumise SRU », ou déficitaire, dès lors que le taux d
 Depuis l’entrée en vigueur de la loi SRU en décembre 2000, trois principaux textes ont apporté, sans en remettre en cause les principes, des modifications substantielles aux dispositions initiales : la loi du 18 janvier 2013 relative à la mobilisation du foncier public en faveur du logement et au renforcement des obligations de production de logement social ; la loi du 27 janvier 2017 relative à l’égalité et à la citoyenneté et enfin la loi du 24 novembre 2018 portant évolution du logement, de l’aménagement et du numérique (dite loi Élan).
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Ces modifications sont inspirées par des préoccupations parfois contradictoires. Elles oscillent entre le maintien de la fermeté dans la déclinaison de ce dispositif national et un assouplissement nécessaire afin de mieux prendre en considération les circonstances ou les spécificités locales.
 
@@ -259,7 +254,6 @@ Cette première approche peut être utilement complétée par une comparaison po
 Si l’on se réfère au bilan de la période 2014-2016, l’objectif triennal, globalisé au niveau national, avait été atteint à hauteur de 106 %, ce qui tendrait à confirmer un rôle moteur du dispositif de l’article 55. De même, entre 2014 et 2016, 188 587 logements sociaux avaient été produits dans les communes soumises à la loi, soit plus de la moitié de la production totale de logements locatifs sociaux en France. Le bilan du triennal 2017-2019, dernier bilan disponible, fait apparaître une nouvelle progression : au sein des 1 035 communes soumises au bilan triennal, 210 737 logements sociaux ont été construits, soit un taux de réalisation de 107 %.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Ce résultat global cache cependant de grandes disparités de situation selon les différentes communes. Sur la période 2017-2019, seules 485 d’entre elles, soit 47 % de l’ensemble, ont atteint l’objectif quantitatif qui leur avait été initialement fixé.
 
@@ -300,7 +294,6 @@ Ces intercommunalités interviennent désormais dans la politique de peuplement 
 [^3]: 3 Loi du 27 janvier 2014 de modernisation de l'action publique territoriale et d'affirmation des métropoles (Maptam), loi du 24 mars 2014 pour l'accès au logement et un urbanisme rénové (Alur), loi du 7 août 2015 portant nouvelle organisation territoriale de la République (NOTRé), loi du 27 janvier 2017 relative à l'égalité et à la citoyenneté. 4 Derniers chiffres disponibles issus du bilan du triennal 2014-2016.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 Les communes assujetties à la loi SRU restent néanmoins soumises à une obligation de résultat en matière de production de logement social sous peine de sanctions. Ces collectivités continuent à jouer un rôle clé, s’agissant de la production nouvelle de logement social par le biais des documents et/ou des opérations d’urbanisme (zones d'aménagement concerté), d’aides en nature ou en numéraire, à travers les minorations foncières5. Le maire demeure également directement impliqué dans le dispositif d’attribution des logements sociaux.
 
@@ -339,7 +332,6 @@ En effet, la géographie intercommunale est elle-même mouvante et il n’est pa
 [^7]: 7 Loi n°86-2 du 3 janvier 1986 relative à l'aménagement, la protection et la mise en valeur du littoral. 8 Loi n°85-330 du 9 janvier 1985 relative au développement et à la protection de la montagne.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Exemples de difficultés exprimées par les maires dans la mise en œuvre de l’article 55
 
@@ -382,7 +374,6 @@ Source : Dreal PACA et SISA – Logements agréés (Vefa et maîtrise d’ouvrag
 [^9]: 9 Selon l’article 1601-3 du code civil, « la vente en l'état futur d'achèvement est le contrat par lequel le vendeur transfère immédiatement à l'acquéreur ses droits sur le sol ainsi que la propriété des constructions existantes. Les ouvrages à venir deviennent la propriété de l'acquéreur au fur et à mesure de leur exécution ; l'acquéreur est tenu d'en payer le prix à mesure de l'avancement des travaux. Le vendeur conserve les pouvoirs de maître de l'ouvrage jusqu'à la réception des travaux ».
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La Vefa a donc été un outil important en faveur de la relance de la production de logement social et de la mixité urbaine après la crise de 2008.
 
@@ -425,7 +416,6 @@ Ensuite, le recours à la Vefa peut rallonger les délais de réalisation des pr
 Afin de tenir davantage compte des contraintes locales pesant sur la production de logement social, la loi relative à l’égalité et la citoyenneté du 27 janvier 2017 a recentré le dispositif sur les territoires dans lesquels la pression sur la demande de logement social est la plus forte, qu’il s’agisse du périmètre d‘application de la loi SRU et de la fixation des taux de logements sociaux applicables, ou de la définition des critères d’exemption. Ce recentrage du dispositif a été rendu nécessaire par l’extension du périmètre des EPCI. Ces intercommunalités englobent des zones rurales parfois détendues, dans lesquelles la demande n‘est pas toujours avérée et où les dynamiques d’étalement urbain sont importantes.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Cette loi a eu également pour objet de renforcer l’efficacité des dispositifs existants. L’inventaire des logements sociaux pris en compte dans le décompte SRU a été complété. Le prélèvement opéré sur la commune déficitaire a été augmenté11. Dans le même sens, la loi a durci le critère d’exonération concernant les communes bénéficiaires de la dotation de solidarité urbaine (DSU).
 
@@ -492,7 +482,6 @@ Un décret « chapeau » crée un indicateur unique mesurant le taux de pression
 Ces décrets renforcent les obligations de communes dans lesquelles la demande en logement social est forte, mais où l'offre disponible est toujours inférieure aux obligations de la loi SRU. Ils allègent les obligations des communes dans lesquelles la situation du marché du logement ne justifie pas le développement d'une offre locative sociale supplémentaire.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Ces dispositions rendent le dispositif encore plus complexe dans sa mise en œuvre. Selon les
 
@@ -579,7 +568,6 @@ Les critères d’exemption ont évolué, ce qui explique la forte hausse des co
 - la faiblesse de l’indicateur de tension sur la demande de logement social, lorsque la commune appartient à une agglomération de plus de 30 000 habitants ;
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 - à défaut d’appartenance à une telle agglomération, l’insuffisance de la desserte de la commune par le réseau de transport en commun, depuis les bassins d’activités et d’emploi ;
 
@@ -620,7 +608,6 @@ Ce rythme imposé aux communes se décline en une double obligation :
 [^13]: 13 CE, 1er juillet 2019, n° 418 568. 14 Agde (Hérault, 28 000 habitants), Leucate (Aude, 4 400 habitants), Marseillan (Hérault, 7 800 habitants) et Méréville (Essonne, 3 100 habitants).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Depuis la loi relative à l’égalité et à la citoyenneté de 2017, le représentant de l’État dans le département notifie à la commune les objectifs de réalisation. Auparavant, il revenait au conseil municipal de définir ces objectifs.
 
@@ -655,7 +642,6 @@ Globalement, le dispositif de l’article 55 de la loi SRU est devenu très comp
 [^15]: 15 Les moyens de coercition de l’État sont traités au chapitre II.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATION ___________________
 
@@ -692,7 +678,6 @@ L’une des premières explications de cette hausse de la charge tient à la tec
 [^16]: 16 Cf. chapitre I.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 En outre, le renforcement progressif des moyens d’action de l’État qui caractérise l’évolution des dispositions de l’article 55 aboutit logiquement à ce que les services, spécialement à l’échelon départemental, soient plus fortement mobilisés : établissement de l’inventaire et avis donné sur l’exemption, mais aussi notification des objectifs de rattrapage, quantitatifs et qualitatifs, fixés par périodes triennales, et calcul des reports ; établissement des dépenses déductibles du prélèvement. Ces responsabilités confiées au préfet de département et à ses services sont particulièrement importantes en matière de carence. Après avoir pris l’arrêté de mise en carence, le préfet met en œuvre un ensemble de moyens de contrainte ou de coercition, soit obligatoirement appliqués, soit laissés à son appréciation.
 
@@ -729,7 +714,6 @@ L’action de l’État s’inscrit dans un contexte général de réorganisatio
 [^21]: 21 Bureau de la programmation du logement social, des politiques locales de l’habitat et du renouvellement urbain, placé au sein de la sous-direction des politiques de l’habitat. 22 En Île-de-France, il s’agit de la direction régionale et interdépartementale de l’hébergement et du logement (Drihl).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 L’application des pouvoirs accordés au préfet de département en cas de carence est significative de ces tensions. S’agissant par exemple du transfert à l’État des autorisations d’urbanisme, cela avait été initialement conçu comme une possibilité pour le préfet de se voir attribuer dans les secteurs de la commune qu’il détermine l’intégralité de la compétence relative à la délivrance des autorisations d’urbanisme à destination du logement. À l’expérience, ce dispositif est apparu trop lourd à gérer.
 
@@ -768,7 +752,6 @@ Afin d’assurer un suivi rigoureux et exhaustif de l’application du dispositi
 [^25]: 25 Mobilisation des outils de production du logement social en vue de l’atteinte des objectifs SRU-Quel bilan en Provence-Alpes-Côte d’Azur ? septembre 2019. 26 Entretien avec les services de l’État du département du Nord du 26 novembre 2019. 27 Quatre unités : Paris ; Hauts-de-Seine ; Seine-Saint-Denis ; Val-de-Marne. 28 Expertise de l’application de l’article 55 de la loi relative à la solidarité et au renouvellement urbains – deuxième phase, rapport du CGEDD d’avril 2016, pp. 50 et ss.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’outil est évolutif et tient compte des modifications législatives (intégration des nouvelles catégories de logements issues de la loi relative à l’égalité et la citoyenneté et de la loi Élan, par exemple).
 
@@ -833,7 +816,6 @@ Source : DDTM des Alpes-Maritimes
 - l’extraction « VE » ne contient que le patrimoine vendu aux locataires occupants pour l’année de l’inventaire et non l’ensemble des ventes de l’année ; ainsi le suivi du stock doit se faire par « défaut » ou en réinterrogeant le bailleur (sauf pour l’inventaire 2019 où une extraction supplémentaire regroupant l’ensemble des sorties de patrimoine a été reçue) ; quant au fichier « DE », il n’est pas exploitable (plusieurs bailleurs ont confirmé n’avoir jamais effectué de déconventionnements) ;
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 - l’identification des éventuels changements, lors de la réception de la deuxième et troisième salves d’extractions. En effet, comme le précise la réponse du préfet du Val-de-Marne à la Cour, la reprise annuelle de l’ensemble des données, plutôt qu’un système permettant de ne traiter que les différences, est une activité lourde et source d’erreurs potentielles.
 
@@ -872,7 +854,6 @@ Ainsi dans les agglomérations de plus de 30 000 habitants, un effort supplémen
 [^31]: 31 Cf. chapitre I §II, A. 32 Cour des comptes, La numérisation de la demande de logement social, insertion au rapport public annuel de 2020.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 L’attribution d’un numéro national unique à chaque demandeur de logement social, prévue depuis 2017 par la loi relative à l’égalité et la citoyenneté, devrait permettre de corriger ce biais statistique. La DHUP s’est engagée, en réponse à une recommandation de la Cour, à la mettre en œuvre dans les meilleurs délais33.
 
@@ -923,7 +904,6 @@ Chaque année, avant fin février, le préfet prend un arrêté de prélèvement
 L’arrêté précise le bénéficiaire du prélèvement : à savoir, par ordre de priorité, l’EPCI, délégataire des aides à la pierre, l’établissement public foncier (EPF) local, l’EPF d’État ; en l’absence de bénéficiaires locaux, le fonds national des aides à la pierre (FNAP) pour les communes de métropole et le fonds régional d’aménagement foncier et urbain (Frafu) dans les DROM, ainsi que de la majoration - le bénéficiaire est alors forcément le Fnap.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Une fois cet arrêté pris et notifié à la commune, la DDFiP se charge de prélever le montant, par neuvième de mars à novembre, sur les attributions mentionnées au premier alinéa de l’article L. 2332-2 du CGCT36.
 
@@ -962,7 +942,6 @@ Cette proposition, logique dans un souci de transparence et de contrôle de l’
 [^37]: 37 Cour des comptes, Toulouse Métropole : territorialisation de la politique du logement, 2020. 38 Le cumul de ces prélèvements a représenté 8,8 M€ sur la période 2013-2018, soit 1,5 M€ par an en moyenne et 14,5 % des ressources propres mobilisées par la Métropole. 39 Courrier du 9 décembre 2020 adressé par l’AdCF à la Cour des comptes.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 Les établissements publics fonciers locaux (EPFL) et les établissements publics fonciers d’État (EPFE) doivent eux rendre compte de l’utilisation des fonds dans le cadre du rapport d’activité annuel présenté en conseil d’administration. Une communication au fil de l’eau permettrait aux EPCI d’avoir davantage de visibilité sur la nature des opérations financées par les sommes prélevées et de vérifier qu’elles sont bien mobilisées en priorité en faveur des projets des communes déficitaires et carencées.
 
@@ -999,7 +978,6 @@ Afin d’apprécier si la carence et les moyens de coercition qui lui sont attac
 [^40]: 40 Art. L. 302-9-1 du CCH. 41 Art. L. 444-2-3 du CCH. 42 Art. L. 302-9-1 du CCH. On range cette majoration au titre des applications automatiques ou obligatoires liées à la carence compte tenu de l’indicatif présent utilisé dans le CCH : le préfet « (…) fixe la majoration du prélèvement (…) ». 43 Art. L. 210-1 du Code de l’urbanisme. 44 Art. L. 302-9-1-2 du CCH. 45 Art. L. 302-9-1 du CCH. 46 Art. L. 302-9-1 du CCH. 47 Art. L. 302-9-1 du CCH.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 <!-- tableau id=p050-t152 pages=50 -->
 - **Titre** : Tableau n° 1 : production de logement locatif social entre 2014 et 2019 pour les communes déficitaires en 2019
@@ -1058,7 +1036,6 @@ Toutefois, à l’échelon régional, la Dreal PACA a mené une analyse portant 
 [^48]: 48 Mobilisation des outils de production du logement social en vue de l’atteinte des objectifs SRU, septembre 2019, pp.21 et ss.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les communes non déficitaires (catégorie regroupant en l’espèce les communes non concernées par la loi SRU et les communes ayant dépassé le taux de 25 %°) représentent 25 % de la population régionale. Leur poids dans la production régionale de logement social diminue progressivement : de 19 % sur 2011-2013 à 11 % sur 2017-2018.
 
@@ -1087,7 +1064,6 @@ Le transfert à l’État des droits de réservation est considéré a priori co
 [^49]: 49 Mobilisation des outils de production du logement social en vue de l’atteinte des objectifs SRU-Quel bilan en Provence-Alpes-Côte d’Azur ? septembre 2019, p.45.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 Les difficultés techniques pour les services de l’État, tenant au mode de calcul du prélèvement, qu’il soit appliqué automatiquement dans toute commune déficitaire ou que son montant soit laissé à l’appréciation du préfet dans les communes carencées, ainsi qu’au suivi des sommes prélevées, ont été précédemment mentionnées.
 
@@ -1126,7 +1102,6 @@ Le tableau qui suit l’illustre bien pour le département des Alpes-Maritimes :
 [^52]: 52 Entretien avec la mairie de Vincennes le 19 novembre 2019. 53 Source : Dreal PACA, rapport précité, p.45. 54 Selon le CGEDD, pour les établissements publics fonciers locaux, en 2015 ce rapport serait environ de 1 à 10, et de 1 pour 100 pour les établissements publics fonciers d’État (rapport du CGEDD - Expertise de l’application de l’article 55 de la loi SRU - première phase - octobre 2015, p.27). 55 Expertise de l’application de l’article 55 de la loi SRU - deuxième phase - avril 2016, p.39. 56 Entretiens avec le maire de Mandelieu le 14 novembre 2019, avec le représentant du maire de Vincennes le 19 novembre 2019. 57 Source : rapport CGEDD d’avril 2016, précité. 58 Entretien avec la Drihl du 19 novembre 2019. 59 Source : Dreal PACA.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t137 pages=56 -->
 - **Titre** : Tableau n° 4 : bilan du traitement des DIA dans les Alpes-Maritimes en 2018
@@ -1185,7 +1160,6 @@ Il en va de même de la possibilité de conclure une convention avec un opérate
 [^62]: 62 Source : DHUP. 63 En ce sens entretien avec les services de la DDT des Alpes-Maritimes du 13 novembre 2019. 64 La Drihl indique que le contrôle de légalité est particulièrement vigilant sur ce point, et oriente son plan de contrôle vers les permis situés entre 700 et 800 m2. Elle cite l’exemple de la commune de Saint-Maur des Fossés dans le Val de Marne qui présente régulièrement des permis situés immédiatement au-dessous de la barre des 800 m². 65 Cf. supra chapitre II §I-B-2. 66 Source : Dreal PACA.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 Cette diversité dans l’application se mesure aussi s’agissant des mesures pour lesquelles le préfet a compétence liée. Les taux de majoration varient selon les communes et leur situation, ce qui en soi ne contrevient pas aux dispositions prévues par le législateur.
 
@@ -1224,7 +1198,6 @@ Cet ensemble de documents vise à présenter les textes et à en préciser le co
 [^68]: 68 Critique souvent faite par des associations œuvrant dans le domaine du logement, notamment la Fondation Abbé Pierre (Cf. en ce sens Loi SRU : des centaines de cancres malgré une bonne loi, Palmarès 2014-2016). 69 Entretien avec le Président de la commission nationale SRU du 17 décembre 2019.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 C’est le cas par exemple du sujet de l’exemption pour laquelle la direction générale de l’aménagement, du logement et de la nature (DGALN) a présenté une « grille d’analyse de la situation des communes ». Celle-ci précise le contenu des critères énoncés par la loi, mais indique aussi les autres éléments d’appréciation de la situation des communes qui doivent être pris en considération : taux de tension sur la demande de logement social ; mobilité au sein des bassins de vie et d’emplois ; volontarisme des communes70. Cette grille rappelle implicitement le caractère nécessaire, mais non suffisant, des trois critères énoncés par le législateur, conformément à la jurisprudence du Conseil d’État71. À la lumière de la procédure conduite en 2017, il était apparu en effet que 57 communes avaient été proposées à l’exemption avec avis favorable des préfets de région, propositions fondées exclusivement sur l’application du critère de « mauvaise desserte des transports en commun », alors qu’elles étaient situées dans des intercommunalités au sein desquelles s’exprimait une très forte tension sur la demande de logement social.
 
@@ -1263,7 +1236,6 @@ Dans ce cadre, certains préfets ont proposé des communes à la carence, puis �
 [^74]: 74 Cf. supra, chapitre I.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 Une autre divergence d’appréciation concerne l’application de l’exemption. Certains préfets proposent parfois l’exemption car une commune est sur une trajectoire permettant d’atteindre à terme les 20 % ou 25 % de logements sociaux. La commission s’oppose à cette position, en considérant qu’il est discutable d’exempter une commune simplement parce qu’elle respecte la loi75.
 
@@ -1296,7 +1268,6 @@ Sans remettre en cause les compétences confiées au préfet de département ni 
 [^77]: 77 Art. L. 302-7 du CCH. 78 Art. L. 302-7 du CCH. 79 Courrier adressé par le préfet de région Auvergne-Rhône-Alpes à la Cour des comptes.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1351,7 +1322,6 @@ L’instruction du gouvernement relative aux conditions de réalisation du bilan
 [^80]: 80 Art. 302-8 du CCH. Objectif pour le triennal 2014-2016 : produire 25 % des logements sociaux manquants. Triennal 2017-2019 : produire 33 % des logements manquants. Triennal 2020-2022 : 50 %. Triennal 2022-2025 :100 %.
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 Sur l’ensemble du territoire métropolitain, alors que les logements sociaux produits sur la période 2014-2016 dans les communes SRU ont augmenté d’environ 25 % par rapport à 2011-2013, ce qui peut témoigner des dynamiques en place, la part de ces communes n’ayant pas atteint leur objectif de rattrapage et qui sont donc « sanctionnables » à ce titre est passée de 39 à 45 %. Au terme du triennal 2017-2019, la progression n’est que de 12 % et le nombre de communes n’ayant pas atteint leur objectif demeure de 550, soit 53 % des communes soumises SRU81.
 
@@ -1396,7 +1366,6 @@ Depuis la loi Égalité et citoyenneté, qui a traduit la volonté du législate
 [^87]: 87 Entretien avec le DDTM des Alpes-Maritimes, le 13 novembre 2019. 88 Cf. Françoise Zitouni, Obligation de réalisation de logements sociaux : un difficile équilibre entre contrainte étatique et émancipation intercommunale, Revue du Droit Immobilier, 2017, pp.466 et ss. 89 Art. L. 302-8 du CCH.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 La situation actuelle n’est donc pas satisfaisante. Elle alimente un soupçon exprimé à l’encontre des préfets, comme l’expriment les mentions de « laxisme » évoqué par la Fondation Abbé Pierre ou les divergences avec certaines positions de la commission nationale SRU relatives à l’exemption ou à la mise en carence. Ces faiblesses placent les services déconcentrés de l’État dans une situation délicate en les conduisant à ne pas appliquer strictement la loi, avec l’assentiment implicite de l’administration centrale. Enfin, l’impossibilité effective d’atteindre l’objectif fixé dans le délai établi peut conduire à décourager de nombreux élus.
 
@@ -1439,7 +1408,6 @@ De fait, l’objectif de mixité sociale, pourtant affiché dans de nombreuses p
 [^92]: 92 Courrier de la DHUP du 12 décembre 2020 adressé à la Cour des comptes. 93 Cf. annexe n° 5 « Situation des communes vis-à-vis de l’échéance de 2025 ». 94 Mixité sociale dans l’habitat, revue de la littérature dans une perspective comparative, Paris, La Documentation française/Halde, 2008. 95 Hacène Belmessous, Mixité sociale, une imposture : retour sur un mythe, 2006.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 Les effets de l’article 55 de la SRU sur l’amélioration de la mixité sociale ne sont d’ailleurs pas réellement évalués. L’analyse des bilans triennaux établis par le commission SRU met en lumière que le dispositif de l’article 55 a permis d’engager un effort de rattrapage dans les communes en déficit, insistant ainsi sur l’aspect quantitatif de la production du logement social, avec une vision en stock. Mais les déséquilibres dans la répartition des logements sociaux entre territoires restent importants96, y compris au sein même des communes97. L’étude précitée de Grégoire Fauconnier, réalisée dans le département des Yvelines entre 2002 et 2016, tend à montrer que « la loi SRU se traduit bel et bien par l’implantation de logements sociaux dans les communes déficitaires. Cependant, le pourcentage de logements sociaux n’augmente que modérément à cause de la construction parallèle de logements privés. Enfin, il y a de quoi s’interroger sur la nature « sociale » des logements réalisés dans le cadre de l’application de la loi SRU tant leurs caractéristiques semblent en fait limiter la mixité »98.
 
@@ -1468,7 +1436,6 @@ Ainsi, la mise en œuvre d’une politique de droit au logement tournée vers le
 [^99]: 99 Articles L. 302 5 à L. 302 9 4 et R. 302 19 du CCH. 100 Magali Busseuil, La mixité sociale dans les politiques de répartition et d’attribution des logements sociaux, HAL, 2017.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 L’objectif de mixité sociale paraît ainsi particulièrement difficile à décliner dans une stratégie opérationnelle cohérente. Il est donc nécessaire que les stratégies locales de peuplement soient partagées par tous les acteurs locaux, qu’elles fassent l’objet d’une forte appropriation politique, qu’elles soient appliquées avec constance et dans la durée en résistant, le cas échéant, aux décisions d’urgence et que dans l’aire urbaine existent des alternatives pour continuer de proposer des solutions aux ménages qui sont les plus en difficulté. La loi Égalité et citoyenneté du 27 janvier 2017 vise ainsi à clarifier les critères d’attribution des logements sociaux et à atteindre une meilleure répartition du parc de logement social au sein des villes et des quartiers.
 
@@ -1511,7 +1478,6 @@ Autre proposition d’extension de l’inventaire, certains maires suggèrent d�
 [^103]: 103 Entretien avec le maire de Sainte-Foy-lès-Lyon, le 23 septembre 2020. 104 Grégoire Fauconnier, Logement social et application de la loi SRU, précité. 105 En ce sens, courrier du 7 décembre 2020 adressé à la Cour des comptes par le maire de Villenave d’Ornon, également courrier du 10 décembre 2020 du maire de Sainte-Foy-lès-Lyon.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 De façon plus générale, il est suggéré de prolonger le calendrier de réalisation des objectifs au-delà de la date butoir de 2025 ou d’étendre la période de référence du bilan de trois à cinq ans, les opérations de construction de logements sociaux, souvent longues à monter au plan local, s’étalant fréquemment sur des temps supérieurs à la période triennale.
 
@@ -1552,7 +1518,6 @@ Initialement, cet outil était conçu comme destiné prioritairement aux commune
 [^109]: 109 Art. L. 302-9-1 du CCH. 110 Instruction du gouvernement du 30 juin 2015 relative au renforcement de l’application des obligations pour les communes soumises à l’article L. 302-5 du CCH à l’issue du bilan de la quatrième période triennale 2011-2013.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 <!-- tableau id=p078-t138 pages=78 -->
 - **Titre** : Tableau n° 5 : nombre des communes ayant un contrat de mixité sociale par région
@@ -1609,7 +1574,6 @@ Au total, conçus comme des instruments de dialogue et de mobilisation des outil
 111Analyse communiquée par la DHUP. 112Article L. 151-41 du code de l’urbanisme. 113Article L. 151-15 du code de l’urbanisme. 114Article L. 151-28 du code de l’urbanisme. 115 Cf. Chapitre II I -C -2 - du présent rapport. 116 Fondation Abbé Pierre, Loi SRU (…). Palmarès 2014-2016.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 à écarter le constat de carence d’une commune, ces contrats de mixité sociale gagneraient à être plus précis dans leur contenu, qu’il s’agisse des engagements de l’État comme de la commune quant aux outils qu’elle mobilisera dans le cadre du PLU, mais aussi des objectifs de production qui doivent être chiffrés très explicitement117. Trop souvent en effet ces contrats se limitent à une simple revue des projets en cours. Ce chiffrage figurant dans les contrats permettrait d’éviter un détournement de leur usage et une signature par un exécutif local peu disposé à mettre en œuvre les actions nécessaires.
 
@@ -1646,7 +1610,6 @@ C’est notamment le cas de la communauté urbaine du Grand Poitiers.
 [^120]: 120 Art. L. 302-8 I du CCH. 121 Art. 130 de la loi Élan. 122 Entretien avec la Métropole européenne de Lille, le 26 novembre 2019. 123 Liste des EPCI expérimentateurs à fixer par décret pris après avis du CRHH, adoption avant le 31 décembre 2019 par l’organe délibérant de l’EPCI et les communes à une majorité qualifiée. 124 Cour des comptes, L’organisation territoriale en région Île-de-France, référé du 31 octobre 2017.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Une expérience originale : la demande d’exemption des obligations SRU
 
@@ -1687,7 +1650,6 @@ Par ailleurs, ce contrat est également signé par la métropole et les bailleur
 [^125]: 125 Cf. Chapitre I I -B - du présent rapport. 126 Courrier adressé à la Cour des comptes précité. 127 Contrat de mixité sociale 2017-2022.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -1722,7 +1684,6 @@ Ces services se sont adaptés aux différentes évolutions des règles applicabl
 Mais si le nombre de logements locatifs sociaux a progressé, il n’en va pas de même de leur taux, rapporté à l’ensemble des résidences principales. En d’autres termes, l’article 55 n’aura que faiblement contribué à développer la mixité sociale, et l’objectif n’est donc que partiellement atteint. Ce constat en demi-teinte explique les incertitudes et les interrogations exprimées quant à la possibilité pour l’ensemble des communes déficitaires d’atteindre l’objectif prévu pour 2025. Alors que les projections établies par les services de l’État ou par la commission nationale SRU tendent à confirmer qu’une fraction significative des collectivités concernées ne pourra pas remplir ses obligations au terme des deux dernières périodes triennales à venir, la question d’une modification de certaines dispositions de l’article 55 de la loi SRU se pose.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 Sans remettre en cause cet article dans son principe ni ses objectifs, et en conservant à l’esprit les résultats déjà obtenus, la principale voie d’adaptation qui est proposée à l’issue de cette enquête est de prendre en compte de façon plus fine les spécificités des communes concernées et de retenir une application différenciée du dispositif selon les situations locales. Une telle orientation est susceptible de s’intégrer dans le cadre d’évolutions législatives futures.
 
@@ -1743,7 +1704,6 @@ Plus largement, les observations relatives à l’objectif de mixité sociale, �
 <!-- /sommaire -->
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des personnes et organismes rencontrés
 
@@ -1866,7 +1826,6 @@ Nice et conseillère métropolitaine déléguée de la métropole Nice Côte d�
 - Commune de Mandelieu
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 Commune Le Cannet
 
@@ -1985,7 +1944,6 @@ Délégué du président pour l’urbanisme et l’aménagement de l'espace -Com
 - Maire de Sainte Foy-lès-Lyon
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : schéma de fonctionnement de l’article 55 de la loi SRU
 
@@ -2000,7 +1958,6 @@ ANNEXES
 ##### Annexe n° 3 : carte des communes soumises SRU au 1er janvier 2019
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 ##### Annexe n° 4 : carte des 280 communes carencées – 2017-2019
 
@@ -2021,7 +1978,6 @@ ANNEXES
 Source : DHUP, « Guide pratique de la mise en œuvre de l’article 55 de la loi SRU », Octobre 2019
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 ##### Annexe n° 6 : bilan 2017-2019 actualisé en 2020 (source DHUP)
 
@@ -2032,7 +1988,6 @@ ANNEXES
 99
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 ##### Annexe n° 7 : situation des communes vis-à-vis de l’échéance 2025 (Source DHUP)
 
@@ -2043,7 +1998,6 @@ ANNEXES
 101
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Pour les communes devant atteindre 20 % de part de LLS en 2025, il faudrait cinq ans en moyenne pour atteindre l’objectif selon le scénario haut et 14 ans dans le scénario moyen. Le nombre d’années nécessaire augmente en fonction de l’écart en points à l’objectif. À titre d’exemple, pour les 13 communes dont l’écart de points est compris entre 10 et 11 points, 10 années sont nécessaires dans le scénario haut, 24 dans le scénario moyen.
 

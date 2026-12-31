@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2018
 
@@ -95,7 +94,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Relations avec les collectivités territoriales
 
@@ -110,7 +108,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -133,7 +130,6 @@ En 2018, le Gouvernement décide de poursuivre le soutien apporté à l’invest
 (1) La LFI 2017 est présentée au format de la maquette budgétaire retenue pour la programmation 2018-2020 ; elle est également retraitée des modifications de périmètre et de transferts impactant la mission en PLF 2018.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Relations avec les collectivités territoriales Mission 9 -->
 
 <!-- tableau id=p009-t152 pages=9 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU GRAND PLAN D’INVESTISSEMENT
@@ -174,7 +170,6 @@ En termes de financement, des instruments budgétaires seront mobilisés via une
 <!-- /tableau -->
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Relations avec les collectivités territoriales Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2018 -->
 
 ### OBJECTIF MRC.2 : Assurer la péréquation des ressources entre collectivités
 
@@ -199,7 +194,6 @@ En termes de financement, des instruments budgétaires seront mobilisés via une
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2018 Relations avec les collectivités territoriales RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -223,7 +217,6 @@ En termes de financement, des instruments budgétaires seront mobilisés via une
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Relations avec les collectivités territoriales Mission RÉCAPITULATION DES CRÉDITS PLF 2018 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -243,7 +236,6 @@ En termes de financement, des instruments budgétaires seront mobilisés via une
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2018 Relations avec les collectivités territoriales ANALYSE DES COÛTS Mission 13 -->
 
 ## ANALYSE DES COÛTS
 
@@ -262,7 +254,6 @@ Le programme 122 « Concours spécifiques et administration » bénéficie en ef
 Ainsi, le montant total de crédits du programme « Concours spécifiques et administration », après déversement, s’établit à 261 M€ en crédits complets, contre des crédits directs de 249 M€.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Relations avec les collectivités territoriales Mission ANALYSE DES COÛTS PLF 2018 -->
 
 ### PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
 
@@ -301,7 +292,6 @@ Mission « Administration générale et territoriale de l'État » -11 162
 D’un point de vue méthodologique, les règles et conventions adoptées lors de la préparation du PAP 2018 de la mission « Relations avec les collectivités territoriales » se caractérisent par leur stabilité par rapport à l’exercice 2017.
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 119 -->
 
 # Concours financiers aux collectivités territoriales et à leurs groupements
 
@@ -319,7 +309,6 @@ D’un point de vue méthodologique, les règles et conventions adoptées lors d
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -340,7 +329,6 @@ Au travers des dotations de décentralisation, le programme 119 assure égalemen
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 119 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -379,7 +367,6 @@ En 2016, la proportion de projets subventionnés par la DETR ayant bénéficié 
 Il est proposé ici de fixer une cible légèrement inférieure à celle du précédent quinquennat, soit 55 % au lieu de 60 %. En effet, cet indicateur a pour but d’orienter la DETR vers des projets structurants, en évitant le saupoudrage, tout en maintenant un niveau raisonnable de financement par ce dispositif. Cependant, la fixation d'une cible trop élevée pourrait conduire à dissuader les préfets de concentrer l’enveloppe sur quelques projets particulièrement importants pour le département (projets dont la subvention dépasserait la fourchette comprise entre 25 % et 35 % du montant total de l'opération). Cette nouvelle cible à 55 % correspond à la prévision pour 2018.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2018 -->
 
 ### INDICATEUR 1.2 Délai séparant la décision de subvention de la fin de réalisation du projet
 
@@ -406,7 +393,6 @@ L’objectif de limiter la durée des opérations à deux ans nécessite un effo
 Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inférieur à 24 mois) de cet indicateur sont stables par rapport aux années précédentes, bien que le délai moyen, tout en satisfaisant toujours la cible, se soit légèrement dégradé en 2016 (19,5 mois contre 18,4 en 2015).
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -443,7 +429,6 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -478,7 +463,6 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 119 21 -->
 
 <!-- tableau id=p021-t237 pages=21 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -491,7 +475,6 @@ Les prévisions 2017 et 2018, ainsi que la cible pour 2020 (délai moyen inféri
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ### DÉPENSES FISCALES1
 
@@ -514,7 +497,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^2]: 2 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2017 ou 2016) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 23 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -552,7 +534,6 @@ Les mesures de transfert, d’un montant de 4,5 M€ en AE et en CP, corresponde
 - la compensation annuelle due par l’État au département de la Somme au titre du transfert de propriété du domaine public fluvial de l'écluse de Sormont (+0,02 M€).
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -596,7 +577,6 @@ Trois dotations d'investissement du programme 119, figurant dans l'action n° 1,
 - -a dotation politique de la ville (DPV). Les AE sont notifiées et engagées lors de l’octroi de la subvention, tandis que les CP ne sont mandatés qu’au fur et à mesure de l’avancement des travaux sur plusieurs années.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 25 -->
 
 En 2017 et 2018, le fonds exceptionnel de soutien aux régions (action n° 3, cf. infra) fait également l'objet d'une consommation pluriannuelle (la totalité des 450 M€ d'AE a été notifiée en 2017 mais il reste 250 M€ de CP à mandater en 2018).
 
@@ -619,7 +599,6 @@ En 2017 et 2018, le fonds exceptionnel de soutien aux régions (action n° 3, cf
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -661,7 +640,6 @@ Porté à 996 M€ en 2017, le niveau de la DETR est stabilisé en 2018.La confi
 La loi de finances pour 2015 a créé une dotation politique de la ville (DPV) en substitution de la dotation de développement urbain (DDU), visant à renforcer le soutien aux communes de métropole et d'outre-mer particulièrement défavorisées et présentant des dysfonctionnements urbains.
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 27 -->
 
 Les communes des départements d’outre-mer de plus de 5 000 habitants, faisant l’objet d’une convention pluriannuelle avec l’Agence nationale pour la rénovation urbaine (ANRU)ou comprenant un quartier prioritaire visé en priorité par le nouveau programme national de renouvellement urbain (NPRU), sont éligibles à cette dotation. La quote-part dont elles bénéficient est calculée sur la base d’un ratio de population majoré de 33 %.
 
@@ -684,7 +662,6 @@ En 2018, la DSIL sera composée de deux parts :
 - une première part(615 M€) sera consacrée au financement des grandes priorités d’investissement définies entre l’État et les communes et intercommunalités (440 M€ dédiés en LFI 2017) : rénovation thermique, transition énergétique, développement des énergies renouvelables, mise aux normes et sécurisation des équipements publics, développement d’infrastructures en faveur de la mobilité ou de la construction de logements, développement du numérique et de la téléphonie mobile, bâtiments scolaires, réalisation d’hébergements et d’équipements publics rendus nécessaires par l’accroissement du nombre d’habitants ; Cette part sera également destinée au financement des contrats de ruralité lancés en 2016 et signés entre les intercommunalités et le représentant de l’État (cette enveloppe était placée en 2017 sur le programme 112 dont le CGET est responsable). Les opérations financées dans ce cadre visent à favoriser l’accessibilité des services et des soins, à développer l’attractivité, à stimuler l’activité des bourgs-centres, à développer le numérique et la téléphonie mobile et à renforcer la mobilité, la transition écologique et la cohésion sociale.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - une deuxième part(50 M€) sera alloués aux communes et intercommunalités qui s’engagent dans une démarche de maîtrise de leurs dépenses de fonctionnement, sur la base d'un projet de modernisation dans le cadre d'un contrat avec le représentant de l’État.
 
@@ -718,7 +695,6 @@ La dotation communale d’insularité créée par la loi de finances pour 2017 e
 Une part de la dotation de soutien à l’investissement local sera consacrée à soutenir les collectivités territoriales dans la mise en œuvre des initiatives retenues par le Grand plan d’investissement (rénovation thermique, transports durables, modernisation de l’action publique).
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 29 -->
 
 ACTION N° 02 3,6 %
 
@@ -769,7 +745,6 @@ ACTION N° 03 5,9 %
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p030-t156 pages=30 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -813,7 +788,6 @@ ACTION N° 04 7,4 %
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 31 -->
 
 L’action n°04 regroupe la dotation générale de décentralisation (DGD) attribuée aux départements afin d’assurer la compensation financière des charges qui leur sont transférées.
 
@@ -851,7 +825,6 @@ Elle comprend notamment :
 - la DGD Corse qui correspond à une partie de la compensation des charges résultant des transferts de compétences inscrits dans la loi n° 2002-92 du 22 janvier 2002 relative à la Corse, pour 187 M€. La diminution du montant par rapport à 2017 s'explique par la suppression de la dotation de continuité territoriale de la Corse (90,1 M€), incluse dans sa DGD jusqu'en 2017, qui est compensée à partir de 2018 par la fraction de TVA qui lui sera allouée au même titre que les autres régions ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 - la DGD versée au STIF en compensation du transfert des charges exposées au titre des transports scolaires en Île-de-France, par la loi n° 2004-809 du 13 août 2004 relative aux libertés et responsabilités locales et des transferts des services participant à l’exercice des compétences transférées au STIF par la loi du 13 août 2004 précitée, dont le montant définitif s’élève à 128,1 M€ ;
 
@@ -887,7 +860,6 @@ L’action n°06 regroupe les crédits de la dotation générale de décentralis
 Ce concours vise à financer le transfert de l’organisation et du financement des transports scolaires aux collectivités ayant la qualité d’autorité organisatrice des transports urbains. En effet, la loi n° 83-663 du 22 juillet 1983 a prévu que la responsabilité de l'organisation et du fonctionnement des transports scolaires est exercée par les départements et à l'intérieur des périmètres des transports urbains, par les autorités compétentes pour l'organisation des transports urbains (communes, groupements de communes et syndicats mixtes).
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2018 Concours financiers aux collectivités territoriales et à leurs groupements JUSTIFICATION AU PREMIER EURO Programme n° 119 33 -->
 
 ### DGD - Concours particulier en faveur des ports maritimes (53,2 M€ en AE = CP)
 
@@ -918,7 +890,6 @@ Ce concours a été créé en 2012 afin de compenser le transfert des voies d’
 A partir de 2018, le montant est majoré de 0,02 M€ en raison d'un transfert de crédits vers le programme 119 au titre du transfert de propriété de l'écluse de Sormont au département de la Somme(cf. supra dans la partie « Mesures de transferts »).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Concours financiers aux collectivités territoriales et à leurs groupements Programme n° 119 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p034-t156 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -933,7 +904,6 @@ A partir de 2018, le montant est majoré de 0,02 M€ en raison d'un transfert d
 L'action n° 07 contenait en 2017 les crédits de l'enveloppe de la DSIL consacrée au financement des « pactes métropolitains d'innovation » et gérés par le CGET.
 
 <!-- p. 35 -->
-<!-- entete-page: PROGRAMME 122 -->
 
 # Concours spécifiques et administration
 
@@ -951,7 +921,6 @@ L'action n° 07 contenait en 2017 les crédits de l'enveloppe de la DSIL consacr
 <!-- /sommaire -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Concours spécifiques et administration Programme n° 122 PROJET ANNUEL DE PERFORMANCES PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -968,7 +937,6 @@ Le programme 122 « Concours spécifiques et administration », qui comprend tro
 INDICATEUR 1.1 Délai moyen de versement de l'aide aux collectivités locales pour leurs biens non assurables dans le cadre de la procédure d'indemnisation pour les dommages causés par les intempéries
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2018 OBJECTIFS ET INDICATEURS DE PERFORMANCE Concours spécifiques et administration Programme n° 122 37 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -999,7 +967,6 @@ Mode de calcul : cet indicateur est renseigné annuellement par l’élaboration
 En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à 2015 (10,26 mois) mais demeure toujours en deçà de la cible fixée pour 2020 (6 mois).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1028,7 +995,6 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 <!-- /tableau -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2018 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Concours spécifiques et administration Programme n° 122 39 -->
 
 ### 2017 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1055,7 +1021,6 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Concours spécifiques et administration Programme n° 122 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2018 -->
 
 <!-- tableau id=p040-t237 pages=40 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1074,7 +1039,6 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1090,7 +1054,6 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -1126,7 +1089,6 @@ En 2016, le délai moyen (7,03 mois) s’est nettement amélioré par rapport à
 Sur le programme 122 la majorité des crédits sont en AE=CP. Ceci explique pourquoi plus de 80% des AE nouvelles 2018 sont couvertes par des CP la même année. Le décaissement sur plusieurs années ne concerne que les catastrophes naturelles et les TDIL. Notons sur ce point que la suppression de la réserve parlementaire à compter de 2018 minore en parallèle le montant des CP restant à payer jusqu’en 2024.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1162,7 +1124,6 @@ Depuis 2009, la mission « relations avec les collectivités territoriales » co
 Le montant des autorisations d’engagement et des crédits de paiement ouverts en loi de finances initiale au titre de cette subvention ont été de 5 M€ en 2009, puis de 10 M€ en 2010, 2011 et 2013. En 2018, aucun crédit nouveau n’est ouvert au titre de cette subvention. Pour financer les communes touchées par les dissolutions et transferts d’unités intervenus de 2011 à 2017 et ceux programmés pour l’année 2018, des redéploiements internes de crédits seront effectués.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 <!-- tableau id=p044-t156 pages=44 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1204,7 +1165,6 @@ Enfin il est à noter, pour assurer le fonctionnement du comité des finances lo
 La DGCL dispose de plusieurs outils informatiques structurants destinés à l’amélioration et la simplification des relations avec les collectivités locales, notamment le programme ACTES (réglementaire et budgétaire), COLBERT, ASPIC/BANATIC, E-CCEN, ORIP2.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2018 JUSTIFICATION AU PREMIER EURO Concours spécifiques et administration Programme n° 122 45 -->
 
 Il est à noter que le budget prévisionnel reflète la montée en gamme de l’application ACTES-BUDGETAIRES-ODM qui se trouve inscrite dans la loi de modernisation de l’action publique territoriale et d’affirmation des métropoles promulguée le 29 janvier 2014, et permet ainsi de faire face à deux échéances majeures : la dématérialisation obligatoire des budgets pour les métropoles dans un délai de 3 ans (2017), et la dématérialisation obligatoire des budgets pour les collectivités de plus de 50 000 habitants dans un délai de 5 ans (2019).
 
@@ -1246,7 +1206,6 @@ Aux termes de l’article 55 de la loi organique n°99-209 du 19 mars 1999, la d
 À compter de 2010, en application de l'article 55 de la loi organique n°99-209 du 19 mars 1999 relative à la Nouvelle-Calédonie dans sa rédaction issue de l'article 7 de la loi organique n°2009-969 du 3 août 2009, cette dotation évolue chaque année comme le taux prévisionnel de la moyenne annuelle de l'indice des prix à la consommation (hors tabac) et de la moitié du taux d'évolution du PIB en volume de l'année en cours, sous réserve que celui-ci soit positif, soit pour 2017 +2,1%.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Concours spécifiques et administration Programme n° 122 JUSTIFICATION AU PREMIER EURO PLF 2018 -->
 
 En outre, par exception, et conformément à l’article 55-1 de la LO précitée, le droit à compensation des charges d’investissement dans les lycées évolue chaque année dans la même proportion que la variation de la moyenne sur 4 trimestres de l’indice du coût de la construction en Nouvelle-Calédonie. Pour 2018, le taux d’indexation de cette part de la DGC est de 0,2868% soit une hausse de 0,89 M€.
 
@@ -1271,7 +1230,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 <!-- /tableau -->
 
 <!-- p. 47 -->
-<!-- entete-page: ANNEXE 1 -->
 
 # Objectifs et indicateurs de résultats des prélèvements sur recettes
 
@@ -1280,7 +1238,6 @@ Les crédits de la dotation globale de compensation (DGC) allouée à Saint-Mart
 ### OBJECTIFS ET INDICATEURS DE RÉSULTATS DES PRÉLÈVEMENTS SUR RECETTES
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2018 -->
 
 ## PRÉSENTATION STRATÉGIQUE
 
@@ -1297,7 +1254,6 @@ Par ailleurs, la péréquation assise sur les ressources des collectivités terr
 En 2018 cette dynamique de développement de la péréquation assise sur les ressources des collectivités locales va se stabiliser à un niveau élevé, avec la reconduction des ressources du FPIC à 1 Md€.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2018 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 49 -->
 
 ## CONCOURS FINANCIERS AUX COMMUNES ET GROUPEMENTS DE COMMUNES, AUX DÉPARTEMENTS ET AUX RÉGIONS
 
@@ -1343,7 +1299,6 @@ La prévision pour 2018 reste stable et correspond à la cible fixée pour 2017 
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2018 -->
 
 Précisions méthodologiques
 
@@ -1383,7 +1338,6 @@ Précisions méthodologiques
 L’indicateur traduit l’effort spécifique fourni en faveur de la redistribution à chaque niveau de collectivités. Les dotations de péréquation étant les plus efficaces pour réduire les inégalités, l'augmentation de leur poids relatif se traduit par un renforcement structurel de la portée péréquatrice des dotations. Par exemple, le premier sous-indicateur traduit l’effort spécifique fourni en faveur de la redistribution au niveau des communes. Ces dotations se révèlent particulièrement efficaces en termes d’intensité péréquatrice : un euro de dotations péréquatrices réduit deux fois plus les inégalités qu’un euro de dotations compensatrices (dotation forfaitaire notamment). A l’inverse, la capacité correctrice de la dotation forfaitaire décroît au fil des années sous l’effet de l’intégration de certaines compensations fiscales (et notamment de la compensation de la suppression de la part salaires de la taxe professionnelle). Il s’agit donc de mesurer par le biais de ce sous-indicateur le renforcement structurel, au sein de l’ensemble de la dotation globale de fonctionnement (DGF), des leviers les plus efficaces pour répondre à l’objectif constitutionnel de développement de la péréquation.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2018 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 51 -->
 
 Explications sur la construction de l’indicateur :
 
@@ -1428,7 +1382,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La prévision 2018 traduit l’objectif de stabilisation de la péréquation horizontale, avec le maintien des montants du FPIC (1 Md€ en 2016, reconduit en 2017 et en 2018).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 PLF 2018 -->
 
 ### OBJECTIF N° 3 Renforcer et achever la couverture du territoire par l’intercommunalité
 
@@ -1463,7 +1416,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 La progression de cet indicateur pour les communautés de communes indique la montée en puissance de l’intégration des EPCI et tient compte des niveaux de réalisation des années précédentes.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2018 Objectifs et indicateurs de résultats des prélèvements sur recettes Annexe 1 53 -->
 
 ### INDICATEUR 3.2 Rapport entre la population regroupée dans des EPCI à fiscalité professionnelle unique (FPU) et la population totale regroupée en EPCI
 
@@ -1486,7 +1438,6 @@ Source des données : cet indicateur est renseigné annuellement par la DGCL.
 Les prévisions tiennent compte des niveaux de réalisation en 2017 dont la progression a été importante du fait de la recomposition du paysage intercommunal.
 
 <!-- p. 55 -->
-<!-- entete-page: ANNEXE 2 -->
 
 # Concours financiers de l'État aux collectivités territoriales
 
@@ -1495,7 +1446,6 @@ Les prévisions tiennent compte des niveaux de réalisation en 2017 dont la prog
 ### CONCOURS FINANCIERS DE L'ÉTAT AUX COLLECTIVITÉS TERRITORIALES
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Concours financiers de l'État aux collectivités territoriales Annexe 2 PLF 2018 -->
 
 Avertissement
 
@@ -1531,7 +1481,6 @@ Le présent tableau retrace les concours de l’État aux collectivités territo
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2018 Concours financiers de l'État aux collectivités territoriales Annexe 2 57 -->
 
 <!-- tableau id=p057-t202 pages=57 -->
 | En millions d’euros ; en autorisations d’engagement (AE) | LFI 2017 | PLF 2018 à périmètre constant | Évolution PLF constant / LFI 2017 | Mesures de transfert et de périmètre en PLF 2018 | PLF 2018 à périmètre courant |

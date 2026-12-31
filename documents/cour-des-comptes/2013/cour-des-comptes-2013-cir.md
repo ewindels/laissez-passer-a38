@@ -60,7 +60,6 @@ conditions de conditions de conditions de conditions de maîtrise du maîtrise d
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 ##### CHAPITRE II - UN INSTRUMENT AVANTAGEUX, D’UN COUT
 
@@ -119,7 +118,6 @@ conditions de conditions de conditions de conditions de maîtrise du maîtrise d
 <!-- /sommaire -->
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### III - La méthode de calcul et de constatation du crédit d’impôt
 
@@ -149,7 +147,6 @@ La Cour a cherché à parangonner ce crédit d’impôt avec les mécanismes d�
 Elle a, dans le même temps, rencontré un ensemble de groupements, fédérations et confédérations patronales représentatifs des 1 Cour des comptes, Rapport public thématique, Le financement public de la recherche, un enjeu national. La Documentation française, juin 2013, 283 p., disponible sur www.ccomptes.fr différentes catégories d’entreprises concernées par le CIR, ainsi que l’ordre des experts comptables ou encore l’agence française des investissements internationaux.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Enfin, des investigations sur la gestion et le contrôle du crédit d’impôt recherche ont été menées sur pièces et sur place aux différents niveaux d’intervention de la direction générale des finances publiques (DGFiP) : administration centrale, directions régionales, directions nationales spécialisées dans les enquêtes fiscales, les vérifications nationales et internationales ou les grandes entreprises.
 
@@ -174,7 +171,6 @@ Le crédit d’impôt recherche français est aujourd’hui le mécanisme de sou
 Or, du fait des mécanismes qui permettent aux entreprises de reporter durant quatre exercices leur droit à crédit d’impôt et de la mise en œuvre du plan de relance (2009-2010), le niveau de la dépense fiscale incluse dans la première partie des lois de finances est bien plus faible. En 2013, un ressaut de 1,05 Md€ a été intégré dans le budget de l’État. En 2014, un ajustement d’une ampleur plus importante sera nécessaire : il devra être d’au moins 2 Md€, correspondant à une dépense fiscale d’au moins 5,3 Md€. La dynamique du CIR devrait se poursuivre par la suite pour converger rapidement vers 6 Md€, puis 7 Md€.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Entre 2007 et 2011, le nombre d’entreprises déclarant du CIR a doublé pour atteindre 19 700, soit 0,5 % des entreprises. Les dépenses déclarées ont connu une évolution beaucoup moins marquée, qui s’inscrit dans la ligne de celle constatée durant les années précédentes. Le triplement du crédit d’impôt constitué par les entreprises au titre du CIR est ainsi, pour une très large part, lié au nouveau taux du crédit d’impôt. En 2011, les entreprises de moins de 250 salariés représentent 88 % des déclarants et 35 % du crédit d’impôt. Près de 90 % des déclarations portent sur des dépenses de R&D inférieures à 1 M€.
 
@@ -203,7 +199,6 @@ La Cour a également examiné certains ajustements de nature à assurer une meil
 [^2]: 2 Cour des comptes, Rapport public thématique : les prélèvements fiscaux et sociaux en France et en Allemagne. La Documentation française, Mars 2011, disponible sur www.ccomptes.fr
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Enfin, afin de garantir que le crédit d’impôt soit bien utilisé pour son objet, la Cour estime que le bénéfice du CIR pourrait être réservé aux groupes dont les conventions d’intégration fiscale prévoient le retour du crédit d’impôt à la filiale qui a effectué les recherches éligibles au CIR.
 
@@ -244,7 +239,6 @@ Sur la base de ces analyses, la Cour formule 17 recommandations. Elle considère
 \12. cibler la programmation des contrôles fiscaux sur la base d’une analyse de risque et d’une intégration, dans le système d’information du ministère de l’économie et des finances, du suivi de la créance et de ses rectifications ;
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 \13. dématérialiser la déclaration de CIR.
 
@@ -273,7 +267,6 @@ Cinq ans après la mise en œuvre de la réforme de 2008, l’Assemblée nationa
 Pour ce faire, outre les éléments de procédure figurant dans l’avertissement, la Cour s’est dotée d’une capacité d’analyse et de simulation des bénéficiaires et du coût du dispositif. Elle a ainsi retraité les bases des déclarations de CIR pour les années 2007, 2009, 2010 et 2011. Les chiffrages présentés dans le dernier chapitre en réponse à la question de la maîtrise du dispositif ont ainsi été réalisés à partir des 19 700 déclarations effectuées par les entreprises en 2011. Il en va de même des estimations sur la dynamique prévisible de la dépense fiscale, qui sont présentées au chapitre II : celle-ci devrait en effet atteindre au minimum 5,3 Md€ en 2014 et converger rapidement vers 6 Md€, puis 7 Md€. 3 La croissance potentielle du PIB qui est utilisée par le gouvernement dans la présentation des programmes de stabilité à la Commission européenne et au Conseil de l’Union européenne est la croissance maximale que peut atteindre une économie à un moment donné compte tenu des possibilités de variation de ses facteurs de production.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Le rapport est organisé en cinq chapitres qui analysent successivement :
 
@@ -314,7 +307,6 @@ Le crédit d’impôt recherche permet aux entreprises d’imputer en réduction
 Ce crédit d’impôt a été créé en 1983, sur un mode très proche de celui instauré deux ans plus tôt aux États-Unis. Il équivalait alors à 25 % de l’accroissement des dépenses de recherche d’une entreprise d’une année sur l’autre et était plafonné à 3 MF (457 347 €). Etaient éligibles les dépenses de personnel de recherche, les amortissements des dépenses immobilisées en vue d’opérations de recherche, des frais de fonctionnement (fixés forfaitairement à 55 % des dépenses de personnel), auxquels s’ajoutaient les dépenses externalisées en direction d’acteurs publics et les frais de prise et de maintenance de brevets.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 De sa création à 2003, le dispositif  a été progressivement étendu, tout en conservant la même architecture4 :
 
@@ -353,7 +345,6 @@ Ainsi, la part calculée sur l’accroissement des dépenses de recherche et dé
 Ces réformes successives ont conduit à multiplier par deux et demi le nombre d’entreprises concernées et par dix l’avantage fiscal accordé au titre du CIR. En moyenne, entre 1991 et 2003, la créance constituée par les entreprises était de 500 M€ pour 7 200 déclarants. À la suite des réformes de 2004 et 2006, le nombre de déclarants s’établit à 9 800 en 2007 et le droit à crédit d’impôt à 1,8 Md€. Avec la refonte du dispositif en 2008, la créance passe à 4,5 Md€ dès 2008 pour 13 400 déclarants. En 2011, 19 700 entreprises déclarent du CIR pour un droit à crédit d’impôt de 5,2 Md€.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ## II - Une réforme adoptée sur la base de chiffrages
 
@@ -396,7 +387,6 @@ Le dispositif proposé dans le projet de loi de finances est beaucoup plus large
 La réforme de 2008 a été annoncée alors que la transformation du CIR de 2004, avec l’introduction d’une part en volume, n’était pas encore pleinement à l’œuvre, du fait des mécanismes de liquidation du crédit d’impôt sur quatre exercices. L’évolution de la dépense fiscale reste ainsi limitée en 2007 : elle passe de 470 M€ en 2003 à 1 000 M€, soit une hausse de 113 %, le plein effet des réformes de 2004 et 2006 pour les finances publiques ne devant intervenir qu’en 2010.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le changement de régime du CIR dans le projet de loi de finances pour 2008 est antérieur à l’obligation de réaliser des études d’impact à l’appui des textes législatifs7. Le projet de loi de finances n’en comporte donc pas.
 
@@ -440,7 +430,6 @@ Cette sous-estimation était déjà manifeste en 2007. Ainsi le rapport du Séna
 Dans sa note du 29 octobre 2007, la direction générale du Trésor et des politiques économiques faisait état de chiffrages encore supérieurs, qui se sont révélés globalement concordants avec la réalité. Constatant que la réforme prévue dans le projet de loi de finances « va mécaniquement entraîner une forte augmentation de la dépense publique en faveur de la R&D privée », elle estime le surcoût annuel de la réforme à « 2,3 Md€ en 2013 par rapport au scénario sans réforme (soit environ 4,1 Md€ de CIR cette année-là, en euros 2005), indépendamment de l’effet de stimulation attendu de cette réforme ». En tenant compte d’un effet de stimulation, la direction générale du Trésor et des politiques économiques estime le niveau du CIR entre 4,6 et 5,1 Md€ en 2013.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 Ni le projet de loi ni la loi de finances ne comportent de dispositions visant à mettre en place des instruments de suivi, concernant notamment l’estimation du coût et la mesure de l’efficacité de ce crédit d’impôt.
 
@@ -491,7 +480,6 @@ La mobilisation du CIR dans le plan de relance, unanimement saluée par les entr
 [^9]: 9 Des éléments complémentaires sont présentés en annexe sur les moyens utilisés (« L’établissement des données d’exécution de la dépense fiscale ») 10 Données fournies par la direction de la législation fiscale.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 ## IV - De nouvelles évolutions depuis 2008
 
@@ -526,7 +514,6 @@ Le rapport de la Cour des comptes, remis, en octobre 2011, à la commission des 
 [^13]: 13 Rapport d’information n° 2686 de MM. les députés Claeys, Gorges et Lasbordes 14 Les autres propositions portent sur le suivi des financements publics par type de financement et taille d’entreprise, une obligation de réemploi des créances de CIR au profit des entreprises ou services ayant réalisé les recherches, la formation des réseaux consulaires, la création d’équipes de contrôle communes entre les services fiscaux et le ministère de l’enseignement supérieur et de la recherche. 15 Rapport n° 2010-M-035-02 de septembre 2010 établi par L. Martel et A. Massé, sous la supervision de F. Lustman.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 supérieur à celui estimé dans les lois de finances en 2011 et 2012. Les rapports de juillet 2012 sur « l’État et le financement de l’économie » et sur « la situation et les perspectives des finances publiques » relèvent également ce sujet, tout comme le rapport sur les résultats et la gestion budgétaire de mai 2013. Enfin, en dernier lieu, le rapport public thématique sur « le financement public de la recherche, un enjeu national » de juin 2013 souligne l’importance des montants en jeu ainsi que les fragilités entourant son estimation et son efficacité.
 
@@ -581,7 +568,6 @@ Dans le prolongement du rapport de la mission d’évaluation et de contrôle de
 [^19]: 19 Des éléments plus détaillées figurent en annexe (« le chiffrage du CIR dans les documents annexés aux lois de finances »). 20 Du fait de la possibilité ouverte aux entreprises de procéder à des déclarations rétroactives, il subsistera toujours un écart entre les créances estimées et les données définitives quatre ans plus tard. Ce dont il est question ici est différent et porte sur l’ordre de grandeur de la créance. 21 Rapport du 1er février 2010, dont la mesure 18 vise à pérenniser le remboursement anticipé du CIR pour les PME et à clarifier les conditions d’éligibilité des dépenses.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Ainsi le remboursement anticipé des créances de CIR est pérennisé à compter de 2010 pour les PME, les justificatifs à produire par les entreprises nouvelles étant renforcés. Le forfait de dépenses de fonctionnement est ramené à 50 % des dépenses de personnel, un forfait de 75 % des dépenses d’investissement éligibles étant ajouté. Les dépenses sous-traitées ne deviennent éligibles que si elles représentent moins des deux tiers des dépenses déclarées. Les rémunérations versées à des consultants pour l’obtention du CIR sont déduites de l’assiette du crédit d’impôt. Les taux majorés applicables au titre des deux premières années sont abaissés à 40 % et 35 % et leur usage est encadré. Les entreprises déclarant plus de 100 M€ de dépenses de recherche doivent produire un état de leurs travaux. Ces mesures visaient à contenir l’augmentation du coût du crédit d’impôt et à en assurer un meilleur contrôle.
 
@@ -618,7 +604,6 @@ Des doublements d'assiette sont pratiqués pour la sous-traitance réalisée ave
 [^22]: 22 Décision n° 26 du relevé de décision du 6 novembre 2012. Les quatre autres régimes fiscaux sont les dispositifs favorisant la détention et la transmission d’entreprises (« pactes d’actionnaires »), les jeunes entreprises innovantes, les incitations aux investissements dans les PME, la contribution économique territoriale.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 Le taux du crédit d'impôt est de 30 % de ces dépenses jusqu'à 100 M€ de dépenses exposées et de 5 % au-delà. Ce taux est de 20 % pour le crédit d’impôt innovation. Dans les groupes, le crédit d'impôt est liquidé au niveau de la société mère, mais le seuil de 100 M€ s'apprécie filiale par filiale.
 
@@ -647,7 +632,6 @@ UNE REFORME MAJEURE AUX CONSEQUENCES MAL ANTICIPEES 33
 2 – Modes de calcul de la dépense Doublement d’assiette pour les jeunes docteurs : durant les deux ans, les dépenses de personnel liées à la première embauche sur un contrat à durée indéterminée de titulaires d’un doctorat ou d’un diplôme équivalent sont prises en compte pour le double de leur montant, avec des frais de fonctionnement de 200 % de ces dépenses, à condition que l’effectif salarié de l’entreprise ne soit pas inférieur à celui de l’année précédente. Doublement d’assiette pour la sous-traitance publique : les dépenses de sous-traitance auprès d’entités publiques sans lien de dépendance avec le donneur d’ordre sont retenues pour le double de leur montant. Traitement des subventions de recherche : les subventions publiques reçues au titre des activités de recherche sont déduites des bases de calcul. Traitement des prestations de conseil : les prestations de conseil pour l’octroi du CIR sont déduites de l’assiette du crédit d’impôt. 3 – Contrôle Le CIR peut faire l’objet d’un contrôle fiscal dans les trois ans suivant la date de dépôt légal de la déclaration. L’entreprise devra alors être en mesure d’attester que les dépenses réalisées correspondent (hors crédit d’impôt innovation et crédit d’impôt collection) à des activités de R&D, et en particulier à des travaux se situant au-delà de l’état de l’art disponible. En cas
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 de demande de remboursement, les services fiscaux peuvent également solliciter des justificatifs de la part des entreprises.
 
@@ -696,7 +680,6 @@ En 2011, 26 des 34 pays membres de l'OCDE offraient des incitations fiscales en 
 La « super-déduction » permet aux entreprises, pour l’établissement de leur résultat fiscal, de déclarer un montant de dépenses de R&D supérieur aux dépenses réellement exposées. Jusqu’à récemment, la super-déduction était le seul système au Royaume-Uni (cf. encadré). Au total, huit pays de l’OCDE pratiquent ce système, dont l’Autriche, le Danemark, le Royaume-Uni et les Pays-Bas (pour les dépenses autres que les salaires). La principale critique adressée à ce dispositif est qu’il ne procure aucun avantage à une entreprise en pertes.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Les réductions de taxe sur les salaires se pratiquent en Belgique et aux Pays-Bas sous la forme d’exemptions de charges et impôts sur les salaires des employés travaillant sur des projets de R&D. En Belgique, l’exemption de taxe aboutit à une réduction du coût du chercheur de 25 %. Aux Pays-Bas, l’exemption peut aller jusqu’à 50 % des charges pour les start-ups.
 
@@ -741,7 +724,6 @@ Jusqu’à présent, la législation prévoyait un système de « super-déducti
 [^23]: 23 Voir en annexe une présentation détaillée des systèmes de CIR étrangers (« Les systèmes d’incitation fiscale à la R&D dans le monde »).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le système est administré par l’administration fiscale, qui a mis en
 
@@ -778,7 +760,6 @@ D’autres exemples étrangers méritent d’être analysés.
 Créé en 1981, le dispositif d’incitation fiscale aux États-Unis est une mesure provisoire, qui a été reconduite quatorze fois depuis 1981. Le dispositif avait expiré le 31 décembre 2011 et le président Obama avait souhaité le rendre pérenne. Il a finalement été reconduit en janvier 2013 pour deux exercices. Le Research Credit est un crédit d'impôt en accroissement, sur la base de deux modes de calcul. Le régime américain fait l’objet de critiques pour sa complexité et son caractère peu attractif :
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 le cabinet Deloitte estime ainsi le crédit d’impôt effectif maximum de 6,5 % ou 9,1 %, selon le mode de calcul choisi. En 2009, le CIR représentait 0,05 % du PIB aux États-Unis, tandis que les subventions aux entreprises pour la R&D atteignaient 0,30 % du PIB.
 
@@ -811,7 +792,6 @@ La réforme du crédit d'impôt recherche en 2008 a eu d'importantes conséquenc
 La France prend ainsi la 3ème place du classement des pays en fonction de l’aide fiscale pratiquée pour un euro de R&D (B-Index).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 ###### Graphique n° 1 : comparaison internationale du taux de
 
@@ -846,7 +826,6 @@ La créance de CIR correspond au droit à crédit d’impôt constitué par les 
 C’est ainsi que la créance constituée par les entreprises au titre du nouveau régime du CIR est, depuis 2008, d’un niveau de plus de 4,5 Md€ et croît régulièrement pour atteindre 5,2 Md€ en 2011, alors que la dépense fiscale a connu de très fortes variations de niveau.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Ces variations résultent d’un double mécanisme.
 
@@ -895,7 +874,6 @@ Les simulations effectuées sur ces bases ont présenté des écarts importants 
 Ainsi pour la préparation du projet de loi de finances pour 2012, le scénario bas de la direction générale du Trésor (5,1 Md€ pour la créance 2011) n’était pas compris dans l’intervalle de confiance des résultats de la 24 Les données sont celles de la base GECIR de la direction générale pour la recherche et l’innovation. 25 Les méthodologies sont présentées de façon plus détaillée en annexe « Les méthodes d’estimation de la créance de la direction générale pour la recherche et l’innovation et de la direction générale du Trésor ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 direction générale pour la recherche et l’innovation et le scénario haut menait à des résultats supérieurs (5,4 Md€). Il fut finalement décidé de retenir pour l’estimation des créances fiscales 2010 et 2011 le scénario bas de la direction générale du Trésor.
 
@@ -947,7 +925,6 @@ La prévision de la mobilisation des créances de CIR sert à évaluer la dépen
 Dans son rapport sur les résultats et la gestion budgétaire de 2011 publié en mai 2012, la Cour a mis notamment l’accent sur les dépenses fiscales et alerté sur les incertitudes et les risques liés au chiffrage du CIR. Les données provisoires d’exécution alors disponibles (2,86 Md€ de dépense fiscale provisoire en 2011) venaient corroborer cette préoccupation sur la sous-estimation de la dépense fiscale prévue en 2011 et en 2012 et le ressaut très significatif qu’il serait dès lors nécessaire de constater en 2013 et 2014.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 Dans ce contexte, les estimations de créances effectuées à l’été 2012 par la direction générale pour la recherche et l’innovation et la direction générale du Trésor se sont rapprochées des valeurs élevées qui portent la créance de CIR entre 5,3 et 6 Md€ en 2014, la direction générale pour la recherche et l’innovation ayant notamment pris en compte une évolution positive du ratio de R&D sur PIB.
 
@@ -997,7 +974,6 @@ La créance de CIR de 2011 est désormais connue : 5,2 Md€. Elle tient compte 
 [^27]: 27 Le détail est présenté en annexe « Les effets des mesure d’ajustements décidés dans la loi de finances initiale pour 2011 ».
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 Les estimations de créance sont surtout sensibles aux hypothèses relatives à l’effet d’entraînement du CIR et au rythme des entrées et sorties des bénéficiaires. Pour estimer comment la créance de 2011 peut évoluer entre 2012 et 2014, une hypothèse basse consiste à retenir l’évolution la moins dynamique proposée par les administrations dans leurs scénarios. Dans cette hypothèse basse, la créance serait de 5,5 Md€ en 2014, compte tenu de l’introduction du crédit d’impôt innovation. Une hypothèse moins dégradée, plus réaliste mais néanmoins prudente, conduirait à retenir une dynamique annuelle de la créance de 4 %, ce qui porte la créance autour de 5,7 Md€ en 2014.
 
@@ -1050,7 +1026,6 @@ Estimer que le coût du CIR devrait se comporter comme le PIB, c’est en effet 
 [^28]: 28 À l’exception de l’ajout de 200 M€ pour la création du crédit d’impôt innovation.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 -premièrement, que les entreprises ne vont pas à l’avenir tirer de mieux en mieux parti du dispositif de façon à déclarer au CIR l’équivalent de ce qu’elles déclarent dans leurs dépenses intérieures de R&D et qui est éligible au crédit d’impôt ;
 
@@ -1090,7 +1065,6 @@ L’estimation de la créance constituée par les entreprises au titre du CIR, c
 La créance de CIR s’est montée à 5,17 Md€ en 2011. Elle devrait se situer entre 5,5 et 6,2 Md€ en 2014. Dans ces conditions, un important ressaut de la dépense fiscale est inéluctable en 2014. En effet, à compter de cette date, les conséquences du plan de relance ne se feront plus sentir et la dépense fiscale, entrée en régime de croisière, correspondra à l’équivalent de 100 % de la créance constituée par les entreprises. Dès 2013, un ressaut de 1,05 Md€ a été prévu dans l’équilibre de la loi de finances. En 2014, un ajustement d’une ampleur plus grande sera nécessaire. Il devrait être d’au moins 2 Md€, correspondant à une dépense fiscale d’au moins 5,3 Md€.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 La dynamique du CIR devrait se poursuivre par la suite : la dépense fiscale pourrait rapidement converger vers 6 Md€ et atteindre 7 Md€2010 dans le cas où les entreprises déclareraient au crédit d’impôt recherche toutes leurs dépenses de R&D éligibles figurant dans l’enquête statistique sur la R&D, soit 0,4 point de PIB. En cas d’amélioration du ratio de dépenses de R&D sur PIB, cette dynamique serait plus soutenue. Cette situation pose la question de la soutenabilité du dispositif actuel au regard des autres priorités des finances publiques.
 
@@ -1117,7 +1091,6 @@ Enfin, l’impact du CIR peut s’apprécier vis-à-vis du système fiscal, à l
 C’est en regard de ces objectifs que l’efficacité du CIR doit être examinée, compte tenu de l’évolution des bénéficiaires du crédit d’impôt depuis 2008.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 ## I - Un nombre croissant de bénéficiaires
 
@@ -1171,7 +1144,6 @@ On distingue les « bénéficiaires du CIR » des « déclarants au CIR ». Les 
 Contrairement au choix qui est fait dans les publications du ministère de l’enseignement supérieur et de la recherche, le concept de déclarant est privilégié dans les analyses qui suivent. Il permet de rendre compte des déclarations effectuées à l’intérieur des groupes intégrés et de leurs évolutions.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 L’évolution du nombre de déclarants est bien plus forte que la démographie des entreprises de R&D sur la même période (+ 50 %). Elle révèle l’effet de l’attractivité du dispositif fiscal après 2008, plus qu’une implication de nouvelles entreprises dans des activités de R&D.
 
@@ -1230,7 +1202,6 @@ La part des entreprises indépendantes fiscalement a augmenté de 10 points (de 
 Les dépenses déclarées au CIR sont passées d’un peu plus de 10 Md€ en 2000 à 18,4 Md€ en 2011, soit une augmentation en 11 ans de 47 % à prix constants (en volume). Cette croissance suit une tendance assez régulière dans le temps et correspond à un taux de croissance annuel moyen de 4 % par an entre 2000 et 2011. Cette croissance représente le double de l’évolution des dépenses de recherche et développement des entreprises : la DIRDE croît en moyenne de 2 % par an sur la période. Entre 2008 et 2010, l’écart est plus significatif : les dépenses déclarées au CIR croissent de 15 % (soit en moyenne + 7 %  par an), alors que les dépenses de R&D des entreprises restent sur la même tendance (2 % par an en moyenne). Entre 2010 et 2011, les dépenses déclarées au CIR marquent un palier et baissent en euros constants.
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 ###### Graphique n° 3 : évolution des dépenses déclarées au CIR, et de la
 
@@ -1351,7 +1322,6 @@ Les entreprises exposant les plus petits montants de R&D ne sont pas forcément 
 [^35]: 35 Voir annexe « Analyses statistiques complémentaires ».
 
 <!-- p. 64 -->
-<!-- entete-page: 64 COUR DES COMPTES -->
 
 ###### Tableau n° 11 : dépenses de R&D déclarées au CIR par taille
 
@@ -1423,7 +1393,6 @@ Après ce retraitement, l’industrie électrique se classe au premier rang (15 
 Au sein des services, les entreprises des secteurs de la banque et de l’assurance déclarent 1,7 % des dépenses totales alors qu’elles représentent 1 % des dépenses de R&D des entreprises. Le dynamisme des déclarations dans ce secteur est marqué : 90 M€ de dépenses déclarées en 2007 (soit environ 10 M€ de crédit d’impôt) et 310 M€ de dépenses déclarées en 2011 (soit environ 90 M€ de crédit d’impôt).
 
 <!-- p. 66 -->
-<!-- entete-page: 66 COUR DES COMPTES -->
 
 ##### 3 - Les postes de dépenses déclarées
 
@@ -1487,7 +1456,6 @@ Rapportée aux dépenses déclarées, la créance est passée de 12 % à 28 %, c
 [^37]: 37 Voir tableau en annexe « Analyses statistiques complémentaires ».
 
 <!-- p. 68 -->
-<!-- entete-page: 68 COUR DES COMPTES -->
 
 La créance moyenne par entreprise est très différente selon la taille des entreprises, comme le sont les dépenses déclarées : en 2011 en moyenne, les très petites entreprises déclarantes (de moins de 10 salariés) bénéficient d’un crédit d’impôt de 58 000 €, les entreprises de plus de 5 000 salariés de 11,4 M€.
 
@@ -1574,7 +1542,6 @@ Ces travaux micro-économiques sur le CIR sont présentés en annexe dans leur o
 [^38]: 38 La difficulté est alors d’estimer un contrefactuel, c’est-à-dire ce qu’aurait été la situation sans la mesure mise en œuvre (cf éléments complémentaires en annexe).
 
 <!-- p. 70 -->
-<!-- entete-page: 70 COUR DES COMPTES -->
 
 « Évaluation de l’impact du Crédit Impôt Recherche »,
 
@@ -1613,7 +1580,6 @@ Deux résultats sont alors présentés : un surcroît de PIB de 0,3 point du PIB
 L’article de la lettre Trésor-Eco est une simulation ex ante des effets attendus de la réforme qui s’appuie sur des études économétriques effectuées sur le CIR lorsqu’il était entièrement fondé sur une assiette en accroissement, soit jusqu’en 2003. Dans le cadre du nouveau régime du CIR reposant sur une assiette en volume, le choix de retenir de façon préférentielle une simulation reposant sur un effet de levier de 2 est loin d’aller de soi. Les estimations micro-économiques réalisées depuis lors aboutissent en effet à des résultats nettement plus nuancés, tout comme les données sur l’évolution effective de la dépense de recherche et 40 Ensuite publié dans une revue académique. 41 Des éléments plus détaillés sont fournis en annexe.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 COUR DES COMPTES -->
 
 développement des entreprises depuis 2008, présentées dans la section suivante. Ces résultats vont plutôt dans le sens d’un effet additif du CIR, même s’il ne s’agit que d’éléments de court terme, qui plus est dans une période de tension économique. Si l’on s’en tient à ce type d’effet, la conclusion selon laquelle le PIB potentiel serait accru de 0,3 point apparaît comme l’hypothèse à privilégier.
 
@@ -1656,7 +1622,6 @@ La première étude est une actualisation des travaux de B. Mulkay et J. Mairess
 [^43]: 43 La liste des participants figure en annexe. La direction générale pour la recherche et l’innovation, la direction générale du Trésor et la direction générale de la compétitivité, de l’industrie et des services ont également participé au second atelier. 44 En novembre 2011, un atelier de travail international sur les méthodes et les résultats de l’évaluation de l’impact des politiques de soutien à la R&D s’était tenu à l’initiative du ministère de l’enseignement supérieur et de la recherche. Il avait réuni la communauté des chercheurs impliqués dans ce domaine. 45 Sous forme d’un document de travail du national bureau of economic research (Cambridge).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 COUR DES COMPTES -->
 
 La deuxième étude est un travail nouveau qui vise à évaluer les effets de différents niveaux, ou doses, de soutien public apportés à la dépense de R&D des entreprises. Cette étude couvre à la fois les dépenses fiscales et les subventions et tente de déterminer si certaines doses d’aides sont plus efficaces que d’autres. Ses résultats préliminaires ont été présentés à la Cour.
 
@@ -1687,7 +1652,6 @@ Deux travaux qui ne concernent pas directement le CIR mais ne sont pas sans lien
 Une étude de la lettre Trésor-Eco de novembre 2011, présentée en annexe, tend à montrer, à partir d’une modélisation économétrique, que le taux de chômage élevé des titulaires de doctorat ne serait pas lié à des biais de sélection des entreprises au détriment de cette catégorie de personnels. L’étude rapporte les difficultés rencontrées par les docteurs pour s’insérer sur le marché du travail à des problèmes d’orientation des étudiants au sein des écoles doctorales, notamment dans le choix des filières retenues par rapport aux besoins des entreprises. Au plan statistique, l’étude relève que, si les titulaires de doctorats travaillent majoritairement dans le secteur public en France, leur place dans le secteur privé se compare favorablement aux résultats de l’Allemagne et du Japon mais non à ceux des États-Unis46.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 COUR DES COMPTES -->
 
 L’INSEE, en liaison avec la direction générale de la compétitivité, de l’industrie et des services, a publié en avril 2013 une étude sur les effets de la participation aux pôles de compétitivité des PME et entreprises de taille intermédiaire. Cette étude traite de la période 2005-2009 avec certaines données sur 2010 ; elle ne porte pas spécifiquement sur le CIR mais ce dernier est inclus dans son champ d’investigation. Les constats qui s’en dégagent, s’agissant du CIR, et qui sont présentés de façon plus détaillée en annexe ne font apparaître ni effet de substitution, ni effet d’entraînement : les entreprises ont globalement augmenté leur R&D à hauteur des soutiens publics reçus, qu’elles aient bénéficié du crédit d’impôt recherche ou de subventions.
 
@@ -1720,7 +1684,6 @@ Quatrièmement, un axe d’étude se dégage à l’heure actuelle autour d’ef
 [^47]: 47 La méthode utilisée est la méthode des moments généralisés. Les écarts types liés à la simulation de l’effet ex ante de la réforme étant importants, les deux résultats (0,82 et 1,31) ne sont pas contradictoires.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 COUR DES COMPTES -->
 
 Cinquièmement, aucune des études micro-économiques ne tient compte des problématiques liées au financement de la mesure et à son coût. Il s’agit en effet de travaux économétriques pour lesquels l’objet d’étude est l’entreprise et non l’État. Il n’est ainsi pas évident que les pouvoirs publics puissent tirer des enseignements des seuls travaux de recherche sur l’efficacité du CIR pour orienter les politiques publiques.
 
@@ -1779,7 +1742,6 @@ En montant, la recherche des entreprises françaises a augmenté régulièrement
 [^51]: 51 Le ratio DIRDE sur PIB est en effet sensible à l’évolution du PIB, une phase de récession ou de tension économique se traduisant, à niveau de dépense de R&D constant, par une augmentation du ratio DIRDE/PIB.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 COUR DES COMPTES -->
 
 L’intensité en R&D des entreprises en France s'élève à 3,2 % en 2009. Elle correspond aux dépenses intérieures de R&D des entreprises par rapport à leur chiffre d’affaires. C’est un niveau proche de celui de l’Allemagne (3,5 %)52.
 
@@ -1837,7 +1799,6 @@ La France doit cette meilleure résistance de la recherche des entreprises au dy
 [^53]: 53 Note d'information 13-01, "Les PME, des acteurs méconnus de la recherche en France", MESR, février 2013.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 COUR DES COMPTES -->
 
 Au total, entre 2007 et 2011, la dépense intérieure de R&D des entreprises est passée de 24,75 Md€ à 28,77 Md€, soit une augmentation de 4 Md€, alors que la créance de CIR a augmenté de 3,4 Md€ sur la période. En montant cumulé entre 2008 et 2011, l’augmentation de la dépense intérieure de R&D des entreprises par rapport à 2007 est de 9,4 Md€ et la créance cumulée de CIR de 19,4 Md€.
 
@@ -1876,7 +1837,6 @@ L’objectif de cet indicateur est d’être positif, ce qui signifie une croiss
 Une réserve peut toutefois être émise sur le champ choisi pour le renseigner, à savoir les secteurs industriels et de services aux entreprises. En effet, l’intensité en R&D des secteurs industriels est plus élevée que l’intensité en R&D des services aux entreprises, cette dernière étant plus élevée que l’intensité en R&D des services aux particuliers. L’indicateur retenu donne ainsi une vision de l’évolution de la situation française moins favorable que ne le serait une vision centrée sur le seul secteur manufacturier. En revanche, il donne une image plus favorable que ne le serait celle qui prendrait en compte tous les secteurs de production.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 COUR DES COMPTES -->
 
 Des indicateurs par grands secteurs d’activité, pondérés par leur poids dans la valeur ajoutée, donneraient une vue plus précise et plus juste de l’évolution de la R&D des entreprises. La direction générale pour la compétitivité, l’industrie et les services propose en outre de compléter cet indicateur par celui de la part de l’industrie dans le PIB afin de refléter l’évolution de la part des secteurs intensifs en R&D dans le PIB.
 
@@ -1911,7 +1871,6 @@ Entre 2001 et 2007, la R&D effectuée par les filiales d’entreprises étrangè
 Le tableau ci-dessous montre une hausse de la part de la R&D des filiales d’entreprises étrangères dans la DIRD, avec un niveau à 28 % en
 
 <!-- p. 86 -->
-<!-- entete-page: 86 COUR DES COMPTES -->
 
 2009 et 29 % en 2010. En volume, entre 2005 et 2010, la DIRDE des entreprises étrangères a donc augmenté de 53 %, tandis que la DIRDE totale n’augmentait que de 11 %.
 
@@ -1982,7 +1941,6 @@ D’autres sources donnent une image moins favorable de l’attractivité franç
 [^56]: 56 C’est notamment le cas pour la branche aéronautique et spatiale, dont la DIRDE réalisée par des filiales de groupes étrangers est passée entre 2008 et 2010 de 48 M€ à 2,15 Md€, tandis que le total de la R&D de la branche augmentait seulement de 2,72 à 2,96 Md€.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 COUR DES COMPTES -->
 
 ###### Graphique n° 7 : évolution des 5 premières destinations R&D en
 
@@ -2019,7 +1977,6 @@ Une politique d’attractivité du territoire français pour la R&D ne peut pas 
 Le CIR peut être apprécié, à la fois vis-à-vis de la fiscalité applicable à la propriété intellectuelle, dans un contexte de développement rapide des investissements immatériels et vis-à-vis de la cohérence d’ensemble de l’impôt sur les sociétés.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 COUR DES COMPTES -->
 
 ### A - La fiscalité de la propriété intellectuelle et
 
@@ -2052,7 +2009,6 @@ On peut s’interroger sur la logique économique sous-jacente d’une mesure fi
 [^57]: 57 L’utilisation de ces dispositifs par les grandes sociétés internationales du domaine de l’internet a fait l’objet de nombreux articles de presse au début 2013. 58 UK patent box : la France conserve tout son attrait. Option Finance, juin 2013.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 COUR DES COMPTES -->
 
 Cette mesure fiscale a un coût significatif : elle a représenté en 2011 plus du quart de la dépense fiscale du CIR (850 M€ contre 3 072 M€). Pourtant, son impact n'a jamais fait l'objet d'une évaluation, en contraste avec le nombre de rapports consacrés au CIR. Il conviendrait de disposer, de la part de l’administration fiscale, des données réelles sur le montant de la dépense fiscale et sur le nombre de bénéficiaires, au-delà des estimations fournies. La concentration du bénéfice de cette niche fiscale sur un petit nombre de bénéficiaires mériterait également d'être explicitée.
 
@@ -2087,7 +2043,6 @@ La DGFiP a confirmé que, dans les vérifications sur le prix de transfert, les 
 [^59]: 59 “New sources of growth : knowledge-based capital and policy conclusions” OCDE Comité des affaires fiscales. 60 « Un cas d’optimisation fiscale impliquant R&D et propriété intellectuelle ».
 
 <!-- p. 94 -->
-<!-- entete-page: 94 COUR DES COMPTES -->
 
 Dans plusieurs cas, des entreprises ont été redressées pour avoir refacturé à une autre entreprise du groupe établie à l’étranger, le coût de la R&D effectuée en France moins le montant du CIR obtenu. Il a été demandé aux entreprises de refacturer la R&D selon le principe « coût plus pourcentage » (« cost + »).
 
@@ -2130,7 +2085,6 @@ L’OCDE a montré également qu’en 1981, les taux d’IS étaient proches dan
 [^61]: 61 Source : DGFiP juin 2013. 62 Voir la description du CICE au chapitre V.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 COUR DES COMPTES -->
 
 Au sein de l’Union européenne, le taux maximum ajusté de l’IS en 2012 était de 23 % (avec 36,1 %, la France est au 1er rang parmi les États membres de l’Union européenne).
 
@@ -2167,7 +2121,6 @@ En 2011, la Cour des comptes, dans son rapport public sur les prélèvements fis
 [^64]: 64 Mars 2011
 
 <!-- p. 98 -->
-<!-- entete-page: 98 COUR DES COMPTES -->
 
 En Allemagne, après une première réforme en 2000 qui a fait passer le taux maximum de 52 à 38 %, le taux d’IS a été à nouveau abaissé jusqu’à 30 % en 2008, avec une assiette significativement élargie. Sur la période 2008-2011, malgré un taux plus bas, l’IS a représenté en moyenne 2,40 % du PIB en Allemagne, contre 2,05 % en France. De même, l’analyse des taux effectifs moyens d’imposition montre que l’Allemagne s’est rapprochée de la moyenne européenne entre 2005 et 2009, à la différence de la France.
 
@@ -2210,7 +2163,6 @@ fondant sur les données du projet de loi de finances 2013, le taux implicite65 
 cette correction, dans la mesure où les grandes entreprises sont celles qui bénéficient le plus de ce mécanisme66. Le CIR peut donc 65 Source : projet de loi de finances 2013, rapport sur les prélèvements obligatoires. Sur la base de l’impôt perçu au titre de 2011 (le taux implicite mentionné dans le projet de loi de finances 2013 est calculé selon une méthodologie différente d’Eurostat). 66 En 2011, 75 entreprises ont déclaré plus de 25 M€ au titre du CIR et ont représenté 45 % du total déclaré. Ceci reflète la concentration de la DIRDE en France : les grandes entreprises (5 % du nombre des entreprises) réalisent 70 % de la DIRDE.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 COUR DES COMPTES -->
 
 aggraver l’un des défauts de l’impôt sur les sociétés en France, à savoir qu’il pèse plus sur les petites entreprises que sur les grandes ; − le crédit impôt compétitivité emploi introduit un élément de
 
@@ -2256,7 +2208,6 @@ Par rapport à l’objectif premier du CIR, à savoir stimuler les dépenses de 
 Des deux ateliers de travail qu’elle a organisés avec les chercheurs impliqués dans la mesure de l’impact du CIR, la Cour retient que, si un rapport est prévu par le ministère de l’enseignement supérieur et de la recherche en fin d’année 2013 sur cet impact, celui-ci ne comportera en fait que très peu de données postérieures à la réforme de 2008, en raison notamment de problèmes d’accès à ces données. De ce fait, le rendez-vous annoncé pour une évaluation du CIR en 2013 ne sera pas tenu. Les orientations qui se dessinent des travaux en cours, laissent à penser que le nouveau régime du CIR se caractériserait globalement par un effet additif, sans effet de substitution, ni effet d’entraînement. Des analyses plus fines mettent l’accent sur l’efficacité du dispositif pour certains types de dépenses ou d’entreprises.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 COUR DES COMPTES -->
 
 Les données sur l’évolution de la dépense intérieure de R&D des entreprises dont on dispose jusqu’à 2012 pour de premières estimations corroborent ces constats : cette évolution n’a pas été en proportion de l’avantage fiscal accordé. Si l’intensité en R&D des entreprises qui font de la recherche et développement se compare favorablement avec celle des autres pays membres de l’OCDE, la France souffre d’un nombre trop limité d’entreprises engagées dans ces activités et d’une spécialisation sur des secteurs peu intensifs en R&D, en lien avec la baisse de la part de l’industrie dans le PIB.
 
@@ -2301,7 +2252,6 @@ La déclaration de CIR est déposée par les entreprises en même temps que leur
 Pour bénéficier du CIR, les entreprises doivent produire une déclaration spéciale, l’imprimé Cerfa 2069 A, qui n’est à ce jour pas dématérialisé. Sa structure s’est compliquée au fur et à mesure que le régime du CIR s’est précisé, notamment pour le calcul de la sous-traitance. Depuis 2011, les entreprises qui exposent plus de 100 M€ de dépenses de R&D doivent présenter, à l’appui de leur déclaration, un état de leurs travaux de recherche. Les états que la Cour a consultés décrivent succinctement la politique de R&D suivie par les entreprises.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 COUR DES COMPTES -->
 
 Trois aspects de la gestion par les entreprises de leur déclaration retiennent particulièrement l’attention : la fiscalité de groupe et l’optimisation fiscale, le recours à des consultants, enfin l’usage de dispositifs de sécurisation propres au CIR.
 
@@ -2344,7 +2294,6 @@ Les entreprises peuvent s’adjoindre le concours de consultants pour préparer 
 [^67]: 67 Pour les intégrations fiscales qui apparaissent dans la base GECIR à la fois en 2007 et 2010, plus de la moitié n’ont pas modifié le nombre d’entreprises qui les compose, moins du quart ont augmenté ce nombre, et le reste l’a diminué. 68 Page 9 du rapport de l’inspection générale des finances, note n° 2012-M-032-03 « Mission de comparaisons internationales sur la lutte contre l’évasion fiscale via les échanges économiques et financiers intra-groupes »
 
 <!-- p. 108 -->
-<!-- entete-page: 108 COUR DES COMPTES -->
 
 Selon les entreprises, le rôle du cabinet conseil est variable et peut s’avérer de ce fait, selon la direction générale pour la recherche et l’innovation, « vertueux ou pervers » : « La taille de l’entreprise de ce point de vue n’est pas déterminante. Certaines petites entreprises se laissent séduire par des démarches marketing agressives et peuvent tenter de déclarer du CIR alors qu’elles ne font pas de R&D. Dans les grandes entreprises le rôle du cabinet peut être de mettre en forme des informations collectées au cours de l’année par l’entreprise ou peut être plus structurant ».
 
@@ -2392,7 +2341,6 @@ Pour l’établissement des comptes sociaux, le plan comptable général, à por
 [^70]: 70 Dans la mesure notamment où il prévoit un remboursement, qui garantit à l’entreprise le versement du crédit d’impôt quel que soit son niveau d’imposition.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 COUR DES COMPTES -->
 
 ##### 3 - La mobilisation et le préfinancement du CIR
 
@@ -2437,7 +2385,6 @@ Le dispositif de préfinancement du CIR apparaît ainsi coûteux pour les entrep
 [^72]: 72 Décision n° 8 du pacte national pour la croissance, la compétitivité et l’emploi.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 COUR DES COMPTES -->
 
 ### C - La montée en puissance des dispositifs de
 
@@ -2486,7 +2433,6 @@ Dans tous les cas, l’entreprise peut faire appel de la décision de l’admini
 impôts n° 63 du 26 juin 2009. Voir annexe « Éléments complémentaires sur le rescrit et le contrôle à la demande ». 76 Réservé initialement aux entreprises imposées selon un régime réel, il a été accordé depuis le 1er avril 2004 à certaines entreprises exonérées d’impôt sur les bénéfices, comme les jeunes entreprises innovantes. 77 Des éléments complémentaires sur le rescrit et le contrôle sur demande sont présentés en annexe.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 COUR DES COMPTES -->
 
 ###### Tableau n° 22 : synthèse des procédures de rescrits applicables au
 
@@ -2552,7 +2498,6 @@ Une des explications de la lente montée en puissance du rescrit peut provenir d
 Des rescrits traités par la DGFiP, l’ANR et Oséo en 2012, il ressort que plus de 50 % des demandes de rescrit donnent lieu à un rejet au fond ou sur la forme, 35 % des dossiers étant totalement acceptés et les autres partiellement acceptés. Un des motifs de cette situation est lié au fait que, jusqu’au 1er janvier 2013, les demandes de rescrit devaient être formulées préalablement au début des travaux de recherche pour être recevables. À titre d’exemple, les deux tiers des refus opposés par Oséo en 2012 proviennent du fait que les travaux de recherche pour lesquels le rescrit était sollicité avaient déjà débuté.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 COUR DES COMPTES -->
 
 ###### Tableau n° 24 : suites données aux demandes de rescrits78 auprès de
 
@@ -2596,7 +2541,6 @@ Le droit à crédit d’impôt constitué par les entreprises au titre des dépe
 En pratique, la déclaration de CIR est adressée par l’entreprise au service des impôts des entreprises où elle dépose sa déclaration d’impôt sur les sociétés. Cette déclaration sur support papier n’est pas intégrée dans la structure du système d’information de la direction générale des finances publiques, ce qui interdit un suivi détaillé des différents éléments de gestion, en particulier le montant de la créance, les imputations ou reports, les remboursements et les rectifications. 80 L’agence nationale de la recherche est dans une position différente puisqu’elle n’a pas d’activités commerciales et n’intervient qu’au stade du rescrit. 81 Sur ce point, la direction générale pour la compétitivité, l’industrie et les services fait valoir que les modalités de gestion du rescrit destinées à annihiler les sources potentielles de conflit d’intérêt ne semblent pas poser de problèmes de gestion. La direction générale pour la recherche et l’innovation estime pour sa part qu’Oséo devrait, soit demeurer un opérateur à part entière, soit ne plus intervenir dans la procédure du rescrit. 82 Le CIR peut également être imputé pour payer un impôt à caractère professionnel ou l’impôt sur le revenu, dans les mêmes conditions.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 COUR DES COMPTES -->
 
 La déclaration fait l’objet d’un examen en la forme et au fond par les services fiscaux, qui diffère selon que l’entreprise sollicite la restitution de sa créance ou qu’elle demande son imputation ou son report.
 
@@ -2644,7 +2588,6 @@ La restitution de la créance de CIR aux entreprises peut intervenir après quat
 [^85]: 85 Article 199 ter B II 2° du code général des impôts. Sont également concernées les entreprises ayant fait l’objet d’une procédure de conciliation, de sauvegarde, d’un redressement ou d’une liquidation judiciaire, les jeunes entreprises innovantes et les entreprises nouvelles.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 COUR DES COMPTES -->
 
 En effet, en vertu de l’article L. 10 du livre des procédures fiscales, l’administration contrôle « les documents déposés en vue d’obtenir des déductions, restitutions ou un remboursement. » Cet examen a pour objet de s’assurer que les documents sont correctement renseignés et que toutes les pièces justificatives ont été fournies. À l’occasion de ce contrôle sur pièces, qualifié également de contrôle « du bureau », les services fiscaux vérifient systématiquement que la déclaration de CIR est cohérente avec l’activité déclarée par l’entreprise, son bilan et son compte de résultat.
 
@@ -2681,7 +2624,6 @@ La première note, du 13 juillet 2009, s’inscrit dans le cadre de la mise en �
 [^87]: 87 En effet, d’une part, depuis le 1er octobre 2012, toutes les entreprises soumises à l’impôt sur les sociétés, quel que soit leur chiffre d’affaires, ont l’obligation de recourir aux télé-procédures pour déclarer leurs résultats et payer leur impôt. Et, d’autre part, depuis le 1er janvier 2013, les sociétés ne peuvent plus demander la restitution de leurs créances sur le relevé de solde n° 2572 (comme c’était le cas antérieurement pour les entreprises dont les dossiers fiscaux étaient gérés par la DGE). Dorénavant, les demandes de restitution de créances au titre de l’exercice (créances 2012) doivent être formulées sur la déclaration relative au crédit d’impôt. Si la demande de restitution porte sur un crédit d’impôt au titre d’un exercice antérieur, elle doit être effectuée sur l’imprimé n° 2573-SD.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 COUR DES COMPTES -->
 
 Une seconde instruction du directeur général des finances publiques à son réseau de services et directions a été diffusée le 8 mars 2013. Elle porte sur le traitement des demandes de restitution de CIR et met à la disposition des différents services des impôts une grille d’analyse de risques élaborée par un groupe de travail mis en place à cette fin en 2011. Elle comble ainsi une lacune puisqu’il n’existait pas jusqu’alors de cadre méthodologique harmonisé au niveau national comparable à celui élaboré et régulièrement mis à jour pour les remboursements de taxe sur la valeur ajoutée. Ce cadre vise à concilier la sécurisation des restitutions des deniers publics avec la compétitivité des entreprises, à mettre en place un traitement uniforme des demandes sur l’ensemble du territoire et à « répondre à la préoccupation du Parlement à l’égard du risque de fraude et aux attentes de la Cour des comptes et de l’Inspection générale des finances en matière de sécurisation de la dépense fiscale que représente le CIR ».
 
@@ -2736,7 +2678,6 @@ Là encore, la dématérialisation de la déclaration du crédit d’impôt rech
 [^89]: 89 Les applications informatiques ne permettent pas de faire apparaître l’ensemble des dossiers.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 COUR DES COMPTES -->
 
 ## III - Le contrôle fiscal
 
@@ -2777,7 +2718,6 @@ Pour mener à bien ses missions la direction des vérifications nationales et in
 [^91]: 91 Voir annexe « Démarche générale d’identification des activités de R&D et d’éligibilité du CIR ». 92 Cent dossiers ciblés sur le CIR sont examinés par an, soit le double du potentiel d’expertise du ministère en charge de la recherche pour le compte de cette direction.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 COUR DES COMPTES -->
 
 Dans sa démarche de ciblage des contrôles, la DVNI constate que « le CIR s’est étendu à tous les secteurs socio-professionnels, y compris des secteurs où l’existence d’une activité de recherche n’est pas intuitive. Tel est le cas par exemple des banques, des assurances, de la grande distribution et des transports. Dans ces secteurs, le CIR porte souvent sur des modèles mathématiques et des projets informatiques. La pénétration du CIR dans ces sociétés est souvent corrélée avec l’arrivée d’une officine spécialisée. C’est par rapport à cette zone de risque93 que la DVNI a décidé de mettre en place un plan spécifique de contrôle de l’éligibilité des CIR portant sur des projets informatiques dont les premiers résultats sont prometteurs. »
 
@@ -2837,7 +2777,6 @@ La claire perception par les entreprise de la nature des projets éligibles, et 
 La question des personnels éligibles dans les dépenses retenues au titre du CIR est un élément clé qui ressort des contrôles fiscaux, qu’il s’agisse de la qualification des personnels mais aussi du temps réellement affecté aux activités de recherche.
 
 <!-- p. 128 -->
-<!-- entete-page: 128 COUR DES COMPTES -->
 
 S’agissant de la qualification des personnels, la doctrine administrative définit les chercheurs comme « des scientifiques ou ingénieurs travaillant à la conception ou à la création de connaissances, de produits, de procédés, de méthodes ou de systèmes nouveaux. Sont assimilés aux ingénieurs les salariés qui, sans remplir les conditions de diplôme, ont acquis cette qualification au sein de leur entreprise. » Les dépenses de personnels éligibles correspondent à celles afférentes aux chercheurs et techniciens de recherche directement et exclusivement affectés aux opérations de recherche.
 
@@ -2872,7 +2811,6 @@ La sous-traitance apparaît en outre à la direction générale pour la recherch
 [^94]: 94 En application de l’article L. 3324-1 du code du travail, la réserve spéciale de participation est calculée d’après le bénéfice imposable diminué de l’impôt. 95 Voir annexe « La complexité de la déclaration de la sous-traitance en 2011 ».
 
 <!-- p. 130 -->
-<!-- entete-page: 130 COUR DES COMPTES -->
 
 Afin d'éviter une double prise en compte des dépenses de R&D, un système de neutralisation est prévu par les textes : le sous-traitant déclare la totalité de sa R&D et déduit de son assiette les montants encaissés correspondant au montant facturé et pris en compte dans l'assiette du donneur d'ordre. Selon la direction générale pour la recherche et l’innovation, « cette procédure de neutralisation n'est pas toujours respectée, particulièrement lorsque le donneur d'ordre a atteint son plafond de dépense éligible (2 ou 10 M€ selon les cas), l'absence de prise en compte par le donneur d'ordre pour le motif de dépassement du plafond n'exonérant pas le sous-traitant de déduire le montant encaissé ».
 
@@ -2905,7 +2843,6 @@ Son application mérite aussi d’être vérifiée à l’occasion des contrôle
 [^98]: 98 Le motif détaillé n’est pas précisé. Dans la plupart des cas les demandeurs de crédit collection ne sont pas des exécutants de R&D.
 
 <!-- p. 132 -->
-<!-- entete-page: 132 COUR DES COMPTES -->
 
 ##### 6 - La fraude caractérisée
 
@@ -2956,7 +2893,6 @@ Entre 2008 et 2010, l’entreprise X, chargée de la commercialisation et du ser
 La quasi-totalité de sa créance supérieure à l’IS lui a été remboursée. Il est apparu que cette société n’employait qu’un seul ingénieur, et, a priori, aucun personnel de recherche.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 COUR DES COMPTES -->
 
 Or, face à ce risque de fraude ce n’est que récemment - en 2012 - qu’une vigilance accrue a été manifestée, et encore sans qu’une directive d’ensemble n’ait été donnée par la direction générale des finances publiques. Le fait que, depuis 2009, le CIR soit associé à des remboursements anticipés, d’abord applicables à toutes les entreprises et désormais réservés aux PME, avait pourtant fortement accru dès cette date le risque de fraude potentiel. En la matière, des contrôles plus ciblés devraient être mis en place afin de détecter très rapidement d’éventuels comportements frauduleux.
 
@@ -2998,7 +2934,6 @@ Les entreprises posent en effet de manière récurrente la question de leurs rel
 Un meilleur ciblage des contrôles sur les entreprises à risque serait de nature à permettre de mieux programmer les interventions des experts du ministère de l’enseignement supérieur et de la recherche, dans un contexte où leur rémunération est fixée selon un barème forfaitaire dont le niveau maximal est de 1 000 €. Ce niveau suscite des difficultés pour leur recrutement et ne permet pas d’envisager un dialogue aussi approfondi avec les entreprises que ce qu’elles souhaiteraient.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 COUR DES COMPTES -->
 
 ### C - Une programmation toujours déficiente pour des
 
@@ -3035,7 +2970,6 @@ De même, les contrôles fiscaux externes progressent en matière de CIR alors q
 [^103]: 103 Pour un coût annuel de 41 000 € 104 Il a été demandé à la DGFiP et à la direction générale de la recherche et de l’innovation une estimation du coût de la gestion du CIR. Celle-ci n’étant pas individualisée et rentrant dans le chiffrage du coût global de gestion de l’impôt sur les sociétés, aucun chiffre n’a été avancé par la DGFiP. La direction générale de la recherche et de l’innovation a indiqué que la gestion du CIR représente près de 15 ETP en délégation régionale à la recherche et à la technologie et 10 ETP au niveau central.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 COUR DES COMPTES -->
 
 ###### Tableau n° 31 : résultats du contrôle fiscal externe des entreprises au
 
@@ -3101,7 +3035,6 @@ La Cour a examiné la gestion du CIR du point de vue des entreprises, du point d
 La déclaration que les entreprises doivent produire s’est complexifiée à mesure que le régime du CIR se précisait, notamment en matière de sous-traitance. Les entreprises, et en particulier les PME, ont recours dans un nombre de cas élevé à des consultants pour produire cette déclaration : 17 % des déclarants en 2011 sont concernés par la déduction des frais de conseil. Enfin, s’agissant de la question régulièrement soulevée de l’optimisation fiscale, le CIR permet aux groupes de déclarer 100 M€ de dépenses éligibles par filiale avec un taux de crédit d’impôt de 30 %, 5 % au-delà. Il est de ce fait déjà largement optimal pour les groupes.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 COUR DES COMPTES -->
 
 Les dispositifs visant à sécuriser l’usage du CIR pour les entreprises, en particulier le rescrit, montent en puissance au regard de la population potentiellement concernée. L’assouplissement, en 2013, des conditions de recevabilité du rescrit le rendra plus aisé  à utiliser. Il a été confié à Oséo fin 2012 une nouvelle mission de préfinancement du CIR. Dans ces conditions, Oséo devrait se concentrer sur cette mission et ne plus traiter au fond les demandes de rescrit pour lesquelles l’établissement pourrait demeurer toutefois un point d’entrée.
 
@@ -3160,7 +3093,6 @@ Au fil du temps, l’assiette des dépenses éligibles pour bénéficier du cré
 [^105]: 105 Lois de finances initiales pour 1988, 1990 et 2004.
 
 <!-- p. 144 -->
-<!-- entete-page: 144 COUR DES COMPTES -->
 
 ###### Tableau n° 33 : détail des dépenses déclarées au titre de la
 
@@ -3211,7 +3143,6 @@ La mise en place d’un crédit d’impôt en faveur de l’innovation était so
 [^106]: 106 Cf. développements du chapitre IV montrant l’importance des redressements effectués sur ce sous-ensemble du crédit d’impôt recherche.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 COUR DES COMPTES -->
 
 Interrogées à l’été 2012, les autres administrations se montraient réservées sur ce type de crédits d’impôt (direction générale du Trésor, direction générale pour la recherche et l’innovation, direction de la législation fiscale).
 
@@ -3240,7 +3171,6 @@ Dans une note de janvier 2013, la direction générale pour la recherche et l’
 [^109]: 109 Si les innovations de procédés avaient été incluses par la loi dans les dépenses éligibles, le ministère en charge de la recherche considère que 25 000 PME auraient été concernées, engendrant une créance fiscale de près d’1 Md€.
 
 <!-- p. 148 -->
-<!-- entete-page: 148 COUR DES COMPTES -->
 
 Les pouvoirs publics disposent enfin d’outils spécifiques pour soutenir l’innovation, en particulier au travers d’Oséo qui consacrait en 2011, 569 M€ à l’aide à l’innovation110. Ces instruments non fiscaux ont vocation à se développer dans le cadre de la création de la banque publique d’investissement111.
 
@@ -3277,7 +3207,6 @@ Des éléments recueillis lors de l’instruction, il ressort que cette exceptio
 [^114]: 114 Cf. annexe n° 20 « Le préfinancement du CICE ». 115 Le principe du non cumul est d’ailleurs retenu pour le crédit d’impôt métiers d’art, les rémunérations retenues dans l’assiette du CICE ne pouvant l’être dans le crédit d’impôt métiers d’art (article 244 quater O du code général des impôts). Voir également en ce sens le crédit d’impôt en faveur des maîtres-restaurateurs (article 244 quater Q du CGI), en faveur des débitants de tabac (article 244 quater R) ou au titre des primes d’intéressement (article 244 quater T).
 
 <!-- p. 150 -->
-<!-- entete-page: 150 COUR DES COMPTES -->
 
 S’agissant des visées différentes des deux crédits d’impôt, on relève que le CICE est présenté dans le pacte national pour la croissance, la compétitivité et l’emploi, le projet de loi de finances rectificative et les documents de communication du ministère de l’économie et des finances comme ayant « pour objet le financement de l’amélioration de la compétitivité des entreprises, à travers notamment des efforts en matière d’investissement, de recherche, d’innovation, de formation, de recrutement, de prospection de nouveaux marchés, de transition écologique et énergétique et de reconstitution de leurs fonds de roulement 116». Les deux dispositifs que constituent le CIR et le CICE ne sont donc pas totalement disjoints quant à leurs objectifs.
 
@@ -3310,7 +3239,6 @@ On pourrait s’étonner que les entreprises ne cherchent pas, dans leurs décla
 [^118]: 118 À partir des effectifs en équivalent temps plein des chercheurs et techniciens de recherche, ainsi que les dépenses de rémunérations totales des personnels de recherche (données de l’enquête R&D de 2010), on prend pour hypothèses que les chercheurs sont rémunérés le double (H1) ou le triple des techniciens (H2). 119 La direction générale du Trésor fait valoir qu’une telle exclusion pourrait inciter les entreprises à augmenter les rémunérations des personnels déclarés dans le cadre du CIR au-dessus de 2,5 smic.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 COUR DES COMPTES -->
 
 La question, en réalité, semble relever plutôt de la stratégie de marché qui lie le donneur d’ordre et ses sous-traitants, le donneur d’ordre pouvant trouver, à déclarer lui-même le CIR, un avantage dans ses relations avec ses sous-traitants.
 
@@ -3354,7 +3282,6 @@ La simplification que représenterait la suppression des déclarations de sous-t
 Lors de l’instauration du CIR en 1983, le niveau du forfait de dépenses de fonctionnement fut fixé à 55 % des dépenses de personnel. Il a été ensuite relevé à 75 % par la loi de finances initiale pour 1991. Le
 
 <!-- p. 154 -->
-<!-- entete-page: 154 COUR DES COMPTES -->
 
 CIR était à l’époque un crédit d’impôt sur l’accroissement des dépenses de R&D de l’entreprise, 50 % de cet accroissement venant en crédit d’impôt123. Quelles qu’en aient été les modalités de calcul, l’effet financier de ce dispositif était donc limité, puisqu’il ne couvrait que 55 %, puis 75 % de l’accroissement des dépenses de personnel.
 
@@ -3415,7 +3342,6 @@ La simulation du taux effectif de frais de fonctionnement résultant de ce mode 
 Pour la créance 2011, le forfait de frais de fonctionnement retenu à compter de 2011 aboutit à un taux de 59 % de frais de fonctionnement par rapport aux dépenses de personnel. L’écart entre la simulation sur la créance de 2010 et le taux de 2011 s’explique par une forte hausse des dépenses de rémunération des chercheurs et techniciens déclarés entre 2010 et 2011 (+ 9,5 %), qui augmente la base sur laquelle le forfait de fonctionnement est établi.
 
 <!-- p. 156 -->
-<!-- entete-page: 156 COUR DES COMPTES -->
 
 Pour que le forfait de fonctionnement utilisé dans le calcul du CIR corresponde à celui constaté en moyenne, il conviendrait, soit de revenir à un taux unique de 55 % des dépenses de personnel, soit, pour rendre compte des situations différenciées de l’industrie et des services, de conserver le forfait calculé sur les dépenses d’équipement et de ramener celui sur les dépenses de personnel à 40 ou 46 %. Dans le premier cas, le taux effectif de frais de fonctionnement pris en compte dans le CIR serait de 55 %, dans le deuxième, il serait in fine de l’ordre de 49 %, et dans le troisième de l’ordre de 55 %.
 
@@ -3450,7 +3376,6 @@ La suppression de ce doublement d’assiette représenterait une économie de 11
 Le doublement des dépenses prises en compte au titre des jeunes docteurs a été instauré par la loi de finances initiale pour 2006, deux ans après celui prévu pour la sous-traitance publique : il concerne les dépenses de personnel qui se rapportent à des titulaires d’un doctorat ou d’un diplôme équivalent ; durant les douze premiers mois suivant leur première embauche, ces dépense sont prises en compte pour le double de leur montant à condition que les contrats de travail soient à durée indéterminée et que l’effectif salarié de l’entreprise ne soit pas inférieur à celui de l’année précédente.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 COUR DES COMPTES -->
 
 Les frais de fonctionnement rattachés à ces emplois bénéficiaient déjà d’un régime particulier puisqu’ils étaient fixés forfaitairement depuis la loi sur l’innovation et la recherche de 1999 à 100 % des dépenses de personnel130. La loi de finances initiale pour 2006 a porté ce taux à 200 % (contre 75 %, puis 50 % pour les autres frais de personnel).
 
@@ -3520,7 +3445,6 @@ Tout comme pour la sous-traitance publique, les pouvoirs publics disposent, en o
 [^131]: 131 La seule étude actuellement disponible est l’étude économétrique publiée en novembre 2011 dans la revue Trésor-Eco et présentée dans le chapitre précédent selon laquelle « le recrutement des docteurs dans les équipes de R&D privées n’est pas inférieur à ce qui serait économiquement optimal ».
 
 <!-- p. 160 -->
-<!-- entete-page: 160 COUR DES COMPTES -->
 
 Quels que soient les résultats des travaux menés, il est souhaitable d’éviter les situations dans lesquelles le soutien public excède le montant de la dépense engagée par l’entreprise. Conserver le doublement d’assiette pour les dépenses des jeunes docteurs avec un forfait de dépenses de fonctionnement de droit commun, soit 50 % de la dépense de personnel exposé, conduirait ainsi à un taux de soutien public de 75 %. À démographie constante, l’ajustement de la créance serait de 20 M€.
 
@@ -3583,7 +3507,6 @@ Alors que le nombre de contrôles fiscaux de ces entreprises est resté stable e
 L’application du plafond de 100 M€ à l’échelle de l’intégration fiscale pourrait trouver sa justification dans le fait que les groupes sont mieux à même de s’approprier les externalités positives liées aux activités de R&D (transfert entre filiales des résultats de la recherche). Or, ce sont les externalités non appropriables par l’entreprise qui constituent, au plan théorique, le motif avancé pour préconiser des mécanismes de soutien public à la R&D.
 
 <!-- p. 162 -->
-<!-- entete-page: 162 COUR DES COMPTES -->
 
 Sur la question de l’application du plafond de 100 M€ à l’échelle de l’intégration fiscale, la direction de la législation fiscale fait toutefois valoir que « les groupes français seraient pénalisés par rapport aux entreprises étrangères établies en France (…)133. Pour les entreprises concernées, les pertes seraient très élevées, alors que les groupes sont les principaux investisseurs en R&D ». Elle souligne également que le passage à une appréciation du plafond de 100 M€ au niveau des sociétés intégrées risquerait d’inciter à des montages d’optimisation fiscale.
 
@@ -3633,7 +3556,6 @@ Ce mécanisme se traduit par des décaissements budgétaires significatifs de la
 [^135]: 135 Ainsi que pour certaines autres catégories d’entreprises (cf présentation du régime détaillé du CIR à la fin du premier chapitre).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 COUR DES COMPTES -->
 
 D’autres réponses seraient également possibles :
 
@@ -3678,7 +3600,6 @@ De plus, la différence entre les taux majorés et le taux général du CIR éta
 [^137]: 137 La part du CIR correspondant à une moindre recette d’impôt serait corrélativement augmentée. 138 La différence entre un crédit d’impôt et une réduction d’impôt est la capacité ou non à obtenir le versement des créances constituées lorsqu’elles sont supérieures à l’impôt dû.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 COUR DES COMPTES -->
 
 Enfin, il existe par ailleurs un statut de jeune entreprise innovante et de jeune entreprise universitaire pour les sociétés qui dépendent fortement de leurs activités de recherche. Ce statut offre un support clairement identifié pour soutenir l’émergence de jeunes sociétés spécialisées dans le domaine des technologies et de la recherche139.
 
@@ -3723,7 +3644,6 @@ Dans une perspective de moyen terme, quatre modalités peuvent être retenues po
 [^140]: 140 Succinctement présentée en annexe
 
 <!-- p. 168 -->
-<!-- entete-page: 168 COUR DES COMPTES -->
 
 − le plafonnement du crédit d’impôt ;
 
@@ -3788,7 +3708,6 @@ Elle présente en revanche l’inconvénient de revenir sur l’élément struct
 L’appréciation du bénéfice coût/avantage d’une telle évolution dépend du taux qui serait retenu. Selon que celui-ci serait assez proche du taux initial de 30 % ou beaucoup plus faible, l’évolution pratiquée consisterait soit en un ajustement du régime du CIR, soit en une révision de son régime, remettant ainsi en cause plus ou moins les anticipations faites par les entreprises sur le coût de leur recherche et développement à moyen terme.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 COUR DES COMPTES -->
 
 ###### Tableau n° 43 : impact de l’abaissement du taux de CIR (16 %, 20 %
 
@@ -3855,7 +3774,6 @@ Le premier scénario correspond à la solution préconisée par la direction gé
 [^142]: 142 Certaines études économiques considérées comme robustes au plan international corroborent cette hypothèse même si leur champ concerne les subventions à la R&D (Mohnen). 143 Ce scénario ne retient pas le calcul de la dépense de R&D au niveau des sociétés mères et constitue ainsi une variante plus favorable pour les groupes que celle envisagée par la direction générale du Trésor et des politiques économiques.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 COUR DES COMPTES -->
 
 Le deuxième scénario se situe dans la structure actuelle du crédit d’impôt. Il introduit un seuil intermédiaire entre 2 M€ et 100 M€ à un taux de 15% et supprime celui de 5 %, dont la direction de la législation fiscale rapporte qu’il est inférieur au seuil à partir duquel l’OCDE estime que les aides à la R&D ont un effet d’entraînement.
 
@@ -3914,7 +3832,6 @@ Elle trouve en revanche sa justification par rapport aux externalités positives
 [^144]: 144 Cf. annexe présentant des éléments de comparaison internationale sur les stratégies d’allègement fiscal en faveur de la R&D.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 COUR DES COMPTES -->
 
 Une telle modulation pourrait reposer sur la distinction entre trois groupes d’entreprises : les PME indépendantes (soit moins de 250 salariés), les ETI indépendants (entre 250 et 4 999 salariés) et les grandes entreprises (plus de 5 000 salariés).
 
@@ -3949,7 +3866,6 @@ Dans l’hypothèse d’un taux de 30 % pour les PME, 20 % pour les ETI et 15 % 
 Ces scénarios indiquent qu’il serait possible de conserver à terme un taux de CIR de 30 % couvrant, soit une part prépondérante des entreprises, soit toutes les entreprises pour une partie de leurs dépenses, et de disposer ainsi d’un système incitatif pour toutes les catégories de bénéficiaires, tout en améliorant le ratio coût/efficacité de la dépense publique. Les différentes hypothèses présentées montrent la palette de choix possibles ainsi que les coûts associés pour les finances publiques.
 
 <!-- p. 176 -->
-<!-- entete-page: 176 COUR DES COMPTES -->
 
 ###### __________ CONCLUSION ET RECOMMANDATIONS ________
 
@@ -3980,7 +3896,6 @@ Le CIR est remboursé aux PME dès la première année suivant la déclaration s
 Enfin, l’application d’un taux de 30 % de crédit d’impôt jusqu’à 100 M€ de dépense représente un niveau de soutien public élevé au regard des pratiques de nos partenaires et des analyses économiques existantes sur les niveaux de soutien public les plus efficaces. Il peut être justifié au regard d’une priorité accordée au secteur de la recherche, pour autant que le CIR se révèle efficace. Les études économétriques actuellement disponibles ne permettent pas aujourd’hui d’avoir un recul suffisant sur l’efficacité du dispositif issu de la réforme de 2008, efficacité qui doit en outre être appréciée dans la durée.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 COUR DES COMPTES -->
 
 Si ces études faisaient apparaître à moyen terme une efficacité du CIR moindre qu’escomptée, une évolution du taux effectif du crédit d’impôt mériterait être étudiée. Elle pourrait prendre la forme d’un plafonnement du CIR, d’une baisse uniforme de son taux, ou d’une plus grande modulation de celui-ci, soit selon le niveau de dépense de R&D, soit selon la taille de l’entreprise. Différents scénarios ont été simulés par la Cour qui permettent soit de ramener le CIR à un niveau proche de celui qui avait été présenté lors de l’adoption de la réforme de 2008 (2,7 Md€), soit de positionner le CIR à des niveaux intermédiaires. Il serait, autour de ces deux derniers scénarios, possible de conserver un CIR attractif, avec un taux d’appel maintenu à 30 % mais dont l’usage serait plus modulé, concentré sur les niveaux de dépenses ou les types d’entreprises qui engendrent les plus fortes externalités et justifient les taux de soutiens publics les plus élevés. C’est dans une perspective de moyen terme que ces scénarios ont été simulés.
 
@@ -4005,7 +3920,6 @@ Si l’impact de ce dispositif est estimé positif par les entreprises, il est e
 L’évolution du crédit d’impôt recherche est très dynamique. La Cour l’a examinée sur la base des dernières données disponibles, à savoir l’année 2011, s’agissant du droit à crédit d’impôt constitué par les entreprises. Entre 2007 et 2011, le nombre d’entreprises déclarant du CIR a doublé, passant de 9 800 à 19 700 entreprises (+ 101 %) ; les dépenses déclarées ont augmenté nettement moins sensiblement (+ 19 %, soit 15,4 Md€ en 2007 et 18,4 Md€ en 2011) ; compte tenu de la transformation du régime du CIR en 2008, le droit à crédit d’impôt des entreprises, c’est-à-dire leur créance fiscale, est passé de 1,8 Md€ à 5,2 Md€ (+187 %, soit un quasi-triplement).
 
 <!-- p. 180 -->
-<!-- entete-page: 180 COUR DES COMPTES -->
 
 Cette dynamique a été mal anticipée et constamment sous-estimée dans les lois de finances. L’adoption de la réforme, fin 2007, s’est en particulier faite sur la base d’un chiffrage du crédit d’impôt à 2,7 Md€ en régime de croisière, très en deçà de la réalité, alors que les administrations en charge des politiques économiques et de la recherche avaient établi l’ordre de grandeur du coût du nouveau régime du CIR.
 
@@ -4036,7 +3950,6 @@ Au-delà de ces trois conclusions, la Cour a exploré, comme l’Assemblée nati
 Certaines pistes permettraient de contenir le coût du CIR tout en conservant l’architecture issue de la réforme de 2008. Il en va ainsi de la suppression du doublement d’assiette pratiqué pour la sous-traitance publique et du forfait de dépenses de fonctionnement de 200 % pour l’embauche de docteurs, qui nuisent à la simplicité du crédit d’impôt, font doublons avec d’autres aides publiques et conduisent, dans le cas de l’embauche de docteurs, à des taux d’aide excessifs. Il en va également de la suppression de l’assiette des dépenses éligibles des activités qui ne relèvent pas de la recherche mais de son aval (normalisation, veille technologique, défense et dépôt de brevets), sources de complexité et dont le bénéfice pourrait à tout le moins être réservé aux seules PME. Il en va aussi de la fixation d’un mode de calcul des dépenses de fonctionnement éligibles au CIR mieux en rapport avec celles effectivement exposées par les entreprises.
 
 <!-- p. 182 -->
-<!-- entete-page: 182 COUR DES COMPTES -->
 
 La Cour a également examiné le nouveau crédit d’impôt innovation, dont le chiffrage repose sur des bases fragiles et peut appeler, si la dépense se révélait beaucoup plus élevée qu’annoncée, à une réduction du plafond des dépenses éligibles. De même, elle estime que, conformément aux pratiques fiscales usuelles, les entreprises ne devraient pas pouvoir cumuler deux crédits d’impôt, en l’occurrence le CIR et le CICE, sur une même assiette. L’imposition à taux réduit des cessions de brevets et de leurs revenus pourrait également être réexaminée.
 
@@ -4097,7 +4010,6 @@ Annexe 15 :  éléments complémentaires sur le rescrit et le contrôle à la
 demande
 
 <!-- p. 184 -->
-<!-- entete-page: 184 COUR DES COMPTES -->
 
 <!-- tableau id=p184-t175 pages=184 -->
 | Annexe 16 : | étapes du traitement d’une demande de restitution de CIR par les services fiscaux à compter de 2013 |
@@ -4111,17 +4023,14 @@ demande
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: ANNEXES 185 -->
 
 ### Annexe n° 1 : lettre de saisine
 
 <!-- p. 186 -->
-<!-- entete-page: 186 COUR DES COMPTES -->
 
 ### Annexe n° 2 : lettre de réponse du Premier Président
 
 <!-- p. 188 -->
-<!-- entete-page: 188 COUR DES COMPTES -->
 
 ### Annexe n° 3 : liste des personnes rencontrées
 
@@ -4170,7 +4079,6 @@ Direction générale du Trésor
 - Monsieur Pierre FERY, Chef du Bureau Politique industrielle, Recherche et Innovation
 
 <!-- p. 189 -->
-<!-- entete-page: ANNEXES 189 -->
 
 - Monsieur Benoît MASQUIN, Adjoint au chef du Bureau Politique industrielle, Recherche et Innovation
 
@@ -4223,7 +4131,6 @@ Bureau CF1
 - Monsieur Stéphane LOPEZ, Inspecteur Principal des Finances Publiques, responsable de la 2ème brigade nationale d’investigation
 
 <!-- p. 190 -->
-<!-- entete-page: 190 COUR DES COMPTES -->
 
 - Monsieur David GILLES, Inspecteur Principal des Finances Publiques, responsable de la cellule Infocentre
 
@@ -4272,7 +4179,6 @@ Bureau CF1
 - Mme Daniele SZKLARZ, Inspecteur principal des finances publiques, division 3
 
 <!-- p. 191 -->
-<!-- entete-page: ANNEXES 191 -->
 
 - Monsieur Didier MILLAUD, Administrateur des Finances Publiques adjoint en charge de la division du contrôle fiscal -DRFIP Rhône-Alpes
 
@@ -4323,7 +4229,6 @@ Oséo
 - Madame Laure REINHART, Directrice Générale Déléguée,
 
 <!-- p. 192 -->
-<!-- entete-page: 192 COUR DES COMPTES -->
 
 - Monsieur Jean-Marie REVET, Responsable de l'Audit interne Oséo
 
@@ -4378,7 +4283,6 @@ Centre des jeunes dirigeants d’entreprises
 - Monsieur Antoine PIVOT, Chargé de mission au CJD
 
 <!-- p. 193 -->
-<!-- entete-page: ANNEXES 193 -->
 
 Conseil supérieur de l’ordre des experts comptables
 
@@ -4433,7 +4337,6 @@ Consultants OCDE
 - Monsieur Dominique GUELLEC, Directeur, Direction de la Science des technologies et de l’Industrie
 
 <!-- p. 194 -->
-<!-- entete-page: 194 COUR DES COMPTES -->
 
 - Madame Chiara CRISCUOLO, Economiste, Direction de la Science des technologies et de l’Industrie
 
@@ -4478,7 +4381,6 @@ Canada
 - Madame Alexandra STERN, Lowendalmasaï, Senior Director Groupe Management de l’Innovation• Monsieur Pierre LASRY, Lowendalmasaï, Président du Directoire
 
 <!-- p. 195 -->
-<!-- entete-page: ANNEXES 195 -->
 
 ### Annexe n° 4 : l’établissement des données d’exécution
 
@@ -4493,7 +4395,6 @@ Les restitutions de créances de CIR proviennent des informations recensées par
 [^145]: 145 Cf. analyses du chapitre 4.
 
 <!-- p. 196 -->
-<!-- entete-page: 196 COUR DES COMPTES -->
 
 ### Annexe n° 5 : le chiffrage du CIR dans les documents
 
@@ -4510,14 +4411,12 @@ Dans le fascicule Voies et Moyens annexé au projet de loi de finances pour 2012
 [^146]: 146 Avant 2009, le fascicule Voies et Moyens contenait moins d’informations, le CIR figure ainsi dans le fascicule annexé à la loi de finances pour 2008 avec un coût estimé à 1 390 M€ mais qui porte sur le régime précédant du CIR. 147 Après le taux réduit de TVA pour les travaux dans les logements anciens (5,4 Md€), la prime pour l’emploi (3,9 Md€), les exonérations et impositions réduites pour la capitalisation et l’assurance-vie (2,8 Md€), et l’abattement de 10 % sur les pensions et retraites (2,6 Md€). 148 Sur 469 dépenses fiscales, 50 sont non chiffrées, 195 chiffrées en ordre de grandeur, 123 avec une fiabilité bonne et 101 avec une très bonne fiabilité selon les voies et moyens associés au projet de loi de finances 2009. 149 Fascicule Voies et Moyens annexé au projet de loi de finances 2010 150 Fascicule Voies et Moyens annexé au projet de loi de finances 2011 151 Après le taux réduit de TVA pour les travaux dans les logements anciens (5,05 Md€), la TVA réduite dans la restauration (3,13 Md€), la prime pour l’emploi (2,98 Md€) et l’abattement de 10 % sur les pensions et retraites (2,7 Md€).
 
 <!-- p. 197 -->
-<!-- entete-page: ANNEXES 197 -->
 
 En 2011, les données d’exécution font apparaître un dépassement de 575 M€ par rapport au cadrage du projet de loi de finances, soit une exécution prévisionnelle de 2,853 Md€ pour 2,275 Md€ prévus dans le projet de loi de finances153. Le cadrage de 2011 a pourtant été reproduit presqu’à l’identique dans le projet de loi de finances pour 2012 (2,3 Md€).
 
 [^152]: 152 Toujours derrière les mêmes dépenses et devant le crédit d’impôt au titre de l’emploi d’un salarié à domicile (1,89 Md€), le crédit d’impôt au titre des intérêts d’emprunt (1,825 Md€), le crédit d’impôt lié à la prestation d’accueil du jeune enfant et à l’exonération des prestations familiales, de l’allocation adulte handicapé (1,6 Md€) et le crédit d’impôt pour les dépenses d’équipement en faveur des économies d’énergie (1,4 Md€). 153 Donnée DGFiP dans le cadre de la préparation du rapport d’exécution 2011, cf. rapport d’exécution budgétaire de la mission « remboursements et dégrèvements ».
 
 <!-- p. 198 -->
-<!-- entete-page: 198 COUR DES COMPTES -->
 
 ### Annexe n° 6 : systèmes d'incitations fiscales à la R&D
 
@@ -4536,7 +4435,6 @@ En France, des taux très avantageux et une assiette déplafonnée
 La comparaison des différents dispositifs fiscaux proposée par le MESR indique qu’il existe trois sortes d’assiette pour le CIR : l’assiette « tout volume » (Canada, France, Norvège), l’assiette « tout accroissement » qui concerne les seuls États-Unis, l’assiette mixte qui représente la majeure partie des pays. Les Pays-Bas, la Norvège, le Japon et le Canada ont introduit des modulations en faveur des PME. Ni l’Allemagne ni la Suède n’ont mis en place de dispositif fiscal.
 
 <!-- p. 199 -->
-<!-- entete-page: ANNEXES 199 -->
 
 <!-- tableau id=p199-t192 pages=199 -->
 - **Titre** : Différences dans les schémas des CIR dans les pays de l’OCDE
@@ -4568,7 +4466,6 @@ Un financement fiscal des investissements de R&D qui place la France en tête da
 Du fait de la réforme du CIR en 2008, la France se place désormais en tête du classement des pays en fonction de la subvention fiscale pratiquée pour un euro de R&D (cf. graphique). Cette évolution a pu être estimée dès 2007 grâce aux travaux, d’un atelier de l’OCDE cofinancé par la France, qui reposaient sur le recueil de nouvelles données et l’utilisation du B-Index pour établir une comparaison internationale des mesures d’incitation fiscales en faveur de la R&D. Afin de mesurer l’impact des réformes du gouvernement canadien sur le dispositif d’incitations fiscales, D. McFetridge et J. Warda ont mis au point en 1983 un nouvel indicateur, le B-index. Algébriquement, B = (1-A)/(1-τ), A étant égal à la valeur actualisée nette des déductions pour amortissement, des crédits d'impôt, des provisions spéciales sur éléments d'actif de R&D, τ étant égal au taux de l'impôt sur les bénéfices des sociétés. Si le B-index est supérieur à 1, les pays accordent peu d’incitations fiscales, et s’il est inférieur à 1, les pays accordent des incitations fiscales.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 COUR DES COMPTES -->
 
 L’OCDE utilise un indice dérivé du B-Index, le taux de subvention fiscale. Ce dernier est égal à 1 moins le B-Index. Plus ce dernier est élevé, plus la subvention fiscale est faible, et donc moins le système est incitatif. Parce que cet indice repose sur une approche du taux marginal effectif du taux de taxation, il a pour principal avantage de neutraliser les différentiels d'impôts sur les sociétés. De plus, il permet de prendre en compte des dispositions qui ne sont pas forcément considérées comme des dépenses fiscales (comme par exemple la déductibilité des dépenses de R&D de l'assiette de l'IS). Mais en portant l'accent sur le taux et non pas sur le volume réel des dépenses fiscales, le taux de subvention fiscale occulte des disparités tout à fait importantes entre les pays. Alors que l'Espagne occupe la deuxième position en termes de taux de subvention, une comparaison de la part du PIB consacrée aux dépenses fiscales pour la R&D montre la dimension mineure du dispositif espagnol.
 
@@ -4617,7 +4514,6 @@ Pourcentage du PIB
 Source : Rapport OCDE, 20 septembre 2011, The International Experience with R&D Tax incentives (dernières données disponibles)
 
 <!-- p. 201 -->
-<!-- entete-page: ANNEXES 201 -->
 
 Une autre mesure de l'importance de l'incitation fiscale est de rapporter le montant de la dépense fiscale en faveur de la R&D sur le montant total du PIB. Dans cette optique, les mesures mises en place par la France en 2008 dans le cadre du CIR ont considérablement accru le coût du dispositif pour atteindre 0,28 % du PIB en 2009 (0,26% en 2010).
 
@@ -4630,7 +4526,6 @@ L'accroissement au cours de la dernière décennie du nombre de dispositifs fisc
 Plusieurs dispositifs fiscaux étrangers ont été étudiés, représentant différents scénarios possibles et distincts du cas français. Deux font l’objet d’un encadré dans le corps du rapport : le Canada, qui présente des mesures d'un volume proche de la France mais qui module celles-ci en faveur des PME et le Royaume-Uni qui vient de mettre en place un véritable CIR. En outre, ont été examinés les États-Unis, qui proposent un crédit cherchant à valoriser l’effort d’accroissement de l’intensité R&D des entreprises, le Japon qui a mis en place un système mixte accroissement/volume. L’Espagne se distingue par l’importance des mesures adoptées, tout comme la Corée du Sud, qui dispose d'un système d'incitations fiscales au coût élevé.
 
 <!-- p. 202 -->
-<!-- entete-page: 202 COUR DES COMPTES -->
 
 a) États-Unis
 
@@ -4667,7 +4562,6 @@ La définition de la R&D est proche de celle du manuel de Frascati et le code fi
 [^154]: 154 http://www.treasury.gov/resource-center/tax-policy/Documents/Research%20and%20Experimentation%20report%20FINAL.PDF p.5 155 Source : IRS. La différence avec le chiffre précédemment cité s’explique par le fait que dans le second cas, il s'agit du coût du dispositif pour l’État qui est donc inférieur à la somme totale des demandes faites par les entreprises.
 
 <!-- p. 203 -->
-<!-- entete-page: ANNEXES 203 -->
 
 Méthodes de calcul et taux
 
@@ -4690,7 +4584,6 @@ Le Research Credit a expiré fin 2011. Lors des débats budgétaires de 2012, le
 - Augmentation du taux de l'Alternative Simplified Credit (ASC) de 14 % à 17 % : Ceci permettrait de rendre la procédure simplifiée du
 
 <!-- p. 204 -->
-<!-- entete-page: 204 COUR DES COMPTES -->
 
 RETC plus attractive et de simplifier les démarches administratives des entreprises.
 
@@ -4711,7 +4604,6 @@ Le dispositif Chiffres
 Malgré le fait que le dispositif d'incitations fiscales pour la R&D est un des plus avantageux des pays membres de l'OCDE, le coût des différentes mesures était de 205 M€ en 2002 et de 262 M€ en 2008. Le coût relativement faible de la mesure peut être expliqué par le fait que les procédures qui permettent de bénéficier de ces incitations fiscales sont rarement mises en œuvre par les sociétés espagnoles, notamment à cause des nombreuses difficultés administratives qu’elles suscitent156.
 
 <!-- p. 205 -->
-<!-- entete-page: ANNEXES 205 -->
 
 Mesures et taux
 
@@ -4734,7 +4626,6 @@ Les taux ont ensuite été revus à la hausse : le crédit sur le volume est pas
 156http://www.uam.es/docencia/degin/catedra/documentos/4_corchuelo_martinezros.pdf
 
 <!-- p. 206 -->
-<!-- entete-page: 206 COUR DES COMPTES -->
 
 En juin 2011, le taux du crédit pour l'innovation est passé de 8 % à 12 %. Plus récemment, les mesures prévoyant des allègements pour les charges sociales des chercheurs nouvellement engagés ont été supprimées. Enfin, le projet de loi « Entrepreneurs », approuvé par le gouvernement espagnol en mai 2013, prévoit de rendre le crédit d’impôt remboursable.
 
@@ -4761,7 +4652,6 @@ Les incitations japonaises reposent à la fois sur la prise en considération du
 o Pour les PME, c’est-à-dire les entreprises dont le capital n’excède pas JPY 100M (≈770.000€), le crédit d’impôt correspond à 12% du total des dépenses de R&D.
 
 <!-- p. 207 -->
-<!-- entete-page: ANNEXES 207 -->
 
 o Pour les grandes entreprises, le taux est compris entre 8 et 10%. o Le montant du crédit d'impôt ne peut dépasser 30% de l’impôt sur les sociétés dû par l’entreprise avant application du crédit d’impôt.
 
@@ -4778,7 +4668,6 @@ Une incitation fiscale a également été introduite pour les entreprises japona
 Les exercices 2009 et 2010 ont bénéficié de mesures temporaires décidées dans le cadre des plans de relance de l’économie. Le report du crédit d’impôt est normalement limité à l’exercice suivant. Les crédits d’impôt non utilisés pour les exercices fiscaux commençant entre le 1er  avril 2009 et le 31 mars 2010 peuvent être reportés 3 ans. Pour les exercices commençant entre le 1er avril 2010 et le 31 mars 2011, le report est passé à 2 ans.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 COUR DES COMPTES -->
 
 ###### Réformes récentes et perspectives
 
@@ -4799,7 +4688,6 @@ Différences avec la France
 [^157]: 157 http://www.mof.go.jp/english/tax_policy/tax_reform/fy2013/tax2013a.pdf
 
 <!-- p. 209 -->
-<!-- entete-page: ANNEXES 209 -->
 
 ###### Le dispositif
 
@@ -4826,7 +4714,6 @@ Pour les grandes entreprises, un crédit d'impôt égal :
 Après l'augmentation en 2008 des taux de crédit d'impôt pour les accroissements de dépenses de R&D (de 15 % à 25 % pour les PME et de 7 % à 10 % pour les investissements en équipements), de nouvelles incitations fiscales ont été créées en 2010 pour soutenir les deux programmes de développement économiques mis au point par le gouvernement sud-coréen. La loi de réforme de l'impôt adoptée en août 2012 conserve les mesures d'incitations fiscales à la R&D déjà en place.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 COUR DES COMPTES -->
 
 En mai 2013, le gouvernement sud-coréen a annoncé de nouvelles mesures d’incitations fiscales afin de renforcer les activités de R&D158. Ces mesures visent en effet à encourager les investissements et à consolider les entreprises sud-coréennes ayant des activités de R&D. La déduction fiscale pour les investissements allant jusqu'à KRW50m (≈33 700€) sera augmentée de 30 % à 50 %, et la limite de déduction sur le bénéfice annuel sera portée de 40 % à 50 %. En outre, le gouvernement fournira des avantages fiscaux pour les fusions et acquisitions impliquant des entreprises opérant dans la R&D et l’innovation technologique.
 
@@ -4839,14 +4726,12 @@ La Corée dispose ainsi d'un système avantageux, stable et dynamique.
 [^158]: 158 http://www.tax-news.com/news/South_Korea_Plans_Tax_Incentives_For_StartUps____60807.html
 
 <!-- p. 211 -->
-<!-- entete-page: ANNEXES 211 -->
 
 Sources :
 
 -Contributions des attachés fiscaux et des services économiques en Espagne, au Royaume-Uni, aux États-Unis et en Italie. -Rapport OCDE, 20 septembre 2011, The International Experience with R&D Tax incentives -Rapport OCDE, Science, Technology and Industry Outlook 2012 -Rapport OCDE, Science, Technology and Industry Outlook 2011 -Rapport OCDE, novembre 2010, R&D Tax Incentives : rationale, design, evaluation -Rapport d'information fait au nom de la commission des finances sur le crédit d'impôt recherche, Sénat, Session 2011-2012 -Rapport au Parlement sur le crédit d’impôt recherche 2009, MESR, 2009. -Sites internet des différentes institutions publiques étrangères (Ministères des Finances du Japon). -Rapport Deloitte : Global Survey of R&D Tax Incentives, mars 2013
 
 <!-- p. 212 -->
-<!-- entete-page: 212 COUR DES COMPTES -->
 
 Synthèse des différentes mesures fiscales en faveur de la R&D dans le
 
@@ -4869,7 +4754,6 @@ Synthèse des différentes mesures fiscales en faveur de la R&D dans le
 <!-- /tableau -->
 
 <!-- p. 213 -->
-<!-- entete-page: ANNEXES 213 -->
 
 Restrictions
 
@@ -4927,7 +4811,6 @@ récente Taux d'IS Type d'incitation fiscale Taux Assiette Reportable / Rembours
 Pays Réforme concernant les
 
 <!-- p. 214 -->
-<!-- entete-page: 214 COUR DES COMPTES -->
 
 de services en
 
@@ -4993,7 +4876,6 @@ récente Taux d'IS Type d'incitation fiscale Taux Assiette Reportable / Rembours
 Pays Réforme
 
 <!-- p. 215 -->
-<!-- entete-page: ANNEXES 215 -->
 
 <!-- tableau id=p215-t174 pages=215 -->
 | Restrictions concernant les secteurs industriels éligibles › Localisation des résultats de la recherche dans le pays › Localisation de la R&D éligible dans le pays › Plafond et Limites | non › Non | non › oui (ou dans l'Espace économique européen) › Plafond à 50% de l'impôt si les dépenses éligibles dépassent 10% de l'impôt. Plafond à 25% de l'impôt si les dépenses éligibles ne dépassent pas 10% de l'impôt. | non › oui (ou dans l'Espace économique européen) › Plafond à 50% de l'impôt si les dépenses éligibles dépassent 10% de l'impôt. Plafond à 25% de l'impôt si les dépenses éligibles ne dépassent pas 10% de l'impôt. | non › oui (ou dans l'Espace économique européen) › Plafond à 50% de l'impôt si les dépenses éligibles dépassent 10% de l'impôt. Plafond à 25% de l'impôt si les dépenses éligibles ne dépassent pas 10% de l'impôt. | non › oui (ou dans l'Espace économique européen) › Plafond à 50% de l'impôt si les dépenses éligibles dépassent 10% de l'impôt. Plafond à 25% de l'impôt si les dépenses éligibles ne dépassent pas 10% de l'impôt. | non › oui (ou dans l'Espace économique européen) › Plafond à 50% de l'impôt si les dépenses éligibles dépassent 10% de l'impôt. Plafond à 25% de l'impôt si les dépenses éligibles ne dépassent pas 10% de l'impôt. | non › oui (ou dans l'Espace économique européen) › Plafond à 50% de l'impôt si les dépenses éligibles dépassent 10% de l'impôt. Plafond à 25% de l'impôt si les dépenses éligibles ne dépassent pas 10% de l'impôt. | non › oui non | non › oui non | non › Non | non › Non | non › Non | Le super abattement de 200% est limité à la biotechno- logie et aux produits manu- facturés. non oui › Non | Le super abattement de 200% est limité à la biotechno- logie et aux produits manu- facturés. non oui › Non | Le super abattement de 200% est limité à la biotechno- logie et aux produits manu- facturés. non oui › Non | Le super abattement de 200% est limité à la biotechno- logie et aux produits manu- facturés. non oui › Non |
@@ -5008,7 +4890,6 @@ Pays Réforme
 <!-- /tableau -->
 
 <!-- p. 216 -->
-<!-- entete-page: 216 COUR DES COMPTES -->
 
 <!-- tableau id=p216-t173 pages=216 -->
 | Restrictions concernant les secteurs industriels éligibles › Localisation des résultats de la recherche dans le pays › Localisation de la R&D éligible dans le pays | non › oui sauf pour les IST | non › oui sauf pour les IST | non › oui sauf pour les IST | non › oui sauf pour les IST | non › oui sauf pour les IST | non › oui (ou dans l'Espace économique européen) | non › oui (ou dans l'Espace économique européen) | non › oui (ou dans l'Espace économique européen) | non, mais il peut s'agir d'un critère d'attribution des subventions vérification par Ministère de l'Industrie du niveau technologique oui | non, mais il peut s'agir d'un critère d'attribution des subventions vérification par Ministère de l'Industrie du niveau technologique oui | non oui | non oui | non oui | non oui |
@@ -5024,7 +4905,6 @@ Pays Réforme
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: ANNEXES 217 -->
 
 <!-- tableau id=p217-t174 pages=217 -->
 | Restrictions concernant les secteurs industriels éligibles › Localisation des résultats de la recherche dans le pays › Localisation de la R&D éligible dans le pays | non › La propriété intellectuelle doit être détenue par une entreprise lithuanienne. non | non › La propriété intellectuelle doit être détenue par une entreprise lithuanienne. non | non › non, mais il peut s'agir d'un critère d'approba- tion par le gouverne- ment oui (3) | non › non, mais il peut s'agir d'un critère d'approba- tion par le gouverne- ment oui (3) | non › non, mais il peut s'agir d'un critère d'approba- tion par le gouverne- ment oui (3) | non › non, mais il peut s'agir d'un critère d'attribution des subventions oui | non › oui oui (ou dans l'Espace économique européen) | non › oui oui (ou dans l'Espace économique européen) | non › oui oui (ou dans l'Espace économique européen) | non › oui oui (ou dans l'Espace économique européen) | non | non | non | non | non |
@@ -5040,7 +4920,6 @@ Pays Réforme
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 COUR DES COMPTES -->
 
 <!-- tableau id=p218-t174 pages=218 -->
 | Restrictions concernant les secteurs industriels éligibles › Localisation des résultats de la recherche dans le pays › Localisation de la R&D éligible dans le pays | non | non | non | non | non | non | non | non | non › non, mais il peut s'agir d'un critère d'attribution des subventions non | non › non, mais il peut s'agir d'un critère d'attribution des subventions non | non › non, mais il peut s'agir d'un critère d'attribution des subventions non | non › non, mais il peut s'agir d'un critère d'attribution des subventions non | non › non, mais il peut s'agir d'un critère d'attribution des subventions non |
@@ -5056,7 +4935,6 @@ Pays Réforme
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: ANNEXES 219 -->
 
 <!-- tableau id=p219-t174 pages=219 -->
 | Restrictions concernant les secteurs industriels éligibles › Localisation des résultats de la recherche dans le pays › Localisation de la R&D éligible dans le pays › Plafond et Limites | non › Oui pour le super abattement de 200% et le taux additionnel de 50%. › Plafond à 200% des dépenses réelles | non › Oui pour le super abattement de 200% et le taux additionnel de 50%. › Plafond à 200% des dépenses réelles | non › Oui pour le super abattement de 200% et le taux additionnel de 50%. › Plafond à 200% des dépenses réelles | non › Oui pour le super abattement de 200% et le taux additionnel de 50%. › Plafond à 200% des dépenses réelles | non › oui non | non › oui non | non › oui non | non › oui non | non › oui non | non › oui non | non › oui non |
@@ -5073,7 +4951,6 @@ Pays Réforme
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 COUR DES COMPTES -->
 
 ###### Annexe n° 7 : les méthodes d’estimation de la créance de la DGRI et
 
@@ -5106,14 +4983,12 @@ Les estimations du coût du CIR sont réalisées en trois étapes :
 [^159]: 159 Ces travaux et leurs résultats sont analysés dans le chapitre III.
 
 <!-- p. 221 -->
-<!-- entete-page: ANNEXES 221 -->
 
 3 - Projection du taux effectif moyen de CIR pour les entreprises, estimé à partir de sa variation historique constatée en tenant compte de l’accès de nouvelles entreprises au CIR et des comportements d’optimisation observés chez les plus grandes entreprises.
 
 La DG Trésor présente ses résultats sous la forme de deux scénarios, un scénario haut et un scénario bas.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 COUR DES COMPTES -->
 
 ### Annexe n° 8 : les effets des mesures d’ajustement décidées dans la loi de finances initiale pour 2011
 
@@ -5136,7 +5011,6 @@ premières années est estimé à 100 M€ en régime de croisière. − le gain
 entreprises auprès de tiers au titre de prestations de conseil pour l’octroi du CIR n’est pas chiffré.
 
 <!-- p. 223 -->
-<!-- entete-page: ANNEXES 223 -->
 
 ### Annexe n° 9 : détails des calculs entrant dans l’élaboration de simulations de créance du CIR
 
@@ -5159,7 +5033,6 @@ a. une dépense extérieure vers les entreprises du groupe
 10 M€ pour chaque entité (plafonné à 2,4 Md€), obtenue à partir de : i. une dépense extérieure vers des entreprises sans lien, en France ou à l’étranger, totale (4,6 Md€) ; ii. une dépense extérieure vers le public totale multipliée par 2 (0,5 Md€ x 2) ; La dépense extérieure équivalente éligible au CIR et plafonnée s’obtient donc en sommant ces agrégats (a et b). Elle s’élève à 2,96 Md€.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 COUR DES COMPTES -->
 
 ###### Dépenses éligibles au CIR en 2010, estimées à partir de
 
@@ -5203,7 +5076,6 @@ Source : MESR-Sies, calculs Cour des comptes
 Dans le cas d’une convergence de déclarations entre le dispositif fiscal et l’enquête R&D pour l’année 2010, il y aurait entre 21,7 Md€ et 23,6 Md€ de dépenses déclarées au lieu de 18,2 Md€. La créance, si la structure de déclarations au dispositif fiscal reste conforme à celles des déclarations statistiques, s’inscrirait entre 5,1 et 5,8 Md€160.
 
 <!-- p. 225 -->
-<!-- entete-page: ANNEXES 225 -->
 
 Si on se place dans le cas d’une adaptation des déclarations fiscales pour inscrire les dépenses en dessous du seuil des 100 M€, La créance s’inscrirait alors dans la fourchette allant de 6,5 à 7,1 Md€.
 
@@ -5232,7 +5104,6 @@ En 2010, le PIB est estimé à 1 937,261 Md€, une DIRDE atteignant la cible de
 [^160]: 160 La créance réelle en 2010 est de 5,05 Md€ du fait du positionnement mixte de la déclaration de la sous-traitance (une part est déclarée par les donneurs d’ordre, l’autre par les exécutants eux-mêmes).
 
 <!-- p. 226 -->
-<!-- entete-page: 226 COUR DES COMPTES -->
 
 <!-- tableau id=p226-t173 pages=226 -->
 | À partir des données 2010 SD En milliards d’euros | + | Total | entreprises ayant des dépenses éligibles au CIR* < 100M€ | entreprises ayant des dépenses éligibles au CIR* > 100M€ |
@@ -5259,7 +5130,6 @@ Il n’a pas été simulé d’évolution pour ces paramètres, ce qui constitue
 [^161]: 161 L’évolution du crédit d’impôt collection est indépendante de celle du CIR, celle des dépenses de brevets, normalisation et veille technologique n’a pas nécessairement vocation à évoluer comme le ratio DIRDE/PIB. En revanche, les dépenses de jeunes docteurs et d’amortissement devraient évoluer avec ce ratio mais dans des proportions qui ne peuvent être qu’estimées et qui n’ont donc pas été prises en compte.
 
 <!-- p. 227 -->
-<!-- entete-page: ANNEXES 227 -->
 
 Sur ces bases, en cas de convergence des dépenses déclarées au CIR et à l’enquête DIRDE, la créance de CIR (en euros 2010) s’établirait entre une fourchette basse de 6,1 Md€ et une fourchette haute de 8 Md€ si les entreprises déclaraient au CIR l’équivalent de ce qu’elles déclarent dans le cadre de l’enquête DIRDE avec une hypothèse médiane à 7 Md€.
 
@@ -5285,7 +5155,6 @@ S’agissant de la créance de CIR en cas de remontée du taux de DIRDE sur PIB,
 Même au cas où l’objectif des 2 % ne serait pas pleinement rempli et où le ratio DIRD sur PIB se stabiliserait à 2,6 % avec pour hypothèse un taux de DIRD des administrations sur PIB de 1 %, le coût du dispositif se situerait entre une hypothèse basse de 8,0 Md€2010 et une hypothèse haute de 10,6 Md€2010, avec une hypothèse médiane à 9 Md€2010.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 COUR DES COMPTES -->
 
 ###### Simulations de créance CIR 2010, au cas où le ratio DIRDE/PIB
 
@@ -5305,7 +5174,6 @@ Même au cas où l’objectif des 2 % ne serait pas pleinement rempli et où le 
 <!-- /tableau -->
 
 <!-- p. 229 -->
-<!-- entete-page: ANNEXES 229 -->
 
 ### Annexe n° 10 : base de données des déclarations 2069A
 
@@ -5330,7 +5198,6 @@ Au total, le calendrier d’actualisation des chiffres du CIR s’étale sur tro
 − prévision en octobre n+1 ; − données provisoires en mai n+2 ; − données semi-définitives en mai n+3 ; − données définitives en décembre n+3.
 
 <!-- p. 230 -->
-<!-- entete-page: 230 COUR DES COMPTES -->
 
 ###### 2. Qualité des données de la base GECIR
 
@@ -5349,7 +5216,6 @@ c. Exhaustivité des déclarations
 Les entreprises doivent envoyer le double de leur déclaration au MESR, mais un certain nombre d’entre elles ne le font pas. Le MESR a mis en place avec la collaboration de la DGE une procédure de vérification systématique pour les groupes par recoupement avec la déclaration de la société mère. Pour les autres entreprises, le repérage comme la déconcentration des services fiscaux ne permettent pas ce suivi. Des déclarations manquantes sont récupérées et saisies au moment des contrôles. Les cas semblent être devenus plus nombreux et le MESR a entrepris l’organisation d’une meilleure remontée des informations de la part des DRRT pour mieux quantifier le phénomène.
 
 <!-- p. 231 -->
-<!-- entete-page: ANNEXES 231 -->
 
 ### Annexe n° 11 : analyses statistiques complémentaires
 
@@ -5422,7 +5288,6 @@ en pourcentage (%)
 Sources : MESR, Chiffres CIR 2010 et Sies, Enq R&D
 
 <!-- p. 232 -->
-<!-- entete-page: 232 COUR DES COMPTES -->
 
 ##### 2 - Distribution des dépenses de R&D déclarées au CIR
 
@@ -5470,7 +5335,6 @@ Le MESR réalise chaque année un reclassement de ces deux secteurs pour offrir 
 [^162]: 162 Elle réaffecte aussi le secteur des sociétés mères qui ne déclarent pas de dépenses éligibles au CIR dans les secteurs des filiales déclarantes.
 
 <!-- p. 233 -->
-<!-- entete-page: ANNEXES 233 -->
 
 <!-- tableau id=p233-t173 pages=233 -->
 | Répartition de la DIRDE par secteur d'activité principale des entreprises déclarantes (en M€) | DIRDE 2011 SD › valeur | DIRDE 2011 SD › % |
@@ -5526,7 +5390,6 @@ Que ce soit en 2007 ou en 2011, les dépenses de R&D engagées en interne par l�
 [^163]: 163 En définitive l’assiette des dépenses éligibles est nette des subventions reçues par l’entreprise pour ses travaux de R&D.
 
 <!-- p. 234 -->
-<!-- entete-page: 234 COUR DES COMPTES -->
 
 <!-- tableau id=p234-t191 pages=234 -->
 - **Titre** : Dépenses de R&D déclarées au CIR par secteur d’activité
@@ -5561,7 +5424,6 @@ Les autres dépenses engagées en interne par les entreprises, hors dépenses de
 [^164]: 164 Égal à 75 % des dépenses de personnels + 200% des dépenses de jeunes de docteurs jusqu’en 2010 ; 50 % des dépenses de personnels + 200% des dépenses de jeunes de docteurs + 75 % des dotations aux amortissements à partir de 2011.
 
 <!-- p. 235 -->
-<!-- entete-page: ANNEXES 235 -->
 
 ##### 5 - La sous-traitance
 
@@ -5574,7 +5436,6 @@ Ce sont les dépenses sous-traitées vers des entreprises ou organismes sans lie
 [^165]: 165 En définitive l’assiette des dépenses éligibles est nette des subventions reçues par l’entreprise pour ses travaux de R&D et tient compte des plafonds pour la sous-traitance. 166 En 2011, les dépenses de sous-traitance confiées à des organismes publics ou privés agréés avec un lien de dépendance sont limitées à 2 M€ ; les dépenses de sous-traitance confiées à des organismes publics ou privés agréés sans lien de dépendance sont limitées à 10 M€ sous condition de rester dans la limite de trois fois le montant total des autres dépenses de recherche éligibles.
 
 <!-- p. 236 -->
-<!-- entete-page: 236 COUR DES COMPTES -->
 
 Les dépenses retenues dans l’assiette167 correspondent en 2011 à un peu plus de la moitié des déclarations initiales. Ces dépenses de sous-traitance sont en effet soumises à trois plafonds : un plafond de 2 M€ pour les entités ayant un lien de dépendance168 avec le donneur d’ordre, un plafond 10 M€ si les entités n’ont pas de lien de dépendance, porté à 12 M€ si des travaux sont confiés à des institutions publiques de recherche sans lien de dépendance, auquel s’ajoute, pour la sous-traitance vers des entreprises, la condition de rester dans la limite de trois fois le montant total des autres dépenses de recherche éligibles.
 
@@ -5609,7 +5470,6 @@ La distribution de ces deux types de dépenses est très différente. Les travau
 [^167]: 167 avant prise en compte des subventions 168 Des liens de dépendance existent entre deux entités lorsque l’une détient directement ou par personne interposée la majorité du capital social de l’autre ou y exerce le pouvoir de décision, ou lorsqu’elles sont placées sous le contrôle d’une même tierce entreprise. 169 Les 5% restants correspondent aux 98 M€ de sous-traitance à destination d’entités publiques en France ou à l’étranger (haut de tableau).
 
 <!-- p. 237 -->
-<!-- entete-page: ANNEXES 237 -->
 
 ##### 6 - Le crédit d’impôt collection
 
@@ -5656,7 +5516,6 @@ Source : MESR bilans du CIR et GECIR - retraitements Cour des Comptes
 [^5]: 5 000 et plus 6% 20% 11% 30%
 
 <!-- p. 238 -->
-<!-- entete-page: 238 COUR DES COMPTES -->
 
 ###### Montant moyen de la créance CIR par entreprise, par taille
 
@@ -5705,7 +5564,6 @@ La décomposition de l’intensité en R&D des entreprises ci-dessous fait appar
 La contribution de chaque secteur à l’intensité en R&D des entreprises est égale au produit de l’intensité en R&D de ce secteur par sa part dans la valeur ajoutée.
 
 <!-- p. 239 -->
-<!-- entete-page: ANNEXES 239 -->
 
 ### Annexe n° 12 : les études économiques sur l’impact du
 
@@ -5726,7 +5584,6 @@ Cet article de décembre 2009 propose une synthèse des différents articles éc
 [^170]: 170 Klassen et al. dans « A Cross-National Comparison of R&D Expenditure Decisions : Tax Incentives and Financial Constraints ».
 
 <!-- p. 240 -->
-<!-- entete-page: 240 COUR DES COMPTES -->
 
 <!-- tableau id=p240-t173 pages=240 -->
 | Auteurs | Année de publication | Dépense supplémentaire pour un euro de CIR | Année étudiée | Pays |
@@ -5771,7 +5628,6 @@ L’« année étudiée » correspond à la médiane des années de la période 
 Source : D. Ientile et J. Mairesse  « A policy to boost R&D : Does the R&D tax credit work ? », 2009, traduit par la Cour des Comptes
 
 <!-- p. 241 -->
-<!-- entete-page: ANNEXES 241 -->
 
 ###### III – Présentation des travaux portant sur la période précédant la réforme de 2007
 
@@ -5792,7 +5648,6 @@ Publiée en mai 2008 au centre d’étude des politiques économiques de l’Uni
 E. Duguet a poursuivi ses travaux et publié en mai 2012 une nouvelle étude171. Elle reprend la méthodologie utilisée en 2008 et porte 171« L’effet du CIR en accroissement sur le financement privé de la R&D : une évaluation économétrique sur données individuelles d’entreprises françaises », REP.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 COUR DES COMPTES -->
 
 sur la période 1993-2003 à partir de données fiscales réelles (des éléments détaillés sont fournis en annexe). Sur cette base, l’auteur conclut qu’un euro de CIR produit légèrement plus qu’un euro de R&D (effet de 1,08) et que le CIR est toujours associé avec la croissance du nombre de chercheurs dans une entreprise. Il souligne que ses résultats ne sauraient être appliqués à un autre dispositif que celui du CIR en accroissement.
 
@@ -5811,7 +5666,6 @@ Résultats
 « En 2008, le CIR a réduit en moyenne le coût de la R&D de plus de 47 %. La baisse du coût de la R&D due au CIR est ainsi de 30 % plus élevée qu’avant la réforme de 2008. (…) L’élasticité-prix du capital R&D, estimée sur l’ensemble de l’échantillon est de 0,4. Autrement dit, une baisse du coût de la R&D de 10 % implique une hausse du capital R&D optimal pour l’entreprise de 4 %. Cela entraîne alors une augmentation des dépenses de R&D des entreprises qui converge vers un niveau supérieur de 4 %. (…) Sur la base de ces estimations, l’étude simule le comportement d’un échantillon d’entreprises avec et sans la réforme 2008. La différence entre ces deux trajectoires permet alors d’évaluer l’effet de la réforme du CIR de 2008. Le capital de R&D s’accroît globalement à long terme de 20 % du fait de la réforme. (…) Même en ne prenant qu’un échantillon constant d’entreprises, sans entrées, ni sorties, l’effet global sur la R&D dépasse après 5 ans l’augmentation de la dépense fiscale du CIR. » (extraits du résumé).
 
 <!-- p. 243 -->
-<!-- entete-page: ANNEXES 243 -->
 
 Le multiplicateur implicite de l’augmentation du CIR ressort à 0,28 en 2008, puis progresse pour atteindre 1,06 en 2011 et se situer en moyenne annuelle 2012-2015 à 1,31.
 
@@ -5828,7 +5682,6 @@ La première étape de l’étude consiste à analyser la probabilité pour une 
 Cette approche préliminaire n’en est pas moins limitée, comme le remarque E. Duguet lui-même. En effet, les données du financement privé de la R&D sont soumises à des biais de sélection. Pour les neutraliser, il convient de comparer des entreprises qui ont bénéficié du CIR avec des entreprises qui ont également connu une croissance de leur taux de financement de la R&D mais qui n’ont pas fait de demande de crédit d’impôt. Grâce notamment à la méthode statistique dite de « Rubin », E. Duguet démontre que la probabilité de bénéficier du CIR augmente avec le ratio dépenses de R&D/chiffre d’affaires et diminue quand l’entreprise reçoit des subventions directes. Ces informations permettent de corriger les biais de sélection et ainsi d’évaluer l’effet du CIR par accroissement sur le financement privé de la recherche.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 COUR DES COMPTES -->
 
 ###### VI – Eléments complémentaires sur la lettre Trésor-Eco n° 50
 
@@ -5837,7 +5690,6 @@ L’effet de l’impact de l’augmentation des dépenses de R&D des entreprises
 Ces effets sont estimés en intégrant à une fonction Cobb-Douglas l’évolution du stock de R&D auquel a été ajouté un facteur β d’élasticité du PIB à ce stock. L’évaluation du stock de R&D est réalisée avec un retard (D) compris entre 3 et 5 ans au niveau macroéconomique pour tenir compte de la corrélation différée entre dépenses de R&D et valeur ajoutée. Le facteur déterminant est toutefois β, l’estimation de l’élasticité entre le taux de croissance du PIB et celui des dépenses de R&D. Du fait de la complexité des interactions, celui-ci varie entre 0,06 et 0,2. La valeur retenue par la DGTPE est de 0,075. Cette estimation basse est fondée sur le fait que les travaux économétriques ont indiqué des limites quant à l’impact d’une augmentation de R&D dans un seul pays et non dans l’ensemble des États membres de l’Union européenne.
 
 <!-- p. 245 -->
-<!-- entete-page: ANNEXES 245 -->
 
 ###### Extraits de la note Trésor-Eco
 
@@ -5852,7 +5704,6 @@ Le rapport du comité d’évaluation des dépenses fiscales et des niches socia
 Le schéma de qualification est le suivant : 1 – si l’objectif principal direct poursuivi n’est pas atteint ou si l’effet principal recherché n’est pas atteint, la mesure est jugée inefficace (score 0) ; 2 – si ces deux conditions sont réunies, l’évaluation porte sur quatre questions (la mesure est-elle correctement ciblée ? Le coût de la mesure est-il raisonnable au regard de son efficacité ? L’outil fiscal/social en lui-même est-il efficient ? La 172 Étude réalisée par E. Duguet (université d’Evry) pour le ministère de l’enseignement supérieur et de la recherche. 173 Mulkay et Mairesse (2004) trouvent un effet d’entraînement plus substantiel à long terme : 1 € de CIR engendrant entre 3 et 4,6 € de R&D supplémentaire, dont 2 à 3,6 supplémentaires financés par les entreprises. « Une évaluation du crédit d’impôt recherche en France (1980-1997) », Revue d’économie politique, n° 124 (6). 174 L’effet est donc deux fois plus important que sous l’hypothèse précédente d’addition pure, ce qui s’explique par un phénomène cumulatif : un surcroît de CIR entraîne une hausse de la R&D les années suivantes, qui induit une hausse supplémentaire du CIR (en raison des règles de calcul) et donc à nouveau de la R&D par effet d’entraînement.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 COUR DES COMPTES -->
 
 mesure est-elle plus adaptée qu’une dépense budgétaire ou qu’une mesure non financière ?) ; si les quatre réponses sont positives, la mesure est jugée efficiente (score 3) ; si une ou plusieurs réponses sont négatives, la mesure est jugée non efficiente (scores 1 ou 2).
 
@@ -5865,7 +5716,6 @@ Sur cette base, il estime que le CIR pourrait engendrer d’ici 15 ans une hauss
 [^175]: 175 Le comité d’évaluation avait bien entendu, par ailleurs, connaissance du rapport de l’inspection générale des finances de l’année précédente (il sera annexé au rapport du comité d’évaluation) qui donnait des fourchettes de coût pour le CIR nettement plus élevées. Le traitement de l’ensemble des dépenses fiscales et des niches sociales dans le rapport de la mission imposait toutefois d’avoir recours à un choix méthodologique simple et uniforme pour le chiffrage du coût des mesures évaluées. Dans ce cadre, ont été retenues les estimations qui allaient figurer dans le PAP 2011. 176 Selon le rapport du comité.
 
 <!-- p. 247 -->
-<!-- entete-page: ANNEXES 247 -->
 
 ###### Extrait du Rapport
 
@@ -5880,7 +5730,6 @@ Ces analyses rappellent d’abord que les docteurs sont peu présents dans la R&
 Les études réalisées à partir d’un modèle économétrique ont conduit la direction générale du Trésor à estimer que le problème de l’insertion des docteurs ne dépendait pas d’une question de coût ou de productivité. En effet, à ancienneté égale, on ne constate que peu d’écarts dans les niveaux de rémunération entre docteurs et ingénieurs, et les études économétriques ne permettent pas d’appuyer l’hypothèse d’une productivité des docteurs qui serait inférieure à celle des ingénieurs. Aussi, la Lettre Trésor-Eco conclut qu’« il n’y a donc pas de biais de sélection à l’encontre des docteurs » : la demande des entreprises à l’égard des docteurs n’est pas sous-optimale.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 COUR DES COMPTES -->
 
 La conclusion de cette étude est que les difficultés d’insertion des docteurs ne sont pas à rapporter à des biais de sélection des entreprises. Elle met en revanche en avant des potentiels problèmes à la fois d’orientations des étudiants et de communication avec les entreprises au niveau des écoles doctorales. Selon cette étude, le problème de l’insertion des docteurs dépendrait plutôt d’une relative inadéquation de l’offre de formations doctorales qui serait susceptible d’empêcher la valorisation du capital humain, dans un contexte où les besoins en chercheurs devraient sensiblement augmenter dans les spécialités scientifiques qui, pour l’heure, connaissent une désaffection problématique.
 
@@ -5891,14 +5740,12 @@ Dans cette étude publiée par l’INSEE en avril 2013, les auteurs s’interrog
 Les résultats indiquent que, suite à leur participation aux pôles de compétitivité, ces PME et ces ETI auraient augmenté leurs dépenses de R&D. L’analyse tend à montrer qu’il n’y aurait pas eu d’effet d’aubaine et que les financements reçus dans le cadre de la politique des pôles ne viendraient pas financer une dépense en R&D qui aurait été réalisée sans eux. L’étude fait observer qu’il n’y a pas eu d’augmentation de la rémunération du personnel en charge de la R&D : l’effet des pôles de compétitivité sur la rémunération par salarié est quasiment nul et non significatif. En revanche, outre une augmentation des investissements, l’analyse économétrique souligne que le nombre d’emplois consacrés à la R&D aurait progressé de façon significative. La comparaison des entreprises les plus dynamiques en emplois dans les pôles aux entreprises les plus dynamiques en emplois hors des pôles fait ressortir une évolution de l’emploi plus favorable dans les pôles.
 
 <!-- p. 249 -->
-<!-- entete-page: ANNEXES 249 -->
 
 S’il n’y pas eu d’effet d’aubaine, il n’apparaît pas non plus qu’il y ait eu d’effet d’entraînement sur les dépenses en R&D des entreprises entrées dans les pôles. Les dépenses privées financées en propre par les entreprises n’auraient pas augmenté de manière significative. En effet, la hausse des dépenses de R&D semble presque entièrement financée par une hausse des aides publiques directes accordées aux entreprises du champ et par une hausse du montant de crédit d’impôt recherche reçu. En moyenne une entreprise entrée dans les pôles aurait réalisé chaque année 76 000 € de R&D de plus qu’une entreprise restée au dehors. Pour financer cette R&D elle aurait reçu 30 000 € en plus sous forme d’aides directes, 32 000 € de CIR et 2 400 € d’aides européennes.
 
 Les effets des pôles peuvent être divers : augmentation de la dépense de R&D et du nombre d’innovations, hausse du chiffre d’affaires des entreprises bénéficiaires, effet sur l’emploi et sur la productivité globale de l’économie. Les effets mesurés sur le chiffre d’affaires et sur le nombre de dépôts de brevets ne sont pas significatifs à court terme.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 COUR DES COMPTES -->
 
 ### Annexe n° 13 : un cas d’optimisation fiscale impliquant
 
@@ -5915,7 +5762,6 @@ Parallèlement à la création de la société B, le groupe a constitué deux au
 Le transfert de la propriété intellectuelle de la société A à la société B est imposable dans le pays A. Souvent, sans que cela soit pour autant systématique, dans les structures de ce type, le transfert a lieu en vertu d’un accord de répartition des coûts (ARC). Aux termes de l’ARC, la société C est tenue de verser à la société A un paiement d’entrée au titre de la propriété intellectuelle préexistante. En dépit du fait que la société C lui rembourse une fraction en pourcentage de ses coûts de recherche et développement, la société A a droit dans le pays A à un crédit d’impôt de
 
 <!-- p. 251 -->
-<!-- entete-page: ANNEXES 251 -->
 
 R&D calculé sur le montant total des dépenses qu’elle engage à ce titre (y compris donc la fraction remboursée par la société B).
 
@@ -5930,7 +5776,6 @@ Sur la période étudiée, le taux global de taxation de la structure est de 16%
 Source : OCDE
 
 <!-- p. 252 -->
-<!-- entete-page: 252 COUR DES COMPTES -->
 
 ### Annexe n° 14 : la déduction des frais de conseil pour le
 
@@ -5949,7 +5794,6 @@ Suivant les recommandations du cabinet de conseil spécialisé en recherche, l�
 En revanche, l’entreprise X ne doit pas déduire de la base de calcul du CIR le montant de 18 000€ H.T. de prestations réalisées par un cabinet d’avocat en N, pour une demande de rescrit auprès de l'administration fiscale. En effet, ce montant, bien que supérieur à 15 000€, est néanmoins inférieur à 450 000 € x 5% = 22 500€.
 
 <!-- p. 253 -->
-<!-- entete-page: ANNEXES 253 -->
 
 ### Annexe n° 15 : éléments complémentaires sur le rescrit
 
@@ -5972,7 +5816,6 @@ Par dérogation aux dispositions de l’article R*80 CB-3, lorsque l’entrepris
 [^177]: 177 BOI-BIC-RICI-10-10-10-20
 
 <!-- p. 254 -->
-<!-- entete-page: 254 COUR DES COMPTES -->
 
 ###### 3. Le contrôle sur demande
 
@@ -5991,7 +5834,6 @@ La procédure de contrôle sur demande est restée confidentielle. La direction 
 [^178]: 178 Cette procédure est prévue à l’article L. 13 CA du livre des procédures fiscales. Les modalités de prise en compte du CIR sont précisées dans le bulletin officiel des impôts n° 63 du 26 juin 2009.
 
 <!-- p. 255 -->
-<!-- entete-page: ANNEXES 255 -->
 
 ### Annexe n° 16 : étapes du traitement d’une demande de restitution de CIR par les services fiscaux à compter de
 
@@ -6000,7 +5842,6 @@ La procédure de contrôle sur demande est restée confidentielle. La direction 
 Source : DGFiP/ Note GF2A et CF1 du 08/03/2013
 
 <!-- p. 256 -->
-<!-- entete-page: 256 COUR DES COMPTES -->
 
 ### Annexe n° 17 : démarche générale d’identification des
 
@@ -6009,14 +5850,12 @@ Source : DGFiP/ Note GF2A et CF1 du 08/03/2013
 Source : Guide du Crédit d’Impôt recherche 2013 – MESR
 
 <!-- p. 257 -->
-<!-- entete-page: ANNEXES 257 -->
 
 ### Annexe n° 18 : la complexité de la déclaration de la
 
 ### sous-traitance en 2011
 
 <!-- p. 258 -->
-<!-- entete-page: 258 COUR DES COMPTES -->
 
 ### Annexe n° 19 : éléments complémentaires sur la
 
@@ -6033,7 +5872,6 @@ Le travail de l’expert suppose une appréciation technique sur des domaines qu
 Les effectifs affectés par le MESR à la gestion du CIR sont de 15 emplois en centrale et d’environ 15 ETP dans les DRRT. Le MESR s’appuie par ailleurs sur un vivier de 450 experts. Pour les procédures CIR mais aussi jeunes entreprises innovantes, le MESR gère une base nationale recensant les experts qui interviennent pour l’administration centrale ou les DRRT. L’actualisation de ce fichier, ainsi que le recrutement et la formation de nouveaux experts, sont devenus des tâches plus complexes et coûteuses en temps avec l’augmentation du nombre d’experts et le souhait de disposer d’un fichier national efficace. Les services des DRRT ont en effet leurs propres experts dans une « base locale », mais ont la possibilité de faire appel à un expert d’une autre région si, notamment, aucun expert du champ thématique nécessaire n’existe dans la région ou qu’ils ne sont pas disponibles. Dans les cas où il existe des risques de conflits liés à des partenariats de recherche entre l’entreprise contrôlée et l’établissement ou organisme auquel appartient l’expert, la DRRT peut faire appel à un expert d’une autre région ou confier le contrôle à la centrale.
 
 <!-- p. 259 -->
-<!-- entete-page: ANNEXES 259 -->
 
 Les effectifs ont été renforcés au sein de la DGRI au cours des deux dernières années, y compris par le recrutement en détachement d’un inspecteur des impôts supplémentaire – un second inspecteur/informaticien expérimenté n’a pu être recruté du fait d’une rémunération trop élevée. Les recrutements nécessaires dans certaines DRRT afin de faire face à la très forte augmentation du nombre de procédures depuis 2008-09 sont encore en cours de discussion. La réorganisation des tâches de contrôle avec les services fiscaux a notamment pour objectif de concentrer les faibles effectifs du MESR sur le cœur de l’expertise scientifique et technique.
 
@@ -6059,7 +5897,6 @@ Lecture du tableau : Avis favorables : + de 80% des projets ou dépenses retenus
 Si les expertises réalisées sont de plus en plus nombreuses, elles sont loin d’être suffisantes par rapport aux besoins exprimés par les administrations fiscales. Ainsi, la DVNI, qui est une des directions fiscales les plus demandeuses d’expertises, a conclu différents accords avec le MESR. En avril 2010, des accords posant les bases d’une collaboration sont pris ; en juillet 2011, des décisions communes sont actées en matière de volume d’assistance. En 2011, la DVNI a eu recours à 44 expertises de la part du MESR (cf. tableau ci-dessus), alors qu’elle a procédé à une centaine de rectifications en contrôle fiscal externe sur la même année. L’administration fiscale a donc des attentes très grandes en matière de volumétrie d’expertise, qu’il est difficile au MESR de satisfaire.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 COUR DES COMPTES -->
 
 Pendant toute la procédure de contrôle, l’administration fiscale peut choisir d’effectuer l’expertise en interne. À titre d’exemple, la DVNI a décidé au début de 2012 à titre expérimental de faire former, par un expert référent du MESR, 13 vérificateurs informaticiens. À la suite de cette formation, un dispositif d’assistance spécifique aux brigades de vérification des comptabilités informatiques (B.V.C.I.) a été mis en place pour le contrôle des CIR à connotation informatique. Un comité de « doctrine » interne a été institué en parallèle afin d’assurer la mutualisation des sujets techniques et l’harmonisation des positions de la DVNI. Il est encore trop tôt pour dresser un bilan de ce dispositif, mais cette expérience innovante a le mérite de pouvoir faire cohabiter compétences techniques et compétences fiscales entre les mains d’une même administration où les contraintes de temps et de procédure sont identiques.
 
@@ -6070,7 +5907,6 @@ L'intervention des BVCI dans le contrôle des dossiers CIR est accompagnée par 
 De nombreuses expériences locales ont été lancées par les services de l’administration fiscale et les services des DRRT pour améliorer cette coopération.
 
 <!-- p. 261 -->
-<!-- entete-page: ANNEXES 261 -->
 
 #### La rémunération des experts externes du MESR
 
@@ -6104,7 +5940,6 @@ En tout état de cause, cette rémunération apparaît faible au regard de la te
 Un nouvel article L. 172 G du livre des procédures fiscales a vu le jour avec la loi de finances pour 2008. Cet article prévoit que le droit de reprise de l’administration fiscale peut être exercé jusqu’à la fin de la troisième année qui suit la date de dépôt légal de la déclaration CIR n° 2069A. Ainsi, à compter du CIR 2008, une règle uniforme est posée. Le délai de reprise ne dépend plus de l’utilisation qui est faite du CIR comme antérieurement.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 COUR DES COMPTES -->
 
 #### Synthèse en matière de date de dépôt de la déclaration
 
@@ -6129,7 +5964,6 @@ Si, en modifiant les règles du délai de reprise, le législateur a voulu prend
 [^179]: 179 Instruction fiscale du 21 janvier 2000. 180 En effet, une entreprise qui dépose dans le délai légal en N+1 sa déclaration 2069A (CIR N) va connaître un délai de reprise qui va s’entendre jusqu’en N+4. Par contre, une entreprise qui va déposer au cours de l’année N+4, sa déclaration de CIR N accompagnée de déclarations rectificatives : 2572 N, 2573 N, 2065 N… sera sujet à la même date d’expiration du délai de reprise alors qu’elle aura déposé sa déclaration peut-être quelques années après.
 
 <!-- p. 263 -->
-<!-- entete-page: ANNEXES 263 -->
 
 ### Annexe n° 20 : le préfinancement du CICE
 
@@ -6146,7 +5980,6 @@ Fin mai 2013, une charte a été signée au Ministère de l’Economie et des Fi
 [^181]: 181 Loi 2012-1510 du 29 décembre 2012.
 
 <!-- p. 264 -->
-<!-- entete-page: 264 COUR DES COMPTES -->
 
 ### Annexe n° 21 : dépenses de fonctionnement dans les
 
@@ -6165,7 +5998,6 @@ Fin mai 2013, une charte a été signée au Ministère de l’Economie et des Fi
 <!-- /tableau -->
 
 <!-- p. 265 -->
-<!-- entete-page: ANNEXES 265 -->
 
 ### Annexe n° 22 : doublement d’assiette pour la sous-
 

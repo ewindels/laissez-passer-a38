@@ -75,7 +75,6 @@ En outre, les remboursements et dégrèvements ont diminué de 4,7 Md€ (- 3,3 
 Par ailleurs, des dégrèvements de contributions sociales associés à l’imposition prévue à l’article 167 bis du code général des impôts, généralement désignée sous le terme d’exit tax, ont été enregistrés à tort en 2024 sur une sous-action s’imputant sur les recettes de l’État, alors qu’ils relevaient de l’Urssaf Caisse nationale. Cet enregistrement inexact a conduit à sous-estimer, pour l’exécution 2024, les recettes de l’État pour un montant estimé à 0,5 Md€ et donc à majorer d’autant le déficit budgétaire 2024. Il est recommandé en conséquence d’améliorer le contrôle interne sur la comptabilisation des remboursements et dégrèvements d’impôt au titre de l’exit tax.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ###### Des recettes fiscales nettes supérieures de près de 7 Md€ à la prévision initiale, en raison de remboursements et dégrèvements plus faibles qu’attendu
 
@@ -158,14 +157,12 @@ Les recettes fiscales nettes de l’État s’établissent à 356,4 Md€2 en 20
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 <!-- p. 11 -->
 
 [^2]: 2 L’analyse s’appuie sur les informations budgétaires disponibles au 25 mars 2026, notamment s’agissant de la décomposition de l’évolution des recettes fiscales nettes entre évolution spontanée, d’une part, et mesures nouvelles et de transfert, d’autre part.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
 
@@ -211,7 +208,6 @@ La hausse de 9,4 % des recettes fiscales nettes entre 2024 et 2025 est supérieu
 Source : Cour des comptes d’après documents budgétaires
 
 <!-- p. 13 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 13 -->
 
 Un effet limité de l’adoption tardive de la loi de finances pour 2025 sur les recettes fiscales
 
@@ -228,7 +224,6 @@ Il est encore trop tôt pour déterminer si de tels effets se sont reproduits en
 [^3]: 3 L’incertitude engendrée par la censure du Gouvernement puis autour de l’adoption du texte a toutefois pu affecter le scénario macroéconomique et donc indirectement les recettes fiscales. 4 BOI-RES-AIS-000239 du 24 décembre 2025 intitulé « RES - Autres impositions sectorielles - Mobilités - Maintien de la définition de la première immatriculation en France des véhicules de tourisme jusqu’à l’adoption de la loi de finances pour 2026 » ; Paragraphe 25 du BOI-IR-PAS-10, rédigé le 29 décembre 2025, relatif à l’exclusion exceptionnelle et temporaire du prélèvement à la source sur les pourboires et la prise en charge d’une partie des frais de transport par l’employeur ; Réponse 1/ du BOI-RES-EAT-000240 du 31 décembre 2025 intitulé « RES - Impositions sur les énergies, les alcools et les tabacs - Accises - Modalités pratiques d’application des tarifs d’accise sur l’électricité et les combustibles à compter du 1er janvier 2026 en l’absence d’adoption de la loi de finances pour 2026 » ; BOI-RES-RFPI-000242 du 31 décembre 2025 intitulé « RES - Revenus fonciers et profits du patrimoine immobilier - Plus-values de cession d’immeubles ou de droits relatifs à un immeuble - Prorogation de l’abattement exceptionnel sur les plus-values résultant de cessions de biens immobiliers engagées à compter du 1er janvier 2026 ; BOI-RES-RFPI-000243 du 31 décembre 2025 intitulé « RES - Revenus fonciers et profits du patrimoine immobilier - Plus-values de cession d’immeubles ou de droits relatifs à un immeuble - Prorogation des exonérations de plus-values immobilières pour les cessions effectuées directement ou indirectement en faveur de la réalisation de logements sociaux ou intermédiaires à compter du 1er janvier 2026 ». 5 Communiqué du BOSS du 29 décembre 2025 intitulé « Application provisoire des mesures d’exonération et de prise en charge prévues par le projet de loi de finances pour 2026 - Pourboires et frais de transports publics ».
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 Cette pratique n’avait pas été identifiée début 2025, dans l’attente de l’adoption de la loi de
 
@@ -259,7 +254,6 @@ Les recettes nettes d’impôt sur le revenu représentent 94,9 Md€ en 2025, e
 La progression des recettes brutes entre 2024 et 2025 se décompose comme suit :
 
 <!-- p. 15 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 15 -->
 
 <!-- tableau id=p015-t136 pages=15 -->
 - **Titre** : Tableau n° 3 :   évolution entre 2024 et 2025 des recettes brutes d’impôt sur le revenu
@@ -289,7 +283,6 @@ Le montant global des remboursements et dégrèvements liés à l’impôt sur l
 [^6]: 6 Le solde à payer correspond au montant total d’impôt sur les revenus 2024, déclarés en 2025, restant à payer après le prélèvement à la source et l’imputation des réductions et crédits d’impôt. Si ce solde est négatif, il sera remboursé au cours de l’année 2025.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Par ailleurs, la baisse de 0,4 Md€ des dégrèvements de sommes indûment perçues s’explique principalement, selon la DGFiP, par des montants exceptionnels de dégrèvements de prélèvements sociaux au titre de l’imposition prévue à l’article 167 bis du code général des impôts, généralement désignée sous le terme d’exit tax. Ces dégrèvements ont en effet été comptabilisés à tort comme des dégrèvements d’impôts d’État au titre de l’exercice 2024, alors qu’ils devaient être imputés à l’Urssaf Caisse nationale7. Cette erreur a conduit à sous-estimer les recettes fiscales nettes de l’État au titre de l’année 2024 pour un montant estimé à 0,5 Md€ et donc à majorer d’autant le déficit budgétaire en 2024. D’après les informations communiquées par la DGFiP, cette erreur d’imputation comptable n’a pas été répétée en 2025, la partie des dégrèvements de prélèvements sociaux devant revenir à l’Urssaf Caisse nationale étant désormais déduite des montants dégrevés au titre des impôts d’État. Un renforcement du contrôle interne sur ces opérations de comptabilisation des dégrèvements d’exit tax apparaît indispensable.
 
@@ -306,7 +299,6 @@ La hausse de 2,5 Md€ de l’impôt sur les sociétés net (59,9 Md€ en 2025)
 [^7]: 7 Les contributions sociales recouvrées au titre de l’exit tax – qui font l’objet depuis la loi de finances pour 2024 d’un dégrèvement pour les contribuables en remplissant les conditions – bénéficient en effet au budget de la Sécurité sociale, à l’exception des frais d’assiette et de recouvrement ainsi que du prélèvement de solidarité qui vont au budget de l’État.
 
 <!-- p. 17 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 17 -->
 
 La baisse des remboursements et dégrèvements est notamment due au recul des remboursements et restitutions liés à la mécanique de l’impôt. La moindre dispersion des bénéfices fiscaux 2024 a conduit à des remboursements inférieurs à ceux restitués au titre de l’exercice 2023.
 
@@ -336,7 +328,6 @@ Les recettes nettes totales de TVA (211,7 Md€ en 2025) résultent de la diffé
 [^8]: 8 Mesures prévues par l’article 55 de la LFI 2025, notamment l’abrogation du doublement des dépenses se rapportant aux jeunes docteurs, l’abaissement de 43 à 40 % de la part des dépenses de personnel liées à la recherche et développement prises en compte pour l’assiette du CIR et le retrait des frais de prise et de maintenance de brevets, des frais de défense des brevets, des dotations aux amortissements des brevets et des dépenses de veille technologique de l’assiette du CIR. 9 Une part de TVA nette est transférée aux régions en remplacement de leur dotation globale de fonctionnement (depuis 2018). Une fraction de TVA est affectée aux départements, à la Ville de Paris et aux établissements publics
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 <!-- tableau id=p018-t189 pages=18 -->
 - **Titre** : Tableau n° 5 : évolution de l’ensemble des recettes de TVA entre 2024 et 2025
@@ -359,7 +350,6 @@ Ces évolutions ont modifié la ventilation des recettes nettes totales de TVA a
 de coopération intercommunale (EPCI) dans le cadre de la réforme de la fiscalité locale (depuis 2021). Une autre est affectée aux régions dans le cadre de la suppression de la part régionale de CVAE (depuis 2021). Une fraction de la TVA est affectée aux communes, intercommunalités et départements dans la cadre de la suppression progressive de la CVAE (depuis 2024). L’article 109 de la loi de finances pour 2025 a stabilisé la TVA transférée aux administrations publiques locales versée en 2025 sur la base de celle affectée en 2024. 10 En 2024, une fraction de 28,57 % du produit de la TVA était affectée à la sécurité sociale. En LFI 2025, cette fraction est ramenée à 28,42 %, soit une diminution de 0,15 point. Celle-ci est minorée de 3,35 Md€ en 2025 afin de traduire la reprise des excédents de l’UNEDIC, conformément à la trajectoire pluriannuelle fixée par l’arrêté du 27 décembre 2023. 11 La mécanique budgétaire du transfert aux administrations publiques locales (APUL) une année N donnée fonctionne sur une base prévisionnelle et donne lieu à une régularisation au début de l’année N+1 pour tenir compte du montant de TVA définitivement constaté en comptabilité budgétaire. En 2024, le transfert de TVA effectivement versé comprend une régularisation négative en début d’année pour régulariser le transfert au titre de 2023. En 2025, le même mécanisme a joué en sens inverse avec une régularisation positive en début d’année. C’est ce mécanisme qui explique un écart en niveau entre les transferts en 2024 et en 2025, malgré la mesure de gel votée en LFI 2025.
 
 <!-- p. 19 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 19 -->
 
 ###### Graphique n° 2 : ventilation des recettes budgétaires nettes totales de TVA (en %)
 
@@ -414,7 +404,6 @@ Le repli des remboursements et restitutions liés à la mécanique de l’impôt
 [^12]: 12 Les entreprises sont redevables de la TVA qu’elles facturent à leurs clients, mais peuvent déduire de ce montant la TVA acquittée sur les achats nécessaires à leur activité. Lorsque la TVA déductible excède la TVA collectée, l’entreprise dispose d’un crédit de TVA, dont elle peut demander le remboursement ou qu’elle peut reporter sur les périodes suivantes.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 TVA a conduit à une progression soutenue des remboursements de 2022 à 202413, laquelle a dépassé la hausse de la TVA brute (cf. graphique infra). En 2025, la situation s’est inversée, la contraction des remboursements constituant désormais un facteur de soutien du produit net.
 
@@ -429,7 +418,6 @@ La hausse des recettes de TVA est, de plus, restée inférieure à celle des emp
 [^13]: 13 En 2022 et en 2023, ils avaient fortement progressé (de plus de 10 % par an), avant d’augmenter plus modérément en 2024 (+ 1,7 %). 14 Selon les comptes trimestriels de l’Insee publiés le 27 février 2026. 15 Ils regroupent trois types d'activités : celle des marchands de biens immobiliers qui consistent en l’achat et la revente de biens immobiliers propres ; la location et l'exploitation de biens immobiliers propres ou loués ; les activités immobilières pour compte de tiers, comprenant notamment l'activité des agences immobilières et l'activité d'administration de biens immobiliers. 16 La Taxe sur la valeur ajoutée en 2024, DGFiP Statistiques N° 37, septembre 2025.
 
 <!-- p. 21 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 21 -->
 
 <!-- tableau id=p021-t189 pages=21 -->
 - **Titre** : Tableau n° 7 : décomposition de l’évolution des recettes nettes de TVA de l’État entre 2024 et 2025
@@ -463,7 +451,6 @@ La hausse de cette fraction d’accise n’est pas liée à une progression de l
 [^17]: 17 Inspection générale des finances, Dynamique des recettes de TVA et écarts de prévision, janvier 2026, rapport N° 2025-E-067-03. 18 L’accise perçue sur les produits énergétiques autres que les gaz naturels et les charbons, en outre-mer (ex taxe spéciale de consommation) n’est pas comptabilisée ici car son produit ne bénéficie pas à l’État. 19 Comité professionnel du pétrole, Bulletin mensuel de décembre 2025, 22 janvier 2026, n° 768.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 <!-- tableau id=p022-t189 pages=22 -->
 - **Titre** : Tableau n° 9 : évolution de la consommation de carburants et de l’ensemble des recettes de l’accise sur les carburants entre 2024 et 2025
@@ -491,7 +478,6 @@ La hausse de 0,3 Md€ de l’accise en 2025 est ainsi exclusivement liée à de
 [^20]: 20 Les données 2025 ne sont pas encore disponibles. 21 Agence de financement des infrastructures de transport de France. 22 La ligne « autres » correspond au reliquat de l’accise sur les carburants de l’année précédente reversé au budget général de l’État l’année suivante. 23 Article 20 de la loi n° 2025-127 du 14 février 2025 de finances pour 2025.
 
 <!-- p. 23 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 23 -->
 
 ### V - Une évolution très dynamique des autres recettes fiscales nettes, liée principalement aux mesures nouvelles et de transfert
 
@@ -516,7 +502,6 @@ Sur ces 19,6 Md€ de hausse, environ un quart s’explique par la révision de 
 Au total, le rendement net pour l’État de l’accise sur l’énergie, hors fraction sur les carburants (c’est-à-dire la somme des fractions de l’accise sur l’électricité (ex-TICFE), sur les gaz naturels (ex-TICGN) et sur les charbons (ex-TICC)), augmente de 4,7 Md€ entre 2024 et 2025, dans un contexte pourtant marqué par une évolution spontanée légèrement négative de son rendement (- 0,3 Md€). La hausse se concentre sur la fraction d’accise sur l’électricité (+ 3,9 Md€), dont le rendement passe de 1,5 à 5,4 Md€ entre 2024 et 2025. Le solde s’explique par l’évolution de la fraction d’accise sur les gaz naturels (0,8 Md€), dont le produit passe de 2,7 à 3,5 Md€. Le rendement de l’accise sur les charbons et des pénalités relatives à l’accise reste quant à lui stable.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t149 pages=24 -->
 - **Titre** : Tableau n° 11 : décomposition de l’évolution de l’exécution de l’accise nette sur l’énergie, hors fraction sur les carburants – part revenant à l’État
@@ -550,15 +535,12 @@ Le financement du mécanisme de péréquation tarifaire au profit des zones non 
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 25 -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 [^24]: 24 Les effets de ces mesures de transfert sont plus limités en ce qui concerne la fraction d’accise sur les gaz naturels, avec une hausse de 26 M€, liée à l’intégration du financement du ZNI dans les tarifs normaux de l’accise sur les gaz naturels.
 
 <!-- p. 25 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 25 -->
 
 Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
 
@@ -575,7 +557,6 @@ En 2025, ce mouvement d’unification de la fiscalité de l’énergie a été p
 [^25]: 25 Cf. direction générale du Trésor, Les enjeux économiques de la transition vers la neutralité carbone – Rapport final, janvier 2025, pages 79 et suivantes. Comme le relève cette étude, les recettes d’accise sur les énergies fossiles pourraient quasiment disparaître à horizon 2050 et ne seraient que très partiellement compensées par la hausse des recettes d’accise sur l’électricité. 26 Directive (UE) 2020/262 du Conseil du 19 décembre 2019 établissant le régime général d’accise. 27 Article 51 de la loi n° 2020-1721 du 29 décembre 2020 de finances pour 2021. 28 Article L. 312-37-1 du code de l’imposition sur les biens et services.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 #### B - Des mesures nombreuses au-delà de la révision de l’accise, ayant participé à la hausse des autres recettes fiscales
 
@@ -605,15 +586,12 @@ D’autre part, plusieurs mesures de budgétisation ont été engagées pour ass
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 27 -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 [^29]: 29 Article 2 de la loi organique n° 2001-692 du 1 août 2001 relative aux lois de finances.
 
 <!-- p. 27 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 27 -->
 
 Source : Cour des comptes, d’après direction du budget et direction générale du Trésor À noter : les données en italique dans le tableau ci-dessus n’ont pas été fournies par les administrations, mais ont été recalculées sur la base d’informations publiques et transmises par les administrations. Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
 
@@ -640,7 +618,6 @@ Au total, les autres recettes fiscales hors accise ont ainsi augmenté de 15 Md�
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Source : Cour des comptes, d’après direction du budget et direction générale du Trésor À noter : les données en italique dans le tableau ci-dessus n’ont pas été fournies par les administrations, mais ont été recalculées sur la base d’informations publiques et transmises par les administrations. Note : Arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
 
@@ -666,7 +643,6 @@ Les remboursements et dégrèvements relatifs aux autres recettes fiscales hors 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 29 -->
 
 Source : Cour des comptes, d’après direction du budget et direction générale du Trésor Note : arrondis à la centaine de millions près. Les sommes des sous-composantes peuvent être légèrement différentes du total en raison des arrondis.
 
@@ -681,14 +657,12 @@ Dans ce contexte, ces admissions en non-valeur pourraient être ventilées par g
 [^30]: 30 La société Consus France, entreprise spécialisée dans le courtage des quotas d’émission de gaz à effet de serre, avait contesté la remise en cause par l’administration fiscale de son droit à déduction de la TVA devant la justice administrative. Après deux jugements ayant rejeté sa requête en première instance puis en appel, le Conseil d’État a annulé l’arrêt de la cour administrative d’appel de Paris en 2019. Cette dernière a rendu un nouveau jugement en décembre 2024, conduisant à l’admission en non-valeur des créances liées à cette affaire. 31 Comme le précise le PAP du programme 200 annexé au PLF 2026, la sous-action 200-13-07 relative aux remboursements et dégrèvements « concerne principalement des admissions en non-valeurs relatives à des impôts d’État, non individualisées par impôt, qui sont notamment liées aux impôts d’État, à la taxe sur les logements vacants et à la contribution à l’audiovisuel public ». 32 Sénat, Mission Remboursements et dégrèvements du PLF 2026, 2025.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 Cette hausse des admissions en non-valeur ne se perçoit cependant pas dans le montant total des remboursements et dégrèvements rattachés aux autres recettes fiscales, car elle a été compensée par une baisse conjointe des remboursements et dégrèvements liés à la mécanique de l’impôt (- 40 % entre 2024 et 2025)33, des dégrèvements et restitutions liés à des sommes indûment perçues (- 25 % sur les autres impôts directs et taxes assimilées et - 20 % sur les droits de timbre, d’enregistrement et les taxes indirectes)34 et des dations en paiement, intérêts moratoires et remises de débets (- 25 %)35, qui comptabilisent notamment les intérêts moratoires dégrevés dans le cadre des contentieux.
 
 [^33]: 33 Ces remboursements et dégrèvements prennent généralement la forme de remboursements de contribution sociale sur les bénéfices et, depuis 2024, de dépenses au titre de la cotisation sur la valeur ajoutée des entreprises (CVAE). 34 Ces remboursements et dégrèvements concernent notamment les restitutions opérées en matière de retenue à la source sur certains bénéfices non commerciaux, de retenue à la source et de prélèvement sur les revenus de capitaux mobiliers, de prélèvement sur les bons anonymes, les rectifications suite à des erreurs d’imputation sur des droits de timbre ou d’enregistrement ou encore les remboursements au titre de contentieux de série. 35 Ces remboursements et dégrèvements comptabilisent notamment les intérêts moratoires dégrevés dans le cadre des contentieux.
 
 <!-- p. 31 -->
-<!-- entete-page: UNE HAUSSE DES RECETTES FISCALES NETTES DE 30,7 MD€ ENTRE 2024 ET 2025, PORTÉE PAR DES HAUSSES D’IMPÔTS ET LA DYNAMIQUE SPONTANÉE DE L’IMPÔT SUR LE REVENU 31 -->
 
 ###### ___________________ CONCLUSION ET RECOMMANDATIONS __________________
 
@@ -709,7 +683,6 @@ La Cour formule ainsi les recommandations suivantes :
 \1. (Recommandation nouvelle) améliorer le contrôle interne sur la comptabilisation des remboursements et dégrèvements d’impôt sur le revenu et de prélèvement de solidarité au titre de l’« exit tax » prévue à l’article 167 bis du code général des impôts (direction du budget, direction générale des finances publiques) ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 \2. (Recommandation nouvelle) poursuivre l’amélioration de l’information budgétaire relative à l’accise sur les énergies, en précisant dans le tome I des Voies et moyens le montant brut total des fractions d’accise sur les gaz naturels et sur l’électricité, ainsi que le montant des transferts aux autres administrations publiques, sur le modèle de l’accise sur les carburants (direction du budget) ;
 
@@ -730,7 +703,6 @@ La Cour formule ainsi les recommandations suivantes :
 Les recettes fiscales nettes de l’État (356,4 Md€ en 2025) dépassent, pour la première fois depuis 2022, la prévision inscrite en LFI, qui s’élevait à 349,6 Md€. Alors que la prévision des recettes fiscales brutes s’est avérée exacte (493,2 Md€), cette évolution s’explique intégralement par des remboursements et dégrèvements inférieurs aux attentes (- 6,7 Md€, à 136,8 Md€) (I). Ce résultat reflète une dynamique spontanée plus soutenue que prévu (II), l’impact des mesures nouvelles et de transfert ayant à l’inverse été moindre qu’anticipé (III).
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 ###### Graphique n° 4 : révisions successives de l’évaluation du produit des recettes fiscales brutes, des remboursements et dégrèvements d’impôts d’État et des recettes fiscales nettes pour l’année 2025 (Md€)
 
@@ -834,7 +806,6 @@ Une part substantielle de l’écart observé en 2025 est imputable aux rembours
 [^36]: 36 Les recettes fiscales nettes correspondent aux recettes fiscales brutes diminuées des remboursements et dégrèvements d’impôts d’État. Ainsi, si les remboursements et dégrèvements sont inférieurs aux attentes, l’effet est positif sur les recettes fiscales nettes et inversement. 37 L’ensemble des données relatives aux remboursements et dégrèvements sur les impôts d’État sont présentées en annexe 2.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 D’autres écarts ont été constatés sur les remboursements et dégrèvements liés à la mécanique de l’impôt, lesquels se compensent partiellement. Les remboursements au titre de l’impôt sur le revenu se sont révélés inférieurs aux prévisions (- 1,6 Md€), tandis que ceux afférents à l’impôt sur les sociétés ont, à l’inverse, surpris à la hausse (+ 1,2 Md€). S’agissant de l’impôt sur le revenu, la baisse des restitutions de trop-perçus de prélèvement à la source s’explique par une progression de l’impôt dû plus dynamique qu’attendu. Celle-ci résulterait notamment d’une hausse des revenus bruts globaux en 2024 plus forte qu’anticipé, alors même que les tranches du barème ont été indexées sur l’inflation hors tabac observée en 2024 (1,8 %), connue lors de l’adoption de la LFI 2025. Concernant l’impôt sur les sociétés, le repli des dépenses a été moins fort qu’attendu, en dépit d’une révision à la hausse de l’évolution du bénéfice fiscal entre 2023 et 202438, en raison d’une dispersion des bénéfices taxables plus forte que celle retenue en prévision.
 
@@ -875,7 +846,6 @@ Au total, si l’exécution des recettes fiscales brutes a été, au niveau glob
 [^42]: 42 Le contentieux « OPCVM » résulte de la décision Santander du 10 mai 2012 de la Cour de justice de l’Union européenne (CJUE). Cette dernière a jugé contraire à la libre circulation des capitaux (OPCVM) résidents dans d’autres États alors qu’ils étaient exonérés pour les OPCVM établis en France. Les décaissements engendrés par cette affaire en 2025 se sont avérés moins importants qu’escompté, notamment en raison de la diminution de enjeux unitaires et de la plus forte proportion des réclamations rejetées, par rapport à 2024. 43 Le contentieux Messer France est relatif à la contribution au service public de l’électricité (CSPE). Dans des conclusions du 25 juillet 2023, la CJUE a considéré que la CSPE, dans sa version antérieure à 2016, ne devait pas poursuivre des finalités de cohésion territoriale et sociale et des finalités administratives et a donc ouvert la possibilité pour les contribuables concernés de prétendre à un remboursement partiel de CSPE, au titre des fractions relatives à ces finalités. Les décaissements liés à cette affaire en 2025 ont été moins élevés que prévu.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 ###### Tableau n° 18 : écart entre l’exécution et la prévision initiale des recettes fiscales de l’État
 
@@ -914,7 +884,6 @@ Une nouvelle fois, l’exécution des recettes de l’impôt sur les sociétés 
 [^45]: 45 La révision de l’évolution du bénéfice fiscal de 2024, de - 3,9 % à 0,0 %, est intervenue après la réception, à l’été 2025, des données de solde au titre de l’exercice 2024. 46 Le solde net est défini comme le solde brut versé par les entreprises durant l’année, diminué de l’ensemble des remboursements et dégrèvements relatifs à l’impôt sur les sociétés. 47 Chacun des acomptes acquittés par les entreprises correspond en principe au quart de l’impôt brut dû au titre du dernier exercice clos. Deux ajustements permettent d'adapter ces versements aux anticipations des entreprises quant à leur résultat pour l’exercice en cours : a) l’autolimitation : les entreprises peuvent réduire le montant de leurs acomptes ou s’abstenir de les verser lorsqu’elles estiment que le montant total des acomptes déjà versés au titre de l’exercice en cours est égal ou supérieur à la cotisation totale d’impôt sur les sociétés dont elles seront redevables au titre de cet exercice avant imputation des crédits d’impôt (article 1668-4 bis du CGI) ; b) le 5e acompte : les grandes entreprises sont tenues de moduler le montant du dernier acompte pour acquitter d’avance une partie de l’impôt anticipé pour l’exercice en cours. Cet excédent d’acompte par rapport au montant théorique est communément appelé « 5e acompte ». Le 5e acompte net de l’autolimitation est mesuré comme la différence entre les acomptes acquittés et l’IS dû au titre de l’exercice précédent, base théorique des acomptes à verser.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 L’écart entre l’exécution et la prévision d’évolution spontanée des autres recettes fiscales nettes atteint + 1,9 Md€. Il résulte, selon les informations disponibles à ce stade, d’un cumul d’éléments  favorables de faible impact : les retenues à la source et prélèvements sur les revenus de capitaux mobiliers et le prélèvement sur les bons anonymes ont été supérieurs de 0,8 Md€ à la prévision initiale, en raison notamment du dynamisme des revenus distribués à des non-résidents ; les recettes de mutations à titre gratuit ont également évolué plus favorablement que prévu (+ 0,3 Md€ au total, alors que le niveau 2024 était déjà élevé), tout comme le prélèvement de solidarité (+ 0,3 Md€), porté par l’effet positif de la hausse des marchés financiers sur les revenus du patrimoine et les produits de placement ; les recettes d’impôt sur la fortune immobilière (+ 0,2 Md€) et des autres impôts directs perçus par voie d'émission de rôles (+ 0,2 Md€)48 ont également dépassé les attentes.
 
@@ -953,7 +922,6 @@ L’impact favorable pour l’État des mesures de transfert a été moins élev
 Le rendement des mesures nouvelles hors contentieux a été inférieur à la prévision, à hauteur de 1,6 Md€. Pourtant, le rendement de certaines d’entre elles a été révisé en hausse, tel que celui associé à la contribution sur la rente infra-marginale de la production d’électricité (+ 0,6 Md€), à la sortie du bouclier tarifaire sur l’électricité (+ 0,3 Md€) ou au malus automobile (+ 0,2 Md€). L’essentiel de l’écart négatif trouve son origine dans un rendement inférieur de trois mesures nouvelles, pour une perte de recettes estimée à 2,8 Md€ par rapport aux attentes initiales.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 La contribution différentielle sur les hauts revenus (CDHR), qui vise à la fois à éviter le décrochage du taux moyen d’imposition des foyers fiscaux les plus aisés et à répondre à la situation dégradée des finances publiques, a vu son rendement révisé en forte baisse au cours de l’année. Estimé à 2,0 Md€ en LFI, puis à 1,4 Md€ en loi de finances de fin de gestion, celui-ci n’a finalement atteint que 0,4 Md€. Cette forte surestimation pourrait s’expliquer, au moins en partie, par la difficulté à anticiper les effets comportementaux induits par la mesure..
 
@@ -988,7 +956,6 @@ La Cour formule ainsi les recommandations suivantes :
 \4. (Recommandation nouvelle) poursuivre les travaux d’analyse de la dynamique des remboursements et dégrèvements de TVA liés à la mécanique de l’impôt, en examinant notamment l’incidence du stock de crédits disponibles ainsi que les évolutions sectorielles (direction générale des finances publiques, direction générale du Trésor) ;
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 \5. (Recommandation reconduite) enrichir la justification de la dépense associée aux contentieux dans les documents budgétaires (direction générale des finances publiques) ;
 
@@ -1003,7 +970,6 @@ La Cour formule ainsi les recommandations suivantes :
 Annexe n° 1 : suivi pluriannuel des recettes fiscales de l’État par nature de recettes ............................ 46 Annexe n° 2 : les remboursements et dégrèvements en 2025 ................................................................ 52 Annexe n° 3 : suivi des recommandations formulées au titre de 2024................................................... 61
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : suivi pluriannuel des recettes fiscales de l’État par nature de recettes
 
@@ -1144,7 +1110,6 @@ ANNEXES
 Source : Cour des comptes d’après documents budgétaires
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 ##### L’impôt sur les sociétés
 
@@ -1266,7 +1231,6 @@ ANNEXES
 Source : Cour des comptes d’après documents budgétaires
 
 <!-- p. 50 -->
-<!-- entete-page: 50 COUR DES COMPTES -->
 
 ###### L’accise sur les carburants (ex-TICPE)
 
@@ -1398,7 +1362,6 @@ Source : Cour des comptes d’après documents budgétaires
 Source : Cour des comptes d’après documents budgétaires
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 2 : remboursements et dégrèvements en 2025
 
@@ -1493,7 +1456,6 @@ Les remboursements et dégrèvements liés à des politiques publiques se sont q
 [^51]: 51 Lorsqu’une entreprise, pour une période d’affaire donnée, se trouve en situation de crédit de TVA (TVA déductible excédant la TVA collectée), elle peut soit reporter ce crédit sur sa prochaine déclaration mensuelle, soit en demander le remboursement immédiat. 52 Lorsque la liquidation de l’impôt sur les sociétés fait apparaître que les acomptes versés sont supérieurs à l’impôt dû, l’excédent est restitué (déduction faite des autres impôts directs dus par l’entreprise). 53 Restitutions de trop-perçus de prélèvement à la source.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t272 pages=54 -->
 - **Titre** : Tableau n° 31 : décomposition de l’évolution des remboursements et dégrèvements liés à des politiques publiques
@@ -1548,7 +1510,6 @@ Trois indicateurs concernent le programme 200. Ils mesurent la qualité du servi
 L’indicateur 1.1 du programme 200 « Part des demandes de remboursement de crédit de TVA et des restitutions de trop versé d’impôt sur les sociétés, ayant reçu une suite favorable ou partiellement favorable, traitées dans un délai égal ou inférieur à 30 jours » passe de 91,5 % en 2024 à 91,3 % en 2025. Il est globalement stable (-0,2 point par rapport à 2024) et très supérieur à l’objectif, comme les années précédentes (de plus de 11 points).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 COUR DES COMPTES -->
 
 <!-- tableau id=p056-t136 pages=56 -->
 - **Titre** : Tableau n° 33 : valeur de l’indicateur 1.1 du programme 200
@@ -1662,7 +1623,6 @@ Les remboursements et dégrèvements d’impôts locaux ont atteint 4,5 Md€ en
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 COUR DES COMPTES -->
 
 La diminution des dépenses du programme s’explique par :
 
@@ -1733,7 +1693,6 @@ Concernant l’indicateur 2.1 du programme 201 « Taux net de réclamations cont
 [^57]: 57 Le rôle de taxe d’habitation portant la THRS et la THLV étant émis en novembre, les dégrèvements d’une année N sont réalisés sur deux exercices (N et N+1).
 
 <!-- p. 60 -->
-<!-- entete-page: 60 COUR DES COMPTES -->
 
 930 000 en 2024). Ces affaires ont été instruites dans le délai de trente jours dans 97,4 % des cas (+ 0,1 point par rapport à 2024).
 
@@ -1768,7 +1727,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 62 -->
-<!-- entete-page: 62 COUR DES COMPTES -->
 
 simplification des procédures administratives reposant sur le contribuable. L’estimation anticipée du bénéfice N est cependant toujours d’actualité.
 

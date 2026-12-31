@@ -18,7 +18,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: LA SÉCURITÉ ROUTIÈRE -->
 
 # 2024
 
@@ -131,7 +130,6 @@ Dans la même dynamique, les nouvelles données ont permis de faire évoluer les
 Certaines analyses sont réalisées d’après les don-nées du fichier BAAC (bulletins d’analyse des acci-dents corporels de la circulation routière enregistrés par les forces de l’ordre), centralisé et consolidé par l’ONISR.
 
 <!-- p. 7 -->
-<!-- entete-page: Sommaire -->
 
 <!-- sommaire -->
   - Mentions — p. 2
@@ -235,7 +233,6 @@ Parmi les 407 300 auteurs d’infractions à la sécurité routière orientés p
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: 8 -->
 
 #### Vision d’ensemble des infractions en France
 
@@ -302,7 +299,6 @@ En France (y/c DROM), le contrôle automatisé utilise principalement des radars
 En 2024, le contrôle automatisé a permis l’envoi de 14,2 millions d’avis de contravention (ACO), dont 13,9 millions pour des infractions à la vitesse (dont 69 % pour des excès de vitesse inférieurs à 20 km/h sur les routes hors agglomération) et plus de 270 000 pour non-respect du feu rouge (tricolore ou passage à niveau).
 
 <!-- p. 11 -->
-<!-- entete-page: 9 -->
 
 Adopté le 10 juillet 1989 avec mise en application à compter du 1ᵉʳ juillet 1992, le système de permis à points attribue un capital maximum de 12 points au conducteur qu’il garde en l’absence d’infractions au code de la route.
 
@@ -365,7 +361,6 @@ Les infractions à la sécurité routière sanctionnées par la justice sont reg
 Les délits routiers exposent les conducteurs à des sanctions pénales strictes. Selon la nature du délit (défaut de permis, homicide involontaire, etc.), en cas d’emprisonnement encouru les peines vont de 2 mois à 10 ans d’emprisonnement. Dans la majorité des cas, le permis de conduire est suspendu ou annulé, et le contrevenant se voit interdire de le repasser pendant une période définie par le juge (par exemple, 5 ans pour un délit de fuite). Ces affaires sont traitées par le tribunal correctionnel, avec un délai de prescription de 6 ans pour engager les poursuites. En 2023, les infractions routières représentent 42 % des condamnations; dont 58 % pour conduite en état alcoolique et/ou sous stupéfiants.
 
 <!-- p. 12 -->
-<!-- entete-page: 10 -->
 
 #### Les infractions
 
@@ -438,7 +433,6 @@ Parmi les 8,4 millions de dépistages d’alcool réalisés en 2024 (3,1 % posit
 Parmi les 1,2 million de dépistages de stupéfiants réalisés en 2024 (11,1 % positifs), 90 % l’ont été dans le cadre de contrôles préventifs ou lors d’infractions (11,7 % positifs). Enfin, des dépistages ont été faits post-accidents : 55 886 après un accident corporel ou mortel (6,2 % positifs), et 60 631 après un accident matériel (4,6 % positifs).
 
 <!-- p. 13 -->
-<!-- entete-page: 11 -->
 
 #### Aide-mémoire des infractions
 
@@ -531,7 +525,6 @@ Mises en fourrière par motif d’infractions en 2024
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 12 -->
 
 <!-- tableau id=p014-t064 pages=14 -->
 - **Titre** : Aide-mémoire des délits
@@ -604,7 +597,6 @@ Mises en fourrière par motif d’infractions en 2024
 [^1]: 1 : contient les délits "homicides ou blessures involontaires" à partir de 2020, - : Données non disponibles pour le reliquat d'infractions non fournies les années antérieures, * : Infraction créée en 2019, ** : Infraction créée en 2023 BHI : Blessures et homicides involontaires Source : DSR, FO (au 25/03/2025) et ANTAI (au 11/04/2025)
 
 <!-- p. 15 -->
-<!-- entete-page: 13 -->
 
 <!-- tableau id=p015-t084 pages=15 -->
 - **Titre** : Aide-mémoire des contraventions relevées par les polices municipales (PM)
@@ -668,7 +660,6 @@ En 2024, plus de 600 collectivités territoriales ont choisi de mettre en place 
 * Infractions créées au cours de l'année 2019 Source : DSR, ANTAI (au 11/04/2025)
 
 <!-- p. 16 -->
-<!-- entete-page: 14 -->
 
 <!-- tableau id=p016-t085 pages=16 -->
 - **Titre** : Aide-mémoire des contraventions relevées par les forces de l’ordre nationales (FO) et le contrôle automatisé (CA)
@@ -745,7 +736,6 @@ En 2024, plus de 600 collectivités territoriales ont choisi de mettre en place 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: 15 -->
 
 #### Les Indicateurs Locaux de Sécurité Routière (ILSR) des infractions (hors PM) et des retraits de points
 
@@ -915,7 +905,6 @@ Déplaçables…
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 16 -->
 
 <!-- tableau id=p018-t085 pages=18-19 -->
 - **Titre** : Indicateurs départementaux des infractions (hors PM) et retraits de points en 2024
@@ -1029,12 +1018,10 @@ Déplaçables…
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: 17 -->
 
 Sources : Insee ; bilan démographique 2024 – populations estimées au 1er janvier 2025. DSR, ANTAI (au 11/04/2025), FO-Remontées préfectorales (au 25/03/2025) et GNDC (au 22/05/2025)
 
 <!-- p. 20 -->
-<!-- entete-page: 18 -->
 
 #### Le permis à points
 
@@ -1110,7 +1097,6 @@ En 2024, 24 872 stages ont été organisés au profit de 320 402 stagiaires : so
 912 601 permis B, 4 917 permis A1, et 117 940 permis A2 ont été délivrés en 2024.
 
 <!-- p. 21 -->
-<!-- entete-page: 19 -->
 
 <!-- tableau id=p021-t064 pages=21 -->
 - **Titre** : Aide-mémoire sur le permis à points
@@ -1168,7 +1154,6 @@ En 2024, 24 872 stages ont été organisés au profit de 320 402 stagiaires : so
 Délai exceptionnel lors du retrait de points : Sur le dernier trimestre 2023, un problème informatique a retardé la transmission par l’ANTAI de la demande de retrait de points au système d’information du permis à points. Le retrait de points n’a ainsi été effectif qu’en 2024. À la mi-2024, 2 millions de points ont été retirés pour des infractions relevées en 2023 (notamment 750 000 points pour règles de conduite, 600 000 points pour l’usage de téléphone, 400 000 points pour excès de vitesse, 110 000 pour non-port de la ceinture, 90 000 points pour alcoolémie). Pour ces motifs, toute comparaison des retraits de points entre 2023 et 2024 est limitée.
 
 <!-- p. 22 -->
-<!-- entete-page: 20 -->
 
 #### Les condamnations en 2023
 
@@ -1259,7 +1244,6 @@ La moitié des peines d’emprisonnement pour infractions routières ont une dur
 [^1]: 1 On considère ici, sans remise en cause de la présomption d’inno-cence, qu’un auteur est une personne physique ou morale qui est mise en cause dans une procédure judiciaire pour avoir commis ou tenté de commettre une infraction.
 
 <!-- p. 23 -->
-<!-- entete-page: 21 -->
 
 #### Aide-mémoire des auteurs et condamnations en 2023
 
@@ -1330,7 +1314,6 @@ En 2023, 407 285 auteurs ont été orientés par les parquets. Parmi les 332 125
 [^1]: 1 : Interruption totale de travail ; 2 : Comparution sur reconnaissance préalable de culpabilité Note de lecture : en 2023, 227 009 condamnations ont été prononcées pour une infraction principale relative à la sécurité routière. Parmi celles-ci, 139 423 sont des ordonnances pénales. ASV : Alcool, stupéfiant et vitesse, la famille des règles de conduite regroupe plus d’infractions côté justice que côté infractions relevées. Source : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national des personnes physiqu
 
 <!-- p. 24 -->
-<!-- entete-page: 22 -->
 
 #### Aide-mémoire des auteurs d’infractions condamnés et des peines prononcées
 
@@ -1399,7 +1382,6 @@ H : homme, F : femme <5 : effectif non nul inférieur à 5, non communiqué en r
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: 23 -->
 
 #### État du permis de conduire
 
@@ -1567,7 +1549,6 @@ Les 227 000 condamnations pour des délits à la sécurité routière peuvent ê
 <!-- /sommaire -->
 
 <!-- p. 28 -->
-<!-- entete-page: 26 -->
 
 #### Les délits relevés par les forces de l’ordre
 
@@ -1701,7 +1682,6 @@ En revanche, les délits pour conduite après usage de stupéfiants et pour non 
 [^1]: 1 Les données pour les délits sont fournies par les forces de l’ordre nationales (gendarmerie nationale, préfecture de police de Paris, compagnies républicaines de sécurité et direction nationale de la sécurité publique).
 
 <!-- p. 29 -->
-<!-- entete-page: 27 -->
 
 #### Les amendes forfaitaires délictuelles (AFD)
 
@@ -1809,7 +1789,6 @@ En 2023, parmi les condamnations² pour infractions à la sécurité routière, 
 [^1]: 1 https://www.antai.gouv.fr/a-propos/ 2 https://www.justice.gouv.fr/documentation/etudes-et-statistiques/bi-lan-securite-routiere-2023
 
 <!-- p. 30 -->
-<!-- entete-page: 28 -->
 
 #### Les retraits de points dans le cadre des délits
 
@@ -1888,7 +1867,6 @@ En 2024, 1 100 permis ont été invalidés pour solde de points nul à la suite 
 [^1]: 1 Conduite malgré rétention ou suspension du permis de conduire, refus de restituer le permis de conduire, etc.
 
 <!-- p. 31 -->
-<!-- entete-page: 29 -->
 
 Répartition des points retirés pour les principaux délits selon le sexe des auteurs
 
@@ -2183,7 +2161,6 @@ Total
 * faibles effectifs Source : DSR/GNDC (au 22/05/2025)
 
 <!-- p. 32 -->
-<!-- entete-page: 30 -->
 
 #### Traitement des infractions par la justice en 2023
 
@@ -2363,7 +2340,6 @@ Parmi les 332 100 auteurs poursuivables, 18 800 ont fait l’objet d’un classe
 En 2023, 227 000 condamnations ont été prononcées : 139 500 ordonnances pénales, 40 400 CRPC et 47 000 jugements de tribunaux. Les auteurs d’infractions sont principalement poursuivis pour le non-respect des règles de conduite (51 %) ou pour les infractions « papiers » (43 %). 6 % des infractions poursuivies sanctionnent la volonté de leurs auteurs d’échapper au contrôle ou des atteintes involontaires à la personne ; ces condamnations bénéficient principalement de jugements de tribunaux.
 
 <!-- p. 33 -->
-<!-- entete-page: 31 -->
 
 #### Profil des auteurs condamnés en 2023
 
@@ -2633,7 +2609,6 @@ Les auteurs d’accidents ayant entraîné un homicide ou des blessures involont
 Les blessures et homicides involontaires concernent d’abord les hommes de 25-34 ans, puis les hommes de 18-24 ans, puis les hommes de 35-44 ans.
 
 <!-- p. 34 -->
-<!-- entete-page: 32 -->
 
 #### Les peines prononcées en 2023
 
@@ -2741,7 +2716,6 @@ L’amende est la peine la plus fréquente : en 2023, plus de 124 000 peines d�
 410 peines de détention à domicile sous surveillance électronique (DDSE peine), 877 mesures éducatives et 304 dispenses de peines ont été prononcées, ce qui représente 1 % des peines prononcées.
 
 <!-- p. 35 -->
-<!-- entete-page: 33 -->
 
 Répartition des peines principales prononcées par famille d’infraction en 2023
 
@@ -2958,7 +2932,6 @@ Les principales contraventions relevées concernent :
 <!-- /sommaire -->
 
 <!-- p. 38 -->
-<!-- entete-page: 36 -->
 
 #### Les contraventions relevées selon le corps verbalisateur
 
@@ -3055,7 +3028,6 @@ Les infractions à la vitesse et aux équipements sont stables entre 2017 et 202
 L’augmentation des infractions aux règles de priorité (+ 52 %) est portée par l’augmentation des infractions relevées par les PM (+ 231 %).
 
 <!-- p. 39 -->
-<!-- entete-page: 37 -->
 
 #### Les contraventions relevées par les polices municipales (PM)
 
@@ -3130,7 +3102,6 @@ En 2024, 6,4 millions de contraventions ont été relevées pour stationnement d
 62 natures d’infractions peuvent être relevées par les PM via la vidéo verbalisation. En 2024, les ACO envoyés pour des infractions relevées via ce procédé représentaient 7,1 % de l’ensemble des ACO PM.
 
 <!-- p. 40 -->
-<!-- entete-page: 38 -->
 
 #### Les contraventions relevées par les forces de l’ordre nationales (FO)
 
@@ -3197,7 +3168,6 @@ En 2024, 1,3 million de contraventions relevées par les forces de l’ordre con
 37 000 contraventions alcool ont été relevées, ainsi que 23 000 contraventions liées au transport routier.
 
 <!-- p. 41 -->
-<!-- entete-page: 39 -->
 
 #### Les contraventions par département relevées par les FO
 
@@ -3230,7 +3200,6 @@ Ce nombre de contraventions est en baisse de - 23,6 % entre 2017 et 2024 en Fran
 Source : ANTAI – ACO PVe 2024 (hors PM) (au 25/03/2025)
 
 <!-- p. 42 -->
-<!-- entete-page: 40 -->
 
 #### Les contraventions relevées par le contrôle automatisé (CA)
 
@@ -3330,7 +3299,6 @@ A l’inverse, seulement un tiers des points retirés pour des excès de vitesse
 Parmi le 1 million de points retirés pour l’infraction de non-respect du feu rouge, 55 % des points ont été retirés suite à une infraction relevée par le contrôle automatisé.
 
 <!-- p. 43 -->
-<!-- entete-page: 41 -->
 
 Envoi des avis de contravention aux pays européens (partenaires et non partenaires) au titre du contrôle automatisé en 2024
 
@@ -3490,7 +3458,6 @@ Dans les Ardennes, la Creuse, la Haute-Saône et la Haute-Savoie, les ACO issus 
 À l’exception de la Creuse et de la Haute-Corse, les parts importantes d’ACO issus de plaques étrangères concernent les départements frontaliers avec la Belgique, le Luxembourg, l’Allemagne, la Suisse, l’Italie ou l’Espagne.
 
 <!-- p. 44 -->
-<!-- entete-page: 42 -->
 
 #### Les retraits de points dans le cadre des contraventions
 
@@ -3595,7 +3562,6 @@ Pour les autres familles de contraventions le nombre de points retirés par infr
 représentent 3 % des contraventions et 7 % des points retirés.
 
 <!-- p. 45 -->
-<!-- entete-page: 43 -->
 
 Répartition des points retirés pour contravention par classe pénale et par coût en points en 2024
 
@@ -3723,7 +3689,6 @@ Parmi les infractions relevées :
 <!-- /sommaire -->
 
 <!-- p. 48 -->
-<!-- entete-page: 46 -->
 
 #### Les présumés responsables (PR) d’accidents corporels
 
@@ -3788,7 +3753,6 @@ En 2024, la vitesse est le premier facteur des PR d’accidents mortels vivants 
 Dans les accidents corporels non mortels, les hommes sont 3 fois plus nombreux que les femmes parmi les PR. L’inattention est le premier facteur d’accidents non mortels des PR chez les hommes (24 %) et chez les femmes (31 %), en revanche ces dernières sont 2 fois moins nombreuses à présenter ce facteur.
 
 <!-- p. 49 -->
-<!-- entete-page: 47 -->
 
 #### Les auteurs poursuivables pour blessures ou homicides involontaires
 
@@ -3994,7 +3958,6 @@ Dans les condamnations pour blessures involontaires et homicides involontaires, 
 Les trois quarts des atteintes involontaires à la personne donnent lieu à de l’emprisonnement. Pour les homicides involontaires, 97 % des peines sont de l’emprisonnement. Les blessures ou homicides involontaires avec circonstance aggravante ou de récidive ont une part de prison ferme ou avec sursis partiel plus élevée, avec respectivement 20 % et 71 % contre 18 % pour l’ensemble des atteintes involontaires à la personne.
 
 <!-- p. 50 -->
-<!-- entete-page: 48 -->
 
 #### Les infractions relatives à la vitesse
 
@@ -4048,7 +4011,6 @@ Quant au nombre de contraventions vitesse relevées par les polices municipales,
 Les FO et les PM relèvent également des contraventions « vitesse » dont l’excès n’est pas différentiable car la nature de l’infraction ne le précise pas, ces contraventions ont une tendance à la hausse. Elles représentent respectivement 28 % et 36 % des contraventions « vitesse » relevées.
 
 <!-- p. 51 -->
-<!-- entete-page: 49 -->
 
 Répartition des contraventions, du trafic et des PR d'accidents mortels par type de véhicule en 2024
 
@@ -4205,7 +4167,6 @@ Plus de 80 % des occupants de véhicules de tourisme sont tués sur les routes h
 [^1]: 1 Le plus souvent, les réseaux routiers en agglomération sont ceux dont la VMA est inférieure ou égale à 50 km/h et les réseaux routiers hors agglomération ceux dont la VMA est supérieure à 50 km/h.
 
 <!-- p. 52 -->
-<!-- entete-page: 50 -->
 
 ###### Nombre d’ACO issus du CA selon la vitesse retenue en 2023 et 2024
 
@@ -4382,7 +4343,6 @@ Hors agglomération, ce taux est équivalent mais diffère selon la VMA du rése
 Le nombre d’ACO émis par le CA vitesse augmente en 2024 par rapport à 2023 seulement sur les réseaux routiers limités à 80 km/h et à 130 km/h.
 
 <!-- p. 53 -->
-<!-- entete-page: 49 51 -->
 
 ##### Les excès de vitesse inférieurs à 5 km/h
 
@@ -4458,7 +4418,6 @@ Radars fixes Radars mobiles Voitures-radar
 Source : ANTAI - CA (au 11/04/2025).
 
 <!-- p. 54 -->
-<!-- entete-page: 52 -->
 
 #### Les contraventions vitesse relevées par les voitures-radar
 
@@ -4503,7 +4462,6 @@ Les départements de l’Aube, de la Charente-Maritime, de la Corrèze, du Lot-e
 Source : DSR/DCA
 
 <!-- p. 55 -->
-<!-- entete-page: 53 -->
 
 #### Retraits de points, condamnations pour excès de vitesse
 
@@ -4584,7 +4542,6 @@ Le nombre de condamnés décroît avec l’âge du condamné, c’est d’autant
 [^3]: 3 500 2 500 1 500 500 500
 
 <!-- p. 56 -->
-<!-- entete-page: 54 -->
 
 #### Les dépistages alcool réalisés par les forces de l’ordre
 
@@ -4650,7 +4607,6 @@ Sur la période 2021 à 2024, la part d’accidents mortels étant trois quarts 
 Sur la période 2021 à 2024, le taux de positivité relevé par la gendarmerie nationale (GN) est de 5 points supérieur à celui relevé par la police nationale (PN) avec un creux en 2023 pour la police nationale (PN).
 
 <!-- p. 57 -->
-<!-- entete-page: 55 -->
 
 En 2024, dans les accidents corporels enregistrés par les forces de l’ordre, 8 % de l’ensemble des conducteurs impliqués a un taux d’alcool supérieur au taux légal, contre 18 % dans les accidents mortels.
 
@@ -4765,7 +4721,6 @@ La part des 35-54 ans est de 26 % parmi les taux d’alcool compris entre 0,5 g/
 Les analyses réalisées ici portent sur les conducteurs impliqués dans des accidents corporels (dont mortels) où l’alcoolémie est connue. Le périmètre géographique contient la France métropolitaine et l’Outre-mer.
 
 <!-- p. 58 -->
-<!-- entete-page: 56 -->
 
 #### Les infractions routières pour alcoolémie, retraits de points
 
@@ -4887,7 +4842,6 @@ En 2024, 647 662 points ont été retirés suite à une infraction « alcool au 
 [^75]: 75 ans et +
 
 <!-- p. 59 -->
-<!-- entete-page: 57 -->
 
 #### Les infractions « alcool » par département (hors PM)
 
@@ -4950,7 +4904,6 @@ Source : Remontées rapides préfectures des forces de l’ordre (hors PM), Inse
 [^1]: 1 Taux supérieur au taux légal impliquant une infraction routière.
 
 <!-- p. 60 -->
-<!-- entete-page: 58 -->
 
 #### Condamnations pour conduite avec alcool
 
@@ -5096,7 +5049,6 @@ Le quantum moyen de l’emprisonnement ferme s’établit à 6,1 mois en cas d�
 Les conducteurs de 18-35 ans représentent 41 % des condamnés pour conduite en état alcoolique ou récidive, mais 61 % des condamnés pour conduite avec alcool et sous stupéfiants.
 
 <!-- p. 61 -->
-<!-- entete-page: 59 -->
 
 #### Ethylotest anti-démarrage (EAD)
 
@@ -5153,7 +5105,6 @@ Au cours des années 2019 à 2021, le nombre moyen de réitérations de conduite
 L’étude du nombre de prescriptions d’EAD met en évidence des disparités significatives en fonction des départements. En 2024, 16 699 arrêtés EAD ont été délivrés par les préfectures (décisions administratives), soit une moyenne nationale de 24 arrêtés pour 100 000 habitants. Dans 10 départements ce nombre d’arrêtés rapporté à la population est supérieur à 60. En 2024, 16 722 décisions EAD ont été prononcées par la justice (décisions judiciaires), dont une petite partie à la suite d’une décision administrative. Dans 8 départements ce nombre de décisions rapportées à la population est supérieur à 60.
 
 <!-- p. 62 -->
-<!-- entete-page: 60 -->
 
 #### Les dépistages stupéfiants réalisés par les forces de l’ordre
 
@@ -5278,7 +5229,6 @@ Sur la période entre 2021 et 2024, le nombre de dépistages de stupéfiants eff
 En 2024, le taux de positivité des dépistages stupéfiants réalisés par la gendarmerie nationale (GN) lors des accidents mortels est stable par rapport à 2022, contrairement à ceux réalisés par la police nationale (PN).
 
 <!-- p. 63 -->
-<!-- entete-page: 61 -->
 
 En 2024, dans les accidents corporels enregistrés par les forces de l’ordre, 6 % de l’ensemble des conducteurs impliqués sont positifs aux stupéfiants, contre 12 % dans les accidents mortels.
 
@@ -5391,7 +5341,6 @@ Dans la tranche d’âge 35-44 ans, 23 % des conducteurs de VT positifs aux stup
 [^15]: 15 18 21 24 27 30 33 36 39 42 45 48 51 54 57 60 63 66 74 77
 
 <!-- p. 64 -->
-<!-- entete-page: 62 -->
 
 #### Les infractions routières pour stupéfiants, retraits de points
 
@@ -5454,7 +5403,6 @@ En 2024, plus de 19 000 mises en fourrière ont été réalisées avec pour moti
 [^1]: 1 La sécurité routière en France, Bilan de l’accidentalité de l’année 2024, ONISR, 2025 – p.132
 
 <!-- p. 65 -->
-<!-- entete-page: 63 -->
 
 #### Les infractions « stupéfiants » par département
 
@@ -5529,7 +5477,6 @@ Source : Remontées rapides préfectures des forces de l’ordre (hors PM), Inse
 [^1]: 1 Taux supérieur au taux légal impliquant une infraction routière.
 
 <!-- p. 66 -->
-<!-- entete-page: 64 -->
 
 #### Condamnations pour conduite après consommation de stupéfiants
 
@@ -5648,7 +5595,6 @@ Le quantum moyen de l’emprisonnement ferme s’établit à 5,5 mois en cas d�
 Les conducteurs de 18-35 ans représentent 69 % des condamnés pour conduite après usage de stupéfiants. La part représentée par les 18-24 ans est moindre parmi les condamnés pour alcool et stup (24 %) que pour stupéfiants seuls (32 %). Mais c’est l’inverse pour les 35-44 ans (resp. 27 % et 22 %). Elle est équivalente pour les 25-34 ans (37 % et 37 %).
 
 <!-- p. 67 -->
-<!-- entete-page: 65 -->
 
 <!-- tableau id=p067-t064 pages=67 -->
 - **Titre** : Infractions cumulées à l’alcool et aux stupéfiants
@@ -5701,7 +5647,6 @@ Plus de 8 800 personnes ont été condamnées par la justice en 2023. Comme pour
 Source : ministère de la justice, SG, SSER, fichier statistique du Casier judiciaire national des personnes physiques.
 
 <!-- p. 68 -->
-<!-- entete-page: 66 -->
 
 #### Délits de fuite, refus d’obtempérer et plaques
 
@@ -5784,7 +5729,6 @@ En 2024, seules 3 natures d’infractions ont donné lieu à un retrait de point
 En 2023, plus de 5 000 auteurs d’infractions aux plaques ont été orientés vers la justice, 3 500 étaient poursuivables, dont 1 400 poursuivis. Le tribunal a prononcé 1 100 condamnations, dont 600 donnant lieu à une amende et 130 à une peine de prison ferme. Dans 36 % des cas s’ajoute aux condamnations une suspension ou interdiction de conduire. 94 % des condamnés pour refus d’obtempérer sont des hommes et 57 % des condamnés ont entre 18 et 34 ans.
 
 <!-- p. 69 -->
-<!-- entete-page: 67 -->
 
 #### Droit à conduire, assurance
 
@@ -5891,7 +5835,6 @@ Les infractions pour défaut d’assurance n’entraînent pas de retrait de poi
 87 % des condamnés pour des infractions à l’assurance sont des hommes et 60 % des condamnés ont entre 18 et 34 ans.
 
 <!-- p. 70 -->
-<!-- entete-page: 68 -->
 
 #### Le non-respect des règles de priorité et de dépassement
 
@@ -5995,7 +5938,6 @@ En 2024, 145 000 infractions pour franchissement d’une ligne continue ont ét�
 Ces infractions ont entraîné un retrait de 341 000 points en 2024, un nombre qui a doublé depuis 2019.
 
 <!-- p. 71 -->
-<!-- entete-page: 69 -->
 
 #### Téléphone, voies réservées, rodéos urbains
 
@@ -6102,7 +6044,6 @@ La protection des espaces réservés pour les piétons et cyclistes a conduit à
 La loi du 3 août 2018, puis le décret du 22 juillet 2022, ont permis de renforcer la lutte contre les rodéos urbains avec notamment la facilitation de la mise en fourrière des deux-roues motorisés utilisés. 4 246 délits ont été relevés en 2024, auxquels s’ajoutent 1 006 contraventions pour conduite imprudente (position ou manœuvre acrobatique) ou non conforme aux conditions normales d'utilisation d'un véhicule terrestre à moteur sur une voie ouverte à la circulation publique (contravention de 3ème classe créée en juin 2024).
 
 <!-- p. 72 -->
-<!-- entete-page: 70 -->
 
 #### Equipements de sécurité, contrôle technique et état du véhicule
 
@@ -6163,7 +6104,6 @@ En 2024, 5 760 infractions ont été relevées pour conduite d’un véhicule av
 Suite à la mise en circulation des EDPm et des cyclomobiles, 14 natures d’infractions ont été créées depuis 2019. Le nombre de ces infractions relevées n’a pas cessé de croître pour atteindre 1 651 en 2024.
 
 <!-- p. 73 -->
-<!-- entete-page: 71 -->
 
 #### Stationnement, transport routier
 
@@ -6361,7 +6301,6 @@ Millions
 <!-- /sommaire -->
 
 <!-- p. 76 -->
-<!-- entete-page: 74 -->
 
 <!-- tableau id=p076-t064 pages=76-77 -->
 - **Titre** : Référentiel des infractions engendrant un retrait de points
@@ -6502,12 +6441,10 @@ Millions
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: 75 -->
 
 Source : DSR/GNDC
 
 <!-- p. 78 -->
-<!-- entete-page: 76 -->
 
 #### Délits relevés en 2024 par famille
 
@@ -6568,7 +6505,6 @@ Délits relevés en 2024 par famille
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: 77 -->
 
 <!-- tableau id=p079-t063 pages=79-81 -->
 | Famille | Natinf | Libellé | AFD | non AFD | Total 2024 |
@@ -6696,7 +6632,6 @@ Délits relevés en 2024 par famille
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: 77 79 -->
 
 <!-- tableau id=p081-t385 pages=81 -->
 | Famille | Natinf | Libellé | AFD | non AFD | Total 2024 |
@@ -6710,7 +6645,6 @@ Délits relevés en 2024 par famille
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 80 -->
 
 #### Contraventions relevées en 2024 par famille et corps verbalisateur
 
@@ -7157,10 +7091,8 @@ Contraventions relevées en 2024 par famille et corps verbalisateur
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: 87 -->
 
 <!-- p. 90 -->
-<!-- entete-page: 88 -->
 
 Règles de conduite 34544 Circulation avec un cyclomobile leger sur une voie interdite a ces véhicules 93 69 162 Règles de conduite 34545 Conduite d'un cyclomobile leger sur un trottoir à une vitesse excedant l'allure du pas 87 82 169 Règles de conduite 34546 Conduite d'un cyclomobile leger sur un trottoir gênante pour les pietons 92 109 201 Règles de conduite 34692 Circulation de front sur une chaussée par conducteur d'un cyclomobile leger 8 8
 
@@ -7336,10 +7268,8 @@ Règles de conduite 34795 Circulation d'un véhicule en état de délégation de
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 92 -->
 
 <!-- p. 95 -->
-<!-- entete-page: 93 -->
 
 <!-- tableau id=p095-t063 pages=95 -->
 | Famille | Natinf Libellé | FO | CA | PM | Total 2024 |
@@ -7399,7 +7329,6 @@ Règles de conduite 34795 Circulation d'un véhicule en état de délégation de
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 94 -->
 
 <!-- tableau id=p096-t063 pages=96-100 -->
 | Famille | Natinf | Libellé | FO | CA | PM | Total 2024 |
@@ -7675,10 +7604,8 @@ Règles de conduite 34795 Circulation d'un véhicule en état de délégation de
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 98 -->
 
 <!-- p. 101 -->
-<!-- entete-page: 99 -->
 
 <!-- tableau id=p101-t063 pages=101 -->
 | Famille | Natinf Libellé | FO | CA | PM | Total 2024 |
@@ -7729,7 +7656,6 @@ Règles de conduite 34795 Circulation d'un véhicule en état de délégation de
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 100 -->
 
 <!-- tableau id=p102-t082 pages=102-103 -->
 - **Titre** : Les indicateurs départementaux complémentaires
@@ -7843,12 +7769,10 @@ Règles de conduite 34795 Circulation d'un véhicule en état de délégation de
 <!-- /tableau -->
 
 <!-- p. 103 -->
-<!-- entete-page: 101 -->
 
 Sources : DSR/ANTAI (au 11/04/2025), DSR/GNDC (au 22/05/2025), Insee ; bilan démographique 2024 - populations estimées au 1er janvier 2025
 
 <!-- p. 104 -->
-<!-- entete-page: 102 -->
 
 #### Nombre d’infractions ayant entraîné un retrait de points
 
@@ -8004,12 +7928,10 @@ Sources : DSR/ANTAI (au 11/04/2025), DSR/GNDC (au 22/05/2025), Insee ; bilan dé
 <!-- /tableau -->
 
 <!-- p. 106 -->
-<!-- entete-page: 104 -->
 
 Source : DSR/GNDC (au 22/05/2025)
 
 <!-- p. 107 -->
-<!-- entete-page: 105 -->
 
 <!-- tableau id=p107-t128 pages=107 -->
 - **Titre** : Bilan des infractions ayant entraîné un retrait de points, par sexe
@@ -8052,7 +7974,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 106 -->
 
 <!-- tableau id=p108-t078 pages=108 -->
 - **Titre** : Nombre de points retirés par famille d’infractions
@@ -8111,7 +8032,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: 107 -->
 
 <!-- tableau id=p109-t100 pages=109 -->
 - **Titre** : Stupéfiants
@@ -8160,7 +8080,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 110 -->
-<!-- entete-page: 108 -->
 
 <!-- tableau id=p110-t098 pages=110 -->
 - **Titre** : Règle de conduite
@@ -8207,7 +8126,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 111 -->
-<!-- entete-page: 109 -->
 
 <!-- tableau id=p111-t088 pages=111 -->
 - **Titre** : Règle de dépassement
@@ -8259,7 +8177,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 112 -->
-<!-- entete-page: 110 -->
 
 <!-- tableau id=p112-t088 pages=112 -->
 - **Titre** : Autres
@@ -8307,7 +8224,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: 111 -->
 
 <!-- tableau id=p113-t083 pages=113 -->
 | Natinf | Classe | Points | Refus et entrave | Points en 2019 | Points en 2022 | Points en 2023 | Points en 2024 |
@@ -8351,7 +8267,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 112 -->
 
 <!-- tableau id=p114-t096 pages=114 -->
 - **Titre** : Séries chronologiques Nombre de délits relevés par les forces de l’ordre nationales
@@ -8403,7 +8318,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 115 -->
-<!-- entete-page: 113 -->
 
 <!-- tableau id=p115-t085 pages=115 -->
 - **Titre** : Nombre de contraventions relevées par les forces de l’ordre nationales
@@ -8474,7 +8388,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 114 -->
 
 <!-- tableau id=p116-t085 pages=116 -->
 - **Titre** : Contrôle automatisé (CA) : radars et avis de contraventions
@@ -8540,7 +8453,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 117 -->
-<!-- entete-page: 115 -->
 
 <!-- tableau id=p117-t085 pages=117 -->
 - **Titre** : Nombre d’infractions sanctionnées par les parquets
@@ -8612,7 +8524,6 @@ Source : DSR/GNDC (au 22/05/2025)
 <!-- /tableau -->
 
 <!-- p. 118 -->
-<!-- entete-page: 116 -->
 
 Sources et méthodes des condamnations judiciaires Toutes les données utilisées dans ce bilan sont issues du rapport annuel des condamnations en France (données 2023) et du rapport annuel sur le traitement judiciaire des infractions en matière de sécurité routière en 2023, produits par le Service de la statistique, des études et de la recherche du ministère de la Justice. Le fichier statistique Cassiopée
 
@@ -8650,7 +8561,6 @@ La nature d’affaire est décrite à travers une nomenclature de 260 postes Nat
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: 117 -->
 
 ##### Les infractions
 
@@ -8693,7 +8603,6 @@ En cas d’égalité,
 \5. la 1re infraction saisie sur la fiche du Casier judiciaire.
 
 <!-- p. 120 -->
-<!-- entete-page: 118 -->
 
 <!-- tableau id=p120-t081 pages=120 -->
 - **Titre** : Nomenclature des infractions de sécurité routière prises en compte par le ministère de la Justice
@@ -8743,7 +8652,6 @@ En cas d’égalité,
 <!-- /tableau -->
 
 <!-- p. 121 -->
-<!-- entete-page: 119 -->
 
 ###### Schéma : Les condamnations par grandes familles d’infractions
 
@@ -8768,7 +8676,6 @@ Selon les cas, on peut retenir dans l’analyse l’ensemble des peines ou uniqu
 [^1]: 1 Prononcée depuis le 24 mars 2020
 
 <!-- p. 122 -->
-<!-- entete-page: 120 -->
 
 <!-- tableau id=p122-t076 pages=122 -->
 - **Titre** : Description des équipements de terrain (ET) de contrôle
@@ -8809,7 +8716,6 @@ Le radar "tronçon" ou "vitesse moyenne" contrôle la vitesse moyenne pratiquée
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: 121 -->
 
 <!-- tableau id=p123-t102 pages=123 -->
 - **Titre** : Contenu des agrégats de type de véhicules impliqués dans les infractions
@@ -8873,14 +8779,12 @@ Le radar "tronçon" ou "vitesse moyenne" contrôle la vitesse moyenne pratiquée
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 122 -->
 
 #### Glossaire et sigles
 
 Accident corporel : accident avec au moins une personne blessée ou tuée. Accident mortel : accident avec au moins une personne tuée. ACO : avis de contravention. Alternative aux poursuites : mesure décidée par le procureur de la République à l’égard de l’auteur de l’infraction, le but d’assurer la réparation du dommage causé à la victime, de mettre fin au trouble résultant de l’infraction ou de contribuer au reclassement de l’auteur des faits sans engager de poursuites contre lui. En cas d’exécution de la mesure, la procédure est classée sans suite. Elle n’est pas inscrite au Casier judiciaire national. En cas de non-exécution, le procureur de la République met en œuvre une composition pénale ou engage des poursuites. Amende forfaitaire : la procédure de l’amende forfaitaire peut être utilisée pour les contraventions des quatre premières classes. La loi du 18 novembre 2016 a introduit la possibilité de recourir à la procédure de l’amende forfaitaire pour certains délits routiers (conduite sans permis, conduite sans assurance). Entrée en vigueur le 1er novembre 2018, la procédure de l’amende forfaitaire délictuelle permet d’accélérer le traitement des infractions en évitant le passage devant le juge. Elle implique l’interception du véhicule et l’identification du conducteur et le délit doit être constaté par un procès-verbal électronique dressé au moyen d’un appareil sécurisé. L’amende forfaitaire peut être minorée en cas de paiement rapide (dans un délai de 15 jours) et majorée en cas de paiement tardif (au-delà d’un délai de 45 jours). ANTAI : Agence nationale du traitement automatisé des infractions. Automobiliste : conducteur de véhicule de tourisme. BAAC : Bulletin d’Analyse des Accidents Corporels. BAU : Bande d’Arrêt d’Urgence. BHI : Blessures et Homicides Involontaires. Cassiopée : fichier statistique, issu de l’application de gestion des procédures pénales du même nom. CJN : Casier judiciaire national des personnes physiques. CNT : Centre national de traitement (Rennes). Contrôle automatisé (CA) : processus automatique depuis le relevé de l'infraction par le « radar », puis de l'envoi de l'amende au domicile jusqu’au paiement ou de contestation. Comparution sur reconnaissance préalable de culpabilité (CRPC) : il s’agit d’un mode de poursuite simplifié. Le procureur de la République peut proposer à tout auteur majeur d’une infraction qui reconnaît les faits qui lui sont reprochés d’exécuter une ou plusieurs des peines encourues. Cette procédure est applicable à tous les délits, à l’exception des délits suivants : délits d'atteintes à l'intégrité des personnes et d'agressions sexuelles lorsqu'ils sont punis par une peine de prison de plus de 5 ans, délits d'homicide involontaire, délits de presse (par exemple, injure, diffamation), délits politiques. En cas d’acceptation des peines proposées, le procureur de la République saisit le juge pour homologuer les peines acceptées. L’ordonnance d’homologation a les effets d’un jugement de condamnation. Elle est inscrite au Casier judiciaire national. Composition pénale : alternative aux poursuites « renforcée ». Elle consiste en une ou plusieurs des mesures énumérées à l’article 41-2 du Code de procédure pénale (par exemple, verser une amende de composition pénale au Trésor public, remettre au greffe du tribunal son permis de conduire pour une durée maximale de six mois, ou suivre un stage ou une formation) proposée par le procureur de la République, acceptée par l’auteur de l’infraction et validée par le président du tribunal. CRS : compagnies républicaines de sécurité. CSS : Classement sans suite pour les 3 motifs est le défaut d’élucidation, l’infraction non poursuivable, l’inopportunité des poursuites. Cyclomoteur: deux-roues motorisé de moins de 50 cm3 et ayant une vitesse maximale par construction ne dépassant pas 45 km/h, y compris les scooters. Deux-roues motorisé (2RM) : cyclomoteur ou motocyclette, y compris à 3 roues, y compris les scooters. DCA : Département du contrôle automatisé de la Délégation à la sécurité routière. DCCRS : Direction centrale des compagnies républicaines de sécurité. DNSP : Direction nationale de la sécurité publique. DDSE : détention à domicile sous surveillance électronique. DGGN : Direction générale de la gendarmerie nationale. DGPN : Direction générale de la police nationale. DSR : Délégation à la Sécurité Routière (appelée DSCR avant avril 2017). Engin de déplacement personnel (EDP) : trottinette électrique, gyropode, segway…
 
 <!-- p. 125 -->
-<!-- entete-page: 123 -->
 
 ERPC : Sous-direction de l’éducation routière et du permis de conduire de la Délégation à la sécurité routière. ET : Équipement de terrain (radar). FO : Forces de l’ordre nationales, soit la gendarmerie nationale et la police nationale (SP, CRS, PP). GNDC : Fichier de Gestion Nationale des Droits à Conduire. INSEE : Institut national de la statistique et des études économiques. ITT : Interruption Temporaire de Travail MIF : message d’infraction. Motocyclette : deux-roues motorisé de plus de 50 cm3, y compris les scooters. NATAF : nature d’affaires. Critère de qualification des affaires pénales selon la valeur ou l’intérêt socialement protégé auquel l’infraction a porté atteinte (ex: atteintes aux biens, atteintes aux personnes, etc.). NATINF : nature d’infractions. ONISR : Observatoire National Interministériel de la Sécurité Routière. Ordonnance pénale (OP) : le procureur de la République peut décider de recourir à la procédure simplifiée de l’ordonnance pénale pour les contraventions et les délits relevant du champ de compétence du juge unique correctionnel, à l’exception des délits d’atteinte volontaire et involontaire à l’intégrité des personnes (vol simple, filouterie, délits prévus par le code de la route, etc.). Pour cela, il communique au président du tribunal le dossier de la poursuite et ses réquisitions. Le juge statue sans débat préalable par une ordonnance pénale portant relaxe ou condamnation à une amende, ou à une peine de substitution dans les cas où l’infraction est passible de l’emprisonnement, et, éventuellement, à des peines complémentaires encourues. L’intéressé dispose de 30 jours en matière de police et 45 jours en matière correctionnelle pour faire opposition à la décision, afin de présenter ses moyens de défense devant le tribunal. En l’absence d’opposition, la condamnation devient définitive et est inscrite au casier judiciaire de l’intéressé. Personne tuée : personne décédée lors de l’accident ou dans les 30 jours suivant l’accident. Poids lourd (PL) : véhicule automobile destiné au transport des charges lourdes ou volumineuses de PTAC supérieur à 3,5 t. PM : polices municipales : l’activité présentée ici ne prend en compte que les PM relevant les infractions via le PVe et ayant conventionné avec l’ANTAI. Poursuite : c’est le déclenchement de l’action publique, au nom de la société, par le procureur de la République, devant les juridictions répressives, en cas d’infraction à la loi pénale. Elle vise à réprimer l’atteinte à l’ordre social par le prononcé d’une peine à l’encontre de la personne coupable d’une infraction. PP : Préfecture de police de Paris. Présumé responsable : Personne dont la responsabilité dans un accident de la route est présumée par les forces de l’ordre, abstraction faite de toute décision de justice qui pourrait intervenir postérieurement. Procès-verbal électronique (PVe) : Le procès-verbal électronique, est un procès-verbal réalisé sous forme numérique et traité par le CNT ; il donne lieu à l'expédition d'un avis de contravention au domicile du contre-venant. Il a été mis en place progressivement depuis 2011. Scooter : motocycle immatriculé à 2 roues, caréné, à cadre ouvert et à plancher plat. Senior : personne âgée de 65 ans ou plus, sauf mention contraire. SDES : Service de la donnée et des études statistiques du ministère chargé des transports. SDPUR : Sous-direction de la protection des usagers de la route de la Délégation à la sécurité routière. SSER : Service de la statistique, des études et de la recherche du ministère de la Justice. Taux légal d’alcool : il est inférieur à 0,5 g/L de sang pour tous les usagers sauf pour les conducteurs novices et les conducteurs de transport en commun (inférieur à 0,2 g/L). Taux délictuel d’alcool : il est supérieur ou égal à 0,8 g/L de sang. Transport en commun (TC) : véhicule à moteur conçu et construit pour le transport de personnes ayant au moins quatre roues et comportant, outre le conducteur, plus de huit places assises (autobus ou autocar). TIG : travail d’intérêt général. Véhicule de tourisme (VT) : véhicule à moteur conçu et construit pour le transport de personnes ayant au moins quatre roues et ne comportant pas, outre le conducteur, plus de huit places assises. Véhicule utilitaire (VU) : voiture utilitaire ou camionnette destinée au transport de marchandises de Poids Total Autorisé en Charge (PTAC) inférieur à 3,5 t. VLA ou VMA : Vitesse Limite Autorisée ou Vitesse Maximale Autorisée.
 

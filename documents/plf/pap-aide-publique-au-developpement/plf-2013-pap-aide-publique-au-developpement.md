@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2013
 
@@ -86,7 +85,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aide publique au développement
 
@@ -100,7 +98,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aide publique au développement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -113,7 +110,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 Les orientations de la politique d’aide publique au développement (APD) sont définies par le Conseil interministériel de la coopération internationale et du développement (CICID) qui, le 5 juin 2009, dans un contexte marqué par une succession de crises (crise des prix des produits alimentaires et énergétiques, crises financière et économique) menaçant les progrès enregistrés ces dernières années par les pays en développement, a confirmé l'engagement de la France en faveur des pays en développement. La France a publié en avril 2011 une stratégie globale pour la coopération au développement dans un document cadre intitulé « Coopération au développement : une vision française ». Ces orientations sont reprises dans le document de politique transversale (DPT) « Politique française en faveur du développement ». Les objectifs de la coopération au développement se sont diversifiés en réponse au triple défi de la pauvreté, de la croissance et de la préservation des biens publics mondiaux. L’aide publique française vise, en premier lieu, à contribuer à l’atteinte des Objectifs du millénaire pour le développement (OMD), adoptés dans le cadre de l’Organisation des Nations Unies. Cette action en faveur de la lutte contre la pauvreté et l’accès aux services sociaux de base (eau, santé, éducation…) s’accompagne, en deuxième lieu, d’un appui à une croissance économique créatrice d’emplois et de richesse dans les pays partenaires qui, seule, peut améliorer durablement les conditions de vie des populations. L’aide au développement constitue, en troisième lieu, un instrument privilégié de gestion collective des biens publics mondiaux (préservation de l’environnement, lutte contre les grandes pandémies, sécurité, diversité culturelle…) et de préservation des intérêts mutuels des pays industrialisés et des pays en développement. Le lien entre migration et développement fait l’objet d’une attention particulière au travers de projets de co-développement menés avec les associations locales des pays d’origine des migrants ainsi que d’actions visant à développer les transferts de fonds des migrants à un moindre coût vers leur pays d’origine. Enfin, la France doit pouvoir répondre aux situations de crise et de sortie de crise, en allouant rapidement des moyens humains et financiers adaptés aux besoins urgents des populations touchées. La mission « Aide publique au développement » est une mission interministérielle qui regroupe les crédits des deux principaux programmes concourant à la politique française d’aide publique au développement. Il s’agit du programme 110 « Aide économique et financière au développement », mis en œuvre par le ministère de l’économie et des finances (MEFI) et du programme 209 « Solidarité à l’égard des pays en développement », géré par le ministère des affaires étrangères. Les actions en matière de co-développement de l’ex-programme 301 « Développement solidaire et migrations » sont désormais mises en œuvre par le ministère des affaires étrangères (MAE) et financées sur le programme 209. Ces deux programmes contribuent, de manière complémentaire, à la mise en œuvre des objectifs stratégiques de la politique française d’aide publique au développement, en tenant compte des spécificités de l’action de chacun de ces deux ministères. Il convient néanmoins de souligner que la mission ne regroupe qu’une partie de l’effort français en matière d’aide publique au développement, les autres composantes de l’APD française étant décrites dans le DPT « Politique française en faveur du développement ». Les crédits regroupés au sein des deux programmes de la mission APD transitent par plusieurs canaux : bilatéral (aide directe à un pays partenaire), européen (aide mise en œuvre par la Commission européenne) et multilatéral hors Union européenne (aide mise en œuvre par les organisations et programmes internationaux).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Aide publique au développement 9 -->
 
 Les crédits d’aide bilatérale viennent alimenter plusieurs types d’instruments complémentaires : aide projet, aide budgétaire sectorielle ou globale, prêts concessionnels, coopération technique et subventions à des opérateurs ou encore allègement de la dette des pays en développement. La majeure partie des crédits d’aide bilatérale est mise en œuvre par l’Agence française de développement (AFD), opérateur-pivot de l’APD française, dans le cadre d’un contrat d’objectifs et de moyens (COM) commun à tous les ministères.
 
@@ -138,7 +134,6 @@ Par ailleurs, la diminution de la dotation du programme 209 sur la période 2013
 Les lignes budgétaires des contributions volontaires aux Nations Unies et de la francophonie sont stabilisées. Les autres lignes budgétaires baissent de -7 % conformément à la norme gouvernementale.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aide publique au développement Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2013 -->
 
 ### PROGRAMME 110
 
@@ -167,7 +162,6 @@ Le programme 301 étant supprimé en 2013, l’architecture de la mission « Aid
 Dans l’objectif de cibler les pays et les populations qui ont le plus besoin d’aide, le financement des organisations non gouvernementales françaises sera augmenté de +9 M€ supplémentaires chaque année sur le triennal 2013-2015. Ces crédits transiteront par l’Agence française de développement sur la ligne dons-projets du programme 209.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Aide publique au développement 11 -->
 
 De plus, la qualité de l’aide publique au développement française sera recherchée par une complémentarité accrue entre les instruments (bilatéraux et multilatéraux) financés sur les deux programmes. L’efficacité des actions mises en œuvre aux situations particulières des pays bénéficiaires de l’aide sera également améliorée.
 
@@ -197,7 +191,6 @@ Les deux indicateurs retenus couvrent l’activité de chacun des deux programme
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Aide publique au développement Mission RÉCAPITULATION DES CRÉDITS PLF 2013 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -219,7 +212,6 @@ Les deux indicateurs retenus couvrent l’activité de chacun des deux programme
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2013 RÉCAPITULATION DES CRÉDITS Mission Aide publique au développement 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -245,7 +237,6 @@ Les deux indicateurs retenus couvrent l’activité de chacun des deux programme
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 110 -->
 
 # Aide économique et financière au développement
 
@@ -264,7 +255,6 @@ Les deux indicateurs retenus couvrent l’activité de chacun des deux programme
 <!-- /sommaire -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Aide économique et financière au développement Programme n° 110 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -277,7 +267,6 @@ Les deux indicateurs retenus couvrent l’activité de chacun des deux programme
 Le programme « Aide économique et financière au développement », mis en œuvre par le ministère de l'économie et des finances, contribue aux côtés du programme 209 « Solidarité à l’égard des pays en développement » du ministère des affaires étrangères à la mise en œuvre de la politique française d'aide publique au développement (APD). L’objectif principal de cette politique consiste à réduire la pauvreté et à participer à l'atteinte des objectifs du millénaire pour le développement (OMD). Ses orientations sont fixées par le Comité interministériel pour la coopération internationale et le développement (CICID) dont le co-secrétariat est assuré conjointement par la direction générale du Trésor (DG Trésor) du ministère de l'économie et des finances et la direction générale de la mondialisation, du développement et des partenariats (DGM) du ministère des affaires étrangères. Le programme présente la spécificité de concentrer une part importante de crédits destinés à des institutions multilatérales de développement ainsi qu’au financement des annulations de dette bilatérales et multilatérales, décidées parfois il y a plusieurs années. La stratégie du programme reprend les orientations françaises en matière d’APD telles qu’elles ont été fixées par le CICID du 5 juin 2009, tout en intégrant les spécificités de l'action du ministère de l’économie et des finances : 1 - Faire valoir les priorités stratégiques françaises au sein des banques et fonds multilatéraux et notamment les priorités géographiques que sont l’Afrique subsaharienne et le bassin méditerranéen ; 2 - Participer au rétablissement de la stabilité macroéconomique et à la création des conditions de la croissance des pays en développement. En particulier, le programme contribue à la mise en œuvre des décisions du sommet du G20 du 2 avril 2009 relatives au renforcement de la solidarité internationale en direction des pays en développement affectés par la crise mondiale. Un soutien est également apporté au développement des moyens d’action contra-cycliques du groupe Agence française de développement  (AFD) ; 3 - Assurer une gestion différenciée et rigoureuse des crédits octroyés à l'aide au développement en s’adaptant à la diversité des situations et des niveaux de développement des pays pauvres conformément aux engagements pris en 2008 lors du forum d’Accra sur l’efficacité de l’aide et lors de la conférence de Doha sur le financement du développement ; 4 - Allouer, dans le cadre des cinq priorités sectorielles décidées par le CICID du 5 juin 2009, une aide plus ciblée, mieux coordonnée avec celle des autres donateurs et résolument orientée vers une logique de résultats. Une attention toute particulière est portée au développement durable et au soutien à la croissance notamment au travers de l’assistance technique. Les crédits détaillés ci-après intègrent les engagements pluriannuels pris auprès des institutions financières de développement et s’inscrivent dans les orientations fixées par le CICID du 5 juin 2009. Quatre indicateurs ont été associés aux deux objectifs du programme. Ces indicateurs mesurent l’effet de levier des crédits budgétaires sur la capacité d’intervention de l’AFD pour les prêts concessionnels, la capacité de l’État à orienter l’action de l’AFD et des institutions multilatérales en direction des priorités géographiques qu’il a définies ou encore la capacité de la France à se coordonner avec les autres bailleurs et à mener à bien des projets de développement.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 110 Aide économique et financière au développement 17 -->
 
 Aucun indicateur relatif aux annulations de dette n’a été retenu, dans la mesure où le programme 852 « Prêts à des États étrangers pour consolidation de dettes envers la France » en comporte déjà un. En revanche, le programme comporte un indicateur mesurant la performance globale de l’activité de l’AFD, même si le financement de cette institution relève également d’autres programmes (essentiellement les programmes 853 « Prêts à l’AFD en vue de favoriser le développement économique et social dans des États étrangers » géré par le ministère de l’économie et des finances, et le programme 209 « Solidarité à l’égard des pays en développement » géré par le ministère des affaires étrangères). Les indicateurs suivis et présentés dans ce programme mesurent les résultats d'actions conduites dans un contexte international et doivent donc être appréciés en conséquence. D’une part, la France ne peut, à elle seule, maîtriser totalement leur évolution, en particulier lorsqu’ils mesurent la performance d'une institution multilatérale dont la France n'est que l'un des actionnaires. D’autre part, l’impact socio-économique de la politique française d’APD est difficile à évaluer dans la mesure où un ensemble très large de paramètres influe sur le rythme de développement des pays qui bénéficient de l’aide française (troubles politiques, variation du cours de matières premières, évolution des investissements étrangers, impact de la crise économique, etc.). Ces indicateurs contribuent néanmoins aux efforts renouvelés pour évaluer l’efficacité de l’effort public consenti en faveur du développement des pays pauvres. Leur existence permet d’enrichir le dialogue avec les institutions françaises actives dans le domaine du développement ainsi qu’avec les banques et fonds multilatéraux de développement, en rendant possible une évaluation de la contribution de leur action à la réalisation des objectifs nationaux d’APD. Ces outils d’évaluation demeurent bien sûr perfectibles : ainsi, suite aux décisions du CICID du 5 juin 2009, un groupe de travail a élaboré des indicateurs de ciblage et de performance permettant de mieux rendre compte au Parlement et à l’opinion publique de l’efficacité de l’action de la France en faveur du développement. Les indicateurs du programme 110 ont ainsi été modifiés avec :
 
@@ -297,7 +286,6 @@ Aucun indicateur relatif aux annulations de dette n’a été retenu, dans la me
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -329,7 +317,6 @@ Précisions méthodologiques
 Source de données : DG Trésor/Banques multilatérales de développement. Le calcul de l’indicateur intègre les dons et comptabilise les prêts accordés à hauteur de leur élément de concessionnalité de manière à pouvoir obtenir un indicateur global de répartition géographique (incluant les dons comme les prêts), pondéré en fonction de la contribution française à chacun de ces fonds. Par ailleurs, chaque année, la ventilation par zone géographique des financements de chacune des institutions prises en compte dans le périmètre de cet indicateur est fournie. Cette information de contexte permet de mieux suivre l’évolution géographique des projets et d’éviter que l’analyse de l’indicateur global soit réduite à la Banque mondiale, dont le poids financier est prépondérant (plus de 60 % du total des interventions). En 2010 et 2011, la répartition géographique des interventions (prêts et dons aux pays à faible revenu) des principaux guichets concessionnels multilatéraux auxquels participe la France s’est établie comme suit (en volume et en pourcentage du total des interventions) :
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 19 -->
 
 <!-- tableau id=p019-t113 pages=19 -->
 | Institution | Année | Afrique subsaharienne › Montant en M€ | Afrique subsaharienne › % | Pays les moins avancés (PMA) › Montant en M€ | Pays les moins avancés (PMA) › % |
@@ -379,7 +366,6 @@ Source des données : DG Trésor/Banques multilatérales de développement.
 * Le découpage sectoriel adopté est le suivant : Soutien à la croissance = transport, information et communication, développement urbain, finance, industrie, mines et minerais, tourisme, infrastructures, secteur privé. Agriculture et sécurité alimentaire = ressources naturelles, agriculture, pêche et forêt, développement rural. Développement durable = adduction d’eau et assainissement, environnement, énergie. Développement humain = éducation, santé, protection sociale, investissement social, microfinance. (1) La détermination de cibles par sous-indicateur sectoriel (soutien à la croissance, développement durable, etc.) étant difficile à déterminer à long terme à ce stade du fait du faible recul sur ce nouvel indicateur  : la cible pour 2015 est commune à l’ensemble des secteurs correspondant aux priorités françaises ; elle est évaluée à 95 %, 5 % de l’aide multilatérale financée par la France pouvant se situer en dehors des priorités sectorielles françaises ou intégrer une part de projets multisectoriels. Les engagements (dons et prêts) sont pondérés par la contribution française à chacun de ces fonds. Les données de base proviennent des rapports d’activité des banques multilatérales de développement (Banque mondiale, Banque interaméricaine de développement, Banque africaine de développement, Banque asiatique de développement) et de leurs départements finances. Les données de fonds plus spécialisés (Fonds pour l’environnement mondial, Fonds multilatéral du protocole de Montréal relatif aux substances qui appauvrissent la couche d’ozone, Fonds international de développement agricole) sont également prises en compte dans l’indicateur 1.2. Toutefois, certains projets transnationaux (en particulier du Fonds multilatéral du protocole de Montréal et du Fonds africain de développement) ne sont pas pris en compte faute de précisions suffisantes sur leur ventilation sectorielle. La ventilation par secteur des financements de chacune des institutions prises en compte dans le périmètre de cet indicateur est fournie ci-dessous. Cette information de contexte permet de mieux suivre l’évolution géographique des projets et d’éviter que l’analyse de l’indicateur global soit réduite à la Banque mondiale, dont le poids financier est prépondérant.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Aide économique et financière au développement Programme n° 110 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 <!-- tableau id=p020-t113 pages=20 -->
 | En millions d'€ | Année | Soutien à la croissance* › Montant | Soutien à la croissance* › % | Agriculture et sécurité alimentaire* › Montant | Agriculture et sécurité alimentaire* › % | Développement durable* › Montant | Développement durable* › % | Développement humain* › Montant | Développement humain* › % | Multisectoriels ou hors priorités françaises › Montant | Multisectoriels ou hors priorités françaises › % |
@@ -427,7 +413,6 @@ Deux indicateurs ont été retenus pour cet objectif :
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 110 Aide économique et financière au développement 21 -->
 
 Précisions méthodologiques
 
@@ -450,7 +435,6 @@ Précisions méthodologiques
 Source de données : DG Trésor/AFD/Banque mondiale. S’agissant des deux premiers sous-indicateurs, afin de disposer d’une cohorte de projets suffisante, l’indicateur est calculé de manière glissante sur la base des projets achevés dans le courant des deux années précédentes. Sont retenus, dans le cadre d’une grille d’analyse des projets propre à chacune des trois institutions fournissant les données, les projets jugés satisfaisants ou très satisfaisants dans la réalisation de leurs objectifs de développement. La stabilité prévue de ces deux sous-indicateurs d’ici 2015 nécessitera une amélioration de la performance des institutions concernées, compte tenu de l’accroissement des exigences qui portent sur les critères de qualification d’un projet. S’agissant du troisième sous-indicateur, celui-ci rend compte de la part des études soutenues par le FASEP qui débouche sur des projets dont la réalisation s’est faite avec la participation d’au moins une entreprise française.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -479,7 +463,6 @@ Source de données : DG Trésor/AFD/Banque mondiale. S’agissant des deux premi
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 110 Aide économique et financière au développement 23 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -506,7 +489,6 @@ Source de données : DG Trésor/AFD/Banque mondiale. S’agissant des deux premi
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Aide économique et financière au développement Programme n° 110 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p024-t237 pages=24 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -524,7 +506,6 @@ Source de données : DG Trésor/AFD/Banque mondiale. S’agissant des deux premi
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 110 Aide économique et financière au développement 25 -->
 
 ### DÉPENSES FISCALES1
 
@@ -549,7 +530,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^1]: 1 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 2 Le « Coût total des dépenses fiscales» constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2012 ou 2011) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -619,10 +599,8 @@ Afin de répondre aux orientations du Comité Interministériel de la coopérati
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p028-t170 pages=28 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -725,10 +703,8 @@ Totaux 1 161 898 434 905 048 131 444 911 692 3 656 228 568
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 29 -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -762,7 +738,6 @@ Ces différentes participations et contributions permettent d'aider efficacement
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 31 -->
 
 ### 1 - Participation au groupe de la Banque mondiale et au Fonds monétaire international (AE : 24 M€ ; CP : 24,07 M€)
 
@@ -781,7 +756,6 @@ S’agissant d’une opération menée par l’AFD pour le compte de l’État, 
 Le coût pour l’État, en 2013, du financement par l’AFD des facilités de prêt concessionnel du FMI est estimé à 20 M€ (AE=CP).
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### 2 - Contribution aux fonds sectoriels (AE : 5 M€ ; CP : 86,26 M€)
 
@@ -806,7 +780,6 @@ La Facilité financière internationale pour la vaccination est une initiative l
 La première tranche allouée à l’IFFIm est financée par la contribution de solidarité sur les billets d’avion. Pour la seconde tranche d’emprunts, constituée de huit émissions, un montant de 867,16 M€ en AE a été engagé en 2007. Conformément au calendrier de versement agréé entre les autorités françaises et le GAVI au titre de cette seconde tranche, un montant de 29,98 M€ en CP est demandé en 2013.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 33 -->
 
 .
 
@@ -837,7 +810,6 @@ Le Fonds multilatéral du protocole de Montréal appuie les pays en développeme
 La reconstitution du Fonds multilatéral du protocole de Montréal a été conclue en novembre 2011 pour un montant global de 22,5 M€ pour la période 2012-2014. Les AE correspondantes devraient être engagées d’ici la fin de l’année 2012. Il est demandé pour 2013 l’inscription de 7,50 M€ de CP au titre de la deuxième annuité.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 AIDE AU COMMERCE – APPUI AU SECTEUR PRIVE
 
@@ -866,7 +838,6 @@ Fonds Doha – Fonds cadre intégré renforcé pour les PMA: 2 M€ de CP Convai
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 35 -->
 
 Plus de 45 % de l’aide économique et financière du programme 110 sont mis en œuvre par le biais de l’Association internationale de développement (AID) et du Fonds africain de développement (FAD). Au sein de l’aide multilatérale, ce ratio atteint 78 %.
 
@@ -891,7 +862,6 @@ Le Conseil exerce une surveillance et une responsabilité fiduciaire pour le com
 L’AID étant une entité autonome de la BIRD sur le plan juridique et financier (elle repose sur une charte propre, elle a la personnalité juridique et elle possède un capital propre composé des souscriptions versées par les membres au moment de leur adhésion), elle dispose de son propre conseil d’administration, même si, de fait, les administrateurs de la BIRD sont également ex officio administrateurs de l’AID. Le Conseil est donc organisé de la même façon qu’à la
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 BIRD. Après la seizième reconstitution, la France dispose actuellement de 3,79 % des droits de vote à l’AID, derrière les États-Unis, le Japon, l’Allemagne et le Royaume-Uni.
 
@@ -924,7 +894,6 @@ La BAfD a pour objectif de promouvoir la croissance économique durable en Afriq
 Le FAD accorde des prêts à ses pays-membres africains (hors pays dits « à revenus intermédiaires ») à des taux extrêmement concessionnels (0,75 %) sur une période allant jusqu’à 50 ans, y compris un différé d’amortissement de dix ans. Les prêts aux pays qui sont également éligibles au guichet BAfD (« financements mixtes ») encourent un taux d’intérêt de 1 % et portent sur une maturité de 30 ans avec une période de grâce allant jusqu’à huit ans. Destinées à financer des projets de développement économique et de développement humain, les ressources du FAD sont allouées selon les critères de solvabilité, de revenu national brut (RNB) par habitant et de performance des pays. De la même manière qu’à l’AID, ces ressources peuvent être allouées sous forme de prêts ou de dons, en fonction de la soutenabilité de la dette.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 37 -->
 
 ### Contribution et place de la France au sein de la BAfD
 
@@ -949,7 +918,6 @@ Fonds des opérations spéciales de la Banque interaméricaine de développement
 Les gouverneurs de la Banque interaméricaine de développement ont décidé, lors de l’assemblée annuelle de Cancun en mars 2010, de l’annulation de la dette d’Haïti envers le Fonds des opérations spéciales (FOS), fonds concessionnel de la Banque interaméricaine de développement. Les AE correspondant à la part prise par la France (calculée comme sa part historique dans le fonds) dans la compensation de l’annulation de la dette d’Haïti ont été engagées en 2011. Le montant demandé en CP (1,72 M€) en PLF 2013 correspond à la troisième échéance.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### 3 - Contribution aux fonds sectoriels (AE : 35 M€ ; CP : 11,70 M€)
 
@@ -977,7 +945,6 @@ Tout d'abord, l'aide budgétaire globale accordée par la France permet aux Éta
 En complément du programme 853 « Prêts à l’AFD en vue de favoriser le développement économique et social dans des États étrangers » inscrit dans la mission « Prêts à des États étrangers », cette action fournit également à l'AFD les moyens de bonifier les prêts concessionnels accordés par l’agence aux pays en développement ainsi qu’en outre-mer pour les prêts antérieurs à 2010. Depuis 2009, cette action s’étend également à l’action de la Banque mondiale dans le domaine de la lutte contre le changement climatique, dans le cadre d’un prêt au profit du Fonds pour les technologies propres.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 39 -->
 
 Une partie des crédits du programme est en outre consacrée au renforcement des capacités des pays bénéficiaires de l'aide française en matière de gestion des finances publiques, de développement économique et d'intégration commerciale. Cette aide passe notamment par des dons en particulier via l'instrument Fonds d’études et d’aide au secteur privé - FASEP - pour l'aide à la conception de projets d'investissement, tout en assurant la promotion du savoir-faire et des technologies françaises. Ces dons financent des études de faisabilité, réalisées par des consultants français, pour des projets de développement d’infrastructures.
 
@@ -1006,7 +973,6 @@ Rémunération de l'AFD : 4,2 M€ en AE et 3,3 M€ en CP
 La présente ligne couvre la rémunération des opérations menées pour le compte de l’État par l’Agence française de développement (AFD) au moyen des crédits du programme 110 selon le principe suivant :
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 - pour les aides budgétaires globales (ABG) mises en œuvre par l’AFD : la rémunération est fixée à 1 % de la demi-somme des engagements bruts annuels et des décaissements annuels, sauf pour l’aide budgétaire régionale allouée à l’Union économique et monétaire ouest-africaine (UEMOA), pour laquelle elle correspond à 1,5 % des décaissements annuels3 ;
 
@@ -1027,7 +993,6 @@ Rémunération de Natixis : 3,31 M€ en AE=CP La direction des activités insti
 [^3]: 3 Au titre de la convention-cadre État-AFD de 2007, l’AFD ne peut engager d’opération concernant une aide budgétaire globale tant que les crédits n’ont pas été mis à sa disposition par l’État. Il arrive donc qu’il y ait un décalage entre l’année de versement des crédits de paiement par l’État et celle de décaissement des aides correspondantes par l’AFD, et l’assiette de calcul de la rémunération de l’AFD une année donnée ne correspond pas nécessairement aux AE et CP consommés cette année-là.
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 41 -->
 
 <!-- tableau id=p041-t154 pages=41 -->
 - **Titre** : DÉPENSES D’INTERVENTION
@@ -1066,7 +1031,6 @@ Bonifications pour l’initiative de lutte contre le changement climatique : 100
 Lors du sommet du G8 de juillet 2008, les chefs d’État et de gouvernement ont approuvé la création de plusieurs fonds d’investissement pour le climat, dont le Fonds pour les technologies propres (CTF, « Clean technologies fund »), administrés par la Banque mondiale. A cette occasion, la France s’est engagée à contribuer à hauteur de l’équivalent en euros de 500 M$, cette contribution prenant la forme, d’une part, d’un prêt très concessionnel mis en place par l’AFD et, d’autre part, d’un apport de projets par l’AFD (à hauteur de 200 M$). Le prêt de l’AFD, d’un montant de 203 M€ (équivalent de 300 M$ à la date de l’engagement) et d’une durée de vingt ans dont dix ans de différé du remboursement du principal, a été versé fin 2010. Le taux d’intérêt du prêt est fixé à 0,75 %, ce qui traduit le haut niveau de concessionnalité consenti au Fonds pour les technologies propres. Les bonifications d’intérêt versées par l’État à l’AFD au titre de la présente ligne ont pour objet de neutraliser le coût pour l’AFD de ce prêt. Le coût budgétaire total, étalé sur toute la durée de vie du prêt, a été initialement évalué à 135 M€ (somme engagée en 2009), puis ramené à 76 M€ en raison de conditions de financement ponctuelles de l’AFD très favorables (les AE surnuméraires ont été annulées en 2011). Un nouveau prêt AFD d’un montant équivalent devrait être engagé fin 2013 dans le cadre de la reconstitution du CTF, le programme 110 finançant comme précédemment le coût net pour l’AFD, étalé sur 20 ans. A ce titre, il est demandé 100 M€ d’AE. Le besoin de CP pour 2013 est de 5,16 M€ au titre des AE antérieures uniquement.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Fonds français pour l’environnement mondial (FFEM) : 25 M€ de CP
 
@@ -1087,7 +1051,6 @@ Dotation GIP ADETEF : 4,1 M€ en AE=CP
 ADETEF (Assistance au développement des échanges en technologies économiques et financières) est un Groupement d’intérêt public (GIP) dont la tutelle est exercée par la direction générale du Trésor. ADETEF apporte aux pays partenaires l'expertise économique et financière des ministères pour la réalisation de leurs projets de développement économique et social, ainsi que leurs réformes institutionnelles.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 43 -->
 
 ADETEF intervient dans les pays émergents, en transition ou en développement sous de multiples formes : conseil, assistance à court, moyen et long terme, méthodologie, ingénierie pédagogique et audit dans des domaines tels que la procédure budgétaire, l'optimisation des systèmes budgétaires, fiscaux, de la prévision économique et de l’information statistique. En 2010, à la demande de ses tutelles, le GIP ADETEF s’est doté d’un plan stratégique sur trois ans. Ce plan, élaboré avec les directions, définit notamment les priorités géographiques et sectorielles de la coopération technique internationale des deux ministères. La dotation prévue pour 2013 s’élève à 4,10 M€ (AE=CP).
 
@@ -1119,7 +1082,6 @@ La France met en œuvre des traitements de dette en faveur des pays les moins av
 Ces traitements contribuent à rétablir la soutenabilité de la dette des pays en développement et permettent à ces pays de dégager des marges financières pour le financement de la réalisation des objectifs du millénaire. Ils sont réalisés grâce aux crédits de cette action et ceux du programme 852 « Prêts à des États étrangers pour consolidation de dettes envers la France ».
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 La plupart de ces traitements sont décidés dans le cadre du Club de Paris, groupe informel de créanciers publics dont le rôle est de trouver des solutions coordonnées et durables aux difficultés de paiement de nations endettées et dont la Présidence et le Secrétariat sont assurés par la France. Dans certains cas, en particulier en faveur des pays de la zone de solidarité prioritaire et des pays éligibles à l'initiative en faveur des pays pauvres très endettés (initiative PPTE), la France peut décider d'aller au-delà des décisions prises dans le cadre du Club de Paris et de mettre en œuvre des traitements de la dette plus favorables.
 
@@ -1146,7 +1108,6 @@ Cette action comprend également les crédits destinés à compenser le coût po
 La stratégie française de la dette s’inscrit dans le cadre multilatéral des initiatives mises en œuvre par les créanciers du Club de Paris, ainsi que dans un cadre bilatéral. Créé en 1956 et présidé par la France, le Club de Paris est un groupe informel de créanciers publics qui a pour but d’assurer une gestion ordonnée et transparente des problèmes d’endettement, par le biais d’une coordination approfondie entre les créanciers et les débiteurs, en relation étroite avec le Fonds monétaire international et la Banque mondiale. Cette stratégie a d'abord reposé sur les instruments traditionnels du Club de Paris, qui a conclu entre 1976 et 1988 plus de 80 accords de rééchelonnement selon des termes « classiques », non concessionnels. Les pays concernés ne sont toutefois pas toujours parvenus à générer la croissance permettant d'assumer le remboursement des échéances rééchelonnées, ce qui les a conduits à solliciter de nouveaux rééchelonnements, provoquant l'augmentation irrémédiable des encours. Le même phénomène s'est produit pour les pays à revenu plus élevé pour lesquels le Club de Londres, qui rassemble les créanciers privés, intervenait en parallèle. A partir de la fin des années 80, le Club de Paris a commencé à pratiquer des annulations de dette : les termes de traitement des dettes des pays pauvres ont vu la part d'annulation, réservée aux créances commerciales, augmenter progressivement de 33 % pour les termes de Toronto en 1988, à 67 % pour les termes de Naples, à compter de 1994.
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement JUSTIFICATION AU PREMIER EURO Programme n° 110 45 -->
 
 Parallèlement, les pays créanciers, notamment la France avec les accords de Dakar I et II, ont annulé sur une base bilatérale une grande partie des créances d'APD. Cette stratégie d'annulation s’est accompagnée d’une réduction du volume des nouveaux prêts. Les pays en développement continuant d'avoir d'importants besoins de financement, les organisations multilatérales ont accru leur intervention dans des proportions importantes.
 
@@ -1173,7 +1134,6 @@ Jusqu’en 2008, le montant demandé en AE correspondait strictement aux besoins
 Les CP demandés en 2012 (56,69 M€) couvrent les échéances 2013 annulées au titre de Dakar (55,39 M€) ainsi que les annulations en Club de Paris (1,31 M€). Le montant en AE demandé, (0,42 M€), correspond aux traitements de dette entraînant des annulations de créances de l’AFD décidées par le Club de Paris.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Aide économique et financière au développement Programme n° 110 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p046-t159 pages=46 -->
 - **Titre** : DÉPENSES D’OPÉRATIONS FINANCIÈRES
@@ -1196,7 +1156,6 @@ Compensation des annulations de la dette multilatérale des pays pauvres très e
 La décision du sommet du G8 de Gleneagles (juillet 2005) d’annuler la dette de PPTE envers le FAD est mise en œuvre à travers l’Initiative d’annulation de la dette multilatérale (IADM). La France s’est engagée comme ses partenaires à compenser auprès de la Banque africaine de développement le coût de cette annulation, de sorte que sa capacité d’intervention dans les pays pauvres soit maintenue. Les AE correspondantes à cette charge (soit 132 M€) ont été engagées en 2006 pour la période 2006-2015, puis en 2011 (116,46 M€) et 2012 (56,92 M€) pour couvrir la période jusqu’en 2022. Les CP demandés en PLF 2013 s’élèvent à 17,78 M€.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2013 Aide économique et financière au développement ANALYSE DES COÛTS Programme n° 110 47 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1248,7 +1207,6 @@ financières
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Aide économique et financière au développement Programme n° 110 ANALYSE DES COÛTS PLF 2013 -->
 
 <!-- tableau id=p048-t126 pages=48 -->
 |  |  |
@@ -1281,7 +1239,6 @@ Les crédits de support ainsi ventilés dans le programme 110 « Aide économiqu
 Les coûts de soutien (masse salariale supportée par le programme 305 et coûts de soutien supportés par le programme 218) ne représentent qu’une part marginale (0,5 % des crédits) par rapport au montant total des crédits du programme après ventilation, dans la continuité des années précédentes (0,4 % en LFI 2012).
 
 <!-- p. 49 -->
-<!-- entete-page: PROGRAMME 209 -->
 
 # Solidarité à l’égard des pays en développement
 
@@ -1301,7 +1258,6 @@ Les coûts de soutien (masse salariale supportée par le programme 305 et coûts
 <!-- /sommaire -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Solidarité à l’égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1334,7 +1290,6 @@ Dans cette perspective d’amélioration qualitative de l’aide française, l�
 Une attention particulière est portée aux 17 pays pauvres prioritaires que la France soutient dans l’atteinte des OMD et l’amélioration de la gouvernance démocratique. L’objectif est de faire bénéficier ce groupe de pays des instruments les plus concessionnels et de leur verser au moins 50 % des subventions ;
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2013 PROJET ANNUEL DE PERFORMANCES Programme n° 209 Solidarité à l’égard des pays en développement 51 -->
 
 - les pays de Méditerranée, pour qui la France portera son effort financier à hauteur de 20 % afin de répondre aux objectifs de soutien à une croissance créatrice d’emplois, d’accompagnement des mutations sociales et de préservation de l’écosystème méditerranéen ;
 
@@ -1363,7 +1318,6 @@ Le programme finance le Fonds européen de développement (FED), instrument de l
 Le programme 209 participe également au financement de plusieurs fonds sectoriels, comme le Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme (300 M€ par an sur 2011-2013) ou les fonds destinés au Partenariat mondial pour l’éducation.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Solidarité à l’égard des pays en développement Programme n° 209 PROJET ANNUEL DE PERFORMANCES PLF 2013 -->
 
 Par ailleurs, le programme 209 contribue aux engagements pris par la France en tant que membre de l’organisation des Nations unies, sous la forme de contributions à des fonds et programmes, dont les financements proviennent exclusivement de contributions volontaires. La France contribue principalement au PNUD (Programme des Nations unies pour le développement), au HCR (Haut commissariat des Nations unies pour les réfugiés), à l’UNICEF (Fonds des Nations unies pour l’enfance) et à l’UNRWA (Office de secours et de travaux des Nations unies pour les réfugiés de Palestine dans le Proche-Orient). Un effort de concentration de ces contributions volontaires a été réalisé.
 
@@ -1391,7 +1345,6 @@ La stratégie de co-développement, auparavant financée sur le programme 301, e
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 53 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1429,7 +1382,6 @@ Précisions méthodologiques
 ** Valeur actualisée par rapport au RAP 2011
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Sous-indicateur 1.1.1 « Part des engagements du FED sur les services sociaux et infrastructures »
 
@@ -1482,7 +1434,6 @@ La santé des populations est un puissant levier pour le développement et un se
 En 2011, la contribution au Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme a atteint 360 millions d’euros, celle à UNITAID 110 M€, celle à GAVI 26 M€ (en plus de la contribution via l’IFFim). Les engagements pris à Muskoka en faveur de la santé des mères et des enfants on été tenus : 51 M€ aux  actions multilatérales portées par  l’OMS, l’UNICEF, le FNUAP et  le GAVI, valorisation de la contribution au FMSTP (27 M€) et l’AFD a engagé pour plus de 72 M€ de projets contribuant à cet objectif.
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 55 -->
 
 Le ratio entre l'APD en santé et l'APD total hors annulation de dette s'établit en 2011 à 12,94 %. Après un recul en 2010, la part de l’APD en santé retrouve son niveau  de 2009.
 
@@ -1522,7 +1473,6 @@ Précisions méthodologiques
 Introduits en PLF 2011, les deux sous-indicateurs proposés visent à mesurer la contribution de l’Agence Française de Développement à la lutte contre le changement climatique et à la préservation de trois biens publics mondiaux (biodiversité, lutte contre les maladies transmissibles et émergentes et climat). Les chiffres mentionnés ci-dessus sont globaux et concernent à la fois le programme 110 (Aide économique et financière au développement) et le programme 209 (Solidarité à l’égard des pays en développement).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Sous-indicateur 2.1.1 « Tonnes de CO2 évitées par an grâce aux projets du Groupe AFD par million d’euros investi (estimation ex ante pour les projets engagés dans l’année) par million d’euros investi » Sources des données : AFD, MAE/DGM La formule de calcul de cet indicateur est la suivante :
 
@@ -1545,7 +1495,6 @@ Le document cadre a défini quatre partenariats différenciés répondant aux qu
 Deux indicateurs spécifiques sont définis pour suivre la mise en œuvre de cette politique : un indicateur de subvention, mesurant le ciblage de nos outils les plus concessionnels ; un indicateur d’effort financier, prenant en compte notamment le coût-État des prêts consentis par la France aux pays en développement.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 57 -->
 
 Le document cadre définit des cibles de répartition des ressources budgétaires par partenariat :
 
@@ -1603,7 +1552,6 @@ Précisions méthodologiques
 * Donnée 2011 provisoire.  Les valeurs définitives sont connues en décembre de l’année N+1.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Sources des données : Base de données du Comité d’aide au développement de l’OCDE
 
@@ -1639,7 +1587,6 @@ Précisions méthodologiques
 Cet indicateur met en évidence les partenariats passés dans le cadre du programme de solidarité à l’égard des pays en développement, aussi bien avec les organisations non gouvernementales qu’avec les collectivités locales françaises, avec les chaînes de télévision du monde entier, ou encore par le placement d’experts français sur financements étrangers tiers. Sous-indicateur 4.1.1 « Taux de projets associant des ONG françaises à des partenaires étrangers non gouvernementaux » Sources des données : MAE/DGM La formule de calcul est la suivante : montant accordé par l’AFD aux projets associant les ONG françaises à des partenaires étrangers non-gouvernementaux / montant total accordé aux projets mis en œuvre par les ONG françaises. Commentaires et justification des valeurs retenues pour la prévision 2013 et la cible 2015 : Le MAE, et l’AFD pour son compte, accordent la priorité aux projets des ONG françaises visant au renforcement des capacités des sociétés civiles du Sud – c’est-à-dire ceux faisant intervenir des partenaires locaux non-gouvernementaux issus de la société civile (association locale, organisation de base...). Il s’agit de professionnaliser ces organisations, de former leurs cadres et leurs bénévoles mais également de leur permettre de participer à l’élaboration et au suivi des politiques publiques ainsi qu’aux débats internationaux sur le développement. L’objectif est fixé à 92%. Les 8% restants correspondent à des projets de sensibilisation de l’opinion publique en France, des actions de plaidoyer international ou à des projets de terrain menés dans des pays en crise ou post-crise. Sous-indicateur 4.1.2 « Collectivités locales : effet de levier des financements DGM » Sources des données : MAE/DGM
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 59 -->
 
 L’effet de levier défini pour le soutien à la coopération décentralisée, est le rapport entre le montant total des projets aidés et le financement apporté par le MAE. Ainsi, un euro investi par le ministère dans le soutien à la coopération décentralisée génère en moyenne près de cinq euros d’aide publique au développement.
 
@@ -1664,7 +1611,6 @@ La promotion du savoir-faire, des idées et de la créativité française auprè
 Un recensement plus complet des interventions des experts a été réalisé en 2011 permettant d’ajuster les prévisions pour 2012 et 2013. Toutefois, le réseau de coopération rencontre des difficultés dans la collecte de ces informations. Par conséquent, les recensements ne sont pas exhaustifs. Cet indicateur a été proposé dans le futur COM de France Expertise Internationale, en cours de négociation, avec un changement de périmètre afin de suivre les experts placés par cet opérateur. Ce changement de périmètre rendra son renseignement plus fiable et exhaustif. Sous-indicateur 4.1.4 « Nombre de jours d'expertise et de formation effectués par Canal France International (CFI) au service des opérateurs médias des pays du sud » Sources des données : CFI / MAE La formule de calcul est la suivante : nombre de journées de travail effectivement passées sur place avec des bénéficiaires (hors journées de transport) multiplié par le nombre d’experts mobilisés. Le terme « Pays du sud » fait référence à tous les pays en développement où intervient CFI. Canal France International (CFI) est l’opérateur de la coopération française en matière de médias. Son périmètre d’action comprend les pays d’Afrique, la Méditerranée, les Balkans, le Caucase et l’Asie. Filiale du groupe France Télévisions, CFI est subventionné par le ministère des affaires étrangères pour animer un réseau de partenaires du secteur des médias. Des groupes médias étrangers sollicitent ainsi son expertise afin d’encadrer ou d’orienter les efforts de perfectionnement de leurs équipes et de rationaliser leurs grilles. L’indicateur évalue, de façon globalisée sur toutes les régions et selon tous les modes d’intervention, le nombre de journées où des professionnels des médias du Sud ont bénéficié d’un encadrement, d’une mission de conseil ou d’une formation de la part d’experts mandatés par CFI. CFI retient toutes les interventions, bilatérales ou multilatérales, réalisées dans les pays du Sud ou en France auprès d’un public identifié, qui relèvent du transfert d’expertise. En revanche, les missions de prospection, de collecte de statistiques (études d’audience), de promotion du savoir-faire français lors de conférences internationales, sont exclues de ce calcul puisqu’elles visent principalement à préparer de futures actions.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Solidarité à l’égard des pays en développement Programme n° 209 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2013 -->
 
 Commentaires et justification des valeurs retenues pour la prévision 2013 et la cible 2015 : En 2011, CFI a totalisé 1 835 jours d’expertise et de formation au service des opérateurs médias des pays du sud, soit 320 jours de plus que le chiffre prévu. Il convient donc de réévaluer les prévisions 2012 et 2013 à partir du réalisé 2011. L'opérateur prévoit, dans ce contexte, de maintenir son volume d'activité en 2012 et en 2013 dont le niveau reste néanmoins soumis aux aléas de la coopération avec des pays en profonde évolution. Pour 2015, l’activité de CFI devrait se maintenir aux environs de 1 950 journées par an. Ce chiffre traduit en effet un plafond d’activité pour des ateliers sur mesure montés par les équipes actuelles. Ce volume peut cependant varier considérablement en fonction des contraintes budgétaires, de l’actualité géopolitique et des possibilités de monter des interventions plus formatées pour répondre aux attentes de certains groupes de professionnels au sein des équipes des médias partenaires.
 
@@ -1713,7 +1659,6 @@ Sous-indicateur 4.2.3 « GIP – Esther »
 Le GIP Esther est rattaché au MAE depuis le 1er janvier 2009. Le contrat d’objectifs et de performance a été signé le 3 juin 2010.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2013 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 209 Solidarité à l’égard des pays en développement 61 -->
 
 Commentaires et justification des valeurs retenues pour la prévision 2013 et la cible 2015 :
 
@@ -1752,7 +1697,6 @@ Depuis sa création, le programme donne la priorité aux projets qui impliquent,
 Le suivi de cet indicateur met l'accent sur la volonté que progressivement 80 % des projets financés impliquent des immigrants. L'indicateur ne devrait plus évoluer au-delà de ce taux : les 20 % restants correspondent à des projets qui mobilisent des compétences et des financements nationaux sur des projets prioritaires pour lesquels les migrants ne peuvent pas être mobilisés (infrastructures en particulier).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Solidarité à l’égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1785,7 +1729,6 @@ Le suivi de cet indicateur met l'accent sur la volonté que progressivement 80 %
 <!-- /tableau -->
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2013 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 209 Solidarité à l’égard des pays en développement 63 -->
 
 ### 2012 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE RETRAITÉE)
 
@@ -1816,7 +1759,6 @@ Le suivi de cet indicateur met l'accent sur la volonté que progressivement 80 %
 <!-- /tableau -->
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Solidarité à l’égard des pays en développement Programme n° 209 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2013 -->
 
 <!-- tableau id=p064-t237 pages=64 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1839,7 +1781,6 @@ Le suivi de cet indicateur met l'accent sur la volonté que progressivement 80 %
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 65 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1881,7 +1822,6 @@ Le suivi de cet indicateur met l'accent sur la volonté que progressivement 80 %
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p066-t137 pages=66 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -1936,7 +1876,6 @@ Le plafond d’emplois de l’année 2013 est diminué de - 163 ETPT, au titre :
 b- d’une correction technique des marges sous plafond de - 80 ETPT.
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 67 -->
 
 2 - En outre, un solde net de - 63 ETPT fait l’objet de transferts en 2013 :
 
@@ -1973,7 +1912,6 @@ b- d’une correction technique des marges sous plafond de - 80 ETPT.
 [^1]: 1 - PLAFOND 2012
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p068-t127 pages=68 -->
 - **Titre** : 4 - transferts internes et rebasage loi SAUVADET
@@ -2017,7 +1955,6 @@ hors transferts en provenance d’autres ministères) La rémunération des expa
 Les sorties par départ définitif (dont retraites) ne concernent que les titulaires et CDI en centrale ou dans le réseau (catégories G1 et G2). Elles ne s'analysent qu'à l'échelle des corps et donc du plafond d'emplois ministériel. A ce titre, la prévision ministérielle pour 2013 est, à l'échelle du plafond d'emplois, de 297 départs définitifs, dont 265 départs à la retraite. Les titulaires partent le plus souvent en retraite à l'issue d'une dernière mission en administration centrale, donc à partir de la catégorie G1. Les autres catégories d'agents, recrutés pour des missions limitées dans le temps sont affectées d'une rotation beaucoup plus rapide : de l'ordre de 32,7 % par an pour les agents contractuels de droit français (catégorie G3) et les militaires hors budget (catégorie G4) la rotation est égale à environ 6 % pour les agents de droit local (catégorie G5) dans 51 % des cas au titre des démissions.
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 69 -->
 
 ### HYPOTHÈSES D’ENTRÉES
 
@@ -2055,7 +1992,6 @@ Ces 2 267 ETPT sont regroupés au sein de l’action 8 et correspondent au péri
 - des différentes directions de la direction générale de la mondialisation, du développement et des partenariats (DGM) : Cette direction générale étant à la fois responsable du programme « Solidarité avec les pays en développement » et du programme « Diplomatie culturelle et d’influence», il est difficile d’arrêter précisément les effectifs affectés au sein de chacun des deux programmes, les agents ne se consacrant qu’exceptionnellement à un seul d’entre eux. Il faut noter que 62 % des agents de catégorie A ne sont pas des agents titulaires du MAE (titulaires détachés d’autres administrations – agriculture, santé, éducation, finances, fonction publique territoriale… – et non titulaires), traduisant la diversité des métiers de la DGM.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 - et, dans les pays éligibles à l’aide publique au développement (au sens du Comité d’aide au développement de l’OCDE) :
 
@@ -2087,7 +2023,6 @@ Ces établissements disposent de deux types de personnels :
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 71 -->
 
 Le ratio global gérants/gérés, qui s’établit à 2,28 %, fait l’objet d’une méthodologie commune à tous les ministères.
 
@@ -2127,7 +2062,6 @@ Toutes les données sont exprimées en ETP.
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 La ligne « Autres » regroupe les dépenses liées au compte épargne temps, à la journée de carence, aux mesures de restructuration et à la variation des prestations sociales. Au cours des exercices précédents, un décalage croissant a été constaté en fin de gestion entre la répartition des crédits de titre 2 prévue en loi de finances initiale et la réalité de l’exécution. Afin de corriger cette distorsion, le PLF 2013, première annuité du budget triennal 2013-2015, intègre un rebasage des crédits par programme sur la base de l’exécution prévisionnelle 2012. Ainsi l’augmentation des crédits de titre 2 sur le périmètre du ministère entre la LFI 2012 et le PLF 2013 (y compris CAS) a notamment fait l’objet de la répartition suivante : une baisse de - 12,3 M€ sur le programme 209 et des hausses de + 32,5 M€ sur le programme 105 et de + 12 M€ sur le programme 151. Ces chiffres tiennent compte des facteurs d’évolution de la masse salariale spécifiques à l’année 2013, notamment le schéma d’emplois.
 
@@ -2154,7 +2088,6 @@ La méthode de calcul des coûts d’entrée et de sortie par catégorie d’emp
 Dans le cadre du PLF 2013, des mesures en faveur des bas salaires ont été programmées à hauteur de 0,71 M€. Ces mesures bénéficient en premier lieu aux personnels de droit local dont la norme d’évolution de la masse salariale a été relevée à + 3,5 % pour le triennal 2013-2015 (la norme retenue dans le cadre du précédent triennal était de + 2,5 %), afin, notamment, de compenser l’impact de l’inflation locale sur les salaires. Elles permettent également d’assurer le relèvement du minimum de traitement dans la fonction publique et l’attribution de points d’indice majoré à certains personnels civils de l’Etat. La GIPA a été valorisée, pour le programme 209, à 40 K€.
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 73 -->
 
 ### MESURES CATÉGORIELLES
 
@@ -2184,7 +2117,6 @@ La gestion des corps, des concours, des entrées et des sorties se faisant au ni
 Le montant de la cotisation employeur à la Caisse nationale d’allocations familiales (CNAF) pour les personnels titulaires et non titulaires du ministère est de 5,4 M€ pour le ministère, dont 0,6 M€ pour le programme 209. Le montant de la cotisation employeur au Fonds National d’Aide au Logement (FNAL) est de 1,2 M€ pour le ministère, dont 0,3 M€ pour le programme 209. Le montant de la contribution employeur au compte d’affectation spéciale des pensions est de 168,76 M€ pour l’ensemble du ministère, dont 140,21 M€ au titre des personnels civils et ATI et 28,56 M€ au titre des personnels militaires. La contribution imputée sur le programme 209 au titre des pensions civiles et ATI est de 24,94 M€.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p074-t150 pages=74 -->
 - **Titre** : PRESTATIONS SOCIALES
@@ -2227,7 +2159,6 @@ Il est un instrument privilégié :
 - de concertation avec les autres bailleurs de fonds car il contribue à la rationalisation de l’aide aussi bien en matière d’évolutions institutionnelles que dans les domaines sociaux. Il favorise par ailleurs la mise en œuvre de cofinancements, tels ceux intervenus en faveur de l’UNICEF, de l’Organisation internationale du travail (OIT) ou de l’Organisation mondiale de la santé (OMS) ;
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 75 -->
 
 - de lutte contre la pauvreté et de partenariat avec la société civile, soit directement à travers des opérations déconcentrées en faveur de la société civile (ONG), soit indirectement par l’effet des projets sur les plus démunis.
 
@@ -2257,7 +2188,6 @@ Les projets financés par le FSP se répartissent en quatre catégories :
 (Montants en Euros) * Le transfert du financement des projets d’ONG à l’AFD en 2010 explique l’essentiel de la diminution observée entre 2009 et 2010. ** crédits ouverts après déduction de la réserve légale
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 <!-- tableau id=p076-t150 pages=76 -->
 - **Titre** : La répartition par région des projets FSP depuis 2009 en AE  est la suivante :
@@ -2295,7 +2225,6 @@ L’AFD est l’opérateur-pivot en charge de la mise en œuvre de la politique 
 Établissement public à caractère industriel et commercial (EPIC) dont le capital est entièrement détenu par l’État français, l'AFD est placée sous la cotutelle du ministère des affaires étrangères, du ministère de l’économie et des finances, et du ministère des Outre-mer. En tant qu’institution financière spécialisée, l’AFD est par ailleurs soumise aux dispositions du code monétaire et financier applicables aux établissements de crédit. Ses comptes sont certifiés par deux cabinets de commissaires aux comptes et soumis aux contrôles de la Cour des comptes, de la Commission bancaire, et de l’Autorité des marchés financiers.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 77 -->
 
 Dons projets4 mis en œuvre par l’AFD dans les pays étrangers Les ressources budgétaires allouées par le ministère des affaires étrangères dans le cadre du programme 209 permettent à l’AFD d’intervenir dans une cinquantaine de pays, dont environ 35 d’Afrique subsaharienne ainsi que dans les pays en crise ou en sortie de crise. L’AFD dispose ainsi d’une large palette d’instruments – allant des subventions projets classiques à des outils plus spécifiques, comme l’assistance technique, les programmes de renforcement des capacités ou encore les fonds fiduciaires – capables de répondre aux besoins particuliers des pays en développement. Ces subventions sont allouées dans les secteurs d’intervention de l’agence : agriculture et sécurité alimentaire, éducation et formation professionnelle, santé et lutte contre le SIDA, eau et assainissement, environnement et ressources naturelles, infrastructures et développement urbain ainsi que dans les secteurs productifs. L’évolution depuis 2009 des crédits notifiés à l’AFD se présente comme suit :
 
@@ -2331,12 +2260,10 @@ La répartition sectorielle des engagements est la suivante :
 [^4]: 4 On entend par dons projets les subventions relevant des activités courantes : subventions classiques, opérations de microfinance, projets de renforcement des capacités commerciales, projets ONG, fonds de renforcement des capacités de gouvernance, fonds d’étude, fonds fiduciaire, évaluations, concours locaux de faible montant, assistance technique, fonds d’expertise et de renforcement de capacité. Sont exclues du périmètre les activités sur mandat spécifique : les opérations de co-développement, les crédits délégués du MAE, les crédits délégués par d’autres bailleurs, la mésofinance, les projets FFEM et les projets ONG.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Cette répartition inclut la part des programmes de renforcement des capacités commerciales (PRCC) mise en œuvre sur les crédits du programme 110 « Aide économique et financière au développement » (4,5M€ en 2010 et 2011) Il est prévu en 2013 de maintenir les autorisations d’engagement allouées aux dons projets (hors transfert de l’assistance technique, cf. infra dans la partie JPE, action 2, coopération bilatérale, dons projets). Le financement de l’appui aux initiatives des Organisations non gouvernementales L’AFD porte depuis 2010 une nouvelle mission : le financement des initiatives des ONG, géré jusque là par le ministère des affaires étrangères. Ce transfert concerne le financement des initiatives d’interventions locales (hors humanitaire et volontariat), des projets d’éducation au développement ainsi que du renforcement institutionnel. Après une année de transition, cette activité est menée depuis le 1er janvier 2010 par l’AFD pour son compte propre. Le Président de la République a souhaité renouveler et renforcer le dialogue avec les ONG. Dans cet esprit, le Président s'est engagé à renforcer la part d'aide transitant par les ONG. Le budget pour les initiatives des ONG sera dans cet esprit doublé sur 5 ans. Cela se traduit par une augmentation des autorisations d’engagement pour ces subventions en 2013 de 9 M€ par rapport à 2012. Il s’élèvera ainsi à 54M€ (cf. infra dans la partie JPE, action 2, coopération bilatérale, dons projets). Contrats de désendettement et de développement gérés par l’AFD pour le compte de l’État Outre les subventions projets, l’AFD met également en œuvre, à partir de ressources du programme 209, les contrats de désendettement développement (C2D), financés dans le cadre du volet français du processus d’annulation de la dette des pays pauvres très endettés (PPTE). Le montant des autorisations d’engagement et des crédits de paiement prévus pour 2013 s’élève à 102,64 M€ (cf. infra, partie JPE action 2 coopération bilatérale, C2D).
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 79 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -2411,7 +2338,6 @@ Totaux 1 753 620 428 309 222 719 199 909 718 563 817 588
 Les dons projets AFD et FSP sont les principaux dispositifs (en volume de crédits) pluriannuels (AE différentes des CP). Le montant prévisible des engagements non couverts au 31/12/2012 pour cet instrument s’élève en effet à 1 008 M€. Le montant des engagements non couverts pour les dons projets mis en œuvre par l’Agence française de développement a été régularisé en 2011 dans le cadre de l’ouverture technique de 887 M€  en autorisations d’engagement (LFR n°2011-1978 du 28 décembre 2011). Le montant indiqué intègre également les engagements non couverts qui figuraient jusqu’alors sur le programme 301 « Développement solidaire et migrations » et qui ont été basculés sur le programme 209.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2445,7 +2371,6 @@ Le CICID place la gouvernance démocratique comme l’une des priorités de l’
 - le soutien au renforcement des processus démocratiques et à la participation de la société civile autour des politiques publiques. La participation des citoyens et de la société civile des pays partenaires doit être systématiquement recherchée dans les actions bilatérales mises en œuvre par la France, qu’il s’agisse de leur association par l’État partenaire, en amont, à la définition des politiques publiques, au pilotage, au suivi et à l’évaluation des actions soutenues.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 81 -->
 
 ### ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2497,7 +2422,6 @@ Créé en 2002, le groupement d’intérêt public « Ensemble pour une solidari
 Une description détaillée des missions et des budgets de ce groupement d’intérêt public est présentée dans la partie « opérateurs » de ce document.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 GIP ENA (0 € en AE = CP)
 
@@ -2550,7 +2474,6 @@ Il s’agit essentiellement de bourses de stage destinées à des ressortissants
 - une immersion dans une institution française (Barreau de Paris, Cour de Cassation, Conseil d’État…). Le nombre de bénéficiaires devrait s’élever environ à 1 700.
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 83 -->
 
 Échanges d’expertise (3 059 686 € en AE=CP)
 
@@ -2596,7 +2519,6 @@ L’ensemble « dons projet » regroupe les autorisations d’engagement et les 
 Le Président de la République a souhaité renouveler et renforcer le dialogue avec les ONG. Dans cet esprit, le Président s'est engagé à renforcer la part d'aide transitant par les ONG. Le budget pour les initiatives des ONG sera dans cet esprit doublé sur 5 ans.  En 2013, le montant des autorisations d’engagement allouées aux subventions aux ONG augmente ainsi de 9 M€ par rapport à 2012.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Les autorisations d’engagement destinées aux autres instruments sont maintenus à structure constante :
 
@@ -2633,7 +2555,6 @@ Depuis 2009, la zone Afghanistan/Pakistan bénéficie d’une enveloppe spécifi
 - appui à la gouvernance au travers de programmes de formation juridique. La bonne réalisation de ces projets permettra d’appuyer le processus de transition amorcé dans ces zones en 2012 avec pour objectif de permettre aux autorités afghanes de recouvrer pleinement leur souveraineté et leur rôle dans la sécurisation et la gestion du territoire afghan.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 85 -->
 
 Haïti (CP : 10 000 000 €)
 
@@ -2654,7 +2575,6 @@ Fonds Pacifique (1 860 000 € en AE=CP)
 Créé en 1985, le Fonds de coopération économique, sociale et culturelle pour le Pacifique, dit « Fonds Pacifique », est le principal instrument de coopération régionale de la France dans le Pacifique. Il finance en moyenne entre 60 et 80 opérations par an, dans trois domaines privilégiés : la santé, l'environnement, la recherche et la coopération universitaire. Les projets éligibles doivent concourir à l’insertion régionale des trois collectivités françaises d’outre-mer dans leur environnement géographique (décret du 24 mars 2004). Les financements du Fonds Pacifique concernent à la fois un ou plusieurs États du Pacifique et au moins l’une de nos collectivités. Ils peuvent également venir en appui à des projets menés par des organisations régionales comme la CPS (Communauté pour le Pacifique) ou le PROE (Programme Régional Océanien pour l’Environnement). Le comité directeur du Fonds Pacifique est composé de dix membres : cinq représentants élus territoriaux et cinq représentants de l’Etat (MAE, MOM et Finances). Il est présidé alternativement par un élu de Polynésie française ou de Nouvelle-Calédonie. Le secrétariat permanent prépare les travaux du comité directeur (dont l’instruction des projets) auxquels il participe par voie consultative. Il met en œuvre ses décisions, en assure le suivi, élabore et diffuse des rapports de synthèse. La gestion comptable des crédits du Fonds Pacifique est confiée, pour l’essentiel, à l’Agence française de développement (AFD), en liaison avec le secrétariat permanent pour le Pacifique (SPP), dans le cadre d’un accord passé avec le MAE en 2010. Le Fonds Pacifique intervient toujours sous la forme de cofinancements. Il accompagne ainsi les projets susceptibles d’enclencher à terme des dynamiques d’insertion régionale.et engendrant des effets de levier, notamment par le biais des contributions importantes du gouvernement de la Nouvelle-Calédonie. En 2012, le secrétariat permanent a instruit 118 projets dont 65 ont été validés par le Comité directeur. Contrats de désendettement et de développement (C2D) (102 640 000 € en AE=CP) En complément de l’initiative en faveur des pays pauvres très endettés (PPTE), qui a pour objectif de rendre la dette de ces pays « soutenable », la France s’est engagée en juin 1999 à Cologne, à fournir un effort supplémentaire pour annuler la totalité de sa dette bilatérale d’aide publique au développement. Cette décision se concrétise par un mécanisme de refinancement par dons des échéances dues, formalisé dans un contrat de désendettement et de développement (C2D). Les pays bénéficiaires continuent d’honorer leur dette mais, aussitôt le remboursement constaté, la France reverse au pays les montants correspondants pour l’affecter à des programmes de lutte contre la pauvreté sélectionnés d’un commun accord avec l’État partenaire. L’imputation budgétaire sur le programme 209 des C2D correspond aux seuls remboursements des créances portées par l’AFD. Pour 2013, les prévisions de décaissement des C2D ont été calculées sur la base des contrats signés et des besoins estimés par anticipation des contrats qui seront signés d’ici la fin de l’année 2012 ou au cours de l’année 2013 (Mozambique,  Mauritanie, Ghana, Cameroun, Congo, Guinée, Côte d’Ivoire et République Démocratique du Congo).
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Volontariat international (20 077 948 € en AE=CP)
 
@@ -2671,7 +2591,6 @@ Aide budgétaire post conflit et sorties de crises (23 250 000 M€ en AE =CP)
 Cet instrument finance des opérations relevant de la souveraineté d’un État bénéficiaire et/ou de la gouvernance démocratique des États, via des processus électoraux. Les aides budgétaires directes s'inscrivent dans le cadre d’une opération relevant de la souveraineté de l’État bénéficiaire (prise en charge d’arriérés de salaires, de dépenses relevant des ambassades en France, aide à un secteur d’activité ayant vocation à recevoir des subsides de l’État, etc.). L’aide doit être inscrite à son budget et au TOFE (tableau des opérations financières de l’État) ou avoir vocation à l’être.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 87 -->
 
 Les aides budgétaires se distinguent des aides budgétaires globales (ABG), imputées sur le programme 110. Celles-ci permettent aux États de faire face à des déséquilibres de leurs finances publiques et d’engager des réformes structurelles dans le cadre de programmes validés par la communauté internationale. Les aides budgétaires financées sur le programme 209, d’un montant moyen plus faible, ont quant à elles un caractère ponctuel et exceptionnel. En matière d'aide budgétaire en appui aux élections, le ministère des affaires étrangères se fonde sur le principe de non-ingérence et privilégie par conséquent le cadre multilatéral. Nos appuis aux processus électoraux sont subordonnés au respect, par les autorités de l’État bénéficiaire, des conditions nécessaires pour garantir la transparence et l’équité du scrutin. Ils sont déterminés en concertation avec les autres bailleurs, et notamment avec l’Union européenne et les Nations unies, tant au niveau des conditions politiques que des montants à mobiliser. Dès lors, ces appuis passent par des organismes indépendants, tels que le Programme des Nations unies pour le développement (PNUD) ou les commissions électorales, et ne sont pas inscrits au budget de l’État bénéficiaire. Les aides budgétaires portées par le programme 209 répondent à des urgences ponctuelles. A ce titre, il n’est pas arrêté de programmation précise. Toutefois, le MAE continuera de porter une attention toute particulière à l'accompagnement des processus électoraux en Afrique.
 
@@ -2692,7 +2611,6 @@ Aide alimentaire (37 122 950 € en AE=CP)
 La stratégie de la France en matière d’assistance alimentaire s’inscrit dans le cadre des conclusions du Conseil européen du 10 mai 2010 sur l’assistance alimentaire humanitaire. Cette politique permet d’articuler les objectifs, les principes, les pratiques et les standards par lesquels l’Union européenne entend agir de la façon la plus effective et coordonnée possible pour répondre aux crises alimentaires et nutritionnelles. L'assistance alimentaire de la France répond à deux objectifs de la stratégie sectorielle CICID en matière d’agriculture et de sécurité alimentaire : (1) prévention et gestion des crises alimentaires (y compris réhabilitation post-crise) ; (2) soutien aux populations vulnérables sur le plan nutritionnel (malnutrition infantile, femmes enceintes, etc.) et menacées par la détérioration de leurs conditions d’existence. Depuis 2005, l’aide alimentaire française suit des modalités visant à une plus grande efficacité : identification des besoins, ciblage des bénéficiaires, arrêt des pratiques coûteuses et inefficaces de revente de l’aide dans les pays bénéficiaires («monétisation»), allocation de l’aide aux opérateurs sous forme financière et non plus en nature, promotion d’achats locaux, renforcement de la coordination avec les États bénéficiaires et les partenaires humanitaires. En outre, depuis 2010, l’aide alimentaire française prévoit une diversité de réponses (transfert d’argent, coupons, produits nutritionnels spécifiques, etc.) pour répondre de la façon la plus adéquate et efficiente possible aux besoins des bénéficiaires. En 2013, comme les années précédentes, les actions s’orienteront en priorité vers la réponse aux besoins des populations victimes de crise. La France maintiendra ses objectifs de ciblage rigoureux de l’aide, de maîtrise des coûts logistiques associés et de renforcement de la qualité, de l’efficience et de l’impact des interventions.
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### Transferts aux collectivités territoriales
 
@@ -2727,7 +2645,6 @@ Enfin, le MAE organise, en partenariat avec des associations ou des réseaux de 
 Ces subventions permettent à la fois d’orienter les thématiques et les priorités sectorielles des projets soutenus par les collectivités françaises et surtout de dégager un effet levier en termes d’APD. En 2011, pour un euro accordé au soutien à la coopération décentralisée, ce sont 4,9 euros qui ont en définitive été dépensés et intégrés à l’APD française.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 89 -->
 
 ### Transferts aux entreprises
 
@@ -2749,7 +2666,6 @@ Les contributions aux fonds multilatéraux de développement visent à présente
 La France est présente dans les grandes enceintes en charge de la régulation mondiale, ce qui se traduit notamment par le versement de contributions volontaires à des institutions relevant du système des Nations unies.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 ### Fonds mondial de lutte contre le sida, la tuberculose et le paludisme
 
@@ -2774,7 +2690,6 @@ Loyer de la maison de la francophonie (5 400 000 € en CP)
 Traduction d’un engagement pris par la France, le projet de Maison de la francophonie a fait l’objet d’une convention, établie entre l’Organisation internationale de la francophonie (OIF) et l’État, relative à la mise à disposition de ces locaux. Elle a été signée à Québec le 18 octobre 2008 par le secrétaire général de la Francophonie et le secrétaire d’État à la coopération et à la francophonie (autorisation donnée par la loi n° 2009-893 du 24 juillet 2009). Cette convention prévoit une durée de mise à disposition de cinquante ans, renouvelable par accord explicite, l’aménagement et l’équipement des locaux par la France et la participation de l’OIF au financement de l’opération. La société de valorisation foncière et immobilière (SOVAFIM), détenue par l’État, a acquis l’immeuble auprès de l’ État pour 59 M€ en septembre 2008, l’a aménagé et le loue à l’État (ministère des affaires étrangères), qui le met à la disposition de l’OIF. Le loyer annuel s’établit à 5,212 M€ en base 2008 et le contrat de location prévoit que le loyer est indexé chaque année sur l’indice national du coût de la construction. La budgétisation en autorisations d’engagement (AE) a été effectuée en 2010, à hauteur de 52 M€ en loi de finances initiale. Les décaissements sont effectués sur une base annuelle.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 91 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -2802,7 +2717,6 @@ Le système des Nations unies (SNU) constitue un vecteur d’influence essentiel
 Les crédits «Francophonie» comprennent la contribution de la France à l’Organisation internationale de la francophonie (OIF) ainsi que les contributions versées à ses opérateurs et fondées sur des conventions d’objectifs et de moyens.
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 La francophonie multilatérale regroupe 56 États et gouvernements membres ainsi que 19 observateurs répartis sur les cinq continents, rassemblés autour du partage de notre langue et des valeurs qu’elle véhicule.
 
@@ -2835,7 +2749,6 @@ Pour 2013, il est prévu de maintenir un nombre de postes proche de celui de 201
 Par ailleurs, depuis 2011, il a été mis un terme à la prise en charge sur le titre 2 des assistants techniques placés auprès de l’Organisation mondiale de la santé (suite au refus de la Suisse de leur octroyer l’immunité diplomatique). Le montant  correspondant est en contrepartie versé à l’organisation.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 93 -->
 
 Les crédits de cette ligne concourent également au financement de fonds fiduciaires de développement, qui, par la voie de leur cofinancement, permettent de mieux négocier les projets ou travaux qui intéressent la France. Il s’agit principalement :
 
@@ -2848,7 +2761,6 @@ Les crédits de cette ligne concourent également au financement de fonds fiduci
 - du fonds fiduciaire pour le financement de l'étude du réseau informel d'évaluation des institutions multilatérales (Multilateral Organization Performance Assessment Network, MOPAN). Contributions au Fonds mondial de lutte contre le Sida, la tuberculose et le paludisme (300 000 000 € en AE=CP) Le Fonds mondial de lutte contre le sida, la tuberculose et le paludisme est un partenariat international, dont la mission est d'attirer et de décaisser des fonds supplémentaires pour la prévention et le traitement des ces trois maladies. Depuis sa création en janvier 2002, le Fonds mondial a bénéficié d’un soutien constant de la France, tant financier que politique. Le pays a été un acteur clé du développement de cette organisation tant par sa participation au développement stratégique que par l’augmentation de sa contribution en fonction des besoins croissants et des objectifs fixés (contribution annuelle de 150 M€ en 2004, de 225 M€ en 2006 et de 300 M€ en 2008). Lors de l’Assemblée générale des Nations unies de septembre 2010, la France s’est engagée à augmenter sa contribution au Fonds mondial de 20% pour le triennal 2011-2013, passant ainsi de 300 à 360 M€ par an, plaçant ainsi la France au rang de deuxième donateur après les États-Unis, depuis la constitution du Fonds (premier contributeur européen). Les 60 M€ supplémentaires par an sont financés par une recette extrabudgétaire apportée par la contribution de solidarité sur les billets d’avion. Lors de la troisième conférence de reconstitution volontaire des ressources du Fonds mondial, qui s’est tenue en 2010, les donateurs se sont engagés à hauteur de 11,7 milliards de dollars pour la période allant de 2011 à 2013. Contribuant à plus de 15% du budget du fonds, la France dispose d’un siège unique au conseil d’administration, où elle est représentée par l’Ambassadeur Sida/maladies transmissibles. Le Fonds mondial est aujourd’hui devenu le principal organisme multilatéral de collecte de fonds pour la santé dans le monde. Il fournit 82% du financement international pour la lutte contre la tuberculose, 50% de celui consacré à la lutte contre le paludisme et 21% de celui consacré à la lutte contre le sida. Les programmes soutenus par le Fonds mondial ont permis de fournir des traitements contre le sida à 3,6 millions de personnes, des traitements antituberculeux à 9,3 millions de personnes et un total de 270 millions de moustiquaires imprégnées d’insecticide pour lutter contre le paludisme. Globalement, c’est plus de 8,7 millions de vies qui ont pu être sauvées grâce aux programmes du fonds. Depuis 2011, jusqu’à 5% de la contribution annuelle au Fonds mondial est mise en œuvre dans un cadre bilatéral pour accompagner les pays récipiendaires dans la définition, la mise en œuvre et l’évaluation des programmes sur les trois maladies. Cet accompagnement revêt deux formes complémentaires : (i) un appui court/moyen terme en assistance technique ciblée et (ii) le financement de programmes à plus long terme de renforcement des capacités.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Partenariat mondial pour l'éducation (ex-Fast track initiative) : 16 666 666 € en CP Le Partenariat mondial pour l'éducation (PME), ex-Fast Track Initiative, ou initiative de mise en œuvre accélérée de l’éducation pour tous, créé en 2002 suite au Forum mondial sur l'éducation (Dakar, avril 2000), vise à appuyer la réalisation de l’objectif du millénaire pour le développement de scolarisation primaire universelle (OMD 2), d’ici 2015. Le PME est la première tentative d’opérationnalisation du consensus de Monterrey qui appelle à une responsabilité partagée des pays en développement et de leurs partenaires dans la lutte contre la pauvreté et les inégalités. Il se veut également une réponse concrète à l’engagement pris par la communauté internationale lors du forum de Dakar sur l’éducation en 2000 : « aucun pays qui a pris un engagement sérieux en faveur de l’éducation de base ne verra ses efforts contrariés par le manque de ressources  ». Pour bénéficier de l’appui du PME, les pays candidats présentent au groupe local des bailleurs leur politique sectorielle et une estimation de leurs besoins en financement extérieur. Le processus de sélection s’appuie sur des critères de performance. L’ensemble des financements est mis en œuvre en conformité avec la Déclaration de Paris selon des modalités qui privilégient l’aide budgétaire et les fonds communs de programme, rompant avec une approche projet plus traditionnelle. En permettant de dégager des référentiels et un suivi de performance des pays en matière de politique éducative, le PME facilite les engagements des bailleurs sur un financement à plus long terme et pour des montants plus élevés. En termes de mobilisation de ressources, celles du PME s'additionnent aux ressources nationales mobilisées par les pays et à celles des autres programmes bilatéraux et multilatéraux. Cet "effet-levier" est très sensible dans les pays d'Afrique subsaharienne, qui ont concentré plus de 75% des allocations du partenariat sur la période 2003-2011 et dont plus de la moitié sont allées aux pays d'Afrique subsaharienne où se concentre l'aide française. La France fait partie du conseil d'administration du PME (Circonscription 5 avec l’Allemagne, l’Italie et l’Union européenne). En novembre 2011, le PME a organisé un événement de reconstitution du fonds pour l'éducation à Copenhague, qui a permis de recueillir 1,5 milliard de dollars, montant total des engagements des bailleurs. La France a versé 20 millions d'euros au PME sur la période 2005-2008 et s'est engagée à hauteur de 50 millions d'euros sur la période 2011-2013. ACTION n° 07 Coopération communautaire
 
@@ -2868,7 +2780,6 @@ La France a obtenu lors de la négociation du 10e FED une baisse de son effort c
 Les appels de fonds de la Commission européenne et la Banque européenne d’investissement (BEI) interviennent trois fois par an, sur la base d’un échéancier et d’un plafond budgétaire proposés par la Commission et adoptés par le Conseil à la majorité qualifiée. Les appels à contribution se fondent sur des prévisions de dépenses établies par la Commission en octobre de l’année n-1 et susceptibles d’être revues en cours d’année, dans la limite du plafond. Une fois la décision adoptée, le paiement est obligatoire.
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 95 -->
 
 Compte tenu de son poids dans le financement de l’aide européenne et de la part des financements européens dans l’APD française (le quart), la France s’est attachée à renforcer la dimension européenne de sa stratégie d’aide au développement. Le comité interministériel de la coopération internationale et du développement, le CICID, réuni sous l’autorité du Premier ministre le 5 juin 2009, avait demandé au MAE de rédiger, à l’issue d’une large consultation, un document cadre pour sa politique de coopération et une stratégie pour la politique européenne de développement. La stratégie française pour la politique européenne de développement a été présentée en 2010. ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -2901,7 +2812,6 @@ Le montant de 22 682 millions d’euros est mis à disposition à compter de l'e
 - 430 millions d’euros sont affectés à la Commission pour financer les dépenses liées à la programmation et à la mise en œuvre du FED.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 L'enveloppe de 21 966 millions d’euros allouée aux États ACP est répartie comme suit entre les différents instruments de coopération :
 
@@ -2929,7 +2839,6 @@ Les prévisions de la Commission, concernant les appels à contribution des Éta
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2013 JUSTIFICATION AU PREMIER EURO Programme n° 209 Solidarité à l’égard des pays en développement 97 -->
 
 ### ACTION n° 09 Actions de co-développement
 
@@ -2976,12 +2885,10 @@ Cette action sera mise en œuvre selon quelques priorités, à concerter avec le
 Les crédits programmés sont destinés à financer, dans le respect des engagements juridiques déjà contractés, des projets d’aide au développement menés par les associations de migrants, en cohérence avec la politique de développement française.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Solidarité à l’égard des pays en développement Programme n° 209 JUSTIFICATION AU PREMIER EURO PLF 2013 -->
 
 Jusqu’en 2012, ces projets étaient financés sur l’action 3 « autres actions bilatérales de développement solidaire » du programme 301 « développement solidaire et migrations». Afin de raisonner à maquette constante et de veiller à un suivi des montants consacrés aux actions de co-développement, les crédits 2012, autrefois imputés sur le programme 301, sont retracés sur la nouvelle action 9 « Actions de co-développement » du programme 209. En 2013, 2 M€ (en CP) seront destinés à couvrir le solde des engagements passés par l’Office français de l’immigration et de l’intégration (OFII). Par ailleurs, la prise en charge des engagements nouveaux de l’OFII qui seraient nécessaires en 2013 sera effectuée le cas échéant par un transfert en gestion de crédits de l’action 09 du programme 209 vers le programme 303.
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2013 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 99 -->
 
 ## OPÉRATEURS
 
@@ -3023,7 +2930,6 @@ Jusqu’en 2012, ces projets étaient financés sur l’action 3 « autres actio
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLF 2013 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -3054,7 +2960,6 @@ Le GIP a transmis au conseil d’administration son rapport annuel 2011. Le cons
 L’opérateur s’est également engagé, depuis mars 2012, dans la mise en place d’un dispositif de contrôle interne comptable.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2013 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 101 -->
 
 L’opérateur est rattaché :
 
@@ -3096,7 +3001,6 @@ L’opérateur est rattaché :
 (1) voté
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLF 2013 -->
 
 <!-- tableau id=p102-t131 pages=102 -->
 - **Titre** : Tableau de financement abrégé (en milliers d’euros)
@@ -3143,7 +3047,6 @@ Les charges non décaissables (compte 68) ont été déduites du fonctionnement 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. Les 3 ETP hors plafond sont liés à la mise en œuvre d’un contrat signé avec Unitaid.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2013 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 103 -->
 
 ### GIP POUR L’EDUCATION NUMÉRIQUE EN AFRIQUE
 
@@ -3179,7 +3082,6 @@ Compte tenu des niveaux de fonds de roulement et de trésorerie de l’opérateu
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Solidarité à l’égard des pays en développement Programme n° 209 OPÉRATEURS PLF 2013 -->
 
 ### BUDGET PRÉVISIONNEL 2012 DE L’OPÉRATEUR
 
@@ -3229,7 +3131,6 @@ Compte tenu des niveaux de fonds de roulement et de trésorerie de l’opérateu
 Les charges non décaissables (comptes 68) ont été déduites de l’enveloppe « fonctionnement » pour un montant de 0,6 M€.
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2013 Solidarité à l’égard des pays en développement OPÉRATEURS Programme n° 209 105 -->
 
 <!-- tableau id=p105-t137 pages=105 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -3245,7 +3146,6 @@ Les charges non décaissables (comptes 68) ont été déduites de l’enveloppe 
 (1) La réalisation 2011 reprend la présentation du RAP 2011. Pour mémoire, les mises à disposition concernent 2 ETP du ministère de l’enseignement supérieur et de la recherche et 1 ETP du ministère de l’économie et des finances.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLF 2013 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3297,7 +3197,6 @@ P185 Diplomatie culturelle et d’influence
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2013 Solidarité à l’égard des pays en développement ANALYSE DES COÛTS Programme n° 209 107 -->
 
 <!-- tableau id=p107-t126 pages=107 -->
 |  |  |
@@ -3339,7 +3238,6 @@ Le programme 209 déverse ainsi 53,9 M€ :
 - 4,5 M€ au titre des crédits de fonctionnement support.
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Solidarité à l’égard des pays en développement Programme n° 209 ANALYSE DES COÛTS PLF 2013 -->
 
 Ces 53,9 M€ sont répartis entre programmes et actions au prorata de leurs «ETPT analytiques» soit :
 

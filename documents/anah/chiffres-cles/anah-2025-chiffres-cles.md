@@ -47,7 +47,8 @@ DES AIDES CIBLÉES VERS LES PLUS MODESTES 4,39 Mds €
 d’aides distribuées dont 86 % allouées à des ménages aux revenus modestes ou très modestes
 
 <!-- p. 2 -->
-<!-- entete-page: L’ANAH AU SERVICE DES PARTICULIERS -->
+
+## L’ANAH AU SERVICE DES PARTICULIERS
 
 ## INTERVENTION EN COPROPRIÉTÉS
 
@@ -93,7 +94,6 @@ d’aides distribuées dont 86 % allouées à des ménages aux revenus modestes 
 66 opérations RHI financées grâce à 24 M € d’aides aux collectivités 459 logements rénovés dans le cadre de travaux d’office financés grâce
 
 <!-- p. 3 -->
-<!-- entete-page: L’ANAH AU SERVICE DES PARTICULIERS -->
 
 ## RÉNOVATION ÉNERGÉTIQUE
 
@@ -160,7 +160,6 @@ Revenus très modestes
 [^25]: 25 %
 
 <!-- p. 4 -->
-<!-- entete-page: L’ANAH AU SERVICE DES PARTICULIERS -->
 
 ## ADAPTATION À LA PERTE D’AUTONOMIE
 
@@ -221,7 +220,6 @@ Plus de 90 ans 70-79 ans
 Au total, 14 429 logements du parc locatif privé ont été rénovés
 
 <!-- p. 5 -->
-<!-- entete-page: L’ANAH AUX CÔTÉS DES TERRITOIRES -->
 
 Répartition du montant d'aides distribuées
 
@@ -358,7 +356,8 @@ M € Montants engagés en millions d’euros
 [^186]: 186 territoires de gestion dont 112 collectivités délégataires : 29 en délégation de type 2 83 en délégation de type 3
 
 <!-- p. 6 -->
-<!-- entete-page: L’ANAH AGIT POUR LES GRANDES TRANSITIONS -->
+
+## L’ANAH AGIT POUR LES GRANDES TRANSITIONS
 
 ## L’HABITAT PRIVÉ AU CŒUR DE LA REVITALISATION DES TERRITOIRES
 

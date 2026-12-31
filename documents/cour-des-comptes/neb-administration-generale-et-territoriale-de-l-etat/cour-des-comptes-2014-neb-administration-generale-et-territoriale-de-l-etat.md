@@ -51,7 +51,6 @@ errata: []
 <!-- /tableau -->
 
 <!-- p. 3 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT3 -->
 
 <!-- tableau id=p003-t145 pages=3 -->
 |  |
@@ -69,7 +68,6 @@ Contrairement à la situation financière du Conseil national des activités pri
 Enfin, alors que le ministère indiquait son intention de remédier à cette situation par des conventions de délégation de gestion, les crédits pour les dépenses de rémunération d’emplois pérennes de délégués du préfet continuent de faire l’objet d’un transfert, tardif, en gestion. Ceci est de moins en moins justifiable au regard des dispositions de la loi organique relative aux lois de finances (LOLF).
 
 <!-- p. 4 -->
-<!-- entete-page: 4 COUR DES COMPTES -->
 
 <!-- tableau id=p004-t145 pages=4 -->
 |  |
@@ -95,7 +93,6 @@ Le mouvement entrepris en 2013 pour renforcer le contrôle de gestion s’est po
 Contrairement aux années précédentes, il n’a pas été nécessaire d’ouvrir en décret d’avance des crédits pour financer les dépenses de contentieux. Pour autant, la sincérité de la budgétisation de ces dépenses reste perfectible. Les premiers effets du plan d’action lancé par le ministère sont attendus en 2015.
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT5 -->
 
 <!-- tableau id=p005-t145 pages=5 -->
 |  |
@@ -125,7 +122,6 @@ Au titre de la gestion de l’exercice 2014, la Cour réitère et complète cert
 \4. Remplacer sans délai certains objectifs et indicateurs par d'autres, plus fiables et plus directement en rapport avec la capacité d'action des responsables de programme.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ## Sommaire
 
@@ -151,7 +147,6 @@ Au titre de la gestion de l’exercice 2014, la Cour réitère et complète cert
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT7 -->
 
 ## Introduction
 
@@ -160,7 +155,6 @@ La mission Administration générale et territoriale de l’État (AGTE) est gé
 L’architecture de la mission AGTE a évolué en 2014 : deux nouvelles unités opérationnelles (UO) ont été créées dans le cadre de l’expérimentation des métropoles du Grand Paris et de Marseille Provence sur le programme 307 - AT. Sur ce même programme, les UO du budget opérationnel de programme (BOP) relatif au programme national d’équipement ont été régionalisées, passant de 95 à 32.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 <!-- tableau id=p008-t223 pages=8 -->
 - **Titre** : I  -  Les dépenses de l’exercice et la gestion des crédits
@@ -187,7 +181,6 @@ L’architecture de la mission AGTE a évolué en 2014 : deux nouvelles unités 
 La mission AGTE a été dotée en loi de finances initiales de 2,84 Md€ d’autorisations d’engagement (AE) et de 2,74 Md€ de crédits de paiement (CP). Finalement, 3,08 Md€ d’AE et 2,79 Md€ de CP ont été ouverts. Le montant des crédits consommés est légèrement supérieur à celui des crédits ouverts en LFI pour les autorisations d’engagements : 2,88 Md€ soit 1,39 %. En revanche, contrairement à l’exercice précédent, le montant des crédits de paiement consommés (2,71 Md€) est inférieur à celui des crédits ouverts en LFI (- 0,92 %).
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT9 -->
 
 <!-- tableau id=p009-t203 pages=9 -->
 - **Titre** : Mission AGTE – Aperçu général de la consommation des autorisations d’engagement
@@ -235,7 +228,6 @@ Le montant des crédits non consommés en fin d’exercice 2014 est supérieur �
 Pour le programme 216 - CPPI, la quasi-intégralité des AE non consommées (70M€) correspond à des AE bloquées par le contrôleur budgétaire et comptable ministériel. En effet, ces AE initialement prévues pour le projet immobilier Garance (regroupement de services du ministère de l’intérieur sur un site unique dans le XXème arrondissement de Paris) n’étaient plus nécessaires en raison de la baisse des taux d’intérêt et de la maximisation de l’apport initial à partir des ressources du compte d’affectation spéciale « Immobilier ». L’excédent doit être annulé en loi de règlement.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 Pour le programme 307 - AT, les crédits non consommés résultent principalement d’autorisations d’engagement affectées non engagées (cf. infra), de rattachements tardifs de crédits par fonds de concours et attributions de produits.
 
@@ -265,7 +257,6 @@ Ces variations s’expliquent :
 -pour le titre 6 du programme 307 - AT par la diminution du montant de la redevance pour service rendu versée à l’ANTS ainsi que le versement de 2,5 M€ pour la préfiguration des métropoles du Grand Paris et d’Aix-Marseille ;
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT11 -->
 
 -pour le titre 6 du programme 216 - CPPI, par la poursuite de la diminution des transferts aux collectivités locales, consécutifs aux contentieux sur les régies de recettes (8,6 M€ en 2012, 0,4 M€ en 2013, environ 0,15 M€ en 2014) ;
 
@@ -286,7 +277,6 @@ Les mesures catégorielles avaient été arrêtées à 8 M€ sur le programme 3
 La prévision des dépenses liées aux opérations électorales est particulièrement complexe dans la mesure où n’est pas connu à l’avance le nombre de candidats ou de listes. Néanmoins, cette prévision est perfectible : ainsi est-ce le cas de la prévision des dépenses de mise sous 1 Ce schéma a été porté en gestion à -98 ETP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 pli des bulletins de vote qui ne tenait pas compte des électeurs concernés par la mise sous pli au second tour des scrutins. Les dépenses, de 14,8 M€, ont été près de 50 % supérieures à celles budgétées (10M€).
 
@@ -311,7 +301,6 @@ Pour le CBCM, la programmation initiale du programme 216 - CPPI ne respectait pa
 S’agissant du programme 232 - VPCA, le CBCM a constaté que la programmation était supérieure de 32,4 M€ aux crédits disponibles, ce besoin complémentaire étant couvert par un mouvement de fongibilité asymétrique de 5 M€, des reports d’environ 12 M€ en AE et en CP, pour lesquels aucune décision n’avait alors été prise, ainsi qu’un dégel quasi-total de la réserve de précaution pour 15,4 M€ en AE et 15,7M€ en CP. Le CBCM précisait toutefois que la programmation pourrait être réactualisée en cours d’exercice, notamment une fois connu le nombre de candidats aux élections municipales et européennes.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT13 -->
 
 c) La programmation des dépenses de contentieux
 
@@ -342,7 +331,6 @@ Pour autant, la baisse de 15 % de la consommation des crédits de contentieux se
 La diminution des dépenses est d’ailleurs imputée par le ministère :
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 -à la régionalisation des centres de service partagé qui a conduit à un rallongement des délais de paiement ;
 
@@ -361,7 +349,6 @@ Compte-tenu des amendements votés à l’occasion de l’examen du PLF 2015, la
 [^2]: 2 François Langlois et Chloé Mirau « Rapport sur l’évolution et la maîtrise des dépenses de contentieux du ministère de l’intérieur », 2013
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT15 -->
 
 <!-- tableau id=p015-t191 pages=15 -->
 - **Titre** : Ventilation des dépenses de contentieux en 2014 et 2015
@@ -390,7 +377,6 @@ Il sera structuré autour d’enquêtes par thématique contentieuse, dont une, 
 -l’expérimentation de plusieurs dispositifs : la mise en œuvre, dans certaines préfectures où est sis un centre de rétention, de pôles juridiques chargés de représenter l’État dans les contentieux administratifs et judiciaires ; le déploiement dans certains secrétariats généraux pour l’administration du ministère de l’intérieur (SGAMI) d’un guide de bonnes pratiques pour la mise en œuvre de la protection fonctionnelle ; la gestion des crédits de contentieux par les préfectures de région des Pays de Loire et de Provence-Alpes-Côte d’Azur.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 d) Les mises à disposition du Conseil supérieur de l’audiovisuel
 
@@ -409,7 +395,6 @@ Le ministère indique qu’une mesure de surgel a été appliquée au programme 
 Le programme 307 – AT n’a pas bénéficié de dégel. Les crédits mis en réserve ont notamment été annulés : 3 Dont la liste est précisée à l’article 8 du décret n°2011-732 du 24 juin 2011. 4 A ces mises à disposition permanentes peuvent s’ajouter des mises à disposition, « en tant que de besoin ». Elles sont limitées à une par comité. 5 Tamponnés n°30, 33 et 34
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT17 -->
 
 -par le décret du 8 août 2014 portant répartition des crédits ouverts et annulés par la loi de finances rectificative du même jour à hauteur de 6,5 M€ hors titre 2 et 5,3 M€ de titre 2 ;
 
@@ -430,7 +415,6 @@ Contrairement aux exercices précédents, il n’a pas été procédé à l’ou
 Par ailleurs, les lois de finances rectificative des  8 août et 29 décembre 2014 ainsi que les décrets pris pour leur application mentionnés supra ont respectivement entraîné l’annulation de 13,35 M€ d’AE et de CP (dont 6,7 M€ de titre 2) et de 17,3 M€ d’AE et de 18,7 M€ de CP (dont 6,6 M€ de titre 2). Le décret du 29 décembre a en outre procédé à l’ouverture de 104,3 M€ d’AE sur le programme 216 - CPPI en vue du financement du projet immobilier Garance6 ainsi qu’à celle de 15 000€ de CP au titre des crédits de la réserve parlementaire sur le programme 232 - VPCA.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 3 - L’usage encore limité de la globalisation et de la fongibilité
 
@@ -455,7 +439,6 @@ Outre leur proximité avec la date de fin de gestion, ces mouvements, qui repré
 [^6]: 6 Par ailleurs, 18,1 M€ d’AE avait été ouverts par le décret n°2014-553 du 28 mai pour ce projet.
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT19 -->
 
 2014 signée par le secrétaire d’Etat chargé du budget7. Celle-ci interdisait les mouvements, sauf ajustements de crédits de personnel, décrets d’avance et décrets pris sur la dotation pour dépenses accidentelles et imprévisibles.
 
@@ -474,7 +457,6 @@ Tout d’abord, les remboursements des mises à disposition d’agents du minist
 Enfin, il ne correspond en outre pas à la réalité des dépenses car il se fonde sur un coût forfaitaire de 60 000€ pour un agent de catégorie A et 45 000€ pour un agent de catégorie B. Les crédits transférés au programme 307 - AT sont supérieurs au coût réel des délégués du préfet supporté par le programme, estimé par le ministère à 5,1 M€ en 2014. En 7 Circulaire-1BE-14-3387 du 1er octobre 2014 relative aux dates limites de fin de gestion applicables à l’exercice 2014. 8 Ces transferts étaient auparavant réalisés depuis le programme 124 – Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 effet, le programme 307 - AT bénéficie de l’intégralité du remboursement des frais engagés par le ministère, alors que sur les 6,6 M€ de dépenses, 1,5 M€ sont à la charge des programmes 152 - Gendarmerie nationale et 176 - Police nationale.
 
@@ -489,7 +471,6 @@ Conformément aux arbitrages rendus en réunion interministérielle les 21 févr
 [^9]: 9 Cette contribution a été décidée lors de la réunion interministérielle du 16 novembre 2011. Elle est fixée à 1M€ sur cinq ans soit 200 000€ par an jusqu’en 2016 pour le ministère de l’intérieur. 10 Via un mécanisme de surgel sur le programme 134 - Développement des entreprises et du tourisme et de dégel sur le programme 307 - AT. 11 Depuis 2014, c’est le programme 155 - Conception, gestion et évaluation des politiques de l'emploi et du travail qui porte cette politique
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT21 -->
 
 Surtout, les mouvements de transferts de crédits sont intervenus très tardivement : le 9 décembre pour celui de 216 000€ et le 11 décembre, soit postérieurement à la date de fin de gestion, pour celui de 192 000€.
 
@@ -510,7 +491,6 @@ a) Les dépenses payées par anticipation
 Seul le programme 216 - CPPI a payé des dépenses par anticipation. Il s’agit d’une avance sur la subvention versée à l’association pour l’aide au handicap du ministère de l’intérieur. Cette 12 Décision n° 372803 des 9ème et 10ème sous-sections réunies 13 Ces dernières affaires sont actuellement pendantes devant le Conseil d’État dernière a reçu en 2013 une somme de 145 000 euros au titre de 2014 et en fin d’exercice 2014 une somme de 290 000 euros au titre de 2015.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 Le contrôleur budgétaire et comptable a en revanche refusé de viser une demande de versement par anticipation de 900 000 euros à la Fondation Jean Moulin par le programme 216 - CPPI. Le CBCM a toutefois autorisé par anticipation le dépassement par le programme à hauteur de 900 000 euros du plafond de 25 % de consommation des AE et des CP du BOP Action sociale, dans l’attente de son avis sur le BOP.
 
@@ -533,7 +513,6 @@ Les reports de charges et de dépenses de 2014 et 2015 concernent l’ensemble d
 [^14]: 14 2,9 M€ pour la mise en œuvre d’une plate-forme informatique et 195 000€ pour l’équipement des communes et des consulats. Par ailleurs, 1,55 M€ de crédits, déjà reportés en 2012 et 2013, n’ont pu être consommés. Ils doivent permettre l’équipement des communes et consulats en matériel informatique pour la mise en œuvre du référendum d’initiative populaire.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT23 -->
 
 Pour le programme 232 - VPCA, le ministère estime les reports de charges et de dépenses à 22,2 M€ : 16,7 M€ de remboursements forfaitaires des dépenses de campagne pour les élections municipales, 2,9 M€ de dépenses liées au référendum d’initiative populaire, 2,1 M€ au titre des élections sénatoriales et 0,5 M€ de frais d’organisation d’élections partielles. A ces reports s’ajoutent les impayés indiqués par le ministère. Ceux-ci portent sur 21,5 M€ dont 1,5 M€ de frais d’acheminement de la propagande électorale, 19,7 M€ de remboursements forfaitaires des candidats aux élections municipales après réception des décisions de la Commission nationale des comptes de campagne et des financements politiques et 0,3 M€ de dépenses informatiques.
 
@@ -546,7 +525,6 @@ En LFI 2014, le montant des crédits de paiement ouverts hors contribution au CA
 L’exécution 2014 dans le budget triennal 2013-2015 n’appelle pas de remarque particulière.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 ### II - Les grandes composantes de la dépense
 
@@ -576,7 +554,6 @@ Le schéma d’emplois de la mission AGTE prévoyait initialement 6 079 sorties 
 Outre le fait que les entrées comme les sorties ont été bien plus nombreuses que prévues (10 819 sorties 10 195 entrées), le schéma d’emplois n’a pas été respecté au niveau de la mission AGTE. En effet, si les programmes 216 - CPPI et 232 - VPCA ont bien respecté leur schéma d’emplois (respectivement -98 ETP et +2 ETP), ce n’est pas le cas du programme 307 - AT, auquel il était demandé la contribution la plus importante. Ce dernier a réalisé un schéma d’emplois de -529 ETP, en-deçà des 550 prévus.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT25 -->
 
 Le programme a recouru de manière plus importante que prévu aux contrats infra-annuels. Selon les chiffres du ministère, les crédits de titre 2 consommés au moyen de ces contrats s’élèvent à 29,3 M€ contre une prévision initiale de 22,8 M€, soit près de 30 % de plus.
 
@@ -605,7 +582,6 @@ Si le programme 307 - AT a respecté le plafond de masse salariale, les document
 [^15]: 15 A la suite de la publication du décret du 16 mai 2014 pris en application de la loi du 12 mars 2012 relative à l'accès à l'emploi titulaire et à l'amélioration des conditions d'emploi des agents contractuels dans la fonction publique, à la lutte contre les discriminations et portant diverses dispositions relatives à la fonction publique
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Quatre préfets ou sous-préfets « hors cadre » étaient identifiés comme en instance d’affectation par le ministère. Trois d’entre eux étaient déjà dans cette situation l’an passé.
 
@@ -633,7 +609,6 @@ Par ailleurs, le mouvement d’externalisation des fonctions supports s’est po
 Les dépenses d’intervention du programme sont très majoritairement portées par le programme 232 - VPCA (83,1 M€ sur
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT27 -->
 
 105,8 M€). Celles-ci se composent notamment l’aide publique aux partis politiques (63,1 M€) et les frais d’assemblée électorale (18,1 M€) ainsi que les subventions versés aux consistoires israélites en Alsace et en Moselle dans le cadre du régime concordataire (1,3 M€).
 
@@ -648,7 +623,6 @@ Les dépenses d’intervention portées par le programme 216 - CPPI sont quant �
 [^16]: 16 Le programme a versé 0,1 M€ au lieu des 0,01 M€ dus. Il a récupéré le remboursement de la quote-part de chacun des autres programmes contributeurs. Les sommes reçues ont été imputées sur le titre 3 par rétablissement de crédits.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 <!-- tableau id=p028-t191 pages=28 -->
 - **Titre** : Dépenses d’intervention
@@ -683,7 +657,6 @@ Les dépenses d’investissement sur la mission AGTE concernent principalement l
 La majorité des dépenses d’investissement de la mission sont portées par le programme 307 - AT (38,9 M€ d’AE et 32,4 M€ de CP). Il s’agit principalement de dépenses pour l’immobilier des préfectures, qui représentent 88 % des crédits. Le ministère précise d’ailleurs que « le parc immobiliser des préfectures connaît un sous-entretien chronique dû à la contrainte budgétaire du programme. Les préfectures réalisent des opérations urgentes de conservation […] dans l’attente de la réalisation des opérations programmées ». Comme vu supra, le ministère précise en outre que suite à un surgel, les crédits immobiliers ont été réduits de 3,5 M€ en gestion.
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT29 -->
 
 Parmi les principales opérations conduites en 2014, peuvent être citées la restauration de la résidence préfectorale en Martinique (2,8 M€ dont 1,1 M€ exécuté en 2014), le relogement des services administratifs de la sous-préfecture de Libourne (1,5 M€ dont 1,2 M€ exécuté en 2014) et le réaménagement du hall d’accueil de la préfecture de Versailles (2,8 M€ dont 2,3 M€ exécutés en 2014).
 
@@ -700,7 +673,6 @@ Sur les 5,6 M€ d’AE et 11,1M€ de CP de dépenses d’investissement porté
 Les investissements portés par le programme 232 - VPCA (0,8 M€ d’AE et 0,4 CP) sont consacrés à la poursuite du développement du répertoire national des associations, aux travaux d’entretien et de mise en sécurité réalisés sur les bâtiments cultuels de l’État en Alsace et en Moselle. Ils continuent par ailleurs de financer le renouvellement des serveurs de l’application ELECTIONS ainsi que le développement de la plateforme internet de recueil des soutiens dans le cadre du référendum d’initiative partagée.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 #### E - Les opérateurs
 
@@ -715,7 +687,6 @@ Depuis plusieurs années, l’ANTS et le programme 307 connaissent des flux fina
 [^17]: 17 Chiffres issus de la décision modificative n°2. D’après les informations fournies par l’opérateur, le total des recettes affectées s’est élevé en exécution à 184 M€ dont 26 M€ de redevance d’acheminement du système d’immatriculation pour les véhicules. 18 La fiscalité affectée, Conseil des prélèvements obligatoires, 2013, p. 158, 164-165 et annexe 2.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT31 -->
 
 <!-- tableau id=p031-t203 pages=31 -->
 - **Titre** : Flux de financement croisés entre l’ANTS et le programme 307 - AT
@@ -740,7 +711,6 @@ La situation financière de l’opérateur, qui ne résulte pas de la seule haus
 -le fonds de roulement, qui atteignait 115,3 M€ en 2011, était redescendu en 2013 à 63,2 M€. Il a atteint en 2014 8,4 M€, soit une baisse de 93% en trois ans. Les prévisions 2015 de l’opérateur font état d’un fonds de roulement en diminution de 50 % par rapport à 2014 ;
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 -les prévisions de recettes peinent à se réaliser sur certains projets : le projet de plateforme COMEDEC devait générer 3,5 M€ de recettes sur 2013 et 2014 pour 1,5 M€ de dépenses. Aucune recette n’a néanmoins été générée et les dépenses ont atteint près de 4 M€. Par ailleurs, la carte « agents » du ministère de la défense devait rapporter 3,1 M€ et 2,9 M€ en 2013 et 2014 pour des recettes finales de 0,3 M€ et 0,4 M€. Il semblerait que la réalisation de celle-ci ait été finalement confiée à l’Imprimerie nationale.
 
@@ -759,7 +729,6 @@ Le montant de la subvention et l’absence de gel sera reconduite en 2015. Il s�
 Conformément à un courrier du ministre du budget du 15 décembre 2013, une réflexion devait être conduite sur le niveau et l’assiette de la contribution instaurée en 2011 sur les activités de sécurité privée20. Il semble que cette mission n’ait pas été menée. Le ministère indique en revanche qu’une réflexion est en cours au sein du CNAPS sur la création d’un fonds social de modernisation de la profession. Le CNAPS souhaite que ce fonds soit alimenté par la différence entre le 19 A l’exception des crédits destinés au financement des partis politiques qui sont, de droit, exemptés de gel. 20 Article 1609 quintricies du code général des impôts.
 
 <!-- p. 33 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT33 -->
 
 montant de taxe collecté par l’État sur les entreprises privées de sécurité et la redevance pour service versée par ce dernier au CNAPS. Ce point n’a toutefois fait l’objet d’aucun accord formel du ministère de l’intérieur à ce stade
 
@@ -782,7 +751,6 @@ Le plafond d’emplois du CNAPS avait augmenté de 20 ETP en 2013, passant de 19
 En effet, l’article 17 de la LOLF dispose que les attributions de produits sont des recettes tirées de la rémunération de prestations régulièrement fournies par un service de l’État. Or la Cour estimait que le montant du droit d’inscription défini par l’arrêté ministériel du 8 septembre 2009 (19 € pour chacune des quatre unités de valeur de l’examen de taxi) était déconnecté du montant du service rendu et que, dès lors, ce droit ne correspondait pas à la définition juridique d’une redevance21 mais devait être considéré comme une imposition de toute nature. La Cour en concluait que le produit de cette inscription ne pouvait être affecté qu’au budget général ou, par une exception prévue en loi de finances, à un budget annexe ou un compte spécial.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Dans leurs réponses à la communication du Procureur général, le ministère du budget comme celui de l’intérieur ont indiqué qu’ils considéraient que le montant perçu était la contrepartie de l’obligation pour chaque préfet et pour le préfet de police d’organiser, au moins une fois par an, une session d’examen du certificat de capacité professionnelle de conducteur de taxi telle que prescrite par le décret du 17 août 199522.
 
@@ -797,7 +765,6 @@ Les dispositions de l’article 42 de la loi du 11 janvier 1984 portant disposit
 [^21]: 21 CE, Ass., 21 novembre 1958, Syndicat national des transporteurs aériens : « toute redevance demandée à des usagers en vue de couvrir les charges d'un service public déterminé ou les frais d'établissement et d'entretien d'un ouvrage public, et qui trouve sa contrepartie directe dans les prestations fournies par le service ou dans l'utilisation de l'ouvrage ». 22 Décret n° 95-935 portant application de la loi n° 95-66 du 20 janvier 1995 relative à l’activité de conducteur et à la profession d’exploitant de taxi.
 
 <!-- p. 35 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT35 -->
 
 En contradiction avec ces dispositions et avec la recommandation formulée une nouvelle fois par la Cour en 2013, le ministère a continué à pratiquer des mises à disposition gratuites auprès de structures qui ne relèvent pas des dérogations au principe du remboursement24. Il convient de mettre fin à ces situations irrégulières.
 
@@ -814,7 +781,6 @@ Le programme 216 - CPPI bénéficie d’une attribution de produits dont le but 
 [^23]: 23 1° Lorsqu'elle est prononcée auprès d'une administration de l'Etat ou auprès d'un de ses établissements publics administratifs ; 2° Lorsque le fonctionnaire est mis à disposition d'une organisation internationale intergouvernementale ou d'un Etat étranger 3°Lorsque le fonctionnaire est mis à disposition d'une collectivité territoriale ou de l'un de ses établissements publics ou d'un établissement mentionné à l'article 2 de la loi n° 86-33 du 9 janvier 1986 précitée. Toutefois, cette dérogation ne peut durer plus d'un an et ne peut porter que sur la moitié au plus de la dépense de personnel afférente. 24 Quatre agents sont concernés par ces mises à disposition gratuites : un auprès de l’association du corps préfectoral et des hauts fonctionnaires du ministère de l’intérieur, un auprès de l’association nationale d’action sociale des personnels de la police nationale et du ministère de l’intérieur, un auprès de l’association des maires de France et un auprès du cabinet du Président de la République.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 L’article 17 de la LOLF dispose notamment que les règles relatives aux fonds de concours sont applicables aux attributions de produits. Le même article dispose, par ailleurs, que les fonds de concours sont constitués « par des fonds à caractère non fiscal versés par des personnes morales ou physiques ».
 
@@ -833,7 +799,6 @@ L’an dernier, les documents communiqués par le ministère n’ont pas permis 
 Le contrôleur budgétaire a par ailleurs attiré l’attention sur l’hétérogénéité croissante de qualification des agents relevant du « cercle 2 » et a appelé le ministère à une meilleure définition des critères de ce dernier.
 
 <!-- p. 37 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT37 -->
 
 #### B - La démarche de performance
 
@@ -858,7 +823,6 @@ o la part du coût de la propagande (s’agissant du coût des élections munici
 o la part du coût de la propagande (s’agissant du coût des élections sénatoriales).
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 b) Des observations qui restent valables mais des progrès dans la
 
@@ -889,7 +853,6 @@ programme 216 - CPPI, qui portent davantage sur les missions du ministère, en g
 − de l’absence de représentativité des indicateurs de mission, qui ne concernent que le programme 307 - AT (niveau de préparation aux crises et délais moyens de délivrance des titres).
 
 <!-- p. 39 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT39 -->
 
 La Cour relève néanmoins que :
 
@@ -910,7 +873,6 @@ Parmi les données disponibles, certains indicateurs sont au-delà ou conformes 
 En revanche, d’autres s’écartent sensiblement des objectifs, y compris des valeurs-cibles 2014 actualisées dans le PAP 2015.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 Le coût par électeur de l’organisation des élections municipales est ainsi supérieur de 8% à la prévision, ce que le ministère explique par des remboursements de dépenses de campagne supérieurs aux estimations mais aussi par le recrutement, non prévu, de personnels extérieurs aux préfectures pour la phase de réception des candidatures.
 
@@ -931,7 +893,6 @@ Le contrôle de gestion a été renforcé en 2014 avec la mise en place d’un t
 [^25]: 25 Mission d’appui à la performance pour le programme 216 - CPPI et bureau de la performance et des moyens de l’administration territoriale pour le programme 307 - AT
 
 <!-- p. 41 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT41 -->
 
 Pour autant, les liens entre la budgétisation et les performances n’existe pas réellement. Le ministère indique, par exemple, que l’outil de budgétisation des dépenses de personnel proposé par la direction du budget ne permet pas la prise en compte des résultats des indicateurs de performances. De manière plus claire, il précise que la performance n’est pas un levier pour la budgétisation du programme 216 - CPPI « dans la mesure où les résultats concernent des objectifs transversaux dont le périmètre dépasse le seul programme 216-CPPI ». Ceci pose donc la question de la pertinence des indicateurs du programme.
 
@@ -950,7 +911,6 @@ Les restes à payer26 s’établissent en fin d’année 2014 à 791,2 M€. Ils
 [^26]: 26 Il s’agit de dépenses engagées (AE consommées) mais non encore payées
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 Les restes à payer du programme 232 - VPCA s’établissent à 5,9 M€ dont 3,3 M€ au titre du bail signé en 2011 par la Commission nationale des comptes de campagnes et des financements politiques.
 
@@ -978,7 +938,6 @@ L’article 158 du décret du 7 novembre 2012 relatif à la gestion budgétaire 
 Au regard des critères fixés par ce décret et à la suite de l’abandon de l’opération immobilière Rennes / Courrouze, les demandes de report devraient s’établir d’après le ministère à 11,7 M€ pour le programme 307 - AT.
 
 <!-- p. 43 -->
-<!-- entete-page: MISSION ADMINISTRATION GENERALE ET TERRITORIALE DE L’ETAT43 -->
 
 ##### 3 - Le degré de rigidité des dépenses de la mission
 
@@ -1003,7 +962,6 @@ La Cour avait formulé au titre de la gestion 2013 quatre recommandations :
 La Cour constate qu’il n’a pas été recouru en gestion à un décret d’avance pour ouvrir des crédits permettant de couvrir les dépenses de contentieux. Des mesures de rationalisation des dépenses de contentieux ont été engagées mais le dispositif n’est pas encore pleinement opérationnel puisque les premiers effets sont attendus en 2015. Par ailleurs, la sincérité de la programmation reste largement perfectible.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 S’agissant de la performance, si des progrès ont été faits notamment par la modification de certains indicateurs, les indicateurs actuels ne permettent toujours pas de disposer avec certitude d’informations fiables et les responsables de programme n’ont toujours pas de capacité d’action sur ceux-ci.
 

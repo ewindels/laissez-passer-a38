@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2014
 
@@ -90,7 +89,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Anciens combattants, mémoire et liens avec la nation
 
@@ -104,7 +102,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ## PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE
 
@@ -161,7 +158,6 @@ mondiale », qui relève du Premier ministre et qui rassemble trois dispositifs 
 (1) Ce montant correspond aux autorisations de crédits pour 2014 qui figurent dans le rapport préparatoire au débat d'orientation des finances publiques.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE Mission Anciens combattants, mémoire et liens avec la nation 9 -->
 
 L’action du Gouvernement s’inscrit dans une démarche visant à concilier au mieux la préservation des droits des anciens combattants et la participation à l’effort collectif de redressement des finances publiques. Ainsi, conformément aux engagements pris par le ministre délégué, les droits des anciens combattants sont élargis à travers l’octroi, à compter du 1er janvier 2014, de la carte du combattant dite « à cheval » pour les militaires ayant servi en Afrique du Nord pendant quatre mois dès lors que la date de leur premier jour de service est antérieure au 2 juillet 1962, et la modification, dès 2013, du décret du 18 janvier 1973 qui détermine le régime spécial dont bénéficient les prisonniers des camps soviétiques de la seconde guerre mondiale. Parallèlement, le ministère a procédé à une révision du taux de majoration spécifique des rentes mutualistes, dans un souci de participation de tous au nécessaire rétablissement des comptes publics. Par ailleurs, le caractère exceptionnel de la séquence mémorielle de l’année 2014, marquée par le centenaire de la Première Guerre mondiale et le soixante-dixième anniversaire de la Résistance intérieure, de la Libération du territoire national et de la victoire contre le nazisme, nécessite un effort supplémentaire de l’Etat comme ainsi qu’en atteste la hausse de 6 M€ dont bénéficie la politique de mémoire par rapport à ce que prévoyait la loi de programmation des finances publiques. La politique de mémoire bénéficiera donc d’un budget de 23,2 M€. S’agissant des dépenses d’intervention, elles enregistrent une augmentation qui s’explique principalement par l’adossement des actions en faveur des harkis et des rapatriés à l’Office national des anciens combattants et victimes de guerre (ONAC-VG) et par la hausse des crédits dédiés à l’action sociale de cet opérateur (+1,3 M€ par rapport à 2013). Le ministère de la défense s’engage en outre à mieux prendre en charge les prothèses de nouvelle génération afin de faciliter la réinsertion des personnels militaires blessés. En revanche, les crédits relatifs à la dette viagère diminuent en raison de la baisse du nombre de bénéficiaires de la retraite du combattant et des pensions militaires d’invalidité. Quant aux dispositifs d’indemnisation des victimes de la Seconde Guerre mondiale portés par le programme 158, ils se poursuivent, en 2014, à dispositif réglementaire constant et sans forclusion.
 
@@ -170,7 +166,6 @@ L’action du Gouvernement s’inscrit dans une démarche visant à concilier au
 La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit ses efforts de modernisation, de rationalisation et d’optimisation de ses actions et de ses structures. Conformément aux décisions prises dans le cadre du troisième comité interministériel de la modernisation de l’action publique (CIMAP), plusieurs acteurs de la mission incarnent cette réforme. L’ONAC-VG s’engage ainsi à simplifier le parcours de ses ressortissants et à raccourcir les délais de traitement des dossiers. Il devient par ailleurs le guichet unique pour les rapatriés et les harkis. Une mise en cohérence de ses actions, qui sera formalisée dans le prochain contrat d’objectifs et de performance, à compter de 2014, est également recherchée. La direction du service national (DSN), qui a déjà mis en œuvre une réorganisation administrative et territoriale, continue à participer à la MAP en promouvant par exemple la dématérialisation de ses échanges ainsi que le recensement citoyen en ligne. En application des recommandations du Livre blanc sur la défense et la sécurité nationale, des améliorations seront également apportées à la Journée « Défense et Citoyenneté » (JDC) afin de recentrer son contenu sur sa vocation première de sensibilisation à l’esprit de défense. Enfin, toujours dans le cadre de la MAP, l’éducation de défense fait l’objet d’un renforcement des synergies entre les quatre ministères concernés (la Défense, l’Education nationale, l’Enseignement supérieur et la recherche et l’Agriculture) qui procèdent actuellement à une révision de leurs protocoles.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Anciens combattants, mémoire et liens avec la nation Mission PRÉSENTATION DE LA PROGRAMMATION PLURIANNUELLE PLF 2014 -->
 
 ### INDICATEURS LES PLUS REPRÉSENTATIFS DE LA MISSION
 
@@ -196,7 +191,6 @@ La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2014 Anciens combattants, mémoire et liens avec la nation RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -220,7 +214,6 @@ La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit 
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Anciens combattants, mémoire et liens avec la nation Mission RÉCAPITULATION DES CRÉDITS PLF 2014 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -254,7 +247,6 @@ La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 167 -->
 
 # Liens entre la Nation et son armée
 
@@ -273,7 +265,6 @@ La mission « Anciens combattants, mémoire et liens avec la Nation » poursuit 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Liens entre la Nation et son armée Programme n° 167 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -296,7 +287,6 @@ Point d’orgue du parcours de citoyenneté instauré par la loi du 28 octobre 1
 - en mettant en ligne des données relatives à la JDC.
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2014 PROJET ANNUEL DE PERFORMANCES Programme n° 167 Liens entre la Nation et son armée 15 -->
 
 ### Une politique de mémoire répondant aux enjeux du XXIe siècle
 
@@ -317,7 +307,6 @@ Les crédits dédiés à la politique de mémoire bénéficient d’une augmenta
 [^1]: 1 Ministère de l’éducation nationale, ministère de la défense, ministère de l’enseignement supérieur et de la recherche et ministère de l’agriculture de l’agro-alimentaire et de la forêt.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Liens entre la Nation et son armée Programme n° 167 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -345,7 +334,6 @@ Précisions méthodologiques
 Les deux indicateurs sont calculés à partir d’extractions de données issues d’une application informatique MOPATE et intégrées dans la base de données de la direction du service national (DSN). Ces données correspondent aux réponses des jeunes au questionnaire d’évaluation JDC. Indicateur PLF2013 conservé au PLF2014 Indicateur 1.1.1 « Qualité de la prestation offerte par la DSN et par les armées » Cet indicateur permet de mesurer la satisfaction de l'usager à l'issue de sa journée « Défense et Citoyenneté ». Ce taux peut être calculé pour chaque site, pour une période donnée. Source des données : extraction issue de l’enregistrement des réponses des jeunes Françaises et Français aux questionnaires de satisfaction directement sur le système informatique via MOPATE au terme de la journée. Données agrégées dans la base de données de la DSN. Explications sur la construction de l’indicateur : à la question : « Dans l’ensemble, je suis satisfait(e) de cette journée »,  le numérateur de l'indicateur ne prend en compte que les réponses « satisfait » ou « très satisfait ». Indicateur 1.1.2 « Impact de la JDC sur l'image de la défense et des armées » L'indicateur « Impact de la JDC sur l'image de la défense et des armées » évalue l'appréciation portée par les jeunes sur l'image de la défense et des armées au terme de la journée (questionnaire MOPATE). Ce taux peut être calculé pour chaque site, pour une période donnée. Source des données : extraction issue de l’enregistrement des réponses des jeunes Françaises et Français aux questionnaires de satisfaction directement sur le système informatique via MOPATE au terme de la JDC. Données agrégées dans la base de données de la DSN. Explications sur la construction de l’indicateur : rapport entre le nombre de jeunes dont la perception de l’image de la défense et des armées a évolué en bien à l’issue de la journée et le nombre de réponses à la question « impact », exprimé en pourcentage. Le numérateur ne prend en compte que les réponses « D’accord » ou « Plutôt d’accord » à la question : « La JDC m’a donné une meilleure image de la défense et des armées ». Le dénominateur prend en compte le nombre de réponses enregistrées dans MOPATE pour cette question.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2014 OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 167 Liens entre la Nation et son armée 17 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -378,7 +366,6 @@ Les modalités de calcul du coût moyen par participant sont modifiées au PAP 2
 Les efforts réalisés en 2012 (diminution de la masse salariale dans le cadre du projet de réforme de la DSN, recentrage sur la mission JDC, rationalisation des sites et maîtrise des dépenses de fonctionnement) ont permis de compenser les hausses de coût. Les prévisions actualisées tiennent compte des évolutions des coûts des prestations et anticipent la hausse substantielle des dépenses d'alimentation dues à la généralisation de l'externalisation des prestations alimentaires dans les établissements accueillant la JDC (nouveau statut des cercles et mess des armées). Les leviers d’action et facteurs clés de succès nécessaires à l’obtention de ces résultats sont identiques à ceux de l’indicateur précédent.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -405,7 +392,6 @@ Les efforts réalisés en 2012 (diminution de la masse salariale dans le cadre d
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 167 Liens entre la Nation et son armée 19 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -430,7 +416,6 @@ Les efforts réalisés en 2012 (diminution de la masse salariale dans le cadre d
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Liens entre la Nation et son armée Programme n° 167 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p020-t237 pages=20 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -453,7 +438,6 @@ Les efforts réalisés en 2012 (diminution de la masse salariale dans le cadre d
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -468,7 +452,6 @@ Les efforts réalisés en 2012 (diminution de la masse salariale dans le cadre d
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ÉCHÉANCIERS DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PERIMÈTRE HORS T2
 
@@ -516,7 +499,6 @@ Le montant des crédits demandés pour 2014 dans ce tableau exclut les dépenses
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 23 -->
 
 <!-- tableau id=p023-t149 pages=23 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS
@@ -546,7 +528,6 @@ Le programme 167 "Liens entre la nation et son armée" représente 0,5 % du plaf
 - des mesures nouvelles de réductions d'emplois du programme 167 de -36,5 ETPT.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p024-t148 pages=24 -->
 - **Titre** : FLUX DE SORTIES ET D’ENTREES
@@ -591,7 +572,6 @@ Le programme 167 "Liens entre la nation et son armée" représente 0,5 % du plaf
 (3) Pour le personnel militaire, il convient de comptabiliser les départs en retraite à jouissance immédiate. La réorganisation de la direction du service national (DSN), décidée dans le cadre de la réforme du ministère de la défense, qui s'achève en 2013, se traduit par un ralentissement des prévisions de sorties du personnel civil et militaire, s'agissant principalement des sorties définitives. Les prévisions sur les "autres sorties" (départs hors du périmètre ministériel et vers des positions autres que l’activité, par nature difficilement quantifiables) sont maintenues conformément à celles du PAP 2013. Le volume des départs à la retraite correspond au nombre de départ d'agents sans considération de temps partiel.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 25 -->
 
 <!-- tableau id=p025-t139 pages=25 -->
 - **Titre** : 2 - Prévisions d’entrées en 2014
@@ -637,7 +617,6 @@ Le programme 167 "Liens entre la nation et son armée" représente 0,5 % du plaf
 (3) Les coûts moyens concernant les volontaires sont non significatifs compte tenu des flux d’entrée et de sortie. Les coûts moyens hors pensions sont évalués à partir des coûts moyens 2012 revalorisés deux fois par le taux GVT positif 2012 constaté par catégorie d’emploi. La part « catégorie 22 – cotisations employeurs pensions » du coût moyen est revalorisée en fonction de l'évolution des taux de cotisations pensions employeur.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p026-t135 pages=26-27 -->
 - **Titre** : REFERENTIEL D’ACTIVITE
@@ -682,7 +661,6 @@ Le programme 167 "Liens entre la nation et son armée" représente 0,5 % du plaf
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 27 -->
 
 ### DEPENSES NON DIRECTEMENT LIEES AUX EFFECTIFS EN ACTIVITE
 
@@ -713,7 +691,6 @@ Pour le personnel militaire, les crédits destinés au financement d'un pécule 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les périmètres d'administration centrale (définis par le décret modifié n°2000-1178 du 4 décembre 2000) et des services à l'étranger (personnel permanent à l'étranger – attachés de défense et unités pré positionnées) ne correspondent au ministère de la défense à aucun budget opérationnel de programme (BOP), ni même à une action/sous action. Les effectifs ventilés ci dessus constituent une estimation du volume des effectifs (en équivalents temps plein) présents au 1er janvier 2014.
 
@@ -764,7 +741,6 @@ Les périmètres d'administration centrale (définis par le décret modifié n°
 Le gouvernement a engagé une négociation avec les organisations syndicales afin de rénover la grille des fonctionnaires de catégorie C et de revaloriser les bas salaires. Pour ces agents (fonctionnaires civils de catégorie C), les mesures bas salaires et la GIPA seront alors devenues sans objet, et les montants correspondant seront redéployés pour financer une partie du coût de la mesure.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 29 -->
 
 <!-- tableau id=p029-t135 pages=29 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -811,7 +787,6 @@ Les coûts budgétaires présentés ci-dessus indiquent le coût des agents entr
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p030-t135 pages=30 -->
 - **Titre** : MESURES CATÉGORIELLES
@@ -844,7 +819,6 @@ Les mesures catégorielles mises en œuvre seront susceptibles d’évoluer en g
 Au niveau ministériel, le GVT solde est évalué à 5 M€.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 31 -->
 
 <!-- tableau id=p031-t150 pages=31 -->
 - **Titre** : COTISATIONS SOCIALES ET CONTRIBUTIONS EMPLOYEURS POUR LES PENSIONS
@@ -890,14 +864,12 @@ La subvention d’équilibre au FSPOEIE est positionnée pour l’ensemble du mi
 La rubrique autres prestations sociales comprend les éléments suivants : Allocations handicapés des personnels civils et militaires, Allocations servies à la famille, Dispositif de cessation d’activité anticipé amiante et autres prestations des personnels civils et militaires.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION SOCIALE – HORS TITRE 2
 
 La prévision de dépenses de prestations interministérielles d'action sociale (crédits relevant de la catégorie 23) s'élève à 5,20 M€ en PLF 2014. Ces dépenses sont portées par le programme 212 « Soutien de la politique de la défense » et correspondent à l’allocation aux parents d'enfants handicapés âgés de moins de 20 ans (APEH) et à l’allocation spéciale pour jeunes adultes handicapés. Outre les crédits inscrits en titre 2 mentionnés supra, l’ensemble des autres crédits sont inscrits pour l'action sociale en titre 3 de la sous action 6 du programme 212 (91,77 M€ en AE et en CP). Le total des crédits consacrés à l'action sociale s'élève donc à 96,97 M€ en AE et en CP.
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 33 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -960,7 +932,6 @@ Totaux 42 055 281 5 445 581 400 000 1 475 411
 Les engagements non couverts par des paiements au 31/12/2013 correspondent au marché de secourisme ainsi qu’à des dépenses d’entretien de lieux de mémoire.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -996,7 +967,6 @@ Les montants hors titre 2 proposés en AE et CP dans le PLF 2014 reprennent ceux
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 35 -->
 
 ### OPÉRATION STRATÉGIQUE : JOURNÉE DÉFENSE ET CITOYENNETÉ
 
@@ -1051,7 +1021,6 @@ Les crédits consacrés à la préparation et à l’exploitation de la JDC regr
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 02 Politique de mémoire
 
@@ -1079,7 +1048,6 @@ La mémoire des conflits du XXe siècle structure la mémoire collective autour 
 L’année 2014 sera marquée par les commémorations du centenaire de la Première Guerre mondiale et du soixante-dixième anniversaire de la Résistance intérieure, de la Libération du territoire national et de la victoire contre le nazisme. Des manifestations de grande ampleur sont prévues pour rassembler la Nation, et tout particulièrement les jeunes générations, autour de la défense des valeurs pour lesquelles leurs aînés ont combattu. Elles revêtiront par ailleurs un aspect international particulièrement marqué, de très nombreux pays ayant participé aux combats sur le sol français. À cet effet, la politique de mémoire bénéficie d’une augmentation de 5,8 M€ par rapport au PLF 2013 pour s’établir à 23,2 M€, permettant de financer les cérémonies commémoratives, ainsi que les actions éducatives, culturelles et patrimoniales qui les accompagnent, mais également de contribuer à la mise en œuvre de projets emblématiques portés par des acteurs locaux.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 37 -->
 
 La présentation du PLF 2014 est marquée par ailleurs par une nouvelle nomenclature d'exécution, plus lisible, qui permet de distinguer les deux axes de la politique de mémoire, érigés en opérations stratégiques libellées "Mémoire" et "Sépultures de guerre et lieux de mémoire". ÉLÉMENTS DE LA DÉPENSE PAR NATURE
 
@@ -1129,7 +1097,6 @@ Les actions de mémoire recouvrent le financement des cérémonies, l'édition d
 - la journée nationale à la mémoire des victimes des crimes racistes et antisémites de l’État français et d’hommage aux « Justes » de France (16 juillet si c’est un dimanche, ou le dimanche suivant), par la loi du 10 juillet 2000 ;
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 - la journée nationale d'hommage aux harkis et autres membres des formations supplétives (le 25 septembre) par le décret du 31 mars 2003 ;
 
@@ -1150,7 +1117,6 @@ Le budget des subventions et transferts s'élève à 6,77 M€. Il permet de fin
 - le 14 juillet, avec la venue des délégations des pays ayant pris part au conflit, - la mobilisation, début août, - la commémoration de la première bataille de la Marne en septembre. Sont également inscrits à ce titre 2,1 M€ permettant d’apporter un soutien à d’autres acteurs publics ou privés (associations, fondations, collectivités territoriales, etc.) pour la réalisation de projets mémoriels de toute nature: cérémonies commémoratives et éducatives, représentations théâtrales, expositions, création ou rénovation d’espaces mémoriels. Des partenariats ont été établis avec les principales fondations qui, à terme, auront la charge de suppléer les nombreuses associations d'anciens combattants, résistants, internés ou déportés : Fondation de la France libre, Fondation de la Résistance, Fondation pour la mémoire de la Déportation, Fondation Charles de Gaulle, Fondation pour la mémoire de la Shoah, Fondation de Lattre, Fondation pour la mémoire de la guerre d'Algérie, Fondation Camp des Milles. Une enveloppe de 1 M€ a en outre été dégagée pour soutenir les projets locaux liés au soixante-dixième anniversaire de l’année 1944. Enfin, l’ONAC-VG poursuivra en 2014 le développement de ses actions pédagogiques grâce au concours de l’État (0,67 M€) : participation à l’organisation dans chaque département du concours national de la Résistance et de la Déportation, pédagogie autour des cérémonies patriotiques, actions de mémoire rendant hommage aux combattants et victimes de tous les conflits (colloques, voyages pédagogiques, pièces de théâtre, expositions, brochures pédagogiques, actions spécifiques liées au soixante-dixième anniversaire de la résistance intérieure, de la libération du territoire national et de la victoire contre le nazisme).
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2014 JUSTIFICATION AU PREMIER EURO Programme n° 167 Liens entre la Nation et son armée 39 -->
 
 ### OPÉRATION STRATÉGIQUE : SÉPULTURES DE GUERRE ET LIEUX DE MÉMOIRE
 
@@ -1173,7 +1139,6 @@ Cette rubrique recouvre les activités conduites par les ambassades (hors Algér
 Ce budget recouvre pour l'essentiel les subventions versées à l'ONAC-VG et celles destinées au tourisme de mémoire. Il retrace les crédits destinés aux sépultures de guerre en France et en Afrique du Nord et aux hauts lieux de la mémoire nationale, placés sous la responsabilité de l’ONAC-VG, pour leur entretien et valorisation (1,69 M€), ainsi que la poursuite des travaux de rénovation (1,1 M€). Ces derniers enregistrent une atténuation en 2014 du fait de la priorité accordée aux manifestations exceptionnelles liées au centenaire de la Première Guerre mondiale et au  soixante-dixième anniversaire de la résistance intérieure, de la libération du territoire national et de la victoire contre le nazisme. Une priorité est accordée à la restauration des cimetières nationaux de la guerre 1914-1918, qui ont souffert du temps. Leur remise en état se déroule selon un programme pluriannuel pour la période 2011-2018, en vue des commémorations du centenaire de la Première Guerre mondiale. Sont prévus en 2014 la poursuite de la rénovation de ces cimetières nationaux, avec notamment des travaux dans les nécropoles de la première bataille de la Marne, la rénovation des nécropoles de la Ferme de Suippes, Sommepy-Tahure et Auberive (Marne), l'aménagement d'un parvis et d'un parking devant Notre-Dame de Lorette et la restauration de divers carrés militaires (Grenoble, Saint-Dizier, Cadillac en Gironde).
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Liens entre la Nation et son armée Programme n° 167 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Sera également lancée la deuxième tranche de rénovation des panneaux d'information historique implantés dans les nécropoles et les grands carrés militaires. La restauration complète du mémorial des martyrs de la déportation de l’Ile de la Cité à Paris sera poursuivie. Une dotation de 0,2 M€ est également attribuée à l’ONAC-VG pour contribuer au financement des opérations de rénovation des monuments aux morts menées par les communes. Par ailleurs, une enveloppe de 1,5 M€ est prévue pour apporter un soutien à des projets structurants menés par des collectivités territoriales en matière de tourisme de mémoire.
 
@@ -1218,7 +1183,6 @@ COUTS SYNTHETIQUES
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 167 Liens entre la Nation et son armée 41 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -1283,7 +1247,6 @@ P309 Entretien des bâtiments de l'État
 P309 Entretien des bâtiments de l'État
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Liens entre la Nation et son armée Programme n° 167 ANALYSE DES COÛTS PLF 2014 -->
 
 <!-- tableau id=p042-t194 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS DE PAIEMENT CONCOURANT À LA MISE EN ŒUVRE DE LA POLITIQUE
@@ -1339,7 +1302,6 @@ P309 Entretien des bâtiments de l'État
 Le modèle de comptabilité d'analyse des coûts applicable au programme 167 « Liens entre la nation et son armée » est stable par rapport aux années précédentes. En effet, les choix retenus en matière de construction budgétaire sur lesquels s’appuie la conception du modèle n’enregistrent que peu d’évolution.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2014 ANALYSE DES COÛTS Programme n° 167 Liens entre la Nation et son armée 43 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -1352,7 +1314,6 @@ Le programme 167 « Liens entre la nation et son armée » comprend deux actions
 - du programme 212 « Soutien de la politique de la défense » qui regroupe les fonctions transverses du ministère dont les crédits sont déversés sur les actions de politique publique du programme 167 « Liens entre la Nation et son armée » : fonctions de gestion centrale, de politique immobilière, de systèmes d’information, d’administration et de gestion, d’accompagnement des politiques de ressources humaines, de communication et de restructurations. Par ailleurs, les deux actions du programme 167 « Liens entre la nation et son armée » bénéficient du soutien du programme 309 « Entretien des bâtiments de l’État ». La nature des prestations fournies à ce titre est précisée dans le projet annuel de performance du programme 309. Au total, les déversements opérés en CAC majorent les crédits directs du programme 167 « Liens entre la nation et son armée » de 36 %.
 
 <!-- p. 45 -->
-<!-- entete-page: PROGRAMME 169 -->
 
 # Reconnaissance et réparation en faveur du monde combattant
 
@@ -1372,7 +1333,6 @@ Le programme 167 « Liens entre la nation et son armée » comprend deux actions
 <!-- /sommaire -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1401,7 +1361,6 @@ Afrique du Nord au-delà du 2 juillet 1962, à la condition expresse que le déb
 - une meilleure prise en charge des invalides mutilés grâce au financement des prothèses de dernière génération. Par ailleurs, l’action sociale de l’office national des anciens combattants et victimes de guerre (ONAC-VG) est renforcée en 2014 de 1,3 M€ pour s’établir à 21,9 M€ afin de faire face aux besoins croissants des ressortissants de l’ONAC-VG. Cependant, le redressement des finances publiques exige que des économies soient également réalisées au sein de la mission « Anciens combattants, mémoire et liens avec la Nation ». Cet effort se traduit par une baisse des taux de majoration spécifique des rentes mutualistes.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant PROJET ANNUEL DE PERFORMANCES Programme n° 169 47 -->
 
 ### La modernisation de l’ONAC-VG
 
@@ -1432,7 +1391,6 @@ Le premier comité interministériel pour la modernisation de l’action publiqu
 ### INDICATEUR 4.1 Coût de la journée d’un pensionnaire de l’INI
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1463,7 +1421,6 @@ La cible 2014 est fixée à 350 jours. Conformément aux orientations de la miss
 La cible 2015 est fixée à 340 jours pour tenir compte de la réorganisation de la SDP et de la stabilisation des procédures en 2014.
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 49 -->
 
 ### OBJECTIF n° 2 : Régler les prestations de soins médicaux gratuits avec la meilleure efficacité possible
 
@@ -1502,7 +1459,6 @@ L’ONAC-VG, opérateur de l'État, a plusieurs missions dans le cadre du progra
 - la réduction du coût unitaire de traitement des demandes de secours (aides financières, prêts…), - l'augmentation de la productivité des agents pour l'instruction des demandes de cartes, titres et statuts générationnels.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 ### INDICATEUR 3.1 : Coût moyen (RCS et fonctionnement) par acte de solidarité
 
@@ -1555,7 +1511,6 @@ KAPTA sur la période, dans les services départementaux et des collectivités d
 Sources des données : services départementaux, d’outre-mer et d’Afrique du nord de l'ONAC-VG.
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 169 51 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1588,7 +1543,6 @@ Sources des données : département achats finances, « patientèle » et systè
 Pour 2013, la prévision a été actualisée à la hausse. Cette augmentation résulte de l’aggravation de la dépendance des pensionnaires et de l'actualisation du calendrier de mise en œuvre du schéma directeur d'infrastructure de l'institution. En effet, le calcul des charges annuelles du centre des pensionnaires comprend l'annuité d'amortissement liée aux opérations d'infrastructure réalisées ou prévues au titre du schéma directeur dont la tranche ferme va impacter majoritairement le centre. Pour 2014 et 2015, les coûts ont été actualisés en tenant compte de ces évolutions.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1620,7 +1574,6 @@ Pour 2013, la prévision a été actualisée à la hausse. Cette augmentation r�
 <!-- /tableau -->
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 53 -->
 
 <!-- tableau id=p053-t254 pages=53 -->
 - **Titre** : 2014 / CRÉDITS DE PAIEMENT
@@ -1648,7 +1601,6 @@ Pour 2013, la prévision a été actualisée à la hausse. Cette augmentation r�
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1677,7 +1629,6 @@ Pour 2013, la prévision a été actualisée à la hausse. Cette augmentation r�
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 55 -->
 
 <!-- tableau id=p055-t254 pages=55 -->
 - **Titre** : 2013 / CRÉDITS DE PAIEMENT
@@ -1704,7 +1655,6 @@ Pour 2013, la prévision a été actualisée à la hausse. Cette augmentation r�
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- tableau id=p056-t237 pages=56 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1725,7 +1675,6 @@ Pour 2013, la prévision a été actualisée à la hausse. Cette augmentation r�
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 57 -->
 
 ### DÉPENSES FISCALES2
 
@@ -1774,20 +1723,16 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2014 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 169 Reconnaissance et réparation en faveur du monde combattant 57 -->
 
 [^2]: 2 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable.
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 [^3]: 3 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 59 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 59 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1817,14 +1762,12 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 <!-- /tableau -->
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### Crédits de paiement du programme 169 inscrits au PLF 2014 :
 
 ### Dépenses d’intervention (titre 6) inscrites au PLF 2014 :
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 61 -->
 
 ### ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS – PÉRIMÈTRE HORS T2
 
@@ -1843,7 +1786,6 @@ Programme
 169
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p062-t170 pages=62 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -1878,7 +1820,6 @@ Programme
 La différence de 1 948 518 € entre les AE et les CP ouvertes en 2013 correspond à l’écart entre les AE et les CP reportés de 2012 sur 2013 (respectivement 0,04 M€ et 1,99 M€).
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 63 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1912,7 +1853,6 @@ La sous-action 10 recouvre les dépenses relatives au paiement des pensions mili
 La dotation au PLF 2014 est en diminution de 64,67 M€ par rapport à la loi de finances pour 2013. Cette évolution est la conséquence d'une baisse prévisionnelle des effectifs de pensionnés.
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1952,7 +1892,6 @@ La sous-action 11 recouvre les dépenses relatives au paiement des retraites du 
 La dotation au PLF 2014 est en diminution de 13,36 M€ par rapport à la dotation budgétaire de 2013. Cette dotation assure notamment le financement de l’attribution de la carte du combattant aux militaires ayant servi quatre mois en Afrique du Nord, dès lors que la date de leur premier jour de service est antérieure au 2 juillet 1962 (dite « carte à cheval », pour un montant estimé à 4 M€ en 2014 et 5,5 M€ en 2015).
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 65 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -1995,7 +1934,6 @@ Les conséquences financières de la baisse du nombre de bénéficiaires enregis
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p066-t161 pages=66 -->
 - **Titre** : ÉCHÉANCIER DES PAIEMENTS ASSOCIÉS AUX ENGAGEMENTS PAR OPÉRATION STRATÉGIQUE
@@ -2040,7 +1978,6 @@ Les principaux intervenants sont la caisse nationale militaire de sécurité soc
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 67 -->
 
 ### SOUS-ACTION 21 : SOINS MÉDICAUX GRATUITS ET APPAREILLAGE DES MUTILÉS
 
@@ -2087,7 +2024,6 @@ La dotation du PLF 2014 diminue de 4,28 M€ par rapport à la LFI 2013 en raiso
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 Les bénéficiaires potentiels des soins gratuits sont les invalides titulaires d'une pension militaire d'invalidité. Les demandeurs ou « bénéficiaires actifs » (utilisateurs du carnet de soins), présentés en effectifs dans le tableau ci-dessus, sont estimés au tiers des invalides pensionnés (hors ayants cause). 2) Appareillage des mutilés
 
@@ -2127,7 +2063,6 @@ Pour 2014, la dépense liée aux expertises en métropole, en Afrique du Nord et
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 69 -->
 
 Ces fonds de concours correspondent à des remboursements prévus par les accords entre la France et le gouvernement marocain sur les modalités de prise en charge des appareillages des anciens combattants du Maroc.
 
@@ -2177,7 +2112,6 @@ La sous-action 23 a vocation à financer la section « Invalides de guerre » du
 La dotation 2014 diminue de 6,5 M€ par rapport à la loi de finances 2013.
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2228,7 +2162,6 @@ Cette dotation tient compte d'un trop versé prévisionnel constitué en 2013 de
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 71 -->
 
 ### ACTION n° 03 Solidarité
 
@@ -2271,7 +2204,6 @@ Cette sous-action permet le financement des majorations légales et spécifiques
 La dotation est en baisse de 8,1 M€ en PLF 2014 par rapport à la LFI 2013. Le projet de loi de finances (PLF) pour 2014 ne prévoit pas de hausse du plafond majorable de la rente (125 points PMI). Par ailleurs, les taux des majorations spécifiques sont réduits de 20 % à compter du 1er septembre 2013. Compte tenu du décalage d'un an entre le versement des majorations par les sociétés mutualistes et leur remboursement par le ministère de la défense, cette mesure permettra à l'État de dégager 9,7 M€ d'économies en 2014, puis 29,1 M€ en 2015.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2325,7 +2257,6 @@ Reconduction de la dotation 2013 hors réserve parlementaire
 <!-- /tableau -->
 
 <!-- p. 73 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 73 -->
 
 Il s’agit de subventions de fonctionnement accordées aux associations afin de les aider à faire face à leurs frais de gestion et les soutenir dans leur action. Les bénéficiaires sont les associations d’anciens combattants et victimes de guerre dont les réalisations et objectifs sont liés au monde combattant. Chaque année, une cinquantaine d’associations reçoit une subvention à ce titre.
 
@@ -2365,7 +2296,6 @@ Les crédits concernent deux dispositifs :
 Cette sous-action représente le montant de la subvention d’action sociale versée par le ministère à l’ONAC-VG pour remplir sa mission de solidarité envers les anciens combattants et victimes de guerre.
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2409,7 +2339,6 @@ Cette sous-action finance la subvention pour charges de service public allouée 
 Reconduction de la dotation 2013.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 75 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2447,7 +2376,6 @@ La subvention allouée à l’INI diminue de 0,27 M€ par rapport à 2013, du f
 La dotation de l'INI comprend notamment le budget de fonctionnement du centre d’étude et de recherche sur l’appareillage des handicapés (CERAH). Le CERAH est chargé des recherches, des évaluations techniques et de la normalisation en matière d’appareillage et d’aides techniques. Il assure également une mission d’information, de conseil et d’accompagnement des personnes handicapées et des professionnels de santé. Enfin, il réalise des appareillages pour les cas médicaux ou chirurgicaux complexes.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 COÛTS SYNTHÉTIQUES
 
@@ -2496,7 +2424,6 @@ Cette action a pour objectif d’identifier budgétairement les crédits servant
 Cette action est destinée à assurer le financement des indemnisations, versées sous forme de capital, aux victimes des essais nucléaires français, ainsi que les frais d’expertise médicale y afférant.
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 77 -->
 
 ### PRINCIPALES MESURES DE L’ANNÉE
 
@@ -2539,7 +2466,6 @@ Sur les 150 000 personnes présentes sur les sites d'expérimentation entre 1960
 <!-- /tableau -->
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 10 10 10
 
@@ -2586,7 +2512,6 @@ Cette action a pour objectif de mettre fin aux difficultés liées aux condition
 Afin de pérenniser l’action entreprise et remédier à la multiplicité des structures en faveur des rapatriés, la gestion de l’ensemble des dispositifs est recentrée sur l’office national des anciens combattants et victimes de guerre (ONAC-VG) et sur le service central des rapatriés (SCR), qui sera à terme un des pôles spécialisés de l’office. Les harkis et rapatriés bénéficieront désormais d’un guichet unique que sont les services départementaux de l’office.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant JUSTIFICATION AU PREMIER EURO Programme n° 169 79 -->
 
 ### OPÉRATION STRATÉGIQUE : RECONNAISSANCE ET RÉPARATION
 
@@ -2606,7 +2531,6 @@ Afin de pérenniser l’action entreprise et remédier à la multiplicité des s
 Désendettement des rapatriés installés : Le dispositif est quasiment achevé et ne devrait engendrer que des coûts marginaux (0,5 M€). Aides à la formation : Le coût prévisionnel des compléments de bourses scolaires et universitaires, pour les enfants des anciens supplétifs, devrait se traduire par une reconduction du montant des crédits de 2013 pour 2014, à savoir 0,3 M€, pour 850 bourses versées en moyenne. Autres mesures en faveur des rapatriés : Cette dotation regroupe les autres mesures pérennes en faveur des rapatriés. Pour 2014, les estimations de l’aide spécifique aux conjoints survivants, destinée aux veuves de plus de 60 ans dont le revenu n’excède pas l’allocation aux vieux travailleurs salariés, sont de l’ordre de 0,3 M€ pour environ 120 bénéficiaires. Le coût prévisionnel global du remboursement des cotisations de retraites complémentaires versées à l’Association pour la Prévoyance Collective est estimé à 0,3 M€ par an. Il est également prévu de financer les mesures de sauvegarde du toit familial, qui sont des mesures pérennes estimées à environ 0,12 M€ par an. Subventions et secours : Cette dotation regroupe les versements effectués au titre des secours (0,04 M€) en vertu des dispositions de la loi n°61-1439 du 26 décembre 1961 relative à l’accueil et à la réinstallation des Français d’outre-mer et du décret n°62-261 du 10 Mars 1962. Allocation de reconnaissance : Cette dotation concerne l’allocation de reconnaissance, instituée par la loi n°2005-158 du 23 février 2005 portant reconnaissance de la Nation et contribution nationale en faveur des Français rapatriés. Cette allocation constitue la principale dépense de cette action et représente 91% des crédits d’intervention en 2014. Le montant prévisionnel est estimé à 16,2 M€ en 2014.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 COÛTS SYNTHÉTIQUES
 
@@ -2631,7 +2555,6 @@ COÛTS SYNTHÉTIQUES
 <!-- /tableau -->
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 81 -->
 
 ## OPÉRATEURS
 
@@ -2665,7 +2588,6 @@ Les subventions pour charges de service public financent les salaires et charges
 (1)  La réalisation 2012reprend la présentation du RAP 2012. (2)  Emplois des opérateurs inclus dans le plafond d'emplois du ministère. Le projet de loi de finances pour 2014 prévoit une réduction d’effectifs de 5 emplois et un abattement technique de 7 emplois en équivalent temps plein (ETP) pour l’INI et une réduction d’effectifs de 25 ETP pour l’ONAC-VG, conformément aux orientations gouvernementales relatives aux opérateurs.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p082-t154 pages=82 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D’EMPLOIS DES OPÉRATEURS DU PROGRAMME CHEF DE FILE
@@ -2683,7 +2605,6 @@ Les subventions pour charges de service public financent les salaires et charges
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 83 -->
 
 ### PRÉSENTATION DES OPÉRATEURS (OU CATÉGORIES D’OPÉRATEUR)
 
@@ -2700,7 +2621,6 @@ Créée en vue de continuer l’œuvre de l’Hôtel royal des Invalides, fondé
 L’INI est rattachée à l’action 3 « Solidarité », sous-action 36 « Institution nationale des Invalides : subventions » du programme 169 « Reconnaissance et réparation en faveur du monde combattant ». Placée sous la tutelle du ministère de la défense, l’INI a signé le 8 décembre 2010 avec celui-ci et le ministère chargé de la santé un contrat d’objectifs et de performance qui précise jusqu‘au 31 décembre 2013 ses orientations stratégiques. L’objectif de performance attribué à l’opérateur est la maîtrise des coûts de prise en charge des pensionnaires. Le principal indicateur de performance est le coût de la journée d’un pensionnaire de l’INI ; il ne concerne que l’activité hôtelière et thérapeutique au profit des pensionnaires. Il comporte, au numérateur, le coût global (coûts de fonctionnement, de rémunérations et charges sociales des personnels du centre des pensionnaires) et, au dénominateur, le nombre de journées réalisées au centre des pensionnaires au cours de l’exercice. Des indicateurs internes à l’opérateur mesurent la valorisation des compétences de l’INI et l’utilisation de ses capacités cliniques. Le schéma pluriannuel de stratégie immobilière (SPSI) de l’INI tel qu’il a été validé par France Domaine est mis en œuvre. Une société d’assistance à la maitrise d’ouvrage assiste l’INI pour la réalisation des opérations d’infrastructure qui se déroulent sur la période 2010-2016. Une mission d’audit interministérielle composée de l’inspection générale des finances, de l’inspection générale des affaires sociales et du contrôle général des armées a été conduite au sein de l’INI au cours du deuxième trimestre 2013. Cette mission visait à analyser les modalités de financement de l’INI, notamment l’adéquation entre ses charges et ses ressources, ainsi que l’infrastructure de l’établissement au regard de ses activités présentes et à venir. Les décisions qui seront prises par le Gouvernement sur la base des conclusions de ce rapport d’audit permettront d’orienter le prochain contrat d’objectifs et de performance pour 2014-2018.
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2014 -->
 
 <!-- tableau id=p084-t144 pages=84 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2758,7 +2678,6 @@ La SCSP prévue en 2014 intègre l’impact de la suppression de cinq emplois du
 - la participation de l’INI aux frais de fonctionnement du Bureau interarmées du logement en région Île-de-France (BILRIF). En matière de dépenses de fonctionnement, l’augmentation des charges est liée au surcroît prévu d’activité médicale ainsi qu’aux dotations aux amortissements, corollaire des investissements programmés.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 85 -->
 
 Les ressources propres proviennent des prestations d’hospitalisation et de soins de l’INI (centre des pensionnaires, centre médico-chirugical) et des actions menées par le centre d’études et de recherche sur l’appareillage des handicapés (CERAH) axées sur des actions de recherche, de formations et d'études sur l’appareillage des handicapés. En matière d’investissement, l’INI poursuit la mise en œuvre des schémas directeurs de l’institution en l’attente des arbitrages sur la poursuite du schéma d’infrastructures.
 
@@ -2788,7 +2707,6 @@ Les ressources propres proviennent des prestations d’hospitalisation et de soi
 La mission première de l'office national des anciens combattants et victimes de guerre (ONAC-VG) est l'action sociale en faveur des anciens combattants et des bénéficiaires du code des pensions militaires d'invalidité et des victimes de la guerre. Cette action sociale recouvre pour l'essentiel l'attribution de secours et de prêts individuels ainsi que la tutelle des pupilles de la Nation. Des maisons de retraite et des écoles de reconversion professionnelle relèvent également de l'ONAC-VG. L'établissement public détient une compétence administrative pour la délivrance de cartes et titres de combattant et victime de guerre, ainsi que pour l'établissement des cartes d'invalidité des pensionnés anciens combattants. En outre, l'établissement public mène en liaison avec la direction de la mémoire, du patrimoine et des archives (DMPA) des actions en faveur de la « mémoire combattante » à travers notamment des voyages pédagogiques, des brochures, des colloques, des rencontres intergénérationnelles. La tutelle de l'ONAC-VG est assurée par le Secrétaire général pour l’administration du ministère de la défense.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2014 -->
 
 Dans le cadre de la stratégie de performance du programme, l'ONAC-VG a pour objectif de fournir ses prestations au meilleur coût et avec la meilleure efficacité possible. L’atteinte de cet objectif est mesurée au moyen de deux indicateurs qui portent sur les activités principales de l'office. Le premier porte sur le coût moyen (rémunération et charges sociales et fonctionnement) par acte de solidarité. Il a pour but de maintenir au niveau utile les effectifs affectés au traitement des dossiers compte tenu des variations de la charge de travail. Le second donne le nombre moyen de dossiers de cartes et titres traités par agent et permet de mesurer l'adéquation des effectifs à la charge de travail. L'ONAC-VG est rattaché principalement à l'action 3 « Solidarité » du programme 169 « Reconnaissance et réparation en faveur du monde combattant ». Cette action regroupe tous les crédits du programme qui financent les actions de solidarité en faveur du monde combattant. Pour la rénovation des lieux de mémoire que l’établissement public assure depuis le 1er janvier 2010, une subvention lui est versée à partir de l’action 2 « Politique de mémoire » du programme 167 « Liens entre la Nation et son armée » sur la base de la programmation arrêtée par la DMPA en concertation avec l’établissement. Par ailleurs, l'ONAC-VG est chargé de l'instruction des demandes et du paiement des indemnités (rentes viagères ou capital) prévues par les trois dispositifs suivants retracés au programme 158 « Indemnisation des victimes des persécutions antisémites et des actes de barbarie durant la Seconde Guerre mondiale », placé sous la responsabilité du Secrétaire général du Gouvernement :
 
@@ -2799,7 +2717,6 @@ Dans le cadre de la stratégie de performance du programme, l'ONAC-VG a pour obj
 - l'attribution d'une aide financière en reconnaissance des souffrances endurées par les orphelins dont les parents ont été victimes d'actes de barbarie (décret n° 2004-751 du 27 juillet 2004). S’agissant des indemnisations versées aux victimes de spoliations, l’instruction des dossiers est réalisée par la commission pour l’indemnisation des victimes de spoliations (CIVS), placée sous l’autorité du Premier ministre. Depuis le 1er janvier 2010, l’instruction des demandes d’indemnisation des orphelins de victimes de persécutions antisémites ou d’actes de barbarie, qui relève du ministère de la défense, est réalisée par l’ONAC-VG, aux termes de la délégation de pouvoir consentie par le ministre au directeur général de l’établissement. Pour chaque décision individuelle, négative ou positive, le service instructeur (CIVS ou ONAC-VG) établit un projet qu’il transmet au Premier ministre (Secrétariat général du Gouvernement) qui prend la décision correspondante. En 2014, l’ONAC-VG devrait percevoir 101 M€ de crédits de titre 6 pour le paiement des indemnisations, et 0,5 M€ pour les frais de gestion des dossiers d’indemnisation des orphelins. Les crédits versés en 2012 par le programme 158 et destinés aux dépenses de fonctionnement de l’ONAC-VG (1 M€) ont été imputés par erreur en catégorie 32, en lieu et place de la catégorie 31. Le nouveau contrat d’objectifs et de performance est en cours d’élaboration. Il prendra notamment en compte la mise en place par l’Office, dans le cadre de la modernisation de l’action publique, d’un guichet unique pour les rapatriés et les Harkis (reprise des activités de la mission interministérielle aux rapatriés et de l’agence nationale pour l’indemnisation des Français d’Outre-mer).
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 87 -->
 
 <!-- tableau id=p087-t144 pages=87 -->
 - **Titre** : FINANCEMENT DE L’ÉTAT
@@ -2855,7 +2772,6 @@ En 2014, la subvention pour charges de service public versée par le programme 1
 (1) voté
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 OPÉRATEURS PLF 2014 -->
 
 Le budget global de l’ONAC-VG est constitué du budget principal, qui porte sur les services centraux et déconcentrés de l’établissement, et des budgets annexes des maisons de retraite et des écoles de reconversion professionnelle. Les crédits versés par le ministère de la défense sont destinés au budget principal. Les budgets annexes des maisons de retraite et des écoles de reconversion professionnelle s’élèvent pour 2013 respectivement à 25,9 M€ et 37,25 M€. Ces budgets annexes ont vocation à être autofinancés, principalement grâce aux agences régionales de santé et aux collectivités territoriales. Les dépenses de rémunération, et de charges sociales de l’office subissent une hausse due principalement à l’augmentation du taux de la contribution employeur au compte d’affectation spéciale (CAS) « Pensions ». Les charges de fonctionnement en recul traduisent, d’une part, l’effort de rationalisation des fonctions supports et de maîtrise des coûts et, d’autre part, la non intégration, dans le budget initial voté en octobre 2012, de la programmation des travaux dans les nécropoles, les carrés militaires et les hauts lieux de la mémoire nationale. Les crédits d’intervention relatifs à l’action sociale diligentée par l’ONAC-VG, compris dans la ligne subventions de l’État, n’incluent pas les crédits relatifs au programme 158. Ces derniers sont gérés en effet en compte de tiers et n’apparaissent donc pas dans le compte de résultat. Les ressources propres du budget principal sont constituées pour l’essentiel de recettes émanant des régies constituées pour les hauts lieux de mémoire (0,5 M€), de prestations de service prévues par des conventions (0,9 M€), des frais de gestion facturés aux établissements (2 M€) et du Bleuet de France (1,1 M€).
 
@@ -2890,12 +2806,10 @@ Le parti a été pris d’afficher dans les dépenses par destination les indemn
 (1) La réalisation 2012 reprend la présentation du RAP 2012. (2) LFI ou LFR le cas échéant.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant OPÉRATEURS Programme n° 169 89 -->
 
 Le plafond d’emplois de l’établissement est en diminution de 25 ETP en 2014, conformément à la programmation budgétaire triennale 2013-2015. Cette diminution s’explique par la rationalisation de l’organisation de l’office et la poursuite du développement de la sous-traitance en matière d’entretien des sépultures de guerre et des hauts lieux de mémoire. Les emplois hors plafond correspondent à ceux des maisons de retraite et des écoles de reconversion professionnelle de l’ONAC-VG, qui ne sont pas financés par la subvention pour charges de service public versée par le programme 169.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -2968,7 +2882,6 @@ monde combattant
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2014 Reconnaissance et réparation en faveur du monde combattant ANALYSE DES COÛTS Programme n° 169 91 -->
 
 <!-- tableau id=p091-t123 pages=91 -->
 - **Unité** : (en milliers d’euros)
@@ -3008,7 +2921,6 @@ monde combattant
 Le modèle de comptabilité d'analyse des coûts applicable au programme 169 « Reconnaissance et réparation en faveur du monde combattant » ne contient que des actions de politiques publiques. Il comprend depuis cette année l’action 07 « Action en faveur des rapatriés » qui lui est désormais rattachée. Cette nouvelle action dépendait précédemment du programme 177 « Prévention de l’exclusion et insertion des personnes vulnérables » de la mission ministérielle « Égalité des territoires, logement et ville ».
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Reconnaissance et réparation en faveur du monde combattant Programme n° 169 ANALYSE DES COÛTS PLF 2014 -->
 
 ### ANALYSE DES ÉCARTS
 
@@ -3027,7 +2939,6 @@ Le programme 169 « Reconnaissance et réparation en faveur du monde combattant 
 Seule l’action de politique publique 01 « Administration de la dette viagère » bénéficie des prestations du programme 212 « Soutien de la politique de la défense », qui regroupe les fonctions transverses du ministère : fonctions de gestion centrale, de politique immobilière, de systèmes d'information, d’administration et de gestion, d'accompagnement des politiques de ressources humaines, de communication et de restructurations. Les actions du programme 212 « Soutien de la politique de la défense » déversent désormais majoritairement au prorata des effectifs. Aucun effectif n’étant associé au programme 169 « Reconnaissance et réparation en faveur du monde combattant », celui-ci ne reçoit quasiment plus de déversements à part ceux liés à la sous-action 04 « Action sociale et autres politiques de ressources humaines » de l'action 06 « Politiques des ressources humaines » du programme 212 « Soutien de la politique de la défense ». Au total, après les déversements opérés en CAC les crédits du programme 169 « Reconnaissance et réparation en faveur du monde combattant » restent stables.
 
 <!-- p. 93 -->
-<!-- entete-page: PROGRAMME 158 -->
 
 # Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale
 
@@ -3046,7 +2957,6 @@ Seule l’action de politique publique 01 « Administration de la dette viagère
 <!-- /sommaire -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PROJET ANNUEL DE PERFORMANCES PLF 2014 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -3081,7 +2991,6 @@ S’agissant de l’indemnisation des victimes de spoliations, il est constaté 
 ### INDICATEUR 1.1 Délai moyen de paiement des dossiers d’indemnisation des victimes de spoliations (résidents français et non résidents) après émission de la recommandation
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 158 95 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -3101,7 +3010,6 @@ Après instruction des demandes par la Commission pour l’indemnisation des vic
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2014 -->
 
 Précisions méthodologiques
 
@@ -3126,7 +3034,6 @@ Délai moyen de paiement des dossiers par l’ONACVG :
 Nombre global de mois comptabilisés entre les dates de réception des décisions et les dates de versement des indemnités / nombre total de décisions d’indemnisation.
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 97 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -3153,7 +3060,6 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- /tableau -->
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### 2013 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -3178,7 +3084,6 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 158 99 -->
 
 <!-- tableau id=p099-t237 pages=99 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -3197,7 +3102,6 @@ Nombre global de mois comptabilisés entre les dates de réception des décision
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2014 -->
 
 ### DÉPENSES FISCALES4
 
@@ -3223,7 +3127,6 @@ Le niveau de fiabilité des chiffrages de dépenses fiscales dépend de la dispo
 [^4]: 4 Les dépenses fiscales ont été associées à ce programme conformément aux finalités poursuivies par ce dernier. « ε » : coût inférieur à 0,5 million d’euros ; « - » : dépense fiscale supprimée ou non encore créée ; « nc » : non chiffrable. 5 Le « Coût total des dépenses fiscales » constitue une somme de dépenses fiscales dont les niveaux de fiabilité peuvent ne pas être identiques (cf. caractéristique « Fiabilité » indiquée pour chaque dépense fiscale). Il ne prend pas en compte les dispositifs inférieurs à 0,5 million d’euros (« ε »). Par ailleurs, afin d’assurer une comparabilité d’une année sur l’autre, lorsqu’une dépense fiscale est non chiffrable (« nc »), le montant pris en compte dans le total correspond au dernier chiffrage connu (montant 2013 ou 2012) ; si aucun montant n’est connu, la valeur nulle est retenue dans le total. La portée du total s’avère enfin limitée en raison des interactions éventuelles entre dépenses fiscales. Il n’est donc indiqué qu’à titre d’ordre de grandeur et ne saurait être considéré comme une véritable sommation des dépenses fiscales du programme.
 
 <!-- p. 101 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 101 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -3276,7 +3179,6 @@ CREDITS DE PAIEMENT (CP)
 <!-- /tableau -->
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p102-t143 pages=102 -->
 - **Titre** : DÉPENSES DE PERSONNEL
@@ -3331,7 +3233,6 @@ Le tableau précédent est établi hors charges de pension. Les dépenses de per
 Les seuls emplois figurant au programme 158 sont ceux de la Commission pour l’indemnisation des victimes de spoliation (CIVS), instituée par le décret n°99-778 du 10 septembre 1999. La gestion des agents de la CIVS et la définition de la politique salariale sont intégralement assurées par la direction des services administratifs et financiers du Premier ministre.
 
 <!-- p. 103 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 103 -->
 
 Le plafond du programme « Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale » pour 2014 est fixé à 24 ETPT dont 12 agents titulaires et 12 agents contractuels. Les agents sont répartis comme suit : Les écarts avec la répartition présentée en LFI 2013 correspondent d’une part aux impacts de la loi du 12 mars 2012 relative à l’accès à l’emploi titulaire et à l’amélioration des conditions d’emploi des agents contractuels dans la fonction publique. D’autre part, le plafond d’emplois des contractuels a fait l’objet d’une correction technique à hauteur de - 4 ETPT afin d’adapter le plafond à la consommation réelle constatée dans les derniers rapports de performance. Coûts moyens des emplois (hors CAS Pensions) par catégorie :
 
@@ -3376,7 +3277,6 @@ Le plafond du programme « Indemnisation des victimes des persécutions antisém
 <!-- /tableau -->
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p104-t137 pages=104 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -3433,7 +3333,6 @@ Cette liste sera susceptible d’évoluer en gestion, en fonction des priorités
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 105 -->
 
 Le montant de la cotisation employeur au compte d’affectation spéciale « pensions civiles et militaires » s’élève à 219 336 €. Ce montant est supérieur à la LFI 2013 car il a été réajusté en fonction de la consommation constatée en 2012, et intègre l’impact sur le CAS Pensions du dispositif de titularisation de la loi du 12 mars 2012.
 
@@ -3458,7 +3357,6 @@ Les prestations sociales et allocations diverses s’élèvent en 2014 à 26 106
 L’action sociale du programme 158 (en hors titre 2) est également prise en charge par l’action 10 « Soutien » du programme 129 « Coordination du travail gouvernemental ».
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 <!-- tableau id=p106-t170 pages=106 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -3497,7 +3395,6 @@ L'ensemble des autres dépenses engagées en 2014 sera liquidé au cours de l’
 Dans la perspective d’un renouvellement du bail de la rue de la Manutention dans le 16e arrondissement de Paris, devant prendre effet à compter du 1er juillet 2014, 0,9 M€ d’AE sont programmés pour couvrir l’engagement ferme d’un bail de trois ans, justifiant les paiements correspondants jusqu’à mi-2016.
 
 <!-- p. 107 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 107 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -3529,7 +3426,6 @@ Cette action recouvre les dispositifs mis en place par les décrets de 1999 et 2
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### DÉPENSES DE FONCTIONNEMENT
 
@@ -3579,7 +3475,6 @@ Les crédits de fonctionnement de l’antenne de la CIVS à Berlin comprennent n
 <!-- /tableau -->
 
 <!-- p. 109 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 109 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -3606,7 +3501,6 @@ L’indemnisation des orphelins de victimes de persécutions antisémites concer
 Il est constaté depuis quelques années un ralentissement de l’activité de la CIVS. Depuis 1999, un nombre total de 33 145 décisions ont été émises par la commission. S’agissant des dossiers dans lesquels une indemnisation est susceptible d’être mise à la charge de l’État français et imputée, en conséquence, sur les crédits du programme, 22 333 recommandations ont été traitées dont 1 670 portent rejet ou désistement. Les 20 663 recommandations qui ont donné lieu à indemnisation concernent, compte tenu des partages successoraux, 45 368 bénéficiaires. Le coût moyen par recommandation, calculé sur l’ensemble des indemnités allouées en douze années de campagne, varie selon la nature des indemnités accordées chaque année, tant à la hausse (patrimoines importants), qu’à la baisse (levée de parts réservées). Le coût moyen prévisionnel s’élève à 14 117,64 € par recommandation pour un nombre prévisionnel de 850 dossiers. Ce coût moyen traduit mal la grande diversité des patrimoines spoliés et donc, les disparités entre les indemnités accordées. Il est par ailleurs difficile de déterminer la date à laquelle doit arriver à terme l’instruction de dossiers concernant des patrimoines importants, toujours en cours à la commission. De même, il est difficile d’évaluer la date à laquelle les parts réservées vont être levées par les bénéficiaires.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 JUSTIFICATION AU PREMIER EURO PLF 2014 -->
 
 ### ACTION n° 02 Indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale
 
@@ -3636,7 +3530,6 @@ Cette action concerne la mise en œuvre du décret n° 2004-751 du 27 juillet 20
 Les crédits de fonctionnement concernent exclusivement les frais de gestion et de traitement des dossiers d’indemnisation des victimes d’actes de barbarie, par l’office national des anciens combattants et victimes de guerre (ONAC-VG) au titre de ce dispositif dont le montant prévisionnel s’élève à 302 438 € en AE et CP.
 
 <!-- p. 111 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale JUSTIFICATION AU PREMIER EURO Programme n° 158 111 -->
 
 ### DÉPENSES D’INTERVENTION
 
@@ -3655,7 +3548,6 @@ L’ouverture du dispositif par le décret du 27 juillet 2004 a suscité un affl
 Les prévisions pour 2014 sont établies, à dispositif réglementaire constant, sur la base des arrérages en année pleine des 7 742 crédirentiers attendus au 31 décembre 2013, soit un montant de 49 274 424 €, et du coût de 80 nouveaux dossiers attendus sur l’exercice et dont les prises en charge sont étalées sur l’année 2014. Les 120 dossiers d’indemnisation en capital représentent un montant de 3 292 898 €. De nouvelles demandes continuent d’être déposées au titre de l’indemnisation des victimes d’actes de barbarie durant la seconde guerre mondiale, dispositif pour lequel aucune forclusion n’a été prononcée.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale Programme n° 158 ANALYSE DES COÛTS PLF 2014 -->
 
 ## ANALYSE DES COÛTS DU PROGRAMME ET DES ACTIONS
 
@@ -3709,7 +3601,6 @@ P129 Coordination du travail gouvernemental
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLF 2014 Indemnisation des victimes des persécutions antisémites et des actes de barbarie pendant la seconde guerre mondiale ANALYSE DES COÛTS Programme n° 158 113 -->
 
 ### OBSERVATIONS
 

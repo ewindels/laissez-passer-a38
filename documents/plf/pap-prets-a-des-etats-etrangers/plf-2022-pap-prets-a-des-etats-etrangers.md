@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -126,7 +125,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## PRÊTS À DES ÉTATS ÉTRANGERS
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Prêts à des États étrangers Mission PRÉSENTATION DU COMPTE PLF 2022 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -175,7 +173,6 @@ La quatrième section est débitée du montant des prêts consentis aux États m
 Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (article 24 de la LOLF).
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2022 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Prêts à des États étrangers Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -198,7 +195,6 @@ Les programmes inscrits à ce compte sont dotés de crédits évaluatifs (articl
 (+ : excédent ; - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Prêts à des États étrangers Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2022 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -235,7 +231,6 @@ Les recettes prévues pour 2022 correspondent au remboursement en capital pour u
 Le montant des recettes attendu est conforme à l’échéancier complet de remboursement en capital fourni par la Commission européenne. Pour mémoire, le montant attendu en 2021 est revu légèrement à la baisse en conformité avec l'échéancier de la Commission européenne. Le montant total de recettes restant à recouvrer fin 2021 est de 10,8 Md€ ; la dernière échéance de remboursement est prévue en septembre 2041.
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Prêts à des États étrangers Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -258,7 +253,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Prêts à des États étrangers Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2022 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -277,7 +271,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2022 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Prêts à des États étrangers Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -306,7 +299,6 @@ Le montant des recettes attendu est conforme à l’échéancier complet de remb
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -340,7 +332,6 @@ Le programme est doté de crédits évaluatifs (article 24 de la loi organique n
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 851 France 17 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -381,7 +372,6 @@ Au dénominateur : nombre de protocoles signés l’année n-2
 La période de deux ans a été choisie en référence au délai de validité des offres de financements concessionnels retenu dans le cadre de l’OCDE. L’indicateur de l’année « n » est disponible en début d’année n+1.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 <!-- tableau id=p018-t124 pages=18 -->
 | Année « n » de l’indicateur | 2009 | 2010 | 2011 | 2012 | 2013 | 2014 | 2015 | 2016 | 2017 | 2018 | 2019 | 2020 | 2021 |
@@ -428,7 +418,6 @@ Les prêts du Trésor engagés sur le programme 851 visent à financer des proje
 L’indicateur rend compte de la mobilisation effective des fonds correspondant aux engagements de financement signés.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 851 France 19 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -453,7 +442,6 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -486,7 +474,6 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la JUSTIFICATION AU PREMIER EURO Programme n° 851 France 21 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -502,7 +489,6 @@ L’indicateur rend compte de la mobilisation effective des fonds correspondant 
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -533,14 +519,12 @@ Sur le quinquennal 2018-2022, la clé de décaissement des CP (sur 7 années) es
 Le montant des autorisations d’engagement sur années antérieures non couvertes par des crédits de paiement au 31 décembre 2020 correspond au montant des prêts à décaisser sur la totalité des protocoles engagés ; il s’agit d’un majorant de ce qui donnera effectivement lieu à crédits de paiement. Certaines offres de financement ne se concrétiseront pas, soit, dans le cadre d’un appel d’offres avec financement lié, parce que le contrat commercial aura été remporté par des industriels non français, soit, de manière générale, parce que l’État receveur aura choisi d’autres formes de financement (y compris par des banques de développement). De plus, après mise en vigueur du prêt, certaines opérations pourront être abandonnées ou voir leur format réduit.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la JUSTIFICATION AU PREMIER EURO Programme n° 851 France 23 -->
 
 Par ailleurs, la plupart de ces opérations s’exécutent sur plusieurs années, ce qui explique l’importance du volume d’autorisations d’engagement non couvertes la première année par des crédits de paiement.
 
 Enfin, un travail d’apurement des autorisations d’engagement est effectué annuellement afin de ne conserver que des protocoles « vivants », l’objectif étant, ainsi, de fiabiliser le montant des restes à payer.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la France Programme n° 851 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -578,7 +562,6 @@ Sur le plan sectoriel, la prédominance des transports et de l’énergie s’ex
 L’engagement juridique de l’État intervient lors de la signature de l’accord intergouvernemental de financement. L’impact budgétaire pour l’État est pluriannuel puisque les besoins de financement se matérialisent par des versements qui interviendront tout au long de la réalisation du projet financé. La concrétisation de décisions de financement liées à des interventions dans des États étrangers dépend fortement de facteurs exogènes (forte concurrence internationale, déroulement des procédures d’approbation locales, délais de passation et de réalisation des marchés, recours in fine à des crédits de marché, etc.) faisant peser un aléa important sur les délais d’engagement et de versement.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2022 Prêts du Trésor à des États étrangers en vue de faciliter la vente de biens et de services concourant au développement du commerce extérieur de la JUSTIFICATION AU PREMIER EURO Programme n° 851 France 25 -->
 
 ### Autorisations d’engagement (AE) :
 
@@ -605,7 +588,6 @@ En 2022, les principaux décaissements prévus concernent les secteurs des trans
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -630,7 +612,6 @@ A titre d'exemple, suite à l’atteinte par le Soudan du point de décision le 
 ### INDICATEUR 1.1 Pourcentage de pays dont la soutenabilité de la dette a été rétablie par l'initiative en faveur des pays pauvres très endettés
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2022 Prêts à des États étrangers pour consolidation de dettes envers la France OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 852 29 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -669,7 +650,6 @@ Rapport entre le nombre de pays en situation de dette soutenable et le nombre to
 La soutenabilité de la dette du pays considéré est évaluée à partir des analyses de soutenabilité de la dette réalisées par le Fonds monétaire international (FMI) et la Banque mondiale. Ces analyses permettent de classer les pays en trois catégories de risque de surendettement  : fort, moyen ou faible. Dans une vision prospective, on considère que le critère de soutenabilité est rempli pour les pays classés dans les catégories à risque faible de surendettement (aucun dépassement des plafonds d’endettement sur les 20 ans à venir) ou à risque moyen (dépassement des plafonds uniquement en cas de chocs exogènes). En revanche, un pays présentant aujourd’hui des ratios satisfaisants mais étant considéré comme à fort risque de surendettement (dépassement des seuils plafonds dans tous les scénarios étudiés) est considéré comme ne remplissant pas le critère de soutenabilité.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2022 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -684,7 +664,6 @@ Cette dégradation générale de la soutenabilité de la dette est en partie due
 Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues sur la dette publique, observée en 2021, pourrait se poursuivre en 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2022 Prêts à des États étrangers pour consolidation de dettes envers la France PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 852 31 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -709,7 +688,6 @@ Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -742,7 +720,6 @@ Dans ce contexte très incertain, cette tendance à des vulnérabilités accrues
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2022 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 33 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -770,7 +747,6 @@ Les recettes sont constituées des remboursements en capital qui sont effectués
 S’agissant des opérations d’annulation de créances, des crédits budgétaires du programme 110 « Aide économique et financière au développement » de la mission « Aide publique au développement » sont sollicités pour indemniser l’AFD au titre des annulations relevant du cadre de traitements par le Club de Paris ou de décisions françaises (par exemple : dispositions des lois de finances pour 1990 et pour 1995, dites respectivement « Dakar 1 » et « Dakar 2 », annulant les créances d’APD sur certains pays d’Afrique sub-saharienne). Pour les créances portées directement par le Trésor, les annulations figurent dans le solde non reporté en loi de règlement.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Prêts à des États étrangers pour consolidation de dettes envers la France Programme n° 852 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -804,7 +780,6 @@ S’agissant des opérations d’annulation de créances, des crédits budgétai
 Le programme 852 repose sur un fonctionnement en AE=CP.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2022 Prêts à des États étrangers pour consolidation de dettes envers la France JUSTIFICATION AU PREMIER EURO Programme n° 852 35 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -846,7 +821,6 @@ Les montants d'AE et de CP pour 2022 correspondent pour l'essentiel aux hypoth�
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -871,7 +845,6 @@ D’autres programmes du compte de concours financiers (programmes 851 et 852), 
 Dans la mesure où les crédits du présent programme complètent les crédits de bonification versés via le programme 110 pour le financement de l’activité de prêts bonifiés de l’AFD, les objectifs structurants et les indicateurs de performance correspondants sont communs aux programmes 110 et 853. Ils sont intégrés en totalité dans le projet annuel de performance du programme 110.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 853 39 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -896,7 +869,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -929,7 +901,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 41 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -945,7 +916,6 @@ Dans la mesure où les crédits du présent programme complètent les crédits d
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers Programme n° 853 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -983,7 +953,6 @@ Totaux 190 000 000 150 000 000 145 000 000 1 476 965 822
 A la suite du reclassement par l’Insee des dépenses de RCS en dépense publique maastrichtienne, effectué dans le cadre de son examen du compte provisoire 2017, il a été décidé de ne pas apporter d’autorisations d’engagement supplémentaires. Les crédits de paiement viennent couvrir des autorisations d’engagement des années antérieures.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2022 Prêts à l'Agence française de développement en vue de favoriser le développement économique et social dans des États étrangers JUSTIFICATION AU PREMIER EURO Programme n° 853 43 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1027,7 +996,6 @@ Aucune autorisation d’engagement n'est inscrite dans le PLF pour 2022. La dema
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION STRATÉGIQUE PLF 2022 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1048,7 +1016,6 @@ Le programme de prêts bilatéraux a par conséquent été interrompu en décemb
 Un mouvement en recettes est prévu en 2022 sur ce compte au titre d’un remboursement en capital effectué par la Grèce, conformément à l’accord instituant le « Greek Loan Facility » signé le 8 mai 2010 et son troisième avenant signé le 19 décembre 2012. Ce remboursement représente 570,2 M€ en 2022.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2022 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 854 47 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1073,7 +1040,6 @@ Un mouvement en recettes est prévu en 2022 sur ce compte au titre d’un rembou
 <!-- /tableau -->
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2022 -->
 
 ### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1102,7 +1068,6 @@ Un mouvement en recettes est prévu en 2022 sur ce compte au titre d’un rembou
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLF 2022 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 49 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1118,7 +1083,6 @@ Un mouvement en recettes est prévu en 2022 sur ce compte au titre d’un rembou
 <!-- /tableau -->
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro Programme n° 854 JUSTIFICATION AU PREMIER EURO PLF 2022 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1154,7 +1118,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2022 Prêts aux États membres de l'Union européenne dont la monnaie est l'euro JUSTIFICATION AU PREMIER EURO Programme n° 854 51 -->
 
 ### JUSTIFICATION PAR ACTION
 

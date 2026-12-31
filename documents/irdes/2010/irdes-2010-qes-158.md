@@ -48,7 +48,6 @@ a  Auteurs référents : bidenamchopin@yahoo.fr
 perronnin@irdes.fr
 
 <!-- p. 2 -->
-<!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 # REPÈRES
 
@@ -97,7 +96,6 @@ Champ : Individus âgés de 18 ans et plus, hors bénéficiaires de la CMU-C et 
 Questions d’économie de la santé n° 158 - Octobre 2010 2
 
 <!-- p. 3 -->
-<!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 Ainsi, avant 2008, une part importante des médicaments était intégralement cou-verte par le système d’assurance santé, les tickets modérateurs étant souvent pris en charge soit par le dispositif des ALD5, soit par les couvertures complémentaires santé privées. L’introduction des franchises en 2008 a réduit la couverture globale du médicament chez les adultes puisqu’à l’ex-ception des personnes couvertes par des contrats non responsables, de la CMU-C et des femmes enceintes, les individus de 18 ans et plus ne sont pas remboursés de ce type de reste à charge.
 
@@ -150,7 +148,6 @@ Pour décrire la manière dont cette évolution des restes à charge modifie les
 Questions d’économie de la santé n° 158 - Octobre 2010 3
 
 <!-- p. 4 -->
-<!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 #### de faibles ressources vont modifier leurs consommations. Ce résultat traduit alors une perte d’accès aux médicaments.
 
@@ -197,7 +194,6 @@ Par ailleurs, les individus en ALD se distinguent par leur couverture sociale pu
 Questions d’économie de la santé n° 158 - Octobre 2010 4
 
 <!-- p. 5 -->
-<!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 #### - 13 % ont indiqué des changements
 
@@ -236,7 +232,6 @@ Etre en ALD n’a pas d’effet sur la probabi-lité de déclarer avoir modifié
 Questions d’économie de la santé n° 158 - Octobre 2010 5
 
 <!-- p. 6 -->
-<!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 <!-- tableau id=p006-t049 pages=6 -->
 - **Titre** : T1 Influence des caractéristiques individuelles sur la probabilité d’avoir modifié son comportement d’achat de médicaments suite à la mise en place des franchises
@@ -310,7 +305,6 @@ Le fait d’être ou non couvert par une complémentaire santé n’influence pa
 Questions d’économie de la santé n° 158 - Octobre 2010 6 médicaments. Ce résultat n’allait pas de soit car les individus non couverts ont à leur charge l’intégralité des tickets modé-rateurs. Avant la mise en place des fran-chises, leur contrainte budgétaire était donc susceptible d’être plus proche de la saturation que celle des individus couverts. Par conséquent, ils semblaient moins aptes à faire face à la charge supplémentaire liée aux franchises.
 
 <!-- p. 7 -->
-<!-- entete-page: LES FRANCHISES ONT-ELLES MODIFIÉ LES COMPORTEMENTS D’ACHATS DE MÉDICAMENTS ? -->
 
 conduit à conclure qu’il traduit probable-ment un biais de report : un même indi-vidu va répondre différemment suivant qu’il est enquêté en face-à-face ou par télé-phone. Pour autant, cet écart de réponse n’est pas de nature à remettre en cause les résultats obtenus comme nous l’avons vérifié. En effet, il est uniforme quel que soit le profil des enquêtés et n’affecte donc pas significativement l’estimation des effets des caractéristiques individuelles sur les modifications de consommations de médicaments.
 
@@ -353,7 +347,8 @@ Directeur de la publication : Yann Bourgueil • Rédactrice en chef technique :
 Questions d’économie de la santé n° 158 - Octobre 2010 7
 
 <!-- p. 8 -->
-<!-- entete-page: Publications à paraître -->
+
+## Publications à paraître
 
 ## Questions d’économie de la santé
 

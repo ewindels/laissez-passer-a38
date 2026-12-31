@@ -98,7 +98,6 @@ Le programme 112 est désormais rattaché aux services du Premier ministre (SPM)
 [^2]: 2 Hors opérateur (rattachement à titre principal de l’agence française des investissements internationaux – AFII - au programme 134)
 
 <!-- p. 5 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 5 -->
 
 Le PITE est également rattaché au périmètre budgétaire des SPM. Le contrôle de sa programmation est assuré par le CBCM près les SPM. Malgré la recommandation de la Cour de signer rapidement la convention de délégation de gestion au ministère de l’intérieur, caduque depuis le 31 décembre 2011, celle-ci ne l’a été que le 21 janvier 2014.
 
@@ -115,7 +114,6 @@ L’avis du CBCM près les SPM sur le programme 112 et son BOP central a été d
 La dynamique des contrats de plan Etat-régions, des pôles d’excellence rurale et des contrats de restructuration des sites de défense a été engagée induisant une sous-évaluation des prévisions de crédits, résolue par une mise en œuvre adaptée de la fongibilité au sein des titres hors titre 2 sur le programme 112. D’autres crédits d’intervention sont toujours sous-consommés, notamment le programme exceptionnel d’investissement en Corse (PEI Corse) pour le PITE. L’application des règles de clôture des dossiers de prime à l’aménagement du territoire reste peu homogène mais des titres de perception pour remboursement de trop perçus ont été émis. Un archivage et un suivi des subventions accordées par la DATAR aux associations ont été mis en place ainsi que des règles de versement des avances et acomptes. Enfin, l’annexe au projet de loi de finances 2014 sur l’effort financier de l’Etat en faveur des associations a été mise à jour. Les efforts engagés par les responsables de programmes pour le suivi et l’incitation à l’avancée de l’exécution sont à poursuivre.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 ##### 6. Des fonds de concours importants régulièrement reportés
 
@@ -134,7 +132,6 @@ La Cour avait recommandé de façon récurrente une révision complète des dép
 Certaines avancées ont été réalisées en 2013 à la suite des recommandations formulées par la Cour notamment le renforcement du suivi et du contrôle de la programmation et de l’exécution et la mise à jour des informations relatives aux subventions versées aux associations (programme 112). D’autres n’ont été que très partiellement suivies (suppression des indicateurs de performance relevant de la gestion) ou l’ont été trop tardivement (renouvellement de la convention de délégation de gestion pour le PITE). Enfin, certaines recommandations, notamment la révision des dépenses fiscales rattachées à la mission, ont donné lieu à des propositions de la part du responsable de programme sans qu’elles ne puissent aboutir. L’effet inverse a même été observé.
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 7 -->
 
 ##### Appréciation d’ensemble
 
@@ -157,7 +154,6 @@ Pour les deux programmes :
 \5. Renforcer le suivi et le contrôle de la programmation et de l’exécution pour le programme 112, notamment sur les restes à payer et autorisations de recyclages d’AE antérieures et le mettre en place pour le programme 162 (restitutions Chorus systématiques et fiabilisées).
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 # Introduction et présentation de la mission
 
@@ -174,7 +170,6 @@ Le programme 162 – Interventions territoriales de l’Etat (PITE) soutient qua
 La DATAR est placée sous l’autorité du Premier ministre. Précédemment mise à disposition du ministre de l’agriculture, de l’alimentation, de la pêche, de la ruralité et de l’aménagement du territoire (MAAPRAT), elle a été mise à disposition en mai 2012 du ministre de l’égalité des territoires et du logement (METL). Un arbitrage du Premier ministre en août 2012 a précisé que le programme 112 est rattaché au Premier ministre. Une note du 15 novembre 2012 diffusée par la direction du budget et la direction générale des finances publiques a par la suite précisé que le contrôleur budgétaire et comptable ministériel (CBCM) près les services du Premier ministre (SPM) visait le document de répartition initial des crédits et des emplois (DRICE) pour le programme 112. Le programme n’est plus « hybride ». La création du commissariat général à l’égalité des territoires (CGET) a été décidée le 17 juillet 2013, lors du comité interministériel de modernisation de l’action publique (CIMAP), par fusion de la DATAR, du secrétariat général du comité interministériel des villes (SG-CIV) et de l’agence nationale pour la cohésion sociale et l’égalité des chances (ACSé). Elle est devenue effective par décret du 31 mars 2014. Le CGET est  rattaché aux SPM. L’unicité du contrôle (programmation et exécution) devrait être conservée.
 
 <!-- p. 9 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 9 -->
 
 Le programme 162 est également rattaché aux services du Premier ministre (SPM). Son responsable est le secrétaire général du ministère de l’intérieur. Cependant, malgré la recommandation de la Cour de signer rapidement une nouvelle convention de délégation de gestion au ministère de l’intérieur car la précédente était caduque depuis le 31 décembre 2011, celle-ci ne l’a été que le 21 janvier 2014. Une situation identique s’était produite en 2009.
 
@@ -189,7 +184,6 @@ Le programme 162 comprend quatre BOP régionaux correspondant chacun à un plan 
 Le seuil de visa des actes appliqué pour le BOP central du programme 112 est plus élevé (2 M€) que pour celui des autres programmes (PITE ou autres programmes contrôlés par le CBCM près le SPM ou BOP régionaux du programme 112 – 400 000 €). Ce différentiel subsiste dans le nouvel arrêté d’assignation comptable pour 2014 même s’il prévoit des seuils échelonnés selon les groupes de régions identifiés.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 COUR DES COMPTES -->
 
 ##### 4- Les masses budgétaires en jeu, la nature et le montant des dépenses fiscales rattachées
 
@@ -222,7 +216,6 @@ Les dépenses fiscales rattachées à la mission sont nombreuses (26) et diverse
 [^3]: 3 Les données figurant dans le tableau divergent des extractions Chorus en ce qui concerne les crédits consommés en AE des deux programmes. La différence correspond aux retraits d'engagements non pris en compte dans la restitution Chorus. Les données budgétaires sont corrigées afin de rendre compte fidèlement de l'exercice budgétaire. 4 Elle a été définie dans le cadre des orientations définies par le comité interministériel d’aménagement et de développement du territoire et d’attractivité régionale (CIADT)
 
 <!-- p. 11 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 11 -->
 
 ##### Un pilotage partiel par la DATAR, des moyens très dispersés, des dépenses fiscales supérieures au budget de la mission
 
@@ -275,7 +268,6 @@ Les crédits subventionnant les investissements routiers, ferroviaires et portua
 D’autres financements viennent d’opérateurs de l’Etat : l’agence pour l’environnement et la maitrise de l’énergie (ADEME), l’agence de l’eau Loire-Bretagne pour financer le plan de lutte contre les algues vertes en Bretagne et plusieurs autres pour abonder différents volets du PEI Corse (notamment l’office national de l’eau et des milieux aquatiques et l’agence de l’eau Rhône-Méditerranée-Corse pour l’assainissement).
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 La diversité des contributions et l’importance des fonds de concours pour le programme 162 rendent la programmation budgétaire initiale difficile.
 
@@ -305,7 +297,6 @@ Une véritable cohérence doit être donnée à la politique d’aménagement du
 Le renforcement du suivi de l’exécution des dispositifs et du dialogue de gestion avec les BOP régionaux devrait être poursuivi. La Cour prend note de l’engagement de la DATAR sur ce point pour 2014.
 
 <!-- p. 13 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 13 -->
 
 ## I - Les dépenses de l’exercice et la gestion des crédits
 
@@ -341,7 +332,6 @@ Pour le programme 112, les écarts entre les montants des crédits mis en place 
 [^5]: 5 à hauteur de 22,35 M€ en AE et 2 M€ en CP
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 -deux transferts de crédits entrants6 ;
 
@@ -378,7 +368,6 @@ Le périmètre du programme 112 n’a pas évolué en 2013.
 Il changera en 2014. Un amendement au projet de loi de finance (PLF) 2014 permet la centralisation sur le programme 112 des crédits 6 19,10 M€ en AE et 3,20 M€ en CP au titre des PER de deuxième génération suite à arbitrage et 2,3 M€ en AE pour financement complémentaire du projet de rétablissement du caractère maritime du Mont Saint Michel 7 0,04 M€ en titre 2 en AE et CP, 10,79 M€ en AE hors titre 2 et 16,50 M€ en CP hors titre 2 8 -0,64 M€ en titre 2 en AE et CP – masse salariale devenue sans emploi et 0,1 M€ - CAS Pensions dédiés au support du futur CGET en lui transférant les emplois et crédits de fonctionnement de l’actuel SG-CIV (58 équivalents temps pleins travaillés - ETPT, 4,57 M€ en masse salariale et 1,83 M€ en crédits de fonctionnement en AE et CP, en provenance du programme 124 - Conduite et soutien des politiques sanitaires, sociales, du sport, de la jeunesse et de la vie associative) et les emplois et la masse salariale des agents de l’ACSé (51 ETPT et 4,5 M€ en masse salariale).
 
 <!-- p. 15 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 15 -->
 
 L’adoption d’un tel amendement dès le PLF 2014 dénote une anticipation de la gestion effectuée dans des délais contraints en fin d’exercice. Il pourra ainsi être rendu compte de l’exécution 2014 en année pleine. La gestion sera facilitée par la centralisation sur un seul programme des ressources allouées au fonctionnement et à la masse salariale du CGET. Enfin, un travail transitoire de création de nomenclature sur le programme 147 (SG-CIV) qui ne comporte pas de crédits de fonctionnement courant et de crédits de personnel est évité.
 
@@ -391,7 +380,6 @@ L’élaboration des hypothèses relatives aux dépenses de personnel est rendue
 Les prévisions concernant certains dispositifs d’intervention révèlent une sous-estimation. Contrairement aux années précédentes, la dynamique a finalement été engagée et les crédits disponibles se sont révélés insuffisants. C’est le cas des contrats de restructuration des sites de défense (CRSD) (disponibilité de 11,7 M€ en AE et 14,9 M€ en CP pour une consommation de 12,88 M€ et 11,80 M€) et des CPER (disponibilité de 107,15 M€ en AE et 109,84 M€ en CP pour une consommation de 111,46 M€ et 117,55 M€). Les crédits relatifs à d’autres dispositifs ont, à l’inverse, été surestimés en raison d’une exécution lente. Celle-ci était déjà constatée les années précédentes. C’est le cas des pôles de compétitivité et des « grappes d’entreprises »9 (disponibilité de 4,36 M€ en AE et 6,12 M€ en CP pour une consommation de 2,69 M€ et 5,23 M€) ainsi que les maisons de santé pluridisciplinaires (disponibilité de 9,4 M€ en AE et 6,2 M€ en CP pour une consommation de 8,23 M€ et 5,02 M€). Les crédits non consommés ont permis des redéploiements au sein des BOP régionaux sur les autres dispositifs du FNADT, principalement les CPER.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 Pour le PITE, l’exécution du PEI Corse a été surestimée alors que sa sous-consommation est récurrente. La difficulté de programmation réside ici dans l’origine extrabudgétaire de la ressource. Le PEI est financé par fonds de concours. Une réflexion est en cours pour rallonger la durée du PEI Corse.
 
@@ -421,7 +409,6 @@ Des discordances de données d’exécution, notamment en matière d’engagemen
 [^9]: 9 Regroupement d’entreprises généralement de petite taille appartenant à un même secteur d’activité
 
 <!-- p. 17 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 17 -->
 
 D’autres écarts entre le système d’information du gestionnaire de programme et Chorus avaient été critiqués les années précédentes par la Cour. Ils rendaient difficile la programmation et la connaissance des engagements de l’Etat. Dus à des erreurs d’imputations (domaine fonctionnel, activité) notamment lors de la bascule sous Chorus, ces écarts ont été considérablement réduits sur le programme 112. Grâce à la mise en œuvre d’une nouvelle convention de gestion, signée début 2013 avec les SPM, des restitutions stabilisées ont été fournies à la DATAR. Leur analyse a permis la détection d’anomalies ou d’erreurs d’imputation. Une campagne de correction des erreurs d’imputations a ainsi été effectuée sur le BOP central et dans les BOP régionaux dans le cadre du dialogue de gestion. Il n’y a désormais plus de suivi parallèle à l’outil de la part de la DATAR. La Cour prend note de l’engagement de la DATAR de poursuivre l’effort au niveau des dialogues de gestion en 2014. Le PITE pourrait utilement mettre en place un système équivalent pour mieux détecter les erreurs d’imputation.
 
@@ -436,7 +423,6 @@ Le montant total des reports demandés par la DATAR excède les 3 % prévus dans
 La fongibilité entre les crédits hors titre 2 a été utilisée par la DATAR pour permettre de répondre aux besoins de consommation plus élevés que prévus sur les contrats de défense et les CPER. Les crédits non consommés (en AE et CP), par rapport à l’enveloppe disponible, sur les maisons de santé pluridisciplinaires, les pôles de compétitivité et les grappes d’entreprises ont permis des redéploiements au sein des BOP régionaux sur les autres dispositifs du FNADT, principalement les CPER.
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 ##### 2- Des erreurs d’imputations encore présentes
 
@@ -449,7 +435,6 @@ La réserve de précaution initiale était de 14,98 M€ en AE et de 16,03 M€ 
 Sur le programme 112, la mise en réserve a été levée pour plus de 20 % en AE par dégel arbitré pour les PER et au total 57 % et 36 % en AE et CP, entrainant une réduction de l’économie prévue. Les raisons sont liées à des événements ponctuels, non anticipés (projet d’immobilier nouveau du CGET arbitré après l’été 2013) ou difficilement gérables (convergence des deux générations de contrats PER avec clôture des dossiers de première génération et besoins pour les dossiers de deuxième génération dans le cadre d’une gestion disséminée sur l’ensemble des régions et interministérielle, donc soumise à arbitrage).
 
 <!-- p. 19 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 19 -->
 
 <!-- tableau id=p019-t191 pages=19 -->
 - **Titre** : Mise en réserve et levée en fin d’exercice pour reports (P112)
@@ -482,7 +467,6 @@ Le recyclage de 9,01 M€ résulte d’une erreur de compréhension entre la DAT
 Le recyclage effectué sans autorisation sur un BOP régional a été détecté par la DATAR lors de la dernière procédure de remontée des crédits pour blocage fin décembre 2013. Le disponible en AE s’est révélé insuffisant sur ce BOP et la DATAR a ainsi constaté que ces crédits avaient été recyclés sans autorisation. Elle a demandé le retrait de dossiers engagés en 2013 afin de permettre le blocage en ré-abondant le disponible au BOP. Il n’y a pas été donné suite.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 ##### 5- Des reports importants
 
@@ -511,7 +495,6 @@ Les demandes de reports sur 2014 sont importantes pour les deux programmes.
 Pour le programme 112, il s’agit de financer plusieurs événements non anticipés ou difficilement anticipables ou gérables. Certaines erreurs auraient néanmoins pu être évitées notamment en fin de gestion sur deux BOP régionaux qui n’ont pas consommé 598 000 € d’engagements et ont demandé un report exceptionnel (soit 6 % de la demande de report en AE). Les reports sur 2014 atteignent 9 % des crédits ouverts en LFI en CP.
 
 <!-- p. 21 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 21 -->
 
 <!-- tableau id=p021-t192 pages=21 -->
 - **Titre** : Reports de 2013 sur 2014 du programme 112
@@ -535,7 +518,6 @@ Les reports de crédits non consommés sur le programme 162 concernent des créd
 Un fléchage est mis en place sur le programme 112 pour ce qui concerne les crédits dédiés aux fonds de concours. Sur le programme 162, qui comporte un montant de fonds de concours bien plus important (72 %), le ministère de l’intérieur indique que le suivi des crédits AFITF par activités ne pose pas de difficulté sous Chorus mais que le suivi mis en place par le code spécifique FDC s’avère inopérant, seul le reste à payer global ayant été basculé, au moment de la bascule des engagements juridiques dans l’outil Chorus, pour prendre la forme d’une réservation de crédits non porteuse du code FDC. Il serait ainsi impossible de rattacher le code FDC à la liquidation des engagements juridiques constitutifs de la bascule. Seuls les nouveaux engagements juridiques Chorus sont donc en capacité de porter ce fléchage. Une attention devrait être apportée à ce point dans le dialogue de gestion en raison de l’automaticité des reports des crédits de fonds de concours.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ## II - Les grandes composantes de la dépense
 
@@ -569,7 +551,6 @@ Les améliorations du suivi du schéma d’emploi par la DATAR, semblent vérifi
 Le suivi de la paye se fait toujours de manière manuelle dans des outils multiples. Le déploiement de l’application de pilotage opérationnel des emplois et de la masse salariale (POEMS) qui devait permettre d’être pleinement interopérable avec les systèmes d'information de paye de l'Etat, n’a pas été effectué bien que l’outil soit installé à la DATAR depuis début 2013. L’analyse interne, annoncée dans la note d’exécution budgétaire 2012, avec les services du Premier ministre n’a pas été menée. La DATAR indique avoir simplement amélioré l’outil interne Virtualia pour la gestion des contractuels. Elle devrait néanmoins disposer d’un outil de gestion automatique et intégré afin de pouvoir effectuer un suivi fiable et disponible à tout moment. Sa capacité à piloter sa masse salariale et à limiter les erreurs en dépend. Cette recommandation parait d’autant plus importante dans la perspective de fusion prochaine.
 
 <!-- p. 23 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 23 -->
 
 ##### 2- Une évolution des économies d’emploi en rapport avec une prévision triennale
 
@@ -591,7 +572,6 @@ Le plafond d'emplois des personnels de la DATAR a été ramené de 136 à 134 ET
 La DATAR avait obtenu en 2012 un arbitrage en faveur du report de la diminution de 3 ETP dans son schéma d’emploi de 2013 à 2014 (0 en 2013, -1 en 2014). L’objectif pour 2013 (0) a été respecté.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 <!-- tableau id=p024-t191 pages=24 -->
 - **Titre** : Exécution du schéma d’emploi
@@ -621,7 +601,6 @@ Comme en 2012, la délégation bénéficie de 31 mises à disposition dont quatr
 Les dépenses de fonctionnement (10,56 M€ en AE et 11,42 M€ en CP selon Chorus) recouvrent essentiellement (à plus de 80 %) celles de la DATAR (dont les commissariats de massifs). Elles correspondent à 3 % du montant total du budget de la mission. Si les dépenses ont diminué de 7,81 % sur le programme 112 sur la période 2011-2013, elles n’ont diminué que de 2,32 % sur l’ensemble de la mission. Les dépenses sur le programme 162 ont augmenté de 13,49 %.
 
 <!-- p. 25 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 25 -->
 
 Les erreurs d’imputation mentionnées par le ministère de l’intérieur font apparaître des écarts de 20 à 30 % avec les données Chorus. Il conviendrait de les corriger en lien avec les BOP régionaux.
 
@@ -659,7 +638,6 @@ Les crédits du titre 6 représentent 78,15 % et 90,44 % des crédits consommés
 Les crédits du titre 6 financent plusieurs dispositifs du programme 112 : la PAT, le FNADT (CPER mais aussi les pôles de compétitivité, les grappes d’entreprises, les maisons pluridisciplinaires) et quatre actions du PITE dont principalement le PEI Corse.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 La mission ne compte aucune dépense de guichet ou réglementée. Elle ne comprend que des dépenses discrétionnaires, même si des engagements contractuels existent dans le cadre des CPER. Celles-ci ont diminué de 6,30 % sur la mission entre 2012 et 2013 (-5,90 % sur le programme 112 et -8,31 % sur le programme 162). Cette réduction s’explique néanmoins essentiellement par des retraits d’engagements plutôt que par des leviers clairement identifiés et mobilisés.
 
@@ -698,7 +676,6 @@ La mission ne compte aucune dépense de guichet ou réglementée. Elle ne compre
 Comme en 2011, des dossiers de PAT ont été clos. L’application des règles relatives aux conditions de clôtures de ces dossiers reste encore peu lisible10 et peu cohérente ce que la Cour avait déjà relevé dans son rapport public de 2012. Il conviendrait d’apporter plus de transparence et d’homogénéité dans les décisions prises. En 2012, la Cour soulignait également que plus de la moitié des dossiers ne faisaient pas l’objet d’un reversement des subventions perçues. En 2013, des titres de perception visant à faire rembourser des trop-perçus par les entreprises ont été émis.
 
 <!-- p. 27 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 27 -->
 
 La Cour critiquait en 2012 la similarité des objets (études ou prestations) des subventions versées à des associations via des canaux différents (niveaux national et régional de la DATAR et commissariats de massifs) ainsi que le manque de suivi des demandes, renouvellements et versements correspondants. La DATAR s’était engagée à mettre en place un archivage et une procédure de contrôle, ce qu’elle a fait en 2013. Le courrier aux commissariats de massifs, contenant la liste des associations subventionnées et demandant un recensement de celles que les commissariats ont l’intention d’attribuer, a été envoyé en mai 2013 et les retours reçus en juin. L’envoi de ce courrier a été avancé en février 2014 de façon à permettre une détection des doublons éventuels plus en amont. L’archivage des dossiers de subvention a été mis à jour et centralisé sur le site partagé de la DATAR « Ariane » avec accès pour les différents chargés de mission de la DATAR et délégués des commissariats de massifs. Une procédure « type » comportant des règles de versements homogénéisées (avec une avance, des acomptes et un solde plutôt qu’un seul versement à la notification comme c’était le cas précédemment) a été mise en place. Enfin, la transparence de l’information du Parlement est désormais effective : l’annexe au PLF 2014 relative aux subventions versées aux associations a été mise à jour.
 
@@ -713,7 +690,6 @@ Le programme 112 compte un seul opérateur, l’AFII, placée sous la double tut
 [^10]: 10 au vu des relevés de décisions de la commission interministérielle d’aide à la localisation des activités (CIALA)
 
 <!-- p. 28 -->
-<!-- entete-page: 28 COUR DES COMPTES -->
 
 Dans les faits, la tutelle de l’AFII est principalement assurée par la direction générale du trésor qui en est le principal financeur sur le programme 134. Le rôle de la DATAR parait restreint même si sa présence dans les instances est effective. Le président de la république a par ailleurs annoncé le 17 février 2014 la fusion, d’ici l’été, de l’AFII et Ubifrance11 en un opérateur unique.
 
@@ -744,7 +720,6 @@ A la suite de la recommandation de la Cour pour 2011 et 2012 de réviser les dé
 [^11]: 11 Agence française pour le développement international des entreprises
 
 <!-- p. 29 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 29 -->
 
 Après examen en conférence fiscale, seules trois de ces dépenses ne sont plus rattachées à la DATAR. La seule suppression de dépense sur laquelle un accord avait été acquis n’a finalement pas abouti à la suite d’un amendement parlementaire en LFR. Deux nouvelles dépenses (même si elles ne sont prévues que pour des montants « nc » à ce stade) ont été rajoutées sur demande de la direction du budget. Une autre dépense a été supprimée car arrivant en fin d’incidence budgétaire.
 
@@ -763,7 +738,6 @@ Il n’a pas été détecté de problème notable en termes de régularité.
 Le DPT avait fait l’objet de quelques clarifications pour 2013. Cet effort a été poursuivi en 2014 : la quantification de la contribution du programme 181 - Prévention des risques a été ajoutée dans le DPT, le programme 157 - Handicap et dépendance a été retiré et le programme 135 - Urbanisme, territoires et amélioration de l’habitat ajouté après analyse de leur périmètre. La quantification de la participation des programmes devrait néanmoins encore être complétée et analysée, certaines de ces contributions se révélant faibles ou nulles. La réflexion mériterait d’être poursuivie en vue du prochain DPT.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 La Cour avait recommandé de façon récurrente de rechercher un ou des indicateurs pour mieux évaluer la performance de la politique d’aménagement du territoire. L’indicateur identifié par la DATAR en 2012, et permettant selon elle d’évaluer l’intégralité de la politique transversale d’aménagement du territoire (mesure de la disparité entre les produits intérieurs bruts – PIB - des régions) a été intégré au DPT 2014 après accord de la direction du budget. Il n’a cependant pas été intégré au PAP 2014, ne constituant pas un indicateur de performance. Sa nature ne permet par ailleurs pas de disposer d’un suivi immédiat, les données de PIB n’étant disponibles qu’après trois années.
 
@@ -788,7 +762,6 @@ Comme pour 2011 et 2012, la Cour souligne l’insuffisance et l’inadéquation 
 Les restes à payer sont stables mais restent d’un niveau anormalement élevé qui justifierait un suivi plus rigoureux en vue d’une résorption dans un délai raisonnable sans levée de la réserve de précaution.
 
 <!-- p. 31 -->
-<!-- entete-page: MISSION POLITIQUE DES TERRITOIRES 31 -->
 
 ## IV - Les recommandations de la Cour
 

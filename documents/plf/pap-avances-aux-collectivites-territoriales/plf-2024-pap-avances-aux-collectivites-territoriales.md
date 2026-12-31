@@ -118,7 +118,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Avances aux collectivités territoriales
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Avances aux collectivités territoriales Mission Présentation du compte PLF 2024 -->
 
 ## Présentation du compte
 
@@ -169,7 +168,6 @@ Circulaire n° BCRZ1100005J du 20 janvier 2011.
 Loi n° 2020-935 du 30 juillet 2020 de finances rectificative pour 2020, article 25.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2024 Présentation du compte Avances aux collectivités territoriales Mission 9 -->
 
 ##### OBJET
 
@@ -182,7 +180,6 @@ Ce compte de concours financiers est composé de trois sections :
 - la troisième section retrace, en dépenses et en recettes, les versements et les remboursements d’avances remboursables au titre des droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités territoriales ; l’ordonnateur principal en est le ministre chargé du budget.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Avances aux collectivités territoriales Mission Présentation stratégique de la mission PLF 2024 -->
 
 ## Présentation stratégique de la mission
 
@@ -197,7 +194,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 - les avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d’autres collectivités affectés par les conséquences économiques de l’épidémie de Covid-19 (programme 834).
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2024 Équilibre du compte et évaluation des recettes Avances aux collectivités territoriales Mission 11 -->
 
 ## Équilibre du compte et évaluation des recettes
 
@@ -232,7 +228,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 (+ : excédent ; - : charge)
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Avances aux collectivités territoriales Mission Équilibre du compte et évaluation des recettes PLF 2024 -->
 
 ##### ÉVALUATION ET JUSTIFICATION DES RECETTES
 
@@ -256,7 +251,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2024 Récapitulation des crédits et des emplois Avances aux collectivités territoriales Mission 13 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -284,7 +278,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Avances aux collectivités territoriales Mission Récapitulation des crédits et des emplois PLF 2024 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE POUR 2023, 2024, 2025 ET 2026
 
@@ -338,7 +331,6 @@ La mission « Avances aux collectivités territoriales » retrace :
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -351,7 +343,6 @@ Responsable du programme n° 832 : Avances aux collectivités et établissement
 Ce programme permet à l’État d’aider diverses collectivités qui connaissent des difficultés momentanées de trésorerie. Le programme retrace l’ensemble des opérations entrant, sous certaines conditions, dans le cadre des avances aux collectivités territoriales et établissements publics locaux.
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2024 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Présentation des crédits et des dépenses fiscales Programme n° 832 17 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -380,7 +371,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p018-t227 pages=18 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -411,7 +401,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2024 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Justification au premier euro Programme n° 832 19 -->
 
 ## Justification au premier euro
 
@@ -430,7 +419,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -462,7 +450,6 @@ Ce programme permet à l’État d’aider diverses collectivités qui connaisse
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2024 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Justification au premier euro Programme n° 832 21 -->
 
 ### Justification par action
 
@@ -502,7 +489,6 @@ La durée de ces avances ne peut pas excéder deux ans, renouvelable une fois, s
 Le taux d’intérêt des avances est généralement le taux moyen des emprunts d’État (TME) publié par la Caisse des dépôts et consignations pour les prêts à court terme, majoré de deux points en cas de renouvellement.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Programme n° 832 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p022-t161 pages=22 -->
 - **Titre** : ACTION 02 – Avances de l'article L. 2337-2 du code général des collectivités territoriales
@@ -537,7 +523,6 @@ L’article 34 de la loi n° 53-1336 du 31 décembre 1953 habilite le ministre 
 Aucun crédit n’est ouvert en 2024 au titre de cette action.
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2024 Avances aux collectivités et établissements publics, et à la Nouvelle-Calédonie Justification au premier euro Programme n° 832 23 -->
 
 <!-- tableau id=p023-t161 pages=23 -->
 - **Titre** : ACTION 04 – Avances à la Nouvelle-Calédonie, au titre de la fiscalité du nickel
@@ -563,7 +548,6 @@ Aucun crédit n’est ouvert en 2024 au titre de cette action.
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -600,7 +584,6 @@ Enfin, ce programme, sous la responsabilité du directeur général des finances
 ##### INDICATEUR 2.1 : Taux de versement des avances de TICPE (taxe intérieure de consommation des produits énergétiques) et de frais de gestion aux départements et aux régions
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2024 Avances sur le montant des impositions revenant aux régions, départements, Objectifs et indicateurs de performance communes, établissements et divers organismes Programme n° 833 27 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -639,7 +622,6 @@ Les circulaires interministérielles des 21 novembre 2006 et 20 janvier 2011, ai
 Depuis le mois de juin 2022, un processus automatisé permet d’assurer à une date certaine la mise à disposition de ces fonds pour l’ensemble des bénéficiaires.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### OBJECTIF 2 – Mettre les avances de TICPE et de frais de gestion à disposition des départements et des régions à une date certaine
 
@@ -676,7 +658,6 @@ Les circulaires interministérielles des 21 novembre 2006 et 20 janvier 2011, ai
 Le dernier taux observé pour cet indicateur étant supérieur à 99 % (2022), l’objectif pour 2024 et les années suivantes est de 100 %.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2024 Avances sur le montant des impositions revenant aux régions, départements, Présentation des crédits et des dépenses fiscales communes, établissements et divers organismes Programme n° 833 29 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -717,7 +698,6 @@ Le dernier taux observé pour cet indicateur étant supérieur à 99 % (2022), 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Présentation des crédits et des dépenses fiscales PLF 2024 -->
 
 <!-- tableau id=p030-t227 pages=30 lignes="LFI 2023|PLF 2024|Prévision indicative 2025|Prévision indicative 2026" -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE POUR 2023, 2024, 2025 ET 2026
@@ -748,7 +728,6 @@ Le dernier taux observé pour cet indicateur étant supérieur à 99 % (2022), 
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2024 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Justification au premier euro Programme n° 833 31 -->
 
 ## Justification au premier euro
 
@@ -767,7 +746,6 @@ Le dernier taux observé pour cet indicateur étant supérieur à 99 % (2022), 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2024 -->
 
 ### Dépenses pluriannuelles
 
@@ -803,7 +781,6 @@ Le dernier taux observé pour cet indicateur étant supérieur à 99 % (2022), 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLF 2024 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Justification au premier euro Programme n° 833 33 -->
 
 ### Justification par action
 
@@ -841,7 +818,6 @@ Ces prélèvements, représentant un montant global de 7 Md€ environ, sont sa
 Une description des principaux prélèvements sur fiscalité est présentée au sein du jaune budgétaire « Transferts financiers de l’État aux collectivités territoriales » annexé au projet de loi de finances pour 2024.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2024 -->
 
 <!-- tableau id=p034-t175 pages=34 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -870,7 +846,6 @@ Enfin, à compter de 2023, conformément à l’article 55 de la loi de finances
 Le montant prévu à l’action 1 est la traduction de l’ensemble de ces divers mouvements.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2024 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Justification au premier euro Programme n° 833 35 -->
 
 #### ACTION (3,8 %)
 
@@ -908,7 +883,6 @@ Cette action finance en outre la compensation au profit du département de Mayot
 Le montant des crédits à verser au titre de cette action, incluant la TICPE versée à Mayotte, devrait donc s’élever à 5,8 Md€ (hors nouvelles décentralisations du RSA).
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Programme n° 833 Justification au premier euro PLF 2024 -->
 
 #### ACTION (0,8 %)
 
@@ -936,7 +910,6 @@ Dans le cadre du pacte de confiance et de responsabilité conclu le 16 juillet 2
 Le montant attribué à chaque département est ajusté proportionnellement au poids du revenu par habitant par rapport au revenu moyen.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2024 Avances sur le montant des impositions revenant aux régions, départements, communes, établissements et divers organismes Justification au premier euro Programme n° 833 37 -->
 
 #### ACTION (0,5 %)
 
@@ -980,7 +953,6 @@ A compter de 2023, dans le cadre de la suppression de la CVAE, les frais de gest
 ##### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L'ÉCONOMIE, DES FINANCES ET DE LA SOUVERAINETÉ INDUSTRIELLE ET NUMÉRIQUE
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Présentation stratégique PLF 2024 -->
 
 ## Présentation stratégique du projet annuel de performances
 
@@ -1011,7 +983,6 @@ La stratégie de performance de ce dispositif d’avances remboursables de DMTO 
 ##### INDICATEUR 1.2 : Taux de remboursement des crédits par les collectivités bénéficiaires au 31/12/2021 et au 31/12/2022
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2024 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Objectifs et indicateurs de performance Programme n° 834 41 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1044,7 +1015,6 @@ Pour 2022, en l’absence d’avances remboursables de DMT0 opéré via le Progr
 Dans le cadre de ce dispositif, des versements sont intervenus en 2020 et un ajustement a eu lieu en 2021. Aucune dépense n’est prévue pour 2024 et au-delà.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Objectifs et indicateurs de performance PLF 2024 -->
 
 #### INDICATEUR
 
@@ -1077,7 +1047,6 @@ Pour 2023, le taux de remboursement en projection devrait être fonction de la r
 Compte tenu du faible montant restant à rembourser, le taux de remboursement est estimé à 100 %.
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2024 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les Présentation des crédits et des dépenses fiscales conséquences économiques de l'épidémie de covid-19 Programme n° 834 43 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1111,7 +1080,6 @@ Compte tenu du faible montant restant à rembourser, le taux de remboursement es
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Justification au premier euro PLF 2024 -->
 
 ## Justification au premier euro
 
@@ -1127,7 +1095,6 @@ Compte tenu du faible montant restant à rembourser, le taux de remboursement es
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2024 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Justification au premier euro Programme n° 834 45 -->
 
 ### Dépenses pluriannuelles
 
@@ -1163,7 +1130,6 @@ Totaux 0 0 0 0
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Avances remboursables de droits de mutation à titre onéreux destinées à soutenir les départements et d'autres collectivités affectés par les conséquences économiques de l'épidémie de covid-19 Programme n° 834 Justification au premier euro PLF 2024 -->
 
 ### Justification par action
 

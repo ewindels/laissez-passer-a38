@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2021
 
@@ -163,7 +162,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ## TRANSFORMATION ET FONCTION PUBLIQUES
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Transformation et fonction publiques Mission PRÉSENTATION STRATÉGIQUE DE LA MISSION PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DE LA MISSION
 
@@ -186,7 +184,6 @@ Le programme 351 « Fonds d’Accompagnement interministériel RH » (FAIRH), pi
 Le programme 352 « Innovation et transformation numériques », piloté par la direction interministérielle du numérique (DINUM), a pour objet de financer l'émergence et le développement de produits et services numériques innovants pour moderniser les services publics et permettre à l'État d'accélérer sa transformation numérique. Il cofinance notamment le recrutement d’experts au sein des équipes portant les projets d'innovation.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE DE LA MISSION Transformation et fonction publiques Mission 9 -->
 
 ### PRINCIPALES RÉFORMES
 
@@ -215,7 +212,6 @@ Le plan de relance comporte une forte dimension d’amélioration de la compéti
 la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de relance afin d’accroître le nomadisme professionnel d’une part, et de soutenir l’innovation et la transformation numérique de l’État et des territoires d’autre part.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Transformation et fonction publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ## RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS
 
@@ -255,7 +251,6 @@ la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de re
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transformation et fonction publiques Mission 11 -->
 
 ### RÉCAPITULATION DES EMPLOIS PAR PROGRAMME
 
@@ -271,7 +266,6 @@ la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de re
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Transformation et fonction publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -297,7 +291,6 @@ la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de re
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transformation et fonction publiques Mission 13 -->
 
 <!-- tableau id=p013-t114 pages=13 -->
 | Numéro et intitulé du programme ou de l'action | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -321,7 +314,6 @@ la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de re
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Transformation et fonction publiques Mission RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS PLF 2021 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -359,7 +351,6 @@ la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de re
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2021 RÉCAPITULATION DES CRÉDITS ET DES EMPLOIS Transformation et fonction publiques Mission 15 -->
 
 <!-- tableau id=p015-t114 pages=15 -->
 | Numéro et intitulé du programme ou du titre | Autorisations d'engagement › Demandées pour 2021 | Autorisations d'engagement › FdC et AdP attendus en 2021 | Crédits de paiement › Demandés pour 2021 | Crédits de paiement › FdC et AdP attendus en 2021 |
@@ -405,7 +396,6 @@ la DINUM bénéficiera, en 2021, de crédits ouverts dans le cadre du plan de re
 ### MINISTRE CONCERNÉ : BRUNO LE MAIRE, MINISTRE DE L’ÉCONOMIE, DES FINANCES ET DE LA RELANCE
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -434,7 +424,6 @@ Il s’agit dès lors de financer des opérations de restructuration immobilièr
 Pour ce faire, la direction de l’immobilier de l’État (DIE) a mis à disposition des préfectures de département, responsables de la gestion des cités administratives, son expertise pour faire face aux nombreux besoins identifiés pour ces cités administratives, en engageant une campagne volontariste de remise à niveau.
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION STRATÉGIQUE Programme n° 348 occupants 19 -->
 
 L’année 2018 a ainsi permis de compléter la connaissance technique du parc immobilier des 54 cités administratives dans lesquelles des audits techniques et énergétiques ont été lancés, afin de permettre d’identifier les sites nécessitant des interventions lourdes ainsi que la nature de ces travaux (restructuration, gros entretien renouvellement, reconstruction éventuellement sur un nouveau site). Ces audits ont été menés en 2018 par des cabinets spécialisés dans les problématiques bâtimentaires et énergétiques. Cette première étape a été suivie d’une deuxième étape, fin 2018 et au premier semestre 2019 : au niveau local, sous la responsabilité des préfets , et avec l’aide de marchés régionaux d’assistance à la définition de projet (« marchés de programmistes »), ont été élaborés des projets globaux intégrant ces problématiques et celles d’optimisation immobilière (optimisation de l’occupation des bâtiments), avec proposition de plusieurs scénarios plus ou moins ambitieux.
 
@@ -464,7 +453,6 @@ La DIE assure, tout au long de la mise en œuvre des étapes des projets, un acc
 Les projets retenus sont variés, avec dans tous les cas, une forte dimension d'amélioration de la performance énergétique. Figurent donc des cités relevant de grandes villes (Lille, Nantes, Rouen…) mais également de villes moyennes (Charleville-Mézières, Guéret, Albi…). Pour la très grande majorité des projets, il s’agit de rénovation énergétique, de mise à niveau et de restructuration immobilière, comprenant les opérations nécessaires de désamiantage le cas échéant, afin de garantir la pérennité des ouvrages. Dans certains cas, le choix a été fait, parmi plusieurs scénarios, de choisir celui d’une construction neuve innovante tant sur le plan énergétique qu’immobilier, sur un nouveau site, la cité actuelle ne pouvant pas faire l’objet d’une rénovation optimisée.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 Cette variété et cette recherche d’innovation sont le fruit des études approfondies et des échanges itératifs entre la DIE, la communauté interministérielle, en particulier le MTE, les préfets, les porteurs de projet et les administrations occupantes. L'objectif a été, pour chaque projet, d'étudier l’adéquation entre le budget global proposé, l’État bâtimentaire et les travaux de mise à niveau nécessaires, les travaux de densification, et les travaux d’amélioration de la performance énergétique. Les phases de mise en œuvre des projets constituent des opportunités pour les acteurs économiques de proposer aux porteurs de projet, des solutions innovantes complémentaires en termes de matériaux, de technologie… afin d’opter, selon un bilan coûts / avantages, pour les solutions les plus performantes.
 
@@ -485,7 +473,6 @@ La DIE a maintenu et parfois renforcé, quand cela était nécessaire, l’accom
 ### INDICATEUR 2.1 Efficience énergétique - Coût du kwhep économisé
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 21 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -524,7 +511,6 @@ Les économies d’énergie prévues dans les projets sont de deux types :
 1) des gains sur la facture énergétique des cités lauréates, grâce aux travaux impactant directement et positivement la performance énergétique des immeubles (isolation extérieure ou intérieure, changement de système de chauffage, construction de nouveaux bâtiments à faible consommation, changement des dispositifs d’éclairage, etc.) ;
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 2) des gains issus de la suppression de factures énergétiques, au titre de la libération de biens locatifs et domaniaux, actuellement occupés par des services emménageant, à l’issue des travaux, dans les cités lauréates, cités dont l’occupation est ainsi optimisée.
 
@@ -561,7 +547,6 @@ L’optimisation des surfaces occupées peut être réalisée comme suit :
 - la libération de bâtiments domaniaux ou locatifs, actuellement occupés par des services qui seront in fine installés dans la cité à l’issue des travaux et viendront la densifier (tous les projets comportent des actions de densification par libération de bâtiments, à plus ou moins grande échelle selon l’occupation actuelle et la configuration des bâtiments. Le projet d’Orléans prévoit par exemple la libération de 17 bâtiments, permettant de libérer 13 000m² de surface utile brute) ;
 
 <!-- p. 23 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 348 occupants 23 -->
 
 - pour certains projets, l’augmentation de la surface utile brute des bâtiments existants, grâce à des aménagements de locaux (combles…) (ex : Charleville-Mézières) ;
 
@@ -598,14 +583,12 @@ Cout en € du kwhep économisé = Total € investis pour les 39 projets lauré
 Celui-ci ne se prête pas à une mesure annuelle, mais davantage à une estimation en début de programme (objectif retenu une fois les 39 cités lauréates sélectionnées), actualisée chaque année en fonction de l’évolution des projets. L’objectif est de maintenir les gains prévisionnels estimés lors de l’élaboration des projets car ceux-ci ont directement conduit à leur sélection. Le suivi de l’indicateur et du maintien des objectifs définis dans les dossiers présentés par les préfets de département est assuré, en cours de mise en œuvre, par un dispositif de suivi mis en place par la DIE avec les porteurs de projets (documents de suivi interne et circulaire sur le suivi du programme 348 diffusée en mai 2019). Les résultats réels, et incidemment l’atteinte concrète de l’objectif fixé, ne pourront être mesurés qu’après la mise en service effective des cités rénovées ou construites.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
 Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE vise au maintien de l'objectif initial sur l’ensemble de la durée du programme : il doit donc être respecté au terme de la fin des travaux de la dernière des 39 cités lauréates. Par conséquent, la prévision de base actualisée pour 2021 reste de tenir sous un coût moyen de 7,1 € / kWh énergie primaire économisé.
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 25 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -634,7 +617,6 @@ Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE 
 <!-- /tableau -->
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -661,7 +643,6 @@ Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 348 occupants 27 -->
 
 <!-- tableau id=p027-t226 pages=27 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -674,7 +655,6 @@ Comme pour les indicateurs supra, le dispositif de suivi des projets par la DIE 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -700,7 +680,6 @@ Les chantiers engagés ont en effet été immédiatement interrompus à l’anno
 Ces différents impacts ont entraîné des décalages dans les calendriers de mise en œuvre des projets. À ce stade, on constate un retard de plusieurs dans la signature des différents marchés. Certaines maîtrises d’ouvrage annoncent pouvoir rattraper une partie de ce retard sur des phases ultérieures des projets (notamment sur les travaux) et d’autres, indiquent décaler la date de livraison d’autant. Néanmoins, l’incertitude liée au calendrier et aux modalités de reprise des activités, complique la réalisation de prévisions calendaires fiables. En conséquence les dépenses liées à la phase d’exécution concrète des travaux ont été initiées en 2020, et interviendront pour l’essentiel à compter de 2021.
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 29 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -746,7 +725,6 @@ sur AE nouvelles en 2021 / AE 2021
 Le montant des restes à payer au 31/12/2020 a été évalué par l'agrégation des échéanciers des projets retenus pour le financement sur le programme 348. L'écart entre l'estimation des restes à payer 2020 (233  M€ d’engagements non payés au 31/12/2020) et la différence entre les AE et CP disponibles en 2020 (700 M€) s'explique par le fonctionnement spécifique de ce programme quinquennal pour lequel la logique d’appel à projets, de sélection des meilleurs projets, et de suivi du maintien des performances annoncées, a conduit à sélectionner les projets sur la base du « pré-programme » établi pour l’élaboration du projet soumis à l’expertise de la DIE et à la CNIP.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 En effet, la sélection du projet immobilier au stade « pré-programme » par la direction de l'immobilier de l’État après avis de la CNIP, a permis de réserver les crédits correspondant au montant global de l’opération. La phase suivante du projet, « le programme », est validée par la direction de l'immobilier de l’État, notamment après vérification du maintien des engagements de performance initiaux. Ce n'est qu'après cette phase que les AE correspondant au montant total de l'opération (hormis les aléas) font l'objet d'une affectation sur tranche fonctionnelle dans le cadre du processus budgétaire.
 
@@ -755,7 +733,6 @@ Ainsi, les AE ouvertes en loi de finances 2020 devraient être affectées en qua
 S'agissant des CP prévus sur les exercices 2021, 2022 et 2023, outre l'estimation des restes à payer à hauteur de 233 M€, ils serviront à couvrir les AE affectées en 2019 et 2020.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2021 Rénovation des cités administratives et autres sites domaniaux multi-JUSTIFICATION AU PREMIER EURO Programme n° 348 occupants 31 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -798,7 +775,6 @@ En CP, le montant a été déterminé à l’aide des échéanciers établis par
 L’action 12 identifie les dépenses de gros entretien et de réhabilitation portant sur des travaux lourds à la charge du propriétaire, qui seront mises en œuvre pour la restructuration des cités administratives de l’État (travaux d’isolation par l’intérieur ou l’extérieur, changement menuiseries, réfection de toiture et étanchéité, ventilation double flux, pompes à chaleur, installation de panneaux photo-voltaïques, désamiantage…). L'action 12 comprend l'ensemble des travaux à l'exclusion des acquisitions et des constructions neuves.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Rénovation des cités administratives et autres sites domaniaux multi-occupants Programme n° 348 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les montants ont été déterminés à l’aide des échéanciers établis par les préfets et porteurs de projets. Il n'y a pas d' AE, en LFI 2021, les travaux sont inclus dans les montants affectés sur tranche fonctionnelle ouverte à l'issue de la validation du programme de travaux.
 
@@ -850,7 +826,6 @@ Comme pour les autres actions il n'y a pas d'AE en LFI 2021 car les construction
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -871,7 +846,6 @@ L’année 2018 a été marquée par la mise en place du fonds. La loi de fina
 La loi de finances pour 2019 a poursuivi la dynamique de transformation en ouvrant une nouvelle enveloppe de 245  M€ en AE. 32 lauréats ont été sélectionnés à l’issue des deux sessions de l’année (16 pour chacune). Une partie de ces projets fait appel aux technologies innovantes d'intelligence artificielle et de big data pour garantir une meilleure fiabilité des bases de la fiscalité directe locale, pour améliorer la sécurité de la navigation maritime, pour faciliter l’actualisation des cartes marines, pour le traitement des événements déclarés par les exploitants nucléaires français, etc. Les opérateurs sont représentés parmi les lauréats à l’image du soutien apporté à la modernisation du centre d'étude et d'expertise pour les risques, l'environnement, la mobilité et l'aménagement (CEREMA). Des améliorations concrètes seront permises pour les agents avec, par exemple, la création d'une interface utilisable en mobilité permettant d'accéder lors des contrôles en entreprise aux données pertinentes pour les agents de la direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). L’appui au déploiement de la télémédecine (notamment en milieu pénitentiaire ou à destination des agents des préfectures, de la police et de la gendarmerie) ainsi que l’accompagnement des usagers et de certains publics éloignés de l’emploi font également partie des thématiques qui se distinguent en 2019. Parallèlement, il a été décidé de déconcentrer une partie de l'enveloppe du fonds aux préfets de région afin d'accompagner leurs projets de transformation dans le cadre de la réforme de l'organisation territoriale de l'État. Une première enveloppe de 6 M€ a ainsi été mise à disposition des préfets de régions fin juillet 2019.
 
 <!-- p. 35 -->
-<!-- entete-page: PLF 2021 Fonds pour la transformation de l'action publique PRÉSENTATION STRATÉGIQUE Programme n° 349 35 -->
 
 Cette enveloppe a été complétée en 2020 avec la déconcentration de 28 M€ supplémentaires aux préfets de région, conformément à la circulaire du 12 juin 2019 relative à la mise en œuvre de la réforme de l'organisation territoriale de l'État. Au total, les financements attribués par le FTAP en 2019 ont atteint un peu moins de 170 M€.
 
@@ -892,7 +866,6 @@ Une nouvelle enveloppe de 50 M€ en AE sera ouverte en 2021, en tant que derni
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -930,7 +903,6 @@ Le délai moyen constaté entre la fin de l'appel à projets et la validation de
 Pour l’année 2021, l’objectif initial d’un délai d'instruction moyen en 60 jours est rétabli.
 
 <!-- p. 37 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 37 -->
 
 Un sous-indicateur relatif au pourcentage de lauréats pour lesquels le contrat est signé avant la fin de l’année civile de leur sélection est créé. Il permettra de rendre compte de la durée de la rédaction et de la signature du contrat, étape de la vie des projets qui est souvent à l’origine d’une sous-consommation des crédits. En effet, la signature du contrat conditionne la mise à disposition des crédits de la première année. Reconstitué pour les années précédentes, ce pourcentage s’établit à 26 % pour 2018 et 34 % pour 2019. Le résultat pour l’année 2018 est expliqué par les délais nécessaires à la mise en place du dispositif de contractualisation sur la première année d’existence du FTAP ainsi que sur un comité de sélection tardif pour la seconde session (31 octobre). Les résultats pour l’année 2019 connaissent une progression positive témoignant d'une meilleure appropriation du Fonds par tous les acteurs concernés, porteurs de projets et secrétariat du FTAP. Cependant, des marges importantes de progrès existent encore. Pour 2020, un quart des contrats de la première session sont déjà signés ou en cours de signature deux mois après leur sélection. Pour la seconde session 2020, en raison de la crise sanitaire, la date-limite de candidature a été reportée du 5 juin au 31 juillet et la date du comité de pilotage a été reportée de fin juillet à mi-octobre. La tenue tardive dans l’année du comité de pilotage pourrait atténuer les résultats du sous-indicateur.
 
@@ -970,7 +942,6 @@ Mode de calcul : nombre de projets ayant un impact direct sur la qualité de tra
 L'évaluation de l'impact direct se fait sur la base du lien entre le projet et l’amélioration des conditions de travail des agents. Il est précisé que certains projets ont un impact sur les usagers et sur les agents. Ils sont alors comptabilisés pour les deux sous-indicateurs.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Fonds pour la transformation de l'action publique Programme n° 349 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1009,7 +980,6 @@ Sur la base des contrats signés en 2018 avec les porteurs de projets, une écon
 Sur la base des contrats signés en 2018 et en 2019 avec les porteurs de projets, une économie pérenne d'environ 1,4 euro serait permise par chaque euro investi par le FTAP.
 
 <!-- p. 39 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonds pour la transformation de l'action publique Programme n° 349 39 -->
 
 #### Prévision 2020
 
@@ -1022,7 +992,6 @@ Les retours sur investissement attendus de l’ensemble des lauréats déjà sé
 L’estimation des économies doit néanmoins être prise avec précaution car il s'agit d'un engagement des porteurs de projets sur la base d'une prévision qui demandera à être confirmée à l'issue de la réalisation du projet. Par ailleurs, un tiers du quantum d'économies contractualisées à ce jour repose sur deux projets, ce qui renforce la volatilité de la prévision.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1047,7 +1016,6 @@ L’estimation des économies doit néanmoins être prise avec précaution car i
 <!-- /tableau -->
 
 <!-- p. 41 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonds pour la transformation de l'action publique Programme n° 349 41 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1070,7 +1038,6 @@ L’estimation des économies doit néanmoins être prise avec précaution car i
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Fonds pour la transformation de l'action publique Programme n° 349 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p042-t226 pages=42 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1090,7 +1057,6 @@ L’estimation des économies doit néanmoins être prise avec précaution car i
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLF 2021 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 43 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1106,7 +1072,6 @@ L’estimation des économies doit néanmoins être prise avec précaution car i
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1140,7 +1105,6 @@ L’estimation des économies doit néanmoins être prise avec précaution car i
 Les prévisions de décaissement du programme 349 sont susceptibles de variations et devront être mises à jour à l'aune des contrats de transformation signés avec les lauréats et de leur exécution. Le niveau des engagements non couverts par des paiements est lié à la dimension pluriannuelle du Fonds. Malgré les échéanciers théoriques contractualisés avec les lauréats, la consommation réelle des crédits dépend du rythme de déploiement du projet, avec parfois des éléments exogènes imprévus (nouvelle priorité, crise sanitaire, etc.).
 
 <!-- p. 45 -->
-<!-- entete-page: PLF 2021 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 45 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1174,7 +1138,6 @@ Les projets éligibles sont ensuite sélectionnés sur la base des cinq critère
 \2. Le caractère stratégique et novateur du projet proposé, en cohérence avec l’action du Gouvernement en matière de transformation publique (cohérence avec les priorités stratégiques ministérielles ou interministérielles, notamment déclinées dans les réformes prioritaires (OVQ), dans les feuilles de route ministérielles, dans les décisions du comité interministériel de la transformation publique (CITP) ainsi que dans les plans de transformation) ;
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Fonds pour la transformation de l'action publique Programme n° 349 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 \3. Des économies substantielles et pérennes permises par le projet, avec une cible de rendement d’un euro pérenne d’économies trois ans après l’investissement pour un euro investi par le FTAP ;
 
@@ -1201,7 +1164,6 @@ Une partie de l'enveloppe du FTAP a été déléguée aux préfets de régions p
 A enveloppe constante de 700 M€ sur le quinquennat, les 50 M€ d'autorisations d'engagement (AE) de l’année 2021 permettront de poursuivre et d'amplifier la dynamique initiée depuis 2018, à travers de nouveaux appels à projets. En parallèle, le projet de loi de finances pour 2021 prévoit l'ouverture de 158,7 M€ de crédits de paiement (CP) pour couvrir les besoins de décaissement des projets lauréats des appels à projets 2018, 2019 et 2020 ainsi que ceux des projets qui seront sélectionnés en 2021.
 
 <!-- p. 47 -->
-<!-- entete-page: PLF 2021 Fonds pour la transformation de l'action publique JUSTIFICATION AU PREMIER EURO Programme n° 349 47 -->
 
 <!-- tableau id=p047-t150 pages=47 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1231,7 +1193,6 @@ A enveloppe constante de 700 M€ sur le quinquennat, les 50 M€ d'autorisati
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1258,7 +1219,6 @@ Un comité de sélection, présidé par le directeur général de l’administra
 ### INDICATEUR 2.1 S'assurer de l'efficience des projets co-financés
 
 <!-- p. 51 -->
-<!-- entete-page: PLF 2021 Fonds d'accompagnement interministériel Ressources humaines OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 351 51 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1302,7 +1262,6 @@ Les délais d’instruction pour l’année 2020 connaîtront un allongement en 
 La prévision du taux de consommation effective des plafonds de co-financement alloués est fixée à 75 % en 2020 avec une cible à 77% en 2021 et 78% en 2022. Cette amélioration pourra s’appuyer sur la mise en place à partir de 2020 d’un suivi qualitatif et quantitatif renforcé des projets lauréats du fonds.
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### OBJECTIF
 
@@ -1343,7 +1302,6 @@ Ces trois nouveaux sous-indicateurs permettent de disposer à la fois d’une vi
 Les prévisions et cibles sont fondées sur les premiers éléments de bilan de mise en œuvre du fonds pour l’année 2019.
 
 <!-- p. 53 -->
-<!-- entete-page: PLF 2021 Fonds d'accompagnement interministériel Ressources humaines PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 351 53 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1368,7 +1326,6 @@ Les prévisions et cibles sont fondées sur les premiers éléments de bilan de 
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1391,7 +1348,6 @@ Les prévisions et cibles sont fondées sur les premiers éléments de bilan de 
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLF 2021 Fonds d'accompagnement interministériel Ressources humaines PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 351 55 -->
 
 <!-- tableau id=p055-t226 pages=55 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1406,7 +1362,6 @@ Les prévisions et cibles sont fondées sur les premiers éléments de bilan de 
 <!-- /tableau -->
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1424,7 +1379,6 @@ Les prévisions et cibles sont fondées sur les premiers éléments de bilan de 
 Le programme 351 « Fonds d’Accompagnement interministériel RH », placé sous la responsabilité du directeur général de l’administration et de la fonction publique, participe au financement de la conception et de la mise en œuvre des plans d’accompagnement en matière de ressources humaines des réformes structurelles. Les projets portés par ce programme s’inscrivent dans les plans ministériels de transformation et doivent permettre d’accompagner les agents publics dont les missions et les emplois évoluent afin notamment de permettre des mobilités fonctionnelles, géographiques, au sein de la fonction publique ou vers le secteur privé. Les projets financés portent sur des dispositifs de formation, de valorisation des compétences et des talents, d’acquisition de nouvelles compétences dans le cadre de projets professionnels, ainsi que sur des indemnités versées aux agents pour faciliter les mobilités ou les départs hors de la fonction publique.
 
 <!-- p. 57 -->
-<!-- entete-page: PLF 2021 Fonds d'accompagnement interministériel Ressources humaines JUSTIFICATION AU PREMIER EURO Programme n° 351 57 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1460,7 +1414,6 @@ Totaux 10 000 000 0 0 0
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Fonds d'accompagnement interministériel Ressources humaines Programme n° 351 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1498,7 +1451,6 @@ Totaux 10 000 000 0 0 0
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Innovation et transformation numériques Programme n° 352 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1535,7 +1487,6 @@ La stratégie du programme 352 s'articule autour de deux objectifs qui reflèten
 - Développer des méthodes de recrutement innovantes pour résoudre les défis publics.
 
 <!-- p. 61 -->
-<!-- entete-page: PLF 2021 Innovation et transformation numériques PRÉSENTATION STRATÉGIQUE Programme n° 352 61 -->
 
 ### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -1558,7 +1509,6 @@ La stratégie du programme 352 s'articule autour de deux objectifs qui reflèten
 ### INDICATEUR 2.3 Nombre d'intrapreneurs formés à la méthode Startup d'État
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Innovation et transformation numériques Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -1607,7 +1557,6 @@ Source des données :    Tableau de suivi de l’incubateur des services numéri
 Mode de calcul :    Nombre cumulé des produits lancés entre le 1er janvier et le 31 décembre de l’année N. Un “produit lancé” est compté lorsqu’une phase d’investigation aboutit sur un passage en phase de construction du produit, selon le fonctionnement décrit à https://beta.gouv.fr/approche/
 
 <!-- p. 63 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 63 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -1656,7 +1605,6 @@ La phase “Transfert” de l’incubateur vise à pérenniser des Startups d'É
 Certains de ces produits ont une visée à impact national majeur en 2020 (Mon Entreprise, SignalConso).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Innovation et transformation numériques Programme n° 352 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Par ailleurs, le fond d’accélération du financement des Startups d'État vise à co-financer des produits à fort impact nécessitant un soutien pour accélérer leur déploiement et leur impact. En 2020, 6 appels à candidatures auront été lancés et devraient permettre d’aider une vingtaine de produits. Certains seront à impact national majeur en 2021 (Aides Territoires, Résorption bidonville…).
 
@@ -1695,7 +1643,6 @@ L’appel à candidatures pour les 15 premiers recrutements du commando UX a ég
 La cible des entrepreneurs d’intérêt général et commandos UX à recruter est  ajustée en conséquence pour les deux prochaines années (60). Cette cible, ambitieuse mais réaliste, permet de garder un haut niveau d’exigence quant aux profils recrutés et de s’assurer que les projets pourront être accompagnés et suivis de manière adéquate.
 
 <!-- p. 65 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Innovation et transformation numériques Programme n° 352 65 -->
 
 ### INDICATEUR 2.2 – Nombre d'entrepreneurs d'intérêt général recrutés dans l'administration à la suite de leur défi
 
@@ -1744,7 +1691,6 @@ Le ralentissement de l’organisation des formations Alpha  dû à la crise san
 A partir de 2021, les formations reprendront selon un rythme habituel, et le nombre d’agents formés pourra croître proportionnellement aux investigations lancées.
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Innovation et transformation numériques Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -1771,7 +1717,6 @@ A partir de 2021, les formations reprendront selon un rythme habituel, et le nom
 <!-- /tableau -->
 
 <!-- p. 67 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Innovation et transformation numériques Programme n° 352 67 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -1794,7 +1739,6 @@ A partir de 2021, les formations reprendront selon un rythme habituel, et le nom
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Innovation et transformation numériques Programme n° 352 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 <!-- tableau id=p068-t226 pages=68 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -1809,7 +1753,6 @@ A partir de 2021, les formations reprendront selon un rythme habituel, et le nom
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Innovation et transformation numériques Programme n° 352 69 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -1826,7 +1769,6 @@ A partir de 2021, les formations reprendront selon un rythme habituel, et le nom
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Innovation et transformation numériques Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -1862,7 +1804,6 @@ Les restes à payer constatés au 31 décembre 2019 s’élevaient hors fonds de
 En 2021, la DINUM financera prioritairement les restes à payer de 2020 et prévoit de les solder intégralement courant 2021.
 
 <!-- p. 71 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Innovation et transformation numériques Programme n° 352 71 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -1906,7 +1847,6 @@ Le budget de titre 3 comprend  :
 - les expérimentations à mener par la DINUM à partir de 2021, à hauteur de 1 M€ (outillage et méthodes de travail pour piloter les politiques publiques par la donnée : collecte et mise en qualité des données, outils prospectifs).
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Innovation et transformation numériques Programme n° 352 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### ACTION 31,1 %
 
@@ -1946,7 +1886,6 @@ Ces recrutements correspondent principalement à des emplois d’entrepreneurs d
 ### MINISTRE CONCERNÉE : AMÉLIE DE MONTCHALIN, MINISTRE DE LA TRANSFORMATION ET DE LA FONCTION PUBLIQUES
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Fonction publique Programme n° 148 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -1977,7 +1916,6 @@ La DGAFP est à la fois garante de la cohérence statutaire et de l’animation 
 L’action de la DGAFP couvre donc l’ensemble de la politique conduite en matière de fonction publique. Les crédits du programme 148 ne rendent compte que partiellement de cette mission.
 
 <!-- p. 75 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION STRATÉGIQUE Fonction publique Programme n° 148 75 -->
 
 Les moyens financiers alloués portent, en effet, uniquement sur les trois actions interministérielles suivantes :
 
@@ -2006,7 +1944,6 @@ Au-delà des crédits alloués au programme 148, les actions prioritaires de la 
 L’ensemble des travaux lancés par le Gouvernement doit donc permettre de placer la DGAFP, en qualité de DRH de l’État, en capacité de piloter des politiques de ressources humaines profondément rénovées.
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Fonction publique Programme n° 148 PRÉSENTATION STRATÉGIQUE PLF 2021 -->
 
 <!-- tableau id=p076-t182 pages=76 -->
 - **Titre** : RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
@@ -2023,7 +1960,6 @@ L’ensemble des travaux lancés par le Gouvernement doit donc permettre de plac
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 77 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -2060,7 +1996,6 @@ Mode de calcul  : le nombre de corps actifs est obtenu par soustraction du nomb
 .
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2108,7 +2043,6 @@ En ce qui concerne l’ENA, cet indicateur correspond à un coût complet qui co
 - le coût de la formation des élèves étrangers est distingué de celui des élèves ayant réussi les concours de l’ENA. Les élèves du Cycle international long (CIL) ne sont pas rémunérés par l’École et leur scolarité n’est ni de même durée, ni de même nature.
 
 <!-- p. 79 -->
-<!-- entete-page: PLF 2021 OBJECTIFS ET INDICATEURS DE PERFORMANCE Fonction publique Programme n° 148 79 -->
 
 ### JUSTIFICATION DES PRÉVISIONS ET DE LA CIBLE
 
@@ -2147,7 +2081,6 @@ Les prestations d’action sociale interministérielle contribuent en particulie
 <!-- /tableau -->
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Fonction publique Programme n° 148 OBJECTIFS ET INDICATEURS DE PERFORMANCE PLF 2021 -->
 
 Précisions méthodologiques
 
@@ -2194,7 +2127,6 @@ La prévision actualisée 2020 est basée sur les données adressées à la DGAF
 La prévision pour 2021 prévoit une poursuite plus modeste de la baisse du coût moyen annuel de réservation d’une place en crèche car peu de marchés seront en effet renouvelés en 2021 et 2022.
 
 <!-- p. 81 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 81 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -2223,7 +2155,6 @@ La prévision pour 2021 prévoit une poursuite plus modeste de la baisse du coû
 <!-- /tableau -->
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Fonction publique Programme n° 148 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2021 -->
 
 ### 2020 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -2250,7 +2181,6 @@ La prévision pour 2021 prévoit une poursuite plus modeste de la baisse du coû
 <!-- /tableau -->
 
 <!-- p. 83 -->
-<!-- entete-page: PLF 2021 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Fonction publique Programme n° 148 83 -->
 
 <!-- tableau id=p083-t226 pages=83 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -2272,7 +2202,6 @@ La prévision pour 2021 prévoit une poursuite plus modeste de la baisse du coû
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -2309,7 +2238,6 @@ La dotation de titre 2 prévue au PLF 2021 sur l'action 1 « Formation des fonc
 L'adhésion d'établissements publics à l'action sociale interministérielle au titre de l'article 4-1 du décret n°2006-21 du 6 janvier 2006 a conduit à un transfert en PLF 2021 de 2 385 393 € en provenance de 4 programmes.
 
 <!-- p. 85 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 85 -->
 
 ### DÉPENSES PLURIANNUELLES
 
@@ -2340,7 +2268,6 @@ L'adhésion d'établissements publics à l'action sociale interministérielle au
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 Les engagements non couverts par des paiements au 31 décembre 2020 et faisant l'objet d'une couverture en CP en 2021 sont évalués à 28,5 M€ et se décomposent ainsi :
 
@@ -2369,7 +2296,6 @@ Les engagements non couverts par des paiements au 31 décembre 2020 et faisant l
 - 0,2 M€ pour les actions de communication portées par le programme.
 
 <!-- p. 87 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 87 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -2397,7 +2323,6 @@ La DGAFP assure par ailleurs la tutelle administrative, juridique et financière
 Enfin, la DGAFP contribue également au financement des actions de préparation aux concours organisées par le réseau universitaire des IPAG-CPAG (instituts et centres de préparation à l’administration générale). Une part de la subvention qui leur est versée assure également depuis 2009 le financement des classes préparatoires intégrées aux IRA (CPI).
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p088-t150 pages=88 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2441,7 +2366,6 @@ La subvention pour charges de service public permet de former chaque année 820 
 La subvention pour charges de service public de l’ENA pour 2021 a été maintenue au niveau de 2020 ce qui  permet à l’ENA de stabiliser sa situation financière et de poursuivre sa transformation.
 
 <!-- p. 89 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 89 -->
 
 ### DÉPENSES D'INTERVENTIONS : 7,1 M€ en AE et 6,3 M€ en CP
 
@@ -2471,7 +2395,6 @@ Les agents de l’État participent à la définition et au suivi des prestation
 Les prestations interministérielles d’action sociale sont de nature soit individuelle (chèques-vacances, CESU garde d’enfant, aide à l’installation des personnels), directement gérées par la DGAFP au niveau central, soit collective (logement, crèche, restauration) qui font l’objet de délégations de crédits vers le niveau déconcentré. Depuis une modification intervenue en 2012, le décret n°2006-21 du 6 janvier 2006 relatif à l’action sociale au bénéfice des agents de l’État permet aux établissements publics nationaux et aux établissements publics locaux d’enseignement d’intégrer le champ de l’action sociale interministérielle, sous réserve du règlement d’une contribution financière à due concurrence des effectifs bénéficiaires. Ainsi, l'adhésion et le retrait d'établissements publics dans l’action sociale interministérielle a conduit au transfert en PLF 2021 de 2,38 M€.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p090-t150 pages=90 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2524,7 +2447,6 @@ La prestation est attribuée sous conditions de ressources, son barème étant a
 Un montant de 8,4 M€ en AE et en CP est prévu pour 2021 pour environ 11 000 bénéficiaires.
 
 <!-- p. 91 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 91 -->
 
 ### b) Le logement d'urgence : 0,9 M€ en AE et en CP
 
@@ -2575,7 +2497,6 @@ Dans ce contexte, l’aménagement et les équipements des restaurants inter-adm
 Le montant 2021 consacré à la restauration collective s’élève à 12,7 M€ en AE et 6,5 M€ en CP (auxquels viennent s’ajouter 35 000 € de ressources supplémentaires au titre des fonds de concours).
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### DÉPENSES D'INTERVENTION
 
@@ -2629,7 +2550,6 @@ Par ailleurs, les crédits d’études et de communication, également portés p
 Le fonds d’innovation RH (FIRH), créé par la circulaire de la ministre de la Fonction publique du 22 décembre 2016, vise à soutenir l’innovation en matière RH dans la fonction publique de l’État sur la base d’un appel à projet national. Il permet le financement d’expérimentations RH interministérielles et reproductibles afin de diffuser et généraliser les pratiques RH innovantes. Ce dispositif souple permet d’être le plus en adéquation avec les priorités gouvernementales et ministérielles.
 
 <!-- p. 93 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 93 -->
 
 Le fonds d’innovation RH permet, avec des moyens limités, de jouer un fort effet de levier. Plutôt que de voir se multiplier les expérimentations ministérielles au niveau local, mobilisant des crédits ministériels, la sélection et le suivi de projets interministériels, jugés capitalisables, permet de concentrer les financements sur des dispositifs réellement innovants et donnant lieu à des livrables qui seront ensuite diffusés.
 
@@ -2656,7 +2576,6 @@ Créé par une circulaire du 22 février 2019 du secrétaire d’État auprès d
 Le FEP est piloté par la direction générale de l’administration et de la fonction publique (DGAFP), en lien avec le Service aux droits des femmes et à l’égalité (SDFE). Il continue à cofinancer des projets, à l’initiative des administrations, services déconcentrés et établissements publics de l’État, qui visent à promouvoir l’égalité professionnelle entre les femmes et les hommes, suivant les thématiques suivantes  : appui à la mise en place d’une politique de promotion de l’égalité professionnelle, dispositifs favorisant la mixité des métiers et la constitution de viviers mixtes, organisation de sensibilisations ou formations à l’égalité professionnelle, amélioration de l’articulation entre vie professionnelle et vie personnelle, actions de prévention et de lutte contre les violences sexuelles, le harcèlement et les agissements sexistes, ainsi que des études et travaux de recherche sur les inégalités de traitement entre les femmes et les hommes. Ainsi, le FEP a notamment contribué à financer des actions telles que des séminaires et théâtres-forums, la constitution de réseaux de femmes, la création de plate-formes numériques d’entraide et d’échanges pour les femmes en outre-mer, la formation et l’accompagnement de référents Egalité et de personnels en charge des recrutements, ainsi qu’une étude sur le plafond de verre dans les carrières universitaires hospitalières. Le FEP doit connaître sa troisième édition en 2021.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 ### Études et Communication : 2,6 M€ en AE et en CP
 
@@ -2673,7 +2592,6 @@ Ces crédits financent :
 - des dépenses informatiques à hauteur de 1,6 M€ en AE et en CP pour, notamment, la Place de l'emploi public (PEP), le Système d'information pour l'animation et la formation interministérielle régionale (SAFIRE), l'outil de veille juridique, la rénovation du répertoire interministériel des métiers de l'État (RIME), et des logiciels ou modules informatiques de sensibilisation sur différents thèmes (déontologie, laïcité...).
 
 <!-- p. 95 -->
-<!-- entete-page: PLF 2021 JUSTIFICATION AU PREMIER EURO Fonction publique Programme n° 148 95 -->
 
 ### SYNTHÈSE DES OPÉRATEURS DU PROGRAMME
 
@@ -2718,7 +2636,6 @@ Le schéma d'emploi 2021 de l'ENA prévoit -4 emplois permanents, -20 élèves s
 Le schéma d'emploi 2021 pour les IRA est de -2 emplois permanents.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Fonction publique Programme n° 148 JUSTIFICATION AU PREMIER EURO PLF 2021 -->
 
 <!-- tableau id=p096-t140 pages=96 -->
 - **Titre** : PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DU PROGRAMME
@@ -2738,7 +2655,6 @@ Le schéma d'emploi 2021 pour les IRA est de -2 emplois permanents.
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Fonction publique Programme n° 148 97 -->
 
 ## OPÉRATEURS
 
@@ -2791,7 +2707,6 @@ De plus, le schéma d’emploi des élèves est réajusté pour tenir compte de 
 L’élaboration du contrat d’objectifs et de moyens permettra de définir les principales orientations financières de l’École pour les trois années à venir.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Fonction publique Programme n° 148 OPÉRATEURS PLF 2021 -->
 
 <!-- tableau id=p098-t150 pages=98 -->
 - **Titre** : FINANCEMENT DE L'ÉTAT
@@ -2848,7 +2763,6 @@ Le plafond 2021 s'établit comme suit et tient compte du réajustement des effec
 Les cinq instituts régionaux d’administration (Bastia, Lille, Lyon, Metz et Nantes) constituent une même catégorie d’établissements publics administratifs de l’État, dont la tutelle est exercée par la direction générale de l’administration et de la fonction publique (DGAFP).
 
 <!-- p. 99 -->
-<!-- entete-page: PLF 2021 OPÉRATEURS Fonction publique Programme n° 148 99 -->
 
 Le réseau des instituts régionaux d’administration (IRA) représente le dispositif interministériel et mutualisé de recrutement et de formation initiale de l’encadrement intermédiaire de la filière administrative de l’État :
 
@@ -2888,7 +2802,6 @@ Le montant de la subvention pour charge de service public attribuée aux Institu
 Les IRA bénéficient par ailleurs de 796 820 € délégués par le CGET dans le cadre de la politique d'insertion des classes défavorisées pour le financement des classes préparatoires intégrées.
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Fonction publique Programme n° 148 OPÉRATEURS PLF 2021 -->
 
 ### CONSOLIDATION DES EMPLOIS DE L'OPÉRATEUR
 

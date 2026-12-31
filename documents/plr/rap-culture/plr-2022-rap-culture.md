@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -221,7 +220,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # : Culture
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Culture Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -244,7 +242,6 @@ Le budget de la mission « Culture » s’élevait à 3 490 M€ en autoris
 La consommation s’est élevée à 3 631 M€ en AE et 3 611 M€ en CP, dont 2939 M€ en AE et 2919 M€ en CP hors dépenses de personnel, et 692 M€ en AE et en CP en titre 2, ce qui représente 104 % en AE et CP des crédits ouverts en LFI 2022.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Culture Mission 11 -->
 
 Le programme 175 « Patrimoines » finance les politiques de préservation et d’enrichissement du patrimoine culturel français (musées, monuments, architectures, archéologique, archives, immatériel). En 2022, l’exécution du programme « Patrimoines » s’est élevée à 1 122 M€ en AE et 1 097 M€ en CP en 2022, ce qui représente respectivement 108 % et 107 % des crédits ouverts en LFI sur le programme.
 
@@ -265,7 +262,6 @@ Cette légère surexécution s’explique notamment par les effets de la hausse 
 Au-delà des mesures d’urgence mises en place tout au long de l’année 2022, le ministère de la Culture a poursuivi son action autour des priorités déclinées par chacun de ses programmes budgétaires, qui sont détaillés dans ce RAP.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Culture Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 <!-- tableau id=p012-t149 pages=12 lignes=AE|CP -->
 - **Titre** : CONTRIBUTION AU PLAN FRANCE RELANCE
@@ -313,7 +309,6 @@ Au-delà des mesures d’urgence mises en place tout au long de l’année 2022,
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Culture Mission 13 -->
 
 ##### OBJECTIF 3 : Favoriser un accès équitable à la culture notamment grâce au développement de l'éducation artistique et culturelle (P361)
 
@@ -328,7 +323,6 @@ Au-delà des mesures d’urgence mises en place tout au long de l’année 2022,
 <!-- /tableau -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Culture Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -373,7 +367,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Culture Mission 15 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -421,7 +414,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Culture Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -493,7 +485,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Culture Mission 17 -->
 
 <!-- p. 19 -->
 
@@ -502,7 +493,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 175 : Patrimoines
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Patrimoines Programme n° 175 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -531,7 +521,6 @@ Dans le domaine des monuments historiques, l’année 2022 a été marquée par 
 - Le fonds incitatif pour le patrimoine (FIP), financement partenarial pour les monuments historiques situés dans les communes à faibles ressources mis en place en 2019, a depuis permis de financer près de 700 opérations, dont 124 en 2022, (ex. la restauration des intérieurs de l’église Saint-Pierre à Plounévez-Moëdec dans les Côtes-d’Armor en 2022), pour un soutien du ministère de la Culture s’élevant à plus de 65 M€. Près des trois quarts des opérations concernent des communes de moins de 2 000 habitants ;
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 175 Patrimoines 21 -->
 
 - Pour la 5e édition du « loto du patrimoine », le ministère de la Culture a contribué au côté de la Fondation du patrimoine à la restauration des 460 immeubles protégés au titre des monuments historiques sélectionnés depuis 2018, dont 64 en 2022 (ex. la sécurisation des pieds des chevalements miniers à Oignies dans le Pas-de-Calais en 2022), grâce au dégel annuel exceptionnel de la réserve de précaution des crédits du programme 175, à hauteur de la TVA applicable au loto (15 M€ en 2022).
 
@@ -554,7 +543,6 @@ Face à une concurrence internationale frappant la filière française de l’ar
 S’agissant de la promotion d’une architecture de qualité, l’appel à manifestation d’intérêt intitulé « Engagés pour la qualité du logement de demain », porté par le ministère de la culture ainsi que le ministère chargé du logement et lancé en octobre 2021, a permis de désigner 97 équipes lauréates – dont 20 bénéficient d’un programme d’incubation –, choisies en fonction de leur capacité à concevoir des logements abordables conciliant qualité architecturale, qualité d’usage et sobriété écologique.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Patrimoines Programme n° 175 Bilan stratégique PLR 2022 -->
 
 La poursuite du développement du label « Architecture contemporaine remarquable » a contribué à renforcer la reconnaissance de l’héritage architectural de moins d’un siècle pour en assurer la valorisation et l’adaptation aux enjeux contemporains et aux attentes des citoyens.
 
@@ -583,7 +571,6 @@ Enfin, le ministère s’est employé à pleinement jouer son rôle d’animatio
 Dans le domaine de l’archéologie, le ministère accompagne les opérateurs d’archéologie préventive dans un contexte toujours marqué par le dynamisme de l’activité de diagnostics et de fouilles, stimulée par l’activité d’aménagement. En matière de diffusion et de valorisation, l’adhésion des publics assure le succès des journées européennes de l’archéologie entre autres et des journées du patrimoine. Les activités de médiation scientifique, d’accueil des publics sur le terrain et de programmes d’éducation artistique et culturelle trouvent toute leur place dans la politique de diffusion et de valorisation de la recherche archéologique. En matière d’archéologie sous-marine, 2022 est marquée par la mise à flot du nouveau navire hauturier du DRASSM, l’Alfred Merlin qui a assuré ses premières missions.
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 175 Patrimoines 23 -->
 
 Dans le domaine du patrimoine culturel immatériel, le ministère de la Culture travaille au renforcement et à l’animation des réseaux d’acteurs (soutien aux actions de formation, de recherche et de diffusion).
 
@@ -616,7 +603,6 @@ En ce qui concerne la recherche, le soutien à la Fondation des sciences du patr
 ##### INDICATEUR 3.2 : Taux de ressources propres des institutions patrimoniales et architecturales
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -668,7 +654,6 @@ Commentaires techniques
 Source des données  : DRAC/DAC.
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 25 -->
 
 Mode de calcul :
 
@@ -723,7 +708,6 @@ Concernant le développement des programmes de travaux d’entretien dans les mo
 En matière d’archéologie préventive, les indicateurs relatifs aux taux de prescription de diagnostics et de fouilles préventives restent à un niveau bas pour la deuxième année consécutive. Ils témoignent d’une maîtrise du nombre de prescriptions arrêtées par les services de l’État dans un contexte marqué par une forte hausse du volume de dossiers d’aménagement reçus depuis 2021, lié au dynamisme du secteur de la construction. En effet, en volume, le nombre de prescriptions de diagnostics baisse pour se rapprocher d’un niveau d’avant crise sanitaire de 2020, avec un taux de prescriptions stable compris dans la cible établie entre 6 % et 8 %. Le nombre de prescriptions de fouilles préventives est en légère hausse par rapport à 2021, bien que le taux de prescription demeure relativement bas, compris dans la cible établie entre 1,5 % et 2 %.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 1.3
 
@@ -762,7 +746,6 @@ Mode de calcul :
 2ᵉ ligne : I = I1 / I2 exprimé en % avec :
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 27 -->
 
 I1 = somme des visites des personnes de moins de 18 ans ayant fréquenté les musées nationaux, les monuments nationaux, ouverts à la visite, gérés par le CMN et du Domaine national de Chambord, de la Cité de l’architecture et du patrimoine (CAPA) + somme des scolaires accueillis par les services éducatifs des Archives nationales ;
 
@@ -830,7 +813,6 @@ N4 = nombre théorique d’heures d’ouverture au public.
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -863,7 +845,6 @@ Pour les archives nationales, l’indicateur évolue en PLF 2022 pour refléter 
 Concernant l’accessibilité physique des collections des musées nationaux dépendant du programme «  Patrimoines » (indicateur 2.2), le taux d’ouverture des salles des collections permanentes est, en 2022, en deçà de la valeur attendue des 95 %. Après deux années marquées par les effets de la pandémie de Covid-19, les musées ont enregistré en 2022 une forte reprise de la fréquentation. Dans ce contexte, les équipes des musées se sont mobilisées afin d’ouvrir un maximum d’espaces.
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 175 Patrimoines 29 -->
 
 ##### INDICATEUR 2.3
 
@@ -920,7 +901,6 @@ Source des données  :
 Comptes financiers des musées nationaux suivants : CNAC-GP, Louvre, Versailles, Rodin, Henner-Moreau, Orsay-Orangerie, Guimet, Quai Branly, Arts décoratifs, Château de Fontainebleau, MuCEM et musée Picasso. Comptes financiers du Centre des monuments nationaux (CMN), du Domaine national de Chambord et de la Cité de l’architecture et du patrimoine (CAPA).
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Patrimoines Programme n° 175 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul :
 
@@ -975,7 +955,6 @@ Concernant le taux de ressources propres des institutions patrimoniales et archi
 Il convient de souligner que la hausse de l’indicateur était attendue compte tenu de l’absence de confinement en 2022, de la poursuite du déploiement du plan de relance en 2022 mais, dans une moindre mesure qu’en 2021. Il convient également d’avoir à l’esprit que les 169 M€ apportés par l’État aux établissements via la loi de financement rectificative 2021 ont été versés dès 2021 en vue de couvrir les difficultés des établissements en 2021 et 2022. Ce décalage dans le temps a eu pour conséquence de diminuer artificiellement le taux de ressources propres 2021 et a contrario a contribué à relever le taux 2022.
 
 <!-- p. 31 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 31 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -1030,7 +1009,6 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 <!-- /tableau -->
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1077,7 +1055,6 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 33 -->
 
 <!-- tableau id=p033-t311 pages=33 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1117,7 +1094,6 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1162,7 +1138,6 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 <!-- /tableau -->
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 35 -->
 
 <!-- tableau id=p035-t136 pages=35 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -1212,7 +1187,6 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 <!-- /tableau -->
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p036-t136 pages=36 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -1253,7 +1227,6 @@ Il convient de souligner que la hausse de l’indicateur était attendue compte 
 <!-- /tableau -->
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 175 Patrimoines 37 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -1292,10 +1265,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Patrimoines Programme n° 175 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 39 -->
 
 ## Justification au premier euro
 
@@ -1340,7 +1311,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Les crédits portés au titre du programme 175 « Patrimoines » au sein du projet de loi de finances pour 2022 s’élevaient à 1 035,1 M€ en AE et 1 022,7 M€ en CP, ceux-ci ont été minorés de 432 796 € par l’amendement n° 906 portant ainsi les crédits en LFI à 1 034,7 M€ en AE et 1 022,2 M€ en CP.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1381,7 +1351,6 @@ Le budget du programme a été minoré par voie de décrets de transferts et vir
 - un virement de crédits de titre 2 d’un montant de 20 687 € en AE et CP en provenance du programme 224 « Soutien aux politiques du ministère de la culture » de la mission « Culture » et à destination du programme
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 41 -->
 
 175 (hors titre 2) « Patrimoines » de la mission « Culture », destiné au financement de la masse salariale d’un emploi transféré vers le plafond d’emploi de l’établissement public du musée d’Orsay et de l’Orangerie ;
 
@@ -1420,7 +1389,6 @@ Les crédits du programme 175 ont fait l’objet d’une annulation de 18 842 
 La loi de finances rectificative n° 2022-1499 du 1er décembre 2022 est venu abonder les crédits du programme 175 à hauteur de 15 320 907 € en AE et CP.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -1441,7 +1409,6 @@ Le programme a bénéficié en 2022 de fonds de concours et d’attributions de 
 Une réserve de précaution de 32,5 M€ en AE et de 32 M€ en CP a été appliquée dès le début de la gestion. Elle a été mobilisée au titre du décret d’avance n° 2022-512 du 7 avril 2022 à hauteur de 18,8 M€ en AE et en CP.
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 43 -->
 
 ### Dépenses pluriannuelles
 
@@ -1471,7 +1438,6 @@ Cette nouvelle génération de CPER continue de s’inscrire dans une volonté d
 Le total des mandats de négociation donné par la DGPA pour les régions métropolitaines (hors Corse) pour cette nouvelle génération s’élève à 135,4 M€. Toutes les régions, excepté la Normandie et la Corse, ont signé leur CPER en 2022, ces derniers comportant un axe ou un volet Culture qui incluent des opérations patrimoniales (restauration de monuments historiques, rénovation de musées territoriaux…).
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 ##### MARCHÉS DE PARTENARIAT
 
@@ -1493,7 +1459,6 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 45 -->
 
 <!-- tableau id=p045-t164 pages=45 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -1527,7 +1492,6 @@ Le bâtiment du CCR du MuCEM a été livré le 31 août 2012. Le coût du projet
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 Les crédits de paiement consommés en 2022 sur engagements antérieurs sont estimés à 208  729 745 M€ (P3). Ces liquidations concernent majoritairement les secteurs des monuments historiques et des musées de France.
 
@@ -1546,7 +1510,6 @@ Les restes à payer sur crédits centraux correspondent notamment au marché Che
 Les restes à payer sur les crédits gérés par les DRAC concernent essentiellement la politique d’investissement du programme en faveur de la restauration de la cathédrale de Nantes ou encore les travaux de restauration en faveur de la cathédrale de Chartres.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 47 -->
 
 ### Justification par action
 
@@ -1574,7 +1537,6 @@ Le dispositif « Autres équipements patrimoniaux », initialement doté 10 0
 La consommation s’est élevée à 2 697 580 euros en AE et 3 822 207 euros en CP sur les titres 3, 5 et 6. Cette enveloppe concerne des opérations sur des sites archéologiques, des centres d’études et de conservation ou encore des musées territoriaux. Toutes les opérations relevant de ce dispositif ont été lancées. La sous-consommation des CP est liée aux délais opérationnels, sans susciter d’inquiétude particulière pour le respect de la temporalité générale du plan de relance.
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t162 pages=48 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -1602,12 +1564,10 @@ La consommation s’est élevée à 2 697 580 euros en AE et 3 822 207 euros
 L’action 1 « Monuments historiques et patrimoine monumental » distingue les crédits d’entretien et de restauration des monuments historiques (I) et les autres crédits du patrimoine monumental (II) qui comprennent les moyens de fonctionnement accordés aux dispositifs et aux institutions œuvrant dans le domaine du patrimoine.
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 49 -->
 
 ##### I – CRÉDITS MONUMENTS HISTORIQUES (397,84 M€ en AE et 391,89 M€ en CP)
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 ##### A/ CRÉDITS MONUMENTS HISTORIQUES « HORS GRANDS PROJETS »
 
@@ -1622,7 +1582,6 @@ Ces crédits se décomposent comme suit :
 - Les crédits déconcentrés : 19,11 M€ en AE et 20,72 M€ en CP au titre de l’entretien des monuments historiques appartenant à l’État répartis sur l’ensemble du territoire.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 51 -->
 
 - Les autres crédits de fonctionnement sont constitués des subventions pour charges de service public pour le financement des travaux d’entretien du musée du Louvre (0,47 M€).
 
@@ -1653,7 +1612,6 @@ La consommation des crédits déconcentrés consacrés à la restauration des mo
 26,94 M€ en AE et 11,04 M€ en CP ont été versés aux opérateurs monuments historiques et assimilés ci-dessous au titre de leur dotation en fonds propres (hors Centre des monuments nationaux et grands projets).
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 L’écart avec la LFI, d’un montant de 28,85 M€ en AE et 11,45 M€ CP, s’explique par l’application de la réserve de précaution.
 
@@ -1680,7 +1638,6 @@ L’incendie qui a frappé la cathédrale Notre-Dame de Paris dans la nuit du 15
 Au total 63,43 M€ en AE et CP ont été exécutés sur le P175 en 2022 au titre des versements de subvention à l’EP-RNDP.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 53 -->
 
 Le financement de ces travaux de sécurisation a été permis par le rattachement, par voie de fonds de concours sur le programme 175, des dons collectés dans le cadre de la souscription nationale créée par la loi du n°  2019-803 du 29 juillet 2019.
 
@@ -1719,7 +1676,6 @@ L’écart entre la LFI et l’exécution des crédits s’élève à 4,9 M€ 
 - Les crédits déconcentrés : 0,04 M€ en CP.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 ##### 1. Dépenses d’intervention : 5,33 M€ en AE et 5,34 M€ en CP
 
@@ -1761,7 +1717,6 @@ Ces subventions, versées aux associations sur l’ensemble du territoire, visen
 <!-- /tableau -->
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 55 -->
 
 - Dépenses de fonctionnement autres que celles de personnel : 4,14 M€ en AE et 3,05 M€ en CP
 
@@ -1806,7 +1761,6 @@ Les crédits alloués aux collectivités territoriales ont permis de financer :
 - des actions de valorisation et de promotion de l’architecture pour 1,03 M€ en AE et 0,98 M€ en CP.
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 Transferts aux autres collectivités : 4,55 M€ en AE et 4,70 M€ en CP
 
@@ -1856,7 +1810,6 @@ L’écart à la LFI, d’un montant de 0,07 M€ en AE et CP s’explique par 
 <!-- /tableau -->
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 57 -->
 
 Les dépenses de fonctionnement s’élèvent à 324,84 M€ en AE et 320,34 M€ en CP.
 
@@ -1889,7 +1842,6 @@ Les subventions pour charges de service public des opérateurs se décomposent d
 Les crédits de fonctionnement pour charges de service public de ces opérateurs s’élèvent à 174,66  M€ en AE et CP. Ils sont répartis comme suit :
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 L’écart entre la LFI et l’exécution des crédits s’élève à 4,37 M€ en AE=CP et s’explique par :
 
@@ -1920,7 +1872,6 @@ L’écart entre la LFI et l’exécution des crédits s’élève à 2,66 M€
 - un complément à hauteur de 0,01 M€ en AE et CP en faveur du musée des arts décoratifs au titre de la compensation de la revalorisation du point d’indice ;
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 59 -->
 
 - un complément à hauteur de 0,82 M€ en AE et CP en faveur de l’Établissement public du Palais de la Porte Dorée au titre de la compensation de la revalorisation du point d’indice et du coût de l’indemnité inflation (0,17 M€) et au titre de diverses dépenses de fonctionnement (0,65 M€).
 
@@ -1969,7 +1920,6 @@ Ces crédits correspondent :
 Crédits déconcentrés : 31,12 M€ en AE et 25,99 M€ en CP
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 Dans le cadre de la politique territoriale du ministère, ces crédits ont notamment été utilisés au titre :
 
@@ -2005,7 +1955,6 @@ Un retrait d’engagement est à noter s’agissant du montant d’exécution en
 <!-- /tableau -->
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 61 -->
 
 <!-- tableau id=p061-t152 pages=61 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2057,7 +2006,6 @@ La subvention pour charges de service public versée à la Cité de l’architec
 - Crédits centraux : 0,63 M€ en AE=CP
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 Ces crédits ont majoritairement permis d’aider des associations agissant en faveur de la conservation et de la diffusion des archives.
 
@@ -2105,7 +2053,6 @@ Une subvention pour charges de service public a été versée au Centre des monu
 AE et CP pour des opérations d’inventaires liées aux acquisitions.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 63 -->
 
 0,03 M€ en AE et CP ont par ailleurs été exécutés en fonctionnement au titre de dépenses liées au transport d’œuvres d’art.
 
@@ -2138,7 +2085,6 @@ Ces crédits ont notamment permis les acquisitions suivantes :
 - un triptyque monumental de Yan Pei-Ming L’Impossible rencontre, en faveur du Musée Fabre (0,1 M€) ;
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 - d’un ensemble de six œuvres majeures de Gaston Chaissac en faveur du musée d’art moderne et contemporain des Sables d’Olonne (0,08 M€) ;
 
@@ -2174,7 +2120,6 @@ Au total et toutes natures de dépenses confondues, le Fonds du patrimoine a per
 <!-- /tableau -->
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 65 -->
 
 <!-- tableau id=p065-t152 pages=65 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2223,7 +2168,6 @@ Ces investissements ont principalement été réalisés dans des dépôts arché
 - Transferts aux ménages : 0,11 M€ en AE et CP
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 Ces crédits, exécutés en DRAC, ont contribué au financement d’opérations de prospections, de sondages et de fouilles archéologiques programmées en région.
 
@@ -2260,7 +2204,6 @@ Les dépenses d’opérations financières s’élèvent à 1,47 M€ en AE et 
 L’écart avec la LFI correspond à l’application de la réserve de précaution.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 67 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2386,7 +2329,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 69 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 69 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -2399,7 +2341,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Patrimoines Programme n° 175 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p070-t114 pages=70 -->
 | Opérateur Réalisation 2021 Prévision 2022 Réalisation2022 | ETPT rémunérés par ce programme ou d'autres | ETPT rémunérés par les opérateurs › sous plafond * | ETPT rémunérés par les opérateurs › hors plafond | ETPT rémunérés par les opérateurs › dont contrats aidés | ETPT rémunérés par les opérateurs › dont apprentis | ETPT rémunérés par d'autres collectivités |
@@ -2464,7 +2405,6 @@ L’écart avec la LFI correspond à l’application de la réserve de précauti
 <!-- /tableau -->
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 175 Patrimoines 71 -->
 
 <!-- tableau id=p071-t136 pages=71 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -2511,7 +2451,6 @@ Les données sur le schéma d’emplois des établissements n’ont pu être pro
 <!-- /tableau -->
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ## Opérateurs
 
@@ -2540,7 +2479,6 @@ Catherine CHEVILLOT, présidente de l’établissement public depuis le 18 mars 
 A l’issu d’un travail participatif qui s’est amorcé en septembre 2021 le projet scientifique et culturel d’établissement (PSCE) a été approuvé au conseil d’administration du 4 décembre 2022, après avis positifs du comité social et économique (CSE) et du comité d’orientation scientifique (COS). Il s’agit d’un document d’orientation à portée stratégique. La priorisation des différentes actions entre elles et leur déclinaison feront l’objet d’un plan général devant guider l’action de l’établissement (dans le cadre du contrat d’objectifs et de performance - COP et du plan pluriannuel d’investissement – PPI).
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 73 -->
 
 Sur le plan social, l’année 2022 a été marquée par la signature d’un avenant à l’accord de télétravail prévoyant la mise en place d’une indemnité de télétravail, comme pour l’ensemble des agents de la Fonction publique. Un plan unilatéral concernant l’égalité femmes-hommes a également été adopté.
 
@@ -2583,7 +2521,6 @@ S’agissant de la dotation en fonds propres, l’écart de +62 k€ entre les
 L’établissement a également bénéficié d’une délégation de crédits à hauteur de 131 k€ à partir de ce même programme dont 100 k€ au titre du classement et de l’indexation de fonds d’archives en attente (dont fonds d’archives des Archives nationales du monde du travail).
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 En outre, l’établissement s’est vu attribuer, par le programme 361 « Transmission des savoirs et démocratisation de la culture », une subvention de 94 k€ afin de compenser la mesure de gratuité en faveur de la communauté éducative (Pass Éducation), ainsi qu’une délégation de crédits à hauteur de 28 k€ à partir de ce même programme dont une subvention de 10 k€ au titre des actions menées dans le cadre de l’Été culturel et une subvention de 2  k€ au titre des mesures de lutte contre les violences et le harcèlement sexistes et sexuels et de mesures de santé pour les élèves de l’École de Chaillot.
 
@@ -2616,7 +2553,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 75 -->
 
 <!-- tableau id=p075-t141 pages=75 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -2657,7 +2593,6 @@ Le niveau du fonds de roulement diminue en conséquence par rapport au compte fi
 <!-- /tableau -->
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p076-t144 pages=76 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -2720,7 +2655,6 @@ Le niveau du fonds de roulement diminue en conséquence par rapport au compte fi
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 77 -->
 
 <!-- tableau id=p077-t141 pages=77 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -2776,7 +2710,6 @@ En ce qui concerne la ventilation des dépenses par destination, les principales
 La répartition des dépenses est relativement stable : les dépenses liées aux fonctions support représentent 45 % du total. La part des dépenses relatives à la programmation culturelle représente 20 % des dépenses, celle des dépenses dédiées aux collections en représente 11 %, celle dévolues à l’accueil des publics en représente 18 % et celle relative à l’enseignement en représente 7 %.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### Autorisations budgétaires
 
@@ -2812,7 +2745,6 @@ L’écart entre la prévision des emplois rémunérés par l’opérateur, sous
 L’établissement accueille deux apprentis qui figurent en hors plafond.
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 79 -->
 
 #### OPÉRATEUR CMN - Centre des monuments nationaux
 
@@ -2839,7 +2771,6 @@ Enfin, plusieurs projets lancés les dernières années ont poursuivi leur déve
 Conformément à la lettre de mission signée par la ministre de la Culture et adressée à Philippe BÉLAVAL, président de l’établissement, à la suite de la prolongation de son troisième mandat (décret 2021-736 du 9 juin 2021), un nouveau contrat d’objectifs et de performance a été élaboré pour couvrir la période 2022-2024. Fruit du dialogue, d’une part, entre les directions du siège et le collège des administrateurs au sein du CMN, d’autre part, entre l’établissement et ses tutelles, le projet final a été soumis au vote des membres du conseil d’administration, à l’occasion de la séance du 1er décembre 2022, qui l’ont validé en première lecture.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Un responsable RSO (responsabilité sociétale des organisations) a été nommé fin 2021. Ainsi, un état des lieux a pu être mené au sein de l’établissement tout au long de l’année suivante. Présenté au CHSCT en septembre 2022, un plan de mobilité a été élaboré pour les agents du siège, afin de respecter l’obligation règlementaire pour les structures rassemblant plus de 100 personnes sur un même site.
 
@@ -2884,7 +2815,6 @@ Enfin, un plan de sobriété énergétique a été élaboré en septembre 2022 p
 Sur le programme 175 « Patrimoines », l’écart entre les crédits votés en LFI 2022 et l’exécution 2022 s’élève à 9 015 k€ en AE=CP pour la SCSP et s’explique par :
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 81 -->
 
 - la mise en réserve de précaution (-748 k€) ;
 
@@ -2917,7 +2847,6 @@ Une dotation en fonds propres de 62 k€ en AE=CP en investissement lui a égal
 Enfin, l’établissement a bénéficié d’une subvention complémentaire de 39,3 M€ en AE=CP en fonctionnement versée par le programme 363 « Compétitivité » dans le cadre du plan de relance, au titre du soutien de l’État à la reprise d’activité ainsi que d’une subvention de 24 M€ en AE et 62 M€ en CP en investissement au titre de l’accélération de la restauration du château de Villers-Cotterêts et d’une subvention de 20 M€ en CP au titre du réinvestissement dans les monuments nationaux. Dans ce cadre, l’établissement a également bénéficié d’un transfert de 811  k€ au titre de sa participation au projet « Mondes Nouveaux » (+792 k€) ainsi que d’un transfert de 8 k€ en AE=CP au titre du soutien aux activités numériques (expérimentation de la réalité augmentée pour des visites guidées à distance, réalisation de captation à 360° de monuments pour servir de support à des visites guidées et expérimentation d’une plateforme de livestreaming pour ces vidéos) et d’un transfert de 10 k€ en AE=CP en intervention en soutien au secteur musical par les crédits déconcentrés de la DRAC PACA.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -2969,7 +2898,6 @@ En comptabilité générale, le résultat de l’année 2022 est bénéficiaire 
 La hausse des produits (+39,8 M€) procède principalement de la progression des autres produits encaissables (+31,6 M€) portée notamment par la hausse des recettes de billetterie, d’activité commerciale, de celle des produits non encaissables (+4,4 M€) ainsi que l’augmentation des subventions de l’État (+3,3 M€) reposant principalement sur la compensation versée au titre de la revalorisation du point d’indice par avance au titre de l’année 2023 et de celle des autres subventions (+432 k€).
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 83 -->
 
 La diminution des charges (-3,1 M€) réside principalement dans la baisse des charges de fonctionnement décaissables (-3,1 M€) ainsi que dans celle des charges non décaissables (-1,8 M€) tandis que les charges de personnel progressent (1,2 M€) compte tenu de la revalorisation du point d’indice intervenue en cours d’année.
 
@@ -3007,7 +2935,6 @@ Il résulte de la hausse des ressources et de la diminution des emplois, un abon
 <!-- /tableau -->
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p084-t130 pages=84 -->
 - **Unité** : (en milliers d'euros)
@@ -3071,7 +2998,6 @@ Il résulte de la hausse des ressources et de la diminution des emplois, un abon
 <!-- /tableau -->
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 85 -->
 
 <!-- tableau id=p085-t127 pages=85 -->
 - **Unité** : (en milliers d'euros)
@@ -3114,7 +3040,6 @@ La hausse des recettes (+61,1 M€) est liée d’une part à la progression de
 La diminution des dépenses (-12,5 M€) réside principalement dans la sous-exécution des dépenses d’investissement (-12,2 M€, soit -9 %) compte tenu notamment du report sur 2023 de décaissements relatifs aux travaux menés sur le château de Villers-Cotterêts dû à l’allongement de la durée de chantier ainsi qu’à des décaissement plus importants intervenus fin 2021 au titre de la finalisation des travaux de l’Hôtel de la Marine, et de celles de fonctionnement ( -3 M€, soit -5 %) du fait notamment du report sur 2023 de dépenses liées à l’exploitation de la cité internationale de la langue française (-1 M€ en CP) et à certains projets dans le cadre du dispositif Mondes Nouveaux (-2,4 M€) tandis que les dépenses de personnel progressent (+2,7 M€) compte tenu de la revalorisation du point d’indice intervenue en cours d’année.
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### Équilibre financier
 
@@ -3146,7 +3071,6 @@ Plus resserrée qu’en 2021, la consommation des emplois sous plafond traduit u
 La hausse des emplois hors-plafond de +10 ETPT provient de la mise en œuvre du programme « Mondes Nouveaux » consistant en l’installation de projets artistiques dans une sélection de monuments, ce à quoi s’ajoute un nombre plus important d’apprentis recrutés.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 87 -->
 
 #### OPÉRATEUR CNAC-GP - Centre national d'art et de culture - Georges Pompidou
 
@@ -3177,7 +3101,6 @@ Après la signature d’un protocole d’accord en 2021 avec la ville de Jersey 
 ##### Gouvernance et pilotage stratégique
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Nommé président du Centre national d’art et de culture Georges-Pompidou par décret du 30 juin 2021, Laurent LE BON, a pris ses fonctions le 19 juillet 2021. Il dispose d’une lettre de mission signée par la ministre de la Culture en date du 31 janvier 2022.
 
@@ -3217,7 +3140,6 @@ Enfin, le Centre Pompidou a poursuivi ses projets en matière de développement 
 <!-- /tableau -->
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 89 -->
 
 ##### Financement de l’État
 
@@ -3252,7 +3174,6 @@ Par ailleurs, l’établissement a bénéficié d’un transfert de 10 k€ en 
 L’établissement a bénéficié d’une subvention complémentaire de 5 M€ en AE=CP en fonctionnement et de 0,5 M€ en AE=CP en investissement, versée par le programme 363 « Compétitivité » dans le cadre du plan de relance, au titre du soutien de l’État dans le contexte de crise sanitaire. Enfin, le CNAC-GP a reçu un abondement de 41  k€ au titre du soutien pour les activités numériques.
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3304,7 +3225,6 @@ Le résultat de l’année 2022, déficitaire (-515 k€) s’améliore par rap
 La hausse des produits procède principalement d’une augmentation des subventions de l’État (+4,4  M€ compte tenu principalement de l’octroi d’une compensation au titre de la revalorisation du point d’indice (+2,2  M€) et d’une subvention exceptionnelle au titre du soutien à l’activité de l’établissement (+1,5 M€)) et, dans une moindre mesure, d’une progression des autres produits encaissables (+336 k€) due à la hausse des recettes issues de la billetterie et des activités commerciales, reflétant la reprise des activité et le retour des visiteurs après deux années de crise sanitaire, et des autres subventions (+227 k€).
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 91 -->
 
 Il en résulte, par conséquent, une capacité d’autofinancement de 141 k€ alors que les prévisions initiales anticipaient une insuffisance d’autofinancement à hauteur de 5,7 M€, soit une évolution de +5,9 M€.
 
@@ -3340,7 +3260,6 @@ Compte tenu de la progression plus importante des emplois (+25,7 M€) que des 
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p092-t130 pages=92 -->
 - **Unité** : (en milliers d'euros)
@@ -3406,7 +3325,6 @@ Compte tenu de la progression plus importante des emplois (+25,7 M€) que des 
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 93 -->
 
 <!-- tableau id=p093-t127 pages=93 -->
 - **Unité** : (en milliers d'euros)
@@ -3451,7 +3369,6 @@ La diminution des recettes réside principalement dans la baisse des autres fina
 La hausse de la SCSP comprend +5 M€ de crédits relance, enregistrés seulement en comptabilité générale, et non en comptabilité budgétaire, dans le budget initial 2022 de l’établissement. La hausse de SCSP est donc de +4  M€ en comptabilité budgétaire et +9 M€ en comptabilité générale. La progression des financements de l’État est principalement liée à l’octroi d’une compensation au titre de la revalorisation du point d’indice (2,2  M€) ainsi que d’une subvention complémentaire au titre du soutien à l’activité de l’établissement (+1,5 M€) et d’un abondement de 0,5 M€ de la dotation de 5 M€ obtenu dans le cadre du plan de relance.
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 La contraction des dépenses résulte principalement de la diminution des dépenses d’investissement (-1,5 M€, soit -7 %) et de celle des dépenses de fonctionnement (-1,3 M€, soit -2 %) et, dans une moindre mesure, de celle des dépenses de personnel (-177 k€).
 
@@ -3491,7 +3408,6 @@ S’agissant de l’effectif hors champs, le Centre Pompidou recrute des intermi
 Le musée du quai Branly-Jacques Chirac a enregistré une fréquentation annuelle de 1 005 357 visiteurs, soit une hausse de près de 63 % par rapport à 2021 (– 9 % par rapport à 2019, dernière année d’ouverture avant la crise sanitaire). Il s’agit d’un résultat très satisfaisant, au regard de la reprise progressive de l’activité et de la fréquentation après plusieurs années marquées par la crise sanitaire de la Covid-19.
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 95 -->
 
 Ce dernier est étroitement lié aux succès des expositions présentées en 2022. L’établissement a proposé une programmation exigeante et ambitieuse qui a su trouver son public, à l’image des expositions Sur la route des chefferies du Cameroun et Black Indians qui ont enregistré un niveau de fréquentation très satisfaisant avec respectivement 94 443 et 183 594 visiteurs.
 
@@ -3514,7 +3430,6 @@ En ce qui concerne les investissements, plusieurs chantiers significatifs se son
 Emmanuel KASARHÉROU, président de l’établissement public depuis le 27 mai 2020, dispose d’une lettre de mission signée, le 16 février 2021, par la Ministre de la Culture et par la Ministre de l’Enseignement supérieur, de la Recherche et de l’Innovation.
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Le contrat d’objectifs et de performance (COP) 2021-2023 de l’établissement a été adopté au conseil d’administration du 4 novembre 2021. Après un bilan 2021 dont les objectifs ont été intégralement atteints, le bilan 2022 de ce document stratégique doit être présenté lors du conseil d’administration du 22 juin 2023.
 
@@ -3558,7 +3473,6 @@ Pour la dotation en fonds propres, l’écart s’explique par l’application d
 De plus, une subvention a été versée depuis le programme 361 « Transmission des savoirs et démocratisation de la culture » au titre de la compensation de la mesure de gratuite en faveur de la communauté éducative (Pass Éducation) pour un montant de 307 k€ en AE=CP.
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 97 -->
 
 Enfin, l’établissement a perçu une subvention de 30 k€ depuis le programme 224 « Soutien aux politiques culturelles » au titre du projet de valorisation des objets et archives de la mission Dakar-Djibouti.
 
@@ -3610,7 +3524,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le résultat de l’année 2022, déficitaire (-1,2 M€), est nettement supérieur (de 3,6 M€) aux prévisions initiales (avec un résultat prévisionnel de -4,8 M€).
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Cette amélioration est due à l’effet combiné d’une sous-exécution des charges de 2,4 M€ (dont -1,2 M€ sur les charges de fonctionnement décaissables et -1,2 M€ de charges non décaissables) et à une progression des produits (+1,2 M€), laquelle est pour partie liée à la hausse des subventions de l’État (+0,6 M€) et pour autre partie à la hausse des ressources propres (+0,4 M€) reposant notamment sur une progression des recettes de billetterie et la prospection d’indemnité d’assurance dans le cadre de contentieux ainsi qu’à la hausse des autres subventions (+0,1 M€).
 
@@ -3646,7 +3559,6 @@ Il en résulte une diminution du fonds de roulement de 0,9 M€, ce qui porte s
 <!-- /tableau -->
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 99 -->
 
 <!-- tableau id=p099-t130 pages=99 -->
 - **Unité** : (en milliers d'euros)
@@ -3716,7 +3628,6 @@ Il en résulte une diminution du fonds de roulement de 0,9 M€, ce qui porte s
 <!-- /tableau -->
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p100-t250 pages=100 -->
 - **Unité** : (en milliers d'euros)
@@ -3753,7 +3664,6 @@ En ce qui concerne la ventilation des dépenses par destination, on constate une
 En exécution 2022, la répartition des dépenses (en CP) par rapport celle observée en 2021 est relativement stable  : 44 % pour la destination « fonctions support », 18 % pour la destination « collections - activités scientifiques et de recherche »; 17 % pour la destination « programmation - production culturelle »; 12 % pour la destination « bâtiments et domaines » et 9 % pour la destination « publics ».
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 101 -->
 
 ##### Autorisations budgétaires
 
@@ -3787,7 +3697,6 @@ Fin 2022, la trésorerie est prélevée de 1,1 M€. Elle s’établit ainsi à
 Les effectifs de l’établissement s’établissent à hauteur de 244,1 ETPT pour un plafond d’emplois de 250 ETPT, soit une consommation d’ ETPT de près de 98 %. L’exécution du plafond d’emplois est légèrement en baisse par rapport à celle de 2021 (245,01 ETPT consommés, l’impact de la crise ne se faisant pas ressentir directement sur les effectifs de l’établissement). La vacance frictionnelle demeure le principal facteur qui explique cette légère sous consommation.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR EPV - Etablissement public du musée et du domaine national de Versailles
 
@@ -3840,7 +3749,6 @@ Par ailleurs, l’établissement a poursuivi sa politique d’expositions hors-l
 Concernant la programmation des travaux, l’établissement a poursuivi ses chantiers de restaurations, notamment sur le clos et le couvert de la Grande Écurie, le château d’Eau, le lac et la laiterie du Hameau de la Reine, l’appartement de Madame Du Barry, le Jeu de Paume, les grilles de l’Orangerie, le Buffet d’eau et l’esplanade d’Apollon.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 103 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -3885,7 +3793,6 @@ Le schéma pluriannuel de stratégie immobilière (SPSI) a été approuvé par l
 Sur le programme 175 « Patrimoines », l’écart de +1 550 k€ entre les crédits votés en LFI 2022 et l’exécution 2022 de la SCSP s’explique par :
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 - l’application de la mise en réserve de précaution (-766 k€ en AE=CP), les montants LFI étant bruts, tandis que les notifications aux établissements sont nettes de la réserve de précaution ;
 
@@ -3914,7 +3821,6 @@ Une dotation en fonds propres de 4 M€ en AE a été également attribuée à 
 Enfin, l’établissement a bénéficié d’une subvention complémentaire de 7 M€ en AE=CP en fonctionnement versée par le programme 363 « Compétitivité » dans le cadre du plan de relance, au titre du soutien de l’État à la reprise d’activité, ainsi que d’une subvention de 19,4 M€ en AE et de 27,9 M€ en CP en investissement au titre du soutien à la réalisation d’opérations de travaux ne pouvant faire l’objet d’un financement sur ressources propres, compte tenu de l’impact de la crise sanitaire sur la trésorerie de l’établissement.
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 105 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -3966,7 +3872,6 @@ Le résultat de l’année 2022 est bénéficiaire (12,7 M€) et nettement sup
 La hausse des produits résulte principalement d’une importante augmentation des ressources propres encaissables (+36,3 M€) portée par la progression des recettes de billetterie (+25,9 M€) compte tenu du contexte de sortie de crise et de reprise du tourisme ainsi que par la hausse des mécénats (+6,3 M€), celle des recettes issues de la valorisation domaniale (+2,2 M€) et celle des autres recettes (+2,4 M€), ainsi que d’une hausse des subventions de l’État (+2,3 M€) pour compenser la revalorisation du point d’indice notamment.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 La progression des charges résulte principalement de la hausse des charges non décaissables et notamment des dotations aux amortissements et provisions (+4,5 M€) mais également de la hausse des charges de personnel (+2,8 M€) pour tenir compte de la revalorisation du point d’indice et de la mise en place de plusieurs mesures catégorielles. Les charges de fonctionnement décaissables progressent en réalité de 343  k€ sous l’effet de la hausse des dépenses de fluides notamment.
 
@@ -4004,7 +3909,6 @@ La hausse des ressources et de la baisse des emplois conduisent à constater un 
 <!-- /tableau -->
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 107 -->
 
 <!-- tableau id=p107-t130 pages=107 -->
 - **Unité** : (en milliers d'euros)
@@ -4068,7 +3972,6 @@ La hausse des ressources et de la baisse des emplois conduisent à constater un 
 <!-- /tableau -->
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p108-t140 pages=108 -->
 - **Unité** : (en milliers d'euros)
@@ -4113,7 +4016,6 @@ La hausse des recettes procède principalement de la hausse des ressources propr
 La diminution des dépenses réside principalement dans la baisse des dépenses d’investissement (-11,6 M€), liée notamment à des notifications de marchés tardives entraînant un report de leur facturation sur 2023, à une sous- consommation de l’enveloppe d’acquisitions de collections et au report de plusieurs investissements informatiques. Les dépenses de personnel progressent (+2,7 M€) pour tenir compte de la revalorisation du point d’indice, du reclassement des agents de catégorie C et de l’augmentation des socles IFSE pour l’ensemble des catégories, de même que celles de fonctionnement (+1 M€) sous l’effet principal de la hausse des dépenses d’énergie et de fluides et du reversement à Château Versailles Spectacles.
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 109 -->
 
 Fin 2022, la trésorerie est abondée de 39,7 M€. Elle s’établit ainsi à 128,4 M€ dont environ 88,6 M€ sont fléchés.
 
@@ -4151,7 +4053,6 @@ L’établissement a engagé en 2022 les travaux de restauration de la cathédra
 L’année 2022 a également vu la mise en œuvre d’actions d’information sur le déroulement du chantier et de valorisation des métiers et des savoir-faire qui contribuent à la renaissance de la cathédrale (manifestations, expositions sur les palissades, journal des donateurs…).
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Compte tenu de la spécificité de ses ressources, issues principalement de la souscription nationale, l’EP RNDP a veillé tout au long de l’année 2022 à assurer la soutenabilité financière de ses actions et à garantir, en lien avec le ministère de la Culture, la traçabilité des dons ainsi que la transparence de leur utilisation.
 
@@ -4190,7 +4091,6 @@ Sur le fondement de ce mécanisme de financement, l’EP RNDP a perçu, en 2022,
 La SCSP déléguée en gestion à l’établissement par le programme 175 s’élève à 195 k€ (et non 5,9 M€ comme l’indique le tableau ci-dessus) pour le financement du loyer de ses locaux, cité Martignac, à Paris.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 111 -->
 
 Cumulés aux 120,9 M€ de 2021, le total des versements au titre des fonds de concours provenant de la souscription nationale s’est élevé à 184,1 M€ à fin 2022.
 
@@ -4242,7 +4142,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le résultat de l’année 2022, déficitaire de -610 k€, est en amélioration de 116 k€ par rapport aux prévisions initiales qui anticipaient résultat déficitaire (-725 k€) compte tenu des modalités de comptabilisation des recettes inscrites au plan de financement retenues (approximation conventionnelle).
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 L’amélioration du résultat procède d’une diminution des produits (-3,3 M€) inférieure à la diminution des charges (-3,4 M€).
 
@@ -4284,7 +4183,6 @@ Le fonds de roulement est abondé de 2,8 M€ alors que les prévisions initial
 <!-- /tableau -->
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 113 -->
 
 <!-- tableau id=p113-t130 pages=113 -->
 - **Unité** : (en milliers d'euros)
@@ -4346,7 +4244,6 @@ Le fonds de roulement est abondé de 2,8 M€ alors que les prévisions initial
 <!-- /tableau -->
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p114-t127 pages=114 -->
 - **Unité** : (en milliers d'euros)
@@ -4391,7 +4288,6 @@ La baisse des dépenses résulte principalement de la diminution des dépenses d
 Fin 2022, la trésorerie est abondée de 3 M€. Elle s’établit ainsi à 45,5 M€.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 115 -->
 
 <!-- tableau id=p115-t136 pages=115 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -4431,7 +4327,6 @@ L’établissement assure désormais la gestion, l’exploitation, la maintenanc
 Thomas VELTER, directeur général de l’établissement depuis le 9 mars 2020, dispose d’une lettre de mission signée le 2 décembre 2021 par la ministre de la Culture et la ministre de la Transition écologique. Il exerce également les fonctions d’administrateur de l’abbaye du Mont-Saint-Michel.
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 L’élaboration du premier contrat d’objectifs et de performance (COP) de l’établissement a été lancé en 2022. Le document abouti a été approuvé lors du CA du 13 mars 2023.
 
@@ -4466,7 +4361,6 @@ Par rapport à la LFI 2022, l’exécution 2022 a été marquée par :
 - l’octroi d’une subvention complémentaire pour compenser l’évolution du point d’indice au titre de l’année 2023 (50 439 €).
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 117 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4520,7 +4414,6 @@ Cette amélioration résulte de l’effet combiné d’une hausse des produits (
 La hausse des produits est portée par la progression des autres produits encaissables (+521 k€), celle des produits non encaissables (+174 k€), la hausse des autres subventions (+97 k€) et l’augmentation des subventions de l’État (+59 k€ correspondant principalement au versement d’une compensation au titre de la revalorisation du point d’indice pour 2023).
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 La diminution des charges réside principalement dans la baisse des charges de fonctionnement décaissables ( -336 k€) et dans celle des charges de personnel (-198 k€) compte tenu du décalage de plusieurs recrutements tandis que les charges non décaissables augmentent de 216 k€.
 
@@ -4558,7 +4451,6 @@ Compte tenu d’une progression des emplois plus importante que celle des ressou
 <!-- /tableau -->
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 119 -->
 
 <!-- tableau id=p119-t130 pages=119 -->
 - **Unité** : (en milliers d'euros)
@@ -4622,7 +4514,6 @@ Compte tenu d’une progression des emplois plus importante que celle des ressou
 <!-- /tableau -->
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p120-t127 pages=120 -->
 - **Unité** : (en milliers d'euros)
@@ -4669,7 +4560,6 @@ L’augmentation des dépenses réside principalement dans la hausse des dépens
 La hausse des recettes est portée par la progression des recettes propres, correspondant au montant de l’emprunt bancaire, en raison de l’erreur d’imputation comptable (+11,5 M€) et, dans une moindre mesure, par celle des autres financements de l’État (+57 k€) compte tenu du versement d’une subvention au titre de la compensation de la revalorisation du point d’indice pour 2023 tandis que les autres financements publics diminuent (-249 k€).
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 121 -->
 
 Le montant réel des recettes budgétaires , corrigé de l’anomalie comptable, s’établit à 4 832 820 €.
 
@@ -4713,7 +4603,6 @@ L’année 2022 est marquée par une reprise de la fréquentation qui s’élè
 Près de 440 manifestations ont été organisées avec plusieurs temps forts : l’exposition L’art de la fête à la cour des Valois , d’avril à juillet, la tenue en juin du Festival de l’histoire de l’art qui a connu une augmentation de sa fréquentation de 11 % par rapport à l’édition 2019, les quatre séries de concerts organisées dans le cadre de résidence du chef d’orchestre Thomas Hengelbrock et de l’ensemble et chœur Balthazar-Neumann ainsi que de nombreux tournages et prises de vue dont la soirée du réveillon de France Télévisions.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 L’achèvement, en mai, de la restauration de l’escalier en fer-à-cheval, après 2 ans de travaux, a constitué un moment fédérateur de l’année 2022. D’un coût de 2,2 M€, ce chantier a permis de restaurer l’emblème principal du château de Fontainebleau et a entièrement été financé par le mécénat et par une importante souscription publique.
 
@@ -4751,7 +4640,6 @@ Tout au cours de l’année 2022, un important travail de concertation a été e
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 123 -->
 
 Financement de l’État
 
@@ -4780,7 +4668,6 @@ L’établissement a également bénéficié d’une subvention du programme 361
 Enfin, l’établissement a bénéficié d’une dotation en fonds propres de 164 k€ versée par le programme 224 « Soutien aux politiques culturelles » au titre du plan de rénovation des logements.
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -4832,7 +4719,6 @@ Le résultat de l’année 2022 est déficitaire (-1 M€) et est, en cela, net
 La hausse des produits est portée par la progression autres produits (+1,1  M€) qui, retraités de l’augmentation des produits non encaissables (+0,2 M€) constituent une hausse de 910 k€ portée par la hausse des recettes de billetterie et de valorisation domaniale, ainsi que par la hausse des subventions de l’État (+484  k€ principalement au titre d’un soutien à l’activité de l’établissement en cours de gestion) et malgré la diminution des autres subventions (-30 k€ du fait de l’absence de versement de la participation du Conseil régional d’Île-de-France à l’organisation du Festival de l’histoire de l’art).
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 125 -->
 
 En conséquence, le niveau de l’insuffisance d’autofinancement s’amoindrit par rapport aux prévisions initiales ( -2,4 M€ qui s’améliore de 1,4 M€) pour s’établir à -959 k€.
 
@@ -4868,7 +4754,6 @@ Il en résulte un moindre du prélèvement sur le fonds de roulement qui s’ét
 <!-- /tableau -->
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p126-t130 pages=126 -->
 - **Unité** : (en milliers d'euros)
@@ -4934,7 +4819,6 @@ Il en résulte un moindre du prélèvement sur le fonds de roulement qui s’ét
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 127 -->
 
 <!-- tableau id=p127-t127 pages=127 -->
 - **Unité** : (en milliers d'euros)
@@ -4977,7 +4861,6 @@ Le solde budgétaire de l’année 2022 est nettement supérieur aux prévisions
 L’augmentation des recettes réside principalement dans la hausse des financements de l’État (+870  k€ dont +500 k€ au titre de la SCSP pour soutenir l’activité de l’établissement en cours de gestion) ainsi que dans celle des autres financements publics (+705 k€ dont +654 k€ alloués par le ministère de la Transition écologique au titre de la poursuite de la rénovation du grand Canal) et, dans une moindre mesure, dans celle des ressources propres (+363  k€) portée par l’augmentation des recettes de billetterie (+829 k€) compte tenu du retour des visiteurs en sortie de crise sanitaire, et celle de valorisation du domaine (+136 k€ dont +123 k€ au titre de l’accueil d’une manifestation privée exceptionnelle) qui compensent notamment la diminution des recettes de mécénat (-559 k€ dont -383 k€ compte tenu du lancement tardif de la campagne « Un geste historique » visant à recueillir les fonds nécessaires à la restauration de la Porte Dorée).
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 La diminution des dépenses résulte principalement de la sous-exécution des dépenses d’investissement ( -708 k€, soit -4 %) ainsi que de la baisse des dépenses de personnel (-161 k€, soit -24 %) tandis que les dépenses de fonctionnement augmentent (+74 k€, soit +1 %).
 
@@ -5017,7 +4900,6 @@ Concernant les emplois hors plafond, l’établissement a accueilli 3 apprentis,
 2022 aura été, pour l’Inrap, malgré le contexte économique complexe, une année de très forte activité avec des résultats scientifiques, opérationnels, culturels et économiques d’excellents niveaux.
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 129 -->
 
 Ces dernières années, la reconnaissance des chercheurs de l’Inrap au sein des laboratoires universitaires s’est également renforcée et l’Inrap a été reconnu « établissement de recherche » par le ministère de l’Enseignement supérieur, de la Recherche et de l’Innovation.
 
@@ -5048,7 +4930,6 @@ Le schéma pluriannuel de stratégie immobilière 2019-2023 a été approuvé pa
 Les outils de pilotage que sont, notamment, la cartographie des risques et le plan d’action sont présentés tous les ans au Conseil d’Administration.
 
 <!-- p. 130 -->
-<!-- entete-page: 130 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p130-t149 pages=130 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -5100,7 +4981,6 @@ En investissement, l’écart s’explique par l’application de la mise en ré
 L’établissement a également bénéficié de transferts d’un montant total de 30,8 M€ au titre du financement du fonds national pour l’archéologie préventive (FNAP).
 
 <!-- p. 131 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 131 -->
 
 Sur le programme 361 « Transmission des savoirs et démocratisation de la culture », les activités de recherche ont été subventionnées à hauteur de 350 k€ compte tenu de l’application de la mise en réserve de précaution ( -9 k€ en AE=CP) et d’une diminution de 130 k€ du niveau de la subvention.
 
@@ -5135,7 +5015,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p132-t141 pages=132 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -5180,7 +5059,6 @@ Le niveau du fonds de roulement s’établit à 141,3 M€ (contre 132,8 M€ 
 <!-- /tableau -->
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 133 -->
 
 <!-- tableau id=p133-t144 pages=133 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -5241,7 +5119,6 @@ Le niveau du fonds de roulement s’établit à 141,3 M€ (contre 132,8 M€ 
 <!-- /tableau -->
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p134-t141 pages=134 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -5297,7 +5174,6 @@ Les principales variations concernant les dépenses sont les suivantes :
 En exécution 2022, la répartition des dépenses est relativement stable par rapport à 2021 mais voit la progression des dépenses relatives aux fouilles liée à la hausse d’activité. La part des opérations préventives s’élève ainsi à 54 % dont 22 % et 32 % au titre des fouilles (contre 55 % en 2021 dont 23 % au titre des diagnostics et 32 % au titre des fouilles). La part des dépenses relatives aux fonctions support représente 39 % des dépenses. La part des dépenses dévolue à la valorisation et à la diffusion culturelle (1 %) reste stable.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 135 -->
 
 ##### Autorisations budgétaires
 
@@ -5337,7 +5213,6 @@ En complément, l’établissement a bénéficié d’une autorisation suppléme
 La consommation moyenne annuelle des ETPT, tous statuts confondus, s’établit à 2 079,06 ETPT pour l’exercice 2022 (2 035 ETPT sous plafond et 44.06 ETPT hors plafond). Par rapport à 2021, la hausse des CDD de 22,12 ETPT a permis de faire face à la hausse d’activité et une activité fortement concentrée sur certaines directions interrégionales.
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR Musée des arts décoratifs
 
@@ -5378,7 +5253,6 @@ L’association, qui bénéficie de la qualité d’opérateur de l’État dans
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 137 -->
 
 ##### Financement de l’État
 
@@ -5422,7 +5296,6 @@ L’établissement a enfin bénéficié d’une subvention du programme 361 « 
 <!-- /tableau -->
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 
@@ -5459,7 +5332,6 @@ Les expositions au Fort Saint-Jean (Histoire(s) de René L. et l’Atlas en mouv
 Parallèlement, le Mucem a poursuivi sa politique d’acquisition, qui constitue un enjeu majeur pour l’établissement dans le cadre du renforcement de son axe méditerranéen, mais aussi pour la complétude des collections nationales dans des domaines qui gagnaient à être mieux représentés. . Il a ainsi acquis en 2022, 138 objets (dont 73,9 % à titre gratuit). En 2022, le Mucem s’est particulièrement intéressé aux biens témoignant des processus créatifs contemporains relatifs aux graffeurs et au DJaying (hip hop) mais également à ceux présentant un lien direct avec ses expositions en cours ou à venir (notamment la figure de l’émir Abd el-Kader).
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 139 -->
 
 Avec 40 311 élèves qui ont fréquenté le Mucem en 2022, les publics scolaires ont également réinvesti le musée, tant dans les expositions que dans les collections ou pour les séances de cinéma. Dans le cadre du dispositif «  Les Jeunes font leur musée » une classe du lycée Denis Diderot a conçu et réalisé une exposition Même pas vrai !  Présentée au Centre de Conservation et de Ressources du 16 mai au 4 novembre.
 
@@ -5501,7 +5373,6 @@ Dans le cadre de la démarche transversale pilotée par la direction de l’immo
 <!-- /tableau -->
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### Financement de l’État
 
@@ -5524,7 +5395,6 @@ De plus, 70 k€ en AE=CP ont été versée depuis le programme 361 « Transmi
 Enfin, l’établissement a bénéficié d’une subvention de 40 k€ en AE et de 25 k€ en CP à partir du programme 224 « Soutien aux politiques culturelles » au titre de la diffusion des données publiques culturelles.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 141 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -5578,7 +5448,6 @@ Les charges décaissables diminuent en réalité de -1,1 M€ par rapport aux p
 Résultant de la hausse du résultat (+2,9 M€) et d’une hausse des autres produits non encaissables (+331 k€) plus importante que la hausse des charges non décaissables (+169 k€), la capacité d’autofinancement (CAF) s’établit à
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 2,1 M€, soit une progression de 2,7 M€ par rapport aux prévisions initiales qui esquissaient une insuffisance d’autofinancement (IAF) de 591 k€.
 
@@ -5634,7 +5503,6 @@ Il en résulte un apport au fonds de roulement de 946 k€, le niveau du fonds 
 <!-- /tableau -->
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 143 -->
 
 <!-- tableau id=p143-t141 pages=143 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -5696,7 +5564,6 @@ Il en résulte un apport au fonds de roulement de 946 k€, le niveau du fonds 
 <!-- /tableau -->
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### Dépenses par destination
 
@@ -5742,7 +5609,6 @@ Fin 2022, la trésorerie est abondée de 1,06 M€. Elle s’établit ainsi à 
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 145 -->
 
 (1) La réalisation reprend la présentation du RAP 2021.
 
@@ -5773,7 +5639,6 @@ Par ailleurs, la mise en œuvre de la stratégie de Responsabilité sociétale d
 Christophe LERIBAULT, président de l’établissement public depuis le 5 octobre 2021, dispose d’une lettre de mission signée, le 31 mars 2022, par la ministre de la Culture.
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Le COP 2018-2022 est arrivé à son terme au 31 décembre 2022. Les objectifs ont été globalement atteints pour les différents indicateurs et sont présentés dans le rapport annuel de performance qui sera proposé pour vote au conseil d’administration du 14 mars 2023. Un nouveau COP 2023-2026 est actuellement en cours de finalisation avec les tutelles.
 
@@ -5825,7 +5690,6 @@ Sur le programme 175 « Patrimoines », l’écart de 905 k€ constaté pour
 En outre, une subvention a été versée depuis le programme 361 « Transmission des savoirs et démocratisation de la culture » au titre de la compensation de la mesure de gratuité en faveur de la communauté éducative (117  k€ en
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 147 -->
 
 AE=CP). L’établissement a également obtenu une délégation de 10 k€ depuis ce même programme au titre de la poursuite du projet de base de données « Salons et expositions de groupes 1673-1914 ».
 
@@ -5879,7 +5743,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le résultat en fin de gestion de l’année 2022 (12,7 M€) est bénéficiaire et nettement supérieur par rapport aux prévisions initiales (+18 M€) qui anticipaient un résultat déficitaire (-5,3 M€). Cette amélioration résulte d’une hausse des produits (+19,2 M€) plus importante que la hausse des charges (+1,2 M€). La hausse des produits est principalement portée par la hausse des ressources propres encaissables (+18,5 M€) et notamment celles liées à la billetterie et à la valorisation du domaine et soutenue par la hausse des subventions de l’État au titre notamment de la compensation de la revalorisation du point d’indice pour 2023 (+1 M€).
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 La hausse des charges réside principalement dans la progression des charges de personnel (+1,2 M€) du fait notamment de la revalorisation du point d’indice à partir de juillet 2022 tandis que les charges de fonctionnement décaissables diminuent (-1 M€).
 
@@ -5915,7 +5778,6 @@ Il en résulte un apport au fonds de roulement de 13,2 M€ alors qu’il étai
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 149 -->
 
 <!-- tableau id=p149-t130 pages=149 -->
 - **Unité** : (en milliers d'euros)
@@ -5981,7 +5843,6 @@ Il en résulte un apport au fonds de roulement de 13,2 M€ alors qu’il étai
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p150-t127 pages=150 -->
 - **Unité** : (en milliers d'euros)
@@ -6026,7 +5887,6 @@ La diminution des dépenses d’investissement résulte principalement d’une s
 La hausse des recettes est principalement liée à la progression des ressources propres (+8,1  M€, soit +21 %) et plus particulièrement à celle des recettes de billetterie compte tenu de l’amélioration du contexte sanitaire et de la reprise du tourisme (+14,9 M€) et des recettes de valorisation du domaine liées à l’exploitation d’une bâche publicitaire sur la terrasse (+2,4 M€). Ces progressions des recettes compensent la diminution observée sur les recettes de mécénat
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 151 -->
 
 (-3,6 M€) liée à la neutralisation du second versement de 5 M€ de don de l’American Friends of the Musée d’Orsay au titre du projet Orsay Grand Ouvert, ainsi que la diminution observée sur les recettes de coproductions et d’itinérance (-4,2 M€) notamment du fait du report sur 2023 d’un versement de l’Agence France Museum à l’établissement au titre de sa participation à l’exposition Impressionnisme : quelle modernité ? au musée du Louvre Abou Dhabi, ainsi que du report d’une exposition qui devait avoir lieu à Shanghai en raison du contexte sanitaire. A cela se cumule le report sur 2023 de l’encaissement des contreparties financières aux prêts d’œuvres consenties au Louvre d’Abou Dabi ( -1,6 M€). En revanche, les recettes sont tirées à la hausse par la progression de la subvention pour charges de service public au titre notamment de la compensation de la revalorisation du point d’indice pour 2023 (+1  M€, soit +3 %) tandis que les financements de l’État fléchés diminuent (-0,1 M€, soit -70 %).
 
@@ -6070,7 +5930,6 @@ Par ailleurs, l’établissement a consommé l’intégralité des autorisations
 L’année 2022 a été marquée par la sortie de la crise sanitaire et le reprise dynamique de la fréquentation dès la fin du premier trimestre.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 La levée progressive des restrictions sanitaires et de circulation ainsi que le succès des expositions temporaires ont contribué à la reprise de la fréquentation.
 
@@ -6097,7 +5956,6 @@ L’établissement dispose d’un contrat d’objectifs et de performance (COP) 
 Le musée du Louvre présente annuellement un bilan et un plan d’action achats.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 153 -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) 2018-2023 a été approuvé lors du conseil d’administration du 26 juin 2019.
 
@@ -6146,7 +6004,6 @@ Sur le programme 175, l’écart pour la SCSP de 3 054 k€ entre les crédit
 - le versement d’une subvention au titre de la compensation de la mesure de compensation partielle du dispositif de prise en charge de la protection sociale complémentaire (+365 220 €).
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Pour les dotations en fonds propres, l’écart de -4 449 k€ en AE et de +844 k€ s’explique par :
 
@@ -6189,7 +6046,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 155 -->
 
 <!-- tableau id=p155-t141 pages=155 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -6236,7 +6092,6 @@ Il en résulte un abondement du fonds de roulement (+13,2 M€) alors que les p
 <!-- /tableau -->
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p156-t144 pages=156 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6299,7 +6154,6 @@ Il en résulte un abondement du fonds de roulement (+13,2 M€) alors que les p
 <!-- /tableau -->
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 157 -->
 
 <!-- tableau id=p157-t141 pages=157 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6357,7 +6211,6 @@ Les principales variations concernent les dépenses :
 En 2022, les dépenses (CP) de fonction support représentent 54 % des dépenses de l’établissement, comme en 2021 et 2020, puisqu’elles intègrent la totalité des dépenses de personnel. La part des dépenses relatives aux bâtiments et domaines diminue légèrement et représente 28 % des dépenses tandis que celle des dépenses dévolues aux collections et activités scientifique est stable par rapport à l’année dernière et représente 10 % des dépenses, de même que celle des dépenses dédiées à la programmation et à la production culturelle qui représente 2  % des dépenses. La part des dépenses relatives au public augmente légèrement et représente 6 % des dépenses en 2022.
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### Autorisations budgétaires
 
@@ -6395,7 +6248,6 @@ Fin 2022, la trésorerie est abondée de 132,1 M€. Elle s’établit ainsi à
 Le plafond d’emplois fixé à l’établissement est respecté. La vacance sous plafond, importante, s’élève à 52  ETPT. Elle s’explique notamment par la baisse des effectifs au cours des années 2020 et 2021. L’établissement était également en attente des futures sessions de concours d’agents d’accueil et de surveillance.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 159 -->
 
 #### OPÉRATEUR Musée Guimet
 
@@ -6420,7 +6272,6 @@ Un schéma pluriannuel de stratégie immobilière renouvelé traduira également
 Par lettre de mission du 12 janvier 2022, l’inspection Générale des Affaires Culturelles (IGAC) a été mandatée pour réaliser une mission-diagnostic afin de dresser un état des lieux complet de l’activité des neuf dernières années correspondant à la précédente présidence et des enjeux du musée pour les prochaines années. Le travail de l’IGAC, achevé en mai, a été suivi d’une mission de l’Inspection générale des Finances (IGF), entre novembre 2022 et janvier 2023, portant sur le contrôle des activités de l’établissement. Ces deux rapports soulignent notamment l’opportunité de redéfinir une nécessaire vision stratégique et de pilotage, appuyée sur un modèle économique clarifié. Un plan de reconquête du public devra figurer au cœur du projet de l’établissement au moyen également d’une politique de médiation renouvelée.
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p160-t149 pages=160 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6461,7 +6312,6 @@ L’établissement a également bénéficié du versement d’une subvention com
 L’établissement a également bénéficié, dans le cadre de l’appel à projet dit « AAP Résilience » lancé le 8 avril 2022 d’une enveloppe de 206 k€, accordée par la direction de l’immobilier de l’État (DIE) sur la base du projet de l’établissement de remplacement de l’éclairage des bureaux par des sources LEDs.
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 161 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -6516,7 +6366,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p162-t144 pages=162 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6581,7 +6430,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 163 -->
 
 <!-- tableau id=p163-t141 pages=163 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6644,7 +6492,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’écart de +1 ETPT entre la prévision et l’exécution 2022 sur le plafond des emplois rémunérés par l’opérateur est lié au relèvement, en gestion, du plafond d’emploi de l’établissement (+3 ETPT).
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Le plafond des emplois rémunérés par l’État diminue, en miroir, de 3 ETP en gestion. L’écart entre l’exécution et le plafond d’emplois est donc ramené à -8 ETPT. Il résulte des vacances d’emplois constatées, faute de candidats ou du fait des délais inhérents à la procédure de recrutement.
 
@@ -6673,7 +6520,6 @@ L’établissement s’est doté d’un Document unique de cadrage des dépenses
 La modernisation des installations techniques (téléphonie, informatique, sécurité, sûreté) s’est poursuivie en 2022. L’établissement est par ailleurs parvenu à obtenir des crédits dans le cadre du plan de résilience, afin de financer le changement des fenêtres de la rue de Clichy, ce qui permettra de réaliser des économies d’énergie et d’améliorer les conditions de travail des agents.
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 165 -->
 
 <!-- tableau id=p165-t149 pages=165 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -6706,7 +6552,6 @@ Pour les dotations en fonds propres, l’écart de +29 k€ s’explique par le
 L’établissement a également bénéficié en gestion d’une subvention du programme 361 « Transmission des savoirs et démocratisation de la culture » à hauteur de 5 k€ en AE=CP afin de compenser la gratuité accordée aux personnels de l’Éducation nationale (Pass Éducation).
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -6761,7 +6606,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 167 -->
 
 <!-- tableau id=p167-t144 pages=167 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -6824,7 +6668,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p168-t141 pages=168 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -6887,7 +6730,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 L’écart de +3 ETPT entre l’autorisation et l’exécution 2022 au niveau du plafond des emplois rémunérés par l’opérateur est lié au relèvement de ce plafond en gestion afin de permettre à l’établissement de maintenir les emplois nécessaires à son fonctionnement et pourvus en 2021 (fondé de pouvoir de l’agent comptable et agents d’accueil et de surveillance).
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 169 -->
 
 Engagé depuis 2021 en faveur de la formation des jeunes, l’établissement a accueilli une apprentie chargée des publics.
 
@@ -6916,7 +6758,6 @@ Cécile DEBRAY a été nommée présidente de l’établissement le 15 novembre 
 Mis en suspens en raison de la crise sanitaire, les travaux de renouvellement du contrat d’objectifs et de performance (COP) devraient aboutir à l’adoption d’un contrat couvrant la période 2023-2025 ayant vocation à s’inscrire dans les axes du nouveau projet scientifique et culturel en cours de définition par la nouvelle présidence.
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Le schéma pluriannuel de stratégie immobilière (SPSI) de l’établissement pour la période 2019-2022 a été approuvé par le conseil d’administration du 23 novembre 2020 après avoir été validé par le ministère de la culture, la préfecture de la région Île-de-France et la direction de l’immobilier de l’État. Le musée travaille actuellement à l’élaboration d’un nouveau SPSI couvrant la période 2023-2027.
 
@@ -6959,7 +6800,6 @@ L’établissement a également bénéficié d’une subvention du programme 361
 Enfin, l’établissement a obtenu une subvention de 1 M€ en AE=CP du programme 363 « Compétitivité » dans le cadre du plan de relance, au titre du soutien de l’État à la reprise d’activité.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 171 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -7014,7 +6854,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p172-t144 pages=172 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -7077,7 +6916,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 173 -->
 
 <!-- tableau id=p173-t141 pages=173 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -7142,7 +6980,6 @@ La consommation du plafond d’emploi T3 au 31 décembre 2022 témoigne d’une 
 Les emplois hors plafond s’élèvent à 22,32 ETPT, dont 3,39 ETPT au titre des contrats aidés. L’établissement comptait en 2022 19 apprentis, correspondant à 10,5 ETPT.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 L’augmentation des effectifs hors plafond résulte notamment du financement apporté par la Fundación Almine y Bernard Ruiz-Picasso para el Arte (FABA) pour des postes accompagnant le projet de centre d’études Picasso (chef de projet, archivistes).
 
@@ -7169,7 +7006,6 @@ Les Éditions, malgré les fortes hausses de coûts (papier et énergie) ainsi q
 La Rmn-GP a pu reprendre ses activités sur l’ensemble de ses périmètres d’actions et continuer à innover notamment avec le déploiement du projet Muse dans trois villes, Maubeuge, Saint-Dizier et Barentin, ce dispositif renforçant sa présence sur l’ensemble du territoire national. Les programmes de médiation autour de l’histoire de l’art se sont poursuivis avec des propositions artistiques et culturelles permettant de toucher tous les publics.
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 175 -->
 
 En termes d’investissement, l’établissement a poursuivi la conduite du projet Nouveau Grand Palais, après la réorientation du projet arbitrée en 2020. Le chantier se déroule dans le respect du calendrier global et du budget alloué. Une attention particulière est portée sur l’ouverture du bâtiment antérieur (Nef et galeries) pour le printemps 2024 et l’accueil des Jeux olympiques et paralympiques.
 
@@ -7214,7 +7050,6 @@ Depuis le 1er janvier 2022, le contrôle économique et financier de la Rmn-GP e
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 Sur le programme 175 « Patrimoines », l’écart de +1 209 k€ en AE=CP entre les crédits votés en LFI 2022 et l’exécution 2022 pour la SCSP s’explique par :
 
@@ -7243,7 +7078,6 @@ L’établissement a également bénéficié́ de 184 k€ en AE=CP de subventi
 Enfin, l’établissement a bénéficié d’une subvention complémentaire de 10 M€ en AE=CP en fonctionnement, versée par le programme 363 « Compétitivité » dans le cadre du plan de relance, au titre du soutien de l’État à la reprise d’activité. Il a également bénéficié d’une dotation en fonds propre de 2  M€ en AE=CP à partir de ce même programme afin de poursuivre les travaux du Nouveau grand Palais en dépit du contexte inflationniste.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 177 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -7293,7 +7127,6 @@ Le résultat net de la RMN-GP, déficitaire (-7,9 M€), s’améliore par rapp
 L’augmentation des produits (+26,6 M€) résulte principalement de la hausse des autres produits encaissables (+18,8 M€) reposant sur la progression des recettes liées aux activités commerciales (+15,3 M€) et notamment la hausse du chiffre d’affaire des librairies-boutique et sur celle des recettes de valorisation domaniale (+2  M€) et, dans une moindre mesure, de la hausse des produits non encaissables (+5,4 M€) compte tenu de la fin des mises au rebut des biens du Grand Palais dans le cadre de la restauration du bâtiment, ainsi que de celle des subventions de l’État
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 (+2,3 M€) notamment pour compenser la revalorisation du point d’indice (+1 M€). Les autres subventions augmentent également de 153 k€.
 
@@ -7329,7 +7162,6 @@ Il en résulte une diminution du prélèvement sur le fond de roulement (-5,2 M
 <!-- /tableau -->
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 179 -->
 
 <!-- tableau id=p179-t136 pages=179 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7367,7 +7199,6 @@ Au Palais, l’année 2022 a été l’occasion de valoriser davantage le patrim
 Des travaux, visant notamment à des efforts en termes énergétiques se sont achevés ou ont été poursuivis. Deux opérations financées par le « plan de relance pour la rénovation énergétique des bâtiments de l’État » se sont terminées en 2022 avec les travaux de chauffage, ventilation, climatisation des espaces du musée et le remplacement des anciennes chaudières à gaz par le raccordement au réseau de chauffage urbain (CPCU). Deux autres opérations s’achèveront en 2023 : le remplacement des lanterneaux en toiture et l’éclairage du futur parcours permanent du Musée dont la réouverture est prévue en juin.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -7413,7 +7244,6 @@ Le mandat de Pap NDIAYE, directeur général, a pris fin en mai 2022 du fait de 
 <!-- /tableau -->
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 181 -->
 
 ##### Financement de l’État
 
@@ -7444,7 +7274,6 @@ L’établissement a également bénéficié d’une subvention complémentaire 
 Enfin, l’établissement a bénéficié d’une délégation de crédits de 80 k€ en CP à partir du programme 363 « Compétitivité » dans le cadre du plan de relance et plus particulièrement du programme de soutien à la conception et à la réalisation de projets artistiques intitulé « Mondes nouveaux ».
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -7496,7 +7325,6 @@ Le résultat de l’année 2022, déficitaire (-221 k€), est en amélioration
 La hausse des charges réside principalement dans la hausse des dotations aux amortissements (+429 k€ compte tenu, notamment, de l’intégration à l’actif du bilan des travaux du socle) tandis que les charges de personnel augmentent de 30 k€ et les charges de fonctionnement décaissables de 96 k€ par rapport aux prévisions initiales, traduisant l’accroissement des activités culturelles proposées par l’établissement, ainsi que l’impact de l’inflation pesant en particulier lors des renouvellements de marchés et sur les coûts de l’énergie et celui de la revalorisation du point d’indice et malgré le calibrage contraint ainsi qu’une forte maîtrise des dépenses
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 183 -->
 
 L’augmentation des produits réside principalement dans la hausse des subventions de l’État (+1,1 M€) tandis que les autres subventions augmentent de 205 k€ et que les autres produits encaissables augmentent de 10 k€, retraitées de la diminution des produits non encaissables (-34 k€). Les produits réalisés par l’établissement sont relativement stables par rapport aux prévisions et en amélioration par rapport à l’an dernier, pour atteindre 1,4 M€ (+0,4 M€).
 
@@ -7534,7 +7362,6 @@ Compte tenu de la stabilité des ressources et de la diminution des emplois, le 
 <!-- /tableau -->
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p184-t130 pages=184 -->
 - **Unité** : (en milliers d'euros)
@@ -7602,7 +7429,6 @@ Compte tenu de la stabilité des ressources et de la diminution des emplois, le 
 <!-- /tableau -->
 
 <!-- p. 185 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 175 Patrimoines 185 -->
 
 <!-- tableau id=p185-t127 pages=185 -->
 - **Unité** : (en milliers d'euros)
@@ -7649,7 +7475,6 @@ La progression des recettes est principalement portée par la hausse des finance
 Fin 2022, la trésorerie est abondée de 1,3 M€. Elle s’établit ainsi à 8,4 M€ mais la majeure partie est fléchée ou destinée aux financement des travaux reportés et/ou urgemment prioritaires
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Patrimoines Programme n° 175 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p186-t136 pages=186 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -7683,7 +7508,6 @@ L’établissement n’a pas d’emplois hors plafond.
 # PROGRAMME 131 : Création
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Création Programme n° 131 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -7722,7 +7546,6 @@ Lancé en 2021, le plan auteurs 2021-2022 du ministère de la Culture comprend 1
 Sur les 15 mesures que comporte ce plan, 10 ont ainsi été entièrement mises en œuvre et 5 autres font encore l’objet de travaux qui se poursuivront en 2023.
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 131 Création 189 -->
 
 ##### Le renforcement des politiques de la création dans les territoires
 
@@ -7743,7 +7566,6 @@ A l’instar des autres lieux de la création, les établissements nationaux du 
 Le ministère a poursuivi les chantiers de travaux en cours, avec notamment le récolement et le conditionnement des collections du Centre national des arts plastiques (Cnap) en vue du relogement à terme de cet établissement à Pantin dans les prochaines années. L’opération de rénovation complète de la salle Jean Vilar au Théâtre national de Chaillot lancée fin 2021 s’est poursuivie et devrait être achevée en 2025. Ces travaux permettront d’améliorer la performance énergétique globale du bâtiment et de réaliser des économies d’énergie.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Création Programme n° 131 Bilan stratégique PLR 2022 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -7768,7 +7590,6 @@ Le ministère a poursuivi les chantiers de travaux en cours, avec notamment le r
 ##### INDICATEUR 4.2 : Intensité de représentation et de diffusion des spectacles
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 131 Création 191 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7819,7 +7640,6 @@ Les données des centres dramatiques nationaux n’ont pas pu être récoltées 
 Le taux de création pour sept opérateurs (cf sources de données) du spectacle vivant diminue de 3 points par rapport à 2021 pour s’établir à 45,13 % des places mises à la vente. L’indicateur est au-dessus de la cible fixée à 44  %. Les données au titre de la saison 2021/2022 sont significatives notamment par un retour à la normale et la fin de la crise sanitaire liée à la pandémie du COVID-19. A partir de l’automne 2021, les structures ont enfin pu jouer sans restrictions sanitaires.
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Création Programme n° 131 Objectifs et indicateurs de performance PLR 2022 -->
 
 Pour les institutions dites de répertoire (Comédie-Française et Opéra national de Paris), la part atteint les 50  %. Ces taux sont cohérents avec la programmation de ces établissements : par exemple à la Comédie-Française, 218 085 places correspondent à de la création pour un total de 397 907 places mises à la vente, nombre total de places en forte hausse en lien avec l’année Molière.
 
@@ -7865,7 +7685,6 @@ N3 = Somme des produits non encaissables issus du tableau de situation patrimoni
 Il faut noter que les recettes propres intègrent notamment les dons, legs et mécénat.
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 131 Création 193 -->
 
 #### INDICATEUR
 
@@ -7915,7 +7734,6 @@ Malgré une conjoncture difficile, on constate une reprise de l’activité qui 
 En matière de soutien à l’emploi artistique dans le secteur du spectacle vivant, la part de la masse salariale artistique dans la masse salariale totale des établissements s’établit pour 2022 à 24,7 % (+2,8 points par rapport à 2021). Cependant, par rapport à 2019 (année d’avant crise), le niveau des montants pour la masse salariale artistique a décru de plus de 4 M€ soit -7 % contre 2 % de baisse pour la masse salariale totale.
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Création Programme n° 131 Objectifs et indicateurs de performance PLR 2022 -->
 
 Dans le secteur des arts visuels, le ministère fixe au Centre National des Arts Plastiques (Cnap) des objectifs en matière d’acquisitions du Fonds National d’Art Contemporain (FNAC) et de commande publique nationale. L’indicateur pour 2022 est à 6,5 % soit 4,5 points en dessous de la cible fixée à 11 %. L’analyse des données concernant le CNAP et les FRAC est la suivante :
 
@@ -7954,7 +7772,6 @@ Mode de calcul :
 1ère ligne : N1 = Nombre de places vendues au siège pour l’ensemble d’une saison (année civile n-1 pour les CDN et Scènes Nationales) dans les structures subventionnées du spectacle vivant considérées.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 131 Création 195 -->
 
 2e ligne : N1/N2 en % où :
 
@@ -7997,7 +7814,6 @@ Dans le secteur du spectacle vivant, les données des structures labellisées du
 Pour le spectacle vivant (uniquement pour les opérateurs), la saison 2021-2022 marque un retour de la fréquentation et un réel engouement du public a été constaté. La levée des restrictions sanitaires a permis aux structures de jouer dans des conditions normales et de retrouver des fréquentations proches des saisons d’avant la crise Covid -19 (2 061 784 en 2022 contre 2 313 859 pour 2019).
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Création Programme n° 131 Objectifs et indicateurs de performance PLR 2022 -->
 
 Malgré ce retour du public en général, le taux de remplissage n’atteint pas les volumes d’avant crise et on constate là aussi, pour les opérateurs, un taux de fréquentation du public scolaire d’un point en moins par rapport à 2019, mais une augmentation pour le public jeune qui passe de 11 % à 13 % en 2022.
 
@@ -8045,7 +7861,6 @@ N2 = Nombre total de représentations des spectacles offertes au cours des saiso
 N1 = Nombre d’expositions réalisées par les FRAC hors les murs en France et à l’étranger  ; N2 = Nombre total d’expositions réalisées par les FRAC (dans et hors les murs) en France et à l’étranger.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 131 Création 197 -->
 
 #### INDICATEUR
 
@@ -8099,7 +7914,6 @@ Le premier indicateur mesure la part des représentations en tournée hors ville
 <!-- /tableau -->
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Création Programme n° 131 Objectifs et indicateurs de performance PLR 2022 -->
 
 Au regard de l’an passé, qui prenait en compte les mêmes opérateurs, le taux de représentations hors les murs est en baisse de 13 points. Malgré tout, cette baisse est à mettre en cohérence avec le nombre des représentations  totales : 2 851 en 2022 contre 928 en 2021. Toujours en nombre, les représentations hors les murs ont progressé passant de 246 en 2021 à 463 en 2022.
 
@@ -8118,7 +7932,6 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 <!-- /tableau -->
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 199 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -8161,7 +7974,6 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 <!-- /tableau -->
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -8221,7 +8033,6 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 201 -->
 
 <!-- tableau id=p201-t364 pages=201 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -8249,7 +8060,6 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p202-t136 pages=202 -->
 - **Titre** : ARRÊTÉS DE REPORT D'AENE
@@ -8298,7 +8108,6 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 203 -->
 
 <!-- tableau id=p203-t136 pages=203 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -8319,7 +8128,6 @@ Pour les seuls établissements publics, le nombre de représentations par specta
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -8357,7 +8165,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 131 Création 205 -->
 
 <!-- tableau id=p205-t630 pages=205-206 -->
 - **Titre** : DÉPENSES FISCALES SUBSIDIAIRES SUR IMPÔTS D'ÉTAT (4)
@@ -8373,10 +8180,8 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Création Programme n° 131 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 207 -->
 
 ## Justification au premier euro
 
@@ -8419,7 +8224,6 @@ A l’issue des débats parlementaires, le programme a vu ses crédits ouverts e
 Le montant des crédits ouverts en LFI s’élève donc à 921,73 M€ en AE et 914,83 M€ en CP .
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -8458,7 +8262,6 @@ Une réserve de précaution de 30,85 M€ en AE et en CP a été appliquée dè
 Après ces mouvements, les crédits gelés s’élevaient à 12,86 M€ d’AE et 12,58 M€ de CP. Ils ont fait l’objet d’une levée de mise en réserve en novembre 2022 et ont été versés en priorité aux caisses de retraite et aux mesures de soutien à l’emploi.
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 209 -->
 
 ### Dépenses pluriannuelles
 
@@ -8503,7 +8306,6 @@ En action 01, les crédits ont notamment bénéficié aux études et à la const
 En action 02, les autorisations d’engagement ont bénéficié à la création d’un pôle arts visuels dans la ville de Labenne en région Nouvelle Aquitaine à hauteur de 0,5 M€.
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 ##### CONTRATS DE CONVERGENCE ET DE TRANSFORMATION (CCT)
 
@@ -8525,7 +8327,6 @@ En action 01, les AE ont notamment bénéficié à la rénovation de la Maison d
 En action 02, les crédits ont notamment bénéficié au diagnostic en vue de l’installation d’un FRAC à hauteur de 0,09 M€ en AE et 0,03 M€ en CP et au diagnostic du Patrimoine culturel immatériel (PCI) des métiers d’art en Martinique à hauteur de 0,09 M€ en AE et 0,03 M€ en CP.
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 211 -->
 
 <!-- tableau id=p211-t164 pages=211 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8559,7 +8360,6 @@ En action 02, les crédits ont notamment bénéficié au diagnostic en vue de l�
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 Le montant des engagements sur années antérieures non couverts par des paiements au 31 décembre 2021 (R3) s’élevait à 173 241 877 €. Les engagements non couverts par des paiements au 31 décembre 2021 (R6) s’élèvent désormais à 175 117 572 €.
 
@@ -8618,7 +8418,6 @@ Les restes à payer des services déconcentrés s’inscrivant dans le cadre des
 L’estimation des CP 2022 sur engagements non couverts au 31 décembre 2022 (P5) s’élève désormais à 38 949 250 €.
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 213 -->
 
 ### Justification par action
 
@@ -8657,7 +8456,6 @@ En gestion, 13,41 M€ en AE et 12,92 M€ en CP ont été redéployés vers l
 - Le dispositif « Plan filière Musique », initialement doté de 7 000 000 euros en CP en LFI 2022, a donné lieu à la consommation de 6 801 140 euros en AE et 6 994 640 euros en CP sur le titre 6 pour 448 bénéficiaires. La différence entre les AE et les CP concerne les commandes musicales. En effet, le paiement des aides destinées aux compositeurs est déclenché à réception de la partition créée et plusieurs projets initiés en 2021 (versement des AE) ont abouti en 2022 (versement des CP).
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 - Le dispositif « Soutien aux opérateurs nationaux de création », initialement doté de 32 400 000 euros en AE et en CP en LFI, et a été entièrement consommé et réparti entre le fonctionnement pour 7 613 000 euros en AE et en CP et l’investissement pour 27 800 000 euros en AE et en CP.
 
@@ -8714,7 +8512,6 @@ Ces dépenses, non prévues en LFI et financées par redéploiement, corresponde
 <!-- /tableau -->
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 215 -->
 
 258,85 M€ en AE et en CP étaient prévus au titre de la LFI 2022 pour les dotations aux opérateurs. Le montant total des subventions pour charges de service public versées aux opérateurs a été supérieur de 5,36 M€ en 2022 en AE=CP par rapport à la LFI.
 
@@ -8761,7 +8558,6 @@ Les dépenses d’intervention s’élèvent 465,04 M€ en AE et 462,85 M€ 
 Le niveau de consommation des crédits d’intervention est supérieur de 4,11 M€ en AE et de 3,92 M€ en CP par rapport aux prévisions de la LFI, financés par les reports de crédits.
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p216-t180 pages=216 -->
 - **Titre** : Les dépenses d’intervention de l’administration centrale et des services déconcentrés sont réparties en distinguant le fonctionnement et l’investissement de la façon suivante :
@@ -8815,7 +8611,6 @@ Ces crédits ont permis de financer :
 Si la règle est l’accompagnement des artistes et des équipes artistiques par les Directions Régionales des Affaires Culturelles (DRAC) conformément aux dispositions prévues par le décret du 8 juin 2015 relatif à l’attribution des aides déconcentrées au spectacle vivant, l’administration centrale finance le soutien à des équipes indépendantes, compagnies dramatiques, chorégraphiques ou ensembles musicaux soit de façon pluriannuelle (en raison de leur notoriété et de leur rayonnement national voire international ou par le caractère unique de leur formation), soit pour permettre à des artistes de poursuivre leur activité de création artistique à l’issue d’un mandat à la tête d’un centre dramatique national, d’un théâtre national ou d’un centre chorégraphique national.
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 217 -->
 
 La déconcentration des crédits s’est poursuivie en 2022, de nombreux dossiers de subvention ont été délégués en DRAC pendant la gestion à hauteur de 3,48 M€ pour le soutien aux équipes.
 
@@ -8854,7 +8649,6 @@ Principalement deux types d’intervention permettent de poursuivre la structura
 - l’association pour le soutien au théâtre privé (ASTP), dont la mission est la gestion du fonds de soutien au théâtre privé (alimenté notamment par la taxe sur les spectacles due au titre d’un spectacle d’art dramatique, lyrique ou chorégraphique), en vue de contribuer à l’organisation et à l’amélioration des conditions d’exercice de l’activité théâtrale pour un montant de 3,61 M€ en AE=CP ;
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p218-t142 pages=218 -->
 - **Titre** : 2) Les dépenses d’intervention en investissement de l’administration centrale
@@ -8896,7 +8690,6 @@ Ces dépenses ont permis le financement des dispositifs d’intervention gérés
 ##### L’ensemble des dépenses de l’action 1 est décliné par dispositifs dans le tableau ci-dessous :
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 219 -->
 
 <!-- tableau id=p219-t114 pages=219 -->
 | Typologie des bénéficiaires des crédits d’intervention déconcentrés | Crédits LFI 2022 AE=CP | Exécution 2022 (CP) | Nombre de bénéficiaires 2022 | Montant minimum attribué par bénéficiaire | Montant maximum attribué par bénéficiaire |
@@ -8950,7 +8743,6 @@ Ces dépenses ont permis le financement des dispositifs d’intervention gérés
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 L’exécution supérieure de 4,24  M€ entre le prévisionnel et l’exécuté résulte de la mise à disposition de crédits complémentaires délégués depuis les crédits centraux notamment pour les compagnies théâtrales et les contrats expérimentaux des compositeurs.
 
@@ -8985,7 +8777,6 @@ Ce fonds doté de 8,4 M€ a permis le soutien de plus de 300 festivals en mét
 A noter que certains festivals relevant des Arts visuels ont été imputés sur l’enveloppe Soutien à des festivals pluridisciplinaires au lieu de l’enveloppe Festivals biennales de l’action 2.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 221 -->
 
 ##### Le soutien aux résidences
 
@@ -9036,7 +8827,6 @@ En Martinique, les engagements réalisés concernent principalement la poursuite
 La consommation des crédits dédiés aux investissements s’élève à 10,98 M€ en AE et 7,87 M€ en CP contre une prévision de 7,88 M€ en AE et 6,94 M€ en CP.
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 L’exécution supérieure en AE et en CP est due aux redéploiements de crédits d’investissement initialement fléchés pour les CPER dont les opérations sont décalées. Ils ont servi à financer une enveloppe «  petits équipements » dans le cadre de la transition écologique.
 
@@ -9079,7 +8869,6 @@ DÉPENSES D’OPÉRATIONS FINANCIÈRES
 - la contribution du ministère au remboursement d’une partie de l’avance accordée par l’Agence France Trésor pour le rachat de la salle Pleyel en 2009, qui s’est traduite par le versement d’une subvention d’investissement de 2 M€ en AE et en CP à la Cité de la Musique – Philharmonie de Paris ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 223 -->
 
 - une subvention de 4 M€ en AE versée à l’établissement public du musée et du domaine national de Versailles qui assume la maîtrise d’ouvrage au titre du financement des travaux de rénovation de l’auditorium partagé avec le Centre de musique baroque de Versailles.
 
@@ -9112,7 +8901,6 @@ Le montant total exécuté s’est élevé à 77,88 M€ en AE et 91,58 M€ e
 - Le dispositif « Soutien aux artistes des arts visuels », pour lequel aucun crédit n’était prévu en LFI, a donné lieu à la consommation de 46 073 euros en AE et 740 764 euros en CP sur le titre 6. Des reports de crédits ont permis de finaliser le plan de restauration mis en place par le mobilier national ainsi que l’acquisition d’œuvres d’art contemporain en FRAC.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p224-t152 pages=224 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -9165,7 +8953,6 @@ Les autres dépenses imputées sur ce titre correspondent notamment :
 Cette augmentation est liée à :
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 225 -->
 
 - des compléments à hauteur de 0,32 M€ au titre de la prime inflation et de la hausse du point d’indice sur les contrats en titre 3 ;
 
@@ -9224,7 +9011,6 @@ Les dépenses d’intervention s’élèvent à 62,65 M€ en AE et 63,43 M€
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 DÉPENSES D’INTERVENTION SUR CRÉDITS CENTRAUX
 
@@ -9278,7 +9064,6 @@ Des crédits ont été transférés depuis la catégorie 31 pour financer le fon
 <!-- /tableau -->
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 227 -->
 
 Les crédits d’investissement courant du Palais de Tokyo initialement prévus en titre 6 ont été exécutés en titre 7 (dépenses de participations financières).
 
@@ -9324,7 +9109,6 @@ Les écarts constatés entre la LFI et les crédits exécutés concernent princi
 - les aides au projet qui bénéficient de délégations de crédits centraux en DRAC pour les programmes de résidences d’artistes en entreprise « Art et mondes du travail » (0,22 M€) et pour le dispositif consacré aux espaces collectifs d’artistes à hauteur de 0,28 M€.
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 ##### 2) Les dépenses d’intervention en investissement de l’administration déconcentrée
 
@@ -9371,7 +9155,6 @@ En 2022, le ministère a soutenu 33 projets d’étude et de réalisation en ré
 Le ministère accompagne les projets dans tous leurs aspects, jusqu’à leur inauguration, comme celles des œuvres de la ligne B du métro de la ville de Rennes, des artistes Camilla Fairclough, Isabelle Cornaro, Charles de Meaux et Jean-Marie Appriou.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 229 -->
 
 Les autres opérations d’investissement dont l’État n’a pas la maîtrise d’ouvrage, ont été exécutées à hauteur de 1,1  M€ en AE et 0,99 M€ en CP (contre 2,03 M€ d’AE et 0,10 M€) et ont permis de financer les opérations suivantes :
 
@@ -9423,7 +9206,6 @@ En cours de gestion, les crédits de l’action 06 ont été abondés notamment 
 - des crédits ouverts en loi de finances rectificatives (LFR2) au titre des mesures exceptionnelles de soutien à l’emploi à hauteur de 27,85 M€ en AE et en CP ;
 
 <!-- p. 230 -->
-<!-- entete-page: 230 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 Au total, le montant des crédits ouverts au titre de l’action 06 pour 2022 s’est élevé à 94,49 M€ en AE et 94,77 M€ en CP et la consommation à 100,8 M€ en AE et 100,85 M€ en CP.
 
@@ -9471,7 +9253,6 @@ Les crédits prévus en LFI à hauteur de 29 M€ en AE et en CP ont été exé
 Ces crédits se répartissent entre différents dispositifs :
 
 <!-- p. 231 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 231 -->
 
 - une mesure d’aide à la garde de jeunes enfants pour les artistes et les techniciens intermittents du spectacle (AGEDATI) pour un montant de 0,55 M€ en AE et en CP ;
 
@@ -9508,7 +9289,6 @@ Les dépenses se répartissent ainsi :
 -1,29 M€ en AE et en CP pour les associations professionnelles et structures ressources du secteur des arts visuels.
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -9618,7 +9398,6 @@ Les dépenses se répartissent ainsi :
 <!-- /tableau -->
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -9658,7 +9437,6 @@ Les dépenses se répartissent ainsi :
 <!-- /tableau -->
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 131 Création 235 -->
 
 <!-- tableau id=p235-t114 pages=235 -->
 | Opérateur Réalisation 2021 Prévision 2022 Réalisation2022 | ETPT rémunérés par ce programme ou d'autres programmes 0 0 | ETPT rémunérés par les opérateurs › sous plafond * › 1 507 1 450 | ETPT rémunérés par les opérateurs › hors plafond › 73 68 0 50 48 0 | ETPT rémunérés par les opérateurs › dont contrats aidés › 73 68 0 50 48 0 | ETPT rémunérés par les opérateurs › dont apprentis › 73 68 0 50 48 0 | ETPT rémunérés par d'autres collectivités › 0 0 |
@@ -9727,10 +9505,8 @@ Les données sur le schéma d’emplois des établissements n’ont pu être pro
 <!-- /tableau -->
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Création Programme n° 131 Justification au premier euro PLR 2022 -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 237 -->
 
 ## Opérateurs
 
@@ -9757,7 +9533,6 @@ Sam Stourdzé, a été nommé directeur pour un premier mandat par décret du pr
 Enfin, un nouveau contrat d’objectifs et de performance a été adopté lors du conseil d’administration du 14 mars 2022.
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p238-t149 pages=238 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -9800,7 +9575,6 @@ Il est par ailleurs à noter que le programme 224 « Soutien aux politiques pub
 Enfin, l’établissement a bénéficié d’une dotation en fonds propres exceptionnelle du programme 363 «  Compétitivité » afin de mener des travaux de rénovation et de création d’ateliers d’artistes (500 k€ en AE=CP).
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 239 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -9855,7 +9629,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p240-t144 pages=240 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -9916,7 +9689,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 241 -->
 
 <!-- tableau id=p241-t141 pages=241 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -9977,7 +9749,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2022, l’établissement rémunère 46,4 ETPT sous plafond, consommant quasiment l’intégralité de son plafond.
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 En outre, l’AFR rémunère 2,8 ETPT hors plafond, correspondant principalement à des contractuels de droit local intervenant en renfort du projet.
 
@@ -10004,7 +9775,6 @@ Catherine Tsekenis a pris ses fonctions de directrice générale en juillet 2019
 L’action du CND s’inscrit dans le contrat d’objectifs et de performance conclu pour la période 2022-2024 et approuvé lors du conseil d’administration du 26 novembre 2021.
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 243 -->
 
 <!-- tableau id=p243-t149 pages=243 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10064,7 +9834,6 @@ Par ailleurs, sur le programme 361 « Transmission des savoirs et démocratisat
 Enfin, l’établissement a été bénéficiaire de crédits de France Relance. Ainsi le programme 362 « Écologie » a accompagné les travaux de réfection des terrasses de l’équipement à hauteur de +452 k€ en CP.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -10119,7 +9888,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 245 -->
 
 <!-- tableau id=p245-t144 pages=245 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10184,7 +9952,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p246-t141 pages=246 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10245,7 +10012,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2022, l’établissement rémunère 99 ETPT sous plafond. Ce dernier est intégralement consommé.
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 247 -->
 
 En outre, il rémunère 11 ETPT hors plafond, correspondant pour 8 d’entre eux à des intervenants pédagogiques et pour 3 d’entre eux à des apprentis.
 
@@ -10272,7 +10038,6 @@ Par décret du président de la République en date du 27 octobre 2021, Olivier 
 Présidente depuis 2016, Patricia Barbizet a été renouvelée pour un second mandat de personnalité qualifiée le 29 septembre 2021. Atteinte par la limite d’âge en avril 2022, elle assure l’intérim de ses propres fonctions.
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p248-t149 pages=248 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10329,7 +10094,6 @@ En investissement sur ce même programme l’écart de +1 902 k€ en AE et +6
 - L’application de la mise en réserve de précaution (-98 k€ en AE=CP) ;
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 249 -->
 
 - Une participation au remboursement de l’AFT pour l’acquisition de la Salle Pleyel (+2 000 k€ en AE=CP) ;
 
@@ -10382,7 +10146,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p250-t141 pages=250 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -10429,7 +10192,6 @@ Il est à noter que les financements de l’État sont enregistrés comme suit d
 <!-- /tableau -->
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 251 -->
 
 <!-- tableau id=p251-t144 pages=251 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10494,7 +10256,6 @@ Il est à noter que les financements de l’État sont enregistrés comme suit d
 <!-- /tableau -->
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p252-t141 pages=252 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10548,7 +10309,6 @@ Le déficit budgétaire se dégrade donc de -2 133 k€ pour s’établir à -
 D’un montant de 20 196 k€ en fin d’exercice, elle est très inférieure aux restes à payer de l’établissement pour 29 173 k€ (hors emprunt garanti par la Ville de Paris).
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 253 -->
 
 Il est à noter que les financements de l’État sont enregistrés comme suit dans la liasse de l’opérateur :
 
@@ -10592,7 +10352,6 @@ L’année 2022 constitue encore une année particulière pour le Cnap, opérate
 En dépit de ce chantier très mobilisant, le Cnap a pu poursuivre sa politique d’acquisitions et de commandes avec le lancement d’une commande photographique nationale intitulée « Performance » sur la thématique du sport dans le cadre des Olympiades de la culture, en préparation des Jeux Olympiques et Paralympiques de Paris 2024, ainsi que d’une commande nationale d’estampes, intitulée « Les Temps changent » en partenariat avec l’association de développement et de recherche sur les Artothèques (ADRA).
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 L’année 2022 a également été marquée par la fin du chantier de restauration du Cyclop,  œuvre sculpturale monumentale située dans les bois de Milly-la-Forêt qui aura duré environ 2 ans. L’œuvre restaurée a été inaugurée le 22 mai 2022.
 
@@ -10635,7 +10394,6 @@ L’année 2022 est la dernière année du quatrième contrat d’objectifs et d
 En fonctionnement, sur le programme 131 « Création », l’écart de +1 750 k€ entre les crédits votés en LFI 2022 et l’exécution 2022 s’explique par les mouvements suivants :
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 255 -->
 
 - L’application de la mise en réserve de précaution (-282 k€ en AE=CP) ;
 
@@ -10678,7 +10436,6 @@ En outre, l’établissement a bénéficié de subventions d’autres programmes
 Enfin, l’établissement a bénéficié d’une subvention exceptionnelle du programme 363 « Compétitivité » au titre de la mise en œuvre du fonds de lutte contre la précarité dans le secteur du journalisme (+270 k€ en AE=CP).
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -10733,7 +10490,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 257 -->
 
 <!-- tableau id=p257-t144 pages=257 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -10796,7 +10552,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p258-t141 pages=258 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -10859,7 +10614,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2022, l’établissement rémunère 21 ETPT sous plafond. Ce dernier, qui a fait l’objet d’un relèvement en gestion de +1 ETPT, est intégralement consommé. En outre, il rémunère 2,4 ETPT hors plafond, correspondant principalement à un apprenti.
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 259 -->
 
 Enfin, 49 ETPT ont été rémunérés par l’État, soit un niveau légèrement inférieur aux prévisions s’expliquant par une vacance frictionnelle.
 
@@ -10880,7 +10634,6 @@ Enfin, l’activité de tournée a pu reprendre en 2022, avec Le Tartuffe ou l�
 Éric Ruf a été nommé pour un premier mandat d’administrateur général de la Comédie-Française le 16 juillet 2014 sur proposition de la ministre de la Culture. Son mandat a été renouvelé une première fois pour trois ans par décret du président de la République du 24 juillet 2019, puis pour un dernier mandat le 20 juillet 2022.
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p260-t149 pages=260 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -10935,7 +10688,6 @@ Par ailleurs, l’établissement a bénéficié de dotations en fonds propres du
 Enfin, l’établissement a été bénéficiaire de crédits d’autres ministères. Ainsi, le programme 363 « Compétitivité » a soutenu la reprise de l’activité dans le contexte de sortie de crise sanitaire (500  k€ en AE=CP) et le programme 230 « Vie de l’élève » a soutenu le projet d’éducation artistique et culturelle de l’établissement (40 k€ en AE=CP).
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 261 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -10987,7 +10739,6 @@ Si la Comédie-Française comptait parmi les opérateurs de spectacle vivant les
 Alors que les charges progressent de +174 k€ en raison du poids du théâtre en ordre de marche, comprenant notamment la masse salariale de l’ensemble de la troupe, l’établissement connaît une amélioration nette sous l’effet de produits dynamiques. Ainsi, la billetterie qui faisait l’objet d’une budgétisation prudente retrouve un niveau supérieur à l’avant crise sanitaire (environ 7 110 k€ en 2022, contre 7 025 k€ en 2019). En outre, l’établissement a pu bénéficier de différents financements complémentaires de la part de l’État, à l’instar des 500  k€ accordés au titre du Plan de Relance et des 372 k€ de soutien exceptionnel dans le contexte de crise.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 Cela permet de générer une capacité d’autofinancement (+662 k€) et d’alimenter le fonds de roulement de l’établissement ; les investissements ayant été réalisés à due concurrence du financement de l’actif par l’État. Le fonds de roulement s’établit à 24 376 k€, soit une augmentation de +2 842 k€ par rapport à 2021.
 
@@ -11045,7 +10796,6 @@ Il est à noter que l’écart entre les données de financement figurant dans l
 <!-- /tableau -->
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 263 -->
 
 <!-- tableau id=p263-t141 pages=263 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -11109,7 +10859,6 @@ Il est à noter que l’écart entre les données de financement figurant dans l
 Les dépenses ont été exécutées à hauteur de 96 % en AE et 93 % en CP. Si les dépenses de valorisation culturelle et commerciale ont été légèrement plus élevées que prévu (+12,7 %), la conjoncture conduit principalement à des sous-exécutions. C’est le cas :
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 - Des dépenses artistiques (-338 k€ en AE et -218 k€ en CP, soit -3,66 %) marquées par une activité de tournées moins importante en raison des difficultés à trouver des débouchés – il est à noter à ce titre que les théâtres d’accueil sont particulièrement fragilisés par l’inflation alors que le nombre de spectacle en attente de création suite aux périodes de fermeture reste important ;
 
@@ -11149,7 +10898,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 En 2022, l’établissement rémunère 399 ETPT, consommant l’intégralité de son plafond d’emploi.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 265 -->
 
 #### OPÉRATEUR Ensemble intercontemporain
 
@@ -11192,7 +10940,6 @@ Un avenant au quatrième contrat d’objectifs et de performance (COP) de l’en
 <!-- /tableau -->
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 ##### Financement de l’État
 
@@ -11240,7 +10987,6 @@ En investissement, sur ce même programme, l’écart entre les crédits votés 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 267 -->
 
 ##### Consolidation des emplois de l’opérateur
 
@@ -11273,7 +11019,6 @@ En parallèle du processus de renouvellement, un nouveau contrat d’objectifs e
 Le schéma pluriannuel de stratégie immobilière (SPSI) pour la période 2018-2022 arrive à échéance. Son renouvellement interviendra en 2023 pour une nouvelle période de cinq ans.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p268-t149 pages=268 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -11326,7 +11071,6 @@ En fonctionnement sur le programme 131 « Création », l’écart de +762 k�
 En investissement sur ce même programme l’écart de -152 k€ en AE=CP s’explique par l’application de la mise en réserve de précaution.
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 269 -->
 
 Par ailleurs, l’établissement a perçu des subventions complémentaires en provenance du programme 361 « Transmission des savoirs et démocratisation de la Culture » soit :
 
@@ -11367,7 +11111,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p270-t141 pages=270 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11412,7 +11155,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 <!-- /tableau -->
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 271 -->
 
 <!-- tableau id=p271-t144 pages=271 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11475,7 +11217,6 @@ Il est à noter que l’écart entre le tableau des financements consentis par l
 <!-- /tableau -->
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p272-t141 pages=272 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11529,7 +11270,6 @@ Malgré un excédent de + 2 782 k€, le niveau de trésorerie au 31 décembre
 Le niveau de la trésorerie, soit 19 633 k€, est par ailleurs à aborder à la lumière de la poursuite d’une ambitieuse programmation d’investissement au cours des prochaines années.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 273 -->
 
 Il est à noter que l’écart entre le tableau des financements consentis par l’État et les autorisations budgétaires de l’établissement s’explique, outre par l’application de la TVA sur l’ensemble des dotations de fonctionnement :
 
@@ -11571,7 +11311,6 @@ En termes de programmation culturelle, l’exposition « À table ! Le repas, 
 S’agissant de l’activité commerciale, la manufacture était présente sur la foire de Maastricht (TEFAF) et, pour la première fois, sur celle de Bâle. Début septembre, l’établissement a par ailleurs lancé la boutique digitale de Sèvres, reposant sur une stratégie commerciale qui met en valeur la gamme des objets d’art les plus abordables. Les premiers résultats sont prometteurs puisque près de 25 ventes ont été enregistrées en quatre mois.
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 Après avoir connu un pic épidémique en début d’année, l’activité de production a connu un fort ralentissement, avant de connaître une accélération. Les travaux de modernisation et de mise au norme du parc des machines ont été effectués suite à l’audit de production de 2021.
 
@@ -11616,7 +11355,6 @@ En fonctionnement sur le programme 131 « Création », l’écart de +309 k�
 - Un accompagnement exceptionnel face aux surcoûts énergétiques (+320 k€ en AE=CP) ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 275 -->
 
 - Du remboursement des aides exceptionnelles prévues à l’article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 (+3,3 k€ en AE=CP).
 
@@ -11655,7 +11393,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p276-t141 pages=276 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -11696,7 +11433,6 @@ Il est à noter que l’écart entre le tableau de financement de l’État et l
 <!-- /tableau -->
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 277 -->
 
 <!-- tableau id=p277-t144 pages=277 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -11761,7 +11497,6 @@ Il est à noter que l’écart entre le tableau de financement de l’État et l
 <!-- /tableau -->
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p278-t141 pages=278 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -11815,7 +11550,6 @@ L’augmentation des recettes, due au versement par le ministère de la Culture 
 C’est ce dernier qui explique l’abondement de la trésorerie de +3 213 k€, les opérations non budgétaires étant limitées. Il en ressort une trésorerie portée à 7 962 k€, à rapprocher cependant avec 3 075 k€ de restes à payer, soit un niveau en forte augmentation.
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 279 -->
 
 Il est à noter que l’écart entre les données de financement figurant dans la section « financement de l’État » et celles dans la section « autorisations budgétaires », notamment sur le montant de SCSP, s’explique par le remboursement de dépenses à caractère social pour 5 k€.
 
@@ -11855,7 +11589,6 @@ Les six spectacles de la programmation 2022 dans les murs sont une reprise de la
 Sept productions étaient initialement programmées mais Madame White Snake, coproduction avec le Beijing Festival prévue en juin, a dû être reportée en 2024. Ce report est l’un des points de difficulté rencontré par le Théâtre national de l’Opéra-Comique en 2022. Il a en effet des conséquences financières, de même que les annulations de coproductions ou baisses de montants de coproductions qui ont marqué cette année. C’est le cas notamment de coproductions qui ne se sont pas confirmées avec l’Opéra de Tours ou l’Opéra de Liège.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -11908,7 +11641,6 @@ En investissement sur ce même programme l’écart de +228 en AE=CP s’expliqu
 Par ailleurs, l’établissement a bénéficié d’une subvention pour charges de service public du programme 361 « Transmission des savoirs et démocratisation de la Culture » visant à soutenir le projet d’éducation artistique et culturelle « La mêlée des chœurs » (150 k€ en AE=CP).
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 281 -->
 
 Enfin, l’établissement a été bénéficiaire de crédits de France Relance. Ainsi le programme 363 « Compétitivité » a :
 
@@ -11964,7 +11696,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le compte financier s’achève sur un résultat de -254 k€, une perte plus importante qu’au BI de -100 k€.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 Cette dégradation de 154 k€ s’explique principalement par la hausse des charges de +335 k€, les produits progressant de façon moins dynamique (+181 k€). Cette hausse est la conséquence de la poursuite de la crise sanitaire et des premiers signes de l’inflation d’une part (174 k€), et d’autre part de la constitution d’une provision sur client douteux suite à la suspension du partenariat avec le Beijing Music Festival (+325 k€).
 
@@ -12000,7 +11731,6 @@ Il est à noter que l’écart entre le tableau des financements de l’État et
 <!-- /tableau -->
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 283 -->
 
 <!-- tableau id=p283-t130 pages=283 -->
 - **Unité** : (en milliers d'euros)
@@ -12066,7 +11796,6 @@ Il est à noter que l’écart entre le tableau des financements de l’État et
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p284-t127 pages=284 -->
 - **Unité** : (en milliers d'euros)
@@ -12122,7 +11851,6 @@ Les financements de l’État sont retracés de la façon suivante dans le table
 (1) La réalisation reprend la présentation du RAP 2021. (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 285 -->
 
 ##### Consolidation des emplois de l’opérateur
 
@@ -12153,7 +11881,6 @@ Le conseil d’administration est présidé par Jean-Pierre Clamadieu. Celui-ci 
 Un contrat d’objectifs et de performance (COP) couvrant la période 2019-2021, a été présenté et adopté au cours du Conseil d’administration du 17 juin 2019. Au regard du plan de réforme de l’Opéra, un contrat d’objectifs et de moyen doit aboutir en 2023.
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p286-t149 pages=286 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -12205,7 +11932,6 @@ Enfin, l’établissement a été bénéficiaire de crédits de France Relance v
 - sécurisé la trajectoire de l’établissement grâce au versement d’une subvention exceptionnelle d’investissement de +20 000 k€ (AE=CP).
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 287 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -12259,7 +11985,6 @@ Ainsi, la hausse des charges (+7 879 k€) est compensée par la dynamique enr
 Si les ressources dégagées par l’établissement s’avèrent très supérieures aux emplois, ce qui permet d’abonder le fonds de roulement de +15 993 k€, il est toutefois à noter que :
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 - La capacité d’autofinancement est principalement générée par un haut niveau de dépenses non décaissables, dont +2 254 k€ de provisions pour litiges liées notamment à l’augmentation du coût de l’énergie en 2022 et au possible écrêtement du dispositif d’accès régulé à l’électricité nucléaire historique ;
 
@@ -12299,7 +12024,6 @@ L’écart entre le tableau de financement de l’État et la liasse de l’opé
 <!-- /tableau -->
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 289 -->
 
 <!-- tableau id=p289-t130 pages=289 -->
 - **Unité** : (en milliers d'euros)
@@ -12365,7 +12089,6 @@ L’écart entre le tableau de financement de l’État et la liasse de l’opé
 <!-- /tableau -->
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p290-t127 pages=290 -->
 - **Unité** : (en milliers d'euros)
@@ -12410,7 +12133,6 @@ Les financements de l’État sont retracés de la façon suivante dans la liass
 Financements de l’État fléchés : Ensemble des autres financements dont subventions de fonctionnement nettes de TVA.
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 291 -->
 
 <!-- tableau id=p291-t136 pages=291 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -12450,7 +12172,6 @@ La modernisation numérique du théâtre s’amorce en 2022 avec « Chaillot Au
 Enfin, le théâtre 2022 a permis de préparer les travaux de rénovation de la salle Jean Vilar et de ses espaces attenants, lancés en début d’année 2023. Ces travaux entraînent une délocalisation d’une partie de la programmation hors les murs et le déménagement d’un tiers des équipes de Chaillot dans de nouveaux locaux. Cette rénovation permettra de munir le théâtre d’un plateau modernisé et d’un nouveau studio de répétition pour les artistes. Elle s’accompagne également d’une amélioration des conditions d’accueil du public et des performances thermiques du lieu.
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 ##### Gouvernance et pilotage stratégique
 
@@ -12496,7 +12217,6 @@ En fonctionnement sur le programme 131 « Création », l’écart de +289 k�
 - D’un accompagnement exceptionnel face aux surcoûts énergétiques (+325 k€ en AE=CP) ;
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 293 -->
 
 - Du remboursement des aides exceptionnelles prévues à l’article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 (13 k€ en AE=CP).
 
@@ -12547,7 +12267,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p294-t141 pages=294 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12592,7 +12311,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 295 -->
 
 <!-- tableau id=p295-t130 pages=295 -->
 - **Unité** : (en milliers d'euros)
@@ -12658,7 +12376,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p296-t127 pages=296 -->
 - **Unité** : (en milliers d'euros)
@@ -12708,7 +12425,6 @@ En 2022, l’établissement rémunère 135 ETPT sous plafond. La sous-exécutio
 Après deux années fortement marquées par les conséquences de la crise sanitaire, le Théâtre national de la Colline a engagé de nombreuses actions en faveur d’une relance de l’activité artistique. Cette amplification s’est traduite par une programmation enrichie avec des propositions artistiques plus nombreuses qu’à l’accoutumée, des créations et des projets hors les murs, ainsi que par le lancement d’une troupe de jeunes artistes.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 297 -->
 
 L’année 2022 prévoyait ainsi 18 spectacles pour 294 représentations (dont 45 représentations hors les murs) avec des propositions ambitieuses d’auteurs et d’autrices : la trilogie Point de Non-retour d’Alexandra Badea, Les Imprudents d’après les dits et écrits de Marguerite Duras dans une mise en scène d’Isabelle Lafon, L’Odyssée de Krzysztof Warlikowski, The interrogation par Milo Rau, ou encore la reprise de Tous des Oiseaux de Wajdi Mouawad, ainsi que sa dernière création Racine carrée du verbe être. Malgré ces propositions diverses et de qualité, le théâtre a été confronté à une reprise timide de la fréquentation, en particulier au premier semestre 2022, à laquelle se sont ajoutées des annulations à l’automne en raison de grèves. Sur l’ensemble de l’année 2022, la fréquentation payante moyenne s’établit ainsi à 54 %, avec de fortes disparités entre les spectacles.
 
@@ -12746,7 +12462,6 @@ En fonctionnement sur le programme 131 « Création », l’écart de +167 k�
 - L’application de la mise en réserve de précaution (-159 k€ en AE=CP) ;
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 - Le versement de subventions complémentaires visant à soutenir les établissements dans le contexte de hausse des prix au titre :
 
@@ -12797,7 +12512,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 299 -->
 
 <!-- tableau id=p299-t141 pages=299 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -12842,7 +12556,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p300-t130 pages=300 -->
 - **Unité** : (en milliers d'euros)
@@ -12904,7 +12617,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 301 -->
 
 <!-- tableau id=p301-t127 pages=301 -->
 - **Unité** : (en milliers d'euros)
@@ -12956,7 +12668,6 @@ En outre, il rémunère 37 ETPT hors plafond, correspondant pour 27 d’entre e
 Après les années 2020-2021 marquées par une crise sanitaire sans précédent, le Théâtre national de l’Odéon a de nouveau été perturbé par la poursuite des effets de l’épidémie de Covid-19, ainsi que par un conflit social important à l’automne, dans le contexte nouveau de fortes tensions inflationnistes. Cette situation exceptionnelle a entraîné l’annulation de 60 représentations sur les 332 programmées. Ces annulations ont principalement porté sur les spectacles Dans la mesure de l’impossible de Tiago Rodrigues et Jours de joie d’Arne Lygre dans une mise en scène et scénographie de Stéphane Braunschweig.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 Pour autant, l’Odéon a connu de beaux succès en 2022 avec par exemple le spectacle Entre chien et loup de Christiane Jatahy, d’après Dogville de Lars von Trier, ou encore Le Ciel de Nantes de Christophe Honoré. Le théâtre a globalement été épargné par les difficultés de remplissage et de retour du public dans les salles de théâtre, puisque l’Odéon a connu une fréquentation moyenne de plus de 85 %.
 
@@ -12997,7 +12708,6 @@ En fonctionnement sur le programme 131 « Création », l’écart de +10 k�
 - D’un accompagnement exceptionnel face aux surcoûts énergétiques (+65 k€ en AE=CP) ;
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 303 -->
 
 - Du remboursement des aides exceptionnelles prévues à l’article 13 de la loi n° 2021-1549 du 1er décembre 2021 de finances rectificative pour 2021 (+8 k€ en AE=CP).
 
@@ -13055,7 +12765,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p304-t141 pages=304 -->
 - **Titre** : TRÉSORERIE
@@ -13125,7 +12834,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 305 -->
 
 <!-- tableau id=p305-t141 pages=305 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13188,7 +12896,6 @@ En 2022, l’établissement rémunère 126 ETPT sous plafond. La sous-exécutio
 En outre, il rémunère 9 ETPT hors plafond, correspondant à des contrats aidés.
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR TNS - Théâtre national de Strasbourg
 
@@ -13213,7 +12920,6 @@ L’établissement est dirigé par Stanislas Nordey, nommé par décret du prés
 Le précédent contrat d’objectifs et de performance est arrivé à échéance en 2021. Dans l’attente d’un nouveau projet de direction, un document synthétique visant à assurer un suivi des objectifs stratégiques assignés au théâtre a été élaboré en lien avec la tutelle.
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 307 -->
 
 <!-- tableau id=p307-t149 pages=307 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13271,7 +12977,6 @@ Par ailleurs, l’établissement a bénéficié de crédits d’intervention du 
 Enfin, l’établissement a été bénéficiaire de crédits de France Relance. Ainsi ce sont 1 149 k€ de CP qui ont été versés par le programme 362 « Écologie » au titre de la poursuite des travaux de rénovation énergétique initiés en 2021.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13326,7 +13031,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 309 -->
 
 <!-- tableau id=p309-t144 pages=309 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13391,7 +13095,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p310-t141 pages=310 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13456,7 +13159,6 @@ En 2022, l’établissement rémunère 94 ETPT sous plafond, ce dernier ayant q
 - Une vacance frictionnelle, liée à des recrutements longs (1 ETPT) ou à des absences ou congés (2 ETPT).
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 311 -->
 
 #### OPÉRATEUR Etablissement public du Mobilier National
 
@@ -13495,7 +13197,6 @@ Le Mobilier national sera également présent au sein des grands événements et
 Le développement de la formation s’appuiera sur l’accueil d’une cinquantaine d’apprentis, l’organisation d’ateliers d’initiations pour les enfants et les publics empêchés (le petit Mob’), l’accueil en résidence de créateurs, le soutien aux designers et aux artistes par des campagnes d’acquisitions, l’engagement de l’établissement au sein du Campus des métiers d’art et du design des Gobelins, le lancement de démarches expérimentales en matière de développement durable, la création d’une matériauthèque en partenariat avec l’ENSAD, la poursuite des appels à projets d’utilité sociale avec les maisons France services et les EHPAD, etc.
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 Conformément au décret n° 2021-1890 du 29 décembre 2021 portant création de l’établissement public Mobilier national, le pilotage des actes administratifs de gestion de la carrière et de la paye de l’ensemble des agents sera transféré le 1er janvier 2023 à l’administration générale du Mobilier national. De même, l’ensemble des services de l’administration générale poursuivra le bon déploiement des nouvelles missions attribuées à l’institution à l’occasion de sa transformation statutaire.
 
@@ -13519,7 +13220,6 @@ D’un point de vue bâtimentaire, il est à noter qu’un nouveau schéma direc
 <!-- /tableau -->
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 313 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13574,7 +13274,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Création Programme n° 131 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p314-t144 pages=314 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -13637,7 +13336,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2022 Opérateurs Programme n° 131 Création 315 -->
 
 <!-- tableau id=p315-t141 pages=315 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13697,7 +13395,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 # PROGRAMME 361 : Transmission des savoirs et démocratisation de la culture
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Transmission des savoirs et démocratisation de la culture Programme n° 361 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -13738,7 +13435,6 @@ Les réseaux de lecture publique, du spectacle vivant, du patrimoine et de la cr
 D’autres dispositifs ont été développés pour transmettre le goût de la pratique artistique, comme les résidences d’artistes (notamment via le dispositif Création en cours porté par les Ateliers Médicis). La reconduction du plan Éducation aux médias et à l’information a permis d’accompagner des jeunes dans l’identification des fausses nouvelles, de soutenir la formation des éducateurs et des enseignants, ainsi que la création d’outils et la mobilisation des bibliothèques sur ce sujet.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Bilan stratégique Programme n° 361 319 -->
 
 La prise en compte de tous les temps de vie de l’enfant s’est développée en partenariat avec les collectivités, via la politique de contractualisation menée par les Directions Régionales des Affaires Culturelles (DRAC), de la toute petite enfance, avec l’éveil artistique et culturel, jusqu’à l’âge adulte.
 
@@ -13763,7 +13459,6 @@ Le dispositif « Été culturel » a été reconduit pour permettre aux artist
 L’adoption d’une stratégie numérique ministérielle a permis au ministère de s’organiser pour accompagner au mieux la transition numérique des politiques et des métiers culturels. Il a également poursuivi son soutien à la diffusion des ressources et données culturelles numériques, en priorisant les usages collaboratifs et leur réutilisation, au travers notamment de la plateforme de mise à disposition des données publiques culturelles (data.culturecommunication.gouv.fr).
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Transmission des savoirs et démocratisation de la culture Programme n° 361 Bilan stratégique PLR 2022 -->
 
 ##### UNE POLITIQUE POUR LA LANGUE FRANÇAISE ET LE PLURILINGUISME
 
@@ -13792,7 +13487,6 @@ Elle soutiendra en particulier l’inscription et le développement de la recher
 Le ministère de la Culture a maintenu en 2022 son objectif de renforcer la participation de ses équipes de recherche aux appels à projets de l’Agence nationale de la recherche (ANR) ainsi qu’aux appels européens de recherche et d’innovation « Horizon Europe » en soutenant des actions de veille sur les appels à projets européens et d’aide au montage de projets. Il a favorisé également le développement de la « phase préparatoire » de l’infrastructure de recherche sur les sciences du patrimoine, E-RIHS (European Research Infrastructure for Heritage Sciences), inscrite en 2016 dans les feuilles de route nationale et européenne des infrastructures de recherche.
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Bilan stratégique Programme n° 361 321 -->
 
 A ce titre, le ministère a :
 
@@ -13827,7 +13521,6 @@ Le ministère de la Culture a également pour mission d’assurer, en coordinati
 Cette action est essentiellement conduite par Universcience dont la mission est, d’une part, de rendre accessibles à tous les publics les savoirs scientifiques, techniques et industriels et, d’autre part, de présenter les enjeux de société liés à leurs évolutions. Grâce à cet établissement public, l’action 4 du programme 361 a pour ambition de poursuivre le rapprochement entre la recherche, les sciences et la société, d’assurer la mise en œuvre d’actions éducatives permettant de renforcer la compréhension et l’appropriation de la démarche scientifique, de développer l’esprit critique et de lutter contre les fausses informations, de contribuer à susciter de nouvelles vocations pour les métiers scientifiques et techniques, de concourir à la recherche scientifique et à en diffuser les résultats dans les domaines de l’histoire des sciences et des techniques, de la muséologie, de la médiation des sciences, de développer le dialogue entre les arts et les sciences, de participer à la diffusion de la culture scientifique et technique aux niveaux national et international, en prenant part à des réseaux et en mettant en œuvre des partenariats avec les autres acteurs intervenant dans ce domaine.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Transmission des savoirs et démocratisation de la culture Programme n° 361 Bilan stratégique PLR 2022 -->
 
 En 2022, l’établissement a accueilli plus de 2 millions de visiteurs, soit plus du double par rapport à 2021. Cette fréquentation, qui permet de renouer avec la dynamique d’avant la crise sanitaire, a notamment été portée par la Cité des enfants (732 717 visiteurs) qui fêtait ses 30 ans en 2022 et par les expositions permanentes et temporaires (787 742 visiteurs) de la Cité des sciences et de l’industrie, dont plusieurs nouvelles propositions, parmi lesquelles Banquet (233 233 visiteurs du 16 novembre 2021 au 7 août 2022), Évolutions industrielles, Cancers, Foules ou encore Fragile ! Les Étincelles, structure éphémère ouverte le temps de la réalisation des travaux du Palais de la découverte, ont attiré pour leur part 107 852 visiteurs. Enfin, leblob.fr, média de culture scientifique en ligne et « troisième lieu numérique » d’Universcience a comptabilisé près de 3.6 millions de vues sur ses vidéos YouTube.
 
@@ -13858,7 +13551,6 @@ Outre les actions déployées par Universcience en direction des publics, le min
 ##### INDICATEUR 4.1 : Part des ressources propres d'Universcience, opérateur de la culture scientifique et technique
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 323 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -13908,7 +13600,6 @@ Le taux d’insertion est calculé sur la base des entrants sur le marché du tr
 Il faut noter que 93 % des diplômés sont en activité professionnelle 3 ans après leur entrée sur le marché du travail, contre 87 % en 2021, soit une hausse de 6 %. La plupart sont en activité professionnelle dans le champ de leur diplôme (80 %). 7 % sont en recherche d’emploi, 1 % sont dans une autre situation. Cette répartition diffère cependant selon la filière.
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Transmission des savoirs et démocratisation de la culture Programme n° 361 Objectifs et indicateurs de performance PLR 2022 -->
 
 94 % des diplômés de l’architecture et du patrimoine sont en emploi 3 ans après leur sortie, soit une hausse de 3  % par rapport à 2021, et la plupart de ces actifs estiment exercer leur activité dans le champ de leur diplôme (82 %).
 
@@ -13945,7 +13636,6 @@ Avec un résultat de 76 % des jeunes de 18 ans révolus ayant initié un compte
 [^1]: [1] méthode de calcul : Nombre de jeunes inscrits ayant eu 19 ans dans l’année / nombre de jeunes éligibles
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 325 -->
 
 #### INDICATEUR mission
 
@@ -14014,7 +13704,6 @@ Source des données  : Les données sont collectées via les outils de programm
 L’éducation artistique et culturelle (EAC) constitue un instrument puissant au service de l’égalité des chances  : c’est pour cette raison que le président de la République a fait de sa généralisation une priorité. En effet, les arts et la culture enrichissent et diversifient les apprentissages, favorisent l’épanouissement personnel, la capacité à penser et à faire des choix par soi-même.
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Transmission des savoirs et démocratisation de la culture Programme n° 361 Objectifs et indicateurs de performance PLR 2022 -->
 
 Pour parvenir à cette généralisation, le Gouvernement s’est fixé l’objectif «  100 % EAC » consistant à permettre à tous les élèves de bénéficier, chaque année, d’une action d’EAC, assurant un bon équilibre entre les objectifs de transmission (histoire des arts, découvertes des œuvres), de rencontre avec les artistes et de découverte par les enfants, à travers la pratique, de leur propre créativité.
 
@@ -14037,7 +13726,6 @@ L’éducation artistique et culturelle (EAC) constitue un instrument puissant a
 Pour parvenir à cette généralisation, le Gouvernement s’est fixé l’objectif «  100 % EAC » consistant à permettre à tous les élèves de bénéficier, chaque année, d’une action d’EAC, assurant un bon équilibre entre les objectifs de transmission (histoire des arts, découvertes des œuvres), de rencontre avec les artistes et de découverte par les enfants, à travers la pratique, de leur propre créativité.
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 327 -->
 
 La crise sanitaire avait marqué un réel coup d’arrêt au déploiement des actions, même si 65 % d’élèves avaient pu bénéficier d’une action en 2021. La sortie progressive de cette crise a permis de retrouver dès 2022 un niveau équivalent à celui observé jusqu’à 2020, avec 76 % d’élèves concernés par une action d’EAC. Ce résultat est particulièrement encourageant dans un contexte de reprise très progressive de l’activité dans le milieu culturel : la fréquentation globale des lieux culturels a mis beaucoup plus de temps à revenir à des niveaux antérieurs à la crise, quand elle y est parvenue.
 
@@ -14074,7 +13762,6 @@ Mode de calcul :
 Pour rappel, la fréquentation physique est égale à la somme de la fréquentation des espaces payants des deux sites de l’établissement (Palais de la Découverte et Cité des sciences et de l’industrie) et de la fréquentation gratuite de leurs espaces dit « ressources ».
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Transmission des savoirs et démocratisation de la culture Programme n° 361 Objectifs et indicateurs de performance PLR 2022 -->
 
 A noter  : la fermeture du Palais de la Découverte fin 2020 pour travaux et l’ouverture de sa structure éphémère des Étincelles du Palais de la découverte en juin 2021.
 
@@ -14115,7 +13802,6 @@ Avec 2 100 263 visiteurs à fin 2022 contre un objectif annuel de 1 828 000,
 Le taux de satisfaction des visiteurs est de 72 %, en-deçà de l’objectif annuel de 76 % fixé au COP, mais cependant en amélioration par rapport à 2021 (71 %). Si la satisfaction est en progression depuis la réouverture post crise sanitaire, cette dynamique est moins rapide que prévue ; elle pâtit notamment des niveaux de satisfaction enregistrés sur la Cité des enfants en raison des taux de remplissage élevés, qui peuvent être ressentis comme une gêne au regard de la qualité de visite. Cela est notamment constaté sur le dernier trimestre, qui inclut les vacances de Toussaint et de Noël, périodes de très forte fréquentation. Le recul du taux d’insatisfaction (proportion des visiteurs ayant attribué une note inférieure ou égale à 6), qui s’établit à 9,9 % contre près de 20 % en 2021, est à souligner ; cette amélioration est à mettre en regard de la levée des mesures de distanciation, qui se traduisaient par des conditions limitées d’usage de certains éléments d’offre interactifs.
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Objectifs et indicateurs de performance Programme n° 361 329 -->
 
 #### OBJECTIF
 
@@ -14152,7 +13838,6 @@ Avec un taux de 17,99 %, le taux de ressources propres est supérieur à l’ob
 En matière d’activités locatives, l’année 2022 a permis de confirmer la bonne reprise et le bon positionnement de la Cité sur le marché du tourisme d’affaires parisien. Le programme des manifestations accueillies a été très soutenu avec plus de 120 manifestations et 150 000 visiteurs professionnels. Les activités de concessions n’ont en revanche pas retrouvé leur niveau d’avant crise sanitaire mais s’en approchent, à l’exception notable du parking, dont la fréquentation est affectée par le changement de comportement des visiteurs qui privilégient d’autres modes de déplacement.
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -14199,7 +13884,6 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 <!-- /tableau -->
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Transmission des savoirs et démocratisation de la culture Programme n° 361 331 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14263,7 +13947,6 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p332-t436 pages=332 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -14289,7 +13972,6 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 <!-- /tableau -->
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Transmission des savoirs et démocratisation de la culture Programme n° 361 333 -->
 
 <!-- tableau id=p333-t136 pages=333 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -14336,7 +14018,6 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 <!-- /tableau -->
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Transmission des savoirs et démocratisation de la culture Programme n° 361 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p334-t136 pages=334 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -14377,7 +14058,6 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 <!-- /tableau -->
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 335 -->
 
 ## Justification au premier euro
 
@@ -14418,7 +14098,6 @@ En matière d’activités locatives, l’année 2022 a permis de confirmer la b
 Le programme 361 a vu ses crédits ouverts en LFI minorés de 38 969 € à la suite du vote d’amendements intervenus au cours des débats parlementaires.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -14463,7 +14142,6 @@ Virements :
 - +0,008 M€ en AE et en CP depuis le programme 224 au titre d’un transfert de crédits catégoriels auprès de l’Institut National du Patrimoine ;
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 337 -->
 
 - +0,99 M€ en AE et en CP depuis le programme 224 au titre du remboursement de la prime inflation pour différents établissements publics sous tutelle du P361 ;
 
@@ -14504,7 +14182,6 @@ Virements :
 <!-- /tableau -->
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -14550,7 +14227,6 @@ En 2022, les crédits exécutés au titre des CPER 2021-2027 sur le programme 36
 Les opérations financées en 2022 se décomposent comme suit :
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 339 -->
 
 Sur l’action 1 :
 
@@ -14581,7 +14257,6 @@ Les projets de mise en réseau des antennes de l’école martiniquaise des ense
 Par ailleurs, le projet CCT Compagnonnage et e-culture de la Guyane ne relève plus du périmètre du programme 361 ; les crédits consacrés à cette opération ayant été transférés sur le programme 162 « Interventions territoriales de l’État » en 2020.
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p340-t164 pages=340 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -14615,7 +14290,6 @@ Par ailleurs, le projet CCT Compagnonnage et e-culture de la Guyane ne relève p
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 341 -->
 
 Le montant des engagements sur années antérieures non soldés par des paiements au 31 décembre 2021 s’élève à 73,37 M€. Les CP consommés en 2022 sur des engagements antérieurs à 2022 s’élèvent à 24,43 M€.
 
@@ -14634,7 +14308,6 @@ Les restes à payer s’élèvent à 63,81 M€. A titre d’exemples, les rest
 - Travaux relatifs aux projet de Centre culturel Paofai en Polynésie-française (2,1 M€)
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -14679,7 +14352,6 @@ Le dispositif « Rénovation du réseau des écoles d’architecture et de cré
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 343 -->
 
 ##### Corrections d’imputation
 
@@ -14700,7 +14372,6 @@ Le montant total des dépenses des crédits versés au titre de la subvention de
 La répartition de ces crédits est la suivante :
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 L’exécution est légèrement supérieure à la loi de finances initiale (LFI) après application de la réserve de précaution, notamment afin de tenir compte des besoins réels de ces établissements. Ces crédits ont ainsi permis aux établissements d’ESC de faire face à leurs besoins en fonctionnement courant.
 
@@ -14715,7 +14386,6 @@ L’exécution de la subvention pour charges de service public par établissemen
 Le montant total des crédits exécutés au titre des dépenses d’investissement de catégorie 51 s’élève à 1,41 M€ en AE et à 16,98 M€ en CP. Ces crédits ont permis de poursuivre les travaux suivants :
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 345 -->
 
 - La relocalisation de l’ENSA de Marseille sur le site de l’institut méditerranéen de la ville et des territoires (IMVT). A ce titre, 11,02 M€ en CP ont été versés à l’Opérateur du patrimoine et des projets immobiliers de la Culture (OPPIC).
 
@@ -14742,7 +14412,6 @@ En 2022, 33,5 M€ en AE et en CP ont donc été versés au CNOUS au titre des 
 Les frais de gestion du CNOUS se sont élevés à 0,66 M€ en AE et en CP.
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 Par ailleurs, 3,77 M€ en AE et 3,79 M€ en CP ont été consacrés aux bourses et aides spécifiques versées aux étudiants (allocation spécifique annuelle d’aide culture, contrats doctoraux, mobilité, accessibilité des étudiants handicapés, soutien aux étudiants des conservatoires à rayonnement régional et départemental).
 
@@ -14767,7 +14436,6 @@ Transversal : 1,86 M€ en AE et 2,11 M€ en CP
 Ces dépenses concernent de la formation continue dans le domaine du livre et de la lecture notamment en lien avec les associations régionales des libraires ainsi que dans le domaine des médias et de la cinématographie.
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 347 -->
 
 ##### Crédits d’intervention centraux en fonctionnement : 4,21 M€ en AE et en CP
 
@@ -14788,7 +14456,6 @@ La répartition de ces crédits est la suivante :
 L’exécution est supérieure à la LFI pour tenir compte des besoins réellement nécessaires sur certaines écoles. Le détail par opérateur est présenté dans la partie « opérateurs » du présent document.
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p348-t161 pages=348 -->
 - **Titre** : ACTION 02 – Soutien à la démocratisation et à l'éducation artistique et culturelle
@@ -14823,7 +14490,6 @@ L’exécution est supérieure à la LFI pour tenir compte des besoins réelleme
 En 2022, les dépenses de l’action 2 répertoriées dans le tableau ci-dessous n’ont pas été correctement imputées :
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 349 -->
 
 Les montants indiqués ci-dessous tiennent compte des corrections d’imputation.
 
@@ -14846,7 +14512,6 @@ Le montant total des dépenses d’intervention en fonctionnement s’élève à
 La répartition de ces crédits est la suivante :
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 ##### Pass Culture :
 
@@ -14867,7 +14532,6 @@ Si le livre et le cinéma arrivent toujours en tête tant des réservations (res
 26,25 M€ en AE et 26,44 M€ en CP ont été exécutés au titre des pratiques artistiques et culturelles en temps scolaire et 30,23 M€ en AE et 30,30 en CP ont été exécutés au titre des pratiques artistiques et culturelles hors temps scolaire.
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 351 -->
 
 Cette mobilisation a permis de retrouver un niveau d’actions équivalent à celui observé avant la crise sanitaire, en s’appuyant aussi bien sur les actions d’éducation artistique et culturelle des établissements publics nationaux et des réseaux labellisés et conventionnés dans le cadre d’initiatives innovantes, que par l’implication des collectivités territoriales via la politique de contractualisation portée par les DRAC ou la mobilisation de nouveaux acteurs dans le cadre de dispositifs imaginés pour répondre à la singularité de la situation, tels que «  Été culturel », dont une grande part des actions a concerné les enfants, les jeunes et les familles. L’ensemble de ces leviers a permis aux enfants et aux jeunes d’aller à la rencontre des artistes, et des œuvres, de développer des pratiques artistiques et culturelles tant in situ, par la fréquentation des lieux culturels que dans les établissements scolaires, accueils de loisirs, lieux de vacances, grâce à l’ensemble des propositions d’itinérance ou la mobilisation d’outils numériques.
 
@@ -14892,7 +14556,6 @@ Il s’agit de crédits dédiés à l’éducation aux médias, à l’image et 
 La poursuite du plan d’éducation aux médias et à l’information (EMI) a permis le soutien par les DRAC de projets locaux et régionaux d’EMI et de résidences de journalistes, notamment via des appels à projets régionaux. Les crédits mobilisés en administration centrale (1,54 M €) ont été dédiés au soutien aux associations de professionnels de l’information et aux associations d’éducation populaire et de jeunesse investies dans des actions récurrentes d’EMI sur le territoire national. Ils ont également permis le financement d’outils pédagogiques, des dispositifs de formation de formateurs et d’évaluation et mesure d’impact des actions d’EMI.
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 - Formations des acteurs EAC : 12,55 M€ en AE et 13,20 M€ en CP.
 
@@ -14925,7 +14588,6 @@ Les travaux de rédaction de textes de cadrage interministériels se sont poursu
 Par ailleurs, un fonds national d’accessibilité dédié à l’ensemble des secteurs culturels a été renouvelé et délégué aux DRAC, dans le cadre de la politique culture/handicap, afin de permettre le développement des démarches de développement d’outils visant à une meilleure accessibilité des offres et des pratiques culturelles dans les établissements (0,96 M€ en AE=CP).
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 353 -->
 
 De plus, des conventions pluriannuelles d’objectifs avec les têtes de réseaux nationales de l’éducation populaire et de la solidarité (24 CPO) ont été renouvelées en 2022 pour la période 2022-2025 (2,5 M€ en AE=CP).
 
@@ -14966,7 +14628,6 @@ Le dispositif « Été culturel » a été reconduit pour permettre aux habita
 - Développement des pratiques artistiques en amateur : 4,62 M€ en AE et 4,66 M€ en CP.
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 Ont été soutenues à l’échelle nationale, les grandes fédérations nationales de la pratique amateur en musique, chant choral, danse ou théâtre : la confédération musicale de France, l’office national de diffusion artistique pour des actions en direction des territoires d’Outre-mer, la fédération nationale des compagnies de théâtre amateur et d’animation, A cœur joie, l’Institut français du chant choral.
 
@@ -15000,7 +14661,6 @@ Ces crédits correspondent à la subvention de fonctionnement de l’EPCC du Mé
 <!-- /tableau -->
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 355 -->
 
 <!-- tableau id=p355-t152 pages=355 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -15029,7 +14689,6 @@ Les dépenses de fonctionnement s’élèvent à 0,39 M€ en AE et en CP dont 
 Le montant des dépenses d’intervention au titre des missions de la délégation générale à la langue française et aux langues de France (DGLFLF) s’élève à 3,71 M€ en AE et en CP, détaillés comme suit :
 
 <!-- p. 356 -->
-<!-- entete-page: 356 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 - Crédits centraux : 1,80 M€ en AE et en CP
 
@@ -15056,7 +14715,6 @@ L’action conduite à partir des crédits centraux est indissociable d’un eff
 Plusieurs régions sont concernées, par exemple Nouvelle Aquitaine (0,3 M€), la Bretagne (0,18 M€) ou encore l’Occitanie (0,17 M€). Il s’agit de soutenir l’action des structures (offices publics, associations, établissements culturels…) qui promeuvent ces langues dans les territoires, en lien avec les collectivités locales, en particulier les régions.
 
 <!-- p. 357 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 357 -->
 
 <!-- tableau id=p357-t161 pages=357 -->
 - **Titre** : ACTION 04 – Recherche culturelle et culture scientifique et technique
@@ -15096,7 +14754,6 @@ Les montants indiqués ci-dessous tiennent compte des corrections d’imputation
 ##### Dépenses de fonctionnement autre que celles de personnel : 1,35 M€ en AE et 1,50 M€ en CP
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 Après correction des erreurs d’imputation, les crédits exécutés en catégorie 31 s’élèvent à 1,35  M€ en AE et 1,50 M€ en CP.
 
@@ -15125,7 +14782,6 @@ Le C2RMF a contribué par ailleurs à hauteur de 0,06 M€ en AE=CP au financem
 Ces crédits ont permis aux services de la DGPA (la sous-direction de l’enseignement supérieur et de la recherche en architecture, la sous-direction de l’archéologie, la sous-direction des collections, la délégation à l’inspection, à la recherche et à l’innovation (DIRI) et le service interministériel des archives) d’attribuer des subventions afin de soutenir des projets de recherche ,et de soutenir la diffusion et la valorisation de la recherche (colloques, publications scientifiques papier ou en ligne).
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 359 -->
 
 Les crédits de fonctionnement dédiés à la recherche transversale, d’un montant de 0,14 M€ en AE et 0,17 M€ en CP, ont permis de financer des travaux de recherche et de valorisation des sciences sociales et humaines. Le ministère de la Culture a par ailleurs soutenu la diffusion des résultats de la recherche culturelle grâce à des colloques ou des publications comme la revue « Culture et Recherche ».
 
@@ -15150,7 +14806,6 @@ La subvention pour charges de service public d’Universcience a été exécuté
 Ces dépenses couvrent les besoins en équipement lourd et en équipement courant des deux SCN. Le montant exécuté en catégorie 51 s’élève à 0,32 M€ en AE et en CP. Elles se répartissent comme suit :
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 Ces crédits d’investissement ont contribué, à hauteur de 0,14 M€ en AE et 0,18 M€ en CP à l’acquisition d’équipements par le C2RMF.
 
@@ -15173,7 +14828,6 @@ Ces crédits ont par ailleurs permis de contribuer pour 0,46 M€ en AE et en C
 Ces crédits ont notamment été utilisés pour subventionner des travaux de recherche menées au sein de laboratoires de recherche académique, qui entretiennent des liens étroits avec la création, au premier rang desquels, le laboratoire Sciences et Technologie de la Musique et du son (STMS – Unité mixte de recherche CNRS/IRCAM/Sorbonne Université/MC) hébergé à l’Institut de recherche et coordination acoustique/musique (IRCAM), à hauteur de 0,68  M€ en AE et en CP. Fondé par Pierre Boulez, l’IRCAM est associé au Centre national d’art et de culture Georges Pompidou (CNAC-GP) et constitue aujourd’hui l’un des plus grands centres de recherche publique au monde se consacrant à la création musicale et à la recherche scientifique dans le domaine de la musique. Il développe ses trois axes  – création, recherche et transmission – autour de résidences de compositeurs, d’un festival, de tournées en France et à l’étranger.
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 361 -->
 
 Partenaire de nombreuses universités et entreprises internationales, ses recherches couvrent un spectre très large  : acoustique, traitement du signal, informatique (langages, temps réel, bases de données, interfaces homme/machine), musicologie ou encore cognition musicale. Ses travaux trouvent des applications dans d’autres domaines artistiques comme le multimédia, les arts plastiques ou le spectacle vivant, ainsi que des débouchés industriels (industries culturelles, télécommunications, informatique, automobile et transports, etc.). STMS s’est aujourd’hui imposé comme un des principaux pôles européens de recherche de recherche sur la création musicale.
 
@@ -15196,7 +14850,6 @@ Il passe en premier lieu par l’offre déployée par Universcience à l’atten
 Outre la subvention au CNRS et la subvention à Universcience, le ministère a apporté son soutien à hauteur de 0,36 M€ en AE et en CP à plusieurs autres structures et projets thématiques transversaux. Ont notamment bénéficié de ce soutien l’Université de Bourgogne au titre de la nuit des chercheurs 2022 pour 0,06 M€, le MNHN au titre du soutien au réseau Particip/Arc et à celui des sciences participatives et de la recherche culturelle pour  0,05 M€, l’AMCSTI au titre au titre du soutien au réseau des centres de la culture scientifique, technique et industrielle pour 0,05 M€ ou bien encore l’association Art, Université, culture au titre du soutien au réseau des services culturels des universités pour 0,04 M€.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’OPÉRATIONS FINANCIÈRES
 
@@ -15205,7 +14858,6 @@ Les dépenses d’opérations financières s’élèvent à 5,45 M€ en AE et 
 Ces crédits correspondent à la dotation en fonds propres versée à Universcience au titre de ses investissements courants. La sur-exécution constatée s’explique par la reventilation de la subvention pour charges de service public vers la subvention d’investissement courant afin de maintenir un niveau de crédits compatible avec les besoins d’investissement courant de l’établissement.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 363 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -15394,10 +15046,8 @@ Ces crédits correspondent à la dotation en fonds propres versée à Universcie
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Justification au premier euro Programme n° 361 367 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -15453,7 +15103,6 @@ Ces crédits correspondent à la dotation en fonds propres versée à Universcie
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Transmission des savoirs et démocratisation de la culture Programme n° 361 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p368-t136 pages=368 -->
 - **Titre** : SCHÉMA D’EMPLOIS ET PLAFOND DES AUTORISATIONS D'EMPLOIS DES OPÉRATEURS DE L'ÉTAT
@@ -15495,7 +15144,6 @@ Les données sur le schéma d’emplois des établissements n’ont pu être pro
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 369 -->
 
 ## Opérateurs
 
@@ -15520,7 +15168,6 @@ Peggy Donck a pris ses fonctions à la direction de l’association. Son CDI, qu
 Un contrat d’objectif et de performance a été signé le 2 décembre 2020 pour couvrir les exercices 2020-2024. Un nouveau contrat de performance est cependant en cours de rédaction afin d’intégrer les orientations de l’actuelle directrice.
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p370-t149 pages=370 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15582,7 +15229,6 @@ Par ailleurs, sur ce même programme, l’établissement a bénéficié de créd
 Enfin, l’établissement a été bénéficiaire de crédits au titre de France Relance. Ainsi le programme 362 «  Écologie » a accompagné une opération sur l’espace de formation (+953 k€ en CP).
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 371 -->
 
 <!-- tableau id=p371-t141 pages=371 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -15630,7 +15276,6 @@ En 2022, l’établissement a accueilli 33 élèves en 2e année, 32 élèves en
 L’année 2022 est restée en partie marquée par les dernières conséquences de la crise sanitaire : prolongation des cursus, accompagnement renforcé des élèves (augmentation et allongement des aides), etc. Après l’annulation de concours 2021 pour l’entrée en 1er cycle, décision votée par le CA de l’établissement afin de garantir des conditions d’accueil optimal des étudiants, le CNSAD a organisé le concours d’entrée 2022 qui a suscité un nombre de candidatures record (1 893).
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Le CNSAD a poursuivi l’inscription de ses formations dans le dispositif européen Licence, Master, Doctorat (LMD) avec la construction de la maquette pédagogique du 2ème cycle « Jouer et Mettre en scène » pour la reconnaissance au grade de master (dépôt du dossier auprès de l’HCéRES en 2022). Membre du programme doctoral «  Sciences, Arts, Création, Recherche » (SACRe) de l’Université PSL, il a consolidé la création du groupe de recherche du CNSAD-PSL qui associe les 3 cycles du Conservatoire.
 
@@ -15667,7 +15312,6 @@ L’établissement dispose d’un contrat de performance pour la période 2020-2
 <!-- /tableau -->
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 373 -->
 
 ##### Financement de l’État
 
@@ -15710,7 +15354,6 @@ Enfin, l’établissement a bénéficié de subventions d’autres programmes mi
 - 25 k€ (AE=CP) de subvention pour charges de service public du programme 131 « Création » visant à sécuriser le développement du projet.
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -15765,7 +15408,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 375 -->
 
 <!-- tableau id=p375-t144 pages=375 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -15826,7 +15468,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p376-t141 pages=376 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -15889,7 +15530,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2022, l’opérateur rémunère 40,2 ETPT pour un plafond de 41 ETPT. La sous-exécution de 0,8 ETPT résulte d’une vacance frictionnelle.
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 377 -->
 
 Il rémunère en outre 3,9 ETPT hors plafond correspondant à des intervenants rémunérés par le biais de conventions pédagogiques avec des structures partenaires.
 
@@ -15914,7 +15554,6 @@ Mathieu Ferey a été nommé directeur par arrêté ministériel en date du 2 ja
 Le contrat d’objectifs et de performance a fait l’objet d’un dialogue régulier avec la tutelle en 2020 permettant d’aboutir à sa finalisation malgré le contexte sanitaire. L’adoption définitive de ce document couvrant la période 2021-2026 a été proposée au conseil d’administration du 22 juillet 2021.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p378-t149 pages=378 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -15975,7 +15614,6 @@ Enfin, l’établissement a été bénéficiaire de crédits de France Relance. 
 Le programme 363 « Compétitivité » a soutenu la mise en œuvre du projet de campus musical grâce à une dotation en fonds propre de +3 000 k€ en CP.
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 379 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -16029,7 +15667,6 @@ L’amélioration de +62 k€ est liée au versement de subventions complément
 Le niveau d’amortissement ne permet pourtant pas de réduire l’insuffisance d’autofinancement qui progresse de +30 k€ pour s’établir à -559 k€. Le décalage de certaines opérations d’investissement liées au campus artistique et l’augmentation des financements d’actif par l’État, en particulier ceux de France Relance, expliquent cependant que le prélèvement au fonds de roulement soit contenu à hauteur de -146 k€ au lieu des -5 547 k€ inscrits au BI 2022.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Le niveau final du fonds de roulement, soit 15 758 k€, doit donc être apprécié en prenant en compte les emplois futurs, notamment les presque 10 millions nécessaires à l’achèvement du projet de campus artistique.
 
@@ -16087,7 +15724,6 @@ Sur le tableau de financement abrégé, par l’inscription en compte de tiers d
 <!-- /tableau -->
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 381 -->
 
 <!-- tableau id=p381-t141 pages=381 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -16151,7 +15787,6 @@ Sur le tableau de financement abrégé, par l’inscription en compte de tiers d
 Les dépenses du compte financier sont exécutées à hauteur de 96 % en AE et 89 % en CP. Cette sous-consommation est cependant à replacer dans la continuité des décisions prises en 2021 et ayant conduit au lissage du chantier du campus musical jusqu’à 2023. Ce report de dépenses d’investissement contribue ainsi à sous-exécuter de -19 % l’enveloppe « Fonctions support » alors même que les dépenses de personnel croissent de +557 k€.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Cela masque l’impact des phénomènes haussiers sur cet établissement, les autres enveloppes étant exécutées à un niveau très proche du prévisionnel malgré les efforts d’économie et de maîtrise de l’établissement :
 
@@ -16191,7 +15826,6 @@ En 2022, l’opérateur rémunère 206 ETPT et consomme donc intégralement son
 Il rémunère en outre 3 ETPT hors plafond correspondant à des intervenants rémunérés par le biais de conventions pédagogiques avec des structures partenaires.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 383 -->
 
 #### OPÉRATEUR CNSMD Paris - Conservatoire national supérieur de musique et de danse de Paris
 
@@ -16218,7 +15852,6 @@ La présidence du conseil d’administration est assurée par Stéphane Pallez, 
 Le projet d’établissement a été présenté au CA du 3 décembre 2020. Il s’articule avec un contrat d’objectif et de performance 2021-2025 adopté lors du CA du 22 juin 2021.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p384-t149 pages=384 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16276,7 +15909,6 @@ L’établissement a par ailleurs été bénéficiaire de financements exception
 Enfin, l’établissement a été bénéficiaire de crédits de France Relance. Ainsi, dans la continuité de 2021, le programme 363 « Compétitivité » a soutenu les travaux de rénovation de l’équipement à hauteur de 9 240 k€ en AE=CP, dont 1 800 k€ pour la rénovation de la salle Rémy Pflimlin.
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 385 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -16328,7 +15960,6 @@ Le résultat de l’année 2022 s’établit à +675 k€, soit une améliorati
 En dépit du contexte inflationniste qui affecte le fonctionnement de l’établissement, les charges sont exécutées à hauteur de 33 061 k€, soit une baisse de -409 k€ principalement liée à des économies sur les charges de personnel occasionnel (intervenants pédagogiques, jury, etc.). Ces dernières, ainsi que les aides exceptionnelles des partenaires publics (+1 013 k€) permettent de compenser des recettes propres en retrait. Pour autant, c’est une insuffisance d’autofinancement de 798 k€ qui est constatée au compte financier, à la suite d’amortissements sur agencements plus élevés que prévus.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 La subvention d’investissement courante, les crédits de France Relance et d’autres ressources – notamment le reversement d’une avance par la société Eiffage dans le cadre des travaux de rénovation – permettent cependant de couvrir les investissements et d’alimenter le fonds de roulement de +2 000 k€. Il s’établit à 16 784 k€ au 31 décembre 2022.
 
@@ -16376,7 +16007,6 @@ De fait, l’excédent de +4 077 k€, retraité de 230 k€ d’opérations 
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 387 -->
 
 <!-- tableau id=p387-t130 pages=387 -->
 - **Unité** : (en milliers d'euros)
@@ -16440,7 +16070,6 @@ De fait, l’excédent de +4 077 k€, retraité de 230 k€ d’opérations 
 <!-- /tableau -->
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p388-t127 pages=388 -->
 - **Unité** : (en milliers d'euros)
@@ -16492,7 +16121,6 @@ En 2022, l’opérateur rémunère 348,9 ETPT. Son plafond est donc intégralem
 Le public de l’École du Louvre est composé d’élèves (1602 à la rentrée scolaire 2021-2022) et d’auditeurs (un peu plus de 18 000) dont une partie se trouve dans une vingtaine de villes françaises par le biais des différents partenariats institutionnels. L’École du Louvre, au même titre que tous les établissements publics du ministère de la Culture, et notamment des écoles de l’enseignement supérieur Culture (ESC), a fortement pâti de la crise sanitaire liée à la pandémie de Covid-19 depuis l’année universitaire 2020-2021. Elle a pourtant su en tirer profit, en accélérant sa modernisation, notamment en développant un campus numérique à destination tant des élèves, comme un outil pédagogique, que des auditeurs pour leur permettre de suivre des cours à distance.
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 389 -->
 
 En 2022, l’activité d’enseignement et de diffusion culturelle auprès des auditeurs a retrouvé un rythme normal. En revanche, les résultats de la fréquentation et des recettes sont toujours en deçà de 10 % par rapport à 2019 malgré l’introduction des cours en ligne. La forte concurrence privée et publique sur le segment des cours d’histoire de l’art explique en partie cette récupération difficile de la situation antérieure.
 
@@ -16517,7 +16145,6 @@ Les élections des représentants du personnel au conseil d’administration n�
 A partir du mois de mars 2022 l’établissement a élaboré son nouveau contrat d’objectifs et de performance (COP) 2022-2025 en relation avec sa tutelle et selon une méthodologie de travail participative associant les agents et les chefs de service. Le nouveau COP a été approuvé lors du conseil d’administration du 7 novembre 2022, et présente une stratégie exhaustive en 12 objectifs couvrant l’intégralité des activités de l’école et son mode de gestion et de fonctionnement, avec un total de 23 indicateurs.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p390-t149 pages=390 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -16557,7 +16184,6 @@ Par rapport aux crédits votes en LFI 2022, l’exécution 2022 sur le programme
 En investissement, l’écart s’explique par le versement complémentaire d’une subvention de 22 000 €, permis par les marges dégagées consécutivement à la diminution de la réserve de précaution du programme.
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 391 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -16612,7 +16238,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p392-t144 pages=392 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -16673,7 +16298,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 393 -->
 
 <!-- tableau id=p393-t141 pages=393 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -16736,7 +16360,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 La consommation des emplois rémunérés sur le budget de l’École du Louvre sous plafond LFI s’établit pour 2022 à 32 ETPT et est donc conforme au plafond d’emplois. En effet, le plafond T3 de l’établissement a été relevé en gestion 2022 de +1 ETPT afin de permettre la création d’un poste d’ingénieur pédagogique dédié au numérique. Ce recrutement a permis de structurer la réponse de l’École du Louvre aux nouveaux enjeux pédagogiques et de développement qui se sont imposés à l’occasion de la crise sanitaire.
 
 <!-- p. 394 -->
-<!-- entete-page: 394 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Les emplois hors plafonds sont financés par des partenaires. Ils comprennent 4 contrats d’apprentissage et un emploi de chargé du programme Égalité des chances, un poste consacré à la gestion du master dispensé avec l’Université Paris IV Panthéon-Sorbonne à Abou Dabi, un emploi de responsable de la collecte de fonds financé par mécénat, un emploi d’assistante pour le suivi de la formation des commissaires-priseurs, un contrat d’assistant à la recherche sur le programme Collecta et un poste en renfort de la réouverture de la bibliothèque financé par le mécénat de Majid Boustany, Président de la Francis Bacon MB Art Foundation.
 
@@ -16765,7 +16388,6 @@ Concernant la campagne de recrutement des enseignants-chercheurs : 77 postes d�
 La ministre de la Culture adresse une lettre de mission à chaque nouvelle directrice et nouveau directeur entré en fonction. Le directeur de l’ENSA de Paris-Malaquais a reçu sa lettre de mission en 2022.
 
 <!-- p. 395 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 395 -->
 
 Au travers des contrats pluriannuels, les ENSA s’engagent dans une démarche de performance. Deux contrats d’objectifs et de performance ont été signés entre le ministère et les ENSA de Paris-La-Villette et de Clermont-Ferrand. Les contrats des ENSA de Grenoble et Paris-Est ont été lancés en vue d’une signature en 2023.
 
@@ -16831,7 +16453,6 @@ Les deux principaux projets en cours, hors projets financés au titre du plan de
 <!-- /tableau -->
 
 <!-- p. 396 -->
-<!-- entete-page: 396 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Sur le programme 361 « Transmission des savoirs et démocratisation de la culture », l’écart de +2,6 M€ en AE=CP entre les crédits votés en LFI 2022 et l’exécution 2022 s’explique en fonctionnement par :
 
@@ -16860,7 +16481,6 @@ En investissement, l’écart de +2,6 M€ s’explique notamment par :
 Les établissements ont également bénéficié, sur le programme 361, de plusieurs transferts d’un montant total de 1 563 k€ en AE=CP, dont 1 458 k€ en AE=CP au titre des aides à la mobilité.
 
 <!-- p. 397 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 397 -->
 
 Par ailleurs, en cours de gestion, les établissements ont perçu des crédits de transfert à hauteur de 190  k€ en AE et 175 k€ en CP en provenance du programme 175 « Patrimoine » via les directions régionales des affaires culturelles.
 
@@ -16895,7 +16515,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 398 -->
-<!-- entete-page: 398 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p398-t141 pages=398 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -16948,7 +16567,6 @@ Il en résulte un apport au fonds de roulement de 6,7 M€ ; le niveau du fond
 <!-- /tableau -->
 
 <!-- p. 399 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 399 -->
 
 <!-- tableau id=p399-t130 pages=399 -->
 - **Unité** : (en milliers d'euros)
@@ -17012,7 +16630,6 @@ Il en résulte un apport au fonds de roulement de 6,7 M€ ; le niveau du fond
 <!-- /tableau -->
 
 <!-- p. 400 -->
-<!-- entete-page: 400 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p400-t127 pages=400 -->
 - **Unité** : (en milliers d'euros)
@@ -17051,7 +16668,6 @@ Côté recettes, une forte progression des recettes (+9 %, soit +7,8 M€) est
 Fin 2022, le cumul des trésoreries est prélevé de 11 M€. Il s’établit ainsi à 53 M€.
 
 <!-- p. 401 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 401 -->
 
 <!-- tableau id=p401-t136 pages=401 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -17097,7 +16713,6 @@ Depuis le 9 septembre 2019, l’École nationale supérieure d’art de Paris-Ce
 Depuis le 1er septembre 2014, la direction de l’École nationale supérieure d’art de Dijon est assurée par Sophie Claudel, qui a débuté un troisième mandat le 21 septembre 2020. Sa présidente depuis 2019, Sophie Béjean, a été renouvelée pour un second mandat à compter du 17 octobre 2022.
 
 <!-- p. 402 -->
-<!-- entete-page: 402 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 L’École nationale supérieure d’art de Limoges-Aubusson est dirigée par Françoise Seince depuis le 1 er septembre 2021. Président depuis le 29 mars 2010, Michel Menu est arrivé au terme de son ultime mandat le 29 août 2022. Bertille Carpentier lui a succédé le 22 novembre 2022.
 
@@ -17148,7 +16763,6 @@ Sur le programme 361 « Transmissions des savoirs et démocratisation de la cul
 - D’une prise en charge exceptionnelle de la revalorisation des rémunérations dans le secteur public (+181 k€ en AE=CP) ;
 
 <!-- p. 403 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 403 -->
 
 - D’un accompagnement exceptionnel face aux surcoûts énergétiques (+250 k€ en AE=CP) ;
 
@@ -17207,7 +16821,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 404 -->
-<!-- entete-page: 404 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p404-t141 pages=404 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -17252,7 +16865,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 405 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 405 -->
 
 <!-- tableau id=p405-t130 pages=405 -->
 - **Unité** : (en milliers d'euros)
@@ -17316,7 +16928,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 406 -->
-<!-- entete-page: 406 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p406-t127 pages=406 -->
 - **Unité** : (en milliers d'euros)
@@ -17370,7 +16981,6 @@ En 2022, ces opérateurs rémunèrent 100 ETPT, pour un plafond qui s’établi
 Les ENSART rémunèrent également 3 ETPT hors plafond correspondant à 1 contrat aidé à la Villa Arson et 2 emplois autofinancés dans les écoles de Limoges et Nancy.
 
 <!-- p. 407 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 407 -->
 
 #### OPÉRATEUR ENSAD - Ecole nationale supérieure des arts décoratifs
 
@@ -17397,7 +17007,6 @@ Le conseil d’administration de l’établissement est placé sous la présiden
 L’établissement inscrit son action dans le cadre du COP 2020-2024 adopté lors du CA du 22 juillet 2020.
 
 <!-- p. 408 -->
-<!-- entete-page: 408 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p408-t149 pages=408 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -17460,7 +17069,6 @@ Par ailleurs, l’établissement a bénéficié de crédits d’intervention au
 Enfin, sur ce même programme en investissement l’écart entre les crédits votés en LFI et l’exécution 2022 s’explique par le versement de 75 k€ (en AE=CP) visant à soutenir le projet d’extension bâtimentaire.
 
 <!-- p. 409 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 409 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -17515,7 +17123,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 410 -->
-<!-- entete-page: 410 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p410-t144 pages=410 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -17576,7 +17183,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 411 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 411 -->
 
 <!-- tableau id=p411-t141 pages=411 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -17639,7 +17245,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2022, l’opérateur rémunère 145 ETPT, pour un plafond fixé à 152 ETPT. La sous-exécution de 7 ETPT s’explique par la vacance de trois postes et par le recrutement hors plafond de 4 ETPT. Ceux-ci s’établissent à 11 ETPT.
 
 <!-- p. 412 -->
-<!-- entete-page: 412 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR ENSBA - Ecole nationale supérieure des beaux-arts
 
@@ -17682,7 +17287,6 @@ Alexia Fabre a été nommée par arrêté ministériel du 14 mars 2022. Elle dis
 <!-- /tableau -->
 
 <!-- p. 413 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 413 -->
 
 ##### Financement de l’État
 
@@ -17719,7 +17323,6 @@ En outre, l’établissement a bénéficié d’une subvention de 10 k€ (AE=C
 Enfin, l’établissement a été bénéficiaire de crédits de France Relance. Ainsi le programme 363 «  Compétitivité » a permis de poursuivre la réfection des ateliers de Murier grâce à une dotation en fonds propre de +80 k€ (en AE=CP). En outre, l’établissement bénéficie d’un transfert de 749 k€ au titre de sa participation au programme « Mondes nouveaux ».
 
 <!-- p. 414 -->
-<!-- entete-page: 414 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -17771,7 +17374,6 @@ Alors que le BI prévoyait une perte de 6 k€, l’exercice 2022 s’achève s
 Cette amélioration de +940 k€ résulte principalement de la progression des produits (+696 k€), en particulier des issus des financements publics (+641 k€). L’établissement est en effet particulièrement affecté par la hausse des coûts de l’énergie et par l’inflation qui pèsent sur son fonctionnement (+210 k€) et sur sa masse salariale. Il est à noter à ce titre que la diminution des charges de personnel de -444 k€ est liée à des effets de périmètre. En réalité, la rémunération des personnels en place progresse sous l’effet du dégel du point d’indice de la fonction publique et de la revalorisation des taux de vacation.
 
 <!-- p. 415 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 415 -->
 
 Malgré tout, l’exploitation courante de l’établissement génère une capacité d’autofinancement de 1  155 k€ qui permet de couvrir des besoins important liés au maintien d’un programme d’investissement rajusté mais qui reste conséquent (2 850 k€).
 
@@ -17827,7 +17429,6 @@ Il est à noter que le tableau des financements consentis par l’État et le co
 <!-- /tableau -->
 
 <!-- p. 416 -->
-<!-- entete-page: 416 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p416-t141 pages=416 lignes="Budget initial|Compte financier *" -->
 - **Titre** : DÉPENSES PAR DESTINATION
@@ -17891,7 +17492,6 @@ Il est à noter que le tableau des financements consentis par l’État et le co
 Les dépenses ont été exécutées à hauteur de 97,49 % en AE et 92,55 % en CP, rendant principalement compte des phénomènes suivants :
 
 <!-- p. 417 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 417 -->
 
 - Une sous-exécution des dépenses d’enseignement (-540 k€ en AE et -498 k€ en CP soit -8 %) liée à un niveau de vacance constaté sur les postes d’enseignants ainsi qu’à un effet noria ;
 
@@ -17937,7 +17537,6 @@ Le plafond exécuté des emplois rémunérés par l’État par d’autres progr
 L’année 2022 marque les 40 ans de l’école nationale supérieure de création industrielle (ENSCI). A l’occasion de cet anniversaire et de la Paris Design Week, l’école a inauguré officiellement son nouvel espace, le BiS. Les designers de XP Unit (dont les anciens élèves de l’école Tom Formont et Roman Weil) y ont  ainsi proposé Entropic Design
 
 <!-- p. 418 -->
-<!-- entete-page: 418 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Display une installation immersive célébrant ce nouvel espace et rappelant la singularité et le positionnement de l’ENSCI, seule école nationale exclusivement dédiée à la création industrielle et au design.
 
@@ -17983,7 +17582,6 @@ Madame Katie Cotelon a été nommée présidente du conseil d’administration d
 En fonctionnement sur le programme 361 « Transmission des savoirs et démocratisation de la Culture », l’écart de +57 k€ entre les crédits votés en LFI 2022 et l’exécution 2022 s’explique par :
 
 <!-- p. 419 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 419 -->
 
 - L’application de la mise en réserve de précaution (-60 k€ en AE=CP) ;
 
@@ -18016,7 +17614,6 @@ Enfin, il est à noter que cet établissement qui mène un projet d’enseigneme
 - Des subventions exceptionnelles des programmes 141 « Enseignement scolaire public du second degré » (50 k€ en AE=CP) et 172 « Recherches scientifiques et technologiques pluridisciplinaires » (120 k€ en AE=CP).
 
 <!-- p. 420 -->
-<!-- entete-page: 420 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -18071,7 +17668,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 421 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 421 -->
 
 <!-- tableau id=p421-t144 pages=421 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18132,7 +17728,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 422 -->
-<!-- entete-page: 422 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p422-t141 pages=422 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18195,7 +17790,6 @@ En 2022, l’opérateur rémunère 64 ETPT, pour un plafond fixé à 68 ETPT. 
 Il rémunère en outre 3 ETPT hors plafond correspondant à des intervenants professionnels.
 
 <!-- p. 423 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 423 -->
 
 #### OPÉRATEUR ENSMIS - Ecole nationale supérieure des métiers de l'image et du son
 
@@ -18238,7 +17832,6 @@ De plus, l’École a poursuivi la mise en œuvre des objectifs du Contrat d’o
 - 2 projets de nouvelles filières sur des métiers en tension dans lesquels l’école dispose d’un savoir-faire indiscutable : formation décor en lien avec les nouvelles technologies ; formation Séries à destination d’un public issu de la diversité sociale.
 
 <!-- p. 424 -->
-<!-- entete-page: 424 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 - 5 projets auxquels s’associe la Fémis : 3 studios de tournages ; formation à Marseille en faveur de l’inclusion et la reconversion (incluant un volet d’initiation à l’écriture de séries de fictions digitales) ; formation à l’écoresponsabilité pour les producteurs et directeurs de production.
 
@@ -18273,7 +17866,6 @@ L’écart entre la LFI 2022 et l’exécution 2022 sur le programme 361 – Tra
 - 20 000 € versés dans le cadre du programme AIMS depuis l’action 2 « Soutien à l’éducation artistique et culturelle » du programme 361.
 
 <!-- p. 425 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 425 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -18328,7 +17920,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 426 -->
-<!-- entete-page: 426 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p426-t144 pages=426 -->
 - **Titre** : AUTORISATIONS BUDGÉTAIRES
@@ -18389,7 +17980,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 427 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 427 -->
 
 <!-- tableau id=p427-t141 pages=427 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -18450,7 +18040,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 En 2022, les postes vacants et gelés lors des exercices précédents ont été pourvus. La Fémis atteint donc son plafond d’emploi à 62 ETPT.
 
 <!-- p. 428 -->
-<!-- entete-page: 428 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 #### OPÉRATEUR INP - Institut national du patrimoine
 
@@ -18475,7 +18064,6 @@ Le mandat de Charles PERSONNAZ, nommé pour la première fois en avril 2019, a �
 L’année 2022 a été mise à profit pour préparer une nouvelle version du contrat d’objectif et de performance (COP) pour la période 2023/2025 en s’appuyant sur un bilan du précédent contrat et sur un travail de prospective stratégique conduit par les équipes de l’INP sous l’égide du conseil d’administration. Le COP a été approuvé par le conseil d’administration du 15 novembre 2022.
 
 <!-- p. 429 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 429 -->
 
 <!-- tableau id=p429-t149 pages=429 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -18528,7 +18116,6 @@ Sur le programme 361 « Transmission des savoirs et démocratisation de la cult
 - l’octroi d’une subvention de 13 400 € au titre au titre du soutien aux partenariats des écoles d’enseignement supérieur culture.
 
 <!-- p. 430 -->
-<!-- entete-page: 430 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 En investissement, l’écart de +11 813 € s’explique par le versement complémentaire en gestion d’une subvention d’un montant équivalent, permis par la diminution de la réserve de précaution du programme.
 
@@ -18565,7 +18152,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 431 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 431 -->
 
 <!-- tableau id=p431-t141 pages=431 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18610,7 +18196,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 432 -->
-<!-- entete-page: 432 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p432-t130 pages=432 -->
 - **Unité** : (en milliers d'euros)
@@ -18674,7 +18259,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 433 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 433 -->
 
 <!-- tableau id=p433-t140 pages=433 -->
 - **Unité** : (en milliers d'euros)
@@ -18726,7 +18310,6 @@ L’évolution du plafond d’emplois en 2022 s’explique part par la mise en �
 2022 est pour Universcience une année de consolidation post crise sanitaire. Le cap des 2 millions d’entrées a à nouveau été franchi : 1 992 658 visiteurs à la Cité des sciences et de l’industrie et 107 605 visiteurs aux Étincelles du
 
 <!-- p. 434 -->
-<!-- entete-page: 434 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 Palais de la découverte. La fin de l’obligation du pass vaccinal et du port du masque à compter du 2 e trimestre 2022 ont grandement contribué à la reprise de l’activité ainsi qu’au retour des groupes et des touristes.
 
@@ -18753,7 +18336,6 @@ Bruno Maquart, renouvelé pour un second mandat à la présidence de l’établi
 Le projet d’établissement 2021-2025 a été approuvé par le conseil d’administration lors de la séance du 13 juillet 2021. Il comporte 100 actions structurées selon trois piliers destinés à guider l’action de l’établissement : placer l’innovation au cœur de l’offre et des modes de fonctionnement de l’établissement ; mettre la durabilité au cœur du projet d’Universcience ; promouvoir l’esprit critique.
 
 <!-- p. 435 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 435 -->
 
 Le contrat d’objectifs et de performance (COP) portant sur la période 2021-2025, adopté par le conseil d’administration du 16 mars 2022, est structuré en trois axes : dans un contexte de sortie de crise sanitaire, reconquérir, diversifier et fidéliser les publics ; accentuer la diversification et le renouvellement de l’offre et des espaces, le développement de l’offre en ligne et le rayonnement de l’établissement ; optimiser le fonctionnement interne dans une logique d’efficacité, de soutenabilité et de durabilité.
 
@@ -18795,7 +18377,6 @@ L’établissement dispose enfin d’un schéma directeur des systèmes d’info
 <!-- /tableau -->
 
 <!-- p. 436 -->
-<!-- entete-page: 436 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 ##### Financement de l’État
 
@@ -18834,7 +18415,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 437 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 437 -->
 
 <!-- tableau id=p437-t141 pages=437 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -18885,7 +18465,6 @@ Le report de plusieurs projets d’investissement permet de constater un niveau 
 <!-- /tableau -->
 
 <!-- p. 438 -->
-<!-- entete-page: 438 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p438-t130 pages=438 -->
 - **Unité** : (en milliers d'euros)
@@ -18951,7 +18530,6 @@ Le report de plusieurs projets d’investissement permet de constater un niveau 
 <!-- /tableau -->
 
 <!-- p. 439 -->
-<!-- entete-page: PLR 2022 Transmission des savoirs et démocratisation de la culture Opérateurs Programme n° 361 439 -->
 
 <!-- tableau id=p439-t140 pages=439 -->
 - **Unité** : (en milliers d'euros)
@@ -18999,7 +18577,6 @@ Le solde budgétaire global améliore la trésorerie de l’établissement, qui 
 (2) La prévision fait référence aux plafonds des autorisations d'emplois votés en loi de finances initiale ou, le cas échéant, en lois de finances rectificatives 2022.
 
 <!-- p. 440 -->
-<!-- entete-page: 440 Transmission des savoirs et démocratisation de la culture Programme n° 361 Opérateurs PLR 2022 -->
 
 ##### Consolidation des emplois de l’opérateur
 
@@ -19012,7 +18589,6 @@ Le plafond d’emplois arrêté par la LFI 2022 est de 1034 ETPT. Une notificat
 # PROGRAMME 224 : Soutien aux politiques du ministère de la culture
 
 <!-- p. 442 -->
-<!-- entete-page: 442 Soutien aux politiques du ministère de la culture Programme n° 224 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -19063,7 +18639,6 @@ Cette politique s’articule autour des objectifs suivants, déclinés comme sui
 - Favoriser l’accueil des professionnels et artistes étrangers, en particulier dans les situations de crise.
 
 <!-- p. 443 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Bilan stratégique Programme n° 224 443 -->
 
 Sur le plan européen, le ministère a joué un rôle important lors de cette année 2022 placée sous le signe de la Présidence française de l’Union européenne. A cette occasion, la France a réaffirmé une ambition forte pour l’Europe de la culture et engagé avec les partenaires européens des réflexions sur l’avenir de celle-ci.
 
@@ -19094,7 +18669,6 @@ Les actions ont conduit entre autres à :
 - Positionner une offre de service du ministère vers les opérateurs et acteurs culturels ainsi qu’à destination des autres départements ministériels, en particulier sur l’archivage électronique.
 
 <!-- p. 444 -->
-<!-- entete-page: 444 Soutien aux politiques du ministère de la culture Programme n° 224 Bilan stratégique PLR 2022 -->
 
 - Faciliter les démarches des usagers à travers la simplification et la dématérialisation des demandes de subvention ou encore la dématérialisation des demandes d’autorisation relatives à l’urbanisme.
 
@@ -19127,7 +18701,6 @@ Il convient de préciser à ce stade que les indicateurs 1.2, 1.3 et 1.5 ne sont
 ##### INDICATEUR 1.6 : Indicateur transversal d'efficience de la fonction achats
 
 <!-- p. 445 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien aux politiques du ministère de la culture Programme n° 224 445 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -19181,7 +18754,6 @@ L’indicateur d’efficience de la GRH passe ainsi en adoptant cette méthodolo
 NB : les effectifs sont affichés pour information et ne font pas l’objet de prévision.
 
 <!-- p. 446 -->
-<!-- entete-page: 446 Soutien aux politiques du ministère de la culture Programme n° 224 Objectifs et indicateurs de performance PLR 2022 -->
 
 Il est à noter que, conformément aux règles arrêtées par la direction du budget, les effectifs gérés sont décomptés en personnes physiques.
 
@@ -19249,7 +18821,6 @@ Mode de calcul :
 Le ratio « SUN / Poste de travail » correspond à la surface utile nette en m², calculée conformément à la définition de la direction de l’immobilier de l’État, rapportée au nombre de postes de travail.
 
 <!-- p. 447 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien aux politiques du ministère de la culture Programme n° 224 447 -->
 
 Les ratios « entretien courant / SUB » et « entretien lourd / SUB » rapportent l’ensemble des dépenses réalisées au cours de l’année, en crédits de paiement, au titre respectivement de l’entretien courant et de l’entretien lourd, au nombre de m2 de surface utile brute des locaux occupés par les services d’administration centrale.
 
@@ -19304,7 +18875,6 @@ Les gains recensés dans le plan d’action permettent de distinguer :
 - les actions de progrès : il s’agit de projets achats visant à optimiser l’usage d’un marché ou à encourager des comportements (par exemple : diminuer nos consommations d’énergie par des comportements plus responsables, éviter les gaspillages, définit une nouvelle politique du voyage…). La logique de calcul consiste à comparer la situation avant le projet avec celle qui sera constatée une fois le projet mené à son terme. La formule est la suivante : Gain achat = situation de référence – situation améliorée
 
 <!-- p. 448 -->
-<!-- entete-page: 448 Soutien aux politiques du ministère de la culture Programme n° 224 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -19335,14 +18905,12 @@ La baisse du taux d’emploi se stabilise en 2022 pour le ministère de la Cultu
 Cet écart à la réalisation s’explique majoritairement par le transfert de plus de 10 % des effectifs dans de grands établissements publics tels que le musée d’Orsay, le Louvre, le château de Versailles et le centre des musées nationaux (CMN) qui ont une population importante de bénéficiaires de l’obligation d’emploi parmi leurs agents.
 
 <!-- p. 449 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien aux politiques du ministère de la culture Programme n° 224 449 -->
 
 Indicateur transversal d’efficience de la fonction achats (indicateur 1.6)
 
 Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis 2020, compte-tenu d’un dysfonctionnement persistant. En revanche, des économies ont été chiffrées en 2022 et ont conduit à un gain potentiel d’économies achats de 2,5 M€ pour l’ensemble du ministère et non spécifiquement pour le P224.
 
 <!-- p. 450 -->
-<!-- entete-page: 450 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -19381,7 +18949,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 451 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien aux politiques du ministère de la culture Programme n° 224 451 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -19442,7 +19009,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 452 -->
-<!-- entete-page: 452 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p452-t392 pages=452 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -19477,7 +19043,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 453 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien aux politiques du ministère de la culture Programme n° 224 453 -->
 
 <!-- tableau id=p453-t282 pages=453 -->
 - **Titre** : ARRÊTÉS DE RATTACHEMENT DE FDC
@@ -19520,7 +19085,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 454 -->
-<!-- entete-page: 454 Soutien aux politiques du ministère de la culture Programme n° 224 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p454-t136 pages=454 -->
 - **Titre** : ARRÊTÉS DE REPORT GÉNÉRAL HORS FDC HORS AENE
@@ -19572,7 +19136,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 455 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien aux politiques du ministère de la culture Programme n° 224 455 -->
 
 <!-- tableau id=p455-t136 pages=455 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -19583,7 +19146,6 @@ Il convient de noter que cet indicateur n’est pas actualisé par la DAE depuis
 <!-- /tableau -->
 
 <!-- p. 456 -->
-<!-- entete-page: 456 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -19626,7 +19188,6 @@ Les crédits hors titre 2 du programme ont été diminués par voie d’amendeme
 Ces deux amendements portent les crédits ouverts en loi de finances initiale pour le programme 224 «  Soutien aux politiques du ministère de la Culture » à 777,3 M€ en AE et 775,4 M€ en CP.
 
 <!-- p. 457 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 457 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -19687,7 +19248,6 @@ Participation du programme au financement des dépenses urgentes liées à la gu
 <!-- /tableau -->
 
 <!-- p. 458 -->
-<!-- entete-page: 458 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 Dans le cadre de la loi de finances rectificative du 16 août 2022, la situation économique a conduit à faire le choix de reconstituer les marges en gestion afin de faire face à d’éventuels aléas d’ici la fin de l’année.
 
@@ -19792,7 +19352,6 @@ Dans le cadre de la loi de finances rectificative du 16 août 2022, la situation
 ##### 2/ Crédits de titre 2
 
 <!-- p. 459 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 459 -->
 
 Concernant les décrets de virement du titre 2, le détail est donné dans le tableau ci-dessous :
 
@@ -19884,7 +19443,6 @@ Les crédits du titre 2 du programme 224 ont été également été abondés à 
 <!-- /tableau -->
 
 <!-- p. 460 -->
-<!-- entete-page: 460 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 La réserve de précaution initiale du programme 224 était de 6,86 M€ en AE et 6,79 M€ en CP, dont 3,42 M€ en AE et en CP pour les crédits de titre 2 et 3,45 M€ en AE et 3,37 M€ en CP pour les crédits hors titre 2.
 
@@ -19924,7 +19482,6 @@ Les mesures de périmètre retranscrivent le changement des règles de gestion i
 La correction technique de -23,01 ETPT correspond à la variation entre les entrées et les sorties hors schéma constatées entre 2021 et 2022. Pour rappel, sont comptabilisés comme flux hors schéma les mouvements correspondant aux emplois non-permanents.
 
 <!-- p. 461 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 461 -->
 
 <!-- tableau id=p461-t149 pages=461 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -19971,7 +19528,6 @@ Le schéma d’emplois prévu en LFI 2021 s’établissait à -15 ETP. Il a ét
 Le plafond d’emplois de 9 434 ETPT fixé en LFI 2022 n’a pas fait l’objet de modification en cours de gestion, la loi de finances rectificative n’ayant pas eu d’impact en emplois. Ce plafond a été respecté avec une consommation à hauteur de 9 241,1 ETPT soit 97,9 % du plafond. Cet écart entre la réalisation et la prévision d’exécution s’explique par de la vacance d’emplois constatée pour certains des opérateurs ayant des agents rémunérés par le ministère sur Titre 2.
 
 <!-- p. 462 -->
-<!-- entete-page: 462 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p462-t140 pages=462 -->
 - **Titre** : Ventilation détaillée de la répartition du plafond d’emplois par service :
@@ -20027,7 +19583,6 @@ Le plafond d’emplois de 9 434 ETPT fixé en LFI 2022 n’a pas fait l’obje
 <!-- /tableau -->
 
 <!-- p. 463 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 463 -->
 
 <!-- tableau id=p463-t149 pages=463 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -20087,7 +19642,6 @@ Le rebasage des dépenses au profil atypique de l’année 2022 – hors GIPA �
 - les remboursements de mises à disposition sortantes et d’indus sur rémunérations (-2 705 912 €)
 
 <!-- p. 464 -->
-<!-- entete-page: 464 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p464-t136 pages=464 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -20124,7 +19678,6 @@ Sur l’enveloppe de mesures nouvelles, 10,34 M€ ont été dédiés aux mesur
 Les mesures statutaires (1,23 M€) ont permis de revaloriser la carrière des agents du corps des conservateurs du patrimoine et celle des agents contractuels, avec notamment l’indiciarisation des agents contractuels occasionnels.
 
 <!-- p. 465 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 465 -->
 
 <!-- tableau id=p465-t136 pages=465 -->
 - **Titre** : ACTION SOCIALE - HORS TITRE 2
@@ -20152,7 +19705,6 @@ La Iigne « Prévention, secours » comprend les honoraires médicaux et dépe
 La Iigne « autres » comprend pour l’essentiel la contribution au Fonds pour l’insertion des personnes handicapées dans la fonction publique (FIPHFP), pour un montant de 791 171 € en 2022 au titre de l’année 2021.
 
 <!-- p. 466 -->
-<!-- entete-page: 466 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -20182,7 +19734,6 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 <!-- /tableau -->
 
 <!-- p. 467 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 467 -->
 
 ##### COÛT ET DURÉE DU PROJET
 
@@ -20222,7 +19773,6 @@ Les achats de prestations hors T2 destinés à compléter l’infrastructure ont
 Des gains sont attendus sur ce projet depuis 2021. L’évaluation des gains du projet n’a pas sensiblement évolué suite à la notification du marché. Le calcul de gain se fonde sur une durée de 15 ans, retenue dans le cadre de la demande d’avis à la DINSIC.
 
 <!-- p. 468 -->
-<!-- entete-page: 468 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p468-t164 pages=468 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -20258,7 +19808,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 Le montant des engagements sur années antérieures non soldés par des paiements au 31 décembre 2022 s’élève à
 
 <!-- p. 469 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 469 -->
 
 32,26 M€ (R3) soit un peu plus qu’en RAP 2021 car, en effet, les opérations de clôture n’ont pu être menées en totalité.
 
@@ -20283,7 +19832,6 @@ Les restes à payer s’élèvent à 34,15 M€. À titres d’exemple, les res
 - 4,18 M€ au titre de la grosse électricité dont 2,8 M€ d’inflation ;
 
 <!-- p. 470 -->
-<!-- entete-page: 470 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -20322,7 +19870,6 @@ L’exécution de ces crédits se répartit comme suit :
 Depuis la réorganisation de l’administration centrale entrée en vigueur le 1er janvier 2021, le ministère de la Culture a approfondi la cohérence et la visibilité de son action européenne et internationale. Le pilotage de l’action 6 du programme 224 est regroupé au sein du Secrétariat général du ministère de la Culture et sous la responsabilité de la sous-direction des affaires européennes et internationales (SDAEI), au sein du service des affaires juridiques et internationales (SAJI). Chargée de « définir et mettre en œuvre la politique européenne et internationale du ministère » et de « veiller dans ce cadre à la cohérence de l’action des opérateurs relevant du ministère », la SDAEI a vocation à constituer un point d’entrée pour les services du ministère comme pour les partenaires extérieurs.
 
 <!-- p. 471 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 471 -->
 
 L’année 2022 a été placée sous le signe de la Présidence française de l’Union européenne. A cette occasion, la France a réaffirmé une ambition forte pour l’Europe de la culture et engagé avec les partenaires européens des réflexions sur l’avenir de celle-ci. En parallèle, le ministère de la Culture s’est fortement impliqué dans les relations culturelles bilatérales et la participation de la France à plusieurs grandes conférences internationales, notamment la réunion des ministres du G20 en Indonésie, « Mondiacult », réunion des ministres de la Culture des pays membres de l’UNESCO au Mexique ou encore la préparation de tenue de la conférence des donateurs de la fondation ALIPH au musée du Louvre.
 
@@ -20355,7 +19902,6 @@ Le ministère est très attentif à la prise en compte des étudiants et profess
 Le ministère s’appuie aussi sur des structures telles qu’On the Move (0,08 M€) qui accompagne les structures et les compagnies dans la recherche de ressources et de financement à la mobilité à l’international.
 
 <!-- p. 472 -->
-<!-- entete-page: 472 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 Soutenir l’action des projets structurants à l’international des établissements publics sous tutelle du ministère de la Culture
 
@@ -20380,7 +19926,6 @@ Renforcer les capacités des professionnels de la Culture dans les pays partenai
 A travers son programme Courants du monde, le ministère participe d’une part au renforcement des capacités des pays partenaires et d’autre part à l’émergence, à travers la création de liens durables entre professionnels, d’une communauté professionnelle partageant les valeurs et les savoir-faire français. Ce sont ainsi plus de 200 professionnels qui sont reçus chaque année pour une durée allant d’une semaine à trois mois, pour un montant de 0,70 M€.
 
 <!-- p. 473 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 473 -->
 
 Adaptés à la diversité des profils et des attentes des professionnels étrangers, ils se déclinent sous la forme de trois programmes : le programme Itinéraire Culture (séminaire collectif thématique) ; le programme Résidence Culture (immersion de 1 à 3 mois au sein de structures culturelles) ; le programme Séjour Culture (séjour individualisé sur mesure). En 2022, un programme de Résidence culture spécifique a été expérimenté afin de développer les études sur l’histoire et le parcours de certains objets et collections conservés en France notamment connaître la manière précise et documentée dont ils sont entrés dans ces collections. Intitulé « parcours de collection », il permet à des professionnels spécialistes dans leur pays, d’aider à cette identification, d’échanger et de dialoguer avec leurs collègues français, afin d’aboutir à une meilleure connaissance commune de cette histoire. Il participe aussi au renforcement des échanges de savoir-faire scientifiques et des coopérations entre institutions françaises et étrangères.
 
@@ -20399,7 +19944,6 @@ Le ministère soutient plusieurs organisations internationales actives dans le d
 Il soutient également l’Organisation internationale de la francophonie (OIF) afin de soutenir des actions de promotion de la diversité culturelle dans les pays de la francophonie (0,18 M€). L’OIF s’attache ainsi à développer des filières d’industries culturelles du livre, de l’image et du spectacle vivant, pour que les œuvres de création contribuent au développement économique des pays francophones.
 
 <!-- p. 474 -->
-<!-- entete-page: 474 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 Construire un dispositif exceptionnel pour les artistes et professionnels accueillis d’urgence en France à cause de la guerre en Ukraine.
 
@@ -20444,7 +19988,6 @@ Ces crédits correspondent au plan de rénovation du parc des logements de fonct
 <!-- /tableau -->
 
 <!-- p. 475 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 475 -->
 
 Cette action regroupe l’ensemble des moyens financiers consacrés aux fonctions de soutien de l’administration centrale et des services déconcentrés, hors périmètre transféré au programme 333 « Moyens mutualisés des administrations déconcentrées ».
 
@@ -20465,7 +20008,6 @@ Ces crédits sont destinés, d’une part, aux dépenses de fonctionnement coura
 Le tableau ci-dessous précise la chronique de l’exécution entre crédits centraux et crédits déconcentrés.
 
 <!-- p. 476 -->
-<!-- entete-page: 476 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 ###### Crédits centraux : 64,18 M€ en AE et 62,26 M€ en CP
 
@@ -20490,7 +20032,6 @@ Ces crédits permettent de financer également les dépenses relatives aux affai
 L’augmentation des dépenses effectuées au titre de la prise en compte de la crise sanitaire représentent principalement la prise en compte des effets de l’inflation sur ces dépenses mais également les surcoûts des marchés de nettoyage, dont l’augmentation résulte du fait de nouveaux cahiers des charges définis dans le respect des mesures sanitaires ainsi que les surcoûts des marchés d’entretiens et de travaux courants qui ont eux aussi pris en compte des protocoles renforcés.
 
 <!-- p. 477 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 477 -->
 
 ##### Formation, concours et mobilité : 4,60 M€ en AE et 4,00 M€ en CP
 
@@ -20523,7 +20064,6 @@ En 2022, les crédits de fonctionnement sur le numérique avaient augmenté de 4
 Ces crédits sont principalement engagés pour l’organisation et la coordination de manifestations nationales récurrentes, telles que la « Fête de la musique », les « Journées européennes du patrimoine », « la Nuit européenne des musées », les « Rendez-vous aux jardins », ou les « Journées nationales de l’Architecture ». Ils permettent également d’organiser des opérations de communication liées à l’agenda du ministre (assises, conférences de presse, rencontres, etc.). Ces crédits assurent en outre la promotion des écoles d’arts et de l’enseignement supérieur Culture dans le cadre des salons dédiés à l’éducation et au design.
 
 <!-- p. 478 -->
-<!-- entete-page: 478 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 Ce budget comprend, par ailleurs, des dépenses nécessaires au fonctionnement quotidien d’un service d’information et de communication : frais de création, production et montage, graphisme et impression, frais de vidéo et frais de veille.
 
@@ -20562,7 +20102,6 @@ Les crédits informatiques destinés aux DRAC et DAC ont été déconcentrés en
 Ces crédits sont destinés à l’opérateur du patrimoine et des projets immobiliers de la culture (OPPIC).
 
 <!-- p. 479 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 479 -->
 
 L’écart de 0,64 M€ en AE CP est lié à un transfert de masse salariale effectué en gestion au titre du remboursement de la mise à disposition de deux agents pour 365 k€ ainsi qu’un ajustement par avance de la dotation pour 2023 au titre de la compensation de l’augmentation de la valeur du point.
 
@@ -20589,7 +20128,6 @@ Enfin, 0,24 M€ en AE/CP sont destinés à soutenir diverses actions d’actio
 Ces crédits correspondent au plan de rénovation du parc des logements de fonction du ministère et de ses opérateurs, soit 468 logements de fonction répartis sur de très nombreux sites tels que les châteaux de Versailles, de Fontainebleau, de Compiègne, la manufacture des Gobelins à Paris, des monuments historiques, des musées, certaines écoles d’enseignement supérieur... Compte tenu de l’état sanitaire, parfois très dégradé, des logements dans certains établissements ou services à compétence nationale, le ministère a engagé, en 2017, un plan pluriannuel de rénovation, d’accessibilité, de dépollution et de mise aux normes de ces logements. Ce plan doté d’un montant annuel d’un million d’euros permet de co-financer ces travaux avec les établissements et services concernés. Plus de 300 logements ont ainsi été rénovés à ce jour. Le plan sera poursuivi en 2022.
 
 <!-- p. 480 -->
-<!-- entete-page: 480 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -20679,10 +20217,8 @@ Ces crédits correspondent au plan de rénovation du parc des logements de fonct
 <!-- /tableau -->
 
 <!-- p. 481 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Justification au premier euro Programme n° 224 481 -->
 
 <!-- p. 482 -->
-<!-- entete-page: 482 Soutien aux politiques du ministère de la culture Programme n° 224 Justification au premier euro PLR 2022 -->
 
 ##### CONSOLIDATION DES EMPLOIS DES OPÉRATEURS DONT LE PROGRAMME EST CHEF DE FILE
 
@@ -20722,7 +20258,6 @@ L’établissement a poursuivi sa démarche d’accompagnement de l’apprentiss
 Les données sur le schéma d’emplois des établissements n’ont pu être produites pour l’exercice 2022.  Des travaux complémentaires sont en cours entre le ministère de la Culture et ses établissements afin que la donnée soit disponible pour l’exercice 2023.
 
 <!-- p. 483 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Opérateurs Programme n° 224 483 -->
 
 ## Opérateurs
 
@@ -20753,7 +20288,6 @@ Plusieurs chantiers importants ont été menés en 2022 :
 - L’établissement a élaboré sa charte de déontologie, en concertation avec les représentants du personnel. Cette charte a été adoptée par le comité technique du 21 octobre 2022.
 
 <!-- p. 484 -->
-<!-- entete-page: 484 Soutien aux politiques du ministère de la culture Programme n° 224 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p484-t149 pages=484 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -20785,7 +20319,6 @@ L’écart entre le montant des crédits votés en LFI 2022 (12 215 741 €) 
 - Le versement d’une subvention exceptionnelle destinée à compenser l’augmentation de la valeur du point fonction publique qui a eu lieu en juillet 2022 (+328 531 €). En 2022, l’OPPIC n’a pas été compensé pour le surcoût de masse salariale lié à l’augmentation du point. En revanche, en fin de gestion 2022, une compensation du surcoût pour l’année pleine 2023 a été obtenue.
 
 <!-- p. 485 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Opérateurs Programme n° 224 485 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -20837,7 +20370,6 @@ Le résultat de l’année 2022 est supérieur aux prévisions initiales en rais
 [En budget initial 2022, le montant de subventions pour charges de service public s’élevait à 12,432  M€ et non 12,216 M€ comme indiqué dans le tableau ci-dessus ; cet écart est lié à une erreur de saisine lors de la production du PAP 2022. Les commentaires sont rédigés en concordance avec la donnée correcte de SCSP].
 
 <!-- p. 486 -->
-<!-- entete-page: 486 Soutien aux politiques du ministère de la culture Programme n° 224 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p486-t141 pages=486 -->
 - **Titre** : TRÉSORERIE
@@ -20907,7 +20439,6 @@ Le résultat de l’année 2022 est supérieur aux prévisions initiales en rais
 <!-- /tableau -->
 
 <!-- p. 487 -->
-<!-- entete-page: PLR 2022 Soutien aux politiques du ministère de la culture Opérateurs Programme n° 224 487 -->
 
 <!-- tableau id=p487-t141 pages=487 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -20955,7 +20486,6 @@ L’exécution permet de dégager un solde budgétaire positif à hauteur de 0,8
 Le haut niveau de trésorerie est dû notamment au calendrier des opérations d’investissements qui conditionne le rythme des décaissements ainsi que des encaissements conséquents en décembre (+37,3 M€) concernant les dispositifs d’intervention pour compte de tiers en convention de mandat ou convention cadre.
 
 <!-- p. 488 -->
-<!-- entete-page: 488 Soutien aux politiques du ministère de la culture Programme n° 224 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p488-t136 pages=488 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR

@@ -53,7 +53,6 @@ Assemblée nationale (15 èm e législ.) : 235, 264 rect., 266 rect., 273 à 278
 Sénat : 107, 108 à 111, 113 et 114 (2017-2018)
 
 <!-- p. 3 -->
-<!-- entete-page: - 3 - -->
 
 # SOMMAIRE
 
@@ -94,7 +93,6 @@ Sénat : 107, 108 à 111, 113 et 114 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 4 -->
-<!-- entete-page: - 4 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 <!-- sommaire -->
 - II. LE REMPLACEMENT DES ENSEIGNANTS ABSENTS : UN ENJEU DE CONFIANCE, UN DÉFI POUR L’INSTITUTION — p. 27
@@ -136,7 +134,6 @@ Sénat : 107, 108 à 111, 113 et 114 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 5 -->
-<!-- entete-page: - 5 - -->
 
 <!-- sommaire -->
   - SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE — p. 53
@@ -166,7 +163,6 @@ Sénat : 107, 108 à 111, 113 et 114 (2017-2018)
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: AVANT-PROPOS - 7 - -->
 
 # AVANT-PROPOS
 
@@ -181,7 +177,6 @@ Votre commission aborde l’analyse transversale du budget de la mission « Ense
 - l’avis de M. Antoine Karam (deuxième partie) porte sur l’analyse des crédits alloués à l’enseignement technique agricole.
 
 <!-- p. 9 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 9 - -->
 
 # PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE
 
@@ -219,7 +214,6 @@ Cette augmentation concerne l’ensemble des programmes de la mission avec une i
 Le PLF 2018 s’inscrit dans la trajectoire définie par le projet de loi de programmation des finances publiques pour les années 2018 à 2022. Ce dernier prévoit que les crédits de la mission « Enseignement scolaire » augmenteront de 2,63 milliards d’euros entre 2017 et 2020 (+ 5,3 %) ; cette hausse est réalisée pour moitié à l’occasion de l’exercice 2018 (+ 1,28 milliard d’euros). Toutefois, la répartition de ces progressions de crédits par programme et par titre n’est pas connue.
 
 <!-- p. 10 -->
-<!-- entete-page: - 10 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Évolution des crédits de paiement (hors CAS « Pensions ») de la mission
 
@@ -256,7 +250,6 @@ Votre rapporteur pour avis avait émis les plus fortes réserves quant à la pol
 Cette politique s’est traduite par un coût écrasant : la Cour des comptes estime à 2,7 milliards d’euros le coût total de ces créations de postes ; au total, la masse salariale des enseignants du secteur public a crû de
 
 <!-- p. 11 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 11 - -->
 
 3,6 milliards d’euros entre 2012 et 2016, ce qui représente une croissance trois fois plus rapide que celle observée pour l’ensemble de la fonction publique1.
 
@@ -285,7 +278,6 @@ Ainsi, tout en obérant les marges de manœuvre du ministère en matière d’am
 [^2]: 2 IGAENR, Suivi trimestriel des académies – Synthèse des notes des correspondants académiques, rapport n° 2014-41, juin 2014.
 
 <!-- p. 12 -->
-<!-- entete-page: - 12 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 (2) Une stabilité globale du schéma d’emplois en 2018
 
@@ -318,7 +310,6 @@ La création de 144 ETP d’enseignants titulaires en section de technicien sup�
 Votre rapporteur pour avis regrette toutefois l’absence d’une programmation pluriannuelle des effectifs et des recrutements, qui permettrait de donner de la lisibilité à l’action ministérielle. En effet, il ne faudrait pas que la fin de la politique de recrutement à tout-va soit interprétée comme l’arrêt total des recrutements et nuise à l’attractivité des concours de l’enseignement, déjà fortement dégradée.
 
 <!-- p. 13 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 13 - -->
 
 \2. L’amorce d’un véritable rééquilibrage en faveur de l’enseignement primaire
 
@@ -350,7 +341,6 @@ Dans son avis sur le budget 2017, votre rapporteur pour avis avait dressé le bi
 [^2]: 2 OCDE, Regards sur l’éducation 2017 – fiche pays : France, octobre 2017. 3 Idem.
 
 <!-- p. 14 -->
-<!-- entete-page: - 14 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Votre rapporteur pour avis constate donc avec satisfaction que le budget pour 2018 procède à une forme de redéploiement en faveur de l’enseignement primaire, en y réservant les créations de poste (cf. supra). Ces dernières permettront de mettre en œuvre les priorités du ministère ; elles renforceront également le taux d’encadrement dans l’enseignement primaire, sensiblement inférieur en France à celui observé dans les autres pays de l’OCDE1.
 
@@ -371,7 +361,6 @@ Votre rapporteur pour avis salue cette mesure, qui revient sur la suppression en
 [^1]: 1 En 2015, on comptait un enseignant pour 19 élèves en France, quand la moyenne de l’OCDE s’établissait à un enseignant pour 15,4 élèves. 2 Réponse au questionnaire budgétaire. 3 MEN, Dossier de presse de la rentrée scolaire 2017-2018, septembre 2017. 4 Comité de suivi de la refondation de l’école, rapport annuel au Parlement, 13 novembre 2015.
 
 <!-- p. 15 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 15 - -->
 
 Votre rapporteur pour avis constate avec satisfaction que cette mesure s’inscrit dans la volonté du ministère de développer la culture de l’évaluation dans le système éducatif. En cela, il rejoint la proposition formulée par votre rapporteur et les membres du groupe de travail sur la réforme des rythmes scolaires, de « fonder toute nouvelle réforme sur l’expérimentation, l’évaluation et la contractualisation »1. Le ministère prévoit ainsi l’évaluation systématique de l’ensemble des mesures nouvelles (dédoublement des classes de CP et de CE1, stages de réussite, etc.).
 
@@ -394,7 +383,6 @@ Le dédoublement des classes de CP en REP+ a conduit au redéploiement d’une p
 [^1]: 1 MM. Jean-Claude Carle, Thierry Foucaud, Mme Mireille Jouve et M. Gérard Longuet, Rythmes scolaires : faire et défaire, en finir avec l’instabilité, rapport d’information n° 577 (2016-2017), fait au nom de la commission de la culture, de l’éducation et de la communication et de la commission des finances, déposé le 7 juin 2017. 2 Indicateur 2.2, PAP 2018. 3 Selon le ministère, dans 86 % des cas, les locaux ont permis un dédoublement des classes de CP. Dans les 14 % restant, ce dispositif s’est traduit par la co-intervention de deux enseignants dans la même salle de classe.
 
 <!-- p. 16 -->
-<!-- entete-page: - 16 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 toutefois, 2 628 continuent d’être affectés à ce dispositif, dont le ministère prévoit l’évaluation parallèlement à celle du dédoublement des classes de CP.
 
@@ -413,7 +401,6 @@ La scolarisation des enfants de moins de trois ans progresse lentement ; elle a 
 ## L’objectif de scolariser 30 % des enfants de deux ans en REP et 50 % en REP+ n’est pas atteint : le taux de scolarisation s’élevait à la rentrée 2016 à 19,6 % en REP et à 22,8 % en REP+.
 
 <!-- p. 17 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 17 - -->
 
 Évolution du taux de scolarisation en éducation prioritaire depuis 2010
 
@@ -454,7 +441,6 @@ D’une durée de 15 heures, à raison de trois heures par jours pendant cinq jo
 [^1]: 1 IGAENR, Synthèse des notes des correspondants académiques, rapport n° 2017-030, mai 2017. 2 Idem.
 
 <!-- p. 18 -->
-<!-- entete-page: - 18 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 35 millions d’euros sont inscrits en faveur de ces stages, contre 15 millions d’euros en 2017.
 
@@ -485,7 +471,6 @@ Tout en conservant le cadre général de l’organisation des enseignements au c
 Cette souplesse se traduit par la faculté, pour les établissements :
 
 <!-- p. 19 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 19 - -->
 
 - de rétablir des classes bilangues, en levant l’exigence d’une continuité avec l’enseignement d’une langue vivante à l’école primaire, tout en maintenant l’enseignement pour tous les élèves d’une LV2 dès la classe de cinquième ;
 
@@ -508,7 +493,6 @@ Votre rapporteur pour avis s’inquiète de la disparition, dans le cadre de l�
 Votre rapporteur pour avis fait ainsi sienne la recommandation formulée par notre collègue Guy-Dominique Kennel dans son rapport consacré à l’orientation scolaire, à savoir de « prévoir un horaire dédié pour la mise en œuvre du parcours Avenir », lequel « serait entièrement fongible à l’échelle de l’année scolaire ou du cycle, et permettrait la mise en œuvre d’activités de découverte professionnelle, de mini-entreprises ou de coopératives, ainsi que des visites d’entreprises et de lycées ou d’établissements de l’enseignement supérieur »1.
 
 <!-- p. 20 -->
-<!-- entete-page: - 20 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 d) La formation continue des enseignants : une ambition à prolonger
 
@@ -531,7 +515,6 @@ Cette mesure se traduit par une dépense supplémentaire de 10 millions d’euro
 [^3]: 3 Cour des comptes, Gérer les enseignants autrement, une réforme qui reste à faire, rapport public thématique, octobre 2017. 4 Audition du 14 novembre 2017. 5 Réponse au questionnaire budgétaire.
 
 <!-- p. 21 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 21 - -->
 
 REP+ ainsi qu’un plan de formation en mathématiques à destination des professeurs des écoles.
 
@@ -568,7 +551,6 @@ Cette augmentation est intégralement imputable à la hausse des dépenses de pe
 Votre rapporteur pour avis rappelle que, dans le cadre du renouvellement qu’entraîne la réforme des programmes, le Gouvernement s’était engagé à financer le renouvellement des manuels scolaires à hauteur de 300 millions d’euros. À cette fin, 235 millions d’euros ont été budgétés en 2016 et 2017. Il manque donc une partie de la somme qui, si elle n’est prise en charge par l’État, le sera par les collèges sur leur budget de fonctionnement et donc, indirectement, par les conseils départementaux.
 
 <!-- p. 22 -->
-<!-- entete-page: - 22 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 C’est pourquoi votre rapporteur pour avis propose un amendement (CULT.1) visant à allouer 50 millions d’euros supplémentaires à l’acquisition des manuels scolaires, afin que l’État respecte ses engagements.
 
@@ -602,7 +584,6 @@ Dans un contexte de forte croissance des effectifs d’élèves en situation de 
 Les crédits supplémentaires permettront en particulier de financer la poursuite de la politique de professionnalisation de l’accompagnement des élèves handicapés, par la transformation de 11 200 contrats aidés en 6 400 contrats d’accompagnant des élèves en situation de handicap (AESH).
 
 <!-- p. 23 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 23 - -->
 
 b) La santé scolaire
 
@@ -636,7 +617,6 @@ Le taux de réalisation des visites médicales de la sixième année est très i
 L’Académie nationale de médecine a récemment présenté plusieurs pistes afin de donner davantage d’attractivité à la profession de médecin scolaire et d’assurer à tous les élèves une visite médicale dans leur sixième année. L’Académie préconise en particulier d’« organiser un système de santé scolaire, de la maternelle au lycée, rattaché au ministère de la santé qui assure, d’une part, la création d’une véritable équipe de santé entre les médecins, les infirmiers(ères), les assistantes sociales et les enseignants ayant reçu une formation spécifique, et, d’autre part, un maillage extra-scolaire robuste entre les professionnels de santé concernés par l’enfant (PMI, généralistes, pédiatres, pédopsychiatres, psychologues, orthophonistes, services sociaux...) »1.
 
 <!-- p. 24 -->
-<!-- entete-page: - 24 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Votre rapporteur pour avis considère que si l’État ne parvient pas à assurer cette mission, la piste d’un transfert aux conseils départementaux ne doit pas être exclue.
 
@@ -667,7 +647,6 @@ En conséquence, l’article 36 du projet de loi de finances rectificative pour 
 [^1]: 1 Académie nationale de médecine, La Santé scolaire en France, octobre 2017. 2 Décret n° 2017-1108 du 27 juin 2017 relatif aux dérogations à l’organisation de la semaine scolaire dans les écoles maternelles et élémentaires publiques.
 
 <!-- p. 25 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 25 - -->
 
 Votre rapporteur pour avis se félicite que soient maintenues, comme le recommandait le groupe de travail du Sénat sur la réforme des rythmes scolaires2, les aides du fonds de soutien au développement des activités périscolaires au profit des communes ayant fait le choix de conserver une semaine scolaire comportant cinq matinées d’enseignement.
 
@@ -682,7 +661,6 @@ La ligne budgétaire dédiée du forfait d’externat augmente de 6,9 millions d
 [^2]: 2 Rythmes scolaires : faire et défaire, en finir avec l’instabilité, rapport d’information n° 577 (2016-2017), op. cit.
 
 <!-- p. 26 -->
-<!-- entete-page: - 26 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 ## 5. Le soutien de la politique de l’éducation nationale
 
@@ -712,7 +690,6 @@ L’augmentation des dépenses d’investissement du programme, en apparence imp
 [^1]: 1 Ces crédits avaient été transférés dans le PLF 2017 depuis le programme 214 pour des raisons d’affichage politique.
 
 <!-- p. 27 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 27 - -->
 
 ## II. LE REMPLACEMENT DES ENSEIGNANTS ABSENTS : UN ENJEU DE CONFIANCE, UN DÉFI POUR L’INSTITUTION
 
@@ -737,7 +714,6 @@ La Cour des comptes souligne que « le dispositif français repose sur un princi
 [^3]: 3 Cour des comptes, Gérer les enseignants autrement, une réforme qui reste à faire, op. cit.
 
 <!-- p. 28 -->
-<!-- entete-page: - 28 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Le ministère de l’éducation nationale distingue le remplacement, qui permet d’assurer en cours d’année le service d’un enseignant n’occupant plus son poste (par exemple, du fait d’un départ à la retraite ou en disponibilité), de la suppléance ; dans ce dernier cas, il s’agit d’assurer le service d’un enseignant dont l’absence est temporaire. Par souci d’intelligibilité, le terme remplacement sera ici employé indifféremment.
 
@@ -754,7 +730,6 @@ Le remplacement est assuré, dès la première demi-journée d’absence, par de
 [^1]: 1 Cour des comptes, Le remplacement des enseignants absents, référé, 23 décembre 2016. 2 Article 3-2 du décret n° 2008-775 du 30 juillet 2008 relatif aux obligations de service et aux missions des personnels enseignants du premier degré ; Note de service n° 2014-135 du 10 septembre 2014 relative au dispositif de récupération des heures d’enseignement en dépassement des obligations de service hebdomadaires. 3 Cour des comptes, ibid. 4 Loi n° 51-515 du 8 mai 1951 relative à la situation du personnel remplaçant de l’enseignement du premier degré.
 
 <!-- p. 29 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 29 - -->
 
 (2) Le second degré
 
@@ -777,7 +752,6 @@ Les absences de moindre durée sont, en principe, remplacées au sein de l’ét
 [^5]: 5 IGEN et IGAENR, Les personnels enseignants contractuels, n° 2017-067, juillet 2017.
 
 <!-- p. 30 -->
-<!-- entete-page: - 30 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Le chef d’établissement doit rechercher « en priorité l’accord des enseignants qualifiés » pour effectuer une suppléance ; en l’absence d’accord, il « désigne les personnels chargés d’assurer des enseignements complémentaires pour pallier une absence de courte durée »1. Une circulaire de 2010 permet également le recours à des TZR2.
 
@@ -800,7 +774,6 @@ Toutefois, comme l’illustre le tableau ci-dessous, le coût du remplacement es
 [^1]: 1 Décret n° 2005-1035 du 26 août 2005 relatif au remplacement de courte durée des personnels enseignants dans les établissements d’enseignement du second degré. 2 Note de service n° 2010-140 du 20 septembre 2010 relative à l’amélioration du dispositif de remplacement des personnels enseignants dans les établissements d’enseignement du second degré public. 3 Cour des comptes, op. cit. 4 PAP 2018.
 
 <!-- p. 31 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 31 - -->
 
 <!-- tableau id=p031-t140 pages=31 -->
 - **Titre** : Comparaison des périmètres de coût entre programmes de la mission
@@ -823,7 +796,6 @@ En effet, le ministère indique par ailleurs qu’en janvier 2017, 25 279 enseig
 [^1]: 1 PAP 2018.
 
 <!-- p. 32 -->
-<!-- entete-page: - 32 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Enfin, les moyens alloués pour le remplacement dans l’enseignement privé sous contrat correspondent à 4 301 ETPT3.
 
@@ -842,7 +814,6 @@ Particulièrement dans le second degré, « les écarts importants entre comptab
 [^1]: 1 Le potentiel net de remplacement et de suppléance comprend les personnels réellement disponibles pour effectuer, dès que nécessaire, un remplacement ou une suppléance ; à l’inverse du potentiel brut qui correspond à l’ensemble des personnels affectés en remplacement, y compris les indisponibles (prêts à l’université, missions académiques, congés maladie des TZR, etc.). 2 Cette perte provient de quotités trop faibles de service (867 ETP), des surnombres disciplinaires (576 ETP), des absences des TZR (710 ETP) ainsi que des personnels indisponibles car inaptes à l’enseignement, en attente d’un reclassement ou chargés d’une mission particulière autre que l’enseignement (518 ETP). 3 PAP 2018. 4 PAP 2018. 5 Cour des comptes, op. cit.
 
 <!-- p. 33 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 33 - -->
 
 c) Un besoin de remplacement mal estimé et qui augmente, dont l’institution est pour partie responsable
 
@@ -871,7 +842,6 @@ Ces chiffres ne recouvrent cependant pas entièrement la réalité des absences,
 [^3]: 3 Cour des comptes, Gérer les enseignants autrement, une réforme qui reste à faire, op. cit.
 
 <!-- p. 34 -->
-<!-- entete-page: - 34 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 La proportion d’enseignants ayant fait l’objet d’un arrêt maladie est en revanche élevée : en 2012, 26,5 % des agents du ministère ont pris un congé de maladie ordinaire de moins de quatre jours (contre 13,3 % dans le reste de la fonction publique d’État) et 24 % un congé de maladie ordinaire plus long (25,3 % dans les autres ministères)1. Au total, durant l’année scolaire 2012-2013, 43,4 % des enseignants ont pris au moins un congé de maladie ordinaire, pour une durée moyenne de 16,2 jours2.
 
@@ -896,7 +866,6 @@ Le rétablissement d’un jour de carence pour les agents de l’État, prévu �
 [^5]: 5 IGAENR, Synthèse des notes des correspondants académiques de l’IGAENR, rapport n° 2016-098, décembre 2016. 6 IGAENR, rapport n° 2017-030, op. cit.
 
 <!-- p. 35 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 35 - -->
 
 (3) Le poids des absences institutionnelles
 
@@ -917,7 +886,6 @@ Enfin, certaines politiques du ministère tendent à l’accroissement du besoin
 [^3]: 3 Cour des comptes, Gérer les enseignants autrement, une réforme qui reste à faire, op. cit. 4 PAP 2018. 5 Circulaire n° 2017-050 du 15 mars 2017 relative à l’amélioration du dispositif de remplacement.
 
 <!-- p. 36 -->
-<!-- entete-page: - 36 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 -dans le premier degré, les professeurs des écoles bénéficient d’une décharge de 18 demi-journées par année scolaire1 ;
 
@@ -944,7 +912,6 @@ Dans le premier degré, 82,7 % des absences survenues sur l’ensemble du territ
 [^3]: 3 Cour des comptes, Gérer les enseignants autrement, une réforme qui reste à faire, op. cit. 4 Circulaire n° 2015-057 du 29 avril 2015 relative aux missions et obligations réglementaires de service des enseignants des établissements publics d'enseignement du second degré.
 
 <!-- p. 37 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 37 - -->
 
 Source : MEN, réponse au questionnaire budgétaire
 
@@ -1015,7 +982,6 @@ Pour mesurer l’efficacité du remplacement, le ministère emploie deux indicat
 - le taux de rendement mesure l’utilisation du potentiel de remplacement : il s’agit du rapport entre nombre de demi-journées (dans le primaire) ou de journées (dans le secondaire) effectivement remplacées et le service dû en théorie par les remplaçants.
 
 <!-- p. 38 -->
-<!-- entete-page: - 38 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Depuis l’année scolaire 2013-2014 et la mise en service de l’application ARIA, le taux de remplacement communiqué fait référence au remplacement de l’ensemble des absences pour tous motifs confondus, au-delà des seuls congés pour maladie ordinaire et maternité, en intégrant notamment les absences pour formation continue et autres motifs d’absences sur autorisation.
 
@@ -1028,7 +994,6 @@ D’importants écarts sont constatés entre les académies et, au sein de celle
 [^1]: 1 IGAENR, Synthèse des notes des correspondants académiques de l’IGAENR, rapport n° 2016-098, décembre 2016.
 
 <!-- p. 39 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 39 - -->
 
 <!-- tableau id=p039-t120 pages=39 -->
 - **Titre** : Taux de remplacement et de rendement net dans le premier degré public
@@ -1071,7 +1036,6 @@ D’importants écarts sont constatés entre les académies et, au sein de celle
 <!-- /tableau -->
 
 <!-- p. 40 -->
-<!-- entete-page: - 40 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Le taux de rendement net est en revanche relativement faible : le potentiel de remplacement n’est employé qu’à hauteur de 72 %, avec des variations importantes selon les académies.
 
@@ -1094,7 +1058,6 @@ Pour ce faire, le ministère se réfère également aux taux de remplacement et 
 [^1]: 1 Circulaire n° 2017-050, précitée, et décret n° 2017-856 du 9 mai 2017 relatif à l’exercice des fonctions de remplacement des enseignants du premier degré. 2 Réponse au questionnaire budgétaire.
 
 <!-- p. 41 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 41 - -->
 
 <!-- tableau id=p041-t125 pages=41 -->
 - **Titre** : Taux de remplacement et de rendement net dans le second degré public
@@ -1130,7 +1093,6 @@ Du fait de la nature peu prévisible des besoins de remplacement et de leur bri�
 [^4]: 4 Idem.
 
 <!-- p. 42 -->
-<!-- entete-page: - 42 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 De surcroît, la faculté, attribuée au chef d’établissement par le décret « Robien » de 2005, de désigner d’autorité un remplaçant parmi les enseignants disponibles de l’établissement n’est pas mise en œuvre. En 2011, l’IGAENR observait que « les textes de 2005 ont […] reçu partout une application très réduite ; ils ont en effet été mal perçus par beaucoup d’enseignants et par les organisations syndicales ; les chefs d’établissements n’ont pas voulu faire de ce sujet un point de conflit »2. Rares sont les protocoles à avoir dépassé le stade purement formel et à avoir été renouvelés.
 
@@ -1161,7 +1123,6 @@ Source : MEN, réponse au questionnaire budgétaire
 [^2]: 2 IGAENR, Le remplacement des enseignants absents, op. cit. 3 Ce principe, déjà affirmé par la circulaire de 2010, avait connu une application très limitée.
 
 <!-- p. 43 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 43 - -->
 
 Votre rapporteur pour avis partage les doutes de la Cour des comptes quant à l’efficacité de la réactivation des protocoles Robien : « comme aucune mesure renforçant les prérogatives des proviseurs de lycée et principaux de collège n’accompagne les décisions ministérielles, il est à craindre que cette nouvelle initiative n’ait pas plus d’effets que la précédente »1.
 
@@ -1188,7 +1149,6 @@ De manière paradoxale, après cinq années marquées par la création de 54 000
 [^4]: 4 Idem.
 
 <!-- p. 44 -->
-<!-- entete-page: - 44 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Les causes de ce phénomène, qui touche tant le premier degré que le second, sont :
 
@@ -1211,7 +1171,6 @@ Rien ne laisse présager une amélioration de la situation à la rentrée 2017. 
 [^4]: 4 IGAENR, Préparation de la rentrée scolaire 2017-2018, Mise en œuvre des mesures annoncées par le ministre, rapport n° 2017-060, juillet 2017. 5 Audition du 14 novembre 2017.
 
 <!-- p. 45 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 45 - -->
 
 (2) Un recours aux contractuels qui se pérennise
 
@@ -1236,7 +1195,6 @@ L’accueil de ces contractuels constitue un défi pour le système éducatif, a
 [^1]: 1 IGAENR, rapport n° 2016-098, op. cit. 2 Audition du 14 novembre 2017. 3 Audition du 14 novembre 2017.
 
 <!-- p. 46 -->
-<!-- entete-page: - 46 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Les inspections générales, dans un rapport de 20141, faisaient le constat de « dispositifs d’accueil, d’accompagnement et de formation très inégaux mais globalement insuffisants » et mettaient en évidence les lacunes du processus de recrutement, parfois limité à un entretien téléphonique, l’absence de formation préalable à la prise de poste, etc.2
 
@@ -1261,7 +1219,6 @@ Le décret demeure vague s’agissant de l’accompagnement des personnels contr
 [^2]: 2 Idem. 3 Décret n° 2016-1171 du 29 août 2016 relatif aux agents contractuels recrutés pour exercer des fonctions d’enseignement, d’éducation et d’orientation dans les écoles, les établissements publics d’enseignement du second degré ou les services relevant du ministre chargé de l’éducation nationale. 4 IGAENR, rapport n° 2016-098, op. cit. 5 Cour des comptes, référé, ibid.
 
 <!-- p. 47 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 47 - -->
 
 ## Recommandation n° 4 : Améliorer les conditions d’accueil, d’accompagnement et de formation des enseignants contractuels.
 
@@ -1282,7 +1239,6 @@ Lorsqu’elles ne le rendent pas impossible, les contraintes statutaires peuvent
 [^3]: 3 IGEN et IGAENR, Les personnels contractuels, op. cit. 4 Réponse au questionnaire de votre rapporteur pour avis.
 
 <!-- p. 48 -->
-<!-- entete-page: - 48 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 b) L’enseignement privé : une situation traditionnellement favorable qui tend à se dégrader
 
@@ -1301,7 +1257,6 @@ Il semble toutefois que la situation tende à se dégrader de manière significa
 [^4]: 4 L’IGAENR soulignait que « ce chiffre, toutefois, est à prendre avec la plus grande précaution dans la mesure où il n’existe pas […] de statistiques véritablement fiables sur le suivi des absences ».
 
 <!-- p. 49 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 49 - -->
 
 Votre rapporteur considère qu’un tel écart de rémunération est contraire au principe de parité inscrit dans la loi Debré2 ; il n’est ni juste ni souhaitable que les viviers de remplaçants de l’enseignement privé soient ainsi réduits – le remplacement n’est pas un jeu à somme nulle.
 
@@ -1324,7 +1279,6 @@ L’annualisation du volume d’heures-élève permettrait d’organiser autreme
 [^4]: 4 IGAENR, Le remplacement des enseignants absents, op. cit.
 
 <!-- p. 50 -->
-<!-- entete-page: - 50 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 b) Faire concorder les obligations de service avec la réalité du métier d’enseignant et les besoins du système éducatif
 
@@ -1351,7 +1305,6 @@ S’agissant des professeurs agrégés, il conviendrait, comme le recommande la 
 [^7]: 7 M. Gérard Longuet, Les heures supplémentaires dans le second degré : un enjeu budgétaire et de gestion des ressources humaines, op. cit.
 
 <!-- p. 51 -->
-<!-- entete-page: PREMIÈRE PARTIE - L’ENSEIGNEMENT SCOLAIRE - 51 - -->
 
 Dans le premier degré, où les obligations de service sont déjà partiellement annualisées, il conviendrait de préciser que la formation continue est dispensée en dehors du temps d’enseignement et de donner plus de flexibilité à l’emploi des titulaires remplaçants, par l’annualisation partielle de leur service d’enseignement.
 
@@ -1368,7 +1321,6 @@ Comme le recommande la Cour des comptes, cette remise à plat des obligations de
 Sous réserve de l'adoption de son amendement, votre rapporteur pour avis propose à la commission d'émettre un avis favorable à l'adoption des crédits de la mission « Enseignement scolaire » du projet de loi de finances pour 2018.
 
 <!-- p. 53 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 53 - -->
 
 # SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE
 
@@ -1408,7 +1360,6 @@ Le projet de loi de finances pour 2018 prolonge le mouvement d’augmentation de
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: - 54 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 ## 2. Les crédits hors dépenses de personnel
 
@@ -1443,7 +1394,6 @@ L’autre augmentation majeure concerne les crédits de l’action n° 3 « Aide
 - les crédits destinés à la prise en charge du handicap qui augmentent d’un million d’euros (+14,4 %), finançant le recrutement d’auxiliaires de vie supplémentaires (AVS) et la transformation de 20 % des contrats aidés en emplois d’accompagnants des élèves en situation de handicap (AESH).
 
 <!-- p. 55 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 55 - -->
 
 B. UNE CONSOLIDATION DU SCHÉMA D’EMPLOIS, APRÈS CINQ
 
@@ -1480,7 +1430,6 @@ Aucune création de poste n’est prévue en 2018 – cette stabilité doit s’
 Dans sa version initiale, le projet de loi de finances pour 2018 prévoyait une hausse de 21,1 millions d’euros de la masse salariale du programme (+ 2,3 %). Outre le financement du glissement vieillesse-technicité (+ 10 M€) et l’extension en année pleine des créations d’emplois survenues en 2017 (+ 3,7 M€), cette augmentation finançait la mise en œuvre de l’accord « Parcours professionnels, carrières et rémunérations » (PPCR).
 
 <!-- p. 56 -->
-<!-- entete-page: - 56 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 La traduction budgétaire de l’accord PPCR
 
@@ -1503,7 +1452,6 @@ Les crédits prévus dans le projet de loi de finances pour 2018 au titre des su
 [^1]: 1 Réponse au questionnaire budgétaire.
 
 <!-- p. 57 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 57 - -->
 
 Le PLF 2018 prévoit donc des montants identiques à 2017, soit :
 
@@ -1526,7 +1474,6 @@ Outre la stricte application du droit, la revalorisation des subventions à l’
 [^1]: 1 Loi n° 84-1285 du 31 décembre 1984 portant réforme des relations entre l’État et les établissements d’enseignement agricole privés. 2 Avis n° 144 (2016-2017) sur les crédits de la mission Enseignement scolaire de Jean-Claude Carle et Françoise Férat, fait au nom de la commission de la culture, de l'éducation et de la communication, déposé le 24 novembre 2016.
 
 <!-- p. 58 -->
-<!-- entete-page: - 58 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 ## II. UNE FILIÈRE D’EXCELLENCE QU’IL CONVIENT DE VALORISER
 
@@ -1567,7 +1514,6 @@ Le ministère a fixé quatre orientations :
 [^1]: 1 Avis n° 144 (2016-2017) sur les crédits de la mission Enseignement scolaire de Jean-Claude Carle et Françoise Férat, op. cit.
 
 <!-- p. 59 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 59 - -->
 
 Comparaison des taux d’insertion dans l’emploi sept mois après
 
@@ -1613,7 +1559,6 @@ Insertion professionnelle des diplômés de l’enseignement agricole
 [^1]: 1 Direction de l’évaluation, de la prospective et de la performance (DEPP) du ministère de l’éducation nationale, Le niveau de formation et de diplôme : déterminant dans l'insertion des lycéens professionnels, note d’information n° 12 de juin 2017.
 
 <!-- p. 60 -->
-<!-- entete-page: - 60 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Si la reprise économique ne semble pas traduire par une amélioration de l’emploi des jeunes diplômés, l’excellente performance de l’enseignement agricole en matière d’insertion professionnelle reflète la qualité des formations dispensées et leur adéquation avec les besoins du tissu économique local.
 
@@ -1649,7 +1594,6 @@ Poursuite d’études des diplômés de l’enseignement agricole,
 Ces transitions sont facilitées par les équivalences entre les formations proposées : c’est le cas notamment des formations connexes à celles délivrées par le ministère des sports (en matière hippique ou de développement durable). Par exemple, le BTSA « Gestion et protection de la nature » bénéficie, depuis 2012, d’une équivalence partielle avec le diplôme d’État de la jeunesse, de l’éducation populaire et du sport spécialité « Animation socio-éducative ou culturelle », mention « Développement de projets, territoires et réseaux ».
 
 <!-- p. 61 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 61 - -->
 
 B. L’ÉVOLUTION PRÉOCCUPANTE DES EFFECTIFS D’ÉLÈVES
 
@@ -1681,7 +1625,6 @@ La diminution des effectifs au collège est expliquée par le redécoupage des c
 [^1]: 1 Avis n° 144 (2016-2017) précité.
 
 <!-- p. 62 -->
-<!-- entete-page: - 62 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 ## 3. Promouvoir l’enseignement agricole comme filière d’excellence
 
@@ -1700,7 +1643,6 @@ L’enseignement agricole participe chaque année à trois salons majeurs de cou
 A ces modes d’information ponctuels, le ministère ajoute des modalités de réponses aux demandes directes du grand public, qui continuent à être mises en œuvre tout au long de l’année par réponses aux courriers et courriels.
 
 <!-- p. 63 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 63 - -->
 
 Le site institutionnel du ministère porte à la connaissance du grand public l’offre de formation, les établissements et les caractéristiques du système éducatif agricole1. L’enseignement public agricole possède un site spécifique2 et chaque établissement possède son propre site de communication pour présenter la diversité des formations offertes.
 
@@ -1727,7 +1669,6 @@ S’il est attaché à la spécificité de l’enseignement agricole, votre rapp
 [^1]: 1 agriculture.gouv.fr/thématique-générale/enseignement-et-formation 2 educagri.fr 3 Article L. 811-1 du code rural et de la pêche maritime.
 
 <!-- p. 64 -->
-<!-- entete-page: - 64 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 En raison de leur dispersion sur le territoire, les établissements de l’enseignement agricole auraient tout à gagner à s’appuyer sur le maillage plus resserré de l’éducation nationale.
 
@@ -1758,7 +1699,6 @@ Le champ dans lequel ces mutualisations pourraient utilement être menées ou ap
 - la formation initiale des enseignants, notamment par le développement des partenariats entre les ÉSPÉ et l’école nationale supérieure de formation de l’enseignement agricole de l’accréditation
 
 <!-- p. 65 -->
-<!-- entete-page: SECONDE PARTIE - L’ENSEIGNEMENT AGRICOLE - 65 - -->
 
 (ENSFEA) de Toulouse, désormais accréditée pour délivrer le master « Métiers de l’enseignement, de l’éducation et de la formation » (MEEF) ;
 
@@ -1777,7 +1717,6 @@ Le recrutement des enseignants des disciplines générales qui pourrait être mu
 [^1]: 1 Ministère de l’agriculture et de l'alimentation/CGAAER, La formation continue des enseignants de l'enseignement agricole public, rapport n° 16107, 25 août 2017. 2 Réponse au questionnaire budgétaire.
 
 <!-- p. 66 -->
-<!-- entete-page: - 66 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 *
 
@@ -1792,7 +1731,6 @@ Compte tenu de l’ensemble de ces observations, votre rapporteur pour avis éme
 Sous réserve de l'adoption de l'amendement qu'elle a adopté, la commission émet un avis favorable à l'adoption des crédits inscrits dans la mission « Enseignement scolaire » du projet de loi de finances pour 2018.
 
 <!-- p. 67 -->
-<!-- entete-page: AMENDEMENT - 67 - -->
 
 # AMENDEMENT
 
@@ -1824,7 +1762,6 @@ Sous réserve de l'adoption de l'amendement qu'elle a adopté, la commission ém
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: - 68 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 ## OBJET
 
@@ -1835,7 +1772,6 @@ Cet amendement vise à majorer les crédits consacrés au renouvellement des man
 Ces mesures proviennent du redéploiement de crédits au sein de la mission « Enseignement scolaire », par la minoration de 50 millions d’euros en AE et en CP provenant de l’action n° 8 du programme 214 « Soutien de la politique de l’éducation nationale », par le décalage des opérations d’investissement du ministère et la réduction des crédits en faveur du programme SIRHEN. Le coût total de ce programme est estimé à près de 500 millions d’euros, soit un dépassement de coût de 520 % par rapport aux projections initiales.
 
 <!-- p. 69 -->
-<!-- entete-page: LES MODIFICATIONS APPORTÉES - 69 - -->
 
 PAR L’ASSEMBLÉE NATIONALE
 
@@ -1854,7 +1790,6 @@ Le second procède à la majoration des dépenses de personnel de la mission de 
 - diverses mesures d’économie se traduisant par l’annulation de 3,6 millions d’euros en AE et en CP hors titre 2 répartis sur les cinq programmes de la mission.
 
 <!-- p. 71 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 71 - -->
 
 # EXAMEN EN COMMISSION
 
@@ -1873,7 +1808,6 @@ Le budget 2018 donne clairement la priorité à l’école primaire et à la ma�
 Ces créations de poste sont compensées par la suppression de 2 600 postes d’enseignant stagiaire dans le second degré – dont le ministère indique qu’ils n’étaient pas pourvus – et de 200 postes de personnels administratifs. Dans sa version initiale, la mission « Enseignement scolaire » présentait ainsi un schéma d’emplois neutre, avant qu’un amendement du Gouvernement devant l’Assemblée nationale ne prévoie la création de 144 postes d’enseignants en sections de technicien supérieur (STS). Il s’agit donc de l’amorce d’un véritable rééquilibrage de la dépense d’éducation en direction du primaire, pour lequel notre pays continue à sous-investir. La baisse des effectifs d’élèves dans le premier degré devrait accentuer ce rattrapage.
 
 <!-- p. 72 -->
-<!-- entete-page: - 72 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Le ministre s’est fixé pour objectif « 100 % de réussite en CP » et de « garantir à chaque élève l’acquisition des savoirs fondamentaux – lire, écrire, compter, respecter autrui ». Je ne peux que me réjouir de la volonté du Gouvernement d’attaquer ainsi la difficulté scolaire à la racine : on sait en effet que tout se joue dès les premières années d’école.
 
@@ -1890,7 +1824,6 @@ Les crédits consacrés à l’accompagnement des élèves en situation de handi
 En revanche, les crédits en faveur du renouvellement des manuels scolaires au collège s’élèvent à 16 millions d’euros, contre 110 en 2017. Dans le cadre de la réforme des programmes, le Gouvernement s’était engagé à hauteur de 300 millions d’euros ; seuls 235 millions ont été budgétés en 2016 et 2017. Il manque donc une partie de la somme qui, si elle n’est prise en charge par l’État, le sera par les collèges sur leur budget de fonctionnement et donc, indirectement, par les conseils départementaux ; c’est pourquoi je vous proposerai un amendement visant à y allouer 50 millions d’euros supplémentaires, afin que l’État respecte ses engagements.
 
 <!-- p. 73 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 73 - -->
 
 Je salue la priorité donnée par le ministère à la formation continue des enseignants, du premier comme du second degré ; l’objectif est que chacun bénéficie de trois jours de formation continue dans l’année scolaire 2017-2018. En particulier, sont érigés en priorité l’accompagnement des « CP à 12 », car il ne suffit pas de dédoubler les classes, il faut former à des pédagogies adaptées et différenciées, ainsi qu’un grand plan de formation en mathématiques et en sciences est destiné aux professeurs des écoles.
 
@@ -1905,7 +1838,6 @@ Le remplacement des enseignants absents est un sujet de première importance. Re
 Le remplacement est également un sujet budgétaire, tant il mobilise des moyens importants : 3,5 milliards d’euros, soit 5 % des crédits du programme, et 50 000 emplois lui sont consacrés.
 
 <!-- p. 74 -->
-<!-- entete-page: - 74 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Cela procède en grande partie de la conception très exigeante du dispositif de remplacement : comme le rappelle la Cour des comptes « il vise au maintien de la continuité et de la qualité du service public d’enseignement en remplaçant un enseignant absent par un autre enseignant de la même discipline et bénéficiant du même statut » - et donc des mêmes contraintes de gestion.
 
@@ -1918,7 +1850,6 @@ En premier lieu, le recensement des absences et de leurs causes, s’il est rela
 Deux faits marquants doivent être soulignés : en premier lieu, les absences courtes tendent à augmenter depuis 2012, en grande partie du fait de la suppression de la journée de carence. Son rétablissement dans le PLF 2018 devrait permettre d’y remédier. Enfin, les absences imputables à l’institution sont nombreuses : elles expliquent plus de 6 % du besoin de remplacement dans le premier degré, soit un tiers du volume des absences non remplacées, et 20 à 40 % du besoin de remplacement de courte durée dans le secondaire. Leur réduction doit être un enjeu majeur.
 
 <!-- p. 75 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 75 - -->
 
 S’agissant des indicateurs de performance, le ministère se flatte de taux d’efficacité, qui mesure le nombre d’heures, parmi celles à remplacer, qui le sont effectivement, et de taux de rendement, qui mesure l’utilisation du potentiel de remplacement, élevés dans le premier comme dans le second degré.
 
@@ -1931,7 +1862,6 @@ Cette situation pourrait encore s’aggraver à court-terme, du fait de la forte
 Cette situation impose un recours accru aux contractuels. L’inspection générale décrit ainsi un « changement structurel d’ampleur » en la matière, car le recrutement « s’amplifie et s’installe dans la durée à tous les niveaux d’enseignement », y compris dans le primaire. Cela a entraîné une professionnalisation du recrutement et de l’accompagnement de ces personnels dans les académies les plus concernées. Le ministère s’en est inspiré pour édicter un nouveau cadre d’emploi à l’été 2016. Pour faire face à la pénurie, le vivier des contractuels pourrait être encore élargi en levant certains obstacles réglementaires ou statutaires : ainsi, il est impossible de recourir à des enseignants retraités qui ne possèdent pas de licence ou de master ou bien à des enseignants en disponibilité ; il est très complexe d’avoir recours aux assistants d’éducation, car ils ne peuvent effectuer d’heures supplémentaires. Il y a là, mes chers collègues, des barrières à lever !
 
 <!-- p. 76 -->
-<!-- entete-page: - 76 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Un mot sur la situation particulière de l’enseignement privé sous contrat. Le remplacement de courte durée n’y constitue pas un problème, celui-ci étant pris en charge au sein des équipes éducatives. En revanche, les établissements privés peinent à recruter des contractuels pour les suppléances de longue durée, la situation devenant même critique dans certains territoires. Si le décret d’août 2016 procède à une revalorisation des contractuels de l’enseignement public, les maîtres délégués de l’enseignement privé demeurent rémunérés sur des grilles indiciaires nettement moins favorables. Cet écart est sensiblement accru par la faculté reconnue aux recteurs de majorer la rémunération des contractuels dans les zones et les disciplines déficitaires. L’écart peut atteindre 500 ou 600 euros par mois, ce qui est considérable pour des personnes gagnant parfois moins de 1200 euros nets. Il s’agit véritablement d’une situation de concurrence déloyale, contraire à l’esprit et à la lettre de la loi Debré. Le ministre a assuré être conscient du problème et dit examiner les solutions possibles : l’alignement des rémunérations me semble un impératif d’équité et de justice envers les élèves.
 
@@ -1942,7 +1872,6 @@ Au mois de mars dernier, le ministère a édicté une circulaire à ce sujet. Ce
 Une première conclusion : le remplacement n’est pas un problème de moyens. Imagine-t-on dépenser davantage que 3,5 milliards d’euros ? Une augmentation marginale serait sans effet sur la situation. A cadre réglementaire inchangé, il faudrait plusieurs milliards supplémentaires pour assurer le remplacement de toutes les absences. Au contraire, le remplacement révèle l’ampleur des rigidités de gestion du système éducatif et à quel point il peine à s’en affranchir. L’intérêt des élèves est perdu de vue et le décret du 20 août 2014 constitue à cet égard un rendez-vous manqué.
 
 <!-- p. 77 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 77 - -->
 
 Le caractère hebdomadaire des obligations de service des enseignants constitue une contrainte importante dans l’élaboration des emplois du temps ; elle rend l’échange de services impossible et prévient toute modulation du temps de travail en fonction des besoins. Une part importante du potentiel de remplacement est ainsi perdue du fait de quotités de service trop faibles.
 
@@ -1967,7 +1896,6 @@ En conséquence, je formule huit recommandations :
 - faire concorder les obligations réglementaires de service avec la réalité du métier d’enseignant et les besoins du système éducatif.
 
 <!-- p. 78 -->
-<!-- entete-page: - 78 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Au bénéfice de ces observations, je vous propose de donner un avis favorable, sous réserve de l’adoption de l’amendement que je vous présente, à l’adoption des crédits de la mission « Enseignement scolaire ».
 
@@ -1984,7 +1912,6 @@ En effet, comme vous l’a présenté Jean-Claude Carle, le Gouvernement a fait 
 Au total, les crédits du programme 143 augmentent de 35 millions d’euros. En l’absence de créations de postes, l’augmentation de 21 millions d’euros des dépenses de personnel provient essentiellement du glissement vieillesse-technicité, c’est-à-dire de l’augmentation naturelle des dépenses compte tenu de l’avancement des agents et de l’extension en année pleine des créations de postes passées. Le report d’un an de l’application des mesures indemnitaires dans le cadre de l’accord PPCR devrait se traduire par une moindre dépense, probablement inversée par la compensation de la hausse de la CSG.
 
 <!-- p. 79 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 79 - -->
 
 Les crédits qui ne relèvent pas des dépenses de personnel augmentent de 14 millions d’euros, soit une hausse de 2,8 %.
 
@@ -1997,7 +1924,6 @@ Ces établissements sont financés par des subventions de l’État versées en 
 De nouveaux protocoles doivent être conclus d’ici là ; au moins pour le privé du temps plein, les négociations semblent être au point mort. Les fédérations exigent, à défaut de l’application de la « loi Rocard » qui semble hors de portée, une revalorisation substantielle que le ministère ne semble pas prêt à accepter. En attendant le règlement de cette question, le PLF 2018 maintient les crédits au même niveau qu’en 2017. Je formule le vœu que ces négociations aboutissent : l’enseignement privé est une composante essentielle de l’enseignement agricole et mérite un traitement équitable. De plus, le plafonnement des subventions pousse au statu quo voire au déclin des effectifs d’élèves. Il tend à entraver son développement alors que certains territoires, en particulier Mayotte et la Guyane, ont besoin de l’enseignement agricole.
 
 <!-- p. 80 -->
-<!-- entete-page: - 80 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Mes chers collègues, que l’enseignement agricole soit une filière de réussite et d’excellence, voilà une réalité trop méconnue, y compris dans l’éducation nationale.
 
@@ -2012,7 +1938,6 @@ Que faire ? Si le ministère n’est pas inactif dans la promotion de l’enseig
 Il me semble nécessaire de lancer une grande campagne de promotion, associant l’éducation nationale, visant à mettre en avant les réussites de l’enseignement agricole et la diversité des formations et des métiers auxquels il prépare. D’autres modalités pourraient être envisagées : je propose par exemple l’organisation de stages de découverte, qui pourraient être proposés pendant les vacances scolaires à des jeunes de collège dans des établissements de l’enseignement agricole. Cela permettrait de faire découvrir leurs spécificités, comme l’internat ou les exploitations, et les formations proposées.
 
 <!-- p. 81 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 81 - -->
 
 Le développement de l’enseignement agricole est un enjeu majeur. Comme je vous le disais, il y a un réel besoin dans certains territoires. Alors que le Gouvernement réfléchit à la réforme de la formation professionnelle ou que la résorption de la difficulté scolaire est érigée en priorité, nous avons besoin de l’exemple de l’enseignement agricole, qui est riche en enseignements.
 
@@ -2027,7 +1952,6 @@ Pour ce qui concerne l’enseignement scolaire, nous déplorons l’arrêt des r
 Nous avons donc un regret sérieux sur ce budget, en particulier sur la réduction des emplois dans le second degré. Nous demandons toujours plus aux enseignants, aussi bien dans le cadre de la réforme du baccalauréat que dans celle de l’orientation des futurs étudiants. Il est d’ailleurs précisé, dans le rapport rédigé par Guy Dominique Kennel sur l’orientation au nom de la mission d’information de notre commission, la nécessité qu’il y ait dans le cursus une orientation vers l’entrée en université. Cette conclusion est reprise par le gouvernement.
 
 <!-- p. 82 -->
-<!-- entete-page: - 82 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 L’arrêt des créations de postes suscitent un certain nombre de craintes.
 
@@ -2044,7 +1968,6 @@ Aujourd’hui, tout le système est tiré vers le bas. Il nous faut donner un si
 Concernant l’enseignement agricole, lors de son discours en séance publique, le ministre de l’écologie a précisé que le métier d’agriculteur devait changer, en particulier du fait du réchauffement climatique. Ces changements doivent être préparés en amont, à l’école. Or, ce budget présente une diminution de l’enseignement agricole. Dans le cadre des auditions sur ce budget, nous avons reçu le responsable d’un lycée agricole qui souhaitait mettre en place des filières novatrices sur les circuits courts, notamment sur le bio. Bien que pouvant être aidé par les régions, il n’a pu créer ces filières, pour lesquelles les élèves existaient, n’ayant pas de poste affecté. Il y a là un gisement d’emplois considérables. La modification de notre système agricole permettrait de renforcer l’enseignement agricole en accueillant de nouveaux élèves, lesquels, comme l’a précisé Antoine Karam, réussissent mieux dans ce type d’enseignement.
 
 <!-- p. 83 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 83 - -->
 
 Enfin, les personnels de direction de l’enseignement agricole nous ont fait part de leur réel souci quant à l’absence de statut de corps, qui restreint leurs possibilités de mobilité et d’évolution de carrière.
 
@@ -2061,7 +1984,6 @@ Sur ces crédits, nous nous abstiendrons dans l’attente d’examiner l’ensem
 Mme Annick Billon. – Je remercie nos rapporteurs de l’exposé très clair de leurs budgets. Pour ce qui est de l’enseignement scolaire, nous notons également une rupture et nous suivrons donc son avis favorable. Deux chiffres m’ont plus particulièrement marquée dans ce rapport. 20 % d’élèves quittent le primaire sans avoir une parfaite connaissance de l’écriture ou de la lecture. Par ailleurs, le coût moyen d’un lycéen français est de 38 % supérieur au coût moyen d’un lycéen dans un pays de l’OCDE. Il nous paraît indispensable de mettre en œuvre des outils pour faire disparaître cette différence.
 
 <!-- p. 84 -->
-<!-- entete-page: - 84 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Ce budget prend en compte le nécessaire rééquilibrage entre primaire et secondaire. Pour ce qui est du quantitatif, la création de 2 800 postes sur le programme 140 est bienvenu. La baisse du nombre d’élèves prévue dans les années qui viennent devrait permettre un rééquilibrage normal. Nous nous félicitons des nouveaux moyens mis en œuvre pour les élèves les plus fragiles et les plus en difficulté, avec le dédoublement des classes. Pour ce qui est du second degré, nous n’avons pas de remarques, la réforme devant être présentée ultérieurement. Enfin, Le groupe UC soutient l’amendement déposé par notre rapporteur.
 
@@ -2076,7 +1998,6 @@ M. André Gattolin. – Je salue la qualité du travail de nos rapporteurs. Je s
 Je voudrais également revenir sur un aspect de l’intervention de mon collègue Jean-Bernard Magner, qui estime qu’en l’absence de créations massives de postes, les budgets ne progressent pas. Je rappelle que les deux budgets dégagent environ 2,5 % de moyens supplémentaires. Ce n’est donc pas une stagnation. Par ailleurs, j’ai trouvé intéressantes les huit recommandations sur les remplacements proposées par Jean-Claude
 
 <!-- p. 85 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 85 - -->
 
 Carle. J’en ajouterai une neuvième, qui serait une réelle évolution qualitative du remplacement. Il serait intéressant de connaître l’impact d’un remplacement de longue durée sur les résultats scolaires des classes concernées. Le bon remplacement n’est pas réalisé par du personnel ayant des diplômes et ayant déjà enseigné. L’on apprend en enseignant. Certaines personnes ayant une expérience de la relation avec les enfants sont parfois tout aussi qualifiées que du personnel disposant de diplômes.
 
@@ -2095,7 +2016,6 @@ Au nom de mon groupe, je donnerai donc un avis favorable à l’adoption des cr�
 M. Jean-Pierre Leleux. – Ce budget marque une inflexion sérieuse par rapport à ce que nous avons connu par le passé. Je souhaite féliciter notre rapporteur Jean-Claude Carle pour ce rapport et préciser que notre groupe soutiendra sa proposition de donner un avis favorable à l’adoption des crédits. Pour ce qui est de l’enseignement agricole, il ne correspond pas totalement, comme le précédent, à ce que nous attendions. Mais des signes très positifs sont proposés pour les années à venir. Nous donnerons donc également un avis favorable à ce rapport.
 
 <!-- p. 86 -->
-<!-- entete-page: - 86 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Mme Maryvonne Blondin. – Un récent rapport de l’Académie de médecine affirme que la médecine scolaire est sinistrée. Cela rejoint les déclarations du Défenseur des droits.
 
@@ -2114,7 +2034,6 @@ M. Stéphane Piednoir. – Sur l’enseignement agricole, un principe de réalit
 Sur la revalorisation des enseignants, j’ai apprécié qu’il soit précisé dans les rapports que les enseignements doivent se reconcentrer sur les fondamentaux. Ils ont été trop dilués dans des options facultatives ou des activités de découverte. Les filières n’en n’ont pas été renforcées.
 
 <!-- p. 87 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 87 - -->
 
 Pour ce qui est de la question des obligations de service, l’annualisation est un grand débat. Mais nous ne pouvons que constater que les enseignants ont déjà fait un effort lors du passage aux 35 heures, leur temps en classe n’ayant pas diminué.
 
@@ -2133,7 +2052,6 @@ D’autres collègues ont souligné avec raison la publicité insuffisante faite
 Il y a de l’avenir pour l’enseignement agricole, qui permet une insertion professionnelle satisfaisante. Son développement est une question de volonté politique.
 
 <!-- p. 88 -->
-<!-- entete-page: - 88 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 M. Jean-Claude Carle, rapporteur pour avis. – J’ai coutume de dire que l’on ne juge pas un budget au montant de ses crédits ou des emplois qu’il crée. Comme l’ont observé justement plusieurs de nos collèges, la marque de ce budget est une inflexion réelle en faveur de l’enseignement primaire, qui demeure sous-doté par rapport au second degré.
 
@@ -2152,7 +2070,6 @@ Mon amendement a pour objet de faire en sorte que l’État ne se décharge pas 
 M. Jacques-Bernard Magner. – Cet amendement n’impliquera-t-il pas la prise en charge des manuels scolaires de l’école élémentaire et du lycée par l’État ? Si l’État ne finance pas les manuels scolaires, qui le fera ? Les familles ?
 
 <!-- p. 89 -->
-<!-- entete-page: EXAMEN EN COMMISSION - 89 - -->
 
 M. Jean-Claude Carle, rapporteur pour avis. – Le code de l’éducation met à la charge de l’État les manuels scolaires au collège, pas à l’école élémentaire – ce qui constitue une anomalie. Nous ne faisons que respecter la loi.
 
@@ -2175,7 +2092,6 @@ M. Jacques-Bernard Magner. – Du débat jaillit la lumière ou, dans le cas pr�
 M. Jean-Claude Carle, rapporteur pour avis. – C’est la loi qui impose à l’État de payer les manuels scolaires du collège ! Le ministère s’était engagé à verser 300 millions d’euros, dont 235 ont été budgétés en 2016 et 2017. Pour 2018, le budget prévoit 16 millions ; je propose donc de majorer cette somme de 50 millions d’euros.
 
 <!-- p. 90 -->
-<!-- entete-page: - 90 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Cela ne signifie pas que je me satisfais de l’état du droit sur cette question, qui est, comme le ministre lui-même l’a souligné, peu compréhensible. Il faudra également réfléchir à la forme et aux contenus qu’il convient de donner aux manuels scolaires à l’ère du numérique et ainsi revoir la politique d’acquisition.
 
@@ -2186,7 +2102,6 @@ La commission adopte l’amendement.
 La commission émet ensuite un avis favorable à l’adoption des crédits de la mission « Enseignement scolaire » du projet de loi de finances 2018, sous réserve de l’adoption par le Sénat de l’amendement qu’elle a adopté.
 
 <!-- p. 91 -->
-<!-- entete-page: LISTE DES PERSONNES AUDITIONNÉES - 91 - -->
 
 # LISTE DES PERSONNES AUDITIONNÉES
 
@@ -2213,7 +2128,6 @@ Cour des comptes : Mme Sophie Moati, présidente de la 3e chambre, MM. André Ba
 M. Daniel Filâtre, recteur de l’académie de Versailles
 
 <!-- p. 92 -->
-<!-- entete-page: - 92 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 ## Contribution écrite
 
@@ -2234,7 +2148,6 @@ SNETAP-FSU : MM. Jean-Marie Le Boiteux, secrétaire général, et Serge Pagnier,
 SEA-UNSA Education: M. Stephen Bonnessoeur, directeur d’établissement, M. Nicolas Martel, et Mme Gwendoline Prosper, secrétaires nationaux
 
 <!-- p. 93 -->
-<!-- entete-page: ANNEXE - 93 - -->
 
 # ANNEXE
 
@@ -2253,7 +2166,6 @@ Pour la première fois, le budget de l’éducation nationale dépasse le seuil 
 Notre priorité est d’abord l’école primaire et elle se traduit dans les évolutions budgétaires. L’objectif « lire, écrire, compter, respecter autrui » est essentiel. Rien de solide ni de durable ne pourra se faire sans maîtriser ces savoirs fondamentaux ; nous y serons très vigilants. Nous attaquerons les difficultés scolaires à la racine pour lutter contre le poids des déterminismes. C’est le sens de notre mesure phare, pointe avancée de notre lutte contre les inégalités par la qualité pédagogique, le dédoublement des classes de cours préparatoire (CP) et de cours élémentaire (CE1) : les 2 500 classes de CP ont été dédoublées cette année dans les réseaux d’éducation prioritaire renforcés (REP+). Hier encore, on me confirmait dans l’académie de Reims toute la satisfaction qui ressortait de cette mesure. À la rentrée 2018, 6 000 classes seront concernées avec le dédoublement des CP en REP en sus des REP+ et des CE1 en REP+. En 2019, les classes de CE1 de REP seront dédoublées.
 
 <!-- p. 94 -->
-<!-- entete-page: - 94 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Nous nous donnons les moyens de cette ambition en programmant 3 900 postes supplémentaires dans le premier degré à la rentrée 2017. Nous prônons plus de volontarisme pour l’éducation prioritaire et donnons plus à ceux qui ont besoin de plus : nous préparons une prime pour les enseignants des réseaux d’éducation prioritaire renforcés, pour plus d’attractivité, une plus grande stabilisation et mixité des équipes, et une plus grande efficacité de l’éducation prioritaire. La première des fragilités sociales est la fragilité devant la langue : c’est un impératif pédagogique et éducatif.
 
@@ -2268,7 +2180,6 @@ La fragilité peut aussi être liée au handicap. Nous avons maintenu le nombre 
 Le budget de l’enseignement scolaire s’accompagne aussi du programme « Jeunesse et vie associative », qui revêt une importance toute particulière actuellement. Il articule les priorités de l’école, de l’éducation populaire et du service civique. Avec le Président de la République et le Premier ministre, nous avons souhaité la plus grande synergie entre ces dimensions. C’est le sens de toute éducation : accompagner vers plus d’autonomie, vers plus de mobilité, aider à faire des choix dans sa vie, et que les jeunes aient les moyens de faire ces choix. Le présent budget consacre
 
 <!-- p. 95 -->
-<!-- entete-page: ANNEXE - 95 - -->
 
 25 millions d’euros à cet accompagnement vers l’autonomie, par l’information, la mobilité internationale et l’accès de tous à des loisirs de qualité.
 
@@ -2281,7 +2192,6 @@ Nous répondrons de façon spécifique aux besoins de toutes les associations, q
 Nous voulons accroître l’engagement de la jeunesse, dans la lignée de l’engagement du Président de la République de créer un service national. Ce dernier n’est pas prévu pour l’année prochaine et donc non inclus dans ce budget, mais fait l’objet d’un travail important entre le ministère de l’éducation nationale et celui de la défense. Le service civique est un dispositif plébiscité par les jeunes. Neuf anciens volontaires sur dix se déclarent satisfaits de leur expérience. En 2017, environ 130 000 volontaires en ont bénéficié. Notre objectif en 2018 est de parvenir à 150 000 volontaires. C’est pourquoi les crédits augmentent de 63 millions d’euros pour atteindre 448 millions d’euros. Par ailleurs, 10 000 volontaires viendront en appui des professeurs, des assistants d’éducation et des associations dans le dispositif « devoirs faits ».
 
 <!-- p. 96 -->
-<!-- entete-page: - 96 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Ce budget de l’enseignement scolaire, de la jeunesse et de la vie associative est élaboré pour construire l’avenir. C’est un enjeu aussi d’unité nationale, pour transmettre les connaissances et les valeurs à nos enfants. Dans un monde en mutation qui a besoin de repères, il donne à nos jeunes des racines et des ailes.
 
@@ -2296,7 +2206,6 @@ Il nous manque cependant un élément : quelles sont vos orientations pluriannue
 M. Jean-Michel Blanquer, ministre. - Merci pour vos remarques positives. Nous avons besoin d’une vision pluriannuelle. À l’échelle du quinquennat, nous vous présenterons les grandes lignes tant qualitatives que quantitatives. Avec le ministre de l’économie, nous avons travaillé à une augmentation raisonnée du budget pour les prochaines années. La croissance de notre budget n’est pas une fin en soi, ni même sa réduction, car il existe encore des besoins, et nous devons prendre en compte des aspects tendanciels comme le glissement vieillesse-technicité (GVT). Des besoins sont déjà identifiés pour l’école primaire afin de réussir vite et bien les dédoublements et d’autres opérations.
 
 <!-- p. 97 -->
-<!-- entete-page: ANNEXE - 97 - -->
 
 Les augmentations d’effectifs correspondront au dédoublement des classes, soit 779 millions d’euros d’augmentation budgétaire en 2019 et environ 573 millions d’euros en 2020. Cette augmentation continue et raisonnable correspond à une programmation globale.
 
@@ -2313,7 +2222,6 @@ Nous voulons que les activités du mercredi, actuellement très hétérogènes, 
 Vous avez raison, nous avons besoin d’une approche systémique sur les rythmes scolaires. Ce sont des sujets profonds, structurants et structurels pour la société française. Je ne dois pas décider d’en haut de sujets aussi importants. Nous entamons un travail avec la représentation nationale, en lien avec le Conseil économique, social et environnemental (CESE), pour que dans quelques mois « le temps et l’espace de l’enfant et de l’adolescent au XXIe siècle » soit l’expression cohérente de toutes ces dimensions - journée, semaine, année - mais aussi des contenus, du rapport aux écrans, du sommeil, du bâti scolaire... Ces sujets relèvent tantôt de l’État, tantôt des collectivités locales. Nous inscrirons ce travail dans la logique de la Conférence nationale des territoires pour une vision partagée entre les collectivités territoriales et l’État. Les vacances ne seront pas un objet de discussion avec les collectivités locales, mais nous aurons une vision plus claire en 2020-2021. Quelle que soit la décision, nous n’obtiendrons jamais l’unanimité, mais un consensus raisonnable.
 
 <!-- p. 98 -->
-<!-- entete-page: - 98 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 M. Jean-Claude Carle, rapporteur pour avis. - La formation initiale et continue des enseignants est essentielle. Vous proposez de leur garantir trois jours de formation continue. Comment cela se traduira-t-il sur le plan budgétaire ?
 
@@ -2326,7 +2234,6 @@ L’augmentation de 20 millions d’euros des crédits consacrés à la formatio
 Nous avons lancé, au titre des investissements d’avenir, un appel à projet pour les ESPE du futur. Les établissements retenus bénéficieront d’une dotation pour accompagner leurs projets de modernisation et d’évolution. Notre ambition est de bâtir une formation initiale exemplaire à l’échelle internationale. Nous avons besoin de cette « locomotive » d’amélioration permanente, car la qualité de la formation initiale des enseignants est aujourd’hui très hétérogène.
 
 <!-- p. 99 -->
-<!-- entete-page: ANNEXE - 99 - -->
 
 Nous développerons le pré-recrutement. Les 50 000 assistants d’éducation doivent contribuer à la réalisation de cet objectif, qui peut faire consensus. Nous susciterons ainsi davantage de vocations en amont, en les diversifiant. C’est aussi une réponse aux problèmes de remplacement.
 
@@ -2345,7 +2252,6 @@ Les représentants de l’enseignement agricole nous ont confié ne pas être as
 La subvention aux établissements privés est strictement encadrée par une série d’accords. Nombre d’établissements y voient une forme de contingentement de l’offre de formation et des effectifs, qui entraverait leur développement jusque dans les outre-mer. Or, dans ces territoires, l’agriculture est un enjeu prépondérant pour développer les exportations et tendre vers l’autosuffisance. Quelle est votre opinion sur ces doléances ?
 
 <!-- p. 100 -->
-<!-- entete-page: - 100 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 La suppression des contrats aidés affecte l’organisation des établissements scolaires, et notamment la fonction de surveillance, fondamentale en REP et REP+ - je pense au cas de la Guyane. Quelles sont les solutions ? Faut-il des contrats plus adaptés, voire même de véritables contrats d’assistants d’éducation ?
 
@@ -2368,7 +2274,6 @@ M. Jacques-Bernard Magner, rapporteur pour avis des crédits du programme jeunes
 Par ailleurs, 40 % du montant de la réserve parlementaire, soit 60 millions d’euros, étaient consacrés aux associations. Celle-ci ayant été supprimée, l’Assemblée nationale a obtenu que 25 millions d’euros soient réservés à ce secteur. Quels seront les critères retenus pour distribuer ces crédits, et par quel intermédiaire ?
 
 <!-- p. 101 -->
-<!-- entete-page: ANNEXE - 101 - -->
 
 Vous avez réaffirmé votre intérêt pour le service civique. L’objectif de 350 000 missions, défendu sous la précédente législature, sera-t-il repris par le Gouvernement ? À cet égard, je ne crois pas que le service civique soit le meilleur moyen de mettre en œuvre le dispositif « Devoirs faits ».
 
@@ -2385,7 +2290,6 @@ Pour ce qui concerne le service civique, notre objectif n’est pas aussi ambiti
 Nous rencontrons des difficultés pour recruter des volontaires du service civique dans le cadre de l’opération « Devoirs faits ». Ils sont aujourd’hui 7 000 ; nous en voulons 10 000. L’esprit de ce dispositif est tout à fait conforme à celui du service civique. En l’occurrence, ces volontaires ne se substituent à personne, ils s’ajoutent. Ils ne sont pas non plus en situation de responsabilité puisque la supervision est assurée par des professeurs. Nous souhaitons aussi que les associations continuent à jouer leur rôle de soutien scolaire, à condition qu’elles soient de qualité.
 
 <!-- p. 102 -->
-<!-- entete-page: - 102 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 L’opération « Devoirs faits » est l’occasion d’une clarification et d’une mise en cohérence. Par ailleurs, nous mettons le pied à l’étrier à des jeunes dont certains deviendront peut-être professeurs : ils testent ainsi leur vocation.
 
@@ -2404,7 +2308,6 @@ Mme Colette Mélot. - Je vous remercie, monsieur le ministre, pour votre présen
 Ma première question porte sur le dédoublement des classes en REP et REP+ en 2018 et 2019. Comment les collectivités locales, qui préparent actuellement leur budget, sont-elles associées à ce projet ? S’il a été possible dans de nombreux cas de trouver le double de locaux, prévoir le budget de fonctionnement y afférent n’est pas simple. Je suppose que le message passera par l’intermédiaire des inspecteurs de l’éducation nationale, mais il doit être émis rapidement. Par ailleurs, la mise en œuvre du dédoublement pourra poser des difficultés financières à certaines communes.
 
 <!-- p. 103 -->
-<!-- entete-page: ANNEXE - 103 - -->
 
 Deuxième point : les remplacements. La population de la Seine-et-Marne augmente de 13 000 habitants par an. Or nous n’avons plus de remplaçants dans les établissements, la situation devient inquiétante, le métier d’enseignant subit une vraie désaffection.
 
@@ -2421,7 +2324,6 @@ Les mesures relatives à l’aide aux devoirs sont satisfaisantes mais les comp�
 M. Pierre Ouzoulias. - Monsieur le ministre, vous rejoignez notre sensibilité politique, vous venez sur nos bases idéologiques, je m’en réjouis... Moins il y a d’élèves par classe, plus ils réussissent. Vous corrigez les inégalités d’accès à l’éduction, c’est bien. Vous encouragez les enseignants, les « hussards noirs de la République », qui s’investissent dans les quartiers défavorisés. Sur ces trois points, vous faites ce que nous réclamons depuis vingt ans. Mais le diable est dans les détails : sur le terrain, le dédoublement des classes - votre mesure emblématique - se fait par redéploiement, aux dépens du dispositif « plus de maîtres que de classes » et des moyens du remplacement. Déshabiller Pierre pour habiller Paul ne fait pas une politique. Néanmoins, nous partageons, monsieur le ministre, les mêmes « attendus ».
 
 <!-- p. 104 -->
-<!-- entete-page: - 104 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Un mot de la crise des vocations : en France, le nombre de docteurs stagne, voire recule. La désaffection à l’égard des métiers de la connaissance, de la recherche, de l’enseignement est patente. Pour compenser le retard accusé par rapport à la moyenne des pays de l’OCDE, nous avons besoin d’un plan très ambitieux, bien au-delà des moyens que vous avez évoqués. Attention, nous sommes en train de perdre une génération ! Il faut réorganiser la transmission des savoirs.
 
@@ -2440,7 +2342,6 @@ Les contractuels du public sont moins bien traités que ceux du privé, la diff�
 Enfin, je veux dénoncer l’archaïsme de la gestion - il faudrait plutôt parler, du reste, de cogestion avec les syndicats - des affectations et des mutations. Pourrait-on réfléchir à une meilleure façon de les organiser ?
 
 <!-- p. 105 -->
-<!-- entete-page: ANNEXE - 105 - -->
 
 M. Jacques-Bernard Magner. - Je ne pourrai quant à moi vous délivrer un tel satisfecit. Depuis la refondation de l’école en 2013, beaucoup a été fait, avec un état d’esprit qui, maintenant, a changé. Les recrutements se tassent, le nombre de postes ouverts aux concours diminue. Pendant trois ou quatre années, grâce aux ESPE, l’attractivité du métier d’enseignant avait été restaurée. À présent, votre réforme de l’entrée à l’université exige un gros travail supplémentaire pour les professeurs des lycées, ils auront un rôle important dans l’orientation. Le tirage au sort pour l’entrée dans le supérieur disparaît, tant mieux, mais est-ce le moment de réduire la voilure ?
 
@@ -2455,7 +2356,6 @@ M. Jean-Michel Blanquer, ministre. - Dans 85 % des cas, les communes ont su dès
 Le remplacement est un sujet structurel. Oui, on constate une crise des vocations, et, dans certains territoires qui présentent des difficultés spécifiques, qui entraîne l’absentéisme. En Seine-Saint-Denis, on m’a rapporté un cas où s’étaient succédé dix-sept professeurs dans une année : preuve qu’il y a un problème non pas de remplacement - aligner seize remplaçants est à l’honneur de la République - mais d’absentéisme. Pourquoi seize enseignants ont-ils jeté l’éponge durant l’année ? Il faut étudier cette question avec lucidité. Nos premières réponses sont modestes, car de court terme. D’autres, plus efficaces, se déploieront sur le moyen terme. À court terme, nous demandons aux recteurs une attention très soutenue pour porter remède à chaque situation qui l’exige. Et nous définissons une stratégie d’ensemble des ressources humaines du ministère afin de créer de bonnes conditions d’exercice de la profession.
 
 <!-- p. 106 -->
-<!-- entete-page: - 106 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 L’orientation est un vaste sujet. Les réformes en cours sont cohérentes entre elles. Réforme de l’accès à l’enseignement supérieur, d’APB, de l’orientation au lycée : les premières mesures entrent en application, désignation d’un second professeur principal dans les classes de terminale, implication du conseil de classe dans le conseil aux élèves - c’est une évolution importante, qui en entraînera d’autres, sur la présence de professionnels autour des élèves pour leur orientation... Réforme du baccalauréat, celui-ci devant se concevoir comme un levier de réussite vers le supérieur - la concertation vient de commencer. Réforme de la voie professionnelle : la concertation a été lancée la semaine dernière, pour améliorer l’enseignement professionnel, le rendre plus fort, plus moderne, adapté aux enjeux de la révolution numérique, de la transition écologique, de l’entrepreneuriat, du savoir-faire français. Si nous avons en outre une logique de passerelles, l’ensemble sera cohérent. Enfin, le ministère du travail et le mien travaillent ensemble pour valoriser l’apprentissage, dépasser l’ancienne querelle entre l’apprentissage et l’enseignement professionnel. Nous voulons revitaliser les deux ! Ces quatre anneaux de réformes seront indissociables de la politique d’orientation, avec un impact sur le lycée et le collège.
 
@@ -2464,7 +2364,6 @@ L’interdiction du téléphone portable est déjà en vigueur dans certains col
 Quand je mentionne la cellule laïcité, on m’oppose les référents laïcité et on se demande si je ne fais pas une fausse annonce. Mais je suis parfaitement capable de reconnaître la qualité de ce qui a été fait auparavant ! Je veux prolonger cette action. Au-delà de l’observation et du conseil, l’unité interviendra en appui aux équipes pédagogiques confrontées à des atteintes à la laïcité. À l’échelle nationale sera élaborée une doctrine nationale, puisqu’il faut bien prendre en compte la casuistique juridique... Il y aura une déclinaison dans chaque rectorat, pour que des équipes interviennent dans les établissements. Je veux instaurer une sorte de subsidiarité. Il faut une cohésion d’équipe lorsqu’un enseignant fait appel au chef d’établissement, par exemple lorsque les cours de science sont perturbés par des affirmations farfelues. L’institution de l’éducation nationale incarne la République, la science, le savoir. On a besoin d’équipes soudées, qui dialoguent avec les familles. Ensuite, si l’établissement se sent seul, c’est l’académie qui vient en soutien. Et si l’académie se sent seule, c’est le ministre qui viendra en soutien. Sur ce sujet, on ne doit pas du tout sentir la République reculer ; on doit, au contraire, sentir qu’elle est une, indivisible, laïque. C’est absolument fondamental ! Je veux cibler ici le sentiment de solitude de certains professeurs face à certains types de phénomènes. Rien ne peut être relativisé en la matière. Nous travaillons à la mise en place de mesures concrètes, le tout dans un état d’esprit que j’ai d’ores et déjà demandé aux recteurs de diffuser largement.
 
 <!-- p. 107 -->
-<!-- entete-page: ANNEXE - 107 - -->
 
 Madame Billon, je suis d’accord avec vous sur les primes : ce n’est certainement pas l’alpha et l’oméga d’une politique. Elles n’existent pas encore, mais il existe une marge de discussion autour des conditions de leur mise en œuvre, puisque, comme sur l’ensemble des sujets budgétaires, les moyens doivent être articulés à des objectifs.
 
@@ -2477,7 +2376,6 @@ Les professeurs sont en première ligne du dispositif « devoirs faits ». Ils s
 Ce point fondamental rejoint la question de M. Ouzoulias sur la crise de la vocation enseignante. Je répondrai en commençant pas une remarque pessimiste : le phénomène est mondial, ce qui doit nous faire relativiser les débats sur l’efficacité de la politique qui a été menée sous tel ou tel quinquennat. Il se décline partout selon les mêmes caractéristiques, avec une diminution des vocations par exemple dans les matières scientifiques, en particulier les mathématiques. Nous devons mettre en œuvre une stratégie extrêmement volontariste pour compenser ce phénomène assez structurel.
 
 <!-- p. 108 -->
-<!-- entete-page: - 108 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Je poursuivrai par les remarques optimistes, qui sont heureusement plus nombreuses. Au moment où l’on évoque la transformation profonde, voire la disparition d’un certain nombre de métiers du fait des révolutions technologiques, je suis profondément convaincu que le métier de professeur va se développer, se transformer en raison de ces bouleversements, mais qu’il restera fondamentalement le même dans ses grands principes et qu’il sera encore plus utile au sein de la société de demain.
 
@@ -2492,7 +2390,6 @@ Monsieur Grosperrin, il est effectivement difficile dans certains collèges de m
 La question très importante des manuels scolaires a suscité de très nombreux commentaires. Je n’ai jamais évoqué la suppression de la subvention de l’État. Je me suis juste permis de m’interroger sur la rationalité du financement des manuels des collèges par l’État, quand on sait que ce n’est pas le cas pour l’école primaire et le lycée. On peut vivre avec des anomalies, mais la question mérite d’être posée. L’an prochain, le budget sera de 16 millions d’euros, supérieur à ce qu’il était voilà trois ans. Durant les deux dernières années, les nouveaux programmes justifiaient une subvention exceptionnelle. On revient donc à la normale. J’ai commencé à avoir des discussions avec les éditeurs, qui doivent se poursuivre entre ceux-ci, l’éducation nationale et l’ensemble de la société française. L’objectif est que chaque élève dispose d’un manuel dans le premier degré et qu’il puisse aussi bénéficier du numérique, absolument indispensable. Les moyens sont peut-être insuffisants, mais ils ont le mérite d’exister.
 
 <!-- p. 109 -->
-<!-- entete-page: ANNEXE - 109 - -->
 
 Il existe effectivement un différentiel entre la situation des contractuels de l’enseignement privé et ceux de l’enseignement public. Ce phénomène s’est d’ailleurs accentué ces derniers temps et nous devons le regarder en face. Comme je l’ai indiqué récemment à un député, nous examinons les solutions envisageables à long terme.
 
@@ -2509,7 +2406,6 @@ Mme Marie-Thérèse Bruguière. - Merci de ces informations, monsieur le ministr
 Aujourd’hui, en France, deux contrats d’apprentissage ont le même objet mais ne présentent pas les mêmes avantages. D’un côté, le contrat d’apprentissage permet de former les jeunes de 16 à 26 ans et fonctionne très bien. De l’autre, le contrat de professionnalisation est rejeté par les employeurs, car le temps qu’ils consacrent à la formation est une perte de productivité et les oblige à payer des charges ; ce contrat est inefficace et pénalise les entreprises et les actifs de plus de 26 ans, qui ne peuvent accéder à une formation de qualité. Il faut garantir un apprentissage multi-générationnel accessible à tous.
 
 <!-- p. 110 -->
-<!-- entete-page: - 110 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Mme Catherine Morin-Desailly, présidente. - Tout cela concerne des réformes à venir. Merci de vous en tenir aux questions budgétaires, chère collègue.
 
@@ -2524,7 +2420,6 @@ Mme Maryvonne Blondin. - Monsieur le ministre, c’est vous qui gérez le plus d
 Mme Sonia de la Provôté. - Merci de tous vos éclaircissements, monsieur le ministre. Je souhaiterais vous interroger sur la scolarisation des enfants de moins de trois ans et l’accompagnement à la parentalité. Ces dernières années, plusieurs études ont montré que la scolarisation précoce était importante pour beaucoup enfants en termes de socialisation et de qualité d’apprentissage linguistique. En outre, un accompagnement particulier est parfois nécessaire pour des parents qui ont parfois un vécu douloureux de l’école - c’est un euphémisme.
 
 <!-- p. 111 -->
-<!-- entete-page: ANNEXE - 111 - -->
 
 Avez-vous prévu des actions particulières en faveur du renforcement de l’accompagnement à la parentalité et de la sécurisation des enfants de moins de trois ans ? Je pense à des classes passerelles, à des réseaux école-parents ou des réseaux parentalité, tous ces sujets controversés qui méritent notre attention.
 
@@ -2539,7 +2434,6 @@ M. Jean-Raymond Hugonet. - « Lire, écrire, compter, respecter autrui, » voil�
 Mme Céline Boulay-Espéronnier. - Monsieur le ministre, quels moyens humains et financiers pouvez-vous mettre en place pour augmenter les moyens de lutte contre les différentes formes de harcèlement en milieu scolaire et notamment son corollaire tragique et grandissant, le cyber-harcèlement. Les équipes mobiles de sécurité (les EMS) présentes sur l’ensemble du territoire, les équipes mobiles académiques (EMAS) pour Paris se composent d’équipes réduites de 10 à 15 personnes : leur mission va de la sécurisation aux abords des établissements scolaires et la lutte contre le harcèlement, mais tous n’ont pas les moyens de mettre en place un programme sur la prévention. Certaines écoles, notamment à Paris, se partagent parfois un psychologue scolaire pour plusieurs milliers d’élèves. Comment, dans ces conditions, pouvons-nous espérer une lutte efficace contre le harcèlement ?
 
 <!-- p. 112 -->
-<!-- entete-page: - 112 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Si des associations spécialisées et de grande qualité interviennent dans les établissements scolaires, et si vous avez vous-même souligné l’importance du partenariat constant entre les associations et l’État, celles-ci ne peuvent se substituer à la responsabilité de l’État dans ce domaine. Il faudrait prévoir une ligne budgétaire précise pour la lutte contre le harcèlement, notamment la formation des enseignants.
 
@@ -2556,7 +2450,6 @@ M. Olivier Paccaud. - Les doubles, triples et quadruples niveaux sont fréquents
 M. Jean-Michel Blanquer, ministre. - Cela nécessite beaucoup de professionnalisme et peut se révéler très enthousiasmant pour le professeur et les élèves. Les écoles rurales ne sont pas vouées à disparaître, car ce qui est parfois perçu comme un problème est en réalité une opportunité, pour peu que l’on donne aux professeurs les outils pédagogiques dont ils ont besoin.
 
 <!-- p. 113 -->
-<!-- entete-page: ANNEXE - 113 - -->
 
 J’en viens au bien- être à l’école et au suivi de la santé. Madame Blondin, je vous remercie d’avoir évoqué autant la santé des enseignants que celle des élèves, car nous devons inclure les professeurs dans la stratégie nationale de la santé portée par la ministre de la santé en faveur de l’ensemble des personnels de la fonction publique. Nous ferons converger les stratégies de la santé, de l’éducation nationale et des collectivités locales. La ministre et moi-même nous sommes fixés un premier objectif : l’effectivité de la visite médicale à six ans, notamment pour dépister d’éventuels troubles auditifs et oculaires.
 
@@ -2573,7 +2466,6 @@ S’agissant des ULIS, nous sommes tout à fait capables de maintenir de telles 
 Madame Duranton, le futur plan « mercredi » étant en préparation, nous tiendrons compte de votre préoccupation concernant le risque d’une charge financière plus importante pour les collectivités locales. Le but est plutôt de les soulager. Toute notre action jusqu’à présent a été en ce sens.
 
 <!-- p. 114 -->
-<!-- entete-page: - 114 - PLF 2018 - ENSEIGNEMENT SCOLAIRE -->
 
 Nous travaillons en collaboration avec l’Association des maires de France (AMF) pour assurer le lien avec la Caisse nationale d’allocations familiales de façon à ce que les démarches soient simplifiées pour les activités périscolaires. Nous souhaitons que les moyens de l’État affectés au plan « mercredi », en plus du soutien des communes, ne se traduisent par le désengagement de quiconque. J’ai bien conscience que les collectivités ne souhaitent pas assumer de charges supplémentaires en la matière. Nous visons une synergie.
 
@@ -2590,6 +2482,5 @@ Enfin, madame Boulay-Espéronnier, le harcèlement est un sujet à prendre très
 Ce sujet implique la sensibilisation et la formation des acteurs adultes de tous les établissements pour qu’ils aient le réflexe de combattre à la racine le phénomène chaque fois qu’il est visible. Nous avons des objectifs qualitatifs pour inverser la tendance, afin que le droit soit du côté du plus faible, la force du côté du droit, et que les principes de la République s’appliquent en l’espèce. Chaque classe est une petite république ; si l’on n’est pas combatif sur ces phénomènes à l’école, il ne faut pas s’étonner de les voir perdurer au sein de la société. Je me fixe à moi-même des objectifs de réussite en la matière.
 
 <!-- p. 115 -->
-<!-- entete-page: ANNEXE - 115 - -->
 
 Mme Catherine Morin-Desailly, présidente. - Merci de ces éclaircissements, monsieur le ministre. Nous avons encore de longs échanges en perspective.

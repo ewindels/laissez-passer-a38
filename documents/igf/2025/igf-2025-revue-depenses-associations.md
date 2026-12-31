@@ -91,7 +91,6 @@ finances
 ###### - MAI 2025 –
 
 <!-- p. 5 -->
-<!-- entete-page: Rapport -->
 
 ###### SYNTHÈSE
 
@@ -108,7 +107,6 @@ Avec l’accroissement des dépenses publiques en direction des associations et 
 Conformément à la lettre de mission, le présent rapport documente un à trois milliards d’euros d’économies sur le champ des dépenses publiques en direction des associations. Ces économies auront un impact potentiellement significatif sur les politiques publiques considérées, ains que sur l’emploi des associations concernées et leurs publics bénéficiaires. La mission s’est ainsi attachée à identifier les secteurs associatifs les plus vulnérables à la baisse des financements publics et, dans ses propositions, à limiter l’effet cumulatif des économies sur certains champs.
 
 <!-- p. 6 -->
-<!-- entete-page: Rapport -->
 
 Les économies documentées concernent pour un milliard d’euros les dépenses de l’État et de ses opérateurs, représentant un taux d’effort de 4 %. La mission préconise des mesures sectorielles d’économies, sur des politiques publiques identifiées comme peu efficientes, peu contrôlées, ou comportant des redondances avec celles des collectivités territoriales. De façon secondaire, elle identifie des potentiels d’économies ponctuelles à réaliser par des décalages de versement de subventions aux associations fortement financées sur fonds publics et dont la trésorerie apparaît nettement excédentaire.
 
@@ -121,7 +119,6 @@ Pour accompagner ces mesures d’économies, la mission préconise des mesures d
 Enfin, la mission a constaté que les relations des services de l’État avec leurs écosystèmes associatifs respectifs étaient très variables, tant au niveau central que déconcentré : pour des besoins proches, l’État peut recourir à des subventions, à une tarification régie par le code de l’action sociale et des familles, ou de façon minoritaire à des marchés publics. Les attributions de financements sont trop souvent effectuées en silos, sans partage d’information. Les niveaux et les modalités de contrôle sont disparates. Dès lors, la mission recommande de développer l’outil Data subvention, permettant de réunir sur une même plateforme l’information de l’ensemble des financeurs publics à une même association. Elle préconise de diffuser parmi les agents publics concernés les bonnes pratiques en matière de sélection et de contrôle des associations, par le biais d’une formation renforcée. Enfin, la mission appuie le développement de l’évaluation. En effet, celle-ci est essentielle pour justifier l’efficacité, dans la mise en œuvre des politiques publiques, de l’action publique confiée à des associations ou réalisée en partenariat avec elles.
 
 <!-- p. 7 -->
-<!-- entete-page: Rapport -->
 
 <!-- tableau id=p007-t089 pages=7-8 -->
 - **Titre** : Tableau 1 : Liste des propositions
@@ -148,7 +145,6 @@ Enfin, la mission a constaté que les relations des services de l’État avec l
 <!-- /tableau -->
 
 <!-- p. 8 -->
-<!-- entete-page: Rapport -->
 
 Source : Mission.
 
@@ -157,7 +153,6 @@ Cette liste reprend les principales propositions qualitatives de la mission. Ell
 Les acteurs mentionnés par la mission dans les propositions relèvent du périmètre de l’État. Les recommandations retenues devront également associer des représentants des collectivités territoriales concernées, le cas échéant.
 
 <!-- p. 9 -->
-<!-- entete-page: Rapport -->
 
 ###### SOMMAIRE
 
@@ -176,7 +171,6 @@ Les acteurs mentionnés par la mission dans les propositions relèvent du périm
 <!-- /sommaire -->
 
 <!-- p. 10 -->
-<!-- entete-page: Rapport -->
 
 <!-- sommaire -->
   - 2.4. Les dépenses de l’État en direction des associations ont atteint 10,39 Md€ en 2023, en progression de 44 % depuis 2019, principalement du fait de cinq politiques publiques — p. 12
@@ -193,7 +187,6 @@ Les acteurs mentionnés par la mission dans les propositions relèvent du périm
 <!-- /sommaire -->
 
 <!-- p. 11 -->
-<!-- entete-page: Rapport -->
 
 <!-- sommaire -->
   - 3.4. Afin d’amortir l’impact des économies, de la souplesse doit être donnée aux services déconcentrés pour adapter les choix budgétaires en fonction des besoins de leurs territoires — p. 29
@@ -212,7 +205,6 @@ Les acteurs mentionnés par la mission dans les propositions relèvent du périm
 <!-- /sommaire -->
 
 <!-- p. 13 -->
-<!-- entete-page: Rapport -->
 
 ###### INTRODUCTION
 
@@ -237,7 +229,6 @@ Les travaux de la mission sont restitués dans le présent rapport de synthèse,
 [^3]: 3 Les pays étudiés sont l’Allemagne, la Belgique, le Canada, l’Espagne, les États-Unis, l’Irlande et le Royaume-Uni.
 
 <!-- p. 14 -->
-<!-- entete-page: Rapport -->
 
 Le rapport s’appuie sur six annexes thématiques :
 
@@ -271,7 +262,6 @@ La mission a exclu les dépenses suivantes de son analyse, intégrées dans le j
 [^4]: 4 Ce principe est codifié par l’article L. 442-5 du code de l’éducation, qui dispose que « Les dépenses de fonctionnement des classes sous contrat sont prises en charge dans les mêmes conditions que celles des classes correspondantes de l'enseignement public. ».
 
 <!-- p. 15 -->
-<!-- entete-page: Rapport -->
 
 Compte tenu des évolutions de la méthodologie du jaune budgétaire au cours du temps, la mission a limité son analyse des dépenses budgétaires de l’État à la période 2019-2023, sur laquelle la méthodologie d’élaboration du jaune a été globalement constante. La mission formule dans son annexe III des recommandations pour consolider davantage la méthodologie d’élaboration du jaune budgétaire. Ces recommandations pourront amener une rupture de série par rapport à celle examinée par la mission.
 
@@ -297,7 +287,6 @@ Source : Mission.
 [^6]: 6 Les différentes natures juridiques dans Helios sont : artisan, commerçant, agriculteur ; association ; caisse d’allocation familiale ; caisse d’assurance maladie ; caisse complémentaire ; collectivité territoriale ; établissement public, établissement étranger, ambassade ; établissement public national ; État ou organisme d’État ; inconnue ; particulier ; société. Aucune dépense du conseil départemental de l’Essonne n’est typée comme destinée à des associations sur la période 2022-2024. Pour ce cas spécifique, la mission a donc adopté une méthodologie différente, en identifiant les numéros SIREN correspondant à des catégories juridiques identifiées à des associations (au sens du jaune budgétaire « Effort financier de l’État en faveur des associations »).
 
 <!-- p. 16 -->
-<!-- entete-page: Rapport -->
 
 ###### 1. Le secteur associatif, dont le poids économique et social est majeur, rassemble des structures très hétérogènes, en termes de taille, de champ d’activité et de santé financière
 
@@ -330,7 +319,6 @@ Sur le temps long, le secteur associatif se concentre : les associations de plus
 [^13]: 13 Source : Mission, sur la base de données URSSAF. Cette concentration est, entre autres, permise par la possibilité pour une association de racheter les actifs d’une autre association, encadrée par la loi n° 2014-856 du 31 juillet 2014 relative à l’économie sociale et solidaire.
 
 <!-- p. 17 -->
-<!-- entete-page: Rapport -->
 
 Outre leurs effectifs, les associations peuvent compter sur la participation de bénévoles. Leur nombre était évalué à 15 millions en 2018, représentant 580 000 équivalent temps plein (ETP)14. La part du bénévolat dans la population est stable depuis 2013 pour les tranches d’âge allant de 15 à 64 ans, mais est en baisse tendancielle pour les plus de 65 ans15.
 
@@ -357,7 +345,6 @@ Source : INSEE, mission.
 [^18]: 18 Source : INSEE, Enquête associations, 2021.
 
 <!-- p. 18 -->
-<!-- entete-page: Rapport -->
 
 S’ajoutent aux financements publics les ressources issues de la générosité du public, qui sont soutenues par des réductions d’impôt (cf. partie 2.6). Cette générosité représente en moyenne 6 % des ressources des associations.
 
@@ -390,7 +377,6 @@ Les données sur les défaillances d’entreprises illustrent24 même que le tis
 [^24]: 24 Source : Observatoire des données économiques du Conseil national des administrateurs judiciaires et mandataires judiciaires (CNAJMJ).
 
 <!-- p. 19 -->
-<!-- entete-page: Rapport -->
 
 Toutefois, ces mêmes données mettent en avant une fragilisation de nombre d’associations à compter de 2023 : le nombre de procédures collectives concernant des associations est ainsi passé de 97 procédures / trimestre en moyenne en 2022 à 178 en 2023 et 179 en 2024 (+84 %). Á cet égard, le champ sanitaire et social apparaît comme un des secteurs les plus touchés, avec des conséquences d’importance puisqu’il concentre le plus d’emplois (44 % des emplois associatifs menacés en 2024).
 
@@ -407,7 +393,6 @@ Proposition n  1 : Suivre les indicateurs de trésorerie, de masse salariale et 
 [^27]: 27 Cette pratique a déjà été engagée, sur le périmètre des fédérations sportives, par la direction des sports.
 
 <!-- p. 20 -->
-<!-- entete-page: Rapport -->
 
 ###### 2. Les associations ont bénéficié de plus de 53 Md€ de financements publics en 2023, principalement pour mettre en œuvre des politiques publiques
 
@@ -434,7 +419,6 @@ Du point de vue des associations, le financement public et les politiques associ
 [^33]: 33 Cas, par exemple, des épiceries sociales et solidaires.
 
 <!-- p. 21 -->
-<!-- entete-page: Rapport -->
 
 - pour la liberté associative et la vitalité démocratique : les représentants des associations revendiquent la liberté associative émanant à la loi du 1er juillet 1901 relative au contrat d’association et érigée en principe fondamental reconnu par les lois de la République par le Conseil constitutionnel34. Attachées à ce principe, ils demandent de pouvoir bénéficier de financements publics pour mettre en œuvre leur projet associatif. Certains contestent que le financement public soit conditionné à la signature du contrat d’engagement républicain35. Pour leur part, les financeurs publics attendent généralement des associations une cohérence avec les politiques qu’ils déploient et une redevabilité quant à l’utilisation des deniers publics.
 
@@ -456,7 +440,6 @@ Le financement public à des associations peut être justifié par plusieurs rai
 [^36]: 36 Malgré son rôle de « [contribuer] à la coordination des actions interministérielles concernant la jeunesse et la vie associative », tel que défini à l’article 10-2 du décret n° 2014-133 du 17 février 2014 fixant l’organisation de
 
 <!-- p. 22 -->
-<!-- entete-page: Rapport -->
 
 - cogérer des financements avec d’autres parties prenantes. Dans ce cas, l’association financée assure un rôle de concertation et de redistribution, et ne produit pas directement de service public. C’est, par exemple, le cas du fonds de coopération de la jeunesse et de l'éducation populaire (FONJEP) et des opérateurs de compétences (OPCO).
 
@@ -480,7 +463,6 @@ l’administration centrale des ministères de l’éducation nationale, de la j
 [^37]: 37 Cette estimation de la mission est un minorant :
 
 <!-- p. 23 -->
-<!-- entete-page: Rapport -->
 
 Cette somme inclut les financements des OPCO qui sont un cas particulier : créés par la loi n° 2018-771 du 5 septembre 2018 pour la liberté de choisir son avenir professionnel mais dotés d’un statut associatif, ils bénéficient de 10,98 Md€ de financements de l’État et de ses opérateurs en 202338, afin d’accompagner la formation professionnelle.
 
@@ -519,7 +501,6 @@ Les relations financières entre les financeurs publics et les associations sont
 [^44]: 44 Régie par les articles L. 314-1 et suivants du code de l’action sociale et des familles.
 
 <!-- p. 24 -->
-<!-- entete-page: Rapport -->
 
 - la prestation de service45, dès lors que le projet répond à un besoin précis du financeur public.
 
@@ -550,7 +531,6 @@ Les financements de l’État aux associations ont augmenté de 3,16 Md€, soit
 [^50]: 50 Les accords du Ségur de la santé ont été signés le 13 juillet 2020 par le Premier ministre, le ministre en charge des solidarités et de la santé, ainsi que par une majorité d’organisations syndicales représentant d’une part, les professions non médicales et d’autre part, les personnels médicaux de l’hôpital public. Ils ont prévu, notamment, la revalorisation de l’ensemble des métiers non-médicaux dans les établissements de santé et médico-sociaux des secteurs publics ou privés.
 
 <!-- p. 25 -->
-<!-- entete-page: Rapport -->
 
 - l’inclusion (programme 304 - protection des enfants et familles vulnérables, protection juridique des majeurs, aide alimentaire) : +346 M€, s’expliquant par l’inflation, le vieillissement de la population et des décisions de politique publique (stratégie nationale de prévention et de lutte contre la pauvreté, stratégie nationale de prévention et de protection de l’enfance) ;
 
@@ -573,7 +553,6 @@ Les données 2024 de financement des associations n’étaient pas disponibles �
 [^51]: 51 Organisation non gouvernementale.
 
 <!-- p. 26 -->
-<!-- entete-page: Rapport -->
 
 ###### 2.5. Les opérateurs étudiés par la mission ont alloué 12,69 Md€ de financements à des associations, dont 1,96 Md€ en excluant les OPCO
 
@@ -612,7 +591,6 @@ Le coût des dépenses fiscales aux associations s’élevait à 4,30 Md€ en 2
 Celles-ci ont augmenté de 0,97 Md€ entre 2019 et 2023 (+39 %), pour atteindre 3,48 Md€ (cf. graphique 4). La réduction d’impôt sur le mécénat est particulièrement dynamique (+0,51 M€, soit +54 %).
 
 <!-- p. 27 -->
-<!-- entete-page: Rapport -->
 
 Le champ d’application, le taux et le plafond de ces réductions d’impôts ont été rendus plus favorables aux donateurs au cours des dernières années. En particulier, le bénéfice du taux majoré de 75 % de la réduction d’IRPP sur les dons52, initialement réservé à l’aide alimentaire puis aux personnes en difficulté, a été étendu à plusieurs causes depuis 202053. En outre, le plafond de ce taux majoré a été relevé de 546 € en 2019 à 1 000 € en 2020, par la première loi de finances rectificative pour 2020. Ce rehaussement du plafond a été pérennisé par la loi de finances pour 2025.La mission n’a pas pu évaluer quelle part de la dynamique des dépenses fiscales relève de causes endogènes, et quelle part est motivée par ces modifications législatives.
 
@@ -635,7 +613,6 @@ Source : Mission, d’après les voies et moyens (tome 2) annexés au PLF pour 2
 [^54]: 54 Source : France générosités et l’observatoire Philanthropie & Société de la Fondation de France, Panorama national des générosités, décembre 2024, 3ème édition. Cette source souligne qu’une partie des dons et du mécénat n’est pas déclarée : en 2022, le montant des dons dits « non déclarés » des particuliers est estimé à 456 M€ et le montant du mécénat non déclaré est évalué à 1 207 M€.
 
 <!-- p. 28 -->
-<!-- entete-page: Rapport -->
 
 ###### 2.7. Les financements des collectivités territoriales aux associations ont crû légèrement plus rapidement que l’inflation entre 2022 et 2024
 
@@ -656,7 +633,6 @@ et 2024
 Source : Pôle sciences des données de l’IGF sur la base des extractions DGFIP.
 
 <!-- p. 29 -->
-<!-- entete-page: Rapport -->
 
 ###### 3. Les économies documentées par la mission nécessiteront d’effectuer des choix de politiques publiques
 
@@ -675,7 +651,6 @@ La dépendance à l’égard de la générosité du public est moindre (max. 15 
 [^55]: 55 Les ressources issues de la générosité du public représentent 75 % des produits d’exploitation des Restaurants du cœur et 58 % des produits d’exploitation de Médecins du Monde en 2023.
 
 <!-- p. 30 -->
-<!-- entete-page: Rapport -->
 
 Graphique 7 : Vulnérabilité des associations à une modulation du financement public, par
 
@@ -696,7 +671,6 @@ En premier lieu, la mission a réparti l’effort d’économies entre les diff�
 S’agissant de l’effort documenté sur les dépenses budgétaires de l’État et des opérateurs en direction des associations, il apparaît justifié par la forte hausse des dépenses de l’État en faveur des associations de 2019 à 2023 (+ 44 %) ainsi que des dépenses de plusieurs opérateurs (cf. partie 2.5).
 
 <!-- p. 31 -->
-<!-- entete-page: Rapport -->
 
 Le taux d’effort particulièrement élevé documenté sur les dépenses fiscales apparaît justifié par les motifs suivants :
 
@@ -723,7 +697,6 @@ Le scénario 1, qui représente les économies les plus immédiatement accessibl
 [^59]: 59 Prévu à l’article 72 de la Constitution,
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport -->
 
 Ces scénarios doivent être considérés avec précaution tant pour les dépenses budgétaires de l’État et des collectivités territoriales que les dépenses fiscales :
 
@@ -745,22 +718,18 @@ Le tableau 3 ci-dessous récapitule les scénarios d’économies, qui sont dév
 <!-- /tableau -->
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport -->
 
 <!-- p. 32 -->
-<!-- entete-page: Rapport -->
 
 [^60]: 60 Hors hausse de 19 % liée à l’augmentation du nombre de bénéficiaires.
 
 [^61]: 61 Ce dispositif, temporaire, devrait s’éteindre en 2025.
 
 <!-- p. 33 -->
-<!-- entete-page: Rapport -->
 
 Source : Mission.
 
 <!-- p. 34 -->
-<!-- entete-page: Rapport -->
 
 Outre ces économies documentées dans son périmètre, la mission rappelle des mesures d’économies sur les associations identifiées par d’autres missions d’inspection et situées hors de son champ :
 
@@ -791,7 +760,6 @@ Pour le scénario 1, la mission a ainsi retenu des dispositifs dont les crédits
 [^66]: 66 L’IGÉSR a émis un rapport critique sur le déploiement de cette politique publique. Source : Rapport de l’IGÉSR, février 2024, Dispositif « 1 jeune 1 mentor ».
 
 <!-- p. 35 -->
-<!-- entete-page: Rapport -->
 
 - le service national universel (SNU, +29 M€ sur le programme 163)67 ;
 
@@ -825,7 +793,6 @@ Pour le scénario 2, la mission a repris les économies identifiées au scénari
 [^73]: 73 Des rapports de la Cour des comptes de février 2025 relatifs à deux OPCO (OPCO EP et AKTO) soulignent des gains de productivité insuffisants en matière de gestion, un effort nécessaire dans la maîtrise de la masse salariale et des carences dans le respect de la commande publique.
 
 <!-- p. 36 -->
-<!-- entete-page: Rapport -->
 
 Pour le scénario 3, la mission a repris les économies identifiées aux scénarios 1 et 2. Elle y a ajouté des économies à hauteur de 400 M€ sur les dispositifs suivants, également sur la base de leurs évaluations :
 
@@ -857,7 +824,6 @@ Pour le scénario 3, la mission a repris les économies identifiées aux scénar
 [^80]: 80 Faible niveau de concurrence relevé par la Cour des comptes dans son rapport de décembre 2024 relatif aux missions, au financement et au contrôle par l’État des associations intervenant au titre de la politique d’immigration et d’intégration. Par ailleurs, la mission identifie des marges d’efficience sur ce dispositif, qui peut doublonner avec l’aide juridictionnelle (cf. annexe IV.A).
 
 <!-- p. 37 -->
-<!-- entete-page: Rapport -->
 
 - le dispositif de subventionnement aux associations du P182 « Protection judiciaire de la jeunesse » : 8 M€ versés en 202381 ;
 
@@ -888,7 +854,6 @@ S’agissant des deux réductions d’impôts sur les dons des particuliers (IR 
 [^86]: 86 Le FAMI a pour but de renforcer la migration régulière en lien avec les besoins des États membres, de soutenir l’intégration des ressortissants de pays tiers et de contribuer à la lutte contre la migration irrégulière. Le taux de retour de la France est de 8 % sur la période 2021-2023. La partie du fonds gérée par la Commission européenne s’élève à 3 612 M€ sur la période 2021-2027, dont 15 % sont distribués (soit 77 M€ / an) via des appels à projets susceptibles d’être ouverts à des associations. En visant un taux de retour de 15 %, le montant supplémentaire qui pourrait être perçu sur ce fonds serait de 6 M€ / an.
 
 <!-- p. 38 -->
-<!-- entete-page: Rapport -->
 
 En premier lieu, le taux de réduction d’IFI pourrait être réduit à 50 % (contre 75 % aujourd’hui), pour qu’il soit moins avantageux que le taux de la réduction d’impôt de l’IR. Le plafond de dons éligibles pourrait être limité à 20 000 € (contre 50 000 € aujourd’hui). Le rendement attendu de ces deux mesures combinées serait de 48 M€. L’économie serait supportée par les associations bénéficiaires des dons et/ ou par les 20 % des ménages soumis à l’IFI ayant le patrimoine le plus élevé, puisque ceux-ci représentent 50 % des dons défiscalisés au titre de l’IFI. Cette mesure touchant un nombre limité de redevables aisés (33 000 foyers), elle est intégrée au scénario 1.
 
@@ -919,7 +884,6 @@ S’agissant de la réduction d’IS sur le mécénat, la mission préconise de 
 [^90]: 90 Dons de produits périmés par des grandes et moyennes surfaces à des associations d’aide alimentaire, positionnement de salariés en mécénat de compétences dans des associations par les entreprises d’audit ou de conseil quand ils ne sont pas affectés à une mission chez un client, frontière ténue entre parrainage et mécénat.
 
 <!-- p. 39 -->
-<!-- entete-page: Rapport -->
 
 Une telle réforme impacterait toutes les entreprises mécènes, mais les sociétés disposant des chiffres d’affaires les plus importants seraient, en moyenne, les plus affectées par cette réforme. La perte moyenne estimée augmente ainsi rapidement à partir du 9ème décile de la distribution des chiffres d’affaires91. Elle affecterait également les associations concernées, ainsi que des établissements publics bénéficiaires du mécénat (notamment dans le champ culturel)
 
@@ -946,7 +910,6 @@ Si elles sont retenues, une vigilance particulière devra être portée à l’a
 [^93]: 93 Comme la consommation de leur dotation, via sa redistribution, sans respect du critère d’intérêt général au lieu de l’investir, ou la conduite d’actions ne correspondant pas à une finalité d’intérêt général ou à leur objet, certains fonds de dotation ayant pour objectif de contrôler un bien immobilier ou de le détenir hors de leur patrimoine personnel. La Cour des comptes a par ailleurs produit un rapport critique sur les fonds de dotation. Source : Cour des comptes, Le contrôle de la générosité publique au service d’une plus grande transparence, mars 2024.
 
 <!-- p. 40 -->
-<!-- entete-page: Rapport -->
 
 3.3.3. S’agissant des dépenses des collectivités territoriales, la mission a documenté des économies potentielles sur les variations de dépenses non explicables par des facteurs socio-démographiques, ainsi que sur les dépenses qui ne relèvent pas des compétences obligatoires des régions et des départements
 
@@ -971,7 +934,6 @@ Un autre levier d’économies documenté par la mission, et intégré au scéna
 [^97]: 97 La moindre économie proposée pour les départements à ce titre est liée au fait que des économies sont déjà documentées par la mission sur les dépenses des départements qui ne relèvent pas de leur champ de compétences ou qui relèvent de leurs compétences partagées. À l’inverse, la mission ne propose pas de baisse des dépenses du bloc communal à ce titre, du fait de sa clause générale de compétences.
 
 <!-- p. 41 -->
-<!-- entete-page: Rapport -->
 
 ###### 3.4. Afin d’amortir l’impact des économies, de la souplesse doit être donnée aux services déconcentrés pour adapter les choix budgétaires en fonction des besoins de leurs territoires
 
@@ -986,7 +948,6 @@ En outre, et sans obérer le principe de spécialité des crédits votés en loi
 [^98]: 98 Financé par le programme 163 « Jeunesse et vie associative » et alimenté en partie, depuis 2021, par une quote-part des sommes acquises à l’État au titre des comptes bancaires inactifs et des contrats d’assurance-vie en déshérence.
 
 <!-- p. 42 -->
-<!-- entete-page: Rapport -->
 
 ###### 4. Le pilotage du financement des associations par les administrations doit être renforcé
 
@@ -1010,7 +971,6 @@ Plusieurs préconisations, déjà mises en œuvre dans certaines politiques publ
 - au sein de l’administration centrale. Ainsi, le secrétariat général des ministères de la transition écologique dispose d’un bureau des associations, qui agit comme service d’appui pour l’ensemble des directions « métier » ;
 
 <!-- p. 43 -->
-<!-- entete-page: Rapport -->
 
 - entre administrations et opérateurs. Ainsi, la direction de l’eau et de la biodiversité et l’office français de la biodiversité ont délimité leurs périmètres respectifs pour le financement des associations intervenant sur leurs politiques publiques ;
 - entre administration centrale et services déconcentrés, en particulier pour le financement d’associations intervenant à la fois au niveau national et local ;
@@ -1041,7 +1001,6 @@ Pour répondre aux critères susmentionnés, le financement des associations doi
 [^99]: 99 À l’occasion de ses déplacements, la mission a recueilli des avis favorables sur la coordination entre financeurs en matière de politique de la ville, assurée par le préfet de département et ses services. À l’inverse, les conférences des financeurs du sport instituées au niveau régional par l’ANS, font l’objet d’avis mitigés.
 
 <!-- p. 44 -->
-<!-- entete-page: Rapport -->
 
 La mission identifie deux modes qui, pour les financeurs publics ou pour les associations, paraissent particulièrement à risque vis-à-vis de ces objectifs, et sont donc à limiter à des situations particulières :
 
@@ -1062,7 +1021,6 @@ Le mode privilégié de contrôle par les administrations est, sur le plan finan
 [^103]: 103 Cas notamment de la politique de la ville : l’objectif 2023 fixé par l’ANCT était de contrôler 5 % des subventions soit 2 000 contrôles. Seuls 1 200 contrôles ont été menés, avec de fortes variations selon les régions.
 
 <!-- p. 45 -->
-<!-- entete-page: Rapport -->
 
 À l’inverse, la mission n’a rencontré que très peu de cas où l’action des associations était évaluée, et les financements adaptés aux résultats obtenus104. Une évaluation nécessite une structuration de l’ensemble de la chaîne du financement : sélection rigoureuse assortie d’objectifs quantitatifs et qualitatifs partagés avec les associations en associant leurs bénéficiaires, conventionnement dans la durée, fiabilité des remontées de données. Elle requiert également de dégager des ressources et du temps, tant dans l’administration que dans les associations. Cette pratique est quasiment inexistante. Or, seule l’évaluation permet de connaître les résultats de l’action financée vis-à-vis des publics visés et donc sa pertinence, et permet de comparer les actions menées par les différentes associations, et d’identifier les plus à même de produire des résultats. En outre, l’évaluation peut permettre de mesurer les coûts sociaux évités par l’intervention de l’association, notamment dans certains domaines (insertion, prévention-santé, accès au logement).
 
@@ -1087,7 +1045,6 @@ Certaines administrations ont mis en place des conventions pluriannuelles avec d
 [^105]: 105 Cas, par exemple, du financement des scènes nationales par la direction générale de la création artistique, ou des conventions pluriannuelles d’objectifs et de moyens dans le domaine médico-social.
 
 <!-- p. 46 -->
-<!-- entete-page: Rapport -->
 
 Toutefois, afin de ne pas rigidifier la dépense, et de permettre le financement de nouvelles associations, la pluriannualité ne peut pas être généralisée. Le conventionnement pluriannuel des financements doit ainsi être dirigé prioritairement vers les associations répondant à un besoin pérenne de politique publique, ayant déjà démontré l’utilité de leur action. En particulier, les administrations gagneraient à offrir une visibilité pluriannuelle aux associations susceptibles d’optimiser leurs actions et leurs coûts par des investissements dans la durée (immobiliers ou de systèmes d’information, par exemple), en contrepartie d’engagements sur les gains d’efficience attendus.
 
@@ -1096,7 +1053,6 @@ Proposition n° 9 : Développer les conventions pluriannuelles d’objectifs et 
 Compte tenu de l’effort d’économies documenté dans la partie 3, cette recommandation apparaît prioritaire à la mission.
 
 <!-- p. 47 -->
-<!-- entete-page: Rapport -->
 
 ###### 5. Les mesures d’économies et de renforcement du pilotage doivent s’accompagner d’une démarche résolue de simplification des procédures et d’accompagnement amélioré des associations
 
@@ -1123,7 +1079,6 @@ Les opérateurs de l’État disposent pour certains du Compte Asso, d’autres 
 [^107]: 107 À titre d’illustration, l’ANCT est en cours d’adoption d’Osiris, tandis que l’ADEME conserve son système propre.
 
 <!-- p. 48 -->
-<!-- entete-page: Rapport -->
 
 Le « Dites-le nous une fois » serait également utile pour les répertoires et systèmes d’identification des associations. Celles-ci sont en effet souvent immatriculées auprès de plusieurs répertoires, qu’elles doivent tous mettre à jour en cas de modification108.
 
@@ -1150,7 +1105,6 @@ Proposition n° 12 : Pour les associations exerçant des missions récurrentes p
 [^112]: 112 La cession Dailly est la possibilité de céder une créance professionnelle en contrepartie d’un crédit.
 
 <!-- p. 49 -->
-<!-- entete-page: Rapport -->
 
 ###### 5.2. L’accompagnement des associations doit être clarifié et orienté vers le soutien à la diversification de leurs ressources financières et à la valorisation du bénévolat
 
@@ -1185,7 +1139,6 @@ Certaines associations interviennent auprès de publics non solvables113 et dép
 [^118]: 118 Cas, par exemple, de l’Union nationale interfédérale des œuvres et organismes privés non lucratifs sanitaires et sociaux (Uniopss) et du Mouvement associatif.
 
 <!-- p. 50 -->
-<!-- entete-page: Rapport -->
 
 Proposition n° 14 : Évaluer la pertinence du soutien financier de l’État aux actions d’animation et de professionnalisation menées par les têtes de réseau associatives vis-à-vis de leurs adhérents, et leurs éventuels doublons avec les réseaux d’accompagnement financés par l’État [DB, responsables de programme].
 
@@ -1208,7 +1161,6 @@ En complément, d’autres mesures, qui relèvent de la sensibilisation au bén�
 [^119]: 119 Cette loi facilite l’alimentation des comptes engagement citoyen des bénévoles, assouplit les conditions de recours au congé d’engagement associatif, élargit le recours au mécénat de compétences, et crée un nouveau dispositif de soutien aux associations, sous la forme d’une monétisation des jours de repos non pris. Cf. annexe VI.
 
 <!-- p. 51 -->
-<!-- entete-page: Rapport -->
 
 ###### CONCLUSION
 
@@ -1235,7 +1187,6 @@ Les travaux de la mission pourront utilement être complétés par des recherche
 [^120]: 120 Qu’il conviendrait de renommer, compte tenu du fait que la plupart des financements de l’État aux associations sont destinés à mettre en œuvre ses politiques publiques, et non à agir « en faveur de » leur projet associatif.
 
 <!-- p. 52 -->
-<!-- entete-page: Rapport -->
 
 À Paris, le 21 mai 2025
 
@@ -4255,7 +4206,6 @@ Le soutien public aux associations peut être justifié par la théorie économi
 <!-- /tableau -->
 
 <!-- p. 178 -->
-<!-- entete-page: Annexe II -->
 
 1
 
@@ -4272,7 +4222,6 @@ La présente annexe dresse un état des lieux de la littérature économique con
 - les recommandations de la mission relatives à l’élaboration d’une doctrine économique du financement par l’État des associations (IV).
 
 <!-- p. 179 -->
-<!-- entete-page: Annexe II -->
 
 2
 
@@ -4303,7 +4252,6 @@ Dans la présente annexe, les notions d’ « État » et de « pouvoirs publics
 [^3]: 3 Source : Mathilde Renault-Tinacci, Emmanuel Porte, 2024, Le soutien national à la vie associative. Enquête exploratoire sur une action publique émiettée, Institut national de la jeunesse et de l’éducation populaire (INJEP).
 
 <!-- p. 180 -->
-<!-- entete-page: Annexe II -->
 
 3
 
@@ -4330,7 +4278,6 @@ Le soutien de l’État à la vie associative connaît ainsi des évolutions rap
 [^5]: 5 Le FNDVA a été successivement transformé en conseil de développement de la vie associative (CDVA) par décret du 2 juillet 2004, puis en fonds pour le développement de la vie associative (FVDA) en 2011 à la suite d’audits de modernisation de l’État dont la proposition principale visait à déconcentrer le fonds.
 
 <!-- p. 181 -->
-<!-- entete-page: Annexe II -->
 
 4
 
@@ -4353,7 +4300,6 @@ Le ministère chargé de la jeunesse et de la vie associative engage à l’auto
 [^6]: 6 Circulaire n° 6166/SG du 6 mai 2020 sur les mesures d’adaptation des règles de procédure et d’exécution des subventions publiques au sens de l’article 9-1 de la loi n° 2000-321 du 12 avril 2000, attribuées aux associations, pendant la crise sanitaire.
 
 <!-- p. 182 -->
-<!-- entete-page: Annexe II -->
 
 5
 
@@ -4380,7 +4326,6 @@ Cette théorie se concentrerait sur la répartition de la valeur marchande plut�
 [^9]: 9 Source : Anne Le Roy et Emmanuelle Puissant, 2019, Économie politique des associations, Transformations des organisations de l’économie sociale et solidaire, collection « Ouvertures économiques », De Boeck supérieur.
 
 <!-- p. 183 -->
-<!-- entete-page: Annexe II -->
 
 6
 
@@ -4407,7 +4352,6 @@ Mathilde Renault-Tinacci (2021)11 considère nécessaire de passer de l’analys
 10Source : Laurent Gardin, & Jean-Louis Laville.,2017, L’économie solidaire : pratiques, théories et débats, in Économie sociale et solidaire : socioéconomie du troisième secteur (dirigé par Jacques Defourny et Marthe Nyssens), De Boeck Supérieur. 11 Source : INJEP, Les modèles socio-économiques des associations : spécificités et approches plurielles, La Documentation française, 2021 – Chapitre 3 (pages 71-87).
 
 <!-- p. 184 -->
-<!-- entete-page: Annexe II -->
 
 7
 
@@ -4436,7 +4380,6 @@ Dans un contexte d’extension des marchés à des secteurs d’activité qui re
 [^13]: 13 Source : Bernard Enjolras, 1995, Comment expliquer la présence d'organisations à but non lucratif dans une économie de marché ? : l'apport de la théorie économique, Revue française d'économie, volume 10, n° 4, pp. 37-66.
 
 <!-- p. 185 -->
-<!-- entete-page: Annexe II -->
 
 8
 
@@ -4457,7 +4400,6 @@ Dans l’approche en termes de biens publics, Weisbrod (1977)14 considère une �
 [^16]: 16 Les biens quasi-collectifs sont des biens privés qui ne sont pas « internalisés » par le mécanisme des prix et où le marché est mis en échec et qui sont sources d’externalités collectives positives (Jean Gadrey, 2006, L’utilité sociale en question). Par exemple, les services d’accueil de la petite enfance améliorent, grâce à une plus grande disponibilité des parents, le fonctionnement du marché du travail, alors que ce bénéfice peut ne pas être pris en compte directement par les mécanismes du marché ; les services d’aide à domicile contribuent au renforcement de la cohésion sociale, grâce à la réduction de l’isolement des personnes dépendantes, et réduisent les dépenses de Sécurité sociale via leur action préventive. Enfin, le marché ne prend pas en compte des critères d’équité dans l’allocation des biens et services.
 
 <!-- p. 186 -->
-<!-- entete-page: Annexe II -->
 
 9
 
@@ -4482,7 +4424,6 @@ Selon ces théories, le secteur non lucratif se situerait à l’intersection de
 [^21]: 21 Source : Marthe Nyssens, 2008, Les analyses économiques des associations.
 
 <!-- p. 187 -->
-<!-- entete-page: Annexe II -->
 
 10
 
@@ -4515,7 +4456,6 @@ La puissance publique finance des associations en ce qu’elles permettent de g�
 24Source : Bernard Enjolras, 1995, Comment expliquer la présence d’organisations à but non lucratif dans une économie de marché ? L’apport de la théorie économique, Revue française d’économie.
 
 <!-- p. 188 -->
-<!-- entete-page: Annexe II -->
 
 11
 
@@ -4552,7 +4492,6 @@ La puissance publique peut également réguler et financer des associations pour
 25Source : Lester M. Salamon, 1987, Of Market Failure, Voluntary Failure, and Third Party Government : Toward a Theory of Government-Nonprofit Relations in The Modern Welfare State, Journal of Voluntary Research, Vol.16.
 
 <!-- p. 189 -->
-<!-- entete-page: Annexe II -->
 
 12
 
@@ -4591,7 +4530,6 @@ Pour les associations, le passage au régime de la commande publique a des cons�
 [^27]: 27 Source : Pour un partenariat renouvelé entre l’État et les associations, rapport remis par Jean-Louis Langlais, inspecteur général de l’administration honoraire à Madame la Ministère de la santé, de la jeunesse, des sports et de la vie associative en juin 2008.
 
 <!-- p. 190 -->
-<!-- entete-page: Annexe II -->
 
 13
 
@@ -4618,7 +4556,6 @@ Concernant les modes de financements actuels aux associations, la littérature p
 [^28]: 28 Terme forgé par George Stigler, 1971, The theory of economic regulation.
 
 <!-- p. 191 -->
-<!-- entete-page: Annexe II -->
 
 14
 
@@ -4649,7 +4586,6 @@ Les acteurs de la finance à impact s’appuient aujourd’hui sur plusieurs ré
 [^33]: 33 Informations transmises par la mission par la direction générale du Trésor.
 
 <!-- p. 192 -->
-<!-- entete-page: Annexe II -->
 
 15
 
@@ -4676,7 +4612,6 @@ Le contrôle des associations peut prendre de multiples formes, en fonction des 
 [^37]: 37 Source : Jensen et Meckling, 1976, Theory of the firm : Managerial behavior, agency costs and ownership structure, Journal of Financial Economics, vol. 3, n° 4, p. 308.
 
 <!-- p. 193 -->
-<!-- entete-page: Annexe II -->
 
 16
 
@@ -4693,7 +4628,6 @@ Le contrôle des associations peut prendre de multiples formes, en fonction des 
 À partir de l’analyse de la littérature économique existante concernant le soutien public aux acteurs à but non lucratif, la mission a dégagé une doctrine économique de soutien de l’État aux associations qui s’articule autour de quatre types de soutien financier, à appliquer selon le type d’association financée et les objectifs visés par la politique publique (cf. tableau 3).
 
 <!-- p. 194 -->
-<!-- entete-page: Annexe II -->
 
 17
 
@@ -4747,7 +4681,6 @@ des dépenses improductives
 - 17 -
 
 <!-- p. 195 -->
-<!-- entete-page: Annexe II -->
 
 <!-- tableau id=p195-t086 pages=195 -->
 - **Titre** : 18
@@ -4778,7 +4711,6 @@ de du le
 - 18 -
 
 <!-- p. 196 -->
-<!-- entete-page: Annexe II -->
 
 <!-- tableau id=p196-t072 pages=196 -->
 - **Titre** : 19
@@ -9945,7 +9877,6 @@ Les corrélations entre les autres programmes sont majoritairement proches de z�
 #### action sociale)
 
 <!-- p. 389 -->
-<!-- entete-page: Annexe IV.A -->
 
 1
 
@@ -9964,7 +9895,6 @@ La mission a relevé une méconnaissance par les ministères des cofinancements 
 La mission constate que les contrôles et l’évaluation sont peu développés et qu’ils n’entrainent que peu de conséquence en termes de modulation des financements aux associations. À ce titre, la mission recommande de renforcer les contrôles et de favoriser les évaluations et un conventionnement pluriannuel entre les administrations et les associations, cadre d’une définition partagée d’objectifs et de modalités de leur suivi.
 
 <!-- p. 391 -->
-<!-- entete-page: Annexe IV.A -->
 
 ###### SOMMAIRE
 
@@ -9991,7 +9921,6 @@ La mission constate que les contrôles et l’évaluation sont peu développés 
 <!-- /sommaire -->
 
 <!-- p. 392 -->
-<!-- entete-page: Annexe IV.A -->
 
 <!-- tableau id=p392-t074 pages=392 -->
 - **Titre** : 3
@@ -10014,7 +9943,6 @@ La mission constate que les contrôles et l’évaluation sont peu développés 
 <!-- /tableau -->
 
 <!-- p. 393 -->
-<!-- entete-page: Annexe IV.A -->
 
 <!-- tableau id=p393-t074 pages=393 -->
 - **Titre** : 4
@@ -20233,7 +20161,6 @@ compétences partagées – 186 M€
 <!-- /sommaire -->
 
 <!-- p. 735 -->
-<!-- entete-page: Annexe VIII -->
 
 1
 
@@ -20288,7 +20215,6 @@ compétences partagées – 186 M€
 - M. Philippe Vrignaud, chef du pôle relation usagers agents
 
 <!-- p. 736 -->
-<!-- entete-page: Annexe VIII -->
 
 2
 
@@ -20339,7 +20265,6 @@ compétences partagées – 186 M€
 - Mme Marie Léon, adjointe à la directrice
 
 <!-- p. 737 -->
-<!-- entete-page: Annexe VIII -->
 
 3
 
@@ -20394,7 +20319,6 @@ compétences partagées – 186 M€
 - M. Christophe Buzzi, auditeur interne
 
 <!-- p. 738 -->
-<!-- entete-page: Annexe VIII -->
 
 4
 
@@ -20457,7 +20381,6 @@ compétences partagées – 186 M€
 - Mme Anne Perrot, inspectrice générale des finances
 
 <!-- p. 739 -->
-<!-- entete-page: Annexe VIII -->
 
 5
 
@@ -20520,7 +20443,6 @@ compétences partagées – 186 M€
 - Mme Valentine Gervasoni, adjointe à la cheffe du bureau de synthèse et de coordination (A)
 
 <!-- p. 740 -->
-<!-- entete-page: Annexe VIII -->
 
 6
 
@@ -20583,7 +20505,6 @@ compétences partagées – 186 M€
 - Mme Sylvie Dumartin, chargée de l’économie sociale et solidaire
 
 <!-- p. 741 -->
-<!-- entete-page: Annexe VIII -->
 
 7
 
@@ -20642,7 +20563,6 @@ compétences partagées – 186 M€
 - Mme Elvire Benoit, cheffe de projet en charge des associations à la sous-direction du pilotage et de la transformation de l’hébergement
 
 <!-- p. 742 -->
-<!-- entete-page: Annexe VIII -->
 
 8
 
@@ -20693,7 +20613,6 @@ compétences partagées – 186 M€
 - M. Axel Vandamme, sous-directeur de la politique sociale
 
 <!-- p. 743 -->
-<!-- entete-page: Annexe VIII -->
 
 9
 
@@ -20746,7 +20665,6 @@ compétences partagées – 186 M€
 - M. Karel Cloarec, coach
 
 <!-- p. 744 -->
-<!-- entete-page: Annexe VIII -->
 
 10
 
@@ -20803,7 +20721,6 @@ compétences partagées – 186 M€
 - Mme Chrystèle Marionneau, directrice régionale adjointe
 
 <!-- p. 745 -->
-<!-- entete-page: Annexe VIII -->
 
 11
 
@@ -20862,7 +20779,6 @@ compétences partagées – 186 M€
 - Mme Soumicha Halaili, adjointe au responsable du service asile et intégration
 
 <!-- p. 746 -->
-<!-- entete-page: Annexe VIII -->
 
 12
 
@@ -20921,7 +20837,6 @@ compétences partagées – 186 M€
 - Mme Clémence Legrand, chargée de mission
 
 <!-- p. 747 -->
-<!-- entete-page: Annexe VIII -->
 
 13
 
@@ -20976,7 +20891,6 @@ compétences partagées – 186 M€
 - Mme Esther Karsenty, directrice de la performance
 
 <!-- p. 748 -->
-<!-- entete-page: Annexe VIII -->
 
 14
 
@@ -21037,7 +20951,6 @@ compétences partagées – 186 M€
 - M. Gwénaël Guyonvarch, directeur exécutif adjoint des territoires
 
 <!-- p. 749 -->
-<!-- entete-page: Annexe VIII -->
 
 15
 
@@ -21090,7 +21003,6 @@ compétences partagées – 186 M€
 - Mme Patricia Chantin, directrice adjointe de cabinet
 
 <!-- p. 750 -->
-<!-- entete-page: Annexe VIII -->
 
 16
 
@@ -21147,7 +21059,6 @@ compétences partagées – 186 M€
 - Mme Alice Brassens, directrice générale adjointe en charge des métiers, de l’activité et des territoires
 
 <!-- p. 751 -->
-<!-- entete-page: Annexe VIII -->
 
 17
 
@@ -21210,7 +21121,6 @@ compétences partagées – 186 M€
 - Mme Pauline Raufaste, responsable des affaires publiques
 
 <!-- p. 752 -->
-<!-- entete-page: Annexe VIII -->
 
 18
 
@@ -21271,7 +21181,6 @@ compétences partagées – 186 M€
 - M. Didier Jacquemain, président
 
 <!-- p. 753 -->
-<!-- entete-page: Annexe VIII -->
 
 19
 
@@ -21332,7 +21241,6 @@ compétences partagées – 186 M€
 - Mme Chantal Mir, directrice générale de SOS Solidarités
 
 <!-- p. 754 -->
-<!-- entete-page: Annexe VIII -->
 
 20
 
@@ -21375,7 +21283,6 @@ compétences partagées – 186 M€
 #### Lettre de mission
 
 <!-- p. 757 -->
-<!-- entete-page: PREMIER Annexe IX -->
 
 # ... MINISTRE
 
@@ -21402,7 +21309,6 @@ Les associations occupent une place essentielle dans la vie collective de la Nat
 [^1]: 1 Source: INJEP les chiffres clés de la vie associative 2023
 
 <!-- p. 758 -->
-<!-- entete-page: Annexe IX -->
 
 Dans ce contexte, l'effort financier de l'État en faveur des associations est divers et majeur: les versem'ents aux associations représentaient 11,7 milliards d'euros en 2022, répartis entre subventions (dont celles versées au titre de l'action sociale en faveur des agents de l'État) et d'autres crédits, notamment de prestations de services, auxquels s'ajoutent 4,7 milliards d'euros de dépenses fiscale_s2• S'y ajoutent également les dépenses des collectivités territoriales à destination des associations, qui représentent une assiette d'environ 10 milliards d'euros en 2023.
 
@@ -21427,7 +21333,6 @@ Les éventuels doublons de financements constatés, d'une part, entre les dispos
 [^2]: 2 Prévision 2025. Source : Annexe au projet de loi de finances pour 2025 « Effort financier de l'État en faveur des associations» (informations extraites de l'annexe« Evaluation des voies et moyens» (tome 2).
 
 <!-- p. 759 -->
-<!-- entete-page: Annexe IX -->
 
 La mission s'inscrira dans un objectif clàir d'identification d'économies réalisables sur le périmètre étudié, sur la base d'un scénario central et de scénarios alternatifs, permettant de baisser substantiellement la dépense publique. Un scénario central de 2 milliards d'euros d'économies (correspondant à 10% des montants de
 

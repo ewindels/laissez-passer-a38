@@ -83,7 +83,6 @@ Les dépenses du CAS, estimées à 9,86 Md€ en loi de finances initiale (contr
 [^1]: 1 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances.
 
 <!-- p. 6 -->
-<!-- entete-page: 6 COUR DES COMPTES -->
 
 Aucune ouverture de crédits supplémentaires n’est intervenue au cours de l’année. Le financement budgétaire du CAS a été exécuté à 79 %, les reports du programme 367 n’ayant finalement pas été versés compte tenu d’une mobilisation plus forte du solde comptable. Néanmoins, la part des recettes budgétaires dans le financement du CAS augmente fortement, passant de 66 % en 2023 à 95 % en 2024, et ce malgré le versement non prévu de 71 M€ de recettes non budgétaires, à la suite du remboursement anticipé de titres par Air France-KLM. Les recettes non budgétaires du CAS se sont limitées à 394 M€ et ne couvrent donc qu’une part minime de ses ressources.
 
@@ -122,7 +121,6 @@ La Cour a déjà signalé, lors des précédentes notes d’exécution budgétai
 [^4]: 4 4,42 Md€ inscrits en LFI pour 2025 et prévus pour 2025, 2026 et 2027 au titre du programme 731.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 COUR DES COMPTES -->
 
 Face aux limites persistantes du fonctionnement actuel du CAS, sa remise à plat apparaît indispensable. L’exécution du CAS PFE en 2024, année marquant les vingt ans de la création de l’APE, ne témoigne pas d’une normalisation du financement, de l’utilisation et du fonctionnement du compte. La Cour avait déjà formulé ces constats dans son rapport de juillet 2024 sur les exercices 2018 à 2022 de l’agence des participations de l’État et évoqué plusieurs scénarios d’évolution du compte.
 
@@ -155,7 +153,6 @@ S’agissant des recettes (détaillées dans le chapitre I), les versements du b
 [^5]: 5 Loi organique n° 2001-692 du 1er août 2001 relative aux lois de finances. 6 Les conditions d’utilisation du compte, en recettes comme en dépenses, sont définies à l’article 48 de la loi de finances pour 2006.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 COUR DES COMPTES -->
 
 S’agissant des dépenses (détaillées dans le chapitre II), l’exécution est légèrement inférieure aux crédits ouverts : le CAS bénéficiait en 2024 d’une autorisation de dépenses de 9,86 Md€ dont 9,50 Md€ ont effectivement été consommés, soit une sous-exécution de - 0,36 Md€ (3,6 % des crédits ouverts). Cette sous-exécution découle de la non-réalisation d’une partie des opérations confidentielles prévues en LFI et de la sous-exécution des dépenses en faveur de fonds sectoriels divers, en particulier le Fonds de Fonds France Relance Etat-régions (FFRER). Après des exercices 2022 et 2023 marqués par la nationalisation d’EDF, les dépenses du périmètre APE sont en net recul en 2024 et ont notamment porté sur le soutien à des entreprises en difficulté du portefeuille APE. L’activité sur le périmètre hors APE se maintient à un niveau élevé (6,45 Md€) via le mécanisme de budgétisation de l’amortissement de la dette covid. Ce montage, dont la Cour a demandé à plusieurs reprises l’extinction, a été supprimé par la LFI pour 2025.
 
@@ -214,7 +211,6 @@ Source : données APE. Solde au 31 décembre pour chaque année
 [^2]: 2 000
 
 <!-- p. 14 -->
-<!-- entete-page: 14 COUR DES COMPTES -->
 
 <!-- tableau id=p014-t138 pages=14 -->
 - **Titre** : Tableau n° 1 :  évolution du solde comptable en 2024 (M€)
@@ -247,7 +243,6 @@ Le poids des principales participations du périmètre APE fin 2023 est rappelé
 [^7]: 7 Contre 85 à fin 2023. Selon le rapport d’activité 2023-2024 de l’APE, le périmètre couvrait 85 entités au 1er juillet 2024. Une sortie de capital et deux entrées sont ensuite intervenues au second semestre 2024.
 
 <!-- p. 16 -->
-<!-- entete-page: 16 COUR DES COMPTES -->
 
 ###### Schéma n° 2 : principales participations de l’APE au 31 décembre 2023
 
@@ -332,7 +327,6 @@ Aux opérations décrites correspondent des financements qui peuvent prendre div
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 COUR DES COMPTES -->
 
 Source : programme annuel de performance pour 2024 (colonne « prévision »), APE (colonne « exécution »)
 
@@ -400,7 +394,6 @@ Cette sous-exécution de 2,00 Md€ des recettes budgétaires s’explique princ
 [^10]: 10 Le report du solde comptable d’un CAS est de droit, sauf disposition contraire d’une loi de finances. En application de l’article 37 de la LOLF, la loi relative aux résultats de la gestion arrête les montants des soldes non reportés. Dans l’attente de la promulgation de cette loi, un report anticipé est effectué dès l’ouverture de l’exercice par décision de la direction du budget matérialisée dans Chorus. L’absence de loi de règlement voté n’a pas fait obstacle à ce que les crédits soient finalement dûment reportés.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 COUR DES COMPTES -->
 
 La reconduite du programme 367 : une réserve non affectée de crédits budgétaires
 
@@ -464,7 +457,6 @@ Cependant, la loi de fin de gestion a annulé 161 M€ de crédits sur le progra
 [^13]: 13 Arrêté du 10 mars 2025 portant report de crédits
 
 <!-- p. 22 -->
-<!-- entete-page: 22 COUR DES COMPTES -->
 
 ###### Graphique n° 5 : prévision et exécution des crédits du programme 367 sur l’année 2024 (M€)
 
@@ -509,7 +501,6 @@ Alors que les années précédentes, les dépenses en faveur des banques multila
 Par ailleurs, le CAS a été abondé à hauteur de 6 M€ par le programme 134 pour le financement du fonds « Quartiers », lancé dans un cadre plus large afin de faciliter l’investissement dans l’entreprenariat des quartiers prioritaires de la politique de la ville. En exécution, compte tenu du versement tardif de cette recette, intervenu le 30 décembre, la dépense correspondante n’a finalement pas été réalisée en 2024, mais devrait l’être en 2025, selon la DG Trésor.
 
 <!-- p. 24 -->
-<!-- entete-page: 24 COUR DES COMPTES -->
 
 La multiplicité des sources de versement du budget général constitue un facteur de complexité et d’illisibilité en gestion : s’il y a parfois concomitance entre l’exécution sur le programme du budget général et sur le CAS, dans d’autres cas des versements du budget général demeurent dans le solde comptable, alors même que l’engagement de la dépense est quasi-certain (dans le cas par exemple d’un conventionnement de l’État avec le gestionnaire d’un fonds, notamment Bpifrance14). L’APE, unique responsable de programme, devrait identifier au sein du solde les sommes libres d’emploi ou non.
 
@@ -550,7 +541,6 @@ Si la prévision est meilleure en 2024 qu’en 2021 et 2022, elle n’a pas pour
 [^15]: 15 Avis du 4 septembre 2023 relatif à la cession par l’Agrasc de sa participation dans la SARL Croissance Foot. 16 Rapport relatif à la mise en œuvre et au suivi des investissements d'avenir – annexe au PLF 2025.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 COUR DES COMPTES -->
 
 Cette situation est d’autant plus problématique que les fonds ayant transité ou destinés à transiter par le CAS représentaient plus de 15 Md€17 en 2024 depuis la mise en œuvre des PIA et que l’exécutif n’a pas clarifié sa doctrine d’utilisation des retours financiers. Ainsi, les nouvelles conventions signées en 2023 et en 2024 prévoient le versement des retours au budget général18.
 
@@ -645,7 +635,6 @@ Les dispositifs des PIA et France 2030 sont financés par cinq programmes20, don
 [^20]: 20 Les programmes 421, 422, 423, 424 et 425, issus de la mission Investir pour la France de 2030.
 
 <!-- p. 30 -->
-<!-- entete-page: 30 COUR DES COMPTES -->
 
 <!-- tableau id=p030-t148 pages=30 -->
 - **Titre** : Tableau n° 4 :  dépenses prévisionnelles et exécution des fonds relevant des PIA et France 2030 (en M€)
@@ -723,7 +712,6 @@ Le solde de crédits et de recettes affectés à ces opérations s’élève à 
 [^22]: 22 Le FAA2, lancé en novembre 2020 dans le contexte de la crise sanitaire, prend la suite du FAA opéré depuis 2009 par Bpifrance et qui avait été mis en place en réponse à la crise de 2008. 23 Une souscription complémentaire au Fonds France Nucléaire de 50 M€ pourrait être réalisée à l’avenir.
 
 <!-- p. 32 -->
-<!-- entete-page: 32 COUR DES COMPTES -->
 
 À l’instar des recettes issues des fonds PIA gérés par des opérateurs, les dépenses à destination de véhicules financiers peuvent connaitre des écarts en gestion, qui restent modérés à l’échelle du CAS PFE. En revanche, le CAS étant géré en AE=CP, les crédits des programmes budgétaires concernés peuvent être soit envoyés sur le CAS PFE au moment de la souscription des fonds, et y rester à travers le solde comptable pour être dépensés au fur et à mesure des appels de fonds, soit faire l’objet d’abondement au CAS PFE uniquement lors des appels de fonds alors même que l’engagement juridique de souscription par l’État justifierait que les montants soient déjà versés au CAS. Cette solution, qui se substitue à une gestion plus proche des engagements réels nécessite un suivi fin du solde du CAS.
 
@@ -771,14 +759,12 @@ Unique véhicule financier des opérations patrimoniales, le CAS PFE retrace ég
 <!-- /tableau -->
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 <!-- p. 33 -->
 
 [^27]: 27 L’engagement, matérialisé par une décision du comité d’investissement du FFRER, concerne un projet d’un fonds bénéficiaire donné, porté par une société de gestion professionnelle. La souscription intervient dans un deuxième temps, dans la limite du montant de l’engagement et aux côtés des autres souscripteurs du fonds concerné (régions et partenaires privés). Enfin, les appels de fonds sont réalisés, dans la limite du montant souscrit et au rythme des besoins, pour réaliser des investissements dans les entreprises bénéficiaires.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 COUR DES COMPTES -->
 
 Source : APE, traitement Cour des comptes
 
@@ -827,7 +813,6 @@ Soutenues depuis 2020 par les opérations liées à la crise sanitaire puis la n
 Ce fort recul ne s’est pas accompagné d’une amélioration de la capacité de prévision et de l’information budgétaires. En 2024 comme en 2023 les opérations confidentielles représentent la quasi-totalité des sollicitations de dépenses de la part de l’APE. Au sein du projet annuel de performance annexé au PLF pour 2024, la justification au premier euro faisait état de
 
 <!-- p. 36 -->
-<!-- entete-page: 36 COUR DES COMPTES -->
 
 1,83 Md€ d’opérations confidentielles sur les 1,88 Md€ de dépenses envisagées. Sur le seul périmètre de l’APE, ce sont ainsi 97,4 % d’opérations dites confidentielles qui composaient la prévision de dépenses du CAS.
 
@@ -873,7 +858,6 @@ Dans le secteur du nucléaire, Orano a bénéficié de soutiens financiers via l
 [^30]: 30 APE, « Missions et doctrine », rapport d’activité 2020 – 2021, p.12. 31 Arrêté du 19 juin 2024 décidant la souscription par l'État à l'augmentation de capital de la société John Cockerill Defense. 32 Arrêté du 24 octobre 2024 décidant la souscription par l'État à l'augmentation de capital de la société anonyme Bull. 33 Communiqué de presse du 1er novembre 2024 du ministère de l’économie, des finances et de l’industrie. 34 Arrêté du 27 décembre 2024 fixant le prix d'acquisition par l'État d'une participation au capital de la société par actions simplifiée Nokia Submarine Networks. 35 De 534 M€ en 2018 à 1 138 M€ en 2023 selon les comptes sociaux d’ASN.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 COUR DES COMPTES -->
 
 Des compléments de prix sur les achats de titres Orano ont également été versés en 2024. L’État a acquis depuis 2020 des titres Orano SA auprès d’Areva SA, de Natixis ainsi que de la Caisse des dépôts et consignations pour un total de 2,4 Md€ : comme indiqué dans les précédentes notes d’exécution budgétaire, ces opérations ne répondaient pas à un besoin spécifique de la société Orano SA, mais constituaient un moyen pour l’État de fournir un financement à la société Areva SA alors que les prêteurs d’Areva ne souhaitaient plus financer les engagements contentieux avec EDF et la société d’énergie finlandaise TVO. Toutefois, ces 2,4 Md€ étaient accompagnés de différents compléments de prix qui n’avaient jamais été versés ni apurés. Annoncés dans le PLF pour 2023 pour 126 M€, ces versements ne s’étaient pas matérialisés. 33 M€ ont finalement été versés en 2024 sans avoir été annoncés dans le PLF, alors que 91,6 M€ de ces compléments de prix avaient une date limite de versement au 30 septembre 2024. Des travaux d’évaluation définitive des montants exigibles sont en cours, selon l’APE, et il convient de clarifier dans la documentation budgétaire les engagements restants pour le CAS.
 
@@ -904,7 +888,6 @@ A l’issue de ce nouvel exercice, les opérations réalisées peuvent globaleme
 [^38]: 38 Émissions subordonnées dont la durée est indéfinie car elles sont remboursées à la discrétion de l’emprunteur. 39 0€ en 2023 mais 220 M€ en 2022 selon le RAP du programme 878. 40 Vingt ans de soutien financier de l’État à la filière du nickel en Nouvelle-Calédonie, référé, janvier 2020, p.2
 
 <!-- p. 40 -->
-<!-- entete-page: 40 COUR DES COMPTES -->
 
 ### II - Le programme 732 : le singulier transit par le CAS de l’amortissement de la dette covid
 
@@ -949,7 +932,6 @@ L’année 2025 devrait toutefois marquer la fin de ce mécanisme singulier, don
 [^42]: 42 Décret n° 2024-1055 du 22 novembre 2024 portant virement de crédits 43 Arrêté du 7 mars 2025 portant report de crédits 44 Les titres émis par l’AFT n’ont pas différencié les besoins covid ou habituels du budget de l’État. 45 Cour des comptes, L’Agence des participations de l’État – Exercices 2018 à 2022, observations définitives, juillet 2024 46 Compte rendu de la séance du 16 janvier 2025 du Sénat.
 
 <!-- p. 42 -->
-<!-- entete-page: 42 COUR DES COMPTES -->
 
 <!-- tableau id=p042-t069 pages=42 -->
 |  |
@@ -986,7 +968,6 @@ La programmation par actions des opérations liées aux PIA et à France 2030 es
 [^47]: 47 L’action 2 du programme 731, qui couvrait le désendettement, a été supprimée avec la création du programme 732 dédié à ces opérations.
 
 <!-- p. 44 -->
-<!-- entete-page: 44 COUR DES COMPTES -->
 
 Si la définition des actions a une valeur indicative et relève des choix du responsable de programme, la nomenclature du programme 731 entrave la lisibilité du compte et la bonne information du Parlement, déjà limitées par la nature des opérations du CAS.
 
@@ -1027,7 +1008,6 @@ Toutefois, dans son rapport annuel, l’APE recense la proportion de femmes au s
 [^49]: 49 Dans le cadre de comptes combinés, les entités contrôlées du périmètre sont intégrées globalement à 100 %, ligne à ligne, dans le compte de résultat et dans le bilan combinés, quel que soit le niveau effectif de la participation 50 Selon le PAP annexé au projet de loi de finances pour 2024.
 
 <!-- p. 46 -->
-<!-- entete-page: 46 COUR DES COMPTES -->
 
 Par ailleurs, l’APE publie depuis 2023 un indicateur intitulé « Niveau d’actionnariat salarié dans les entreprises cotées du portefeuille APE » qui ne fait toutefois pas l’objet d’un suivi au sein des programmes et rapports annuels de performance.
 
@@ -1134,7 +1114,6 @@ De surcroît, le CAS PFE est un véhicule budgétaire qui ne permet pas de retra
 [^1]: 1 635
 
 <!-- p. 48 -->
-<!-- entete-page: 48 COUR DES COMPTES -->
 
 #### B - Une révision d’ensemble à engager
 
@@ -1175,7 +1154,6 @@ La Cour formule la recommandation suivante :
 ## Annexes
 
 <!-- p. 52 -->
-<!-- entete-page: 52 COUR DES COMPTES -->
 
 ##### Annexe n° 1 : liste des publications récentes de la Cour des comptes en lien avec les politiques publiques concernées par la NEB
 
@@ -1213,7 +1191,6 @@ ANNEXES
 <!-- /tableau -->
 
 <!-- p. 54 -->
-<!-- entete-page: 54 COUR DES COMPTES -->
 
 <!-- tableau id=p054-t114 pages=54 -->
 |  | fonction de l’objet des dépenses et non selon le type de financement (DB, APE). | objet - générique- de la dépense (augmentation de capital, avances ou prêts d’actionnaire, achats de titres, de parts ou de droits des sociétés, commissions bancaires). En outre, selon elle, définir plus précisément l’objet de la dépense en fonction de l’identité de la société par exemple ne permettrait pas d’avoir une nomenclature exhaustive (de nouvelles opérations pouvant être décidées en cours d’année ou au contraire abandonnées) valable annuellement et pouvant être reportée sur chaque gestion. | en l’état, estimant que ces travaux doivent dans la réflexion plus large qu’elle appelle à mener, à la suite du rapport de juillet 2024, sur la refonte de l’outil budgétaire de l’APE. |  |

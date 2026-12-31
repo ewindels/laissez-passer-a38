@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2015
 
@@ -81,7 +80,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Aides à l’acquisition de véhicules propres
 
@@ -102,7 +100,6 @@ Le compte retrace :
 - En dépenses : des contributions au financement de l’attribution d’aides à l’acquisition de véhicules propres ou au retrait de véhicules polluants.
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Aides à l’acquisition de véhicules propres Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2015 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -122,7 +119,6 @@ Le compte retrace :
 (+ : excédent ;   - : charge)
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2015 ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES Mission Aides à l’acquisition de véhicules propres 9 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -137,7 +133,6 @@ Le compte retrace :
 Le barème de malus en vigueur en 2014 est maintenu en 2015. Les prévisions de recettes pour 2015 sont inférieures d’environ 10 % aux prévisions de recettes pour 2014 en raison notamment des évolutions techniques des constructeurs mais également des modifications des comportements des consommateurs, orientés vers l’achat de véhicules de plus en plus sobres. Au total,  242,15 M€ issus de la taxe additionnelle à la taxe sur les certificats d’immatriculation des véhicules devraient être collectés sur l’ensemble de l’année 2015.
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Aides à l’acquisition de véhicules propres Mission RÉCAPITULATION DES CRÉDITS PLF 2015 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -153,7 +148,6 @@ Le barème de malus en vigueur en 2014 est maintenu en 2015. Les prévisions de 
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2015 RÉCAPITULATION DES CRÉDITS Mission Aides à l’acquisition de véhicules propres 11 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -167,7 +161,6 @@ Le barème de malus en vigueur en 2014 est maintenu en 2015. Les prévisions de 
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 791 -->
 
 # Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres
 
@@ -185,7 +178,6 @@ Le barème de malus en vigueur en 2014 est maintenu en 2015. Les prévisions de 
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -202,7 +194,6 @@ Le mécanisme incitatif du bonus-malus, décidé dans le cadre du Grenelle de l'
 ### INDICATEUR 1.1 Emissions moyennes de CO2 des véhicules neufs
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 791 15 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -237,7 +228,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -262,7 +252,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 791 17 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -285,7 +274,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p018-t237 pages=18 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -298,7 +286,6 @@ Les adaptations continuelles du dispositif de bonus-malus automobile au marché 
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 19 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -324,7 +311,6 @@ La politique du Gouvernement en faveur de la transition écologique repose sur u
 <!-- /tableau -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres Programme n° 791 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p020-t170 pages=20 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -357,7 +343,6 @@ La politique du Gouvernement en faveur de la transition écologique repose sur u
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides à l’acquisition de véhicules propres JUSTIFICATION AU PREMIER EURO Programme n° 791 21 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -389,7 +374,6 @@ La prévision de dépenses s’appuie par ailleurs sur les hypothèses de ventes
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 792 -->
 
 # Contribution au financement de l’attribution d’aides au retrait de véhicules polluants
 
@@ -407,7 +391,6 @@ La prévision de dépenses s’appuie par ailleurs sur les hypothèses de ventes
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PROJET ANNUEL DE PERFORMANCES PLF 2015 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -424,7 +407,6 @@ De façon complémentaire aux aides définies dans le programme 791, le disposit
 ### INDICATEUR 1.1 Nombre de véhicules bénéficiaires d’aides au retrait de véhicules polluants
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants OBJECTIFS ET INDICATEURS DE PERFORMANCE Programme n° 792 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -451,7 +433,6 @@ Source des données : Agence de services et de paiement (ASP) et MEDDE/DGEC/SD6.
 Mode de calcul : Somme des véhicules ayant bénéficié d’aides au retrait de véhicules polluants.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -476,7 +457,6 @@ Mode de calcul : Somme des véhicules ayant bénéficié d’aides au retrait de
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 792 27 -->
 
 ### 2014 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -499,7 +479,6 @@ Mode de calcul : Somme des véhicules ayant bénéficié d’aides au retrait de
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2015 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -512,7 +491,6 @@ Mode de calcul : Somme des véhicules ayant bénéficié d’aides au retrait de
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -538,7 +516,6 @@ Afin d’améliorer l’efficacité énergétique du transport routier de person
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants Programme n° 792 JUSTIFICATION AU PREMIER EURO PLF 2015 -->
 
 <!-- tableau id=p030-t170 pages=30 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
@@ -571,7 +548,6 @@ Afin d’améliorer l’efficacité énergétique du transport routier de person
 <!-- /tableau -->
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2015 Contribution au financement de l’attribution d’aides au retrait de véhicules polluants JUSTIFICATION AU PREMIER EURO Programme n° 792 31 -->
 
 ### JUSTIFICATION PAR ACTION
 

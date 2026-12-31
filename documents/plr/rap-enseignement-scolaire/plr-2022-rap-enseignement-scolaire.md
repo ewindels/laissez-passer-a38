@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2022
 
@@ -234,7 +233,6 @@ L’ensemble des documents budgétaires ainsi qu’une synthèse chiffrée sont 
 # MISSION : Enseignement scolaire
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ## Bilan de la programmation pluriannuelle
 
@@ -263,7 +261,6 @@ Dans la continuité du nouveau programme d’enseignement à l’école maternel
 Le taux d’accès au DNB baisse de 0,7 points entre les sessions de 2021 et 2022. Ce taux est néanmoins stabilisé et conforme à la réalisation 2019 de 85,2 %, avant la crise sanitaire considérée comme valeur de référence.
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 11 -->
 
 À la rentrée 2022, de nouvelles organisations notamment pédagogiques pour réfléchir à d’autres modèles d’apprentissage sont expérimentées en classe de 6e, au service de la réussite des élèves et de l’élévation de leur niveau.
 
@@ -292,7 +289,6 @@ L’accompagnement personnalisé et le dispositif Devoirs faits, répondent à l
 Consolider une École pleinement inclusive. Priorité du Gouvernement, la scolarisation de tous les enfants est une priorité qui s’est, notamment, traduite par une augmentation du budget dédié à l’école inclusive de 200 millions d’euros à la rentrée 2022, soit une hausse de 66 % depuis 2017. Sur le périmètre de l’enseignement agricole technique, les crédits consacrés à l’inclusion des élèves en situation de handicap ont plus que triplé ces 5 dernières années, passant de 7 M€ à 26 M€ en 2022.
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 La mise en place des pôles inclusifs d’accompagnement localisés (PIAL) est ainsi une réalité sur tout le territoire depuis la rentrée 2021.
 
@@ -317,7 +313,6 @@ Le dispositif rénové des Cordées de la réussite, dispositif interministérie
 La baisse du taux d’accès au baccalauréat des élèves issus de familles défavorisées tout comme celle de leur proportion en classe de CPGE, indique que les efforts entrepris pour faire de l’accompagnement à l’orientation un véritable levier d’égalité des chances sont non seulement nécessaires mais qu’ils doivent être renforcés.
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 13 -->
 
 La transformation du lycée professionnel, quant à elle, permet dorénavant aux élèves de terminale de choisir entre un module d’insertion professionnelle et d’entrepreneuriat et un module de poursuite d’études. Les enjeux d’égalité concernent, en effet, aussi la découverte du monde du travail, car les plus informés des élèves sont ceux qui, souvent, poursuivront les études les plus longues ou auront les meilleures conditions pour construire leur parcours. Les actions engagées visent à renforcer l’accompagnement personnalisé des élèves, notamment en dernière année de lycée professionnel (CAP et/ou Bac Pro). L’enjeu est d’autant plus grand que c’est au lycée professionnel que la persévérance scolaire reste la moins bonne.
 
@@ -342,7 +337,6 @@ Dans le premier degré, le décret n° 2022-541 du 13 avril 2022 fixant le rég
 La volonté d’être au plus près des personnels pour renforcer l’attractivité des métiers s’est également concrétisée par la mise en place du cadre national des formations dispensées au sein des masters « métiers de l’enseignement, de l’éducation et de la formation » (MEEF) qui a donné lieu à un nouveau référentiel de formation intitulé « Former l’enseignant du XXIe siècle » en direction des futurs professeurs des premier et second degrés et conseillers principaux d’éducation (CPE). Il définit le contenu de la formation délivrée au sein des INSPE (instituts nationaux supérieurs du professorat et de l’éducation). La formation s’insère dans un continuum de formation prévoyant, en amont du master, la possibilité d’une préprofessionnalisation au bénéfice des assistants d’éducation pour élargir le vivier de professeurs et l’ouvrir à des étudiants moins favorisés. Après la titularisation, des dispositifs de formation sont déployés durant les trois premières années d’exercice. À terme, le dispositif doit bénéficier à 9 000 étudiants de la L2 au M1.
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 De plus, le ministère de l’éducation nationale et de la Jeunesse s’est doté d’un schéma directeur de la formation continue de ses personnels pour les années 2022 à 2025. Il intègre les orientations pour la formation professionnelle tout au long de la vie de la fonction publique. Six axes sont déclinés, qui illustrent à la fois la volonté de fédérer l’ensemble de la communauté éducative autour d’une conception partagée des valeurs mais aussi le souci de valoriser les ressources humaines par la formation et d’accompagner le développement professionnel des personnels. Dans le prolongement de ce schéma, des plans massifs de formation continue sont engagés pour les professeurs des écoles  : tous les six ans, ces professeurs bénéficieront d’une formation de 5 jours sur l’enseignement du français (Plan français) et sur l’enseignement des mathématiques (Plan mathématiques). Dans le cadre d’un travail prolongé sur une année scolaire et d’une coopération au sein d’un petit groupe de pairs, ils pourront ainsi préciser leurs connaissances académiques, didactiques et pédagogiques pour enrichir leurs pratiques professionnelles.
 
@@ -363,7 +357,6 @@ Les flux, les traitements et l’hébergement des données scolaires respectent 
 Pour répondre aux objectifs de transmission des valeurs républicaines, laïcité, citoyenneté, culture de l’engagement et lutte contre toutes les formes de discrimination, un plan exceptionnel de formation aux valeurs de la République et à la laïcité a été lancé pour construire le parcours citoyenneté. Dans ce cadre, 1000 formateurs issus de toutes les académies reçoivent à terme 10 jours de formation, étalés sur deux années. Les quatre premiers jours de formation se sont tenus en 2021, les six autres étant échelonnés jusqu’en 2023, à raison de deux jours par semestre. Ensuite, ces 1000 formateurs assureront, d’ici à 2025, la formation continue de l’ensemble des personnels de l’éducation nationale. Ces formateurs viendront en appui des équipes académiques valeurs de la République, notamment pour accompagner des équipes éducatives confrontées à des situations complexes et requérant une expertise particulière.
 
 <!-- p. 15 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 15 -->
 
 En ce début de XXIe siècle, l’éducation au développement durable est l’un des enjeux majeurs de l’École. Elle repose sur deux piliers : connaître et agir. Sur le premier point, après consultation de la communauté scientifique, d’inspecteurs et de professeurs, le travail du Conseil supérieur des programmes a permis d’accroître les contenus relatifs au développement durable, au changement climatique et à la biodiversité dans l’ensemble des disciplines des programmes de la scolarité obligatoire. Il est prévu de renforcer la place prise par ces sujets dans les programmes. Parallèlement, les actions pédagogiques sont encouragées. L’élection des éco-délégués a été rendue obligatoire dans toutes les classes de collège et de lycée, et encouragée en CM1 et en CM2. Elle incite à la mobilisation des jeunes pour la protection de l’environnement en permettant une prise de conscience collective et en encourageant la mise en œuvre de projets concrets.
 
@@ -392,7 +385,6 @@ Au sein de l’enseignement agricole, 70 % des diplômes intègrent en 2022 les
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 ##### Indicateur 1.2 : Proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en mathématiques à l’entrée en 6ème
 
@@ -431,7 +423,6 @@ La DEPP évalue depuis septembre 2017 sur support numérique tous les élèves d
 L’évaluation dont rendent compte les indicateurs « Proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en français à l’entrée en sixième » et « Proportion d’élèves ayant une maîtrise satisfaisante ou très bonne des connaissances et des compétences en mathématiques à l’entrée en sixième », ne constitue pas un balayage exhaustif des programmes. Les exercices ont permis, pour le français, de tester les connaissances et compétences associées à la « Lecture et compréhension de l’écrit », à l’ « Étude de la langue » et à la « Compréhension de l’oral ». Pour les mathématiques, sont concernées les connaissances et compétences associées aux « Nombres et calculs », « Grandeurs et mesures » et « Espace et géométrie »
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 17 -->
 
 Pour l’enseignement public, les indicateurs sont déclinés sur les quatre secteurs  : total public, REP+*, REP* et hors REP+*/REP* (la refondation de l’éducation prioritaire (EP) est pleinement déployée depuis la rentrée 2015  ; la liste des réseaux est arrêtée par le ministre chargé de l’éducation nationale) et selon le genre.
 
@@ -480,7 +471,6 @@ cette proportion est obtenue en calculant, pour chaque âge, le rapport du nombr
 - numérateur : diplômés du dnb répartis par tranche d’âge à partir de 13 ans ;
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - dénominateur : population répartie selon les mêmes tranches d’âge.
 
@@ -536,7 +526,6 @@ Il est important d’éviter la confusion entre la notion de taux d’accès au 
 Exemple d’interprétation pour le taux d’accès au baccalauréat de la session 2020 en France métropolitaine et DROM  : l’indicateur vaut 87 % ; cela signifie que si les taux de candidature et de réussite par âge observés à la session 2020 restaient inchangés à l’avenir, alors 87  % de la génération des jeunes âgés de 15 ans en 2020 obtiendraient le baccalauréat. Ce taux d’accès a augmenté de 7 points entre 2019 et 2020. Cette augmentation du taux est répercutée sur chaque tranche d’âge de la génération considérée.
 
 <!-- p. 19 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 19 -->
 
 Ce taux couvre l’ensemble des modes d’accès au baccalauréat (enseignement scolaire public, enseignement privé sous contrat ou non, enseignement agricole public ou privé, candidatures libres, etc.). Sa déclinaison rend compte de la diversité des voies de formation empruntées pour accéder au diplôme, ainsi que des évolutions des équilibres entre ces voies.
 
@@ -580,7 +569,6 @@ Cet indicateur vise à rendre compte des sorties précoces dont la réduction co
 ##### Le diplôme national du brevet (DNB) est le premier examen de la scolarité obligatoire. C’est une première étape qui atteste du suivi et de l’acquisition des apprentissages fondamentaux de la scolarité obligatoire, sans pour autant
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 conditionner l’accès à une classe supérieure après la 3e. L’indicateur MEC 2.1 « Taux d’accès au diplôme national du brevet (DNB) » est un indicateur d’étape attendu à la hausse, placé sur le parcours qui doit mener une génération fictive au baccalauréat. Il s’agit en effet d’un indicateur conjoncturel, dont la valeur dépend des variations des effectifs, des taux de redoublement et de réussite année après année, et concerne une population théorique, et non une génération réelle.
 
@@ -605,7 +593,6 @@ L’écart des taux d’accès entre filles et garçons de 9,7 points en faveur 
 Le 3e indicateur du deuxième objectif de la mission « Proportion de jeunes âgés de 18 à 24 ans ne possédant ni CAP, ni BEP, ni diplôme plus élevé et qui ne poursuivent ni études, ni formation (champs public et privé) » rend compte de la l’efficacité des actions menées.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2022 Bilan de la programmation pluriannuelle Enseignement scolaire Mission 21 -->
 
 L’abandon scolaire est un facteur important d’exclusion sociale et professionnelle et doit être prévenu à toutes les étapes de la scolarité car c’est l’enjeu de l’ensemble des mesures d’accompagnement et de soutien mises en œuvre de l’école au lycée. Lutter contre l’exclusion a conduit à fixer un objectif national et européen de réduction des sorties sans diplôme du système éducatif et de permettre au plus grand nombre d’élèves d’accéder à un diplôme et à un niveau suffisant de qualification.
 
@@ -652,7 +639,6 @@ Mode de calcul :
 - Systèmes d’information SCOLARITÉ, SISE et SIFA.
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Enseignement scolaire Mission Bilan de la programmation pluriannuelle PLR 2022 -->
 
 - Enquêtes auprès des effectifs et diplômés des écoles de commerce et des autres écoles (juridiques, etc.), des établissements d’enseignement supérieur privés, des écoles de formation sanitaire et sociale et des écoles d’enseignement supérieur artistique.
 
@@ -689,7 +675,6 @@ Les classes de CPGE répondent pourtant à un enjeux d’excellence en améliora
 ##### .
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Enseignement scolaire Mission 23 -->
 
 ## Récapitulation des crédits et des emplois
 
@@ -747,10 +732,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Enseignement scolaire Mission 25 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -882,10 +865,8 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Enseignement scolaire Mission 27 -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Enseignement scolaire Mission Récapitulation des crédits et des emplois PLR 2022 -->
 
 ##### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -985,7 +966,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2022 Récapitulation des crédits et des emplois Enseignement scolaire Mission 29 -->
 
 <!-- p. 31 -->
 
@@ -994,7 +974,6 @@ La colonne « ETPT » est renseignée de la façon suivante :
 # PROGRAMME 140 : Enseignement scolaire public du premier degré
 
 <!-- p. 32 -->
-<!-- entete-page: 32 Enseignement scolaire public du premier degré Programme n° 140 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -1017,7 +996,6 @@ A la rentrée 2022, priorité a été donnée à la consolidation des apprentiss
 Assurer l’acquisition des fondamentaux passe également par la mise en œuvre d’un accompagnement personnalisé des élèves. Ce dispositif est reconduit pendant l’année scolaire 2022-2023, les heures d’activités pédagogiques complémentaires (APC), plus spécifiquement consacrées à des activités de lecture et de compréhension de l’écrit sont destinées en priorité aux élèves dont les besoins de consolidation des connaissances et compétences sont les plus importants. Par ailleurs, des « stages de réussite scolaire » ont à nouveau été proposés. Renforcé en 2021-2022, ce dispositif est également reconduit. Les élèves volontaires du CP au CM2, peuvent en bénéficier à différentes périodes durant les vacances, vacances d’été (juillet-août), d’automne (octobre), et de printemps (mars-avril), dans le cadre des dispositions mises en place suite à la crise sanitaire.
 
 <!-- p. 33 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Bilan stratégique Programme n° 140 33 -->
 
 La limitation des effectifs des classes de GS, CP et CE1 à 24 élèves hors éducation prioritaire, débutée à la rentrée 2020, a été amplifiée à la rentrée 2021 et s’est achevée en 2022. Cette mesure complète le dédoublement achevé des classes sur ces mêmes niveaux en éducation prioritaire. En permettant aux professeurs d’individualiser les apprentissages et d’être au plus près des élèves pour les aider à surmonter leurs difficultés, ces mesures confortent l’acquisition des savoirs fondamentaux par tous les élèves.
 
@@ -1036,7 +1014,6 @@ L’expérience et la stabilité des équipes pédagogiques exerçant en éducat
 La réduction des inégalités territoriales constitue également un puissant levier pour la construction d’une école plus juste. L’effort soutenu du ministère en faveur des territoires isolés se manifeste par l’amélioration des taux d’encadrement des élèves dans tous les départements, notamment dans les plus ruraux. Par ailleurs, afin d’offrir aux élèves des territoires isolés ou ruraux les mêmes chances d’avenir, en parallèle aux «  conventions ruralités », le programme des Territoires éducatifs ruraux, expérimenté depuis janvier 2021 dans trois académies préfiguratrices (Amiens, Nancy-Metz et Normandie), est étendu en 2022 à 37 territoires supplémentaires des académies de Dijon, Limoges, Besançon, Clermont-Ferrand, Toulouse, Rennes et Bordeaux. Le maintien d’un service public de l’éducation de qualité dans les territoires ruraux isolés s’appuie également sur la mise en œuvre de projets d’éducation artistique et culturelle et sportifs.
 
 <!-- p. 34 -->
-<!-- entete-page: 34 Enseignement scolaire public du premier degré Programme n° 140 Bilan stratégique PLR 2022 -->
 
 Le numérique constitue un autre moyen privilégié de rompre l’isolement géographique des écoles en secteur très peu dense. Le programme « Écoles numériques innovantes et ruralité », porté par le programme d’investissements d’avenir, permet de soutenir les projets numériques des équipes éducatives. L’appel à projets «  Label écoles numériques 2020 » a permis de sélectionner en décembre 2020 près de 3 500 écoles. Grâce à un co-financement des collectivités, les écoles bénéficient d’équipements numériques destinés à favoriser les apprentissages, à enrichir le lien avec les familles et à conforter l’attractivité de l’école et des territoires ruraux. En donnant à tous les élèves, quels que soient leurs contextes géographique, social ou culturel, un accès à des ressources pédagogiques de qualité (banques de ressources numériques pour l’école, Éduthèque, etc.), le numérique permet d’adapter et d’apporter des réponses personnalisées et efficaces, notamment aux élèves en situation de handicap.
 
@@ -1061,7 +1038,6 @@ A la rentrée 2022, la scolarisation des élèves en situation de handicap étai
 ##### INDICATEUR 2.2 : Écarts de taux d'encadrement à l'école primaire entre éducation prioritaire (EP) et hors EP et proportion d'enseignants avec 5 ans et plus d'ancienneté en EP
 
 <!-- p. 35 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 35 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -1105,7 +1081,6 @@ Chaque évaluation au niveau national se décline sur quatre secteurs : total p
 Les quatre premiers sous-indicateurs indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » : total (public), REP+, REP et hors REP+/REP. Les quatre sous-indicateurs suivants indiquent le pourcentage d’élèves maîtrisant la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » : total (public), REP+, REP et hors REP+/REP.
 
 <!-- p. 36 -->
-<!-- entete-page: 36 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLR 2022 -->
 
 Il est à noter que, du fait de la crise sanitaire, les résultats de 2020 ont été calculés à la rentrée 2020 à partir d’un échantillon d’élèves en début de CM1.
 
@@ -1166,7 +1141,6 @@ Source des données  : MENJ – DEPP – DGESCO.
 Champ  : enseignement public, France métropolitaine + DROM.
 
 <!-- p. 37 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 37 -->
 
 Mode de calcul :
 
@@ -1193,7 +1167,6 @@ Les évaluations du niveau de maîtrise des compétences du socle sont réalis�
 S’agissant de la « Proportion d’élèves entrant en sixième avec au moins un an de retard » (indicateur 1.2), on observe en 2022 une hausse par rapport à l’année précédente quel que soit le sous-indicateur considéré, après une baisse continue depuis 2020. Cette proportion dépasse les cibles établies, et s’élève à 5,8 au total (+0,7 point), à 9,9 en Rep+ (+0,6 point), à 7,9 en Rep (+0,9 point) et à 5,2 hors éducation prioritaire (+0,7 point). De plus, l’écart entre Rep et hors EP se creuse légèrement de 2,5 à 2,7 points, bien qu’il continue à se réduire entre Rep+ et hors EP, passant de 4,8 à 4,7 points. La hausse constatée peut s’expliquer par l’entrée en vigueur du décret n° 2018-119 du 20-2-2018 élargissant les critères de proposition de maintien et assouplissant les dispositions du décret n°  2014-1377 du 18-11-14 relatif au suivi et à l’accompagnement pédagogique des élèves, puisque la cohorte d’élèves en retard en 6 e de 2022 correspond à celle ayant débuté sa scolarisation en 2018. Il est moins probable que cette hausse des maintiens s’explique par la crise sanitaire puisque les préconisations nationales les dissuadaient.
 
 <!-- p. 38 -->
-<!-- entete-page: 38 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLR 2022 -->
 
 La loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées a consacré le droit à l’éducation pour tous les enfants, quel que soit leur handicap, et favorisé le développement de la scolarisation de ces derniers en milieu ordinaire. Depuis 2005, on observe ainsi chaque année une progression du nombre d’élèves en situation de handicap scolarisés dans les établissements scolaires publics du 1er degré : à la rentrée 2022, 201 623 élèves en situation de handicap sont scolarisés dans le premier degré.
 
@@ -1238,7 +1211,6 @@ Le modèle d’allocation entré en vigueur en 2015 s’appuie sur une répartit
 Une dotation globale non équilibrée ne témoigne pas nécessairement d’un manque de moyens. L’absence d’équilibre peut en effet aussi bien résulter d’une sur-dotation que d’une sous-dotation par rapport au P/E théorique de l’académie.
 
 <!-- p. 39 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du premier degré Programme n° 140 39 -->
 
 #### INDICATEUR
 
@@ -1289,7 +1261,6 @@ L’ancienneté des enseignants correspond à la différence entre la date d’o
 Assurer la réussite de chaque élève constitue la priorité du ministère de l’Éducation nationale, de la jeunesse et des sports. Conformément à l’objectif de « Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens », les méthodes d’allocation des moyens doivent, dans le cadre de la maîtrise des dépenses publiques, veiller à l’équité des dotations académiques. Outre le poids de l’académie et la démographie des élèves, le modèle de répartition des moyens d’enseignement utilisé depuis la rentrée 2015 vise à mieux prendre en compte les inégalités sociales et territoriales, à partir d’indicateurs externes au système scolaire : revenu fiscal médian par unité de consommation, indicateurs INSEE, ceux-ci reflétant des préoccupations plus qualitatives, telles que le maintien du service public dans les zones rurales, le respect des caractéristiques du réseau scolaire académique et la volonté de favoriser la réussite scolaire des élèves issus des catégories sociales les plus défavorisées.
 
 <!-- p. 40 -->
-<!-- entete-page: 40 Enseignement scolaire public du premier degré Programme n° 140 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les moyens supplémentaires prévus au titre de l’équité territoriale, qui sont alloués en priorité aux académies « déficitaires », permettent d’atténuer les écarts avec les académies « excédentaires », ces dernières devant optimiser leur réseau scolaire afin d’améliorer l’offre éducative conformément aux orientations nationales. La convergence des académies vers leur dotation cible s’effectue sur une trajectoire pluriannuelle.
 
@@ -1300,7 +1271,6 @@ Les écarts de taux d’encadrement entre, d’une part, les Rep+ et le hors EP 
 Par ailleurs, le sous-indicateur mesurant la « Proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » renseigne sur la stabilité des équipes dans ces réseaux, facteur de réussite à long terme des élèves de l’éducation prioritaire. Aux niveaux national et académique, des actions ont été engagées depuis la rentrée 2015 pour stabiliser ces équipes au travers de mesures de revalorisation notable du régime indemnitaire spécifique des personnels exerçant dans les écoles et collèges de l’éducation prioritaire (Rep+ et Rep) prévues par le décret n° 2015-1087 du 28 août 2015. Par ailleurs, depuis 2017, un nouveau grade a été créé –  la classe exceptionnelle – qui est « prioritairement accessible » aux enseignants ayant exercé pendant au moins huit ans en éducation prioritaire. Enfin, une prime supplémentaire de 3 000 € nets annuels a été déployée pour les agents des réseaux d’éducation prioritaire renforcés (Rep+). Ces différentes mesures portent aujourd’hui leurs fruits puisque, après plusieurs années marquées par une érosion du vivier d’enseignants expérimentés exerçant en EP, la « Proportion d’enseignants avec 5 ans et plus d’ancienneté dans une école en éducation prioritaire » progresse pour la quatrième année consécutive et davantage que celle des enseignants avec 5 ans et plus d’ancienneté dans une école hors éducation prioritaire  : en hausse de 2,6 points par rapport à 2021 (contre 0,7 point hors EP), elle s’élève en 2022 à 46,7 %, soit une valeur supérieure de 1,7 points à la cible 2022.
 
 <!-- p. 41 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du premier degré Programme n° 140 41 -->
 
 ## Présentation des crédits
 
@@ -1359,7 +1329,6 @@ Par ailleurs, le sous-indicateur mesurant la « Proportion d’enseignants avec
 <!-- /tableau -->
 
 <!-- p. 42 -->
-<!-- entete-page: 42 Enseignement scolaire public du premier degré Programme n° 140 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -1410,7 +1379,6 @@ Par ailleurs, le sous-indicateur mesurant la « Proportion d’enseignants avec
 <!-- /tableau -->
 
 <!-- p. 43 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du premier degré Programme n° 140 43 -->
 
 <!-- tableau id=p043-t334 pages=43 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -1449,7 +1417,6 @@ Par ailleurs, le sous-indicateur mesurant la « Proportion d’enseignants avec
 <!-- /tableau -->
 
 <!-- p. 44 -->
-<!-- entete-page: 44 Enseignement scolaire public du premier degré Programme n° 140 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -1490,7 +1457,6 @@ Par ailleurs, le sous-indicateur mesurant la « Proportion d’enseignants avec
 <!-- /tableau -->
 
 <!-- p. 45 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du premier degré Programme n° 140 45 -->
 
 <!-- tableau id=p045-t136 pages=45 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -1538,7 +1504,6 @@ Par ailleurs, le sous-indicateur mesurant la « Proportion d’enseignants avec
 <!-- /tableau -->
 
 <!-- p. 46 -->
-<!-- entete-page: 46 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -1587,7 +1552,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 L’amendement AN-909 du 9 décembre 2021 a minoré les crédits du programme de -173 237 € dans le cadre de la mise en place du plan sur les achats de l’État.
 
 <!-- p. 47 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 47 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -1628,7 +1592,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - pour 33 788 € sur l’attribution de produits n° 2-2-00088 « Recettes provenant de la rémunération de prestations fournies par l’ensemble des services ».
 
 <!-- p. 48 -->
-<!-- entete-page: 48 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p048-t136 pages=48 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -1682,7 +1645,6 @@ Plusieurs mouvements de fongibilité asymétrique, pour un montant total de 7 3
 <!-- /tableau -->
 
 <!-- p. 49 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 49 -->
 
 <!-- tableau id=p049-t297 pages=49 -->
 - **Unité** : (en ETPT)
@@ -1716,7 +1678,6 @@ L’écart à la LFI est de -3 087 ETPT, après -1 497 ETPT en 2021, il s’
 Cette sous-consommation du plafond est également liée, en partie, à des facteurs techniques tenant aux règles de décompte des effectifs dans les systèmes d’information.
 
 <!-- p. 50 -->
-<!-- entete-page: 50 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p050-t149 pages=50 -->
 - **Titre** : ÉVOLUTION DES EMPLOIS À PÉRIMÈTRE CONSTANT
@@ -1758,7 +1719,6 @@ S’agissant de la catégorie d’emplois « enseignants stagiaires », le nom
 S’agissant des personnels d’encadrement, le nombre de sorties est légèrement inférieur par rapport à la LFI.
 
 <!-- p. 51 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 51 -->
 
 ##### ENTRÉES RÉALISÉES EN 2022
 
@@ -1814,7 +1774,6 @@ Dans la rubrique « Autres » figurent les enseignants affectés à un poste a
 <!-- /tableau -->
 
 <!-- p. 52 -->
-<!-- entete-page: 52 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 Sur les 10 964 ETPT de l’action 04 « Formation des personnels enseignants et d’orientation », 10 158 ETPT correspondent à des enseignants stagiaires dont la rémunération s’impute sur cette action.
 
@@ -1855,7 +1814,6 @@ COMPTE D’AFFECTATION SPÉCIALE DES PENSIONS
 Le montant de la contribution employeur au compte d’affectation spéciale des pensions s’est élevé à 8  614,6 M€, dont 8 577,7 M€ au titre des pensions civiles (taux de 74,28 %) et 36,8 M€ au titre des allocations temporaires d’invalidité. L’écart à la LFI correspond à une surconsommation de 5,8 M€ représentant 0,07 % des crédits inscrits à ce titre.
 
 <!-- p. 53 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 53 -->
 
 PRESTATIONS SOCIALES EMPLOYEURS
 
@@ -1903,7 +1861,6 @@ Le schéma d’emplois impacte l’exécution 2022 pour 55,6 M€, en raison no
 Le GVT solde s’élève à 132,9 M€ (hors CAS pensions), correspondant à 0,85 % de la masse salariale du programme. Le GVT positif (291,0 M€ hors CAS), soit 1,85 % de la masse salariale, est compensé pour partie par le GVT négatif pour un montant de -158,1 M€ hors CAS, soit 1,00 % de la masse salariale.
 
 <!-- p. 54 -->
-<!-- entete-page: 54 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 La ligne « Rebasage de dépenses au profil atypique hors GIPA » (-10,8 M€) correspond notamment à des atténuations de dépenses relatives en 2022 aux retenues pour faits de grève (-18,2 M€), aux rétablissements de crédits (-15 M€) et la prime inflation (10,4 M€).
 
@@ -1948,7 +1905,6 @@ La ligne « Autres variations des dépenses de personnel » (+62,6 M€) corr
 Au total en 2022, les personnels relevant du programme 140 ont bénéficié de mesures catégorielles à hauteur de 173 M€ (hors CAS pensions).
 
 <!-- p. 55 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 55 -->
 
 Cette enveloppe a permis de mettre en œuvre des mesures visant à revaloriser le métier d’enseignant, en particulier l’extension en année pleine de la première marche de la prime d’attractivité au bénéficie des enseignants et assimilés en début et milieu de carrière (27,9 M€), le déploiement de la deuxième marche de cette prime pour relever son niveau et permettre à plus d’enseignants en milieu de carrière d’en bénéficier (86,3 M€) et l’extension en année pleine du relèvement du taux de promotion à la hors classe des corps enseignants.
 
@@ -1959,7 +1915,6 @@ La revalorisation de l’indemnité de sujétions en REP+ engagée en 2018 est p
 Elle a enfin financé la poursuite de la mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (7,9 M€).
 
 <!-- p. 56 -->
-<!-- entete-page: 56 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -1990,7 +1945,6 @@ Ces dépenses de « crédits pédagogiques » recouvrent :
 - la poursuite de la mise en œuvre du plan « bibliothèques d’école » amorcé à la rentrée 2018 dans le cadre de la politique interministérielle de mobilisation en faveur du livre et de la lecture. L’objectif de ce plan est de renforcer la place des livres dans les écoles rurales, prioritairement pour celles ne bénéficiant pas d’un service public du livre de proximité, ni de dotations récentes. Pour cela, selon la taille de l’école et les locaux disponibles, en lien avec les communes concernées, appelées à cofinancer, il est prévu la création ou la revitalisation d’une bibliothèque d’école et/ou de bibliothèques de classe par la dotation d’un fonds de 100 ou 200 livres. Chaque année, les académies sont chargées d’acheter directement les livres ou de transférer les crédits nécessaires aux collectivités territoriales qui les cofinancent. Les dépenses ont été imputées sur l’action 2 « enseignement élémentaire ».
 
 <!-- p. 57 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 57 -->
 
 Certaines actions pédagogiques liées aux besoins éducatifs particuliers dans l’enseignement du premier degré sont également financées sur ces crédits.
 
@@ -2035,7 +1989,6 @@ Le nombre d’agents indemnisés est en augmentation de +4,5 % par rapport à 2
 <!-- /tableau -->
 
 <!-- p. 58 -->
-<!-- entete-page: 58 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p058-t164 pages=58 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -2069,12 +2022,10 @@ Le nombre d’agents indemnisés est en augmentation de +4,5 % par rapport à 2
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 59 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 59 -->
 
 L’essentiel des consommations de ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs notamment relatifs aux crédits pédagogiques et à la formation sont intervenus en fin de gestion. Cela se traduit, chaque année, par un différentiel de la consommation en AE et en CP dont le volume est difficilement prévisible mais reste très marginal.
 
 <!-- p. 60 -->
-<!-- entete-page: 60 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -2119,7 +2070,6 @@ Prévues en LFI à hauteur de 732 464 €, les dépenses de fonctionnement ont
 (cf. autres coûts synthétiques).
 
 <!-- p. 61 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 61 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -2162,7 +2112,6 @@ Les crédits de fonctionnement consommés sur cette action concernent majoritair
 (cf. autres coûts synthétiques).
 
 <!-- p. 62 -->
-<!-- entete-page: 62 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 Ce montant comprend une subvention pour charges de service public d’un montant de 30 000 € en AE=CP versée à l’université de Paris pour le développement de recherches-actions et de dispositifs en ligne menés par le Centre international de formation à distance des maîtres (CIFODEM) dans les domaines de la maîtrise du langage, de l’apprentissage de la lecture et des mathématiques à l’école élémentaire.
 
@@ -2195,7 +2144,6 @@ Le protocole d’accord signé le 22 juillet 2016 pour la période 2016-2019 ave
 Par ailleurs, les deux accords couvrant la période 2009-2011 signés le 4 décembre 2009, avec d’une part, la Société des auteurs, compositeurs et éditeurs de musique (SACEM) pour l’interprétation vivante d’œuvres musicales, l’utilisation d’enregistrements sonores d’œuvres musicales et l’utilisation de vidéo-musiques, et d’autre part, avec la Société des producteurs de cinéma et de télévision (PROCIREP) pour l’utilisation des œuvres cinématographiques et audiovisuelles, sont reconduits par tacite reconduction par période triennale. Conformément à ces accords, la redevance versée en 2022 a été indexée sur l’indice de l’évolution des salaires dans le secteur des arts, spectacles et activités récréatives.
 
 <!-- p. 63 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 63 -->
 
 Le solde (1 172 583 € en AE et 1 194 819 € en CP) correspond à des subventions accordées à des associations et fondations soutenant les politiques éducatives développées dans l’enseignement élémentaire (341  770 € en AE et 349 770 € en CP) ainsi qu’à des partenariats pour le financement de voyages scolaires et de classes culturelles transplantées (830 813 € en AE et 845 049 € en CP) qui permettent la fréquentation notamment de lieux culturels (musées, sites et monuments historiques… cf. coûts synthétiques crédits pédagogiques).
 
@@ -2234,7 +2182,6 @@ Les crédits de fonctionnement de l’action 03 « Besoins éducatifs particuli
 (cf. autres coûts synthétiques).
 
 <!-- p. 64 -->
-<!-- entete-page: 64 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 ##### Frais de déplacement : 4 305 737 € en AE et 4 304 027 € en CP (3 615 211 € prévus en LFI)
 
@@ -2278,7 +2225,6 @@ Les dépenses de formation sur le hors titre 2 se sont élevées à 14 477 698
 Les crédits de fonctionnement de l’action 04 « Formation des personnels enseignants » recouvrent les dépenses afférentes à l’organisation de la formation des personnels du premier degré, y compris les frais de déplacement ( cf. autres coûts synthétiques) et, depuis la rentrée 2021, la gratification des étudiants en master «  métiers de l’enseignement, de l’éducation et de la formation – MEEF » lors de leurs 12 semaines de stage d’observation et de pratique accompagnée en milieu scolaire.
 
 <!-- p. 65 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 65 -->
 
 Prévues en LFI à hauteur de 18 010 275 €, les dépenses se sont élevées à 13 193 052 € en AE et 12 964 716 € en CP. Cet écart résulte essentiellement des évènements intervenus en cours de gestion, comme déjà indiqué dans les éléments transversaux du programme.
 
@@ -2304,7 +2250,6 @@ Ces crédits intègrent également le programme de recherche « Lecture » (50
 <!-- /tableau -->
 
 <!-- p. 66 -->
-<!-- entete-page: 66 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p066-t152 pages=66 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -2348,7 +2293,6 @@ Les dépenses de l’action 06 « Pilotage et encadrement pédagogique » port
 Prévues en LFI à hauteur de 7 758 010 €, les dépenses se sont élevées à 6 945 181 € en AE et 6 958 872 € en CP.
 
 <!-- p. 67 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du premier degré Justification au premier euro Programme n° 140 67 -->
 
 <!-- tableau id=p067-t178 pages=67 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Personnels en situations diverses
@@ -2372,7 +2316,6 @@ Prévues en LFI à hauteur de 7 758 010 €, les dépenses se sont élevées 
 <!-- /tableau -->
 
 <!-- p. 68 -->
-<!-- entete-page: 68 Enseignement scolaire public du premier degré Programme n° 140 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -2402,7 +2345,6 @@ Prévues en LFI à hauteur de 7 758 010 €, les dépenses se sont élevées 
 # PROGRAMME 141 : Enseignement scolaire public du second degré
 
 <!-- p. 70 -->
-<!-- entete-page: 70 Enseignement scolaire public du second degré Programme n° 141 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -2431,7 +2373,6 @@ Les élèves en situation de handicap étaient 179 964 à être scolarisés dan
 La prise en compte des spécificités de chaque territoire participe de la lutte contre les inégalités. Les actions volontaristes en faveur de la mixité sociale sont poursuivies et renforcées : ouverture de nouveaux internats d’excellence à la rentrée 2022 et de sections internationales dans les établissements les moins favorisés, augmentation du nombre d’élèves boursiers dans les établissements les plus favorisés.
 
 <!-- p. 71 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Bilan stratégique Programme n° 141 71 -->
 
 Les Cités éducatives, impulsées à partir d’initiatives locales dans les quartiers prioritaires de la politique de la ville les plus en difficulté, visent à renforcer la mobilisation et l’articulation des acteurs locaux engagés autour de l’enjeu éducatif sur tous les temps de la vie de l’élève. Leur gouvernance est organisée autour du principal du collège, qui en est le chef de file. Le 29 janvier 2022, à l’occasion du comité interministériel des villes, le Premier ministre a annoncé la liste des nouveaux lauréats du label Cités éducatives portant le nombre de Cités éducatives à 200.
 
@@ -2456,7 +2397,6 @@ Les évaluations nationales à l’entrée en 6e donnent aux professeurs des re
 La maîtrise des langues vivantes constitue un atout pour faciliter l’insertion professionnelle, l’échange et la mobilité des jeunes. L’’apprentissage des langues vivantes et l’ouverture européenne et internationale des élèves constituent ainsi une priorité nationale. À cet effet, le Plan Langues vise à continuer de développer les classes bilangues, qui permettent aux élèves d’étudier deux langues vivantes dès la classe de 6 e. À partir de la classe de 5e, les élèves volontaires peuvent bénéficier d’un enseignement facultatif de langues et cultures européennes. À l’issue de l’année scolaire, un test de positionnement en anglais, Ev@lang collège, en ligne, réalisé par France éducation international, atteste du niveau des élèves de 3e. Par ailleurs, depuis la session 2022, il est remis à chaque bachelier une attestation de son niveau dans deux langues vivantes.
 
 <!-- p. 72 -->
-<!-- entete-page: 72 Enseignement scolaire public du second degré Programme n° 141 Bilan stratégique PLR 2022 -->
 
 Les apprentissages des élèves continuent d’être étayés par le numérique, qui a montré toute sa pertinence lors de la période de confinement. La plateforme Pix, généralisée, offre aux élèves une campagne de positionnement à partir de la 5e et prépare ceux de 3e et de terminale à la certification de leurs compétences numériques. Depuis la rentrée 2019, le nouvel enseignement commun « sciences numériques et technologie » est suivi par tous les élèves de 2de générale et technologique et la spécialité « numérique et sciences informatiques » est proposée en classe de 1re générale et de terminale générale depuis la rentrée scolaire 2020. L’éducation au et par le numérique, ainsi renforcée, est davantage encadrée, notamment avec la création d’un comité d’éthique pour les données d’éducation.
 
@@ -2475,7 +2415,6 @@ Toutes les mesures facilitant l’acquisition des prérequis et la transition ve
 Par ailleurs, la mise en œuvre de l’obligation de formation des jeunes de 16 à 18 ans qui ne sont ni en études, ni en formation, ni en emploi, permet d’identifier les jeunes concernés pour les accompagner vers la reprise d’études et l’insertion professionnelle. Le développement des structures de retour à l’école, en particulier dans la voie professionnelle, propose par ailleurs à des jeunes de 16 à 25 ans en situation de décrochage scolaire des formes de scolarisation nouvelles visant la préparation du baccalauréat dans l’ensemble des voies.
 
 <!-- p. 73 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Bilan stratégique Programme n° 141 73 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -2514,7 +2453,6 @@ Par ailleurs, la mise en œuvre de l’obligation de formation des jeunes de 16 
 ##### INDICATEUR 3.4 : Pourcentage d'heures d'enseignement délivrées devant des groupes de dix élèves ou moins
 
 <!-- p. 74 -->
-<!-- entete-page: 74 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -2558,7 +2496,6 @@ Chaque évaluation au niveau national se décline sur quatre secteurs : total p
 L’échantillon national constitué de 15 000 élèves permet de rendre les intervalles de confiance négligeables.
 
 <!-- p. 75 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 75 -->
 
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante « Comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit » x 100 / nombre total d’élèves de 6e ayant participé à l’évaluation.
 
@@ -2606,7 +2543,6 @@ Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisan
 Les quatre sous-indicateurs qui indiquent le pourcentage d’élèves maîtrisant la composante «  Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques (domaine 1) » sont calculés de la manière suivante : nombre d’élèves qui maîtrisent la composante
 
 <!-- p. 76 -->
-<!-- entete-page: 76 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques  » x 100 / nombre total d’élèves de 3e ayant participé à l’évaluation.
 
@@ -2667,7 +2603,6 @@ c : (Nombre d’admis au DNB dans les établissements hors EP) / (nombre de pr�
 <!-- /tableau -->
 
 <!-- p. 77 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 77 -->
 
 Commentaires techniques
 
@@ -2722,7 +2657,6 @@ Taux d’accès à un CAP, un baccalauréat professionnel ou un BTS des élèves
 Les sous-indicateurs (CAP, baccalauréat professionnel et BTS) sont calculés selon le même principe. Ils mesurent la capacité des lycées et des centres de formation d’apprentis (CFA) à conduire leurs élèves et apprentis tout au long d’un cycle de formation au CAP, au baccalauréat professionnel ou au BTS, jusqu’à l’obtention du diplôme.
 
 <!-- p. 78 -->
-<!-- entete-page: 78 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 Il ne s’agit pas du taux d’accès au diplôme d’une cohorte réelle d’élèves mais d’un taux fictif, obtenu en effectuant le produit de taux d’accès intermédiaires observés la même année, pour des élèves de niveaux différents.
 
@@ -2783,7 +2717,6 @@ Il est décliné par réseau REP+, REP, hors REP+/REP.
 <!-- /tableau -->
 
 <!-- p. 79 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 79 -->
 
 Commentaires techniques
 
@@ -2826,7 +2759,6 @@ Malgré une augmentation des résultats aux évaluations triennales, le taux de 
 Les cibles 2022 ne sont pas atteintes pour ces deux sous-indicateurs, les dispositifs mis en place pour améliorer la réussite des élèves n’ont pas encore donné les résultats escomptés. Le renforcement de Devoirs faits en 6 e à la rentrée 2023 et la mise en place d’une heure de consolidation ou d’approfondissement en français et en mathématiques en 6e devraient permettre l’amélioration des résultats de tous les élèves, en particulier ceux des élèves les plus en difficultés.
 
 <!-- p. 80 -->
-<!-- entete-page: 80 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 Le développement de la mixité et de l’égalité entre les hommes et les femmes, notamment du point de vue de l’orientation, se poursuit encore après des réalisations 2021 déjà favorables, comme en témoignent les réalisations 2022 des sous-indicateurs de l’indicateur 1.4 « mixité des filles et des garçons dans les formations technologiques et professionnelles ». Cependant l’évolution à la hausse ne permet pas l’atteinte des cibles 2022. Les cibles 2023 pour cet indicateur ont été actualisées au PAP 2023, elles apparaissent en conséquence différentes de celles inscrites au RAP 2021.
 
@@ -2855,7 +2787,6 @@ Par la voie de l’apprentissage, le taux d’accès a augmenté pour le BTS et 
 La proportion d’élèves entrant en 3e avec un an de retard (indicateur 1.6) dont la baisse a été amorcée en 2018, continue à décroître et les cibles 2022 et 2023 sont dépassées en 2022. Cette baisse s’observe également en éducation prioritaire : en Rep+ la réalisation 2022 est de 18,6 % en baisse de 2,1 points par rapport à 2021. En Rep la baisse est de 1,6 points par rapport à la réalisation 2021, et hors éducation prioritaire la baisse de la proportion d’élèves entrant en 3e avec un an de retard est de 0,9 point en 2022. Ainsi, que ce soit en Rep+, en Rep et hors Ep, les objectifs 2022 et 2023 sont dépassés, ce qui témoigne de propositions de maintien inférieures aux années précédentes.
 
 <!-- p. 81 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 81 -->
 
 L’indicateur 1.7, relatif à la scolarisation des élèves du second degré en situation de handicap, rend compte des actions entreprises en faveur de l’école inclusive. Si la majorité des élèves en situation de handicap sont scolarisés exclusivement en classe ordinaire, environ un quart d’entre eux bénéficient de l’appui d’une ULIS.
 
@@ -2898,7 +2829,6 @@ Source des données  : MESR-DGESIP-DGRI SIES et MENJ-DEPP
 Champ  : bacheliers des établissements publics (y compris de ceux qui relèvent du ministère de l’agriculture) et privés France métropolitaine + DROM.
 
 <!-- p. 82 -->
-<!-- entete-page: 82 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul :
 
@@ -2967,7 +2897,6 @@ Numérateur : bacheliers professionnels, par voie scolaire ou par voie d’appr
 Dénominateur : bacheliers professionnels de l’académie de scolarisation session N. Ce taux ne tient pas compte des inscriptions en STS dans le cadre de poursuites d’études sous contrat de professionnalisation.
 
 <!-- p. 83 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 83 -->
 
 #### INDICATEUR
 
@@ -3017,7 +2946,6 @@ Les données relatives à l’indicateur 2.1 « Poursuite d’études des nouve
 Le « taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur » a augmenté entre 2020 et 2021 (+1,7 points pour s’établir à 78,6 %).
 
 <!-- p. 84 -->
-<!-- entete-page: 84 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 La réalisation 2020 inscrite au RAP 2022 est différente de celle inscrite au RAP 2021 compte tenu de la non disponibilité de la base SIFA 2020 (Système d’information sur la formation des apprentis) au moment du calcul de ce sous-indicateur : la base SIFA2019 avait été choisie comme référence. L’augmentation du « taux de poursuite des nouveaux bacheliers dans l’enseignement supérieur » entre 2020 et 2021 s’observe aussi bien chez les filles (+3,3 points) que chez les garçons (+3,9 points).
 
@@ -3034,7 +2962,6 @@ Les taux d’emploi à 6 mois avec ou sans diplôme sont stables ou augmentent t
 Les taux d’emploi avec un diplôme professionnel restent plus importants avec que sans diplôme, et sont d’autant plus élevés que le niveau de qualification est haut. Ces constats, similaires aux années précédentes, doivent encourager les jeunes à élever leur niveau de qualification. Par ailleurs, la politique menée par le ministère visant à prévenir plus efficacement le « décrochage » scolaire et faciliter le retour vers l’École des jeunes sortis du système scolaire sans un diplôme, ainsi que l’amélioration de l’offre de formation, doit permettre une progression constante de ce taux d’emploi, afin d’atteindre les objectifs fixés.
 
 <!-- p. 85 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 85 -->
 
 #### OBJECTIF 3 – Promouvoir un aménagement équilibré du territoire éducatif en optimisant les moyens alloués
 
@@ -3098,7 +3025,6 @@ Une dotation globale non équilibrée ne témoigne pas nécessairement d’un ma
 <!-- /tableau -->
 
 <!-- p. 86 -->
-<!-- entete-page: 86 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 Commentaires techniques
 
@@ -3166,7 +3092,6 @@ Ces deux dernières catégories de raisons sont regroupées dans le deuxième so
 La structure des répondants respecte la structure de l’échantillon.
 
 <!-- p. 87 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement scolaire public du second degré Programme n° 141 87 -->
 
 #### INDICATEUR
 
@@ -3209,7 +3134,6 @@ Les dotations académiques tiennent également compte de la structure du réseau
 L’exercice annuel de répartition des moyens entre les académies doit permettre de faire converger celles-ci dans la fourchette de + ou -2 % de sur ou de sous-dotation. Les académies de Guyane et de Mayotte fortement déficitaires, ne pourront à horizon 2025 retourner à l’équilibre compte tenu du très grand nombre théorique d’ETP à redéployer, alors que la majorité des autres académies sont, quant-à-elles, soit à l’équilibre, soit proche de l’équilibre, ce qui explique la cible 2023 établie à 28
 
 <!-- p. 88 -->
-<!-- entete-page: 88 Enseignement scolaire public du second degré Programme n° 141 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’indicateur 3.2 « Écart de taux d’encadrement au collège entre éducation prioritaire (EP) et hors EP et proportion des enseignants de 5 ans et plus d’ancienneté en EP » rend compte, d’une part, de l’effort spécifique en faveur des collèges de l’éducation prioritaire à travers l’allègement des effectifs des classes (l’écart étant mesuré en nombre d’élèves par division ou groupe) et, d’autre part, des mesures prises en vue d’une plus grande stabilité des équipes enseignantes.
 
@@ -3236,7 +3160,6 @@ Dans les classes de collège et lycées, le « pourcentage d’heures d’ensei
 L’augmentation très importante du « pourcentage d’heures d’enseignement délivrées devant des groupes de dix élèves ou moins » dans le post-bac (+11,1 points en STS pour atteindre 27,2 % en 2022 et +2,4 % en CPGE pour un taux de 10,7 % en 2022) explique l’augmentation global de cet indicateur. C’est pourquoi des efforts d’optimisation des effectifs devront être réalisés en CPGE et STS.
 
 <!-- p. 89 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 89 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -3281,7 +3204,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 90 -->
-<!-- entete-page: 90 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p090-t178 pages=90 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -3322,7 +3244,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 91 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 91 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -3397,7 +3318,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 92 -->
-<!-- entete-page: 92 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p092-t440 pages=92 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -3429,7 +3349,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 93 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 93 -->
 
 <!-- tableau id=p093-t152 pages=93 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -3483,7 +3402,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 94 -->
-<!-- entete-page: 94 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p094-t296 pages=94 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -3524,7 +3442,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 95 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement scolaire public du second degré Programme n° 141 95 -->
 
 <!-- tableau id=p095-t136 pages=95 -->
 - **Titre** : LOIS DE FINANCES RECTIFICATIVES
@@ -3544,7 +3461,6 @@ L’augmentation très importante du « pourcentage d’heures d’enseignemen
 <!-- /tableau -->
 
 <!-- p. 96 -->
-<!-- entete-page: 96 Enseignement scolaire public du second degré Programme n° 141 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -3572,7 +3488,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 97 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 97 -->
 
 ## Justification au premier euro
 
@@ -3621,7 +3536,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 Total des autorisations de fongibilité asymétrique délivrées au programme : 3 715 826 €.
 
 <!-- p. 98 -->
-<!-- entete-page: 98 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p098-t136 pages=98 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -3666,7 +3580,6 @@ Divers mouvements sont intervenus en gestion :
 - un transfert entrant de +518 750 € en AE=CP et +9 ETPT sur le programme 141 en provenance du programme 147 « Politique de la ville » de la mission « Cohésion des territoires » à nouveau pour la mise en œuvre de la politique de la ville, dans le cadre du dispositif des délégués du préfet.
 
 <!-- p. 99 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 99 -->
 
 - l’arrêté du 31 janvier 2022 portant report de crédits a abondé les crédits à hauteur de 1 272 892 € en AE=CP au titre de fonds de concours non consommés en 2021 ;
 
@@ -3709,7 +3622,6 @@ Des arrêtés de rattachement de fonds de concours et d’attribution de produit
 - 338 604 € sur le fonds de concours n° 1-1-00720 « Participation de la Commission européenne aux dépenses hors titre 2 des écoles européennes agréées » ;
 
 <!-- p. 100 -->
-<!-- entete-page: 100 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 - 133 141 € sur l’attribution de produits n° 2-2-00262 « Recettes provenant de la rémunération de prestations fournies par l’ensemble des services » ;
 
@@ -3747,7 +3659,6 @@ Plusieurs mouvements de fongibilité asymétrique, d’un montant total de 3 71
 - la couverture des dépenses de masse salariale nécessaires à l’exécution de la mission de l’Agence nationale pour la rénovation urbaine (ANRU) dans le cadre du programme d’investissements d’avenir (PIA) et de la convention financière avec l’État associée, pour un montant de 300 832 €.
 
 <!-- p. 101 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 101 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -3791,7 +3702,6 @@ La colonne 8 « Corrections techniques » prend en compte les effets frictionn
 Ces changements de périmètre font l’objet, lorsqu’il s’agit d’un mouvement pérenne, de corrections techniques dans la LFI 2023.
 
 <!-- p. 102 -->
-<!-- entete-page: 102 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 L’écart à la LFI est de -5 024 ETPT en 2022 après – 4 494 ETPT en 2021, cet accroissement s’explique principalement par une baisse des entrées tel que détaillé dans la partie suivante.
 
@@ -3837,7 +3747,6 @@ Ils sont répartis en six catégories d’emplois :
 Le solde des entrées-sorties sur ce programme s’établit à -2 268 ETP, inférieur de 1 918 ETP au schéma d’emplois prévu en LFI (-350 ETP). Ce solde s’explique notamment par les entrées, inférieures à la prévision inscrite en loi de finances, en raison de moindres entrées de stagiaires en 2022, cumulées à la moindre réalisation du schéma d’emplois constatée à la rentrée 2022 et non connue à la date de préparation de la LFI 2022et partiellement compensées par des recrutements de non-titulaires. Les sorties sont également en légère hausse par rapport à 2021. Les recrutements se poursuivent en 2023 pour combler l’écart au schéma d’emploi prévu en LFI 2022.
 
 <!-- p. 103 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 103 -->
 
 ##### SORTIES RÉALISÉES EN 2022
 
@@ -3860,7 +3769,6 @@ Les entrées dans les autres catégories d’emplois (personnels d’encadrement
 Sur l’ensemble des catégories de personnels, les entrées sont inférieures de -3 064 ETP aux prévisions de la LFI.
 
 <!-- p. 104 -->
-<!-- entete-page: 104 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -3914,7 +3822,6 @@ Dans la rubrique « Autres » figurent les enseignants en réadaptation au cen
 <!-- /tableau -->
 
 <!-- p. 105 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 105 -->
 
 <!-- tableau id=p105-t136 pages=105 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -3955,7 +3862,6 @@ PRESTATIONS SOCIALES EMPLOYEURS
 Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 102,6 M€, en diminution de 33,5 M€ par rapport à 2021 où un versement technique exceptionnel à Pôle emploi avait été réalisé.
 
 <!-- p. 106 -->
-<!-- entete-page: 106 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p106-t149 pages=106 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -4009,7 +3915,6 @@ La ligne « Autres variations des dépenses de personnel » (+152,7 M€) cor
 - la dépense correspondant à la 2e HSA non refusable (+19,8 M€),
 
 <!-- p. 107 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 107 -->
 
 - les effets de la crise sanitaire (notamment les heures supplémentaires dédiées à l’accompagnement individualisé à la rentrée scolaire 2021 : +26,7 M€),
 
@@ -4053,7 +3958,6 @@ La ligne « Autres variations des dépenses de personnel » (+152,7 M€) cor
 Au total en 2022, les personnels relevant du programme 141 ont bénéficié de mesures catégorielles à hauteur de 229 M€ (hors CAS pensions).
 
 <!-- p. 108 -->
-<!-- entete-page: 108 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 Cette enveloppe a permis de mettre en œuvre des mesures visant à revaloriser le métier d’enseignant, en particulier l’extension en année pleine de la première marche de la prime d’attractivité au bénéficie des enseignants et assimilés en début et milieu de carrière (33 M€), le déploiement de la deuxième marche de cette prime pour relever son niveau et permettre à plus d’enseignants en milieu de carrière d’en bénéficier (95,2 M€) et l’extension en année pleine du relèvement du taux de promotion à la hors classe des corps enseignants.
 
@@ -4066,7 +3970,6 @@ La revalorisation de l’indemnité de sujétions en REP+ engagée en 2018 est p
 Elle a enfin financé la poursuite de la mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (6,1 M€).
 
 <!-- p. 109 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 109 -->
 
 ### Dépenses pluriannuelles
 
@@ -4102,7 +4005,6 @@ Outre l’achat de manuels scolaires, les subventions versées aux EPLE concerne
 Les transferts directs aux EPLE se sont élevés à 35 760 991 €, en augmentation de +3,8 M€ par rapport à 2021.
 
 <!-- p. 110 -->
-<!-- entete-page: 110 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 Cette augmentation est en partie dûe au financement des dispositifs d’égalité des chances, dont 1 M€ au titre des contrats locaux d’apprentissage (CLA) et des territoires éducatifs ruraux (TER).
 
@@ -4155,7 +4057,6 @@ Le nombre d’élèves en septembre 2022 était de 22 549, soit un coût moyen 
 Les frais de déplacement ont notamment pour objet d’indemniser les personnels enseignants en service partagé sur plusieurs établissements scolaires, ainsi que les personnels d’orientation et d’inspection. Ces dépenses se sont élevées à 27 008 819 € et concernent les actions suivantes.
 
 <!-- p. 111 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 111 -->
 
 Les services partagés, notamment en collège, ont une incidence sur les consommations des actions 01, 02, 03 et 05 (14 587 307 € contre 12 666 743 € ouverts en LFI).
 
@@ -4168,7 +4069,6 @@ Les dépenses imputées sur les autres actions concernent des missions ponctuell
 En 2022, le montant des dépenses de frais de déplacement ont augmenté de 25 % par rapport à 2021. Cette évolution s’explique par un retour progressif à la normale après la crise sanitaire et le déploiement de l’évaluation des établissements, ainsi que par la revalorisation de l’indemnité kilométrique mise en place en mars 2022 avec un effet rétroactif au 1er janvier 2022.
 
 <!-- p. 112 -->
-<!-- entete-page: 112 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p112-t164 pages=112 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -4202,12 +4102,10 @@ En 2022, le montant des dépenses de frais de déplacement ont augmenté de 25 
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 113 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 113 -->
 
 L’essentiel de la consommation de ce programme s’effectue en AE=CP. Néanmoins, des engagements tardifs sont intervenus en fin de gestion notamment relatifs aux crédits pédagogiques et à la formation. Cela se traduit par un différentiel de la consommation en AE et en CP dont le volume est difficilement prévisible mais reste marginal.
 
 <!-- p. 114 -->
-<!-- entete-page: 114 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -4252,7 +4150,6 @@ Les dépenses de fonctionnement s’élèvent à 11 855 952 € en AE et 11 
 Les autres dépenses de fonctionnement, soit 1 127 551 €, correspondent à des dépenses dans le domaine du numérique (micro-ordinateurs, serveurs, logiciels, maintenance) et à diverses prestations de services et d’études.
 
 <!-- p. 115 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 115 -->
 
 Par ailleurs, une subvention pour charge de service public a été versée pour un montant de 20  000 € à l’université de Paris pour le développement de recherches et de dispositifs en ligne menés par le Centre international de formation et d’outils à destination des maîtres (CIFODEM) dans les domaines de la maîtrise du langage, de l’apprentissage de la lecture et des mathématiques au collège.
 
@@ -4302,7 +4199,6 @@ Les dépenses d’intervention s’élèvent à 26 412 337 € en AE et 26 4
 <!-- /tableau -->
 
 <!-- p. 116 -->
-<!-- entete-page: 116 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 L’exécution 2022 s’élève à 20 871 173 € en AE et 20 740 946 € en CP en hors-titre 2 dont 433 762 € en AE et 435 383 € en CP au titre des fonds de concours.
 
@@ -4335,7 +4231,6 @@ Les dépenses d’intervention s’élèvent à 16 645 624 € en AE 15 689�
 Les transferts aux autres collectivités correspondent à des subventions versées à des associations, à des établissements publics et à des GIP.
 
 <!-- p. 117 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 117 -->
 
 <!-- tableau id=p117-t161 pages=117 -->
 - **Titre** : ACTION 03 – Enseignement professionnel sous statut scolaire
@@ -4378,7 +4273,6 @@ Les dépenses de fonctionnement s’élèvent à 1 208 688 € en AE et 1 21
 Les autres dépenses de fonctionnement s’élèvent à 387 685 € et correspondent à l’achat et à la maintenance de matériel informatique ainsi qu’à des marchés et conventions d’études.
 
 <!-- p. 118 -->
-<!-- entete-page: 118 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4423,7 +4317,6 @@ L’exécution 2022 s’élève à 275 771 € en AE=CP en hors-titre 2.
 Frais de déplacement : 311 € en AE=CP (cf. coûts synthétiques transversaux).
 
 <!-- p. 119 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 119 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4472,7 +4365,6 @@ Les dépenses d’intervention s’élèvent à 764 635 € en AE=CP et corres
 - à la subvention versée à la Polynésie française à hauteur de 320 397 € pour ce qui concerne les dépenses liées à l’enseignement post-baccalauréat en lycée.
 
 <!-- p. 120 -->
-<!-- entete-page: 120 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 Les autres dépenses d’intervention correspondent à des subventions versées pour un montant de 47 225 €.
 
@@ -4514,7 +4406,6 @@ Les dépenses de fonctionnement s’élèvent à 1 876 373 € en AE et 1 87
 Les autres dépenses de fonctionnement s’élèvent à 133 645 € et correspondent à diverses dépenses pédagogiques.
 
 <!-- p. 121 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 121 -->
 
 ##### DÉPENSES D’INTERVENTION
 
@@ -4559,7 +4450,6 @@ Le niveau de consommation de crédits constaté sur la seule action 06 ne reflè
 L’exécution 2022 s’élève à 3 494 223 € en AE et 3 488 114 € en CP en hors-titre 2 dont 20 727 € en AE=CP au titre des fonds de concours.
 
 <!-- p. 122 -->
-<!-- entete-page: 122 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -4613,7 +4503,6 @@ Le dispositif « Ingénieurs pour l’école » (IPE) a bénéficié d’une s
 <!-- /tableau -->
 
 <!-- p. 123 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 123 -->
 
 L’exécution 2022 s’élève à 2 294 652 € en AE et 2 293 692 € en CP en hors-titre 2.
 
@@ -4650,7 +4539,6 @@ Frais de déplacement : 2 285 139 en AE et 2 293 692 € en CP dont 9 513
 <!-- /tableau -->
 
 <!-- p. 124 -->
-<!-- entete-page: 124 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 L’exécution 2022 s’élève à 2 644 100 € en AE et 2 600 453 € en CP en hors-titre 2. Elle s’élève à 2 804 € en AE et 824 € en CP au titre du fonds de concours n° 1-2-00261 « Participations diverses dans le domaine de l’éducation ».
 
@@ -4686,7 +4574,6 @@ La somme de 112 500 € correspond au remboursement de l’avance consentie au
 <!-- /tableau -->
 
 <!-- p. 125 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 125 -->
 
 <!-- tableau id=p125-t172 pages=125 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4737,7 +4624,6 @@ Les dépenses d’intervention s’élèvent à 1 556 459 € en AE et 1 544
 - une subvention versée en faveur de la Polynésie française pour un montant de 321 487 € en AE=CP.
 
 <!-- p. 126 -->
-<!-- entete-page: 126 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p126-t161 pages=126 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 11 – Remplacement
@@ -4774,7 +4660,6 @@ L’exécution 2022 s’élève à 424 € en AE=CP en hors-titre 2.
 <!-- /tableau -->
 
 <!-- p. 127 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 127 -->
 
 <!-- tableau id=p127-t152 pages=127 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -4822,7 +4707,6 @@ Les autres dépenses de fonctionnement s’élèvent à 41 659 €.
 <!-- /tableau -->
 
 <!-- p. 128 -->
-<!-- entete-page: 128 Enseignement scolaire public du second degré Programme n° 141 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -4873,7 +4757,6 @@ Les autres dépenses de fonctionnement s’élèvent à 41 659 €.
 <!-- /tableau -->
 
 <!-- p. 129 -->
-<!-- entete-page: PLR 2022 Enseignement scolaire public du second degré Justification au premier euro Programme n° 141 129 -->
 
 <!-- p. 131 -->
 
@@ -4882,7 +4765,6 @@ Les autres dépenses de fonctionnement s’élèvent à 41 659 €.
 # PROGRAMME 230 : Vie de l'élève
 
 <!-- p. 132 -->
-<!-- entete-page: 132 Vie de l'élève Programme n° 230 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -4907,7 +4789,6 @@ L’absentéisme, mesuré à partir de 4 demi-journées d’absence non justifi�
 S’agissant des actes de violence grave signalés par les chefs d’établissement (indicateur 1.2), le taux moyen de signalements calculé sur l’année scolaire 2021-2022, pour 1 000 élèves de l’enseignement public et de l’enseignement privé sous contrat, comparé au taux moyen de signalements de 2018-2019 montre une légère hausse au collège (+0,3 point) et au LEGT (+0,6 point) et, à l’inverse, une baisse notable en LP (-2,6 points).
 
 <!-- p. 133 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 230 Vie de l'élève 133 -->
 
 Les phénomènes de violence en milieu scolaire présentent des degrés variables de gravité, allant des incivilités perturbant le climat de l’établissement jusqu’aux actes pouvant constituer des infractions pénales. Le renforcement des actions à portée éducative, au sein des établissements, contribue à désamorcer cette violence. La protection et la sécurité des personnes et des biens peuvent nécessiter l’intervention des services de police ou de gendarmerie et de la justice. Chaque académie a organisé un carré régalien au sein de ses équipes, qui intègre la coordination des équipes départementales en charge de la prévention et du suivi des violences scolaires, la lutte contre le harcèlement scolaire, le soutien au respect de la laïcité et des valeurs de la République et la lutte contre le séparatisme. Dans le cadre de la sécurisation des écoles et établissements, la formation des cadres, notamment des chefs d’établissement, se poursuit en partenariat avec le ministère de l’Intérieur. Les équipes mobiles de sécurité (EMS) leur apportent également leur concours.
 
@@ -4922,7 +4803,6 @@ Le travail conjoint du Conseil des sages de la laïcité, de l’équipe nationa
 L’encouragement à la prise de responsabilité des élèves dans les instances dédiées à leur expression les prépare à devenir des citoyens conscients des principes et des règles qui fondent la démocratie. Les élections des délégués des conseils de la vie lycéenne (CVL), organisées en octobre, au terme des semaines de l’engagement, montrent un taux de participation (indicateur 1.3) à nouveau en nette hausse en 2022 (43,8 %, +4,4 points). L’implication des chefs d’établissement et des personnels est déterminante pour promouvoir et soutenir les initiatives des élèves, dans les lycées comme dans les collèges où ont été institués les conseils de la vie collégienne.
 
 <!-- p. 134 -->
-<!-- entete-page: 134 Vie de l'élève Programme n° 230 Bilan stratégique PLR 2022 -->
 
 Le second objectif du programme « Vie de l’élève », « Promouvoir la santé des élèves et contribuer à améliorer leur qualité de vie », souligne que la santé, dans ses dimensions physique, psychique, sociale et environnementale, constitue un facteur important de la réussite éducative, car les inégalités de santé s’installent très précocement et peuvent peser sur les performances scolaires. Les enseignements et les actions engagées dans le cadre de la promotion de la santé et du bien-être relèvent aussi de la mission d’éducation à la citoyenneté de l’École. Des séances d’information et de sensibilisation sur l’enfance maltraitée, notamment sur les violences intrafamiliales à caractère sexuel, adaptées au degré de maturité des élèves, sont inscrites dans leur emploi du temps. Le second objectif de ce programme rend compte également des aides aux élèves en situation de handicap visant à favoriser leur inclusion scolaire et à améliorer leur qualité de vie.
 
@@ -4941,7 +4821,6 @@ Les pôles inclusifs d’accompagnement localisés (PIAL), généralisés sur l�
 Une école plus inclusive contribue également à la réduction des inégalités scolaires ayant pour origine des inégalités sociales. A ce titre, un élève du second degré sur quatre bénéficie d’une bourse de collège ou de lycée, dont le montant a été revalorisé de 4 % à la rentrée 2022. Dans le cadre du plan égalité des chances, deux mesures ont renforcé en 2021 l’aide apportée aux élèves boursiers : d’une part, une nouvelle revalorisation de la prime d’internat, après celle intervenue en 2020, d’autre part, l’extension de la bourse au mérite aux élèves boursiers ayant obtenu la mention « bien » ou « très bien » au DNB qui s’engagent dans une formation conduisant au certificat d’aptitude (CAP). Le téléservice bourses, alternative au dossier papier qui reste pleinement utilisable par les familles, simplifie les démarches, accélère le traitement des dossiers et permet aux établissements, dont le travail est allégé, de mieux accompagner certaines familles, notamment celles qui peuvent rencontrer des difficultés dans le dépôt de leur dossier. Depuis la rentrée 2022, la pleine mobilisation des fonds sociaux demandée aux établissements fait l’objet d’un suivi particulier.
 
 <!-- p. 135 -->
-<!-- entete-page: PLR 2022 Bilan stratégique Programme n° 230 Vie de l'élève 135 -->
 
 Depuis janvier 2022, le Pass Culture, ouvert à tous les élèves de la classe de 4e à la terminale, comporte une part collective pour permettre à chacun de bénéficier de sorties encadrées par des enseignants. Les collégiens scolarisés en éducation prioritaire bénéficient davantage de cette part collective que l’ensemble des collégiens, une évolution importante en matière de politique d’accès à la culture de publics qui en sont souvent éloignés.
 
@@ -4964,7 +4843,6 @@ Depuis janvier 2022, le Pass Culture, ouvert à tous les élèves de la classe d
 ##### INDICATEUR 2.3 : Taux de couverture des prescriptions des commissions des droits et de l'autonomie des personnes handicapées pour la scolarisation des élèves en situation de handicap
 
 <!-- p. 136 -->
-<!-- entete-page: 136 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -5023,7 +4901,6 @@ Les réalisations de janvier 2021 sont marquées par des modalités d’enseigne
 <!-- /tableau -->
 
 <!-- p. 137 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 137 -->
 
 Commentaires techniques
 
@@ -5086,7 +4963,6 @@ Les réalisations de 2022 correspondent à l’année scolaire 2022-2023.
 Faire respecter l’école, améliorer le climat scolaire et favoriser l’apprentissage de la responsabilité et de la citoyenneté est le premier objectif du programme « Vie de l’élève ». L’école est à la fois le lieu de la transmission des connaissances et celui de l’apprentissage de la citoyenneté et du partage des valeurs de la République. L’ensemble de la communauté éducative doit ainsi prévenir et traiter les problèmes d’absentéisme, de violence entre élèves et vis-à-vis des personnels et favoriser l’implication des élèves dans la vie de leur école ou de leur établissement, en particulier l’implication des lycéens dans les conseils de vie lycéenne.
 
 <!-- p. 138 -->
-<!-- entete-page: 138 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’indicateur 1.1 mesure le manquement à l’obligation scolaire constitué à partir de quatre demi-journées d’absence non justifiées par mois. Les établissements doivent suivre toutes les absences des élèves et prendre contact avec les familles pour rétablir l’assiduité.
 
@@ -5109,7 +4985,6 @@ L’indicateur 1.2 mesure la proportion d’actes de violence grave signalés pa
 Les atteintes aux personnes constituent 77 % des signalements des chefs d’établissement : la part des violences verbales (44 %) dans l’ensemble des déclarations est plus élevée que celle des violences physiques (25 %), quelle que soit la catégorie d’établissement, ce taux de violences physiques étant un peu plus important au collège (27  %) et au
 
 <!-- p. 139 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 139 -->
 
 LEGT (21 %) qu’au LP (16 %) ; 8 % des signalements sont des violences sexuelles, racket, atteintes à la vie privée, notamment via les réseaux sociaux, mais ces faits représentent 24 % des incidents graves commis par des garçons envers des filles.
 
@@ -5149,7 +5024,6 @@ Source des données  : MENJ – DGESCO.
 Champ  : enseignement public, France métropolitaine et DROM.
 
 <!-- p. 140 -->
-<!-- entete-page: 140 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2022 -->
 
 Mode de calcul :
 
@@ -5199,7 +5073,6 @@ Proportion d’élèves déclarant aimer beaucoup leur collège : question uniq
 Proportion d’élèves qui trouvent les exigences scolaires excessives : calculée sur les réponses des élèves qui déclarent trouver le travail scolaire fatigant et difficile sur une échelle composite à partir d’une question sur chaque dimension, avec 5 modalités de réponse chacune.
 
 <!-- p. 141 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 141 -->
 
 Proportion d’élèves déclarant avoir été brimés au moins une fois au collège au cours des deux derniers mois. Depuis l’enquête de 2018, le terme de brimade a été remplacé par celui de harcèlement, désormais largement utilisé en contexte scolaire et présent dans toutes les enquêtes de climat scolaire et de victimation, la question étant précédée d’une définition du harcèlement. Les valeurs présentées correspondent à la modalité de réponse « C’est arrivé une ou deux fois » (au cours des deux derniers mois).
 
@@ -5247,7 +5120,6 @@ Le taux de couverture des notifications de mise à disposition de matériels pé
 Pour les deux ensembles de sous-indicateurs, l’année 2022 correspond à l’année scolaire 2022-2023.
 
 <!-- p. 142 -->
-<!-- entete-page: 142 Vie de l'élève Programme n° 230 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -5270,7 +5142,6 @@ L’indicateur 2.3 permet d’apprécier les conditions dans lesquelles l’éco
 Alors que le nombre d’élèves en situation de handicap scolarisés dans l’enseignement public et l’enseignement privé (environ 430 000 élèves à la rentrée 2022) progresse au rythme annuel de 5 %, les prescriptions d’aide humaine (294 977 au 31 décembre 2022) ont augmenté de 6 % par rapport à fin décembre 2021 (13 % l’année précédente et 17,8 % l’année antérieure). Les prescriptions d’aide humaine mutualisée représentent 64 % des prescriptions d’aide humaine fin décembre 2022 : leur hausse annuelle (+4 %) est inférieure à celle des prescriptions d’aide humaine individuelle (+8 %), mais pour un nombre similaire de prescriptions supplémentaires (près de 16 000 au total).
 
 <!-- p. 143 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Programme n° 230 Vie de l'élève 143 -->
 
 Dans ce contexte, l’institution scolaire alloue des moyens humains d’accompagnement en hausse importante, organisés au sein de pôles inclusifs d’accompagnement localisés (PIAL), pour répondre rapidement aux besoins des élèves, en complément d’autres aides, notamment pédagogiques. Le taux de couverture global des prescriptions a légèrement baissé fin 2022, à 91,8 % (-1,2 point), en raison des difficultés de recrutement d’AESH dans certains territoires. La cible 2022 n’est donc pas atteinte.
 
@@ -5279,7 +5150,6 @@ Les accompagnants d’élèves en situation de handicap (AESH) bénéficient d�
 Le taux de couverture des prescriptions de mise à disposition de matériels pédagogiques adaptés, qui répondent aux besoins particuliers d’enfants déficients sensoriels ou moteurs scolarisés, baisse en 2022 (63 %, -4 points), à un niveau inférieur à la prévision, dans un contexte de forte hausse annuelle des prescriptions des CDAPH (+12 %).
 
 <!-- p. 144 -->
-<!-- entete-page: 144 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -5338,7 +5208,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 145 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 145 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -5389,7 +5258,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 146 -->
-<!-- entete-page: 146 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p146-t376 pages=146 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -5419,7 +5287,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 147 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 147 -->
 
 <!-- tableau id=p147-t152 pages=147 -->
 - **Titre** : FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
@@ -5460,7 +5327,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 148 -->
-<!-- entete-page: 148 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p148-t136 pages=148 -->
 - **Titre** : ARRÊTÉS DE REPORT DE FDC
@@ -5510,7 +5376,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 149 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Programme n° 230 Vie de l'élève 149 -->
 
 <!-- tableau id=p149-t164 pages=149 -->
 - **Titre** : TOTAL DES OUVERTURES ET ANNULATIONS (Y.C. FDC ET ADP)
@@ -5521,7 +5386,6 @@ Le taux de couverture des prescriptions de mise à disposition de matériels pé
 <!-- /tableau -->
 
 <!-- p. 150 -->
-<!-- entete-page: 150 Vie de l'élève Programme n° 230 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -5558,7 +5422,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 151 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 151 -->
 
 ## Justification au premier euro
 
@@ -5609,7 +5472,6 @@ L’écart entre le PLF et la LFI, soit –469 170 € en AE et en CP, s’exp
 L’amendement n° 909 adopté par l’Assemblée nationale le 9 décembre 2021 qui a minoré les crédits HT2 de 469 170 € AE=CP dans le cadre du plan des achats de l’État.
 
 <!-- p. 152 -->
-<!-- entete-page: 152 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -5644,7 +5506,6 @@ Sur le hors-titre 2 :
 - L’arrêté du 31 janvier 2022 portant report de crédits a abondé les crédits à hauteur de +2 400 234 € en AE et +2 563 886 € en CP, au titre des crédits de fonds de concours.
 
 <!-- p. 153 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 153 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -5685,7 +5546,6 @@ La loi n° 2022-1499 du 1er décembre 2022 de finances rectificatives a annulé
 La réserve sur le Titre 2 a été totalement dégelée en fin de gestion.
 
 <!-- p. 154 -->
-<!-- entete-page: 154 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ##### FONGIBILITÉ
 
@@ -5716,7 +5576,6 @@ Ce montant permet de prendre en charge la gratification des stagiaires en master
 Ce mouvement de fongibilité faisait suite à la réforme de la formation initiale des enseignants et s’élève à 320  547 € en AE=CP.
 
 <!-- p. 155 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 155 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -5760,7 +5619,6 @@ Les réalisations retracées dans ces tableaux, exprimées en ETPT intègrent l
 Les réalisations retracent, au-delà de l’impact des schémas d’emplois, un effet frictionnel variable d’une année sur l’autre lié à des variations saisonnières (sous consommation en contractuels durant les vacances scolaires, pic de remplacement...).
 
 <!-- p. 156 -->
-<!-- entete-page: 156 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 Les « Mesures de transfert en LFI » (colonne 7) retracent le cas échéant les transferts réalisés en 2022. Les transferts qui visent à ajuster les plafonds d’emplois par catégorie en fonction des constats des exécutions antérieures n’ont pas d’effet dans l’évolution des consommations.
 
@@ -5799,7 +5657,6 @@ SORTIES RÉALISÉES EN 2022
 Les 342 sorties de la catégorie « enseignants stagiaires » correspondent à la prise de fonction des CPE stagiaires, lauréats des concours de la session 2021, qui entrent dans la catégorie « personnels d’accompagnement et de suivi des élèves » à la suite de leur titularisation. Pour ces personnels, le total des sorties est légèrement inférieur à la LFI (-16 ETP).
 
 <!-- p. 157 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 157 -->
 
 Les personnels d’accompagnement et de suivi des élèves, totalisent 1 004 sorties, soit une hausse de 250 ETP par rapport à la prévision LFI, imputable pour la moitié aux départs en retraites et pour le solde aux autres départs définitifs et temporaires.
 
@@ -5841,7 +5698,6 @@ Globalement, compte tenu de sorties plus dynamiques, le solde des entrées -sort
 <!-- /tableau -->
 
 <!-- p. 158 -->
-<!-- entete-page: 158 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p158-t136 pages=158 -->
 - **Titre** : RÉPARTITION DU PLAFOND D'EMPLOIS PAR ACTION
@@ -5892,7 +5748,6 @@ PRESTATIONS SOCIALES EMPLOYEURS
 Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 17,3 M€, en baisse de 1,9 M€ par rapport à 2021.
 
 <!-- p. 159 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 159 -->
 
 <!-- tableau id=p159-t177 pages=159 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -5946,7 +5801,6 @@ les moindres CDIsations d’AESH (-5,1 M€) ;
 - des variations sur diverses dépenses (prestations, autres indemnités et cotisations sociales).
 
 <!-- p. 160 -->
-<!-- entete-page: 160 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p160-t164 pages=160 -->
 - **Titre** : COÛTS ENTRÉE-SORTIE
@@ -5984,14 +5838,12 @@ Cette enveloppe a permis de mettre en œuvre des mesures visant à revaloriser l
 Cette enveloppe a également permis de revaloriser les accompagnants d’élèves en situation de handicap pour un montant total de 26 M€ (grille indiciaire rehaussée avec progression automatique tous les trois ans, instaurée en septembre 2021) ainsi que les agents de la filière médico-sociale (médecins scolaires, assistants et conseillers techniques de service social et infirmiers). En particulier, outre une revalorisation indemnitaire, les infirmiers ont bénéficié d’une rénovation de leur grille indiciaire dans le cadre de la transposition du Ségur de la santé (7,3 M€).
 
 <!-- p. 161 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 161 -->
 
 La revalorisation de l’indemnité de sujétions en REP+ engagée en 2018 est par ailleurs conduite à son terme, avec l’extension en année pleine de la hausse engagée en septembre 2021 et la création d’une part modulable, pour la relever d’un montant allant jusqu’à +3 000 € nets annuels (0,6 M€).
 
 Cette enveloppe a enfin financé la poursuite de la mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (0,2 M€).
 
 <!-- p. 162 -->
-<!-- entete-page: 162 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -6037,7 +5889,6 @@ Depuis la transformation en 2020 des derniers contrats aidés sur mission d’as
 - amélioration des conditions d’accès à la validation des acquis de l’expérience ;
 
 <!-- p. 163 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 163 -->
 
 La masse salariale des AESH en 2022 se décompose en :
 
@@ -6062,7 +5913,6 @@ Comme en 2020 et 2021, la crise sanitaire a conduit le ministère à réaliser d
 - Le dispositif « ma classe à la maison », financé à hauteur de 0,5 M€ sur la période de janvier à juin 2022, mis en œuvre par le CNED pour assurer une continuité pédagogique dans les cas de confinement des élèves et/ou des enseignants.
 
 <!-- p. 164 -->
-<!-- entete-page: 164 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p164-t164 pages=164 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -6096,12 +5946,10 @@ Comme en 2020 et 2021, la crise sanitaire a conduit le ministère à réaliser d
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 165 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 165 -->
 
 L’essentiel des consommations sur ce programme s’effectue en AE = CP. Néanmoins, des engagements tardifs peuvent intervenir en fin de gestion ; ce qui se traduit chaque année par un différentiel de la consommation en AE et CP dont le volume n’est pas prévisible mais qui reste très marginal.
 
 <!-- p. 166 -->
-<!-- entete-page: 166 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -6149,7 +5997,6 @@ Cette dépense se décompose comme suit :
 - les rentes : conformément aux dispositions du titre IV du code de la sécurité sociale, 12 780 930 € en AE et 12 830 364 € en CP ont été versés sous forme d’arrérages de rentes aux anciens élèves ayant eu des accidents avant 1985. Les rentes concernent 5 763 élèves. Le montant moyen de la rente est de 2 226 € ;
 
 <!-- p. 167 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 167 -->
 
 - les cotisations : 4 415 789 € en AE et CP ont été payés aux URSSAF pour assurer les élèves au titre des accidents du travail pendant le temps scolaire.
 
@@ -6200,7 +6047,6 @@ S’inscrivent également dans les dépenses d’intervention (en CP) :
 - la Convention ASP de gestion CUI-PEC : 11 239 934 €
 
 <!-- p. 168 -->
-<!-- entete-page: 168 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ##### Subventions versées au titre des personnels d’assistance éducative : 1 586 653 594 € en AE et 1 586 667 459 € en CP
 
@@ -6245,7 +6091,6 @@ Les dépenses réalisées se répartissent comme suit :
 - fonds de vie lycéenne (FVL) : 1 079 998 € en CP.
 
 <!-- p. 169 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 169 -->
 
 Les crédits ainsi affectés permettent de financer des actions d’information et de sensibilisation, ainsi que la diffusion de brochures et de supports pédagogiques.
 
@@ -6290,7 +6135,6 @@ Depuis la rentrée 2021, il ne subsiste que 1 500 contrats aidés correspondant
 <!-- /tableau -->
 
 <!-- p. 170 -->
-<!-- entete-page: 170 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 Corrigée des erreurs d’imputation, l’exécution de l’action 2 s’élève à 4 717 317 € en AE et 4 688 625 € en CP.
 
@@ -6313,7 +6157,6 @@ En vertu de cette loi, l’État a institué le principe du versement annuel d�
 En 2022, 9 villes ont été destinataires de cette subvention versée par les académies concernées : Bordeaux, Grenoble, Lyon, Villeurbanne, Nantes, Nice, Paris, Strasbourg ainsi que la commune de La Courneuve depuis 2022. Le dispositif s’étend, à l’instar de la convention établie par l’académie de Créteil avec la ville de la Courneuve, afin de répondre aux difficultés de recrutement de médecins scolaires.
 
 <!-- p. 171 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 171 -->
 
 <!-- tableau id=p171-t161 pages=171 -->
 - **Titre** : ACTION 03 – Inclusion scolaire des élèves en situation de handicap
@@ -6357,7 +6200,6 @@ Prévue en LFI à hauteur de 23 300 000 €, la dépense en CP s’élève à
 A la rentrée scolaire 2022, dans l’enseignement public, 37 610 élèves ont bénéficié d’un équipement adapté, soit une augmentation de 5 % par rapport à l’année scolaire 2021-2022.
 
 <!-- p. 172 -->
-<!-- entete-page: 172 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ##### Accompagnement spécialisé des élèves en situation de handicap : 1 345 205 € en AE et 1 342 255 € en CP
 
@@ -6404,7 +6246,6 @@ Les crédits dédiés à la rémunération des AESH sur le hors titre 2 sont pr
 Les subventions de fonctionnement versées aux MDPH se sont élevées à 336 756 € en 2022.
 
 <!-- p. 173 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 173 -->
 
 <!-- tableau id=p173-t161 pages=173 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 04 – Action sociale
@@ -6445,7 +6286,6 @@ DÉPENSES D’INTERVENTION
 Les dépenses d’intervention, après correction des erreurs d’imputation s’élèvent à 787 475 188 € en AE et 787 762 844 € en CP. Ces dépenses concernent le financement des bourses d’études allouées aux élèves pour un montant de 725 213 043 € en CP et les fonds sociaux pour un montant de 47 743 233 € en CP. La gestion du dispositif « Petits déjeuners » est incluse dans les dépenses d’intervention, soit 14 806 568 € en CP.
 
 <!-- p. 174 -->
-<!-- entete-page: 174 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ##### Transferts aux ménages (catégorie 61) : 772 984 435 € en AE et 772 956 276 € en CP
 
@@ -6490,7 +6330,6 @@ S’agissant de l’utilisation des fonds sociaux en 2021, il ressort de l’enq
 L’enquête menée auprès des EPLE montre également une mobilisation des reliquats en EPLE. Pour mémoire, les reliquats disponibles en fin de gestion 2021 s’élèvent à 52,2 M€ contre 53,6 M€ au 31 décembre 2020 (-2,6 %).
 
 <!-- p. 175 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 175 -->
 
 ##### TRANSFERTS AUX COLLECTIVITÉS LOCALES (CATÉGORIE 63) : 14 490 753 € en AE ET 14 806 568 € en CP
 
@@ -6534,7 +6373,6 @@ La dépense constatée en 2022 est de 14,8 M€ en CP et augmente de 90,7 % pa
 <!-- /tableau -->
 
 <!-- p. 176 -->
-<!-- entete-page: 176 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 Corrigée des erreurs d’imputation, l’exécution de l’action 5 s’élève à 20 000 149 € en AE et 19 947 698 € en CP.
 
@@ -6586,7 +6424,6 @@ Les subventions allouées en 2022 correspondent à :
 Conformément aux dispositions de la convention du 14 novembre 2011, il est prévu de rembourser à la collectivité départementale de Mayotte la rémunération des 50 agents du département mis à disposition des lycées et collèges exerçant les fonctions de TOS. En 2022, cette dépense s’est élevée à 2 994 950 €.
 
 <!-- p. 177 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 177 -->
 
 <!-- tableau id=p177-t178 pages=177 -->
 - **Titre** : ACTION 06 – Actions éducatives complémentaires aux enseignements
@@ -6634,7 +6471,6 @@ DÉPENSES D’INTERVENTION
 Les dépenses d’intervention s’élèvent à 193 959 557 € en AE et 167 389 257 € en CP après retraitement des erreurs d’imputation.
 
 <!-- p. 178 -->
-<!-- entete-page: 178 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ##### TRANSFERTS AUX MÉNAGES (CATÉGORIE 61) : 45 000 000 € en AE et 18 000 000 € en CP
 
@@ -6667,7 +6503,6 @@ En 2022, une subvention de 50 876 091 € a été versé à l’ASP à ce tit
 Le décret n° 2017-1108 du 27 juin 2017 est venu assouplir les conditions d’organisation de la semaine scolaire en permettant aux communes de choisir une organisation du temps scolaire sur quatre jours. Le nombre de communes ayant opté pour cette organisation à la rentrée 2022 a baissé entraînant une réduction du montant consacré au versement de l’acompte 2022-2023 à 13,68 M€ par rapport à 2021-2022. Par ailleurs cette baisse du niveau de subvention devrait se poursuivre en vue de l’extinction progressive de ce dispositif à l’horizon 2025.
 
 <!-- p. 179 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 179 -->
 
 ##### Dispositif « école ouverte » : 22 980 811 € en AE et 23 112 806 € en CP
 
@@ -6702,7 +6537,6 @@ Dans l’objectif de renforcer le goût et la pratique de la lecture chez les é
 Mis en place dans le contexte de la crise sanitaire, ce dispositif, assuré par le centre national d’enseignement à distance (CNED), a permis d’offrir aux élèves une solution de continuité pédagogique durant la crise sanitaire. En effet, dès le début de la pandémie en 2020, le CNED a mis à disposition des élèves et des enseignants trois plateformes pédagogiques, permettant de couvrir les différents niveaux d’enseignement.
 
 <!-- p. 180 -->
-<!-- entete-page: 180 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 Ces plateformes ont permis aux élèves de réviser leurs cours, grâce à un ensemble de parcours conformes aux programmes : activités en ligne, séances de cours, exercices, ressources en langues vivantes...
 
@@ -6745,7 +6579,6 @@ Ce dispositif est cofinancé par le ministère de l’intérieur. Ces crédits o
 Une somme de 4 431 029 € en CP a été attribuée aux EPLE en crédits d’intervention pour apporter un complément de moyens au dispositif « Devoirs faits » essentiellement assuré par des enseignants, des assistants d’éducation et des volontaires du service civique ainsi que des étudiants dans le cadre du dispositif e-devoirs faits, mis en place en 2021 afin de permettre l’accès à ce dispositif à distance.
 
 <!-- p. 181 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 181 -->
 
 Ces crédits permettent également le maintien de l’accompagnement éducatif proposé aux élèves volontaires des écoles et collèges de l’éducation prioritaire dans les domaines suivants :
 
@@ -6792,7 +6625,6 @@ Par ailleurs, des conventions annuelles d’objectifs ont été signées avec l�
 <!-- /tableau -->
 
 <!-- p. 182 -->
-<!-- entete-page: 182 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p182-t114 pages=182 -->
 | ÉTABLISSEMENTS PUBLICS |  |  |
@@ -6830,7 +6662,6 @@ Par ailleurs, des conventions annuelles d’objectifs ont été signées avec l�
 <!-- /tableau -->
 
 <!-- p. 183 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Programme n° 230 Vie de l'élève 183 -->
 
 <!-- tableau id=p183-t178 pages=183 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 07 – Scolarisation à 3 ans
@@ -6870,7 +6701,6 @@ Au 31 décembre 2022, 345 communes ont perçu une attribution de ressources comp
 Au total, 47 453 933 € en AE et 47 322 858 € en CP ont été délégués aux académies dont 26 523 290 € au titre de l’année scolaire 2020-2021 dont 23 578 648 € en reconduction du montant attribué en 2019-2020 sans demande de réévaluation.
 
 <!-- p. 184 -->
-<!-- entete-page: 184 Vie de l'élève Programme n° 230 Justification au premier euro PLR 2022 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -6915,7 +6745,6 @@ Au total, 47 453 933 € en AE et 47 322 858 € en CP ont été délégu�
 # PROGRAMME 139 : Enseignement privé du premier et du second degrés
 
 <!-- p. 186 -->
-<!-- entete-page: 186 Enseignement privé du premier et du second degrés Programme n° 139 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -6936,7 +6765,6 @@ La loi de finances initiale pour 2022 n’a prévu aucune suppression d’emploi
 L’année 2022 s’est caractérisée par la poursuite et le renforcement des dispositifs déployés les années précédentes dans les écoles et établissements d’enseignement privés sous contrat, en faveur de la réussite de tous les élèves. Après deux années scolaires marquées par la crise sanitaire, l’objectif est désormais de mesurer et de pallier les impacts de cette crise sanitaire sur les trajectoires individuelles des élèves. Leur bien-être et leur santé mentale constituent d’autant plus des enjeux majeurs à l’école, qu’elle doit faire face à une recrudescence de phénomènes de harcèlement entre élèves. Le déploiement du programme de lutte contre le harcèlement à l’école (pHARE) a été ainsi rendu obligatoire depuis la rentrée 2022 dans tous les collèges et toutes les écoles élémentaires dans l’enseignement public comme dans l’enseignement privé sous contrat.
 
 <!-- p. 187 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Bilan stratégique Programme n° 139 187 -->
 
 ##### RÉCAPITULATION DES OBJECTIFS ET DES INDICATEURS DE PERFORMANCE
 
@@ -6971,7 +6799,6 @@ L’année 2022 s’est caractérisée par la poursuite et le renforcement des d
 ##### INDICATEUR 4.2 : Nombre d'académies bénéficiant d'une dotation en personnels équilibrée
 
 <!-- p. 188 -->
-<!-- entete-page: 188 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -7020,7 +6847,6 @@ L’indicateur relatif à l’évaluation de CE2 a été renseigné au RAP 2020.
 <!-- /tableau -->
 
 <!-- p. 189 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 189 -->
 
 Commentaires techniques
 
@@ -7071,7 +6897,6 @@ Les réalisations 2020 se situent, pour les deux composantes de cet indicateur, 
 Concernant l’indicateur 1.2 « Proportion d’élèves maîtrisant, en fin de sixième, les principales composantes du domaine 1 « les langages pour penser et communiquer » du socle commun », la réalisation 2021 se situe, pour les deux composantes de cet indicateur, en deçà de la prévision qui avait été réalisée. Pour la composante « comprendre, s’exprimer en utilisant la langue française à l’oral et à l’écrit », cette proportion, qui s’élève à 90,2 % sur le champ de l’enseignement privé sous contrat, est inférieure de 0,8 point à la prévision faite au PAP 2021, soit une réalisation très légèrement inférieure. Pour information, cette proportion s’élevait à 89,8 % lors de l’évaluation conduite en 2018.
 
 <!-- p. 190 -->
-<!-- entete-page: 190 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2022 -->
 
 S’agissant de la composante « Comprendre, s’exprimer en utilisant les langages mathématiques, scientifiques et informatiques », le résultat 2021 est, quant à lui, nettement en-dessous de la prévision effectuée puisque la proportion d’élèves qui la maîtrise, en fin de sixième, est, pour l’ensemble des établissements privés sous contrat, de 84,9  %, soit 8,1 points de moins que la prévision qui avait été fixée au PAP 2021. Pour information, la réalisation s’élevait à 86,9  % lors de l’évaluation conduite en 2018. La prochaine mesure de l’indicateur 1.2 sera évaluée en 2024, ce qui rend sans objet la réalisation 2022.
 
@@ -7088,7 +6913,6 @@ Les actions menées en faveur de la réussite des élèves rencontrant des diffi
 - des dispositifs innovants visant à inscrire les apprentissages dans une continuité avec les temps non scolaires tels que les stages de remise à niveau durant les vacances scolaires, les stages de réussite ou encore le dispositif dit « Vacances apprenantes - École ouverte » qui a fait l’objet d’une reconduction à l’été 2021 afin de permettre aux élèves (du CP à la terminale) de bénéficier de soutien scolaire et d’activités pédagogiques diversifiées pendant les vacances.
 
 <!-- p. 191 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 191 -->
 
 #### OBJECTIF
 
@@ -7145,7 +6969,6 @@ Commentaires techniques
 Source des données  : MENJ–DEPP
 
 <!-- p. 192 -->
-<!-- entete-page: 192 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2022 -->
 
 Champ  : enseignement privé sous contrat, France métropolitaine + DROM
 
@@ -7204,7 +7027,6 @@ Ainsi, pour le CAP, l’indicateur se fonde sur les taux d’accès de 1re ann�
 En ce qui concerne l’apprentissage, les réalisations de l’année N ne sont connues qu’au 4 e trimestre de l’année N+1 (4e trimestre 2023 pour les taux d’accès 2022).
 
 <!-- p. 193 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 193 -->
 
 #### INDICATEUR
 
@@ -7245,7 +7067,6 @@ La proportion de filles ayant choisi la spécialité Mathématiques en terminale
 S’agissant des autres sous-indicateurs, ceux-ci connaissent tous des réalisations 2022 supérieures à celles observées en 2021 et dessinent une tendance de hausse progressive et structurelle. Le sous-indicateur 2.2.1 « Proportion de filles en terminale STI2D » (7,4 %) est en hausse de 0,2 point par rapport à la réalisation 2021 (7,2 %). A l’instar de ce sous-indicateur, la réalisation 2022 du sous-indicateur 2.2.2 « Proportion de garçons en terminale ST2S » (16,1 %) connaît également une progression (+0,7 point par rapport à l’année 2021), de même que le sous-indicateur 2.2.4 « Proportion de garçons en terminale professionnelle des spécialités plurivalentes sanitaires et sociales  » (11,2 % en 2022 soit +0,3 point par rapport à l’année 2021).
 
 <!-- p. 194 -->
-<!-- entete-page: 194 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ces résultats attestent, à travers l’émergence de cette tendance positive, de la pertinence et de la nécessité de poursuivre et d’intensifier les dispositifs mis en place, au cours des dernières années, et qui s’inscrivent dans l’objectif de concourir au renforcement de la mixité dans les différentes filières (dont l’éducation au respect mutuel, « parcours d’avenir », les programmes d’enseignement tels que l’enseignement moral et civique destiné à lutter contre les stéréotypes de genre pour aboutir à l’égalité professionnelle des hommes et des femmes, …).
 
@@ -7262,7 +7083,6 @@ La proportion d’élèves en retard à l’entrée en troisième a connu une di
 En outre, toujours dans ce but de favoriser la fluidité des parcours scolaires, l’article D. 331-62 du code de l’éducation prévoit que le redoublement ne peut être décidé par le chef d’établissement qu’à titre exceptionnel. Depuis 2018, le dispositif de prévention et d’accompagnement de la mise en œuvre du redoublement est déployé afin d’identifier et de résoudre les difficultés d’apprentissage le plus tôt possible (décret n° 2018-119 du 20 février 2018 relatif au redoublement). Ainsi, des mesures d’accompagnement pédagogique sont mises en place en cours d’année scolaire lorsque des difficultés importantes d’apprentissage sont détectées. Le redoublement ne peut intervenir que lorsque ces mesures n’ont pas permis de résoudre les difficultés constatées, et après une phase de dialogue avec les élèves concernés et leurs représentants légaux.
 
 <!-- p. 195 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 195 -->
 
 #### OBJECTIF
 
@@ -7325,7 +7145,6 @@ Il s’agit des bacheliers inscrits dans un établissement d’enseignement sup�
 - Numérateur : 100 x bacheliers de la session N inscrits en formation initiale dans un établissement d’enseignement supérieur public et privé, dans une des quatre filières que sont l’université, l’IUT, une STS ou une CPGE, l’année scolaire N / N+1 (En STS, il n’est pas tenu compte des poursuites d’études des bacheliers (toutes séries) par voie d’apprentissage)
 
 <!-- p. 196 -->
-<!-- entete-page: 196 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2022 -->
 
 - Dénominateur : bacheliers session N appartenant à une PCS défavorisée, hors bacheliers agricoles.
 
@@ -7387,7 +7206,6 @@ Source des données  : Ministère du Travail, de l’emploi et de l’insertion
 Champ : Sortants en année N d’une dernière année de formation professionnelle en lycée public ou privé sous contrat, six mois après la fin des études ; FM + DROM hors Mayotte. Les formations prises en compte sont les CAP, baccalauréats professionnels, BTS, Mentions complémentaires de niveau IV et V dispensés dans les EPLE publics et privés sous contrat sous tutelle du ministère de l’éducation nationale.
 
 <!-- p. 197 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 197 -->
 
 Mode de calcul  : Le dispositif InserJeunes permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée ou en apprentissage. Par l’appariement de fichiers de suivi des scolarités et des Déclarations Sociales Nominatives, il permet de déterminer si les élèves inscrits en année terminale d’une formation professionnelle sont sortis du système éducatif ou s’ils poursuivent leurs études, que ce soit en apprentissage ou en voie scolaire, dans le secondaire ou le supérieur en France. Sont considérés comme sortants les élèves qui ne sont plus inscrits en formation l’année scolaire suivante. Puis, pour les sortants, il permet de déterminer s’ils occupent un emploi salarié 6 mois après la sortie.
 
@@ -7424,7 +7242,6 @@ L’indicateur 3.2 « Taux d’emplois 6 mois après la sortie de formation sel
 Il est basé sur le dispositif InserJeunes, qui permet de rendre compte de l’insertion professionnelle des sortants de formation professionnelle en lycée. La première mesure du taux d’emploi, utilisée pour cet indicateur, est réalisée 6 mois après la sortie de formation, puis renouvelée 12, 18 et 24 mois après cette sortie. Outre les taux d’emploi après la sortie de formation, le dispositif InserJeunes constitue un outil permettant aux jeunes de mieux préparer leur projet de formation, dans la mesure où il permet de calculer et de diffuser (sous réserve d’effectifs suffisants) pour chaque établissement des indicateurs relatifs aux taux de poursuite d’études, d’interruption en cours de formation, et à la valeur ajoutée de l’établissement sur le taux d’emploi.
 
 <!-- p. 198 -->
-<!-- entete-page: 198 Enseignement privé du premier et du second degrés Programme n° 139 Objectifs et indicateurs de performance PLR 2022 -->
 
 Les réalisations 2021 ont révélé que le taux d’emploi est corrélé avec le niveau d’éducation. Les taux légèrement à la hausse en 2022 laissent envisager une évolution positive dans les années à venir bien que les prévisions n’aient pas été réalisées. Seul le taux d’emploi des élèves issus des sections de techniciens supérieurs et n’ayant pas obtenu leur diplôme régresse entre 2021 et 2022 pour la deuxième année consécutive (46,6 % en 2022 contre 47,2 % en 2021 et 49 % en 2020).
 
@@ -7464,7 +7281,6 @@ L’enquête en ligne DEPP – DGESCO sur la scolarisation des élèves en situa
 Sous-indicateurs 2 et 5 : le nombre de notifications d’affectation en ULIS école ou en ULIS est donné pour information, de manière à pouvoir interpréter l’évolution du taux de couverture ; il est disponible en janvier n+1 pour l’année scolaire n/n+1.
 
 <!-- p. 199 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Objectifs et indicateurs de performance Programme n° 139 199 -->
 
 Sous-indicateurs 3, 6, 7 et 8 : les proportions d’élèves en situation de handicap parmi les élèves sont calculées ainsi : 100 x nombre d’élèves en situation de handicap / nombre total d’élèves. Ces proportions connaissent un plafond mécanique, lié à la part de ces élèves dans la population globale ; elles sont donc données pour information et ne sauraient être assorties d’un ciblage.
 
@@ -7513,7 +7329,6 @@ Comme indiqué au PAP 2022, l’indicateur qui avait pour objectif de mesurer la
 Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bénéficiant d’une dotation en personnels équilibrée. En 2022, comme en 2021, les moyens de l’enseignement privé demeurent répartis équitablement sur l’ensemble du territoire : 21 académies sur 30 se situent dans les limites préconisées pour garantir un taux d’encadrement comparable à la moyenne nationale du secteur.
 
 <!-- p. 200 -->
-<!-- entete-page: 200 Enseignement privé du premier et du second degrés Programme n° 139 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -7556,7 +7371,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 <!-- /tableau -->
 
 <!-- p. 201 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 201 -->
 
 <!-- tableau id=p201-t164 pages=201 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -7630,7 +7444,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 <!-- /tableau -->
 
 <!-- p. 202 -->
-<!-- entete-page: 202 Enseignement privé du premier et du second degrés Programme n° 139 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p202-t433 pages=202 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -7666,7 +7479,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 <!-- /tableau -->
 
 <!-- p. 203 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 203 -->
 
 <!-- tableau id=p203-t152 pages=203 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -7703,7 +7515,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 <!-- /tableau -->
 
 <!-- p. 204 -->
-<!-- entete-page: 204 Enseignement privé du premier et du second degrés Programme n° 139 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -7747,7 +7558,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 <!-- /tableau -->
 
 <!-- p. 205 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement privé du premier et du second degrés Programme n° 139 205 -->
 
 <!-- tableau id=p205-t164 pages=205 -->
 - **Titre** : DÉCRETS DE TRANSFERT
@@ -7776,7 +7586,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 <!-- /tableau -->
 
 <!-- p. 206 -->
-<!-- entete-page: 206 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 ## Justification au premier euro
 
@@ -7823,7 +7632,6 @@ Le nouvel indicateur 4.2 (anciennement 4.3) indique le nombre d’académies bé
 Total des autorisations de fongibilité asymétrique délivrées au programme : 1 633 €.
 
 <!-- p. 207 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 207 -->
 
 <!-- tableau id=p207-t136 pages=207 -->
 - **Titre** : PASSAGE DU PLF À LA LFI
@@ -7860,7 +7668,6 @@ Divers mouvements réglementaires sont intervenus en cours de gestion 2022, tant
 - L’arrêté du 18 février 2022 portant report de crédits a abondé le programme à hauteur de 2 310 931 € en AE et 2 494 074 € en CP au titre des dépenses qui n’ont pu être réalisées avant la date limite de fin de gestion.
 
 <!-- p. 208 -->
-<!-- entete-page: 208 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -7900,7 +7707,6 @@ Des mesures de fongibilité asymétrique, pour un montant de 1 633 € en AE=C
 <!-- /tableau -->
 
 <!-- p. 209 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 209 -->
 
 <!-- tableau id=p209-t152 pages=209 -->
 - **Unité** : (en ETPT)
@@ -7940,7 +7746,6 @@ Cette sous-consommation du plafond est enfin liée, en partie, à des facteurs t
 <!-- /tableau -->
 
 <!-- p. 210 -->
-<!-- entete-page: 210 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 RÉPARTITION DES EFFECTIFS
 
@@ -7981,7 +7786,6 @@ Globalement, les entrées réalisées sont supérieures de 2 082 ETP aux prév
 <!-- /tableau -->
 
 <!-- p. 211 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 211 -->
 
 <!-- tableau id=p211-t127 pages=211 -->
 - **Unité** : (en ETP)
@@ -8037,7 +7841,6 @@ Les 2 168 ETPT de l’action 10 Formation initiale et continue « des enseign
 <!-- /tableau -->
 
 <!-- p. 212 -->
-<!-- entete-page: 212 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 COMPTE D’AFFECTATION SPÉCIALE DES PENSIONS
 
@@ -8089,7 +7892,6 @@ Cette variation peut notamment s’expliquer par l’augmentation des prolongati
 La ligne « Débasage de dépenses au profil atypique » correspond principalement à la dépense 2021 liée au versement de l’indemnité de garantie individuelle du pouvoir d’achat (GIPA) (-0,9 M€), aux retenues pour faits de grèves constatées en 2021 (+0,4 M€), aux rétablissements de crédits (+9,8 M€), aux impacts de la crise sanitaire non soclés en 2022 (-12,8 M€) et aux mouvements sur la trésorerie du régime temporaire de retraite des enseignants du privé (RETREP 64 M€).
 
 <!-- p. 213 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 213 -->
 
 Le schéma d’emplois impacte l’exécution 2022 pour -20,0 M€, en raison notamment de la baisse des effectifs de titulaires et les moindres rendements des concours.
 
@@ -8140,7 +7942,6 @@ Les coûts globaux sont calculés à partir de l’exécution des emplois de cha
 <!-- /tableau -->
 
 <!-- p. 214 -->
-<!-- entete-page: 214 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 Au total en 2022, les personnels relevant du programme 139 ont bénéficié de mesures catégorielles à hauteur de 75 M€ (hors CAS pensions).
 
@@ -8151,7 +7952,6 @@ Cette enveloppe a également permis d’améliorer la prise en compte de l’exp
 Elle a enfin financé la poursuite de la mise en œuvre du protocole Parcours professionnels, carrières et rémunérations (2,9 M€).
 
 <!-- p. 215 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 215 -->
 
 <!-- tableau id=p215-t164 pages=215 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -8185,7 +7985,6 @@ Elle a enfin financé la poursuite de la mise en œuvre du protocole Parcours pr
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 216 -->
-<!-- entete-page: 216 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -8220,7 +8019,6 @@ NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 *
 <!-- /tableau -->
 
 <!-- p. 217 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 217 -->
 
 <!-- tableau id=p217-t152 pages=217 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8260,7 +8058,6 @@ La consommation retracée ici au titre des dépenses de fonctionnement correspon
 <!-- /tableau -->
 
 <!-- p. 218 -->
-<!-- entete-page: 218 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p218-t161 pages=218 -->
 - **Titre** : ACTION 04 – Enseignement général et technologique en lycée
@@ -8305,7 +8102,6 @@ La consommation retracée ici au titre des dépenses de fonctionnement correspon
 <!-- /tableau -->
 
 <!-- p. 219 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 219 -->
 
 <!-- tableau id=p219-t180 pages=219 -->
 - **Titre** : ACTION 06 – Enseignement post-baccalauréat en lycée
@@ -8350,7 +8146,6 @@ La consommation retracée ici au titre des dépenses de fonctionnement correspon
 <!-- /tableau -->
 
 <!-- p. 220 -->
-<!-- entete-page: 220 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p220-t180 pages=220 -->
 - **Titre** : ACTION 08 – Actions sociales en faveur des élèves
@@ -8399,7 +8194,6 @@ La dépense se répartit comme suit sur l’année civile :
 Les versements des fonds sociaux sont destinés à apporter une aide exceptionnelle aux familles défavorisées dont les enfants sont scolarisés au sein des collèges ou lycées d’enseignement privé sous contrat.
 
 <!-- p. 221 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 221 -->
 
 La dépense se répartit comme suit :
 
@@ -8439,7 +8233,6 @@ Les dépenses de fonctionnement, corrigées des erreurs d’imputation s’élè
 - la participation de l’État, dans le cadre de marchés et d’une convention, au financement de la généralisation de la certification attestant du niveau de compétence atteint en anglais et en espagnol par les lycéens des établissements privés d’enseignement privé sous contrat pour un montant de 100 517 € en AE et 86 252 € en CP (cf. infra, dépenses pédagogiques) ;
 
 <!-- p. 222 -->
-<!-- entete-page: 222 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 - une subvention, non prévue en LFI, dans le cadre du financement de la création d’une offre supplémentaire de quatre langues régionales pour les élèves, scolarisés dans les classe des lycées d’enseignement privés sous contrat, délivrés à distance par l’opérateur « Centre national d’enseignement à distance » (CNED), pour un montant de 89 333 € en AE et en CP (cf. infra « récapitulation des crédits et emplois alloués aux opérateurs de l’État ») ;
 
@@ -8482,7 +8275,6 @@ Cette participation aux dépenses pédagogiques a couvert le financement des dis
 - les actions culturelles ;
 
 <!-- p. 223 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 223 -->
 
 - le remboursement au Centre français d’exploitation du droit de copie (CFC) des droits liés à la reproduction des œuvres protégées ;
 
@@ -8524,7 +8316,6 @@ La loi du 13 août 2004 relative aux libertés et responsabilités locales dispo
 Le contrat en vigueur signé le 22 décembre 2016 entre l’État et le Centre français d’exploitation du droit de copie (CFC) et la Société des éditeurs et auteurs de musique (SEAM) a été renouvelé par l’avenant du 22 décembre 2020 pour la période allant du 1er janvier 2021 au 31 décembre 2024. Il permet aux enseignants des écoles publiques et privées sous contrat d’association de recourir à la reprographie d’œuvres protégées.
 
 <!-- p. 224 -->
-<!-- entete-page: 224 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 La circulaire du 19 mars 2021, relative à la mise en œuvre du contrat du 22 décembre 2016 concernant la reproduction par reprographie d’œuvres protégées dans les établissements d’enseignement du premier degré public et privé sous contrat, vient présenter et détailler les modalités de mise en œuvre de ce contrat.
 
@@ -8557,7 +8348,6 @@ L’État prend à sa charge le paiement des droits dus aux auteurs du fait de l
 La prise en charge de ces droits pour les établissements privés sous contrat, en application de la règle de parité, s’est élevée en 2022 à 172 676 € en AE et 172 678 € en CP, soit une réalisation très légèrement inférieure aux crédits inscrits en loi de finances initiale (175 100 €).
 
 <!-- p. 225 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 225 -->
 
 - Fonds de concours n° 1-2-00646 « Investissement d’avenir : participations aux dépenses hors titre 2 du programme 139 » du plan « France 2030 » : -25 546 € en AE et -25 800 € en CP
 
@@ -8596,7 +8386,6 @@ Lorsque l’enseignement est interrompu du fait d’une grève, l’accueil des 
 <!-- /tableau -->
 
 <!-- p. 226 -->
-<!-- entete-page: 226 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 Les dépenses de fonctionnement, corrigées des erreurs d’imputation, correspondent à la gratification des élèves stagiaires et s’élèvent, pour l’année 2022, à 518 035 € en AE et 550 453 € en CP (dépense non prévue en LFI).
 
@@ -8629,7 +8418,6 @@ Conformément aux crédits inscrits en loi de finances, elle permet également d
 Par ailleurs, le montant de la subvention inclut également une dotation de 1 600 000 € destinée à la mise en œuvre du schéma directeur de la formation continue tel que prévu en LFI.
 
 <!-- p. 227 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 227 -->
 
 Cette subvention a été versée à hauteur de 95 % à FORMIRIS, fédération des associations pour la formation et la promotion professionnelles dans l’enseignement catholique. En 2021-2022, cette fédération a consacré une partie de cette subvention à hauteur de 5,3 M€ au remboursement des frais annexes (repas et hébergement) auprès des maîtres ayant participé aux actions de formation en présentiel. Par ailleurs, 274 477 € ont été destinés au financement de la formation continue en Nouvelle-Calédonie.
 
@@ -8664,7 +8452,6 @@ Cette subvention a été versée à hauteur de 95 % à FORMIRIS, fédération d
 <!-- /tableau -->
 
 <!-- p. 228 -->
-<!-- entete-page: 228 Enseignement privé du premier et du second degrés Programme n° 139 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p228-t152 pages=228 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -8714,7 +8501,6 @@ Ces dépenses d’action sociale financent les aides mises en place au bénéfic
 Les visites médicales obligatoires de contrôle, d’expertise et d’embauche des enseignants des établissements privés sous contrat (hors accidents de service et maladies professionnelles) effectuées par un médecin sans lien juridique avec l’État sont assimilées à des prestations de service.
 
 <!-- p. 229 -->
-<!-- entete-page: PLR 2022 Enseignement privé du premier et du second degrés Justification au premier euro Programme n° 139 229 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -8738,7 +8524,6 @@ Une subvention pour charges de service public a été versée au CNED pour un mo
 # PROGRAMME 214 : Soutien de la politique de l'éducation nationale
 
 <!-- p. 232 -->
-<!-- entete-page: 232 Soutien de la politique de l'éducation nationale Programme n° 214 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -8777,7 +8562,6 @@ Les ressources du programme 214 ont pour finalité d’améliorer les résultats
 ##### Dans le cadre de la réforme territoriale de l’État dont la finalité a été rappelée par la circulaire interministérielle du 12 juin 2019, une nouvelle gouvernance dans les services déconcentrés des MENJ-MESR-MSJOP a progressivement été
 
 <!-- p. 233 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Bilan stratégique Programme n° 214 233 -->
 
 mise en œuvre sur la période 2020-2022. Elle doit permettre un renforcement du pilotage du système éducatif, notamment à travers une meilleure articulation entre les différents niveaux (régional, académique, départemental, infra-départemental) et une mutualisation accrue des fonctions supports.
 
@@ -8806,7 +8590,6 @@ Le ministère de l’Éducation nationale et de la jeunesse a poursuivi en 2022 
 - l’objectif d’amélioration des débuts de carrière a été conforté par la revalorisation, au 1 er février 2022, de la prime d’attractivité versée depuis mai 2021, qui permet d’offrir une rémunération accrue aux jeunes professeurs et de faciliter le déroulement des débuts et milieux de carrière ;
 
 <!-- p. 234 -->
-<!-- entete-page: 234 Soutien de la politique de l'éducation nationale Programme n° 214 Bilan stratégique PLR 2022 -->
 
 - la mise en œuvre de mesures pour diversifier les parcours professionnels des personnels avec la publication de deux décrets élargissant les possibilités de mobilité des professeurs des écoles et des professeurs de lycée professionnel ;
 
@@ -8835,7 +8618,6 @@ Les principales mesures conduites en 2022 sont les suivantes :
 - la poursuite de la démarche de rationalisation immobilière du MENJ (indicateur 3.3), en liaison avec la direction de l’immobilier de l’État (DIE), de la mise aux normes du patrimoine, notamment en matière d’accessibilité et de performance énergétique, financées à partir des différents programmes dédiés à l’immobilier (P 214, P 723). Cette stratégie s’est concrétisée par le démarrage des travaux du rectorat de Créteil. Elle porte également sur de plus petites structures telles que les circonscriptions IEN et les centres d’information et d’orientation (CIO). Des relogements dans des locaux domaniaux sont recherchés en priorité. Les opérateurs placés sous la tutelle du MENJ sont intégrés dans cette démarche quand cela est possible ainsi que les services jeunesse et sports, intégrés au MENJ en 2021 et pour lesquels des opérations de relogement ont été menées en 2022 (indicateur 3.3) ;
 
 <!-- p. 235 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Bilan stratégique Programme n° 214 235 -->
 
 - l’utilisation renforcée des nouvelles technologies : la construction et le maintien en condition opérationnelle des grands systèmes d’information et leur interopérabilité permet de renforcer l’efficience des fonctions support du MENJ (indicateur 3.4) ;
 
@@ -8880,7 +8662,6 @@ Les principales mesures conduites en 2022 sont les suivantes :
 ##### INDICATEUR 3.5 : Efficience de la fonction achat
 
 <!-- p. 236 -->
-<!-- entete-page: 236 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -8932,7 +8713,6 @@ La durée moyenne de vacance de postes, exprimée en jour, est le temps moyen n�
 <!-- /tableau -->
 
 <!-- p. 237 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 237 -->
 
 Commentaires techniques
 
@@ -8979,7 +8759,6 @@ Dans le premier degré, comme dans le second degré, la couverture des postes va
 Si la durée de la vacance s’accroît, le nombre de postes d’enseignants non pourvus à la rentrée scolaire représente cependant une part très marginale de l’effectif total enseignant (inférieure à 1 %).
 
 <!-- p. 238 -->
-<!-- entete-page: 238 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### INDICATEUR 1.2 : Coût des examens des élèves et des concours de personnels enseignants par candidat présent
 
@@ -9008,7 +8787,6 @@ La session 2022 est en effet marquée par :
 - L’impact de la réforme des maquettes du concours de professeur des écoles qui a introduit une troisième épreuve à l’admissibilité au concours.
 
 <!-- p. 239 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 239 -->
 
 En effet, si l’on constate pour le premier degré, sur tous les types de dépenses, une baisse d’environ 15  %, celle-ci est cependant à relativiser au regard de la progression des coûts d’organisation liés à l’impression et la livraison des sujets qui de 0,2 M€ en 2021 s’établit à 1,2 M€ en 2022. Cette augmentation est pour une part induite par le mode de production des sujets assuré depuis la session 2022 dans le cadre d’un marché national, mais est surtout due à la troisième épreuve pesant sur l’ensemble des postes de dépense tels que la location d’espaces et, en particulier, le poste impression des sujets. L’impact de cette troisième épreuve limite ainsi la réduction attendue sur les dépenses d’organisation du fait de l’allègement des contraintes sanitaires.
 
@@ -9041,7 +8819,6 @@ Les personnels des services de la jeunesse et des sports transférés au 01/01/2
 Dans un souci d’harmonisation entre l’ensemble des ministères, les taux portés pour chaque année N figurant dans le tableau correspondent bien à la réalisation de l’année N (les données d’une année N ne peuvent être complétées qu’en juillet de l’année N+1). A partir du 1 er janvier 2023, la collecte des éléments nécessaires à la déclaration obligatoire d’emploi des travailleurs handicapés (DOETH) se fera par le biais de la déclaration sociale nominative. Par ailleurs, le recensement des contrats aidés a perdu en fiabilité en raison de la bascule progressive de ces contrats depuis 2018 en Parcours Emploi Compétences (PEC) ou de leur transformation en contrats d’AESH (CDD pour 3 ans renouvelables 1 fois avant CDI). La remontée des données liées aux contrats d’insertion (et aux AESH rémunérés HT2) ne peut être exhaustive en l’état actuel  : la raison en est la difficulté pour l’employeur d’identifier localement ces personnels, leur gestion étant assurée par des établissements mutualisateurs. Un travail est en cours à la DGRH pour clarifier ce point et le basculement de progressif de la totalité de cette population AESH vers les T2 à partir de 2023 permettra de fiabiliser la donnée.
 
 <!-- p. 240 -->
-<!-- entete-page: 240 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 Cet indicateur est supprimé à partir du PAP 2023 : il paraîtra désormais dans le rapport annuel sur l’état de la fonction publique.
 
@@ -9098,7 +8875,6 @@ Sont considérés comme surnombres disciplinaires les enseignants recensés au-d
 La date d’observation de cet indicateur est fixée en juin de l’année n pour une année scolaire de référence n-1/n afin de mesurer les actions menées au cours de l’année n, d’améliorer les délais de production (notamment dans le cadre du rapport annuel de performances) et d’harmoniser cet indicateur avec ceux présentés pour les programmes « Enseignement scolaire public du premier degré » et « Enseignement scolaire public du second degré ».
 
 <!-- p. 241 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 241 -->
 
 #### INDICATEUR
 
@@ -9154,7 +8930,6 @@ Taux d’optimisation du potentiel de professeurs remplaçants :
 - dénominateur : nombre total de jours dus par le potentiel « net » pour le remplacement et la suppléance (TZR, MAGE et contractuels en CDI).
 
 <!-- p. 242 -->
-<!-- entete-page: 242 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -9189,7 +8964,6 @@ Ce haut niveau de performance résulte notamment d’une organisation mutualisé
 Il convient de noter que ce ratio ne tient pas compte de la charge de gestion des carrières des personnels de bibliothèque relevant de la fonction publique de l’État, ni de celle des personnels rémunérés par les établissements publics (tels que les universités ou les établissements relevant du ministère des Sports et des jeux olympiques et paralympiques).
 
 <!-- p. 243 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 243 -->
 
 ##### INDICATEUR 2.3 : Part des surnombres disciplinaires
 
@@ -9220,7 +8994,6 @@ L’amélioration du taux de rendement témoigne de l’amélioration de l’uti
 Pour le second degré, le taux d’efficacité du remplacement diminue de 0,7 points par rapport à 2021 pour s’établir à 94 %. Le taux de rendement du potentiel de professeurs remplaçants est quant à lui stable à 91,4 %.
 
 <!-- p. 244 -->
-<!-- entete-page: 244 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 3 – Optimiser les moyens des fonctions support
 
@@ -9279,7 +9052,6 @@ Depuis le PAP 2017, la méthode de calcul du ratio d’efficience bureautique é
 À ce titre, les dépenses informatiques font l’objet d’un suivi précis et rapproché de la DINSIC, qui en anime l’analyse interministérielle, en lien avec les secrétaires généraux des ministères, afin de dégager des objectifs collectifs et déclinés par ministère.
 
 <!-- p. 245 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 245 -->
 
 Pour rendre opérant ce suivi renforcé au niveau interministériel, l’ensemble des programmes budgétaires concernés a mis en œuvre un référentiel des activités des systèmes d’information et de communication commun.
 
@@ -9346,7 +9118,6 @@ Depuis janvier 2016, les données utilisées sont extraites de deux nouveaux out
 De plus, l’infocentre de la DIE permettra également d’effectuer des restitutions de CHORUS REFX.
 
 <!-- p. 246 -->
-<!-- entete-page: 246 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 Ratio entretien courant / SUB
 
@@ -9411,7 +9182,6 @@ Le projet OPER@ (Outil de pilotage et de rémunération en EPLE) (ex- SI Paie en
 <!-- /tableau -->
 
 <!-- p. 247 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 247 -->
 
 La réhabilitation du site « Descartes », qui abrite notamment l’administration centrale du MESRI, concerne principalement la mise aux normes (sécurité incendie, électrique et ascenseurs), ainsi que la reconstruction de la façade d’un bâtiment (Langevin). Ces travaux s’inscrivent dans le cadre d’un schéma directeur validé par la préfecture de police de Paris qui définit l’ensemble des opérations à conduire. Le financement de l’opération est majoritairement assuré par le programme 214 après retrait du BOP MENESR du CAS immobilier (P 723) sur plusieurs opérations d’envergure.
 
@@ -9470,7 +9240,6 @@ Le SI APPACH a été mis en place en 2019 et 2020. Il s’agit d’un outil de p
 - planification (piloter un portefeuille de projets et définir des calendriers de travail par projet d’achats).
 
 <!-- p. 248 -->
-<!-- entete-page: 248 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -9499,7 +9268,6 @@ Au total, le nombre de postes bureautique est globalement stable en 2022 (34 29
 La gestion immobilière et le pilotage du parc s’inscrivent dans une stratégie globale d’amélioration du service, de la performance énergétique et d’optimisation de la dépense immobilière.
 
 <!-- p. 249 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 249 -->
 
 ###### Occupation : ratio SUN/poste de travail
 
@@ -9540,7 +9308,6 @@ Le coût à terminaison et la durée des grands projets immobiliers en 2022.
 S’agissant du projet de « Réhabilitation du site Descartes » (administration centrale du MESRI), le coût (24 M€) est inchangé mais la durée la durée globale est révisée, compte tenu du décalage des opérations qui ont débuté en 2021.
 
 <!-- p. 250 -->
-<!-- entete-page: 250 Soutien de la politique de l'éducation nationale Programme n° 214 Objectifs et indicateurs de performance PLR 2022 -->
 
 L’étude visant à définir le programme de densification du site Descartes a été achevée et permet de confirmer la capacité d’accueil cible du site après densification. Les études relatives aux travaux de mise aux normes des systèmes de « sécurité-incendie » ont été réalisées en 2020. Le démarrage des travaux a débuté en septembre 2021 après un retard lié à la crise sanitaire. Il convient de rappeler que ces travaux interviennent sur des bâtiments classés.
 
@@ -9563,7 +9330,6 @@ En lien avec les orientations de la direction des achats de l’État (DAE), la 
 Par ailleurs, le déploiement de l’outil s’est traduit par de nouvelles sessions de formation. La Direction des achats de l’État (DAE) a fait évoluer les fonctionnalités du SI APPACH pour développer certaines briques fonctionnelles, notamment la brique « contrat » qui mesure la performance achat en 5 axes : économie, accès des PME, responsabilité environnementale et sociale, innovation.
 
 <!-- p. 251 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Soutien de la politique de l'éducation nationale Programme n° 214 251 -->
 
 Le 12 juillet 2022, la DAE a officiellement lancé APProch, le nouveau portail interfacé avec APPACH qui a été créé dans le cadre du projet de « Transformation numérique de la commande publique » (TNCP) : ce portail permet aux entreprises d’identifier les projets d’achats des services de l’État et de leurs établissements publics, des établissements hospitaliers et des collectivités territoriales afin d’anticiper les consultations à venir dans leurs domaines d’activité. Toute entité soumise au code de la commande publique peut publier ses projets d’achats sur APProch. La mise en ligne des projets de consultations sur APProch vise à développer le dialogue entre les acheteurs et les entreprises candidates potentielles en permettant à celles-ci de mieux anticiper les besoins d’achats potentiels des trois fonctions publiques.
 
@@ -9608,7 +9374,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 - Location de salles et prestations associées pour la tenue de réunions d’instances et l’organisation des épreuves de concours. Montant total des économies TTC : 114 403,20 € (dont 28 601,00 € sur 2022)
 
 <!-- p. 252 -->
-<!-- entete-page: 252 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ## Présentation des crédits
 
@@ -9649,7 +9414,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 253 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 253 -->
 
 <!-- tableau id=p253-t136 pages=253 lignes="Prévision LFI 2022|Consommation 2022" -->
 - **Titre** : 2022 / CRÉDITS DE PAIEMENT
@@ -9719,7 +9483,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 254 -->
-<!-- entete-page: 254 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p254-t428 pages=254 lignes="Prévision LFI 2021|Consommation 2021" -->
 - **Titre** : 2021 / CRÉDITS DE PAIEMENT
@@ -9753,7 +9516,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 255 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 255 -->
 
 <!-- tableau id=p255-t152 pages=255 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -9796,7 +9558,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 256 -->
-<!-- entete-page: 256 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -9841,7 +9602,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 257 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Soutien de la politique de l'éducation nationale Programme n° 214 257 -->
 
 <!-- tableau id=p257-t136 pages=257 -->
 - **Titre** : ARRÊTÉS DE RÉPARTITION POUR MESURES GÉNÉRALES
@@ -9891,7 +9651,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 258 -->
-<!-- entete-page: 258 Soutien de la politique de l'éducation nationale Programme n° 214 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 <!-- tableau id=p258-t136 pages=258 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -9912,7 +9671,6 @@ Montant total des économies TTC : 48 000,00 € (dont 44 000,00 € sur 20
 <!-- /tableau -->
 
 <!-- p. 259 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 259 -->
 
 ## Justification au premier euro
 
@@ -9967,7 +9725,6 @@ Total des autorisations de fongibilité asymétrique délivrées au programme : 
 <!-- /tableau -->
 
 <!-- p. 260 -->
-<!-- entete-page: 260 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 La différence entre le projet de loi de finances et la loi de finances initiale fait suite à l’adoption de deux amendements pour un montant total de -5 344 123 € en AE=CP :
 
@@ -10006,7 +9763,6 @@ La différence entre le projet de loi de finances et la loi de finances initiale
 - Un transfert entrant de +29 531 € en AE et en CP provenant du Fonds d’accompagnement interministériel Ressources humaines, porté par le programme 148 « Fonction publique » de la mission « transformation de la fonction publique », destiné au financement de la restructuration de l’Office national d’information sur les enseignements et les professions (ONISEP) ;
 
 <!-- p. 261 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 261 -->
 
 - Un transfert sortant d’un montant de -1 417 € en AE et en CP, à destination du programme 216 « Conduite et pilotage des politiques de l’intérieur » de la mission « administration générale et territoriale de l’État » afin de financer l’hébergement-exploitation du système d’information PHILAE par le ministère de l’intérieur ;
 
@@ -10047,7 +9803,6 @@ La différence entre le projet de loi de finances et la loi de finances initiale
 - Reports : +4 358 155 € en AE=CP au titre de crédits de fonds de concours non-consommés en 2021.
 
 <!-- p. 262 -->
-<!-- entete-page: 262 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 - Transferts et virements : +1,2 M€ en AE=CP et +18,83 ETPT.
 
@@ -10086,7 +9841,6 @@ La différence entre le projet de loi de finances et la loi de finances initiale
 Les arrêtés des 25 octobre et 6 décembre 2022 portant répartition de crédits ont opéré un mouvement de 75 617 785 € en AE et CP en provenance du programme 551 « Provision relative aux rémunérations publiques » de la mission « crédits non répartis » afin de financer des mesures générales en matière de rémunération.
 
 <!-- p. 263 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 263 -->
 
 ##### ORIGINE ET EMPLOI DES FONDS DE CONCOURS ET ATTRIBUTIONS DE PRODUITS
 
@@ -10121,7 +9875,6 @@ Des arrêtés de rattachement de fonds de concours et d’attributions de produi
 <!-- /tableau -->
 
 <!-- p. 264 -->
-<!-- entete-page: 264 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p264-t231 pages=264 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -10155,7 +9908,6 @@ Pour assurer la gestion de ces dossiers, Pôle emploi facture des frais correspo
 Un mouvement de fongibilité a été réalisé pour un montant de 1 890 000 €.
 
 <!-- p. 265 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 265 -->
 
 - Une mesure de fongibilité asymétrique au titre de la mise à disposition de personnels à l’Association d’entraide (AE ) :
 
@@ -10180,7 +9932,6 @@ Un mouvement, pour un montant de 216 970,04 €, a permis la couverture des d�
 Un mouvement de fongibilité symétrique, pour un montant de 4 574 923 €, du fonds de concours n° 1-2-00220 « Participation de Santé publique France au financement de la campagne de lutte contre la Covid -19 menée par le ministère de l’Éducation nationale, de la jeunesse et des sports » (dépenses hors titre 2) vers le fonds de concours n° 1-2-00253 « Participations de Santé publique France au financement de la campagne de lutte contre la Covid-19 menée par le ministère de l’Éducation nationale, de la jeunesse et des sports  » (dépenses titre 2), a permis de financer la prise en charge de la rémunération des médiateurs de lutte anti-Covid.
 
 <!-- p. 266 -->
-<!-- entete-page: 266 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ##### EMPLOIS ET DÉPENSES DE PERSONNEL
 
@@ -10222,7 +9973,6 @@ Les consommations retracées dans ces tableaux, exprimées en ETPT, intègrent 
 Les consommations en ETPT traduisent, au-delà de l’impact des schémas d’emplois, un effet frictionnel variable d’une année sur l’autre lié à des variations saisonnières (sous consommation des contractuels pendant les vacances scolaires).
 
 <!-- p. 267 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 267 -->
 
 Dans la colonne « Mesures de transfert » sont comptabilisés en ETPT les transferts réalisés en 2022. Les transferts qui visent à ajuster les plafonds d’emplois par catégorie en fonction du constat des exécutions antérieures n’ont pas d’effet sur l’évolution des consommations.
 
@@ -10260,7 +10010,6 @@ ENTRÉES RÉALISÉES EN 2022
 Les entrées réalisées sur ce programme s’élèvent à 1 847 ETP contre 812 inscrit en LFI (+1 035 ETP), en lien notamment avec les recrutements de contractuels opérés dans le cadre du dispositif 2022 destiné à apporter une aide administrative aux IEN. Ces recrutements impactent la catégorie des personnels administratifs, techniques et de service.
 
 <!-- p. 268 -->
-<!-- entete-page: 268 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -10310,7 +10059,6 @@ Dans la rubrique « Autres » figurent les emplois de l’Institut des hautes 
 <!-- /tableau -->
 
 <!-- p. 269 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 269 -->
 
 <!-- tableau id=p269-t161 pages=269 -->
 - **Titre** : RECENSEMENT DU NOMBRE D'APPRENTIS
@@ -10351,7 +10099,6 @@ PRESTATIONS SOCIALES EMPLOYEUR
 Le montant de l’allocation de retour à l’emploi (ARE) s’élève à 7,5 M€, en baisse de 0,2 M€ par rapport à 2021.
 
 <!-- p. 270 -->
-<!-- entete-page: 270 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p270-t164 pages=270 -->
 - **Titre** : ÉLÉMENTS SALARIAUX
@@ -10399,7 +10146,6 @@ La ligne « rebasage des dépenses au profil atypique – hors GIPA » (+1,1 
 La ligne « Autres variations des dépenses de personnel » (+43,5 M€) correspond principalement à la protection sociale complémentaire (+3,3 M€), aux aides administratives aux IEN dans le cadre des impacts de la crise sanitaire (+9,7 M€), aux dépenses relatives aux médiateurs LAC jusqu’à la fin de l’année scolaire 2021-2022, financées par fonds de concours (+17,8 M€), à la prime télétravail (1,9 M€).
 
 <!-- p. 271 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 271 -->
 
 A ces éléments conjoncturels s’ajoutent une augmentation de la dépense concernant la prime de précarité (+2,3  M€) liée à la fin des contrats à durée déterminée.
 
@@ -10440,7 +10186,6 @@ Par ailleurs, s’agissant de la filière administrative, les agents de catégor
 Elle a enfin permis de rénover la grille indiciaire des infirmiers dans le cadre de la transposition du Ségur de la santé (0,2 M€).
 
 <!-- p. 272 -->
-<!-- entete-page: 272 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ### Dépenses pluriannuelles
 
@@ -10487,7 +10232,6 @@ L’année 2022 a été marquée par la bascule dans CYCLADES de l’ensemble de
 Le coût et la durée du projet CYCLADES répondent aux critères définis par l’arrêté du 14 novembre 2014 pris pour l’application de l’article 3 du décret n° 2014-879 du 1er août 2014 relatif au système d’information et de communication de l’État. En 2012, ce coût présenté et validé par la DINSIC était de 38,5 millions d’euros. L’indicateur de performance ne prenait en compte initialement que les dépenses HT2 de réalisation, accompagnement au changement et assistance à la maîtrise d’ouvrage soit 12,5 millions d’euros.
 
 <!-- p. 273 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 273 -->
 
 Le système conduit à transférer les infrastructures de l’échelon académique à l’échelon national, accompagné d’une modélisation et d’un développement dans un langage de programmation orienté « objet » permettant à la solution de mieux s’intégrer dans la complexité de l’écosystème des systèmes d’information actuels. Ces choix de conception rendent l’application plus structurée, interopérable et maintenable. Il en résulte donc une baisse progressive du coût de maintenance et d’exploitation globale sur le domaine « examens et concours ».
 
@@ -10539,7 +10283,6 @@ En 2015, une réflexion conduite avec la maîtrise d’ouvrage a permis de prend
 <!-- /tableau -->
 
 <!-- p. 274 -->
-<!-- entete-page: 274 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Les coûts indiqués dans le tableau ci-dessus intègrent notamment les coûts de rémunération liés à la MOE et aux indemnités de formation pour les formateurs académiques ; ceux liés aux équipes MOA et aux équipes-projet académiques (EP@C) ne sont pas ici comptabilisés.
 
@@ -10590,7 +10333,6 @@ Les enjeux du nouveau projet OPER@ sont les suivants :
 - sécuriser les procédures de paie et la traçabilité dans l’outil informatique ;
 
 <!-- p. 275 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 275 -->
 
 - disposer d’un système d’information facilement évolutif et dont la maintenance est aisée ;
 
@@ -10641,7 +10383,6 @@ Toutes les fonctionnalités n’ayant pas pu être testées par les utilisateurs
 En décembre 2019 et janvier 2020, OPER@ a été déployé dans 5 GRETA et 4 établissements mutualisateurs des académies de Poitiers, Caen, Lille et Orléans-Tours, ce qui représente plus de 10 000 paies. Afin de valider la qualité d’OPER@, durant ces 2 mois, la paie a été assurée dans GOSPEL et dans OPER@. Le déploiement de la vague expérimentale de décembre 2019 s’est déroulé avec succès en assurant la fiabilité et la robustesse de la paie, et l’adhésion globale des utilisateurs. Le projet, désormais en mode de fonctionnement permanent, est ainsi entré dans sa phase de « maintien en condition opérationnelle » dès 2020.
 
 <!-- p. 276 -->
-<!-- entete-page: 276 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Le comité directeur du 29 janvier 2020 a acté la fin de la paie en double et la poursuite des opérations de paie uniquement sur OPER@. Une vague de déploiement a pris effet au 1er juin 2020, la suivante sera effective au 1er décembre 2021.
 
@@ -10652,7 +10393,6 @@ La fin du déploiement est prévue le 1er janvier 2022 pour les établissements
 Le projet OPER@ offrira des gains métier résultant de l’adaptation aux évolutions réglementaires (DSN, paie…), d’une meilleure qualité de service pour les partenaires et d’un potentiel de transformation des processus.
 
 <!-- p. 277 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 277 -->
 
 <!-- tableau id=p277-t164 pages=277 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -10686,12 +10426,10 @@ Le projet OPER@ offrira des gains métier résultant de l’adaptation aux évol
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 278 -->
-<!-- entete-page: 278 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Une partie de la consommation sur ce programme est liée à des engagements pluriannuels. Pour l’essentiel, les besoins en crédits de paiement portent sur des dépenses immobilières, notamment les loyers (203 M€) et les constructions scolaires (183,4 M€); et des dépenses informatiques, en particulier les systèmes d’information (65,3 M€) et les grands projets informatiques (18,1 M€).
 
 <!-- p. 279 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 279 -->
 
 ### Justification par action
 
@@ -10732,7 +10470,6 @@ L’exécution constatée en hors titre 2 correspond à des erreurs d’imputati
 L’action « Évaluation et contrôle » rassemble les crédits de rémunération de l’Inspection générale de l’éducation, des sports et de la recherche (IGÉSR), ainsi que les crédits de rémunération et de fonctionnement du Conseil d’évaluation de l’école (CEE), de la direction de l’évaluation, de la prospective et de la performance (DEPP) et des services statistiques académiques.
 
 <!-- p. 280 -->
-<!-- entete-page: 280 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p280-t172 pages=280 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -10774,7 +10511,6 @@ Ces dépenses regroupent des dépenses de fonctionnement (2 462 385 € en AE
 - la réalisation et la publication d’études sur l’impact de la crise sanitaire, l’égalité des chances et la mixité sociale, les acquis des élèves, l’orientation et l’insertion, la typologie des collèges en fonction de la population accueillie et de la situation géographique, le bien-être à l’école, l’éducation artistique et culturelle, les salaires des enseignants, leur parcours, etc. (44 notes d’information en 2022), ainsi que des publications statistiques de référence sur le système éducatif ;
 
 <!-- p. 281 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 281 -->
 
 - les évaluations comme le Programme international pour le suivi des acquis des élèves (PISA) et Teaching and Learning International Study (TALIS), enquête internationale sur les enseignants, l’enseignement et l’apprentissage, en coordination avec l’Organisation de coopération et de développement européenne (OCDE) ;
 
@@ -10809,7 +10545,6 @@ Ces évaluations, comme les autres enquêtes menées par le ministère de l’É
 - le développement du suivi de l’insertion dans l’emploi des jeunes sortant de formation professionnelle, sous statut scolaire ou par la voie de l’apprentissage (projet interministériel InserJeunes entre le ministère du Travail, du plein-emploi et de l’insertion et le MENJ d’appariement de données administratives). Le projet achevé en septembre 2021, avec la publication des taux d’emploi, de poursuite d’études et de valeur ajoutée des lycées et CFA, est depuis internalisé au sein de la DEPP.
 
 <!-- p. 282 -->
-<!-- entete-page: 282 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ##### 1. Frais de déplacement : 1 219 872 € en AE et 1 214 113 € en CP
 
@@ -10857,7 +10592,6 @@ Les dépenses d’intervention s’élèvent à 996 301 € en AE et CP. Elles
 L’action « Communication » rassemble les crédits de rémunération des personnels de l’administration centrale et des services déconcentrés chargés du pilotage et de la mise en œuvre des politiques d’information et de communication écrite, télématique et audiovisuelle du ministère, ainsi que les crédits de fonctionnement de la délégation à la communication qui pilote ces activités et coordonne les réseaux des chargés de communication.
 
 <!-- p. 283 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 283 -->
 
 L’exécution hors dépenses de personnel de l’action 3 s’élève à 4 615 861 € en AE et 4 869 989 € en CP.
 
@@ -10914,7 +10648,6 @@ Les dépenses de fonctionnement s’élèvent à 4 612 787 € en AE et 4 86
 <!-- /tableau -->
 
 <!-- p. 284 -->
-<!-- entete-page: 284 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 La principale campagne de communication a porté sur le recrutement des professeurs et le soutien à l’inscription aux concours.
 
@@ -10950,7 +10683,6 @@ Cette action regroupe :
 - les crédits relatifs aux frais de justice et aux réparations civiles.
 
 <!-- p. 285 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 285 -->
 
 Les crédits inscrits sur cette action permettent :
 
@@ -11006,7 +10738,6 @@ L’exécution des dépenses de fonctionnement s’élèvent à 20 270 687 �
 <!-- /tableau -->
 
 <!-- p. 286 -->
-<!-- entete-page: 286 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 L’essentiel de la dépense hors titre 2 de l’action 4 est réalisé par les services déconcentrés ; l’administration centrale représente 14 % du total.
 
@@ -11046,7 +10777,6 @@ Les dépenses d’intervention s’élèvent à 1 800 € en AE et en CP et co
 L’action 5 « action internationale » regroupe les crédits de rémunération des personnels en charge de cette activité, les crédits de formation professionnelle et d’actions de promotion, les crédits de fonctionnement de la délégation aux relations européennes et internationales et à la coopération (DREIC) et les subventions octroyées par le ministère à des associations, institutions internationales ou opérateurs au titre de la réalisation de projets éducatifs à dimension européenne et internationale.
 
 <!-- p. 287 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 287 -->
 
 <!-- tableau id=p287-t175 pages=287 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -11086,7 +10816,6 @@ Les dépenses de fonctionnement, se sont élevées à 4 464 712 € en AE et 
 Ces crédits financent les frais d’interprétariat et de traduction, la mission d’audit relative à la déclaration annuelle de gestion de l’agence Erasmus + France / Éducation Formation, ainsi que deux réunions avec les délégations académiques aux relations européennes et internationales et à la coopération (DAREIC)et un Peer Learning Activity (PLA) ayant pour thème la lutte contre les inégalités sociales et territoriales dans et par l’éducation.
 
 <!-- p. 288 -->
-<!-- entete-page: 288 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Le recours important à la plateforme numérique de ressources pédagogiques Imaginécole a été poursuivi avec ses développements sur la formation des professeurs et, un appui financier à l’edTech Maskott a permis d’assurer la maintenance de la plateforme Tactiléo, mais aussi d’assurer la formation des usagers.
 
@@ -11126,7 +10855,6 @@ Les académies ont subventionné au titre des relations internationales des éta
 Les dépenses d’intervention ont été marquées par la reprise progressive de plusieurs partenariats engagés par le MENJ, suspendus au cours des exercices précédents en raison de la crise sanitaire. Les orientations suivies et les dépenses engagées sont les suivantes :
 
 <!-- p. 289 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 289 -->
 
 ###### 1. Des actions de promotion linguistique, mobilité et formation continue des personnels encadrants ( 729 877 € en AE et 614 636 € en CP) :
 
@@ -11159,7 +10887,6 @@ le soutien aux actions de coopération entre les académies et les Balkans.
 - la participation financière aux actions de la Commission nationale française pour l’UNESCO (CNFU) qui coordonne et anime le réseau du système des écoles associées de l’UNESCO dont l’objectif est de dispenser un enseignement relatif aux défis de demain. En 2022, le MENJ a également contribué au développement du réseau des clubs français pour l’UNESCO ;
 
 <!-- p. 290 -->
-<!-- entete-page: 290 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 - la contribution au budget de l’Observatoire de l’enseignement de l’histoire en Europe (107 220 € en AE et en CP) qui a pour but de promouvoir des pratiques encourageant l’enseignement et l’apprentissage de l’histoire en vue de renforcer et de promouvoir les valeurs du Conseil de l’Europe consacrées dans son statut;
 
@@ -11201,7 +10928,6 @@ L’action « Politique des ressources humaines » regroupe les crédits de r�
 <!-- /tableau -->
 
 <!-- p. 291 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 291 -->
 
 Corrigée des erreurs d’imputation, l’exécution hors dépenses de personnel s’élève à 123 456 023 € en AE et 127 752 153 € en CP. L’exécution 2022 au titre des fonds de concours et attributions de produits s’élève à 2  528 189 € en AE et 2 484 634 € en CP dont 1 707 396 € en AE et 1 656 192 € en CP au titre du fonds de concours n° 1-2-00038 « Participation du FIPHFP aux dépenses d’intégration ».
 
@@ -11234,7 +10960,6 @@ Les dépenses de fonctionnement relatives aux frais de changement de résidence,
 Les dépenses sont en baisse de -7,4  % par rapport à l’année précédente (pour rappel : l’exécution 2021 fut plus importante du fait du report des congés bonifiés en 2020 et suite aux différentes restrictions de déplacement par voie aérienne en raison de la crise sanitaire), et de -6,2 % par rapport à la LFI 2022. Cette moindre consommation s’explique principalement par un report de charges de 5,8 M€ sur 2023 (dossiers incomplets).
 
 <!-- p. 292 -->
-<!-- entete-page: 292 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ##### 2 / Les concours de recrutement de personnels et honoraires médicaux (20 209 335 € en AE et 20 560 592 € en CP, hors titre 2)
 
@@ -11269,7 +10994,6 @@ Les dépenses de formation initiale et continue s’élèvent à 5 701 186 �
 - la formation continue, inscrite au programme national de formation (PNF), des personnels de la jeunesse et des sports ainsi que des personnels administratifs, techniques, sociaux et de santé (non enseignants) du MENJ.
 
 <!-- p. 293 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 293 -->
 
 ###### La formation professionnelle statutaire (FPS) des personnels de la jeunesse et des sports
 
@@ -11306,7 +11030,6 @@ Les personnels concernés par le PNF :
 Pour cela, le MENJ a sollicité les cinq instituts régionaux d’administration (IRA) afin d’assurer la mise en œuvre de ce nouveau dispositif dit « Parcours Passerelle » qui s’inscrit dans leurs missions d’accompagnement des transitions professionnelles. Ainsi, un cadre de formation d’adaptation à l’emploi a été formalisé afin de garantir un accompagnement des personnels retenus par les académies, le développement de la mobilité entre les corps et la valorisation des compétences des personnels enseignants et d’éducation » ; via une convention cadre formalisée avec chaque IRA en août 2022. Au titre de ces conventions, le MENJ a engagé 480 000 € et versé 336 000 € en 2022.
 
 <!-- p. 294 -->
-<!-- entete-page: 294 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Par ailleurs, un accord a été conclu avec le Centre national d’enseignement à distance (CNED) afin de mettre à disposition des stagiaires une plateforme de ressources (6 300 €) pour de la formation à distance (5 250 €).
 
@@ -11349,7 +11072,6 @@ Le coût moyen de la journée-stagiaire constaté en 2022 s’élève à 38 €
 <!-- /tableau -->
 
 <!-- p. 295 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 295 -->
 
 - La formation des apprentis de la fonction publique (406 928 € en AE et 443 573 € en CP).
 
@@ -11401,7 +11123,6 @@ La part imputée sur le hors titre 2 correspond principalement à des subvention
 <!-- /tableau -->
 
 <!-- p. 296 -->
-<!-- entete-page: 296 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 La dépense en CP est en augmentation par rapport à 2021. Elle se décline comme suit :
 
@@ -11428,7 +11149,6 @@ L’année 2022 a été marquée par la reprise du travail en présentiel et la 
 Comme l’an dernier, l’administration a versé une subvention complémentaire, gestionnaire de la restauration des principaux sites parisiens car les recettes de l’année n’ont pas permis de payer les charges fixes de fonctionnement des restaurants. Avec le bénéfice de l’augmentation de la fréquentation et des recettes de ses deux partenaires associatifs, le coût moyen d’un repas pour l’administration centrale est passé de 13,16 € en 2021 à 10,71 € cette année.
 
 <!-- p. 297 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 297 -->
 
 La loi de finance initiale pour 2022 prévoyait une dépense de 4 067 163 € en AE et en CP pour l’aide à la restauration des personnels : il y a eu donc une surexécution de 1 120 367 € en CP sur ce poste. La hausse des prix a en effet touché l’ensemble des composantes du prix du repas (denrées, énergie en particulier).
 
@@ -11459,7 +11179,6 @@ Par ailleurs, 235 937 € ont été alloués à la MGEN en 2022 dans le cadre 
 - 3 427 500 € ont été consacrés à la réservation de logements au niveau national : des partenariats ont été engagés avec CDC Habitat et Action Logement, bailleurs présents sur l’ensemble du territoire. Ces partenariats ont permis la réservation de 133 logements sociaux en droit unique, pour les académies de Bordeaux, Montpellier, Lyon, Grenoble, Créteil, Paris, Versailles, Aix-Marseille et Guadeloupe. En outre, le partenariat conclu avec Action Logement prévoit la mise à disposition de 10 logements temporaires dans les 20 académies accueillant le plus grand nombre de stagiaires, soit 200 logements, dans une durée maximale de 2 ans.
 
 <!-- p. 298 -->
-<!-- entete-page: 298 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 - 1 992 200 € délégués aux académies pour conclure leurs propres conventions avec les bailleurs locaux. Cette enveloppe a permis à l’académie de Mayotte de réserver 13 logements intermédiaires, l’académie de Paris a conclu une convention avec deux bailleurs pour réserver 35 logements sociaux, et l’académie de Créteil a renforcé son action par la conclusion de nouvelles conventions (21 logements supplémentaires) : voir également en dépenses d’intervention.
 
@@ -11504,7 +11223,6 @@ Ces dépenses, initialement budgétées en titre 3, correspondent à des subvent
 [AL3]Aucun montant
 
 <!-- p. 299 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 299 -->
 
 <!-- tableau id=p299-t178 pages=299 -->
 - **Titre** : ACTION 07 – Établissements d'appui de la politique éducative
@@ -11556,7 +11274,6 @@ Cette variation résulte de :
 Une subvention a été accordée au CNED de Toulouse pour la réfection des toitures terrasses des bâtiments pour un montant de 780 000 € en AE=CP, imputée sur l’action 8.
 
 <!-- p. 300 -->
-<!-- entete-page: 300 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p300-t180 pages=300 -->
 - **Titre** : ACTION 08 – Logistique, système d'information, immobilier
@@ -11597,7 +11314,6 @@ Après correction des erreurs d’imputation, les dépenses hors titre 2 s’él
 <!-- /tableau -->
 
 <!-- p. 301 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 301 -->
 
 ##### DÉPENSES DE FONCTIONNEMENT
 
@@ -11637,7 +11353,6 @@ Le fonctionnement courant recouvre, pour les services centraux et déconcentrés
 Les crédits consommés hors titre 2 sur fonds de concours (FDC) et attribution de produits (ADP) s’élèvent à 21,13  M€ en AE et 21,74 M€ en CP et représentent 27 % en AE et 26 % en CP des dépenses de fonctionnement courant.
 
 <!-- p. 302 -->
-<!-- entete-page: 302 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Ces dépenses de fonctionnement courant s’élèvent à 57 989 236 € en AE et 63 537 652 € en CP en titre 3 et se répartissent ainsi :
 
@@ -11684,7 +11399,6 @@ En titre 3, 2 488 757 € en CP ont été exécutés au titre des attribution
 Au total, la dépense en CP (84,16 M€) est nettement supérieure à la prévision inscrite en LFI (51,6 M€). Cet écart s’explique principalement par le subventionnement par le MENJ des capteurs CO2 acquis par les collectivités territoriales au profit des établissements scolaires par l’intermédiaire du fonds de concours n° 1-2-00220 (+20 M€).
 
 <!-- p. 303 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 303 -->
 
 ##### 3/ Dépenses d’immobilier (77 914 766 € en AE et 109 466 617 € en CP, en titre 3)
 
@@ -11731,7 +11445,6 @@ L’exécution totale des dépenses de fonctionnement immobilier en hors titre 2
 <!-- /tableau -->
 
 <!-- p. 304 -->
-<!-- entete-page: 304 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 L’exécution totale des dépenses de fonctionnement immobilier en titre 3 s’élève à 30 406 738 € en AE et 47 645 096 € en CP. La structure de la dépense 2022 en CP est la suivante :
 
@@ -11793,7 +11506,6 @@ Pour assurer le respect des coûts et des délais, ces projets font l’objet d�
 <!-- /tableau -->
 
 <!-- p. 305 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 305 -->
 
 Arrêtées en coordination avec le MTFP, les dépenses de la nouvelle trajectoire SIRH couvrent plusieurs projets structurants, comme la sécurisation et modernisation des SIRH historiques, la migration des populations non enseignantes vers l’offre interministérielle RenoiRH, la réurbanisation du SIRH ministériel, ainsi que la mise en œuvre d’une plateforme unifiée de gestion de la formation et des compétences (VIRTUO).
 
@@ -11846,7 +11558,6 @@ Les dépenses en matière de coût projet ont progressé par rapport à l’exé
 <!-- /tableau -->
 
 <!-- p. 306 -->
-<!-- entete-page: 306 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ###### Focus sur les EJBA 2022 reportées en 2023 :
 
@@ -11898,7 +11609,6 @@ Le ministère prévoit de réaliser en 2023 une étude permettant d’arbitrer c
 <!-- /tableau -->
 
 <!-- p. 307 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 307 -->
 
 <!-- tableau id=p307-t237 pages=307 -->
 - **Titre** : 4-3 Les systèmes d’information - services applicatifs (27 440 215 € en AE et 25 058 862 € en CP en titre 3)
@@ -11939,7 +11649,6 @@ Les crédits du plan de relance engagés en 2021 ont permis de poursuivre en 202
 SI scolarité du 1 er    degré : les projets engagés depuis plusieurs années se poursuivent afin de donner à la communauté éducative les outils modernes dont elle a besoin. Les ressources ont été consacrées à la maintenance et aux évolutions prioritaires de l’application du 1er degré (ONDE) visant notamment à simplifier les tâches des directeurs d’école. En parallèle, les travaux de cadrage de la refonte de cette application ont été conduits en vue de permettre sa modernisation et de traiter son obsolescence technique.
 
 <!-- p. 308 -->
-<!-- entete-page: 308 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 SI scolarité du 2 d   degré : les services applicatifs du 2d degré et en particulier le système SIECLE, sont adaptés progressivement à la réforme du lycée, ainsi qu’à la réforme de la voie professionnelle.
 
@@ -11978,7 +11687,6 @@ Le ministère poursuit le déploiement d’Éduconnect, un système d’authenti
 La continuité pédagogique s’est améliorée avec l’utilisation massive des environnements numériques de travail (ENT). Les ENT sont liés au gestionnaire d’accès aux ressources (GAR) qui permet de donner accès aux élèves et à leurs enseignants à leurs manuels numériques et autres ressources numériques pour l’éducation sur les plateformes des services des éditeurs (dictionnaires, ressources d’accompagnement et d’entraînement, ressources interactives qui permettent de produire des documents et autres travaux scolaires etc.).
 
 <!-- p. 309 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 309 -->
 
 Les crédits du plan de relance engagés au titre de 2021 ont permis d’engager, le développement de différents projets dont le déploiement d’ÉduConnect et du GAR.
 
@@ -12021,7 +11729,6 @@ La transformation des infrastructures d’hébergement du ministère s’est pou
 En métropole, ces implantations représentent 2 000 m² pour l’hébergement des infrastructures dans les rectorats. Cette situation a pour conséquence des pertes de surfaces de bureaux et une fragilité de l’hébergement de systèmes d’information souvent sensibles.
 
 <!-- p. 310 -->
-<!-- entete-page: 310 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Depuis 2019, le ministère a engagé un grand programme de transformation des infrastructures qui vise à normaliser les infrastructures de production académique (projet L-ACA) et à consolider les infrastructures de production dans un datacentre interministériel (projet PHAC). Ce dernier programme, qui a ainsi franchi des étapes décisives en 2021 en 2022 avec la relocalisation des académies de Grenoble, Nancy et Nice,
 
@@ -12054,7 +11761,6 @@ Les dépenses pour des prestations d’expertises spécialisées en SSI (sécuri
 En outre, le renforcement de la cybersécurité et la gestion des attaques informatiques ont nécessité l’engagement d’1 M€ sur un marché dédié au cours de l’année 2022. Les paiements s’effectueront en 2023.
 
 <!-- p. 311 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 311 -->
 
 <!-- tableau id=p311-t140 pages=311 -->
 - **Titre** : 4-5 Les systèmes d’information – services bureautiques (23 103 210 € en AE et 24 466 987 € en CP en titre 3)
@@ -12116,7 +11822,6 @@ Enfin, les crédits du plan de relance ont permis d’engager les travaux de mod
 <!-- /tableau -->
 
 <!-- p. 312 -->
-<!-- entete-page: 312 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ##### Formations des informaticiens (1 216 145 € en AE et 1 501 208 € en CP)
 
@@ -12159,7 +11864,6 @@ La dépense s’élève à 25 305 400 € en AE et 28 507 919 € en CP. E
 Corrigé d’un rétablissement de crédits, la consommation réalisée s’élève à 7,17 M€ en AE et 6,59 M€ en CP.
 
 <!-- p. 313 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 313 -->
 
 ##### Pilotage de l’écosystème numérique (4 347 618 € en AE et 4 107 561 € en CP hors fonds de concours)
 
@@ -12188,7 +11892,6 @@ Parmi les BRNE de première génération, les solutions de langues vivantes rest
 Depuis 2013, Magistère est la plateforme de formation à distance du ministère à destination des professeurs, des cadres et des agents, basée sur le moteur libre Moodle. Elle permet actuellement la formation d’environ 400  000 personnes chaque année. En 2022, 0,41 M€ en AE=CP ont été investis sur cette plateforme.
 
 <!-- p. 314 -->
-<!-- entete-page: 314 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Un autre objectif de la stratégie est de permettre aux enseignants de pouvoir à la fois s’appuyer sur des outils souverains, libres et communautaires, c’est-à-dire des « communs numériques » leur permettant de co-construire et partager entre pairs leurs productions, mais aussi tirer parti de nouvelles générations d’outils et de ressources numériques éducatives permettant de personnaliser les enseignements, différencier les apprentissages et les parcours, grâce notamment à l’intelligence artificielle ou à l’immersion.
 
@@ -12247,7 +11950,6 @@ Au titre des dépenses du propriétaire, l’écart entre la LFI (42 558 320 
 - DSDEN Auxerre (-1,3 M€).
 
 <!-- p. 315 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 315 -->
 
 ##### 1-1 Les constructions scolaires outre-mer et les opérations de maintenance dans les établissements à la charge de l’État (141 766 852 € en AE et 63 090 791 € en CP en titre 5)
 
@@ -12290,7 +11992,6 @@ Ces dépenses ont notamment porté sur les travaux de maintenance et d’aménag
 Les opérations conduites mettent en œuvre la stratégie de regroupement et de rationalisation des surfaces en les adaptant aux nouveaux modes de travail, et d’amélioration de la performance énergétique. Pour les investissements des services déconcentrés, le montant de la LFI était de 20 958 320 € en AE et de 68 098 753 € en CP. La différence entre la LFI et l’exécution s’explique en AE principalement par l’engagement des AENE liées au projet du rectorat de Créteil. En CP, la consommation a été moindre en raison du retard de certains projets tels que le rectorat de Nancy.
 
 <!-- p. 316 -->
-<!-- entete-page: 316 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Les principaux engagements concernent les opérations suivantes :
 
@@ -12351,7 +12052,6 @@ Cf. éléments détaillés en dépenses de fonctionnement.
 <!-- /tableau -->
 
 <!-- p. 317 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 317 -->
 
 Cf. éléments détaillés en dépenses de fonctionnement.
 
@@ -12402,7 +12102,6 @@ Ces dépenses d’intervention s’élèvent à 8 814 325 € en AE et 6 518�
 - Constructions scolaires de Mayotte : sont imputés en titre 6, 6 540 496 € en AE et 3 534 160 € en CP pour les cofinancements des plateaux sportifs mis à disposition des établissements scolaires.
 
 <!-- p. 318 -->
-<!-- entete-page: 318 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 ##### 2/ Les loyers et le fonctionnement immobilier :
 
@@ -12453,7 +12152,6 @@ Cf. éléments transversaux au programme volet « Grands projets informatiques�
 Cf. éléments détaillés en dépenses de fonctionnement.
 
 <!-- p. 319 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 319 -->
 
 <!-- tableau id=p319-t154 pages=319 -->
 - **Titre** : 5-3 Les systèmes d’information - services d’infrastructure (355 946 € en AE et 408 534 € en CP)
@@ -12503,7 +12201,6 @@ Cette action regroupe les crédits d’organisation des examens de l’enseignem
 Les dépenses indemnitaires relevant du titre 2 et les dépenses hors titre 2 représentent respectivement 82,1  % et 17,9 % des crédits de paiement exécutés.
 
 <!-- p. 320 -->
-<!-- entete-page: 320 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p320-t172 pages=320 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -12550,7 +12247,6 @@ Pour les dépenses hors titre 2, l’exécution est supérieure de +3 M€ en A
 Les dépenses de fonctionnement s’élèvent à 27 080 444 € en AE et 25 662 288 € en CP dont : 6,9  M€ pour le Service interacadémique des examens et concours) et 18,8 M€ pour les académies et les services des vices-rectorats d’outre-mer. Elles correspondent pour essentiellement à des frais de déplacement (15,9 M€ en CP). Les autres dépenses couvrent les frais d’organisation des épreuves (fournitures, location de salles, impression des sujets, etc.).
 
 <!-- p. 321 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 321 -->
 
 Les réformes pédagogiques, notamment concernant la voie professionnelle, ainsi que la poursuite des efforts de rationalisation (mutualisation entre académies de l’élaboration des sujets, recours accru à la visioconférence, dématérialisation des copies, etc.) et d’harmonisation des pratiques de gestion consécutive au déploiement des applications informatiques Chorus DT (gestion des frais de déplacement temporaire), IMAG’IN (gestion des intervenants) et CYCLADES (gestion des candidats), permettent de maîtriser les coûts moyens par candidat présent.
 
@@ -12594,7 +12290,6 @@ Ainsi, les coûts moyens des examens observés pour la session 2021 (cible et r�
 Ces dépenses, budgétées en titre 3, correspondent à des subventions versées dans le cadre du remboursement des frais d’organisation d’examens pris en charge par des établissements publics locaux d’enseignement (EPLE), des établissements privés ou des collectivités locales.
 
 <!-- p. 322 -->
-<!-- entete-page: 322 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p322-t180 pages=322 lignes="Prévision LFI y.c. FdC et AdP|Réalisation" -->
 - **Titre** : ACTION 10 – Transports scolaires
@@ -12642,7 +12337,6 @@ Il s’agit de dépenses imputées à tort sur le titre 3. Les crédits sont dé
 <!-- /tableau -->
 
 <!-- p. 323 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 323 -->
 
 Corrigées des erreurs d’imputation en catégorie 31 et 64, les dépenses d’intervention de l’action 10 s’élèvent à 3 090 764 € en AE et 3 083 482 € en CP et se répartissent comme suit :
 
@@ -12685,7 +12379,6 @@ Au niveau déconcentré, une délégation régionale académique à la jeunesse,
 La DRAJES assure l’animation et la coordination des politiques publiques du sport, de la jeunesse, de la vie associative, de l’engagement civique et de l’éducation populaire, ainsi que, dans ce champ de compétence, des politiques relatives à l’égalité et à la citoyenneté et au développement de l’emploi, en liaison, si besoin, avec la direction régionale de l’économie, de l’emploi, du travail et des solidarités (DREETS).
 
 <!-- p. 324 -->
-<!-- entete-page: 324 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 Elle coordonne l’action des SDJES, qui assurent le secrétariat de la commission départementale de la jeunesse, des sports et de la vie associative et mettent en œuvre dans le département les politiques portées budgétairement par les programmes 163 « Jeunesse et vie associative » et 219 « Sport » et relatives :
 
@@ -12716,7 +12409,6 @@ L’exécution constatée en hors titre 2 correspond à des erreurs d’imputati
 <!-- /tableau -->
 
 <!-- p. 325 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 325 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 
@@ -12802,10 +12494,8 @@ L’exécution constatée en hors titre 2 correspond à des erreurs d’imputati
 <!-- /tableau -->
 
 <!-- p. 326 -->
-<!-- entete-page: 326 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- p. 327 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Justification au premier euro Programme n° 214 327 -->
 
 Le montant des subventions pour charges de service public versées aux opérateurs de l’enseignement scolaire (CEREQ, FEI, CNED, ONISEP et Réseau Canopé) par le programme 214 en gestion 2022 est inférieur de 1,32  M€ au montant prévu en LFI 2022.
 
@@ -12861,7 +12551,6 @@ Au-delà du financement des opérateurs de l’enseignement scolaire, le MENJ co
 <!-- /tableau -->
 
 <!-- p. 328 -->
-<!-- entete-page: 328 Soutien de la politique de l'éducation nationale Programme n° 214 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p328-t114 pages=328 -->
 |  | Prévision ETP | Réalisation ETP |
@@ -12889,7 +12578,6 @@ La réalisation du schéma d’emploi sur les opérateurs de l’enseignement sc
 <!-- /tableau -->
 
 <!-- p. 329 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 329 -->
 
 ## Opérateurs
 
@@ -12939,7 +12627,6 @@ Le déménagement du CEREQ permettra de progresser dans la rationalisation des f
 <!-- /tableau -->
 
 <!-- p. 330 -->
-<!-- entete-page: 330 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -12989,7 +12676,6 @@ Le compte de résultat présente un déficit de -0,49 M€, soit une améliorat
 Cette amélioration résulte d’une diminution plus importante des charges que des produits du fait du report sur 2023 de certains projets de recherche.
 
 <!-- p. 331 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 331 -->
 
 <!-- tableau id=p331-t141 pages=331 -->
 - **Titre** : TRÉSORERIE
@@ -13057,7 +12743,6 @@ Cette amélioration résulte d’une diminution plus importante des charges que 
 <!-- /tableau -->
 
 <!-- p. 332 -->
-<!-- entete-page: 332 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p332-t164 pages=332 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13111,7 +12796,6 @@ Le solde budgétaire est déficitaire à hauteur de -0,39 M€, soit un écart 
 Le fonds de roulement s’élève à 6,21 M€ après un prélèvement de 0,51 M€.
 
 <!-- p. 333 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 333 -->
 
 <!-- tableau id=p333-t136 pages=333 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13164,7 +12848,6 @@ Un nouveau schéma pluriannuel de stratégie immobilière (SPSI) devra être él
 L’établissement maîtrise ses coûts de fonctionnement courant, notamment grâce à une mise en concurrence régulière des contrats, au renouvellement des marchés et à l’adhésion aux groupements de commandes de marchés mutualisés au niveau de l’État.
 
 <!-- p. 334 -->
-<!-- entete-page: 334 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p334-t175 pages=334 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13202,7 +12885,6 @@ Par ailleurs, 0,180 M€ ont été versé depuis le programme 359 à l’opéra
 L’écart entre le montant total des financements de l’État et les subventions de l’État du compte de résultat provient de la comptabilisation par l’opérateur de certains financements de l’État dans d’autres rubriques (certaines subventions reçues de l’État comptabilisées en autres subventions ou autres produits).
 
 <!-- p. 335 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 335 -->
 
 ##### COMPTE FINANCIER 2022
 
@@ -13250,7 +12932,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 Le résultat patrimonial est excédentaire à hauteur de 1,6 M€ alors que la prévision initiale prévoyait une perte de 0,9 M€. Du fait de la poursuite de la reprise des activités, notamment : augmentation des missions à l’international ou encore, augmentation du nombre de dossiers de reconnaissances des diplômes), les produits augmentent de +1,7 M€ (dont +0,5 M€ pour les produits calculés), alors que les charges diminuent de -0,8 M€, soit une progression de +2,5 M€ du résultat patrimonial.
 
 <!-- p. 336 -->
-<!-- entete-page: 336 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p336-t141 pages=336 -->
 - **Titre** : TRÉSORERIE
@@ -13322,7 +13003,6 @@ Le résultat patrimonial est excédentaire à hauteur de 1,6 M€ alors que la 
 <!-- /tableau -->
 
 <!-- p. 337 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 337 -->
 
 <!-- tableau id=p337-t284 pages=337 -->
 - **Titre** : ÉQUILIBRE FINANCIER
@@ -13370,7 +13050,6 @@ Les écarts présentés ci-après sont ceux constatés en CP :
 - le taux d’exécution des dépenses de fonctionnement par rapport au budget initial est de 94 % (soit 0,702 M€). Cette sous-exécution résulte de la variabilité inhérente à l’activité de FEI, notamment dans le domaine de la coopération et dans l’activité de soutien à la diffusion du français ;
 
 <!-- p. 338 -->
-<!-- entete-page: 338 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 - le taux d’exécution des dépenses d’investissement est de 33,4 %, soit un écart de 2,2 M€ par rapport au budget initial. Cet écart résulte du décalage de certaines opérations immobilières et d’investissements de numérisation sur 2023, de même que de dépenses réalisées inférieures aux prévisions.
 
@@ -13421,7 +13100,6 @@ Le contrat d’objectifs et de performance (COP) couvrant la période 2019-2022 
 - poursuivre et accompagner la transformation de l’établissement.
 
 <!-- p. 339 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 339 -->
 
 À la suite de la crise sanitaire, le CNED a maintenu à partir de la rentrée de septembre 2021 les classes virtuelles dans le cadre du dispositif de continuité pédagogique « ma classe à la maison ».
 
@@ -13474,7 +13152,6 @@ une poursuite de la rationalisation des surfaces utilisées et restitution des s
 <!-- /tableau -->
 
 <!-- p. 340 -->
-<!-- entete-page: 340 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 Sur la mission interministérielle « enseignement scolaire », l’écart de 1,176 M€ en CP entre la LFI et l’exécution s’explique par :
 
@@ -13515,7 +13192,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 341 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 341 -->
 
 <!-- tableau id=p341-t141 pages=341 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13562,7 +13238,6 @@ Le résultat patrimonial est excédentaire (+6,9 M€), avec un écart de 2,7 
 <!-- /tableau -->
 
 <!-- p. 342 -->
-<!-- entete-page: 342 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p342-t130 pages=342 -->
 - **Unité** : (en milliers d'euros)
@@ -13630,7 +13305,6 @@ Le résultat patrimonial est excédentaire (+6,9 M€), avec un écart de 2,7 
 <!-- /tableau -->
 
 <!-- p. 343 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 343 -->
 
 <!-- tableau id=p343-t140 pages=343 -->
 - **Unité** : (en milliers d'euros)
@@ -13682,7 +13356,6 @@ Au 31 décembre 2022, le fonds de roulement s’élève à 60,8 M€ (+9,6 M�
 Le CNED a consommé 873 ETPT sous plafond, soit un écart de 108 ETPT par rapport à la prévision initiale 2022 du fait de retard dans les recrutements, notamment sur des postes à forte technicité.
 
 <!-- p. 344 -->
-<!-- entete-page: 344 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 Du fait d’un changement de méthode, les emplois précédemment inscrits au titre des autres emplois rémunérés par l’État par d’autres programmes ne figurent pas dans le volet opérateurs du RAP. Ces emplois, délégués par les rectorats, sont inclus dans les emplois des services régionaux, dans la répartition du plafond d’emplois par services des programmes concernés.
 
@@ -13715,7 +13388,6 @@ La rationalisation des implantations territoriales de l’ONISEP est tributaire 
 L’établissement maîtrise ses coûts de fonctionnement courant, notamment grâce à une mise en concurrence régulière des contrats, au renouvellement des marchés et à l’adhésion aux groupements de commandes de marchés mutualisés au niveau de l’État.
 
 <!-- p. 345 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 345 -->
 
 <!-- tableau id=p345-t149 pages=345 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -13768,7 +13440,6 @@ Avertissement Le compte financier de l’opérateur n’a pas pu être voté par
 <!-- /tableau -->
 
 <!-- p. 346 -->
-<!-- entete-page: 346 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p346-t164 pages=346 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -13815,7 +13486,6 @@ Le résultat patrimonial est déficitaire à hauteur de 0,977 M€, soit une am
 <!-- /tableau -->
 
 <!-- p. 347 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 347 -->
 
 <!-- tableau id=p347-t130 pages=347 -->
 - **Unité** : (en milliers d'euros)
@@ -13881,7 +13551,6 @@ Le résultat patrimonial est déficitaire à hauteur de 0,977 M€, soit une am
 <!-- /tableau -->
 
 <!-- p. 348 -->
-<!-- entete-page: 348 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p348-t250 pages=348 -->
 - **Unité** : (en milliers d'euros)
@@ -13916,7 +13585,6 @@ Compte tenu de l’augmentation des recettes et la diminution des dépenses, le 
 La trésorerie s’établit à 11,3 M€ au 31 décembre 2022, en recul de 0,12 M€ par rapport à son niveau à la fin 2021. L’établissement enregistre une variation du fonds de roulement de -0,7 M€, qui s’établit ainsi à un montant de 10,7 M€.
 
 <!-- p. 349 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 349 -->
 
 <!-- tableau id=p349-t136 pages=349 -->
 - **Titre** : CONSOLIDATION DES EMPLOIS DE L’OPÉRATEUR
@@ -13967,7 +13635,6 @@ Réseau Canopé a continué en 2022 la rationalisation de son patrimoine. Dans l
 Réseau Canopé continue sa démarche de rationalisation des fonctions supports, grâce notamment au lancement de marchés publics plus performants, à la maîtrise des dépenses administratives et à la réduction de son parc automobile.
 
 <!-- p. 350 -->
-<!-- entete-page: 350 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p350-t149 pages=350 -->
 - **Titre** : FINANCEMENT APPORTÉ À L’OPÉRATEUR PAR LE BUDGET DE L’ÉTAT
@@ -14018,7 +13685,6 @@ Réseau Canopé continue sa démarche de rationalisation des fonctions supports,
 <!-- /tableau -->
 
 <!-- p. 351 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 351 -->
 
 Sur la mission interministérielle « enseignement scolaire », l’écart de -1,007 M€ en CP entre le montant exécuté et la LFI 2022 s’explique par :
 
@@ -14059,7 +13725,6 @@ Avertissement La situation du compte financier au regard de son vote n'est pas r
 <!-- /tableau -->
 
 <!-- p. 352 -->
-<!-- entete-page: 352 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p352-t141 pages=352 -->
 - **Titre** : ÉVOLUTION DE LA SITUATION PATRIMONIALE
@@ -14108,7 +13773,6 @@ Le niveau de trésorerie à la fin 2022 s’élève à 36,6 M€, soit 125 jour
 <!-- /tableau -->
 
 <!-- p. 353 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 353 -->
 
 <!-- tableau id=p353-t130 pages=353 -->
 - **Unité** : (en milliers d'euros)
@@ -14172,7 +13836,6 @@ Le niveau de trésorerie à la fin 2022 s’élève à 36,6 M€, soit 125 jour
 <!-- /tableau -->
 
 <!-- p. 354 -->
-<!-- entete-page: 354 Soutien de la politique de l'éducation nationale Programme n° 214 Opérateurs PLR 2022 -->
 
 <!-- tableau id=p354-t127 pages=354 -->
 - **Unité** : (en milliers d'euros)
@@ -14231,7 +13894,6 @@ Le fonds de roulement diminue par rapport au compte financier 2021 de -0,91 M�
 Le niveau de l’emploi sous-plafond réalisé au 31 décembre est de 1  201 ETPT pour une prévision initiale de 1 328 ETPT, soit un écart de 127 ETPT.
 
 <!-- p. 355 -->
-<!-- entete-page: PLR 2022 Soutien de la politique de l'éducation nationale Opérateurs Programme n° 214 355 -->
 
 L’augmentation du niveau d’emploi sous plafond résulte du report de certains recrutements prévus en 2021 sur 2022 causé par la difficulté de recruter certains profils et des délais accrus pour constituer la cartographie des emplois adaptée aux nouvelles missions de l’opérateur.
 
@@ -14242,7 +13904,6 @@ L’augmentation du niveau d’emploi sous plafond résulte du report de certain
 # PROGRAMME 143 : Enseignement technique agricole
 
 <!-- p. 358 -->
-<!-- entete-page: 358 Enseignement technique agricole Programme n° 143 Bilan stratégique PLR 2022 -->
 
 ## Bilan stratégique du rapport annuel de performances
 
@@ -14263,7 +13924,6 @@ Le renouvellement des générations d’actifs agricoles constitue un véritable
 L’originalité de l’enseignement agricole réside, outre sa mission de formation initiale et continue, dans la mise en œuvre de quatre missions supplémentaires inscrites dans la loi (code rural et de la pêche maritime)  : la contribution à l’insertion scolaire, sociale et professionnelle, la contribution à l’innovation et à l’expérimentation agricole et agroalimentaire, la participation à l’animation et au développement des territoires et la participation aux actions de coopération internationale.
 
 <!-- p. 359 -->
-<!-- entete-page: PLR 2022 Enseignement technique agricole Bilan stratégique Programme n° 143 359 -->
 
 En termes d’insertion, l’enseignement agricole technique bénéficie de taux de réussite aux examens et de taux d’insertion professionnels particulièrement satisfaisants (cf. indicateurs 1.1 et 1.2), avec notamment un taux d’insertion 3 ans après l’obtention du bac professionnel de 87 % et de 92 % pour le BTSA.
 
@@ -14278,7 +13938,6 @@ Ces dernières années, la dynamique de mobilités de l’enseignement agricole 
 S’agissant des contenus des formations de l’enseignement agricole technique (les référentiels de formation), leur rénovation s’est poursuivie en 2022 afin de s’assurer qu’elles soient toujours en phase avec les attentes des jeunes, les évolutions des métiers et les besoins des filières professionnelles. La rénovation du tronc commun du bac professionnel et des spécialités « technicocommercial » et « viticulture-œnologie » du BTSA conduites en 2022 (qui se poursuivra pour les 14 autres spécialités de ce diplôme d’ici 2025) répond à un triple objectif  : accompagner les jeunes dans leur projet personnel, répondre aux attentes des professionnels pour un renforcement des compétences transversales des futurs diplômés (construire un projet, travailler en équipe, s’adapter…) et s’inscrire dans les politiques publiques portées par le ministère avec notamment les transitions et l’agroécologie. Ainsi, 70  % des référentiels des diplômes de l’enseignement agricole technique intègrent en 2022 les enjeux des transitions, de l’agro-écologie et du bien-être animal. Les diplômes sont rénovés autour des compétences psycho-sociales des jeunes, ce qui constitue une innovation pédagogique majeure. L’approche capacitaire est renforcée : le but est de faire vivre aux élèves des situations sociales et professionnelles qui les amènent à mobiliser les bonnes ressources, savoir-être et savoir-faire développés en formation. Les équipes éducatives et pédagogiques sont accompagnées et formées aux référentiels rénovés.
 
 <!-- p. 360 -->
-<!-- entete-page: 360 Enseignement technique agricole Programme n° 143 Bilan stratégique PLR 2022 -->
 
 L’inclusion scolaire des apprenants en situation de handicap est un engagement fort du ministère de l’Agriculture et de la Souveraineté alimentaire dans le cadre de la politique gouvernementale. Malgré une forte augmentation des crédits consacrés à l’inclusion des élèves en situation de handicap ces 5 dernières années, passant de 7 M€ à 26 M€ en 2022, cette ligne budgétaire a de nouveau été sur-exécutée en 2022 (+6,5 M€ par rapport à la loi de finances initiale) du fait de l’augmentation du nombre d’élèves nécessitant un accompagnement. Au cours de l’année 2021-2022, 4  669 jeunes de l’enseignement agricole technique en situation de handicap ont ainsi bénéficié d’une aide humaine.
 
@@ -14299,7 +13958,6 @@ Afin de répondre aux besoins exceptionnels d’assistance éducative, le MASA a
 ##### INDICATEUR 2.1 : Coût unitaire de formation par élève pour l'État (enseignement agricole public)
 
 <!-- p. 361 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 361 -->
 
 ## Objectifs et indicateurs de performance
 
@@ -14342,7 +14000,6 @@ Les taux de réussite sont calculés par type de diplôme. Un taux de réussite 
 Le brevet d’études professionnelles agricoles (BEPA) est devenu un diplôme délivré en CCF pendant les deux premières années du baccalauréat professionnel en 3 ans : il n’est donc plus publié depuis 2013. Les données ne prennent pas en compte les examens par unités capitalisables (relatifs seulement à l’apprentissage et à la formation continue) qui ne sont pas encore intégrés au logiciel de suivi des examens.
 
 <!-- p. 362 -->
-<!-- entete-page: 362 Enseignement technique agricole Programme n° 143 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### INDICATEUR
 
@@ -14406,7 +14063,6 @@ L’enquête est effectuée auprès des diplômés de l’enseignement technique
 Chaque diplôme fait l’objet d’une enquête tous les trois ans pour réduire le nombre de personnes à interroger annuellement. Dans le tableau de présentation des indicateurs, pour une année donnée, le taux d’insertion à 33 mois n’est renseigné que pour le diplôme enquêté cette année-là. L’enquête 2021 (réalisée en 2020) relative aux diplômés du CAPA n’a pu être réalisée compte tenu du contexte sanitaire.
 
 <!-- p. 363 -->
-<!-- entete-page: PLR 2022 Objectifs et indicateurs de performance Enseignement technique agricole Programme n° 143 363 -->
 
 ##### ANALYSE DES RÉSULTATS
 
@@ -14427,7 +14083,6 @@ Que ce soit pour le CAP agricole, le baccalauréat professionnel agricole ou le 
 Parmi les diplômés du CAP agricole, du baccalauréat professionnel agricole ou du BTSA, près de six diplômés sur dix ont poursuivi des études. Parmi ces derniers, 54 % des titulaires du CAP agricole se sont orientés vers un baccalauréat professionnel agricole, 44 % des bacheliers vers un BTSA et 52 % des diplômés du BTSA vers une licence professionnelle.
 
 <!-- p. 364 -->
-<!-- entete-page: 364 Enseignement technique agricole Programme n° 143 Objectifs et indicateurs de performance PLR 2022 -->
 
 #### OBJECTIF 2 – Optimiser la gestion de la formation initiale scolaire
 
@@ -14458,7 +14113,6 @@ Le coût unitaire de formation par élève s’est élevé à 10 618 € en 20
 Il convient de préciser que l’indicateur « Coût unitaire de formation par élève » est remplacé à compter de 2023 par un nouvel indicateur « Dépense de l’État pour la formation d’un élève de l’enseignement agricole technique » qui se fonde sur une nouvelle méthode de calcul pour prendre notamment en compte les recommandations de la Cour des comptes sur le sujet.
 
 <!-- p. 365 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 365 -->
 
 ## Présentation des crédits et des dépenses fiscales
 
@@ -14509,7 +14163,6 @@ Il convient de préciser que l’indicateur « Coût unitaire de formation par 
 <!-- /tableau -->
 
 <!-- p. 366 -->
-<!-- entete-page: 366 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### 2021 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -14552,7 +14205,6 @@ Il convient de préciser que l’indicateur « Coût unitaire de formation par 
 <!-- /tableau -->
 
 <!-- p. 367 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 367 -->
 
 <!-- tableau id=p367-t311 pages=367 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -14584,7 +14236,6 @@ Il convient de préciser que l’indicateur « Coût unitaire de formation par 
 <!-- /tableau -->
 
 <!-- p. 368 -->
-<!-- entete-page: 368 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -14636,7 +14287,6 @@ Il convient de préciser que l’indicateur « Coût unitaire de formation par 
 <!-- /tableau -->
 
 <!-- p. 369 -->
-<!-- entete-page: PLR 2022 Présentation des crédits et des dépenses fiscales Enseignement technique agricole Programme n° 143 369 -->
 
 <!-- tableau id=p369-t164 pages=369 -->
 - **Titre** : DÉCRETS DE VIREMENT
@@ -14666,7 +14316,6 @@ Il convient de préciser que l’indicateur « Coût unitaire de formation par 
 <!-- /tableau -->
 
 <!-- p. 370 -->
-<!-- entete-page: 370 Enseignement technique agricole Programme n° 143 Présentation des crédits et des dépenses fiscales PLR 2022 -->
 
 ##### ÉVALUATION DES DÉPENSES FISCALES
 
@@ -14693,7 +14342,6 @@ Le « Coût total des dépenses fiscales » constitue une somme de dépenses fis
 <!-- /tableau -->
 
 <!-- p. 371 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 371 -->
 
 ## Justification au premier euro
 
@@ -14742,7 +14390,6 @@ L’amendement n° 909 a diminué les crédits HT2 du programme 143 de 15 615�
 La maquette du programme 143 n’a pas été modifiée en 2022.
 
 <!-- p. 372 -->
-<!-- entete-page: 372 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 ##### JUSTIFICATION DES MOUVEMENTS RÉGLEMENTAIRES ET DES LOIS DE FINANCES RECTIFICATIVES
 
@@ -14803,7 +14450,6 @@ Les mouvements réglementaires intervenus en gestion sont les suivants :
 - 676 800 € en provenance du programme 231 « vie étudiante » au titre l’aide exceptionnelle de solidarité pour les 8 460 élèves boursiers de l’enseignement technique agricole.
 
 <!-- p. 373 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 373 -->
 
 <!-- tableau id=p373-t164 pages=373 -->
 - **Titre** : RÉSERVE DE PRÉCAUTION ET FONGIBILITÉ
@@ -14840,7 +14486,6 @@ Au titre de l’exécution 2022, est intervenu un mouvement de fongibilité asym
 <!-- /tableau -->
 
 <!-- p. 374 -->
-<!-- entete-page: 374 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p374-t127 pages=374 -->
 - **Unité** : (en ETPT)
@@ -14888,7 +14533,6 @@ Les entrées ont été supérieures aux prévisions (1 349 contre 1 043 prévu
 Les primo-recrutements concernent les seules entrées par concours.
 
 <!-- p. 375 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 375 -->
 
 ##### EFFECTIFS ET ACTIVITÉS DES SERVICES
 
@@ -14937,7 +14581,6 @@ La ligne « Autres » correspond aux effectifs affectés dans les établisseme
 Les effectifs du programme sont gérés par des agents rattachés au programme 215 « Conduite et pilotage des politiques de l’agriculture ». Les indicateurs de gestion des ressources humaines sont donc retracés au niveau ministériel sur ce programme.
 
 <!-- p. 376 -->
-<!-- entete-page: 376 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p376-t136 pages=376 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR CATÉGORIE ET CONTRIBUTIONS EMPLOYEURS
@@ -14997,7 +14640,6 @@ Les allocations de retour à l’emploi ont concerné 853 agents pour un montant
 <!-- /tableau -->
 
 <!-- p. 377 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 377 -->
 
 En 2022, le montant total des dépenses de personnel (hors CAS pensions) est de 752,74 M€ - soit une augmentation de +3,6 % par rapport à l’exécution 2021 retraitée - en incluant la fongibilité asymétrique pour l’année 2022.
 
@@ -15047,7 +14689,6 @@ Les mesures catégorielles représentent pour le programme 143 une dépense de 7
 - la revalorisation indemnitaire pour les agents occupant des fonctions de direction en établissement d’enseignement agricole pour un montant de 0,4 M€ en 2022.
 
 <!-- p. 378 -->
-<!-- entete-page: 378 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p378-t187 pages=378 -->
 - **Titre** : SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D'ENGAGEMENT (HORS TITRE 2)
@@ -15081,7 +14722,6 @@ Les mesures catégorielles représentent pour le programme 143 une dépense de 7
 NB : les montants ci-dessus correspondent uniquement aux crédits hors titre 2 * LFI 2022 + reports 2021 + mouvements réglementaires + FdC + AdP + fongibilité asymétrique + LFR
 
 <!-- p. 379 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 379 -->
 
 Au 31 décembre 2022, les restes à payer s’élèvent à 2 674 249 € pour le HT2 du programme 143.
 
@@ -15096,7 +14736,6 @@ Ils s’expliquent à titre principal par l’engagement non suivi de paiement d
 - 1 002 705 € de dépenses au titre des moyens d’appui du système de l’enseignement agricole.
 
 <!-- p. 380 -->
-<!-- entete-page: 380 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 ### Justification par action
 
@@ -15141,7 +14780,6 @@ Concernant les dépenses hors personnel relatives à la mise en œuvre de l’en
 L’exécution corrigée des erreurs d’imputation hors titre 2, soit 54 583 966 € en AE et 59 475 027 € en CP est la suivante sur cette action :
 
 <!-- p. 381 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 381 -->
 
 DÉPENSES DE FONCTIONNEMENT
 
@@ -15180,7 +14818,6 @@ La dotation a financé 1 290,5 postes d’assistants d’éducation, soit plus 
 - D’une part, par les besoins de surveillance accrue liés à la crise sanitaire. En effet, la prolongation de mars à juin 2022 de la mesure d’aide exceptionnelle initialement mise en place fin 2021 pour les mois d’octobre 2021 à février 2022 a été décidée en cours d’exercice afin de compenser les besoins supplémentaires en personnel de surveillance engendrés par la crise COVID, notamment en termes de suivi des opérations de vaccination et de besoin accru de surveillance. Cette dépense supplémentaire représente 39,5 ETPT.
 
 <!-- p. 382 -->
-<!-- entete-page: 382 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 - D’autre part, un réajustement a été réalisé en fin d’exercice afin de réduire les écarts de financement des assistants d’éducation avec le coût réel.
 
@@ -15229,7 +14866,6 @@ En 2022, 2,67 M€ ont été alloués au lycée agricole public de Mayotte et 0
 Le lycée agricole de Mayotte bénéficie d’un programme pluriannuel de rénovation des bâtiments existants et d’agrandissement suite à l’ouverture de 6 nouvelles classes sur les trois dernières années.
 
 <!-- p. 383 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 383 -->
 
 ##### Moyens d’investissement pour l’Établissement Public National (EPN) de Rambouillet : 121 500 € en AE et CP
 
@@ -15277,7 +14913,6 @@ Cette action spécifique aux établissements privés de l’enseignement agricol
 Concernant les dépenses hors personnel relatives à la mise en œuvre des enseignements dans les établissements privés, l’écart à la prévision de la LFI (+6 % en AE et en CP) s’explique principalement par la fongibilité asymétrique du T2 vers le HT2 relative à la subvention dite de l’article 44.
 
 <!-- p. 384 -->
-<!-- entete-page: 384 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 Au total, l’exécution HT2, soit 376 386 370 € en AE et 378 140 794 € en CP, est la suivante sur cette action :
 
@@ -15328,7 +14963,6 @@ Les établissements privés du temps plein bénéficient d’une subvention comp
 - les personnels enseignants et documentalistes, salariés de droit privé, recrutés directement par les chefs d’établissement dans la limite de 15 % des dotations en postes allouées par l’État; ce volant est désigné comme la part structurelle de la subvention ;
 
 <!-- p. 385 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 385 -->
 
 - le remplacement des personnels absents, ce qui constitue la part conjoncturelle de la subvention.
 
@@ -15368,7 +15002,6 @@ DÉPENSES DE FONCTIONNEMENT
 Les dépenses de fonctionnement concernent essentiellement les frais de gestion des bourses sur critères sociaux perçus par les CROUS pour les années scolaires 2020-2021 et 2021-2022. Ils représentent un montant de 719  648 € en AE et 723 913 € en CP en 2022.
 
 <!-- p. 386 -->
-<!-- entete-page: 386 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 DÉPENSES D’INTERVENTION
 
@@ -15416,7 +15049,6 @@ A la rentrée 2022, le ministère chargé de l’agriculture a appliqué une rev
 <!-- /tableau -->
 
 <!-- p. 387 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 387 -->
 
 ##### Contrat à impact social : 0 € en AE et 76 280 € en CP
 
@@ -15447,7 +15079,6 @@ Toutefois, le statut d’AESH a fait l’objet d’un aménagement juridique ré
 Le nombre d’AESH en CDI, rémunérés sur le titre 2, était de 24,5 ETP au 31 décembre 2022.
 
 <!-- p. 388 -->
-<!-- entete-page: 388 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 <!-- tableau id=p388-t161 pages=388 -->
 - **Titre** : ACTION 04 – Évolution des compétences et dynamique territoriale
@@ -15491,7 +15122,6 @@ Cette action regroupe les moyens humains et financiers affectés à la mise en �
 <!-- /tableau -->
 
 <!-- p. 389 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 389 -->
 
 L’action 4 « Évolution des compétences et dynamique territoriale » a été sur-exécutée de 18 % en AE et de 8 % en CP par rapport à la LFI 2022. Des moyens importants ont été consacrés à l’insertion et l’adaptation pédagogiques (+1,45 M€ en AE et +0,96 M€ en CP), tandis que d’autres dispositifs, comme celui relatif à l’apprentissage, ont été sous-exécutés (-0,52 M€ en AE et en CP). Concernant l’international, la dépense relative à la mise en œuvre de la mission de coopération s’est révélée moins importante que prévue (-0,011 M€ en AE=CP, soit -5 %) et le programme de mobilité des jeunes de l’enseignement technique agricole a souffert de la crise sanitaire ( -0,14 M€ en AE et -0,15 M€ en CP, soit -22 %).
 
@@ -15528,7 +15158,6 @@ Les DRAAF et les DAAF mettent en œuvre des aides à la mobilité d’un montant
 En 2022, l’impact de la pandémie liée au Covid-19 a encore été perceptible sur la dynamique globale de mobilité au sein des établissements, en particulier sur le premier semestre. Les établissements se sont cependant employés, avec l’aide des animateurs géographiques de la DGER et des conseillers aux affaires agricoles dans les ambassades, à préparer la reprise de cette dynamique grâce au numérique (school datings, webinaires, classes virtuelles), qui ont permis de faire vivre les partenariats existants, voire d’en faire émerger de nouveaux. Ainsi les flux de mobilité ont-ils repris, pour passer de moins de 5000 apprenants en 2021 à 14 656 en 2022.
 
 <!-- p. 390 -->
-<!-- entete-page: 390 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 ##### Actions de coopération internationale : 219 123 € en AE = CP
 
@@ -15569,7 +15198,6 @@ Cette action commune à l’enseignement public et privé regroupe les moyens af
 <!-- /tableau -->
 
 <!-- p. 391 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 391 -->
 
 Sur cette action qui identifie les moyens communs à l’enseignement technique agricole (public et privé), l’écart à la prévision de la LFI, est de +71 % en AE et +70 % en CP. Cet écart s’explique par les dépenses effectuées au titre de la formation continue des délégués syndicaux des organisations professionnelles agricoles. En effet, en 2022, les crédits destinés au financement de la promotion collective ont fait l’objet d’un transfert en gestion du programme 149 « Compétitivité et à la durabilité de l’agriculture, de l’agroalimentaire, de la forêt, de la pêche et de l’aquaculture  » vers le programme 143. Auparavant, le programme 143 bénéficiait une délégation de gestion sur ce périmètre du programme 149.
 
@@ -15606,7 +15234,6 @@ Le dispositif national d’appui a pour objectifs :
 - un appui au pilotage et à la gestion de l’enseignement agricole, en particulier dans les domaines des systèmes d’information.
 
 <!-- p. 392 -->
-<!-- entete-page: 392 Enseignement technique agricole Programme n° 143 Justification au premier euro PLR 2022 -->
 
 Ses missions s’articulent autour des thématiques suivantes :
 
@@ -15661,7 +15288,6 @@ Ces actions recouvrent essentiellement :
 - L’appui à la mission examens : reproduction et diffusion des sujets d’examens, y compris sous les formes adaptées pour certains apprenants à besoins particuliers.
 
 <!-- p. 393 -->
-<!-- entete-page: PLR 2022 Justification au premier euro Enseignement technique agricole Programme n° 143 393 -->
 
 ### Récapitulation des crédits et emplois alloués aux opérateurs de l'État
 

@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2016
 
@@ -83,7 +82,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Financement national du développement et de la modernisation de l'apprentissage
 
@@ -92,7 +90,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### FINANCEMENT NATIONAL DU DÉVELOPPEMENT ET DE LA MODERNISATION DE L'APPRENTISSAGE
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Financement national du développement et de la modernisation de l'apprentissage Mission PRÉSENTATION DU COMPTE PLF 2016 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -125,7 +122,6 @@ Désormais, compte tenu des dispositions législatives prises en PLF 2015, ce co
 Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prévoit que le CAS assure les restes à payer dus au titre de dépenses engagées avant le 1 er janvier 2015 et sur des postes de dépenses du CAS tels que prévus avant le 1er janvier 2015.
 
 <!-- p. 9 -->
-<!-- entete-page: PLF 2016 Financement national du développement et de la modernisation de ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES l'apprentissage Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES
 
@@ -145,7 +141,6 @@ Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prév
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Financement national du développement et de la modernisation de l'apprentissage Mission ÉQUILIBRE DU COMPTE ET ÉVALUATION DES RECETTES PLF 2016 -->
 
 ### ÉVALUATION ET JUSTIFICATION DES RECETTES PAR LIGNE
 
@@ -158,7 +153,6 @@ Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prév
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLF 2016 Financement national du développement et de la modernisation de RÉCAPITULATION DES CRÉDITS l'apprentissage Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -174,7 +168,6 @@ Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prév
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Financement national du développement et de la modernisation de l'apprentissage Mission RÉCAPITULATION DES CRÉDITS PLF 2016 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -188,7 +181,6 @@ Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prév
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PROGRAMME 787 -->
 
 # Répartition régionale de la ressource consacrée au développement de l'apprentissage
 
@@ -205,7 +197,6 @@ Par ailleurs, jusqu’au 31 décembre 2016, l’article de loi du PLF 2015 prév
 <!-- /sommaire -->
 
 <!-- p. 14 -->
-<!-- entete-page: 14 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -255,7 +246,6 @@ Ces montants garantissent pour chacune des régions, la collectivité territoria
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PLF 2016 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 15 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -280,7 +270,6 @@ Ces montants garantissent pour chacune des régions, la collectivité territoria
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -303,7 +292,6 @@ Ces montants garantissent pour chacune des régions, la collectivité territoria
 <!-- /tableau -->
 
 <!-- p. 17 -->
-<!-- entete-page: PLF 2016 Répartition régionale de la ressource consacrée au développement de PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 787 l'apprentissage 17 -->
 
 <!-- tableau id=p017-t237 pages=17 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -316,7 +304,6 @@ Ces montants garantissent pour chacune des régions, la collectivité territoria
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -330,7 +317,6 @@ Ces montants garantissent pour chacune des régions, la collectivité territoria
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PLF 2016 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 19 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -366,7 +352,6 @@ Totaux 1 395 775 620 0 0 0
 L’évaluation des engagements non couverts par des paiements au 31/12/2015 n’est pas encore disponible. Par convention, le montant renseigné est donc 0. En outre, compte tenu de la nature des recettes et des dépenses du CAS FNDMA, son solde devrait être nul à l’issue de chaque exercice.
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Répartition régionale de la ressource consacrée au développement de l'apprentissage Programme n° 787 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -412,7 +397,6 @@ Cette ressource régionale se répartit en une part fixe établie dans la loi po
 <!-- /tableau -->
 
 <!-- p. 21 -->
-<!-- entete-page: PLF 2016 Répartition régionale de la ressource consacrée au développement de JUSTIFICATION AU PREMIER EURO Programme n° 787 l'apprentissage 21 -->
 
 <!-- tableau id=p021-t177 pages=21 -->
 - **Titre** : ÉLÉMENTS DE LA DÉPENSE PAR NATURE
@@ -425,7 +409,6 @@ Cette ressource régionale se répartit en une part fixe établie dans la loi po
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PROGRAMME 790 -->
 
 # Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage
 
@@ -443,7 +426,6 @@ Cette ressource régionale se répartit en une part fixe établie dans la loi po
 <!-- /sommaire -->
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PROJET ANNUEL DE PERFORMANCES PLF 2016 -->
 
 ## PRÉSENTATION STRATÉGIQUE DU PROJET ANNUEL DE PERFORMANCES
 
@@ -472,7 +454,6 @@ L’article L.6241-2 du code du travail fixe les modalités de mise en œuvre et
 ### INDICATEUR 1.1 Effectif d’apprentis au 31 décembre de l’année considérée
 
 <!-- p. 25 -->
-<!-- entete-page: PLF 2016 Correction financière des disparités régionales de taxe d'apprentissage et OBJECTIFS ET INDICATEURS DE PERFORMANCE incitations au développement de l'apprentissage Programme n° 790 25 -->
 
 ## OBJECTIFS ET INDICATEURS DE PERFORMANCE
 
@@ -514,7 +495,6 @@ Ces prévisions et cibles volontaristes tiennent compte de l’objectif fixé da
 Par ailleurs, les mesures mises en œuvre dans le cadre du plan de mobilisation pour l’apprentissage auront un effet levier sur les entrées en apprentissage : simplification des démarches pour les entreprises, accompagnement des jeunes par exemple.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -539,7 +519,6 @@ Par ailleurs, les mesures mises en œuvre dans le cadre du plan de mobilisation 
 <!-- /tableau -->
 
 <!-- p. 27 -->
-<!-- entete-page: PLF 2016 Correction financière des disparités régionales de taxe d'apprentissage et PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES incitations au développement de l'apprentissage Programme n° 790 27 -->
 
 ### 2015 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LOI DE FINANCES INITIALE)
 
@@ -562,7 +541,6 @@ Par ailleurs, les mesures mises en œuvre dans le cadre du plan de mobilisation 
 <!-- /tableau -->
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLF 2016 -->
 
 <!-- tableau id=p028-t237 pages=28 -->
 - **Titre** : PRÉSENTATION DES CRÉDITS PAR TITRE ET CATÉGORIE
@@ -575,7 +553,6 @@ Par ailleurs, les mesures mises en œuvre dans le cadre du plan de mobilisation 
 <!-- /tableau -->
 
 <!-- p. 29 -->
-<!-- entete-page: PLF 2016 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 29 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -589,7 +566,6 @@ Par ailleurs, les mesures mises en œuvre dans le cadre du plan de mobilisation 
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage Programme n° 790 JUSTIFICATION AU PREMIER EURO PLF 2016 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -627,7 +603,6 @@ L’évaluation des engagements non couverts par des paiements au 31/12/2015 n�
 Par ailleurs, les restes à payer sur AE antérieures au 31/12/2015 avaient notamment vocation à couvrir les dépenses au titre du « bonus alternant » transformé en déduction fiscale au 1er janvier 2015 et le solde des campagnes de promotion de l’apprentissage.  Elles n’auront pas d’incidences sur le budget du CAS FNDMA.
 
 <!-- p. 31 -->
-<!-- entete-page: PLF 2016 Correction financière des disparités régionales de taxe d'apprentissage et incitations au développement de l'apprentissage JUSTIFICATION AU PREMIER EURO Programme n° 790 31 -->
 
 ### JUSTIFICATION PAR ACTION
 

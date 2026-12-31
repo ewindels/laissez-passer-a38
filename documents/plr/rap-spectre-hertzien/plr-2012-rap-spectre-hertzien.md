@@ -22,7 +22,6 @@ errata: []
 ---
 
 <!-- p. 1 -->
-<!-- entete-page: R É P U B L I Q U E F R A N Ç A I S E -->
 
 # 2012
 
@@ -89,7 +88,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 <!-- /sommaire -->
 
 <!-- p. 7 -->
-<!-- entete-page: MISSION -->
 
 # Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien
 
@@ -98,7 +96,6 @@ L’ensemble des documents budgétaires ainsi qu’un guide de lecture et un lex
 ### GESTION ET VALORISATION DES RESSOURCES TIRÉES DE L’UTILISATION DU SPECTRE HERTZIEN
 
 <!-- p. 8 -->
-<!-- entete-page: 8 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission PRÉSENTATION DU COMPTE PLR 2012 -->
 
 ## PRÉSENTATION DU COMPTE
 
@@ -123,7 +120,6 @@ b) Les dépenses d'investissement et de fonctionnement liées à l'interception 
 c) Les versements au profit du budget général ou du désendettement de l'État pour un montant qui ne peut être inférieur à 15 % du produit visé au a du 1°. La contribution au désendettement de l'État ne s'applique pas au produit des redevances acquittées par les opérateurs privés pour l'utilisation des bandes de fréquences libérées par le ministère de la défense jusqu'au 31 décembre 2014.
 
 <!-- p. 9 -->
-<!-- entete-page: PLR 2012 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien ÉQUILIBRE DU COMPTE ET RECETTES Mission 9 -->
 
 ## ÉQUILIBRE DU COMPTE ET RECETTES
 
@@ -142,7 +138,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 (+ : excédent ;   - : charge)
 
 <!-- p. 10 -->
-<!-- entete-page: 10 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission ÉQUILIBRE DU COMPTE ET RECETTES PLR 2012 -->
 
 ### RECETTES CONSTATÉES PAR LIGNE ET JUSTIFICATION DES ÉCARTS
 
@@ -156,7 +151,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 <!-- /tableau -->
 
 <!-- p. 11 -->
-<!-- entete-page: PLR 2012 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien RÉCAPITULATION DES CRÉDITS Mission 11 -->
 
 ## RÉCAPITULATION DES CRÉDITS
 
@@ -179,7 +173,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 <!-- /tableau -->
 
 <!-- p. 12 -->
-<!-- entete-page: 12 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien Mission RÉCAPITULATION DES CRÉDITS PLR 2012 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET ACTION
 
@@ -194,7 +187,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 <!-- /tableau -->
 
 <!-- p. 13 -->
-<!-- entete-page: PLR 2012 Gestion et valorisation des ressources tirées de l’utilisation du spectre hertzien RÉCAPITULATION DES CRÉDITS Mission 13 -->
 
 ### RÉCAPITULATION DES CRÉDITS PAR PROGRAMME ET TITRE
 
@@ -208,7 +200,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 <!-- /tableau -->
 
 <!-- p. 15 -->
-<!-- entete-page: PROGRAMME 761 -->
 
 # Désendettement de l’État
 
@@ -226,7 +217,6 @@ c) Les versements au profit du budget général ou du désendettement de l'État
 <!-- /tableau -->
 
 <!-- p. 16 -->
-<!-- entete-page: 16 Désendettement de l’État Programme n° 761 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -243,7 +233,6 @@ Le responsable du programme est le sous-directeur du budget en charge des commun
 En 2012, aucune dépense n’a été réalisée sur ce programme.
 
 <!-- p. 17 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 761 Désendettement de l’État 17 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -276,7 +265,6 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 18 -->
-<!-- entete-page: 18 Désendettement de l’État Programme n° 761 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -301,7 +289,6 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- /tableau -->
 
 <!-- p. 19 -->
-<!-- entete-page: PROGRAMME 762 -->
 
 # Optimisation de l’usage du spectre hertzien
 
@@ -318,7 +305,6 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 <!-- /sommaire -->
 
 <!-- p. 20 -->
-<!-- entete-page: 20 Optimisation de l’usage du spectre hertzien Programme n° 762 RAPPORT ANNUEL DE PERFORMANCES PLR 2012 -->
 
 ## BILAN STRATÉGIQUE DU RAPPORT ANNUEL DE PERFORMANCES
 
@@ -331,7 +317,6 @@ En 2012, aucune dépense n’a été réalisée sur ce programme.
 Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'adaptation et d’entretien des équipements participant à l'optimisation de l'utilisation du spectre hertzien. Pilotage et acteurs : Le délégué général pour l’armement est responsable du programme. La direction générale de l'armement (DGA) est responsable du budget opérationnel de programme relevant du ministère de la défense.
 
 <!-- p. 21 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 Optimisation de l’usage du spectre hertzien 21 -->
 
 ## PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES
 
@@ -370,7 +355,6 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- /tableau -->
 
 <!-- p. 22 -->
-<!-- entete-page: 22 Optimisation de l’usage du spectre hertzien Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### 2011 / PRÉSENTATION PAR ACTION ET TITRE DES CRÉDITS VOTÉS (LFI) ET DES CRÉDITS CONSOMMÉS
 
@@ -401,7 +385,6 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- /tableau -->
 
 <!-- p. 23 -->
-<!-- entete-page: PLR 2012 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES Programme n° 762 Optimisation de l’usage du spectre hertzien 23 -->
 
 <!-- tableau id=p023-t236 pages=23 -->
 - **Titre** : PRÉSENTATION PAR TITRE ET CATÉGORIE DES CRÉDITS CONSOMMÉS
@@ -421,7 +404,6 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 (*) y.c. FDC et ADP
 
 <!-- p. 24 -->
-<!-- entete-page: 24 Optimisation de l’usage du spectre hertzien Programme n° 762 PRÉSENTATION DES CRÉDITS ET DES DÉPENSES FISCALES PLR 2012 -->
 
 ### RÉCAPITULATION DES MOUVEMENTS DE CRÉDITS
 
@@ -442,7 +424,6 @@ Finalités : Ce programme a pour objet la réalisation du plan d'acquisition, d'
 <!-- /tableau -->
 
 <!-- p. 25 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 25 -->
 
 ## JUSTIFICATION AU PREMIER EURO
 
@@ -473,7 +454,6 @@ Aucun amendement n’est venu modifier les montants inscrits dans le projet de l
 Les reports de crédits, inscrits dans l’arrêté du 9 février 2012, se sont élevés à 846,69 M€, en autorisations de programme et en crédits de paiement.
 
 <!-- p. 26 -->
-<!-- entete-page: 26 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### SUIVI DES CRÉDITS DE PAIEMENT ASSOCIÉS À LA CONSOMMATION DES AUTORISATIONS D’ENGAGEMENT (HORS TITRE 2)
 
@@ -592,14 +572,12 @@ maximal des CP nécessaires après 2013 pour couvrir les engagements non couvert
 [^355]: 355 975 746
 
 <!-- p. 27 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 27 -->
 
 ### ANALYSE DES RÉSULTATS
 
 Les restes à payer, constitués en 2012, seront intégralement résorbés en 2013.
 
 <!-- p. 28 -->
-<!-- entete-page: 28 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### JUSTIFICATION PAR ACTION
 
@@ -660,7 +638,6 @@ L’ensemble des autorisations d’engagement et de crédits de paiements consom
 - P 146 : SELTIC (2,9 M€) ;
 
 <!-- p. 29 -->
-<!-- entete-page: PLR 2012 JUSTIFICATION AU PREMIER EURO Programme n° 762 Optimisation de l’usage du spectre hertzien 29 -->
 
 - P 146 : SSI (18,8 M€) ;
 
@@ -713,7 +690,6 @@ L’utilisation des ressources restantes est prévue en 2013, conformément au P
 <!-- /tableau -->
 
 <!-- p. 30 -->
-<!-- entete-page: 30 Optimisation de l’usage du spectre hertzien Programme n° 762 JUSTIFICATION AU PREMIER EURO PLR 2012 -->
 
 ### GRANDS PROJETS
 
